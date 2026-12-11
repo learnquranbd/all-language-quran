@@ -57837,6 +57837,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Measure success by where things end, not by how they look today: faith joined with righteous deeds leads to the gardens Allah calls the great triumph.",
     "lessonBn": "আজ কেমন দেখাচ্ছে তা দিয়ে নয়, শেষটা কোথায় গিয়ে দাঁড়ায় তা দিয়ে সাফল্য মাপুন। ঈমানের সাথে নেক আমল মিললে তা পৌঁছে দেয় সেই জান্নাতে, যাকে আল্লাহ বলেছেন বিরাট সাফল্য।"
+  },
+  "86:8": {
+    "reflectionEn": "Four Arabic words close the argument that the last three verses opened: indeed He is able to bring him back. A person has just been told to look at what he came from, a fluid poured out from between the backbone and the ribs. Nothing in that beginning chose itself or shaped itself. The One who turned it into a living, hearing, speaking human is not strained by doing it again. The verse that follows names when: the Day secrets are tested. So the return is not only a fact to accept; it is a meeting to prepare for. I ask myself what I keep hidden that I would not want examined, and whether my doubt about the return is really doubt, or a wish not to be seen.",
+    "reflectionBn": "আগের তিন আয়াতে যে যুক্তি শুরু হয়েছিল, চারটি আরবি শব্দে তা শেষ হয়: নিশ্চয়ই তিনি তাকে ফিরিয়ে আনতে সক্ষম। মানুষকে একটু আগেই বলা হয়েছে, সে যেন দেখে কী থেকে তাকে বানানো হলো। শিরদাঁড়া আর পাঁজরের মাঝখান থেকে সবেগে বেরিয়ে আসা এক ফোঁটা পানি। সেই শুরু নিজে কিছু বাছাই করেনি, নিজেকে গড়েওনি। যিনি সেটাকে শুনতে পারা, কথা বলতে পারা জীবন্ত মানুষ বানালেন, আবার বানাতে তাঁর কোনো কষ্ট নেই। পরের আয়াত বলে দেয় কবে: যেদিন গোপন বিষয় যাচাই হবে। তাহলে ফিরে আসা শুধু মেনে নেওয়ার মতো খবর নয়, এ এমন সাক্ষাৎ, যার জন্য তৈরি হতে হয়। নিজেকে জিজ্ঞেস করি, কোন জিনিস আমি লুকিয়ে রাখছি যা যাচাই হোক চাই না? আর ফিরে আসা নিয়ে আমার সংশয় কি সত্যিই সংশয়, নাকি ধরা পড়তে না চাওয়া?",
+    "pointsEn": [
+      "When I picture my own beginning, does it make me humbler, or do I hurry past the thought?",
+      "If the One who made me once can make me again, what am I doing today as though He could not?",
+      "Which of my secrets would I least want tested on that Day, and what can I set right before it comes?",
+      "Is my hesitation about the Hereafter really a question of proof, or a wish not to be held to account?",
+      "How would my private hours change if I lived as someone who will certainly be brought back?"
+    ],
+    "pointsBn": [
+      "নিজের শুরুর কথা ভাবলে আমি কি বিনয়ী হই, নাকি চিন্তাটা তাড়াতাড়ি পাশ কাটিয়ে যাই?",
+      "যিনি একবার আমাকে বানিয়েছেন তিনি আবারও পারেন। তাহলে আজ আমি কোন কাজটা এমনভাবে করছি, যেন তিনি পারেন না?",
+      "সেদিন আমার কোন গোপন বিষয়টা যাচাই হোক, তা আমি সবচেয়ে কম চাই? সেদিন আসার আগে কী কী ঠিক করে নিতে পারি?",
+      "আখিরাত নিয়ে আমার দ্বিধা কি সত্যিই প্রমাণের প্রশ্ন, নাকি জবাবদিহি এড়াতে চাওয়া?",
+      "নিশ্চিতভাবে ফিরিয়ে আনা হবে, এই বোধ নিয়ে বাঁচলে আমার একান্ত সময়গুলো কীভাবে বদলে যেত?"
+    ],
+    "lessonEn": "The One who made you from a drop is able to bring you back; live now with secrets you would be ready to have tested on that Day.",
+    "lessonBn": "যিনি এক ফোঁটা পানি থেকে আপনাকে বানিয়েছেন, তিনি আপনাকে ফিরিয়ে আনতে সক্ষম। তাই এখনই এমনভাবে বাঁচুন, যেন সেদিন আপনার গোপন বিষয় যাচাই হলেও ভয় না থাকে।"
   }
 };
 

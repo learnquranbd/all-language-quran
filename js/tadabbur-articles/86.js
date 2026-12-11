@@ -627,6 +627,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "86:8": {
+    "sections": [
+      {
+        "h": {
+          "en": "The One Who Can Bring Back",
+          "bn": "যিনি ফিরিয়ে আনতে পারেন"
+        },
+        "p": [
+          {
+            "en": "Innahu 'ala raj'ihi la-qadir: indeed He is able to bring him back. Four Arabic words, and they arrive straight after man has been told, in 86:5 to 86:7, to look at what he was made from, a gushing fluid that comes out from between the backbone and the ribs. Ma'arif al-Qur'an glosses raj' simply as bringing back. Those verses have their own articles, and the reasoning from a first creation to a second is set out there. This article keeps to what the four words themselves have drawn from the commentators.",
+            "bn": "ইন্নাহু 'আলা রাজ'ইহী লাকাদির: নিশ্চয়ই তিনি তাকে ফিরিয়ে আনতে সক্ষম। আরবিতে মাত্র চারটি শব্দ। এর ঠিক আগে ৮৬:৫ থেকে ৮৬:৭ আয়াতে মানুষকে বলা হয়েছে, সে যেন দেখে কী থেকে তাকে বানানো হয়েছে: সবেগে বের হওয়া পানি, যা আসে শিরদাঁড়া আর পাঁজরের মাঝখান থেকে। মাআরিফুল কুরআন রাজ' শব্দের অর্থ করে সোজাসুজি: ফিরিয়ে আনা। ওই আয়াতগুলোর আলাদা প্রবন্ধ আছে, প্রথম সৃষ্টি থেকে দ্বিতীয় সৃষ্টির যুক্তি সেখানেই খুলে বলা হয়েছে। এই প্রবন্ধ থাকবে শুধু এই চার শব্দ নিয়ে তাফসীরকারেরা যা বলেছেন তার মধ্যে।"
+          },
+          {
+            "en": "At-Tabari opens with a paraphrase that holds the whole setting in one sentence. This One who created you, O people, from this gushing water, and made you a well-formed human being after you had been poured-out water, is able over raj'ihi, and there he keeps the verse's own word. The paraphrase leaves the pronoun as open as the verse does. Raj'ihi can mean his return or its return, and the suffix alone does not say which. Everything that follows in the commentaries grows out of that small letter and what it points back to.",
+            "bn": "তাবারী শুরু করেন একটি বাক্যের ব্যাখ্যা দিয়ে, যাতে পুরো প্রেক্ষাপট ধরা আছে। হে মানুষ, যিনি তোমাদের এই সবেগে বের হওয়া পানি থেকে সৃষ্টি করেছেন, ঢেলে দেওয়া পানি থেকে তোমাদের পূর্ণাঙ্গ মানুষ বানিয়েছেন, তিনি রাজ'ইহীর উপর সক্ষম। শেষ শব্দটা তিনি আয়াত থেকেই হুবহু রেখে দেন। ফলে সর্বনামটা আয়াতের মতোই খোলা থাকে। রাজ'ইহী মানে তার ফিরে আসা, কিংবা সেটার ফিরে আসা। শুধু শব্দের শেষের অক্ষরটা দেখে বলা যায় না কোনটা। তাফসীরগুলোতে এর পরে যা আসে, সবই এই ছোট্ট অক্ষর আর সেটা কার দিকে ইঙ্গিত করে, সেই প্রশ্ন থেকে বেরিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Pronoun, Two Directions",
+          "bn": "এক সর্বনাম, দুই দিক"
+        },
+        "p": [
+          {
+            "en": "At-Tabari says it outright: the people of interpretation differed over the ha' in 'ala raj'ihi, over what it refers back to. Some said it refers to the water, and the meaning is that Allah is able to send the nutfa, the drop, back to the place it came out from. Others took the pronoun to refer to the human being, and among these he lists three separate meanings. So the dispute is not one quarrel but a branching: first over the referent, then, on each side, over what bringing back means.",
+            "bn": "তাবারী খোলাখুলি বলেন, 'আলা রাজ'ইহী কথাটার 'হা' অক্ষরটি কার দিকে ফিরেছে, তা নিয়ে ব্যাখ্যাকারদের মধ্যে মতভেদ হয়েছে। একদল বলেছেন, এটি পানির দিকে ফিরেছে। তখন অর্থ দাঁড়ায়, নুতফা বা বীর্যের ফোঁটা যেখান থেকে বেরিয়েছে, আল্লাহ তা সেখানে ফেরত পাঠাতে সক্ষম। আরেক দল সর্বনামটিকে মানুষের দিকে ফিরিয়েছেন, আর তাঁদের মধ্যেও তাবারী তিনটি আলাদা অর্থ উল্লেখ করেন। তাই এখানে বিরোধ একটা নয়, ডালপালা ছড়ানো। প্রথমে প্রশ্ন, সর্বনামটা কার। তারপর দুই পক্ষেই প্রশ্ন, ফিরিয়ে আনা বলতে ঠিক কী বোঝায়।"
+          },
+          {
+            "en": "The other commentators consulted keep much the same map. Al-Qurtubi and al-Baghawi list the readings name by name, with little comment of their own until the end. Ibn Kathir, in the Arabic, reduces them to two sayings: the water returned to the place it came from, and the man returned and raised to the next abode. As-Sa'di states the raising first and then mentions the water reading in order to set it aside. The sections below go through the sides in turn, keeping each name with the source that gives it.",
+            "bn": "অন্য যে তাফসীরগুলো দেখা হয়েছে, সেগুলোতেও মানচিত্রটা মোটামুটি একই। কুরতুবী আর বাগাভী একেকটি মত তার বক্তার নাম ধরে তালিকা করেন, শেষের আগে নিজেরা বিশেষ কিছু বলেন না। আরবি ইবন কাসীর সবগুলোকে দুটি মতে গুছিয়ে আনেন। এক, পানিকে তার বেরিয়ে আসার জায়গায় ফিরিয়ে দেওয়া। দুই, মানুষকে ফিরিয়ে এনে আখিরাতের জগতে পুনরুত্থিত করা। সা'দী আগে পুনরুত্থানের অর্থটা বলেন, তারপর পানির ব্যাখ্যাটা উল্লেখ করেন সেটাকে সরিয়ে রাখার জন্য। নিচের অংশগুলোতে একে একে প্রতিটি পক্ষ আসবে, আর প্রতিটি নাম থাকবে যে কিতাব তা জানিয়েছে তার সঙ্গেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sent Back Where It Came From",
+          "bn": "যেখান থেকে এসেছিল, সেখানেই"
+        },
+        "p": [
+          {
+            "en": "The first side reads the pronoun as the water. At-Tabari gives Mujahid's view through several chains, and the wording barely moves between them: able to return the water into the ihlil, the passage it leaves by; to return the nutfa into the ihlil; simply, in the ihlil; returning it into the ihlil. Al-Baghawi has Mujahid on the nutfa returned into the ihlil. Al-Qurtubi gives the same return of the water into the ihlil and names two authorities for it, Mujahid and ad-Dahhak.",
+            "bn": "প্রথম পক্ষ সর্বনামটিকে পানির দিকে ফেরান। তাবারী মুজাহিদের মত কয়েকটি সনদে বর্ণনা করেন, আর সনদ বদলালেও কথা প্রায় বদলায় না। পানিকে ইহলীলে, অর্থাৎ যে পথ দিয়ে তা বের হয় সেখানে, ফিরিয়ে দিতে তিনি সক্ষম। নুতফাকে ইহলীলে ফিরিয়ে দেওয়া। কোথাও শুধু: ইহলীলে। কোথাও: তাকে ইহলীলে ফিরিয়ে দেওয়া। বাগাভীও মুজাহিদ থেকে নুতফাকে ইহলীলে ফেরানোর কথা আনেন। কুরতুবী পানিকে ইহলীলে ফেরানোর একই ব্যাখ্যা দেন, আর এর পেছনে দুজনের নাম বলেন: মুজাহিদ ও দাহহাক।"
+          },
+          {
+            "en": "'Ikrima places the return further back. In at-Tabari's two reports from him, Allah is able to return it into his sulb, his backbone, and, more briefly, to the sulb. Al-Baghawi spells it out: returning the water into the backbone it came out from. Al-Qurtubi reports this second meaning from Mujahid and ad-Dahhak as well, and adds that 'Ikrima said it. Ibn Kathir folds both into one saying, the gushing water returned to the resting place it came out from, and credits it to Mujahid, 'Ikrima and others.",
+            "bn": "ইকরিমা ফেরার জায়গাটা আরও পেছনে নিয়ে যান। তাবারী তাঁর থেকে দুটি বর্ণনা আনেন। একটিতে আছে, আল্লাহ তাকে তার সুলব, মানে শিরদাঁড়ায় ফিরিয়ে দিতে সক্ষম। অন্যটি আরও ছোট: সুলবে। বাগাভী কথাটা খুলে বলেন: পানি যে শিরদাঁড়া থেকে বেরিয়েছে, সেখানেই তাকে ফিরিয়ে দেওয়া। কুরতুবী এই দ্বিতীয় অর্থটাও মুজাহিদ ও দাহহাক থেকে বর্ণনা করেন, এবং জানান যে ইকরিমাও এটা বলেছেন। ইবন কাসীর দুটোকে একটি মতে মিলিয়ে দেন: সবেগে বের হওয়া পানিকে তার উৎসস্থলে ফিরিয়ে দেওয়া। মতটি তিনি মুজাহিদ, ইকরিমা ও আরও কয়েকজনের নামে বলেন।"
+          },
+          {
+            "en": "Ibn Zayd's reading differs in kind. For him the power is to hold the water back. At-Tabari reports him: able over the return of that water so that it does not come out; as He was able to create from it what He created, He is able to return it. Al-Baghawi and al-Qurtubi both give his withholding of the water so that it does not come out. As-Sa'di mentions the water reading under the words it has been said, and the water he names is the poured water returned into the sulb.",
+            "bn": "ইবন যায়দের ব্যাখ্যা ধরনেই আলাদা। তাঁর কাছে ক্ষমতাটা হলো পানিকে আটকে রাখার। তাবারী তাঁর কথা আনেন এভাবে: সেই পানিকে ফিরিয়ে রাখতে তিনি সক্ষম, যাতে তা বের না হয়। যিনি সেই পানি থেকে যা সৃষ্টি করার করতে পেরেছেন, তিনি তাকে ফিরিয়ে রাখতেও পারেন। বাগাভী আর কুরতুবী দুজনেই ইবন যায়দের এই আটকে রাখার ব্যাখ্যা দেন, যাতে পানি বের না হয়। সা'দী পানির ব্যাখ্যাটা আনেন 'বলা হয়েছে' কথাটি দিয়ে। তাঁর উল্লেখ করা অর্থ হলো, ঢেলে দেওয়া পানিকে সুলবে ফিরিয়ে দেওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Backwards Through a Lifetime",
+          "bn": "জীবনের পথ উল্টো দিকে"
+        },
+        "p": [
+          {
+            "en": "The second side reads the pronoun as the man, and its first two meanings stay close to the verses before. At-Tabari reports ad-Dahhak saying that, if He wills, He returns him as He created him, from water. Al-Baghawi and al-Qurtubi give the same from ad-Dahhak: returning the man to water, as he was. Then comes a fuller report. At-Tabari has it from Muqatil ibn Hayyan, who heard ad-Dahhak: if He wills, He returns him from old age to youth, from youth to childhood, and from childhood to the nutfa.",
+            "bn": "দ্বিতীয় পক্ষ সর্বনামটিকে মানুষের দিকে ফেরান, আর তাঁদের প্রথম দুটি অর্থ আগের আয়াতগুলোর খুব কাছাকাছি থাকে। তাবারী দাহহাক থেকে বর্ণনা করেন: তিনি চাইলে তাকে আবার পানিতে ফিরিয়ে দেন, যেভাবে পানি থেকে তাকে সৃষ্টি করেছিলেন। বাগাভী আর কুরতুবীও দাহহাক থেকে একই কথা আনেন: মানুষকে আগের মতো পানিতে ফিরিয়ে দেওয়া। এরপর আরও বিস্তারিত এক বর্ণনা। তাবারী সেটা আনেন মুকাতিল ইবন হাইয়ানের সূত্রে, যিনি দাহহাককে বলতে শুনেছেন: তিনি চাইলে তাকে বার্ধক্য থেকে যৌবনে, যৌবন থেকে শৈশবে, আর শৈশব থেকে নুতফায় ফিরিয়ে দেন।"
+          },
+          {
+            "en": "At-Tabari draws the consequence himself: on this interpretation the ha' in 'ala raj'ihi refers to the man. Al-Baghawi gives the same sequence, old age to youth, youth to childhood, childhood to the nutfa, but under Muqatil ibn Hayyan's own name. Al-Qurtubi has the report from ad-Dahhak in another shape, from old age to youth and from youth to old age, and says that this is how al-Mahdawi has it. In al-Mawardi and ath-Tha'labi, he adds, the sequence runs on to childhood and from childhood to the nutfa.",
+            "bn": "তাবারী নিজেই ফলটা টেনে বলেন: এই ব্যাখ্যায় 'আলা রাজ'ইহীর 'হা' মানুষের দিকে ফিরেছে। বাগাভী একই ধারা দেন, বার্ধক্য থেকে যৌবন, যৌবন থেকে শৈশব, শৈশব থেকে নুতফা। তবে তিনি কথাটা মুকাতিল ইবন হাইয়ানের নিজের নামে আনেন। কুরতুবী দাহহাকের বর্ণনাটা দেন অন্য চেহারায়: বার্ধক্য থেকে যৌবনে, আর যৌবন থেকে বার্ধক্যে। তিনি জানান, মাহদাভীর কিতাবে কথাটা এভাবেই আছে। আর মাওয়ার্দী ও সা'লাবীর কিতাবে, তাঁর ভাষায়, ধারাটা এগিয়ে যায় শৈশব পর্যন্ত, তারপর শৈশব থেকে নুতফা পর্যন্ত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Alive Again After Death",
+          "bn": "মৃত্যুর পর আবার জীবিত"
+        },
+        "p": [
+          {
+            "en": "The third meaning on the human side is what most readers hear first. At-Tabari introduces it as the view of others among those who held the pronoun to be the man's: He is able to give him life after his death. His report is from Qatada: Allah is able to raise him and bring him back. Al-Qurtubi gives the return of man after death from Ibn 'Abbas, Qatada, al-Hasan and 'Ikrima, the last named again after his reading of the backbone, and adds that this is at-Tabari's choice.",
+            "bn": "মানুষের পক্ষে তৃতীয় অর্থটাই বেশির ভাগ পাঠকের মনে প্রথমে আসে। তাবারী এটাকে আনেন সর্বনামকে মানুষের দিকে ফেরানো লোকদের মধ্যে আরেক দলের মত হিসেবে: মৃত্যুর পর তাকে জীবিত করতে তিনি সক্ষম। এর পক্ষে তিনি কাতাদার বর্ণনা আনেন: আল্লাহ তাকে পুনরুত্থিত করতে ও ফিরিয়ে আনতে সক্ষম। কুরতুবী মৃত্যুর পর মানুষকে ফিরিয়ে আনার অর্থটা দেন ইবন আব্বাস (রাঃ), কাতাদা, হাসান ও ইকরিমা থেকে। শিরদাঁড়ার ব্যাখ্যার পর ইকরিমার নাম এখানে আবার আসে। কুরতুবী সঙ্গে জানিয়ে দেন, তাবারী এই মতটাই বেছে নিয়েছেন।"
+          },
+          {
+            "en": "The shorter commentaries read the verse this way without setting out alternatives. The Muyassar, whose gloss is quoted in the article on 86:5, has return to life after death. Ma'arif al-Qur'an says that Allah, who created man from a drop of seminal fluid, is well able to bring him back to life after death, a fortiori, and the abridged English of Ibn Kathir gives only this reading. As-Sa'di: He who brought man into being from gushing water is able to return him in the Hereafter, bringing him back for the raising, the gathering and the recompense.",
+            "bn": "ছোট তাফসীরগুলো বিকল্প মত না সাজিয়ে আয়াতটা এভাবেই পড়ে। মুয়াসসার, যার ব্যাখ্যা ৮৬:৫ আয়াতের প্রবন্ধে উদ্ধৃত হয়েছে, এখানে মৃত্যুর পর জীবনে ফিরিয়ে আনার অর্থ নেয়। মাআরিফুল কুরআন বলে, যে আল্লাহ মানুষকে বীর্যের এক ফোঁটা থেকে বানিয়েছেন, মৃত্যুর পর তাকে আবার জীবিত করা তাঁর পক্ষে আরও সহজে সম্ভব। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণেও শুধু এই অর্থটাই আছে। সা'দীর কথায়, যিনি সবেগে বের হওয়া পানি থেকে মানুষকে অস্তিত্বে এনেছেন, তিনি আখিরাতে তাকে ফিরিয়ে আনতে সক্ষম, পুনরুত্থান, সমাবেশ আর প্রতিদানের জন্য।"
+          },
+          {
+            "en": "Al-Qurtubi records one more possibility and marks it as one. Al-Mawardi, he writes, said that it may mean Allah is able to return him to this world after raising him in the Hereafter, because the disbelievers will ask Allah there for that return. The word is yuhtamal, it is possible, and no earlier authority is named for it. On this reading the verse points to a return the disbelievers will ask for, where the Muyassar speaks of man as one who denies the raising.",
+            "bn": "কুরতুবী আরও একটি সম্ভাবনার কথা লেখেন, আর সেটাকে সম্ভাবনা বলেই চিহ্নিত করেন। তাঁর বর্ণনায় মাওয়ার্দী বলেছেন, এর অর্থ এমনও হতে পারে যে আখিরাতে পুনরুত্থানের পর আল্লাহ তাকে দুনিয়ায় ফিরিয়ে দিতে সক্ষম। কারণ কাফেররা সেখানে আল্লাহর কাছে এই ফিরে যাওয়াই চাইবে। শব্দটা 'ইউহতামাল', অর্থাৎ সম্ভব, আর এর পক্ষে আগের কোনো আলিমের নাম বলা হয়নি। এই ব্যাখ্যায় আয়াতটি ইঙ্গিত করে এমন এক ফেরার দিকে, যা কাফেররা নিজেরাই চাইবে। অথচ মুয়াসসার এখানকার মানুষকে বর্ণনা করে পুনরুত্থান অস্বীকারকারী হিসেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Next Verse Decides",
+          "bn": "পরের আয়াতই মীমাংসা করে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does not leave the question open. The most correct of the sayings, he writes, is that Allah is able to return the man created from gushing water, alive after his death, in the form he had before it. His reason is the verse that follows: yawma tubla s-sara'ir, the Day when secrets are tested. Placing a piece of news about the Resurrection straight after 86:8, he argues, shows that what comes before it belongs to the Resurrection too.",
+            "bn": "তাবারী প্রশ্নটা ঝুলিয়ে রাখেন না। তাঁর মতে সবচেয়ে সঠিক কথা হলো, সবেগে বের হওয়া পানি থেকে সৃষ্ট মানুষকে মৃত্যুর পর আল্লাহ জীবিত করে ফিরিয়ে আনতে সক্ষম, মৃত্যুর আগে সে যেমন ছিল তেমন চেহারায়। কারণ হিসেবে তিনি দেখান পরের আয়াতটি: ইয়াওমা তুবলাস সারাইর, যেদিন গোপন বিষয় যাচাই করা হবে। তাঁর যুক্তি, ৮৬:৮ আয়াতের ঠিক পরেই কিয়ামতের একটি খবর বসানো হয়েছে। এ থেকে বোঝা যায়, আগের কথাটাও কিয়ামতেরই।"
+          },
+          {
+            "en": "He then reads the two verses as one sentence. The Day, he says, is a description of the raj', because the meaning is: He is able to return him on the Day secrets are tested. Al-Baghawi, after listing the views and closing with Qatada's, calls that one the most fitting of the sayings, for the same reason, the Day of tested secrets. Al-Qurtubi relays ath-Tha'labi calling it the strongest, again because of yawma tubla s-sara'ir, and Ibn Kathir notes that Ibn Jarir chose it.",
+            "bn": "এরপর তিনি দুই আয়াতকে একটি বাক্য হিসেবে পড়েন। তাঁর ভাষায়, 'দিন' শব্দটি রাজ'-এর বিবরণ। কারণ অর্থ দাঁড়ায়: যেদিন গোপন বিষয় যাচাই হবে, সেদিন তাকে ফিরিয়ে আনতে তিনি সক্ষম। বাগাভী সব মত সাজিয়ে শেষে কাতাদার মতটি আনেন, তারপর বলেন এটিই সবচেয়ে উপযুক্ত ব্যাখ্যা। কারণ একই, গোপন বিষয় যাচাইয়ের দিনটি। কুরতুবী সা'লাবীর কথা বর্ণনা করেন যে এটিই সবচেয়ে শক্ত মত, সেও ইয়াওমা তুবলাস সারাইরের কারণে। আর ইবন কাসীর জানান, ইবন জারীর এ মতটাই গ্রহণ করেছেন।"
+          },
+          {
+            "en": "As-Sa'di weighs the other side with care. The reading that Allah is able to return the poured water into the backbone, he says, is not what the verse means, even if its meaning is sound. A sense can be true and still not be this verse's sense. The two verses after ours are only named here. In 86:9 the Day is one on which secrets are tested; 86:10 says that man will then have no power and no helper. None of the commentaries consulted attaches a hadith of the Prophet ﷺ to 86:8, and none is used here.",
+            "bn": "সা'দী অন্য পক্ষকে মাপেন যত্ন করে। তাঁর কথা, আল্লাহ ঢেলে দেওয়া পানিকে শিরদাঁড়ায় ফিরিয়ে দিতে সক্ষম, এই অর্থ নিজে সঠিক হলেও আয়াতের উদ্দেশ্য সেটা নয়। একটা অর্থ সত্য হতে পারে, তবু এই আয়াতের অর্থ না-ও হতে পারে। পরের দুই আয়াতের এখানে শুধু নাম আসবে। ৮৬:৯ আয়াতে সেই দিনের কথা, যেদিন গোপন বিষয় যাচাই হবে। ৮৬:১০ বলে, তখন মানুষের নিজের কোনো শক্তি থাকবে না, কোনো সাহায্যকারীও থাকবে না। যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই ৮৬:৮ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস যুক্ত করেনি, তাই এখানেও কোনো হাদীস নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Name in Two Columns",
+          "bn": "দাহহাকের নাম দুই পক্ষে"
+        },
+        "p": [
+          {
+            "en": "One name in this dispute needs care. Ibn Kathir puts ad-Dahhak on the side of the raising: the man returned, brought back and raised to the next abode, a saying, he writes, that ad-Dahhak held and Ibn Jarir chose. Yet the reports from ad-Dahhak in at-Tabari's own commentary say something else, a return to water as he was created and a return from old age back to youth. The view at-Tabari chooses, he supports with Qatada's words, not ad-Dahhak's.",
+            "bn": "এই বিতর্কে একটি নাম নিয়ে সাবধান থাকা দরকার। ইবন কাসীর দাহহাককে রাখেন পুনরুত্থানের পক্ষে: মানুষকে ফিরিয়ে এনে আখিরাতের জগতে পুনরুত্থিত করা। তাঁর ভাষায়, এ মত দাহহাকের, আর ইবন জারীর এটাই বেছে নিয়েছেন। অথচ তাবারীর নিজের তাফসীরে দাহহাক থেকে যে বর্ণনাগুলো আছে, সেগুলো অন্য কথা বলে। একটিতে মানুষকে আগের মতো পানিতে ফিরিয়ে দেওয়া, অন্যটিতে বার্ধক্য থেকে যৌবনে ফিরিয়ে নেওয়া। আর তাবারী যে মতটি বেছে নেন, তার পক্ষে তিনি কাতাদার কথা আনেন, দাহহাকের নয়।"
+          },
+          {
+            "en": "Al-Qurtubi widens the spread. He gives ad-Dahhak with Mujahid on the water returned into the ihlil, and on the water returned into the backbone, and then, from him again, the return to water and the return through the ages of life. 'Ikrima too appears on both sides in al-Qurtubi, for the backbone and for life after death. These are the sources as they stand. This article reports each attribution from the book that makes it and does not try to settle which report about ad-Dahhak is the earlier or the better.",
+            "bn": "কুরতুবীতে ছবিটা আরও ছড়িয়ে যায়। তিনি দাহহাককে মুজাহিদের সঙ্গে রাখেন পানিকে ইহলীলে ফেরানোর মতে, আবার শিরদাঁড়ায় ফেরানোর মতেও। তারপর তাঁর থেকেই আনেন মানুষকে পানিতে ফিরিয়ে দেওয়া আর জীবনের বয়সগুলোর মধ্য দিয়ে ফিরিয়ে নেওয়ার কথা। কুরতুবীতে ইকরিমাও দুই পক্ষে আছেন, শিরদাঁড়ার মতে আর মৃত্যুর পর জীবনের মতে। উৎসগুলো যেমন আছে, তেমনই রাখা হলো। এই প্রবন্ধ প্রতিটি মত সেই কিতাবের নামেই বলে, যে কিতাব তা জানিয়েছে। দাহহাকের কোন বর্ণনাটা আগের বা বেশি নির্ভরযোগ্য, তার মীমাংসা করতে যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Secrets Fit to Be Tested",
+          "bn": "যাচাইয়ের যোগ্য গোপন কথা"
+        },
+        "p": [
+          {
+            "en": "Read with the commentators, the verse widens rather than narrows. On every reading its subject is Allah's power over what man is made of and what man becomes: the drop held back or sent back, a life run backwards to its beginning, a body raised after death. At-Tabari's choice ties that power to a Day, and the Day to secrets. The surah's call to look at a fluid ends, on his reading, with the person who came from that fluid standing to have his hidden self examined.",
+            "bn": "তাফসীরকারদের সঙ্গে পড়লে আয়াতটি সংকীর্ণ হয় না, বরং আরও প্রশস্ত হয়। যে ব্যাখ্যাই ধরা হোক, বিষয় একটাই: মানুষ যা দিয়ে তৈরি আর মানুষ যা হয়ে ওঠে, তার উপর আল্লাহর ক্ষমতা। ফোঁটাটিকে আটকে রাখা বা ফিরিয়ে দেওয়া, একটা জীবনকে উল্টো পথে তার শুরুতে নিয়ে যাওয়া, মৃত্যুর পর দেহকে আবার ওঠানো। তাবারীর বেছে নেওয়া মত এই ক্ষমতাকে একটি দিনের সঙ্গে বাঁধে, আর সেই দিনকে বাঁধে গোপন বিষয়ের সঙ্গে। তাঁর পাঠে, এক ফোঁটা পানির দিকে তাকানোর ডাক শেষ হয় সেই পানি থেকে আসা মানুষটির ভেতরের সবকিছু যাচাইয়ে।"
+          },
+          {
+            "en": "That gives the reader something to do now. Ma'arif al-Qur'an, on 86:9, counts among the secrets a person's beliefs, thoughts, motives and intentions, and deeds done where no one saw. Belief in the return is then more than an answer to a doubter; it shapes how a person lives with what is hidden. To prepare is to make those private things into what you would not mind having tested: an intention kept sincere, a debt repaid, a wrong put right while there is still time to put it right.",
+            "bn": "এ থেকে পাঠকের জন্য এখনই করার মতো কাজ বেরিয়ে আসে। মাআরিফুল কুরআন ৮৬:৯ আয়াতের আলোচনায় গোপন বিষয়ের মধ্যে গণ্য করে মানুষের আকীদা, চিন্তা, উদ্দেশ্য আর নিয়ত, আর সেই আমলও যা কেউ দেখেনি। তাহলে ফিরে আসায় বিশ্বাস শুধু সংশয়ীকে দেওয়া জবাব নয়। ভেতরের লুকানো জিনিসগুলো নিয়ে কীভাবে বাঁচব, তাও এটাই ঠিক করে দেয়। প্রস্তুতি মানে সেই একান্ত বিষয়গুলোকে এমন করে তোলা, যা যাচাই হলেও আপত্তি থাকবে না। নিয়তটা খাঁটি রাখা, ঋণটা শোধ করা, আর সময় থাকতেই কোনো অন্যায়ের প্রতিকার করে নেওয়া।"
+          }
+        ]
+      }
+    ]
+  },
   "86:11": {
     "sections": [
       {
