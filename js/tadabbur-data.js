@@ -57381,6 +57381,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah spreads the clouds, the rain and the record alike. Let ground revived after rain remind you that He will raise you, and live so that what is spread of yours is good.",
     "lessonBn": "মেঘ, বৃষ্টি আর আমলনামা, সবই আল্লাহ ছড়িয়ে দেন। বৃষ্টির পর জীবিত হয়ে ওঠা মাটি আপনাকে মনে করিয়ে দিক যে তিনি আপনাকেও আবার ওঠাবেন। আর এমনভাবে বাঁচুন, যাতে আপনার যা কিছু খুলে মেলে ধরা হবে তা ভালো হয়।"
+  },
+  "78:33": {
+    "reflectionEn": "After the gardens and the vines, the reward of the God-fearing names its company in two Arabic words: kawa'ib atraban, young women in the fullness of youth, all of one age. The commentators keep their glosses short and plain: young, level in their years, and, as one adds, the kind of companions who live at ease with each other. The verse names no noun, and they supply one: wives, or the hur. What stays with me is the setting. These gifts are listed for those who feared their Lord, in a Garden where, two verses later, no idle word or lie is heard. So I ask what I am doing now with the trust of my eyes, my words and my home.",
+    "reflectionBn": "বাগান আর আঙুরলতার পর মুত্তাকীদের পুরস্কারের তালিকায় আসে সঙ্গিনীদের কথা, আরবিতে মাত্র দুটি শব্দে: কাওয়াইবা আতরাবা। পূর্ণ যৌবনের তরুণী, সবাই একই বয়সের। তাফসীরকারেরা ব্যাখ্যা দেন সংক্ষেপে, সাদামাটা ভাষায়: তরুণী, বয়সে সমান। একজন আরও যোগ করেন, সমবয়সীরা সাধারণত একে অন্যের সঙ্গে মিলেমিশে থাকে। আয়াতে কোনো বিশেষ্য নেই, তাঁরা নিজেরাই তা বসিয়ে দেন: স্ত্রী, কিংবা হূর। আমার মনে যা গেঁথে থাকে, তা হলো প্রেক্ষাপট। এসব উপহার তাদের জন্য, যারা রবকে ভয় করেছে। আর এমন এক জান্নাতে, যেখানে দুই আয়াত পরেই বলা হয়, কোনো অসার কথা বা মিথ্যা কানে আসবে না। তাই নিজেকে জিজ্ঞেস করি: আমার চোখ, আমার কথা আর আমার ঘরের আমানত নিয়ে আমি এখন কী করছি?",
+    "pointsEn": [
+      "This reward is promised to the God-fearing. Which part of my day would change if I lived it with that promise in view?",
+      "Do I read the Qur'an's descriptions of the Garden's gifts with the same seriousness I give its warnings?",
+      "The commentators kept their words on this verse few and plain. Do I speak of such matters with the same restraint?",
+      "Companions of one age who live at ease together: what in my own friendships and home is spoiling that ease now?",
+      "When I ask Allah for the Garden, what do I picture first, and is His pleasure in that picture?"
+    ],
+    "pointsBn": [
+      "এ পুরস্কারের ওয়াদা মুত্তাকীদের জন্য। সে ওয়াদা চোখের সামনে রেখে দিন কাটালে আমার দিনের কোন অংশটা বদলে যেত?",
+      "কুরআনে জান্নাতের নিয়ামতের বর্ণনা কি আমি ততটাই গুরুত্ব দিয়ে পড়ি, যতটা গুরুত্ব দিই তার সতর্কবাণীকে?",
+      "এ আয়াতের ব্যাখ্যায় তাফসীরকারেরা কথা বলেছেন অল্প, সাদামাটা ভাষায়। এমন বিষয়ে কথা বলতে গিয়ে আমি কি সেই সংযম রাখি?",
+      "সমবয়সী সঙ্গী, যারা একসঙ্গে স্বস্তিতে থাকে: আমার বন্ধুত্বে আর ঘরে এখন কোন জিনিসটা সেই স্বস্তি নষ্ট করছে?",
+      "আল্লাহর কাছে জান্নাত চাওয়ার সময় আমার মনে প্রথম কোন ছবিটা ভাসে? সে ছবিতে কি তাঁর সন্তুষ্টির জায়গা আছে?"
+    ],
+    "lessonEn": "The Garden's gifts, companions included, are promised to those who fear their Lord. Keep your eyes, words and home clean now, and leave the details of the reward to Allah's generosity.",
+    "lessonBn": "সঙ্গিনীসহ জান্নাতের সব নিয়ামতের ওয়াদা তাদের জন্য, যারা রবকে ভয় করে। চোখ, কথা আর ঘর এখনই পবিত্র রাখুন, আর পুরস্কারের খুঁটিনাটি ছেড়ে দিন আল্লাহর দানশীলতার উপর।"
   }
 };
 

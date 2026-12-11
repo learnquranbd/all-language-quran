@@ -2211,6 +2211,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "78:33": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Words After the Vines",
+          "bn": "আঙুরলতার পরে দুটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Wa-kawa'iba atraban: and young women in the fullness of youth, all of one age. In Arabic the verse is two words, the second of three two-word verses that spell out the reward once 78:31 has announced it: for the God-fearing there is mafaz, a winning. Gardens and grapevines came in 78:32, which is read on its own page, and a brimming cup, dihaq, follows in 78:34. Each item is joined to the last by 'and', so the companions named here belong to the same promise as the gardens and the cup, and are given to the same people.",
+            "bn": "ওয়া কাওয়াইবা আতরাবা: আর পূর্ণ যৌবনের তরুণী, সবাই একই বয়সের। আরবিতে আয়াতটি মাত্র দুটি শব্দ। ৭৮:৩১ আয়াত ঘোষণা দেয়, মুত্তাকীদের জন্য আছে মাফায, অর্থাৎ সাফল্য। এরপর দুই শব্দের তিনটি আয়াত সেই পুরস্কারের খুঁটিনাটি জানায়, আর এটি তার দ্বিতীয়টি। বাগান ও আঙুরলতার কথা এসেছে ৭৮:৩২ আয়াতে, যার আলোচনা আলাদা পাতায়। কানায় কানায় ভরা পানপাত্র, দিহাক, আসে ৭৮:৩৪ আয়াতে। প্রতিটি জিনিস আগেরটির সঙ্গে 'আর' দিয়ে জোড়া। তাই এখানে যে সঙ্গিনীদের কথা, তারা বাগান আর পানপাত্রের মতো একই ওয়াদার অংশ, আর একই মানুষদের জন্য।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an marks the hinge in the passage: thus far the punishment of the disbelievers was depicted, and from here the reward and blessings of the righteous believers are depicted. Al-Muyassar retells the whole stretch in a few lines. Those who fear their Lord and do righteous deeds have a winning, by entering the Garden. They have great orchards and grapes, wives young in age, of full youth and level in a single age, and a cup filled with wine. The description begins, in both, with the people who receive it.",
+            "bn": "মাআরিফুল কুরআন এখানে বাঁকটা চিনিয়ে দেয়: এ পর্যন্ত কাফিরদের শাস্তির ছবি আঁকা হয়েছে, এখান থেকে নেককার মুমিনদের পুরস্কার আর নিয়ামতের ছবি। মুয়াসসার পুরো অংশটা কয়েক লাইনে নিজের ভাষায় বলে দেয়। যারা রবকে ভয় করে আর নেক আমল করে, জান্নাতে প্রবেশের মধ্য দিয়ে তাদের সাফল্য। তাদের জন্য আছে বিশাল বাগান আর আঙুর। আছে অল্প বয়সী স্ত্রী, পূর্ণ যৌবনা, একই বয়সে সমান। আর আছে শরাবে ভরা পানপাত্র। দুজনের বর্ণনাই শুরু হয় তাদের দিয়ে, যারা এসব পাবে।"
+          },
+          {
+            "en": "Qatada reads the list the same way. In one of at-Tabari's reports he notes that the passage then describes what is in the Garden, and quotes the two verses together: hada'iqa wa-a'naban, wa-kawa'iba atraban. Then he explains: by that is meant the women, atrab, of a single age. For him the companions belong to one picture with the orchards and the vines, not to a separate subject. This article reads the verse that way too: as one line in a list of gifts, kept where the surah sets it.",
+            "bn": "কাতাদাও তালিকাটা এভাবেই পড়েন। তাবারীর এক বর্ণনায় তিনি বলেন, এরপর জান্নাতে যা আছে তার বর্ণনা এসেছে, আর দুটি আয়াত একসঙ্গে পড়েন: হাদাইকা ওয়া আ'নাবা, ওয়া কাওয়াইবা আতরাবা। তারপর ব্যাখ্যা দেন: এর দ্বারা বোঝানো হয়েছে নারীদের, আতরাব, একই বয়সের। তাঁর কাছে সঙ্গিনীরা বাগান আর আঙুরলতার সঙ্গে একই ছবির অংশ, আলাদা কোনো প্রসঙ্গ নয়। এ লেখাও আয়াতটিকে সেভাবেই পড়ে: উপহারের তালিকার একটি লাইন হিসেবে, সূরা যেখানে রেখেছে সেখানেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Noun Each Reader Supplies",
+          "bn": "বিশেষ্যটা বসান ব্যাখ্যাকারেরা"
+        },
+        "p": [
+          {
+            "en": "The verse names no person. Kawa'ib and atrab are both words of description, and the reader is left to see whom they describe. The commentators supply the missing noun, and not all of them supply the same one. Ibn Kathir, in Arabic, opens with it: that is, and hur who are kawa'ib. Al-Muyassar writes zawjat, wives, young in age. As-Sa'di also says wives, with a phrase of his own: wives matching what souls seek. Al-Baghawi uses jawari, young women. In at-Tabari's reports, Qatada and Ibn 'Abbas both say simply al-nisa', the women.",
+            "bn": "আয়াতে কোনো মানুষের নাম নেই। কাওয়াইব আর আতরাব, দুটিই গুণ বোঝানোর শব্দ। কাদের গুণ, তা পাঠককেই বুঝে নিতে হয়। তাফসীরকারেরা অনুপস্থিত বিশেষ্যটা বসিয়ে দেন, তবে সবাই একই শব্দ বসান না। ইবন কাসীর আরবি তাফসীরের শুরুতেই লেখেন: অর্থাৎ, আর এমন হূর, যারা কাওয়াইব। মুয়াসসার লেখে যাওজাত, স্ত্রী, অল্প বয়সী। সা'দীও বলেন স্ত্রী, সঙ্গে নিজের একটি কথা জুড়ে: মনের চাওয়ার সঙ্গে মিলে যাওয়া স্ত্রী। বাগাভী ব্যবহার করেন জাওয়ারী, তরুণী। তাবারীর বর্ণনাগুলোতে কাতাদা আর ইবন আব্বাস (রাঃ) দুজনেই বলেন শুধু আন-নিসা, নারীরা।"
+          },
+          {
+            "en": "Whether the women of the Garden are the hur created there, or the believing women of this world made new, is a question taken up with 56:35, and it is not reopened here. The point for this verse is narrower. Every source reads the two words as companions given as part of the reward, and none of the texts consulted dwells on them beyond what the words mean. Al-Baghawi gives the verse about a dozen Arabic words; al-Qurtubi, a few lines on vocabulary. That brevity is itself a lesson in how such things are spoken of.",
+            "bn": "জান্নাতের নারীরা কি সেখানেই সৃষ্ট হূর, নাকি এ দুনিয়ার মুমিন নারী, যাদের নতুন করে গড়া হবে? এ প্রশ্নের আলোচনা ৫৬:৩৫ আয়াতে, এখানে তা আবার খোলা হচ্ছে না। এ আয়াতের কথা আরও সরু। সব উৎসই শব্দ দুটিকে পড়ে পুরস্কারের অংশ হিসেবে দেওয়া সঙ্গিনী বলে। আর যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই শব্দের অর্থের বাইরে এদের নিয়ে কথা বাড়ায়নি। বাগাভী পুরো আয়াতের জন্য খরচ করেন মোটে এক ডজনের মতো আরবি শব্দ। কুরতুবী লেখেন শব্দভান্ডার নিয়ে কয়েক লাইন। এমন বিষয়ে কীভাবে কথা বলতে হয়, এই সংক্ষেপই তার একটা শিক্ষা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Many Chains, One Meaning",
+          "bn": "এক ব্যাখ্যা, বহু সূত্র"
+        },
+        "p": [
+          {
+            "en": "On kawa'ib the early authorities speak with one voice. At-Tabari gives his own reading first, nawahid in a single age, and says the people of interpretation said the like. Then he lists them: Ibn 'Abbas, through 'Ali ibn Abi Talha, nawahid; Qatada, nawahid of one age; Ibn Jurayj, al-kawa'ib are al-nawahid. Ibn Kathir has the same gloss from Ibn 'Abbas, Mujahid and more than one other. Nawahid is the word for girls who have reached the first fullness of womanhood, and every gloss stays inside that one meaning: young, and newly mature.",
+            "bn": "কাওয়াইব শব্দের অর্থে প্রথম যুগের ব্যাখ্যাকারেরা এক সুরে কথা বলেন। তাবারী আগে নিজের ব্যাখ্যা দেন: নাওয়াহিদ, একই বয়সের। তারপর বলেন, তাফসীরবিদেরাও এমনটাই বলেছেন, আর তাঁদের নাম একে একে আনেন। আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) বলেন নাওয়াহিদ। কাতাদা বলেন, একই বয়সের নাওয়াহিদ। ইবন জুরাইজ বলেন, কাওয়াইব মানে নাওয়াহিদ। ইবন কাসীর একই ব্যাখ্যা আনেন ইবন আব্বাস (রাঃ), মুজাহিদ ও আরও অনেকের কাছ থেকে। নাওয়াহিদ বলা হয় সেই মেয়েদের, যারা সবে নারীত্বের পূর্ণতায় পৌঁছেছে। প্রতিটি ব্যাখ্যা এই এক অর্থের ভেতরেই থাকে: তরুণী, সদ্য পরিণত।"
+          },
+          {
+            "en": "Al-Qurtubi works on the word itself. Kawa'ib is the plural of ka'ib, and ka'ib is al-nahid; he gives the verb in two forms, ka'abat and ka''abat, and sets it beside its synonym, nahadat. Al-Baghawi says the same: young women, nawahid, singular ka'ib. Ibn Zayd, in at-Tabari, defines the word through its verb, as the one whose bosom has rounded, and that is as far as this article goes into the physical sense. As-Sa'di gives the cause instead of more detail: the word comes from their youth, their strength and their freshness.",
+            "bn": "কুরতুবী কাজ করেন শব্দটা নিয়েই। কাওয়াইব হলো কা'ইবের বহুবচন, আর কা'ইব মানে নাহিদ। তিনি ক্রিয়াটির দুটি রূপ দেন, কাআবাত আর তাশদীদযুক্ত কাঅআবাত। পাশে রাখেন সমার্থক ক্রিয়া নাহাদাত। বাগাভীও একই কথা বলেন: তরুণী, নাওয়াহিদ, একবচনে কা'ইব। তাবারীর বর্ণনায় ইবন যায়দ শব্দটির সংজ্ঞা দেন ক্রিয়া দিয়ে: যার বক্ষ পূর্ণতা পেয়েছে। শারীরিক অর্থে এ লেখা এর বেশি যাবে না। সা'দী বাড়তি খুঁটিনাটির বদলে কারণটা বলেন: এ গুণ আসে তাদের যৌবন, শক্তি আর সজীবতা থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Comparison and a Poet",
+          "bn": "এক উপমা, এক কবি"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi brings two more witnesses. The first is ad-Dahhak, who reads the verse through a comparison: ka-kawa'ib al-'adhara, like the kawa'ib among virgins. The second is a line of poetry by Qays ibn 'Asim, which al-Qurtubi introduces with the words 'and from it', that is, as an instance of the word in the Arabs' own speech. In the line, a ka'ib is described as a young woman who has not known what hardship is. Al-Qurtubi quotes it for the sense of the word and draws no further lesson from it.",
+            "bn": "কুরতুবী আরও দুজন সাক্ষী আনেন। প্রথমজন দাহহাক, যিনি আয়াতটি পড়েন একটি উপমার ভেতর দিয়ে: কা-কাওয়াইবিল আযারা, কুমারীদের মধ্যে যারা কাওয়াইব, তাদের মতো। দ্বিতীয়টি কায়স ইবন আসিমের একটি কবিতার চরণ। কুরতুবী সেটি আনেন 'এ থেকেই' কথাটি দিয়ে, অর্থাৎ আরবদের নিজেদের ভাষায় শব্দটির ব্যবহারের নমুনা হিসেবে। চরণটিতে কা'ইব বলা হয়েছে এমন তরুণীকে, যে কষ্ট কী জিনিস তা জানেনি। কুরতুবী শব্দের অর্থ দেখাতেই চরণটি উদ্ধৃত করেন, এ থেকে আর কোনো শিক্ষা টানেন না।"
+          },
+          {
+            "en": "The poet's phrase, one who has not known hardship, sits easily beside a Garden that Ibn Kathir, two verses on, calls free of every shortcoming, though the link is drawn here and not by al-Qurtubi. Ibn Kathir joins the word to others: they are abkar, virgins, and 'urub, and atrab, of one age, and he says the explanation was already given in Surat al-Waqi'ah. That discussion ships with 56:37 and is not repeated. What matters for this verse is the plain ground on which all these readers meet: the word describes youth in its fullness.",
+            "bn": "কবির কথাটি, যে কষ্ট কী জানেনি, সহজেই মিলে যায় এমন এক জান্নাতের সঙ্গে, যার সম্পর্কে ইবন কাসীর দুই আয়াত পরে বলেন, সেখানের সবকিছু সব ঘাটতি থেকে মুক্ত। তবে এ যোগসূত্র এখানে টানা হলো, কুরতুবী নিজে টানেননি। ইবন কাসীর শব্দটির সঙ্গে আরও কয়েকটি শব্দ জুড়ে দেন: তারা আবকার, কুমারী, তারা উরুব, তারা আতরাব, একই বয়সের। তিনি বলেন, এর ব্যাখ্যা আগেই সূরা ওয়াকিয়ায় দেওয়া হয়েছে। সে আলোচনা আছে ৫৬:৩৭ আয়াতের লেখায়, এখানে পুনরাবৃত্তি করা হচ্ছে না। এ আয়াতের জন্য জরুরি হলো সেই সাদামাটা জায়গাটা, যেখানে এই সব ব্যাখ্যাকার এক হন: শব্দটি পূর্ণ যৌবনের বর্ণনা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Level Ones and Agemates",
+          "bn": "সমান যারা, সমবয়সী যারা"
+        },
+        "p": [
+          {
+            "en": "The second word, atrab, is glossed in two ways that come to the same thing. Ibn 'Abbas, through 'Ali ibn Abi Talha, says mustawiyat, the level ones, and through a second chain in at-Tabari, the women who are level. Qatada says of one age. Al-Baghawi joins the two: level in age. Al-Qurtubi calls them aqran in age, peers, gives the singular as tirb, and refers back to Surat al-Waqi'ah. Al-Muyassar puts youth first: wives young in age, level in a single age. Each of these glosses measures years and nothing else.",
+            "bn": "দ্বিতীয় শব্দ আতরাবের ব্যাখ্যা আসে দুই ভাবে, তবে দুটোর অর্থ একই জায়গায় গিয়ে মেলে। আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) বলেন মুস্তাওয়িয়াত, যারা সমান। তাবারীর আরেক সূত্রে তাঁর কথা: সমান নারীরা। কাতাদা বলেন, একই বয়সের। বাগাভী দুটোকে এক করেন: বয়সে সমান। কুরতুবী বলেন বয়সে আকরান, সমকক্ষ। একবচন দেন তিরব, আর পাঠককে ফিরিয়ে দেন সূরা ওয়াকিয়ার আলোচনায়। মুয়াসসার আগে রাখে যৌবনকে: অল্প বয়সী স্ত্রী, একই বয়সে সমান। এসব ব্যাখ্যার প্রতিটি মাপে কেবল বয়স, আর কিছু নয়।"
+          },
+          {
+            "en": "Two of at-Tabari's reports reach for another word. Ibn Zayd explains atrab first as level ones, then gives the everyday idiom behind it: so-and-so is the tirb of so-and-so. Then he puts it in a single word, al-lidat. Mujahid, in a report that reaches at-Tabari through Ibn Jurayj, gives only that word for the whole phrase: lidat, agemates. The idiom shows the word at home in ordinary speech, said of two women who are the same age. The longer discussion of atrab, with the number of years some sources name, belongs to 56:37.",
+            "bn": "তাবারীর দুটি বর্ণনা আরেকটি শব্দের আশ্রয় নেয়। ইবন যায়দ প্রথমে আতরাবের অর্থ বলেন, যারা সমান। তারপর তার পেছনের চলতি বুলিটা দেন: অমুক নারী অমুকের তিরব। শেষে এক শব্দে বলেন, আল-লিদাত। ইবন জুরাইজের সূত্রে তাবারীর কাছে পৌঁছানো এক বর্ণনায় মুজাহিদ পুরো বাক্যাংশের জন্য শুধু এই শব্দটিই দেন: লিদাত, সমবয়সী। বুলিটি দেখায়, শব্দটি সাধারণ মানুষের মুখের কথায় চলত, একই বয়সের দুজন নারীর বেলায়। আতরাবের বিস্তারিত আলোচনা, কিছু উৎস যে বয়সের সংখ্যা বলে তা সহ, আছে ৫৬:৩৭ আয়াতের লেখায়।"
+          },
+          {
+            "en": "The reports also vary in how they take the verse. Ibn 'Abbas through 'Ali ibn Abi Talha, and Ibn Zayd, gloss the two words one at a time: kawa'ib means this, atrab means that. Ibn 'Abbas through the second chain, and Mujahid, gloss the verse as a single phrase: the level women, or simply agemates. Both ways arrive at the same reading. The two words are not two separate gifts but one description: young companions who are equal in their years.",
+            "bn": "বর্ণনাগুলো আয়াতটিকে ধরেও ভিন্ন ভিন্নভাবে। আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) আর ইবন যায়দ শব্দ দুটির ব্যাখ্যা দেন আলাদা আলাদা করে: কাওয়াইব মানে এই, আতরাব মানে ওই। দ্বিতীয় সূত্রে ইবন আব্বাস (রাঃ) আর মুজাহিদ পুরো আয়াতটিকে একটি বাক্যাংশ ধরে ব্যাখ্যা দেন: সমান নারীরা, কিংবা শুধু সমবয়সীরা। দুই পথই পৌঁছায় একই জায়গায়। শব্দ দুটি আলাদা দুটি উপহার নয়, একটিই বর্ণনা: বয়সে সমান তরুণী সঙ্গিনী।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Way Agemates Keep Company",
+          "bn": "সমবয়সীদের মেলামেশার ধরন"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di adds a sentence that none of the other texts consulted gives. Atrab, he says, are those of one close age, and it is the habit of agemates to be friendly with one another and to keep one another's company: muta'allifat, muta'ashirat. He then names an age, a number discussed with 56:37, and calls it the most balanced age of youth. His observation is drawn from ordinary life, where people of the same age find each other's company easy. Read his way, the word speaks of ease among them as well as youth.",
+            "bn": "সা'দী এমন একটি বাক্য যোগ করেন, যা দেখা অন্য কোনো তাফসীরে নেই। তাঁর ভাষায় আতরাব হলো কাছাকাছি একই বয়সের যারা। আর সমবয়সীদের স্বভাবই হলো একে অন্যের সঙ্গে মিলেমিশে থাকা, একসঙ্গে সময় কাটানো: মুতাআল্লিফাত, মুতাআশিরাত। এরপর তিনি একটি বয়সের কথা বলেন, যে সংখ্যার আলোচনা ৫৬:৩৭ আয়াতে আছে, আর সেটিকে বলেন যৌবনের সবচেয়ে ভারসাম্যপূর্ণ বয়স। তাঁর পর্যবেক্ষণটা নেওয়া রোজকার জীবন থেকে। একই বয়সের মানুষ একে অন্যের সঙ্গে সহজে মেশে। তাঁর মতো করে পড়লে শব্দটি শুধু যৌবনের নয়, তাদের মধ্যকার স্বস্তিরও কথা বলে।"
+          },
+          {
+            "en": "This is as-Sa'di's reading of a word, and it is reported as his. It sits beside what he says of the companions in general, that they are wives matching what souls seek. The passage then closes, in 78:35, on hearing no idle talk and no lie there, a verse with its own page. Taken together, the description is of a company in which nothing grates. Nothing in it describes, ranks or measures any woman living now, and no one should use it to; the sources describe the Garden, and only the Garden.",
+            "bn": "এটি একটি শব্দের ব্যাপারে সা'দীর ব্যাখ্যা, আর তাঁর ব্যাখ্যা হিসেবেই এখানে আনা হলো। সঙ্গিনীদের সম্পর্কে তাঁর সাধারণ কথাটির পাশে এটি বসে: তারা মনের চাওয়ার সঙ্গে মিলে যাওয়া স্ত্রী। এরপর ৭৮:৩৫ আয়াতে অংশটি শেষ হয় এ কথায় যে সেখানে কোনো অসার কথা বা মিথ্যা কানে আসবে না। সে আয়াতের আলোচনা আলাদা পাতায়। সব মিলিয়ে ছবিটা এমন এক সঙ্গের, যেখানে কোনো কিছু খোঁচা দেয় না। এর কিছুই আজকের কোনো নারীর বর্ণনা নয়। কোনো নারীকে মাপার বা ছোট-বড় করার কাজে একে ব্যবহার করাও চলে না। উৎসগুলো বর্ণনা দেয় শুধু জান্নাতের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Report Named, Not Quoted",
+          "bn": "নাম নেওয়া বর্ণনা, উদ্ধৃতি নয়"
+        },
+        "p": [
+          {
+            "en": "None of the eight tafsir texts consulted attaches a sound hadith to this verse, and none gives an occasion of revelation; the verse's setting is its place in the list. Ibn Kathir, in Arabic, brings one report through Ibn Abi Hatim, from Abu Umama, raised to the Prophet ﷺ, on the people of the Garden and a passing cloud. Its chain runs through al-Qasim ibn Abi l-Qasim ad-Dimashqi, and the text consulted gives it no grading. The abridged English leaves it out. It is named here, not quoted, and nothing in this article rests on it.",
+            "bn": "যে আটটি তাফসীর দেখা হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে কোনো সহীহ হাদিস জোড়েনি। শানে নুযূলও কেউ বলেননি। তালিকার ভেতরে আয়াতটির অবস্থানই তার প্রেক্ষাপট। ইবন কাসীর আরবি তাফসীরে ইবন আবী হাতিমের সূত্রে আবূ উমামা (রাঃ) থেকে নবী ﷺ পর্যন্ত পৌঁছানো একটি বর্ণনা আনেন। বিষয়: জান্নাতবাসী আর তাদের উপর দিয়ে বয়ে যাওয়া এক মেঘ। এর সনদ গেছে কাসিম ইবন আবিল কাসিম দিমাশকীর মধ্য দিয়ে, আর দেখা পাঠে এর কোনো মান বলা নেই। সংক্ষিপ্ত ইংরেজি সংস্করণে বর্ণনাটি নেই। তাই এখানে শুধু এর নাম নেওয়া হলো, উদ্ধৃতি নয়। এ লেখার কোনো কথা এর উপর দাঁড়িয়ে নেই।"
+          },
+          {
+            "en": "That leaves the verse to its own words, which is no loss. The Qur'an gives these companions two words and moves straight on to the cup in 78:34. The early authorities, asked what the words mean, answered in a word or two each: nawahid, mustawiyat, lidat. Nobody in at-Tabari's list adds a story or a scene. Their restraint is worth copying. To say plainly what a word means, and then to stop, is a form of respect for the subject and for whoever is listening, at any age, at home or in a lesson.",
+            "bn": "ফলে আয়াতটি থাকে তার নিজের শব্দের হাতে, আর তাতে কোনো ক্ষতি নেই। কুরআন এই সঙ্গিনীদের জন্য দুটি শব্দ খরচ করে, তারপর সোজা চলে যায় ৭৮:৩৪ আয়াতের পানপাত্রে। প্রথম যুগের ব্যাখ্যাকারদের কাছে শব্দ দুটির অর্থ জানতে চাওয়া হলে তাঁরা প্রত্যেকে জবাব দিয়েছেন এক-দুই শব্দে: নাওয়াহিদ, মুস্তাওয়িয়াত, লিদাত। তাবারীর তালিকায় কেউ কোনো কাহিনি বা দৃশ্য জুড়ে দেননি। তাঁদের এ সংযম অনুসরণের যোগ্য। শব্দের অর্থ সোজা ভাষায় বলে থেমে যাওয়া, বিষয়টির প্রতি এবং যে শুনছে তার প্রতি সম্মান। শ্রোতা যে বয়সেরই হোক, ঘরে হোক বা দরসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fear First, Then the Gift",
+          "bn": "আগে তাকওয়া, পরে উপহার"
+        },
+        "p": [
+          {
+            "en": "The reward is for al-muttaqin, and al-Muyassar spells out who they are: those who fear their Lord and do righteous deeds. In 78:36 the whole list is then called a recompense from your Lord, a gift made sufficient, and Ibn Kathir in English reads it as given by His favour, a kindness, mercy and gift, sufficient and abundant. So the companions of this verse are not wages a person collects by right. They are part of a gift from the Lord of the heavens and the earth, to people who feared Him while the Garden was unseen.",
+            "bn": "পুরস্কারটা আল-মুত্তাকীনের জন্য, আর মুয়াসসার খুলে বলে তারা কারা: যারা রবকে ভয় করে আর নেক আমল করে। এরপর ৭৮:৩৬ আয়াতে গোটা তালিকাকে বলা হয় তোমার রবের পক্ষ থেকে প্রতিদান, যথেষ্ট পরিমাণ দান। ইবন কাসীরের ইংরেজি সংস্করণ একে পড়ে তাঁর অনুগ্রহে দেওয়া জিনিস হিসেবে: দয়া, রহমত, উপহার, যথেষ্ট ও প্রচুর। তাই এ আয়াতের সঙ্গিনীরা এমন মজুরি নয়, যা কেউ নিজের অধিকারে আদায় করে নেয়। তারা আসমান ও জমিনের রবের দেওয়া উপহারের অংশ, সেই মানুষদের জন্য, যারা জান্নাত না দেখেই তাঁকে ভয় করেছে।"
+          },
+          {
+            "en": "That gives the verse its practical edge. A Muslim who longs for what the Garden holds is pointed back to the condition, not to the details: fear of Allah now, in the eyes, the tongue and the home. The next verse adds the cup, and the verse after that adds clean speech, so the whole picture is of pleasures that carry no harm. The way there runs through keeping today's gaze, words and household within what Allah allows. Ask Him for the Garden, and leave its details where the commentators left them: with Him.",
+            "bn": "এখান থেকেই আয়াতটির বাস্তব শিক্ষা। যে মুসলিম জান্নাতের নিয়ামতের আশা করে, আয়াত তাকে খুঁটিনাটির দিকে নয়, শর্তের দিকে ফিরিয়ে দেয়: এখনই আল্লাহকে ভয় করা, চোখে, জিহ্বায় আর ঘরে। পরের আয়াত যোগ করে পানপাত্র, তার পরেরটি পবিত্র কথা। পুরো ছবিটা তাই এমন আনন্দের, যাতে কোনো ক্ষতি লেগে নেই। সেখানে পৌঁছানোর পথ হলো আজকের দৃষ্টি, কথা আর সংসারকে আল্লাহর অনুমোদিত সীমার ভেতরে রাখা। তাঁর কাছে জান্নাত চান। আর তার খুঁটিনাটি রেখে দিন সেখানেই, যেখানে তাফসীরকারেরা রেখেছেন: তাঁর হাতে।"
+          }
+        ]
+      }
+    ]
+  },
   "78:35": {
     "sections": [
       {
