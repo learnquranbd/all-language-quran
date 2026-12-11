@@ -1319,6 +1319,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "47:18": {
+    "sections": [
+      {
+        "h": {
+          "en": "Waiting on a Single Arrival",
+          "bn": "একটিমাত্র আগমনের অপেক্ষা"
+        },
+        "p": [
+          {
+            "en": "Verse 47:16 shows people who listen to the Prophet ﷺ and, once outside, ask those given knowledge what he said just now; Allah has sealed their hearts. Verse 47:17 sets the other group beside them: those who are guided are given more guidance. Then 47:18 turns back to the first group: fa-hal yanzuruna illa as-sa'a, so are they waiting for anything but the Hour? As-Sa'di glosses the verb as yantazirun, they wait for. The question is not idle. It shuts every other door.",
+            "bn": "৪৭:১৬ আয়াতে কিছু লোক নবী ﷺ-এর কথা শোনে, আর বাইরে এসে জ্ঞানপ্রাপ্তদের জিজ্ঞেস করে, এইমাত্র তিনি কী বললেন? আল্লাহ তাদের অন্তরে মোহর মেরে দিয়েছেন। ৪৭:১৭ আয়াত তাদের পাশে অন্য দলটিকে দাঁড় করায়: যারা হিদায়াত পেয়েছে, তাদের হিদায়াত আরও বাড়িয়ে দেওয়া হয়। এরপর ৪৭:১৮ আবার প্রথম দলের দিকে ফেরে: ফাহাল ইয়ানযুরূনা ইল্লাস সা'আহ, তবে কি তারা কিয়ামত ছাড়া আর কিছুর অপেক্ষায় আছে? সা'দী ক্রিয়াটির ব্যাখ্যা দেন ইয়ানতাযিরূন দিয়ে, অর্থাৎ অপেক্ষা করে। প্রশ্নটা কৌতূহলের নয়। এটা বাকি সব দরজা বন্ধ করে দেয়।"
+          },
+          {
+            "en": "At-Tabari names who is meant: these deniers of Allah's signs, from the people of disbelief and hypocrisy. The Hour is the time when Allah promised His creation to raise them alive from their graves, and an ta'tiyahum baghtatan means that it comes upon them suddenly, without their sensing its approach. Ibn Kathir adds, while they are heedless of it; as-Sa'di, while they do not perceive. Al-Qurtubi calls the sentence a threat to the disbelievers. The Muyassar adds the sting: its signs have appeared, and they have drawn no benefit from them.",
+            "bn": "কাদের কথা বলা হচ্ছে, তাবারী তা স্পষ্ট করেন: কুফর ও নিফাকের দলভুক্ত, আল্লাহর আয়াতকে মিথ্যা বলা এই লোকেরা। কিয়ামত সেই সময়, যখন আল্লাহ তাঁর সৃষ্টিকে কবর থেকে জীবিত করে ওঠানোর ওয়াদা দিয়েছেন। আন তা'তিয়াহুম বাগতাতান মানে, তা তাদের উপর আচমকা এসে পড়বে, আসার টেরও তারা পাবে না। ইবন কাসীর যোগ করেন, তারা তখন তা থেকে গাফিল। সা'দী বলেন, তারা বুঝতেও পারবে না। কুরতুবীর মতে বাক্যটি কাফিরদের প্রতি এক হুমকি। মুয়াসসার আসল খোঁচাটা যোগ করে: আলামত তো প্রকাশ পেয়েই গেছে, অথচ তারা তা থেকে কোনো ফায়দা নেয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word for Marks and Tokens",
+          "bn": "চিহ্ন ও নিশানার শব্দ"
+        },
+        "p": [
+          {
+            "en": "Fa-qad ja'a ashratuha: and its ashrat have already come. At-Tabari, al-Baghawi and al-Qurtubi give the singular as sharat. Ibn Kathir explains the word as the indications of its nearing; as-Sa'di as its signs that point to its nearness; al-Baghawi and al-Qurtubi as its indications and signs. At-Tabari puts it more fully: the Hour has come to these disbelievers in its proofs and its forerunners.",
+            "bn": "ফাকাদ জা'আ আশরাতুহা: তার আশরাত তো এসেই গেছে। তাবারী, বাগাভী ও কুরতুবী শব্দটির একবচন বলেন শারাত। ইবন কাসীরের ব্যাখ্যায় এর মানে কিয়ামত কাছে আসার আলামত। সা'দীর ভাষায়, তার নিদর্শন যা তার নৈকট্য জানিয়ে দেয়। বাগাভী ও কুরতুবী বলেন, তার আলামত ও নিদর্শন। তাবারী কথাটা আরও খুলে বলেন: কিয়ামত তার প্রমাণ আর পূর্বাভাস নিয়ে এই কাফিরদের কাছে এসে গেছে।"
+          },
+          {
+            "en": "Both at-Tabari and al-Qurtubi reach for poetry. At-Tabari cites a line of Jarir using sharat, then explains that one says ashrata fulanun nafsahu when a man marks himself with a sign, citing Aws ibn Hajar. Al-Qurtubi quotes the same line of Aws and says the root sense is marks, a'lam: the police were called shurat because they gave themselves a mark to be known by, and a condition in a sale is a shart.",
+            "bn": "তাবারী ও কুরতুবী দুজনেই কবিতার আশ্রয় নেন। তাবারী জারীরের একটি পঙক্তি আনেন, যেখানে শারাত শব্দটি আছে। তারপর বলেন, কেউ নিজের গায়ে কোনো চিহ্ন লাগালে আরবরা বলে, আশরাতা ফুলানুন নাফসাহু, আর এর সাক্ষী হিসেবে আওস ইবন হাজারের কবিতা আনেন। কুরতুবীও আওসের একই পঙক্তি উদ্ধৃত করেন। তাঁর মতে শব্দের মূল অর্থ আ'লাম, অর্থাৎ চিহ্ন। পাহারাদার বাহিনীকে শুরাত বলা হয়, কারণ তারা নিজেদের চেনার জন্য একটা চিহ্ন ধারণ করত। কেনাবেচার শর্তকেও তাই শার্ত বলা হয়।"
+          },
+          {
+            "en": "A second sense runs beside the first. Al-Qurtubi gives it under qila, it is said: the ashrat are the Hour's causes that come before its main bulk, which is why the lowest of people are called sharat. So the word can name a mark that announces what is coming, or the first, smaller part of a thing that arrives ahead of the rest. The first sense points to marks, the second to lesser things arriving early. The commentators keep both, and so do we.",
+            "bn": "প্রথম অর্থের পাশাপাশি দ্বিতীয় আরেকটি অর্থও চলে। কুরতুবী তা আনেন 'কীলা', অর্থাৎ 'বলা হয়' বলে: আশরাত মানে কিয়ামতের সেসব কারণ, যা তার মূল অংশের আগে আসে। এ থেকেই সমাজের নিচু স্তরের লোকদের শারাত বলা হয়। তাহলে শব্দটি বোঝাতে পারে এমন চিহ্ন, যা আগাম জানিয়ে দেয় কী আসছে, অথবা কোনো কিছুর সেই প্রথম ছোট অংশ, যা বাকিটার আগে এসে পৌঁছায়। প্রথম অর্থ ইশারা করে চিহ্নের দিকে, দ্বিতীয়টি আগেভাগে আসা ছোট জিনিসের দিকে। তাফসীরকারেরা দুটোই রেখেছেন, আমরাও রাখছি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Messenger Counted Among Them",
+          "bn": "নিদর্শনের মধ্যে এক রাসূল"
+        },
+        "p": [
+          {
+            "en": "Which signs had come? Ibn Kathir answers first with the Prophet ﷺ himself: his sending is among the signs of the Hour, because he is the seal of the messengers, through whom Allah completed the religion and established the proof against all people. He quotes al-Hasan al-Basri, the sending of Muhammad ﷺ is among the signs of the Hour, and adds, it is as he said. Among the Prophet's names he lists al-'Aqib, the one after whom there is no prophet.",
+            "bn": "কোন আলামত এসে গেছে? ইবন কাসীর প্রথম উত্তর দেন স্বয়ং নবী ﷺ-কে দিয়ে। তাঁর প্রেরণই কিয়ামতের আলামতের একটি, কারণ তিনি রাসূলদের শেষজন। তাঁর মাধ্যমে আল্লাহ দ্বীন পূর্ণ করেছেন আর সমগ্র মানুষের উপর প্রমাণ কায়েম করেছেন। তিনি হাসান বসরীর কথা উদ্ধৃত করেন, মুহাম্মাদ ﷺ-এর প্রেরণ কিয়ামতের আলামতের অন্তর্ভুক্ত, এবং যোগ করেন, কথাটা তিনি যেমন বলেছেন তেমনই। নবী ﷺ-এর নামগুলোর মধ্যে তিনি উল্লেখ করেন আল-আকিব, অর্থাৎ যাঁর পরে আর কোনো নবী নেই।"
+          },
+          {
+            "en": "Al-Qurtubi gives the same point a setting: they had read in their books that Muhammad ﷺ is the last of the prophets, so his sending is among the Hour's signs and proofs. He attributes this to ad-Dahhak and al-Hasan. Al-Baghawi states it in a single line: the Prophet ﷺ was among the signs of the Hour. Ma'arif al-Qur'an makes it a starting point: the portents begin with the very coming of the Last of the Prophets, since the closing of prophethood itself announces that the Hour is near.",
+            "bn": "কুরতুবী একই কথাকে একটা প্রেক্ষাপটে বসান: তারা নিজেদের কিতাবে পড়েছিল যে মুহাম্মাদ ﷺ নবীদের মধ্যে শেষজন, তাই তাঁর প্রেরণ কিয়ামতের আলামত ও প্রমাণের অংশ। এ মত তিনি দাহহাক ও হাসানের নামে উল্লেখ করেন। বাগাভী এক লাইনেই বলেন, নবী ﷺ ছিলেন কিয়ামতের আলামতের একটি। মাআরিফুল কুরআন এখান থেকেই গোনা শুরু করে। তার মতে আলামতের সূচনা শেষ নবীর আগমন দিয়েই, কারণ নবুওয়াতের সমাপ্তিই জানিয়ে দেয় যে কিয়ামত কাছে।"
+          },
+          {
+            "en": "Ibn Kathir and al-Baghawi both bring the hadith through al-Bukhari's chain from Sahl ibn Sa'd (RA), which al-Bukhari records (Sahih al-Bukhari 4936): \"I saw Allah's Messenger (ﷺ) pointing with his index and middle fingers, saying. \"The time of my Advent and the Hour are like these two fingers.\"\" Al-Qurtubi gives the same saying from Anas (RA) in Muslim's wording, adding that al-Bukhari, at-Tirmidhi and Ibn Maja record it too; Two fingers side by side: the first notice of the Hour was a man people could see and hear.",
+            "bn": "ইবন কাসীর ও বাগাভী দুজনেই বুখারীর সনদে সাহল ইবন সা'দ (রাঃ)-এর হাদীসটি আনেন। বুখারী তা বর্ণনা করেছেন (সহীহ বুখারী ৪৯৩৬): \"আমি রাসূলুল্লাহ ﷺ-কে দেখেছি, তিনি মধ্যমা আর বৃদ্ধাঙ্গুলির পাশের আঙুলটি দিয়ে এভাবে ইশারা করে বললেন: আমাকে আর কিয়ামতকে পাঠানো হয়েছে এ দুটির মতো।\" (আমাদের অনুবাদ) কুরতুবী একই বাণী আনাস (রাঃ) থেকে মুসলিমের শব্দে আনেন, আর জানান যে বুখারী, তিরমিযী ও ইবন মাজাহও তা বর্ণনা করেছেন। পাশাপাশি দুটি আঙুল। কিয়ামতের প্রথম নোটিশ ছিলেন এমন একজন মানুষ, যাঁকে লোকেরা চোখে দেখেছে, কানে শুনেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Moon, Smoke and Marketplace",
+          "bn": "চাঁদ, ধোঁয়া আর বাজার"
+        },
+        "p": [
+          {
+            "en": "The commentators name other signs too, and they do not agree on a list. Al-Qurtubi relays from al-Hasan again that the signs meant are the splitting of the moon and the smoke. From al-Kalbi he relays a list of a different kind: abundance of wealth and trade, false testimony, the cutting of family ties, few people of honour and many who are base. In at-Tabari, Ibn 'Abbas says only that ashratuha means the signs of the Hour, and Ibn Zayd that its ashrat are its ayat, its signs.",
+            "bn": "তাফসীরকারেরা আরও কিছু আলামতের নাম নেন, তবে তালিকা নিয়ে তাঁরা একমত নন। কুরতুবী আবার হাসান থেকে বর্ণনা করেন, এখানে আলামত বলতে চাঁদ দ্বিখণ্ডিত হওয়া আর ধোঁয়া বোঝানো হয়েছে। কালবী থেকে তিনি আনেন ভিন্ন ধরনের এক তালিকা: সম্পদ ও ব্যবসার প্রাচুর্য, মিথ্যা সাক্ষ্য, আত্মীয়তার বন্ধন ছিন্ন করা, সম্মানিত মানুষের সংখ্যা কমে যাওয়া আর হীন লোকের সংখ্যা বেড়ে যাওয়া। তাবারীতে ইবন আব্বাস (রাঃ) শুধু বলেন, আশরাতুহা মানে কিয়ামতের আলামত। ইবন যায়দ বলেন, তার আশরাত মানে তার আয়াত, অর্থাৎ নিদর্শন।"
+          },
+          {
+            "en": "Qatada, in at-Tabari, reads the opening of the verse as nearness: the Hour has drawn close, and so has the time when Allah finishes with His servants. Ibn Kathir sets the verse among others that speak of the Hour as near and cites 53:56 and 53:57, 54:1, 16:1 and 21:1. Ma'arif al-Qur'an takes 54:1, where the moon's splitting comes with the nearing of the Hour, as a sign that appeared while the Qur'an was being revealed. The verse itself names no single sign, and the lists remain the commentators' own.",
+            "bn": "তাবারীর বর্ণনায় কাতাদা আয়াতের শুরুটাকে নৈকট্যের অর্থে পড়েন: কিয়ামত কাছে এসে গেছে, আর বান্দাদের হিসাব চুকিয়ে ফেলার সময়ও আল্লাহর কাছে ঘনিয়ে এসেছে। ইবন কাসীর আয়াতটিকে সেসব আয়াতের পাশে রাখেন, যেখানে কিয়ামতকে নিকটবর্তী বলা হয়েছে। তিনি উল্লেখ করেন ৫৩:৫৬ ও ৫৩:৫৭, ৫৪:১, ১৬:১ এবং ২১:১। মাআরিফুল কুরআন ৫৪:১ আয়াতের কথা আনে, যেখানে চাঁদ দ্বিখণ্ডিত হওয়ার কথা এসেছে কিয়ামত ঘনিয়ে আসার সঙ্গে। তার মতে এটি এমন এক আলামত, যা কুরআন নাযিলের সময়েই দেখা দিয়েছিল। আয়াত নিজে কোনো একটি আলামতের নাম নেয় না। তালিকাগুলো তাফসীরকারদেরই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asked When, Answered What",
+          "bn": "প্রশ্ন কখন, উত্তর কী"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi brings two narrations on this verse through al-Bukhari's own chain. In the first, Anas (RA) reports the Prophet ﷺ naming among the signs that knowledge is lifted and ignorance spreads, with fornication and wine-drinking widespread and women far outnumbering men; al-Bukhari records it (5231). In the second, from Abu Hurayra (RA), a Bedouin interrupts the Prophet ﷺ in a gathering to ask when the Hour will be. He finishes what he was saying, then asks where the questioner is.",
+            "bn": "এ আয়াতে বাগাভী বুখারীর নিজস্ব সনদে দুটি বর্ণনা আনেন। প্রথমটিতে আনাস (রাঃ) জানান, নবী ﷺ আলামতের মধ্যে গুনেছেন ইলম উঠিয়ে নেওয়া আর অজ্ঞতা ছড়িয়ে পড়া, সঙ্গে ব্যভিচার ও মদপান বেড়ে যাওয়া আর পুরুষের তুলনায় নারীর সংখ্যা অনেক বেশি হয়ে যাওয়া। বুখারী তা বর্ণনা করেছেন (৫২৩১)। দ্বিতীয়টি আবু হুরায়রা (রাঃ) থেকে। এক মজলিসে নবী ﷺ কথা বলছিলেন, এমন সময় এক বেদুইন জিজ্ঞেস করে, কিয়ামত কবে? নবী ﷺ নিজের কথা শেষ করেন, তারপর জানতে চান, প্রশ্নকারী কোথায়।"
+          },
+          {
+            "en": "Al-Bukhari also records the answer on its own, from the same chain (Sahih al-Bukhari 6496): \"When honesty is lost, then wait for the Hour.\" It was asked, \"How will honesty be lost, O Allah's Messenger (ﷺ)?\" He said, \"When authority is given to those who do not deserve it, then wait for the Hour.\" The Bedouin asked for a date. He was given a test. The answer moves the question from when the Hour will come to what has been placed in my hands, and whether I am keeping it.",
+            "bn": "উত্তরটুকু বুখারী একই সনদে আলাদাভাবেও বর্ণনা করেছেন (সহীহ বুখারী ৬৪৯৬): \"যখন আমানত নষ্ট করা হবে, তখন কিয়ামতের অপেক্ষা করো।\" জিজ্ঞেস করা হলো, হে আল্লাহর রাসূল, তা নষ্ট হবে কীভাবে? তিনি বললেন, \"যখন দায়িত্ব অযোগ্য লোকের হাতে সোপর্দ করা হবে, তখন কিয়ামতের অপেক্ষা করো।\" (আমাদের অনুবাদ) বেদুইন চেয়েছিল একটা তারিখ। পেল একটা পরীক্ষা। উত্তরটা প্রশ্নকে সরিয়ে আনে 'কিয়ামত কবে' থেকে 'আমার হাতে কী তুলে দেওয়া হয়েছে, আর আমি তা রক্ষা করছি কি না' সেই দিকে।"
+          },
+          {
+            "en": "Two other reports are mentioned here only. Al-Baghawi opens the verse with a narration from Abu Hurayra (RA) on what a person waits for in this world; its chain runs through an unnamed man who heard al-Maqburi, with no grading given. Ma'arif al-Qur'an cites a long list from at-Tirmidhi of corruptions that come before calamities; at-Tirmidhi himself calls it gharib, known only through that route. Neither is quoted, and nothing here is built on either.",
+            "bn": "আরও দুটি বর্ণনার কথা এখানে শুধু উল্লেখ করা হলো। বাগাভী আয়াতের শুরুতে আবু হুরায়রা (রাঃ) থেকে একটি বর্ণনা আনেন, দুনিয়াতে মানুষ কিসের অপেক্ষা করে সে বিষয়ে। এর সনদে এমন এক ব্যক্তি আছে, যার নাম নেই, যে মাকবুরী থেকে শুনেছে, আর কোনো মানও উল্লেখ নেই। মাআরিফুল কুরআন তিরমিযী থেকে একটি দীর্ঘ তালিকা আনে, বিপর্যয়ের আগে কী কী নষ্টামি দেখা দেবে তা নিয়ে। তিরমিযী নিজেই একে গারীব বলেছেন, ওই সূত্র ছাড়া যা জানা যায় না। এ দুটির কোনোটিই উদ্ধৃত করা হয়নি, কোনোটির উপর কিছু দাঁড় করানোও হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Sentence or Two",
+          "bn": "এক বাক্য, নাকি দুই"
+        },
+        "p": [
+          {
+            "en": "At-Tabari explains that an in illa an ta'tiyahum stands in place of the Hour: they wait for nothing but the Hour, that is, for its coming upon them suddenly. He gives the opened an with ta'tiyahum as the reading of the people of Kufa. Al-Qurtubi calls it a substitution of inclusion, like an tata'uhum in 48:25. Read this way, the verse is one sentence: their waiting has one object, and it will arrive unannounced.",
+            "bn": "তাবারী বলেন, ইল্লা আন তা'তিয়াহুম-এর 'আন' কিয়ামতের স্থলাভিষিক্ত। অর্থাৎ তারা কিয়ামত ছাড়া কিছুর অপেক্ষায় নেই, মানে তার আচমকা এসে পড়ার অপেক্ষায়। যবর দিয়ে 'আন' আর তা'তিয়াহুম, এটাকে তিনি কূফাবাসীর কিরাআত বলে উল্লেখ করেন। কুরতুবী একে বলেন বাদালুল ইশতিমাল, যেমন ৪৮:২৫ আয়াতে আন তাতাউহুম। এভাবে পড়লে আয়াতটি একটিই বাক্য: তাদের অপেক্ষার বিষয় একটাই, আর তা আসবে কোনো ঘোষণা ছাড়া।"
+          },
+          {
+            "en": "At-Tabari also relays, through al-Farra', that Abu Ja'far ar-Ru'asi asked Abu 'Amr ibn al-'Ala' about the fa in fa-qad ja'a, and was told it answers a condition: Abu 'Amr read in ta'tihum, if it comes upon them. Al-Farra' found this in some Kufan copies, but none of them read it so. On that reading the question ends at the Hour, and a new sentence begins: if it comes upon them suddenly, its signs have already come. This is a note on language only; the text recited is an ta'tiyahum.",
+            "bn": "তাবারী ফাররার সূত্রে আরও একটি বর্ণনা আনেন। আবু জা'ফর রুআসী আবু আমর ইবনুল আলাকে ফাকাদ জা'আ-এর 'ফা' সম্পর্কে জিজ্ঞেস করেন। আবু আমর বলেন, এটা শর্তের জবাব, কারণ তিনি পড়তেন ইন তা'তিহিম, অর্থাৎ যদি তা তাদের কাছে আসে। কূফার কিছু মুসহাফে ফাররা এমন লেখা পেয়েছিলেন, তবে তাদের কেউ এভাবে পড়েনি। এ পাঠে প্রশ্ন শেষ হয় কিয়ামতে গিয়ে, তারপর নতুন বাক্য: যদি তা আচমকা এসে পড়ে, তবে তার আলামত তো এসেই গেছে। এটা কেবল ভাষাগত টীকা। তিলাওয়াত করা হয় আন তা'তিয়াহুম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Remembering After Time Runs Out",
+          "bn": "সময় ফুরোনোর পরের স্মরণ"
+        },
+        "p": [
+          {
+            "en": "Fa-anna lahum idha ja'at-hum dhikrahum: so how will they have their remembrance when it comes upon them? At-Tabari explains: from what direction could these deniers recall the obedience to Allah they wasted and neglected, once the Hour has come? It is no time in which remembering and regret avail, for it is a time of recompense, not of seeking to make amends or of doing deeds. Qatada, in at-Tabari, says: how could they remember or repent then?",
+            "bn": "ফাআন্না লাহুম ইযা জা'আতহুম যিকরাহুম: তা এসে পড়লে তাদের উপদেশ গ্রহণ কোথা থেকে হবে? তাবারী ব্যাখ্যা দেন: কিয়ামত এসে গেলে আল্লাহর যে আনুগত্য তারা নষ্ট করেছে, অবহেলা করেছে, তার স্মরণ এই অস্বীকারকারীদের কোন পথে আসবে? তখন স্মরণ আর অনুশোচনা কাজে লাগার সময় নয়। সেটা প্রতিদানের সময়, মাফ চেয়ে খুশি করার সময় নয়, আমল করার সময়ও নয়। তাবারীর বর্ণনায় কাতাদা বলেন: তখন তারা কীভাবে স্মরণ করবে বা তওবা করবে?"
+          },
+          {
+            "en": "Ibn Kathir reads it the same way: how would remembering benefit the disbelievers when the Resurrection comes upon them, and he cites 89:23 and 34:52. Al-Qurtubi records a second reading, from Ibn Zayd: how will they be saved when the reminder comes to them at the Hour's coming? On the first, there is no room for remembering then; on the second, the reminder does arrive, but it rescues no one. At-Tabari's own report from Ibn Zayd says only that their remembrance will not help them at the Hour.",
+            "bn": "ইবন কাসীরও একই অর্থে পড়েন: কিয়ামত যখন কাফিরদের উপর এসে পড়বে, তখন স্মরণ তাদের কী উপকার করবে? সাক্ষী হিসেবে তিনি আনেন ৮৯:২৩ ও ৩৪:৫২। কুরতুবী ইবন যায়দ থেকে দ্বিতীয় একটি পাঠ আনেন: কিয়ামত আসার মুহূর্তে উপদেশ যখন তাদের কাছে আসবে, তখন তারা বাঁচবে কীভাবে? প্রথম পাঠে তখন স্মরণের কোনো সুযোগই থাকে না। দ্বিতীয় পাঠে উপদেশ ঠিকই আসে, কিন্তু কাউকে উদ্ধার করে না। তাবারীতে ইবন যায়দের যে বর্ণনা আছে, তাতে শুধু এটুকু: কিয়ামতের সময় তাদের স্মরণ তাদের কোনো কাজে আসবে না।"
+          },
+          {
+            "en": "Al-Qurtubi then gives two senses of dhikra itself. They are reminded of what they did, good or evil; or they are called by their names, with good news or with warning. For the second he relays, through al-Mawardi, a narration from Aban from Anas, raised to the Prophet ﷺ, on names and the Day of Resurrection; no grading is given, so nothing is built on it. Either sense leaves the same weight: the reminder comes, but too late to act on.",
+            "bn": "এরপর কুরতুবী যিকরা শব্দেরই দুটি অর্থ দেন। তারা ভালো-মন্দ যা করেছে, তা তাদের মনে করিয়ে দেওয়া হবে। অথবা তাদের নাম ধরে ডাকা হবে, সুসংবাদ বা সতর্কবাণী দিয়ে। দ্বিতীয় অর্থের পক্ষে তিনি মাওয়ার্দীর সূত্রে আবান থেকে, আনাস (রাঃ) থেকে, নবী ﷺ পর্যন্ত পৌঁছানো একটি বর্ণনা আনেন, নাম আর কিয়ামতের দিন বিষয়ে। এর কোনো মান উল্লেখ নেই, তাই এর উপর কিছু দাঁড় করানো হয়নি। যে অর্থই নিন, ভার একই থাকে: উপদেশ আসে, কিন্তু আমল করার সময় পেরিয়ে যাওয়ার পর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Life Has Its Hour",
+          "bn": "প্রত্যেক জীবনের নিজস্ব কিয়ামত"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di draws the verse into each life. When the Hour comes and their terms are cut off, from where will they remember and seek to make amends? That has passed, he says; the time for remembering is gone. They were given lives long enough for anyone who would remember to remember, and the warner came to them. Then he concludes: in this is an urging to prepare before death takes a person by surprise, for a person's death is the rising of his own Hour. Whenever the great Hour comes, death keeps no calendar.",
+            "bn": "সা'দী আয়াতটিকে প্রত্যেকের জীবনে টেনে আনেন। কিয়ামত এসে গেলে আর তাদের আয়ু ফুরিয়ে গেলে, তারা কোথা থেকে স্মরণ করবে, কোথা থেকে মাফ চেয়ে নেবে? তিনি বলেন, সে সুযোগ চলে গেছে, স্মরণের সময় শেষ। তাদের এত দীর্ঘ জীবন দেওয়া হয়েছিল যে স্মরণ করতে চাইলে যে কেউ করতে পারত, আর সতর্ককারীও তাদের কাছে এসেছিলেন। তারপর তিনি টানেন উপসংহার: এতে আছে মৃত্যু আচমকা এসে পড়ার আগেই প্রস্তুতি নেওয়ার তাগিদ, কারণ মানুষের মৃত্যুই তার নিজের কিয়ামত কায়েম হওয়া। বড় কিয়ামত যখনই আসুক, মৃত্যু কোনো ক্যালেন্ডার মেনে আসে না।"
+          },
+          {
+            "en": "This needs saying plainly. At-Tabari names those described as these deniers of Allah's signs, from the people of disbelief and hypocrisy. The verse describes them; it licenses nothing against any living person or community, and gives no warrant to count anyone among them. Nor does it invite anyone to match dates or present-day events to the signs. None of the commentators fetched for this verse fixes a date, and the Prophet ﷺ answered a question about when with a word about trust.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। তাবারী যাদের বর্ণনা দেন, তারা কুফর ও নিফাকের দলভুক্ত সেই লোকেরা, যারা আল্লাহর আয়াতকে মিথ্যা বলত। আয়াত তাদের বর্ণনা দেয়। জীবিত কোনো মানুষ বা কোনো জনগোষ্ঠীর বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না, কাউকে তাদের দলভুক্ত বলে দাগিয়ে দেওয়ার অধিকারও দেয় না। আলামতের সঙ্গে তারিখ বা বর্তমান ঘটনা মিলিয়ে দেখারও দাওয়াত এটা নয়। এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটি কোনো তারিখ বেঁধে দেয়নি। আর নবী ﷺ 'কবে' প্রশ্নের জবাব দিয়েছেন আমানতের কথা দিয়ে।"
+          },
+          {
+            "en": "So the verse turns back on its reader. The listeners of 47:16 heard the Prophet ﷺ and left asking what he had said; 47:17 promises the guided more guidance. A reminder heard today can still be acted on today. The same reminder heard when the Hour arrives, the great Hour or a person's own death, can only be regretted. The verse asks what I am waiting for, and whether I have mistaken the signs already here for a delay I can rely on.",
+            "bn": "তাই আয়াত শেষে পাঠকের দিকেই ফিরে আসে। ৪৭:১৬ আয়াতের শ্রোতারা নবী ﷺ-এর কথা শুনেছিল, তারপর বেরিয়ে গিয়ে জিজ্ঞেস করেছিল তিনি কী বললেন। ৪৭:১৭ আয়াত হিদায়াতপ্রাপ্তদের আরও হিদায়াতের ওয়াদা দেয়। আজ শোনা উপদেশ অনুযায়ী আজই আমল করা যায়। সেই একই উপদেশ যদি শোনা হয় কিয়ামত এসে পড়ার পর, বড় কিয়ামত হোক বা নিজের মৃত্যু, তখন কেবল আফসোসই করা যায়। আয়াত আমাকে জিজ্ঞেস করে, আমি কিসের অপেক্ষায় আছি? আর যে আলামত এসেই গেছে, তাকে কি আমি ভরসা করার মতো অবকাশ ভেবে ভুল করছি?"
+          }
+        ]
+      }
+    ]
+  },
   "47:19-20": {
     "sections": [
       {

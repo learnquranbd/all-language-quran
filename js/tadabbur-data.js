@@ -54109,6 +54109,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not curse the times or treat death as the end: the days are turned by Allah, and this life is not the only one.",
     "lessonBn": "সময়কে গালি দেবেন না, মৃত্যুকেও শেষ ভাববেন না। দিনগুলো আল্লাহই ঘোরান, আর এই জীবনই একমাত্র জীবন নয়।"
+  },
+  "47:18": {
+    "reflectionEn": "Just before this verse, some leave the Prophet's gathering asking what he just said. Now the verse asks what such people are waiting for. Only the Hour, arriving all at once while they are not looking. Yet its signs have already come, and the commentators count the Prophet's own sending among them. Then a question with no good answer: when it arrives, what use will their remembering be? Remembering is not the problem. Remembering too late is. A person's death comes like an Hour of their own, and it rarely sends word first. The verse is no invitation to collect signs, fix dates, or name who will be caught out. It asks what I am putting off until a moment that may leave me no time to act.",
+    "reflectionBn": "এ আয়াতের ঠিক আগে কিছু লোক নবী ﷺ-এর মজলিস থেকে বেরিয়ে জিজ্ঞেস করে, এইমাত্র তিনি কী বললেন? এবার আয়াত প্রশ্ন করে, এরা কিসের অপেক্ষায় আছে? শুধু কিয়ামতের, যা হঠাৎ এসে পড়বে, তারা যখন খেয়ালই করছে না। অথচ তার আলামত তো এসেই গেছে। তাফসীরকারেরা স্বয়ং নবী ﷺ-এর আগমনকেও তার মধ্যে গোনেন। তারপর এমন এক প্রশ্ন, যার ভালো কোনো জবাব নেই: তা এসে গেলে তাদের উপদেশ নেওয়ায় কী লাভ হবে? স্মরণ করা দোষের নয়। দোষ দেরিতে স্মরণ করায়। মানুষের মৃত্যু তার নিজের কিয়ামতের মতোই আসে, আর সাধারণত আগে খবর দিয়ে আসে না। আলামত জমানো, তারিখ ঠিক করা বা কে ধরা পড়বে তার নাম বলা, আয়াতটি এসবের দাওয়াত নয়। আয়াত আমাকে জিজ্ঞেস করে, কোন কাজ আমি এমন এক মুহূর্তের জন্য ফেলে রাখছি, যা হয়তো আমাকে কিছু করার সময়ই দেবে না।",
+    "pointsEn": [
+      "What have I been meaning to put right for a long time, and what exactly am I waiting for before I do it?",
+      "When I hear about the signs of the Hour, do they move me to act, or only to talk and guess at dates?",
+      "If my own end came suddenly this week, which neglected duty would I most wish I had remembered in time?",
+      "Do I leave a gathering of reminder with something to do, or only with a question about what was said?",
+      "Am I quicker to point out other people's heedlessness than to notice my own?"
+    ],
+    "pointsBn": [
+      "অনেক দিন ধরে কোন জিনিসটা ঠিক করব বলে ভাবছি? আর সেটা করার আগে আসলে কিসের অপেক্ষা করছি?",
+      "কিয়ামতের আলামতের কথা শুনলে তা কি আমাকে আমলের দিকে ঠেলে দেয়, নাকি শুধু আলোচনা আর তারিখ আন্দাজের দিকে?",
+      "এ সপ্তাহেই যদি হঠাৎ আমার শেষ সময় এসে যায়, অবহেলায় পড়ে থাকা কোন দায়িত্বের কথা সময় থাকতে মনে না পড়ায় সবচেয়ে বেশি আফসোস হবে?",
+      "নসিহতের মজলিস থেকে আমি কি করার মতো কিছু নিয়ে উঠি, নাকি শুধু এই প্রশ্ন নিয়ে যে কী বলা হলো?",
+      "নিজের গাফিলতি চোখে পড়ার আগেই কি অন্যের গাফিলতি ধরিয়ে দিতে আমি বেশি তৎপর?"
+    ],
+    "lessonEn": "Do not wait for a sudden end before you start remembering; the signs have come, and remembrance helps only while there is still time to act on it.",
+    "lessonBn": "হঠাৎ শেষ সময় আসার অপেক্ষায় স্মরণ করা ফেলে রাখবেন না। আলামত তো এসেই গেছে, আর স্মরণ কাজে লাগে কেবল ততক্ষণ, যতক্ষণ সে অনুযায়ী আমল করার সময় থাকে।"
   }
 };
 
