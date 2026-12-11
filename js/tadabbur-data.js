@@ -55085,6 +55085,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Laughter and tears both come from Allah: thank Him in joy, turn to Him in grief, and trust that He who brought the one can bring the other.",
     "lessonBn": "হাসি আর কান্না দুটোই আল্লাহর কাছ থেকে আসে। আনন্দে তাঁর শোকর করুন, দুঃখে তাঁর দিকে ফিরুন, আর ভরসা রাখুন: যিনি একটা এনেছেন, তিনি অন্যটাও আনতে পারেন।"
+  },
+  "55:22": {
+    "reflectionEn": "Pearl and coral are not food. Nobody needs them to stay alive. Yet in a surah that counts the favours of the Most Merciful, they are given a verse of their own, set between the barrier that keeps the waters apart and the ships that cross them, and the refrain follows at once: which of your Lord's favours will you deny? Beauty, then, is counted as a gift as well. And this gift does not lie waiting on the shore. It comes up out of the water, closed inside shells, and someone has to go down and bring it out. What lovely thing in my life have I treated as mine by right, or as too small to thank Him for?",
+    "reflectionBn": "মুক্তা আর প্রবাল খাবার নয়। এগুলো ছাড়া কারও জীবন থেমে থাকে না। তবু পরম দয়াময়ের নিয়ামত গোনার এই সূরায় এদের জন্য আলাদা একটি আয়াত রাখা হয়েছে। এক পাশে পানিকে আলাদা রাখা আড়াল, অন্য পাশে সাগর পাড়ি দেওয়া জাহাজ, আর ঠিক পরেই সেই প্রশ্ন: তোমাদের রবের কোন নিয়ামতকে তোমরা অস্বীকার করবে? তাহলে সৌন্দর্যও উপহারের হিসাবে ধরা আছে। আর এ উপহার তীরে পড়ে থাকে না। পানির ভেতর থেকে, ঝিনুকের খোলের মধ্যে বন্ধ হয়ে তা ওঠে, কাউকে নেমে গিয়ে তুলে আনতে হয়। আমার জীবনের কোন সুন্দর জিনিসকে আমি নিজের পাওনা ভেবেছি, কিংবা এত ছোট ভেবেছি যে তার জন্য তাঁর শুকরিয়া আদায়ের কথা মনেই আসেনি?",
+    "pointsEn": [
+      "Which beautiful things in my home or my life have I never once thanked Allah for, because I thought of them as extras rather than gifts?",
+      "Do I enjoy adornment as a favour from my Lord, or use it to stand above other people?",
+      "When I wear or give something precious, do I remember where it came from and whose labour brought it up?",
+      "What good effort am I putting off that might bring up something of worth, the way pearls are brought out of the water?",
+      "When people of knowledge differ over a word, can I hold firmly to the meaning that is certain and leave the rest open without impatience?"
+    ],
+    "pointsBn": [
+      "আমার ঘরে বা জীবনে কোন কোন সুন্দর জিনিসের জন্য আমি একবারও আল্লাহর শুকরিয়া আদায় করিনি, কারণ সেগুলোকে উপহার না ভেবে বাড়তি কিছু ভেবেছি?",
+      "সাজসজ্জাকে আমি কি রবের দেওয়া নিয়ামত হিসেবে উপভোগ করি, নাকি অন্যদের চেয়ে নিজেকে উঁচু দেখানোর কাজে লাগাই?",
+      "দামি কিছু পরার বা কাউকে দেওয়ার সময় কি মনে পড়ে, জিনিসটা কোথা থেকে এসেছে আর কার পরিশ্রমে তা উঠে এসেছে?",
+      "কোন ভালো চেষ্টা আমি পিছিয়ে রাখছি, যা পানির ভেতর থেকে মুক্তা তুলে আনার মতো মূল্যবান কিছু এনে দিতে পারত?",
+      "কোনো শব্দের অর্থ নিয়ে আলেমরা যখন ভিন্নমত করেন, আমি কি নিশ্চিত অর্থটুকু শক্ত করে ধরে বাকিটা অধৈর্য না হয়ে খোলা রাখতে পারি?"
+    ],
+    "lessonEn": "Count beauty among Allah's favours as well as necessity: thank Him for the adornments He brings out of the waters, and wear them without pride.",
+    "lessonBn": "প্রয়োজনের মতো সৌন্দর্যকেও আল্লাহর নিয়ামত বলে গুনুন: পানির ভেতর থেকে তিনি যে অলংকার বের করে আনেন তার জন্য শুকরিয়া আদায় করুন, আর অহংকার ছাড়া তা পরুন।"
   }
 };
 

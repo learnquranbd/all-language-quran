@@ -1187,6 +1187,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "55:22": {
+    "sections": [
+      {
+        "h": {
+          "en": "Out of the Water, a Gift",
+          "bn": "পানির ভেতর থেকে উপহার"
+        },
+        "p": [
+          {
+            "en": "Yakhruju minhuma al-lu'lu'u wa-l-marjan: from the two of them come forth pearl and coral. Four Arabic words, placed after the verses on the two waters that meet with a barrier between them (55:19 and 55:20) and the refrain of 55:21, and followed at once by the same refrain in 55:23. The question of which two seas are meant, and what the barrier is, belongs to those earlier verses and is not retold here. This verse names what the waters give.",
+            "bn": "ইয়াখরুজু মিনহুমাল লু'লু'উ ওয়াল মারজান: ওই দুটি থেকে বের হয় মুক্তা ও প্রবাল। আরবিতে মাত্র চারটি শব্দ। এর আগে আছে দুই পানির কথা, যারা মিলিত হয় অথচ মাঝে থাকে আড়াল (৫৫:১৯ ও ৫৫:২০), তারপর ৫৫:২১-এর প্রশ্ন। আর ঠিক পরে ৫৫:২৩-এ একই প্রশ্ন আবার ফিরে আসে। কোন দুই সাগরের কথা, আড়ালটাই বা কী, সে আলোচনা আগের আয়াতগুলোর, এখানে তা আর ফেরানো হচ্ছে না। এই আয়াত শুধু বলে, ওই পানি মানুষকে কী দেয়।"
+          },
+          {
+            "en": "Al-Qurtubi opens with a comparison inside the surah itself: He brings out for you from the water pearl and coral, just as He brings out from the soil the grain, the husk and the fragrant plants, the gifts of 55:12. Land gives food; water gives food and adornment as well. The Muyassar keeps to one plain line: by the power of Allah, pearl and coral come out of the two seas. At-Tabari glosses the subject as the two seas that Allah let loose and set a barrier between.",
+            "bn": "কুরতুবী শুরু করেন এই সূরার ভেতরেরই একটা তুলনা দিয়ে। মাটি থেকে তিনি যেমন বের করেন শস্য, ভুসি আর সুগন্ধি গাছ, যা ৫৫:১২-এর নিয়ামত, তেমনি পানি থেকে তোমাদের জন্য বের করেন মুক্তা ও প্রবাল। মাটি দেয় খাবার, পানি দেয় খাবারের সঙ্গে অলংকারও। মুয়াসসার একটি সোজা বাক্যেই থামে: আল্লাহর কুদরতে দুই সাগর থেকে মুক্তা ও প্রবাল বের হয়। তাবারী ব্যাখ্যা করেন, এখানে ওই দুই সাগরের কথা, যাদের আল্লাহ ছেড়ে দিয়েছেন আর মাঝে রেখেছেন আড়াল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Yukhraju and Yakhruju",
+          "bn": "ইউখরাজু আর ইয়াখরুজু"
+        },
+        "p": [
+          {
+            "en": "The first word was read in two ways. At-Tabari reports that most readers of Madinah and Basrah read yukhraju, in the passive: pearl and coral are brought out. Most readers of Kufa and some of Makkah read yakhruju, in the active: pearl and coral come out. Al-Qurtubi names Nafi' and Abu 'Amr for the passive and says the rest read the active, with the pearl as the subject of the verb. Al-Baghawi gives the same division between Madinah and Basrah and the others.",
+            "bn": "প্রথম শব্দটি দুইভাবে পড়া হয়েছে। তাবারী জানান, মদীনা ও বসরার বেশিরভাগ কারী পড়েছেন ইউখরাজু, কর্মবাচ্যে: মুক্তা ও প্রবাল বের করে আনা হয়। কুফার বেশিরভাগ কারী আর মক্কার কয়েকজন পড়েছেন ইয়াখরুজু, কর্তৃবাচ্যে: মুক্তা ও প্রবাল বেরিয়ে আসে। কুরতুবী কর্মবাচ্যের পাঠে নাফি' ও আবু আমরের নাম নেন। বাকিরা কর্তৃবাচ্যে পড়েছেন, তখন মুক্তা নিজেই ক্রিয়ার কর্তা। বাগাভীও একই ভাগ দেখান: মদীনা ও বসরা এক দিকে, অন্যরা আরেক দিকে।"
+          },
+          {
+            "en": "At-Tabari does not choose between them. Both are well-known readings, he says, and whichever one a reciter reads, he is right, because their meanings are close. Read one way, the verse dwells on the gift rising out of the water; read the other, it hints at the hands that bring it out. Both end in the same place. What rises out of the sea, whoever lifts it, rises because Allah placed it there and made it reachable.",
+            "bn": "তাবারী দুটির মধ্যে একটিকে বেছে নেন না। তাঁর কথায়, দুটিই সুপরিচিত পাঠ, কারী যেটাই পড়ুন ঠিকই পড়েছেন, কারণ দুটির অর্থ কাছাকাছি। এক পাঠে চোখ পড়ে পানি থেকে উঠে আসা উপহারের ওপর। অন্য পাঠে আভাস মেলে সেই হাতের, যা তা তুলে আনে। শেষে দুটি পৌঁছায় একই জায়গায়। সাগর থেকে যা ওঠে, যার হাতেই উঠুক, তা ওঠে কারণ আল্লাহ তা সেখানে রেখেছেন আর মানুষের নাগালে এনে দিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From Both, Though From One",
+          "bn": "দুটি থেকে, অথচ একটি থেকে"
+        },
+        "p": [
+          {
+            "en": "The verse says minhuma, from the two of them. Several commentators take it as known that pearls are taken from the salt sea and not from the fresh, and ask how both can be named. Al-Baghawi states the problem in those words: it comes out only from the salt water and not the fresh. Ibn Kathir reads minhuma as from the two taken together: if the thing is found in one of them, that is enough for the phrase to be true.",
+            "bn": "আয়াত বলছে মিনহুমা, ওই দুটি থেকে। কয়েকজন তাফসীরকার ধরে নেন, মুক্তা তোলা হয় লোনা সাগর থেকে, মিঠা পানি থেকে নয়। তাহলে দুটির নাম একসঙ্গে কেন? বাগাভী সমস্যাটা সরাসরি বলেন: এগুলো বের হয় শুধু লোনা পানি থেকে, মিঠা থেকে নয়। ইবন কাসীর মিনহুমা পড়েন দুটিকে একসঙ্গে ধরে: দুটির যেকোনো একটিতে পাওয়া গেলেই কথাটা সত্য হয়ে যায়।"
+          },
+          {
+            "en": "The proof both Ibn Kathir and al-Baghawi bring is 6:130, where Allah addresses the company of jinn and mankind and asks whether messengers did not come to them from among them. The messengers, both say, were from mankind only, not from the jinn; Ibn Kathir adds that this way of speaking is sound. Al-Qurtubi gives the same reasoning from al-Kalbi and others: the Arabs gather two kinds in one phrase and then report something that belongs to one of them.",
+            "bn": "ইবন কাসীর ও বাগাভী দুজনেই দলিল আনেন ৬:১৩০ থেকে। সেখানে আল্লাহ জিন ও মানুষের দলকে সম্বোধন করে জিজ্ঞেস করেন, তোমাদের মধ্য থেকে কি রাসূলরা তোমাদের কাছে আসেননি? দুজনেই বলেন, রাসূলরা ছিলেন শুধু মানুষের মধ্য থেকে, জিনদের মধ্য থেকে নয়। ইবন কাসীর যোগ করেন, এভাবে বলা শুদ্ধ। কুরতুবী একই যুক্তি আনেন কালবী ও অন্যদের সূত্রে: আরবরা দুই জাতকে এক কথায় জড়ো করে, তারপর এমন খবর দেয় যা তাদের একটির বেলায় খাটে।"
+          },
+          {
+            "en": "Al-Qurtubi adds two grammarians. Az-Zajjaj says that once Allah has mentioned the two, whatever comes out of one has come out of them both, and compares 71:15 and 71:16: seven heavens in layers, with the moon made a light in them, though the moon is in the lowest heaven alone. Abu 'Ali al-Farisi reads an elided word, from one of the two, as in 43:31, a man from the two towns, meaning from one of the two towns.",
+            "bn": "কুরতুবী আরও দুজন ব্যাকরণবিদের কথা আনেন। যাজ্জাজ বলেন, আল্লাহ যখন দুটিরই উল্লেখ করেছেন, তখন একটি থেকে যা বের হলো তা দুটি থেকেই বের হলো। তিনি তুলনা দেন ৭১:১৫ ও ৭১:১৬-এর সঙ্গে: স্তরে স্তরে সাতটি আসমান, আর তাদের মধ্যে চাঁদকে করা হয়েছে আলো, অথচ চাঁদ আছে কেবল নিকটতম আসমানে। আবু আলী আল-ফারিসী এখানে একটা উহ্য শব্দ ধরেন, দুটির একটি থেকে, যেমন ৪৩:৩১-এ দুই জনপদের কোনো এক বড় লোক, মানে দুই জনপদের একটি থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Shells Open to the Rain",
+          "bn": "বৃষ্টির জন্য খোলা ঝিনুক"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does not take that road. He reports that some of the people of Arabic claimed pearl and coral come out of one of the two seas, and that the phrase joins them loosely, as one says, I ate bread and milk, or as in the verse of poetry, I saw your husband in battle girded with a sword and a spear, though no one girds a spear. That is not so, says at-Tabari. The pearl comes out of the shells of the sea from the drops of the sky, and that is why the verse says from both.",
+            "bn": "তাবারী সে পথে যান না। তিনি জানান, আরবি ভাষার কিছু বিশেষজ্ঞ দাবি করেছেন, মুক্তা ও প্রবাল বের হয় দুই সাগরের একটি থেকে। শব্দটা দুটিকে আলগাভাবে জুড়েছে, যেমন কেউ বলে, আমি রুটি আর দুধ খেলাম, কিংবা যেমন কবিতার চরণে আছে, তোমার স্বামীকে দেখলাম যুদ্ধে, তলোয়ার আর বর্শা কাঁধে ঝুলিয়ে, অথচ বর্শা কেউ কাঁধে ঝোলায় না। তাবারীর জবাব: ব্যাপারটা তেমন নয়। মুক্তা বের হয় সাগরের ঝিনুক থেকে, আকাশের ফোঁটা থেকে, আর সে কারণেই আয়াত বলেছে দুটি থেকে।"
+          },
+          {
+            "en": "His support is a saying of Ibn 'Abbas (RA), which he gives through several chains from Sa'id ibn Jubayr: when the sky rains, the shells open their mouths, and what falls into them becomes pearl. Ibn Kathir gives the same report through Ibn Abi Hatim and says of it, its chain is sahih. He adds a fuller wording from Ibn 'Abbas, that no drop falls from the sky into the sea and lands in a shell without becoming a pearl. On 55:19 at-Tabari used this same report to name the two seas; that article gives his reasoning.",
+            "bn": "তাঁর ভিত্তি ইবন আব্বাস (রাঃ)-এর একটি উক্তি, যা তিনি সাঈদ ইবন জুবাইরের মাধ্যমে কয়েকটি সনদে আনেন: আকাশে বৃষ্টি হলে ঝিনুকগুলো মুখ খোলে, আর তাতে যা পড়ে তা মুক্তা হয়ে যায়। ইবন কাসীর একই বর্ণনা আনেন ইবন আবী হাতিমের সূত্রে, আর বলেন, এর সনদ সহীহ। তিনি ইবন আব্বাস থেকে আরেকটু বিস্তারিত ভাষ্যও আনেন: আকাশ থেকে সাগরে পড়া কোনো ফোঁটা ঝিনুকে পড়লে তা মুক্তা না হয়ে থাকে না। ৫৫:১৯-এ তাবারী এই বর্ণনা দিয়েই দুই সাগর চিনিয়েছিলেন, তাঁর যুক্তি সেই প্রবন্ধে আছে।"
+          },
+          {
+            "en": "Others carry the same view. Al-Baghawi reports that some said it comes out of the water of the sky and the water of the sea, and gives Ibn Jurayj's wording: wherever a drop falls, it becomes a pearl. 'Ikrima, in at-Tabari and Ibn Kathir, adds ambergris: in Ibn Kathir's wording, a drop that does not fall into a shell grows into ambergris. These are sayings of a Companion and of those who came after him, not words of the Prophet ﷺ. This article reports them as given and makes no claim of its own about how pearls form.",
+            "bn": "আরও কয়েকজন এই মত বহন করেন। বাগাভী জানান, কেউ কেউ বলেছেন, এগুলো বের হয় আকাশের পানি আর সাগরের পানি থেকে, এবং তিনি ইবন জুরাইজের ভাষ্য আনেন: যেখানেই ফোঁটা পড়ে, তা মুক্তা হয়ে যায়। তাবারী ও ইবন কাসীরের বর্ণনায় ইকরিমা আম্বরের কথা যোগ করেন। ইবন কাসীরের ভাষ্যে, যে ফোঁটা ঝিনুকে পড়ে না, তা থেকে আম্বর জন্মায়। এগুলো একজন সাহাবী ও তাঁর পরবর্তীদের উক্তি, নবী ﷺ-এর বাণী নয়। এই প্রবন্ধ এগুলো যেমন এসেছে তেমনই জানায়, মুক্তা কীভাবে তৈরি হয় সে বিষয়ে নিজের কোনো দাবি তোলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Fresh Meets Salt",
+          "bn": "মিঠা পানি যখন লোনায় মেশে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records further answers, each introduced with it is said. On one, the fresh water and the salt sometimes meet, and the fresh is like pollen to the salt, so the pearl is ascribed to both, as a child is ascribed to father and mother though the mother bears it; hence it is said, he adds, that pearls come only from a place where fresh and salt meet. On another, there are two seas, one yielding the pearl and the other the coral.",
+            "bn": "কুরতুবী আরও কয়েকটি জবাব আনেন, প্রতিটির শুরুতে 'বলা হয়'। একটি মতে মিঠা আর লোনা পানি কখনো কখনো মেশে, আর মিঠা পানি লোনার জন্য পরাগের মতো। তাই মুক্তাকে দুটির দিকেই সম্পর্কিত করা হয়, যেমন সন্তানকে বাবা-মা দুজনের দিকে সম্পর্কিত করা হয়, যদিও জন্ম দেন মা। তিনি যোগ করেন, এ কারণেই বলা হয়, যেখানে মিঠা আর লোনা পানি মেশে, মুক্তা কেবল সেখান থেকেই বের হয়। আরেক মতে সাগর দুটি, একটি দেয় মুক্তা, অন্যটি প্রবাল।"
+          },
+          {
+            "en": "Al-Qurtubi also quotes al-Akhfash Sa'id: some people claimed that pearls come out of fresh water. Ma'arif al-Qur'an, writing much later, notes that pearl and coral are generally known to be fished from salt water, and offers a way to reconcile this with the verse: both, it says, originate in sweet water, are carried into the salt seas and are brought out from there. These are the commentators' answers, given side by side. This article does not choose among them and adds no claim about where pearls or coral form.",
+            "bn": "কুরতুবী আখফাশ সাঈদের কথাও আনেন: কিছু লোক দাবি করেছে, মুক্তা মিঠা পানি থেকেও বের হয়। অনেক পরের রচনা মাআরিফুল কুরআন লেখে, সাধারণভাবে জানা কথা হলো মুক্তা ও প্রবাল তোলা হয় লোনা পানি থেকে। আয়াতের সঙ্গে এর মিল ঘটাতে বইটি একটা পথ দেখায়: দুটিরই উৎপত্তি মিঠা পানিতে, তারপর স্রোতে বয়ে লোনা সাগরে পৌঁছায়, আর সেখান থেকে তোলা হয়। এগুলো তাফসীরকারদের জবাব, পাশাপাশি রাখা হলো। এই প্রবন্ধ এদের কোনোটি বেছে নেয় না, আর মুক্তা বা প্রবাল কোথায় জন্মায় সে বিষয়ে নিজের কোনো দাবি যোগ করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Marjan, Small Pearls or Large",
+          "bn": "মারজান: ছোট মুক্তা না বড়"
+        },
+        "p": [
+          {
+            "en": "Lu'lu', Ibn Kathir says, is well known. Marjan is where the commentators part. On one view it means the small pearls, beside lu'lu' for the large. Ibn Kathir gives this from Mujahid, Qatada, Abu Razin and ad-Dahhak, and says it is also reported from 'Ali (RA). At-Tabari gives it from Qatada by two chains, from ad-Dahhak, from Ibn Zayd, and from Ibn 'Abbas (RA) through two different routes. Al-Baghawi gives the same pairing from Ibn Jurayj: lu'lu' the large, marjan the small.",
+            "bn": "ইবন কাসীর বলেন, লু'লু' সবার চেনা। মতভেদ মারজান নিয়ে। একটি মতে মারজান মানে ছোট মুক্তা, আর লু'লু' বড়গুলো। ইবন কাসীর এ মত আনেন মুজাহিদ, কাতাদা, আবু রাযীন ও যাহহাক থেকে, আর বলেন আলী (রাঃ) থেকেও তা বর্ণিত। তাবারী তা আনেন কাতাদা থেকে দুই সনদে, যাহহাক থেকে, ইবন যায়দ থেকে, আর ইবন আব্বাস (রাঃ) থেকে দুই ভিন্ন পথে। বাগাভীও ইবন জুরাইজ থেকে একই জোড় আনেন: লু'লু' বড়, মারজান ছোট।"
+          },
+          {
+            "en": "The other view reverses the pair: marjan is the large pearls. At-Tabari gives it from Murra, from Mujahid through Ibn Abi Najih, and from 'Ali and Ibn 'Abbas through 'Ikrima; in another report Murra calls marjan the fine pearls. Ibn Kathir says Ibn Jarir related this from some of the Salaf, and that it is reported from 'Ali, Mujahid and Murra al-Hamdani. Al-Qurtubi gives both views from 'Ali and Ibn 'Abbas, and al-Baghawi says Muqatil and Mujahid held the opposite of Ibn Jurayj.",
+            "bn": "অন্য মতে জোড়টা উল্টো: মারজান মানে বড় মুক্তা। তাবারী তা আনেন মুররা থেকে, ইবন আবী নাজীহের সূত্রে মুজাহিদ থেকে, আর ইকরিমার সূত্রে আলী ও ইবন আব্বাস থেকে। আরেক বর্ণনায় মুররা বলেন, মারজান হলো উৎকৃষ্ট মুক্তা। ইবন কাসীর বলেন, ইবন জারীর এ মত কিছু সালাফ থেকে বর্ণনা করেছেন, আর আলী, মুজাহিদ ও মুররা আল-হামদানী থেকেও তা বর্ণিত। কুরতুবী আলী ও ইবন আব্বাস থেকে দুটি মতই আনেন, আর বাগাভী বলেন, মুকাতিল ও মুজাহিদের মত ইবন জুরাইজের উল্টো।"
+          },
+          {
+            "en": "So 'Ali, Ibn 'Abbas and Mujahid appear on both sides, depending on the chain. At-Tabari states his own preference with care. Lu'lu' is what people know, the grain that comes out of the sea's shells. As for marjan, he has seen that those who know the speech of the Arabs do not dispute that it is the plural of marjana and means the small pearls. Then he adds that he has set out the early scholars' difference, and that Allah knows best which is right.",
+            "bn": "তাহলে সনদভেদে আলী, ইবন আব্বাস ও মুজাহিদ দুই দিকেই আছেন। তাবারী নিজের পছন্দ বলেন সাবধানে। লু'লু' তা-ই, যা মানুষ চেনে, সাগরের ঝিনুক থেকে বের হওয়া দানা। আর মারজান সম্পর্কে তিনি দেখেছেন, আরবদের ভাষা যাঁরা জানেন, তাঁরা এ নিয়ে আপত্তি করেন না যে শব্দটি মারজানার বহুবচন, আর এর মানে ছোট মুক্তা। তারপর তিনি যোগ করেন, পূর্বসূরি আলেমদের মতভেদ তিনি তুলে ধরেছেন, আর কোনটি সঠিক আল্লাহই ভালো জানেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Red Beads and Branches",
+          "bn": "লাল পুঁতি আর শাখা"
+        },
+        "p": [
+          {
+            "en": "A third view takes marjan out of the pearl family altogether. Ibn Kathir gives it from 'Abdullah ibn Mas'ud (RA), through as-Suddi, Abu Malik and Masruq: marjan is the red beads. As-Suddi adds that it is what the Persians call bussadh. At-Tabari reports from Ibn Mas'ud, through 'Amr ibn Maymun, simply: marjan is a stone. Al-Qurtubi gives the red beads from Ibn Mas'ud and Abu Malik, and al-Baghawi records the red beads as one of the sayings.",
+            "bn": "তৃতীয় একটি মত মারজানকে মুক্তার পরিবার থেকেই আলাদা করে। ইবন কাসীর তা আনেন আবদুল্লাহ ইবন মাসঊদ (রাঃ) থেকে, সুদ্দী, আবু মালিক ও মাসরূকের সূত্রে: মারজান হলো লাল পুঁতি। সুদ্দী যোগ করেন, ফারসিতে একে বলে বুস্সাদ। তাবারী ইবন মাসঊদ থেকে আমর ইবন মাইমূনের সূত্রে আনেন ছোট্ট একটা কথা: মারজান এক ধরনের পাথর। কুরতুবী লাল পুঁতির মতটি আনেন ইবন মাসঊদ ও আবু মালিক থেকে, আর বাগাভীও লাল পুঁতিকে একটি মত হিসেবে উল্লেখ করেন।"
+          },
+          {
+            "en": "At-Tabari also relays, from an unnamed shaykh of Syria met in Makkah, that Ka'b al-Ahbar was asked about marjan and said it is bussadh. At-Tabari then describes bussadh in his own words: it has branches, and it is more beautiful than pearl. Ma'arif al-Qur'an likewise calls marjan a precious substance, hard, with branches like trees. None of the commentaries fetched for this verse brings a hadith of the Prophet ﷺ on it; every report here, on pearls, rain and coral, is the saying of a Companion or of those after him.",
+            "bn": "তাবারী শামের এক অনামা শায়খের সূত্রেও একটি কথা আনেন, যাঁর সঙ্গে মক্কায় দেখা হয়েছিল: কা'ব আল-আহবারকে মারজান সম্পর্কে জিজ্ঞেস করা হলে তিনি বলেন, তা বুস্সাদ। তারপর তাবারী নিজের কথায় বুস্সাদের বর্ণনা দেন: এর শাখা আছে, আর তা মুক্তার চেয়েও সুন্দর। মাআরিফুল কুরআনও মারজানকে বলে এক মূল্যবান শক্ত বস্তু, যার গাছের মতো শাখা আছে। এই আয়াতের জন্য সংগ্রহ করা কোনো তাফসীরে নবী ﷺ-এর কোনো হাদীস আসেনি। মুক্তা, বৃষ্টি বা প্রবাল নিয়ে এখানে যত বর্ণনা, সবই সাহাবী বা তাঁদের পরবর্তীদের উক্তি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Adornment Counted Among Favours",
+          "bn": "নিয়ামতের হিসাবে অলংকার"
+        },
+        "p": [
+          {
+            "en": "Why does this verse earn the refrain? Ibn Kathir answers in one line: because taking this adornment is a favour to the people of the earth, Allah reminded them of it, and then said, so which of the favours of your Lord would you deny? Qatada, in at-Tabari, says that Allah has a treasury in the two seas to which He guided the children of Adam at large, and they brought out from it goods, benefit and adornment. Necessity is not the only thing counted.",
+            "bn": "এই আয়াতের পরে প্রশ্নটা কেন? ইবন কাসীর একটি বাক্যে জবাব দেন: এই অলংকার গ্রহণ করতে পারা পৃথিবীর মানুষের ওপর এক নিয়ামত, তাই আল্লাহ তা মনে করিয়ে দিয়ে বলেন, অতএব তোমাদের রবের কোন নিয়ামতকে তোমরা অস্বীকার করবে? তাবারীর বর্ণনায় কাতাদা বলেন, দুই সাগরে আল্লাহর এক ভাণ্ডার আছে। তিনি আদমসন্তানদের সাধারণভাবে সেদিকে পথ দেখিয়েছেন, আর তারা তা থেকে বের করে এনেছে পণ্য, উপকার আর সাজের জিনিস। শুধু প্রয়োজনের জিনিসই হিসাবে ধরা হয়নি।"
+          },
+          {
+            "en": "Ibn Kathir also brings 35:12, where Allah says that from each of the two waters you eat tender meat and bring out ornaments to wear. The meat, he says, comes from both the salt and the fresh, and the ornament from the salt alone. He states that and moves on; this article cites 35:12 only as he reads it. The next verse, 55:24, turns from what the sea gives to the ships that cross it, which belong to Him as well.",
+            "bn": "ইবন কাসীর ৩৫:১২-ও আনেন। সেখানে আল্লাহ বলেন, দুই পানির প্রতিটি থেকে তোমরা তাজা গোশত খাও আর পরার অলংকার বের করে আনো। তাঁর ব্যাখ্যায় গোশত আসে লোনা ও মিঠা দুটি থেকেই, আর অলংকার শুধু লোনা থেকে। এটুকু বলেই তিনি এগিয়ে যান। এই প্রবন্ধ ৩৫:১২-কে কেবল তাঁর পড়া অনুযায়ীই উল্লেখ করছে। পরের আয়াত ৫৫:২৪ সাগরের দান থেকে চোখ ফেরায় সাগর পাড়ি দেওয়া জাহাজের দিকে, যেগুলোও তাঁরই।"
+          },
+          {
+            "en": "There is a lesson for a reader in where the verse sits. In a surah that asks again and again which favours we deny, pearl and coral stand beside grain and fruit. Beauty is counted as a gift, not as an extra, so it is owed thanks like bread is. And it is given from the depths, closed in shells, brought up by labour. What a believer wears or gives that is lovely came from somewhere and from Someone, and is held best with gratitude and without pride.",
+            "bn": "আয়াতটি কোথায় বসানো, তাতেও পাঠকের জন্য শিক্ষা আছে। যে সূরা বারবার জিজ্ঞেস করে আমরা কোন নিয়ামত অস্বীকার করি, সেখানে মুক্তা আর প্রবাল জায়গা পেয়েছে শস্য আর ফলের পাশে। সৌন্দর্যকে ধরা হয়েছে উপহার হিসেবে, বাড়তি কিছু হিসেবে নয়। তাই রুটির মতো এর জন্যও শুকরিয়া পাওনা। আর এ উপহার আসে গভীর থেকে, ঝিনুকের খোলে বন্ধ হয়ে, পরিশ্রমে তুলে আনা হয়। মুমিন যে সুন্দর জিনিস পরেন বা কাউকে দেন, তা কোথাও থেকে এসেছে, কারও দান হয়ে এসেছে। শুকরিয়ার সঙ্গে আর অহংকার ছাড়া তা ধরে রাখাই সবচেয়ে ভালো।"
+          }
+        ]
+      }
+    ]
+  },
   "55:24": {
     "sections": [
       {
