@@ -55943,6 +55943,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Hold everything you have as belonging to Allah, who alone gives life and death, and fear no one's power over you more than His.",
     "lessonBn": "যা কিছু আপনার হাতে আছে, তা জীবন ও মৃত্যুর একমাত্র মালিক আল্লাহর বলে গণ্য করুন, আর আপনার উপর কারও ক্ষমতাকে তাঁর ক্ষমতার চেয়ে বেশি ভয় করবেন না।"
+  },
+  "56:96": {
+    "reflectionEn": "Al-Waqi'ah has carried the reader a long way: the Event that brings some down and raises others, the seed, the water and the fire, an oath over a noble Qur'an, the soul at the throat, and three ways of being met. Then it ends in four Arabic words: so glorify the name of your Lord, the Most Great. The verse before calls all of this the truth of certainty, and the answer it asks for is not an argument. It is a declaration that He is far above every flaw and every false word said about Him. Knowledge here is not the last step. When I learn something true about Allah, does it end in my glorifying Him, or only in my knowing more?",
+    "reflectionBn": "সূরা ওয়াকিআ পাঠককে অনেক দূর হাঁটিয়ে এনেছে। সেই মহাঘটনা, যা কাউকে নামিয়ে দেবে, কাউকে তুলে দেবে। তারপর বীজ, পানি আর আগুন। তারপর মর্যাদাপূর্ণ কুরআনের কসম, কণ্ঠনালিতে আটকে থাকা প্রাণ, আর মৃত্যুর পর তিন রকম অভ্যর্থনা। শেষে চারটি আরবি শব্দ: কাজেই আপনার মহান রবের নামের তাসবীহ করুন। ঠিক আগের আয়াত এ সবকিছুকে বলেছে সুনিশ্চিত সত্য। এর জবাবে তর্ক চাওয়া হয়নি। চাওয়া হয়েছে ঘোষণা: তিনি সব দোষ থেকে পবিত্র, তাঁর নামে বলা সব মিথ্যা কথার বহু ঊর্ধ্বে। জানাটা এখানে শেষ ধাপ নয়। আল্লাহ সম্পর্কে সত্য কিছু জানলে তা কি আমার মুখে তাসবীহ হয়ে ফোটে, নাকি শুধু জ্ঞানের ঝুলিটাই ভারী হয়?",
+    "pointsEn": [
+      "When a verse frightens or comforts me, do I move from it to glorifying Allah, or close the page with nothing said?",
+      "In bowing, do the words of glorification leave my lips while my mind is somewhere else?",
+      "What have I said or thought about Allah, even in passing, that falls short of His greatness?",
+      "Which truth about the Hereafter am I certain of, and does that certainty show in how often I remember Him?",
+      "Where in today can I set aside one unhurried moment to glorify my Lord, the Most Great, and mean it?"
+    ],
+    "pointsBn": [
+      "কোনো আয়াত যখন আমাকে ভয় দেখায় বা সান্ত্বনা দেয়, আমি কি সেখান থেকে আল্লাহর তাসবীহর দিকে যাই, নাকি কিছু না বলেই পাতা বন্ধ করি?",
+      "রুকুতে তাসবীহর শব্দগুলো ঠোঁট থেকে বেরিয়ে যায়, অথচ মন কি তখন অন্য কোথাও পড়ে থাকে?",
+      "আল্লাহ সম্পর্কে এমন কী কথা আমি বলেছি বা ভেবেছি, হোক না হঠাৎ করে, যা তাঁর মহত্ত্বের সঙ্গে মানায় না?",
+      "আখিরাতের কোন সত্যে আমার পূর্ণ বিশ্বাস আছে? সেই বিশ্বাস কি আমার জিকিরের পরিমাণে ধরা পড়ে?",
+      "আজকের দিনে কোথায় একটু ধীরস্থির সময় বের করে আমি মহান রবের তাসবীহ করতে পারি, মন থেকে?"
+    ],
+    "lessonEn": "Let what you come to know of the truth end in glorifying Allah: declare your Lord, the Most Great, free of every flaw, in prayer and outside it.",
+    "lessonBn": "সত্য যা জানলেন, তা যেন আল্লাহর তাসবীহতে গিয়ে শেষ হয়। নামাজে ও নামাজের বাইরে ঘোষণা করুন, আপনার মহান রব সব দোষ থেকে পবিত্র।"
   }
 };
 

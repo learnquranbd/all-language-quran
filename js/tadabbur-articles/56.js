@@ -6974,5 +6974,145 @@ Object.assign(TADABBUR_ARTICLES, {
         ]
       }
     ]
+  },
+  "56:96": {
+    "sections": [
+      {
+        "h": {
+          "en": "Four Words to Close al-Waqi'ah",
+          "bn": "চার শব্দে সূরার ইতি"
+        },
+        "p": [
+          {
+            "en": "Fa-sabbih bi-smi rabbika al-'azim: so glorify the name of your Lord, the Most Great. Four Arabic words, and the last verse of al-Waqi'ah. The opening fa, so, ties the command to the verse before it, 56:95: inna hadha la-huwa haqq al-yaqin, this is indeed the very truth of certainty. Al-Muyassar reads the two verses as a single sentence addressed to the Messenger: this which We have related to you is the truth of certainty in which there is no doubt, so glorify the name of your Lord, the Most Great.",
+            "bn": "ফাসাব্বিহ বিসমি রাব্বিকাল আযীম: কাজেই আপনার মহান রবের নামের তাসবীহ করুন। আরবিতে চারটি শব্দ, আর সূরা ওয়াকিআর শেষ আয়াত। শুরুর 'ফা', অর্থাৎ 'কাজেই', আদেশটিকে বেঁধে দেয় আগের আয়াত ৫৬:৯৫-এর সঙ্গে: ইন্না হাযা লাহুয়া হাক্কুল ইয়াকীন, নিশ্চয়ই এটাই সুনিশ্চিত সত্য। মুয়াসসার দুটি আয়াতকে একটানা এক বাক্য হিসেবে পড়ে, যার সম্বোধন রাসূলের প্রতি। তার ভাষ্যে: হে রাসূল, আপনাকে যা শোনালাম তা-ই সুনিশ্চিত সত্য, এতে কোনো সন্দেহ নেই। কাজেই আপনার মহান রবের নামের তাসবীহ করুন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an notes that the surah concludes with an imperative addressed to the Messenger of Allah ﷺ, to pronounce the tasbih of his Lord. The last word of the surah is not another description of the Hour, the Garden or the Fire. It is something to do. Al-Qurtubi gives the plain sense of the verb before anything else: declare Allah, exalted is He, free of every ill. Glorifying, on this gloss, is a statement about what Allah is not. Whatever does not befit the Most Great is cleared away from Him by the tongue that obeys.",
+            "bn": "মাআরিফুল কুরআন লক্ষ করেছে, সূরাটি শেষ হয়েছে রাসূলুল্লাহ ﷺ-এর প্রতি এক আদেশে: তিনি যেন তাঁর রবের তাসবীহ উচ্চারণ করেন। সূরার শেষ কথাটি তাই কিয়ামত, জান্নাত বা জাহান্নামের আরেকটি বর্ণনা নয়। এ এক করণীয় কাজ। কুরতুবী সবার আগে ক্রিয়াটির সোজা অর্থ বলে দেন: আল্লাহ তাআলাকে সব রকম মন্দ থেকে পবিত্র ঘোষণা করো। এ ব্যাখ্যায় তাসবীহ মানে আল্লাহ কী নন, সে কথা ঘোষণা করা। মহান রবের সঙ্গে যা মানায় না, অনুগত জিহ্বা তা তাঁর থেকে দূরে সরিয়ে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Ba' Read as Extra",
+          "bn": "বাড়তি একটি 'বা'"
+        },
+        "p": [
+          {
+            "en": "What does the small bi-, by or with, do in bi-smi? Al-Qurtubi's first answer is that the ba' is za'ida, extra, so that the sense is sabbih isma rabbika, glorify the name of your Lord; and the name, he adds, is the Named. Al-Baghawi gives the same reading, introduced with qila, it is said: the ba' is extra, meaning glorify the name of your Lord, the Most Great. On this reading the verse says what 87:1 says with no particle at all, and the glorification falls on Allah Himself.",
+            "bn": "বিসমি শব্দের শুরুর ছোট্ট 'বি' এখানে কী কাজ করছে? কুরতুবীর প্রথম জবাব: এই 'বা' যায়িদা, অর্থাৎ বাড়তি। তাহলে মর্ম দাঁড়ায় সাব্বিহিসমা রাব্বিকা, আপনার রবের নামের তাসবীহ করুন। তিনি সঙ্গে জুড়ে দেন, নাম বলতে এখানে নামের মালিককেই বোঝায়। বাগাভীও একই ব্যাখ্যা আনেন, তবে 'বলা হয়' কথাটি দিয়ে: 'বা' বাড়তি, অর্থাৎ আপনার মহান রবের নামের তাসবীহ করুন। এ ব্যাখ্যায় আয়াতটি সেই কথাই বলে, যা ৮৭:১ বলে কোনো 'বি' ছাড়াই। আর তাসবীহ গিয়ে পড়ে স্বয়ং আল্লাহর উপর।"
+          },
+          {
+            "en": "At-Tabari gives one sentence and no alternative: fa-sabbih bi-tasmiyati rabbika al-'azim bi-asma'ihi al-husna, glorify by naming your Lord, the Most Great, with His most beautiful names. Here the bi- is not extra. It names the means: the servant glorifies by calling on Allah with the names He has. That is a different emphasis from al-Qurtubi's first reading. In one, the name stands for the One named and is itself what is glorified; in the other, the names are the way in which a servant does the glorifying.",
+            "bn": "তাবারী একটিমাত্র বাক্য দেন, বিকল্প কোনো মত আনেন না: ফাসাব্বিহ বিতাসমিয়াতি রাব্বিকাল আযীম বিআসমাইহিল হুসনা। অর্থাৎ আপনার মহান রবকে তাঁর সুন্দরতম নামগুলো ধরে ডেকে তাঁর তাসবীহ করুন। এখানে 'বি' বাড়তি নয়। এটা মাধ্যম বোঝায়। বান্দা তাসবীহ করে আল্লাহকে তাঁর নিজের নামগুলো দিয়ে ডেকে। কুরতুবীর প্রথম ব্যাখ্যা থেকে এর ঝোঁক আলাদা। সেখানে নাম মানে নামের মালিক, আর তাসবীহ পড়ে তাঁরই উপর। এখানে নামগুলো হলো সেই পথ, যে পথে বান্দা তাসবীহ আদায় করে।"
+          },
+          {
+            "en": "The two readings do not cancel each other, and the sources fetched for this verse do not set one against the other. Both keep the name of Allah at the centre of the verse: on al-Qurtubi's account as the One glorified, on at-Tabari's as the words a servant uses to glorify. The wider question of the name and the Named belongs to the command in 87:1, where the verb takes the name directly, and it is treated there rather than repeated here. The verse in al-Waqi'ah keeps its particle, and the commentators read it in more than one way.",
+            "bn": "দুটি ব্যাখ্যা একে অপরকে বাতিল করে না। এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, সেগুলোও একটিকে অন্যটির বিরুদ্ধে দাঁড় করায় না। দুই ব্যাখ্যাতেই আল্লাহর নাম আয়াতের কেন্দ্রে। কুরতুবীর হিসাবে সেই নাম স্বয়ং তাসবীহের লক্ষ্য, তাবারীর হিসাবে তা বান্দার তাসবীহের ভাষা। নাম আর নামের মালিক নিয়ে বড় প্রশ্নটির জায়গা ৮৭:১-এর আদেশে, যেখানে ক্রিয়াটি সরাসরি নামকে ধরে। সে আলোচনা সেখানেই আছে, এখানে আবার তোলা হলো না। ওয়াকিআর আয়াতে 'বি' রয়ে গেছে, আর তাফসীরকারেরা তা একাধিকভাবে পড়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Glorify, Pray or Mention",
+          "bn": "তাসবীহ, নামাজ, নাকি জিকির"
+        },
+        "p": [
+          {
+            "en": "Two more readings come, each under qila. Al-Qurtubi and al-Baghawi both report that fa-sabbih here means pray: fa-salli bi-dhikri rabbika wa bi-amrihi, pray with the mention of your Lord and by His command. Al-Qurtubi adds a further one: mention the name of your Lord, the Most Great, and glorify Him. Set together, the commentators offer four ways in: glorifying the name itself, glorifying by naming Him, praying, and mentioning His name and then glorifying Him. Neither commentator argues for one reported view over another, and this page does not choose between them either.",
+            "bn": "আরও দুটি ব্যাখ্যা আসে, দুটিই 'বলা হয়' দিয়ে। কুরতুবী ও বাগাভী দুজনেই উল্লেখ করেন, এখানে ফাসাব্বিহ মানে নামাজ পড়ো: ফাসাল্লি বিযিকরি রাব্বিকা ওয়া বিআমরিহি, তোমার রবের জিকিরসহ ও তাঁর আদেশ মেনে নামাজ পড়ো। কুরতুবী আরও একটি যোগ করেন: তোমার মহান রবের নাম স্মরণ করো এবং তাঁর তাসবীহ করো। সব মিলিয়ে তাফসীরকারেরা চারটি দরজা খুলে দেন। নামেরই তাসবীহ, নাম ধরে ডেকে তাসবীহ, নামাজ, আর নাম নিয়ে তারপর তাসবীহ। উদ্ধৃত মতগুলোর কোনোটিকে অন্যটির উপরে তুলে কেউ তর্ক করেননি, এ লেখাও তাদের মধ্যে কোনোটিকে বেছে নিচ্ছে না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an takes the widest view. The command, it says, includes all kinds of tasbihat, within salah and outside salah; and salah itself is sometimes referred to as tasbih, so the verse also enjoins keeping up the regular prayer. That stands close to the reading of pray which al-Qurtubi and al-Baghawi report, without pushing the others aside. A reader can let the verse reach every place where the name of Allah is glorified, from the five prayers to a word said quietly on the way home, and none of the commentators fetched here would narrow it.",
+            "bn": "মাআরিফুল কুরআন সবচেয়ে প্রশস্ত দৃষ্টিতে দেখে। তার কথায়, এ আদেশের ভেতরে সব রকম তাসবীহ পড়ে, নামাজের ভেতরের ও বাইরের। আর নামাজকেও কখনো কখনো তাসবীহ বলা হয়। তাই আয়াতটি নিয়মিত নামাজ কায়েম রাখারও আদেশ দেয়। কুরতুবী ও বাগাভী যে 'নামাজ পড়ো' ব্যাখ্যা উল্লেখ করেন, এটি তার কাছাকাছি, তবে বাকিগুলোকে সরিয়ে দেয় না। পাঠক চাইলে আয়াতটিকে সেই প্রতিটি জায়গায় পৌঁছে দিতে পারেন, যেখানে আল্লাহর নামের তাসবীহ হয়। পাঁচ ওয়াক্তের নামাজ থেকে শুরু করে বাড়ি ফেরার পথে আস্তে বলা একটি কথা পর্যন্ত। এখানে দেখা কোনো তাফসীর এ পরিধি ছোট করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Far Above What Deniers Say",
+          "bn": "অস্বীকারকারীদের কথার বহু ঊর্ধ্বে"
+        },
+        "p": [
+          {
+            "en": "Al-Muyassar and as-Sa'di both name what the glorification clears Allah of. Al-Muyassar: glorify the name of your Lord, the Most Great, and declare Him free of what the wrongdoers and the deniers say; exalted is Allah, high above what they say. As-Sa'di writes it as his own praise rather than as a gloss: so glory be to our Lord, the Most Great, exalted and far above what the wrongdoers and the deniers say. The surah has named such denial before, at 56:57, where the question is why they do not affirm the truth, and at 56:92.",
+            "bn": "মুয়াসসার ও সা'দী দুজনেই বলে দেন, তাসবীহ আল্লাহকে কিসের থেকে পবিত্র ঘোষণা করে। মুয়াসসারের ভাষ্য: আপনার মহান রবের নামের তাসবীহ করুন, আর জালিম ও অস্বীকারকারীরা যা বলে তা থেকে তাঁকে পবিত্র ঘোষণা করুন। তারা যা বলে, আল্লাহ তার বহু ঊর্ধ্বে। সা'দী কথাটি লেখেন ব্যাখ্যা হিসেবে নয়, নিজের প্রশংসা হিসেবে: কাজেই আমাদের মহান রব পবিত্র, জালিম ও অস্বীকারকারীদের কথার বহু ঊর্ধ্বে তিনি। এমন অস্বীকারের কথা সূরাটি আগেও তুলেছে। ৫৬:৫৭ আয়াতে প্রশ্ন উঠেছে, তারা কেন সত্য মেনে নেয় না। আর ৫৬:৯২ আয়াতেও।"
+          },
+          {
+            "en": "As-Sa'di then closes his commentary on the surah with praise: al-hamdu lillahi rabbi l-'alamin, hamdan kathiran tayyiban mubarakan fih, all praise to Allah, Lord of the worlds, abundant, good and blessed praise. The commentator answered the last verse by doing what it asks. One caution belongs here. The verse names a stance, denial, and no person. It licenses no verdict on any living person or community, and it does not hand the reader a list of deniers to sentence. What it hands the reader is a sentence to say about Allah.",
+            "bn": "সা'দী এরপর সূরার তাফসীর শেষ করেন প্রশংসা দিয়ে: আলহামদু লিল্লাহি রাব্বিল আলামীন, হামদান কাসীরান তাইয়িবান মুবারাকান ফীহ। সকল প্রশংসা আল্লাহর, যিনি জগৎসমূহের রব, এমন প্রশংসা যা অঢেল, পবিত্র ও বরকতময়। শেষ আয়াতের জবাব তিনি দিলেন আয়াতটি যা চায় তা করে দেখিয়ে। এখানে একটি সতর্কতা জরুরি। আয়াতটি একটি অবস্থানের নাম নেয়, অস্বীকার। কোনো মানুষের নাম নেয় না। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে রায় দেওয়ার অনুমতি এ আয়াত দেয় না। পাঠকের হাতে অস্বীকারকারীদের কোনো তালিকা তুলে দেয় না। তুলে দেয় আল্লাহ সম্পর্কে বলার মতো একটি কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hinged on the Truth of Certainty",
+          "bn": "সুনিশ্চিত সত্যের পরের ধাপ"
+        },
+        "p": [
+          {
+            "en": "The fa makes 56:95 the hinge of the command. Ibn Kathir's abridged English glosses that verse: this news is the truth; there is no doubt about it, nor escape from it for anyone; and then he moves straight to the command to glorify. The news is what the closing passage has just set out, three ways of being met at death, which the articles on 56:91, 56:93 and 56:94 treat and which are not retold here. Having heard it, the listener is not told to argue, and not told only to fear. He is told to glorify.",
+            "bn": "'ফা' শব্দটি আদেশটিকে ৫৬:৯৫-এর উপর দাঁড় করায়। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি ভাষ্য ওই আয়াতের ব্যাখ্যায় বলে: এ সংবাদ সত্য, এতে কোনো সন্দেহ নেই, আর কারও এর থেকে পালানোর পথও নেই। তারপরই তিনি সরাসরি তাসবীহর আদেশে চলে যান। সংবাদটি হলো শেষ অংশে সদ্য বলা মৃত্যুর সময়ের তিনটি ভিন্ন অভ্যর্থনা। ৫৬:৯১, ৫৬:৯৩ ও ৫৬:৯৪ আয়াতের লেখায় তা আলোচিত, এখানে আবার বলা হলো না। এ খবর শোনার পর শ্রোতাকে তর্ক করতে বলা হয়নি, শুধু ভয় পেতেও বলা হয়নি। বলা হয়েছে তাসবীহ করতে।"
+          },
+          {
+            "en": "The same pairing comes in al-Haqqah. There 69:51 says wa innahu la-haqq al-yaqin, and it is the truth of certainty, and 69:52 follows with the very same four words. Within al-Waqi'ah the words have already been heard once, at 56:74, after the questions about the seed that is sown, the water that is drunk and the fire that is lit. So the Qur'an brings the reader to this glorification from two directions: from signs already present in daily life, and from news of what is still to come. Both roads end at the same response.",
+            "bn": "একই জোড় দেখা যায় সূরা হাক্কায়। সেখানে ৬৯:৫১ বলে ওয়া ইন্নাহু লাহাক্কুল ইয়াকীন, আর নিশ্চয়ই তা সুনিশ্চিত সত্য। তারপর ৬৯:৫২-তে হুবহু এই চারটি শব্দ। ওয়াকিআর ভেতরেও শব্দগুলো একবার এসে গেছে, ৫৬:৭৪-এ। সেখানে আগে প্রশ্ন ছিল বোনা বীজ, পান করা পানি আর জ্বালানো আগুন নিয়ে। কুরআন তাই পাঠককে দুই দিক থেকে এই তাসবীহে নিয়ে আসে। এক দিকে প্রতিদিনের জীবনে চোখের সামনে থাকা নিদর্শন, অন্য দিকে সামনে যা আসছে তার সংবাদ। দুই পথই এসে থামে একই জবাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Carried Into the Bowing",
+          "bn": "রুকুতে পৌঁছে যাওয়া কথা"
+        },
+        "p": [
+          {
+            "en": "The narrations the commentators attach to this verse lead into the prayer. Ibn Kathir, al-Qurtubi and al-Baghawi all bring the report of 'Uqba ibn 'Amir al-Juhani (RA) that when this verse came down, the Messenger of Allah ﷺ told them to use it in their bowing, and later gave the command of 87:1 its place in prostration. Al-Qurtubi names Abu Dawud for it, and the page for Sunan Abu Dawud 869 confirms it. Its full wording, with the note that the page shows no grading, is given in the article on 87:1 and is not repeated here.",
+            "bn": "এ আয়াতের সঙ্গে তাফসীরকারেরা যে বর্ণনাগুলো জুড়েছেন, সেগুলো পাঠককে নামাজের ভেতরে নিয়ে যায়। ইবন কাসীর, কুরতুবী ও বাগাভী তিনজনই উকবা ইবন আমির জুহানী (রাঃ)-এর বর্ণনা আনেন। এ আয়াত নাযিল হলে রাসূলুল্লাহ ﷺ তাঁদের বলেছিলেন এটি রুকুতে রাখতে, আর পরে ৮৭:১-এর আদেশকে জায়গা দিয়েছিলেন সিজদায়। কুরতুবী এর জন্য আবু দাউদের নাম নেন, আর সুনানে আবু দাউদ ৮৬৯-এর পাতায় তা পাওয়া যায়। এর পূর্ণ ভাষ্য, সঙ্গে পাতায় কোনো মান উল্লেখ না থাকার কথা, ৮৭:১ আয়াতের লেখায় দেওয়া আছে। এখানে আবার বলা হলো না।"
+          },
+          {
+            "en": "Al-Baghawi then brings, through at-Tirmidhi, the report of Hudhayfa (RA). In at-Tirmidhi's wording as the page gives it: Hudhaifah narrated that : he performed Salat with the Prophet, and that while he was bowing he would say: (Subhana Rabbiyal Azim); \"Glorious is my Lord the Magnificent\" and while prostrating: (Subhana Rabbiyal A'la) 'Glorious is my Lord the Most High.' And he would not recite an Ayah mentioning mercy, except that he would stop and ask (for mercy), and he would not recite an Ayah mentioning punishment, except that he would stop and seek refuge (with Allah from it). (Jami' at-Tirmidhi 262) At-Tirmidhi grades it hasan sahih.",
+            "bn": "এরপর বাগাভী তিরমিযীর সূত্রে হুযাইফা (রাঃ)-এর বর্ণনা আনেন। পাতায় তিরমিযীর যে ভাষ্য আছে, তার বাংলা: হুযাইফা বর্ণনা করেন, তিনি নবী ﷺ-এর সঙ্গে নামাজ পড়েছিলেন। নবী ﷺ রুকুতে বলতেন: সুবহানা রাব্বিয়াল আযীম, আমার মহান রব পবিত্র। আর সিজদায় বলতেন: সুবহানা রাব্বিয়াল আ'লা, আমার সর্বোচ্চ রব পবিত্র। রহমতের কথা আছে এমন কোনো আয়াত পড়লে তিনি থেমে যেতেন এবং (রহমত) চাইতেন। আর আজাবের কথা আছে এমন কোনো আয়াত পড়লে থেমে যেতেন এবং (আল্লাহর কাছে তা থেকে) আশ্রয় চাইতেন। (জামে তিরমিযী ২৬২) তিরমিযী একে হাসান সহীহ বলেছেন।"
+          },
+          {
+            "en": "The two reports fit together. The first places the verse in the bowing; the second shows what was said there, with the verse's own word kept: Subhana Rabbiyal Azim, Glorious is my Lord the Magnificent. The second report also carries a habit that suits a surah full of mercy and warning. At a verse of mercy he would stop and ask; at a verse of punishment he would stop and seek refuge. A reader who reaches 56:96 has just passed both kinds, the rest and fragrance of 56:89 and the scalding water of 56:93.",
+            "bn": "দুটি বর্ণনা একে অপরের সঙ্গে মিলে যায়। প্রথমটি আয়াতকে রুকুতে বসিয়ে দেয়। দ্বিতীয়টি দেখায় সেখানে আসলে কী বলা হতো, আর আয়াতের নিজের শব্দ 'আযীম' তাতে অটুট: সুবহানা রাব্বিয়াল আযীম। দ্বিতীয় বর্ণনায় আরেকটি অভ্যাসও আছে, যা রহমত আর সতর্কবাণীতে ভরা এই সূরার সঙ্গে খুব মানায়। রহমতের আয়াতে তিনি থেমে চাইতেন, আজাবের আয়াতে থেমে আশ্রয় চাইতেন। ৫৬:৯৬-এ পৌঁছানো পাঠক সদ্য দুই রকম আয়াতই পেরিয়ে এসেছেন। ৫৬:৮৯-এর প্রশান্তি ও সুগন্ধ, আর ৫৬:৯৩-এর ফুটন্ত পানি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Narrations Weighed One by One",
+          "bn": "বর্ণনাগুলো একে একে যাচাই"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir closes his comment on the verse with the hadith that, he notes, al-Bukhari placed at the end of his book, from Abu Hurayra (RA): two phrases, subhana-llahi wa bi-hamdih and subhana-llahi l-'azim, light on the tongue, heavy in the balance and beloved to the Most Merciful. Al-Baghawi brings it too, through al-Bukhari. The page for Sahih al-Bukhari 7563 confirms it with the chain Ibn Kathir gives, and its whole wording is quoted in the article on 7:8. The second phrase carries this verse's own word, al-'azim.",
+            "bn": "ইবন কাসীর এ আয়াতের আলোচনা শেষ করেন সেই হাদীস দিয়ে, যা তাঁর ভাষায় বুখারী তাঁর গ্রন্থের একেবারে শেষে রেখেছেন। বর্ণনাকারী আবু হুরাইরা (রাঃ)। দুটি বাক্য: সুবহানাল্লাহি ওয়া বিহামদিহি এবং সুবহানাল্লাহিল আযীম। জিহ্বায় হালকা, মীযানে ভারী, আর রহমানের কাছে প্রিয়। বাগাভীও বুখারীর সূত্রে এটি আনেন। সহীহ বুখারী ৭৫৬৩-এর পাতা ইবন কাসীরের দেওয়া সনদসহ তা নিশ্চিত করে, আর এর পূর্ণ ভাষ্য ৭:৮ আয়াতের লেখায় উদ্ধৃত আছে। দ্বিতীয় বাক্যটিতে আছে এ আয়াতেরই শব্দ, আল-আযীম।"
+          },
+          {
+            "en": "Two more reports need lighter handling. Ibn Kathir and al-Baghawi bring, from Jabir (RA), a report about the reward for saying subhana-llahi l-'azim wa bi-hamdih. At-Tirmidhi grades it hasan sahih gharib, saying it is known only through Abu z-Zubayr from Jabir (Jami' at-Tirmidhi 3464). Because he calls it gharib, it is mentioned here and not quoted. Al-Baghawi also relays, through Ibn Wahb from Abu Tayba, a report from Ibn Mas'ud (RA) about reciting al-Waqi'ah every night. He names no collection and gives no grading, so it stands as al-Baghawi's narration only, and nothing in this article rests on it.",
+            "bn": "আরও দুটি বর্ণনা হালকা হাতে ধরতে হয়। ইবন কাসীর ও বাগাভী জাবির (রাঃ) থেকে একটি বর্ণনা আনেন, সুবহানাল্লাহিল আযীম ওয়া বিহামদিহি বলার প্রতিদান নিয়ে। তিরমিযী একে হাসান সহীহ গারীব বলেছেন, আর জানিয়েছেন, আবুয যুবাইরের মাধ্যমে জাবির থেকে ছাড়া এটি জানা যায় না (জামে তিরমিযী ৩৪৬৪)। তিনি একে গারীব বলেছেন বলে এখানে শুধু উল্লেখ করা হলো, উদ্ধৃত করা হলো না। বাগাভী ইবন ওয়াহবের মাধ্যমে আবু তাইবা থেকে ইবন মাসউদ (রাঃ)-এর একটি বর্ণনাও আনেন, প্রতি রাতে সূরা ওয়াকিআ পড়া নিয়ে। তিনি কোনো সংকলনের নাম নেন না, কোনো মানও বলেন না। তাই এটি কেবল বাগাভীর বর্ণনা হিসেবেই থাকল, এ লেখার কোনো কথা এর উপর দাঁড়িয়ে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ending Where the Surah Ends",
+          "bn": "সূরা যেখানে থামে, সেখানেই থামা"
+        },
+        "p": [
+          {
+            "en": "Looking back once, briefly: al-Waqi'ah opened on the Event that will befall (56:1), which brings some down and raises others, and sorted people into three kinds. It set the seed, the water and the fire before the listener, swore by the setting of the stars that this is a noble Qur'an (56:75 to 56:77), and stood beside the soul at the throat (56:83). It closed on three ways of being met. After all of that, its last word to the reader is neither a new scene nor a new warning. It is something for the tongue and the heart to do.",
+            "bn": "একবার সংক্ষেপে পেছনে তাকানো যাক। সূরা ওয়াকিআ শুরু হয়েছিল সেই অবশ্যম্ভাবী ঘটনার কথায় (৫৬:১), যা কাউকে নামিয়ে দেবে, কাউকে তুলে দেবে। মানুষকে ভাগ করেছিল তিনটি দলে। শ্রোতার সামনে রেখেছিল বীজ, পানি আর আগুন। নক্ষত্রের অস্ত যাওয়ার জায়গার কসম খেয়ে বলেছিল, এ এক মর্যাদাপূর্ণ কুরআন (৫৬:৭৫ থেকে ৫৬:৭৭)। দাঁড়িয়েছিল কণ্ঠনালিতে পৌঁছে যাওয়া প্রাণের পাশে (৫৬:৮৩)। শেষ করেছিল তিনটি ভিন্ন অভ্যর্থনার কথায়। এত কিছুর পর পাঠকের জন্য তার শেষ কথা নতুন কোনো দৃশ্য নয়, নতুন কোনো সতর্কবাণীও নয়। এ এমন এক কাজ, যা করবে জিহ্বা আর অন্তর।"
+          },
+          {
+            "en": "That gives the reader a way to finish this surah, and a habit for much else. When a verse has made the truth plain, the fitting answer is not to close the page in silence. It is to glorify: to declare that Allah is free of every flaw, of everything the deniers say, and of anything one's own careless thoughts have imagined about Him. The commentators read the command in several ways, and every one of them ends in the same act. The bowing of the next prayer is the nearest place to begin, with the words the Prophet ﷺ said there.",
+            "bn": "এতে পাঠক এই সূরা শেষ করার একটা উপায় পান, আর আরও অনেক কিছুর জন্য একটা অভ্যাস। কোনো আয়াত যখন সত্যকে পরিষ্কার করে দেয়, তখন চুপচাপ পাতা বন্ধ করা উপযুক্ত জবাব নয়। উপযুক্ত জবাব তাসবীহ। ঘোষণা করা যে আল্লাহ সব দোষ থেকে পবিত্র। অস্বীকারকারীরা যা বলে তা থেকে পবিত্র। আর নিজের অসতর্ক ভাবনা তাঁর সম্পর্কে যা কল্পনা করেছে, তা থেকেও পবিত্র। তাফসীরকারেরা আদেশটি নানাভাবে পড়েছেন, কিন্তু প্রতিটি পাঠ গিয়ে থামে একই কাজে। শুরু করার সবচেয়ে কাছের জায়গা আগামী নামাজের রুকু, যেখানে নবী ﷺ যে কথা বলতেন সেটাই বলা।"
+          }
+        ]
+      }
+    ]
   }
 });
