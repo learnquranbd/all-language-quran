@@ -2687,6 +2687,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "50:39": {
+    "sections": [
+      {
+        "h": {
+          "en": "Twelve Words After Six Days",
+          "bn": "ছয় দিনের পরে বারো শব্দ"
+        },
+        "p": [
+          {
+            "en": "Fa-sbir 'ala ma yaquluna wa sabbih bi-hamdi rabbika qabla tulu'i sh-shamsi wa qabla l-ghurub: so be patient over what they say, and glorify with the praise of your Lord before the rising of the sun and before the setting. The verse is twelve Arabic words carrying two commands. Its opening fa, so, ties it to what came before. The previous verse, 50:38, spoke of the heavens and the earth created in six days with no weariness touching their Maker; this verse turns to the Prophet ﷺ and what he has to carry.",
+            "bn": "ফাসবির আলা মা ইয়াকূলূনা ওয়া সাব্বিহ বিহামদি রাব্বিকা কাবলা তুলূইশ শামসি ওয়া কাবলাল গুরূব: ওরা যা বলে তাতে ধৈর্য ধরো, আর সূর্য ওঠার আগে ও ডোবার আগে তোমার রবের প্রশংসাসহ তাঁর পবিত্রতা ঘোষণা করো। আরবিতে বারোটি শব্দ, তাতে দুটি হুকুম। শুরুর 'ফা', অর্থাৎ 'কাজেই', আয়াতটিকে আগের কথার সঙ্গে বেঁধে দেয়। আগের আয়াত ৫০:৩৮ বলেছে, আসমান-জমিন আর এ দুয়ের মাঝের সব কিছু ছয়টি দিনে সৃষ্টি হয়েছে, অথচ স্রষ্টাকে কোনো ক্লান্তি ছোঁয়নি। এ আয়াত সেখান থেকে ফিরে আসে নবী ﷺ-এর দিকে, তাঁকে যা বইতে হচ্ছে তার দিকে।"
+          },
+          {
+            "en": "Ibn Kathir reads the passage as one line of thought. Generations stronger than these deniers were destroyed; that is a reminder for whoever has a heart; the One who made the heavens and earth without fatigue is able to raise the dead; and then the Messenger is told to bear with those who deny him and to glorify his Lord. The next verse, 50:40, carries the glorifying into the night and after the prostrations, and 50:41 opens the scene of the Caller. This article stays with the two commands of 50:39.",
+            "bn": "ইবন কাসীর পুরো অংশটিকে একটানা এক চিন্তা হিসেবে পড়েন। আগের যুগে এদের চেয়ে শক্তিশালী জাতি ধ্বংস হয়েছে। যার অন্তর আছে, তার জন্য এতে উপদেশ। যিনি ক্লান্তি ছাড়াই আসমান-জমিন বানিয়েছেন, মৃতকে জীবিত করা তাঁর পক্ষে সম্ভব। এরপর রসূলকে বলা হলো, যারা তাঁকে মিথ্যা বলে তাদের কথা সয়ে নিতে আর রবের তাসবীহ করতে। পরের আয়াত ৫০:৪০ এই তাসবীহকে টেনে নেয় রাতের ভেতরে আর সিজদার পরে, আর ৫০:৪১ খুলে দেয় আহ্বানকারীর দৃশ্য। এ লেখা থাকবে ৫০:৩৯-এর দুই হুকুমের সঙ্গেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Saying, Which Saying",
+          "bn": "কার কথা, কোন কথা"
+        },
+        "p": [
+          {
+            "en": "What they say: the verse does not name the speakers, and the commentators fill the gap in two ways. Most take them to be the deniers. Ibn Kathir says the verse means those who belie, and glosses the command: be patient with them and leave them with a gracious leaving. Al-Muyassar has: be patient, O Messenger, over what the deniers say, for Allah is lying in wait for them. Al-Qurtubi names the mushriks and adds the sense of the command: make their affair light upon yourself.",
+            "bn": "'ওরা যা বলে': বক্তা কারা, আয়াত তা বলেনি। তাফসীরকারেরা এই ফাঁক দুইভাবে পূরণ করেন। বেশির ভাগের মতে এরা অস্বীকারকারীরা। ইবন কাসীর বলেন, এখানে উদ্দেশ্য যারা মিথ্যা বলে উড়িয়ে দেয়। হুকুমটির ব্যাখ্যা দেন এভাবে: তাদের কথা সয়ে নাও, আর সুন্দরভাবে তাদের থেকে সরে থাকো। মুয়াসসারের ভাষায়: হে রসূল, অস্বীকারকারীরা যা বলে তাতে ধৈর্য ধরুন, আল্লাহ তাদের জন্য ওত পেতে আছেন। কুরতুবী বক্তাদের বলেন মুশরিক, আর হুকুমের অর্থ করেন: ওদের ব্যাপারটা নিজের কাছে হালকা করে নিন।"
+          },
+          {
+            "en": "As-Sa'di spells out the content: what they say in blame of you and in denial of what you brought. Al-Baghawi says simply: of their lies. At-Tabari reads the clause differently. For him the speakers are the Jews: be patient, O Muhammad, over what these Jews say, over what they forge against Allah and the lies they tell about Him, for Allah is lying in wait for them. Al-Qurtubi records a related reading under it is said: be patient over the Jews' saying that Allah rested on the Sabbath.",
+            "bn": "সা'দী কথাগুলোর ধরন খুলে বলেন: আপনার নিন্দা, আর আপনি যা নিয়ে এসেছেন তাকে মিথ্যা বলা। বাগাভী শুধু বলেন: তাদের মিথ্যাচার। তাবারী আয়াতটি পড়েন অন্যভাবে। তাঁর মতে বক্তারা ইহুদি: হে মুহাম্মাদ, এই ইহুদিরা যা বলে, আল্লাহর নামে যা বানায়, তাঁর সম্পর্কে যে মিথ্যা বলে, তাতে ধৈর্য ধরুন, আল্লাহ তাদের জন্য ওত পেতে আছেন। কুরতুবী 'বলা হয়' দিয়ে এর কাছাকাছি একটি মত আনেন: ইহুদিদের এই কথায় ধৈর্য ধরুন যে আল্লাহ শনিবারে বিশ্রাম নিয়েছিলেন।"
+          },
+          {
+            "en": "That last reading reaches back to 50:38, whose words no weariness touched Us answer exactly such a claim; Ibn Kathir relays Qatada saying so on that verse. Both readings stand in the sources, and this article does not choose between them. Where the Jews are meant, the verse speaks of a particular claim made in the Prophet's ﷺ time, as at-Tabari and al-Qurtubi report it. It describes what was said then, and it licenses no hostility toward any person or community living now.",
+            "bn": "এই শেষ মতটি ফিরে যায় ৫০:৩৮-এ। সেখানে 'আমাকে কোনো ক্লান্তি ছোঁয়নি' কথাটি ঠিক এমন দাবিরই জবাব। ইবন কাসীর ওই আয়াতের আলোচনায় কাতাদার এই কথা উদ্ধৃত করেছেন। দুটি মতই উৎসে আছে, এ লেখা কোনোটি বেছে নেয় না। যেখানে ইহুদিদের কথা ধরা হয়েছে, সেখানে আয়াত বলছে নবী ﷺ-এর যুগে তোলা নির্দিষ্ট একটি দাবির কথা, তাবারী ও কুরতুবী যেভাবে জানিয়েছেন। আয়াত সে সময়ে যা বলা হয়েছিল তারই বর্ণনা দেয়। আজকের কোনো মানুষ বা জনগোষ্ঠীর প্রতি বৈরিতার কোনো অনুমতি এতে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Revealed Before the Fighting",
+          "bn": "লড়াইয়ের হুকুমের আগে নাযিল"
+        },
+        "p": [
+          {
+            "en": "Was this patience a stage, or a standing rule? Al-Qurtubi gives the first answer in his own voice: the verse came down before the command to fight, so it is abrogated. Al-Baghawi makes the same observation more briefly, noting that this was before the command to fight them, without using the word abrogated. Al-Qurtubi then sets a second view beside his first, under it is said: the command stands fixed for the Prophet ﷺ and for his community.",
+            "bn": "এই ধৈর্য কি একটা পর্যায়ের হুকুম, নাকি স্থায়ী নিয়ম? প্রথম উত্তরটি কুরতুবী দেন নিজের ভাষায়: আয়াতটি নাযিল হয়েছে লড়াইয়ের হুকুমের আগে, তাই এটি মানসূখ, রহিত। বাগাভীও একই কথা বলেন আরও সংক্ষেপে: এটা ছিল তাদের সঙ্গে লড়াইয়ের হুকুম আসার আগের কথা। তবে 'মানসূখ' শব্দটি তিনি ব্যবহার করেননি। এরপর কুরতুবী প্রথম মতের পাশে 'বলা হয়' দিয়ে দ্বিতীয় একটি মত রাখেন: হুকুমটি নবী ﷺ আর তাঁর উম্মতের জন্য বহাল আছে।"
+          },
+          {
+            "en": "So the disagreement is real, and both sides are named here without a verdict. What the abrogation view concerns is the stance toward the deniers, bearing with them rather than confronting them; none of these commentators extends it to the glorifying in the second half of the verse. As-Sa'di, who does not raise abrogation at all, gives the practical line: occupy yourself away from them, and let the obedience of your Lord and His glorification take you from them, at the start of the day and at its end.",
+            "bn": "মতভেদটা তাই সত্যিকারের। দুই পক্ষের নাম এখানে রাখা হলো, রায় দেওয়া হলো না। রহিত হওয়ার মতটি যে বিষয়ে, তা হলো অস্বীকারকারীদের প্রতি আচরণ: মুখোমুখি না হয়ে তাদের কথা সয়ে যাওয়া। আয়াতের দ্বিতীয় অংশ, অর্থাৎ তাসবীহের হুকুম পর্যন্ত এঁদের কেউই রহিত হওয়ার কথা টানেননি। সা'দী রহিত হওয়ার প্রসঙ্গই তোলেন না। তিনি দেন কাজের কথা: ওদের ছেড়ে নিজেকে ব্যস্ত রাখুন। দিনের শুরুতে আর শেষে রবের আনুগত্য আর তাঁর তাসবীহে এমনভাবে ডুবে থাকুন, যাতে ওদের কথা মন থেকে সরে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Glorifying That Means Praying",
+          "bn": "যে তাসবীহ মানে নামাজ"
+        },
+        "p": [
+          {
+            "en": "Wa sabbih bi-hamdi rabbika: and glorify with the praise of your Lord. Ma'arif al-Qur'an explains the root: tasbih is declaring Allah free of every imperfection, and the word covers both the spoken declaration and acts of worship such as prayer. At-Tabari takes the second sense directly: pray, with the praise of your Lord, the morning prayer before sunrise and the 'Asr prayer before sunset. Al-Baghawi glosses it as pray, praising Allah, and al-Muyassar as pray to your Lord, praising Him.",
+            "bn": "ওয়া সাব্বিহ বিহামদি রাব্বিকা: আর তোমার রবের প্রশংসাসহ তাঁর পবিত্রতা ঘোষণা করো। মাআরিফুল কুরআন শব্দের মূলটা বুঝিয়ে দেয়। তাসবীহ মানে আল্লাহকে সব ত্রুটি থেকে পবিত্র ঘোষণা করা। মুখের ঘোষণা যেমন এর ভেতরে পড়ে, নামাজের মতো ইবাদতও তেমনি পড়ে। তাবারী সরাসরি দ্বিতীয় অর্থটি নেন: রবের প্রশংসাসহ সূর্য ওঠার আগে ফজরের নামাজ আর সূর্য ডোবার আগে আসরের নামাজ আদায় করো। বাগাভীর ব্যাখ্যা: আল্লাহর প্রশংসা করতে করতে নামাজ পড়ো। মুয়াসসারের ব্যাখ্যা: রবের প্রশংসা করে তাঁর জন্য নামাজ পড়ো।"
+          },
+          {
+            "en": "Which prayers, then? The largest group names two. At-Tabari reports it from Qatada, before sunrise for Fajr and before its setting for 'Asr, and from Ibn Zayd: before sunrise, the morning prayer; before setting, 'Asr. Al-Qurtubi gives the same from Abu Salih, and al-Baghawi and al-Muyassar state it as the meaning. Ma'arif al-Qur'an says that according to the majority of commentators, tasbih in this verse refers to prayer, and it too names the morning prayer and 'Asr.",
+            "bn": "তাহলে কোন নামাজ? সবচেয়ে বড় দলটি দুটি নামাজের নাম বলে। তাবারী কাতাদা থেকে জানান: সূর্য ওঠার আগে মানে ফজর, ডোবার আগে মানে আসর। ইবন যায়দ থেকেও একই কথা: সূর্য ওঠার আগে ফজর, ডোবার আগে আসর। কুরতুবী একই কথা আনেন আবু সালিহ থেকে। বাগাভী আর মুয়াসসার এটাকেই আয়াতের অর্থ হিসেবে বলেন। মাআরিফুল কুরআন জানায়, অধিকাংশ তাফসীরকারের মতে এ আয়াতে তাসবীহ মানে নামাজ। সে-ও ফজর আর আসরের নাম নেয়।"
+          },
+          {
+            "en": "Two other answers are recorded. Al-Qurtubi reports Ibn Abbas (RA) saying that before the setting means Zuhr and 'Asr together, and al-Baghawi relays the same from him with ruwiya, it is reported. Al-Qurtubi also lists, under it is said, that the five prayers are meant. As-Sa'di names no prayer at all: obedience and glorification at the beginning of the day and its end. The sources leave all these answers standing side by side, and so does this article.",
+            "bn": "আরও দুটি উত্তর পাওয়া যায়। কুরতুবী জানান, ইবন আব্বাস (রাঃ) বলেছেন: সূর্য ডোবার আগে মানে যোহর আর আসর দুটোই। বাগাভীও তাঁর কাছ থেকে একই কথা আনেন 'বর্ণিত আছে' বলে। কুরতুবী 'বলা হয়' দিয়ে আরেকটি মতও রাখেন: এখানে উদ্দেশ্য পাঁচ ওয়াক্ত নামাজ। সা'দী কোনো নামাজের নামই নেন না। তাঁর কথা শুধু দিনের শুরু আর শেষে আনুগত্য ও তাসবীহ। সবগুলো উত্তরই উৎসে পাশাপাশি দাঁড়িয়ে আছে। এ লেখাও সেগুলোকে সেভাবেই রেখে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Prayers Before the Isra'",
+          "bn": "ইসরার আগের দুই ফরজ নামাজ"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir adds a piece of history to the verse. In his account, before the Isra', the Night Journey, the obligatory prayer was two: one before sunrise at the time of Fajr, and one before sunset at the time of 'Asr. Standing in prayer at night, he says, was obligatory on the Prophet ﷺ and on his community for a year, and then its obligation was lifted for the community. After that, on the night of the Isra', Allah replaced all of it with five prayers.",
+            "bn": "ইবন কাসীর আয়াতটির সঙ্গে ইতিহাসের একটি টুকরো জুড়ে দেন। তাঁর বর্ণনামতে ইসরা, অর্থাৎ রাতের সফরের আগে ফরজ নামাজ ছিল দুটি। একটি সূর্য ওঠার আগে, ফজরের সময়ে। আরেকটি সূর্য ডোবার আগে, আসরের সময়ে। তিনি বলেন, রাতে নামাজে দাঁড়ানো নবী ﷺ আর তাঁর উম্মতের উপর এক বছর ফরজ ছিল। এরপর উম্মতের জন্য তার বাধ্যবাধকতা তুলে নেওয়া হয়। তারপর ইসরার রাতে আল্লাহ এ সব কিছুর জায়গায় দিলেন পাঁচ ওয়াক্ত নামাজ।"
+          },
+          {
+            "en": "Among the five, he notes, are the morning prayer and 'Asr, and these are the prayers before sunrise and before the setting. This is Ibn Kathir's account and is given here as his; the other commentators fetched for this verse do not set out the sequence, and this article does not present it as settled beyond his report. What his reading offers is a thread: the two hours this verse names were kept inside the five. For the night prayer itself, 17:79 and the next verse, 50:40, carry the discussion.",
+            "bn": "তিনি মনে করিয়ে দেন, পাঁচ ওয়াক্তের মধ্যেও আছে ফজর আর আসর, আর এ দুটোই সূর্য ওঠার আগের ও ডোবার আগের নামাজ। এটি ইবন কাসীরের বর্ণনা, এখানে তাঁর নামেই রাখা হলো। এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার আর কোনোটিতে এই ধারাক্রম নেই। তাই তাঁর বর্ণনার বাইরে এ লেখা এটাকে প্রতিষ্ঠিত সত্য বলে দাবি করে না। তাঁর পাঠ থেকে একটা সুতো অবশ্য পাওয়া যায়: এ আয়াত যে দুই সময়ের নাম নেয়, পাঁচ ওয়াক্তের ভেতরেও সে দুটি রয়ে গেছে। রাতের নামাজের আলোচনা ১৭:৭৯ আর পরের আয়াত ৫০:৪০-এর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Fourteenth Night's Moon",
+          "bn": "চৌদ্দ তারিখের রাতের চাঁদ"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir and al-Qurtubi both bring the narration of Jarir ibn 'Abdullah (RA) under this verse. Ibn Kathir cites it through Imam Ahmad and says that al-Bukhari, Muslim and the rest of the Group recorded it through Isma'il; al-Qurtubi calls it agreed upon, in Muslim's wording. Ma'arif al-Qur'an quotes its closing part by way of al-Qurtubi. Al-Bukhari records it more than once, and in one of his wordings (4851) it is the Prophet ﷺ himself who recites the verse at the end.",
+            "bn": "ইবন কাসীর ও কুরতুবী দুজনেই এ আয়াতের আলোচনায় জারীর ইবন আবদুল্লাহ (রাঃ)-এর বর্ণনা আনেন। ইবন কাসীর এটি আনেন ইমাম আহমাদের সূত্রে, আর বলেন, বুখারী, মুসলিম ও বাকি সংকলকেরা ইসমাঈলের সূত্রে এটি বর্ণনা করেছেন। কুরতুবী একে বলেন বুখারী-মুসলিম উভয়ের সর্বসম্মত বর্ণনা, শব্দ মুসলিমের। মাআরিফুল কুরআন কুরতুবীর হাত ধরে এর শেষ অংশটুকু উদ্ধৃত করে। বুখারী এটি একাধিক জায়গায় এনেছেন। তাঁর একটি পাঠে (৪৮৫১) শেষে আয়াতটি তিলাওয়াত করেন নবী ﷺ নিজেই।"
+          },
+          {
+            "en": "That wording runs: \"We were in the company of the Prophet (ﷺ) on a fourteenth night (of the lunar month), and he looked at the (full) moon and said, 'You will see your Lord as you see this moon, and you will have no trouble in looking at Him. So, whoever can, should not miss the offering of prayers before sunrise (Fajr prayer) and before sunset ('Asr prayer).' Then the Prophet (ﷺ) recited: And celebrate the praises of your Lord before the rising of the sun and before (its) setting.\"",
+            "bn": "সেই পাঠটি এরকম: \"আমরা চান্দ্রমাসের চৌদ্দ তারিখের রাতে নবী ﷺ-এর সঙ্গে ছিলাম। তিনি পূর্ণিমার চাঁদের দিকে তাকিয়ে বললেন: 'তোমরা তোমাদের রবকে দেখবে, যেমন এই চাঁদকে দেখছ। তাঁকে দেখতে তোমাদের কোনো কষ্ট হবে না। কাজেই যে পারে, সে যেন সূর্য ওঠার আগের নামাজ (ফজর) আর সূর্য ডোবার আগের নামাজ (আসর) ছুটে যেতে না দেয়।' তারপর নবী ﷺ তিলাওয়াত করলেন: আর সূর্য ওঠার আগে ও ডোবার আগে তোমার রবের প্রশংসাসহ তাঁর পবিত্রতা ঘোষণা করো।\""
+          },
+          {
+            "en": "In Muslim's wording (633) the explanation meaning 'Asr and Fajr follows the Prophet's ﷺ words, and it is Jarir who then recites, with the words before its setting, as the verse reads in 20:130, where this report is discussed. The narration speaks of the believers seeing their Lord; it is reported here as the hadith states it, with nothing added. What ties it to 50:39 is the pair of prayers it names, and the advice not to be overcome in them.",
+            "bn": "মুসলিমের পাঠে (৬৩৩) নবী ﷺ-এর কথার পরে ব্যাখ্যা আসে: অর্থাৎ আসর ও ফজর। তারপর আয়াত তিলাওয়াত করেন জারীর নিজে, আর তাঁর তিলাওয়াতে শব্দ 'ডোবার আগে' নয়, 'তার ডোবার আগে', যেমনটি আছে ২০:১৩০ আয়াতে। ওই আয়াতের আলোচনায় বর্ণনাটি বিস্তারিত এসেছে। হাদীসটি মুমিনদের রবকে দেখার কথা বলে। হাদীস যেমন বলেছে, এখানে তেমনই জানানো হলো, কিছু যোগ করা হলো না। ৫০:৩৯-এর সঙ্গে এর বাঁধন হলো ওই দুই নামাজ, আর সেগুলোতে হেরে না যাওয়ার উপদেশ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Words Kept at Dawn and Dusk",
+          "bn": "ভোর আর সন্ধ্যার বাঁধা কথা"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an grants that most commentators take this tasbih as prayer, then adds that the general word also takes in the invocations authentic hadiths encourage at morning and evening. Its first narration from Abu Hurayrah (RA), which Muslim records (2692), runs: \"He who recites in the morning and in the evening (these words): 'Exalted is Allah (He is free from imperfection) and all praise is due to Him' one hundred times, he would not bring on the Day of Resurrection anything excellent than this except one who utters these words or utters more than these words.\"",
+            "bn": "মাআরিফুল কুরআন মেনে নেয় যে অধিকাংশ তাফসীরকার এখানে তাসবীহ বলতে নামাজ বুঝেছেন। তবু সে যোগ করে, শব্দটি ব্যাপক, তাই সকাল-সন্ধ্যার যেসব জিকিরে সহীহ হাদীস উৎসাহ দিয়েছে, সেগুলোও এর ভেতরে পড়ে। আবু হুরায়রা (রাঃ) থেকে তার প্রথম বর্ণনাটি মুসলিম এনেছেন (২৬৯২): \"যে সকালে ও সন্ধ্যায় একশ বার বলে: 'আল্লাহ পবিত্র, আর সব প্রশংসা তাঁরই', কিয়ামতের দিন সে যা নিয়ে আসবে তার চেয়ে উত্তম কিছু কেউ আনতে পারবে না। তবে যে একই কথা ততবার বা তার বেশি বলেছে, সে ছাড়া।\""
+          },
+          {
+            "en": "Ma'arif, citing Tafsir Mazhari, gives both of its narrations to al-Bukhari and Muslim; the morning-and-evening wording was confirmed here in Muslim, and that is how it is cited. The second narration, which al-Bukhari records (6405), speaks of saying Subhan Allah wa bihamdihi a hundred times in a day, with sins forgiven even if they were as much as the foam of the sea. It names no hour, so it is not tied to this verse; Ma'arif sets it beside the first as part of the same wider sense of tasbih.",
+            "bn": "তাফসীরে মাযহারীর সূত্রে মাআরিফুল কুরআন দুটি বর্ণনাকেই বুখারী ও মুসলিমের বলে উল্লেখ করেছে। সকাল-সন্ধ্যার পাঠটি এখানে মুসলিমে মিলিয়ে দেখা হয়েছে, তাই উদ্ধৃতিও মুসলিমের নামে। দ্বিতীয় বর্ণনাটি বুখারী এনেছেন (৬৪০৫)। তাতে বলা হয়েছে, দিনে একশ বার 'সুবহানাল্লাহি ওয়া বিহামদিহী' বললে গুনাহ মাফ হয়ে যায়, তা সাগরের ফেনার সমান হলেও। এতে কোনো সময়ের উল্লেখ নেই, তাই এটি এ আয়াতের সঙ্গে বাঁধা নয়। মাআরিফুল কুরআন তাসবীহের সেই ব্যাপক অর্থের অংশ হিসেবেই একে প্রথমটির পাশে রেখেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Patience Fed by Praise",
+          "bn": "প্রশংসায় পুষ্ট ধৈর্য"
+        },
+        "p": [
+          {
+            "en": "Set the two halves of the verse side by side and the pairing explains itself. The first half names a burden, words of blame and denial that will not stop because they are answered. The second does not offer an answer to them. It offers a place to go, twice a day, at the two edges of daylight. As-Sa'di's line fits this exactly: be busy away from them with your Lord. Glorification here is not an escape from the patience; it is what keeps the patience supplied.",
+            "bn": "আয়াতের দুই অংশ পাশাপাশি রাখলে জোড়াটার মানে নিজেই খুলে যায়। প্রথম অংশ একটা বোঝার নাম বলে: নিন্দা আর অস্বীকারের কথা, যা জবাব দিলেও থামে না। দ্বিতীয় অংশ সেসব কথার কোনো জবাব দেয় না। দেয় যাওয়ার একটা জায়গা, দিনে দুবার, দিনের আলোর দুই কিনারে। সা'দীর কথাটা এখানে ঠিক খাপ খায়: ওদের ছেড়ে রবকে নিয়ে ব্যস্ত থাকুন। এখানে তাসবীহ ধৈর্য থেকে পালানোর পথ নয়। ধৈর্যের রসদ আসে এখান থেকেই।"
+          },
+          {
+            "en": "The practice is close at hand. Guard Fajr before the sun rises and 'Asr before it sets, and let neither be the first thing a hard day pushes aside. Keep a few words of praise at morning and evening, without waiting to feel calm first. When someone's words follow you through the day, bring them to these two appointments instead of rehearsing replies. 50:42, a few verses on, speaks of the Day they will hear the blast in truth; until then, what they say is borne, and the Lord is praised.",
+            "bn": "কাজটা হাতের নাগালেই। সূর্য ওঠার আগে ফজর আর ডোবার আগে আসর আগলে রাখুন। কঠিন দিনে যেন এ দুটিই সবার আগে বাদ না পড়ে। সকাল-সন্ধ্যায় প্রশংসার কয়েকটি কথা নিয়ম করে বলুন, মন শান্ত হওয়ার অপেক্ষা না করেই। কারও কথা যদি সারাদিন পিছু নেয়, মনে মনে জবাব সাজানোর বদলে সেগুলো নিয়ে যান এই দুই সাক্ষাতের সময়ে। কয়েক আয়াত পরে ৫০:৪২ বলে সেই দিনের কথা, যেদিন তারা সত্যিই এক বিকট ধ্বনি শুনবে। ততদিন ওদের কথা সয়ে যাওয়া, আর রবের প্রশংসা করে যাওয়া।"
+          }
+        ]
+      }
+    ]
+  },
   "50:40": {
     "sections": [
       {

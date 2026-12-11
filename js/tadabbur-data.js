@@ -54689,6 +54689,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Lean on Allah rather than on your own strength while you can still turn to Him, and read Thamud's fall as a warning to yourself, never as a verdict on anyone.",
     "lessonBn": "যতক্ষণ ফেরার সুযোগ আছে, নিজের শক্তির উপর নয়, আল্লাহর উপর ভরসা রাখুন। আর সামূদের পতনকে পড়ুন নিজের জন্য সতর্কবাণী হিসেবে, কারও উপর রায় হিসেবে কখনো নয়।"
+  },
+  "50:39": {
+    "reflectionEn": "The verse opens by admitting there is something to bear: so be patient over what they say. It does not promise that the talk will stop, and it does not tell the Prophet ﷺ to answer every charge. In the same breath it gives him a second command: glorify your Lord with praise, before the sun rises and before it sets. The day is held at both ends by remembrance, so whatever is said in between is said inside it. Most of what wounds us arrives as words. Do I spend my mornings rehearsing replies, or meeting my Lord? And when a day has gone badly, is the prayer before sunset the first thing I let slip, or the place where I set the day down?",
+    "reflectionBn": "আয়াতের শুরুতেই স্বীকার করে নেওয়া হয়েছে যে সইবার মতো কিছু আছে: ওরা যা বলে, তাতে ধৈর্য ধরো। কথা থেমে যাবে, এমন প্রতিশ্রুতি এখানে নেই। প্রতিটি অভিযোগের জবাব দিতেও নবী ﷺ-কে বলা হয়নি। একই নিঃশ্বাসে এসেছে দ্বিতীয় হুকুম: সূর্য ওঠার আগে আর ডোবার আগে তোমার রবের প্রশংসাসহ তাঁর পবিত্রতা ঘোষণা করো। দিনের দুই মাথা বাঁধা পড়ল জিকিরে। মাঝখানে যত কথাই উঠুক, তা উঠছে এই দুই জিকিরের ভেতরেই। আমাদের যত কষ্ট, তার বেশির ভাগই আসে কথার পথ ধরে। আমার সকালগুলো কি কাটে মনে মনে জবাব সাজিয়ে, নাকি রবের সামনে দাঁড়িয়ে? আর দিনটা খারাপ গেলে সূর্যাস্তের আগের নামাজটাই কি আমি সবার আগে ছেড়ে দিই, নাকি সেখানেই দিনের বোঝা নামিয়ে রাখি?",
+    "pointsEn": [
+      "Whose words have I been carrying around this week, and have I brought them before my Lord even once?",
+      "Is the prayer before sunrise something I keep in its time, or something I make up for after I wake?",
+      "When the afternoon gets busy, what usually pushes 'Asr to its last minutes, and what would it take to move it forward?",
+      "Do I answer criticism faster than I turn to glorifying my Lord, and what might change if the order were reversed?",
+      "What few words of praise could I keep each morning and each evening, so that my day begins and ends with Him?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে কার কার কথা আমি মনের ভেতর বয়ে বেড়াচ্ছি? সেগুলো একবারও কি রবের সামনে নিয়ে গেছি?",
+      "সূর্য ওঠার আগের নামাজ কি আমি সময়মতো পড়ি, নাকি ঘুম ভাঙার পরে কাজা করে নিই?",
+      "বিকেলে ব্যস্ততা বাড়লে কোন জিনিসটা আসরকে ঠেলে শেষ মুহূর্তে নিয়ে যায়? সেটাকে আগে আনতে কী করতে হবে?",
+      "সমালোচনার জবাব দিতে আমি যত তাড়াতাড়ি করি, রবের তাসবীহের দিকে কি তত তাড়াতাড়ি ফিরি? ক্রমটা উল্টে দিলে কী বদলাতে পারে?",
+      "সকালে আর সন্ধ্যায় প্রশংসার কোন কয়েকটি কথা আমি নিয়ম করে বলতে পারি, যাতে দিনের শুরু আর শেষ দুটোই তাঁকে দিয়ে হয়?"
+    ],
+    "lessonEn": "When words wound you, don't rush to answer them; guard the prayers before sunrise and before sunset, and let glorifying your Lord carry the patience the day needs.",
+    "lessonBn": "কথার আঘাতে জবাব দিতে তাড়াহুড়া করবেন না। সূর্য ওঠার আগের আর ডোবার আগের নামাজ আগলে রাখুন, আর দিনের যত ধৈর্য দরকার, রবের তাসবীহ থেকেই তা জোগাড় করুন।"
   }
 };
 
