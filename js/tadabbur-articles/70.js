@@ -2967,6 +2967,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "70:41": {
+    "sections": [
+      {
+        "h": {
+          "en": "Where the Sworn Sentence Ends",
+          "bn": "শপথের বাক্য যেখানে থামে"
+        },
+        "p": [
+          {
+            "en": "'Ala an nubaddila khayran minhum wa-ma nahnu bi-masbuqin: to replace them with better than them, and We are not to be outdone. In Arabic it is eight words, and it does not stand alone. It completes the oath of 70:40, which ended on inna la-qadirun, indeed We are able, without yet saying able to do what. This verse supplies that object and then adds a clause of its own. At-Tabari and al-Qurtubi quote the two verses joined, and so does the English abridgement of Ibn Kathir, reading the ability and its object as one statement.",
+            "bn": "'আলা আন নুবাদ্দিলা খাইরাম মিনহুম ওয়ামা নাহনু বিমাসবূকীন: তাদের বদলে তাদের চেয়ে উত্তমদের আনতে, আর আমাকে কেউ পেছনে ফেলতে পারবে না। আরবিতে আটটি শব্দ, আর বাক্যটি একা দাঁড়ায় না। ৭০:৪০ আয়াতের শপথ শেষ হয়েছিল ইন্না লাকাদিরূন দিয়ে, অর্থাৎ আমি অবশ্যই সক্ষম। কিসে সক্ষম, সেখানে তা বলা হয়নি। এই আয়াত সেই ফাঁকটা পূরণ করে, তারপর নিজের একটি বাক্যাংশ যোগ করে। তাবারী ও কুরতুবী দুই আয়াতকে জুড়ে উদ্ধৃত করেন। ইবন কাসীরের ইংরেজি সংক্ষিপ্ত সংস্করণও তা-ই করে। তাঁদের কাছে সক্ষমতা আর তার বিষয় মিলে একটিই বক্তব্য।"
+          },
+          {
+            "en": "The verse has three parts. 'Ala an nubaddila names the act, which the Muyassar renders nastabdila bihim, to take others in exchange for them. Khayran minhum names what comes in: better than them. Wa-ma nahnu bi-masbuqin closes on a negative. Them points back to 70:36 and 70:37, the disbelievers gathered around the Prophet ﷺ in scattered groups on his right and his left, and 70:38 asks whether each of them hopes for a garden of delight. This article leaves the oath itself to 70:40 and the command of 70:42 to its own place.",
+            "bn": "আয়াতটির তিনটি অংশ। 'আলা আন নুবাদ্দিলা হলো কাজটি, মুয়াসসার যার ব্যাখ্যা দেয় নাসতাবদিলা বিহিম বলে, মানে তাদের বদলে অন্যদের নেওয়া। খাইরাম মিনহুম বলে কারা আসবে: তাদের চেয়ে উত্তম। ওয়ামা নাহনু বিমাসবূকীন শেষ হয় একটি না-বাচক কথায়। 'তাদের' বলতে ফিরে যেতে হয় ৭০:৩৬ ও ৭০:৩৭ আয়াতে। সেখানে সেই কাফিরদের কথা, যারা নবী ﷺ-এর ডানে-বাঁয়ে দলে দলে ভিড় করত। ৭০:৩৮ আয়াত জিজ্ঞেস করে, তাদের প্রত্যেকেই কি নিয়ামতে ভরা জান্নাতের আশা রাখে? শপথের আলোচনা রইল ৭০:৪০ আয়াতের জন্য, আর ৭০:৪২ আয়াতের আদেশ তার নিজের জায়গায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A People Brought in Their Place",
+          "bn": "তাদের জায়গায় অন্য এক জাতি"
+        },
+        "p": [
+          {
+            "en": "Four of the commentators read the replacement as the removal of these deniers and the bringing of others. At-Tabari's gloss is the fullest: We are able to destroy them and bring, from among creation, better than them, who obey Me and do not disobey Me. He adds that the people of interpretation said much the same. Al-Qurtubi's wording is close to his: We are able to destroy them, take them away, and bring better than them in merit, in obedience and in wealth.",
+            "bn": "চারজন তাফসীরকার এই বদলকে পড়েন এভাবে: এই অস্বীকারকারীদের সরিয়ে দিয়ে অন্যদের আনা। সবচেয়ে বিস্তারিত তাবারীর ব্যাখ্যা। তাঁর ভাষায়: আমি তাদের ধ্বংস করে সৃষ্টির মধ্য থেকে তাদের চেয়ে উত্তমদের আনতে সক্ষম, যারা আমার আনুগত্য করবে, নাফরমানি করবে না। তিনি যোগ করেন, তাফসীরের আলেমরাও মোটামুটি একই কথা বলেছেন। কুরতুবীর কথা তাঁর কাছাকাছি: আমি তাদের ধ্বংস করে সরিয়ে দিতে পারি, আর আনতে পারি এমন লোক, যারা মর্যাদায়, আনুগত্যে ও সম্পদে তাদের চেয়ে উত্তম।"
+          },
+          {
+            "en": "Al-Baghawi says: to create those who are worthier than them, amthal, and more obedient to Allah and His Messenger. The Muyassar says: to take in exchange for them a people more excellent than them and more obedient to Allah. Ibn Kathir records this reading as the choice of Ibn Jarir, that is at-Tabari: a nation that obeys Us and does not disobey Us. He adds that at-Tabari read it in the light of 47:38, where those who turn away are told that He will replace them with a people other than them, who will not be like them.",
+            "bn": "বাগাভী বলেন: তাদের চেয়ে যোগ্যতর, আমসাল, এবং আল্লাহ ও তাঁর রাসূলের প্রতি অধিক অনুগত লোক সৃষ্টি করা। মুয়াসসারের ভাষায়: তাদের বদলে এমন এক জাতিকে আনা, যারা তাদের চেয়ে শ্রেষ্ঠ এবং আল্লাহর প্রতি বেশি অনুগত। ইবন কাসীর জানান, এই ব্যাখ্যাটিই ইবন জারীর, অর্থাৎ তাবারী, বেছে নিয়েছিলেন: এমন এক জাতি, যারা আমার আনুগত্য করবে, নাফরমানি করবে না। ইবন কাসীর আরও বলেন, তাবারী আয়াতটি বুঝেছেন ৪৭:৩৮ আয়াতের আলোয়। সেখানে মুখ ফিরিয়ে নেওয়া লোকদের বলা হয়েছে, তিনি তাদের বদলে অন্য এক জাতিকে আনবেন, আর তারা এদের মতো হবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Better, Measured by Obedience",
+          "bn": "উত্তম, আনুগত্যের মাপে"
+        },
+        "p": [
+          {
+            "en": "Set these glosses side by side and one measure runs through all of them. At-Tabari's better people obey and do not disobey. The Muyassar's are more obedient to Allah, al-Baghawi's more obedient to Allah and His Messenger, and al-Qurtubi lists obedience among his three. None of them defines better by lineage, number or strength. Two add something of their own. Al-Qurtubi alone counts merit and wealth beside obedience, and al-Baghawi alone names the Messenger beside Allah, which fits a passage about people who gathered near the Prophet ﷺ and yet turned away from him.",
+            "bn": "ব্যাখ্যাগুলো পাশাপাশি রাখলে দেখা যায়, সবগুলোর ভেতর দিয়ে একটিই মাপকাঠি চলে গেছে। তাবারীর উত্তম লোকেরা আনুগত্য করে, নাফরমানি করে না। মুয়াসসারের কাছে তারা আল্লাহর প্রতি বেশি অনুগত, বাগাভীর কাছে আল্লাহ ও তাঁর রাসূলের প্রতি। কুরতুবীর তিনটি গুণের একটিও আনুগত্য। বংশ, সংখ্যা বা শক্তি দিয়ে কেউই 'উত্তম' মাপেননি। দুজন নিজের কিছু যোগ করেছেন। আনুগত্যের পাশে মর্যাদা আর সম্পদ গোনেন শুধু কুরতুবী। আর আল্লাহর পাশে রাসূলের নাম আনেন শুধু বাগাভী। যে অংশে নবী ﷺ-এর কাছে ভিড় করেও তাঁর থেকে মুখ ফিরিয়ে নেওয়া লোকদের কথা, সেখানে এই সংযোজন বেশ মানানসই।"
+          },
+          {
+            "en": "On this reading the threat lies in the contrast. The people addressed hoped, in 70:38, for a garden, while turning away from the Prophet ﷺ who called them to it. The verse tells them that the place they assumed was theirs could be given to others, and the commentators make clear what those others would have: the obedience these people withheld. None of the commentators names who the better people would be, or where or when they would come. The gloss stops at the description, and so does this article.",
+            "bn": "এ ব্যাখ্যায় হুঁশিয়ারিটা লুকিয়ে আছে বৈপরীত্যে। ৭০:৩৮ আয়াতে যাদের কথা, তারা জান্নাতের আশা করত, অথচ যিনি তাদের সেদিকে ডাকছিলেন, তাঁর থেকেই মুখ ফিরিয়ে রাখত। আয়াতটি তাদের জানিয়ে দেয়, যে জায়গাটাকে তারা নিজেদের বলে ধরে নিয়েছে, তা অন্যদের দিয়ে দেওয়া যায়। আর সেই অন্যদের মধ্যে কী থাকবে, তাফসীরকারেরা তা স্পষ্ট করেন: এরা যে আনুগত্য আটকে রেখেছিল, ঠিক সেটাই। উত্তম লোকেরা কারা, কোথায় বা কবে আসবে, কোনো তাফসীরকার তা বলেননি। ব্যাখ্যা বর্ণনাতেই থেমে যায়, এ লেখাও সেখানেই থামে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Brought Back in Better Bodies",
+          "bn": "আরও উত্তম দেহে ফিরিয়ে আনা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir reads the same words as being about the Day of Resurrection. In his Arabic tafsir, khayran minhum means that on that Day We bring them back in bodies better than these, since His power is equal to that. He supports it with 75:3 and 75:4: does man think that We will not gather his bones? Yes, We are able to put his very fingertips in order. On this reading the ones replaced are not swapped for other people; they are the same people, raised in a better frame.",
+            "bn": "ইবন কাসীর একই শব্দগুলোকে পড়েন কিয়ামতের দিনের প্রসঙ্গে। তাঁর আরবি তাফসীরে খাইরাম মিনহুম মানে: সেদিন আমি তাদের ফিরিয়ে আনব এখনকার দেহের চেয়ে উত্তম দেহে, কারণ তাঁর কুদরত তা করতে সক্ষম। এর সমর্থনে তিনি আনেন ৭৫:৩ ও ৭৫:৪ আয়াত: মানুষ কি ভাবে, আমি তার হাড়গুলো একত্র করব না? অবশ্যই করব, আমি তো তার আঙুলের ডগা পর্যন্ত ঠিকঠাক সাজিয়ে দিতে সক্ষম। এ পাঠে যাদের বদলানো হবে, তাদের জায়গায় অন্য মানুষ আসে না। তারাই আসে, তবে আরও উত্তম গড়নে।"
+          },
+          {
+            "en": "His second support is 56:60 and 56:61, and the wording there is close to this verse: We have decreed death among you, wa-ma nahnu bi-masbuqin, and We are not outdone, 'ala an nubaddila amthalakum, in replacing your likes and producing you in what you do not know. The same two phrases appear, in the opposite order, with your likes in place of better than them. Ibn Kathir then reports at-Tabari's preference and gives his own verdict: the first meaning is more evident, because the other verses point to it. He closes with: and Allah knows best.",
+            "bn": "তাঁর দ্বিতীয় দলিল ৫৬:৬০ ও ৫৬:৬১ আয়াত, যার শব্দ এই আয়াতের খুব কাছাকাছি: আমি তোমাদের মধ্যে মৃত্যু নির্ধারণ করেছি, ওয়ামা নাহনু বিমাসবূকীন, আমাকে কেউ পেছনে ফেলতে পারবে না, 'আলা আন নুবাদ্দিলা আমসালাকুম, তোমাদের মতো অন্যদের দিয়ে বদলে দিতে এবং তোমাদের এমন রূপে সৃষ্টি করতে, যা তোমরা জানো না। একই দুটি বাক্যাংশ সেখানে আছে, উল্টো ক্রমে। আর 'তাদের চেয়ে উত্তম'-এর জায়গায় আছে 'তোমাদের মতো'। এরপর ইবন কাসীর তাবারীর পছন্দের কথা জানান এবং নিজের রায় দেন: প্রথম অর্থটিই বেশি স্পষ্ট, কারণ অন্য আয়াতগুলো সেদিকেই ইঙ্গিত করে। শেষে বলেন: আল্লাহই ভালো জানেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Their Likes, and Yet Themselves",
+          "bn": "তাদের মতো, তবু তারাই"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di's note continues his comment on the oath and speaks of His power to replace their likes, amthalahum, while they are they themselves, bi-a'yanihim. He cites the end of 56:61, and produce you in what you do not know. On the closing clause he writes: no one gets ahead of Us, escapes Us or defeats Us when We wish to bring him back. Then he turns to what follows: once the raising and the recompense are established, and they still persist in denial and in refusing to yield to Allah's signs.",
+            "bn": "সা'দীর টীকা শপথ নিয়ে তাঁর আলোচনারই ধারাবাহিকতা। তিনি বলেন আল্লাহর এমন কুদরতের কথা, যা দিয়ে তাদের মতো লোক, আমসালাহুম, আনা যায়, অথচ তারা সেই মানুষগুলোই, বি-আ'য়ানিহিম। দলিল হিসেবে তিনি আনেন ৫৬:৬১ আয়াতের শেষাংশ: আর তোমাদের এমন রূপে সৃষ্টি করব, যা তোমরা জানো না। শেষ বাক্যাংশের ব্যাখ্যায় তিনি লেখেন: আমি কাউকে ফিরিয়ে আনতে চাইলে কেউ আমার আগে যেতে, আমাকে এড়িয়ে যেতে বা আমাকে অক্ষম করতে পারে না। তারপর তিনি পরের প্রসঙ্গে যান: পুনরুত্থান ও প্রতিদান যখন প্রমাণিত হলো, আর তারা তবুও অস্বীকারে এবং আল্লাহর আয়াতের কাছে নতি না স্বীকারে অটল রইল।"
+          },
+          {
+            "en": "So the commentators divide. At-Tabari, al-Qurtubi, al-Baghawi and the Muyassar read a people removed and a more obedient people brought in their place. Ibn Kathir and as-Sa'di read the return of these same people on the Day of Resurrection, and as-Sa'di borrows the word likes from 56:61 rather than speaking of better. Ibn Kathir states a preference for his reading and gives his reason; at-Tabari, by Ibn Kathir's report, chose the other. This article records both readings and decides nothing between them.",
+            "bn": "তাফসীরকারেরা তাই দুই দিকে ভাগ হয়েছেন। তাবারী, কুরতুবী, বাগাভী ও মুয়াসসার পড়েন: এক জাতিকে সরিয়ে তাদের জায়গায় আরও অনুগত এক জাতিকে আনা। ইবন কাসীর ও সা'দী পড়েন: কিয়ামতের দিন এই মানুষগুলোকেই ফিরিয়ে আনা। সা'দী অবশ্য 'উত্তম' না বলে ৫৬:৬১ আয়াত থেকে 'তাদের মতো' শব্দটি নিয়েছেন। ইবন কাসীর নিজের ব্যাখ্যাকে অগ্রাধিকার দেন এবং কারণও বলেন। আর তাঁরই বর্ণনামতে তাবারী বেছে নিয়েছিলেন অন্যটি। এ লেখা দুই ব্যাখ্যাই তুলে ধরে, কোনোটির পক্ষে রায় দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Runner Gets Ahead",
+          "bn": "কোনো দৌড়বিদ আগে যায় না"
+        },
+        "p": [
+          {
+            "en": "Wa-ma nahnu bi-masbuqin: and We are not masbuq, not one who is got ahead of. Here the commentators largely agree, and differ only in how they phrase it. At-Tabari: not one of them escapes Us in any matter We want of him, so as to defeat Us by fleeing, haraban. Al-Qurtubi: nothing escapes Us, and no matter that We want defeats Us. Ibn Kathir's gloss is a single word, bi-'ajizin: We are not unable. At-Tabari's word haraban gives the clause a picture, a runner who hopes distance will save him.",
+            "bn": "ওয়ামা নাহনু বিমাসবূকীন: আমি মাসবূক নই, এমন নই যাকে কেউ পেছনে ফেলে এগিয়ে যেতে পারে। এখানে তাফসীরকারেরা মূলত একমত, তফাত শুধু বলার ধরনে। তাবারী বলেন: আমি তাদের কাছে যা চাই, তাতে তাদের কেউ আমার হাত ফসকে যেতে পারবে না, পালিয়ে গিয়ে, হারাবান, আমাকে অক্ষম করে দিতে পারবে না। কুরতুবী বলেন: কিছুই আমার হাতছাড়া হয় না, আর আমি যা চাই এমন কোনো বিষয় আমাকে অক্ষম করে না। ইবন কাসীরের ব্যাখ্যা এক শব্দের: বি-'আজিযীন, আমি অক্ষম নই। তাবারীর হারাবান শব্দটি বাক্যাংশে একটা ছবি এঁকে দেয়: এমন এক দৌড়বিদ, যে ভাবে দূরত্বই তাকে বাঁচাবে।"
+          },
+          {
+            "en": "The Muyassar and as-Sa'di use almost the same three verbs: no one gets ahead of Us, escapes Us or defeats Us, yasbiquna wa-yafutuna wa-yu'jizuna. What differs is the object, and it follows from each one's reading of the first half. For the Muyassar it is when We want to bring another people better than them; for as-Sa'di, when We wish to bring him back. The clause is one, but what no one can outrun depends on which replacement is meant. On either reading, nobody outruns Him.",
+            "bn": "মুয়াসসার আর সা'দী প্রায় একই তিনটি ক্রিয়া ব্যবহার করেন: কেউ আমার আগে যেতে পারে না, আমাকে এড়াতে পারে না, আমাকে অক্ষম করতে পারে না, ইয়াসবিকুনা ওয়া ইয়াফূতুনা ওয়া ইউ'জিযুনা। তফাত শুধু কর্মে, আর তা আসে আয়াতের প্রথম অংশ তাঁরা কীভাবে পড়েছেন সেখান থেকে। মুয়াসসারের কাছে কথাটা হলো: আমি যখন তাদের চেয়ে উত্তম অন্য এক জাতিকে আনতে চাই। সা'দীর কাছে: আমি যখন কাউকে ফিরিয়ে আনতে চাই। বাক্যাংশ একটাই। কিন্তু কোন জিনিস কেউ এড়াতে পারে না, তা নির্ভর করে কোন বদলের কথা বোঝানো হচ্ছে তার উপর। যে ব্যাখ্যাই ধরা হোক, কেউ তাঁকে পেছনে ফেলতে পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Threat With an Address",
+          "bn": "নির্দিষ্ট ঠিকানার হুঁশিয়ারি"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The threat of replacement is addressed to particular people: the disbelievers of the Prophet's ﷺ own time who, in Ibn Kathir's grouped commentary, saw him and the guidance he brought and then broke away from him, group by group. The verse describes what it describes. It licenses nothing against any living person or community. No one may use it to announce that some nation, people, party or family today has been, or will be, replaced by Allah, and no one may cast their own group as the better people who come in.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। বদলে দেওয়ার হুঁশিয়ারিটা নির্দিষ্ট কিছু মানুষের প্রতি। তারা নবী ﷺ-এর নিজের সময়ের কাফির, ইবন কাসীরের সম্মিলিত তাফসীরে যাদের কথা আছে: তারা নবীকে ﷺ আর তাঁর আনা হিদায়াত দেখেছিল, তারপর দলে দলে তাঁর থেকে আলাদা হয়ে গিয়েছিল। আয়াতটি যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না। আজকের কোনো জাতি, গোষ্ঠী, দল বা পরিবারকে আল্লাহ বদলে দিয়েছেন বা দেবেন, এ আয়াত দিয়ে এমন ঘোষণা দেওয়ার অধিকার কারও নেই। নিজের দলকে সেই উত্তম লোক বলে দাবি করারও নয়।"
+          },
+          {
+            "en": "The commentators themselves give no such lead. None of them names the better people, sets a date, or points the verse at anyone beyond the deniers in its own setting. The resurrection reading offers even less to anyone looking for a verdict, since it speaks of Allah's power over bodies, not of who will be saved. Both readings face the reader. Whoever turns this verse into a forecast about others has taken a warning about the reader's own standing and made it a judgement that the verse never gives.",
+            "bn": "তাফসীরকারেরাও এমন কোনো সূত্র দেননি। তাঁদের কেউ উত্তম লোকদের নাম বলেননি, সময় বেঁধে দেননি, আয়াতের নিজস্ব প্রেক্ষাপটের অস্বীকারকারীদের বাইরে কারও দিকে আঙুল তোলেননি। যে রায় খুঁজছে, পুনরুত্থানের ব্যাখ্যা তাকে আরও কম দেয়। সে ব্যাখ্যার কথা দেহের উপর আল্লাহর কুদরত নিয়ে, কে নাজাত পাবে তা নিয়ে নয়। দুই ব্যাখ্যাই পাঠকের নিজের দিকে মুখ করে আছে। কেউ যদি এ আয়াতকে অন্যদের নিয়ে ভবিষ্যদ্বাণী বানায়, তবে নিজের অবস্থান নিয়ে যে সতর্কবাণী, তাকে সে বানিয়ে ফেলল এমন এক রায়, যা আয়াত কখনো দেয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reports Filed Under the Wrong Verse",
+          "bn": "ভুল আয়াতের নিচে রাখা বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "One caution about at-Tabari. After his gloss he says that the people of interpretation said the same, and opens a list of those who said it. But the reports that follow in the portion consulted here are about something else. Three, through 'Ikrima from Ibn 'Abbas, describe the sun's daily risings, and a fourth, also from Ibn 'Abbas, explains the risings and settings. All of them belong to the oath of 70:40. None speaks of replacement or of being outrun, so this article attaches none of them to 70:41 and names no early authority on this verse beyond the commentators themselves.",
+            "bn": "তাবারী নিয়ে একটি সতর্কতা। নিজের ব্যাখ্যার পর তিনি বলেন, তাফসীরের আলেমরাও একই কথা বলেছেন, তারপর তাঁদের বর্ণনার তালিকা শুরু করেন। কিন্তু এখানে দেখা অংশে এরপর যে বর্ণনাগুলো আসে, সেগুলো অন্য বিষয়ের। ইকরিমার সূত্রে ইবন আব্বাস (রাঃ) থেকে তিনটি বর্ণনা সূর্যের প্রতিদিনের উদয়ের কথা বলে। চতুর্থটিও ইবন আব্বাস (রাঃ) থেকে, তাতে উদয়স্থল ও অস্তস্থলের ব্যাখ্যা। এর সবই ৭০:৪০ আয়াতের শপথের সঙ্গে যুক্ত। বদলে দেওয়া বা পেছনে ফেলা নিয়ে কোনোটিই কিছু বলে না। তাই এ লেখা সেগুলোর একটিকেও ৭০:৪১ আয়াতের সঙ্গে জোড়েনি, আর তাফসীরকারদের বাইরে এই আয়াতে আগের যুগের কোনো আলেমের নামও নেয়নি।"
+          },
+          {
+            "en": "No tafsir consulted here attaches a hadith to 70:41, so this article quotes none. The one narration in Ibn Kathir's grouped English passage explains 'izin, in groups, of 70:37 and is not attached to this verse. None of the commentators gives an occasion of revelation, so the verse is read in its place in the surah. Ma'arif al-Qur'an, in the portion filed for this group, closes its commentary on the surah at 70:33 and says nothing on the replacement or on being outrun.",
+            "bn": "এখানে দেখা কোনো তাফসীর ৭০:৪১ আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেনি, তাই এ লেখাও কোনো হাদীস উদ্ধৃত করছে না। ইবন কাসীরের সম্মিলিত ইংরেজি অংশে যে একটি বর্ণনা আছে, তা ৭০:৩৭ আয়াতের 'ইযীন, দলে দলে, শব্দের ব্যাখ্যা, এই আয়াতের সঙ্গে যুক্ত নয়। কোনো তাফসীরকার নাযিলের প্রেক্ষাপটও উল্লেখ করেননি, তাই আয়াতটি সূরার ভেতরে তার নিজের জায়গা থেকেই পড়া হয়েছে। মাআরিফুল কুরআন এই গুচ্ছের জন্য রাখা অংশে সূরার আলোচনা ৭০:৩৩ আয়াতে শেষ করে। বদলে দেওয়া বা পেছনে ফেলা নিয়ে সেখানে কিছু নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Replaceable, and Not Out of Reach",
+          "bn": "বদলযোগ্য, তবু নাগালের বাইরে নয়"
+        },
+        "p": [
+          {
+            "en": "Each reading leaves the reader something to carry. On the first, a place among those who hear the call is not held by right. The commentators measure better by obedience, which means that what keeps a person in that place is not their nearness to it but what they do once they are there. On the second, the body a person has now is not the last word on them. He who made it once is able to raise it again, better than it was, and nothing about it can slip out of His reach.",
+            "bn": "দুই ব্যাখ্যাই পাঠকের হাতে কিছু তুলে দেয়। প্রথম ব্যাখ্যায় শিক্ষা হলো, ডাক শোনার সুযোগ যারা পেয়েছে, তাদের মাঝে জায়গাটা কারও পাওনা নয়। তাফসীরকারেরা 'উত্তম' মেপেছেন আনুগত্য দিয়ে। মানে, কাউকে সেই জায়গায় টিকিয়ে রাখে তার কাছাকাছি থাকা নয়, সেখানে পৌঁছে সে কী করে সেটাই। দ্বিতীয় ব্যাখ্যায় শিক্ষা হলো, মানুষের আজকের দেহই তার শেষ কথা নয়। যিনি একবার তা বানিয়েছেন, তিনি আগের চেয়ে উত্তম করে আবার ওঠাতে সক্ষম, আর তার কোনো কিছুই তাঁর নাগাল এড়াতে পারে না।"
+          },
+          {
+            "en": "The next verse, 70:42, tells the Prophet ﷺ to leave them to plunge and play until they meet the Day they are promised, and as-Sa'di's note already leans towards it. The order matters. First the ability is sworn and its object named, then the ones who doubted it are left to their talk. A reader can stop between the two verses and ask the plain question the passage invites: not who will be replaced, but whether one's own days are spent in the obedience the commentators made the measure of better.",
+            "bn": "পরের আয়াত, ৭০:৪২, নবী ﷺ-কে বলে তাদের ছেড়ে দিতে, তারা অনর্থক কথায় মেতে থাকুক আর খেলুক, যতক্ষণ না প্রতিশ্রুত দিনের মুখোমুখি হয়। সা'দীর টীকা আগেই সেদিকে ঝুঁকে আছে। ক্রমটা লক্ষ করার মতো। আগে শপথ করে সক্ষমতার কথা বলা হলো, তার বিষয়ও জানানো হলো। তারপর যারা তাতে সন্দেহ করেছে, তাদের ছেড়ে দেওয়া হলো তাদের কথাবার্তায়। পাঠক এই দুই আয়াতের মাঝখানে থেমে সহজ একটি প্রশ্ন করতে পারেন। কাকে বদলে দেওয়া হবে, সে প্রশ্ন নয়। প্রশ্নটা হলো, তাফসীরকারেরা যে আনুগত্যকে 'উত্তম'-এর মাপ বানিয়েছেন, আমার দিনগুলো কি সেই আনুগত্যে কাটছে?"
+          }
+        ]
+      }
+    ]
+  },
   "70:43": {
     "sections": [
       {

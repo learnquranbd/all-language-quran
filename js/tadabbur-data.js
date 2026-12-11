@@ -56663,6 +56663,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "On that Day the mountains will be like loose wool; lean on nothing in this world as if it cannot move, and set down your sins through repentance now.",
     "lessonBn": "সেদিন পাহাড়গুলো আলগা পশমের মতো হয়ে যাবে। দুনিয়ার কোনো কিছুর উপর এমনভাবে ভর দেবেন না, যেন তা কখনো নড়বে না, আর এখনই তওবা করে গুনাহের বোঝা নামিয়ে রাখুন।"
+  },
+  "70:41": {
+    "reflectionEn": "The oath of the verse before ends here: We are able to put in their place others better than them, and We are not outrun. Read one way, it warns the people who mocked the return that they could be removed and a more obedient people brought in their stead. Read another, it says the same people will be raised again, in bodies better than these. Both readings rest on one claim: no one gets ahead of Him, and no one escapes Him by running. The verse speaks to those deniers in its own day; it hands me no list of others to be replaced. It turns the question back on me. Do I hold my place by obedience, or only because I assume it is mine?",
+    "reflectionBn": "আগের আয়াতের শপথ এখানে এসে পূর্ণ হয়: তাদের জায়গায় তাদের চেয়ে উত্তম কাউকে আনতে আমি সক্ষম, আর আমাকে কেউ পেছনে ফেলতে পারে না। এক ব্যাখ্যায় এটি পুনরুত্থান নিয়ে ঠাট্টাকারীদের প্রতি হুঁশিয়ারি: তাদের সরিয়ে দিয়ে আরও অনুগত এক জাতিকে তাদের জায়গায় আনা যায়। আরেক ব্যাখ্যায় এর কথা হলো, এই মানুষগুলোকেই আবার ওঠানো হবে, এখনকার চেয়ে উত্তম দেহে। দুই ব্যাখ্যার ভিত একই। কেউ তাঁর আগে যেতে পারে না, পালিয়েও কেউ তাঁর হাত এড়াতে পারে না। আয়াতটি কথা বলছে তার নিজের সময়ের সেই অস্বীকারকারীদের নিয়ে। কাকে বদলে ফেলা হবে, এমন কোনো তালিকা সে আমার হাতে দেয় না। বরং প্রশ্নটা আমার দিকেই ফিরিয়ে দেয়। আমার জায়গাটা কি আমি আনুগত্য দিয়ে ধরে রাখছি, নাকি ধরে নিয়েছি যে ওটা তো আমারই?",
+    "pointsEn": [
+      "Where in my life am I acting as if I could outrun something Allah has decided, by delay, excuse or distance?",
+      "Do I treat my place among people of faith as a right I hold, or as a trust I could lose?",
+      "If someone more obedient than me stood in my place tomorrow, what would they do differently today?",
+      "When I think of being raised again, do I believe the One who made me once can remake me better, and does that change how I use this body now?",
+      "When I hear a warning like this one, do I first think of others it might fit, or of myself?"
+    ],
+    "pointsBn": [
+      "দেরি করে, অজুহাত দেখিয়ে বা দূরে সরে থেকে জীবনের কোন জায়গায় আমি এমন ভাব করছি যেন আল্লাহর ফয়সালাকে পেছনে ফেলে পালাতে পারব?",
+      "ঈমানদারদের মাঝে আমার জায়গাটাকে আমি কি নিজের পাওনা ভাবি, নাকি এমন আমানত, যা হারিয়েও যেতে পারে?",
+      "কাল যদি আমার চেয়ে বেশি অনুগত কেউ আমার জায়গায় দাঁড়াত, আজ সে কোন কাজটা অন্যভাবে করত?",
+      "আবার উঠানো হবে, এ কথা ভাবলে আমি কি বিশ্বাস করি যে যিনি একবার আমাকে বানিয়েছেন তিনি আরও উত্তম করে আবার বানাতে পারেন? সে বিশ্বাস কি এই দেহটা এখন কীভাবে খরচ করছি, তাতে কোনো বদল আনে?",
+      "এমন হুঁশিয়ারি শুনলে আমার মন আগে কার দিকে যায়, অন্যদের দিকে না নিজের দিকে?"
+    ],
+    "lessonEn": "No one outruns Allah, and no one's place is beyond replacing; hold yours by obedience, and trust that the One who made you can make you again.",
+    "lessonBn": "কেউ আল্লাহকে পেছনে ফেলে পালাতে পারে না, আর কারও জায়গাই অপরিবর্তনীয় নয়। আনুগত্য দিয়ে নিজের জায়গা ধরে রাখুন, আর ভরসা রাখুন, যিনি আপনাকে বানিয়েছেন তিনি আবারও বানাতে পারেন।"
   }
 };
 
