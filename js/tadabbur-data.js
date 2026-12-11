@@ -57915,6 +57915,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Wrong is kept going by those who settle in beside it; notice what harm you have grown comfortable sitting near, and get up from that seat.",
     "lessonBn": "অন্যায় টিকে থাকে তাদের জোরে, যারা তার পাশে আরাম করে বসে যায়। কোন ক্ষতির পাশে বসে থাকতে আপনি অভ্যস্ত হয়ে গেছেন, তা খেয়াল করুন, আর সেই আসন ছেড়ে উঠে দাঁড়ান।"
+  },
+  "84:22": {
+    "reflectionEn": "Two verses ask a question: what is the matter with them, that they do not believe, and do not bow when the Qur'an is recited to them? This verse answers in four Arabic words: rather, those who disbelieve deny. The verb has no object. It does not say what they deny, and the commentaries fill the gap in different ways: the signs, the Messenger, the Qur'an, the Resurrection, the truth once it had become clear. One of them adds that when the truth is denied out of obstinacy, no device can reach it. An argument works only on a heart still willing to weigh it. So the verse turns back on me: is there a truth I have already understood and still refuse to grant?",
+    "reflectionBn": "আগের দুটি আয়াত একটা প্রশ্ন তোলে: তাদের হলো কী, তারা ঈমান আনে না, আর কুরআন পড়ে শোনালেও মাথা নোয়ায় না? এ আয়াত জবাব দেয় আরবিতে মাত্র চারটি শব্দে: বরং যারা কুফরি করেছে, তারা মিথ্যা বলে উড়িয়ে দেয়। ক্রিয়াটির কোনো কর্ম নেই। কী তারা অস্বীকার করে, আয়াত তা বলে না। তাফসীরগুলো ফাঁকটা ভরে নানাভাবে: আল্লাহর আয়াত, রাসূল, কুরআন, পুনরুত্থান, কিংবা স্পষ্ট হয়ে যাওয়া সত্য। একটি তাফসীর আরও বলে, জেদের বশে যে সত্য অস্বীকার করে, তার বেলায় কোনো কৌশল খাটে না। যুক্তি কাজ করে কেবল সেই অন্তরে, যে এখনো তা ওজন করে দেখতে রাজি। তাই আয়াতটি আমার দিকেই ফিরে আসে: এমন কোনো সত্য কি আছে, যা আমি বুঝে ফেলেছি, তবু মেনে নিতে রাজি হচ্ছি না?",
+    "pointsEn": [
+      "Which truth have I already understood and still answer with a quiet no, in what I do if not in what I say?",
+      "When a reminder reaches me, do I look first for its meaning or for a reason to set it aside?",
+      "Is there a matter on which no argument could move me now, and is that firmness or refusal?",
+      "Do I treat anyone's present refusal as their final word, as if hearts could not turn?",
+      "When I am shown that I was wrong, do I ask whether it is true before I ask who is saying it?"
+    ],
+    "pointsBn": [
+      "কোন সত্য আমি বুঝে ফেলেছি, তবু মুখে না হলেও কাজে চুপচাপ 'না' বলে যাচ্ছি?",
+      "কোনো নসিহত কানে এলে আমি আগে কী খুঁজি: তার মানে, নাকি তাকে পাশে সরিয়ে রাখার অজুহাত?",
+      "এমন কোনো বিষয় কি আছে, যেখানে এখন কোনো যুক্তিই আমাকে নড়াতে পারবে না? সেটা কি দৃঢ়তা, নাকি প্রত্যাখ্যান?",
+      "কারও আজকের অস্বীকারকে কি আমি তার শেষ কথা ধরে নিই, যেন অন্তর আর কখনো ফিরতে পারে না?",
+      "কেউ আমার ভুল দেখিয়ে দিলে আমি কি আগে জিজ্ঞেস করি কথাটা সত্য কি না, নাকি আগে দেখি কে বলছে?"
+    ],
+    "lessonEn": "When a truth has become clear to you, let it in rather than answer it with denial, for a heart that refuses what it knows shuts out every argument.",
+    "lessonBn": "কোনো সত্য আপনার কাছে স্পষ্ট হয়ে গেলে অস্বীকার দিয়ে তার জবাব দেবেন না, তাকে ভেতরে আসতে দিন। যে অন্তর জেনেশুনে সত্য ফিরিয়ে দেয়, সে প্রতিটি যুক্তির দরজাই বন্ধ করে রাখে।"
   }
 };
 

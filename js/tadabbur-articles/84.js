@@ -1071,6 +1071,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "84:22": {
+    "sections": [
+      {
+        "h": {
+          "en": "Four Words in Reply",
+          "bn": "জবাব আসে চার শব্দে"
+        },
+        "p": [
+          {
+            "en": "Bal alladhina kafaru yukadhdhibun: rather, those who disbelieve deny. The verse is four Arabic words, and it comes straight after a question. In 84:20 the surah asks what is the matter with them, that they do not believe, and 84:21 adds that when the Qur'an is recited to them they do not prostrate; 84:21 has its own entry and is not retold here. This verse is the first reply. Its opening word, bal, rather, marks the turn: the asking stops, and a statement about the people asked about takes its place.",
+            "bn": "বালিল্লাযীনা কাফারূ ইউকায্যিবূন: বরং যারা কুফরি করেছে, তারা মিথ্যা বলে উড়িয়ে দেয়। আরবিতে আয়াতটি চারটি শব্দের, আর এসেছে একটা প্রশ্নের ঠিক পরে। ৮৪:২০ আয়াতে সূরা জিজ্ঞেস করে, তাদের হলো কী যে তারা ঈমান আনে না? ৮৪:২১ যোগ করে, তাদের সামনে কুরআন পড়া হলে তারা সাজদা করে না। ৮৪:২১ আয়াত নিয়ে আলাদা আলোচনা আছে, এখানে তার পুনরাবৃত্তি হবে না। এ আয়াত প্রথম জবাব। শুরুর শব্দ বাল, অর্থাৎ বরং, মোড় ঘোরানোর চিহ্ন। প্রশ্ন থেমে যায়, আর যাদের নিয়ে প্রশ্ন, তাদের সম্পর্কে একটা ঘোষণা এসে তার জায়গা নেয়।"
+          },
+          {
+            "en": "The way the people are named also shifts. In the two verses before, they are only pronouns: lahum, to them, and 'alayhim, upon them. Here they are named by a description, alladhina kafaru, those who disbelieve, and the description is followed by its verb, yukadhdhibun, from takdhib, to count something a lie. The verb is in the form Arabic uses for what is going on, not for a single past act. The next verse, 84:23, says that Allah knows best what they keep within; Mujahid and Qatadah, in the abridged Ibn Kathir, explain it as what they conceal in their chests.",
+            "bn": "মানুষগুলোকে যেভাবে উল্লেখ করা হয়েছে, তাতেও বদল আছে। আগের দুই আয়াতে তারা কেবল সর্বনাম: লাহুম, তাদের; আলাইহিম, তাদের উপর। এখানে তাদের চেনানো হয় একটা পরিচয় দিয়ে: আল্লাযীনা কাফারূ, যারা কুফরি করেছে। তারপর আসে সেই পরিচয়ের ক্রিয়া: ইউকায্যিবূন, তাকযীব থেকে, যার মানে কোনো কিছুকে মিথ্যা গণ্য করা। ক্রিয়াটি আরবির সেই রূপে, যা চলমান কাজ বোঝায়, অতীতের একবারের কাজ নয়। পরের আয়াত ৮৪:২৩ বলে, তারা ভেতরে যা জমিয়ে রাখে আল্লাহ তা ভালো জানেন। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে মুজাহিদ ও কাতাদা এর ব্যাখ্যা দেন: বুকের ভেতরে তারা যা লুকিয়ে রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Denying, but Denying What?",
+          "bn": "অস্বীকার, কিন্তু কীসের?"
+        },
+        "p": [
+          {
+            "en": "Yukadhdhibun has no object in the verse. It does not say what these people deny or whom they call a liar; the sentence simply stops on the verb. The commentators' glosses make the gap plain, because each of them has to add something after yukadhdhibun that the verse itself does not say: a phrase naming what is denied, or a person who is called a liar. They fill the gap differently, and the differences are worth setting out in turn.",
+            "bn": "আয়াতে ইউকায্যিবূন ক্রিয়ার কোনো কর্ম নেই। তারা কী অস্বীকার করে, কাকে মিথ্যাবাদী বলে, আয়াত তা জানায় না। বাক্যটা ক্রিয়াতেই থেমে যায়। তাফসীরকারদের ব্যাখ্যা দেখলেই ফাঁকটা চোখে পড়ে। ইউকায্যিবূনের পরে প্রত্যেককেই এমন কিছু জুড়তে হয়, যা আয়াতে নেই: কোনো শব্দবন্ধ, যা বলে কী অস্বীকার করা হলো, কিংবা কোনো মানুষ, যাকে মিথ্যাবাদী বলা হলো। ফাঁকটা তাঁরা ভরেন ভিন্ন ভিন্নভাবে, আর পার্থক্যগুলো একে একে দেখার মতো।"
+          },
+          {
+            "en": "At-Tabari supplies the widest object: they deny bi-ayati Allah wa tanzilihi, Allah's signs and what He sent down. Al-Baghawi names two things: bil-Qur'an wal-ba'th, the Qur'an and the Resurrection. Al-Qurtubi makes the object a person: yukadhdhibuna Muhammadan ﷺ wa ma ja'a bihi, they call Muhammad ﷺ a liar, and what he brought. Each choice turns the verse a little. At-Tabari's points to the message as a whole, al-Baghawi's to the Book and to the Day the Book foretells, and al-Qurtubi's to the man who carried it.",
+            "bn": "তাবারী সবচেয়ে বিস্তৃত কর্মটি বসান: তারা অস্বীকার করে বি-আয়াতিল্লাহি ওয়া তানযীলিহ, আল্লাহর আয়াত আর তাঁর নাযিল করা বাণী। বাগাভী দুটি জিনিসের নাম নেন: বিল-কুরআনি ওয়াল-বা'স, কুরআন আর পুনরুত্থান। কুরতুবী কর্ম বানান একজন মানুষকে: তারা মুহাম্মাদ ﷺ-কে মিথ্যাবাদী বলে, আর তিনি যা এনেছেন তাকেও। প্রতিটি বাছাই আয়াতটিকে একটু করে ঘুরিয়ে দেয়। তাবারীর কথা ইঙ্গিত করে পুরো বার্তার দিকে। বাগাভীর কথা কিতাব আর কিতাব যে দিনের খবর দেয় সেদিকে। আর কুরতুবীর কথা সেই মানুষটির দিকে, যিনি বার্তা বয়ে এনেছেন।"
+          },
+          {
+            "en": "As-Sa'di names no thing at all. For him the object is al-haqq, the truth, and he adds a time: ba'dama tabayyan, after it had become clear. The abridged Ibn Kathir, on the question in 84:20, lists what they fail to believe in: Allah, His Messenger and the Last Day. Set side by side, the readings do not cancel one another. The signs, the revelation, the Messenger, the Resurrection and the truth are one message seen from different sides, and the bare verb leaves room for all of them.",
+            "bn": "সা'দী কোনো নির্দিষ্ট জিনিসের নাম নেন না। তাঁর কাছে কর্মটি আল-হাক্ক, সত্য। সঙ্গে তিনি সময়ও জুড়ে দেন: বা'দামা তাবাইয়ান, তা স্পষ্ট হয়ে যাওয়ার পর। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ ৮৪:২০ আয়াতের প্রশ্নের আলোচনায় জানায়, তারা কীসে ঈমান আনে না: আল্লাহ, তাঁর রাসূল আর শেষ দিবস। পাশাপাশি রাখলে ব্যাখ্যাগুলো একটা আরেকটাকে বাতিল করে না। আয়াত, ওহি, রাসূল, পুনরুত্থান আর সত্য আসলে একই বার্তা, ভিন্ন ভিন্ন দিক থেকে দেখা। কর্মহীন ক্রিয়াটি সবগুলোর জন্যই জায়গা রেখে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Answer That Ends Surprise",
+          "bn": "বিস্ময়ের অবসান"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di reads the verse as the answer to the question before it, and says so. Yu'anidun al-haqq ba'dama tabayyan: they set themselves against the truth after it has become clear. Fa-la yustaghrabu 'adamu imanihim wa 'adamu inqiyadihim lil-Qur'an: so their not believing, and their not yielding to the Qur'an, is not to be wondered at. The two failures he names are the two the question raised, belief in 84:20 and the bow before the Qur'an in 84:21. The surprise in what is the matter with them is answered by naming a cause.",
+            "bn": "সা'দী আয়াতটিকে আগের প্রশ্নের জবাব হিসেবেই পড়েন, আর সে কথা খোলাখুলি বলেন। ইউআনিদূনাল হাক্কা বা'দামা তাবাইয়ান: সত্য স্পষ্ট হয়ে যাওয়ার পরও তারা জেদ ধরে তার বিরুদ্ধে দাঁড়ায়। ফালা ইউসতাগরাবু আদামু ঈমানিহিম ওয়া আদামু ইনকিয়াদিহিম লিল-কুরআন: কাজেই তাদের ঈমান না আনা আর কুরআনের সামনে নত না হওয়া বিস্ময়ের কিছু নয়। তিনি যে দুটি ব্যর্থতার কথা বলেন, প্রশ্নও তুলেছিল ঠিক সেই দুটিই: ৮৪:২০ আয়াতে ঈমান, ৮৪:২১ আয়াতে কুরআনের সামনে মাথা নোয়ানো। 'তাদের হলো কী' প্রশ্নের বিস্ময়ের জবাব আসে একটা কারণের নাম দিয়ে।"
+          },
+          {
+            "en": "Ibn Kathir in Arabic and al-Muyassar make the same turn with a single word, sajiyya, a settled disposition: denial is of their sajiyya, says Ibn Kathir, and al-Muyassar opens its sentence with innama, it is simply that. The fuller wording of both is quoted in the entry on 84:24 and is not repeated here. What the set shows is two kinds of gloss. At-Tabari, al-Baghawi and al-Qurtubi say what is denied; as-Sa'di and Ibn Kathir say how the denial is held. They answer different questions, and nothing between them is a disagreement.",
+            "bn": "আরবি ইবন কাসীর আর মুয়াসসার একই মোড় দেখান একটিমাত্র শব্দে: সাজিয়্যা, অর্থাৎ স্থায়ী স্বভাব। ইবন কাসীর বলেন, অস্বীকার তাদের স্বভাবেরই অংশ। মুয়াসসার বাক্য শুরু করে ইন্নামা দিয়ে, মানে ব্যাপারটা আসলে এই। দুটির পূর্ণ বক্তব্য ৮৪:২৪ আয়াতের আলোচনায় উদ্ধৃত হয়েছে, এখানে আবার আনা হলো না। তাফসীরগুলো মিলিয়ে দেখলে দুই ধরনের ব্যাখ্যা পাওয়া যায়। তাবারী, বাগাভী আর কুরতুবী বলেন, কী অস্বীকার করা হয়। সা'দী আর ইবন কাসীর বলেন, অস্বীকারটা কীভাবে ধরে রাখা হয়। তাঁরা ভিন্ন ভিন্ন প্রশ্নের জবাব দেন, তাই এখানে কোনো মতভেদ নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Device Reaches It",
+          "bn": "যেখানে কৌশল খাটে না"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di closes with a sentence that carries the weight of his note: fa-inna al-mukadhdhiba bil-haqqi 'inadan la hilata fihi. Whoever denies the truth out of obstinacy, there is no hila with him. A hila is a means, a device, a way of getting through to something. His word 'inadan matters. He is not speaking of someone who has never heard the message, or who heard it and could not follow it. He is speaking of denial held on purpose, after the clarity he mentioned in his first clause.",
+            "bn": "সা'দী তাঁর ব্যাখ্যা শেষ করেন এমন এক বাক্যে, যার উপর পুরো কথার ভার: ফাইন্নাল মুকায্যিবা বিল-হাক্কি ইনাদান লা হীলাতা ফীহ। জেদের বশে যে সত্যকে মিথ্যা বলে, তার বেলায় কোনো হীলা নেই। হীলা মানে উপায়, কৌশল, কোথাও পৌঁছানোর পথ। ইনাদান শব্দটি এখানে গুরুত্বপূর্ণ। যে কখনো বার্তা শোনেনি, কিংবা শুনেও বুঝতে পারেনি, তিনি তার কথা বলছেন না। তিনি বলছেন জেনেবুঝে ধরে রাখা অস্বীকারের কথা, যা আসে তাঁর প্রথম বাক্যে বলা সেই স্পষ্টতার পরে।"
+          },
+          {
+            "en": "Read this way, the sentence explains why the verse stops asking. Proofs and reminders work on someone who lacks them; they do nothing for someone who already has them and has chosen against them. As worded, as-Sa'di's remark is about means, what a speaker can do, and it passes no sentence on what Allah may do with any heart. Al-Muyassar, on 84:20, also places the refusal after the signs had been made clear. Both put clarity first and refusal second, so the problem the verse names is not a shortage of evidence.",
+            "bn": "এভাবে পড়লে বোঝা যায়, আয়াত কেন প্রশ্ন করা থামিয়ে দেয়। প্রমাণ আর নসিহত কাজ করে তার উপর, যার কাছে সেগুলো নেই। যার কাছে আছে, আর সে জেনেশুনে উল্টো দিক বেছে নিয়েছে, তার বেলায় সেগুলো কিছুই করে না। সা'দীর কথাটা যেভাবে বলা, তা উপায় নিয়ে, অর্থাৎ বক্তা কী করতে পারে তা নিয়ে। আল্লাহ কোনো অন্তরের সঙ্গে কী করবেন, সে বিষয়ে কথাটা কোনো রায় দেয় না। মুয়াসসারও ৮৪:২০ আয়াতের আলোচনায় প্রত্যাখ্যানকে রাখে আয়াতগুলো স্পষ্ট হওয়ার পরে। দুজনের কাছেই আগে স্পষ্টতা, পরে প্রত্যাখ্যান। তাই আয়াত যে সমস্যার নাম নেয়, তা প্রমাণের অভাব নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four Men, or Every Denier",
+          "bn": "চারজন, নাকি সব অস্বীকারকারী"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi is the only commentator consulted here who asks who is meant. He relays that Muqatil, without a chain, says it concerned four men of one clan, two of whom later accepted Islam. No other file read for this verse carries the report, so it stands here as Muqatil's statement, relayed by al-Qurtubi, and not as an established occasion of revelation. This article does not name the clan, and nothing in it is built on the report's details.",
+            "bn": "এখানে যত তাফসীর দেখা হয়েছে, তার মধ্যে কেবল কুরতুবীই প্রশ্ন তোলেন, আয়াতটি কাদের নিয়ে। তিনি জানান, মুকাতিল কোনো সনদ ছাড়াই বলেন, আয়াতটি একটি গোত্রের চারজন মানুষকে নিয়ে, যাদের দুজন পরে ইসলাম গ্রহণ করেছিল। এ আয়াতের জন্য পড়া অন্য কোনো তাফসীরে বর্ণনাটি নেই। তাই এটা এখানে মুকাতিলের বক্তব্য হিসেবেই থাকছে, কুরতুবীর মাধ্যমে পাওয়া, প্রতিষ্ঠিত শানে নুযূল হিসেবে নয়। এ লেখা গোত্রটির নাম নেয় না, আর এর কোনো কথা বর্ণনার খুঁটিনাটির উপর দাঁড়িয়ে নেই।"
+          },
+          {
+            "en": "Al-Qurtubi then adds, under wa qila, it is said: hiya fi jami' al-kuffar, it concerns all the disbelievers. He sets the two readings side by side and does not choose between them, and this article does not either. The other commentators simply speak of those who disbelieve, without naming a clan. On either reading the verse's own words name no tribe and no person. They name a description, alladhina kafaru, and a deed, yukadhdhibun, and those are what the verse holds up before its hearers.",
+            "bn": "তারপর কুরতুবী 'ওয়া কীলা', অর্থাৎ বলা হয়, দিয়ে যোগ করেন: হিয়া ফী জামী'ইল কুফফার, আয়াতটি সব কাফিরকে নিয়ে। তিনি দুটি মত পাশাপাশি রাখেন, কোনোটিকে বেছে নেন না। এ লেখাও বেছে নেয় না। অন্য তাফসীরকারেরা কোনো গোত্রের নাম না নিয়ে শুধু কাফিরদের কথা বলেন। যে মতই ধরা হোক, আয়াতের নিজের শব্দে কোনো গোত্র বা ব্যক্তির নাম নেই। আছে একটা পরিচয়, আল্লাযীনা কাফারূ, আর একটা কাজ, ইউকায্যিবূন। শ্রোতাদের সামনে আয়াত এ দুটিকেই তুলে ধরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Present Tense, Not a Verdict",
+          "bn": "চলমান কাজ, চূড়ান্ত রায় নয়"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir's sajiyya can sound like something fixed for good, and the verse's verb can be heard the same way. Yet the words describe; they do not decree. Yukadhdhibun tells what these people were doing as the Qur'an reached them, in the form used for what is ongoing. The verse says nothing about the end of any one of them. Muqatil's report, if it were sound, would have half of the four come to Islam; it has no chain, and the point does not rest on it. It rests on the verse's own wording.",
+            "bn": "ইবন কাসীরের সাজিয়্যা শুনে মনে হতে পারে, ব্যাপারটা চিরকালের জন্য স্থির। আয়াতের ক্রিয়াটিও সেভাবে কানে বাজতে পারে। কিন্তু শব্দগুলো বর্ণনা দেয়, ফয়সালা দেয় না। ইউকায্যিবূন জানায়, কুরআন যখন তাদের কাছে পৌঁছাচ্ছিল, তখন তারা কী করে যাচ্ছিল। ক্রিয়াটি চলমান কাজের রূপে। তাদের কোনো একজনের শেষ পরিণতি নিয়েও আয়াত কিছু বলে না। মুকাতিলের বর্ণনা সঠিক হলে চারজনের অর্ধেকই ইসলামে এসেছিল। কিন্তু বর্ণনাটির সনদ নেই, আর এ কথা তার উপর দাঁড়িয়ে নেই। দাঁড়িয়ে আছে আয়াতের নিজের শব্দের উপর।"
+          },
+          {
+            "en": "The surah itself ends on an exception. 84:25 begins with illa, except, and speaks of those who believe and do righteous deeds; its reward is taken up in the entry on 84:24 and is not retold here. Between the denial of this verse and that exception lies the whole of the hearer's choice. The commentators' language of disposition explains why argument fails with the obstinate. It is no licence for anyone to decide that a particular person is beyond reach.",
+            "bn": "সূরা নিজেই শেষ হয় একটা ব্যতিক্রম দিয়ে। ৮৪:২৫ শুরু হয় ইল্লা দিয়ে, অর্থাৎ তবে, আর কথা বলে তাদের নিয়ে, যারা ঈমান আনে ও নেক আমল করে। তাদের প্রতিদানের আলোচনা ৮৪:২৪ আয়াতের লেখায় এসেছে, এখানে আবার নয়। এ আয়াতের অস্বীকার আর সেই ব্যতিক্রমের মাঝখানে পড়ে আছে শ্রোতার পুরো বাছাই। তাফসীরকারদের 'স্বভাব' কথাটি বোঝায়, জেদি মানুষের সামনে যুক্তি কেন অচল। কিন্তু নির্দিষ্ট কোনো মানুষকে নাগালের বাইরে ঘোষণা করার অনুমতি এতে কারও নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bal Alladhina Kafaru, Three Times",
+          "bn": "একই সূচনা, তিন সমাপ্তি"
+        },
+        "p": [
+          {
+            "en": "The exact opening bal alladhina kafaru occurs in three verses of the Qur'an, and each completes it differently. Here it is completed by a verb, yukadhdhibun, they deny. In 85:19, near the close of the next surah, it is completed by a phrase with fi: bal alladhina kafaru fi takdhib, rather, those who disbelieve are in denial; that verse has its own entry. In 38:2 it reads bal alladhina kafaru fi 'izzatin wa shiqaq, rather, those who disbelieve are in pride and dissension.",
+            "bn": "হুবহু 'বালিল্লাযীনা কাফারূ' দিয়ে শুরু কুরআনে তিনটি আয়াত, আর প্রতিটি বাক্যটা শেষ করে ভিন্নভাবে। এখানে শেষ হয় একটি ক্রিয়া দিয়ে: ইউকায্যিবূন, তারা অস্বীকার করে। পরের সূরার শেষ দিকে ৮৫:১৯ আয়াতে শেষ হয় 'ফী' যুক্ত একটি শব্দবন্ধে: বালিল্লাযীনা কাফারূ ফী তাকযীব, বরং কাফিররা অস্বীকারের মধ্যেই ডুবে আছে। ওই আয়াতের আলাদা আলোচনা আছে। ৩৮:২ আয়াতে আছে: বালিল্লাযীনা কাফারূ ফী ইযযাতিন ওয়া শিকাক, বরং কাফিররা অহংকার আর বিরোধিতায় ডুবে আছে।"
+          },
+          {
+            "en": "Set together, the three show disbelief from different angles. The verb puts the denial in what they do; the fi phrases put them inside it, as in a place, and 38:2 names the pride and dissension beneath it. None of the three speaks of missing evidence, which fits what as-Sa'di found in this verse. The comparison rests on the Qur'an's own wording, not on a commentator read for this verse, and it is offered as the reader's observation, not as a ruling on how the verses relate.",
+            "bn": "তিনটি আয়াত পাশাপাশি রাখলে কুফরিকে দেখা যায় ভিন্ন ভিন্ন দিক থেকে। ক্রিয়াটি অস্বীকারকে রাখে তাদের কাজের মধ্যে। 'ফী' দিয়ে গড়া শব্দবন্ধগুলো তাদের রাখে অস্বীকারের ভেতরে, যেন কোনো জায়গায়। আর ৩৮:২ আয়াত অস্বীকারের নিচে থাকা অহংকার আর বিরোধিতার নাম নেয়। তিনটির কোনোটিই প্রমাণের ঘাটতির কথা বলে না, আর সা'দী এ আয়াতে যা পেয়েছেন, তার সঙ্গে এটা মেলে। এ তুলনা কুরআনের নিজের শব্দের উপর দাঁড়ানো, এ আয়াতের জন্য পড়া কোনো তাফসীরের উপর নয়। পাঠকের পর্যবেক্ষণ হিসেবেই এটা রাখা হলো, আয়াতগুলোর সম্পর্ক নিয়ে কোনো সিদ্ধান্ত হিসেবে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Naming a Deed, Not a Neighbour",
+          "bn": "কাজের বর্ণনা, কারও বিচার নয়"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries consulted for this verse attaches a hadith to it, and this article quotes none. Ma'arif al-Qur'an, whose note covers 84:21 to 84:25, spends it on the prostration of 84:21 and says nothing particular about this verse. What the commentators do give is a description, and its limits need saying plainly. The verse describes what the text describes: people who heard the Qur'an and answered it with denial. It licenses nothing against any living person or community.",
+            "bn": "এ আয়াতের জন্য দেখা কোনো তাফসীর এর সঙ্গে কোনো হাদীস যুক্ত করে না, আর এ লেখাও কোনো হাদীস উদ্ধৃত করে না। মাআরিফুল কুরআনের আলোচনা ৮৪:২১ থেকে ৮৪:২৫ পর্যন্ত ছড়ানো, কিন্তু পুরোটাই ৮৪:২১ আয়াতের সাজদা নিয়ে। এ আয়াত নিয়ে আলাদা কিছু সেখানে নেই। তাফসীরকারেরা যা দেন, তা একটা বর্ণনা, আর তার সীমাটা সোজাসুজি বলা দরকার। আয়াতটি সেটুকুই বর্ণনা করে, যা তার শব্দে আছে: কিছু মানুষ কুরআন শুনেছিল, আর জবাব দিয়েছিল অস্বীকার দিয়ে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না।"
+          },
+          {
+            "en": "As-Sa'di's word 'inadan describes a state inside a person, and the very next verse, 84:23, keeps the knowledge of what is inside with Allah. No reader can tell from the outside whether another person's rejection is obstinacy or confusion, or whether the truth has yet been made clear to him at all. The verse gives nobody a warrant to label a neighbour a mukadhdhib, and this article passes no verdict on anyone. Its description is a mirror for whoever recites it, not a list of others.",
+            "bn": "সা'দীর ইনাদান শব্দটি মানুষের ভেতরের এক অবস্থার বর্ণনা। আর ঠিক পরের আয়াত ৮৪:২৩ ভেতরের খবর আল্লাহর কাছেই রেখে দেয়। কারও প্রত্যাখ্যান জেদ থেকে, নাকি বিভ্রান্তি থেকে, কিংবা সত্য আদৌ তার সামনে স্পষ্ট হয়েছে কি না, বাইরে থেকে কোনো পাঠক তা বলতে পারে না। প্রতিবেশীর গায়ে মুকায্যিব তকমা লাগানোর কোনো সনদ এ আয়াত কাউকে দেয় না, আর এ লেখাও কারও উপর রায় দেয় না। আয়াতের বর্ণনা যে পড়ছে তার জন্য আয়না, অন্যদের তালিকা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When I Fill the Blank",
+          "bn": "শূন্যস্থানে নিজের নাম"
+        },
+        "p": [
+          {
+            "en": "The bare verb leaves a blank, and a reader can hold it up to his own life. Most who recite this verse would never deny Allah's signs in words. The blank asks something smaller: what do I treat as untrue in practice? Perhaps the promise of the Resurrection, which I believe and yet live as though it were far off, or a fair correction I waved away because of who offered it. Al-Baghawi's pairing of the Qur'an with the Resurrection fits here, since the second is so often denied by forgetting rather than by argument.",
+            "bn": "কর্মহীন ক্রিয়াটি একটা শূন্যস্থান রেখে যায়, আর পাঠক তা নিজের জীবনের সামনে ধরে দেখতে পারেন। যাঁরা এ আয়াত তিলাওয়াত করেন, তাঁদের বেশিরভাগই মুখে কখনো আল্লাহর আয়াত অস্বীকার করবেন না। শূন্যস্থানটা জিজ্ঞেস করে আরও ছোট একটা কথা: কাজে-কর্মে আমি কোন জিনিসকে মিথ্যার মতো ধরে রেখেছি? হয়তো পুনরুত্থানের প্রতিশ্রুতি, যা বিশ্বাস করি, অথচ জীবন কাটাই যেন তা বহু দূরের ব্যাপার। হয়তো কোনো ন্যায্য সংশোধন, যা উড়িয়ে দিয়েছি কে বলেছে তা দেখে। বাগাভী কুরআনের সঙ্গে পুনরুত্থানকে জুড়েছিলেন, সেটা এখানে খাটে। কারণ পুনরুত্থান প্রায়ই অস্বীকৃত হয় তর্কে নয়, ভুলে থাকায়।"
+          },
+          {
+            "en": "As-Sa'di's last clause gives the other half of the reflection. If no device reaches denial held out of obstinacy, then what a believer most needs to guard is the state in which reminders can still reach him: a readiness to ask whether a thing is true before asking who said it, and to let clarity be followed by yielding rather than by resistance. The verse answered a question about others in four words. Its order, clarity first and then the response, is the order every hearer of the Qur'an is still living through.",
+            "bn": "সা'দীর শেষ বাক্য এ চিন্তার বাকি অর্ধেক জোগায়। জেদের বশে ধরে রাখা অস্বীকারে যদি কোনো কৌশল না পৌঁছায়, তবে মুমিনের সবচেয়ে বেশি পাহারা দেওয়ার জিনিস হলো সেই অবস্থা, যেখানে নসিহত এখনো তার কাছে পৌঁছাতে পারে। কথাটা সত্য কি না, সেটা আগে জিজ্ঞেস করার মন; কে বলল, সেটা পরে। আর স্পষ্টতার পরে প্রতিরোধ নয়, আনুগত্য আসতে দেওয়ার ইচ্ছা। অন্যদের নিয়ে তোলা প্রশ্নের জবাব আয়াত দিয়েছিল চারটি শব্দে। তার ক্রম হলো আগে স্পষ্টতা, তারপর সাড়া। কুরআন যার কানে পৌঁছায়, সে আজও এই ক্রমের ভেতর দিয়েই যাচ্ছে।"
+          }
+        ]
+      }
+    ]
+  },
   "84:24": {
     "sections": [
       {
