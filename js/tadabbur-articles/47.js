@@ -1771,6 +1771,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "47:27": {
+    "sections": [
+      {
+        "h": {
+          "en": "From Secrets to the Last Breath",
+          "bn": "গোপন সলা থেকে শেষ নিঃশ্বাসে"
+        },
+        "p": [
+          {
+            "en": "Verse 47:26 closes with a short sentence: wa-llahu ya'lamu israrahum, and Allah knows what they keep secret. The secret was an offer made to those who disliked what Allah had sent down: we will obey you in part of the matter. Verse 47:27 then opens with fa-kayfa, so how, and carries the reader from a private conversation to a deathbed. It is seven Arabic words long, a question and a scene, and no answer is written after it. The answer is left to the one who hears.",
+            "bn": "৪৭:২৬ আয়াত শেষ হয় ছোট্ট একটা বাক্যে: ওয়াল্লাহু ইয়া'লামু ইসরারাহুম, আর তারা যা গোপন রাখে আল্লাহ তা জানেন। গোপন কথাটা ছিল এক প্রস্তাব। আল্লাহ যা নাযিল করেছেন তা যারা অপছন্দ করত, তাদের বলা হয়েছিল: কোনো কোনো ব্যাপারে আমরা তোমাদের কথা মানব। এরপর ৪৭:২৭ শুরু হয় ফা-কাইফা দিয়ে, তবে কেমন হবে। পাঠককে এক গোপন আলাপ থেকে নিয়ে যাওয়া হয় মৃত্যুশয্যার পাশে। আরবিতে মাত্র সাতটি শব্দ: একটা প্রশ্ন আর একটা দৃশ্য। পরে কোনো উত্তর লেখা নেই। উত্তরটা ছেড়ে দেওয়া হয়েছে শ্রোতার হাতে।"
+          },
+          {
+            "en": "At-Tabari reads the join between the two verses as one argument. Allah knows the secrets of these hypocrites, he says; so how would He not know their state when the angels take them in death, striking their faces and their backs? Their state at that moment, he adds, is not hidden from Him either. His reading ties the two verses with a single thread, Allah's knowledge. The whisper of 47:26 and the hour of 47:27 are both before Him.",
+            "bn": "দুই আয়াতের জোড়াটাকে তাবারী পড়েন একটাই যুক্তি হিসেবে। তিনি বলেন, এই মুনাফিকদের গোপন কথা আল্লাহ জানেন। তাহলে ফেরেশতারা যখন তাদের মুখে আর পিঠে মারতে মারতে জান কবজ করবে, তখনকার অবস্থা তিনি জানবেন না কেন? তিনি যোগ করেন, সেই মুহূর্তে তাদের অবস্থাও তাঁর কাছে গোপন থাকে না। তাঁর পাঠে দুই আয়াত বাঁধা পড়ে এক সুতোয়, আর সে সুতো হলো আল্লাহর জ্ঞান। ৪৭:২৬-এর ফিসফিসানি আর ৪৭:২৭-এর শেষ মুহূর্ত, দুটোই তাঁর সামনে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Question With Its Answer Withheld",
+          "bn": "যে প্রশ্নের উত্তর চেপে রাখা"
+        },
+        "p": [
+          {
+            "en": "The commentators supply the missing word in slightly different ways. Al-Qurtubi fills fa-kayfa as so how will their state be. He takes yadribuna, they strike, as a circumstantial clause, in the sense of daribina, striking: the angels take them while striking them, so the blows belong to the taking itself and are not a separate event. Al-Muyassar keeps to the same plain line: how will their state be when the angels seize their souls while they strike their faces and their backs?",
+            "bn": "উহ্য শব্দটা তাফসীরকারেরা জুড়ে দেন একটু ভিন্ন ভিন্নভাবে। কুরতুবী ফা-কাইফার ব্যাখ্যা করেন: তবে তাদের অবস্থা কেমন হবে? ইয়াদরিবূনা, তারা মারে, শব্দটাকে তিনি ধরেন অবস্থাবাচক বাক্যাংশ হিসেবে, অর্থাৎ দারিবীনা, মারতে মারতে। মানে ফেরেশতারা তাদের জান কবজ করে মারতে মারতেই। আঘাতগুলো তাই কবজেরই অংশ, আলাদা কোনো ঘটনা নয়। মুয়াসসারও সেই সরল পথে থাকে: ফেরেশতারা যখন তাদের মুখে আর পিঠে মারতে মারতে তাদের রূহ কবজ করবে, তখন তাদের অবস্থা কেমন হবে?"
+          },
+          {
+            "en": "Al-Qurtubi then names what the question is for. Its meaning, he says, is takhwif and tahdid, to make afraid and to threaten: if the punishment is held back from them, it is held back only until their lifespan runs out. The hypocrites could look at their days and see nothing happening to them. The verse answers that appearance. A delay is not a pardon, and the account has a date that no one can push past. The question is short because the hour it points to is certain.",
+            "bn": "প্রশ্নটা কেন, কুরতুবী তাও বলে দেন। তাঁর মতে এর অর্থ তাখউইফ আর তাহদীদ, অর্থাৎ ভয় দেখানো আর হুমকি দেওয়া। শাস্তি যদি তাদের থেকে পিছিয়ে রাখা হয়, তবে তা পিছিয়ে রাখা হয় কেবল আয়ু ফুরানো পর্যন্ত। মুনাফিকরা নিজেদের দিনগুলোর দিকে তাকিয়ে দেখতে পেত, কিছুই তো হচ্ছে না। আয়াতটি সেই চেহারার জবাব দেয়। দেরি মানে মাফ নয়। হিসাবের একটা নির্দিষ্ট দিন আছে, যা কেউ ঠেলে সরাতে পারে না। প্রশ্নটা ছোট, কারণ যে মুহূর্তের দিকে সে ইশারা করে, তা নিশ্চিত।"
+          },
+          {
+            "en": "As-Sa'di turns the question towards the onlooker. He fills it as: so how will you see their hideous state and their dreadful sight? In his wording the reader is made to stand at the bedside and look. The other commentators ask what the state of the dying will be; as-Sa'di asks what the watcher will see. Both readings keep the question open rather than closing it with a description, and that openness is itself a way of speaking.",
+            "bn": "সা'দী প্রশ্নটাকে ঘুরিয়ে দেন দর্শকের দিকে। তাঁর ব্যাখ্যায় কথাটা দাঁড়ায়: তাদের সেই বীভৎস অবস্থা আর ভয়ংকর দৃশ্য তুমি কেমন দেখবে? তাঁর ভাষায় পাঠককে দাঁড় করানো হয় মৃত্যুশয্যার পাশে, তাকিয়ে দেখার জন্য। অন্য তাফসীরকারেরা জিজ্ঞেস করেন, মুমূর্ষুদের অবস্থা কেমন হবে। সা'দী জিজ্ঞেস করেন, যে দেখছে সে কী দেখবে। দুই পাঠেই প্রশ্নটা খোলা থাকে, বর্ণনা দিয়ে তা বন্ধ করে দেওয়া হয় না। এই খোলা রাখাটাও বলার একটা ধরন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Angels Entrusted With the Taking",
+          "bn": "জান কবজের ভারপ্রাপ্ত ফেরেশতারা"
+        },
+        "p": [
+          {
+            "en": "Tawaffathumu l-mala'ikatu: the angels take them in death. As-Sa'di describes them as the angels entrusted with seizing their souls. Ibn Kathir pictures the moment in more detail: the angels come to take their souls, the souls cling inside their bodies and resist, and the angels draw them out with violence, force and beating. That account of clinging and dragging is Ibn Kathir's explanation. The verse itself names two things only, the taking and the striking, and leaves the rest unsaid.",
+            "bn": "তাওয়াফফাতহুমুল মালাইকাহ: ফেরেশতারা তাদের জান কবজ করবে। সা'দী এঁদের পরিচয় দেন এভাবে: যে ফেরেশতাদের উপর তাদের রূহ কবজের ভার দেওয়া আছে। ইবন কাসীর মুহূর্তটার ছবি আঁকেন আরও খুঁটিয়ে। ফেরেশতারা আসে তাদের রূহ নিতে, রূহগুলো দেহের ভেতর আঁকড়ে থাকে, বের হতে চায় না। তখন ফেরেশতারা জোর খাটিয়ে, কঠোরভাবে আর মেরে মেরে সেগুলো টেনে বের করে। আঁকড়ে থাকা আর টেনে বের করার এই বিবরণ ইবন কাসীরের ব্যাখ্যা। আয়াত নিজে বলে কেবল দুটি কথা: কবজ করা আর মারা। বাকিটা সে বলে না।"
+          },
+          {
+            "en": "The same verb appears elsewhere for other deaths. In 16:28 the Qur'an speaks of those whom the angels take in death while wronging themselves; in 16:32, of those whom the angels take in death while they are good and pure, and to them the angels say: Peace be upon you, enter Paradise for what you used to do. The visitors and the verb are the same in each place. What differs is the state in which the angels find the one they come for, and so the welcome they give.",
+            "bn": "একই ক্রিয়া কুরআনে অন্য মৃত্যুর বেলায়ও এসেছে। ১৬:২৮ আয়াতে বলা হয়েছে তাদের কথা, নিজেদের উপর যুলম করা অবস্থায় ফেরেশতারা যাদের জান কবজ করে। ১৬:৩২ আয়াতে আছে তাদের কথা, পবিত্র অবস্থায় ফেরেশতারা যাদের জান কবজ করে। তাদের ফেরেশতারা বলে: তোমাদের উপর শান্তি, তোমরা যে আমল করতে তার বিনিময়ে জান্নাতে প্রবেশ কর। প্রতিটি জায়গায় আগন্তুক একই, ক্রিয়াও একই। তফাত শুধু এক জায়গায়: যাকে নিতে তারা আসে, তাকে কোন অবস্থায় পায়। সেই অনুযায়ী বদলে যায় অভ্যর্থনাও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Struck Before and Behind",
+          "bn": "সামনে-পেছনে প্রহার"
+        },
+        "p": [
+          {
+            "en": "The verse names two places for the blows: wujuhahum, their faces, and adbarahum, their backs. At-Tabari explains al-adbar as al-a'jaz, the rumps, and notes that he has already cited the narrations on the word earlier in his commentary, so he does not repeat them here. Taken together, the two words reach a person from the front and from behind. Whichever way the dying man turns, the striking meets him; the pair leaves no side of him spared.",
+            "bn": "আয়াত আঘাতের দুটি জায়গার নাম বলে: উজূহাহুম, তাদের মুখ, আর আদবারাহুম, তাদের পিঠ। তাবারী আল-আদবারের ব্যাখ্যা দেন আল-আ'জায, অর্থাৎ নিতম্ব। তিনি জানান, শব্দটি নিয়ে বর্ণনাগুলো তিনি তাফসীরের আগের অংশে উল্লেখ করেছেন, তাই এখানে আর পুনরাবৃত্তি করেন না। দুটি শব্দ একসঙ্গে মানুষকে ধরে সামনে থেকে আর পেছন থেকে। মৃত্যুপথযাত্রী যেদিকেই ফিরুক, আঘাত তাকে সেদিকেই পায়। এই জোড়া তার কোনো দিকই বাকি রাখে না।"
+          },
+          {
+            "en": "As-Sa'di adds the instrument: they strike them bi-l-maqami' ash-shadida, with heavy maces. The word maqami' is a word the Qur'an itself uses in 22:21, where it speaks of maces of iron for the people of the Fire. Ibn Kathir's violence and force and as-Sa'di's heavy maces are each a commentator's description of the scene. Neither is a word of this verse, and they are given here under their own names so that the reader can tell the verse from its explanation.",
+            "bn": "সা'দী যোগ করেন কী দিয়ে মারা হয়: বিল-মাকামি'ইশ শাদীদাহ, ভারী মুগুর দিয়ে। মাকামি' শব্দটা কুরআন নিজেও ব্যবহার করেছে ২২:২১ আয়াতে, যেখানে জাহান্নামিদের জন্য লোহার মুগুরের কথা এসেছে। ইবন কাসীরের জোর আর কঠোরতা, সা'দীর ভারী মুগুর, দুটোই তাফসীরকারের হাতে আঁকা দৃশ্যের বিবরণ। কোনোটাই এ আয়াতের শব্দ নয়। তাই এখানে দুটোকেই রাখা হলো যাঁর যাঁর নামে, যাতে পাঠক আয়াত আর তার ব্যাখ্যাকে আলাদা করে চিনতে পারেন।"
+          },
+          {
+            "en": "Al-Qurtubi also relays, with no chain of narrators, a saying of Ibn 'Abbas that links a hard blow to the face and the back of the neck with dying in a state of disobedience. As al-Qurtubi gives it, it is a Companion's statement, not a word of the Prophet ﷺ, and nothing in this article is built on it. None of the commentaries consulted for this verse attaches a hadith to it, sound or otherwise, and none of them gives an occasion of revelation for it.",
+            "bn": "কুরতুবী সনদ ছাড়া ইবন আব্বাস (রাঃ)-এর একটি উক্তিও উল্লেখ করেন, যাতে মুখে আর ঘাড়ের পেছনে কঠিন আঘাতকে গুনাহের অবস্থায় মৃত্যুর সঙ্গে জুড়ে দেওয়া হয়েছে। কুরতুবী যেভাবে এনেছেন, তাতে এটি একজন সাহাবীর কথা, নবী ﷺ-এর বাণী নয়। এ লেখার কোনো কথাই এর উপর দাঁড় করানো হয়নি। এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই আয়াতটির সঙ্গে কোনো হাদীস যুক্ত করেনি, সহীহ বা অন্য কোনো মানের। আয়াতটি নাযিলের কোনো উপলক্ষও কেউ উল্লেখ করেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Deathbed, Battlefield or Resurrection",
+          "bn": "মৃত্যুশয্যা, রণক্ষেত্র না পুনরুত্থান"
+        },
+        "p": [
+          {
+            "en": "When do the blows fall? Most of the commentators consulted place them at the moment of death. Ibn Kathir describes the angels coming to take the souls; at-Tabari speaks of the time when the angels take them in death; al-Muyassar and as-Sa'di both gloss the taking as the seizing of their souls. Al-Qurtubi's own explanation, that the punishment is delayed only until life ends, points the same way. This group stays with the verse's own clause, when the angels take them in death.",
+            "bn": "আঘাত কখন পড়ে? যে তাফসীরগুলো দেখা হয়েছে, তার বেশিরভাগ এটাকে রাখে মৃত্যুর মুহূর্তে। ইবন কাসীর বলেন ফেরেশতাদের রূহ নিতে আসার কথা। তাবারী বলেন সেই সময়ের কথা, যখন ফেরেশতারা তাদের জান কবজ করে। মুয়াসসার আর সা'দী দুজনেই কবজ করার অর্থ করেন রূহ কবজ করা। কুরতুবীর নিজের ব্যাখ্যাও একই দিকে যায়: শাস্তি পিছিয়ে রাখা হয় কেবল জীবন ফুরানো পর্যন্ত। এই দল আয়াতের নিজের বাক্যাংশটাই আঁকড়ে থাকে: যখন ফেরেশতারা তাদের জান কবজ করবে।"
+          },
+          {
+            "en": "Al-Qurtubi then records two further views, each introduced with qila, it is said. One places the striking in battle, as help given to the Messenger of Allah ﷺ: the angels strike their faces when they advance in pursuit and their backs when they turn to flee. The other places it on the Day of Resurrection, as they are driven towards the Fire. He reports both without naming who held them and without choosing between them, and this article leaves them where he left them.",
+            "bn": "এরপর কুরতুবী আরও দুটি মত উল্লেখ করেন, দুটোই কীলা, অর্থাৎ বলা হয়, শব্দ দিয়ে শুরু। একটি মত আঘাতকে রাখে যুদ্ধের ময়দানে, রাসূলুল্লাহ ﷺ-এর সাহায্য হিসেবে। তারা ধাওয়া করে এগিয়ে এলে ফেরেশতারা তাদের মুখে মারে, আর পালাতে পিঠ ফেরালে মারে পিঠে। অন্য মতটি একে রাখে কিয়ামতের দিনে, যখন তাদের জাহান্নামের দিকে হাঁকিয়ে নেওয়া হবে। কারা এসব মত দিয়েছেন, কুরতুবী তা বলেন না, কোনোটিকে বেছেও নেন না। এ লেখাও মত দুটিকে সেখানেই রেখে দিল, যেখানে তিনি রেখেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said Before, in Two Surahs",
+          "bn": "আগেও বলা হয়েছে, দুই সূরায়"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir sets the verse beside two others. The first is 8:50: if you could but see when the angels take the souls of those who disbelieved, striking their faces and their backs, and saying, Taste the punishment of the Burning Fire. The striking clause there, yadribuna wujuhahum wa-adbarahum, is word for word the clause of 47:27. Al-Anfal adds a spoken sentence and names its subjects as those who disbelieved; here the subjects are the people of the passage, and nothing is said aloud.",
+            "bn": "ইবন কাসীর আয়াতটিকে আরও দুটি আয়াতের পাশে রাখেন। প্রথমটি ৮:৫০: তুমি যদি দেখতে, যখন ফেরেশতারা কাফিরদের জান কবজ করে, তাদের মুখে আর পিঠে মারতে মারতে, আর বলে, জ্বলন্ত আগুনের শাস্তি ভোগ কর। সেখানে মারার বাক্যাংশ, ইয়াদরিবূনা উজূহাহুম ওয়া আদবারাহুম, হুবহু ৪৭:২৭-এর বাক্যাংশ। আনফালের আয়াতে একটা কথাও যোগ হয়েছে, আর যাদের নেওয়া হচ্ছে তাদের বলা হয়েছে কাফির। এখানে তারা এই অংশেরই সেই লোকেরা, আর মুখে কোনো কথা বলা হয় না।"
+          },
+          {
+            "en": "The second is 6:93, where the wrongdoers are in the overwhelming pangs of death and the angels extend their hands: Discharge your souls! Today you will be awarded the punishment of humiliation. Ibn Kathir explains the extended hands as extended to strike. Al-Qurtubi, for his part, does not repeat himself; he notes that the matter has already been treated under al-Anfal and an-Nahl. One difference in form stands out. Both 8:50 and 6:93 begin wa-law tara, if you could but see, while 47:27 begins fa-kayfa, so how.",
+            "bn": "দ্বিতীয়টি ৬:৯৩। সেখানে যালিমরা মৃত্যুযন্ত্রণায় ছটফট করে, আর ফেরেশতারা হাত বাড়িয়ে বলে: বের করে দাও তোমাদের জান! আজ তোমাদের দেওয়া হবে অপমানের শাস্তি। ইবন কাসীর বলেন, হাত বাড়ানো মানে মারার জন্য হাত বাড়ানো। কুরতুবী অবশ্য এখানে নিজের কথা আবার বলেন না। তিনি শুধু জানিয়ে দেন, বিষয়টি আনফাল আর নাহল সূরায় আগেই আলোচিত হয়েছে। গঠনে একটা তফাত চোখে পড়ে। ৮:৫০ আর ৬:৯৩ দুটোই শুরু হয় ওয়া-লাও তারা দিয়ে, তুমি যদি দেখতে। আর ৪৭:২৭ শুরু হয় ফা-কাইফা দিয়ে, তবে কেমন হবে।"
+          },
+          {
+            "en": "The two openings ask different things of the hearer. If you could but see invites him to look at a scene he cannot yet witness. So how asks him to weigh it, coming as it does straight after a verse about secrets. The surah has just said that Allah knows what these people conceal, and the question follows from that knowledge. It is not only a picture of an ending but a conclusion drawn: the One who knew the whisper will know the hour.",
+            "bn": "দুই রকম শুরু শ্রোতার কাছে দুই রকম জিনিস চায়। তুমি যদি দেখতে, এ কথা তাকে ডাকে এমন এক দৃশ্যের দিকে তাকাতে, যা সে এখনো দেখতে পায় না। তবে কেমন হবে, এ কথা তাকে বলে দৃশ্যটা ওজন করতে। প্রশ্নটা আসে গোপন কথার আয়াতের ঠিক পরেই। সূরা এইমাত্র বলেছে, এরা যা লুকায় আল্লাহ তা জানেন, আর প্রশ্নটা জন্ম নেয় সেই জ্ঞান থেকেই। তাই এটা শুধু পরিণতির ছবি নয়, একটা সিদ্ধান্তও। যিনি ফিসফিসানি জানতেন, তিনি শেষ মুহূর্তটাও জানবেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Angered Him, What Pleased Him",
+          "bn": "যাতে তিনি অসন্তুষ্ট, যাতে সন্তুষ্ট"
+        },
+        "p": [
+          {
+            "en": "The reason comes in the next verse, 47:28: that is because they followed what angered Allah and disliked what earns His pleasure, so He rendered worthless their deeds. Ibn Kathir joins the two directly. After citing 8:50 and 6:93 he writes, and for this He said here, and quotes 47:28. On his reading the striking of 47:27 and the reason of 47:28 belong together: the scene first, then the cause. 47:28 is a verse of its own, and only its first clause is needed here.",
+            "bn": "কারণটা আসে পরের আয়াতে, ৪৭:২৮: এর কারণ, আল্লাহ যাতে অসন্তুষ্ট হন তারা তার অনুসরণ করেছে, আর তাঁর সন্তুষ্টিকে অপছন্দ করেছে, ফলে তিনি তাদের আমল নিষ্ফল করে দিয়েছেন। ইবন কাসীর দুই আয়াতকে সরাসরি জুড়ে দেন। ৮:৫০ আর ৬:৯৩ উল্লেখের পর তিনি লেখেন, এজন্যই এখানে তিনি বলেছেন, তারপর ৪৭:২৮ উদ্ধৃত করেন। তাঁর পাঠে ৪৭:২৭-এর প্রহার আর ৪৭:২৮-এর কারণ একসঙ্গে চলে: আগে দৃশ্য, তারপর কারণ। ৪৭:২৮ আলাদা একটি আয়াত, এখানে দরকার কেবল তার প্রথম অংশটুকু।"
+          },
+          {
+            "en": "That first clause describes two movements of the heart, not of the tongue. They followed, ittaba'u, what angered Allah; and they disliked, karihu, His good pleasure. The verb of dislike runs through the surah. In 47:9 those who disbelieve disliked what Allah sent down, and He rendered their deeds worthless. In 47:26 the secret offer was made to those who disliked what Allah sent down. Here, in 47:28, what is disliked is His pleasure itself.",
+            "bn": "প্রথম অংশটা বলে অন্তরের দুটি গতির কথা, জিভের নয়। তারা অনুসরণ করেছে, ইত্তাবা'ঊ, যাতে আল্লাহ অসন্তুষ্ট হন। আর তারা অপছন্দ করেছে, কারিহূ, তাঁর সন্তুষ্টিকে। অপছন্দের এই ক্রিয়াটা গোটা সূরায় ঘুরে ঘুরে আসে। ৪৭:৯ আয়াতে কাফিররা আল্লাহর নাযিল করা বাণী অপছন্দ করেছে, আর তিনি তাদের আমল নিষ্ফল করে দিয়েছেন। ৪৭:২৬ আয়াতে গোপন প্রস্তাবটা দেওয়া হয়েছিল তাদেরই, যারা আল্লাহর নাযিল করা বাণী অপছন্দ করত। আর এখানে, ৪৭:২৮ আয়াতে, অপছন্দের বিষয় তাঁর সন্তুষ্টি নিজেই।"
+          },
+          {
+            "en": "Another word recurs nearby. In 47:25 the passage speaks of those who turned back on their adbar, their backs, after guidance had become clear to them; in 47:27 the angels strike their adbar. That verse, with its account of Satan's enticing and of who turned back, has its own study, and the echo is only pointed to here. A reader may notice it without building on it: the same word names the way they turned and the place where they are struck.",
+            "bn": "কাছাকাছি আরেকটি শব্দও ফিরে আসে। ৪৭:২৫ আয়াতে বলা হয়েছে তাদের কথা, হিদায়াত স্পষ্ট হওয়ার পরও যারা নিজেদের আদবারের উপর, অর্থাৎ পিঠ ফিরিয়ে, পেছনে ফিরে গেছে। আর ৪৭:২৭ আয়াতে ফেরেশতারা মারে তাদের আদবারেই। শয়তানের ফুসলানো আর কারা ফিরে গেল, সেই আলোচনা নিয়ে ওই আয়াতের আলাদা পাঠ আছে, তাই প্রতিধ্বনিটার দিকে এখানে শুধু ইশারা করা হলো। পাঠক এটা লক্ষ করতে পারেন, এর উপর কিছু না গড়েই। যে শব্দে বলা হয়েছে তারা কোন দিকে ফিরেছে, সেই শব্দেই বলা হয়েছে আঘাত কোথায় পড়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Warning, Not a Death Notice",
+          "bn": "সতর্কবাণী, মৃত্যুর খবর নয়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari names those the verse concerns: these hypocrites. The passage that runs from 47:20 describes them as men who, when fighting was mentioned, looked at the Prophet ﷺ like someone fainting at death. The verse describes what it describes, about them. It licenses nothing against any living person or community. Nobody may say of a named person that the angels struck him at death, or read a hard or an easy death as a verdict on someone's faith. Allah alone knows what passes at that hour.",
+            "bn": "আয়াতটি কাদের নিয়ে, তাবারী তা বলে দেন: এই মুনাফিকরা। ৪৭:২০ থেকে শুরু হওয়া অংশটি তাদের ছবি এঁকেছে এভাবে: যুদ্ধের কথা উঠলেই তারা নবী ﷺ-এর দিকে তাকাত মৃত্যুর ভয়ে বেহুঁশ হয়ে পড়া মানুষের মতো। আয়াত তাদের সম্পর্কে যা বর্ণনা করে, তা-ই বর্ণনা করে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো অনুমতি দেয় না। কেউ নাম ধরে বলতে পারে না যে মৃত্যুর সময় ফেরেশতারা অমুককে মেরেছে। কঠিন মৃত্যু বা সহজ মৃত্যু দেখে কারও ঈমানের রায় দেওয়াও চলে না। সেই মুহূর্তে কী ঘটে, তা জানেন শুধু আল্লাহ।"
+          },
+          {
+            "en": "What the verse does license is a question asked of oneself. Al-Qurtubi called its purpose a threat: punishment held back is held back only until life ends. The other side of that sentence is that while life lasts, the matter is still open. The two movements of 47:28 can be tested today. What am I following that angers Allah? What that pleases Him do I find heavy or dislike? Have I offered obedience in part of the matter, like the whisper of 47:26, and kept the rest for myself?",
+            "bn": "আয়াত যার অনুমতি দেয়, তা হলো নিজেকে প্রশ্ন করা। কুরতুবী এর উদ্দেশ্যকে বলেছেন হুমকি: শাস্তি পিছিয়ে রাখা হয় কেবল জীবন ফুরানো পর্যন্ত। কথাটার অন্য পিঠ হলো, জীবন যতক্ষণ আছে, বিষয়টা ততক্ষণ খোলা। ৪৭:২৮-এর দুই গতি আজই যাচাই করা যায়। আল্লাহ যাতে অসন্তুষ্ট হন, এমন কীসের পেছনে আমি চলছি? তিনি যাতে সন্তুষ্ট হন, এমন কোন কাজ আমার কাছে ভারী লাগে বা অপছন্দের? ৪৭:২৬-এর সেই ফিসফিসানির মতো আমি কি কোনো কোনো ব্যাপারে আনুগত্যের কথা দিয়ে বাকিটা নিজের জন্য রেখে দিয়েছি?"
+          },
+          {
+            "en": "In 16:32 it is again the angels who take souls, and there they greet the good and pure with peace and tell them to enter Paradise for what they used to do. The question fa-kayfa, so how will it be, is left without an answer so that each hearer will supply an answer about himself. The answer that matters is still being written, in what a person follows and what he loves, before the visitors arrive.",
+            "bn": "১৬:৩২ আয়াতেও জান কবজ করে ফেরেশতারাই। সেখানে তারা পবিত্র মানুষদের সালাম জানায়, বলে, তোমরা যে আমল করতে তার বিনিময়ে জান্নাতে প্রবেশ কর। ফা-কাইফা, তবে কেমন হবে, প্রশ্নটা উত্তর ছাড়া রাখা হয়েছে, যাতে প্রত্যেক শ্রোতা নিজের ব্যাপারে উত্তরটা নিজে খোঁজে। যে উত্তরটা আসলে গুরুত্বপূর্ণ, তা এখনো লেখা হচ্ছে: মানুষ কীসের পেছনে চলে আর কী ভালোবাসে, তাতে। আগন্তুকেরা আসার আগেই।"
+          }
+        ]
+      }
+    ]
+  },
   "47:29": {
     "sections": [
       {

@@ -53969,6 +53969,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Knowing the way is no shield on its own: watch for whatever makes a wrong look fair to you, and do not let the hope of long life delay your return.",
     "lessonBn": "পথ জানা থাকাই যথেষ্ট রক্ষাকবচ নয়। যা কিছু অন্যায়কে আপনার চোখে সুন্দর করে তোলে, সে ব্যাপারে সজাগ থাকুন, আর লম্বা হায়াতের আশায় আল্লাহর দিকে ফেরা পিছিয়ে দেবেন না।"
+  },
+  "47:27": {
+    "reflectionEn": "The verse before ends on a quiet fact: Allah knows what they keep secret. Then comes a question with no answer written after it. So how will it be, when the angels take them in death, striking their faces and their backs? Whatever was hidden through a life, its last hour is not hidden either. The scene is drawn as a warning, not as a report on anyone I know, and I have no right to say whose death looked like this. The next verse gives the reason: they followed what angers Allah and disliked what pleases Him. So the question turns back on me. What am I following now, and what would I want to be found doing when the angels come?",
+    "reflectionBn": "আগের আয়াত শেষ হয়েছে নিচু স্বরের একটা সত্যে: তারা যা গোপন রাখে, আল্লাহ তা জানেন। তারপর আসে একটা প্রশ্ন, যার উত্তর পরে লেখা নেই। তখন কেমন হবে, যখন ফেরেশতারা তাদের জান কবজ করবে, মুখে আর পিঠে মারতে মারতে? সারা জীবন যা লুকানো ছিল, জীবনের শেষ মুহূর্তটাও তাঁর কাছে লুকানো থাকে না। ছবিটা আঁকা হয়েছে সতর্ক করার জন্য। আমার চেনা কারও মৃত্যুর খবর এটা নয়, আর কার মৃত্যু এমন হয়েছে তা বলার অধিকারও আমার নেই। পরের আয়াত কারণটা বলে দেয়: আল্লাহ যাতে অসন্তুষ্ট হন তারা তার পেছনে চলেছে, আর যাতে তিনি সন্তুষ্ট হন তা অপছন্দ করেছে। তাই প্রশ্নটা ফিরে আসে আমার দিকেই। আমি এখন কীসের পেছনে চলছি? ফেরেশতারা যখন আসবেন, তখন আমাকে কোন কাজে দেখুক, তা আমি চাই?",
+    "pointsEn": [
+      "If my last hour came today, what would it find me in the middle of?",
+      "Which of my habits do I keep only because no one sees them, as if Allah did not know what is hidden?",
+      "Is there anything Allah has sent down that I quietly dislike, and do I obey Him only in part of the matter?",
+      "When I hear a verse like this, do I apply it to someone else's death, or let it move me to repent?",
+      "What one deed that pleases Allah can I begin before the end comes, instead of waiting for a better time?"
+    ],
+    "pointsBn": [
+      "শেষ মুহূর্তটা যদি আজই আসে, আমাকে সে কোন কাজের মাঝখানে পাবে?",
+      "আমার কোন অভ্যাসগুলো টিকে আছে শুধু এজন্য যে কেউ দেখে না, যেন আল্লাহ গোপন কথা জানেন না?",
+      "আল্লাহ যা নাযিল করেছেন তার কোনো কিছু কি আমি মনে মনে অপছন্দ করি? আমি কি তাঁর কথা মানি শুধু কোনো কোনো ব্যাপারে?",
+      "এমন আয়াত শুনলে আমি কি তা অন্য কারও মৃত্যুর উপর চাপাই, নাকি নিজেকে তওবার দিকে ঠেলে দিই?",
+      "শেষ আসার আগে আল্লাহ সন্তুষ্ট হন এমন কোন একটি আমল আমি শুরু করতে পারি, ভালো সময়ের অপেক্ষায় না থেকে?"
+    ],
+    "lessonEn": "Death will not hide what a life concealed; leave what angers Allah and reach for what pleases Him now, before the angels come.",
+    "lessonBn": "জীবন যা লুকিয়ে রাখে, মৃত্যু তা ঢেকে রাখবে না। ফেরেশতারা আসার আগেই আল্লাহ যাতে অসন্তুষ্ট হন তা ছাড়ুন, আর যাতে তিনি সন্তুষ্ট হন তার দিকে এগিয়ে যান।"
   }
 };
 
