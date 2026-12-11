@@ -463,6 +463,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "76:7": {
+    "sections": [
+      {
+        "h": {
+          "en": "From the Cup to the Conduct",
+          "bn": "পানপাত্র থেকে আমলের দিকে"
+        },
+        "p": [
+          {
+            "en": "Yufuna bi-n-nadhr: they fulfil the vow. Two verses have described what the righteous will drink, a cup mixed with kafur and a spring they make gush wherever they wish. Now the surah turns to why. Ma'arif al-Qur'an reads this verse as giving the reason the righteous believers receive these favours. As-Sa'di notes that Allah here mentions a set of their deeds, and the list runs on through 76:10: vows kept, a Day feared, food given while it is still loved, and the words of people who want neither reward nor thanks.",
+            "bn": "ইউফূনা বিন-নাযর: তারা মানত পূরণ করে। আগের দুই আয়াতে বলা হয়েছে নেককাররা কী পান করবে: কর্পুর মেশানো পানপাত্র, আর এমন ঝর্ণা যা তারা যেখানে চায় সেখানে বইয়ে নেয়। এবার সূরা বলছে, কেন। মাআরিফুল কুরআনের মতে এ আয়াতে সেই কারণটাই বলা হয়েছে, যার জন্য নেককার মুমিনরা এসব নিয়ামত পাবে। সা'দী লক্ষ করেন, আল্লাহ এখানে তাদের কয়েকটি আমলের উল্লেখ করেছেন। তালিকাটা চলে ৭৬:১০ পর্যন্ত: মানত রক্ষা, একটি দিনের ভয়, প্রিয় খাবার অন্যকে খাওয়ানো, আর এমন মানুষের কথা যারা বিনিময় চায় না, কৃতজ্ঞতাও না।"
+          },
+          {
+            "en": "The verbs are in the present tense, yet they describe what these people did before any cup was handed to them. Al-Baghawi says it plainly: this is among their traits in the world; they used to be like this there. At-Tabari finds a word left unsaid. The sense, he writes, is that the righteous drink from a cup mixed with kafur, kanu yufuna, they used to fulfil the vow, and kanu was dropped because the context points to it. Al-Qurtubi records the same reading from al-Farra' and al-Jurjani, adding that the Arabs sometimes add kana and sometimes leave it out.",
+            "bn": "ক্রিয়াগুলো বর্তমান কালের, অথচ সেগুলো বলছে পানপাত্র হাতে পাওয়ার আগে এই মানুষেরা কী করত। বাগাভী সোজা কথায় বলেন, এ তাদের দুনিয়ার জীবনের গুণ, দুনিয়ায় তারা এমনই ছিল। তাবারী এখানে একটি না-বলা শব্দ খুঁজে পান। তাঁর ব্যাখ্যায় কথাটা দাঁড়ায় এমন: নেককাররা কর্পুর মেশানো পানপাত্র থেকে পান করবে; কানূ ইউফূনা, তারা মানত পূরণ করত। প্রসঙ্গই বুঝিয়ে দেয় বলে 'কানূ' শব্দটি বাদ পড়েছে। কুরতুবী একই ব্যাখ্যা আনেন ফাররা ও জুরজানী থেকে, আর যোগ করেন যে আরবরা কখনো 'কানা' বাড়িয়ে বলে, কখনো বাদ দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Binding Laid on Oneself",
+          "bn": "নিজের কাঁধে নিজে নেওয়া দায়"
+        },
+        "p": [
+          {
+            "en": "What is a nadhr? At-Tabari defines it as every deed a person makes binding on himself. Al-Baghawi gives the sense in one word, ijab, making something binding. Al-Qurtubi offers two formulations: in reality it is what a responsible person obliges himself to do, or, for a tighter definition, a responsible person's obliging himself to an act of obedience that would not bind him had he not imposed it. Ma'arif al-Qur'an gives the literal meaning as taking on an obligation that the Shari'ah had not placed on one, and says that once taken, fulfilling it becomes obligatory.",
+            "bn": "নাযর বা মানত আসলে কী? তাবারীর সংজ্ঞায়, মানুষ নিজের উপর যে কাজ বাধ্যতামূলক করে নেয়, তা-ই নাযর। বাগাভী অর্থটা দেন একটি শব্দে: ঈজাব, অর্থাৎ কোনো কিছু অবশ্যকরণীয় করে নেওয়া। কুরতুবী দুইভাবে বলেন। প্রথমত, শরীয়তের দায়িত্বপ্রাপ্ত মানুষ নিজের উপর যে কাজ আবশ্যক করে নেয়, সেটাই এর মূল কথা। আরও আঁটসাঁট সংজ্ঞা চাইলে: এমন কোনো ইবাদত নিজের উপর আবশ্যক করে নেওয়া, যা সে নিজে না চাপালে তার উপর আসত না। মাআরিফুল কুরআন শাব্দিক অর্থ দেয় এভাবে: শরীয়ত যে দায় চাপায়নি, তা নিজের কাঁধে তুলে নেওয়া। আর একবার নিলে তা পূরণ করা ওয়াজিব হয়ে যায়।"
+          },
+          {
+            "en": "At-Tabari supports the word with a line from 'Antara about two men who reviled his honour and vowed to shed his blood: ash-shatimay 'irdi wa-lam ashtumhuma, wa-n-nadhirayni idha lam alqahuma dami, 'the two who revile my honour though I never reviled them, and who vow my blood while I have not met them' (our translation). The line shows only how the word was used: a nadhr is a binding a person lays on himself, here for harm. At-Tabari's own gloss on this verse keeps the praise for vows made in obedience to Allah.",
+            "bn": "শব্দটির প্রমাণ হিসেবে তাবারী আনতারার একটি পঙ্‌ক্তি আনেন। দুই লোক কবির সম্মানে গালি দিয়েছিল আর তার রক্ত ঝরানোর মানত করেছিল: আশ-শাতিমাই ইরদী ওয়া লাম আশতুমহুমা, ওয়ান-নাযিরাইনি ইযা লাম আলকাহুমা দামী, 'যে দুজন আমার সম্মানে গালি দেয়, অথচ আমি তাদের গালি দিইনি, আর আমার সঙ্গে দেখা না হতেই আমার রক্তের মানত করে' (আমাদের অনুবাদ)। পঙ্‌ক্তিটি শুধু শব্দের ব্যবহার দেখায়: নাযর হলো মানুষের নিজের উপর চাপানো বাধ্যবাধকতা, এখানে তা ক্ষতির জন্য। তবে এ আয়াতের ব্যাখ্যায় তাবারী প্রশংসাটা রাখেন আল্লাহর আনুগত্যে করা মানতের জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Vows Proper, or Every Duty",
+          "bn": "শুধু মানত, নাকি সব ফরজ"
+        },
+        "p": [
+          {
+            "en": "The commentators divide over what the vow here covers. One side takes it as vows in the strict sense. At-Tabari's lead gloss says the righteous were righteous by keeping the vows they used to make in obedience to Allah, and he cites Mujahid, through Ibn Abi Najih: 'when they vowed in Allah's right'. Al-Qurtubi and al-Baghawi give the same from Mujahid and 'Ikrima together. At-Tabari also records Sufyan saying, in brief, 'in what is not disobedience'. Al-Qurtubi opens with the simplest form of this reading: they do not break their word when they vow.",
+            "bn": "এখানে 'মানত' কতটা জুড়ে আছে, তা নিয়ে তাফসীরকারদের মত দুই দিকে। এক পক্ষ একে সংকীর্ণ অর্থের মানতই ধরেন। তাবারীর প্রথম ব্যাখ্যা হলো, নেককাররা নেককার হয়েছে আল্লাহর আনুগত্যে করা মানত পূরণ করে। তিনি ইবন আবী নাজীহের সূত্রে মুজাহিদের কথা আনেন: 'যখন তারা আল্লাহর হকের ব্যাপারে মানত করত।' কুরতুবী ও বাগাভী একই কথা আনেন মুজাহিদ ও ইকরিমা দুজনের নামে। তাবারী সুফইয়ানের সংক্ষিপ্ত কথাও আনেন: 'যা নাফরমানি নয়, তাতে।' কুরতুবী এই মতের সবচেয়ে সরল রূপ দিয়েই শুরু করেন: মানত করলে তারা কথার খেলাপ করে না।"
+          },
+          {
+            "en": "The other side reads the vow as the obligations Allah Himself imposed. Qatada, in at-Tabari's chain through Sa'id, says they used to vow the obedience of Allah, prayer, zakat, hajj, 'umra and what was made obligatory on them, 'and so Allah named them al-abrar'. Through Ma'mar the list is obedience to Allah, prayer, hajj and 'umra. Al-Qurtubi and al-Baghawi give Qatada's wording as what Allah made obligatory on them of prayer, zakat, fasting, hajj, 'umra and the other duties. Al-Baghawi places his gloss of nadhr as ijab, making binding, directly after Qatada's words.",
+            "bn": "অন্য পক্ষ মানত বলতে বোঝেন আল্লাহর নিজের চাপানো ফরজগুলো। তাবারীর সনদে সাঈদের সূত্রে কাতাদা বলেন, তারা আল্লাহর আনুগত্যের মানত করত: নামাজ, যাকাত, হজ, উমরা আর তাদের উপর যা ফরজ করা হয়েছে। 'এ কারণেই আল্লাহ তাদের নাম দিয়েছেন আবরার।' মা'মারের সূত্রে তালিকাটা এমন: আল্লাহর আনুগত্য, নামাজ, হজ ও উমরা। কুরতুবী ও বাগাভী কাতাদার কথা আনেন এভাবে: আল্লাহ তাদের উপর যা ফরজ করেছেন, যেমন নামাজ, যাকাত, রোজা, হজ, উমরা ও অন্যান্য ওয়াজিব। বাগাভী কাতাদার কথার ঠিক পরেই নাযরের অর্থ দেন ঈজাব, অর্থাৎ আবশ্যক করা।"
+          },
+          {
+            "en": "Al-Qurtubi gives this second reading support from elsewhere in the Qur'an. He cites 22:29, wa-l-yufu nudhurahum, 'and let them fulfil their vows', where the vows are the rites the pilgrims bound on themselves by entering ihram for hajj, and he says this strengthens Qatada's view. He adds from al-Qushayri that the nadhr takes in whatever a person bound himself to by his faith, in obeying Allah's command. The two sides are reported here as the commentators report them, with neither struck out.",
+            "bn": "দ্বিতীয় মতের পক্ষে কুরতুবী কুরআনেরই আরেক জায়গা থেকে সমর্থন আনেন। তিনি ২২:২৯ উল্লেখ করেন, ওয়াল-ইউফূ নুযূরাহুম, 'আর তারা যেন তাদের মানত পূরণ করে।' সেখানে মানত মানে হজের সেই আমলগুলো, যা হাজীরা ইহরাম বেঁধে নিজেদের উপর আবশ্যক করে নিয়েছেন। কুরতুবী বলেন, এ আয়াত কাতাদার মতকে শক্তিশালী করে। তিনি কুশাইরী থেকে আরও আনেন যে ঈমান আনার মাধ্যমে আল্লাহর হুকুম মানার যে দায় মানুষ নিজের উপর নিয়েছে, নাযরের মধ্যে তা-ও পড়ে। দুই মতই এখানে রাখা হলো তাফসীরকারেরা যেভাবে রেখেছেন, কোনোটিকে বাদ না দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Covenants, an Oath, or Both",
+          "bn": "অঙ্গীকার, শপথ, নাকি দুটোই"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records further voices. Al-Kalbi said they complete their covenants, al-'uhud, and al-Qurtubi comments that the meaning is the same. Two reports reach him from Malik. Ashhab relates that Malik said the vow in this verse is the vow of freeing a slave, of fasting and of prayer. Abu Bakr ibn 'Abd al-'Aziz relates that Malik said the nadhr is the oath, al-yamin. Al-Qurtubi sets the two reports side by side and does not choose between them, and neither does this article.",
+            "bn": "কুরতুবী আরও কয়েকটি মত আনেন। কালবী বলেছেন, তারা তাদের অঙ্গীকারগুলো, আল-উহূদ, পূর্ণ করে। কুরতুবী মন্তব্য করেন, অর্থ একই। ইমাম মালিক থেকে তাঁর কাছে দুটি বর্ণনা পৌঁছেছে। আশহাবের বর্ণনায় মালিক বলেছেন, এ আয়াতের মানত হলো দাস মুক্ত করা, রোজা রাখা আর নামাজ পড়ার মানত। আবূ বকর ইবন আবদুল আযীযের বর্ণনায় মালিক বলেছেন, নাযর মানে শপথ, আল-ইয়ামীন। কুরতুবী দুটো বর্ণনা পাশাপাশি রাখেন, কোনোটিকে বেছে নেন না। এ লেখাও বেছে নিচ্ছে না।"
+          },
+          {
+            "en": "Some join the two sides rather than choose. Ibn Kathir explains the verse as worship in two forms: carrying out the acts of obedience made obligatory by the law itself, and what they made obligatory on themselves by way of vow. As-Sa'di and Ma'arif al-Qur'an argue from the lesser to the greater. As-Sa'di: if they keep the vow, which only became binding because they bound themselves to it, then their keeping of the original duties is all the more certain. Ma'arif concludes that the fulfilment of vows thus covers the whole range of religious obligations.",
+            "bn": "কেউ কেউ একটিকে বেছে না নিয়ে দুটিকে মিলিয়ে দেন। ইবন কাসীর আয়াতটি ব্যাখ্যা করেন দুই রকম ইবাদত হিসেবে: শরীয়ত মূলগতভাবে যে আনুগত্য ফরজ করেছে তা পালন করা, আর মানতের মাধ্যমে তারা নিজেরা যা নিজেদের উপর ফরজ করে নিয়েছে তা পালন করা। সা'দী ও মাআরিফুল কুরআন যুক্তি দেন ছোট থেকে বড়র দিকে। সা'দীর কথা: মানত তো তাদের উপর ওয়াজিব হয়েছে কেবল তারা নিজেরা ওয়াজিব করে নিয়েছে বলে। সেটাই যদি তারা পূরণ করে, তবে মূল ফরজগুলো পালনে তারা আরও বেশি যত্নবান। মাআরিফের উপসংহার: মানত পূরণের কথাটি এভাবে দ্বীনের সব দায়িত্বকে জুড়ে নেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Vowed Obedience, Never Disobedience",
+          "bn": "আনুগত্যের মানত, নাফরমানির নয়"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir brings one hadith under this verse, through Malik from 'A'isha, and notes that al-Bukhari recorded it by way of Malik; al-Baghawi gives his own chain down to Malik with the same wording. In Sahih al-Bukhari (6696), 'A'isha (RA) narrates that the Prophet ﷺ said: \"Whoever vows that he will be obedient to Allah, should remain obedient to Him; and whoever made a vow that he will disobey Allah, should not disobey Him.\" The two halves mirror each other, and the vow is judged by what it binds a person to.",
+            "bn": "ইবন কাসীর এ আয়াতের অধীনে একটি হাদীস আনেন, মালিকের সূত্রে আয়েশা (রাঃ) থেকে, আর উল্লেখ করেন যে বুখারী তা মালিকের সূত্রে বর্ণনা করেছেন। বাগাভী নিজের সনদে মালিক পর্যন্ত পৌঁছে একই শব্দে হাদীসটি আনেন। সহীহ বুখারীতে (৬৬৯৬) আয়েশা (রাঃ) বর্ণনা করেন, নবী ﷺ বলেছেন: 'যে আল্লাহর আনুগত্য করার মানত করে, সে যেন তাঁর আনুগত্য করে। আর যে আল্লাহর নাফরমানি করার মানত করে, সে যেন তাঁর নাফরমানি না করে।' (আমাদের অনুবাদ) হাদীসের দুই অংশ একে অপরের প্রতিচ্ছবি। মানতের বিচার হয় তা মানুষকে কোন কাজে বাঁধে, তা দিয়ে।"
+          },
+          {
+            "en": "The hadith is a general teaching on vows, not a report about this verse, and none of the commentaries fetched on 76:7 attaches an occasion of revelation to it; the narrations about one household's vow belong to the discussion of 76:8 and are not retold here. What the hadith adds is the limit Sufyan pointed to. Ma'arif al-Qur'an lists conditions for a valid vow, among them that it is no sin and not already a duty, with Abu Hanifa adding that the act be worship of a kind made obligatory in some form; the details, it says, belong to the books of fiqh.",
+            "bn": "হাদীসটি মানত বিষয়ে একটি সাধারণ শিক্ষা, এ আয়াত সম্পর্কে কোনো বর্ণনা নয়। ৭৬:৭-এর জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এ আয়াতের শানে নুযূল উল্লেখ করেনি। এক পরিবারের মানত নিয়ে যেসব বর্ণনা আছে, সেগুলো ৭৬:৮-এর আলোচনার অংশ, এখানে আবার বলা হচ্ছে না। হাদীসটি যোগ করে সেই সীমারেখা, যার দিকে সুফইয়ান ইঙ্গিত করেছিলেন। মাআরিফুল কুরআন সহীহ মানতের কিছু শর্ত উল্লেখ করে। যেমন তা গুনাহের কাজ হবে না, আগে থেকেই ফরজ কোনো কাজও হবে না। আবু হানীফার মতে আরও শর্ত হলো, কাজটি এমন ইবাদত হতে হবে যার জাতীয় কোনো ইবাদত কোনোভাবে ফরজ করা হয়েছে। বিস্তারিত বিধান, মাআরিফের ভাষায়, ফিকহের কিতাবের বিষয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Like a Crack Through Glass",
+          "bn": "কাচের ফাটলের মতো"
+        },
+        "p": [
+          {
+            "en": "Wa-yakhafuna yawman kana sharruhu mustatira: and they fear a Day whose evil is mustatir. Ibn 'Abbas, in Ibn Kathir's record, glossed it with one word, fashiyan, spreading. Qatada, recorded by at-Tabari and Ibn Kathir, swore an oath over it: by Allah, the evil of that Day spread until it filled the heavens and the earth. Ibn Kathir explains it as spread out and general over people, except those on whom Allah has mercy, and al-Muyassar says the same, adding that the harm of that Day is grave.",
+            "bn": "ওয়া ইয়াখাফূনা ইয়াওমান কানা শাররুহু মুস্তাতীরা: আর তারা ভয় করে এমন এক দিনকে, যার অনিষ্ট মুস্তাতীর। ইবন কাসীরের বর্ণনায় ইবন আব্বাস (রাঃ) এর অর্থ দিয়েছেন এক শব্দে: ফাশিয়ান, ছড়িয়ে পড়া। তাবারী ও ইবন কাসীর কাতাদার কথা আনেন, যিনি এ নিয়ে কসম খেয়ে বলেছেন: আল্লাহর কসম, সেই দিনের অনিষ্ট এমনভাবে ছড়িয়েছে যে আসমান ও জমিন ভরে গেছে। ইবন কাসীরের ব্যাখ্যায়, সে অনিষ্ট মানুষের উপর ছড়ানো ও সর্বব্যাপী, কেবল আল্লাহ যাদের উপর রহম করেন তারা ছাড়া। মুয়াসসারও একই কথা বলে, সঙ্গে যোগ করে যে সেই দিনের ক্ষতি ভয়াবহ।"
+          },
+          {
+            "en": "At-Tabari glosses mustatir as drawn out, long and spreading, and takes the image from ordinary speech: people say istatara as-sad'u fi z-zujaja, the crack ran on through the glass, meaning it lengthened; he notes that this is not said of a wall. His witness is a line of al-A'sha about a woman who left: fa-banat wa-qad as'arat fi l-fu'adi sad'an 'ala na'yiha mustatira, 'she went away, having left in the heart a crack that, for all her distance, kept spreading' (our translation). Ibn Kathir repeats both the glass and the line from at-Tabari.",
+            "bn": "তাবারী মুস্তাতীরের অর্থ করেন: প্রলম্বিত, দীর্ঘ, ছড়িয়ে পড়া। ছবিটা তিনি নেন মানুষের রোজকার কথা থেকে। লোকে বলে, ইসতাতারাস সাদউ ফিয যুজাজা, কাচের ফাটলটা ছড়িয়ে গেল, মানে লম্বা হয়ে গেল। তিনি খেয়াল করিয়ে দেন, দেয়ালের বেলায় কথাটা বলা হয় না। প্রমাণ হিসেবে তিনি আনেন আ'শার একটি পঙ্‌ক্তি, এক নারীর চলে যাওয়া নিয়ে: ফাবানাত ওয়া কাদ আস'আরাত ফিল-ফুআদি সাদআন আলা না'য়িহা মুস্তাতীরা, 'সে চলে গেল, হৃদয়ে রেখে গেল এমন এক ফাটল, যা তার দূরত্ব সত্ত্বেও ছড়িয়েই চলল' (আমাদের অনুবাদ)। ইবন কাসীর তাবারী থেকে কাচের উপমা আর পঙ্‌ক্তিটি দুটোই আনেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Blaze, Dawn and Scattered Stars",
+          "bn": "আগুন, ভোর আর ছিটকে পড়া তারা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi gathers more of the word's uses. He glosses it as high, calamitous and spreading, and says its sense in the language is extending. Besides a crack running through a flask or glass, the Arabs say istatara al-hariq when a fire spreads, and istatara al-fajr when the light of dawn spreads. Al-Baghawi has the dawn too: istatara as-subh, when the morning stretches and spreads. Al-Qurtubi quotes a line of Hassan for its wording alone, hariqun bi-l-Buwayrati mustatir, a blaze at al-Buwayra spreading. A crack, a fire and a dawn share one motion: they begin at a point and do not stay there.",
+            "bn": "কুরতুবী শব্দটির আরও কিছু ব্যবহার জড়ো করেন। তাঁর ব্যাখ্যায় এর অর্থ উঁচু, বিপর্যয়কর ও ছড়িয়ে পড়া, আর ভাষায় এর মূল অর্থ প্রসারিত হওয়া। শিশি বা কাচে ফাটল ছড়ানো ছাড়াও আরবরা বলে, ইসতাতারাল হারীক, যখন আগুন ছড়িয়ে পড়ে। আর ইসতাতারাল ফাজর, যখন ভোরের আলো ছড়িয়ে যায়। বাগাভীও ভোরের কথা আনেন: ইসতাতারাস সুবহ, যখন সকাল প্রসারিত হয়ে ছড়িয়ে পড়ে। কুরতুবী হাসসানের একটি পঙ্‌ক্তি আনেন কেবল শব্দের প্রমাণ হিসেবে: হারীকুন বিল-বুওয়াইরাতি মুস্তাতীর, বুওয়াইরায় ছড়িয়ে পড়া আগুন। ফাটল, আগুন আর ভোর, তিনটির চলন একই। শুরু হয় এক বিন্দু থেকে, তারপর আর সেখানে থেমে থাকে না।"
+          },
+          {
+            "en": "Muqatil, in al-Qurtubi and al-Baghawi, describes the spread itself. The evil of that Day was widespread in the heavens, so they split open, the stars scattered and the angels were terrified; on the earth the mountains were blown away and the waters sank. Al-Baghawi's version adds that the sun and moon were wrapped up, and that everything on the earth, mountain and building alike, was broken. These are Muqatil's words as the two commentators relay them. Several of the images are the Qur'an's own wording elsewhere, as in 82:1, 82:2, 81:1 and 77:10.",
+            "bn": "কুরতুবী ও বাগাভীর বর্ণনায় মুকাতিল সেই ছড়িয়ে পড়ার ছবিটাই আঁকেন। সেই দিনের অনিষ্ট আসমানে ছড়িয়ে পড়ল, ফলে আসমান ফেটে গেল, তারাগুলো ছিটকে পড়ল, ফেরেশতারা আতঙ্কিত হলো। আর জমিনে পাহাড়গুলো উড়িয়ে দেওয়া হলো, পানি মাটির গভীরে নেমে গেল। বাগাভীর বর্ণনায় আরও আছে, সূর্য ও চাঁদকে গুটিয়ে নেওয়া হলো, আর জমিনের উপরের সব কিছু, পাহাড় হোক বা দালান, ভেঙে পড়ল। এগুলো মুকাতিলের কথা, দুই তাফসীরকার যেভাবে বর্ণনা করেছেন। তবে এর কয়েকটি ছবি কুরআনেরই অন্য জায়গার ভাষা, যেমন ৮২:১ ও ৮২:২, ৮১:১ এবং ৭৭:১০।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fear Kept Beside the Promise",
+          "bn": "প্রতিশ্রুতির পাশে রাখা ভয়"
+        },
+        "p": [
+          {
+            "en": "Why do the two halves of the verse sit together? At-Tabari joins them directly: they fear Allah's punishment, for failing to fulfil what they had vowed to Him of good, on a Day whose evil is drawn out. Ibn Kathir widens the fear to everything forbidden: they abandon what Allah prohibited them out of fear of an evil reckoning on the Day of Return. As-Sa'di ends the same way: they feared that its evil would reach them, so they left every cause that would bring it on. Each reads the fear as something that changes what a person does now.",
+            "bn": "আয়াতের দুই অংশ পাশাপাশি কেন? তাবারী সরাসরি দুটোকে জুড়ে দেন: আল্লাহর জন্য যে নেক কাজের মানত তারা করেছিল, তা পূরণ না করলে আল্লাহর শাস্তি আসবে, সেই প্রলম্বিত অনিষ্টের দিনে। এ ভয়ই তাদের মনে। ইবন কাসীর ভয়টাকে ছড়িয়ে দেন সব নিষিদ্ধ কাজে: প্রত্যাবর্তনের দিনে মন্দ হিসাবের ভয়ে তারা আল্লাহর নিষেধ করা সব কিছু ছেড়ে দেয়। সা'দীও একই জায়গায় থামেন: তারা ভয় পেয়েছে যে সেই দিনের অনিষ্ট তাদের ছুঁয়ে যাবে, তাই যা কিছু সেদিকে টেনে নেয়, সব ছেড়ে দিয়েছে। তিনজনের কাছেই এ ভয় এমন জিনিস, যা মানুষের আজকের আমল বদলে দেয়।"
+          },
+          {
+            "en": "The same fear returns in the righteous' own words three verses later, in 76:10: inna nakhafu min rabbina yawman 'abusan qamtarira, we fear from our Lord a Day grim and distressful. The fear of 76:7 is how the verse describes them; the fear of 76:10 is how they speak of themselves while feeding others. The verse after that, 76:11, tells how Allah answers it, guarding them from the evil of that very Day. The word sharr, evil, is used of the Day in both 76:7 and 76:11, so the thing they feared is the thing they are spared.",
+            "bn": "তিনটি আয়াত পরে, ৭৬:১০-এ, একই ভয় ফিরে আসে নেককারদের নিজেদের মুখে: ইন্না নাখাফু মির রাব্বিনা ইয়াওমান আবূসান কামতারীরা, আমরা আমাদের রবের পক্ষ থেকে এক ভীতিপ্রদ, ভয়ানক দিনের ভয় করি। ৭৬:৭-এর ভয় হলো আয়াত তাদের যেভাবে বর্ণনা করছে। আর ৭৬:১০-এর ভয় হলো অন্যকে খাওয়ানোর সময় তারা নিজেদের সম্পর্কে যা বলে। তার পরের আয়াত, ৭৬:১১, জানায় আল্লাহ এর কী জবাব দেন: ঠিক সেই দিনের অনিষ্ট থেকে তিনি তাদের রক্ষা করেন। ৭৬:৭ ও ৭৬:১১, দুই জায়গাতেই দিনটির জন্য এসেছে শার, অনিষ্ট শব্দটি। যে জিনিসের ভয় তারা করত, ঠিক সেটা থেকেই তাদের বাঁচানো হলো।"
+          },
+          {
+            "en": "The verse pairs two things that are easy to separate. A promise to Allah made in a hard hour, a fast vowed for a recovery or a charity vowed for a safe return, is easy to forget once the hour has passed; the righteous are praised for remembering. A Day whose harm runs outward like a crack in glass is easy to push into the distance; the righteous keep it near enough to shape what they do today. Kept together, the fear stops the promise from slipping, and the promise gives the fear something to do.",
+            "bn": "আয়াতটি এমন দুটি জিনিস একসঙ্গে রেখেছে, যাদের আলাদা হয়ে যাওয়া খুব সহজ। কঠিন সময়ে আল্লাহকে দেওয়া কথা, যেমন সুস্থ হলে রোজা রাখার মানত, কিংবা নিরাপদে ফিরলে সদকা দেওয়ার মানত, সময়টা পেরিয়ে গেলে সহজেই ভুলে যাওয়া যায়। নেককারদের প্রশংসা করা হয়েছে মনে রাখার জন্য। আর যে দিনের অনিষ্ট কাচের ফাটলের মতো ছড়াতে থাকে, তাকে দূরে ঠেলে রাখাও সহজ। নেককাররা তাকে এতটা কাছে রাখে যে আজকের আমল তা দিয়েই গড়ে ওঠে। দুটো একসঙ্গে থাকলে ভয় প্রতিশ্রুতিকে ঢিলে হতে দেয় না, আর প্রতিশ্রুতি ভয়কে কাজে লাগায়।"
+          }
+        ]
+      }
+    ]
+  },
   "76:8": {
     "sections": [
       {

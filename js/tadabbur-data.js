@@ -57103,6 +57103,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When the powerful mock or wrong you, bear it with grace and leave the reckoning to Allah, and remember that your own ease is only a short respite.",
     "lessonBn": "ক্ষমতাবানরা বিদ্রূপ বা অন্যায় করলে সৌজন্যের সঙ্গে সয়ে নিন, হিসাবটা আল্লাহর কাছে ছেড়ে দিন, আর মনে রাখুন আপনার নিজের স্বাচ্ছন্দ্যও অল্প দিনের অবকাশ মাত্র।"
+  },
+  "76:7": {
+    "reflectionEn": "The portrait of the righteous turns here from what they will drink to what they did, and the first deed named is a promise kept. A vow is something no one asked of me until I said it; then it binds. Whether the word reaches only such pledges or every duty Allah has laid on me, the point holds: whoever keeps what he took on freely will not be careless with what was placed on him. Beside the promise sits a fear, of a Day whose harm spreads outward like a crack running through glass. How many things have I promised Allah in a hard hour and then quietly let go? And does that Day ever cross my mind when I decide?",
+    "reflectionBn": "নেককারদের ছবিটা এখানে তাদের পানীয় থেকে সরে আসে তাদের আমলের দিকে। প্রথম যে আমলের নাম আসে, তা হলো রক্ষা করা প্রতিশ্রুতি। মানত এমন জিনিস, যা আমি মুখে না আনা পর্যন্ত কেউ আমার কাছে চায়নি। মুখে আনলেই তা দায় হয়ে যায়। শব্দটা শুধু এমন মানত বোঝাক, কিংবা আল্লাহর চাপানো সব ফরজ, কথা একই থাকে: নিজের ইচ্ছায় নেওয়া দায় যে রক্ষা করে, তার উপর চাপানো দায়ে সে গাফিল হবে না। প্রতিশ্রুতির পাশেই আছে এক ভয়। সেই দিনের ভয়, যার অনিষ্ট কাচের ফাটলের মতো ছড়াতেই থাকে। কঠিন মুহূর্তে আল্লাহকে কত কথা দিয়েছি, তারপর চুপচাপ ভুলে গেছি? আর কোনো সিদ্ধান্ত নেওয়ার সময় সেই দিনের কথা কি একবারও মনে আসে?",
+    "pointsEn": [
+      "What did I promise Allah in a hard moment, and have I kept it now that the moment has passed?",
+      "Do I give the duties already on me at least the care I would give a promise I made myself?",
+      "Is there something I swore in anger or haste that would have me do wrong, and am I holding to it only out of pride?",
+      "When I picture the Day ahead, does its reach feel wide, or have I shrunk it into something that concerns other people?",
+      "Which of today's choices would change if that fear sat beside my promises, as it does in this verse?"
+    ],
+    "pointsBn": [
+      "কঠিন মুহূর্তে আল্লাহকে কী কথা দিয়েছিলাম? মুহূর্তটা পার হয়ে যাওয়ার পরও কি সেই কথা রেখেছি?",
+      "যে ফরজগুলো আগে থেকেই আমার উপর আছে, নিজের দেওয়া কথার জন্য যতটা যত্ন নিতাম, অন্তত ততটা যত্ন কি সেগুলোর জন্য নিই?",
+      "রাগে বা তাড়াহুড়োয় এমন কোনো কথা কি দিয়েছি, যা রাখতে গেলে অন্যায় করতে হয়? শুধু জেদের বশে কি তা আঁকড়ে আছি?",
+      "সামনের সেই দিনের কথা ভাবলে কি তার বিস্তার বিশাল মনে হয়, নাকি তাকে ছোট করে অন্য লোকের ব্যাপার বানিয়ে ফেলেছি?",
+      "এ আয়াতের মতো আমার প্রতিশ্রুতির পাশে যদি সেই ভয়টা বসে থাকত, আজকের কোন সিদ্ধান্তগুলো বদলে যেত?"
+    ],
+    "lessonEn": "Keep the promises you make to Allah, guard the duties He placed on you even more carefully, and let fear of a far-reaching Day steady both.",
+    "lessonBn": "আল্লাহকে দেওয়া কথা রক্ষা করুন, তাঁর চাপানো ফরজগুলো আরও যত্নে আগলে রাখুন, আর সুদূরপ্রসারী সেই দিনের ভয় দুটোকেই অটল রাখুক।"
   }
 };
 
