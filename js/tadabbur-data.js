@@ -53829,6 +53829,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Strength, wealth and sharp senses protect no one who rejects Allah's signs, so use your hearing, sight and heart for what they were given for, and turn back while there is time.",
     "lessonBn": "আল্লাহর নিদর্শন যে অস্বীকার করে, শক্তি, সম্পদ বা তীক্ষ্ণ ইন্দ্রিয় তাকে রক্ষা করে না। তাই কান, চোখ আর হৃদয়কে সে কাজেই লাগান যার জন্য তা দেওয়া হয়েছে, আর সময় থাকতেই ফিরে আসুন।"
+  },
+  "46:6": {
+    "reflectionEn": "When people are gathered on the Day, the ones they called on in this world stand against them. What was worshipped denies the worship, and the bond that was meant to bring help turns into enmity at the very hour help was needed. The fault the verse exposes lies in the worship, never in any righteous one who was wrongly worshipped. The verse does not stop at stone idols. It asks me to look at everything I lean on in place of Allah: a person whose approval I live for, a status I guard, a group I belong to because of something other than Him. Which of these would stand beside me on that Day, and which would turn away?",
+    "reflectionBn": "যেদিন মানুষকে একত্র করা হবে, দুনিয়ায় যাদের তারা ডাকত, তারাই সেদিন দাঁড়াবে তাদের বিপক্ষে। যার ইবাদত করা হত, সে-ই সেই ইবাদত অস্বীকার করবে। যে সম্পর্ক থেকে সাহায্যের আশা ছিল, সাহায্যের সবচেয়ে বড় প্রয়োজনের মুহূর্তে তা শত্রুতায় বদলে যাবে। দোষ এখানে ইবাদতের, কোনো নেককার বান্দার নয়, যাকে অন্যায়ভাবে উপাস্য বানানো হয়েছিল। আয়াতটি শুধু পাথরের মূর্তিতে থেমে থাকে না। আল্লাহর জায়গায় আমি যা কিছুর উপর ভর দিই, সবকিছুর দিকে তাকাতে বলে: এমন মানুষ যার সন্তুষ্টির জন্যই বাঁচি, এমন মর্যাদা যা আগলে রাখি, এমন দল যার সঙ্গে আছি তাঁকে ছাড়া অন্য কোনো কারণে। এদের কোনটি সেদিন আমার পাশে দাঁড়াবে, আর কোনটি মুখ ফিরিয়ে নেবে?",
+    "pointsEn": [
+      "What am I leaning on today, a person, a position or a habit, that could not stand with me on the Day of gathering?",
+      "Which of my friendships are held together by something I would not want to defend before Allah?",
+      "When I hope in a person, do I remember that they too will stand to be judged and cannot answer for me?",
+      "If everything I relied on besides Allah were made to speak about me that Day, what would it say?",
+      "What one hope can I turn this week from a created thing to the One who hears every call?"
+    ],
+    "pointsBn": [
+      "আজ আমি কিসের উপর ভর দিয়ে আছি, কোনো মানুষ, কোনো পদ, নাকি কোনো অভ্যাস, যা হাশরের দিন আমার পাশে দাঁড়াতে পারবে না?",
+      "আমার কোন বন্ধুত্বগুলো এমন কিছুর উপর টিকে আছে, যার পক্ষে আল্লাহর সামনে দাঁড়িয়ে কথা বলতে আমি চাইব না?",
+      "কোনো মানুষের উপর আশা রাখার সময় কি মনে রাখি যে তাকেও বিচারের জন্য দাঁড়াতে হবে, আমার হয়ে সে কোনো জবাব দিতে পারবে না?",
+      "আল্লাহ ছাড়া যাদের উপর ভরসা করেছি, সেদিন যদি তাদের মুখে আমার সম্পর্কে কথা বলানো হয়, তারা কী বলবে?",
+      "এ সপ্তাহে কোন একটি আশা আমি কোনো সৃষ্টির কাছ থেকে সরিয়ে সেই সত্তার দিকে ফেরাতে পারি, যিনি প্রতিটি ডাক শোনেন?"
+    ],
+    "lessonEn": "Build your worship and your closest bonds around Allah alone, since on the Day of gathering whatever was worshipped beside Him turns enemy and denies that worship.",
+    "lessonBn": "আপনার ইবাদত আর ঘনিষ্ঠ সম্পর্কগুলো শুধু আল্লাহকে ঘিরে গড়ে তুলুন, কারণ হাশরের দিন তাঁকে ছাড়া যার ইবাদত করা হয়েছে, সে শত্রু হয়ে দাঁড়াবে আর সেই ইবাদত অস্বীকার করবে।"
   }
 };
 

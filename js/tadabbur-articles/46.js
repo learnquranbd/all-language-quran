@@ -447,6 +447,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "46:6": {
+    "sections": [
+      {
+        "h": {
+          "en": "Nine Words, Two Parties",
+          "bn": "নয় শব্দ, দুই পক্ষ"
+        },
+        "p": [
+          {
+            "en": "Wa idha hushira an-nasu kanu lahum a'da'an wa kanu bi-'ibadatihim kafirin: and when the people are gathered, they will be enemies to them, and they will be deniers of their worship. Nine Arabic words, and none of them names who is meant by they or by them. The commentators set the scene first. At-Tabari: when people are gathered on the Day of Resurrection for the standing of the reckoning. The Muyassar: gathered for the reckoning and the recompense. Al-Qurtubi says only that the Day of Resurrection is meant.",
+            "bn": "ওয়া ইযা হুশিরান নাসু কানূ লাহুম আ'দাআন ওয়া কানূ বি'ইবাদাতিহিম কাফিরীন: আর যখন মানুষকে একত্র করা হবে, তারা হবে তাদের শত্রু, আর তারা তাদের ইবাদত অস্বীকার করবে। আরবিতে মাত্র নয়টি শব্দ। অথচ 'তারা' কারা আর 'তাদের' বলতে কাদের বোঝানো হচ্ছে, কোনো শব্দেই তার নাম নেই। তাফসীরকারেরা আগে দৃশ্যটা সাজিয়ে দেন। তাবারী বলেন, কিয়ামতের দিন হিসাবের জন্য দাঁড়ানোর জায়গায় যখন মানুষকে জড়ো করা হবে। মুয়াসসার বলে, হিসাব আর প্রতিদানের জন্য জড়ো করা হবে। কুরতুবী শুধু এটুকু বলেন যে এখানে কিয়ামতের দিন উদ্দেশ্য।"
+          },
+          {
+            "en": "The verse carries on from 46:5, which asked who could be more astray than one who calls, besides Allah, on what will not answer him until the Day of Resurrection, and which closed: and they are unaware of their calling. That verse left two parties on the stage, the callers and the called. 46:6 then speaks of both with the same plural, twice. This article follows one narrow question through the commentaries fetched for this verse: on that Day, who turns against whom, and what exactly is denied?",
+            "bn": "আয়াতটি ৪৬:৫-এর ধারাবাহিকতা। সেখানে প্রশ্ন ছিল: যে আল্লাহকে ছেড়ে এমন কাউকে ডাকে যে কিয়ামত পর্যন্তও তার ডাকে সাড়া দেবে না, তার চেয়ে বড় পথভ্রষ্ট আর কে? আয়াতটি শেষ হয়েছিল এই কথায়: আর তারা তাদের ডাক সম্পর্কে বেখবর। মঞ্চে তখন দুই পক্ষ, যারা ডাকে আর যাদের ডাকা হয়। ৪৬:৬ দুই পক্ষের কথাই বলে একই বহুবচন দিয়ে, দুবার। এ লেখা এই আয়াতের জন্য সংগৃহীত তাফসীরগুলোর ভেতর দিয়ে একটিমাত্র প্রশ্ন অনুসরণ করবে: সেদিন কে কার বিরুদ্ধে দাঁড়াবে, আর ঠিক কী অস্বীকার করা হবে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Pronoun Read Three Ways",
+          "bn": "এক সর্বনাম, তিন রকম পাঠ"
+        },
+        "p": [
+          {
+            "en": "Most of the sources read the first clause one way. For at-Tabari, the gods they used to call on in this world will be enemies to them, because they disown them. The Muyassar says the same: the gods they used to call on will be their enemies, cursing them and disowning them. Al-Qurtubi opens with it too: these worshipped ones will be enemies of the disbelievers on the Day of Resurrection. On this reading, they means the called and them means the callers, and both clauses share one subject.",
+            "bn": "বেশির ভাগ উৎস প্রথম অংশটি একইভাবে পড়ে। তাবারীর মতে, দুনিয়ায় যেসব উপাস্যকে তারা ডাকত, সেগুলোই হবে তাদের শত্রু, কারণ সেগুলো তাদের থেকে সম্পর্ক ছিন্ন করবে। মুয়াসসারও তাই বলে: যাদের তারা ডাকত, তারা হবে তাদের শত্রু, তাদের অভিশাপ দেবে আর তাদের সঙ্গে সম্পর্ক অস্বীকার করবে। কুরতুবীও শুরু করেন এ ব্যাখ্যা দিয়ে: এই উপাস্যরা কিয়ামতের দিন কাফিরদের শত্রু হবে। এ পাঠে 'তারা' মানে যাদের ডাকা হত, আর 'তাদের' মানে যারা ডাকত। দুই অংশেরই কর্তা তখন একই।"
+          },
+          {
+            "en": "Al-Qurtubi then records a second reading, introduced with the words it was said: the worshippers will turn hostile to what they worshipped, because those objects were the cause of their ruin. The direction is now reversed. They becomes the callers, and them the called. Yet in the same sentence al-Qurtubi gives the second clause to the worshipped: the worshipped denied their worship. On this reading the enmity of the first half comes from the worshippers, the denial of the second half from the worshipped, and the hostility runs both ways.",
+            "bn": "এরপর কুরতুবী 'বলা হয়েছে' কথাটি দিয়ে আরেকটি পাঠ উল্লেখ করেন: ইবাদতকারীরাই তাদের উপাস্যদের শত্রু হয়ে যাবে, কারণ এগুলোই ছিল তাদের ধ্বংসের কারণ। এখানে দিক উল্টে গেল। 'তারা' এখন যারা ডাকত, আর 'তাদের' মানে যাদের ডাকা হত। তবু একই বাক্যে কুরতুবী দ্বিতীয় অংশটি উপাস্যদের দিকেই রাখেন: উপাস্যরা তাদের ইবাদত অস্বীকার করেছে। এ পাঠে প্রথম অংশের শত্রুতা আসে ইবাদতকারীদের দিক থেকে, আর দ্বিতীয় অংশের অস্বীকার আসে উপাস্যদের দিক থেকে। বৈরিতা তখন দুই দিকেই।"
+          },
+          {
+            "en": "As-Sa'di does not pick a direction at all. His whole gloss on the first clause is that they will curse each other and disown each other, a hostility with no side singled out; on the second clause he adds nothing to the verse's own words. So three readings stand side by side in these files: the called turn on the callers, the callers turn on the called, and each turns on the other. The sources record them without a verdict, and this article leaves them that way.",
+            "bn": "সা'দী কোনো দিকই বেছে নেন না। প্রথম অংশের ব্যাখ্যায় তাঁর পুরো কথা এটুকু: তারা একে অপরকে অভিশাপ দেবে, একে অপরের সঙ্গে সম্পর্ক অস্বীকার করবে। কোনো এক পক্ষকে আলাদা করে দোষী করা হয়নি। দ্বিতীয় অংশে তিনি আয়াতের নিজের শব্দের বাইরে কিছু যোগ করেননি। ফলে সংগৃহীত তাফসীরে তিনটি পাঠ পাশাপাশি দাঁড়িয়ে আছে: উপাস্যরা ইবাদতকারীদের বিরুদ্ধে, ইবাদতকারীরা উপাস্যদের বিরুদ্ধে, আর প্রত্যেকে প্রত্যেকের বিরুদ্ধে। উৎসগুলো কোনো রায় না দিয়েই এগুলো উল্লেখ করেছে, এ লেখাও সেভাবেই রেখে দিচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Enmity Made of Words",
+          "bn": "কথায় গড়া শত্রুতা"
+        },
+        "p": [
+          {
+            "en": "What does the enmity consist of? None of the commentaries fetched describes a fight. At-Tabari gives a single reason for it: they disown them. The Muyassar names three acts: the gods curse their worshippers, disown them, and deny any knowledge of being worshipped. As-Sa'di names two, cursing and disowning, done by each side to the other. Al-Qurtubi assigns the acts by group: the jinn and the devils will disown, tomorrow, those who worshipped them, and they will curse one another.",
+            "bn": "শত্রুতাটা আসলে কী? সংগৃহীত কোনো তাফসীরেই লড়াইয়ের বর্ণনা নেই। তাবারী এর একটাই কারণ বলেন: তারা তাদের থেকে সম্পর্ক ছিন্ন করবে। মুয়াসসার তিনটি কাজের কথা বলে: উপাস্যরা তাদের ইবাদতকারীদের অভিশাপ দেবে, তাদের সঙ্গে সম্পর্ক অস্বীকার করবে, আর তাদের ইবাদত সম্পর্কে কিছু জানার কথাই অস্বীকার করবে। সা'দী বলেন দুটি কাজের কথা, অভিশাপ আর সম্পর্ক ছিন্ন করা, যা দুই পক্ষ একে অপরের প্রতি করবে। কুরতুবী কাজগুলো দল ধরে ভাগ করেন: জিন আর শয়তানরা আগামীকাল তাদের ইবাদতকারীদের থেকে সম্পর্ক ছিন্ন করবে, আর তারা একে অপরকে অভিশাপ দেবে।"
+          },
+          {
+            "en": "In these files, then, the enmity is spoken. It is a declaration of distance, made at the place of reckoning, the reverse of the closeness the worshipper had imagined. One root, b-r-', runs through nearly every gloss: yatabarra'una in at-Tabari, tatabarra'u in the Muyassar, yatabarra'u in as-Sa'di, yatabarra'una again in al-Qurtubi. The worshipper had treated the called as a patron who would claim him as his own. On the Day, the word the sources keep returning to is a word of release: we are clear of them.",
+            "bn": "তাহলে এসব তাফসীরে শত্রুতা প্রকাশ পায় কথায়। হিসাবের জায়গায় দাঁড়িয়ে দূরত্বের ঘোষণা, ইবাদতকারী যে ঘনিষ্ঠতার কল্পনা করেছিল তার ঠিক উল্টো। প্রায় প্রতিটি ব্যাখ্যায় একটি ধাতু ঘুরে ফিরে আসে, ব-র-আ: তাবারীতে ইয়াতাবাররাঊন, মুয়াসসারে তাতাবাররাউ, সা'দীতে ইয়াতাবাররাউ, কুরতুবীতে আবার ইয়াতাবাররাঊন। ইবাদতকারী ভেবেছিল, যাদের সে ডাকছে তারা তার অভিভাবক, সময় এলে তাকে আপন বলে দাবি করবে। অথচ সেদিনের জন্য উৎসগুলো বারবার যে কথায় ফিরে আসে, তা দায়মুক্তির কথা: তাদের সঙ্গে আমাদের কোনো সম্পর্ক নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Angels, Jinn and Stone",
+          "bn": "ফেরেশতা, জিন আর পাথর"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi is the only source fetched here that sorts the worshipped into kinds. The angels, he says, will be enemies of the disbelievers. The jinn and the devils will disown those who worshipped them, and they will curse one another. The idols, he allows, may also be enemies of the disbelievers who worshipped them, on the supposition that life is created in them, and he gives a verse as his evidence: we declare our disassociation to You; it was not us they worshipped (28:63).",
+            "bn": "সংগৃহীত উৎসগুলোর মধ্যে কেবল কুরতুবীই উপাস্যদের ধরন অনুযায়ী ভাগ করেন। তিনি বলেন, ফেরেশতারা হবে কাফিরদের শত্রু। জিন আর শয়তানরা তাদের ইবাদতকারীদের থেকে সম্পর্ক ছিন্ন করবে, আর একে অপরকে অভিশাপ দেবে। মূর্তিগুলোর ব্যাপারে তিনি সম্ভাবনা রাখেন যে সেগুলোও তাদের পূজারি কাফিরদের শত্রু হতে পারে, যদি ধরে নেওয়া হয় যে সেগুলোর মধ্যে প্রাণ সৃষ্টি করা হবে। প্রমাণ হিসেবে তিনি একটি আয়াত আনেন: আমরা আপনার কাছে তাদের থেকে দায়মুক্তি ঘোষণা করছি, তারা আমাদের ইবাদত করত না (২৮:৬৩)।"
+          },
+          {
+            "en": "This list needs a careful reading. The angels never asked anyone to worship them and did nothing wrong. Their enmity in al-Qurtubi's sentence is best read as a stand against what was done in their name, not as a share in its fault. The same holds for any righteous person who was made an object of worship without his consent. The fault the verse exposes lies in the worship itself, and the blame stays there, not on those to whom it was wrongly directed.",
+            "bn": "এ তালিকা সাবধানে পড়া দরকার। ফেরেশতারা কখনো কাউকে তাদের ইবাদত করতে বলেননি, কোনো অন্যায়ও করেননি। কুরতুবীর বাক্যে তাদের শত্রুতাকে তাই বোঝা উচিত তাদের নামে যা করা হয়েছে তার বিরুদ্ধে অবস্থান হিসেবে। সেই দোষে তাদের কোনো ভাগ নেই। যে নেককার মানুষকে তার সম্মতি ছাড়া উপাস্য বানানো হয়েছে, তার বেলায়ও একই কথা। আয়াত যে দোষ সামনে আনে, তা ইবাদতের দোষ। দায় সেখানেই থাকে, যাদের দিকে অন্যায়ভাবে ইবাদত ফেরানো হয়েছিল তাদের উপর নয়।"
+          },
+          {
+            "en": "The idols are the hardest case, since stone does not speak. Ibn Kathir's abridged commentary, in its passage grouping 46:1 to 46:6, calls them inanimate, senseless stones that can neither hear nor see. Al-Qurtubi meets the difficulty with his condition, 'ala taqdir khalq al-hayah laha: on the supposition that life is created in them. He does not say that it will happen. He says the verse may be read that way, and offers 28:63 to show what such speech would sound like.",
+            "bn": "সবচেয়ে কঠিন প্রশ্ন মূর্তিগুলো নিয়ে, কারণ পাথর কথা বলে না। ইবন কাসীরের সংক্ষিপ্ত তাফসীর, ৪৬:১ থেকে ৪৬:৬ একসঙ্গে আলোচনার অংশে, এগুলোকে বলে প্রাণহীন, বোধহীন পাথর, যা শুনতেও পায় না, দেখতেও পায় না। কুরতুবী সমস্যাটির মুখোমুখি হন একটি শর্ত দিয়ে: আলা তাকদীরি খালকিল হায়াতি লাহা, অর্থাৎ এগুলোর মধ্যে প্রাণ সৃষ্টি করা হবে ধরে নিলে। তিনি বলেন না যে তা ঘটবেই। তিনি বলেন, আয়াতটিকে এভাবেও পড়া যায়। আর এমন কথা শুনতে কেমন হবে, তা দেখাতে তিনি ২৮:৬৩ আয়াত আনেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Shapes of Denial",
+          "bn": "অস্বীকারের তিন রূপ"
+        },
+        "p": [
+          {
+            "en": "The second clause ends on kafirin. A reader who knows the word mainly as disbelievers may stumble here, and the commentators steady the meaning. At-Tabari glosses it as jahidin, deniers, and al-Baghawi gives the same single word. Al-Qurtubi writes that the worshipped jahada, denied, their worship. So the called are not said to disbelieve in anything. They are said to deny, to refuse to own, the worship that had been aimed at them. In the sources, what they deny takes three shapes.",
+            "bn": "দ্বিতীয় অংশ শেষ হয় কাফিরীন শব্দে। যিনি শব্দটিকে মূলত 'অবিশ্বাসী' অর্থে চেনেন, তিনি এখানে থমকে যেতে পারেন। তাফসীরকারেরা অর্থটা স্থির করে দেন। তাবারী এর ব্যাখ্যা দেন জাহিদীন দিয়ে, অর্থাৎ অস্বীকারকারী। বাগাভীও ঠিক এই একটি শব্দই দেন। কুরতুবী লেখেন, উপাস্যরা তাদের ইবাদত জাহাদা, অর্থাৎ অস্বীকার করেছে। তাই উপাস্যদের সম্পর্কে বলা হচ্ছে না যে তারা কোনো কিছুতে অবিশ্বাস করবে। বলা হচ্ছে, তাদের দিকে যে ইবাদত ফেরানো হয়েছিল, তারা তার দায় নিতে অস্বীকার করবে। উৎসগুলোতে এই অস্বীকারের তিনটি রূপ পাওয়া যায়।"
+          },
+          {
+            "en": "The first is a denial of command. In at-Tabari's account the gods will say on that Day: we never ordered them to worship us. The second is a denial of knowledge: nor were we aware of their worship of us, in at-Tabari's words, while the Muyassar has them deny any knowledge of being worshipped. The two do different work. The first clears the called of having wanted the worship; the second clears them of having even known of it, which recalls the unawareness named at the close of 46:5.",
+            "bn": "প্রথমটি হুকুমের অস্বীকার। তাবারীর বর্ণনায় সেদিন উপাস্যরা বলবে: আমরা তাদের আমাদের ইবাদত করতে বলিনি। দ্বিতীয়টি জানার অস্বীকার। তাবারীর ভাষায়: তারা যে আমাদের ইবাদত করত, তা আমরা টেরও পাইনি। মুয়াসসারেও উপাস্যরা ইবাদতের কোনো খবর জানার কথা অস্বীকার করে। দুটির কাজ আলাদা। প্রথমটি দেখায়, উপাস্যরা এ ইবাদত চায়নি। দ্বিতীয়টি দেখায়, তারা এর কথা জানতই না। এটি মনে করিয়ে দেয় ৪৬:৫-এর শেষে বলা সেই বেখবর থাকার কথা।"
+          },
+          {
+            "en": "The third shape comes through the verse that al-Baghawi and al-Qurtubi both cite, 28:63: it was not us they worshipped. That reaches further than command or knowledge. Read plainly, it disowns not only the worship but the claim that they were ever its object. Al-Baghawi offers the verse as bayanuhu, the plain statement of what the denial means. Al-Qurtubi offers it as evidence for his reading about the idols. One verse thus serves two commentators for two purposes.",
+            "bn": "তৃতীয় রূপটি আসে সেই আয়াতের মাধ্যমে, যা বাগাভী ও কুরতুবী দুজনেই উল্লেখ করেন, ২৮:৬৩: তারা আমাদের ইবাদত করত না। এ কথা হুকুম বা জানার চেয়েও গভীরে যায়। সোজা করে পড়লে এখানে শুধু ইবাদতকেই অস্বীকার করা হচ্ছে না, তারাই যে সেই ইবাদতের লক্ষ্য ছিল, সে দাবিটাও নাকচ করা হচ্ছে। বাগাভী আয়াতটিকে আনেন বায়ানুহু হিসেবে, অর্থাৎ অস্বীকারের মানে কী, তার স্পষ্ট বিবরণ। কুরতুবী আনেন মূর্তি সম্পর্কে তাঁর ব্যাখ্যার প্রমাণ হিসেবে। এভাবে একই আয়াত দুই তাফসীরকারের দুই কাজে লাগে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Spoken to Their Lord",
+          "bn": "কথা তাদের রবের উদ্দেশে"
+        },
+        "p": [
+          {
+            "en": "One small word in these glosses changes the scene. At-Tabari's gods do not turn to their worshippers and say: we are clear of you. They say: tabarra'na ilayka minhum ya rabbana, we declare ourselves free of them before You, our Lord. The verse that al-Baghawi and al-Qurtubi cite turns the same way: tabarra'na ilayka, we declare our disassociation to You. In both, the disowning is addressed to Allah. The worshippers hear it, but they are not the ones spoken to.",
+            "bn": "এসব ব্যাখ্যার একটি ছোট্ট শব্দ পুরো দৃশ্যটা বদলে দেয়। তাবারীর বর্ণনায় উপাস্যরা ইবাদতকারীদের দিকে ফিরে বলে না: তোমাদের সঙ্গে আমাদের সম্পর্ক নেই। তারা বলে: তাবাররা'না ইলাইকা মিনহুম ইয়া রাব্বানা, হে আমাদের রব, আপনার কাছে আমরা তাদের থেকে দায়মুক্তি ঘোষণা করছি। বাগাভী ও কুরতুবী যে আয়াত উল্লেখ করেন, তাতেও একই দিক: তাবাররা'না ইলাইকা, আপনার কাছে আমরা দায়মুক্তি ঘোষণা করছি। দুই জায়গাতেই সম্পর্ক ছিন্ন করার কথাটা বলা হচ্ছে আল্লাহকে। ইবাদতকারীরা তা শোনে ঠিকই, কিন্তু তাদের উদ্দেশে কেউ কিছু বলছে না।"
+          },
+          {
+            "en": "That fits the moment the sources describe. People are gathered, in at-Tabari's phrase, for the standing of the reckoning. Whatever the worshipper had imagined the called to be, they now stand as servants answering to their Lord, and the only words given to them are words spoken to Him. The worshipper had placed them between himself and Allah. On the Day they step out of that place, and he is left facing the reckoning with nothing standing in between.",
+            "bn": "উৎসগুলো যে মুহূর্তের বর্ণনা দেয়, তার সঙ্গে এটা মিলে যায়। তাবারীর ভাষায়, মানুষকে জড়ো করা হয় হিসাবের জন্য দাঁড়ানোর জায়গায়। ইবাদতকারী তার উপাস্যদের যা-ই ভেবে থাকুক, সেদিন তারা দাঁড়িয়ে আছে বান্দা হিসেবে, নিজেদের রবের কাছে জবাবদিহি করতে। তাদের মুখে যে কথা দেওয়া হয়েছে, তা কেবল তাঁরই উদ্দেশে বলা। ইবাদতকারী তাদের বসিয়েছিল নিজের আর আল্লাহর মাঝখানে। সেদিন তারা সেই জায়গা ছেড়ে সরে দাঁড়ায়। আর সে হিসাবের মুখোমুখি হয় একা, মাঝখানে আর কেউ থাকে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Dignity Turned to Opposition",
+          "bn": "মর্যাদার আশা, প্রতিপক্ষের পরিণাম"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir explains 46:6 almost wholly through other verses. The first is 19:81 and 19:82: they have taken gods besides Allah, that they might give them dignity; no, they will deny their worship of them and will be opponents to them. The second of these uses the same root and the same object as 46:6, sayakfuruna bi-'ibadatihim, and names the same reversal. His own comment fills a single line: they will betray them when they need them the most.",
+            "bn": "ইবন কাসীর ৪৬:৬-এর ব্যাখ্যা দেন প্রায় পুরোটাই অন্য আয়াত দিয়ে। প্রথমটি ১৯:৮১ ও ১৯:৮২: তারা আল্লাহকে ছেড়ে উপাস্য গ্রহণ করেছে, যাতে সেগুলো তাদের মর্যাদা দেয়। কখনো নয়, সেগুলো তাদের ইবাদত অস্বীকার করবে আর তাদের প্রতিপক্ষ হয়ে দাঁড়াবে। দ্বিতীয় আয়াতে ৪৬:৬-এর মতোই একই ধাতু আর একই কর্ম আছে, সাইয়াকফুরূনা বি'ইবাদাতিহিম, আর একই উল্টে যাওয়ার কথা আছে। তাঁর নিজের মন্তব্য মাত্র এক লাইনের: যখন তাদের সবচেয়ে বেশি প্রয়োজন হবে, তখনই সেগুলো তাদের সঙ্গে বিশ্বাসঘাতকতা করবে।"
+          },
+          {
+            "en": "Set the two passages side by side, and the small word lahum, for them, carries the point. In 19:81 the gods were taken li-yakunu lahum 'izzan, to be dignity for them. In 46:6 they become lahum a'da'an, enemies to them. One preposition holds both the hope and the outcome. Ibn Kathir's word betrayal names the gap between them: what was taken on as strength turns against its owner, and it turns at the hour of greatest need, when no time is left to look for another support.",
+            "bn": "দুটি জায়গা পাশাপাশি রাখলে ছোট্ট শব্দ লাহুম, অর্থাৎ 'তাদের জন্য', আসল কথাটা ধরিয়ে দেয়। ১৯:৮১-তে উপাস্য গ্রহণ করা হয়েছিল লিয়াকূনূ লাহুম 'ইয্যান, যাতে সেগুলো তাদের জন্য মর্যাদা হয়। ৪৬:৬-এ সেগুলোই হয়ে যায় লাহুম আ'দাআন, তাদের জন্য শত্রু। একই অব্যয়ের মধ্যে আশা আর পরিণাম দুটোই ধরা আছে। ইবন কাসীরের 'বিশ্বাসঘাতকতা' শব্দটি এই দুইয়ের ফারাকের নাম। যাকে শক্তি ভেবে আঁকড়ে ধরা হয়েছিল, সে-ই মালিকের বিরুদ্ধে দাঁড়ায়। আর তা ঘটে প্রয়োজনের চরম মুহূর্তে, যখন অন্য কোনো আশ্রয় খোঁজার সময় আর থাকে না।"
+          },
+          {
+            "en": "His second verse moves the enmity sideways. Ibrahim (AS) tells his people in 29:25: you have taken only idols besides Allah; the love between you is only in the life of this world; on the Day of Resurrection you shall disown each other and curse each other, and your abode will be the Fire, and you shall have no helpers. Here the idols are the bond that holds a community together, and on the Day that bond comes apart among the worshippers themselves. As-Sa'di's gloss shares its mutual cursing.",
+            "bn": "তাঁর দ্বিতীয় আয়াতটি শত্রুতাকে পাশের দিকে সরিয়ে নেয়। ইবরাহীম (আঃ) ২৯:২৫ আয়াতে তাঁর কওমকে বলেন: তোমরা আল্লাহকে ছেড়ে কেবল মূর্তিগুলোকে গ্রহণ করেছ। তোমাদের পারস্পরিক ভালোবাসা শুধু দুনিয়ার জীবন পর্যন্ত। কিয়ামতের দিন তোমরা একে অপরকে অস্বীকার করবে, একে অপরকে অভিশাপ দেবে। তোমাদের ঠিকানা হবে আগুন, আর তোমাদের কোনো সাহায্যকারী থাকবে না। এখানে মূর্তিগুলো একটি সমাজকে বেঁধে রাখার বন্ধন। সেদিন সেই বন্ধন ছিঁড়ে যায় ইবাদতকারীদের নিজেদের মধ্যেই। সা'দীর ব্যাখ্যাতেও আছে এই পারস্পরিক অভিশাপ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Test Before the Day",
+          "bn": "সেদিনের আগেই পরীক্ষা"
+        },
+        "p": [
+          {
+            "en": "Whom does the verse describe? In the sources, those who worshipped gods besides Allah, standing at the gathering, and Ibn Kathir's abridged commentary places the passage under the heading refuting the idolaters. The verse describes what it describes, and it licenses nothing against any living person or community: no insult, suspicion or charge of unbelief against anyone can be drawn from it here. None of the commentaries fetched for this verse attaches a hadith or an occasion of revelation to it, and none is offered here.",
+            "bn": "আয়াতটি কাদের বর্ণনা দেয়? উৎসগুলোর মতে, যারা আল্লাহকে ছেড়ে অন্য উপাস্যের ইবাদত করেছে, হাশরের ময়দানে দাঁড়ানো সেই মানুষদের। ইবন কাসীরের সংক্ষিপ্ত তাফসীর অংশটিকে রেখেছে মুশরিকদের খণ্ডন শিরোনামের নিচে। আয়াতটি যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। এখান থেকে কারও প্রতি অপমান, সন্দেহ বা কুফরের অভিযোগ টানা যায় না। এই আয়াতের জন্য সংগৃহীত কোনো তাফসীর এর সঙ্গে কোনো হাদীস বা শানে নুযূল যুক্ত করেনি, তাই এখানেও কিছু আনা হয়নি।"
+          },
+          {
+            "en": "What the verse gives a reader is a test to run on himself before that Day. Ibn Kathir's phrase supplies the measure: will this betray me when I need it most? It can be put to every hope a person carries: someone whose approval he lives for, a status he guards, a cause he serves for something other than Allah. The test is not whether these things are good in themselves. It is whether they have been given a place that only Allah can fill.",
+            "bn": "পাঠকের জন্য আয়াতটি রেখে যায় একটি পরীক্ষা, যা সেদিনের আগেই নিজের উপর চালিয়ে দেখা যায়। মাপকাঠিটা ইবন কাসীরের কথাতেই আছে: যখন সবচেয়ে বেশি দরকার হবে, তখন কি এটা আমার সঙ্গে বিশ্বাসঘাতকতা করবে? মানুষ যত আশা বয়ে বেড়ায়, সবকটির উপর এ প্রশ্ন রাখা যায়। এমন কেউ, যার সন্তুষ্টির জন্যই সে বাঁচে। এমন মর্যাদা, যা সে আগলে রাখে। এমন কোনো লক্ষ্য, যার জন্য সে খাটে আল্লাহ ছাড়া অন্য কিছুর খাতিরে। প্রশ্নটা এই নয় যে এগুলো নিজেরা ভালো কি না। প্রশ্ন হলো, এগুলোকে কি এমন জায়গা দেওয়া হয়েছে, যা কেবল আল্লাহরই প্রাপ্য?"
+          },
+          {
+            "en": "The words of Ibrahim (AS) in 29:25 add a second test, for the bonds between people. Some friendships are built around Allah, and some around something that has quietly taken His place. The verse shows where the second kind ends: in disowning and cursing, friends turned accusers. The remedy is open now, while bonds can still be rebuilt: to set worship, hope and friendship around Allah, who hears every call, so that nothing has to come apart on the Day of gathering.",
+            "bn": "২৯:২৫ আয়াতে ইবরাহীম (আঃ)-এর কথা মানুষে মানুষে সম্পর্কের জন্য দ্বিতীয় একটি পরীক্ষা যোগ করে। কিছু বন্ধুত্ব গড়ে ওঠে আল্লাহকে ঘিরে। আর কিছু গড়ে ওঠে এমন কিছুকে ঘিরে, যা নীরবে তাঁর জায়গা দখল করে নিয়েছে। দ্বিতীয় ধরনের বন্ধুত্বের শেষ কোথায়, আয়াতটি তা দেখিয়ে দেয়: পরস্পরকে অস্বীকার আর অভিশাপ, বন্ধুরা পরিণত হয় অভিযোগকারীতে। প্রতিকারের পথ এখনো খোলা, সম্পর্ক এখনো নতুন করে গড়া যায়। ইবাদত, আশা আর বন্ধুত্বকে সাজাতে হবে আল্লাহকে ঘিরে, যিনি প্রতিটি ডাক শোনেন, যাতে হাশরের দিন কিছুই ভেঙে পড়তে না হয়।"
+          }
+        ]
+      }
+    ]
+  },
   "46:8": {
     "sections": [
       {
