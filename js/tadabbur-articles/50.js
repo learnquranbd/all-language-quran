@@ -1811,6 +1811,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "50:24": {
+    "sections": [
+      {
+        "h": {
+          "en": "Sentence After the Testimony",
+          "bn": "সাক্ষ্যের পরেই রায়"
+        },
+        "p": [
+          {
+            "en": "Alqiya fi jahannama kulla kaffarin 'anid: throw, you two, into Hell every obstinate disbeliever. These are six Arabic words, and they follow directly on 50:23, where the companion presents what he holds, ready. Ibn Kathir names the moment: at that point Allah judges among the creation with justice, and says this. The Muyassar gives the same order of events. Allah says it to the two angels, the driver and the witness, after He has decided between the creatures. The testimony comes first, and the sentence follows it.",
+            "bn": "আলকিয়া ফী জাহান্নামা কুল্লা কাফফারিন আনীদ: তোমরা দুজন প্রত্যেক অবাধ্য কাফিরকে জাহান্নামে ছুড়ে ফেলো। আরবিতে মাত্র ছয়টি শব্দ। ঠিক আগের আয়াতে, ৫০:২৩-এ, সঙ্গী তার কাছে যা আছে তা প্রস্তুত অবস্থায় হাজির করেছে। তার পরপরই এই কথা। মুহূর্তটা কোনটি, ইবন কাসীর তা বলে দেন: তখন আল্লাহ সৃষ্টিকুলের মধ্যে ইনসাফের সঙ্গে ফয়সালা করেন এবং এ কথা বলেন। মুয়াসসারেও ঘটনার ক্রম একই। সৃষ্টির মধ্যে মীমাংসা শেষ করার পর আল্লাহ দুই ফেরেশতাকে, চালক আর সাক্ষীকে, এ হুকুম দেন। আগে সাক্ষ্য, তারপর রায়।"
+          },
+          {
+            "en": "At-Tabari notes that something is left unsaid at the start, dropped because the plain sense shows it: it will be said, throw, or, the Exalted said, throw. As-Sa'di frames it the same way: it will be said to the one who has earned the Fire. The verse opens a short run. 50:25 continues the description of the man, and 50:26 repeats the command with the same dual verb, fa-alqiyahu, so throw him, this time into the severe punishment.",
+            "bn": "তাবারী বলেন, আয়াতের শুরুতে একটা কথা উহ্য আছে। বাহ্যিক অর্থই তা বুঝিয়ে দেয় বলে সেটা বলার দরকার পড়েনি: বলা হবে, ছুড়ে ফেলো; অথবা, মহান আল্লাহ বললেন, ছুড়ে ফেলো। সা'দীও একইভাবে ধরেন: যে জাহান্নামের যোগ্য হয়েছে, তার ব্যাপারে বলা হবে। এখান থেকে কয়েকটি আয়াতের একটি ছোট ধারা শুরু। ৫০:২৫ লোকটির বর্ণনা চালিয়ে যায়। ৫০:২৬ সেই একই দ্বিবচন ক্রিয়ায় হুকুমটা আবার দেয়, ফাআলকিয়াহু, তাকে ছুড়ে ফেলো, এবার কঠিন আযাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Angels Given the Order",
+          "bn": "দুই ফেরেশতার প্রতি হুকুম"
+        },
+        "p": [
+          {
+            "en": "The first question the commentators raise is grammatical. Alqiya is an imperative in the dual, and Ma'arif al-Qur'an notes that it is addressed to two persons. Ibn Kathir reports that the grammarians differed over it, then gives his own judgement: the apparent meaning is that it addresses the driver and the witness. The driver brought the man to the plain of reckoning, and once the witness had testified against him, Allah ordered the two of them to cast him into the fire of Jahannam, an evil destination.",
+            "bn": "তাফসীরকারেরা প্রথম যে প্রশ্ন তোলেন, তা ব্যাকরণের। আলকিয়া দ্বিবচনের আদেশসূচক ক্রিয়া। মাআরিফুল কুরআন জানায়, হুকুমটা দুজনকে লক্ষ্য করে। ইবন কাসীর বলেন, ব্যাকরণবিদেরা এ নিয়ে মতভেদ করেছেন। তারপর নিজের মত দেন: বাহ্যত সম্বোধন চালক আর সাক্ষীর প্রতি। চালক লোকটিকে হিসাবের ময়দানে হাজির করেছে। সাক্ষী যখন তার বিরুদ্ধে সাক্ষ্য দিয়ে শেষ করল, তখন আল্লাহ দুজনকে হুকুম দিলেন তাকে জাহান্নামের আগুনে নিক্ষেপ করতে। কত নিকৃষ্ট সেই ঠিকানা!"
+          },
+          {
+            "en": "Several others hold the same reading. The Muyassar names the two angels outright, the driver and the witness. Ma'arif says it appears Allah will say these words to the Sa'iq and Shahid angels, and adds that some other scholars explain it differently. Al-Baghawi reports az-Zajjaj: this is a command to the driver and the witness. Al-Qurtubi allows that the dual may be meant literally, Allah addressing the two angels, and records under it is said that the words go to the driver and the keeper, al-hafiz.",
+            "bn": "আরও কয়েকজন এ মতেই আছেন। মুয়াসসার সরাসরি দুই ফেরেশতার নাম নেয়: চালক আর সাক্ষী। মাআরিফুল কুরআনের ভাষায়, মনে হয় আল্লাহ এ কথা বলবেন সায়িক ও শাহীদ ফেরেশতাদ্বয়কে। সঙ্গে এটাও জানায় যে অন্য কিছু আলেম ভিন্ন ব্যাখ্যা দিয়েছেন। বাগাভী যাজ্জাজের মত আনেন: এটা চালক আর সাক্ষীর প্রতি আদেশ। কুরতুবী সম্ভাবনা রাখেন যে দ্বিবচনটা আক্ষরিক অর্থেই, অর্থাৎ আল্লাহ দুই ফেরেশতাকে সম্বোধন করছেন। 'বলা হয়' দিয়ে তিনি আরেকটি মতও লিখেছেন: কথাটা চালক আর রক্ষক, আল-হাফিযের প্রতি।"
+          },
+          {
+            "en": "Al-Baghawi adds one more identification, also under it is said: the two are al-mutalaqqiyan, the two receivers, the same word the surah uses in 50:17 for the pair who take down what a person does. On this reading the two who recorded are the two who carry out the sentence. Whether the companion of 50:23 is the driver, the witness or both is set out in that verse's own article and is not retold here.",
+            "bn": "বাগাভী 'বলা হয়' দিয়ে আরও একটি পরিচয় যোগ করেন: এরা দুজন আল-মুতালাক্কিয়ান, দুই গ্রহণকারী। সূরাটি ৫০:১৭-তে ঠিক এ শব্দই ব্যবহার করেছে সেই দুজনের জন্য, যারা মানুষের কাজ লিখে নেয়। এ ব্যাখ্যায় যারা লিখে রেখেছিল, রায় কার্যকরও করছে তারাই। ৫০:২৩-এর সঙ্গী চালক, সাক্ষী, নাকি দুজনই, সে আলোচনা ওই আয়াতের নিজস্ব লেখায় আছে, এখানে আর বলা হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Speaking to One as Two",
+          "bn": "একজনকে দুজনের ভাষায় ডাকা"
+        },
+        "p": [
+          {
+            "en": "A second group of readings takes the dual as addressed to one person. Al-Qurtubi reports al-Khalil and al-Akhfash: it is eloquent Arab speech to address a single man with the wording for two, as when one says to him, in the dual, saddle her and drive her on. Al-Baghawi calls it the custom of the Arabs and gives the same kind of example. Ibn Kathir records that some grammarians called it the usage of certain Arabs, and that al-Hajjaj is reported to have said to a single guard, strike his neck, with the verb in the dual.",
+            "bn": "আরেক দল ব্যাখ্যা বলে, দ্বিবচন হলেও সম্বোধন একজনের প্রতি। কুরতুবী খলীল ও আখফাশের কথা আনেন: একজন মানুষকে দুজনের শব্দে সম্বোধন করা আরবদের বিশুদ্ধ ভাষারীতি। যেমন একজনকেই দ্বিবচনে বলা হয়, উটনীর পিঠে হাওদা চাপাও, ওকে হাঁকাও। বাগাভী একে আরবদের অভ্যাস বলেন এবং একই রকম উদাহরণ দেন। ইবন কাসীর জানান, কিছু ব্যাকরণবিদের মতে এটা কোনো কোনো আরব গোত্রের ভাষারীতি। বর্ণিত আছে, হাজ্জাজ একজন প্রহরীকে বলতেন, এর গর্দান মারো, আর ক্রিয়াটা থাকত দ্বিবচনে।"
+          },
+          {
+            "en": "Al-Farra', as al-Qurtubi and al-Baghawi both report him, gives a reason from desert life. The fewest helpers a man has with his camels and sheep are two, and on a journey his company is the same, so speech to one ran on as if to his two companions. That, he says, is why poets open with khalilayya, my two friends. At-Tabari and al-Qurtubi both quote Imru' al-Qays: my two friends, take me past Umm Jundab. The address to two had become a way of speaking to one.",
+            "bn": "কুরতুবী ও বাগাভী দুজনেই ফাররার কথা আনেন। তিনি এর কারণ খোঁজেন মরুজীবনে। উট আর ভেড়া চরাতে একজন মানুষের সবচেয়ে কম সাহায্যকারীও দুজন। সফরেও তার সঙ্গী অন্তত এ কজনই। তাই একজনের সঙ্গে কথা বললেও ভাষা চলত যেন তার দুই সঙ্গীকে বলা হচ্ছে। তাঁর মতে এ কারণেই কবিরা শুরু করেন খালীলাইয়া, হে আমার দুই বন্ধু, বলে। তাবারী ও কুরতুবী দুজনেই ইমরুল কায়সের পঙক্তি উদ্ধৃত করেন: হে আমার দুই বন্ধু, আমাকে উম্মে জুনদুবের পাশ দিয়ে নিয়ে চলো। দুজনকে ডাকার রীতি এভাবে একজনকে ডাকার ভাষা হয়ে গিয়েছিল।"
+          },
+          {
+            "en": "At-Tabari gives this as the second of his two ways of reading the verse. He takes it from one of the scholars of Arabic, who said he had heard such speech from the Arabs themselves and cited lines of poetry for it. Before setting out either way, at-Tabari frames the problem in one sentence: the command went out to the companion, a word singular in form, in wording that addresses two. On this second way there is no second angel to look for. The meaning of the command is unchanged, but its hearer becomes one.",
+            "bn": "তাবারী একে আয়াত বোঝার তাঁর দুটি পথের দ্বিতীয়টি হিসেবে দেন। কথাটা তিনি নেন আরবি ভাষার এক পণ্ডিতের কাছ থেকে, যিনি বলেছেন আরবদের মুখেই এমন কথা শুনেছেন, আর এর পক্ষে কবিতার পঙক্তিও উদ্ধৃত করেছেন। দুটি পথ খোলার আগে তাবারী সমস্যাটা এক বাক্যে বলে নেন: হুকুমটা গিয়েছে সঙ্গীর প্রতি, শব্দটা একবচনের, অথচ সম্বোধন দুজনের রূপে। এই দ্বিতীয় পথে আর কোনো দ্বিতীয় ফেরেশতা খোঁজার দরকার পড়ে না। হুকুমের অর্থ বদলায় না, শুধু শ্রোতা দাঁড়ায় একজনে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Throw, Then Throw Again",
+          "bn": "ছুড়ে ফেলো, আবারও ছুড়ে ফেলো"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's first way starts from the word qarin itself. A companion, he says, can carry the sense of two, like rasul, messenger, a noun whose single form serves for one, for two and for many. The dual verb then follows the meaning rather than the form of the word. Al-Qurtubi records the same idea under it is said: the word qarin is used for a group and for a pair.",
+            "bn": "তাবারীর প্রথম পথ শুরু হয় কারীন শব্দটি থেকেই। তিনি বলেন, সঙ্গী শব্দে দুজনের অর্থও থাকতে পারে, যেমন রাসূল। এমন বিশেষ্যের একবচনের রূপই একজন, দুজন ও বহুজন সবার জন্য চলে। তখন দ্বিবচন ক্রিয়াটি শব্দের রূপ নয়, অর্থের অনুসরণ করে। কুরতুবীও 'বলা হয়' দিয়ে একই কথা লিখেছেন: কারীন শব্দ দল আর জোড়া দুটোর জন্যই ব্যবহৃত হয়।"
+          },
+          {
+            "en": "A third explanation makes the doubling itself the point. Al-Qurtubi reports al-Mazini: alqiya points to alqi alqi, throw, throw. Al-Mubarrad says the same more fully: it is a dual of emphasis, its meaning is throw, throw, and the one dual verb stands in place of the repetition. On this reading the form carries a command given twice over, packed into a single word, and the number of hearers is no longer the question. What the dual adds, on this view, is emphasis: the order is said once and heard as if repeated.",
+            "bn": "তৃতীয় ব্যাখ্যায় দ্বিগুণ রূপটাই মূল কথা। কুরতুবী মাযিনীর মত আনেন: আলকিয়া বোঝায় আলকি আলকি, ছুড়ে ফেলো, ছুড়ে ফেলো। মুবাররাদ আরেকটু খুলে বলেন: এটা জোর দেওয়ার দ্বিবচন। অর্থ হলো ছুড়ে ফেলো, ছুড়ে ফেলো, আর একটিমাত্র দ্বিবচন ক্রিয়া পুনরাবৃত্তির জায়গা নিয়েছে। এ মতে দুবার দেওয়া হুকুম একটি শব্দে গুটিয়ে আছে, আর কজন শুনছে, সে প্রশ্ন তখন আর থাকে না। এ দৃষ্টিতে দ্বিবচনের কাজ জোর দেওয়া: আদেশ বলা হয় একবার, কানে বাজে দুবারের মতো।"
+          },
+          {
+            "en": "The fourth explanation reads the final alif as a nun of emphasis. Al-Qurtubi records under it is said that the original form was alqiyan, with the light nun, which turns into an alif when one pauses, and that the connected reading followed the pause. He adds that al-Hasan read alqiyan with the light nun, comparing wa-la-yakunan min as-saghirin in 12:32 and la-nasfa'an in 96:15. Ibn Kathir reports this view too and calls it far-fetched, because that change happens only in pause. So two commentators weigh the same proposal differently.",
+            "bn": "চতুর্থ ব্যাখ্যা শেষের আলিফকে জোর দেওয়ার নূন হিসেবে পড়ে। কুরতুবী 'বলা হয়' দিয়ে লিখেছেন: মূল রূপ ছিল আলকিয়ান, হালকা নূনসহ। থেমে পড়লে সে নূন আলিফ হয়ে যায়, আর মিলিয়ে পড়াকেও থামার নিয়মে পড়া হয়েছে। তিনি জানান, হাসান এখানে হালকা নূনসহ আলকিয়ান পড়েছেন। তুলনা হিসেবে তিনি আনেন ১২:৩২-এর ওয়া লাইয়াকূনান মিনাস সাগিরীন আর ৯৬:১৫-এর লানাসফাআন। ইবন কাসীরও এ মত উল্লেখ করেন, তবে একে দূরবর্তী বলেন, কারণ এমন বদল কেবল থামার সময়েই ঘটে। একই প্রস্তাবকে দুই মুফাসসির দুইভাবে মাপেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Human Companion, Too",
+          "bn": "মানুষ সঙ্গীর কথাও আছে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi opens his comment on the verse with a different identification. Ibn Zayd, in the narration of Ibn Wahb from him, said the companion here is the man's companion from among humans, and Allah says to that companion: throw. Al-Qurtubi relays it without weighing it, and then moves straight to the grammar. It stands beside the other readings as one more view, attributed to Ibn Zayd alone in the texts consulted here, and nothing further is built on it in this article.",
+            "bn": "কুরতুবী এ আয়াতের আলোচনা শুরু করেন ভিন্ন এক পরিচয় দিয়ে। ইবন ওয়াহবের বর্ণনায় ইবন যায়দ বলেছেন, এখানে সঙ্গী মানে মানুষদের মধ্য থেকে তার সঙ্গী, আর আল্লাহ সেই সঙ্গীকেই বলেন: ছুড়ে ফেলো। কুরতুবী মতটা উল্লেখ করেন, মাপজোখ করেন না, তারপর সোজা ব্যাকরণের আলোচনায় চলে যান। অন্য ব্যাখ্যাগুলোর পাশে এটাও একটি মত। এখানে দেখা তাফসীরগুলোর মধ্যে কেবল ইবন যায়দের নামেই এটি এসেছে, আর এ লেখা এর উপর আর কিছু দাঁড় করায় না।"
+          },
+          {
+            "en": "Laid side by side, the readings fall into four groups. One hears two angels, the driver and the witness, and Ibn Kathir calls it the apparent sense, with the Muyassar, Ma'arif and az-Zajjaj beside him. One lets the word companion stand for more than one, as in at-Tabari's first way. One hears a single addressee spoken to in the dual, as al-Khalil, al-Akhfash and al-Farra' describe Arab usage. The last hears emphasis, whether a doubled verb or a nun turned into alif. Each side rests on usage the commentators cite. None of the texts consulted here settles the question by a report, and this article leaves it open.",
+            "bn": "পাশাপাশি রাখলে ব্যাখ্যাগুলো চারটি ভাগে পড়ে। এক দল শোনে দুই ফেরেশতাকে, চালক আর সাক্ষী। ইবন কাসীর একে বাহ্যিক অর্থ বলেন, আর তাঁর পাশে আছে মুয়াসসার, মাআরিফুল কুরআন ও যাজ্জাজ। আরেক দল তাবারীর প্রথম পথের মতো সঙ্গী শব্দটিকেই একাধিকের অর্থে নেয়। আরেক দল শোনে একজন শ্রোতাকে, যাকে দ্বিবচনে ডাকা হয়েছে, খলীল, আখফাশ ও ফাররা যেমন আরবদের ভাষারীতির কথা বলেন। শেষ দল শোনে জোর, দ্বিগুণ ক্রিয়া হোক বা আলিফ হয়ে যাওয়া নূন। প্রতিটি মতের পেছনে আছে মুফাসসিরদের উদ্ধৃত ভাষারীতি। এখানে দেখা কোনো তাফসীর কোনো বর্ণনা দিয়ে প্রশ্নটার মীমাংসা করেনি, তাই এ লেখাও প্রশ্নটা খোলা রাখে।"
+          },
+          {
+            "en": "What the readings share is larger than what divides them. On each of them, the command comes from Allah, after the record has been presented and the testimony given, and its content is the same: the person described is cast into Jahannam. The grammar decides who carries out the order. It does not decide whether the order is carried out.",
+            "bn": "যেখানে ব্যাখ্যাগুলো মেলে, তা তাদের মতভেদের চেয়ে বড়। প্রতিটি মতেই হুকুম আসে আল্লাহর কাছ থেকে, আমলনামা পেশ আর সাক্ষ্য দেওয়ার পরে। আর হুকুমের বিষয়ও এক: যার বর্ণনা দেওয়া হলো, তাকে জাহান্নামে নিক্ষেপ। ব্যাকরণ ঠিক করে আদেশটা কারা পালন করবে। আদেশ পালন হবে কি না, সে প্রশ্ন ব্যাকরণের নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Denial Grown Into Habit",
+          "bn": "অস্বীকার যখন অভ্যাস"
+        },
+        "p": [
+          {
+            "en": "The commentators read kaffar as a word of abundance. Ibn Kathir glosses it as much in disbelief and in denying the truth. The Muyassar describes everyone who denies that Allah is the true God, much in disbelief and denial. As-Sa'di has much in disbelief and in stubbornness against the signs of Allah. At-Tabari puts it briefly: every denier of the oneness of Allah. Each describes a settled pattern rather than a passing doubt, a denial repeated until it became the person.",
+            "bn": "তাফসীরকারেরা কাফফার শব্দটিকে আধিক্যের অর্থে পড়েন। ইবন কাসীরের ব্যাখ্যায় সে কুফর আর সত্য অস্বীকারে অনেক বেশি। মুয়াসসার বলে, সে এমন প্রত্যেকে, যে অস্বীকার করে যে আল্লাহই সত্য ইলাহ, কুফর আর মিথ্যা প্রতিপন্ন করায় যে সীমাহীন। সা'দীর ভাষায়, কুফরে অনেক বেশি, আল্লাহর আয়াতের বিরুদ্ধে জেদেও অনেক বেশি। তাবারী সংক্ষেপে বলেন: আল্লাহর একত্ব অস্বীকারকারী প্রত্যেকে। কোনোটিই ক্ষণিকের সন্দেহ নয়, সবগুলোই বলে স্থায়ী এক ধরনের কথা, এমন অস্বীকার যা বারবার হতে হতে মানুষটার পরিচয় হয়ে গেছে।"
+          },
+          {
+            "en": "The description continues past this verse. 50:25 and 50:26 add further traits and end with the command repeated, and those verses carry their own discussion. As for narrations, Ibn Kathir's English abridgement, after 50:26, relays from Imam Ahmad a report of Abu Sa'id al-Khudri about the Fire on the Day of Resurrection, with no grading; it is mentioned here only. At-Tirmidhi records one on the same subject from Abu Hurayra (2574), grading it hasan gharib sahih; given the gharib, it too is only mentioned, and no tafsir consulted attaches it to this verse. No sound hadith is attached to 50:24 here.",
+            "bn": "বর্ণনা এ আয়াতে থামে না। ৫০:২৫ ও ৫০:২৬ আরও কিছু বৈশিষ্ট্য যোগ করে, শেষে আবার সেই হুকুম। ওই আয়াতগুলোর আলোচনা তাদের নিজেদের জায়গায়। এবার বর্ণনার কথা। ইবন কাসীরের ইংরেজি সংক্ষেপে ৫০:২৬-এর পরে ইমাম আহমাদ থেকে আবু সাঈদ খুদরী (রাঃ)-এর একটি বর্ণনা আনা হয়েছে, বিষয় কিয়ামতের দিনের জাহান্নাম। কোনো মান উল্লেখ নেই, তাই এখানে শুধু উল্লেখটুকুই। তিরমিযী (২৫৭৪) একই বিষয়ে আবু হুরায়রা (রাঃ) থেকে একটি বর্ণনা এনেছেন এবং একে হাসান গরীব সহীহ বলেছেন। গরীব থাকায় সেটারও শুধু উল্লেখ। দেখা কোনো তাফসীর একে এ আয়াতের সঙ্গে যুক্ত করেনি। মোট কথা, এখানে দেখা উৎসে ৫০:২৪-এর সঙ্গে যুক্ত কোনো সহীহ হাদীস নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Opposing a Truth One Knows",
+          "bn": "জেনেশুনে সত্যের বিরোধিতা"
+        },
+        "p": [
+          {
+            "en": "'Anid is glossed with more variety. Ibn Kathir: stubborn against the truth, opposing it with falsehood while knowing it. Al-Qurtubi gives Mujahid and 'Ikrima's single word, mu'anid, obstinate. Al-Baghawi gives their wording as one who keeps away from the truth, obstinate towards Allah, and his own gloss is disobedient, turning away from the truth. At-Tabari: the one who swerves from the truth and the path of guidance. As-Sa'di adds a practical edge: much given to sins, daring towards what is forbidden and what is sinful.",
+            "bn": "আনীদ শব্দের ব্যাখ্যায় বৈচিত্র্য বেশি। ইবন কাসীর বলেন: সত্যের বিরুদ্ধে গোঁ ধরা, জেনেশুনে বাতিল দিয়ে সত্যের মোকাবেলা করা। কুরতুবী মুজাহিদ ও ইকরিমার এক শব্দের ব্যাখ্যা আনেন: মুআনিদ, হঠকারী। বাগাভী তাঁদের কথা আনেন এভাবে: যে সত্য থেকে দূরে সরে থাকে, আল্লাহর বিরুদ্ধে হঠকারী। বাগাভীর নিজের ব্যাখ্যা: নাফরমান, সত্য থেকে মুখ ফিরিয়ে নেওয়া মানুষ। তাবারীর ভাষায়: যে সত্য আর হিদায়াতের পথ থেকে সরে যায়। সা'দী যোগ করেন বাস্তব জীবনের একটা দিক: গুনাহে ডুবে থাকা, হারাম আর অন্যায়ের ব্যাপারে দুঃসাহসী।"
+          },
+          {
+            "en": "Al-Qurtubi's lexical note makes the knowing explicit. 'Anada ya'nidu 'unudan means he went against the truth and rejected it while recognising it, and such a person is called 'anid; the plural of 'anid is 'unud, like raghif and rughuf. He also records, from some, that the 'anid is whoever turns away from the truth. Read with Ibn Kathir's while knowing it, these two glosses do not describe someone who never met the truth. It describes someone who met it and set himself against it.",
+            "bn": "কুরতুবীর শব্দতাত্ত্বিক টীকা জানার দিকটাকে স্পষ্ট করে দেয়। আনাদা ইয়ানিদু উনূদান মানে, সে সত্য চিনেও তার বিরোধিতা করল, তা ফিরিয়ে দিল। এমন লোককে বলা হয় আনীদ। এর বহুবচন উনুদ, যেমন রাগীফ থেকে রুগুফ। কিছু আলেমের মত হিসেবে তিনি এটাও লেখেন: আনীদ সে, যে সত্য থেকে মুখ ফিরিয়ে নেয়। ইবন কাসীরের 'জেনেশুনে' কথাটার সঙ্গে মিলিয়ে পড়লে এ দুটি ব্যাখ্যা এমন কারও কথা বলে না, যে সত্যের দেখাই পায়নি। বলে তার কথা, যে সত্যের দেখা পেয়েছে, তারপর তার বিরুদ্ধে দাঁড়িয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Type, Not a Name",
+          "bn": "স্বভাবের ছবি, কারও নাম নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes a kind of person by his traits, at a judgement that belongs to Allah alone and comes after testimony, on the Day. It is a description of a type, not a label for anyone living. It licenses no one to call a particular person kaffar 'anid, to treat anyone today as already sentenced, or to act against any person or community on its basis. The scene then moves on: the companion's denial in 50:27, which Ibn Kathir's abridgement links to 14:22, the question put to Hell in 50:30, and the Garden brought near in 50:31.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি বৈশিষ্ট্য দিয়ে এক ধরনের মানুষের বর্ণনা দেয়, এমন এক বিচারে যা শুধু আল্লাহর, যা হয় সাক্ষ্যের পরে, কিয়ামতের দিনে। এটা একটি স্বভাবের বর্ণনা, জীবিত কারও গায়ে লাগানোর তকমা নয়। নির্দিষ্ট কাউকে কাফফার আনীদ বলার, আজকের কাউকে আগেই দণ্ডিত ধরে নেওয়ার, কিংবা এর ভিত্তিতে কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত কাউকে দেয় না। দৃশ্যটা এরপর এগিয়ে যায়। ৫০:২৭-এ সঙ্গী দায় অস্বীকার করে, যাকে ইবন কাসীরের সংক্ষেপ ১৪:২২-এর সঙ্গে মেলায়। ৫০:৩০-এ জাহান্নামকে প্রশ্ন, আর ৫০:৩১-এ জান্নাতকে কাছে আনা।"
+          },
+          {
+            "en": "For the reader, the two words name two directions a heart can take, and both begin small. Kaffar is denial repeated until it has become a habit. 'Anid is refusing a truth already recognised, keeping up the argument because yielding would cost something. In this verse the sentence falls after the record and the testimony. Before that Day, the record is still being written, and each time a truth is seen and accepted it is written differently. The time to yield to a known truth is while yielding still counts.",
+            "bn": "পাঠকের জন্য শব্দ দুটি হৃদয়ের দুটি গতিপথের নাম, আর দুটোরই শুরু ছোট থেকে। কাফফার হলো সেই অস্বীকার, যা বারবার হতে হতে অভ্যাস হয়ে গেছে। আনীদ হলো চিনে ফেলা সত্যকে ফিরিয়ে দেওয়া, মেনে নিলে কিছু হারাতে হবে বলে তর্ক চালিয়ে যাওয়া। এ আয়াতে রায় আসে আমলনামা আর সাক্ষ্যের পরে। সেই দিনের আগে আমলনামা এখনো লেখা হচ্ছে। যতবার কোনো সত্য চোখে পড়ে আর মানুষ তা মেনে নেয়, লেখাটা ততবার অন্যরকম হয়। যা জানি, তার সামনে মাথা নত করার সময় এখনই, যখন মাথা নত করার মূল্য আছে।"
+          }
+        ]
+      }
+    ]
+  },
   "50:27": {
     "sections": [
       {

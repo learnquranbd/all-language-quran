@@ -54709,6 +54709,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When words wound you, don't rush to answer them; guard the prayers before sunrise and before sunset, and let glorifying your Lord carry the patience the day needs.",
     "lessonBn": "কথার আঘাতে জবাব দিতে তাড়াহুড়া করবেন না। সূর্য ওঠার আগের আর ডোবার আগের নামাজ আগলে রাখুন, আর দিনের যত ধৈর্য দরকার, রবের তাসবীহ থেকেই তা জোগাড় করুন।"
+  },
+  "50:24": {
+    "reflectionEn": "The record has been handed in, and now the sentence comes in six Arabic words. Two are told to throw into Hell every kaffar 'anid. The first word is a form of excess: not someone who doubted once, but one whose denial grew into a habit. The second is sharper still: stubborn against the truth while knowing it. The words are not about someone who never heard, but about someone who heard, understood and pushed back. So it is a question for me before it describes anyone else. Where have I seen that something is true and still argued against it, because accepting it would cost me? Stubbornness rarely announces itself. Most of the time it sounds like being reasonable.",
+    "reflectionBn": "আমলনামা জমা পড়ে গেছে, এবার রায়। আরবিতে মাত্র ছয়টি শব্দ। দুজনকে হুকুম দেওয়া হচ্ছে: প্রত্যেক কাফফার আনীদকে জাহান্নামে ছুড়ে ফেলো। প্রথম শব্দটা আধিক্যের রূপ। একবার সন্দেহে পড়া মানুষ সে নয়, অস্বীকার যার অভ্যাসে পরিণত হয়েছে, সে। দ্বিতীয় শব্দটা আরও ধারালো: সত্য জেনেও যে তার বিরুদ্ধে গোঁ ধরে থাকে। যে কখনো শোনেইনি, তার কথা এখানে নেই। কথা তার, যে শুনেছে, বুঝেছে, তারপরও ঠেলে সরিয়ে দিয়েছে। তাই অন্য কারও ছবি হওয়ার আগে এ আয়াত আমার নিজের জন্য এক প্রশ্ন। কোথায় আমি সত্যটা চিনেও তর্ক চালিয়ে গেছি, শুধু মেনে নিলে আমার কিছু হারাতে হবে বলে? জেদ কখনো নিজের পরিচয় দিয়ে আসে না। বেশিরভাগ সময় তাকে শোনায় যুক্তিবাদী মানুষের কথার মতো।",
+    "pointsEn": [
+      "Is there a truth I already accept in my mind that I keep arguing against in my life, and what would it cost me to stop?",
+      "When someone corrects me, is my first move to understand the point or to find something to set against it?",
+      "Which small refusal have I repeated so often that it no longer feels like a choice?",
+      "Do I read a verse like this as a portrait of other people, or as a warning addressed first to me?",
+      "What good am I holding back, in my wealth or my time, that the next verse would count against me?"
+    ],
+    "pointsBn": [
+      "মনে মনে যে সত্য আমি মেনে নিয়েছি, জীবনে কি এখনো তার সঙ্গে তর্ক করে চলেছি? থামলে আমার আসলে কী হারাতে হবে?",
+      "কেউ আমার ভুল ধরিয়ে দিলে আমি আগে কী করি: কথাটা বোঝার চেষ্টা, নাকি তার বিপক্ষে দাঁড় করানোর মতো কিছু খোঁজা?",
+      "কোন ছোট্ট অস্বীকার আমি এতবার করেছি যে এখন আর সেটাকে নিজের বাছাই বলেই মনে হয় না?",
+      "এমন আয়াত পড়ে আমি কি অন্যদের ছবি দেখি, নাকি বুঝি যে সতর্কবাণীটা আগে আমাকেই দেওয়া হচ্ছে?",
+      "সম্পদ বা সময়ের কোন কল্যাণ আমি আটকে রেখেছি, যা পরের আয়াত আমার বিপক্ষে গুনবে?"
+    ],
+    "lessonEn": "Do not argue against a truth you already recognise; stubbornness repeated becomes character, so yield to what is right while yielding still counts.",
+    "lessonBn": "যে সত্য আপনি চিনে ফেলেছেন, তার বিরুদ্ধে তর্ক করবেন না। বারবার জেদ করতে করতে জেদই স্বভাব হয়ে যায়। তাই মেনে নেওয়ার যখন এখনো মূল্য আছে, তখনই হকের সামনে মাথা নত করুন।"
   }
 };
 
