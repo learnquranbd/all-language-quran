@@ -55525,6 +55525,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "This world's fruit is bound by seasons, prices and fences; enjoy it with thanks, share what you can, and work for the Garden's fruit that is never cut off or withheld.",
     "lessonBn": "দুনিয়ার ফল মৌসুম, দাম আর বেড়ায় বাঁধা। শুকরিয়ার সঙ্গে তা উপভোগ করুন, যতটা পারেন ভাগ করুন, আর জান্নাতের সেই ফলের জন্য আমল করুন, যা কখনো ফুরায় না, যা থেকে কাউকে আটকানো হয় না।"
+  },
+  "56:23": {
+    "reflectionEn": "Three Arabic words follow the naming of the Garden's companions: like the likenesses of pearls, well guarded. A pearl is not made lovely by being shown. It forms in the dark of a shell, out of reach of hands, dust, wind and sun, and when at last it is seen, its clearness is whole because nothing has been at it. The verse gives that image and moves straight on to the reward for deeds. It does not linger, and neither should I. But it leaves a question for this life. What in me is still guarded, and what have I let every hand and every eye wear down? Some things keep their worth only by being kept.",
+    "reflectionBn": "জান্নাতের সঙ্গিনীদের কথা বলার পর তিনটি আরবি শব্দ আসে: সযত্নে আগলে রাখা মুক্তার মতো। মুক্তা দেখানোর কারণে সুন্দর হয় না। তা গড়ে ওঠে ঝিনুকের অন্ধকারে, হাত, ধুলো, বাতাস আর রোদের নাগালের বাইরে। শেষে যখন তা চোখে পড়ে, তার স্বচ্ছতা পুরোপুরি অটুট থাকে, কারণ কিছুই তাকে ছোঁয়নি। আয়াতটি এই ছবিটুকু দিয়েই সোজা চলে যায় আমলের প্রতিদানের কথায়। সে থামে না, আমারও থামার কথা নয়। তবে এ দুনিয়ার জন্য একটা প্রশ্ন সে রেখে যায়। আমার ভেতরের কোন জিনিস এখনো আগলে রাখা আছে? আর কোনটাকে আমি সব হাত আর সব চোখের সামনে খুলে দিয়ে ক্ষয়ে যেতে দিয়েছি? কিছু জিনিসের দাম টিকে থাকে কেবল আগলে রাখলেই।",
+    "pointsEn": [
+      "Which part of my inner life, my intentions, my private prayer, my hidden good, have I handled so publicly that it has lost its clearness?",
+      "Do I speak of the promises of the Garden with the restraint the Qur'an uses here, or do I let my imagination run where the verse does not go?",
+      "Whose dignity has been placed in my care to guard as something precious, and have I guarded it, in their presence and in their absence?",
+      "Which of my good deeds would I still do if no one were ever to see them?",
+      "When I weigh other people, do I weigh them by how they look, when the very next verse ties every gift to deeds?"
+    ],
+    "pointsBn": [
+      "আমার ভেতরের কোন অংশ, আমার নিয়ত, আমার একান্ত নামাজ, আমার গোপন নেকি, এতটা লোকসমক্ষে নাড়াচাড়া করেছি যে তার স্বচ্ছতা হারিয়ে গেছে?",
+      "জান্নাতের প্রতিশ্রুতির কথা বলতে গিয়ে আমি কি কুরআনের এখানকার সংযম মেনে চলি, নাকি আয়াত যেখানে যায় না, সেখানেও কল্পনাকে ছুটতে দিই?",
+      "কার সম্মান আমার হাতে আমানত হিসেবে রাখা হয়েছে, আগলে রাখার মতো দামি জিনিস হিসেবে? তার সামনে আর তার আড়ালে, আমি কি তা আগলে রেখেছি?",
+      "আমার কোন নেক আমলগুলো আমি তখনো করতাম, যদি কেউ কোনোদিন তা না দেখত?",
+      "অন্যদের মাপার সময় আমি কি তাদের চেহারা দিয়ে মাপি? অথচ ঠিক পরের আয়াতই প্রতিটি দানকে আমলের সঙ্গে বেঁধে দিয়েছে।"
+    ],
+    "lessonEn": "The Garden's companions are likened to guarded pearls, clear and untouched; guard what is precious in your own life, and keep your hope for the Garden tied to deeds.",
+    "lessonBn": "জান্নাতের সঙ্গিনীদের তুলনা করা হয়েছে আগলে রাখা মুক্তার সঙ্গে, স্বচ্ছ আর অস্পৃষ্ট। আপনার জীবনের দামি জিনিসগুলো আগলে রাখুন, আর জান্নাতের আশাকে বেঁধে রাখুন আমলের সঙ্গে।"
   }
 };
 

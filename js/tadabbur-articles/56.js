@@ -1791,6 +1791,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "56:23": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Likeness Added in Three Words",
+          "bn": "তিন শব্দে জুড়ে দেওয়া উপমা"
+        },
+        "p": [
+          {
+            "en": "Ka-amthali l-lu'lu'i l-maknun: like the likenesses of pearls, well guarded. The verse has three Arabic words and no verb of its own. It leans on the verse before it, 56:22, which named the hur 'in, companions with clear, wide eyes, at the end of a list of what is given to the forerunners: couches, cups carried round, fruit chosen at will and the meat of birds. Those two words have a page of their own. This verse adds only what they are like, and the commentators keep their glosses on it short.",
+            "bn": "কাআমসালিল লু'লুইল মাকনূন: সযত্নে আগলে রাখা মুক্তার মতো। আয়াতটি তিনটি আরবি শব্দের, এর নিজের কোনো ক্রিয়া নেই। পুরোটাই ভর দিয়ে আছে আগের আয়াত ৫৬:২২-এর ওপর। সেখানে অগ্রগামীদের দেওয়া নিয়ামতের তালিকা শেষ হয়েছে হূর ঈনের নামে, যাদের চোখ উজ্জ্বল আর ডাগর। তালিকায় আগে এসেছে আসন, ঘুরিয়ে আনা পেয়ালা, ইচ্ছেমতো বেছে নেওয়া ফল আর পাখির গোশত। ওই দুটি শব্দের আলোচনা আলাদা পাতায় আছে। এ আয়াত শুধু জানায়, তারা কিসের মতো। তাফসীরকারেরাও এখানে কথা বাড়াননি।"
+          },
+          {
+            "en": "The Muyassar reads 56:20 to 56:24 as one passage and gives this verse a single clause within it: and they have women with wide eyes, like the likenesses of the pearl guarded in its shells, in clarity and beauty. The same sentence then runs straight on into the next verse: a reward for them for the righteous deeds they used to do in the world. That hinge, 56:24, has its own place and is only named here. It still shapes the reading of this one, because the likeness does not end in itself. It ends in deeds.",
+            "bn": "মুয়াসসার ৫৬:২০ থেকে ৫৬:২৪ পর্যন্ত এক টানে পড়ে, আর এ আয়াতের জন্য রাখে তার একটিমাত্র অংশ: তাদের জন্য আছে ডাগর চোখের নারীরা, স্বচ্ছতা আর সৌন্দর্যে যারা ঝিনুকের ভেতরে সুরক্ষিত মুক্তার মতো। বাক্যটি সেখানে থামে না, সোজা চলে যায় পরের আয়াতে: দুনিয়ায় তারা যে নেক আমল করত, এ তারই প্রতিদান। ৫৬:২৪ আয়াতের নিজের জায়গা আছে, এখানে শুধু তার নামটুকু আসছে। তবু এ আয়াত বুঝতে সেটা জরুরি। কারণ উপমাটা নিজের ভেতরে শেষ হয় না, শেষ হয় আমলে গিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Like the Likenesses Of",
+          "bn": "উপমার ভেতরে উপমা"
+        },
+        "p": [
+          {
+            "en": "The first word joins a particle of comparison to a noun of comparison. Ka- means like, and amthal is the plural of mithl, a likeness. Al-Qurtubi spells it out in his opening words: ka-amthal means mithl amthal, like the likenesses of the guarded pearl. So the wording does not say that they are pearls, nor even simply that they are like a pearl. It says they are like the likenesses of pearls. The comparison is held at two removes, and whatever the reader pictures, the text keeps a step between the image and what it points to.",
+            "bn": "প্রথম শব্দটিতে তুলনার একটি অব্যয়ের সঙ্গে জুড়েছে তুলনার একটি বিশেষ্য। কা মানে মতো, আর আমসাল হলো মিসলের বহুবচন, যার অর্থ সাদৃশ্য বা নমুনা। কুরতুবী শুরুতেই খুলে বলেন: কাআমসাল মানে মিসলু আমসাল, অর্থাৎ সুরক্ষিত মুক্তার নমুনাগুলোর মতো। তাহলে আয়াত বলছে না যে তারা মুক্তা। এমনকি সোজাসুজি এটাও বলছে না যে তারা মুক্তার মতো। বলছে, তারা মুক্তার নমুনার মতো। তুলনাটা রাখা হয়েছে দুই ধাপ দূরে। পাঠক মনে যে ছবিই আঁকুন, আয়াত ছবি আর আসল জিনিসের মাঝে এক ধাপ ফাঁক রেখে দেয়।"
+          },
+          {
+            "en": "Elsewhere the Qur'an gives similar images another shape. Of the companions in 37:49 it says ka-annahunna baydun maknun, as if they were eggs well guarded, and of the youths in 52:24, ka-annahum lu'lu'un maknun, as if they were pearls well guarded. Both open with ka-anna, as if. Here the opening is ka-amthal, and the pearl carries the definite article. Ibn Kathir and as-Sa'di both paraphrase this verse with ka-annahunna, as if they were, the shape of 37:49. None of the commentators consulted remarks on the difference, and the page notes it only as wording.",
+            "bn": "অন্য জায়গায় কুরআন এ রকম ছবিকে অন্য গড়নে এনেছে। ৩৭:৪৯ আয়াতে সঙ্গিনীদের বেলায় এসেছে কাআন্নাহুন্না বাইদুম মাকনূন, তারা যেন সযত্নে ঢেকে রাখা ডিম। ৫২:২৪ আয়াতে কিশোরদের বেলায় এসেছে কাআন্নাহুম লু'লুউম মাকনূন, তারা যেন সুরক্ষিত মুক্তা। দুটোই শুরু হয়েছে কাআন্না দিয়ে, যার অর্থ যেন। এখানে শুরু কাআমসাল দিয়ে, আর মুক্তা শব্দে আছে নির্দিষ্টবাচক আল। ইবন কাসীর ও সা'দী দুজনেই এ আয়াতের ব্যাখ্যা দেন কাআন্নাহুন্না দিয়ে, ঠিক ৩৭:৪৯ আয়াতের গড়নে। যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এ পার্থক্য নিয়ে কিছু বলেনি। এ পাতা তাই শুধু শব্দের পার্থক্য হিসেবেই কথাটা টুকে রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whiteness Held Under Cover",
+          "bn": "আবরণের নিচে শুভ্রতা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's gloss is a single sentence. They, he says, in the clarity of their whiteness and in their beauty, are like the guarded pearl that has been kept safe in a kinn, a covering. Two things are compared: the clearness of a colour, and beauty in general. One reason is given for that clearness: the pearl has been kept. His word kinn comes from the same root as maknun, so he explains the adjective by naming the shelter it implies. A guarded pearl, in his sentence, is a pearl with something over it.",
+            "bn": "তাবারীর ব্যাখ্যা একটিমাত্র বাক্যে। তিনি বলেন, শুভ্রতার স্বচ্ছতায় আর সৌন্দর্যে তারা সেই সুরক্ষিত মুক্তার মতো, যাকে কিন্নের ভেতরে, অর্থাৎ আবরণের ভেতরে রক্ষা করা হয়েছে। এখানে দুটি জিনিসের তুলনা: রঙের স্বচ্ছতা, আর সাধারণভাবে সৌন্দর্য। স্বচ্ছতার কারণও তিনি একটাই দেন: মুক্তাটিকে আগলে রাখা হয়েছে। তাঁর ব্যবহৃত কিন্ন শব্দটি মাকনূনের ধাতু থেকেই এসেছে। ফলে বিশেষণটির ব্যাখ্যা তিনি দেন সেই আশ্রয়ের নাম করে, যার ইঙ্গিত শব্দটির ভেতরেই আছে। তাঁর বাক্যে সুরক্ষিত মুক্তা মানে এমন মুক্তা, যার ওপর একটা আবরণ আছে।"
+          },
+          {
+            "en": "Ibn Kathir in Arabic says nearly the same: as if they were the fresh pearl, al-lu'lu' ar-ratb, in its whiteness and its clarity. His word ratb means moist or fresh, and as-Sa'di uses it too. The Muyassar names the same pair as at-Tabari, clarity and beauty, and places the guarding in the shells: masun fi asdafihi, kept safe in its shells. So three sources meet on the core of the image. It is a pearl's white clearness, and it has lasted because something covered it.",
+            "bn": "আরবি তাফসীরে ইবন কাসীর প্রায় একই কথা বলেন: তারা যেন শুভ্রতা আর স্বচ্ছতায় তাজা মুক্তা, আল-লু'লুউর রাতব। রাতব মানে আর্দ্র বা তাজা, সা'দীও এ শব্দ ব্যবহার করেন। মুয়াসসার তাবারীর মতোই দুটি গুণের নাম নেয়, স্বচ্ছতা আর সৌন্দর্য। আর সুরক্ষার জায়গা দেখায় ঝিনুকের খোলে: মাসূনুন ফী আসদাফিহি, নিজের ঝিনুকে সুরক্ষিত। তিনটি সূত্র তাই ছবির মূল জায়গায় এক হয়। সেটা হলো মুক্তার সাদা স্বচ্ছতা, যা টিকে আছে কারণ কিছু একটা তাকে ঢেকে রেখেছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Out of Reach of Hands",
+          "bn": "হাতের নাগালের বাইরে"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi defines al-maknun in a few words: al-makhzun fi s-sadaf, lam tamassahu l-aydi, stored in the shell, untouched by hands. The first half says where the pearl is kept, and the second what keeping it achieves. Al-Qurtubi gives the same second half and adds another thing held off: the pearl that hands have not touched and on which no dust has fallen. Then he states the result. Because of that, he says, it is at the utmost it can be of clarity and lustre.",
+            "bn": "বাগাভী আল-মাকনূনের সংজ্ঞা দেন অল্প কথায়: আল-মাখযূনু ফিস সাদাফ, লাম তামাসসাহুল আইদী, ঝিনুকে জমা রাখা, কোনো হাত যাকে ছোঁয়নি। প্রথম অংশ জানায় মুক্তা কোথায় রাখা, দ্বিতীয় অংশ জানায় রেখে দেওয়ার ফল কী। কুরতুবী দ্বিতীয় অংশটুকু একইভাবে বলেন, আর দূরে রাখা আরেকটি জিনিসের কথা যোগ করেন: যে মুক্তায় হাত পড়েনি, ধুলোও জমেনি। তারপর তিনি ফলটা বলে দেন। এ কারণেই স্বচ্ছতা আর ঝলমলে দীপ্তিতে তা থাকে সর্বোচ্চ অবস্থায়।"
+          },
+          {
+            "en": "Al-Qurtubi's word for that lustre is tala'lu', gleaming, and it is built on the same letters as lu'lu', pearl. In Arabic the pearl and its shining share a root, so his gloss stays inside the word it explains. As-Sa'di widens what the pearl is kept from. In his reading it is mastur, screened, from eyes, from the wind and from the sun. Each commentator names a little more of what the cover holds off: hands for al-Baghawi, hands and dust for al-Qurtubi, eyes, wind and sun for as-Sa'di.",
+            "bn": "এই দীপ্তির জন্য কুরতুবী যে শব্দ ব্যবহার করেন, তা হলো তালা'লু', অর্থাৎ ঝিকমিক করা। শব্দটি গড়া হয়েছে লু'লু', অর্থাৎ মুক্তার একই অক্ষরগুলো দিয়ে। আরবিতে মুক্তা আর তার ঝলকের ধাতু এক। তাই কুরতুবীর ব্যাখ্যা যে শব্দের ব্যাখ্যা দিচ্ছে, তার গণ্ডির ভেতরেই থাকে। সা'দী মুক্তাকে আরও বেশি কিছু থেকে আড়াল করেন। তাঁর ব্যাখ্যায় তা মাস্তূর, আড়ালে রাখা: চোখ থেকে, বাতাস থেকে, রোদ থেকে। প্রত্যেক তাফসীরকার আবরণটা কী কী ঠেকিয়ে রাখে, তার তালিকায় একটু করে যোগ করেন। বাগাভীর কাছে হাত, কুরতুবীর কাছে হাত ও ধুলো, আর সা'দীর কাছে চোখ, বাতাস ও রোদ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Root for Shelter",
+          "bn": "আশ্রয় বোঝানো এক ধাতু"
+        },
+        "p": [
+          {
+            "en": "Maknun comes from the root k-n-n, which in the Qur'an keeps to one idea: a covering that shelters or hides. In 16:81 Allah has made for people aknan in the mountains, places of shelter. In 27:74 and 28:69 the Lord knows ma tukinnu suduruhum, what their breasts conceal, and in 2:235 there is no blame for what a man keeps concealed within himself. Coverings, akinna, are placed over hearts in 6:25 and elsewhere. The cover can protect or it can hide; the word itself says only that something is held behind it.",
+            "bn": "মাকনূন এসেছে ক-ন-ন ধাতু থেকে। কুরআনে এ ধাতু একটি ভাবকেই ধরে রাখে: এমন আবরণ, যা আশ্রয় দেয় বা আড়াল করে। ১৬:৮১ আয়াতে আল্লাহ মানুষের জন্য পাহাড়ে বানিয়েছেন আকনান, আশ্রয়ের জায়গা। ২৭:৭৪ ও ২৮:৬৯ আয়াতে রব জানেন মা তুকিন্নু সুদূরুহুম, তাদের অন্তর যা লুকিয়ে রাখে। ২:২৩৫ আয়াতে মানুষ মনের ভেতরে যা গোপন রাখে, তাতে কোনো দোষ নেই বলা হয়েছে। ৬:২৫ সহ আরও কয়েক জায়গায় অন্তরের ওপর আকিন্না, অর্থাৎ আবরণ রাখার কথা এসেছে। আবরণ রক্ষাও করতে পারে, আড়ালও করতে পারে। শব্দটা নিজে শুধু এটুকু বলে যে কিছু একটা তার পেছনে রাখা আছে।"
+          },
+          {
+            "en": "The adjective maknun itself occurs four times. It describes the eggs of 37:49, the pearls the youths are likened to in 52:24, the pearls here, and, later in this same surah, the book that holds the Qur'an: fi kitabin maknun, in a book well guarded (56:78), which none touch but the purified (56:79). No commentator consulted for this verse links the two passages, and the page draws nothing from the link beyond the words. Yet the word does the same work in both places: what is maknun is kept out of reach of what would reach it.",
+            "bn": "মাকনূন বিশেষণটি কুরআনে এসেছে ৪ বার। ৩৭:৪৯ আয়াতে ডিমের বেলায়, ৫২:২৪ আয়াতে কিশোরদের যে মুক্তার সঙ্গে তুলনা করা হয়েছে তার বেলায়, এখানে মুক্তার বেলায়। আর এই সূরারই সামনের দিকে সেই কিতাবের বেলায়, যার ভেতরে কুরআন সংরক্ষিত: ফী কিতাবিম মাকনূন, সুরক্ষিত কিতাবে (৫৬:৭৮), পবিত্ররা ছাড়া যাকে কেউ ছোঁয় না (৫৬:৭৯)। এ আয়াতের জন্য দেখা কোনো তাফসীরকার দুই জায়গাকে জোড়েননি। এ পাতাও শব্দের মিলের বাইরে কিছু টেনে বের করে না। তবু দুই জায়গায় শব্দটা একই কাজ করে: যা মাকনূন, তা রাখা থাকে নাগালের বাইরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Flaw on Any Side",
+          "bn": "কোনো দিকেই খুঁত নেই"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di gives the fullest gloss. As if they were the pearl, white, fresh, clear and radiant, screened from eyes, wind and sun, whose colour is among the finest of colours, in which there is no flaw in any respect. So too the hur 'in, he goes on: there is no flaw in them in any respect; rather they are complete in their qualities and beautiful in their attributes. He then turns the image towards the one who looks. Whatever of it you consider, you find in it nothing but what gladdens the heart and delights the eye.",
+            "bn": "সবচেয়ে পূর্ণ ব্যাখ্যা দেন সা'দী। তারা যেন মুক্তা: সাদা, তাজা, স্বচ্ছ আর উজ্জ্বল। চোখ, বাতাস আর রোদ থেকে আড়ালে রাখা। তার রং সবচেয়ে সুন্দর রংগুলোর একটি, কোনো দিক থেকেই তাতে কোনো খুঁত নেই। তারপর তিনি বলেন, হূর ঈনও তেমনি। কোনো দিক থেকে তাদের মধ্যে কোনো খুঁত নেই। বরং তাদের গুণাবলি পরিপূর্ণ, তাদের বৈশিষ্ট্য সুন্দর। এরপর তিনি ছবিটাকে ঘুরিয়ে দেন যে দেখছে তার দিকে। এর যে দিকেই আপনি মনোযোগ দিন, পাবেন শুধু এমন কিছু, যা মনকে খুশি করে আর চোখকে মুগ্ধ করে।"
+          },
+          {
+            "en": "Al-Qurtubi points the likeness in a related direction. The women, he says, are alike in beauty from all their sides, with no side falling short of another. He supports it with a line of poetry, which in his text runs: as though she had been created inside the shell of a pearl, so every side of her is a face to one who watches (our translation). The poet's image is the pearl's own: there is no side of it that is not its face. Al-Qurtubi and as-Sa'di thus reach one point by two routes. Nothing in what is described falls short.",
+            "bn": "কুরতুবী উপমাটিকে কাছাকাছি আরেক দিকে নিয়ে যান। তাঁর কথায়, সব দিক থেকেই তাদের সৌন্দর্য সমান, কোনো দিক অন্য দিকের চেয়ে কম নয়। কথাটির পক্ষে তিনি একটি কবিতার পঙক্তি আনেন: সে যেন জন্মেছে মুক্তার খোলের ভেতরে, তাই তার প্রতিটি দিকই চেয়ে থাকা মানুষের সামনে একটি মুখ (আমাদের অনুবাদ)। কবির ছবিটা আসলে মুক্তারই ছবি। মুক্তার এমন কোনো দিক নেই, যা তার মুখ নয়। এভাবে কুরতুবী আর সা'দী দুই পথ ধরে একই জায়গায় পৌঁছান। যার বর্ণনা দেওয়া হচ্ছে, তার কোথাও কোনো ঘাটতি নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Else Pearls Appear",
+          "bn": "কুরআনের আর কোথায় মুক্তা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir does not elaborate. He sends the reader back: the likeness came before in as-Saffat, as if they were eggs well guarded (37:49), and their description came before in ar-Rahman as well. He does not say which verses of ar-Rahman he means. In that surah the Qur'an likens the companions to rubies and coral (55:58), calls them hur kept in pavilions (55:72), and says they restrain their glances, untouched before them (55:56). Those verses have their own pages. Read together, the three surahs keep returning to two ideas: clear beauty, and being kept.",
+            "bn": "ইবন কাসীর কথা বাড়ান না। তিনি পাঠককে পেছনে পাঠিয়ে দেন: এ উপমা আগে সূরা সাফফাতে এসেছে, তারা যেন সযত্নে ঢেকে রাখা ডিম (৩৭:৪৯), আর তাদের বর্ণনা সূরা আর-রহমানেও আগে এসেছে। আর-রহমানের কোন আয়াতের কথা তিনি বলছেন, তা উল্লেখ করেননি। সে সূরায় কুরআন সঙ্গিনীদের তুলনা করেছে পদ্মরাগ আর প্রবালের সঙ্গে (৫৫:৫৮), বলেছে তারা তাঁবুতে সুরক্ষিত হূর (৫৫:৭২), আর তারা দৃষ্টি সংযত রাখে, আগে কেউ তাদের স্পর্শ করেনি (৫৫:৫৬)। ওই আয়াতগুলোর আলাদা পাতা আছে। তিনটি সূরা মিলিয়ে পড়লে দুটি ভাব বারবার ফিরে আসে: স্বচ্ছ সৌন্দর্য, আর সুরক্ষিত থাকা।"
+          },
+          {
+            "en": "The pearl itself appears in a handful of other places. It comes out of the two seas in 55:22. In 22:23 and 35:33 the people of the Garden are adorned with bracelets of gold and with pearl. In 52:24 the youths who go round are as if they were guarded pearls, and in 76:19, when you see them, you would think them scattered pearls, lu'lu'an manthura. The youths of 56:17 have their own page, and nothing here retells them. The words alone show the range: pearls guarded and pearls scattered, pearls worn and pearls drawn from the sea.",
+            "bn": "মুক্তার কথা কুরআনের আরও কয়েকটি জায়গায় আছে। ৫৫:২২ আয়াতে তা বেরিয়ে আসে দুই সাগর থেকে। ২২:২৩ ও ৩৫:৩৩ আয়াতে জান্নাতবাসীদের সাজানো হবে সোনার কাঁকন আর মুক্তা দিয়ে। ৫২:২৪ আয়াতে যে কিশোরেরা ঘুরে ঘুরে সেবা করে, তারা যেন সুরক্ষিত মুক্তা। আর ৭৬:১৯ আয়াতে তাদের দেখলে মনে হবে ছড়িয়ে রাখা মুক্তা, লু'লুআম মানসূরা। ৫৬:১৭ আয়াতের কিশোরদের আলাদা পাতা আছে, এখানে তাদের কথা আবার বলা হচ্ছে না। শুধু শব্দগুলোই দেখিয়ে দেয় পরিসরটা কত বড়: আগলে রাখা মুক্তা আর ছড়ানো মুক্তা, গায়ে পরা মুক্তা আর সাগর থেকে তোলা মুক্তা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Material Set to One Side",
+          "bn": "যা এ পাতায় রাখা হয়নি"
+        },
+        "p": [
+          {
+            "en": "Some material in the sources is left aside on purpose. Ibn Kathir opens his entry on this verse by discussing how the words before it, wa hurun 'in, were read, with parallels from 5:6 and 76:21. That belongs to 56:22, where it is treated, and it is not retold here. Ma'arif al-Qur'an, in its group of 56:21 to 56:26, speaks only of the meat of birds and says nothing on this verse. The English abridgement of Ibn Kathir available for this slot covers the verses before it rather than this verse, so it is not used.",
+            "bn": "সূত্রের কিছু অংশ জেনেশুনেই বাদ রাখা হয়েছে। এ আয়াতের আলোচনা ইবন কাসীর শুরু করেন আগের শব্দ দুটি, ওয়া হূরুন ঈন, কীভাবে পড়া হয়েছে তা দিয়ে, আর তুলনা টানেন ৫:৬ ও ৭৬:২১ আয়াতের সঙ্গে। সে আলোচনা ৫৬:২২ আয়াতের, সেখানে তা এসেছে, এখানে আবার বলা হচ্ছে না। মাআরিফুল কুরআন ৫৬:২১ থেকে ৫৬:২৬ পর্যন্ত একসঙ্গে আলোচনা করে, কিন্তু কথা বলে শুধু পাখির গোশত নিয়ে, এ আয়াত নিয়ে কিছু বলে না। এ জায়গার জন্য ইবন কাসীরের যে সংক্ষিপ্ত ইংরেজি সংস্করণ পাওয়া গেছে, তা আগের আয়াতগুলো নিয়ে, এটি নিয়ে নয়। তাই সেটি ব্যবহার করা হয়নি।"
+          },
+          {
+            "en": "Al-Baghawi follows his gloss with reports introduced only by yurwa, it is narrated, about light and adornment in the Garden. He names no narrator and gives no chain, and no grading attaches to them, so the page does not repeat their content and builds nothing on them. None of the commentaries consulted for this verse attaches a hadith of the Prophet ﷺ to it, and none is cited here. What the sources do give is enough for three words: a pearl, its clearness, and the covering that kept it so.",
+            "bn": "বাগাভী তাঁর ব্যাখ্যার পর কয়েকটি বর্ণনা আনেন শুধু 'ইউরওয়া', অর্থাৎ 'বর্ণিত আছে' বলে। সেগুলো জান্নাতের আলো আর সাজসজ্জা নিয়ে। তিনি কোনো বর্ণনাকারীর নাম বলেন না, কোনো সনদও দেন না, আর সেগুলোর কোনো মানও উল্লেখ নেই। তাই এ পাতা সেগুলোর বিষয়বস্তু তুলে ধরে না, সেগুলোর ওপর কিছু দাঁড় করায়ও না। এ আয়াতের জন্য দেখা কোনো তাফসীর এর সঙ্গে নবী ﷺ-এর কোনো হাদীস জোড়েনি, তাই এখানে কোনো হাদীস আনা হয়নি। তিনটি শব্দের জন্য সূত্রগুলো যা দেয়, তা-ই যথেষ্ট: একটি মুক্তা, তার স্বচ্ছতা, আর সেই আবরণ, যা তাকে এমন রেখেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Guarded Now, Rewarded Then",
+          "bn": "আজ আগলে রাখা, কাল প্রতিদান"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what Allah promises in the Garden, and only as far as its words go. The whiteness in the glosses is the clearness of a pearl. It sets no standard of complexion for anyone in this world and gives no licence to rank people by their colour. Nor does the image of a guarded pearl make any woman here an object to be stored or displayed. The commentators speak with restraint, of clearness, of what was kept untouched, of no flaw, and the page keeps to that restraint.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি জান্নাতে আল্লাহর প্রতিশ্রুতির বর্ণনা দেয়, আর তার শব্দ যতদূর যায়, ততদূরই। ব্যাখ্যাগুলোতে যে শুভ্রতার কথা, তা মুক্তার স্বচ্ছতা। এ দুনিয়ার কারও গায়ের রঙের জন্য তা কোনো মানদণ্ড নয়, রং দেখে মানুষকে ছোট-বড় করার কোনো অনুমতিও দেয় না। আগলে রাখা মুক্তার ছবি এখানকার কোনো নারীকে জমিয়ে রাখার বা প্রদর্শনের বস্তু বানায় না। তাফসীরকারেরা কথা বলেছেন সংযমের সঙ্গে: স্বচ্ছতা, অস্পৃষ্ট থাকা, খুঁতহীনতা। এ পাতাও সেই সংযমের মধ্যেই থাকে।"
+          },
+          {
+            "en": "The next verse gives the reason for the whole list: a reward for what they used to do (56:24). Set beside this verse, it leaves a quiet lesson. What is guarded keeps its clearness, and what is given in the Garden is tied to deeds done here. Much in a life wears thin by being handled in public: intentions, private worship, the good that no one needs to see. Your Lord knows what the breasts conceal (27:74). A believer can keep some things maknun now, in their shell, and trust them to the One who sees.",
+            "bn": "পুরো তালিকার কারণ জানিয়ে দেয় পরের আয়াত: তারা যা করত, তার প্রতিদান (৫৬:২৪)। এ আয়াতের পাশে রাখলে সেটা একটা নীরব শিক্ষা রেখে যায়। যা আগলে রাখা হয়, তার স্বচ্ছতা টিকে থাকে। আর জান্নাতে যা দেওয়া হবে, তা বাঁধা আছে এখানকার আমলের সঙ্গে। জীবনের অনেক কিছু সবার সামনে নাড়াচাড়া হতে হতে পাতলা হয়ে যায়: নিয়ত, একান্ত ইবাদত, এমন নেকি যা কারও দেখার দরকার নেই। অন্তর যা লুকিয়ে রাখে, আপনার রব তা জানেন (২৭:৭৪)। একজন মুমিন কিছু জিনিস এখনই মাকনূন রাখতে পারেন, ঝিনুকের ভেতরে, আর সেগুলো সঁপে দিতে পারেন সেই সত্তার হাতে, যিনি সব দেখেন।"
+          }
+        ]
+      }
+    ]
+  },
   "56:27": {
     "sections": [
       {
