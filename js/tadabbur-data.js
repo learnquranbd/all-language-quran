@@ -58473,6 +58473,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The ease you have grown used to was once hard; count it as a gift from Allah, not your own doing, before it becomes a habit you no longer notice.",
     "lessonBn": "যে স্বস্তিতে আপনি অভ্যস্ত, তা একদিন কঠিন ছিল। চোখে পড়া বন্ধ হওয়ার আগেই একে নিজের কৃতিত্ব না ভেবে আল্লাহর দান বলে গণ্য করুন।"
+  },
+  "113:5": {
+    "reflectionEn": "The surah closes on one person: an envier, when he envies. Not every sour feeling is named, only the moment it moves. A heart can ache at someone else's gift and still keep its hands still; the refuge here is from envy that goes looking for faults and wants the gift gone. So the verse reads two ways. Looking out, it gives me words for the eyes and tongues I cannot control. I hand them to Allah and stop chasing them. Looking in, it asks whether I am ever that envier. When a friend is given what I wanted, do I wish for the same, or wish theirs away? And does my wish stay a feeling, or turn into a remark?",
+    "reflectionBn": "সূরাটি শেষ হয় একজন মানুষের কথায়: হিংসুক, যখন সে হিংসা করে। মনের প্রতিটি খচখচানির কথা এখানে নেই, আছে শুধু সেই মুহূর্তের কথা, যখন হিংসা নড়েচড়ে ওঠে। অন্যের পাওয়া দেখে বুকে কষ্ট লাগতে পারে, তবু হাত আর মুখ সংযত থাকতে পারে। আশ্রয় চাওয়া হচ্ছে সেই হিংসা থেকে, যা দোষ খুঁজে বেড়ায় আর চায় নিয়ামতটা চলে যাক। তাই আয়াতটা দুইভাবে পড়া যায়। বাইরের দিকে তাকালে, যে চোখ আর যে জিভ আমার নিয়ন্ত্রণে নেই, তার জন্য এ আয়াত আমাকে ভাষা দেয়। আমি সেগুলো আল্লাহর হাতে সঁপে দিই, পেছনে আর দৌড়াই না। নিজের দিকে তাকালে প্রশ্ন জাগে: আমি নিজেও কি কখনো সেই হিংসুক? বন্ধু যখন এমন কিছু পায় যা আমি চেয়েছিলাম, আমি কি নিজের জন্য তেমনটা চাই, নাকি চাই তারটা চলে যাক? আর আমার সেই চাওয়া কি মনের ভেতরেই থাকে, নাকি খোঁচা হয়ে মুখে বেরিয়ে আসে?",
+    "pointsEn": [
+      "Whose good news have I found hard to hear lately, and what did I do with that feeling once I noticed it?",
+      "When I fear someone's envy, do I hand that fear to Allah in words, or let it make me secretive and suspicious of everyone around me?",
+      "Is there a person whose faults I keep noticing only since something good came to them?",
+      "Can I name one thing someone else has that I want, and ask Allah for its like without wishing it away from them?",
+      "Have I ever treated a whole group as enviers because of a few, when the verse speaks only of an envier, when he envies?"
+    ],
+    "pointsBn": [
+      "ইদানীং কার সুখবর শুনতে আমার কষ্ট হয়েছে? অনুভূতিটা টের পাওয়ার পর আমি তা নিয়ে কী করেছি?",
+      "কারও হিংসার ভয় পেলে আমি কি মুখে উচ্চারণ করে সেই ভয় আল্লাহর হাতে তুলে দিই, নাকি ভয়টা আমাকে লুকোচুরি আর সবার প্রতি সন্দেহের দিকে ঠেলে দেয়?",
+      "এমন কেউ কি আছে, যার কাছে কোনো ভালো কিছু আসার পর থেকেই কেবল তার দোষগুলো আমার চোখে পড়ছে?",
+      "অন্যের এমন একটা জিনিসের নাম কি বলতে পারি, যা আমি চাই? তারটা চলে যাক এমন কামনা না করে আল্লাহর কাছে কি তার মতো একটা চাইতে পারি?",
+      "গুটিকয়েকজনের কারণে কখনো কি গোটা একটা দলকে হিংসুক ধরে নিয়েছি, অথচ আয়াত বলছে শুধু একজন হিংসুকের কথা, যখন সে হিংসা করে?"
+    ],
+    "lessonEn": "Seek Allah's refuge from the envier whose envy turns into action, and guard your own heart: wish for another's blessing for yourself without wishing it away from them.",
+    "lessonBn": "যে হিংসুকের হিংসা কাজে রূপ নেয়, তার অনিষ্ট থেকে আল্লাহর আশ্রয় চান। আর নিজের মনকেও পাহারা দিন: অন্যের নিয়ামতের মতো কিছু নিজের জন্য চান, তবে তারটা চলে যাক এমন কামনা করবেন না।"
   }
 };
 

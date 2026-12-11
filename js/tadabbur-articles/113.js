@@ -310,5 +310,145 @@ Object.assign(TADABBUR_ARTICLES, {
         ]
       }
     ]
+  },
+  "113:5": {
+    "sections": [
+      {
+        "h": {
+          "en": "Where the Refuge Closes",
+          "bn": "আশ্রয়ের শেষ কথা"
+        },
+        "p": [
+          {
+            "en": "Wa-min sharri hasidin idha hasad: and from the evil of an envier when he envies. This is the last verse of the surah. After 113:2 has asked refuge from the evil of all that He created, three particular evils are named: the dark when it settles in 113:3, the blowers on knots in 113:4, and now the envier. As-Sa'di sums up the result in a phrase: the surah contains seeking refuge from every kind of evil, in general and in particular. The envier comes without the definite article, an envier, and the clause that limits him is his own act.",
+            "bn": "ওয়া মিন শাররি হাসিদিন ইযা হাসাদ: আর হিংসুকের অনিষ্ট থেকে, যখন সে হিংসা করে। এটি সূরার শেষ আয়াত। ১১৩:২ আয়াতে আল্লাহর সৃষ্ট সবকিছুর অনিষ্ট থেকে আশ্রয় চাওয়া হয়ে গেছে। তারপর আলাদা করে তিনটি অনিষ্টের নাম এসেছে: ১১৩:৩ আয়াতে ছেয়ে আসা অন্ধকার, ১১৩:৪ আয়াতে গিরায় ফুঁকদানকারীরা, আর এখানে হিংসুক। সা'দী গোটা ব্যাপারটা এক কথায় গুছিয়ে বলেন: সূরাটিতে সব রকমের অনিষ্ট থেকে আশ্রয় চাওয়া আছে, সাধারণভাবেও, আলাদা করেও। আরবিতে হাসিদ শব্দটি এসেছে নির্দিষ্টবাচক আল ছাড়া, অর্থাৎ যে-কোনো এক হিংসুক। আর তাকে যে শর্তে বাঁধা হয়েছে, সেটা তার নিজেরই কাজ।"
+          },
+          {
+            "en": "Al-Qurtubi asks why the list ends here. Allah ordered His Prophet ﷺ to seek refuge from all evils, he says, opening with the evil of what He created, and He made envy the seal of the list to draw attention to how great it is and how much harm it does. Ma'arif al-Qur'an ties the choice to the surah's setting: the magic worked on the Prophet ﷺ, it says, was worked out of envy. That account is told on 113:1. As-Sa'di draws a further point from the whole surah: magic has a reality whose harm is to be feared, and refuge from it is sought in Allah.",
+            "bn": "তালিকাটা এখানে এসে কেন থামল, কুরতুবী সে প্রশ্ন তোলেন। তাঁর ব্যাখ্যা: আল্লাহ তাঁর নবী ﷺ-কে সব অনিষ্ট থেকে আশ্রয় চাইতে আদেশ করেছেন, শুরু করেছেন তাঁর সৃষ্টির অনিষ্ট দিয়ে। আর শেষে রেখেছেন হিংসাকে, যাতে বোঝা যায় এর ভয়াবহতা কত বড় আর ক্ষতি কত বেশি। মাআরিফুল কুরআন এই বাছাইকে সূরার প্রেক্ষাপটের সঙ্গে জোড়ে। তার বক্তব্য, নবী ﷺ-এর উপর যে জাদু করা হয়েছিল, তার মূলে ছিল হিংসা। সেই ঘটনার বিবরণ ১১৩:১ আয়াতের পাতায় আছে। সা'দী পুরো সূরা থেকে আরও একটি কথা বের করেন: জাদুর বাস্তবতা আছে, তার ক্ষতিকে ভয় করতে হয়, আর তা থেকে আশ্রয় চাইতে হয় আল্লাহর কাছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wanting the Gift Gone",
+          "bn": "নিয়ামত চলে যাক, এই কামনা"
+        },
+        "p": [
+          {
+            "en": "What is hasad? Al-Qurtubi refers back to his discussion in Surah an-Nisa and gives the definition in one line: envy is wishing that the blessing of the envied person should cease, even if the envier gains nothing like it. Its neighbour he calls munafasa, wishing for the like of it without its ceasing. Envy is an evil that is blamed; munafasa is permitted, and that is ghibta. The line between the two is not whether you want something good. It is whether you need the other person to lose it.",
+            "bn": "হাসাদ আসলে কী? কুরতুবী সূরা নিসায় তাঁর আগের আলোচনার কথা মনে করিয়ে দিয়ে এক বাক্যে সংজ্ঞা দেন। হিংসা হলো যাকে হিংসা করা হচ্ছে, তার নিয়ামত চলে যাওয়ার কামনা, হিংসুক নিজে তেমন কিছু না পেলেও। এর কাছাকাছি আরেকটি জিনিসকে তিনি বলেন মুনাফাসা: অন্যেরটা না সরিয়ে নিজের জন্য তার মতো একটা চাওয়া। হিংসা নিন্দনীয় মন্দ কাজ, আর মুনাফাসা জায়েজ, একেই বলে গিবতা। তাহলে এই দুটির তফাত ভালো কিছু চাওয়া বা না চাওয়ায় নয়। তফাত হলো, অন্যজনের হাত থেকে সেটা খসে পড়া আপনার দরকার কি না।"
+          },
+          {
+            "en": "The others describe the envier at work. As-Sa'di defines him as the one who loves the blessing to leave the envied person and strives to remove it by whatever means he is able to use. The Muyassar adds the attitude behind it: an envier who hates people, envying them for the blessings Allah has given them, wanting those blessings gone from them and harm brought down on them. Ma'arif al-Qur'an calls such envy totally forbidden and a major sin, while ghibta, desiring the same blessing for oneself with no thought of the other losing it, it calls not only permissible but desirable.",
+            "bn": "অন্য তাফসীরকারেরা কাজে নামা হিংসুকের ছবি আঁকেন। সা'দীর সংজ্ঞায় হিংসুক সেই লোক, যে চায় অন্যের নিয়ামত তার কাছ থেকে চলে যাক, আর সাধ্যে যত উপায় আছে সব দিয়ে তা সরানোর চেষ্টা করে। মুয়াসসার এর পেছনের মনোভাবটা যোগ করে। সে মানুষকে অপছন্দ করে, আল্লাহ তাদের যে নিয়ামত দিয়েছেন তার জন্য তাদের হিংসা করে, চায় নিয়ামতগুলো চলে যাক আর তাদের উপর কষ্ট নেমে আসুক। মাআরিফুল কুরআন এমন হিংসাকে সম্পূর্ণ হারাম ও কবীরা গুনাহ বলে। আর গিবতা, অর্থাৎ অন্যের ক্ষতির কোনো ভাবনা ছাড়াই নিজের জন্য একই নিয়ামত চাওয়া, তার মতে শুধু জায়েজই নয়, কাম্যও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Envier or One Group",
+          "bn": "সব হিংসুক, নাকি এক দল"
+        },
+        "p": [
+          {
+            "en": "Which envier is meant? At-Tabari opens by saying that the people of interpretation differed over the envier from whose evil the Prophet ﷺ was told to seek refuge. Some said it is every envier, and that he was told to seek refuge from the evil of his eye and his soul. At-Tabari gives this from Qatada, with the same reported from 'Ata' al-Khurasani. Others said that by this verse he was told to seek refuge from the evil of the Jews who envied him. Ibn Zayd's words were brief: the Jews; nothing kept them from believing in him but their envy.",
+            "bn": "কোন হিংসুকের কথা বলা হচ্ছে? তাবারী শুরুতেই জানান, যে হিংসুকের অনিষ্ট থেকে নবী ﷺ-কে আশ্রয় চাইতে বলা হয়েছে, তাকে নিয়ে তাফসীরবিদদের মধ্যে মতভেদ আছে। একদলের মতে, এখানে প্রত্যেক হিংসুকই উদ্দেশ্য, আর তাঁকে আশ্রয় চাইতে বলা হয়েছে তার চোখ ও তার মনের অনিষ্ট থেকে। তাবারী এ কথা আনেন কাতাদা থেকে, আর জানান আতা আল-খুরাসানীও একই কথা বলেছেন। আরেক দল বলেন, এ আয়াতে তাঁকে আশ্রয় চাইতে বলা হয়েছে সেই ইহুদিদের অনিষ্ট থেকে, যারা তাঁকে হিংসা করত। ইবন যায়দের কথা ছোট: ইহুদিরা; হিংসা ছাড়া আর কিছুই তাদের তাঁর উপর ঈমান আনা থেকে আটকায়নি।"
+          },
+          {
+            "en": "Al-Baghawi gives the second reading alone: it means the Jews, for they used to envy the Prophet ﷺ. Ma'arif al-Qur'an widens the circle to the Jews and the hypocrites, who could not bear to see Islam's rapid progress. At-Tabari, though, weighs the two and prefers the first. Of the two sayings, he writes, the nearer to correct is that the Prophet ﷺ was told to seek refuge from the evil of every envier when he envies, and then faults him, bewitches him or seeks harm for him. His reason: Allah did not single out one envier from another in the verse, but made the command general, so it stays general.",
+            "bn": "বাগাভী শুধু দ্বিতীয় মতটাই আনেন: এখানে ইহুদিদের কথা বলা হয়েছে, কারণ তারা নবী ﷺ-কে হিংসা করত। মাআরিফুল কুরআন পরিধিটা আরেকটু বড় করে, ইহুদিদের সঙ্গে মুনাফিকদেরও ধরে। ইসলামের দ্রুত প্রসার তাদের সহ্য হচ্ছিল না। তাবারী অবশ্য দুই মত পাশাপাশি রেখে প্রথমটিকে অগ্রাধিকার দেন। তাঁর কথায়, দুই মতের মধ্যে সঠিকের বেশি কাছে এই মত: নবী ﷺ-কে আশ্রয় চাইতে বলা হয়েছে প্রত্যেক হিংসুকের অনিষ্ট থেকে, যখন সে হিংসা করে, তারপর দোষ ধরে, জাদু করে বা ক্ষতি করতে চায়। কারণ হিসেবে তিনি বলেন, আল্লাহ এ আয়াতে একজন হিংসুককে বাদ দিয়ে আরেকজনকে আলাদা করেননি। আদেশটা ব্যাপক রেখেছেন, তাই তা ব্যাপকই থাকবে।"
+          },
+          {
+            "en": "That ruling matters for how the verse is read today. Those who name a group are speaking of particular people who opposed the Prophet ﷺ in his own lifetime, and the verse describes what it describes. It licenses nothing against any living person or community, Jewish or otherwise, and gives no one a reason to treat a whole people as enviers. In at-Tabari's preferred reading, the envier is whoever envies and then acts on it, and the first person a reader can check against that description is the reader.",
+            "bn": "আজ আয়াতটা কীভাবে পড়া হবে, তাবারীর এই সিদ্ধান্ত সেখানে গুরুত্বপূর্ণ। যাঁরা একটি দলের নাম নেন, তাঁরা নবী ﷺ-এর জীবদ্দশায় তাঁর বিরোধিতাকারী নির্দিষ্ট কিছু মানুষের কথা বলছেন। আয়াত যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে। আজকের কোনো জীবিত মানুষ বা কোনো জনগোষ্ঠীর বিরুদ্ধে, ইহুদি হোক বা অন্য কেউ, এ আয়াত কিছুরই অনুমতি দেয় না। কোনো গোটা জাতিকে হিংসুক ধরে নেওয়ার কারণও কাউকে দেয় না। তাবারীর পছন্দের ব্যাখ্যায় হিংসুক হলো সে-ই, যে হিংসা করে আর তারপর সে অনুযায়ী কাজ করে। আর এই বর্ণনার সঙ্গে পাঠক সবার আগে মিলিয়ে দেখতে পারেন নিজেকেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Only Once It Acts",
+          "bn": "কাজে নামলে তবেই"
+        },
+        "p": [
+          {
+            "en": "The verse does not stop at hasid; it adds idha hasad, when he envies. Al-Qurtubi explains the addition under the words: the scholars said. The envier, they said, does no harm unless his envy shows itself in a deed or a word, when envy drives him to bring evil on the person he envies, so that he goes after his failings and seeks out his slips. On this reading the refuge is sought from the moment envy leaves the chest and enters the world, as a remark, a rumour, or a search for something to hold against another.",
+            "bn": "আয়াতটি শুধু হাসিদ বলে থামেনি, সঙ্গে জুড়েছে ইযা হাসাদ, যখন সে হিংসা করে। কুরতুবী এই সংযোজনের ব্যাখ্যা দেন 'আলেমরা বলেছেন' বলে। তাঁদের কথা, হিংসুক কারও ক্ষতি করতে পারে না, যতক্ষণ না তার হিংসা কোনো কাজে বা কথায় প্রকাশ পায়। হিংসা তাকে যখন যাকে হিংসা করে তার অনিষ্ট ঘটাতে ঠেলে দেয়, তখন সে লোকটির দোষত্রুটির পেছনে লাগে, তার পদস্খলন খুঁজে বেড়ায়। এই ব্যাখ্যায় আশ্রয় চাওয়া হচ্ছে সেই মুহূর্ত থেকে, যখন হিংসা বুকের ভেতর থেকে বেরিয়ে বাইরের জগতে আসে। কখনো তা একটা খোঁচা, কখনো গুজব, কখনো কারও বিরুদ্ধে কিছু একটা খুঁজে বের করার চেষ্টা।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an reads the limit the same way, as the page on 113:3 has noted beside the dark, and adds a line of its own: until the envier takes a practical step, his unhappiness may harm himself, but not the other person. It also says envy gives the envier restless days and sleepless nights, so that he is always after some loss to the one he envies. As-Sa'di's striving by whatever means and the Muyassar's wanting harm brought down on people describe the same turning point from inside the envier.",
+            "bn": "মাআরিফুল কুরআনও শর্তটা একইভাবে পড়ে, ১১৩:৩ আয়াতের পাতায় অন্ধকারের পাশে যা উল্লেখ করা হয়েছে। সঙ্গে নিজের একটি কথা যোগ করে: হিংসুক বাস্তবে কোনো পদক্ষেপ না নেওয়া পর্যন্ত তার মনের অশান্তি হয়তো তার নিজেরই ক্ষতি করে, অন্যজনের নয়। মাআরিফ আরও বলে, হিংসা হিংসুকের দিনকে অস্থির আর রাতকে নির্ঘুম করে দেয়। ফলে যাকে সে হিংসা করে, সারাক্ষণ তার কোনো না কোনো ক্ষতির পেছনে লেগে থাকে। সা'দী যে 'সাধ্যমতো সব উপায়ে চেষ্টার' কথা বলেছেন, আর মুয়াসসার যে 'মানুষের উপর কষ্ট নামিয়ে আনার কামনার' কথা বলেছে, দুটোই হিংসুকের ভেতর থেকে দেখা সেই একই মোড়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Eye Inside Envy",
+          "bn": "হিংসার ভেতরের নজর"
+        },
+        "p": [
+          {
+            "en": "Qatada's gloss named two channels for the envier's evil: his eye and his soul. As-Sa'di makes the link explicit. The one who strikes with the evil eye, al-'a'in, is included under the word envier, he says, because the eye comes only from an envier of evil nature and foul soul. From this he draws the need the verse answers: refuge in Allah from the envier's evil, and the undoing of his plot. The envier, on this view, does not always need a plan or a tool. A look sent with envy behind it is already one of his ways.",
+            "bn": "কাতাদার ব্যাখ্যায় হিংসুকের অনিষ্টের দুটি পথের কথা ছিল: তার চোখ আর তার মন। সা'দী সম্পর্কটা খোলাখুলি বলেন। তাঁর মতে, বদনজর যে লাগায়, সেই আয়িনও হিংসুক শব্দের ভেতরে পড়ে। কারণ নজর লাগে কেবল এমন হিংসুকের কাছ থেকেই, যার স্বভাব মন্দ আর মন নোংরা। এখান থেকেই তিনি সেই প্রয়োজনের কথা বলেন, যার জবাব এই আয়াত: হিংসুকের অনিষ্ট থেকে আল্লাহর আশ্রয় চাওয়া, আর তার চক্রান্ত ব্যর্থ করে দেওয়ার প্রার্থনা। এ দৃষ্টিতে হিংসুকের সবসময় কোনো পরিকল্পনা বা হাতিয়ার লাগে না। হিংসা নিয়ে তাকানো একটা চাহনিও তার অস্ত্রগুলোর একটি।"
+          },
+          {
+            "en": "At-Tabari, right after Qatada, adds a saying through Ma'mar from Ibn Tawus, from his father: the eye is real; if anything were to outrun the decree, the eye would outrun it; and when one of you is asked to wash, let him wash. In this chain the words are Tawus's own, not raised to the Prophet ﷺ, and they are given here as his. Ibn Kathir, writing on the knots in 113:4, relays under the words in another hadith a ruqya on illness, envy and the eye; he names no collector and no chain, so this page only mentions it.",
+            "bn": "কাতাদার ঠিক পরেই তাবারী মা'মারের সূত্রে ইবন তাউস থেকে, তিনি তাঁর পিতা থেকে একটি উক্তি আনেন: নজর সত্য। কোনো কিছু যদি তাকদীরকে ছাড়িয়ে যেতে পারত, তবে নজরই ছাড়িয়ে যেত। আর তোমাদের কাউকে যদি গোসল করতে বলা হয়, সে যেন গোসল করে। এই সনদে কথাগুলো তাউসের নিজের, নবী ﷺ পর্যন্ত পৌঁছানো নয়। তাই এখানেও তা তাঁর কথা হিসেবেই আনা হলো। ইবন কাসীর ১১৩:৪ আয়াতে গিরার আলোচনায় 'আরেক হাদীসে' বলে অসুখ, হিংসা আর নজর নিয়ে একটি রুকইয়ার কথা আনেন। তিনি কোনো সংকলক বা সনদের নাম দেননি, তাই এ পাতা শুধু তার উল্লেখটুকু করছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Oldest Sin, Twice Over",
+          "bn": "প্রথম গুনাহ, দুই জায়গায়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi gives envy a history. It was, he says, the first sin by which Allah was disobeyed in heaven and the first by which He was disobeyed on earth: Iblis envied Adam (AS), and Qabil envied Habil. Ma'arif al-Qur'an repeats this, naming al-Qurtubi as its source. The Qur'an tells both stories, the first in 2:34 and the second in 5:27 to 5:30, though without these names for the two brothers. In each, a gift given to someone else came first, and what followed grew out of the resentment it stirred.",
+            "bn": "কুরতুবী হিংসার একটা ইতিহাস তুলে ধরেন। তাঁর মতে, আসমানে আল্লাহর নাফরমানি যে গুনাহ দিয়ে প্রথম হয়েছিল, তা হিংসা। জমিনেও প্রথম নাফরমানি হয়েছিল এই হিংসা দিয়েই। ইবলিস হিংসা করেছিল আদম (আঃ)-কে, আর কাবিল হিংসা করেছিল হাবিলকে। মাআরিফুল কুরআনও কুরতুবীর নাম দিয়ে কথাটা উদ্ধৃত করে। কুরআনে দুটো ঘটনাই আছে, প্রথমটি ২:৩৪ আয়াতে, দ্বিতীয়টি ৫:২৭ থেকে ৫:৩০ আয়াতে, যদিও দুই ভাইয়ের এই নাম কুরআনে নেই। দুই ঘটনাতেই আগে এসেছে অন্য কাউকে দেওয়া কোনো অনুগ্রহ। তারপর যা ঘটেছে, তা জন্ম নিয়েছে সেই অনুগ্রহ ঘিরে জেগে ওঠা ক্ষোভ থেকে।"
+          },
+          {
+            "en": "He then describes the envier's standing in hard words: detested, hated, driven away, accursed. And he quotes a line of verse that he praises as well said: say to the envier, when he breathes out a stab, O wrongdoer who looks as though he were the one wronged. The line catches something the definitions do not. Envy rarely sees itself as aggression. It feels like grievance, as if another's blessing were an injury done to me, and the line of poetry names that feeling for what it is.",
+            "bn": "এরপর কুরতুবী কঠিন ভাষায় হিংসুকের অবস্থান বর্ণনা করেন: সে ঘৃণিত, অপছন্দের পাত্র, বিতাড়িত, অভিশপ্ত। তারপর একটি কবিতার চরণ উদ্ধৃত করে বলেন, কবি বেশ বলেছেন। চরণটির ভাব এমন: হিংসুক যখন নিঃশ্বাসে খোঁচা ছাড়ে, তাকে বলো, ওহে জালিম, তোমাকে দেখে মনে হয় যেন তুমিই মজলুম। সংজ্ঞা যা ধরতে পারে না, এই চরণ তা ধরে ফেলে। হিংসা নিজেকে সাধারণত আক্রমণ বলে মনে করে না। তার কাছে এটা অভিযোগের মতো লাগে, যেন অন্যের নিয়ামতটা আমার প্রতি করা কোনো অন্যায়। কবিতার চরণটি সেই অনুভূতিকে তার আসল নামে ডাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Quarrel With the Giver",
+          "bn": "দাতার সঙ্গে বিবাদ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi then relays from some of the sages that the envier openly contends with his Lord in five ways. First, he hates every blessing that appears on someone else. Second, he is displeased with his Lord's apportioning, as if saying: why did You divide it this way? Third, he sets himself against what Allah does, for Allah gives His bounty to whom He wills, and the envier begrudges that bounty. Fourth, he lets Allah's friends down, or wants them let down and their blessing gone. Fifth, he helps his own enemy, Iblis.",
+            "bn": "এরপর কুরতুবী কয়েকজন জ্ঞানী ব্যক্তির উক্তি আনেন: হিংসুক পাঁচভাবে প্রকাশ্যে তার রবের মোকাবিলায় নামে। এক, অন্যের উপর প্রকাশ পাওয়া প্রতিটি নিয়ামতকে সে অপছন্দ করে। দুই, রব যেভাবে বণ্টন করেছেন, তাতে সে অসন্তুষ্ট, যেন বলছে: এভাবে কেন ভাগ করলেন? তিন, আল্লাহর কাজের বিরুদ্ধে সে দাঁড়ায়। আল্লাহ যাকে চান তাঁর অনুগ্রহ দেন, আর হিংসুক সেই অনুগ্রহ নিয়েই কার্পণ্য করে। চার, আল্লাহর প্রিয় বান্দাদের সে বিপদে ফেলে রাখে, কিংবা চায় তারা অসহায় হয়ে পড়ুক আর তাদের নিয়ামত চলে যাক। পাঁচ, সে সাহায্য করে নিজেরই শত্রু ইবলিসকে।"
+          },
+          {
+            "en": "A further saying, which he introduces with it is said, follows the envier from place to place. In gatherings he gains only regret; from the angels only curse and loathing; when alone, only anxiety and grief; in the Hereafter only sorrow and burning; and from Allah only distance and displeasure. Neither list is a hadith, and al-Qurtubi presents neither as such. They are the reflections of people who watched envy closely, and they turn attention away from the envied and towards the envier, whose losses, on this account, come first.",
+            "bn": "এরপর 'বলা হয়' বলে তিনি আরেকটি উক্তি আনেন, যা হিংসুককে এক জায়গা থেকে আরেক জায়গায় অনুসরণ করে। মজলিসে সে পায় শুধু লজ্জা আর আফসোস। ফেরেশতাদের কাছ থেকে পায় শুধু লানত আর ঘৃণা। একা থাকলে পায় শুধু অস্থিরতা আর দুশ্চিন্তা। আখিরাতে পায় শুধু দুঃখ আর জ্বালা। আর আল্লাহর কাছ থেকে পায় শুধু দূরত্ব আর অসন্তোষ। এই দুই তালিকার কোনোটিই হাদীস নয়, কুরতুবীও এগুলোকে হাদীস হিসেবে পেশ করেননি। এগুলো এমন মানুষদের ভাবনা, যাঁরা হিংসাকে খুব কাছ থেকে দেখেছেন। এগুলো মনোযোগ সরিয়ে আনে যাকে হিংসা করা হয় তার থেকে হিংসুকের দিকে, এই বর্ণনায় ক্ষতিটা যার আগে হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Rivalry Worth Having",
+          "bn": "যে প্রতিযোগিতা প্রশংসনীয়"
+        },
+        "p": [
+          {
+            "en": "No tafsir fetched for this verse attaches a sound hadith to it. Al-Qurtubi cites one from the two Sahihs that is general, not tied to the verse, on there being no envy except in two cases, and he adds that it means no ghibta except in two. Its wording is quoted on 2:109 from Muslim (815a), narrated by Ibn 'Umar (RA), and on 4:32 from al-Bukhari (73), narrated by 'Abdullah ibn Mas'ud (RA). In gist, the two are a person given the Qur'an or wisdom who lives by it and teaches it, and a person given wealth who spends it in the right way.",
+            "bn": "এ আয়াতের জন্য যেসব তাফসীর আনা হয়েছে, তার কোনোটিই আয়াতের সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি। কুরতুবী দুই সহীহ গ্রন্থ থেকে একটি হাদীস আনেন, যা সাধারণ, এ আয়াতের সঙ্গে বাঁধা নয়। বিষয়: দুই ক্ষেত্র ছাড়া হিংসা নেই। তিনি যোগ করেন, এর অর্থ দুই ক্ষেত্র ছাড়া গিবতা নেই। হাদীসটির মূল ভাষ্য ২:১০৯ আয়াতের পাতায় আছে মুসলিম (৮১৫a) থেকে, ইবন উমর (রাঃ)-এর বর্ণনায়। আর ৪:৩২ আয়াতের পাতায় আছে বুখারী (৭৩) থেকে, আব্দুল্লাহ ইবন মাসউদ (রাঃ)-এর বর্ণনায়। সারকথা: দুজন মানুষ, একজনকে কুরআন বা প্রজ্ঞা দেওয়া হয়েছে, সে তা মেনে চলে ও শেখায়। আরেকজনকে সম্পদ দেওয়া হয়েছে, সে তা সঠিক পথে খরচ করে।"
+          },
+          {
+            "en": "Al-Qurtubi also gives three sayings raised to the Prophet ﷺ with the words it is related or with no source at all, naming no collector and no grading: one on the believer and the hypocrite, one on what to do when envy arises, and one on supplications that go unanswered. This page mentions them only and builds nothing on them. The sound core lies in what the definitions already showed. To wish for the like of another's gift is allowed, and the hadith on the two cases even points to where such wishing is best spent.",
+            "bn": "কুরতুবী আরও তিনটি উক্তি আনেন, যেগুলো নবী ﷺ-এর দিকে সম্পর্কিত। কোনোটির আগে বলেন 'বর্ণিত আছে', কোনোটির কোনো সূত্রই দেননি। কোনো সংকলকের নাম বা মান নির্ণয়ও উল্লেখ করেননি। একটি মুমিন ও মুনাফিক প্রসঙ্গে, একটি হিংসা জাগলে কী করণীয় সে প্রসঙ্গে, আর একটি কবুল না হওয়া দোয়া প্রসঙ্গে। এ পাতা শুধু এগুলোর উল্লেখ করছে, এগুলোর উপর কিছুই দাঁড় করাচ্ছে না। নির্ভরযোগ্য মূল কথা সংজ্ঞাগুলোতেই পাওয়া গেছে। অন্যের নিয়ামতের মতো কিছু নিজের জন্য চাওয়া জায়েজ। আর দুই ক্ষেত্রের হাদীসটি দেখিয়ে দেয়, এমন চাওয়া সবচেয়ে ভালোভাবে কোথায় খাটানো যায়।"
+          },
+          {
+            "en": "So the last verse of al-Falaq teaches in two directions. Outwardly, it gives words for a harm a person cannot always see or answer: the envier's eye, his tongue, his plotting. As-Sa'di's phrase is that refuge is needed from his evil and the undoing of his plot, and it is Allah who is asked to undo it, not the frightened person. Inwardly, the definitions become a test. When someone else is given what I hoped for, do I ask for its like, or wish theirs gone? The first is ghibta; the second is the evil this verse names.",
+            "bn": "তাই সূরা ফালাকের শেষ আয়াত দুই দিকে শিক্ষা দেয়। বাইরের দিকে, এমন এক ক্ষতির জন্য ভাষা দেয়, যা সবসময় চোখে পড়ে না, যার জবাবও সবসময় দেওয়া যায় না: হিংসুকের নজর, তার জিভ, তার চক্রান্ত। সা'দীর কথায়, প্রয়োজন হলো তার অনিষ্ট থেকে আশ্রয় আর তার চক্রান্ত ব্যর্থ হওয়া। আর যাঁর কাছে তা ব্যর্থ করার আরজি, তিনি আল্লাহ, ভীত মানুষটি নিজে নয়। ভেতরের দিকে, সংজ্ঞাগুলো হয়ে ওঠে পরীক্ষা। আমি যা আশা করেছিলাম, তা অন্য কেউ পেলে আমি কি নিজের জন্য তেমনটা চাই, নাকি চাই তারটা চলে যাক? প্রথমটা গিবতা, দ্বিতীয়টাই সেই অনিষ্ট, যার নাম এ আয়াতে এসেছে।"
+          }
+        ]
+      }
+    ]
   }
 });
