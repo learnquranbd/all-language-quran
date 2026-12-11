@@ -3291,6 +3291,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "53:47": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Clause Without a Verb",
+          "bn": "ক্রিয়াহীন এক বাক্যাংশ"
+        },
+        "p": [
+          {
+            "en": "Wa-anna 'alayhi n-nash'ata l-ukhra: and that upon Him is the other bringing-forth. These are four Arabic words, and one more link in the chain of that-clauses which follows the question in 53:36 about the scrolls of Musa (AS) and Ibrahim (AS). The link just before it names the drop from which the male and the female are made. This one looks past that whole first life to a second making. The entries on 53:39 to 53:42 and on 53:45 trace the chain itself; this one keeps to its own four words.",
+            "bn": "ওয়া আন্না আলাইহিন নাশআতাল উখরা: আর এই যে, অপর সৃষ্টির ভার তাঁরই উপর। আরবিতে মাত্র চারটি শব্দ। ৫৩:৩৬ আয়াতে মূসা (আঃ) ও ইবরাহীম (আঃ)-এর সহীফা নিয়ে যে প্রশ্ন, তার পর থেকে 'আর এই যে' দিয়ে শুরু হওয়া বাক্যের একটা মালা চলছে। এ আয়াত সেই মালারই আরেকটি দানা। ঠিক আগের আয়াত বলেছে সেই ফোঁটার কথা, যা থেকে পুরুষ ও নারী তৈরি হয়। এ আয়াত সেই গোটা প্রথম জীবন পেরিয়ে তাকায় দ্বিতীয় এক সৃষ্টির দিকে। মালাটির আলোচনা আছে ৫৩:৩৯ থেকে ৫৩:৪২ এবং ৫৩:৪৫ আয়াতের লেখায়। এখানে কথা শুধু এই চার শব্দ নিয়ে।"
+          },
+          {
+            "en": "One feature of the wording is worth noticing, and it is our own observation rather than a commentator's. Around this verse, 53:43, 53:44, 53:45 and 53:48 each report something Allah has done, with a past-tense verb: He made people laugh and weep, caused death and gave life, created the pair, enriched. This verse has no verb at all. The phrase 'alayhi, upon Him, stands first, ahead of its subject. What the neighbouring verses tell as already done, this one sets down as settled, and still ahead.",
+            "bn": "শব্দবিন্যাসের একটা দিক চোখে পড়ার মতো। কথাটা আমাদের নিজেদের পর্যবেক্ষণ, কোনো তাফসীরকারের নয়। আশপাশের ৫৩:৪৩, ৫৩:৪৪, ৫৩:৪৫ ও ৫৩:৪৮ আয়াতের প্রত্যেকটি অতীতকালের ক্রিয়া দিয়ে জানায়, আল্লাহ কী করেছেন: হাসিয়েছেন ও কাঁদিয়েছেন, মৃত্যু দিয়েছেন ও জীবন দিয়েছেন, জোড়া সৃষ্টি করেছেন, সচ্ছল করেছেন। এ আয়াতে কোনো ক্রিয়াই নেই। 'আলাইহি', তাঁর উপর, কথাটা বসেছে একেবারে শুরুতে, যার সম্পর্কে বলা হচ্ছে তারও আগে। পাশের আয়াতগুলো যা ঘটে গেছে বলে জানায়, এ আয়াত তা জানায় স্থির হয়ে থাকা এক বিষয় হিসেবে, যা এখনো সামনে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Lord Is Meant",
+          "bn": "কার রবের কথা"
+        },
+        "p": [
+          {
+            "en": "The pronoun in 'alayhi, upon Him, reaches back up the chain to rabbika, your Lord, in 53:42, where one person is addressed. Two of the commentators read it that way and make the address explicit. At-Tabari paraphrases the verse as Allah's words: and that upon your Lord, O Muhammad. Al-Muyassar does the same in its simpler wording: and that upon your Lord, O Messenger, is the re-creating of them after their death, and that is the other bringing-forth on the Day of Resurrection.",
+            "bn": "'আলাইহি' শব্দের 'তাঁর' মালা বেয়ে পেছনে ফিরে যায় ৫৩:৪২ আয়াতের 'রাব্বিকা', তোমার রব পর্যন্ত। সেখানে সম্বোধন একজনকে। দুজন তাফসীরকার এভাবেই পড়েছেন এবং সম্বোধনটা খুলে বলেছেন। তাবারী আয়াতটি আল্লাহর কথা হিসেবে নিজের ভাষায় বলেন: আর এই যে, হে মুহাম্মাদ, তোমার রবের উপর। মুয়াসসার আরও সহজ ভাষায় একই কথা বলে: আর এই যে, হে রাসূল, মৃত্যুর পর তাদের আবার সৃষ্টি করার ভার তোমার রবের উপর। এটাই কিয়ামতের দিনের অপর সৃষ্টি।"
+          },
+          {
+            "en": "At-Tabari also says whom the re-creating concerns. Upon your Lord, he writes, it is to create these two mates after their death: the male and the female just named in 53:45. On his reading the verse finishes the story that 53:45 and 53:46 begin. The pair who came from a drop are the pair who will be made again. The sentence is addressed to the Prophet ﷺ, but what it says reaches every human being who came from that drop.",
+            "bn": "আবার সৃষ্টি কাদের, তাবারী তাও বলে দেন। তাঁর ভাষায়, এই জোড়া দুটিকে মৃত্যুর পর সৃষ্টি করার ভার তোমার রবের উপর। জোড়া দুটি মানে ৫৩:৪৫ আয়াতে যে পুরুষ ও নারীর নাম এইমাত্র এসেছে। তাঁর পাঠে ৫৩:৪৫ ও ৫৩:৪৬ যে কাহিনি শুরু করে, এ আয়াত তার শেষটা বলে। যে জোড়া এক ফোঁটা থেকে এসেছে, আবার সৃষ্টি হবে সেই জোড়াই। কথাটা বলা হয়েছে নবী ﷺ-কে সম্বোধন করে। কিন্তু এর বিষয় সেই ফোঁটা থেকে আসা প্রত্যেক মানুষ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Decayed, Then Made Anew",
+          "bn": "ক্ষয়ের পর নতুন করে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's comment is one sentence, and it holds three details. The two mates are made again after their death and after their decay in their graves, bilahum fi quburihim. What is made is the other creation, which he explains as bringing them back alive, a new creation. And they come back as they were before their death, kama kanu qabla mamatihim. On his reading, the second making does not produce strangers. Those who decayed in the grave are the ones who return.",
+            "bn": "তাবারীর মন্তব্য একটি বাক্যের, তাতে তিনটি কথা। এক, জোড়া দুটিকে আবার সৃষ্টি করা হবে মৃত্যুর পর, কবরে তারা ক্ষয়ে যাওয়ার পর: বিলাহুম ফী কুবূরিহিম। দুই, যা সৃষ্টি হবে তা অপর সৃষ্টি। তিনি এর ব্যাখ্যা দেন এভাবে: তাদের জীবিত করে ফিরিয়ে আনা, নতুন এক সৃষ্টি হিসেবে। তিন, মৃত্যুর আগে তারা যেমন ছিল, তেমন হয়েই ফিরবে: কামা কানূ কাবলা মামাতিহিম। তাঁর পাঠে দ্বিতীয় সৃষ্টি অচেনা কাউকে বানায় না। কবরে যারা ক্ষয়ে গিয়েছিল, ফেরে তারাই।"
+          },
+          {
+            "en": "Al-Qurtubi puts it in terms of spirit and body: the other bringing-forth is the returning of the spirits into the bodies, i'adat al-arwah fi l-ashbah, for the raising. Al-Baghawi's gloss is the shortest of all: the second creation, for the raising on the Day of Resurrection. Ibn Kathir in his Arabic calls it the latter bringing-forth, on the Day of Resurrection. The four do not compete. They describe one event from different sides: when it happens, what it consists of, and who it is that is raised.",
+            "bn": "কুরতুবী কথাটা বলেন রূহ আর দেহের ভাষায়। অপর সৃষ্টি মানে পুনরুত্থানের জন্য রূহগুলোকে আবার দেহে ফিরিয়ে দেওয়া: ই‘আদাতুল আরওয়াহি ফিল আশবাহ। বাগাভীর ব্যাখ্যা সবচেয়ে ছোট: দ্বিতীয় সৃষ্টি, কিয়ামতের দিন পুনরুত্থানের জন্য। ইবন কাসীর তাঁর আরবি তাফসীরে একে বলেন পরবর্তী সৃষ্টি, কিয়ামতের দিন। এই চারজনের কথায় কোনো বিরোধ নেই। একই ঘটনাকে তাঁরা দেখছেন ভিন্ন ভিন্ন দিক থেকে: কখন ঘটবে, ঘটনাটা আসলে কী, আর যাদের ওঠানো হবে তারা কারা।"
+          },
+          {
+            "en": "None of these commentators says how a body that has decayed is put together again, and none reaches for the natural sciences to explain it. The verse itself names only who will do it and that it will be done, and this article leaves the how there too. None of the commentaries consulted attaches a hadith to this verse or reports an occasion of revelation for it, so no narration is quoted here.",
+            "bn": "ক্ষয়ে যাওয়া দেহ কীভাবে আবার জোড়া লাগবে, এই তাফসীরকারদের কেউ তা বলেননি। ব্যাখ্যার জন্য প্রকৃতিবিজ্ঞানের দ্বারস্থও কেউ হননি। আয়াত নিজেও শুধু বলে কে করবেন আর যে তা হবেই। কীভাবে, সে প্রশ্ন এই লেখাও সেখানেই রেখে দিল। যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেনি, নাযিলের কোনো প্রেক্ষাপটও উল্লেখ করেনি। তাই এখানে কোনো বর্ণনা উদ্ধৃত হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nash'ah or Nasha'ah",
+          "bn": "নাশআহ না নাশাআহ"
+        },
+        "p": [
+          {
+            "en": "The noun an-nash'ah comes from the root n-sh-', the root of ansha'aha in 36:79: He who produced them the first time. Al-Qurtubi records that the word is recited in two ways. Ibn Kathir and Abu 'Amr read an-nasha'ah, with a fatha on the shin and a lengthened vowel after it; the others read an-nash'ah. The Ibn Kathir named here is a reader of the Qur'an, not the commentator of that name quoted elsewhere in this article. Al-Qurtubi does not suggest that the two readings differ in meaning.",
+            "bn": "আন-নাশআহ শব্দের ধাতু ন-শ-আ। ৩৬:৭৯ আয়াতের 'আনশাআহা', যিনি প্রথমবার এগুলো সৃষ্টি করেছেন, সেটাও এই ধাতু থেকেই। কুরতুবী জানান, শব্দটি দুইভাবে পড়া হয়। ইবন কাসীর ও আবু আমর পড়েন 'আন-নাশাআহ', শীন হরফে যবর দিয়ে, তারপর টেনে। বাকিরা পড়েন 'আন-নাশআহ'। এখানে যে ইবন কাসীরের নাম, তিনি কুরআনের একজন কারী। এই লেখার অন্য জায়গায় যে তাফসীরকার ইবন কাসীরের কথা এসেছে, তিনি নন। দুই পাঠে অর্থের কোনো তফাত হয়, এমন কিছু কুরতুবী বলেননি।"
+          },
+          {
+            "en": "The adjective is al-ukhra, the other. In his Arabic, Ibn Kathir glosses the phrase as an-nash'ah al-akhirah, the latter bringing-forth, which is the wording of 29:20: then Allah will bring forth the latter bringing-forth. The phrase has a counterpart in 56:62, where the Qur'an speaks of an-nash'ah al-ula, the first bringing-forth, and says: you have already known it, so will you not take heed? First and other, first and latter: the vocabulary itself already sets the two lives side by side.",
+            "bn": "বিশেষণটি 'আল-উখরা', অপর। ইবন কাসীর তাঁর আরবি তাফসীরে কথাটার ব্যাখ্যা দেন 'আন-নাশআতুল আখিরাহ', পরবর্তী সৃষ্টি। ২৯:২০ আয়াতে ঠিক এই শব্দগুলোই আছে: তারপর আল্লাহ সৃষ্টি করবেন পরবর্তী সৃষ্টি। এর জোড়া পাওয়া যায় ৫৬:৬২ আয়াতে। সেখানে কুরআন বলে 'আন-নাশআতুল ঊলা', প্রথম সৃষ্টির কথা: তোমরা তো প্রথম সৃষ্টির কথা জেনেছ, তবু কেন শিক্ষা নাও না? প্রথম আর অপর, প্রথম আর পরবর্তী। শব্দগুলোই দুই জীবনকে পাশাপাশি দাঁড় করিয়ে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What 'Upon Him' Carries",
+          "bn": "'তাঁর উপর' কথাটির ভার"
+        },
+        "p": [
+          {
+            "en": "What does it mean that the other bringing-forth is 'alayhi, upon Him? At-Tabari keeps the phrase as it stands: upon your Lord. Al-Qurtubi, after recording the reading, explains it in four Arabic words: wa'ada dhalika, wa-wa'duhu sidq. He promised it, and His promise is true. On his reading the phrase states a promise Allah has made. Neither commentator goes further than that, and nothing more is needed here: the phrase rests on His promise and, as the next section shows, on His power to keep it.",
+            "bn": "অপর সৃষ্টি 'আলাইহি', তাঁর উপর, এ কথার মানে কী? তাবারী শব্দটা যেমন আছে তেমনই রাখেন: তোমার রবের উপর। কুরতুবী পাঠের কথা বলার পর চারটি আরবি শব্দে এর ব্যাখ্যা দেন: ওয়া‘আদা যালিকা, ওয়া ওয়া‘দুহূ সিদক। তিনি এর ওয়াদা করেছেন, আর তাঁর ওয়াদা সত্য। তাঁর পাঠে কথাটা আল্লাহর দেওয়া এক ওয়াদার ঘোষণা। দুজনের কেউ এর বেশি দূর যাননি, এখানে তার দরকারও নেই। কথাটা দাঁড়িয়ে আছে তাঁর ওয়াদার উপর, আর পরের অংশে যেমন আসবে, সে ওয়াদা পূরণের ক্ষমতার উপর।"
+          },
+          {
+            "en": "The Qur'an joins the same two ideas elsewhere. In 21:104 it says: as We began the first creation, We will repeat it, a promise binding upon Us, wa'dan 'alayna; indeed, We will do it. In 10:4: to Him is your return all together, the promise of Allah, in truth; He begins creation, then repeats it. These cross-references are ours, not al-Qurtubi's. But they set 'upon' and 'promise' side by side in just the way his gloss does, and they tie both to the same pattern of beginning and repeating.",
+            "bn": "কুরআন অন্য জায়গাতেও এই দুটি কথা একসঙ্গে বলেছে। ২১:১০৪ আয়াতে: যেভাবে আমি প্রথম সৃষ্টির সূচনা করেছিলাম, সেভাবেই তা আবার করব। এ আমার উপর এক ওয়াদা, ওয়া‘দান আলাইনা। আমি তা করবই। ১০:৪ আয়াতে: তোমাদের সবার ফেরা তাঁরই কাছে, এ আল্লাহর সত্য ওয়াদা। তিনিই সৃষ্টির সূচনা করেন, তারপর আবার তা করেন। আয়াতগুলো আমরা টেনেছি, কুরতুবী নন। তবে তাঁর ব্যাখ্যার মতোই এসব আয়াতে 'উপর' আর 'ওয়াদা' পাশাপাশি এসেছে। দুটোকেই বাঁধা হয়েছে শুরু করা আর আবার করার একই ধারার সঙ্গে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Arguing From the First Making",
+          "bn": "প্রথম সৃষ্টি থেকে যুক্তি"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di opens his comment with a sentence that explains where the verse stands: istadalla bi-l-bada'ah 'ala l-i'adah, He argued from the beginning to the return. The beginning has just been set out in 53:45 and 53:46: the pair, from a drop. The return follows at once, with nothing in between. Every reader already accepts the first, simply by existing. The verse asks that reader to see what follows from it.",
+            "bn": "সা'দী তাঁর মন্তব্য শুরু করেন এমন এক বাক্যে, যা আয়াতটির অবস্থান বুঝিয়ে দেয়: ইসতাদাল্লা বিল-বাদাআতি আলাল ই‘আদাহ। তিনি শুরু দিয়ে প্রমাণ করেছেন ফিরিয়ে আনা। শুরুটা এইমাত্র এসেছে ৫৩:৪৫ ও ৫৩:৪৬ আয়াতে: জোড়া, এক ফোঁটা থেকে। ফিরিয়ে আনার কথা আসে সঙ্গে সঙ্গে, মাঝখানে আর কিছু নেই। প্রথমটা প্রত্যেক পাঠক মেনেই নিয়েছেন, শুধু বেঁচে আছেন বলেই। আয়াত চায়, সেখান থেকে কী দাঁড়ায়, পাঠক তা দেখুন।"
+          },
+          {
+            "en": "Ibn Kathir's Arabic says the same in terms of power: just as He created the beginning, He is able to repeat it. His abridged English has it this way: \"just as He first originated creation, He is able to bring it back to life, resurrecting it for the Day of Judgement.\" In the same passage, on 53:45 and 53:46, he cites the close of Surah al-Qiyamah, which ends on the question of 75:40: is not That One able to give life to the dead? The entry on 53:45 treats that parallel.",
+            "bn": "ইবন কাসীরের আরবি তাফসীর একই কথা বলে ক্ষমতার ভাষায়: যেভাবে তিনি শুরুতে সৃষ্টি করেছেন, সেভাবে আবার সৃষ্টি করতেও তিনি সক্ষম। তাঁর সংক্ষিপ্ত ইংরেজি সংস্করণের কথাও এই: যেভাবে তিনি প্রথমে সৃষ্টির সূচনা করেছেন, তেমনি তাকে আবার জীবিত করতে, বিচারের দিনের জন্য উঠিয়ে আনতে তিনি সক্ষম। একই আলোচনায় ৫৩:৪৫ ও ৫৩:৪৬ প্রসঙ্গে তিনি সূরা আল-কিয়ামাহর শেষাংশ উদ্ধৃত করেন। সেটি শেষ হয় ৭৫:৪০ আয়াতের প্রশ্নে: সেই স্রষ্টা কি মৃতকে জীবিত করতে সক্ষম নন? সেই মিলের আলোচনা আছে ৫৩:৪৫-এর লেখায়।"
+          },
+          {
+            "en": "The same argument recurs across the Qur'an, sometimes in words close to this verse's. In 50:15: were We wearied by the first creation? No, they are in doubt about a new creation. That last phrase, khalq jadid, is the one at-Tabari uses for the other bringing-forth. In 36:78 and 36:79 a man asks who will give life to bones that have crumbled, and the answer is: He who produced them the first time. And 30:27 adds that the repeating is easier for Him. These cross-references are ours, not the commentators'.",
+            "bn": "একই যুক্তি কুরআনে বারবার এসেছে, কখনো এ আয়াতের খুব কাছাকাছি শব্দে। ৫০:১৫ আয়াতে: প্রথম সৃষ্টিতে কি আমি ক্লান্ত হয়ে পড়েছি? না, নতুন সৃষ্টি নিয়েই তারা সন্দেহে আছে। শেষ কথাটা, খালকুন জাদীদ, তাবারী অপর সৃষ্টির ব্যাখ্যায় ঠিক এই শব্দই ব্যবহার করেছেন। ৩৬:৭৮ ও ৩৬:৭৯ আয়াতে একজন প্রশ্ন তোলে, পচে যাওয়া হাড়ে কে প্রাণ দেবে? জবাব আসে: যিনি প্রথমবার সেগুলো সৃষ্টি করেছেন। আর ৩০:২৭ আয়াত যোগ করে, আবার সৃষ্টি করা তাঁর জন্য আরও সহজ। আয়াতগুলো আমাদের টানা, তাফসীরকারদের নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Raised, Gathered, Then Repaid",
+          "bn": "ওঠানো, সমবেত করা, প্রতিদান"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di does not stop at the raising. He names three things that the other bringing-forth carries with it. Allah returns His servants from the graves, al-ajdath. He gathers them for the Day of the appointed time, yawm al-miqat. And He repays them for their good deeds and their bad ones. On his reading the raising is not an end in itself. It leads to the gathering, and the gathering leads to the repayment.",
+            "bn": "সা'দী পুনরুত্থানে এসে থেমে যান না। অপর সৃষ্টির সঙ্গে আরও যা আসে, তিনি তার তিনটি কথা বলেন। আল্লাহ তাঁর বান্দাদের কবর থেকে ফিরিয়ে আনবেন, আল-আজদাস থেকে। নির্ধারিত দিনের জন্য তাদের একত্র করবেন, ইয়াওমুল মীকাত। আর তাদের নেকি ও গুনাহের প্রতিদান দেবেন। তাঁর পাঠে ওঠানোটাই শেষ কথা নয়। ওঠানোর পর সমাবেশ, সমাবেশের পর প্রতিদান।"
+          },
+          {
+            "en": "That third step ties the verse back into the surah. 53:31 has already said that whatever is in the heavens and the earth belongs to Allah, so that He may repay those who do evil for what they did and repay those who do good with the best. And in the chain itself, 53:39 to 53:41 say that a person has only what he strove for, that his striving will be seen, and that he will be repaid in full. The entry on those verses treats them; here they are only pointed to.",
+            "bn": "এই তৃতীয় ধাপ আয়াতটিকে সূরার বাকি অংশের সঙ্গে বেঁধে দেয়। ৫৩:৩১ আয়াত আগেই বলেছে, আসমান ও যমীনে যা কিছু আছে সব আল্লাহর, যাতে তিনি মন্দ কাজ যারা করে তাদের কাজের প্রতিফল দেন, আর যারা সৎকাজ করে তাদের দেন উত্তম প্রতিদান। মালাটির ভেতরেও ৫৩:৩৯ থেকে ৫৩:৪১ আয়াত বলে, মানুষ পায় কেবল তা-ই যার জন্য সে চেষ্টা করেছে, তার চেষ্টা দেখা হবে, আর তাকে পুরো প্রতিদান দেওয়া হবে। সেই আয়াতগুলোর আলোচনা তাদের নিজের লেখায় আছে। এখানে শুধু সেদিকে ইশারা।"
+          },
+          {
+            "en": "Read together, the verses give the second creation its purpose. The first creation brought a person into a life where deeds are done. The other creation brings the same person into a life where those deeds are met. As-Sa'di's three verbs, returning, gathering and repaying, are the order in which that meeting takes place. Nothing in the verse treats the raising as a spectacle. It is the opening of an account.",
+            "bn": "আয়াতগুলো একসঙ্গে পড়লে দ্বিতীয় সৃষ্টির উদ্দেশ্য স্পষ্ট হয়। প্রথম সৃষ্টি মানুষকে এনেছে এমন এক জীবনে, যেখানে আমল করা হয়। অপর সৃষ্টি সেই একই মানুষকে আনবে এমন এক জীবনে, যেখানে সেসব আমলের মুখোমুখি হতে হয়। সা'দীর তিনটি কাজ, ফিরিয়ে আনা, একত্র করা আর প্রতিদান দেওয়া, সেই মুখোমুখি হওয়ার ধারাবাহিকতা। আয়াতে ওঠানোটা কোনো তামাশা নয়। ওটা হিসাবের খাতা খোলার শুরু।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Between the Two Makings",
+          "bn": "দুই সৃষ্টির মাঝখানে"
+        },
+        "p": [
+          {
+            "en": "The verse is short and its commentators are brief, but between them they leave a clear picture. I did not make myself the first time; I was brought out of a drop. I will not make myself the second time either. Allah has said that the other bringing-forth is upon Him, as a promise He will keep and a work He is able to do. What is left in my hands is the stretch of life between the two.",
+            "bn": "আয়াতটি ছোট, তাফসীরকারদের কথাও সংক্ষিপ্ত। তবু সব মিলিয়ে ছবিটা পরিষ্কার। প্রথমবার আমি নিজেকে বানাইনি, আমাকে বের করে আনা হয়েছে এক ফোঁটা থেকে। দ্বিতীয়বারও আমি নিজেকে বানাব না। আল্লাহ বলে দিয়েছেন, অপর সৃষ্টির ভার তাঁর উপর। এ তাঁর ওয়াদা, যা তিনি পূরণ করবেন, আর এমন কাজ, যা করতে তিনি সক্ষম। আমার হাতে যা আছে, তা হলো এই দুইয়ের মাঝখানের জীবনটুকু।"
+          },
+          {
+            "en": "At-Tabari's phrase, as they were before their death, means that the same people come back. It will not be a stranger who meets my deeds on that Day, but me. As-Sa'di's three steps make the same point from the other end: the raising leads to the gathering, and the gathering to repayment for good and bad alike. Whatever is to be repaid then is being written now, in the ordinary days between the first making and the second.",
+            "bn": "তাবারীর কথা, মৃত্যুর আগে যেমন ছিল তেমন হয়ে, মানে ফিরবে সেই একই মানুষগুলো। সেদিন আমার আমলের মুখোমুখি হবে অচেনা কেউ নয়, আমি নিজেই। সা'দীর তিনটি ধাপ অন্য প্রান্ত থেকে একই কথা বলে: ওঠানোর পর সমাবেশ, সমাবেশের পর ভালো-মন্দ সবকিছুর প্রতিদান। সেদিন যার প্রতিদান দেওয়া হবে, তা লেখা হচ্ছে এখনই, প্রথম আর দ্বিতীয় সৃষ্টির মাঝখানের সাধারণ দিনগুলোতে।"
+          },
+          {
+            "en": "56:62 puts the question this verse leaves with its reader: you have already known the first bringing-forth, so will you not take heed? Taking heed here is not speculation about how the dead are raised. It is something ordinary and close at hand: a prayer not put off, a wrong set right, a debt repaid, a kindness done while there is still time, by someone who expects to stand again before the Lord who made him.",
+            "bn": "এ আয়াত পাঠকের হাতে যে প্রশ্নটা রেখে যায়, ৫৬:৬২ আয়াত তা সরাসরি করে: প্রথম সৃষ্টির কথা তো তোমরা জেনেছ, তবু কেন শিক্ষা নাও না? এখানে শিক্ষা নেওয়া মানে মৃতকে কীভাবে ওঠানো হবে, তা নিয়ে জল্পনা নয়। শিক্ষা নেওয়া খুব সাধারণ, হাতের কাছের কাজ: নামায পিছিয়ে না দেওয়া, অন্যায়টা শুধরে নেওয়া, ঋণ শোধ করা, সময় থাকতে কারও উপকার করা। এসব করে সেই মানুষ, যে জানে, যিনি তাকে বানিয়েছেন, তাঁর সামনে তাকে আবার দাঁড়াতে হবে।"
+          }
+        ]
+      }
+    ]
+  },
   "53:49": {
     "sections": [
       {

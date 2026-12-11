@@ -55007,6 +55007,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Learn your religion from teachers who are both able and trustworthy, since the Qur'an itself reached the Prophet ﷺ through a teacher strong in power and faithful to it.",
     "lessonBn": "দ্বীন শিখুন এমন শিক্ষকের কাছে, যিনি একই সঙ্গে যোগ্য ও আমানতদার। কুরআন নিজেও নবী ﷺ-এর কাছে পৌঁছেছে এমন এক শিক্ষকের মাধ্যমে, যিনি প্রবল শক্তিধর এবং তার প্রতি বিশ্বস্ত।"
+  },
+  "53:47": {
+    "reflectionEn": "One verse earlier, the surah names the drop from which every one of us began. Then, in four words, it says that the other bringing-forth is upon Him. Nothing in the line asks me to picture how it will happen; it asks me to remember. I did not arrange my first coming into being, and I will not arrange the second. The One who brought me out of a drop has taken my return upon Himself. So the real question is not whether I will stand again, but how I will stand. If I were as sure of rising as I am of having been born, what would I stop putting off, and what would I begin today?",
+    "reflectionBn": "ঠিক আগের আয়াতে সেই এক ফোঁটার কথা, যেখান থেকে আমাদের প্রত্যেকের শুরু। তারপর মাত্র চার শব্দে বলা হলো: দ্বিতীয়বার সৃষ্টির ভার তাঁরই উপর। কীভাবে হবে, সে ছবি আঁকতে আয়াত বলে না। বলে মনে করতে। প্রথমবার অস্তিত্বে আসার কোনো আয়োজন আমি করিনি, দ্বিতীয়বারেরটাও আমি করব না। যিনি এক ফোঁটা থেকে আমাকে বের করে এনেছেন, আমাকে ফিরিয়ে আনার ভার তিনি নিজেই নিয়েছেন। তাই আসল প্রশ্ন এ নয় যে আমি আবার দাঁড়াব কি না। প্রশ্ন হলো, কোন অবস্থায় দাঁড়াব। জন্মেছি বলে যতটা নিশ্চিত, আবার উঠব বলে যদি ততটাই নিশ্চিত হতাম, তবে কোন কাজ ফেলে রাখা বন্ধ করতাম? আর কোনটা আজই শুরু করতাম?",
+    "pointsEn": [
+      "When I think of my death, do I picture an ending, or the door to a second bringing-forth?",
+      "What am I postponing as though there were only this one life to answer for?",
+      "My first creation came without my asking; what am I doing with the time between the first and the second?",
+      "If I were raised tomorrow just as I am now, which of my deeds would I be glad to meet, and which would I dread?",
+      "Do I let questions about how the dead are raised distract me from what I will be asked once I am raised?"
+    ],
+    "pointsBn": [
+      "নিজের মৃত্যুর কথা ভাবলে আমি কী দেখি: সব শেষ হয়ে যাওয়া, নাকি দ্বিতীয়বার সৃষ্টির দরজা?",
+      "কোন কাজ আমি এমনভাবে ফেলে রাখছি, যেন জবাব দিতে হবে কেবল এই এক জীবনের?",
+      "প্রথমবার আমাকে সৃষ্টি করা হয়েছে আমার চাওয়া ছাড়াই। প্রথম আর দ্বিতীয় সৃষ্টির মাঝের এই সময়টা আমি কী কাজে লাগাচ্ছি?",
+      "আজ যেমন আছি, কাল যদি ঠিক তেমন অবস্থায় আমাকে ওঠানো হয়, আমার কোন আমলের মুখোমুখি হতে খুশি হব, আর কোনটার কথা ভেবে ভয় পাব?",
+      "মৃতকে কীভাবে ওঠানো হবে, এ প্রশ্নে কি আমি এতই মজে থাকি যে ওঠার পর কী জিজ্ঞেস করা হবে, তা ভুলে যাই?"
+    ],
+    "lessonEn": "The One who first made you from a drop has taken your raising upon Himself; live today as someone who will certainly stand again before Him.",
+    "lessonBn": "যিনি এক ফোঁটা থেকে আপনাকে প্রথম সৃষ্টি করেছেন, আপনাকে আবার ওঠানোর ভার তিনি নিজেই নিয়েছেন। তাই আজকের দিনটা কাটান এমনভাবে, যেন আপনি নিশ্চিত জানেন তাঁর সামনে আবার দাঁড়াতে হবে।"
   }
 };
 
