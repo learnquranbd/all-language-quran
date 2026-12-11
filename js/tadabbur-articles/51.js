@@ -2683,6 +2683,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "51:53": {
+    "sections": [
+      {
+        "h": {
+          "en": "Six Words, Then a Turn",
+          "bn": "ছয় শব্দের প্রশ্ন ও জবাব"
+        },
+        "p": [
+          {
+            "en": "The verse is six words long in Arabic: a-tawasaw bihi, bal hum qawmun taghun. Did they bequeath it to one another? Rather, they are a people who overstep. It answers the verse before it. 51:52 has just said that no messenger came to those before them without their saying, a magician or a madman. That verse has its own article and is not retold here. What matters for this one is the pattern 51:52 leaves behind: the same two words, in every age, from peoples who never met one another.",
+            "bn": "আরবিতে আয়াতটি মাত্র ছয়টি শব্দের: আতাওয়াসাও বিহী, বাল হুম কাওমুন তাগূন। তারা কি একে অপরকে এর অসিয়ত করে গেছে? বরং তারা সীমা ছাড়িয়ে যাওয়া এক জাতি। আয়াতটি আগের আয়াতের পিঠে আসে। ৫১:৫২ এইমাত্র বলেছে, এদের আগের লোকেদের কাছে যে রসূলই এসেছেন, তারা বলেছে: যাদুকর, নয়তো পাগল। সে আয়াতের আলাদা প্রবন্ধ আছে, এখানে তার পুনরাবৃত্তি হবে না। এ আয়াতের জন্য দরকার শুধু ৫১:৫২ যে ছকটা রেখে যায়: যুগে যুগে একই দুটি শব্দ, এমন সব জাতির মুখে, যারা কেউ কাউকে কখনো দেখেনি।"
+          },
+          {
+            "en": "So the question follows naturally: how did peoples separated by centuries reach the same words? Ibn Kathir names what the pronoun in bihi points to: hadhihi al-maqala, this saying. The Muyassar names it more widely, at-takdhib bir-rasul, denying the messenger. The verse gives its own answer in the word bal, rather, and moves on. Next, at 51:54, the Prophet ﷺ is told to turn away from them, for he is not to be blamed. None of the commentaries fetched for this verse attaches a hadith or an occasion of revelation to it.",
+            "bn": "প্রশ্নটা তাই আপনা থেকেই আসে: শতাব্দীর ব্যবধানে থাকা জাতিগুলো একই কথায় পৌঁছাল কী করে? বিহী শব্দের সর্বনাম কোন দিকে ইঙ্গিত করছে, ইবন কাসীর তা বলে দেন: হাযিহিল মাকালা, এই কথাটা। মুয়াসসার আরও বড় করে বলে: আত-তাকযীব বির-রসূল, রসূলকে মিথ্যা বলা। আয়াত নিজের জবাব দেয় বাল, বরং, শব্দে, তারপর সামনে এগোয়। ৫১:৫৪ আয়াতে নবী ﷺ-কে বলা হয় তাদের থেকে মুখ ফিরিয়ে নিতে, এতে তাঁর কোনো দোষ নেই। এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস বা নাযিলের প্রেক্ষাপট জোড়ে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Question That Shakes the Head",
+          "bn": "ধমকের সুরে প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "The verb tawasaw speaks of something done within a group, one to another, as al-Baghawi's gloss makes plain with ba'duhum ba'dan, some of them to others. Its root gives wasiyya, a bequest or parting instruction. The Bengali translation used here renders it as a bequest handed down the generations, and adds in brackets that it means a final lesson. Al-Qurtubi and al-Baghawi both gloss the question as awsa awwaluhum akhirahum bit-takdhib, did the first of them enjoin denial on the last, and both add wa tawata'u 'alayhi, and did they agree on it together?",
+            "bn": "তাওয়াসাও ক্রিয়াটি এমন কাজের কথা বলে, যা একটা দলের ভেতরে একে অপরের প্রতি ঘটে। বাগাভীর ব্যাখ্যায় বা'দুহুম বা'দান, তাদের কেউ কেউ অন্যদের, কথাটা থেকেই তা পরিষ্কার। এর ধাতু থেকে আসে অসিয়ত শব্দ, মানে উত্তরাধিকার হিসেবে রেখে যাওয়া নির্দেশ। এখানে ব্যবহৃত বাংলা অনুবাদ একে বলেছে বংশ পরম্পরায় দিয়ে আসা অসিয়ত, আর বন্ধনীতে যোগ করেছে: অন্তিম সবক। কুরতুবী ও বাগাভী দুজনেই প্রশ্নটার ব্যাখ্যা দেন আওসা আওওয়ালুহুম আখিরাহুম বিত-তাকযীব বলে: তাদের প্রথমজন কি শেষজনকে মিথ্যা বলার অসিয়ত করে গেছে? দুজনেই যোগ করেন ওয়া তাওয়াতাউ আলাইহি: আর তারা কি এ নিয়ে আগেভাগে একমত হয়েছিল?"
+          },
+          {
+            "en": "The question does not seek information. Al-Qurtubi says the alif, the interrogative a- at the head of a-tawasaw, is lit-tawbikh wat-ta'ajjub, for rebuke and for wonder. Al-Baghawi names only the first: the alif in it is for rebuke. So the question carries a shake of the head. It asks something whose answer the speaker already knows, in order to show how strange the thing is. Could peoples so far apart really have handed this down like an heirloom? The wonder is earned, because the agreement across the generations is so exact.",
+            "bn": "প্রশ্নটা কিছু জানতে চাওয়ার জন্য নয়। কুরতুবী বলেন, আতাওয়াসাও শব্দের শুরুতে প্রশ্নবোধক যে আলিফ, তা লিত-তাওবীখ ওয়াত-তাআজ্জুব: ভর্ৎসনা আর বিস্ময়ের জন্য। বাগাভী শুধু প্রথমটার কথা বলেন: এর আলিফ ভর্ৎসনার জন্য। প্রশ্নের ভেতরে তাই মাথা নাড়ার একটা ভঙ্গি আছে। বক্তা যার উত্তর আগে থেকেই জানেন, সেটাই জিজ্ঞেস করছেন, যাতে ব্যাপারটা কত অদ্ভুত তা চোখে পড়ে। এত দূরের জাতিগুলো কি সত্যিই পারিবারিক সম্পদের মতো এ কথা হাতে হাতে তুলে দিয়েছে? বিস্ময়টা অকারণ নয়, কারণ প্রজন্মের পর প্রজন্ম কথাগুলো হুবহু মিলে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fathers to Sons, or Nations",
+          "bn": "বাপ থেকে ছেলে, না জাতিতে জাতিতে"
+        },
+        "p": [
+          {
+            "en": "Who is meant to have bequeathed it to whom? Here the commentators part ways. At-Tabari reads the question of Quraysh. He paraphrases it as asking whether these men of Quraysh, who denied Muhammad ﷺ over the truth he brought them, had been enjoined to deny him by their first ones and forefathers who passed away before them, so that they accepted it from them. He then says that the people of interpretation said much the same, and reports Qatada through two chains of narration.",
+            "bn": "কে কাকে অসিয়ত করে গেছে বলে প্রশ্ন? এখানে তাফসীরকারদের পথ আলাদা হয়ে যায়। তাবারী প্রশ্নটাকে কুরাইশের প্রসঙ্গে পড়েন। তাঁর ভাষ্যে প্রশ্নটা এই: মুহাম্মাদ ﷺ যে সত্য নিয়ে এসেছেন, তার জন্য কুরাইশের যে লোকেরা তাঁকে মিথ্যা বলছে, তাদের কি তাদের আগে গত হওয়া পূর্বপুরুষেরা তাঁকে মিথ্যা বলার অসিয়ত করে গেছে? আর এরা কি তা তাদের কাছ থেকে মেনে নিয়েছে? তারপর তিনি বলেন, তাফসীরবিদেরাও প্রায় একই কথা বলেছেন, আর দুটি সনদে কাতাদার বক্তব্য উল্লেখ করেন।"
+          },
+          {
+            "en": "In the first, Qatada says: awsa ulahum ukhrahum bit-takdhib, their first enjoined denial on their last. In the second: the first had enjoined denial on the one who came after. Al-Qurtubi and al-Baghawi use nearly the same words, the first of them to the last of them, without naming a people. On at-Tabari's reading the line runs inside one community, from fathers to sons, from the forefathers of Makkah to the men who now faced the Prophet ﷺ.",
+            "bn": "প্রথম সনদে কাতাদা বলেন: আওসা উলাহুম উখরাহুম বিত-তাকযীব, তাদের প্রথমজন শেষজনকে মিথ্যা বলার অসিয়ত করে গেছে। দ্বিতীয়টিতে: প্রথমজন পরে আসা লোকটিকে মিথ্যা বলার অসিয়ত করে গিয়েছিল। কুরতুবী ও বাগাভীও প্রায় একই শব্দ ব্যবহার করেন, তাদের প্রথমজন থেকে শেষজন, তবে কোনো জাতির নাম নেন না। তাবারীর পাঠে ধারাটা চলে একটি সমাজের ভেতরেই। বাপ থেকে ছেলে, মক্কার পূর্বপুরুষদের কাছ থেকে সেই লোকেদের কাছে, যারা তখন নবী ﷺ-এর মুখোমুখি।"
+          },
+          {
+            "en": "Ibn Kathir, the Muyassar and as-Sa'di read it more widely. The Muyassar asks whether al-awwalun wal-akhirun, the first and the last, enjoined on one another the denial of the messenger when they all said it. Ibn Kathir says the later ones said what the earlier ones had said, and the English abridgment glosses the question as whether those of the past taught these words to the people of the present. As-Sa'di speaks of these sayings coming from the first and the last alike. This article keeps both readings and settles neither. On both, the answer that follows is the same.",
+            "bn": "ইবন কাসীর, মুয়াসসার ও সা'দী একে আরও বড় পরিসরে পড়েন। মুয়াসসারের প্রশ্ন: আল-আওওয়ালূন ওয়াল-আখিরূন, আগের ও পরের লোকেরা যখন সবাই একই কথা বলল, তখন কি তারা রসূলকে মিথ্যা বলার জন্য একে অপরকে অসিয়ত করেছিল? ইবন কাসীর বলেন, পরের লোকেরা তা-ই বলেছে যা আগের লোকেরা বলেছিল। তাঁর ইংরেজি সংক্ষিপ্ত সংস্করণ প্রশ্নটার ব্যাখ্যা দেয় এভাবে: অতীতের লোকেরা কি বর্তমানের লোকেদের এ কথাগুলো শিখিয়ে দিয়ে গেছে? সা'দীও বলেন আগের ও পরের সবার মুখ থেকে বেরোনো কথার কথা। এ প্রবন্ধ দুটি পাঠই রাখছে, কোনোটির পক্ষে রায় দিচ্ছে না। দুই পাঠেই পরের জবাবটা এক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Will Was Ever Written",
+          "bn": "কোনো অসিয়তনামা লেখা হয়নি"
+        },
+        "p": [
+          {
+            "en": "Bal answers the question by setting it aside. At-Tabari spells the answer out: these polytheists did not enjoin it on their later ones, wa lakinnahum qawmun muta'addun tughatun 'an amri rabbihim, but they are a people who cross the line and overstep against their Lord's command, la ya'tamiruna li-amrihi wa la yantahuna 'amma nahahum 'anhu, not doing what He commands and not stopping at what He forbids. Al-Qurtubi puts it in one clause: lam yusi ba'duhum ba'dan, bal jama'ahum at-tughyan. They did not enjoin it on one another; tughyan brought them together.",
+            "bn": "বাল শব্দটি প্রশ্নটাকে সরিয়ে রেখে জবাব দেয়। তাবারী জবাবটা খুলে বলেন: এই মুশরিকরা তাদের পরের লোকেদের এমন কোনো অসিয়ত করেনি। ওয়া লাকিন্নাহুম কাওমুন মুতাআদ্দূন তুগাতুন আন আমরি রব্বিহিম: বরং তারা এমন এক জাতি, যারা সীমা ডিঙায় আর রবের হুকুমের বিরুদ্ধে বাড়াবাড়ি করে। লা ইয়া'তামিরূনা লি-আমরিহী ওয়া লা ইয়ানতাহূনা আম্মা নাহাহুম আনহু: তাঁর হুকুম মানে না, আর যা নিষেধ করেছেন তা থেকে থামে না। কুরতুবী বলেন একটি বাক্যে: লাম ইউসি বা'দুহুম বা'দান, বাল জামাআহুমুত তুগইয়ান। তারা একে অপরকে অসিয়ত করেনি, তুগইয়ানই তাদের এক জায়গায় জড়ো করেছে।"
+          },
+          {
+            "en": "The word for that excess, taghun, comes from the same root as tughyan. Al-Qurtubi defines tughyan as mujawazat al-hadd fil-kufr, going past the limit in disbelief. At-Tabari describes it by what it does: refusing the command, ignoring the prohibition. Ibn Kathir's gloss is two words, qawmun tughat, a people of tyrants. The answer is quietly severe. No council met, no will was written, no generation sat down to train the next. Nothing needed to be handed on, because the same state of the heart produced the same words wherever it was found.",
+            "bn": "এই বাড়াবাড়ির শব্দ তাগূন, আর তুগইয়ান একই ধাতু থেকে এসেছে। কুরতুবী তুগইয়ানের সংজ্ঞা দেন মুজাওয়াযাতুল হাদ্দি ফিল কুফর: কুফরিতে সীমা পেরিয়ে যাওয়া। তাবারী এর পরিচয় দেন কাজ দিয়ে: হুকুম না মানা, নিষেধ না শোনা। ইবন কাসীরের ব্যাখ্যা দুই শব্দের: কাওমুন তুগাত, অত্যাচারী এক জাতি। জবাবটা শান্ত, কিন্তু কঠিন। কোনো সভা বসেনি, কোনো অসিয়তনামা লেখা হয়নি, কোনো প্রজন্ম পরের প্রজন্মকে বসিয়ে তালিম দেয়নি। কিছুই হাতে হাতে তুলে দিতে হয়নি। অন্তরের একই অবস্থা যেখানেই ছিল, সেখানেই একই কথা জন্ম নিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Plenty That Fed the Excess",
+          "bn": "প্রাচুর্য যখন বাড়াবাড়ির খোরাক"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi adds a single report from Ibn 'Abbas (RA), given without a chain, on what drove that excess. Their tughyan over what they had been given, and over the ease and plenty granted to them, he said, carried them to denying the Prophet ﷺ. In his wording the gift and the plenty both come from Allah, and the excess is theirs. What they had been given became the ground they stood on to refuse the one who called them back to the Giver. It is the only explanation of a cause that the commentaries fetched here offer.",
+            "bn": "বাগাভী ইবন আব্বাস (রাঃ) থেকে একটিমাত্র বক্তব্য আনেন, কোনো সনদ ছাড়া, যে বাড়াবাড়িটা কোথা থেকে এল। তাঁর কথায়, তাদের যা দেওয়া হয়েছিল আর যে স্বচ্ছলতা ও প্রাচুর্য তাদের দেওয়া হয়েছিল, তা নিয়ে তুগইয়ানই তাদের নবী ﷺ-কে মিথ্যা বলার দিকে ঠেলে দিয়েছে। তাঁর ভাষ্যে দান আর প্রাচুর্য দুটোই আল্লাহর কাছ থেকে, বাড়াবাড়িটা তাদের নিজেদের। যা তারা পেয়েছিল, সেটাকেই তারা দাঁড়ানোর জায়গা বানাল, আর সেখানে দাঁড়িয়ে তাঁকে ফিরিয়ে দিল, যিনি তাদের দাতার দিকে ডাকছিলেন। এখানে দেখা তাফসীরগুলোর মধ্যে কারণ নিয়ে এটাই একমাত্র ব্যাখ্যা।"
+          },
+          {
+            "en": "The Qur'an names the same movement elsewhere in plain words. At 96:6 and 96:7 it says: kalla inna al-insana la-yatgha, an ra'ahu istaghna, no, indeed man oversteps, because he sees himself as self-sufficient. The commentators do not cite those verses here; they are added only because the same root appears in them. Read together, they make a sober point. Plenty is a test, not a fault, and the same gift can leave one person grateful and another deaf. The line between the two runs through the heart, not through what a person owns.",
+            "bn": "কুরআন অন্য জায়গায় সোজা ভাষায় একই গতির কথা বলে। ৯৬:৬ ও ৯৬:৭ আয়াতে আছে: কাল্লা ইন্নাল ইনসানা লা-ইয়াতগা, আর রাআহুস তাগনা। না, মানুষ অবশ্যই সীমা ছাড়ায়, কারণ সে নিজেকে অভাবমুক্ত মনে করে। তাফসীরকারেরা এখানে সে আয়াত উদ্ধৃত করেননি। একই ধাতু সেখানে আছে বলেই শুধু তা পাশে রাখা হলো। দুটো একসঙ্গে পড়লে একটা গম্ভীর কথা সামনে আসে। প্রাচুর্য দোষ নয়, পরীক্ষা। একই নেয়ামত কাউকে শোকরগুজার বানায়, কাউকে বধির। দুইয়ের মধ্যে ফারাকটা মানুষের সম্পদে নয়, তার অন্তরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hearts Cast in One Mould",
+          "bn": "এক ছাঁচে গড়া অন্তর"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir and the Muyassar use the same phrase for why the words matched: tashabahat qulubuhum, their hearts resembled one another. The Muyassar adds wa a'maluhum bil-kufr wat-tughyan, and their deeds too, in disbelief and excess. Then both close the same way: so the later ones said what the earlier ones had said. Speech comes out of the heart. Where hearts have taken the same shape, the tongue finds the same words without being taught them, and two men who never met can sound like master and pupil.",
+            "bn": "কথাগুলো কেন মিলে গেল, তার জন্য ইবন কাসীর ও মুয়াসসার একই বাক্যাংশ ব্যবহার করেন: তাশাবাহাত কুলূবুহুম, তাদের অন্তরগুলো একে অপরের মতো হয়ে গিয়েছিল। মুয়াসসার যোগ করে: ওয়া আ'মালুহুম বিল কুফরি ওয়াত তুগইয়ান, কুফরি আর বাড়াবাড়িতে তাদের আমলও এক রকম। তারপর দুজনেই একইভাবে শেষ করেন: তাই পরের লোকেরা তা-ই বলেছে, যা আগের লোকেরা বলেছিল। কথা বেরোয় অন্তর থেকে। অন্তর যেখানে একই চেহারা নেয়, সেখানে কেউ না শেখালেও জিভ একই শব্দ খুঁজে পায়। আর যে দুজন কখনো দেখা করেনি, তাদের কথা শোনায় যেন ওস্তাদ আর শাগরেদের।"
+          },
+          {
+            "en": "As-Sa'di sets the two possibilities side by side. Were these sayings something they enjoined on one another, laqqana ba'duhum ba'dan, prompting one another with them, so that their agreement would be no surprise? Or were they a people of excess whose hearts and deeds were alike in disbelief, so that the sayings born of that excess came out alike as well? Wa hadha huwa al-waqi', he answers: this second is what actually happened. And he cites 2:118, where the Qur'an says the same thing in its own words.",
+            "bn": "সা'দী দুটি সম্ভাবনা পাশাপাশি রাখেন। এ কথাগুলো কি তারা একে অপরকে অসিয়ত করেছিল, লাক্কানা বা'দুহুম বা'দান, একে অপরের মুখে তুলে দিয়েছিল, যাতে তাদের মিল দেখে অবাক হওয়ার কিছু না থাকে? নাকি তারা এমন বাড়াবাড়ির জাতি, কুফরিতে যাদের অন্তর ও আমল একই রকম, তাই সেই বাড়াবাড়ি থেকে জন্ম নেওয়া কথাও এক রকম হয়েছে? তাঁর জবাব: ওয়া হাযা হুওয়াল ওয়াকি', দ্বিতীয়টাই বাস্তবে ঘটেছে। সাক্ষী হিসেবে তিনি আনেন ২:১১৮, যেখানে কুরআন নিজের ভাষায় একই কথা বলে।"
+          },
+          {
+            "en": "That verse reports those who do not know asking why Allah does not speak to them or send them a sign, and answers: kadhalika qala alladhina min qablihim mithla qawlihim, tashabahat qulubuhum. Thus spoke those before them, the like of their words; their hearts resemble each other. The phrase the commentators reach for here is the Qur'an's own. A near twin of this verse's ending stands at 52:32: or do their minds command them to this, or are they a transgressing people? It is pointed to here only, as one more place where the deniers' words are traced back to the excess within.",
+            "bn": "সে আয়াতে আছে, যারা কিছু জানে না তারা বলে, আল্লাহ কেন আমাদের সঙ্গে কথা বলেন না, বা কোনো নিদর্শন কেন আসে না। জবাবে আয়াত বলে: কাযালিকা কালাল্লাযীনা মিন কাবলিহিম মিসলা কাওলিহিম, তাশাবাহাত কুলূবুহুম। তাদের আগের লোকেরাও এমনই বলত, হুবহু তাদের মতো, তাদের অন্তরগুলো একই রকম। তাফসীরকারেরা এখানে যে বাক্যাংশ টেনে আনেন, তা কুরআনেরই। এ আয়াতের শেষাংশের প্রায় যমজ আছে ৫২:৩২ আয়াতে: তাদের বুদ্ধি কি তাদের এ কথা বলতে বলে, নাকি তারা সীমালঙ্ঘনকারী এক জাতি? এখানে শুধু তার দিকে ইঙ্গিত করা হলো, আরেকটি জায়গা হিসেবে, যেখানে অস্বীকারকারীদের কথার শিকড় খোঁজা হয়েছে ভেতরের বাড়াবাড়িতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Bequest Worth Passing On",
+          "bn": "যে অসিয়ত রেখে যাওয়ার মতো"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di does not stop with the deniers. Wa kadhalika al-mu'minun, he goes on: and so with the believers. When their hearts were alike in yielding to the truth, seeking it and striving for it, they hastened to believe in their messengers, to honour and revere them, and to speak to them in the way that befits them. On his reading, the likeness of hearts is not a feature of denial alone. It works in both directions. Hearts shaped by humility before the truth also find one another across the centuries, with no letter passed between them.",
+            "bn": "সা'দী অস্বীকারকারীদের কথা বলেই থামেন না। ওয়া কাযালিকাল মু'মিনূন, তিনি বলে চলেন: মু'মিনদের ব্যাপারও তেমনি। হকের সামনে মাথা নোয়ানো, হক খোঁজা আর তার জন্য চেষ্টা করায় যখন তাদের অন্তর একই রকম হলো, তখন তারা ছুটে গিয়ে নিজেদের রসূলদের উপর ঈমান আনল। তাঁদের সম্মান করল, শ্রদ্ধা করল, আর তাঁদের সঙ্গে কথা বলল তাঁদের মর্যাদার উপযোগী ভাষায়। তাঁর পাঠে অন্তরের মিল শুধু অস্বীকারের বৈশিষ্ট্য নয়, তা দুই দিকেই কাজ করে। সত্যের সামনে বিনয়ে গড়া অন্তরও শতাব্দী পেরিয়ে একে অপরকে খুঁজে পায়, মাঝখানে কোনো চিঠি চালাচালি ছাড়াই।"
+          },
+          {
+            "en": "The Qur'an uses this verse's very verb for the believers. At 103:3 it describes those who believe and do righteous deeds wa tawasaw bil-haqqi wa tawasaw bis-sabr, and who counsel one another to truth and counsel one another to patience. At 90:17 they counsel one another to patience and to compassion. The commentators do not cite these verses here; they are added because the word is the same. The deniers never needed to bequeath their refusal. The believers are described as bequeathing truth and patience on purpose, aloud, to one another.",
+            "bn": "এ আয়াতের ক্রিয়াটিই কুরআন মু'মিনদের বেলায় ব্যবহার করেছে। ১০৩:৩ আয়াতে আছে ঈমান আনা ও নেক আমল করা লোকেদের কথা, ওয়া তাওয়াসাও বিল হাক্কি ওয়া তাওয়াসাও বিস সাবর: যারা পরস্পরকে হকের উপদেশ দেয় আর সবরের উপদেশ দেয়। ৯০:১৭ আয়াতে তারা পরস্পরকে সবর ও দয়ার উপদেশ দেয়। তাফসীরকারেরা এখানে এ আয়াতগুলো আনেননি। শব্দটা একই বলেই এগুলো পাশে রাখা হলো। অস্বীকারকারীদের নিজেদের অস্বীকার অসিয়ত করে যেতে হয়নি। আর মু'মিনদের ছবি এমন, যারা জেনেবুঝে, মুখ খুলে, একে অপরকে হক আর সবরের অসিয়ত করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Pattern, Not a Label",
+          "bn": "ছক চেনায়, তকমা দেয় না"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: the peoples who called their messengers magicians and madmen, and the deniers of the Prophet's ﷺ own day. It licenses nothing against any living person or community. It traces a pattern of the heart; it does not hand anyone a label to fasten on someone today. No reader may name a neighbour, a group or a nation as the people who overstep on the strength of this verse. That judgement on those peoples was Allah's, and the verse reports it, not passes it on.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি তা-ই বর্ণনা করে, যা পাঠে আছে: যে জাতিগুলো তাদের রসূলদের যাদুকর আর পাগল বলেছিল, আর নবী ﷺ-এর নিজের যুগের অস্বীকারকারীরা। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। আয়াতটি অন্তরের একটা ছক চিনিয়ে দেয়। আজকের কারও গায়ে লাগানোর জন্য কোনো তকমা কারও হাতে তুলে দেয় না। এ আয়াতের জোরে কোনো পাঠক তার প্রতিবেশী, কোনো দল বা কোনো জাতিকে সীমালঙ্ঘনকারী জাতি বলে চিহ্নিত করতে পারেন না। সেসব জাতির ওপর রায় ছিল আল্লাহর। আয়াত তা জানিয়ে দেয়, অন্যের হাতে তুলে দেয় না।"
+          },
+          {
+            "en": "The useful question turns inward. If refusal needs no teacher, then neither does my own. The excess at-Tabari describes, not doing what is commanded and not stopping at what is forbidden, can grow in anyone, and ease can feed it, as the report from Ibn 'Abbas (RA) suggests. The remedy the Qur'an points to is the other kind of mutual counsel: a circle of people who urge each other to truth and patience. A reader who hears the old dismissive words rising in their own mouth has found something to bring to Allah, not to others.",
+            "bn": "কাজের প্রশ্নটা তাই ভেতরের দিকে ফেরে। অস্বীকারের যদি কোনো শিক্ষক না লাগে, তবে আমার অস্বীকারেরও লাগে না। তাবারী যে বাড়াবাড়ির কথা বলেন, হুকুম না মানা আর নিষেধে না থামা, তা যে কারও মধ্যে গজাতে পারে। আর ইবন আব্বাস (রাঃ)-এর বক্তব্যে যেমন ইঙ্গিত আছে, স্বচ্ছলতা তাকে খোরাক জোগাতে পারে। কুরআন যে প্রতিকারের দিকে দেখায়, তা অন্য রকম পারস্পরিক উপদেশ: এমন কিছু মানুষের সঙ্গ, যারা একে অপরকে হক আর সবরের তাগিদ দেয়। কোনো পাঠক যদি নিজের মুখেই সেই পুরোনো তাচ্ছিল্যের কথা উঠে আসতে শোনেন, তবে তিনি এমন কিছু পেয়েছেন, যা নিয়ে যেতে হবে আল্লাহর কাছে, অন্যের কাছে নয়।"
+          }
+        ]
+      }
+    ]
+  },
   "51:55-56": {
     "sections": [
       {

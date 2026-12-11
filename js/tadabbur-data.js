@@ -54549,6 +54549,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Before you push away something true, ask whether your objection is a real reason or only cover for a decision you had already made.",
     "lessonBn": "কোনো সত্যকে ঠেলে সরানোর আগে নিজেকে জিজ্ঞেস করুন, আপনার আপত্তি কি সত্যিকারের কারণ, নাকি আগেই নিয়ে ফেলা সিদ্ধান্ত ঢাকার পর্দা।"
+  },
+  "51:53": {
+    "reflectionEn": "Every messenger heard the same two words, a magician or a madman, from peoples who never met. So the verse asks: did they bequeath it to one another, like a will passed down? And it answers at once: no, they are a people who overstep. No one had to teach the words. The same excess in the heart produced them again in every age. That is the unsettling part. A habit of refusing the truth needs no teacher; it grows wherever a heart steps past its bounds, and plenty can feed it. The same verb is used elsewhere of believers who counsel one another to truth and patience. What am I passing on, and what is passing itself on through me?",
+    "reflectionBn": "প্রত্যেক রসূল একই দুটি কথা শুনেছেন: যাদুকর, নয়তো পাগল। যারা বলেছে, তারা কেউ কাউকে কোনোদিন দেখেনি। তাই আয়াতটি প্রশ্ন করে: তারা কি এ কথা একে অপরকে অসিয়ত করে গেছে, উত্তরাধিকারের মতো? আর সঙ্গে সঙ্গেই জবাব দেয়: না, বরং তারা সীমা ছাড়িয়ে যাওয়া এক জাতি। কথাগুলো কাউকে শেখাতে হয়নি। অন্তরের একই বাড়াবাড়ি প্রতিটি যুগে সেগুলো নতুন করে জন্ম দিয়েছে। অস্বস্তির জায়গাটা এখানেই। সত্যকে ফিরিয়ে দেওয়ার অভ্যাসের কোনো শিক্ষক লাগে না। যে অন্তর নিজের সীমা ডিঙায়, সেখানেই তা গজায়, আর প্রাচুর্য তাকে খোরাক জোগাতে পারে। কুরআনের অন্য জায়গায় এই একই ক্রিয়া এসেছে মু’মিনদের বেলায়, যারা পরস্পরকে হক ও সবরের উপদেশ দেয়। আমি কী রেখে যাচ্ছি? আর আমার ভেতর দিয়ে নিঃশব্দে কী ছড়িয়ে যাচ্ছে?",
+    "pointsEn": [
+      "When I brush aside something true, did I weigh it first, or was the dismissal already in me before I heard it?",
+      "Which attitude towards reminders have I picked up from the people around me without ever choosing it?",
+      "Where has ease or plenty made me less willing to hear correction?",
+      "Whom do I counsel towards truth and patience, and whom have I allowed to counsel me?",
+      "Do I read this verse as a description of other people, or as a check on my own heart?"
+    ],
+    "pointsBn": [
+      "কোনো সত্য কথা যখন উড়িয়ে দিই, আগে কি তা ওজন করে দেখি? নাকি শোনার আগেই অস্বীকারটা আমার ভেতরে তৈরি হয়ে ছিল?",
+      "নসিহতের প্রতি কোন মনোভাব আমি আশপাশের মানুষের কাছ থেকে তুলে নিয়েছি, নিজে কখনো বেছে না নিয়েই?",
+      "স্বচ্ছলতা বা প্রাচুর্য কোথায় আমাকে শুধরে দেওয়ার কথা শুনতে কম রাজি করে তুলেছে?",
+      "আমি কাকে হক ও সবরের উপদেশ দিই? আর কাকে আমাকে উপদেশ দেওয়ার সুযোগ দিয়েছি?",
+      "এ আয়াত কি আমি অন্যদের বিবরণ হিসেবে পড়ি, নাকি নিজের অন্তর যাচাইয়ের মাপকাঠি হিসেবে?"
+    ],
+    "lessonEn": "Watch for the excess in your own heart that makes the truth sound like an insult, and pass on counsel towards truth and patience instead.",
+    "lessonBn": "নিজের অন্তরের সেই বাড়াবাড়ির দিকে নজর রাখুন, যা সত্যকে অপমানের মতো শোনায়, আর তার বদলে পরস্পরকে হক ও সবরের উপদেশ দিয়ে যান।"
   }
 };
 
