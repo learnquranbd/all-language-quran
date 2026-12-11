@@ -56483,6 +56483,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "A people who trusted their strength fell like hollow trunks. Lean on your Lord rather than on your strength, and read this scene as a warning to yourself, not a verdict on anyone.",
     "lessonBn": "যারা নিজেদের শক্তির উপর ভরসা করেছিল, তারা ফাঁপা কাণ্ডের মতো লুটিয়ে পড়েছিল। শক্তির উপর নয়, রবের উপর ভরসা রাখুন, আর এ দৃশ্যকে কারও বিরুদ্ধে রায় নয়, নিজের জন্য সতর্কবাণী হিসেবে পড়ুন।"
+  },
+  "68:51": {
+    "reflectionEn": "The surah closes on a look. People who rejected the message heard the Qur'an recited and stared at the Prophet ﷺ so hard that their eyes almost knocked him off his feet, and their tongues added the old charge: he is mad. Some read that look as the evil eye, others as plain hatred. Either way, the verse says almost, and no further. He went on reciting, and the very next verse names what they were glaring at: a reminder for all the worlds. Nothing here lets me suspect a neighbour's glance. It asks me other questions. When the truth is read out and it unsettles me, where do my eyes go? And when hard looks fall on me for doing right, do I lower my voice or keep going?",
+    "reflectionBn": "সূরাটা শেষ হচ্ছে একটা চাহনির ছবি দিয়ে। যারা দাওয়াত প্রত্যাখ্যান করেছিল, কুরআন তিলাওয়াত শুনে তারা নবী ﷺ-এর দিকে এমনভাবে তাকাত, যেন চোখ দিয়েই তাঁকে আছড়ে ফেলবে। সঙ্গে মুখে সেই পুরনো অপবাদ: লোকটা পাগল। কেউ এ চাহনিকে বদনজর বলে বুঝেছেন, কেউ বুঝেছেন খাঁটি বিদ্বেষ। যেভাবেই বুঝি, আয়াত বলছে ‘প্রায়’, এর বেশি নয়। তিনি তিলাওয়াত থামাননি। ঠিক পরের আয়াতই বলে দেয়, যে জিনিসের দিকে তারা কটমট করে তাকাচ্ছিল তা বিশ্বজগতের জন্য উপদেশ। প্রতিবেশীর চাহনিকে সন্দেহ করার কোনো সুযোগ এখানে নেই। আয়াতটা বরং আমাকে অন্য প্রশ্ন করে। সত্য কথা পড়ে শোনানো হলে আর তা আমাকে অস্থির করলে, আমার চোখ তখন কোথায় যায়? আর ভালো কাজের জন্য যখন কড়া চাহনি আমার দিকে আসে, আমি কি গলা নামিয়ে ফেলি, নাকি এগিয়ে যাই?",
+    "pointsEn": [
+      "When a verse I would rather not hear is recited, is my first reaction to listen, or to look for something wrong with the one reciting it?",
+      "Have I ever dismissed a sincere person with a label, so that I would not have to deal with what they said?",
+      "Whose hostile look or hard word has made me quieter about something true that I should have kept saying?",
+      "When I admire something in another person, do I ask Allah to bless it for them, or does the admiration turn sour?",
+      "Do I trust that Allah's protection reaches further than any look or envy, or do I live in suspicion of the people around me?"
+    ],
+    "pointsBn": [
+      "যে আয়াত শুনতে আমার মন চায় না, তা তিলাওয়াত হলে আমি কি আগে মন দিয়ে শুনি, নাকি যে পড়ছে তার খুঁত খুঁজতে বসি?",
+      "কোনো আন্তরিক মানুষের কথার মুখোমুখি যাতে হতে না হয়, সেজন্য কি কখনো তার গায়ে একটা তকমা সেঁটে দিয়ে তাকে বাতিল করেছি?",
+      "কার রাগী চাহনি বা কড়া কথার ভয়ে এমন কোনো সত্য নিয়ে আমি চুপ হয়ে গেছি, যা আমার বলে যাওয়া উচিত ছিল?",
+      "অন্যের কোনো কিছু ভালো লাগলে আমি কি তার জন্য আল্লাহর কাছে বরকত চাই, নাকি সেই ভালো লাগা ভেতরে ভেতরে তিক্ত হয়ে যায়?",
+      "আমি কি ভরসা রাখি যে আল্লাহর হেফাজত যেকোনো চাহনি বা হিংসার চেয়ে বড়, নাকি চারপাশের মানুষকে সন্দেহ করেই দিন কাটাই?"
+    ],
+    "lessonEn": "Hard looks and labels may come at you for carrying the truth; keep to it, trust Allah's protection, and never turn this verse into suspicion of others.",
+    "lessonBn": "সত্য বহন করার কারণে কড়া চাহনি আর অপবাদ আপনার দিকে আসতে পারে। সত্যে অটল থাকুন, আল্লাহর হেফাজতে ভরসা রাখুন, আর এ আয়াতকে কখনো অন্যকে সন্দেহ করার ছুতো বানাবেন না।"
   }
 };
 

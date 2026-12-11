@@ -3230,5 +3230,153 @@ Object.assign(TADABBUR_ARTICLES, {
         ]
       }
     ]
+  },
+  "68:51": {
+    "sections": [
+      {
+        "h": {
+          "en": "Almost, and No Further",
+          "bn": "প্রায়, এর বেশি নয়"
+        },
+        "p": [
+          {
+            "en": "Wa-in yakadu alladhina kafaru la-yuzliqunaka bi-absarihim: and those who disbelieve almost make you slip with their eyes. The surah has just told the Prophet ﷺ to be patient for his Lord's decision and not to be like the companion of the fish (68:48 and 68:49). Now it shows him what that patience will meet: eyes fixed on him so hard that they nearly throw him down when they hear the Reminder, and one sentence said against him, innahu la-majnun, he is surely mad.",
+            "bn": "ওয়া ইন ইয়াকাদুল্লাযীনা কাফারূ লাইউযলিকূনাকা বিআবসারিহিম: যারা কুফরি করেছে, তারা যেন চোখ দিয়েই তোমাকে পিছলে ফেলে দেবে। ঠিক আগে সূরাটি নবী ﷺ-কে বলেছে রবের ফয়সালার জন্য ধৈর্য ধরতে, মাছওয়ালার মতো না হতে (৬৮:৪৮ ও ৬৮:৪৯)। এবার দেখানো হচ্ছে, সেই ধৈর্যকে কীসের মুখোমুখি হতে হবে। কুরআন শুনলেই তারা তাঁর দিকে এমন দৃষ্টিতে তাকায়, যেন তাঁকে মাটিতে ফেলে দেবে। আর মুখে একটাই কথা: ইন্নাহু লামাজনূন, সে অবশ্যই পাগল।"
+          },
+          {
+            "en": "Two small words carry the grammar. Al-Qurtubi says the in at the start is lightened from inna, so the clause is not a condition but an assertion: they really do almost. Al-Baghawi adds that the lam on la-yuzliqunaka enters because of that in, and that the sense is wa-yakadu, and they almost. Yakadu is the verb of nearness; it brings the act close and stops there. At-Tabari reads lamma sami'u adh-dhikr as when they heard the Book of Allah being recited, so the look falls on a man reciting.",
+            "bn": "ব্যাকরণের ভার বইছে দুটি ছোট শব্দ। কুরতুবী বলেন, শুরুর ‘ইন’ আসলে ‘ইন্না’-র হালকা রূপ। তাই বাক্যটা শর্ত নয়, জোর দিয়ে বলা কথা: তারা সত্যিই প্রায় তা করে ফেলে। বাগাভী যোগ করেন, লাইউযলিকূনাকা শব্দের ‘লাম’ এসেছে ওই ‘ইন’-এর কারণে, আর অর্থ দাঁড়ায় ওয়া ইয়াকাদু, তারা প্রায়। ইয়াকাদু নৈকট্যের ক্রিয়া। কাজটাকে কাছাকাছি এনে সেখানেই থেমে যায়। তাবারী লাম্মা সামিউয যিকর-এর ব্যাখ্যা দেন: যখন তারা আল্লাহর কিতাব তিলাওয়াত হতে শুনল। চাহনিটা তাই পড়ে তিলাওয়াতরত একজন মানুষের উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Eyes That Go Through Like Arrows",
+          "bn": "তীরের মতো ভেদ করা চাহনি"
+        },
+        "p": [
+          {
+            "en": "At-Tabari gives his own explanation first: they almost pierce you with their eyes from the intensity of their enmity for you, and dislodge you and throw you down when they look at you, in rage at you. From Ibn 'Abbas he brings yunfidhunaka bi-absarihim, they pierce you through with their eyes, and in one chain Ibn 'Abbas explains the image with a word used of arrows: it is said of an arrow, zahaqa or zalaqa, when it goes through. Al-Qurtubi relays the same and says it is Mujahid's view too.",
+            "bn": "তাবারী প্রথমে নিজের ব্যাখ্যা দেন: তোমার প্রতি তীব্র শত্রুতার কারণে তারা চোখ দিয়ে তোমাকে প্রায় এফোঁড়-ওফোঁড় করে ফেলে। তোমার দিকে তাকিয়ে রাগে তোমাকে জায়গা থেকে সরিয়ে ছুড়ে ফেলতে চায়। ইবন আব্বাস (রাঃ) থেকে তিনি আনেন ইউনফিযূনাকা বিআবসারিহিম, চোখ দিয়ে তোমাকে ভেদ করে ফেলে। এক সনদে ইবন আব্বাস (রাঃ) ছবিটা বোঝান তীরের একটি শব্দ দিয়ে। তীর লক্ষ্য ভেদ করে বেরিয়ে গেলে আরবরা বলে যাহাকাস সাহম, বা যালাকা। কুরতুবীও কথাটা এনেছেন এবং বলেছেন, এটি মুজাহিদেরও মত।"
+          },
+          {
+            "en": "Qatada, in one of at-Tabari's chains, gives la-yuzhiqunaka; in another, that they pierce you with their eyes out of enmity to the Book of Allah and to the remembrance of Allah. That second gloss ties the look to what he brought, not only to his person. Ad-Dahhak says they pierce you with their eyes out of enmity and hatred. In the same report as Qatada's first gloss, at-Tabari adds al-Kalbi's la-yasra'unaka, they throw you to the ground.",
+            "bn": "তাবারীর একটি সনদে কাতাদা বলেন লাইউযহিকূনাকা। আরেক সনদে বলেন, আল্লাহর কিতাব আর আল্লাহর জিকিরের প্রতি শত্রুতা থেকে তারা চোখ দিয়ে তোমাকে বিঁধে ফেলে। এই দ্বিতীয় ব্যাখ্যা চাহনিটাকে কেবল তাঁর ব্যক্তির সঙ্গে নয়, তাঁর আনা বাণীর সঙ্গেও জুড়ে দেয়। দাহহাক বলেন, শত্রুতা আর বিদ্বেষ থেকে তারা চোখ দিয়ে তোমাকে বিঁধে ফেলে। কাতাদার প্রথম ব্যাখ্যার বর্ণনাতেই তাবারী কালবীর কথাও এনেছেন: লাইয়াসরাঊনাকা, তোমাকে মাটিতে আছড়ে ফেলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Verb, a Dozen Glosses",
+          "bn": "এক ক্রিয়া, ডজনখানেক ব্যাখ্যা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi gathers the widest list. Al-Kalbi says they throw you down; from al-Kalbi again, and from as-Suddi and Sa'id ibn Jubayr, they turn you from what you are doing in conveying the message. Al-'Awfi says they shoot at you; Mu'arrij, they remove you; an-Nadr ibn Shumayl and al-Akhfash, they lure you into trial. Ibn Zayd says they touch you, Ja'far as-Sadiq that they devour you, and al-Hasan and Ibn Kaysan that they kill you, as people say: he felled me with his glance.",
+            "bn": "সবচেয়ে লম্বা তালিকা দেন কুরতুবী। কালবী বলেন, তোমাকে আছড়ে ফেলে। কালবী থেকেই আরেক বর্ণনায়, সঙ্গে সুদ্দী ও সাঈদ ইবন জুবাইর: রিসালাত পৌঁছানোর যে কাজে তুমি আছ, তা থেকে তোমাকে ফিরিয়ে দিতে চায়। আওফী বলেন, তোমার দিকে ছুড়ে মারে। মুআররিজ বলেন, তোমাকে সরিয়ে দেয়। নাদর ইবন শুমাইল ও আখফাশ বলেন, তোমাকে ফিতনায় ফেলে। ইবন যায়দ বলেন, তোমাকে ছুঁয়ে দেয়। জাফর সাদিক বলেন, তোমাকে গিলে খায়। হাসান ও ইবন কায়সান বলেন, তোমাকে মেরে ফেলে, যেমন লোকে বলে: চাহনি দিয়েই আমাকে ধরাশায়ী করল।"
+          },
+          {
+            "en": "He then shows why such different words can stand together. Zalaqahu and azlaqahu, he says, mean to move someone aside and put him at a distance, and the root is also used of shaving the head. The core of the word is removal, and for the Prophet ﷺ that could only mean his destruction and death. Al-Harawi, as al-Qurtubi relays him, reads it: they would strike you with their eyes and remove you from the station in which Allah placed you, out of enmity for you.",
+            "bn": "এত ভিন্ন ভিন্ন শব্দ কীভাবে একসঙ্গে খাটে, কুরতুবী তা-ও দেখান। যালাকাহু আর আযলাকাহু মানে কাউকে একপাশে সরিয়ে দূরে ঠেলে দেওয়া। মাথা কামানো বোঝাতেও এ ধাতু চলে। শব্দটার মূলে তাই আছে সরিয়ে দেওয়া। নবী ﷺ-এর বেলায় তার অর্থ একটাই হতে পারত: তাঁর ধ্বংস ও মৃত্যু। কুরতুবী হারাভীর ব্যাখ্যাও আনেন। শত্রুতা থেকে তারা চোখ দিয়ে তোমাকে আঘাত করে সেই জায়গা থেকে সরিয়ে দিতে চায়, যেখানে আল্লাহ তোমাকে দাঁড় করিয়েছেন।"
+          },
+          {
+            "en": "The other sources overlap without matching. Al-Baghawi has as-Suddi say they strike you with their eyes, and gives an-Nadr ibn Shumayl the gloss ya'inunaka, they strike you with the eye, where al-Qurtubi gave him they lure you into trial. Ma'arif al-Qur'an, citing Raghib, takes izlaq as tripping someone up or making him fall. At-Tabari, al-Qurtubi and al-Baghawi record that Madinah read la-yazliqunaka and the rest la-yuzliqunaka, two dialects with one meaning. Al-Qurtubi calls la-yuzhiqunaka, from Ibn Mas'ud and others, a reading by way of explanation.",
+            "bn": "অন্য সূত্রগুলো কিছুটা মেলে, পুরোটা মেলে না। বাগাভীতে সুদ্দী বলেন, চোখ দিয়ে তোমাকে আঘাত করে। নাদর ইবন শুমাইলের নামে বাগাভী দেন ইউইনূনাকা, তোমাকে নজর লাগায়; অথচ কুরতুবী তাঁর নামে দিয়েছেন ফিতনায় ফেলার অর্থ। মাআরিফুল কুরআন রাগিবের বরাতে ইযলাক মানে ধরে পা হড়কে দেওয়া বা ফেলে দেওয়া। তাবারী, কুরতুবী ও বাগাভী জানান, মদীনার কারীরা পড়েছেন লাইয়াযলিকূনাকা, বাকিরা লাইউযলিকূনাকা। দুটোই একই অর্থের দুই উপভাষা। ইবন মাসঊদ (রাঃ) প্রমুখের লাইউযহিকূনাকা পাঠকে কুরতুবী বলেন ব্যাখ্যামূলক পাঠ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Envy's Eye or Hatred's Glare",
+          "bn": "বদনজর, নাকি বিদ্বেষের চাহনি"
+        },
+        "p": [
+          {
+            "en": "Behind the glosses lies a real disagreement over what kind of look this was. One side reads it as the evil eye. Ibn Kathir, after Ibn 'Abbas and Mujahid, explains la-yuzliqunaka as they strike you with their eyes, meaning they envy you out of their hatred for you, were it not for Allah's shielding and protection of you. He adds that the verse is evidence that the eye's striking and its effect are real, by the command of Allah. Al-Muyassar and as-Sa'di also read it as the eye.",
+            "bn": "এসব ব্যাখ্যার পেছনে আছে সত্যিকারের এক মতভেদ: চাহনিটা কী ধরনের ছিল? একটা পক্ষ বলেন, এটা বদনজর। ইবন কাসীর ইবন আব্বাস (রাঃ) ও মুজাহিদের বরাতে লাইউযলিকূনাকা-র অর্থ করেন: চোখ দিয়ে তোমাকে নজর লাগায়। মানে, তোমার প্রতি বিদ্বেষ থেকে তারা তোমাকে হিংসা করে, আর আল্লাহ তোমাকে আগলে না রাখলে তা লেগেই যেত। তিনি যোগ করেন, এ আয়াত প্রমাণ করে যে আল্লাহর হুকুমে বদনজরের আঘাত ও প্রভাব সত্য। মুয়াসসার ও সা'দীও একে বদনজর হিসেবেই পড়েন।"
+          },
+          {
+            "en": "The other side comes through al-Baghawi. Ibn Qutayba says the verse does not mean they strike you with their eyes as one with the eye strikes what pleases him; it means that when you recite the Qur'an they look at you so hard, with enmity and hatred, that the look almost brings you down. Az-Zajjaj says the same and cites the Arab saying: he looked at me in a way that nearly felled me, nearly ate me. The case made for this reading is that the look is joined to hearing the Reminder, which they bitterly hated.",
+            "bn": "অন্য মতটা আসে বাগাভীর মাধ্যমে। ইবন কুতাইবা বলেন, এর মানে এই নয় যে বদনজরওয়ালা যেমন পছন্দের জিনিসে নজর লাগায়, তারা তেমনি তোমাকে নজর লাগায়। মানে হলো, তুমি কুরআন পড়লে তারা শত্রুতা আর বিদ্বেষ নিয়ে এমন কড়া চোখে তাকায় যে সে চাহনি তোমাকে প্রায় ফেলে দেয়। যাজ্জাজও একই কথা বলেন, আর আরবদের প্রচলিত কথা টানেন: এমনভাবে তাকাল, যেন আমাকে আছড়ে ফেলবে, যেন গিলে খাবে। এ মতের পক্ষে যুক্তি হলো, চাহনিটা জোড়া হয়েছে কুরআন শোনার সঙ্গে, আর কুরআন শোনা তারা ভীষণ অপছন্দ করত।"
+          },
+          {
+            "en": "Al-Qurtubi sets the two sides against each other. He relays al-Qushayri's objection: the eye strikes with admiration and approval, not with loathing and hatred. Al-Qurtubi answers that the words of the commentators and linguists support his reading, that their aim in looking at him was to kill him, and that loathing a thing does not stop it being struck by the eye out of enmity. The meaning that gathers it all, he says, is that they strike you with the eye. At-Tabari gave both: piercing with enmity as his own view, and the eye under it is said.",
+            "bn": "কুরতুবী দুই পক্ষকে মুখোমুখি দাঁড় করান। তিনি কুশাইরীর আপত্তি তুলে ধরেন: বদনজর লাগে মুগ্ধতা আর ভালো লাগা থেকে, ঘৃণা আর বিদ্বেষ থেকে নয়। কুরতুবীর জবাব, মুফাসসির ও ভাষাবিদদের কথা তাঁর ব্যাখ্যার পক্ষে। তাদের তাকানোর উদ্দেশ্য ছিল তাঁকে মেরে ফেলা, আর কোনো কিছু অপছন্দ করলেও শত্রুতাবশে তাতে নজর লাগতে পারে। তাঁর মতে সব কথার সারকথা: তারা তোমাকে নজর লাগায়। তাবারী দুটোই দিয়েছেন। শত্রুতায় বিঁধে ফেলা তাঁর নিজের মত, আর ‘বলা হয়েছে’ বলে এনেছেন বদনজরের কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Stories Told of the Occasion",
+          "bn": "উপলক্ষ নিয়ে যত কাহিনি"
+        },
+        "p": [
+          {
+            "en": "Several commentators tell stories about the occasion, and none of them gives a chain it confirms. Al-Baghawi and al-Qurtubi say the disbelievers wanted to strike the Prophet ﷺ with the eye, and a group of Quraysh looked at him and said: we have never seen his like, nor the like of his proofs. Both add, under it is said, that the eye was known among Banu Asad, so that a fat camel or cow would pass one of them and collapse soon after. At-Tabari's it is said carries a similar report of Quraysh.",
+            "bn": "কয়েকজন মুফাসসির উপলক্ষ নিয়ে কাহিনি বলেছেন, তবে কোনোটার সনদই তাঁরা প্রমাণিত বলে দেখাননি। বাগাভী ও কুরতুবী বলেন, কাফিররা নবী ﷺ-কে বদনজরে ঘায়েল করতে চেয়েছিল। কুরাইশের একদল তাঁর দিকে তাকিয়ে বলেছিল: এমন মানুষ আমরা আর দেখিনি, তাঁর মতো যুক্তিও না। দুজনেই ‘বলা হয়’ বলে যোগ করেন, বনু আসাদে বদনজরের খ্যাতি ছিল। মোটাতাজা উট বা গাভি তাদের একজনের সামনে দিয়ে গেলে অল্পক্ষণ পরই লুটিয়ে পড়ত। তাবারীও ‘বলা হয়েছে’ বলে কুরাইশ সম্পর্কে এমনই এক বর্ণনা আনেন।"
+          },
+          {
+            "en": "Both also relay from al-Kalbi the story of an Arab who would go without food for a few days and then praise the camels passing his tent, after which some of them fell. The disbelievers asked him to do the same to the Prophet ﷺ, and, the report says, Allah protected His Prophet. Al-Qurtubi gives a line of verse the man is said to have recited and notes that al-Mawardi tells something similar; Ma'arif retells it through al-Baghawi. These are reports of the occasion, and nothing here is built on them.",
+            "bn": "কালবী থেকেও দুজনে এক আরবের কাহিনি আনেন। লোকটা কয়েক দিন না খেয়ে থাকত, তারপর তাঁবুর পাশ দিয়ে যাওয়া উটের প্রশংসা করত, আর অল্প পরেই কয়েকটা উট মরে পড়ে যেত। কাফিররা তাকে নবী ﷺ-এর উপর একই কাজ করতে বলে। বর্ণনা বলছে, আল্লাহ তাঁর নবীকে রক্ষা করেন। কুরতুবী লোকটার আবৃত্তি করা বলে কথিত এক পঙক্তিও দেন, আর জানান মাওয়ারদীও এমন বর্ণনা দিয়েছেন। মাআরিফুল কুরআন বাগাভীর সূত্রে কাহিনিটা আবার বলে। এগুলো উপলক্ষের বর্ণনা মাত্র। এখানে এগুলোর উপর কিছুই দাঁড় করানো হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Refuge in the Perfect Words",
+          "bn": "পূর্ণাঙ্গ বাণীর আশ্রয়"
+        },
+        "p": [
+          {
+            "en": "No tafsir fetched for this verse attaches a sound hadith to it. Ibn Kathir instead gathers general narrations on the eye from many routes, to support his point that its effect is real by Allah's command. The best known, al-'aynu haqq, and the story of Sahl ibn Hunayf and 'Amir ibn Rabi'ah (RA) are discussed at 12:67 and not retold here. Some in his list are only mentioned: a report from Abu Sa'id on the Mu'awwidhatan and the eye, which at-Tirmidhi grades hasan gharib, and others Ibn Kathir himself calls gharib.",
+            "bn": "এ আয়াতের জন্য আনা কোনো তাফসীরই কোনো সহীহ হাদীসকে আয়াতটির সঙ্গে যুক্ত করেনি। ইবন কাসীর বরং বদনজর নিয়ে নানা সূত্রের সাধারণ হাদীস জড়ো করেছেন, তাঁর এ কথার পক্ষে যে আল্লাহর হুকুমে বদনজরের প্রভাব সত্য। সবচেয়ে পরিচিত হাদীস আল-আইনু হাক্ক, আর সাহল ইবন হুনাইফ ও আমির ইবন রাবীআ (রাঃ)-এর ঘটনা ১২:৬৭ আয়াতের আলোচনায় এসেছে, এখানে আবার বলা হলো না। তাঁর তালিকার কিছু বর্ণনা শুধু উল্লেখযোগ্য: মুআওয়িযাতাইন ও বদনজর নিয়ে আবূ সাঈদ (রাঃ)-এর এক বর্ণনা, যাকে তিরমিযী বলেছেন হাসান গারীব, আর কয়েকটি, যেগুলোকে ইবন কাসীর নিজেই গারীব বলেছেন।"
+          },
+          {
+            "en": "Al-Bukhari records from Ibn 'Abbas (RA): “The Prophet (ﷺ) used to seek Refuge with Allah for Al-Hasan and Al-Husain and say: \"Your forefather (i.e. Abraham) used to seek Refuge with Allah for Ishmael and Isaac by reciting the following: 'O Allah! I seek Refuge with Your Perfect Words from every devil and from poisonous pests and from every evil, harmful, envious eye.' \"” (Bukhari 3371). Ibn Kathir gives it through another route and says al-Bukhari and the compilers of the Sunan recorded it. Like the rest, it is general and not attached to this verse.",
+            "bn": "বুখারী ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, নবী ﷺ হাসান ও হুসাইনের জন্য আশ্রয় চাইতেন আর বলতেন: ‘তোমাদের পিতা এ কথাগুলো দিয়ে ইসমাঈল ও ইসহাকের জন্য আশ্রয় চাইতেন: আমি আল্লাহর পূর্ণাঙ্গ বাণীসমূহের আশ্রয় চাই প্রত্যেক শয়তান ও বিষাক্ত প্রাণী থেকে, আর প্রত্যেক অনিষ্টকর চোখ থেকে।’ (আমাদের অনুবাদ) (বুখারী ৩৩৭১)। ইবন কাসীর অন্য এক সূত্রে হাদীসটি এনে বলেন, বুখারী ও সুনান সংকলকেরা এটি বর্ণনা করেছেন। বাকিগুলোর মতো এটিও সাধারণ হাদীস, এ আয়াতের সঙ্গে যুক্ত নয়।"
+          },
+          {
+            "en": "Muslim records the words Jibril used when the Prophet ﷺ was unwell: “Abu Sa'id reported that Gabriel came to Allah's Messenger (ﷺ) and said: Muhammad, have you fallen ill? Thereupon he said: Yes. He (Gabriel) said: \"In the name of Allah I exorcise you from everything and safeguard you from every evil that may harm you and from the eye of a jealous one. Allah would cure you and I invoke the name of Allah for you.\"” (Muslim 2186). Both narrations meet the eye with the name of Allah, not with suspicion of anyone.",
+            "bn": "নবী ﷺ অসুস্থ হলে জিবরীল (আঃ) যে কথাগুলো বলেছিলেন, মুসলিম তা বর্ণনা করেন আবূ সাঈদ (রাঃ) থেকে। জিবরীল এসে বললেন, ‘হে মুহাম্মাদ, আপনি কি অসুস্থ?’ তিনি বললেন, ‘হ্যাঁ।’ জিবরীল বললেন: ‘আল্লাহর নামে আপনাকে ঝাড়ফুঁক করছি, যা কিছু আপনাকে কষ্ট দেয় তার সব থেকে, প্রত্যেক প্রাণের অনিষ্ট বা হিংসুকের চোখ থেকে। আল্লাহ আপনাকে আরোগ্য দিন। আল্লাহর নামে আপনাকে ঝাড়ফুঁক করছি।’ (আমাদের অনুবাদ) (মুসলিম ২১৮৬)। দুটি হাদীসই একই পথে বদনজরের মোকাবিলা করে, আল্লাহর নাম দিয়ে, কাউকে সন্দেহ করে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mad, Said Over the Reminder",
+          "bn": "কুরআন শুনে ‘পাগল’ বলা"
+        },
+        "p": [
+          {
+            "en": "Wa yaquluna innahu la-majnun: and they say, he is surely mad. At-Tabari spells out the charge: these idolaters say Muhammad is mad, and that what he has brought them is the raving he raves in his madness. Al-Baghawi ties the word to the same moment as the look: they attribute madness to him when they hear him recite the Qur'an. Ibn Kathir joins the two halves of the verse: they look down on him with their eyes and hurt him with their tongues, calling him mad because he came with the Qur'an.",
+            "bn": "ওয়া ইয়াকূলূনা ইন্নাহু লামাজনূন: আর তারা বলে, সে অবশ্যই পাগল। তাবারী অভিযোগটা খুলে বলেন: এই মুশরিকরা বলে মুহাম্মাদ পাগল, আর তিনি যা নিয়ে এসেছেন তা পাগলামির ঘোরে বকা প্রলাপ। বাগাভী শব্দটাকে চাহনির সেই মুহূর্তের সঙ্গেই জোড়েন: তাঁকে কুরআন পড়তে শুনলে তারা তাঁকে পাগল বলত। ইবন কাসীর আয়াতের দুই অংশ মিলিয়ে দেন। চোখ দিয়ে তারা তাঁকে তুচ্ছ করে, জিভ দিয়ে কষ্ট দেয়, আর কুরআন নিয়ে আসার কারণেই তাঁকে পাগল বলে।"
+          },
+          {
+            "en": "As-Sa'di separates two kinds of harm. Striking him with their eyes, out of envy, rage and fury, was the furthest they could reach in harm by deed, and Allah was his guardian and helper. Harm by word they gave freely, saying whatever their hearts suggested: now madman, now sorcerer, now poet. The charge of madness is answered at the surah's opening, in 68:2 and 68:6, and Ma'arif al-Qur'an notes that the surah rebuts it again, in a different style, at its close in 68:52.",
+            "bn": "সা'দী দুই রকম কষ্টকে আলাদা করেন। হিংসা, রাগ আর ক্ষোভ থেকে চোখ দিয়ে তাঁকে ঘায়েল করতে চাওয়াই ছিল কাজের মাধ্যমে কষ্ট দেওয়ার শেষ সীমা, এর বেশি তারা পারেনি। আর আল্লাহ ছিলেন তাঁর হেফাজতকারী ও সাহায্যকারী। মুখের কষ্ট তারা দিয়েছে অবাধে, মনে যা আসত তা-ই বলত: কখনো পাগল, কখনো জাদুকর, কখনো কবি। পাগল অপবাদের জবাব সূরার শুরুতেই আছে, ৬৮:২ ও ৬৮:৬ আয়াতে। মাআরিফুল কুরআন বলে, সূরার শেষে ৬৮:৫২ আয়াতে ভিন্ন ভঙ্গিতে আবার তা খণ্ডন করা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kept Safe Under the Glare",
+          "bn": "কড়া চাহনির নিচেও নিরাপদ"
+        },
+        "p": [
+          {
+            "en": "At bottom the verse is about protection. Al-Muyassar builds the condition into its gloss: they would strike you with the eye, out of hatred for you, but for Allah's shielding and protection of you. Ibn Kathir says the same, and as-Sa'di opens by saying that Allah gave him the good outcome, for the outcome belongs to the God-fearing, and his enemies got nothing from him but what grieved them. The verse that began with almost ends, in each of their readings, with a Prophet kept safe.",
+            "bn": "মূলত আয়াতটা হেফাজতের কথা বলে। মুয়াসসার ব্যাখ্যার ভেতরেই শর্তটা জুড়ে দেয়: বিদ্বেষের কারণে তারা তোমাকে নজর লাগিয়েই দিত, যদি না আল্লাহ তোমাকে আগলে রাখতেন। ইবন কাসীরও একই কথা বলেন। সা'দী শুরুই করেন এভাবে: আল্লাহ তাঁকে শুভ পরিণাম দিয়েছেন, কেননা শেষ ফল মুত্তাকীদেরই, আর শত্রুরা তাঁর কাছ থেকে নিজেদের মনঃকষ্ট ছাড়া কিছুই পায়নি। যে আয়াত শুরু হয়েছিল ‘প্রায়’ দিয়ে, তাঁদের প্রত্যেকের পাঠে তা শেষ হয় নিরাপদ এক নবীতে।"
+          },
+          {
+            "en": "That decides what the verse can be used for. It describes particular people who glared at the Prophet ﷺ in hatred while he recited, and it licenses nothing against any living person or community. It gives no one leave to suspect a neighbour, a relative or a guest of carrying the eye, as 12:67 also makes plain. Ma'arif relays from al-Hasan al-Basri a practice of reciting these verses over one struck by the eye; it is his practice, given there without a chain, and is only mentioned here.",
+            "bn": "আয়াতটা দিয়ে কী করা যায়, তা এখান থেকেই ঠিক হয়। আয়াতটি নির্দিষ্ট কিছু লোকের বর্ণনা দেয়, যারা তিলাওয়াতের সময় বিদ্বেষ নিয়ে নবী ﷺ-এর দিকে কটমট করে তাকাত। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। প্রতিবেশী, আত্মীয় বা মেহমানকে বদনজরওয়ালা বলে সন্দেহ করার অনুমতিও দেয় না, ১২:৬৭ আয়াতের আলোচনাতেও যা স্পষ্ট। মাআরিফুল কুরআন হাসান বাসরী থেকে বদনজর লাগা মানুষের উপর এ আয়াতগুলো পড়ার একটি আমল আনে। সেটা তাঁর আমল, সেখানে সনদ ছাড়াই এসেছে, তাই এখানে শুধু উল্লেখ করা হলো।"
+          },
+          {
+            "en": "What it asks of the reader turns inward, back to 68:48. Patience for the Lord's decision there meant staying with people who would not listen; here it means reciting on under looks that nearly felled him and words that called him mad. Hard looks may come to anyone who holds to what is true. The verse sets Allah's protection above them, and it leaves the reader two tasks: to keep going, and to watch his own heart for the envy that Ibn Kathir found behind the look.",
+            "bn": "পাঠকের কাছে আয়াতটা যা চায়, তা ভেতরের দিকে, ৬৮:৪৮ আয়াতের দিকে ফিরে যায়। সেখানে রবের ফয়সালার জন্য ধৈর্য মানে ছিল যারা শোনে না তাদের মাঝে টিকে থাকা। এখানে তার মানে, যে চাহনি প্রায় ফেলে দিচ্ছিল আর যে কথা পাগল বলছিল, তার মধ্যেও তিলাওয়াত চালিয়ে যাওয়া। সত্যে অটল যে কারও দিকেই কড়া চাহনি আসতে পারে। আয়াত সেগুলোর উপরে রেখেছে আল্লাহর হেফাজত। আর পাঠকের জন্য রেখে গেছে দুটি কাজ: থেমে না যাওয়া, আর নিজের মনে সেই হিংসার দিকে নজর রাখা, যা ইবন কাসীর ওই চাহনির পেছনে দেখেছিলেন।"
+          }
+        ]
+      }
+    ]
   }
 });
