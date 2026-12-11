@@ -1827,6 +1827,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "46:30": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Warners Find Their Words",
+          "bn": "সতর্ককারীদের মুখে প্রথম কথা"
+        },
+        "p": [
+          {
+            "en": "Qalu ya qawmana: they said, O our people. The previous verse ended with a small band of jinn turning back to their people as warners, and this one gives the warning its words. Ibn Kathir opens his comment on exactly that note: Allah now explains how the jinn warned their people, and tells it in their own voice. At-Tabari frames it the same way. This is what those who had been turned toward the Messenger ﷺ said to their people when they went back to them from his presence.",
+            "bn": "কালূ ইয়া কাওমানা: তারা বলল, হে আমাদের সম্প্রদায়। আগের আয়াত শেষ হয়েছিল এই কথায় যে জিনদের ছোট দলটি সতর্ককারী হয়ে নিজেদের লোকদের কাছে ফিরে গেল। এ আয়াত সেই সতর্কবাণীকে ভাষা দেয়। ইবন কাসীর তাঁর ব্যাখ্যা শুরুই করেন এ কথা দিয়ে: জিনেরা নিজেদের লোকদের কীভাবে সতর্ক করেছিল, আল্লাহ এখানে তা খুলে বলছেন, তাদেরই মুখের কথায়। তাবারীও একইভাবে দেখেন। রাসূলুল্লাহ ﷺ-এর দিকে যাদের ফেরানো হয়েছিল, তাঁর কাছ থেকে নিজেদের লোকদের কাছে ফিরে গিয়ে তারা এ কথাগুলো বলেছিল।"
+          },
+          {
+            "en": "The speech runs on beyond this verse. In 46:31 the same speakers call their people to answer Allah's caller and believe in him, and 46:32 closes their words with a warning against refusing him. Here the jinn do something more basic first. Before they ask anything of their people, they describe what they heard. Four things are said about it: it is a book, it was sent down after Musa (AS), it confirms what came before it, and it guides to the truth and to a straight path.",
+            "bn": "কথা এই আয়াতেই থামেনি। ৪৬:৩১ আয়াতে একই বক্তারা নিজেদের লোকদের ডাকে আল্লাহর আহ্বানকারীর ডাকে সাড়া দিতে আর তাঁর উপর ঈমান আনতে। ৪৬:৩২ আয়াতে তাদের কথা শেষ হয় তাঁকে প্রত্যাখ্যান করার বিরুদ্ধে সতর্কবাণী দিয়ে। এখানে জিনেরা তার আগে আরও গোড়ার একটা কাজ করে। লোকদের কাছে কিছু চাওয়ার আগে তারা জানায়, কী শুনে এসেছে। তার সম্পর্কে চারটি কথা: সেটা কিতাব; মূসা (আঃ)-এর পরে নাজিল হয়েছে; আগে যা এসেছে তার সত্যতা স্বীকার করে; আর সত্যের দিকে ও সরল পথের দিকে পথ দেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Recitation Called a Book",
+          "bn": "তিলাওয়াত শুনে কিতাবের নাম"
+        },
+        "p": [
+          {
+            "en": "Inna sami'na kitaban: we have heard a book. What they heard was a voice reciting, and the reports of how they came to hear it are gathered under the verse before. Yet they call it kitab, the word for revealed scripture, and say it was unzila, sent down. Al-Qurtubi identifies the book plainly as the Qur'an. The Muyassar restates the verse in nearly its own words, adding only that what came before it means the books of Allah which He sent down upon His messengers.",
+            "bn": "ইন্না সামি'না কিতাবান: আমরা একটি কিতাব শুনেছি। তারা শুনেছিল একটি কণ্ঠের তিলাওয়াত। কীভাবে তারা শুনতে এল, সেসব বর্ণনা আগের আয়াতের আলোচনায় এসেছে। তবু তারা একে বলছে কিতাব, যে শব্দ আসমানি গ্রন্থের জন্য বলা হয়। আর বলছে উনযিলা, নাজিল করা হয়েছে। কুরতুবী সোজাসুজি বলেন, কিতাব মানে কুরআন। মুয়াসসার আয়াতটিকে প্রায় তার নিজের শব্দেই আবার বলে। শুধু এটুকু যোগ করে: আগে যা এসেছে মানে আল্লাহর সেই কিতাবগুলো, যা তিনি তাঁর রাসূলদের উপর নাজিল করেছিলেন।"
+          },
+          {
+            "en": "At-Tabari closes his comment with a remark from Qatada on how quickly these listeners understood what they heard, together with something Qatada says he was told about where they had come from. It is a successor's remark, not a report from the Prophet ﷺ, and nothing here rests on it. The verse shows the point without it. One hearing was enough for them to name what they had heard, place it in the line of revelation, and say what it does.",
+            "bn": "তাবারী তাঁর ব্যাখ্যা শেষ করেন কাতাদার একটি মন্তব্য দিয়ে। মন্তব্যটি এই শ্রোতারা কত দ্রুত বুঝে ফেলেছিল তা নিয়ে। সঙ্গে আছে তারা কোথা থেকে এসেছিল, সে বিষয়ে কাতাদা যা শুনেছেন বলে জানান। এটি একজন তাবিঈর মন্তব্য, নবী ﷺ থেকে আসা বর্ণনা নয়, আর এখানকার কোনো কথা এর উপর দাঁড়িয়ে নেই। মন্তব্য ছাড়াও আয়াতেই বিষয়টা দেখা যায়। একবার শুনেই তারা যা শুনেছে তার নাম দিতে পেরেছে, ওহির ধারায় তার জায়গা চিনেছে, আর সে কী করে তাও বলতে পেরেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "After Musa, Not After 'Isa",
+          "bn": "মূসার পরে, ঈসার নাম নেই"
+        },
+        "p": [
+          {
+            "en": "Min ba'di Musa: after Musa. A reader expects a gap here, since the Injil was given to 'Isa (AS) between Musa (AS) and the Qur'an. Ibn Kathir takes up the question directly. They did not mention 'Isa, he says, because the Injil sent down to him contained admonitions and the softening of hearts, with only a little declaring things lawful and unlawful. In truth it was like a completion of the law of the Torah, so the Torah was the reference point, and for this reason they said, sent down after Musa.",
+            "bn": "মিন বা'দি মূসা: মূসার পরে। পাঠক এখানে একটা ফাঁক টের পান। মূসা (আঃ) আর কুরআনের মাঝখানে তো ঈসা (আঃ)-কে ইনজীল দেওয়া হয়েছিল। ইবন কাসীর প্রশ্নটি সরাসরি তোলেন। তাঁর ব্যাখ্যা: তারা ঈসার কথা বলেনি, কারণ তাঁর উপর নাজিল হওয়া ইনজীলে ছিল উপদেশ আর হৃদয় নরম করার কথা, হালাল-হারামের বিধান ছিল অল্প। আসলে তা ছিল তাওরাতের শরিয়তের পরিপূরকের মতো। মূল ভিত্তি তাই তাওরাত, আর এ কারণেই তারা বলেছে, মূসার পরে নাজিল হয়েছে।"
+          },
+          {
+            "en": "As-Sa'di gives the same reason in his own terms. The book of Musa, he writes, is the root of the Injil and the reference for the Children of Isra'il in the rulings of the law; the Injil completes and supplements it and changes some of its rulings. On this reading the jinn are not passing over 'Isa (AS). They name the scripture that served as the reference for the law, the root on which, in as-Sa'di's words, the Injil itself was built as a completion.",
+            "bn": "সা'দী একই কারণ দেন নিজের ভাষায়। তিনি লেখেন, মূসার কিতাব ইনজীলের মূল, আর শরিয়তের বিধানে বনী ইসরাঈলের নির্ভরযোগ্য ভিত্তি। ইনজীল তাকে পূর্ণ করে, তার সঙ্গে যোগ করে, আর কিছু বিধান বদলায়। এ ব্যাখ্যায় জিনেরা ঈসা (আঃ)-কে এড়িয়ে যাচ্ছে না। তারা সেই কিতাবের নাম নিচ্ছে, যা ছিল বিধানের মূল ভিত্তি। সা'দীর ভাষায় ইনজীলও সেই মূলের উপরেই তার পরিপূরক হয়ে এসেছে।"
+          },
+          {
+            "en": "Neither commentator says anything slighting about the Injil. Both describe it by what it carried: exhortation and the softening of hearts for Ibn Kathir, completion and amendment of the law for as-Sa'di. The words that follow, confirming what came before it, cover it as well. The only question these two commentators answer is why one name is spoken here and the other is left unsaid.",
+            "bn": "দুজনের কেউই ইনজীল নিয়ে তুচ্ছ করার মতো কিছু বলেননি। দুজনেই ইনজীলের পরিচয় দেন তাতে যা ছিল তা দিয়ে। ইবন কাসীরের কাছে তা উপদেশ আর হৃদয় নরম করার বাণী, সা'দীর কাছে বিধানের পূর্ণতা আর সংশোধন। আয়াতের পরের কথা, আগে যা এসেছে তার সত্যতা স্বীকার, ইনজীলকেও ধরে। এ দুই মুফাসসির শুধু একটা প্রশ্নেরই জবাব দেন: এখানে একটি নাম কেন উচ্চারিত হলো, আর অন্যটি কেন হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who the Listeners Were",
+          "bn": "শ্রোতারা কারা ছিল"
+        },
+        "p": [
+          {
+            "en": "Other commentators answer the same question from the side of the listeners. Al-Qurtubi notes that they were believers in Musa (AS), then records from 'Ata' that they were Jews who then accepted Islam, and that this is why they said, sent down after Musa. Al-Baghawi carries the same from 'Ata' in a single line: their religion was Judaism, and so they spoke as they did. Al-Qurtubi then adds a different explanation from Ibn 'Abbas: the jinn had not heard about 'Isa (AS), and so they said, after Musa.",
+            "bn": "অন্য মুফাসসিরেরা একই প্রশ্নের জবাব খোঁজেন শ্রোতাদের দিক থেকে। কুরতুবী বলেন, তারা মূসা (আঃ)-এর উপর ঈমান রাখত। তারপর আতা থেকে বর্ণনা করেন: তারা ছিল ইহুদি, পরে ইসলাম গ্রহণ করে, আর সে কারণেই বলেছে, মূসার পরে নাজিল হয়েছে। বাগাভী আতা থেকে একই কথা আনেন এক লাইনে: তাদের ধর্ম ছিল ইহুদি ধর্ম, তাই তারা এভাবে বলেছে। এরপর কুরতুবী ইবন আব্বাস (রাঃ) থেকে ভিন্ন একটি ব্যাখ্যা যোগ করেন: ঈসা (আঃ)-এর খবর জিনদের কানে পৌঁছায়নি, তাই তারা বলেছে, মূসার পরে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an weighs the first of these and does not accept it. Some exegetes, it says, have taken the words after Musa to mean that these jinn were Jews, because the Injil is not mentioned; but no clear narration supports this inference, and leaving out the Injil is not sufficient proof. It offers another reason. The Injil follows the Torah in most of its commandments, while the Qur'an, like the Torah, is an independent book with its own commands, rules and regulations. The point, it suggests, was to say that the Qur'an stands on its own as the Torah does.",
+            "bn": "মাআরিফুল কুরআন প্রথম ব্যাখ্যাটি যাচাই করে, এবং মেনে নেয় না। সেখানে বলা হয়েছে, কিছু মুফাসসির 'মূসার পরে' কথা থেকে ধরে নিয়েছেন এই জিনেরা ইহুদি ছিল, কারণ ইনজীলের নাম আসেনি। কিন্তু এ অনুমানের পক্ষে কোনো স্পষ্ট বর্ণনা নেই। ইনজীলের নাম না আসা তাদের ইহুদি হওয়ার যথেষ্ট প্রমাণ নয়। মাআরিফুল কুরআন অন্য একটি কারণ দেখায়। ইনজীল বেশির ভাগ বিধানে তাওরাতের অনুসারী। আর কুরআন তাওরাতের মতোই স্বতন্ত্র কিতাব, যার নিজস্ব হুকুম, নিয়ম আর বিধান আছে। সম্ভবত বলার উদ্দেশ্য ছিল এটাই: তাওরাতের মতো কুরআনও নিজ ভিত্তিতে দাঁড়ানো কিতাব।"
+          },
+          {
+            "en": "So four answers stand side by side. Ibn Kathir and as-Sa'di say the Torah was the reference for the law. 'Ata', in al-Qurtubi and al-Baghawi, says the listeners were Jews. Ibn 'Abbas, in al-Qurtubi, says they had not heard of 'Isa. Ma'arif al-Qur'an rejects the second and reads the phrase as setting the Qur'an beside the Torah as an independent book. The verse does not choose among them, and they are left here as the commentators left them.",
+            "bn": "তাহলে পাশাপাশি চারটি জবাব দাঁড়াল। ইবন কাসীর আর সা'দী বলেন, বিধানের মূল ভিত্তি ছিল তাওরাত। কুরতুবী ও বাগাভীতে আতার কথা: শ্রোতারা ছিল ইহুদি। কুরতুবীতে ইবন আব্বাস (রাঃ)-এর কথা: তারা ঈসার খবর শোনেনি। মাআরিফুল কুরআন দ্বিতীয় জবাবটি নাকচ করে, আর কথাটিকে পড়ে এভাবে যে কুরআনকে তাওরাতের পাশে স্বতন্ত্র কিতাব হিসেবে রাখা হচ্ছে। আয়াত নিজে এগুলোর কোনোটিকে বেছে নেয় না। মুফাসসিরেরা যেভাবে রেখে গেছেন, এখানেও সেভাবেই রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The One Who Kept the Secrets",
+          "bn": "গোপন বার্তার সেই বাহক"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir supports his reading with a parallel. Waraqa ibn Nawfal, he says, spoke the same way when the Prophet ﷺ told him how Jibril had first come down to him, naming the Namus that used to come to Musa; Ibn Kathir gives no collection for it. The meeting is recorded in Sahih al-Bukhari, number 3, in the long report from 'A'isha (RA) on how revelation began, and there Waraqa's words are: “This is the same one who keeps the secrets (angel Gabriel) whom Allah had sent to Moses.”",
+            "bn": "ইবন কাসীর নিজের ব্যাখ্যার পক্ষে একটি মিল দেখান। তিনি বলেন, ওয়ারাকা ইবন নাওফালও এভাবেই কথা বলেছিলেন, যখন নবী ﷺ তাঁকে জানালেন জিবরীল প্রথমবার কীভাবে তাঁর কাছে নেমে এসেছিলেন। ওয়ারাকা বলেছিলেন সেই নামূসের কথা, যিনি মূসার কাছে আসতেন। ইবন কাসীর এর কোনো সংকলনের নাম দেননি। সাক্ষাতের ঘটনাটি আছে সহীহ বুখারীর ৩ নম্বর হাদীসে, ওহির সূচনা নিয়ে আয়েশা (রাঃ)-এর দীর্ঘ বর্ণনায়। সেখানে ওয়ারাকার কথা: “ইনিই সেই নামূস, যাঁকে আল্লাহ মূসা (আঃ)-এর উপর নাজিল করেছিলেন।” (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The same report describes Waraqa. In the time before Islam he had become a Christian; he wrote in Hebrew script and copied from the Gospel in Hebrew as much as Allah willed. A man who wrote from the Injil still reached for Musa (AS) when he wanted to name what had come to the Prophet ﷺ, and that is the likeness Ibn Kathir draws. Al-Bukhari places the report at the head of his Sahih, but it concerns the first revelation in the cave of Hira, not this verse, and no commentator here gives it as the verse's occasion.",
+            "bn": "একই বর্ণনায় ওয়ারাকার পরিচয়ও আছে। জাহিলি যুগে তিনি খ্রিস্টান হয়েছিলেন। হিব্রু হরফে লিখতেন, আর আল্লাহ যতটা চেয়েছেন, ইনজীল থেকে হিব্রুতে লিখে রাখতেন। ইনজীল থেকে লেখা মানুষটিও নবী ﷺ-এর কাছে যা এসেছে তার নাম দিতে গিয়ে মূসা (আঃ)-এর কথাই তুললেন। ইবন কাসীর এই মিলটাই দেখান। বুখারী বর্ণনাটি রেখেছেন তাঁর সহীহের একেবারে শুরুতে। তবে এর বিষয় হেরা গুহায় প্রথম ওহি, এই আয়াত নয়, আর কোনো মুফাসসির একে এ আয়াতের শানে নুযূল বলেননি।"
+          },
+          {
+            "en": "None of the commentaries fetched for this verse attaches a sound hadith to it directly. The reports of the jinn's listening, from Ibn 'Abbas and Ibn Mas'ud (RA), belong to the verse before, and the call to answer Allah's caller follows in the next. This verse is the jinn's own description of the book, and its weight rests on the words themselves.",
+            "bn": "এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই সরাসরি এ আয়াতের সঙ্গে কোনো সহীহ হাদীস জোড়েনি। জিনদের কুরআন শোনার বর্ণনাগুলো, ইবন আব্বাস ও ইবন মাসউদ (রাঃ) থেকে, আগের আয়াতের সঙ্গে যুক্ত। আল্লাহর আহ্বানকারীর ডাকে সাড়া দেওয়ার কথা আসে পরের আয়াতে। এ আয়াত কিতাব সম্পর্কে জিনদের নিজেদের বর্ণনা। এর ভার তাই শব্দগুলোর উপরেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Between Its Hands",
+          "bn": "তার সামনে যা ছিল"
+        },
+        "p": [
+          {
+            "en": "Musaddiqan lima bayna yadayhi: confirming what was before it, literally what lies between its hands. At-Tabari explains it as confirming what came before it of Allah's books, which He sent down upon His messengers. Ibn Kathir says the same of the scriptures sent down before it upon the prophets, and the Muyassar keeps that wording. Al-Qurtubi, keeping to the phrase just before it, names a single book: it confirms what came before it of the Torah.",
+            "bn": "মুসাদ্দিকাল লিমা বাইনা ইয়াদাইহি: আগে যা এসেছে তার সত্যায়নকারী। শাব্দিক অর্থে, যা তার দুই হাতের সামনে আছে। তাবারীর ব্যাখ্যা: আল্লাহ তাঁর রাসূলদের উপর আগে যে কিতাবগুলো নাজিল করেছেন, এটি সেগুলোর সত্যতা স্বীকার করে। ইবন কাসীরও বলেন, আগের নবীদের উপর নাজিল হওয়া কিতাবগুলোর কথা, আর মুয়াসসার সেই একই ভাষা রাখে। কুরতুবী পড়েন ঠিক আগের কথাটির সঙ্গে মিলিয়ে, আর একটি কিতাবের নাম নেন: এটি এর আগে আসা তাওরাতের সত্যতা স্বীকার করে।"
+          },
+          {
+            "en": "The two glosses sit together without strain. The jinn had just named Musa (AS), so al-Qurtubi reads what was before it as the book they had just mentioned, while the others widen it to every revealed book. Either way, the Qur'an is presented here not as a rival to what came before but as its confirmation. The first claim the jinn make about the new book's content is that it agrees with the revelation that preceded it.",
+            "bn": "দুই ব্যাখ্যা একসঙ্গে চলতে কোনো অসুবিধা নেই। জিনেরা এইমাত্র মূসা (আঃ)-এর নাম নিয়েছে। তাই কুরতুবী 'আগে যা এসেছে' বলতে সেই কিতাবটিকেই বোঝেন, যার কথা এইমাত্র এল। অন্যরা একে ছড়িয়ে দেন সব আসমানি কিতাবে। যেভাবেই পড়া হোক, কুরআন এখানে আগের কিতাবের প্রতিদ্বন্দ্বী হয়ে আসেনি, এসেছে তার সত্যায়ন হয়ে। নতুন কিতাবের বিষয়বস্তু নিয়ে জিনদের প্রথম দাবি এটাই: আগের ওহির সঙ্গে এর মিল আছে।"
+          },
+          {
+            "en": "That shapes how the earlier scriptures are spoken of. In these commentaries the Torah and the Injil are named with respect, as books Allah sent down upon His messengers. The verse gives no ground for mocking those books or the communities that hold them. It describes listeners who measured a new recitation against the revelation they already knew, and found that it confirmed it.",
+            "bn": "আগের কিতাবগুলো নিয়ে কীভাবে কথা বলা উচিত, এখান থেকে তার একটা ধারা মেলে। এই তাফসীরগুলোতে তাওরাত আর ইনজীলের নাম আসে সম্মানের সঙ্গে, আল্লাহ তাঁর রাসূলদের উপর যে কিতাব নাজিল করেছেন সেভাবে। ওই কিতাবগুলোকে বা সেগুলোর অনুসারী সম্প্রদায়কে উপহাস করার কোনো ভিত্তি এ আয়াত দেয় না। আয়াতটি এমন শ্রোতাদের কথা বলে, যারা নতুন তিলাওয়াতকে আগে জানা ওহির সঙ্গে মিলিয়ে দেখেছে, আর দেখেছে যে তা সেই ওহিরই সত্যায়ন করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Truth in Belief, Straightness in Deed",
+          "bn": "বিশ্বাসে সত্য, আমলে সোজা পথ"
+        },
+        "p": [
+          {
+            "en": "Yahdi ila al-haqqi wa-ila tariqin mustaqim: it guides to the truth and to a straight path. Why two objects? Ibn Kathir divides them. To the truth means in belief and in what is reported; to a straight path means in deeds. The Qur'an, he says, holds two kinds of content, report and demand: its reports are true and its demands are just. He cites 6:115 for this, and 9:33, explaining guidance there as beneficial knowledge and the religion of truth as righteous action.",
+            "bn": "ইয়াহদী ইলাল হাক্কি ওয়া ইলা তারীকিম মুস্তাকীম: সত্যের দিকে আর সরল পথের দিকে পথ দেখায়। দুটি গন্তব্য কেন? ইবন কাসীর দুটোকে ভাগ করে দেখান। সত্যের দিকে মানে বিশ্বাসে আর সংবাদে, সরল পথের দিকে মানে আমলে। তাঁর মতে কুরআনে দুই ধরনের কথা আছে: খবর আর হুকুম। তার খবর সত্য, তার হুকুম ন্যায়। এর প্রমাণে তিনি ৬:১১৫ উল্লেখ করেন, আর ৯:৩৩। সেখানে হিদায়াত মানে উপকারী জ্ঞান, আর সত্য দীন মানে নেক আমল।"
+          },
+          {
+            "en": "At-Tabari reads the pair a little differently. To the truth means it directs to what is right and points to whatever holds Allah's pleasure; to a straight path means a road with no crookedness in it, and that, he says, is Islam. Al-Qurtubi glosses the first as the religion of truth and the second as the upright religion of Allah. The Muyassar pairs the truth with what is right and calls the path sound as well as straight.",
+            "bn": "তাবারী জোড়াটা একটু অন্যভাবে পড়েন। সত্যের দিকে মানে, সঠিক জিনিসের দিকে পথ দেখায়, আর যাতে আল্লাহর সন্তুষ্টি আছে সেদিকে নির্দেশ করে। সরল পথ মানে এমন পথ যাতে কোনো বাঁক নেই, আর তাঁর কথায় সেটা ইসলাম। কুরতুবী প্রথমটির ব্যাখ্যা দেন সত্য দীন, দ্বিতীয়টির আল্লাহর সুদৃঢ় দীন। মুয়াসসার সত্যের পাশে রাখে সঠিকতাকে, আর পথকে বলে সরল তো বটেই, নির্ভুলও।"
+          },
+          {
+            "en": "As-Sa'di joins both halves to their end. The truth, for him, is what is right in every matter, whether something asked of us or something told to us. The straight path is the road that brings a person to Allah and to His Garden, through knowledge of Allah, of His rulings in religion and of His rulings of recompense. The commentators differ here in emphasis rather than in substance: belief and deed for Ibn Kathir, the right and Islam for at-Tabari, a road that arrives for as-Sa'di.",
+            "bn": "সা'দী দুটো অংশকে জুড়ে দেন তাদের শেষ গন্তব্যের সঙ্গে। তাঁর কাছে সত্য মানে প্রতিটি বিষয়ে যা সঠিক, আমাদের কাছে যা চাওয়া হয়েছে তাতেও, যা জানানো হয়েছে তাতেও। আর সরল পথ সেটাই, যা মানুষকে আল্লাহর কাছে আর তাঁর জান্নাতে পৌঁছে দেয়। সেই পথ চলে আল্লাহকে জানার ভেতর দিয়ে, তাঁর দীনের বিধান আর প্রতিদানের বিধান জানার ভেতর দিয়ে। মুফাসসিরদের পার্থক্য এখানে মূল কথায় নয়, জোর দেওয়ার জায়গায়। ইবন কাসীরের কাছে বিশ্বাস আর আমল, তাবারীর কাছে সঠিকতা আর ইসলাম, সা'দীর কাছে এমন পথ যা গন্তব্যে পৌঁছায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Carrying the Recitation Home",
+          "bn": "শোনা কথা ঘরে নিয়ে যাওয়া"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir brings Surat al-Jinn into his comment on this passage, at 72:1, 72:2 and 72:19. The account in this verse has its own shape. The jinn name the book, place it after Musa (AS), say that it confirms, and say where it leads. Only then, in 46:31, do they ask their people to answer and believe. The description comes before the request.",
+            "bn": "এই অংশের ব্যাখ্যায় ইবন কাসীর সূরা জিন টেনে আনেন, ৭২:১, ৭২:২ ও ৭২:১৯ আয়াত। এ আয়াতের বর্ণনার নিজস্ব একটা গড়ন আছে। জিনেরা কিতাবের নাম বলে, মূসা (আঃ)-এর পরে তার জায়গা দেখায়, বলে যে তা সত্যায়ন করে, আর বলে কোথায় পৌঁছে দেয়। তারপরেই কেবল, ৪৬:৩১ আয়াতে, তারা নিজেদের লোকদের সাড়া দিতে আর ঈমান আনতে বলে। চাওয়ার আগে আসে পরিচয়।"
+          },
+          {
+            "en": "That order carries a lesson that needs no report behind it. These listeners did not come home with a story about themselves or an argument about the reciter. They came back able to say what the book is and what it does. Many of us hear the Qur'an every day. The verse asks whether we could do what they did: say, in a few honest sentences, what we heard, which belief it set right and which deed it straightened.",
+            "bn": "এই ক্রমের ভেতরেই একটা শিক্ষা আছে, যার জন্য আলাদা কোনো বর্ণনা লাগে না। এই শ্রোতারা ঘরে ফিরে নিজেদের নিয়ে গল্প শোনায়নি, তিলাওয়াতকারীকে নিয়ে তর্কও তোলেনি। ফিরেছে এটুকু বলতে পারার মতো হয়ে: কিতাবটা কী, আর সে কী করে। আমাদের অনেকেই প্রতিদিন কুরআন শুনি। আয়াতটি প্রশ্ন রাখে, আমরা কি তাদের মতো পারি? কয়েকটা সৎ বাক্যে বলতে পারি, কী শুনলাম, কোন বিশ্বাসটা তাতে ঠিক হলো, কোন আমলটা সোজা হলো?"
+          },
+          {
+            "en": "Their report also begins with respect for what came before. A listener who meets the Qur'an this way has no need to diminish Musa (AS) or 'Isa (AS) in order to honour it, because the verse's own claim is that it confirms. What it asks of whoever hears it is simpler and harder: the truth in what we hold, and the straight road in what we do, carried home to the people we live among.",
+            "bn": "তাদের খবরের শুরুতেও আছে আগে যা এসেছে তার প্রতি সম্মান। এভাবে যে শ্রোতা কুরআনের মুখোমুখি হয়, কুরআনকে সম্মান করতে তার মূসা (আঃ) বা ঈসা (আঃ)-কে ছোট করার দরকার পড়ে না। কারণ আয়াতের নিজের দাবিই হলো, কুরআন সত্যায়ন করে। শ্রোতার কাছে সে যা চায় তা সহজও, কঠিনও। বিশ্বাসে সত্য, আমলে সরল পথ। আর সেটা নিয়ে ফিরে যাওয়া যাদের মাঝে আমরা থাকি, তাদের কাছে।"
+          }
+        ]
+      }
+    ]
+  },
   "46:32": {
     "sections": [
       {

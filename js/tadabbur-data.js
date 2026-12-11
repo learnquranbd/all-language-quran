@@ -53769,6 +53769,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah's verses are recited to you now: meet them with listening, belief and obedience rather than pride, so that the Day's question finds you with an answer.",
     "lessonBn": "আল্লাহর আয়াত আজই আপনাকে পড়ে শোনানো হচ্ছে। অহংকার নয়, মনোযোগ, ঈমান আর আনুগত্য নিয়ে সেগুলো গ্রহণ করুন, যাতে সেদিনের প্রশ্নের সামনে আপনার কাছে জবাব থাকে।"
+  },
+  "46:30": {
+    "reflectionEn": "They had come for one reason and went home with another. A small band of jinn heard the Qur'an through to the end, and the first thing they did was carry it back to their own people. Their report is short and exact. We heard a book. It came down after Musa. It confirms what came before it. It guides to the truth and to a straight road. They did not talk about themselves or argue about the reciter; they told their people what the words do. When I come back from hearing the Qur'an, what do I report? Could I say, in a few honest sentences, what it asks of me, and has it changed the road I walk?",
+    "reflectionBn": "এসেছিল এক কারণে, ফিরল সম্পূর্ণ অন্য কিছু নিয়ে। জিনদের ছোট্ট একটি দল শুরু থেকে শেষ পর্যন্ত কুরআন শুনল, আর প্রথমেই সেটা নিয়ে গেল নিজেদের লোকদের কাছে। তাদের খবরটা ছোট, কিন্তু নিখুঁত। আমরা একটি কিতাব শুনেছি। মূসার পরে তা নাজিল হয়েছে। আগে যা এসেছে, তার সত্যতা সে স্বীকার করে। সত্যের দিকে আর সরল পথের দিকে সে পথ দেখায়। নিজেদের নিয়ে তারা গল্প জোড়েনি, যিনি পড়ছিলেন তাঁকে নিয়েও তর্ক তোলেনি। কথাগুলো কী করে, সেটুকুই জানিয়েছে। কুরআন শুনে ফিরে আমি কী খবর নিয়ে আসি? কয়েকটা সৎ বাক্যে কি বলতে পারি, এ কিতাব আমার কাছে কী চায়? আর আমার চলার পথটা কি তাতে একটুও বদলেছে?",
+    "pointsEn": [
+      "The last time I listened to the Qur'an with real attention, what could I have told someone at home about what it said?",
+      "Do I speak of the earlier revelations that the Qur'an confirms with the respect it shows them?",
+      "Which of my beliefs have I measured against the truth the Qur'an brings, and which have I never put to it?",
+      "Where in my daily conduct do I already know the straight road and still take a crooked one?",
+      "Who among my own people is owed a sincere word from me about what I have heard?"
+    ],
+    "pointsBn": [
+      "শেষবার যখন সত্যিই মন দিয়ে কুরআন শুনেছি, ঘরে কাউকে কি বলতে পারতাম, তাতে কী বলা হয়েছে?",
+      "কুরআন আগের যে কিতাবগুলোর সত্যতা স্বীকার করে, সেগুলোর কথা বলতে গিয়ে আমি কি কুরআনের মতোই সম্মান রাখি?",
+      "আমার কোন কোন বিশ্বাস কুরআনের আনা সত্যের সঙ্গে মিলিয়ে দেখেছি, আর কোনগুলো কখনো তার সামনেই রাখিনি?",
+      "দৈনন্দিন চলাফেরার কোন জায়গায় সরল পথটা জেনেও আমি বাঁকা পথে হাঁটি?",
+      "আমার নিজের লোকদের মধ্যে কে আমার কাছ থেকে শোনা কথার একটা আন্তরিক খবর পাওয়ার হকদার?"
+    ],
+    "lessonEn": "Listen to the Qur'an until you can say what it does, then carry it home, and let it set your beliefs right and straighten your deeds.",
+    "lessonBn": "কুরআন এমনভাবে শুনুন যেন বলতে পারেন সে কী করে, তারপর তা ঘরে নিয়ে যান, আর তাকে দিয়ে নিজের বিশ্বাস ঠিক করুন, আমল সোজা করুন।"
   }
 };
 
