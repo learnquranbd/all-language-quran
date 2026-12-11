@@ -56943,6 +56943,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Count the people who stay beside you as a gift from Allah, not a sign of your worth, and let their nearness bring you nearer to Him, not further from the truth.",
     "lessonBn": "যারা আপনার পাশে থাকে, তাদের আল্লাহর দান বলে গুনুন, নিজের যোগ্যতার প্রমাণ বলে নয়। তাদের কাছে থাকা যেন আপনাকে তাঁর আরও কাছে নেয়, সত্য থেকে দূরে নয়।"
+  },
+  "72:28": {
+    "reflectionEn": "Al-Jinn closes on a verse about delivery and counting. Watchers go before and behind the messenger, so that the message arrives as it was sent: nothing stolen on the way, nothing slipped in. Then the verse widens. Allah has encompassed all that the messengers hold, and has counted every thing by number. The words in my copy of the Qur'an reached me along that guarded road. Nothing of it was lost to the thieves the surah described, and nothing in my own life slips out of His count either. So the question turns to me. If the message arrived whole, what have I done with it? And if every thing is counted, which of my hours would I want found?",
+    "reflectionBn": "সূরা জিন শেষ হয় পৌঁছে দেওয়া আর গুনে রাখার কথায়। রসূলের সামনে-পেছনে পাহারাদার চলে, যাতে বাণী যেমন পাঠানো হয়েছে ঠিক তেমনই পৌঁছায়। পথে কেউ তা চুরি করতে পারে না, ভেতরে কিছু ঢুকিয়েও দিতে পারে না। তারপর আয়াতের পরিসর বড় হয়ে যায়। রসূলদের কাছে যা কিছু আছে, সবই আল্লাহর জ্ঞানের ঘেরে, আর প্রতিটি জিনিস তিনি গুনে রেখেছেন। আমার হাতের কুরআনটা এসেছে সেই পাহারা-ঘেরা পথ ধরেই। সূরাটা যে চোরদের কথা বলেছে, তাদের হাতে এর কিছুই হারায়নি। আমার জীবনের কোনো কিছুও তাঁর হিসাবের বাইরে যায় না। তাহলে প্রশ্নটা এবার আমার দিকেই ফেরে। বাণী যদি পুরোটা পৌঁছে থাকে, আমি তা নিয়ে কী করেছি? আর সবকিছুই যদি গোনা থাকে, আমার কোন সময়গুলো আমি চাইব সেখানে পাওয়া যাক?",
+    "pointsEn": [
+      "The message reached me guarded at every step; which part of it have I received and still left unopened?",
+      "When I pass on something I heard about the religion, do I pass it on as it came to me, or with a little of my own added?",
+      "Which deed of mine do I quietly hope is too small to be counted, and what would change if I truly believed it is counted?",
+      "Does knowing that Allah holds every thing by number bring me comfort or unease, and what does my answer tell me?",
+      "Where am I trying to own the outcome, when my part is only to deliver the truth faithfully and leave the rest with Him?"
+    ],
+    "pointsBn": [
+      "বাণী প্রতিটি ধাপে পাহারা পেরিয়ে আমার কাছে এসেছে। এর কোন অংশ আমি হাতে পেয়েও এখনো খুলে দেখিনি?",
+      "দ্বীন সম্পর্কে কিছু শুনে যখন অন্যকে বলি, তখন কি যেমন শুনেছি তেমনই বলি, নাকি নিজের থেকে একটু জুড়ে দিই?",
+      "আমার কোন আমলটা নিয়ে মনে মনে আশা করি যে এত ছোট জিনিস হয়তো গোনায় ধরা হবে না? সত্যিই যদি বিশ্বাস করতাম যে তা গোনা হচ্ছে, তাহলে কী বদলাত?",
+      "আল্লাহ প্রতিটি জিনিস সংখ্যাসহ জানেন, এ কথা আমাকে স্বস্তি দেয় নাকি অস্বস্তি? আমার উত্তরটা আমার সম্পর্কে কী বলে?",
+      "কোথায় আমি ফলাফলের মালিক হতে চাইছি, অথচ আমার কাজ শুধু সত্যটা ঠিকঠাক পৌঁছে দেওয়া আর বাকিটা তাঁর হাতে ছেড়ে দেওয়া?"
+    ],
+    "lessonEn": "The message reached you guarded and whole, and Allah has counted every thing; receive it as it came, pass it on as it came, and live as one counted.",
+    "lessonBn": "বাণী আপনার কাছে পৌঁছেছে পাহারায় ঘেরা, অটুট অবস্থায়, আর আল্লাহ প্রতিটি জিনিস গুনে রেখেছেন। যেমন এসেছে তেমনই গ্রহণ করুন, তেমনই অন্যকে পৌঁছে দিন, আর এমনভাবে বাঁচুন যেন আপনিও গোনার মধ্যে আছেন।"
   }
 };
 

@@ -1922,5 +1922,157 @@ Object.assign(TADABBUR_ARTICLES, {
         ]
       }
     ]
+  },
+  "72:28": {
+    "sections": [
+      {
+        "h": {
+          "en": "Al-Jinn Ends on a Purpose",
+          "bn": "সূরা জিনের শেষ বাক্যে উদ্দেশ্য"
+        },
+        "p": [
+          {
+            "en": "Li-ya'lama an qad ablaghu risalati rabbihim: so that he may know that they have conveyed the messages of their Lord. This is the last verse of al-Jinn, and it opens with a purpose clause, so it cannot stand alone. The verse before it says that Allah shows His unseen to no one except a messenger He approves, and that He then sends watchers before him and behind him (72:27). The present verse gives the reason for those watchers. The guarding exists so that a certain knowing may take place.",
+            "bn": "লিয়া'লামা আন কাদ আবলাগু রিসালাতি রাব্বিহিম: যাতে তিনি জানেন যে তারা তাদের রবের বাণী পৌঁছে দিয়েছে। সূরা জিনের এটিই শেষ আয়াত। শুরু হয়েছে 'যাতে' দিয়ে, তাই একা দাঁড়াতে পারে না। আগের আয়াত বলেছে, আল্লাহ তাঁর অদৃশ্যের জ্ঞান কাউকে দেখান না, শুধু সেই রসূলকে ছাড়া যাকে তিনি পছন্দ করেন। তারপর তিনি সেই রসূলের সামনে ও পেছনে পাহারাদার পাঠান (৭২:২৭)। এ আয়াত সেই পাহারার কারণ জানায়। পাহারা বসানো হয়েছে, যাতে একটা জানা সম্পন্ন হয়।"
+          },
+          {
+            "en": "The verse has three clauses. The first, about knowing that the messages were conveyed, is where the commentators divide, because the Arabic does not name who knows. The second and third, wa-ahata bima ladayhim wa-ahsa kulla shay'in 'adada, speak of Allah: He has encompassed what is with them and counted every thing in number. Earlier, in 72:23, the Prophet ﷺ was told to say that he owns nothing but the delivery from Allah and His messages. The surah now ends on that delivery, guarded on its way and complete.",
+            "bn": "আয়াতে তিনটি অংশ। প্রথম অংশে আছে বাণী পৌঁছানোর খবর জানার কথা, আর তাফসীরকারদের মতভেদ এখানেই। কারণ আরবি বাক্যটা বলে দেয় না, জানবেন কে। দ্বিতীয় ও তৃতীয় অংশ, ওয়া আহাতা বিমা লাদাইহিম ওয়া আহসা কুল্লা শাইয়িন আদাদা, আল্লাহর কথা বলে: তাদের কাছে যা আছে তা তিনি ঘিরে রেখেছেন, আর প্রতিটি জিনিস গুনে রেখেছেন। এর আগে ৭২:২৩ আয়াতে নবী ﷺ-কে বলতে বলা হয়েছিল, আল্লাহর পক্ষ থেকে পৌঁছে দেওয়া আর তাঁর বাণী ছাড়া তাঁর হাতে কিছু নেই। সূরাটা শেষ হচ্ছে সেই পৌঁছে দেওয়ার কথাতেই, যা পথে পাহারা পেয়েছে আর পুরোপুরি সম্পন্ন হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Qatada Names the Prophet",
+          "bn": "কাতাদার মতে জানবেন নবী ﷺ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari opens with the words: the people of interpretation differed over who is meant by li-ya'lama. Ibn Kathir frames the same question as one of the pronoun, and to whom it returns. The first answer comes from Qatada, through two chains in at-Tabari. In one, the Messenger of Allah ﷺ is to know that the messengers before him conveyed from their Lord and were guarded. In the other, through Ma'mar, he is to know that the messengers conveyed from Allah, and that Allah guarded the message and defended it.",
+            "bn": "তাবারী শুরুই করেন এই বলে যে, লিয়া'লামা দিয়ে কাকে বোঝানো হয়েছে, তা নিয়ে তাফসীরবিদরা মতভেদ করেছেন। ইবন কাসীর একই প্রশ্ন তোলেন সর্বনাম ধরে: এটি কার দিকে ফেরে? প্রথম উত্তর কাতাদার, তাবারীতে দুটি সূত্রে। একটিতে আছে, রাসূলুল্লাহ ﷺ জানবেন যে তাঁর আগের রসূলরা তাদের রবের পক্ষ থেকে বাণী পৌঁছে দিয়েছেন এবং তাঁদের হেফাজত করা হয়েছে। মা'মারের মাধ্যমে আসা অন্যটিতে আছে, তিনি জানবেন যে রসূলরা আল্লাহর বাণী পৌঁছে দিয়েছেন, আর আল্লাহ সেই বাণী হেফাজত করেছেন ও তা থেকে আক্রমণ ঠেকিয়েছেন।"
+          },
+          {
+            "en": "Ibn Kathir gives Ma'mar's line through 'Abd ar-Razzaq, and in his copy it is the angels who guarded the message and defended it; he adds that Sa'id ibn Abi 'Aruba reported the same from Qatada. Al-Qurtubi pairs Qatada with Muqatil: Muhammad is to know that the messengers before him conveyed the message as he conveyed it. He supplies an unstated link for the purpose clause: We told him that We guard the revelation, so that he would know the earlier messengers stood where he stood, conveying in truth. Al-Muyassar follows this reading, adding that he was guarded from the jinn as they were.",
+            "bn": "ইবন কাসীর মা'মারের বর্ণনাটি আনেন আবদুর রাযযাকের সূত্রে। তাঁর উদ্ধৃতিতে বাণী হেফাজত করেছেন আর তা থেকে আক্রমণ ঠেকিয়েছেন ফেরেশতারা। তিনি যোগ করেন, সাঈদ ইবন আবী আরুবাও কাতাদা থেকে একই কথা বর্ণনা করেছেন। কুরতুবী কাতাদার সঙ্গে মুকাতিলের নাম জুড়ে দেন: মুহাম্মাদ ﷺ জানবেন, তিনি যেভাবে বাণী পৌঁছে দিয়েছেন, তাঁর আগের রসূলরাও সেভাবেই দিয়েছিলেন। 'যাতে'-র সঙ্গে জোড়া লাগানোর জন্য তিনি একটা উহ্য কথা ধরে নেন: আমরা তাঁকে জানিয়েছি যে আমরা ওহী হেফাজত করি, যাতে তিনি বোঝেন সত্য ও সততার সঙ্গে বাণী পৌঁছানোয় আগের রসূলরাও তাঁর মতোই ছিলেন। মুয়াসসারও এ ব্যাখ্যাই নেয়, সঙ্গে যোগ করে: তাঁদের মতো তাঁকেও জিনদের হাত থেকে রক্ষা করা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "At-Tabari's Grammatical Reason",
+          "bn": "তাবারীর যুক্তি বাক্যের গঠনে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does not leave the question open. After listing the views, he says that the most correct of them, in his judgement, is that the Messenger is to know that the messengers before him conveyed their Lord's messages. His reason is grammatical. Li-ya'lama hangs on the sentence before it, He sends watchers before him and behind him, and that sentence is a report about the messenger. Since the guarding is told about the messenger, the knowing it serves must be his too. Ibn Kathir records that Ibn Jarir chose this view.",
+            "bn": "তাবারী প্রশ্নটা খোলা রেখে যান না। মতগুলো সাজিয়ে বলার পর তিনি জানান, তাঁর বিচারে সবচেয়ে সঠিক মত হলো: রসূল জানবেন যে তাঁর আগের রসূলরা তাঁদের রবের বাণী পৌঁছে দিয়েছেন। তাঁর যুক্তি বাক্যের গঠন থেকে। লিয়া'লামা ঝুলে আছে আগের বাক্যের সঙ্গে, যেখানে বলা হয়েছে তিনি রসূলের সামনে-পেছনে পাহারাদার পাঠান। আর সেই বাক্য রসূল সম্পর্কেই খবর। পাহারার কথা যেহেতু রসূলকে নিয়ে, তাই সেই পাহারা যে জানার জন্য, সে জানাও তাঁরই। ইবন কাসীরও উল্লেখ করেন যে ইবন জারীর এ মতই বেছে নিয়েছেন।"
+          },
+          {
+            "en": "Then, in the last lines of his commentary on the surah, at-Tabari adds one more report and leaves it without remark. Through Shu'ba, Sa'id ibn Jubayr is quoted on the passage from except one He approves to counted every thing in number: so that the messengers know that their Lord has encompassed them, and so they convey His messages. Al-Qurtubi gives Ibn Jubayr a similar line on wa-ahata: the messengers are to know that their Lord's knowledge surrounds what is with them, so they deliver. Here the knower is the messenger, but what he learns concerns Allah.",
+            "bn": "তারপর সূরার তাফসীরের একেবারে শেষ লাইনগুলোতে তাবারী আরও একটি বর্ণনা আনেন, কোনো মন্তব্য ছাড়াই। শু'বার সূত্রে সাঈদ ইবন জুবাইর 'তবে যাকে তিনি পছন্দ করেন' থেকে 'প্রতিটি জিনিস গুনে রেখেছেন' পর্যন্ত অংশ সম্পর্কে বলেন: যাতে রসূলরা জানেন যে তাঁদের রব তাঁদের ঘিরে রেখেছেন, আর তাই তাঁরা তাঁর বাণী পৌঁছে দেন। কুরতুবীও ওয়া আহাতা প্রসঙ্গে ইবন জুবাইরের প্রায় একই কথা আনেন: রসূলরা জানবেন, তাঁদের কাছে যা আছে তাঁদের রবের জ্ঞান তা ঘিরে আছে, ফলে তাঁরা বাণী পৌঁছে দেবেন। এখানে জ্ঞাতা রসূল নিজেই, কিন্তু তিনি যা জানেন তা আল্লাহ সম্পর্কে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Jibril With Four Guardians",
+          "bn": "জিবরাঈলের সঙ্গে চার প্রহরী"
+        },
+        "p": [
+          {
+            "en": "A second answer makes the conveyors angels. At-Tabari's chain runs through Sa'id ibn Jubayr to Ibn 'Abbas, who said of the watchers in 72:27: four guardians from the angels, with Jibril. So that Muhammad may know, he went on, that they conveyed the messages of their Lord. The same report adds that Jibril never brought down any part of the revelation without four guardians with him. This is Ibn 'Abbas explaining the verse, not a saying of the Prophet ﷺ, and none of the commentaries fetched for this verse attaches a hadith of the Prophet to it.",
+            "bn": "দ্বিতীয় উত্তরে বাণী পৌঁছে দেন ফেরেশতারা। তাবারীর সনদ সাঈদ ইবন জুবাইর হয়ে ইবন আব্বাস (রাঃ) পর্যন্ত গেছে। ৭২:২৭ আয়াতের পাহারাদারদের সম্পর্কে তিনি বলেন: জিবরাঈলের সঙ্গে ফেরেশতাদের মধ্য থেকে চারজন প্রহরী। তারপর বলেন, যাতে মুহাম্মাদ ﷺ জানেন যে তাঁরা তাঁদের রবের বাণী পৌঁছে দিয়েছেন। একই বর্ণনায় আছে, জিবরাঈল ওহীর কোনো অংশ নিয়েই চারজন প্রহরী ছাড়া নামেননি। এটি আয়াতের ব্যাপারে ইবন আব্বাসের (রাঃ) ব্যাখ্যা, নবী ﷺ-এর বাণী নয়। এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এখানে নবী ﷺ-এর কোনো হাদীস যুক্ত করেনি।"
+          },
+          {
+            "en": "Ibn Kathir quotes the same chain from Ibn Jarir, ending it at Sa'id, notes that Ibn Abi Hatim recorded it from Ya'qub al-Qummi, and adds that ad-Dahhak, as-Suddi and Yazid ibn Abi Habib said the same. Al-Qurtubi gives it as Ibn Jubayr's: Muhammad is to know that Jibril and those with him conveyed his Lord's message to him. Al-Baghawi reads the verse this way outright: the messenger is to know that the angels conveyed. On this view the guarded road runs from heaven to the Prophet ﷺ, and he is assured that it arrived intact.",
+            "bn": "ইবন কাসীর ইবন জারীর থেকে একই সনদ উদ্ধৃত করেন, তবে থামেন সাঈদে গিয়ে। তিনি জানান, ইবন আবী হাতিমও ইয়াকুব আল-কুম্মীর সূত্রে এটি বর্ণনা করেছেন, আর দাহহাক, সুদ্দী ও ইয়াযীদ ইবন আবী হাবীবও এমনই বলেছেন। কুরতুবী কথাটা ইবন জুবাইরের নামে আনেন: মুহাম্মাদ ﷺ জানবেন যে জিবরাঈল ও তাঁর সঙ্গীরা তাঁর রবের বাণী তাঁর কাছে পৌঁছে দিয়েছেন। বাগাভী সরাসরি এ অর্থই নেন: রসূল জানবেন যে ফেরেশতারা বাণী পৌঁছে দিয়েছেন। এ মত অনুযায়ী পাহারা-ঘেরা পথটা আসমান থেকে নবী ﷺ পর্যন্ত, আর তিনি নিশ্চিত হন যে বাণী অক্ষত অবস্থায় পৌঁছেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Deniers, Iblis, and Eavesdroppers",
+          "bn": "অস্বীকারকারী, ইবলীস ও চোরা শ্রোতা"
+        },
+        "p": [
+          {
+            "en": "A third answer turns to the opponents. Mujahid, in at-Tabari and Ibn Kathir: so that whoever belied the messengers may know that they conveyed the messages of their Lord. At-Tabari files it under the view that the idolaters are meant. Ibn Kathir sets beside it a report from al-'Awfi from Ibn 'Abbas: the watchers are angels following one another, guarding the Prophet from Shaytan until what he was sent with is made plain, so that the people of shirk may know. After both, Ibn Kathir remarks: wa fi hadha nazar, this is open to question.",
+            "bn": "তৃতীয় উত্তরে আসে বিরোধীদের কথা। তাবারী ও ইবন কাসীরে মুজাহিদের ব্যাখ্যা: যাতে রসূলদের যারা মিথ্যা বলেছে, তারা জানে যে রসূলরা তাদের রবের বাণী পৌঁছে দিয়েছেন। তাবারী এটিকে রাখেন সেই মতের ঘরে, যেখানে মুশরিকদের কথা বোঝানো হয়েছে। ইবন কাসীর এর পাশে আনেন আওফীর সূত্রে ইবন আব্বাসের (রাঃ) একটি বর্ণনা: পাহারাদাররা হলেন একের পর এক আসা ফেরেশতা। নবী ﷺ যা নিয়ে প্রেরিত, তা স্পষ্ট হওয়া পর্যন্ত তাঁরা তাঁকে শয়তান থেকে রক্ষা করেন, যাতে শিরকের লোকেরা জানে। দুটি বর্ণনার পরই ইবন কাসীর মন্তব্য করেন: ওয়া ফী হাযা নাযার, অর্থাৎ এ কথা প্রশ্নসাপেক্ষ।"
+          },
+          {
+            "en": "Al-Qurtubi widens the list with views each introduced by it was said. The messengers are to know that the angels conveyed. Any messenger at all is to know that the other messengers conveyed. Iblis is to know that the messages arrived free of his mixing and of his followers' theft. Ibn Qutayba, named by al-Qurtubi, says the jinn are to know that the messengers conveyed what came down to them, and that the jinn did not convey it by stealing a hearing. These readings speak of the parties the text speaks of, and license nothing against any person or community living today.",
+            "bn": "কুরতুবী তালিকাটা আরও বড় করেন, প্রতিটি মত 'বলা হয়েছে' দিয়ে শুরু করে। রসূলরা জানবেন যে ফেরেশতারা বাণী পৌঁছে দিয়েছেন। যেকোনো রসূল জানবেন যে অন্য রসূলরা বাণী পৌঁছে দিয়েছেন। ইবলীস জানবে যে বাণী তার মিশ্রণ আর তার সাঙ্গপাঙ্গদের চুরি থেকে মুক্ত থেকে পৌঁছেছে। কুরতুবী ইবন কুতাইবার নাম নিয়ে বলেন: জিনরা জানবে যে রসূলরা তাঁদের উপর নাজিল হওয়া বাণী পৌঁছে দিয়েছেন, আর জিনরা চুরি করে শুনে তা পৌঁছায়নি। এ ব্যাখ্যাগুলো কেবল সেই পক্ষগুলোর কথাই বলে, যাদের কথা আয়াতে আছে। আজ বেঁচে থাকা কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এগুলো কোনো অনুমতি দেয় না।"
+          },
+          {
+            "en": "One reading changes the vowel. Al-Baghawi reports that Ya'qub read li-yu'lama, with the first letter given damma: so that it may be known, meaning that people may know the messengers conveyed. Ibn Kathir relays this through al-Baghawi. Al-Qurtubi names the readers as Ibn 'Abbas, Mujahid, Humayd and Ya'qub, and says the body of readers read li-ya'lama, with the meanings already listed. On Ya'qub's reading the knowing passes to people at large, and the search for one subject falls away.",
+            "bn": "একটি কিরাআতে স্বরচিহ্ন বদলে যায়। বাগাভী জানান, ইয়াকুব পড়েছেন লিয়ু'লামা, প্রথম অক্ষরে পেশ দিয়ে: যাতে জানা যায়, অর্থাৎ মানুষ জানতে পারে যে রসূলরা বাণী পৌঁছে দিয়েছেন। ইবন কাসীর কথাটা বাগাভীর সূত্রেই আনেন। কুরতুবী এ কিরাআতের পাঠকদের নাম দেন ইবন আব্বাস (রাঃ), মুজাহিদ, হুমাইদ ও ইয়াকুব। তিনি বলেন, অধিকাংশ কারী পড়েছেন লিয়া'লামা, আর তার অর্থ ওপরে বলা মতগুলোই। ইয়াকুবের কিরাআতে জানার দায়িত্ব চলে যায় সাধারণ মানুষের কাছে। তখন একজন নির্দিষ্ট জ্ঞাতা খোঁজার প্রশ্নই আর থাকে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Allah Is the Knower",
+          "bn": "জ্ঞাতা যদি হন আল্লাহ"
+        },
+        "p": [
+          {
+            "en": "A last answer makes Allah the subject. Al-Qurtubi quotes az-Zajjaj: so that Allah may know that His messengers conveyed His messages, read with the plain ya'. Az-Zajjaj compares 3:142, where Allah has not yet known those of you who strive and known the patient, and explains: so that Allah knows it with a knowledge of witnessing, as He knew it as unseen. The knowing meant is knowledge of a thing as it actually happens, set beside the knowledge He already had of it before it happened.",
+            "bn": "শেষ উত্তরে জ্ঞাতা স্বয়ং আল্লাহ। কুরতুবী যাজ্জাজের কথা উদ্ধৃত করেন: যাতে আল্লাহ জানেন যে তাঁর রসূলরা তাঁর বাণী পৌঁছে দিয়েছেন, ইয়া-তে যবর দিয়ে সাধারণ পাঠে। যাজ্জাজ এর তুলনা দেন ৩:১৪২ আয়াতের সঙ্গে, যেখানে বলা হয়েছে আল্লাহ এখনো জানেননি তোমাদের মধ্যে কারা জিহাদ করেছে আর কারা ধৈর্যশীল। তাঁর ব্যাখ্যা: আল্লাহ বিষয়টি জানবেন প্রত্যক্ষ দেখার জ্ঞানে, যেমন তিনি তা অদৃশ্য অবস্থায় আগে থেকেই জানতেন। অর্থাৎ এখানে কথা হচ্ছে ঘটনাটি বাস্তবে ঘটার জ্ঞান নিয়ে। ঘটার আগে থেকেই তাঁর যে জ্ঞান ছিল, এটি তার পাশে রাখা হয়েছে।"
+          },
+          {
+            "en": "Ibn Kathir calls it possible that the pronoun returns to Allah, and says Ibn al-Jawzi relates this view in Zad al-Masir. The meaning, he explains, is that Allah guards His messengers with His angels so they can deliver, and guards the revelation He sends them, so that He may know they have conveyed. He compares 2:143 and 29:11, then adds a qualifier that must not be lost: Allah knows all things before they come to be, definitely and without doubt. That, he says, is why the verse goes on: and He has encompassed what is with them and counted every thing in number.",
+            "bn": "ইবন কাসীর বলেন, সর্বনামটি আল্লাহর দিকে ফেরাও সম্ভব। ইবনুল জাওযী যাদুল মাসীরে এ মত উল্লেখ করেছেন। অর্থটা তিনি এভাবে বোঝান: আল্লাহ ফেরেশতাদের দিয়ে তাঁর রসূলদের হেফাজত করেন, যাতে তাঁরা বাণী পৌঁছাতে পারেন। তাঁদের কাছে পাঠানো ওহীও তিনি হেফাজত করেন, যাতে তিনি জানেন যে তাঁরা পৌঁছে দিয়েছেন। তিনি এর তুলনা দেন ২:১৪৩ ও ২৯:১১ আয়াতের সঙ্গে। তারপর এমন এক শর্ত যোগ করেন, যা কিছুতেই বাদ দেওয়া চলে না: আল্লাহ সবকিছু ঘটার আগেই জানেন, নিশ্চিতভাবে, কোনো সন্দেহ ছাড়া। তাঁর মতে এ কারণেই আয়াত এরপর বলে: তাদের কাছে যা আছে তিনি তা ঘিরে রেখেছেন, আর প্রতিটি জিনিস গুনে রেখেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "His Knowledge Around Them",
+          "bn": "তাদের ঘিরে তাঁর জ্ঞান"
+        },
+        "p": [
+          {
+            "en": "Wa-ahata bima ladayhim. At-Tabari glosses it: He knew all that is with them. Al-Baghawi: Allah knew what is with the messengers, and nothing of it was hidden from Him. Al-Qurtubi widens the them: His knowledge has encompassed what is with the messengers and what is with the angels. As-Sa'di adds what they kept secret and what they made public. Al-Muyassar spells out the contents as laws, rulings and the rest, outward and inward, none of which escapes Him.",
+            "bn": "ওয়া আহাতা বিমা লাদাইহিম। তাবারীর ব্যাখ্যা: তাদের কাছে যা কিছু আছে, সবই তিনি জানেন। বাগাভী বলেন: রসূলদের কাছে যা আছে আল্লাহ তা জানেন, এর কিছুই তাঁর কাছে গোপন থাকে না। কুরতুবী 'তাদের' পরিধি বাড়িয়ে দেন: তাঁর জ্ঞান ঘিরে রেখেছে রসূলদের কাছে যা আছে তা-ও, ফেরেশতাদের কাছে যা আছে তা-ও। সা'দী যোগ করেন, তারা যা গোপন রেখেছে আর যা প্রকাশ করেছে। মুয়াসসার জিনিসগুলোর নাম দেয়: শরীয়ত, বিধিবিধান ও অন্য সবকিছু, প্রকাশ্য ও গোপন। এর কোনোটিই তাঁর জ্ঞানের বাইরে যায় না।"
+          },
+          {
+            "en": "As-Sa'di, notably, does not name the knower in li-ya'lama. He glosses it only with the words by that, meaning by the guarding, and adds that they conveyed by the means Allah made for them. Whatever the subject, the clause that follows leaves nothing outside Allah's knowledge, and Ibn Kathir cites it as the sign that Allah knows all things before they come to be. The messengers carried the messages, the angels guarded them, and Allah held both the carriers and what they carried.",
+            "bn": "লক্ষ করার মতো ব্যাপার, সা'দী লিয়া'লামা-র জ্ঞাতার নাম বলেন না। তিনি শুধু যোগ করেন 'এর দ্বারা', অর্থাৎ ওই পাহারার দ্বারা। সঙ্গে বলেন, আল্লাহ তাঁদের জন্য যেসব উপায় করে দিয়েছেন, সেগুলোর মাধ্যমেই তাঁরা বাণী পৌঁছে দিয়েছেন। জ্ঞাতা যে-ই হোন, পরের অংশ আল্লাহর জ্ঞানের বাইরে কিছুই রাখে না। ইবন কাসীর এ অংশকেই প্রমাণ হিসেবে দেখান যে আল্লাহ সবকিছু ঘটার আগেই জানেন। রসূলরা বাণী বহন করেছেন, ফেরেশতারা পাহারা দিয়েছেন, আর বাহক ও বাহিত বাণী দুটোই ছিল আল্লাহর জ্ঞানের মুঠোয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Each Thing Held by Number",
+          "bn": "প্রতিটি জিনিস সংখ্যায় গোনা"
+        },
+        "p": [
+          {
+            "en": "Wa-ahsa kulla shay'in 'adada. At-Tabari: He knew the number of all things, and none of them was hidden from Him. Al-Baghawi quotes Ibn 'Abbas: He counted what He created and knew its number, and knowledge of nothing escaped Him, even the weights of the tiniest specks and of mustard seeds. Al-Qurtubi and al-Baghawi both parse 'adadan two ways: as a state, He counted every thing in the state of number, or as a verbal noun, He counted every thing with a counting. Al-Qurtubi then calls Him al-Muhsi, al-Muhit, al-'Alim and al-Hafiz of every thing.",
+            "bn": "ওয়া আহসা কুল্লা শাইয়িন আদাদা। তাবারীর ব্যাখ্যা: তিনি সব জিনিসের সংখ্যা জানেন, কোনোটিই তাঁর কাছে গোপন নয়। বাগাভী ইবন আব্বাসের (রাঃ) কথা আনেন: তিনি যা সৃষ্টি করেছেন তা গুনে রেখেছেন, তার সংখ্যা জানেন। কোনো কিছুর জ্ঞানই তাঁর হাতছাড়া হয়নি, এমনকি অতি ক্ষুদ্র কণা আর সরিষার দানার ওজনও না। কুরতুবী ও বাগাভী দুজনেই 'আদাদান' শব্দের দুটি ব্যাকরণগত ব্যাখ্যা দেন। হয় এটি অবস্থা বোঝায়: তিনি প্রতিটি জিনিস সংখ্যার অবস্থায় গুনেছেন। নয়তো এটি ক্রিয়াবাচক বিশেষ্য: তিনি প্রতিটি জিনিস গুনে গুনে রেখেছেন। এরপর কুরতুবী তাঁকে বলেন প্রতিটি জিনিসের আল-মুহসী, আল-মুহীত, আল-আলীম ও আল-হাফীয।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an makes the count concrete. Allah, it says, knows the exact number of particles in the mountains, of drops in all the oceans, of drops in every rainfall, and of leaves on all the trees in the world. Its stated aim is that no one should misunderstand the exception clause in the verses just before: the whole of the unseen is reserved for Allah alone. Ma'arif refers the reader to 27:65 for the full discussion, where none in the heavens and the earth knows the unseen except Allah.",
+            "bn": "মাআরিফুল কুরআন হিসাবটাকে চোখের সামনে এনে দেয়। সেখানে বলা হয়েছে, পাহাড়গুলোতে কতগুলো কণা আছে, সব সাগরে কত ফোঁটা পানি, প্রতিটি বৃষ্টিতে কত ফোঁটা ঝরে, আর দুনিয়ার সব গাছে কতগুলো পাতা, আল্লাহ তার সঠিক সংখ্যা জানেন। এর ঘোষিত উদ্দেশ্য, ঠিক আগের আয়াতগুলোর ব্যতিক্রমের অংশটা নিয়ে কেউ যেন ভুল না বোঝে: অদৃশ্যের পূর্ণ জ্ঞান একমাত্র আল্লাহর। বিস্তারিত আলোচনার জন্য মাআরিফুল কুরআন পাঠককে পাঠায় ২৭:৬৫ আয়াতে, যেখানে বলা হয়েছে আসমান ও জমিনে আল্লাহ ছাড়া কেউ অদৃশ্যের খবর জানে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Al-Jinn Leaves Behind",
+          "bn": "সূরা জিন যা রেখে যায়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di closes the surah with a list of its benefits. The jinn exist, and they are responsible beings, commanded and forbidden and repaid for their deeds. The Messenger of Allah ﷺ was sent to the jinn as he was sent to mankind, since Allah turned a group of jinn towards him to listen to what was revealed and carry it to their people. Among the other benefits he counts the jinn's intelligence and courtesy in speech, Allah's care for His Messenger and His guarding of what he brought, and that knowledge of the unseen belongs to Allah alone.",
+            "bn": "সূরার শেষে সা'দী এর শিক্ষাগুলোর একটা তালিকা দেন। জিনদের অস্তিত্ব আছে, আর তারা দায়বদ্ধ সৃষ্টি: তাদের আদেশ দেওয়া হয়, নিষেধ করা হয়, আর আমলের প্রতিদান দেওয়া হয়। রাসূলুল্লাহ ﷺ যেমন মানুষের রসূল, তেমনি জিনদেরও রসূল। কারণ আল্লাহ একদল জিনকে তাঁর দিকে ফিরিয়ে দিয়েছিলেন, যাতে তারা তাঁর কাছে নাজিল হওয়া বাণী শোনে আর নিজেদের জাতির কাছে পৌঁছে দেয়। অন্য শিক্ষার মধ্যে তিনি গোনেন জিনদের বুদ্ধি ও কথাবার্তায় শিষ্টাচার, নিজের রসূলের প্রতি আল্লাহর যত্ন, তিনি যা এনেছেন তার হেফাজত, আর এ কথা যে অদৃশ্যের জ্ঞান একমাত্র আল্লাহর।"
+          },
+          {
+            "en": "He also draws out the surah's case against shirk: if the Messenger ﷺ owns no benefit or harm for anyone, not even for himself, then no creature deserves even a speck's weight of worship. The last verse gathers that case together. The messengers delivered, guarded on every side, and He who sent them holds all that they hold and has counted every thing. For a reader the message has arrived whole. What remains is to receive it whole, pass it on with nothing added, and live knowing that nothing done falls outside the count.",
+            "bn": "সা'দী সূরাটি থেকে শিরকের বিরুদ্ধে যুক্তিও বের করে আনেন: রাসূলুল্লাহ ﷺ যদি কারও উপকার বা ক্ষতির মালিক না হন, এমনকি নিজেরও না, তাহলে কোনো সৃষ্টি এক কণা পরিমাণ ইবাদতেরও হকদার নয়। শেষ আয়াত সেই যুক্তিকে এক জায়গায় জড়ো করে। রসূলরা বাণী পৌঁছে দিয়েছেন, চারদিক থেকে পাহারায় ঘেরা অবস্থায়। আর যিনি তাঁদের পাঠিয়েছেন, তাঁদের কাছে যা আছে সবই তাঁর জ্ঞানে, প্রতিটি জিনিস তাঁর গোনা। পাঠকের কাছে বাণী পৌঁছেছে পুরোটা। এখন বাকি কাজ হলো পুরোটা গ্রহণ করা, কিছু না জুড়ে অন্যকে পৌঁছে দেওয়া, আর এ কথা মনে রেখে বাঁচা যে কোনো আমলই হিসাবের বাইরে পড়ে না।"
+          }
+        ]
+      }
+    ]
   }
 });
