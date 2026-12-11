@@ -3099,6 +3099,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "69:50": {
+    "sections": [
+      {
+        "h": {
+          "en": "Four Words After the Deniers",
+          "bn": "অস্বীকারকারীদের পরে চার শব্দ"
+        },
+        "p": [
+          {
+            "en": "Wa innahu la-hasratun 'ala al-kafirin: and indeed, it is a regret upon the disbelievers. The verse has four words in the Arabic, one of the short sentences that close Surat al-Haqqah. In 69:48 the Book is called a reminder for the God-conscious. In 69:49 Allah says He knows that among the hearers are deniers. This verse then names what that denial comes to, and 69:51 calls the Book the truth of certainty. Each of the three statements about the Book opens with the same wa innahu, and indeed it.",
+            "bn": "ওয়া ইন্নাহু লা-হাসরাতুন 'আলাল কাফিরীন: আর নিশ্চয়ই এটা কাফিরদের জন্য আফসোস। আরবিতে আয়াতটি চারটি শব্দের। সূরা আল-হাক্কাহ যে কয়েকটি ছোট বাক্যে শেষ হয়, এটি তারই একটি। ৬৯:৪৮ আয়াতে কিতাবকে বলা হয়েছে মুত্তাকীদের জন্য উপদেশ। ৬৯:৪৯ আয়াতে আল্লাহ বলেন, তিনি জানেন শ্রোতাদের মধ্যে অস্বীকারকারী আছে। এরপর এ আয়াত জানায়, সেই অস্বীকারের পরিণতি কী। আর ৬৯:৫১ আয়াত কিতাবকে বলে নিশ্চিত সত্য। কিতাব সম্পর্কে এই তিনটি বাক্যই শুরু হয়েছে একই শব্দে: ওয়া ইন্নাহু, আর নিশ্চয়ই এটা।"
+          },
+          {
+            "en": "The grammar is plain. Innahu joins the particle of emphasis inna to a pronoun, la-hasratun adds the lam of emphasis to the noun, and 'ala al-kafirin says on whom the regret falls. The noun is indefinite. What the verse leaves unstated is the referent of the pronoun and the time the regret arrives, and those two gaps are where the commentators' readings part. The sections below set out what each of them says, in the texts fetched for this verse. None of those texts attaches a hadith to it.",
+            "bn": "ব্যাকরণ সহজ। ইন্নাহু শব্দে জোর বোঝানোর অব্যয় ইন্না যুক্ত হয়েছে একটি সর্বনামের সাথে। লা-হাসরাতুন শব্দে বিশেষ্যের আগে বসেছে জোরের লাম। আর 'আলাল কাফিরীন জানায়, আফসোসটা কার উপর পড়বে। বিশেষ্যটি অনির্দিষ্ট। আয়াত দুটি কথা খুলে বলেনি: সর্বনামটি কাকে বোঝায়, আর আফসোস কখন আসবে। তাফসীরকারদের ব্যাখ্যা ঠিক এই দুই জায়গাতেই আলাদা হয়ে যায়। এ আয়াতের জন্য যেসব তাফসীর সংগ্রহ করা হয়েছে, তাতে কে কী বলেছেন, পরের অংশগুলোতে তা তুলে ধরা হল। সেগুলোর কোনোটিই এ আয়াতের সাথে কোনো হাদীস যুক্ত করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hasrah Glossed as Remorse",
+          "bn": "হাসরাহ মানে অনুশোচনা"
+        },
+        "p": [
+          {
+            "en": "On the word itself the sources agree. Al-Qurtubi defines it in a bare equation: wa-l-hasratu an-nadamah, and hasrah is remorse. At-Tabari pairs the two nouns in his paraphrase, hasratun wa nadamatun, regret and remorse. Ibn Kathir relays a report that Ibn Abi Hatim gives through as-Suddi from Abu Malik, who explains the phrase with a single word, la-nadamatun, a remorse. Al-Muyassar, which treats 69:49 to 69:52 together, renders it la-nadamatun 'azimatun, a great remorse, adding an adjective the verse itself leaves to its indefinite noun.",
+            "bn": "শব্দটির অর্থ নিয়ে উৎসগুলো একমত। কুরতুবী ছোট্ট এক সমীকরণে এর সংজ্ঞা দেন: ওয়াল-হাসরাতুন নাদামাহ, অর্থাৎ হাসরাহ মানে অনুশোচনা। তাবারী নিজের ব্যাখ্যায় দুটি বিশেষ্য পাশাপাশি রাখেন: হাসরাতুন ওয়া নাদামাতুন, আফসোস ও অনুশোচনা। ইবন কাসীর একটি বর্ণনা উল্লেখ করেন, যা ইবন আবী হাতিম সুদ্দীর সূত্রে আবু মালিক থেকে এনেছেন। আবু মালিক কথাটির ব্যাখ্যা দেন এক শব্দে: লা-নাদামাতুন, এক অনুশোচনা। মুয়াসসার ৬৯:৪৯ থেকে ৬৯:৫২ পর্যন্ত একসাথে ব্যাখ্যা করে। সেখানে এর রূপ লা-নাদামাতুন 'আযীমাহ, এক বিরাট অনুশোচনা। আয়াত যে কথা অনির্দিষ্ট বিশেষ্যের উপর ছেড়ে দিয়েছে, মুয়াসসার সেখানে একটি বিশেষণ জুড়ে দেয়।"
+          },
+          {
+            "en": "Nadamah is the regret of someone looking back at what they did or failed to do, and that is the sense all four glosses fix. It is not the sorrow of bad luck. The verse does not say the disbelievers will be sad; it says that something will be a remorse upon them, a weight that lies on them. Which thing that is, the denial or the Book, the next sections take up.",
+            "bn": "নাদামাহ হল সেই আফসোস, যা মানুষ টের পায় নিজের করা বা না-করা কাজের দিকে ফিরে তাকিয়ে। চারটি ব্যাখ্যাই শব্দটিকে এই অর্থে বেঁধে দেয়। দুর্ভাগ্যের দুঃখ এটা নয়। আয়াত বলছে না যে কাফিররা মন খারাপ করবে। বলছে, একটা কিছু তাদের উপর অনুশোচনা হয়ে চেপে বসবে, যেন বোঝা। সেই জিনিসটা কী, অস্বীকার নাকি কিতাব, পরের অংশগুলো সে প্রশ্ন নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Root Recurs",
+          "bn": "একই ধাতু আর কোথায়"
+        },
+        "p": [
+          {
+            "en": "The root h-s-r appears in twelve places in the Qur'an. In three it means exhaustion, not regret: the spender left blamed and insolvent in 17:29, the angels who do not tire in 21:19, and the gaze returning fatigued in 67:4. In the other nine it is regret, and two of those use the very construction of this verse, hasrah followed by 'ala. In 2:167 Allah will show them their deeds as regrets upon them, and in 8:36 the wealth spent to turn people from His way becomes a regret upon them.",
+            "bn": "হ-স-র ধাতুটি কুরআনে বারোটি জায়গায় এসেছে। এর তিনটিতে অর্থ আফসোস নয়, ক্লান্তি বা নিঃশেষ হয়ে যাওয়া। ১৭:২৯ আয়াতে আছে অতিরিক্ত খরচ করে তিরস্কৃত ও নিঃস্ব হয়ে বসে থাকার কথা। ২১:১৯ আয়াতে ফেরেশতারা ইবাদতে ক্লান্ত হন না। ৬৭:৪ আয়াতে দৃষ্টি ক্লান্ত হয়ে ফিরে আসে। বাকি নয়টিতে অর্থ আফসোস। তার দুটিতে ঠিক এ আয়াতের গঠন: হাসরাহ, তারপর 'আলা। ২:১৬৭ আয়াতে আল্লাহ তাদের আমলগুলোকে তাদের জন্য আফসোস হিসেবে দেখাবেন। আর ৮:৩৬ আয়াতে আল্লাহর পথ থেকে মানুষকে ফেরাতে যে সম্পদ খরচ হয়, তা তাদের জন্য আফসোস হয়ে দাঁড়ায়।"
+          },
+          {
+            "en": "In both of those verses the regret is made of something the people themselves owned or did. Elsewhere the word is a cry: ya hasratana, oh our regret, over what we neglected, in 6:31, and ya hasrata, oh my regret, in 39:56. In 19:39 the Prophet ﷺ is told to warn them of yawm al-hasrah, the Day of Regret. These verses are gathered here to show the word's range in the Qur'an's own usage; none of the commentators consulted cites them on this verse, and none of them is offered as its explanation.",
+            "bn": "ওই দুই আয়াতেই আফসোসের উপাদান মানুষের নিজের মালিকানার জিনিস বা নিজের কাজ। অন্য জায়গায় শব্দটি এক আর্তনাদ। ৬:৩১ আয়াতে: ইয়া হাসরাতানা, হায় আমাদের আফসোস, যা অবহেলা করেছি তার জন্য। ৩৯:৫৬ আয়াতে: ইয়া হাসরাতা, হায় আমার আফসোস। আর ১৯:৩৯ আয়াতে নবী ﷺ-কে বলা হয়েছে, তাদের সতর্ক করুন ইয়াওমুল হাসরাহ, আফসোসের দিন সম্পর্কে। কুরআনের নিজের ব্যবহারে শব্দটির পরিসর দেখাতেই আয়াতগুলো এখানে একত্র করা হল। যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এ আয়াতের আলোচনায় এগুলো আনেনি। এর কোনোটিকে এ আয়াতের ব্যাখ্যা হিসেবেও পেশ করা হচ্ছে না।"
+          },
+          {
+            "en": "Those verses settle nothing about this verse, but they show what kind of regret the word can carry. In the four just cited, 2:167, 8:36, 6:31 and 39:56, it is felt by people who once had a choice, and felt too late to change it: deeds already done, wealth already spent, a duty already neglected. And the warning of 19:39 is given while its hearers are still, in that verse's words, in heedlessness.",
+            "bn": "এ আয়াতগুলো আমাদের আয়াতের কোনো প্রশ্নের মীমাংসা করে না। তবে শব্দটি কোন ধরনের আফসোস বহন করতে পারে, তা দেখায়। ওপরে উল্লেখ করা চারটি আয়াতে, ২:১৬৭, ৮:৩৬, ৬:৩১ ও ৩৯:৫৬, আফসোস টের পায় এমন মানুষ, যার সামনে একসময় বেছে নেওয়ার সুযোগ ছিল। আর টের পায় এত দেরিতে যে তা আর বদলানো যায় না: আমল করা হয়ে গেছে, সম্পদ খরচ হয়ে গেছে, দায়িত্বে অবহেলা হয়ে গেছে। আর ১৯:৩৯ আয়াতের সতর্কবাণী দেওয়া হয় এমন সময়, যখন শ্রোতারা সে আয়াতের ভাষায় এখনো উদাসীন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Denial Itself as Regret",
+          "bn": "অস্বীকারই যখন আফসোস"
+        },
+        "p": [
+          {
+            "en": "At-Tabari takes the pronoun to mean the denial. His paraphrase reads: and the denial of it is a regret and a remorse upon those who disbelieve in the Qur'an, on the Day of Resurrection. He adds that the people of interpretation said something similar, and gives one of them by chain, from Bishr through Yazid and Sa'id to Qatadah, who said of the verse: that is on the Day of Resurrection. Ibn Kathir opens his comment by quoting this reading from Ibn Jarir, that is at-Tabari, and notes that he relays the same from Qatadah.",
+            "bn": "তাবারী সর্বনামটির অর্থ ধরেন অস্বীকার। তাঁর ব্যাখ্যা এরকম: আর কুরআনকে মিথ্যা বলা কিয়ামতের দিন কুরআন অস্বীকারকারীদের জন্য আফসোস ও অনুশোচনা হবে। তিনি যোগ করেন, তাফসীরবিদরাও এমনই বলেছেন। তাঁদের একজনের কথা তিনি সনদসহ আনেন: বিশর থেকে ইয়াযীদ ও সাঈদ হয়ে কাতাদা পর্যন্ত। কাতাদা আয়াতটি সম্পর্কে বলেছেন: সেটা কিয়ামতের দিন। ইবন কাসীর তাঁর আলোচনা শুরুই করেন ইবন জারীর, অর্থাৎ তাবারীর এই ব্যাখ্যা উদ্ধৃত করে। সাথে উল্লেখ করেন, তাবারী কাতাদা থেকেও একই কথা বর্ণনা করেছেন।"
+          },
+          {
+            "en": "Al-Qurtubi's first line says the same in two words, ya'ni at-takdhib, meaning the denial, stated without attribution. Al-Muyassar, reading 69:49 and 69:50 as one thought, says that some deny this Qur'an despite the clarity of its verses, and that the denial of it is a great remorse upon them. The noun takdhib does not occur in the verse. The verse just before names the mukadhdhibin, the deniers, and takdhib is the act that word is formed from; on this reading, the pronoun reaches back to what those deniers do.",
+            "bn": "কুরতুবীর প্রথম কথাও তাই, মাত্র দুই শব্দে: ইয়া'নিত তাকযীব, অর্থাৎ অস্বীকার। কথাটি তিনি কারও নামে বলেননি। মুয়াসসার ৬৯:৪৯ আর ৬৯:৫০ একটি ভাবনা হিসেবে পড়ে। সেখানে বলা হয়েছে, আয়াতগুলো স্পষ্ট হওয়া সত্ত্বেও কেউ কেউ এ কুরআনকে মিথ্যা বলে, আর এই মিথ্যা বলাই তাদের জন্য বিরাট অনুশোচনা। তাকযীব শব্দটি আয়াতে নেই। ঠিক আগের আয়াতে আছে মুকাযযিবীন, অস্বীকারকারীরা, আর তাকযীব সেই কাজ, যা থেকে শব্দটি গঠিত। এ ব্যাখ্যায় সর্বনামটি ফিরে যায় ওই অস্বীকারকারীদের কাজের দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Or the Book Itself",
+          "bn": "নাকি কিতাবটিই"
+        },
+        "p": [
+          {
+            "en": "Two of the commentators also record a second referent. Al-Qurtubi gives it as a report, introduced with qila, it is said: and the Qur'an is a regret upon the disbelievers on the Day of Resurrection, when they see the reward of those who believed in it. Ibn Kathir offers it as a possibility of his own, wa yahtamil, and it is possible: the pronoun may return to the Qur'an, so that the Qur'an and belief in it are a regret upon the disbelievers fi nafs al-amr, in the actual reality of things.",
+            "bn": "দুজন তাফসীরকার দ্বিতীয় আরেকটি অর্থও উল্লেখ করেন। কুরতুবী সেটি আনেন একটি মত হিসেবে, কীলা, অর্থাৎ 'বলা হয়' বলে: আর কুরআন কিয়ামতের দিন কাফিরদের জন্য আফসোস হবে, যখন তারা দেখবে কুরআনে যারা ঈমান এনেছে তাদের প্রতিদান। ইবন কাসীর একে নিজের দিক থেকে একটি সম্ভাবনা হিসেবে পেশ করেন: ওয়া ইয়াহতামিল, আর এমনও হতে পারে। সর্বনামটি কুরআনের দিকে ফিরতে পারে। তখন অর্থ দাঁড়ায়, কুরআন এবং তার উপর ঈমান কাফিরদের জন্য আফসোস, ফী নাফসিল আমর, অর্থাৎ বাস্তবে যা ঘটে তার বিচারে।"
+          },
+          {
+            "en": "For that possibility Ibn Kathir brings two passages and does not comment on them further. One is 26:200 and 26:201, where Allah says He has thus made it enter the hearts of the criminals, and that they will not believe in it. The other is 34:54, where a barrier is set between them and what they desire. He then moves straight to 69:51 with the words wa li-hadha qala hahuna, and for this reason He said here. That link is discussed in the article on 69:51.",
+            "bn": "এই সম্ভাবনার পক্ষে ইবন কাসীর দুটি জায়গা থেকে আয়াত আনেন, এর বেশি ব্যাখ্যা দেন না। একটি ২৬:২০০ ও ২৬:২০১, যেখানে আল্লাহ বলেন, এভাবেই তিনি তা অপরাধীদের অন্তরে ঢুকিয়ে দিয়েছেন, আর তারা এর উপর ঈমান আনবে না। অন্যটি ৩৪:৫৪, যেখানে তাদের আর তাদের কামনার জিনিসের মাঝে আড়াল টেনে দেওয়া হয়। এরপর তিনি সোজা চলে যান ৬৯:৫১ আয়াতে, এই কথা বলে: ওয়া লি-হাযা কালা হাহুনা, আর এ কারণেই তিনি এখানে বলেছেন। সে যোগসূত্রের আলোচনা আছে ৬৯:৫১ আয়াতের প্রবন্ধে।"
+          },
+          {
+            "en": "Neither commentator calls the other reading wrong. Both put the denial first, and al-Qurtubi gives the Qur'an as a report while Ibn Kathir gives it as a possibility; this article leaves the two side by side. They do not feel the same. On the first, what weighs on the deniers is their own act, seen at last for what it was. On the second, it is the Book itself, which others took as guidance and which 69:48 calls a reminder, that becomes the thing they grieve over.",
+            "bn": "কোনো তাফসীরকারই অন্য ব্যাখ্যাকে ভুল বলেননি। দুজনেই অস্বীকারের ব্যাখ্যা আগে রাখেন। কুরতুবী কুরআনের ব্যাখ্যাটি আনেন একটি মত হিসেবে, ইবন কাসীর আনেন সম্ভাবনা হিসেবে। এ প্রবন্ধ দুটিকে পাশাপাশিই রাখছে। তবে দুটোর অনুভূতি এক নয়। প্রথম ব্যাখ্যায় অস্বীকারকারীদের উপর চেপে বসে তাদের নিজেদের কাজ, শেষ পর্যন্ত যা তার আসল চেহারায় ধরা পড়ে। দ্বিতীয় ব্যাখ্যায় সেটা খোদ কিতাব। অন্যরা যাকে পথনির্দেশ হিসেবে গ্রহণ করেছে, ৬৯:৪৮ আয়াত যাকে উপদেশ বলেছে, সেটাই হয়ে দাঁড়ায় তাদের শোকের বিষয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Day the Grief Arrives",
+          "bn": "আফসোস আসে কোন দিন"
+        },
+        "p": [
+          {
+            "en": "Most of the sources that name a time name the Day of Resurrection. At-Tabari writes it into his paraphrase, and Qatadah's report says nothing else: that is on the Day of Resurrection. Al-Baghawi's whole comment is one line: on the Day of Resurrection they will regret having abandoned belief in it. Al-Qurtubi's report places it on that Day too, when the deniers see the reward of those who believed. Al-Muyassar names two sights at once, when they see their own punishment and see the bliss of the believers in it.",
+            "bn": "যেসব উৎস সময়ের কথা বলে, তাদের বেশিরভাগই বলে কিয়ামতের দিন। তাবারী কথাটা নিজের ব্যাখ্যার ভেতরেই রেখেছেন, আর কাতাদার বর্ণনায় এর বাইরে কিছু নেই: সেটা কিয়ামতের দিন। বাগাভীর পুরো মন্তব্য একটি লাইনের: কিয়ামতের দিন তারা অনুশোচনা করবে যে এর উপর ঈমান আনা ছেড়ে দিয়েছিল। কুরতুবীর উল্লেখ করা মতও সেদিনের কথাই বলে, যখন অস্বীকারকারীরা দেখবে ঈমানদারদের প্রতিদান। মুয়াসসার একসাথে দুটি দৃশ্যের কথা বলে: যখন তারা দেখবে নিজেদের শাস্তি, আর দেখবে কুরআনে বিশ্বাসীদের সুখ-সম্ভোগ।"
+          },
+          {
+            "en": "Al-Qurtubi records one more view, again under qila, and it moves the regret into this world. On it, the hasrah is the anguish the disbelievers felt in their own lifetime, when they were challenged to bring a surah like it and could not meet the challenge. The challenge itself is in the Qur'an, for example in 2:23 and 10:38; al-Qurtubi does not cite those verses, and they are added here only to show where it is made. He gives this reading last and does not weigh it against the others.",
+            "bn": "কুরতুবী আরও একটি মত উল্লেখ করেন, এবারও কীলা বলে, আর এ মত আফসোসকে নিয়ে আসে দুনিয়ায়। এ মতে হাসরাহ হল সেই মনোবেদনা, যা কাফিররা নিজেদের জীবদ্দশাতেই টের পেয়েছিল। তাদের চ্যালেঞ্জ দেওয়া হয়েছিল এর মতো একটি সূরা এনে দেখাতে, আর তারা তা পারেনি। চ্যালেঞ্জটি কুরআনেই আছে, যেমন ২:২৩ ও ১০:৩৮ আয়াতে। কুরতুবী এ আয়াতগুলোর উল্লেখ করেননি। চ্যালেঞ্জ কোথায় দেওয়া হয়েছে, শুধু তা দেখাতেই এখানে যোগ করা হল। মতটি তিনি সবার শেষে আনেন, আর অন্যগুলোর সাথে তুলনা করে কোনো রায় দেন না।"
+          },
+          {
+            "en": "So the sources pull in two directions on timing, though not evenly. At-Tabari with Qatadah's report, al-Baghawi, al-Muyassar and al-Qurtubi's first report all place the regret on the Day; al-Qurtubi's final report alone places it in this world. That is a count of who says what, not a ruling between them. The two readings also differ in the feeling they describe. On the Day it is remorse at a refusal that can no longer be undone; in this world, on al-Qurtubi's last report, it is the frustration of opponents facing a challenge they could not meet.",
+            "bn": "সময়ের প্রশ্নে উৎসগুলো তাই দুই দিকে যায়, তবে সমান ভাগে নয়। কাতাদার বর্ণনাসহ তাবারী, বাগাভী, মুয়াসসার আর কুরতুবীর প্রথম উল্লেখিত মত, সবাই আফসোসকে রাখেন কিয়ামতের দিনে। শুধু কুরতুবীর শেষ উল্লেখিত মত একে রাখে দুনিয়ায়। এটা কে কী বলেছেন তার হিসাব মাত্র, দুই মতের মধ্যে কোনো রায় নয়। দুই ব্যাখ্যায় অনুভূতিটাও আলাদা। কিয়ামতের দিন তা এমন প্রত্যাখ্যানের অনুশোচনা, যা আর ফেরানো যায় না। আর কুরতুবীর শেষ উল্লেখিত মত অনুযায়ী দুনিয়ায় তা প্রতিপক্ষের সেই হতাশা, যারা এক চ্যালেঞ্জের মুখে দাঁড়িয়ে তার জবাব দিতে পারেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Slipped Through Their Hands",
+          "bn": "যা তাদের হাতছাড়া হল"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di does not stop at the pronoun; he describes the regret from the inside. When they disbelieved in it, he writes, and then saw what it had promised them, they were filled with regret that they had not been guided by it and had not yielded to its command. So the reward escaped them, they came into the severest punishment, and, in his closing words, taqatta'at bihim al-asbab, the means were cut off from them. His sentence moves in a line from refusal, to sight, to loss.",
+            "bn": "সা'দী সর্বনামের প্রশ্নে থেমে থাকেন না। আফসোসটা ভেতর থেকে কেমন, তিনি তা বর্ণনা করেন। তিনি লেখেন, তারা যখন এতে কুফরি করল, তারপর দেখল এ তাদের কী প্রতিশ্রুতি দিয়েছিল, তখন তারা আফসোসে ভরে গেল। আফসোস এজন্য যে তারা এর পথনির্দেশ নেয়নি, এর নির্দেশের সামনে মাথা নত করেনি। ফলে প্রতিদান তাদের হাতছাড়া হল, তারা পড়ল কঠিনতম শাস্তিতে। আর তাঁর শেষ কথায়, তাকাত্তা'আত বিহিমুল আসবাব, তাদের সব অবলম্বন ছিন্ন হয়ে গেল। তাঁর বাক্য এক টানে এগোয়: প্রত্যাখ্যান, তারপর চোখে দেখা, তারপর হারানো।"
+          },
+          {
+            "en": "His closing phrase is word for word the wording of 2:166, which pictures those who were followed disowning those who followed them, as they all see the punishment and the ties between them are cut. The very next verse, 2:167, is the one in which Allah shows them their deeds as regrets upon them. As-Sa'di does not cite that passage here; the match is noted only because the same three words stand in both. In his reading, the regret is measured by what was on offer and refused: guidance, a command to follow, and a reward.",
+            "bn": "তাঁর শেষ বাক্যাংশটি হুবহু ২:১৬৬ আয়াতের শব্দ। সেখানে যাদের অনুসরণ করা হত, তারা অনুসারীদের অস্বীকার করে। সবাই শাস্তি দেখে, আর তাদের মাঝের বন্ধন ছিন্ন হয়ে যায়। ঠিক পরের আয়াত ২:১৬৭, যেখানে আল্লাহ তাদের আমলগুলোকে তাদের জন্য আফসোস হিসেবে দেখান। সা'দী এখানে ওই আয়াতের উল্লেখ করেননি। একই তিনটি শব্দ দুই জায়গায় আছে বলেই মিলটুকু দেখানো হল। তাঁর ব্যাখ্যায় আফসোসের মাপ হল যা দেওয়া হয়েছিল আর ফিরিয়ে দেওয়া হয়েছে: পথনির্দেশ, মেনে চলার মতো আদেশ, আর প্রতিদান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Spoken of Those Who Die Denying",
+          "bn": "অস্বীকার নিয়ে যাদের মৃত্যু"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes a regret that falls on those who die denying the Qur'an; most of the sources that name a time place it on the Day of Resurrection. It is not a verdict on anyone living, and it licenses nothing against any person or community today. No reader can know who will feel this regret, and the verse gives no one the right to point at a neighbour, a relative or a people and name them. A life that is still going on is a choice that is still open.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি বর্ণনা করে সেই আফসোসের কথা, যা পড়বে কুরআন অস্বীকার করেই যাদের মৃত্যু হয় তাদের উপর। যেসব উৎস সময়ের কথা বলে, তাদের বেশিরভাগ একে রাখে কিয়ামতের দিনে। কোনো জীবিত মানুষের উপর এ আয়াত কোনো রায় নয়। আজকের কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এটা কিছুই বৈধ করে না। এ আফসোস কে টের পাবে, কোনো পাঠক তা জানে না। প্রতিবেশী, আত্মীয় বা কোনো জাতির দিকে আঙুল তুলে নাম ধরে বলার অধিকারও আয়াত কাউকে দেয়নি। যে জীবন এখনো চলছে, তার সামনে বেছে নেওয়ার পথ এখনো খোলা।"
+          },
+          {
+            "en": "What the verse hands the reader is a warning given in advance. The Qur'an does the same in 39:54 to 39:56, where the call to turn back to one's Lord comes with a reason: lest a soul should say, oh my regret over what I neglected in regard to Allah. The cry is reported now so that it need not be uttered then. Read that way, this verse is less about the disbelievers' fate than about the reader's present: the same Book that will be a regret upon some is, today, within reach of everyone who opens it.",
+            "bn": "আয়াত পাঠকের হাতে তুলে দেয় আগাম সতর্কবাণী। ৩৯:৫৪ থেকে ৩৯:৫৬ আয়াতেও কুরআন একই কাজ করে। সেখানে রবের দিকে ফিরে আসার ডাকের সাথে কারণও বলা হয়েছে: যাতে কাউকে বলতে না হয়, হায় আফসোস, আল্লাহর ব্যাপারে আমি কত অবহেলা করেছি! আর্তনাদটা এখনই শোনানো হয়, যাতে তখন তা মুখে আনতে না হয়। এভাবে পড়লে আয়াতটি কাফিরদের পরিণতির চেয়ে বেশি পাঠকের বর্তমান নিয়ে। যে কিতাব কারও কারও জন্য আফসোস হবে, আজ তা নাগালের মধ্যে আছে প্রত্যেকের, যে-ই তা খোলে।"
+          },
+          {
+            "en": "So the practical reading is simple and personal. Hold to the Qur'an now, while holding to it is still a choice and not a memory. Read it with the intention of being guided by it and of yielding to its command, the two things whose absence as-Sa'di names as the deniers' regret. Take up the instruction you have been putting off, and let a verse that unsettles you correct you rather than be argued away. Regret is for what was once within reach; this Book still is.",
+            "bn": "তাই বাস্তব শিক্ষাটা সহজ, আর একান্ত ব্যক্তিগত। কুরআনকে এখনই আঁকড়ে ধরুন, যতক্ষণ তা বেছে নেওয়ার বিষয়, স্মৃতি নয়। পড়ুন এর পথনির্দেশ নেওয়ার আর এর আদেশ মেনে চলার নিয়তে। সা'দীর ব্যাখ্যায় অস্বীকারকারীদের আফসোস ঠিক এই দুটি জিনিস না থাকার জন্যই। যে নির্দেশ এতদিন পিছিয়ে রেখেছেন, তা হাতে নিন। কোনো আয়াত মনে অস্বস্তি জাগালে যুক্তি দিয়ে তাকে সরিয়ে না দিয়ে নিজেকে শুধরে নিতে দিন। আফসোস হয় একসময় নাগালে থাকা জিনিসের জন্য। এ কিতাব এখনো নাগালেই আছে।"
+          }
+        ]
+      }
+    ]
+  },
   "69:51": {
     "sections": [
       {

@@ -56683,6 +56683,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "No one outruns Allah, and no one's place is beyond replacing; hold yours by obedience, and trust that the One who made you can make you again.",
     "lessonBn": "কেউ আল্লাহকে পেছনে ফেলে পালাতে পারে না, আর কারও জায়গাই অপরিবর্তনীয় নয়। আনুগত্য দিয়ে নিজের জায়গা ধরে রাখুন, আর ভরসা রাখুন, যিনি আপনাকে বানিয়েছেন তিনি আবারও বানাতে পারেন।"
+  },
+  "69:50": {
+    "reflectionEn": "Right after saying that some will deny it, the surah says of the same Book: and it is a regret upon the disbelievers. Regret is rarely felt while the thing is being done. It comes later, when what was within reach has gone. The commentators read the word as remorse, felt most of all on the Day when the deniers see the punishment they were warned of and the reward of those who believed. The verse describes those who die rejecting it; it is not mine to pin on anyone living. It is mine to turn on myself. Which part of this Book have I set aside, telling myself I will come back to it later? What would I most regret having left unread, or read and never lived?",
+    "reflectionBn": "কেউ কেউ একে অস্বীকার করবে, এ কথা বলার ঠিক পরেই সূরাটি একই কিতাব সম্পর্কে বলে: আর এটা কাফিরদের জন্য আফসোস। কাজটা করার সময় আফসোস সাধারণত টের পাওয়া যায় না। সেটা আসে পরে, যখন হাতের কাছের জিনিসটা হাতছাড়া হয়ে গেছে। তাফসীরকারেরা শব্দটির অর্থ করেছেন অনুশোচনা। সবচেয়ে তীব্রভাবে তা আসবে সেদিন, যেদিন অস্বীকারকারীরা দেখবে যে শাস্তির কথা তাদের শোনানো হয়েছিল, আর দেখবে ঈমানদারদের প্রতিদান। আয়াতটি বলে তাদের কথা, যারা একে প্রত্যাখ্যান করেই মারা যায়। কোনো জীবিত মানুষের গায়ে এটা সেঁটে দেওয়া আমার কাজ নয়। আমার কাজ নিজের দিকে তাকানো। এ কিতাবের কোন অংশটা আমি সরিয়ে রেখেছি, এই বলে যে পরে দেখব? কোন জিনিসটা না পড়ে রেখে গেলে, কিংবা পড়েও জীবনে না আনলে, আমার সবচেয়ে বেশি আফসোস হবে?",
+    "pointsEn": [
+      "Which instruction in the Qur'an have I known for years and still keep putting off?",
+      "If the regret of that Day is over what was once within reach, what is within my reach today that I am letting pass?",
+      "When a verse says what I would rather not hear, do I argue it away, or let it correct me?",
+      "Do I ever read a verse like this one as a sentence on other people, instead of a warning to myself?",
+      "What one habit with the Qur'an would I be glad, on that Day, to have started this week?"
+    ],
+    "pointsBn": [
+      "কুরআনের কোন নির্দেশটা আমি বছরের পর বছর ধরে জানি, অথচ এখনো পিছিয়েই যাচ্ছি?",
+      "সেদিনের আফসোস যদি হয় একসময় হাতের নাগালে থাকা জিনিসের জন্য, তাহলে আজ আমার নাগালে কী আছে, যা আমি হাতছাড়া করছি?",
+      "কোনো আয়াত যখন এমন কথা বলে যা আমি শুনতে চাই না, তখন কি যুক্তি দিয়ে তা সরিয়ে দিই, নাকি নিজেকে শুধরে নিতে দিই?",
+      "এমন আয়াত পড়ে কি কখনো অন্যদের বিরুদ্ধে রায় বানিয়ে ফেলি, নিজের জন্য সতর্কবাণী না ভেবে?",
+      "কুরআনের সাথে কোন একটি অভ্যাস এ সপ্তাহে শুরু করলে সেদিন আমি খুশি হব?"
+    ],
+    "lessonEn": "Regret comes when what was within reach is gone; the Qur'an is within your reach now, so take hold of it today rather than grieve over it later.",
+    "lessonBn": "আফসোস আসে তখন, যখন হাতের নাগালের জিনিস হাতছাড়া হয়ে যায়। কুরআন এখন আপনার নাগালে আছে, তাই পরে আফসোস না করে আজই তা আঁকড়ে ধরুন।"
   }
 };
 
