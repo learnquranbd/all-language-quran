@@ -57895,6 +57895,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Paradise has ranks: some drink at the spring itself what others taste only as a mixture. Aim for nearness to Allah, not only for entry.",
     "lessonBn": "জান্নাতে মর্যাদার স্তর আছে: অন্যরা যা পায় শুধু মিশ্রণ হিসেবে, কেউ কেউ তা পান করেন সরাসরি ঝরনা থেকে। শুধু প্রবেশ নয়, আল্লাহর নৈকট্যকে লক্ষ্য বানান।"
+  },
+  "85:6": {
+    "reflectionEn": "Four Arabic words: when they were sitting over it. The fire is lit and the believers are being brought to it. On the reading most commentators give, the men who ordered it are not running or straining. They are seated, as people sit at a gathering, and one early report puts them on chairs. The verse gives no faces and no speeches, only a posture, and the posture says enough: the cruelty had become something to settle into. That is what makes the scene hard to read. Great wrongs are seldom kept going by fury alone; they are kept going by people who have grown comfortable beside them. Where have I sat down beside something I once could not bear to look at?",
+    "reflectionBn": "আরবিতে চারটি শব্দ: যখন তারা তার উপর বসে ছিল। আগুন জ্বলছে, মুমিনদের সেদিকে নিয়ে যাওয়া হচ্ছে। বেশির ভাগ তাফসীরকারের পাঠে যারা এ হুকুম দিয়েছিল, তারা ছুটোছুটি করছে না, ঘামও ঝরাচ্ছে না। তারা বসে আছে, মজলিসে লোকে যেভাবে বসে। একটি পুরোনো বর্ণনায় তো তাদের বসানো হয়েছে চেয়ারে। আয়াতটি কারও চেহারা দেখায় না, কারও কথাও শোনায় না। দেখায় শুধু বসার ভঙ্গি। আর সেটুকুই যথেষ্ট: নিষ্ঠুরতা তাদের কাছে আরাম করে বসার মতো জিনিস হয়ে গিয়েছিল। এ কারণেই দৃশ্যটা পড়া কঠিন। বড় অন্যায় শুধু রাগের জোরে টিকে থাকে না। টিকে থাকে তাদের জোরে, যারা তার পাশে বসে থাকতে অভ্যস্ত হয়ে গেছে। যে জিনিসের দিকে একসময় তাকাতেও পারতাম না, এখন কোথায় আমি তার পাশে আরাম করে বসে পড়েছি?",
+    "pointsEn": [
+      "What wrong around me have I grown used to sitting beside, that once would have troubled me for days?",
+      "When someone is mocked or pressed for their faith in my presence, do I stay in my seat, or do I at least refuse to be part of the audience?",
+      "Is there a gathering, a feed or a habit where other people's pain has become entertainment, and I have stopped noticing?",
+      "What seat should I never have taken, and what would it cost me to get up from it today?",
+      "Do I remember that the hour I sit through is seen, and that my place in it is part of the record?"
+    ],
+    "pointsBn": [
+      "চারপাশের কোন অন্যায়ের পাশে বসে থাকতে আমি অভ্যস্ত হয়ে গেছি, যা একসময় আমাকে কয়েক দিন অস্থির রাখত?",
+      "আমার সামনে কাউকে তার ঈমানের জন্য ঠাট্টা করা হলে বা চাপ দেওয়া হলে আমি কি চুপচাপ বসেই থাকি? নাকি অন্তত দর্শকের সারি থেকে সরে আসি?",
+      "এমন কোনো আসর, কোনো ফিড বা কোনো অভ্যাস কি আছে, যেখানে অন্যের কষ্ট বিনোদন হয়ে গেছে আর আমি তা খেয়ালই করি না?",
+      "কোন আসনে আমার বসাই উচিত ছিল না? আজ সেখান থেকে উঠে দাঁড়াতে আমার কী দাম দিতে হবে?",
+      "আমি কি মনে রাখি, যে সময়টা আমি বসে কাটাই তা দেখা হচ্ছে, আর সেখানে আমার জায়গাটাও হিসাবের খাতায় উঠছে?"
+    ],
+    "lessonEn": "Wrong is kept going by those who settle in beside it; notice what harm you have grown comfortable sitting near, and get up from that seat.",
+    "lessonBn": "অন্যায় টিকে থাকে তাদের জোরে, যারা তার পাশে আরাম করে বসে যায়। কোন ক্ষতির পাশে বসে থাকতে আপনি অভ্যস্ত হয়ে গেছেন, তা খেয়াল করুন, আর সেই আসন ছেড়ে উঠে দাঁড়ান।"
   }
 };
 

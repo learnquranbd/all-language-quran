@@ -307,6 +307,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "85:6": {
+    "sections": [
+      {
+        "h": {
+          "en": "Four Words and a Moment",
+          "bn": "চার শব্দ, একটি মুহূর্ত"
+        },
+        "p": [
+          {
+            "en": "Idh hum 'alayha qu'ud: when they were sitting over it. The verse is four Arabic words. Idh is a word of time, when; hum is a pronoun, they; 'alayha is a preposition with a feminine pronoun, over it; and qu'ud, the last word, is a plural noun meaning people seated. There is no verb of action anywhere in it. The verse does not say what anyone did at that moment. It says only where they were and how they were placed: seated, over something, at a particular time.",
+            "bn": "ইয হুম 'আলাইহা কু'ঊদ: যখন তারা তার উপর বসে ছিল। আরবিতে আয়াতটি চারটি শব্দের। ইয সময়ের শব্দ, মানে যখন। হুম সর্বনাম, মানে তারা। 'আলাইহা একটি অব্যয়ের সঙ্গে স্ত্রীলিঙ্গ সর্বনাম, মানে তার উপর। শেষ শব্দ কু'ঊদ বহুবচন বিশেষ্য, মানে উপবিষ্ট লোকেরা। পুরো আয়াতে কাজ বোঝানো কোনো ক্রিয়া নেই। সেই মুহূর্তে কে কী করছিল, আয়াত তা বলে না। বলে কেবল তারা কোথায় ছিল আর কীভাবে ছিল: বসে, কোনো কিছুর উপর, একটি নির্দিষ্ট সময়ে।"
+          },
+          {
+            "en": "The verse belongs to a short run. Verse 85:4 pronounces on the companions of the trench, 85:5 names the fire full of fuel, this verse seats people over it, and 85:7 adds that they were witnesses to what they did to the believers. The accounts of who these people were, and the long narration of the boy and the king, are set out in the entry on 85:4 and are not retold here. Al-Qurtubi gives the narration under this verse from Sahih Muslim, through Suhayb, and notes that at-Tirmidhi has it with the same meaning and grades his version hasan gharib.",
+            "bn": "আয়াতটি ছোট একটি ধারার অংশ। ৮৫:৪ আয়াত গর্তওয়ালাদের বিষয়ে রায় দেয়, ৮৫:৫ নাম নেয় ইন্ধনভরা আগুনের, এই আয়াত লোকদের বসায় তার উপর, আর ৮৫:৭ জানায় মুমিনদের সঙ্গে তারা যা করছিল, তার সাক্ষী ছিল তারা নিজেরাই। এরা কারা ছিল, সে নিয়ে নানা বর্ণনা আর বালক ও রাজার দীর্ঘ হাদীস ৮৫:৪ আয়াতের আলোচনায় আছে। এখানে সেসব আবার বলা হবে না। কুরতুবী এ আয়াতের নিচে হাদীসটি আনেন সহীহ মুসলিম থেকে, সুহাইব (রাঃ)-এর সূত্রে। তিনি জানান, তিরমিযীও একই অর্থে তা বর্ণনা করেছেন এবং নিজের বর্ণনাকে হাসান গারীব বলেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Dated by the Curse",
+          "bn": "অভিশাপের ঘড়ি"
+        },
+        "p": [
+          {
+            "en": "What does the word idh, when, attach to? Al-Qurtubi closes his comment on the verse with a short grammatical note: the word that governs idh is qutila, the verb that opens 85:4, so that the sense is: they were cursed at that time. On his reading the verse is not a loose scene set beside the curse. It dates the curse. The companions of the trench were cursed at the very hour they sat over the fire.",
+            "bn": "ইয, মানে যখন, শব্দটি কোন শব্দের সঙ্গে বাঁধা? কুরতুবী এ আয়াতের আলোচনা শেষ করেন ব্যাকরণের ছোট একটি মন্তব্যে। তাঁর মতে ইয শব্দটিকে নিয়ন্ত্রণ করছে কুতিলা, ৮৫:৪ আয়াতের প্রথম ক্রিয়া। অর্থ দাঁড়ায়: ঠিক সেই সময়েই তারা অভিশপ্ত হলো। এই পাঠে আয়াতটি অভিশাপের পাশে আলগা করে রাখা কোনো দৃশ্য নয়। আয়াতটি অভিশাপের সময় ঠিক করে দেয়। গর্তওয়ালারা অভিশপ্ত হয়েছিল ঠিক যখন তারা আগুনের উপর বসে ছিল।"
+          },
+          {
+            "en": "At-Tabari ties the verse to the one before it in a single running sentence: the fire full of fuel, when these disbelievers among the companions of the trench were over it. Al-Qurtubi opens in the same way, naming the seated ones as those who dug the trenches and sat over them, throwing the believers in. He places them at Najran, in the interval between 'Isa (AS) and Muhammad ﷺ, and adds a remark worth keeping: the narrators differ in their account of them, but the meaning is close.",
+            "bn": "তাবারী আগের আয়াতের সঙ্গে এ আয়াতকে জুড়ে দেন একটানা এক বাক্যে: ইন্ধনভরা আগুন, যখন গর্তওয়ালাদের মধ্যকার এই কাফেররা তার উপর ছিল। কুরতুবীও শুরু করেন একইভাবে। তাঁর ভাষায় উপবিষ্টরা হলো তারা, যারা গর্তগুলো খুঁড়েছিল আর তার উপর বসে মুমিনদের ভেতরে ছুড়ে ফেলছিল। তিনি তাদের স্থান দেন নাজরানে, ঈসা (আঃ) ও মুহাম্মাদ ﷺ-এর মধ্যবর্তী বিরতির কালে। তারপর একটি মনে রাখার মতো কথা যোগ করেন: তাদের ঘটনা নিয়ে বর্ণনাকারীদের মধ্যে মতভেদ আছে, তবে অর্থ কাছাকাছি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Over It, or Beside It",
+          "bn": "উপরে, নাকি পাশে"
+        },
+        "p": [
+          {
+            "en": "'Alayha means, on its face, over it, and the it is feminine: the fire, al-nar, named in 85:5. Did they sit on the fire itself? At-Tabari answers directly. The verse says over it, meaning over the fire, but the sense is that they sat on the edge of the trench. It was said over the fire, he explains, while what is meant is the brink of the trench, because the hearers knew what was meant. Speech can name the fire and leave the listener to place the seats where seats can be.",
+            "bn": "'আলাইহা শব্দের বাহ্যিক অর্থ তার উপর, আর সর্বনামটি স্ত্রীলিঙ্গ: আগুন, আন-নার, যার নাম এসেছে ৮৫:৫ আয়াতে। তাহলে কি তারা আগুনের ভেতরেই বসে ছিল? তাবারী সরাসরি উত্তর দেন। আয়াত বলছে তার উপর, মানে আগুনের উপর। কিন্তু অর্থ হলো, তারা বসে ছিল গর্তের কিনারায়। তাঁর ব্যাখ্যা: বলা হয়েছে আগুনের উপর, অথচ বোঝানো হয়েছে গর্তের ধার। কারণ শ্রোতারা জানত কী বোঝানো হচ্ছে। কথায় আগুনের নাম নেওয়া যায়, আর আসন কোথায় পাতা সম্ভব, তা শ্রোতা নিজেই বুঝে নেয়।"
+          },
+          {
+            "en": "Al-Qurtubi gives two ways to read the preposition. In the first, 'ala carries the sense of 'inda: by it, at it, so the verse means they were sitting by the fire. In the second, introduced with it is said, 'alayha points to what lies close to the fire, the near edges of the trench. He then cites a half-line of verse, wa-bata 'ala al-nari al-nada wa-l-muhallaq, in which generosity and al-Muhallaq spend the night 'ala the fire, where the preposition can only mean beside it.",
+            "bn": "কুরতুবী অব্যয়টির দুই রকম পাঠ দেন। প্রথম পাঠে 'আলা এসেছে 'ইনদা অর্থে, মানে কাছে বা পাশে। তাহলে আয়াতের অর্থ, তারা আগুনের পাশে বসে ছিল। দ্বিতীয় পাঠটি তিনি আনেন 'বলা হয়েছে' বলে: 'আলাইহা মানে আগুনের কাছাকাছি যা আছে, অর্থাৎ গর্তের কাছের কিনারাগুলো। এরপর তিনি কবিতার আধা পঙক্তি উদ্ধৃত করেন: ওয়া বাতা 'আলান নারিন নাদা ওয়াল মুহাল্লাক। সেখানে দানশীলতা আর মুহাল্লাক আগুনের 'আলা রাত কাটায়, আর সেখানে অব্যয়টির মানে আগুনের পাশে ছাড়া আর কিছু হতে পারে না।"
+          },
+          {
+            "en": "Al-Baghawi takes the first way in so many words: by the fire, seated, in order to torment the believers. The Muyassar keeps the image of height: seated over the trench, mulazimun lahu, keeping to it and not leaving it. So the commentators agree on the picture, people at the rim with the fire below them, and differ only in how they explain the preposition.",
+            "bn": "বাগাভী সোজাসুজি প্রথম পাঠটি নেন: আগুনের পাশে বসা, মুমিনদের শাস্তি দেওয়ার জন্য। মুয়াসসার উঁচু থেকে দেখার ছবিটা ধরে রাখে: গর্তের উপর বসা, মুলাযিমূনা লাহু, মানে সেখানে লেগে থাকা, ছেড়ে না যাওয়া। তাহলে ছবি নিয়ে তাফসীরকারেরা একমত: লোকেরা কিনারায়, আগুন তাদের নিচে। পার্থক্য কেবল অব্যয়টির ব্যাখ্যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seated on Chairs",
+          "bn": "চেয়ারে বসা লোকেরা"
+        },
+        "p": [
+          {
+            "en": "Qu'ud is the plural of qa'id, a person sitting, and the commentators fill in the posture. Al-Baghawi relays from Mujahid that they were sitting on chairs, kurasi, by the trench. Al-Qurtubi has them sitting over the trenches while throwing the believers in, so that the seat and the deed go together. The Muyassar's word, mulazimun, adds staying power: they kept to the place. Ibn Kathir's English rendering is plain, when they sat by it, and his Arabic gloss moves straight to watching what was done to those believers.",
+            "bn": "কু'ঊদ হলো কা'ইদ শব্দের বহুবচন, মানে যে বসে আছে। তাফসীরকারেরা এই বসার ভঙ্গিটা ভরাট করে দেন। বাগাভী মুজাহিদ থেকে বর্ণনা করেন, তারা গর্তের পাশে কুরাসী, মানে চেয়ারে বসে ছিল। কুরতুবীর বর্ণনায় তারা গর্তগুলোর উপর বসে আছে, আর বসে বসেই মুমিনদের ভেতরে ছুড়ে ফেলছে। আসন আর কাজ সেখানে একসঙ্গে চলে। মুয়াসসারের শব্দ মুলাযিমূন যোগ করে টিকে থাকার অর্থ: তারা জায়গাটা ছেড়ে যায়নি। ইবন কাসীরের ইংরেজি অনুবাদে সোজা কথা, যখন তারা তার পাশে বসেছিল। আর তাঁর আরবি ব্যাখ্যা সরাসরি চলে যায় দেখার কথায়: সেই মুমিনদের সঙ্গে যা করা হচ্ছিল, তারা তা দেখছিল।"
+          },
+          {
+            "en": "None of the commentators consulted pauses on why the verse chose sitting, so what follows is a reader's observation, not a report. A person who sits has stopped moving and means to stay. Chairs are set out for an occasion that is expected to last, and for people who expect to be comfortable through it. The verse says they were seated, and the commentators' details, the chairs, the keeping to the place, the throwing done from the seat, all point the same way.",
+            "bn": "আয়াত কেন বসার কথাই বেছে নিল, যেসব তাফসীর দেখা হয়েছে তার কোনোটিই সে প্রশ্নে থামেনি। তাই এখানে যা বলা হচ্ছে, তা পাঠকের নিজের ভাবনা, কোনো বর্ণনা নয়। যে বসে পড়ে, সে নড়াচড়া থামিয়েছে, আর থাকার ইচ্ছা নিয়েই বসেছে। চেয়ার পাতা হয় এমন অনুষ্ঠানের জন্য, যা কিছুক্ষণ চলবে বলে ধরে নেওয়া হয়, আর এমন লোকদের জন্য, যারা পুরো সময়টা আরামে কাটাতে চায়। আয়াত বলেছে, তারা বসে ছিল। আর তাফসীরকারদের খুঁটিনাটি, চেয়ার, জায়গা আঁকড়ে থাকা, আসনে বসেই ছুড়ে ফেলা, সবই একই দিকে ইশারা করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Sitting Is Meant",
+          "bn": "বসে ছিল কারা"
+        },
+        "p": [
+          {
+            "en": "Most of the commentaries name the seated ones as the persecutors, but at-Tabari records a different reading. Through his chain to Qatada, he reports that Qatada said of the fire full of fuel, when they were sitting over it: he means by that the believers. On this reading the pronoun hum points to those being held at the rim of the fire, not to those who put them there. The sitting would then be the believers' last moment at the edge, before they were thrown in.",
+            "bn": "বেশির ভাগ তাফসীরে উপবিষ্টরা হলো নির্যাতনকারীরা। তবে তাবারী একটি ভিন্ন পাঠ বর্ণনা করেন। নিজের সনদে তিনি কাতাদাহ থেকে আনেন, ইন্ধনভরা আগুন, যখন তারা তার উপর বসে ছিল, এ কথার ব্যাপারে কাতাদাহ বলেছেন: এর দ্বারা তিনি মুমিনদের বোঝাচ্ছেন। এই পাঠে হুম সর্বনামটি ইঙ্গিত করে তাদের দিকে, যাদের আগুনের কিনারায় এনে রাখা হয়েছিল। যারা তাদের সেখানে এনেছিল, তাদের দিকে নয়। সে ক্ষেত্রে বসে থাকাটা হবে ছুড়ে ফেলার আগে কিনারায় মুমিনদের শেষ মুহূর্ত।"
+          },
+          {
+            "en": "At-Tabari then explains where Qatada's reading comes from and why he does not accept it. It follows, he says, the view of those who took qutila ashab al-ukhdud to mean that the people of faith were the ones killed, so that the companions of the trench are the victims. He adds that he has already shown the correct reading to be otherwise, referring back to his argument on 85:4. The disagreement is real, and this article keeps it as a disagreement: Qatada against at-Tabari and most of the other commentaries.",
+            "bn": "এরপর তাবারী বুঝিয়ে বলেন, কাতাদাহর এ পাঠের উৎস কোথায়, আর কেন তিনি তা গ্রহণ করেন না। তাঁর মতে এটা তাদের মতের অনুসরণ, যারা কুতিলা আসহাবুল উখদূদের অর্থ ধরেছেন এভাবে: নিহত হয়েছিলেন ঈমানদারেরা। অর্থাৎ গর্তওয়ালারাই সেখানে মজলুম। তিনি যোগ করেন, সঠিক ব্যাখ্যা যে অন্য রকম, তা তিনি আগেই দেখিয়েছেন। ইঙ্গিতটা ৮৫:৪ আয়াতে তাঁর যুক্তির দিকে। মতভেদটা সত্যিকারের, আর এ লেখা তাকে মতভেদ হিসেবেই রাখছে। কাতাদাহর বিপরীতে তাবারী ও বাকি বেশির ভাগ তাফসীর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Endings in Al-Qurtubi",
+          "bn": "কুরতুবীর কাছে তিন পরিণতি"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi gives the same question a wider frame. He reads qutila first as a prayer against the disbelievers, that they be put far from Allah's mercy. Then, each with it is said, he records three other readings of what the word reports. In one, it tells of the believers: they were killed by the fire and were patient. In another, it tells of the oppressors, because it is reported that Allah took the souls of those thrown in before they reached the fire, and a fire came out of the trench and burned those sitting over it.",
+            "bn": "কুরতুবী একই প্রশ্নকে আরও বড় পরিসরে দেখেন। কুতিলা শব্দকে তিনি প্রথমে পড়েন কাফেরদের বিরুদ্ধে বদদোয়া হিসেবে, যেন তারা আল্লাহর রহমত থেকে দূরে সরে যায়। তারপর প্রতিটির আগে 'বলা হয়েছে' জুড়ে তিনি শব্দটি কী খবর দেয়, সে বিষয়ে আরও তিনটি পাঠ আনেন। এক পাঠে এটা মুমিনদের খবর: আগুনে তাঁরা নিহত হয়েছিলেন, আর সবর করেছিলেন। আরেক পাঠে এটা জালিমদের খবর। কারণ বর্ণিত আছে, যাদের ছুড়ে ফেলা হয়েছিল, আগুনে পৌঁছানোর আগেই আল্লাহ তাঁদের রূহ কবজ করে নেন। আর গর্ত থেকে আগুন বেরিয়ে এসে তার উপর বসে থাকা লোকদের পুড়িয়ে দেয়।"
+          },
+          {
+            "en": "In the third, which al-Qurtubi credits to an-Nahhas, the believers were saved and the fire burned those who sat. Earlier in the same comment he relays, from Abu Salih from Ibn 'Abbas, that the fire rose out of the trench until it stood forty cubits above the king and his companions and burned them. He gives these without full chains and does not choose among them, and neither does this article. The entry on 85:10 sets out the readings of a worldly burning that other commentators give there.",
+            "bn": "তৃতীয় পাঠটি কুরতুবী নাহহাসের নামে আনেন: মুমিনরা রক্ষা পেয়েছিলেন, আর যারা বসে ছিল, আগুন তাদেরই পুড়িয়েছিল। একই আলোচনার আগের অংশে তিনি আবূ সালিহের সূত্রে ইবন আব্বাস থেকে বর্ণনা করেন, আগুন গর্ত থেকে উঠে রাজা ও তার সঙ্গীদের মাথার চল্লিশ হাত উপরে পৌঁছে তাদের পুড়িয়ে দেয়। এসব তিনি পূর্ণ সনদ ছাড়াই আনেন, কোনোটিকে বেছে নেন না। এ লেখাও বেছে নিচ্ছে না। দুনিয়াতেই দহন হয়েছিল, এমন যেসব পাঠ অন্য তাফসীরকারেরা দেন, ৮৫:১০ আয়াতের আলোচনায় তা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Present While They Were Thrown",
+          "bn": "ছুড়ে ফেলার সময় হাজির"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di reads 85:5 to 85:7 together, as the verses that explain what the trench was, and then weighs the scene. This, he says, is among the greatest tyranny and hardness of heart there can be. They joined disbelief in Allah's signs and stubborn resistance to them with war on the people who held to them, tormenting them with a torment from which hearts split, and with their own presence beside them as they were thrown in. For as-Sa'di, being there was itself part of the cruelty.",
+            "bn": "সা'দী ৮৫:৫ থেকে ৮৫:৭ পর্যন্ত আয়াতগুলো একসঙ্গে পড়েন। তাঁর কাছে এগুলো ব্যাখ্যা করে গর্তটা আসলে কী ছিল। তারপর তিনি দৃশ্যটার ভার মাপেন। তাঁর ভাষায়, এটা স্বেচ্ছাচার আর হৃদয়ের কাঠিন্যের সবচেয়ে বড় রূপগুলোর একটি। আল্লাহর আয়াতকে অস্বীকার আর তার বিরুদ্ধে জেদ, এর সঙ্গে তারা যোগ করেছিল আয়াতে বিশ্বাসীদের বিরুদ্ধে যুদ্ধ। তাঁদের এমন শাস্তি দিয়েছিল, যাতে হৃদয় ফেটে যায়। আর তাঁদের ছুড়ে ফেলার সময় নিজেরা পাশে হাজির থেকেছিল। সা'দীর কাছে সেখানে উপস্থিত থাকাটাই নিষ্ঠুরতার একটা অংশ।"
+          },
+          {
+            "en": "The next verse, 85:7, which has no entry of its own yet, names that presence: they were shuhud, witnesses, to what they did to the believers, a word the Muyassar gives as hudur, present. Ibn Kathir's gloss, placed under 85:6, already joins the sitting and the watching: they were watching what was done to those believers. These reports describe a group of persecutors in a distant age, as the reports describe them. The verse describes what its text describes and licenses nothing against any living person or community.",
+            "bn": "পরের আয়াত ৮৫:৭, যার আলাদা আলোচনা এখনো নেই, এই উপস্থিতির নাম দেয়: মুমিনদের সঙ্গে তারা যা করছিল, তার শুহূদ, মানে সাক্ষী ছিল তারা। মুয়াসসার শব্দটির অর্থ দেয় হুদূর, মানে হাজির থাকা। ইবন কাসীরের ব্যাখ্যা, যা ৮৫:৬ আয়াতের নিচে রাখা, বসা আর দেখা, এ দুটি কথাকে আগেই জুড়ে দেয়: সেই মুমিনদের সঙ্গে যা করা হচ্ছিল, তারা তা দেখছিল। এসব বর্ণনা দূর অতীতের একদল নির্যাতনকারীর কথা বলে, বর্ণনাগুলো যেভাবে তাদের চিত্রিত করে। আয়াতের পাঠ যা বর্ণনা করে, আয়াত শুধু সেটুকুই বর্ণনা করে। জীবিত কোনো মানুষ বা কোনো জনগোষ্ঠীর বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Told to Steady Them",
+          "bn": "দৃঢ় রাখতেই শোনানো"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi closes his comment with a mas'ala, a point drawn out, from what he calls our scholars. Allah, they said, told the believers of this Ummah in this passage of the hardships met by those before them who held to His oneness, to console them. And the Prophet ﷺ told them the story of the boy so that they would be patient under the harm, pain and hardship they were facing, and take the boy as their example: his patience, his firmness in the truth, and his giving of himself so that his call would be made plain.",
+            "bn": "কুরতুবী তাঁর আলোচনা শেষ করেন একটি মাসআলা দিয়ে, যা তিনি আনেন 'আমাদের আলেমগণ' বলে। তাঁরা বলেছেন, এই আয়াতগুলোতে আল্লাহ এই উম্মাহর মুমিনদের জানিয়েছেন, তাঁদের আগে যারা তাওহীদে অটল ছিল, তারা কী কঠিন বিপদের মুখোমুখি হয়েছিল। উদ্দেশ্য তাঁদের মনে সান্ত্বনা দেওয়া। আর নবী ﷺ তাঁদের বালকটির কাহিনি শুনিয়েছিলেন, যাতে তাঁরা যে কষ্ট, যন্ত্রণা আর দুর্ভোগে ছিলেন, তাতে সবর করেন। বালকটিকে যেন আদর্শ হিসেবে নেন: তার সবর, সত্যের উপর তার অটলতা, আর নিজের দাওয়াত প্রকাশ করতে নিজেকে উৎসর্গ করা।"
+          },
+          {
+            "en": "They add that this was despite his young age, and that the monk too held to the truth until he was sawn apart, and that many others, once faith had settled in their hearts, bore being thrown into the fire and did not turn back from their religion. Al-Qurtubi then turns to the Companions who were tested by killing, crucifixion and severe torment and stayed patient, pointing to 'Asim and Khubayb and their fellows. In this reading the scene was told first to an early community under pressure, as company in hardship and a model of patience.",
+            "bn": "তাঁরা আরও বলেন, এসব সে করেছিল অল্প বয়সেই। পাদ্রিও সত্য আঁকড়ে ছিলেন, শেষে করাত দিয়ে তাঁকে চিরে ফেলা হয়। আর অনেকেই, অন্তরে ঈমান গেঁথে যাওয়ার পর, আগুনে নিক্ষিপ্ত হওয়া সহ্য করেছিলেন, দ্বীন থেকে ফিরে যাননি। কুরতুবী এরপর সেই সাহাবীদের কথা বলেন, যাঁদের হত্যা, শূলে চড়ানো আর কঠিন নির্যাতন দিয়ে পরীক্ষা করা হয়েছিল, আর তাঁরা সবর করেছিলেন। উদাহরণ হিসেবে তিনি আসিম ও খুবাইব এবং তাঁদের সঙ্গীদের দিকে ইঙ্গিত করেন। এই পাঠে দৃশ্যটি প্রথম শোনানো হয়েছিল চাপের মুখে থাকা এক প্রাথমিক সমাজকে, কষ্টের দিনে সঙ্গী আর সবরের নমুনা হিসেবে।"
+          },
+          {
+            "en": "Within the same mas'ala al-Qurtubi also raises, citing Ibn al-'Arabi, a legal question about whether this example of patience unto death remains in force, which belongs to the jurists and is not set out here. He also names two narrations. One, from Abu Sa'id al-Khudri, is recorded by at-Tirmidhi on speaking up for justice in the presence of power; at-Tirmidhi grades it hasan gharib, so it is only mentioned. The other, from Umayma, he gives only in part through Ibn Sanjar, without a grading, and it too is only mentioned.",
+            "bn": "একই মাসআলায় কুরতুবী ইবনুল আরাবীর কথা টেনে একটি ফিকহি প্রশ্নও তোলেন: মৃত্যু পর্যন্ত সবরের এই নজির এখনো বলবৎ কি না। প্রশ্নটি ফকীহদের বিষয়, তাই এখানে তা খুলে বলা হচ্ছে না। তিনি দুটি বর্ণনারও নাম নেন। একটি আবূ সাঈদ খুদরী (রাঃ) থেকে, তিরমিযী তা লিপিবদ্ধ করেছেন, বিষয় ক্ষমতাবানদের সামনে ন্যায়ের পক্ষে মুখ খোলা। তিরমিযী একে হাসান গারীব বলেছেন, তাই এখানে কেবল উল্লেখ করা হলো। অন্যটি উমাইমা থেকে, যা তিনি ইবন সানজারের সূত্রে আংশিক আনেন, কোনো মান নির্ণয় ছাড়া। সেটিও কেবল উল্লেখ করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rising From a Comfortable Seat",
+          "bn": "আরামের আসন ছেড়ে ওঠা"
+        },
+        "p": [
+          {
+            "en": "Most readers will never see a trench of fire, and this verse is not a map for finding its persecutors among people alive today. What it holds up instead is a posture. The persecutors in this reading did not only give an order and leave. They sat, on chairs by one report, kept to the place, and were present as the believers were thrown in. The cruelty had become something they could settle into, and as-Sa'di counts that presence as part of the tyranny and hardness of heart he describes.",
+            "bn": "বেশির ভাগ পাঠক কখনো আগুনের গর্ত দেখবেন না। আর এ আয়াত আজকের জীবিত মানুষের মধ্যে নির্যাতনকারী খুঁজে বের করার কোনো মানচিত্রও নয়। আয়াতটি বরং সামনে আনে একটি ভঙ্গি। এই পাঠে নির্যাতনকারীরা শুধু হুকুম দিয়ে চলে যায়নি। তারা বসে ছিল, এক বর্ণনায় চেয়ারে। জায়গাটা আঁকড়ে ছিল, আর মুমিনদের যখন ছুড়ে ফেলা হচ্ছিল, তখন হাজির ছিল। নিষ্ঠুরতা তাদের কাছে আরাম করে বসে থাকার মতো জিনিস হয়ে গিয়েছিল। সা'দী যে স্বেচ্ছাচার আর হৃদয়ের কাঠিন্যের কথা বলেন, এই উপস্থিতিকে তিনি তারই অংশ ধরেন।"
+          },
+          {
+            "en": "A reader can turn the question on themselves. Is there a wrong near me that I once could not look at and now sit through with ease: mockery of someone's faith in a gathering, a cruelty passed around as a joke, harm to a person that has become background? The verse does not ask the reader to judge anyone else's seat. It asks about the reader's own, and whether, if it should never have been taken, the reader can still get up from it.",
+            "bn": "পাঠক প্রশ্নটা নিজের দিকে ঘোরাতে পারেন। আমার আশপাশে কি এমন কোনো অন্যায় আছে, যার দিকে একসময় তাকাতেও পারতাম না, অথচ এখন স্বচ্ছন্দে বসে দেখি? হতে পারে কোনো আসরে কারও ঈমান নিয়ে ঠাট্টা, কৌতুকের নামে ছড়ানো কোনো নিষ্ঠুরতা, কিংবা কারও ক্ষতি, যা এখন শুধু পেছনের দৃশ্য। অন্য কে কোথায় বসেছে, তার বিচার করতে আয়াতটি পাঠককে বলে না। প্রশ্ন শুধু নিজের আসন নিয়ে: যদি সেখানে বসাই উচিত না হয়ে থাকে, তবে সেখান থেকে উঠে দাঁড়ানোর শক্তি কি এখনো আছে?"
+          }
+        ]
+      }
+    ]
+  },
   "85:8": {
     "sections": [
       {
