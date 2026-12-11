@@ -2631,6 +2631,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "74:50": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Picture for an Answer",
+          "bn": "প্রশ্নের জবাবে একটি ছবি"
+        },
+        "p": [
+          {
+            "en": "Ka-annahum humurun mustanfiratun: as if they were alarmed donkeys. In Arabic the verse is three words, and it comes straight after a question. Al-Muddaththir has let the people of the Fire list what brought them there, and 74:48 has said that the intercession of intercessors will not benefit them. Then 74:49 turns to the idolaters who were hearing the surah, as at-Tabari and al-Muyassar both name them: what is the matter with them, that they turn away from the reminder? The reply gives no reason. It gives a picture.",
+            "bn": "কাআন্নাহুম হুমুরুম মুসতানফিরাহ: তারা যেন ভয়ে সন্ত্রস্ত গাধা। আরবিতে আয়াতটি মাত্র তিনটি শব্দের, আর এটি আসে একটা প্রশ্নের ঠিক পরে। সূরা মুদ্দাসসির এর আগে জাহান্নামবাসীদের মুখে শুনিয়েছে, কোন কোন কারণে তারা সেখানে পৌঁছেছে। ৭৪:৪৮ আয়াত জানিয়ে দিয়েছে, সুপারিশকারীদের সুপারিশ তাদের কোনো কাজে আসবে না। এরপর ৭৪:৪৯ আয়াত ফিরে তাকায় সেই মুশরিকদের দিকে, যারা তখন সূরাটি শুনছিল। তাবারী ও মুয়াসসার দুজনেই তাদের এ নামেই চিহ্নিত করেন। প্রশ্ন হলো: তাদের হলো কী, উপদেশ থেকে তারা মুখ ফিরিয়ে নেয় কেন? জবাবে কোনো কারণ বলা হয় না। দেখানো হয় একটা ছবি।"
+          },
+          {
+            "en": "At-Tabari reads the three words as the second half of that question. What is the matter with these idolaters, he paraphrases, that they turn from the reminder, turning their backs on it as the bolting donkeys turn, fleeing from a qaswarah? Al-Muyassar likewise explains 74:49 to 74:51 together in one short passage. So the simile is not an ornament added after the argument. It is the Qur'an's answer to its own question, drawn as a scene the first hearers could see: a herd breaking into a run.",
+            "bn": "তাবারী এই তিনটি শব্দকে ওই প্রশ্নেরই দ্বিতীয় অর্ধেক হিসেবে পড়েন। তাঁর ব্যাখ্যায় কথাটা দাঁড়ায় এমন: এই মুশরিকদের হলো কী যে উপদেশ থেকে তারা মুখ ফিরিয়ে নেয়, পিঠ দেখিয়ে সরে যায় ঠিক যেভাবে পলায়নরত গাধার পাল কাসওয়ারা থেকে পালিয়ে পিঠ দেখায়? মুয়াসসারও ৭৪:৪৯ থেকে ৭৪:৫১ আয়াত একসঙ্গে, ছোট্ট এক অনুচ্ছেদে ব্যাখ্যা করেছে। তাই উপমাটা যুক্তির শেষে জুড়ে দেওয়া কোনো অলংকার নয়। নিজের প্রশ্নের জবাব কুরআন নিজেই দিয়েছে, আর দিয়েছে এমন এক দৃশ্য এঁকে যা প্রথম শ্রোতারা চোখের সামনে দেখতে পেত: একটা পাল হঠাৎ ছুট দিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Humur, the Wild Kind",
+          "bn": "হুমুর: বুনো জাতের গাধা"
+        },
+        "p": [
+          {
+            "en": "Humur is a plural, and al-Baghawi notes simply that it is the plural of himar, donkey. Which donkeys? Al-Qurtubi reports Ibn 'Abbas: he meant the wild donkeys. Ibn Kathir says the same in his own words, donkeys from among the wild donkeys, and al-Muyassar calls them wild donkeys that are violently shy. As-Sa'di too speaks of wild donkeys, and Ma'arif al-Qur'an translates the pair of verses as wild donkeys fleeing from a lion. Every source fetched here that names the kind names the wild one.",
+            "bn": "হুমুর বহুবচন। বাগাভী শুধু এটুকু বলেন যে শব্দটি হিমার, অর্থাৎ গাধার বহুবচন। কোন গাধা? কুরতুবী ইবন আব্বাস (রাঃ)-এর কথা উদ্ধৃত করেন: এখানে বুনো গাধা বোঝানো হয়েছে। ইবন কাসীরও নিজের ভাষায় একই কথা বলেন, এরা বুনো গাধাদেরই জাতের গাধা। মুয়াসসার বলে, এরা বুনো গাধা, ভীষণ ভীরু, সহজেই চমকে পালায়। সা'দীও বুনো গাধার কথাই বলেন। মাআরিফুল কুরআন দুই আয়াতের অনুবাদ করেছে এভাবে: যেন তারা সিংহের ভয়ে পালানো বুনো গাধা। এখানে পড়া উৎসগুলোর যেটিই গাধার জাত উল্লেখ করেছে, সেটিই বলেছে বুনো জাতের কথা।"
+          },
+          {
+            "en": "The detail shapes the picture. The verse's own word for the herd, mustanfirah, comes from the root n-f-r, which the commentators gloss with shying and running off. Al-Muyassar's phrase shadidat an-nifar, violently shy, is built from it, and so is Ibn Kathir's nifar, their shying from the truth. Read with these glosses, the simile is about flight and nothing else in the animal. The irony sits in the reality behind the picture: the herd runs from a predator, but the people ran from a reminder.",
+            "bn": "এই খুঁটিনাটিই ছবিটাকে আকার দেয়। পালটার জন্য আয়াত যে শব্দ বেছে নিয়েছে, মুসতানফিরাহ, তার মূল ন-ফ-র। তাফসীরকারেরা এর অর্থ করেন চমকে ওঠা আর ছুটে পালানো। মুয়াসসারের শাদীদাতুন নিফার, অর্থাৎ ভীষণ ভীরু, এই মূল থেকেই এসেছে। ইবন কাসীর যখন বলেন সত্য থেকে তাদের নিফার, মানে চমকে সরে যাওয়া, সেটাও একই মূলের শব্দ। এসব ব্যাখ্যা সামনে রাখলে বোঝা যায়, উপমাটা প্রাণীটির আর কোনো স্বভাব নিয়ে নয়, শুধু পালানো নিয়ে। পরিহাসটা লুকিয়ে আছে ছবির পেছনের বাস্তবে। পাল পালায় শিকারি জন্তুর ভয়ে, আর এই মানুষেরা পালিয়েছিল একটা উপদেশ থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Each One Startling the Next",
+          "bn": "একজনের ভয়ে আরেকজন ছোটে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di adds a detail the others leave unspoken. In their intense aversion from the reminder, he says, they are like wild donkeys that took fright and then set one another off, so that their running grew faster. A herd in his picture does not bolt one animal at a time. The first to shy starts the second, the second starts the third, and the speed of the whole is fed by the fear of each. On his gloss the image is collective: a crowd's flight, which grows because it is shared.",
+            "bn": "অন্যরা যে খুঁটিনাটি মুখে আনেননি, সা'দী সেটা যোগ করেন। তিনি বলেন, উপদেশের প্রতি তাদের তীব্র বিতৃষ্ণা দেখে মনে হয় তারা সেই বুনো গাধার পাল, যারা ভয় পেয়ে ছুটেছে, তারপর একে অন্যকে আরও ভড়কে দিয়েছে, ফলে তাদের দৌড় আরও বেড়ে গেছে। তাঁর ছবিতে পাল একটা একটা করে পালায় না। প্রথমটা চমকে উঠলে দ্বিতীয়টা ছোটে, দ্বিতীয়টার দেখাদেখি তৃতীয়টা। প্রত্যেকের ভয় মিলে গোটা পালের গতি বাড়ায়। তাঁর ব্যাখ্যায় ছবিটা তাই সমষ্টির: একটা ভিড়ের পলায়ন, যা ভাগাভাগি হয় বলেই বেড়ে চলে।"
+          },
+          {
+            "en": "That is worth sitting with, because turning from guidance is rarely a private decision reached in quiet. People take their cue from those around them. A sneer in a gathering, a joke at the expense of a verse, a friend who walks off when the Qur'an is recited: each can start a run in someone who had not yet decided anything. As-Sa'di's gloss does not say this in so many words. It gives the picture of a herd that frightens itself, and leaves the reader to recognise the crowd.",
+            "bn": "কথাটা নিয়ে একটু ভাবা দরকার। হিদায়াত থেকে মুখ ফেরানো খুব কমই নিরিবিলিতে বসে নেওয়া একার সিদ্ধান্ত। মানুষ ইশারা নেয় আশেপাশের লোকদের কাছ থেকে। মজলিসে কারও ঠোঁটের বাঁকা হাসি, কোনো আয়াত নিয়ে একটা ঠাট্টা, কুরআন তিলাওয়াত শুরু হতেই কোনো বন্ধুর উঠে চলে যাওয়া: এর যেকোনোটা এমন কাউকে ছুটিয়ে দিতে পারে, যে তখনো কিছুই ঠিক করেনি। সা'দীর ব্যাখ্যা কথাটা এভাবে সরাসরি বলে না। তিনি শুধু এমন এক পালের ছবি দেন, যা নিজেই নিজেকে ভয় পাইয়ে দেয়। ভিড়টাকে চিনে নেওয়ার ভার থাকে পাঠকের উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Running From What, Exactly",
+          "bn": "পালানো আসলে কীসের থেকে"
+        },
+        "p": [
+          {
+            "en": "The commentators agree on the herd and put the weight in different places when they name what it flees. Ibn Kathir says they are like this in their shying from the truth and their turning away from it. Al-Qurtubi makes the object a person: these disbelievers in their flight from Muhammad ﷺ. At-Tabari keeps to the word of the previous verse, the reminder, and al-Muyassar explains that reminder as the Qur'an and the admonitions it contains. As-Sa'di's pronoun points back to the same reminder.",
+            "bn": "পালের ব্যাপারে তাফসীরকারেরা একমত, কিন্তু পাল কীসের থেকে পালাচ্ছে, তা বলতে গিয়ে তাঁরা জোর দেন ভিন্ন ভিন্ন জায়গায়। ইবন কাসীর বলেন, সত্য থেকে চমকে সরে যাওয়ায় আর সত্য থেকে মুখ ফেরানোয় তারা এমনই। কুরতুবী লক্ষ্যটাকে বানান একজন মানুষ: মুহাম্মাদ ﷺ থেকে পালানোয় এই কাফিররা এমন। তাবারী আগের আয়াতের শব্দটাই ধরে রাখেন, অর্থাৎ উপদেশ। মুয়াসসার সেই উপদেশের ব্যাখ্যা দেয় কুরআন আর তার ভেতরের নসিহত বলে। সা'দীর সর্বনামও ফিরে যায় ওই উপদেশের দিকেই।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an also takes the reminder of 74:49 to be the Qur'an, and notes that 74:54 states this outright. It calls these two verses a description of the disbelievers' allergy to the Qur'an, and the English word suggests a reaction of the body more than a reasoned objection. These are not rival readings to choose between. The truth, the Messenger ﷺ who brought it and the Book he recited met these listeners together, and to run from one was to run from all three.",
+            "bn": "মাআরিফুল কুরআনও ৭৪:৪৯ আয়াতের উপদেশ বলতে কুরআনকেই বোঝে, আর জানায় যে ৭৪:৫৪ আয়াত কথাটা স্পষ্ট করে দিয়েছে। এ দুই আয়াতকে সে বলে কুরআনের প্রতি কাফিরদের অ্যালার্জির বর্ণনা। ইংরেজি শব্দটা যুক্তিসংগত আপত্তির চেয়ে শরীরের প্রতিক্রিয়ার কথাই বেশি মনে করিয়ে দেয়। এগুলো এমন পরস্পরবিরোধী ব্যাখ্যা নয় যে একটা বেছে নিতে হবে। সত্য, সেই সত্য নিয়ে আসা রাসূল ﷺ, আর তিনি যে কিতাব তিলাওয়াত করতেন, এই তিনটি একসঙ্গেই ওই শ্রোতাদের সামনে এসেছিল। একটা থেকে পালানো মানে ছিল তিনটি থেকেই পালানো।"
+          },
+          {
+            "en": "Still, the emphases are worth keeping apart, since each catches something the others do not. Ibn Kathir's word, the truth, reminds the reader that what is fled can be an idea before it is a person. Al-Qurtubi's flight from Muhammad ﷺ remembers that the Qur'an reached people through a man standing in front of them. At-Tabari and al-Muyassar keep the eye on the text itself: a reminder was recited aloud, its meaning was plain, and the people who heard it turned their backs.",
+            "bn": "তবু জোরের এই পার্থক্যগুলো আলাদা করে মনে রাখা ভালো, কারণ প্রত্যেকটা এমন কিছু ধরে যা অন্যগুলো ধরে না। ইবন কাসীরের শব্দ, সত্য, মনে করিয়ে দেয় যে মানুষ কোনো ব্যক্তির আগে একটা কথা থেকেও পালাতে পারে। কুরতুবীর মুহাম্মাদ ﷺ থেকে পালানোর কথা মনে রাখে যে কুরআন মানুষের কাছে পৌঁছেছিল তাদের সামনে দাঁড়ানো একজন মানুষের মুখ দিয়ে। তাবারী ও মুয়াসসার চোখ রাখেন খোদ পাঠের উপর: উপদেশ উচ্চস্বরে পড়ে শোনানো হয়েছিল, তার অর্থ ছিল পরিষ্কার, আর যারা শুনেছিল তারা পিঠ ফিরিয়ে নিয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Made to Bolt, or Bolting",
+          "bn": "তাড়া খাওয়া, নাকি নিজেই পলাতক"
+        },
+        "p": [
+          {
+            "en": "The second word was read two ways, and the difference is a single vowel. Al-Qurtubi reports that Nafi' and Ibn 'Amir read mustanfarah, with fath on the fa', and al-Baghawi credits the same reading to the people of Madinah and Sham. On this reading the word is passive, and both commentators gloss it as munaffarah madh'urah: donkeys that have been driven off and terrified. Al-Qurtubi adds that Abu 'Ubayd and Abu Hatim chose this reading. Something outside the herd has frightened it.",
+            "bn": "দ্বিতীয় শব্দটি দুইভাবে পড়া হয়েছে, আর পার্থক্যটা কেবল একটা স্বরচিহ্নের। কুরতুবী জানান, নাফে' ও ইবন আমির পড়েছেন মুসতানফারাহ, ফা অক্ষরে যবর দিয়ে। বাগাভী এই কিরাআতকে মদীনা ও শামের লোকদের কিরাআত বলে উল্লেখ করেন। এ কিরাআতে শব্দটা কর্মবাচ্য। দুজনেই এর অর্থ করেন মুনাফফারাহ মাযউরাহ, অর্থাৎ যাদের তাড়িয়ে দেওয়া হয়েছে আর ভয়ে আতঙ্কিত করা হয়েছে। কুরতুবী আরও বলেন, আবু উবায়দ ও আবু হাতিম এই কিরাআতটাই বেছে নিয়েছিলেন। এখানে পালের বাইরের কিছু একটা পালকে ভয় পাইয়েছে।"
+          },
+          {
+            "en": "The rest read mustanfirah, with kasr on the fa'. Al-Qurtubi and al-Baghawi both gloss it as nafirah, bolting, and at-Tabari names its readers as the general body of the reciters of Kufah and Basrah, along with some of the Makkans. On this reading the word is active. The donkeys are not described as being chased off, only as running, and the fear is their own. The English rendering used in this app, alarmed donkeys, can carry either sense.",
+            "bn": "বাকিরা পড়েছেন মুসতানফিরাহ, ফা অক্ষরে যের দিয়ে। কুরতুবী ও বাগাভী দুজনেই এর অর্থ করেন নাফিরাহ, অর্থাৎ পলায়নরত। তাবারী জানান, এ কিরাআত কূফা ও বসরার সাধারণ কারীদের, আর মক্কার কয়েকজন কারীরও। এ কিরাআতে শব্দটা কর্তৃবাচ্য। গাধাগুলোকে কেউ তাড়া করছে এমন বলা হচ্ছে না, শুধু বলা হচ্ছে তারা ছুটছে। ভয়টা তাদের নিজেদের। এই অ্যাপে ব্যবহৃত ইংরেজি অনুবাদ, অ্যালার্মড ডংকিজ, অর্থাৎ ভীত গাধা, দুই অর্থই বহন করতে পারে।"
+          },
+          {
+            "en": "Neither reading changes the outline of the scene: a herd, a fright and a flight. What shifts is the weight. Mustanfarah lets the listener feel the force of whatever drives them off. Mustanfirah keeps the eye on the animals themselves and on the run they make. As-Sa'di's herd that sets itself off sits easily with the active sense, though he names neither reading in the text fetched for this verse, and nothing here should be taken as his choice between them.",
+            "bn": "কোনো কিরাআতেই দৃশ্যের রূপরেখা বদলায় না: একটা পাল, একটা আতঙ্ক, একটা পলায়ন। বদলায় শুধু জোরটা। মুসতানফারাহ শ্রোতাকে অনুভব করায়, যা তাদের তাড়িয়ে দিচ্ছে তার শক্তি। মুসতানফিরাহ দৃষ্টি রাখে প্রাণীগুলোর উপর, আর তাদের নিজেদের দৌড়ের উপর। যে পাল নিজেই নিজেকে ছুটিয়ে দেয়, সা'দীর সেই ছবি কর্তৃবাচ্য অর্থের সঙ্গে সহজে মিলে যায়। তবে এ আয়াতে তাঁর যে লেখা পড়া হয়েছে, তাতে তিনি কোনো কিরাআতের নাম নেননি। তাই এখানকার কোনো কথাকেই দুই কিরাআতের মধ্যে তাঁর পছন্দ বলে ধরা যাবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Istanfara Said Like Nafara",
+          "bn": "ইস্তানফারা আর নাফারা একই কথা"
+        },
+        "p": [
+          {
+            "en": "Why does the active reading carry the longer verb form at all, if it only means to bolt? Al-Qurtubi and al-Baghawi answer from usage. The Arabs say nafara and istanfara with one meaning, as they say 'ajiba and ista'jaba, to wonder, and al-Qurtubi adds a third pair, sakhira and istaskhara, to mock. Here, they say, the longer verb carries no extra sense: it means what the short one means. Their point settles the meaning of the kasr reading, and it says nothing about which reading to prefer.",
+            "bn": "কর্তৃবাচ্য কিরাআতের অর্থ যদি শুধু ছুটে পালানোই হয়, তবে লম্বা ক্রিয়ারূপটা কেন? কুরতুবী ও বাগাভী জবাব দেন আরবদের ব্যবহার থেকে। আরবরা নাফারা আর ইস্তানফারা একই অর্থে বলে, যেমন বলে আজিবা আর ইস্তা'জাবা, দুটোরই মানে অবাক হওয়া। কুরতুবী আরেকটা জোড়া যোগ করেন: সাখিরা আর ইস্তাসখারা, ঠাট্টা করা। তাঁদের কথা হলো, এখানে লম্বা ক্রিয়াটা বাড়তি কোনো অর্থ বহন করে না, ছোটটার যা মানে, এরও তা-ই। এতে যের দেওয়া কিরাআতের অর্থ পরিষ্কার হয়। কোন কিরাআত অগ্রাধিকার পাবে, সে ব্যাপারে এ কথা কিছুই বলে না।"
+          },
+          {
+            "en": "Al-Qurtubi and at-Tabari then cite a line that al-Farra' recited: amsik himaraka innahu mustanfirun, fi ithri ahmiratin 'amadna..., hold back your donkey, for it is bolting, on the track of other donkeys that have made off ahead (our translation). At-Tabari records al-Farra' as saying that the fath and the kasr are both common in the speech of the Arabs. The poet's donkey is running after others of its kind, which is the herd picture once more, this time from Arabic poetry rather than from scripture.",
+            "bn": "এরপর কুরতুবী ও তাবারী ফাররার আবৃত্তি করা একটা কবিতার চরণ উদ্ধৃত করেন: আমসিক হিমারাকা ইন্নাহু মুসতানফিরুন, ফী ইসরি আহমিরাতিন আমাদনা..., তোমার গাধাটাকে সামলাও, ওটা ছুটে পালাচ্ছে, আগে চলে যাওয়া কয়েকটা গাধার পায়ের ছাপ ধরে (আমাদের অনুবাদ)। তাবারী জানান, ফাররার মতে যবর আর যের দুটোই আরবদের কথায় প্রচুর চলে। কবির গাধা ছুটছে নিজের জাতভাইদের পেছনে পেছনে। আবারও সেই পালের ছবি, এবার কুরআন থেকে নয়, আরবি কবিতা থেকে।"
+          },
+          {
+            "en": "At-Tabari's own ruling closes the question for him. They are two well-known readings, he says, both sound in meaning, so whichever one a reader recites, he is right. Al-Qurtubi reports the preference of Abu 'Ubayd and Abu Hatim for the fath and still gives the kasr its meaning beside it. This article settles nothing beyond at-Tabari's words. Both readings are recited, both describe the same flight, and in either one the listener is asked to find himself in the herd while there is time to stop.",
+            "bn": "তাবারী নিজের রায় দিয়ে প্রশ্নটার মীমাংসা করেন। তিনি বলেন, দুটিই সুপরিচিত কিরাআত, দুটির অর্থই সঠিক। কাজেই যে কারী যেটা পড়েন, তিনি ঠিকই পড়েন। কুরতুবী যবরের পক্ষে আবু উবায়দ ও আবু হাতিমের পছন্দের কথা জানান, আবার যেরের অর্থও তার পাশে রেখে দেন। এই লেখা তাবারীর কথার বাইরে কোনো মীমাংসা টানে না। দুটো কিরাআতই তিলাওয়াত হয়, দুটোই একই পলায়নের ছবি আঁকে। আর যেটাই পড়া হোক, শ্রোতাকে বলা হয় পালের ভেতরে নিজেকে খুঁজে দেখতে, যতক্ষণ থামার সময় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whom the Simile Pictures",
+          "bn": "উপমাটি কাদের ছবি"
+        },
+        "p": [
+          {
+            "en": "The verse describes the idolaters who heard this surah and turned from it, the people at-Tabari and al-Muyassar name. The simile is the Qur'an's own, spoken by Allah about a stance those listeners took. It licenses nothing against any living person or community, and it gives no one the right to call people donkeys, or any other animal, because they do not yet accept what he believes. Whoever borrows the picture as an insult has turned a warning meant for his own heart into a weapon for his tongue.",
+            "bn": "আয়াতটি বর্ণনা করে সেই মুশরিকদের, যারা এই সূরা শুনে মুখ ফিরিয়ে নিয়েছিল। তাবারী ও মুয়াসসার তাদেরই নাম নেন। উপমাটা কুরআনের নিজের, সেই শ্রোতাদের এক আচরণ নিয়ে আল্লাহর কথা। আজকের কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। কেউ এখনো আমার বিশ্বাস মেনে নেয়নি বলে তাকে গাধা বা অন্য কোনো পশু বলে ডাকার অধিকারও কাউকে দেয় না। যে এই ছবিকে গালি হিসেবে ধার করে, সে নিজের অন্তরের জন্য পাঠানো সতর্কবাণীকে বানিয়ে ফেলে নিজের জিভের অস্ত্র।"
+          },
+          {
+            "en": "Two matters lie outside this verse. What the herd flees from is named in 74:51, qaswarah, and Ma'arif al-Qur'an reports two meanings for it from the Companions, a lion or an archer and hunter; that question belongs to its own verse. And none of the tafsir texts fetched for this verse attaches a hadith to it, so this article quotes none. What remains is enough to work with: three words, a question they answer, and a picture that has lost none of its force.",
+            "bn": "দুটি বিষয় এ আয়াতের বাইরে থাকে। পাল যার থেকে পালায়, তার নাম আসে ৭৪:৫১ আয়াতে: কাসওয়ারা। মাআরিফুল কুরআন জানায়, সাহাবিদের থেকে এর দুটো অর্থ বর্ণিত আছে, সিংহ, অথবা তীরন্দাজ ও শিকারি। সে প্রশ্নের জায়গা ওই আয়াতেই। আর এ আয়াতের জন্য যেসব তাফসীর পড়া হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি। তাই এই লেখায় কোনো হাদীস উদ্ধৃত হয়নি। যা আছে, কাজের জন্য তা-ই যথেষ্ট: তিনটি শব্দ, তাদের দেওয়া একটা প্রশ্নের জবাব, আর এমন এক ছবি যার জোর একটুও কমেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Standing Still for the Reminder",
+          "bn": "উপদেশের সামনে স্থির দাঁড়ানো"
+        },
+        "p": [
+          {
+            "en": "The next verse, 74:52, opens with bal, rather, and turns from the flight to what lay beneath it. Here the reader can stay with the picture itself. A herd runs from a predator because the predator would destroy it. The people in the verse ran from a reminder, which was sent to keep them from destruction. That reversal is the simile's sharpest edge: they treated their rescue as their hunter, and the faster they ran, the further they carried themselves from safety.",
+            "bn": "পরের আয়াত, ৭৪:৫২, শুরু হয় বাল দিয়ে, অর্থাৎ বরং, আর পলায়ন থেকে নজর সরিয়ে নেয় তার নিচে লুকানো আসল কারণের দিকে। এখানে পাঠক ছবিটার কাছেই একটু থামতে পারেন। পাল শিকারি জন্তুর থেকে পালায়, কারণ সে তাদের শেষ করে দেবে। আয়াতের মানুষগুলো পালিয়েছিল একটা উপদেশ থেকে, অথচ সেটা পাঠানো হয়েছিল তাদের ধ্বংস থেকে বাঁচাতে। উপমার সবচেয়ে ধারালো দিক এই উল্টো হিসাব। যে তাদের উদ্ধার করতে এসেছিল, তাকে তারা ভাবল শিকারি। আর যত জোরে ছুটল, নিরাপত্তা থেকে তত দূরে সরে গেল।"
+          },
+          {
+            "en": "For a reader today the question is personal. When a verse comes near a habit I would rather keep, do I let it finish, or do I change the subject, close the page, find somewhere else to be? When the people around me shy away from a reminder, do I catch their fright without asking what startled them? The opposite of the herd is not cleverness. It is stillness: to stop, turn round, and hear out the reminder that 74:49 says they turned from.",
+            "bn": "আজকের পাঠকের জন্য প্রশ্নটা একান্ত নিজের। যে অভ্যাস আমি ছাড়তে চাই না, কোনো আয়াত যখন তার কাছাকাছি আসে, আমি কি আয়াতটাকে শেষ করতে দিই? নাকি প্রসঙ্গ পাল্টাই, পাতা বন্ধ করি, অন্য কোথাও চলে যাওয়ার অজুহাত খুঁজি? আশেপাশের লোকেরা যখন কোনো উপদেশ দেখে চমকে সরে যায়, তখন কী তাদের ভড়কে দিল তা না জেনেই কি আমিও তাদের ভয়ে ভয় পাই? পালের উল্টোটা চালাকি নয়, স্থিরতা। থামা, ঘুরে দাঁড়ানো, আর সেই উপদেশ শেষ পর্যন্ত শোনা, ৭৪:৪৯ আয়াত যেটা থেকে তাদের মুখ ফিরিয়ে নেওয়ার কথা বলে।"
+          }
+        ]
+      }
+    ]
+  },
   "74:52": {
     "sections": [
       {

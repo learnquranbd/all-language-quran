@@ -56883,6 +56883,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Answer guidance when it reaches you, and trust your Lord's justice: whoever believes in Him loses none of his good and carries no wrong that is not his.",
     "lessonBn": "হিদায়াত পৌঁছালে সাড়া দিন, আর রবের ইনসাফের উপর ভরসা রাখুন: যে তাঁর উপর ঈমান আনে, তার কোনো নেকি কমে না, আর যে অন্যায় তার নয় তা তার ঘাড়ে চাপে না।"
+  },
+  "74:50": {
+    "reflectionEn": "A question has just been asked: what is the matter with them, that they turn away from the reminder? The answer comes as a picture, three Arabic words long. They are like wild donkeys that have bolted, and the next verse says what they run from: a lion or, some say, a hunter. One animal shies, the next catches its fright, and the whole herd runs harder the further it goes. Yet what these people fled was no predator. It was a reminder, sent to keep them safe. The picture describes those who heard the Qur'an and turned from it, and it is not a word to throw at anyone. It is a mirror. When a reminder comes near me, do I stand and listen, or bolt with the crowd?",
+    "reflectionBn": "একটু আগেই প্রশ্ন উঠেছে: তাদের হলো কী, উপদেশ থেকে তারা মুখ ফিরিয়ে নেয় কেন? জবাব আসে একটা ছবিতে, আরবিতে মাত্র তিন শব্দে। তারা যেন বুনো গাধার পাল, যারা ভয় পেয়ে ছুটে পালাচ্ছে। কীসের থেকে পালাচ্ছে, পরের আয়াত তা বলে দেয়: সিংহ, কারও মতে শিকারি। একটা চমকে ওঠে, তার ভয় লাগে পাশেরটার গায়ে, আর যত দূর যায় গোটা পাল তত জোরে ছোটে। অথচ এই মানুষগুলো যার থেকে পালিয়েছিল, সে কোনো হিংস্র শিকারি ছিল না। সে ছিল উপদেশ, পাঠানো হয়েছিল তাদের বাঁচাতে। ছবিটা তাদের, যারা কুরআন শুনে মুখ ফিরিয়েছিল। কাউকে গালি দেওয়ার শব্দ এটা নয়, এটা একটা আয়না। কোনো উপদেশ যখন আমার কাছে আসে, আমি কি থেমে শুনি, নাকি দলের সঙ্গে আমিও ছুট দিই?",
+    "pointsEn": [
+      "When did a verse or a sincere word of advice last make me want to change the subject, and what was I really running from?",
+      "Have I turned away from good counsel only because the people around me were turning away from it?",
+      "Which reminder am I treating as a threat, when it may be the very thing that keeps me safe?",
+      "If I sat still today and heard the Qur'an out, which verse would I most want to avoid, and why that one?",
+      "How do I speak about people who turn away, so that this picture stays a warning to me and never becomes an insult I throw at others?"
+    ],
+    "pointsBn": [
+      "শেষ কবে কোনো আয়াত বা কারও আন্তরিক নসিহত শুনে প্রসঙ্গ ঘুরিয়ে দিতে ইচ্ছে হয়েছিল? আসলে আমি কীসের থেকে পালাচ্ছিলাম?",
+      "আশেপাশের লোকেরা মুখ ফিরিয়েছে বলেই কি আমি কখনো ভালো পরামর্শ থেকে মুখ ফিরিয়েছি?",
+      "কোন উপদেশটাকে আমি বিপদ ভেবে এড়িয়ে চলছি, অথচ হয়তো সেটাই আমাকে নিরাপদ রাখত?",
+      "আজ যদি স্থির হয়ে বসে পুরো কুরআন শুনি, কোন আয়াতটা সবচেয়ে বেশি এড়াতে চাইব? আর ঠিক সেটাই কেন?",
+      "যারা মুখ ফিরিয়ে নেয় তাদের নিয়ে আমি কীভাবে কথা বলি? এই ছবিটা কি আমার জন্য সতর্কবাণী হয়েই থাকছে, নাকি অন্যকে ছুড়ে মারার গালি হয়ে যাচ্ছে?"
+    ],
+    "lessonEn": "Do not bolt from the reminder the way a frightened herd bolts from danger: stand still, hear the Qur'an out, and do not let other people's flight carry you along.",
+    "lessonBn": "ভয় পাওয়া পাল যেভাবে বিপদ দেখে ছুটে পালায়, উপদেশ থেকে সেভাবে পালাবেন না। স্থির হয়ে কুরআনের কথা শেষ পর্যন্ত শুনুন, আর অন্যদের পালানো যেন আপনাকেও টেনে না নেয়।"
   }
 };
 
