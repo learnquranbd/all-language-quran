@@ -56263,6 +56263,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Closeness to righteous people cannot stand in for your own faith; keep the trust of your home and answer for your own belief.",
     "lessonBn": "নেককার মানুষের সান্নিধ্য নিজের ঈমানের জায়গা নিতে পারে না; ঘরের আমানত রক্ষা করুন, আর নিজের ঈমানের জবাব নিজেই দেওয়ার জন্য তৈরি থাকুন।"
+  },
+  "64:14": {
+    "reflectionEn": "The verse speaks to believers about the people closest to them: among your spouses and your children are enemies to you, so beware of them. It says among, not all, and the enmity it has in view lies in what is done, not in who they are. A loving voice can draw a person away from what Allah asks, and love makes that voice hard to refuse. Then, before the warning can harden into resentment, the same verse asks for three things: pardon, overlook, forgive, and it names Allah the Forgiving, the Merciful. Be careful whom you obey; be generous in how you treat them. Where does love at home pull me, and how do I treat the one who pulled?",
+    "reflectionBn": "আয়াতটি মু’মিনদের সঙ্গে কথা বলছে তাদের সবচেয়ে কাছের মানুষদের নিয়ে: তোমাদের স্ত্রী ও সন্তানদের মধ্যে তোমাদের শত্রু আছে, তাদের ব্যাপারে সতর্ক থাকো। বলা হয়েছে ‘মধ্যে’, সবাই নয়। আর যে শত্রুতার কথা, তা কাজের মধ্যে, মানুষটার সত্তায় নয়। ভালোবাসার কণ্ঠ মানুষকে আল্লাহর চাওয়া থেকে সরিয়ে নিতে পারে, আর ভালোবাসার কারণেই সেই কণ্ঠকে না বলা কঠিন হয়। তারপর সতর্কবাণী মনের ভেতরে ক্ষোভ হয়ে জমে যাওয়ার আগেই একই আয়াত তিনটি জিনিস চায়: মাফ করা, এড়িয়ে যাওয়া, ক্ষমা করা। আর আল্লাহকে পরিচয় করায় গাফূর ও রাহীম নামে। কার কথা মানছেন, সে ব্যাপারে সাবধান থাকুন। আর তাদের সঙ্গে আচরণে উদার হোন। ঘরের ভালোবাসা আমাকে কোন দিকে টানে? আর যে টানল, তার সঙ্গে আমি কেমন আচরণ করি?",
+    "pointsEn": [
+      "Is there something I know Allah asks of me that I keep putting off because someone I love would be unhappy?",
+      "When a family member once held me back from good, did I pardon it, or do I still keep it on a quiet list?",
+      "Can I say no to a request at home without turning harsh towards the person who made it?",
+      "Have I ever been the spouse, parent or child whose love pulled someone away from obeying Allah?",
+      "Which old grievance in my family could I pardon, overlook and forgive this week, hoping Allah will do the same with mine?"
+    ],
+    "pointsBn": [
+      "এমন কোনো কাজ কি আছে, যা আল্লাহ আমার কাছে চান বলে জানি, অথচ প্রিয় কেউ অখুশি হবে ভেবে বারবার পিছিয়ে দিচ্ছি?",
+      "পরিবারের কেউ একসময় আমাকে ভালো কাজ থেকে আটকে রেখেছিল। আমি কি তা মাফ করেছি, নাকি এখনো মনের ভেতর চুপচাপ হিসাব রেখে চলেছি?",
+      "ঘরের কারও অনুরোধে না বলতে গিয়ে কি আমি তার প্রতি কঠোর না হয়ে পারি?",
+      "আমি নিজেই কি কখনো সেই স্ত্রী, স্বামী, মা-বাবা বা সন্তান হয়েছি, যার ভালোবাসা কাউকে আল্লাহর আনুগত্য থেকে সরিয়ে নিয়েছে?",
+      "পরিবারের কোন পুরোনো অভিযোগটা এ সপ্তাহে আমি মাফ করে, এড়িয়ে গিয়ে, ক্ষমা করে দিতে পারি, এই আশায় যে আল্লাহও আমার বেলায় তা-ই করবেন?"
+    ],
+    "lessonEn": "Love your family without obeying them against Allah. Beware of the pull, not the people, and meet their failings with pardon, overlooking and forgiveness.",
+    "lessonBn": "পরিবারকে ভালোবাসুন, কিন্তু আল্লাহর বিরুদ্ধে তাদের কথা মানবেন না। সাবধান থাকুন টানটা থেকে, মানুষগুলো থেকে নয়। আর তাদের ভুলের জবাব দিন মাফ, উপেক্ষা ও ক্ষমা দিয়ে।"
   }
 };
 

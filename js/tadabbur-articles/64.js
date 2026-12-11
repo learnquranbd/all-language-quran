@@ -915,6 +915,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "64:14": {
+    "sections": [
+      {
+        "h": {
+          "en": "Among, Not All of Them",
+          "bn": "সবাই নয়, তাদের মধ্যে কেউ"
+        },
+        "p": [
+          {
+            "en": "The verse follows 64:13: Allah, there is no god but He, and upon Allah let the believers rely. It opens with a call, ya ayyuha alladhina amanu, then names the nearest people a believer has: inna min azwajikum wa-awladikum 'aduwwan lakum, among your spouses and your children are enemies to you. The small preposition min carries the first lesson. Ibn Kathir's Arabic paraphrase reads it as 'among them is someone who is an enemy', and as-Sa'di says plainly that some of them are an enemy to you.",
+            "bn": "আয়াতটি আসে ৬৪:১৩-এর পরে, যেখানে বলা হয়েছে: আল্লাহ, তিনি ছাড়া কোনো ইলাহ নেই, আর মু’মিনরা যেন আল্লাহরই উপর ভরসা করে। শুরুতে এক ডাক: ইয়া আইয়্যুহাল্লাযীনা আমানূ, হে মু’মিনগণ। তারপর মু’মিনের সবচেয়ে কাছের মানুষদের নাম আসে: ইন্না মিন আযওয়াজিকুম ওয়া আওলাদিকুম আদুওয়্যাল লাকুম, তোমাদের স্ত্রী ও সন্তানদের মধ্যে তোমাদের শত্রু আছে। প্রথম শিক্ষাটা লুকিয়ে আছে ছোট্ট অব্যয় ‘মিন’-এর ভেতরে। ইবন কাসীর আরবিতে এর ব্যাখ্যা দেন এভাবে: তাদের মধ্যে এমন কেউ আছে, যে শত্রু। সা'দী সোজাসুজি বলেন, তাদের কেউ কেউ তোমাদের শত্রু।"
+          },
+          {
+            "en": "So the verse does not declare a household hostile; it warns that hostility can arise inside it. Al-Qurtubi then widens the address. Just as a man may find an enemy in his wife and child, he writes, so a woman may find an enemy in her husband and child, in exactly the same sense. The general wording 'from your spouses' takes in male and female alike, since both are included in every verse addressed to believers. The warning concerns a pull that any member of a family may exert on another.",
+            "bn": "কাজেই আয়াতটি কোনো পরিবারকে শত্রুপক্ষ ঘোষণা করছে না। সতর্ক করছে যে পরিবারের ভেতর থেকেও শত্রুতা জন্মাতে পারে। এরপর কুরতুবী সম্বোধনের পরিধি বাড়িয়ে দেন। তিনি লেখেন, পুরুষের জন্য যেমন তার স্ত্রী ও সন্তান শত্রু হতে পারে, নারীর জন্যও তেমনি তার স্বামী ও সন্তান শত্রু হতে পারে, হুবহু একই অর্থে। ‘তোমাদের স্ত্রীদের মধ্যে’ কথাটা সাধারণ, তাই নারী-পুরুষ দুজনই এর ভেতরে পড়ে, কারণ মু’মিনদের উদ্দেশে বলা প্রতিটি আয়াতে দুজনই শামিল। সতর্কবাণীটা এমন এক টান নিয়ে, যা পরিবারের যে কেউ অন্য কারও উপর খাটাতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Enemy by the Deed",
+          "bn": "শত্রু হয় কাজের কারণে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records how al-Qadi Abu Bakr ibn al-'Arabi read the matter. The report of the occasion, he says, shows the nature of the enmity: the enemy was not an enemy in himself; he was an enemy by what he did. When a spouse or a child does what an enemy does, he is an enemy, and there is no deed uglier than coming between a servant and obedience to Allah. On this reading the verse sets up no rivalry of persons. It measures conduct, and the conduct it singles out is obstruction.",
+            "bn": "কুরতুবী উল্লেখ করেন, কাযী আবু বকর ইবনুল আরাবী বিষয়টা কীভাবে বুঝেছেন। তাঁর কথায়, নাযিলের প্রেক্ষাপটের বর্ণনাই শত্রুতার ধরন স্পষ্ট করে দেয়। শত্রু নিজ সত্তায় শত্রু ছিল না, শত্রু হয়েছিল নিজের কাজে। স্ত্রী বা সন্তান যখন শত্রুর মতো কাজ করে, তখন সে শত্রু। আর বান্দা ও আল্লাহর আনুগত্যের মাঝখানে দেয়াল হয়ে দাঁড়ানোর চেয়ে জঘন্য কাজ আর নেই। এই পাঠে আয়াতটি মানুষে মানুষে কোনো বৈরিতা দাঁড় করায় না। আয়াত মাপে আচরণ, আর যে আচরণকে আলাদা করে ধরিয়ে দেয়, তা হলো বাধা দেওয়া।"
+          },
+          {
+            "en": "As-Sa'di defines the enemy as the person who wants evil for you, and says your task with anyone so described is caution. Then he names the mechanism. The soul is made to love spouses and children, so Allah counselled His servants not to let that love draw them into doing what their families ask when the request contains something the Sharia forbids, and urged them to prefer the Hereafter to a passing world. The danger rides on love itself: a beloved face is harder to refuse than a stranger.",
+            "bn": "সা'দী শত্রুর সংজ্ঞা দেন এভাবে: যে তোমার অমঙ্গল চায়। আর এমন কারও ব্যাপারে তোমার কাজ হলো সতর্ক থাকা। তারপর তিনি কলকাঠিটা দেখিয়ে দেন। স্ত্রী ও সন্তানের প্রতি ভালোবাসা মানুষের স্বভাবে গাঁথা। তাই আল্লাহ বান্দাদের নসিহত করেছেন, এই ভালোবাসা যেন তাদের পরিবারের এমন দাবির কাছে মাথা নোয়াতে বাধ্য না করে, যার মধ্যে শরীয়তের নিষিদ্ধ কিছু আছে। আর উৎসাহ দিয়েছেন নশ্বর দুনিয়ার চেয়ে আখিরাতকে অগ্রাধিকার দিতে। বিপদটা চড়ে বসে ভালোবাসার পিঠেই। অচেনা লোককে না বলা সহজ, প্রিয় মুখকে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Enmity Looks Like",
+          "bn": "শত্রুতার চেহারাটা কেমন"
+        },
+        "p": [
+          {
+            "en": "The commentators describe the enmity concretely. At-Tabari's paraphrase is that such spouses and children turn you from the way of Allah and slow you in obeying Him; the Muyassar says almost the same. Ibn Kathir reads it as being kept busy with them instead of righteous deeds, and sets beside it 63:9: let not your wealth and your children divert you from the remembrance of Allah. In each account the harm is distraction or delay, a slow drift away from the good.",
+            "bn": "তাফসীরকারেরা শত্রুতাটা বর্ণনা করেন একেবারে বাস্তব ভাষায়। তাবারীর ব্যাখ্যায়, এমন স্ত্রী-সন্তান তোমাদের আল্লাহর পথ থেকে ফিরিয়ে রাখে, তাঁর আনুগত্যে তোমাদের গতি কমিয়ে দেয়। মুয়াসসারও প্রায় একই কথা বলে। ইবন কাসীর এর অর্থ নেন, তাদের নিয়ে ব্যস্ত থেকে নেক আমল থেকে দূরে সরে যাওয়া। পাশে রাখেন ৬৩:৯ আয়াত: তোমাদের ধন-সম্পদ ও সন্তান-সন্ততি যেন তোমাদের আল্লাহর যিকির থেকে গাফিল না করে। প্রতিটি ব্যাখ্যায় ক্ষতিটা হলো মন সরে যাওয়া বা পিছিয়ে পড়া, ভালো থেকে ধীরে ধীরে দূরে ভেসে যাওয়া।"
+          },
+          {
+            "en": "Mujahid makes the pressure sharper. In at-Tabari and Ibn Kathir he says they push a man to cut his ties of kinship or to disobey his Lord, and with his love for them he cannot help but obey. Al-Qurtubi quotes another line from him: they did not show them enmity in this world, but affection for them led the men to take what was unlawful on their behalf and hand it to them. Ibn Zayd's gloss is the shortest: enemies to you in your religion, so beware of them for your religion.",
+            "bn": "মুজাহিদের কথায় চাপটা আরও তীক্ষ্ণ হয়। তাবারী ও ইবন কাসীরের বর্ণনায় তিনি বলেন, তারা মানুষকে আত্মীয়তার বন্ধন ছিন্ন করতে বা রবের নাফরমানি করতে ঠেলে দেয়, আর তাদের প্রতি ভালোবাসার কারণে সে তাদের কথা না মেনে পারে না। কুরতুবী তাঁর আরেকটি কথা উদ্ধৃত করেন: দুনিয়াতে তারা তাদের সঙ্গে শত্রুতা দেখায়নি, কিন্তু তাদের প্রতি মমতাই পুরুষদেরকে তাদের জন্য হারাম জিনিস নিয়ে এসে তাদের হাতে তুলে দিতে টেনে নিয়েছে। ইবন যায়দের ব্যাখ্যা সবচেয়ে ছোট: তোমাদের দ্বীনের ব্যাপারে তারা শত্রু, তাই দ্বীনের ব্যাপারে তাদের থেকে সাবধান থাকো।"
+          },
+          {
+            "en": "Qatada is reported two ways in at-Tabari. Through Sa'id: among them are those who neither command obedience to Allah nor forbid disobedience, and they held people back from hijra to the Messenger ﷺ and from jihad. Through Ma'mar: they forbid Islam and hold others back from it, and they are of the disbelievers. Here the readings part. The Ma'mar report places these relatives outside faith; Mujahid's picture, of a man whose love leads him to the unlawful for his family, says nothing of their belief. The sources leave the difference standing.",
+            "bn": "তাবারী কাতাদার কথা দুইভাবে বর্ণনা করেন। সাঈদের সূত্রে: তাদের মধ্যে এমন লোক আছে, যারা আল্লাহর আনুগত্যের আদেশ দেয় না, নাফরমানি থেকেও নিষেধ করে না। তারা মানুষকে রসূল ﷺ-এর দিকে হিজরত আর জিহাদ থেকে পিছিয়ে রাখত। মা'মারের সূত্রে: তারা ইসলাম থেকে নিষেধ করে, অন্যদের ইসলাম থেকে পিছিয়ে রাখে, আর তারা কাফিরদের অন্তর্ভুক্ত। এখানে ব্যাখ্যা দুই দিকে ভাগ হয়ে যায়। মা'মারের বর্ণনা এই আত্মীয়দের ঈমানের বাইরে রাখে। অথচ মুজাহিদের ছবিতে, যেখানে ভালোবাসার টানে একজন মানুষ পরিবারের জন্য হারাম নিয়ে আসে, পরিবারের ঈমান নিয়ে কোনো কথাই নেই। সূত্রগুলো মতভেদটা যেমন আছে তেমনই রেখে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wary of the Request",
+          "bn": "সতর্কতা অনুরোধের ব্যাপারে"
+        },
+        "p": [
+          {
+            "en": "Fa-hdharuhum, so beware of them. Of what, exactly? At-Tabari answers: of accepting from them what they bid you to do by way of leaving obedience to Allah. Al-Baghawi gives: of obeying them and abandoning the hijra, or, in the second account, of accepting it from them. The Muyassar says: be on your guard with them, and do not obey them. None of the fetched texts reads beware as an instruction to cut off a family or withhold what they are owed. The caution is aimed at compliance, and the verse turns at once to pardon.",
+            "bn": "ফাহযারূহুম, অতএব তাদের ব্যাপারে সতর্ক থাকো। ঠিক কোন জিনিস থেকে? তাবারীর জবাব: আল্লাহর আনুগত্য ছেড়ে দেওয়ার যে কথা তারা তোমাদের বলে, তা মেনে নেওয়া থেকে। বাগাভী বলেন: তাদের কথা মেনে হিজরত ছেড়ে দেওয়া থেকে, আর দ্বিতীয় বর্ণনায়, তাদের কাছ থেকে তা গ্রহণ করা থেকে। মুয়াসসার বলে: তাদের ব্যাপারে সজাগ থাকো, আর তাদের আনুগত্য কোরো না। সংগৃহীত কোনো লেখাই ‘সতর্ক থাকো’ কথাটাকে পরিবারের সঙ্গে সম্পর্ক ছিন্ন করার বা তাদের হক আটকে রাখার নির্দেশ হিসেবে পড়ে না। সতর্কতার লক্ষ্য তাদের কথা মেনে নেওয়া। আর আয়াত নিজেই সঙ্গে সঙ্গে মাফের দিকে মোড় নেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Waiting Beside the Road",
+          "bn": "পথের ধারে ওত পেতে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi brings a narration he gives as from Sahih al-Bukhari through Abu Hurayra (RA): Satan sits in wait for the son of Adam on the road of faith, then of hijra, then of jihad. That attribution could not be confirmed on the pages fetched. A narration of this kind is in Sunan an-Nasa'i (3134), from Sabrah ibn Abi Fakih (RA), with no grading from an-Nasa'i, and it is not attached to this verse. Al-Qurtubi's own point is that Satan waits in two ways: by whispering, and by working through a spouse, a child or a companion, as in 41:25.",
+            "bn": "কুরতুবী একটি বর্ণনা আনেন, যা তিনি সহীহ বুখারী থেকে আবু হুরায়রা (রাঃ)-এর সূত্রে বলে উল্লেখ করেন: শয়তান আদম সন্তানের জন্য ওত পেতে বসে, প্রথমে ঈমানের পথে, তারপর হিজরতের পথে, তারপর জিহাদের পথে। সংগৃহীত পাতাগুলোতে বুখারীর সেই সূত্র নিশ্চিত করা যায়নি। এ ধরনের একটি বর্ণনা সুনান নাসাঈতে (৩১৩৪) আছে, সাবরা ইবন আবী ফাকিহ (রাঃ)-এর সূত্রে। নাসাঈ এর কোনো মান উল্লেখ করেননি, আর বর্ণনাটি এ আয়াতের সঙ্গে যুক্ত নয়। কুরতুবীর নিজের কথা হলো, শয়তান ওত পাতে দুইভাবে: ওয়াসওয়াসা দিয়ে, আর স্ত্রী, সন্তান বা সঙ্গীকে কাজে লাগিয়ে, যেমন ৪১:২৫ আয়াতে এসেছে।"
+          },
+          {
+            "en": "He also records a line he calls the wisdom of 'Isa (AS), on household, wealth and children making a person a servant of the world; it is a saying, not a hadith. Then he cites a sound hadith on a state lower still. Al-Bukhari records it from Abu Hurayra (RA): \"Perish the slave of Dinar, Dirham, Qatifa (thick soft cloth), and Khamisa (a garment), for if he is given, he is pleased; otherwise he is dissatisfied.\" (Sahih al-Bukhari 6435). It is a general warning, not tied to this verse.",
+            "bn": "ঈসা (আঃ)-এর হিকমত বলে তিনি একটি কথাও উল্লেখ করেন, পরিবার, সম্পদ ও সন্তান কীভাবে মানুষকে দুনিয়ার গোলাম বানাতে পারে, সে বিষয়ে। এটি একটি উক্তি, হাদীস নয়। এরপর তিনি একটি সহীহ হাদীস আনেন, যাতে আছে এর চেয়েও নিচু এক অবস্থার কথা। বুখারী আবু হুরায়রা (রাঃ) থেকে বর্ণনা করেন: “দীনার, দিরহাম, কাতীফা (মোটা নরম কাপড়) আর খামীসা (একধরনের পোশাক)-এর গোলাম ধ্বংস হোক। তাকে দেওয়া হলে সে খুশি, না দেওয়া হলে নাখোশ।” (সহীহ বুখারী ৬৪৩৫)। এটি একটি সাধারণ সতর্কবাণী, এ আয়াতের সঙ্গে যুক্ত নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Held Back, Then Angry",
+          "bn": "আটকে রাখা, তারপর রাগ"
+        },
+        "p": [
+          {
+            "en": "Asked about this verse, Ibn 'Abbas (RA) answered, in at-Tirmidhi's record through 'Ikrima: \"These are men who submitted (to Islam) in Makkah, and they wanted to come to the Prophet but their wives and children refused to allow them to come to the Messenger of Allah. So when they came to the Messenger of Allah, they saw that the people had gained such understanding in the religion that they wanted to punish them (their families). So Allah revealed the Ayah: O you who believe! Verily, among your wives and your children there are enemies for you; therefore beware of them!\" (Jami' at-Tirmidhi 3317). At-Tirmidhi grades it hasan sahih.",
+            "bn": "এই আয়াত সম্পর্কে জিজ্ঞেস করা হলে ইবন আব্বাস (রাঃ) জবাব দেন, তিরমিযীর বর্ণনায় ইকরিমার সূত্রে: “এরা মক্কার কিছু লোক, যারা ইসলাম গ্রহণ করেছিল এবং নবী ﷺ-এর কাছে আসতে চেয়েছিল। কিন্তু তাদের স্ত্রী ও সন্তানেরা তাদের আল্লাহর রসূলের কাছে আসতে দিতে রাজি হয়নি। পরে যখন তারা আল্লাহর রসূলের কাছে এল, দেখল লোকেরা দ্বীনের এমন গভীর বুঝ অর্জন করে ফেলেছে যে তারা (নিজেদের পরিবারকে) শাস্তি দিতে চাইল। তখন আল্লাহ আয়াত নাযিল করলেন: হে মু’মিনগণ! নিশ্চয়ই তোমাদের স্ত্রী ও সন্তানদের মধ্যে তোমাদের শত্রু আছে, অতএব তাদের ব্যাপারে সতর্ক থাকো!” (জামে তিরমিযী ৩৩১৭)। তিরমিযী একে হাসান সহীহ বলেছেন।"
+          },
+          {
+            "en": "The versions differ on which words came down. At-Tirmidhi's text, like at-Tabari's from the same chain, quotes the opening and then says 'the verse'; Ibn Kathir, giving it from Ibn Abi Hatim, has the pardon clause. In at-Tabari, 'Ikrima's own account has a man's family ask him, Where are you going, leaving us? Once he had accepted Islam and gained understanding, he vowed to go back to those who had stopped him and do this and that, and the pardon clause came down. Al-'Awfi's line from Ibn 'Abbas (RA) has him swear an oath to punish them.",
+            "bn": "ঠিক কোন অংশটা তখন নাযিল হয়েছিল, তা নিয়ে বর্ণনাগুলোর মধ্যে পার্থক্য আছে। তিরমিযীর পাঠে, একই সূত্রে তাবারীর পাঠের মতোই, আয়াতের শুরুটা উদ্ধৃত করে বলা হয়েছে ‘আয়াতটি’। ইবন কাসীর ইবন আবী হাতিমের সূত্রে এনে বলেন, নাযিল হয়েছিল মাফের অংশটা। তাবারীতে ইকরিমার নিজের বর্ণনায় পরিবার লোকটিকে জিজ্ঞেস করে: আমাদের ফেলে কোথায় যাচ্ছ? পরে ইসলাম গ্রহণ করে দ্বীনের বুঝ পাওয়ার পর সে কসম করে বলে, যারা তাকে আটকেছিল তাদের কাছে ফিরে গিয়ে অমুক অমুক করে ছাড়বে। তখন মাফের অংশটা নাযিল হয়। ইবন আব্বাস (রাঃ) থেকে আওফীর সূত্রের বর্ণনায় লোকটি তাদের শাস্তি দেওয়ার কসম খায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Household That Wept",
+          "bn": "যে পরিবার কেঁদে আটকাত"
+        },
+        "p": [
+          {
+            "en": "A second report points elsewhere. At-Tabari and al-Qurtubi relay from 'Ata' ibn Yasar that the surah is Makkan except these verses, revealed in Madinah about 'Awf ibn Malik al-Ashja'i (RA); al-Baghawi gives the same account of 'Awf. Whenever he meant to go out on campaign, his wife and children wept and softened him: to whom are you leaving us? So he would stay. Al-Qurtubi adds, citing an-Nahhas, a report from Ibn 'Abbas (RA) that 'Awf complained to the Prophet ﷺ of his family's harshness, and the verse came down.",
+            "bn": "দ্বিতীয় একটি বর্ণনা অন্য দিকে ইঙ্গিত করে। তাবারী ও কুরতুবী আতা ইবন ইয়াসার থেকে বর্ণনা করেন: সূরাটি মক্কী, শুধু এই আয়াতগুলো ছাড়া, যা মদীনায় নাযিল হয়েছে আওফ ইবন মালিক আল-আশজাঈ (রাঃ)-কে নিয়ে। বাগাভীও আওফের একই ঘটনা বর্ণনা করেন। যখনই তিনি অভিযানে বের হতে চাইতেন, তাঁর স্ত্রী-সন্তান তাঁর সামনে কাঁদত, তাঁর মন নরম করে দিত: আমাদের কার কাছে রেখে যাচ্ছ? ফলে তিনি থেকে যেতেন। কুরতুবী নাহহাসের বরাতে ইবন আব্বাস (রাঃ) থেকে আরেকটি বর্ণনা যোগ করেন: আওফ নবী ﷺ-এর কাছে পরিবারের রূঢ় আচরণের অভিযোগ করেছিলেন, তখন আয়াতটি নাযিল হয়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an names this narrator 'Ata' ibn Rabah; the Arabic commentaries say ibn Yasar, which is followed here. Ma'arif holds that the two reports do not conflict and that both can be causes of revelation; at-Tabari, al-Baghawi and al-Qurtubi simply set them side by side. At-Tabari also records ad-Dahhak, on tribesmen whose families implored them to stay, and Isma'il ibn Abi Khalid, on a convert blamed by his family. The question is left here where the sources leave it.",
+            "bn": "মাআরিফুল কুরআন এই বর্ণনাকারীর নাম লেখে আতা ইবন আবী রাবাহ। আরবি তাফসীরগুলোতে নামটি আতা ইবন ইয়াসার, এখানে সেটাই নেওয়া হয়েছে। মাআরিফুল কুরআনের মতে দুই বর্ণনার মধ্যে কোনো বিরোধ নেই, দুটোই নাযিলের কারণ হতে পারে। তাবারী, বাগাভী ও কুরতুবী বর্ণনা দুটো শুধু পাশাপাশি রেখে দেন। তাবারী দাহহাকের কথাও আনেন, যেখানে গোত্রের লোকদের পরিবার কাকুতি-মিনতি করে তাদের থেকে যেতে বলত। আর ইসমাঈল ইবন আবী খালিদের কথা: কেউ ইসলাম গ্রহণ করলে পরিবার তাকে দোষারোপ করত। প্রশ্নটা সূত্রগুলো যেখানে রেখেছে, এ লেখাও সেখানেই রেখে দিচ্ছে।"
+          },
+          {
+            "en": "Al-Qurtubi closes with a principle that frees the verse from both stories. The verse is general, he says, covering every act of disobedience a person commits because of family and children, and the specific cause does not block the general ruling. Hijra held back and a campaign missed are two shapes of a single pull. Whatever is done against Allah's command for a spouse or child falls under the same warning, and under the same invitation to pardon.",
+            "bn": "কুরতুবী আলোচনা শেষ করেন এমন একটি মূলনীতি দিয়ে, যা আয়াতকে দুই কাহিনির গণ্ডি থেকে মুক্ত করে দেয়। তাঁর কথায়, আয়াতটি সাধারণ। পরিবার ও সন্তানের কারণে মানুষ যে গুনাহই করে, সবই এর আওতায় পড়ে। আর নির্দিষ্ট কারণ সাধারণ বিধানকে আটকে রাখে না। হিজরত থেকে আটকে থাকা আর অভিযানে না যাওয়া একই টানের দুই রূপ। স্ত্রী বা সন্তানের খাতিরে আল্লাহর হুকুমের বিরুদ্ধে যা-ই করা হয়, তা একই সতর্কবাণীর আওতায় পড়ে, আর মাফ করার একই আহ্বানেরও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Verbs, Three Objects",
+          "bn": "তিন ক্রিয়া, তিন লক্ষ্য"
+        },
+        "p": [
+          {
+            "en": "Wa-in ta'fu wa-tasfahu wa-taghfiru: but if you pardon and overlook and forgive. At-Tabari gives each verb its own object. Pardon what is past of their turning you away from Islam and hijra; overlook, by setting aside the punishment you meant to impose for it; and forgive them their other faults besides. On his reading the three are not repetition. Then the close: Allah is Forgiving to you, to whoever of His servants repents, for your sins, and Merciful to you in not punishing you for them after your repentance.",
+            "bn": "ওয়া ইন তা'ফূ ওয়া তাসফাহূ ওয়া তাগফিরূ: আর যদি তোমরা মাফ করো, এড়িয়ে যাও ও ক্ষমা করো। তাবারী প্রতিটি ক্রিয়ার আলাদা লক্ষ্য ঠিক করে দেন। মাফ করো, ইসলাম ও হিজরত থেকে তারা তোমাদের যে ফিরিয়ে রেখেছিল, অতীতের সেই কাজ। এড়িয়ে যাও, অর্থাৎ এর জন্য তাদের যে শাস্তি দিতে চেয়েছিলে, তা থেকে বিরত থাকো। আর ক্ষমা করো এর বাইরে তাদের অন্য দোষগুলোও। তাঁর পাঠে তিনটি শব্দ একই কথার পুনরাবৃত্তি নয়। তারপর আয়াতের সমাপ্তি: আল্লাহ তোমাদের প্রতি গাফূর, তাঁর বান্দাদের মধ্যে যে তওবা করে তার গুনাহ তিনি মাফ করেন। আর রাহীম, তওবার পর সে গুনাহের জন্য তিনি তোমাদের শাস্তি দেন না।"
+          },
+          {
+            "en": "The Muyassar reads the verbs as passing over their wrongs, turning away from them and covering them, for Allah is great in forgiveness and wide in mercy. Al-Baghawi brings the pardon into daily life. Some men who emigrated later resolved to punish the families that had held them back and, if those families followed them to Madinah, to give them no maintenance and no kindness, and Allah commanded them to pardon. In the 'Awf account he glosses it: do not punish them for opposing you.",
+            "bn": "মুয়াসসার তিনটি ক্রিয়ার অর্থ করে এভাবে: তাদের অন্যায় পার হয়ে যাওয়া, তা থেকে মুখ ফিরিয়ে নেওয়া, আর তা ঢেকে রাখা, কারণ আল্লাহ বিরাট ক্ষমাশীল, তাঁর রহমত সুবিস্তৃত। বাগাভী মাফের বিষয়টা নামিয়ে আনেন রোজকার জীবনে। পরে যারা হিজরত করেছিল তাদের কেউ কেউ ঠিক করেছিল, যে পরিবার তাদের আটকে রেখেছিল তাদের শাস্তি দেবে। আর পরিবার মদীনায় তাদের কাছে চলে এলে খরচও দেবে না, কোনো ভালো আচরণও করবে না। আল্লাহ তাদের মাফ করার আদেশ দিলেন। আওফের বর্ণনায় তিনি অর্থ করেন: তোমাদের বিরোধিতা করার জন্য তাদের শাস্তি দিয়ো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pardoned as You Pardon",
+          "bn": "যেমন মাফ করবেন, তেমন মাফ পাবেন"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di explains why the pardon follows the warning so closely. Forbidding obedience to family in what harms a servant, and warning against them, might be taken as licence for harshness and punishment, so Allah commanded caution and, with it, overlooking and pardon, in which lie benefits beyond counting. Then he gives the reason for the closing names: the reward is of the kind of the deed. Whoever pardons, Allah pardons him; whoever overlooks, Allah overlooks for him; whoever forgives, Allah forgives him.",
+            "bn": "সতর্কবাণীর এত কাছে মাফের কথা কেন, সা'দী তা ব্যাখ্যা করেন। ক্ষতিকর বিষয়ে পরিবারের কথা মানতে নিষেধ করা আর তাদের ব্যাপারে সাবধান করা, এ থেকে কেউ ভেবে বসতে পারে যে তাদের সঙ্গে কঠোর হওয়া আর তাদের শাস্তি দেওয়ার অনুমতি মিলেছে। তাই আল্লাহ সতর্কতার আদেশের সঙ্গেই উপেক্ষা ও মাফের আদেশ দিয়েছেন, যার মধ্যে অগণিত কল্যাণ আছে। তারপর তিনি আয়াতের শেষে আল্লাহর দুই নামের কারণ বলেন: প্রতিদান আমলের ধরন অনুযায়ীই হয়। যে মাফ করে, আল্লাহ তাকে মাফ করেন। যে উপেক্ষা করে, আল্লাহ তার দোষ উপেক্ষা করেন। যে ক্ষমা করে, আল্লাহ তাকে ক্ষমা করেন।"
+          },
+          {
+            "en": "He widens it: whoever deals with Allah as Allah loves, and with His servants as they love and as benefits them, wins the love of Allah and of His servants. Ma'arif al-Qur'an, relaying Ruh al-Ma'ani, draws a ruling from the verse: if family members do something against the sacred law, it is not right to despair of them entirely, to turn hostile to them, or to hate or curse them. They are to be treated gently, not harshly.",
+            "bn": "তিনি কথাটা আরও বিস্তৃত করেন: যে আল্লাহর সঙ্গে এমন আচরণ করে যা আল্লাহ ভালোবাসেন, আর তাঁর বান্দাদের সঙ্গে এমন আচরণ করে যা তারা ভালোবাসে এবং যাতে তাদের উপকার হয়, সে আল্লাহর ভালোবাসা পায়, বান্দাদের ভালোবাসাও পায়। মাআরিফুল কুরআন রূহুল মাআনীর বরাতে এ আয়াত থেকে একটি বিধান বের করে: পরিবারের কেউ শরীয়তবিরোধী কিছু করলে তাদের ব্যাপারে পুরোপুরি নিরাশ হওয়া, তাদের প্রতি শত্রুভাবাপন্ন হওয়া, কিংবা তাদের ঘৃণা বা অভিশাপ দেওয়া ঠিক নয়। তাদের সঙ্গে আচরণ হবে নরম, কঠোর নয়।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes a pull that can arise inside some families and names its remedy. It licenses no suspicion of a spouse or child as such, no blame on women as a class, since al-Qurtubi applies it to husbands exactly as to wives, and no harshness towards any living person. The next verse, 64:15, calls wealth and children a trial, and 64:16 asks for taqwa as far as you are able. Here the instruction is twofold: refuse the pull, and pardon whoever pulled.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি এমন এক টানের বর্ণনা দেয়, যা কিছু পরিবারের ভেতরে তৈরি হতে পারে, আর তার প্রতিকারও বলে দেয়। স্ত্রী, স্বামী বা সন্তানকে শুধু এই পরিচয়ের কারণে সন্দেহ করার কোনো অনুমতি এ আয়াত দেয় না। নারীদের গোটা জাতকে দোষ দেওয়ারও অনুমতি দেয় না, কারণ কুরতুবী আয়াতটিকে স্ত্রীর বেলায় যেমন, স্বামীর বেলায়ও হুবহু তেমনই প্রযোজ্য করেন। কোনো জীবিত মানুষের প্রতি কঠোরতারও অনুমতি এতে নেই। পরের আয়াত ৬৪:১৫ সম্পদ ও সন্তানকে পরীক্ষা বলে, আর ৬৪:১৬ সাধ্যমতো তাকওয়া চায়। এখানে নির্দেশ দুটো: টানটাকে না বলুন, আর যে টানল তাকে মাফ করুন।"
+          }
+        ]
+      }
+    ]
+  },
   "64:15": {
     "sections": [
       {
