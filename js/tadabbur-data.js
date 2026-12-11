@@ -55703,6 +55703,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Believe in Allah, His Messenger and the Qur'an He sent down as light, walk by it in your choices, and live knowing He is aware of all you do.",
     "lessonBn": "আল্লাহ, তাঁর রসূল আর তাঁর নাযিল করা নূর কুরআনের প্রতি ঈমান আনুন, নিজের সিদ্ধান্তে সেই আলোয় পথ চলুন, আর মনে রাখুন, আপনার সব কাজ সম্পর্কে তিনি পুরোপুরি অবগত।"
+  },
+  "56:63": {
+    "reflectionEn": "Three Arabic words: have you considered what you till? The question does not ask whether you worked. It takes the work for granted: you broke the ground, turned it over and put the seed in. The next verse then asks who makes it grow, and the answer is already folded into the asking. The ploughing is yours and follows your choice; the shoot that splits the seed is not. Everything I eat began as someone's tilling and Another's growing. And if I admit that I cannot bring an ear of grain out of a single seed, why would I doubt that He can bring the dead out of the earth? So I ask what I have been calling mine that was only ever my part.",
+    "reflectionBn": "আরবিতে মাত্র তিনটি শব্দ: তোমরা যা চাষ কর, তা কি ভেবে দেখেছ? আপনি খেটেছেন কি না, প্রশ্নটা তা জানতে চায় না। খাটুনিটা সে ধরেই নিয়েছে। মাটি আপনিই ভেঙেছেন, উল্টেপাল্টে দিয়েছেন, বীজ ফেলেছেন। পরের আয়াত জিজ্ঞেস করে, তা গজায় কার হাতে। উত্তরটা প্রশ্নের ভেতরেই গুঁজে রাখা। লাঙল চালানো আপনার কাজ, চলে আপনার ইচ্ছায়। কিন্তু বীজ ফাটিয়ে যে অঙ্কুর বেরোয়, তা আপনার নয়। আমার পাতের প্রতিটি দানা শুরু হয়েছিল কারও চাষে, আর গজিয়েছিল অন্য একজনের হুকুমে। একটা বীজ থেকে একটা শিষ বের করার সাধ্য যদি আমার না থাকে, আর সে কথা আমি মেনেও নিই, তাহলে মাটি থেকে মৃতকে বের করে আনার ব্যাপারে তাঁর ক্ষমতায় সন্দেহ কেন? তাই নিজেকে জিজ্ঞেস করি: কোন জিনিসকে এতদিন আমার বলে এসেছি, অথচ তাতে আমার ভাগ ছিল শুধু চাষটুকু?",
+    "pointsEn": [
+      "Which result in my life do I describe as my own achievement, when my share in it was only the tilling?",
+      "When I begin a piece of work, do I do my part fully and leave the outcome to Allah, or do I either skimp on the effort or cling to the result?",
+      "What did I eat today, and did I think even once of the One who made it grow?",
+      "If I accept that I cannot make a single seed sprout, what doubt about the raising of the dead am I still holding on to?",
+      "How would my thanks change if I tried, for one day, to count the provisions that reached me without my making them?"
+    ],
+    "pointsBn": [
+      "জীবনের কোন সাফল্যকে আমি নিজের কৃতিত্ব বলে চালাই, অথচ তাতে আমার ভাগ ছিল কেবল চাষটুকু?",
+      "কোনো কাজ শুরু করলে আমি কি নিজের অংশটা পুরোপুরি করে ফলাফল আল্লাহর হাতে ছেড়ে দিই? নাকি হয় চেষ্টায় ফাঁকি দিই, নয়তো ফলাফল আঁকড়ে ধরে থাকি?",
+      "আজ যা খেয়েছি, তা যিনি গজিয়েছেন, তাঁর কথা কি একবারও মনে পড়েছে?",
+      "একটা বীজও যে আমি গজাতে পারি না, এ কথা মেনে নেওয়ার পরও মৃতদের পুনরুত্থান নিয়ে কোন সন্দেহ আমি এখনো পুষে রেখেছি?",
+      "একটা দিন যদি গুনে দেখার চেষ্টা করি, আমার হাতে না বানানো কত রিযিক আমার কাছে পৌঁছেছে, তাহলে আমার শুকরিয়া কতটা বদলাবে?"
+    ],
+    "lessonEn": "The ploughing and the seed are yours; the growing is Allah's. Do your part fully, credit Him with the harvest, and let the rising shoot remind you of the rising.",
+    "lessonBn": "লাঙল আর বীজ আপনার, গজানো আল্লাহর। নিজের অংশটা পুরোপুরি করুন, ফসলের কৃতিত্ব তাঁকে দিন, আর মাটি ফুঁড়ে ওঠা চারাকে পুনরুত্থানের কথা মনে করিয়ে দিতে দিন।"
   }
 };
 

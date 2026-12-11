@@ -4915,6 +4915,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "56:63": {
+    "sections": [
+      {
+        "h": {
+          "en": "From the Drop to the Field",
+          "bn": "বীর্যবিন্দু থেকে ফসলের মাঠে"
+        },
+        "p": [
+          {
+            "en": "Afa-ra'aytum ma tahruthun: have you considered what you till? In Arabic it is three words. The passage has been building a case since 56:57, we created you, so why do you not affirm it? 56:58 and 56:59 asked about the drop a man emits and who creates from it; 56:60 and 56:61 spoke of death decreed and of forms not yet known; 56:62 appealed to the first creation. Now the argument leaves the body and walks out into the field, and it does so with a question that it does not answer itself.",
+            "bn": "আফারাআইতুম মা তাহরুসূন: তোমরা যা চাষ কর, তা কি ভেবে দেখেছ? আরবিতে মাত্র তিনটি শব্দ। ৫৬:৫৭ থেকেই এ অংশে একটা যুক্তি দাঁড় করানো চলছে: আমিই তোমাদের সৃষ্টি করেছি, তবু কেন তোমরা মেনে নাও না? ৫৬:৫৮ ও ৫৬:৫৯ জিজ্ঞেস করেছে মানুষের নিক্ষিপ্ত বীর্যবিন্দু নিয়ে, তা থেকে সৃষ্টি করেন কে। ৫৬:৬০ ও ৫৬:৬১ বলেছে নির্ধারিত মৃত্যুর কথা, আর এমন আকৃতির কথা যা মানুষ জানে না। ৫৬:৬২ মনে করিয়ে দিয়েছে প্রথম সৃষ্টির কথা। এবার যুক্তি শরীর ছেড়ে বেরিয়ে আসে ফসলের মাঠে। আর আসে একটা প্রশ্ন হয়ে, যার উত্তর এ আয়াত নিজে দেয় না।"
+          },
+          {
+            "en": "The answer waits in the next verse. 56:64 completes the question: a-antum tazra'unahu am nahnu az-zari'un, is it you who make it grow, or are We the Grower? The two verses are one question spread across a verse break: the first names what the listener does, the second asks about what he cannot do. The same pattern of have you considered, then is it you or is it We, recurs in this stretch of the surah, as the article on 56:69 sets out; here only the field concerns us.",
+            "bn": "উত্তরটা অপেক্ষা করছে পরের আয়াতে। ৫৬:৬৪ প্রশ্নটা পুরো করে: আ-আনতুম তাযরাউনাহু আম নাহনুয যারিঊন, তোমরাই কি তা উৎপন্ন কর, না আমিই উৎপন্নকারী? দুই আয়াত মিলে আসলে একটাই প্রশ্ন, মাঝখানে শুধু আয়াতের বিরতি। প্রথম আয়াতে আছে শ্রোতা যা করে, দ্বিতীয়টিতে প্রশ্ন সেই কাজ নিয়ে যা তার সাধ্যের বাইরে। 'ভেবে দেখেছ কি', তারপর 'তোমরা, না আমি', এই ধাঁচ সূরার এ অংশে বারবার ফিরে আসে। ৫৬:৬৯ আয়াতের প্রবন্ধে তার বিবরণ আছে। এখানে আমাদের বিষয় শুধু ফসলের মাঠ।"
+          },
+          {
+            "en": "Al-Muyassar makes the joining explicit. Its paraphrase runs from 56:63 through 56:67 as one sentence: have you considered the tilth that you till? Do you make it sprout in the earth? It then carries straight on into the warning and the farmers' words over their ruined crop, which belong to the article on 56:65. For this verse the point is that a careful paraphrase reads it as the opening of one movement.",
+            "bn": "মুয়াসসার এই জোড়াটা স্পষ্ট করে দেখায়। তার ব্যাখ্যা ৫৬:৬৩ থেকে ৫৬:৬৭ পর্যন্ত চলে একটানা, যেন একটাই বাক্য: তোমরা যে ফসলের চাষ কর, তা কি ভেবে দেখেছ? মাটিতে তা কি তোমরাই গজাও? তারপর বিরতি ছাড়াই চলে যায় পরের সতর্কবাণীতে, নষ্ট ফসলের সামনে চাষিদের কথায়। সে অংশ ৫৬:৬৫ আয়াতের প্রবন্ধের বিষয়। এ আয়াতের জন্য কথা এটুকুই: যত্নশীল এক ব্যাখ্যা একে একটা গোটা ধারার সূচনা হিসেবে পড়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Breaking and Turning the Ground",
+          "bn": "মাটি ভাঙা, মাটি ওল্টানো"
+        },
+        "p": [
+          {
+            "en": "What does harth take in? Ibn Kathir, in his Arabic tafsir, answers in one line: wa huwa shaqq al-ard wa itharatuha wa al-badhr fiha, and it is splitting the earth, stirring it up, and putting the seed in it. Three acts are packed into the one verb. Al-Baghawi says nearly the same: ya'ni tuthiruna min al-ard wa tulquna fiha min al-badhr, meaning what you turn up of the earth and the seed you cast into it. The abridged English Ibn Kathir, on the group of verses, has tilling the earth and planting seeds inside it.",
+            "bn": "হারস শব্দের ভেতরে কী কী আছে? ইবন কাসীর তাঁর আরবি তাফসীরে এক লাইনে জবাব দেন: ওয়া হুয়া শাক্কুল আরদি ওয়া ইসারাতুহা ওয়াল বাযরু ফীহা। মানে মাটি চেরা, মাটি খুঁড়ে আলগা করা, আর তাতে বীজ ফেলা। একটি ক্রিয়ার ভেতরে তিনটি কাজ। বাগাভীর কথাও প্রায় এক: ইয়া'নী তুসীরূনা মিনাল আরদি ওয়া তুলকূনা ফীহা মিনাল বাযর, অর্থাৎ মাটির যতটা তোমরা ওল্টাও, আর তাতে যে বীজ ছুড়ে দাও। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ এই আয়াতগুচ্ছের আলোচনায় লেখে: মাটি চাষ করা আর তার ভেতরে বীজ রোপণ করা।"
+          },
+          {
+            "en": "Al-Qurtubi's version sounds like a demand for testimony: akhbiruni 'amma tahruthun min ardikum fa-tatrahuna fiha al-badhr, tell me about what you till of your land and then throw the seed into. Two details stand out. He says min ardikum, of your land, so the ground is spoken of as theirs. And every one of these glosses stops at the same moment, when the seed is in the furrow. None of them carries harth further, into sprouting or ripening. The translation used on this page renders the verse that [seed] which you sow, and the bracket sits close to what these glosses include.",
+            "bn": "কুরতুবীর ভাষায় ব্যাখ্যাটা শোনায় যেন সাক্ষ্য চাওয়া হচ্ছে: আখবিরূনী আম্মা তাহরুসূনা মিন আরদিকুম ফাতাতরাহূনা ফীহাল বাযর, তোমাদের জমির যতটা চাষ কর, তারপর তাতে বীজ ফেলো, সে সম্পর্কে আমাকে বলো। দুটি জিনিস চোখে পড়ে। তিনি বলেন মিন আরদিকুম, তোমাদের জমি থেকে, অর্থাৎ জমিকে তাদেরই জমি বলা হচ্ছে। আর এসব ব্যাখ্যার প্রতিটি থামে একই জায়গায়, বীজ যখন হালের দাগে পড়ে গেছে। কেউই হারসকে টেনে নেয় না অঙ্কুর গজানো বা ফসল পাকা পর্যন্ত। এই পাতায় ব্যবহৃত অনুবাদে আয়াতের অর্থ লেখা 'তোমরা যে বীজ বপন কর', আর বীজের কথাটা এসব ব্যাখ্যার সঙ্গে বেশ মিলে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Tilth That You Till",
+          "bn": "যে খেত তোমরা চষো"
+        },
+        "p": [
+          {
+            "en": "At-Tabari is the briefest of all: yaqulu ta'ala dhikruhu: a-fa-ra'aytum ayyuha an-nas al-harth alladhi tahruthunahu, He says, exalted be His mention: have you considered, O people, the tilth that you till? Two choices in that line shape the verse. He names the addressees as an-nas, people at large, not one tribe or one trade. And he turns the open word ma, what, into a noun, al-harth, the tilled field or crop, and then repeats the verb over it. In his wording the object is the thing tilled.",
+            "bn": "সবচেয়ে সংক্ষেপে বলেন তাবারী: ইয়াকূলু তাআলা যিকরুহু: আফারাআইতুম আইয়ুহান নাসু আল-হারসাল্লাযী তাহরুসূনাহু। মহিমান্বিত আল্লাহ বলছেন: হে মানুষ, যে খেত তোমরা চাষ কর, তা কি ভেবে দেখেছ? এই এক লাইনে দুটি সিদ্ধান্ত আয়াতের চেহারা ঠিক করে দেয়। প্রথমত, তিনি সম্বোধিতদের বলেন আন-নাস, সাধারণ মানুষ, কোনো এক গোত্র বা এক পেশার লোক নয়। দ্বিতীয়ত, খোলা শব্দ মা, অর্থাৎ 'যা', তাঁর হাতে হয়ে যায় একটি বিশেষ্য, আল-হারস, চষা খেত বা ফসল। তারপর তার উপর তিনি ক্রিয়াটা আবার বসান। তাঁর শব্দচয়নে প্রশ্নের বিষয় হলো যা চাষ করা হয়েছে, সেই জিনিসটা।"
+          },
+          {
+            "en": "Ibn Kathir and al-Baghawi describe the work, at-Tabari names its object. These are not rival readings. One gloss is being given in layers: the act of tilling, the ground that is tilled, the seed laid in it. Al-Muyassar keeps at-Tabari's wording, al-harth alladhi tahruthunahu, and then asks what the next verse asks: hal antum tunbitunahu fi al-ard? Do you make it sprout in the earth? Its own answer follows: bal nahnu nuqirru qararahu wa nunbituhu fi al-ard, rather, We settle it in its resting place and make it sprout in the earth.",
+            "bn": "ইবন কাসীর ও বাগাভী বর্ণনা করেন কাজটার, তাবারী নাম দেন কাজের বিষয়ের। এগুলো পরস্পরবিরোধী মত নয়। একই ব্যাখ্যা দেওয়া হচ্ছে স্তরে স্তরে: চাষের কাজ, যে মাটি চষা হয়, আর তাতে রাখা বীজ। মুয়াসসার তাবারীর শব্দই রাখে, আল-হারসাল্লাযী তাহরুসূনাহু। তারপর সেই প্রশ্নটা তোলে, যা পরের আয়াতে আছে: হাল আনতুম তুনবিতূনাহু ফিল আরদ? মাটিতে তা কি তোমরাই গজাও? জবাবও সে নিজেই দেয়: বাল নাহনু নুকিররু কারারাহু ওয়া নুনবিতুহু ফিল আরদ। বরং আমিই তাকে তার ঠিকানায় স্থির রাখি, আর মাটিতে তাকে গজিয়ে তুলি।"
+          },
+          {
+            "en": "That answer names two works, not one: holding the seed in place, and then bringing it up. The abridged English Ibn Kathir, on 56:64, has a close parallel: rather it is We Who cause the seeds to remain firmly and grow inside the earth. Between the moment the seed is covered and the moment a green point breaks the surface, the farmer can water and wait, but he cannot make the seed hold or split. The keeping and the growing happen in the dark, out of his reach, and these two paraphrases give both to Allah.",
+            "bn": "এই জবাবে কাজ একটা নয়, দুটো। প্রথমে বীজকে জায়গামতো ধরে রাখা, তারপর তাকে উপরে তুলে আনা। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে ৫৬:৬৪ আয়াতের আলোচনায় প্রায় একই কথা আছে: বরং আমিই বীজকে মাটির ভেতরে দৃঢ়ভাবে টিকিয়ে রাখি আর বাড়িয়ে তুলি। বীজ ঢাকা পড়ার মুহূর্ত থেকে মাটি ফুঁড়ে সবুজ ডগা বেরোনো পর্যন্ত চাষি পানি দিতে পারে, অপেক্ষা করতে পারে, কিন্তু বীজকে টিকিয়ে রাখা বা ফাটানো তার সাধ্যে নেই। ধরে রাখা আর গজানো, দুটোই ঘটে অন্ধকারে, তার নাগালের বাইরে। এই দুই ব্যাখ্যা দুটো কাজই আল্লাহর বলে জানায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Grain Conceded, Graves Denied",
+          "bn": "শস্য মানল, কবর মানল না"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi opens his comment with a label: hadhihi hujja ukhra, this is another proof. The one before it was the drop of 56:58 and 56:59. He then lays the question out in full. Do you make it sprout and bring it to be a crop, fa-yakunu fihi as-sunbul wa al-habb, so that there are ears and grain in it, or do We do that? And he states the limit plainly: wa innama minkum al-badhr wa shaqq al-ard, all that comes from you is the seed and the splitting of the earth.",
+            "bn": "কুরতুবী তাঁর আলোচনা শুরু করেন একটা নাম দিয়ে: হাযিহী হুজ্জাতুন উখরা, এ আরেকটি প্রমাণ। আগের প্রমাণ ছিল ৫৬:৫৮ ও ৫৬:৫৯ আয়াতের বীর্যবিন্দু। তারপর তিনি প্রশ্নটা পুরো খুলে বলেন। তোমরাই কি একে গজাও, একে ফসলে পরিণত কর, ফাইয়াকূনু ফীহিস সুমবুলু ওয়াল হাব্ব, যাতে তাতে শিষ আসে, দানা আসে? নাকি সেটা আমিই করি? সীমাটাও তিনি সোজাসুজি টেনে দেন: ওয়া ইন্নামা মিনকুমুল বাযরু ওয়া শাক্কুল আরদ। তোমাদের কাছ থেকে আসে শুধু বীজ আর মাটি চেরা।"
+          },
+          {
+            "en": "Then he draws the conclusion the passage has been moving towards. Fa-idha aqrartum bi-anna ikhraj as-sunbul min al-habb laysa ilaykum, fa-kayfa tunkiruna ikhraj al-amwat min al-ard wa i'adatahum? If you concede that bringing the ear out of the grain is not in your hands, how do you deny the bringing of the dead out of the earth and their restoration? The field is evidence in the case about the raising, the same case the passage has been arguing since 56:57. The farmer already admits the premise every season.",
+            "bn": "তারপর তিনি সেই সিদ্ধান্তে পৌঁছান, যার দিকে গোটা অংশটা এগোচ্ছিল। ফাইযা আকরারতুম বিআন্না ইখরাজাস সুমবুলি মিনাল হাব্বি লাইসা ইলাইকুম, ফাকাইফা তুনকিরূনা ইখরাজাল আমওয়াতি মিনাল আরদি ওয়া ই'আদাতাহুম? দানা থেকে শিষ বের করা যে তোমাদের হাতে নেই, এ কথা যদি মেনে নাও, তাহলে মাটি থেকে মৃতদের বের করে আনা আর তাদের ফিরিয়ে আনাকে কীভাবে অস্বীকার কর? খেতটা তাহলে পুনরুত্থানের মামলায় একটা সাক্ষ্য। এই মামলাই ৫৬:৫৭ থেকে চলছে। আর এর মূল কথাটা চাষি প্রতি মৌসুমেই মেনে নেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Act, Whose Choice",
+          "bn": "কাজ কার, ইচ্ছা কার"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi then explains why the two verses use two different verbs. Wa adafa al-harth ilayhim wa az-zar' ilayhi ta'ala: He ascribed the tilling to them and the growing to Himself, exalted is He. The reason follows. Li-anna al-harth fi'luhum wa yajri 'ala ikhtiyarihim, because the tilling is their act and runs on their choice; wa az-zar' min fi'l Allah ta'ala wa yanbutu 'ala ikhtiyarihi la 'ala ikhtiyarihim, and the growing is Allah's act, and it sprouts on His choice, not on theirs. 56:64 supplies the second verb, tazra'unahu, and the noun az-zari'un.",
+            "bn": "দুই আয়াতে দুটি আলাদা ক্রিয়া কেন, কুরতুবী তা-ও ব্যাখ্যা করেন। ওয়া আদাফাল হারসা ইলাইহিম ওয়ায যার'আ ইলাইহি তাআলা: চাষকে আল্লাহ তাদের সঙ্গে যুক্ত করেছেন, আর উৎপাদনকে নিজের সঙ্গে। কারণও তিনি বলেন। লিআন্নাল হারসা ফি'লুহুম ওয়া ইয়াজরী আলা ইখতিয়ারিহিম: চাষ তাদের কাজ, চলে তাদের ইচ্ছায়। ওয়ায যার'উ মিন ফি'লিল্লাহি তাআলা ওয়া ইয়ামবুতু আলা ইখতিয়ারিহি লা আলা ইখতিয়ারিহিম: আর উৎপাদন আল্লাহর কাজ, চারা গজায় তাঁর ইচ্ছায়, তাদের ইচ্ছায় নয়। দ্বিতীয় ক্রিয়াটি আসে ৫৬:৬৪ আয়াতে, তাযরাউনাহু, সঙ্গে বিশেষ্য আয-যারিঊন।"
+          },
+          {
+            "en": "Notice what this distinction does not say. It does not call the tilling unreal or worthless. Al-Qurtubi calls it their act, done by their choice, and the verse itself addresses them as people who till. The human part is affirmed and then given its edge. The question is not whether they do anything, but which part is theirs. Ma'arif al-Qur'an, on the group of verses, puts the same edge in a phrase: the farmer has a very limited role to play.",
+            "bn": "এই পার্থক্য কী বলে না, সেটাও খেয়াল করার মতো। চাষকে অবাস্তব বা মূল্যহীন বলা হচ্ছে না। কুরতুবী একে তাদেরই কাজ বলেন, তাদের ইচ্ছায় করা। আয়াতও তাদের সম্বোধন করে চাষি হিসেবেই। মানুষের ভাগটা স্বীকার করা হয়, তারপর তার সীমা টেনে দেওয়া হয়। প্রশ্ন এটা নয় যে তারা কিছু করে কি না। প্রশ্ন হলো, কোন অংশটা তাদের। মাআরিফুল কুরআন এই আয়াতগুচ্ছের আলোচনায় একই সীমা টানে এক কথায়: চাষির ভূমিকা খুবই সীমিত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Favour That Calls Back",
+          "bn": "যে অনুগ্রহ ফিরে ডাকে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di reads the verse first as a reminder of kindness. Wa hadha imtinan minhu 'ala 'ibadihi, this is His recounting of His favour upon His servants, yad'uhum bihi ila tawhidihi wa 'ibadatihi wa al-inabati ilayh, by which He calls them to His oneness, to His worship and to turning back to Him. The favour he names is what Allah made easy for them of tilling for crops and fruit, from which come staple foods, provisions and fruits. Where al-Qurtubi hears an argument, as-Sa'di hears a gift that asks for a response.",
+            "bn": "সা'দী আয়াতটিকে প্রথমে পড়েন দয়ার স্মরণ হিসেবে। ওয়া হাযা ইমতিনানুন মিনহু আলা ইবাদিহী: এ হলো বান্দাদের উপর তাঁর অনুগ্রহের কথা মনে করিয়ে দেওয়া। ইয়াদ'ঊহুম বিহী ইলা তাওহীদিহী ওয়া ইবাদাতিহী ওয়াল ইনাবাতি ইলাইহ: এর মাধ্যমে তিনি তাদের ডাকেন তাঁর তাওহীদের দিকে, তাঁর ইবাদতের দিকে, তাঁর কাছে ফিরে আসার দিকে। অনুগ্রহটা কী, তা-ও তিনি বলেন। আল্লাহ তাদের জন্য সহজ করে দিয়েছেন ফসল আর ফলের জন্য চাষ, যা থেকে আসে প্রধান খাদ্য, রিযিক আর ফলমূল। কুরতুবী যেখানে শোনেন যুক্তি, সা'দী সেখানে শোনেন এমন দান, যা সাড়া চায়।"
+          },
+          {
+            "en": "He then gives the gift its size. These provisions are among their necessities, their needs and their interests, daruratihim wa hajatihim wa masalihihim, allati la yaqdiruna an yuhsuha, fadlan 'an shukriha wa ada'i haqqiha: which they are unable to count, let alone thank for and render their due. Then he adds, fa-qarrarahum bi-minnatih, so He made them acknowledge His favour, and the text consulted here breaks off at that point. The thanks owed for a single harvest is already more than anyone can pay; the count of all of them is beyond reach.",
+            "bn": "তারপর তিনি দানটার পরিমাপ দেন। এসব রিযিক তাদের অপরিহার্য প্রয়োজন, চাহিদা আর কল্যাণের অংশ, দারূরাতিহিম ওয়া হাজাতিহিম ওয়া মাসালিহিহিম। আল্লাতী লা ইয়াকদিরূনা আন ইউহসূহা, ফাদলান আন শুকরিহা ওয়া আদাই হাক্কিহা: এগুলো গুনে শেষ করার ক্ষমতাই তাদের নেই, শুকরিয়া আদায় আর হক পূরণ তো দূরের কথা। এরপর তিনি বলেন, ফাকাররারাহুম বিমিন্নাতিহী, তিনি তাদের দিয়ে নিজের অনুগ্রহ স্বীকার করিয়ে নিলেন। এখানে দেখা পাঠটি এ জায়গাতেই থেমে গেছে। একটি ফসলের শুকরিয়াই মানুষের সাধ্যের বেশি, আর সব ফসলের হিসাব তো নাগালেরই বাইরে।"
+          },
+          {
+            "en": "The readings sit together without strain. The abridged English Ibn Kathir heads the group: Allah's Oneness demonstrated by causing the plants to grow. One field is a proof that the dead can be raised, a favour to be thanked, and a call to worship the One who made it grow. Take only the proof and you may win the argument yet stay ungrateful; take only the favour and you may give thanks yet doubt the return.",
+            "bn": "এই পাঠগুলো পাশাপাশি থাকতে কোনো টানাপোড়েন নেই। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ আয়াতগুচ্ছের শিরোনাম দেয়: গাছপালা গজিয়ে আল্লাহর একত্বের প্রমাণ। একই খেত পুনরুত্থানের প্রমাণ, শুকরিয়ার যোগ্য অনুগ্রহ, আর যিনি গজিয়েছেন তাঁরই ইবাদতের ডাক। শুধু প্রমাণটুকু নিলে তর্কে জিতেও অকৃতজ্ঞ থেকে যাওয়া যায়। শুধু অনুগ্রহটুকু নিলে শুকরিয়া জানিয়েও ফিরে যাওয়া নিয়ে সন্দেহ থেকে যেতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Report Mentioned, Not Built On",
+          "bn": "উল্লেখ আছে, ভিত্তি নয়"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir, in the abridged English on this group, notes that Ibn Jarir, that is at-Tabari, recorded a report from Abu Hurayra (RA), raised to the Prophet ﷺ, about the word a person should use for his own sowing, after which Abu Hurayra recited 56:63 and 56:64. Al-Qurtubi gives the same report after his distinction between the two verbs, introducing it with kadhalika, likewise, and naming no collection. Neither of them grades it, and it was not confirmed on a canonical hadith page for this article, so its wording is not quoted here.",
+            "bn": "ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ এই আয়াতগুচ্ছে জানায়, ইবন জারীর, অর্থাৎ তাবারী, আবু হুরায়রা (রাঃ) থেকে নবী ﷺ পর্যন্ত পৌঁছানো একটি বর্ণনা উল্লেখ করেছেন। বিষয়: নিজের চাষাবাদের বেলায় মানুষ কোন শব্দ ব্যবহার করবে। এরপর আবু হুরায়রা (রাঃ) ৫৬:৬৩ ও ৫৬:৬৪ তিলাওয়াত করেন। কুরতুবীও দুই ক্রিয়ার পার্থক্য বোঝানোর পর একই বর্ণনা আনেন, কাযালিকা, 'তেমনি' বলে, কোনো হাদীসগ্রন্থের নাম না নিয়ে। তাঁদের কেউই এর মান নির্ণয় করেননি। এ প্রবন্ধের জন্য কোনো প্রামাণ্য হাদীসগ্রন্থের পাতায়ও এটি নিশ্চিত করা যায়নি। তাই এর ভাষ্য এখানে উদ্ধৃত হচ্ছে না।"
+          },
+          {
+            "en": "Two cautions follow from that. The copy of al-Qurtubi's commentary consulted here breaks off just as Abu Hurayra begins to quote the verse, and nothing is supplied to complete it. And no ruling on how a believer must word his speech is drawn from the report on this page. None of the commentaries consulted attaches a sound hadith to this verse. What the verse teaches stands on its own words and on al-Qurtubi's reasoning about act and choice, which he states in his own voice before the report appears.",
+            "bn": "এ থেকে দুটি সতর্কতা আসে। কুরতুবীর তাফসীরের যে পাঠ এখানে দেখা হয়েছে, তা ঠিক সেখানে থেমে গেছে যেখানে আবু হুরায়রা (রাঃ) আয়াতটি উদ্ধৃত করতে শুরু করেন। বাকি অংশ আন্দাজে জুড়ে দেওয়া হয়নি। আর মুমিনকে কথায় কোন শব্দ বলতেই হবে, এমন কোনো বিধান এই বর্ণনা থেকে এ পাতায় টানা হচ্ছে না। যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি। আয়াতের শিক্ষা দাঁড়িয়ে আছে তার নিজের শব্দের উপর, আর কাজ ও ইচ্ছা নিয়ে কুরতুবীর যুক্তির উপর। সে যুক্তি তিনি বর্ণনাটি আনার আগেই নিজের ভাষায় বলেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Hands on Every Grain",
+          "bn": "প্রতিটি দানায় দুই হাত"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's ayyuha an-nas, O people, sets the reach of the question. It is not put to farmers as a class, and it carries no blame for those who work the land; their work is the very example of a human act done well. Nor is it confined to the first hearers. Anyone who eats stands inside it. The bread, the rice and the fruit on a table each began as someone's tilling and came up by Another's growing, and the verse asks the eater to see both hands on every grain.",
+            "bn": "তাবারীর আইয়ুহান নাস, হে মানুষ, প্রশ্নের পরিধি ঠিক করে দেয়। প্রশ্নটা চাষিদের একটা শ্রেণিকে করা হয়নি, যারা জমিতে খাটে তাদের প্রতি কোনো দোষারোপও এতে নেই। বরং তাদের খাটুনিই মানুষের ভালোভাবে করা কাজের উদাহরণ। প্রশ্নটা প্রথম শ্রোতাদের মধ্যেও সীমাবদ্ধ নয়। যে-ই খায়, সে-ই এর ভেতরে। টেবিলে রাখা রুটি, ভাত, ফল, প্রতিটির শুরু কারও চাষে, আর বেড়ে ওঠা অন্য একজনের গজানোয়। আয়াত চায়, যে খাচ্ছে সে প্রতিটি দানায় দুই হাতই দেখুক।"
+          },
+          {
+            "en": "Living with the verse means taking both parts seriously. The tilling is yours, so do it fully: al-Qurtubi's distinction leaves no room for neglecting the work and calling it trust. The growing is Allah's, so do not take its credit: speak of results as gifts received, not as products made. And thank Him, knowing with as-Sa'di that the count of His provisions is already beyond you. That thanks is the turning back he names, inaba, the response the favour was meant to draw.",
+            "bn": "আয়াত নিয়ে বাঁচা মানে দুটো অংশকেই গুরুত্ব দেওয়া। চাষ আপনার, তাই পুরোপুরি করুন। কুরতুবীর পার্থক্যে কাজে অবহেলা করে তাকে তাওয়াক্কুল বলে চালানোর জায়গা নেই। গজানো আল্লাহর, তাই তার কৃতিত্ব নিজের ঘাড়ে নেবেন না। ফলাফলের কথা বলুন পাওয়া দান হিসেবে, নিজের বানানো জিনিস হিসেবে নয়। আর তাঁর শুকরিয়া আদায় করুন, সা'দীর কথামতো এটা জেনে যে তাঁর রিযিকের হিসাব আপনার সাধ্যের বাইরে। এই শুকরিয়াই সেই ফিরে আসা, যাকে তিনি বলেন ইনাবা, অনুগ্রহ যে সাড়া জাগানোর জন্য এসেছিল।"
+          },
+          {
+            "en": "And let the field speak of the return. Every season, seed goes into the ground and is covered, and after a while something rises that the sower could not have made. Al-Qurtubi asked the deniers why they conceded the one and refused the other. The question still stands for anyone whose belief in the raising has grown faint. A green shoot breaking through the soil is a small, repeated reminder of the day when the earth will give back what was laid in it.",
+            "bn": "আর খেতটাকে ফিরে যাওয়ার কথাও বলতে দিন। প্রতি মৌসুমে বীজ মাটিতে যায়, ঢাকা পড়ে, কিছুদিন পর এমন কিছু উঠে আসে যা বপনকারী নিজে বানাতে পারত না। কুরতুবী অস্বীকারকারীদের জিজ্ঞেস করেছিলেন, একটাকে মেনে নিয়ে অন্যটাকে কেন প্রত্যাখ্যান কর। পুনরুত্থানের বিশ্বাস যার মনে ফিকে হয়ে এসেছে, তার জন্য প্রশ্নটা আজও দাঁড়িয়ে আছে। মাটি ফুঁড়ে ওঠা একটা সবুজ চারা ছোট্ট, বারবার ফিরে আসা এক স্মারক, সেই দিনের, যেদিন মাটি ফিরিয়ে দেবে তার ভেতরে যা রাখা হয়েছিল।"
+          }
+        ]
+      }
+    ]
+  },
   "56:65": {
     "sections": [
       {
