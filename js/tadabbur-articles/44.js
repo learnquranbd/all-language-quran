@@ -467,6 +467,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "44:7": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Title Wide as Creation",
+          "bn": "সৃষ্টিজোড়া এক পরিচয়"
+        },
+        "p": [
+          {
+            "en": "Rabbi as-samawati wa-l-ardi wa ma baynahuma, in kuntum muqinin: Lord of the heavens and the earth and whatever is between them, if you would be certain. The verse is eight words in Arabic, and it opens without a verb. It continues a description that began in 44:6, where the sending of messengers is called a mercy from your Lord and Allah is named the All-Hearing, the All-Knowing. Here that Lord is given a further title, and the title is as wide as creation itself.",
+            "bn": "রাব্বিস সামাওয়াতি ওয়াল আরদি ওয়া মা বাইনাহুমা, ইন কুনতুম মূকিনীন: আকাশমণ্ডলী, পৃথিবী আর এ দুয়ের মাঝে যা কিছু আছে তার রব, যদি তোমরা দৃঢ় বিশ্বাসী হও। আরবিতে আয়াতটি আটটি শব্দের, আর এর শুরুতে কোনো ক্রিয়া নেই। আসলে এটি ৪৪:৬ থেকে শুরু হওয়া বর্ণনারই ধারাবাহিকতা। সেখানে রাসূল পাঠানোকে বলা হয়েছে তোমার রবের পক্ষ থেকে রহমত, আর আল্লাহর নাম এসেছে সর্বশ্রোতা, সর্বজ্ঞ হিসেবে। এখানে সেই রবকে দেওয়া হলো আরও এক পরিচয়, আর সে পরিচয় গোটা সৃষ্টির মতোই বিস্তৃত।"
+          },
+          {
+            "en": "Two of the commentators say outright whom the title describes. At-Tabari paraphrases it as Allah speaking to the Prophet ﷺ: the One who sent this Book down upon you, O Muhammad, and sent you to these idolaters as a mercy from your Lord, is the Owner of the seven heavens and the earth and all things between them. Ibn Kathir, in the Arabic and in the abridged English alike, says the same in fewer words: the One who sent down this Qur'an is the Lord of the heavens and the earth.",
+            "bn": "এই পরিচয় কার, দুজন তাফসীরকার তা সরাসরি বলে দেন। তাবারীর ব্যাখ্যায় আল্লাহ যেন নবী ﷺ-কে বলছেন: হে মুহাম্মাদ, যিনি তোমার উপর এই কিতাব নাযিল করেছেন এবং তোমার রবের পক্ষ থেকে রহমত হিসেবে তোমাকে এই মুশরিকদের কাছে পাঠিয়েছেন, তিনিই সাতটি আসমান, যমীন আর এ দুয়ের মাঝের সব কিছুর মালিক। ইবন কাসীর আরবি তাফসীরে এবং সংক্ষিপ্ত ইংরেজি সংস্করণে একই কথা বলেন আরও কম শব্দে: যিনি এই কুরআন নাযিল করেছেন, তিনিই আকাশমণ্ডলী ও পৃথিবীর রব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rabbi or Rabbu",
+          "bn": "রাব্বি, নাকি রাব্বু"
+        },
+        "p": [
+          {
+            "en": "The first word is read in two ways, and at-Tabari records both. The general body of readers of Madina and Basra read rabbu, in the nominative, making it follow the grammatical case of as-Sami' al-'Alim at the end of 44:6. The general body of readers of Kufa, with some of the Makkans, read rabbi, in the genitive, taking it back to the word rabb in rahmatan min rabbika, a mercy from your Lord. The Arabic text shown with this verse here carries the genitive.",
+            "bn": "প্রথম শব্দটি দুইভাবে পড়া হয়, আর তাবারী দুটিই উল্লেখ করেছেন। মদীনা ও বসরার সাধারণ কারীরা পড়েছেন রাব্বু, পেশ দিয়ে, যাতে শব্দটি ৪৪:৬-এর শেষে আস-সামীউল আলীমের ই'রাব অনুসরণ করে। কূফার সাধারণ কারীরা, সঙ্গে মক্কার কয়েকজন, পড়েছেন রাব্বি, যের দিয়ে। তাঁরা শব্দটিকে ফিরিয়ে নেন রাহমাতাম মির রাব্বিকা, তোমার রবের পক্ষ থেকে রহমত, কথাটির রব শব্দের দিকে। এখানে আয়াতের সঙ্গে যে আরবি পাঠ দেখানো হয়েছে, তাতে যেরের কিরাআত।"
+          },
+          {
+            "en": "Al-Qurtubi and al-Baghawi give the same split by region and add the grammar. On the genitive, al-Qurtubi calls rabbi a substitute, badal, for rabbika in the verse before. On the nominative he allows three constructions: it follows innahu huwa as-Sami' al-'Alim; or it opens a new sentence whose predicate is la ilaha illa huwa in 44:8; or it is the predicate of an unstated subject, so that the sense is: He is the Lord of the heavens and the earth. Al-Baghawi gives the first of these and records the new-sentence view with 'it is said'.",
+            "bn": "কুরতুবী ও বাগাভীও অঞ্চলভেদে একই ভাগ দেখান, সঙ্গে ব্যাকরণটাও। যেরের কিরাআতে কুরতুবী রাব্বিকে আগের আয়াতের রাব্বিকা শব্দের বদল ধরেন। পেশের কিরাআতে তিনি তিনটি গঠন মেনে নেন। শব্দটি ইন্নাহু হুওয়াস সামীউল আলীমের অনুগামী হতে পারে। অথবা এখান থেকে নতুন বাক্য শুরু, যার বিধেয় ৪৪:৮-এর লা ইলাহা ইল্লা হুওয়া। অথবা এটি উহ্য এক উদ্দেশ্যের বিধেয়, অর্থাৎ: তিনিই আকাশমণ্ডলী ও পৃথিবীর রব। বাগাভী এর প্রথমটি দেন, আর নতুন বাক্যের মতটি আনেন 'বলা হয়' বলে।"
+          },
+          {
+            "en": "Al-Qurtubi also relays, through ash-Shayzari from al-Kisa'i, a genitive reading of the Lord-phrases in 44:8; that belongs to that verse and is only noted here. On 44:7 itself at-Tabari gives a verdict that rejects neither side: they are two well-known readings, both sound in meaning, and whichever a reciter follows, he is right. Either way the sense holds. In the genitive, the Lord of all creation is the same as your Lord who sent the mercy; in the nominative, He is the All-Hearing, the All-Knowing just named.",
+            "bn": "কুরতুবী আশ-শাইযারীর সূত্রে কিসাঈ থেকে ৪৪:৮-এর রব-সংক্রান্ত শব্দগুলোরও যেরের এক কিরাআত উল্লেখ করেন। সেটা ওই আয়াতের আলোচ্য, এখানে শুধু উল্লেখ করে রাখা হলো। ৪৪:৭ নিয়ে তাবারীর রায় কোনো পক্ষকেই বাতিল করে না: দুটিই সুপরিচিত কিরাআত, দুটির অর্থই সঠিক, কারী যেটিই পড়ুন, ঠিক পড়েছেন। অর্থ দুই পথেই অটুট থাকে। যেরে পড়লে সমগ্র সৃষ্টির রব তিনিই, যিনি রহমত পাঠিয়েছেন, সেই তোমার রব। পেশে পড়লে তিনিই সেই সর্বশ্রোতা, সর্বজ্ঞ, যাঁর নাম এইমাত্র এল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Owner, Maker and Manager",
+          "bn": "মালিক, স্রষ্টা ও পরিচালক"
+        },
+        "p": [
+          {
+            "en": "What does rabb hold here? The commentators fill the word from different sides. At-Tabari glosses it as malik, owner: the Owner of the seven heavens and the earth and of everything between them. Ibn Kathir joins three terms: the Lord, their Creator, and the Owner of them and of what is in them. The Muyassar, in its grouped reading of the passage, gives only khaliq: Creator of the heavens and the earth and all things between them. Each gloss is true, and each opens a different door into the one word.",
+            "bn": "এখানে রব শব্দের ভেতরে কী আছে? তাফসীরকারেরা শব্দটিকে ভরেন ভিন্ন ভিন্ন দিক থেকে। তাবারী এর ব্যাখ্যা দেন মালিক দিয়ে: সাতটি আসমান, যমীন আর এ দুয়ের মাঝের সব কিছুর মালিক। ইবন কাসীর তিনটি শব্দ একসঙ্গে আনেন: রব, এগুলোর স্রষ্টা, আর এগুলোর এবং এগুলোর ভেতরের সব কিছুর মালিক। মুয়াসসার পুরো অংশের সম্মিলিত ব্যাখ্যায় শুধু খালিক বলে: আকাশমণ্ডলী, পৃথিবী আর এ দুয়ের মাঝের সব কিছুর স্রষ্টা। প্রতিটি ব্যাখ্যাই সত্য, আর প্রতিটি একই শব্দের ভেতরে ঢোকার আলাদা দরজা খুলে দেয়।"
+          },
+          {
+            "en": "As-Sa'di goes furthest. For him the Lord of the heavens and the earth is their Creator, their mudabbir, He who arranges and manages them, and He who disposes of them as He wills. That moves the word from a past act to a present act that continues. To create is to bring a thing into being; to manage it is to keep it running; to dispose of it as He wills is to hold it in His hand at every moment. The sky over the listener is not only made; it is being kept.",
+            "bn": "সবচেয়ে দূর পর্যন্ত যান সা'দী। তাঁর কাছে আকাশমণ্ডলী ও পৃথিবীর রব মানে এগুলোর স্রষ্টা, এগুলোর মুদাব্বির, অর্থাৎ যিনি এগুলো সাজান ও পরিচালনা করেন, আর যিনি নিজ ইচ্ছামতো এগুলোতে কর্তৃত্ব চালান। এতে শব্দটি অতীতের এক কাজ থেকে সরে এসে বর্তমানের চলমান কাজে পৌঁছায়। সৃষ্টি করা মানে অস্তিত্বে আনা। পরিচালনা করা মানে তা চালু রাখা। আর ইচ্ছামতো কর্তৃত্ব চালানো মানে প্রতিটি মুহূর্তে তা নিজের হাতে ধরে রাখা। শ্রোতার মাথার উপরের আকাশ শুধু বানানো হয়নি, এখনো তা ধরে রাখা হচ্ছে।"
+          },
+          {
+            "en": "Then there is wa ma baynahuma, and whatever is between them. The phrase leaves nothing out. At-Tabari makes this explicit with min al-ashya'i kulliha, of all things, and the Muyassar uses the same words. Whatever a person can point to, above or below or in the space between, falls inside the title. That includes the one hearing the verse, his breath, his livelihood and the ground he stands on. The verse does not argue the point; it states it as a name, and leaves the listener to find himself under it.",
+            "bn": "তারপর আসে ওয়া মা বাইনাহুমা, আর এ দুয়ের মাঝে যা আছে। কথাটি কিছুই বাদ রাখে না। তাবারী তা স্পষ্ট করেন মিনাল আশইয়াই কুল্লিহা, অর্থাৎ সব কিছু, বলে, আর মুয়াসসারও একই শব্দ ব্যবহার করে। উপরে, নিচে বা মাঝের ফাঁকে মানুষ যার দিকেই আঙুল তুলুক, সবই এই পরিচয়ের ভেতরে পড়ে। যে আয়াতটি শুনছে সে নিজেও, তার নিঃশ্বাস, তার জীবিকা, যে মাটিতে সে দাঁড়িয়ে আছে, সবই। আয়াতটি এ নিয়ে তর্ক করে না। কথাটি বলে একটি নাম হিসেবে, আর শ্রোতাকে ছেড়ে দেয় নিজেকে সেই নামের অধীনে খুঁজে নিতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Sender Named by Creation",
+          "bn": "সৃষ্টি দিয়ে প্রেরকের পরিচয়"
+        },
+        "p": [
+          {
+            "en": "Why name the Sender of the Book by His lordship over creation? The surah opens with an oath by the clear Book (44:2), speaks of sending it down and of warning (44:3), and of sending messengers (44:5) as a mercy (44:6). A listener might ask on whose authority all this comes. The answer of 44:7, as at-Tabari and Ibn Kathir read it, is that the Author of the message is the Owner of the world the listener lives in. The Book does not come from a stranger to creation, but from its Lord.",
+            "bn": "কিতাবের প্রেরণকারীর পরিচয় সৃষ্টির উপর তাঁর রবুবিয়্যাত দিয়ে কেন? সূরাটি শুরু হয় সুস্পষ্ট কিতাবের কসম দিয়ে (৪৪:২)। তারপর আসে তা নাযিল করা আর সতর্ক করার কথা (৪৪:৩), রাসূল পাঠানোর কথা (৪৪:৫), আর সেটাকে রহমত বলা (৪৪:৬)। শ্রোতা জানতে চাইতে পারে, এ সবকিছু আসছে কার কর্তৃত্বে। তাবারী ও ইবন কাসীরের পাঠে ৪৪:৭-এর জবাব হলো: বার্তা যাঁর কাছ থেকে, তিনিই সেই জগতের মালিক যেখানে শ্রোতা বাস করে। কিতাব সৃষ্টির কাছে অচেনা কারও কাছ থেকে আসেনি, এসেছে তার রবের কাছ থেকে।"
+          },
+          {
+            "en": "This joins two things people often keep apart: the world they can see and the word they are asked to follow. Someone may admire the order of the sky and still treat revelation as one opinion among many. The verse refuses that division. The One who keeps the heavens in place is the One who speaks in the Qur'an, so the respect owed to the first is owed to the second. At-Tabari draws exactly this line, as the next section shows, when he explains what the listener is asked to be certain of.",
+            "bn": "এভাবে আয়াতটি এমন দুটি জিনিসকে জুড়ে দেয়, মানুষ যাদের প্রায়ই আলাদা করে রাখে: চোখের সামনের জগৎ, আর যে বাণী মানতে বলা হচ্ছে। কেউ আকাশের শৃঙ্খলা দেখে মুগ্ধ হয়, অথচ ওহীকে ধরে নেয় অনেক মতের মধ্যে একটা মত হিসেবে। আয়াতটি এই ভাগাভাগি মানে না। যিনি আসমানকে নিজ জায়গায় ধরে রেখেছেন, কুরআনে কথা বলছেন তিনিই। কাজেই প্রথমটির প্রতি যে শ্রদ্ধা প্রাপ্য, দ্বিতীয়টির প্রতিও তা-ই প্রাপ্য। শ্রোতাকে কোন বিষয়ে নিশ্চিত হতে বলা হচ্ছে, তা ব্যাখ্যা করতে গিয়ে তাবারী ঠিক এই রেখাটাই টানেন, পরের অংশে তা দেখা যাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Certain of the Rest Too",
+          "bn": "বাকিটুকুতেও নিশ্চিত"
+        },
+        "p": [
+          {
+            "en": "In kuntum muqinin: if you would be certain. Ibn Kathir glosses muqinin as mutahaqqiqin, those who have verified a thing as real. As-Sa'di explains it as knowing this with a knowledge that yields certainty, and al-Baghawi supplies its object from the verse itself: if you are certain that Allah is the Lord of the heavens and the earth. Ibn Kathir's abridged English renders the clause: if you (but) have a faith with certainty. On these glosses the condition first points back to the title just given.",
+            "bn": "ইন কুনতুম মূকিনীন: যদি তোমরা দৃঢ় বিশ্বাসী হও। ইবন কাসীর মূকিনীনের ব্যাখ্যা দেন মুতাহাক্কিকীন দিয়ে, অর্থাৎ যারা কোনো বিষয় যাচাই করে তার বাস্তবতায় পৌঁছেছে। সা'দী বলেন, এর মানে বিষয়টি এমন জ্ঞানে জানা, যা ইয়াকীন এনে দেয়। আর কোন বিষয়ে নিশ্চয়তা, বাগাভী তা আয়াত থেকেই বের করে আনেন: যদি তোমরা নিশ্চিত হও যে আল্লাহ আকাশমণ্ডলী ও পৃথিবীর রব। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ বাক্যটির অনুবাদ করে: যদি তোমাদের নিশ্চিত ঈমান থাকে। এসব ব্যাখ্যায় শর্তটি প্রথমে ফিরে যায় এইমাত্র দেওয়া পরিচয়ের দিকে।"
+          },
+          {
+            "en": "At-Tabari carries the certainty further. His paraphrase runs: if you are certain of the truth of what I have told you, that your Lord is the Lord of the heavens and the earth, then what I have told you, that Allah is He whose attributes these are, that this Qur'an is His revelation and that Muhammad ﷺ is His Messenger, is certain truth. So be certain of it, he concludes, as you are certain of the realities of other things.",
+            "bn": "তাবারী নিশ্চয়তাকে আরও সামনে নিয়ে যান। তাঁর ব্যাখ্যার ধারা এমন: তোমাদের রবই আকাশমণ্ডলী ও পৃথিবীর রব, আমার জানানো এই কথার সত্যতায় যদি তোমরা নিশ্চিত হও, তবে আমার জানানো বাকি কথাগুলোও নিশ্চিত সত্য। আল্লাহই সেই সত্তা, এই গুণগুলো যাঁর গুণ। এই কুরআন তাঁরই নাযিল করা। আর মুহাম্মাদ ﷺ তাঁর রাসূল। শেষে তাবারী বলেন: অন্য সব বাস্তব বিষয়ে তোমরা যেমন নিশ্চিত, এ ব্যাপারেও তেমনই নিশ্চিত হও।"
+          },
+          {
+            "en": "His reading makes the condition a bridge. The listener is not asked to reach certainty from nothing; he is asked to be consistent. Whoever already accepts that the heavens and the earth have one Owner is asked to carry the same firmness over to the message that Owner has sent and to the Messenger who brought it. The certainty is to be of the same kind as his certainty about the things he sees and handles every day, not a weaker, borrowed kind kept for religious talk.",
+            "bn": "তাঁর পাঠে শর্তটি হয়ে ওঠে এক সেতু। শ্রোতাকে শূন্য থেকে ইয়াকীনে পৌঁছাতে বলা হচ্ছে না, বলা হচ্ছে কথা আর বিশ্বাসে সামঞ্জস্য রাখতে। আকাশমণ্ডলী ও পৃথিবীর মালিক একজনই, এ কথা যে আগে থেকেই মানে, তাকে বলা হচ্ছে সেই একই দৃঢ়তা নিয়ে যেতে ওই মালিকের পাঠানো বার্তা আর সেই বার্তা নিয়ে আসা রাসূলের দিকে। প্রতিদিন যা সে দেখে আর হাতে নাড়াচাড়া করে, সেসব বিষয়ে তার যে নিশ্চয়তা, এই নিশ্চয়তাও হতে হবে সেই রকম। ধর্মের আলাপের জন্য তুলে রাখা দুর্বল, ধার করা কোনো নিশ্চয়তা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Granting, Denying or Seeking",
+          "bn": "মানা, অস্বীকার, নাকি খোঁজা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi asks whom the condition addresses, and allows two possibilities without choosing between them. It may address someone who already grants that Allah created the heavens and the earth. Then the sense is: if you are certain of that, know that it is His to send messengers and to send down books. Or it may address someone who does not grant that He is the Creator. Then the sense is that such people ought to come to know that He is the Creator, and that He gives life and causes death.",
+            "bn": "শর্তটি কাদের উদ্দেশে, কুরতুবী সে প্রশ্ন তোলেন, আর কোনোটি বেছে না নিয়ে দুটি সম্ভাবনা রাখেন। হতে পারে সম্বোধন তাদের প্রতি, যারা আগে থেকেই মানে যে আল্লাহ আকাশমণ্ডলী ও পৃথিবী সৃষ্টি করেছেন। তখন অর্থ দাঁড়ায়: এ ব্যাপারে যদি তোমরা নিশ্চিত হও, তবে জেনে রাখো, রাসূল পাঠানো আর কিতাব নাযিল করার অধিকার তাঁরই। আবার হতে পারে সম্বোধন তাদের প্রতি, যারা তাঁকে স্রষ্টা বলে মানে না। তখন অর্থ হলো, তাদের উচিত জেনে নেওয়া যে তিনিই স্রষ্টা, আর তিনিই জীবন দেন ও মৃত্যু ঘটান।"
+          },
+          {
+            "en": "He then records a third view under qila, it is said: here the muqin is the one who wants certainty and seeks it. He compares ordinary Arabic usage, where a man is said to yunjid, meaning he wants to reach Najd, or to yuttahim, meaning he wants to reach Tihama. On this view the condition does not presume that the listeners already possess certainty; it speaks to those on their way towards it. Al-Qurtubi leaves all three readings standing, and so does this article.",
+            "bn": "এরপর তিনি 'বলা হয়' কথাটি দিয়ে তৃতীয় একটি মত আনেন: এখানে মূকিন সেই ব্যক্তি, যে ইয়াকীন চায় এবং তা খোঁজে। তুলনায় তিনি আরবদের প্রচলিত বাকরীতি দেখান। কারও সম্পর্কে বলা হয় ইউনজিদ, মানে সে নজদে যেতে চায়, কিংবা ইউতাহিম, মানে সে তিহামায় যেতে চায়। এ মতে শর্তটি ধরে নেয় না যে শ্রোতারা ইতিমধ্যে ইয়াকীনের অধিকারী। কথাটি বলা হচ্ছে তাদের, যারা সেদিকে পথ চলছে। কুরতুবী তিনটি মতই বহাল রাখেন, এই প্রবন্ধও তা-ই করে।"
+          },
+          {
+            "en": "The readings fit different hearers. For one who already grants a Creator, the verse asks for the next step: accept that sending a messenger is His right. For one who denies, it asks him to look again at what is in front of him. For one who is searching, it offers a road and a direction. A single clause can meet all of them because it is a condition, not an accusation: it tells each listener where his certainty, or his search for it, ought to lead.",
+            "bn": "পাঠগুলো ভিন্ন ভিন্ন শ্রোতার সঙ্গে মেলে। যে আগে থেকেই একজন স্রষ্টাকে মানে, আয়াতটি তার কাছে পরের ধাপ চায়: রাসূল পাঠানো যে তাঁর অধিকার, তা মেনে নাও। যে অস্বীকার করে, তাকে বলে চোখের সামনে যা আছে তা আবার দেখতে। আর যে খুঁজছে, তাকে দেয় একটা পথ আর একটা দিক। একটি বাক্য সবার কাছেই পৌঁছাতে পারে, কারণ এটা শর্ত, অভিযোগ নয়। প্রত্যেক শ্রোতাকে তা বলে দেয়, তার নিশ্চয়তা, কিংবা নিশ্চয়তার খোঁজ, কোথায় গিয়ে পৌঁছানো উচিত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lordship Before the Doubt",
+          "bn": "সংশয়ের আগে রবুবিয়্যাত"
+        },
+        "p": [
+          {
+            "en": "The passage sets this verse at a hinge. After it, 44:8 draws from lordship the claim that none but He is to be worshipped, and that is that verse's own subject. Then 44:9 turns: bal hum fi shakkin yal'abun, but they are in doubt, amusing themselves. The certainty invited in 44:7 is met, in the people described, by doubt and play. The contrast lies in the text itself: the verse that names the Lord of everything asks for certainty, and two verses later the Qur'an describes those who answered it with amusement.",
+            "bn": "গোটা অংশে আয়াতটি দাঁড়িয়ে এক মোড়ে। এর পরে ৪৪:৮ রবুবিয়্যাত থেকে এই দাবি টানে যে তিনি ছাড়া আর কেউ ইবাদতের যোগ্য নয়, আর সেটা ওই আয়াতের নিজস্ব বিষয়। তারপর ৪৪:৯ মোড় নেয়: বাল হুম ফী শাক্কিন ইয়ালআবূন, কিন্তু তারা সংশয়ে পড়ে খেলায় মত্ত। ৪৪:৭ যে নিশ্চয়তার দিকে ডাকে, বর্ণিত লোকেরা তার জবাব দেয় সংশয় আর খেলা দিয়ে। এই বৈপরীত্য পাঠের ভেতরেই আছে। যে আয়াত সব কিছুর রবের নাম নেয়, তা চায় ইয়াকীন। আর দুই আয়াত পরে কুরআন বর্ণনা দেয় তাদের, যারা এর জবাব দিয়েছে তামাশা দিয়ে।"
+          },
+          {
+            "en": "Who were they? The Muyassar, closing its reading of 44:2 to 44:8, speaks of the listeners' gods that can neither harm nor benefit, so it hears the passage as addressed to idolaters; at-Tabari's gloss on this verse also names 'these idolaters' to whom the Prophet ﷺ was sent. The verse describes what the text describes, an audience at the time of revelation, and it licenses nothing against any living person or community. Its question is put to every reader instead: where does my own certainty stop?",
+            "bn": "তারা কারা? মুয়াসসার ৪৪:২ থেকে ৪৪:৮ পর্যন্ত ব্যাখ্যার শেষে শ্রোতাদের এমন উপাস্যদের কথা বলে, যারা ক্ষতিও করতে পারে না, উপকারও না। অর্থাৎ মুয়াসসার অংশটিকে মুশরিকদের উদ্দেশে বলা কথা হিসেবে পড়ে। এ আয়াতে তাবারীর ব্যাখ্যাতেও আছে 'এই মুশরিকদের' কথা, যাদের কাছে নবী ﷺ প্রেরিত হয়েছিলেন। আয়াতটি কেবল তা-ই বর্ণনা করে যা পাঠে আছে, অর্থাৎ নাযিলের সময়ের এক শ্রোতাগোষ্ঠী। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। এর প্রশ্ন বরং প্রত্যেক পাঠকের কাছে: আমার নিজের নিশ্চয়তা কোথায় গিয়ে থেমে যায়?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Certainty That Keeps Going",
+          "bn": "যে ইয়াকীন থামে না"
+        },
+        "p": [
+          {
+            "en": "A word on what the sources here do not give. No tafsir consulted for this verse attaches a hadith to it or reports an occasion of revelation, so none is offered. Ma'arif al-Qur'an's grouped commentary on this passage is spent on the blessed night and has nothing particular on 44:7, and the abridged Ibn Kathir repeats his Arabic gloss. The verse's teaching rests on its own words and on the short glosses above, and those are enough.",
+            "bn": "এখানকার উৎসগুলো যা দেয় না, সে কথাও বলা দরকার। এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করে না, নাযিলের প্রেক্ষাপটও বর্ণনা করে না, তাই এখানে তা দেওয়া হলো না। এ অংশে মাআরিফুল কুরআনের সম্মিলিত আলোচনা ব্যয় হয়েছে বরকতময় রাত নিয়ে, ৪৪:৭ নিয়ে আলাদা কিছু নেই। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ তাঁর আরবি ব্যাখ্যারই পুনরাবৃত্তি। আয়াতের শিক্ষা দাঁড়িয়ে আছে তার নিজের শব্দ আর উপরের সংক্ষিপ্ত ব্যাখ্যাগুলোর উপর, আর সেটুকুই যথেষ্ট।"
+          },
+          {
+            "en": "Most people grant the first half of the verse without effort: the sky did not make itself, and the earth is not its own master. The verse asks what follows from that. If He who owns and manages all of it has spoken, His word carries His authority, His promises carry His power, and His warnings carry His knowledge. Certainty that stops at admiring the heavens has stopped short. Certainty that reaches the Book, and then a person's daily choices, is what in kuntum muqinin asks for.",
+            "bn": "আয়াতের প্রথম অর্ধেক বেশির ভাগ মানুষ বিনা কষ্টে মেনে নেয়: আকাশ নিজেকে নিজে বানায়নি, পৃথিবীও নিজের মালিক নয়। আয়াতটি জানতে চায়, এর পরে কী আসে। যিনি এ সবের মালিক ও পরিচালক, তিনি যদি কথা বলে থাকেন, তবে তাঁর বাণীতে আছে তাঁর কর্তৃত্ব, তাঁর ওয়াদায় তাঁর কুদরত, তাঁর সতর্কবাণীতে তাঁর ইলম। যে ইয়াকীন আকাশ দেখে মুগ্ধ হয়েই থেমে যায়, তা মাঝপথে থেমেছে। যে ইয়াকীন কিতাব পর্যন্ত পৌঁছায়, তারপর মানুষের প্রতিদিনের সিদ্ধান্ত পর্যন্ত, ইন কুনতুম মূকিনীন সেটাই চায়।"
+          }
+        ]
+      }
+    ]
+  },
   "44:8": {
     "sections": [
       {

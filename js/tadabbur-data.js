@@ -54169,6 +54169,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The Day of Separation is fixed for everyone, and people are parted there by what they sent ahead, so send ahead now what you would want to find.",
     "lessonBn": "ফয়সালার দিন সবার জন্য নির্ধারিত, আর সেদিন মানুষকে আলাদা করা হবে আগে পাঠানো আমল দিয়ে। তাই যা সেখানে পেতে চান, তা এখনই আগে পাঠান।"
+  },
+  "44:7": {
+    "reflectionEn": "After the Book, the night it came down in and the mercy of sending messengers, the passage gives the Sender a title anyone can test: Lord of the heavens and the earth and all that lies between them. Then it adds a condition: if you would be certain. Most of us already grant the first half. We do not think the sky made itself or that the ground under us is its own master. The question is whether that certainty stays where it started. If I am sure who made and runs the world, am I as sure that His word deserves my obedience, that His promises will be kept, that what He forbids truly harms? Or is my certainty strongest where it costs me least?",
+    "reflectionBn": "কিতাব, যে রাতে তা নেমেছে, আর রাসূল পাঠানোর রহমত, এসবের পরে আয়াতটি প্রেরণকারীর এমন এক পরিচয় দেয় যা যে কেউ যাচাই করে দেখতে পারে: আকাশমণ্ডলী, পৃথিবী আর এ দুয়ের মাঝে যা কিছু আছে, সবকিছুর রব। তারপর জুড়ে দেয় একটা শর্ত: যদি তোমরা দৃঢ় বিশ্বাসী হও। প্রথম অংশটা আমরা বেশির ভাগই মেনে নিই। আকাশ নিজে নিজে তৈরি হয়েছে, বা পায়ের নিচের মাটি নিজেই নিজের মালিক, এমন কথা আমরা ভাবি না। প্রশ্ন হলো, সেই নিশ্চয়তা কি যেখান থেকে শুরু, সেখানেই আটকে থাকে? দুনিয়া কে বানিয়েছেন আর কে চালাচ্ছেন, এ নিয়ে আমি যদি নিশ্চিত হই, তবে কি ততটাই নিশ্চিত যে তাঁর কথা মানার যোগ্য, তাঁর ওয়াদা পূরণ হবেই, তিনি যা নিষেধ করেন তা সত্যিই ক্ষতিকর? নাকি আমার নিশ্চয়তা সবচেয়ে মজবুত ঠিক সেখানে, যেখানে তার দাম সবচেয়ে কম?",
+    "pointsEn": [
+      "Which truth about Allah do I say I am sure of, yet live as though I were still unsure?",
+      "When I next look at the sky or the ground, will I let it remind me who owns them, and who owns me?",
+      "Is my certainty something I sought and worked for, or something I assumed and never examined?",
+      "Where do I trust the Creator with the universe but not with my provision, my family or my future?",
+      "What would change in my week if I read the Qur'an as the word of the Lord of everything that exists?"
+    ],
+    "pointsBn": [
+      "আল্লাহ সম্পর্কে কোন সত্যে আমি নিশ্চিত বলে দাবি করি, অথচ জীবন চালাই যেন এখনো নিশ্চিত নই?",
+      "এর পরে যখন আকাশ বা মাটির দিকে তাকাব, তখন কি মনে করব এগুলোর মালিক কে, আর আমার মালিক কে?",
+      "আমার নিশ্চয়তা কি আমি খুঁজে, খেটে অর্জন করেছি, নাকি ধরে নিয়েছি আর কখনো যাচাই করিনি?",
+      "কোথায় আমি গোটা বিশ্বজগতের ব্যাপারে স্রষ্টার উপর ভরসা করি, অথচ আমার রিযিক, পরিবার বা ভবিষ্যতের ব্যাপারে করি না?",
+      "কুরআনকে যদি অস্তিত্বশীল সব কিছুর রবের বাণী হিসেবে পড়তাম, তবে আমার এই সপ্তাহে কী বদলে যেত?"
+    ],
+    "lessonEn": "The Lord who owns the heavens and the earth is the One who sent the Qur'an, so let your certainty about His creation carry over into trust in His word.",
+    "lessonBn": "যে রব আকাশমণ্ডলী ও পৃথিবীর মালিক, কুরআন তিনিই পাঠিয়েছেন। তাই তাঁর সৃষ্টি নিয়ে আপনার যে নিশ্চয়তা, তা তাঁর বাণীর উপর ভরসা পর্যন্ত পৌঁছে দিন।"
   }
 };
 
