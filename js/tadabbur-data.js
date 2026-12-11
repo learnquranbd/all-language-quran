@@ -53849,6 +53849,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Build your worship and your closest bonds around Allah alone, since on the Day of gathering whatever was worshipped beside Him turns enemy and denies that worship.",
     "lessonBn": "আপনার ইবাদত আর ঘনিষ্ঠ সম্পর্কগুলো শুধু আল্লাহকে ঘিরে গড়ে তুলুন, কারণ হাশরের দিন তাঁকে ছাড়া যার ইবাদত করা হয়েছে, সে শত্রু হয়ে দাঁড়াবে আর সেই ইবাদত অস্বীকার করবে।"
+  },
+  "45:8": {
+    "reflectionEn": "Fourteen Arabic words, and they turn on a small word: thumma, then. A man hears Allah's verses recited to him. Nothing is missing from the hearing; the words reach him whole. Then he persists, proud, carrying on as before as if nothing had been said, and the verse closes with tidings of a painful punishment. The hearing was not neutral. It left the proof standing against him, and each time he set it aside, his pride grew a little firmer. I know that moment after hearing. A verse corrects me, and for a breath I can turn back or stay where I am. What do I usually do in that breath? And is my standing firm ever just pride dressed as conviction?",
+    "reflectionBn": "আরবিতে চৌদ্দটি শব্দ, আর পুরো আয়াত ঘুরে দাঁড়ায় ছোট্ট একটি শব্দের উপর: সুম্মা, তারপর। আল্লাহর আয়াত এক লোকের সামনে পড়া হয়, সে শোনে। শোনায় কোনো ঘাটতি নেই, কথাগুলো পুরোপুরিই তার কানে পৌঁছেছে। তারপর সে অহংকার নিয়ে আগের পথেই অটল থাকে, যেন কিছুই বলা হয়নি। আয়াত শেষ হয় যন্ত্রণাদায়ক শাস্তির সংবাদে। শোনাটা তাই নিরপেক্ষ থাকেনি। তাতে তার বিরুদ্ধে প্রমাণ দাঁড়িয়ে গেছে, আর যতবার সে তা সরিয়ে রেখেছে, অহংকার ততই শক্ত হয়েছে। শোনার পরের ওই মুহূর্তটা আমি চিনি। কোনো আয়াত আমার ভুল ধরিয়ে দেয়, আর এক নিঃশ্বাসের জন্য আমি ফিরেও আসতে পারি, যেখানে আছি সেখানে থেকেও যেতে পারি। সেই মুহূর্তে সাধারণত আমি কী করি? আর আমার অনড় থাকাটা কি কখনো দৃঢ়তার পোশাক পরা অহংকার নয়?",
+    "pointsEn": [
+      "Which verse has corrected me more than once, and what have I kept doing anyway?",
+      "When a command of Allah cuts across my habits, do I look for a way to obey it or a reason to set it aside?",
+      "Is there something I refuse to change mainly because changing it would mean admitting I was wrong?",
+      "Has what I know of the Qur'an made me humbler this year, or only better at defending myself?",
+      "What would turning back, instead of carrying on, look like in a single concrete act this week?"
+    ],
+    "pointsBn": [
+      "কোন আয়াত আমার ভুল একাধিকবার ধরিয়ে দিয়েছে, অথচ আমি সেই কাজ করেই চলেছি?",
+      "আল্লাহর কোনো হুকুম আমার অভ্যাসের পথে বাধা হয়ে দাঁড়ালে আমি কি মানার উপায় খুঁজি, নাকি পাশ কাটানোর অজুহাত?",
+      "এমন কিছু কি আছে, যা আমি বদলাই না মূলত এই কারণে যে বদলালে মেনে নিতে হবে, আমি ভুল ছিলাম?",
+      "কুরআনের যতটুকু জানি, তা কি এ বছর আমাকে আরও বিনয়ী করেছে, নাকি শুধু নিজের পক্ষে সাফাই গাইতে আরও দক্ষ করেছে?",
+      "আগের মতো চলতে না থেকে ফিরে আসা, এ সপ্তাহে একটা বাস্তব কাজে তার চেহারা কেমন হবে?"
+    ],
+    "lessonEn": "When a verse reaches you and corrects you, use the moment after hearing to turn back, and do not let pride keep you where you were.",
+    "lessonBn": "কোনো আয়াত কানে এসে আপনার ভুল ধরিয়ে দিলে শোনার পরের মুহূর্তটাকে ফিরে আসার কাজে লাগান। অহংকারকে আপনাকে আগের জায়গায় আটকে রাখতে দেবেন না।"
   }
 };
 

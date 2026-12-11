@@ -635,6 +635,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "45:8": {
+    "sections": [
+      {
+        "h": {
+          "en": "Fourteen Words After Four",
+          "bn": "চার শব্দের পরে চৌদ্দ"
+        },
+        "p": [
+          {
+            "en": "Verse 45:7 pronounced its woe in four Arabic words: wayl li-kulli affakin athim, woe to every sinful liar. Verse 45:8 carries on the same sentence in fourteen and shows who that liar is. Yasma'u ayati-llahi tutla 'alayhi thumma yusirru mustakbiran ka-an lam yasma'ha, fa-bashshirhu bi-'adhabin alim: he hears the verses of Allah recited to him, then persists in pride as if he had not heard them, so give him tidings of a painful punishment. At-Tabari reads the two verses as a single portrait: the tidings, he says, are for this affak athim whose description this is.",
+            "bn": "৪৫:৭ আয়াত মাত্র চারটি আরবি শব্দে ধ্বংসের ঘোষণা দিয়েছিল: ওয়াইলুল লিকুল্লি আফফাকিন আসীম, ধ্বংস প্রত্যেক পাপী মিথ্যুকের জন্য। ৪৫:৮ আয়াত সেই একই বাক্য টেনে নেয় চৌদ্দ শব্দে, আর দেখিয়ে দেয় সেই মিথ্যুক কে। ইয়াসমাউ আয়াতিল্লাহি তুতলা আলাইহি সুম্মা ইউসিররু মুসতাকবিরান কাআন লাম ইয়াসমা'হা, ফাবাশশিরহু বিআযাবিন আলীম: সে আল্লাহর আয়াত শোনে, যা তার সামনে পড়া হয়, তারপর অহংকার নিয়ে অটল থাকে, যেন তা শোনেইনি। কাজেই তাকে যন্ত্রণাদায়ক শাস্তির সংবাদ দাও। তাবারী দুটি আয়াতকে একটিই ছবি হিসেবে পড়েন। তাঁর ভাষায়, সংবাদটা এই আফফাক আসীমের জন্য, যার পরিচয় এই।"
+          },
+          {
+            "en": "The portrait opens with hearing, not with ignorance. Just before it, 45:6 gathered the signs of the heavens, the earth, the creatures, the night and day, the rain and the winds, and said: these are the verses of Allah, natluha 'alayka, which We recite to you in truth. Verse 45:8 uses the same verb for what reaches this man: tutla 'alayhi, they are recited to him. What was recited to the Prophet ﷺ is recited onward, and here it meets a listener who does nothing with it. The mockery in 45:9 and the Hell named in 45:10 have their own verses; this article stays with the hearing and the persisting.",
+            "bn": "ছবিটা শুরু হয় শোনা দিয়ে, অজ্ঞতা দিয়ে নয়। ঠিক আগে ৪৫:৬ আয়াত আকাশ, যমীন, প্রাণীকুল, রাত-দিন, বৃষ্টি আর বাতাসের নিদর্শনগুলো এক জায়গায় এনে বলেছে: এগুলো আল্লাহর আয়াত, নাতলূহা আলাইকা, যা আমি সত্যসহ তোমার কাছে তিলাওয়াত করি। এই লোকের কাছে যা পৌঁছায়, ৪৫:৮ আয়াত তার জন্যও একই ক্রিয়া ব্যবহার করে: তুতলা আলাইহি, তার সামনে তা তিলাওয়াত করা হয়। নবী ﷺ-এর কাছে যা তিলাওয়াত হয়েছে, তা-ই আরও সামনে পৌঁছায়। আর এখানে তা গিয়ে পড়ে এমন শ্রোতার কাছে, যে তা দিয়ে কিছুই করে না। ৪৫:৯ আয়াতের ঠাট্টা আর ৪৫:১০ আয়াতের জাহান্নামের আলোচনা নিজ নিজ আয়াতে। এ লেখা থাকছে শোনা আর অটল থাকার কথায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Read Aloud to Him",
+          "bn": "তার সামনেই পড়া হয়েছে"
+        },
+        "p": [
+          {
+            "en": "What does he hear? The commentators fetched here agree. Ibn Kathir explains tutla as tuqra'u 'alayhi, they are read to him. At-Tabari and the Muyassar say he hears the verses of Allah's Book read to him, and al-Qurtubi says plainly that the verses meant are those of the Qur'an. On their readings, the ayat in this verse are the recited words of revelation. The signs of the sky and the land were set out in the verses before; now it is speech that reaches him, addressed to him, in a form he can follow.",
+            "bn": "সে কী শোনে? এখানে দেখা তাফসীরগুলো এ ব্যাপারে একমত। ইবন কাসীর তুতলার ব্যাখ্যা দেন তুকরাউ আলাইহি দিয়ে, অর্থাৎ তার সামনে পড়া হয়। তাবারী ও মুয়াসসার বলেন, সে আল্লাহর কিতাবের আয়াত শোনে, যা তাকে পড়ে শোনানো হয়। কুরতুবী সোজাসুজি বলেন, এখানে আয়াত মানে কুরআনের আয়াত। তাঁদের ব্যাখ্যায় তাই এ আয়াতের আয়াত মানে ওহির পড়ে শোনানো বাণী। আকাশ আর যমীনের নিদর্শনের কথা আগের আয়াতগুলোতে এসে গেছে। এবার তার কাছে পৌঁছাচ্ছে কথা, যা তাকেই উদ্দেশ করে বলা, আর এমন রূপে বলা, যা সে বুঝতে পারে।"
+          },
+          {
+            "en": "As-Sa'di weighs that hearing. The man, he says, hears the verses of Allah sama'an taqumu bihi l-hujjatu 'alayh, with a hearing by which the proof is established against him. The phrase leaves no room for the plea that the message never arrived or arrived garbled. The hearing was enough. The verse confirms it in its own first word, yasma'u, he hears, before it says anything else about him. Whatever goes wrong in this verse goes wrong after the words have reached him, and that is where the commentators place the fault.",
+            "bn": "সেই শোনার ওজন মাপেন সা'দী। তিনি বলেন, লোকটি আল্লাহর আয়াত শোনে সামাআন তাকূমু বিহিল হুজ্জাতু আলাইহি, এমনভাবে শোনে যে তাতে তার বিরুদ্ধে হুজ্জত কায়েম হয়ে যায়। এ কথার পর আর এই অজুহাতের জায়গা থাকে না যে বাণী পৌঁছায়নি, কিংবা ভাঙাচোরা হয়ে পৌঁছেছে। যতটুকু শুনেছে, তা-ই যথেষ্ট ছিল। আয়াত নিজেও তার প্রথম শব্দেই এটা নিশ্চিত করে: ইয়াসমাউ, সে শোনে। লোকটি সম্পর্কে আর কিছু বলার আগে এ কথাই আসে। এ আয়াতে যা কিছু বিগড়ায়, তা বিগড়ায় কথাগুলো তার কাছে পৌঁছে যাওয়ার পরে। তাফসীরকারেরাও দোষটা সেখানেই রাখেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Repenting, No Turning Back",
+          "bn": "না তওবা, না ফিরে আসা"
+        },
+        "p": [
+          {
+            "en": "Thumma yusirru: then he persists. Persists in what? At-Tabari answers: in his disbelief and his sin, staying in it, ghayra ta'ibin minhu wa-la raji'in 'anhu, not repenting of it and not turning back from it. Ibn Kathir says he persists in his disbelief and his denial, out of arrogance and obstinacy; the English abridgement of Ibn Kathir lists disbelief, denial, pride and rebellion. The Muyassar uses yatamada: he carries on in his disbelief and goes further in it. None of them reads the word differently from the others.",
+            "bn": "সুম্মা ইউসিররু: তারপর সে অটল থাকে। কিসের উপর? তাবারীর জবাব: নিজের কুফর আর গুনাহের উপর। সে তাতেই টিকে থাকে, গাইরা তাইবিন মিনহু ওয়ালা রাজিইন আনহু, তা থেকে তওবা করে না, তা থেকে ফিরেও আসে না। ইবন কাসীর বলেন, অহংকার আর একগুঁয়েমির কারণে সে তার কুফর ও অস্বীকারে অটল থাকে। ইবন কাসীরের ইংরেজি সংক্ষেপে তালিকাটা এমন: কুফর, অস্বীকার, অহংকার আর বিদ্রোহ। মুয়াসসার শব্দ নিয়েছে ইয়াতামাদা: কুফরের মধ্যে সে চলতেই থাকে, আরও এগিয়ে যায়। শব্দটির অর্থ নিয়ে তাঁদের কেউ অন্যদের থেকে আলাদা পথে যাননি।"
+          },
+          {
+            "en": "Between the hearing and the persisting stands thumma, then. The commentators fetched do not stop on the particle itself; what they describe is the state that follows. At-Tabari defines that state by two absences, no repentance and no return, and so the verse's opposite comes into view without being stated: a hearer who repents and turns back. The Muyassar's verb adds movement. The man does not merely stand where he stood. He keeps going the way he was already going, as though the recitation had been a pause in the road and nothing more.",
+            "bn": "শোনা আর অটল থাকার মাঝখানে দাঁড়িয়ে আছে সুম্মা, তারপর। এখানে দেখা তাফসীরগুলো শব্দটি নিয়ে আলাদা করে থামে না। তারা বর্ণনা করে এর পরের অবস্থা। তাবারী সেই অবস্থার সংজ্ঞা দেন দুটি অনুপস্থিতি দিয়ে: তওবা নেই, ফিরে আসা নেই। ফলে না বলেও আয়াতের উল্টো ছবিটা চোখে ভেসে ওঠে: এমন শ্রোতা, যে তওবা করে আর ফিরে আসে। মুয়াসসারের ক্রিয়া এতে গতি যোগ করে। লোকটি শুধু আগের জায়গায় দাঁড়িয়ে থাকে না। যে পথে চলছিল, সে পথেই চলতে থাকে, যেন তিলাওয়াতটা রাস্তার মাঝে একটু থামা ছাড়া আর কিছু ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tied Purse or Laid-Back Ears",
+          "bn": "বাঁধা থলে, না পেছনে টানা কান"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi glosses yusirru mustakbiran as carrying on in disbelief, great in his own eyes, above compliance. Then he gives two origins for the word israr. The first: it is taken from sarr as-surrah, said when someone ties a purse tight, and he notes that Ibn 'Abbas and others gave this meaning. The second he introduces with qila, it is said: the word comes from the israr of a male donkey over the herd, when he bends over it with his ears laid back. Both are offered for the same Arabic word.",
+            "bn": "কুরতুবী ইউসিররু মুসতাকবিরানের অর্থ করেন এভাবে: সে কুফরে চলতেই থাকে, নিজের চোখে নিজেকে বড় মনে করে, মেনে নেওয়ার ঊর্ধ্বে ভাবে। তারপর ইসরার শব্দের দুটি উৎস দেখান। প্রথমটি: শব্দটি এসেছে সাররুস সুররাহ থেকে, কেউ থলের মুখ শক্ত করে বাঁধলে যা বলা হয়। তিনি জানান, ইবন আব্বাস (রাঃ) ও অন্যরা এই অর্থ বলেছেন। দ্বিতীয়টি তিনি আনেন কীলা দিয়ে, অর্থাৎ বলা হয়: শব্দটি এসেছে পালের উপর পুরুষ গাধার ইসরার থেকে, যখন সে কান দুটো পেছনে টেনে পালের উপর ঝুঁকে পড়ে। একই আরবি শব্দের জন্য দুটি উৎসই দেওয়া হয়েছে।"
+          },
+          {
+            "en": "The two pictures differ. In the first, something is closed and held shut; in the second, an animal presses on with its ears pulled back. Al-Qurtubi gives the first with a named authority and the second without one, and he does not choose between them, so this article does not either. He adds a point of grammar, mentioned here only: the an of ka-an is the lightened form of the heavier anna, and the clause stands in the accusative, so the sense is that he persists like someone who did not hear.",
+            "bn": "দুটি ছবি আলাদা। প্রথমটিতে কিছু একটা বন্ধ করে শক্ত করে আটকে রাখা হয়েছে। দ্বিতীয়টিতে একটি প্রাণী কান পেছনে টেনে সামনে চাপ দিয়ে চলছে। কুরতুবী প্রথমটি দেন একজন নির্দিষ্ট ব্যক্তির নাম উল্লেখ করে, দ্বিতীয়টি কোনো নাম ছাড়া। দুটির মধ্যে তিনি কোনোটিকে বেছে নেন না, তাই এ লেখাও নিচ্ছে না। তিনি ব্যাকরণের একটি কথাও যোগ করেন, যা এখানে শুধু উল্লেখ করা হলো: কাআন শব্দের আন হলো ভারী রূপ আন্না-র হালকা রূপ, আর বাক্যাংশটি নসবের অবস্থানে আছে। ফলে অর্থ দাঁড়ায়, সে অটল থাকে এমন কারও মতো, যে শোনেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Too Great to Yield",
+          "bn": "মাথা নোয়াতে নারাজ"
+        },
+        "p": [
+          {
+            "en": "Mustakbiran, proud, says how he persists. At-Tabari makes the pride a stance against his Lord: mustakbiran 'ala rabbihi an yudh'ina li-amrihi wa-nahyihi, too proud before his Lord to submit to His command and His prohibition. The Muyassar has him holding himself above submitting to Allah and His Messenger. Al-Qurtubi keeps it in the man's estimate of himself: muta'azziman fi nafsihi 'an al-inqiyad, great in his own eyes, above compliance. Ibn Kathir pairs the pride with 'inad, obstinacy, the refusal to give ground once a position is taken.",
+            "bn": "মুসতাকবিরান, অহংকারী: শব্দটি বলে সে কীভাবে অটল থাকে। তাবারী অহংকারটাকে রবের বিরুদ্ধে এক অবস্থান হিসেবে দেখেন: মুসতাকবিরান আলা রাব্বিহী আন ইউযইনা লিআমরিহী ওয়া নাহয়িহী। অর্থাৎ রবের সামনে অহংকার করে তাঁর আদেশ আর নিষেধের কাছে মাথা নোয়াতে সে রাজি নয়। মুয়াসসারের ভাষায়, আল্লাহ ও তাঁর রাসূলের আনুগত্য থেকে সে নিজেকে ঊর্ধ্বে রাখে। কুরতুবী বিষয়টা রাখেন লোকটির নিজের সম্পর্কে ধারণার ভেতরে: মুতাআযযিমান ফী নাফসিহী আনিল ইনকিয়াদ, নিজের চোখে বড়, মেনে নেওয়ার ঊর্ধ্বে। ইবন কাসীর অহংকারের সঙ্গে জুড়ে দেন ইনাদ, অর্থাৎ একগুঁয়েমি। একবার কোনো অবস্থান নিলে আর একচুলও না সরা।"
+          },
+          {
+            "en": "These are differences of emphasis, not of meaning. At-Tabari names the Lord and His command, the Muyassar adds the Messenger, al-Qurtubi looks inward at the self, and Ibn Kathir looks at the stubbornness that keeps the pride in place. What they share is the measure. In none of them is the pride a mood or a manner of speaking. It shows in an act refused: idh'an, yielding, in at-Tabari's word, and inqiyad, compliance, in al-Qurtubi's and the Muyassar's. The pride of this verse is tested by whether he obeys what he has heard.",
+            "bn": "এগুলো জোরের পার্থক্য, অর্থের নয়। তাবারী নাম নেন রবের আর তাঁর হুকুমের। মুয়াসসার যোগ করে রাসূলের কথা। কুরতুবী তাকান ভেতরের দিকে, নিজের প্রতি লোকটির ধারণার দিকে। আর ইবন কাসীর তাকান সেই জিদের দিকে, যা অহংকারকে জায়গামতো ধরে রাখে। তবে মাপকাঠি সবার একই। কারও ব্যাখ্যাতেই অহংকার নিছক মেজাজ বা কথা বলার ভঙ্গি নয়। তা ধরা পড়ে প্রত্যাখ্যাত একটি কাজে: তাবারীর শব্দে ইযআন, মাথা নোয়ানো, আর কুরতুবী ও মুয়াসসারের শব্দে ইনকিয়াদ, মেনে নেওয়া। এ আয়াতের অহংকার পরীক্ষা হয় একটি প্রশ্নে: যা শুনেছে, তা সে মানে কি না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hearing That Leaves No Mark",
+          "bn": "দাগ না রেখে যাওয়া শোনা"
+        },
+        "p": [
+          {
+            "en": "Ka-an lam yasma'ha: as if he had not heard them. Ibn Kathir restates it simply, ka-annahu ma sami'aha, as though he did not hear them. At-Tabari adds how: as if he had not heard what was recited to him of Allah's verses, bi-israrihi 'ala kufrihi, by his persisting in his disbelief. In his reading the as if lives in the man's conduct. Nothing in his life after the recitation shows that it took place. As-Sa'di gives the reason beneath the conduct: the verses did not purify his heart or cleanse it.",
+            "bn": "কাআন লাম ইয়াসমা'হা: যেন সে তা শোনেইনি। ইবন কাসীর কথাটা সহজ করে আবার বলেন, কাআন্নাহু মা সামিআহা, যেন সে শোনেনি। তাবারী যোগ করেন, কীভাবে: আল্লাহর যে আয়াত তার সামনে পড়া হয়েছে, তা যেন সে শোনেনি, বিইসরারিহী আলা কুফরিহী, কুফরের উপর অটল থাকার মাধ্যমে। তাঁর ব্যাখ্যায় এই 'যেন' বাস করে লোকটির আচরণে। তিলাওয়াতের পর তার জীবনের কোথাও বোঝা যায় না যে তিলাওয়াত আদৌ হয়েছিল। আচরণের নিচের কারণটা দেখান সা'দী: আয়াতগুলো তার অন্তরকে পরিশুদ্ধ করেনি, পবিত্রও করেনি।"
+          },
+          {
+            "en": "The verse holds both ends together. It opens with yasma'u, he hears, and closes the description with ka-an lam yasma'ha, as if he had not heard. The clauses do not cancel each other: the first states what reached his ears, the second what his life shows. Al-Qurtubi notes that the meaning of this verse was discussed at the opening of Surah Luqman, where 31:7 carries nearly the same sentence, with a heaviness in the ears added; that verse has its own article. Al-Baghawi's text for this verse gives the verse alone, without comment.",
+            "bn": "আয়াতটি দুই প্রান্তকে একসঙ্গে ধরে রাখে। শুরু হয় ইয়াসমাউ দিয়ে, সে শোনে। আর বর্ণনা শেষ হয় কাআন লাম ইয়াসমা'হা দিয়ে, যেন সে শোনেনি। দুটি কথা একে অন্যকে বাতিল করে না। প্রথমটি বলে তার কানে কী পৌঁছেছে, দ্বিতীয়টি বলে তার জীবন কী দেখায়। কুরতুবী জানান, এ আয়াতের অর্থ নিয়ে আলোচনা সূরা লুকমানের শুরুতে হয়ে গেছে। সেখানে ৩১:৭ আয়াতে প্রায় একই বাক্য আছে, সঙ্গে কানে ভারের কথাও আছে। সে আয়াতের আলোচনা তার নিজের লেখায়। এ আয়াতে বাগাভীর পাঠে শুধু আয়াতটিই আছে, কোনো ব্যাখ্যা নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Things That Increase",
+          "bn": "শোনার পরে যা বেড়ে যায়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di sets the verse inside a division. Allah, he says, divides people into two groups by whether they benefit from His signs. The first group draws evidence from them, reflects on them, benefits and is raised: those who believe in Allah, His angels, His Books, His messengers and the Last Day with a complete faith that brings them to the rank of certainty. Their minds are purified by it, and in his words their knowledge, understanding and learning increase: izdadat bihi ma'arifuhum wa-albabuhum wa-'ulumuhum.",
+            "bn": "সা'দী আয়াতটিকে একটি ভাগের ভেতরে রাখেন। তিনি বলেন, আল্লাহর নিদর্শন থেকে উপকৃত হওয়া না হওয়ার ভিত্তিতে আল্লাহ মানুষকে দুই দলে ভাগ করেছেন। প্রথম দল নিদর্শন থেকে প্রমাণ নেয়, তা নিয়ে চিন্তা করে, উপকৃত হয়, আর উপরে ওঠে। এরা আল্লাহ, তাঁর ফেরেশতা, কিতাব, রাসূল আর আখিরাতের উপর এমন পূর্ণ ঈমান রাখে, যা তাদের ইয়াকীনের স্তরে পৌঁছে দেয়। এতে তাদের বুদ্ধি পরিশুদ্ধ হয়। আর তাঁর ভাষায়, তাদের জানা, বোঝা আর জ্ঞান বেড়ে যায়: ইযদাদাত বিহী মাআরিফুহুম ওয়া আলবাবুহুম ওয়া উলূমুহুম।"
+          },
+          {
+            "en": "The second group hears the same verses with a hearing that establishes the proof, then turns away and grows proud, as if it had not heard, because the verses neither purified nor cleansed the heart. Then as-Sa'di closes: because of his arrogance towards them, izdada tughyanuhu, his transgression increased. In as-Sa'di's Arabic the same verb of increase serves both groups. For the first, the recitation adds knowledge; for the second, it adds transgression. On this reading the hearing leaves neither listener where it found him.",
+            "bn": "দ্বিতীয় দলও একই আয়াত শোনে, এমনভাবে যে হুজ্জত কায়েম হয়ে যায়। তারপর মুখ ফিরিয়ে নেয়, অহংকার করে, যেন শোনেইনি। কারণ আয়াত তার অন্তরকে পরিশুদ্ধ করেনি, পবিত্রও করেনি। তারপর সা'দী শেষ করেন এভাবে: আয়াতের প্রতি অহংকারের কারণে ইযদাদা তুগইয়ানুহু, তার সীমালঙ্ঘন বেড়ে গেছে। সা'দীর আরবিতে দুই দলের জন্যই বেড়ে যাওয়ার একই ক্রিয়া এসেছে। প্রথম দলের বেলায় তিলাওয়াত জ্ঞান বাড়ায়, দ্বিতীয় দলের বেলায় বাড়ায় সীমালঙ্ঘন। এ ব্যাখ্যায় শোনার পর কোনো শ্রোতাই আগের জায়গায় থাকে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tidings Sent Through the Messenger",
+          "bn": "রাসূলের মুখে পাঠানো সংবাদ"
+        },
+        "p": [
+          {
+            "en": "Fa-bashshirhu bi-'adhabin alim: so give him tidings of a painful punishment. Ibn Kathir explains the command as akhbirhu, tell him: inform him that he has, with Allah on the Day of Resurrection, a punishment that is painful and aching. At-Tabari explains alim as muji', aching, in the fire of Jahannam on the Day of Resurrection, and the Muyassar says the same. Al-Qurtubi does not stop on the phrase here; he refers back to his explanation of it in Surat al-Baqara. This article adds nothing to what these texts say about the word.",
+            "bn": "ফাবাশশিরহু বিআযাবিন আলীম: কাজেই তাকে যন্ত্রণাদায়ক শাস্তির সংবাদ দাও। ইবন কাসীর এই আদেশের ব্যাখ্যা দেন আখবিরহু দিয়ে, অর্থাৎ তাকে জানিয়ে দাও: কিয়ামতের দিন আল্লাহর কাছে তার জন্য আছে এমন শাস্তি, যা যন্ত্রণাদায়ক, ব্যথায় ভরা। তাবারী আলীমের অর্থ করেন মূজি', ব্যথা দেওয়া, কিয়ামতের দিন জাহান্নামের আগুনে। মুয়াসসারও একই কথা বলে। কুরতুবী এখানে বাক্যাংশটি নিয়ে থামেন না। তিনি পাঠককে সূরা বাকারায় তাঁর আগের ব্যাখ্যার দিকে ফিরিয়ে দেন। শব্দটি নিয়ে এই লেখাগুলো যা বলে, এ লেখা তার সঙ্গে কিছু যোগ করছে না।"
+          },
+          {
+            "en": "Who is told to deliver it? At-Tabari names him: give tidings, O Muhammad, to this affak athim whose description this is. The Muyassar likewise addresses ayyuha r-rasul, O Messenger. The tidings are the Messenger's ﷺ to carry, about a man known by what he does. The passage then moves on: 45:9 adds the mockery and its humiliating punishment, and 45:10 says what lies before such people. No tafsir fetched for this verse attaches a hadith to it, so no hadith is quoted here.",
+            "bn": "সংবাদটা পৌঁছানোর দায়িত্ব কার? তাবারী নাম বলে দেন: হে মুহাম্মাদ, এই আফফাক আসীমকে সংবাদ দিন, যার পরিচয় এই। মুয়াসসারও একইভাবে সম্বোধন করে, আইয়্যুহার রাসূল, হে রাসূল। কাজেই সংবাদটা বহন করার দায়িত্ব রাসূল ﷺ-এর, আর সংবাদটা এমন এক লোক সম্পর্কে, যাকে চেনা যায় তার কাজ দিয়ে। এরপর আলোচনা সামনে এগোয়। ৪৫:৯ আয়াতে আসে ঠাট্টা আর তার অপমানজনক শাস্তি, আর ৪৫:১০ আয়াত বলে এমন লোকদের সামনে কী অপেক্ষা করছে। এ আয়াতের জন্য দেখা কোনো তাফসীর এর সঙ্গে কোনো হাদীস জুড়ে দেয়নি, তাই এখানে কোনো হাদীস উদ্ধৃত হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Breath After the Recitation",
+          "bn": "তিলাওয়াতের পরের মুহূর্তটুকু"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what it describes: a man who hears Allah's verses, persists in disbelief and sin with pride, and is given tidings of punishment. It licenses nothing against any living person or community, and this article calls no living person that man. The word kull in 45:7 keeps the description open to whoever takes on these traits; it does not hand a reader a name to write in. In at-Tabari's reading the tidings were the Messenger's ﷺ to give, and no reader inherits the task of pronouncing them on a neighbour or a rival.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে: এক লোক আল্লাহর আয়াত শোনে, তারপর অহংকার নিয়ে কুফর আর গুনাহে অটল থাকে, আর তাকে শাস্তির সংবাদ দেওয়া হয়। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। এ লেখাও কোনো জীবিত মানুষকে সেই লোক বলছে না। ৪৫:৭ আয়াতের কুল্ল, প্রত্যেক, শব্দটি বর্ণনাটাকে খোলা রাখে, যার মধ্যে এই স্বভাব আসবে তার জন্য। পাঠকের হাতে বসানোর মতো কোনো নাম তা তুলে দেয় না। তাবারীর ব্যাখ্যায় সংবাদ দেওয়ার কাজ ছিল রাসূল ﷺ-এর। কোনো পাঠক তা প্রতিবেশী বা প্রতিপক্ষের উপর ঘোষণা করার উত্তরাধিকার পায়নি।"
+          },
+          {
+            "en": "Read as a mirror, the verse is about disbelief, and a believer who hears and believes is not the man it paints. Yet the movement it traces, hearing and then carrying on, can repeat itself on a smaller scale. A verse on backbiting, on a debt, on prayer, reaches a believer who knows it applies to him, and the day goes on unchanged. At-Tabari's two absences make a plain test for that moment: is there repentance, and is there return? Persisting, as he describes it, is defined by what does not happen next.",
+            "bn": "আয়না হিসেবে পড়লেও মনে রাখা দরকার, আয়াতটি কুফর নিয়ে। যে মু'মিন শোনে আর ঈমান আনে, সে এ ছবির লোক নয়। তবু আয়াত যে গতিপথ আঁকে, শোনা আর তারপর আগের মতোই চলতে থাকা, তা ছোট পরিসরে বারবার ঘটতে পারে। গীবত, ঋণ বা নামায নিয়ে কোনো আয়াত এমন মু'মিনের কাছে পৌঁছায়, যে জানে কথাটা তার উপরই খাটে। তবু দিনটা আগের মতোই কেটে যায়। তাবারীর দুটি অনুপস্থিতি সেই মুহূর্তের জন্য সহজ এক পরীক্ষা: তওবা কি আছে, ফিরে আসা কি আছে? তাঁর বর্ণনায় অটল থাকার পরিচয় মেলে পরে যা ঘটে না, তা দিয়ে।"
+          },
+          {
+            "en": "The pride these commentators describe is measured by yielding, and that measure is usable. When a verse or a sound reminder touches a habit, the first reply that rises is often a defence: my case is different, I know what I am doing. That reply is worth noticing before it is obeyed. And as-Sa'di's two increases suggest a question to ask after any recitation, in prayer or outside it: what did this hearing add to me? On his reading, it always adds something; the question is what.",
+            "bn": "এই তাফসীরকারেরা যে অহংকারের কথা বলেন, তার মাপকাঠি হলো মেনে নেওয়া। আর এ মাপকাঠি কাজে লাগানো যায়। কোনো আয়াত বা সঠিক কোনো নসিহত যখন কোনো অভ্যাসে হাত দেয়, মনে প্রথম যে জবাবটা ওঠে, তা প্রায়ই আত্মপক্ষ সমর্থন: আমার ব্যাপারটা আলাদা, আমি জানি কী করছি। সেই জবাব মানার আগে তাকে চিনে নেওয়া দরকার। আর সা'দীর দুই রকম বেড়ে যাওয়ার কথা একটা প্রশ্ন ধরিয়ে দেয়, যা যেকোনো তিলাওয়াতের পরে করা যায়, নামাযের ভেতরে হোক বা বাইরে: এই শোনা আমার মধ্যে কী বাড়াল? তাঁর ব্যাখ্যায় শোনা সবসময় কিছু না কিছু বাড়ায়। প্রশ্ন শুধু, কী বাড়ায়।"
+          }
+        ]
+      }
+    ]
+  },
   "45:12": {
     "sections": [
       {
