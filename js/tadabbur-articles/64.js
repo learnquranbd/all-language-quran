@@ -11,6 +11,154 @@
 var TADABBUR_ARTICLES = window.TADABBUR_ARTICLES = (window.TADABBUR_ARTICLES || {});
 
 Object.assign(TADABBUR_ARTICLES, {
+  "64:1": {
+    "sections": [
+      {
+        "h": {
+          "en": "Last of the Five Openings",
+          "bn": "পাঁচ মুসাব্বিহাতের শেষটি"
+        },
+        "p": [
+          {
+            "en": "Surat at-Taghabun opens with seventeen Arabic words: yusabbihu lillahi ma fi as-samawati wa ma fi al-ard; lahu al-mulku wa lahu al-hamd; wa huwa 'ala kulli shay'in qadir. Whatever is in the heavens and whatever is on the earth is exalting Allah; His is the dominion and His is the praise, and He is over all things competent. Ibn Kathir places it in one line: this surah is the last of the Musabbihat. The glorification of created things for their Maker and Owner, he adds, has already been discussed.",
+            "bn": "সূরা তাগাবুন শুরু হয় সতেরোটি আরবি শব্দে: ইউসাব্বিহু লিল্লাহি মা ফিস সামাওয়াতি ওয়া মা ফিল আরদ; লাহুল মুলকু ওয়া লাহুল হামদ; ওয়া হুয়া আলা কুল্লি শাইয়িন কাদীর। আসমানে যা আছে আর যমীনে যা আছে, সবই আল্লাহর পবিত্রতা ঘোষণা করছে। রাজত্ব তাঁর, প্রশংসাও তাঁর, আর তিনি সব কিছুর উপর ক্ষমতাবান। ইবন কাসীর একটিমাত্র বাক্যে সূরাটির অবস্থান বলে দেন: মুসাব্বিহাত সূরাগুলোর মধ্যে এটিই শেষ। সঙ্গে বলেন, স্রষ্টা ও মালিকের উদ্দেশে সৃষ্টিজগতের তাসবীহ নিয়ে আলোচনা আগেই হয়ে গেছে।"
+          },
+          {
+            "en": "The opening verb has been discussed too. Three of the five surahs open with the past form sabbaha (57:1, 59:1, 61:1), while al-Jumu'a and this surah use the present yusabbihu (62:1). What commentators draw from that split is set out in the articles on 57:1 and 62:1 and is not repeated here. One feature, though, belongs to this verse alone among the five, and it can be read straight off the text of the five openings.",
+            "bn": "শুরুর ক্রিয়াটি নিয়েও কথা হয়ে গেছে। পাঁচটির তিনটি সূরা শুরু হয় অতীতকালের সাব্বাহা দিয়ে (৫৭:১, ৫৯:১, ৬১:১)। আর জুমুআ ও এ সূরা আনে বর্তমানকালের ইউসাব্বিহু (৬২:১)। এ ভাগ থেকে তাফসীরকারেরা কী শিক্ষা নেন, তা ৫৭:১ ও ৬২:১ আয়াতের প্রবন্ধে আছে। এখানে আর বলা হলো না। তবে পাঁচ সূচনার মধ্যে একটি বৈশিষ্ট্য শুধু এ আয়াতেরই। পাঁচটি আয়াতের পাঠ পাশাপাশি রাখলেই তা চোখে পড়ে।"
+          },
+          {
+            "en": "The other four end on names. 57:1, 59:1 and 61:1 close wa huwa al-'azizu al-hakim, and He is the Mighty, the Wise; 62:1 sets four names after Allah: al-Malik, al-Quddus, al-'Aziz, al-Hakim. 64:1 closes on no name. It ends on three clauses instead: lahu al-mulk, wa lahu al-hamd, wa huwa 'ala kulli shay'in qadir. In the first two, lahu, to Him, comes before the noun. The sections below take the three clauses in turn.",
+            "bn": "বাকি চারটি আয়াত শেষ হয় আল্লাহর নামে। ৫৭:১, ৫৯:১ ও ৬১:১ আয়াতের শেষে আছে ওয়া হুয়াল আযীযুল হাকীম, তিনি পরাক্রমশালী, প্রজ্ঞাময়। ৬২:১ আয়াতে আল্লাহ নামের পরে চারটি নাম: আল-মালিক, আল-কুদ্দূস, আল-আযীয, আল-হাকীম। ৬৪:১ কোনো নামে শেষ হয় না। এর শেষে তিনটি বাক্যাংশ: লাহুল মুলক, ওয়া লাহুল হামদ, ওয়া হুয়া আলা কুল্লি শাইয়িন কাদীর। আরবিতে প্রথম দুটিতে লাহু, অর্থাৎ তাঁরই, শব্দটি বিশেষ্যের আগে বসেছে। নিচের অংশগুলো এ তিন বাক্যাংশ একে একে দেখবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Makka, Madina, or Both",
+          "bn": "মক্কায়, মদীনায়, নাকি দুই জায়গায়"
+        },
+        "p": [
+          {
+            "en": "Where the surah came down is disputed, and the sources name the sides. Al-Qurtubi says it is Madinan fi qawl al-akthar, in the view of most, and counts eighteen verses. Ibn Kathir labels it Madinan and adds, wa qila, it is said, that it is Makkan. Al-Qurtubi records that ad-Dahhak held it Makkan and that al-Kalbi called it both Makkan and Madinan. Al-Baghawi heads it Madinan, then reports from 'Ata' that it is Makkan except for three verses, from ya ayyuha alladhina amanu inna min azwajikum wa awladikum to their end.",
+            "bn": "সূরাটি কোথায় নাযিল হয়েছে, তা নিয়ে মতভেদ আছে, আর উৎসগুলো দুই পক্ষের নামই বলে দেয়। কুরতুবী বলেন, অধিকাংশের মতে এটি মাদানী, আর এর আয়াত আঠারোটি। ইবন কাসীরও একে মাদানী বলেন, তবে 'বলা হয়' কথাটি জুড়ে মাক্কী হওয়ার মতটিও আনেন। কুরতুবী জানান, যাহহাক একে মাক্কী বলতেন, আর কালবীর মতে এর কিছু মাক্কী, কিছু মাদানী। বাগাভী শিরোনামে একে মাদানী লেখেন। তারপর আতা থেকে বর্ণনা করেন যে সূরাটি মাক্কী, শুধু তিনটি আয়াত বাদে। সেগুলো শুরু হয় ইয়া আইয়ুহাল্লাযীনা আমানূ ইন্না মিন আযওয়াজিকুম ওয়া আওলাদিকুম দিয়ে, চলে শেষ পর্যন্ত।"
+          },
+          {
+            "en": "Al-Qurtubi gives a close view from Ibn 'Abbas (RA): the surah came down in Makka except for verses at its end, which came down in Madina in connection with 'Awf ibn Malik al-Ashja'i, from 64:14 to the close. That account belongs to 64:14 and is left to it. Neither al-Qurtubi nor Ibn Kathir argues for one position against the other; each gives Madinan first and records the other view. This article leaves the question where they leave it.",
+            "bn": "কুরতুবী ইবন আব্বাস (রাঃ) থেকে কাছাকাছি একটি মত আনেন। তাঁর মতে সূরাটি মক্কায় নাযিল হয়েছে, শেষের কয়েকটি আয়াত বাদে। সেগুলো মদীনায় নাযিল হয়েছে আওফ ইবন মালিক আল-আশজাঈ (রাঃ)-এর প্রসঙ্গে, ৬৪:১৪ থেকে সূরার শেষ পর্যন্ত। সে ঘটনা ৬৪:১৪ আয়াতের বিষয়, তাই সেখানেই থাকল। কুরতুবী বা ইবন কাসীর কেউই দুই মতের মধ্যে ফয়সালা করেননি। দুজনেই আগে মাদানী বলেছেন, তারপর অন্য মতটিও লিখে রেখেছেন। এ প্রবন্ধও প্রশ্নটি সেখানেই রেখে দিচ্ছে, যেখানে তাঁরা রেখেছেন।"
+          },
+          {
+            "en": "Ibn Kathir also relays, through at-Tabarani, a report raised to the Prophet ﷺ that links this surah to every newborn child. He does not let it stand: he calls it gharib jiddan, bal munkar, very strange, indeed munkar, a report to be rejected. Al-Qurtubi carries a similar report from 'Abdullah ibn 'Umar without comment. On Ibn Kathir's verdict it is not treated here as a virtue of the surah, and its wording is not given.",
+            "bn": "ইবন কাসীর তাবারানীর সূত্রে নবী ﷺ-এর নামে বর্ণিত একটি রিওয়ায়াতও আনেন, যা এ সূরাকে প্রতিটি নবজাতকের সঙ্গে যুক্ত করে। কিন্তু তিনি সেটিকে টিকতে দেন না। তাঁর ভাষায় এটি গারীব জিদ্দান, বাল মুনকার: খুবই অদ্ভুত, বরং প্রত্যাখ্যাত। কুরতুবী আবদুল্লাহ ইবন উমার (রাঃ) থেকে একই রকম একটি বর্ণনা কোনো মন্তব্য ছাড়াই উল্লেখ করেন। ইবন কাসীরের এ রায়ের কারণে এখানে রিওয়ায়াতটিকে সূরার ফযীলত হিসেবে ধরা হয়নি, আর এর ভাষ্যও উদ্ধৃত করা হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Prostrating Before Its Maker",
+          "bn": "স্রষ্টার সামনে সিজদায়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari reads yusabbihu through two other verbs. Whatever is in the seven heavens and in the earth of His creation, he writes, yasjudu lahu wa yu'azzimuhu: prostrates to Him and magnifies Him. In his gloss the glorification is not only something said; it is a posture and a regard. Al-Qurtubi relays from Ibn 'Abbas (RA) a near reading: salla lillah, has prayed to Allah, whatever is in the heavens of the angels He created and whatever is in the earth, of anything that has a soul or has none.",
+            "bn": "তাবারী ইউসাব্বিহু শব্দটি বোঝান আরও দুটি ক্রিয়া দিয়ে। সাতটি আসমানে আর যমীনে তাঁর যত সৃষ্টি আছে, তারা ইয়াসজুদু লাহু ওয়া ইউআযযিমুহু: তাঁকে সিজদা করে আর তাঁর মহিমা স্বীকার করে। তাঁর ব্যাখ্যায় তাসবীহ শুধু মুখের কথা নয়। তা একই সঙ্গে দেহের ভঙ্গি আর অন্তরের সম্মান। কুরতুবী ইবন আব্বাস (রাঃ) থেকে কাছাকাছি একটি অর্থ আনেন: সাল্লা লিল্লাহ, আল্লাহর উদ্দেশে সালাত আদায় করেছে। আসমানে তাঁর সৃষ্ট ফেরেশতারা, আর যমীনে যা কিছু আছে, প্রাণ থাকুক বা না থাকুক।"
+          },
+          {
+            "en": "Al-Muyassar keeps to the root sense: everything in the heavens and the earth yunazzihu Allah, declares Him clear of whatever does not befit Him. Between them the readings cover an act, prostration or prayer; an attitude, magnifying; and a content, declaring Him above every flaw. How a stone or a tree glorifies, by real speech or by the silent witness of being made, al-Qurtubi weighs at length here and settles on real glorification by all things. The arguments are set out at 62:1 and 17:44 and are not retold.",
+            "bn": "মুয়াসসার শব্দমূলের অর্থেই থাকে: আসমান ও যমীনের সব কিছু ইউনাযযিহু, আল্লাহকে এমন সব কিছু থেকে মুক্ত ঘোষণা করে যা তাঁর শানে মানায় না। তিন ব্যাখ্যা মিলে তাসবীহের তিনটি দিক ধরা পড়ে। একটি কাজ: সিজদা বা সালাত। একটি মনোভাব: মহিমা স্বীকার। আর একটি কথা: তাঁকে সব ত্রুটির ঊর্ধ্বে ঘোষণা। পাথর বা গাছ কীভাবে তাসবীহ করে, সত্যিকারের উচ্চারণে নাকি সৃষ্ট হওয়ার নীরব সাক্ষ্যে, কুরতুবী এখানে তা বিস্তারিত তুলনা করেন। তাঁর সিদ্ধান্ত, সব কিছুই সত্যিকার অর্থে তাসবীহ করে। যুক্তিগুলো ৬২:১ ও ১৭:৪৪ আয়াতের প্রবন্ধে আছে, এখানে আর বলা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Command Still in Force",
+          "bn": "যে ফয়সালা কার্যকর হয়েই চলে"
+        },
+        "p": [
+          {
+            "en": "Lahu al-mulk, His is the dominion. At-Tabari: His is the dominion of the heavens and the earth, and the authority; His decree in them is madin, carried through, and His command in them is nafidh, in force. Ibn Kathir: He is al-mutasarrif fi jami' al-ka'inat, the One who disposes of all that exists. Al-Muyassar says the same with one word added: His is at-tasarruf al-mutlaq, unrestricted disposal over everything. In all three glosses dominion is not a title held at a distance but a command that is operating in each thing.",
+            "bn": "লাহুল মুলক, রাজত্ব তাঁরই। তাবারীর ব্যাখ্যা: আসমান ও যমীনের রাজত্ব তাঁর, ক্ষমতাও তাঁর। সেখানে তাঁর ফয়সালা মাদিন, অর্থাৎ কার্যকর হয়েই চলে, আর তাঁর আদেশ নাফিয, অর্থাৎ বলবৎ। ইবন কাসীর বলেন, তিনি আল-মুতাসাররিফ ফী জামীইল কাইনাত: যা কিছু অস্তিত্বে আছে, সবকিছুর উপর কর্তৃত্ব চালান তিনিই। মুয়াসসার একই কথা বলে, শুধু একটি শব্দ যোগ করে: সব কিছুর উপর তাঁর কর্তৃত্ব মুতলাক, কোনো সীমায় বাঁধা নয়। তিনটি ব্যাখ্যাতেই রাজত্ব দূর থেকে ধরে রাখা কোনো উপাধি নয়। প্রতিটি জিনিসের ভেতরে তাঁর আদেশ সক্রিয়।"
+          },
+          {
+            "en": "As-Sa'di states the consequence: al-mulku kulluhu lillah, fa-la yakhruju makhluqun 'an mulkih, the dominion is all Allah's, so no creature passes out of His dominion. He then says the same of praise: wal-hamdu kulluhu lah, and the praise is all His. The word kullu, all of it, is his, added in his paraphrase of both clauses. The pairing of dominion with power is not confined to this verse; 67:1 opens tabaraka alladhi bi-yadihi al-mulk, wa huwa 'ala kulli shay'in qadir.",
+            "bn": "সাদী এর ফলটা বলে দেন: আল-মুলকু কুল্লুহু লিল্লাহ, ফালা ইয়াখরুজু মাখলূকুন আন মুলকিহি। গোটা রাজত্ব আল্লাহর, তাই কোনো সৃষ্টি তাঁর রাজত্বের বাইরে যেতে পারে না। প্রশংসার বেলাতেও তিনি একই কথা বলেন: ওয়াল হামদু কুল্লুহু লাহু, সব প্রশংসাও তাঁর। কুল্লু, অর্থাৎ সবটুকু, শব্দটি তাঁর নিজের। দুই বাক্যাংশের ব্যাখ্যাতেই তিনি এটি জুড়েছেন। রাজত্ব আর ক্ষমতার এই জোড় শুধু এ আয়াতে নয়। ৬৭:১ আয়াতের শুরুতেও আছে: তাবারাকাল্লাযী বিয়াদিহিল মুলক, ওয়া হুয়া আলা কুল্লি শাইয়িন কাদীর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Praise, and for What",
+          "bn": "কার প্রশংসা, কীসের জন্য"
+        },
+        "p": [
+          {
+            "en": "Wa lahu al-hamd, and His is the praise. Whose praise, and for what? The commentators answer from different sides. At-Tabari looks at those who praise. His, he says, is the praise of every creature in the heavens and the earth, because all of them la ya'rifuna al-khayra illa minhu, know good only from Him, and they have no provider besides Him; so the praise of all of them is His. On this reading praise is the answer of those who have received everything they have from one hand.",
+            "bn": "ওয়া লাহুল হামদ, প্রশংসাও তাঁরই। কিন্তু কার প্রশংসা, আর কীসের জন্য? তাফসীরকারেরা উত্তর দেন ভিন্ন ভিন্ন দিক থেকে। তাবারী তাকান প্রশংসাকারীদের দিকে। তাঁর কথায়, আসমান ও যমীনের প্রতিটি সৃষ্টির প্রশংসা তাঁরই প্রাপ্য। কারণ তারা কেউ লা ইয়া'রিফূনাল খাইরা ইল্লা মিনহু, কল্যাণ চেনে কেবল তাঁরই কাছ থেকে, আর তিনি ছাড়া তাদের কোনো রিযিকদাতা নেই। তাই সবার প্রশংসা তাঁর। এ ব্যাখ্যায় প্রশংসা হলো তাদের জবাব, যারা যা কিছু পেয়েছে সব একই হাত থেকে পেয়েছে।"
+          },
+          {
+            "en": "As-Sa'di looks at the One praised and names three grounds. He is praised for the attributes of perfection that are His; for what He has brought into being; and for the rulings He has legislated and the blessings He has bestowed. Ibn Kathir's gloss is close to the second ground and wider in one word: al-mahmud 'ala jami' ma yakhluquhu wa yuqaddiruh, praised for all that He creates and decrees. Al-Muyassar's phrase is the plainest: His is ath-thana' al-hasan al-jamil, the good and beautiful praise.",
+            "bn": "সাদী তাকান যাঁর প্রশংসা করা হয় তাঁর দিকে, আর তিনটি কারণ বলেন। এক, তাঁর পূর্ণতার গুণাবলির জন্য প্রশংসা। দুই, তিনি যা অস্তিত্বে এনেছেন তার জন্য। তিন, তিনি যে বিধান দিয়েছেন আর যে নিয়ামত দান করেছেন তার জন্য। ইবন কাসীরের ব্যাখ্যা দ্বিতীয় কারণের কাছাকাছি, তবে একটি শব্দে তা আরও প্রশস্ত: আল-মাহমূদু আলা জামীই মা ইয়াখলুকুহু ওয়া ইউকাদ্দিরুহু। তিনি যা সৃষ্টি করেন আর যা নির্ধারণ করেন, সবকিছুর জন্যই প্রশংসিত। মুয়াসসারের কথা সবচেয়ে সরল: সুন্দর ও উত্তম প্রশংসা তাঁরই।"
+          },
+          {
+            "en": "The difference lies in the angle, not in a dispute. At-Tabari grounds the praise in what creatures receive; as-Sa'di grounds it first in who Allah is, then in what He makes and gives. As-Sa'di also says these opening verses describe the breadth of His freedom from need and the need of every creature for Him. The surah returns to the word five verses on: 64:6 ends wallahu ghaniyyun hamid, and Allah is Free of need and Praiseworthy, after a people turned away from their messengers. It describes them and licenses nothing against any living person or community.",
+            "bn": "এ পার্থক্য দৃষ্টিকোণের, মতবিরোধের নয়। তাবারী প্রশংসার ভিত্তি খোঁজেন সৃষ্টি যা পায় তার মধ্যে। সাদী প্রথমে খোঁজেন আল্লাহ কে তার মধ্যে, তারপর তিনি যা সৃষ্টি করেন ও দান করেন তার মধ্যে। সাদী আরও বলেন, সূরার শুরুর এ আয়াতগুলো তাঁর অমুখাপেক্ষিতার বিশালতা আর প্রতিটি সৃষ্টির তাঁর প্রতি মুখাপেক্ষিতার কথা বলে। পাঁচ আয়াত পরে শব্দটি আবার ফিরে আসে। একদল মানুষ তাদের রসূলদের থেকে মুখ ফিরিয়ে নিলে ৬৪:৬ আয়াত শেষ হয় ওয়াল্লাহু গানিয়্যুন হামীদ দিয়ে: আল্লাহ অমুখাপেক্ষী, প্রশংসিত। আয়াতটি শুধু তাদের বর্ণনা দেয়, আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছুর অনুমতি দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing Stands in the Way",
+          "bn": "কিছুই পথ আটকায় না"
+        },
+        "p": [
+          {
+            "en": "Wa huwa 'ala kulli shay'in qadir, and He is over all things competent. At-Tabari unfolds qadir into a list. He creates what He wills and causes to die whom He wills; He enriches whom He wants and makes poor whom He wills; He honours whom He wills and humbles whom He wills. Nothing He wants is beyond Him, he says, because He has the complete power with which nothing can frustrate Him. The list runs through what fills a human life, its beginning, its means, its standing and its end, and puts each in one hand.",
+            "bn": "ওয়া হুয়া আলা কুল্লি শাইয়িন কাদীর, আর তিনি সব কিছুর উপর ক্ষমতাবান। তাবারী কাদীর শব্দটি খুলে একটি তালিকা দেন। তিনি যা চান সৃষ্টি করেন, যাকে চান মৃত্যু দেন। যাকে চান ধনী করেন, যাকে চান অভাবী করেন। যাকে চান সম্মান দেন, যাকে চান লাঞ্ছিত করেন। তাবারী বলেন, তিনি যা চান তার কিছুই তাঁর সাধ্যের বাইরে নয়, কারণ তাঁর ক্ষমতা পরিপূর্ণ, কোনো কিছুই তাঁকে অক্ষম করতে পারে না। তালিকাটি মানুষের জীবনের শুরু, জীবিকা, মর্যাদা আর শেষ, সবকিছু ছুঁয়ে যায়, আর সব রাখে একই হাতে।"
+          },
+          {
+            "en": "Ibn Kathir puts it as two sentences that leave nothing between them: mahma arada kana bila mumani' wa la mudafi', whatever He wills comes to be, with no one to prevent it or push it back; wa ma lam yasha' lam yakun, and what He does not will does not come to be. As-Sa'di adds the scope: His power is shamila, all-embracing; no existing thing passes outside it, and nothing He wants is beyond Him. The three readings agree. Each looks at the same clause from a different side.",
+            "bn": "ইবন কাসীর কথাটি বলেন দুই বাক্যে, মাঝখানে কিছুই না রেখে। মাহমা আরাদা কানা বিলা মুমানিইন ওয়ালা মুদাফি: তিনি যা চান তা হয়, কেউ তা ঠেকাতে বা ফেরাতে পারে না। ওয়া মা লাম ইয়াশা লাম ইয়াকুন: আর যা তিনি চান না, তা হয় না। সাদী এর পরিধি বলে দেন। তাঁর ক্ষমতা শামিলা, সবকিছু ঘিরে রাখে। কোনো অস্তিত্বশীল জিনিস তার বাইরে যায় না, আর তিনি যা চান তার কিছুই তাঁকে অক্ষম করে না। তিনটি ব্যাখ্যাই একমত। প্রত্যেকে একই বাক্যাংশ দেখেন ভিন্ন দিক থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Clauses on the Tongue",
+          "bn": "জিহ্বায় এ আয়াতের বাক্য"
+        },
+        "p": [
+          {
+            "en": "No commentary fetched for this verse attaches a sound hadith to it. The newborn report is rejected by Ibn Kathir, and the narrations al-Qurtubi gathers here bear on the glorification of things in general. Two sound narrations in Sahih al-Bukhari are not attached to the verse either, but they carry its last three clauses word for word, inside the words of tawhid: la ilaha illa Allah wahdahu la sharika lah, lahu al-mulk wa lahu al-hamd wa huwa 'ala kulli shay'in qadir.",
+            "bn": "এ আয়াতের জন্য সংগৃহীত কোনো তাফসীর এর সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি। নবজাতক বিষয়ক রিওয়ায়াতটি ইবন কাসীর প্রত্যাখ্যান করেছেন। আর কুরতুবী এখানে যেসব বর্ণনা এনেছেন, সেগুলো সাধারণভাবে সৃষ্টির তাসবীহ নিয়ে। সহীহ বুখারীর দুটি সহীহ হাদীসও এ আয়াতের সঙ্গে যুক্ত নয়। তবে সেগুলোতে আয়াতের শেষ তিনটি বাক্যাংশ হুবহু এসেছে, তাওহীদের বাণীর ভেতরে: লা ইলাহা ইল্লাল্লাহু ওয়াহদাহু লা শারীকা লাহু, লাহুল মুলকু ওয়া লাহুল হামদু ওয়া হুয়া আলা কুল্লি শাইয়িন কাদীর।"
+          },
+          {
+            "en": "Al-Bukhari (6403) records from Abu Huraira (RA) that Allah's Messenger ﷺ said: Whoever says: \"La ilaha illal-lah wahdahu la sharika lahu, lahu-l-mulk wa lahul- hamd wa huwa 'ala kulli shai'in qadir,\" one hundred times will get the same reward as given for manumitting ten slaves; and one hundred good deeds will be written in his accounts, and one hundred sins will be deducted from his accounts, and it (his saying) will be a shield for him from Satan on that day till night, and nobody will be able to do a better deed except the one who does more than he.",
+            "bn": "বুখারী (৬৪০৩) আবূ হুরায়রা (রাঃ) থেকে একটি হাদীস বর্ণনা করেন। রসূলুল্লাহ ﷺ বলেছেন: যে ব্যক্তি দিনে একশো বার বলে, লা ইলাহা ইল্লাল্লাহু ওয়াহদাহু লা শারীকা লাহু, লাহুল মুলকু ওয়া লাহুল হামদু ওয়া হুয়া আলা কুল্লি শাইয়িন কাদীর, তার জন্য তা দশজন দাস মুক্ত করার সমান হবে। তার জন্য একশো নেকি লেখা হবে, তার একশো গুনাহ মুছে দেওয়া হবে, আর সেদিন সন্ধ্যা পর্যন্ত তা তাকে শয়তান থেকে রক্ষা করবে। কেউ তার চেয়ে উত্তম কিছু নিয়ে আসতে পারবে না, তবে যে এর চেয়ে বেশি আমল করে সে ছাড়া (আমাদের অনুবাদ)।"
+          },
+          {
+            "en": "Al-Bukhari (844) also records, through Warrad, the scribe of al-Mughira ibn Shu'ba (RA), that the Prophet ﷺ used to say after every compulsory prayer the same formula followed by a supplication. In the quranx English: There is no Deity but Allah, Alone, no Partner to Him. His is the Kingdom and all praise, and Omnipotent is he. O Allah! Nobody can hold back what you gave, nobody can give what You held back, and no struggler's effort can benefit against You. Its second half turns to Allah in direct address and rests on the root Ibn Kathir used for qadir: la mani'a, none to prevent, as in his bila mumani'.",
+            "bn": "বুখারী (৮৪৪) মুগীরা ইবন শু'বা (রাঃ)-এর লেখক ওয়াররাদের সূত্রে আরও বর্ণনা করেন যে, নবী ﷺ প্রতিটি ফরয সালাতের পরে একই বাক্যগুলো বলতেন, তারপর একটি দুআ করতেন: আল্লাহ ছাড়া কোনো ইলাহ নেই, তিনি এক, তাঁর কোনো শরীক নেই। রাজত্ব তাঁর, প্রশংসাও তাঁর, আর তিনি সব কিছুর উপর ক্ষমতাবান। হে আল্লাহ, আপনি যা দেন তা ঠেকানোর কেউ নেই, আর যা আটকে রাখেন তা দেওয়ার কেউ নেই। আর আপনার কাছে কোনো সম্পদশালীর সম্পদ কাজে আসে না (আমাদের অনুবাদ)। দুআর দ্বিতীয় ভাগ সরাসরি আল্লাহকে সম্বোধন করে। এতে আছে লা মানিআ, ঠেকানোর কেউ নেই। কাদীরের ব্যাখ্যায় ইবন কাসীর এ শব্দমূলই ব্যবহার করেছেন: বিলা মুমানি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From All Things to You",
+          "bn": "সব কিছু থেকে আপনার দিকে"
+        },
+        "p": [
+          {
+            "en": "The verse speaks of everything; the verse after it turns to its hearers. 64:2 begins huwa alladhi khalaqakum, He it is who created you, and divides them at once: among you is the disbeliever and among you is the believer. The opening sets all creation glorifying, and the very next verse says that among those addressed the response divides. That verse is only pointed to here, and 64:3, on the heavens made in truth and the forms made good, has its own article.",
+            "bn": "এ আয়াত কথা বলে সব কিছু নিয়ে। পরের আয়াত ফিরে তাকায় শ্রোতাদের দিকে। ৬৪:২ শুরু হয় হুয়াল্লাযী খালাকাকুম দিয়ে, তিনিই তোমাদের সৃষ্টি করেছেন। আর সঙ্গে সঙ্গে শ্রোতাদের দুই ভাগ করে: তোমাদের কেউ কাফির, কেউ মু'মিন। সূচনায় গোটা সৃষ্টি তাসবীহে রত। ঠিক পরের আয়াতেই জানা যায়, যাদের সম্বোধন করা হচ্ছে তাদের সাড়া এক রকম নয়। সে আয়াতের দিকে এখানে শুধু ইশারা থাকল। আর সত্যের সঙ্গে আসমান-যমীনের সৃষ্টি ও সুন্দর আকৃতির কথা বলা ৬৪:৩ আয়াতের আলাদা প্রবন্ধ আছে।"
+          },
+          {
+            "en": "The verse contains no command. A reader who believes it is still handed three corrections. What I hold lies inside a dominion that is not mine, where, in at-Tabari's words, His decree is carried through. Whatever good reaches me comes, on his reading, from no other source, so the praise goes back to Him. And what I fear or hope for depends on a will that, as Ibn Kathir puts it, no one can prevent. Whoever repeats the formula after prayer is saying this verse's three clauses back to Him who spoke them.",
+            "bn": "আয়াতে কোনো আদেশ নেই। তবু যে পাঠক একে বিশ্বাস করেন, তিনি তিনটি সংশোধন হাতে পান। আমার হাতে যা আছে তা এমন এক রাজত্বের ভেতরে, যা আমার নয়। তাবারীর ভাষায়, সেখানে তাঁর ফয়সালাই কার্যকর। আমার কাছে যত ভালো কিছু আসে, তাবারীর ব্যাখ্যা অনুযায়ী তার উৎস আর কেউ নয়, তাই প্রশংসাও তাঁরই দিকে ফেরে। আর যা নিয়ে আমি ভয় পাই বা আশা করি, তা এমন এক ইচ্ছার উপর নির্ভর করে, ইবন কাসীরের কথায় যাকে কেউ ঠেকাতে পারে না। সালাতের পরে যে এ বাক্যগুলো বলে, সে এ আয়াতের তিনটি বাক্যাংশই ফিরিয়ে দিচ্ছে যিনি বলেছেন তাঁর কাছে।"
+          }
+        ]
+      }
+    ]
+  },
   "64:3": {
     "sections": [
       {

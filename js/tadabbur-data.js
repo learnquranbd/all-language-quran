@@ -55843,6 +55843,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When you are invited back to forgiveness, walk toward it, and never let pride turn your head from a door that is being held open for you.",
     "lessonBn": "ক্ষমার দিকে যখন আপনাকে ডাকা হয়, সেদিকে এগিয়ে যান। আপনার জন্য খুলে রাখা দরজা থেকে অহংকার যেন আপনার মাথা ফিরিয়ে না দেয়।"
+  },
+  "64:1": {
+    "reflectionEn": "The surah opens on a sentence that was true before anyone read it: whatever is in the heavens and on the earth is exalting Allah, and the verb says it is still going on. Three short claims follow. The dominion is His. The praise is His. He is able to do all things. Nothing here asks me to start this praise; the verse only shows me that I am late to it. These are words many of us already say by habit. When I say them, do I mean that what I hold is His and not mine, and that every good I receive has one Giver? Or do I recite a truth that the rest of my day quietly contradicts?",
+    "reflectionBn": "সূরাটি শুরু হয় এমন এক কথা দিয়ে, যা কেউ পড়ার আগেই সত্য ছিল: আসমানে যা আছে আর যমীনে যা আছে, সবই আল্লাহর পবিত্রতা ঘোষণা করছে। ক্রিয়াটিই জানিয়ে দেয়, এ কাজ এখনো চলছে। এরপর তিনটি ছোট দাবি। রাজত্ব তাঁর। প্রশংসা তাঁর। তিনি সব কিছুর উপর ক্ষমতাবান। এ প্রশংসা আমাকে শুরু করতে বলা হচ্ছে না। আয়াত শুধু দেখিয়ে দেয়, আমি এতে যোগ দিতে দেরি করে ফেলেছি। এ কথাগুলো আমাদের অনেকেই অভ্যাসবশে মুখে বলি। বলার সময় কি মনে রাখি যে হাতে যা আছে তা তাঁর, আমার নয়? যত ভালো কিছু পাই, তার দাতা একজনই? নাকি এমন এক সত্য আওড়াই, দিনের বাকি সময়টা চুপচাপ যার উল্টো চলে?",
+    "pointsEn": [
+      "If everything around me is already glorifying Allah, what in my day is the loudest thing that is not?",
+      "Which thing do I treat as truly mine, as if it stood outside His dominion?",
+      "When good reaches me through a person, do I thank the person and forget the Giver, or thank the Giver and forget the person?",
+      "What am I afraid of that I would fear less if I believed He is able to do all things?",
+      "When I next say 'His is the dominion and His is the praise', what one change would show that I meant it?"
+    ],
+    "pointsBn": [
+      "চারপাশের সব কিছু যদি এখনই আল্লাহর পবিত্রতা ঘোষণায় ব্যস্ত থাকে, তবে আমার দিনের কোন জিনিসটা সবচেয়ে জোরে উল্টো সুরে বাজছে?",
+      "কোন জিনিসকে আমি এমনভাবে নিজের ভাবি, যেন তা তাঁর রাজত্বের বাইরে?",
+      "কোনো মানুষের হাত দিয়ে ভালো কিছু পেলে আমি কি মানুষটিকে ধন্যবাদ দিয়ে আসল দাতাকে ভুলে যাই? নাকি দাতার শুকরিয়া করে মানুষটিকে ভুলে যাই?",
+      "তিনি সব কিছুর উপর ক্ষমতাবান, এ কথা সত্যিই বিশ্বাস করলে কোন ভয়টা আমার কমে যেত?",
+      "এরপর যখন বলব 'রাজত্ব তাঁর, প্রশংসাও তাঁর', তখন কোন একটি পরিবর্তন প্রমাণ করবে যে কথাটা মন থেকে বলেছি?"
+    ],
+    "lessonEn": "All creation is already glorifying Allah. Join it knowingly: treat what you hold as His dominion, thank Him as the source of every good, and trust His power over all things.",
+    "lessonBn": "গোটা সৃষ্টি এখনই আল্লাহর পবিত্রতা ঘোষণা করছে। জেনে-বুঝে তাতে শামিল হোন: হাতে যা আছে তা তাঁর রাজত্ব বলে মানুন, প্রতিটি ভালোর উৎস হিসেবে তাঁর শুকরিয়া করুন, আর সব কিছুর উপর তাঁর ক্ষমতায় ভরসা রাখুন।"
   }
 };
 
