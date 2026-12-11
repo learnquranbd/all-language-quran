@@ -159,6 +159,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "62:2": {
+    "sections": [
+      {
+        "h": {
+          "en": "First, the One Who Sent",
+          "bn": "সবার আগে প্রেরণকারী"
+        },
+        "p": [
+          {
+            "en": "Huwa alladhi ba'atha fil-ummiyyina rasulan minhum: it is He who sent among the unlettered a Messenger from among themselves. Its twenty-one Arabic words follow straight on from 62:1, where all that is in the heavens and the earth glorifies Allah, the King, the Most Pure. At-Tabari reads the opening pronoun huwa as standing for the name of Allah: it is Allah who sent. The praise of the first verse turns at once into a report of what that King has done.",
+            "bn": "হুওয়াল্লাযী বাআছা ফিল উম্মিয়্যীনা রাসূলাম মিনহুম: তিনিই নিরক্ষরদের মাঝে তাদেরই মধ্য থেকে একজন রাসূল পাঠিয়েছেন। আরবিতে আয়াতটি একুশ শব্দের। ঠিক আগের আয়াত ৬২:১-এ আসমান-যমীনের সবকিছু আল্লাহর তাসবীহ করছে, যিনি বাদশাহ, অতি পবিত্র। তাবারী বলেন, শুরুর সর্বনাম হুওয়া আল্লাহর নামের জায়গায় বসেছে। অর্থাৎ পাঠিয়েছেন আল্লাহ নিজে। প্রথম আয়াতের প্রশংসা তাই সঙ্গে সঙ্গে খবরে রূপ নেয়: সেই বাদশাহ কী করেছেন।"
+          },
+          {
+            "en": "The sentence moves in a clear order: the Sender, the people, the Messenger and his origin, then four things he does among them, reciting His verses, purifying them, teaching the Book and teaching wisdom. Only at the end does a clause look back: wa-in kanu min qablu la-fi dalalin mubin, though before this they had been in clear error. The next two verses, 62:3 and 62:4, carry the sending further.",
+            "bn": "বাক্যটা এগোয় স্পষ্ট এক ক্রমে: প্রেরণকারী, মানুষগুলো, রাসূল আর তাঁর উৎস, তারপর তাদের মাঝে তাঁর চারটি কাজ। তিনি আয়াত পাঠ করেন, পবিত্র করেন, কিতাব শেখান, হিকমত শেখান। একেবারে শেষে একটি অংশ পেছনে ফিরে তাকায়: ওয়া ইন কানূ মিন কাবলু লাফী দালালিম মুবীন, অথচ এর আগে তারা ছিল স্পষ্ট গোমরাহিতে। পরের দুই আয়াত, ৬২:৩ ও ৬২:৪, এই প্রেরণকে আরও সামনে নিয়ে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Were the Ummiyyin?",
+          "bn": "উম্মিয়্যীন কারা ছিল?"
+        },
+        "p": [
+          {
+            "en": "At-Tabari says plainly that the ummiyyun here are the Arabs, and that the people of interpretation said the same. Mujahid, in two chains, answers simply: the Arabs. Qatada explains why: this tribe of the Arabs was an unlettered nation with no Book among them that they read, so Allah sent His Prophet Muhammad ﷺ as a mercy and a guidance to guide them. Ibn Zayd adds that they were called ummiyyin because no Book had been sent down to them.",
+            "bn": "তাবারী সোজাসুজি বলেন, এখানে উম্মিয়্যূন মানে আরবরা, আর তাফসীরকারেরাও তা-ই বলেছেন। মুজাহিদ দুই সূত্রে সংক্ষেপে উত্তর দেন: আরবরা। কাতাদা কারণটা খুলে বলেন। আরবদের এই গোত্র ছিল নিরক্ষর এক জাতি, তাদের কাছে পড়ার মতো কোনো কিতাব ছিল না। তাই আল্লাহ তাঁর নবী মুহাম্মাদ ﷺ-কে পাঠালেন রহমত ও হেদায়াত হিসেবে, যা দিয়ে তিনি তাদের পথ দেখাবেন। ইবন যায়দ যোগ করেন, তাদের উম্মিয়্যীন বলা হতো কারণ তাদের উপর কোনো কিতাব নাযিল হয়নি।"
+          },
+          {
+            "en": "Al-Qurtubi gathers wider glosses. Ibn 'Abbas (RA) says the ummiyyun are all the Arabs, those who wrote and those who did not, because they were not a people of a Book. Others say they are those who do not write, as Quraysh were. Mansur reports from Ibrahim that the ummi is someone who reads but does not write. Al-Baghawi has the Arabs as a nation that neither wrote nor read, and Ma'arif al-Qur'an says the title came from their not reading and writing.",
+            "bn": "কুরতুবী আরও কিছু ব্যাখ্যা একসঙ্গে আনেন। ইবন আব্বাস (রাঃ) বলেন, উম্মিয়্যূন মানে সব আরব, যারা লিখত তারাও, যারা লিখত না তারাও, কারণ তারা কিতাবওয়ালা জাতি ছিল না। আরেক মত: উম্মিয়্যূন তারা, যারা লেখে না, যেমন ছিল কুরাইশ। মানসূর ইবরাহীম থেকে বর্ণনা করেন, উম্মী সেই ব্যক্তি যে পড়তে পারে কিন্তু লিখতে পারে না। বাগাভীর কাছে আরবরা এমন জাতি যারা লিখতও না, পড়তও না। মাআরিফুল কুরআন বলে, লিখতে-পড়তে না জানার কারণেই আরবরা এই নামে পরিচিত ছিল।"
+          },
+          {
+            "en": "As-Sa'di widens the circle: the ummiyyin are those who had no Book and no trace of a message, among the Arabs and others, who were not of the People of the Book. The Muyassar joins both ideas: the Arabs who did not read, with no Book and no trace of a message among them. So the glosses pull along two lines. One reads the word as lack of reading and writing; the other, which Ibn 'Abbas (RA) and Ibn Zayd make explicit, as lack of a revealed scripture. The commentators leave both standing, and so does this article.",
+            "bn": "সা'দী বৃত্তটা আরও বড় করে আঁকেন। তাঁর মতে উম্মিয়্যীন তারা, যাদের কাছে কোনো কিতাব ছিল না, কোনো রিসালাতের চিহ্নও ছিল না, আরব হোক বা অন্য কেউ, যারা আহলে কিতাব নয়। মুয়াসসার দুটো ভাবনাই মিলিয়ে বলে: যে আরবরা পড়ত না, যাদের কাছে কিতাব ছিল না, রিসালাতের কোনো চিহ্নও ছিল না। ফলে ব্যাখ্যাগুলো দুই দিকে টানে। একটি শব্দটিকে পড়েছে লেখাপড়া না জানা অর্থে। অন্যটি, যা ইবন আব্বাস (রাঃ) ও ইবন যায়দ স্পষ্ট করে বলেন, নাযিল হওয়া কিতাব না থাকা অর্থে। তাফসীরকারেরা দুটোই রেখে দিয়েছেন, এ লেখাও তা-ই রাখছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Drawn From Their Own Ranks",
+          "bn": "তাদেরই সারি থেকে তোলা"
+        },
+        "p": [
+          {
+            "en": "Rasulan minhum: a Messenger from among them. Ibn Zayd, in at-Tabari, says from them means from the unlettered, because Muhammad ﷺ was himself unlettered and arose from among the Arabs. Al-Qurtubi says the same: he did not read from a Book and was not taught. He also notes that there was no clan of the Arabs in which the Messenger ﷺ did not have kinship, for they were among his forebears. The man sent to them belonged to them by birth as well as by condition.",
+            "bn": "রাসূলাম মিনহুম: তাদেরই মধ্য থেকে একজন রাসূল। তাবারীর তাফসীরে ইবন যায়দ বলেন, মিনহুম মানে উম্মিয়্যীনের মধ্য থেকে, কারণ মুহাম্মাদ ﷺ নিজেও ছিলেন উম্মী, আর তাঁর আবির্ভাব আরবদের মধ্য থেকে। কুরতুবীও একই কথা বলেন: তিনি কোনো কিতাব থেকে পড়েননি, কারও কাছে শেখেননি। কুরতুবী আরও জানান, আরবদের এমন কোনো গোত্র ছিল না যাদের সঙ্গে রাসূল ﷺ-এর আত্মীয়তা নেই, কারণ তারা তাঁর পূর্বপুরুষদের মধ্যে ছিল। যাঁকে তাদের কাছে পাঠানো হলো, তিনি জন্মেও তাদের লোক, অবস্থাতেও তাদের মতো।"
+          },
+          {
+            "en": "Two commentators say what that closeness was for. Al-Baghawi: his lineage was their lineage and his tongue their tongue, so that the proof against them would be all the more effective. As-Sa'di: they knew his lineage, his fine qualities and his truthfulness. He was no stranger whose past they could not check. Whatever they chose to do with his message, they could not say they had never known the man who brought it.",
+            "bn": "এই ঘনিষ্ঠতা কী কাজে লাগল, দুজন তাফসীরকার তা বলেন। বাগাভী বলেন, তাঁর বংশ ছিল তাদেরই বংশ, তাঁর ভাষা তাদেরই ভাষা, যাতে তাদের বিরুদ্ধে প্রমাণ আরও জোরালো হয়। সা'দী বলেন, তারা তাঁর বংশ চিনত, তাঁর সুন্দর গুণাবলি আর সততা জানত। তিনি এমন অচেনা কেউ নন, যাঁর অতীত যাচাই করা যায় না। তাঁর বার্তা নিয়ে তারা যা-ই করুক, বলতে পারত না যে বার্তাবাহককে তারা চিনত না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why an Unlettered Messenger",
+          "bn": "নিরক্ষর রাসূল কেন অনুগ্রহ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi brings a question from al-Mawardi: if it is asked what favour there is in sending an unlettered prophet, there are three answers. First, it matched the glad tidings that earlier prophets had given in advance. Second, his condition resembled theirs, which made him closer to them and easier for them to accept. Third, it removed any suspicion that he had taught what he called to from books he had read or wisdom he had recited. Al-Qurtubi then adds in his own voice: all of this is proof of his miracle and of the truth of his prophethood.",
+            "bn": "কুরতুবী মাওয়ারদীর একটি প্রশ্ন আনেন: কেউ যদি জিজ্ঞেস করে, একজন নিরক্ষর নবী পাঠানোয় অনুগ্রহটা কোথায়? এর উত্তর তিনটি। এক, এতে আগের নবীদের দেওয়া সুসংবাদ মিলে যায়। দুই, তাঁর অবস্থা ছিল তাদের অবস্থার মতো, ফলে তিনি তাদের আরও কাছের হন, মেনে নেওয়া সহজ হয়। তিন, এতে সন্দেহের পথ বন্ধ হয় যে তিনি যা প্রচার করছেন তা নিজের পড়া কোনো বই বা আওড়ানো কোনো জ্ঞান থেকে শিখিয়েছেন। এরপর কুরতুবী নিজের কথা জুড়ে দেন: এ সবই তাঁর মুজিযা আর নবুওয়াতের সত্যতার প্রমাণ।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an takes the point further. The Arabs are mentioned here, it says, to show the great power of Allah. A Prophet's reforming work rests on knowledge and education, which no unlettered person could teach and no unlettered nation could learn. Yet once that work began, scholars and sages arose among the unlettered, and the world came to recognise their learning. On this reading the favour is measured by the distance travelled, from a people who did not write to a people who taught.",
+            "bn": "মাআরিফুল কুরআন কথাটাকে আরও এগিয়ে নেয়। তার মতে এখানে আরবদের উল্লেখ আল্লাহর মহাশক্তি দেখানোর জন্য। নবীর সংস্কারের কাজের ভিত্তি জ্ঞান আর শিক্ষা। কোনো নিরক্ষর মানুষ তা শেখাতে পারে না, কোনো নিরক্ষর জাতিও তা শিখতে পারে না। অথচ সে কাজ শুরু হতেই নিরক্ষরদের মধ্য থেকে আলেম আর জ্ঞানী মানুষ জন্ম নিলেন, আর দুনিয়া তাঁদের জ্ঞান স্বীকার করল। এই পাঠে অনুগ্রহের মাপ হলো পথের দূরত্ব: যে জাতি লিখত না, সে জাতি হয়ে উঠল শিক্ষক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Named Here, Sent to All",
+          "bn": "এখানে নাম, পাঠানো সবার কাছে"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir also takes the ummiyyin as the Arabs, citing 3:20, which sets those given the Book beside the unlettered. He then guards against a misreading. Naming the unlettered here does not exclude anyone else; the favour to them is simply stronger and more emphatic, as 43:44 calls the Qur'an a reminder for the Prophet's people while it reminds others too. Such verses, he says, do not contradict 7:158, I am the Messenger of Allah to you all, or 6:19 and 11:17, which show his mission reaching everyone.",
+            "bn": "ইবন কাসীরও উম্মিয়্যীন বলতে আরবদের বোঝেন, প্রমাণ হিসেবে আনেন ৩:২০, যেখানে কিতাবপ্রাপ্তদের পাশে উম্মিয়্যীনের কথা আছে। তারপর একটা ভুল পাঠ থেকে সাবধান করেন। এখানে নিরক্ষরদের নাম নেওয়া মানে অন্যদের বাদ দেওয়া নয়। শুধু তাদের প্রতি অনুগ্রহটা বেশি গভীর, বেশি জোরালো। যেমন ৪৩:৪৪ কুরআনকে নবীর কওমের জন্য উপদেশ বলে, অথচ অন্যরাও তা থেকে উপদেশ নেয়। তাঁর মতে এসব আয়াত ৭:১৫৮-এর বিরোধী নয়, যেখানে আছে, আমি তোমাদের সবার কাছে আল্লাহর রাসূল। ৬:১৯ ও ১১:১৭-এরও বিরোধী নয়, যেগুলো দেখায় তাঁর রিসালাত সবার জন্য।"
+          },
+          {
+            "en": "The Muyassar writes the same breadth into its paraphrase: a Messenger from among the Arabs, sent to all people, and sent as well to others who have not yet come, from the Arabs and from others. That second group is the subject of 62:3, and the report Ibn Kathir brings about Salman al-Farisi belongs to that verse, so it is only pointed to here. None of the commentaries fetched for this verse attaches a hadith to 62:2 itself. The point stands on the verse itself: a favour addressed first to one people, closed to no one.",
+            "bn": "মুয়াসসার তার সরল ব্যাখ্যাতেই এই প্রশস্ততা রাখে: আরবদের মধ্য থেকে একজন রাসূল, যাঁকে পাঠানো হয়েছে সব মানুষের কাছে। তাঁকে পাঠানো হয়েছে আরও এমন লোকদের কাছেও, যারা এখনো আসেনি, আরব থেকেও, অন্যদের থেকেও। এই দ্বিতীয় দলের কথা ৬২:৩ আয়াতে। সালমান ফারসী (রাঃ) সম্পর্কে ইবন কাসীর যে বর্ণনা আনেন, তা সেই আয়াতের, তাই এখানে শুধু ইশারা রইল। এ আয়াতের জন্য সংগ্রহ করা তাফসীরগুলোর কোনোটিই ৬২:২-এর সঙ্গে সরাসরি কোনো হাদীস যুক্ত করেনি। আয়াতের নিজের ভাষাই যথেষ্ট: অনুগ্রহটা প্রথমে এক জাতির উদ্দেশে, কিন্তু আর কারও জন্য বন্ধ নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Recited to Them, Then Cleansed",
+          "bn": "পাঠ করে শোনানো, তারপর শুদ্ধি"
+        },
+        "p": [
+          {
+            "en": "Yatlu 'alayhim ayatihi: he recites His verses to them. At-Tabari: he reads to these unlettered people the verses of Allah that He sent down to him; al-Qurtubi simply says, the Qur'an. Ma'arif al-Qur'an notes that tilawa at root means to follow, but in Qur'anic usage means reciting the divine words. As-Sa'di describes the verses recited as decisive, the kind that make faith and certainty binding on whoever hears them.",
+            "bn": "ইয়াতলূ আলাইহিম আয়াতিহী: তিনি তাদের কাছে তাঁর আয়াত পাঠ করেন। তাবারী বলেন, আল্লাহ তাঁর উপর যে আয়াত নাযিল করেছেন, সেগুলো তিনি এই নিরক্ষর লোকদের পড়ে শোনান। কুরতুবী সংক্ষেপে বলেন: অর্থাৎ কুরআন। মাআরিফুল কুরআন জানায়, তিলাওয়াত শব্দের মূল অর্থ অনুসরণ করা, আর কুরআনের পরিভাষায় আল্লাহর কালাম পাঠ করা। সা'দী বলেন, পাঠ করা আয়াতগুলো অকাট্য, যা শ্রোতার উপর ঈমান আর ইয়াকীন অপরিহার্য করে দেয়।"
+          },
+          {
+            "en": "Wa-yuzakkihim: and he purifies them. Al-Qurtubi lays out the range. Ibn 'Abbas (RA): he makes their hearts pure through faith. Ibn Jurayj and Muqatil: he cleanses them of the filth of disbelief and of sins. As-Suddi takes the word another way altogether: he takes the zakat of their wealth. At-Tabari keeps to one line, that he cleanses them of the filth of disbelief. The Muyassar names two things removed, corrupt beliefs and bad character. None of the commentators here settles between these readings.",
+            "bn": "ওয়া ইউযাক্কীহিম: আর তিনি তাদের পবিত্র করেন। কুরতুবী মতগুলো সাজিয়ে দেন। ইবন আব্বাস (রাঃ) বলেন, ঈমানের মাধ্যমে তিনি তাদের অন্তর পবিত্র করেন। ইবন জুরাইজ ও মুকাতিল বলেন, কুফর আর গুনাহের ময়লা থেকে তাদের পরিষ্কার করেন। সুদ্দী শব্দটিকে একেবারে অন্যভাবে নেন: তিনি তাদের সম্পদের যাকাত গ্রহণ করেন। তাবারী একটি কথাতেই থাকেন: কুফরের ময়লা থেকে পরিষ্কার করা। মুয়াসসার দুটি জিনিস সরানোর কথা বলে, ভ্রান্ত আকীদা আর মন্দ চরিত্র। এখানকার তাফসীরকারেরা এ পাঠগুলোর কোনোটিকে চূড়ান্ত করে দেননি।"
+          },
+          {
+            "en": "As-Sa'di turns purifying into a method: the Messenger urges them toward virtuous character, explains it to them in detail, and restrains them from base character. Ma'arif al-Qur'an observes that tazkiya is often used for inner cleanness alone, freedom from disbelief, from associating partners with Allah and from moral stains, but sometimes for outer and inner together. It thinks the general sense is probably meant here, covering body and dress as well as belief, action and conduct. On every reading, the Messenger's work did not stop at being heard; it reached into how people lived.",
+            "bn": "সা'দী পবিত্র করাকে একটা পদ্ধতি হিসেবে দেখান। রাসূল তাদের উত্তম চরিত্রের দিকে উৎসাহ দেন, বিস্তারিত বুঝিয়ে দেন, আর নিকৃষ্ট চরিত্র থেকে ফিরিয়ে রাখেন। মাআরিফুল কুরআন বলে, তাযকিয়া শব্দটা প্রায়ই শুধু ভেতরের পবিত্রতার জন্য আসে, অর্থাৎ কুফর, শিরক আর নৈতিক কলুষ থেকে মুক্তি। তবে কখনো বাইরের ও ভেতরের দুটোই বোঝায়। তার ধারণা, এখানে সম্ভবত সাধারণ অর্থটাই উদ্দেশ্য: শরীর আর পোশাক যেমন, তেমনি আকীদা, আমল আর আচরণও। যে পাঠই নিন, রাসূলের কাজ শুধু শোনানো পর্যন্ত থামেনি। তা পৌঁছেছে মানুষের জীবনযাপনের ভেতরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Book, Wisdom and the Pen",
+          "bn": "কিতাব, হিকমত আর কলম"
+        },
+        "p": [
+          {
+            "en": "Wa-yu'allimuhumu l-kitaba wal-hikma: and he teaches them the Book and wisdom. At-Tabari: he teaches them Allah's Book, with the commands, prohibitions and laws of His religion that it holds, and by wisdom is meant the sunan. Qatada, in his chain, says the same: the Sunna. Al-Qurtubi gives the Book as the Qur'an and wisdom as the Sunna, on al-Hasan's word, then records Malik ibn Anas: wisdom is understanding of the religion. As-Sa'di has knowledge of the Qur'an and knowledge of the Sunna, which together hold the knowledge of the first and the last.",
+            "bn": "ওয়া ইউআল্লিমুহুমুল কিতাবা ওয়াল হিকমাহ: আর তিনি তাদের কিতাব ও হিকমত শেখান। তাবারী বলেন, তিনি তাদের আল্লাহর কিতাব শেখান, তাতে আল্লাহর যে আদেশ-নিষেধ আর দ্বীনের যে বিধান আছে সব সহ। আর হিকমত মানে সুনান। কাতাদাও তাঁর সূত্রে একই কথা বলেন: সুন্নাহ। কুরতুবী কিতাব বলতে কুরআন, আর হাসানের কথা অনুযায়ী হিকমত বলতে সুন্নাহ বোঝান। এরপর উল্লেখ করেন মালিক ইবন আনাসের মত: হিকমত হলো দ্বীনের গভীর বুঝ। সা'দীর কাছে এ হলো কুরআনের জ্ঞান আর সুন্নাহর জ্ঞান, যার ভেতরে আছে আগের ও পরের সবার জ্ঞান।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an explains why so many read wisdom as the Sunna: al-hikma covers all the teaching and guidance that came from the Messenger ﷺ, whether in words or in practice. Al-Qurtubi also records a quite different reading of the Book from Ibn 'Abbas (RA): al-kitab here is writing with the pen, because writing spread among the Arabs with the Shari'a, once they were commanded to record it in writing. On that reading, an unlettered people were taught to write. It stands beside the reading of the Book as the Qur'an.",
+            "bn": "অনেকে কেন হিকমতকে সুন্নাহ বলেছেন, মাআরিফুল কুরআন তা ব্যাখ্যা করে: রাসূল ﷺ থেকে মুখের কথায় বা কাজের মাধ্যমে যত শিক্ষা আর নির্দেশনা এসেছে, হিকমত সবই ধারণ করে। কুরতুবী আবার ইবন আব্বাস (রাঃ) থেকে কিতাব শব্দের একেবারে ভিন্ন এক পাঠ আনেন। এখানে আল-কিতাব মানে কলম দিয়ে লেখা। কারণ শরীয়াহর সঙ্গে সঙ্গে আরবদের মধ্যে লেখা ছড়িয়ে পড়ে, যখন তাদের তা লিখে সংরক্ষণ করার আদেশ দেওয়া হয়। এই পাঠে নিরক্ষর এক জাতিকে লিখতে শেখানো হয়েছিল। এ মত দাঁড়িয়ে আছে কিতাব মানে কুরআন, সেই মতের পাশে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an also asks about the order. One would expect recitation, then teaching of meaning, then purifying as the fruit; yet in most places the Qur'an sets purifying between reciting and teaching. It relays Ruh al-Ma'ani: kept in the natural order, the three might blend like substances in a compound and lose their separate identity, so the change keeps each blessing distinct. The prayer of Ibrahim (AS) in 2:129 does put purifying last, and Ibn Kathir calls 62:2 the answer to that prayer for a Messenger from among them. The prayer itself is treated at 61:6.",
+            "bn": "মাআরিফুল কুরআন ক্রম নিয়েও প্রশ্ন তোলে। স্বাভাবিকভাবে আশা করা যায় আগে তিলাওয়াত, তারপর অর্থ শেখানো, তারপর ফল হিসেবে পবিত্র করা। অথচ কুরআন বেশিরভাগ জায়গায় তিলাওয়াত আর শিক্ষার মাঝখানে পবিত্র করার কথা বসিয়েছে। মাআরিফ এখানে রূহুল মাআনীর ব্যাখ্যা আনে। স্বাভাবিক ক্রম রাখলে তিনটি মিশে গিয়ে এক হয়ে যেত, যেমন ওষুধের মিশ্রণে উপাদানগুলো আলাদা পরিচয় হারায়। ক্রম বদলে প্রতিটি নেয়ামতকে আলাদা করে চেনার মতো রাখা হয়েছে। ইবরাহীম (আঃ)-এর নিজের দোয়ায়, ২:১২৯ আয়াতে, পবিত্র করার কথা আছে সবার শেষে। ইবন কাসীর বলেন, ৬২:২ সেই দোয়ারই জবাব, তাদের মধ্য থেকে একজন রাসূলের জন্য। দোয়াটির আলোচনা আছে ৬১:৬-এর লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Error Named Last",
+          "bn": "ভুলের কথা সবার শেষে"
+        },
+        "p": [
+          {
+            "en": "Wa-in kanu min qablu la-fi dalalin mubin: and before this they had been in clear error. At-Tabari: before Allah sent them a Messenger from among them, they had swerved from the straight path and taken a way without guidance, an error clear to anyone who reflects on it. Al-Qurtubi: before he was sent, they had gone away from the truth. Al-Baghawi names the error: they worshipped idols. Ibn Kathir explains it as a decline: the Arabs had once held to the religion of Ibrahim (AS), then changed it, taking associating partners for tawhid and doubt for certainty.",
+            "bn": "ওয়া ইন কানূ মিন কাবলু লাফী দালালিম মুবীন: অথচ এর আগে তারা ছিল স্পষ্ট গোমরাহিতে। তাবারী বলেন, আল্লাহ তাদের মধ্য থেকে রাসূল পাঠানোর আগে তারা সঠিক পথ থেকে সরে গিয়েছিল, হেদায়াত ছাড়াই এক পথ ধরেছিল। আর সে গোমরাহি এমন যে কেউ ভেবে দেখলেই স্পষ্ট বোঝে। কুরতুবী বলেন, তাঁকে পাঠানোর আগে তারা সত্য থেকে দূরে সরে গিয়েছিল। বাগাভী গোমরাহিটার নাম বলেন: তারা মূর্তিপূজা করত। ইবন কাসীর একে দেখেন অধঃপতন হিসেবে। আরবরা একসময় ইবরাহীম (আঃ)-এর দ্বীন মেনে চলত, পরে তা বদলে ফেলে, তাওহীদের জায়গায় শিরক আর ইয়াকীনের জায়গায় সন্দেহ গ্রহণ করে।"
+          },
+          {
+            "en": "Ibn Kathir adds that the people of the two earlier Books had likewise altered theirs, and that the Prophet ﷺ was sent after a long gap between messengers, when the paths had been effaced and the need was at its height. He also has a line on how Allah regarded the people of the earth then, with no source given in this passage; it is only mentioned here. As-Sa'di paints the state before in strong colours: worship of trees, idols and stones, and the manners of beasts of prey, the strong devouring the weak.",
+            "bn": "ইবন কাসীর আরও বলেন, আগের দুই কিতাবের অনুসারীরাও তাদের কিতাব বদলে ফেলেছিল। নবী ﷺ-কে পাঠানো হয় রাসূলদের দীর্ঘ বিরতির পরে, যখন পথের চিহ্ন মুছে গিয়েছিল আর প্রয়োজন চরমে পৌঁছেছিল। সে সময় পৃথিবীবাসীকে আল্লাহ কীভাবে দেখেছিলেন, সে বিষয়ে তাঁর একটি বাক্যও আছে। এই অংশে তিনি এর কোনো সূত্র দেননি, তাই এখানে শুধু উল্লেখটুকুই রইল। সা'দী আগের অবস্থার ছবি আঁকেন কড়া রঙে: গাছ, মূর্তি আর পাথরের পূজা, হিংস্র পশুর মতো স্বভাব, সবল দুর্বলকে খেয়ে ফেলে।"
+          },
+          {
+            "en": "As-Sa'di then shows the other side: after this teaching and purifying they became the most learned of people, leaders in knowledge and religion, finest in character, guided and guiding others. These pictures are the commentators' accounts of one people before one message. The verse describes that state to show the size of a favour; it licenses no contempt for any living person or community, not for Arabs, not for those who cannot read, not for anyone who has yet to meet guidance. It names the error only after the cure, and that order is offered to every reader.",
+            "bn": "এরপর সা'দী দেখান অপর দিকটা। এই শিক্ষা আর পরিশুদ্ধির পর তারাই হয়ে উঠল মানুষের মধ্যে সবচেয়ে জ্ঞানী, ইলম আর দ্বীনের ইমাম, চরিত্রে সবচেয়ে পূর্ণ। নিজেরা হেদায়াত পেল, অন্যদেরও পথ দেখাল। এসব ছবি তাফসীরকারদের বর্ণনা, একটি বার্তার আগে একটি জাতির অবস্থা নিয়ে। আয়াতটি সেই অবস্থা তুলে ধরে অনুগ্রহের মাপ বোঝাতে। এতে কোনো জীবিত মানুষ বা সম্প্রদায়কে তুচ্ছ করার অনুমতি নেই। আরবদের নয়, যারা পড়তে জানে না তাদের নয়, যার কাছে এখনো হেদায়াত পৌঁছেনি তাকেও নয়। আয়াত ভুলের নাম নেয় চিকিৎসার পরে, আর এই ক্রম প্রত্যেক পাঠকের জন্যই খোলা।"
+          }
+        ]
+      }
+    ]
+  },
   "62:5": {
     "sections": [
       {

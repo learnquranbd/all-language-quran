@@ -55883,6 +55883,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah swears by the setting stars to affirm His Book; let what sets remind you of the One who never does, and read the Qur'an with the weight of that oath.",
     "lessonBn": "আল্লাহ অস্তগামী তারাদের শপথ করে তাঁর কিতাবের সত্যতা ঘোষণা করেছেন। যা ডুবে যায় তা দেখে তাঁকে মনে করুন যিনি কখনো ডোবেন না, আর সেই শপথের ওজন মনে রেখে কুরআন পড়ুন।"
+  },
+  "62:2": {
+    "reflectionEn": "Before it names a single task, the verse names the Sender: it is He who sent. Then it names the people, unlettered, with no Book of their own, and a Messenger taken from among them, a man whose family and honesty they already knew. Four gifts follow. He recites His verses to them, he purifies them, he teaches them the Book, and he teaches them wisdom. Only after all that does the verse look back: they had been in clear error before. The past comes last, after the remedy, and not first as a charge. I can read my own story in that order. Whatever I was before guidance reached me, the question now is whether the recitation, the cleansing and the teaching are still at work in me.",
+    "reflectionBn": "কোনো দায়িত্বের কথা বলার আগে আয়াতটি প্রেরণকারীর নাম নেয়: তিনিই পাঠিয়েছেন। তারপর মানুষগুলোর কথা। তারা নিরক্ষর, নিজেদের কোনো কিতাব নেই। আর রাসূল এসেছেন তাদেরই মধ্য থেকে, যাঁর বংশ আর সততা তারা আগে থেকেই জানত। এরপর চারটি দান। তিনি তাদের কাছে আল্লাহর আয়াত পাঠ করেন, তাদের পবিত্র করেন, কিতাব শেখান, হিকমত শেখান। সব বলা শেষ হলে তবেই আয়াত পেছনে তাকায়: এর আগে তারা ছিল স্পষ্ট গোমরাহিতে। অতীতের কথা এল সবার শেষে, চিকিৎসার পরে, অভিযোগ হয়ে শুরুতে নয়। নিজের জীবনটাও আমি এভাবে পড়তে পারি। হেদায়াত পৌঁছানোর আগে আমি যা-ই থাকি না কেন, আসল প্রশ্ন এখন: সেই তিলাওয়াত, সেই পরিশুদ্ধি আর সেই শিক্ষা কি আমার ভেতরে এখনো কাজ করে চলেছে?",
+    "pointsEn": [
+      "When I hear the Qur'an recited, does it reach my heart and change something, or does it only pass over my ears?",
+      "Which trait of character do I most need to be cleansed of, and have I taken one real step away from it this month?",
+      "Do I treat the Sunna as wisdom to be learned and lived, or only as a list of rulings to look up when a question comes?",
+      "When I remember what I was before, does it make me grateful for what changed, or proud as if I had changed it myself?",
+      "Do I look down on anyone because they cannot read or lack formal learning, when this verse names such people as the first to receive this favour?"
+    ],
+    "pointsBn": [
+      "কুরআন তিলাওয়াত শুনলে তা কি আমার অন্তরে পৌঁছে কিছু বদলায়, নাকি শুধু কানের উপর দিয়ে চলে যায়?",
+      "আমার স্বভাবের কোন দিকটা থেকে সবচেয়ে বেশি পরিশুদ্ধ হওয়া দরকার? এ মাসে সেখান থেকে কি সত্যিকারের একটা পা সরিয়েছি?",
+      "সুন্নাহকে কি আমি এমন হিকমত মনে করি যা শিখতে হয় আর জীবনে ধরতে হয়? নাকি শুধু মাসআলার তালিকা, প্রশ্ন উঠলে খুলে দেখার জন্য?",
+      "আগে আমি কেমন ছিলাম, সে কথা মনে পড়লে কি যা বদলেছে তার জন্য শোকর আসে? নাকি অহংকার, যেন নিজেই নিজেকে বদলেছি?",
+      "কেউ পড়তে জানে না বা প্রাতিষ্ঠানিক শিক্ষা নেই বলে কি তাকে ছোট চোখে দেখি? অথচ এ আয়াত এমন মানুষদেরই এই অনুগ্রহের প্রথম প্রাপক বলে উল্লেখ করেছে।"
+    ],
+    "lessonEn": "Count the Messenger's recitation, purifying and teaching as Allah's favour to you, and let them keep working on you rather than looking back on your past with pride or despair.",
+    "lessonBn": "রাসূলের তিলাওয়াত, পরিশুদ্ধি আর শিক্ষাকে নিজের প্রতি আল্লাহর অনুগ্রহ বলে গণ্য করুন। অতীতের দিকে অহংকার বা হতাশা নিয়ে না তাকিয়ে এগুলোকে আপনার ভেতরে কাজ করে যেতে দিন।"
   }
 };
 
