@@ -303,6 +303,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "75:5": {
+    "sections": [
+      {
+        "h": {
+          "en": "Past the Bones to the Wish",
+          "bn": "হাড়ের প্রশ্ন পেরিয়ে আসল চাওয়া"
+        },
+        "p": [
+          {
+            "en": "Bal yuridu al-insanu li-yafjura amamahu: rather, man wants to go on in wickedness ahead of him. Five Arabic words, and the first of them, bal, turns the passage. In 75:3 man supposes that his bones will not be gathered; in 75:4 the answer comes that Allah is able to set right even his fingertips. Now bal leaves that exchange behind and names something else. The doubt was spoken aloud. What this verse brings to the surface is a want, and the want belongs to the same al-insan who doubted.",
+            "bn": "বাল ইউরীদুল ইনসানু লিইয়াফজুরা আমামাহ: বরং মানুষ চায় তার সামনে পাপাচারে এগিয়ে যেতে। আরবিতে পাঁচটি শব্দ, আর প্রথম শব্দ বাল আলোচনার মোড় ঘুরিয়ে দেয়। ৭৫:৩ আয়াতে মানুষ ভাবে, তার হাড়গুলো আর জড়ো করা হবে না। ৭৫:৪ আয়াতে জবাব আসে, আল্লাহ তার আঙুলের ডগা পর্যন্ত ঠিকঠাক বানিয়ে দিতে সক্ষম। এবার বাল সেই প্রশ্নোত্তর পেছনে ফেলে অন্য একটা জিনিসের নাম নেয়। সন্দেহটা মুখে উচ্চারিত হয়েছিল। এ আয়াত তুলে আনে ভেতরের একটা চাওয়া, আর সেই চাওয়া একই ইনসানের, যে সন্দেহ করেছিল।"
+          },
+          {
+            "en": "At-Tabari opens his comment on exactly this turn: the son of Adam is not ignorant that his Lord is able to gather his bones, he writes, but he wants to go on ahead in disobedience. Al-Baghawi begins with almost the same sentence. Read this way, the verse does not argue the case for the Rising again, since 75:4 has already answered it. It moves from the evidence to the person weighing the evidence, and asks what he would like the answer to be. That shift, from what a person knows to what a person wants, is the whole weight of the verse.",
+            "bn": "তাবারী তাঁর আলোচনা শুরু করেন ঠিক এই মোড় থেকে। আদমসন্তান অজ্ঞ নয় যে তার রব তার হাড় জড়ো করতে সক্ষম, তিনি লেখেন, বরং সে চায় নাফরমানিতে সামনে এগিয়ে যেতে। বাগাভীও প্রায় একই বাক্য দিয়ে শুরু করেন। এভাবে পড়লে আয়াতটি পুনরুত্থানের পক্ষে নতুন করে যুক্তি দিচ্ছে না, কারণ ৭৫:৪ আয়াত সে জবাব আগেই দিয়ে দিয়েছে। আয়াতটি প্রমাণ থেকে সরে আসে সেই মানুষের দিকে, যে প্রমাণ যাচাই করছে। তারপর জানতে চায়, জবাবটা কী হলে তার ভালো লাগত। মানুষ কী জানে, সেখান থেকে মানুষ কী চায়, সেখানে সরে আসাই এ আয়াতের মূল ভার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not for Want of Evidence",
+          "bn": "প্রমাণের ঘাটতি নয়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di states the diagnosis most directly. The man's denial of Allah's power, he writes, is not a shortfall in the evidence that points to it. It comes about because his aim and his wish are to belie what lies ahead of him, the raising. The commentary on 75:4 touched this and left it for here. On this reading the question about the bones in 75:3 was never simply a question. It was a position, and what the verse exposes is the purpose that the position serves.",
+            "bn": "রোগটা সবচেয়ে সোজাসুজি ধরিয়ে দেন সা'দী। আল্লাহর কুদরতকে মানুষটি যে অস্বীকার করে, তিনি লেখেন, তার কারণ এ নয় যে কুদরতের পক্ষের প্রমাণে কোনো কমতি আছে। কারণ হলো, তার উদ্দেশ্য আর ইচ্ছাই হলো সামনে যা আছে, অর্থাৎ পুনরুত্থান, তাকে মিথ্যা বলা। ৭৫:৪ আয়াতের আলোচনায় কথাটা ছুঁয়ে যাওয়া হয়েছিল, পুরোটা রাখা হয়েছিল এখানের জন্য। এভাবে পড়লে ৭৫:৩ আয়াতে হাড় নিয়ে প্রশ্নটা নিছক প্রশ্ন ছিল না। ওটা ছিল আগে থেকে নেওয়া এক অবস্থান। আয়াতটি খুলে দেখায়, সেই অবস্থান কোন উদ্দেশ্য পূরণ করে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, reading 75:5 and 75:6 together, says that amam signifies ahead, or the future. The unbeliever, or the unmindful man, does not ponder the signs of Allah's power in a way that would make him regret his denial in the past and make amends for the future; he wishes to persist in denial, polytheism and sins even in what is to come. Al-Qurtubi has a short phrase for the same movement: such a man is not content with the denial he is already in, but goes on sinning towards what lies before him.",
+            "bn": "মাআরিফুল কুরআন ৭৫:৫ ও ৭৫:৬ একসঙ্গে পড়ে বলে, আমাম মানে সামনে, অর্থাৎ ভবিষ্যৎ। কাফির, কিংবা গাফেল মানুষ, আল্লাহর কুদরতের নিদর্শন নিয়ে এমনভাবে ভাবে না যাতে অতীতের অস্বীকারের জন্য অনুতপ্ত হয় আর ভবিষ্যতে শুধরে নেয়। সে বরং চায় সামনের দিনগুলোতেও অস্বীকার, শিরক আর গুনাহয় লেগে থাকতে। কুরতুবীর কাছে একই কথার একটা ছোট রূপ আছে। এমন মানুষ যে অস্বীকারে আছে তাতেই সন্তুষ্ট থাকে না, সামনে যা আছে তার দিকেও গুনাহ করতে করতে এগোয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Onward, Riding His Own Head",
+          "bn": "নিজের মাথার পিঠে সওয়ার"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's own gloss, given before he quotes anyone, joins two ideas. Man wants to go ahead, pressing on in acts of disobedience to Allah, with nothing turning him back from them; he never repents of them, and he keeps putting repentance off. Then he says the people of interpretation said much the same, and lists them. Through Sa'id ibn Jubayr, Ibn 'Abbas gives the shortest form: yamdi qudumā, he goes straight on ahead. As-Suddi's whole comment is the single word qudumā, onward.",
+            "bn": "কারও কথা উদ্ধৃত করার আগে তাবারী নিজে যে ব্যাখ্যা দেন, তাতে দুটি ভাব একসঙ্গে আছে। মানুষ চায় আল্লাহর নাফরমানিতে সামনে এগিয়ে যেতে, কোনো কিছুই তাকে সেখান থেকে ফেরায় না। সে কখনো তওবা করে না, তওবাকে কেবল পিছিয়েই রাখে। তারপর তিনি বলেন, তাফসীরের আলেমরাও প্রায় একই কথা বলেছেন, আর তাঁদের নাম আনেন। সাঈদ ইবন জুবাইরের সূত্রে ইবন আব্বাস (রাঃ) দেন সবচেয়ে ছোট রূপটি: ইয়ামদী কুদুমা, সে সোজা সামনে চলে যায়। সুদ্দীর পুরো মন্তব্য একটিমাত্র শব্দ: কুদুমা, সামনের দিকে।"
+          },
+          {
+            "en": "Mujahid adds a picture: he goes on ahead of himself rakiban ra'sahu, riding his own head. The abridged English Ibn Kathir renders the phrase as proceeding ahead following his own whims. 'Ikrima, in at-Tabari, says: onward, never pulling away from wickedness. Al-Baghawi gathers Mujahid, al-Hasan, 'Ikrima and as-Suddi on this reading and sums it up in his own words: he presses on in acts of disobedience to Allah for as long as he lives, riding his own head, never desisting and never repenting.",
+            "bn": "মুজাহিদ একটা ছবি যোগ করেন: সে সামনে এগোয় রাকিবান রা'সাহু, নিজের মাথার পিঠে সওয়ার হয়ে। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ কথাটার অর্থ করেছে, নিজের খেয়ালখুশির পেছনে সামনে এগিয়ে চলা। তাবারীর বর্ণনায় ইকরিমা বলেন: সামনের দিকে, পাপাচার থেকে কখনো সরে আসে না। বাগাভী এই ব্যাখ্যায় মুজাহিদ, হাসান, ইকরিমা ও সুদ্দীকে এক জায়গায় আনেন, আর নিজের ভাষায় সারকথা বলেন। যতদিন বাঁচে, সে নিজের মাথার পিঠে সওয়ার হয়ে আল্লাহর নাফরমানিতে এগিয়ে যায়। থামে না, তওবাও করে না।"
+          },
+          {
+            "en": "Al-Hasan al-Basri, quoted by at-Tabari through Qatada and also by Ibn Kathir, widens the lens to everyone: you will not meet a son of Adam but that his self is pulling him towards disobedience to Allah, onward and onward, except one whom Allah has protected. These are al-Hasan's own words, not a hadith. They turn the verse from a portrait of some stranger into a description of a pull that every reader knows from the inside, with an exception that is Allah's alone to grant.",
+            "bn": "তাবারী কাতাদার সূত্রে, আর ইবন কাসীরও, হাসান বসরীর একটি কথা আনেন যা সবাইকে এর আওতায় নিয়ে আসে। তিনি বলেন, যে আদমসন্তানের সঙ্গেই দেখা হোক, দেখা যাবে তার মন তাকে টানছে আল্লাহর নাফরমানির দিকে, এক পা এক পা করে সামনে, তবে আল্লাহ যাকে রক্ষা করেছেন সে ছাড়া। কথাটা হাসানের নিজের, কোনো হাদীস নয়। এ কথা আয়াতটিকে অচেনা কোনো লোকের ছবি থেকে সরিয়ে এমন এক টানের বর্ণনা বানিয়ে দেয়, যা প্রত্যেক পাঠক নিজের ভেতরে চেনেন। আর ব্যতিক্রমটা দেওয়ার মালিক কেবল আল্লাহ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "I Will Repent, Eventually",
+          "bn": "তওবা করব, পরে কোনো একদিন"
+        },
+        "p": [
+          {
+            "en": "A second reading puts the weight on delay. Sa'id ibn Jubayr, in a report at-Tabari carries through Abu Ishaq, explained li-yafjura amamahu in two words: sawfa atub, I will repent. Al-Baghawi gives the view fully under Sa'id's name: he goes ahead with the sin and holds back the repentance, saying I will repent, I will act, until death comes to him in the worst of his states and the worst of his deeds. Ibn 'Abbas, through the chain that at-Tabari traces and Ibn Kathir names as al-'Awfi's, calls it hope: man says, I will do it, then repent before the Day of Resurrection.",
+            "bn": "দ্বিতীয় ব্যাখ্যায় জোর পড়ে দেরির উপর। আবু ইসহাকের সূত্রে তাবারী যে বর্ণনা আনেন, তাতে সাঈদ ইবন জুবাইর লিইয়াফজুরা আমামাহ-র ব্যাখ্যা দেন দুই শব্দে: সাওফা আতূব, তওবা করব। বাগাভী সাঈদের নামে মতটি পুরো খুলে বলেন। সে গুনাহ এগিয়ে আনে আর তওবা পিছিয়ে রাখে। বলে, তওবা করব, আমল করব। এভাবে চলতে চলতে মৃত্যু এসে যায় তার সবচেয়ে খারাপ অবস্থায়, সবচেয়ে মন্দ আমলের মধ্যে। ইবন আব্বাস (রাঃ) থেকে যে সনদ তাবারী আনেন আর ইবন কাসীর যাকে আওফীর বর্ণনা বলে চিহ্নিত করেন, তাতে একে বলা হয়েছে আশা। মানুষ বলে, কাজটা করে নিই, তারপর ক্বিয়ামতের আগে তওবা করে নেব।"
+          },
+          {
+            "en": "The commentators draw the line between these first two readings in different places. Al-Qurtubi folds them together: Mujahid, al-Hasan, 'Ikrima, as-Suddi and Sa'id ibn Jubayr, he says, all describe a man who says I will repent, I will repent, until death reaches him in his worst state. Ibn Kathir reports from 'Ikrima, Sa'id ibn Jubayr, ad-Dahhak, as-Suddi and more than one of the early generations that this is the one who hurries his sins and defers his repentance. Pressing on and putting off turn out to be one habit seen from two sides.",
+            "bn": "প্রথম দুই ব্যাখ্যার মাঝের সীমারেখা তাফসীরকারেরা টানেন ভিন্ন ভিন্ন জায়গায়। কুরতুবী দুটিকে এক করে দেন। তাঁর মতে মুজাহিদ, হাসান, ইকরিমা, সুদ্দী ও সাঈদ ইবন জুবাইর সবাই এমন একজনের কথা বলছেন, যে বলে তওবা করব, তওবা করব, শেষে তার সবচেয়ে খারাপ অবস্থায় মৃত্যু এসে পড়ে। ইবন কাসীর ইকরিমা, সাঈদ ইবন জুবাইর, দাহহাক, সুদ্দী এবং সালাফের আরও অনেকের কাছ থেকে বর্ণনা করেন: এ হলো সেই লোক, যে গুনাহ তাড়াতাড়ি করে আর তওবা পিছিয়ে দেয়। দেখা যায়, এগিয়ে চলা আর পিছিয়ে রাখা আসলে একই অভ্যাস, দুই দিক থেকে দেখা।"
+          },
+          {
+            "en": "Al-Qurtubi also mentions that in some hadith there is a report about the man who promises repentance and never keeps the promise. He names no collection, chain or grading for it, so it is not quoted here and nothing in this article rests on it. None of the commentaries consulted for this verse attaches a sound hadith of the Prophet ﷺ to it, and this article cites none. The sayings above belong to Companions and to the generation that learned from them, and they are reported as theirs.",
+            "bn": "কুরতুবী আরও উল্লেখ করেন, কোনো কোনো হাদীসে তওবার ওয়াদা করে তা না রাখা লোকের বিষয়ে একটি বর্ণনা আছে। তিনি এর কোনো গ্রন্থ, সনদ বা মান উল্লেখ করেননি। তাই সেটি এখানে উদ্ধৃত করা হয়নি, এ লেখার কোনো কথাও এর উপর দাঁড়িয়ে নেই। এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এর সঙ্গে নবী ﷺ-এর কোনো সহীহ হাদীস যুক্ত করেনি, এ লেখাও কোনো হাদীস আনছে না। উপরের কথাগুলো সাহাবিদের এবং তাঁদের কাছ থেকে শেখা প্রজন্মের, তাঁদের কথা হিসেবেই এখানে বলা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hope With No Death in It",
+          "bn": "যে আশায় মৃত্যুর হিসাব নেই"
+        },
+        "p": [
+          {
+            "en": "Ad-Dahhak, as at-Tabari, al-Qurtubi and al-Baghawi report him, reads amamahu as the stretch of life a man pictures in front of himself. It is al-amal, hope, he says: a man hopes, I will live and get this much of the world, and that much, and he does not remember death. At-Tabari files this under what others said, as a reading of its own: he rides his own head in pursuit of the world without pause and never thinks of dying. Ibn Kathir, as noted above, instead lists ad-Dahhak among those who speak of hurrying sin and deferring repentance.",
+            "bn": "তাবারী, কুরতুবী ও বাগাভীর বর্ণনায় দাহহাক আমামাহ বলতে বোঝেন জীবনের সেই লম্বা পথ, যা মানুষ নিজের সামনে কল্পনা করে রাখে। তিনি বলেন, এ হলো আমাল, আশা। মানুষ আশা করে, বেঁচে থাকব, দুনিয়ার এতটা পাব, ওতটা পাব। মৃত্যুর কথা তার মনে পড়ে না। তাবারী এটিকে রাখেন 'অন্যরা বলেছেন' শিরোনামে, আলাদা একটি ব্যাখ্যা হিসেবে। সে বিরামহীনভাবে দুনিয়ার পেছনে নিজের মাথার পিঠে সওয়ার হয়ে ছোটে, মৃত্যুর কথা কখনো ভাবে না। ইবন কাসীর অবশ্য, আগেই যেমন বলা হয়েছে, দাহহাককে রাখেন তাঁদের দলে, যাঁরা গুনাহ তাড়াতাড়ি করা আর তওবা পিছিয়ে দেওয়ার কথা বলেন।"
+          },
+          {
+            "en": "Al-Qurtubi adds one more line, introduced with it is said: he resolves on disobedience forever, even though he will live only a short while. The phrase sets two lengths of time side by side, the open-ended plan and the brief life that has to carry it. Read with ad-Dahhak, the fault is less one sin than a miscount, a future reckoned as if it had no end. The report from Ibn 'Abbas through al-'Awfi used the same word, amal, for the man who means to do wrong now and repent later.",
+            "bn": "কুরতুবী 'বলা হয়' কথাটি দিয়ে আরও একটি ব্যাখ্যা আনেন: সে চিরকাল নাফরমানি করে যাওয়ার সংকল্প করে, অথচ বাঁচবে অল্প কিছুদিন। কথাটা দুটি মেয়াদ পাশাপাশি রাখে। একদিকে সীমাহীন পরিকল্পনা, অন্যদিকে সেই ছোট্ট জীবন, যাকে এ পরিকল্পনার ভার বইতে হবে। দাহহাকের ব্যাখ্যার সঙ্গে মিলিয়ে পড়লে দোষটা একটি গুনাহর চেয়ে বেশি একটা ভুল হিসাব। সামনের সময়টাকে ধরা হয়েছে যেন তার কোনো শেষ নেই। আওফীর সূত্রে ইবন আব্বাস (রাঃ)-এর বর্ণনাতেও একই শব্দ এসেছে, আমাল। সেখানে কথাটা সেই লোকের জন্য, যে এখন অন্যায় করে পরে তওবা করতে চায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Belying What Stands Ahead",
+          "bn": "সামনের দিনকে মিথ্যা বলা"
+        },
+        "p": [
+          {
+            "en": "The fourth reading narrows al-insan to one kind of man. Ibn 'Abbas, through 'Ali ibn Abi Talha, says: the disbeliever belies the reckoning. Ibn Zayd says: he belies what lies ahead of him, the Day of Resurrection and the reckoning. Al-Qurtubi opens his whole comment with this reading and finds its evidence in the next verse, where the man asks when the Day will be, a question he reads as denial and belying rather than inquiry. Al-Baghawi gives the same view under the names of Ibn 'Abbas and Ibn Zayd.",
+            "bn": "চতুর্থ ব্যাখ্যা ইনসান শব্দটিকে এক ধরনের মানুষে সীমিত করে। আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) বলেন: কাফির হিসাবকে মিথ্যা বলে। ইবন যায়দ বলেন: তার সামনে যা আছে, ক্বিয়ামতের দিন আর হিসাব, সেটাকে সে মিথ্যা বলে। কুরতুবী তাঁর পুরো আলোচনা শুরুই করেন এই ব্যাখ্যা দিয়ে, আর এর প্রমাণ খুঁজে পান পরের আয়াতে। সেখানে মানুষটি জানতে চায়, দিনটি কবে। কুরতুবীর মতে এ প্রশ্ন জানার জন্য নয়, অস্বীকার আর মিথ্যা প্রতিপন্ন করার জন্য। বাগাভীও ইবন আব্বাস ও ইবন যায়দের নামে একই মত আনেন।"
+          },
+          {
+            "en": "A related reading turns on a single pronoun. On all the readings above, al-Qurtubi notes, the hu of amamahu, ahead of him, refers to the man himself. Others, he reports with it is said, refer it to the Day of Resurrection, so that the sense becomes: man wants to disbelieve in the truth before the Day arrives. At-Tabari records this too as the view of others and notes that, on it, the pronoun points to the Resurrection. The report from Ibn 'Abbas through al-'Awfi already carries it as an added it is said.",
+            "bn": "আরেকটি কাছাকাছি ব্যাখ্যা দাঁড়িয়ে আছে একটিমাত্র সর্বনামের উপর। কুরতুবী লক্ষ করেন, উপরের সব ব্যাখ্যায় আমামাহ শব্দের 'হু', অর্থাৎ তার, মানুষটিকেই বোঝায়। 'বলা হয়' কথাটি দিয়ে তিনি জানান, কেউ কেউ সর্বনামটিকে ক্বিয়ামতের দিনের দিকে ফেরান। তখন অর্থ দাঁড়ায়: মানুষ চায় ক্বিয়ামত আসার আগেই সত্যকে অস্বীকার করতে। তাবারীও এটিকে অন্যদের মত হিসেবে আনেন, আর বলেন যে এই মতে সর্বনামটি ক্বিয়ামতের দিকে ফেরে। আওফীর সূত্রে ইবন আব্বাস (রাঃ)-এর বর্ণনায়ও কথাটি 'বলা হয়' হিসেবে বাড়তি জুড়ে দেওয়া আছে।"
+          },
+          {
+            "en": "The verdicts differ, and each belongs to its author. Ibn Kathir, after listing the readings, calls the disbeliever's denial of the reckoning the most apparent of what is meant, because Allah says straight after it that he asks when the Day will be. At-Tabari puts his own gloss first, pressing on in sin and putting off repentance, and places the denial reading among what others said. The name of Ibn 'Abbas stands on three sides at once, carried by three different chains of narrators.",
+            "bn": "রায় ভিন্ন ভিন্ন, আর প্রতিটি রায় তার লেখকের। ইবন কাসীর সবগুলো ব্যাখ্যা উল্লেখ করার পর বলেন, কাফিরের হিসাব অস্বীকার করার অর্থটিই উদ্দিষ্ট অর্থ হিসেবে সবচেয়ে স্পষ্ট। কারণ এর ঠিক পরেই আল্লাহ বলেন, সে জিজ্ঞেস করে দিনটি কবে। তাবারী নিজের ব্যাখ্যা রাখেন সবার আগে, গুনাহতে এগিয়ে চলা আর তওবা পিছিয়ে রাখা। অস্বীকারের ব্যাখ্যাটি তিনি রাখেন অন্যদের মতের মধ্যে। ইবন আব্বাস (রাঃ)-এর নাম একসঙ্গে তিন পক্ষে দেখা যায়, তিনটি আলাদা বর্ণনাকারী-সূত্র বেয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Swerving, and a Bedouin's Verse",
+          "bn": "সত্য থেকে সরে যাওয়া, বেদুইনের কবিতা"
+        },
+        "p": [
+          {
+            "en": "What does the verb yafjura carry? Al-Qurtubi and al-Baghawi both give the root sense of fujur as mayl, a swerving. Al-Qurtubi makes it swerving from the truth. Al-Baghawi adds that this is why the defiant sinner and the disbeliever are both called fajir, for their swerving away from the truth. As-Sa'di defines the word more narrowly: fujur is lying with intent. On his reading the verse says that man wants, knowingly, to call false what is coming towards him, which fits his diagnosis that the problem is the will, not the proof.",
+            "bn": "ইয়াফজুরা ক্রিয়াটি কী বহন করে? কুরতুবী ও বাগাভী দুজনেই বলেন, ফুজূরের মূল অর্থ মাইল, অর্থাৎ হেলে পড়া, সরে যাওয়া। কুরতুবীর ভাষায়, সত্য থেকে সরে যাওয়া। বাগাভী যোগ করেন, এ কারণেই প্রকাশ্য গুনাহগার আর কাফির দুজনকেই ফাজির বলা হয়, কারণ তারা সত্য থেকে সরে যায়। সা'দী শব্দটির সংজ্ঞা দেন আরও সরু করে: ফুজূর মানে জেনেশুনে মিথ্যা বলা। তাঁর পাঠে আয়াতটি বলে, যা তার দিকে এগিয়ে আসছে, মানুষ জেনেবুঝে সেটাকে মিথ্যা বলতে চায়। এ কথা তাঁর আগের সেই কথার সঙ্গে মেলে যে সমস্যা ইচ্ছায়, প্রমাণে নয়।"
+          },
+          {
+            "en": "Al-Qurtubi offers evidence that fujur can mean takdhib, calling something false, and credits it to al-Qutabi and others. A Bedouin came to 'Umar ibn al-Khattab, complained that his camels' feet were worn thin and their backs were sore, and asked for other mounts; 'Umar did not give him any. The Bedouin answered in verse: Abu Hafs 'Umar swore by Allah that no wear or soreness had touched them, so forgive him, O Allah, if he fajara. Al-Qurtubi explains: if he has given me the lie in what I told him.",
+            "bn": "ফুজূর যে তাকযীব অর্থেও আসে, অর্থাৎ কোনো কিছুকে মিথ্যা বলা, তার একটি প্রমাণ কুরতুবী আনেন কুতাবী ও অন্যদের বরাতে। এক বেদুইন উমর ইবনুল খাত্তাব (রাঃ)-এর কাছে এসে অভিযোগ করল, তার উটগুলোর পায়ের তলা ক্ষয়ে গেছে, পিঠে ঘা হয়েছে। সে অন্য বাহন চাইল, উমর (রাঃ) দিলেন না। বেদুইন কবিতায় জবাব দিল: আবু হাফস উমর আল্লাহর নামে কসম খেলেন, উটগুলোকে কোনো ক্ষয় বা ঘা ছোঁয়নি। তাই হে আল্লাহ, তাঁকে মাফ করো, যদি তিনি ফাজারা করে থাকেন। কুরতুবী ব্যাখ্যা দেন: অর্থাৎ আমি যা বলেছি, তাতে যদি তিনি আমাকে মিথ্যাবাদী বানিয়ে থাকেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Naming a Want, Not a Neighbour",
+          "bn": "চাওয়ার নাম, প্রতিবেশীর নয়"
+        },
+        "p": [
+          {
+            "en": "A plain word is needed here. Al-insan is the general word for a human being, and most of the readings above keep it general. The Muyassar, reading 75:5 and 75:6 together, calls him this disbeliever, and the fourth reading narrows him to the disbeliever who denies the reckoning; that narrowing is Ibn 'Abbas's through 'Ali ibn Abi Talha and Ibn Zayd's, as the commentators report it. The verse describes what it describes. It licenses nothing against any living person or community, and gives nobody the right to decide which neighbour is the man who wants to sin ahead of himself.",
+            "bn": "এখানে কথাটা সোজাসুজি বলা দরকার। ইনসান মানে সাধারণভাবে মানুষ, আর উপরের বেশির ভাগ ব্যাখ্যা শব্দটিকে সাধারণ অর্থেই রাখে। মুয়াসসার ৭৫:৫ ও ৭৫:৬ একসঙ্গে পড়ে তাকে বলে 'এই কাফির'। চতুর্থ ব্যাখ্যাও তাকে সীমিত করে সেই কাফিরে, যে হিসাবকে অস্বীকার করে। তাফসীরকারদের বর্ণনা অনুযায়ী এই সীমিত অর্থ আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ)-এর, আর ইবন যায়দের। আয়াতটি যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে। জীবিত কোনো মানুষ বা জনগোষ্ঠীর বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। কোন প্রতিবেশী সেই লোক যে সামনে গুনাহ করে যেতে চায়, তা ঠিক করার অধিকারও কাউকে দেয় না।"
+          },
+          {
+            "en": "What the verse leaves with its reader is a question about wanting. It does not say that man cannot see the proof; it says he wants something that the proof would get in the way of. Each reading names a different way of keeping the road ahead clear: pressing on, putting off, hoping long, denying outright. Al-Hasan's exception, one whom Allah has protected, is the opening the passage leaves. A repentance promised for later is still only a promise. The one made today is the one that actually turns a person around.",
+            "bn": "আয়াতটি পাঠকের হাতে রেখে যায় চাওয়া নিয়ে একটা প্রশ্ন। মানুষ প্রমাণ দেখতে পায় না, আয়াত এমন কথা বলে না। বলে, সে এমন কিছু চায় যার পথে প্রমাণটা বাধা হয়ে দাঁড়াবে। প্রতিটি ব্যাখ্যা সামনের রাস্তা খোলা রাখার আলাদা একেকটা উপায়ের নাম দেয়: এগিয়ে চলা, পিছিয়ে রাখা, লম্বা আশা, সরাসরি অস্বীকার। হাসান বসরী যে ব্যতিক্রমের কথা বলেছেন, আল্লাহ যাকে রক্ষা করেছেন, সেটাই এখানে খোলা দরজা। পরে করার জন্য তুলে রাখা তওবা কেবল একটা ওয়াদা। আজ যে তওবা করা হয়, সেটাই মানুষকে সত্যিই ফিরিয়ে আনে।"
+          }
+        ]
+      }
+    ]
+  },
   "75:7": {
     "sections": [
       {

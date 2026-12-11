@@ -57063,6 +57063,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The Fire was described so that you would be warned while there is still time; take the warning as addressed to you, and step forward before the chance to choose has passed.",
     "lessonBn": "সময় থাকতে সাবধান করার জন্যই আগুনের বর্ণনা এসেছে। সতর্কবাণীকে নিজের প্রতি বলা কথা হিসেবে নিন, আর বেছে নেওয়ার সুযোগ ফুরানোর আগেই সামনে পা বাড়ান।"
+  },
+  "75:5": {
+    "reflectionEn": "Right after the answer about the fingertips come five words: rather, man wants to go on sinning in what lies ahead of him. The verse looks past the doubt he voices to the wish beneath it. The proof of the Rising is not too weak; believing it would simply get in the way of plans already made. Some read the words as pressing on without ever turning back, some as a repentance always moved to tomorrow, some as long hope that never counts on death, and some as denying the reckoning outright. Each one keeps the road ahead clear for what a person already means to do. Which of my doubts are real reasons, and which are permissions I have quietly granted myself?",
+    "reflectionBn": "আঙুলের ডগা নিয়ে জবাবের ঠিক পরেই আসে পাঁচটি শব্দ: বরং মানুষ চায় সামনের দিনগুলোতেও গুনাহ করে যেতে। মুখে যে সন্দেহের কথা সে বলে, আয়াতটি তার নিচে লুকানো আসল চাওয়াটা দেখিয়ে দেয়। পুনরুত্থানের প্রমাণ দুর্বল, ব্যাপারটা তা নয়। বিশ্বাস করলে আগে থেকে সাজিয়ে রাখা পরিকল্পনায় বাধা পড়ে, আসল কথা এটাই। কেউ এর অর্থ করেছেন, পেছনে না ফিরে গুনাহর পথে এগিয়ে চলা। কেউ বলেছেন, তওবার এমন ওয়াদা যা প্রতিদিন আগামীকালে সরে যায়। কেউ বলেছেন, এমন লম্বা আশা যার হিসাবে মৃত্যু নেই। আবার কেউ বলেছেন, সোজাসুজি হিসাবের দিনকেই অস্বীকার করা। প্রতিটিই সামনের রাস্তা খোলা রাখার একেকটা কৌশল, যাতে মনে যা আছে তা করে ফেলা যায়। আমার কোন সন্দেহগুলো সত্যিকারের যুক্তি, আর কোনগুলো নিজেই নিজেকে চুপচাপ দিয়ে রাখা ছাড়পত্র?",
+    "pointsEn": [
+      "Is there a question about my faith that I keep raising but would rather not see answered, because the answer would cost me something?",
+      "What have I promised myself I will give up later, and how many times has that later already moved?",
+      "When did I last plan the coming years as if death had no place in them?",
+      "Which wrong am I pressing on with only because I have already started down that road?",
+      "If I truly expected to be called to account, what is one thing I would change this week?"
+    ],
+    "pointsBn": [
+      "ঈমান নিয়ে এমন কোনো প্রশ্ন কি আমি বারবার তুলি, যার জবাব আসলে পেতে চাই না, কারণ জবাব পেলে আমাকে কিছু ছাড়তে হবে?",
+      "কোন জিনিস 'পরে ছেড়ে দেব' বলে নিজেকে কথা দিয়েছি, আর সেই 'পরে' এ পর্যন্ত কতবার পিছিয়েছে?",
+      "শেষ কবে আমি সামনের বছরগুলোর পরিকল্পনা এমনভাবে করেছি, যেন তাতে মৃত্যুর কোনো জায়গাই নেই?",
+      "কোন অন্যায় আমি শুধু এ কারণে চালিয়ে যাচ্ছি যে ওই পথে একবার পা বাড়িয়ে ফেলেছি?",
+      "সত্যিই যদি হিসাব দেওয়ার কথা মাথায় রাখতাম, এ সপ্তাহে কোন একটা জিনিস আমি বদলাতাম?"
+    ],
+    "lessonEn": "Don't let a wish to keep sinning dress itself up as doubt. Turn back now, instead of promising a repentance that keeps moving to tomorrow.",
+    "lessonBn": "গুনাহ চালিয়ে যাওয়ার ইচ্ছাকে সন্দেহের পোশাক পরতে দেবেন না। যে তওবা বারবার আগামীকালে সরে যায়, তার ওয়াদা না করে এখনই ফিরে আসুন।"
   }
 };
 
