@@ -55565,6 +55565,24 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The Garden is free of empty and sinful speech and full of peace; guard your tongue now, and let what you say be true, useful and kind.",
     "lessonBn": "জান্নাত অনর্থক ও গুনাহের কথা থেকে মুক্ত, সালামে ভরা; তাই এখনই জিহ্বা সামলান, আর আপনার কথা হোক সত্য, উপকারী ও কোমল।"
+  },
+  "56:43": {
+    "reflectionEn": "The companions of the left have already been given a scorching wind and scalding water. Then comes a third thing, and at first it sounds like relief: a shade. Anyone who has walked under a hard sun knows how shade pulls at a person, and one picture of the scene has them running to it as people run to shade here. But the shade is of yahmum, smoke so black that its name comes from blackness, and the next verse says it is neither cool nor generous. A shelter in name only. When life burns, where do I run? Could some of the shades I trust today be smoke? Which of them truly cool, and which only darken?",
+    "reflectionBn": "বাম দিকের দল এর মধ্যেই পেয়েছে জ্বলন্ত হাওয়া আর ফুটন্ত পানি। তারপর আসে তৃতীয় জিনিস, আর প্রথমে শুনলে মনে হয় স্বস্তি: ছায়া। কড়া রোদে যে হেঁটেছে, সে জানে ছায়া মানুষকে কেমন টানে। দৃশ্যটার এক ছবিতে তারা ছায়ার দিকে ছুটে যায়, যেমন দুনিয়ার মানুষ ছোটে। কিন্তু ছায়াটা ইয়াহমুমের। এমন কালো ধোঁয়া, যার নামটাই এসেছে কালো রং থেকে। পরের আয়াত বলে দেয়, তা শীতলও নয়, আরামেরও নয়। নামে আশ্রয়, কাজে কিছুই না। জীবন যখন পোড়ায়, আমি কোথায় ছুটে যাই? আজ যেসব ছায়ায় ভরসা রাখি, তার কোনোটা ধোঁয়া নয় তো? কোনটা সত্যিই শীতল করে, আর কোনটা শুধু অন্ধকার বাড়ায়?",
+    "pointsEn": [
+      "When pressure builds, what is the first shade I run to, and does it actually give me rest?",
+      "Is there a comfort in my life that looks like shelter but leaves me darker and more tired each time I return to it?",
+      "When I read a scene of the Fire, do I keep it as a warning to myself rather than a picture I fit onto someone else?",
+      "What one deed could I do this week that would become real shade for me later?"
+    ],
+    "pointsBn": [
+      "চাপ বাড়লে প্রথমে কোন ছায়ার দিকে ছুটে যাই? সেখানে কি সত্যিই আরাম পাই?",
+      "আমার জীবনে কি এমন কোনো সান্ত্বনা আছে, যা দেখতে আশ্রয়ের মতো, অথচ প্রতিবার ফিরে গেলে আমাকে আরও অন্ধকার আর ক্লান্ত করে ফেলে?",
+      "জাহান্নামের কোনো দৃশ্য পড়লে আমি কি তা নিজের জন্য সতর্কবার্তা হিসেবে রাখি, নাকি অন্য কারও গায়ে বসিয়ে দেওয়ার ছবি বানাই?",
+      "এ সপ্তাহে কোন একটি আমল করতে পারি, যা পরে আমার জন্য সত্যিকারের ছায়া হয়ে উঠবে?"
+    ],
+    "lessonEn": "The Qur'an shows a shade that is only smoke while there is still time to choose; seek the shelter that truly cools, and never place a living person under that smoke.",
+    "lessonBn": "বেছে নেওয়ার সময় থাকতেই কুরআন দেখায় এমন ছায়া, যা আসলে শুধু ধোঁয়া। যে আশ্রয় সত্যিই শীতল করে তা খুঁজুন, আর কোনো জীবিত মানুষকে সেই ধোঁয়ার নিচে বসাবেন না।"
   }
 };
 

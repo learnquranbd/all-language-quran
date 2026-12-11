@@ -3123,6 +3123,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "56:43": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Third Thing Called Shade",
+          "bn": "তৃতীয় জিনিসের নাম ছায়া"
+        },
+        "p": [
+          {
+            "en": "Wa-zillin min yahmum: and a shade of black smoke. The verse is three Arabic words, and it completes a list that 56:42 began. The companions of the left, named and asked about at 56:41, are in samum and hamim, a scorching wind and scalding water. This verse adds a third thing, a shade. The word zillin carries the same case ending as the two nouns before it, so it falls under the same fi, in. What kind of shade it is depends entirely on the last word, yahmum.",
+            "bn": "ওয়া যিল্লিম মিন ইয়াহমুম: আর কালো ধোঁয়ার ছায়া। আয়াতটি আরবিতে তিনটি শব্দের। ৫৬:৪২ যে তালিকা শুরু করেছিল, এ আয়াত তা পূর্ণ করে। ৫৬:৪১-এ যে বাম দিকের দলের নাম নিয়ে প্রশ্ন তোলা হয়েছে, তারা আছে সামূম আর হামীমে, জ্বলন্ত হাওয়া আর ফুটন্ত পানিতে। এখানে যোগ হলো তৃতীয় জিনিস: ছায়া। যিল্লিন শব্দের শেষে আগের দুই শব্দের মতোই একই কারক-চিহ্ন, তাই এটিও সেই একই ফী, অর্থাৎ ‘মধ্যে’-র অধীনে পড়ে। ছায়াটা কেমন, তা পুরোপুরি নির্ভর করে শেষ শব্দ ইয়াহমুমের উপর।"
+          },
+          {
+            "en": "The sentence does not end here. 56:44 follows at once with la baridin wa la karim, neither cool nor generous, which describes this same shade; it is named in this article only where the commentators touch it. The wind and the water belong to 56:42, and the reasons the surah gives for this end, from 56:45 to 56:47, have their own articles in this series. Behind the verse stands 56:40, which closed the account of the right; ahead stands 56:49, the reply to the deniers. Both are only pointed to here.",
+            "bn": "বাক্যটা এখানেই শেষ নয়। সঙ্গে সঙ্গে আসে ৫৬:৪৪: লা বারিদিন ওয়া লা কারীম, শীতলও নয়, আরামেরও নয়। এটি এই ছায়ারই বর্ণনা। তাফসীরকারেরা যেখানে তা ছুঁয়ে গেছেন, শুধু সেখানেই এ লেখায় তার নাম আসবে। হাওয়া আর পানির আলোচনা ৫৬:৪২-এর। আর এই পরিণতির যে কারণ সূরা দেয়, ৫৬:৪৫ থেকে ৫৬:৪৭ পর্যন্ত, সেগুলোর আলাদা লেখা এই ধারাবাহিকে আছে। আয়াতটির পেছনে আছে ৫৬:৪০, যেখানে ডান দিকের দলের বিবরণ শেষ হয়েছে। সামনে আছে ৫৬:৪৯, অস্বীকারকারীদের প্রশ্নের জবাব। দুটোর দিকে এখানে শুধু ইশারা করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fleeing the Wind for Shade",
+          "bn": "হাওয়া থেকে ছায়ার দিকে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi opens with a picture. They flee in alarm from the samum to the shade, he writes, as the people of this world do, and they find it a shade of yahmum, that is, of the smoke of Hell, black and intensely black. He gives the gloss from Ibn 'Abbas, Mujahid and others. The force of the picture lies in what is expected. In heat, shade is where a person goes for relief. The verse names the shade first, and only its last word reveals what the shade is made of.",
+            "bn": "কুরতুবী শুরু করেন একটি ছবি দিয়ে। তিনি লেখেন, দুনিয়ার মানুষ যেমন করে, তেমনি তারাও সামূম থেকে ভয়ে ছায়ার দিকে ছুটে যায়। গিয়ে দেখে, সে ছায়া ইয়াহমুমের, মানে জাহান্নামের ধোঁয়ার, যা কালো, ঘন কালো। এ ব্যাখ্যা তিনি আনেন ইবন আব্বাস (রাঃ), মুজাহিদ ও অন্যদের সূত্রে। ছবির জোরটা প্রত্যাশায়। গরমে মানুষ স্বস্তির জন্য ছায়াতেই যায়। আয়াতটি আগে ছায়ার নাম নেয়। ছায়াটা কী দিয়ে তৈরি, তা জানা যায় কেবল শেষ শব্দে এসে।"
+          },
+          {
+            "en": "The Muyassar reads 56:41 to 56:44 as one sentence and sets the three things in order: a hot wind from the heat of Hell's fire that seizes their breath, hot water that boils, and shade from smoke of intense blackness. It then glosses 56:44 as not cool in its place of rest and not noble to look at. In both readings the shade belongs to the same scene as the wind and the water. It is listed alongside them, as one more part of a single condition, and not as a pause from it.",
+            "bn": "মুয়াসসার ৫৬:৪১ থেকে ৫৬:৪৪ পর্যন্ত এক বাক্যে পড়ে, আর তিনটি জিনিস সাজায় পরপর। প্রথমে জাহান্নামের আগুনের তাপ থেকে আসা গরম হাওয়া, যা তাদের দম আটকে দেয়। তারপর টগবগে ফুটন্ত পানি। তারপর ঘন কালো ধোঁয়ার ছায়া। এরপর ৫৬:৪৪-এর ব্যাখ্যায় বলে: থাকার জায়গা হিসেবে শীতল নয়, দেখতেও সুন্দর নয়। দুই ব্যাখ্যাতেই ছায়াটা হাওয়া আর পানির সঙ্গে একই দৃশ্যের অংশ। তালিকায় তা ওদের পাশেই বসে, একই অবস্থার আরেকটি অংশ হয়ে, অবস্থা থেকে বিরতি হয়ে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word Made of Blackness",
+          "bn": "কালো রং থেকে গড়া শব্দ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari defines the word through usage. The verse, he says, means a shade of smoke of intense blackness, and the Arabs say of anything they describe as intensely black: aswad yahmum. Al-Baghawi gives the same gloss and the same expression: smoke intensely black, since the Arabs say aswad yahmum when a thing is very black. On this reading yahmum is not first of all a name for smoke. It is a word of blackness, and smoke is what the commentators find it describing here.",
+            "bn": "তাবারী শব্দটির অর্থ বের করেন আরবদের মুখের ব্যবহার থেকে। তাঁর মতে আয়াতের অর্থ ঘন কালো ধোঁয়ার ছায়া। আর আরবরা কোনো কিছুকে খুব কালো বোঝাতে বলে: আসওয়াদ ইয়াহমুম। বাগাভীও একই ব্যাখ্যা দেন, একই কথাটা তুলে: ঘন কালো ধোঁয়া, কারণ কোনো জিনিস খুব কালো হলে আরবরা বলে আসওয়াদ ইয়াহমুম। এ পাঠে ইয়াহমুম মূলত ধোঁয়ার নাম নয়। শব্দটা কালো রঙের, আর তাফসীরকারেরা দেখেন, এখানে সে রং ধোঁয়ার।"
+          },
+          {
+            "en": "Al-Qurtubi adds the derivation. Yahmum in the language, he says, is what is intensely black, and it is on the pattern yaf'ul from al-hamm, fat that has turned black from being burnt by fire. Then, under qila, it is said, he records a second derivation: from al-humam, charcoal. Both roots lead back to something burnt. Before any report about Hell is brought in, the word itself already carries the colour of what fire leaves behind, and the smoke it names belongs to burning.",
+            "bn": "কুরতুবী শব্দটির উৎস বলে দেন। তাঁর কথায়, ভাষায় ইয়াহমুম মানে ঘন কালো। শব্দটি ইয়াফঊল ওজনে, এসেছে আল-হাম্ম থেকে, অর্থাৎ আগুনে পুড়ে কালো হয়ে যাওয়া চর্বি। তারপর ‘বলা হয়’ বলে তিনি দ্বিতীয় একটি উৎস উল্লেখ করেন: আল-হুমাম, অর্থাৎ কয়লা। দুই উৎসই গিয়ে ঠেকে পোড়া জিনিসে। জাহান্নাম নিয়ে কোনো বর্ণনা আনার আগেই শব্দটার গায়ে লেগে আছে আগুনের ফেলে যাওয়া রং। যে ধোঁয়ার নাম সে নেয়, তা পোড়ারই ধোঁয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Smoke, Chain After Chain",
+          "bn": "ধোঁয়া, সনদের পর সনদ"
+        },
+        "p": [
+          {
+            "en": "Most of the early explanation says one thing: smoke. At-Tabari, after his own gloss, says the people of interpretation spoke as he did, and then lines up the reports. Ibn 'Abbas is quoted through Yazid ibn al-Asamm along several chains: it is the shade of smoke, and in one version simply, it is the smoke. Through 'Ikrima from Ibn 'Abbas comes the single word, smoke. Through a chain running from Mu'awiya to 'Ali to Ibn 'Abbas, the wording shifts: from smoke that is hamim, hot.",
+            "bn": "প্রথম যুগের ব্যাখ্যার বেশির ভাগ একটা কথাই বলে: ধোঁয়া। নিজের ব্যাখ্যার পর তাবারী বলেন, তাফসীরের আলেমরাও এমনই বলেছেন, তারপর বর্ণনাগুলো সারি দিয়ে সাজান। ইবন আব্বাস (রাঃ)-এর কথা আসে ইয়াযীদ ইবনুল আসাম্মের মাধ্যমে কয়েকটি সনদে: এটি ধোঁয়ার ছায়া। এক বর্ণনায় শুধু: এটি ধোঁয়া। ইকরিমার মাধ্যমে ইবন আব্বাস (রাঃ) থেকে আসে এক শব্দ: ধোঁয়া। মুআবিয়া থেকে আলী, আলী থেকে ইবন আব্বাস (রাঃ), এই সনদে ভাষা একটু বদলায়: হামীম ধোঁয়া থেকে, মানে গরম ধোঁয়া।"
+          },
+          {
+            "en": "The followers say the same. 'Ikrima, in his own words, says smoke. Abu Malik says hot smoke, dukhan hamim, by two chains. Mujahid says smoke by several chains, and in one, from smoke that is hot. Qatada says from smoke, and in another report gives the reading as something handed down: we used to be told that it is the shade of smoke. Ibn Kathir compresses the whole list into one line: the shade of smoke, according to Ibn 'Abbas, Mujahid, 'Ikrima, Abu Salih, Qatada, as-Suddi and others.",
+            "bn": "তাবেয়ীরাও একই কথা বলেন। ইকরিমা নিজের ভাষায় বলেন: ধোঁয়া। আবু মালিক দুই সনদে বলেন: দুখান হামীম, গরম ধোঁয়া। মুজাহিদ কয়েক সনদে বলেন ধোঁয়া, আর এক সনদে: গরম ধোঁয়া থেকে। কাতাদা বলেন: ধোঁয়া থেকে। আরেক বর্ণনায় তিনি কথাটা বলেন পূর্বসূরিদের কাছ থেকে শোনা হিসেবে: আমাদের বলা হতো, এটি ধোঁয়ার ছায়া। ইবন কাসীর পুরো তালিকাকে এক লাইনে গুটিয়ে আনেন: ধোঁয়ার ছায়া, ইবন আব্বাস (রাঃ), মুজাহিদ, ইকরিমা, আবু সালিহ, কাতাদা, সুদ্দী ও অন্যদের মতে।"
+          },
+          {
+            "en": "Two details in these reports are worth holding. Several of them say dukhan hamim, smoke that is hot, so the word that 56:42 used for the scalding water returns in the narrators' mouths as the quality of the smoke. And Qatada's phrasing, we used to be told, presents the reading as received teaching rather than his own guess. None of the fetched commentaries attaches a hadith of the Prophet ﷺ to this verse, so this article cites none.",
+            "bn": "এই বর্ণনাগুলোর দুটি খুঁটিনাটি মনে রাখার মতো। কয়েকটিতে আছে দুখান হামীম, গরম ধোঁয়া। ৫৬:৪২ যে শব্দে ফুটন্ত পানির কথা বলেছিল, বর্ণনাকারীদের মুখে সেই শব্দই ফিরে এসেছে ধোঁয়ার গুণ হয়ে। আর কাতাদার ‘আমাদের বলা হতো’ কথাটি দেখায়, এ ব্যাখ্যা তাঁর নিজের অনুমান নয়, আগের লোকদের কাছ থেকে পাওয়া শিক্ষা। যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস জুড়ে দেয়নি। তাই এ লেখায় কোনো হাদীস আনা হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ibn Zayd in Two Reports",
+          "bn": "দুই বর্ণনায় ইবন যায়দ"
+        },
+        "p": [
+          {
+            "en": "One name is reported differently in two files. At-Tabari's last report, through Ibn Wahb, has Ibn Zayd say: the shade of smoke, the smoke of Hell; and then, some of the people of knowledge claimed that. In at-Tabari's report Ibn Zayd stands with the majority, and relays the reading from others with the verb za'ama, claimed. Al-Qurtubi gives a different saying under Ibn Zayd's name: al-yahmum is a mountain in Hell, and the people of the Fire call out for relief in its shade.",
+            "bn": "একই নাম দুই তাফসীরে দুইভাবে এসেছে। তাবারীর শেষ বর্ণনায়, ইবন ওয়াহবের মাধ্যমে, ইবন যায়দ বলেন: ধোঁয়ার ছায়া, জাহান্নামের ধোঁয়া। সঙ্গে যোগ করেন: কিছু আলেম এমন দাবি করেছেন। তাবারীর বর্ণনায় ইবন যায়দ তাই অধিকাংশের দলেই আছেন, আর মতটা তিনি অন্যদের কাছ থেকে তুলে আনেন যাআমা, অর্থাৎ ‘দাবি করেছেন’ ক্রিয়া দিয়ে। কুরতুবী ইবন যায়দের নামে দেন সম্পূর্ণ ভিন্ন কথা: ইয়াহমুম জাহান্নামের একটি পাহাড়, যার ছায়ায় আশ্রয়ের জন্য জাহান্নামবাসীরা ফরিয়াদ করে।"
+          },
+          {
+            "en": "The two files do not reconcile these reports, and this article does not choose between them. What can be said is what each commentator records: at-Tabari has Ibn Zayd on the side of smoke, al-Qurtubi has him naming a mountain. On the mountain reading, al-Qurtubi's opening picture takes a sharper form, a shade that those in the Fire cry out to reach and that is still part of the Fire. On the smoke reading and the mountain reading alike, the shade stays inside the punishment.",
+            "bn": "দুই তাফসীরের কোনোটিই এই দুই বর্ণনা মিলিয়ে দেয়নি, আর এ লেখাও কোনো একটিকে বেছে নেয় না। শুধু এটুকু বলা যায়, কে কী লিখেছেন। তাবারীর কাছে ইবন যায়দ ধোঁয়ার পক্ষে, কুরতুবীর কাছে তিনি একটি পাহাড়ের নাম নেন। পাহাড়ের পাঠে কুরতুবীর শুরুর ছবিটা আরও তীক্ষ্ণ হয়। জাহান্নামবাসীরা যে ছায়ায় পৌঁছাতে ফরিয়াদ করে, সেটাও জাহান্নামেরই অংশ। ধোঁয়ার পাঠ হোক বা পাহাড়ের, ছায়াটা শাস্তির ভেতরেই থেকে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fire, Flame and a Name",
+          "bn": "আগুন, শিখা আর একটি নাম"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi records a further reading from Ibn Kaysan: al-yahmum is one of the names of the Fire. On that reading the verse speaks of a shade from the Fire itself, called here by one of its names. Al-Qurtubi records a reading close to it under qila: a shade of yahmum means of the fire with which they are punished. He sets it beside 39:16, for them there will be canopies of fire above them, and canopies beneath them. The comparison is his, offered for an unnamed reading.",
+            "bn": "বাগাভী ইবন কায়সান থেকে আরেকটি মত আনেন: ইয়াহমুম জাহান্নামের নামগুলোর একটি। এ পাঠে আয়াতটি বলছে খোদ আগুনেরই ছায়ার কথা, তার এক নামে ডেকে। কুরতুবী ‘বলা হয়’ বলে এর কাছাকাছি একটি মত উল্লেখ করেন: ইয়াহমুমের ছায়া মানে সেই আগুনের ছায়া, যা দিয়ে তাদের শাস্তি দেওয়া হয়। এর পাশে তিনি রাখেন ৩৯:১৬: তাদের জন্য থাকবে উপরে আগুনের আচ্ছাদন, নিচেও আচ্ছাদন। তুলনাটা কুরতুবীর নিজের, আর যে মতের জন্য তা আনা হয়েছে, তার বক্তার নাম নেই।"
+          },
+          {
+            "en": "As-Sa'di gives the shortest gloss of all: the flame of a fire, mixed with smoke. His reading holds together what the others keep apart, the smoke of the majority and the fire named by Ibn Kaysan and by al-Qurtubi's unnamed group. Taken together, the files offer five ways into the word: black smoke, a mountain in Hell, a name of the Fire, the fire with which they are punished, and flame mixed with smoke. The commentators do not rank them, and neither does this article.",
+            "bn": "সবচেয়ে ছোট ব্যাখ্যা সা'দীর: আগুনের শিখা, ধোঁয়ার সঙ্গে মেশানো। অন্যরা যা আলাদা রাখেন, তিনি তা এক করে ধরেন। অধিকাংশের বলা ধোঁয়াও এখানে আছে, ইবন কায়সান আর কুরতুবীর নামহীন দলের বলা আগুনও আছে। সব মিলিয়ে শব্দটায় ঢোকার পাঁচটি পথ পাওয়া যায়: কালো ধোঁয়া, জাহান্নামের একটি পাহাড়, জাহান্নামের একটি নাম, যে আগুনে শাস্তি হয় সেই আগুন, আর ধোঁয়া মেশানো শিখা। তাফসীরকারেরা এগুলোর মধ্যে কোনোটিকে এগিয়ে রাখেননি, এ লেখাও রাখে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Shade of Three Branches",
+          "bn": "তিন শাখার এক ছায়া"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir places the verse beside al-Mursalat, 77:29 to 77:34. In his English text the deniers are told: \"Depart you to that which you used to deny! Depart you to a shadow in three columns, neither shady nor of any use against the fierce flame of the Fire.\" The passage goes on to sparks thrown like fortresses. For this reason, Ibn Kathir says in the Arabic, Allah says here, and a shade of yahmum, and he adds: it is the black smoke. In both passages a shade is named and then denied what a shade does.",
+            "bn": "ইবন কাসীর আয়াতটিকে রাখেন সূরা মুরসালাতের ৭৭:২৯ থেকে ৭৭:৩৪-এর পাশে। সেখানে অস্বীকারকারীদের বলা হয়: যা তোমরা অস্বীকার করতে, সেদিকে চলো। চলো তিনটি শাখাওয়ালা এক ছায়ার দিকে, যা ছায়া দেয় না, আগুনের লেলিহান শিখা থেকেও বাঁচায় না। তারপর আসে প্রাসাদের মতো বড় বড় স্ফুলিঙ্গের কথা। ইবন কাসীর আরবিতে বলেন, এ কারণেই আল্লাহ এখানে বলেছেন: আর ইয়াহমুমের ছায়া। সঙ্গে যোগ করেন: তা কালো ধোঁয়া। দুই জায়গাতেই ছায়ার নাম নেওয়া হয়, তারপর ছায়ার কাজটাই তার কাছ থেকে কেড়ে নেওয়া হয়।"
+          },
+          {
+            "en": "The next verse makes the same denial in its own words: neither cool nor generous. Ibn Kathir's English reads it as a shade that brings no soft, cool breeze and does not appear clear, and reports al-Hasan and Qatada saying of the second word: \"Its sight is not pleasant.\" The Muyassar, as above, says not cool as a place to stay and not noble to look at. 56:44 is not a separate subject here. It is named because the sentence that begins with this verse ends there.",
+            "bn": "পরের আয়াত নিজের ভাষায় একই কথা বলে: শীতলও নয়, আরামেরও নয়। ইবন কাসীরের ইংরেজি পাঠে এ এমন ছায়া, যা কোনো নরম শীতল বাতাস আনে না, দেখতেও পরিষ্কার নয়। দ্বিতীয় শব্দটি সম্পর্কে তিনি হাসান ও কাতাদার কথা আনেন: এর দৃশ্য মনোরম নয়। মুয়াসসার, আগেই যেমন বলা হয়েছে, বলে: থাকার জায়গা হিসেবে শীতল নয়, দেখতেও সুন্দর নয়। ৫৬:৪৪ এখানে আলাদা আলোচনার বিষয় নয়। তার নাম এসেছে, কারণ যে বাক্য এ আয়াতে শুরু হয়, তা সেখানে গিয়ে শেষ হয়।"
+          },
+          {
+            "en": "The surah has already shown another shade. At 56:30 the companions of the right are in zillin mamdud, shade extended, and the article on 56:31 in this series sets the two scenes side by side. Here the same word zill returns, joined this time to yahmum. The listener who heard the first shade a few verses earlier hears the second against it: one stretched out and lasting, the other made of black smoke and, in the next breath, neither cool nor generous.",
+            "bn": "এই সূরা এর আগেই আরেকটি ছায়া দেখিয়েছে। ৫৬:৩০-এ ডান দিকের দল আছে যিল্লিম মামদূদে, বিস্তৃত ছায়ায়। এই ধারাবাহিকে ৫৬:৩১-এর লেখা দুই দৃশ্যকে পাশাপাশি রেখেছে। এখানে সেই যিল্ল শব্দই ফিরে আসে, এবার জুড়ে যায় ইয়াহমুমের সঙ্গে। কয়েক আয়াত আগে যে শ্রোতা প্রথম ছায়ার কথা শুনেছে, সে দ্বিতীয়টা শোনে প্রথমটার বিপরীতে। একটা ছড়ানো, স্থায়ী। অন্যটা কালো ধোঁয়ায় গড়া, আর পরের নিঃশ্বাসেই জানা যায়, তা শীতলও নয়, আরামেরও নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Any Shelter Is Made Of",
+          "bn": "আশ্রয়টা কী দিয়ে গড়া"
+        },
+        "p": [
+          {
+            "en": "Like every scene of punishment in the Qur'an, this verse describes what the text describes: the condition of the companions of the left, whom the surah itself names at 56:41. It licenses nothing against any living person or community. It gives no reader the right to decide who is under that smoke. The address is to the reader, and it comes while there is still time.",
+            "bn": "কুরআনের শাস্তির প্রতিটি দৃশ্যের মতো এ আয়াতও শুধু সেটুকুই বর্ণনা করে, যা আয়াতে আছে: বাম দিকের দলের অবস্থা, যাদের নাম সূরা নিজেই নিয়েছে ৫৬:৪১-এ। কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। কে সেই ধোঁয়ার নিচে থাকবে, তা ঠিক করার অধিকার কোনো পাঠককে দেয় না। আয়াতের সম্বোধন পাঠকের প্রতি, আর তা আসে এমন সময়ে, যখন এখনো সময় আছে।"
+          },
+          {
+            "en": "The picture of people fleeing heat towards a shade, and finding smoke, carries a quiet lesson for the living. A person under pressure runs towards relief, and not every relief is what it first seems; some refuges darken and give nothing back. The verse itself describes the Hereafter, not our habits. But its order, the shade named first and its smoke revealed last, can teach a reader to ask what any shelter is made of before running into it, and to seek the shade promised on the right.",
+            "bn": "গরম থেকে ছায়ার দিকে ছুটে গিয়ে ধোঁয়া পাওয়ার এই ছবিতে জীবিতদের জন্যও নীরব একটা শিক্ষা আছে। চাপে পড়া মানুষ স্বস্তির দিকে ছোটে। কিন্তু প্রতিটি স্বস্তি প্রথম দেখায় যেমন মনে হয়, তেমন নয়। কোনো কোনো আশ্রয় শুধু অন্ধকার বাড়ায়, বিনিময়ে কিছুই দেয় না। আয়াতটি নিজে আখিরাতের কথা বলে, আমাদের অভ্যাসের নয়। তবু তার ক্রম, আগে ছায়ার নাম আর শেষে ধোঁয়ার খবর, পাঠককে শেখাতে পারে: কোনো আশ্রয়ে ঢোকার আগে জেনে নিন তা কী দিয়ে গড়া। আর খুঁজুন সেই ছায়া, যার প্রতিশ্রুতি ডান দিকের দলের জন্য।"
+          }
+        ]
+      }
+    ]
+  },
   "56:45": {
     "sections": [
       {
