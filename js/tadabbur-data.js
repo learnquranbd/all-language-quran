@@ -54867,6 +54867,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Name your obstacles honestly, but let what Allah has said, not your list of what seems impossible, have the last word.",
     "lessonBn": "নিজের বাধাগুলোর কথা সৎভাবে বলুন, তবে শেষ কথা যেন হয় আল্লাহ যা বলেছেন তা, অসম্ভবের তালিকা নয়।"
+  },
+  "51:38": {
+    "reflectionEn": "Eight words, and a new frame opens: and in Musa, when We sent him to Pharaoh with clear authority. The verse does not stop to list what he carried. It names only the sending and the proof, a proof that made the truth of his call plain to anyone who looked. Just before, the surah says a sign was left for those who fear the painful punishment, and this story is laid beside it. Pharaoh had the proof in front of him and still turned away, as the next verse shows. So the question is not whether the evidence reached him. It is whether it has reached me, and what I am doing with what I already know to be true.",
+    "reflectionBn": "আটটি শব্দে নতুন এক দৃশ্য খুলে যায়: আর মূসার মধ্যেও, যখন আমি তাকে স্পষ্ট প্রমাণসহ ফেরাউনের কাছে পাঠালাম। তিনি সঙ্গে কী কী নিয়ে গিয়েছিলেন, আয়াত তার তালিকা দেয় না। বলে শুধু পাঠানোর কথা আর প্রমাণের কথা। এমন প্রমাণ, যার দিকে তাকালেই বোঝা যায় তাঁর দাওয়াত সত্য। ঠিক আগে সূরা বলেছে, যারা যন্ত্রণাদায়ক আযাবকে ভয় করে, তাদের জন্য একটা নিদর্শন রেখে দেওয়া হয়েছে। এই কাহিনিও রাখা হয়েছে তার পাশে। প্রমাণ ফেরাউনের চোখের সামনেই ছিল, তবু পরের আয়াত জানায়, সে মুখ ফিরিয়ে নিল। তাই আসল প্রশ্ন এ নয় যে প্রমাণ তার কাছে পৌঁছেছিল কি না। প্রশ্ন হলো, আমার কাছে পৌঁছেছে কি না। আর যা সত্য বলে আমি আগেই জানি, তা নিয়ে আমি কী করছি?",
+    "pointsEn": [
+      "What truth has already reached me plainly enough that I have no excuse left for ignoring it?",
+      "Do I read the stories of past peoples as signs addressed to me, or only as history about others?",
+      "Which proof of Allah's truth have I seen so often that I have stopped noticing it?",
+      "Where have I asked for more evidence when what I really lacked was the will to act on the evidence I had?",
+      "Does my fear of Allah's punishment make these stories change anything in me this week?"
+    ],
+    "pointsBn": [
+      "কোন সত্য আমার কাছে এত স্পষ্টভাবে পৌঁছে গেছে যে তা এড়িয়ে চলার আর কোনো ওজর আমার নেই?",
+      "অতীতের জাতিগুলোর কাহিনি আমি কি আমার উদ্দেশে পাঠানো নিদর্শন হিসেবে পড়ি, নাকি শুধু অন্যদের ইতিহাস হিসেবে?",
+      "আল্লাহর সত্যতার কোন প্রমাণ এত বেশিবার দেখেছি যে এখন আর চোখেই পড়ে না?",
+      "কোথায় আমি আরও প্রমাণ চেয়েছি, অথচ আসলে আমার ঘাটতি ছিল হাতে থাকা প্রমাণ মেনে চলার ইচ্ছায়?",
+      "আল্লাহর আযাবের ভয় কি এ কাহিনিগুলোকে এ সপ্তাহে আমার ভেতরে কিছু বদলাতে দেয়?"
+    ],
+    "lessonEn": "Treat the clear proof that has reached you as leaving you no excuse, and read Pharaoh's story as a sign for your own heart, never as a label for anyone living.",
+    "lessonBn": "যে স্পষ্ট প্রমাণ আপনার কাছে পৌঁছেছে, তাকে এমন কিছু ভাবুন যা আপনার সব ওজর শেষ করে দেয়। আর ফেরাউনের কাহিনি নিজের অন্তরের জন্য নিদর্শন হিসেবে পড়ুন, জীবিত কারও গায়ে তকমা হিসেবে কখনো নয়।"
   }
 };
 

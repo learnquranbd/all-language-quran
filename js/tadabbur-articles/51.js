@@ -2683,6 +2683,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "51:38": {
+    "sections": [
+      {
+        "h": {
+          "en": "Eight Words About Musa",
+          "bn": "মূসাকে নিয়ে আটটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Wa fi Musa idh arsalnahu ila Fir'awna bi-sultanin mubin: and in Musa, when We sent him to Pharaoh with clear authority. In the Arabic it is eight words. It comes straight after the account of Lut's people, which closed at 51:37 with the words and We left therein a sign for those who fear the painful punishment. Ma'arif al-Qur'an marks the turn: after the mention of the people of Lut (AS), Musa (AS), Pharaoh and others are taken up briefly, and these stories, it notes, were told many times before.",
+            "bn": "ওয়া ফী মূসা ইয আরসালনাহু ইলা ফিরআউনা বিসুলতানিম মুবীন: আর মূসার মধ্যেও, যখন আমি তাকে স্পষ্ট প্রমাণসহ ফেরাউনের কাছে পাঠালাম। আরবিতে আটটি শব্দ। এর ঠিক আগে লূত (আঃ)-এর কওমের বিবরণ শেষ হয়েছে ৫১:৩৭ আয়াতে, এই কথায়: আর আমি সেখানে একটা নিদর্শন রেখে দিলাম তাদের জন্য, যারা যন্ত্রণাদায়ক আযাবকে ভয় করে। মাআরিফুল কুরআন মোড়টা চিনিয়ে দেয়। লূত (আঃ)-এর কওমের পর সংক্ষেপে আসে মূসা (আঃ), ফেরাউন ও অন্যদের কথা। সেই সঙ্গে মনে করিয়ে দেয়, এ কাহিনিগুলো আগেও বহুবার বলা হয়েছে।"
+          },
+          {
+            "en": "Ibn Kathir's abridged English gives the whole passage, from this verse to 51:46, one heading: Lessons from the Destruction of Fir'awn, 'Ad, Thamud, and the People of Nuh. It closes the passage by saying these stories were told in detail in his commentary on several other surahs. So the surah does not retell Musa's story here. It points to it, the way one points to a landmark everyone already knows, and sets it in a row of such landmarks.",
+            "bn": "ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ এই আয়াত থেকে ৫১:৪৬ পর্যন্ত পুরো অংশটিকে একটা শিরোনামের নিচে রাখে: ফেরাউন, আদ, সামূদ ও নূহের কওমের ধ্বংস থেকে শিক্ষা। অংশের শেষে বলা হয়, এসব কাহিনি আরও কয়েকটি সূরার তাফসীরে বিস্তারিত এসেছে। তাই সূরাটি এখানে মূসার কাহিনি নতুন করে শোনায় না। সবার চেনা কোনো নিশানার দিকে মানুষ যেমন আঙুল তোলে, এ আয়াতও তেমনি কাহিনিটার দিকে ইশারা করে। তারপর এমন আরও কিছু নিশানার সারিতে তাকে বসিয়ে দেয়।"
+          },
+          {
+            "en": "The English rendering printed with the verse adds was a sign in square brackets, because the Arabic has no noun and no verb of its own here: only and in Musa, then a clause beginning with when. Something has to be carried over from earlier in the surah, and the commentators differ over where it comes from. That difference is the subject of the next section, and it shapes how the whole verse is heard.",
+            "bn": "আয়াতের সঙ্গে ছাপা অনুবাদে বন্ধনীর ভেতরে যোগ করা হয়েছে, (নিদর্শন আছে)। কারণ আরবিতে এখানে আয়াতের নিজের কোনো বিশেষ্য বা ক্রিয়া নেই। আছে শুধু 'আর মূসার মধ্যে', তারপর 'যখন' দিয়ে শুরু হওয়া একটা বাক্যাংশ। তাই সূরার আগের কোনো জায়গা থেকে কিছু একটা টেনে আনতে হয়। কোথা থেকে আনতে হবে, তা নিয়ে তাফসীরকারদের মত আলাদা। পরের অংশ সেই মতভেদ নিয়ে। গোটা আয়াত কীভাবে শোনা হবে, তা অনেকটাই এর উপর নির্ভর করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Joined Back to Which Verse",
+          "bn": "কোন আয়াতের সঙ্গে জোড়া"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi's own gloss joins the phrase to the verb of 51:37: that is, and We left also in the story of Musa a sign. Al-Baghawi gives the same construction as his main reading, with a change of wording: and We left in the sending of Musa a sign and a lesson. On this reading the sign left at the end of Lut's story and the mission to Pharaoh stand side by side, two signs left behind for the same readers, those who fear the painful punishment.",
+            "bn": "কুরতুবীর নিজের ব্যাখ্যায় শব্দগুচ্ছটি জুড়ে যায় ৫১:৩৭ আয়াতের ক্রিয়ার সঙ্গে। অর্থ দাঁড়ায়: আর মূসার কাহিনিতেও আমি একটা নিদর্শন রেখে দিলাম। বাগাভীও মূল ব্যাখ্যা হিসেবে একই গঠন নেন, শুধু শব্দ একটু বদলে: আর মূসাকে পাঠানোর ঘটনায় আমি রেখে দিলাম নিদর্শন ও শিক্ষা। এই পাঠে লূতের কাহিনির শেষে রেখে যাওয়া নিদর্শন আর ফেরাউনের কাছে পাঠানোর ঘটনা পাশাপাশি দাঁড়ায়। দুটি নিদর্শন, দুটিই রেখে যাওয়া একই পাঠকদের জন্য, যারা যন্ত্রণাদায়ক আযাবকে ভয় করে।"
+          },
+          {
+            "en": "Al-Qurtubi then records a second view, from al-Farra': the phrase is joined to and in the earth are signs, so that the sentence runs, and in the earth are signs, and in Musa. Al-Baghawi gives the same construction under it is said, without a name. That reaches back to 51:20, eighteen verses earlier, where the surah began listing what the certain see in the earth and in themselves, a passage that has its own article on 51:20 and 51:21.",
+            "bn": "এরপর কুরতুবী ফাররার আরেকটি মত উল্লেখ করেন। তাঁর মতে শব্দগুচ্ছটি জুড়েছে 'আর পৃথিবীতে আছে নিদর্শন' কথাটির সঙ্গে। তখন বাক্যটা দাঁড়ায়: পৃথিবীতে আছে নিদর্শন, আর মূসার মধ্যেও। বাগাভীও এই গঠনের কথা বলেন 'বলা হয়' দিয়ে, কারও নাম না নিয়ে। এ পাঠ আঠারো আয়াত পেছনে ৫১:২০ পর্যন্ত চলে যায়। সেখানেই সূরা গুনতে শুরু করেছিল, দৃঢ় বিশ্বাসীরা পৃথিবীতে আর নিজেদের ভেতরে কী কী দেখতে পায়। ৫১:২০ ও ৫১:২১ আয়াত নিয়ে আলাদা প্রবন্ধ আছে।"
+          },
+          {
+            "en": "Neither commentator argues between the two. Al-Qurtubi puts his own gloss first and reports al-Farra' after it; al-Baghawi marks the second only as it is said. Both readings stay on the page here. The first sets Musa's story as a warning beside a warning. The second makes it another entry in a long inventory of evidence that began with the ground underfoot and the human self and here runs on into the history of nations.",
+            "bn": "দুই মতের মধ্যে কোনটি ঠিক, তা নিয়ে কোনো তাফসীরকারই তর্কে যাননি। কুরতুবী নিজের ব্যাখ্যা আগে রেখে পরে ফাররার মত জানান। বাগাভী দ্বিতীয়টিকে শুধু 'বলা হয়' বলে চিহ্নিত করেন। এখানেও দুটি পাঠই রইল। প্রথম পাঠে মূসার কাহিনি এক সতর্কবাণীর পাশে রাখা আরেক সতর্কবাণী। দ্বিতীয় পাঠে প্রমাণের এক লম্বা তালিকার আরেকটি দফা। সে তালিকা শুরু হয়েছিল পায়ের নিচের মাটি আর মানুষের নিজের সত্তা দিয়ে, আর এই পাঠে তা গড়িয়ে চলে জাতিগুলোর ইতিহাসের ভেতর দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Those Who Fear, and the Chiefs",
+          "bn": "ভয়কারীরা আর পারিষদবর্গ"
+        },
+        "p": [
+          {
+            "en": "Al-Muyassar and as-Sa'di both write the missing words out in full, and both take them from 51:37. In as-Sa'di's wording: in Musa, and in what Allah sent him with to Pharaoh, is a sign for those who fear the painful punishment. Al-Muyassar places the sign in Our sending of Musa. That fixes the audience. The story is not offered to the merely curious, or to the collector of old tales. It is addressed to people who already take the punishment seriously and so have a reason to look closely at how it fell on others.",
+            "bn": "মুয়াসসার আর সা'দী দুজনেই উহ্য শব্দগুলো পুরোপুরি লিখে দেন, আর দুজনেই সেগুলো নেন ৫১:৩৭ আয়াত থেকে। সা'দীর ভাষায়: মূসার মধ্যে, আর আল্লাহ তাঁকে যা দিয়ে ফেরাউনের কাছে পাঠিয়েছিলেন তার মধ্যে, নিদর্শন আছে তাদের জন্য, যারা যন্ত্রণাদায়ক আযাবকে ভয় করে। মুয়াসসার নিদর্শনটা খুঁজে পান 'মূসাকে আমার পাঠানো'র মধ্যে। এতে শ্রোতা কারা, তা ঠিক হয়ে যায়। কাহিনিটা নিছক কৌতূহলী মানুষের জন্য নয়, পুরোনো গল্প জমানো লোকের জন্যও নয়। এটা তাদের উদ্দেশে, যারা আযাবকে আগে থেকেই গুরুত্ব দেয়। অন্যদের উপর তা কীভাবে নেমেছিল, মন দিয়ে দেখার কারণ তাদের আছে।"
+          },
+          {
+            "en": "Both also widen the scene by one word. The verse names Pharaoh alone; al-Muyassar and as-Sa'di say Musa was sent to Pharaoh wa-mala'ihi, and his chiefs. The Qur'an uses that pairing elsewhere, as in 7:103: then We sent after them Musa with Our signs to Pharaoh and his establishment. This verse keeps its eye on the man at the top, and the next verse, 51:39, which has its own article, keeps the singular: he turned away.",
+            "bn": "দুজনেই একটা শব্দ যোগ করে দৃশ্যটা আরেকটু চওড়া করেন। আয়াতে নাম আছে শুধু ফেরাউনের। মুয়াসসার আর সা'দী বলেন, মূসাকে পাঠানো হয়েছিল ফেরাউন ও তার পারিষদবর্গের কাছে। কুরআনের অন্য জায়গাতেও এই জোড়া এসেছে, যেমন ৭:১০৩ আয়াতে: তারপর তাদের পরে আমি মূসাকে আমার নিদর্শনসহ পাঠালাম ফেরাউন ও তার প্রধানদের কাছে। এ আয়াতের দৃষ্টি কিন্তু শীর্ষে বসা সেই একজনের উপর। পরের আয়াত ৫১:৩৯-ও একবচনেই থাকে: সে মুখ ফিরিয়ে নিল। সে আয়াত নিয়ে আলাদা প্রবন্ধ আছে।"
+          },
+          {
+            "en": "The frame of this verse returns twice more in the passage. At 51:41 the surah says and in 'Ad, when We sent against them the barren wind, and at 51:43, and in Thamud, when it was said to them. Each time the Arabic opens with and in, names a people, and moves to a when-clause, and each time the English rendering supplies the same bracketed words. Musa's story is the first in that row.",
+            "bn": "এ আয়াতের কাঠামো এই অংশে আরও দুবার ফিরে আসে। ৫১:৪১ আয়াতে সূরা বলে: আর আদের মধ্যেও, যখন আমি তাদের উপর পাঠালাম বন্ধ্যা বাতাস। আর ৫১:৪৩ আয়াতে: আর সামূদের মধ্যেও, যখন তাদের বলা হয়েছিল। প্রতিবারই আরবি শুরু হয় 'আর ...-এর মধ্যে' দিয়ে, একটি জাতির নাম আসে, তারপর 'যখন' দিয়ে বাক্যাংশ। প্রতিবারই অনুবাদকে বন্ধনীতে একই কথা যোগ করতে হয়। সেই সারিতে মূসার কাহিনি প্রথম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Proof Plain to the Eye",
+          "bn": "চোখে ধরা পড়ে এমন প্রমাণ"
+        },
+        "p": [
+          {
+            "en": "What was the sultan? At-Tabari, who names him Musa ibn 'Imran, explains the phrase as a hujja, a proof, that makes clear to whoever sees it that it is a proof for Musa of the truth of what he says and calls to. The definition is framed around the onlooker. A sultan mubin, on his reading, is not only strong; it is legible, so that anyone standing in front of it can tell what it establishes.",
+            "bn": "সুলতান জিনিসটা কী ছিল? তাবারী তাঁকে মূসা ইবন ইমরান নামে উল্লেখ করেন, আর শব্দগুচ্ছটির ব্যাখ্যা দেন হুজ্জত বা প্রমাণ দিয়ে। এমন প্রমাণ, যে দেখবে তার কাছেই পরিষ্কার হয়ে যাবে যে মূসা যা বলছেন আর যেদিকে ডাকছেন, তা সত্য, আর এ প্রমাণ তাঁরই পক্ষে। সংজ্ঞাটা গড়া হয়েছে দর্শককে ঘিরে। তাঁর পাঠে সুলতানে মুবীন শুধু জোরালো নয়, পড়ে বোঝা যায় এমন। যে-ই তার সামনে দাঁড়াক, সে ধরতে পারে এ প্রমাণ কী সাব্যস্ত করছে।"
+          },
+          {
+            "en": "The other commentators reach for the same family of words. Ibn Kathir has bi-dalilin bahirin wa hujjatin qati'atin, with a dazzling proof and a decisive argument; his abridged English gives clear proof and plain evidence. Al-Baghawi has bi-hujjatin zahiratin, with a plain argument. None of the commentaries fetched for this verse takes sultan here as rule or dominion. Each makes it a proof, authority in the sense of an argument that holds.",
+            "bn": "অন্য তাফসীরকারেরাও একই ঘরানার শব্দ বেছে নেন। ইবন কাসীর বলেন বিদালীলিন বাহিরিন ওয়া হুজ্জাতিন কাতিআ: চোখধাঁধানো দলিল আর চূড়ান্ত যুক্তি। তাঁর সংক্ষিপ্ত ইংরেজি সংস্করণে আছে স্পষ্ট প্রমাণ ও প্রকাশ্য দলিল। বাগাভী বলেন বিহুজ্জাতিন যাহিরা: প্রকাশ্য প্রমাণ। এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এখানে সুলতান মানে শাসন বা আধিপত্য নেয়নি। সবাই একে প্রমাণ বলেছেন। ক্ষমতা এখানে সেই অর্থে, যে যুক্তি টিকে থাকে।"
+          },
+          {
+            "en": "The pairing sultan mubin is not unique to this verse. In 11:96 and 40:23 the Qur'an says, We sent Musa with Our signs and a clear authority, and 23:45 says the same of Musa and his brother Harun (AS). In 44:19 the messenger sent to Pharaoh's people says it himself: I have come to you with clear authority. In the first three of those verses signs and authority are named side by side; here the authority stands alone.",
+            "bn": "সুলতানে মুবীন জোড়াটি শুধু এই আয়াতে নেই। ১১:৯৬ আর ৪০:২৩ আয়াতে কুরআন বলে, আমি মূসাকে পাঠালাম আমার নিদর্শন ও স্পষ্ট প্রমাণ দিয়ে। ২৩:৪৫ আয়াতে একই কথা মূসা ও তাঁর ভাই হারূন (আঃ)-এর বেলায়। আর ৪৪:১৯ আয়াতে ফেরাউনের কওমের কাছে পাঠানো রাসূল নিজেই বলেন: আমি তোমাদের কাছে স্পষ্ট প্রমাণ নিয়ে এসেছি। ওই তিনটি আয়াতে নিদর্শন আর সুলতান পাশাপাশি নাম পায়। এখানে সুলতান একা দাঁড়িয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Qatada's Word: A Clear 'Udhr",
+          "bn": "কাতাদার শব্দ: স্পষ্ট ওজর"
+        },
+        "p": [
+          {
+            "en": "At-Tabari backs his reading with one report, through his chain from Bishr, from Yazid, from Sa'id, from Qatada, on the words to Pharaoh with clear authority. Qatada says: bi-'udhrin mubin, with a clear 'udhr. That is the whole of it. The narration carries no further explanation, and at-Tabari adds none beyond introducing it with as, which presents it as agreeing with the gloss he has just given.",
+            "bn": "তাবারী নিজের ব্যাখ্যার পক্ষে একটি বর্ণনা আনেন। সনদ চলে বিশর থেকে ইয়াযীদ, ইয়াযীদ থেকে সাঈদ, সাঈদ থেকে কাতাদা পর্যন্ত। বিষয়, 'ফেরাউনের কাছে স্পষ্ট প্রমাণসহ' কথাটি। কাতাদা বলেন: বিউযরিম মুবীন, স্পষ্ট ওজরসহ। এটুকুই। বর্ণনায় এর বেশি কোনো ব্যাখ্যা নেই, তাবারীও কিছু যোগ করেন না। তিনি শুধু 'যেমন' শব্দ দিয়ে বর্ণনাটা শুরু করেন, যাতে বোঝা যায়, এটা তাঁর সদ্য দেওয়া ব্যাখ্যার সঙ্গে মিলে যায়।"
+          },
+          {
+            "en": "This word sets Qatada's gloss apart. 'Udhr is the ordinary Arabic word for an excuse, a plea that clears someone of blame. Glossing sultan with it moves the weight from what the proof shows to what it settles. A way to hear it, and this step is ours rather than Qatada's: a messenger who arrives with a clear 'udhr has done all that could be asked of him, and the hearer has been given what removes any plea of not having known.",
+            "bn": "সব ব্যাখ্যার মধ্যে এই শব্দটাই আলাদা। উযর আরবিতে সাধারণ শব্দ, অর্থ ওজর, এমন কৈফিয়ত যা কাউকে দোষ থেকে মুক্ত করে। সুলতানের ব্যাখ্যায় এ শব্দ আনলে জোরটা সরে যায়। প্রমাণ কী দেখায়, তার চেয়ে বড় হয়ে ওঠে প্রমাণ কী মীমাংসা করে দেয়। একভাবে কথাটা শোনা যায়, আর এ পদক্ষেপ আমাদের, কাতাদার নয়: স্পষ্ট ওজর নিয়ে যে রাসূল আসেন, তাঁর কাছে যা চাওয়া যেত, তিনি সবই করে ফেলেছেন। আর শ্রোতার হাতে এমন জিনিস পৌঁছে গেছে, যার পরে 'জানতাম না' বলার সুযোগ থাকে না।"
+          },
+          {
+            "en": "A verse elsewhere uses at-Tabari's own word in that direction. 4:165 says messengers were sent as bringers of good tidings and warners so that mankind will have no hujja, no argument, against Allah after the messengers. Neither at-Tabari nor Qatada cites that verse here; it is offered only as a reader's cross-reference. It helps explain how a proof delivered to a single king can still serve as a sign for readers long after.",
+            "bn": "কুরআনের আরেক আয়াতে তাবারীর নিজের শব্দটি এই দিকেই এসেছে। ৪:১৬৫ আয়াত বলে, রাসূলদের পাঠানো হয়েছে সুসংবাদদাতা ও সতর্ককারী হিসেবে, যাতে রাসূলদের পরে আল্লাহর বিরুদ্ধে মানুষের কোনো হুজ্জত বা অজুহাত না থাকে। তাবারী বা কাতাদা কেউই এখানে আয়াতটি উল্লেখ করেননি। পাঠকের সুবিধার জন্য শুধু পাশে রাখা হলো। এতে বোঝা যায়, একজন রাজার কাছে পৌঁছানো একটিমাত্র প্রমাণের কাহিনি কেন বহু পরে আসা পাঠকদের জন্যও নিদর্শন হয়ে থাকতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Signs the Verse Leaves Unlisted",
+          "bn": "যে নিদর্শনের তালিকা আয়াতে নেই"
+        },
+        "p": [
+          {
+            "en": "Al-Muyassar and as-Sa'di give the sultan a plural content. Al-Muyassar says Musa was sent with the signs and the evident miracles; as-Sa'di says with the clear signs and the evident miracles. As-Sa'di's sentence does not stop at this verse. It runs on, when Musa came with that clear authority, into the response that 51:39 records. His sentence carries the proof and what met it in a single breath.",
+            "bn": "মুয়াসসার আর সা'দী সুলতানের ভেতরে বহুবচনের বিষয় রাখেন। মুয়াসসার বলেন, মূসাকে পাঠানো হয়েছিল নিদর্শন আর প্রকাশ্য মুজিযাসহ। সা'দী বলেন, সুস্পষ্ট নিদর্শন আর প্রকাশ্য মুজিযাসহ। সা'দীর বাক্য এ আয়াতে এসে থামে না। 'মূসা যখন সেই স্পষ্ট প্রমাণ নিয়ে এলেন' বলে তা গড়িয়ে যায় সেই জবাবের দিকে, যা ৫১:৩৯ আয়াতে আছে। প্রমাণ আর তার সঙ্গে কী আচরণ হলো, দুটোই তাঁর একই বাক্যে, এক নিঃশ্বাসে।"
+          },
+          {
+            "en": "Neither of them, nor any other commentary fetched for this verse, lists which signs they were, and this article will not supply a list from elsewhere. The surah does not need a list at this point. Musa's mission to Pharaoh is told at length elsewhere, for example from 7:103, at 20:24, at 28:3 and in 79:15 to 79:17, and those passages carry the details in their own words.",
+            "bn": "তাঁরা দুজন, কিংবা এ আয়াতের জন্য দেখা অন্য কোনো তাফসীর, নিদর্শনগুলো কী কী ছিল তার তালিকা দেয় না। এ প্রবন্ধও বাইরে থেকে কোনো তালিকা এনে বসাবে না। এখানে সূরার তার দরকারও নেই। ফেরাউনের কাছে মূসার মিশনের কথা অন্য সূরাগুলোতে বিস্তারিত এসেছে। যেমন ৭:১০৩ থেকে, ২০:২৪ আয়াতে, ২৮:৩ আয়াতে, আর ৭৯:১৫ থেকে ৭৯:১৭ পর্যন্ত। খুঁটিনাটি সেসব আয়াত নিজের ভাষাতেই বলে।"
+          },
+          {
+            "en": "There is a fitness in the silence. A verse about a proof plain to anyone who sees it does not pause to describe the proof; it trusts the listener to know the story, which Ma'arif al-Qur'an says had been told many times already. What it asks of the reader is not new information but recognition: to see in a familiar account a proof given and seen, and to ask where the same pattern runs through one's own life.",
+            "bn": "এই নীরবতার মধ্যে একটা সংগতি আছে। যে আয়াত এমন প্রমাণের কথা বলে, যা দেখলেই বোঝা যায়, সে আয়াত প্রমাণের বর্ণনা দিতে থামে না। ধরে নেয়, শ্রোতা কাহিনিটা জানে। মাআরিফুল কুরআনও বলে, এ কাহিনি আগেই বহুবার বলা হয়েছে। পাঠকের কাছে আয়াত তাই নতুন তথ্য চায় না, চায় চিনে নেওয়া। চেনা এক কাহিনিতে দেখা: প্রমাণ দেওয়া হয়েছিল, চোখেও পড়েছিল। তারপর নিজেকে জিজ্ঞেস করা, নিজের জীবনের কোথায় এই একই ছক চলছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pharaoh's Court, Not Our Age",
+          "bn": "ফেরাউনের দরবার, আজকের যুগ নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse speaks of Pharaoh, and in al-Muyassar's and as-Sa'di's reading of his chiefs, as they were when Musa (AS) came to them. It describes what the text describes and licenses nothing against any living person or community. It gives no one the right to cast a present-day ruler, state, party or people as Pharaoh, or to turn this verse on a political opponent. The sign is addressed to the reader's own fear, not to the reader's enemies.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি কথা বলে ফেরাউনকে নিয়ে, আর মুয়াসসার ও সা'দীর পাঠে তার পারিষদবর্গকে নিয়ে, মূসা (আঃ) যখন তাদের কাছে এসেছিলেন, সেই সময়ের কথা। পাঠে যা আছে, আয়াত শুধু তা-ই বর্ণনা করে। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। আজকের কোনো শাসক, রাষ্ট্র, দল বা জাতিকে ফেরাউন সাজানোর অধিকার এটা কাউকে দেয় না। রাজনৈতিক প্রতিপক্ষের দিকে এ আয়াত তাক করারও না। নিদর্শনটা পাঠকের নিজের ভয়ের উদ্দেশে, পাঠকের শত্রুদের উদ্দেশে নয়।"
+          },
+          {
+            "en": "Nor do the sources fetched for this verse add anything outside it. None of the commentaries consulted attaches a hadith to it, and none gives an occasion of revelation; the narration about the winds in Ibn Kathir's abridged English for this passage belongs to 'Ad at 51:41. What follows the verse is only pointed to here: Pharaoh's turning away at 51:39, and at 51:40 his seizure with his soldiers in the sea, where the verse calls him blameworthy.",
+            "bn": "এ আয়াতের জন্য যে উৎসগুলো দেখা হয়েছে, সেগুলোও আয়াতের বাইরে কিছু যোগ করে না। কোনো তাফসীরই এর সঙ্গে কোনো হাদিস যুক্ত করেনি, কোনোটিই নাযিলের কোনো প্রেক্ষাপটও দেয়নি। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে এই অংশে বাতাস নিয়ে যে বর্ণনা আছে, তা ৫১:৪১ আয়াতে আদ জাতির প্রসঙ্গে। আয়াতের পরে যা আসে, এখানে শুধু তার দিকে ইশারা করা হলো। ৫১:৩৯ আয়াতে ফেরাউনের মুখ ফিরিয়ে নেওয়া, আর ৫১:৪০ আয়াতে সৈন্যসহ তাকে পাকড়াও করে সাগরে ফেলা, যেখানে আয়াত তাকে নিন্দনীয় বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Proof Has Arrived",
+          "bn": "প্রমাণ যখন পৌঁছে গেছে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's definition carries a quiet test. A proof that makes the truth clear to whoever sees it leaves only one question open, and the question is not about the proof. Pharaoh, as the next verse shows, saw and turned away. The reader of this surah has also been shown things: the earth and the self at 51:20 and 51:21, provision in the sky at 51:22, and the story of Lut's people just before. What has been done with them?",
+            "bn": "তাবারীর সংজ্ঞার ভেতরে নিঃশব্দে একটা পরীক্ষা লুকিয়ে আছে। যে প্রমাণ দেখলেই সত্য পরিষ্কার হয়ে যায়, তার পরে খোলা থাকে মাত্র একটা প্রশ্ন, আর সে প্রশ্ন প্রমাণ নিয়ে নয়। পরের আয়াত দেখায়, ফেরাউন দেখেছিল, তারপর মুখ ফিরিয়ে নিয়েছিল। এই সূরার পাঠককেও অনেক কিছু দেখানো হয়েছে। ৫১:২০ ও ৫১:২১ আয়াতে পৃথিবী আর নিজের সত্তা, ৫১:২২ আয়াতে আসমানে রিযিক, আর ঠিক আগে লূতের কওমের কাহিনি। সেগুলো নিয়ে কী করা হয়েছে?"
+          },
+          {
+            "en": "Qatada's word sharpens the question. If a clear proof is also a clear 'udhr, then what we already know is never neutral. Either it is acted on, or it becomes the very thing that removes our excuse. Most of us are not short of evidence about what Allah asks of us; we are short of response. This verse does not ask for a new sign. It asks whether the sign already delivered has been allowed to do its work in us.",
+            "bn": "কাতাদার শব্দ প্রশ্নটাকে আরও ধারালো করে। স্পষ্ট প্রমাণ যদি স্পষ্ট ওজরও হয়, তাহলে আমরা যা আগেই জানি, তা কখনো নিরপেক্ষ থাকে না। হয় সে অনুযায়ী আমল হয়, নয়তো সেটাই আমাদের ওজর কেড়ে নেয়। আল্লাহ আমাদের কাছে কী চান, সে বিষয়ে আমাদের বেশিরভাগের প্রমাণের অভাব নেই। অভাব সাড়া দেওয়ার। এ আয়াত নতুন কোনো নিদর্শন চায় না। জানতে চায়, যে নিদর্শন আগেই পৌঁছে গেছে, তাকে আমাদের ভেতরে কাজ করতে দেওয়া হয়েছে কি না।"
+          },
+          {
+            "en": "And on al-Muyassar's and as-Sa'di's reading, the sign is set out for those who fear the painful punishment. That fear is not treated as a weakness to be outgrown. It is what lets the story land. A reader who brings it to these eight words will find in Musa's mission not a quarrel from a distant past, but a mirror held up to the present, while the time to turn back still remains.",
+            "bn": "মুয়াসসার আর সা'দীর পাঠে নিদর্শনটা রাখা হয়েছে তাদের জন্য, যারা যন্ত্রণাদায়ক আযাবকে ভয় করে। এ ভয়কে এমন দুর্বলতা ধরা হয়নি, যা বড় হয়ে ঝেড়ে ফেলতে হবে। এই ভয়ই কাহিনিটাকে অন্তরে পৌঁছে দেয়। যে পাঠক এ ভয় নিয়ে আটটি শব্দের কাছে আসেন, তিনি মূসার মিশনে দূর অতীতের কোনো বিবাদ দেখবেন না। দেখবেন বর্তমানের সামনে ধরা এক আয়না, যতক্ষণ ফিরে আসার সময় এখনো বাকি।"
+          }
+        ]
+      }
+    ]
+  },
   "51:39": {
     "sections": [
       {
