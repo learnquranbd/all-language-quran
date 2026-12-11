@@ -55225,6 +55225,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Weigh a call to the truth by what it says, not by how ordinary or alone its bearer is; the loss lies in refusing it, not in following.",
     "lessonBn": "সত্যের ডাক মাপুন তার কথা দিয়ে, বাহক কতটা সাধারণ বা কতটা একা তা দিয়ে নয়; ক্ষতি তা প্রত্যাখ্যানে, অনুসরণে নয়।"
+  },
+  "54:31": {
+    "reflectionEn": "A fence of thorns around a herd looks solid on the day it is cut green. Leave it a season and it dries; let the animals push against it and it snaps into pieces the wind carries away. The verse uses that picture for a whole people. They had argued, refused, and struck at the sign sent to them, and the answer was not a long war. It was one cry, and then they were like the crumbled sticks of a pen. Nothing here invites me to point at anyone else. It asks what I lean on: my strength, my numbers, my plans. Is it still green, or already drying? And would any of it stand for a single moment against His command?",
+    "reflectionBn": "পশুর পালের চারপাশে কাঁটাঝোপের বেড়া, যেদিন কাঁচা ডাল কেটে বানানো হয় সেদিন বেশ মজবুতই দেখায়। একটা মৌসুম যেতেই ডালগুলো শুকিয়ে যায়। পশুরা গা ঘষলে মটমট করে ভেঙে পড়ে, আর বাতাস টুকরোগুলো উড়িয়ে নিয়ে যায়। আয়াতটি গোটা এক জাতির কথা বলতে এই ছবিটাই ব্যবহার করে। তারা তর্ক করেছিল, মানতে অস্বীকার করেছিল, তাদের কাছে পাঠানো নিদর্শনের উপর হাত তুলেছিল। জবাব এল কোনো দীর্ঘ যুদ্ধ হয়ে নয়, একটিমাত্র বিকট শব্দ হয়ে। তারপর তারা হয়ে গেল খোঁয়াড়ের গুঁড়িয়ে যাওয়া শুকনো ডালের মতো। এখানে অন্য কারও দিকে আঙুল তোলার কোনো ইশারা নেই। প্রশ্নটা আমার দিকেই: আমি কিসের উপর ভর দিয়ে আছি? নিজের শক্তি, লোকবল, পরিকল্পনা? সেগুলো কি এখনো সবুজ, নাকি শুকোতে শুরু করেছে? আর তাঁর হুকুমের সামনে এর কোনোটা কি এক মুহূর্তও টিকবে?",
+    "pointsEn": [
+      "What do I lean on as though it could never dry out, and what would be left of it after a single moment?",
+      "When a warning reaches me, do I weigh what it says, or how small the person bringing it seems?",
+      "Where have I taken delay for safety, assuming that because nothing has happened yet, nothing will?",
+      "What is still fresh in me now, health, time or influence, that I could put to good use before it dries?",
+      "Do I read the end of a ruined people as news about others, or as a question put to me?"
+    ],
+    "pointsBn": [
+      "কোন জিনিসের উপর আমি এমনভাবে ভর দিয়ে আছি, যেন তা কখনো শুকাবে না? এক মুহূর্ত পরে তার কতটুকু বাকি থাকবে?",
+      "কোনো সতর্কবাণী এলে আমি কি তার কথাটা যাচাই করি, নাকি যে নিয়ে এসেছে তাকে কত ছোট মনে হয় সেটাই মাপি?",
+      "কোথায় আমি দেরিকে নিরাপত্তা ভেবে বসে আছি, এই ভরসায় যে এখনো যেহেতু কিছু হয়নি, আর কিছু হবেও না?",
+      "স্বাস্থ্য, সময়, প্রভাব: আমার মধ্যে এখনো যা সজীব আছে, শুকিয়ে যাওয়ার আগে তা কোন ভালো কাজে লাগাতে পারি?",
+      "ধ্বংস হয়ে যাওয়া কোনো জাতির পরিণতির কথা পড়লে আমি কি তা অন্যদের খবর হিসেবে পড়ি, নাকি নিজের কাছে করা প্রশ্ন হিসেবে?"
+    ],
+    "lessonEn": "Nothing that looks green and strong stands against one command of Allah; use your freshness while it lasts, and heed a warning before it becomes your story.",
+    "lessonBn": "যা কিছু সবুজ আর মজবুত দেখায়, আল্লাহর এক হুকুমের সামনে তার কিছুই টেকে না। সজীবতা থাকতে থাকতে তা কাজে লাগান, আর সতর্কবাণী নিজের কাহিনি হয়ে ওঠার আগেই তা মেনে নিন।"
   }
 };
 

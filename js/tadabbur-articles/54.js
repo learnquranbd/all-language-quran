@@ -1935,6 +1935,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "54:31": {
+    "sections": [
+      {
+        "h": {
+          "en": "Eight Words After the Question",
+          "bn": "প্রশ্নের পরে আট শব্দ"
+        },
+        "p": [
+          {
+            "en": "Inna arsalna 'alayhim sayhatan wahidatan fa-kanu ka-hashimi l-muhtazir: indeed, We sent upon them one cry, and they became like the dry, crumbled stalks of the fence-maker. Eight Arabic words close the account of Thamud, the people of Salih (AS), which Surah al-Qamar begins at 54:23. The verse before, 54:30, had asked: so how were My punishment and My warnings? This verse is the answer, and it is brief. It describes no day, no hour and no place. It gives one cry, and one picture of what was left afterwards.",
+            "bn": "ইন্না আরসালনা আলাইহিম সাইহাতান ওয়াহিদাতান ফাকানূ কাহাশীমিল মুহতাযির: আমি তাদের উপর পাঠিয়েছিলাম একটিমাত্র বিকট শব্দ, ফলে তারা হয়ে গেল বেড়া-নির্মাতার শুকনো, গুঁড়িয়ে যাওয়া ডালপালার মতো। আরবিতে আটটি শব্দ। সূরা আল-কামার ৫৪:২৩ থেকে সালিহ (আঃ)-এর জাতি সামূদের যে কাহিনি শুরু করেছে, এ আয়াতে তা শেষ হয়। আগের আয়াত ৫৪:৩০ জিজ্ঞেস করেছিল: কেমন ছিল আমার শাস্তি আর আমার সতর্কবাণী? এ আয়াত তারই জবাব, আর জবাবটা খুব ছোট। কোন দিন, কোন প্রহর, কোন জায়গা, তার কোনো বিবরণ নেই। আছে কেবল একটি শব্দ, আর পরে যা পড়ে রইল তার একটি ছবি।"
+          },
+          {
+            "en": "The steps that led here have their own articles. The she-camel sent as a trial is treated under 54:27, and the companion who was called and struck her under 54:29, so neither is retold here. The refrain that follows in 54:32 is treated in its own place as well. This article stays with the verse's two halves: first the cry, whose it was and what the commentators say came with it; then the simile, which turns out to be the part they disagree about most, both in what the picture shows and in how one word is vowelled.",
+            "bn": "এখানে পৌঁছানোর আগের ধাপগুলো নিয়ে আলাদা প্রবন্ধ আছে। পরীক্ষা হিসেবে পাঠানো উষ্ট্রীর কথা ৫৪:২৭-এ, আর যে সঙ্গীকে ডাকা হলো এবং যে তাকে আঘাত করল তার কথা ৫৪:২৯-এ। তাই সেগুলো এখানে আবার বলা হবে না। পরের আয়াত ৫৪:৩২-এর ধুয়াটিও নিজের জায়গায় আলোচিত। এ প্রবন্ধ থাকবে আয়াতের দুই অংশ নিয়ে। প্রথমে শব্দটি: কার ছিল, আর তাফসীরকারদের মতে তার সঙ্গে কী এসেছিল। তারপর উপমাটি। দেখা যাবে, মতভেদ সবচেয়ে বেশি এখানেই। ছবিটা ঠিক কিসের, তা নিয়েও মতভেদ, আবার একটি শব্দের স্বরচিহ্ন নিয়েও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Cry Fell on Them",
+          "bn": "শব্দটি ছিল কার"
+        },
+        "p": [
+          {
+            "en": "Who gave the cry? The verse says only that Allah sent it. Three of the commentaries fetched for this verse name Jibril (AS). The Muyassar paraphrases: We sent Jibril upon them, and he cried out at them with one cry, and they perished to the last of them. Al-Qurtubi says the cry meant is the cry of Jibril, peace be upon him, and adds that the matter has already been discussed under Surah Hud. Al-Baghawi reports the same identification from 'Ata': he means the cry of Jibril.",
+            "bn": "শব্দটি কে করেছিল? আয়াত শুধু বলে, আল্লাহ তা পাঠিয়েছিলেন। এ আয়াতের জন্য দেখা তাফসীরগুলোর তিনটি জিবরাঈল (আঃ)-এর নাম নেয়। মুয়াসসার আয়াতটি এভাবে খুলে বলে: আমি তাদের উপর জিবরাঈলকে পাঠালাম, তিনি তাদের উদ্দেশে একটিমাত্র চিৎকার দিলেন, আর তারা শেষ ব্যক্তিটি পর্যন্ত ধ্বংস হয়ে গেল। কুরতুবী বলেন, এখানে জিবরাঈল আলাইহিস সালামের চিৎকারই উদ্দেশ্য, আর বিষয়টি সূরা হূদে আগেই আলোচিত হয়েছে। বাগাভী একই কথা আতা থেকে উদ্ধৃত করেন: এর দ্বারা জিবরাঈলের চিৎকার বোঝানো হয়েছে।"
+          },
+          {
+            "en": "At-Tabari does not tell the story again. He writes that he has already explained the matter of the cry, how it came to them, and the reports narrated about it, and that this spares him repeating it here. Al-Qurtubi likewise points back to Hud. Neither account is brought in from elsewhere, since the texts fetched for this verse do not give it. The Qur'an's own wording in Hud is short enough to cite: in 11:67 the cry, as-sayha, seized those who had done wrong, and they lay fallen prone in their homes.",
+            "bn": "তাবারী কাহিনিটা আবার বলেন না। তিনি লেখেন, শব্দটির বিষয়, তা কীভাবে তাদের কাছে এসেছিল, আর এ নিয়ে বর্ণিত আসারগুলো তিনি আগেই বলে এসেছেন। তাই এখানে আর পুনরাবৃত্তির দরকার নেই। কুরতুবীও সূরা হূদের দিকেই ইঙ্গিত করেন। এ আয়াতের জন্য দেখা লেখাগুলোতে সে বিবরণ নেই, তাই অন্য কোথাও থেকে তা এখানে টেনে আনা হলো না। তবে হূদে কুরআনের নিজের ভাষা এত ছোট যে উল্লেখ করা যায়: ১১:৬৭ আয়াতে বিকট শব্দ, আস-সাইহা, জালিমদের পাকড়াও করল, আর তারা নিজেদের ঘরে উপুড় হয়ে পড়ে রইল।"
+          },
+          {
+            "en": "As-Sa'di adds a second element. In his words, Allah sent upon them a cry and a quake, rajfa, which destroyed them to the last of them, and Allah saved Salih and those who believed with him. Rajfa is the word the Qur'an itself uses for Thamud's end in 7:78, where the quake seized them; 11:67 names the cry. As-Sa'di's short paraphrase holds the two together. No hadith attached to this verse appears in any of the commentaries fetched for it, so none is offered here.",
+            "bn": "সা'দী আরেকটি দিক যোগ করেন। তাঁর ভাষায়, আল্লাহ তাদের উপর পাঠালেন বিকট শব্দ আর ভূকম্পন, রাজফা, যা তাদের শেষজন পর্যন্ত ধ্বংস করে দিল। আর আল্লাহ সালিহ (আঃ) ও তাঁর সঙ্গে যারা ঈমান এনেছিল তাদের রক্ষা করলেন। সামূদের পরিণতির কথা বলতে কুরআন নিজেই ৭:৭৮ আয়াতে রাজফা শব্দটি ব্যবহার করেছে: ভূকম্পন তাদের পাকড়াও করল। আর ১১:৬৭ আয়াত বলে বিকট শব্দের কথা। সা'দীর ছোট্ট ব্যাখ্যায় দুই কথাই একসঙ্গে এসেছে। এ আয়াতের জন্য দেখা কোনো তাফসীরে এ আয়াতের সঙ্গে যুক্ত কোনো হাদীস নেই, তাই এখানেও কোনো হাদীস আনা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Gone to the Last of Them",
+          "bn": "শেষজন পর্যন্ত নিঃশেষ"
+        },
+        "p": [
+          {
+            "en": "What did the cry leave? Ibn Kathir's Arabic commentary says: they perished to the last of them, no remnant of them remained, and they went still and lifeless, khamadu wa hamadu, as dry crops and plants go still; and he says that more than one of the commentators said so. The Muyassar draws the same comparison with a practical detail. They became like dry crops, quick to break, of the kind that is set up as a fence around camels and livestock. Both keep the picture close to the field and the pasture.",
+            "bn": "বিকট শব্দটি কী রেখে গেল? ইবন কাসীরের আরবি তাফসীর বলে: তারা শেষজন পর্যন্ত ধ্বংস হলো, তাদের একজনও বাকি রইল না। তারা নিভে গেল, নিথর হয়ে গেল, খামাদূ ওয়া হামাদূ, যেমন শুকনো ফসল আর গাছপালা নিস্তেজ হয়ে পড়ে। তিনি জানান, একাধিক তাফসীরকার এ কথা বলেছেন। মুয়াসসার একই তুলনা টানে, সঙ্গে একটা ব্যবহারিক খুঁটিনাটি জুড়ে দিয়ে। তারা হয়ে গেল শুকনো ফসলের মতো, যা সহজেই ভেঙে যায়, আর যা দিয়ে উট ও গবাদিপশুর চারপাশে বেড়া দেওয়া হয়। দুজনেই ছবিটাকে রাখেন খেত আর চারণভূমির কাছাকাছি।"
+          },
+          {
+            "en": "At-Tabari's own explanation sets the before beside the after. He paraphrases: through their destruction by the cry, after their freshness while they lived and their fine appearance before their ruin, they became like the dried trees with which someone fenced an enclosure, after their growth had been handsome and their leaves green before they dried. In his reading the simile turns on that change. What had been green and living ends as dry wood in someone's fence, and the green that came before is part of the picture, not only the breakage that came after.",
+            "bn": "তাবারীর নিজের ব্যাখ্যা আগের অবস্থাকে পরের অবস্থার পাশে রাখে। তিনি খুলে বলেন: বিকট শব্দে ধ্বংস হয়ে তারা হয়ে গেল সেই শুকনো গাছের মতো, যা দিয়ে কেউ খোঁয়াড়ের বেড়া দিয়েছে। অথচ জীবিত থাকতে তারা ছিল সতেজ, ধ্বংসের আগে ছিল সুদর্শন, ঠিক যেমন শুকানোর আগে সেই গাছের বাড় ছিল সুন্দর, পাতা ছিল সবুজ। তাঁর পাঠে উপমাটির মূল কথা এই বদলটাই। যা ছিল সবুজ আর জীবন্ত, তা শেষ হলো কারও বেড়ার শুকনো কাঠ হয়ে। ছবিতে শুধু পরের ভাঙাচোরা অবস্থাই নেই, আগের সবুজটুকুও আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hashim and the Man Who Fences",
+          "bn": "হাশীম আর বেড়া-নির্মাতা"
+        },
+        "p": [
+          {
+            "en": "Two words carry the simile. The first is hashim. Several of the glosses quoted below use its verb for breaking and crumbling, and Sufyan ath-Thawri's gloss in al-Qurtubi makes it concrete: it is what scatters from an enclosure when you strike it with a stick. The same passage in al-Qurtubi notes that hashim is of the pattern fa'il in the sense of maf'ul, something broken rather than something that breaks. A broader sense is reported as well. Al-Qurtubi gives it as Ibn Zayd's: the Arabs call everything that was fresh and then dried hashim. Al-Baghawi states the same in his own voice, and at-Tabari's text closes on the same sentence.",
+            "bn": "উপমাটা দাঁড়িয়ে আছে দুটি শব্দের উপর। প্রথমটি হাশীম। নিচে যেসব ব্যাখ্যা আসবে, তার কয়েকটিতে এ শব্দের ক্রিয়াটি এসেছে ভাঙা আর গুঁড়িয়ে যাওয়ার অর্থে। কুরতুবীর উদ্ধৃত সুফিয়ান সাওরীর ব্যাখ্যা একে চোখের সামনে এনে দেয়: খোঁয়াড়ের বেড়ায় লাঠি দিয়ে আঘাত করলে যা ঝরে পড়ে, তা-ই হাশীম। কুরতুবীর একই অংশে আছে, শব্দটি ফাঈল ওজনে, কিন্তু অর্থ মাফঊলের, অর্থাৎ যা ভাঙে তা নয়, যা ভাঙা হয়েছে। এর একটা ব্যাপক অর্থও বর্ণিত আছে। কুরতুবী তা ইবন যায়দের কথা হিসেবে আনেন: যা কিছু তাজা ছিল তারপর শুকিয়ে গেছে, আরবরা তাকেই হাশীম বলে। বাগাভী নিজের ভাষায় একই কথা বলেন, আর তাবারীর আলোচনাও শেষ হয় এই বাক্যে।"
+          },
+          {
+            "en": "The second word is muhtazir. Al-Qurtubi explains that hazr means preventing, and that muhtazir is on the pattern ifta'ala: one says a man ihtazara over his camels when he gathers branches and lays them one on another to keep the cold of the wind and the predators away from them. He quotes the dictionary as-Sihah: al-muhtazir is the one who makes the enclosure, the hazira. He also records an idiom. A man of little good is called nakid al-hazira, and Abu 'Ubayd suggests that his wealth is called his hazira because he fences it in and holds it back.",
+            "bn": "দ্বিতীয় শব্দটি মুহতাযির। কুরতুবী বুঝিয়ে বলেন, হাযর মানে বাধা দেওয়া, আর মুহতাযির ইফতাআলা ওজনের শব্দ। কেউ যখন গাছের ডাল জড়ো করে একটার উপর আরেকটা সাজিয়ে দেয়, যাতে ঠান্ডা বাতাস আর হিংস্র জন্তু তার উটের কাছে না পৌঁছায়, তখন বলা হয় সে উটের উপর ইহতাযারা করেছে। তিনি আস-সিহাহ অভিধান থেকে উদ্ধৃত করেন: আল-মুহতাযির হলো সে, যে খোঁয়াড় বা হাযীরা বানায়। একটা বাগধারাও তিনি লিখে রাখেন। যার কাছ থেকে কল্যাণ কম আসে, তাকে বলা হয় নাকিদুল হাযীরা। আবু উবাইদের ধারণা, লোকটির সম্পদকে হাযীরা বলা হয়েছে, কারণ সে তা বেড়া দিয়ে আটকে রাখে, কাউকে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Burnt Bones or Wall Dust",
+          "bn": "পোড়া হাড়, নাকি দেয়ালের ধুলো"
+        },
+        "p": [
+          {
+            "en": "At-Tabari states plainly that the interpreters differ over what ka-hashimi l-muhtazir means, and he sets out the views with their chains. Some said it means burnt bones; they took it, he explains, as likening the people after their ruin to something a burner had burnt in his enclosure. He gives this from Ibn 'Abbas through two chains, in one as like burnt bones and in the other simply as the burnt, and from Qatadah as like burnt hashim. Al-Qurtubi also reports from Ibn 'Abbas, like decayed burnt bones, and says it is Qatadah's view; al-Baghawi gives the same from Qatadah.",
+            "bn": "তাবারী সোজাসুজি জানান, কাহাশীমিল মুহতাযিরের অর্থ নিয়ে ব্যাখ্যাকারদের মতভেদ আছে, আর সনদসহ মতগুলো তুলে ধরেন। কেউ বলেছেন, এর মানে পোড়া হাড়। তাবারী ব্যাখ্যা করেন, তারা ধ্বংসের পরের এই জাতিকে তুলনা করেছেন এমন কিছুর সঙ্গে, যা কোনো আগুন-দাতা নিজের খোঁয়াড়ে পুড়িয়েছে। এ মত তিনি ইবন আব্বাস (রাঃ) থেকে দুটি সনদে আনেন। একটিতে আছে পোড়া হাড়ের মতো, অন্যটিতে শুধু পোড়া জিনিস। কাতাদা থেকে আনেন: পোড়া হাশীমের মতো। কুরতুবীও ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, জীর্ণ পোড়া হাড়ের মতো, আর বলেন এটাই কাতাদার মত। বাগাভী কাতাদা থেকে একই কথা আনেন।"
+          },
+          {
+            "en": "Others said it means dust. At-Tabari reports from Sa'id ibn Jubayr: the dust that scatters from a wall. Al-Baghawi gives the same, and al-Qurtubi's version adds the occasion, dust scattering from walls on a windy day. Ibn Kathir records Sa'id's view and then weighs it: this is a strange saying, gharib, and the first is stronger, and Allah knows best. That verdict is Ibn Kathir's, and it is reported here as his. At-Tabari lists Sa'id's view among the others without ruling on it; his own opening paraphrase, given above, follows the picture of dried wood in a fence.",
+            "bn": "আরেক দল বলেছেন, এর মানে ধুলো। তাবারী সাঈদ ইবন জুবাইর থেকে বর্ণনা করেন: দেয়াল থেকে যে মাটি ঝরে ঝরে পড়ে। বাগাভীও একই কথা আনেন। কুরতুবীর বর্ণনায় সময়টাও আছে: ঝড়ো বাতাসের দিনে দেয়াল থেকে ঝরে পড়া মাটি। ইবন কাসীর সাঈদের মত উল্লেখ করে তার উপর রায় দেন: এটি গরীব, অর্থাৎ অপ্রচলিত মত, প্রথমটিই বেশি জোরালো, আর আল্লাহই ভালো জানেন। রায়টি ইবন কাসীরের, এখানে তাঁর রায় হিসেবেই বলা হলো। তাবারী সাঈদের মতকে অন্য মতগুলোর সঙ্গে রেখেছেন, আলাদা কোনো ফয়সালা দেননি। তবে তাঁর নিজের শুরুর ব্যাখ্যা, যা আগে এসেছে, বেড়ার শুকনো কাঠের ছবির দিকেই যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pens, Tents and Fallen Leaves",
+          "bn": "খোঁয়াড়, তাঁবু, ঝরা পাতা"
+        },
+        "p": [
+          {
+            "en": "A third group took muhtazir from the herdsman's pen. At-Tabari reports from Abu Ishaq: al-muhtazir is the shepherd's enclosure for sheep. From ad-Dahhak he reports a fuller version: the enclosure made for sheep dries out and becomes like hashim; it is the thorn with which the Arabs fence around their livestock against predators, and the hashim is the dry thorny wood. Ibn Kathir gives a close statement from Ibn Zayd: the Arabs used to put a fence of dry thorn around camels and livestock, and that is what ka-hashimi l-muhtazir means.",
+            "bn": "তৃতীয় একদল মুহতাযিরকে নিয়েছেন রাখালের খোঁয়াড় থেকে। তাবারী আবু ইসহাক থেকে বর্ণনা করেন: আল-মুহতাযির হলো ভেড়া-ছাগলের জন্য রাখালের ঘের। দাহহাক থেকে আনেন আরও বিস্তারিত রূপ: ছাগল-ভেড়ার জন্য বানানো ঘের শুকিয়ে হাশীমের মতো হয়ে যায়। এ হলো সেই কাঁটা, যা দিয়ে আরবরা হিংস্র জন্তুর হাত থেকে বাঁচাতে নিজেদের পশুর চারদিকে বেড়া দিত, আর সেই কাঁটাওয়ালা শুকনো ডালই হাশীম। ইবন কাসীর ইবন যায়দ থেকে কাছাকাছি একটি কথা আনেন: আরবরা উট আর গবাদিপশুর চারপাশে শুকনো কাঁটার বেড়া দিত, কাহাশীমিল মুহতাযির বলে সেটাই বোঝানো হয়েছে।"
+          },
+          {
+            "en": "Al-Qurtubi and al-Baghawi both give Ibn 'Abbas a version of this picture: al-muhtazir is the man who makes his sheep an enclosure of trees and thorns, and whatever falls from it and the sheep trample is the hashim. Al-Qurtubi then records two further glosses from Ibn 'Abbas. One is like grass that the sheep eat. The other is that they were like wheat that had been threshed and crushed, so that the muhtazir is the one who fences in his crop and the hashim is the broken ears and the straw. Al-Baghawi's report from Ibn Zayd is different again: old, worn trees that crumbled until the wind scattered them.",
+            "bn": "কুরতুবী ও বাগাভী দুজনেই ইবন আব্বাস (রাঃ)-এর নামে এ ছবির একটি রূপ আনেন: আল-মুহতাযির সেই লোক, যে গাছ আর কাঁটা দিয়ে নিজের ছাগল-ভেড়ার জন্য ঘের বানায়। তা থেকে যা ঝরে পড়ে আর পশুরা পায়ে মাড়ায়, সেটাই হাশীম। কুরতুবী এরপর ইবন আব্বাস (রাঃ) থেকে আরও দুটি ব্যাখ্যা লিখে রাখেন। একটি হলো, ছাগল-ভেড়া যে ঘাস খায় তার মতো। অন্যটি হলো, তারা হয়ে গিয়েছিল মাড়াই করা, গুঁড়িয়ে যাওয়া গমের মতো। সে হিসেবে মুহতাযির সেই লোক, যে নিজের ফসলের চারপাশে ঘের দেয়, আর হাশীম হলো শিষের ভাঙা টুকরো আর খড়। বাগাভীর বর্ণনায় ইবন যায়দের কথা আবার আলাদা: পুরোনো জীর্ণ গাছ, যা ভেঙে ভেঙে শেষে বাতাসে উড়ে গেছে।"
+          },
+          {
+            "en": "Three more views complete at-Tabari's list and Ibn Kathir's. Mujahid, in two of at-Tabari's chains, took it from the tent: a man breaking up the tent, and the hashim being the tent, which at-Tabari files as the broken pieces of its wood. Sufyan said it is the leaves: when the enclosure is struck with a stick, those leaves break off and fall. And Ibn Kathir reports as-Suddi: it is the desert pasture when it has dried, been burnt, and been blown away by the wind. None of these commentators sets one of the others aside except Ibn Kathir, in the single verdict already noted.",
+            "bn": "আরও তিনটি মত দিয়ে তাবারী ও ইবন কাসীরের তালিকা পূর্ণ হয়। তাবারীর দুটি সনদে মুজাহিদ একে নিয়েছেন তাঁবু থেকে: কেউ তাঁবু ভেঙে ফেলছে, আর হাশীম হলো সেই তাঁবু। তাবারী এ মতকে রাখেন তাঁবুর কাঠের ভাঙা টুকরো শিরোনামে। সুফিয়ান বলেছেন, এ হলো পাতা: ঘেরের বেড়ায় লাঠি দিয়ে আঘাত করলে সেই পাতাগুলো ভেঙে ঝরে পড়ে। আর ইবন কাসীর সুদ্দী থেকে বর্ণনা করেন: এ হলো মরুভূমির চারণভূমি, যখন তা শুকিয়ে যায়, পুড়ে যায়, আর বাতাস তা উড়িয়ে নিয়ে যায়। এসব তাফসীরকারের কেউ অন্য কারও মত বাতিল করেননি, ব্যতিক্রম কেবল ইবন কাসীর, তাঁর যে একটি রায়ের কথা আগেই বলা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fence-Maker or Fenced Enclosure",
+          "bn": "ঘের-নির্মাতা, নাকি ঘের"
+        },
+        "p": [
+          {
+            "en": "The disagreement reaches the vowels as well. Al-Qurtubi reports that al-Hasan, Qatadah and Abu l-'Aliya read al-muhtazar, with a on the za', meaning the enclosure itself, while the rest read al-muhtazir, with i, meaning the owner of the enclosure. He sums it up: whoever reads i makes it the doer, and whoever reads a makes it the thing acted upon. Al-Mahdawi, as al-Qurtubi relays him, offers two ways to take the a reading: as a verbal noun, giving like the hashim of fencing, or as the trees from which the enclosure is made.",
+            "bn": "মতভেদ স্বরচিহ্ন পর্যন্তও গড়িয়েছে। কুরতুবী জানান, হাসান, কাতাদা ও আবুল আলিয়া পড়তেন আল-মুহতাযার, যোয়া হরফে যবর দিয়ে, আর তাঁদের উদ্দেশ্য ছিল খোঁয়াড়টি নিজেই। বাকিরা পড়েছেন আল-মুহতাযির, যের দিয়ে, যার অর্থ খোঁয়াড়ের মালিক। কুরতুবী সারকথা বলেন এভাবে: যে যের দিয়ে পড়ে, সে একে কর্তা বানায়, আর যে যবর দিয়ে পড়ে, সে একে কর্ম বানায়। কুরতুবীর উদ্ধৃতিতে মাহদাভী যবরের পাঠ বোঝার দুটি পথ দেখান। এক, একে ক্রিয়াবাচক বিশেষ্য ধরা, তখন অর্থ হয় বেড়া দেওয়ার হাশীমের মতো। দুই, এ হলো সেই গাছ, যা থেকে খোঁয়াড় বানানো হয়।"
+          },
+          {
+            "en": "At-Tabari comes to the same question through Ibn 'Abbas. He says that nothing in the report tells him how Ibn 'Abbas read the word. He took the gloss of burnt bones as fitting the reading of the great cities, with i, yet allows that Ibn 'Abbas may have read it with a, the muhtazar then describing the hashim and joined to its own description, in the way the Qur'an says haqq al-yaqin, the truth of certainty, in 56:95. He adds that al-Hasan and Qatadah are reported to have read it so and to have explained it as Ibn 'Abbas did.",
+            "bn": "তাবারী একই প্রশ্নে পৌঁছান ইবন আব্বাস (রাঃ)-এর বর্ণনা ধরে। তিনি বলেন, বর্ণনাটিতে এমন কিছু নেই যা থেকে বোঝা যায় ইবন আব্বাস (রাঃ) শব্দটি কীভাবে পড়তেন। পোড়া হাড়ের ব্যাখ্যাকে তিনি বড় শহরগুলোর প্রচলিত পাঠ, অর্থাৎ যেরের পাঠের সঙ্গে মিলিয়ে নিয়েছেন। তবু সম্ভাবনা রাখেন যে ইবন আব্বাস (রাঃ) হয়তো যবর দিয়ে পড়তেন। তখন মুহতাযার হবে হাশীমের বিশেষণ, আর বিশেষ্যকে তার নিজের বিশেষণের সঙ্গে জুড়ে দেওয়া হয়েছে, যেমন ৫৬:৯৫ আয়াতে কুরআন বলে হাক্কুল ইয়াকীন, নিশ্চিত সত্য। তিনি যোগ করেন, হাসান ও কাতাদা এভাবে পড়তেন বলে বর্ণিত আছে, আর তাঁরাও ইবন আব্বাস (রাঃ)-এর মতোই ব্যাখ্যা করতেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Every Picture Shares",
+          "bn": "সব ছবির অভিন্ন রেখা"
+        },
+        "p": [
+          {
+            "en": "Laid side by side, the pictures differ in material and agree in shape. Bones, dust, a thorn fence, tent wood, leaves, chaff, desert grass: each is something that was once whole, or green, or living, and is now dry, broken and loose enough for the wind or a passing hoof to carry off. The common ground, recorded in three of the texts, is the sentence that the Arabs call whatever was fresh and then dried hashim. This article leaves the choice among the pictures where the commentators left it. The verse needed only one cry, and everything that had stood became that.",
+            "bn": "ছবিগুলো পাশাপাশি রাখলে দেখা যায়, উপাদান আলাদা, কিন্তু আকার এক। হাড়, ধুলো, কাঁটার বেড়া, তাঁবুর কাঠ, পাতা, খড়, মরুভূমির ঘাস। প্রতিটিই একসময় ছিল আস্ত, কিংবা সবুজ, কিংবা জীবন্ত। এখন তা শুকনো, ভাঙা, এত আলগা যে বাতাস বা পথচলতি পশুর খুর তাকে উড়িয়ে নিতে পারে। অভিন্ন জায়গাটা তিনটি তাফসীরে লেখা আছে: যা কিছু তাজা ছিল তারপর শুকিয়ে গেছে, আরবরা তাকে হাশীম বলে। কোন ছবিটা নেওয়া হবে, তাফসীরকারেরা যেখানে সে প্রশ্ন খোলা রেখেছেন, এ প্রবন্ধও সেখানেই রাখল। আয়াতের দরকার হয়েছিল মাত্র একটি শব্দের, আর যা কিছু দাঁড়িয়ে ছিল সবই হয়ে গেল ওই রকম।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes what it describes: one ancient people, Thamud, who rejected their messenger and were ended by one cry, while, as as-Sa'di notes, Salih (AS) and those who believed with him were saved. It licenses nothing against any living person or community, and no one alive may be called Thamud on the strength of it. What it leaves the reader is a question about himself. Whatever in him is green today, strength, time or standing, was given to him, and the verse shows how little it takes for green to become hashim.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াত যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে: প্রাচীন এক জাতি সামূদ, যারা নিজেদের রাসূলকে প্রত্যাখ্যান করেছিল আর একটিমাত্র বিকট শব্দে শেষ হয়ে গিয়েছিল। সা'দী যেমন বলেন, সালিহ (আঃ) আর তাঁর সঙ্গে যারা ঈমান এনেছিল, তারা রক্ষা পেয়েছিল। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। এ আয়াতের জোরে আজকের কাউকে সামূদ বলে ডাকার অধিকার কারও নেই। পাঠকের জন্য আয়াতটি রেখে যায় নিজেকে নিয়ে একটি প্রশ্ন। শক্তি, সময়, মর্যাদা, আজ তার যা কিছু সবুজ, সবই তাকে দেওয়া হয়েছে। আর আয়াতটি দেখায়, সবুজের হাশীম হয়ে যেতে কত অল্পই লাগে।"
+          }
+        ]
+      }
+    ]
+  },
   "54:32": {
     "sections": [
       {
