@@ -54289,6 +54289,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Every soul tastes the first death once; live so that after it you are among those who taste no other and whom Allah has shielded from the Fire.",
     "lessonBn": "প্রত্যেক প্রাণ একবার প্রথম মৃত্যুর স্বাদ নেবে। এমনভাবে বাঁচুন, যেন তার পরে আপনি তাদের দলে থাকেন যারা আর কোনো মৃত্যু চাখবে না, আর যাদের আল্লাহ আগুন থেকে রক্ষা করেছেন।"
+  },
+  "48:2": {
+    "reflectionEn": "The treaty had stung, and on the road home came a sentence of gifts: that Allah may forgive you what came before and what came after, complete His favour upon you, and guide you on a straight path. A promise like that could have been heard as leave to rest. The one who received it heard it as a reason to stand longer. He prayed at night until his feet swelled, and when asked why, he answered that he wanted to be a grateful servant. Most of us treat relief as permission to slow down. Here relief is answered with thanks, and thanks is shown with the body as well as the tongue. What has Allah already given me, and what have I given back for it?",
+    "reflectionBn": "চুক্তির শর্তগুলো মনে লেগেছিল। ঘরে ফেরার পথে তখন এলো উপহারে ভরা একটি বাক্য: যাতে আল্লাহ তোমার আগের ও পরের ত্রুটি ক্ষমা করেন, তোমার উপর তাঁর নিয়ামত পূর্ণ করেন আর তোমাকে সরল পথে চালান। এমন প্রতিশ্রুতি শুনে কেউ ভাবতে পারত, এবার একটু বিশ্রাম। যাঁকে তা দেওয়া হয়েছিল, তিনি শুনলেন আরও দীর্ঘ সময় দাঁড়ানোর ডাক হিসেবে। রাতে নামাজে দাঁড়িয়ে থাকতেন, পা ফুলে যেত। কারণ জিজ্ঞেস করলে বললেন, তিনি কৃতজ্ঞ বান্দা হতে চান। আমরা অনেকেই স্বস্তি পেলে ঢিলে হয়ে যাই। এখানে স্বস্তির জবাব শুকরিয়া, আর সেই শুকরিয়া শুধু মুখে নয়, শরীরেও। আল্লাহ আমাকে যা দিয়ে রেখেছেন, তার বদলে আমি কী ফিরিয়ে দিয়েছি?",
+    "pointsEn": [
+      "Which favour in my life have I received so long ago that I have stopped thanking Allah for it?",
+      "When a worry is lifted from me, does my worship grow, or does it quietly shrink?",
+      "Do I give thanks only with words, or does it show in how I pray, give and spend my time?",
+      "Is there a hard agreement I accepted for the sake of what is right that I still resent, and can I see any good it has opened?",
+      "Do I ask Allah daily to keep me on the straight path, or do I assume I already own it?"
+    ],
+    "pointsBn": [
+      "জীবনের কোন নিয়ামত আমি এত আগে পেয়েছি যে তার জন্য আল্লাহর শুকরিয়া আদায় করা ভুলেই গেছি?",
+      "কোনো দুশ্চিন্তা সরে গেলে আমার ইবাদত কি বাড়ে, নাকি চুপচাপ কমে আসে?",
+      "আমার শুকরিয়া কি শুধু মুখের কথায়, নাকি নামাজে, দানে আর সময়ের ব্যবহারেও তার ছাপ পড়ে?",
+      "ন্যায়ের খাতিরে মেনে নেওয়া কোনো কঠিন সমঝোতা কি এখনো মনে খচখচ করে? তা থেকে কোনো কল্যাণের দরজা খুলেছে কি না, দেখতে পাই?",
+      "সরল পথে অটল রাখার জন্য আমি কি রোজ আল্লাহর কাছে চাই, নাকি ধরে নিয়েছি সে পথ আমার হাতে এসেই গেছে?"
+    ],
+    "lessonEn": "Allah's favour is answered with thanks shown in worship, not with ease; receiving more is a reason to stand longer before Him.",
+    "lessonBn": "আল্লাহর নিয়ামতের জবাব আরাম নয়, ইবাদতে প্রকাশ পাওয়া শুকরিয়া; বেশি পাওয়া মানে তাঁর সামনে আরও দীর্ঘ সময় দাঁড়ানোর কারণ।"
   }
 };
 

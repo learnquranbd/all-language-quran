@@ -159,6 +159,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "48:2": {
+    "sections": [
+      {
+        "h": {
+          "en": "Fifteen Words, Four Gifts",
+          "bn": "পনেরো শব্দে চার দান"
+        },
+        "p": [
+          {
+            "en": "Li-yaghfira laka Allahu ma taqaddama min dhanbika wa ma ta'akhkhar: that Allah may forgive you what came before of your dhanb and what came after, complete His favour upon you, and guide you on a straight path. The verse opens with a particle of purpose and leans back on 48:1, where Allah tells the Prophet ﷺ that He has opened for him a clear opening. Fifteen Arabic words carry three gifts, and 48:3 adds a fourth, a mighty aid. Al-Muyassar reads the run as one thought: We opened it for you and made it easy, so that Allah may forgive you.",
+            "bn": "লিয়াগফিরা লাকাল্লাহু মা তাকাদ্দামা মিন যাম্বিকা ওয়া মা তাআখখারা: যাতে আল্লাহ তোমার আগের ও পরের যাম্ব ক্ষমা করেন, তোমার উপর তাঁর নিয়ামত পূর্ণ করেন আর তোমাকে সরল পথে চালান। আয়াতের শুরুতে উদ্দেশ্য বোঝানোর একটি অব্যয়, যা পেছনে ৪৮:১-এর সঙ্গে জুড়ে আছে। সেখানে আল্লাহ নবী ﷺ-কে জানিয়েছেন, তিনি তাঁর জন্য এক সুস্পষ্ট বিজয়ের দরজা খুলে দিয়েছেন। আরবিতে মাত্র পনেরোটি শব্দ, তাতে তিনটি দান। ৪৮:৩ যোগ করে চতুর্থটি, প্রবল সাহায্য। মুয়াসসার পুরো অংশটিকে এক চিন্তা হিসেবে পড়ে: বিজয়টা আমি তোমার জন্য খুলে দিয়েছি, সহজ করে দিয়েছি, যাতে আল্লাহ তোমাকে ক্ষমা করেন।"
+          },
+          {
+            "en": "At-Tabari places the surah's descent on the road back from al-Hudaybiyya, after the truce with Quraysh; the article on 48:1 tells that day and its hard terms. One line of it belongs here. Anas, in Sahih Muslim (1786), reports that when these verses came down to a grieving camp, the Prophet ﷺ said a verse had descended on him that was dearer to him than the whole world. The Companions' question that followed, and what there was for them, is told in the 48:4 article. This one stays with the gifts named to him, and with how he answered them.",
+            "bn": "তাবারী সূরাটির অবতরণের সময় বলেন হুদাইবিয়া থেকে ফেরার পথে, কুরাইশের সঙ্গে সন্ধির পর। সেই দিন আর তার কঠিন শর্তের কথা ৪৮:১-এর প্রবন্ধে আছে। এখানে শুধু একটি কথা প্রাসঙ্গিক। সহীহ মুসলিমে (১৭৮৬) আনাস (রাঃ) জানান, শোকে ভারী শিবিরে যখন এই আয়াতগুলো নামল, নবী ﷺ বললেন, তাঁর উপর এমন এক আয়াত নেমেছে যা তাঁর কাছে গোটা দুনিয়ার চেয়েও প্রিয়। এরপর সাহাবিরা জানতে চাইলেন তাঁদের জন্য কী আছে, সেই প্রশ্ন আর তার জবাব ৪৮:৪-এর প্রবন্ধে। এই প্রবন্ধ থাকবে তাঁকে দেওয়া দানগুলো নিয়ে, আর তিনি সেগুলোর জবাব কীভাবে দিলেন তা নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Lam Gathers",
+          "bn": "লাম যা একসঙ্গে বাঁধে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi gives Ibn al-Anbari's view that the sense does not stop at fathan mubina, because the forgiveness is tied to the opening: as if Allah said, We opened for you a clear opening so that He might gather for you, with the opening, forgiveness, and through it all that would cool your eye in this world and the next. Abu Hatim as-Sijistani took the li- as the lam of an oath. Al-Qurtubi calls that a mistake, since an oath's lam takes no kasra and puts no verb in the subjunctive. Al-Baghawi reads the same lam of purpose: forgiveness gathered with the completed favour of the opening.",
+            "bn": "কুরতুবী ইবনুল আম্বারীর মত উদ্ধৃত করেন: ফাতহান মুবীনা বলেই কথা থামেনি, কারণ ক্ষমার সম্পর্ক বিজয়ের সঙ্গে। যেন আল্লাহ বলছেন, আমি তোমার জন্য সুস্পষ্ট বিজয় খুলে দিয়েছি, যাতে বিজয়ের সঙ্গে ক্ষমাও তোমার জন্য একত্র করি, আর তার মাধ্যমে দুনিয়া ও আখিরাতে তোমার চোখ জুড়ানোর সবকিছু জড়ো করি। আবু হাতিম সিজিস্তানী এই লামকে কসমের লাম ধরেছিলেন। কুরতুবী একে ভুল বলেন। কসমের লামে যের হয় না, আর তা ক্রিয়াকে যবরযুক্তও করে না। বাগাভীও একে উদ্দেশ্যের লাম হিসেবে পড়েন: বিজয়ের পূর্ণ নিয়ামতের সঙ্গে ক্ষমা একত্র হলো।"
+          },
+          {
+            "en": "Az-Zamakhshari, quoted by al-Qurtubi, faces the obvious objection: how is the conquest made a cause of forgiveness? It is not, he answers. It is made the occasion for four things to meet: forgiveness, the completed favour, guidance on the straight path and the mighty aid of 48:3, joining for the Prophet ﷺ the honour of both worlds. He allows a second sense too: the conquest, as striving against an enemy, may itself be a cause of forgiveness and reward. He speaks of the conquest of Makka; the 48:1 article sets out which opening others took it to be.",
+            "bn": "কুরতুবী যামাখশারীর বক্তব্য আনেন, যিনি সরাসরি আপত্তিটা তোলেন: বিজয় কীভাবে ক্ষমার কারণ হয়? তাঁর উত্তর, বিজয়কে ক্ষমার কারণ বানানো হয়নি। বিজয় হলো চারটি জিনিস একসঙ্গে মেলার উপলক্ষ: ক্ষমা, পূর্ণ নিয়ামত, সরল পথের হিদায়াত আর ৪৮:৩-এর প্রবল সাহায্য। এভাবে নবী ﷺ-এর জন্য দুই জাহানের সম্মান একত্র হলো। তিনি দ্বিতীয় একটি অর্থও মেনে নেন: শত্রুর বিরুদ্ধে জিহাদ হিসেবে বিজয় নিজেও ক্ষমা ও সওয়াবের কারণ হতে পারে। তিনি মক্কা বিজয়ের কথা বলেন। অন্যরা কোন বিজয় বুঝেছেন, তা ৪৮:১-এর প্রবন্ধে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Opening Drew Down",
+          "bn": "বিজয় যা টেনে আনল"
+        },
+        "p": [
+          {
+            "en": "Others say what in the opening drew the forgiveness. As-Sa'di, adding 'and Allah knows best', names the many acts of obedience it led to, people entering the religion in large numbers, and the terms the Prophet ﷺ bore, which only the messengers of firm resolve could bear with patience. He counts the verse among the Prophet's greatest merits. Al-Muyassar names the obedience and the hardships carried. Ma'arif al-Qur'an stresses the crowds who entered Islam afterwards, the credit for whose call goes to him; more reward, it says, brings forgiveness with it.",
+            "bn": "কেউ কেউ বলেছেন, বিজয়ের কোন দিকটা ক্ষমা টেনে এনেছে। সা'দী 'আল্লাহই ভালো জানেন' বলে তিনটি কারণ দেখান: বিজয়ের ফলে অসংখ্য আনুগত্যের কাজ হয়েছে, দলে দলে মানুষ দ্বীনে ঢুকেছে, আর নবী ﷺ এমন সব শর্ত সয়ে নিয়েছেন যা দৃঢ় সংকল্পের রাসূলগণ ছাড়া কেউ ধৈর্যের সঙ্গে সইতে পারতেন না। তাঁর মতে এ আয়াত নবী ﷺ-এর সবচেয়ে বড় মর্যাদাগুলোর একটি। মুয়াসসার আনুগত্য আর বয়ে নেওয়া কষ্টের কথা বলে। মাআরিফুল কুরআন জোর দেয় সন্ধির পর ইসলামে আসা বিপুল মানুষের উপর, যাদের দাওয়াতের কৃতিত্ব তাঁরই। তার কথায়, সওয়াব বাড়লে ক্ষমাও সঙ্গে আসে।"
+          },
+          {
+            "en": "Ibn Kathir finds the cause in obedience. Al-Bukhari (2731), in a long narration from al-Miswar ibn Makhrama and Marwan, records the moment the Prophet's camel knelt on the way. Part of it reads: The Prophet (ﷺ) said, \"Al-Qaswa' has not become stubborn, for stubbornness is not her habit, but she was stopped by Him Who stopped the elephant.\" Then he said, \"By the Name of Him in Whose Hands my soul is, if they (i.e. the Quraish infidels) ask me anything which will respect the ordinances of Allah, I will grant it to them.\" Ibn Kathir says that when he obeyed in this and accepted the peace, this verse came.",
+            "bn": "ইবন কাসীর কারণ খোঁজেন আনুগত্যে। বুখারী (২৭৩১) মিসওয়ার ইবন মাখরামা ও মারওয়ান থেকে এক দীর্ঘ বর্ণনায় সেই মুহূর্তের কথা লিখেছেন, যখন পথে নবী ﷺ-এর উটনী বসে পড়ল। তার একাংশ: নবী ﷺ বললেন, \"কাসওয়া অবাধ্য হয়নি, অবাধ্যতা তার স্বভাব নয়। বরং যিনি হাতিকে আটকে রেখেছিলেন, তিনিই তাকে আটকেছেন।\" তারপর বললেন, \"যাঁর হাতে আমার প্রাণ, তাঁর কসম, তারা (কুরাইশ) যদি আমার কাছে এমন কোনো প্রস্তাব চায় যাতে আল্লাহর নির্ধারিত পবিত্রতার সম্মান থাকে, আমি তা তাদের দেব।\" (আমাদের অনুবাদ) ইবন কাসীর বলেন, এতে তিনি যখন আল্লাহর আনুগত্য করলেন আর সন্ধি মেনে নিলেন, তখন এই আয়াত এলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before and After What?",
+          "bn": "কিসের আগে, কিসের পরে?"
+        },
+        "p": [
+          {
+            "en": "Before and after what? Al-Qurtubi says the interpreters differed and lists the answers. Mujahid: before the mission and after it; Ma'arif al-Qur'an gives the same, citing al-Mazhari. Others: before the opening and after, or before this verse came down and after. Sufyan ath-Thawri: the earlier is what was done in the Jahiliyya before revelation, the later all that was not done, and al-Qurtubi says al-Wahidi held it too. Al-Baghawi reads that second half as emphasis, as one says he gave to those who saw him and those who did not.",
+            "bn": "কিসের আগে, কিসের পরে? কুরতুবী বলেন, তাফসীরকারেরা এখানে মতভেদ করেছেন, তারপর উত্তরগুলো সাজান। মুজাহিদের মতে নবুওয়াতের আগে ও পরে। মাআরিফুল কুরআন মাযহারীর বরাতে একই কথা বলে। অন্যদের মতে বিজয়ের আগে ও পরে, কিংবা এই আয়াত নাযিলের আগে ও পরে। সুফইয়ান সাওরীর মতে আগেরটা জাহিলিয়াতে ওহী আসার আগে যা করা হয়েছে, আর পরেরটা যা কখনো করা হয়নি তার সবই। কুরতুবী জানান, ওয়াহিদীরও এই মত। বাগাভী দ্বিতীয় অংশকে জোর দেওয়ার ধরন বলে ব্যাখ্যা করেন, যেমন বলা হয়: যে তাকে দেখেছে আর যে দেখেনি, সবাইকে সে দিয়েছে।"
+          },
+          {
+            "en": "'Ata' al-Khurasani, in both al-Qurtubi and al-Baghawi, moves the words elsewhere: the earlier is the dhanb of the Prophet's parents Adam and Hawwa, the later the sins of his ummah, forgiven, al-Baghawi adds, by his blessing and by his prayer. Abu 'Ali ar-Rudhbari, in al-Qurtubi: had you any sin, old or new, We would forgive it. Ma'arif al-Qur'an holds that prophets are protected from sin, and that dhanb said of them is measured against their lofty station. This article takes no side between these readings and says nothing in its own voice of any fault of his; the article on 47:19 and 47:20 sets out the wider question.",
+            "bn": "আতা খুরাসানী, কুরতুবী ও বাগাভী দুজনের বর্ণনায়, কথাটিকে অন্যদিকে নিয়ে যান। আগেরটা নবী ﷺ-এর আদি পিতামাতা আদম (আঃ) ও হাওয়ার যাম্ব, আর পরেরটা তাঁর উম্মতের গুনাহ। বাগাভী যোগ করেন, প্রথমটা ক্ষমা হয় তাঁর বরকতে, দ্বিতীয়টা তাঁর দোয়ায়। কুরতুবীর বর্ণনায় আবু আলী রুযবারীর ব্যাখ্যা: তোমার যদি পুরোনো বা নতুন কোনো গুনাহ থাকত, আমি তা মাফ করে দিতাম। মাআরিফুল কুরআনের মত, নবীরা গুনাহ থেকে সুরক্ষিত, আর তাঁদের বেলায় যাম্ব শব্দটা মাপা হয় তাঁদের উঁচু মর্যাদার নিরিখে। এ প্রবন্ধ এসব মতের কোনো পক্ষ নেয় না, নিজের ভাষায় তাঁর কোনো ত্রুটির কথাও বলে না। বৃহত্তর প্রশ্নটি ৪৭:১৯ ও ৪৭:২০-এর প্রবন্ধে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Thanked, Then Forgiven",
+          "bn": "শুকরিয়ার পথে মাগফিরাত"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's own reading begins under 48:1 and runs on into this verse. We judged in your favour, he paraphrases, so that you would thank and praise your Lord for the opening, glorify Him and ask His forgiveness; then He would forgive you, for doing so, what came before the opening and what came after it, as long as you thanked Him and asked. He chose this, he says, because of 110:1 to 110:3, which tell the Prophet ﷺ, when Allah's help and the opening come, to glorify his Lord with praise and ask His forgiveness.",
+            "bn": "তাবারীর নিজের ব্যাখ্যা শুরু হয় ৪৮:১-এর আলোচনায়, তারপর গড়িয়ে আসে এই আয়াতে। তাঁর ভাষ্যে কথাটা এমন: আমি তোমার পক্ষে ফয়সালা দিয়েছি, যাতে তুমি এই বিজয়ের জন্য রবের শুকরিয়া আদায় করো, তাঁর প্রশংসা করো, তাঁর তাসবীহ পড়ো আর তাঁর কাছে ক্ষমা চাও। তা করলে তিনি তোমার বিজয়ের আগের যাম্ব আর বিজয়ের পরের যাম্ব মাফ করবেন, যতদিন তুমি শুকরিয়া আদায় করো আর ক্ষমা চাও। এ মত বেছে নেওয়ার কারণ হিসেবে তিনি ১১০:১ থেকে ১১০:৩ দেখান। সেখানে নবী ﷺ-কে বলা হয়েছে, আল্লাহর সাহায্য আর বিজয় এলে রবের প্রশংসাসহ তাসবীহ পড়তে আর তাঁর কাছে ক্ষমা চাইতে।"
+          },
+          {
+            "en": "Al-Baghawi and al-Qurtubi summarise him otherwise, as before the mission and up to this revelation; in the text read here he gives that view to 'some'. His own sentence calls the verse news of a reward for thanks, proved by a sound report he cites without a collection. Sahih Muslim (2819) has it: \"Mughira b. Shu'ba reported that Allah's Apostle (ﷺ) worshipped so much that his feet were swollen. It was said to him: (Why do you undergo so much hardship despite the fact that) Allah has pardoned for you your earlier and later sins? Thereupon he said: May I not (prove myself) to be a grateful servant (of Allah)?\"",
+            "bn": "বাগাভী ও কুরতুবী তাবারীর মতকে অন্যভাবে সংক্ষেপ করেন: নবুওয়াতের আগে থেকে এই আয়াত নাযিল হওয়া পর্যন্ত। অথচ এখানে পড়া তাবারীর লেখায় এই মতটি তিনি দিয়েছেন 'কারও কারও' নামে। তাঁর নিজের বাক্যে আয়াতটি নবী ﷺ-এর শুকরিয়ার প্রতিদানের খবর। প্রমাণ হিসেবে তিনি একটি সহীহ বর্ণনা আনেন, কোনো সংকলনের নাম ছাড়া। সহীহ মুসলিমে (২৮১৯) তা আছে: মুগীরা ইবন শু'বা (রাঃ) বলেন, আল্লাহর রাসূল ﷺ এত ইবাদত করতেন যে তাঁর পা ফুলে যেত। তাঁকে বলা হলো, এত কষ্ট কেন করছেন, আল্লাহ তো আপনার আগের ও পরের গুনাহ মাফ করে দিয়েছেন? তিনি বললেন, \"আমি কি কৃতজ্ঞ বান্দা হব না?\" (আমাদের অনুবাদ)"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Forgiven, and Still Asking",
+          "bn": "ক্ষমা পেয়েও ক্ষমা চাওয়া"
+        },
+        "p": [
+          {
+            "en": "At-Tabari adds that the Prophet ﷺ used to say he sought Allah's forgiveness and repented to Him a hundred times a day. Ibn Majah (3815) records that wording from Abu Hurayra and gives it no grading. Sahih Muslim (2702), in a report not attached to this verse, has: \"Al-Agharr al-Muzani, who was one amongst the Companions (of the Holy Prophet) reported that Allah's Messenger (ﷺ) said: There is (at times) some sort of shade upon my heart, and I seek forgiveness from Allah a hundred times a day.\" From that daily asking at-Tabari argues that the promise is forgiveness met by thanks and asking, not an account closed.",
+            "bn": "তাবারী আরও বলেন, নবী ﷺ বলতেন, তিনি দিনে একশ বার আল্লাহর কাছে ক্ষমা চান আর তাঁর দিকে তওবা করেন। ইবন মাজাহ (৩৮১৫) আবু হুরায়রা (রাঃ) থেকে এই শব্দে বর্ণনাটি এনেছেন, কোনো মান উল্লেখ করেননি। সহীহ মুসলিমে (২৭০২) এই আয়াতের সঙ্গে সম্পর্কহীন একটি বর্ণনায় আছে: সাহাবি আগার আল-মুযানী (রাঃ) জানান, আল্লাহর রাসূল ﷺ বলেছেন, \"আমার অন্তরে কখনো কখনো এক ধরনের আবরণ পড়ে, আর আমি দিনে একশ বার আল্লাহর কাছে ক্ষমা চাই।\" (আমাদের অনুবাদ) প্রতিদিনের এই ক্ষমা চাওয়া থেকে তাবারী যুক্তি দেন: প্রতিশ্রুতিটা হিসাব বন্ধ করে দেওয়া নয়, শুকরিয়া আর ইস্তিগফারের জবাবে আসা ক্ষমা।"
+          },
+          {
+            "en": "Al-Husayn ibn al-Fadl, in al-Baghawi, links the verse back to 47:19, where the Prophet ﷺ is told to ask forgiveness for his dhanb and for the believing men and women; this verse answers the first, and the gardens of 48:5 the second. Ibn Kathir calls the gift his alone: a special quality shared with nobody, with no sound report that anyone else, as the reward of deeds, was forgiven what came before and what came after. He calls it a great honour for a man who was, in all his affairs, on obedience, righteousness and uprightness that no other human reached.",
+            "bn": "বাগাভীর বর্ণনায় হুসাইন ইবনুল ফাদল আয়াতটিকে ৪৭:১৯-এর সঙ্গে জোড়েন। সেখানে নবী ﷺ-কে বলা হয়েছে নিজের যাম্বের জন্য আর মুমিন নারী-পুরুষের জন্য ক্ষমা চাইতে। প্রথম অংশের জবাব এই আয়াত, দ্বিতীয়টির জবাব ৪৮:৫-এর জান্নাত। ইবন কাসীর বলেন, এই দান কেবল তাঁরই। এ তাঁর এমন বৈশিষ্ট্য যাতে কেউ শরিক নয়। আমলের প্রতিদান হিসেবে অন্য কারও আগের ও পরের সব গুনাহ মাফ হওয়ার কোনো সহীহ বর্ণনা নেই। তিনি একে মহা সম্মান বলেন সেই মানুষের জন্য, যিনি জীবনের সব ব্যাপারে আনুগত্য, নেকি আর দৃঢ়তার এমন স্তরে ছিলেন যেখানে আর কোনো মানুষ পৌঁছায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Favour Brought to Its End",
+          "bn": "নিয়ামত যখন পূর্ণতায় পৌঁছায়"
+        },
+        "p": [
+          {
+            "en": "Wa yutimma ni'matahu 'alayk: and complete His favour upon you. The commentators fill the favour in differently. Al-Qurtubi reports Ibn 'Abbas: in the Garden. He then gives, each as a view others held, prophethood and wisdom; the conquests of Makka, at-Ta'if and Khaybar; and the submission of those who had been arrogant. Al-Baghawi has prophethood and wisdom. At-Tabari reads three things into it: making him prevail over his enemy, raising his mention in this world, and forgiving his sins in the Hereafter. Ibn Kathir keeps it wide: in this world and the next.",
+            "bn": "ওয়া ইউতিম্মা নি'মাতাহু আলাইকা: আর তোমার উপর তাঁর নিয়ামত পূর্ণ করেন। নিয়ামতটা কী, তাফসীরকারেরা নানাভাবে ভরেছেন। কুরতুবী ইবন আব্বাস (রাঃ)-এর কথা আনেন: জান্নাতে। তারপর অন্যদের মত হিসেবে আনেন নবুওয়াত ও হিকমত; মক্কা, তায়েফ ও খায়বারের বিজয়; আর অহংকারীদের মাথা নত হওয়া। বাগাভী বলেন নবুওয়াত ও হিকমত। তাবারী এতে তিনটি জিনিস পড়েন: শত্রুর উপর তাঁকে বিজয়ী করা, দুনিয়ায় তাঁর স্মরণ উঁচু করা, আর আখিরাতে তাঁর গুনাহ মাফ করা। ইবন কাসীর কথাটা খোলা রাখেন: দুনিয়া ও আখিরাত দুই জায়গাতেই।"
+          },
+          {
+            "en": "As-Sa'di names honour given to his religion, victory over his enemies and the spread of his word; al-Muyassar, his religion made to prevail and victory over his enemies. The lists run from this world into the next and do not shut one another out. The same verb returns in 5:3, where Allah tells the believers that He has completed His favour upon them. There it is said to a whole community; here it is said to one man, in direct address, on the road home from a truce.",
+            "bn": "সা'দী বলেন তাঁর দ্বীনের মর্যাদা, শত্রুর উপর বিজয় আর তাঁর বাণীর বিস্তারের কথা। মুয়াসসার বলে দ্বীনকে বিজয়ী করা আর শত্রুর বিরুদ্ধে সাহায্যের কথা। তালিকাগুলো দুনিয়া থেকে আখিরাত পর্যন্ত ছড়ানো, একটি আরেকটিকে বাদ দেয় না। একই ক্রিয়া আবার আসে ৫:৩-এ, যেখানে আল্লাহ মুমিনদের জানান, তিনি তাদের উপর তাঁর নিয়ামত পূর্ণ করেছেন। সেখানে কথাটা গোটা এক জামাতকে বলা, আর এখানে সরাসরি সম্বোধনে একজন মানুষকে, সন্ধি সেরে ঘরে ফেরার পথে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Guided on a Road Already Walked",
+          "bn": "চেনা পথেই নতুন হিদায়াত"
+        },
+        "p": [
+          {
+            "en": "Wa yahdiyaka siratan mustaqima: and guide you on a straight path. He was already on it, which raises the question Ma'arif al-Qur'an asks openly: what can guidance mean for him who called the world to that path day and night? Al-Qurtubi and al-Baghawi answer with firmness: He keeps you steady on it, and al-Qurtubi adds, until He takes you to Himself. Al-Baghawi names the path Islam, and records, as a view others held, a second sense: He guides others through you. At-Tabari: He directs you on a road of religion without crookedness, leading you straight to your Lord's pleasure.",
+            "bn": "ওয়া ইয়াহদিয়াকা সিরাতাম মুস্তাকীমা: আর তোমাকে সরল পথে চালান। তিনি তো আগে থেকেই সে পথে ছিলেন। মাআরিফুল কুরআন প্রশ্নটা খোলাখুলি তোলে: যিনি দিনরাত গোটা দুনিয়াকে সে পথে ডাকছেন, তাঁর জন্য হিদায়াতের মানে কী? কুরতুবী ও বাগাভীর উত্তর দৃঢ়তা: তিনি তোমাকে সে পথে অটল রাখবেন। কুরতুবী যোগ করেন, তোমাকে নিজের কাছে তুলে নেওয়া পর্যন্ত। বাগাভী পথটির নাম বলেন ইসলাম, আর অন্যদের মত হিসেবে আরেকটি অর্থ আনেন: তোমার মাধ্যমে তিনি অন্যদের পথ দেখাবেন। তাবারীর কথায়, তিনি তোমাকে দ্বীনের এমন পথে চালাবেন যাতে কোনো বক্রতা নেই, যা সোজা নিয়ে যায় রবের সন্তুষ্টির দিকে।"
+          },
+          {
+            "en": "Ibn Kathir ties the guidance to the great law and upright religion Allah would lay down for him, and as-Sa'di to the path by which he gains lasting happiness. Ma'arif al-Qur'an answers through degrees. Guidance is leading someone gently towards a destination, and since the real destination is Allah's pleasure and nearness, whose degrees have no limit, no one, prophet included, is beyond needing more. That, it says, is why the prayer for guidance in al-Fatiha was taught to the Prophet ﷺ as well. 48:3 closes the sentence with a mighty aid; 48:6 turns to those who think ill of Allah.",
+            "bn": "ইবন কাসীর এই হিদায়াতকে জোড়েন সেই মহান শরীয়ত আর সঠিক দ্বীনের সঙ্গে, যা আল্লাহ তাঁর জন্য বিধিবদ্ধ করবেন। সা'দী জোড়েন সেই পথের সঙ্গে, যা দিয়ে তিনি চিরস্থায়ী সৌভাগ্য লাভ করবেন। মাআরিফুল কুরআন উত্তর দেয় স্তরের ভাষায়। হিদায়াত মানে কাউকে কোমলভাবে গন্তব্যের দিকে নিয়ে যাওয়া। মানুষের আসল গন্তব্য আল্লাহর সন্তুষ্টি ও নৈকট্য, যার স্তরের কোনো শেষ নেই। তাই নবীসহ কেউই আরও এগোনোর প্রয়োজনের ঊর্ধ্বে নন। তার মতে এ কারণেই ফাতিহার হিদায়াতের দোয়া নবী ﷺ-কেও শেখানো হয়েছে। ৪৮:৩ প্রবল সাহায্যের কথা বলে বাক্যটি শেষ করে, আর ৪৮:৬ ফেরে তাদের দিকে, যারা আল্লাহ সম্পর্কে মন্দ ধারণা রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Thanks That Stands Up at Night",
+          "bn": "রাত জেগে দাঁড়ানো শুকরিয়া"
+        },
+        "p": [
+          {
+            "en": "The verse is spoken to the Prophet ﷺ, and every commentator read here explains it of him; it hands no one else a guarantee. What it hands the reader is a pattern. A day of hard terms was answered from above with forgiveness, a completed favour and guidance, and the one who received them answered back with more worship, not less. Someone asked him why he wore himself out when so much had been promised. His reply turned the question around: the promise was the reason.",
+            "bn": "আয়াতটি নবী ﷺ-কে উদ্দেশ করে বলা, আর এখানে পড়া প্রত্যেক তাফসীরকার তাঁকে নিয়েই ব্যাখ্যা করেছেন। এ আয়াত আর কাউকে কোনো নিশ্চয়তা দেয় না। পাঠককে যা দেয় তা একটা ধারা। কঠিন শর্তের একটি দিনের জবাব উপর থেকে এলো ক্ষমা, পূর্ণ নিয়ামত আর হিদায়াত হয়ে। আর যিনি তা পেলেন, তাঁর জবাব হলো আরও বেশি ইবাদত, কম নয়। কেউ জিজ্ঞেস করেছিল, এত কিছুর প্রতিশ্রুতি পেয়েও কেন নিজেকে এত কষ্ট দিচ্ছেন। তাঁর উত্তর প্রশ্নটাকেই উল্টে দিল: প্রতিশ্রুতিই তো কারণ।"
+          },
+          {
+            "en": "For us the order is worth keeping. Relief tends to slacken us; here it raised a man to his feet at night. Gifts are often read as signs that the work is done; here they were read as reasons for thanks, and thanks showed in prayer, not only in speech. Guidance, even for the most guided, is asked for again. The reader who wants a share in what follows can start where 48:5 points and where he pointed: faith, the daily asking of forgiveness, and gratitude that can be seen.",
+            "bn": "আমাদের জন্য এই ক্রমটা মনে রাখার মতো। স্বস্তি পেলে আমরা সাধারণত ঢিলে হয়ে যাই। এখানে স্বস্তি একজন মানুষকে রাতে দাঁড় করিয়ে দিল। দান পেলে আমরা ভাবি কাজ শেষ। এখানে দান হয়ে উঠল শুকরিয়ার কারণ, আর সেই শুকরিয়া শুধু মুখে নয়, নামাজেও দেখা গেল। সবচেয়ে বেশি হিদায়াতপ্রাপ্ত মানুষও হিদায়াত আবার চেয়ে নেন। যে পাঠক পরের প্রতিশ্রুতিতে ভাগ চান, তিনি শুরু করতে পারেন সেখান থেকে, যেদিকে ৪৮:৫ ইশারা করে আর তিনি ﷺ নিজে দেখিয়ে গেছেন: ঈমান, প্রতিদিনের ইস্তিগফার, আর চোখে দেখা যায় এমন শুকরিয়া।"
+          }
+        ]
+      }
+    ]
+  },
   "48:4": {
     "sections": [
       {
