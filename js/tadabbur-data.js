@@ -57679,6 +57679,24 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The time of the Hour is Allah's alone to know; spend your attention not on when it comes but on how it will find you.",
     "lessonBn": "কিয়ামত কখন আসবে, তা জানেন কেবল আল্লাহ। তাই কবে আসবে সে চিন্তায় নয়, এসে আপনাকে কোন অবস্থায় পাবে সে চিন্তায় মন দিন।"
+  },
+  "81:6": {
+    "reflectionEn": "The sea is the largest thing most of us will ever look at, and the steadiest. Tides come in and go out, but the water stays. This verse names the seas in the plural and says only that they are sujjirat, a word that pulls in more than one direction: set ablaze, filled until they spill, let into one another, or drained dry. Whichever sense one takes, what looked endless is undone, and the verse does not stop to say how or by whose hand. It stands among the signs that come before every soul knows what it has brought. So I ask what I treat as being as permanent as the sea, and what I am carrying toward the moment it changes.",
+    "reflectionBn": "আমাদের বেশিরভাগ মানুষ জীবনে যত বড় জিনিস দেখে, তার মধ্যে সবচেয়ে বড় সমুদ্র, আর সবচেয়ে স্থিরও। জোয়ার আসে, ভাটা যায়, কিন্তু পানি থেকেই যায়। এ আয়াত সমুদ্রের কথা বলে বহুবচনে, আর শুধু এটুকু জানায় যে সেগুলো ‘সুজ্জিরাত’ হবে। শব্দটা একাধিক দিকে টানে: আগুনে জ্বালানো, কানায় কানায় ভরে উপচে পড়া, একটার ভেতর আরেকটা মিশে যাওয়া, কিংবা শুকিয়ে খালি হয়ে যাওয়া। যে অর্থই ধরুন, যা অসীম মনে হতো তা আর থাকে না। কীভাবে, কার হাতে, আয়াত তা বলতে থামে না। প্রত্যেক প্রাণ নিজের পাঠানো আমল চিনে নেওয়ার আগের আলামতগুলোর মাঝে এর জায়গা। তাই নিজেকে জিজ্ঞেস করি: কোন জিনিসকে আমি সমুদ্রের মতো চিরস্থায়ী ভেবে বসে আছি? আর যেদিন তা বদলে যাবে, সেদিনের দিকে আমি কী বয়ে নিয়ে যাচ্ছি?",
+    "pointsEn": [
+      "What in my life do I treat as being as fixed as the sea, and what would I do differently if I truly saw that it could change in a moment?",
+      "When a word of the Qur'an holds several meanings, do I stay with them and let each one teach me, or hurry to pick one and move on?",
+      "The verse names no one who does this to the seas. Do I remember, on an ordinary day, who holds them in their place now?",
+      "The run of these clauses ends with each soul knowing what it has brought. If that moment came today, what would I find I had brought?"
+    ],
+    "pointsBn": [
+      "জীবনের কোন জিনিসকে আমি সমুদ্রের মতো অটল ধরে নিয়েছি? সত্যিই যদি দেখতাম এক মুহূর্তে তা বদলে যেতে পারে, তাহলে কী অন্যভাবে করতাম?",
+      "কুরআনের কোনো শব্দে যখন একাধিক অর্থ থাকে, আমি কি সেগুলোর কাছে থেমে প্রত্যেকটা থেকে কিছু শিখি, নাকি তাড়াহুড়া করে একটা বেছে নিয়ে এগিয়ে যাই?",
+      "সমুদ্রের সঙ্গে এ কাজ কে করবে, আয়াত সে নাম নেয় না। সাধারণ কোনো দিনে কি আমার মনে থাকে, আজ কে এগুলোকে নিজ নিজ জায়গায় ধরে রেখেছেন?",
+      "এই শর্তবাক্যগুলোর সারি শেষ হয় এ কথায় যে প্রত্যেক প্রাণ জানবে সে কী নিয়ে এসেছে। সেই মুহূর্ত যদি আজই আসত, আমি কী নিয়ে এসেছি বলে দেখতাম?"
+    ],
+    "lessonEn": "Nothing in creation is too vast to be undone on that Day. Let the seas you see today remind you to prepare what you will bring to it.",
+    "lessonBn": "সৃষ্টির কোনো কিছুই এত বিশাল নয় যে সেদিন তা ভেঙে পড়বে না। আজ যে সমুদ্র দেখেন, তা যেন আপনাকে মনে করিয়ে দেয় সেদিনের জন্য কী নিয়ে যাবেন তা তৈরি করতে।"
   }
 };
 

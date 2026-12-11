@@ -443,6 +443,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "81:6": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Seas in the Sixth When",
+          "bn": "ষষ্ঠ শর্তবাক্যে সাগর"
+        },
+        "p": [
+          {
+            "en": "Wa-idha al-biharu sujjirat: and when the seas are sujjirat. The verse is three Arabic words. Al-biharu is the plural of bahr, so the seas, all of them; sujjirat is a passive verb in the feminine that names no one who does it. It is the sixth of the twelve clauses in this surah that open with idha, when, after the sun in 81:1, the stars, the mountains of 81:3, the camels of 81:4 and the wild beasts gathered in 81:5.",
+            "bn": "ওয়া ইযাল বিহারু সুজ্জিরাত: আর যখন সাগরগুলোকে ‘সুজ্জিরাত’ করা হবে। আরবিতে আয়াতটি তিনটি শব্দের। ‘বিহার’ হলো ‘বাহর’-এর বহুবচন, অর্থাৎ সব সাগর। ‘সুজ্জিরাত’ স্ত্রীলিঙ্গের কর্মবাচ্য ক্রিয়া, কাজটা কে করবে তার নাম এতে নেই। এ সূরায় ‘ইযা’ বা ‘যখন’ দিয়ে শুরু হওয়া বারোটি বাক্যের এটি ষষ্ঠ। আগে এসেছে ৮১:১-এর সূর্য, তারপর তারকারা, ৮১:৩-এর পাহাড়, ৮১:৪-এর উটনি আর ৮১:৫-এ একত্র করা বন্য জন্তু।"
+          },
+          {
+            "en": "What sujjirat means is the question this verse puts to every commentator, and they do not answer it alike. At-Tabari opens: the people of interpretation differed. The word could mean kindled into fire, filled until it overflows, burst so that the seas run together, or drained until no water is left, and each reading has its early names. The translation above takes the first. What follows sets out each side, then what the commentators do with the spread.",
+            "bn": "‘সুজ্জিরাত’ মানে কী, এ আয়াত প্রত্যেক তাফসীরকারকে এই প্রশ্নটাই করে, আর তাঁদের উত্তর মেলে না। তাবারী শুরুই করেন এ কথায়: ব্যাখ্যাকারেরা এর অর্থে মতভেদ করেছেন। শব্দটার মানে হতে পারে আগুনে জ্বালানো, এত ভরা যে উপচে পড়ে, ফেটে গিয়ে সাগরগুলো মিশে যাওয়া, অথবা শুকিয়ে এমন হওয়া যে পানি আর থাকে না। প্রত্যেক মতের পেছনে প্রথম যুগের কিছু নাম আছে। উপরের অনুবাদ প্রথম অর্থটি নিয়েছে। পরের অংশগুলোতে প্রতিটি মত আসবে, তারপর দেখা যাবে এই ছড়ানো মতগুলো নিয়ে তাফসীরকারেরা কী করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fanned Into Flame",
+          "bn": "হাওয়ায় উসকে ওঠা আগুন"
+        },
+        "p": [
+          {
+            "en": "The first side reads sujjirat as set burning. At-Tabari puts it as: the seas caught fire and grew hot. Ibn Zayd said they will be kindled on the Day of Resurrection, and that this, people held, is what tasjir means in the speech of the Arabs. Shimr ibn 'Atiyya likened al-bahr al-masjur in 52:6 to the stoked oven, and said the same here. Sufyan said uqidat, kindled. Ubayy ibn Ka'b (RA) stands in this list too, through his report of six signs told under 81:3.",
+            "bn": "প্রথম দল ‘সুজ্জিরাত’ পড়েন জ্বালিয়ে দেওয়া অর্থে। তাবারী কথাটা বলেন এভাবে: সাগরগুলো আগুনে জ্বলে উঠবে আর তপ্ত হবে। ইবন যায়দ বলেন, কিয়ামতের দিন সেগুলো জ্বালানো হবে, আর লোকের ধারণায় আরবদের কথায় ‘তাসজীর’ মানে এটাই। শিমর ইবন আতিয়্যা ৫২:৬-এর ‘আল-বাহরিল মাসজূর’-কে জ্বালানো চুলার সঙ্গে তুলনা করেছেন, আর এখানেও একই কথা বলেছেন। সুফয়ান বলেছেন ‘উকিদাত’, জ্বালানো হলো। উবাই ইবন কা'ব (রাঃ)-ও এ তালিকায় আছেন, ছয়টি আলামতের সেই বর্ণনার সূত্রে, যা ৮১:৩-এ বলা হয়েছে।"
+          },
+          {
+            "en": "Ibn Kathir adds Mujahid and al-Hasan ibn Muslim for uqidat, and gives the fullest form of this reading from Ibn 'Abbas (RA) and several others: Allah sends the dabur, the west wind, upon the seas, it fans them, and they become a blazing fire. Al-Baghawi has Ibn 'Abbas (RA) say they are kindled into a raging fire, and Ma'arif al-Qur'an sets this sense under his name. Al-Qurtubi's list for kindled adds Wahb and 'Ali ibn Abi Talib (RA).",
+            "bn": "ইবন কাসীর ‘উকিদাত’ অর্থের পক্ষে মুজাহিদ ও হাসান ইবন মুসলিমের নাম যোগ করেন। এ ব্যাখ্যার সবচেয়ে পূর্ণ রূপটি তিনি আনেন ইবন আব্বাস (রাঃ) ও আরও কয়েকজনের কাছ থেকে: আল্লাহ সাগরগুলোর উপর পশ্চিমা বাতাস ‘দাবূর’ পাঠাবেন, সে বাতাস তাদের উসকে দেবে, আর সেগুলো লেলিহান আগুন হয়ে যাবে। বাগাভীর বর্ণনায় ইবন আব্বাস (রাঃ) বলেন, সেগুলো জ্বালিয়ে দাউদাউ আগুন বানানো হবে। মাআরিফুল কুরআনও এ অর্থ তাঁর নামেই রাখে। জ্বালানো অর্থের পক্ষে কুরতুবীর তালিকায় আরও আছেন ওয়াহব আর আলী ইবন আবী তালিব (রাঃ)।"
+          },
+          {
+            "en": "As-Sa'di and al-Muyassar give this sense alone, in nearly the same words: the seas are kindled and become, for all their vastness, a burning fire. Both chose to add for all their vastness, and the reading's weight sits there: the largest water a person can look at is the very thing that burns. Neither names an authority for it, or mentions any other sense.",
+            "bn": "সা'দী আর মুয়াসসার শুধু এ অর্থটাই দেন, প্রায় একই ভাষায়: সাগরগুলো জ্বালানো হবে, আর এত বিশাল হয়েও সেগুলো জ্বলন্ত আগুন হয়ে যাবে। ‘এত বিশাল হয়েও’ কথাটা দুজনেই জুড়েছেন, আর এ ব্যাখ্যার ভার সেখানেই। মানুষ চোখে যত পানি দেখতে পারে, তার সবচেয়ে বড়টাই জ্বলে উঠবে। দুজনের কেউই এর পক্ষে কোনো বর্ণনাকারীর নাম নেন না, অন্য কোনো অর্থের কথাও তোলেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Full Until They Spill",
+          "bn": "ভরে গিয়ে উপচে পড়া"
+        },
+        "p": [
+          {
+            "en": "The second side reads it as filled. Al-Qurtubi in fact opens his comment on this verse with it: filled with water, and he gives the usage behind it. The Arabs say sajartu al-hawd, I filled the trough; the full trough is masjur, and in the language masjur and sajir both mean full. At-Tabari's list for this side begins with ar-Rabi' ibn Khuthaym, who said fadat, they overflowed, and Ibn Kathir carries the same word from him. Al-Qurtubi has ar-Rabi' say overflowed and filled, and names al-Kalbi, Muqatil, al-Hasan and ad-Dahhak as saying it too.",
+            "bn": "দ্বিতীয় দল এর অর্থ নেন ভরে যাওয়া। কুরতুবী আসলে এ আয়াতের আলোচনা শুরুই করেন এ অর্থ দিয়ে: পানিতে ভরে যাবে। এর পেছনের ভাষার ব্যবহারও তিনি দেখান। আরবরা বলে ‘সাজারতুল হাওদ’, মানে আমি চৌবাচ্চাটা ভরলাম। ভরা চৌবাচ্চাকে বলে ‘মাসজূর’, আর ভাষায় ‘মাসজূর’ ও ‘সাজির’ দুটোরই মানে পূর্ণ। এ মতের পক্ষে তাবারীর তালিকা শুরু হয় রাবী' ইবন খুসাইমকে দিয়ে। তিনি বলেছেন ‘ফাদাত’, উপচে পড়বে। ইবন কাসীরও তাঁর কাছ থেকে এ শব্দটাই আনেন। কুরতুবীর বর্ণনায় রাবী' বলেন, উপচে পড়বে ও ভরে যাবে। কুরতুবী জানান, কালবী, মুকাতিল, হাসান ও দাহহাকও এ কথা বলেছেন।"
+          },
+          {
+            "en": "Al-Kalbi gave his reason with a verse. In at-Tabari's report he said muli'at, filled, and asked: do you not see that He said wal-bahri al-masjur? Al-Baghawi gives the same from him: al-masjur is the filled. That verse, 52:6, swears by one sea where this one speaks of many, and its article covers what is said there. Al-Qurtubi quotes Ibn Abi Zamanin: the real sense is filled, so the seas spill into each other until they become a single thing, which al-Qurtubi calls the meaning of al-Hasan's view.",
+            "bn": "কালবী নিজের মতের কারণ দেখিয়েছেন একটি আয়াত দিয়ে। তাবারীর বর্ণনায় তিনি বলেন ‘মুলিআত’, ভরে দেওয়া হবে। তারপর প্রশ্ন করেন: দেখো না, তিনি বলেছেন ‘ওয়াল বাহরিল মাসজূর’? বাগাভীও তাঁর কাছ থেকে একই কথা আনেন: ‘আল-মাসজূর’ মানে ভরা। ৫২:৬ আয়াতে শপথ একটি সাগরের নামে, এখানে কথা অনেক সাগরের, আর সেখানে কী বলা হয়েছে তা ওই আয়াতের প্রবন্ধে আছে। কুরতুবী ইবন আবী যামানীনের কথা আনেন: আসল অর্থ ভরে যাওয়া, এমনভাবে যে সাগরগুলো একটা আরেকটায় উপচে পড়ে শেষে সব এক হয়ে যাবে। কুরতুবী বলেন, হাসানের মতের অর্থও এটাই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sweet Water Let Into Salt",
+          "bn": "মিঠা পানি মিশল নোনায়"
+        },
+        "p": [
+          {
+            "en": "A third side hears bursting in the word. Ad-Dahhak, in at-Tabari and Ibn Kathir, said simply fujjirat, they were burst open. Al-Baghawi spells it out: Mujahid and Muqatil said the seas are burst into one another, sweet and salt, until all of them become a single sea. Al-Qurtubi has it from ad-Dahhak and Mujahid in the same shape, and just before it records, under the words it is said, that the sweet is sent over the salt and the salt over the sweet until they are full.",
+            "bn": "তৃতীয় দল শব্দটায় ফেটে যাওয়ার অর্থ শোনেন। তাবারী ও ইবন কাসীরের বর্ণনায় দাহহাক শুধু বলেছেন ‘ফুজ্জিরাত’, ফাটিয়ে দেওয়া হবে। বাগাভী কথাটা খুলে বলেন: মুজাহিদ ও মুকাতিলের মতে সাগরগুলো একটা আরেকটার ভেতর ফেটে ঢুকবে, মিঠা আর নোনা পানি মিশে যাবে, শেষে সব মিলে একটাই সাগর হবে। কুরতুবীও দাহহাক ও মুজাহিদের কাছ থেকে কথাটা একই আকারে আনেন। তার ঠিক আগে তিনি ‘বলা হয়’ বলে উল্লেখ করেন, মিঠা পানি নোনার উপর আর নোনা পানি মিঠার উপর ছেড়ে দেওয়া হবে, যতক্ষণ না সব ভরে যায়।"
+          },
+          {
+            "en": "Al-Qurtubi then quotes al-Qushayri on how this could come about. Allah lifts the barrier He mentions in 55:20, a barzakh between two seas that neither oversteps, and once it is lifted the waters burst out, cover the whole earth and become one sea. Both al-Baghawi and al-Qurtubi also record, again under it is said, a darker turn of the same reading: the waters become one sea of boiling water, hamim, for the people of the Fire. Neither of them names who said it, and neither builds anything on it.",
+            "bn": "এটা কীভাবে ঘটতে পারে, সে বিষয়ে কুরতুবী এরপর কুশাইরীর কথা আনেন। ৫৫:২০ আয়াতে আল্লাহ দুই সাগরের মাঝে যে আড়াল বা ‘বারযাখ’-এর কথা বলেছেন, যা কেউ ডিঙায় না, আল্লাহ সেটা তুলে নেবেন। আড়াল উঠে গেলে পানি ফেটে বেরোবে, গোটা পৃথিবী ঢেকে দেবে, আর সব সাগর মিলে একটিই সাগর হয়ে যাবে। বাগাভী আর কুরতুবী দুজনেই, আবারও ‘বলা হয়’ বলে, এ ব্যাখ্যার আরও ভয়ংকর এক রূপ উল্লেখ করেন: সব পানি মিলে জাহান্নামিদের জন্য ফুটন্ত পানি বা ‘হামীম’-এর একটি সাগর হবে। কথাটা কার, দুজনের কেউই বলেন না, আর এর উপর কিছু দাঁড় করান না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not a Drop Left Behind",
+          "bn": "এক ফোঁটাও বাকি নেই"
+        },
+        "p": [
+          {
+            "en": "The fourth side reads the very opposite of filled. At-Tabari introduces it: others said it means their water goes. Qatada said their water goes and not a drop is left, and in Ma'mar's report from him, it sinks away and is gone. Al-Hasan said yabisat, they dry up, which at-Tabari gives from him by several chains. Ibn Kathir has al-Hasan for dried, and ad-Dahhak with Qatada for water sinking away until not a drop remains. Al-Baghawi pairs al-Hasan and Qatada, and al-Qurtubi adds Ibn Hayyan.",
+            "bn": "চতুর্থ দল পড়েন ভরে যাওয়ার ঠিক উল্টো অর্থ। তাবারী মতটা এভাবে আনেন: অন্যরা বলেছেন, এর মানে সাগরের পানি চলে যাবে। কাতাদা বলেছেন, পানি চলে যাবে, এক ফোঁটাও থাকবে না। মা'মারের সূত্রে তাঁর কথা: পানি নিচে নেমে হারিয়ে যাবে। হাসান বলেছেন ‘ইয়াবিসাত’, শুকিয়ে যাবে, আর তাবারী এটা তাঁর কাছ থেকে কয়েকটি সনদে আনেন। ইবন কাসীর শুকিয়ে যাওয়ার মত দেন হাসানের নামে, আর পানি নেমে গিয়ে এক ফোঁটাও না থাকার মত দাহহাক ও কাতাদার নামে। বাগাভী হাসান ও কাতাদাকে একসঙ্গে রাখেন, আর কুরতুবী যোগ করেন ইবন হাইয়ানকে।"
+          },
+          {
+            "en": "Al-Qushayri, in al-Qurtubi, ties this side back to the root: it comes from sajartu al-tannur, I heated the oven, and when kindling takes hold of a thing it dries the moisture out of it. Two smaller readings close the list. As-Suddi, in Ibn Kathir, said the seas are opened and set moving. Al-Qurtubi records, under it is said, that sujjirat means their water turns red until it is like blood, from the Arabs' phrase 'ayn sajra', a reddened eye. So within one word the commentators find water that burns, brims, merges, vanishes and reddens.",
+            "bn": "কুরতুবীর বর্ণনায় কুশাইরী এ মতকে আবার শব্দের মূলের সঙ্গে জুড়ে দেন। কথাটা এসেছে ‘সাজারতুত তান্নূর’ থেকে, অর্থাৎ আমি চুলা তাতিয়েছি। আর কোনো কিছুতে আগুনের তাপ লাগলে তার ভেতরের আর্দ্রতা শুকিয়ে যায়। তালিকা শেষ হয় ছোট দুটি মত দিয়ে। ইবন কাসীরের বর্ণনায় সুদ্দী বলেছেন, সাগরগুলো খুলে দেওয়া হবে আর চলমান করা হবে। কুরতুবী ‘বলা হয়’ বলে উল্লেখ করেন, ‘সুজ্জিরাত’ মানে সাগরের পানি লাল হয়ে রক্তের মতো হয়ে যাবে। এর উৎস আরবদের কথা ‘আইনুন সাজরা’, অর্থাৎ লালচে চোখ। একটি শব্দের ভেতরেই তাফসীরকারেরা পান জ্বলন্ত পানি, উপচে পড়া পানি, মিশে যাওয়া পানি, হারিয়ে যাওয়া পানি আর লাল হয়ে যাওয়া পানি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Choosing, or Holding Together",
+          "bn": "বেছে নেওয়া, নাকি মিলিয়ে রাখা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari, having laid out three sides, names the reading he holds nearest the truth: filled until they overflowed, then burst and flowed, as Allah describes the seas elsewhere, wa-idha al-biharu fujjirat, in 82:3. He adds that the Arabs call a full river or well ma' masjur, and cites a line of Labid where masjura means filled with water. He prefers this over the first and longest list he gave, for kindled. The article on 52:6 already sets out this preference with Labid's line.",
+            "bn": "নিজের উল্লেখ করা তিনটি মত সাজিয়ে রাখার পর তাবারী জানান, কোন অর্থটি তাঁর কাছে সঠিকের সবচেয়ে কাছে: পানিতে ভরে উপচে পড়বে, তারপর ফেটে গিয়ে বয়ে যাবে। আল্লাহ অন্য জায়গায়, ৮২:৩-এ, সাগরগুলোর বর্ণনা এভাবেই দিয়েছেন: ‘ওয়া ইযাল বিহারু ফুজ্জিরাত’। তিনি যোগ করেন, ভরা নদী বা কুয়ার পানিকে আরবরা বলে ‘মা' মাসজূর’, আর লাবীদের একটি পঙক্তি আনেন, যেখানে ‘মাসজূরা’ মানে পানিতে ভরা। জ্বালানো অর্থের পক্ষে তিনি সবচেয়ে আগে আর সবচেয়ে লম্বা তালিকা দিয়েছিলেন, তবু বেছে নিয়েছেন এটাই। লাবীদের পঙক্তিসহ এ পছন্দ ৫২:৬-এর প্রবন্ধে আগেই এসেছে।"
+          },
+          {
+            "en": "Al-Qurtubi reports a different way of handling the spread. An-Nahhas said the views may all agree: the seas spill one into another, then dry of their water, and then are turned into fire. Al-Qurtubi adds his own note: then the mountains are set moving, as al-Qushayri said, and Allah knows best. Al-Qushayri's picture, given a little earlier in the same passage, has the moving mountains fill with their soil the places where the seas had been, so that the seas and the land become one level spread.",
+            "bn": "মতগুলোর এই ছড়িয়ে থাকা সামলানোর আরেকটি ধরন কুরতুবী উল্লেখ করেন। নাহহাস বলেছেন, মতগুলো আসলে এক জায়গায় মিলতে পারে। সাগরগুলো একটা আরেকটায় উপচে পড়বে, তারপর পানি শুকিয়ে যাবে, তারপর সেগুলোকে আগুনে পরিণত করা হবে। কুরতুবী নিজের পক্ষ থেকে যোগ করেন: তারপর পাহাড়গুলো চলমান করা হবে, যেমন কুশাইরী বলেছেন, আর আল্লাহই ভালো জানেন। একই আলোচনায় একটু আগে কুশাইরীর যে ছবি এসেছে, তাতে চলমান পাহাড়ের মাটি দিয়ে সাগরের জায়গাগুলো ভরাট হয়। ফলে সাগর আর স্থল মিলে একটাই সমতল বিছানা হয়ে যায়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, drawing on Mazhari, does the same at greater length. It gives three senses, to set ablaze, to fill and to mix, and says none contradicts the others. First salt and sweet water mix and the rivers flow into the sea; then the seas meet and merge; then they are set on fire; the sun, moon and stars are thrown into the water, and all of it turns to fire that becomes part of Hell. At-Tabari settles the word by choosing, an-Nahhas and Mazhari by ordering. This article decides neither way.",
+            "bn": "মাআরিফুল কুরআন মাজহারী থেকে নিয়ে একই কাজ আরও বিস্তারে করে। সেখানে তিনটি অর্থ দেওয়া হয়েছে: জ্বালানো, ভরে দেওয়া আর মিশিয়ে দেওয়া, আর বলা হয়েছে, এগুলোর কোনোটাই অন্যটার বিরোধী নয়। প্রথমে নোনা আর মিঠা পানি মিশবে, নদীগুলো বয়ে গিয়ে সাগরে পড়বে। তারপর সাগরগুলো মিলে যাবে। তারপর সেগুলোতে আগুন ধরানো হবে। সূর্য, চাঁদ আর তারকাগুলো পানিতে ফেলা হবে, আর সব পানি আগুন হয়ে জাহান্নামের অংশ হয়ে যাবে। তাবারী শব্দটার মীমাংসা করেন একটি অর্থ বেছে নিয়ে, নাহহাস আর মাজহারী মতগুলোকে পরপর সাজিয়ে। এ প্রবন্ধ কোনো পক্ষেই রায় দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Light Jim and a Doubled",
+          "bn": "হালকা জীম, ভারী জীম"
+        },
+        "p": [
+          {
+            "en": "The verb is read two ways: sujjirat, with the jim doubled, and sujirat, with it light. At-Tabari gives the doubled to the general readers of Madina and Kufa and the light to some readers of Basra; al-Baghawi gives the light to Makka and Basra; al-Qurtubi names Ibn Kathir, the Meccan reader, and Abu 'Amr. For al-Qurtubi the light form tells of the seas' state once, the doubled of it recurring again and again. At-Tabari calls them known readings close in meaning: whichever a reader follows, he is right. The Arabic above is doubled.",
+            "bn": "ক্রিয়াটি দুইভাবে পড়া হয়: জীমে তাশদীদ দিয়ে ‘সুজ্জিরাত’, আর তাশদীদ ছাড়া ‘সুজিরাত’। তাবারী তাশদীদের পাঠ দেন মদীনা ও কুফার সাধারণ কারীদের নামে, আর হালকা পাঠ বসরার কিছু কারীর নামে। বাগাভী হালকা পাঠ রাখেন মক্কা ও বসরার নামে। কুরতুবী নাম বলেন ইবন কাসীরের, এখানে তিনি মক্কার কারী, তাফসীরকার নন, আর আবু আমরের। কুরতুবীর মতে হালকা পাঠ জানায় সাগরের সেই অবস্থা একবার ঘটার কথা, আর তাশদীদের পাঠ জানায় তা বারবার ঘটার কথা। তাবারীর মতে দুটোই পরিচিত পাঠ, অর্থও কাছাকাছি, যে পাঠেই কেউ পড়ুক, সে ঠিক পড়েছে। উপরের আরবি পাঠে তাশদীদের রূপটাই আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reports About Fire Beneath",
+          "bn": "নিচের আগুন নিয়ে বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "Around the reading of burning, the commentaries gather reports, and none of them is a sound narration from the Prophet ﷺ attached to this verse. At-Tabari carries one from Ibn 'Abbas (RA) through an unnamed shaykh of the Bajila tribe, linking the seas' kindling to the folding of the sun in 81:1; it is mentioned here and not retold. Al-Qurtubi adds a saying he introduces only as found in some hadith, with no source and no grading, on the same theme, and a short line he gives as in the report, also unsourced. Both are only mentioned.",
+            "bn": "জ্বালানোর অর্থকে ঘিরে তাফসীরগুলোতে কিছু বর্ণনা জমা হয়েছে, তবে সেগুলোর কোনোটাই এ আয়াতের সঙ্গে যুক্ত নবী ﷺ-এর কোনো সহীহ বর্ণনা নয়। তাবারী বাজীলা গোত্রের এক নামহীন শায়খের মাধ্যমে ইবন আব্বাস (রাঃ) থেকে একটি বর্ণনা আনেন, যা সাগর জ্বালানোকে ৮১:১-এর সূর্য গুটিয়ে নেওয়ার সঙ্গে জুড়ে দেয়। এখানে শুধু তার উল্লেখ, পুনরাবৃত্তি নয়। কুরতুবী একই বিষয়ে একটি কথা আনেন শুধু ‘কোনো কোনো হাদীসে আছে’ বলে, কোনো উৎস বা মান ছাড়া। আরেকটি ছোট বাক্য আনেন ‘বর্ণনায় আছে’ বলে, সেটারও উৎস নেই। দুটোরই এখানে শুধু উল্লেখ।"
+          },
+          {
+            "en": "Ibn Kathir relays, through Ibn Abi Hatim, a saying of Mu'awiya ibn Sa'id about the Mediterranean and what lies beneath it, and himself calls it a strange and wondrous report. Al-Qurtubi relays, as narrated, a view of 'Abd Allah ibn 'Amr (RA) against wudu' with sea water; no ruling is drawn from it here. Both are mentioned and no more.",
+            "bn": "ইবন কাসীর ইবন আবী হাতিমের সূত্রে মুআবিয়া ইবন সাঈদের একটি কথা আনেন, ভূমধ্যসাগর আর তার নিচে কী আছে সে বিষয়ে, আর নিজেই একে বলেন অদ্ভুত ও বিস্ময়কর বর্ণনা। কুরতুবী ‘বর্ণিত আছে’ বলে আবদুল্লাহ ইবন আমর (রাঃ)-এর একটি মত আনেন, সাগরের পানিতে অযু না করার পক্ষে। এখানে তা থেকে কোনো বিধান টানা হচ্ছে না। দুটোরই শুধু উল্লেখ, এর বেশি নয়।"
+          },
+          {
+            "en": "Al-Qushayri, in al-Qurtubi, offers two possibilities for kindling: Hell lies in the seas' depths and is kindled once this world ends, or a fire lies beneath the sea and Allah then kindles the whole of it. Ibn Kathir also points to a report in the Sunan of Abu Dawud, number 2489, about fire under the sea; Abu Dawud gives no grading of his own, and it concerns sea travel and is not attached to this verse, so it is mentioned and not quoted. Nothing here rests on any of these, least of all a claim about the ocean floor.",
+            "bn": "কুরতুবীর বর্ণনায় কুশাইরী জ্বালানোর অর্থ নিয়ে দুটি সম্ভাবনার কথা বলেন। হয়তো জাহান্নাম সাগরের গভীরে আছে, দুনিয়া শেষ হলে তা জ্বালানো হবে। অথবা সাগরের নিচে আগুন আছে, তারপর আল্লাহ পুরো সাগরটাই জ্বালিয়ে দেবেন। ইবন কাসীর সুনানে আবু দাউদের ২৪৮৯ নম্বর বর্ণনার দিকেও ইঙ্গিত করেন, যার বিষয় সাগরের নিচের আগুন। আবু দাউদ নিজে এর কোনো মান উল্লেখ করেননি, আর কথাটা সাগরপথে যাতায়াত নিয়ে, এ আয়াতের সঙ্গে যুক্ত নয়, তাই এখানে শুধু উল্লেখ, উদ্ধৃতি নয়। এ প্রবন্ধের কোনো কথা এগুলোর উপর দাঁড়িয়ে নেই, সমুদ্রের তলদেশ নিয়ে কোনো দাবি তো নয়ই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Sign Before, or the Day",
+          "bn": "আগের আলামত, নাকি সেদিন"
+        },
+        "p": [
+          {
+            "en": "When all this happens, al-Qurtubi leaves open as well. Everything in these verses, he says, may take place in this world before the Day of Resurrection, as its signs, or may take place on the Day itself; what comes after these verses belongs to the Day. Ubayy's report of six signs, noted under 81:3 and counted under 81:14, reads the first verses as signs before it. The verse itself names no time. It says when, and the answer to every when is held back until 81:14, where each soul knows what it has brought.",
+            "bn": "এসব কখন ঘটবে, কুরতুবী সে প্রশ্নও খোলা রাখেন। তাঁর কথায়, এ আয়াতগুলোতে যা আছে তার সবই কিয়ামতের আগে দুনিয়াতে ঘটতে পারে, কিয়ামতের আলামত হিসেবে। আবার কিয়ামতের দিনও ঘটতে পারে। আর এ আয়াতগুলোর পরে যা আসে, তা কিয়ামতের দিনের ঘটনা। উবাই (রাঃ)-এর ছয়টি আলামতের বর্ণনা, যার উল্লেখ ৮১:৩-এ আর হিসাব ৮১:১৪-এ, প্রথম আয়াতগুলোকে কিয়ামতের আগের আলামত হিসেবে পড়ে। আয়াত নিজে কোনো সময় বলে না। সে শুধু বলে ‘যখন’, আর প্রতিটি ‘যখন’-এর জবাব আটকে রাখে ৮১:১৪ পর্যন্ত, যেখানে প্রত্যেক প্রাণ জানবে সে কী নিয়ে এসেছে।"
+          },
+          {
+            "en": "What the verse leaves with its reader is less a picture than a reversal. Burned, filled, merged or emptied, the seas do not stay as they are, and on that much every reading above agrees. The sea is what people have long set against the idea of change, too wide to cross and too deep to drain. Whatever a person has trusted to be as lasting as the sea, the verse asks them to hold it more loosely, and to look instead to what they will bring.",
+            "bn": "আয়াত পাঠকের হাতে যা রেখে যায়, তা কোনো ছবির চেয়ে বেশি একটা উল্টে যাওয়া। জ্বালানো হোক, ভরে দেওয়া হোক, মিশিয়ে দেওয়া হোক বা খালি করা হোক, সাগর আর আগের মতো থাকবে না। উপরের সব মত অন্তত এ কথায় একমত। মানুষ বহুকাল ধরে সাগরকেই ধরে এসেছে না-বদলানোর প্রতীক হিসেবে, এত চওড়া যে পার হওয়া যায় না, এত গভীর যে সেঁচে শেষ করা যায় না। সাগরের মতো স্থায়ী ভেবে কেউ যার উপর ভরসা করে বসে আছে, আয়াত তাকে বলে সেটা একটু আলগা করে ধরতে, আর বরং নজর দিতে সে কী নিয়ে যাবে তার দিকে।"
+          }
+        ]
+      }
+    ]
+  },
   "81:8": {
     "sections": [
       {
