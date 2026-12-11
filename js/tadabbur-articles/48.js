@@ -923,6 +923,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "48:15": {
+    "sections": [
+      {
+        "h": {
+          "en": "When the Road Led to Spoils",
+          "bn": "পথ যখন গনীমতের দিকে"
+        },
+        "p": [
+          {
+            "en": "Sayaqulu l-mukhallafuna idha ntalaqtum ila maghanima li-ta'khudhuha: those left behind will say, when you set out towards spoils to take them. The verse speaks ahead of the event. At-Tabari names who is meant: those who stayed with their households rather than accompany the Prophet ﷺ when he set out for 'umra, making for the Sacred House. Al-Baghawi says the same in fewer words, those who stayed back from al-Hudaybiya. The spoils, for at-Tabari, al-Baghawi, al-Qurtubi and al-Muyassar alike, are those of Khaybar, which Allah had promised the people of al-Hudaybiya.",
+            "bn": "সাইয়াকূলুল মুখাল্লাফূনা ইযানতালাকতুম ইলা মাগানিমা লিতা'খুযূহা: তোমরা যখন গনীমত সংগ্রহ করতে রওনা হবে, পেছনে থেকে যাওয়া লোকেরা বলবে। ঘটনা ঘটার আগেই আয়াত কথা বলছে। কারা উদ্দেশ্য, তাবারী তা স্পষ্ট করেন: নবী ﷺ যখন বাইতুল্লাহর উদ্দেশে উমরা করতে বের হন, তখন যারা তাঁর সঙ্গী না হয়ে পরিবারের কাছে রয়ে গিয়েছিল। বাগাভী কম কথায় একই কথা বলেন: যারা হুদাইবিয়া থেকে পিছিয়ে ছিল। তাবারী, বাগাভী, কুরতুবী ও মুয়াসসার সবার মতে এ গনীমত খাইবারের, যা আল্লাহ হুদাইবিয়ার লোকদের জন্য ওয়াদা করেছিলেন।"
+          },
+          {
+            "en": "Dharuna nattabi'kum: leave us, so that we may follow you. Al-Qurtubi pauses on the verb: dharuna means da'una, let us be, and its past form has fallen out of use, so Arabic says taraka in its place. At-Tabari and al-Baghawi spell out what the men claimed to want: to go with the army to Khaybar and witness the fighting against its people. Al-Qurtubi gives Mujahid's version: they had stayed back from the march to Makka, and when the Prophet ﷺ set out with a group, they said, let us follow you and fight alongside you. Risk refused, then gain pursued: that sequence is the verse's subject.",
+            "bn": "যারূনা নাত্তাবি'কুম: আমাদের ছাড়ো, আমরা তোমাদের পিছু পিছু যাই। কুরতুবী ক্রিয়াটি নিয়ে একটু থামেন। যারূনা মানে দা'ঊনা, আমাদের থাকতে দাও। এর অতীত রূপ আর চলে না, আরবিতে তার জায়গায় তারাকা বলা হয়। লোকগুলো কী চাইছিল, তাবারী ও বাগাভী তা খুলে বলেন: বাহিনীর সঙ্গে খাইবারে গিয়ে সেখানকার লোকদের সঙ্গে লড়াইয়ে উপস্থিত থাকা। কুরতুবী মুজাহিদের ভাষ্য আনেন: মক্কার পথে বের হওয়া থেকে তারা পিছিয়ে ছিল। পরে নবী ﷺ যখন একদল লোক নিয়ে রওনা দিলেন, তারা বলল, আমাদেরও সঙ্গে নাও, আমরা তোমাদের সাথে লড়ব। আগে ঝুঁকি এড়ানো, পরে লাভের পিছু নেওয়া: আয়াতের বিষয় এই ক্রমটাই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Promise Kept for Some",
+          "bn": "যাদের জন্য ওয়াদা রাখা ছিল"
+        },
+        "p": [
+          {
+            "en": "Yuriduna an yubaddilu kalama llah: they want to change the word of Allah. At-Tabari reads kalam here as Allah's promise to the people of al-Hudaybiya. Allah had set Khaybar's spoils aside for them, as a recompense for the spoils of Makka, since they had turned back from its people on a truce and taken nothing from them. Al-Baghawi reasons the same way: they wanted to alter Allah's promises to those men, of Khaybar's spoils for them alone. Al-Muyassar puts it simply as a change to Allah's promise to you.",
+            "bn": "ইউরীদূনা আঁই ইউবাদ্দিলূ কালামাল্লাহ: তারা আল্লাহর কথা বদলে দিতে চায়। তাবারী এখানে কালাম বলতে বোঝেন হুদাইবিয়ার লোকদের প্রতি আল্লাহর ওয়াদা। খাইবারের গনীমত আল্লাহ তাদের জন্য আলাদা করে রেখেছিলেন। মক্কাবাসীর সঙ্গে তারা সন্ধি করে ফিরে এসেছিল, তাদের কাছ থেকে কিছুই পায়নি। মক্কার গনীমতের বদলে এটাই ছিল তাদের প্রতিদান। বাগাভীর যুক্তিও একই: খাইবারের গনীমত কেবল ওই লোকদের হবে, আল্লাহর এ ওয়াদাই তারা পাল্টাতে চাইছিল। মুয়াসসার সরাসরি বলে, তারা তোমাদের প্রতি আল্লাহর ওয়াদা বদলাতে চায়।"
+          },
+          {
+            "en": "At-Tabari backs this with chains. Mujahid: the Prophet ﷺ came back from Makka, Allah promised him many spoils and Khaybar was hastened for him, the hastening 48:20 announces; then those left behind asked to follow. Miqsam, in a report Ma'mar took from an unnamed companion: Allah had promised Khaybar to those present at al-Hudaybiya and gave none of it to anyone else, and when the hypocrites saw it was booty, they asked to come. Ibn Kathir lists Mujahid, Qatada and Juwaybir for this view and notes that at-Tabari chose it. Al-Qurtubi and al-Baghawi call it the view of the general body of interpreters.",
+            "bn": "তাবারী এ মতের পক্ষে সনদসহ বর্ণনা আনেন। মুজাহিদ বলেন: নবী ﷺ মক্কা থেকে ফিরলেন, আল্লাহ তাঁকে বহু গনীমতের ওয়াদা দিলেন, আর খাইবার তাঁর জন্য আগেভাগে এনে দেওয়া হলো। এ আগেভাগে দেওয়ার ঘোষণা আসছে ৪৮:২০ আয়াতে। তখন পেছনে থাকা লোকেরা সঙ্গে যেতে চাইল। মা'মার তাঁর এক অনামা সঙ্গীর সূত্রে মিকসাম থেকে বর্ণনা করেন: হুদাইবিয়ায় যারা উপস্থিত ছিল, আল্লাহ খাইবার তাদেরই দেওয়ার ওয়াদা করেছিলেন, অন্য কাউকে এর কিছুই দেননি। মুনাফিকরা যখন দেখল এটা গনীমত, তারা সঙ্গে যেতে চাইল। ইবন কাসীর এ মতের পক্ষে মুজাহিদ, কাতাদা ও জুওয়াইবিরের নাম নেন এবং জানান, তাবারী এটাই গ্রহণ করেছেন। কুরতুবী ও বাগাভী একে অধিকাংশ তাফসীরকারের মত বলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Other Words, Other Readings",
+          "bn": "অন্য ব্যাখ্যা, অন্য পাঠ"
+        },
+        "p": [
+          {
+            "en": "Ibn Zayd read the phrase differently. For him the word of Allah they wanted to change was 9:83, where the Prophet ﷺ is told to say to such men, you will never go out with me. At-Tabari calls this a view without basis. That verse came down as the Prophet ﷺ returned from Tabuk, and those who know his campaigns do not disagree that Tabuk came after the conquest of Khaybar, and after the conquest of Makka as well. Ibn Kathir says of Ibn Zayd's view, fihi nazar, it is open to question, because the Tabuk verse came later.",
+            "bn": "ইবন যায়দ বাক্যটি অন্যভাবে পড়েন। তাঁর মতে যে কালাম তারা বদলাতে চেয়েছিল, তা ৯:৮৩, যেখানে নবী ﷺ-কে এমন লোকদের বলতে বলা হয়েছে: তোমরা কখনো আমার সঙ্গে বের হবে না। তাবারী এ মতকে ভিত্তিহীন বলেন। ওই আয়াত নাযিল হয় তাবুক থেকে নবী ﷺ-এর ফেরার সময়। আর তাঁর অভিযানগুলোর খবর যারা রাখেন, তাঁদের মধ্যে কোনো মতভেদ নেই যে তাবুক হয়েছিল খাইবার বিজয়ের পরে, মক্কা বিজয়েরও পরে। ইবন কাসীরও ইবন যায়দের মত সম্পর্কে বলেন, ফীহি নাযার: এতে প্রশ্ন আছে, কারণ তাবুকের আয়াত এসেছে পরে।"
+          },
+          {
+            "en": "Al-Qurtubi reports that at-Tabari and others rejected it on that ground, and Ma'arif al-Qur'an gives the years: Khaybar in the 7th year of the Hijra, Tabuk in the 9th. Two further readings survive. Muqatil, in al-Baghawi, takes the word of Allah to be His order to the Prophet ﷺ that none of these men march with him. Ibn Jurayj, in Ibn Kathir, says they sought to change it by holding the Muslims back from jihad. Al-Baghawi still judges the first view the more correct.",
+            "bn": "কুরতুবী জানান, এ কারণেই তাবারী ও অন্যরা মতটি প্রত্যাখ্যান করেছেন। মাআরিফুল কুরআন সালও উল্লেখ করে: খাইবার হিজরতের ৭ম বছরে, তাবুক ৯ম বছরে। আরও দুটি ব্যাখ্যা পাওয়া যায়। বাগাভীর বর্ণনায় মুকাতিল বলেন, আল্লাহর কালাম মানে নবী ﷺ-কে দেওয়া তাঁর এই আদেশ যে এদের কেউ যেন তাঁর সঙ্গে না যায়। ইবন কাসীরের বর্ণনায় ইবন জুরাইজ বলেন, মুসলিমদের জিহাদ থেকে পিছু টেনে তারা আল্লাহর কথা বদলাতে চাইত। তবু বাগাভীর বিচারে প্রথম মতটিই বেশি সঠিক।"
+          },
+          {
+            "en": "The word itself has two readings. The readers of Madina and Basra, with some of Kufa, read kalam, a verbal noun; Hamza and al-Kisa'i read kalim, the plural of kalima. At-Tabari holds both to be widespread and sound, close in meaning, though he leans towards kalam. Al-Qurtubi adds that Abu 'Ubayd and Abu Hatim also preferred kalam. Either way the sense holds: what these men wanted to change belonged to Allah, not to the Prophet ﷺ or his companions.",
+            "bn": "শব্দটির পাঠও দুই রকম। মদীনা ও বসরার কারীরা, কূফার কয়েকজনসহ, পড়েন কালাম, মাসদার রূপে। হামযা ও কিসাঈ পড়েন কালিম, কালিমা শব্দের বহুবচন। তাবারীর মতে দুটি পাঠই বহুল প্রচলিত ও শুদ্ধ, অর্থও কাছাকাছি, তবে তাঁর ঝোঁক কালামের দিকে। কুরতুবী যোগ করেন, আবু উবাইদ ও আবু হাতিমও কালামই পছন্দ করেছেন। যেভাবেই পড়া হোক, অর্থ একই থাকে: এরা যা বদলাতে চাইছিল তা আল্লাহর কথা, নবী ﷺ বা তাঁর সাহাবীদের নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said Beforehand, but Where?",
+          "bn": "আগেই বলা, কিন্তু কোথায়?"
+        },
+        "p": [
+          {
+            "en": "Qul lan tattabi'una, kadhalikum qala llahu min qabl: say, you will not follow us; thus Allah said before. At-Tabari, al-Baghawi, al-Qurtubi and al-Muyassar all place that saying before the return home from al-Hudaybiya: Allah had told them then that Khaybar's spoils belonged to those who had been present there. At-Tabari draws the consequence: you were not among them, so you have no right to follow us to Khaybar, since its spoils are for others. Ibn Kathir puts it as a promise made to the people of al-Hudaybiya before these men ever asked to come.",
+            "bn": "কুল লান তাত্তাবি'ঊনা, কাযালিকুম কালাল্লাহু মিন কাবল: বলো, তোমরা কিছুতেই আমাদের সঙ্গে যাবে না; আল্লাহ আগেই এমন বলেছেন। তাবারী, বাগাভী, কুরতুবী ও মুয়াসসার সবাই এ বলাকে হুদাইবিয়া থেকে ঘরে ফেরার আগের ঘটনা ধরেন। তখনই আল্লাহ জানিয়ে দিয়েছিলেন, খাইবারের গনীমত তাদের, যারা হুদাইবিয়ায় উপস্থিত ছিল। তাবারী এর ফল টেনে বলেন: তোমরা তাদের মধ্যে ছিলে না, তাই খাইবারে আমাদের পিছু নেওয়ার অধিকার তোমাদের নেই, কারণ এর গনীমত অন্যদের। ইবন কাসীরের ভাষায়, এরা সঙ্গে যাওয়ার আবদার করার আগেই আল্লাহ হুদাইবিয়ার লোকদের এ ওয়াদা দিয়েছিলেন।"
+          },
+          {
+            "en": "Qatada, in at-Tabari, states the principle behind it: spoils were made for the people of jihad, and Khaybar's spoils were for those present at al-Hudaybiya, with no share in them for anyone else. Ma'arif al-Qur'an then asks where Allah said this, since, it notes, no such restriction appears elsewhere in the Qur'an. Its answer is that revelation is of two kinds, recited and unrecited, and that this injunction reached the Prophet ﷺ as unrecited revelation, which the Qur'an here calls the word of Allah and what Allah said.",
+            "bn": "কাতাদা, তাবারীর বর্ণনায়, এর পেছনের নীতিটা বলেন: গনীমত রাখা হয়েছে জিহাদকারীদের জন্য, আর খাইবারের গনীমত তাদের, যারা হুদাইবিয়ায় উপস্থিত ছিল, অন্য কারও তাতে ভাগ নেই। মাআরিফুল কুরআন এরপর প্রশ্ন তোলে: আল্লাহ এ কথা কোথায় বলেছেন? গ্রন্থটির মতে এমন সীমাবদ্ধতা কুরআনের আর কোথাও নেই। তার উত্তর হলো, ওহি দুই প্রকার: যা তিলাওয়াত করা হয়, আর যা তিলাওয়াত করা হয় না। এ নির্দেশ নবী ﷺ-এর কাছে এসেছিল দ্বিতীয় প্রকারের ওহি হিসেবে, আর কুরআন এখানে একেই বলছে আল্লাহর কালাম, আল্লাহর বলা কথা।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an also weighs the suggestion that 48:18 and 48:19 are meant, since they promise a near conquest and many spoils. It rejects it: those verses promise spoils to the people of al-Hudaybiya but nowhere say the spoils will be theirs alone. From this it draws a wider rule, that injunctions in authentic hadith carry the standing of Allah's word. The other commentators read for this verse give the timing of the saying, before the return, and leave its channel unstated.",
+            "bn": "মাআরিফুল কুরআন আরেকটি প্রস্তাবও বিবেচনা করে: হয়তো ৪৮:১৮ ও ৪৮:১৯ আয়াতই উদ্দেশ্য, কারণ সেখানে নিকট বিজয় আর বিপুল গনীমতের ওয়াদা আছে। গ্রন্থটি তা মানে না। ওই আয়াতগুলো হুদাইবিয়ার লোকদের গনীমতের ওয়াদা দেয় ঠিকই, কিন্তু কোথাও বলে না যে গনীমত কেবল তাদেরই হবে। এখান থেকে গ্রন্থটি একটি ব্যাপক নীতি টানে: সহীহ হাদীসে আসা বিধানের মর্যাদাও আল্লাহর কথার মর্যাদা। এ আয়াতে পড়া অন্য তাফসীরকারেরা কেবল সময়টা বলেন, ফেরার আগে। কথাটা কোন পথে এসেছিল, তা তাঁরা বলেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Barred in Kind With the Fault",
+          "bn": "যেমন দোষ, তেমন সাজা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir explains the refusal as a penalty matching the fault. These men had stayed away when it was time to fight the enemy, meet them in battle and hold firm, and now they asked to come along for the spoils. So Allah ordered His Messenger ﷺ not to allow it, punishing them with something of the same kind as their sin. Allah had promised Khaybar's spoils to the people of al-Hudaybiya alone, he says, with none of the bedouins who stayed behind to share them, so nothing else could happen, by law or by decree.",
+            "bn": "ইবন কাসীর এ নিষেধকে দেখেন দোষের মাপে মাপা শাস্তি হিসেবে। শত্রুর সঙ্গে লড়াই, মুখোমুখি সংঘর্ষ আর অটল থাকার সময় এরা দূরে ছিল। এখন তারা গনীমতের অভিযানে সঙ্গী হতে চাইছে। তাই আল্লাহ তাঁর রাসূল ﷺ-কে অনুমতি না দিতে আদেশ করলেন, তাদের গুনাহের ধরন অনুযায়ীই তাদের শাস্তি দিয়ে। তাঁর ব্যাখ্যায়, আল্লাহ খাইবারের গনীমতের ওয়াদা কেবল হুদাইবিয়ার লোকদের দিয়েছিলেন, পিছিয়ে থাকা বেদুঈনদের কেউ তাতে শরিক হবে না। ফলে শরীয়তের দিক থেকে হোক বা তাকদীরের দিক থেকে, অন্য কিছু ঘটার ছিল না।"
+          },
+          {
+            "en": "As-Sa'di reads the verse the same way, as describing a worldly punishment of those left behind. The Prophet ﷺ and his companions were heading for spoils with no fighting in them, and these men asked to join. You are barred from them, as-Sa'di glosses, by what you brought on yourselves and by leaving the fighting the first time. Had they understood their own good, he adds, they would have known that their exclusion came from their disobedience, and that sins carry worldly penalties as well as religious ones.",
+            "bn": "সা'দীও আয়াতটিকে একইভাবে পড়েন: পেছনে থাকা লোকদের দুনিয়াবি শাস্তির বিবরণ। নবী ﷺ ও তাঁর সাহাবীরা যাচ্ছিলেন এমন গনীমতের দিকে, যেখানে লড়াই নেই, আর এরা তখন সঙ্গী হতে চাইল। সা'দীর ব্যাখ্যায় জবাবটা এমন: নিজেদের হাতে যা করেছ, আর প্রথমবার লড়াই ছেড়ে দিয়েছ, সে কারণেই তোমরা এ থেকে বঞ্চিত। তিনি আরও বলেন, নিজেদের মঙ্গল বুঝলে তারা জানত যে এ বঞ্চনা এসেছে তাদের নাফরমানি থেকে, আর গুনাহের শাস্তি যেমন দ্বীনি হয়, তেমনি দুনিয়াবিও হয়।"
+          },
+          {
+            "en": "The bar was not permanent. Ma'arif al-Qur'an says the prohibition was limited to Khaybar, and names the tribes of Muzayna and Juhayna, from among those left behind, as later fighting beside the Prophet ﷺ, citing earlier commentaries. The next verse, 48:16, turns to that later call. Here the point is narrower: a reward tied to a stand you did not take is not claimed by arriving after the danger has passed.",
+            "bn": "এ নিষেধ চিরকালের ছিল না। মাআরিফুল কুরআন বলে, নিষেধটা কেবল খাইবারের জন্য। পেছনে থাকা লোকদের মধ্যে মুযাইনা ও জুহাইনা গোত্র পরে নবী ﷺ-এর পাশে থেকে লড়েছিল, আগের কয়েকটি তাফসীরের বরাত দিয়ে গ্রন্থটি তা জানায়। পরের আয়াত, ৪৮:১৬, সেই পরের ডাকের কথা বলে। এখানে কথাটা আরও সংকীর্ণ: যে অবস্থানে আপনি দাঁড়াননি, তার সঙ্গে বাঁধা প্রতিদান বিপদ কেটে যাওয়ার পর হাজির হয়ে দাবি করা যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Envy, the Ready Excuse",
+          "bn": "হিংসা, হাতের কাছের অজুহাত"
+        },
+        "p": [
+          {
+            "en": "Fa-sayaquluna bal tahsudunana: then they will say, rather, you envy us. At-Tabari fills in the charge: you begrudge us the spoils we would gain with you if we came, and that is why you keep us back. Ibn Kathir and al-Baghawi read it the same way, envy at our sharing the spoils. Al-Muyassar gives their whole reply: it is not as you say, Allah did not command you this, you are holding us back out of envy so that we gain nothing with you. The refusal came from Allah; they turned it into a quarrel with people.",
+            "bn": "ফাসাইয়াকূলূনা বাল তাহসুদূনানা: তখন তারা বলবে, বরং তোমরা আমাদের হিংসা করো। তাবারী অভিযোগটা পুরো করে বলেন: আমরা সঙ্গে গেলে তোমাদের সাথে গনীমত পেয়ে যাব, এটা তোমাদের সহ্য হয় না, তাই আটকাচ্ছ। ইবন কাসীর ও বাগাভীও একই অর্থ নেন: গনীমতে আমরা ভাগ বসাব, এটাই তোমাদের হিংসা। মুয়াসসার তাদের পুরো জবাব তুলে ধরে: তোমরা যা বলছ তা নয়, আল্লাহ তোমাদের এমন আদেশ দেননি। আমরা যেন তোমাদের সঙ্গে কিছু না পাই, সেজন্য হিংসা করে আটকে রাখছ। নিষেধ এসেছিল আল্লাহর কাছ থেকে, তারা সেটাকে বানিয়ে ফেলল মানুষের সঙ্গে ঝগড়া।"
+          },
+          {
+            "en": "As-Sa'di marks the limit of that reply: this, he says, was as far as their knowledge reached on the matter. A loss blamed on someone else's envy asks for no change in the person who lost. Al-Qurtubi relays, under the words it is said and without a chain, a report about what passed between the Prophet ﷺ and these men over their share; it carries no grading, and nothing here rests on it. The verse by itself shows the move: when a door closes, blame whoever stands beside it.",
+            "bn": "সা'দী এ জবাবের সীমাটা চিহ্নিত করেন: এ ব্যাপারে তাদের জ্ঞান এটুকু পর্যন্তই পৌঁছেছিল। ক্ষতির দায় অন্যের হিংসার উপর চাপালে নিজেকে আর বদলাতে হয় না। কুরতুবী 'বলা হয়' শব্দে, কোনো সনদ ছাড়া, তাদের ভাগ নিয়ে নবী ﷺ ও এদের মধ্যে কী কথা হয়েছিল সে বিষয়ে একটি বর্ণনা আনেন। তার কোনো মান নির্ণয় নেই, আর এখানে কোনো কথা তার উপর দাঁড়িয়ে নেই। চালটা আয়াত নিজেই দেখিয়ে দেয়: দরজা বন্ধ হলে পাশে যে দাঁড়িয়ে, তাকে দোষ দাও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Grasping Only a Little",
+          "bn": "বোঝার পরিধি সামান্য"
+        },
+        "p": [
+          {
+            "en": "Bal kanu la yafqahuna illa qalila: rather, they understood nothing but a little. At-Tabari takes this bal as a denial of their charge: it is not as these hypocrites of the bedouins say. They grasp from Allah only a little of what is for and against them in religion; had they understood, they would not have accused the believers of envy after being told that Allah had denied them Khaybar's spoils. Al-Muyassar says nearly the same. Al-Qurtubi offers two glosses: they know only the affairs of this world; or, as it is said, they grasp little of religion, and that is their leaving the fight.",
+            "bn": "বাল কানূ লা ইয়াফকাহূনা ইল্লা কালীলা: বরং তারা সামান্যই বুঝত। তাবারী এখানকার 'বাল'-কে ধরেন তাদের অভিযোগের প্রত্যাখ্যান হিসেবে: বেদুঈনদের এই মুনাফিকরা যা বলছে, ব্যাপার তা নয়। দ্বীনের কোনটা তাদের পক্ষে আর কোনটা বিপক্ষে, আল্লাহর কাছ থেকে তার সামান্যই তারা বোঝে। বুঝলে, আল্লাহ তাদের খাইবারের গনীমত থেকে বঞ্চিত করেছেন জেনেও মুমিনদের হিংসার দোষ দিত না। মুয়াসসারও প্রায় একই কথা বলে। কুরতুবী দুটি ব্যাখ্যা দেন: তারা কেবল দুনিয়ার বিষয় বোঝে; অথবা, 'বলা হয়' শব্দে, দ্বীনের সামান্যই বোঝে, আর সেটা হলো লড়াই ছেড়ে দেওয়া।"
+          },
+          {
+            "en": "Al-Baghawi reads illa qalila as people rather than amount: except a few of them, those who believed Allah and the Messenger. The two readings stand side by side. Ma'arif al-Qur'an adds a caution in keeping with al-Baghawi's: not all who stayed behind were hypocrites. Some were sincere Muslims, and some who were hypocrites at the time later became sincere by Allah's grace. So while at-Tabari, and Miqsam in his report, speak of hypocrites, the verse's rebuke falls on a stance and a reply. It gives no reader leave to brand every man who stayed home.",
+            "bn": "বাগাভী ইল্লা কালীলা পড়েন পরিমাণ হিসেবে নয়, মানুষ হিসেবে: তাদের অল্প কয়েকজন ছাড়া, অর্থাৎ যারা আল্লাহ ও রাসূলকে সত্য বলে মেনেছিল। দুটি পড়া পাশাপাশি থাকে। মাআরিফুল কুরআন এমন এক সতর্কতা যোগ করে, যা বাগাভীর কথার সঙ্গে মেলে: পেছনে থাকা সবাই মুনাফিক ছিল না। কেউ কেউ ছিল খাঁটি মুসলিম, আর তখন যারা মুনাফিক ছিল, তাদের কেউ কেউ পরে আল্লাহর অনুগ্রহে খাঁটি হয়েছিল। তাবারী, আর তাঁর বর্ণনায় মিকসাম, মুনাফিকদের কথা বলেন বটে, কিন্তু আয়াতের তিরস্কার একটা অবস্থান আর একটা জবাবের উপর। ঘরে থেকে যাওয়া প্রত্যেককে দাগিয়ে দেওয়ার অনুমতি আয়াত কোনো পাঠককে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Narrations Mentioned, Not Used",
+          "bn": "প্রান্তে রাখা বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "A few reports sit around the verse, and nothing is built on them here. Al-Qurtubi notes, without a chain, a report about Jabir ibn 'Abdullah and his share of Khaybar, and cites Ibn Ishaq for the names of the men who reckoned and divided the spoils. At-Tabari, through Qatada and introduced with it was mentioned to us, relays words of al-Miqdad at al-Hudaybiya, set against the saying of the Israelites in 5:24. The texts fetched give none of these a grading, so they are mentioned and no more.",
+            "bn": "আয়াতের আশেপাশে কয়েকটি বর্ণনা আছে, এখানে সেগুলোর উপর কিছু দাঁড় করানো হয়নি। কুরতুবী কোনো সনদ ছাড়া জাবির ইবন আবদুল্লাহ (রাঃ) ও খাইবারে তাঁর ভাগ নিয়ে একটি বর্ণনা উল্লেখ করেন। গনীমতের হিসাব ও বণ্টন যাঁরা করেছিলেন, তাঁদের নামের জন্য তিনি ইবন ইসহাকের বরাত দেন। তাবারী কাতাদার সূত্রে, 'আমাদের কাছে উল্লেখ করা হয়েছে' বলে, হুদাইবিয়ায় মিকদাদ (রাঃ)-এর কিছু কথা আনেন, যা ৫:২৪ আয়াতে বনী ইসরাঈলের কথার বিপরীতে রাখা। সংগৃহীত গ্রন্থগুলো এগুলোর কোনো মান নির্ণয় করে না, তাই এখানে কেবল উল্লেখ করা হলো।"
+          },
+          {
+            "en": "No commentator fetched for this verse attaches a sound hadith to it, so none is quoted. The boundary also needs stating plainly. The verse describes particular bedouins who stayed behind from al-Hudaybiya, their request at the march on Khaybar, their reply, and Allah's verdict on it. It licenses nothing against any person or community living today, nothing against bedouin or desert peoples, and no right to call a fellow Muslim a hypocrite. What it hands the reader is a question about the self: does my eagerness rise only when the gains come into view?",
+            "bn": "এ আয়াতের জন্য সংগৃহীত কোনো তাফসীর এর সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি, তাই কোনো হাদীস উদ্ধৃত করা হয়নি। একটা সীমাও সোজাসুজি বলে রাখা দরকার। আয়াতটি হুদাইবিয়া থেকে পিছিয়ে থাকা নির্দিষ্ট কিছু বেদুঈনের কথা বলে: খাইবার অভিযানের সময় তাদের আবদার, তাদের জবাব, আর সে বিষয়ে আল্লাহর রায়। আজ বেঁচে থাকা কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে, বেদুঈন বা মরুবাসী কোনো জনগোষ্ঠীর বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না। কোনো মুসলিম ভাইকে মুনাফিক বলার অধিকারও দেয় না। পাঠকের হাতে আয়াত তুলে দেয় নিজের সম্পর্কে একটি প্রশ্ন: লাভ চোখে পড়লেই কি কেবল আমার আগ্রহ জেগে ওঠে?"
+          }
+        ]
+      }
+    ]
+  },
   "48:16": {
     "sections": [
       {

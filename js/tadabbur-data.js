@@ -54249,6 +54249,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not pass a verdict on Allah's help while the matter is still unfolding; the assumption that He will abandon the truth is the circle that turns back on those who hold it.",
     "lessonBn": "ব্যাপারটা চলতে থাকা অবস্থায় আল্লাহর সাহায্য নিয়ে রায় দিয়ে বসবেন না। তিনি সত্যকে ছেড়ে দেবেন, এই ধারণাই সেই ঘূর্ণি, যা ধারণাকারীর উপরেই ঘুরে আসে।"
+  },
+  "48:15": {
+    "reflectionEn": "They stayed at home when the road led towards danger and an uncertain end. Now the road leads towards spoils, and suddenly they are eager: let us come along. The answer is a firm no, and the verse gives the reason: Allah had already said whom this reward was for. Their reply comes at once: you are only jealous of us. It is far easier to accuse others of envy than to admit that the gate closed because of what we ourselves did. The verse calls this understanding only a little. When a door shuts on me after a duty I let slip, do I look first at my own conduct, or at the motives of the people standing on the other side?",
+    "reflectionBn": "পথ যখন বিপদের দিকে যাচ্ছিল আর শেষটা ছিল অনিশ্চিত, তারা ঘরে বসে ছিল। এখন পথ যাচ্ছে গনীমতের দিকে, আর হঠাৎ তাদের আগ্রহের শেষ নেই: আমাদেরও সঙ্গে নাও। উত্তর আসে পরিষ্কার না। কারণটাও আয়াত বলে দেয়: এ প্রতিদান কাদের, আল্লাহ তা আগেই বলে রেখেছেন। সঙ্গে সঙ্গে তাদের জবাব: তোমরা আসলে আমাদের হিংসা করো। নিজের কাজের জন্যই দরজা বন্ধ হয়েছে, এ কথা মানার চেয়ে অন্যের ঘাড়ে হিংসার দোষ চাপানো অনেক সহজ। আয়াত একে বলে খুব সামান্যই বোঝা। কোনো দায়িত্ব এড়িয়ে যাওয়ার পর যখন আমার সামনে কোনো দরজা বন্ধ হয়, আমি কি আগে নিজের আচরণের দিকে তাকাই, নাকি দরজার ওপাশে দাঁড়ানো মানুষদের নিয়তের দিকে?",
+    "pointsEn": [
+      "Where have I been keen to share the reward of a task I avoided while it was hard?",
+      "The last time I was refused something, did I ask what I had done, or did I first suspect the other person's motives?",
+      "Is there a clear word of Allah that I quietly hope to bend so that it fits what I want?",
+      "What do I understand only a little of: the gains of this world, or what is truly for and against me in my faith?",
+      "Having missed one call to duty, what am I doing now so that I answer the next one?"
+    ],
+    "pointsBn": [
+      "কাজ যখন কঠিন ছিল তখন সরে ছিলাম, অথচ তার প্রতিদানে ভাগ বসাতে আমি কোথায় আগ্রহী হয়েছি?",
+      "শেষবার যখন কিছু পাইনি, আমি কি নিজেকে জিজ্ঞেস করেছি আমার কী দোষ ছিল, নাকি আগেই অন্যের নিয়ত নিয়ে সন্দেহ করেছি?",
+      "আল্লাহর এমন কোনো স্পষ্ট কথা কি আছে, যা আমি মনে মনে নিজের ইচ্ছামতো বাঁকিয়ে নিতে চাই?",
+      "কোন জিনিস আমি সামান্যই বুঝি: দুনিয়ার লাভ, নাকি দ্বীনের ব্যাপারে আসলে কোনটা আমার পক্ষে আর কোনটা বিপক্ষে?",
+      "একটা ডাকে সাড়া দিতে পারিনি। পরের ডাকে যেন সাড়া দিতে পারি, সেজন্য এখন কী করছি?"
+    ],
+    "lessonEn": "Stand firm when the work is hard, not only when the gains arrive; and when a door shuts on you, look at your own conduct before blaming another's envy.",
+    "lessonBn": "শুধু লাভের সময় নয়, কাজ কঠিন হলেও দৃঢ় থাকুন। আর কোনো দরজা বন্ধ হলে অন্যের হিংসাকে দোষ দেওয়ার আগে নিজের আচরণের দিকে তাকান।"
   }
 };
 
