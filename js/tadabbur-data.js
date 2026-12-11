@@ -54927,6 +54927,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not let this world be the whole of what you want: keep turning toward Allah's reminder, and examine your own heart before fitting this verse onto anyone else.",
     "lessonBn": "দুনিয়াকে আপনার সমস্ত চাওয়া বানিয়ে ফেলবেন না। আল্লাহর যিকরের দিকে বারবার ফিরে আসুন, আর এ আয়াত অন্য কারও গায়ে লাগানোর আগে নিজের মনটা যাচাই করুন।"
+  },
+  "53:17": {
+    "reflectionEn": "Something covered the Lote Tree at the Utmost Boundary; the Qur'an does not say what. Before telling us what he saw, it describes the one who looked: the sight did not swerve, nor did it overstep. It did not drift right or left, away from what it was shown, and it did not reach past the limit set for it. Two failures are named only to be denied: one is missing what you were brought to see; the other is grasping at more than you were given. On a smaller scale, both are familiar. In prayer, in study, in a duty placed on me, my attention wanders off, or reaches for what was never mine. Can I stand where I have been placed and look at what I am given?",
+    "reflectionBn": "শেষসীমার বরই গাছটিকে কিছু একটা ঢেকে দিয়েছিল। কী দিয়ে, কুরআন তা বলেনি। তিনি কী দেখেছিলেন, সে কথায় যাওয়ার আগে আয়াতটি বলে যিনি দেখছিলেন তাঁর কথা: দৃষ্টি বাঁকেনি, সীমাও ছাড়ায়নি। যা দেখানো হচ্ছিল তা ছেড়ে ডানে-বামে সরে যায়নি, আর যে সীমা টানা ছিল তার ওপারেও হাত বাড়ায়নি। এখানে দুটি ব্যর্থতার নাম আসে শুধু এটুকু বলতে যে তা ঘটেনি। একটি হলো, যা দেখাতে আনা হয়েছে সেটাই ফসকে যাওয়া। অন্যটি হলো, যা দেওয়া হয়েছে তার বেশি আঁকড়ে ধরতে চাওয়া। ছোট পরিসরে দুটোই আমাদের চেনা। নামাজে, পড়াশোনায়, ঘাড়ে চাপানো কোনো দায়িত্বে আমার মন কখনো অন্যদিকে চলে যায়, কখনো এমন কিছুর দিকে হাত বাড়ায় যা আমার নয়। আমাকে যেখানে দাঁড় করানো হয়েছে, সেখানে দাঁড়িয়ে যা দেওয়া হয়েছে শুধু তার দিকেই কি আমি তাকাতে পারি?",
+    "pointsEn": [
+      "In my last prayer, how often did my attention leave what was in front of it, and where did it go?",
+      "Is there a duty placed on me that I keep doing only halfway, or keep stretching past what was asked?",
+      "When I am given something good, do I receive it with thanks, or start asking at once what more I could have had?",
+      "Where do I let my eyes wander toward things I was never meant to look at?",
+      "Which limit in my religion do I treat as a suggestion because I think I know better?"
+    ],
+    "pointsBn": [
+      "শেষ যে নামাজটা পড়েছি, তাতে কতবার আমার মন সামনের কাজ ছেড়ে অন্যদিকে গেছে? গেছেই বা কোথায়?",
+      "আমার উপর চাপানো এমন কোনো দায়িত্ব কি আছে, যা আমি বারবার অর্ধেক করে ফেলে রাখি, কিংবা যা চাওয়া হয়েছে তার চেয়ে টেনে লম্বা করি?",
+      "ভালো কিছু পেলে আমি কি শোকরের সঙ্গে নিই, নাকি সঙ্গে সঙ্গে ভাবতে বসি আর কী কী পাওয়া যেত?",
+      "কোথায় আমি চোখকে এমন জিনিসের দিকে ঘুরতে দিই, যার দিকে তাকানোর কথাই ছিল না?",
+      "দ্বীনের কোন সীমাটাকে আমি নিছক পরামর্শ ভেবে চলি, কারণ মনে করি আমি বেশি বুঝি?"
+    ],
+    "lessonEn": "Keep your attention on what you have been given to do and to see, neither turning aside from it nor reaching past the limit set for it.",
+    "lessonBn": "যা করতে আর যা দেখতে দেওয়া হয়েছে, মনোযোগ সেখানেই ধরে রাখুন। তা থেকে সরে যাবেন না, আর যে সীমা টানা আছে তার ওপারেও হাত বাড়াবেন না।"
   }
 };
 

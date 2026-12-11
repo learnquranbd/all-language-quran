@@ -903,6 +903,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "53:17": {
+    "sections": [
+      {
+        "h": {
+          "en": "Between the Covering and the Seeing",
+          "bn": "ঢেকে যাওয়া আর দেখার মাঝখানে"
+        },
+        "p": [
+          {
+            "en": "Ma zagha al-basaru wa ma tagha: the sight did not swerve, nor did it transgress. Five Arabic words, two short verbs, each denied with ma. The verse sits between two others that are not targets here. 53:16 says the Lote Tree was covered by what covered it, and al-Muyassar explains that as something tremendous from the command of Allah whose description only Allah knows. 53:18 says he saw of the greatest signs of his Lord. Between the covering and the seeing, the Qur'an stops to describe the eye.",
+            "bn": "মা যাগাল বাসারু ওয়া মা তাগা: দৃষ্টি বাঁকেনি, সীমাও ছাড়ায়নি। আরবিতে পাঁচটি শব্দ, দুটি ছোট ক্রিয়া, আর দুটিকেই 'মা' দিয়ে নাকচ করা হয়েছে। আয়াতটির দুই পাশে দুটি আয়াত, এখানে সেগুলো আলাদা আলোচনার বিষয় নয়। ৫৩:১৬ বলে, বরই গাছটিকে ঢেকে দিয়েছিল যা ঢেকে দেওয়ার। মুয়াসসার ব্যাখ্যা করে, তা ছিল আল্লাহর আদেশ থেকে আসা বিরাট কিছু, যার বিবরণ আল্লাহ ছাড়া কেউ জানে না। ৫৩:১৮ বলে, তিনি তাঁর রবের সবচেয়ে বড় নিদর্শনগুলোর কিছু দেখেছিলেন। ঢেকে যাওয়া আর দেখার ঠিক মাঝখানে কুরআন থেমে চোখটির কথা বলে।"
+          },
+          {
+            "en": "Whose eye? The verse says only al-basar, the sight, with the definite article, and the commentators supply the owner. At-Tabari opens his gloss with the sight of Muhammad; al-Baghawi writes the sight of the Prophet ﷺ. Al-Muyassar names him too, and sets the whole passage at the Lote Tree in the seventh heaven, which it describes as the point where what is raised from the earth ends and what is sent down from above it ends. The setting is the second sighting, already given in 53:13 and 53:14.",
+            "bn": "কার চোখ? আয়াতে আছে শুধু 'আল-বাসার', নির্দিষ্ট দৃষ্টি। মালিকের নাম তাফসীরকারেরা জুড়ে দেন। তাবারী ব্যাখ্যা শুরু করেন 'মুহাম্মাদের দৃষ্টি' বলে, বাগাভী লেখেন 'নবী ﷺ-এর দৃষ্টি'। মুয়াসসারও তাঁর নাম নেয়, আর পুরো অংশটিকে স্থাপন করে সপ্তম আসমানের বরই গাছের কাছে। মুয়াসসারের বর্ণনায় সেটি এমন জায়গা, যেখানে জমিন থেকে যা উপরে তোলা হয় তা থামে, আর উপর থেকে যা নামানো হয় তাও থামে। প্রেক্ষাপট দ্বিতীয় দর্শন, যার কথা ৫৩:১৩ ও ৫৩:১৪ আগেই বলেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not to the Right or Left",
+          "bn": "ডানেও না, বামেও না"
+        },
+        "p": [
+          {
+            "en": "Zagha, says Ma'arif al-Qur'an, comes from zaygh, to become crooked or to go astray. The tafsirs turn the abstract word into a direction. At-Tabari reports through two chains from Ibn 'Abbas: it did not swerve to the right or to the left. Ibn Kathir carries the same words from Ibn 'Abbas. Al-Qurtubi's report from Ibn 'Abbas uses another verb, 'adala, to turn aside, while at-Tabari's own gloss and al-Baghawi's use mala, to lean. The picture is the same in each: a gaze that does not slide sideways.",
+            "bn": "মাআরিফুল কুরআন বলে, 'যাগা' এসেছে 'যাইগ' থেকে, যার অর্থ বাঁকা হয়ে যাওয়া বা পথ হারানো। তাফসীরগুলো এই বিমূর্ত শব্দকে দিক দিয়ে বোঝায়। তাবারী দুটি সনদে ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন: দৃষ্টি ডানেও সরেনি, বামেও না। ইবন কাসীরও ইবন আব্বাস (রাঃ) থেকে একই কথা আনেন। কুরতুবীর বর্ণনায় ইবন আব্বাস (রাঃ)-এর ক্রিয়াটি ভিন্ন, 'আদালা', অর্থাৎ পাশ কাটিয়ে যাওয়া। তাবারীর নিজের ব্যাখ্যায় আর বাগাভীতে ক্রিয়া 'মালা', অর্থাৎ হেলে পড়া। ছবিটা সবখানে এক: এমন দৃষ্টি, যা পাশে পিছলে যায় না।"
+          },
+          {
+            "en": "As-Sa'di names what it did not swerve from: right or left, away from its aim. At-Tabari does the same with 'amma ra'a, away from what he saw. Al-Muyassar folds the gloss into its paraphrase without naming anyone: his sight did not lean right or left. So the first verb is about attention that stays on its object. The eye had been turned toward something, and it did not let go of it for whatever lay at its edges.",
+            "bn": "কী থেকে সরেনি, সা'দী তা বলে দেন: ডানে বা বামে, নিজের লক্ষ্য ছেড়ে। তাবারীও একই কাজ করেন 'আম্মা রাআ' কথাটি দিয়ে, অর্থাৎ যা দেখছিলেন তা ছেড়ে। মুয়াসসার কারও নাম না নিয়ে ব্যাখ্যাটি নিজের সারকথায় মিশিয়ে দেয়: তাঁর দৃষ্টি ডানে-বামে হেলেনি। তাহলে প্রথম ক্রিয়াটির কথা এমন মনোযোগ নিয়ে, যা নিজের বিষয় ছেড়ে নড়ে না। চোখকে একটা কিছুর দিকে ফেরানো হয়েছিল। তার কিনারে আর যা কিছু ছিল, তার জন্য চোখ সেটাকে ছেড়ে দেয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Verb, Three Boundaries",
+          "bn": "এক ক্রিয়া, তিন সীমানা"
+        },
+        "p": [
+          {
+            "en": "Tagha is the harder word. Ma'arif derives it from tughyan, to transgress or exceed the limit, and the tafsirs ask which limit. The first answer is the limit of the command. At-Tabari's paraphrase: it did not go beyond what it was commanded, rising above the boundary drawn for it. One of his chains from Ibn 'Abbas gives: nor did it exceed what it was commanded; the other has simply: it did not exceed. Ibn Kathir gives the command gloss right after Ibn 'Abbas's words. Al-Muyassar narrows it: he did not exceed what he was commanded to see.",
+            "bn": "'তাগা' শব্দটি বেশি কঠিন। মাআরিফ এর মূল বলে 'তুগইয়ান', অর্থাৎ সীমালঙ্ঘন করা বা সীমা ছাড়িয়ে যাওয়া। তাফসীরগুলো প্রশ্ন তোলে, কোন সীমা? প্রথম উত্তর: আদেশের সীমা। তাবারীর ব্যাখ্যায়, যা আদেশ করা হয়েছিল দৃষ্টি তার বাইরে যায়নি, তার জন্য টানা সীমানা ডিঙিয়ে উপরে ওঠেনি। ইবন আব্বাস (রাঃ) থেকে তাবারীর একটি সনদে আছে: যা আদেশ করা হয়েছিল তা অতিক্রম করেনি। অন্য সনদে শুধু: অতিক্রম করেনি। ইবন কাসীর ইবন আব্বাস (রাঃ)-এর কথার ঠিক পরেই আদেশের ব্যাখ্যাটি দেন। মুয়াসসার একে আরও সরু করে: যা দেখার আদেশ ছিল, তিনি তা ছাড়িয়ে যাননি।"
+          },
+          {
+            "en": "The second answer is the limit of the sight itself. Al-Qurtubi's report from Ibn 'Abbas reads: nor did it pass the limit that it saw. Al-Baghawi puts this first, it did not go beyond what it saw, and only then adds, under qila, it is said, the reading about the command. Al-Qurtubi likewise gives the command reading as qila. As-Sa'di keeps it bare: the sight did not overstep. On this reading the boundary is set by what was shown, and the eye stayed inside it.",
+            "bn": "দ্বিতীয় উত্তর: দৃষ্টির নিজের সীমা। কুরতুবীতে ইবন আব্বাস (রাঃ)-এর বর্ণনা: যে সীমা তিনি দেখেছিলেন, দৃষ্টি তা পার হয়নি। বাগাভী এটাকেই আগে রাখেন: যা দেখেছিলেন তার বাইরে যায়নি। তারপর 'কীলা', অর্থাৎ 'বলা হয়' কথাটি দিয়ে আদেশের ব্যাখ্যা আনেন। কুরতুবীও আদেশের ব্যাখ্যাটি 'কীলা' দিয়েই আনেন। সা'দী সংক্ষেপে বলেন: দৃষ্টি সীমা ছাড়ায়নি। এই পাঠে সীমানা ঠিক করে দিয়েছে যা দেখানো হয়েছিল সেটাই, আর চোখ তার ভেতরেই থেকেছে।"
+          },
+          {
+            "en": "The third is al-Qurtubi's second qila: he did not stretch his gaze toward anything other than the signs he saw. So two reports from Ibn 'Abbas carry different glosses, one through at-Tabari's chains and one in al-Qurtubi, and a third reading stands beside them with no name on it. None of these commentators argues against the others, and the readings sit together without strain. They are kept here as the tafsirs give them, without choosing one.",
+            "bn": "তৃতীয়টি কুরতুবীর দ্বিতীয় 'কীলা': তিনি যে নিদর্শনগুলো দেখেছিলেন, সেগুলো ছাড়া অন্য কিছুর দিকে দৃষ্টি প্রসারিত করেননি। তাহলে ইবন আব্বাস (রাঃ) থেকে দুটি বর্ণনায় দুই রকম ব্যাখ্যা এসেছে, একটি তাবারীর সনদে, অন্যটি কুরতুবীতে। পাশে আছে তৃতীয় এক পাঠ, যার সঙ্গে কারও নাম নেই। এই তাফসীরকারদের কেউ অন্যদের খণ্ডন করেননি, আর পাঠগুলো পাশাপাশি টানাপোড়েন ছাড়াই থাকে। তাফসীরগুলো যেভাবে দিয়েছে, এখানেও সেভাবেই রাখা হলো, কোনো একটিকে বেছে না নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Missing the Mark, Looking Past It",
+          "bn": "লক্ষ্য ফসকানো, লক্ষ্যের বাইরে তাকানো"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an explains why two verbs were needed. Human sight, it says, sometimes errs or slips, especially when something wonderful or unusually marvellous is seen, and the verse removes that suspicion. There are two ways sight goes awry. The first is not looking directly at the object the viewer was meant to see, and turning the eye to some other side. Ma zagha denies this: his sight did not swerve right or left, did not miss the intended object, and saw exactly what was meant for him to see.",
+            "bn": "দুটি ক্রিয়া কেন লাগল, মাআরিফুল কুরআন তা ব্যাখ্যা করে। তার কথায়, মানুষের চোখ কখনো কখনো ভুল করে বা পিছলে যায়, বিশেষ করে যখন অদ্ভুত বা অসাধারণ বিস্ময়কর কিছু চোখে পড়ে। আয়াতটি সেই সন্দেহ দূর করে। দৃষ্টি দুইভাবে বিগড়ে যেতে পারে। প্রথম পথ হলো, যে জিনিস দেখার কথা সেদিকে সোজাসুজি না তাকিয়ে চোখ অন্য দিকে ঘুরিয়ে নেওয়া। 'মা যাগা' এটাকে নাকচ করে। তাঁর দৃষ্টি ডানে-বামে সরেনি, লক্ষ্য ফসকায়নি। তাঁকে যা দেখানোর ছিল, তিনি ঠিক তা-ই দেখেছেন।"
+          },
+          {
+            "en": "The second is looking at the intended object while looking at other things as well, which risks losing the main object and causing confusion. Ma tagha, Ma'arif says, removes the doubt that he might have looked at other things besides what he was ordained to see. The pairing gives a fuller picture than either verb alone. One denial keeps the eye from missing its object; the other keeps it from sharing that object with others. Between them they describe a seeing that was whole and undivided.",
+            "bn": "দ্বিতীয় পথ হলো, আসল জিনিসের দিকে তাকিয়েও একই সঙ্গে অন্য জিনিসের দিকে তাকানো। তাতে মূল বিষয়টাই হারিয়ে যাওয়ার আর গোলমাল বাধার ভয় থাকে। মাআরিফ বলে, 'মা তাগা' এই সন্দেহ দূর করে যে, যা দেখার নির্দেশ ছিল তার পাশাপাশি তিনি হয়তো অন্য কিছুও দেখেছেন। দুটি ক্রিয়া মিলে যে ছবি দেয়, একটি একা তা দিতে পারত না। একটি নাকচ চোখকে লক্ষ্য ফসকানো থেকে রক্ষা করে। অন্যটি রক্ষা করে লক্ষ্যের ভাগ অন্য কিছুকে দেওয়া থেকে। দুটো মিলে বোঝায়, দেখাটা ছিল পূর্ণ আর অবিভক্ত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whom the Steady Eye Saw",
+          "bn": "স্থির চোখ কাকে দেখেছিল"
+        },
+        "p": [
+          {
+            "en": "What was the eye fixed on? At-Tabari records from Muhammad ibn Ka'b al-Qurazi, on this very verse: he saw Jibril in the form of the angel. Al-Muyassar's paraphrase agrees about the second sighting: Muhammad ﷺ saw Jibril in his true form once more at the Lote Tree. Ma'arif al-Qur'an reports that scholars who read the preceding verses as the sighting of Jibril take this verse to mean his eye did not err in seeing him, and gives their reason: Jibril is the medium of revelation, and if he had not been seen and recognised clearly, the revelation would not be beyond doubt.",
+            "bn": "চোখ স্থির ছিল কার উপর? তাবারী ঠিক এই আয়াতের ব্যাখ্যায় মুহাম্মাদ ইবন কা'ব আল-কুরাযী থেকে বর্ণনা করেন: তিনি জিবরীল (আঃ)-কে ফেরেশতার আকৃতিতে দেখেছিলেন। মুয়াসসারের সারকথাও দ্বিতীয় দর্শনের ব্যাপারে একই কথা বলে: মুহাম্মাদ ﷺ বরই গাছের কাছে জিবরীল (আঃ)-কে আরেকবার তাঁর আসল রূপে দেখেছিলেন। মাআরিফুল কুরআন জানায়, যে আলেমরা আগের আয়াতগুলোকে জিবরীল (আঃ)-এর দর্শন বলে পড়েন, তাঁদের মতে এ আয়াতের অর্থ হলো তাঁকে দেখতে চোখ ভুল করেনি। কারণও তাঁরা দেন। ওহি আসত জিবরীল (আঃ)-এর মাধ্যমে। তাঁকে স্পষ্ট দেখে চেনা না গেলে ওহিই সন্দেহের ঊর্ধ্বে থাকত না।"
+          },
+          {
+            "en": "Ma'arif reports the other side as well. Scholars who read the preceding verses as speaking of the vision of Allah read this verse in the same vein: his eyes did not err or slip in that vision. On this reading, Ma'arif adds, the verse further makes clear that the vision was with the physical eyes and not only with the eyes of the heart. Ma'arif itself notes that the Companions, the generation after them and later scholars read these verses differently. This is a question of creed, and both sides are named here with neither settled.",
+            "bn": "অন্য পক্ষের কথাও মাআরিফ জানায়। যে আলেমরা আগের আয়াতগুলোকে আল্লাহর দর্শনের কথা বলে পড়েন, তাঁরা এ আয়াতকেও সেভাবেই পড়েন: সেই দর্শনে তাঁর চোখ ভুল করেনি, পিছলেও যায়নি। মাআরিফ যোগ করে, এই পাঠ অনুযায়ী আয়াতটি আরও স্পষ্ট করে যে দর্শন হয়েছিল শারীরিক চোখে, শুধু অন্তরের চোখে নয়। মাআরিফ নিজেই উল্লেখ করে, সাহাবারা, তাঁদের পরের প্রজন্ম আর পরবর্তী আলেমরা এই আয়াতগুলো ভিন্ন ভিন্নভাবে পড়েছেন। প্রশ্নটি আকীদার। এখানে দুই পক্ষের কথাই রাখা হলো, কোনোটির পক্ষে রায় না দিয়ে।"
+          },
+          {
+            "en": "Ma'arif then sets out the analysis of its teacher Anwar Shah Kashmiri, which it says reconciles most of the views. On it, 53:11 to 53:18 describe the night of the Mi'raj, when he saw Jibril in his original shape together with others of the greatest signs, and the possibility cannot be ruled out, Ma'arif says, that those signs included the vision of Allah. That is offered as a possibility; it does not close the question. The same teacher's reading of the earlier verses is treated at 53:10.",
+            "bn": "এরপর মাআরিফ তার উস্তাদ আনওয়ার শাহ কাশ্মীরীর বিশ্লেষণ তুলে ধরে। মাআরিফের ভাষায়, এতে বেশির ভাগ মতের মধ্যে মিল ঘটে। এই বিশ্লেষণে ৫৩:১১ থেকে ৫৩:১৮ মি'রাজের রাতের বর্ণনা। সে রাতে তিনি জিবরীল (আঃ)-কে আসল রূপে দেখেছিলেন, সঙ্গে আরও কিছু মহা নিদর্শন। মাআরিফ বলে, সেই নিদর্শনের মধ্যে আল্লাহর দর্শনও থাকার সম্ভাবনা উড়িয়ে দেওয়া যায় না। কথাটি এসেছে সম্ভাবনা হিসেবে, প্রশ্নের নিষ্পত্তি হিসেবে নয়। আগের আয়াতগুলো নিয়ে একই উস্তাদের পাঠ আলোচিত হয়েছে ৫৩:১০-এ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Manners in That Station",
+          "bn": "সেই মাকামের আদব"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi and al-Baghawi both turn from wording to conduct. Al-Qurtubi writes that this is a description of the adab of the Prophet ﷺ in that station, since he did not turn right or left. Al-Baghawi has nearly the same sentence: it describes his adab in that station, as he did not turn aside. Adab is the right manner of being in a place and before someone. The station is the one 53:14 to 53:16 have just described, and the two tafsirs read the stillness of his eye there as courtesy before his Lord.",
+            "bn": "কুরতুবী আর বাগাভী দুজনেই শব্দ থেকে আচরণের দিকে যান। কুরতুবী লেখেন, এটি সেই মাকামে নবী ﷺ-এর আদবের বর্ণনা, কারণ তিনি ডানে-বামে ফিরে তাকাননি। বাগাভীর বাক্যও প্রায় একই: এটি সেই মাকামে তাঁর আদবের বর্ণনা, কারণ তিনি কোনো দিকে ফিরে তাকাননি। আদব মানে কোনো জায়গায় আর কারও সামনে থাকার সঠিক রীতি। মাকামটি সেই জায়গা, যার বর্ণনা ৫৩:১৪ থেকে ৫৩:১৬ এইমাত্র দিয়েছে। দুই তাফসীর সেখানে তাঁর চোখের স্থিরতাকে পড়েন রবের সামনে আদব হিসেবে।"
+          },
+          {
+            "en": "Ibn Kathir calls it a tremendous quality of steadfastness and obedience, and gives the reason: he did only what he was commanded, and asked for nothing above what he was given. Al-Muyassar uses the same two nouns, steadfastness and obedience, in its paraphrase. Ibn Kathir then quotes an unnamed versifier: he saw the Garden of Refuge and what lies above it, and had another seen what he saw, he would have lost his bearings (our translation). The line praises a composure the verse itself reports, and goes no further than it.",
+            "bn": "ইবন কাসীর একে বলেন অবিচলতা আর আনুগত্যের এক মহৎ গুণ, আর কারণও বলেন: তাঁকে যা আদেশ করা হয়েছিল তিনি শুধু তা-ই করেছেন, আর যা দেওয়া হয়েছিল তার বেশি কিছু চাননি। মুয়াসসারও তার সারকথায় এই দুটি শব্দই ব্যবহার করে, অবিচলতা আর আনুগত্য। এরপর ইবন কাসীর নাম না বলা এক কবির পঙক্তি আনেন: তিনি জান্নাতুল মা'ওয়া দেখলেন, আর তার উপরে যা আছে তাও। তিনি যা দেখেছেন তা অন্য কেউ দেখলে দিশা হারিয়ে ফেলত (আমাদের অনুবাদ)। পঙক্তিটি সেই স্থিরতারই প্রশংসা, যার কথা আয়াত নিজেই বলে, তার বেশি কিছু নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four Ways a Servant Falls Short",
+          "bn": "বান্দার ঘাটতির চার পথ"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di carries the point furthest. He calls this the perfection of adab: he stood in the station in which Allah had placed him, neither falling short of it, nor passing beyond it, nor veering from it. This, he says, is the most complete form of that great adab, in which the Prophet ﷺ surpassed the first and the last. That is as-Sa'di's own judgement, built on the two verbs of the verse, and it is given here in his words rather than enlarged.",
+            "bn": "সা'দী কথাটিকে সবচেয়ে দূর পর্যন্ত নিয়ে যান। তাঁর ভাষায়, এ হলো আদবের পূর্ণতা। আল্লাহ তাঁকে যে মাকামে দাঁড় করিয়েছিলেন, তিনি সেখানেই দাঁড়িয়েছিলেন। তার চেয়ে কমও করেননি, তা ছাড়িয়েও যাননি, তা থেকে সরেও যাননি। সা'দী বলেন, সেই মহান আদবের এটাই সবচেয়ে পূর্ণ রূপ, আর এতে নবী ﷺ আগের ও পরের সবাইকে ছাড়িয়ে গেছেন। রায়টি সা'দীর নিজের, আয়াতের দুটি ক্রিয়ার উপর দাঁড়ানো। এখানে তা তাঁর কথাতেই রাখা হলো, বাড়িয়ে বলা হলো না।"
+          },
+          {
+            "en": "His reason is a short list. A servant's failing, as-Sa'di writes, comes in one of these ways: not carrying out what he was commanded at all; carrying it out with tafrit, falling short; carrying it out with ifrat, going to excess; or carrying it out while veering right and left. All of these, he says, were absent from the Prophet ﷺ. The list turns the description of one moment into a measure that any servant given a command can hold against his own conduct.",
+            "bn": "তাঁর যুক্তি একটি ছোট তালিকা। সা'দী লেখেন, বান্দার ঘাটতি আসে এই কয়েকটি পথের কোনো একটি দিয়ে। হয় যা আদেশ করা হয়েছে তা একেবারেই না করা। নয়তো তাফরীতের সঙ্গে করা, অর্থাৎ কম করা। নয়তো ইফরাতের সঙ্গে করা, অর্থাৎ বাড়াবাড়ি করা। নয়তো করতে গিয়ে ডানে-বামে সরে যাওয়া। তাঁর কথায়, এর কোনোটিই নবী ﷺ-এর মধ্যে ছিল না। এই তালিকা এক মুহূর্তের বর্ণনাকে এমন মাপকাঠি বানিয়ে দেয়, যা দিয়ে আদেশ পাওয়া যেকোনো বান্দা নিজের আমল মেপে দেখতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Files Do Not Hold",
+          "bn": "সংগ্রহে যা পাওয়া যায়নি"
+        },
+        "p": [
+          {
+            "en": "No hadith in the tafsirs fetched for this verse comments on 53:17 itself. Ma'arif al-Qur'an, setting out its teacher's analysis, cites Jabir ibn 'Abdullah's report in al-Bukhari about the break in revelation; it uses that report for the first sighting, not this one, and it belongs with 53:7. None of the commentators gives an occasion of revelation for this verse. Ma'arif says that all agree 53:13 to 53:18 relate to the Mi'raj, and that placement is all the setting the sources supply.",
+            "bn": "এ আয়াতের জন্য যে তাফসীরগুলো আনা হয়েছে, তার কোনোটিতেই ৫৩:১৭ নিয়ে সরাসরি কোনো হাদীস নেই। মাআরিফুল কুরআন উস্তাদের বিশ্লেষণ তুলে ধরতে গিয়ে ওহি বন্ধ থাকার সময় নিয়ে বুখারীতে জাবির ইবন আব্দুল্লাহ (রাঃ)-এর একটি বর্ণনা উদ্ধৃত করে। তবে বর্ণনাটি সে কাজে লাগায় প্রথম দর্শনের জন্য, এই দর্শনের জন্য নয়, আর তার জায়গা ৫৩:৭। কোনো তাফসীরকারই এ আয়াতের শানে নুযূল দেননি। মাআরিফ বলে, ৫৩:১৩ থেকে ৫৩:১৮ যে মি'রাজের সঙ্গে সম্পর্কিত, এ ব্যাপারে সবাই একমত। উৎসগুলো প্রেক্ষাপট হিসেবে এটুকুই দেয়।"
+          },
+          {
+            "en": "Ibn Kathir, moving on to 53:18, reads he saw of the greatest signs of his Lord alongside 17:1, that We might show him of Our signs. The pair frames this verse: a journey made in order to show signs, and an eye that took in what it was shown without turning away or reaching past it. The Lote Tree and the Garden beside it are treated at 53:14 and 53:15, and the Qur'an's own challenge to those who disputed what he saw comes in 53:12.",
+            "bn": "ইবন কাসীর ৫৩:১৮-এ গিয়ে 'তিনি তাঁর রবের সবচেয়ে বড় নিদর্শনগুলোর কিছু দেখেছিলেন' আয়াতটি পড়েন ১৭:১-এর পাশে রেখে, যেখানে আছে: যাতে আমি তাঁকে আমার কিছু নিদর্শন দেখাই। এই জোড়া আয়াতটিকে ফ্রেমে বাঁধে। একদিকে এমন সফর, যার উদ্দেশ্যই ছিল নিদর্শন দেখানো। অন্যদিকে এমন চোখ, যা দেখানো জিনিস গ্রহণ করেছে, মুখ ফিরিয়েও নেয়নি, তার ওপারেও হাত বাড়ায়নি। বরই গাছ আর তার পাশের জান্নাতের আলোচনা আছে ৫৩:১৪ ও ৫৩:১৫-এ। আর তিনি যা দেখেছিলেন তা নিয়ে যারা তর্ক করত, তাদের প্রতি কুরআনের নিজের প্রশ্ন আসে ৫৩:১২-এ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Eye Kept on Its Task",
+          "bn": "কাজে স্থির এক চোখ"
+        },
+        "p": [
+          {
+            "en": "What does an ordinary reader take from a verse about a moment no one else will stand in? The tafsirs draw the line themselves: adab, steadfastness, obedience. As-Sa'di's four failings are written for any servant, and most of us meet all four in a single day. A duty put off until it is never done. A prayer rushed through. An act of worship loaded with additions no one asked for. A task begun and then abandoned for something more interesting at its edges.",
+            "bn": "যে মুহূর্তে আর কেউ কখনো দাঁড়াবে না, সেই মুহূর্তের আয়াত থেকে একজন সাধারণ পাঠক কী নেবে? রেখাটা তাফসীরগুলো নিজেরাই টেনে দিয়েছে: আদব, অবিচলতা, আনুগত্য। সা'দীর চারটি ঘাটতি যেকোনো বান্দার জন্য লেখা, আর আমাদের বেশির ভাগই একদিনেই চারটির দেখা পাই। কোনো দায়িত্ব পিছিয়ে রাখতে রাখতে আর করাই হয় না। নামাজ তাড়াহুড়ায় শেষ হয়। কোনো ইবাদতে এমন সব বাড়তি জিনিস জুড়ে যায়, যা কেউ চায়নি। কোনো কাজ শুরু করে তার পাশের আরও মজার কিছুর জন্য তা ফেলে রাখি।"
+          },
+          {
+            "en": "The verse gives the reverse picture, in the person of the Prophet ﷺ: attention that stays on what it was given, and a hand that does not reach for more than was offered. Ibn Kathir's phrase, he asked for nothing above what he was given, sets a quiet standard. On a human scale it may mean finishing what was asked before reaching for the next thing, keeping the mind on the prayer, the page or the person in front of us, and stopping where a limit has been drawn, even when we think we could see further.",
+            "bn": "আয়াতটি উল্টো ছবিটা দেখায়, নবী ﷺ-এর মধ্য দিয়ে। এমন মনোযোগ, যা দেওয়া জিনিসের উপরেই থাকে। এমন হাত, যা যতটুকু দেওয়া হয়েছে তার বেশির দিকে বাড়ে না। ইবন কাসীরের কথাটি, যা দেওয়া হয়েছিল তার বেশি কিছু তিনি চাননি, এক নীরব মানদণ্ড ঠিক করে দেয়। মানুষের ছোট পরিসরে এর মানে হতে পারে: পরের কাজে হাত দেওয়ার আগে যা চাওয়া হয়েছে তা শেষ করা। সামনের নামাজ, বইয়ের পাতা বা মানুষটির উপর মন ধরে রাখা। আর যেখানে সীমা টানা আছে সেখানে থেমে যাওয়া, যদিও মনে হয় আরও দূর দেখা যেত।"
+          }
+        ]
+      }
+    ]
+  },
   "53:19": {
     "sections": [
       {
