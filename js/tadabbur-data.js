@@ -54409,6 +54409,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "What Allah hastens is a pledge of what He has promised; read every protection as a sign, and let it teach you to trust Him with what you cannot guard.",
     "lessonBn": "আল্লাহ যা আগেভাগে দেন, তা তাঁর বাকি ওয়াদার জামিন। প্রতিটি হেফাজতকে নিদর্শন হিসেবে পড়ুন, আর যা আপনি পাহারা দিতে পারেন না, তা তাঁর হাতে সঁপে দিতে শিখুন।"
+  },
+  "49:7": {
+    "reflectionEn": "The verse opens with a plain instruction: know that the Messenger of Allah ﷺ is among you. He was not one voice among many, to be won over by whoever pressed hardest. Had he followed his companions' wishes in much of the matter, they themselves would have fallen into hardship and sin. Then the verse turns from warning to gift. Allah made faith beloved to them, adorned it in their hearts, and made disbelief, defiance and disobedience hateful to them. The love that keeps me near the truth is not my own achievement; it was placed there. So when I press my opinion, am I looking for what is right, or only to be followed? And have I thanked the One who made faith dear to me?",
+    "reflectionBn": "আয়াতের শুরুটা সোজা একটি কথা দিয়ে: জেনে রাখো, তোমাদের মাঝে আল্লাহর রসূল ﷺ আছেন। তিনি অনেকের মধ্যে একজন সাধারণ কণ্ঠ ছিলেন না যে, যে বেশি চাপ দেবে তার কথাই তিনি মেনে নেবেন। সাহাবিদের ইচ্ছামতো তিনি যদি বহু বিষয়ে চলতেন, কষ্ট আর গুনাহে পড়তেন তাঁরা নিজেরাই। এরপর আয়াতটি সতর্কবাণী থেকে উপহারের দিকে মোড় নেয়। আল্লাহ ঈমানকে তাঁদের কাছে প্রিয় করেছেন, অন্তরে সাজিয়ে দিয়েছেন। কুফর, পাপাচার আর নাফরমানিকে করেছেন ঘৃণিত। যে ভালোবাসা আমাকে সত্যের কাছে ধরে রাখে, তা আমার নিজের অর্জন নয়, তা আমার ভেতরে রেখে দেওয়া হয়েছে। তাই কোনো বিষয়ে যখন নিজের মত চাপিয়ে দিতে চাই, আমি কি সঠিকটা খুঁজছি, নাকি শুধু চাইছি সবাই আমার কথা মানুক? আর যিনি ঈমানকে আমার কাছে প্রিয় করেছেন, তাঁর শুকরিয়া কি আদায় করেছি?",
+    "pointsEn": [
+      "When I argue for my view, would I welcome being overruled by something better, or do I only want to win?",
+      "Which of my past wishes, had it been granted, would have harmed me, and have I seen its refusal as a mercy?",
+      "Do I treat my love of faith as my own merit, or as a gift I could lose and should ask to keep?",
+      "Which of disbelief, defiance or disobedience feels less hateful to me than it should, and what is feeding that?",
+      "Do I ask Allah, in my own words, to keep faith dear to me and to make me among the rightly guided?"
+    ],
+    "pointsBn": [
+      "নিজের মতের পক্ষে যখন যুক্তি দিই, এর চেয়ে ভালো কিছু সামনে এলে কি খুশি মনে মেনে নিই, নাকি শুধু জিততে চাই?",
+      "আমার কোন পুরোনো ইচ্ছা পূরণ হলে আমারই ক্ষতি হতো? সেটা পূরণ না হওয়াকে কি রহমত হিসেবে চিনতে পেরেছি?",
+      "ঈমানের প্রতি আমার ভালোবাসাকে কি নিজের কৃতিত্ব ভাবি, নাকি এমন এক উপহার, যা হারাতে পারি আর যা টিকিয়ে রাখতে দোয়া করা দরকার?",
+      "কুফর, পাপাচার বা নাফরমানির কোনটিকে আমি যতটা ঘৃণা করা উচিত ততটা করি না? কী জিনিস সেই ঢিলেভাবকে খোরাক দিচ্ছে?",
+      "আমি কি নিজের ভাষায় আল্লাহর কাছে চাই, তিনি যেন ঈমানকে আমার কাছে প্রিয় রাখেন আর আমাকে সত্য পথপ্রাপ্তদের দলে রাখেন?"
+    ],
+    "lessonEn": "Put the guidance you have been given before your own wishes, and count the love of faith in your heart as Allah's gift to guard and to pray to keep.",
+    "lessonBn": "নিজের ইচ্ছার আগে যে হিদায়াত পেয়েছেন তাকে রাখুন, আর অন্তরে ঈমানের ভালোবাসাকে আল্লাহর দান মনে করে আগলে রাখুন ও তা টিকে থাকার জন্য দোয়া করুন।"
   }
 };
 

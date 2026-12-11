@@ -311,6 +311,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "49:7": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Report, a Reminder",
+          "bn": "খবরের পরে এক স্মরণ"
+        },
+        "p": [
+          {
+            "en": "Wa-'lamu anna fikum rasula llah: and know that among you is the Messenger of Allah. The verse runs to 28 Arabic words and joins straight onto 49:6, where the believers were told to make sure of a report before acting on it. At-Tabari reads the address as spoken to the Companions of Allah's Prophet ﷺ, the believers in Allah and His Messenger.",
+            "bn": "ওয়া'লামূ আন্না ফীকুম রাসূলাল্লাহ: আর জেনে রাখো, তোমাদের মাঝে আছেন আল্লাহর রসূল। আরবিতে আয়াতটি ২৮টি শব্দের, আর তা সরাসরি জুড়ে আছে ৪৯:৬ আয়াতের সঙ্গে। সেখানে মুমিনদের বলা হয়েছিল, কোনো খবরের ভিত্তিতে কাজ করার আগে তা যাচাই করে নিতে। তাবারীর মতে এখানে সম্বোধন আল্লাহর নবী ﷺ-এর সাহাবিদের প্রতি, যাঁরা আল্লাহ ও তাঁর রসূলের উপর ঈমান এনেছেন।"
+          },
+          {
+            "en": "The episode the commentators tie to the previous verse, the report about Banu l-Mustaliq brought by al-Walid ibn 'Uqba, is told in the article on 49:6 and is not retold here. At-Tabari, al-Qurtubi and Ma'arif al-Qur'an all carry it forward as this verse's setting. The sentence does not close at 49:7 either: the next verse, 49:8, completes it, naming everything described here as a favour from Allah and a grace.",
+            "bn": "আগের আয়াতের সঙ্গে মুফাসসিরগণ যে ঘটনাটি জুড়ে দেন, অর্থাৎ ওয়ালীদ ইবন উকবার আনা বনু মুস্তালিক সম্পর্কিত খবর, তার বিবরণ ৪৯:৬ আয়াতের প্রবন্ধে আছে, এখানে আর তা বলা হবে না। তাবারী, কুরতুবী ও মাআরিফুল কুরআন সেই ঘটনাকে এ আয়াতের পটভূমি হিসেবেও টেনে আনেন। বাক্যটি আবার ৪৯:৭ আয়াতে এসেই শেষ হয়নি। পরের আয়াত ৪৯:৮ সেটিকে পূর্ণ করে। এখানে যা কিছুর কথা বলা হয়েছে, সে আয়াত সবকিছুকে বলে আল্লাহর অনুগ্রহ ও নিয়ামত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Reasons He Is Named",
+          "bn": "তাঁর কথা মনে করানোর দুই কারণ"
+        },
+        "p": [
+          {
+            "en": "The commentators give two reasons for telling the Companions to know this. The first is a warning. At-Tabari: so fear Allah lest you speak falsehood and invent lies, for Allah tells him your news, acquaints him with your reports and keeps him on what is right in his affairs. Al-Qurtubi puts it briefly, so do not lie, and adds what follows: Allah lets him know your news, and you will be exposed. Al-Baghawi says much the same.",
+            "bn": "সাহাবিদের এ কথা জেনে রাখতে বলার দুটি কারণ মুফাসসিরগণ উল্লেখ করেন। প্রথমটি সতর্কবাণী। তাবারী বলেন: আল্লাহকে ভয় করো, বাতিল কথা বলো না, মিথ্যা বানিয়ো না। কারণ আল্লাহ তাঁকে তোমাদের খবর জানিয়ে দেন, তোমাদের বৃত্তান্ত তাঁকে চিনিয়ে দেন, আর নিজের কাজে তাঁকে সঠিক পথে স্থির রাখেন। কুরতুবী কথাটা বলেন সংক্ষেপে: তাহলে মিথ্যা বলো না। সঙ্গে পরিণামও জুড়ে দেন: আল্লাহ তাঁকে তোমাদের খবর জানিয়ে দেবেন, আর তোমাদের মিথ্যা ফাঁস হয়ে যাবে। বাগাভীর কথাও প্রায় একই।"
+          },
+          {
+            "en": "The second reason is a call to honour him. Ibn Kathir: know that the Messenger of Allah is in your midst, so honour and revere him, keep good manners with him and yield to his command, for he knows better what is good for you and is more tender toward you than you are to yourselves. He sets beside it 33:6: the Prophet is closer to the believers than their own selves. Al-Muyassar keeps the same line.",
+            "bn": "দ্বিতীয় কারণ তাঁকে সম্মান করার আহ্বান। ইবন কাসীর বলেন: জেনে রাখো, আল্লাহর রসূল তোমাদের মাঝেই আছেন। তাই তাঁকে সম্মান ও শ্রদ্ধা করো, তাঁর সঙ্গে আদব বজায় রাখো, তাঁর হুকুম মেনে চলো। তোমাদের কিসে কল্যাণ, তা তিনি ভালো জানেন। তোমরা নিজেদের প্রতি যতটা মমতা রাখো, তিনি তোমাদের প্রতি তার চেয়েও বেশি মমতাময়। এর পাশে তিনি ৩৩:৬ আয়াত রাখেন: নবী মুমিনদের কাছে তাদের নিজেদের চেয়েও ঘনিষ্ঠ। মুয়াসসারও একই পথে চলে।"
+          },
+          {
+            "en": "As-Sa'di describes who was in their midst: the noble Messenger, dutiful and rightly guided, who wants good for them and gives them sincere counsel, while they may want for themselves harm and injury that he would not agree to. So the two readings stand side by side. The first guards the tongue, because nothing false told to him stays hidden; the second guards the will, because his judgment for them is better.",
+            "bn": "সা'দী বর্ণনা করেন, কে আছেন তাঁদের মাঝে: সম্মানিত রসূল, পুণ্যবান, সঠিক পথের দিশারী। তিনি তাঁদের কল্যাণ চান, আন্তরিকভাবে উপদেশ দেন। অথচ তাঁরা হয়তো নিজেদের জন্য এমন অনিষ্ট ও ক্ষতি চাইতেন, যাতে রসূল সায় দিতেন না। এভাবে দুটি ব্যাখ্যা পাশাপাশি দাঁড়ায়। প্রথমটি জিহ্বাকে সংযত রাখে, কারণ তাঁর কাছে বলা কোনো মিথ্যা গোপন থাকে না। দ্বিতীয়টি ইচ্ছাকে সংযত রাখে, কারণ তাঁদের জন্য তাঁর বিবেচনাই উত্তম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Had He Followed Your Lead",
+          "bn": "তিনি যদি তোমাদের কথামতো চলতেন"
+        },
+        "p": [
+          {
+            "en": "Law yuti'ukum fi kathirin mina l-amri la-'anittum: if he were to obey you in much of the matter, you would fall into 'anat. The commentators differ over what his obeying them would mean. Al-Qurtubi takes it as acting on what they conveyed to him about other people and listening to them: had he hurried to what you wanted before the matter was clear, hardship and sin would have reached you. Al-Baghawi reads it the same way: if he followed you in much of what you report to him, and judged by your view.",
+            "bn": "লাও ইউতী'উকুম ফী কাসীরিম মিনাল আমরি লা'আনিত্তুম: তিনি যদি বহু বিষয়ে তোমাদের কথা মেনে চলতেন, তোমরা অবশ্যই 'আনাতে পড়তে। তাঁর মেনে চলার অর্থ কী, তা নিয়ে মুফাসসিরদের মধ্যে ভিন্নতা আছে। কুরতুবীর মতে, অন্য লোকদের ব্যাপারে তাঁরা যে খবর পৌঁছে দিতেন, সে অনুযায়ী কাজ করা আর তাঁদের কথা শোনা। বিষয়টি স্পষ্ট হওয়ার আগেই তোমাদের চাওয়ার দিকে তিনি যদি দ্রুত এগিয়ে যেতেন, তোমাদের উপর কষ্ট আর গুনাহ নেমে আসত। বাগাভীও একইভাবে পড়েন: তোমরা তাঁকে যা জানাও, তার অনেক কিছুতে তিনি যদি তোমাদের অনুসরণ করতেন আর তোমাদের মত অনুযায়ী ফয়সালা দিতেন।"
+          },
+          {
+            "en": "Ibn Kathir widens it to their opinions and preferences: had he obeyed you in all that you choose, it would have led you into 'anat and constraint. He cites 23:71: had the truth followed their desires, the heavens and the earth and whoever is in them would have been ruined. Al-Muyassar also speaks of what you choose, and at-Tabari holds both together: had he acted in affairs by your opinions and accepted from you what you say to him.",
+            "bn": "ইবন কাসীর অর্থটা আরও বিস্তৃত করে তাঁদের মত ও পছন্দ পর্যন্ত নিয়ে যান: তোমরা যা কিছু বেছে নাও, সব বিষয়ে তিনি যদি তোমাদের কথা মানতেন, তবে তা তোমাদের কষ্ট আর সংকটে ফেলত। প্রমাণ হিসেবে তিনি আনেন ২৩:৭১ আয়াত: সত্য যদি তাদের খেয়ালখুশির অনুসরণ করত, তবে আসমান, জমিন আর এগুলোর মধ্যে যারা আছে, সবই বিপর্যস্ত হয়ে যেত। মুয়াসসারও বলে 'তোমরা যা বেছে নাও' তার কথা। আর তাবারী দুটোকে একসঙ্গে ধরেন: তিনি যদি তোমাদের মত অনুযায়ী কাজ করতেন আর তোমরা যা বলো তা গ্রহণ করে নিতেন।"
+          },
+          {
+            "en": "At-Tabari gives an example from the episode behind 49:6. Had the claim about Banu l-Mustaliq been accepted and acted on, people whom no one could lawfully kill would have been killed, and wealth taken that could not lawfully be taken from a Muslim people, and 'anat from Allah would have reached you. The verse names the consequence as theirs, la-'anittum, you would have fallen into it.",
+            "bn": "৪৯:৬ আয়াতের পেছনের ঘটনা থেকে তাবারী একটি উদাহরণ দেন। বনু মুস্তালিক সম্পর্কে সেই দাবি যদি মেনে নিয়ে তার ভিত্তিতে পদক্ষেপ নেওয়া হতো, তবে এমন মানুষ নিহত হতো, যাদের হত্যা করা কারও জন্য বৈধ ছিল না। একটি মুসলিম সম্প্রদায়ের এমন সম্পদ নেওয়া হতো, যা নেওয়া বৈধ ছিল না। আর আল্লাহর পক্ষ থেকে তোমাদের উপর নেমে আসত 'আনাত। আয়াতটি পরিণামটাকে তাঁদের বলেই উল্লেখ করে: লা'আনিত্তুম, তোমরাই তাতে পড়তে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What 'Anat Carries",
+          "bn": "'আনাত শব্দের ভার"
+        },
+        "p": [
+          {
+            "en": "The word 'anat gathers several harms, and the commentators bring out different ones. At-Tabari explains it as severity and hardship, and al-Muyassar as hardship; as-Sa'di says it would have been hard on you and brought you into difficulty. Al-Baghawi: you would have sinned and perished, for 'anat is sin and ruin. Al-Qurtubi gives sin first, then notes that the word also means immorality and fornication, as in Surat an-Nisa, and falling into a hard matter, and refers the reader to the close of Surat Bara'a for more.",
+            "bn": "'আনাত শব্দে কয়েক রকম ক্ষতি একসঙ্গে জমা আছে, আর মুফাসসিরগণ ভিন্ন ভিন্ন দিক তুলে ধরেন। তাবারী এর ব্যাখ্যা করেন কঠোরতা ও কষ্ট দিয়ে, মুয়াসসার কষ্ট দিয়ে। সা'দী বলেন, তা তোমাদের জন্য ভারী হতো, তোমাদের বিপাকে ফেলত। বাগাভীর ব্যাখ্যা: তোমরা গুনাহে পড়তে আর ধ্বংস হতে, কারণ 'আনাত মানে গুনাহ ও ধ্বংস। কুরতুবী প্রথমে বলেন গুনাহ। তারপর জানান, শব্দটির আরেক অর্থ অনাচার ও ব্যভিচার, যেমনটা সূরা আন-নিসায় এসেছে। আরেক অর্থ কঠিন কোনো বিষয়ে জড়িয়ে পড়া। বিস্তারিত জানার জন্য তিনি পাঠককে সূরা বারাআর শেষাংশে পাঠান।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, citing al-Qurtubi, says both senses, committing a sin and suffering hardship, fit this context. The Companions' reaction to the report came from religious zeal, it says, citing Mazhari, yet their view was not right. In matters needing consultation it is proper to express a view, but not to press the Prophet ﷺ to adopt it; even if some worldly loss followed from obeying him, the reward of that obedience would be the better compensation.",
+            "bn": "মাআরিফুল কুরআন কুরতুবীর বরাতে বলে, গুনাহ করা আর কষ্টে পড়া, দুটো অর্থই এ প্রসঙ্গে খাটে। মাযহারীর বরাতে এটি বলে, খবর শুনে সাহাবিদের প্রতিক্রিয়া এসেছিল দ্বীনি আবেগ থেকে, তবু তাঁদের মতটি সঠিক ছিল না। পরামর্শের বিষয়ে মত প্রকাশ করা উচিত। কিন্তু সেই মত গ্রহণ করাতে নবী ﷺ-এর উপর চাপ দেওয়া উচিত নয়। তাঁকে মেনে চলায় দুনিয়ার কোনো ক্ষতি হলেও, সেই আনুগত্যের সওয়াবই হবে তার উত্তম বিনিময়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Beloved, Then Adorned",
+          "bn": "প্রিয় করলেন, সাজিয়ে দিলেন"
+        },
+        "p": [
+          {
+            "en": "Wa-lakinna llaha habbaba ilaykumu l-iman: but Allah has made faith beloved to you. Al-Qurtubi says this is addressed to the sincere believers, who are not false with the Prophet ﷺ and do not report falsehood: He made faith the most beloved of religions to you. At-Tabari draws the link to what came before: because faith was made beloved to you, you obey the Messenger and follow him, and by that Allah shields you from the 'anat that would otherwise have reached you.",
+            "bn": "ওয়ালাকিন্নাল্লাহা হাব্বাবা ইলাইকুমুল ঈমান: কিন্তু আল্লাহ ঈমানকে তোমাদের কাছে প্রিয় করে দিয়েছেন। কুরতুবী বলেন, এ সম্বোধন সেই নিষ্ঠাবান মুমিনদের প্রতি, যারা নবী ﷺ-এর সঙ্গে মিথ্যার আশ্রয় নেয় না, আর মিথ্যা খবরও ছড়ায় না। অর্থাৎ তিনি ঈমানকে তোমাদের কাছে সব ধর্মের চেয়ে প্রিয় করেছেন। আগের অংশের সঙ্গে যোগসূত্রটা দেখান তাবারী। ঈমান প্রিয় করে দেওয়া হয়েছে বলেই তোমরা রসূলের আনুগত্য করো, তাঁর অনুসরণ করো। আর এর মাধ্যমে আল্লাহ তোমাদের সেই 'আনাত থেকে রক্ষা করেন, যা নইলে তোমাদের উপর এসে পড়ত।"
+          },
+          {
+            "en": "Wa-zayyanahu fi qulubikum: and adorned it in your hearts. At-Tabari: He made faith fair in your hearts, and so you believed. Al-Qurtubi: He adorned it by His enabling, tawfiq, and made it fair to you until you chose it; al-Baghawi likewise, until you chose it and obeyed the Messenger ﷺ. Both name the choosing as theirs and the making-fair as His, and al-Qurtubi reads the verse as showing that it is Allah Himself who makes faith beloved.",
+            "bn": "ওয়া যাইয়ানাহু ফী কুলূবিকুম: আর তা তোমাদের অন্তরে সুশোভিত করেছেন। তাবারী বলেন, তিনি ঈমানকে তোমাদের অন্তরে সুন্দর করে দিয়েছেন, তাই তোমরা ঈমান এনেছ। কুরতুবীর মতে, তিনি তাওফীক দিয়ে তা সাজিয়েছেন, তোমাদের চোখে এমন সুন্দর করেছেন যে তোমরা সেটাকেই বেছে নিয়েছ। বাগাভীও তাই বলেন: শেষে তোমরা তা বেছে নিলে আর রসূল ﷺ-এর আনুগত্য করলে। দুজনের কথাতেই বেছে নেওয়াটা বান্দার, আর সুন্দর করে দেওয়াটা আল্লাহর। কুরতুবী আয়াত থেকে দেখান, ঈমানকে প্রিয় করে দেন আল্লাহই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How a Heart Comes to Love",
+          "bn": "অন্তরে ভালোবাসা জন্মায় যেভাবে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di asks how Allah does this, and answers in several parts. He endears faith by the love of truth and the preference for it that He placed in hearts; by the witnesses and proofs He set up for the truth, showing it to be sound; by the acceptance that hearts and the fitra, the natural disposition, give it; and by what He does with them, enabling them to turn back to Him. He makes evil hateful the same way: by a dislike of evil placed in the heart, by proofs of its corruption, and by the fitra's refusal of it.",
+            "bn": "আল্লাহ কীভাবে এটা করেন, সা'দী সে প্রশ্ন তোলেন এবং কয়েকটি ধাপে উত্তর দেন। তিনি অন্তরে সত্যের প্রতি ভালোবাসা আর সত্যকে অগ্রাধিকার দেওয়ার মনোভাব রেখে দিয়েছেন। সত্যের পক্ষে এমন সাক্ষ্য ও প্রমাণ দাঁড় করিয়েছেন, যা তার যথার্থতা দেখিয়ে দেয়। অন্তর ও ফিতরাত, অর্থাৎ মানুষের স্বভাবজাত প্রকৃতি, সত্যকে গ্রহণ করে নেয়। আর তিনি বান্দাকে তাওফীক দেন তাঁর দিকে ফিরে আসার। এভাবেই তিনি ঈমানকে প্রিয় করেন। মন্দকে ঘৃণিত করেন একই পথে: অন্তরে মন্দের প্রতি অপছন্দ রেখে, তার অনিষ্টের প্রমাণ দেখিয়ে, আর ফিতরাতকে দিয়ে তা প্রত্যাখ্যান করিয়ে।"
+          },
+          {
+            "en": "He then names the opposite: al-ghawun, the strayed, to whom disbelief, defiance and disobedience were made beloved and faith made hateful, and he adds that the sin is theirs. When they took to defiance, Allah sealed their hearts, and he cites 61:5: when they swerved, Allah made their hearts swerve. As-Sa'di's contrast describes two ways of meeting the truth. It is not a label for anyone living, and it licenses nothing against any person or community today; its use is as a mirror held up to the reader's own heart.",
+            "bn": "তারপর তিনি বিপরীত দলের কথা বলেন: আল-গাউন, অর্থাৎ পথভ্রষ্টরা। তাদের কাছে কুফর, পাপাচার আর নাফরমানিকে প্রিয় করে দেওয়া হয়েছে, ঈমানকে করা হয়েছে অপছন্দের। সা'দী যোগ করেন, দোষ তাদের নিজেদেরই। তারা যখন পাপাচারে লিপ্ত হলো, আল্লাহ তাদের অন্তরে মোহর মেরে দিলেন। প্রমাণ হিসেবে তিনি ৬১:৫ আয়াত আনেন: তারা যখন বাঁকা পথ ধরল, আল্লাহ তাদের অন্তরকে বাঁকিয়ে দিলেন। সা'দীর এই তুলনা সত্যের মুখোমুখি হওয়ার দুই রকম ধরন বর্ণনা করে। এটা কোনো জীবিত মানুষের গায়ে লাগানোর তকমা নয়, আজকের কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতিও দেয় না। এর কাজ আয়নার মতো, যা দিয়ে মানুষ নিজের অন্তর দেখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lying, or Every Major Sin?",
+          "bn": "মিথ্যা, নাকি সব কবিরা গুনাহ?"
+        },
+        "p": [
+          {
+            "en": "Three things are made hateful: al-kufr, al-fusuq and al-'isyan. At-Tabari and al-Muyassar gloss kufr as disbelief in Allah. Fusuq is where the commentators part. Al-Qurtubi reports from Ibn 'Abbas (RA) that it means lying in particular, and says Ibn Zayd held the same; al-Baghawi gives the same from Ibn 'Abbas (RA), and at-Tabari glosses it simply as lying. The same root gave 49:6 its fasiq, the one whose report must be checked, so on this reading the middle word looks straight back at the verse before.",
+            "bn": "তিনটি জিনিসকে ঘৃণিত করা হয়েছে: কুফর, ফুসূক আর 'ইসইয়ান। তাবারী ও মুয়াসসার কুফরের ব্যাখ্যা দেন আল্লাহর প্রতি অবিশ্বাস দিয়ে। ফুসূকে এসে মুফাসসিরদের পথ আলাদা হয়। কুরতুবী ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, এর অর্থ বিশেষভাবে মিথ্যা, আর জানান ইবন যায়দেরও একই মত। বাগাভীও ইবন আব্বাস (রাঃ) থেকে একই কথা আনেন, আর তাবারী সোজাসুজি এর অর্থ করেন মিথ্যা। ৪৯:৬ আয়াতের ফাসিক, যার খবর যাচাই করতে হয়, সে শব্দও এসেছে একই ধাতু থেকে। তাই এ ব্যাখ্যায় মাঝের শব্দটি সরাসরি আগের আয়াতের দিকে ইঙ্গিত করে।"
+          },
+          {
+            "en": "Ibn Kathir and as-Sa'di take fusuq more widely, as the major sins. A third view, which al-Qurtubi gives with 'it is said', makes it anything that goes out of obedience, from fasaqati r-rutaba, the ripe date came out of its skin, as a mouse comes out of its hole; al-Muyassar's 'going out of His obedience' runs the same way. 'Isyan is every act of disobedience for Ibn Kathir, al-Qurtubi and al-Baghawi, while as-Sa'di makes it the sins below the major ones. At-Tabari defines it as doing what Allah forbade against the Messenger's command, and neglecting what Allah commanded.",
+            "bn": "ইবন কাসীর ও সা'দী ফুসূককে আরও বিস্তৃত অর্থে নেন: কবিরা গুনাহসমূহ। তৃতীয় একটি মত কুরতুবী আনেন 'বলা হয়' দিয়ে। সে মতে আনুগত্যের গণ্ডি থেকে বেরিয়ে যাওয়া সবকিছুই ফুসূক। শব্দটি এসেছে ফাসাকাতির রুতাবা থেকে, অর্থাৎ পাকা খেজুর খোসা ছেড়ে বেরিয়ে এল, যেমন ইঁদুর বেরিয়ে আসে গর্ত থেকে। মুয়াসসারের 'তাঁর আনুগত্য থেকে বেরিয়ে যাওয়া' কথাটিও একই দিকে যায়। ইবন কাসীর, কুরতুবী ও বাগাভীর কাছে 'ইসইয়ান মানে সব রকম নাফরমানি। সা'দী একে ধরেন কবিরার নিচের গুনাহ হিসেবে। আর তাবারীর সংজ্ঞা: রসূলের হুকুমের বিরুদ্ধে গিয়ে আল্লাহর নিষেধ করা কাজ করা, আর আল্লাহর আদেশ করা কাজ নষ্ট করা।"
+          },
+          {
+            "en": "Ibn Kathir reads the order of the three as a gradation that completes the favour, from disbelief, to the major sins, to every sin. On as-Sa'di's reading the list likewise steps down, from the gravest to the lesser. On the lying reading, the middle word fastens the list to the occasion. What all of them share is the verb: these things did not simply become hateful to the believers; Allah made them so.",
+            "bn": "ইবন কাসীরের মতে তিনটি শব্দের ক্রম এক ধাপে ধাপে অগ্রসর হওয়া, যা নিয়ামতকে পূর্ণ করে: কুফর থেকে কবিরা গুনাহ, তারপর সব গুনাহ। সা'দীর ব্যাখ্যাতেও তালিকাটি ধাপে ধাপে নামে, সবচেয়ে গুরুতর থেকে লঘুর দিকে। আর মিথ্যার ব্যাখ্যায় মাঝের শব্দটি তালিকাকে প্রেক্ষাপটের সঙ্গে বেঁধে দেয়। তবে সবার মধ্যে একটা জিনিস অভিন্ন, তা হলো ক্রিয়াটি। এগুলো মুমিনদের কাছে আপনা-আপনি ঘৃণিত হয়ে যায়নি, আল্লাহই সেগুলোকে ঘৃণিত করেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Steady as Rock",
+          "bn": "পাথরের মতো অটল"
+        },
+        "p": [
+          {
+            "en": "Ula'ika humu r-rashidun: those are the rightly guided. Al-Baghawi notices the turn: the verse has been speaking to them as 'you', and now it returns from address to report, 'those'. He glosses rashidun as al-muhtadun, the guided. Al-Qurtubi sets beside it 30:39, where those who give zakat seeking the face of Allah are addressed and then named 'those' who receive manifold.",
+            "bn": "উলাইকা হুমুর রাশিদূন: তারাই সত্য পথপ্রাপ্ত। বাগাভী এখানে বাঁকটা লক্ষ করেন। এতক্ষণ আয়াত তাঁদের সম্বোধন করছিল 'তোমরা' বলে, এখন সম্বোধন ছেড়ে খবরের ভঙ্গিতে বলে 'তারা'। রাশিদূন শব্দের অর্থ তিনি করেন আল-মুহতাদূন, হিদায়াতপ্রাপ্তরা। কুরতুবী এর পাশে রাখেন ৩০:৩৯ আয়াত। সেখানেও আল্লাহর সন্তুষ্টির জন্য যাকাতদাতাদের প্রথমে সম্বোধন করা হয়, তারপর তাদের বলা হয় 'তারা', যারা বহুগুণ পায়।"
+          },
+          {
+            "en": "Al-Qurtubi defines rushd as standing firm on the path of truth with hardness in it, and derives it from rashad, rock; he quotes Abu l-Wazi': every rock is a rashada. At-Tabari and al-Muyassar describe the rashidun as those who travel the path of truth; Ibn Kathir as those to whom Allah has given their rushd; as-Sa'di as those whose knowledge and deeds are sound and who stand upright on the upright religion and the straight path. Each turns on steadiness: not a single right choice, but a way kept to.",
+            "bn": "কুরতুবী রুশদের সংজ্ঞা দেন এভাবে: সত্যের পথে দৃঢ়ভাবে অবিচল থাকা। শব্দটিকে তিনি যুক্ত করেন রাশাদ শব্দের সঙ্গে, যার অর্থ পাথর। আবুল ওয়াযি'র উক্তিও আনেন: প্রতিটি পাথরই রাশাদা। তাবারী ও মুয়াসসারের বর্ণনায় রাশিদূন তারা, যারা সত্যের পথে চলে। ইবন কাসীরের কাছে, যাদের আল্লাহ তাদের রুশদ দান করেছেন। সা'দীর কাছে, যাদের জ্ঞান ও আমল শুদ্ধ, যারা সঠিক দ্বীন আর সরল পথে অবিচল। প্রত্যেকটি ব্যাখ্যার কেন্দ্রে আছে অবিচলতা। একবারের কোনো সঠিক সিদ্ধান্ত নয়, বরং এমন এক পথ, যা ধরে রাখা হয়।"
+          },
+          {
+            "en": "Then 49:8 completes the thought: all this is a favour from Allah and a grace. The verse that began by asking the Companions to hold back their own wishes ends by telling them that their steadiness was not self-made. The name rashidun describes those in whom faith has been made beloved and its opposites hateful; it names a trait, not a closed list of members.",
+            "bn": "তারপর ৪৯:৮ আয়াত কথাটি পূর্ণ করে: এ সবই আল্লাহর অনুগ্রহ ও নিয়ামত। যে আয়াত শুরু হয়েছিল সাহাবিদের নিজেদের ইচ্ছা সংযত রাখতে বলে, তা শেষ হয় এ কথা জানিয়ে যে তাঁদের এই অবিচলতা তাঁদের নিজেদের গড়া নয়। রাশিদূন নামটি তাদের বর্ণনা, যাদের কাছে ঈমানকে প্রিয় আর তার বিপরীতগুলোকে ঘৃণিত করা হয়েছে। এটি একটি গুণের নাম, সদস্যদের কোনো বন্ধ তালিকা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Verse Turned to Du'a",
+          "bn": "আয়াত থেকে দোয়া"
+        },
+        "p": [
+          {
+            "en": "No tafsir fetched for this verse attaches a sound hadith to it. Ibn Kathir relays from Imam Ahmad a long supplication said after Uhud, through Rifa'a az-Zuraqi (RA), and notes that an-Nasa'i collected it in 'Amal al-Yawm wa l-Layla; he gives it no grading. He places it under this verse because part of it echoes the verse. It is mentioned here for that reason only; its words are not quoted, and nothing in this article rests on it.",
+            "bn": "এ আয়াতের জন্য সংগৃহীত কোনো তাফসীর এর সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি। ইবন কাসীর ইমাম আহমাদ থেকে উহুদের পরে পড়া একটি দীর্ঘ দোয়া আনেন রিফাআ যুরাকী (রাঃ)-এর সূত্রে, আর জানান যে নাসাঈ সেটি 'আমালুল ইয়াওমি ওয়াল লাইলা গ্রন্থে সংকলন করেছেন। তিনি এর কোনো মান উল্লেখ করেননি। দোয়াটির একটি অংশ এ আয়াতের সঙ্গে মিলে যায় বলেই তিনি এটি এখানে এনেছেন। এ কারণেই শুধু এর উল্লেখ করা হলো। এর শব্দগুলো উদ্ধৃত করা হয়নি, আর এ প্রবন্ধের কোনো কথা এর উপর দাঁড়িয়ে নেই।"
+          },
+          {
+            "en": "Ibn Kathir also relays from Ahmad a report from Anas (RA) on Islam, faith and the heart, and cites without a source a narration about how a believer feels toward his own deeds. Neither is graded in what was fetched, and nothing here is built on either. What remains is the verse itself, which a reader can pray as it stands: a request that Allah keep dear what He has made dear, keep hateful what He has made hateful, and count the one asking among the rashidun.",
+            "bn": "ইবন কাসীর আহমাদ থেকে আনাস (রাঃ)-এর একটি বর্ণনাও আনেন, যার বিষয় ইসলাম, ঈমান ও অন্তর। আর কোনো সূত্র ছাড়া একটি বর্ণনা উল্লেখ করেন, মুমিন নিজের আমলের প্রতি কেমন অনুভব করে সে বিষয়ে। সংগৃহীত পাঠে এর কোনোটিরই মান উল্লেখ নেই, তাই এখানে কোনোটির উপর কিছু দাঁড় করানো হয়নি। থেকে যায় আয়াতটি নিজেই, যা পাঠক যেমন আছে তেমনই দোয়া হিসেবে পড়তে পারেন: আল্লাহ যা প্রিয় করেছেন তা যেন প্রিয়ই রাখেন, যা ঘৃণিত করেছেন তা যেন ঘৃণিতই রাখেন, আর প্রার্থনাকারীকে যেন রাশিদূনের অন্তর্ভুক্ত করেন।"
+          }
+        ]
+      }
+    ]
+  },
   "49:9": {
     "sections": [
       {
