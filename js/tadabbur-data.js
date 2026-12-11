@@ -56923,6 +56923,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Stand before Allah as His servant whatever crowd gathers around you, and when His call reaches you, be among those who draw near to hear and follow.",
     "lessonBn": "চারপাশে যে ভিড়ই জমুক, আল্লাহর সামনে তাঁর বান্দা হয়েই দাঁড়ান। আর তাঁর ডাক যখন আপনার কাছে পৌঁছায়, সেই দলে থাকুন যারা শুনতে ও মানতে কাছে আসে।"
+  },
+  "74:13": {
+    "reflectionEn": "Two Arabic words: and sons, present. The wealth has just been named, and now come the people who stayed beside it. They had no need to travel for a living, so they sat with their father, and by one reading his name carried theirs wherever it went. Commentators disagreed over how many there were, ten, twelve, thirteen or seven, and never settled it. The verse gives no number. It gives one word, present, as if the gift lay less in the sons than in their nearness. The man who had them set himself against the truth, and by one report three of his sons later accepted Islam. Who sits at my table today, and do I count their nearness as His gift or as my own standing?",
+    "reflectionBn": "আরবিতে মাত্র দুটি শব্দ: আর ছেলেরা, যারা কাছে থাকে। সম্পদের কথা সবে বলা হলো, এবার আসছে সেই মানুষগুলোর কথা, যারা সে সম্পদের পাশে থেকে গেছে। রুজির জন্য তাদের সফরে যেতে হতো না। তারা বাবার পাশেই বসে থাকত। এক ব্যাখ্যায়, বাবার নাম যেখানে যেত, তাদের নামও সঙ্গে যেত। তারা কয়জন ছিল, ১০, ১২, ১৩ নাকি ৭, তা নিয়ে তাফসীরকারেরা একমত হননি, আর বিষয়টার মীমাংসাও হয়নি। আয়াত কোনো সংখ্যা বলে না। বলে শুধু একটি শব্দ: উপস্থিত। যেন নিয়ামতটা ছেলেদের চেয়েও বেশি তাদের কাছে থাকায়। যাকে এসব দেওয়া হয়েছিল, সে সত্যের বিরুদ্ধে দাঁড়িয়েছিল। আর এক বর্ণনায় আছে, তার ৩ ছেলে পরে ইসলাম গ্রহণ করেন। আজ আমার দস্তরখানে কারা বসে? তাদের কাছে থাকাকে আমি কি তাঁর দান বলে গুনি, নাকি নিজের মর্যাদার প্রমাণ বলে?",
+    "pointsEn": [
+      "Whose presence in my daily life have I stopped noticing, simply because it has never gone away?",
+      "When I speak of my family, do I speak of them as gifts I was given, or as proof of my own standing?",
+      "Do I lean on the people around me in a way that leaves me feeling less in need of Allah?",
+      "Am I, for my parents or my children, the kind of presence I would count as a blessing if it were given to me?",
+      "When the details of a report are disputed, can I take the lesson of the word that is certain and leave the rest alone?"
+    ],
+    "pointsBn": [
+      "প্রতিদিন যে মানুষটা আমার পাশে থাকে, কখনো দূরে যায়নি বলেই কি তার থাকাটা আমার চোখে পড়া বন্ধ হয়ে গেছে?",
+      "পরিবারের কথা বলতে গিয়ে আমি কি তাদের আল্লাহর দেওয়া নিয়ামত হিসেবে দেখি, নাকি নিজের মান-মর্যাদার প্রমাণ হিসেবে?",
+      "চারপাশের মানুষের উপর আমার ভরসা কি এমন হয়ে গেছে যে আল্লাহর মুখাপেক্ষী হওয়ার বোধটাই কমে গেছে?",
+      "বাবা-মা বা সন্তানের কাছে আমার থাকাটা কি এমন, যা আমাকে দেওয়া হলে আমি নিজেই নিয়ামত বলে গুনতাম?",
+      "কোনো বর্ণনার খুঁটিনাটি নিয়ে মতভেদ থাকলে, যে শব্দটা নিশ্চিত, তার শিক্ষা নিয়ে বাকিটা কি আমি ছেড়ে দিতে পারি?"
+    ],
+    "lessonEn": "Count the people who stay beside you as a gift from Allah, not a sign of your worth, and let their nearness bring you nearer to Him, not further from the truth.",
+    "lessonBn": "যারা আপনার পাশে থাকে, তাদের আল্লাহর দান বলে গুনুন, নিজের যোগ্যতার প্রমাণ বলে নয়। তাদের কাছে থাকা যেন আপনাকে তাঁর আরও কাছে নেয়, সত্য থেকে দূরে নয়।"
   }
 };
 

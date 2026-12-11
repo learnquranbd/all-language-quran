@@ -751,6 +751,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "74:13": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Phrase Borrowing Its Verb",
+          "bn": "ক্রিয়া ধার করা শব্দবন্ধ"
+        },
+        "p": [
+          {
+            "en": "Wa banina shuhuda: and sons, present. In Arabic it is two words, and it has no verb of its own. The commentators carry over the verb of 74:12. Ibn Kathir opens his entry with wa ja'ala lahu, and He made for him, and as-Sa'di writes ja'altu lahu, I made for him, into his gloss. At-Tabari's paraphrase does the same: and I made for him sons, shuhud. The sons stand under the same divine verb as the wealth stretched out before them, the second gift in a list that 74:12 opens.",
+            "bn": "ওয়া বানীনা শুহূদা: আর ছেলেরা, যারা কাছে থাকে। আরবিতে মাত্র দুটি শব্দ, নিজস্ব কোনো ক্রিয়া নেই। তাফসীরকারেরা ৭৪:১২ আয়াতের ক্রিয়াটাই এখানে টেনে আনেন। ইবন কাসীর শুরু করেন 'ওয়া জাআলা লাহু' দিয়ে, অর্থাৎ আর তিনি তার জন্য বানালেন। সা'দী তাঁর ব্যাখ্যায় বসিয়ে দেন 'জাআলতু লাহু', আমি তার জন্য বানালাম। তাবারীর ভাষ্যও তাই: আর আমি তার জন্য বানালাম শুহূদ ছেলেদের। মানে, আগের আয়াতে বিছিয়ে দেওয়া সম্পদ যে ক্রিয়ার অধীনে, ছেলেরাও সেই একই ক্রিয়ার অধীনে। ৭৪:১২ আয়াতে যে তালিকা শুরু হয়েছে, এরা তার দ্বিতীয় দান।"
+          },
+          {
+            "en": "The list closes in 74:14: and I smoothed things for him, a thorough smoothing. Then 74:15 turns from the gifts to the man's wish for more, and the article on that verse sets all three gifts side by side. This article stays with the two words in the middle. As-Sa'di glosses banin as dhukuran, males, while al-Muyassar renders it awlad, children. Shuhud is the word the sources unpack at length. Al-Qurtubi, Ibn Kathir and al-Muyassar all give it first as hudur, present, but al-Qurtubi goes on to record two further senses.",
+            "bn": "তালিকা শেষ হয় ৭৪:১৪ আয়াতে: আর আমি তার জন্য সবকিছু সুগম করে দিয়েছি। তারপর ৭৪:১৫ আয়াত দান থেকে সরে আসে লোকটির আরও পাওয়ার লোভে। সে আয়াতের প্রবন্ধে তিনটি দান পাশাপাশি রাখা হয়েছে। এখানে আমরা থাকব মাঝখানের দুটি শব্দ নিয়ে। সা'দী বানীন শব্দের অর্থ দেন যুকূরান, পুরুষ সন্তান। মুয়াসসার লেখেন আওলাদ, সন্তান। আসল আলোচনা অবশ্য শুহূদ নিয়ে। কুরতুবী, ইবন কাসীর ও মুয়াসসার সবাই প্রথমে এর অর্থ দেন হুদূর, উপস্থিত। তবে কুরতুবী এরপর আরও দুটি অর্থ লিখে রাখেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Never Away on Trade",
+          "bn": "বাণিজ্যের সফরে যেত না"
+        },
+        "p": [
+          {
+            "en": "The first sense is presence of the body. Ibn Kathir gives Mujahid's two words, la yaghibun, they are not absent, and explains them: the sons did not travel with the trading caravans; their freedmen and hired workers saw to that, while the sons sat with their father. Al-Qurtubi's own gloss is close: present, not absent from him in any business he undertook. He closes his entry by naming this first view as as-Suddi's, in a fuller form: present in Makkah, not setting out from him on trade, and not absent.",
+            "bn": "প্রথম অর্থ, শারীরিক উপস্থিতি। ইবন কাসীর মুজাহিদের দুই শব্দ উদ্ধৃত করেন, লা ইয়াগীবূন, তারা অনুপস্থিত থাকে না। তারপর ব্যাখ্যা দেন: ছেলেরা বাণিজ্য কাফেলার সঙ্গে সফরে যেত না। সে কাজ সামলাত তাদের আযাদকৃত গোলাম আর মজুরিতে রাখা লোকেরা। ছেলেরা বসে থাকত বাবার কাছে। কুরতুবীর নিজের ব্যাখ্যাও কাছাকাছি: তারা উপস্থিত থাকত, বাবার কোনো কাজকর্মে অনুপস্থিত থাকত না। আলোচনার শেষে তিনি এই প্রথম মতটিকে সুদ্দীর মত বলে উল্লেখ করেন, আরেকটু বিস্তারে: মক্কায় হাজির থাকত, ব্যবসার জন্য তাকে ছেড়ে কোথাও যেত না, অনুপস্থিত হতো না।"
+          },
+          {
+            "en": "Al-Baghawi and al-Muyassar give the same picture, and both set it in Makkah: present in Makkah, not absent from him, in al-Baghawi; children present with him in Makkah who are not absent from him, in al-Muyassar. Ibn Kathir's explanation sets the two gifts of 74:12 and 74:13 against each other in a quiet way. The wealth was large enough to be run by other hands, and so the sons never had to leave to run it. On this reading the gift is a household that did not scatter.",
+            "bn": "বাগাভী ও মুয়াসসারও একই ছবি আঁকেন, আর দুজনেই জায়গাটা বলেন মক্কা। বাগাভীর ভাষায়: মক্কায় উপস্থিত, তার কাছ থেকে অনুপস্থিত নয়। মুয়াসসারের ভাষায়: মক্কায় তার সঙ্গে হাজির সন্তান, যারা তার কাছ থেকে দূরে থাকে না। ইবন কাসীরের ব্যাখ্যায় ৭৪:১২ ও ৭৪:১৩ আয়াতের দুই দান নিঃশব্দে একে অপরের সঙ্গে জুড়ে যায়। সম্পদ এত বেশি ছিল যে অন্যের হাতেই তা চলত। তাই সেটা সামলাতে ছেলেদের কখনো বাড়ি ছাড়তে হয়নি। এ ব্যাখ্যায় নিয়ামতটা হলো এমন এক পরিবার, যা ছড়িয়ে-ছিটিয়ে যায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Company, Errands and Backing",
+          "bn": "সঙ্গ, কাজ আর পাশে দাঁড়ানো"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di keeps to presence and adds what it did for the father. Shuhud, he writes, means always present with him, and then come three verbs: he enjoyed them, he settled his needs through them, and he sought their support, yastansiru bihim. Ibn Kathir's line points the same way with two verbs of his own, yatamatta'u bihim wa yatamalla bihim: he enjoyed them and took his fill of their company. In both, the sons are described from the father's side, by what their nearness gave him.",
+            "bn": "সা'দীও উপস্থিতির অর্থেই থাকেন, তবে যোগ করেন বাবার জন্য সে উপস্থিতি কী এনে দিত। তাঁর মতে শুহূদ মানে সবসময় তার কাছে হাজির। এরপর তিনটি ক্রিয়া: সে তাদের নিয়ে আনন্দ পেত, তাদের দিয়ে নিজের প্রয়োজন মেটাত, আর তাদের কাছে সাহায্য চাইত, ইয়াসতানসিরু বিহিম। ইবন কাসীরও একই দিকে ইশারা করেন নিজের দুটি ক্রিয়া দিয়ে, ইয়াতামাত্তাউ বিহিম ওয়া ইয়াতামাল্লা বিহিম: সে তাদের সঙ্গ উপভোগ করত, প্রাণ ভরে তাদের সান্নিধ্য নিত। দুজনের বর্ণনাতেই ছেলেদের দেখা হয়েছে বাবার দিক থেকে, তাদের কাছে থাকা তাকে কী দিত সেই হিসেবে।"
+          },
+          {
+            "en": "That is how the verse lists them, as gifts made to a man, and the commentators follow it. As-Sa'di's third verb matters for what comes next. Sons at hand were strength, a household that could stand behind him. The passage goes on to say what he did with his standing, and 74:16 names it plainly: he was obstinate toward Our signs. The verse does not fault the sons for being present. It counts their presence among what Allah gave, and the fault it goes on to record is the father's.",
+            "bn": "আয়াত তাদের তালিকাভুক্ত করেছে একজন মানুষকে দেওয়া দান হিসেবেই, তাফসীরকারেরাও সেই পথে চলেছেন। সা'দীর তৃতীয় ক্রিয়াটি পরের আলোচনার জন্য গুরুত্বপূর্ণ। হাতের কাছে থাকা ছেলেরা মানে শক্তি, এমন এক পরিবার যারা তার পেছনে দাঁড়াতে পারে। এই প্রভাব-প্রতিপত্তি সে কোন কাজে লাগিয়েছিল, পরের আয়াতগুলো তা বলে দেয়। ৭৪:১৬ আয়াত সোজাসুজি বলে: সে আমার নিদর্শনের বিরুদ্ধাচারী ছিল। ছেলেরা কাছে ছিল বলে আয়াত তাদের দোষ দেয় না। তাদের উপস্থিতিকে আল্লাহর দানের মধ্যেই গোনে। যে দোষের কথা এরপর আসে, তা বাবার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Named Whenever He Was Named",
+          "bn": "বাবার নামের সঙ্গে নাম"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records two further senses, each introduced with qila, it has been said. The first he gives from Ibn 'Abbas: shuhud means that when he was mentioned, they were mentioned with him. Presence here is presence in reputation. The sons were known as his sons, and wherever talk turned to the father, they came into it. Nothing in this reading needs them to be in the room or in the town. It needs only that his name and theirs travelled together.",
+            "bn": "কুরতুবী আরও দুটি অর্থ লিখে রাখেন, দুটিরই শুরু 'কীলা' দিয়ে, অর্থাৎ বলা হয়েছে। প্রথমটি তিনি আনেন ইবন আব্বাস (রাঃ) থেকে: শুহূদ মানে, যখনই তার কথা উঠত, তাদের কথাও সঙ্গে উঠত। এখানে উপস্থিতি মানে সুনামে উপস্থিতি। ছেলেরা পরিচিত ছিল তার ছেলে হিসেবে। বাবার প্রসঙ্গ যেখানেই আসত, তারাও সেখানে চলে আসত। এ ব্যাখ্যায় তাদের ঘরে বা শহরে হাজির থাকার দরকার পড়ে না। দরকার শুধু এটুকু: বাবার নাম আর তাদের নাম একসঙ্গে চলত।"
+          },
+          {
+            "en": "The second unnamed view goes further: shuhud means they had become like him, attending what he used to attend and taking on what he used to take on. On this reading the sons are present in the father's affairs, grown men who stood where he stood in public life. Al-Qurtubi then comes back to the first sense, present in Makkah and not leaving on trade, names it as as-Suddi's, and ends his entry there. He does not weigh the three, and no ranking is offered here either.",
+            "bn": "দ্বিতীয় অর্থটি, যার বক্তার নাম নেই, আরও এক ধাপ এগোয়: শুহূদ মানে তারা বাবার মতোই হয়ে উঠেছিল। বাবা যেসব জায়গায় হাজির হতো, তারাও হতো। বাবা যে দায়িত্ব নিজ হাতে নিত, তারাও নিত। এ ব্যাখ্যায় ছেলেরা বাবার কাজকর্মে উপস্থিত, প্রাপ্তবয়স্ক মানুষ, সমাজে বাবা যেখানে দাঁড়াত সেখানেই দাঁড়াত। এরপর কুরতুবী প্রথম অর্থে ফিরে যান: মক্কায় হাজির, ব্যবসার জন্য বাইরে যায় না। এটাকে সুদ্দীর মত বলে সেখানেই আলোচনা শেষ করেন। তিনটির মধ্যে তিনি কোনোটিকে প্রাধান্য দেননি, এখানেও দেওয়া হচ্ছে না।"
+          },
+          {
+            "en": "Set side by side, the three readings are three kinds of nearness: of the body, of the name, and of the role. The first is what most of the sources consulted here give, among them al-Baghawi, Ibn Kathir, as-Sa'di and al-Muyassar. The second rests on Ibn 'Abbas in al-Qurtubi, and the third has no name attached at all. Each fits the word, and each shows a different part of what a man of standing could count on in his sons.",
+            "bn": "তিনটি ব্যাখ্যা পাশাপাশি রাখলে দেখা যায় তিন রকম নৈকট্য: দেহের, নামের আর ভূমিকার। প্রথমটিই এখানে দেখা বেশিরভাগ উৎসের ব্যাখ্যা, বাগাভী, ইবন কাসীর, সা'দী ও মুয়াসসার তাদের মধ্যে। দ্বিতীয়টির ভিত্তি কুরতুবীতে বর্ণিত ইবন আব্বাস (রাঃ)-এর কথা। তৃতীয়টির সঙ্গে কারও নামই জুড়ে নেই। প্রতিটিই শব্দের সঙ্গে খাপ খায়। আর প্রতিটি দেখায়, প্রভাবশালী একজন মানুষ তার ছেলেদের কাছ থেকে কী কী ভরসা পেতে পারত, তার আলাদা আলাদা দিক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ten, Twelve, Thirteen or Seven",
+          "bn": "দশ, বারো, তেরো নাকি সাত"
+        },
+        "p": [
+          {
+            "en": "How many sons were there? The sources give four numbers, and they do not agree even on who said which. Ten is the most widely carried. At-Tabari gives it with a chain: Abu Kurayb, from Waki', from Isma'il ibn Ibrahim, from his father, from Mujahid: his sons were ten. He introduces it with dhukira, it has been mentioned, and gives no other figure. Al-Qurtubi and al-Baghawi give ten from Mujahid and Qatada, and Ibn Kathir gives ten from Ibn 'Abbas and Mujahid.",
+            "bn": "ছেলে কয়জন ছিল? উৎসগুলোতে চারটি সংখ্যা পাওয়া যায়, আর কোন সংখ্যা কে বলেছেন, তাতেও মিল নেই। সবচেয়ে বেশি এসেছে ১০ জনের কথা। তাবারী সনদসহ এটা আনেন: আবু কুরাইব, ওয়াকী থেকে, তিনি ইসমাঈল ইবন ইবরাহীম থেকে, তিনি তাঁর বাবা থেকে, তিনি মুজাহিদ থেকে: তার ছেলে ছিল ১০ জন। তাবারী কথাটা শুরু করেন 'যুকিরা' দিয়ে, অর্থাৎ উল্লেখ করা হয়েছে। অন্য কোনো সংখ্যা তিনি দেন না। কুরতুবী ও বাগাভী ১০ জনের কথা আনেন মুজাহিদ ও কাতাদা থেকে, আর ইবন কাসীর আনেন ইবন আব্বাস (রাঃ) ও মুজাহিদ থেকে।"
+          },
+          {
+            "en": "Twelve comes from as-Suddi and ad-Dahhak in al-Qurtubi, and ad-Dahhak breaks it down: seven born in Makkah and five born in Ta'if. Thirteen comes from Sa'id ibn Jubayr in al-Qurtubi, while Ibn Kathir gives thirteen from as-Suddi, Abu Malik and 'Asim ibn 'Umar ibn Qatada. So as-Suddi stands behind twelve in al-Qurtubi and thirteen in Ibn Kathir. Seven, all of them men, is Muqatil's figure in al-Qurtubi, and al-Baghawi gives Muqatil's seven by name.",
+            "bn": "১২ জনের কথা কুরতুবীতে এসেছে সুদ্দী ও যাহহাক থেকে। যাহহাক ভাগ করেও বলেছেন: ৭ জন জন্মেছে মক্কায়, ৫ জন তায়েফে। ১৩ জনের কথা কুরতুবীতে আছে সাঈদ ইবন জুবাইর থেকে। আবার ইবন কাসীর ১৩ জনের কথা আনেন সুদ্দী, আবু মালিক ও আসিম ইবন উমর ইবন কাতাদা থেকে। অর্থাৎ সুদ্দীর নামে কুরতুবীতে ১২, ইবন কাসীরে ১৩। আর ৭ জন, সবাই পুরুষ, এটা কুরতুবীতে মুকাতিলের সংখ্যা। বাগাভী মুকাতিলের সেই ৭ জনের নামও দিয়েছেন।"
+          },
+          {
+            "en": "Ibn Kathir sets thirteen first and ten after it, and then adds: wa hadha ablagh fi an-ni'ma, and this is the fuller blessing. He does not spell out in that line what this points to, and no reading of it is pressed here. None of these sources ranks the counts by the strength of their chains, and none is ranked here. The verse itself gives no number. It gives shuhud, and every commentary here that glosses the word reads it first as present.",
+            "bn": "ইবন কাসীর আগে ১৩ জনের কথা বলেন, পরে ১০ জনের। তারপর যোগ করেন: ওয়া হাযা আবলাগু ফিন নি'মা, আর এটাই পূর্ণতর নিয়ামত। 'এটা' বলতে ঠিক কী বোঝাচ্ছেন, সে বাক্যে তিনি খুলে বলেননি, আর এখানেও কোনো ব্যাখ্যা চাপানো হচ্ছে না। এই উৎসগুলোর কোনোটিই সনদের শক্তি বিচার করে সংখ্যাগুলোর মধ্যে কোনোটিকে এগিয়ে রাখেনি, এখানেও রাখা হচ্ছে না। আয়াত নিজে কোনো সংখ্যা দেয় না। দেয় শুহূদ শব্দটি, আর এখানে যে তাফসীরগুলো শব্দটির ব্যাখ্যা দিয়েছে, সবাই প্রথম অর্থ করেছে উপস্থিত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Sons Who Answered",
+          "bn": "যে তিন ছেলে সাড়া দিলেন"
+        },
+        "p": [
+          {
+            "en": "Muqatil's report adds something the others do not. In al-Qurtubi: they were seven, all men, and three of them accepted Islam, Khalid, Hisham and al-Walid ibn al-Walid. Al-Baghawi gives Muqatil's seven by name, al-Walid ibn al-Walid, Khalid, 'Umara, Hisham, al-'As, Qays and 'Abd Shams, of whom three accepted Islam: Khalid, Hisham and 'Umara. The two agree on Khalid and Hisham and differ on the third, al-Qurtubi naming al-Walid ibn al-Walid and al-Baghawi naming 'Umara. The difference stands as each gives it.",
+            "bn": "মুকাতিলের বর্ণনায় এমন একটি কথা আছে, যা অন্যদের কাছে নেই। কুরতুবীতে: তারা ছিল ৭ জন, সবাই পুরুষ, তাদের মধ্যে ৩ জন ইসলাম গ্রহণ করেন: খালিদ, হিশাম ও ওয়ালীদ ইবনুল ওয়ালীদ। বাগাভী মুকাতিলের ৭ জনের নাম দেন: ওয়ালীদ ইবনুল ওয়ালীদ, খালিদ, উমারা, হিশাম, আস, কায়স ও আবদু শামস। তাঁর বর্ণনায় ইসলাম গ্রহণ করেন ৩ জন: খালিদ, হিশাম ও উমারা। খালিদ ও হিশামের ব্যাপারে দুজন একমত, তৃতীয়জনকে নিয়ে মতভেদ। কুরতুবী বলেন ওয়ালীদ ইবনুল ওয়ালীদ, বাগাভী বলেন উমারা। দুজনের কথা যেভাবে এসেছে, সেভাবেই রাখা হলো।"
+          },
+          {
+            "en": "These are men who heard the same call their father turned away from, and answered it. They deserve to be spoken of with respect, as believers in their own right, and not as an ornament of his story. The verse lists the sons among the gifts made to the father; it does not make their faith his, or his refusal theirs. What a son chooses before Allah is his own, whoever his father was, and the same holds in the other direction for every father and every son who reads the verse.",
+            "bn": "এঁরা সেই মানুষ, যাঁদের বাবা যে ডাক থেকে মুখ ফিরিয়েছিল, সেই ডাকে এঁরা সাড়া দিয়েছেন। এঁদের কথা বলতে হবে সম্মানের সঙ্গে, নিজ গুণে মুমিন হিসেবে, বাবার কাহিনির অলংকার হিসেবে নয়। আয়াত ছেলেদের গুনেছে বাবাকে দেওয়া দানের মধ্যে। কিন্তু তাঁদের ঈমান বাবার হয়ে যায়নি, বাবার অস্বীকারও তাঁদের ঘাড়ে চাপেনি। আল্লাহর সামনে ছেলে কী বেছে নেয়, তা তার নিজের, বাবা যে-ই হোক। উল্টো দিকেও কথাটা সমান সত্য। এ আয়াত যে বাবা পড়েন, যে ছেলে পড়েন, প্রত্যেকের বেলায়।"
+          },
+          {
+            "en": "A further line from Muqatil appears in al-Qurtubi alone: that after this verse came down, al-Walid's wealth and children kept dwindling until he perished. No other commentary consulted here carries it, and al-Qurtubi gives no chain for it. It is recorded here as Muqatil's report and nothing more. No lesson is drawn from it, and nothing is said about any family, then or now, on its strength.",
+            "bn": "মুকাতিলের আরেকটি কথা শুধু কুরতুবীতেই পাওয়া যায়: এ আয়াত নাযিল হওয়ার পর থেকে ওয়ালীদের সম্পদ আর সন্তান কমতেই থাকে, শেষে সে মারা যায়। এখানে দেখা অন্য কোনো তাফসীরে কথাটি নেই, আর কুরতুবী এর কোনো সনদও দেননি। তাই এটা এখানে শুধু মুকাতিলের বর্ণনা হিসেবেই রাখা হলো, এর বেশি কিছু নয়। এ থেকে কোনো শিক্ষা টানা হচ্ছে না। এর জোরে সে যুগের বা এ যুগের কোনো পরিবার সম্পর্কে কিছু বলাও হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither Wealth Nor Sons",
+          "bn": "না সম্পদ, না সন্তান"
+        },
+        "p": [
+          {
+            "en": "The pairing of wealth and sons recurs across the Qur'an, and the other places help a reader hear this verse. 18:46 calls them the adornment of the life of this world, and sets beside them the lasting good deeds, better with your Lord in reward and better in hope. 3:14 lists sons among the desires made attractive to people, with women, heaped-up gold and silver, fine horses, cattle and tilled land, and calls all of it the enjoyment of this world's life.",
+            "bn": "কুরআনে সম্পদ আর সন্তান বারবার একসঙ্গে এসেছে, আর অন্য জায়গাগুলো এ আয়াতটিকে বুঝতে সাহায্য করে। ১৮:৪৬ আয়াত এ দুটিকে বলেছে দুনিয়ার জীবনের শোভা। তার পাশেই রেখেছে স্থায়ী নেক আমলকে, যা প্রতিদানে আর আশায় রবের কাছে উত্তম। ৩:১৪ আয়াতে মানুষের কাছে সুশোভিত করে তোলা কামনার তালিকায় ছেলেরা আছে নারী, স্তূপ করা সোনা-রুপা, উৎকৃষ্ট ঘোড়া, গবাদি পশু আর ফসলের খেতের সঙ্গে। আর সবকিছুকে বলা হয়েছে দুনিয়ার জীবনের ভোগের সামগ্রী।"
+          },
+          {
+            "en": "26:88 and 26:89 speak of the Day when neither wealth nor sons will benefit, except whoever comes to Allah with a sound heart. Read beside 74:13, the word shuhud gains an edge. Sons who were always at hand, never away on a journey, will not stand for anyone in the way that helps him then. The support as-Sa'di names was real, and it ended where the next life begins. No commentary consulted here attaches a sound hadith to this verse, and none is given.",
+            "bn": "২৬:৮৮ ও ২৬:৮৯ আয়াত সেই দিনের কথা বলে, যেদিন না সম্পদ কাজে আসবে, না ছেলেরা। কাজে আসবে শুধু সে, যে আল্লাহর কাছে আসবে বিশুদ্ধ অন্তর নিয়ে। ৭৪:১৩ আয়াতের পাশে রেখে পড়লে শুহূদ শব্দটা আরও ধারালো হয়ে ওঠে। যে ছেলেরা সবসময় হাতের কাছে ছিল, কখনো সফরে যায়নি, সেদিন তারা কারও পাশে এমনভাবে দাঁড়াতে পারবে না, যাতে তার উপকার হয়। সা'দী যে সাহায্যের কথা বলেন, তা সত্যিই ছিল, আর তা থেমে গেছে আখিরাতের দোরগোড়ায়। এখানে দেখা কোনো তাফসীর এ আয়াতের সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি, তাই এখানে কোনো হাদীস দেওয়া হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Gift Named, Not a Verdict",
+          "bn": "নিয়ামতের বর্ণনা, রায় নয়"
+        },
+        "p": [
+          {
+            "en": "The verse speaks of one man, named by al-Muyassar as al-Walid ibn al-Mughira, and of what Allah had given him. It describes what the text describes and licenses nothing against any living person, family or community. It does not make a large household a sign of Allah's pleasure or a small one a sign of His anger, and it passes no judgement on anyone's children because of their father. The fault the next verses record lies in what the man did with his gifts, not in having them.",
+            "bn": "আয়াতটি একজন মানুষের কথা বলে, মুয়াসসার যার নাম দিয়েছেন ওয়ালীদ ইবনুল মুগীরা, আর বলে আল্লাহ তাকে কী দিয়েছিলেন। আয়াত যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে। জীবিত কোনো ব্যক্তি, পরিবার বা সম্প্রদায়ের বিরুদ্ধে এটা কোনো কিছুর অনুমতি দেয় না। বড় পরিবারকে আল্লাহর সন্তুষ্টির চিহ্ন বা ছোট পরিবারকে তাঁর অসন্তুষ্টির চিহ্ন বানায় না। বাবার কারণে কারও সন্তান সম্পর্কে কোনো রায়ও দেয় না। পরের আয়াতগুলো যে দোষের কথা বলে, তা লোকটির নিয়ামত পাওয়ায় নয়, নিয়ামত নিয়ে সে যা করেছে তাতে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an draws a lesson from the phrase: just as the birth of children and their being alive are a blessing from Allah, their staying with their parents is a great blessing too, a coolness of the eyes and a help in the parents' service and work. The verse lets a reader see that nearness as something given, not earned. Parents whose children are close at hand, and children who still sit at their parents' table, hold something the verse counts among Allah's gifts.",
+            "bn": "মাআরিফুল কুরআন এ শব্দবন্ধ থেকে একটি শিক্ষা টানে। সন্তানের জন্ম আর বেঁচে থাকা যেমন আল্লাহর নিয়ামত, তেমনি বাবা-মায়ের কাছে তাদের থাকাও বড় নিয়ামত। তাতে চোখ জুড়ায়, মন শান্ত হয়, আর বাবা-মায়ের সেবা ও কাজকর্মে সাহায্য মেলে। আয়াত পাঠককে দেখায়, এই কাছে থাকা অর্জিত কিছু নয়, দেওয়া জিনিস। যে বাবা-মায়ের সন্তান হাতের কাছে আছে, আর যে সন্তান এখনো বাবা-মায়ের দস্তরখানে বসে, তাদের হাতে এমন কিছু আছে, যাকে আয়াত আল্লাহর দানের মধ্যে গুনেছে।"
+          },
+          {
+            "en": "The verse also leaves a question with the one who holds such a gift. Al-Walid's sons sat with him and gave him company and backing, and he used his standing against the truth. Nearness can be leaned on in two directions. The people beside a person can become his reason to feel less need of Allah, or his reason to thank Him more. The verse names the gift and the verses after it record a refusal, and between the two lies the choice each reader still has.",
+            "bn": "যার হাতে এমন নিয়ামত আছে, আয়াত তার জন্য একটি প্রশ্নও রেখে যায়। ওয়ালীদের ছেলেরা তার পাশে বসত, তাকে সঙ্গ দিত, পেছনে দাঁড়াত। আর সে নিজের প্রভাব খাটিয়েছিল সত্যের বিরুদ্ধে। কাছের মানুষের উপর ভর দেওয়া যায় দুই দিকে। পাশের মানুষগুলো হয়ে উঠতে পারে আল্লাহর মুখাপেক্ষিতা কম অনুভব করার কারণ, আবার হতে পারে তাঁর আরও বেশি শোকর করার কারণ। আয়াত নিয়ামতের নাম বলে, পরের আয়াতগুলো বলে প্রত্যাখ্যানের কথা। এ দুইয়ের মাঝখানে রয়ে গেছে সেই বাছাই, যা প্রত্যেক পাঠকের সামনে এখনো খোলা।"
+          }
+        ]
+      }
+    ]
+  },
   "74:15": {
     "sections": [
       {
