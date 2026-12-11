@@ -57777,6 +57777,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The righteous rest on couches, looking at what Allah has given them and, several commentators say, at their Lord. Train your eyes now on what you would want to see then.",
     "lessonBn": "নেককারেরা উঁচু আসনে বসে দেখবেন আল্লাহর দেওয়া নিয়ামত, আর কয়েকজন তাফসীরকারের মতে তাঁদের রবকেও। তখন যা দেখতে চান, এখন থেকেই চোখকে সেদিকে অভ্যস্ত করুন।"
+  },
+  "86:17": {
+    "reflectionEn": "The surah closes on four words. They plot, and Allah answers their plot; now the Prophet ﷺ is told what to do with the plotters: give them time, give them time, a little. The command comes twice, as if the hand that wanted the matter settled at once had to be held back gently. He is not asked to plead for their ruin, nor to fix the hour of it. The hour is already set, and it is not his to bring forward. So I look at my own impatience. When someone opposes what is right, or opposes me, do I want the reckoning now, and on my terms? And when I am the one being given time, do I take the quiet for safety?",
+    "reflectionBn": "চারটি শব্দে সূরাটি শেষ হয়। তারা ষড়যন্ত্র করে, আল্লাহ তার জবাব দেন। এবার নবী ﷺ-কে বলা হয় ষড়যন্ত্রকারীদের ব্যাপারে তিনি কী করবেন: তাদের সময় দিন, সময় দিন, অল্প কিছুক্ষণ। আদেশটা আসে দুবার, যেন যে হাত এখনই সব মিটিয়ে ফেলতে চায়, তাকে আলতো করে থামিয়ে রাখা হচ্ছে। তাদের ধ্বংস চেয়ে দোয়া করতে তাঁকে বলা হয়নি, সেই সময় ঠিক করে দিতেও না। সময় আগে থেকেই নির্ধারিত, আর তা এগিয়ে আনা তাঁর কাজ নয়। তাই নিজের অধৈর্যের দিকে তাকাই। কেউ যখন হকের বিরোধিতা করে, কিংবা আমার বিরোধিতা করে, আমি কি এখনই আর নিজের শর্তে তার হিসাব চাই? আর যখন আমাকেই সময় দেওয়া হচ্ছে, তখন কি এই নীরবতাকে নিরাপত্তা ভেবে বসি?",
+    "pointsEn": [
+      "Whose downfall have I wanted to see soon, and was that wish about the truth or about my own pride?",
+      "When I pray about people who wrong me, do I ask for their guidance as readily as I ask for a reckoning?",
+      "What matter am I trying to settle by my own clock that I should leave with Allah?",
+      "Where in my life am I being given time right now, and am I using it or treating it as proof that all is well?",
+      "Can I stay firm on what is right while holding back the urge to hurry its outcome?"
+    ],
+    "pointsBn": [
+      "কার পতন আমি তাড়াতাড়ি দেখতে চেয়েছি? সেই চাওয়া কি সত্যের জন্য ছিল, নাকি নিজের অহংকারের জন্য?",
+      "যারা আমার উপর অন্যায় করে, তাদের নিয়ে দোয়া করার সময় আমি কি তাদের হেদায়াত ততটাই চাই, যতটা তাদের হিসাব চাই?",
+      "কোন বিষয়টা আমি নিজের ঘড়ি ধরে মেটাতে চাইছি, অথচ তা আল্লাহর হাতে ছেড়ে দেওয়া উচিত?",
+      "জীবনের কোন জায়গায় এখন আমাকে সময় দেওয়া হচ্ছে? আমি কি তা কাজে লাগাচ্ছি, নাকি একে সব ঠিক থাকার প্রমাণ ধরে নিয়েছি?",
+      "হকের উপর অটল থেকেও কি আমি তার ফলাফল তাড়াতাড়ি দেখার তাগিদটা সামলে রাখতে পারি?"
+    ],
+    "lessonEn": "Stand firm on the truth and leave the timing of every reckoning with Allah; do not hurry it, and never mistake the time you are given for safety.",
+    "lessonBn": "হকের উপর অটল থাকুন, আর প্রতিটি হিসাবের সময় আল্লাহর হাতে ছেড়ে দিন। তা তাড়াতাড়ি চাইবেন না, আর নিজেকে দেওয়া অবকাশকে কখনো নিরাপত্তা ভাববেন না।"
   }
 };
 

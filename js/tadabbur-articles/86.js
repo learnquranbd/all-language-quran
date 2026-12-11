@@ -1050,5 +1050,157 @@ Object.assign(TADABBUR_ARTICLES, {
         ]
       }
     ]
+  },
+  "86:17": {
+    "sections": [
+      {
+        "h": {
+          "en": "Where Surat at-Tariq Ends",
+          "bn": "সূরা আত-তারিক যেখানে থামে"
+        },
+        "p": [
+          {
+            "en": "Fa-mahhili l-kafirina amhilhum ruwayda: so give respite to the disbelievers; respite them a little. The verse has four Arabic words, and it is the last verse of the surah. At-Tabari closes his commentary on it with the words: the end of the tafsir of the surah of the sky and the night-comer. Ibn Kathir, al-Qurtubi and as-Sa'di each mark the same close in their own phrasing. The surah that began with an oath by the sky and its star ends on a command about time.",
+            "bn": "ফা-মাহহিলিল কাফিরীনা আমহিলহুম রুওয়াইদা: কাজেই কাফিরদের অবকাশ দিন, তাদের অল্প কিছুক্ষণ অবকাশ দিন। আরবিতে চারটি শব্দ, আর এটিই সূরার শেষ আয়াত। তাবারী এর ব্যাখ্যা শেষ করেন এই কথায়: আকাশ ও রাতের আগন্তুকের সূরার তাফসীর এখানে শেষ। ইবন কাসীর, কুরতুবী ও সা'দীও নিজ নিজ ভাষায় একই সমাপ্তির কথা জানান। যে সূরা শুরু হয়েছিল আকাশ আর তার তারার শপথ দিয়ে, তা শেষ হয় সময় নিয়ে এক আদেশে।"
+          },
+          {
+            "en": "The command answers what comes just before it. In 86:15 the deniers plot a plot, and in 86:16 Allah says that He too plots a plot. The article on 86:15 has already discussed both of these verses and who the plotters were. What 86:17 adds is an instruction about the waiting between the two plots and their outcome. Al-Muyassar, which explains 86:15 to 86:17 together, runs straight from Allah's plot to make the truth manifest, even though the disbelievers dislike it, into the command: so do not seek to hasten their punishment.",
+            "bn": "আদেশটি ঠিক আগের কথার জবাব। ৮৬:১৫ আয়াতে অস্বীকারকারীরা ষড়যন্ত্র করে, আর ৮৬:১৬ আয়াতে আল্লাহ বলেন, তিনিও কৌশল করছেন। ষড়যন্ত্রকারী কারা আর দুই আয়াতের কথা কী, ৮৬:১৫-এর প্রবন্ধে সে আলোচনা হয়ে গেছে। ৮৬:১৭ যোগ করে অপেক্ষার নির্দেশ: দুই কৌশল আর তার পরিণতির মাঝের সময়টা কীভাবে কাটবে। মুয়াসসার ৮৬:১৫ থেকে ৮৬:১৭ পর্যন্ত এক টানে ব্যাখ্যা করে। সেখানে কাফিররা অপছন্দ করলেও সত্যকে প্রকাশ করার জন্য আল্লাহর কৌশলের কথা বলেই সরাসরি আসে আদেশটি: কাজেই তাদের শাস্তি তাড়াতাড়ি চাইবেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Verb in Two Forms",
+          "bn": "এক ক্রিয়ার দুই রূপ"
+        },
+        "p": [
+          {
+            "en": "The command is given twice, first as mahhil and then as amhil. Al-Qurtubi says the second, amhilhum, is ta'kid, emphasis, and that mahhala and amhala carry one meaning, in the way that nazzala and anzala both mean to send down. Al-Baghawi gives the same pairing in a short line: the meaning of mahhil and amhil is give time and do not hurry. So the verse does not issue two different orders. It says one thing and then says it again in a second form of the same root.",
+            "bn": "আদেশটা আসে দুবার, প্রথমে 'মাহহিল', তারপর 'আমহিল'। কুরতুবী বলেন, দ্বিতীয়টি অর্থাৎ 'আমহিলহুম' হলো তাকীদ, জোর দেওয়া। তাঁর মতে মাহহালা আর আমহালা একই অর্থ বহন করে, যেমন নাযযালা আর আনযালা দুটোরই মানে নাযিল করা। বাগাভীও ছোট্ট এক বাক্যে একই জোড়া দেখান: মাহহিল আর আমহিলের মানে, সময় দিন, তাড়াহুড়া করবেন না। কাজেই আয়াতে দুটি আলাদা হুকুম নেই। একই কথা বলা হয়েছে, তারপর একই ধাতুর আরেক রূপে কথাটা আবার বলা হয়েছে।"
+          },
+          {
+            "en": "Al-Qurtubi then sets out the word's family. Amhalahu means he gave him time; the noun is al-mahla, a respite; al-istimhal is asking for time. Tamahhala fi amrihi means he was deliberate in his affair, and the Arabs say mahlan ya fulan, meaning gently, and be still. He also records a related form for standing straight and upright, and for calm and slackness. Across the family runs one thread: slowness that is chosen, not forced. That is the colour the verse gives to the waiting it commands.",
+            "bn": "এরপর কুরতুবী শব্দটির পুরো পরিবার সাজিয়ে দেন। আমহালাহু মানে তাকে সময় দিল। বিশেষ্য হলো মাহলা, অর্থাৎ অবকাশ। ইসতিমহাল মানে সময় চাওয়া। তামাহহালা ফী আমরিহি মানে কাজে সে ধীরস্থির থাকল। আরবরা বলে 'মাহলান ইয়া ফুলান', অর্থাৎ আস্তে, শান্ত হও। সোজা হয়ে দাঁড়ানো এবং স্থিরতা ও শিথিলতার জন্য একটি সম্পর্কিত রূপের কথাও তিনি লেখেন। গোটা পরিবারে একটাই সুতো: এমন ধীরতা, যা বাধ্য হয়ে নয়, বেছে নেওয়া। আয়াত যে অপেক্ষার আদেশ দেয়, তার রংও এটাই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Told Not to Hasten",
+          "bn": "তাড়াহুড়া না করার আদেশ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari names whom the verse addresses: Allah, exalted be His mention, is saying to His Prophet Muhammad ﷺ, give respite, O Muhammad, to the disbelievers, and do not hasten against them. Ibn Kathir's gloss is close: wait for them and do not be in haste concerning them. Al-Muyassar speaks to the Messenger directly: do not hasten against them, O Messenger, by asking for the punishment to be sent down on them; rather, give them respite and wait for them a little.",
+            "bn": "কাকে বলা হচ্ছে, তাবারী তা স্পষ্ট করেন: মহিমান্বিত আল্লাহ তাঁর নবী মুহাম্মাদ ﷺ-কে বলছেন, হে মুহাম্মাদ, কাফিরদের অবকাশ দিন, তাদের বিরুদ্ধে তাড়াহুড়া করবেন না। ইবন কাসীরের ব্যাখ্যাও কাছাকাছি: তাদের জন্য অপেক্ষা করুন, তাদের ব্যাপারে তাড়াহুড়া করবেন না। মুয়াসসার সরাসরি রাসূলকে সম্বোধন করে: হে রাসূল, তাদের উপর শাস্তি নাযিলের আবেদন করে তাড়াহুড়া করবেন না। বরং তাদের অবকাশ দিন, অল্প কিছুদিন তাদের জন্য অপেক্ষা করুন।"
+          },
+          {
+            "en": "Al-Qurtubi's wording takes the instruction inward: delay them, and do not ask Allah to hasten their destruction, and be content with what He arranges in their affair. So the respite here is not a power the Prophet ﷺ holds over the deniers. The commentators read it as restraint in what he asks for. The punishment, if it comes, is Allah's to send; the time is Allah's to set. What is asked of the Messenger is that he leave both where they belong and accept the arrangement.",
+            "bn": "কুরতুবীর ভাষায় আদেশটা ভেতরের দিকে ঘুরে যায়: তাদের পিছিয়ে দিন, আল্লাহর কাছে তাদের ধ্বংস তাড়াতাড়ি চাইবেন না, আর তাদের ব্যাপারে তিনি যা ব্যবস্থা করেন তাতে সন্তুষ্ট থাকুন। তাহলে এখানে অবকাশ এমন কোনো ক্ষমতা নয়, যা নবী ﷺ অস্বীকারকারীদের উপর খাটান। তাফসীরকারেরা একে পড়েন তাঁর চাওয়ার সংযম হিসেবে। শাস্তি যদি আসে, তা পাঠাবেন আল্লাহ। সময়ও ঠিক করবেন আল্লাহ। রাসূলের কাছে চাওয়া হচ্ছে, এ দুটো যেখানে থাকার সেখানে রেখে দিন, আর আল্লাহর ব্যবস্থা মেনে নিন।"
+          },
+          {
+            "en": "The commentators differ only in emphasis. At-Tabari and Ibn Kathir speak of not hurrying against the deniers. Al-Muyassar names the specific hurry: asking for the punishment to come down. Al-Qurtubi adds a positive duty to the negative one: contentment with Allah's arrangement. None of them turns the command into a reproach, and none says the Prophet ﷺ had asked for anything. They gloss it as guidance for the time of waiting, and this article reads it the same way.",
+            "bn": "তাফসীরকারদের মধ্যে পার্থক্য শুধু জোরের জায়গায়। তাবারী ও ইবন কাসীর বলেন, অস্বীকারকারীদের বিরুদ্ধে তাড়াহুড়া না করার কথা। মুয়াসসার নির্দিষ্ট করে বলে কোন তাড়াহুড়া: শাস্তি নাযিলের আবেদন। কুরতুবী 'না'-এর সঙ্গে একটা 'হ্যাঁ'-ও যোগ করেন: আল্লাহর ব্যবস্থায় সন্তুষ্ট থাকা। তাঁদের কেউ আদেশটাকে তিরস্কার বানান না, আর নবী ﷺ কিছু চেয়েছিলেন, এমন কথাও কেউ বলেন না। তাঁরা একে অপেক্ষার সময়ের দিকনির্দেশনা হিসেবে ব্যাখ্যা করেন। এ প্রবন্ধও একে সেভাবেই পড়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Soon, or for a Short While",
+          "bn": "শিগগিরই, নাকি অল্প সময়"
+        },
+        "p": [
+          {
+            "en": "The last word, ruwayda, is where the early authorities part. At-Tabari relays, through his chain to Ibn 'Abbas, that it means qariban, near. Through another chain he relays from Qatada that ar-ruwayd means al-qalil, little. Al-Qurtubi gives both names in the same order: near, from Ibn 'Abbas; little, from Qatada. Neither commentator rules between them. They are close in effect but not the same, and each points the reader's attention at a different part of the waiting.",
+            "bn": "শেষ শব্দ 'রুওয়াইদা'-তে এসে প্রথম যুগের ব্যাখ্যাকারদের পথ আলাদা হয়। তাবারী নিজের সনদে ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, এর অর্থ 'কারীবান', নিকটে। আরেক সনদে তিনি কাতাদা থেকে আনেন, 'আর-রুওয়াইদ' মানে 'আল-কালীল', অল্প। কুরতুবীও একই ক্রমে দুজনের নাম দেন: নিকটে, ইবন আব্বাসের মত; অল্প, কাতাদার মত। দুজনের কেউই এর মধ্যে ফয়সালা করেন না। ফলের দিক থেকে কাছাকাছি হলেও কথা দুটো এক নয়। প্রত্যেকটি পাঠকের চোখ টেনে নেয় অপেক্ষার ভিন্ন একটা দিকে।"
+          },
+          {
+            "en": "Near measures the distance to the end: what they are waiting for is not far off. Little measures the length of the respite itself: the time granted is short. Most of the later glosses take the second sense. Ibn Kathir, al-Baghawi, as-Sa'di and al-Muyassar all write qalilan, and al-Qurtubi spells out the construction as amhilhum imhalan qalilan, respite them with a little respite. At-Tabari's own paraphrase uses a word for a brief moment: respite them a short while.",
+            "bn": "'নিকটে' মাপে শেষ পর্যন্ত দূরত্ব: যে পরিণতির অপেক্ষা, তা বেশি দূরে নয়। 'অল্প' মাপে অবকাশের দৈর্ঘ্য: যে সময় দেওয়া হচ্ছে, তা ছোট। পরের দিকের বেশিরভাগ ব্যাখ্যা দ্বিতীয় অর্থটা নেয়। ইবন কাসীর, বাগাভী, সা'দী ও মুয়াসসার সবাই লেখেন 'কালীলান', অল্প। কুরতুবী বাক্যের গঠন খুলে দেখান: আমহিলহুম ইমহালান কালীলান, তাদের অল্প অবকাশ দিন। তাবারীর নিজের ব্যাখ্যায় আছে ক্ষণিক সময় বোঝানোর একটি শব্দ: তাদের অল্প কিছুক্ষণ অবকাশ দিন।"
+          },
+          {
+            "en": "At-Tabari then adds what the little while is for: and wait for them until the appointed time, which is the time when the vengeance comes down on them. So in his reading the respite has an end fixed in advance. He also notes that the people of interpretation said the like, and then lists the reports of Ibn 'Abbas, Qatada and Ibn Zayd under that heading. He presents both senses of ruwayd as in line with his own reading, and leaves the reader to hold them together.",
+            "bn": "এরপর তাবারী জানান, অল্প সময়টা কিসের জন্য: নির্ধারিত সময় পর্যন্ত তাদের জন্য অপেক্ষা করুন, আর তা হলো তাদের উপর প্রতিশোধ নেমে আসার সময়। অর্থাৎ তাঁর পাঠে অবকাশের একটা শেষ আছে, যা আগে থেকেই ঠিক করা। তিনি এটাও বলেন, তাফসীরবিদরাও এমনই বলেছেন। তারপর সেই শিরোনামের নিচে ইবন আব্বাস, কাতাদা ও ইবন যায়দের বর্ণনা সাজিয়ে দেন। 'রুওয়াইদ'-এর দুই অর্থকেই তিনি নিজের পাঠের সঙ্গে মিলিয়ে দেখান, আর দুটোকে একসঙ্গে ধরে রাখার ভার পাঠকের উপর ছেড়ে দেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word for a Gentle Pace",
+          "bn": "ধীর চালের একটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi traces ruwayd further back. In the speech of the Arabs, he says, it is the diminutive of rawd, and he notes that Abu 'Ubayd said the same. He quotes a line of verse, which he assigns to al-Jumuh az-Zafari, describing one, spoken of as she, whose tread barely dents the sandy valley floor: as if she were one swaying with drink, walking 'ala rawd. He glosses the phrase as 'ala mahl, at a slow pace. The word for respite in the verse and the word for slowness in the poem meet here.",
+            "bn": "কুরতুবী 'রুওয়াইদ'-এর শিকড় আরও পেছনে খোঁজেন। তিনি বলেন, আরবদের ভাষায় এটি 'রাওদ'-এর ক্ষুদ্রতাবাচক রূপ, আর আবূ উবাইদও এ কথাই বলেছেন। তিনি একটি কবিতার চরণ আনেন, যা তিনি জুমূহ আয-যাফারীর বলে উল্লেখ করেন। চরণটিতে যার কথা, তার পায়ের চাপে বালুময় উপত্যকায় দাগ পড়ে না বললেই চলে: যেন নেশায় টলতে থাকা কেউ 'আলা রাওদ' হেঁটে চলেছে। কুরতুবী এর ব্যাখ্যা দেন 'আলা মাহল', অর্থাৎ ধীর পায়ে। আয়াতের অবকাশের শব্দ আর কবিতার ধীরতার শব্দ এখানে এসে মিলে যায়।"
+          },
+          {
+            "en": "He then gives a longer grammatical note and closes it by saying that al-Jawhari said all of it. Ruwayd is explained as mahlan, gently, and ruwaydaka as amhil, give time. It is a contracted diminutive of irwad, the verbal noun of arwada, yurwidu. It has four uses: as a verbal noun standing for a command, ruwayda 'Amran, give 'Amr time; as an adjective, they travelled at a gentle pace; as a circumstantial word, the people travelled gently; and as a verbal noun in a construct phrase, which he compares to fa-darba r-riqab in 47:4.",
+            "bn": "এরপর তিনি ব্যাকরণের একটি দীর্ঘ টীকা দেন, আর শেষে বলেন, এর পুরোটাই জাওহারীর কথা। 'রুওয়াইদ'-এর ব্যাখ্যা 'মাহলান', আস্তে। 'রুওয়াইদাকা' মানে 'আমহিল', সময় দাও। শব্দটি 'ইরওয়াদ'-এর সংক্ষেপিত ক্ষুদ্রতাবাচক রূপ, যা আরওয়াদা ইউরউইদু ক্রিয়ার মূল বিশেষ্য। এর ব্যবহার চারটি। আদেশের জায়গায় বসা ক্রিয়া-বিশেষ্য: রুওয়াইদা আমরান, আমরকে সময় দাও। বিশেষণ: তারা ধীর চালে চলল। অবস্থাবাচক: লোকেরা ধীরে ধীরে চলল। আর সম্বন্ধপদে মূল বিশেষ্য, যাকে তিনি ৪৭:৪ আয়াতের 'ফা-দারবার রিকাব'-এর সঙ্গে তুলনা করেন।"
+          },
+          {
+            "en": "Which use is in the verse? Al-Qurtubi names one first: it describes the verbal noun, so that the sense is a gentle respite, imhalan ruwaydan. Then he allows a second: it may be circumstantial, so that the sense is: give them respite while not hastening the punishment for them. The first says something about the kind of waiting; the second says something about the one who waits. Al-Qurtubi puts the first forward and keeps the second as permitted, and both fit the command.",
+            "bn": "আয়াতে তাহলে কোন ব্যবহার? কুরতুবী প্রথমে একটির কথা বলেন: এটি মূল বিশেষ্যের বিশেষণ, তখন অর্থ হবে ধীর ও কোমল অবকাশ, ইমহালান রুওয়াইদান। এরপর দ্বিতীয়টিকেও বৈধ বলেন: এটি অবস্থাবাচক হতে পারে, তখন অর্থ: তাদের শাস্তি তাড়াতাড়ি না চেয়ে তাদের অবকাশ দিন। প্রথমটি বলে অপেক্ষাটা কেমন। দ্বিতীয়টি বলে, যিনি অপেক্ষা করছেন তিনি কেমন থাকবেন। কুরতুবী প্রথমটিকে সামনে রাখেন, দ্বিতীয়টিকে অনুমোদিত হিসেবে রেখে দেন। দুটোই আদেশের সঙ্গে খাপ খায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Respite That Is a Warning",
+          "bn": "অবকাশের ভেতরে হুঁশিয়ারি"
+        },
+        "p": [
+          {
+            "en": "The same words read differently depending on who hears them. To the Prophet ﷺ they are an instruction to wait. About the deniers, al-Baghawi relays a short comment from Ibn 'Abbas on fa-mahhili l-kafirin: this is a threat from Allah, mighty and majestic, to them. On that reading the respite is not a pardon. It is time given, and the giving is itself a warning. The verse that calms one listener is meant to unsettle another.",
+            "bn": "একই কথা শ্রোতাভেদে ভিন্নভাবে পড়া হয়। নবী ﷺ-এর জন্য এ হলো অপেক্ষার নির্দেশ। আর অস্বীকারকারীদের ব্যাপারে বাগাভী 'ফা-মাহহিলিল কাফিরীন' প্রসঙ্গে ইবন আব্বাস (রাঃ)-এর একটি ছোট মন্তব্য আনেন: এটি তাদের প্রতি মহান ও পরাক্রমশালী আল্লাহর পক্ষ থেকে হুমকি। এই পাঠে অবকাশ মানে ক্ষমা নয়। এ হলো সময় দেওয়া, আর সময় দেওয়াটাই এক সতর্কবার্তা। যে আয়াত এক শ্রোতাকে শান্ত করে, তা আরেক শ্রোতাকে নাড়া দেওয়ার জন্যই।"
+          },
+          {
+            "en": "Ibn Kathir completes the thought from the Prophet's ﷺ side: a little, and you will see what befalls them of punishment, chastisement, penalty and destruction. He links it to 31:24, where Allah says He lets such people enjoy themselves a little and then drives them to a heavy punishment. Al-Muyassar uses almost the same words: you will see what comes down on them. As-Sa'di turns the knowing toward the deniers themselves: they will know the outcome of their affair when the punishment comes down on them.",
+            "bn": "ইবন কাসীর নবী ﷺ-এর দিক থেকে কথাটা পূর্ণ করেন: অল্প সময়, তারপর আপনি দেখবেন তাদের উপর কী আযাব, শাস্তি, দণ্ড আর ধ্বংস নেমে আসে। তিনি একে জুড়ে দেন ৩১:২৪ আয়াতের সঙ্গে, যেখানে আল্লাহ বলেন, এমন লোকদের তিনি অল্প কিছুকাল ভোগ করতে দেন, তারপর তাদের কঠিন আযাবের দিকে ঠেলে নিয়ে যান। মুয়াসসারও প্রায় একই ভাষায় বলে: তাদের উপর কী নেমে আসে, আপনি দেখবেন। সা'দী জানার কথাটা অস্বীকারকারীদের দিকেই ফিরিয়ে দেন: শাস্তি যখন নামবে, তখন তারা নিজেদের পরিণতি জানতে পারবে।"
+          },
+          {
+            "en": "So the commentators place two kinds of seeing at the end of the little while. The Prophet ﷺ will see, in Ibn Kathir's and al-Muyassar's wording; the deniers will know, in as-Sa'di's. None of them says what form that end takes in this passage beyond the words punishment and destruction. The next section turns to those who do name an event, and keeps their reading as theirs.",
+            "bn": "অর্থাৎ তাফসীরকারেরা অল্প সময়ের শেষে দুই রকম দেখার কথা রাখেন। ইবন কাসীর ও মুয়াসসারের ভাষায় দেখবেন নবী ﷺ। সা'দীর ভাষায় জানবে অস্বীকারকারীরা। এ আলোচনায় তাঁরা আযাব ও ধ্বংস শব্দ দুটোর বাইরে সেই পরিণতির রূপ নিয়ে কিছু বলেন না। পরের অংশে আসছে তাঁদের কথা, যাঁরা একটি নির্দিষ্ট ঘটনার নাম নেন। সেটাও তাঁদের পাঠ হিসেবেই থাকবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Badr and the Later Command",
+          "bn": "বদর ও পরের নির্দেশ"
+        },
+        "p": [
+          {
+            "en": "Three sources say where the respite ended for the Prophet's ﷺ own opponents. Al-Baghawi: Allah seized them on the day of Badr, and the respite was abrogated by the verse of the sword. Al-Qurtubi also says the verse was later abrogated by the verse of the sword, and quotes a clause from 9:5 to identify it. At-Tabari relays from Ibn Zayd: give them respite and do not hurry against them, until, when Allah willed to take victory over them, He commanded him to strive against them, to fight them and to be stern with them.",
+            "bn": "নবী ﷺ-এর নিজের বিরোধীদের জন্য অবকাশ কোথায় শেষ হলো, তিনটি উৎস তা বলে। বাগাভী: বদরের দিন আল্লাহ তাদের পাকড়াও করলেন, আর তরবারির আয়াত দিয়ে অবকাশের হুকুম রহিত হলো। কুরতুবীও বলেন, পরে তরবারির আয়াত এ আয়াতকে রহিত করেছে, আর সেটি চেনাতে তিনি ৯:৫ আয়াতের একটি অংশ উদ্ধৃত করেন। তাবারী ইবন যায়দ থেকে বর্ণনা করেন: তাদের অবকাশ দিন, তাদের বিরুদ্ধে তাড়াহুড়া করবেন না। শেষে আল্লাহ যখন তাদের উপর বিজয় দিতে চাইলেন, তখন নবীকে তাদের বিরুদ্ধে জিহাদ করতে, লড়াই করতে আর কঠোর হতে আদেশ দিলেন।"
+          },
+          {
+            "en": "This is the commentators' historical reading of one episode: the Makkan deniers who opposed the Prophet ﷺ in his lifetime, and how the waiting with them came to an end. At-Tabari, Ibn Kathir, as-Sa'di and al-Muyassar gloss the verse without mentioning abrogation or Badr. The article on 73:11 already treats the related command mahhilhum qalila and the views on where its little while ended, and is not repeated here.",
+            "bn": "এটি একটি নির্দিষ্ট অধ্যায় নিয়ে তাফসীরকারদের ঐতিহাসিক পাঠ: মক্কার যে অস্বীকারকারীরা নবী ﷺ-এর জীবদ্দশায় তাঁর বিরোধিতা করেছিল, আর তাদের সঙ্গে অপেক্ষার পর্ব কীভাবে শেষ হলো। তাবারী, ইবন কাসীর, সা'দী ও মুয়াসসার এ আয়াতের ব্যাখ্যায় রহিত হওয়া বা বদরের কথা তোলেন না। এর কাছাকাছি আদেশ 'মাহহিলহুম কালীলা' এবং তার অল্প সময় কোথায় শেষ হলো, সে নিয়ে মতামত ৭৩:১১-এর প্রবন্ধে আলোচিত হয়েছে। এখানে তার পুনরাবৃত্তি করা হলো না।"
+          },
+          {
+            "en": "One limit needs stating in plain words. The verse speaks about the deniers who plotted against the Prophet ﷺ and the Qur'an, and it describes what the text describes. It gives no reader today a list of people whose ruin to expect, and no warrant to act against any living person or community. The decision about time and outcome is given to Allah. None of the tafsirs consulted attaches a hadith or an occasion of revelation to this verse, so the article cites neither.",
+            "bn": "একটা সীমা পরিষ্কার ভাষায় বলে রাখা দরকার। আয়াতটি সেই অস্বীকারকারীদের কথা বলে, যারা নবী ﷺ ও কুরআনের বিরুদ্ধে ষড়যন্ত্র করেছিল, আর পাঠ যা বর্ণনা করে, আয়াত শুধু তা-ই বর্ণনা করে। আজকের কোনো পাঠককে এ আয়াত এমন কোনো তালিকা দেয় না, যাদের ধ্বংসের অপেক্ষা করতে হবে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতিও দেয় না। সময় আর পরিণতির সিদ্ধান্ত আল্লাহর হাতে। যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস বা শানে নুযূল যুক্ত করে না, তাই এ প্রবন্ধে দুটোর কোনোটিই নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Patience Without a Deadline",
+          "bn": "সময় বেঁধে না দেওয়া ধৈর্য"
+        },
+        "p": [
+          {
+            "en": "For a later reader, the verse offers a discipline more than a forecast. When you stand for what is right and meet opposition, the pull is to want the matter closed now, and closed in a way you can watch. Al-Qurtubi's gloss names the remedy: do not ask Allah to hasten their destruction, and be content with what He arranges. The family of the root adds its own note. Tamahhul is deliberateness, and mahlan is said to someone who needs to slow down. Firmness on the truth and an unhurried heart are meant to go together.",
+            "bn": "পরের যুগের পাঠকের জন্য আয়াতটি ভবিষ্যদ্বাণীর চেয়ে বেশি এক অনুশীলন। হকের পক্ষে দাঁড়িয়ে যখন বিরোধিতার মুখে পড়েন, মন চায় বিষয়টা এখনই মিটে যাক, আর এমনভাবে মিটুক যাতে চোখের সামনে দেখা যায়। কুরতুবীর ব্যাখ্যায় এর প্রতিকার আছে: আল্লাহর কাছে তাদের ধ্বংস তাড়াতাড়ি চাইবেন না, আর তিনি যা ব্যবস্থা করেন তাতে সন্তুষ্ট থাকুন। ধাতুর পরিবারও নিজের কথা যোগ করে। তামাহহুল মানে ধীরস্থিরতা, আর 'মাহলান' বলা হয় তাকে, যার একটু থামা দরকার। হকের উপর অটলতা আর তাড়াহুড়াহীন মন, দুটো একসঙ্গেই চলার কথা।"
+          },
+          {
+            "en": "The verse can also be read from the other side. Ibn 'Abbas heard a threat in it, and Ibn Kathir set it beside 31:24, the brief enjoyment before a heavy end. Anyone who is being given time, while persisting in what he knows is wrong, has no reason to take the quiet for approval. The respite in this verse has a term set by Allah. Between the plot of 86:15 and that term, the surah asks one thing of the believer: wait gently, and leave the hour to Him.",
+            "bn": "আয়াতটি উল্টো দিক থেকেও পড়া যায়। ইবন আব্বাস (রাঃ) এতে হুমকি শুনেছেন, আর ইবন কাসীর একে রেখেছেন ৩১:২৪ আয়াতের পাশে, যেখানে কঠিন পরিণতির আগে অল্প কিছুকাল ভোগের কথা। যে জেনেশুনে অন্যায়ে লেগে আছে, অথচ তাকে সময় দেওয়া হচ্ছে, সে যেন এই নীরবতাকে সম্মতি না ভাবে। এ আয়াতের অবকাশের একটা মেয়াদ আছে, যা আল্লাহ ঠিক করে রেখেছেন। ৮৬:১৫-এর ষড়যন্ত্র আর সেই মেয়াদের মাঝখানে সূরাটি মুমিনের কাছে একটা জিনিসই চায়: ধীরে, শান্ত মনে অপেক্ষা করুন, আর সময়টা তাঁর হাতে ছেড়ে দিন।"
+          }
+        ]
+      }
+    ]
   }
 });
