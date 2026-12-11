@@ -53989,6 +53989,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Death will not hide what a life concealed; leave what angers Allah and reach for what pleases Him now, before the angels come.",
     "lessonBn": "জীবন যা লুকিয়ে রাখে, মৃত্যু তা ঢেকে রাখবে না। ফেরেশতারা আসার আগেই আল্লাহ যাতে অসন্তুষ্ট হন তা ছাড়ুন, আর যাতে তিনি সন্তুষ্ট হন তার দিকে এগিয়ে যান।"
+  },
+  "45:14": {
+    "reflectionEn": "The verse before this one spreads out the heavens and the earth as gifts. Then, without a pause, comes an order about people who hurt. Those who believe are told to forgive those who do not look ahead to the days of Allah. They are not told that the harm was small, or that the ones who did it were right. They are told that the account is not theirs to settle, because He will repay a people for what they used to earn. Forgiving here is not pretending nothing happened. It is putting down a load that was never mine to carry. So when someone wounds me, what am I really holding on to: the hurt itself, or the wish to be the one who pays it back?",
+    "reflectionBn": "আগের আয়াতে আসমান আর যমীনের সব কিছুকে দান হিসেবে সামনে রাখা হয়েছে। তার ঠিক পরেই, কোনো বিরতি ছাড়া, আসে কষ্টদাতাদের ব্যাপারে এক আদেশ। মুমিনদের বলা হচ্ছে, যারা আল্লাহর দিনগুলোর কথা ভেবে চলে না, তাদের ক্ষমা করে দাও। বলা হয়নি যে কষ্টটা সামান্য ছিল, বা যারা কষ্ট দিয়েছে তারা ঠিক ছিল। বলা হয়েছে, এ হিসাব মেটানোর দায় তোমাদের নয়। কারণ প্রত্যেক সম্প্রদায়কে তাদের কামাইয়ের প্রতিদান তিনিই দেবেন। এখানে ক্ষমা মানে এমন ভান করা নয় যে কিছুই ঘটেনি। এ হলো এমন এক বোঝা নামিয়ে রাখা, যা বহন করার দায় কখনো আমার ছিল না। তাহলে কেউ যখন আমাকে আঘাত করে, আমি আসলে কী আঁকড়ে থাকি? আঘাতটা, নাকি নিজের হাতে তার শোধ নেওয়ার ইচ্ছা?",
+    "pointsEn": [
+      "Whose words or actions am I still replaying in my head, and what would it take to let them pass this week?",
+      "When I say I have forgiven someone, do I also stop retelling the wrong to everyone who will listen?",
+      "Do I trust that a recompense I will never see is still a recompense, or do I need to watch it happen?",
+      "Which small slights do I answer at once that I could simply leave alone?",
+      "When I keep my temper with someone who hurt me, is it for Allah's sake, or only so that I look good?"
+    ],
+    "pointsBn": [
+      "কার কথা বা কাজ আমি এখনো মনে মনে বারবার ঘুরিয়ে দেখি? এ সপ্তাহে তা ছেড়ে দিতে আমার কী লাগবে?",
+      "যখন বলি যে কাউকে ক্ষমা করেছি, তখন কি সেই অন্যায়ের গল্প সবাইকে শোনানোও বন্ধ করি?",
+      "যে প্রতিদান আমি কোনো দিন চোখে দেখব না, তাকে কি আমি সত্যিকারের প্রতিদান বলে ভরসা করি, নাকি নিজের চোখে ঘটতে দেখা চাই?",
+      "কোন ছোটখাটো খোঁচার জবাব আমি সঙ্গে সঙ্গে দিই, যা চাইলে এমনিই ছেড়ে দেওয়া যেত?",
+      "যে আমাকে কষ্ট দিয়েছে, তার সামনে মেজাজ ধরে রাখি আল্লাহর জন্য, নাকি শুধু নিজেকে ভালো দেখানোর জন্য?"
+    ],
+    "lessonEn": "Overlook the harm people do to you and leave the reckoning to Allah, trusting that He repays every people for what they earned.",
+    "lessonBn": "মানুষ যে কষ্ট দেয় তা উপেক্ষা করুন, আর হিসাবটা আল্লাহর হাতে ছেড়ে দিন। ভরসা রাখুন, প্রত্যেক সম্প্রদায়কে তাদের কামাইয়ের প্রতিদান তিনিই দেবেন।"
   }
 };
 

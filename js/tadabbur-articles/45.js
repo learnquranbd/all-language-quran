@@ -1219,6 +1219,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "45:14": {
+    "sections": [
+      {
+        "h": {
+          "en": "Forgiveness After the Signs",
+          "bn": "নিদর্শনের পরে ক্ষমার আদেশ"
+        },
+        "p": [
+          {
+            "en": "Two verses list what Allah has made serve people: the sea and its ships in 45:12, then everything in the heavens and the earth in 45:13, signs for a people who reflect. Verse 14 turns from that list to conduct. It opens with qul, say, addressed to the Prophet ﷺ, and carries a command to those who believe: yaghfiru li-lladhina la yarjuna ayyama llah, let them forgive those who do not hope for the days of Allah. The verse closes on a purpose: li-yajziya qawman bima kanu yaksibun, so that He may recompense a people for what they used to earn.",
+            "bn": "আগের দুটি আয়াতে আল্লাহ গুনে গুনে দেখিয়েছেন কী কী তিনি মানুষের কাজে লাগিয়ে দিয়েছেন। ৪৫:১২ আয়াতে সমুদ্র আর তাতে চলা নৌযান, ৪৫:১৩ আয়াতে আসমান ও যমীনের সব কিছু, চিন্তাশীলদের জন্য নিদর্শন। ১৪ নম্বর আয়াত সেই তালিকা থেকে মোড় নেয় আচরণের দিকে। শুরু হয় কুল দিয়ে, অর্থাৎ বলুন, যা নবী ﷺ-কে সম্বোধন করে বলা। আর তাঁকে যা বলতে বলা হয়েছে, তা মুমিনদের প্রতি এক আদেশ: ইয়াগফিরূ লিল্লাযীনা লা ইয়ারজূনা আইয়্যামাল্লাহ, যারা আল্লাহর দিনগুলোর আশা রাখে না, তাদের যেন তারা ক্ষমা করে। আয়াত শেষ হয় একটি উদ্দেশ্য দিয়ে: লিয়াজযিয়া কাওমান বিমা কানূ ইয়াকসিবূন, যাতে তিনি এক সম্প্রদায়কে তাদের কামাইয়ের প্রতিদান দেন।"
+          },
+          {
+            "en": "At-Tabari paraphrases the address as: say, O Muhammad, to those who believed Allah and followed you. Al-Muyassar puts it as those who affirmed Allah and followed His messengers. Both name the moment it is for, in nearly the same words: when the others reached the believers with harm and with what they hated. The grammar of yaghfiru also drew comment. At-Tabari and al-Qurtubi explain why the verb stands in the jussive though no condition comes before it, likening it to the answer that follows a condition, and al-Qurtubi records other parsings beside that one.",
+            "bn": "তাবারী সম্বোধনটা খুলে বলেন এভাবে: হে মুহাম্মাদ, যারা আল্লাহকে সত্য বলে মেনেছে আর আপনার অনুসরণ করেছে, তাদের বলুন। মুয়াসসারের ভাষায়, যারা আল্লাহকে বিশ্বাস করেছে আর তাঁর রাসূলদের অনুসরণ করেছে। তারপর দুজনেই প্রায় একই কথায় বলে দেন ক্ষমাটা কোন মুহূর্তের জন্য: যখন অন্যরা মুমিনদের কষ্ট দেয়, তাদের অপছন্দের আচরণ করে। ইয়াগফিরূ শব্দের ব্যাকরণ নিয়েও আলোচনা আছে। আগে কোনো শর্ত না থাকলেও ক্রিয়াটি কেন জযম অবস্থায়, তাবারী আর কুরতুবী তার ব্যাখ্যা দেন। তাঁরা একে শর্তের পরে আসা জবাবের সঙ্গে তুলনা করেন। কুরতুবী এর পাশে আরও কয়েকটি বিশ্লেষণ উল্লেখ করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Overlooking and Bearing Harm",
+          "bn": "উপেক্ষা আর কষ্ট সহ্য করা"
+        },
+        "p": [
+          {
+            "en": "What does forgiving mean in this verse? Ibn Kathir answers with two verbs: yasfahu 'anhum, let them overlook them, and yahmilu l-adha minhum, let them bear the harm that comes from them. Al-Qurtubi gives ya'fu wa yatajawazu, let them pardon and pass over, and al-Muyassar uses the same pair. None of them turns the forgiveness into a declaration that the harm was acceptable. What they describe is a choice of response: not answering an injury with an injury of their own, and carrying for now what cannot be set right.",
+            "bn": "এ আয়াতে ক্ষমা করা মানে কী? ইবন কাসীর জবাব দেন দুটি ক্রিয়ায়: ইয়াসফাহূ আনহুম, তারা যেন তাদের উপেক্ষা করে, আর ইয়াহমিলুল আযা মিনহুম, তাদের দেওয়া কষ্ট যেন সয়ে নেয়। কুরতুবী বলেন ইয়া'ফূ ওয়া ইয়াতাজাওয়াযূ, মাফ করে দেবে আর পাশ কাটিয়ে যাবে। মুয়াসসারও এই জোড়া শব্দই ব্যবহার করে। তাঁদের কেউই ক্ষমাকে এমন ঘোষণা বানাননি যে কষ্টটা মেনে নেওয়ার মতো ছিল। তাঁরা যা বলছেন তা হলো জবাব বেছে নেওয়ার ব্যাপার। আঘাতের জবাবে নিজে আঘাত না করা, আর যা এখনই ঠিক করা যায় না, আপাতত তার ভার বয়ে চলা।"
+          },
+          {
+            "en": "As-Sa'di reads the verse as a lesson in character. Allah, he says, commands His believing servants to husn al-khuluq, good character, and to sabr, patience, with the harm done by those who associate partners with Him. Set side by side, the two describe a settled temper under pressure more than a single act. At-Tabari names the harm concretely in the same breath as the command: the idolaters reached the believers with injury and with what they hated. The forgiveness asked for here is extended to people who had done real damage, not to some imagined slight.",
+            "bn": "সা'দী আয়াতটিকে পড়েন চরিত্রের শিক্ষা হিসেবে। তাঁর ভাষায়, আল্লাহ তাঁর মুমিন বান্দাদের আদেশ দিচ্ছেন হুসনুল খুলুক, অর্থাৎ সুন্দর চরিত্রের, আর যারা তাঁর সঙ্গে শরিক করে তাদের দেওয়া কষ্টে সবরের। দুটিকে পাশাপাশি রাখলে একবারের কোনো কাজের চেয়ে চাপের মুখে স্থির এক মেজাজের ছবিই বেশি ফোটে। তাবারী আদেশের সঙ্গে সঙ্গেই কষ্টটার নাম স্পষ্ট করে বলেন: মুশরিকরা মুমিনদের আঘাত করত, তাদের অপছন্দের আচরণ করত। তাই এখানে যে ক্ষমার কথা, তা এমন লোকদের জন্য, যারা সত্যিই ক্ষতি করেছিল। কল্পিত কোনো খোঁচার কথা এখানে হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Hoping for Allah's Days",
+          "bn": "আল্লাহর দিনের আশা না রাখা"
+        },
+        "p": [
+          {
+            "en": "The people to be forgiven are described, not named: alladhina la yarjuna ayyama llah. The verb raja usually means to hope, and the commentators differ on the sense it carries here. At-Tabari reads it as fear: those who do not fear Allah's might, His strokes against nations and His vengeance. Al-Baghawi says the same in his own words: they do not fear the waqa'i' of Allah, His decisive strokes, and they give no thought to His retribution. Al-Qurtubi records among the views he lists that raja' here means fear, as in 71:13, ma lakum la tarjuna li-llahi waqara.",
+            "bn": "যাদের ক্ষমা করতে বলা হয়েছে, আয়াত তাদের নাম বলে না, বর্ণনা দেয়: আল্লাযীনা লা ইয়ারজূনা আইয়্যামাল্লাহ। রাজা ক্রিয়ার সাধারণ অর্থ আশা করা। এখানে এর অর্থ কী, তা নিয়ে তাফসীরকারদের মত ভিন্ন। তাবারী একে পড়েন ভয় অর্থে: যারা আল্লাহর পাকড়াও, বিভিন্ন জাতির উপর তাঁর আঘাত আর তাঁর প্রতিশোধকে ভয় করে না। বাগাভী নিজের ভাষায় একই কথা বলেন। তারা আল্লাহর ওয়াকায়ে', অর্থাৎ তাঁর চূড়ান্ত আঘাতগুলোকে ভয় করে না, তাঁর শাস্তির পরোয়াও করে না। কুরতুবী যে মতগুলো তুলে ধরেন, তার একটি হলো এখানে রাজা মানে ভয়, যেমন ৭১:১৩ আয়াতে: মা লাকুম লা তারজূনা লিল্লাহি ওয়াকারা।"
+          },
+          {
+            "en": "Others keep both senses. Al-Muyassar explains the phrase as those who neither hope for Allah's reward nor fear His might, and as-Sa'di as those who neither hope for His reward nor fear His strokes against the disobedient. Al-Qurtubi gives hope of reward first, then adds views introduced as something said: that they do not fear a punishment like that of the nations before them, since days is used to express such events; that they do not hope for Allah's help to His friends and His blows against His enemies; or that they do not fear the resurrection.",
+            "bn": "কেউ কেউ দুই অর্থই একসঙ্গে রাখেন। মুয়াসসারের ব্যাখ্যায় তারা এমন লোক, যারা আল্লাহর সওয়াবের আশাও করে না, তাঁর পাকড়াওয়ের ভয়ও করে না। সা'দী বলেন, তারা তাঁর সওয়াবের আশা রাখে না, আর নাফরমানদের উপর তাঁর আঘাতকেও ভয় করে না। কুরতুবীর প্রথম অর্থ সওয়াবের আশা। এরপর তিনি 'বলা হয়' বলে আরও কয়েকটি মত যোগ করেন। এক, তারা আগের জাতিগুলোর মতো শাস্তিকে ভয় করে না, কেননা দিন শব্দ দিয়ে এমন ঘটনাই বোঝানো হয়। দুই, তারা আশা রাখে না যে আল্লাহ তাঁর বন্ধুদের সাহায্য করবেন আর শত্রুদের উপর আঘাত হানবেন। তিন, তারা পুনরুত্থানকে ভয় করে না।"
+          },
+          {
+            "en": "Mujahid takes ayyam in another direction. At-Tabari carries his gloss by two chains: in one, la yubaluna ni'am Allah aw niqam Allah, they care nothing for Allah's favours or His punishments; in the other, the favours alone. Ibn Kathir quotes him with the favours. Ma'arif al-Qur'an says most commentators take Allah's days as the reward and punishment He will deliver on the Day of Requital, and notes that ayyam is widely used in Arabic for turns of events. It also offers a probable reason the verse names them this way rather than as idolaters: their punishment will reach them unexpected.",
+            "bn": "মুজাহিদ আইয়্যাম শব্দটিকে নিয়ে যান অন্য দিকে। তাবারী দুটি সনদে তাঁর ব্যাখ্যা আনেন। একটিতে আছে লা ইউবালূনা নি'আমাল্লাহি আও নিকামাল্লাহ, তারা আল্লাহর নিয়ামত বা তাঁর শাস্তি কোনোটারই পরোয়া করে না। অন্যটিতে শুধু নিয়ামতের কথা। ইবন কাসীর তাঁর কথা উদ্ধৃত করেন নিয়ামতের অর্থে। মাআরিফুল কুরআন বলে, বেশির ভাগ তাফসীরকার আল্লাহর দিন বলতে বোঝেন সেই সওয়াব আর শাস্তি, যা তিনি প্রতিদান দিবসে দেবেন। সেখানে আরও বলা হয়েছে, আরবিতে আইয়্যাম শব্দ ঘটনার পালাবদল বোঝাতে ব্যাপকভাবে ব্যবহৃত হয়। মুশরিক না বলে আয়াত কেন তাদের এভাবে চিহ্নিত করল, তার একটি সম্ভাব্য কারণও সেখানে আছে: শাস্তি তাদের কাছে আসবে অপ্রত্যাশিতভাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Recompense Kept in His Hand",
+          "bn": "প্রতিদান তাঁরই হাতে"
+        },
+        "p": [
+          {
+            "en": "The closing clause gives the forgiveness its reason. At-Tabari reads it as: so that Allah may recompense, in the Hereafter, these idolaters who harm the believers, and His punishment strikes them for the sin they earned in this world and then for their harming the people of faith. Ibn Kathir frames it as a reassurance: if the believers overlook them in this world, Allah will still repay them for their evil deeds in the Hereafter. Al-Muyassar likewise names the idolaters as the ones recompensed, for the sins they earned in this world and for the harm they did to the believers.",
+            "bn": "শেষ অংশে ক্ষমার কারণ বলা হয়েছে। তাবারীর পাঠে এর অর্থ: যাতে আল্লাহ আখিরাতে মুমিনদের কষ্টদাতা এই মুশরিকদের প্রতিদান দেন। দুনিয়ায় যে গুনাহ তারা কামাই করেছে, আর তার উপর ঈমানদারদের যে কষ্ট দিয়েছে, তার জন্য তাঁর শাস্তি তাদের ধরবে। ইবন কাসীর কথাটা বলেন আশ্বাসের সুরে। মুমিনরা দুনিয়ায় তাদের উপেক্ষা করলেও আখিরাতে আল্লাহ তাদের মন্দ আমলের প্রতিদান ঠিকই দেবেন। মুয়াসসারও প্রতিদানের পাত্র হিসেবে মুশরিকদের নাম নেয়। দুনিয়ায় কামানো গুনাহ আর মুমিনদের দেওয়া কষ্ট, দুটোর জন্যই।"
+          },
+          {
+            "en": "As-Sa'di reads qawman more widely. Allah, he says, will repay every people for what they earned, and then he turns to the believers: you, company of believers, He will repay for your faith, your pardon and your patience with an abundant reward. On this reading the clause carries a promise as well as a warning. Those who forgive lose nothing by it, since their forbearance is itself among what they earn. 45:15 then states the rule generally: whoever does good does it for himself, whoever does evil does it against himself, and then all are returned to their Lord.",
+            "bn": "সা'দী কাওমান শব্দটিকে পড়েন আরও বিস্তৃত অর্থে। তাঁর কথায়, আল্লাহ প্রত্যেক সম্প্রদায়কে তাদের কামাইয়ের প্রতিদান দেবেন। তারপর তিনি মুমিনদের দিকে ফেরেন: হে মুমিনগণ, তোমাদের ঈমান, ক্ষমা আর সবরের জন্য তিনি তোমাদের দেবেন বিপুল সওয়াব। এই পাঠে বাক্যটি সতর্কবাণীর পাশাপাশি এক প্রতিশ্রুতিও। যে ক্ষমা করে, সে এতে কিছু হারায় না। তার সহনশীলতাও তো তার কামাইয়েরই অংশ। পরের আয়াত, ৪৫:১৫, নিয়মটা সাধারণভাবে বলে দেয়: যে ভালো কাজ করে, নিজের জন্যই করে। যে মন্দ করে, তার দায় তার নিজের উপর। তারপর সবাইকে ফিরিয়ে নেওয়া হবে তাদের রবের কাছে।"
+          },
+          {
+            "en": "The verb itself is read three ways. Most read li-yajziya, so that He may recompense, with Allah as the subject. Ibn 'Amir, Hamza and al-Kisa'i read li-najziya, so that We may recompense, as al-Baghawi and al-Qurtubi report, and al-Qurtubi explains the We as the plural of majesty. At-Tabari accepts both as readings of the great cities. Al-Baghawi and al-Qurtubi also record a passive reading, li-yujza qawman, from Abu Ja'far, al-Qurtubi adding al-A'raj and Shayba. Al-Kisa'i explained it as meaning that the recompense be given to a people; at-Tabari and Abu 'Amr objected to it on grammatical grounds.",
+            "bn": "ক্রিয়াটির কিরাআত তিনটি। বেশির ভাগ কারী পড়েন লিয়াজযিয়া, যাতে তিনি প্রতিদান দেন, কর্তা আল্লাহ। ইবন আমির, হামযা ও কিসাঈ পড়েন লিনাজযিয়া, যাতে আমি প্রতিদান দিই। বাগাভী ও কুরতুবী এ কথা জানান, আর কুরতুবী বলেন এই 'আমি' মর্যাদা প্রকাশের বহুবচন। তাবারী দুটিকেই বড় বড় শহরের প্রচলিত কিরাআত হিসেবে গ্রহণ করেন। বাগাভী ও কুরতুবী আবূ জা'ফর থেকে একটি কর্মবাচ্য কিরাআতও উল্লেখ করেন, লিয়ুজযা কাওমান। কুরতুবী তাঁর সঙ্গে আ'রাজ ও শাইবার নামও যোগ করেন। কিসাঈ এর অর্থ করেছেন: যাতে এক সম্প্রদায়কে প্রতিদান দেওয়া হয়। তাবারী ও আবূ আমর ব্যাকরণের দিক থেকে এতে আপত্তি করেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four Occasions, None Graded",
+          "bn": "চার উপলক্ষ, মান অনির্ণীত"
+        },
+        "p": [
+          {
+            "en": "The commentators relay several occasions for the verse, and none of them grades a chain. Al-Baghawi gives two set in Makka. From Ibn 'Abbas and Muqatil: a man of Banu Ghifar reviled 'Umar ibn al-Khattab (RA), 'Umar was about to seize him, and the verse came telling him to pardon. From al-Qurazi and as-Suddi: Companions in Makka under severe harm from the idolaters, before fighting was commanded, complained of it to the Prophet ﷺ. Al-Qurtubi has the Makkan account with a man of Quraysh, and quotes Ibn al-'Arabi on it: this is not sound.",
+            "bn": "তাফসীরকারেরা আয়াতের কয়েকটি শানে নুযূল বর্ণনা করেন, কিন্তু কেউই কোনো সনদের মান নির্ণয় করেননি। বাগাভী মক্কার দুটি ঘটনা আনেন। ইবন আব্বাস ও মুকাতিল থেকে: বানূ গিফারের এক লোক মক্কায় উমর ইবনুল খাত্তাব (রাঃ)-কে গালি দেয়। উমর (রাঃ) তাকে পাকড়াও করতে উদ্যত হন, আর তখন আয়াত নেমে তাঁকে মাফ করে দিতে বলে। কুরাযী ও সুদ্দী থেকে: যুদ্ধের আদেশ আসার আগে মক্কার কিছু সাহাবী মুশরিকদের হাতে কঠিন কষ্ট পাচ্ছিলেন, তাঁরা নবী ﷺ-এর কাছে সে কথা জানান। কুরতুবী মক্কার ঘটনাটি আনেন কুরাইশের এক লোকের নামে। সঙ্গে ইবনুল আরাবীর মন্তব্যও দেন: এটি সহীহ নয়।"
+          },
+          {
+            "en": "Al-Qurtubi adds two accounts set in Madina. Al-Wahidi, al-Qushayri and others report from Ibn 'Abbas, through 'Ata', that it concerned 'Umar (RA) and 'Abd Allah ibn Ubayy during the campaign against Banu l-Mustaliq, at a well called al-Muraysi': a quarrel over water, a scornful remark by Ibn Ubayy, and 'Umar taking up his sword. Through Maymun ibn Mihran, also from Ibn 'Abbas, he relays that after 2:245 a Jew of Madina named Finhas mocked it and 'Umar went after him. That account attributes words to the Prophet ﷺ and to Jibril (AS), with no grading.",
+            "bn": "কুরতুবী মদীনার আরও দুটি ঘটনা যোগ করেন। ওয়াহিদী, কুশাইরী ও অন্যরা আতার সূত্রে ইবন আব্বাস থেকে বর্ণনা করেন যে আয়াতটি উমর (রাঃ) ও আবদুল্লাহ ইবন উবাইকে নিয়ে। ঘটনাটি বানূল মুস্তালিকের অভিযানে, মুরাইসী' নামের এক কূপের ধারে। পানি তোলা নিয়ে বিবাদ হয়, ইবন উবাই এক অবজ্ঞাভরা মন্তব্য করে, আর উমর (রাঃ) তরবারি তুলে নেন। মাইমূন ইবন মিহরানের সূত্রে, এটিও ইবন আব্বাস থেকে, তিনি জানান: ২:২৪৫ নাযিল হলে মদীনার ফিনহাস নামের এক ইহুদি তা নিয়ে উপহাস করে, আর উমর (রাঃ) তার খোঁজে বের হন। এ বর্ণনায় নবী ﷺ ও জিবরীল (আঃ)-এর কিছু কথা আছে, তবে তার মান নির্ণীত নয়।"
+          },
+          {
+            "en": "These are the tafsirs' narrations; 'Umar's anger and Ibn Ubayy's insult appear because the accounts carry them, and no judgement on either man is offered here. Ma'arif al-Qur'an, citing al-Qurtubi and Ruh al-Ma'ani, sets the Makkan and the Bani l-Mustaliq accounts side by side. If both chains can be authenticated, it says, the verse may have come down first in Makka and then been applied by the Prophet ﷺ to the later incident, or Jibril (AS) may have brought it again, which it calls repeated revelation. Which occasion is right is not settled here.",
+            "bn": "এগুলো তাফসীরের বর্ণনা। উমর (রাঃ)-এর রাগ আর ইবন উবাইয়ের অপমানজনক কথা এখানে এসেছে কেবল বর্ণনাগুলোতে আছে বলে। এ লেখা তাঁদের কারও ব্যাপারে কোনো রায় দিচ্ছে না। মাআরিফুল কুরআন কুরতুবী ও রূহুল মাআনীর বরাতে মক্কার ঘটনা আর বানূল মুস্তালিকের ঘটনা পাশাপাশি রাখে। সেখানে বলা হয়েছে, দুটি সনদই যদি প্রমাণিত হয়, তবে হতে পারে আয়াতটি প্রথমে মক্কায় নেমেছিল, পরে নবী ﷺ সেটিকে পরের ঘটনায় প্রয়োগ করেছেন। অথবা জিবরীল (আঃ) তা আবার নিয়ে এসেছিলেন, যাকে বলা হয় পুনরাবৃত্ত অবতরণ। কোন উপলক্ষটি সঠিক, এখানে তার মীমাংসা করা হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Abrogated or Still Standing",
+          "bn": "ক্ষমার আদেশ কি আজও বহাল"
+        },
+        "p": [
+          {
+            "en": "Whether the command still binds is the verse's sharpest disagreement. At-Tabari holds it abrogated by Allah's command to fight the idolaters, and gives his ground: the interpreters agree on it. He relays from Ibn 'Abbas that the Prophet ﷺ used to turn away from the idolaters when they harmed and mocked him, until he was commanded to fight them all together. Qatada named 8:57 and 9:36 as the abrogating verses, and in another chain 9:5; ad-Dahhak named Surat Bara'a; Abu Salih named 22:39; Ibn Zayd said fighting them was made obligatory.",
+            "bn": "আদেশটি এখনো বহাল কি না, এ নিয়েই আয়াতের সবচেয়ে তীক্ষ্ণ মতভেদ। তাবারীর মতে মুশরিকদের বিরুদ্ধে যুদ্ধের আদেশ দিয়ে আল্লাহ এটি রহিত করেছেন। তাঁর যুক্তি: তাফসীরকারেরা এ বিষয়ে একমত। তিনি ইবন আব্বাস থেকে বর্ণনা করেন, মুশরিকরা কষ্ট দিলে আর উপহাস করলে নবী ﷺ তাদের এড়িয়ে যেতেন। পরে তাঁকে সবার বিরুদ্ধে একযোগে লড়াইয়ের আদেশ দেওয়া হয়। কাতাদা রহিতকারী হিসেবে ৮:৫৭ ও ৯:৩৬ আয়াতের নাম নেন, আরেক সনদে ৯:৫। দাহহাক বলেন সূরা বারাআর কথা, আবূ সালিহ ২২:৩৯ আয়াতের কথা। ইবন যায়দ বলেন, তাদের বিরুদ্ধে জিহাদ ফরয করা হয়েছে।"
+          },
+          {
+            "en": "Ibn Kathir tells the same history without the word consensus. This was at the start of Islam, he says: the believers were told to bear the harm of the idolaters and the People of the Book so that their hearts might be won, and when they persisted in hostility, fighting was legislated. He relays this from Ibn 'Abbas and Qatada. Al-Baghawi ends the al-Qurazi and as-Suddi account by saying the verse of fighting abrogated it. Al-Qurtubi ties the question to the occasion: on the Makkan account abrogation applies, but if the verse came down in Madina or at Bani l-Mustaliq, it is not abrogated.",
+            "bn": "ইবন কাসীর একই ইতিহাস বলেন, তবে ঐকমত্যের কথা না তুলে। তাঁর কথায়, এটি ইসলামের শুরুর দিকের বিধান। মুশরিক ও আহলে কিতাবের দেওয়া কষ্ট সহ্য করতে মুমিনদের বলা হয়েছিল, যাতে তাদের মন নরম হয়। তারা শত্রুতায় অটল থাকলে যুদ্ধের বিধান এল। তিনি এ কথা ইবন আব্বাস ও কাতাদা থেকে বর্ণনা করেন। বাগাভী কুরাযী ও সুদ্দীর বর্ণনা শেষ করেন এই বলে যে যুদ্ধের আয়াত একে রহিত করেছে। কুরতুবী প্রশ্নটিকে জুড়ে দেন উপলক্ষের সঙ্গে। মক্কার ঘটনা ধরলে রহিত হওয়ার কথা খাটে। আর আয়াত যদি মদীনায় বা বানূল মুস্তালিকের সময় নেমে থাকে, তবে তা রহিত নয়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an records that some scholars confined the rule of forgiving to the time before the verse of jihad. It then says most research scholars hold the verse unconnected to the verse of jihad: it sets down a general social law, that Muslims should not take revenge for every small thing, needed in every age. If Bani l-Mustaliq was the occasion, it adds, the jihad verses came earlier and cannot abrogate it. At-Tabari reports a consensus for abrogation, Ma'arif most researchers against it; both positions stand here side by side.",
+            "bn": "মাআরিফুল কুরআন জানায়, কিছু আলিম ক্ষমার এই বিধানকে জিহাদের আয়াত নাযিলের আগের সময়ে সীমিত রেখেছেন। এরপর বলে, বেশির ভাগ গবেষক আলিমের মতে জিহাদের আয়াতের সঙ্গে এ আয়াতের কোনো সম্পর্ক নেই। এটি এক সাধারণ সামাজিক নীতি দেয়: প্রতিটি ছোটখাটো ব্যাপারে মুসলিমরা প্রতিশোধ নেবে না। আর এ নীতির প্রয়োজন সব যুগে। সেখানে আরও বলা হয়েছে, বানূল মুস্তালিক যদি উপলক্ষ হয়, তবে জিহাদের আয়াতগুলো আগেই নেমেছে, তাই সেগুলো একে রহিত করতে পারে না। তাবারী রহিত হওয়ার পক্ষে ঐকমত্যের কথা বলেন, মাআরিফ বলে বেশির ভাগ গবেষক এর বিপক্ষে। দুটি মতই এখানে পাশাপাশি থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Warrant in Either Reading",
+          "bn": "কোনো মতেই ছাড়পত্র নেই"
+        },
+        "p": [
+          {
+            "en": "Two things need saying plainly. The people this verse describes are, in at-Tabari's and al-Muyassar's reading, the idolaters who harmed the believers in the Prophet's ﷺ time; the verse describes them and the command given about them, and it licenses nothing against any living person or community. Nor does either side of the abrogation question supply a present-day political or military rule; both are reported here as the commentators gave them. No hadith is attached to this verse in the commentaries fetched for it, and nothing in this article is built on the details of the ungraded occasion reports.",
+            "bn": "দুটি কথা সোজাসুজি বলা দরকার। তাবারী ও মুয়াসসারের পাঠে এ আয়াত যাদের কথা বলে, তারা নবী ﷺ-এর যুগের সেই মুশরিক, যারা মুমিনদের কষ্ট দিত। আয়াত তাদের বর্ণনা দেয়, আর তাদের ব্যাপারে দেওয়া আদেশটি জানায়। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। রহিত হওয়ার প্রশ্নে কোনো পক্ষের মত থেকেও বর্তমান সময়ের রাজনৈতিক বা সামরিক কোনো বিধান বের হয় না। দুটি মতই এখানে তাফসীরকারেরা যেভাবে বলেছেন সেভাবে তুলে ধরা হয়েছে। এ আয়াতের জন্য সংগ্রহ করা তাফসীরগুলোতে কোনো হাদীস যুক্ত নেই। আর মান অনির্ণীত শানে নুযূলের খুঁটিনাটির উপর এ লেখার কিছুই দাঁড় করানো হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Handing Over the Account",
+          "bn": "হিসাবটা তাঁর হাতে তুলে দেওয়া"
+        },
+        "p": [
+          {
+            "en": "The verse asks for something hard and does not pretend otherwise. Ibn Kathir's yahmilu is the language of carrying a weight, and as-Sa'di joins the forgiveness to sabr. Most harm a reader meets is smaller than a sword drawn at a well: a cutting word, an unfair remark, a slight repeated.The verse offers another way of measuring it: the one who wronged me will be recompensed for what he earned, and on as-Sa'di's reading so will my patience. The question left is how much of my anger is about the wrong, and how much about wanting to be its judge.",
+            "bn": "আয়াত কঠিন কিছু চাইছে, আর তা লুকায়ও না। ইবন কাসীরের ইয়াহমিলু শব্দে আছে বোঝা বয়ে নেওয়ার ভাব, আর সা'দী ক্ষমার সঙ্গে জুড়ে দেন সবরকে। আমাদের জীবনে যে কষ্ট আসে, তার বেশির ভাগই কূপের ধারে তোলা তরবারির চেয়ে অনেক ছোট। একটা খোঁচা দেওয়া কথা, একটা অন্যায় মন্তব্য, বারবার করা একই অবজ্ঞা। আয়াত মাপার আরেকটা উপায় দেখায়। যে আমার উপর অন্যায় করেছে, সে তার কামাইয়ের প্রতিদান পাবে। আর সা'দীর পাঠ অনুযায়ী আমার সবরও তার প্রতিদান পাবে। তাহলে নিজেকে জিজ্ঞেস করার থাকে: আমার রাগের কতটা অন্যায়টা নিয়ে, আর কতটা নিজেই তার বিচারক হতে চাওয়া নিয়ে?"
+          }
+        ]
+      }
+    ]
+  },
   "45:17": {
     "sections": [
       {
