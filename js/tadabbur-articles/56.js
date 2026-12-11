@@ -319,6 +319,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "56:5": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Ground, the Mountains",
+          "bn": "মাটির পরে পাহাড়"
+        },
+        "p": [
+          {
+            "en": "Wa-bussati l-jibalu bassa: and the mountains are crumbled, a crumbling. Three Arabic words follow the shaking of the earth in 56:4 and lead straight into 56:6, where the mountains become dust scattered on the air. Al-Muyassar reads the three verses as one sentence: the earth is moved violently, the mountains are crumbled into fine fragments, and they turn into dust flying in the air, blown about by the wind. The verb bussat is passive, so the verse tells what happens to the mountains without naming the one who does it.",
+            "bn": "ওয়া বুসসাতিল জিবালু বাসসা: আর পাহাড়গুলো চূর্ণ করা হবে, পুরোপুরি চূর্ণ। ৫৬:৪ আয়াতে পৃথিবী কেঁপে ওঠার পরেই এই তিনটি আরবি শব্দ আসে, আর সোজা নিয়ে যায় ৫৬:৬ আয়াতে, যেখানে পাহাড় হয়ে যায় বাতাসে ছড়ানো ধুলো। মুয়াসসার তিনটি আয়াতকে একটানা এক বাক্য হিসেবে পড়ে: পৃথিবীকে প্রচণ্ডভাবে নাড়ানো হবে, পাহাড়গুলোকে মিহি টুকরো করে গুঁড়ো করা হবে, তারপর সেগুলো বাতাসে উড়ে বেড়ানো ধুলো হয়ে যাবে, যা হাওয়ায় উড়িয়ে নেয়। বুসসাত ক্রিয়াটি কর্মবাচ্যে। তাই আয়াত বলে পাহাড়ের কী হবে, কিন্তু কে তা করবেন সে নাম মুখে আনে না।"
+          },
+          {
+            "en": "What is new in this verse is one root, b-s-s, and the commentators do not agree on which of its senses is meant. Most say crumbled. Some say moistened, as flour is wetted. Others say broken, uprooted, spread out, or driven along like camels. Al-Qurtubi, after laying these out, ends with a short verdict: the meaning is close. This article follows that verdict. It sets the readings side by side as shades of one scene, names who said each, and settles none of them.",
+            "bn": "এ আয়াতে নতুন যা আছে, তা একটি ধাতু: ব-স-স। কোন অর্থটি এখানে উদ্দেশ্য, তা নিয়ে তাফসীরকারেরা একমত নন। বেশিরভাগ বলেন, গুঁড়ো করা হবে। কেউ বলেন, আটা যেমন ভেজানো হয় তেমন ভিজিয়ে দেওয়া হবে। আবার কেউ বলেন ভেঙে ফেলা, শিকড়সহ উপড়ে ফেলা, ছড়িয়ে দেওয়া, কিংবা উটের পালের মতো হাঁকিয়ে নেওয়া। এসব মত সাজিয়ে কুরতুবী ছোট্ট একটি রায় দিয়ে শেষ করেন: অর্থগুলো কাছাকাছি। এ লেখা সেই রায় মেনেই চলবে। মতগুলো পাশাপাশি রাখা হবে একই দৃশ্যের নানা রং হিসেবে, কে কী বলেছেন তা জানানো হবে, কিন্তু কোনোটির পক্ষে রায় দেওয়া হবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Crumbled Into Small Pieces",
+          "bn": "টুকরো টুকরো হয়ে গুঁড়ো"
+        },
+        "p": [
+          {
+            "en": "At-Tabari gathers the first reading with its chains. Through 'Ali ibn Abi Talha, Ibn 'Abbas said futtitat fatta: crumbled, a crumbling. Mujahid said crumbled in two chains, one through Ibn Abi Najih and one through Jarir from Mansur. 'Ikrima said the same in nearly the same words, and so did Isma'il as-Suddi together with Abu Salih, in a single chain. At-Tabari then says that the people of interpretation spoke along the lines of what he himself had said.",
+            "bn": "প্রথম মতটি তাবারী তার সনদগুলোসহ একত্র করেন। আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) বলেছেন, ফুত্তিতাত ফাত্তা: গুঁড়ো করা হলো, পুরোপুরি গুঁড়ো। মুজাহিদের কাছ থেকে দুটি সনদে একই কথা এসেছে: একটি ইবন আবী নাজীহের সূত্রে, অন্যটি জারীরের মাধ্যমে মানসূরের সূত্রে। ইকরিমাও প্রায় একই শব্দে তা বলেছেন। ইসমাঈল সুদ্দী আর আবু সালিহ থেকেও এক সনদে একই কথা এসেছে। এরপর তাবারী জানান, তিনি নিজে যা বলেছেন, তাফসীরের আলেমরাও সেভাবেই বলেছেন।"
+          },
+          {
+            "en": "Ibn Kathir names Ibn 'Abbas, Mujahid, 'Ikrima and Qatada for this reading and adds 'and others'; his abridged English renders it 'relentlessly pulverized'. As-Sa'di gives a single word: futtitat, crumbled. Al-Qurtubi opens his entry the same way and gives the gloss to Ibn 'Abbas. Al-Baghawi opens with crumbling as well, in his own words, though he joins to it a second image that the next section takes up. Of all the readings, this one has the widest support.",
+            "bn": "ইবন কাসীর এই মতের জন্য ইবন আব্বাস (রাঃ), মুজাহিদ, ইকরিমা ও কাতাদার নাম নেন, সঙ্গে যোগ করেন: আরও অনেকে। তাঁর সংক্ষিপ্ত ইংরেজি সংস্করণে এর অনুবাদ দাঁড়িয়েছে 'নির্মমভাবে পিষে ফেলা'। সা'দী একটি শব্দই বলেন: ফুত্তিতাত, গুঁড়ো করা হলো। কুরতুবীও তাঁর আলোচনা এভাবেই শুরু করেন এবং ব্যাখ্যাটি ইবন আব্বাস (রাঃ)-এর নামে দেন। বাগাভীও নিজের ভাষায় শুরু করেন গুঁড়ো হওয়ার কথা দিয়ে। তবে তিনি তার সঙ্গে আরেকটি ছবি জুড়ে দেন, যা পরের অংশে আসছে। সব মতের মধ্যে এটির পক্ষেই সমর্থন সবচেয়ে বেশি।"
+          },
+          {
+            "en": "The plainest reading is also the starkest. The mountains, the heaviest and most lasting things a listener in Makkah could see around him, are broken into pieces small enough for the wind to lift. Those who hold this reading say nothing about how long it takes or by what means it happens. They keep to the result, and the next verse names that result as scattered dust. The verse leaves the mountains' undoing in the hand of the One whose name it does not need to say.",
+            "bn": "সবচেয়ে সরল মতটিই সবচেয়ে কঠিন ছবি আঁকে। মক্কার একজন শ্রোতা চারপাশে যা দেখত, তার মধ্যে সবচেয়ে ভারী আর সবচেয়ে টেকসই ছিল পাহাড়। সেই পাহাড় ভেঙে এমন ছোট ছোট কণা হবে, যা বাতাস উড়িয়ে নিতে পারে। এ মত যাঁরা দেন, তাঁরা বলেন না কতক্ষণ লাগবে বা কীভাবে ঘটবে। তাঁরা শুধু পরিণতির কথা বলেন, আর পরের আয়াত সেই পরিণতির নাম দেয় ছড়ানো ধুলো। পাহাড় ভেঙে পড়ার কাজটা আয়াত রেখে দেয় তাঁর হাতে, যাঁর নাম বলার প্রয়োজনই পড়ে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Flour Wetted for the Road",
+          "bn": "পথের জন্য ভেজানো ছাতু"
+        },
+        "p": [
+          {
+            "en": "A second reading takes bass from the kitchen. At-Tabari explains the verb in his own voice: the mountains were crumbled and became like mabsus flour, and mabsus means moistened. He then defines the word the Arabs used for such food: basisa is flour or sawiq, a meal of roasted grain, moistened and taken as provision for the road. Al-Qurtubi gives the same word a little more detail: sawiq or flour wetted with ghee or oil, eaten without being cooked, and sometimes carried as provision.",
+            "bn": "দ্বিতীয় মতটি বাস শব্দটা নিয়ে আসে রান্নাঘর থেকে। তাবারী নিজের ভাষায় ক্রিয়াটির ব্যাখ্যা দেন: পাহাড়গুলো গুঁড়ো হয়ে মাবসূস আটার মতো হয়ে গেল, আর মাবসূস মানে ভেজানো। তারপর তিনি আরবদের একটি খাবারের নাম বুঝিয়ে দেন। বাসীসা হলো আটা বা ছাতু, অর্থাৎ ভাজা শস্যের গুঁড়ো, যা ভিজিয়ে পথের সম্বল হিসেবে সঙ্গে নেওয়া হয়। কুরতুবী একই শব্দের আরেকটু বিবরণ দেন: ঘি বা তেলে ভেজানো ছাতু কিংবা আটা, যা রান্না না করেই খাওয়া হয়, কখনো সফরের সম্বলও হয়।"
+          },
+          {
+            "en": "Mujahid stands behind this image. In two of at-Tabari's chains, both through Sufyan from Mansur, he says of the verse: as sawiq is moistened. Al-Qurtubi relays him as 'as flour is moistened', and al-Baghawi, in his own gloss, gives the fuller line: crumbled, so that they became like mabsus flour, which is the moistened kind. The same Mujahid is also reported saying simply crumbled, so in his reports the two images sit side by side.",
+            "bn": "এই ছবির পেছনে আছেন মুজাহিদ। তাবারীর দুটি সনদে, দুটোই সুফিয়ানের মাধ্যমে মানসূরের সূত্রে, তিনি আয়াত সম্পর্কে বলেন: যেমন ছাতু ভেজানো হয়। কুরতুবী তাঁর কথা আনেন এভাবে: যেমন আটা ভেজানো হয়। বাগাভী নিজের ব্যাখ্যায় পূর্ণ বাক্যটি দেন: গুঁড়ো করা হলো, ফলে তা মাবসূস আটার মতো হয়ে গেল, অর্থাৎ ভেজানো আটা। আবার এই মুজাহিদ থেকেই শুধু 'গুঁড়ো করা হলো' কথাটিও বর্ণিত আছে। তাই তাঁর বর্ণনায় দুটি ছবি পাশাপাশিই থাকে।"
+          },
+          {
+            "en": "Al-Qurtubi explains what the comparison adds. The meaning, he says, is that the mountains were mixed and became like flour wetted with a little water: they turn to earth, and their parts mingle with each other. At-Tabari sets the image beside 73:14, where the mountains become a heap of loose sand. On this reading the rock is not merely shattered into separate stones; it loses its shape and runs together, as dry flour does once water reaches it.",
+            "bn": "উপমাটি কী যোগ করে, কুরতুবী তা বুঝিয়ে বলেন। তাঁর ভাষায় অর্থ হলো, পাহাড়গুলোকে মিশিয়ে দেওয়া হলো, আর তা অল্প পানিতে ভেজানো আটার মতো হয়ে গেল। অর্থাৎ পাহাড় মাটি হয়ে যাবে, আর তার এক অংশ আরেক অংশের সঙ্গে মিশে যাবে। তাবারী এ ছবির পাশে রাখেন ৭৩:১৪ আয়াত, যেখানে পাহাড় হয়ে যায় ঝুরঝুরে বালুর স্তূপ। এ মতে পাথর শুধু আলাদা আলাদা টুকরো হয়ে ভাঙে না। শুকনো আটায় পানি পড়লে যেমন হয়, তেমনি তার আকার হারিয়ে যায়, সব একসঙ্গে মিশে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Hungry Thief's Rajaz",
+          "bn": "ক্ষুধার্ত এক চোরের ছড়া"
+        },
+        "p": [
+          {
+            "en": "Both at-Tabari and al-Qurtubi support this sense with a couplet of rajaz verse. A thief from Ghatafan, as the story goes, wanted to bake bread but feared he would be hurried away before it was done, so he ate the dough unbaked. His first line runs: la takhbiza khubzan wa bussa bassa, 'do not bake bread, you two; just wet the flour and eat' (our translation). At-Tabari introduces the story with 'it was mentioned'; al-Qurtubi names Abu 'Ubayda as the one who reported it.",
+            "bn": "তাবারী ও কুরতুবী দুজনেই এ অর্থের পক্ষে রাজায ছন্দের দুই চরণের একটি ছড়া আনেন। গল্পটা এরকম: গাতফান গোত্রের এক চোর রুটি সেঁকতে চেয়েছিল। কিন্তু ভয় পেল, রুটি হওয়ার আগেই তাকে তাড়াহুড়ো করে সরে পড়তে হবে। তাই সে কাঁচা খামিরই খেয়ে ফেলল। তার প্রথম চরণ: লা তাখবিযা খুবযান ওয়া বুসসা বাসসা, 'তোমরা দুজন রুটি সেঁকো না, শুধু আটা ভিজিয়ে খেয়ে নাও' (আমাদের অনুবাদ)। তাবারী গল্পটা শুরু করেন 'উল্লেখ করা হয়েছে' বলে, আর কুরতুবী জানান, এটি বর্ণনা করেছেন আবু উবায়দা।"
+          },
+          {
+            "en": "The two commentators agree on the first line and differ on the second. In al-Qurtubi it reads wa la tutila bi-munakhin habsa, 'and do not stay long at a resting place' (our translation), which suits a man in a hurry. At-Tabari's second line has other wording. The printed edition of at-Tabari carries a long footnote on the poem and on what lexicographers said about the verse; that note belongs to the edition's editor, not to at-Tabari, and nothing from it is used here.",
+            "bn": "প্রথম চরণে দুই তাফসীরকার একমত, দ্বিতীয় চরণে আলাদা। কুরতুবীতে তা এরকম: ওয়া লা তুতীলা বিমুনাখিন হাবসা, 'আর কোনো বিশ্রামের জায়গায় বেশিক্ষণ থেমো না' (আমাদের অনুবাদ)। তাড়াহুড়োয় থাকা মানুষের মুখে কথাটা মানিয়ে যায়। তাবারীর দ্বিতীয় চরণের শব্দ ভিন্ন। তাবারীর ছাপা সংস্করণে ছড়াটি নিয়ে এবং আয়াত সম্পর্কে অভিধানবিদদের মত নিয়ে লম্বা একটি টীকা আছে। সেটি সম্পাদকের লেখা, তাবারীর নয়, তাই এখানে তা থেকে কিছুই নেওয়া হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Broken, Uprooted, Poured Out",
+          "bn": "ভাঙা, উপড়ানো, ঢেলে দেওয়া বালু"
+        },
+        "p": [
+          {
+            "en": "Other early voices describe the end state rather than the texture. Al-Baghawi reports that Sa'id ibn al-Musayyab and as-Suddi said kusirat kasra: broken, a breaking. Al-Hasan, in both al-Baghawi and al-Qurtubi, said the mountains are torn up from their roots and go, and both commentators point to 20:105 as its counterpart, where the mountains are blasted away. 'Atiyya, in al-Qurtubi, said they are spread out flat like sand and earth.",
+            "bn": "আগেকার আরও কয়েকজন পাহাড়ের গড়নের চেয়ে তার শেষ দশার কথা বলেন। বাগাভী জানান, সাঈদ ইবনুল মুসাইয়িব ও সুদ্দী বলেছেন, কুসিরাত কাসরা: ভেঙে ফেলা হলো, পুরোপুরি ভাঙা। হাসান বলেছেন, পাহাড়গুলোকে শিকড়সহ উপড়ে ফেলা হবে, তারপর সেগুলো চলে যাবে। তাঁর এ কথা বাগাভী ও কুরতুবী দুজনেই এনেছেন, আর দুজনেই এর জোড়া হিসেবে দেখিয়েছেন ২০:১০৫ আয়াত, যেখানে পাহাড়কে উড়িয়ে ছড়িয়ে দেওয়ার কথা আছে। কুরতুবীর বর্ণনায় আতিয়্যা বলেছেন, পাহাড়গুলোকে বালু আর মাটির মতো সমান করে বিছিয়ে দেওয়া হবে।"
+          },
+          {
+            "en": "Ibn Zayd took his answer from the Qur'an itself. In at-Tabari's chain and in Ibn Kathir, he says they became kathiban mahila, the heap of poured sand of 73:14, 'as Allah said'. Al-Baghawi gives a close reading from Ibn Kaysan: they were made a heap of loose sand after they had been lofty and tall. That last clause sets the contrast squarely. On one side stand height and bulk; on the other, a mound that slides at a touch.",
+            "bn": "ইবন যায়দ উত্তর নিয়েছেন কুরআন থেকেই। তাবারীর সনদে এবং ইবন কাসীরে তিনি বলেন, পাহাড়গুলো হয়ে গেল কাসীবান মাহীলা, ৭৩:১৪ আয়াতে বর্ণিত ঝরে পড়া বালুর স্তূপ, 'যেমন আল্লাহ বলেছেন'। বাগাভী এর কাছাকাছি একটি মত আনেন ইবন কায়সান থেকে: সুউচ্চ আর দীর্ঘ থাকার পর সেগুলোকে বানানো হলো ঝুরঝুরে বালুর স্তূপ। শেষ কথাটুকু বৈপরীত্যটা স্পষ্ট করে দেয়। একদিকে উচ্চতা আর বিশালতা, অন্যদিকে এমন এক ঢিবি, যা ছুঁলেই ধসে পড়ে।"
+          },
+          {
+            "en": "Al-Qurtubi adds three more short glosses near the end of his entry. Mujahid: they flowed, a flowing, as a torrent flows. 'Ikrima: they were demolished, a demolishing. Al-Hasan: they were cut, a cutting. Each speaker uses the pattern of the verse itself, a passive verb followed by its own verbal noun, so each reads as a paraphrase of bussat bassa rather than an addition to it. Taken together, they show the same mountains at different moments of their undoing.",
+            "bn": "আলোচনার শেষ দিকে কুরতুবী আরও তিনটি ছোট ব্যাখ্যা যোগ করেন। মুজাহিদ: সেগুলো স্রোতের মতো বয়ে গেল। ইকরিমা: সেগুলো ধসিয়ে দেওয়া হলো। হাসান: সেগুলো কেটে টুকরো টুকরো করা হলো। প্রত্যেকে আয়াতের নিজস্ব গড়নটাই ব্যবহার করেছেন: কর্মবাচ্যের ক্রিয়া, তারপর একই ধাতুর ক্রিয়াবিশেষ্য। তাই প্রতিটি কথা বুসসাত বাসসার নতুন সংযোজন নয়, বরং তারই ব্যাখ্যামূলক পুনর্কথন। সব মিলিয়ে দেখলে মনে হয়, একই পাহাড়ের ধ্বংসের ভিন্ন ভিন্ন মুহূর্ত দেখা যাচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bass, the Herder's Call",
+          "bn": "বাস বাস: উট হাঁকানোর ডাক"
+        },
+        "p": [
+          {
+            "en": "A different line of reading takes bass as movement, not texture. Al-Qurtubi introduces it with 'it is said': al-bass is driving, so the mountains were driven along. He supports it from two language scholars. Abu Zayd said al-bass is driving, as in bassastu l-ibil, I drove the camels. Abu 'Ubayd said that bassastu and absastu are two dialect forms of one verb, used when you urge camels on and call out to them: bass, bass.",
+            "bn": "আরেক ধারার পাঠে বাস মানে গড়ন নয়, চলা। কুরতুবী এ মত আনেন 'বলা হয়' কথাটি দিয়ে: আল-বাস মানে হাঁকিয়ে নেওয়া, অর্থাৎ পাহাড়গুলোকে হাঁকিয়ে নেওয়া হলো। এর পক্ষে তিনি দুজন ভাষাবিদের কথা আনেন। আবু যায়দ বলেছেন, আল-বাস মানে হাঁকানো, যেমন বলা হয় বাসাসতুল ইবিল, আমি উটগুলো হাঁকিয়ে নিলাম। আবু উবায়দ বলেছেন, বাসাসতু আর আবসাসতু একই ক্রিয়ার দুটি আঞ্চলিক রূপ। উটকে তাড়া দিয়ে যখন ডাকা হয় 'বাস, বাস', তখন এ শব্দ বলা হয়।"
+          },
+          {
+            "en": "Two early names hold this sense for the verse. Al-Baghawi reports al-Kalbi: they were set moving over the face of the earth. Al-Qurtubi reports Muhammad ibn Ka'b: suyyirat sayra, they were made to travel. On this reading the mountains are not yet dust. They are loosened and driven, like a herd, before they come apart. The verse then moves from the shaken ground of 56:4 to mountains on the move, and the dust of 56:6 is where their journey ends.",
+            "bn": "আয়াতের ব্যাখ্যায় এ অর্থ ধরে রেখেছেন আগেকার দুজন। বাগাভী কালবীর কথা আনেন: পাহাড়গুলোকে পৃথিবীর বুকের উপর দিয়ে চালিয়ে নেওয়া হলো। কুরতুবী আনেন মুহাম্মাদ ইবন কা'বের কথা: সুয়্যিরাত সায়রা, সেগুলোকে চলতে বাধ্য করা হলো। এ পাঠে পাহাড় তখনো ধুলো হয়নি। ভেঙে পড়ার আগে পালের মতো সেগুলোকে আলগা করে হাঁকিয়ে নেওয়া হয়। তখন আয়াতের ছবি এগোয় ৫৬:৪ আয়াতের কেঁপে ওঠা মাটি থেকে চলমান পাহাড়ের দিকে, আর ৫৬:৬ আয়াতের ধুলোয় এসে সেই যাত্রা শেষ হয়।"
+          },
+          {
+            "en": "Al-Qurtubi closes the point with an Arab saying: ju'a bihi min hassika wa bassika, it was brought from your hass and your bass. Abu Zayd, he says, transmitted both words with an i-vowel, and he explains them: from wherever you could perceive it, and from wherever your travel could reach it. The phrase keeps the root tied to going and reaching, which is the sense this group of readers hears in the verse.",
+            "bn": "কুরতুবী এ প্রসঙ্গ শেষ করেন আরবদের একটি প্রবাদ দিয়ে: জী'আ বিহী মিন হাসসিকা ওয়া বাসসিকা, অর্থাৎ তোমার হাসস আর বাসস থেকে তা আনা হলো। তিনি জানান, আবু যায়দ শব্দ দুটি ই-কার দিয়ে বর্ণনা করেছেন। আর ব্যাখ্যাও দেন: যেখান থেকে তুমি তা টের পেয়েছ, আর যেখান পর্যন্ত তোমার পথচলা পৌঁছেছে। প্রবাদটি ধাতুটিকে যাওয়া আর পৌঁছানোর অর্থের সঙ্গেই বেঁধে রাখে। এ দলের পাঠকেরা আয়াতে ঠিক এই অর্থটিই শোনেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word Heard Leaving Madinah",
+          "bn": "মদিনা ছেড়ে যাওয়ার হাদীসে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi also brings two hadiths, and only as witnesses for this driving sense of the word, not as an explanation of the verse. He quotes them without naming a collection. The first, about people leaving Madinah for Yemen, Syria and Iraq, could be checked: Muslim records it in his Sahih from Sufyan ibn Abi Zuhayr, in wording a little different from al-Qurtubi's. None of the commentaries fetched for this verse attaches a sound hadith to the verse itself.",
+            "bn": "কুরতুবী দুটি হাদীসও আনেন, তবে কেবল শব্দটির এই হাঁকানো অর্থের সাক্ষী হিসেবে, আয়াতের ব্যাখ্যা হিসেবে নয়। কোন গ্রন্থ থেকে নিয়েছেন, তা তিনি বলেন না। প্রথমটি মদিনা ছেড়ে ইয়েমেন, শাম ও ইরাকে চলে যাওয়া মানুষদের নিয়ে, আর সেটি যাচাই করা গেছে। ইমাম মুসলিম তাঁর সহীহ গ্রন্থে সুফিয়ান ইবন আবী যুহাইর (রাঃ) থেকে এটি বর্ণনা করেছেন, তবে শব্দ কুরতুবীর শব্দ থেকে কিছুটা আলাদা। এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই আয়াতটির সঙ্গে সরাসরি কোনো সহীহ হাদীস যুক্ত করেনি।"
+          },
+          {
+            "en": "In Muslim (1388a), Sufyan reported Allah's Messenger ﷺ as saying: \"Syria will be conquered and some people will go out of Medina along with their families driving their camels. and Medina is better for them if they were to know it. Then Yemen will be conquered and some people will go out of Medina along with their families driving their camels, and Medina is better for them if they were to know it. Then Iraq will be conquered and some people will go out of it along with their families driving their camels, and Medina is better for them if they were to know it.\"",
+            "bn": "সহীহ মুসলিমে (১৩৮৮ক) সুফিয়ান (রাঃ) বর্ণনা করেন, আল্লাহর রাসূল ﷺ বলেছেন: \"শাম বিজিত হবে, তখন মদিনা থেকে একদল লোক পরিবার নিয়ে বাহন হাঁকিয়ে বেরিয়ে যাবে, অথচ তারা যদি জানত, মদিনাই তাদের জন্য উত্তম। তারপর ইয়েমেন বিজিত হবে, তখন মদিনা থেকে একদল লোক পরিবার নিয়ে বাহন হাঁকিয়ে বেরিয়ে যাবে, অথচ তারা যদি জানত, মদিনাই তাদের জন্য উত্তম। তারপর ইরাক বিজিত হবে, তখন মদিনা থেকে একদল লোক পরিবার নিয়ে বাহন হাঁকিয়ে বেরিয়ে যাবে, অথচ তারা যদি জানত, মদিনাই তাদের জন্য উত্তম।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The Arabic verb there is yabussun, which the English renders 'driving their camels', the very sense al-Qurtubi wanted from it. Al-Bukhari records the same report from Sufyan (1875), where the Arabic has the other form, yubissun, matching Abu 'Ubayd's remark that the verb has two dialect forms; its English translation does not keep the camel image. Al-Qurtubi's second hadith, about the people of Yemen and their families, is given without a source and could not be confirmed, so it is only mentioned here.",
+            "bn": "সেখানে আরবি ক্রিয়াটি ইয়াবুসসূন, ইংরেজি অনুবাদে যার অর্থ করা হয়েছে উট হাঁকিয়ে নেওয়া। কুরতুবী শব্দটি থেকে ঠিক এই অর্থটাই চেয়েছিলেন। ইমাম বুখারীও সুফিয়ান (রাঃ) থেকে একই হাদীস বর্ণনা করেছেন (১৮৭৫)। সেখানে আরবিতে ক্রিয়াটির অন্য রূপ, ইউবিসসূন। এটি আবু উবায়দের সেই কথার সঙ্গে মেলে যে ক্রিয়াটির দুটি আঞ্চলিক রূপ আছে। তবে সে বর্ণনার ইংরেজি অনুবাদে উটের ছবিটা নেই। কুরতুবীর দ্বিতীয় হাদীসটি ইয়েমেনবাসী ও তাদের পরিবার নিয়ে। তিনি কোনো সূত্র দেননি, আর তা যাচাইও করা যায়নি, তাই এখানে শুধু উল্লেখ করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Close in Meaning, One Scene",
+          "bn": "কাছাকাছি অর্থ, একটিই দৃশ্য"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi's verdict, al-ma'na mutaqarib, the meaning is close, is the right frame for all of this. Crumbled, wetted, broken, uprooted, spread, poured, driven: each speaker caught one moment of the same undoing. Ibn Kathir, after the next verse, gathers it under a wider heading: this passage is like other verses that tell of mountains moved from their places, demolished and blown from their bases, until they are like carded wool. 56:6 then gives the end of the scene in its own words.",
+            "bn": "কুরতুবীর রায়, আল-মা'না মুতাকারিব, অর্থাৎ অর্থগুলো কাছাকাছি, এ পুরো আলোচনার জন্য সঠিক কাঠামো। গুঁড়ো করা, ভেজানো, ভাঙা, উপড়ানো, বিছানো, ঢালা, হাঁকানো: প্রত্যেক বক্তা একই ধ্বংসের একেকটি মুহূর্ত ধরেছেন। ইবন কাসীর পরের আয়াতের আলোচনায় সবটাকে আরও বড় এক শিরোনামে আনেন। তাঁর মতে এ অংশ সেসব আয়াতের মতো, যেগুলো বলে পাহাড়কে জায়গা থেকে সরানো হবে, ধসিয়ে দেওয়া হবে, ভিত থেকে উড়িয়ে দেওয়া হবে, শেষে তা হবে ধুনা পশমের মতো। তারপর ৫৬:৬ আয়াত নিজের ভাষায় দৃশ্যটির শেষটুকু বলে দেয়।"
+          },
+          {
+            "en": "The verse speaks of mountains, and of a Day already named as certain in 56:1. It gives the listener no command, yet the picture does its work. The things people call immovable are named among the first to go, and they go at their Lord's command, with no resistance described. Whatever a person leans on as permanent, a position, a plan or a strength, is held in place for a time. What remains after that is what was done for Allah, and the verses that follow begin to sort people into three kinds.",
+            "bn": "আয়াত কথা বলে পাহাড় নিয়ে, আর সেই দিন নিয়ে, যাকে ৫৬:১ আয়াত আগেই নিশ্চিত বলে ঘোষণা করেছে। শ্রোতাকে এখানে কোনো হুকুম দেওয়া হয়নি, তবু ছবিটা নিজের কাজ করে যায়। যেসব জিনিসকে মানুষ অনড় বলে, সেগুলোই আগে বিদায় নেয়, আর বিদায় নেয় তাদের রবের হুকুমে, কোনো বাধা দেওয়ার কথা আয়াতে নেই। মানুষ যার উপর চিরস্থায়ী ভেবে ভর দেয়, পদ হোক, পরিকল্পনা হোক বা শক্তি, তা কিছুদিনের জন্যই জায়গায় আছে। তারপর থাকে কেবল আল্লাহর জন্য করা আমল। আর পরের আয়াতগুলো মানুষকে তিনটি দলে ভাগ করতে শুরু করে।"
+          }
+        ]
+      }
+    ]
+  },
   "56:8": {
     "sections": [
       {

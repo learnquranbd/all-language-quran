@@ -55405,6 +55405,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "A warning left unheeded does not fade; it keeps its appointed hour. Turn back before your morning comes, and remember that what ends in this world may continue beyond it.",
     "lessonBn": "অগ্রাহ্য করা সতর্কবাণী মুছে যায় না, তার নির্ধারিত সময় সে ঠিকই রক্ষা করে। আপনার ভোর আসার আগেই ফিরে আসুন, আর মনে রাখুন, দুনিয়ায় যা শেষ হয় তা এর পরেও চলতে পারে।"
+  },
+  "56:5": {
+    "reflectionEn": "Three Arabic words, and the mountains are gone. Bussat: crumbled to fine bits, wetted like flour, or driven along like a herd, and all of it close in meaning. The things people point to when they want to say something will never move are the very things this verse breaks, right after the earth is shaken. In the next verse they are dust scattered on the air. The scene is not there to frighten for its own sake. It loosens my grip on whatever I treat as permanent: a position, a plan, a name, a stretch of good health. If the mountains stand only until their Lord says otherwise, what in my life is firmer? And what am I building that will still stand when they do not?",
+    "reflectionBn": "তিনটি আরবি শব্দ, আর পাহাড়গুলো নেই হয়ে গেল। বুসসাত: কারও মতে কণা কণা করে গুঁড়ো করা, কারও মতে আটার মতো ভিজিয়ে দেওয়া, কারও মতে পালের মতো হাঁকিয়ে নেওয়া। সব অর্থই কাছাকাছি। কোনো কিছু কখনো নড়বে না বোঝাতে মানুষ যার দিকে আঙুল তোলে, পৃথিবী কেঁপে ওঠার ঠিক পরেই এ আয়াত সেটাকেই ভেঙে দেয়। পরের আয়াতে সেগুলো বাতাসে ছড়ানো ধুলো। ছবিটা শুধু ভয় দেখানোর জন্য নয়। যা কিছুকে আমি চিরস্থায়ী ভাবি, তার উপর থেকে মুঠোটা আলগা করে দেয়: পদ, পরিকল্পনা, নাম, কিংবা ভালো স্বাস্থ্যের কয়েকটা বছর। পাহাড় যদি দাঁড়িয়ে থাকে কেবল ততদিন, যতদিন তার রব অন্য হুকুম না দেন, তবে আমার জীবনের কোন জিনিসটা তার চেয়ে মজবুত? আর আমি এমন কী গড়ছি, যা পাহাড় না থাকলেও টিকে থাকবে?",
+    "pointsEn": [
+      "What do I lean on as though it could never move, and how would I live if I truly saw it as held in place only for a while?",
+      "When I call something as solid as a mountain, do I remember that the Qur'an names mountains among the things that will crumble?",
+      "Which of my plans quietly assumes the world will stay as it is, and does any part of it prepare for the Day this verse describes?",
+      "What good deed have I been putting off because I assumed there would always be time?",
+      "Is there one thing I could do today that would still count when everything around it has turned to dust?"
+    ],
+    "pointsBn": [
+      "কোন জিনিসের উপর আমি এমনভাবে ভর দিই, যেন তা কখনো নড়বে না? যদি সত্যিই বুঝতাম যে তা কিছুদিনের জন্যই জায়গায় আটকে আছে, তবে আমি কীভাবে জীবন কাটাতাম?",
+      "কোনো কিছুকে যখন পাহাড়ের মতো অটল বলি, তখন কি মনে থাকে যে কুরআন পাহাড়কেই চূর্ণ হয়ে যাওয়ার তালিকায় রেখেছে?",
+      "আমার কোন পরিকল্পনা চুপচাপ ধরে নিয়েছে যে দুনিয়া যেমন আছে তেমনই থাকবে? তার কোনো অংশ কি এ আয়াতের বর্ণিত দিনের জন্য প্রস্তুতি?",
+      "সময় তো সবসময় থাকবে, এই ভেবে কোন নেক আমলটা আমি পিছিয়ে চলেছি?",
+      "আজ কি এমন একটা কাজ করতে পারি, চারপাশের সবকিছু ধুলো হয়ে গেলেও যার মূল্য থেকে যাবে?"
+    ],
+    "lessonEn": "Even the mountains will be crumbled by their Lord's command, so do not rest your heart on what cannot last; build on deeds that will outlive them.",
+    "lessonBn": "রবের হুকুমে পাহাড়ও একদিন চূর্ণ হয়ে যাবে। তাই যা টিকবে না তার উপর মন বেঁধে রাখবেন না, পাহাড়ের পরেও যে আমল টিকে থাকবে তার উপর গড়ুন।"
   }
 };
 
