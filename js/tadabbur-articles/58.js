@@ -319,6 +319,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "58:6": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Day Tied to a Warning",
+          "bn": "সতর্কবাণীর সঙ্গে বাঁধা দিন"
+        },
+        "p": [
+          {
+            "en": "The verse opens on a single word of time, yawma, on the Day, and that word leans on the verse before it. Verse 58:5 says that those who oppose Allah and His Messenger are abased as those before them were abased, that clear verses have been sent down, and that for the disbelievers is a humiliating punishment. Ibn Kathir, in the abridged English, reads the abasement as being humiliated, cursed and disgraced, just as happened to their like before them.",
+            "bn": "আয়াতটি শুরু হয়েছে সময়ের একটি শব্দ দিয়ে: ইয়াওমা, সেদিন। আর শব্দটি ভর দিয়ে আছে আগের আয়াতের উপর। ৫৮:৫ আয়াত বলে, যারা আল্লাহ ও তাঁর রসূলের বিরোধিতা করে তারা লাঞ্ছিত হবে, যেমন লাঞ্ছিত হয়েছিল তাদের পূর্ববর্তীরা। সুস্পষ্ট আয়াত নাযিল হয়ে গেছে, আর কাফিরদের জন্য আছে অপমানজনক শাস্তি। সংক্ষিপ্ত ইংরেজি সংস্করণে ইবন কাসীর লাঞ্ছনার ব্যাখ্যা দেন এভাবে: তারা অপমানিত, অভিশপ্ত ও হেয় হবে, ঠিক যেমন হয়েছিল তাদের আগের সমগোত্রীয়রা।"
+          },
+          {
+            "en": "On the clear verses he adds that none contradicts or opposes them except a disbeliever, rebellious and sinful. The humiliating punishment, he says, is just recompense for their arrogant refusal to follow, obey and submit to the religion of Allah. That is the setting 58:6 steps into. It does not open a new subject. It takes the last clause of 58:5, the punishment, and sets it on a Day with a shape: a raising, a telling, a count and a witness.",
+            "bn": "সুস্পষ্ট আয়াত সম্পর্কে তিনি যোগ করেন, কাফির, অবাধ্য আর পাপাচারী ছাড়া কেউ এগুলোর বিরোধিতা করে না। আর অপমানজনক শাস্তি, তাঁর কথায়, ন্যায্য প্রতিফল। কারণ তারা অহংকারে আল্লাহর দ্বীন মানতে, তাঁর আনুগত্য করতে আর তাঁর কাছে নত হতে অস্বীকার করেছিল। ৫৮:৬ আয়াত এই প্রেক্ষাপটেই পা রাখে। নতুন কোনো বিষয় শুরু করে না। ৫৮:৫-এর শেষ অংশ, শাস্তির কথাটি, তুলে নিয়ে বসিয়ে দেয় এমন এক দিনে, যার চেহারা স্পষ্ট: ওঠানো, জানানো, হিসাব আর সাক্ষী।"
+          },
+          {
+            "en": "How the word is tied is where the commentators speak. At-Tabari reads it straight on: for the disbelievers is a humiliating punishment on the Day Allah raises them all. Al-Qurtubi gives that reading and a second, that yawma is governed by an implied verb, remember, so as to magnify the Day. The Muyassar takes the second road and opens: and remember, O Messenger, the Day of Resurrection. On the first reading the Day is when the humiliation of 58:5 falls; on the second it stands as a Day to hold in mind. Al-Qurtubi gives both without choosing.",
+            "bn": "শব্দটি কীসের সঙ্গে জোড়া, সেখানেই তাফসীরকারদের কথা। তাবারী সোজা পড়েন: কাফিরদের জন্য অপমানজনক শাস্তি সেদিন, যেদিন আল্লাহ তাদের সবাইকে উঠাবেন। কুরতুবী এই পাঠটি দেন, সঙ্গে আরেকটিও: ইয়াওমা-র আগে একটি ক্রিয়া উহ্য আছে, 'স্মরণ করো', যাতে দিনটির মহিমা বড় হয়ে ধরা পড়ে। মুয়াসসার দ্বিতীয় পথটিই নেয়, শুরু করে এভাবে: হে রসূল, কিয়ামতের দিনটির কথা স্মরণ করুন। প্রথম পাঠে এ দিন হলো ৫৮:৫-এর লাঞ্ছনা নেমে আসার সময়। দ্বিতীয় পাঠে এ এমন দিন, যা মনে গেঁথে রাখতে হয়। কুরতুবী দুটোই দেন, কোনোটিকে বেছে নেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Generation on One Plain",
+          "bn": "সব প্রজন্ম এক প্রান্তরে"
+        },
+        "p": [
+          {
+            "en": "Yab'athuhumu Allahu jami'an: Allah raises them all. Ibn Kathir says this is the Day of Resurrection, when Allah gathers the first and the last in one plain, sa'id wahid. The Muyassar draws the same picture in two steps: Allah gives life to all the dead, then gathers the first and the last in one plain. The word jami'an leaves no one out, and on this reading no generation is raised apart from another. The people of the earliest age and of the latest stand on the same ground.",
+            "bn": "ইয়াব'আসুহুমুল্লাহু জামী'আন: আল্লাহ তাদের সবাইকে উঠাবেন। ইবন কাসীর বলেন, এ হলো কিয়ামতের দিন, যেদিন আল্লাহ আগের ও পরের সবাইকে এক প্রান্তরে জমা করবেন, সা'ঈদিন ওয়াহিদ। মুয়াসসার একই ছবি আঁকে দুই ধাপে: আল্লাহ সব মৃতকে জীবিত করবেন, তারপর আগের ও পরের মানুষদের একই প্রান্তরে একত্র করবেন। জামী'আন শব্দটি কাউকে বাদ রাখে না। এ পাঠে কোনো প্রজন্মকে অন্য প্রজন্ম থেকে আলাদা করে ওঠানো হবে না। সবচেয়ে আগের যুগের মানুষ আর সবচেয়ে পরের যুগের মানুষ দাঁড়াবে একই মাটিতে।"
+          },
+          {
+            "en": "Al-Qurtubi looks at the same word from another side: men and women, he says, raised from their graves in one state. At-Tabari names the two ends of the journey, from their graves to the standing-place of the Resurrection, mawqif al-qiyamah. As-Sa'di adds pace: they rise from their graves swiftly, and He requites them for their deeds. Each commentator draws one stroke, and together they make a picture: graves opening, every kind of person rising at once, and all of them moving to a single place to be addressed.",
+            "bn": "কুরতুবী একই শব্দকে দেখেন অন্য দিক থেকে: নারী-পুরুষ সবাই কবর থেকে উঠবে একই অবস্থায়। তাবারী যাত্রার দুই প্রান্তের নাম দেন: কবর থেকে কিয়ামতের অবস্থানস্থল পর্যন্ত, মাওকিফুল কিয়ামাহ। সা'দী যোগ করেন গতি: তারা কবর থেকে দ্রুত উঠে দাঁড়াবে, আর তিনি তাদের আমলের প্রতিদান দেবেন। প্রত্যেক মুফাসসির একটি করে রেখা টানেন, সব মিলিয়ে একটা ছবি দাঁড়ায়। কবর খুলে যাচ্ছে, সব ধরনের মানুষ একসঙ্গে উঠছে, আর সবাই চলেছে একটিমাত্র জায়গার দিকে, যেখানে তাদের সামনে কথা তোলা হবে।"
+          },
+          {
+            "en": "Whom does them refer to? The nearest people in the text are those of 58:5 who oppose Allah and His Messenger, and at-Tabari keeps the verse tied to them, since he joins it to their punishment. Ibn Kathir and the Muyassar describe the scene in wider terms, the first and the last gathered together. The two do not pull against each other. The opposers are raised within a gathering of everyone, and not one of them is missing from it.",
+            "bn": "'তাদের' বলতে কারা? লেখার সবচেয়ে কাছের লোক ৫৮:৫-এর তারা, যারা আল্লাহ ও তাঁর রসূলের বিরোধিতা করে। তাবারী আয়াতটিকে তাদের সঙ্গেই বেঁধে রাখেন, কারণ তিনি একে তাদের শাস্তির সঙ্গে জুড়ে পড়েন। ইবন কাসীর ও মুয়াসসার দৃশ্যটি বর্ণনা করেন আরও বড় পরিসরে: আগের ও পরের সবাই একসঙ্গে জমা। দুই কথা একে অন্যকে কাটে না। বিরোধীরা উঠবে সবার সমাবেশের ভেতরেই, আর তাদের একজনও সেখান থেকে বাদ পড়বে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Informed of Good and Evil",
+          "bn": "ভালো-মন্দ সবই জানানো হবে"
+        },
+        "p": [
+          {
+            "en": "Fa-yunabbi'uhum bima 'amilu: and He informs them of what they did. In the verse the raising comes first and the telling follows it. Ibn Kathir glosses the verb as He tells them what they did, of good and of evil, and the abridged English adds that He will tell them in detail. The Muyassar keeps the same pairing, good and evil. Al-Qurtubi fixes when the deeds were done, what they did in the world, so that what is told on that Day is a life lived here.",
+            "bn": "ফাইউনাব্বিউহুম বিমা 'আমিলূ: অতঃপর তিনি তাদের জানাবেন তারা যা করেছে। আয়াতে আগে আসে ওঠানো, তারপর জানানো। ইবন কাসীর ক্রিয়াটির ব্যাখ্যা দেন এভাবে: তারা যা করেছে, ভালো হোক বা মন্দ, তিনি তা তাদের জানাবেন। সংক্ষিপ্ত ইংরেজি সংস্করণ যোগ করে, তিনি জানাবেন খুঁটিনাটিসহ। মুয়াসসারেও একই জোড়া: ভালো ও মন্দ। কুরতুবী কাজগুলোর সময় বেঁধে দেন: দুনিয়াতে তারা যা করেছে। ফলে সেদিন যা শোনানো হবে, তা এখানেই কাটানো একটা জীবন।"
+          },
+          {
+            "en": "As-Sa'di places the telling inside a larger act: He requites them for their deeds and informs them of what they did, good and evil, because He knew it. Being informed here is not hearing news. A person told of his own deeds learns nothing new about the deeds; what is new is that the one who did them and forgot is hearing them again. The same verb returns at the close of 58:7, which has its own article. Here it stands at the centre of the Day the verse describes.",
+            "bn": "সা'দী জানানোকে রাখেন আরও বড় এক কাজের ভেতরে: তিনি তাদের আমলের প্রতিদান দেবেন, আর ভালো-মন্দ যা করেছে তা জানাবেন, কারণ তিনি তা জানতেন। এখানে জানানো মানে নতুন খবর শোনানো নয়। নিজের আমলের কথা যে শোনে, আমল সম্পর্কে নতুন কিছু সে জানে না। নতুন শুধু এটুকু যে, করে ভুলে যাওয়া মানুষটি সেগুলো আবার শুনছে। একই ক্রিয়া ফিরে আসে ৫৮:৭ আয়াতের শেষে, যার আলাদা আলোচনা আছে। এখানে তা দাঁড়িয়ে আছে আয়াতে বর্ণিত দিনটির কেন্দ্রে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Counted While They Forgot",
+          "bn": "তারা ভুলেছে, তিনি গুনে রেখেছেন"
+        },
+        "p": [
+          {
+            "en": "Ahsahu Allahu wa nasuh: Allah counted it, and they forgot it. At-Tabari unfolds the first verb: Allah counted what they did and reckoned it against them, fixed it and kept it, while those who did it forgot it. His word for the counting is 'adda, and the phrase 'alayhim, against them, shows which way the count faces. Nothing in it is lost, and nothing in it is left to the memory of the people who did it.",
+            "bn": "আহসাহুল্লাহু ওয়া নাসূহ: আল্লাহ তা গুনে রেখেছেন, আর তারা তা ভুলে গেছে। তাবারী প্রথম ক্রিয়াটি খুলে বলেন: তারা যা করেছে আল্লাহ তা গুনেছেন এবং তাদের বিপক্ষে হিসাবে তুলেছেন, স্থির করে রেখেছেন, সংরক্ষণ করেছেন। আর যারা কাজগুলো করেছে, তারা নিজেরাই ভুলে গেছে। গোনার জন্য তাঁর শব্দ 'আদ্দা। আর 'আলাইহিম, তাদের বিপক্ষে, কথাটি বলে দেয় হিসাবটা কোন দিকে মুখ করে আছে। এর কিছুই হারায় না, কর্তাদের স্মৃতির উপর কিছুই ছেড়ে দেওয়া হয় না।"
+          },
+          {
+            "en": "Ibn Kathir uses two verbs of his own, dabatahu wa hafizahu 'alayhim: Allah held it fast and kept it against them, while they had forgotten what they used to be upon. The abridged English renders this as Allah recorded and kept all these actions, even though they have forgotten what they did. Al-Baghawi says only that Allah kept their deeds. On the core the sources agree: the record is held by Allah, and the doers' forgetting does not reach it.",
+            "bn": "ইবন কাসীর নিজের দুটি ক্রিয়া ব্যবহার করেন, দাবাতাহু ওয়া হাফিযাহু 'আলাইহিম: আল্লাহ তা শক্ত করে ধরে রেখেছেন এবং তাদের বিপক্ষে সংরক্ষণ করেছেন, অথচ তারা যে অবস্থায় ছিল তা ভুলে গেছে। সংক্ষিপ্ত ইংরেজি সংস্করণে আছে: আল্লাহ এ সব কাজ লিখে রেখেছেন ও সংরক্ষণ করেছেন, যদিও তারা যা করেছে তা ভুলে গেছে। বাগাভী শুধু বলেন, আল্লাহ তাদের আমল সংরক্ষণ করেছেন। মূল কথায় সবাই এক: হিসাবটা আল্লাহর কাছে রক্ষিত, আর কর্তাদের ভুলে যাওয়া সেখানে পৌঁছায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Count Is Written",
+          "bn": "হিসাব লেখা আছে যেখানে"
+        },
+        "p": [
+          {
+            "en": "Three commentators say where the count is held. The Muyassar names two places: Allah wrote it in the Preserved Tablet, al-lawh al-mahfuz, and kept it against them in the records of their deeds. As-Sa'di names the same Tablet and adds the scribes: Allah knew it, wrote it in the Preserved Tablet, and commanded the noble guardian angels to write it. Al-Qurtubi speaks only of the records: Allah counted it against them in the pages of their deeds.",
+            "bn": "হিসাবটা কোথায় রাখা আছে, তিনজন মুফাসসির তা বলেন। মুয়াসসার দুটি জায়গার নাম দেয়: আল্লাহ তা লিখে রেখেছেন লাওহে মাহফূযে, সংরক্ষিত ফলকে, আর তাদের বিপক্ষে রেখে দিয়েছেন তাদের আমলনামায়। সা'দীও একই লাওহের কথা বলেন, সঙ্গে যোগ করেন লেখকদের: আল্লাহ তা জানতেন, লাওহে মাহফূযে লিখে রেখেছেন, আর সম্মানিত রক্ষী ফেরেশতাদের তা লিখে রাখার আদেশ দিয়েছেন। কুরতুবী বলেন শুধু আমলনামার কথা: আল্লাহ তা তাদের বিপক্ষে গুনে রেখেছেন তাদের আমলের পাতায়।"
+          },
+          {
+            "en": "Al-Qurtubi then adds the clause that gives the verse its edge. They forgot it, he writes, until He reminded them of it in their records, so that it would be more conclusive as proof against them, li-yakuna ablagha fi al-hujjah. The reminder serves the case, not Allah's memory. It is given to the forgetter, so that when the deed is named he cannot say it was never his, and so that nothing is left of his denial once his own page has spoken.",
+            "bn": "এরপর কুরতুবী একটি বাক্য যোগ করেন, যা আয়াতটিকে ধার দেয়। তারা তা ভুলে গিয়েছিল, তিনি লেখেন, শেষে আল্লাহ তাদের আমলনামায় তা মনে করিয়ে দিলেন, যাতে তাদের বিপক্ষে প্রমাণ হয় আরও অকাট্য, লিয়াকূনা আবলাগা ফিল হুজ্জাহ। এ স্মরণ করানো আল্লাহর স্মৃতির জন্য নয়, প্রমাণ পূর্ণ করার জন্য। তা দেওয়া হয় ভুলে যাওয়া মানুষটিকে, যাতে আমলের নাম উঠলে সে বলতে না পারে, এ কাজ তার ছিল না। নিজের পাতাই যখন কথা বলে, অস্বীকারের আর কিছু বাকি থাকে না।"
+          },
+          {
+            "en": "Laid side by side, these are layers of one account, not rival views. In as-Sa'di's order Allah's knowledge comes first, then the writing in the Tablet, then the guardian angels' writing; al-Qurtubi's record of deeds is what the forgetter is shown. None of the commentators sets one layer against another, and the verse itself needs only its two verbs, ahsa and nasu, to hold all of them.",
+            "bn": "পাশাপাশি রাখলে এগুলো একই হিসাবের কয়েকটি স্তর, পরস্পরবিরোধী মত নয়। সা'দীর ক্রমে প্রথমে আল্লাহর জ্ঞান, তারপর লাওহে লেখা, তারপর রক্ষী ফেরেশতাদের লেখা। আর কুরতুবীর আমলনামা হলো সেই জিনিস, যা ভুলে যাওয়া মানুষটিকে দেখানো হয়। কোনো মুফাসসির এক স্তরকে অন্য স্তরের বিপক্ষে দাঁড় করান না। আর আয়াতের নিজের দরকার শুধু দুটি ক্রিয়া, আহসা আর নাসূ, সব স্তরকে ধরে রাখার জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Too Small to Remember",
+          "bn": "মনে রাখার মতো বড় নয়"
+        },
+        "p": [
+          {
+            "en": "Why would anyone forget his own deeds? Ma'arif al-Qur'an gives a reason. A person forgets his transgressions because he treats them as trivial and insignificant, and so he is unable to remember and recall them. Yet they are all recorded and kept safely with Allah, even though the people who did them have forgotten them, and on the Day of Resurrection Allah will call them to give an account of them and will chastise them.",
+            "bn": "মানুষ নিজের কাজ ভুলে যায় কেন? মাআরিফুল কুরআন একটা কারণ দেয়। মানুষ তার নাফরমানিগুলো ভুলে যায়, কারণ সেগুলোকে সে তুচ্ছ আর গুরুত্বহীন মনে করে। তাই সেগুলো তার মনেও পড়ে না, স্মরণেও আসে না। অথচ সবকিছু আল্লাহর কাছে লেখা আছে, নিরাপদে রাখা আছে, যদিও যারা করেছে তারা ভুলে গেছে। কিয়ামতের দিন আল্লাহ তাদের কাছে সেগুলোর হিসাব চাইবেন এবং শাস্তি দেবেন।"
+          },
+          {
+            "en": "That reason turns the verse toward the reader. Much forgetting is not chosen at all; but the forgetting Ma'arif describes begins with a choice, the decision that a thing was too small to matter. The deed is then filed nowhere, and in time it is gone from the mind. The verse sets the two sides next to each other with a single and: Allah counted it, and they forgot it. What has grown light in the doer's memory is no lighter in the count.",
+            "bn": "এই কারণটা আয়াতকে পাঠকের দিকে ঘুরিয়ে দেয়। অনেক ভুলে যাওয়া মানুষ বেছে নেয় না। কিন্তু মাআরিফ যে ভুলে যাওয়ার কথা বলে, তার শুরু একটা সিদ্ধান্তে: এ তো সামান্য ব্যাপার। তারপর কাজটা মনের কোনো খাতায় ওঠে না, আর একসময় মন থেকে মুছে যায়। আয়াত দুই দিককে পাশাপাশি রাখে একটিমাত্র 'ওয়া' দিয়ে: আল্লাহ গুনে রেখেছেন, আর তারা ভুলে গেছে। কর্তার স্মৃতিতে যা হালকা হয়ে গেছে, হিসাবে তা একটুও হালকা হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing Absent, Nothing Forgotten",
+          "bn": "কিছুই অনুপস্থিত নয়, বিস্মৃত নয়"
+        },
+        "p": [
+          {
+            "en": "Wa-Allahu 'ala kulli shay'in shahid: and Allah is witness over all things. Ibn Kathir explains: nothing is absent from Him, nothing is hidden from Him, and He forgets nothing. The last of those three answers the verse's own contrast. They forgot; He does not. Al-Qurtubi calls Him muttali' wa nazir, aware and looking on, from whom nothing is hidden. The Muyassar keeps the same line: nothing is hidden from Him.",
+            "bn": "ওয়াল্লাহু 'আলা কুল্লি শাইয়িন শাহীদ: আর আল্লাহ সবকিছুর সাক্ষী। ইবন কাসীরের ব্যাখ্যা: কোনো কিছুই তাঁর কাছ থেকে অনুপস্থিত থাকে না, কিছুই গোপন থাকে না, আর তিনি কিছুই ভোলেন না। এই তিনটি কথার শেষটি আয়াতের নিজের বৈপরীত্যের জবাব। তারা ভুলে গেছে, তিনি ভোলেন না। কুরতুবী তাঁকে বলেন মুত্তালি' ওয়া নাযির, সব বিষয়ে অবগত, সবকিছুর দিকে দৃষ্টিমান, যাঁর কাছে কিছুই গোপন নয়। মুয়াসসারও একই সুরে বলে, তাঁর কাছে কিছুই লুকানো নয়।"
+          },
+          {
+            "en": "At-Tabari widens what the witness covers: over everything they did, and over everything else in the affairs of His creation, He is shahid, meaning a witness who knows it and encompasses it, so that nothing of it escapes Him. As-Sa'di spells out the range: the outward and the inward, the hidden and the concealed. Then he notes why the next verse follows as it does. For this reason, he says, Allah went on to tell of the breadth of His knowledge and His encompassing of what is in the heavens and the earth, fine and great.",
+            "bn": "তাবারী সাক্ষ্যের পরিধি বাড়িয়ে দেন: তারা যা করেছে তার সবকিছুর উপর, আর তাঁর সৃষ্টির অন্য সব বিষয়ের উপরও তিনি শাহীদ। অর্থাৎ এমন সাক্ষী, যিনি তা জানেন ও ঘিরে রাখেন, ফলে এর কিছুই তাঁর কাছ থেকে সরে যায় না। সা'দী পরিধিটা খুলে বলেন: প্রকাশ্য ও গোপন, লুকানো ও আড়ালের সবকিছু। তারপর তিনি দেখান, পরের আয়াত কেন এভাবে আসে। এ কারণেই, তিনি বলেন, আল্লাহ এরপর জানিয়েছেন তাঁর জ্ঞান কত প্রশস্ত, আর আসমান-যমীনের ছোট-বড় সবকিছু তিনি কীভাবে ঘিরে রেখেছেন।"
+          },
+          {
+            "en": "That is the hinge into 58:7, which opens on Allah's knowledge of every private conversation and has its own article. The present verse stays with the last scene of the record: a people raised, a deed named, and a witness from whom it was never hidden. It gives the reason the telling cannot be disputed, and leaves the detail of every gathering and whisper to the verse after it.",
+            "bn": "এখান থেকেই দরজা খোলে ৫৮:৭ আয়াতের দিকে, যা শুরু হয় প্রতিটি গোপন আলাপ সম্পর্কে আল্লাহর জ্ঞানের কথা দিয়ে, আর যার আলাদা আলোচনা আছে। এই আয়াত থাকে হিসাবের শেষ দৃশ্যে: মানুষদের উঠানো হয়েছে, আমলের নাম বলা হচ্ছে, আর সাক্ষী এমন একজন, যাঁর কাছ থেকে কাজটি কখনো গোপন ছিল না। জানানোকে কেন অস্বীকার করা যায় না, আয়াতটি তার কারণ দেয়। আর প্রতিটি বৈঠক ও কানাকানির খুঁটিনাটি ছেড়ে রাখে পরের আয়াতের জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pointed Inward, Never Outward",
+          "bn": "আঙুল নিজের দিকে, অন্যের দিকে নয়"
+        },
+        "p": [
+          {
+            "en": "None of the tafsir texts fetched for this verse attaches a hadith to it, and none gives an occasion of revelation for it, so none is offered here. The verse is spoken of those who oppose Allah and His Messenger, the people 58:5 names. It describes what the text describes, and it licenses nothing against any living person or community. No reader is handed the right to point at a neighbour and say that this is the person whose deeds were counted.",
+            "bn": "এ আয়াতের জন্য যেসব তাফসীর সংগ্রহ করা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি, নাযিলের কোনো উপলক্ষও উল্লেখ করেনি। তাই এখানেও তা দেওয়া হলো না। আয়াতটি বলা হয়েছে তাদের সম্পর্কে, যারা আল্লাহ ও তাঁর রসূলের বিরোধিতা করে, ৫৮:৫ যাদের কথা বলে। আয়াত যা বর্ণনা করে শুধু তা-ই বর্ণনা করে। কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে সে কোনো কিছুর অনুমতি দেয় না। কোনো পাঠক প্রতিবেশীর দিকে আঙুল তুলে বলার অধিকার পায় না যে, এর আমলই গুনে রাখা হয়েছে।"
+          },
+          {
+            "en": "What the verse hands every reader is simple. The count is already running, and memory is a poor keeper of it. Ma'arif locates the forgetting in treating deeds as trivial. The reverse of that habit is open to anyone today: to give the small deed its due attention now, to own it, and to set right what can still be set right, while it is still a matter of this world and not yet of that Day.",
+            "bn": "প্রত্যেক পাঠকের হাতে আয়াতটি যা তুলে দেয়, তা সহজ কথা। হিসাব চলছেই, আর স্মৃতি সেই হিসাবের দুর্বল রক্ষক। মাআরিফ ভুলে যাওয়ার উৎস খুঁজে পায় আমলকে তুচ্ছ ভাবার মধ্যে। এর উল্টো অভ্যাসটা আজই যে কারও জন্য খোলা: ছোট আমলকেও এখনই তার প্রাপ্য মনোযোগ দেওয়া, নিজের বলে স্বীকার করা, আর যা এখনো শোধরানো যায় তা শুধরে নেওয়া। যতক্ষণ ব্যাপারটা এই দুনিয়ার, সেই দিনের নয়।"
+          }
+        ]
+      }
+    ]
+  },
   "58:7": {
     "sections": [
       {

@@ -55723,6 +55723,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The ploughing and the seed are yours; the growing is Allah's. Do your part fully, credit Him with the harvest, and let the rising shoot remind you of the rising.",
     "lessonBn": "লাঙল আর বীজ আপনার, গজানো আল্লাহর। নিজের অংশটা পুরোপুরি করুন, ফসলের কৃতিত্ব তাঁকে দিন, আর মাটি ফুঁড়ে ওঠা চারাকে পুনরুত্থানের কথা মনে করিয়ে দিতে দিন।"
+  },
+  "58:6": {
+    "reflectionEn": "Think of what you did last year that you no longer remember. Not the big days, but the small words, the glances, the shortcuts taken when no one was looking. Most of it has left your memory, and that can feel as if it has left altogether. This verse says otherwise. On the Day when all are raised together, each is told what they did. Allah counted it while they forgot it, and He is witness over everything. Forgetting helps a person get through the day; it erases nothing. The verse speaks of those who opposed Allah and His Messenger, yet the mirror is for me: what have I let slip from memory that is still written down?",
+    "reflectionBn": "গত বছর এমন কী কী করেছেন, যা এখন আর মনে নেই, একবার ভাবুন। বড় দিনগুলোর কথা নয়। ছোট ছোট কথা, আড়চোখের চাহনি, কেউ দেখছে না ভেবে দেওয়া ছোট্ট ফাঁকি। এর বেশির ভাগই স্মৃতি থেকে সরে গেছে, আর মনে হয় যেন একেবারেই মুছে গেছে। এ আয়াত বলে, তা নয়। যেদিন সবাইকে একসঙ্গে উঠানো হবে, সেদিন প্রত্যেককে জানানো হবে সে কী করেছিল। তারা ভুলে গেছে, কিন্তু আল্লাহ সব গুনে রেখেছেন, আর তিনি সবকিছুর সাক্ষী। ভুলে যাওয়া মানুষকে দিনটা পার করতে সাহায্য করে, কিন্তু কিছুই মুছে দেয় না। আয়াতটি বলা হয়েছে তাদের সম্পর্কে, যারা আল্লাহ ও তাঁর রসূলের বিরোধিতা করেছিল। তবু আয়নাটা আমার জন্য: কী কী আমি স্মৃতি থেকে হারিয়ে যেতে দিয়েছি, যা এখনো লেখা আছে?",
+    "pointsEn": [
+      "What did I do this past month that I have already forgotten, and would I be at ease if it were told back to me today?",
+      "Which of my habits have I stopped noticing because I once decided they were small?",
+      "If I wrote down my whole day tonight, what would I be tempted to leave out?",
+      "Does knowing that Allah forgets nothing make me anxious, or does it move me to repair what I still can?",
+      "When did I last ask forgiveness for one specific thing, by name, rather than for everything in general?"
+    ],
+    "pointsBn": [
+      "গত এক মাসে এমন কী করেছি, যা এর মধ্যেই ভুলে গেছি? আজই যদি তা আমাকে শুনিয়ে দেওয়া হয়, আমি কি স্বস্তিতে থাকব?",
+      "আমার কোন অভ্যাসগুলো আর চোখেই পড়ে না, কারণ একদিন ঠিক করে ফেলেছিলাম এগুলো সামান্য ব্যাপার?",
+      "আজ রাতে যদি সারা দিনের সব কথা লিখে রাখি, কোন অংশটা বাদ দিতে মন চাইবে?",
+      "আল্লাহ কিছুই ভোলেন না, এই জ্ঞান কি আমাকে শুধু অস্থির করে, নাকি যা এখনো শোধরানো যায় তা শোধরাতে তাড়া দেয়?",
+      "শেষ কবে সব কিছুর জন্য একসঙ্গে নয়, বরং নির্দিষ্ট একটি কাজের নাম ধরে আল্লাহর কাছে ক্ষমা চেয়েছি?"
+    ],
+    "lessonEn": "What you forget is not erased: Allah has counted every deed and witnesses all things, so review your deeds now, before they are told back to you.",
+    "lessonBn": "যা ভুলে যান তা মুছে যায় না: আল্লাহ প্রতিটি আমল গুনে রেখেছেন এবং সবকিছুর সাক্ষী, তাই আপনাকে শোনানোর আগেই আজ নিজের আমলের হিসাব নিন।"
   }
 };
 
