@@ -56223,6 +56223,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Promise only what you mean to keep, keep it when the cost arrives, and leave the judgement of other people's hearts to Allah.",
     "lessonBn": "যা রাখার নিয়ত আছে শুধু তারই প্রতিশ্রুতি দিন, দাম দেওয়ার সময় এলেও তা রাখুন, আর অন্যের অন্তরের বিচার আল্লাহর হাতে ছেড়ে দিন।"
+  },
+  "67:5": {
+    "reflectionEn": "You were told to look at the sky for a flaw, and then to look again. Your eyes came back tired, having found none. Now the verse tells you what they did find. The nearest heaven is dressed with lamps. Those same lights, or flames struck from near them, are thrown at the devils who creep up to steal what is said above, and a Blaze waits for those devils beyond this world. One sky, then, does three jobs: it is beautiful, it is guarded, and it guides the traveller through the dark. What it was never given is a voice that tells fortunes. When I look up, do I see beauty, a guard and a sign, or do I search for omens that were never placed there?",
+    "reflectionBn": "আপনাকে বলা হয়েছিল আকাশে খুঁত খুঁজতে, তারপর আবার তাকাতে। চোখ ক্লান্ত হয়ে ফিরে এসেছে, কোনো খুঁত পায়নি। এবার আয়াত জানাচ্ছে চোখ আসলে কী পেয়েছে। নিকটতম আকাশকে সাজানো হয়েছে প্রদীপমালায়। সেই আলো, অথবা তার কাছ থেকে ছিটকে আসা আগুন, ছুড়ে মারা হয় সেই শয়তানদের দিকে, যারা উপরের কথা চুরি করতে চুপিচুপি উঠে যায়। আর এ দুনিয়ার ওপারে সেই শয়তানদের জন্য অপেক্ষা করছে জ্বলন্ত আগুন। তাহলে এক আকাশ তিন কাজ করে: সে সুন্দর, সে পাহারায় ঘেরা, আর অন্ধকারে পথিককে পথ দেখায়। ভাগ্য বলে দেওয়ার কোনো ক্ষমতা তাকে দেওয়া হয়নি। আমি যখন উপরে তাকাই, তখন কি সৌন্দর্য, পাহারা আর নিদর্শন দেখি? নাকি এমন কোনো শুভ-অশুভ লক্ষণ খুঁজি, যা সেখানে কখনো রাখা হয়নি?",
+    "pointsEn": [
+      "When did I last look at the night sky long enough to notice that it was made beautiful on purpose?",
+      "Do I read the stars, or any other sign, for news of my future that Allah never placed in them?",
+      "What in my own life has been guarded from harm without my ever seeing the guard?",
+      "Whose lead am I following in what I say and do, and do I know where that lead ends?",
+      "Is there something beautiful that Allah gave me which could also protect me, if I let it?"
+    ],
+    "pointsBn": [
+      "শেষ কবে রাতের আকাশের দিকে এতক্ষণ তাকিয়েছি যে টের পেয়েছি, একে ইচ্ছা করেই সুন্দর করে বানানো হয়েছে?",
+      "তারা বা অন্য কোনো আলামতের মধ্যে কি আমি নিজের ভবিষ্যতের খবর খুঁজি, যা আল্লাহ সেখানে কখনো রাখেননি?",
+      "আমার জীবনে কোন জিনিসটা ক্ষতি থেকে পাহারায় ছিল, অথচ পাহারাদারকে আমি কোনোদিন দেখিনি?",
+      "কথায় আর কাজে আমি কার পিছু নিচ্ছি? সেই পথ কোথায় গিয়ে শেষ হয়, তা কি আমি জানি?",
+      "আল্লাহর দেওয়া কোনো সুন্দর জিনিস কি আমাকে রক্ষাও করতে পারত, যদি আমি তাকে সে সুযোগ দিতাম?"
+    ],
+    "lessonEn": "Look at the night sky as the beauty, guard and guide that Allah set there, and seek from the stars nothing He did not place in them.",
+    "lessonBn": "রাতের আকাশকে দেখুন আল্লাহর রাখা সৌন্দর্য, পাহারা আর পথনির্দেশ হিসেবে, আর তারার কাছে এমন কিছু খুঁজবেন না যা তিনি সেখানে রাখেননি।"
   }
 };
 

@@ -307,6 +307,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "67:5": {
+    "sections": [
+      {
+        "h": {
+          "en": "What the Eye Finds Instead",
+          "bn": "খুঁতের বদলে চোখ যা পায়"
+        },
+        "p": [
+          {
+            "en": "Wa-laqad zayyanna as-sama'a ad-dunya bi-masabih: and We have certainly adorned the nearest heaven with lamps. The verse has three clauses. The nearest heaven is adorned with lamps; the lamps are made rujum, things thrown, at the devils; and for those devils the punishment of the Blaze is made ready. The first clause speaks of beauty, the second of guarding, the third of an end beyond this world. The commentators take each clause in turn, and so does what follows here.",
+            "bn": "ওয়ালাকাদ যাইয়্যান্নাস সামাআদ দুনইয়া বিমাসাবীহ: আর আমি নিকটতম আকাশকে প্রদীপমালায় সাজিয়েছি। আয়াতটির তিনটি অংশ। নিকটতম আকাশ প্রদীপে সাজানো। সেই প্রদীপকে বানানো হয়েছে শয়তানদের দিকে ছোড়ার জিনিস, রুজূম। আর সেই শয়তানদের জন্য তৈরি রাখা হয়েছে জ্বলন্ত আগুনের শাস্তি। প্রথম অংশের কথা সৌন্দর্য, দ্বিতীয়টির পাহারা, তৃতীয়টির এ দুনিয়ার ওপারের পরিণাম। তাফসীরকারেরা একে একে প্রতিটি অংশ নিয়ে কথা বলেছেন, এ লেখাও সেই ধারা ধরে এগোবে।"
+          },
+          {
+            "en": "The verse comes straight after a challenge. Verses 67:3 and 67:4 told the reader to send the gaze back to the sky, twice and more, and it came back worn out, having found no break. Verse 67:5 does not repeat the challenge. It names what the searching eye was resting on all along, and as-Sa'di glosses zayyanna as jammalna, We made beautiful. Which heaven? Al-Baghawi says the one nearest the earth, which people see; as-Sa'di, the one you see and that lies next to you; the Muyassar, the near sky the eyes see.",
+            "bn": "আয়াতটি এসেছে একটা চ্যালেঞ্জের ঠিক পরে। ৬৭:৩ ও ৬৭:৪ পাঠককে বলেছিল আকাশের দিকে বারবার দৃষ্টি ফেরাতে, আর দৃষ্টি কোনো ফাটল না পেয়ে ক্লান্ত হয়ে ফিরে এসেছিল। ৬৭:৫ সেই চ্যালেঞ্জ আর দোহরায় না। খুঁজতে থাকা চোখ এতক্ষণ যার উপর পড়ে ছিল, এবার সেটারই নাম বলে দেয়। সা'দী যাইয়্যান্না শব্দের অর্থ করেন জাম্মালনা, অর্থাৎ আমি সুন্দর করেছি। কোন আকাশ? বাগাভী বলেন, পৃথিবীর সবচেয়ে কাছের আকাশ, যা মানুষ দেখে। সা'দীর ভাষায়, যে আকাশ আপনারা দেখেন আর যা আপনাদের পাশেই। মুয়াসসারের ভাষায়, কাছের সেই আকাশ, যা চোখে দেখা যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Masabih, Named for Their Light",
+          "bn": "আলোর গুণেই প্রদীপ নাম"
+        },
+        "p": [
+          {
+            "en": "Masabih is the plural of misbah, and al-Qurtubi defines misbah as siraj, a lamp; the stars are called lamps, he says, because they give light. Al-Baghawi says the same in nearly the same words: the stars, one of them a misbah, which is a siraj, a star being so named for its shining. At-Tabari also identifies the masabih as the stars and gives the same reason, then adds a parallel from the language: the morning is called subh only for the light that dawns on people at the start of the day.",
+            "bn": "মাসাবীহ শব্দটি মিসবাহ-এর বহুবচন। কুরতুবী বলেন, মিসবাহ মানে সিরাজ, অর্থাৎ প্রদীপ। তারাদের প্রদীপ বলা হয় কারণ তারা আলো দেয়। বাগাভীও প্রায় একই ভাষায় বলেন: এগুলো তারা, এর একবচন মিসবাহ, যার অর্থ সিরাজ। আলো ছড়ায় বলেই তারার এ নাম। তাবারীও মাসাবীহকে তারা বলেই চিহ্নিত করেন এবং একই কারণ দেখান। তারপর ভাষা থেকে একটি তুলনা টানেন। ভোরকে সুবহ বলা হয় কেবল সেই আলোর কারণে, যা দিনের শুরুতে মানুষের জন্য ফুটে ওঠে।"
+          },
+          {
+            "en": "Ibn Kathir is more particular. The lamps, he says, are the stars set in the sky, both the sayyarat and the thawabit, the planets and the fixed stars; the English abridgement renders this as some moving and some stationary. So the word lamp is not a poet's flourish laid over the stars. Each of these commentators reads it as a name taken from what the stars do for the person who looks at them: they shine, and their shining is what the nearest heaven wears.",
+            "bn": "ইবন কাসীর একটু খুঁটিয়ে বলেন। তাঁর মতে প্রদীপগুলো হলো আকাশে বসানো তারা, সাইয়ারাত ও সাওয়াবিত দুটোই, অর্থাৎ গ্রহ আর স্থির নক্ষত্র। তাঁর সংক্ষিপ্ত ইংরেজি সংস্করণে কথাটা এসেছে এভাবে: কিছু চলমান, কিছু স্থির। তাহলে প্রদীপ শব্দটা তারাদের গায়ে কবির বসানো কোনো অলংকার নয়। এই তাফসীরকারদের প্রত্যেকে একে পড়েছেন এমন এক নাম হিসেবে, যা এসেছে তাকিয়ে থাকা মানুষের জন্য তারারা যা করে তা থেকে। তারা আলো দেয়, আর সেই আলোই নিকটতম আকাশের সাজ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Dark Roof Without Them",
+          "bn": "তারা না থাকলে অন্ধকার ছাদ"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di draws out what the adornment is worth. The stars, he says, differ from one another in their light and brightness, and were it not for the stars in it, the sky would have been a dark roof, with no beauty and no loveliness in it. Allah made these stars an adornment and a beauty for the sky, he says, and a light, and a guidance by which people find their way in the darkness of land and sea. In his reading the lamps are ornament and use at once.",
+            "bn": "এই সাজের মূল্য কতখানি, সা'দী তা খুলে বলেন। তাঁর কথায়, আলো আর ঔজ্জ্বল্যে তারাগুলো একটি আরেকটি থেকে আলাদা। আকাশে তারা না থাকলে সেটা হতো এক অন্ধকার ছাদ, যাতে না থাকত সৌন্দর্য, না কোনো শোভা। আল্লাহ এই তারাগুলোকে আকাশের সাজ ও সৌন্দর্য বানিয়েছেন। বানিয়েছেন আলো আর পথনির্দেশ, যা দিয়ে মানুষ স্থল ও সাগরের অন্ধকারে পথ খুঁজে পায়। তাঁর পাঠে প্রদীপগুলো একই সঙ্গে শোভা এবং কাজের জিনিস।"
+          },
+          {
+            "en": "He then answers a question before anyone asks it. It does not conflict with Allah's statement that He adorned the nearest heaven with lamps, he says, if many of the stars lie above the seven heavens, because the heavens are transparent, and so the nearest heaven is adorned even if the stars are not in it. His point is about the wording: adorned with does not have to mean set inside. He leaves the place of any given star as a possibility, not a ruling.",
+            "bn": "এরপর তিনি এমন এক প্রশ্নের জবাব দেন, যা কেউ তোলার আগেই। তিনি বলেন, অনেক তারা যদি সাতটি আসমানের উপরেও থাকে, তাতে আল্লাহর এই কথার সঙ্গে কোনো বিরোধ নেই যে তিনি নিকটতম আকাশকে প্রদীপে সাজিয়েছেন। কারণ আসমানগুলো স্বচ্ছ। ফলে তারা ভেতরে না থাকলেও নিকটতম আকাশ সেজে ওঠে। তাঁর কথাটা শব্দ নিয়ে: কিছু দিয়ে সাজানো মানে তার ভেতরে বসিয়ে রাখা নয়। কোন তারা ঠিক কোথায়, সেটাকে তিনি সম্ভাবনা হিসেবেই রাখেন, রায় হিসেবে নয়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an makes a similar point. Decorating the sky with stars, it says, does not necessarily mean they are studded inside it or under it. It then adds a remark about modern observation, and says this does not contradict the classical interpretation. That remark is Ma'arif's own, and this article makes no claim about astronomy. What all these commentators share is the starting point the Muyassar names in its first line: the sky that the eyes see.",
+            "bn": "মাআরিফুল কুরআনও প্রায় একই কথা বলে। তারা দিয়ে আকাশ সাজানোর মানে এই নয় যে তারাগুলো আকাশের ভেতরে বা নিচে গেঁথে রাখা। এরপর সে আধুনিক পর্যবেক্ষণ নিয়ে একটি মন্তব্য যোগ করে এবং বলে, এতে প্রাচীন ব্যাখ্যার সঙ্গে কোনো বিরোধ নেই। মন্তব্যটি মাআরিফের নিজের। জ্যোতির্বিজ্ঞান নিয়ে এ লেখা কোনো দাবি করে না। এই তাফসীরকারদের সবার শুরুর জায়গা আসলে একটাই, মুয়াসসার যেটা প্রথম লাইনেই বলে দিয়েছে: যে আকাশ চোখে দেখা যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Lamps, or Their Sparks?",
+          "bn": "প্রদীপ, নাকি তার স্ফুলিঙ্গ?"
+        },
+        "p": [
+          {
+            "en": "The second clause is where they divide: wa-ja'alnaha rujuman lish-shayatin, and We made them missiles for the devils. Rujum, al-Qurtubi notes, is the plural of rajm, a verbal noun used as a name for what is thrown; al-Baghawi glosses it as marami, things to shoot. The question is what the pronoun them refers to. Read straight, it points back to the lamps. At-Tabari takes it that way and says no more: the lamps that adorn the nearest heaven are made missiles, thrown at the devils.",
+            "bn": "দ্বিতীয় অংশে এসে তাফসীরকারদের পথ আলাদা হয়ে যায়: ওয়া জাআলনাহা রুজূমাল লিশ শায়াতীন, আর আমি সেগুলোকে বানিয়েছি শয়তানদের দিকে ছোড়ার জিনিস। কুরতুবী জানান, রুজূম হলো রাজম-এর বহুবচন। রাজম মূলত ক্রিয়াবাচক বিশেষ্য, পরে যা ছোড়া হয় তারই নাম হয়ে গেছে। বাগাভী এর অর্থ করেন মারামী, অর্থাৎ নিক্ষেপের বস্তু। প্রশ্ন হলো, সেগুলো বলতে কী বোঝানো হয়েছে। সোজাসুজি পড়লে সর্বনামটা প্রদীপের দিকেই ফেরে। তাবারী সেভাবেই পড়েন, এর বেশি কিছু বলেন না: নিকটতম আকাশ যে প্রদীপে সাজানো, সেগুলোকেই বানানো হয়েছে নিক্ষেপের বস্তু, যা শয়তানদের দিকে ছোড়া হয়।"
+          },
+          {
+            "en": "Ibn Kathir reads it otherwise. The pronoun, he says, goes back to the lamps as a kind, not to the very lamps, because the stars in the sky are not what is thrown; meteors below them are, and these may be drawn from the stars, and Allah knows best. Al-Qurtubi gives the same reading a grammatical shape: the meaning is We made their meteors missiles, with the first noun of the phrase dropped. His proof is 37:10, where a piercing flame pursues the one who snatches. On this view, he says, the lamps neither vanish nor are thrown.",
+            "bn": "ইবন কাসীর অন্যভাবে পড়েন। তাঁর মতে সর্বনামটা ফিরেছে প্রদীপের জাতের দিকে, ঠিক ওই প্রদীপগুলোর দিকে নয়। কারণ আকাশের তারাগুলো ছোড়া হয় না। ছোড়া হয় তাদের নিচের উল্কা, যা হয়তো তারাগুলো থেকেই আসে। আর আল্লাহই ভালো জানেন। কুরতুবী একই পাঠকে ব্যাকরণের রূপ দেন। তাঁর মতে অর্থ হলো, আমি সেগুলোর উল্কাকে নিক্ষেপের বস্তু বানিয়েছি। শব্দবন্ধের প্রথম বিশেষ্যটি এখানে উহ্য। তাঁর দলিল ৩৭:১০, যেখানে ছোঁ মেরে কথা নিয়ে যাওয়া শয়তানের পিছু নেয় এক জ্বলন্ত শিখা। তিনি বলেন, এ মতে প্রদীপগুলো নিভেও যায় না, ছোড়াও হয় না।"
+          },
+          {
+            "en": "Al-Qurtubi then records the other side. Some said the pronoun does return to the lamps and the stoning comes from the stars themselves: the star does not fall, but a piece separates from it and is thrown, without lessening its light or its form. Abu 'Ali said this, answering one who asked how they can be adornment if they are missiles that do not last. Al-Mahdawi explains that this reading assumes the eavesdropping happens where the stars are, while the first assumes it happens in the air below them. Al-Qushayri preferred a simpler answer: they are adornment before they are used to stone.",
+            "bn": "এরপর কুরতুবী অন্য পক্ষের কথাও তুলে ধরেন। কেউ কেউ বলেছেন, সর্বনামটা প্রদীপের দিকেই ফেরে, আর নিক্ষেপ হয় তারাদের নিজেদের থেকেই। তারা নিজে খসে পড়ে না, তার থেকে একটা অংশ আলাদা হয়ে ছোড়া হয়, অথচ তার আলো বা আকৃতিতে কোনো ঘাটতি হয় না। কথাটা আবু আলীর। একজন প্রশ্ন করেছিল, যা ছুড়ে ফেলা হয় আর টেকে না, তা সাজ হয় কী করে? এটা তারই জবাব। মাহদাভী ব্যাখ্যা করেন, এ পাঠ ধরে নেয় যে আড়ি পাতা হয় তারাদের জায়গায়। প্রথম পাঠ ধরে নেয়, আড়ি পাতা হয় তারও নিচের শূন্যে। কুশাইরী আবু আলীর কথার চেয়ে সহজ একটি জবাব পছন্দ করেছেন: ছোড়ার আগে পর্যন্ত সেগুলো সাজ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Adornment That Also Guards",
+          "bn": "যে সাজ পাহারাও দেয়"
+        },
+        "p": [
+          {
+            "en": "Whichever reading one takes, the commentators agree on whom the missiles are for. Al-Baghawi says they are thrown at the devils when they try to steal a hearing. As-Sa'di says these are the devils who want to steal the news of heaven, and that Allah made the stars a guard over the sky against their snatching. The Muyassar calls them burning meteors for the devils who steal what is heard. Ibn Kathir sets the verse beside the opening of as-Saffat, 37:6 to 37:10, which treats the same subject.",
+            "bn": "যে পাঠই নেওয়া হোক, এই নিক্ষেপ কাদের জন্য, তাতে তাফসীরকারেরা একমত। বাগাভী বলেন, শয়তানরা যখন চুরি করে কথা শুনতে যায়, তখন তাদের দিকে এগুলো ছোড়া হয়। সা'দী বলেন, এরা সেই শয়তান, যারা আকাশের খবর চুরি করতে চায়। আল্লাহ তারাগুলোকে বানিয়েছেন আকাশের পাহারা, যাতে তারা খবর ছোঁ মেরে নিতে না পারে। মুয়াসসার এগুলোকে বলে জ্বালিয়ে দেওয়া উল্কা, যা চুরি করে শোনা শয়তানদের জন্য। ইবন কাসীর আয়াতটিকে পাশে রাখেন সূরা সাফফাতের শুরুর আয়াতগুলোর, ৩৭:৬ থেকে ৩৭:১০, যেখানে একই বিষয়ের কথা এসেছে।"
+          },
+          {
+            "en": "As-Sa'di's own wording joins the two pictures: he calls the stars the missiles, then speaks of these meteors that are thrown from the stars. Ma'arif al-Qur'an, citing al-Qurtubi, says the clause probably means that fiery matter coming from the stars is shot at the devils while the stars stay intact in their places, and that the devils are driven off before they can reach the stars. On both readings al-Qurtubi records, the lamps keep their light. They differ on how the throwing works and leave it there; so does this article.",
+            "bn": "সা'দীর নিজের ভাষাতেই দুই ছবি মিলে যায়। তিনি তারাগুলোকেই নিক্ষেপের বস্তু বলেন, আবার পরক্ষণে বলেন তারাদের থেকে ছোড়া এই উল্কাগুলোর কথা। মাআরিফুল কুরআন কুরতুবীর বরাতে বলে, অংশটির অর্থ সম্ভবত এই যে তারাদের থেকে বের হওয়া জ্বলন্ত কিছু শয়তানদের দিকে ছোড়া হয়, আর তারাগুলো নিজ নিজ জায়গায় অক্ষত থাকে। শয়তানরা তারাদের কাছে পৌঁছানোর আগেই তাদের তাড়িয়ে দেওয়া হয়। কুরতুবীর উল্লেখ করা দুই পাঠেই প্রদীপের আলো অটুট থাকে। নিক্ষেপটা ঠিক কীভাবে ঘটে, সে নিয়ে তাঁদের মতভেদ আছে, আর তাঁরা সেখানেই থেমেছেন। এ লেখাও সেখানেই থামছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Made for Three Things Only",
+          "bn": "শুধু তিন কাজের জন্য সৃষ্ট"
+        },
+        "p": [
+          {
+            "en": "At-Tabari, with his chain through Bishr, Yazid and Sa'id, brings a saying of Qatada on this verse. Allah created these stars, Qatada said, for three things: as an adornment for the nearest heaven, as missiles for the devils, and as signs by which people find their way. Whoever reads anything else into them has spoken by his own opinion, missed his share, lost his portion, and burdened himself with what he has no knowledge of. Ibn Kathir quotes the same words and says Ibn Jarir and Ibn Abi Hatim both recorded them.",
+            "bn": "তাবারী বিশর, ইয়াযীদ ও সাঈদের সূত্রে এ আয়াত প্রসঙ্গে কাতাদার একটি উক্তি আনেন। কাতাদা বলেছেন, আল্লাহ এই তারাগুলো সৃষ্টি করেছেন তিনটি কাজের জন্য: নিকটতম আকাশের সাজ হিসেবে, শয়তানদের দিকে ছোড়ার বস্তু হিসেবে, আর এমন আলামত হিসেবে যা দেখে মানুষ পথ খুঁজে পায়। এর বাইরে কেউ এগুলোর মধ্যে অন্য কোনো অর্থ খুঁজলে সে নিজের মনগড়া কথা বলল, নিজের প্রাপ্য হারাল, নিজের অংশ নষ্ট করল, আর এমন বোঝা কাঁধে নিল যার কোনো জ্ঞান তার নেই। ইবন কাসীর একই কথা উদ্ধৃত করেন এবং জানান, ইবন জারীর ও ইবন আবী হাতিম দুজনেই এটি বর্ণনা করেছেন।"
+          },
+          {
+            "en": "Al-Qurtubi's version differs in two places. The signs are signs to steer by on land and sea and for knowing the times. And whoever reads anything else into the stars has burdened himself with what he has no knowledge of, overstepped and done wrong. The three purposes sit close to the verse itself: the adornment is its first clause, the missiles its second, and the signs for travellers are the guidance in the darkness of land and sea that as-Sa'di named.",
+            "bn": "কুরতুবীর বর্ণনায় দুই জায়গায় পার্থক্য আছে। আলামতগুলো সেখানে স্থল ও সাগরে পথ চেনার জন্য, আর সময় জানার জন্যও। আর যে তারাদের মধ্যে অন্য কিছু খোঁজে, সে এমন বোঝা নিল যার জ্ঞান তার নেই, সে সীমা ছাড়াল এবং জুলুম করল। তিনটি উদ্দেশ্যই আয়াতের খুব কাছাকাছি। সাজের কথা আয়াতের প্রথম অংশে, নিক্ষেপের কথা দ্বিতীয় অংশে। আর পথিকের আলামত হলো সেই পথনির্দেশ, স্থল ও সাগরের অন্ধকারে যার কথা সা'দী বলেছেন।"
+          },
+          {
+            "en": "Al-Qurtubi follows Qatada with a sharper line from Muhammad ibn Ka'b: by Allah, no one on the earth has a star in the sky; but people take soothsaying as a path and use the stars as a pretext. His target is the belief that each person has a star of his own, and the fortune-telling built on it. Neither saying is a hadith of the Prophet ﷺ. Both are the words of early scholars on this verse, carried by the commentators who quote them.",
+            "bn": "কাতাদার পরে কুরতুবী মুহাম্মাদ ইবন কা'বের আরও ধারালো একটি কথা আনেন: আল্লাহর কসম, পৃথিবীর কোনো মানুষের আকাশে কোনো তারা নেই। কিন্তু লোকেরা গণকগিরিকে পথ বানায়, আর তারাকে বানায় অজুহাত। তাঁর নিশানা সেই বিশ্বাস, যাতে মনে করা হয় প্রত্যেক মানুষের নিজের একটা তারা আছে, আর সেই বিশ্বাসের উপর দাঁড়ানো ভাগ্য গণনা। এ দুটি উক্তির কোনোটিই নবী ﷺ-এর হাদীস নয়। দুটোই এ আয়াত নিয়ে প্রথম যুগের আলেমদের কথা, যা উদ্ধৃতকারী তাফসীরকারদের মাধ্যমে আমাদের কাছে এসেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sa'ir, the Kindled Fire",
+          "bn": "সাঈর, প্রজ্বলিত আগুন"
+        },
+        "p": [
+          {
+            "en": "The last clause turns from this world to the next: wa-a'tadna lahum 'adhab as-sa'ir, and We have prepared for them the punishment of the Blaze. Ibn Kathir pairs the two halves: We made this disgrace for the devils in this world, and prepared for them the punishment of the Blaze in the next. At-Tabari says it is prepared for the devils in the Hereafter, a fire kindled over them and stoked. Al-Baghawi and the Muyassar gloss as-sa'ir as the kindled fire, the Muyassar adding that they will suffer its heat.",
+            "bn": "শেষ অংশ এ দুনিয়া থেকে পরকালের দিকে ফেরে: ওয়া আ'তাদনা লাহুম আযাবাস সাঈর, আর আমি তাদের জন্য তৈরি রেখেছি জ্বলন্ত আগুনের শাস্তি। ইবন কাসীর দুই অংশকে জোড়া বাঁধেন। দুনিয়াতে শয়তানদের জন্য রাখা হয়েছে এই লাঞ্ছনা, আর আখিরাতে তাদের জন্য তৈরি জ্বলন্ত আগুনের শাস্তি। তাবারী বলেন, আখিরাতে শয়তানদের জন্য এটা তৈরি রাখা হয়েছে, এমন আগুন যা তাদের উপর জ্বালানো হবে আর উসকে দেওয়া হবে। বাগাভী ও মুয়াসসার আস-সাঈরের অর্থ করেন জ্বালানো আগুন। মুয়াসসার যোগ করে, তারা এর তাপ ভোগ করবে।"
+          },
+          {
+            "en": "Al-Qurtubi glosses the punishment of the Blaze as the fiercest burning, prepared for the devils, and then explains the word. It is said sa'artu an-nar, I kindled the fire, and the fire is then mas'ura, and also sa'ir, just as a woman killed is maqtula and also qatil. In other words, sa'ir, like qatil, is built on the pattern fa'il but carries the sense of something done to: a fire that has been kindled. The word returns in 67:10 and 67:11, in the phrase ashab as-sa'ir, the companions of the Blaze.",
+            "bn": "কুরতুবী জ্বলন্ত আগুনের শাস্তির অর্থ করেন সবচেয়ে তীব্র দহন, যা শয়তানদের জন্য তৈরি। তারপর শব্দটির ব্যাখ্যা দেন। আরবিতে বলা হয় সাআরতুন নার, আমি আগুন জ্বালালাম। তখন সেই আগুন মাস'ঊরা, আবার সাঈরও, ঠিক যেমন নিহত নারীকে মাকতূলা বলা হয়, কাতীলও বলা হয়। অর্থাৎ সাঈর শব্দের গড়ন কর্তার মতো, কিন্তু অর্থ কর্মের: যে আগুনকে জ্বালানো হয়েছে। শব্দটি আবার এসেছে ৬৭:১০ ও ৬৭:১১ আয়াতে, আসহাবুস সাঈর কথাটির ভেতরে, অর্থাৎ জ্বলন্ত আগুনের বাসিন্দা।"
+          },
+          {
+            "en": "As-Sa'di gives the reason and widens the circle. The devils face the Blaze, he says, because they rebelled against Allah and led His servants astray, and so their followers among the disbelievers are like them: Allah has prepared the punishment of the Blaze for them too. The very next verse, 67:6, turns to those who disbelieved in their Lord. The verse describes the end of the devils and of those who follow them. It licenses nothing against any living person or community, and who will be in the Fire is Allah's alone to judge.",
+            "bn": "সা'দী কারণটা বলেন, আর পরিধিটা আরেকটু বড় করেন। তাঁর কথায়, শয়তানদের এই পরিণতি কারণ তারা আল্লাহর অবাধ্য হয়েছে আর তাঁর বান্দাদের পথভ্রষ্ট করেছে। তাই কাফিরদের মধ্যে যারা তাদের অনুসারী, তারাও তাদের মতোই। আল্লাহ তাদের জন্যও জ্বলন্ত আগুনের শাস্তি তৈরি রেখেছেন। ঠিক পরের আয়াত ৬৭:৬ কথা বলে তাদের নিয়ে, যারা নিজেদের রবকে অস্বীকার করেছে। আয়াতটি শয়তান ও তাদের অনুসারীদের পরিণতির বর্ণনা দেয়, এর বেশি কিছু নয়। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। কে আগুনে যাবে, সে বিচার কেবল আল্লাহর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reading the Sky Rightly",
+          "bn": "আকাশ পড়ার সঠিক ধরন"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it, and none is quoted here. What they give instead is a way of looking. The sky the reader was sent to search in 67:3 and 67:4 turns out to be dressed with lamps, and those lamps, or what flies from near them, keep watch. The reader is not asked to settle how a meteor relates to a star; the commentators themselves left that open. The verse puts beauty and guarding in the same sky.",
+            "bn": "এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি, তাই এখানেও কোনো হাদীস উদ্ধৃত হয়নি। বরং তাফসীরগুলো দেয় দেখার একটা ভঙ্গি। ৬৭:৩ ও ৬৭:৪ পাঠককে যে আকাশে খুঁত খুঁজতে পাঠিয়েছিল, দেখা গেল সেটা প্রদীপে সাজানো। আর সেই প্রদীপ, কিংবা তার কাছ থেকে যা ছিটকে আসে, পাহারা দেয়। উল্কার সঙ্গে তারার সম্পর্ক কী, সেই মীমাংসা পাঠকের কাছে চাওয়া হয়নি। তাফসীরকারেরাও প্রশ্নটা খোলা রেখেছেন। আয়াত এক আকাশেই সৌন্দর্য আর পাহারা দুটোকে রেখেছে।"
+          },
+          {
+            "en": "Qatada's three purposes make a usable rule for anyone who looks up tonight. Take beauty from the stars, and let it turn the heart to the One who adorned them. Take direction from them on land and sea, as travellers always have. Take comfort that the news of heaven is guarded. Then stop, because past those three, in his words, lies only opinion and a lost portion. A night sky can be admired and steered by. It was never given a voice to tell anyone's fortune.",
+            "bn": "কাতাদার বলা তিনটি উদ্দেশ্য আজ রাতে যে কেউ উপরে তাকাবে, তার জন্য কাজের একটা নিয়ম হয়ে যায়। তারাদের কাছ থেকে সৌন্দর্য নিন, আর সেই সৌন্দর্য মনকে ফিরিয়ে দিক তাঁর দিকে, যিনি তাদের সাজিয়েছেন। স্থলে ও সাগরে তাদের দেখে পথ চিনুন, যেমন পথিকেরা চিরকাল চিনেছে। ভরসা রাখুন যে আকাশের খবর পাহারায় ঘেরা। তারপর থামুন। কারণ এই তিনটি কাজের বাইরে, তাঁর ভাষায়, আছে কেবল মনগড়া মত আর হারানো অংশ। রাতের আকাশ দেখে মুগ্ধ হওয়া যায়, পথও চেনা যায়। কিন্তু কারও ভাগ্য বলে দেওয়ার কোনো ভাষা তাকে কখনো দেওয়া হয়নি।"
+          }
+        ]
+      }
+    ]
+  },
   "67:8": {
     "sections": [
       {
