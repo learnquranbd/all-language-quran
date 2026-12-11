@@ -57441,6 +57441,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "On that Day even the angels speak only by leave, and only what is right. Train your tongue now on true words, above all the testimony that there is no god but Allah.",
     "lessonBn": "সেদিন ফেরেশতারাও অনুমতি ছাড়া কথা বলবে না, আর বলবে কেবল যথার্থ কথা। তাই এখন থেকেই জিহ্বাকে সত্য কথায় অভ্যস্ত করুন, সবার আগে লা ইলাহা ইল্লাল্লাহর সাক্ষ্যে।"
+  },
+  "78:30": {
+    "reflectionEn": "Five Arabic words close the account of those who expected no reckoning: so taste, for We will not increase you except in punishment. Until now the passage spoke about them. Here it turns and speaks to them, and the time for explaining is over; what remains is tasting. Even the word increase has only one content left. Read alone, the verse is pure dread. Read where it stands, it is the last line of a record in which everything was counted in writing. I have not reached that line. My record is still open, and my days still allow a turning back. So I ask what I keep adding to, day after day, and whether I would want its total read back to me.",
+    "reflectionBn": "পাঁচটি আরবি শব্দে শেষ হয় তাদের হিসাব, যারা কোনো হিসাবের আশা করত না: অতএব স্বাদ নাও, আমি তোমাদের শাস্তি ছাড়া আর কিছুই বাড়াব না। এতক্ষণ আয়াতগুলো তাদের কথা বলছিল। এখানে এসে কথা ঘুরে সরাসরি তাদের দিকে। বোঝানোর সময় ফুরিয়েছে, বাকি আছে শুধু স্বাদ নেওয়া। এমনকি 'বাড়ানো' শব্দটার ভেতরেও আর একটাই জিনিস অবশিষ্ট। আলাদা করে পড়লে আয়াতটি নিছক আতঙ্ক। কিন্তু যেখানে আছে সেখানে পড়লে বোঝা যায়, এটা এক খাতার শেষ লাইন, যে খাতায় সবকিছু গুনে গুনে লেখা হয়েছে। আমি এখনো সেই লাইনে পৌঁছাইনি। আমার খাতা এখনো খোলা, আমার দিনগুলোতে এখনো ফিরে আসার সুযোগ আছে। তাই নিজেকে জিজ্ঞেস করি, দিনের পর দিন আমি কীসের পাল্লা ভারী করে চলেছি, আর তার যোগফল আমাকে পড়ে শোনানো হলে আমি কি তা শুনতে চাইব?",
+    "pointsEn": [
+      "What am I adding to each day, and would I want its total read back to me?",
+      "Which warning have I heard so often that it no longer stops me?",
+      "When I hear a verse about the Fire, do I think first of other people or of my own record?",
+      "What would I change today if I truly believed the days for changing are counted?",
+      "Do I thank Allah that the door of turning back is still open to me, and do I walk through it?"
+    ],
+    "pointsBn": [
+      "প্রতিদিন আমি কীসের পাল্লা ভারী করছি? তার যোগফল আমাকে পড়ে শোনানো হলে আমি কি তা শুনতে চাইব?",
+      "কোন সতর্কবাণী এতবার শুনেছি যে এখন আর তা আমাকে থামায় না?",
+      "জাহান্নামের কোনো আয়াত শুনলে আমার মনে আগে আসে অন্য মানুষের কথা, নাকি নিজের আমলনামার কথা?",
+      "পরিবর্তনের দিনগুলো গোনা, এ কথা সত্যিই বিশ্বাস করলে আজ আমি কী বদলাতাম?",
+      "তওবার দরজা যে এখনো আমার জন্য খোলা, এর জন্য কি আল্লাহর শোকর করি? আর সে দরজা দিয়ে কি সত্যিই ঢুকি?"
+    ],
+    "lessonEn": "The verse speaks to people whose time for changing has ended. Yours has not: stop adding to what you would not want counted, and turn back to Allah while the record is open.",
+    "lessonBn": "আয়াতটি তাদের সম্বোধন করে, যাদের বদলানোর সময় শেষ। আপনার সময় শেষ হয়নি। যা গোনা হলে আপনি চাইবেন না, তা বাড়ানো বন্ধ করুন, আর খাতা খোলা থাকতেই আল্লাহর দিকে ফিরে আসুন।"
   }
 };
 

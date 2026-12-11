@@ -2067,6 +2067,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "78:30": {
+    "sections": [
+      {
+        "h": {
+          "en": "Where the Account Closes",
+          "bn": "খাতা বন্ধের পর পাঁচ শব্দ"
+        },
+        "p": [
+          {
+            "en": "Fa-dhuqu fa-lan nazidakum illa 'adhaba: so taste, for We will not increase you except in punishment. In Arabic it is five words, and it closes the passage of Surat an-Naba' that opened at 78:21 with Jahannam lying in wait. The verses just before it give the reasons. 78:27 says these people expected no reckoning, and 78:28 that they denied Allah's signs with a stubborn denial, a word the article on that verse takes up. Then 78:29 adds a single line: everything We have counted in writing. This verse follows from that record.",
+            "bn": "ফাযূকূ ফালান নাযীদাকুম ইল্লা আযাবা: অতএব স্বাদ নাও, আমি তোমাদের শাস্তি ছাড়া আর কিছুই বাড়াব না। আরবিতে পাঁচটি শব্দ। সূরা নাবার যে অংশ ৭৮:২১ আয়াতে ওত পেতে থাকা জাহান্নামের কথা দিয়ে শুরু হয়েছিল, তার সমাপ্তি এখানে। ঠিক আগের আয়াতগুলো কারণ জানিয়ে দেয়। ৭৮:২৭ বলে, এরা কোনো হিসাবের আশা করত না। ৭৮:২৮ বলে, আল্লাহর নিদর্শনকে তারা অস্বীকার করেছিল জেদ ধরে। সে শব্দটির আলোচনা ওই আয়াতের প্রবন্ধে আছে। তারপর ৭৮:২৯ যোগ করে একটিমাত্র লাইন: সবকিছুই আমি লিখে গুনে রেখেছি। এ আয়াত আসে সেই খাতার পরিণাম হিসেবে।"
+          },
+          {
+            "en": "The opening fa ties the command to what came before, and the way of speaking changes with it. Up to 78:29 the verses talk about these people from outside: they expected, they denied. Here the speech turns and faces them directly: taste, We will not increase you. What was a description becomes a sentence pronounced to the ones described. The commentators read it as words said to the people of the Fire inside the Fire, as the next section shows, and with it the account of the transgressors ends; 78:31 opens on the God-fearing.",
+            "bn": "শুরুর 'ফা' আদেশটিকে আগের কথার সঙ্গে বেঁধে দেয়। সেই সঙ্গে বলার ভঙ্গিও বদলে যায়। ৭৮:২৯ পর্যন্ত আয়াতগুলো এদের সম্পর্কে বলছিল বাইরে থেকে: তারা আশা করত না, তারা অস্বীকার করেছিল। এখানে এসে কথা সরাসরি তাদের মুখোমুখি: স্বাদ নাও, আমি তোমাদের বাড়াব না। যা ছিল বিবরণ, তা হয়ে গেল যাদের বিবরণ, তাদেরকেই শুনিয়ে দেওয়া রায়। তাফসীরকারেরা একে পড়েন জাহান্নামের ভেতরে জাহান্নামবাসীদের বলা কথা হিসেবে, পরের অংশে তা দেখা যাবে। আর এখানেই সীমালঙ্ঘনকারীদের বিবরণ শেষ। ৭৮:৩১ শুরু হয় মুত্তাকীদের কথা দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said to Them Inside Jahannam",
+          "bn": "জাহান্নামের ভেতরে শোনানো কথা"
+        },
+        "p": [
+          {
+            "en": "Who speaks, and when? The verse does not name the speaker, and the commentators supply only a passive. Ibn Kathir opens with the words it is said to the people of the Fire, and al-Baghawi likewise: it is said to them, so taste. At-Tabari fixes the moment more closely. It is said, he writes, to these disbelievers in Jahannam when they drink the hamim and the ghassaq, the scalding water and the foul discharge that 78:25 names as their only drink. The article on that verse explains both words; here they mark the hour of the address.",
+            "bn": "কে বলছেন, কখন বলছেন? আয়াতে বক্তার নাম নেই, তাফসীরকারেরাও শুধু কর্মবাচ্যে বলেন: বলা হবে। ইবন কাসীর শুরু করেন এভাবে: জাহান্নামবাসীদের বলা হবে। বাগাভীও একই কথা বলেন: তাদের বলা হবে, অতএব স্বাদ নাও। মুহূর্তটা তাবারী আরও নির্দিষ্ট করে দেন। তাঁর ভাষায়, জাহান্নামে এই কাফিরদের এ কথা বলা হবে যখন তারা হামীম আর গাসসাক পান করবে। ৭৮:২৫ আয়াত এ দুটিকেই তাদের একমাত্র পানীয় বলেছে: টগবগে ফুটন্ত পানি আর দুর্গন্ধময় পুঁজ-রস। শব্দ দুটির ব্যাখ্যা ওই আয়াতের প্রবন্ধে আছে। এখানে এরা শুধু জানিয়ে দেয়, কথাটা কোন সময়ে বলা হবে।"
+          },
+          {
+            "en": "The form of address changes with the commentator. Al-Muyassar inserts ayyuha al-kafirun, O disbelievers, into its paraphrase. As-Sa'di writes ayyuha al-mukadhdhibun, O you deniers, a word from the same root as the verb of 78:28, wa-kadhdhabu bi-ayatina kidhdhaba. Both are glosses: the Arabic of the verse has only the plural command. But they agree on who stands before the words. These are the people the preceding verses described, who did not expect a reckoning and met the signs with denial, now hearing the outcome spoken to their faces.",
+            "bn": "কাকে ডাকা হচ্ছে, সে ডাকের ভাষা তাফসীরভেদে বদলায়। মুয়াসসার তার ব্যাখ্যায় জুড়ে দেয় 'আইয়ুহাল কাফিরূন', হে কাফিররা। সা'দী লেখেন 'আইয়ুহাল মুকাযযিবূন', হে মিথ্যা প্রতিপন্নকারীরা। শব্দটি এসেছে ৭৮:২৮ আয়াতের ক্রিয়া 'ওয়া কাযযাবূ বিআয়াতিনা কিযযাবা'-র একই ধাতু থেকে। দুটোই ব্যাখ্যাকারের সংযোজন। আয়াতের আরবিতে আছে শুধু বহুবচনের আদেশটুকু। তবে কথাগুলো কাদের সামনে, তাতে দুজনেই একমত। এরা সেই লোক, যাদের কথা আগের আয়াতগুলো বলেছে। তারা হিসাবের আশা করেনি, নিদর্শন এলে অস্বীকার করেছে। এখন পরিণামের কথা তাদের মুখের ওপর শোনানো হচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tasting the Thing Denied",
+          "bn": "অস্বীকার করা জিনিসের স্বাদ"
+        },
+        "p": [
+          {
+            "en": "Dhuqu is a command to taste, and the verse does not say what is to be tasted. The commentators fill in the object in different words. At-Tabari: taste Allah's punishment, which you used to call a lie in the world. Ibn Kathir: taste what you are in. Al-Muyassar: taste the recompense of your deeds. As-Sa'di: taste this painful punishment and the lasting disgrace. None of them brings a new thing into the scene. Each names something the passage has already set out, from the boiling drink back to the denial that earned it.",
+            "bn": "যূকূ মানে স্বাদ নাও। কীসের স্বাদ, আয়াত তা বলে না। তাফসীরকারেরা সে ফাঁকটা পূরণ করেন ভিন্ন ভিন্ন শব্দে। তাবারী বলেন: আল্লাহর সেই শাস্তির স্বাদ নাও, দুনিয়ায় যাকে তোমরা মিথ্যা বলতে। ইবন কাসীর বলেন: যার ভেতরে আছ, তার স্বাদ নাও। মুয়াসসার বলে: তোমাদের আমলের প্রতিফলের স্বাদ নাও। সা'দী বলেন: এই যন্ত্রণাদায়ক শাস্তি আর স্থায়ী লাঞ্ছনার স্বাদ নাও। কেউই দৃশ্যে নতুন কিছু আনেন না। প্রত্যেকে এমন কিছুরই নাম নেন, যা এ অংশে আগেই বলা হয়ে গেছে, ফুটন্ত পানীয় থেকে শুরু করে যে অস্বীকারের কারণে তা জুটেছে সেই অস্বীকার পর্যন্ত।"
+          },
+          {
+            "en": "Al-Muyassar's word jaza', recompense, reaches back to 78:26, jaza'an wifaqa, a recompense that fits. Its paraphrase of 78:27 to 78:30 runs as a single sentence: they did not fear the Day of Reckoning, so they did not work for it; they denied what the messengers brought; everything was known to Us and written in the Preserved Tablet; so taste. At-Tabari's clause points the same way from another side. What they taste is the very punishment they called a lie, so the tasting answers the denial. What was once heard and rejected is now met.",
+            "bn": "মুয়াসসারের 'জাযা', অর্থাৎ প্রতিফল শব্দটি ফিরে যায় ৭৮:২৬ আয়াতের দিকে: জাযাআন ওয়িফাকা, যথাযথ প্রতিফল। ৭৮:২৭ থেকে ৭৮:৩০ পর্যন্ত আয়াতগুলোর ব্যাখ্যা মুয়াসসার দেয় একটানা এক বাক্যে। তারা হিসাবের দিনকে ভয় করত না, তাই তার জন্য আমল করেনি। রাসূলগণ যা এনেছিলেন, তা মিথ্যা বলেছিল। সবকিছু আমি জানতাম এবং লাওহে মাহফুযে লিখে রেখেছিলাম। অতএব স্বাদ নাও। তাবারীর কথাও অন্য দিক থেকে সেদিকেই ইঙ্গিত করে। যে শাস্তিকে তারা মিথ্যা বলত, সেটারই স্বাদ তারা নিচ্ছে। অস্বীকারের জবাব হয়ে এসেছে স্বাদ। একদিন যা শুনে প্রত্যাখ্যান করেছিল, আজ তার মুখোমুখি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Increase Pointing One Way",
+          "bn": "বৃদ্ধি কেবল এক দিকে"
+        },
+        "p": [
+          {
+            "en": "Fa-lan nazidakum illa 'adhaba. Lan denies the future, and illa after a denial restricts: there will be no increase for you except punishment. The sentence is built so that the increase has only one possible content. At-Tabari spells it out: We will not increase you except in punishment upon the punishment you are in, la takhfifan minhu wa-la tarfihan, no lightening of it and no relief. Al-Muyassar says the same in three Arabic words, 'adhaban fawqa 'adhabikum, punishment above your punishment. Neither leaves room for an increase of anything else.",
+            "bn": "ফালান নাযীদাকুম ইল্লা আযাবা। 'লান' ভবিষ্যতের অস্বীকার জানায়, আর অস্বীকারের পরে 'ইল্লা' এসে সীমা টেনে দেয়: তোমাদের জন্য শাস্তি ছাড়া আর কোনো বৃদ্ধি নেই। বাক্যটা এমনভাবে গড়া যে বৃদ্ধির ভেতরে আর একটাই জিনিস থাকতে পারে। তাবারী খুলে বলেন: যে শাস্তিতে তোমরা আছ, তার ওপর আরও শাস্তি ছাড়া কিছুই বাড়াব না। লা তাখফীফান মিনহু ওয়া লা তারফীহান: তাতে কোনো লাঘব নেই, কোনো স্বস্তিও নেই। মুয়াসসার একই কথা বলে আরবির তিনটি শব্দে: আযাবান ফাওকা আযাবিকুম, তোমাদের শাস্তির ওপর শাস্তি। অন্য কিছু বাড়ার জায়গা দুজনের কেউই রাখেননি।"
+          },
+          {
+            "en": "As-Sa'di reads the increase through time: at every time and every moment their punishment grows. Ibn Kathir reads it through kind. We will not increase you, he says, except in punishment min jinsihi, of its kind, and he cites 38:58 for it. The abridged English edition of Ibn Kathir renders the phrase as according to its type and then adds (of sin) in a bracket. That bracket is the translator's. The Arabic of Ibn Kathir has only of its kind, with no word for sin, so a reader of the English should not take the bracket as his.",
+            "bn": "সা'দী বৃদ্ধিটাকে দেখেন সময়ের হিসাবে: প্রতিটি সময়ে, প্রতিটি ক্ষণে তাদের শাস্তি বাড়তে থাকে। ইবন কাসীর দেখেন ধরনের হিসাবে। তিনি বলেন, আমি তোমাদের বাড়াব না, শুধু শাস্তি ছাড়া, মিন জিনসিহি, একই ধরনের শাস্তি। এর পক্ষে তিনি ৩৮:৫৮ আয়াত উল্লেখ করেন। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ কথাটির অনুবাদ করেছে 'তার ধরন অনুযায়ী', তারপর বন্ধনীতে জুড়ে দিয়েছে 'গুনাহের'। বন্ধনীটা অনুবাদকের। ইবন কাসীরের আরবিতে আছে শুধু 'একই ধরনের', গুনাহ বোঝায় এমন কোনো শব্দ নেই। তাই ইংরেজি পাঠক বন্ধনীর কথাটিকে ইবন কাসীরের কথা ভাববেন না।"
+          },
+          {
+            "en": "So the commentators do not quarrel here; they look at the increase from different sides. At-Tabari and al-Muyassar measure it in amount, as-Sa'di in time, Ibn Kathir in kind. At-Tabari alone says in so many words that there will be no lightening and no relief, and the others say nothing that softens it. Whether this verse bears on the ahqab, the ages of 78:23, is a separate question: the article on that verse reports the claim that it abrogates them and the answer given to that claim, and it is not repeated here.",
+            "bn": "তাই এখানে তাফসীরকারদের মধ্যে বিরোধ নেই। তাঁরা একই বৃদ্ধিকে দেখছেন ভিন্ন ভিন্ন দিক থেকে। তাবারী আর মুয়াসসার মাপেন পরিমাণে, সা'দী সময়ে, ইবন কাসীর ধরনে। লাঘব নেই, স্বস্তি নেই, এ কথা স্পষ্ট শব্দে বলেছেন শুধু তাবারী। বাকিরাও এমন কিছু বলেননি যা তা নরম করে। এ আয়াত ৭৮:২৩ আয়াতের 'আহকাব' অর্থাৎ যুগের পর যুগের সঙ্গে কোনো সম্পর্ক রাখে কি না, সেটা আলাদা প্রশ্ন। এ আয়াত সেগুলোকে রহিত করেছে, এমন দাবি এবং সে দাবির জবাব ওই আয়াতের প্রবন্ধে আছে। এখানে তার পুনরাবৃত্তি করা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Adding Met With Adding",
+          "bn": "বাড়ানোর জবাবে বাড়ানো"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an gives the increase a reason drawn from the life before. In the world, it says, they kept adding disbelief, and had death not overtaken them by force they would have gone on adding it; today their punishment is increased. The logic is a matching: the people who kept adding are met with adding. Ma'arif names no earlier authority for this reading in its passage on the verse, so it stands here as its own explanation, beside al-Muyassar's recompense of your deeds and the jaza'an wifaqa of 78:26.",
+            "bn": "মাআরিফুল কুরআন এ বৃদ্ধির কারণ খুঁজে পায় আগের জীবনে। তার ভাষায়, দুনিয়ায় তারা কুফর বাড়িয়েই চলছিল। মৃত্যু জোর করে থামিয়ে না দিলে তারা বাড়াতেই থাকত। তাই আজ তাদের শাস্তি বাড়ানো হচ্ছে। যুক্তিটা মিলিয়ে দেওয়ার: যারা কেবল বাড়িয়েই গেছে, তাদের জবাবও আসে বাড়িয়ে। এ আয়াতের আলোচনায় মাআরিফুল কুরআন এ ব্যাখ্যার জন্য পূর্ববর্তী কোনো আলিমের নাম নেয়নি। তাই এখানে এটি তার নিজের ব্যাখ্যা হিসেবেই রইল, মুয়াসসারের 'তোমাদের আমলের প্রতিফল' আর ৭৮:২৬ আয়াতের জাযাআন ওয়িফাকার পাশে।"
+          },
+          {
+            "en": "In each of these readings the increase answers something: the denial in at-Tabari, the deeds in al-Muyassar, the persistence in Ma'arif. The verse names no new sin of its own. The charge has already been laid out in the verses before it, and the last of them, 78:29, says only that everything has been counted in writing. The command then arrives with fa, so: the tasting follows from the record. As-Sa'di's every time and moment adds that the matching does not lapse with time, and at-Tabari's no relief adds that it is not eased.",
+            "bn": "প্রতিটি ব্যাখ্যায় বৃদ্ধি কোনো না কোনো কিছুর জবাব। তাবারীর কাছে অস্বীকারের, মুয়াসসারের কাছে আমলের, মাআরিফুল কুরআনের কাছে লেগে থাকার। আয়াতটি নিজে নতুন কোনো গুনাহের নাম নেয় না। অভিযোগ আগের আয়াতগুলোতেই সাজানো হয়ে গেছে। তার শেষটি, ৭৮:২৯, শুধু বলে যে সবকিছু লিখে গুনে রাখা হয়েছে। এরপর আদেশ আসে 'ফা' দিয়ে, অর্থাৎ অতএব। স্বাদ নেওয়াটা আসছে খাতা থেকেই। সা'দীর 'প্রতিটি সময়ে ও ক্ষণে' জানায়, এই মিলিয়ে দেওয়া সময়ের সঙ্গে ফুরিয়ে যায় না। আর তাবারীর 'স্বস্তি নেই' জানায়, তা হালকাও হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Companion Weighs the Verse",
+          "bn": "এক সাহাবীর চোখে আয়াতটি"
+        },
+        "p": [
+          {
+            "en": "The early report most closely tied to this verse is a Companion's judgement of it. At-Tabari gives it through Qatada, from Abu Ayyub al-Azdi, from 'Abd Allah ibn 'Amr: no verse came down upon the people of the Fire harsher than this one, so taste, for We will not increase you except in punishment. And he said: so they are in ever-increasing punishment forever. Ibn Kathir cites the same words from Qatada by the same route. It is the saying of 'Abd Allah ibn 'Amr himself, not a word raised to the Prophet ﷺ, and neither commentator grades it.",
+            "bn": "এ আয়াতের সঙ্গে সবচেয়ে ঘনিষ্ঠভাবে জড়ানো প্রাচীন বর্ণনাটি এক সাহাবীর মূল্যায়ন। তাবারী তা এনেছেন কাতাদা থেকে, তিনি আবু আইয়ুব আল-আযদী থেকে, তিনি আবদুল্লাহ ইবন আমর (রাঃ) থেকে: জাহান্নামবাসীদের ব্যাপারে এর চেয়ে কঠিন কোনো আয়াত নাযিল হয়নি, অতএব স্বাদ নাও, আমি তোমাদের শাস্তি ছাড়া আর কিছুই বাড়াব না। তিনি আরও বলেন: তারা চিরকাল শাস্তির বৃদ্ধির মধ্যেই থাকবে। ইবন কাসীর একই সূত্রে কাতাদা থেকে একই কথা উদ্ধৃত করেন। কথাটি আবদুল্লাহ ইবন আমর (রাঃ)-এর নিজের, নবী ﷺ পর্যন্ত পৌঁছানো কোনো বাণী নয়। আর দুই তাফসীরকারের কেউই এর মান নির্ণয় করেননি।"
+          },
+          {
+            "en": "At-Tabari adds a second route, also from Qatada, in which the link to the Companion is not named: dhukira lana, it was mentioned to us, that 'Abd Allah ibn 'Amr used to say no verse harsher than it had come down upon the people of the Fire. The closing clause differs slightly in this version: so they are in increase from Allah forever, where the first route has increase of punishment. Both routes, then, carry the same judgement, and both stop at the Companion. Neither puts the words in the Prophet's ﷺ mouth.",
+            "bn": "তাবারী কাতাদা থেকেই আরেকটি সূত্র আনেন। সেখানে সাহাবী পর্যন্ত মাঝের বর্ণনাকারীর নাম নেই, আছে শুধু 'যুকিরা লানা', আমাদের কাছে উল্লেখ করা হয়েছে। বলা হয়েছে, আবদুল্লাহ ইবন আমর (রাঃ) বলতেন, জাহান্নামবাসীদের ব্যাপারে এর চেয়ে কঠিন আয়াত নাযিল হয়নি। এ বর্ণনায় শেষ বাক্যটি একটু আলাদা: তারা চিরকাল আল্লাহর পক্ষ থেকে বৃদ্ধির মধ্যে থাকবে। প্রথম সূত্রে আছে শাস্তির বৃদ্ধি। দুই সূত্রই তাহলে একই মূল্যায়ন বহন করে, আর দুটোই থেমে যায় সাহাবী পর্যন্ত এসে। কোনোটিই কথাটা নবী ﷺ-এর মুখে তুলে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Raised Report, a Weak Narrator",
+          "bn": "নবী ﷺ পর্যন্ত টানা দুর্বল সূত্র"
+        },
+        "p": [
+          {
+            "en": "A second report raises the judgement to the Prophet ﷺ, and here Ibn Kathir himself warns against it. Ibn Kathir gives it from Ibn Abi Hatim, through Jasr ibn Farqad from al-Hasan, who said he asked Abu Barza al-Aslami about the harshest verse on the people of the Fire; in it Abu Barza names this verse and relates a comment of the Prophet ﷺ on it. Ibn Kathir closes with his own verdict: Jasr ibn Farqad is weak in hadith altogether. So the words attributed to the Prophet ﷺ in it are not quoted here, and nothing is built on them.",
+            "bn": "আরেকটি বর্ণনা এই মূল্যায়নকে নবী ﷺ পর্যন্ত নিয়ে যায়। কিন্তু এখানে ইবন কাসীর নিজেই সাবধান করে দেন। ইবন কাসীর এটি এনেছেন ইবন আবী হাতিম থেকে, জাসর ইবন ফারকাদের মাধ্যমে, তিনি হাসান থেকে। হাসান বলেন, তিনি আবু বারযা আল-আসলামী (রাঃ)-কে জাহান্নামবাসীদের জন্য সবচেয়ে কঠিন আয়াত সম্পর্কে জিজ্ঞেস করেছিলেন। বর্ণনায় আবু বারযা (রাঃ) এই আয়াতের নাম নেন এবং এ নিয়ে নবী ﷺ-এর একটি মন্তব্য বর্ণনা করেন। ইবন কাসীর শেষ করেন নিজের রায় দিয়ে: জাসর ইবন ফারকাদ হাদীসে পুরোপুরি দুর্বল। তাই এতে নবী ﷺ-এর নামে যে কথা আছে, তা এখানে উদ্ধৃত করা হলো না, তার ওপর কিছু দাঁড় করানোও হলো না।"
+          },
+          {
+            "en": "Al-Qurtubi gives the report in a shorter form, with no chain and no collection named, and follows it by citing 4:56 and 17:97, two verses on a punishment that is renewed. A bare report in a commentary does not establish a saying of the Prophet ﷺ, and Ibn Kathir's verdict on the chained version stands. No commentary fetched for this verse attaches a sound hadith to it, and none of them gives it an occasion of revelation. What the verse carries, it carries in its own words and in the Companion's judgement on them.",
+            "bn": "কুরতুবী বর্ণনাটি এনেছেন আরও সংক্ষেপে, কোনো সনদ বা সংকলনের নাম ছাড়া। তারপর তিনি ৪:৫৬ ও ১৭:৯৭ আয়াত উল্লেখ করেন, যে দুটি আয়াত বারবার নতুন হয়ে ওঠা শাস্তির কথা বলে। তাফসীরের পাতায় সনদহীন একটি বর্ণনা নবী ﷺ-এর বাণী প্রমাণ করে না। আর সনদসহ রূপটির ব্যাপারে ইবন কাসীরের রায় বহাল থাকে। এ আয়াতের জন্য যত তাফসীর দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি, কোনোটিই এর শানে নুযূলও বলেনি। আয়াতের যা বলার, তা বলে তার নিজের শব্দ, আর সেই শব্দ নিয়ে সাহাবীর মূল্যায়ন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "While the Record Stays Open",
+          "bn": "খাতা খোলা থাকতে থাকতেই"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an marks what comes next: thus far the punishment of the disbelievers was depicted, and from here the reward and blessings of the righteous believers. The very next verse, 78:31, begins inna lil-muttaqina mafaza, for the God-fearing there is a place of winning, and the gardens of 78:32 and the speech without falsehood of 78:35 follow; the articles on those verses take them up. The surah sets the two endings side by side, and the verse of increase is heard with its opposite close behind it.",
+            "bn": "মাআরিফুল কুরআন জানিয়ে দেয় এরপর কী আসছে: এতক্ষণ কাফিরদের শাস্তির ছবি আঁকা হলো, এবার নেককার মুমিনদের প্রতিদান আর নিয়ামতের কথা। ঠিক পরের আয়াত ৭৮:৩১ শুরু হয় 'ইন্না লিলমুত্তাকীনা মাফাযা' দিয়ে: মুত্তাকীদের জন্য আছে সাফল্যের ঠিকানা। তারপর আসে ৭৮:৩২ আয়াতের বাগান আর ৭৮:৩৫ আয়াতের মিথ্যা-অসারতাহীন কথাবার্তা। সেগুলোর আলোচনা ওই আয়াতগুলোর প্রবন্ধে আছে। সূরাটি দুটি পরিণাম পাশাপাশি রাখে। ফলে বৃদ্ধির এই আয়াত শোনার পরপরই কানে আসে তার বিপরীত চিত্র।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes what will be said on the Day to the people of the Fire, as the passage describes them: those who expected no reckoning and denied Allah's signs. It licenses nothing against any living person or community. It gives no one the right to decide who those people will be, to hurl its words at a neighbour, or to treat anyone in this world as already sentenced. That judgement belongs to Allah alone, on the Day, according to the record He has kept.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি বর্ণনা করে, সেদিন জাহান্নামবাসীদের কী বলা হবে। আর জাহান্নামবাসী বলতে এ অংশ যাদের বর্ণনা দিয়েছে, তারা হিসাবের আশা করেনি, আল্লাহর নিদর্শন অস্বীকার করেছে। আজকের কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে আয়াতটি কোনো কিছুরই অনুমতি দেয় না। কারা সেই লোক হবে, তা ঠিক করার অধিকার এ আয়াত কাউকে দেয় না। প্রতিবেশীর দিকে এর শব্দ ছুড়ে মারার, কিংবা দুনিয়ার কাউকে আগেভাগেই দণ্ডিত ধরে নেওয়ার অধিকারও দেয় না। সে বিচার কেবল আল্লাহর, সেই দিনে, তাঁর রাখা খাতা অনুযায়ী।"
+          },
+          {
+            "en": "For the reader, the verse stands at a point its hearers can no longer step back from. They are told to taste; the time for answering has gone. The listener today still has what they lost: days in which the record is open and turning back to Allah is still possible. Ma'arif's reading gives the lesson its shape. If persistence in denial is what the increase answers, then what a person keeps adding to, day after day, is the thing to watch. A verse that 'Abd Allah ibn 'Amr called the harshest is best heard while it can still change something.",
+            "bn": "পাঠকের জন্য আয়াতটি এমন এক জায়গায় দাঁড়িয়ে, যেখান থেকে এর শ্রোতারা আর পিছিয়ে আসতে পারে না। তাদের বলা হচ্ছে স্বাদ নিতে। জবাব দেওয়ার সময় চলে গেছে। আজকের শ্রোতার হাতে কিন্তু এখনো সেটা আছে, যা তারা হারিয়েছে: এমন দিন, যখন খাতা খোলা, আল্লাহর দিকে ফেরার পথও খোলা। মাআরিফুল কুরআনের ব্যাখ্যা শিক্ষাটাকে একটা আকার দেয়। অস্বীকারে লেগে থাকাই যদি বৃদ্ধির কারণ হয়, তবে দিনের পর দিন মানুষ কীসের পাল্লা ভারী করছে, নজর রাখার জিনিস সেটাই। যে আয়াতকে আবদুল্লাহ ইবন আমর (রাঃ) সবচেয়ে কঠিন বলেছেন, তা শোনার সবচেয়ে ভালো সময় এখন, যখন তা এখনো কিছু বদলাতে পারে।"
+          }
+        ]
+      }
+    ]
+  },
   "78:32": {
     "sections": [
       {
