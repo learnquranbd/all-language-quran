@@ -58055,6 +58055,24 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Hold what you gather lightly: the earth it rests on will be pounded flat. Turn the love of wealth into care for the orphan and the poor while you still can.",
     "lessonBn": "যা জমান, আলগা হাতে ধরুন। যে মাটির উপর তা রাখা, সেই মাটিই একদিন চূর্ণ হয়ে সমান হয়ে যাবে। সময় থাকতেই সম্পদের ভালোবাসাকে ইয়াতীম আর মিসকিনের প্রতি যত্নে বদলে নিন।"
+  },
+  "91:4": {
+    "reflectionEn": "Wal-layli idha yaghshaha: and by the night when it covers it. The fourth oath of the surah turns from light to its leaving. Every evening the sun sworn by in the first verse goes down, its brightness is taken away, the horizons darken, and the dark settles over the face of the earth and everything on it. No one hurries it and no one holds it back. It came yesterday, it will come tonight, on time, without being asked. The surah swears by this before it speaks of the soul. A world that goes dark on schedule has not been abandoned; it is being kept. When the light leaves my day, do I notice the One who keeps it?",
+    "reflectionBn": "ওয়াল লাইলি ইযা ইয়াগশাহা: শপথ রাতের, যখন তা ঢেকে নেয়। সূরার চতুর্থ শপথ আলো থেকে সরে আসে আলোর বিদায়ে। প্রথম আয়াতে যে সূর্যের শপথ, প্রতি সন্ধ্যায় তা ডুবে যায়। তার উজ্জ্বলতা কেড়ে নেওয়া হয়, দিগন্ত কালো হয়ে আসে, আর পৃথিবীর বুকে ও তার উপরের সবকিছুতে অন্ধকার নেমে আসে। কেউ তাকে তাড়া দেয় না, কেউ আটকেও রাখে না। গতকাল এসেছিল, আজ রাতেও আসবে, ঠিক সময়ে, কারও ডাকের অপেক্ষা না করে। আত্মার কথা বলার আগে সূরাটি এরই শপথ করে। যে দুনিয়া নির্ধারিত সময়ে অন্ধকার হয়, তাকে কেউ ফেলে যায়নি, বরং কেউ তাকে সযত্নে ধরে রেখেছেন। দিনের আলো যখন আমাকে ছেড়ে যায়, যিনি এই নিয়ম ধরে রেখেছেন, তাঁর কথা কি আমার মনে পড়ে?",
+    "pointsEn": [
+      "When did I last watch the light go at sunset and think of the One who orders it, instead of simply switching on a lamp?",
+      "The night covers what the day displayed. What do I do with the hours that no one else sees?",
+      "If darkness that arrives on time is a sign of a Maker who knows and is able, what does my fear of the dark stretches in my own life say about my trust in Him?",
+      "The surah moves from sun, moon, day and night to the soul. Which of my own daily rhythms, sleep, prayer and work, have I let fall out of order?"
+    ],
+    "pointsBn": [
+      "শেষ কবে সূর্যাস্তে আলো সরে যেতে দেখে আমি তার নিয়ন্তার কথা ভেবেছি? নাকি শুধু বাতি জ্বালিয়ে দিয়েই কাজ সেরেছি?",
+      "দিন যা দেখিয়ে দিয়েছিল, রাত তা ঢেকে নেয়। যে সময়টা আর কেউ দেখে না, সেই সময়ে আমি কী করি?",
+      "ঠিক সময়ে আসা অন্ধকার যদি এমন স্রষ্টার নিদর্শন হয়, যিনি সব জানেন ও সব পারেন, তাহলে জীবনের অন্ধকার পর্বগুলো নিয়ে আমার ভয় তাঁর উপর আমার ভরসা সম্পর্কে কী বলে?",
+      "সূর্য, চাঁদ, দিন আর রাত পেরিয়ে সূরাটি পৌঁছায় আত্মায়। ঘুম, নামাজ, কাজ, আমার দৈনন্দিন ছন্দের কোনগুলো আমি এলোমেলো হতে দিয়েছি?"
+    ],
+    "lessonEn": "The night that covers the sun keeps its appointed time every evening; let that order remind you of the One who orders it, and worship Him alone.",
+    "lessonBn": "যে রাত সূর্যকে ঢেকে নেয়, প্রতি সন্ধ্যায় সে তার নির্ধারিত সময় মেনে চলে। এই নিয়ম আপনাকে মনে করিয়ে দিক তাঁর কথা, যিনি এ নিয়ম বেঁধে দিয়েছেন, আর ইবাদত করুন কেবল তাঁরই।"
   }
 };
 

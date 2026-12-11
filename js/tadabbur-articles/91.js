@@ -163,6 +163,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "91:4": {
+    "sections": [
+      {
+        "h": {
+          "en": "Night Joins the Oaths",
+          "bn": "শপথে এবার রাত"
+        },
+        "p": [
+          {
+            "en": "Wal-layli idha yaghshaha: and by the night when it covers it. Three Arabic words make one of the surah's opening oaths, and Ma'arif al-Qur'an introduces the verse in plain terms: the fourth oath is taken thus. The first three verses have held up the sun and its brightness, the moon when it follows it, and the day when it displays it. This verse brings the last of the four, the night, and with it the first darkness in a surah that opened in full light.",
+            "bn": "ওয়াল লাইলি ইযা ইয়াগশাহা: শপথ রাতের, যখন তা ঢেকে নেয়। আরবিতে মাত্র তিনটি শব্দ, আর তাতেই সূরার শুরুর শপথগুলোর একটি। মাআরিফুল কুরআন আয়াতটি পরিচয় করিয়ে দেয় সোজা কথায়: চতুর্থ শপথটি এভাবে। প্রথম তিন আয়াতে এসেছে সূর্য ও তার কিরণ, তার পেছনে আসা চাঁদ, আর তাকে উদ্ভাসিত করা দিন। এবার আসে চারটির শেষটি, রাত। পূর্ণ আলোয় শুরু হওয়া সূরায় এই প্রথম অন্ধকার নামে।"
+          },
+          {
+            "en": "The verse keeps the surah's sound. Like every verse from 91:1 to 91:10, it ends on -ha, a feminine pronoun that can mean her or it. So the question each commentator must answer here is small and exact: to what does the -ha of yaghshaha return? What is it that the night covers? The tafsirs fetched for this verse give two answers. The sections below set out each answer with the names that hold it, and leave the choice between them where the commentators leave it.",
+            "bn": "আয়াতটি সূরার ধ্বনি ধরে রাখে। ৯১:১ থেকে ৯১:১০ পর্যন্ত প্রতিটি আয়াতের মতো এটিও শেষ হয় -হা দিয়ে, যা স্ত্রীলিঙ্গ সর্বনাম। তাই এখানে প্রত্যেক মুফাসসিরকে ছোট্ট অথচ সুনির্দিষ্ট এক প্রশ্নের জবাব দিতে হয়: ইয়াগশাহার -হা কার দিকে ফেরে? রাত আসলে ঢাকে কাকে? এ আয়াতের জন্য আনা তাফসীরগুলো দুটি উত্তর দেয়। নিচের অংশগুলোতে প্রতিটি উত্তর তার প্রবক্তাদের নামসহ রাখা হলো। কোনটি গ্রহণীয়, সে সিদ্ধান্ত যেখানে মুফাসসিরেরা খোলা রেখেছেন, এখানেও খোলা থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Covering the Setting Sun",
+          "bn": "ডুবন্ত সূর্যের উপর পর্দা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari paraphrases the verse in one line, speaking for its Author: and the night, when it covers the sun until it sets, and the horizons grow dark. On his reading the -ha is the sun of 91:1, the very thing the surah began with. The night does not arrive over nothing in particular; it comes over the light the listener was first asked to look at, and the sign that it has come is the darkening of the horizons all around.",
+            "bn": "তাবারী আয়াতটির অর্থ একটিমাত্র বাক্যে বলে দেন, আল্লাহর কথার ভাষ্য হিসেবে: শপথ রাতের, যখন তা সূর্যকে ঢেকে নেয়, যতক্ষণ না সূর্য অস্ত যায় আর দিগন্ত অন্ধকার হয়ে আসে। তাঁর পাঠে -হা হলো ৯১:১-এর সেই সূর্য, যা দিয়ে সূরাটি শুরু হয়েছিল। রাত কোনো অনির্দিষ্ট কিছুর উপর নামে না। শ্রোতাকে প্রথমে যে আলোর দিকে তাকাতে বলা হয়েছিল, রাত আসে ঠিক তারই উপর। আর রাত যে এসে গেছে, তার চিহ্ন হলো চারপাশের দিগন্তে নেমে আসা আঁধার।"
+          },
+          {
+            "en": "Al-Baghawi says nearly the same in fewer words: it covers the sun when it sets, and the horizons grow dark. Ibn Kathir gives the same gloss, but he opens it with qalu, they said, presenting it as what the commentators held rather than as a ruling of his own. The English abridgement of his tafsir keeps that framing: and they have said, meaning when it covers the sun, which takes place when the sun disappears and the horizons become dark.",
+            "bn": "বাগাভী প্রায় একই কথা বলেন আরও কম শব্দে: সূর্য যখন অস্ত যায়, রাত তাকে ঢেকে নেয়, আর দিগন্ত অন্ধকার হয়ে যায়। ইবন কাসীরও একই ব্যাখ্যা দেন, তবে শুরু করেন 'কালূ' বলে, অর্থাৎ 'তাঁরা বলেছেন'। মানে কথাটি তিনি নিজের রায় হিসেবে নয়, তাফসীরকারদের মত হিসেবে পেশ করেন। তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি সংস্করণেও এই ভঙ্গি রয়ে গেছে: তাঁরা বলেছেন, অর্থাৎ যখন তা সূর্যকে ঢেকে নেয়, আর তা ঘটে যখন সূর্য অদৃশ্য হয় এবং দিগন্ত অন্ধকার হয়ে আসে।"
+          },
+          {
+            "en": "At-Tabari also gives, with his chain through Bishr, Yazid and Sa'id, the comment of Qatada on the verse. It is a single clause: idha ghashshaha al-layl, when the night has covered her. Qatada restates the verse with the night named as the one doing the covering, and adds nothing to the pronoun. At-Tabari places the report straight after his own sun reading, but the clause itself does not name the sun or anything else; it leaves the -ha as the verse leaves it.",
+            "bn": "তাবারী বিশর, ইয়াযীদ ও সাঈদের সূত্রে এ আয়াত নিয়ে কাতাদার মন্তব্যও আনেন। মন্তব্যটি একটিমাত্র বাক্যাংশ: ইযা গাশশাহাল লাইল, যখন রাত তাকে ঢেকে ফেলেছে। কাতাদা আয়াতটিকেই আবার বলেন, শুধু ঢেকে দেওয়ার কাজটি যে রাতের, সেটা নাম ধরে স্পষ্ট করে দেন। সর্বনামের সঙ্গে কিছু যোগ করেন না। তাবারী বর্ণনাটি নিজের সূর্য-ব্যাখ্যার ঠিক পরেই রাখেন। কিন্তু কাতাদার বাক্যে সূর্যের নাম নেই, অন্য কিছুরও নেই। আয়াত -হা-কে যেমন রেখেছে, তিনিও তেমনই রাখেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Its Light Taken Away",
+          "bn": "কেড়ে নেওয়া আলো"
+        },
+        "p": [
+          {
+            "en": "What does it mean for the night to cover the sun? Two of the tafsirs answer by saying what the covering actually is. Al-Qurtubi gives the sun reading in a fuller clause and names its source: it covers the sun and takes away its light at its setting, a view he attributes to Mujahid and others. The word he uses for the setting, suqut, is the ordinary word for falling. The covering, on this account, is the loss of the sun's light as it drops from view.",
+            "bn": "রাত সূর্যকে ঢেকে নেয়, এর মানে কী? দুটি তাফসীর এর জবাব দেয় ঢেকে নেওয়াটা আসলে কী, তা বলে দিয়ে। কুরতুবী সূর্য-ব্যাখ্যাটি একটু বিস্তারিত বাক্যে দেন, আর উৎসেরও নাম বলেন: রাত সূর্যকে ঢেকে নেয় এবং অস্ত যাওয়ার সময় তার আলো নিয়ে যায়। মতটি তিনি মুজাহিদ ও অন্যদের বলে উল্লেখ করেন। অস্ত যাওয়া বোঝাতে তিনি যে শব্দ ব্যবহার করেন, সুকূত, তা পড়ে যাওয়ার সাধারণ শব্দ। এই ব্যাখ্যায় ঢেকে নেওয়া মানে চোখের আড়ালে নেমে যাওয়া সূর্যের আলো হারিয়ে যাওয়া।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an says the same thing from the watcher's side. Its rendering speaks of the night when it envelops him, meaning the sun, and its gloss reads: when it sets in, the brightness of the sun is concealed and only darkness prevails. Again the thing hidden is the brightness. On both accounts the verse points at something any listener could watch on any evening: the light withdrawn from the sky, the dark taking its place, and no hand but Allah's in the change.",
+            "bn": "মাআরিফুল কুরআন একই কথা বলে দর্শকের দিক থেকে। তার অনুবাদে আছে, রাত যখন তাকে, অর্থাৎ সূর্যকে, আচ্ছন্ন করে। আর ব্যাখ্যায় বলে: রাত যখন নেমে আসে, সূর্যের উজ্জ্বলতা আড়াল হয়ে যায়, থাকে শুধু অন্ধকার। এখানেও যা লুকিয়ে যায়, তা হলো উজ্জ্বলতা। দুই ব্যাখ্যাতেই আয়াতটি এমন এক দৃশ্যের দিকে ইশারা করে, যা যেকোনো শ্রোতা যেকোনো সন্ধ্যায় দেখতে পারেন: আকাশ থেকে আলো সরে যায়, তার জায়গা নেয় অন্ধকার, আর এই বদলে আল্লাহর হাত ছাড়া আর কারও হাত নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Or the Darkened Earth",
+          "bn": "নাকি আঁধারে ঢাকা জমিন"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi does not stop at the sun. He adds a second reading, introduced with wa qila, and it was said: it covers ad-dunya, the world, with darkness, so that the horizons grow dark. Then he names what that reading costs in grammar, in one short sentence: fal-kinayatu tarji'u ila ghayri madhkur, so the pronoun returns to something not mentioned. The world has not been named in the surah by this point; on this reading the listener supplies it from the scene itself.",
+            "bn": "কুরতুবী সূর্যে থেমে থাকেন না। 'ওয়া কীলা', অর্থাৎ 'আরও বলা হয়েছে', বলে তিনি দ্বিতীয় একটি ব্যাখ্যা আনেন: রাত দুনিয়াকে অন্ধকারে ঢেকে দেয়, ফলে দিগন্ত কালো হয়ে আসে। তারপর এক ছোট বাক্যে জানিয়ে দেন, ব্যাকরণে এ ব্যাখ্যার দাম কী: ফাল কিনায়াতু তারজিউ ইলা গাইরি মাযকূর, অর্থাৎ সর্বনামটি তখন এমন কিছুর দিকে ফেরে, যার উল্লেখ আগে হয়নি। সূরায় এ পর্যন্ত দুনিয়ার নাম আসেনি। এই পাঠে শ্রোতা দৃশ্যটি থেকেই তা বুঝে নেন।"
+          },
+          {
+            "en": "As-Sa'di takes this second line as his only gloss: it covers the face of the earth, so that whatever is on it is dark. The Muyassar, which paraphrases 91:1 to 91:10 as one passage, says nearly the same: and by the night when it covers the earth, so that what is on it becomes dark. Neither names the sun at this point, and neither comments on the pronoun. For both, the night's work is seen from below, on the ground and on everything the dark settles over.",
+            "bn": "সা'দী এই দ্বিতীয় ধারাটিকেই একমাত্র ব্যাখ্যা হিসেবে নেন: রাত জমিনের উপরিভাগ ঢেকে দেয়, ফলে তার উপর যা কিছু আছে সব অন্ধকারে ডুবে যায়। মুয়াসসার ৯১:১ থেকে ৯১:১০ একসঙ্গে এক অনুচ্ছেদে ব্যাখ্যা করে, আর সেখানে প্রায় একই কথা বলে: শপথ রাতের, যখন তা জমিন ঢেকে দেয়, ফলে তার উপরের সবকিছু অন্ধকার হয়ে যায়। এখানে দুজনের কেউই সূর্যের নাম নেন না, সর্বনাম নিয়েও কিছু বলেন না। দুজনের চোখেই রাতের কাজ দেখা হয় নিচ থেকে, মাটির উপর, আর যা কিছুর উপর আঁধার নেমে আসে তার উপর।"
+          },
+          {
+            "en": "So the tafsirs consulted here divide. At-Tabari, al-Baghawi and Ibn Kathir, with al-Qurtubi's report from Mujahid and with Ma'arif al-Qur'an, read the -ha as the sun. Al-Qurtubi's second reading takes it as the world, and as-Sa'di and the Muyassar take it as the earth and what is on it. Al-Qurtubi records both without ranking them in the text fetched here. The two readings describe the same nightfall, one from the sun's side and one from the ground's, and the pronoun is left open here as they leave it.",
+            "bn": "তাহলে এখানে দেখা তাফসীরগুলো দুই ভাগে ভাগ হয়ে যায়। তাবারী, বাগাভী ও ইবন কাসীর, সঙ্গে মুজাহিদ থেকে কুরতুবীর বর্ণনা এবং মাআরিফুল কুরআন, -হা বলতে সূর্য বোঝেন। কুরতুবীর দ্বিতীয় ব্যাখ্যায় তা দুনিয়া, আর সা'দী ও মুয়াসসারের মতে জমিন ও তার উপরের সবকিছু। এখানে আনা পাঠে কুরতুবী দুটিই লিখে রাখেন, কোনোটিকে অগ্রাধিকার দেন না। দুই ব্যাখ্যা একই সন্ধ্যার বর্ণনা দেয়, একটি সূর্যের দিক থেকে, অন্যটি মাটির দিক থেকে। মুফাসসিরেরা সর্বনামটি যেমন খোলা রেখেছেন, এখানেও তেমনই খোলা থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Verb Opens al-Layl",
+          "bn": "সূরা লাইলের প্রথম ক্রিয়া"
+        },
+        "p": [
+          {
+            "en": "The next surah opens with the same verb: wal-layli idha yaghsha, by the night when it covers, at 92:1. There no pronoun follows the verb, so the question of what is covered stands wider still. At-Tabari answers there that the night covers the day with its darkness, taking away its light. Al-Baghawi says the same: it covers the day with darkness and takes away its light. The Muyassar on 92:1 has it cover the earth and what is on it, and as-Sa'di says it spreads its darkness over all creation.",
+            "bn": "পরের সূরাটি খোলে একই ক্রিয়া দিয়ে: ওয়াল লাইলি ইযা ইয়াগশা, শপথ রাতের, যখন তা ঢেকে নেয়, ৯২:১। সেখানে ক্রিয়ার পরে কোনো সর্বনাম নেই, তাই কী ঢাকা পড়ে, প্রশ্নটা আরও খোলা। তাবারী সেখানে বলেন, রাত তার অন্ধকার দিয়ে দিনকে ঢেকে দেয় আর দিনের আলো নিয়ে যায়। বাগাভীও একই কথা বলেন: অন্ধকার দিয়ে দিনকে ঢেকে তার আলো নিয়ে যায়। ৯২:১-এ মুয়াসসার বলে, রাত জমিন ও তার উপরের সবকিছু ঢেকে দেয়। আর সা'দী বলেন, রাত তার অন্ধকার সমস্ত সৃষ্টির উপর ছড়িয়ে দেয়।"
+          },
+          {
+            "en": "Set side by side, the two verses show the readings shifting with the words around them. In 91:4, where a pronoun follows the verb and the sun was named in 91:1, at-Tabari and al-Baghawi read the sun. In 92:1, where no pronoun follows and the day is named in the very next verse, 92:2, they read the day. The Muyassar gives the earth in both places, and as-Sa'di gives the face of the earth here and all creation there. The verb is shared; the object moves with the text.",
+            "bn": "দুই আয়াত পাশাপাশি রাখলে দেখা যায়, আশপাশের শব্দের সঙ্গে ব্যাখ্যাও সরে যায়। ৯১:৪-এ ক্রিয়ার পরে সর্বনাম আছে, আর সূর্যের নাম এসেছে ৯১:১-এ। এখানে তাবারী ও বাগাভী বোঝেন সূর্য। ৯২:১-এ কোনো সর্বনাম নেই, আর দিনের নাম আসে ঠিক পরের আয়াত ৯২:২-এ। সেখানে তাঁরা বোঝেন দিন। মুয়াসসার দুই জায়গাতেই বলে জমিন। সা'দী এখানে বলেন জমিনের উপরিভাগ, আর সেখানে সমস্ত সৃষ্টি। ক্রিয়া একই, কিন্তু কী ঢাকা পড়ে, তা বদলায় পাঠের সঙ্গে সঙ্গে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Uncovered, Then Covered Again",
+          "bn": "উন্মোচনের পরে আবরণ"
+        },
+        "p": [
+          {
+            "en": "Within its own surah the verse answers the one before it. Wan-nahari idha jallaha, by the day when it displays it, at 91:3; wal-layli idha yaghshaha, by the night when it covers it, at 91:4. The Muyassar's paraphrase makes the pair plain: the day when it clears away the darkness and uncovers it, and the night when it covers the earth so that what is on it is dark. One uncovers, the other covers, and the two are sworn by side by side.",
+            "bn": "নিজের সূরার ভেতরে আয়াতটি তার আগের আয়াতের জবাব দেয়। ৯১:৩-এ ওয়ান নাহারি ইযা জাল্লাহা, শপথ দিনের, যখন তা তাকে উদ্ভাসিত করে। ৯১:৪-এ ওয়াল লাইলি ইযা ইয়াগশাহা, শপথ রাতের, যখন তা তাকে ঢেকে নেয়। মুয়াসসারের ব্যাখ্যায় জোড়াটি স্পষ্ট: দিন, যখন তা অন্ধকার সরিয়ে দিয়ে তা উন্মোচন করে, আর রাত, যখন তা জমিন ঢেকে দেয়, ফলে তার উপরের সবকিছু অন্ধকার হয়ে যায়। একটি খুলে দেয়, অন্যটি ঢেকে দেয়। আর দুটিরই শপথ আসে পাশাপাশি।"
+          },
+          {
+            "en": "Mujahid, in the English abridgement of Ibn Kathir, glosses jallaha as when it illuminates, and sets it beside 92:2, by the day as it tajalla. One difference of form is plain on the page: tala in 91:2 and jalla in 91:3 are past forms, while yaghsha in 91:4 is a present form. None of the commentaries fetched for this verse remarks on the change, so no reason for it is offered here. The text simply holds the two together, and the oaths then move straight on to the sky in 91:5.",
+            "bn": "ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে মুজাহিদ জাল্লাহার অর্থ বলেন, যখন তা আলোকিত করে। আর এটিকে তিনি মিলিয়ে দেখান ৯২:২-এর সঙ্গে, শপথ দিনের, যখন তা তাজাল্লা করে। আরবি পাঠে একটি পার্থক্য চোখে পড়ে: ৯১:২-এর তালা আর ৯১:৩-এর জাল্লা অতীতকালের রূপ, কিন্তু ৯১:৪-এর ইয়াগশা বর্তমানকালের। এ আয়াতের জন্য আনা কোনো তাফসীরই এ বদল নিয়ে কিছু বলে না, তাই এখানেও কোনো কারণ দাঁড় করানো হলো না। পাঠ শুধু দুটিকে একসঙ্গে রাখে, তারপর শপথগুলো সোজা চলে যায় ৯১:৫-এর আকাশে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reports Near the Verse",
+          "bn": "আয়াতের কাছাকাছি বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "No tafsir consulted here attaches a sound hadith to this verse. Ibn Kathir opens the surah with the hadith of Jabir, which he places in the two Sahihs, in which the Prophet ﷺ named Surah ash-Shams and Surah al-Layl, with Surah al-A'la, as recitations that would have suited Mu'adh's 'Isha' prayer. That report concerns the surah as a whole, not this verse in particular, and the article on 91:1 quotes al-Bukhari's wording from the page it was checked against.",
+            "bn": "এখানে দেখা কোনো তাফসীর এ আয়াতের সঙ্গে কোনো সহীহ হাদীস যুক্ত করে না। ইবন কাসীর সূরাটি শুরু করেন জাবির (রাঃ)-এর হাদীস দিয়ে, যা তিনি দুই সহীহ গ্রন্থের বলে উল্লেখ করেন। সেখানে নবী ﷺ সূরা আ'লার সঙ্গে সূরা শামস ও সূরা লাইলের নাম বলেছিলেন, মুআয (রাঃ)-এর ইশার নামাজে যেগুলো পড়া মানানসই হতো। বর্ণনাটি পুরো সূরা নিয়ে, বিশেষ করে এ আয়াত নিয়ে নয়। ৯১:১-এর প্রবন্ধে যাচাই করা পাতা থেকে বুখারীর ভাষ্য উদ্ধৃত আছে।"
+          },
+          {
+            "en": "Ibn Kathir's Arabic tafsir does relay one report at this verse. Through Baqiyya ibn al-Walid and Safwan it is traced to Yazid ibn Dhi Hamama, and Ibn Kathir notes that Ibn Abi Hatim recorded it. Its topic is nightfall and the fear the night stirs, and it is framed as words of the Lord. It is Yazid's report, not raised to the Prophet ﷺ, no grading accompanies it in the text fetched for this verse, and nothing in this article is built on it.",
+            "bn": "তবে ইবন কাসীরের আরবি তাফসীরে এ আয়াতের কাছে একটি বর্ণনা আছে। বাকিয়্যা ইবনুল ওয়ালীদ ও সাফওয়ানের সূত্রে তা পৌঁছায় ইয়াযীদ ইবন যী হামামা পর্যন্ত, আর ইবন কাসীর জানান, ইবন আবী হাতিম এটি বর্ণনা করেছেন। এর বিষয় রাতের আগমন আর রাত যে ভয় জাগায় তা, এবং কথাগুলো রবের বাণী হিসেবে পেশ করা। বর্ণনাটি ইয়াযীদের, নবী ﷺ পর্যন্ত পৌঁছায় না। এ আয়াতের জন্য আনা পাঠে এর কোনো মান নির্ণয়ও নেই। তাই এ প্রবন্ধের কোনো কথা এর উপর দাঁড় করানো হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Darkness That Keeps Time",
+          "bn": "সময় মেনে আসা আঁধার"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di does not end his comment at the gloss. He goes on: the succession of darkness and light, and of the sun and the moon, over this world, with order and precision, and in upholding what benefits Allah's servants, is the greatest proof that Allah knows all things and has power over all things, and that He alone is the One worshipped, every other object of worship being false. A verse about nightfall becomes, in his hands, an argument for worshipping Allah alone.",
+            "bn": "সা'দী শুধু শব্দের ব্যাখ্যা দিয়ে থামেন না। তিনি আরও বলেন: এই দুনিয়ার উপর অন্ধকার ও আলো, সূর্য ও চাঁদের পালাক্রমে আসা-যাওয়া, শৃঙ্খলা ও নিখুঁত নিয়মে, বান্দাদের কল্যাণ রক্ষা করে, এ হলো সবচেয়ে বড় প্রমাণ যে আল্লাহ সবকিছু জানেন, সবকিছুর উপর ক্ষমতাবান, আর একমাত্র তিনিই ইবাদতের যোগ্য, তিনি ছাড়া আর যার ইবাদত করা হয় সবই বাতিল। রাত নামার একটি আয়াত তাঁর হাতে হয়ে ওঠে একমাত্র আল্লাহর ইবাদতের পক্ষে যুক্তি।"
+          },
+          {
+            "en": "His argument rests on features he names: order, precision and benefit. The night that covers comes each evening at its time, gives way to the day in turn, and serves those who live under it. From those features as-Sa'di draws his conclusions: knowledge, power, and the right to be worshipped alone. He does not pair each feature with one conclusion, and none is paired for him here. His point stands without that: the regular coming of the dark is itself evidence, there to be read on any evening by anyone who looks.",
+            "bn": "তাঁর যুক্তি দাঁড়িয়ে আছে কয়েকটি বৈশিষ্ট্যের উপর, যেগুলোর নাম তিনি নিজেই বলেন: শৃঙ্খলা, নিখুঁততা আর কল্যাণ। ঢেকে দেওয়া রাত প্রতি সন্ধ্যায় নিজের সময়ে আসে, পালা এলে দিনের জন্য জায়গা ছেড়ে দেয়, আর তার নিচে যারা থাকে তাদের কাজে লাগে। এসব থেকে সা'দী তাঁর সিদ্ধান্তগুলো টানেন: জ্ঞান, ক্ষমতা, আর একক ইবাদতের অধিকার। প্রতিটি বৈশিষ্ট্যের সঙ্গে একটি করে সিদ্ধান্ত তিনি আলাদা করে মেলান না, এখানেও মেলানো হলো না। তাঁর মূল কথা তাতে দুর্বল হয় না: নিয়ম মেনে আঁধারের আসাটাই প্রমাণ, যে কেউ যেকোনো সন্ধ্যায় তা পড়ে নিতে পারেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Lamps Come On",
+          "bn": "যখন বাতি জ্বলে ওঠে"
+        },
+        "p": [
+          {
+            "en": "The verse asks little of its listener except attention. Many people now meet nightfall through a switch: the lamps come on and the change passes almost unnoticed. The surah instead swears by it, setting the coming of the dark among the signs it holds up before it turns to the soul in 91:7 and to success and failure in 91:9 and 91:10. Whether the -ha is the sun or the earth, the scene is the same: light withdrawn, horizons darkening, everything on the ground under one cover.",
+            "bn": "আয়াতটি শ্রোতার কাছে মনোযোগ ছাড়া প্রায় কিছুই চায় না। আজ অনেকের কাছে সন্ধ্যা আসে একটি সুইচের মাধ্যমে। বাতি জ্বলে ওঠে, আর বদলটা প্রায় চোখেই পড়ে না। সূরাটি অথচ এরই শপথ করে। ৯১:৭-এ আত্মার কথায় আর ৯১:৯ ও ৯১:১০-এ সফলতা ও ব্যর্থতার কথায় যাওয়ার আগে অন্ধকারের আগমনকে সে রাখে নিদর্শনগুলোর সারিতে। -হা সূর্য হোক বা জমিন, দৃশ্য একই: আলো সরে যায়, দিগন্ত কালো হয়, আর মাটির উপরের সবকিছু একই আবরণের নিচে চলে আসে।"
+          },
+          {
+            "en": "As-Sa'di's reading gives that attention somewhere to go. If the ordered succession of night and day is the greatest proof of Allah's knowledge and power, then every evening makes the case afresh, and the answer it asks for is worship of Him alone. A small practice follows from it: to stop at sunset, before reaching for any light, and see in the dark that arrives on time the order of the One who sends it, and then to pray as one who has seen it.",
+            "bn": "সা'দীর ব্যাখ্যা এই মনোযোগকে একটা গন্তব্য দেয়। রাত-দিনের নিয়মিত পালাবদল যদি আল্লাহর জ্ঞান ও ক্ষমতার সবচেয়ে বড় প্রমাণ হয়, তাহলে প্রতিটি সন্ধ্যা সেই প্রমাণ নতুন করে হাজির করে। আর এর যে জবাব চাওয়া হয়, তা হলো কেবল তাঁরই ইবাদত। এ থেকে একটা ছোট অভ্যাস গড়ে নেওয়া যায়। সূর্যাস্তের সময় বাতি জ্বালানোর আগে একটু থামুন। ঠিক সময়ে আসা অন্ধকারে দেখুন তাঁর নিয়ম, যিনি তা পাঠান। তারপর নামাজে দাঁড়ান এমন মানুষের মতো, যিনি তা দেখে এসেছেন।"
+          }
+        ]
+      }
+    ]
+  },
   "91:6": {
     "sections": [
       {
