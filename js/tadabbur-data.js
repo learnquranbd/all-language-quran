@@ -55603,6 +55603,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Everyone from the first generation to the last will be gathered to a known Day, and you are among them; live so that you are ready to be counted.",
     "lessonBn": "প্রথম প্রজন্ম থেকে শেষ প্রজন্ম পর্যন্ত সবাইকে এক নির্ধারিত দিনে একত্র করা হবে, আর আপনিও তাদের একজন। এমনভাবে জীবন কাটান, যেন হিসাবের দিনে প্রস্তুত থাকেন।"
+  },
+  "56:57": {
+    "reflectionEn": "Four Arabic words, spoken just after the surah has described the hospitality that awaits the deniers: We created you, so why do you not affirm it? The first half is a fact no listener can dispute. Nobody chose to exist, and nobody fashioned himself. The second half is a question, and it is not asking for information. It asks why a known beginning has not been allowed to vouch for the promised return. The evidence is not far away; it is the person hearing the question. So I ask myself whether I live as one who expects to be raised, or as one who has quietly set the return aside as too distant to plan around.",
+    "reflectionBn": "আরবিতে মাত্র চারটি শব্দ। ঠিক আগেই সূরা বলে দিয়েছে অস্বীকারকারীদের জন্য কেমন আপ্যায়ন অপেক্ষা করছে। তারপর আসে: আমিই তোমাদের সৃষ্টি করেছি, তবে কেন তোমরা সত্য বলে মানো না? প্রথম অংশটা এমন এক সত্য, যা কোনো শ্রোতা অস্বীকার করতে পারে না। কেউ নিজের অস্তিত্ব বেছে নেয়নি, কেউ নিজেকে গড়েনি। দ্বিতীয় অংশটা প্রশ্ন, তবে তথ্য জানতে চাওয়ার প্রশ্ন নয়। প্রশ্নটা হলো, জানা শুরুটা কেন প্রতিশ্রুত ফিরে আসার পক্ষে সাক্ষ্য দিতে পারছে না? প্রমাণ দূরে কোথাও নেই। প্রশ্ন যে শুনছে, প্রমাণ সে নিজেই। তাই নিজেকে জিজ্ঞেস করি: আমি কি এমনভাবে বাঁচি, যেন আবার উঠতে হবে? নাকি ফিরে আসার কথাটা চুপচাপ এক পাশে সরিয়ে রেখেছি, যেন এত দূরের ব্যাপার নিয়ে এখন ভাবার দরকার নেই?",
+    "pointsEn": [
+      "I did not make myself: when did I last let that plain fact shape how I think about my own return?",
+      "Is there something I affirm about the Hereafter with my tongue that my plans for this week quietly deny?",
+      "When the raising feels far off, do I turn back to the beginning I already know, or wait for a proof I have not been given?",
+      "Which ordinary gift, my breath, my sight, my waking each morning, could remind me daily of the One who made me without effort?",
+      "When I speak about those who deny the return, do I keep the verse's question pointed first at my own heart?"
+    ],
+    "pointsBn": [
+      "আমি নিজেকে নিজে বানাইনি। এই সোজা সত্যটাকে শেষ কবে নিজের ফিরে যাওয়ার ভাবনায় জায়গা দিয়েছি?",
+      "আখিরাতের এমন কোনো কথা কি আছে, যা মুখে মানি অথচ এ সপ্তাহের পরিকল্পনা চুপচাপ তা অস্বীকার করে?",
+      "পুনরুত্থান যখন দূরের মনে হয়, আমি কি নিজের জানা শুরুর দিকে ফিরে তাকাই, নাকি এমন প্রমাণের অপেক্ষায় থাকি যা আমাকে দেওয়া হয়নি?",
+      "নিঃশ্বাস, দৃষ্টি, প্রতিদিন সকালে জেগে ওঠা, এমন কোন সাধারণ নিয়ামত আমাকে রোজ মনে করিয়ে দিতে পারে সেই সত্তার কথা, যিনি কোনো ক্লান্তি ছাড়াই আমাকে সৃষ্টি করেছেন?",
+      "পুনরুত্থান অস্বীকারকারীদের নিয়ে কথা বলার সময় আমি কি আয়াতের প্রশ্নটা আগে নিজের অন্তরের দিকেই ঘুরিয়ে রাখি?"
+    ],
+    "lessonEn": "You did not make yourself; the One who began you without effort has said He will bring you back, so affirm the return and live as one who expects it.",
+    "lessonBn": "আপনি নিজেকে নিজে বানাননি। যিনি অনায়াসে আপনাকে শুরু করেছেন, তিনিই বলেছেন আবার ফিরিয়ে আনবেন। তাই ফিরে আসাকে সত্য বলে মানুন, আর সেই অপেক্ষা নিয়েই বাঁচুন।"
   }
 };
 

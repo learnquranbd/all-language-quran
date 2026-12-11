@@ -4291,6 +4291,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "56:57": {
+    "sections": [
+      {
+        "h": {
+          "en": "From the Feast to the Proof",
+          "bn": "আপ্যায়নের বর্ণনা থেকে প্রমাণে"
+        },
+        "p": [
+          {
+            "en": "Nahnu khalaqnakum fa-lawla tusaddiqun: We created you, so why do you not affirm the truth? In Arabic it is four words. It comes straight after 56:56, which closes the description of the deniers with this is their hospitality on the Day of Recompense. The surah has shown where denial ends; now it turns to reason with the denial itself. Ibn Kathir opens his comment by saying that Allah speaks here establishing the return, muqarriran li-l-ma'ad, and answering those who deny it.",
+            "bn": "নাহনু খালাকনাকুম ফা-লাওলা তুসাদ্দিকূন: আমিই তোমাদের সৃষ্টি করেছি, তবে কেন তোমরা সত্য বলে মানো না? আরবিতে মাত্র চারটি শব্দ। ঠিক আগের আয়াত ৫৬:৫৬ অস্বীকারকারীদের বর্ণনা শেষ করেছে এ কথায়: প্রতিদান দিবসে এই হবে তাদের আপ্যায়ন। অস্বীকারের পরিণতি কোথায় গিয়ে দাঁড়ায়, সূরা তা দেখিয়ে দিয়েছে। এবার সে সরাসরি অস্বীকারটার সঙ্গেই যুক্তিতে নামে। ইবন কাসীর তাঁর ব্যাখ্যা শুরু করেন এভাবে: আল্লাহ এখানে কথা বলছেন পুনরুত্থানকে প্রতিষ্ঠিত করে, মুকাররিরান লিল-মাআদ, আর যারা তা অস্বীকার করে তাদের জবাব দিয়ে।"
+          },
+          {
+            "en": "The other sources fetched for this verse place it the same way. As-Sa'di writes that Allah now mentions the rational proof, ad-dalil al-'aqli, for the raising. Ma'arif al-Qur'an notes that the surah has so far dealt with the three groups gathered on the Day and their reward and punishment, and says that with verse 57 begins a series of arguments for Allah's Oneness and His power to raise the dead. This verse is the opening claim of that series.",
+            "bn": "এ আয়াতের জন্য সংগ্রহ করা অন্য উৎসগুলোও আয়াতটিকে একই জায়গায় বসায়। সা'দী লেখেন, আল্লাহ এবার পুনরুত্থানের বুদ্ধিভিত্তিক প্রমাণ, আদ-দালীল আল-আকলী, উল্লেখ করছেন। মাআরিফুল কুরআন বলে, এ পর্যন্ত সূরা হাশরের ময়দানে সমবেত তিনটি দলের কথা আর তাদের পুরস্কার ও শাস্তির কথা বলেছে। তারপর জানায়, ৫৭ নম্বর আয়াত থেকে শুরু হচ্ছে একগুচ্ছ যুক্তি, আল্লাহর একত্ব আর মৃতকে জীবিত করার ক্ষমতার পক্ষে। এ আয়াত সেই ধারার প্রথম দাবি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "We, Before the Verb",
+          "bn": "ক্রিয়ার আগে 'আমরা'"
+        },
+        "p": [
+          {
+            "en": "The verse opens with nahnu, We, before the verb khalaqnakum, We created you. Ibn Kathir: We began your creation after you were not a thing worth mentioning, shay'an madhkura. At-Tabari: We created you, O people, when you were nothing, and brought you into being as human beings, basharan. As-Sa'di: We are the ones who brought you into existence after you were not a thing worth mentioning.",
+            "bn": "আয়াতের শুরু নাহনু দিয়ে, অর্থাৎ আমরা। তারপর ক্রিয়া খালাকনাকুম, আমরা তোমাদের সৃষ্টি করেছি। ইবন কাসীর: তোমরা যখন উল্লেখযোগ্য কিছুই ছিলে না, শাইআন মাযকূরা, তখন আমরা তোমাদের সৃষ্টির সূচনা করেছি। তাবারী: হে মানুষ, তোমরা কিছুই ছিলে না, আমরা তোমাদের সৃষ্টি করে মানুষ হিসেবে, বাশারান, অস্তিত্বে এনেছি। সা'দী: উল্লেখযোগ্য কিছু না থাকা অবস্থা থেকে আমরাই তোমাদের অস্তিত্বে এনেছি।"
+          },
+          {
+            "en": "As-Sa'di adds a phrase: min ghayri 'ajzin wa la ta'ab, without inability and without weariness. The point is not only that the making happened, but that it cost its Maker nothing. Al-Baghawi brings a gloss from Muqatil that turns to the listener instead: We created you when you were nothing, wa antum ta'lamuna dhalik, and you know that. On this line the premise is not taken on trust; the deniers already hold it.",
+            "bn": "সা'দী একটি কথা যোগ করেন: মিন গাইরি আজযিন ওয়া লা তাআব, কোনো অক্ষমতা ছাড়া, কোনো ক্লান্তি ছাড়া। শুধু সৃষ্টি হয়েছে, তা-ই নয়। সৃষ্টিকর্তার তাতে কোনো কষ্টই হয়নি। বাগাভী মুকাতিলের একটি ব্যাখ্যা আনেন, যা শ্রোতার দিকে ফেরে: তোমরা কিছুই ছিলে না, আমরা তোমাদের সৃষ্টি করেছি, ওয়া আনতুম তা'লামূনা যালিক, আর তোমরা তা জানো। এ ব্যাখ্যায় যুক্তির ভিত্তিটা কারও কথায় মেনে নেওয়ার জিনিস নয়। অস্বীকারকারীদের হাতে তা আগে থেকেই আছে।"
+          },
+          {
+            "en": "The Arabic of the passage carries a pattern worth noticing. Nahnu opens this verse, opens 56:60 and opens 56:73, and it closes each of the four contrasts that answer the surah's questions: am nahnu al-khaliqun in 56:59, and the same shape in 56:64, 56:69 and 56:72. Each proof in the passage thus ends by naming who did it. This verse sets the pronoun down first, before any of the evidence has been laid out.",
+            "bn": "এই অংশের আরবি গঠনে একটা নকশা চোখে পড়ার মতো। নাহনু দিয়ে শুরু হয়েছে এ আয়াত, ৫৬:৬০ আর ৫৬:৭৩ আয়াতও। আবার সূরার প্রশ্নগুলোর জবাবে যে চারটি তুলনা আসে, তার প্রতিটির শেষে আছে এই শব্দ: ৫৬:৫৯ আয়াতে আম নাহনুল খালিকূন, আর একই ছাঁচে ৫৬:৬৪, ৫৬:৬৯ ও ৫৬:৭২। ফলে প্রতিটি প্রমাণ শেষ হয় কাজটা কে করেছেন তাঁর নাম নিয়ে। আর এ আয়াত কোনো প্রমাণ সাজানোর আগেই সর্বনামটাকে সবার সামনে বসিয়ে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Quraysh, and Every Listener",
+          "bn": "কুরাইশ, আর প্রত্যেক শ্রোতা"
+        },
+        "p": [
+          {
+            "en": "Whom does the verse address? At-Tabari names them: Allah says this to the disbelievers of Quraysh, kuffar Quraysh, and to those who deny the raising, al-mukadhdhibin bi-l-ba'th. Yet inside the same gloss he writes ayyuha an-nas, O people, and the Muyassar uses that vocative too. So the sources hold two things together. The argument was put to a group who rejected the return, and its premise, that every listener was made from nothing, holds for anyone who hears it.",
+            "bn": "আয়াতটি কাদের উদ্দেশে? তাবারী নাম বলে দেন: আল্লাহ এ কথা বলছেন কুরাইশের কাফিরদের, কুফফারু কুরাইশ, আর যারা পুনরুত্থান অস্বীকার করত তাদের, আল-মুকাযযিবীনা বিল-বা'স। অথচ একই ব্যাখ্যার ভেতরে তিনি লেখেন আইয়ুহান নাস, হে মানুষ। মুয়াসসারও এই সম্বোধন ব্যবহার করে। ফলে উৎসগুলো দুটি কথা একসঙ্গে ধরে রাখে। যুক্তিটা তোলা হয়েছিল এমন এক দলের সামনে, যারা ফিরে আসা মানত না। কিন্তু যুক্তির ভিত্তি, প্রত্যেক শ্রোতাই শূন্য থেকে সৃষ্ট, যে-ই শুনুক তার বেলায় খাটে।"
+          },
+          {
+            "en": "Ibn Kathir frames the verse against a stated position. He calls the deniers ahl az-zaygh wa-l-ilhad, people of deviation and of turning from the truth, and quotes their words: when we die and have become dust and bones, shall we indeed be raised? He tags the line to as-Saffat 16; the abridged English Ibn Kathir tags it to 56:47, and the words occur in both. He says they spoke in denial and in deeming the raising far-fetched, and this article does not map his terms onto any modern label.",
+            "bn": "ইবন কাসীর আয়াতটিকে একটি ঘোষিত অবস্থানের বিপরীতে দাঁড় করান। অস্বীকারকারীদের তিনি বলেন আহলুয যাইগি ওয়াল-ইলহাদ, অর্থাৎ বিপথগামী আর সত্য থেকে সরে যাওয়া লোক। তারপর তাদের কথাটা উদ্ধৃত করেন: আমরা যখন মরে মাটি আর হাড় হয়ে যাব, তখনো কি আমাদের ওঠানো হবে? আরবি ইবন কাসীরে এর সূত্র সূরা সাফফাতের ১৬ নম্বর আয়াত। সংক্ষিপ্ত ইংরেজি ইবন কাসীর দেখায় ৫৬:৪৭, আর কথাটা দুই জায়গাতেই আছে। তিনি বলেন, তারা কথাটা বলেছিল মিথ্যা মনে করে আর পুনরুত্থানকে অসম্ভব রকম দূরের ভেবে। তাঁর এই শব্দগুলোকে এ লেখা আজকের কোনো পরিচয়ের সঙ্গে জুড়ে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Particle That Presses",
+          "bn": "যে অব্যয় তাগাদা দেয়"
+        },
+        "p": [
+          {
+            "en": "Fa-lawla tusaddiqun. At-Tabari, Ibn Kathir, al-Qurtubi, al-Baghawi and the Muyassar all gloss lawla with halla, why not. The particle does not ask whether the listeners believe; it asks why they have not, and presses for the thing left undone. As-Sa'di names the tone: for this reason, he says, Allah rebuked them, wabbakhahum, for not affirming the raising. The question is a reproach shaped as a question, and it leaves the listener to supply the answer himself.",
+            "bn": "ফা-লাওলা তুসাদ্দিকূন। তাবারী, ইবন কাসীর, কুরতুবী, বাগাভী আর মুয়াসসার সবাই লাওলার ব্যাখ্যা দেন হাল্লা দিয়ে, মানে কেন নয়? শ্রোতারা বিশ্বাস করে কি না, অব্যয়টি তা জানতে চায় না। জানতে চায়, কেন করেনি। যে কাজটা বাকি পড়ে আছে, তার জন্য তাগাদা দেয়। সুরটা ধরিয়ে দেন সা'দী: এ কারণেই আল্লাহ তাদের ভর্ৎসনা করেছেন, ওয়াব্বাখাহুম, পুনরুত্থানকে সত্য বলে না মানার জন্য। প্রশ্নের চেহারায় এ আসলে তিরস্কার। আর জবাবটা খুঁজে বের করার ভার শ্রোতার নিজের ওপরই ছেড়ে দেয়।"
+          },
+          {
+            "en": "The two verbs sit in different tenses. Khalaqnakum is past and complete: the creating is done and cannot be undone. Tusaddiqun is the present form, an affirmation still being withheld that could still be given. The verse sets a finished act beside an open refusal. The verb comes from the root s-d-q in its second, doubled form, and means to hold something or someone true. It means accepting a claim as true and its speaker as truthful.",
+            "bn": "দুটি ক্রিয়ার কাল আলাদা। খালাকনাকুম অতীত ও সম্পূর্ণ। সৃষ্টি হয়ে গেছে, তা আর ফেরানো যায় না। তুসাদ্দিকূন বর্তমানের রূপ। সত্য বলে মেনে নেওয়াটা এখনো আটকে আছে, আবার এখনো দেওয়া যায়। আয়াত একটি শেষ হয়ে যাওয়া কাজের পাশে রাখে একটি খোলা অস্বীকার। ক্রিয়াটি স-দ-ক ধাতুর, দ্বিতীয় রূপে, তাশদীদসহ। এর মানে কোনো কিছুকে বা কাউকে সত্য বলে ধরা, অর্থাৎ দাবিটাকে সত্য আর দাবিদারকে সত্যবাদী বলে মেনে নেওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Affirm What, and Whom",
+          "bn": "কী মানতে হবে, কার কথা"
+        },
+        "p": [
+          {
+            "en": "What is the listener asked to affirm? Most of the sources answer in a word: bi-l-ba'th, the raising. Ibn Kathir, al-Qurtubi, al-Baghawi and the Muyassar all gloss the clause as why then do you not affirm the raising? As-Sa'di reaches the same object through his rebuke: they were reproached for not affirming the raising. On this reading the verse moves in one step from the first creation, which the listener cannot deny, to the second creation, which he does deny.",
+            "bn": "শ্রোতাকে কী সত্য বলে মানতে বলা হচ্ছে? বেশির ভাগ উৎস এক কথায় জবাব দেয়: বিল-বা'স, পুনরুত্থানকে। ইবন কাসীর, কুরতুবী, বাগাভী আর মুয়াসসার সবার ব্যাখ্যায় বাক্যটির মানে দাঁড়ায়: তবে কেন তোমরা পুনরুত্থানকে সত্য বলে মানো না? সা'দীও তাঁর ভর্ৎসনার কথায় একই জায়গায় পৌঁছান। পুনরুত্থান না মানার জন্যই তাদের তিরস্কার করা হয়েছে। এই পাঠে আয়াত এক লাফে চলে যায় প্রথম সৃষ্টি থেকে দ্বিতীয় সৃষ্টিতে। প্রথমটা শ্রোতা অস্বীকার করতে পারে না, দ্বিতীয়টা সে অস্বীকার করে বসে আছে।"
+          },
+          {
+            "en": "At-Tabari words the object differently. Why do you not affirm, he writes, the One who did that to you, in what He said to you: that He will raise you after your death and after your decay in your graves, as you were before you died, ka-hay'atikum. Here the affirmation is directed at a speaker. The listener is asked to take as truthful the One whose making he already lives inside, in a promise that One has made. The content is still the raising.",
+            "bn": "তাবারী বিষয়টা অন্যভাবে বলেন। তিনি লেখেন: যিনি তোমাদের সঙ্গে এ কাজ করেছেন, তাঁকে কেন সত্য বলে মানো না, তাঁর সেই কথায় যে তিনি তোমাদের মৃত্যুর পর, কবরে ক্ষয়ে যাওয়ার পর আবার ওঠাবেন, মৃত্যুর আগে যেমন ছিলে তেমন করে, কাহাইআতিকুম? এখানে সত্য বলে মানার লক্ষ্য একজন বক্তা। শ্রোতা যাঁর সৃষ্টির ভেতরেই বেঁচে আছে, তাঁকে তাঁর দেওয়া প্রতিশ্রুতিতে সত্যবাদী বলে মানতে বলা হচ্ছে। বিষয় এখনো পুনরুত্থানই।"
+          },
+          {
+            "en": "Al-Qurtubi adds a second reading, introduced with qila, it has been said: the meaning is We created your provision, so why do you not affirm that this is your food, if you do not believe? He gives it in one sentence and does not say what this points to. It stands in his text as a minority line beside his main gloss on the raising, and no other source fetched for this verse mentions it.",
+            "bn": "কুরতুবী আরেকটি পাঠ যোগ করেন, কীলা দিয়ে, অর্থাৎ বলা হয়েছে: মানে হলো, আমরা তোমাদের রিযিক সৃষ্টি করেছি, তবে ঈমান না আনলেও কেন মানো না যে এটা তোমাদের খাদ্য? তিনি কথাটা একটিমাত্র বাক্যে বলেন। 'এটা' বলতে কী বোঝানো হয়েছে, তা বলেন না। তাঁর লেখায় এটি সংখ্যালঘু মত, পুনরুত্থান নিয়ে তাঁর মূল ব্যাখ্যার পাশে রাখা। এ আয়াতের জন্য সংগ্রহ করা আর কোনো উৎস এর উল্লেখ করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Like the First, or Easier",
+          "bn": "প্রথমটার মতো, নাকি আরও সহজ"
+        },
+        "p": [
+          {
+            "en": "Why should the first making bear on the second? The sources give the reason in three registers. Al-Qurtubi is the briefest: because the return is like the beginning, li-anna al-i'ada ka-l-ibtida'. The two acts are of one kind, so whoever concedes the first has no ground for refusing the second. Ibn Kathir turns the point into a question: is not the One who had power over the beginning able to bring about the return, bi-tariq al-awla wa-l-ahra, all the more so and with better reason?",
+            "bn": "প্রথম সৃষ্টির সঙ্গে দ্বিতীয়টার সম্পর্ক কোথায়? উৎসগুলো কারণটা বলে তিনটি ভিন্ন সুরে। কুরতুবী সবচেয়ে সংক্ষেপে: কারণ ফিরিয়ে আনা শুরু করার মতোই, লি-আন্নাল ই'আদাতা কাল-ইবতিদা। দুটি কাজ একই জাতের। যে প্রথমটা মেনে নেয়, দ্বিতীয়টা অস্বীকার করার কোনো ভিত্তি তার থাকে না। ইবন কাসীর কথাটাকে প্রশ্নে পরিণত করেন: যিনি শুরু করতে পেরেছেন, তিনি কি ফিরিয়ে আনতে পারবেন না? বরং আরও বেশি করে, আরও জোরালো কারণে, বি-তারীকিল আওলা ওয়াল-আহরা।"
+          },
+          {
+            "en": "The difference is of emphasis, not a dispute. For al-Qurtubi the return matches the beginning; for Ibn Kathir it follows from it with greater force. The article on 56:62 sets out Ibn Kathir's all-the-more reasoning there and the verses he brings for the passage, 30:27, 19:67 and 36:77 to 36:79, so they are only named here. Each sets a beginning that no one can deny beside a return that was denied.",
+            "bn": "পার্থক্যটা জোরের, বিরোধের নয়। কুরতুবীর কাছে ফিরিয়ে আনা শুরুর সমান। ইবন কাসীরের কাছে তা শুরু থেকেই আরও জোরের সঙ্গে বেরিয়ে আসে। ৫৬:৬২ আয়াতের লেখায় ইবন কাসীরের এই 'আরও বেশি করে' যুক্তি আর পুরো অংশের জন্য তিনি যে আয়াতগুলো আনেন, সেগুলো বিস্তারিত আছে: ৩০:২৭, ১৯:৬৭, আর ৩৬:৭৭ থেকে ৩৬:৭৯। তাই এখানে শুধু নাম বলা হলো। প্রতিটিই এমন এক শুরুর পাশে রাখে, যা কেউ অস্বীকার করতে পারে না, এমন এক ফিরে আসা, যা অস্বীকার করা হয়েছিল।"
+          },
+          {
+            "en": "As-Sa'di's angle is the scale of what is already seen. He asks: is not He who is able to do that able to give life to the dead? Yes, he answers, He has power over all things. Then he gives the ground of the rebuke: they deny the raising while they witness what is greater and more far-reaching than it, ma huwa a'zam minhu wa ablagh. They see daily something larger than what they reject, and the verse asks why that sight has not done its work.",
+            "bn": "সা'দীর দৃষ্টি যা আগে থেকেই চোখের সামনে, তার মাপের দিকে। তিনি প্রশ্ন করেন: যিনি এটা পারেন, তিনি কি মৃতকে জীবিত করতে পারেন না? নিজেই জবাব দেন: অবশ্যই, তিনি সব কিছুর ওপর ক্ষমতাবান। তারপর বলেন ভর্ৎসনার কারণ: তারা পুনরুত্থান অস্বীকার করে, অথচ নিজের চোখে দেখে এর চেয়েও বড় আর গভীর জিনিস, মা হুয়া আ'যামু মিনহু ওয়া আবলাগ। যা তারা অস্বীকার করে, তার চেয়ে বড় কিছু তারা রোজ দেখে। আয়াতের প্রশ্ন হলো, সেই দেখা কেন কাজে লাগল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Claim, Then Its Evidence",
+          "bn": "আগে দাবি, পরে সাক্ষ্য"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir marks the verse's place in the passage. After fa-lawla tusaddiqun, he writes, Allah then says, adducing proof against them, mustadillan 'alayhim, and he quotes 56:58 and 56:59: have you considered what you emit? Is it you who create it, or are We the Creator? This verse is the claim; the next two are its first and nearest evidence, drawn from the listener's own making. Ma'arif al-Qur'an, treating 56:57 to 56:59 together, likewise says the first argument is taken from a human being's birth.",
+            "bn": "অংশটির ভেতরে এ আয়াতের জায়গা ইবন কাসীর চিহ্নিত করে দেন। ফা-লাওলা তুসাদ্দিকূনের পর, তিনি লেখেন, আল্লাহ তাদের বিরুদ্ধে প্রমাণ দাঁড় করিয়ে বলেন, মুসতাদিল্লান আলাইহিম। তারপর তিনি উদ্ধৃত করেন ৫৬:৫৮ ও ৫৬:৫৯: তোমরা যে বীর্য নিক্ষেপ কর, ভেবে দেখেছ কি? তা কি তোমরা সৃষ্টি কর, নাকি আমরাই স্রষ্টা? এ আয়াত দাবি। পরের দুটি তার প্রথম ও সবচেয়ে কাছের সাক্ষ্য, নেওয়া হয়েছে শ্রোতার নিজের সৃষ্টি থেকে। মাআরিফুল কুরআনও ৫৬:৫৭ থেকে ৫৬:৫৯ একসঙ্গে আলোচনা করে বলে, প্রথম যুক্তিটা নেওয়া হয়েছে মানুষের জন্ম থেকে।"
+          },
+          {
+            "en": "The surah then asks four questions in one form, a-fa-ra'aytum, have you considered: the drop in 56:58, the seed sown in 56:63, the water drunk in 56:68 and the fire kindled in 56:71. They are not retold here. Ma'arif al-Qur'an reads the whole run as a call to look past apparent causes to the One behind them. This verse supplies the claim that each of those questions goes on to test.",
+            "bn": "এরপর সূরা একই ছাঁচে চারটি প্রশ্ন করে, আফারাআইতুম, ভেবে দেখেছ কি: ৫৬:৫৮ আয়াতে বীর্যের কথা, ৫৬:৬৩ আয়াতে বপন করা বীজ, ৫৬:৬৮ আয়াতে পান করার পানি, আর ৫৬:৭১ আয়াতে জ্বালানো আগুন। এখানে সেগুলো আবার বলা হলো না। মাআরিফুল কুরআন পুরো ধারাটিকে পড়ে এক আহ্বান হিসেবে: বাহ্যিক কারণগুলো পেরিয়ে তাকাও তাঁর দিকে, যিনি সেগুলোর পেছনে আছেন। ওই প্রশ্নগুলোর প্রতিটি যে দাবি যাচাই করে, এ আয়াত সেই দাবিটাই সামনে আনে।"
+          },
+          {
+            "en": "Fa-lawla returns twice more in the passage. Here it is tusaddiqun, why do you not affirm? In 56:62 it is tadhakkarun, why do you not remember? In 56:70, after the water that could have been made bitter, it is tashkurun, why do you not give thanks? Read in order, the three ask for belief in the return, memory of the beginning and gratitude for what sustains life between them. None of the tafsirs fetched for this verse attaches a hadith or a cause of revelation to it.",
+            "bn": "ফা-লাওলা এই অংশে আরও দুবার ফিরে আসে। এখানে তুসাদ্দিকূন: কেন সত্য বলে মানো না? ৫৬:৬২ আয়াতে তাযাক্কারূন: কেন মনে রাখো না? আর ৫৬:৭০ আয়াতে, যে পানিকে লোনা করে দেওয়া যেত তার কথার পর, তাশকুরূন: কেন শোকর করো না? পরপর পড়লে তিনটি চায় ফিরে আসায় ঈমান, শুরুর কথা মনে রাখা, আর মাঝের জীবন যা দিয়ে চলে তার জন্য কৃতজ্ঞতা। এ আয়াতের জন্য সংগ্রহ করা কোনো তাফসীর এর সঙ্গে কোনো হাদীস বা শানে নুযূল যুক্ত করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Denial Described, No One Named",
+          "bn": "অস্বীকারের বর্ণনা, কারও নাম নয়"
+        },
+        "p": [
+          {
+            "en": "The verse answers a stated denial of the raising. It describes what the text describes: a group who said the return could not happen, and an argument put to them. It licenses nothing against any living person or community. It does not tell the reader which neighbour is a denier, and it gives no warrant for treating anyone as one. At-Tabari's ayyuha an-nas points the other way: the question is addressed to every listener, the reader included.",
+            "bn": "আয়াতটি পুনরুত্থান নিয়ে একটি ঘোষিত অস্বীকারের জবাব দেয়। আয়াত শুধু তা-ই বলে, যা তাতে আছে: একদল বলেছিল ফিরে আসা সম্ভব নয়, আর তাদের সামনে একটি যুক্তি রাখা হয়েছিল। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। পাঠককে বলে না কোন প্রতিবেশী অস্বীকারকারী, কাউকে তেমন গণ্য করারও কোনো সনদ দেয় না। তাবারীর আইয়ুহান নাস বরং উল্টো দিকে আঙুল তোলে: প্রশ্নটা প্রত্যেক শ্রোতার জন্য, পাঠকও তার বাইরে নন।"
+          },
+          {
+            "en": "That is also where the question bites hardest. Few readers of this article deny the raising in words. Yet the gap the verse names, between a known beginning and an unaffirmed return, can open inside a believer too, wherever the return is professed but plays no part in how a day is spent. Muqatil's gloss, and you know that, fits here as well. What is missing is seldom knowledge. It is the step from what is known to what that knowledge requires.",
+            "bn": "প্রশ্নটা সবচেয়ে গভীরে বেঁধে এখানেই। এ লেখার পাঠকদের খুব কম জনই মুখে পুনরুত্থান অস্বীকার করেন। তবু আয়াত যে ফাঁকের কথা বলে, জানা শুরু আর না-মানা ফিরে আসার মাঝখানের ফাঁক, তা একজন মুমিনের ভেতরেও তৈরি হতে পারে। মুখে ফিরে আসার কথা স্বীকার করা হয়, অথচ দিনটা কীভাবে কাটবে তাতে সে কথার কোনো ভূমিকা থাকে না। মুকাতিলের ব্যাখ্যা, আর তোমরা তা জানো, এখানেও খাটে। সাধারণত অভাবটা জ্ঞানের নয়। অভাব হলো জানা কথা থেকে সেই জ্ঞানের দাবির দিকে এক পা এগোনো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Proof Each Person Carries",
+          "bn": "যে প্রমাণ সবাই বয়ে বেড়ায়"
+        },
+        "p": [
+          {
+            "en": "The verse puts the evidence where no one can mislay it. A person who wonders whether he will be raised is doing the wondering with a self he did not make. As-Sa'di's phrase, without inability or weariness, removes the last refuge, the sense that bringing back the dead would be too much. He who made a person from nothing, at no cost to Himself, has said He will restore him. To affirm that is to let the first fact speak for the second.",
+            "bn": "আয়াত প্রমাণটাকে এমন জায়গায় রাখে, যেখান থেকে তা হারানোর উপায় নেই। যে মানুষ ভাবে তাকে আবার ওঠানো হবে কি না, সে এই ভাবনাটা ভাবছে এমন এক সত্তা নিয়ে, যাকে সে নিজে বানায়নি। সা'দীর কথা, কোনো অক্ষমতা বা ক্লান্তি ছাড়া, শেষ আশ্রয়টুকুও সরিয়ে দেয়। মৃতকে ফিরিয়ে আনা খুব বেশি কঠিন, এমন ভাবনার আর জায়গা থাকে না। যিনি শূন্য থেকে মানুষকে বানিয়েছেন, তাতে তাঁর কোনো কষ্ট হয়নি, তিনিই বলেছেন তাকে আবার ফিরিয়ে আনবেন। এটা সত্য বলে মানা মানে প্রথম সত্যটাকে দ্বিতীয়টার পক্ষে সাক্ষ্য দিতে দেওয়া।"
+          },
+          {
+            "en": "In practice the verse asks for a habit of reasoning. When the return feels remote, begin with what is certain: I was not, then I was, and none of it was my doing. Let that thought reach the places where choices are made, in how time is spent, what is put off and how others are treated. The question fa-lawla tusaddiqun is then answered not in argument but in the way a life is ordered.",
+            "bn": "বাস্তবে আয়াত চায় ভাবনার একটা অভ্যাস। ফিরে আসাকে যখন দূরের মনে হয়, শুরু করুন যা নিশ্চিত তা দিয়ে: আমি ছিলাম না, তারপর হলাম, আর এর কিছুই আমার করা নয়। এই ভাবনাটা পৌঁছে দিন সেখানে, যেখানে সিদ্ধান্ত হয়: সময় কীভাবে কাটছে, কী পিছিয়ে রাখছি, মানুষের সঙ্গে কেমন আচরণ করছি। তখন ফা-লাওলা তুসাদ্দিকূন প্রশ্নের জবাব আসে তর্কে নয়, জীবনটা কীভাবে সাজানো হলো তাতে।"
+          }
+        ]
+      }
+    ]
+  },
   "56:60": {
     "sections": [
       {
