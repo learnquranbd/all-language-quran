@@ -619,6 +619,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "58:10": {
+    "sections": [
+      {
+        "h": {
+          "en": "Whispering Traced to Its Source",
+          "bn": "কানাকানির উৎস কোথায়"
+        },
+        "p": [
+          {
+            "en": "Innama an-najwa mina ash-shaytan: najwa, private conferring, is only from Shaytan. The verse does not stand alone. Just before it, 58:9 gives the believers a command: when you confer privately, do not confer in sin, aggression and disobedience to the Messenger, but in righteousness and taqwa. Verse 58:10 now explains what lies behind the forbidden kind and why it was forbidden. The word innama, only, narrows the source to one: this sort of whispering is not neutral talk that happens to go wrong.",
+            "bn": "ইন্নামান নাজওয়া মিনাশ শাইতান: নাজওয়া, অর্থাৎ গোপন শলাপরামর্শ, কেবল শয়তানের পক্ষ থেকে। আয়াতটি একা দাঁড়িয়ে নেই। ঠিক আগে ৫৮:৯ আয়াতে মুমিনদের প্রতি নির্দেশ এসেছে: তোমরা গোপনে পরামর্শ করলে গুনাহ, সীমালঙ্ঘন আর রাসূলের নাফরমানির পরামর্শ কোরো না, পরামর্শ করো নেকি ও তাকওয়ার। ৫৮:১০ এখন বলে দিচ্ছে নিষিদ্ধ সেই কানাকানির পেছনে কে আছে, আর কেন তা নিষিদ্ধ হলো। ইন্নামা শব্দটি উৎসকে একটিতে বেঁধে দেয়। এমন ফিসফিসানি নিরীহ আলাপ নয় যা ঘটনাচক্রে খারাপ দিকে মোড় নিয়েছে।"
+          },
+          {
+            "en": "The commentators explain how Shaytan stands behind talk that people themselves speak. Ibn Kathir says it issues from those who confer through Shaytan's enticement and his making it seem attractive. Al-Baghawi and al-Qurtubi gloss mina ash-shaytan as from the adorning of Shaytan. The Muyassar narrows the whispering to secret talk in sin and aggression, and calls it Shaytan's whispering: he makes it look fair and he drives people to it. The speakers are human; the push, in this reading, comes from elsewhere.",
+            "bn": "মানুষ নিজের মুখে যে কথা বলে, তার পেছনে শয়তান কীভাবে থাকে, তাফসীরকারেরা তা খুলে বলেন। ইবন কাসীর বলেন, যারা কানাকানি করে, তারা তা করে শয়তানের প্ররোচনায় আর তার সাজিয়ে দেখানোর ফলে। বাগাভী ও কুরতুবী মিনাশ শাইতানের অর্থ করেন: শয়তানের সাজিয়ে তোলা থেকে। মুয়াসসার কানাকানিকে সীমিত করে গুনাহ ও সীমালঙ্ঘনের গোপন আলাপে, আর বলে এটা শয়তানের ওয়াসওয়াসা। সে-ই তা সুন্দর করে দেখায়, সে-ই মানুষকে তাতে ঠেলে দেয়। মুখগুলো মানুষের, কিন্তু এ ব্যাখ্যায় ধাক্কাটা আসে অন্য জায়গা থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Answers to Which Najwa",
+          "bn": "কোন নাজওয়া, তিন জবাব"
+        },
+        "p": [
+          {
+            "en": "Which najwa is meant? At-Tabari says the people of knowledge differed and records three answers. The first: the hypocrites' conferring with one another. He gives it from Qatadah: the hypocrites used to whisper among themselves, it angered the believers and weighed on them, so Allah sent down this verse about it. He adds a report from Ma'mar in the same vein: when the Muslims saw the hypocrites withdraw to whisper together, it was hard on them, and the verse came down.",
+            "bn": "কোন নাজওয়ার কথা বলা হচ্ছে? তাবারী জানান, আলিমরা এ নিয়ে ভিন্নমত পোষণ করেছেন, আর তিনি তিনটি জবাব উল্লেখ করেন। প্রথম জবাব: মুনাফিকদের নিজেদের মধ্যে কানাকানি। এটি তিনি আনেন কাতাদা থেকে। মুনাফিকরা নিজেদের মধ্যে ফিসফিস করত, তাতে মুমিনরা রেগে যেতেন, ব্যাপারটা তাঁদের কাছে ভারী লাগত। তখন আল্লাহ এ নিয়ে আয়াতটি নাযিল করেন। একই সুরে তিনি মা'মারের একটি বর্ণনাও আনেন: মুনাফিকদের আলাদা হয়ে কানাকানি করতে দেখলে মুসলিমদের কষ্ট হতো, তখন আয়াতটি নাযিল হয়।"
+          },
+          {
+            "en": "The second answer comes from Ibn Zayd, whose report of men confiding their needs to the Prophet ﷺ while the land was at war is told in the article on 58:8. At-Tabari's version adds one detail that belongs to this verse: Iblis would come to people and tell them, they are only whispering about matters that have arisen and forces that have been gathered against you. Here the whispering is innocent in itself, and Shaytan's part is the rumour he builds on top of it.",
+            "bn": "দ্বিতীয় জবাবটি ইবন যায়দের। যুদ্ধাবস্থার সময় লোকেরা নিজেদের প্রয়োজনের কথা নবী ﷺ-কে একান্তে বলত, তাঁর এ বর্ণনা ৫৮:৮ আয়াতের প্রবন্ধে এসেছে। তাবারীর বর্ণনায় একটি বাড়তি কথা আছে, যা এ আয়াতেরই। ইবলীস লোকদের কাছে এসে বলত: ওরা তো কানাকানি করছে এমন সব ঘটনা নিয়ে যা ঘটে গেছে, আর এমন সব বাহিনী নিয়ে যা তোমাদের বিরুদ্ধে জড়ো করা হয়েছে। এখানে কানাকানিটা নিজে নির্দোষ। শয়তানের কাজ হলো তার উপর গুজবের দালান তোলা।"
+          },
+          {
+            "en": "The third answer moves the najwa into sleep. At-Tabari reports that 'Atiyyah was asked about dreams and said they come in three ranks: one is the whispering of Shaytan, and that is His saying, najwa is only from Shaytan; another is what a man tells himself by day and then sees at night; and another is like being taken by the hand. On this reading the verse speaks of the bad dream that grieves the sleeper when he wakes.",
+            "bn": "তৃতীয় জবাব নাজওয়াকে নিয়ে যায় ঘুমের ভেতরে। তাবারী বর্ণনা করেন, আতিয়্যাকে স্বপ্ন সম্পর্কে জিজ্ঞেস করা হলে তিনি বলেন, স্বপ্নের তিনটি স্তর। একটি শয়তানের ওয়াসওয়াসা, আর সেটাই আল্লাহর এ বাণী: নাজওয়া কেবল শয়তানের পক্ষ থেকে। আরেকটি হলো মানুষ দিনে মনে মনে যা ভাবে, রাতে তা-ই দেখে। আর একটি যেন হাত ধরে নিয়ে যাওয়ার মতো। এ পাঠে আয়াতটি সেই মন্দ স্বপ্নের কথা বলছে, যা ঘুম ভাঙার পর মানুষকে বিষণ্ন করে রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why At-Tabari Chose the First",
+          "bn": "তাবারী কেন প্রথমটি নিলেন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari judges the first answer the most correct: the hypocrites' conferring among themselves in sin and aggression. His reason is the order of the passage. Allah had just forbidden such najwa in 58:9, when you confer privately, do not confer in sin and aggression and disobedience to the Messenger; then He told the believers what harm lay in it for them and why He had forbidden it. Coming straight after that prohibition, he says, the verse describes this najwa as belonging to what had been forbidden.",
+            "bn": "তাবারী প্রথম জবাবটিকেই সবচেয়ে সঠিক মনে করেন: গুনাহ ও সীমালঙ্ঘন নিয়ে মুনাফিকদের পারস্পরিক কানাকানি। তাঁর যুক্তি অংশটির বিন্যাস। আল্লাহ ঠিক আগে ৫৮:৯ আয়াতে এমন নাজওয়া নিষেধ করেছেন: তোমরা গোপনে পরামর্শ করলে গুনাহ, সীমালঙ্ঘন আর রাসূলের নাফরমানির পরামর্শ কোরো না। তারপর মুমিনদের জানিয়েছেন এতে তাদের কী ক্ষতি আছে আর কেন তিনি তা নিষেধ করেছেন। তাবারী বলেন, নিষেধের ঠিক পরেই আসায় আয়াতটি এই নাজওয়াকে নিষিদ্ধ জিনিসেরই অংশ হিসেবে বর্ণনা করছে।"
+          },
+          {
+            "en": "Al-Qurtubi, without naming reporters, lists what the hypocrites' najwa did to the believers. They imagined that Muslims had been struck in the raiding parties; or the whisperers were joining together to plot against the Muslims; or they would confide in the Prophet ﷺ himself, and the Muslims supposed they were running them down before him. As-Sa'di reads the najwa as the conferring of the believers' enemies about them, with scheming and deceit, and calls it from Shaytan, whose plotting is weak and whose scheming gains nothing.",
+            "bn": "কুরতুবী কোনো বর্ণনাকারীর নাম না নিয়ে তালিকা দেন, মুনাফিকদের নাজওয়া মুমিনদের কী করত। মুমিনরা ভাবতেন, অভিযানে যাওয়া মুসলিমরা হয়তো বিপদে পড়েছে। অথবা কানাকানিকারীরা মুসলিমদের বিরুদ্ধে ষড়যন্ত্রে একজোট হচ্ছিল। কখনো তারা স্বয়ং নবী ﷺ-এর সঙ্গে একান্তে কথা বলত, আর মুসলিমরা ভাবতেন তাঁর কাছে তাদের নিন্দা করা হচ্ছে। সা'দী নাজওয়াকে পড়েন মুমিনদের শত্রুদের কানাকানি হিসেবে, যা চলে মুমিনদের নিয়ে, চক্রান্ত আর প্রতারণার সঙ্গে। তিনি বলেন এটা শয়তানের কাজ, যার কৌশল দুর্বল আর যার চক্রান্ত কোনো কাজে আসে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Grief Was the Whole Point",
+          "bn": "লক্ষ্য শুধু মন ভাঙা"
+        },
+        "p": [
+          {
+            "en": "Li-yahzuna alladhina amanu: so that he may grieve those who believe. Ibn Kathir glosses it as to distress them, and he frames the whole verse around the moment a believer imagines something bad from the whispering he sees. As-Sa'di calls the grief the goal and purpose of the plotting. Taken together, the line describes a harm that works on the heart rather than the body: the whisperers may achieve nothing outside, and still the onlooker goes home heavy with what he thinks they said.",
+            "bn": "লি-ইয়াহযুনাল্লাযীনা আমানূ: যাতে সে মুমিনদের দুঃখ দিতে পারে। ইবন কাসীর এর অর্থ করেন: তাদের কষ্ট দেওয়ার জন্য। গোটা আয়াতটিকে তিনি দেখেন সেই মুহূর্তের আলোয়, যখন কোনো মুমিন কানাকানি দেখে তা থেকে খারাপ কিছু আন্দাজ করে বসে। সা'দী বলেন, এই দুঃখটাই সেই চক্রান্তের শেষ লক্ষ্য ও উদ্দেশ্য। দুটো কথা মেলালে বোঝা যায়, এ ক্ষতি শরীরে নয়, মনে লাগে। কানাকানিকারীরা বাইরে হয়তো কিছুই করতে পারল না, তবু দর্শক ঘরে ফেরে ভারী মন নিয়ে, তারা কী বলেছে বলে সে ধরে নিয়েছে তার ভারে।"
+          },
+          {
+            "en": "That is why the commentators read the verse as easing a burden as much as condemning a wrong. At-Tabari closes his comment on it by saying the believers should not grieve at the hypocrites' conferring or at whoever schemes against them by it. The anxiety itself is the trap, so refusing to carry it is already a kind of victory. The verse names the purpose of the whispering so that whoever it targets can see it for what it is and decline what it was meant to do.",
+            "bn": "তাই তাফসীরকারেরা আয়াতটিকে যেমন নিন্দা হিসেবে পড়েন, তেমনি বোঝা হালকা করার কথা হিসেবেও পড়েন। তাবারী তাঁর আলোচনা শেষ করেন এই বলে যে মুমিনরা মুনাফিকদের কানাকানিতে কিংবা যে এর মাধ্যমে তাদের বিরুদ্ধে কৌশল করে, তার কারণে দুঃখ পাবে না। উদ্বেগটাই আসল ফাঁদ, তাই সেটা বহন করতে অস্বীকার করাই এক ধরনের জয়। আয়াতটি কানাকানির উদ্দেশ্য খুলে বলে দেয়, যাতে যাকে লক্ষ্য করে তা করা হচ্ছে, সে তা চিনতে পারে এবং যে কাজের জন্য তা করা হয়েছিল, সে কাজ হতে না দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Harm Without His Leave",
+          "bn": "তাঁর অনুমতি ছাড়া ক্ষতি নেই"
+        },
+        "p": [
+          {
+            "en": "Wa laysa bi-darrihim shay'an illa bi-idhni Allah: and it will not harm them at all, except by Allah's leave. What is the it? At-Tabari and al-Qurtubi take the conferring itself as the subject. Al-Baghawi does too, then adds under it is said that the subject is Shaytan: he will not harm them at all. Both readings arrive at the same comfort. Whether the danger is the whisper or the one who prompts it, neither reaches a believer except by the leave that only Allah gives.",
+            "bn": "ওয়া লাইসা বিদাররিহিম শাইআন ইল্লা বিইযনিল্লাহ: আর আল্লাহর অনুমতি ছাড়া তা তাদের কোনো ক্ষতিই করতে পারে না। এখানে তা মানে কী? তাবারী ও কুরতুবী কানাকানিকেই কর্তা ধরেন। বাগাভীও তাই ধরেন, তারপর 'বলা হয়' বলে আরেকটি মত যোগ করেন: কর্তা শয়তান, সে তাদের কোনো ক্ষতিই করতে পারবে না। দুই পাঠই একই সান্ত্বনায় পৌঁছায়। বিপদ কানাকানি হোক বা যে তাতে উসকানি দেয় সে হোক, আল্লাহর অনুমতি ছাড়া কোনোটিই মুমিনের কাছে পৌঁছাতে পারে না।"
+          },
+          {
+            "en": "On idhn, leave, the glosses differ in emphasis. At-Tabari says by Allah's decree and qadar. The Muyassar and al-Qurtubi say by His will; al-Qurtubi adds, under it is said, by His knowledge, and from Ibn Abbas (RA), by His command. As-Sa'di grounds the clause in a promise: Allah has promised the believers sufficiency and victory over their enemies. However much Allah's enemies confer and plot, he says, the harm returns on themselves, and he cites 35:43 for it; nothing reaches the believers except what Allah has decreed.",
+            "bn": "ইযন, অর্থাৎ অনুমতি, শব্দের ব্যাখ্যায় জোর পড়ে ভিন্ন ভিন্ন জায়গায়। তাবারী বলেন, আল্লাহর ফয়সালা ও তাকদীর অনুযায়ী। মুয়াসসার ও কুরতুবী বলেন, তাঁর ইচ্ছায়। কুরতুবী 'বলা হয়' বলে যোগ করেন: তাঁর জ্ঞানে। আর ইবন আব্বাস (রাঃ) থেকে আনেন: তাঁর আদেশে। সা'দী বাক্যটির ভিত্তি খোঁজেন একটি প্রতিশ্রুতিতে। আল্লাহ মুমিনদের প্রতিশ্রুতি দিয়েছেন, তিনিই তাদের জন্য যথেষ্ট হবেন এবং শত্রুর বিরুদ্ধে সাহায্য করবেন। তিনি বলেন, আল্লাহর শত্রুরা যত কানাকানি আর চক্রান্তই করুক, তার ক্ষতি ফিরে আসে তাদের নিজেদের উপর, আর এর পক্ষে তিনি ৩৫:৪৩ উল্লেখ করেন। আল্লাহ যা নির্ধারণ করেছেন, তা ছাড়া কিছুই মুমিনদের ক্ষতি করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Leaning the Whole Weight",
+          "bn": "পুরো ভার তাঁর উপর"
+        },
+        "p": [
+          {
+            "en": "Wa 'ala Allahi fal-yatawakkali al-mu'minun: and upon Allah let the believers rely. The Muyassar reads it as upon Allah alone, and on no one else. At-Tabari reads it as reliance in all their affairs, and adds that the hypocrites' conferring will not harm them as long as their Lord guards them. Ibn Kathir turns it into a practice: whoever senses any of this should seek refuge in Allah and rely on Him, for nothing will harm him, by Allah's leave.",
+            "bn": "ওয়া আলাল্লাহি ফালইয়াতাওয়াক্কালিল মু'মিনূন: আর মুমিনরা যেন আল্লাহর উপরই ভরসা করে। মুয়াসসারের পাঠে: একমাত্র আল্লাহর উপর, আর কারও উপর নয়। তাবারীর পাঠে এ ভরসা তাদের সব কাজে। তিনি যোগ করেন, রব যতক্ষণ তাদের হেফাজত করেন, ততক্ষণ মুনাফিকদের কানাকানি তাদের ক্ষতি করতে পারে না। ইবন কাসীর একে একটি আমলে রূপ দেন: যে এর কিছু টের পায়, সে আল্লাহর কাছে আশ্রয় চাক আর তাঁর উপর ভরসা করুক, কারণ আল্লাহর অনুমতিতে কিছুই তার ক্ষতি করবে না।"
+          },
+          {
+            "en": "Al-Qurtubi describes tawakkul as handing every affair to Allah, entrusting all concerns to His help, and seeking refuge in Him from Shaytan and from every evil. He then explains why the whispering exists at all: Allah Himself gave Shaytan power over people through whisperings, as a trial and a test for the servant, and had He willed He would have turned it away from him. As-Sa'di ends on the reward of reliance: whoever relies on Allah, He suffices him and takes charge of his religion and his world.",
+            "bn": "কুরতুবীর বর্ণনায় তাওয়াক্কুল মানে নিজের সব বিষয় আল্লাহর হাতে সঁপে দেওয়া, সব কাজ তাঁর সাহায্যের উপর ছেড়ে দেওয়া, আর শয়তান ও সব অনিষ্ট থেকে তাঁর কাছে আশ্রয় চাওয়া। তারপর তিনি বলেন, ওয়াসওয়াসা আদৌ কেন আছে। আল্লাহই শয়তানকে ওয়াসওয়াসার মাধ্যমে মানুষের উপর চড়াও হওয়ার সুযোগ দিয়েছেন, বান্দার জন্য পরীক্ষা ও যাচাই হিসেবে। তিনি চাইলে তাকে বান্দা থেকে ফিরিয়ে দিতে পারতেন। সা'দী শেষ করেন ভরসার পুরস্কার দিয়ে: যে আল্লাহর উপর ভরসা করে, আল্লাহ তার জন্য যথেষ্ট হন, আর তার দ্বীন ও দুনিয়ার ভার নিজে নেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Leaning Away From One",
+          "bn": "একজনকে রেখে দুজনের আলাপ"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir notes that the Sunnah also forbids conferring privately where it hurts a believer, and al-Qurtubi devotes his second discussion of this verse to the same teaching. Both cite the hadith of Ibn Mas'ud (RA), which Ibn Kathir says the two Sahihs collected; its full wording from Sahih al-Bukhari 6290 is quoted in the article on 58:8. Neither the commentators nor the hadith collections present these reports as the occasion of this verse. They are general teachings, placed beside it because they share its concern.",
+            "bn": "ইবন কাসীর বলেন, যেখানে গোপন আলাপে কোনো মুমিন কষ্ট পায়, সেখানে সুন্নাহও তা নিষেধ করেছে। কুরতুবী এ আয়াতের দ্বিতীয় আলোচনাটি এই শিক্ষাকেই দেন। দুজনেই ইবন মাসঊদ (রাঃ)-এর হাদীস উল্লেখ করেন, যা ইবন কাসীরের ভাষায় দুই সহীহ গ্রন্থেই আছে। সহীহ বুখারী ৬২৯০ থেকে তার পূর্ণ ভাষ্য ৫৮:৮ আয়াতের প্রবন্ধে উদ্ধৃত হয়েছে। তাফসীরকারেরা বা হাদীস সংকলকেরা কেউই এ বর্ণনাগুলোকে এ আয়াতের শানে নুযূল হিসেবে পেশ করেননি। এগুলো সাধারণ শিক্ষা, এক উদ্বেগ থেকে আসায় আয়াতের পাশে রাখা।"
+          },
+          {
+            "en": "The same teaching comes from Ibn 'Umar (RA). Sahih Muslim 2183 records it through Malik, from Nafi', from Ibn 'Umar: Allah's Messenger ﷺ said, \"When there are three (persons), two should not converse secretly between themselves to the exclusion of the (third) one.\" Muslim adds several other chains to Nafi' with the same meaning, without spelling out their wording. Ibn Kathir and al-Baghawi relay, through 'Abd ar-Razzaq, a longer version from Ibn 'Umar; since the page fetched does not give its extra words, they are not quoted here.",
+            "bn": "একই শিক্ষা এসেছে ইবন উমার (রাঃ) থেকেও। সহীহ মুসলিম ২১৮৩ তা বর্ণনা করেছে মালিক থেকে, নাফি' থেকে, ইবন উমার থেকে। আল্লাহর রাসূল ﷺ বলেছেন: \"যখন তিনজন থাকে, তখন একজনকে বাদ দিয়ে দুজন যেন গোপনে কথা না বলে।\" (আমাদের অনুবাদ) মুসলিম নাফি' পর্যন্ত আরও কয়েকটি সনদ যোগ করেন, যেগুলোর অর্থ একই, তবে ভাষ্য আলাদা করে দেননি। ইবন কাসীর ও বাগাভী আবদুর রাযযাকের সূত্রে ইবন উমার থেকে একটি দীর্ঘতর ভাষ্য বর্ণনা করেন। যে পৃষ্ঠা আমরা দেখেছি তাতে সেই বাড়তি শব্দগুলো নেই, তাই এখানে তা উদ্ধৃত করা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Al-Qurtubi on Where It Stops",
+          "bn": "নিষেধের সীমা, কুরতুবীর চোখে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi draws the limit of the ban from the phrase until you mix with people in Ibn Mas'ud's (RA) wording: the prohibition ends once the third person has someone else to talk to. He illustrates it with Ibn 'Umar (RA), from the Muwatta': Ibn 'Umar was talking with one man when another came wanting a private word. He did not confide in him until he had called a fourth man, then told him and the first man to step back, and spoke privately with the one who had asked.",
+            "bn": "ইবন মাসঊদ (রাঃ)-এর ভাষ্যে আছে, যতক্ষণ না তোমরা অন্য লোকদের সঙ্গে মিশে যাও। কুরতুবী এ কথা থেকেই নিষেধের সীমা টানেন। তৃতীয়জন কথা বলার মতো অন্য কাউকে পেয়ে গেলে নিষেধ আর থাকে না। এর উদাহরণ তিনি দেন মুয়াত্তা থেকে, ইবন উমার (রাঃ)-এর ঘটনা দিয়ে। ইবন উমার একজনের সঙ্গে কথা বলছিলেন, এমন সময় আরেকজন এসে একান্তে কিছু বলতে চাইল। তিনি চতুর্থ একজনকে ডেকে আনার আগে তার সঙ্গে গোপনে কথা বলেননি। তারপর ওই চতুর্থজন আর প্রথম লোকটিকে একটু সরে যেতে বললেন, এবং যে একান্তে কথা চেয়েছিল তার সঙ্গে কথা বললেন।"
+          },
+          {
+            "en": "He then explains the reason given in the wording, because it would grieve him. The third person may suppose he is being spoken of unkindly, or that they did not think him worthy to share their talk, and other such promptings of Shaytan and of the self. All of it comes from his being left alone. So, al-Qurtubi argues, every number is the same: four should not confer apart from one, nor ten, nor a thousand, and with a crowd the hurt is more likely. Three is named because it is the first number where this can happen.",
+            "bn": "তারপর তিনি ভাষ্যে দেওয়া কারণটি ব্যাখ্যা করেন: কারণ এটা তাকে কষ্ট দেবে। তৃতীয়জন ভাবতে পারে, তাকে নিয়ে অপছন্দের কিছু বলা হচ্ছে। কিংবা ভাবতে পারে, ওরা তাকে নিজেদের আলাপে শরিক করার যোগ্য মনে করেনি। শয়তানের এমন আরও কুমন্ত্রণা আর মনের নানা কথা আসে। এর সবই আসে তার একা পড়ে যাওয়া থেকে। তাই কুরতুবীর যুক্তি, সব সংখ্যাই সমান। চারজন একজনকে বাদ দিয়ে কানাকানি করবে না, দশজনও না, এক হাজারজনও না। বড় দলে বরং কষ্টটা আরও বেশি লাগার কথা। তিনজনের কথা বলা হয়েছে, কারণ এটাই প্রথম সংখ্যা যেখানে ব্যাপারটা ঘটতে পারে।"
+          },
+          {
+            "en": "On how far the rule reaches, al-Qurtubi records a difference. The apparent sense of the hadith covers all times and situations, and that, he says, was the view of Ibn 'Umar, Malik and the majority, whether the private talk concerns something recommended, permitted or obligatory, since the grief comes either way. Some held it belonged to early Islam, when hypocrites would confer apart from believers, and lapsed once Islam spread. Others restricted it to journeys, where a man cannot trust his companion and no help is near. The views are kept here as he gives them.",
+            "bn": "নিয়মটি কতদূর পর্যন্ত প্রযোজ্য, এ নিয়ে কুরতুবী মতভেদ উল্লেখ করেন। হাদীসের বাহ্যিক অর্থ সব সময় ও সব অবস্থাকে শামিল করে। তিনি বলেন, এটাই ইবন উমার, মালিক ও অধিকাংশ আলিমের মত। গোপন আলাপের বিষয় মুস্তাহাব, মুবাহ বা ওয়াজিব, যা-ই হোক, কষ্টটা তো লাগেই। কেউ কেউ মনে করেছেন, এটা ছিল ইসলামের শুরুর যুগের বিধান, যখন মুনাফিকরা মুমিনদের বাদ দিয়ে কানাকানি করত। ইসলাম ছড়িয়ে পড়ার পর তা আর থাকেনি। আবার কারও মতে এটা কেবল সফরের জন্য, যেখানে মানুষ সঙ্গীকে ভরসা করতে পারে না আর কাছে সাহায্যকারী থাকে না। মতগুলো এখানে রাখা হলো যেমন তিনি দিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Both Sides of the Huddle",
+          "bn": "জটলার দুই পাশ"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The reports above describe hypocrites and enemies in Madinah in the Prophet's ﷺ lifetime, and the verse describes what the text describes. It licenses nothing against any living person or community. It gives no one leave to call a neighbour a hypocrite, to treat a quiet conversation as a conspiracy, or to read Shaytan's hand into talk nobody has actually heard. The commentators read the verse as easing the believer's fear, not as feeding his suspicion.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। ওপরের বর্ণনাগুলো নবী ﷺ-এর জীবদ্দশায় মদীনার মুনাফিক ও শত্রুদের কথা বলে। আয়াতটি সেটুকুই বর্ণনা করে, যা তার পাঠে আছে। কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এ আয়াত কোনো অনুমতি দেয় না। প্রতিবেশীকে মুনাফিক বলার, নিচু গলার আলাপকে ষড়যন্ত্র ধরে নেওয়ার, কিংবা না-শোনা কথার ভেতরে শয়তানের হাত খোঁজার অধিকার এ আয়াত কাউকে দেয় না। তাফসীরকারেরা আয়াতটি পড়েছেন মুমিনের ভয় কমানোর কথা হিসেবে, তার সন্দেহ বাড়ানোর কথা হিসেবে নয়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, commenting on 58:9 and 58:10 together, says it is the purpose of a private conference that decides what it is, so believers may confer in private for good ends. The verse thus speaks to both sides of the huddle. To whoever is whispering it says: check whose work you are doing, and whether someone beside you is being left out. To whoever is left outside it says: the whisper cannot touch you except by Allah's leave, so hand the worry to Him and go on.",
+            "bn": "মাআরিফুল কুরআন ৫৮:৯ ও ৫৮:১০ আয়াত একসঙ্গে আলোচনা করে বলে, কোনো গোপন বৈঠক কেমন, তা ঠিক করে তার উদ্দেশ্য। তাই ভালো উদ্দেশ্যে মুমিনরা গোপনে পরামর্শ করতে পারে। এভাবে আয়াতটি জটলার দুই পাশের মানুষকেই কিছু বলে। যে ফিসফিস করছে, তাকে বলে: দেখুন, আপনি কার কাজ করে দিচ্ছেন, আর পাশে কেউ বাদ পড়ে যাচ্ছে কি না। আর যে বাইরে রয়ে গেল, তাকে বলে: আল্লাহর অনুমতি ছাড়া ওই ফিসফিসানি আপনাকে ছুঁতেও পারবে না, তাই দুশ্চিন্তাটা তাঁর হাতে দিয়ে নিজের পথে চলুন।"
+          }
+        ]
+      }
+    ]
+  },
   "58:12": {
     "sections": [
       {

@@ -55643,6 +55643,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The later peoples are promised a company among the people of the right; hope for yourself and for others, work towards it, and never rank anyone out of it.",
     "lessonBn": "পরবর্তীদের জন্যও ডান দিকের দলে বড় একটা দলের প্রতিশ্রুতি আছে। নিজের জন্য ও অন্যের জন্য আশা রাখুন, সে পথে আমল করুন, আর কাউকে হিসাব কষে সেখান থেকে বাদ দেবেন না।"
+  },
+  "58:10": {
+    "reflectionEn": "Two people lean in and lower their voices, and the one left out starts writing the conversation himself: they are talking about me, they think little of me, something has gone wrong. The verse names where that kind of whispering comes from and what it is for: it is from Shaytan, to grieve those who believe. Then it takes the sting out. It cannot harm them at all except by Allah's leave, so the believers should lean on Him and not on their guesses. The verse speaks to both sides of the huddle. If I am the one whispering, whose work am I doing? And if I am the one left out, will I let a closed circle decide what kind of day I have?",
+    "reflectionBn": "দুজন মাথা কাছাকাছি এনে গলা নামিয়ে কথা বলছে। বাইরে থাকা তৃতীয়জন মনে মনে নিজেই কথাগুলো বানিয়ে নিচ্ছে: ওরা আমাকে নিয়েই বলছে, আমাকে ওরা তুচ্ছ ভাবে, নিশ্চয়ই কিছু একটা ঘটেছে। আয়াতটি বলে দেয় এমন কানাকানি কোথা থেকে আসে আর তার উদ্দেশ্য কী: এটা শয়তানের কাজ, মুমিনদের মন খারাপ করে দেওয়ার জন্য। তারপর আয়াতটি সেই কাঁটা তুলে নেয়। আল্লাহর অনুমতি ছাড়া এ জিনিস তাদের কোনো ক্ষতিই করতে পারে না। তাই মুমিনরা ভরসা করবে আল্লাহর উপর, নিজের আন্দাজের উপর নয়। আয়াতটি কানাকানির দুই দিকের মানুষকেই কথা বলে। আমি যদি ফিসফিস করি, তবে কার কাজটা করে দিচ্ছি? আর আমি যদি বাদ পড়ে যাই, তবে একটা বন্ধ জটলাকে কি ঠিক করে দিতে দেব আমার দিনটা কেমন যাবে?",
+    "pointsEn": [
+      "When did I last talk privately with one person while a third sat beside us, and what might that third person have imagined?",
+      "Is there something I have been saying only in lowered voices that I would not want the people around me to hear?",
+      "When I see others whispering, how quickly do I decide the talk is about me, and what does that guess do to my heart?",
+      "What would it look like this week to hand a worry about other people's talk over to Allah instead of turning it over all night?",
+      "In my home or workplace, who is most often left outside the circle, and what could I do to bring them in?"
+    ],
+    "pointsBn": [
+      "শেষ কবে এমন হয়েছে যে তৃতীয় একজন পাশে বসে আছে আর আমি আরেকজনের সঙ্গে গোপনে কথা বলেছি? সেই তৃতীয়জন তখন কী ভেবে থাকতে পারে?",
+      "এমন কোনো কথা কি আছে যা আমি শুধু গলা নামিয়েই বলি, আর চাই না আশপাশের মানুষ তা শুনুক?",
+      "অন্যদের ফিসফিস করতে দেখলে কত তাড়াতাড়ি আমি ধরে নিই যে কথাটা আমাকে নিয়েই? সেই আন্দাজ আমার মনের কী অবস্থা করে?",
+      "অন্যের কথাবার্তা নিয়ে কোনো দুশ্চিন্তা সারা রাত নাড়াচাড়া না করে এ সপ্তাহে তা আল্লাহর হাতে ছেড়ে দেওয়া কেমন হতে পারে?",
+      "আমার ঘরে বা কর্মস্থলে কে সবচেয়ে বেশি বৃত্তের বাইরে থেকে যায়? তাকে ভেতরে টেনে আনতে আমি কী করতে পারি?"
+    ],
+    "lessonEn": "Never let your private talk leave someone beside you feeling shut out, and when others whisper, rely on Allah rather than your fears, for nothing harms you without His leave.",
+    "lessonBn": "আপনার গোপন কথা যেন পাশের কাউকে বাদ পড়ার কষ্ট না দেয়। আর অন্যরা কানাকানি করলে নিজের ভয়ের উপর নয়, আল্লাহর উপর ভরসা করুন, কারণ তাঁর অনুমতি ছাড়া কিছুই আপনার ক্ষতি করতে পারে না।"
   }
 };
 
