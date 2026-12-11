@@ -54229,6 +54229,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Fields, seats and fine homes are held for a time and then left; use whatever place you stand in for what will still count after you have left it.",
     "lessonBn": "খেত, আসন আর সুন্দর ঘর কিছুদিন হাতে থাকে, তারপর ছেড়ে যেতে হয়। তাই যে জায়গাতেই দাঁড়িয়ে থাকুন, তা কাজে লাগান এমন কিছুর জন্য, যা চলে যাওয়ার পরও কাজে আসবে।"
+  },
+  "48:6": {
+    "reflectionEn": "A treaty that looked like a retreat, and two groups watching it. In Madina and in Makka there were people who had already decided how the story would end: Allah would not help His Messenger, His word would not rise, and the believers would not come home. The verse names that as a thought held of Allah, an evil one, and says the turn of fortune they waited for came round on them instead. Their verdict was passed before the matter was done. That is not only their mistake to study. When my plans fall apart, what do I quietly assume about Allah? Do I decide He has left me, or wait for what He will open?",
+    "reflectionBn": "একটা সন্ধি, দেখতে যেন পিছু হটা। আর দুই দল লোক তা দেখছে। মদীনায় আর মক্কায় কিছু মানুষ গল্পের শেষটা আগেই ঠিক করে ফেলেছিল: আল্লাহ তাঁর রাসূলকে সাহায্য করবেন না, তাঁর কালিমা উঁচু হবে না, মুমিনরা আর ঘরে ফিরবে না। আয়াত এটাকে বলছে আল্লাহ সম্পর্কে মন্দ ধারণা। আর যে ঘূর্ণির অপেক্ষায় তারা বসে ছিল, তা ঘুরে এসে পড়ল তাদেরই উপর। কাজ শেষ হওয়ার আগেই তারা রায় দিয়ে বসেছিল। ভুলটা শুধু তাদের, এমন ভেবে পাশ কাটানোর সুযোগ নেই। আমার পরিকল্পনা যখন ভেঙে পড়ে, তখন মনে মনে আল্লাহ সম্পর্কে কী ধরে নিই? ভাবি কি তিনি আমাকে ছেড়ে দিয়েছেন, নাকি অপেক্ষা করি তিনি কী খুলে দেন তা দেখার?",
+    "pointsEn": [
+      "When something I prayed for went the other way, what did I assume about Allah before the matter was finished?",
+      "Which of my hopes rests on seeing other believers grow weak, rather than on anything Allah has promised?",
+      "Have I ever waited, even silently, for people of faith to fail so that my own doubt would look wise?",
+      "Where in my life am I reading a delay as a refusal, the way the watchers read al-Hudaybiyya?",
+      "What would change today if I treated Allah's help as something still unfolding rather than already withheld?"
+    ],
+    "pointsBn": [
+      "যা চেয়ে দু'আ করেছিলাম তা উল্টো দিকে গেলে, ব্যাপারটা শেষ হওয়ার আগেই আল্লাহ সম্পর্কে আমি কী ধরে নিয়েছিলাম?",
+      "আমার কোন আশাটা আল্লাহর ওয়াদার উপর না দাঁড়িয়ে অন্য মুমিনদের দুর্বল হতে দেখার উপর দাঁড়িয়ে আছে?",
+      "মনে মনে হলেও কি কখনো অপেক্ষা করেছি, ঈমানদাররা ব্যর্থ হোক, যাতে আমার সন্দেহটাই বুদ্ধিমানের কাজ মনে হয়?",
+      "জীবনের কোন জায়গায় আমি দেরিকে না বলে পড়ছি, যেভাবে সেই দর্শকেরা হুদায়বিয়াকে পড়েছিল?",
+      "আল্লাহর সাহায্যকে আগেই ফিরিয়ে নেওয়া জিনিস না ভেবে এখনো চলমান কিছু ভাবলে আজ আমার কী বদলাত?"
+    ],
+    "lessonEn": "Do not pass a verdict on Allah's help while the matter is still unfolding; the assumption that He will abandon the truth is the circle that turns back on those who hold it.",
+    "lessonBn": "ব্যাপারটা চলতে থাকা অবস্থায় আল্লাহর সাহায্য নিয়ে রায় দিয়ে বসবেন না। তিনি সত্যকে ছেড়ে দেবেন, এই ধারণাই সেই ঘূর্ণি, যা ধারণাকারীর উপরেই ঘুরে আসে।"
   }
 };
 

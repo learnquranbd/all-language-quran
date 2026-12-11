@@ -311,6 +311,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "48:6": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Other Half of the Opening",
+          "bn": "বিজয়ের অপর পিঠ"
+        },
+        "p": [
+          {
+            "en": "Wa-yu'adhdhiba al-munafiqina wa-l-munafiqati wa-l-mushrikina wa-l-mushrikat: and that He may punish the hypocrite men and hypocrite women, and the idolater men and idolater women. Its twenty-one Arabic words open with wa, and, which ties it to what came before. Surat al-Fath opens with a clear opening in 48:1, then lists what that opening was for: forgiveness for the Prophet ﷺ in 48:2, mighty help in 48:3, Gardens for the believing men and women in 48:5. This verse is the last link of that chain.",
+            "bn": "ওয়া ইউআযযিবাল মুনাফিকীনা ওয়াল মুনাফিকাতি ওয়াল মুশরিকীনা ওয়াল মুশরিকাত: আর যাতে তিনি শাস্তি দেন মুনাফিক পুরুষ ও মুনাফিক নারীকে, মুশরিক পুরুষ ও মুশরিক নারীকে। আরবিতে আয়াতটি একুশ শব্দের। শুরুর 'ওয়া' অক্ষরটি একে আগের কথার সঙ্গে বেঁধে দেয়। সূরা আল-ফাতহ শুরু হয় ৪৮:১-এর স্পষ্ট বিজয় দিয়ে। তারপর একে একে আসে সে বিজয় কিসের জন্য: ৪৮:২-এ নবী ﷺ-এর জন্য মাগফিরাত, ৪৮:৩-এ প্রবল সাহায্য, ৪৮:৫-এ মুমিন নারী-পুরুষের জন্য জান্নাত। এ আয়াত সেই শিকলের শেষ কড়া।"
+          },
+          {
+            "en": "At-Tabari reads it exactly so. Allah, he says, is telling His Prophet Muhammad ﷺ: We have opened for you a clear opening, so that Allah may forgive you, admit the believing men and women into Gardens beneath which rivers flow, and punish the hypocrite men and women. The punishment, he adds, comes by means of what Allah opened for His Prophet: the help He gave him against the idolaters of Quraysh. One event carries two outcomes. What opens Gardens for one group begins the punishment of another.",
+            "bn": "তাবারী আয়াতটি ঠিক এভাবেই পড়েন। তাঁর ভাষায়, আল্লাহ তাঁর নবী মুহাম্মাদ ﷺ-কে বলছেন: আমি তোমার জন্য স্পষ্ট বিজয় খুলে দিয়েছি, যাতে আল্লাহ তোমাকে মাফ করেন, মুমিন নারী-পুরুষকে এমন জান্নাতে প্রবেশ করান যার নিচ দিয়ে নদী বয়ে যায়, আর মুনাফিক নারী-পুরুষকে শাস্তি দেন। তিনি আরও বলেন, এই শাস্তি আসে আল্লাহ নবীর জন্য যা খুলে দিয়েছেন তারই মাধ্যমে, অর্থাৎ কুরাইশের মুশরিকদের বিরুদ্ধে তাঁকে দেওয়া সাহায্যের মাধ্যমে। একই ঘটনার দুই ফল। যা এক দলের জন্য জান্নাতের দরজা খোলে, তা-ই আরেক দলের শাস্তির শুরু।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, commenting on 48:4 to 48:7 together, says that some participants of al-Hudaybiyya, asked what there was in the opening for them, and that these verses answer them. The article on 48:4 takes up that question. Here it is enough that the answer has two faces: 48:5 is the promise to those who asked, and 48:6 is what the same victory means for those who hoped it would fail. Li-yudkhila and wa-yu'adhdhiba, to admit and to punish, are the two halves of one sentence.",
+            "bn": "মাআরিফুল কুরআন ৪৮:৪ থেকে ৪৮:৭ একসঙ্গে আলোচনা করতে গিয়ে বলে, হুদায়বিয়ায় উপস্থিত কয়েকজন জানতে চেয়েছিলেন, এ বিজয়ে তাঁদের জন্য কী আছে। এই আয়াতগুলো সেই প্রশ্নেরই জবাব। প্রশ্নটি নিয়ে বিস্তারিত কথা ৪৮:৪-এর প্রবন্ধে। এখানে এটুকুই যথেষ্ট যে জবাবের দুটি দিক। ৪৮:৫ হলো প্রশ্নকারীদের প্রতি ওয়াদা, আর ৪৮:৬ জানায়, যারা এ বিজয় ব্যর্থ হোক বলে আশা করেছিল, তাদের কাছে একই বিজয়ের অর্থ কী। লিইউদখিলা আর ওয়া ইউআযযিবা, প্রবেশ করানো আর শাস্তি দেওয়া, একই বাক্যের দুই অংশ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four Names, Two Cities",
+          "bn": "চার নাম, দুই শহর"
+        },
+        "p": [
+          {
+            "en": "The verse names four groups, not two: munafiqin and munafiqat, mushrikin and mushrikat. Al-Baghawi gives them their places: the people of hypocrisy in Madina and the people of shirk in Makka. So the verse looks in two directions at once, at those inside the Prophet's own city who showed the outward face of faith, and at the idolaters of Quraysh, against whom, in at-Tabari's words, the help was given.",
+            "bn": "আয়াতে দল দুটি নয়, চারটি: মুনাফিকীন ও মুনাফিকাত, মুশরিকীন ও মুশরিকাত। বাগাভী তাদের জায়গা চিনিয়ে দেন: মুনাফিকরা মদীনার, মুশরিকরা মক্কার। আয়াতের দৃষ্টি তাই একসঙ্গে দুই দিকে। একদিকে নবীর নিজের শহরের সেই লোকেরা, যারা বাইরে ঈমানের চেহারা দেখাত। অন্যদিকে কুরাইশের মুশরিকরা, তাবারীর কথায় যাদের বিরুদ্ধে সাহায্য এসেছিল।"
+          },
+          {
+            "en": "The pairing of men and women mirrors 48:5 in form. There it was al-mu'minina wa-l-mu'minat; here it is al-munafiqina wa-l-munafiqat and al-mushrikina wa-l-mushrikat. The Qur'an speaks of women in their own right, in reward and in reckoning alike, and this pairing belongs to that inclusiveness. It says nothing particular about women. Each, man or woman, answers for his or her own heart.",
+            "bn": "নারী-পুরুষ জোড়া করে বলার ধরনটা ৪৮:৫-এর মতোই। সেখানে ছিল আল-মুমিনীনা ওয়াল মুমিনাত, এখানে আল-মুনাফিকীনা ওয়াল মুনাফিকাত আর আল-মুশরিকীনা ওয়াল মুশরিকাত। কুরআন নারীর কথা বলে তার নিজের পরিচয়ে, প্রতিদানেও, হিসাবেও। এ জোড়া সেই সবাইকে শামিল করার রীতিরই অংশ, নারীদের নিয়ে আলাদা কোনো মন্তব্য নয়। নারী হোক বা পুরুষ, নিজের অন্তরের জবাব প্রত্যেকে নিজেই দেবে।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: hypocrites and idolaters of one moment who held one thought of Allah. It licenses nothing against any living person or community, and it gives no one the task of deciding which of the people around him is a munafiq. The judgement in this verse is Allah's, carried out by Allah: He punishes, He is angry, He curses. The reader's part is to examine himself, which is where this article ends.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াত সেটুকুই বর্ণনা করে, যা পাঠে আছে: এক নির্দিষ্ট সময়ের মুনাফিক ও মুশরিক, যারা আল্লাহ সম্পর্কে একটা নির্দিষ্ট ধারণা পুষেছিল। আজকের কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। আশপাশের কে মুনাফিক, তা ঠিক করার দায়িত্বও কাউকে দেয় না। এখানে রায় আল্লাহর, কার্যকরও করেন তিনি নিজে: শাস্তি তিনি দেন, ক্রোধ তাঁর, লা'নতও তাঁর। পাঠকের কাজ নিজের হিসাব নেওয়া, আর এ প্রবন্ধ সেখানেই গিয়ে শেষ হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Forecast Made About Allah",
+          "bn": "আল্লাহকে নিয়ে আগাম রায়"
+        },
+        "p": [
+          {
+            "en": "Az-zannina bi-llahi zanna as-saw': those who think of Allah a thought of evil. The phrase names these people by an assumption rather than by a deed. At-Tabari spells out what the assumption was: that Allah would not help His Prophet, and the people of faith in him, against their enemies, and would not make His word prevail and set it uppermost over the word of those who disbelieve in Him. That, he says, was the evil among their thoughts which Allah mentions in this place.",
+            "bn": "আয-যান্নীনা বিল্লাহি যান্নাস সাও: যারা আল্লাহ সম্পর্কে মন্দ ধারণা পোষণ করে। এখানে তাদের পরিচয় দেওয়া হয়েছে কোনো কাজ দিয়ে নয়, একটা ধারণা দিয়ে। ধারণাটা কী ছিল, তাবারী খুলে বলেন। তারা ভেবেছিল, আল্লাহ তাঁর নবী আর তাঁর প্রতি ঈমান আনা লোকদের শত্রুর বিরুদ্ধে সাহায্য করবেন না। তাঁর কালিমাকে জয়ী করে অবিশ্বাসীদের কথার উপরে তুলে ধরবেন না। তাবারী বলেন, আল্লাহ এখানে তাদের যে মন্দ ধারণার কথা বলেছেন, সেটা এটাই।"
+          },
+          {
+            "en": "The Muyassar, al-Baghawi and as-Sa'di read it the same way. The Muyassar: that He would not help His Prophet and the believers with him against their enemies, nor make His religion prevail. Al-Baghawi, more briefly: that He would not help Muhammad and the believers. As-Sa'di adds a motive and a forecast. Their aim, he says, was that the believers be let down. They thought that Allah does not help His religion or raise His word, and that the people of falsehood would have the turn, ad-da'ira, over the people of truth.",
+            "bn": "মুয়াসসার, বাগাভী আর সা'দীও একই অর্থ করেন। মুয়াসসার বলে: তারা ভেবেছিল, আল্লাহ তাঁর নবী আর তাঁর সঙ্গী মুমিনদের শত্রুর বিরুদ্ধে সাহায্য করবেন না, তাঁর দ্বীনকে বিজয়ী করবেন না। বাগাভী আরও সংক্ষেপে বলেন: মুহাম্মাদ আর মুমিনদের তিনি সাহায্য করবেন না। সা'দী এর সঙ্গে যোগ করেন তাদের উদ্দেশ্য আর তাদের ভবিষ্যদ্বাণী। তাঁর কথায়, তারা চাইত মুমিনরা অসহায় হয়ে পড়ুক। তারা ধরে নিয়েছিল, আল্লাহ তাঁর দ্বীনকে সাহায্য করেন না, তাঁর কালিমাকে উঁচু করেন না। আর পালা ঘুরবে বাতিলপন্থীদের দিকে, সত্যপন্থীদের বিপক্ষে। এই পালার শব্দটাই আদ-দায়িরা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not One of Them Returning",
+          "bn": "একজনও ফিরবে না"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi gives the assumption a narrower, concrete shape. Their thought, he says, was that the Prophet ﷺ would not return to Madina, nor any one of his Companions, when he went out to al-Hudaybiyya, and that the idolaters would uproot them. He cites as support 48:12, where the Bedouins who stayed behind are told that they thought the Messenger and the believers would never return to their families. Ibn Kathir reads it in the same direction: they thought the Messenger and his Companions would be killed and be gone altogether.",
+            "bn": "কুরতুবী ধারণাটাকে আরও নির্দিষ্ট, চোখে দেখা যায় এমন রূপ দেন। তাঁর কথায়, নবী ﷺ যখন হুদায়বিয়ার দিকে বেরিয়েছিলেন, তারা ভেবেছিল তিনি আর মদীনায় ফিরবেন না, তাঁর সাহাবীদের একজনও না। মুশরিকরা তাঁদের সমূলে শেষ করে দেবে। এর সমর্থনে তিনি আনেন ৪৮:১২, যেখানে পিছিয়ে থাকা বেদুইনদের বলা হয়েছে: তোমরা ভেবেছিলে রাসূল আর মুমিনরা কখনো নিজেদের পরিবারের কাছে ফিরবে না। ইবন কাসীরও একই দিকে যান: তারা ভেবেছিল রাসূল আর তাঁর সাহাবীরা নিহত হবেন, পুরোপুরি মুছে যাবেন।"
+          },
+          {
+            "en": "Ibn Kathir puts another clause before that one: yattahimuna Allaha fi hukmihi, they accuse Allah in His judgement. The abridged English renders it as questioning the wisdom in Allah's decisions. On his reading the evil thought has two layers: suspicion of what Allah decreed, and a forecast of the believers' ruin. The general gloss of at-Tabari and the Muyassar (no help, no rising word) and the particular one of al-Qurtubi (no return from al-Hudaybiyya) do not compete. The second is one case of the first, and the commentators between them give both.",
+            "bn": "ইবন কাসীর এর আগে আরেকটা কথা রাখেন: ইয়াত্তাহিমূনাল্লাহা ফী হুকমিহী, তারা আল্লাহর ফয়সালা নিয়ে তাঁকেই দোষারোপ করে। সংক্ষিপ্ত ইংরেজি সংস্করণে এর অনুবাদ: আল্লাহর সিদ্ধান্তের হিকমত নিয়ে প্রশ্ন তোলা। তাঁর পাঠে মন্দ ধারণার দুটি স্তর। একটা হলো আল্লাহর ফয়সালার প্রতি সন্দেহ, আরেকটা মুমিনদের ধ্বংসের আগাম রায়। তাবারী ও মুয়াসসারের সাধারণ ব্যাখ্যা (সাহায্য আসবে না, কালিমা উঁচু হবে না) আর কুরতুবীর নির্দিষ্ট ব্যাখ্যা (হুদায়বিয়া থেকে ফেরা হবে না) পরস্পরবিরোধী নয়। দ্বিতীয়টা প্রথমটারই একটা দৃষ্টান্ত। তাফসীরকারেরা মিলে দুটোই দিয়েছেন।"
+          },
+          {
+            "en": "Al-Qurtubi also relays a language note from al-Khalil and Sibawayh: as-saw' here means al-fasad, corruption. On that gloss the thought is not merely mistaken; it is spoiled. The same phrase, zanna as-saw', returns in 48:12, which is how al-Qurtubi can bind the two verses together. For this verse it is enough that the evil thought has a content, and that every gloss fetched here turns on one expectation: that the believers would be left to fall.",
+            "bn": "কুরতুবী খলীল ও সিবাওয়াইহ থেকে একটা ভাষাগত কথাও আনেন: এখানে 'আস-সাও' মানে আল-ফাসাদ, বিকৃতি। এ ব্যাখ্যায় ধারণাটা শুধু ভুল নয়, পচে যাওয়া। হুবহু এই 'যান্নাস সাও' কথাটি আবার আসে ৪৮:১২-এ, আর এ কারণেই কুরতুবী দুই আয়াতকে এক সুতোয় গাঁথতে পারেন। এ আয়াতের জন্য এটুকুই যথেষ্ট: মন্দ ধারণার একটা নির্দিষ্ট বিষয় আছে। এখানে পাওয়া প্রতিটি ব্যাখ্যা একটা প্রত্যাশাকে ঘিরেই ঘোরে: মুমিনরা পড়ে যাবে, কেউ তাদের ধরবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Vowel, Two Shades",
+          "bn": "এক স্বরচিহ্ন, দুই রং"
+        },
+        "p": [
+          {
+            "en": "'Alayhim da'iratu as-saw': upon them is the circle of evil. A da'ira is something that turns, and at-Tabari reads the phrase as the circle of punishment turning upon them. The readers differed over its first vowel. At-Tabari reports that the general body of the readers of Kufa read as-saw' with a fatha, and that some readers of Basra read as-su' with a damma. Al-Qurtubi names the second group: Ibn Kathir and Abu 'Amr read the damma, and the rest the fatha. This Ibn Kathir is the Qur'an reader.",
+            "bn": "আলাইহিম দায়িরাতুস সাও: তাদের উপরেই মন্দের ঘূর্ণি। দায়িরা মানে যা ঘুরে আসে। তাবারী কথাটির অর্থ করেন শাস্তির চক্র, যা তাদের উপর ঘুরে পড়ে। প্রথম স্বরচিহ্ন নিয়ে কারীদের মধ্যে মতভেদ ছিল। তাবারী জানান, কুফার কারীদের বেশির ভাগ যবর দিয়ে 'আস-সাও' পড়েছেন, আর বসরার কিছু কারী পেশ দিয়ে 'আস-সূ' পড়েছেন। কুরতুবী দ্বিতীয় দলের নাম বলেন: ইবন কাসীর ও আবু আমর পেশ দিয়ে পড়েছেন, বাকিরা যবর দিয়ে। এখানকার ইবন কাসীর একজন কারী।"
+          },
+          {
+            "en": "Al-Farra', in at-Tabari's report, preferred the fatha. The fatha, he said, is the more widespread form with this letter, and the Arabs seldom say da'irat as-su' with a damma. He gave a reason from usage: they say rajul saw', a bad man, with a fatha, and do not say rajul su'. At-Tabari records both readings and al-Farra's preference, and in the text fetched here he gives no ruling of his own between them.",
+            "bn": "তাবারীর বর্ণনায় ফাররা যবরকেই পছন্দ করতেন। তাঁর মতে এই অক্ষরে যবরই বেশি প্রচলিত। আরবরা পেশ দিয়ে 'দায়িরাতুস সূ' খুব কমই বলে। কারণটাও তিনি দেখান আরবদের ব্যবহার থেকে: তারা যবর দিয়ে বলে 'রাজুলু সাও', মানে মন্দ লোক, কিন্তু 'রাজুলু সূ' বলে না। তাবারী দুই কিরাআত আর ফাররার পছন্দ উল্লেখ করেন। এ আয়াতের যে পাঠ আমরা পেয়েছি, তাতে দুইয়ের মধ্যে তিনি নিজের কোনো রায় দেননি।"
+          },
+          {
+            "en": "Al-Qurtubi adds a difference of meaning from al-Jawhari. Sa'ahu yasu'uhu saw'an, with a fatha, is the opposite of sarrahu, to gladden; the noun is su', with a damma. Read with the damma, the phrase means defeat and evil. Whoever reads the fatha takes it from masa'a, what grieves. Both readings say that what comes round falls on them; one names it as harm, the other as grief. Neither changes the ruling of the verse.",
+            "bn": "কুরতুবী জাওহারী থেকে অর্থের একটা পার্থক্যও আনেন। 'সাআহু ইয়াসূউহু সাওআন', যবর দিয়ে, মানে কাউকে কষ্ট দেওয়া, 'সাররাহু' বা খুশি করার উল্টো। এর বিশেষ্য হলো পেশযুক্ত 'সূ'। পেশ দিয়ে পড়লে অর্থ দাঁড়ায় পরাজয় আর অনিষ্ট। যে যবর দিয়ে পড়ে, সে একে নেয় 'মাসাআ' থেকে, অর্থাৎ যা মনে কষ্ট দেয়। দুই পাঠেই কথা একটাই: যা ঘুরে আসে, তা পড়ে তাদের উপর। একটায় তার নাম ক্ষতি, অন্যটায় দুঃখ। আয়াতের বিধানে কোনোটাই বদল আনে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Turn They Awaited, Reversed",
+          "bn": "প্রত্যাশিত পালা উল্টে গেল"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di draws the sharpest line between the two halves of the verse. The hypocrites and idolaters had thought that ad-da'ira, the turn, would belong to falsehood over truth. Then, he says, fa-adara Allahu 'alayhim zannahum: Allah turned their own thought round upon them, and the circle of evil was upon them in this world. The word in his gloss of their hope is the word the verse uses for what fell on them. The turn they expected for others came round to them.",
+            "bn": "আয়াতের দুই অংশের মধ্যে সবচেয়ে স্পষ্ট রেখা টানেন সা'দী। মুনাফিক ও মুশরিকরা ভেবেছিল, পালা ঘুরবে বাতিলের দিকে, সত্যের বিপক্ষে। তারপর, তাঁর ভাষায়, ফাআদারাল্লাহু আলাইহিম যান্নাহুম: আল্লাহ তাদের ধারণাটাকেই ঘুরিয়ে তাদের উপর ফেলে দিলেন, আর দুনিয়াতেই মন্দের ঘূর্ণি তাদের ঘিরে ধরল। সা'দী তাদের আশার বর্ণনায় যে শব্দ ব্যবহার করেন, আয়াত ঠিক সেই শব্দেই বলে তাদের উপর কী এসে পড়ল। অন্যের জন্য যে পালার অপেক্ষা তারা করছিল, সেটা ঘুরে এল তাদের নিজেদের দিকে।"
+          },
+          {
+            "en": "At-Tabari describes how the opening itself became a punishment for them in this world. By what Allah opened for His Prophet, he says, they would be humbled and grieved, and their hope would be disappointed: the hope they had of seeing among the people of faith weakness, feebleness and a turning away from the Prophet ﷺ. That is the near punishment, in this world. The far punishment, in the life to come, is burning in the Fire and abiding there forever.",
+            "bn": "বিজয় নিজেই কীভাবে দুনিয়াতে তাদের শাস্তি হয়ে গেল, তাবারী তা বর্ণনা করেন। তাঁর কথায়, আল্লাহ তাঁর নবীর জন্য যা খুলে দিলেন, তাতে তারা অপমানিত হলো, দুঃখ পেল, আর তাদের আশা ভেঙে গেল। কী আশা? ঈমানদারদের মধ্যে দুর্বলতা, ভীরুতা আর নবী ﷺ-এর কাছ থেকে সরে যাওয়া দেখার আশা। এ হলো কাছের শাস্তি, এই দুনিয়ায়। দূরের শাস্তি আখিরাতে: আগুনে জ্বলা, আর সেখানে চিরকাল থাকা।"
+          },
+          {
+            "en": "The others describe the same turn in their own words. Al-Qurtubi speaks of worries reaching them because the word of the Muslims rose high. The Muyassar says that the circle of punishment, and everything that grieves them, turns upon them. Al-Baghawi glosses it in two words: punishment and destruction. As-Sa'di says Allah shows them what grieves them, since their aim had been to see the believers forsaken. On every one of these readings, the punishment begins with watching come true what they had wagered against.",
+            "bn": "বাকিরাও একই উল্টে যাওয়ার কথা বলেন নিজের ভাষায়। কুরতুবী বলেন, মুসলিমদের কালিমা উঁচু হওয়ায় তাদের মনে দুশ্চিন্তা এসে ভর করে। মুয়াসসার বলে, শাস্তির চক্র আর যা কিছু তাদের কষ্ট দেয়, সবই তাদের উপর ঘুরে আসে। বাগাভী দুই শব্দে সারেন: শাস্তি আর ধ্বংস। সা'দী বলেন, আল্লাহ তাদের সেটাই দেখান যা তাদের কষ্ট দেয়, কারণ তাদের লক্ষ্য ছিল মুমিনদের অসহায় দেখা। প্রতিটি ব্যাখ্যাতেই শাস্তির শুরু একই জায়গায়: যার বিরুদ্ধে তারা বাজি ধরেছিল, চোখের সামনে সেটাই সত্য হতে দেখা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Anger, Distance, a Destination",
+          "bn": "ক্রোধ, দূরত্ব, শেষ ঠিকানা"
+        },
+        "p": [
+          {
+            "en": "The verse then names three acts of Allah and one place. Wa-ghadiba Allahu 'alayhim: and Allah is angry with them. At-Tabari: Allah struck them with anger from Him. As-Sa'di gives the cause: what they committed of open hostility to Allah and His Messenger. Wa-la'anahum: and He cursed them. At-Tabari, Ibn Kathir and as-Sa'di give the same gloss in nearly the same words: He put them far away from His mercy.",
+            "bn": "এরপর আয়াত আল্লাহর তিনটি কাজ আর একটি জায়গার নাম বলে। ওয়া গাদিবাল্লাহু আলাইহিম: আল্লাহ তাদের উপর ক্রুদ্ধ হয়েছেন। তাবারীর ব্যাখ্যা: আল্লাহ নিজের পক্ষ থেকে ক্রোধ দিয়ে তাদের পাকড়াও করলেন। সা'দী এর কারণ বলেন: আল্লাহ ও তাঁর রাসূলের সঙ্গে তারা যে প্রকাশ্য শত্রুতা করেছিল, তার জন্য। ওয়া লাআনাহুম: আর তিনি তাদের লা'নত করেছেন। তাবারী, ইবন কাসীর ও সা'দী প্রায় একই শব্দে এর একই অর্থ করেন: তিনি তাদের নিজের রহমত থেকে দূরে সরিয়ে দিলেন।"
+          },
+          {
+            "en": "Wa-a'adda lahum jahannama wa-sa'at masira: and He has prepared for them Hell, and evil it is as a destination. At-Tabari: Hell, which they will burn in on the Day of Resurrection, and how evil a lodging it is for these to come to. The verse closes as 48:5 closed, with a judgement on an end. There it was: that is, with Allah, a great attainment. Here it is: evil it is as a destination.",
+            "bn": "ওয়া আআদ্দা লাহুম জাহান্নামা ওয়া সাআত মাসীরা: আর তিনি তাদের জন্য জাহান্নাম প্রস্তুত করে রেখেছেন, আর তা কত মন্দ ঠিকানা! তাবারীর ভাষায়: সেই জাহান্নাম, কিয়ামতের দিন যাতে তারা জ্বলবে, আর এদের জন্য যেখানে গিয়ে পৌঁছানো কতই না মন্দ আবাস। ৪৮:৫ যেভাবে শেষ হয়েছিল, এ আয়াতও শেষ হয় সেভাবে, পরিণতির উপর এক রায় দিয়ে। সেখানে: আল্লাহর কাছে এটাই মহা সাফল্য। এখানে: কত মন্দ সেই ঠিকানা!"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Auditing the First Assumption",
+          "bn": "প্রথম ধারণাটার হিসাব"
+        },
+        "p": [
+          {
+            "en": "No tafsir fetched for this verse attaches a hadith to it, and this article cites none. What the commentators do give is a definition of the evil thought, and a definition can be turned into a question. At-Tabari, the Muyassar, al-Baghawi and as-Sa'di gloss it as the assumption that Allah would not help His Prophet and the believers, nor raise His word. Ibn Kathir adds suspicion of His judgement. Each of these can be checked against one's own heart.",
+            "bn": "এ আয়াতের জন্য যেসব তাফসীর পাওয়া গেছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি, এ প্রবন্ধও কোনো হাদীস আনছে না। তাফসীরকারেরা যা দেন, তা হলো মন্দ ধারণার একটা সংজ্ঞা। আর সংজ্ঞাকে প্রশ্নে বদলে নেওয়া যায়। তাবারী, মুয়াসসার, বাগাভী ও সা'দীর ব্যাখ্যায় সেই ধারণা হলো: আল্লাহ তাঁর নবী ও মুমিনদের সাহায্য করবেন না, তাঁর কালিমা উঁচু করবেন না। ইবন কাসীর যোগ করেন তাঁর ফয়সালা নিয়ে সন্দেহ। প্রতিটি কথাই নিজের অন্তরের সঙ্গে মিলিয়ে দেখা যায়।"
+          },
+          {
+            "en": "That assumption is not kept only by hypocrites of another century. A believer can carry a small version of it through a hard season: the sense that Allah's help has passed him by, that the delay is the answer, that the setback is exactly the defeat it looks like. The verse does not call such a believer a munafiq, and nobody else may. But it names the thought itself as one of evil, and it shows where that thought led those who held it whole.",
+            "bn": "এ ধারণা শুধু অন্য যুগের মুনাফিকদের কাছেই থাকে না। কঠিন সময়ে একজন মুমিনও এর একটা ছোট রূপ বয়ে বেড়াতে পারে। মনে হয়, আল্লাহর সাহায্য তাকে পাশ কাটিয়ে চলে গেছে। দেরিটাই যেন জবাব। যে ধাক্কা খেয়েছে, সেটা যেন ঠিক ততটাই পরাজয়, যতটা দেখাচ্ছে। এমন মুমিনকে আয়াত মুনাফিক বলে না, অন্য কারও বলারও অধিকার নেই। তবে ধারণাটাকে আয়াত মন্দই বলে, আর যারা তা পুরোপুরি পুষেছিল, তাদের সেটা কোথায় নিয়ে গেছে, তাও দেখিয়ে দেয়।"
+          },
+          {
+            "en": "Al-Hudaybiyya was misread by those who passed judgement on it before it was finished; the same surah names it an opening. The practice that follows is small and daily. When a plan collapses, notice what you assume about Allah in the first hour, and do not let that assumption harden into a forecast. The circle in 48:6 came round on those who settled into thinking ill of Him; 48:5, its other half, is spoken to those who believed.",
+            "bn": "হুদায়বিয়াকে ভুল পড়েছিল তারা, যারা ব্যাপারটা শেষ হওয়ার আগেই রায় দিয়ে বসেছিল। অথচ এই সূরাই তাকে বলেছে বিজয়। এখান থেকে যে অভ্যাস আসে, তা ছোট, রোজকার। কোনো পরিকল্পনা ভেঙে পড়লে প্রথম প্রহরে আল্লাহ সম্পর্কে মনে কী ধারণা জাগে, খেয়াল করুন। সেই ধারণাকে জমে আগাম রায় হয়ে যেতে দেবেন না। ৪৮:৬-এর ঘূর্ণি ঘুরে এসেছিল তাদের উপর, যারা আল্লাহ সম্পর্কে মন্দ ধারণায় স্থির হয়ে বসেছিল। আর এর অপর অংশ ৪৮:৫ বলা হয়েছে তাদের উদ্দেশে, যারা ঈমান এনেছিল।"
+          }
+        ]
+      }
+    ]
+  },
   "48:8": {
     "sections": [
       {
