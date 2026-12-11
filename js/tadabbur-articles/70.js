@@ -1507,6 +1507,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "70:27": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Fear Placed After Certainty",
+          "bn": "দৃঢ় বিশ্বাসের পরে ভয়"
+        },
+        "p": [
+          {
+            "en": "Wa-lladhina hum min 'adhabi rabbihim mushfiqun: and those who are fearful of the punishment of their Lord. Six Arabic words add another trait to the portrait that began at 70:22, the people excepted from the anxious nature described in 70:19. The verse before it names those who affirm the Day of Recompense (70:26), and the verse after it gives the reason for this fear: the punishment of their Lord is not something to feel safe from (70:28). Both neighbours are pointed to here, not retold.",
+            "bn": "ওয়াল্লাযীনা হুম মিন আযাবি রাব্বিহিম মুশফিকূন: আর যারা তাদের রবের শাস্তির ভয়ে ভীত। আরবিতে ছয়টি শব্দ। ৭০:২২ আয়াতে যে ছবি আঁকা শুরু হয়েছিল, তাতে এগুলো আরেকটি গুণ যোগ করে। এ ছবি সেই মানুষদের, যাদের ৭০:১৯ আয়াতে বর্ণিত অস্থির স্বভাব থেকে আলাদা করে রাখা হয়েছে। ঠিক আগের আয়াতে আছে প্রতিদান দিবসকে যারা সত্য মানে তাদের কথা (৭০:২৬)। আর পরের আয়াত এ ভয়ের কারণ জানায়: তাদের রবের শাস্তি এমন নয় যে তা থেকে নিরাপদ থাকা যায় (৭০:২৮)। দুই প্রতিবেশী আয়াতের দিকে এখানে শুধু ইশারা থাকবে, বিস্তারিত নয়।"
+          },
+          {
+            "en": "In the Arabic, Ibn Kathir opens his comment on this verse with wa-li-hadha qala, and for this reason He said, tying it to the verse before. His English abridgement, which treats 70:19 to 70:28 together, spells out the chain. Those who affirm the Day are sure of the Return, the Reckoning and the Recompense; therefore they perform the deeds of a person who hopes for the reward and fears the punishment; and for this reason Allah says what follows. On his reading the fear is the working out of a belief, not a separate mood.",
+            "bn": "আরবি তাফসীরে ইবন কাসীর এ আয়াতের আলোচনা শুরু করেন ওয়া লিহাযা কালা দিয়ে, অর্থাৎ এ কারণেই তিনি বললেন। এভাবে আয়াতটিকে তিনি আগের আয়াতের সঙ্গে বেঁধে দেন। তাঁর সংক্ষিপ্ত ইংরেজি সংস্করণ ৭০:১৯ থেকে ৭০:২৮ পর্যন্ত এক টানা আলোচনা করে, আর সেখানে যোগসূত্রটা খুলে বলা আছে। যারা প্রতিদান দিবসকে সত্য মানে, তারা ফিরে যাওয়া, হিসাব আর প্রতিদানে নিশ্চিত। তাই তারা এমন মানুষের মতো আমল করে, যে সওয়াবের আশা রাখে আর শাস্তিকে ভয় করে। এ কারণেই আল্লাহ পরের কথাটি বলেন। তাঁর পাঠে এ ভয় আলাদা কোনো মনের অবস্থা নয়, বিশ্বাসেরই বাস্তব রূপ।"
+          },
+          {
+            "en": "Al-Muyassar, which explains 70:19 to 70:28 in one paragraph, runs the same order. Those who believe in the Day of Reckoning and Recompense prepare for it with righteous deeds; then come those who are fearful of Allah's punishment. Notice also the shape of the Arabic. The sentence has no verb. Like its neighbours, it names these people by a description they carry, and it sets the object of their fear, min 'adhabi rabbihim, before the word mushfiqun itself.",
+            "bn": "মুয়াসসার ৭০:১৯ থেকে ৭০:২৮ এক অনুচ্ছেদে ব্যাখ্যা করে, আর সেখানেও একই ক্রম। যারা হিসাব ও প্রতিদানের দিনে ঈমান রাখে, তারা নেক আমল দিয়ে সে দিনের প্রস্তুতি নেয়। তারপর আসে তাদের কথা, যারা আল্লাহর শাস্তির ভয়ে ভীত। আরবি বাক্যের গড়নটাও লক্ষ করার মতো। এতে কোনো ক্রিয়া নেই। পাশের আয়াতগুলোর মতো এটিও এই মানুষদের চেনায় তাদের গায়ে লেগে থাকা এক গুণ দিয়ে। আর ভয়ের বিষয়টি, মিন আযাবি রাব্বিহিম, বসানো হয়েছে মুশফিকূন শব্দের আগে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fearful, and in Dread",
+          "bn": "ভীত, আর কম্পিত হৃদয়"
+        },
+        "p": [
+          {
+            "en": "Every commentary fetched for this verse glosses mushfiqun the same way, with small differences of wording. Al-Qurtubi gives one word, kha'ifun, fearful. Ibn Kathir in the Arabic and as-Sa'di both give two, kha'ifun wajilun, fearful and in dread; Ibn Kathir's English renders it fearful and dreadful. At-Tabari uses wajilun on its own. Al-Muyassar paraphrases: those who are fearful of Allah's punishment. Al-Baghawi sets down the verse's wording and adds nothing, and Ma'arif al-Qur'an's note on this group of verses concerns only the rates of zakah under 70:24.",
+            "bn": "এ আয়াতের জন্য যে তাফসীরগুলো সংগ্রহ করা হয়েছে, সবগুলোই মুশফিকূন শব্দের অর্থ একইভাবে করেছে, শুধু শব্দচয়নে সামান্য পার্থক্য। কুরতুবী দেন একটি শব্দ: খাইফূন, ভীত। আরবি ইবন কাসীর আর সা'দী দুজনেই দেন দুটি শব্দ: খাইফূন ওয়াজিলূন, ভীত ও শঙ্কিত। ইবন কাসীরের ইংরেজি সংস্করণেও একই কথা, ভীত ও আতঙ্কিত। তাবারী একা ওয়াজিলূন শব্দটি ব্যবহার করেন। মুয়াসসারের ভাষায়: যারা আল্লাহর শাস্তির ভয়ে ভীত। বাগাভী এখানে শুধু আয়াতের শব্দগুলো উল্লেখ করেন, কিছু যোগ করেন না। আর এ আয়াতগুচ্ছে মাআরিফুল কুরআনের আলোচনা কেবল ৭০:২৪ আয়াতের অধীনে যাকাতের হার নিয়ে।"
+          },
+          {
+            "en": "So there is no disagreement over the word to report. The second gloss, wajal, is worth a moment, because the Qur'an itself places that word in the heart. In 8:2 the believers are those whose hearts tremble, wajilat qulubuhum, when Allah is mentioned. In 23:60, a verse already covered on its own, people give what they give while their hearts are wajilah because they will return to their Lord. The pairing kha'ifun wajilun therefore describes a fear the heart actually feels, not only an opinion held about the Hereafter.",
+            "bn": "অতএব শব্দটি নিয়ে বলার মতো কোনো মতভেদ নেই। তবে দ্বিতীয় অর্থ, ওয়াজাল, নিয়ে একটু থামা যায়। কারণ কুরআন নিজেই এ শব্দকে অন্তরের সঙ্গে জুড়েছে। ৮:২ আয়াতে মুমিন তারা, আল্লাহর নাম নেওয়া হলে যাদের অন্তর কেঁপে ওঠে: ওয়াজিলাত কুলূবুহুম। ২৩:৬০ আয়াতে, যার আলাদা আলোচনা আগেই হয়েছে, মানুষ দান করে আর তাদের অন্তর থাকে ওয়াজিলাহ, কারণ তাদের রবের কাছে ফিরে যেতে হবে। তাই খাইফূন ওয়াজিলূন জোড়াটি এমন ভয়ের কথা বলে, যা অন্তর সত্যিই অনুভব করে। আখিরাত সম্পর্কে শুধু একটা ধারণা পোষণ করা এ ভয় নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Here, About the Hereafter",
+          "bn": "দুনিয়াতেই আখিরাতের ভয়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's gloss carries a frame of time. They are, he says, fi d-dunya, in this world, in dread of their Lord's punishment, that He will punish them in the Hereafter. The fear is felt now, about then. That frame matters, because the Qur'an uses the same participle for a fear that comes too late. The difference between the two is not in the feeling itself but in when it arrives, and in whether anything can still be done about it.",
+            "bn": "তাবারীর ব্যাখ্যায় সময়ের একটা কাঠামো আছে। তিনি বলেন, তারা ফিদ দুনইয়া, অর্থাৎ এই দুনিয়াতেই, তাদের রবের শাস্তির ভয়ে শঙ্কিত থাকে, এই ভয়ে যে তিনি আখিরাতে তাদের শাস্তি দেবেন। ভয়টা এখনকার, বিষয়টা পরের। এ কাঠামো গুরুত্বপূর্ণ। কারণ কুরআন একই শব্দ ব্যবহার করেছে এমন এক ভয়ের জন্যও, যা আসে বড্ড দেরিতে। দুই ভয়ের তফাত অনুভূতিতে নয়। তফাত হলো কখন সেটা আসে, আর তখনো কিছু করার সুযোগ থাকে কি না।"
+          },
+          {
+            "en": "In 18:49 the record is laid open, and you will see the criminals mushfiqin of what is in it, saying: woe to us, what is this book that leaves nothing small or great without counting it? In 42:22 the wrongdoers are seen mushfiqin of what they earned, and it will befall them. Here the word describes people whose fear begins only when the page is already written. It changes nothing in the record; read now, it is a warning that can still be felt in time.",
+            "bn": "১৮:৪৯ আয়াতে আমলনামা সামনে রাখা হবে, আর অপরাধীদের দেখা যাবে তাতে যা আছে তার ভয়ে মুশফিকীন। তারা বলবে: হায় আমাদের দুর্ভাগ্য! এ কেমন কিতাব, ছোট-বড় কিছুই বাদ দেয়নি, সব গুনে রেখেছে! ৪২:২২ আয়াতে জালিমদের দেখা যাবে নিজেদের কামাইয়ের ভয়ে মুশফিকীন, আর তা তাদের উপর পড়বেই। এখানে শব্দটি এমন মানুষের ছবি, যাদের ভয় শুরু হয় পাতা লেখা শেষ হওয়ার পর। সে ভয় আমলনামায় কিছুই বদলায় না। অথচ আজ যে এ আয়াত পড়ছে, তার জন্য এটা এমন সতর্কবাণী, যা এখনো সময়মতো অনুভব করা যায়।"
+          },
+          {
+            "en": "Against them stand the people of Paradise in 52:26, who say to each other that before, among their own families, they were mushfiqin. Their account continues in 52:27, which has its own article and is only pointed to here. And in 42:18 the believers are mushfiqun of the Hour and know that it is the truth, while those who do not believe in it ask for it to be hurried. On the Qur'an's own usage, the fear this verse praises is the early fear, felt while deeds can still be changed.",
+            "bn": "উল্টো দিকে আছেন ৫২:২৬ আয়াতের জান্নাতবাসীরা। তাঁরা একে অন্যকে বলবেন, আগে নিজেদের পরিবারের মাঝে থাকতে তাঁরা ছিলেন মুশফিকীন। তাঁদের কথা চলতে থাকে ৫২:২৭ আয়াতে, যার নিজস্ব আলোচনা আছে, এখানে শুধু ইশারা। আর ৪২:১৮ আয়াতে মুমিনরা কিয়ামতের ব্যাপারে মুশফিকূন, আর তারা জানে সেটা সত্য। অথচ যারা তাতে ঈমান রাখে না, তারাই তা তাড়াতাড়ি আনতে চায়। কুরআনের নিজের ব্যবহার থেকেই বোঝা যায়, এ আয়াত যে ভয়ের প্রশংসা করে, তা আগেভাগের ভয়। আমল বদলানোর সময় থাকতেই যে ভয় জাগে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Duty Dropped, No Limit Crossed",
+          "bn": "ফরজ ছাড়ে না, সীমা পেরোয় না"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does not leave the fear as a feeling. He finishes his sentence with its fruit: fa-hum min khashyati dhalika la yudayyi'una lahu fardan wa-la yata'addawna lahu haddan, so out of fear of that they neglect no obligation He has set and overstep no limit He has drawn. The two halves cover the whole of practice, what must be done and what must be left. On his gloss, the measure of this fear is what it produces in the day's conduct.",
+            "bn": "তাবারী ভয়টাকে শুধু অনুভূতি হিসেবে রেখে দেন না। বাক্যের শেষে তিনি এর ফল জুড়ে দেন: ফাহুম মিন খাশইয়াতি যালিকা লা ইউযাইয়িঊনা লাহূ ফারদান ওয়ালা ইয়াতাআদ্দাওনা লাহূ হাদ্দা। অর্থাৎ সেই ভয়ে তারা তাঁর কোনো ফরজ নষ্ট করে না, তাঁর কোনো সীমাও লঙ্ঘন করে না। দুই অংশে আমলের পুরোটাই ধরা পড়ে: যা করতেই হবে, আর যা ছাড়তেই হবে। তাঁর ব্যাখ্যায় এ ভয়ের মাপকাঠি হলো দিনের আচরণে সে কী ফল দেয়।"
+          },
+          {
+            "en": "As-Sa'di frames the fruit differently: fa-yatrukuna li-dhalika kulla ma yuqarribuhum min 'adhabi llah, so because of it they leave everything that brings them near to Allah's punishment. His wording turns on leaving rather than on doing, and it is wide. It speaks not only of the act that is punished but of everything that brings a person nearer to the punishment, which takes in the steps on the way as well as the place where the road ends.",
+            "bn": "সা'দী ফলটা বলেন অন্যভাবে: ফাইয়াতরুকূনা লিযালিকা কুল্লা মা ইউকাররিবুহুম মিন আযাবিল্লাহ। অর্থাৎ এ কারণে তারা এমন সবকিছু ছেড়ে দেয়, যা তাদের আল্লাহর শাস্তির কাছাকাছি নিয়ে যায়। তাঁর কথার কেন্দ্রে আছে ছেড়ে দেওয়া, করা নয়। আর কথাটা প্রশস্ত। শুধু শাস্তিযোগ্য কাজটির কথা নয়, শাস্তির দিকে যা কিছু এগিয়ে নেয় তার সবই এর মধ্যে পড়ে। পথের শেষ মাথার সঙ্গে পথের ধাপগুলোও তাই এর আওতায় আসে।"
+          },
+          {
+            "en": "Ibn Kathir's English adds a third emphasis: those who affirm the Day perform the deeds of one who hopes for the reward and fears the punishment. Three commentators, three angles. At-Tabari speaks of duties kept and limits respected, as-Sa'di of abandoning whatever draws near to the punishment, Ibn Kathir of conduct shaped by hope and fear together. These are not rival readings. Each takes the same fear and shows where it goes, and none of them lets it stay inside the chest.",
+            "bn": "ইবন কাসীরের ইংরেজি সংস্করণ যোগ করে তৃতীয় এক দিক: যারা প্রতিদান দিবসকে সত্য মানে, তারা এমন মানুষের মতো আমল করে, যে সওয়াবের আশা রাখে আর শাস্তিকে ভয় করে। তিনজন মুফাসসির, তিনটি দৃষ্টিকোণ। তাবারী বলেন ফরজ পালন আর সীমা মেনে চলার কথা। সা'দী বলেন শাস্তির কাছে টেনে নেয় এমন সবকিছু ছেড়ে দেওয়ার কথা। ইবন কাসীর বলেন আশা আর ভয় মিলে গড়া আমলের কথা। এগুলো পরস্পরবিরোধী মত নয়। প্রত্যেকে একই ভয় নিয়ে দেখান, সে ভয় কোথায় গিয়ে পৌঁছায়। কেউই তাকে বুকের ভেতর আটকে থাকতে দেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hope Walking Beside the Fear",
+          "bn": "ভয়ের পাশে পাশে আশা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir's wording carries a balance worth keeping: hope for the reward and fear of the punishment, side by side. The verse names the fear; his gloss does not let it stand alone. The next verse, 70:28, gives the reason for the fear. Ibn Kathir explains it as no one being safe from it except by the security Allah Himself grants, and al-Muyassar says no one should feel safe from it. That verse is pointed to here, not opened.",
+            "bn": "ইবন কাসীরের শব্দচয়নে একটা ভারসাম্য আছে, যা ধরে রাখার মতো: সওয়াবের আশা আর শাস্তির ভয়, পাশাপাশি। আয়াত ভয়ের নাম নেয়, কিন্তু তাঁর ব্যাখ্যা ভয়কে একা দাঁড়াতে দেয় না। পরের আয়াত, ৭০:২৮, ভয়ের কারণ জানায়। ইবন কাসীর এর ব্যাখ্যা দেন এভাবে: আল্লাহ নিজে যাকে নিরাপত্তা দেন, সে ছাড়া কেউ এ শাস্তি থেকে নিরাপদ নয়। আর মুয়াসসার বলে, কারও উচিত নয় এ থেকে নিজেকে নিরাপদ ভাবা। সে আয়াতের দিকে এখানে শুধু ইশারা, তার আলোচনা এখানে নয়।"
+          },
+          {
+            "en": "The verse could have said only the punishment. It says the punishment of their Lord, and the same Lord runs through the whole portrait. These are people who keep up their prayer to Him (70:23), give a known right from what He provided (70:24), and affirm the Day on which He recompenses (70:26). Their fear is of the One they already turn to, and so it drives them towards Him rather than away. The people of Paradise in 52:28 say the same in their own words: we used to call upon Him before; He is the Beneficent, the Merciful.",
+            "bn": "আয়াত শুধু 'শাস্তি' বলতে পারত। বলেছে 'তাদের রবের শাস্তি'। আর এই রবই গোটা ছবিজুড়ে আছেন। এরা সেই মানুষ, যারা তাঁর উদ্দেশে নামাযে অবিচল (৭০:২৩), তাঁর দেওয়া সম্পদ থেকে নির্ধারিত হক আদায় করে (৭০:২৪), আর যেদিন তিনি প্রতিদান দেবেন সেদিনকে সত্য মানে (৭০:২৬)। যাঁর দিকে তারা আগে থেকেই ফেরে, ভয়টা তাঁরই। তাই এ ভয় তাদের তাঁর থেকে দূরে ঠেলে না, তাঁর দিকেই টানে। ৫২:২৮ আয়াতে জান্নাতবাসীরাও নিজেদের ভাষায় একই কথা বলবেন: আগে আমরা তাঁকেই ডাকতাম, তিনিই পরম উপকারী, পরম দয়ালু।"
+          },
+          {
+            "en": "There is another fear in this passage. Ibn Kathir describes the man of 70:20 as frightened and worried when harm touches him, out of the severity of his terror and his despair that any good will come to him after it. That fear ends in despair. The people excepted from him fear something else, and in another way: not loss in this world but their Lord's punishment, and their fear sends them to prayer, giving and the keeping of limits.",
+            "bn": "এ অংশে আরেক ধরনের ভয়ও আছে। ইবন কাসীর ৭০:২০ আয়াতের মানুষটির বর্ণনা দেন এভাবে: বিপদ ছুঁয়ে গেলে সে ভীত, উদ্বিগ্ন হয়ে পড়ে, ভয়ের তীব্রতায় আর এই হতাশায় যে এরপর আর কোনো কল্যাণ তার কাছে আসবে না। সে ভয়ের শেষ হতাশায়। যাদের তার থেকে আলাদা করা হয়েছে, তারা ভয় করে অন্য কিছুকে, অন্যভাবে। দুনিয়ার ক্ষতি নয়, তাদের রবের শাস্তি। আর সে ভয় তাদের পাঠিয়ে দেয় নামাযে, দানে, সীমা রক্ষায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Else Carries This Word",
+          "bn": "আর কারা এ শব্দ বহন করে"
+        },
+        "p": [
+          {
+            "en": "The nearest twin is 23:57: inna lladhina hum min khashyati rabbihim mushfiqun, indeed those who, from fear of their Lord, are apprehensive. The frame is the same, hum, then min, then rabbihim, then mushfiqun. The object differs. There it is the khashyah of their Lord, reverent fear of Him; here it is the punishment of their Lord. One verse looks at the One feared, the other at what He has warned of, and the Qur'an praises both.",
+            "bn": "সবচেয়ে কাছের জোড়া ২৩:৫৭: ইন্নাল্লাযীনা হুম মিন খাশইয়াতি রাব্বিহিম মুশফিকূন, নিশ্চয় যারা তাদের রবের ভয়ে ভীত-সন্ত্রস্ত। কাঠামো একই: হুম, তারপর মিন, তারপর রাব্বিহিম, তারপর মুশফিকূন। পার্থক্য ভয়ের বিষয়ে। সেখানে আছে তাদের রবের খাশইয়াহ, তাঁর প্রতি সম্ভ্রমমিশ্রিত ভয়। এখানে তাদের রবের শাস্তি। এক আয়াত তাকায় যাঁকে ভয় করা হয় তাঁর দিকে, অন্যটি তাকায় তিনি যে বিষয়ে সতর্ক করেছেন সেদিকে। কুরআন দুটিরই প্রশংসা করে।"
+          },
+          {
+            "en": "The word is not kept for sinners. In 21:28 the angels, from fear of Him, are mushfiqun; in 21:49 the God-conscious, who fear their Lord unseen, are mushfiqun of the Hour. Both verses have their own articles and are only named here. In 33:72 the heavens, the earth and the mountains declined to bear the Trust and ashfaqna minha, feared it. Angels, the God-conscious, believers and even the mountains carry this fear in the Qur'an, so it is no mark of weakness in the people of 70:27.",
+            "bn": "শব্দটি শুধু গুনাহগারদের জন্য রাখা নয়। ২১:২৮ আয়াতে ফেরেশতারা তাঁর ভয়ে মুশফিকূন। ২১:৪৯ আয়াতে মুত্তাকীরা, যারা না দেখেও রবকে ভয় করে, কিয়ামতের ব্যাপারে মুশফিকূন। এ দুটি আয়াতের নিজস্ব আলোচনা আছে, এখানে শুধু নাম নেওয়া হলো। ৩৩:৭২ আয়াতে আসমান, যমীন আর পাহাড় আমানতের ভার নিতে অস্বীকার করেছিল, আর আশফাকনা মিনহা, তাতে ভীত হয়েছিল। কুরআনে এ ভয় বহন করে ফেরেশতা, মুত্তাকী, মুমিন, এমনকি পাহাড়ও। তাই ৭০:২৭ আয়াতের মানুষদের মধ্যে এ ভয় দুর্বলতার চিহ্ন নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Narration Tied to It",
+          "bn": "আয়াতের সঙ্গে যুক্ত কোনো বর্ণনা নেই"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it, and none reports an occasion of revelation for it, so this article quotes no narration here. The reports Ibn Kathir gives in the same passage belong to other verses, the panic and stinginess of 70:19 to 70:21 and the constancy in prayer of 70:23, and they are not taken up. What the commentators say about this verse is said in a sentence or two, and the article has stayed within those sentences.",
+            "bn": "এ আয়াতের জন্য সংগ্রহ করা কোনো তাফসীরই এর সঙ্গে কোনো হাদীস যুক্ত করেনি, কোনো শানে নুযূলও উল্লেখ করেনি। তাই এখানে কোনো বর্ণনা উদ্ধৃত করা হয়নি। একই আলোচনায় ইবন কাসীর যে বর্ণনাগুলো আনেন, সেগুলো অন্য আয়াতের: ৭০:১৯ থেকে ৭০:২১ আয়াতের অস্থিরতা ও কৃপণতা, আর ৭০:২৩ আয়াতের নামাযে অবিচলতা। সেগুলো এখানে আনা হয়নি। এ আয়াত নিয়ে মুফাসসিরদের কথা এক-দুই বাক্যের, আর এ আলোচনা সেই বাক্যগুলোর সীমার ভেতরেই থেকেছে।"
+          },
+          {
+            "en": "What the verse does not do should also be said plainly. It praises a trait in those who carry it; it hands no one a measure for other people's hearts. Nothing here licenses judging how much someone else fears Allah, or frightening people until they give up hope. The fear it praises sits inside a list of prayer, giving, chastity and faithfulness. Cut loose from that list, a fear that paralyses, or a fear used to threaten others, is not what this verse describes.",
+            "bn": "আয়াতটি কী করে না, সেটাও সোজাসুজি বলা দরকার। যারা এ গুণ ধারণ করে, আয়াত তাদের প্রশংসা করে। অন্যের অন্তর মাপার কোনো মাপকাঠি সে কারও হাতে তুলে দেয় না। আরেকজন আল্লাহকে কতটা ভয় করে, তা বিচার করার অনুমতি এখানে নেই। মানুষকে ভয় দেখিয়ে দেখিয়ে নিরাশ করে ফেলার অনুমতিও নেই। যে ভয়ের প্রশংসা এখানে, তা নামায, দান, লজ্জাস্থানের হেফাজত আর আমানতদারির এক তালিকার ভেতরে বসানো। সে তালিকা থেকে বিচ্ছিন্ন যে ভয় মানুষকে অবশ করে দেয়, কিংবা অন্যকে হুমকি দিতে ব্যবহার হয়, এ আয়াত তার বর্ণনা দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What My Fear Changed Today",
+          "bn": "আজ আমার ভয় কী বদলাল"
+        },
+        "p": [
+          {
+            "en": "Gathered together, the commentators give a clear outline. The fear is felt in this world about the next (at-Tabari). It shows in duties kept and limits left uncrossed (at-Tabari), and in leaving whatever draws a person near the punishment (as-Sa'di). It travels with hope of reward (Ibn Kathir). That outline turns easily into a question for the reader: what did my fear of my Lord's punishment change today? A prayer offered on time, a word left unsaid, a gain left untouched?",
+            "bn": "মুফাসসিরদের কথা একসঙ্গে রাখলে একটা স্পষ্ট রূপরেখা পাওয়া যায়। ভয়টা দুনিয়াতে, আখিরাতের জন্য (তাবারী)। তা দেখা যায় ফরজ পালনে আর সীমা না পেরোনোয় (তাবারী), আর শাস্তির কাছে টেনে নেয় এমন সবকিছু ছেড়ে দেওয়ায় (সা'দী)। আর তা চলে সওয়াবের আশার সঙ্গে হাত ধরে (ইবন কাসীর)। এ রূপরেখা সহজেই পাঠকের জন্য একটা প্রশ্ন হয়ে দাঁড়ায়: রবের শাস্তির ভয় আজ আমার জীবনে কী বদলাল? সময়মতো পড়া এক ওয়াক্ত নামায? না বলা একটা কথা? ছুঁয়েও না দেখা কোনো উপার্জন?"
+          },
+          {
+            "en": "The passage began with a creature who panics when harm touches him and holds tight when good comes, and 70:19 has its own article on that. Everyone fears something. The verse does not ask the believer to stop fearing; it redirects the fear. The anxious nature fears losing what it holds. The people excepted from it fear their Lord's punishment, and that fear, held with hope, becomes prayer kept, wealth shared, limits respected and trusts returned.",
+            "bn": "এ আয়াতগুচ্ছ শুরু হয়েছিল এমন এক সৃষ্টির কথা দিয়ে, বিপদ ছুঁলে যে অস্থির হয়ে পড়ে আর কল্যাণ এলে হাত গুটিয়ে রাখে। ৭০:১৯ আয়াতে সে বিষয়ের নিজস্ব আলোচনা আছে। ভয় সবারই আছে। আয়াত মুমিনকে ভয় ছেড়ে দিতে বলে না, ভয়ের দিক ঘুরিয়ে দেয়। অস্থির স্বভাব ভয় পায় হাতের জিনিস হারানোর। আর যাদের সে স্বভাব থেকে আলাদা রাখা হয়েছে, তারা ভয় করে রবের শাস্তিকে। আশার সঙ্গে ধরে রাখা সে ভয়ই হয়ে ওঠে নিয়মিত নামায, ভাগ করে দেওয়া সম্পদ, মেনে চলা সীমা আর ফিরিয়ে দেওয়া আমানত।"
+          }
+        ]
+      }
+    ]
+  },
   "70:29": {
     "sections": [
       {

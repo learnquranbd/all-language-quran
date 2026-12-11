@@ -56603,6 +56603,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The garden is entered by Allah's admitting, not by assuming. Let your hope for it be joined to prayer, giving and faith kept today.",
     "lessonBn": "জান্নাতে ঢোকা যায় আল্লাহ প্রবেশ করালে, নিজের ধরে নেওয়ায় নয়। আপনার আশার সঙ্গে আজকের নামায, দান আর ঈমানকে জুড়ে দিন।"
+  },
+  "70:27": {
+    "reflectionEn": "After prayer, giving and belief in the Day of Recompense, the portrait adds a fear: those who are fearful of the punishment of their Lord. It can sound like a heavy word, until we notice where it sits. These are the people excepted from the panic in hardship and the tight hand in plenty described a few verses earlier. Their fear does not freeze them. It keeps them from dropping what they owe and from crossing lines they know. And the punishment is named as their Lord's, the One who raised and provided for them, so hope stands beside the fear. Is my own fear of Allah a weight that keeps me steady, or a worry I push away until the next calamity?",
+    "reflectionBn": "নামায, দান আর প্রতিদান দিবসে বিশ্বাসের পর ছবিতে যোগ হয় এক ভয়: যারা তাদের রবের শাস্তির ভয়ে ভীত। শুনতে কথাটা ভারী লাগে। কিন্তু খেয়াল করুন, এরা কারা। কয়েক আয়াত আগে মানুষের যে স্বভাবের কথা এসেছে, বিপদে অস্থির আর সচ্ছলতায় হাত গুটিয়ে রাখা, এরা সেই স্বভাব থেকে আলাদা করে রাখা মানুষ। তাদের ভয় তাদের অবশ করে দেয় না। বরং পাওনা আদায়ে ঢিল দিতে দেয় না, জানা সীমা পেরোতে দেয় না। আর শাস্তিটা বলা হয়েছে তাদের রবের শাস্তি, যিনি তাদের লালন করেছেন, রিযিক দিয়েছেন। তাই ভয়ের পাশেই আশা দাঁড়িয়ে থাকে। আল্লাহর প্রতি আমার ভয় কি আমাকে স্থির রাখে, নাকি এমন এক দুশ্চিন্তা, যাকে পরের বিপদ আসা পর্যন্ত সরিয়ে রাখি?",
+    "pointsEn": [
+      "When did the thought of meeting Allah last change something I was about to do, or about to leave undone?",
+      "Is there a duty I keep postponing because, deep down, I feel safe from what follows neglecting it?",
+      "Does my fear of Allah's punishment leave me hopeless, or does it send me back to Him in prayer and repentance?",
+      "Which line do I cross most easily when nobody is watching, and what would change if I remembered whose punishment I am risking?",
+      "Do I fear what Allah has warned of as much as I fear losing what people can give or take away?"
+    ],
+    "pointsBn": [
+      "আল্লাহর সামনে দাঁড়ানোর কথা মনে পড়ায় শেষবার কবে আমি কোনো কাজ করা থেকে থেমেছি, কিংবা ফেলে রাখা কাজ সেরে ফেলেছি?",
+      "এমন কোনো ফরজ কি আছে, যা আমি বারবার পিছিয়ে দিই, কারণ মনের গভীরে নিজেকে তার পরিণাম থেকে নিরাপদ ভাবি?",
+      "আল্লাহর শাস্তির ভয় কি আমাকে হতাশ করে দেয়, নাকি নামায আর তওবার পথে তাঁর কাছেই ফিরিয়ে আনে?",
+      "কেউ দেখছে না এমন সময় কোন সীমাটা আমি সবচেয়ে সহজে পেরিয়ে যাই? মনে থাকলে যে শাস্তিটা কার, তখন কী বদলাত?",
+      "মানুষ যা দিতে বা কেড়ে নিতে পারে, তা হারানোর ভয় যতটা, আল্লাহ যে বিষয়ে সতর্ক করেছেন তার ভয় কি আমার ততটা আছে?"
+    ],
+    "lessonEn": "Let fear of your Lord's punishment keep you from neglecting a duty or crossing a limit, and let hope in His mercy keep that fear from becoming despair.",
+    "lessonBn": "রবের শাস্তির ভয় যেন আপনাকে কোনো ফরজে অবহেলা আর কোনো সীমালঙ্ঘন থেকে ফিরিয়ে রাখে, আর তাঁর রহমতের আশা যেন সেই ভয়কে হতাশায় গড়াতে না দেয়।"
   }
 };
 
