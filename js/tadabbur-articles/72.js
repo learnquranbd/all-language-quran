@@ -883,6 +883,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "72:13": {
+    "sections": [
+      {
+        "h": {
+          "en": "From Hearing Straight to Faith",
+          "bn": "শোনামাত্র ঈমান"
+        },
+        "p": [
+          {
+            "en": "The jinn are still speaking. In 72:12 they confessed that they could neither defeat Allah on the earth nor escape Him by flight. Here the account turns from what they could not do to what they did: wa-anna lamma sami'na al-huda amanna bihi, and when we heard the guidance, we believed in it. The particle lamma ties the two acts together. They heard, and they believed, and the verse records no interval between them, no list of objections and no request for more time.",
+            "bn": "জিনেরা এখনো কথা বলে চলেছে। ৭২:১২ আয়াতে তারা স্বীকার করেছিল, পৃথিবীতে তারা আল্লাহকে হারাতে পারবে না, পালিয়েও তাঁর নাগাল এড়াতে পারবে না। এখানে কথা ঘুরে যায়। কী তারা পারেনি, তা ছেড়ে এবার বলে কী তারা করেছে: ওয়া আন্না লাম্মা সামি'নাল হুদা আমান্না বিহী, আর আমরা যখন হিদায়াত শুনলাম, তার উপর ঈমান আনলাম। লাম্মা শব্দটি দুটি কাজকে এক সুতোয় বাঁধে। তারা শুনল, তারা ঈমান আনল। মাঝখানে কোনো বিরতির কথা আয়াতে নেই, আপত্তির কোনো তালিকা নেই, বাড়তি সময় চাওয়ার কথাও নেই।"
+          },
+          {
+            "en": "The second half of the verse widens the frame: fa-man yu'min bi-rabbihi fa-la yakhafu bakhsan wa la rahaqa, so whoever believes in his Lord fears neither bakhs nor rahaq. The jinn move from their own story to a rule that holds for anyone. The same two words, fa-amanna bihi, already stood in 72:2, right after they described the recitation they had heard, and 72:1 opens the whole report. Straight after this verse, 72:14 divides them into those who submitted and the qasitun, whose end 72:15 states.",
+            "bn": "আয়াতের দ্বিতীয় অর্ধেক পরিসর বড় করে দেয়: ফামাই ইউ'মিম বিরাব্বিহী ফালা ইয়াখাফু বাখসাও ওয়ালা রাহাকা, যে তার রবের উপর ঈমান আনে, তার না বাখসের ভয় আছে, না রাহাকের। জিনেরা নিজেদের কাহিনি থেকে চলে আসে এমন এক নিয়মে, যা সবার জন্য খাটে। ফাআমান্না বিহী, এই দুটি শব্দ আগেই ৭২:২ আয়াতে এসেছে, যে তিলাওয়াত তারা শুনেছিল তার বর্ণনার ঠিক পরে। পুরো বিবরণের শুরু ৭২:১ আয়াতে। আর এ আয়াতের ঠিক পরে ৭২:১৪ আয়াত তাদের ভাগ করে দেয় আত্মসমর্পণকারী আর কাসিতূনে, যাদের পরিণতির কথা ৭২:১৫ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Guidance They Heard",
+          "bn": "যে হিদায়াত তারা শুনেছিল"
+        },
+        "p": [
+          {
+            "en": "The commentators agree on what al-huda names here. At-Tabari paraphrases the jinn: when we heard the Qur'an, which guides to the straight path, we believed in it. He explains amanna bihi as we held it true, and we affirmed that it is the truth from Allah. The Muyassar says the same in almost the same words. Al-Qurtubi writes simply that al-huda means the Qur'an, and al-Baghawi widens it slightly: the Qur'an and what Muhammad ﷺ brought.",
+            "bn": "আল-হুদা বলতে এখানে কী বোঝানো হয়েছে, সে ব্যাপারে তাফসীরকারেরা একমত। তাবারী জিনদের কথা নিজের ভাষায় বলেন: আমরা যখন কুরআন শুনলাম, যা সরল পথের দিশা দেয়, তার উপর ঈমান আনলাম। আমান্না বিহী-র ব্যাখ্যা তাঁর কাছে এই: আমরা একে সত্য বলে মেনেছি, আর স্বীকার করেছি যে এ আল্লাহর পক্ষ থেকে আসা হক। মুয়াসসারও প্রায় একই কথা বলে। কুরতুবী সংক্ষেপে লেখেন, আল-হুদা মানে কুরআন। বাগাভী একটু বিস্তৃত করেন: কুরআন, আর মুহাম্মাদ ﷺ যা নিয়ে এসেছেন।"
+          },
+          {
+            "en": "As-Sa'di adds a step between the hearing and the believing. Al-huda, he says, is the noble Qur'an, guiding to the straight path; the jinn came to know its guidance and its direction, it left its mark on their hearts, and so they believed. The Qur'an is called here by what it does. The jinn do not say we heard a book or we heard words. They say we heard the guidance, as though the hearing already contained the direction they were looking for.",
+            "bn": "শোনা আর ঈমান আনার মাঝখানে সা'দী একটি ধাপ যোগ করেন। তাঁর ভাষায়, আল-হুদা হলো মহান কুরআন, যা সরল পথে নিয়ে যায়। জিনেরা এর হিদায়াত আর দিকনির্দেশনা চিনতে পেরেছিল, তা তাদের অন্তরে দাগ কেটেছিল, তাই তারা ঈমান এনেছিল। কুরআনকে এখানে ডাকা হয়েছে তার কাজের নামে। জিনেরা বলে না, আমরা একটি কিতাব শুনেছি, বা কিছু কথা শুনেছি। তারা বলে, আমরা হিদায়াত শুনেছি। যেন শোনার মধ্যেই সেই পথনির্দেশ ছিল, যা তারা খুঁজছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sent to Humans and Jinn",
+          "bn": "মানুষ ও জিনের কাছে প্রেরিত"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi reads amanna bihi as faith in the Qur'an and in Allah, and as belief in Muhammad ﷺ in his message, and he states that the Prophet ﷺ was sent to humans and jinn. He then relays al-Hasan: Allah sent Muhammad ﷺ to humans and jinn, and Allah never sent a messenger from the jinn, nor from the people of the desert, nor from women. The report then ties this to the words of 12:109: We sent before you only men to whom We revealed, from the people of the towns.",
+            "bn": "কুরতুবীর মতে আমান্না বিহী মানে কুরআন ও আল্লাহর উপর ঈমান, আর মুহাম্মাদ ﷺ-কে তাঁর রিসালাতে সত্য বলে মেনে নেওয়া। তিনি স্পষ্ট বলেন, নবী ﷺ মানুষ ও জিন উভয়ের কাছে প্রেরিত হয়েছিলেন। এরপর তিনি হাসানের কথা আনেন: আল্লাহ মুহাম্মাদ ﷺ-কে মানুষ ও জিনের কাছে পাঠিয়েছেন। আর আল্লাহ কখনো জিনদের মধ্য থেকে কোনো রাসূল পাঠাননি, মরুবাসীদের মধ্য থেকেও না, নারীদের মধ্য থেকেও না। বর্ণনাটি এরপর একে জুড়ে দেয় ১২:১০৯ আয়াতের কথার সঙ্গে: তোমার আগে আমি জনপদবাসীদের মধ্য থেকে কেবল পুরুষদেরই পাঠিয়েছি, যাদের কাছে ওহী করতাম।"
+          },
+          {
+            "en": "Al-Qurtubi then cites, as found in the Sahih, the words and I was sent to the red and the black, and he glosses them: that is, humans and jinn. Muslim records the hadith (521) from Jabir ibn 'Abdullah al-Ansari (RA), who reported that the Messenger of Allah ﷺ said it. Muslim placed it in his Sahih, and no grading beyond that is claimed here. Its wording is given whole in the next paragraph, rendered from Muslim's Arabic, and his wording reads every red and black.",
+            "bn": "এরপর কুরতুবী 'সহীহ গ্রন্থে আছে' বলে এই কথাটি আনেন: আর আমাকে লাল ও কালোর কাছে পাঠানো হয়েছে। তাঁর ব্যাখ্যা: অর্থাৎ মানুষ ও জিন। মুসলিম হাদীসটি বর্ণনা করেছেন (৫২১) জাবির ইবন আবদুল্লাহ আনসারী (রাঃ) থেকে, যিনি জানান যে রাসূলুল্লাহ ﷺ এ কথা বলেছেন। মুসলিম এটি তাঁর সহীহ গ্রন্থে রেখেছেন, এর বেশি কোনো মান এখানে দাবি করা হচ্ছে না। পরের অনুচ্ছেদে মুসলিমের আরবি থেকে পুরো ভাষ্যটি দেওয়া হলো। তাঁর শব্দে আছে: প্রত্যেক লাল ও কালো।"
+          },
+          {
+            "en": "\"I have been given five things that were given to no one before me. Every prophet used to be sent to his own people alone, and I have been sent to every red and black. The spoils of war have been made lawful for me, and they were made lawful to no one before me. The earth has been made for me wholesome, pure and a place of prostration, so any man whom the prayer reaches prays wherever he is. I have been helped by awe, a month's journey ahead of me. And I have been given intercession.\" (our translation)",
+            "bn": "\"আমাকে পাঁচটি জিনিস দেওয়া হয়েছে, যা আমার আগে কাউকে দেওয়া হয়নি। প্রত্যেক নবীকে পাঠানো হতো কেবল তাঁর নিজের কওমের কাছে, আর আমাকে পাঠানো হয়েছে প্রত্যেক লাল ও কালোর কাছে। গনীমত আমার জন্য হালাল করা হয়েছে, আর আমার আগে তা কারও জন্য হালাল করা হয়নি। আমার জন্য পুরো জমিনকে করা হয়েছে উত্তম, পবিত্র ও সিজদার স্থান। কাজেই যে লোকের কাছে নামাযের সময় এসে যায়, সে যেখানে আছে সেখানেই নামায পড়ে নেয়। এক মাসের পথের দূরত্ব থেকে ভীতি দিয়ে আমাকে সাহায্য করা হয়েছে। আর আমাকে শাফাআত দেওয়া হয়েছে।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The hadith itself does not mention this verse, and it does not name the jinn. Reading the red and the black as humans and jinn is al-Qurtubi's gloss, and the link to the jinn's confession is his. Al-Hasan's further statement, that no messenger was ever sent from among the jinn, is reported here as al-Hasan's, in al-Qurtubi's text. The verse does not raise that question, and nothing in this article is built on it. What the verse does show is a group of jinn hearing and believing.",
+            "bn": "হাদীসটিতে এ আয়াতের কোনো উল্লেখ নেই, জিনদের নামও নেই। লাল ও কালো মানে মানুষ ও জিন, এ ব্যাখ্যা কুরতুবীর। জিনদের এই স্বীকারোক্তির সঙ্গে হাদীসটির যোগসূত্রও তাঁরই টানা। জিনদের মধ্য থেকে কখনো কোনো রাসূল পাঠানো হয়নি, হাসানের এই বাড়তি কথাটি এখানে হাসানের কথা হিসেবেই রাখা হলো, কুরতুবীর বর্ণনায় যেমন আছে। আয়াত নিজে এ প্রশ্ন তোলে না, আর এ লেখায় এর উপর কিছুই দাঁড় করানো হয়নি। আয়াত যা দেখায় তা হলো, জিনদের একটি দল শুনেছে এবং ঈমান এনেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Thing Worth Being Proud Of",
+          "bn": "গর্ব করার মতোই বিষয়"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir reads the first half of the verse as a boast, and approves of it. They were proud of this, he says, and it is a thing to be proud of for them, a lofty honour and a fine quality. Al-Qurtubi, near the end of his comment, gives the reason the words were preserved at all: this is a statement Allah relates from the jinn because of the strength of their faith and the soundness of their Islam.",
+            "bn": "আয়াতের প্রথম অর্ধেককে ইবন কাসীর পড়েন গর্বের কথা হিসেবে, আর সে গর্বকে তিনি ঠিকই মনে করেন। তাঁর ভাষায়, তারা এ নিয়ে গর্ব করত, আর সত্যিই এটি তাদের জন্য গর্বের বিষয়, উঁচু মর্যাদা আর সুন্দর এক গুণ। কথাগুলো কেন সংরক্ষিত হলো, কুরতুবী তাঁর আলোচনার শেষ দিকে তার কারণ বলেন: এটি এমন কথা যা আল্লাহ জিনদের মুখ থেকে উদ্ধৃত করেছেন, তাদের ঈমানের দৃঢ়তা আর তাদের ইসলামের বিশুদ্ধতার কারণে।"
+          },
+          {
+            "en": "As-Sa'di reads the second half as encouragement. Having told what happened to them, the jinn, he says, mentioned what makes the believer eager: whoever believes in his Lord with a truthful faith. The pride Ibn Kathir describes is not the pride of rank. It is pride in a choice made the moment the truth arrived. Elsewhere the Qur'an shows a group of jinn returning to their people as warners after hearing it (46:29), and urging them to answer Allah's caller and believe (46:31).",
+            "bn": "দ্বিতীয় অর্ধেককে সা'দী পড়েন উৎসাহ হিসেবে। তাঁর ব্যাখ্যায়, নিজেদের কী ঘটেছিল তা বলার পর জিনেরা এমন কথা বলল, যা মুমিনকে আগ্রহী করে তোলে: যে তার রবের উপর সত্যিকারের ঈমান আনে। ইবন কাসীর যে গর্বের কথা বলেন, তা পদমর্যাদার অহংকার নয়। সত্য এসে পৌঁছানো মাত্র যে সিদ্ধান্ত তারা নিয়েছিল, গর্ব সেই সিদ্ধান্ত নিয়ে। কুরআনের অন্য জায়গায় দেখা যায়, জিনদের একটি দল কুরআন শুনে সতর্ককারী হয়ে নিজেদের কওমের কাছে ফিরে গেছে (৪৬:২৯), আর তাদের ডেকে বলেছে আল্লাহর আহ্বানকারীর ডাকে সাড়া দিতে ও ঈমান আনতে (৪৬:৩১)।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing Docked From the Good",
+          "bn": "নেকি থেকে কিছুই কাটা নয়"
+        },
+        "p": [
+          {
+            "en": "Bakhs is the first fear the believer is spared. Al-Qurtubi defines it as nuqsan, a lessening, and Ma'arif al-Qur'an as reducing someone's right. Al-Baghawi applies it: a lessening of his deed and of its reward. At-Tabari, in his own words, says the believer does not fear that his good deeds will be reduced so that he goes unrewarded for them. Every gloss puts bakhs on the same side of the account, the good a person brings and the return owed on it.",
+            "bn": "মুমিনকে যে প্রথম ভয় থেকে মুক্তি দেওয়া হয়েছে, তা বাখস। কুরতুবী এর সংজ্ঞা দেন নুকসান, অর্থাৎ কমে যাওয়া। মাআরিফুল কুরআনের ভাষায়, কারও হক কমিয়ে দেওয়া। বাগাভী এটা খাটান আমলের উপর: তার আমল আর তার সওয়াব থেকে কমে যাওয়া। তাবারী নিজের ভাষায় বলেন, মুমিনের ভয় নেই যে তার নেক আমল কমিয়ে দেওয়া হবে আর সে তার প্রতিদান পাবে না। প্রতিটি ব্যাখ্যা বাখসকে রাখে হিসাবের একই দিকে: মানুষ যে ভালো নিয়ে আসে, আর তার বিনিময়ে যা তার পাওনা।"
+          },
+          {
+            "en": "At-Tabari gives Ibn 'Abbas (RA) by two chains. In the first, through Abu Salih and Mu'awiya, he says: he does not fear a lessening of his good deeds, nor an increase in his bad deeds. In the second, through Muhammad ibn Sa'd, he says: nor does he fear that anything of his deed will be docked. Ibn Zayd says much the same: he does not fear that anything of his reward will be docked. Al-Qurtubi gives Ibn 'Abbas with the first wording.",
+            "bn": "তাবারী ইবন আব্বাস (রাঃ)-এর কথা আনেন দুটি সনদে। প্রথমটিতে, আবু সালিহ ও মুআবিয়ার সূত্রে, তিনি বলেন: তার ভয় নেই যে তার নেকি কমবে, ভয় নেই যে তার গুনাহ বাড়বে। দ্বিতীয়টিতে, মুহাম্মাদ ইবন সা'দের সূত্রে, তিনি বলেন: তার এই ভয়ও নেই যে তার আমল থেকে কিছু কেটে নেওয়া হবে। ইবন যায়দও প্রায় একই কথা বলেন: তার ভয় নেই যে তার প্রতিদান থেকে কিছু কেটে নেওয়া হবে। কুরতুবী ইবন আব্বাসের কথা আনেন প্রথম ভাষ্যে।"
+          },
+          {
+            "en": "Qatada stretches bakhs further. In at-Tabari's report he calls it zulm, wrong: that he be wronged in his good deeds so that some of them are reduced, or that another person's sin be loaded on him. So for Qatada both dangers sit under bakhs, the good taken away and the bad added, and rahaq is left simply as ma'tham, sin. Ibn Kathir sums up from Ibn 'Abbas, Qatada and others: no lessening of his good deeds, and no burden beyond his own bad deeds.",
+            "bn": "কাতাদা বাখসের পরিধি আরও বাড়ান। তাবারীর বর্ণনায় তিনি একে বলেন যুলম: নেক আমলে তার উপর অন্যায় করে তা থেকে কিছু কমিয়ে দেওয়া, অথবা অন্যের গুনাহ তার ঘাড়ে চাপিয়ে দেওয়া। অর্থাৎ কাতাদার কাছে দুটো বিপদই বাখসের ভেতরে পড়ে, ভালো কেড়ে নেওয়া আর মন্দ চাপিয়ে দেওয়া। রাহাক থেকে যায় শুধু মা'সাম, মানে গুনাহ। ইবন কাসীর ইবন আব্বাস, কাতাদা ও অন্যদের থেকে সারকথা দেন: তার নেকি কমবে না, আর নিজের গুনাহর বাইরে কোনো বোঝা তার উপর চাপবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Reach of Rahaq",
+          "bn": "রাহাক শব্দের পরিধি"
+        },
+        "p": [
+          {
+            "en": "On rahaq the commentators part more widely. At-Tabari, in his own words, makes it a sin loaded on the believer from the bad deeds of others, or a bad deed he commits himself. Qatada calls it sin. Ibn 'Abbas, in the first chain, speaks of an increase in bad deeds, and the Muyassar of a wrong that reaches him through an increase in his bad deeds. On this line, rahaq is the mirror of bakhs: one takes from the good, the other adds to the bad.",
+            "bn": "রাহাক নিয়ে তাফসীরকারদের পথ আরও বেশি আলাদা হয়ে যায়। তাবারী নিজের ভাষায় একে বলেন এমন গুনাহ, যা অন্যের মন্দ আমল থেকে মুমিনের উপর চাপানো হয়, অথবা এমন গুনাহ যা সে নিজে করে। কাতাদা একে বলেন গুনাহ। প্রথম সনদে ইবন আব্বাস বলেন গুনাহ বেড়ে যাওয়ার কথা। মুয়াসসার বলে এমন অন্যায়ের কথা, যা গুনাহ বাড়িয়ে দিয়ে তার উপর এসে পড়ে। এই ধারায় রাহাক বাখসের উল্টো পিঠ। একটি ভালো থেকে কেটে নেয়, অন্যটি মন্দের সঙ্গে যোগ করে।"
+          },
+          {
+            "en": "Others read it differently. Ibn Zayd makes rahaq being wronged and given nothing, so both of his glosses fall on the side of reward. Al-Baghawi gives zulm, wrong, and then, as something said, a hateful thing that overtakes him. Ma'arif al-Qur'an renders rahaq as disgrace, the disgrace of excess in punishment in the Hereafter. As-Sa'di gathers three words: no lessening, no transgression, and no harm that reaches him. The glosses stand side by side in the sources, and none of them rules the others out.",
+            "bn": "অন্যেরা পড়েন ভিন্নভাবে। ইবন যায়দের কাছে রাহাক মানে অন্যায়ের শিকার হওয়া আর কিছুই না পাওয়া। ফলে তাঁর দুটি ব্যাখ্যাই পড়ে প্রতিদানের দিকে। বাগাভী বলেন যুলম, তারপর 'বলা হয়' বলে আনেন আরেক অর্থ: অপ্রীতিকর কিছু, যা তাকে ঢেকে ফেলে। মাআরিফুল কুরআন রাহাকের অর্থ করে অপমান, আখিরাতে শাস্তি বাড়িয়ে দেওয়ার অপমান। সা'দী তিনটি শব্দ একসঙ্গে আনেন: কমতি নেই, সীমালঙ্ঘন নেই, তাকে স্পর্শ করার মতো কষ্টও নেই। উৎসগুলোতে ব্যাখ্যাগুলো পাশাপাশি দাঁড়িয়ে আছে, কোনোটি অন্যটিকে বাতিল করে না।"
+          },
+          {
+            "en": "Al-Qurtubi defines rahaq as aggression and falling into what is forbidden, and he cites al-A'sha: \"Nothing avails me short of seeing her; can a lover be healed who has not met with rahaq?\" (our translation). He explains wamiq in the line as a lover. The surah has used the word once already. In 72:6, men who sought refuge with men of the jinn were increased in rahaq. Here, whoever believes in his Lord fears none. The commentaries cited here do not join the two verses; the shared word is the surah's own.",
+            "bn": "কুরতুবী রাহাকের সংজ্ঞা দেন সীমালঙ্ঘন আর হারামে জড়িয়ে পড়া। এর সাক্ষ্য হিসেবে আনেন আ'শার কবিতা: \"তাকে দেখা ছাড়া কিছুই আমার কাজে আসে না। রাহাকের মুখোমুখি না হয়ে কোনো প্রেমিক কি আরোগ্য পায়?\" (আমাদের অনুবাদ)। কবিতার ওয়ামিক শব্দের অর্থ তিনি বলেন প্রেমিক। এ সূরায় শব্দটি আগেও একবার এসেছে। ৭২:৬ আয়াতে, মানুষের মধ্যে যারা জিনদের কাছে আশ্রয় চাইত, তাদের রাহাক বেড়ে গিয়েছিল। আর এখানে, যে তার রবের উপর ঈমান আনে, তার কোনো রাহাকের ভয় নেই। এখানে উদ্ধৃত তাফসীরগুলো দুই আয়াতকে মেলায় না। শব্দের এই মিল সূরার নিজের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Yakhafu, or Yakhaf",
+          "bn": "ইয়াখাফু, নাকি ইয়াখাফ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records two readings of the verb. The common reading is fa-la yakhafu, with the verb in the indicative, understood as fa-innahu la yakhafu: for he does not fear. Al-A'mash, Yahya and Ibrahim read fa-la yakhaf, in the jussive, as the direct answer to the condition, with the fa' treated as having no effect on the verb. Al-Qurtubi notes the difference in grammar and draws no difference of meaning from it, and nothing more is drawn from it here.",
+            "bn": "ক্রিয়াটির দুটি কিরাআত কুরতুবী উল্লেখ করেন। সাধারণ কিরাআত ফালা ইয়াখাফু, ক্রিয়া এখানে মারফূ', যার ভেতরের রূপ ফাইন্নাহু লা ইয়াখাফু: কেননা সে ভয় করে না। আ'মাশ, ইয়াহইয়া ও ইবরাহীম পড়েছেন ফালা ইয়াখাফ, মাজযূম অবস্থায়, শর্তের সরাসরি জবাব হিসেবে, আর ফা অক্ষরটিকে ক্রিয়ার উপর প্রভাবহীন ধরে। কুরতুবী ব্যাকরণের এই পার্থক্যটুকু উল্লেখ করেন, অর্থের কোনো পার্থক্য এ থেকে বের করেন না। এখানেও এ থেকে আর কিছু টানা হচ্ছে না।"
+          },
+          {
+            "en": "Ibn Kathir sets beside the verse 20:112: whoever does righteous deeds while a believer will fear neither zulm nor hadm. The same verb, fa-la yakhafu, opens both promises. As-Sa'di closes his comment with the principle beneath the promise: when the believer is kept safe from evil, good comes to him, for faith is a cause that calls in every good and removes every evil. On most of these readings the two fears named in 72:13 are fears of injustice, and the answer to both is the justice of the Lord believed in.",
+            "bn": "ইবন কাসীর এ আয়াতের পাশে রাখেন ২০:১১২: যে মুমিন অবস্থায় সৎকর্ম করে, তার না যুলমের ভয় আছে, না হাযমের। দুটি প্রতিশ্রুতিই শুরু হয় একই ক্রিয়া দিয়ে, ফালা ইয়াখাফু। সা'দী তাঁর আলোচনা শেষ করেন প্রতিশ্রুতির পেছনের মূলনীতি দিয়ে: মুমিন যখন মন্দ থেকে নিরাপদ থাকে, ভালো তার কাছে আসে। কেননা ঈমান এমন এক কারণ, যা সব কল্যাণ ডেকে আনে আর সব অকল্যাণ দূর করে। বেশির ভাগ ব্যাখ্যায় ৭২:১৩ আয়াতে নাম নেওয়া দুটি ভয়ই অন্যায়ের ভয়। আর দুটোরই জবাব সেই রবের ইনসাফ, যাঁর উপর ঈমান আনা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Spoken of Themselves, Not Others",
+          "bn": "নিজেদের কথা, অন্যের রায় নয়"
+        },
+        "p": [
+          {
+            "en": "The verse reports what a group of jinn said about themselves, and in the very next verse the same speakers divide their own kind into those who submitted and those who swerved. It describes what the text describes. It licenses nothing against any living person or community, gives no one a way to sort the people around them into believing and condemned, and offers no basis for claims about the jinn in anyone's life. Its promise is addressed to whoever believes, and the only person it asks to examine is the reader.",
+            "bn": "আয়াতটি জানায় জিনদের একটি দল নিজেদের সম্পর্কে কী বলেছিল। ঠিক পরের আয়াতে একই বক্তারা নিজেদের জাতিকে ভাগ করে আত্মসমর্পণকারী আর পথ থেকে সরে যাওয়াদের মধ্যে। আয়াত যা বর্ণনা করে, কেবল সেটুকুই বর্ণনা করে। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। চারপাশের মানুষকে মুমিন আর দণ্ডিত, এই দুই ভাগে বাছাই করার কোনো উপায়ও কাউকে দেয় না। কারও জীবনে জিনের প্রভাব নিয়ে দাবি তোলারও কোনো ভিত্তি দেয় না। এর প্রতিশ্রুতি যে ঈমান আনে তার জন্য, আর এটি যাকে নিজের দিকে তাকাতে বলে, সে পাঠক নিজে।"
+          },
+          {
+            "en": "That examination has two parts, as the verse has. The first is the jinn's speed: they heard, and they believed. Many of us hear the guidance often and keep a list of reasons to wait. The second is the fear that sits behind the waiting, the fear of loss. Will the good I do be noticed, will it count, will I be blamed for what others did? The jinn answer from the other side of the account. With the Lord who is believed in, nothing good is docked and no wrong is added.",
+            "bn": "সেই আত্মপরীক্ষার দুটি অংশ, আয়াতেরও যেমন দুটি অংশ। প্রথমটি জিনদের তৎপরতা: তারা শুনেছে, আর ঈমান এনেছে। আমাদের অনেকে হিদায়াত বারবার শুনি, তবু অপেক্ষার অজুহাতের একটা তালিকা হাতে রাখি। দ্বিতীয়টি সেই ভয়, যা এই অপেক্ষার পেছনে বসে থাকে: লোকসানের ভয়। আমার ভালো কাজ কেউ দেখবে তো, এর কোনো দাম থাকবে তো, অন্যের দোষ আমার ঘাড়ে চাপবে না তো? জিনেরা জবাব দেয় হিসাবের অন্য দিক থেকে। যে রবের উপর ঈমান আনা হয়, তাঁর কাছে কোনো ভালো কাটা যায় না, কোনো অন্যায় যোগ হয় না।"
+          }
+        ]
+      }
+    ]
+  },
   "72:15": {
     "sections": [
       {

@@ -56863,6 +56863,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Fall silent for the Qur'an and let its meaning reach your heart; the jinn heard it once and called it a wonder, so never let familiarity dull it for you.",
     "lessonBn": "কুরআনের জন্য চুপ হোন, তার অর্থ অন্তরে পৌঁছাতে দিন। জ্বিনেরা একবার শুনেই একে আশ্চর্য বলেছিল, তাই অভ্যাস যেন কখনো আপনার কাছে এর স্বাদ ফিকে না করে।"
+  },
+  "72:13": {
+    "reflectionEn": "The jinn tell their own story in one short line: when we heard the guidance, we believed in it. No list of doubts, no long delay, no bargaining first. Then they turn from what they did to what anyone may count on: whoever believes in his Lord need not fear being cut short, nor being loaded with what is not his. Two fears are named and both are taken away. Nothing good he did will be docked, and nothing unjust will be heaped on him. Most of my worries about faith are questions of loss: what will this cost me, what will I miss? The verse answers from the other side of the ledger. With the One I believe in, nothing I bring is lost.",
+    "reflectionBn": "জিনেরা নিজেদের কথা বলে এক লাইনে: আমরা যখন হিদায়াত শুনলাম, তখনই তার উপর ঈমান আনলাম। আগে সন্দেহের ফর্দ নেই, দীর্ঘ টালবাহানা নেই, দর-কষাকষিও নেই। তারপর তারা নিজেদের কাজের কথা ছেড়ে এমন এক কথায় যায় যার উপর যে কেউ ভরসা করতে পারে: যে তার রবের উপর ঈমান আনে, তার ভয় নেই যে তাকে কম দেওয়া হবে, ভয় নেই যে অন্যের বোঝা তার ঘাড়ে চাপবে। দুটো ভয়ের নাম নেওয়া হলো, দুটোই সরিয়ে দেওয়া হলো। তার কোনো নেক আমল কাটা যাবে না, আর কোনো অন্যায় তার উপর চাপানো হবে না। ঈমান নিয়ে আমার বেশির ভাগ দুশ্চিন্তাই আসলে লোকসানের হিসাব: এতে আমার কী খরচ হবে, কী হাতছাড়া হবে? আয়াত জবাব দেয় হিসাবের অন্য দিক থেকে। যাঁর উপর আমি ঈমান আনি, তাঁর কাছে আমার আনা কিছুই হারায় না।",
+    "pointsEn": [
+      "When I last heard something true and clear, did I accept it at once, or did I first look for a reason to wait?",
+      "Which good deed have I stopped doing because I suspected it would go unseen or unrewarded?",
+      "Do I ever carry guilt for wrongs that were never mine, as though Allah would load them on me?",
+      "What fear of loss is holding me back from a step of faith I already know I should take?",
+      "Whose share have I cut short this week, in wages, credit or praise, while hoping my own will never be cut?"
+    ],
+    "pointsBn": [
+      "শেষবার যখন সত্য ও স্পষ্ট কোনো কথা শুনেছি, তখনই কি মেনে নিয়েছি, নাকি আগে অপেক্ষা করার একটা অজুহাত খুঁজেছি?",
+      "কোন নেক আমল আমি ছেড়ে দিয়েছি এই ভেবে যে কেউ দেখবে না, এর কোনো প্রতিদানও মিলবে না?",
+      "যে অন্যায় কখনো আমার ছিল না, তার অপরাধবোধ কি আমি বয়ে বেড়াই, যেন আল্লাহ সেটা আমার ঘাড়ে চাপাবেন?",
+      "লোকসানের কোন ভয় আমাকে ঈমানের এমন এক পদক্ষেপ থেকে আটকে রেখেছে, যা নেওয়া উচিত বলে আমি আগেই জানি?",
+      "এ সপ্তাহে মজুরি, কৃতিত্ব বা প্রশংসায় আমি কার পাওনা কম দিয়েছি, অথচ আশা করি আমার পাওনা কখনো কাটা যাবে না?"
+    ],
+    "lessonEn": "Answer guidance when it reaches you, and trust your Lord's justice: whoever believes in Him loses none of his good and carries no wrong that is not his.",
+    "lessonBn": "হিদায়াত পৌঁছালে সাড়া দিন, আর রবের ইনসাফের উপর ভরসা রাখুন: যে তাঁর উপর ঈমান আনে, তার কোনো নেকি কমে না, আর যে অন্যায় তার নয় তা তার ঘাড়ে চাপে না।"
   }
 };
 
