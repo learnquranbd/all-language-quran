@@ -311,6 +311,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "53:5": {
+    "sections": [
+      {
+        "h": {
+          "en": "Three Words Name a Teacher",
+          "bn": "তিন শব্দে এক শিক্ষক"
+        },
+        "p": [
+          {
+            "en": "'Allamahu shadidu l-quwa: taught to him by one intense in strength. The verse is three Arabic words, and it follows straight on from 53:4, which said that what the Prophet ﷺ speaks is nothing but revelation revealed. Revelation needs a route, and this verse begins to give it. The surah has already denied, in 53:2 and 53:3, that he strayed, erred or spoke from his own inclination. Here it turns from denial to description and names a teacher. 53:6 goes on describing the same teacher, and the verses after it tell what he did.",
+            "bn": "আল্লামাহু শাদীদুল কুওয়া: তাঁকে শিখিয়েছেন প্রবল শক্তির অধিকারী একজন। আয়াতটি মাত্র তিনটি আরবি শব্দ। এটি এসেছে ৫৩:৪-এর ঠিক পরে, যেখানে বলা হয়েছে নবী ﷺ যা বলেন তা ওয়াহী ছাড়া আর কিছু নয়। ওয়াহী তো কোনো না কোনো পথ ধরে আসে, আর এই আয়াত সেই পথের কথা বলতে শুরু করে। ৫৩:২ ও ৫৩:৩ আয়াতে সূরাটি আগেই নাকচ করে দিয়েছে যে তিনি পথ হারিয়েছেন, ভুল পথে গেছেন বা মনগড়া কথা বলেছেন। এবার অস্বীকার থেকে সরে এসে সূরা বর্ণনায় যায়, একজন শিক্ষকের নাম নেয়। ৫৩:৬ সেই শিক্ষকেরই আরও বিবরণ দেয়, আর পরের আয়াতগুলো জানায় তিনি কী করেছিলেন।"
+          },
+          {
+            "en": "'Allama means to teach, and the attached pronoun, him, is the Prophet ﷺ. What was taught the verse leaves unsaid, and the commentators supply it. At-Tabari: Jibril taught Muhammad ﷺ this Qur'an. Ibn Kathir: Allah is telling about His servant and Messenger Muhammad ﷺ that what he brought to people was taught to him by the one intense in strength. As-Sa'di explains the teaching as a delivery: Jibril came down with the revelation to the Messenger ﷺ. The Muyassar is shortest: an angel intense in strength taught Muhammad ﷺ.",
+            "bn": "আল্লামা মানে শিখিয়েছেন, আর সঙ্গে জোড়া সর্বনামটি দিয়ে বোঝানো হয়েছে নবী ﷺ-কে। কী শিখিয়েছেন, আয়াত তা বলেনি। তাফসীরকারেরা সেটুকু পূরণ করে দেন। তাবারী বলেন, জিবরীল (আঃ) মুহাম্মাদ ﷺ-কে এই কুরআন শিখিয়েছেন। ইবন কাসীরের ভাষায়, আল্লাহ তাঁর বান্দা ও রাসূল মুহাম্মাদ ﷺ সম্পর্কে জানাচ্ছেন যে তিনি মানুষের কাছে যা নিয়ে এসেছেন, তা তাঁকে শিখিয়েছেন প্রবল শক্তিধর সেই একজন। সা'দী শেখানোকে পৌঁছে দেওয়া অর্থে বোঝান: জিবরীল (আঃ) ওয়াহী নিয়ে রাসূল ﷺ-এর কাছে নেমে এসেছেন। মুয়াসসার সবচেয়ে সংক্ষেপে বলে: প্রবল শক্তিধর এক ফেরেশতা মুহাম্মাদ ﷺ-কে শিখিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Strong in Means, Plural in Form",
+          "bn": "শক্তি এখানে বহুবচনে"
+        },
+        "p": [
+          {
+            "en": "Shadid is intense, firm, hard to resist, and al-quwa is a plural. Al-Baghawi says only that much: al-quwa is the plural of al-quwwa, strength. At-Tabari says the same and gives the pattern, quwa from quwwa as juthan from juthwa and huban from hubwa. He then glosses the whole phrase in two words: shadid al-quwa means shadid al-asbab, strong in means, strong in the things through which one acts. So the verse speaks of strengths in the plural rather than of one strength.",
+            "bn": "শাদীদ মানে প্রবল, দৃঢ়, যাকে ঠেকানো কঠিন। আর আল-কুওয়া শব্দটি বহুবচন। বাগাভী এটুকুই বলেন: আল-কুওয়া হলো আল-কুওয়্যাহ, অর্থাৎ শক্তির বহুবচন। তাবারীও তা-ই বলেন, সঙ্গে গঠনের নমুনাও দেন: জুসওয়া থেকে যেমন জুসা, হুবওয়া থেকে যেমন হুবা, তেমনি কুওয়্যাহ থেকে কুওয়া। এরপর গোটা শব্দবন্ধের অর্থ তিনি দুই শব্দে বলে দেন: শাদীদুল কুওয়া মানে শাদীদুল আসবাব, উপায়-উপকরণে প্রবল। অর্থাৎ যেসব জিনিসের মাধ্যমে কাজ সম্পন্ন হয়, তাতে তিনি শক্তিমান। আয়াত তাই একটিমাত্র শক্তির কথা বলছে না, বলছে অনেক শক্তির কথা।"
+          },
+          {
+            "en": "At-Tabari adds a note on the vowel. Some Arabs say al-qiwa, with an i in the first syllable, just as the word rishwa is gathered as risha. The singular itself is heard both ways, rushwa and rishwa, he notes, so each plural naturally follows its own dialect. If someone whose singular has one vowel uses the other vowel in the plural, he says, that is only carrying one dialect's form over onto the other. The point is small, but it shows how closely the people who explained this word listened to it.",
+            "bn": "তাবারী স্বরধ্বনি নিয়েও একটি কথা যোগ করেন। কিছু আরব প্রথম অক্ষরে যের দিয়ে বলে আল-কিওয়া, ঠিক যেমন রিশওয়া শব্দের বহুবচন হয় রিশা। একবচনটিও দুইভাবে শোনা যায়, রুশওয়া আর রিশওয়া। তাই প্রতিটি বহুবচন স্বাভাবিকভাবেই নিজ নিজ উপভাষা মেনে চলে। কারও একবচনে এক স্বর থাকলেও সে যদি বহুবচনে অন্য স্বর ব্যবহার করে, তাবারীর মতে সেটা এক উপভাষার রূপ অন্যটির উপর চাপিয়ে দেওয়া মাত্র। কথাটা ছোট। কিন্তু এ থেকে বোঝা যায়, যাঁরা এই শব্দের ব্যাখ্যা দিয়েছেন তাঁরা কত মন দিয়ে একে শুনেছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Jibril, With One Exception",
+          "bn": "জিবরীল, একটি ব্যতিক্রম বাদে"
+        },
+        "p": [
+          {
+            "en": "Who is the one intense in strength? The commentators read here answer almost with one voice: Jibril (AS). At-Tabari says so, then names early authorities who said it before him, through his own chains: Qatada, who said it means Jibril, and ar-Rabi', who said Jibra'il. Al-Baghawi names Jibril in a single word. As-Sa'di calls him the best of the noble angels, the strongest of them and the most complete. The Muyassar names the angel as Jibril and, in the same sentence, moves on to how he appeared.",
+            "bn": "প্রবল শক্তির অধিকারী সেই একজন কে? এখানে যেসব তাফসীর পড়া হয়েছে, প্রায় সবগুলোই একসুরে বলে: জিবরীল (আঃ)। তাবারী তা-ই বলেন, তারপর নিজের সনদে তাঁর আগের যুগের কয়েকজনের নাম আনেন যাঁরা একই কথা বলেছিলেন। কাতাদা বলেছেন, এর মানে জিবরীল। রাবী' বলেছেন, জিবরাঈল। বাগাভী এক শব্দেই নাম বলে দেন: জিবরীল। সা'দী তাঁকে বলেন সম্মানিত ফেরেশতাদের মধ্যে শ্রেষ্ঠ, তাঁদের মধ্যে সবচেয়ে শক্তিমান ও সবচেয়ে পূর্ণাঙ্গ। মুয়াসসারও ফেরেশতার নাম বলে জিবরীল, আর একই বাক্যে চলে যায় তিনি কীভাবে দেখা দিয়েছিলেন সেই কথায়।"
+          },
+          {
+            "en": "Ibn Kathir supports the name with another passage, 81:19 to 81:21, where the Qur'an is called the word of a noble messenger, possessed of power, secure in rank with the Owner of the Throne, obeyed there and trustworthy. The article on 53:7 already traced that parallel, so it is only cited here. Al-Qurtubi gives the agreement its exact size: Jibril, in the view of all the commentators, except al-Hasan, who said it is Allah, Mighty and Majestic. The text fetched for this verse breaks off just there, mid-sentence, so how al-Hasan's reading continues is not reported here.",
+            "bn": "নামটির সমর্থনে ইবন কাসীর আরেকটি জায়গার আয়াত আনেন, ৮১:১৯ থেকে ৮১:২১। সেখানে কুরআনকে বলা হয়েছে এক সম্মানিত বার্তাবাহকের বাণী, যিনি শক্তিধর, আরশের মালিকের কাছে মর্যাদায় প্রতিষ্ঠিত, সেখানে তাঁর আনুগত্য করা হয়, আর তিনি বিশ্বস্ত। ৫৩:৭-এর প্রবন্ধে এই মিলটি আগেই দেখানো হয়েছে, তাই এখানে শুধু উল্লেখ রইল। ঐকমত্য কতখানি, কুরতুবী তা মেপে বলেন: সব তাফসীরকারের মতে ইনি জিবরীল, কেবল হাসান ছাড়া। তিনি বলেছেন, ইনি মহিমান্বিত আল্লাহ। এই আয়াতের জন্য সংগৃহীত লেখাটি ঠিক সেখানেই, বাক্যের মাঝখানে থেমে গেছে। তাই হাসানের মত এরপর কোন দিকে গেছে, তা এখানে বলা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Readings of the Passage",
+          "bn": "পুরো অংশের দুই ব্যাখ্যা"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an widens the question from this verse to the passage that runs from here to 53:18, and reports two interpretations among the leading commentators. In the first, all these verses concern the Mi'raj, and shadid al-quwa, dhu mirrah, fa-stawa and dana fa-tadalla are qualities and acts of Allah: He taught the Prophet ﷺ directly, without any intermediary. Among the Companions, it says, Anas and Ibn 'Abbas (RA) adopted this reading, and Tafsir Mazhari gives it preference. Al-Hasan's view, as al-Qurtubi reports it, also names Allah as the teacher.",
+            "bn": "মাআরিফুল কুরআন প্রশ্নটিকে এই এক আয়াত থেকে বাড়িয়ে নিয়ে যায় এখান থেকে ৫৩:১৮ পর্যন্ত পুরো অংশে। শীর্ষস্থানীয় তাফসীরকারদের মধ্যে দুটি ব্যাখ্যার কথা সে জানায়। প্রথম ব্যাখ্যায় এই সব আয়াত মি'রাজের ঘটনা নিয়ে। শাদীদুল কুওয়া, যূ মিররাহ, ফাসতাওয়া, দানা ফাতাদাল্লা, সবই আল্লাহর গুণ ও কাজ। অর্থাৎ আল্লাহ কোনো মাধ্যম ছাড়াই সরাসরি নবী ﷺ-কে শিখিয়েছেন। মাআরিফের বর্ণনায় সাহাবিদের মধ্যে আনাস (রাঃ) ও ইবন আব্বাস (রাঃ) এই ব্যাখ্যা গ্রহণ করেছেন, আর তাফসীরে মাযহারীও একে অগ্রাধিকার দিয়েছে। কুরতুবীর বর্ণনায় হাসানের মতেও শিক্ষক আল্লাহ।"
+          },
+          {
+            "en": "In the second, held, Ma'arif says, by many Companions, their pupils and leading commentators, the verses describe the Prophet ﷺ seeing Jibril (AS) in his original form, and the qualities are Jibril's. Ma'arif gives its reasons. An-Najm is a very early surah, and it reports from 'Abdullah ibn Mas'ud (RA) that this was the first surah the Prophet ﷺ recited in public in Makkah, while the Mi'raj came much later. Ma'arif itself grants that this argument may be debatable. Its stronger proof, it says, is the Prophet's own explanation, which comes in the next section.",
+            "bn": "দ্বিতীয় ব্যাখ্যাটি, মাআরিফের ভাষায়, বহু সাহাবি, তাঁদের ছাত্র তাবেয়ি ও শীর্ষ তাফসীরকারদের। তাঁদের মতে এই আয়াতগুলো বলছে নবী ﷺ জিবরীল (আঃ)-কে তাঁর আসল আকৃতিতে দেখার কথা, আর গুণগুলো জিবরীলের। মাআরিফ এর পক্ষে কারণও দেখায়। সূরা নাজম একেবারে প্রথম দিকের সূরা। আবদুল্লাহ ইবন মাসঊদ (রাঃ) থেকে সে বর্ণনা করে যে মক্কায় প্রকাশ্যে নবী ﷺ প্রথম যে সূরা তিলাওয়াত করেন, সেটি এই সূরা। অথচ মি'রাজ হয়েছে অনেক পরে। মাআরিফ নিজেই মানে, এই যুক্তি নিয়ে তর্ক চলতে পারে। তার মতে বেশি মজবুত প্রমাণ হলো নবী ﷺ-এর নিজের ব্যাখ্যা, যা পরের অংশে আসছে।"
+          },
+          {
+            "en": "Where does that leave a reader of this verse? The commentaries fetched for 53:5 name Jibril, and al-Qurtubi counts al-Hasan as the one exception. Ma'arif reports both readings with their holders and gives more weight to the second, naming several later scholars who preferred it. Whether the Prophet ﷺ saw his Lord is a question the surah reaches at 53:11 to 53:13, and it belongs there. This article settles nothing about it. It reports who said what, and stops there.",
+            "bn": "তাহলে এই আয়াতের পাঠক কোথায় দাঁড়ান? ৫৩:৫-এর জন্য যেসব তাফসীর সংগ্রহ করা হয়েছে, সেগুলো জিবরীলের নাম বলে, আর কুরতুবী একমাত্র ব্যতিক্রম হিসেবে হাসানের কথা জানান। মাআরিফ দুটি ব্যাখ্যাই তাদের ধারকদের নামসহ বলে, এবং দ্বিতীয়টিকে বেশি ওজন দেয়। পরবর্তী যুগের যেসব আলেম এটিকে অগ্রাধিকার দিয়েছেন, তাঁদের কয়েকজনের নামও সে উল্লেখ করে। নবী ﷺ তাঁর রবকে দেখেছিলেন কি না, সে প্রশ্নে সূরাটি পৌঁছায় ৫৩:১১ থেকে ৫৩:১৩ আয়াতে, আলোচনাও সেখানেই প্রাসঙ্গিক। এই প্রবন্ধ এ বিষয়ে কোনো মীমাংসা দেয় না। কে কী বলেছেন, তা জানিয়েই থামে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The First to Ask Him",
+          "bn": "যিনি প্রথম জিজ্ঞেস করেছিলেন"
+        },
+        "p": [
+          {
+            "en": "The explanation Ma'arif calls its stronger proof comes through Masruq from 'A'isha (RA). Ma'arif and Ibn Kathir's English edition both say it is recorded in the two Sahihs through ash-Sha'bi, and we fetched Muslim's version. In Sahih Muslim (177), Masruq set two verses before her, 81:23 and 53:13, against her saying that whoever claims the Prophet ﷺ saw his Lord has forged a great lie against Allah. The narration is long and goes on to other matters.",
+            "bn": "মাআরিফ যে ব্যাখ্যাকে বেশি মজবুত প্রমাণ বলেছে, তা এসেছে মাসরূকের সূত্রে আয়েশা (রাঃ) থেকে। মাআরিফ এবং ইবন কাসীরের ইংরেজি সংস্করণ দুটোই বলে, শা'বীর সূত্রে বর্ণনাটি দুই সহীহ গ্রন্থেই আছে। আমরা মুসলিমের পাঠটি সংগ্রহ করেছি। সহীহ মুসলিমে (১৭৭) মাসরূক আয়েশা (রাঃ)-এর সামনে দুটি আয়াত তুলে ধরেন, ৮১:২৩ ও ৫৩:১৩। আয়েশা (রাঃ) তখন বলছিলেন, যে দাবি করে নবী ﷺ তাঁর রবকে দেখেছেন সে আল্লাহর নামে মস্ত বড় মিথ্যা রটিয়েছে। মাসরূক এর জবাবে আয়াত দুটি পেশ করেন। বর্ণনাটি দীর্ঘ, পরে অন্য বিষয়েও গেছে।"
+          },
+          {
+            "en": "The part on those two verses, in Muslim's words, reads: \"She said: I am the first of this Ummah who asked the Messenger of Allah (ﷺ) about it, and he said: Verily he is Gabriel. I have never seen him in his original form in which he was created except on those two occasions (to which these verses refer); I saw him descending from the heaven and filling (the space) from the sky to the earth with the greatness of his bodily structure.\"",
+            "bn": "ওই দুই আয়াত নিয়ে অংশটি মুসলিমের পাঠে এরকম। তিনি বললেন, এই উম্মতের মধ্যে আমিই প্রথম এ বিষয়ে রাসূলুল্লাহ ﷺ-কে জিজ্ঞেস করেছিলাম। তিনি বললেন, \"তিনি তো জিবরীল। যে আকৃতিতে তাঁকে সৃষ্টি করা হয়েছে, সেই আকৃতিতে এই দুইবার ছাড়া আমি তাঁকে আর দেখিনি। আমি তাঁকে আকাশ থেকে নেমে আসতে দেখেছি, তাঁর দেহের বিশালতা আসমান থেকে জমিন পর্যন্ত সবটা ঢেকে রেখেছিল।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The report names two other verses, not this one, so it reaches our verse through the passage. Ma'arif draws the link: it takes the Prophet's answer as his own explanation of these verses as a group, and on that reading the qualities in them, intense in strength among them, are Jibril's. Ibn Kathir's English edition sets the same report among its notes on this group of verses. Muslim placed it in his Sahih and adds no separate grading. The sighting itself, its place and its wings, belongs to 53:7 and 53:10, where it is reported.",
+            "bn": "বর্ণনাটি অন্য দুটি আয়াতের নাম নেয়, এই আয়াতের নয়। তাই এ আয়াতের সঙ্গে এর যোগ পুরো অংশের ভেতর দিয়ে। মাআরিফ যোগসূত্রটা এভাবে টানে: নবী ﷺ-এর এই উত্তরকে সে গোটা আয়াতগুচ্ছের ব্যাপারে তাঁর নিজের ব্যাখ্যা হিসেবে নেয়। সেই ব্যাখ্যায় এই আয়াতগুলোর গুণ, প্রবল শক্তিসহ, সবই জিবরীলের। ইবন কাসীরের ইংরেজি সংস্করণও এই আয়াতগুচ্ছের আলোচনায় একই বর্ণনা রেখেছে। মুসলিম এটি তাঁর সহীহ গ্রন্থে রেখেছেন, আলাদা কোনো মান উল্লেখ করেননি। দেখার ঘটনাটি নিজে, তার স্থান আর ডানার বিবরণ, ৫৩:৭ ও ৫৩:১০ আয়াতের বিষয়। সেখানেই তা বর্ণিত হয়েছে।"
+          },
+          {
+            "en": "One more report sits nearby and is only mentioned here. Ibn Kathir's English edition relays from Imam Ahmad a narration of Ibn 'Abbas (RA) about the Prophet ﷺ asking to see Jibril in his true form, and notes that only Ahmad collected it. It is not on a collection page fetched for this verse, and the text we read gives it no grading, so its content is not told here and nothing in this article rests on it.",
+            "bn": "কাছাকাছি আরেকটি বর্ণনা আছে, এখানে শুধু তার উল্লেখ থাকল। ইবন কাসীরের ইংরেজি সংস্করণ ইমাম আহমাদ থেকে ইবন আব্বাস (রাঃ)-এর একটি বর্ণনা আনে। বিষয়: জিবরীলকে তাঁর আসল আকৃতিতে দেখতে নবী ﷺ-এর অনুরোধ। সে সঙ্গে জানায়, কেবল আহমাদই এটি সংকলন করেছেন। এই আয়াতের জন্য সংগৃহীত কোনো হাদীস-সংকলনের পাতায় এটি নেই, আর আমাদের পড়া লেখায় এর কোনো মানও দেওয়া হয়নি। তাই এর বিষয়বস্তু এখানে বলা হলো না, আর এই প্রবন্ধের কোনো কথা এর উপর দাঁড়িয়ে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Strength That Guards Revelation",
+          "bn": "যে শক্তি ওয়াহী আগলে রাখে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di fills the plural with content. Shadid al-quwa, he says, means intense in strength both outward and inward: strong to carry out whatever Allah commanded him to carry out, strong to bring the revelation to the Messenger ﷺ, and strong to stop the devils from snatching it, or from putting into it what is not of it. One description yields three tasks: obeying, delivering and guarding. At-Tabari's gloss, strong in means, sits well beside it, since both measure the strength by what it accomplishes.",
+            "bn": "বহুবচনের ভেতরে কী আছে, সা'দী তা খুলে বলেন। তাঁর মতে শাদীদুল কুওয়া মানে বাইরে ও ভেতরে দুই দিকেই প্রবল শক্তিধর। আল্লাহ যা কার্যকর করতে বলেছেন, তা কার্যকর করতে তিনি সক্ষম। রাসূল ﷺ-এর কাছে ওয়াহী পৌঁছে দিতে তিনি সক্ষম। শয়তানরা যেন তা ছিনিয়ে নিতে না পারে, কিংবা যা তার অংশ নয় তা ঢুকিয়ে দিতে না পারে, সেটা ঠেকাতেও তিনি সক্ষম। একটি বিবরণ থেকে তিনটি দায়িত্ব বেরিয়ে আসে: আনুগত্য, পৌঁছে দেওয়া আর পাহারা দেওয়া। তাবারীর ব্যাখ্যা, উপায়-উপকরণে প্রবল, এর পাশে বেশ মানায়। দুটোই শক্তিকে মাপে তা দিয়ে কী সম্পন্ন হয় সেই হিসাবে।"
+          },
+          {
+            "en": "He then draws the conclusion: this is part of Allah's guarding of His revelation, that He sent it with this strong, trustworthy messenger. Two qualities stand side by side, strong and trustworthy. Strength alone could carry a message and still alter it; trust alone could mean well and still lose it to an intruder. On as-Sa'di's reading, the revelation came with both. The same pair, power and trustworthiness, frames the passage Ibn Kathir cites from Surah at-Takwir.",
+            "bn": "এরপর তিনি উপসংহার টানেন: এটা আল্লাহর নিজের ওয়াহী হেফাজতেরই অংশ যে তিনি তা পাঠিয়েছেন এই শক্তিমান ও বিশ্বস্ত বার্তাবাহকের হাতে। দুটি গুণ পাশাপাশি দাঁড়িয়ে: শক্তি আর বিশ্বস্ততা। শুধু শক্তি থাকলে বার্তা বয়ে আনা যায়, কিন্তু পথে তা বদলেও যেতে পারে। শুধু বিশ্বস্ততা থাকলে নিয়ত ভালো থাকে, কিন্তু অনুপ্রবেশকারীর হাতে বার্তা হারিয়েও যেতে পারে। সা'দীর ব্যাখ্যায় ওয়াহী এসেছে দুটো গুণ নিয়েই। ইবন কাসীর সূরা তাকভীর থেকে যে আয়াতগুলো আনেন, সেখানেও এই জুটি, শক্তি আর বিশ্বস্ততা, পুরো বর্ণনাকে ঘিরে রেখেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Taught Before He Taught",
+          "bn": "শেখানোর আগে শেখা"
+        },
+        "p": [
+          {
+            "en": "Read against what the surah is answering, the verse's first word matters as much as its description. 53:2 denies that their companion strayed or erred, and 53:3 that he spoke from inclination. 'Allamahu answers from the other side: he was taught. What he recited came to him from outside himself, through a teacher, and the teacher was sent by Allah. Ibn Kathir's wording keeps that order: what he brought to people was taught to him. The Prophet ﷺ appears here first as one who was taught, and then as the one who brings.",
+            "bn": "সূরাটি কোন অভিযোগের জবাব দিচ্ছে, সেটা মাথায় রেখে পড়লে আয়াতের প্রথম শব্দটিও তার বিবরণের মতোই গুরুত্বপূর্ণ হয়ে ওঠে। ৫৩:২ নাকচ করে যে তাদের সঙ্গী পথ হারিয়েছেন বা ভুল পথে গেছেন, আর ৫৩:৩ নাকচ করে যে তিনি মনগড়া কথা বলেন। আল্লামাহু জবাব দেয় উল্টো দিক থেকে: তাঁকে শেখানো হয়েছে। তিনি যা তিলাওয়াত করতেন, তা তাঁর নিজের ভেতর থেকে নয়, বাইরে থেকে এসেছে একজন শিক্ষকের মাধ্যমে, আর সেই শিক্ষককে পাঠিয়েছেন আল্লাহ। ইবন কাসীরের ভাষাও এই ক্রম মেনে চলে: তিনি মানুষের কাছে যা এনেছেন, তা তাঁকে শেখানো হয়েছিল। নবী ﷺ এখানে আগে শিক্ষার্থী, তারপর বার্তাবাহক।"
+          },
+          {
+            "en": "In one respect this is how knowledge of the religion has reached everyone since, though no later teacher is protected as Jibril was. Each person who learns the Qur'an learns it from someone, who learned it from someone else. The verse gives no command about teachers. But a reader may take from it a measure that as-Sa'di's words supply: a teacher worth learning from is strong in what he teaches and trustworthy with it. 53:6 continues the description of this teacher, and 53:12 later turns to those who disputed what the Prophet ﷺ saw.",
+            "bn": "এক দিক থেকে দেখলে, তাঁর পরে দ্বীনের জ্ঞান সবার কাছে এভাবেই পৌঁছেছে। তবে পরের কোনো শিক্ষক জিবরীল (আঃ)-এর মতো সুরক্ষিত নন। কুরআন যে-ই শেখে, কারও কাছ থেকে শেখে, আর তিনিও শিখেছেন অন্য কারও কাছে। শিক্ষক নিয়ে আয়াতটি কোনো আদেশ দেয় না। তবে পাঠক এখান থেকে একটা মাপকাঠি নিতে পারেন, যা সা'দীর কথাতেই আছে: যাঁর কাছে শেখা যায় তিনি যা শেখান তাতে দক্ষ, আর তার ব্যাপারে আমানতদার। ৫৩:৬ এই শিক্ষকেরই বিবরণ চালিয়ে যায়, আর পরে ৫৩:১২ ফিরে তাকায় তাদের দিকে, যারা নবী ﷺ-এর দেখা নিয়ে তর্ক করেছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Choosing Whom to Learn From",
+          "bn": "কার কাছে শিখবেন"
+        },
+        "p": [
+          {
+            "en": "In an ordinary week, religious teaching arrives from many directions: a talk, a book, a short clip, a relative's advice. The verse's two qualities make a usable test. Is this person able in what they teach, trained in it and careful with it? And are they trustworthy with it, the kind who would rather say I do not know than fill a gap? Charm, volume and nearness are neither. A believer can ask both questions before giving anyone a teacher's place, and ask them of himself before teaching anyone.",
+            "bn": "সাধারণ একটা সপ্তাহেও দ্বীনের কথা আসে নানা দিক থেকে: কোনো বয়ান, কোনো বই, ছোট একটা ভিডিও, আত্মীয়ের পরামর্শ। আয়াতের দুই গুণ দিয়ে কাজের একটা পরীক্ষা বানানো যায়। এই মানুষটি যা শেখাচ্ছেন, তাতে কি তিনি দক্ষ, এ বিষয়ে কি তাঁর শিক্ষা আছে, তিনি কি সতর্ক? আর তিনি কি আমানতদার, এমন মানুষ যিনি ফাঁক ভরাট করার চেয়ে বরং বলবেন, আমি জানি না? মিষ্টি কথা, জোরালো গলা বা কাছের সম্পর্ক, এর কোনোটিই এই দুই গুণ নয়। কাউকে শিক্ষকের আসনে বসানোর আগে মুমিন এই দুই প্রশ্ন করতে পারেন। আর কাউকে শেখাতে বসার আগে নিজেকেও।"
+          },
+          {
+            "en": "As-Sa'di's two dangers, snatching from the revelation and putting into it what is not of it, can also be carried home as a habit for anyone who repeats what was taught: keep it whole, and keep it clean. A short supplication in the verse's spirit, composed for this article and not a transmitted du'a: O Allah, You sent Your word by a strong and trusted messenger; send me teachers who are able and faithful, make me such a teacher for those who learn from me, and keep my words free of what I do not know.",
+            "bn": "সা'দী যে দুই বিপদের কথা বলেছেন, ওয়াহী থেকে কিছু ছিনিয়ে নেওয়া আর তাতে বাইরের কিছু ঢোকানো, সেটাকে একটা অভ্যাস হিসেবেও ঘরে নিয়ে যাওয়া যায়। যা শিখেছেন তা অন্যকে বলার সময় পুরোটা রাখুন, আর খাঁটি রাখুন। আয়াতের ভাব থেকে একটি ছোট দোয়া, যা এই প্রবন্ধের জন্য রচিত, বর্ণিত কোনো দোয়া নয়: হে আল্লাহ, আপনি আপনার বাণী পাঠিয়েছেন এক শক্তিমান ও বিশ্বস্ত বার্তাবাহকের মাধ্যমে। আমাকে এমন শিক্ষক দিন যাঁরা দক্ষ ও আমানতদার, যারা আমার কাছে শেখে তাদের জন্য আমাকেও তেমন শিক্ষক বানান, আর যা জানি না তা থেকে আমার কথাকে মুক্ত রাখুন।"
+          }
+        ]
+      }
+    ]
+  },
   "53:7": {
     "sections": [
       {

@@ -54987,6 +54987,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Watch the direction of your heart, not only your deeds: turning away from Allah's command usually begins quietly, so notice the first step back and turn your face toward obedience again.",
     "lessonBn": "শুধু কাজ নয়, মনের দিকটাও খেয়াল রাখুন। আল্লাহর আদেশ থেকে মুখ ফেরানো সাধারণত শুরু হয় নিঃশব্দে। তাই পিছিয়ে যাওয়ার প্রথম পা-টাই চিনে নিন, আর মুখ আবার আনুগত্যের দিকে ফেরান।"
+  },
+  "53:5": {
+    "reflectionEn": "The surah has just said that the Prophet ﷺ does not speak from his own desire, that it is only revelation. Now, in three Arabic words, it names where the revelation came from: taught to him by one intense in strength. The message did not rise from inside him. It was handed to him, and the one who handed it was strong enough to carry it whole and to keep every intruder away from it. So the Qur'an reached him as knowledge reaches anyone, through a teacher, except that this teacher could not fail. That turns me to my own teachers. Whose voice shaped what I believe about Allah? Was it someone able and trustworthy, or only someone near, loud or pleasant to hear?",
+    "reflectionBn": "সূরাটি এইমাত্র বলেছে, নবী ﷺ নিজের খেয়ালখুশি থেকে কথা বলেন না, যা বলেন তা কেবলই ওয়াহী। এবার মাত্র তিনটি আরবি শব্দে জানিয়ে দেয় সেই ওয়াহী এসেছে কোথা থেকে: তাঁকে শিখিয়েছেন প্রবল শক্তির অধিকারী একজন। বার্তাটা তাঁর ভেতর থেকে উঠে আসেনি। তাঁর হাতে তুলে দেওয়া হয়েছে। আর যিনি তুলে দিয়েছেন, তিনি এতটাই শক্তিমান যে পুরোটা অক্ষত বয়ে আনতে পারেন, কোনো অনুপ্রবেশকারীকে কাছে ঘেঁষতে দেন না। কুরআন তাঁর কাছে পৌঁছেছে সেভাবেই, যেভাবে জ্ঞান সবার কাছে পৌঁছায়, একজন শিক্ষকের মাধ্যমে। পার্থক্য শুধু এই যে এই শিক্ষকের ভুল হওয়ার উপায় নেই। এখানে এসে নিজের শিক্ষকদের কথা মনে পড়ে। আল্লাহ সম্পর্কে আমি যা বিশ্বাস করি, তা কার কণ্ঠে গড়ে উঠেছে? তিনি কি যোগ্য ও আমানতদার ছিলেন, নাকি শুধু কাছের মানুষ, জোরালো গলার মানুষ, কিংবা শুনতে ভালো লাগত বলে?",
+    "pointsEn": [
+      "Who taught me most of what I believe about my religion, and do I know where they learned it?",
+      "When I choose a speaker, a book or a channel for religious learning, do I ask whether it is able and trustworthy, or only whether I enjoy it?",
+      "Is there a part of the Qur'an I have only ever read alone that I could learn properly from someone who knows it?",
+      "When I pass on something I was taught, do I keep it as I received it, without dropping a part or adding my own?",
+      "If someone in my family learned their religion from me alone, would they have been taught well?"
+    ],
+    "pointsBn": [
+      "দ্বীন সম্পর্কে আমি যা বিশ্বাস করি, তার বেশির ভাগ আমাকে কে শিখিয়েছেন? তিনি নিজে কোথা থেকে শিখেছিলেন, তা কি আমি জানি?",
+      "দ্বীন শেখার জন্য কোনো বক্তা, বই বা চ্যানেল বেছে নেওয়ার সময় আমি কি দেখি সেটা যোগ্য ও আমানতদার কি না, নাকি শুধু দেখি আমার ভালো লাগে কি না?",
+      "কুরআনের এমন কোনো অংশ কি আছে, যা আমি এতদিন একা একাই পড়ে গেছি, অথচ জানেন এমন কারও কাছে ঠিকমতো শিখে নিতে পারি?",
+      "যা শিখেছি তা অন্যকে বলার সময় কি যেমন পেয়েছি তেমনই রাখি, কিছু বাদ না দিয়ে আর নিজের কিছু না জুড়ে?",
+      "আমার পরিবারের কেউ যদি শুধু আমার কাছ থেকেই দ্বীন শিখত, সে কি ঠিকঠাক শিখতে পারত?"
+    ],
+    "lessonEn": "Learn your religion from teachers who are both able and trustworthy, since the Qur'an itself reached the Prophet ﷺ through a teacher strong in power and faithful to it.",
+    "lessonBn": "দ্বীন শিখুন এমন শিক্ষকের কাছে, যিনি একই সঙ্গে যোগ্য ও আমানতদার। কুরআন নিজেও নবী ﷺ-এর কাছে পৌঁছেছে এমন এক শিক্ষকের মাধ্যমে, যিনি প্রবল শক্তিধর এবং তার প্রতি বিশ্বস্ত।"
   }
 };
 
