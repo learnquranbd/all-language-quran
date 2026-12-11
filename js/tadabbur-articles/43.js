@@ -6379,6 +6379,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "43:83": {
+    "sections": [
+      {
+        "h": {
+          "en": "Eight Words After the Tasbih",
+          "bn": "তাসবীহের পরে আটটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Surat az-Zukhruf has just answered the claim that the Most Merciful has a child. At 43:81 the Prophet ﷺ is told what to say, and at 43:82 comes the glorification: exalted is the Lord of the heavens and the earth, Lord of the Throne, above what they describe. The study of 43:81 has already looked at that argument, and it is not retold here. Then 43:83 opens with fa, so: a conclusion drawn once the claim has been answered and the Lord declared free of it.",
+            "bn": "সূরা যুখরুফ এইমাত্র সেই দাবির জবাব দিয়েছে যে দয়াময়ের সন্তান আছে। ৪৩:৮১ আয়াতে নবী ﷺ-কে বলে দেওয়া হয়েছে কী বলতে হবে। ৪৩:৮২ আয়াতে এসেছে তাসবীহ: আকাশমণ্ডলী ও পৃথিবীর রব, আরশের রব, তারা যা আরোপ করে তা থেকে পবিত্র। সেই যুক্তির আলোচনা ৪৩:৮১ আয়াতের পাঠে হয়ে গেছে, এখানে আর তা ফিরিয়ে আনা হচ্ছে না। এরপর ৪৩:৮৩ শুরু হয় ফা দিয়ে, মানে 'কাজেই'। দাবির জবাব দেওয়া আর রবকে তা থেকে পবিত্র ঘোষণার পর এ হলো তার উপসংহার।"
+          },
+          {
+            "en": "The verse is eight Arabic words with a plain shape. One command, fa-dharhum, so leave them. Two verbs that follow from it, yakhudu wa yal'abu, that they wade on and play. Then hatta, until, which sets a limit, and the meeting itself: yulaqu yawmahum, they meet their Day. Last, a relative clause, alladhi yu'adun, which they are promised. The first half describes what they do now, and the second names where that doing ends. Right after it, 43:84 turns back to Allah: He is God in the heaven and God on the earth.",
+            "bn": "আয়াতটি আরবিতে আটটি শব্দ, গড়নও সরল। প্রথমে একটি আদেশ: ফাযারহুম, কাজেই ওদের ছেড়ে দাও। তারপর তা থেকে আসা দুটি ক্রিয়া: ইয়াখূদূ ওয়া ইয়ালআবূ, ওরা ডুবে থাকুক আর খেলুক। তারপর হাত্তা, যতক্ষণ না, যা একটা সীমা টেনে দেয়। এরপর সাক্ষাৎ: ইউলাকূ ইয়াওমাহুম, ওরা ওদের দিনের মুখোমুখি হয়। শেষে একটি বিশেষণ বাক্য: আল্লাযী ইউআদূন, যার ওয়াদা ওদের দেওয়া হচ্ছে। প্রথম অর্ধেক বলে ওরা এখন কী করছে, দ্বিতীয় অর্ধেক বলে সেই করার শেষ কোথায়। ঠিক পরের আয়াত ৪৩:৮৪ আবার আল্লাহর দিকে ফেরে: আকাশে তিনিই ইলাহ, পৃথিবীতেও তিনিই ইলাহ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whom He Is Told to Leave",
+          "bn": "কাদের ছেড়ে দিতে বলা হলো"
+        },
+        "p": [
+          {
+            "en": "At-Tabari reads the pronoun back into the passage just closed. Allah, exalted be His mention, says: leave, O Muhammad, these who fabricate lies against Allah, who describe Him as having a child, to wade in their falsehood and play in their worldly life. For him, then, the people to be left are exactly those whose claim 43:81 and 43:82 have answered. Al-Muyassar puts it in nearly the same words: leave, O Messenger, these fabricators against Allah to wade in their falsehood and play in their worldly life.",
+            "bn": "তাবারী সর্বনামটিকে এইমাত্র শেষ হওয়া অংশের সঙ্গে জুড়ে পড়েন। তাঁর ভাষায় আল্লাহ বলছেন: হে মুহাম্মাদ, যারা আল্লাহর নামে মিথ্যা রটায় আর বলে তাঁর সন্তান আছে, ওদের ছেড়ে দাও। ওরা নিজেদের বাতিলের মধ্যে ডুবে থাকুক, নিজেদের দুনিয়া নিয়ে খেলুক। তাহলে তাঁর মতে যাদের ছেড়ে দিতে বলা হলো, তারা ঠিক সেই লোকেরাই, যাদের দাবির জবাব ৪৩:৮১ ও ৪৩:৮২ আয়াতে দেওয়া হয়েছে। মুয়াসসার প্রায় একই কথা বলে: হে রাসূল, আল্লাহর নামে মিথ্যা রটনাকারী এই লোকদের ছেড়ে দিন, ওরা নিজেদের বাতিলে ডুবে থাকুক আর দুনিয়া নিয়ে খেলুক।"
+          },
+          {
+            "en": "Al-Qurtubi names them another way: the disbelievers of Makka, at the time they denied the punishment of the Hereafter. The two descriptions sit close together, since one identifies the group by what it said about Allah and the other by its town and by what it denied about the life to come. They are still not the same description, and each is kept here as its author gave it. On either reading the verse points to a definite group in the Prophet's own setting, the people whose claim the preceding verses had just answered.",
+            "bn": "কুরতুবী তাদের পরিচয় দেন অন্যভাবে: মক্কার কাফিররা, যখন তারা আখিরাতের আযাবকে মিথ্যা বলেছিল। দুটি পরিচয় কাছাকাছি। একটি দলটিকে চেনায় আল্লাহ সম্পর্কে তাদের কথা দিয়ে। অন্যটি চেনায় তাদের শহর দিয়ে, আর পরকাল সম্পর্কে তারা কী অস্বীকার করেছিল তা দিয়ে। তবু দুটি এক কথা নয়, তাই প্রত্যেকটি এখানে রাখা হলো যেভাবে লেখক বলেছেন। যেভাবেই পড়া হোক, আয়াতটি নবী ﷺ-এর নিজের সময়ের একটি নির্দিষ্ট দলের দিকে ইঙ্গিত করে, আগের আয়াতগুলো যাদের দাবির জবাব এইমাত্র দিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Falsehood, Ignorance and a World",
+          "bn": "বাতিল, অজ্ঞতা আর দুনিয়া"
+        },
+        "p": [
+          {
+            "en": "English translations reach for different words here. The translation shown with this verse has to converse vainly and amuse themselves; the English abridgment of Ibn Kathir has to speak nonsense and play. The commentators, rather than define the two verbs, give each one a place where it happens. At-Tabari, al-Baghawi, al-Qurtubi and al-Muyassar agree on the pair: yakhudu fi batilihim, they wade in their falsehood, and yal'abu fi dunyahum, they play in their worldly life. The wading belongs to what they hold, and the play to how they spend their days.",
+            "bn": "এখানে ইংরেজি অনুবাদগুলো ভিন্ন ভিন্ন শব্দ বেছে নিয়েছে। এ আয়াতের সঙ্গে যে অনুবাদ দেখানো হয়, তাতে আছে অনর্থক কথা বলা আর আমোদে মেতে থাকা। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে আছে আজেবাজে কথা বলা আর খেলা। তাফসীরকারেরা ক্রিয়া দুটির সংজ্ঞা দেন না, বরং প্রত্যেকটির একটা জায়গা দেখিয়ে দেন। তাবারী, বাগাভী, কুরতুবী ও মুয়াসসার এ জোড়ায় একমত: ইয়াখূদূ ফী বাতিলিহিম, ওরা নিজেদের বাতিলে ডুবে থাকে, আর ইয়ালআবূ ফী দুনইয়াহুম, ওরা নিজেদের দুনিয়ায় খেলে। ডুবে থাকাটা তাদের বিশ্বাসের জায়গায়, আর খেলাটা তাদের দিন কাটানোর ধরনে।"
+          },
+          {
+            "en": "Ibn Kathir places the wading elsewhere: fi jahlihim wa dalalihim, in their ignorance and their misguidance, and he keeps the play in their world. The shift is small but real. Falsehood names what they believe and say; ignorance and misguidance name the state they are in while they say it. As-Sa'di changes the preposition as well as the place. For him they wade bi-l-batil, with falsehood, and play bi-l-muhal, with the absurd, as though falsehood were the tool in their hands rather than only the water around them.",
+            "bn": "ইবন কাসীর ডুবে থাকার জায়গাটা অন্যখানে দেখান: ফী জাহলিহিম ওয়া দালালিহিম, তাদের অজ্ঞতা আর গোমরাহিতে। খেলাটা তিনি দুনিয়াতেই রাখেন। পার্থক্যটা ছোট, কিন্তু আছে। বাতিল বলতে বোঝায় তারা কী বিশ্বাস করে আর কী বলে। অজ্ঞতা আর গোমরাহি বলতে বোঝায় সেসব বলার সময় তারা কোন অবস্থায় আছে। সা'দী জায়গার সঙ্গে অব্যয়টাও বদলে দেন। তাঁর ভাষায় ওরা ডুবে থাকে বিল-বাতিল, বাতিল নিয়ে, আর খেলে বিল-মুহাল, অসম্ভব আর অবাস্তব নিয়ে। যেন বাতিল কেবল চারপাশের পানি নয়, তাদের হাতের হাতিয়ারও।"
+          },
+          {
+            "en": "Read together, the glosses describe a whole life split between two activities. One is talk and argument, the work of the tongue and the mind. The other is the steady business of the world, the work of the hours. None of the commentators treats either as harmless. At-Tabari ties the end of both to a Day on which Allah makes them burn in Jahannam for their fabrication against Him. The command is addressed to the Prophet ﷺ, and what it allows them is time, not approval.",
+            "bn": "ব্যাখ্যাগুলো একসঙ্গে পড়লে দেখা যায়, একটা গোটা জীবন দুটি কাজে ভাগ হয়ে আছে। একটি কথা আর তর্ক, জিহ্বা আর মাথার কাজ। অন্যটি দুনিয়ার নিত্যদিনের ব্যস্ততা, সময় খরচের কাজ। কোনো তাফসীরকারই এর কোনোটিকে নিরীহ বলে দেখেন না। তাবারী দুটোরই শেষ বেঁধে দেন এমন এক দিনের সঙ্গে, যেদিন আল্লাহর নামে মিথ্যা রটানোর জন্য আল্লাহ তাদের জাহান্নামে প্রবেশ করাবেন। আদেশটা নবী ﷺ-এর প্রতি। আর তাদের জন্য এতে যা আছে তা সময়, সম্মতি নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Learning That Argues Against Truth",
+          "bn": "সত্যের বিরুদ্ধে তর্ক করা জ্ঞান"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di opens the two verbs into two accounts, one of their knowledge and one of their deeds. Their knowledge, he says, is harmful and not beneficial: it is al-khawd wa-l-bahth, wading and probing, with learning they use to oppose the truth and what the messengers brought. On his reading, wading is not only idle chatter. It can be serious, energetic and learned argument, and it still counts as khawd when its aim is to push back against what the messengers brought.",
+            "bn": "সা'দী ক্রিয়া দুটিকে খুলে দুটি হিসাব দেখান, একটি তাদের জ্ঞানের, অন্যটি তাদের আমলের। তিনি বলেন, তাদের জ্ঞান ক্ষতিকর, উপকারী নয়। তা হলো আল-খাওদ ওয়াল-বাহস, ডুবে যাওয়া আর খোঁড়াখুঁড়ি, এমন বিদ্যা দিয়ে যা তারা সত্যের বিরুদ্ধে আর রাসূলগণ যা এনেছেন তার বিরুদ্ধে দাঁড় করায়। তাঁর পাঠে ডুবে থাকা মানে শুধু বাজে আড্ডা নয়। তা হতে পারে গুরুগম্ভীর, জোরালো, পাণ্ডিত্যপূর্ণ তর্কও। তবু লক্ষ্য যদি হয় রাসূলগণের আনা বাণীকে ঠেলে সরানো, সেটাও খাওদ।"
+          },
+          {
+            "en": "Their deeds, as-Sa'di continues, are la'ib wa safaha, play and foolishness: they do not purify souls and they bear no fruit in understanding. That, he says, is why Allah warned them of what lies ahead of them, the Day of Resurrection. His reading leaves two questions that any reader can turn inward. Does what I study and argue bring me closer to the truth, or arm me against it? And do the things I fill my days with purify anything in me, or only fill the days?",
+            "bn": "সা'দী আরও বলেন, তাদের আমল হলো লা'ইব ওয়া সাফাহা, খেলা আর নির্বুদ্ধিতা। তা আত্মাকে পবিত্র করে না, বোঝাপড়ায় কোনো ফলও দেয় না। তাঁর মতে এ কারণেই আল্লাহ তাদের সামনে যা আছে, সেই কিয়ামতের দিন নিয়ে তাদের সতর্ক করেছেন। তাঁর এ পাঠ থেকে দুটি প্রশ্ন বেরিয়ে আসে, যা যে কোনো পাঠক নিজের দিকে ফেরাতে পারেন। আমি যা পড়ি আর যা নিয়ে তর্ক করি, তা কি আমাকে সত্যের কাছে নিয়ে যায়, নাকি সত্যের বিরুদ্ধে অস্ত্র জোগায়? আর যেসব কাজে দিন ভরাই, তা কি আমার ভেতরের কিছু পরিশুদ্ধ করে, নাকি শুধু দিনগুলোই ভরায়?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Their Day: Which Day",
+          "bn": "ওদের দিন: কোন দিন"
+        },
+        "p": [
+          {
+            "en": "The verse does not say the Day but their Day, yawmahum, with the pronoun fixing it to them. At-Tabari explains it as the day on which Allah makes them burn in Jahannam for their fabrication against Him, and that, he says, is the Day of Resurrection. He supports this with a chain to as-Suddi, who said of the words until they meet their Day which they are promised: the Day of Resurrection. Al-Baghawi gives the same gloss in a short phrase: it means the Day of Resurrection.",
+            "bn": "আয়াতটি 'সেই দিন' বলেনি, বলেছে 'ওদের দিন', ইয়াওমাহুম। সর্বনামটা দিনটিকে ওদের সঙ্গে বেঁধে দেয়। তাবারী ব্যাখ্যা করেন, এ সেই দিন যেদিন আল্লাহর নামে মিথ্যা রটানোর জন্য আল্লাহ তাদের জাহান্নামে প্রবেশ করাবেন। তাঁর ভাষায়, এ-ই কিয়ামতের দিন। কথাটির পক্ষে তিনি সুদ্দী পর্যন্ত একটি সনদ উল্লেখ করেন। সুদ্দী 'যতক্ষণ না ওরা ওদের সেই দিনের মুখোমুখি হয়, যার ওয়াদা ওদের দেওয়া হচ্ছে' কথাটি সম্পর্কে বলেছেন: কিয়ামতের দিন। বাগাভীও একই ব্যাখ্যা দেন ছোট্ট একটি বাক্যে: এর অর্থ কিয়ামতের দিন।"
+          },
+          {
+            "en": "Ibn Kathir agrees that it is the Day of Resurrection, and adds what the meeting will bring: then they will come to know how their end, their destination and their state will be on that Day. As-Sa'di says much the same in his own terms: on that Day they will know what they had gained, and what they had earned of lasting misery and unending punishment. For these four, the limit set by hatta is the Resurrection, and the respite runs until then.",
+            "bn": "ইবন কাসীরও বলেন এটি কিয়ামতের দিন। সঙ্গে যোগ করেন সাক্ষাতের দিনটি কী নিয়ে আসবে: তখন তারা জানতে পারবে সেদিন তাদের পরিণতি কেমন হবে, তাদের ঠিকানা কোথায়, তাদের অবস্থা কী। সা'দী নিজের ভাষায় প্রায় একই কথা বলেন: সেদিন তারা জানবে তারা কী অর্জন করেছে, আর স্থায়ী দুর্ভাগ্য ও বিরামহীন আযাবের কতটা তাদের ভাগে পড়েছে। এই চারজনের কাছে হাত্তা যে সীমা টানে, তা কিয়ামত, আর অবকাশ চলবে ততদিন পর্যন্ত।"
+          },
+          {
+            "en": "Two other commentaries leave the Day more open. Al-Muyassar says it is the day on which they are promised punishment, whether in this world, in the Hereafter, or in both together. Al-Qurtubi has either the punishment in this world or in the Hereafter. So the commentators fall on two sides: the Resurrection alone, or a promised punishment that may come before it as well. The verse names the Day only by its promise, and this study leaves both readings standing. None of the commentaries consulted on this verse attaches a hadith to it.",
+            "bn": "অন্য দুটি তাফসীর দিনটিকে আরেকটু খোলা রাখে। মুয়াসসার বলে, এ সেই দিন যেদিনের জন্য তাদের আযাবের ওয়াদা দেওয়া হয়েছে, তা দুনিয়াতে হোক, আখিরাতে হোক, কিংবা দুই জায়গাতেই। কুরতুবীর কথায়, হয় দুনিয়ার আযাব, নয়তো আখিরাতের। তাহলে তাফসীরকারেরা দুই দিকে ভাগ হলেন। একদিকে শুধু কিয়ামত। অন্যদিকে ওয়াদা করা এমন আযাব, যা কিয়ামতের আগেও আসতে পারে। আয়াত দিনটির পরিচয় দেয় শুধু তার ওয়াদা দিয়ে, আর এ আলোচনা দুটি মতকেই যার যার জায়গায় রেখে দেয়। এ আয়াতের জন্য দেখা কোনো তাফসীরেই আয়াতটির সঙ্গে কোনো হাদীস যুক্ত নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Replaced, or a Standing Threat",
+          "bn": "রহিত, নাকি স্থায়ী হুঁশিয়ারি"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records two views on whether the command still stands, and introduces both with qila, it has been said. On the first, the verse is abrogated by the verse of the sword. On the second, it is muhkam, standing and in force, and it was framed as a threat. He names no one who held either view, and in this passage he does not choose between them. This study does not choose either, and sets both down as he gives them.",
+            "bn": "আদেশটি এখনো বহাল কি না, এ নিয়ে কুরতুবী দুটি মত উল্লেখ করেন। দুটিই শুরু করেন কীলা দিয়ে, মানে 'বলা হয়েছে'। প্রথম মতে আয়াতটি আয়াতুস সাইফ, তরবারির আয়াত দিয়ে মানসুখ হয়ে গেছে। দ্বিতীয় মতে আয়াতটি মুহকাম, বহাল ও কার্যকর, আর তা এসেছে হুমকির ভঙ্গিতে। কোন মত কার, তিনি কারও নাম বলেন না, আর এ জায়গায় দুটির মধ্যে কোনোটিকে বেছেও নেন না। এ আলোচনাও কোনোটিকে বেছে নেয় না, দুটিকেই রাখে যেভাবে তিনি বলেছেন।"
+          },
+          {
+            "en": "The two views read the same words differently. On the first, leaving them belonged to a stage of the mission that a later command replaced. On the second, leave them was never a withdrawal at all, but a warning in the form of a command: carry on, then, and you will meet what you were promised. Six verses on, near the surah's close, 43:89 returns to the same kind of instruction with its own wording, turn aside from them and say peace, and has its own study to come.",
+            "bn": "দুটি মত একই শব্দকে ভিন্নভাবে পড়ে। প্রথম মতে, ওদের ছেড়ে দেওয়া ছিল দাওয়াতের এমন এক পর্যায়ের কথা, যার জায়গা পরে আরেকটি আদেশ নিয়েছে। দ্বিতীয় মতে, 'ওদের ছেড়ে দাও' কখনো সরে আসা ছিল না। এ ছিল আদেশের আকারে সতর্কবাণী: চালিয়ে যাও তাহলে, যার ওয়াদা দেওয়া হয়েছে তার মুখোমুখি তোমরা হবেই। ছয়টি আয়াত পরে, সূরার শেষের দিকে, ৪৩:৮৯ নিজের শব্দে একই ধরনের নির্দেশে ফেরে: ওদের থেকে মুখ ফিরিয়ে নাও আর বলো, সালাম। সে আয়াতের আলোচনা পরে আলাদাভাবে আসবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Yulaqu, and a Shorter Reading",
+          "bn": "ইউলাকূ, আর একটি ছোট পাঠ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi also records a variant reading. Ibn Muhaysin, Mujahid, Humayd, Ibn al-Qa'qa' and Ibn as-Sumayqa' read hatta yalqaw: the ya with fatha, the lam without a vowel and no alif after it, and the qaf with fatha. They read it so here, he says, and in at-Tur and al-Ma'arij, while the rest read yulaqu. He draws no difference in meaning from it, so this study records the reading and leaves it there.",
+            "bn": "কুরতুবী একটি ভিন্ন কিরাআতের কথাও উল্লেখ করেন। ইবন মুহাইসিন, মুজাহিদ, হুমাইদ, ইবনুল কা'কা' ও ইবনুস সুমাইকা' পড়েছেন হাত্তা ইয়ালকাও: ইয়ায় যবর, লামে সাকিন, পরে কোনো আলিফ নেই, আর কাফে যবর। তিনি বলেন, তাঁরা এখানে এভাবে পড়েছেন, সূরা তূর ও সূরা মাআরিজেও। বাকিরা পড়েছেন ইউলাকূ। এ থেকে তিনি অর্থের কোনো পার্থক্য বের করেন না। তাই এ আলোচনা শুধু পাঠটির কথা লিখে রাখে, এর বেশি কিছু বলে না।"
+          },
+          {
+            "en": "His mention of at-Tur and al-Ma'arij points to the two other places where the phrase occurs. At 52:45 the command comes without the two verbs: so leave them until they meet their Day in which they will be struck down. At 70:42 the eight words of 43:83 return exactly, in the same order, near the close of Surat al-Ma'arij. Each of those verses has its own setting and is only noted here, so that a reader who meets the words again will recognise them.",
+            "bn": "তূর আর মাআরিজের উল্লেখ দেখিয়ে দেয় আরও দুটি জায়গা, যেখানে এ বাক্যাংশ এসেছে। ৫২:৪৫ আয়াতে আদেশটা এসেছে ক্রিয়া দুটি ছাড়া: কাজেই ওদের ছেড়ে দাও, যতক্ষণ না ওরা ওদের সেই দিনের মুখোমুখি হয়, যেদিন ওরা বজ্রাহত হবে। আর ৭০:৪২ আয়াতে ৪৩:৮৩-এর আটটি শব্দ হুবহু একই ক্রমে ফিরে এসেছে, সূরা মাআরিজের শেষের দিকে। ওই দুই আয়াতের নিজস্ব প্রেক্ষাপট আছে, এখানে শুধু উল্লেখ করা হলো, যাতে পাঠক শব্দগুলো আবার পেলে চিনতে পারেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Left Alone, Not Given Up",
+          "bn": "ছেড়ে দেওয়া, হাল ছাড়া নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes a group in the Prophet's own time, those who ascribed a child to Allah, or the disbelievers of Makka as al-Qurtubi names them, and it gives a command to the Prophet ﷺ about them. It licenses nothing against any living person or community. It names no one today, and it gives no reader the right to decide which people around them are wading and playing their way toward a Day of punishment.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি নবী ﷺ-এর নিজের সময়ের একটি দলের বর্ণনা দেয়: যারা আল্লাহর প্রতি সন্তান আরোপ করেছিল, কিংবা কুরতুবীর ভাষায় মক্কার কাফিররা। আর তাদের ব্যাপারে নবী ﷺ-কে একটি আদেশ দেয়। আজকের কোনো জীবিত মানুষ বা কোনো জনগোষ্ঠীর বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। আজকের কারও নাম এতে নেই। আশপাশের কোন মানুষগুলো ডুবে আছে আর খেলছে, আর আযাবের দিনের দিকে এগোচ্ছে, তা ঠিক করে দেওয়ার অধিকারও এ আয়াত কোনো পাঠককে দেয় না।"
+          },
+          {
+            "en": "Nor is leave them a licence to stop inviting people to Allah, or a stance to take toward a relative, a colleague or a neighbour who disagrees. The command came after the claim had been answered, with an argument, in 43:81 and 43:82. On the view al-Qurtubi relays that the verse still stands, its force is a warning to the deniers, not a permission to turn away from people. Patient explanation, with clear words and good manners, is still owed to anyone willing to hear it.",
+            "bn": "আবার 'ওদের ছেড়ে দাও' কথাটা মানুষকে আল্লাহর দিকে ডাকা বন্ধ করার অনুমতিও নয়। ভিন্নমত পোষণকারী কোনো আত্মীয়, সহকর্মী বা প্রতিবেশীর প্রতি কেমন আচরণ করতে হবে, তারও নির্দেশ নয়। আদেশটা এসেছিল ৪৩:৮১ ও ৪৩:৮২ আয়াতে যুক্তি দিয়ে দাবির জবাব দেওয়ার পরে। কুরতুবী যে মত উল্লেখ করেছেন যে আয়াতটি এখনো বহাল, সে মতেও এর জোর হলো অস্বীকারকারীদের প্রতি হুঁশিয়ারি, মানুষ থেকে মুখ ফিরিয়ে নেওয়ার অনুমতি নয়। যে শুনতে রাজি, তাকে পরিষ্কার কথায় আর সুন্দর আচরণে ধৈর্য ধরে বুঝিয়ে বলা এখনো পাওনা।"
+          },
+          {
+            "en": "What remains for the reader is a description of a danger, not a label for someone else. Talk that plunges into argument to win rather than to find the truth, and hours given to what neither purifies nor teaches, are possible in any life, including a believer's. Their Day was promised to them, and every reader has a Day ahead as well. The time between now and then is the respite, and the verse is a reminder of what that respite is for.",
+            "bn": "পাঠকের জন্য যা থাকে, তা একটা বিপদের বর্ণনা, অন্য কারও গায়ে লাগানোর তকমা নয়। সত্য খোঁজার বদলে জেতার জন্য তর্কে ঝাঁপিয়ে পড়া কথা, আর এমন কাজে সময় দেওয়া যা আত্মাকে পবিত্রও করে না, কিছু শেখায়ও না, যে কোনো জীবনেই ঘটতে পারে, একজন মুমিনের জীবনেও। ওদের দিনটির ওয়াদা ওদের দেওয়া হয়েছিল। প্রত্যেক পাঠকের সামনেও একটা দিন আছে। এখন থেকে সেদিন পর্যন্ত সময়টুকুই অবকাশ, আর আয়াতটি মনে করিয়ে দেয় সেই অবকাশ কিসের জন্য।"
+          }
+        ]
+      }
+    ]
+  },
   "43:85": {
     "sections": [
       {

@@ -53869,6 +53869,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When a verse reaches you and corrects you, use the moment after hearing to turn back, and do not let pride keep you where you were.",
     "lessonBn": "কোনো আয়াত কানে এসে আপনার ভুল ধরিয়ে দিলে শোনার পরের মুহূর্তটাকে ফিরে আসার কাজে লাগান। অহংকারকে আপনাকে আগের জায়গায় আটকে রাখতে দেবেন না।"
+  },
+  "43:83": {
+    "reflectionEn": "Right after a verse that clears Allah of every child ascribed to Him, the Prophet ﷺ is told: leave them. Let them wade on in their talk and play on with their world, until they meet their Day, the one they are promised. The command is not indifference. The Day is named, and it is theirs, waiting for them by appointment. The verse also holds a mirror to me. How much of my own talk is plunging into arguments I never weighed, and how much of my time is play that leaves nothing behind? The respite they were given is the same respite I am living in now, and a promised Day waits for me as well.",
+    "reflectionBn": "আগের আয়াতে আল্লাহকে পবিত্র ঘোষণা করা হয়েছে, তাঁর প্রতি আরোপ করা সব সন্তানের দাবি থেকে। ঠিক তার পরেই নবী ﷺ-কে বলা হলো: ওদের ছেড়ে দাও। ওরা কথার স্রোতে ডুবে থাকুক, দুনিয়া নিয়ে খেলায় মেতে থাকুক, যতক্ষণ না ওরা ওদের সেই দিনের মুখোমুখি হয়, যার ওয়াদা ওদের দেওয়া হয়েছে। এ নির্দেশ উদাসীনতা নয়। দিনটির কথা স্পষ্ট বলা আছে, আর দিনটি ওদেরই, নির্ধারিত সময়ে ওদের অপেক্ষায়। আয়াতটা আমার সামনেও আয়না ধরে। আমার কথার কতটুকু না-ভেবে তর্কে ঝাঁপিয়ে পড়া? আমার সময়ের কতটুকু এমন খেলা, যা পেছনে কিছুই রেখে যায় না? ওদের যে অবকাশ দেওয়া হয়েছিল, আমি এখন সেই অবকাশের ভেতরেই বেঁচে আছি। ওয়াদা করা একটা দিন আমার জন্যও অপেক্ষা করছে।",
+    "pointsEn": [
+      "Which argument have I waded into lately to win it, not to learn from it?",
+      "If my hours this week were weighed, how much of them was play that left nothing behind?",
+      "When someone mocks what I believe, do I answer with patience and clear words, or do I either quarrel or write them off for good?",
+      "Is there a truth I already know that I keep talking around instead of accepting?",
+      "A Day is promised to me too: what would I stop doing tonight if I took that seriously?"
+    ],
+    "pointsBn": [
+      "সম্প্রতি কোন তর্কে আমি ঝাঁপিয়ে পড়েছি শুধু জেতার জন্য, কিছু শেখার জন্য নয়?",
+      "এ সপ্তাহের সময়গুলো মাপা হলে তার কতটুকু এমন খেলা বের হবে, যা পেছনে কিছুই রেখে যায়নি?",
+      "কেউ আমার ঈমান নিয়ে ঠাট্টা করলে আমি কি ধৈর্য আর পরিষ্কার কথায় জবাব দিই, নাকি হয় ঝগড়া বাধাই, নয়তো তাকে চিরদিনের মতো বাতিল করে দিই?",
+      "এমন কোনো সত্য কি আছে, যা আমি জানি, তবু মেনে না নিয়ে তার চারপাশে কথা ঘোরাতে থাকি?",
+      "ওয়াদা করা একটা দিন আমার জন্যও আছে। কথাটা আজ রাতে সত্যিই মনে নিলে কোন কাজটা আমি ছেড়ে দিতাম?"
+    ],
+    "lessonEn": "Spend your words and hours as someone who will meet a promised Day; turn from vain talk and idle play, and leave the final word on others to Allah.",
+    "lessonBn": "কথা আর সময় খরচ করুন এমন মানুষের মতো, যাকে ওয়াদা করা এক দিনের মুখোমুখি হতে হবে। অনর্থক কথা আর অসার খেলা থেকে সরে আসুন, আর অন্যদের চূড়ান্ত ফয়সালা আল্লাহর হাতে ছেড়ে দিন।"
   }
 };
 
