@@ -55385,6 +55385,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "End what you do the way this surah ends, with His name and praise: revere Him and do not defy Him, thank Him and do not deny Him.",
     "lessonBn": "এই সূরা যেভাবে শেষ হয়, আপনার কাজও সেভাবে শেষ করুন, তাঁর নাম আর প্রশংসা দিয়ে: তাঁকে সমীহ করুন, নাফরমানি করবেন না; তাঁর শোকর করুন, অস্বীকার করবেন না।"
+  },
+  "54:38": {
+    "reflectionEn": "The night before, their eyes had been blotted out, and the warning they had argued over was still, to them, only words. Then the morning came, and with it a punishment that did not pass. The verse calls it settled: it arrived at daybreak and stayed, and it is often read as staying until it handed them on to what waits after death. Five words close the story of a whole town. This is the end of one people of the past, judged by Allah, and it gives no one today a warrant against anyone. What it holds out to me is the morning itself. Every warning I am given has an appointed hour behind it. Which one am I still disputing, as if the night will last?",
+    "reflectionBn": "আগের রাতেই তাদের চোখ মুছে দেওয়া হয়েছিল। তবু যে সতর্কবাণী নিয়ে তারা তর্ক করেছিল, তা তাদের কাছে তখনো নিছক কথা। তারপর ভোর হলো, আর ভোরের সঙ্গে এলো এমন শাস্তি, যা আর সরে যায়নি। আয়াত তাকে বলে স্থায়ী, থিতু হয়ে থাকা শাস্তি। ভোরে এসে সেটি থেকে গেল। অনেকে এভাবেই পড়েছেন যে মৃত্যুর পরে যা অপেক্ষা করছে, সেখানে পৌঁছে দেওয়া পর্যন্ত তা তাদের ছাড়েনি। পাঁচটি শব্দে একটা গোটা জনপদের কাহিনি শেষ হলো। এ অতীতের এক জাতির পরিণতি, যার বিচার আল্লাহ করেছেন। আজ কারও বিরুদ্ধে কাউকে কোনো ছাড়পত্র এ আয়াত দেয় না। আমার সামনে এ আয়াত রাখে ভোরটাকেই। যত সতর্কবাণী আমি পাই, প্রতিটির পেছনে একটা নির্ধারিত সময় আছে। কোনটা নিয়ে আমি এখনো তর্ক করে যাচ্ছি, যেন রাত কখনো ফুরোবে না?",
+    "pointsEn": [
+      "Which warning have I heard more than once and still treat as something to argue about rather than act on?",
+      "If the morning I keep postponing for my repentance came tomorrow, what would it find me doing?",
+      "Do I let the fact that nothing has happened yet persuade me that nothing will?",
+      "When I read of a people destroyed, do I look for someone else to fit it to, or do I look at myself first?",
+      "What would change in my day if I truly believed that the end of this life is not the end of the account?"
+    ],
+    "pointsBn": [
+      "কোন সতর্কবাণী আমি একাধিকবার শুনেছি, অথচ এখনো সেটা নিয়ে আমল না করে শুধু তর্কই করি?",
+      "তওবার যে ভোরটাকে আমি বারবার পিছিয়ে দিচ্ছি, সেটা কাল এসে পড়লে আমাকে কী করতে দেখবে?",
+      "এখনো কিছু ঘটেনি বলেই কি আমি নিজেকে বুঝিয়ে ফেলি যে কিছু ঘটবেও না?",
+      "ধ্বংস হয়ে যাওয়া কোনো জাতির কথা পড়লে আমি কি অন্য কারও গায়ে সেটা লাগাতে খুঁজি, নাকি আগে নিজের দিকে তাকাই?",
+      "দুনিয়ার জীবন শেষ হলেই হিসাব শেষ নয়, এ কথা সত্যিই বিশ্বাস করলে আমার আজকের দিনটা কতখানি বদলে যেত?"
+    ],
+    "lessonEn": "A warning left unheeded does not fade; it keeps its appointed hour. Turn back before your morning comes, and remember that what ends in this world may continue beyond it.",
+    "lessonBn": "অগ্রাহ্য করা সতর্কবাণী মুছে যায় না, তার নির্ধারিত সময় সে ঠিকই রক্ষা করে। আপনার ভোর আসার আগেই ফিরে আসুন, আর মনে রাখুন, দুনিয়ায় যা শেষ হয় তা এর পরেও চলতে পারে।"
   }
 };
 

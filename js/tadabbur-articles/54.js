@@ -2823,6 +2823,174 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "54:38": {
+    "sections": [
+      {
+        "h": {
+          "en": "Five Words at Daybreak",
+          "bn": "ভোরবেলার পাঁচটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Wa-laqad sabbahahum bukratan 'adhabun mustaqirr: and there came upon them by morning an abiding punishment. In Arabic the verse is five words long, and it carries the end of the people of Lut (AS) as Surat al-Qamar tells it. Their passage opens at 54:33 with their denial of the warnings, names the storm of stones and the rescue of Lut's family before dawn in 54:34, and closes with the refrain at 54:40. This verse is where the story's night gives way to its morning.",
+            "bn": "ওয়ালাকাদ সাব্বাহাহুম বুকরাতান আযাবুম মুসতাকির: অতি সকালে নির্ধারিত শাস্তি তাদেরকে গ্রাস করল। আরবিতে আয়াতটি মাত্র পাঁচটি শব্দের। সূরা আল-কামার লূতের জাতির পরিণতি যেভাবে বলে, তার শেষটুকু এ আয়াতেই। তাদের অংশ শুরু হয় ৫৪:৩৩ আয়াতে, সতর্কবাণী প্রত্যাখ্যানের কথা দিয়ে। ৫৪:৩৪ আয়াতে আসে প্রস্তরবর্ষী ঝড় আর ভোরের আগে লূতের পরিবারকে উদ্ধারের কথা। আর অংশটি শেষ হয় ৫৪:৪০ আয়াতের বারবার ফিরে আসা বাক্যে। কাহিনির রাত এখানে এসে ভোরে গড়ায়।"
+          },
+          {
+            "en": "The verses leading here form a chain. 54:36 opens with wa-laqad: he had warned them of Our seizing, and they disputed the warnings. 54:37 opens with wa-laqad again: they demanded his guests, and their eyes were blotted out. 54:38 opens with the same two words a third time. Each link is a fact stated with emphasis, moving the account from the warning, to the night of the guests, to the morning that answered both.",
+            "bn": "এখানে পৌঁছানোর আয়াতগুলো যেন শিকলের কড়া। ৫৪:৩৬ শুরু হয় ওয়ালাকাদ দিয়ে: লূত (আঃ) তাদের আমার কঠোর পাকড়াওয়ের ভয় দেখিয়েছিলেন, তারা সতর্কবাণী নিয়ে বিতণ্ডা করল। ৫৪:৩৭ আবার ওয়ালাকাদ দিয়ে শুরু: তারা তাঁর মেহমানদের দাবি করেছিল, আর তাদের চোখ মুছে দেওয়া হলো। ৫৪:৩৮ তৃতীয়বার সেই দুটি শব্দ দিয়েই খোলে। প্রতিটি কড়া জোর দিয়ে বলা একেকটি ঘটনা। প্রতিটি কাহিনিকে এক ধাপ এগিয়ে নেয়: সতর্কবাণী থেকে মেহমানদের রাত, আর সেখান থেকে সেই ভোর, যা দুটোরই জবাব দিল।"
+          },
+          {
+            "en": "The night of the guests belongs to 54:37 and the departure before dawn to 54:34, and both have their own pages. What follows takes this verse's words in order: the verb that brings the punishment with the morning, the word for the hour, what the commentators say the punishment was, and the adjective mustaqirr, on which they say the most and differ the most.",
+            "bn": "মেহমানদের রাতের কথা ৫৪:৩৭ আয়াতের, আর ভোরের আগে বেরিয়ে পড়ার কথা ৫৪:৩৪ আয়াতের। দুটোরই আলাদা পাতা আছে। এরপর এ আয়াতের শব্দগুলো ধরা হবে ক্রমানুসারে। প্রথমে সেই ক্রিয়া, যা শাস্তিকে ভোরের সঙ্গে হাজির করে। তারপর সময়ের শব্দটি। তারপর তাফসীরকারদের মতে শাস্তিটা কী ছিল। শেষে মুসতাকির বিশেষণটি, যা নিয়ে তাঁরা সবচেয়ে বেশি কথা বলেছেন, মতভেদও সবচেয়ে বেশি সেখানেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verb Built From Morning",
+          "bn": "সকাল থেকে গড়া ক্রিয়া"
+        },
+        "p": [
+          {
+            "en": "Sabbahahum is formed from the root of subh, morning. Al-Baghawi glosses it as ja'ahum waqt as-subh, it came to them at the time of morning, and al-Muyassar says almost the same, ja'ahum waqt as-sabah. At-Tabari restates the clause in the passive: the people of Lut were come upon in the morning, subbiha qawmu Lut. The verb does more than give a time. It says that the thing arrived with the morning, and was already there when their day began.",
+            "bn": "সাব্বাহাহুম ক্রিয়াটি এসেছে সুবহ, অর্থাৎ সকাল শব্দের মূল থেকে। বাগাভী এর ব্যাখ্যা দেন জাআহুম ওয়াকতাস সুবহ: সকালের সময়ে তা তাদের কাছে এলো। মুয়াসসারও প্রায় একই কথা বলে: জাআহুম ওয়াকতাস সাবাহ। তাবারী বাক্যটিকে কর্মবাচ্যে ঘুরিয়ে বলেন: সুব্বিহা কাওমু লূত, লূতের জাতির উপর সকালবেলা তা নেমে এলো। ক্রিয়াটি কেবল সময় জানায় না। জানায় যে জিনিসটা সকালের সঙ্গে সঙ্গেই এসে পৌঁছেছিল, তাদের দিন শুরু হওয়ার সময় সেটি আগে থেকেই হাজির।"
+          },
+          {
+            "en": "Notice which word is the subject. In the Arabic, what arrives is 'adhabun, a punishment; the people are only the object, the pronoun hum attached to the verb. They do not go out to meet their morning. It comes to them. The word order holds the subject back as well: the verb, the people and the hour come first, and the punishment is named only in the fourth word, with its description last.",
+            "bn": "কর্তা কোন শব্দটি, সেদিকে খেয়াল করুন। আরবিতে যে এসে পৌঁছায় সে হলো আযাবুন, অর্থাৎ শাস্তি। লোকেরা কেবল কর্ম, ক্রিয়ার সঙ্গে জোড়া সর্বনাম হুম। তারা নিজেরা তাদের ভোরের দিকে এগিয়ে যায়নি। ভোরই তাদের কাছে এসেছে। শব্দের ক্রমও কর্তাকে পিছিয়ে রাখে। প্রথমে ক্রিয়া, তারপর লোকেরা, তারপর সময়। শাস্তির নাম আসে চতুর্থ শব্দে, আর তার বিশেষণ একেবারে শেষে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bukra, at the Rising Dawn",
+          "bn": "বুকরা: ফজর ফোটার ক্ষণে"
+        },
+        "p": [
+          {
+            "en": "Bukratan narrows the hour. At-Tabari says it is mentioned, dhukira, that this was at the rising of the dawn, 'inda tulu' al-fajr, and he gives the same words from Sufyan with a chain. Al-Baghawi and al-Muyassar, as above, speak only of the time of morning. Al-Qurtubi adds a note of grammar: bukra here is indefinite, nakira, and that is why it takes the full ending, bukratan, in the recitation. None of them names a day or a season.",
+            "bn": "বুকরাতান শব্দটি সময়কে আরও সরু করে আনে। তাবারী বলেন, উল্লেখ আছে (যুকিরা) যে এটি ঘটেছিল ফজর উদয়ের সময়, ইনদা তুলূইল ফাজর। সুফিয়ান থেকেও তিনি সনদসহ হুবহু এ কথাই আনেন। বাগাভী আর মুয়াসসার, আগেই যেমন দেখা গেল, শুধু সকালের সময়ের কথা বলেন। কুরতুবী ব্যাকরণের একটি টীকা যোগ করেন: এখানে বুকরা অনির্দিষ্ট, নাকিরা, তাই তিলাওয়াতে শব্দটি পূর্ণ সমাপ্তিসহ বুকরাতান পড়া হয়। তাঁদের কেউই কোনো দিন বা ঋতুর নাম বলেন না।"
+          },
+          {
+            "en": "Ibn Zayd, in at-Tabari's report, ties this morning to the night before it: then the morning came upon them after this, meaning after Allah had blotted out their eyes. In his reading the blinding of 54:37 and the punishment of 54:38 belong to a single night and the morning that followed it. Elsewhere the Qur'an gives the hour in the words of the messengers to Lut (AS) in 11:81: their appointment is the morning; is not the morning near?",
+            "bn": "তাবারীর বর্ণনায় ইবন যায়দ এ ভোরকে তার আগের রাতের সঙ্গে জুড়ে দেন: এরপর সকাল তাদের উপর এসে পড়ল, অর্থাৎ আল্লাহ তাদের চোখ মুছে দেওয়ার পরে। তাঁর পাঠে ৫৪:৩৭ আয়াতের অন্ধ করে দেওয়া আর ৫৪:৩৮ আয়াতের শাস্তি একই রাত আর তার পরের ভোরের ঘটনা। কুরআনের অন্য জায়গায় সময়টা এসেছে লূত (আঃ)-এর কাছে আসা বার্তাবাহকদের মুখে, ১১:৮১ আয়াতে: সকাল হলো তাদের নির্ধারিত সময়, সকাল কি নিকটবর্তী নয়?"
+          },
+          {
+            "en": "Surat al-Hijr tells the same end with its own word for the time, mushriqin, at sunrise, in 15:73, followed by the overturning and the stones in 15:74. The commentary fetched for this verse does not set that word beside bukra or Sufyan's rising of the dawn, and this article does not try to measure the time between them. What the passages share is plain enough: the punishment came with the start of a day, at the hour when a town wakes.",
+            "bn": "সূরা আল-হিজর একই পরিণতির কথা বলে সময়ের নিজস্ব শব্দ দিয়ে। ১৫:৭৩ আয়াতে শব্দটি মুশরিকীন, সূর্যোদয়ের সময়। তারপর ১৫:৭৪ আয়াতে আসে জনপদ উল্টে দেওয়া আর পাথর বর্ষণের কথা। এ আয়াতের জন্য যে তাফসীরগুলো আনা হয়েছে, সেগুলো এ শব্দকে বুকরা বা সুফিয়ানের ফজর উদয়ের পাশে রেখে মেলায় না। এ লেখাও দুটোর মাঝের সময় মাপতে যাবে না। দুই জায়গার মিলটা অবশ্য স্পষ্ট: শাস্তি এসেছিল দিনের শুরুতে, যখন একটা জনপদ ঘুম থেকে জাগে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Overturned, Then Pelted",
+          "bn": "উল্টে দেওয়া, তারপর পাথর"
+        },
+        "p": [
+          {
+            "en": "The verse says only 'adhab, a punishment, and leaves its form to the verses around it. At-Tabari spells it out: the overturning of the land with them in it, the making of its highest part its lowest, and then following them with stones of sijjil, mandud, set in layers. Sufyan, in his report on this verse, says of the punishment: stones they were pelted with. So at-Tabari names two things, in order, and Sufyan names the stones alone.",
+            "bn": "আয়াত শুধু বলে আযাব, শাস্তি। তার রূপ কেমন ছিল, তা ছেড়ে দেয় আশপাশের আয়াতের উপর। তাবারী খুলে বলেন: তাদেরসহ ভূমিকে উল্টে দেওয়া, তার উপরের অংশকে নিচে নিয়ে যাওয়া, তারপর সিজ্জীলের পাথর দিয়ে তাদের পিছু নেওয়া, মানদূদ, অর্থাৎ স্তরে স্তরে সাজানো। এ আয়াত প্রসঙ্গে সুফিয়ানের বর্ণনায় শাস্তির কথা এভাবে: পাথর, যা তাদের দিকে ছোড়া হয়েছিল। তাহলে তাবারী দুটি জিনিসের কথা বলেন, ক্রম মেনে। আর সুফিয়ান বলেন শুধু পাথরের কথা।"
+          },
+          {
+            "en": "The later commentators keep the same two elements but arrange them differently. Al-Muyassar names the stoning first and then the overturning of their towns, making their highest part their lowest, joined by a plain and, with no order stated. Al-Qurtubi names only the overturning: their town turned over upon them, its highest part made its lowest. As-Sa'di mentions both, in the same sequence as at-Tabari: Allah turned their dwellings over upon them, made their lowest part their highest, and followed them with stones of sijjil.",
+            "bn": "পরের তাফসীরকারেরা একই দুটি উপাদান রাখেন, তবে সাজান ভিন্নভাবে। মুয়াসসার আগে বলে পাথর মারার কথা, তারপর তাদের জনপদগুলো উল্টে দেওয়া আর উপরকে নিচে করে দেওয়ার কথা। দুটোকে জোড়ে সাধারণ 'এবং' দিয়ে, কোনটা আগে কোনটা পরে তা বলে না। কুরতুবী বলেন শুধু উল্টে দেওয়ার কথা: তাদের জনপদ তাদের উপরেই উল্টে দেওয়া হলো, উপরের অংশ হলো নিচের অংশ। সা'দী দুটোরই উল্লেখ করেন, তাবারীর মতো একই ক্রমে: আল্লাহ তাদের উপর তাদের বসতি উল্টে দিলেন, নিচকে করলেন উপর, আর সিজ্জীলের পাথর দিয়ে তাদের পিছু নিলেন।"
+          },
+          {
+            "en": "As-Sa'di's wording leans on other verses. His stones of sijjil mandud echo 11:82, his marked with your Lord echoes 11:83, and his for the transgressors, lil-musrifin, echoes 51:34. He then turns to the other side of the story: Allah saved Lut and his family from the great distress, as a reward for their gratitude to their Lord and their worship of Him alone, with no partner. That rescue is the subject of 54:34 and 54:35, and is left to those verses here.",
+            "bn": "সা'দীর ভাষা অন্য আয়াতের উপর ভর করে আছে। তাঁর 'সিজ্জীলের স্তরে স্তরে সাজানো পাথর' কথাটি ১১:৮২ আয়াতের প্রতিধ্বনি। 'তোমার রবের কাছে চিহ্নিত' এসেছে ১১:৮৩ থেকে। আর 'সীমালঙ্ঘনকারীদের জন্য', লিল-মুসরিফীন, শোনা যায় ৫১:৩৪ আয়াতে। এরপর তিনি কাহিনির অন্য দিকটায় যান: আল্লাহ লূত (আঃ) ও তাঁর পরিবারকে মহাসংকট থেকে উদ্ধার করলেন, রবের প্রতি তাঁদের শোকর আর শরিকহীনভাবে একমাত্র তাঁরই ইবাদতের প্রতিদান হিসেবে। সে উদ্ধারের কথা ৫৪:৩৪ ও ৫৪:৩৫ আয়াতের বিষয়, এখানে তা সেখানেই রেখে দেওয়া হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Settled In Until Jahannam",
+          "bn": "জাহান্নাম পর্যন্ত থিতু শাস্তি"
+        },
+        "p": [
+          {
+            "en": "Mustaqirr is the word the commentators dwell on, and at-Tabari reads it as settling: istaqarra, that punishment settled in them until the Day of Resurrection, until they meet Allah's greater punishment in Jahannam. He adds that the people of interpretation said the like, and names those who did. Qatada: an abiding punishment came upon them in the morning; it settled with them into the fire of Jahannam. Sufyan's gloss is a single word: istaqarra, it settled.",
+            "bn": "মুসতাকির শব্দটিতেই তাফসীরকারেরা সবচেয়ে বেশি থেমেছেন। তাবারী একে পড়েন থিতু হয়ে বসা অর্থে, ইসতাকাররা: সে শাস্তি কিয়ামতের দিন পর্যন্ত তাদের মধ্যে থিতু হয়ে থাকল, যতক্ষণ না তারা জাহান্নামে আল্লাহর বড় শাস্তির মুখোমুখি হয়। তিনি যোগ করেন, তাফসীরের আলেমরাও এমনই বলেছেন, আর তাঁদের নামও আনেন। কাতাদা বলেন: সকালে তাদের উপর স্থায়ী শাস্তি এসে পড়ল, তাদের নিয়ে তা থিতু হলো জাহান্নামের আগুন পর্যন্ত। সুফিয়ানের ব্যাখ্যা একটিমাত্র শব্দ: ইসতাকাররা, থিতু হলো।"
+          },
+          {
+            "en": "Ibn Zayd: then the morning came upon them after this, and they are in that punishment until the Day of Resurrection. Al-Muyassar puts the reading in a line: a lasting punishment, da'im, that settled in them until it delivers them to the punishment of the Hereafter. Al-Baghawi has nearly the same words, lasting and settled in them until it delivered them to the punishment of the Hereafter, and al-Qurtubi has them too, with a further word added.",
+            "bn": "ইবন যায়দ বলেন: এরপর সকাল তাদের উপর এসে পড়ল, আর কিয়ামতের দিন পর্যন্ত তারা সেই শাস্তির মধ্যেই আছে। মুয়াসসার পুরো পাঠটা এক লাইনে বলে: স্থায়ী শাস্তি, দায়িম, যা তাদের মধ্যে থিতু হয়ে থাকল, যতক্ষণ না তাদের আখিরাতের শাস্তিতে পৌঁছে দেয়। বাগাভীর কথাও প্রায় হুবহু: স্থায়ী, তাদের মধ্যে থিতু হয়ে থেকেছে, শেষে তাদের পৌঁছে দিয়েছে আখিরাতের শাস্তিতে। কুরতুবীও এ কথাই বলেন, সঙ্গে আরও একটি শব্দ জুড়ে দিয়ে।"
+          },
+          {
+            "en": "That added word is 'amm, general: al-Qurtubi calls the punishment lasting and general. Ibn Zayd, in the same report, adds a remark about the people themselves: and all his people were like that. As evidence he cites Lut's question in 11:78, is there not among you a man of reason? The surah has already named the exception, the family of Lut saved before dawn in 54:34, and none of these commentators reopens it.",
+            "bn": "জুড়ে দেওয়া শব্দটি হলো আম্ম, অর্থাৎ ব্যাপক। কুরতুবী শাস্তিটিকে বলেন স্থায়ী ও ব্যাপক। ওই একই বর্ণনায় ইবন যায়দ লোকদের নিয়েও একটি মন্তব্য যোগ করেন: তার গোটা জাতিই এমন ছিল। প্রমাণ হিসেবে তিনি আনেন ১১:৭৮ আয়াতে লূত (আঃ)-এর প্রশ্ন: তোমাদের মধ্যে কি একজনও সুবুদ্ধিসম্পন্ন লোক নেই? ব্যতিক্রম কারা, সূরা আগেই বলে দিয়েছে: ৫৪:৩৪ আয়াতে ভোরের আগে উদ্ধার পাওয়া লূতের পরিবার। এ তাফসীরকারদের কেউ সে প্রসঙ্গ আবার খোলেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Inescapable, or Simply True",
+          "bn": "অনিবার্য, নাকি কেবল সত্য"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir reads the word from another side. His Arabic commentary says: there is no turning aside for them from it, la mahid lahum 'anhu, and no release for them from it, wa la infikak lahum minhu. His abridged English tafsir gives the same sense: a torment that they had no way of escaping or avoiding. At-Tabari's reading follows the punishment forward, past death; Ibn Kathir's looks at the people inside it.",
+            "bn": "ইবন কাসীর শব্দটিকে পড়েন অন্য দিক থেকে। তাঁর আরবি তাফসীরে আছে: লা মাহীদা লাহুম আনহু, তা থেকে সরে যাওয়ার কোনো পথ তাদের নেই, ওয়া লা ইনফিকাকা লাহুম মিনহু, তা থেকে ছাড়া পাওয়ারও উপায় নেই। তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি সংস্করণেও একই অর্থ: এমন শাস্তি, যা থেকে পালানোর বা এড়ানোর কোনো পথ তাদের ছিল না। তাবারীর পাঠ শাস্তিকে সামনের দিকে, মৃত্যুর ওপারে নিয়ে যায়। ইবন কাসীরের দৃষ্টি শাস্তির ভেতরে আটকে পড়া মানুষদের দিকে।"
+          },
+          {
+            "en": "Al-Baghawi, after giving the majority reading, records another under the word qila, it has been said: 'adhabun haqq, a true punishment. So the fetched files hold three readings. Settled in them until the Hereafter is the one most of them give, from at-Tabari and those he cites to al-Muyassar, al-Baghawi and al-Qurtubi. Inescapable is Ibn Kathir's. True is the reading al-Baghawi reports without naming who held it. The files do not weigh them against each other, and neither does this article.",
+            "bn": "বাগাভী অধিকাংশের পাঠটি দেওয়ার পর কীলা, অর্থাৎ 'বলা হয়েছে' কথাটি দিয়ে আরেকটি পাঠ উল্লেখ করেন: আযাবুন হাক্ক, সত্য শাস্তি। তাহলে আনা তাফসীরগুলোতে পাঠ তিনটি। আখিরাত পর্যন্ত তাদের মধ্যে থিতু থাকা, এটিই অধিকাংশের পাঠ: তাবারী ও তাঁর উদ্ধৃত আলেমরা থেকে শুরু করে মুয়াসসার, বাগাভী আর কুরতুবী। অনিবার্য, এটি ইবন কাসীরের পাঠ। আর সত্য, এ পাঠটি বাগাভী উল্লেখ করেন, কিন্তু কার মত তা বলেন না। তাফসীরগুলো এ তিনটিকে একটার বিপরীতে আরেকটাকে মেপে দেখে না, এ লেখাও দেখবে না।"
+          },
+          {
+            "en": "The word itself returns from the surah's opening. In 54:3 those who denied followed their desires, and the verse answers: wa kullu amrin mustaqirr, rendered in the translation used here as for every matter is a time of settlement. The commentaries fetched for 54:38 do not link the two verses, so the link is offered only as something a reader can notice: the word comes first as a general statement, then in a town's morning.",
+            "bn": "শব্দটি আসলে সূরার শুরু থেকেই ফিরে এসেছে। ৫৪:৩ আয়াতে অস্বীকারকারীরা নিজেদের খেয়ালখুশির পেছনে চলেছিল, আর আয়াত জবাব দেয়: ওয়া কুল্লু আমরিম মুসতাকির, প্রতিটি বিষয়েরই একটা নির্দিষ্ট সময় আছে। ৫৪:৩৮ আয়াতের জন্য আনা তাফসীরগুলো দুই আয়াতকে মেলায় না। তাই সংযোগটা এখানে রাখা হলো শুধু এমন কিছু হিসেবে, যা পাঠক নিজেই খেয়াল করতে পারেন: শব্দটি প্রথমে আসে সাধারণ ঘোষণা হিসেবে, তারপর একটা জনপদের ভোরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Explanations, Not Narrations",
+          "bn": "ব্যাখ্যা আছে, বর্ণনা নেই"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith of the Prophet ﷺ to it, and none gives a cause of revelation for it. The reports at-Tabari brings, from Qatada, Ibn Zayd and Sufyan, are their own explanations of the words, not narrations from the Prophet ﷺ, and they are presented here as explanations. That is the whole of what the sources supply on the wording of the verse, and this article keeps to it.",
+            "bn": "এ আয়াতের জন্য যে তাফসীরগুলো আনা হয়েছে, তার কোনোটিই নবী ﷺ-এর কোনো হাদীস এর সঙ্গে যুক্ত করে না। নাযিলের কোনো প্রেক্ষাপটও কেউ উল্লেখ করে না। তাবারী কাতাদা, ইবন যায়দ ও সুফিয়ান থেকে যে বর্ণনাগুলো আনেন, সেগুলো শব্দের ব্যাখ্যায় তাঁদের নিজেদের কথা, নবী ﷺ থেকে বর্ণিত কিছু নয়। এখানেও সেগুলো ব্যাখ্যা হিসেবেই রাখা হয়েছে। আয়াতের শব্দ নিয়ে উৎসগুলো যা দেয়, তা এটুকুই, আর এ লেখা তার বাইরে যায় না।"
+          },
+          {
+            "en": "Ibn Kathir's abridged English commentary treats 54:33 to 54:40 as a single passage and tells the night before the morning at length: the guests, the crowd at the door, the blinding. Those details belong to 54:37, whose page already reports them, and his account of the overturning is reported on the page for 54:34. For 54:38 itself he gives one sentence, the gloss on mustaqirr quoted above, and that is all that is taken from him here.",
+            "bn": "ইবন কাসীরের সংক্ষিপ্ত ইংরেজি তাফসীর ৫৪:৩৩ থেকে ৫৪:৪০ পর্যন্ত আয়াতগুলোকে একটিমাত্র অংশ হিসেবে ধরে, আর ভোরের আগের রাতটার কথা বিস্তারিত বলে: মেহমানরা, দরজায় ভিড়, অন্ধ করে দেওয়া। এসব বিবরণ ৫৪:৩৭ আয়াতের, যার পাতায় এগুলো আগেই এসেছে। জনপদ উল্টে দেওয়ার যে বর্ণনা তিনি দেন, তা আছে ৫৪:৩৪ আয়াতের পাতায়। খোদ ৫৪:৩৮ আয়াতের জন্য তিনি দেন একটিমাত্র বাক্য, মুসতাকিরের সেই ব্যাখ্যা, যা উপরে উদ্ধৃত হয়েছে। তাঁর কাছ থেকে এখানে নেওয়া হয়েছে কেবল ততটুকুই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Judged Then, Licensing Nothing Now",
+          "bn": "সেদিনের বিচার, আজকের ছাড়পত্র নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what happened to the people of Lut, a community of the past, judged by Allah through a punishment He sent, and the surah reports it as His act. Lut's wife was among those it struck, as 11:81 foretold, and the verse names no other person. It licenses nothing against any living person or community: no act of harm, no contempt, and no verdict passed by anyone on anyone today.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি বর্ণনা করে লূতের জাতির কী হয়েছিল। তারা অতীতের এক সম্প্রদায়, যাদের বিচার আল্লাহ নিজে করেছেন তাঁর পাঠানো শাস্তি দিয়ে, আর সূরা এটিকে তাঁরই কাজ হিসেবে বলে। লূতের স্ত্রীও ছিল তাদের মধ্যে, যাদের উপর শাস্তি নেমেছিল, যেমনটি ১১:৮১ আয়াতে আগেই বলা হয়েছিল। আয়াত আর কারও নাম নেয় না। আজকের কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না: কোনো ক্ষতি করার নয়, কোনো অবজ্ঞার নয়, কারও উপর কারও রায় দেওয়ারও নয়।"
+          },
+          {
+            "en": "Lut (AS) appears in this passage warning his people of Allah's seizing, in 54:36, and rescued with his family before dawn, in 54:34. Nothing in the verse or its commentary lays any fault on him. The reader's share in the story is to take its warning as addressed to oneself, not as a stick to hold over others.",
+            "bn": "এ অংশে লূত (আঃ)-কে দেখা যায় দুইভাবে। ৫৪:৩৬ আয়াতে তিনি নিজের জাতিকে আল্লাহর পাকড়াও সম্পর্কে সতর্ক করছেন। ৫৪:৩৪ আয়াতে তিনি পরিবারসহ ভোরের আগে উদ্ধার পাচ্ছেন। আয়াতে বা তার তাফসীরে কোথাও তাঁর উপর কোনো দোষ চাপানো হয়নি। পাঠকের ভাগে কাহিনির শিক্ষা হলো সতর্কবাণীকে নিজের প্রতি বলা কথা হিসেবে নেওয়া, অন্যের মাথার উপর তোলা লাঠি হিসেবে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Answering Before the Morning",
+          "bn": "ভোর আসার আগেই সাড়া"
+        },
+        "p": [
+          {
+            "en": "The verse that follows repeats the words of the night before, so taste My punishment and My warnings, in 54:39. Then comes the refrain of 54:40, the Qur'an made easy for remembrance and the question whether anyone will take heed, and 54:42 will tell the seizing of Pharaoh's people in its own words. Between these, the morning of 54:38 stands as the moment a long-disputed warning stopped being disputed and became something that settled.",
+            "bn": "পরের আয়াত, ৫৪:৩৯, আগের রাতের কথাটাই আবার বলে: আমার শাস্তি ও সতর্কবাণীর স্বাদ গ্রহণ কর। তারপর আসে ৫৪:৪০ আয়াতের বারবার ফিরে আসা বাক্য: কুরআনকে উপদেশ গ্রহণের জন্য সহজ করা হয়েছে, উপদেশ নেওয়ার কেউ আছে কি? আর ৫৪:৪২ আয়াত নিজের ভাষায় বলবে ফেরাউন গোষ্ঠীকে পাকড়াও করার কথা। এদের মাঝখানে ৫৪:৩৮ আয়াতের ভোর সেই মুহূর্ত, যখন দীর্ঘদিনের তর্কের বিষয় সতর্কবাণী আর তর্কের বিষয় থাকল না, হয়ে গেল থিতু হয়ে বসা বাস্তবতা।"
+          },
+          {
+            "en": "For a reader today, the lesson lies in mustaqirr as most of the commentators read it. A punishment that settles and stays, until it hands its people on to the Hereafter, says that the end of a life in this world is not the end of its account. The time to answer a warning is the night before, while turning back is still open. Each of us has a morning appointed, and the question is what it will find.",
+            "bn": "আজকের পাঠকের জন্য শিক্ষাটা লুকিয়ে আছে মুসতাকির শব্দে, অধিকাংশ তাফসীরকার যেভাবে পড়েছেন সেভাবে। যে শাস্তি থিতু হয়ে থেকে যায়, শেষে মানুষদের আখিরাতের হাতে তুলে দেয়, তা জানিয়ে দেয়: দুনিয়ার জীবন শেষ হওয়া মানেই হিসাব শেষ হওয়া নয়। সতর্কবাণীর জবাব দেওয়ার সময় আগের রাতটাই, যতক্ষণ তওবার পথ খোলা। আমাদের প্রত্যেকের জন্য একটা ভোর নির্ধারিত আছে। প্রশ্ন শুধু, সে ভোর আমাদের কী অবস্থায় পাবে।"
+          }
+        ]
+      }
+    ]
+  },
   "54:40": {
     "sections": [
       {
