@@ -57323,6 +57323,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Love of the quick and easy can quietly push the heavy Day out of view; keep that Day in front of you, and let it shape what you work for today.",
     "lessonBn": "নগদ আর সহজের ভালোবাসা নিঃশব্দে সেই ভারী দিনকে চোখের আড়ালে ঠেলে দিতে পারে। দিনটাকে চোখের সামনে রাখুন, আর আজকের আমল তার হিসাবেই সাজান।"
+  },
+  "78:22": {
+    "reflectionEn": "Two Arabic words finish the warning: for the transgressors, a place of return. Hell has been lying in wait, and for those who overstepped every bound it becomes the place they come back to and stay. Ma'ab is a word for return, for the place one ends up in. Elsewhere the Qur'an uses the same word for the good return the believers have with their Lord, and later in this very surah it invites whoever wills to take a way of return to Him. So the word turns into a question about direction. Overstepping rarely starts as open rebellion. It starts as one limit crossed, then crossed again until it is no longer felt. Which bounds have I stopped noticing, and towards which return am I walking today?",
+    "reflectionBn": "আরবিতে মাত্র দুটি শব্দে সতর্কবাণী শেষ হয়: সীমালঙ্ঘনকারীদের জন্য ফেরার ঠিকানা। জাহান্নাম ওঁৎ পেতে আছে। যারা সব সীমা ছাড়িয়ে গেছে, তাদের জন্য সেটাই হয়ে দাঁড়ায় সেই জায়গা, যেখানে তারা ফিরে যায় আর থেকে যায়। মাআব শব্দের মানে ফেরা, শেষমেশ যেখানে গিয়ে ওঠা হয় সেই ঠিকানা। কুরআন অন্য জায়গায় একই শব্দ ব্যবহার করেছে মুমিনদের জন্য রবের কাছে রাখা উত্তম প্রত্যাবর্তন বোঝাতে। আর এই সূরার শেষ দিকেই আহ্বান আছে: যার ইচ্ছা, সে তার রবের দিকে ফেরার পথ ধরুক। তাই শব্দটা শেষে দিক নিয়ে প্রশ্ন হয়ে দাঁড়ায়। সীমালঙ্ঘন সাধারণত খোলাখুলি বিদ্রোহ দিয়ে শুরু হয় না। শুরু হয় একটা সীমা পেরোনো দিয়ে, তারপর বারবার পেরোতে পেরোতে একসময় আর টেরই পাওয়া যায় না। কোন কোন সীমা আমার চোখে পড়া বন্ধ হয়ে গেছে? আর আজ আমি কোন ঠিকানার দিকে হাঁটছি?",
+    "pointsEn": [
+      "Which of Allah's limits have I crossed so often that I no longer feel myself crossing it?",
+      "When I feel I need no one, do I grow gentler with people, or harder and more dismissive?",
+      "If my present habits are a road, where does that road end if nothing changes?",
+      "What one step this week would turn my way of return towards my Lord?",
+      "When I hear a verse like this, do I think first of my own soul, or of other people I would place there?"
+    ],
+    "pointsBn": [
+      "আল্লাহর কোন সীমা আমি এতবার পেরিয়েছি যে এখন পেরোনোর সময় আর কিছুই টের পাই না?",
+      "যখন মনে হয় আমার কাউকে দরকার নেই, তখন মানুষের সঙ্গে আমি কি আরও নরম হই, নাকি আরও কঠিন আর তাচ্ছিল্যপূর্ণ হয়ে উঠি?",
+      "আমার এখনকার অভ্যাসগুলো যদি একটা রাস্তা হয়, কিছু না বদলালে সে রাস্তা গিয়ে কোথায় শেষ হবে?",
+      "এ সপ্তাহে কোন একটা পদক্ষেপ আমার ফেরার পথটাকে রবের দিকে ঘুরিয়ে দিতে পারে?",
+      "এমন আয়াত শুনলে প্রথমে কি নিজের কথা ভাবি, নাকি অন্য কাউকে সেখানে বসিয়ে দিই?"
+    ],
+    "lessonEn": "Hell is named the place of return for those who overstep Allah's bounds. Notice the limits you have stopped noticing, and set your return towards your Lord today.",
+    "lessonBn": "যারা আল্লাহর সীমা ছাড়িয়ে যায়, তাদের ফেরার ঠিকানা বলা হয়েছে জাহান্নামকে। যে সীমাগুলো আর চোখে পড়ে না, সেগুলো আবার খেয়াল করুন, আর আজই রবের দিকে ফেরার পথ ধরুন।"
   }
 };
 

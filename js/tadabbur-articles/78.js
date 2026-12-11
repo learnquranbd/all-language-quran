@@ -1479,6 +1479,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "78:22": {
+    "sections": [
+      {
+        "h": {
+          "en": "Lying in Wait, Then Named",
+          "bn": "ওঁৎ পাতার পর নাম"
+        },
+        "p": [
+          {
+            "en": "Li-t-taghina ma'aba: for the transgressors, a place of return. The verse is two Arabic words, and it completes a sentence opened in 78:21, indeed Hell has been lying in wait. The verses before it pass through the scenes of the Day of Decision: the appointed time, the Horn, the heaven opened into gateways, the mountains turned to a mirage in 78:20. Here the passage turns from that Day to the place prepared at its end, and to the people for whom it waits.",
+            "bn": "লিত-তাগীনা মাআবা: সীমালঙ্ঘনকারীদের জন্য ফেরার ঠিকানা। আরবিতে আয়াতটি মাত্র দুটি শব্দ। বাক্যটা শুরু হয়েছিল ৭৮:২১-এ: নিশ্চয়ই জাহান্নাম ওঁৎ পেতে আছে। এই আয়াত সেটাকে পূর্ণ করে। আগের আয়াতগুলো মীমাংসার দিনের দৃশ্যগুলো একে একে দেখিয়ে গেছে। নির্ধারিত সময়, শিঙ্গার ফুঁক, দরজায় দরজায় খুলে যাওয়া আকাশ, আর ৭৮:২০-এ মরীচিকা হয়ে যাওয়া পাহাড়। এখানে এসে কথা সেই দিন থেকে সরে যায় দিনশেষের প্রস্তুত ঠিকানার দিকে, আর যাদের জন্য সেটা অপেক্ষা করছে তাদের দিকে।"
+          },
+          {
+            "en": "Mirsad, in the verse before, names a place of lying in wait; Ibn Kathir glosses it as waiting in preparation. Al-Qurtubi then gives the grammar that binds the two verses: li-t-taghina ma'aban is a badal, an apposition, standing in for mirsadan. In apposition the second phrase takes the place of the first, so the Hell that lies in wait is, for these people, their place of return. Two descriptions, one subject, and the second says what the waiting is for.",
+            "bn": "আগের আয়াতের মিরসাদ শব্দের মানে ওঁৎ পেতে থাকার জায়গা। ইবন কাসীর এর ব্যাখ্যা দেন: প্রস্তুত হয়ে অপেক্ষা করা। দুই আয়াতকে যে ব্যাকরণ একসঙ্গে বাঁধে, কুরতুবী তা জানান। তাঁর মতে লিত-তাগীনা মাআবান হলো মিরসাদান শব্দের বদল, অর্থাৎ তার স্থলাভিষিক্ত অংশ। বদলে পরের অংশটি আগের অংশের জায়গায় বসে। ফলে যে জাহান্নাম ওঁৎ পেতে আছে, এই লোকদের জন্য সেটাই তাদের ফেরার ঠিকানা। বর্ণনা দুটি, বিষয় একটিই। দ্বিতীয় বর্ণনাটা বলে দেয়, অপেক্ষাটা কীসের জন্য।"
+          },
+          {
+            "en": "The Muyassar reads the pair the same way in its own words: Hell on that Day lies in wait for the people of kufr for whom it was prepared, a place of return for the disbelievers. As-Sa'di joins them too. The Fire of Jahannam is kindled, he says, which Allah has set in wait and made ready for at-taghin, and has made for them a dwelling and a place of return. At-Tabari's paraphrase and Ma'arif al-Qur'an, which speaks of the combined sense of the two verses, also read them as one statement.",
+            "bn": "মুয়াসসার নিজের ভাষায় দুই আয়াতকে একইভাবে পড়ে: সেদিন জাহান্নাম ওঁৎ পেতে থাকবে কুফরের লোকদের জন্য, যাদের জন্য তা প্রস্তুত করা হয়েছে। কাফিরদের জন্য তা ফেরার ঠিকানা। সা'দীও দুটিকে জুড়ে দেন। তিনি বলেন, জাহান্নামের আগুন জ্বালানো হবে, যা আল্লাহ তাগীনদের জন্য ওঁৎ পেতে রেখেছেন ও প্রস্তুত করেছেন। আর সেটাকে তিনি তাদের বাসস্থান ও ফেরার ঠিকানা বানিয়েছেন। তাবারীর ব্যাখ্যা আর মাআরিফুল কুরআনও, যা দুই আয়াতের সম্মিলিত অর্থের কথা বলে, এ দুটিকে একটি বক্তব্য হিসেবেই পড়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Overstepping in Arrogance",
+          "bn": "অহংকারে সীমা ডিঙানো"
+        },
+        "p": [
+          {
+            "en": "At-taghin is a plural. Ma'arif al-Qur'an explains that the singular is taghi, derived from tughyan, rebellion, and that a taghi is a person who exceeds the limit in disobeying the authority of Allah. At-Tabari's paraphrase fills in what the limit is and how it is crossed: Jahannam is for those who transgressed in the world, overstepping the bounds of Allah in arrogance towards their Lord. Three things meet in his sentence: a place, the world; an act, overstepping bounds; and a motive, arrogance.",
+            "bn": "আত-তাগীন বহুবচন। মাআরিফুল কুরআন জানায়, এর একবচন তাগী, এসেছে তুগইয়ান থেকে, যার অর্থ বিদ্রোহ। তাগী সেই লোক, যে আল্লাহর হুকুম অমান্য করতে গিয়ে সীমা ছাড়িয়ে যায়। সীমাটা কী আর কীভাবে তা পেরোনো হয়, তাবারীর ব্যাখ্যা তা স্পষ্ট করে। তাঁর ভাষায়, জাহান্নাম তাদের জন্য, যারা দুনিয়াতে সীমালঙ্ঘন করেছে, রবের প্রতি অহংকারে আল্লাহর বেঁধে দেওয়া সীমা পেরিয়ে গেছে। তাঁর এক বাক্যে তিনটি জিনিস মিলেছে। জায়গা দুনিয়া, কাজ সীমা ডিঙানো, আর চালিকা শক্তি অহংকার।"
+          },
+          {
+            "en": "The Qur'an uses the same root for figures and moods a reader will recognise. Musa (AS) is sent with the words, go to Pharaoh, indeed he has transgressed, in 20:24 and again in 79:17. In 96:6 and 96:7 the verb is applied to the human being in general: man transgresses because he sees himself as self-sufficient. The word therefore does not name a distant species of person. It names a direction any self can drift in, once it stops feeling its need of its Lord.",
+            "bn": "একই ধাতু কুরআন এমন মানুষ ও মনোভাবের বেলায় ব্যবহার করেছে, যাদের পাঠক চেনেন। ২০:২৪-এ, আবার ৭৯:১৭-এ, মূসা (আঃ)-কে পাঠানো হয় এই কথা দিয়ে: ফেরাউনের কাছে যাও, সে সীমালঙ্ঘন করেছে। আর ৯৬:৬ ও ৯৬:৭-এ ক্রিয়াটি এসেছে সাধারণভাবে মানুষের ব্যাপারে: মানুষ সীমালঙ্ঘন করে, কারণ সে নিজেকে অভাবমুক্ত মনে করে। কাজেই শব্দটা দূরের কোনো আলাদা জাতের মানুষের নাম নয়। এটা এমন এক দিক, যেদিকে যে কোনো মন সরে যেতে পারে, যখন সে রবের প্রতি নিজের প্রয়োজন আর অনুভব করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Name's Edge Falls",
+          "bn": "নামটির সীমানা কোথায়"
+        },
+        "p": [
+          {
+            "en": "The commentators consulted do not all draw the word's edge in the same place. Al-Baghawi glosses at-taghin with a single word, the disbelievers, and the Muyassar says the same. Ibn Kathir describes them as the defiant and disobedient who oppose the messengers. At-Tabari's definition, quoted above, rests on overstepping Allah's bounds in arrogance towards Him. These readings stay close together, and each ties the word to a stance taken against Allah or His messengers.",
+            "bn": "যে তাফসীরগুলো দেখা হয়েছে, সেগুলো শব্দটির সীমানা সবাই একই জায়গায় টানে না। বাগাভী এক শব্দে আত-তাগীনের অর্থ বলেন: কাফিররা। মুয়াসসারও তাই বলে। ইবন কাসীরের বর্ণনায় তারা অবাধ্য নাফরমান, যারা রাসূলদের বিরোধিতা করে। তাবারীর সংজ্ঞা আগেই এসেছে: রবের প্রতি অহংকারে আল্লাহর সীমা ডিঙানো। এই পাঠগুলো কাছাকাছি থাকে। প্রত্যেকটি শব্দটাকে বাঁধে আল্লাহ বা তাঁর রাসূলদের বিরুদ্ধে নেওয়া এক অবস্থানের সঙ্গে।"
+          },
+          {
+            "en": "Al-Qurtubi gives the widest statement: what is meant by at-taghin is whoever transgressed in his religion through kufr, or in his worldly life through zulm, wrongdoing. His sentence sets the two side by side with the word or. Ma'arif al-Qur'an reasons in the other direction, from the word itself. To exceed the limit in disobedience, it says, is possible only when a person gives up his faith; hence in this context the word refers to the disbelievers.",
+            "bn": "সবচেয়ে প্রশস্ত বক্তব্য কুরতুবীর। তাঁর মতে আত-তাগীন বলতে বোঝায় সেই লোককে, যে দ্বীনের ব্যাপারে কুফরির মাধ্যমে সীমা ছাড়িয়েছে, অথবা দুনিয়ার ব্যাপারে জুলুমের মাধ্যমে। তাঁর বাক্যে দুটি কথা পাশাপাশি বসেছে, মাঝখানে শুধু একটা 'অথবা'। মাআরিফুল কুরআন যুক্তি টানে উল্টো দিক থেকে, শব্দটা থেকেই। তার কথা হলো, নাফরমানিতে সীমা ছাড়ানো তখনই সম্ভব, যখন মানুষ ঈমান ছেড়ে দেয়। তাই এ প্রসঙ্গে শব্দটা কাফিরদের বোঝায়।"
+          },
+          {
+            "en": "Ma'arif then adds, citing al-Mazhari, that the word may also cover groups of Muslims who have left the limits of the Qur'an and Sunna without openly adopting kufr. So the sources give a narrower reading, the disbelievers, and wider ones that reach worldly wrongdoing or deviation short of open kufr. The verse's own continuation, in 78:27 and 78:28, describes the people meant as those who expected no reckoning and denied Allah's signs. This article reports the readings and settles none of them.",
+            "bn": "এরপর মাআরিফুল কুরআন মাযহারীর বরাতে যোগ করে, শব্দটা সেই মুসলিম দলগুলোকেও বোঝাতে পারে, যারা খোলাখুলি কুফরি না করলেও কুরআন ও সুন্নাহর সীমা ছেড়ে বেরিয়ে গেছে। তাহলে সূত্রগুলোতে একটা সংকীর্ণ পাঠ আছে, কাফিররা। আর আছে প্রশস্ত পাঠ, যা দুনিয়াবি জুলুম কিংবা প্রকাশ্য কুফরের নিচের পথভ্রষ্টতা পর্যন্ত পৌঁছায়। আয়াতের নিজের ধারাবাহিকতায়, ৭৮:২৭ ও ৭৮:২৮-এ, এই লোকদের বর্ণনা আছে: তারা কোনো হিসাবের আশা করত না, আর আল্লাহর নিদর্শনগুলোকে মিথ্যা বলেছিল। এই প্রবন্ধ পাঠগুলো তুলে ধরে, কোনোটির পক্ষে রায় দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Built on a Verb of Returning",
+          "bn": "আবা, ইয়াউবু: সে ফিরে এল"
+        },
+        "p": [
+          {
+            "en": "Ma'ab is built on a verb of returning. Al-Qurtubi defines al-ma'ab as al-marji', the place of return, meaning a place they return to, and cites the usage behind it: one says aba ya'ubu awbatan when a person has come back. Al-Baghawi gives the same gloss in almost the same words, a place of return that they return to. Both treat the word as a noun of place: not the act of coming back, but the spot where the coming back ends.",
+            "bn": "মাআব শব্দের ভিত্তি ফিরে আসার একটি ক্রিয়া। কুরতুবী আল-মাআবের অর্থ বলেন আল-মারজি', অর্থাৎ ফেরার জায়গা, যেখানে তারা ফিরে যায়। এর পেছনের ব্যবহারটাও তিনি উল্লেখ করেন: কেউ ফিরে এলে আরবরা বলে, আবা ইয়াউবু আওবাতান। বাগাভী প্রায় হুবহু একই ব্যাখ্যা দেন: ফেরার জায়গা, যেখানে তারা ফিরে যায়। দুজনেই শব্দটাকে স্থানবাচক বিশেষ্য হিসেবে নেন। ফিরে আসার কাজটা নয়, বরং সেই জায়গা, যেখানে গিয়ে ফেরা শেষ হয়।"
+          },
+          {
+            "en": "At-Tabari gathers several words around it. Jahannam, he says, was for them a manzil, a lodging, and a marji', a place of return they come back to, and a masir, a destination they arrive at and dwell in. He adds that the people of interpretation said the like, and gives two early glosses. Through Bishr, from Yazid, from Sa'id, Qatada says the word means a lodging and a shelter. Through Ibn Humayd, from Mihran, Sufyan says a place of return and a lodging.",
+            "bn": "তাবারী শব্দটির চারপাশে কয়েকটি শব্দ জড়ো করেন। তাঁর ভাষায়, জাহান্নাম তাদের জন্য মানযিল, অর্থাৎ অবস্থানের জায়গা। মারজি', যেখানে তারা ফিরে আসে। আর মাসীর, যে গন্তব্যে পৌঁছে তারা বাস করে। তিনি জানান, তাফসীরবিদেরাও এমনই বলেছেন, এবং প্রথম যুগের দুটি ব্যাখ্যা আনেন। বিশর, ইয়াযীদ ও সাঈদের সূত্রে কাতাদা বলেন, শব্দটির অর্থ অবস্থানস্থল ও আশ্রয়। ইবন হুমাইদ ও মিহরানের সূত্রে সুফিয়ান বলেন, ফেরার জায়গা ও অবস্থানস্থল।"
+          },
+          {
+            "en": "Al-Qurtubi relays Qatada's gloss as well: a shelter and a lodging. The two early glosses share manzil, a place where a traveller alights and stays, and differ in their other word. Ma'wa, Qatada's word, is the very word the next surah uses for the end of whoever transgressed: in 79:37 to 79:39, as for whoever transgressed and preferred the life of this world, the Hellfire will be his refuge. The verb there, tagha, is the verb behind at-taghin here.",
+            "bn": "কুরতুবীও কাতাদার ব্যাখ্যা উদ্ধৃত করেন: আশ্রয় ও অবস্থানস্থল। প্রথম যুগের দুই ব্যাখ্যায় মানযিল শব্দটা মিলে যায়, মানে যেখানে নেমে থেকে যাওয়া হয়। তফাত শুধু অন্য শব্দটায়। কাতাদার শব্দ মা'ওয়া, আর পরের সূরা সীমালঙ্ঘনকারীর পরিণাম বোঝাতে এই শব্দটাই ব্যবহার করেছে। ৭৯:৩৭ থেকে ৭৯:৩৯ পর্যন্ত বলা হয়েছে: যে সীমালঙ্ঘন করেছে আর দুনিয়ার জীবনকে প্রাধান্য দিয়েছে, জাহান্নামই হবে তার আশ্রয়। সেখানকার ক্রিয়া তাগা, আর এখানকার আত-তাগীন শব্দটি এসেছে সেই ক্রিয়া থেকেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hospitality Turned Inside Out",
+          "bn": "আগে থেকে সাজানো আপ্যায়ন"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir's Arabic gloss lines up four nouns for ma'ab: marji', a place of return; mutaqallab, from a root of turning; masir, a final destination; and nuzul. The abridged English edition renders the set as a place of return, final destination, final outcome and residence. The last word, nuzul, is the Arabic for what is made ready for someone who arrives: a lodging, and the hospitality set before a guest. It is a word of welcome, placed here at the end of a description of the Fire.",
+            "bn": "মাআবের ব্যাখ্যায় ইবন কাসীরের আরবি তাফসীর চারটি বিশেষ্য সাজিয়ে দেয়। মারজি', ফেরার জায়গা। মুতাকাল্লাব, যার মূলে আছে ঘোরা বা ফেরার অর্থ। মাসীর, শেষ গন্তব্য। আর নুযুল। সংক্ষিপ্ত ইংরেজি সংস্করণে চারটির অনুবাদ: ফেরার জায়গা, শেষ গন্তব্য, শেষ পরিণতি ও বাসস্থান। শেষ শব্দ নুযুল আরবিতে বোঝায় আগন্তুকের জন্য যা প্রস্তুত রাখা হয়, অর্থাৎ থাকার জায়গা আর মেহমানের সামনে সাজানো আপ্যায়ন। শব্দটা স্বাগত জানানোর, অথচ এখানে তা বসেছে আগুনের বর্ণনার শেষে।"
+          },
+          {
+            "en": "The Qur'an itself uses nuzul of Hell. In 18:102 Allah says He has prepared Jahannam for the disbelievers as a lodging. In Surat al-Waqi'ah, after the trees of zaqqum in 56:52 and the scalding water in 56:54, comes 56:56: that is their accommodation on the Day of Recompense. Read beside those verses, the word nuzul carries a grim reversal of hospitality. The guest has arrived, the place has been readied long before, and what is served is the Fire.",
+            "bn": "কুরআন নিজেই জাহান্নামের বেলায় নুযুল শব্দ ব্যবহার করেছে। ১৮:১০২-এ আল্লাহ বলেন, তিনি কাফিরদের মেহমানদারির জন্য জাহান্নাম প্রস্তুত করে রেখেছেন। সূরা আল-ওয়াকিআয় ৫৬:৫২-এ যাক্কুম গাছ, ৫৬:৫৪-এ ফুটন্ত পানির পর আসে ৫৬:৫৬: প্রতিফল দিবসে এই হবে তাদের আপ্যায়ন। এই আয়াতগুলোর পাশে রেখে পড়লে নুযুল শব্দটা আতিথেয়তার এক ভয়াবহ উল্টো ছবি তুলে ধরে। মেহমান এসে পৌঁছেছে, জায়গা বহু আগে থেকেই তৈরি। আর পরিবেশন করা হচ্ছে আগুন।"
+          },
+          {
+            "en": "As-Sa'di's word is mathwa, a dwelling where one stays. The Qur'an uses it of Hell in 39:60, is there not in Hell a residence for the arrogant, and in 16:29 and 39:72, wretched is the residence of the arrogant. Arrogance is also the word at-Tabari reached for when he defined at-taghin: overstepping Allah's bounds istikbaran, in arrogance. He does not draw this connection on this verse. It is simply that the Qur'an's words for the Fire keep meeting the same trait.",
+            "bn": "সা'দীর শব্দ মাসওয়া, অর্থাৎ যেখানে থেকে যাওয়া হয় সেই আবাস। কুরআন জাহান্নামের বেলায় শব্দটা ব্যবহার করেছে ৩৯:৬০-এ: অহংকারীদের আবাসস্থল কি জাহান্নামে নয়? আর ১৬:২৯ ও ৩৯:৭২-এ: অহংকারীদের আবাসস্থল কতই না নিকৃষ্ট! আত-তাগীনের সংজ্ঞা দিতে গিয়ে তাবারীও এই অহংকারের কথাই এনেছিলেন: ইস্তিকবারান, অহংকারবশত আল্লাহর সীমা ডিঙানো। এই আয়াতের আলোচনায় তিনি এ যোগসূত্র টানেননি। ব্যাপারটা শুধু এই যে, আগুনের জন্য কুরআনের শব্দগুলো বারবার একই স্বভাবের সঙ্গে গিয়ে মেলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Good Return, Evil Return",
+          "bn": "উত্তম ফেরা, নিকৃষ্ট ফেরা"
+        },
+        "p": [
+          {
+            "en": "Elsewhere the same noun takes an adjective that says which return is meant. 38:55 joins this verse's two words: indeed for the transgressors is an evil place of return. Six verses earlier, 38:49 uses the same construction of the righteous: indeed for the muttaqin is a good place of return. 13:29 promises those who believe and do righteous deeds a good state and a good return, and 3:14, after listing what people love in this world, closes: but Allah has with Him the best return.",
+            "bn": "অন্য জায়গায় একই বিশেষ্যের সঙ্গে একটা বিশেষণ যুক্ত হয়, যা বলে দেয় কোন ফেরার কথা হচ্ছে। ৩৮:৫৫-এ এই আয়াতের দুই শব্দ একসঙ্গে এসেছে: নিশ্চয়ই সীমালঙ্ঘনকারীদের জন্য আছে নিকৃষ্ট প্রত্যাবর্তনস্থল। তার ছয়টি আয়াত আগে, ৩৮:৪৯-এ, একই গঠনে মুত্তাকীদের কথা: তাদের জন্য আছে উত্তম প্রত্যাবর্তনস্থল। ১৩:২৯ ঈমান এনে নেক আমলকারীদের জন্য সৌভাগ্য আর উত্তম পরিণামের ওয়াদা দেয়। আর ৩:১৪ দুনিয়ার যত প্রিয় জিনিসের তালিকা দিয়ে শেষে বলে: আল্লাহর কাছেই আছে উত্তম আশ্রয়স্থল।"
+          },
+          {
+            "en": "So ma'ab is not in itself a word of punishment. It is a word of destination, paired with good or evil according to who arrives. In 78:22 it stands bare, and the verses around it give it its character. The surah then uses it a second time, seventeen verses later, in 78:39: that is the True Day, so whoever wills may take to his Lord a way of return. The commentators consulted here do not link the two; the link is the Qur'an's own repetition of the word.",
+            "bn": "অর্থাৎ মাআব নিজে শাস্তির শব্দ নয়। এটা গন্তব্যের শব্দ। কে পৌঁছাচ্ছে, তার ওপর নির্ভর করে এর সঙ্গে ভালো বা মন্দ জোড়া লাগে। ৭৮:২২-এ শব্দটা একা দাঁড়িয়ে, আশপাশের আয়াতগুলোই একে চেহারা দেয়। সূরাটি সতেরো আয়াত পরে, ৭৮:৩৯-এ, শব্দটা দ্বিতীয়বার আনে: এ দিনটি সত্য, অতএব যার ইচ্ছা, সে তার রবের দিকে ফেরার পথ ধরুক। এখানে দেখা তাফসীরগুলো দুটিকে জোড়েনি। যোগসূত্রটা কুরআনের নিজেরই, একই শব্দের পুনরাবৃত্তিতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Crossed by All, Home to Some",
+          "bn": "পারাপার সবার, ঠিকানা কারও কারও"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an reads 78:21 and 78:22 together and draws a distinction from them. Their combined sense, it says, is that the bridge of Hell is set in ambush for all, the good and the bad, who will have to go over it; but Hell is the abode of the rebellious. On this reading the first verse speaks of a passage that everyone faces, and the second of a dwelling where only some remain. Ma'arif attaches no narration to this point in the passage consulted.",
+            "bn": "মাআরিফুল কুরআন ৭৮:২১ ও ৭৮:২২ একসঙ্গে পড়ে দুইয়ের মধ্যে একটা পার্থক্য টানে। তার কথা, দুই আয়াতের সম্মিলিত অর্থ হলো: জাহান্নামের সেতু ভালো-মন্দ সবার জন্য ওঁৎ পেতে আছে, সবাইকেই তা পার হতে হবে। কিন্তু জাহান্নাম ঠিকানা কেবল বিদ্রোহীদের। এই পাঠে প্রথম আয়াত এমন এক পারাপারের কথা বলে, যার মুখোমুখি সবাই হবে। দ্বিতীয়টি বলে এমন আবাসের কথা, যেখানে থেকে যাবে কেবল কিছু মানুষ। এখানে দেখা অংশে মাআরিফ এ কথার সঙ্গে কোনো বর্ণনা জুড়ে দেয়নি।"
+          },
+          {
+            "en": "No hadith is attached to this verse in any of the tafsirs fetched for it, and none is quoted here. Ibn Kathir's grouped treatment of 78:17 to 78:26 does carry a narration from al-Bukhari, but it concerns 78:18 and the interval between the two blowings of the Horn, not the place of return. The verse's meaning in these sources rests on the Arabic words, on the early glosses of Qatada and Sufyan, and on how the verse is read with its neighbours.",
+            "bn": "এই আয়াতের জন্য যে তাফসীরগুলো আনা হয়েছে, তার কোনোটিতেই এর সঙ্গে কোনো হাদীস যুক্ত নেই, তাই এখানে কোনো হাদীস উদ্ধৃত হয়নি। ৭৮:১৭ থেকে ৭৮:২৬ পর্যন্ত ইবন কাসীরের একত্র আলোচনায় বুখারীর একটি বর্ণনা আছে বটে, কিন্তু তা ৭৮:১৮ নিয়ে, শিঙ্গার দুই ফুঁকের মাঝের সময় নিয়ে, ফেরার ঠিকানা নিয়ে নয়। এই সূত্রগুলোতে আয়াতের অর্থ দাঁড়িয়ে আছে আরবি শব্দের ওপর, কাতাদা ও সুফিয়ানের প্রথম যুগের ব্যাখ্যার ওপর, আর পাশের আয়াতগুলোর সঙ্গে মিলিয়ে পড়ার ওপর।"
+          },
+          {
+            "en": "One thing must be said plainly. The verse describes at-taghin and what awaits them, and it licenses nothing against any living person or community. It hands no reader a list of names and no right to assign anyone to the Fire, whether a non-Muslim neighbour or a Muslim whose views one rejects. The commentators' own differences over how far the name reaches should be enough to check that confidence. Each person's end is with Allah, and the verse addresses the reader's own steps first.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। আয়াতটি আত-তাগীন আর তাদের জন্য অপেক্ষমাণ পরিণামের বর্ণনা দেয়। এটি কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি দেয় না। কোনো পাঠকের হাতে নামের তালিকা ধরিয়ে দেয় না, কাউকে জাহান্নামে পাঠানোর অধিকারও দেয় না। সে অমুসলিম প্রতিবেশী হোক, কিংবা এমন মুসলিম, যার মত আপনি মানেন না। নামটি কত দূর পৌঁছায়, তা নিয়ে তাফসীরকারদের নিজেদের মতভেদই এমন আত্মবিশ্বাস থামানোর জন্য যথেষ্ট। প্রত্যেকের পরিণাম আল্লাহর হাতে। আয়াতটি আগে পাঠকের নিজের পদক্ষেপের দিকেই আঙুল তোলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Setting the Direction Now",
+          "bn": "দিক ঠিক করার সময় এখনই"
+        },
+        "p": [
+          {
+            "en": "Between the waiting in 78:21 and the long stay in 78:23, this verse names the place and the people. The surah gives the reason in 78:27 and 78:28: they expected no reckoning, and they denied Allah's signs. The recompense, 78:26 says, is fitting. At-Tabari located the transgression in the world, in arrogance towards the Lord, and 96:6 and 96:7 name its seed, a person seeing himself as self-sufficient. The end described matches a road already walked.",
+            "bn": "৭৮:২১-এর অপেক্ষা আর ৭৮:২৩-এর দীর্ঘ অবস্থানের মাঝখানে এই আয়াত জায়গার নাম বলে, মানুষগুলোর পরিচয়ও দেয়। কারণটা সূরা জানায় ৭৮:২৭ ও ৭৮:২৮-এ: তারা হিসাবের আশা করত না, আর আল্লাহর নিদর্শনগুলোকে মিথ্যা বলত। ৭৮:২৬ বলে, প্রতিফলটা উপযুক্ত। তাবারী সীমালঙ্ঘনকে রেখেছিলেন দুনিয়াতে, রবের প্রতি অহংকারে। আর ৯৬:৬ ও ৯৬:৭ এর বীজের নাম বলে: নিজেকে অভাবমুক্ত ভাবা। যে পরিণতির বর্ণনা এখানে, তা আগে থেকে হেঁটে আসা পথেরই শেষ মাথা।"
+          },
+          {
+            "en": "So the questions are practical. Where have I stopped feeling my need of Allah? Which limit do I now cross without noticing? Which wrong to another person have I made ordinary? None of these is yet a ma'ab; each is still a step, and steps can turn. The surah does not leave the word with the Fire. It offers it again in 78:39 as a return anyone may take to their Lord, and that return is open only while there is still time to choose it.",
+            "bn": "তাই প্রশ্নগুলো একেবারে কাজের। কোথায় আমি আল্লাহর প্রতি নিজের প্রয়োজন টের পাওয়া বন্ধ করে দিয়েছি? কোন সীমা এখন টের না পেয়েই পেরিয়ে যাই? অন্যের ওপর কোন অন্যায়কে আমি স্বাভাবিক বানিয়ে ফেলেছি? এগুলোর কোনোটাই এখনো মাআব নয়। প্রত্যেকটা এখনো একটা পদক্ষেপ, আর পদক্ষেপের দিক ঘোরানো যায়। সূরাটি শব্দটাকে আগুনের কাছে ফেলে রাখে না। ৭৮:৩৯-এ আবার তা সামনে আনে, রবের দিকে এমন এক ফেরা হিসেবে, যা যে কেউ বেছে নিতে পারে। আর সে ফেরার দরজা খোলা থাকে কেবল ততক্ষণ, যতক্ষণ বেছে নেওয়ার সময় আছে।"
+          }
+        ]
+      }
+    ]
+  },
   "78:23": {
     "sections": [
       {
