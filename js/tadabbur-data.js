@@ -55743,6 +55743,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "What you forget is not erased: Allah has counted every deed and witnesses all things, so review your deeds now, before they are told back to you.",
     "lessonBn": "যা ভুলে যান তা মুছে যায় না: আল্লাহ প্রতিটি আমল গুনে রেখেছেন এবং সবকিছুর সাক্ষী, তাই আপনাকে শোনানোর আগেই আজ নিজের আমলের হিসাব নিন।"
+  },
+  "61:7": {
+    "reflectionEn": "The verse asks who could be more unjust, and the question answers itself: no one. What makes this wrong the worst is not the lie alone but its timing. The liar says false things about Allah at the very moment he is being called to Islam. The invitation is open in front of him, the proofs have been shown, and his reply is to invent. Then the closing line: Allah does not guide the wrongdoing people. The verse judges a deed, and it hands me no verdict over anyone. But it leaves me a question about my own replies. When a reminder reaches me, do I answer it, or do I reach for a story that lets me stay where I am?",
+    "reflectionBn": "আয়াতটি জিজ্ঞেস করে, এর চেয়ে বড় যালিম আর কে? প্রশ্নের ভেতরেই উত্তর: কেউ নেই। এই অন্যায়কে সবচেয়ে বড় করে তোলে শুধু মিথ্যাটা নয়, তার সময়টাও। লোকটা আল্লাহর নামে মিথ্যা বানাচ্ছে ঠিক তখন, যখন তাকে ইসলামের দিকে ডাকা হচ্ছে। দাওয়াত তার সামনে খোলা, প্রমাণ দেখানো হয়েছে, আর সে জবাব দিচ্ছে বানানো কথা দিয়ে। তারপর শেষ বাক্য: আল্লাহ যালিম সম্প্রদায়কে হিদায়াত দেন না। আয়াতটি একটি কাজের বিচার করে, কারও উপর রায় দেওয়ার ভার আমার হাতে তুলে দেয় না। তবে আমার নিজের জবাব নিয়ে একটা প্রশ্ন রেখে যায়। কোনো নসীহত যখন আমার কাছে পৌঁছায়, আমি কি তাতে সাড়া দিই, নাকি এমন কোনো গল্প খুঁজি, যাতে যেখানে আছি সেখানেই থেকে যেতে পারি?",
+    "pointsEn": [
+      "When a clear reminder reaches me, what is my first reply: attention, or an excuse dressed up as an argument?",
+      "Have I ever said something about Allah or His religion that I had not checked, only because it suited me at that moment?",
+      "Which invitation to do better have I been hearing for a long time without answering it?",
+      "If wrongdoing kept up is what keeps a person from guidance, what wrong am I keeping up today, and what would it take to stop?",
+      "How do I speak about people who have not accepted the call, knowing that this verse judges a deed and makes me no one's judge?"
+    ],
+    "pointsBn": [
+      "স্পষ্ট কোনো নসীহত কানে এলে আমার প্রথম জবাব কী হয়: মনোযোগ, নাকি যুক্তির পোশাক পরানো কোনো অজুহাত?",
+      "যাচাই না করে, শুধু সেই মুহূর্তে সুবিধা হবে বলে, আল্লাহ বা তাঁর দীন সম্পর্কে আমি কি কখনো কিছু বলে ফেলেছি?",
+      "ভালো হওয়ার কোন ডাকটা আমি অনেক দিন ধরে শুনে আসছি, অথচ এখনো সাড়া দিইনি?",
+      "অন্যায়ে লেগে থাকাই যদি মানুষকে হিদায়াত থেকে দূরে রাখে, তবে আজ আমি কোন অন্যায়ে লেগে আছি, আর তা ছাড়তে কী লাগবে?",
+      "যারা এখনো দাওয়াত কবুল করেনি, তাদের নিয়ে আমি কীভাবে কথা বলি? মনে রাখি কি যে আয়াতটি একটি কাজের বিচার করে, আমাকে কারও বিচারক বানায় না?"
+    ],
+    "lessonEn": "When the call to Allah reaches you, answer it with an open heart, and never meet it with a lie about Him or an excuse that keeps you where you are.",
+    "lessonBn": "আল্লাহর দিকে ডাক যখন আপনার কাছে পৌঁছায়, খোলা মনে তাতে সাড়া দিন। তাঁর নামে মিথ্যা বা এমন অজুহাত দিয়ে তার জবাব দেবেন না, যা আপনাকে যেখানে আছেন সেখানেই আটকে রাখে।"
   }
 };
 

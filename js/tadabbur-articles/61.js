@@ -451,6 +451,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "61:7": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Prophets, Then a Verdict",
+          "bn": "দুই নবীর পরে এক রায়"
+        },
+        "p": [
+          {
+            "en": "Wa man azlamu mimmani ftara 'ala Allahi al-kadhiba wa huwa yud'a ila al-Islam: and who is more unjust than whoever invents the lie about Allah while he is being invited to Islam? The verse comes straight after two scenes. In 61:5 Musa (AS) asks his people why they hurt him when they know he is Allah's messenger to them. In 61:6 Isa (AS) comes to the Children of Israel with clear proofs and good news, and the proofs are turned away.",
+            "bn": "ওয়া মান আযলামু মিম্মানিফতারা আলাল্লাহিল কাযিবা ওয়া হুয়া ইউদআ ইলাল ইসলাম: তার চেয়ে বড় যালিম আর কে, যে আল্লাহর নামে মিথ্যা রচনা করে, অথচ তাকে ইসলামের দিকে ডাকা হচ্ছে? আয়াতটি এসেছে দুটি দৃশ্যের ঠিক পরে। ৬১:৫ আয়াতে মূসা (আঃ) তাঁর কওমকে জিজ্ঞেস করেন, তারা তো জানে তিনি তাদের কাছে আল্লাহর রসূল, তবু কেন তাঁকে কষ্ট দেয়। ৬১:৬ আয়াতে ঈসা (আঃ) বনী ইসরাঈলের কাছে স্পষ্ট প্রমাণ আর সুসংবাদ নিয়ে আসেন, আর সেই প্রমাণ ফিরিয়ে দেওয়া হয়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, reading this stretch of the surah as one group, says it describes the struggles of Musa and Isa (AS) in Allah's cause and how they suffered at the hands of their enemies, and only after that directs the believers to strive. Our verse turns from story to verdict. It names no tribe and no person. It describes a deed, inventing a lie about Allah, and a moment, the moment of being invited, and asks the listener to weigh that deed against every other wrong.",
+            "bn": "মাআরিফুল কুরআন সূরার এই অংশটিকে একসঙ্গে পড়ে বলে, এখানে আল্লাহর পথে মূসা (আঃ) ও ঈসা (আঃ)-এর সংগ্রাম আর শত্রুদের হাতে তাঁদের কষ্ট পাওয়ার বর্ণনা এসেছে, আর তার পরেই মু'মিনদের সংগ্রামের নির্দেশ দেওয়া হয়েছে। আমাদের আয়াতটি কাহিনি থেকে রায়ের দিকে মোড় নেয়। কোনো গোত্র বা ব্যক্তির নাম সে নেয় না। সে বলে একটি কাজের কথা, আল্লাহর নামে মিথ্যা বানানো। আর বলে একটি মুহূর্তের কথা, যখন দাওয়াত চলছে। তারপর শ্রোতাকে অন্য সব অন্যায়ের পাশে এই কাজটিকে মেপে দেখতে বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No One More Unjust",
+          "bn": "সবচেয়ে বড় জুলুমের প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "The commentators open the question out. Ibn Kathir and al-Qurtubi both gloss it as la ahada azlamu: there is no one more unjust. Al-Muyassar puts it as no one more severe in wrongdoing and aggression, and at-Tabari's paraphrase uses the same pair, zulm and 'udwan: who is more severe in wrongdoing and transgression than one who fabricated the lie against Allah? Both of them render the verse's iftara with ikhtalaqa, to make something up out of nothing.",
+            "bn": "তাফসীরকারেরা প্রশ্নটির ভেতরটা খুলে দেখান। ইবন কাসীর ও কুরতুবী দুজনেই এর ব্যাখ্যা দেন লা আহাদা আযলামু দিয়ে: এর চেয়ে বড় যালিম কেউ নেই। মুয়াসসার বলে, জুলুম আর সীমালঙ্ঘনে এর চেয়ে কঠোর কেউ নেই। তাবারীর ব্যাখ্যাতেও সেই একই জোড়া শব্দ, জুলম ও উদওয়ান: আল্লাহর নামে মিথ্যা বানায় যে, জুলুম ও সীমালঙ্ঘনে তার চেয়ে কঠোর আর কে? আয়াতের ইফতারা শব্দটি দুজনেই বুঝিয়েছেন ইখতালাকা দিয়ে, অর্থাৎ শূন্য থেকে কিছু বানিয়ে নেওয়া।"
+          },
+          {
+            "en": "Al-Qurtubi adds that the phrase taqaddama fi ghayri mawdi': it has come before in more than one place. The muṣḥaf bears him out. The same words, sometimes opening with fa- in place of wa-, stand in 6:21, 6:93, 7:37, 10:17, 11:18, 18:15 and 29:68, and inside a longer sentence in 6:144, which even closes, as ours does, on Allah not guiding the wrongdoing people. In each of those places the lie is kadhiban, without the article. Here it is al-kadhiba.",
+            "bn": "কুরতুবী আরও বলেন, এই বাক্যাংশ আগেও একাধিক জায়গায় এসেছে। মুসহাফ খুললেই তা মেলে। প্রায় একই শব্দে, কোথাও ওয়া-র বদলে ফা দিয়ে শুরু হয়ে, কথাটি আছে ৬:২১, ৬:৯৩, ৭:৩৭, ১০:১৭, ১১:১৮, ১৮:১৫ ও ২৯:৬৮ আয়াতে। ৬:১৪৪ আয়াতে আছে আরও লম্বা এক বাক্যের ভেতরে, আর সেই আয়াতও শেষ হয় আমাদের আয়াতের মতোই, আল্লাহ যালিম সম্প্রদায়কে হিদায়াত দেন না বলে। ওই সব জায়গায় মিথ্যা শব্দটি কাযিবান, নির্দিষ্টবাচক আল ছাড়া। এখানে তা আল-কাযিবা।"
+          },
+          {
+            "en": "Here too, and nowhere else among them, the sentence carries the clause wa huwa yud'a ila al-Islam. None of the commentaries fetched for this verse explains the shift from kadhiban to al-kadhiba, so we note it and leave it there. What they do discuss is the clause, and that is where the weight of the verse sits. A lie about Allah is grave anywhere. This one is told by a person to whom the truth is being offered at that very hour.",
+            "bn": "ওই আয়াতগুলোর কোনোটিতে নেই, শুধু এখানেই বাক্যের সঙ্গে জুড়ে আছে ওয়া হুয়া ইউদআ ইলাল ইসলাম অংশটি। কাযিবান থেকে আল-কাযিবা, এই বদলের ব্যাখ্যা এ আয়াতের জন্য আনা তাফসীরগুলোর কোনোটিতে পাইনি। তাই বিষয়টি শুধু উল্লেখ করেই থামছি। তাঁরা আলোচনা করেছেন ওই অংশটি নিয়ে, আর আয়াতের ভারও সেখানেই। আল্লাহর নামে মিথ্যা যেখানেই বলা হোক, তা গুরুতর। কিন্তু এই মিথ্যা বলছে এমন একজন, যার সামনে ঠিক সেই মুহূর্তে সত্য তুলে ধরা হচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Lie the Verse Means",
+          "bn": "কোন মিথ্যার কথা বলা হলো"
+        },
+        "p": [
+          {
+            "en": "At-Tabari ties the lie to what has just been said. It is, he writes, the saying of one of them about the Prophet ﷺ: he is a sorcerer, and what he brought is magic. That is how such a person invents the lie about Allah, and he does it when he is invited to enter Islam. On this reading the verse follows on directly from 61:6, and the lie is the name the deniers gave to the proofs that had come to them.",
+            "bn": "তাবারী মিথ্যাটিকে বেঁধে দেন ঠিক আগের কথার সঙ্গে। তিনি লেখেন, এ হলো তাদের একজনের সেই কথা, যা সে নবী ﷺ সম্পর্কে বলেছিল: তিনি জাদুকর, আর তিনি যা এনেছেন তা জাদু। এভাবেই লোকটা আল্লাহর নামে মিথ্যা বানায়, আর বানায় এমন সময়ে, যখন তাকে ইসলামে প্রবেশের দাওয়াত দেওয়া হচ্ছে। এই ব্যাখ্যায় আয়াতটি সরাসরি ৬১:৬-এর পরের ধাপ। মিথ্যাটা হলো সেই নাম, যা অস্বীকারকারীরা তাদের কাছে আসা প্রমাণগুলোর গায়ে লাগিয়ে দিয়েছিল।"
+          },
+          {
+            "en": "Ibn Kathir reads it more widely: none is more unjust than one who invents the lie about Allah and sets up for Him rivals and partners, andad and shuraka', while he is being invited to tawhid and to sincere devotion, ikhlas. Al-Muyassar stands close to him: the liar makes partners for Allah in His worship, while he is called to enter Islam and to devote all worship to Allah alone. For both, the lie is the false worship itself, set against the call to worship Him alone.",
+            "bn": "ইবন কাসীর কথাটা পড়েন আরও বড় পরিসরে: এর চেয়ে বড় যালিম কেউ নেই, যে আল্লাহর নামে মিথ্যা বানায় আর তাঁর জন্য প্রতিদ্বন্দ্বী ও শরীক দাঁড় করায়, অথচ তাকে ডাকা হচ্ছে তাওহীদ আর ইখলাসের দিকে। মুয়াসসার তাঁর কাছাকাছি থাকে। তার ব্যাখ্যায় লোকটা আল্লাহর ইবাদতে তাঁর শরীক বানায়, অথচ তাকে ডাকা হচ্ছে ইসলামে প্রবেশ করতে আর সব ইবাদত কেবল আল্লাহর জন্য খাঁটি করতে। দুজনের কাছেই মিথ্যাটা হলো ওই ভুল ইবাদত, যা একমাত্র তাঁর ইবাদতের ডাকের মুখোমুখি দাঁড়িয়ে আছে।"
+          },
+          {
+            "en": "As-Sa'di leaves the lie wider than any single example with two words, bi-hadha wa ghayrihi: by this and by other things. Al-Qurtubi, for his part, reads the verse as wonder, ta'ajjub, at those who disbelieved in Isa (AS) and in Muhammad ﷺ after the miracles that appeared for them both. So at-Tabari names one saying tied to the context, Ibn Kathir and al-Muyassar name the setting up of partners, and as-Sa'di keeps the door open to more. We leave the difference where the commentators left it.",
+            "bn": "সা'দী দুটি শব্দে মিথ্যাটিকে কোনো একটি উদাহরণে আটকে রাখেন না: বিহাযা ওয়া গাইরিহি, এটা দিয়ে এবং অন্য কিছু দিয়েও। কুরতুবী আবার আয়াতটিকে পড়েন বিস্ময় হিসেবে, যাকে বলে তাআজ্জুব। বিস্ময় তাদের নিয়ে, যারা ঈসা (আঃ) ও মুহাম্মাদ ﷺ-এর পক্ষে মু'জিযা প্রকাশ পাওয়ার পরও তাঁদের অস্বীকার করেছে। তাহলে তাবারী নাম নেন প্রসঙ্গের সঙ্গে বাঁধা একটি কথার, ইবন কাসীর ও মুয়াসসার নাম নেন শিরকের, আর সা'দী আরও কিছুর জন্য পথ খোলা রাখেন। তাফসীরকারেরা মতভেদটা যেখানে রেখে গেছেন, আমরাও সেখানেই রাখছি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lying While Being Called",
+          "bn": "ডাক চলছে, মুখে মিথ্যা"
+        },
+        "p": [
+          {
+            "en": "Wa huwa yud'a ila al-Islam: and he is being invited to Islam. The verb is passive and in the present tense, so the call is still going on while he speaks. At-Tabari spells out the order of events: when he is invited to enter Islam, he says the lie about Allah and fabricates falsehood against Him. The invitation and the lie are not separated by years. One is the reply to the other, given in the same sitting.",
+            "bn": "ওয়া হুয়া ইউদআ ইলাল ইসলাম: অথচ তাকে ইসলামের দিকে ডাকা হচ্ছে। ক্রিয়াটি কর্মবাচ্যে, আর বর্তমান কালে। অর্থাৎ সে যখন কথা বলছে, ডাক তখনো চলছে। তাবারী ঘটনার ক্রমটা খুলে বলেন: যখনই তাকে ইসলামে প্রবেশের দাওয়াত দেওয়া হয়, সে আল্লাহর নামে মিথ্যা বলে, তাঁর বিরুদ্ধে বাতিল কথা বানায়। দাওয়াত আর মিথ্যার মাঝে বছরের ব্যবধান নেই। একটা আরেকটার জবাব, একই বৈঠকে দেওয়া।"
+          },
+          {
+            "en": "As-Sa'di draws out why this makes the wrong heavier. The condition of such a man, he says, is that he has no excuse and his argument has been cut off, because he is being invited to Islam and it is being made clear to him with its proofs and evidences, its barahin and bayyinat. On his reading, whoever has never heard the call may plead that he did not know. Whoever has heard it, been shown its proofs, and still answers with a lie has nothing left to plead.",
+            "bn": "এতে অন্যায় কেন আরও ভারী হয়, সা'দী তা স্পষ্ট করেন। তিনি বলেন, এমন লোকের অবস্থা হলো, তার কোনো ওজর নেই, তার যুক্তিও শেষ হয়ে গেছে। কারণ তাকে ইসলামের দিকে ডাকা হচ্ছে, আর দলিল-প্রমাণ দিয়ে ইসলাম তার সামনে স্পষ্ট করে দেওয়া হচ্ছে। সা'দীর এই কথার আলোকে দেখলে, যে কখনো ডাক শোনেনি সে হয়তো বলতে পারে, আমি জানতাম না। কিন্তু যে ডাক শুনেছে, প্রমাণ দেখেছে, তারপরও মিথ্যা দিয়ে জবাব দিয়েছে, তার বলার মতো আর কিছু থাকে না।"
+          },
+          {
+            "en": "Al-Qurtubi records a different reading from Talha ibn Musarrif: wa huwa yadda'i, with the ya' and the dal given fatha, the dal doubled and the 'ayn given kasra. He explains it as yantasibu, to claim an affiliation, and says that yadda'i and yantasibu mean the same. He adds nothing more, and we mention it only as he records it. The rest of this article follows the reading in the muṣḥaf, yud'a: he is being invited.",
+            "bn": "কুরতুবী তালহা ইবন মুসাররিফের একটি ভিন্ন কিরাআত উল্লেখ করেন: ওয়া হুয়া ইয়াদ্দাঈ। এতে ইয়া ও দাল যবরযুক্ত, দালে তাশদীদ, আর আইনে যের। তিনি এর অর্থ বলেন ইয়ানতাসিবু, অর্থাৎ নিজেকে কোনো কিছুর সঙ্গে সম্পর্কিত বলে দাবি করা, এবং জানান যে ইয়াদ্দাঈ আর ইয়ানতাসিবু একই অর্থের। এর বেশি তিনি কিছু বলেন না, আমরাও কেবল তাঁর বর্ণনা হিসেবেই কথাটি উল্লেখ করছি। এই লেখার বাকি অংশ মুসহাফের কিরাআত ইউদআ ধরেই চলবে: তাকে ডাকা হচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whom Allah Does Not Guide",
+          "bn": "যাদের আল্লাহ পথ দেখান না"
+        },
+        "p": [
+          {
+            "en": "Wa Allahu la yahdi al-qawma al-zalimin: and Allah does not guide the wrongdoing people. Ibn Kathir joins this closing to what comes before it with wa li-hadha qala: and that is why He said. The word al-zalimin answers azlamu at the opening, so the verse begins by asking who is most unjust and ends on the unjust people. At-Tabari and al-Muyassar both explain the guidance here as tawfiq, granting someone success in reaching what is right.",
+            "bn": "ওয়াল্লাহু লা ইয়াহদিল কাওমায যালিমীন: আর আল্লাহ যালিম সম্প্রদায়কে হিদায়াত দেন না। ইবন কাসীর এই শেষ বাক্যকে আগের কথার সঙ্গে জোড়েন ওয়া লিহাযা কালা বলে: এ কারণেই তিনি বলেছেন। শুরুর আযলামু শব্দের জবাব যেন শেষের আয-যালিমীন। আয়াতটি শুরু হয় সবচেয়ে বড় যালিম কে, সেই প্রশ্ন দিয়ে, আর শেষ হয় যালিম সম্প্রদায়ের কথায়। তাবারী ও মুয়াসসার দুজনেই এখানে হিদায়াতের ব্যাখ্যা দেন তাওফীক দিয়ে, অর্থাৎ সঠিক জিনিসে পৌঁছার সামর্থ্য দেওয়া।"
+          },
+          {
+            "en": "At-Tabari: Allah does not grant success in reaching the truth to the people who wronged themselves by their disbelief in Him. Al-Muyassar: He does not grant success, towards that in which their real success lies, to those who wronged themselves by disbelief and by setting up partners with Him. In both, the people described are named by what they did: they wronged their own selves, and the wrong they name is disbelief, with al-Muyassar adding the setting up of partners.",
+            "bn": "তাবারীর ব্যাখ্যা: যারা আল্লাহকে অস্বীকার করে নিজেদের উপর জুলুম করেছে, তাদের তিনি সত্যে পৌঁছার তাওফীক দেন না। মুয়াসসারের ব্যাখ্যা: যারা কুফর ও শিরক করে নিজেদের উপর জুলুম করেছে, যাতে তাদের আসল সাফল্য, সেদিকে তিনি তাদের তাওফীক দেন না। দুজনের ভাষাতেই এই লোকদের পরিচয় তাদের নিজেদের কাজ দিয়ে: তারা নিজেদের উপর জুলুম করেছে। সেই জুলুম হলো কুফর, আর মুয়াসসার তার সঙ্গে শিরকের কথাও যোগ করে।"
+          },
+          {
+            "en": "Al-Qurtubi explains the wrongdoing people as those concerning whom it is in His decree, His hukm, that their end will be sealed in misguidance. As-Sa'di explains them as those who keep on in their wrongdoing and stay steady in it, whom no admonition turns back and no explanation or proof restrains, especially the wrongdoers who stand up against the truth to push it back and to give victory to falsehood. The commentators put the weight in different places, and we report each without taking a side on guidance and decree.",
+            "bn": "কুরতুবী যালিম সম্প্রদায়ের ব্যাখ্যা দেন এভাবে: যাদের ব্যাপারে আল্লাহর ফয়সালায়, তাঁর হুকমে, আছে যে তাদের শেষ হবে গোমরাহির উপর। সা'দীর ব্যাখ্যায় তারা হলো সেই লোক, যারা জুলুমে লেগে থাকে, তাতেই অবিচল থাকে। কোনো নসীহত তাদের ফেরায় না, কোনো ব্যাখ্যা বা দলিল তাদের থামায় না। বিশেষ করে সেই যালিমরা, যারা সত্যকে ঠেলে সরাতে আর বাতিলকে জেতাতে তার বিরুদ্ধে উঠে দাঁড়ায়। তাফসীরকারেরা জোর দিয়েছেন ভিন্ন ভিন্ন জায়গায়। আমরা প্রত্যেকের কথা তুলে ধরছি, হিদায়াত ও তাকদীরের প্রশ্নে কোনো পক্ষ নিচ্ছি না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Endings Side by Side",
+          "bn": "পাশাপাশি দুই সমাপ্তি"
+        },
+        "p": [
+          {
+            "en": "Set the verse's last line beside the end of 61:5. There, after Musa (AS) asks his people why they hurt him, the Qur'an says that when they deviated, Allah caused their hearts to deviate, and Allah does not guide the defiantly disobedient people, al-fasiqin. Here the same sentence closes on al-zalimin, the wrongdoing. Two prophets, two peoples, and one closing sentence with one changed word. That much is plain in the text of the two verses; the commentators fetched here do not compare them.",
+            "bn": "আয়াতের শেষ বাক্যটি ৬১:৫ আয়াতের শেষের পাশে রেখে দেখুন। সেখানে মূসা (আঃ) তাঁর কওমকে জিজ্ঞেস করেন, কেন তারা তাঁকে কষ্ট দেয়। তারপর কুরআন বলে, তারা যখন বাঁকা পথ ধরল, আল্লাহ তাদের অন্তর বাঁকা করে দিলেন, আর আল্লাহ ফাসিক সম্প্রদায়কে হিদায়াত দেন না। এখানে একই বাক্য শেষ হয় আয-যালিমীন শব্দে। দুই নবী, দুই কওম, আর একটি সমাপ্তি বাক্য, যার মাত্র একটি শব্দ বদলেছে। এটুকু দুই আয়াতের শব্দেই স্পষ্ট। এখানে আনা তাফসীরগুলো অবশ্য দুটিকে মিলিয়ে দেখায়নি।"
+          },
+          {
+            "en": "The surah then turns to those who want to put out Allah's light with their mouths, in 61:8, and to the Messenger sent with guidance and the religion of truth, in 61:9. Those verses need their own pages. Ibn Kathir, in the abridged English, likens their attempt to trying to blow out the sun, and refers the reader to his explanation of similar verses in Surah Bara'ah, where 9:32 and 9:33 carry close wording. Here it is enough to see the order: first the lie, then the attempt to extinguish the light.",
+            "bn": "এরপর সূরাটি ফেরে তাদের দিকে, যারা মুখের ফুঁৎকারে আল্লাহর নূর নিভিয়ে দিতে চায় (৬১:৮), আর সেই রসূলের দিকে, যাঁকে হিদায়াত ও সত্য দীন দিয়ে পাঠানো হয়েছে (৬১:৯)। ওই আয়াতগুলোর আলোচনা তাদের নিজেদের পাতায়। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি তাফসীর তাদের চেষ্টাকে তুলনা করে মুখের ফুঁ দিয়ে সূর্য নেভানোর চেষ্টার সঙ্গে, আর পাঠককে পাঠায় সূরা বারাআতে একই ধরনের আয়াতের ব্যাখ্যার দিকে। সেখানে ৯:৩২ ও ৯:৩৩ আয়াতের শব্দ খুব কাছাকাছি। এখানে শুধু ক্রমটা দেখাই যথেষ্ট: আগে মিথ্যা, তারপর নূর নেভানোর চেষ্টা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Deed Judged, Not People",
+          "bn": "রায় কাজের উপর, কারও উপর নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what it describes: a deed, inventing a lie about Allah while being invited to Islam, and the people who did it. At-Tabari and al-Qurtubi tie it to those who rejected the call of Isa (AS) and of the Prophet ﷺ. It licenses nothing against any living person or community. It gives no one the right to label a neighbour, a colleague or a whole people as the most unjust, and no right to treat anyone with less than justice.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে: একটি কাজ, অর্থাৎ ইসলামের দাওয়াত পাওয়ার সময় আল্লাহর নামে মিথ্যা বানানো, আর সেই কাজ যারা করেছিল তাদের কথা। তাবারী ও কুরতুবী একে যুক্ত করেছেন তাদের সঙ্গে, যারা ঈসা (আঃ) ও নবী ﷺ-এর ডাক ফিরিয়ে দিয়েছিল। জীবিত কোনো মানুষ বা কোনো জনগোষ্ঠীর বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। প্রতিবেশী, সহকর্মী বা কোনো গোটা জাতিকে সবচেয়ে বড় যালিম বলে দাগিয়ে দেওয়ার অধিকার এটি কাউকে দেয় না। কারও সঙ্গে ইনসাফের চেয়ে কম আচরণ করার অনুমতিও দেয় না।"
+          },
+          {
+            "en": "Nor does the closing line hand the reader a list of the unguided. Al-Qurtubi ties it to Allah's decree, which no reader can see; as-Sa'di ties it to persistence that no admonition breaks, which no reader can measure in someone else. Neither gives anyone a seat from which to pronounce on another person's end. The commentaries fetched for this verse attach no hadith to it and give no occasion of revelation, so none is cited here; the meaning rests on the verse, its neighbours and the words quoted above.",
+            "bn": "শেষ বাক্যটিও পাঠকের হাতে হিদায়াতবঞ্চিতদের কোনো তালিকা তুলে দেয় না। কুরতুবী একে যুক্ত করেন আল্লাহর ফয়সালার সঙ্গে, যা কোনো পাঠক দেখতে পায় না। সা'দী যুক্ত করেন এমন লেগে থাকার সঙ্গে, যা কোনো নসীহতে ভাঙে না, আর অন্যের মধ্যে তা মাপার সাধ্যও কোনো পাঠকের নেই। কারও শেষ পরিণতি ঘোষণা করার আসন দুজনের কেউই কাউকে দেন না। এ আয়াতের জন্য আনা তাফসীরগুলো এর সঙ্গে কোনো হাদীস জোড়েনি, শানে নুযূলও দেয়নি। তাই এখানে কোনোটি উদ্ধৃত হলো না। অর্থ দাঁড়িয়ে আছে আয়াত, তার আশপাশের আয়াত আর উপরে উদ্ধৃত কথাগুলোর উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Answering the Invitation Now",
+          "bn": "আজকের দাওয়াতে সাড়া"
+        },
+        "p": [
+          {
+            "en": "The surah opened by asking believers why they say what they do not do, in 61:2. That warning was about words that run ahead of deeds. This verse looks at words that rise against the truth itself. Every reader stands somewhere between the two. Each time a verse or a sound reminder reaches us, an invitation, in a smaller way, is under way, and our reply is being given. The verse asks us to notice what that reply is.",
+            "bn": "সূরাটি শুরু হয়েছিল মু'মিনদের প্রতি এক প্রশ্ন দিয়ে: তোমরা যা করো না, তা কেন বলো (৬১:২)? সেই সতর্কবাণী ছিল এমন কথা নিয়ে, যা কাজের আগে আগে ছোটে। এই আয়াত দেখে এমন কথা, যা খোদ সত্যের বিরুদ্ধে দাঁড়ায়। প্রত্যেক পাঠক এ দুইয়ের মাঝে কোথাও আছেন। যখনই কোনো আয়াত বা সঠিক কোনো নসীহত আমাদের কাছে পৌঁছায়, ছোট পরিসরে হলেও একটা দাওয়াত চলছে, আর আমাদের জবাবও তৈরি হচ্ছে। আয়াতটি আমাদের সেই জবাবের দিকে নজর দিতে বলে।"
+          },
+          {
+            "en": "The commentators' words give a practical test. The lie they name can be large, like partners set beside Allah, or it can be a dismissive label, like calling clear proof magic. Its smaller relatives live in ordinary speech. In 16:116 the Qur'an forbids saying, of what one's tongue falsely describes, this is lawful and this is forbidden, so as to invent the lie about Allah, using the same words, al-kadhib and iftira'. A convenient story that excuses us from what we were just asked to do is a near neighbour of it.",
+            "bn": "তাফসীরকারদের কথা থেকে একটা ব্যবহারিক পরীক্ষা বেরিয়ে আসে। তাঁরা যে মিথ্যার নাম নেন, তা হতে পারে বড়, যেমন আল্লাহর পাশে শরীক দাঁড় করানো। আবার হতে পারে তাচ্ছিল্যের একটা তকমা, যেমন স্পষ্ট প্রমাণকে জাদু বলে দেওয়া। এর ছোট আত্মীয়রা থাকে রোজকার কথাবার্তায়। ১৬:১১৬ আয়াতে কুরআন নিষেধ করে, জিহ্বা যা মিথ্যা করে বানিয়ে বলে, তা নিয়ে বলা যে এটা হালাল আর এটা হারাম, যাতে আল্লাহর নামে মিথ্যা রচনা করা হয়। সেখানেও একই শব্দ, আল-কাযিব আর ইফতিরা। যা করতে এইমাত্র বলা হলো, তা থেকে রেহাই পেতে বানানো সুবিধাজনক গল্পও এর খুব কাছের প্রতিবেশী।"
+          },
+          {
+            "en": "As-Sa'di's picture of those who are not guided, whom no admonition turns back and no proof restrains, is a picture to run from. The remedy the verse implies is the opposite posture: to be someone a reminder can still turn. That means listening before answering, checking before speaking about Allah, and letting a proof that has been shown do its work rather than renaming it. The invitation in this verse was refused. The same invitation, every time it reaches us, can be accepted.",
+            "bn": "সা'দী হিদায়াতবঞ্চিতদের যে ছবি আঁকেন, যাদের কোনো নসীহত ফেরায় না, কোনো দলিল থামায় না, সেই ছবি থেকে পালানোই কাজ। আয়াত যে প্রতিকারের দিকে ইশারা করে, তা উল্টো অবস্থান: এমন মানুষ হওয়া, যাকে নসীহত এখনো ফেরাতে পারে। অর্থাৎ জবাব দেওয়ার আগে শোনা, আল্লাহ সম্পর্কে কিছু বলার আগে যাচাই করা, আর দেখানো প্রমাণকে নতুন নাম না দিয়ে তাকে কাজ করতে দেওয়া। এ আয়াতের দাওয়াত ফিরিয়ে দেওয়া হয়েছিল। সেই একই দাওয়াত যতবার আমাদের কাছে আসে, ততবারই তা কবুল করার সুযোগ থাকে।"
+          }
+        ]
+      }
+    ]
+  },
   "61:10": {
     "sections": [
       {
