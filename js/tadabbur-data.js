@@ -55663,6 +55663,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Never let your private talk leave someone beside you feeling shut out, and when others whisper, rely on Allah rather than your fears, for nothing harms you without His leave.",
     "lessonBn": "আপনার গোপন কথা যেন পাশের কাউকে বাদ পড়ার কষ্ট না দেয়। আর অন্যরা কানাকানি করলে নিজের ভয়ের উপর নয়, আল্লাহর উপর ভরসা করুন, কারণ তাঁর অনুমতি ছাড়া কিছুই আপনার ক্ষতি করতে পারে না।"
+  },
+  "62:10": {
+    "reflectionEn": "The prayer is over, and the verse opens the doors again: go out into the land, seek from Allah's bounty, and remember Him much, so that you may succeed. The same Lord who stopped the trade at the call now sends me back to it. Work is not set against worship here. It comes after worship, done under the same watching eyes. The bounty I go out for may be a day's earnings, a sick friend visited or something learned. Whatever it is, the verse asks me to take Allah's name with me. So I ask myself: do I leave His remembrance at the mosque door, or carry it into the shop, the office and the road home?",
+    "reflectionBn": "নামায শেষ। আয়াত আবার দরজা খুলে দেয়: জমিনে ছড়িয়ে পড়ো, আল্লাহর অনুগ্রহ খোঁজো, আর তাঁকে বেশি বেশি স্মরণ করো, যাতে সফল হতে পারো। যে রব আযানের সময় বেচাকেনা থামিয়ে দিয়েছিলেন, তিনিই এখন আমাকে আবার সেখানে পাঠাচ্ছেন। এখানে কাজ ইবাদতের প্রতিপক্ষ নয়। কাজ আসে ইবাদতের পরে, আর চলে একই দৃষ্টির সামনে। যে অনুগ্রহের খোঁজে বের হই, তা হতে পারে দিনের রোজগার, অসুস্থ বন্ধুকে দেখতে যাওয়া, কিংবা নতুন কিছু শেখা। যা-ই হোক, আয়াত চায় আল্লাহর নাম যেন সঙ্গে থাকে। তাই নিজেকে জিজ্ঞেস করি: তাঁর জিকির কি মসজিদের দরজায় রেখে আসি, নাকি দোকানে, অফিসে, বাড়ি ফেরার পথে সঙ্গে নিয়ে যাই?",
+    "pointsEn": [
+      "When I walk out of the Friday prayer, do I go with a purpose for the rest of the day, or simply drift back to whatever was waiting?",
+      "Do I see my lawful work as something Allah has permitted and opened for me, or as a part of life that has nothing to do with Him?",
+      "What does seeking Allah's bounty mean in my week: only earnings, or also the sick I visit and the knowledge I seek?",
+      "At what point in my working day does Allah's name most often go missing, and what small habit could bring it back?",
+      "Before I go out to seek my provision, do I ask the One who gives it?"
+    ],
+    "pointsBn": [
+      "জুমুআর নামায শেষে যখন বের হই, বাকি দিনের জন্য কোনো উদ্দেশ্য নিয়ে বের হই, নাকি যা অপেক্ষা করছিল তাতেই আবার গা ভাসিয়ে দিই?",
+      "আমার হালাল কাজকে কি আমি আল্লাহর দেওয়া অনুমতি হিসেবে দেখি, নাকি জীবনের এমন অংশ ভাবি, যার সঙ্গে তাঁর কোনো সম্পর্ক নেই?",
+      "আমার সপ্তাহে আল্লাহর অনুগ্রহ খোঁজা মানে কী: শুধু রোজগার, নাকি অসুস্থকে দেখতে যাওয়া আর জ্ঞান অর্জনও?",
+      "কাজের দিনের কোন সময়টায় আল্লাহর নাম সবচেয়ে বেশি হারিয়ে যায়? কোন ছোট অভ্যাস তা ফিরিয়ে আনতে পারে?",
+      "রিযিকের খোঁজে বের হওয়ার আগে কি যিনি রিযিক দেন, তাঁর কাছে চেয়ে নিই?"
+    ],
+    "lessonEn": "After the prayer, go out to earn, serve and learn as a bounty from Allah, and keep remembering Him throughout, for success lies there.",
+    "lessonBn": "নামাযের পর আল্লাহর অনুগ্রহ ভেবে রোজগার, সেবা আর শেখার জন্য বেরিয়ে পড়ুন, আর পুরো সময় তাঁকে স্মরণ করতে থাকুন, সাফল্য সেখানেই।"
   }
 };
 

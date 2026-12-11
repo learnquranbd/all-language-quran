@@ -602,5 +602,161 @@ Object.assign(TADABBUR_ARTICLES, {
         ]
       }
     ]
+  },
+  "62:10": {
+    "sections": [
+      {
+        "h": {
+          "en": "Fifteen Words After the Prayer",
+          "bn": "নামাযের পরের পনেরো শব্দ"
+        },
+        "p": [
+          {
+            "en": "Fa-idha qudiyati as-salah: and when the prayer has been concluded. The verse picks up exactly where 62:9 left off. There the call to the Friday prayer sent believers hurrying to the remembrance of Allah and told them to leave their selling. Here the prayer is over, and the instructions turn outward: disperse in the land, seek from the bounty of Allah, remember Allah much, that you may succeed. Three commands and one hope, in fifteen Arabic words, set between a closed market and a reopened one.",
+            "bn": "ফা-ইযা কুদিয়াতিস সালাহ: আর যখন নামায শেষ হয়। ৬২:৯ আয়াত যেখানে থেমেছিল, এ আয়াত ঠিক সেখান থেকে শুরু। সেখানে জুমুআর আযান মুমিনদের আল্লাহর জিকিরের দিকে ছুটিয়ে নিয়েছিল, আর বেচাকেনা ছেড়ে দিতে বলেছিল। এখানে নামায শেষ, তাই নির্দেশগুলো এবার বাইরের দিকে: জমিনে ছড়িয়ে পড়ো, আল্লাহর অনুগ্রহ খোঁজো, আল্লাহকে বেশি বেশি স্মরণ করো, যাতে সফল হও। আরবিতে পনেরোটি শব্দ। তাতে তিনটি আদেশ আর একটি আশা, একদিকে বন্ধ বাজার, অন্যদিকে আবার খোলা বাজার।"
+          },
+          {
+            "en": "Ibn Kathir's Arabic glosses qudiyat as furigha minha: when it has been finished. The Muyassar spells out what that finishing includes: when you have heard the khutbah and performed the prayer, then disperse. The order matters. Nothing in the verse lets anyone slip away while the sermon is still running or the prayer still standing. The permission begins only once the whole gathering of 62:9 has run its course. What follows is a day handed back, not a day snatched early.",
+            "bn": "ইবন কাসীরের আরবি তাফসীরে কুদিয়াত মানে ফুরিগা মিনহা: যখন তা সম্পন্ন হয়ে গেছে। মুয়াসসার খুলে বলে, এই সম্পন্ন হওয়ার মধ্যে কী কী পড়ে: খুতবা শোনা আর নামায আদায় করা হলে, তবেই ছড়িয়ে পড়ো। ক্রমটা গুরুত্বপূর্ণ। খুতবা চলার সময় বা নামায দাঁড়িয়ে থাকা অবস্থায় সরে পড়ার কোনো সুযোগ আয়াতে নেই। অনুমতি শুরু হয় ৬২:৯ আয়াতের পুরো সমাবেশ শেষ হওয়ার পর। এরপর যা আসে, তা ফেরত পাওয়া দিন, আগেভাগে ছিনিয়ে নেওয়া দিন নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Command That Only Permits",
+          "bn": "আদেশের ভাষায় শুধু অনুমতি"
+        },
+        "p": [
+          {
+            "en": "Fa-ntashiru is grammatically an imperative, but the commentators agree it obliges no one to leave. Al-Qurtubi and al-Baghawi both call it amr ibaha, a command that grants permission, and both set it beside 5:2: when you leave the state of ihram, then hunt. Nobody is required to hunt after the pilgrimage; the verb lifts a ban that had been in force. In the same way, the selling forbidden at the call becomes lawful again once the prayer ends.",
+            "bn": "ফানতাশিরু ব্যাকরণে আদেশসূচক ক্রিয়া, তবু তাফসীরকারেরা একমত যে এতে কারও উপর বের হওয়া বাধ্যতামূলক হয় না। কুরতুবী আর বাগাভী দুজনেই একে বলেন আমরু ইবাহা, এমন আদেশ যা শুধু অনুমতি দেয়। দুজনেই এর পাশে রাখেন ৫:২ আয়াত: ইহরাম থেকে মুক্ত হলে শিকার করো। হজের পর শিকার করা কারও উপর ফরয নয়। ক্রিয়াটি কেবল আগের নিষেধ তুলে নেয়। একইভাবে আযানের সময় যে বেচাকেনা নিষিদ্ধ হয়েছিল, নামায শেষ হলে তা আবার হালাল।"
+          },
+          {
+            "en": "At-Tabari says it plainly: when the Friday prayer is finished, disperse in the land if you wish; that is a concession from Allah to you. He then names those who read it so. Mujahid said: it is a concession. Ad-Dahhak said: this is a permission from Allah, so whoever wishes goes out, and whoever wishes sits. Ibn Zayd's note, already met at 62:9, agrees: Allah gave them leave once they had finished the prayer, and made lawful for them what the call had closed.",
+            "bn": "তাবারী কথাটা সরাসরি বলেন: জুমুআর নামায শেষ হলে চাইলে জমিনে ছড়িয়ে পড়ো, এটা তোমাদের জন্য আল্লাহর দেওয়া ছাড়। তারপর তিনি তাঁদের নাম আনেন, যাঁরা এভাবেই বুঝেছেন। মুজাহিদ বলেন: এটা ছাড়। দাহহাক বলেন: এটা আল্লাহর অনুমতি, যার ইচ্ছা বের হবে, যার ইচ্ছা বসে থাকবে। ইবন যায়দের কথা ৬২:৯ আয়াতেই এসেছে, তিনিও একই কথা বলেন: নামায শেষ হলে আল্লাহ তাদের অনুমতি দিলেন, আযান যা বন্ধ করেছিল তা তাদের জন্য হালাল করলেন।"
+          },
+          {
+            "en": "Al-Baghawi adds a line from Ibn 'Abbas that shows how wide the permission is: if you wish, go out; if you wish, sit; and if you wish, pray on until 'Asr. The verse pushes no one out of the mosque. It opens the doors for those with work to do and leaves the rest free to stay in worship. Both choices sit inside what Allah has allowed.",
+            "bn": "অনুমতিটা কত প্রশস্ত, বাগাভী তা দেখান ইবন আব্বাস (রাঃ)-এর একটি কথা দিয়ে: চাইলে বেরিয়ে যাও, চাইলে বসে থাকো, আর চাইলে আসর পর্যন্ত নামায পড়তে থাকো। আয়াত কাউকে মসজিদ থেকে ঠেলে বের করে না। যার কাজ আছে, তার জন্য দরজা খুলে দেয়। বাকিরা চাইলে ইবাদতে থেকে যেতে পারে। দুটো পথই আল্লাহর দেওয়া অনুমতির ভেতরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Closed at the Call, Reopened",
+          "bn": "আযানে বন্ধ, নামাযে খোলা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir explains the logic of the sequence. Since Allah had restricted their dealings after the call and ordered them to gather, He gave them leave, once the prayer was over, to spread through the land and seek His bounty. Ma'arif al-Qur'an says the same: the preceding verses prohibited trading and all other worldly activity after the adhan of Jumu'ah, and this verse permits it again once the prayer is over. The ban was a matter of timing, not a verdict on trade.",
+            "bn": "ইবন কাসীর এই পরম্পরার যুক্তি বুঝিয়ে দেন। আযানের পর আল্লাহ তাদের লেনদেনে বাধা দিয়েছিলেন আর একত্র হওয়ার আদেশ দিয়েছিলেন। তাই নামায শেষ হলে জমিনে ছড়িয়ে পড়ার আর তাঁর অনুগ্রহ খোঁজার অনুমতি দিলেন। মাআরিফুল কুরআনও একই কথা বলে: আগের আয়াত জুমুআর আযানের পর ব্যবসা আর অন্য সব দুনিয়াবি কাজ নিষেধ করেছিল, এ আয়াত নামায শেষে সেগুলো আবার অনুমোদন করে। নিষেধটা ছিল সময়ের প্রশ্ন, ব্যবসার বিরুদ্ধে কোনো রায় নয়।"
+          },
+          {
+            "en": "As-Sa'di names what the dispersing is for: to seek earnings and trade. Al-Qurtubi and al-Baghawi both read the spreading out as going for trade and for seeing to your needs. Taken together, the two verses draw one line through the day. Before the call, the market is lawful; at the call, it closes; after the prayer, it opens again. The One who decides each turn is Allah, and following Him at each point is what the Friday asks.",
+            "bn": "ছড়িয়ে পড়া কীসের জন্য, সা'দী তা বলে দেন: রোজগার আর ব্যবসার খোঁজে। কুরতুবী ও বাগাভী দুজনেই ছড়িয়ে পড়াকে বোঝেন ব্যবসা আর নিজের প্রয়োজন মেটানোর কাজে বের হওয়া হিসেবে। দুই আয়াত মিলে দিনের ভেতর দিয়ে একটা রেখা টেনে দেয়। আযানের আগে বাজার হালাল। আযান হলে বন্ধ। নামাযের পর আবার খোলা। প্রতিটি মোড়ে সিদ্ধান্ত আল্লাহর, আর প্রতিটি মোড়ে তাঁর কথা মেনে চলাই জুমুআর দাবি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Bounty Is Sought",
+          "bn": "কোন অনুগ্রহের খোঁজ"
+        },
+        "p": [
+          {
+            "en": "Wa-btaghu min fadli Allah: and seek from the bounty of Allah. Most of the fetched commentators take fadl here as provision. Al-Qurtubi glosses it as min rizqihi, from His provision; al-Baghawi says it means provision; the Muyassar has seek Allah's provision through your own effort; and as-Sa'di's earnings and trade point the same way. On this reading the verse sends the worshipper back to an ordinary working afternoon, and calls the wage at its end a gift from Allah.",
+            "bn": "ওয়াবতাগু মিন ফাদলিল্লাহ: আর আল্লাহর অনুগ্রহ খোঁজো। যেসব তাফসীর দেখা হয়েছে, তার বেশিরভাগ এখানে ফাদল মানে রিযিক ধরেছে। কুরতুবী বলেন মিন রিযকিহি, তাঁর রিযিক থেকে। বাগাভী বলেন, এর মানে রিযিক। মুয়াসসারের ভাষায়: নিজের চেষ্টায় আল্লাহর রিযিক খোঁজো। সা'দীর রোজগার আর ব্যবসার কথাও একই দিকে যায়। এই পাঠে আয়াত নামাযিকে ফেরত পাঠায় সাধারণ এক কাজের বিকেলে, আর দিন শেষের মজুরিকে বলে আল্লাহর দান।"
+          },
+          {
+            "en": "Others drew the phrase away from the market. Al-Qurtubi reports Ibn 'Abbas as saying that they were not commanded to seek anything of this world; it means visiting the sick, attending funerals and visiting a brother for the sake of Allah. Al-Baghawi gives that reading too, introduced with it is said. He also reports al-Hasan, Sa'id ibn Jubayr and Makhul as saying the bounty sought is knowledge, and al-Qurtubi adds, again under it is said, that it means voluntary worship.",
+            "bn": "কেউ কেউ কথাটাকে বাজার থেকে সরিয়ে নিয়েছেন। কুরতুবী ইবন আব্বাস (রাঃ)-এর কথা আনেন: তাদের দুনিয়ার কিছু খোঁজার আদেশ দেওয়া হয়নি। এর মানে অসুস্থকে দেখতে যাওয়া, জানাযায় হাজির হওয়া আর আল্লাহর জন্য ভাইয়ের সঙ্গে দেখা করা। বাগাভীও এই ব্যাখ্যা আনেন, তবে 'বলা হয়' বলে। তিনি আরও জানান, হাসান, সাঈদ ইবন জুবাইর ও মাকহুলের মতে খোঁজার জিনিসটি হলো জ্ঞান। আর কুরতুবী 'বলা হয়' বলেই যোগ করেন, এর মানে নফল ইবাদত।"
+          },
+          {
+            "en": "At-Tabari relays, with his own chain through Anas, a report raised to the Prophet ﷺ on this phrase; the text gives it no grading, so it is only noted here and nothing rests on it. His own reading is broad: seek from the bounty of Allah, in whose hand are the keys of His treasures, for your world and your Hereafter. The commentators do not settle on one meaning, and this article does not settle it for them. Provision, service, knowledge and voluntary worship each have their defenders.",
+            "bn": "তাবারী নিজের সনদে আনাস (রাঃ)-এর মাধ্যমে এই বাক্যাংশ নিয়ে নবী ﷺ পর্যন্ত পৌঁছানো একটি বর্ণনা আনেন। সেখানে বর্ণনাটির কোনো মান উল্লেখ নেই, তাই এখানে শুধু তার উল্লেখ থাকল, এর উপর কিছু দাঁড় করানো হলো না। তাবারীর নিজের ব্যাখ্যা প্রশস্ত: আল্লাহর অনুগ্রহ খোঁজো, যাঁর হাতে তাঁর ভান্ডারের চাবি, দুনিয়া ও আখিরাত দুয়ের জন্যই। তাফসীরকারেরা কোনো এক অর্থে থামেননি, এ লেখাও তাঁদের হয়ে মীমাংসা করছে না। রিযিক, সেবা, জ্ঞান আর নফল ইবাদত, প্রত্যেকটির পক্ষেই আলেম আছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Prayer on the Threshold",
+          "bn": "মসজিদের দরজায় দোয়া"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir records, from Ibn Abi Hatim, how one of the early Muslims lived this verse. When the Friday prayer finished, 'Irak ibn Malik would stand by the gate of the mosque and call on Allah. In the English of Ibn Kathir's abridgement, he said: \"O Allah! I have accepted and complied with Your Call, performed the prayer You ordered and dispersed as You ordered me. Therefore, grant me of Your favor and You are the best of those who grant provisions.\"",
+            "bn": "আগের যুগের একজন মুসলিম এ আয়াত কীভাবে জীবনে নিয়েছিলেন, ইবন কাসীর ইবন আবী হাতিম থেকে তা বর্ণনা করেন। জুমুআর নামায শেষ হলে ইরাক ইবন মালিক মসজিদের দরজায় দাঁড়িয়ে আল্লাহকে ডাকতেন। ইবন কাসীরের বর্ণনায় তিনি বলতেন: হে আল্লাহ, আমি তোমার ডাকে সাড়া দিয়েছি, তোমার ফরয নামায আদায় করেছি, তুমি যেমন আদেশ করেছ তেমনি ছড়িয়ে পড়েছি। অতএব তোমার অনুগ্রহ থেকে আমাকে রিযিক দাও, আর তুমিই শ্রেষ্ঠ রিযিকদাতা। (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "Al-Qurtubi gives the same prayer in Arabic, and Ma'arif al-Qur'an repeats it from Ibn Kathir. Its shape is worth noticing. 'Irak names three acts of obedience, all drawn from these verses: he answered the call, he prayed the obligation, and he went out as commanded. Only then does he ask for provision, and he asks for it as fadl, the verse's own word. His words close with the phrase that ends the surah at 62:11: You are the best of providers.",
+            "bn": "কুরতুবীও আরবিতে একই দোয়া আনেন, আর মাআরিফুল কুরআন ইবন কাসীর থেকে তা উদ্ধৃত করে। দোয়ার গড়নটা খেয়াল করার মতো। ইরাক প্রথমে আনুগত্যের তিনটি কাজের কথা বলেন, তিনটিই এই আয়াতগুলো থেকে নেওয়া: ডাকে সাড়া দেওয়া, ফরয নামায আদায় আর আদেশমতো বেরিয়ে পড়া। এরপরেই তিনি রিযিক চান, আর চান ফাদল হিসেবে, যা আয়াতেরই শব্দ। তাঁর দোয়া শেষ হয় সেই কথায়, যা দিয়ে ৬২:১১ আয়াতে সূরা শেষ হয়: তুমিই শ্রেষ্ঠ রিযিকদাতা।"
+          },
+          {
+            "en": "Ibn Kathir also relays, from some of the early generations without naming anyone, a saying about blessing on those who trade after the Friday prayer, and Ma'arif repeats it. With no name attached to it, it is mentioned here and not relied on. No sound hadith attached to this verse appears in the tafsir fetched for it.",
+            "bn": "ইবন কাসীর আগের যুগের কারও কারও থেকে, কারও নাম না বলে, জুমুআর নামাযের পর ব্যবসায় বরকত নিয়ে একটি কথা আনেন, মাআরিফুল কুরআনও তা উদ্ধৃত করে। কথাটির সঙ্গে কারও নাম নেই, তাই এখানে শুধু উল্লেখ থাকল, এর উপর ভর করা হলো না। এ আয়াতের জন্য সংগ্রহ করা তাফসীরে আয়াতটির সঙ্গে যুক্ত কোনো সহীহ হাদীস পাওয়া যায়নি।"
+          },
+          {
+            "en": "A general narration, not attached to this verse, honours the same honest earning. Al-Bukhari records in his Sahih (2072) from al-Miqdam that the Prophet ﷺ said, \"Nobody has ever eaten a better meal than that which one has earned by working with one's own hands. The Prophet (ﷺ) of Allah, David used to eat from the earnings of his manual labor.\" The worshipper who leaves the mosque for a workshop or a stall has not left the good behind.",
+            "bn": "আয়াতের সঙ্গে যুক্ত নয়, এমন একটি সাধারণ বর্ণনাও সৎ রোজগারের এই মর্যাদার কথা বলে। বুখারী তাঁর সহীহ গ্রন্থে (২০৭২) মিকদাম (রাঃ) থেকে বর্ণনা করেন, নবী ﷺ বলেছেন: \"নিজের হাতের শ্রমে উপার্জিত খাবারের চেয়ে উত্তম খাবার কেউ কখনো খায়নি। আল্লাহর নবী দাউদ (আঃ) নিজের হাতের শ্রমের উপার্জন থেকে খেতেন।\" (আমাদের অনুবাদ) তাই যে নামাযি মসজিদ থেকে কারখানায় বা দোকানে যায়, সে কল্যাণ পেছনে ফেলে যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Remembrance Among Buyers",
+          "bn": "বেচাকেনার ভিড়ে জিকির"
+        },
+        "p": [
+          {
+            "en": "The verse does not stop at the market door; it follows the worshipper inside. Wa-dhkuru Allaha kathiran: and remember Allah much. Ibn Kathir reads it as remembrance in the middle of business: while you are buying and selling, giving and taking, remember Allah much, and do not let this life busy you from what benefits you in the Hereafter. Ma'arif al-Qur'an agrees that trade is allowed after the prayer, but says Allah's remembrance must not be neglected during it.",
+            "bn": "আয়াত বাজারের দরজায় থেমে যায় না, নামাযির পেছন পেছন ভেতরে ঢোকে। ওয়াযকুরুল্লাহা কাসীরা: আর আল্লাহকে বেশি বেশি স্মরণ করো। ইবন কাসীর একে পড়েন কাজের মাঝখানের জিকির হিসেবে: কেনাবেচা আর দেওয়া-নেওয়ার সময়ও আল্লাহকে বেশি বেশি স্মরণ করো, দুনিয়া যেন তোমাদের আখিরাতের উপকারী জিনিস থেকে ভুলিয়ে না রাখে। মাআরিফুল কুরআনও বলে, নামাযের পর ব্যবসার অনুমতি আছে, কিন্তু সে সময়েও আল্লাহর জিকির অবহেলা করা চলবে না।"
+          },
+          {
+            "en": "As-Sa'di explains why the command sits exactly here. Being occupied with trade, he writes, is a likely place for heedlessness of Allah's remembrance, so Allah commanded that remembrance be made much. Permission and caution arrive in the same verse. Ibn Kathir cites at this point a narration about saying the words of tawhid on entering a marketplace, but names no collection for it; it is mentioned here only, and nothing in this article rests on it.",
+            "bn": "আদেশটা ঠিক এখানেই কেন, সা'দী তা বুঝিয়ে দেন। তাঁর ভাষায়, ব্যবসায় ডুবে থাকা আল্লাহর জিকির থেকে গাফেল হওয়ার জায়গা। তাই আল্লাহ বেশি বেশি জিকিরের আদেশ দিলেন। অনুমতি আর সতর্কতা আসে একই আয়াতে। ইবন কাসীর এখানে বাজারে ঢোকার সময় তাওহীদের বাক্য পড়া নিয়ে একটি বর্ণনা আনেন, কিন্তু কোন গ্রন্থে আছে তা বলেন না। তাই এখানে শুধু তার উল্লেখ থাকল, এ লেখার কিছুই এর উপর দাঁড়িয়ে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Much Counts as Much",
+          "bn": "কতটা হলে বেশি"
+        },
+        "p": [
+          {
+            "en": "What makes remembrance kathir, much? Ibn Kathir quotes Mujahid: a servant will not be among those who remember Allah often until he does so while standing, sitting and lying down. As-Sa'di glosses kathiran in nearly the same terms: in your standing, your sitting and on your sides, the wording of 3:191. On this reading, much is measured less by a count than by the states of the body, and the working hours are one of those states.",
+            "bn": "জিকির কখন কাসীর, মানে বেশি হয়? ইবন কাসীর মুজাহিদের কথা আনেন: বান্দা আল্লাহকে বেশি স্মরণকারীদের দলে ততক্ষণ পড়ে না, যতক্ষণ না সে দাঁড়িয়ে, বসে আর শুয়ে তাঁকে স্মরণ করে। সা'দীও কাসীরার ব্যাখ্যা দেন প্রায় একই কথায়: দাঁড়ানো, বসা আর কাত হয়ে থাকা অবস্থায়, যা ৩:১৯১ আয়াতের ভাষা। এই পাঠে বেশি জিকির মাপা হয় গোনা দিয়ে নয়, শরীরের সব অবস্থা দিয়ে। আর কাজের সময়টাও সেই অবস্থাগুলোরই একটি।"
+          },
+          {
+            "en": "Others measure it by obedience rather than by the tongue alone. Al-Qurtubi reports Sa'id ibn Jubayr: remembrance is obedience to Allah, so whoever obeys Allah has remembered Him, and whoever does not obey Him is no rememberer, even if his tasbih is plentiful. Al-Qurtubi's own gloss holds both together: remember Allah by obedience and by the tongue, and by thanking Him for the success He gave you in performing the obligations.",
+            "bn": "কেউ কেউ জিকির মাপেন শুধু মুখের কথায় নয়, আনুগত্য দিয়ে। কুরতুবী সাঈদ ইবন জুবাইরের কথা আনেন: জিকির হলো আল্লাহর আনুগত্য। যে আল্লাহর আনুগত্য করল, সে তাঁকে স্মরণ করল। আর যে আনুগত্য করল না, সে জিকিরকারী নয়, তার তাসবীহ যত বেশিই হোক। কুরতুবীর নিজের ব্যাখ্যা দুটোকে একসঙ্গে ধরে: আনুগত্য দিয়ে আর মুখ দিয়ে আল্লাহকে স্মরণ করো, আর ফরযগুলো আদায়ের যে তাওফীক তিনি দিয়েছেন, তার শোকর আদায় করে।"
+          },
+          {
+            "en": "At-Tabari's reading centres on thanks: remember Allah with praise of Him and gratitude for the favour of being enabled to perform His obligations. That fits the hour. The believer has just prayed the Friday prayer, itself an enabling, and the first remembrance owed is thanks for it. The commentators stress different sides of the one command, posture, obedience, the tongue, praise and thanks, and the verse leaves room for all of them.",
+            "bn": "তাবারীর ব্যাখ্যার কেন্দ্রে শোকর: আল্লাহর প্রশংসা করে আর তাঁর ফরয আদায়ের তাওফীক পাওয়ার নিয়ামতের শোকর করে তাঁকে স্মরণ করো। সময়টার সঙ্গে কথাটা মিলে যায়। মুমিন এইমাত্র জুমুআর নামায আদায় করেছে, সেটাও তো তাওফীক। তাই প্রথম জিকির হলো সেই তাওফীকের শোকর। তাফসীরকারেরা একই আদেশের ভিন্ন ভিন্ন দিকে জোর দেন: শরীরের অবস্থা, আনুগত্য, মুখের কথা, প্রশংসা আর শোকর। আয়াতে সবগুলোরই জায়গা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Success at the End of It",
+          "bn": "শেষে সাফল্যের আশা"
+        },
+        "p": [
+          {
+            "en": "La'allakum tuflihun: that you may succeed. Al-Qurtubi reads la'alla as purpose, kay tuflihu, so that you succeed. At-Tabari spells out what the success is: that you attain what you seek from your Lord and reach eternity in His gardens. The Muyassar widens it to winning the good of both this world and the Hereafter. As-Sa'di ties it to the command just before it: much remembrance of Allah is the greatest of the causes of success.",
+            "bn": "লাআল্লাকুম তুফলিহুন: যাতে তোমরা সফল হও। কুরতুবী লাআল্লাকে উদ্দেশ্য অর্থে পড়েন, কাই তুফলিহু, যেন তোমরা সফল হও। সাফল্যটা কী, তাবারী তা খুলে বলেন: রবের কাছে তোমাদের চাওয়াগুলো পাওয়া আর তাঁর জান্নাতে চিরস্থায়ী জীবনে পৌঁছানো। মুয়াসসার একে আরও প্রশস্ত করে: দুনিয়া ও আখিরাত দুয়েরই কল্যাণ লাভ। সা'দী একে জুড়ে দেন ঠিক আগের আদেশের সঙ্গে: আল্লাহকে বেশি বেশি স্মরণ করাই সাফল্যের সবচেয়ে বড় উপায়।"
+          },
+          {
+            "en": "So the verse ends on a word that reaches past the market. Success is not tied here to the trade alone, nor to the prayer alone, but to a day in which remembrance runs through both. The next verse, 62:11, speaks of people who saw trade or amusement and left the Prophet ﷺ standing. The tafsir fetched for this verse does not tell that incident, so it is only pointed to here. Its closing line answers this verse: what is with Allah is better.",
+            "bn": "তাই আয়াত শেষ হয় এমন এক শব্দে, যা বাজার ছাড়িয়ে যায়। সাফল্য এখানে শুধু ব্যবসার সঙ্গে বাঁধা নয়, শুধু নামাযের সঙ্গেও নয়। বাঁধা এমন এক দিনের সঙ্গে, যার পুরোটা জুড়ে থাকে জিকির। পরের আয়াত ৬২:১১ এমন লোকদের কথা বলে, যারা ব্যবসা বা তামাশা দেখে নবী ﷺ-কে দাঁড়ানো অবস্থায় রেখে চলে গিয়েছিল। এ আয়াতের জন্য সংগ্রহ করা তাফসীরে সে ঘটনার বর্ণনা নেই, তাই এখানে শুধু দিকটা দেখিয়ে দেওয়া হলো। ওই আয়াতের শেষ কথাই এর জবাব: আল্লাহর কাছে যা আছে, তা-ই উত্তম।"
+          },
+          {
+            "en": "Read together, 62:9 and 62:10 give the Friday its shape: stop when called, gather, pray, then go out, seek and remember. A reader can ask what his own Friday afternoon looks like. Does the mosque door mark the place where remembrance ends, or the place where it starts to travel? 'Irak ibn Malik's short prayer on the threshold offers one answer: name what you obeyed, ask for what you need, and remember who the best of providers is.",
+            "bn": "৬২:৯ আর ৬২:১০ একসঙ্গে পড়লে জুমুআর একটা গড়ন দাঁড়ায়: ডাক এলে থামো, একত্র হও, নামায পড়ো, তারপর বের হও, খোঁজো আর স্মরণ করো। পাঠক নিজেকে জিজ্ঞেস করতে পারেন, তাঁর নিজের জুমুআর বিকেলটা কেমন। মসজিদের দরজা কি সেই জায়গা, যেখানে জিকির শেষ হয়ে যায়? নাকি সেখান থেকেই জিকির পথে নামে? দরজায় দাঁড়িয়ে ইরাক ইবন মালিকের ছোট্ট দোয়া একটা উত্তর দেয়: কোন আদেশ মেনেছেন তা বলুন, যা দরকার তা চান, আর মনে রাখুন শ্রেষ্ঠ রিযিকদাতা কে।"
+          }
+        ]
+      }
+    ]
   }
 });
