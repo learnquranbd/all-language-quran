@@ -56083,6 +56083,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Give in Allah's way now, while it still costs you, because everything you hold returns to Him whether you give it or not.",
     "lessonBn": "আল্লাহর পথে এখনই দিন, যখন দেওয়াটা এখনো আপনার কাছে কষ্টের; কারণ আপনার হাতের সবকিছু তাঁর কাছেই ফিরে যাবে, আপনি দিন বা না দিন।"
+  },
+  "57:28": {
+    "reflectionEn": "The call opens with a name already given: you who believe. Then it asks for more: be mindful of Allah, and believe in His Messenger. Faith here is not a badge pinned on once and forgotten; it is a road, and the verse tells those already on it to keep walking. Three gifts answer the two commands: a double share of His mercy, a light to walk by, and forgiveness. None of them is a wage the worker could have demanded. Each comes from His mercy. I often treat what I already believe as settled business. What would change if I heard this verse as spoken to me today, asking me to believe again, more fully, and to walk by the light I have been given?",
+    "reflectionBn": "ডাকটা শুরু হয় এমন এক নামে, যা আগেই দেওয়া হয়ে গেছে: হে ঈমানদারগণ। তারপর আরও কিছু চাওয়া হয়: আল্লাহকে ভয় করো, আর তাঁর রসূলের প্রতি ঈমান আনো। ঈমান এখানে একবার বুকে লাগিয়ে ভুলে যাওয়ার মতো কোনো তকমা নয়। এ এক পথ, আর যারা আগে থেকেই সে পথে আছে, আয়াত তাদের বলছে, হাঁটতে থাকো। দুটি আদেশের জবাবে তিনটি দান: তাঁর রহমতের দ্বিগুণ অংশ, পথ চলার আলো, আর মাগফিরাত। এর কোনোটিই এমন মজুরি নয়, যা শ্রমিক দাবি করে আদায় করতে পারত। প্রতিটিই আসে তাঁর রহমত থেকে। নিজের ঈমানকে আমি প্রায়ই মীমাংসিত বিষয় ধরে নিই। যদি এ আয়াতকে শুনি আজ আমাকেই বলা কথা হিসেবে, যা আমাকে নতুন করে, আরও পূর্ণভাবে ঈমান আনতে আর পাওয়া আলো নিয়ে হাঁটতে বলছে, তাহলে কী বদলাবে?",
+    "pointsEn": [
+      "Which part of my faith have I filed away as finished, when this verse asks those who already believe to believe again?",
+      "Where does mindfulness of Allah need to show in my week: in a duty I keep putting off, or in something I should leave alone?",
+      "What light have I been given, in the Qur'an and in the Prophet's ﷺ way, that I am not yet walking by?",
+      "When others seem to receive more than me, do I measure it against my own effort, or remember that the bounty is His to give?",
+      "Do I ask for forgiveness as someone who expects mercy, or as someone who thinks he has earned it?"
+    ],
+    "pointsBn": [
+      "ঈমানদারদেরই যখন আয়াত নতুন করে ঈমান আনতে বলছে, তখন আমার ঈমানের কোন অংশটা আমি শেষ হয়ে গেছে ভেবে তুলে রেখেছি?",
+      "এ সপ্তাহে আল্লাহর ভয় আমার কোথায় দেখা দেওয়া দরকার: যে দায়িত্ব বারবার পিছিয়ে দিচ্ছি সেখানে, নাকি যা ছেড়ে দেওয়া উচিত সেখানে?",
+      "কুরআনে আর নবী ﷺ-এর পথে যে আলো আমাকে দেওয়া হয়েছে, তার কোনটার আলোয় আমি এখনো পথ চলছি না?",
+      "অন্যরা আমার চেয়ে বেশি পাচ্ছে মনে হলে আমি কি নিজের খাটুনির সঙ্গে মেপে দেখি, নাকি মনে রাখি যে অনুগ্রহ দেওয়ার মালিক তিনিই?",
+      "আমি কি মাগফিরাত চাই রহমতের আশা নিয়ে, নাকি এমনভাবে, যেন এটা আমার পাওনা?"
+    ],
+    "lessonEn": "Do not treat your faith as finished: keep renewing your mindfulness and your following of the Messenger, and look for light and forgiveness as mercy, not as wages.",
+    "lessonBn": "ঈমানকে শেষ হয়ে যাওয়া বিষয় ভাববেন না। তাকওয়া আর রসূলের অনুসরণ বারবার নতুন করুন, আর আলো ও মাগফিরাতকে মজুরি নয়, রহমত হিসেবে চান।"
   }
 };
 

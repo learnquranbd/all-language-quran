@@ -2070,5 +2070,169 @@ Object.assign(TADABBUR_ARTICLES, {
         ]
       }
     ]
+  },
+  "57:28": {
+    "sections": [
+      {
+        "h": {
+          "en": "Believers Told to Believe",
+          "bn": "ঈমানদারকে ঈমানের ডাক"
+        },
+        "p": [
+          {
+            "en": "The verse comes straight after 57:27, which ends on the followers of 'Isa (AS): We gave the ones who believed among them their reward, but many of them are defiantly disobedient. Then the address turns: ya ayyuha lladhina amanu, O you who have believed, be mindful of Allah and believe in His Messenger. Two commands, then three promises: a double portion of His mercy, a light to walk by, and forgiveness.",
+            "bn": "আয়াতটি আসে ৫৭:২৭-এর ঠিক পরে। সে আয়াত শেষ হয়েছে ঈসা (আঃ)-এর অনুসারীদের কথায়: তাদের মধ্যে যারা ঈমান এনেছিল, তাদের প্রতিদান আমি দিয়েছি, কিন্তু তাদের অনেকেই পাপাচারী। এবার সম্বোধন ঘুরে যায়: ইয়া আইয়ুহাল্লাযীনা আমানূ, হে ঈমানদারগণ, আল্লাহকে ভয় করো আর তাঁর রসূলের প্রতি ঈমান আনো। দুটি আদেশ, তারপর তিনটি প্রতিশ্রুতি: তাঁর রহমতের দ্বিগুণ অংশ, পথ চলার আলো, আর মাগফিরাত।"
+          },
+          {
+            "en": "Notice the oddity of the command. People already called believers are told to believe. The commentators read this in different ways, and the difference decides who is being spoken to. Al-Muyassar keeps to the plain sense: obey Allah's commands, avoid what He forbids, and believe in His Messenger; the light, in its wording, is a light that guides you.",
+            "bn": "আদেশটির অদ্ভুত দিকটা লক্ষ করুন। যাদের আগেই ঈমানদার বলে ডাকা হয়েছে, তাদেরই বলা হচ্ছে ঈমান আনো। তাফসীরকারেরা এর ব্যাখ্যা দেন ভিন্ন ভিন্নভাবে, আর সেই ভিন্নতাই ঠিক করে দেয় এখানে কাকে ডাকা হচ্ছে। মুয়াসসার থাকে সরল অর্থে: আল্লাহর আদেশ মানো, তাঁর নিষেধ থেকে দূরে থাকো, আর তাঁর রসূলের প্রতি ঈমান আনো। তার ভাষায় আলোটি এমন, যা দিয়ে পথ পাওয়া যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Earlier Faith, Then the Final Messenger",
+          "bn": "আগের ঈমান, তারপর শেষ রসূল"
+        },
+        "p": [
+          {
+            "en": "At-Tabari opens with the first reading. You who believed in Allah and His messengers from the people of the two Books, the Torah and the Injil: fear Allah by obeying Him and avoiding disobedience, and believe in His Messenger Muhammad ﷺ. He supports it from Ibn 'Abbas and from ad-Dahhak, each saying: those who believed from among the People of the Book. Ibn Kathir adds that 'Utba ibn Abi Hakim and others agreed with Ibn 'Abbas, and that it is Ibn Jarir's choice.",
+            "bn": "তাবারী শুরু করেন প্রথম পাঠ দিয়ে। দুই কিতাব, তাওরাত ও ইঞ্জীলের অনুসারীদের মধ্যে যারা আল্লাহ ও তাঁর রসূলদের প্রতি ঈমান এনেছ, তাঁর আনুগত্য করে আর নাফরমানি ছেড়ে আল্লাহকে ভয় করো, আর তাঁর রসূল মুহাম্মাদ ﷺ-এর প্রতি ঈমান আনো। এর সমর্থনে তিনি আনেন ইবন আব্বাস (রাঃ) ও দাহহাকের কথা। দুজনেই বলেন: আহলে কিতাবের মধ্যে যারা ঈমান এনেছিল। ইবন কাসীর যোগ করেন, উতবা ইবন আবী হাকীম ও আরও কয়েকজন এ ব্যাখ্যায় ইবন আব্বাস (রাঃ)-এর সঙ্গে একমত, আর ইবন জারীর তাবারী এটাকেই গ্রহণ করেছেন।"
+          },
+          {
+            "en": "Al-Qurtubi and al-Baghawi read it the same way. Al-Qurtubi glosses the opening words as you who believed in Musa and 'Isa (AS), and the Messenger as Muhammad ﷺ. Al-Baghawi says plainly that the address is to the people of the two Books, the Jews and the Christians, and reads the command as: fear Allah concerning Muhammad ﷺ. On this reading the verse picks up where 57:27 left off, with those among the followers of 'Isa (AS) who believed, and shows them the next step.",
+            "bn": "কুরতুবী ও বাগাভীও একইভাবে পড়েন। কুরতুবী শুরুর শব্দগুলোর ব্যাখ্যা দেন এভাবে: তোমরা যারা মূসা ও ঈসা (আঃ)-এর প্রতি ঈমান এনেছ। আর রসূল মানে মুহাম্মাদ ﷺ। বাগাভী সোজাসুজি বলেন, সম্বোধন দুই কিতাবের অনুসারীদের প্রতি, ইহুদি ও খ্রিস্টানদের প্রতি। আদেশটিকে তিনি পড়েন এভাবে: মুহাম্মাদ ﷺ-এর ব্যাপারে আল্লাহকে ভয় করো। এ পাঠে আয়াতটি ঠিক সেখান থেকে শুরু করে, যেখানে ৫৭:২৭ থেমেছিল। ঈসা (আঃ)-এর অনুসারীদের মধ্যে যারা ঈমান এনেছিল, তাদের সামনে আয়াত দেখিয়ে দেয় পরের ধাপ।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an notices the oddity and explains it. As a rule, it says, the Qur'an uses this vocative for Muslims and calls Jews and Christians ahl al-kitab, the People of the Book. Here it departs from the rule on purpose: belief in 'Isa (AS), rightly understood, requires belief in the Last Prophet ﷺ, and those who take that step deserve the name.",
+            "bn": "মাআরিফুল কুরআন এই অদ্ভুত দিকটি লক্ষ করে তার ব্যাখ্যাও দেয়। তার কথা, সাধারণ নিয়মে কুরআন এই সম্বোধন ব্যবহার করে মুসলিমদের জন্য, আর ইহুদি ও খ্রিস্টানদের ডাকে আহলুল কিতাব নামে। এখানে কুরআন জেনেশুনেই নিয়মটি ভেঙেছে। ঈসা (আঃ)-এর প্রতি ঈমানের সঠিক দাবিই হলো শেষ নবী ﷺ-এর প্রতি ঈমান আনা, আর যারা সে পদক্ষেপ নেয়, তারাই এ নামের যোগ্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Boast, and Another Reading",
+          "bn": "এক অহংকার, আরেক পাঠ"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir records a second reading from Sa'id ibn Jubayr. When the People of the Book boasted that they would be given their reward twice, Allah sent down this verse concerning this community: O you who have believed, fear Allah and believe in His Messenger, He will give you a double portion of His mercy. In Ibn Kathir's wording of it, kiflayn means two-fold, and Allah gave them more besides: a light, meaning guidance that lets one see out of blindness and ignorance, and forgiveness.",
+            "bn": "ইবন কাসীর দ্বিতীয় একটি পাঠ উল্লেখ করেন সাঈদ ইবন জুবায়রের সূত্রে। আহলে কিতাব যখন গর্ব করল যে তাদের প্রতিদান দুবার দেওয়া হবে, তখন আল্লাহ এ উম্মতের ব্যাপারে এ আয়াত নাযিল করলেন: হে ঈমানদারগণ, আল্লাহকে ভয় করো আর তাঁর রসূলের প্রতি ঈমান আনো, তিনি তোমাদের তাঁর রহমতের দ্বিগুণ অংশ দেবেন। ইবন কাসীরের ভাষ্যে কিফলাইন মানে দ্বিগুণ। আর আল্লাহ তাদের বাড়তি দিলেন আলো, অর্থাৎ এমন হিদায়াত যা দিয়ে অন্ধত্ব ও অজ্ঞতা থেকে বেরিয়ে দেখা যায়, আর দিলেন মাগফিরাত।"
+          },
+          {
+            "en": "Al-Qurtubi and al-Baghawi give a boast after 28:54 as the occasion, with the words it is said. In al-Qurtubi it is the believers of the Book who boast; in al-Baghawi's telling, those of the People of the Book who had not believed heard 28:54 and said to the Muslims: whoever of us believes in your Book has his reward twice, and whoever does not has a reward like yours, so what is your advantage over us? At-Tabari carries a longer report of it from Sa'id through his own chain only; it is mentioned here, not retold.",
+            "bn": "কুরতুবী ও বাগাভী 'বলা হয়' শব্দে উপলক্ষ হিসেবে আনেন ২৮:৫৪-এর পরের এক অহংকার। কুরতুবীর বর্ণনায় গর্ব করেছিল আহলে কিতাবের ঈমানদাররা। আর বাগাভীর বর্ণনায় আহলে কিতাবের মধ্যে যারা ঈমান আনেনি, তারা ২৮:৫৪ শুনে মুসলিমদের বলল: আমাদের মধ্যে যে তোমাদের কিতাবে ঈমান আনে, সে প্রতিদান পায় দুবার। আর যে আনে না, সে পায় তোমাদের সমান প্রতিদান। তাহলে আমাদের উপর তোমাদের শ্রেষ্ঠত্ব কোথায়? তাবারী সাঈদ থেকে এর আরও দীর্ঘ একটি বর্ণনা আনেন, শুধু নিজের সনদে। তাই এখানে সেটির কেবল উল্লেখ, পুনর্বর্ণনা নয়।"
+          },
+          {
+            "en": "As-Sa'di holds both open. The address may be to the People of the Book who believed in Musa and 'Isa (AS), telling them to act on what their faith requires. Or the command may be general, taking in the People of the Book and others, and this, he says, is the apparent sense. The sources name each side; this article settles none of them.",
+            "bn": "সা'দী দুটো সম্ভাবনাই খোলা রাখেন। হতে পারে সম্বোধন সেই আহলে কিতাবের প্রতি, যারা মূসা ও ঈসা (আঃ)-এর প্রতি ঈমান এনেছিল। তাদের বলা হচ্ছে, নিজেদের ঈমানের দাবি অনুযায়ী আমল করো। আবার হতে পারে আদেশটি সবার জন্য, আহলে কিতাব ও অন্যরা সবাই এর ভেতরে। তাঁর মতে এটাই বাহ্যিক অর্থ। সূত্রগুলো প্রতিটি পক্ষের নাম দেয়। এ প্রবন্ধ কোনোটির পক্ষে রায় দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Rider's Wrapped Cloth",
+          "bn": "সওয়ারির পেছনের কাপড়"
+        },
+        "p": [
+          {
+            "en": "Kiflayn is the dual of kifl. At-Tabari gives its meaning as a share, then its root: the thing a rider wraps around himself that holds him and keeps him from falling. So, he says, this share protects you from punishment as the kifl protects the rider from a fall. Al-Qurtubi defines kifl as a share and gives the same root from Ibn Jurayj.",
+            "bn": "কিফলাইন শব্দটি কিফলের দ্বিবচন। তাবারী এর অর্থ বলেন অংশ, তারপর বলেন মূল: সওয়ারি নিজের গায়ে যা জড়িয়ে নেয়, যা তাকে ধরে রাখে আর পড়ে যাওয়া থেকে বাঁচায়। তাই তাঁর কথায়, সওয়ারিকে যেমন কিফল পড়ে যাওয়া থেকে রক্ষা করে, তেমনি এই অংশ তোমাদের আযাব থেকে রক্ষা করবে। কুরতুবী কিফলের অর্থ বলেন অংশ, আর মূলের একই ব্যাখ্যা আনেন ইবন জুরাইজ থেকে।"
+          },
+          {
+            "en": "Al-Qurtubi then cites al-Azhari: the cloth that a man riding behind on a camel wraps around the hump so as not to fall. From this al-Qurtubi draws the reading: He will give you two shares that guard you from the ruin of sins, as the kifl guards the rider. The reward is not only a payment at the end; it is something that holds the rider in his seat along the way.",
+            "bn": "এরপর কুরতুবী আযহারীর ব্যাখ্যা আনেন: উটের পিঠে পেছনে বসা আরোহী পড়ে না যাওয়ার জন্য কুঁজের উপর যে কাপড় জড়িয়ে নেয়। এখান থেকে কুরতুবী অর্থটি টানেন: তিনি তোমাদের এমন দুটি অংশ দেবেন, যা তোমাদের গুনাহের ধ্বংস থেকে রক্ষা করবে, যেভাবে কিফল আরোহীকে রক্ষা করে। প্রতিদান শুধু শেষে দেওয়া পাওনা নয়। পথ চলার সময়ও এটি আরোহীকে তার জায়গায় ধরে রাখে।"
+          },
+          {
+            "en": "Others give the plain sense. Ibn 'Abbas, in at-Tabari's chains, says two rewards, and in one chain two-fold; Mujahid also says two-fold. Abu Musa al-Ash'ari, in a saying at-Tabari carries by his own chain, says kiflayn means two-fold of reward in the language of Abyssinia; al-Qurtubi relays the same. Ibn Zayd, in at-Tabari and al-Qurtubi, takes the two as the reward of this world and the reward of the next.",
+            "bn": "অন্যরা দেন সরল অর্থ। তাবারীর সনদে ইবন আব্বাস (রাঃ) বলেন দুটি প্রতিদান, আর এক সনদে বলেন দ্বিগুণ। মুজাহিদও বলেন দ্বিগুণ। আবু মূসা আশআরী (রাঃ)-এর একটি উক্তি তাবারী নিজের সনদে আনেন: হাবশার ভাষায় কিফলাইন মানে প্রতিদানের দ্বিগুণ। কুরতুবীও একই কথা উল্লেখ করেন। তাবারী ও কুরতুবী দুজনেই ইবন যায়দের কথা আনেন: দুটি অংশ মানে দুনিয়ার প্রতিদান আর আখিরাতের প্রতিদান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Shares for What",
+          "bn": "দুটি অংশ কীসের বিনিময়ে"
+        },
+        "p": [
+          {
+            "en": "On the first reading, the two shares match two acts of faith. At-Tabari: one for belief in 'Isa (AS) and the prophets before, then one for belief in Muhammad ﷺ when he was sent. Ma'arif al-Qur'an explains why this is a gift: on its account, deeds done under an earlier law would otherwise be lost, and the verse shows that on accepting Islam they are restored, so the reward is doubled.",
+            "bn": "প্রথম পাঠে দুটি অংশ দুটি ঈমানের সঙ্গে মেলে। তাবারীর ভাষায়: একটি অংশ ঈসা (আঃ) ও আগের নবীদের প্রতি ঈমানের জন্য, আরেকটি মুহাম্মাদ ﷺ নবী হয়ে আসার পর তাঁর প্রতি ঈমানের জন্য। মাআরিফুল কুরআন ব্যাখ্যা করে কেন এটা দান। তার বক্তব্য, আগের শরীয়তের অধীনে করা আমল নইলে নষ্ট হয়ে যেত। আয়াতটি দেখায়, ইসলাম গ্রহণ করলে সেগুলো ফিরে আসে, তাই প্রতিদান হয় দ্বিগুণ।"
+          },
+          {
+            "en": "As-Sa'di, reading the command as general, offers three ways to count. A reward for faith and a reward for mindfulness; or a reward for doing what is commanded and a reward for leaving what is forbidden; or the dual meaning giving again and again, one time after another. Before listing them he adds a line that sets the measure aside: two portions whose description and size no one knows but Allah.",
+            "bn": "সা'দী আদেশটিকে সবার জন্য ধরে নিয়ে হিসাবের তিনটি পথ দেখান। একটি প্রতিদান ঈমানের জন্য, আরেকটি তাকওয়ার জন্য। অথবা একটি আদেশ পালনের জন্য, আরেকটি নিষেধ থেকে বিরত থাকার জন্য। অথবা দ্বিবচন দিয়ে বোঝানো হয়েছে বারবার দেওয়া, একবারের পর আরেকবার। তালিকার আগে তিনি এমন একটি কথা জুড়ে দেন, যা মাপজোখের প্রশ্নটাই সরিয়ে রাখে: এ দুটি অংশের বিবরণ আর পরিমাণ আল্লাহ ছাড়া কেউ জানে না।"
+          },
+          {
+            "en": "Al-Qurtubi records that some scholars argued from this verse that a good deed earns only one like it unless it gathers several kinds of good, and he rejects this as a corrupt reading against 6:160. At-Tabari also relays a saying of ash-Sha'bi on people's stations on the Day, and a report about 'Umar asking a rabbi the size of a kifl. Neither is from the Prophet ﷺ, and nothing here is built on them.",
+            "bn": "কুরতুবী জানান, কিছু আলেম এ আয়াত থেকে যুক্তি দিয়েছিলেন যে একটি নেক আমলের প্রতিদান একটিই, যদি না তাতে কয়েক ধরনের নেকি একত্র হয়। কুরতুবী একে ৬:১৬০-এর বিপরীত এক ভ্রান্ত ব্যাখ্যা বলে প্রত্যাখ্যান করেন। তাবারী আরও আনেন কিয়ামতের দিন মানুষের অবস্থান নিয়ে শা'বীর একটি উক্তি, আর কিফলের পরিমাণ জানতে উমর (রাঃ)-এর এক ইহুদি আলেমকে প্রশ্ন করার একটি বর্ণনা। কোনোটিই নবী ﷺ-এর কথা নয়, আর এখানে এগুলোর উপর কিছু দাঁড় করানো হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hired After the Afternoon Prayer",
+          "bn": "আসরের পরে কাজে নেওয়া"
+        },
+        "p": [
+          {
+            "en": "At-Tabari says that a sound report from the Prophet ﷺ agrees with his reading, and gives Abu Musa's hadith of the three who receive their reward twice, the first being, in his wording, a man who believed in the first Book and the last. That hadith is quoted in full in the article on 28:54. Both he and Ibn Kathir also bring Ibn 'Umar's parable of the hired workers. Ibn Kathir says al-Bukhari alone recorded it, through Nafi'.",
+            "bn": "তাবারী বলেন, তাঁর ব্যাখ্যার পক্ষে নবী ﷺ থেকে একটি সহীহ বর্ণনা আছে। তিনি আনেন আবু মূসা (রাঃ)-এর হাদীস, যেখানে তিনজনের প্রতিদান দুবার দেওয়ার কথা আছে, আর তাঁর ভাষ্যে তাদের প্রথমজন সেই ব্যক্তি, যে প্রথম কিতাব ও শেষ কিতাব দুটোতেই ঈমান এনেছে। হাদীসটি ২৮:৫৪ আয়াতের প্রবন্ধে পুরোটা উদ্ধৃত হয়েছে। তাবারী ও ইবন কাসীর দুজনেই ইবন উমর (রাঃ)-এর মজুর নিয়োগের দৃষ্টান্তটিও আনেন। ইবন কাসীর বলেন, নাফি'র সূত্রে এটি শুধু বুখারীই বর্ণনা করেছেন।"
+          },
+          {
+            "en": "In al-Bukhari's wording (Sahih al-Bukhari 2268), Ibn 'Umar narrates: The Prophet (ﷺ) said, \"Your example and the example of the people of the two Scriptures (i.e. Jews and Christians) is like the example of a man who employed some laborers and asked them, 'Who will work for me from morning till midday for one Qirat?' The Jews accepted and carried out the work. He then asked, Who will work for me from midday up to the `Asr prayer for one Qirat?' The Christians accepted and fulfilled the work.",
+            "bn": "বুখারীর ভাষ্যে (সহীহ বুখারী ২২৬৮) ইবন উমর (রাঃ) বর্ণনা করেন, নবী ﷺ বলেছেন: তোমাদের আর দুই কিতাবের অনুসারীদের দৃষ্টান্ত সেই লোকের মতো, যে কয়েকজন মজুর ভাড়া করল। সে বলল, কে আমার জন্য সকাল থেকে দুপুর পর্যন্ত একটি কীরাতের বিনিময়ে কাজ করবে? ইহুদিরা কাজটি করল। তারপর বলল, কে আমার জন্য দুপুর থেকে আসরের নামায পর্যন্ত এক কীরাতের বিনিময়ে কাজ করবে? খ্রিস্টানরা কাজটি করল।"
+          },
+          {
+            "en": "He then said, 'Who will work for me from the `Asr till sunset for two Qirats?' You, Muslims have accepted the offer. The Jews and the Christians got angry and said, 'Why should we work more and get lesser wages?' (Allah) said, 'Have I withheld part of your right?' They replied in the negative. He said, 'It is My Blessing, I bestow upon whomever I wish.' Ibn Kathir says this supports the reading that the double portion is for this community.",
+            "bn": "তারপর বলল, কে আমার জন্য আসর থেকে সূর্যাস্ত পর্যন্ত দুই কীরাতের বিনিময়ে কাজ করবে? তোমরাই সেই লোক। ইহুদি ও খ্রিস্টানরা রেগে গেল, বলল: আমাদের কী হলো, কাজ বেশি করলাম অথচ পারিশ্রমিক কম? তিনি বললেন, আমি কি তোমাদের প্রাপ্য থেকে কিছু কমিয়েছি? তারা বলল, না। তিনি বললেন, এটা আমার অনুগ্রহ, যাকে ইচ্ছা তাকে দিই। (আমাদের অনুবাদ) ইবন কাসীর বলেন, এ হাদীস সেই পাঠকে সমর্থন করে, যার মতে দ্বিগুণ অংশ এ উম্মতের জন্য।"
+          },
+          {
+            "en": "Ibn Kathir also gives Abu Musa's version of the parable from al-Bukhari (Sahih al-Bukhari 558), in which the earlier workers give up their wage and the last group receives the pay of both. At-Tabari adds, by his own chain, a report from Abu Umama on the Farewell sermon about the reward of those of the two Books who accept Islam; he gives it no grading, and it is only mentioned here. The parable does not name this verse; the commentators place it here.",
+            "bn": "ইবন কাসীর বুখারী থেকে (সহীহ বুখারী ৫৫৮) এ দৃষ্টান্তের আবু মূসা (রাঃ)-বর্ণিত রূপটিও আনেন, যেখানে আগের মজুররা পারিশ্রমিক ছেড়ে চলে যায়, আর শেষ দলটি দুই দলেরই মজুরি পায়। তাবারী নিজের সনদে আবু উমামা (রাঃ)-এর একটি বর্ণনা যোগ করেন। এটি বিদায় হজ্জের খুতবা থেকে, দুই কিতাবের অনুসারীদের মধ্যে যারা ইসলাম গ্রহণ করে তাদের প্রতিদান নিয়ে। তিনি এর কোনো মান উল্লেখ করেননি, তাই এখানে কেবল উল্লেখ করা হলো। দৃষ্টান্তটিতে এ আয়াতের নাম নেই। তাফসীরকারেরাই একে আয়াতের পাশে রেখেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Light Carried on Foot",
+          "bn": "যে আলো নিয়ে হাঁটা যায়"
+        },
+        "p": [
+          {
+            "en": "Wa-yaj'al lakum nuran tamshuna bihi: and He will make for you a light by which you walk. At-Tabari says the interpreters differed over what the light is. Some said the Qur'an: Ibn 'Abbas, in one chain, says al-Furqan and their following of the Prophet ﷺ, and in another simply the Qur'an. Others said guidance: Mujahid says, by which you walk means guidance.",
+            "bn": "ওয়া ইয়াজ'আল লাকুম নূরান তামশূনা বিহী: আর তিনি তোমাদের জন্য এমন আলো দেবেন, যা নিয়ে তোমরা পথ চলবে। তাবারী বলেন, এ আলো কী, তা নিয়ে তাফসীরকারদের মতভেদ আছে। কেউ বলেছেন কুরআন। ইবন আব্বাস (রাঃ) একটি সনদে বলেন, ফুরকান আর নবী ﷺ-এর অনুসরণ। আরেক সনদে বলেন শুধু কুরআন। অন্যরা বলেছেন হিদায়াত। মুজাহিদের কথা, যা নিয়ে তোমরা চলবে মানে হিদায়াত।"
+          },
+          {
+            "en": "At-Tabari's own preference joins the two. Allah promised these people a light to walk by, and the Qur'an together with following the Messenger ﷺ is light and guidance for whoever believes in both, because whoever believes in that has been guided. As-Sa'di reads it close to this: He gives you knowledge, guidance and a light by which you walk in the darknesses of ignorance. Al-Baghawi glosses Mujahid's guidance as a clear road in the religion that you are guided by.",
+            "bn": "তাবারীর নিজের পছন্দ দুটোকে মিলিয়ে দেয়। আল্লাহ এদের প্রতিশ্রুতি দিয়েছেন পথ চলার আলোর। আর কুরআন ও রসূল ﷺ-এর অনুসরণ, দুটো মিলে যে এ দুটিতে ঈমান আনে তার জন্য আলো ও হিদায়াত, কারণ যে এতে ঈমান আনল, সে পথ পেয়ে গেল। সা'দীর পাঠও কাছাকাছি: তিনি তোমাদের দেবেন জ্ঞান, হিদায়াত আর এমন আলো, যা নিয়ে তোমরা অজ্ঞতার অন্ধকারে পথ চলবে। বাগাভী মুজাহিদের হিদায়াতের ব্যাখ্যা দেন এভাবে: দ্বীনের এমন স্পষ্ট পথ, যা ধরে তোমরা সঠিক দিশা পাবে।"
+          },
+          {
+            "en": "A third reading places the light on the Day itself. Al-Baghawi gives it from Ibn 'Abbas and Muqatil: the light is on the Sirat, and he cites 66:8, their light running before them. Al-Qurtubi gives it with the words it is said: a brightness by which you walk on the Sirat in the next life. Then the third promise: wa-yaghfir lakum. At-Tabari explains it as: He passes over your sins and covers them for you.",
+            "bn": "তৃতীয় এক পাঠ আলোটিকে রাখে কিয়ামতের দিনে। বাগাভী এটি আনেন ইবন আব্বাস (রাঃ) ও মুকাতিল থেকে: আলোটি সিরাতের উপর। তিনি উদ্ধৃত করেন ৬৬:৮, যেখানে তাদের আলো তাদের সামনে ছুটে চলে। কুরতুবী 'বলা হয়' শব্দে এটি আনেন: এমন দীপ্তি, যা নিয়ে তোমরা আখিরাতে সিরাতের উপর দিয়ে চলবে। তারপর তৃতীয় প্রতিশ্রুতি: ওয়া ইয়াগফির লাকুম। তাবারী এর ব্যাখ্যা দেন: তিনি তোমাদের গুনাহ মাফ করে দেবেন আর সেগুলো ঢেকে রাখবেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bounty Held in His Hand",
+          "bn": "অনুগ্রহ তাঁরই হাতে"
+        },
+        "p": [
+          {
+            "en": "The next verse, 57:29, gives the purpose: so that the People of the Book may know they have no power over any of Allah's bounty, and that the bounty is in His hand, given to whom He wills. That is where the double portion is answered, and it is left for its own place. Ibn Kathir compares the present verse with 8:29, where mindfulness of Allah brings a criterion, the wiping out of misdeeds and forgiveness.",
+            "bn": "পরের আয়াত ৫৭:২৯ উদ্দেশ্যটি জানায়: যাতে আহলে কিতাব জানে, আল্লাহর অনুগ্রহের কোনো কিছুর উপরই তাদের ক্ষমতা নেই, আর অনুগ্রহ তাঁরই হাতে, যাকে ইচ্ছা তাকে দেন। দ্বিগুণ অংশের জবাব সেখানেই, আর সে আলোচনা তার নিজের জায়গার জন্য রইল। ইবন কাসীর এ আয়াতকে তুলনা করেন ৮:২৯-এর সঙ্গে, যেখানে আল্লাহকে ভয় করলে পাওয়া যায় সত্য-মিথ্যা পার্থক্যের মানদণ্ড, মন্দ কাজের কাফফারা আর মাগফিরাত।"
+          },
+          {
+            "en": "This needs saying plainly. The verse and the parable name the People of the Book, and the commentators report a boast made by some of them. The verse describes what it describes, in its time, and licenses nothing against any living person or community, Jewish, Christian or other. Its subject is Allah's bounty and those who answer His call, and the parable's last word is not a charge against anyone but a statement about the Giver.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াত ও দৃষ্টান্তে আহলে কিতাবের নাম আছে, আর তাফসীরকারেরা তাদের কিছু লোকের একটি অহংকারের কথা জানান। আয়াতটি তার সময়ে যা ঘটেছে, শুধু সেটুকুরই বর্ণনা দেয়। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে, ইহুদি, খ্রিস্টান বা অন্য কারও বিরুদ্ধে, এটি কোনো কিছুর অনুমতি দেয় না। এর বিষয় আল্লাহর অনুগ্রহ আর যারা তাঁর ডাকে সাড়া দেয় তারা। আর দৃষ্টান্তের শেষ কথাটি কারও বিরুদ্ধে অভিযোগ নয়, দাতার পরিচয়।"
+          },
+          {
+            "en": "Whichever side one takes on the address, the shape of the verse holds. Those who already believe are asked to keep their mindfulness and to believe in the Messenger as a living act, not a past one. The return is not counted like a wage: a share that holds one steady, a light for the road, and sins covered over. The verse closes on the two names that make the promise credible: Forgiving, Merciful.",
+            "bn": "সম্বোধন নিয়ে যে পক্ষই নেওয়া হোক, আয়াতের গড়ন একই থাকে। যারা আগে থেকেই ঈমান এনেছে, তাদের বলা হচ্ছে তাকওয়া ধরে রাখতে, আর রসূলের প্রতি ঈমানকে অতীতের ঘটনা নয়, জীবন্ত কাজ হিসেবে রাখতে। এর প্রতিদান মজুরির মতো গোনা হয় না। এমন অংশ যা মানুষকে স্থির রাখে, পথের জন্য আলো, আর ঢেকে দেওয়া গুনাহ। আয়াত শেষ হয় সেই দুটি নামে, যা প্রতিশ্রুতিটিকে বিশ্বাসযোগ্য করে: গাফূর, রাহীম।"
+          }
+        ]
+      }
+    ]
   }
 });
