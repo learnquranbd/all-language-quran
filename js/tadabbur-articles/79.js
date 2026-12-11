@@ -159,6 +159,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "79:3": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Third Oath, a New Verb",
+          "bn": "তৃতীয় শপথ, নতুন ক্রিয়া"
+        },
+        "p": [
+          {
+            "en": "Wa-s-sabihati sabha: and by those that swim, swimming. Like the two oaths before it, the verse is two Arabic words: a plural participle, as-sabihat, followed by a verbal noun from the same root, sabha. At-Tabari restates it in plain words, using a feminine plural: and by those that swim a swimming. Then he states the problem this article follows: the people of interpretation differed over which swimmers Allah, exalted be His praise, swore by.",
+            "bn": "ওয়াস-সাবিহাতি সাবহা: শপথ তাদের, যারা সাঁতার কাটে, সাঁতরে চলে। আগের দুটি শপথের মতো এ আয়াতও আরবিতে দুই শব্দের। প্রথমটি বহুবচনের কর্তাবাচক শব্দ, আস-সাবিহাত। তার পরে আসে একই ধাতু থেকে আসা ক্রিয়াবাচক বিশেষ্য, সাবহা। তাবারী আয়াতটি সহজ কথায় আবার বলেন, স্ত্রীলিঙ্গ বহুবচন ব্যবহার করে: আর শপথ তাদের, যারা সাঁতার কাটে। এরপর তিনি সেই প্রশ্নটি তোলেন, যা এ প্রবন্ধের বিষয়: আল্লাহ কোন সাঁতারুদের শপথ করেছেন, তা নিয়ে তাফসীরকারদের মধ্যে মতভেদ হয়েছে।"
+          },
+          {
+            "en": "The series itself, five oaths running from 79:1 to 79:5, and the readings of its first word are set out in the article on 79:1 and are not repeated here. What this verse adds is a verb of movement. Pulling out and loosening describe something done to a thing; sabh describes how a thing travels. So the commentators ask two questions of it: who or what is swimming, and what the word is meant to stress, speed or gentleness.",
+            "bn": "৭৯:১ থেকে ৭৯:৫ পর্যন্ত পাঁচটি শপথের এই ধারা, আর তার প্রথম শব্দের নানা ব্যাখ্যা ৭৯:১-এর প্রবন্ধে আলোচিত হয়েছে, এখানে তার পুনরাবৃত্তি নেই। এ আয়াত নতুন যা আনে, তা চলার একটি ক্রিয়া। টেনে বের করা আর খুলে নেওয়া, দুটোই কোনো কিছুর উপর করা কাজের কথা। সাবহ বলে, কোনো কিছু কীভাবে চলে। তাই তাফসীরকারেরা শব্দটির কাছে দুটি প্রশ্ন রাখেন: সাঁতার কাটছে কে বা কী, আর শব্দটি কিসের উপর জোর দিচ্ছে, গতির উপর, নাকি কোমলতার উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Fast Horse Called a Swimmer",
+          "bn": "দ্রুত ঘোড়ার নাম সাঁতারু"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an starts from the dictionary. The word sabh, it says, literally means to swim or to float, and here it signifies to glide along swiftly, as in the sea where there is no mountain barrier. It adds the picture of a swimmer who swims fast and goes far, or a boatman who moves straight towards his final destination. The stress falls on speed that meets nothing in its way.",
+            "bn": "মাআরিফুল কুরআন শুরু করে শব্দের আভিধানিক অর্থ থেকে। তার ভাষায়, সাবহ শব্দের আসল অর্থ সাঁতার কাটা বা ভেসে থাকা। এখানে এর মানে দ্রুত বয়ে চলা, যেমন সাগরে চলা যায়, যেখানে পথে কোনো পাহাড়ের বাধা নেই। সঙ্গে সে আরও দুটি ছবি দেয়: এমন সাঁতারু, যে জোরে সাঁতরায় আর অনেক দূর যায়, কিংবা এমন মাঝি, যে সোজা নিজের শেষ গন্তব্যের দিকে নৌকা চালায়। জোরটা তাই এমন গতির উপর, যার সামনে কোনো বাধা নেই।"
+          },
+          {
+            "en": "Mujahid and Abu Salih, as al-Qurtubi and al-Baghawi report them, give the same stress an Arabic image. As-sabihat are the angels who come down from the sky in haste to carry out Allah's command, as a fine, fleet horse is called sabih, a swimmer, when it runs fast. The likeness is taken from ordinary speech, in which a horse running fast was said to swim.",
+            "bn": "কুরতুবী ও বাগাভীর বর্ণনায় মুজাহিদ আর আবু সালিহ একই জোরকে একটি আরবি উপমায় ধরেন। আস-সাবিহাত হলেন সেই ফেরেশতারা, যাঁরা আল্লাহর হুকুম পালন করতে তাড়াতাড়ি আকাশ থেকে নেমে আসেন। ঠিক যেমন ভালো জাতের দ্রুতগামী ঘোড়া জোরে ছুটলে তাকে বলা হয় সাবিহ, অর্থাৎ সাঁতারু। উপমাটা এসেছে রোজকার ভাষা থেকে। সেখানে জোরে ছোটা ঘোড়াকে বলা হতো, সে সাঁতার কাটছে।"
+          },
+          {
+            "en": "At-Tabari reaches the same image by reasoning rather than report. After giving Mujahid's line through Ibn Humayd, in which as-sabihat are the angels, he writes: if what we have mentioned from Ibn Humayd is sound, then Mujahid held that the angels' coming down from the sky is a swimming, as it is said of a fine horse that it is a swimmer when it passes at speed. Report and reasoning, two routes, arrive at the same picture.",
+            "bn": "তাবারী একই ছবিতে পৌঁছান বর্ণনা দিয়ে নয়, যুক্তি দিয়ে। ইবন হুমাইদের সূত্রে মুজাহিদের যে উক্তিতে আস-সাবিহাত মানে ফেরেশতা, সেটি উল্লেখ করার পর তিনি লেখেন: ইবন হুমাইদ থেকে আমরা যা বলেছি তা যদি ঠিক হয়, তবে মুজাহিদের মত ছিল, আকাশ থেকে ফেরেশতাদের নেমে আসাটাই সাঁতার। যেমন ভালো ঘোড়া দ্রুত পার হয়ে গেলে বলা হয়, সে তো সাঁতারু। বর্ণনা আর যুক্তি, দুটি পথ, পৌঁছায় একই ছবিতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Down at a Command, Up Again",
+          "bn": "হুকুমে নামা, আবার ওঠা"
+        },
+        "p": [
+          {
+            "en": "The reading most of the sources put first is the angels. Ibn Kathir opens with Ibn Mas'ud: they are the angels, and he adds that the like is reported from Ali, Mujahid, Sa'id ibn Jubayr and Abu Salih. Ma'arif al-Qur'an calls the verse the third quality of the angels. Al-Muyassar, which reads all five oaths of the passage as angels, makes these the angels who swim, and it says how they swim.",
+            "bn": "বেশির ভাগ উৎস প্রথমে যে ব্যাখ্যা আনে, তা হলো ফেরেশতা। ইবন কাসীর শুরু করেন ইবন মাসঊদ (রাঃ)-এর কথা দিয়ে: তাঁরা ফেরেশতা। তিনি যোগ করেন, আলী (রাঃ), মুজাহিদ, সাঈদ ইবন জুবাইর ও আবু সালিহ থেকেও এমনই বর্ণিত আছে। মাআরিফুল কুরআন আয়াতটিকে বলে ফেরেশতাদের তৃতীয় গুণ। মুয়াসসার এ অংশের পাঁচটি শপথকেই ফেরেশতাদের বলে পড়ে। তার মতে এরা সাঁতার কাটা ফেরেশতা, আর কীভাবে সাঁতার কাটেন, তাও সে বলে দেয়।"
+          },
+          {
+            "en": "Here the swimming runs in two directions. Al-Qurtubi reports a second saying of Mujahid: the angels swim in their coming down and their going up. Al-Muyassar has the same: angels who swim in their descent from the sky and their ascent to it. As-Sa'di glosses as-sabihat in a single line as those that go to and fro in the air, rising and descending. On this reading the swimming is the passage between heaven and earth itself.",
+            "bn": "এখানে সাঁতার চলে দুই দিকে। কুরতুবী মুজাহিদের আরেকটি উক্তি আনেন: ফেরেশতারা সাঁতার কাটেন নামার সময়ও, ওঠার সময়ও। মুয়াসসারেও একই কথা: যে ফেরেশতারা আকাশ থেকে নামতে আর আকাশে উঠতে সাঁতার কাটেন। সাদী এক লাইনে আস-সাবিহাতের অর্থ দেন: যারা বাতাসে আসা-যাওয়া করে, কখনো ওঠে, কখনো নামে। এ ব্যাখ্যায় আসমান আর জমিনের মাঝের যাতায়াতটাই সাঁতার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Swimmer Careful With Its Load",
+          "bn": "বোঝা নিয়ে সাবধানী সাঁতারু"
+        },
+        "p": [
+          {
+            "en": "A third line of the angels reading turns the swimming towards souls, and with it the stress moves from speed to gentleness. Al-Qurtubi reports al-Kalbi: they are the angels who take the believers' souls, like one who swims in water, sometimes plunging and sometimes rising. They draw the souls out gently and with ease, and then leave them until they are at rest.",
+            "bn": "ফেরেশতা-ব্যাখ্যার তৃতীয় একটি ধারা সাঁতারকে রূহের দিকে ঘুরিয়ে দেয়, আর তাতে জোর সরে যায় গতি থেকে কোমলতায়। কুরতুবী কালবীর কথা আনেন: এরা সেই ফেরেশতা, যাঁরা মুমিনদের রূহ কবজ করেন। ঠিক যেমন কেউ পানিতে সাঁতার কাটে, কখনো ডুব দেয়, কখনো ভেসে ওঠে। তাঁরা রূহগুলো আলতো করে, সহজে বের করে আনেন, তারপর ছেড়ে দেন, যতক্ষণ না সেগুলো শান্ত হয়।"
+          },
+          {
+            "en": "Al-Baghawi puts the same reading first, without naming anyone for it: the angels who take the believers' souls, drawing them out gently and then leaving them to rest, like one who swims with something in the water and is gentle with it. Al-Qurtubi also reports from Ali: they are the angels who swim with the believers' souls. Ma'arif al-Qur'an speaks of the angels of death, who extract human souls and take them quickly towards the sky.",
+            "bn": "বাগাভী এ ব্যাখ্যাটিকেই প্রথমে রাখেন, কারও নাম না নিয়ে: এরা সেই ফেরেশতা, যাঁরা মুমিনদের রূহ কবজ করেন। আলতো করে বের করে আনেন, তারপর বিশ্রাম নিতে ছেড়ে দেন। যেমন একজন সাঁতারু কোনো জিনিস নিয়ে পানিতে সাঁতরায়, আর সেটার সঙ্গে নরম আচরণ করে। কুরতুবী আলী (রাঃ) থেকেও বর্ণনা করেন: এরা সেই ফেরেশতা, যাঁরা মুমিনদের রূহ নিয়ে সাঁতার কাটেন। মাআরিফুল কুরআন বলে মৃত্যুর ফেরেশতাদের কথা, যাঁরা মানুষের রূহ বের করে দ্রুত আকাশের দিকে নিয়ে যান।"
+          },
+          {
+            "en": "So one verb carries two stresses in the sources. For Mujahid and Abu Salih, and for Ma'arif al-Qur'an, the point is speed. For al-Kalbi and al-Baghawi it is care, a swimmer who is gentle with what he carries. Al-Muyassar sets the gentle taking on the verse before instead: its angels of 79:2 take the believers' souls with briskness and gentleness, and its swimmers in 79:3 are the angels coming and going.",
+            "bn": "এভাবে উৎসগুলোতে একটি ক্রিয়ায় দুই রকম জোর পড়ে। মুজাহিদ, আবু সালিহ আর মাআরিফুল কুরআনের কাছে মূল কথা গতি। কালবী ও বাগাভীর কাছে মূল কথা যত্ন, এমন সাঁতারু, যে যা বয়ে নেয় তার সঙ্গে নরম আচরণ করে। মুয়াসসার আবার কোমলভাবে রূহ নেওয়ার কথাটা রাখে আগের আয়াতে। তার ব্যাখ্যায় ৭৯:২-এর ফেরেশতারা মুমিনদের রূহ নেন চটপটে অথচ নরমভাবে, আর ৭৯:৩-এর সাঁতারুরা হলেন আসা-যাওয়া করা ফেরেশতা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Death, or the Departing Soul",
+          "bn": "মৃত্যু, নাকি বিদায়ী রূহ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's first reading leaves the angels altogether: it is death, swimming in the soul of the son of Adam. He gives it from Mujahid through Abu Kurayb, from Waki', from Sufyan, from Ibn Abi Najih, and adds: this is how I found it in my book. Then he gives Mujahid's line again through Ibn Humayd, from Mihran, from Sufyan, from Ibn Abi Najih, and this time the word is the angels. Of that too he says he found it so in his book.",
+            "bn": "তাবারীর প্রথম ব্যাখ্যা ফেরেশতাদের পুরোপুরি ছেড়ে যায়: এ হলো মৃত্যু, যা আদম সন্তানের প্রাণের ভেতর সাঁতার কাটে। তিনি এটি মুজাহিদ থেকে আনেন আবু কুরাইব, ওয়াকী, সুফইয়ান ও ইবন আবী নাজীহের সূত্রে, আর যোগ করেন: আমার খাতায় আমি এভাবেই পেয়েছি। তারপর ইবন হুমাইদ, মিহরান, সুফইয়ান ও ইবন আবী নাজীহের সূত্রে মুজাহিদের কথাটা আবার আনেন, আর এবার শব্দটা হলো ফেরেশতা। এটির বেলায়ও তিনি বলেন, খাতায় এভাবেই পেয়েছেন।"
+          },
+          {
+            "en": "He does not choose between his two copies; he only reasons from the second, as seen above. Ibn Kathir and al-Qurtubi both carry the death reading from Mujahid as a separate saying beside his angels reading, al-Qurtubi in the words: death, swimming in the souls of the children of Adam. Mujahid is therefore reported with both readings, and this article leaves the matter where the sources leave it.",
+            "bn": "নিজের দুটি কপির মধ্যে তিনি কোনোটিকে বেছে নেন না। ওপরে যেমন দেখা গেছে, তিনি শুধু দ্বিতীয়টি থেকে যুক্তি টানেন। ইবন কাসীর ও কুরতুবী দুজনেই মুজাহিদের ফেরেশতা-ব্যাখ্যার পাশাপাশি আলাদা উক্তি হিসেবে তাঁর মৃত্যু-ব্যাখ্যাও আনেন। কুরতুবীর ভাষায়: মৃত্যু, যা আদম সন্তানদের প্রাণের ভেতর সাঁতার কাটে। তাই মুজাহিদ থেকে দুটি ব্যাখ্যাই বর্ণিত, আর উৎসগুলো বিষয়টি যেখানে রেখেছে, এ প্রবন্ধও সেখানেই রাখছে।"
+          },
+          {
+            "en": "Al-Qurtubi ends his list of named readings with one from Ibn Abbas in which the swimmers are not angels at all but the souls themselves: as-sabihat are the souls of the believers, swimming in longing for the meeting with Allah and His mercy when they leave the body. He gives no chain for it. Here the motion belongs to the one departing, and what drives it is longing rather than a command.",
+            "bn": "নাম উল্লেখ করা ব্যাখ্যাগুলোর তালিকা কুরতুবী শেষ করেন ইবন আব্বাস (রাঃ)-এর একটি কথা দিয়ে। সেখানে সাঁতারুরা ফেরেশতা নন, বরং রূহগুলো নিজেই: আস-সাবিহাত হলো মুমিনদের রূহ, যা দেহ থেকে বেরোনোর সময় আল্লাহর সাক্ষাৎ আর তাঁর রহমতের টানে ব্যাকুল হয়ে সাঁতার কাটে। এর কোনো সনদ তিনি দেননি। এখানে চলাটা যে বিদায় নিচ্ছে তার নিজের, আর তাকে চালাচ্ছে কোনো হুকুম নয়, ব্যাকুলতা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Stars, Ships and Raiding Horses",
+          "bn": "তারকা, জাহাজ আর যুদ্ধের ঘোড়া"
+        },
+        "p": [
+          {
+            "en": "Others took the word out of the unseen and into the visible world. Qatada said: the stars. At-Tabari gives it through two chains, from Sa'id and from Ma'mar, and frames it as the stars swimming in their orbit; Ibn Kathir has the same from Qatada. Al-Qurtubi names Qatada and al-Hasan together and adds the sun and the moon, and al-Baghawi has Qatada with the stars, the sun and the moon. Both cite 21:33: kullun fi falakin yasbahun, each swimming in an orbit.",
+            "bn": "অন্যরা শব্দটিকে অদৃশ্য জগৎ থেকে এনে দৃশ্যমান জগতে রেখেছেন। কাতাদা বলেছেন: তারকারাজি। তাবারী এটি আনেন দুটি সূত্রে, সাঈদ ও মা'মারের মাধ্যমে, আর ব্যাখ্যা করেন: তারকা, যা নিজ কক্ষপথে সাঁতার কাটে। ইবন কাসীরও কাতাদা থেকে একই কথা আনেন। কুরতুবী কাতাদা ও হাসানের নাম একসঙ্গে নেন এবং সূর্য ও চাঁদকেও যোগ করেন। বাগাভীতে কাতাদার কথায় আছে তারকা, সূর্য আর চাঁদ। দুজনেই ২১:৩৩ উদ্ধৃত করেন: কুল্লুন ফী ফালাকিন ইয়াসবাহূন, প্রত্যেকে নিজ কক্ষপথে সাঁতার কাটে।"
+          },
+          {
+            "en": "Ata said: the ships. At-Tabari gives it through Waki', from Wasil ibn as-Sa'ib, from Ata, and Ibn Kathir names him in full as Ata ibn Abi Rabah. Al-Qurtubi spells out the image, ships swimming in the water, and al-Baghawi records the same saying. Here the word keeps its plainest sense, since a ship moves through water much as a swimmer does, and the oath would be by something every listener had seen.",
+            "bn": "আতা বলেছেন: জাহাজ। তাবারী এটি আনেন ওয়াকী থেকে, তিনি ওয়াসিল ইবনুস সাইব থেকে, তিনি আতা থেকে। ইবন কাসীর তাঁর পুরো নাম দেন, আতা ইবন আবী রাবাহ। কুরতুবী ছবিটা খুলে বলেন: জাহাজ, যা পানিতে সাঁতার কাটে। বাগাভীও একই উক্তি এনেছেন। এখানে শব্দটি তার সবচেয়ে সরল অর্থেই থাকে, কারণ জাহাজ পানির ভেতর দিয়ে অনেকটা সাঁতারুর মতোই চলে। তাহলে শপথটা হতো এমন জিনিসের, যা প্রত্যেক শ্রোতা নিজের চোখে দেখেছে।"
+          },
+          {
+            "en": "Al-Qurtubi and al-Baghawi each add, under it is said, a reading with no name attached: the horses of raiders. Al-Qurtubi supports it from poetry. 'Antara speaks of horses that know when they swim in the pools of death, and Imru' al-Qays calls running horses as-sabihat, raising dust on hard, trampled ground even when tired. The lines show the same usage at-Tabari relied on: in Arabic, a horse at speed is a swimmer.",
+            "bn": "কুরতুবী ও বাগাভী দুজনেই 'বলা হয়' কথাটি দিয়ে নামহীন একটি ব্যাখ্যা যোগ করেন: যুদ্ধযাত্রীদের ঘোড়া। কুরতুবী এর পক্ষে কবিতা আনেন। আনতারা এমন ঘোড়ার কথা বলেন, যারা মৃত্যুর জলাশয়ে সাঁতার কাটার সময় সব বোঝে। আর ইমরুল কায়স ছুটন্ত ঘোড়াদের বলেন আস-সাবিহাত, যারা ক্লান্ত অবস্থাতেও শক্ত, পায়ে মাড়ানো মাটিতে ধুলো ওড়ায়। পঙক্তিগুলো দেখায়, তাবারী যে ব্যবহারের উপর ভর করেছেন, তা আরবিতে প্রচলিত ছিল: দ্রুত ছোটা ঘোড়া মানে সাঁতারু।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Swimmer, None Singled Out",
+          "bn": "সব সাঁতারু, কেউ বাদ নয়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari closes with his ruling. The correct thing to say, in his view, is that Allah swore by as-sabihat sabha of His creation and did not single out some of them rather than others, so the oath takes in every swimmer, for the reason he gave on an-nazi'at. That method, keeping the word as wide as Allah left it, is weighed in the article on 79:1. Ibn Kathir, on this verse, lists the readings and states no preference.",
+            "bn": "তাবারী শেষ করেন নিজের সিদ্ধান্ত দিয়ে। তাঁর মতে সঠিক কথা হলো, আল্লাহ তাঁর সৃষ্টির মধ্যে আস-সাবিহাত সাবহার শপথ করেছেন, আর তাদের কাউকে বাদ দিয়ে কাউকে আলাদা করেননি। তাই শপথটি প্রত্যেক সাঁতারুকে ধরে, ঠিক যে কারণে তিনি আন-নাযিআতের বেলায় একই কথা বলেছিলেন। আল্লাহ শব্দটিকে যতটা প্রশস্ত রেখেছেন ততটাই রাখার এই পদ্ধতি নিয়ে আলোচনা আছে ৭৯:১-এর প্রবন্ধে। ইবন কাসীর এ আয়াতে ব্যাখ্যাগুলো তুলে ধরেন, কোনোটিকে প্রাধান্য দেন না।"
+          },
+          {
+            "en": "Al-Muyassar, which reads all the oaths of the passage as angels, adds a caution in its note on them: a created being may not swear by anything other than its Creator. The oath in this verse is Allah's own, sworn by what He made. What it is sworn for is left unspoken, and al-Muyassar's answer, that creation will be raised and brought to account, is discussed with the first oath in the article on 79:1.",
+            "bn": "মুয়াসসার এ অংশের সব শপথকেই ফেরেশতাদের বলে পড়ে, আর সেই আলোচনায় একটি সতর্কতা যোগ করে: কোনো সৃষ্টির জন্য তার স্রষ্টা ছাড়া অন্য কিছুর নামে শপথ করা জায়েজ নয়। এ আয়াতের শপথ আল্লাহর নিজের, তাঁরই সৃষ্টির নামে। কিসের জন্য শপথ, তা মুখে বলা হয়নি। মুয়াসসারের জবাব, সৃষ্টিকে অবশ্যই ওঠানো হবে আর হিসাব নেওয়া হবে, প্রথম শপথের সঙ্গে ৭৯:১-এর প্রবন্ধে আলোচিত হয়েছে।"
+          },
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith of the Prophet ﷺ to it, and this article quotes none. Everything above reaches us as the words of Companions, their students and later commentators, in the form the tafsirs report them. The descriptions of how souls are taken belong to the unseen, and they are given here as reports, each with the name of whoever said it.",
+            "bn": "এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই নবী ﷺ-এর কোনো হাদীস এর সঙ্গে যুক্ত করেনি, আর এ প্রবন্ধও কোনো হাদীস উদ্ধৃত করছে না। ওপরের সবকিছু আমাদের কাছে এসেছে সাহাবী, তাঁদের ছাত্র আর পরের তাফসীরকারদের কথা হিসেবে, তাফসীরগুলো যেভাবে বর্ণনা করেছে সেভাবে। রূহ কীভাবে নেওয়া হয়, সে বর্ণনা গায়েবের বিষয়। তাই এখানে সেগুলো বর্ণনা হিসেবেই এসেছে, প্রত্যেকটি তার বক্তার নামসহ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Moving Only Where Sent",
+          "bn": "যেদিকে পাঠানো, কেবল সেদিকে"
+        },
+        "p": [
+          {
+            "en": "The neighbouring oaths extend the picture. For 79:2, al-Muyassar has angels who take the believers' souls with briskness and gentleness. For 79:4, Ibn Kathir reports from Ali, Masruq, Mujahid, Abu Salih and al-Hasan al-Basri that the racers are the angels, and al-Muyassar has them hasten to carry out Allah's command. For 79:5, al-Hasan, in the same source, says they manage affairs from heaven to earth by their Lord's command. The oaths then lead into 79:6 and 79:7, which have their own articles.",
+            "bn": "পাশের শপথগুলো ছবিটাকে আরও বড় করে। ৭৯:২-এর ব্যাপারে মুয়াসসার বলে, এরা সেই ফেরেশতা, যাঁরা মুমিনদের রূহ নেন চটপটে অথচ নরমভাবে। ৭৯:৪-এর ব্যাপারে ইবন কাসীর আলী (রাঃ), মাসরূক, মুজাহিদ, আবু সালিহ ও হাসান বসরী থেকে বর্ণনা করেন, অগ্রগামীরা হলেন ফেরেশতা। মুয়াসসারের ভাষায়, তাঁরা আল্লাহর হুকুম পালনে ছুটে যান। ৭৯:৫-এর ব্যাপারে একই উৎসে হাসান বলেন, তাঁরা রবের হুকুমে আসমান থেকে জমিন পর্যন্ত সব কাজের ব্যবস্থা করেন। এরপর শপথগুলো গিয়ে মেশে ৭৯:৬ ও ৭৯:৭-এ, যাদের নিজস্ব প্রবন্ধ আছে।"
+          },
+          {
+            "en": "Several of these readings concern the taking of souls, gently or swiftly. They describe what the commentators report of the unseen, and they license nothing against any living person or community. They give no one grounds to judge a particular death as gentle or hard, or to decide from the manner of someone's death where that soul now stands. That knowledge belongs to Allah alone, and the verse hands none of it to us.",
+            "bn": "এসব ব্যাখ্যার কয়েকটি রূহ নেওয়ার কথা বলে, কোমলভাবে বা দ্রুত। এগুলো গায়েব সম্পর্কে তাফসীরকারদের বর্ণনা মাত্র। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এগুলো কোনো কিছুর অনুমতি দেয় না। কারও মৃত্যু সহজ হয়েছে নাকি কঠিন, তা নিয়ে রায় দেওয়ার, কিংবা মৃত্যুর ধরন দেখে সেই রূহ এখন কোথায় আছে তা ঠিক করার কোনো ভিত্তি এগুলো কাউকে দেয় না। সে জ্ঞান একমাত্র আল্লাহর, আর আয়াতটি তার কিছুই আমাদের হাতে তুলে দেয় না।"
+          },
+          {
+            "en": "What the verse does give the reader is a picture of obedience in motion. Whether the swimmer is an angel, a star or a ship, it travels quickly and smoothly along the course it was given, and nothing in it pulls the other way. The reader may ask whether their own answer to Allah's commands has that quality, and, with the reading al-Qurtubi gives from Ibn Abbas, what their own soul will be longing for on the day it leaves.",
+            "bn": "আয়াতটি পাঠককে যা দেয়, তা চলমান আনুগত্যের এক ছবি। সাঁতারু ফেরেশতা হোক, তারকা হোক বা জাহাজ, সে তাকে দেওয়া পথ ধরে দ্রুত আর মসৃণভাবে চলে। তার ভেতরের কিছুই উল্টো দিকে টানে না। পাঠক নিজেকে জিজ্ঞেস করতে পারেন, আল্লাহর হুকুমে তাঁর নিজের সাড়ায় কি এমন গুণ আছে? আর কুরতুবী ইবন আব্বাস (রাঃ) থেকে যে ব্যাখ্যা এনেছেন, তার আলোয় ভাবতে পারেন, যেদিন তাঁর রূহ বিদায় নেবে, সেদিন সে কিসের জন্য ব্যাকুল থাকবে।"
+          }
+        ]
+      }
+    ]
+  },
   "79:6": {
     "sections": [
       {

@@ -57283,6 +57283,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When talk turns to the Hereafter, ask in order to learn and act, not to argue. The verse's question is there to make you weigh the news at its true size.",
     "lessonBn": "আখিরাতের কথা উঠলে জিজ্ঞেস করুন শিখে আমল করার জন্য, তর্কের জন্য নয়। আয়াতের প্রশ্নটা আছে, যাতে খবরটাকে আপনি তার আসল ওজনে মাপেন।"
+  },
+  "79:3": {
+    "reflectionEn": "After the oath by those who pull out and those who loosen comes a third: by those that swim, swimming. The word pictures movement through a medium without struggle, fast and yet smooth, like a strong swimmer, or a horse running so easily that it seems to swim. Many readers saw angels in it, coming down at Allah's command and rising again, some of them drawing souls gently out of this world. Others saw stars holding their courses, or ships crossing the water. Each moves only where it was sent. My own days are moving too, quickly and without asking me. Am I swimming towards something, or only being carried along? And when my soul is lifted out, what would I want it to be longing for?",
+    "reflectionBn": "যারা টেনে বের করে আর যারা আলতো করে খুলে নেয়, তাদের শপথের পর আসে তৃতীয় শপথ: যারা সাঁতার কাটে, সাঁতরে চলে। শব্দটা এমন চলার ছবি আঁকে, যেখানে কোনো ধস্তাধস্তি নেই। গতি আছে, তবু মসৃণ, যেন দক্ষ সাঁতারু, কিংবা এমন ঘোড়া যে এত সহজে ছোটে যে মনে হয় সাঁতার কাটছে। অনেকে এখানে ফেরেশতাদের দেখেছেন। তাঁরা আল্লাহর হুকুমে নেমে আসেন, আবার উঠে যান, কেউ কেউ এ দুনিয়া থেকে রূহ বের করে নেন কোমলভাবে। কেউ দেখেছেন নিজ নিজ পথে চলা তারকা, কেউ পানি পেরোনো জাহাজ। প্রত্যেকে চলে কেবল যেদিকে তাকে পাঠানো হয়েছে। আমার দিনগুলোও চলে যাচ্ছে, দ্রুত, আমাকে না জিজ্ঞেস করেই। আমি কি কোনো গন্তব্যের দিকে সাঁতরাচ্ছি, নাকি স্রোতে শুধু ভেসে যাচ্ছি? আর যখন আমার রূহ তুলে নেওয়া হবে, তখন সে কিসের জন্য ব্যাকুল থাকুক, আমি চাই?",
+    "pointsEn": [
+      "When Allah asks something of me, do I move towards it promptly, or drag my feet until it feels like a burden?",
+      "Speed and gentleness meet in this word. Where am I quick but rough with people, and how could I be both quick and kind?",
+      "If my soul were taken today, what would it be longing for as it left: the meeting with its Lord, or what it was leaving behind?",
+      "Stars, ships and angels each keep a course set for them. Which course has Allah set for me that I keep drifting away from?",
+      "Which task this week can I carry out both without delay and with care, as those sent on a command do?"
+    ],
+    "pointsBn": [
+      "আল্লাহ যখন আমার কাছে কিছু চান, আমি কি দেরি না করে সেদিকে এগোই, নাকি গড়িমসি করতে করতে কাজটাকে বোঝা বানিয়ে ফেলি?",
+      "এ শব্দে গতি আর কোমলতা একসঙ্গে মিলেছে। মানুষের সঙ্গে আচরণে কোথায় আমি দ্রুত, কিন্তু রূঢ়? আর কীভাবে আমি দ্রুতও হতে পারি, নরমও?",
+      "আজ যদি আমার রূহ নিয়ে যাওয়া হয়, বেরোনোর সময় সে কিসের জন্য ব্যাকুল থাকবে: রবের সাক্ষাতের জন্য, নাকি যা পেছনে ফেলে যাচ্ছে তার জন্য?",
+      "তারকা, জাহাজ আর ফেরেশতা, প্রত্যেকে তার জন্য ঠিক করা পথে চলে। আল্লাহ আমার জন্য কোন পথ ঠিক করেছেন, যেখান থেকে আমি বারবার সরে যাই?",
+      "এ সপ্তাহে কোন কাজটা আমি দেরি না করে, আবার যত্ন নিয়েও শেষ করতে পারি, যেমন করে হুকুম নিয়ে পাঠানোরা করে?"
+    ],
+    "lessonEn": "What Allah sets moving obeys Him swiftly and smoothly; answer His commands the same way, without delay and without harshness, and live so that your soul longs to meet Him.",
+    "lessonBn": "আল্লাহ যাদের চালান, তারা দ্রুত ও মসৃণভাবে তাঁর হুকুম মানে। আপনিও দেরি না করে, রূঢ়তা ছাড়া তাঁর হুকুম পালন করুন, আর এমনভাবে বাঁচুন যেন আপনার রূহ তাঁর সাক্ষাতের জন্য ব্যাকুল থাকে।"
   }
 };
 
