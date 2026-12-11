@@ -319,6 +319,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "51:7": {
+    "sections": [
+      {
+        "h": {
+          "en": "Three Words, a Second Oath",
+          "bn": "তিন শব্দে দ্বিতীয় শপথ"
+        },
+        "p": [
+          {
+            "en": "Wa-s-sama'i dhati l-hubuk: by the heaven with its hubuk. Three Arabic words open the second oath of Surah adh-Dhariyat. The first ran through four verses, the scatterers, the carriers, the runners and the apportioners, and was answered in 51:5 and 51:6 with what is fixed: the promise is true and the recompense will occur. This oath is shorter. It names one thing, the sky, by one quality, and that quality is a word the commentators explain in more ways than any other in the verse.",
+            "bn": "ওয়াস-সামাই যাতিল হুবুক: শপথ হুবুক-বিশিষ্ট আকাশের। আরবিতে তিনটি শব্দ, আর এখান থেকেই সূরা আয-যারিয়াতের দ্বিতীয় শপথ শুরু। প্রথম শপথ চলেছে চারটি আয়াত জুড়ে: যা উড়িয়ে নেয়, যা বোঝা বয়, যা সহজে চলে, আর যারা কাজ ভাগ করে দেয়। তার জবাব এসেছে ৫১:৫ ও ৫১:৬ আয়াতে, অটল সত্য হিসেবে: প্রতিশ্রুতি সত্য, প্রতিদান ঘটবেই। এবারের শপথ ছোট। এতে একটিমাত্র জিনিসের নাম, আকাশ, আর তার একটিমাত্র গুণ। সেই গুণের শব্দটিই এ আয়াতে তাফসীরকারদের সবচেয়ে বেশি ব্যাখ্যার বিষয়।"
+          },
+          {
+            "en": "The answer follows at once in 51:8: indeed, you are in differing speech. Al-Muyassar holds oath and answer in a single sentence: Allah swore by the heaven of beautiful creation that you, the deniers, are in confused talk about this Qur'an and about the Messenger ﷺ. Al-Baghawi closes his note on 51:7 by pointing on to the answer of the oath. What that differing was belongs to the verses that describe it. This article stays with the oath and with its one difficult word, al-hubuk.",
+            "bn": "জবাব আসে সঙ্গে সঙ্গেই, ৫১:৮ আয়াতে: তোমরা অবশ্যই পরস্পরবিরোধী কথায় আছ। মুয়াসসার শপথ আর জবাবকে এক বাক্যে বেঁধেছে: আল্লাহ সুন্দর সৃষ্টির আকাশের শপথ করে বলেছেন, হে অস্বীকারকারীরা, এই কুরআন আর রাসূল ﷺ সম্পর্কে তোমরা এলোমেলো কথায় পড়ে আছ। বাগাভী ৫১:৭ আয়াতের আলোচনা শেষ করেছেন শপথের জবাবের দিকে ইশারা করে। সেই মতভেদ কী ছিল, তা আলোচনার জায়গা পরের আয়াতগুলো। এ লেখা থাকবে শপথটির সঙ্গে, আর তার একটি কঠিন শব্দ, আল-হুবুকের সঙ্গে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Heaven Is Sworn By",
+          "bn": "কোন আকাশের শপথ"
+        },
+        "p": [
+          {
+            "en": "Before the word, al-Qurtubi asks which sky is meant. He opens with two views, each under qila, it was said: the clouds that shade the earth, or the raised heaven itself. Then he gives a third with a name attached: it is the seventh heaven, the view of Ibn 'Umar, and he says that al-Mahdawi, ath-Tha'labi, al-Mawardi and others mention it. He sets the three down without choosing among them. Most of the other commentators simply gloss the heaven and move on to its quality.",
+            "bn": "শব্দে যাওয়ার আগে কুরতুবী প্রশ্ন তোলেন, কোন আকাশের কথা বলা হচ্ছে। শুরুতে দুটি মত আনেন, দুটোই 'কীলা', অর্থাৎ 'বলা হয়েছে' দিয়ে। এক মতে এ আকাশ হলো মেঘ, যা পৃথিবীকে ছায়া দেয়। আরেক মতে উঁচু করে রাখা আকাশ নিজেই। তারপর তৃতীয় মতটি আনেন একজনের নামসহ: এ হলো সপ্তম আকাশ, ইবন উমর (রাঃ)-এর মত। তিনি জানান, মাহদাভী, সা'লাবী, মাওয়ার্দী ও অন্যরা এটি উল্লেখ করেছেন। তিনটি মত তিনি পাশাপাশি রেখে দেন, কোনোটিকে বেছে নেন না। বাকি তাফসীরকারদের বেশিরভাগ আকাশের সোজা অর্থ ধরে সরাসরি তার গুণের আলোচনায় চলে যান।"
+          },
+          {
+            "en": "At-Tabari also records the seventh heaven, introducing it with wa qila, and gives it from 'Abdullah ibn 'Amr through a chain that passes through 'Amr al-Bikali. Ibn Kathir copies the same chain and the same name. So the one view reaches us under two Companions' names, Ibn 'Umar in al-Qurtubi's sources and 'Abdullah ibn 'Amr in at-Tabari's chain, and this article gives each as its book has it. Ibn Kathir adds a tentative guess about why the seventh might be meant, resting on the astronomers of his day; the article leaves it aside.",
+            "bn": "তাবারীও সপ্তম আকাশের মতটি এনেছেন 'ওয়া কীলা' বলে, আর তা বর্ণনা করেছেন আবদুল্লাহ ইবন আমর (রাঃ) থেকে, এমন এক সনদে যা আমর আল-বিকালীর মধ্য দিয়ে গেছে। ইবন কাসীর হুবহু সেই সনদ আর সেই নামই এনেছেন। ফলে একই মত আমাদের কাছে এসেছে দুই সাহাবীর নামে। কুরতুবীর উৎসগুলোতে ইবন উমর (রাঃ), আর তাবারীর সনদে আবদুল্লাহ ইবন আমর (রাঃ)। এ লেখা প্রতিটি নাম রেখেছে ঠিক যেভাবে তার বইয়ে আছে। ইবন কাসীর এরপর সপ্তম আকাশ কেন বোঝানো হতে পারে, তা নিয়ে নিজের এক অনুমান যোগ করেছেন, যার ভিত্তি তাঁর যুগের জ্যোতির্বিদদের মত। এ লেখা সেটি বাদ রেখেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Borrowed From the Loom",
+          "bn": "তাঁতের ঘর থেকে আসা শব্দ"
+        },
+        "p": [
+          {
+            "en": "Al-hubuk is a plural. At-Tabari gives its singulars as hibak and habika, and al-Qurtubi gives the same forms, crediting them to al-Jawhari. At-Tabari defines the word as tara'iq, paths or lines, and adds that the crinkling of anything is its hubuk: the kinks in curly hair, the ripples on sand when a gentle wind passes over it, the wrinkles on standing water, the rings of a coat of iron mail. Each is a surface with a pattern of lines worked into it.",
+            "bn": "আল-হুবুক বহুবচন। তাবারী এর একবচন দিয়েছেন হিবাক ও হাবীকা, আর কুরতুবীও একই রূপ দিয়েছেন জাওহারীর বরাতে। তাবারী শব্দটির অর্থ করেছেন 'তারাইক', মানে পথ বা রেখা। সঙ্গে যোগ করেছেন, যেকোনো জিনিসের ভাঁজ বা কোঁচকানো ভাবই তার হুবুক। কোঁকড়া চুলের প্যাঁচ, মৃদু বাতাস বয়ে গেলে বালুর উপর জাগা ঢেউ, স্থির পানির উপর কুঞ্চন, লোহার বর্মের কড়া, সবই হুবুক। প্রতিটিই এমন এক উপরিতল, যাতে রেখার নকশা বোনা।"
+          },
+          {
+            "en": "The loom is never far from the word. 'Ikrima, asked about the verse in at-Tabari's report, answered: of beautiful creation; have you not seen the weaver, when he has woven a cloth, and it is said, how well he wove it, ma ahsana ma habakahu? Al-Baghawi gives the same saying about the weaver. Al-Qurtubi adds the lexicographer Ibn al-A'rabi: whatever you have made firm and done well, you have ihtabaktahu. In this sense the verb praises the work as much as it describes it.",
+            "bn": "শব্দটির সঙ্গে তাঁতের সম্পর্ক বারবার ফিরে আসে। তাবারীর বর্ণনায় ইকরিমাকে আয়াতটি সম্পর্কে জিজ্ঞেস করা হলে তিনি বলেন: সুন্দর সৃষ্টির আকাশ। তুমি কি তাঁতিকে দেখোনি? কাপড় বোনা শেষ হলে বলা হয়, 'মা আহসানা মা হাবাকাহু', কী সুন্দর করেই না বুনেছে! বাগাভীও তাঁতির এই কথাটি এনেছেন। কুরতুবী যোগ করেছেন ভাষাবিদ ইবনুল আরাবীর কথা: যে জিনিস তুমি মজবুত করে গড়েছ আর ভালো করে বানিয়েছ, তা তুমি 'ইহতাবাকতাহু'। এ অর্থে ক্রিয়াটি কাজের বর্ণনা যতটা, তার প্রশংসাও ততটা।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an describes hubuk as the thin lines or streaks that appear on a fabric as it is woven. Because they resemble tracks and pathways, it says, pathways too are called hubuk in Arabic. For witnesses from old verse, at-Tabari and al-Qurtubi both quote a rajaz poet whose weaver drapes a rug with hibak in its pattern, and al-Qurtubi adds Zuhayr on wind-woven water and Imru' al-Qays on a firmly built horse.",
+            "bn": "মাআরিফুল কুরআন বলে, হুবুক হলো বোনার সময় কাপড়ে ফুটে ওঠা সরু রেখা বা ডোরা। এগুলো দেখতে পথের দাগের মতো, তাই আরবিতে পথকেও হুবুক বলা হয়। পুরোনো কবিতার সাক্ষ্য হিসেবে তাবারী ও কুরতুবী দুজনেই এক রাজায কবিকে উদ্ধৃত করেছেন, যার তাঁতি গালিচা বিছিয়ে দেয় আর তার নকশায় থাকে হিবাক। কুরতুবী সঙ্গে আনেন বাতাসে বোনা পানি নিয়ে যুহাইরকে, আর মজবুত গড়নের ঘোড়া নিয়ে ইমরুল কায়সকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Made Well and Made Even",
+          "bn": "সুন্দর গড়ন, সুষম গড়ন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's own gloss holds two ideas together. Allah is saying, he writes, by the heaven of beautiful creation; and by dhat al-hubuk He meant a heaven having tara'iq, lines. He does not set beauty and lines against each other. After his definitions he adds that the people of interpretation said as he did, though their wording differed, and then lays out their wordings in turn. The first set he gives all point to beauty of make.",
+            "bn": "তাবারীর নিজের ব্যাখ্যায় দুটি ভাব একসঙ্গে আছে। তিনি লেখেন, আল্লাহ বলছেন: সুন্দর সৃষ্টির আকাশের শপথ। আর 'যাতিল হুবুক' দিয়ে তিনি বুঝিয়েছেন রেখা বা পথ-বিশিষ্ট আকাশ। সৌন্দর্য আর রেখাকে তিনি পরস্পরের বিপরীতে দাঁড় করান না। সংজ্ঞা দেওয়ার পর তিনি জানান, তাফসীরের আলেমরাও তাঁর মতোই বলেছেন, যদিও তাঁদের ভাষা ভিন্ন। তারপর একে একে তাঁদের ভাষ্যগুলো সাজান। প্রথম দফায় যা আনেন, তার সবই গড়নের সৌন্দর্যের দিকে ইঙ্গিত করে।"
+          },
+          {
+            "en": "His reports carry this from Ibn 'Abbas through two students. Through 'Ikrima: of beautiful creation. Through Sa'id ibn Jubayr: its beauty and its evenness, husnuha wa-stiwa'uha. The same words come from Qatada and ar-Rabi' ibn Anas. Al-Baghawi gives the view from Ibn 'Abbas, Qatada and 'Ikrima as beautiful, even creation, and al-Qurtubi counts it first of his seven sayings. Al-Muyassar takes it as its whole gloss. Ibn Kathir has Ibn 'Abbas say: of splendour, beauty, loveliness and evenness, and lists a long line of followers who said the same.",
+            "bn": "তাঁর বর্ণনাগুলো এ মত এনেছে ইবন আব্বাস (রাঃ) থেকে, তাঁর দুই ছাত্রের মাধ্যমে। ইকরিমার মাধ্যমে: সুন্দর সৃষ্টির আকাশ। সাঈদ ইবন জুবাইরের মাধ্যমে: তার সৌন্দর্য আর তার সুষমতা, 'হুসনুহা ওয়াসতিওয়াউহা'। কাতাদা আর রাবী' ইবন আনাস থেকেও একই কথা এসেছে। বাগাভী মতটি এনেছেন ইবন আব্বাস (রাঃ), কাতাদা ও ইকরিমা থেকে: সুন্দর ও সুষম সৃষ্টি। কুরতুবী তাঁর সাতটি মতের প্রথমটিই এটি ধরেছেন। মুয়াসসার পুরো ব্যাখ্যাই করেছে এ অর্থে। ইবন কাসীরের বর্ণনায় ইবন আব্বাস (রাঃ) বলেন: জৌলুস, সৌন্দর্য, মাধুর্য আর সুষমতার আকাশ। সঙ্গে তিনি তাবেয়ীদের এক লম্বা তালিকা দেন, যাঁরা একই কথা বলেছেন।"
+          },
+          {
+            "en": "Mujahid is reported in two ways. In at-Tabari and al-Baghawi he says: firmly built, al-mutqan al-bunyan. Ibn Kathir and al-Qurtubi place him among those who said beauty and evenness. The two wordings lie close together, and this article gives each as its source does. Sa'id ibn Jubayr likewise appears in at-Tabari with two answers, beauty and evenness in one chain and adornment in another, which leads to the next reading.",
+            "bn": "মুজাহিদ থেকে দুই রকম বর্ণনা আছে। তাবারী ও বাগাভীতে তিনি বলেন: মজবুত গাঁথুনির আকাশ, 'আল-মুতকানুল বুনইয়ান'। আর ইবন কাসীর ও কুরতুবী তাঁকে রেখেছেন সৌন্দর্য ও সুষমতার পক্ষে যাঁরা বলেছেন, তাঁদের দলে। দুটি ভাষ্য কাছাকাছি, তবু এ লেখা প্রতিটি রেখেছে তার উৎসের ভাষায়। সাঈদ ইবন জুবাইরও তাবারীতে দুই জবাবে এসেছেন। একটি সনদে সৌন্দর্য ও সুষমতা, আরেক সনদে সাজসজ্জা। এই শেষ কথাটিই নিয়ে যায় পরের মতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Adorned and Set With Stars",
+          "bn": "সাজানো আকাশ, তারায় খচিত"
+        },
+        "p": [
+          {
+            "en": "A second view reads hubuk as adornment, zina. At-Tabari has it from Sa'id ibn Jubayr, through Khusayf, and from ad-Dahhak. In the report through 'Ali ibn Abi Talha, Ibn 'Abbas gives beautiful creation and the report adds: it is also said, adornment. Al-Qurtubi counts adornment as his second saying and names al-Hasan and Sa'id ibn Jubayr for it; al-Baghawi gives it from Sa'id alone. On this reading the oath points to the sky as something dressed and decorated, not only built.",
+            "bn": "দ্বিতীয় মতে হুবুক মানে সাজসজ্জা, 'যীনা'। তাবারী এটি এনেছেন খুসাইফের মাধ্যমে সাঈদ ইবন জুবাইর থেকে, আর দাহহাক থেকে। আলী ইবন আবী তালহার বর্ণনায় ইবন আব্বাস (রাঃ) বলেন সুন্দর সৃষ্টির কথা, তারপর বর্ণনায় যোগ হয়: এ-ও বলা হয়, সাজসজ্জা। কুরতুবী সাজসজ্জাকে ধরেছেন তাঁর দ্বিতীয় মত, আর এর জন্য নাম নিয়েছেন হাসান বসরী ও সাঈদ ইবন জুবাইরের। বাগাভী এটি এনেছেন কেবল সাঈদ থেকে। এ পাঠে শপথ আকাশকে দেখায় শুধু গড়া জিনিস হিসেবে নয়, বরং সাজানো আর অলংকৃত কিছু হিসেবে।"
+          },
+          {
+            "en": "A third view narrows the adornment to the stars. Al-Hasan, in three reports in at-Tabari, says: it was woven, hubikat, with beautiful creation; woven with the stars. Qatada is reported both ways: in one chain, its hubuk are its stars; in another, of beautiful creation, followed by the remark that al-Hasan used to say its hubuk are its stars. Al-Baghawi and Ibn Kathir both give al-Hasan's wording, and al-Qurtubi counts the stars as his third saying, from al-Hasan again.",
+            "bn": "তৃতীয় মত সাজসজ্জাকে সীমিত করে তারায়। তাবারীতে তিনটি বর্ণনায় হাসান বসরী বলেন: আকাশকে বোনা হয়েছে, 'হুবিকাত', সুন্দর সৃষ্টি দিয়ে। বোনা হয়েছে তারা দিয়ে। কাতাদা থেকে দুই রকমই এসেছে। একটি সনদে: তার হুবুক হলো তার তারাগুলো। আরেক সনদে: সুন্দর সৃষ্টির আকাশ, তারপর মন্তব্য যে হাসান বলতেন, এর হুবুক হলো তারা। বাগাভী ও ইবন কাসীর দুজনেই হাসানের ভাষ্যটি এনেছেন। কুরতুবীও তারাকে ধরেছেন তাঁর তৃতীয় মত, আবারও হাসান থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ripples Too Far to See",
+          "bn": "চোখের নাগালের বাইরের ঢেউ"
+        },
+        "p": [
+          {
+            "en": "A fourth view keeps closest to the root: hubuk as lines or paths. Ad-Dahhak, after giving adornment in at-Tabari's report, adds: it is also said that its hubuk are like the hubuk of sand, of mail, and of water when the wind strikes it and weaves it into lines. Ibn Kathir gives a similar picture from ad-Dahhak and al-Minhal ibn 'Amr: like the crinkling of water, sand and crops when the wind strikes them, so that one part weaves into another, line upon line.",
+            "bn": "চতুর্থ মত শব্দমূলের সবচেয়ে কাছে থাকে: হুবুক মানে রেখা বা পথ। তাবারীর বর্ণনায় দাহহাক সাজসজ্জার কথা বলার পর যোগ করেন: এ-ও বলা হয় যে আকাশের হুবুক বালুর হুবুকের মতো, বর্মের হুবুকের মতো, আর বাতাসের ধাক্কায় পানিতে বোনা রেখার মতো। ইবন কাসীর দাহহাক ও মিনহাল ইবন আমর থেকে প্রায় একই ছবি আনেন: বাতাস লাগলে পানি, বালু আর ফসলের খেতে যে কুঞ্চন জাগে, একটা অংশ আরেকটার সঙ্গে বুনে যায়, রেখার পর রেখা, সেটাই হুবুক।"
+          },
+          {
+            "en": "Al-Baghawi reports the same reading from Muqatil, al-Kalbi and ad-Dahhak, and adds a qualification: such lines are there, but they are not seen, because of the sky's distance from people. Al-Qurtubi says much the same after quoting al-Farra' on the crinkling of things: they are far from the servants, so they do not see them. As-Sa'di makes this view his whole gloss: the heaven of beautiful lines that resemble the ripples of sand and of pond water when a breeze stirs them. Ma'arif al-Qur'an says most interpreters take pathways as the meaning here.",
+            "bn": "বাগাভী একই পাঠ এনেছেন মুকাতিল, কালবী ও দাহহাক থেকে, আর একটি শর্ত জুড়েছেন: রেখাগুলো আছে ঠিকই, কিন্তু মানুষের কাছ থেকে আকাশের দূরত্বের কারণে তা দেখা যায় না। কুরতুবীও ফাররার কথা উদ্ধৃত করার পর প্রায় একই কথা বলেন: এগুলো বান্দাদের থেকে অনেক দূরে, তাই তারা দেখতে পায় না। সা'দী এ মতকেই পুরো ব্যাখ্যা বানিয়েছেন: সুন্দর রেখার আকাশ, যা মৃদু বাতাসে নড়ে ওঠা বালু আর জলাশয়ের পানির ঢেউয়ের মতো। মাআরিফুল কুরআন জানায়, অধিকাংশ তাফসীরকার এখানে পথ অর্থটিই নিয়েছেন।"
+          },
+          {
+            "en": "Within this view there are further proposals. Ma'arif records that some scholars took the tracks to be the paths the angels use going in and out, and others the visible courses of the planets and stars. Al-Qurtubi's seventh saying, given without a name, is the Milky Way, al-majarra, so called because it looks like the trace of something dragged. At-Tabari also relays, through Abu Qilaba from an unnamed Companion, a report about the Dajjal in which the word occurs, glossed there as curliness. He gives it no grading, Ibn Kathir copies it from him, and this article uses it only as a witness to the word.",
+            "bn": "এ মতের ভেতরেও আরও কিছু প্রস্তাব আছে। মাআরিফ জানায়, কিছু আলেম এ পথগুলোকে ধরেছেন ফেরেশতাদের আসা-যাওয়ার পথ, আর কেউ ধরেছেন গ্রহ-নক্ষত্রের দৃশ্যমান কক্ষপথ। কুরতুবীর সপ্তম মতটি কারও নাম ছাড়া এসেছে: এ হলো ছায়াপথ, 'আল-মাজাররা'। নামটি এসেছে কারণ তা দেখতে টেনে নেওয়া কোনো জিনিসের দাগের মতো। তাবারী আবু কিলাবার মাধ্যমে এক অনামা সাহাবী থেকে দাজ্জাল সম্পর্কে একটি বর্ণনাও এনেছেন, যাতে শব্দটি আছে, আর সেখানে এর অর্থ করা হয়েছে কোঁকড়ানো ভাব। তিনি এর কোনো মান উল্লেখ করেননি। ইবন কাসীর তা তাঁর কাছ থেকেই নিয়েছেন। এ লেখা বর্ণনাটিকে কেবল শব্দের সাক্ষী হিসেবে উল্লেখ করছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bound Tight, Woven Thick",
+          "bn": "শক্ত বাঁধন, ঘন বুনন"
+        },
+        "p": [
+          {
+            "en": "Two last views take the word towards strength. Ibn Zayd, in at-Tabari, says: ash-shidda, firmness; hubikat means shuddat, it was bound tight. And he recited 78:12: and We built above you seven strong ones. Ibn Kathir gives firmness from Abu Salih as well, and al-Qurtubi counts it as his fifth saying, noting that a horse of strong build is called mahbuk. Khusayf, in Ibn Kathir and al-Qurtubi, says: dhat as-safaqa, of density, and al-Qurtubi explains it from a closely woven cloth, thawb safiq.",
+            "bn": "শেষ দুটি মত শব্দটিকে নিয়ে যায় শক্তির দিকে। তাবারীতে ইবন যায়দ বলেন: 'আশ-শিদ্দা', দৃঢ়তা। 'হুবিকাত' মানে 'শুদ্দাত', শক্ত করে বাঁধা হয়েছে। আর তিনি পাঠ করেন ৭৮:১২: আর আমি তোমাদের উপরে নির্মাণ করেছি সাতটি মজবুত আকাশ। ইবন কাসীর দৃঢ়তার মত আবু সালিহ থেকেও এনেছেন, আর কুরতুবী একে ধরেছেন পঞ্চম মত। তিনি জানান, মজবুত গড়নের ঘোড়াকে বলা হয় 'মাহবুক'। খুসাইফ, ইবন কাসীর ও কুরতুবী দুই জায়গাতেই, বলেন: 'যাতুস সাফাকা', ঘনত্বের আকাশ। কুরতুবী এর ব্যাখ্যা দেন ঘন বুননের কাপড় দিয়ে, যাকে বলে 'সাওবুন সাফীক'।"
+          },
+          {
+            "en": "Al-Qurtubi also cites, without a source, a report that 'A'isha (RA) used to tahtabik under her shift in prayer, which he explains as fastening her waist-wrapper securely; it stands here only for the verb, ungraded, and nothing rests on it. Through al-Mahdawi he lists several vowelings of the word reported from al-Hasan and others, calling one of them irregular. None of the commentaries consulted here attaches a hadith to this verse, so this article rests on the tafsir and the language the tafsir cites.",
+            "bn": "কুরতুবী কোনো উৎস ছাড়া একটি বর্ণনাও উল্লেখ করেছেন যে আয়িশা (রাঃ) নামাজে জামার নিচে 'তাহতাবিক' করতেন। তিনি এর অর্থ করেছেন, কোমরের কাপড় শক্ত করে বেঁধে নেওয়া। এখানে বর্ণনাটি এসেছে কেবল ক্রিয়াপদটির জন্য। এর কোনো মান জানানো হয়নি, আর এর উপর কিছু দাঁড় করানো হয়নি। মাহদাভীর বরাতে কুরতুবী হাসান ও অন্যদের থেকে শব্দটির কয়েকটি স্বরভেদও তালিকা করেছেন, আর তার একটিকে বলেছেন অনিয়মিত। এখানে দেখা কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেনি। তাই এ লেখার ভিত্তি তাফসীর, আর তাফসীর যে ভাষার সাক্ষ্য দেয়, সেটুকু।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Saying Returns to Beauty",
+          "bn": "সব মত ফেরে সৌন্দর্যে"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir, having listed these sayings, draws them together: all of them return to one thing, beauty and splendour, as Ibn 'Abbas said. Then he explains why. From its beauty, he says, the sky is raised high, clear and yet dense, strongly built, wide in its reaches, elegant in its splendour, crowned with the fixed and the moving stars, and adorned with the sun, the moon and the shining stars. That synthesis is his. Al-Qurtubi counts seven sayings and lists them without merging them.",
+            "bn": "ইবন কাসীর মতগুলো তুলে ধরার পর সেগুলোকে এক জায়গায় আনেন: এ সবই ফেরে একটি জিনিসে, সৌন্দর্য আর জৌলুস, যেমনটি ইবন আব্বাস (রাঃ) বলেছেন। তারপর কারণ বলেন। তাঁর ভাষায়, সৌন্দর্যের কারণেই আকাশ উঁচু, স্বচ্ছ অথচ ঘন, মজবুত গাঁথুনির, বিস্তৃত সীমানার, মনোরম জৌলুসের। স্থির আর চলমান তারার মুকুট তার মাথায়, আর সূর্য, চাঁদ ও উজ্জ্বল তারায় সে সাজানো। এই সমন্বয় ইবন কাসীরের নিজের। কুরতুবী সাতটি মত গুনেছেন, আর সেগুলোকে না মিলিয়ে আলাদা আলাদা রেখেছেন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an reaches a similar point from the loom: since the streaks are a fabric's beauty, some scholars read the verse as by the heaven full of beauty, grace, magnificence and perfection. One way to read the oath beside its answer, offered here as a reflection and not as any commentator's claim, is this. The listener is first shown a sky described, on every reading, as made with care, and only then told of speech that differs. The differing itself is the subject of 51:8 and 51:9.",
+            "bn": "মাআরিফুল কুরআন তাঁতের দিক থেকে কাছাকাছি সিদ্ধান্তে পৌঁছায়। ডোরাই যেহেতু কাপড়ের সৌন্দর্য, কিছু আলেম আয়াতের অর্থ করেছেন: শপথ সেই আকাশের, যা সৌন্দর্য, লাবণ্য, মহিমা আর পূর্ণতায় ভরা। শপথটিকে তার জবাবের পাশে রেখে পড়ার একটি উপায় আছে। এটি কোনো তাফসীরকারের দাবি নয়, এখানে শুধু চিন্তার খোরাক হিসেবে বলা। শ্রোতাকে আগে দেখানো হয় এমন এক আকাশ, প্রতিটি মতেই যা যত্ন করে গড়া। তারপরই জানানো হয় পরস্পরবিরোধী কথার খবর। সেই মতভেদের আলোচনা ৫১:৮ ও ৫১:৯ আয়াতের।"
+          },
+          {
+            "en": "The practical lesson is modest. The sky in this verse is not offered as a puzzle in astronomy; every view above concerns what a person can see of it or be told of it: its evenness, its stars, its lines, its strength. Looking up with attention is part of what the oath asks. And someone who has looked at a thing made that well may grow more careful that his own words about the Hereafter hold together, rather than pulling against each other like the talk the next verse describes.",
+            "bn": "এখান থেকে ব্যবহারিক শিক্ষাটা ছোট, কিন্তু স্পষ্ট। এ আয়াতে আকাশ জ্যোতির্বিদ্যার ধাঁধা হিসেবে আসেনি। উপরের প্রতিটি মত আকাশের এমন কিছু নিয়ে, যা মানুষ দেখতে পারে বা যার খবর তাকে দেওয়া হয়: তার সুষমতা, তার তারা, তার রেখা, তার মজবুতি। মন দিয়ে উপরের দিকে তাকানো এ শপথেরই দাবির অংশ। আর যে এত নিখুঁতভাবে গড়া কিছুর দিকে তাকিয়েছে, সে হয়তো আখিরাত নিয়ে নিজের কথার ব্যাপারে আরও সতর্ক হবে। তার কথা যেন এক সুরে থাকে, পরের আয়াতের বর্ণিত কথার মতো একে অন্যকে উল্টো দিকে না টানে।"
+          }
+        ]
+      }
+    ]
+  },
   "51:9": {
     "sections": [
       {

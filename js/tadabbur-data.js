@@ -54769,6 +54769,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Listen now, by choice, to the reminders you could ignore, because a Day is coming when everyone will hear the one call that no one can ignore.",
     "lessonBn": "যে নসিহত এড়িয়ে যাওয়া যায়, তা আজ নিজের ইচ্ছায় মন দিয়ে শুনুন। এমন দিন আসছে, যেদিন সবাই সেই ডাক শুনবে, যা কেউ এড়াতে পারবে না।"
+  },
+  "51:7": {
+    "reflectionEn": "Three words: by the heaven with its hubuk. The word comes from the loom. When a weaver has worked a cloth well, people say how finely he wove it, and the sky is sworn by as something woven like that: even, set with stars, its lines like the ripples wind leaves on sand and still water. The oath does not stay with the sky. Its answer, in the next verse, turns to those who hear it: you are in differing talk. Above them, a fabric without a loose thread; below, words that pull against each other. When did I last look up long enough to notice how well the sky is made? And does my own speech about what matters hold together as well?",
+    "reflectionBn": "মাত্র তিনটি শব্দ: শপথ হুবুক-বিশিষ্ট আকাশের। শব্দটা এসেছে তাঁতের ঘর থেকে। কোনো তাঁতি কাপড় ভালো করে বুনলে লোকে বলে, কী চমৎকার বুনেছে! আকাশের শপথও করা হয়েছে এমনই বোনা কিছুর মতো করে। সুষম, তারায় খচিত, আর তাতে রেখা, যেন বালু আর স্থির পানির উপর বাতাসের রেখে যাওয়া ঢেউ। শপথটা আকাশে থেমে থাকে না। পরের আয়াতে তার জবাব ফিরে আসে শ্রোতাদের দিকে: তোমরা পরস্পরবিরোধী কথায় পড়ে আছ। মাথার উপরে এমন বুনন, যার একটা সুতোও আলগা নয়। নিচে এমন কথা, যা একে অন্যকে উল্টো দিকে টানে। শেষ কবে এতক্ষণ আকাশের দিকে তাকিয়েছি যে চোখে পড়েছে কত নিখুঁত করে তা গড়া? আর জরুরি বিষয়ে আমার নিজের কথাগুলো কি ততটাই গোছানো?",
+    "pointsEn": [
+      "When did I last look at the sky with attention, and not only to check the weather?",
+      "What in the made world around me has grown so familiar that I no longer see the skill in it?",
+      "When I speak about the Qur'an and the Hereafter, do my words hold together, or do they shift with the company I keep?",
+      "Where do I say one thing about the Day of Recompense and live as if another were true?",
+      "What would change if one look at the night sky each day reminded me of the One who made it?"
+    ],
+    "pointsBn": [
+      "শুধু আবহাওয়া দেখার জন্য নয়, মন দিয়ে আকাশের দিকে শেষ কবে তাকিয়েছি?",
+      "চারপাশের সৃষ্টির কোন জিনিসটা এত চেনা হয়ে গেছে যে তার ভেতরের নিপুণতা আর চোখে পড়ে না?",
+      "কুরআন আর আখিরাত নিয়ে যখন কথা বলি, আমার কথাগুলো কি এক সুরে থাকে, নাকি সঙ্গী বদলালে কথাও বদলে যায়?",
+      "প্রতিদান দিবস নিয়ে মুখে এক কথা বলে কোথায় আমি এমনভাবে চলি, যেন সত্যটা অন্য কিছু?",
+      "প্রতিদিন রাতের আকাশে একবার তাকানো যদি আমাকে তার স্রষ্টার কথা মনে করিয়ে দেয়, তবে আমার জীবনে কী বদলাবে?"
+    ],
+    "lessonEn": "Look up at the well-made sky and let its order steady your speech about the truth, so that what you say of the Hereafter holds together.",
+    "lessonBn": "নিখুঁতভাবে গড়া আকাশের দিকে তাকান, আর তার শৃঙ্খলা দিয়ে সত্য নিয়ে নিজের কথাকে স্থির করুন, যাতে আখিরাত নিয়ে আপনার কথা এলোমেলো না হয়।"
   }
 };
 
