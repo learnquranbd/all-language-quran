@@ -318,5 +318,157 @@ Object.assign(TADABBUR_ARTICLES, {
         ]
       }
     ]
+  },
+  "105:4": {
+    "sections": [
+      {
+        "h": {
+          "en": "Thrown by the Flocks",
+          "bn": "ঝাঁকের হাতে ছোড়া পাথর"
+        },
+        "p": [
+          {
+            "en": "Tarmihim bi-hijaratin min sijjil: striking them with stones of sijjil. The Arabic has four words. Tarmihim, it throws at them; bi-hijaratin, with stones; min sijjil, of sijjil, a disputed word taken in turn below. The verse follows 105:3, where the Lord sends birds in flocks against the companions of the elephant, and it runs straight into 105:5, which says what became of them. The flocks, the elephant and the march belong to those entries; this entry stays with the throwing and the stones.",
+            "bn": "তারমীহিম বিহিজারাতিম মিন সিজ্জীল: তারা তাদের উপর সিজ্জীলের পাথর ছুড়ছিল। আরবিতে শব্দ মোটে চারটি। তারমীহিম, তাদের দিকে ছোড়ে; বিহিজারাহ, পাথর দিয়ে; মিন সিজ্জীল, সিজ্জীলের। এই শেষ শব্দটির অর্থ নিয়ে মুফাসসিরদের মধ্যে মতভেদ আছে, সামনের অংশগুলোতে একে একে তা দেখা হবে। আয়াতটি আসে ১০৫:৩-এর পরে, যেখানে রব হাতিওয়ালাদের বিরুদ্ধে ঝাঁকে ঝাঁকে পাখি পাঠান। আর এর পরেই ১০৫:৫, যা জানায় তাদের শেষ পরিণতি। ঝাঁক, হাতি আর অভিযানের কথা ওই আয়াতগুলোর আলোচনায়। এখানে কথা শুধু ছোড়া আর পাথর নিয়ে।"
+          },
+          {
+            "en": "At-Tabari restates the verse with its subject filled in: these birds, the ababil that Allah sent against the companions of the elephant, throw at them stones of sijjil. As-Sa'di's single line adds heat and reach: the birds carried heated stones of sijjil, threw them, and followed the far and the near among them, until they were put out and went still. Al-Muyassar joins this verse to the one before in one sentence and glosses sijjil in two words: clay turned to stone.",
+            "bn": "তাবারী আয়াতটি নতুন করে বলেন, কর্তাকে স্পষ্ট করে: আল্লাহ হাতিওয়ালাদের বিরুদ্ধে যে আবাবীল পাখি পাঠিয়েছিলেন, সেই পাখিরাই তাদের দিকে সিজ্জীলের পাথর ছুড়ছিল। সা'দীর এক লাইনে যোগ হয় উত্তাপ আর নাগাল। পাখিরা বয়ে এনেছিল সিজ্জীলের উত্তপ্ত পাথর, তা ছুড়ে মারল, আর তাদের দূরের-কাছের সবার পিছু নিল, শেষে তারা নিভে গেল, নিথর হয়ে পড়ল। মুয়াসসার এ আয়াত আর আগেরটি একটি বাক্যে জুড়ে দেয়, আর সিজ্জীলের অর্থ বলে দুই শব্দে: জমে পাথর হওয়া মাটি।"
+          },
+          {
+            "en": "The verb tarmi carries the prefix ta-, and al-Qurtubi explains why. The common reading is tarmihim with ta', because a company of birds is grammatically feminine. Al-A'raj and Talha read yarmihim with ya', and al-Qurtubi gives two ways to take it. On the first, the subject is Allah: He throws at them, and al-Qurtubi points for support to the words but it was Allah who threw, in 8:17. On the second, the subject is still the birds, since the word carries no feminine marker and its femininity is not real.",
+            "bn": "তারমী ক্রিয়ার শুরুতে আছে তা, আর কেন আছে তা কুরতুবী বুঝিয়ে দেন। সাধারণ কিরাআত তা দিয়ে তারমীহিম, কারণ পাখির দল ব্যাকরণে স্ত্রীলিঙ্গ। আ'রাজ ও তালহা পড়েছেন ইয়া দিয়ে, ইয়ারমীহিম। কুরতুবী এর দুটি ব্যাখ্যা দেন। প্রথমটিতে কর্তা আল্লাহ, তিনিই তাদের দিকে ছোড়েন। এর সমর্থনে তিনি ৮:১৭-এর কথা আনেন: বরং আল্লাহই ছুড়েছিলেন। দ্বিতীয়টিতে কর্তা তখনো পাখিরাই। কারণ শব্দটিতে স্ত্রীলিঙ্গের কোনো চিহ্ন নেই, আর এর স্ত্রীলিঙ্গ হওয়াটাও প্রকৃত অর্থে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sang and Gil, Stone and Clay",
+          "bn": "সাং আর গিল, পাথর আর মাটি"
+        },
+        "p": [
+          {
+            "en": "At-Tabari says he has explained sijjil elsewhere and here adds only voices he did not name there. The first group reads it as a Persian pair. From Ibn 'Abbas, through as-Suddi from 'Ikrima, he gives three wordings by different routes: clay in stones; sang wa gil; and, by Waki''s route, sijjil in Persian is sang and gil, stone and clay. 'Ikrima himself, through Sharqi, says sang wa gil, and Jabir ibn Sabit says that in the foreign tongue it is sang wa gil. At-Tabari grades none of these.",
+            "bn": "তাবারী বলেন, সিজ্জীলের ব্যাখ্যা তিনি অন্য জায়গায় দিয়েছেন। এখানে শুধু তাঁদের কথা যোগ করছেন, যাঁদের নাম সেখানে আসেনি। প্রথম দলের মতে এটি দুই ফারসি শব্দের জোড়। সুদ্দী থেকে ইকরিমা হয়ে ইবন আব্বাস (রাঃ)-এর সূত্রে ভিন্ন ভিন্ন পথে তিনি তিনটি ভাষ্য দেন: পাথরের ভেতরে মাটি; সাং ওয়া গিল; আর ওয়াকীর পথে, সিজ্জীল ফারসিতে সাং আর গিল, অর্থাৎ পাথর আর মাটি। শারকীর সূত্রে ইকরিমা নিজেও বলেন সাং ওয়া গিল। জাবির ইবন সাবিত বলেন, অনারব ভাষায় এটি সাং ওয়া গিল। তাবারী এর কোনোটিরই মান যাচাই করে কিছু বলেননি।"
+          },
+          {
+            "en": "Ibn Kathir's Arabic carries the same pair from another direction. Quoting Ibn Hisham, he reports that some commentators said sijjil was two Persian words that the Arabs made into one: sanj, meaning stone, and jil, meaning clay, so the stones were of these two kinds. He also gives as-Suddi's line from 'Ikrima from Ibn 'Abbas, clay in stones, sank wa kil, and says he has explained the word earlier. Ma'arif al-Qur'an, in English, calls sijjil a compound Persian word, made Arabic, from sang, stone, and gil, clay.",
+            "bn": "ইবন কাসীরের আরবি তাফসীরে একই জোড় আসে অন্য পথে। ইবন হিশামকে উদ্ধৃত করে তিনি জানান, কিছু মুফাসসির বলেছেন, সিজ্জীল আসলে দুটি ফারসি শব্দ, আরবরা যা জুড়ে এক করে নিয়েছে। সাঞ্জ মানে পাথর, জিল মানে মাটি। অর্থাৎ পাথরগুলো ছিল এই দুই উপাদানের। সুদ্দীর সূত্রে ইকরিমা হয়ে ইবন আব্বাস (রাঃ)-এর কথাটিও তিনি আনেন: পাথরের ভেতরে মাটি, সাঙ্ক ওয়া কিল। সঙ্গে বলেন, শব্দটির ব্যাখ্যা আগেই দেওয়া হয়েছে। মাআরিফুল কুরআন ইংরেজিতে বলে, সিজ্জীল দুই ফারসি শব্দ মিলে তৈরি, পরে আরবিতে ঢুকেছে: সাং মানে পাথর, গিল মানে মাটি।"
+          },
+          {
+            "en": "Ma'arif then adds a description of its own: ordinary clay rolled into small balls and baked hard, not heavy or hard like rock broken from a mountain. Al-Qurtubi, on this verse, sends the reader back to his full treatment of sijjil in Surat Hud. The shipped entry on 11:82, where the same word describes the stones rained on the people of Lut (AS), sets out a longer list of readings from at-Tabari and al-Qurtubi and leaves the question open.",
+            "bn": "এরপর মাআরিফ নিজের থেকে একটি বিবরণ যোগ করে: সাধারণ মাটি ছোট ছোট গুলি করে পুড়িয়ে শক্ত করা। পাহাড় থেকে ভেঙে আনা পাথরের মতো ভারী বা শক্ত নয়। কুরতুবী এ আয়াতে পাঠককে পাঠিয়ে দেন সূরা হূদে, যেখানে তিনি সিজ্জীল নিয়ে পুরো আলোচনা করেছেন। ১১:৮২-এর প্রকাশিত লেখায়, যেখানে একই শব্দে লূত (আঃ)-এর কওমের উপর বর্ষিত পাথরের কথা আছে, তাবারী ও কুরতুবী থেকে আরও লম্বা তালিকা আছে। প্রশ্নটি সেখানেও খোলা রাখা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Clay, Hardness, or a Record",
+          "bn": "মাটি, কাঠিন্য, নাকি লিখিত ফয়সালা"
+        },
+        "p": [
+          {
+            "en": "A second group says simply: of clay. At-Tabari gives it from Ibn 'Abbas through Qatada from 'Ikrima, from 'Ikrima through 'Umara ibn Abi Hafsa, and from Qatada through Ma'mar: it is of clay. This sits close to the Persian reading without naming Persian, and al-Muyassar's gloss, clay turned to stone, is close to both. As-Sa'di's line, heated stones of sijjil, leaves the word itself unglossed and adds only that the stones were hot.",
+            "bn": "দ্বিতীয় দল সোজা বলে: মাটির তৈরি। তাবারী কথাটি আনেন কাতাদা থেকে ইকরিমা হয়ে ইবন আব্বাস (রাঃ)-এর সূত্রে, উমারা ইবন আবী হাফসার সূত্রে ইকরিমা থেকে, আর মা'মারের সূত্রে কাতাদা থেকে: এটি মাটির। ফারসির নাম না নিলেও এ মত ফারসি ব্যাখ্যার খুব কাছে। মুয়াসসারের 'জমে পাথর হওয়া মাটি' দুটোরই কাছাকাছি। সা'দীর 'সিজ্জীলের উত্তপ্ত পাথর' শব্দটির অর্থ খোলে না, শুধু জানায় পাথরগুলো গরম ছিল।"
+          },
+          {
+            "en": "Ibn Hisham, quoted by Ibn Kathir, records a philologists' reading: Yunus the grammarian and Abu 'Ubayda told him that sijjil, among the Arabs, means the hard and solid. Al-Qurtubi opens instead with the dictionary as-Sihah, which reports that they said: stones of clay, baked in the fire of Jahannam, with the names of the people written on them. As-Sihah supports this from the verse about stones of clay, marked, at 51:33 and 51:34.",
+            "bn": "ইবন কাসীর ইবন হিশামের সূত্রে ভাষাবিদদের একটি মত তুলে আনেন। ইউনুস নাহবী ও আবু উবায়দা তাঁকে বলেছেন, আরবদের কাছে সিজ্জীল মানে কঠিন ও শক্ত। কুরতুবী অবশ্য শুরু করেন আস-সিহাহ অভিধান দিয়ে। সেখানে আছে, তাঁরা বলেছেন: মাটির পাথর, জাহান্নামের আগুনে পোড়ানো, যার গায়ে লেখা ছিল ওই লোকদের নাম। আস-সিহাহ এর সমর্থনে আনে মাটির চিহ্নিত পাথরের কথা, যা আছে ৫১:৩৩ ও ৫১:৩৪ আয়াতে।"
+          },
+          {
+            "en": "Two further readings in al-Qurtubi tie the word to writing and to fire. Az-Zajjaj said min sijjil means from what was written against them, that they would be punished with it, taking the word from sijill, a written record. Under it is said, al-Qurtubi gives another: from al-Jahim, the word being sijjin with its lam and nun exchanged, as the Arabs said usaylal for usaylan, and he quotes a line of Ibn Muqbil that has sijjin where sijjil is meant. The sources leave these readings side by side, and so does this article.",
+            "bn": "কুরতুবীর আরও দুটি ব্যাখ্যা শব্দটিকে জোড়ে লেখা আর আগুনের সঙ্গে। যাজ্জাজ বলেছেন, মিন সিজ্জীল মানে তাদের বিরুদ্ধে যা লিখে রাখা হয়েছিল, যে এ দিয়েই তাদের শাস্তি হবে। শব্দটি তিনি নেন সিজিল্ল থেকে, যার অর্থ লিখিত দলিল। 'বলা হয়' কথাটি দিয়ে কুরতুবী আরেকটি মত আনেন: এটি জাহীম থেকে, আসল শব্দ সিজ্জীন, লাম আর নূন অদলবদল হয়েছে। যেমন আরবরা উসাইলান না বলে বলেছে উসাইলাল। এর প্রমাণে তিনি ইবন মুকবিলের একটি পঙক্তি আনেন, যেখানে সিজ্জীলের জায়গায় এসেছে সিজ্জীন। উৎসগুলো এই মতগুলো পাশাপাশি রেখে দিয়েছে, এ লেখাও তা-ই করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Name for the Nearest Sky?",
+          "bn": "নিকটতম আসমানের নাম?"
+        },
+        "p": [
+          {
+            "en": "A third group looked upward. Al-Qurtubi reports 'Abd ar-Rahman ibn Abza: min sijjil means from the sky, and these are the stones that came down on the people of Lut (AS). At-Tabari, under the heading others said, gives Ibn Zayd: the lowest heaven is named sijjil, and it is what Allah sent down on the people of Lut. Through 'Amr ibn al-Harith he adds Sa'id ibn Abi Hilal, to whom it had reached that the birds came out of the sea and that sijjil is the lowest heaven.",
+            "bn": "তৃতীয় দলের দৃষ্টি উপরের দিকে। কুরতুবী আবদুর রহমান ইবন আবযার কথা আনেন: মিন সিজ্জীল মানে আসমান থেকে, আর এগুলো সেই পাথর, যা লূত (আঃ)-এর কওমের উপর নেমেছিল। তাবারী 'অন্যরা বলেছেন' শিরোনামে আনেন ইবন যায়দের কথা: দুনিয়ার আসমানের নাম সিজ্জীল, আর আল্লাহ লূতের কওমের উপর এটিই নামিয়েছিলেন। আমর ইবনুল হারিসের সূত্রে তিনি সাঈদ ইবন আবী হিলালের কথাও যোগ করেন। তাঁর কাছে খবর পৌঁছেছিল যে পাখিগুলো সমুদ্র থেকে বেরিয়েছিল, আর সিজ্জীল হলো দুনিয়ার আসমান।"
+          },
+          {
+            "en": "At-Tabari does not leave this one open. Of Ibn Zayd's saying he writes that he knows no sound basis for it in any report, in reason or in language, because the names of things are known only from a language in current use or from a report from Allah. His reason states a method: the meaning of a word in the Qur'an needs either the usage of the Arabs or a report behind it, not a guess that merely sounds likely.",
+            "bn": "এই মতটি তাবারী খোলা রাখেন না। ইবন যায়দের কথা সম্পর্কে তিনি লেখেন, কোনো বর্ণনায়, যুক্তিতে বা ভাষায় এর সঠিক হওয়ার কোনো ভিত্তি তাঁর জানা নেই। কারণ কোনো জিনিসের নাম জানা যায় কেবল প্রচলিত ভাষা থেকে, অথবা আল্লাহর দেওয়া খবর থেকে। তাঁর যুক্তির ভেতরে একটি নিয়ম আছে: কুরআনের কোনো শব্দের অর্থের পেছনে থাকতে হবে আরবদের ব্যবহার কিংবা কোনো বর্ণনা। শুনতে সম্ভব মনে হয়, এমন অনুমান যথেষ্ট নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Between a Lentil and a Chickpea",
+          "bn": "মসুর আর ছোলার মাঝামাঝি"
+        },
+        "p": [
+          {
+            "en": "On the size of the stones the reports stay close together. At-Tabari gives Musa ibn Abi 'A'isha relating from Abu l-Kunud: smaller than a chickpea and larger than a lentil. By another route Musa says it himself: the stones they were struck with were bigger than a lentil and smaller than a chickpea, and a third route, through 'Imran, has the same. Al-Qurtubi has the stone like a chickpea and above a lentil. Ibn Ishaq's account, given by at-Tabari and carried in Ibn Kathir, has stones like chickpeas and lentils.",
+            "bn": "পাথরের আকার নিয়ে বর্ণনাগুলো প্রায় এক জায়গায়। তাবারী মূসা ইবন আবী আয়িশার সূত্রে আবুল কুনূদের কথা আনেন: ছোলার চেয়ে ছোট, মসুর দানার চেয়ে বড়। আরেক পথে মূসা নিজেই বলেন, যে পাথর দিয়ে তাদের মারা হয়েছিল তা মসুরের চেয়ে বড়, ছোলার চেয়ে ছোট। ইমরানের মাধ্যমে তৃতীয় এক পথেও একই কথা। কুরতুবীর ভাষায় পাথরটি ছিল ছোলার মতো, মসুরের চেয়ে বড়। ইবন ইসহাকের বিবরণে, যা তাবারী দিয়েছেন এবং ইবন কাসীরেও আছে, পাথরগুলো ছোলা আর মসুরের মতো।"
+          },
+          {
+            "en": "Small, then, but what did they do? Ibn Ishaq's account says none of them struck a man but he perished, though not all were struck. Qatada, in at-Tabari, says nothing was struck but it was smashed. Al-Baghawi reports from Ibn Mas'ud and, with the name in brackets in the printed text, Ibn 'Abbas: the birds cried out and threw; then Allah sent a wind that struck the stones and added to their force, so that no stone fell on a man but it came out of his other side.",
+            "bn": "আকারে ছোট, কিন্তু কাজ কী করেছিল? ইবন ইসহাকের বিবরণে আছে, যাকেই পাথর লেগেছে সে-ই ধ্বংস হয়েছে, যদিও সবাইকে লাগেনি। তাবারীতে কাতাদা বলেন, যাতেই লেগেছে তা-ই চূর্ণ হয়েছে। বাগাভী বর্ণনা করেন ইবন মাসউদ (রাঃ) থেকে, আর ছাপা সংস্করণে বন্ধনীর ভেতরে থাকা নামে ইবন আব্বাস (রাঃ) থেকে: পাখিরা চিৎকার করে পাথর ছুড়ল। তারপর আল্লাহ এক বাতাস পাঠালেন, যা পাথরগুলোকে আঘাত করে তাদের জোর আরও বাড়িয়ে দিল। ফলে কারও গায়ে কোনো পাথর পড়লে তা অন্য পাশ দিয়ে বেরিয়ে যেত।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an adds the point that matters most: the pebbles had no destructive power in themselves; it was Allah who created that power in them. Its comparison, a force greater than a revolver's bullet, is Ma'arif's own simile, not a report. None of the sources here offers a physical explanation, and none is offered here. The reports give a size and an effect; the effect, Ma'arif says, came not from the clay but from Allah.",
+            "bn": "সবচেয়ে জরুরি কথাটি যোগ করে মাআরিফুল কুরআন: নুড়িগুলোর নিজের কোনো ধ্বংস করার ক্ষমতা ছিল না, সে ক্ষমতা আল্লাহ তাদের মধ্যে সৃষ্টি করেছিলেন। রিভলভারের গুলির চেয়েও বেশি জোরের যে তুলনা সেখানে আছে, তা মাআরিফের নিজের উপমা, কোনো বর্ণনা নয়। এখানকার কোনো উৎস ভৌত ব্যাখ্যা দেয়নি, এ লেখাও দেয় না। বর্ণনাগুলো জানায় পাথরের আকার আর তার ফল। আর মাআরিফ বলে, ফলটা এসেছে মাটি থেকে নয়, আল্লাহর কাছ থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The First Smallpox, as Reported",
+          "bn": "প্রথম গুটিবসন্ত, বর্ণনার ভাষায়"
+        },
+        "p": [
+          {
+            "en": "Several reports link the stones to a disease. At-Tabari gives 'Ikrima, through Hushaym from Husayn: the birds threw at them stones they carried, and when one struck a man, smallpox, al-judari, broke out on him; it was the first day smallpox was seen, and it was not seen before that day or after it. Al-Qurtubi gives 'Ikrima's words with only not seen before that day. He also reports Ibn 'Abbas: when a stone fell on one of them, his skin blistered, and that was the first smallpox.",
+            "bn": "কয়েকটি বর্ণনা পাথরগুলোকে একটি রোগের সঙ্গে জুড়ে দেয়। তাবারী হুশাইম থেকে হুসাইনের সূত্রে ইকরিমার কথা আনেন: পাখিরা সঙ্গে আনা পাথর তাদের দিকে ছুড়ছিল। কারও গায়ে লাগলেই তার শরীরে গুটিবসন্ত, আল-জুদারী, বেরিয়ে আসত। সেদিনই প্রথম গুটিবসন্ত দেখা গিয়েছিল, তার আগেও দেখা যায়নি, পরেও না। কুরতুবী ইকরিমার কথাটি আনেন শুধু 'সেদিনের আগে দেখা যায়নি' পর্যন্ত। তিনি ইবন আব্বাস (রাঃ)-এর কথাও আনেন: কারও গায়ে পাথর পড়লে তার চামড়ায় ফোসকা উঠত, আর সেটাই ছিল প্রথম গুটিবসন্ত।"
+          },
+          {
+            "en": "Ibn Ishaq, in both at-Tabari and Ibn Kathir, relates from Ya'qub ibn 'Utba that he was told that measles and smallpox were first seen in the land of the Arabs that year, and that bitter plants, harmal, colocynth and 'ushar, were first seen there that year too. Ibn Kathir adds that the same is narrated from 'Ikrima by a good route.",
+            "bn": "তাবারী ও ইবন কাসীর দুজনের কাছেই ইবন ইসহাক ইয়াকুব ইবন উতবা থেকে বর্ণনা করেন: তাঁকে বলা হয়েছে, আরবের মাটিতে হাম আর গুটিবসন্ত প্রথম দেখা গিয়েছিল সেই বছর। তেতো গাছপালা, হারমাল, মাকাল আর উশার, সেখানে প্রথম দেখা গিয়েছিল সেই বছরই। ইবন কাসীর যোগ করেন, ইকরিমা থেকেও ভালো সূত্রে এমনটাই বর্ণিত।"
+          },
+          {
+            "en": "These reports do not agree in every detail. 'Ikrima, in at-Tabari, says the disease was never seen after that day, while Ya'qub's report says only that it was first seen that year. They come from Companions, Successors and Ibn Ishaq's informants, and they are carried here as reports, with the names attached. This article makes no medical claim of its own. The verse itself says stones of sijjil; the smallpox belongs to the narrators who reported it.",
+            "bn": "এই বর্ণনাগুলো সব খুঁটিনাটিতে মেলে না। তাবারীতে ইকরিমা বলেন, সেদিনের পরে রোগটি আর কখনো দেখা যায়নি। অথচ ইয়াকুবের বর্ণনা শুধু বলে, সেই বছর তা প্রথম দেখা গিয়েছিল। এগুলো সাহাবি, তাবিঈ আর ইবন ইসহাকের সূত্রদের বর্ণনা। এখানে সেগুলো বর্ণনা হিসেবেই, নামসহ রাখা হলো। এ লেখা নিজের থেকে কোনো চিকিৎসাবিষয়ক দাবি করে না। আয়াত নিজে বলে সিজ্জীলের পাথর। গুটিবসন্তের কথা সেই বর্ণনাকারীদের, যাঁরা তা জানিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Stones Left Behind",
+          "bn": "পাথর যা রেখে গেল"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir collects the reports on the aftermath. 'Ata' ibn Yasar and others said that some died at once, while others fell apart limb by limb as they fled, Abraha among them, until he died in the land of Khath'am. Ibn Ishaq says Abraha was carried to San'a' shedding a fingertip at a time, like a fledgling, and did not die until his chest split open from his heart, as they claim. Qatada, in at-Tabari, has him reach his people and tell them before he died. Muqatil says Quraysh took great spoil.",
+            "bn": "পরের ঘটনার বর্ণনাগুলো ইবন কাসীর একত্র করেন। আতা ইবন ইয়াসার ও অন্যরা বলেন, কেউ কেউ সঙ্গে সঙ্গে মারা গেল, আর কেউ পালাতে পালাতে অঙ্গে অঙ্গে খসে পড়তে লাগল। আবরাহা ছিল এদের মধ্যে, শেষে খাস'আমের এলাকায় সে মারা যায়। ইবন ইসহাক বলেন, আবরাহাকে সান'আয় বয়ে নেওয়া হয়েছিল, পথে একটি একটি করে আঙুলের ডগা খসে পড়ছিল, শেষে সে পাখির ছানার মতো হয়ে গেল। আর যেমন তারা দাবি করে, তার বুক ফেটে হৃৎপিণ্ড বেরিয়ে না আসা পর্যন্ত সে মরেনি। তাবারীতে কাতাদার বর্ণনায় সে নিজের লোকদের কাছে পৌঁছে খবর দিয়ে তারপর মারা যায়। মুকাতিল বলেন, কুরাইশ প্রচুর গনিমত পেয়েছিল।"
+          },
+          {
+            "en": "No tafsir consulted here attaches a hadith to this verse; everything above comes from Companions, Successors and historians, not from words of the Prophet ﷺ. Something else needs saying plainly. The verse describes what befell one army at one moment: Abraha's Abyssinian Christian army, as the reports name it, marching on the House. It licenses nothing against any living person or community, not against Abyssinians or Ethiopians and not against Christians, and it gives nobody the right to cast any group of today as that army, or themselves as the birds.",
+            "bn": "এখানে দেখা কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদীস জোড়েনি। উপরের সব কথা সাহাবি, তাবিঈ আর ইতিহাসবিদদের, নবী ﷺ-এর বাণী নয়। আরেকটি কথা সোজাসুজি বলা দরকার। আয়াতটি একটি নির্দিষ্ট সময়ের একটি বাহিনীর পরিণতির কথা বলে: বর্ণনা অনুযায়ী আবরাহার হাবশি খ্রিস্টান বাহিনী, যারা কা'বার দিকে এগিয়ে আসছিল। আজকের কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। হাবশি বা ইথিওপীয়দের বিরুদ্ধে নয়, খ্রিস্টানদের বিরুদ্ধেও নয়। আজকের কোনো দলকে সেই বাহিনী বানানোর, কিংবা নিজেদের সেই পাখি ভাবার অধিকারও এ আয়াত কাউকে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Gives a Pebble Its Weight",
+          "bn": "নুড়িকে ভার দেন যিনি"
+        },
+        "p": [
+          {
+            "en": "Set the sources side by side and the pattern resembles the one at 105:3. On the plain sense they agree: the birds threw stones, the stones struck, and the army was undone. On the word sijjil they spread out: Persian stone and clay, plain clay, the hard and solid, clay baked in fire and inscribed, the nearest heaven, sijjin, a thing written against them. At-Tabari rejects one of these outright; the rest stand. A reader can hold the verse firmly without settling a word its early interpreters did not settle.",
+            "bn": "উৎসগুলো পাশাপাশি রাখলে ১০৫:৩-এর মতোই একটি ছক চোখে পড়ে। সরল অর্থে সবাই একমত: পাখিরা পাথর ছুড়েছিল, পাথর লেগেছিল, আর বাহিনীটি ধ্বংস হয়েছিল। সিজ্জীল শব্দে এসে মত ছড়িয়ে পড়ে: ফারসিতে পাথর আর মাটি, শুধুই মাটি, কঠিন ও শক্ত, আগুনে পোড়ানো নাম লেখা মাটি, দুনিয়ার আসমান, সিজ্জীন, তাদের বিরুদ্ধে লিখে রাখা ফয়সালা। তাবারী এর একটি সরাসরি নাকচ করেন, বাকিগুলো টিকে থাকে। প্রথম যুগের ব্যাখ্যাকারীরা যে শব্দের মীমাংসা করেননি, তার মীমাংসা না করেও একজন পাঠক আয়াতটি দৃঢ়ভাবে ধরে রাখতে পারেন।"
+          },
+          {
+            "en": "What the verse sets before a reader is a contrast in scale. An army came with an elephant; the reports have it answered by stones no bigger than a chickpea. Ma'arif says the power was not in the pebbles but created in them, and on one way of taking a reading al-Qurtubi reports, Allah Himself is the thrower. Either way the lesson points away from the stone. Whatever looks large in a life, and whatever looks small, takes its weight from the One who sends it.",
+            "bn": "আয়াতটি পাঠকের সামনে রাখে আকারের এক বৈপরীত্য। একটি বাহিনী এসেছিল হাতি নিয়ে। বর্ণনা বলে, তার জবাব এসেছিল ছোলার চেয়ে বড় নয় এমন পাথরে। মাআরিফ বলে, শক্তি নুড়ির ভেতরে নিজে থেকে ছিল না, তাতে তা সৃষ্টি করা হয়েছিল। আর কুরতুবীর জানানো এক কিরাআতের একটি ব্যাখ্যায় ছোড়ার কর্তা স্বয়ং আল্লাহ। যেভাবেই দেখুন, শিক্ষাটি পাথর থেকে দৃষ্টি সরিয়ে নেয়। জীবনে যা বড় দেখায়, আর যা ছোট দেখায়, সবকিছুর ভার আসে তাঁর কাছ থেকে, যিনি তা পাঠান।"
+          }
+        ]
+      }
+    ]
   }
 });

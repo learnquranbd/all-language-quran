@@ -58373,6 +58373,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "What you gather in life is what you carry: guard what you collect and never use your wealth or standing against the truth; the verse condemns no one living.",
     "lessonBn": "জীবনে যা জড়ো করবেন, তা-ই বয়ে বেড়াতে হবে। তাই কী জমাচ্ছেন সে ব্যাপারে সতর্ক থাকুন, আর নিজের সম্পদ বা মর্যাদা সত্যের বিরুদ্ধে কাজে লাগাবেন না। আয়াতটি আজকের কাউকে দোষী সাব্যস্ত করে না।"
+  },
+  "105:4": {
+    "reflectionEn": "Four words, and three of them are about stones: what was thrown, and what it was made of. The flocks of the verse before now throw, and what they throw is small. Reports put each stone between a lentil and a chickpea, and the word sijjil points, on most readings, to clay that had become stone. An army that came with an elephant was met by nothing larger than a pebble. The force was never in the size of the stone, nor in the bird that let it fall; it belonged to the One who sent both. What do I fear only because it looks large? And what do I trust only because it is mine, forgetting who decides what any stone can do?",
+    "reflectionBn": "চারটি শব্দ, তার তিনটিই পাথর নিয়ে: কী ছোড়া হলো, আর তা কিসের তৈরি। আগের আয়াতের ঝাঁকে ঝাঁকে পাখি এবার ছুড়ছে, আর যা ছুড়ছে তা খুবই ছোট। বর্ণনায় আছে, এক একটি পাথর মসুর দানার চেয়ে বড়, ছোলার চেয়ে ছোট। সিজ্জীল শব্দটি বেশির ভাগ ব্যাখ্যায় এমন মাটির কথা বলে, যা জমে পাথর হয়ে গেছে। হাতি নিয়ে যে বাহিনী এসেছিল, তাদের সামনে এলো নুড়ির চেয়ে বড় কিছু নয়। শক্তি পাথরের আকারে ছিল না, যে পাখি তা ফেলেছে তার ঠোঁটেও ছিল না। শক্তি ছিল তাঁর, যিনি দুটোকেই পাঠিয়েছেন। আমি কোন জিনিসকে ভয় করি শুধু তা বড় দেখায় বলে? আর কোন জিনিসের উপর ভরসা করি শুধু তা আমার বলে, অথচ ভুলে যাই, কোন পাথর কী করতে পারবে তা ঠিক করেন কে?",
+    "pointsEn": [
+      "What am I treating as too large to be stopped, and have I asked who decides how large anything really is?",
+      "Where am I leaning on my own numbers, money or equipment, the way the army leaned on its elephant?",
+      "When I see a means work, do I credit the means and forget the One who made it work?",
+      "When the exact sense of a Qur'anic word is disputed, can I hold firmly to what is clear without forcing the rest?",
+      "What would change in my fears if I believed that no stone, small or large, moves without His permission?"
+    ],
+    "pointsBn": [
+      "কোন জিনিসকে আমি এত বড় ভাবছি যে তাকে থামানো যাবে না? কোনো কিছু আসলে কত বড়, তা যে কে ঠিক করেন, সে প্রশ্ন কি কখনো করেছি?",
+      "বাহিনীটি যেমন হাতির উপর ভর করেছিল, আমি কোথায় তেমনি নিজের লোকবল, টাকা বা সরঞ্জামের উপর ভর করে আছি?",
+      "কোনো উপায় কাজে লাগতে দেখলে আমি কি উপায়টাকেই কৃতিত্ব দিই, আর যিনি তা কাজে লাগালেন তাঁকে ভুলে যাই?",
+      "কুরআনের কোনো শব্দের সঠিক অর্থ নিয়ে মতভেদ থাকলে, যা স্পষ্ট তা কি শক্ত করে ধরে রাখতে পারি, বাকিটা জোর করে না মিলিয়ে?",
+      "যদি সত্যিই বিশ্বাস করি যে ছোট-বড় কোনো পাথরই তাঁর অনুমতি ছাড়া নড়ে না, তাহলে আমার ভয়গুলোতে কী বদল আসবে?"
+    ],
+    "lessonEn": "Small stones of clay brought down an army that came with an elephant; the force was never in the stone or the bird, but in the One who sent them.",
+    "lessonBn": "মাটির ছোট ছোট পাথর হাতি নিয়ে আসা এক বাহিনীকে ধ্বংস করে দিল। শক্তি পাথরে বা পাখিতে ছিল না, ছিল তাঁর, যিনি সেগুলো পাঠিয়েছেন।"
   }
 };
 
