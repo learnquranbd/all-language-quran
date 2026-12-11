@@ -1499,6 +1499,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "83:23": {
+    "sections": [
+      {
+        "h": {
+          "en": "Three Words After the Bliss",
+          "bn": "নিয়ামতের পরে তিন শব্দ"
+        },
+        "p": [
+          {
+            "en": "'Ala al-ara'iki yanzurun: on the couches, looking. In the Arabic the verse is three words, a preposition with its noun and then a verb. It comes straight after 83:22, indeed the righteous will be in bliss, and names the first detail of that bliss. Before it, the passage followed the record of the righteous up to 'Illiyyun, from 83:18 to 83:21. Here it turns from the register to the people themselves, and shows first where they sit and what they do.",
+            "bn": "আলাল আরাইকি ইয়ানযুরূন: উঁচু আসনে বসে দেখতে থাকবে। আরবীতে আয়াতটি তিনটি শব্দের। প্রথমে একটি অব্যয় ও তার বিশেষ্য, তারপর একটি ক্রিয়া। এটি এসেছে ঠিক ৮৩:২২ আয়াতের পরে, যেখানে বলা হয়েছে নেককারেরা থাকবে নিয়ামতের মধ্যে। সেই নিয়ামতের প্রথম যে খুঁটিনাটি সূরা নাম ধরে বলে, তা এটাই। এর আগে ৮৩:১৮ থেকে ৮৩:২১ পর্যন্ত আলোচনা নেককারদের আমলনামাকে ইল্লিয়্যীন পর্যন্ত অনুসরণ করেছে। এখানে দৃষ্টি খাতা থেকে সরে মানুষগুলোর দিকে আসে। প্রথমেই দেখানো হয়, তাঁরা কোথায় বসে আছেন আর কী করছেন।"
+          },
+          {
+            "en": "The verb yanzurun, they look, has no object in the verse. It says that they look and stops there. The article on 83:22 noticed the gap and left it to this verse to weigh the answers. So this page has two tasks: to set out what the commentators understood by al-ara'ik, and to lay their answers about the looking side by side. They give three answers, and none of the three is chosen here.",
+            "bn": "ইয়ানযুরূন মানে তারা দেখে। কিন্তু আয়াতে এই ক্রিয়ার কোনো কর্ম নেই, কী দেখে তা বলা হয়নি। দেখার কথা বলেই আয়াত থেমে যায়। ৮৩:২২ আয়াতের প্রবন্ধ এই ফাঁকটি লক্ষ করেছিল এবং উত্তরগুলো যাচাইয়ের ভার এই আয়াতের ওপর রেখে দিয়েছিল। তাই এ পাতার কাজ দুটি। এক, আরাইক শব্দে তাফসীরকারেরা কী বুঝেছেন তা তুলে ধরা। দুই, দেখার বিষয়ে তাঁদের উত্তরগুলো পাশাপাশি রাখা। তাঁরা তিনটি উত্তর দেন, আর তিনটির কোনোটিকেই এখানে বেছে নেওয়া হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Raised, Covered and Furnished",
+          "bn": "উঁচু, আচ্ছাদিত, সুসজ্জিত আসন"
+        },
+        "p": [
+          {
+            "en": "On al-ara'ik the commentators agree in substance. Ibn Kathir writes wa hiya as-surur taht al-hijal: they are beds beneath canopies. Al-Qurtubi uses almost the same words, al-asirra fi al-hijal, beds within canopies. The Muyassar says only 'ala al-asirra, on beds. As-Sa'di looks at the bed rather than its cover: as-surur al-muzayyana bi-l-furush al-hisan, beds adorned with fine furnishings. The glosses do not compete. Each fills in part of one picture: a raised bed, covered over and well spread, on which a person sits at ease, in honour.",
+            "bn": "আরাইক শব্দের অর্থে তাফসীরকারদের মধ্যে মূল কথায় মিল আছে। ইবন কাসীর লেখেন, ওয়া হিয়াস সুরুরু তাহতাল হিজাল: এগুলো চাঁদোয়ার নিচে রাখা পালঙ্ক। কুরতুবী প্রায় একই শব্দ ব্যবহার করেন: আল আসিররাতু ফিল হিজাল, চাঁদোয়ার ভেতরের পালঙ্ক। মুয়াসসার শুধু বলে, আলাল আসিররা, পালঙ্কের ওপর। সা'দীর নজর আচ্ছাদনের চেয়ে পালঙ্কের দিকে: আস সুরুরুল মুযাইয়্যানাতু বিল ফুরুশিল হিসান, সুন্দর বিছানায় সাজানো পালঙ্ক। ব্যাখ্যাগুলো একে অন্যের প্রতিদ্বন্দ্বী নয়। প্রত্যেকে একই ছবির একেকটি অংশ ভরাট করে: উঁচু পালঙ্ক, ওপরে আচ্ছাদন, ভালো বিছানায় ঢাকা। তাতে একজন মানুষ সম্মানের সঙ্গে আরাম করে বসে আছেন।"
+          },
+          {
+            "en": "At-Tabari adds the material. He explains the verse as 'ala as-surur fi al-hijal min al-lu'lu' wa al-yaqut: on beds within canopies of pearl and ruby. He gives two reports behind it. From Mujahid, through Ibn Abi Najih: al-ara'ik are min al-lu'lu' wa al-yaqut, of pearl and ruby. And from Ibn 'Abbas (RA), through Mujahid, in a chain that runs through Waki' and Sufyan: al-ara'ik are as-surur fi al-hijal, beds within canopies. The second report gives Ibn Kathir's and al-Qurtubi's gloss almost word for word.",
+            "bn": "তাবারী এর সঙ্গে উপাদানের কথা যোগ করেন। তাঁর ব্যাখ্যা: আলাস সুরুরি ফিল হিজালি মিনাল লু'লুই ওয়াল ইয়াকূত, মুক্তা আর ইয়াকূতের তৈরি চাঁদোয়ার ভেতরের পালঙ্কে। এর পেছনে তিনি দুটি বর্ণনা আনেন। একটি মুজাহিদ থেকে, ইবন আবী নাজীহের সূত্রে: আরাইক হলো মুক্তা আর ইয়াকূতের। অন্যটি ইবন আব্বাস (রাঃ) থেকে, মুজাহিদের মাধ্যমে, যে সনদে ওয়াকী ও সুফিয়ান আছেন: আরাইক মানে চাঁদোয়ার ভেতরের পালঙ্ক। দ্বিতীয় বর্ণনাটি ইবন কাসীর আর কুরতুবীর ব্যাখ্যাকে প্রায় হুবহু ধারণ করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Gifts That Do Not Run Out",
+          "bn": "অফুরান দানের দিকে দৃষ্টি"
+        },
+        "p": [
+          {
+            "en": "The first answer is that they look at what Allah has given them. Al-Qurtubi puts it as ila ma a'adda Allahu lahum min al-karamat, at the honours Allah has prepared for them, and names three authorities for it: 'Ikrima, Ibn 'Abbas (RA) and Mujahid. Al-Baghawi words it as ila ma a'tahum Allahu min al-karama wa an-ni'ma, at what Allah has given them of honour and blessing. In his telling this is the plain reading, given without a name, and the other answer he records comes after it.",
+            "bn": "প্রথম উত্তর: আল্লাহ তাঁদের যা দিয়েছেন, তাঁরা তা-ই দেখবেন। কুরতুবী বলেন, ইলা মা আআদ্দাল্লাহু লাহুম মিনাল কারামাত, আল্লাহ তাঁদের জন্য যেসব সম্মান তৈরি করে রেখেছেন সেদিকে। এ মতের পক্ষে তিনি তিনজনের নাম আনেন: ইকরিমা, ইবন আব্বাস (রাঃ) ও মুজাহিদ। বাগাভীর ভাষায়, ইলা মা আতাহুমুল্লাহু মিনাল কারামাতি ওয়ান নি'মা, আল্লাহ তাঁদের যে সম্মান আর নিয়ামত দিয়েছেন সেদিকে। তাঁর কাছে এটিই সরল পাঠ, কারও নাম ছাড়াই তিনি এটি দেন। অন্য যে মত তিনি উল্লেখ করেন, তা আসে এর পরে।"
+          },
+          {
+            "en": "At-Tabari takes the same line and widens the list: ila ma a'tahum Allahu min al-karama wa an-na'im wa al-habra fi al-jinan, at what Allah has given them of honour, bliss and delight in the Gardens. Ibn Kathir opens with this reading too, under qila, it has been said: they look into their kingdom, mulkihim, and at what Allah has given them of good and favour, alladhi la yanqadi wa la yabid, which neither comes to an end nor perishes. His abridged English keeps both clauses.",
+            "bn": "তাবারীও একই পথে চলেন, তবে তালিকাটা একটু বড় করেন: ইলা মা আতাহুমুল্লাহু মিনাল কারামাতি ওয়ান নাঈমি ওয়াল হাবরাতি ফিল জিনান, জান্নাতে আল্লাহ তাঁদের যে সম্মান, নিয়ামত আর আনন্দ দিয়েছেন সেদিকে। ইবন কাসীরও এই মত দিয়ে শুরু করেন, কীলা শব্দ দিয়ে, অর্থাৎ বলা হয়েছে: তাঁরা নিজেদের রাজত্বের দিকে তাকাবেন, আর আল্লাহ তাঁদের যে কল্যাণ ও অনুগ্রহ দিয়েছেন তার দিকে। সেই অনুগ্রহ সম্পর্কে তিনি বলেন, আল্লাযী লা ইয়ানকাদী ওয়া লা ইয়াবীদ, যা শেষ হয় না, ধ্বংসও হয় না। তাঁর সংক্ষিপ্ত ইংরেজি সংস্করণে দুটি অংশই আছে।"
+          },
+          {
+            "en": "A small difference of verb runs through these glosses. Al-Qurtubi speaks of what Allah prepared, a'adda; at-Tabari, al-Baghawi and Ibn Kathir of what He gave, a'ta. One looks at the gift as something made ready before its owners arrived, the other as something already placed in their hands. Ibn Kathir's clause adds the note that removes the last worry of every worldly gift: this one will not run out.",
+            "bn": "এই ব্যাখ্যাগুলোর মধ্যে ক্রিয়াপদে ছোট একটা পার্থক্য আছে। কুরতুবী বলেন আল্লাহ যা তৈরি করে রেখেছেন, আআদ্দা। তাবারী, বাগাভী আর ইবন কাসীর বলেন তিনি যা দিয়েছেন, আতা। প্রথমটিতে দানটা যেন মালিকেরা পৌঁছানোর আগেই প্রস্তুত করা। দ্বিতীয়টিতে তা আগেই তাঁদের হাতে তুলে দেওয়া হয়েছে। দুনিয়ার প্রতিটি নিয়ামতের শেষ দুশ্চিন্তা হলো একদিন ফুরিয়ে যাওয়া। ইবন কাসীরের বাক্যটি সেই দুশ্চিন্তাও মুছে দেয়: এ দান ফুরাবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Opposite of a Veil",
+          "bn": "আড়ালের বিপরীত ছবি"
+        },
+        "p": [
+          {
+            "en": "The second answer is that they look at their Lord. Ibn Kathir gives it as his second qila: ila Allahi 'azza wa jall, at Allah, Mighty and Majestic. He then explains why the reading fits the passage. Wa hadha muqabalatun li-ma wusifa bihi ula'ika al-fujjar: this is the counterpart of what those wicked ones were described with, and he quotes 83:15, no, indeed from their Lord, that Day, they will be veiled. The surah, in this reading, answers a veil with a view.",
+            "bn": "দ্বিতীয় উত্তর: তাঁরা তাঁদের রবকে দেখবেন। ইবন কাসীর এটি দেন তাঁর দ্বিতীয় কীলা হিসেবে: ইলাল্লাহি আযযা ওয়া জাল্ল, মহান ও মহিমান্বিত আল্লাহর দিকে। তারপর তিনি ব্যাখ্যা করেন, আলোচনার ধারার সঙ্গে এ পাঠ কেন মেলে। ওয়া হাযা মুকাবালাতুন লিমা উসিফা বিহী উলাইকাল ফুজ্জার: পাপাচারীদের যে বিবরণ দেওয়া হয়েছিল, এটি তার বিপরীত চিত্র। এরপর তিনি ৮৩:১৫ উদ্ধৃত করেন: কখনো না, সেদিন তারা তাদের রব থেকে আড়ালে থাকবে। এই পাঠ অনুযায়ী সূরা এক আড়ালের জবাব দেয় দর্শন দিয়ে।"
+          },
+          {
+            "en": "He spells the contrast out: fa-dhakara 'an ha'ula'i annahum yubahuna an-nazara ila Allahi 'azza wa jall wa hum 'ala sururihim wa furushihim, so He mentioned of these that they are granted the looking at Allah while on their beds and their furnishings. Al-Qurtubi, closing his list with another qila, words it more richly: 'ala ara'iki afdalihi yanzuruna ila wajhihi wa jalalihi, on the couches of His favours, they look at His Face and His Majesty.",
+            "bn": "বৈপরীত্যটা তিনি খুলে বলেন: ফাযাকারা আন হাউলাই আন্নাহুম ইউবাহূনান নাযারা ইলাল্লাহি আযযা ওয়া জাল্লা ওয়া হুম আলা সুরুরিহিম ওয়া ফুরুশিহিম। অর্থাৎ এঁদের সম্পর্কে তিনি জানালেন, নিজেদের পালঙ্ক আর বিছানায় বসে থাকা অবস্থায় আল্লাহর দিকে তাকানোর অনুমতি এঁদের দেওয়া হবে। কুরতুবী তাঁর তালিকা শেষ করেন আরেকটি কীলা দিয়ে, আরও গভীর শব্দে: আলা আরাইকি আফদালিহী ইয়ানযুরূনা ইলা ওয়াজহিহী ওয়া জালালিহী, তাঁর অনুগ্রহের আসনে বসে তাঁরা তাকাবেন তাঁর চেহারা ও মহিমার দিকে।"
+          },
+          {
+            "en": "Two commentators hold both answers at once. As-Sa'di: yanzuruna ila ma a'adda Allahu lahum min an-na'im, wa yanzuruna ila wajhi rabbihim al-karim, they look at the bliss Allah has prepared for them, and they look at the Face of their Noble Lord. The Muyassar: on the beds they look ila rabbihim, wa ila ma a'adda lahum min khayrat, at their Lord and at the good things He has prepared for them. Ibn Kathir and al-Qurtubi introduce the reading with qila, it has been said; these two state it in their own voice.",
+            "bn": "দুজন তাফসীরকার দুটি উত্তরই একসঙ্গে রাখেন। সা'দী বলেন: ইয়ানযুরূনা ইলা মা আআদ্দাল্লাহু লাহুম মিনান নাঈম, ওয়া ইয়ানযুরূনা ইলা ওয়াজহি রাব্বিহিমুল কারীম। অর্থাৎ আল্লাহ তাঁদের জন্য যে নিয়ামত তৈরি রেখেছেন তা তাঁরা দেখবেন, আর দেখবেন তাঁদের মহান রবের চেহারা। মুয়াসসার বলে: পালঙ্কে বসে তাঁরা তাকাবেন ইলা রাব্বিহিম, ওয়া ইলা মা আআদ্দা লাহুম মিন খাইরাত, তাঁদের রবের দিকে আর তাঁদের জন্য তৈরি রাখা কল্যাণের দিকে। ইবন কাসীর আর কুরতুবী এ মত আনেন কীলা দিয়ে, অর্থাৎ বলা হয়েছে। এই দুজন বলেন নিজেদের কণ্ঠে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Muqatil Looks Elsewhere",
+          "bn": "মুকাতিলের দৃষ্টি অন্যদিকে"
+        },
+        "p": [
+          {
+            "en": "The third answer comes from Muqatil, and two commentators record it. Al-Qurtubi: wa qala Muqatil: yanzuruna ila ahl an-nar, and Muqatil said: they look at the people of the Fire. Al-Baghawi gives it with a sharper edge: wa qala Muqatil: yanzuruna ila 'aduwwihim kayfa yu'adhdhabun, Muqatil said: they look at their enemy, how they are punished. In this reading the look from the couches falls downward, on those who opposed the righteous, and the seat of honour is also a seat of safety from what they see.",
+            "bn": "তৃতীয় উত্তরটি মুকাতিলের, আর দুজন তাফসীরকার তা উল্লেখ করেছেন। কুরতুবী: ওয়া কালা মুকাতিল: ইয়ানযুরূনা ইলা আহলিন নার, মুকাতিল বলেছেন, তাঁরা জাহান্নামবাসীদের দিকে তাকাবেন। বাগাভী কথাটা আরও তীক্ষ্ণ করে আনেন: ওয়া কালা মুকাতিল: ইয়ানযুরূনা ইলা আদুওয়্যিহিম কাইফা ইউআযযাবূন, তাঁরা তাকাবেন তাঁদের শত্রুর দিকে, দেখবেন কীভাবে তাদের শাস্তি হচ্ছে। এই পাঠে আসন থেকে দৃষ্টি নেমে যায় নিচে, যারা নেককারদের বিরোধিতা করেছিল তাদের ওপর। সম্মানের আসনটি তখন নিরাপত্তারও আসন, যা তাঁরা দেখছেন তা থেকে তাঁরা মুক্ত।"
+          },
+          {
+            "en": "Al-Qurtubi then adds a saying attributed to the Prophet ﷺ on the same subject, which he says al-Mahdawi mentioned. He gives no chain, no collection and no grading, so it is only mentioned here, not quoted, and nothing in this article rests on it. Al-Qurtubi and al-Baghawi each set Muqatil's reading beside the first answer without choosing between them, and this page keeps it the same way.",
+            "bn": "এরপর কুরতুবী একই বিষয়ে নবী ﷺ-এর নামে বর্ণিত একটি কথা যোগ করেন। তিনি জানান, কথাটি মাহদাবী উল্লেখ করেছেন। তিনি কোনো সনদ দেননি, কোনো গ্রন্থের নাম দেননি, কোনো মানও বলেননি। তাই এখানে কেবল এর উল্লেখটুকু থাকল, উদ্ধৃতি নয়, আর এ প্রবন্ধের কোনো কথা এর ওপর দাঁড়িয়ে নেই। কুরতুবী ও বাগাভী দুজনেই মুকাতিলের মতটি প্রথম উত্তরের পাশে রেখেছেন, কোনোটিকে বেছে নেননি। এ পাতাও সেভাবেই রাখল।"
+          },
+          {
+            "en": "This needs saying plainly. Whatever the righteous look at in this reading, the verse describes a scene of the next life, as the commentators describe it. It licenses nothing against any living person or community. It does not tell anyone today who the enemy is, who is in the Fire, or who will sit on which couch. The verse names no group of this world, and this article names none. Those judgements belong to Allah alone, and no reader is asked to make them.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। এই পাঠে নেককারেরা যার দিকেই তাকান, আয়াত বর্ণনা করছে আখিরাতের একটি দৃশ্য, তাফসীরকারেরা যেভাবে তা বুঝেছেন। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। শত্রু কে, জাহান্নামে কে, কে কোন আসনে বসবে, আজ কাউকে তা বলে দেয় না। এ দুনিয়ার কোনো দলের নাম আয়াতে নেই, এ প্রবন্ধেও নেই। এসব ফয়সালা কেবল আল্লাহর। কোনো পাঠককে এগুলো করতে বলা হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Words, Twelve Verses On",
+          "bn": "বারো আয়াত পরে একই শব্দ"
+        },
+        "p": [
+          {
+            "en": "The three words return unchanged at 83:35, right after 83:34, where those who believed laugh at the disbelievers. The commentators' answers shift with the setting. There at-Tabari reads the look as at the disbelievers, who are in the Fire being punished, and al-Baghawi agrees. Ibn Kathir, who listed two readings here, gives only one there: at Allah, in answer to those who claimed the believers were astray. As-Sa'di and the Muyassar again join the gifts and the Face.",
+            "bn": "এই তিনটি শব্দ হুবহু আবার আসে ৮৩:৩৫ আয়াতে, ৮৩:৩৪ আয়াতের ঠিক পরে, যেখানে মুমিনরা কাফিরদের দেখে হাসে। প্রেক্ষাপট বদলালে তাফসীরকারদের উত্তরও সরে যায়। সেখানে তাবারী দৃষ্টিকে ধরেন কাফিরদের দিকে, যারা জাহান্নামে শাস্তি ভোগ করছে। বাগাভীও তাই বলেন। ইবন কাসীর এখানে দুটি মত দিয়েছিলেন, কিন্তু সেখানে দেন কেবল একটি: আল্লাহর দিকে, যারা মুমিনদের পথভ্রষ্ট বলত তাদের জবাবে। সা'দী আর মুয়াসসার সেখানেও নিয়ামত ও চেহারা, দুটিকে একসঙ্গে রাখেন।"
+          },
+          {
+            "en": "Set side by side, the two places show how the commentators read: each verse in the light of what stands just before it. After the bliss of 83:22, most of them start from the gifts; after the laughter of 83:34, two of them turn to the people of the Fire. The words themselves do not choose, and this page does not choose for them. What it can say is that no commentator consulted here argues against the other readings, and two of them hold the gifts and the sight of their Lord together.",
+            "bn": "দুটি জায়গা পাশাপাশি রাখলে বোঝা যায় তাফসীরকারেরা কীভাবে পড়েন: প্রতিটি আয়াতকে তার ঠিক আগের কথার আলোয়। ৮৩:২২ আয়াতের নিয়ামতের পরে তাঁদের অধিকাংশ শুরু করেন দানের কথা দিয়ে। ৮৩:৩৪ আয়াতের হাসির পরে দুজন ফেরেন জাহান্নামবাসীদের দিকে। শব্দগুলো নিজে কোনো একটিকে বেছে নেয় না, এ পাতাও তাদের হয়ে বেছে নেয় না। এটুকু বলা যায় যে এখানে দেখা কোনো তাফসীরকারই অন্য মতগুলোর বিরুদ্ধে যুক্তি দেননি। আর দুজন তো নিয়ামত ও রবের দর্শন একসঙ্গেই রেখেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Weighing Two Narrations",
+          "bn": "বর্ণনাগুলো কতটুকু বইতে পারে"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir supports his second reading by pointing back, kama taqaddama, as has preceded, to a narration from Ibn 'Umar (RA) on the ranks of the people of Paradise and what the lowest and the highest of them look upon. The text fetched names no collection. At-Tirmidhi records an Ibn 'Umar narration on that subject (3330), calls it gharib, and notes that some narrators give it as Ibn 'Umar's own words. So it is only mentioned here, unquoted, and nothing rests on it. No commentary consulted for this verse attaches a sound hadith to it.",
+            "bn": "ইবন কাসীর তাঁর দ্বিতীয় মতের সমর্থনে ইবন উমার (রাঃ)-এর একটি বর্ণনার দিকে ইঙ্গিত করেন, কামা তাকাদ্দামা, অর্থাৎ যা আগে গেছে। বিষয়টি জান্নাতবাসীদের স্তর, আর তাঁদের মধ্যে সবচেয়ে নিচের ও সবচেয়ে উপরের জন কী দেখবেন। যে লেখা আনা হয়েছে, তাতে কোনো হাদিসগ্রন্থের নাম নেই। তিরমিযী একই বিষয়ে ইবন উমার (রাঃ)-এর একটি বর্ণনা এনেছেন (৩৩৩০) এবং একে গরীব বলেছেন। তিনি আরও জানান, কোনো কোনো বর্ণনাকারী এটিকে ইবন উমারের নিজের কথা হিসেবে এনেছেন। তাই এখানে শুধু উল্লেখ থাকল, উদ্ধৃতি নয়, আর কোনো কথা এর ওপর দাঁড়িয়ে নেই। এ আয়াতের জন্য দেখা কোনো তাফসীরই এর সঙ্গে কোনো সহীহ হাদিস যুক্ত করেনি।"
+          },
+          {
+            "en": "A general narration, not tied to this verse, speaks of the sight of their Lord, and it is given here in summary only, not as a quotation. In summary: Suhayb's report in Sahih Muslim (181) says that when the people of Paradise have entered it, the veil is lifted, and nothing they were given is dearer to them than looking at their Lord. The report belongs to the Garden as a whole. It is not commentary on 83:23, and no commentator consulted here cites it for this verse.",
+            "bn": "একটি সাধারণ বর্ণনা, যা এ আয়াতের সঙ্গে বাঁধা নয়, রবের দর্শনের কথা বলে। এখানে তা উদ্ধৃতি হিসেবে নয়, কেবল সারসংক্ষেপে দেওয়া হলো। সারকথা: সহীহ মুসলিমে (১৮১) সুহাইব (রাঃ)-এর বর্ণনায় আছে, জান্নাতবাসীরা জান্নাতে প্রবেশ করার পর পর্দা সরিয়ে দেওয়া হবে, আর তাদের দেওয়া কোনো কিছুই তাদের কাছে রবের দিকে তাকানোর চেয়ে প্রিয় হবে না। বর্ণনাটি গোটা জান্নাতের কথা বলে। এটি ৮৩:২৩ আয়াতের ব্যাখ্যা নয়, আর এখানে দেখা কোনো তাফসীরকারও এ আয়াতের আলোচনায় এটি আনেননি।"
+          },
+          {
+            "en": "In another of Muslim's chains, Hammad ibn Salama adds that the Prophet ﷺ then recited 10:26: for those who did good is the best, and more. The narration explains that verse, not the verse here. It is brought here only because several commentators read 83:23 as including the sight of their Lord, and a reader may want to know where a sound report speaks of it. It does not settle which of the three answers this verse intends, and it is not offered as doing so.",
+            "bn": "মুসলিমের আরেকটি সনদে হাম্মাদ ইবন সালামা যোগ করেন, এরপর নবী ﷺ ১০:২৬ তিলাওয়াত করেন: যারা সৎকাজ করেছে তাদের জন্য আছে সর্বোত্তম প্রতিদান, এবং আরও বেশি। বর্ণনাটি সেই আয়াতের ব্যাখ্যা, এ আয়াতের নয়। এখানে আনা হয়েছে শুধু এ কারণে যে কয়েকজন তাফসীরকার ৮৩:২৩ আয়াতের অর্থে রবের দর্শনকে শামিল করেছেন। পাঠক জানতে চাইতে পারেন, কোনো সহীহ বর্ণনায় সে দর্শনের কথা কোথায় আছে। তিনটি উত্তরের কোনটি এ আয়াতের উদ্দেশ্য, বর্ণনাটি তা মীমাংসা করে না। সে দাবিও এখানে করা হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Eyes Learn to Rest",
+          "bn": "চোখ কোথায় থামতে শেখে"
+        },
+        "p": [
+          {
+            "en": "Each answer leaves the reader something to carry. If the righteous look at what they have been given, the verse shows gratitude at its fullest, a person who stops to see the gifts in front of him. Most of us rarely do that with what we already hold. If they look at their Lord, the verse sets the highest hope a believer can keep, and the report in Muslim says nothing given will be dearer. And if, with Muqatil, they look down on punishment, the seat is one of safety, and safety is a mercy.",
+            "bn": "প্রতিটি উত্তর পাঠকের হাতে কিছু না কিছু তুলে দেয়। নেককারেরা যদি তাঁদের পাওয়া নিয়ামতের দিকে তাকান, তবে আয়াত দেখায় পূর্ণ শুকরিয়ার ছবি: একজন মানুষ থেমে দাঁড়িয়ে সামনে রাখা দানগুলো দেখছেন। হাতে যা আছে, তার দিকে আমরা অনেকেই এভাবে কমই তাকাই। তাঁরা যদি তাঁদের রবকে দেখেন, তবে আয়াত মুমিনের সবচেয়ে উঁচু আশাটিকে সামনে রাখে। মুসলিমের বর্ণনা বলে, দেওয়া কোনো কিছুই এর চেয়ে প্রিয় হবে না। আর মুকাতিলের মতে তাঁরা যদি নিচে শাস্তির দিকে তাকান, তবে আসনটি নিরাপত্তার আসন। সেই নিরাপত্তাও আল্লাহর রহমত।"
+          },
+          {
+            "en": "The verse pictures rest with open eyes. In this life a person can spend his hours of ease looking at things that leave him emptier, and call it rest. The couches of 83:23 suggest another kind: rest in which the eyes are filled with what is good. A reader can begin that now, in small ways: looking at a gift long enough to thank for it, turning the eyes from what would shame him, and letting prayer be where his attention settles.",
+            "bn": "আয়াতটি বিশ্রামের যে ছবি আঁকে, তাতে চোখ খোলা। এ দুনিয়ায় মানুষ আরামের সময়গুলো এমন জিনিস দেখে কাটাতে পারে, যা মনকে আরও খালি করে দেয়, আর সেটাকেই বিশ্রাম বলে। ৮৩:২৩ আয়াতের আসনগুলো অন্য রকম বিশ্রামের কথা বলে, যেখানে চোখ ভরে থাকে ভালো কিছুতে। এর শুরুটা এখনই, ছোট ছোট উপায়ে করা যায়। কোনো নিয়ামতের দিকে এতক্ষণ তাকানো, যাতে শুকরিয়া আদায় হয়। লজ্জায় ফেলবে এমন জিনিস থেকে চোখ ফিরিয়ে নেওয়া। আর নামাজকে এমন জায়গা বানানো, যেখানে মনোযোগ এসে থিতু হয়।"
+          },
+          {
+            "en": "One caution belongs at the end. The verse describes al-abrar, the righteous, and gives no one the right to seat himself on those couches, or to say who will sit there and who will be looked down upon. What is left to the reader is hope and work: to want the seat, to ask Allah for the sight that the narration calls dearest, and to leave every final judgement, his own included, with Allah.",
+            "bn": "শেষে একটি সতর্কতা। আয়াত বর্ণনা করছে আবরার, অর্থাৎ নেককারদের। কেউ নিজেকে ওই আসনে বসিয়ে নেবে, কিংবা কে সেখানে বসবে আর কাকে নিচে দেখা হবে তা বলে দেবে, এমন অধিকার আয়াত কাউকে দেয় না। পাঠকের জন্য থাকে আশা আর আমল। সেই আসন চাওয়া, যে দর্শনকে বর্ণনাটি সবচেয়ে প্রিয় বলেছে তা আল্লাহর কাছে চাওয়া, আর নিজের ব্যাপারসহ সব চূড়ান্ত ফয়সালা আল্লাহর হাতে ছেড়ে দেওয়া।"
+          }
+        ]
+      }
+    ]
+  },
   "83:25": {
     "sections": [
       {

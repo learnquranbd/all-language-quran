@@ -57757,6 +57757,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Small dealings are raised for a tremendous Day. Weigh today's slight things against that Day, and fear it for yourself before you think of anyone else.",
     "lessonBn": "ছোট ছোট লেনদেনও ওঠানো হবে এক মহা দিবসের জন্য। আজকের সামান্য জিনিসগুলো সেদিনের পাল্লায় মেপে দেখুন, আর অন্য কারও কথা ভাবার আগে নিজের জন্য সেদিনকে ভয় করুন।"
+  },
+  "83:23": {
+    "reflectionEn": "After the record comes the rest. The righteous sit on raised couches, and the verse says only that they look. It does not say at what, and the commentators give more than one answer: at the honour and bounty prepared for them, at their Lord, or, in one reading, at the people of the Fire. The verse leaves the gaze open, and that openness turns the question back on me. What fills my eyes now, in the hours I call rest? The seat of ease in that world is pictured with eyes awake, not closed in boredom. What would I want to be looking at then, and am I learning to look at it now?",
+    "reflectionBn": "আমলনামার কথা শেষ, এবার বিশ্রামের ছবি। নেককার মানুষেরা উঁচু আসনে বসে আছেন, আর আয়াত শুধু বলছে, তাঁরা দেখছেন। কী দেখছেন, তা বলা নেই। তাফসীরকারেরা একাধিক উত্তর দেন: তাঁদের জন্য তৈরি রাখা সম্মান আর নিয়ামত, তাঁদের রব, আবার এক মতে জাহান্নামের অধিবাসীরা। দৃষ্টির লক্ষ্য আয়াত খোলা রেখেছে, আর সেই খোলা জায়গাটাই প্রশ্নটা আমার দিকে ফিরিয়ে দেয়। যে সময়টাকে আমি বিশ্রাম বলি, তখন আমার চোখ ভরে থাকে কী দিয়ে? ওই জগতের আরামের আসনে চোখ খোলা, সজাগ; একঘেয়েমিতে বুজে আসা চোখ নয়। তখন আমি কী দেখতে চাইব? আর সেটা দেখার অভ্যাস কি এখন থেকেই গড়ছি?",
+    "pointsEn": [
+      "When I sit down to rest at the end of a day, what do my eyes go looking for, and does it leave me lighter or emptier?",
+      "Which of the gifts I already have have I not truly looked at, with thanks, in a long while?",
+      "If the highest thing that seat can hold is to look upon the One who gave it, how much of my looking now turns my heart towards Him?",
+      "Is there something I keep looking at that I would not want set before me on that Day?",
+      "Do I picture the reward only as something to own, or also as rest with my eyes open to what Allah has prepared?"
+    ],
+    "pointsBn": [
+      "দিনের শেষে বিশ্রাম নিতে বসলে আমার চোখ কী খুঁজে বেড়ায়? তাতে মন হালকা হয়, নাকি আরও ফাঁকা লাগে?",
+      "যে নিয়ামতগুলো আমার হাতে এখনই আছে, তার কোনটার দিকে অনেক দিন শুকরিয়ার চোখে তাকাইনি?",
+      "সেই আসনের সবচেয়ে বড় পাওয়া যদি হয় দাতার দিকেই তাকানো, তবে আজ আমার দেখার কতটুকু আমার মনকে তাঁর দিকে ফেরায়?",
+      "এমন কিছু কি আছে, যার দিকে আমি বারবার তাকাই, অথচ সেদিন তা আমার সামনে রাখা হোক, এটা চাই না?",
+      "পুরস্কারকে কি আমি শুধু মালিকানা হিসেবে ভাবি, নাকি এমন বিশ্রাম হিসেবেও, যেখানে আল্লাহর তৈরি রাখা সবকিছুর দিকে চোখ খোলা থাকে?"
+    ],
+    "lessonEn": "The righteous rest on couches, looking at what Allah has given them and, several commentators say, at their Lord. Train your eyes now on what you would want to see then.",
+    "lessonBn": "নেককারেরা উঁচু আসনে বসে দেখবেন আল্লাহর দেওয়া নিয়ামত, আর কয়েকজন তাফসীরকারের মতে তাঁদের রবকেও। তখন যা দেখতে চান, এখন থেকেই চোখকে সেদিকে অভ্যস্ত করুন।"
   }
 };
 
