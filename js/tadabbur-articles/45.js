@@ -1363,6 +1363,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "45:20": {
+    "sections": [
+      {
+        "h": {
+          "en": "Seven Words After a Command",
+          "bn": "এক আদেশের পর সাতটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Hadha basa'iru li-n-nas, wa hudan wa rahmatun li-qawmin yuqinun: this is insight for people, and guidance and mercy for a people who are certain. In Arabic the verse is seven words. It has one subject, the pointing word hadha, this, and three things said of it: basa'ir, insights; huda, guidance; and rahma, mercy. On its surface it also names two sets of recipients: an-nas, people at large, and a narrower qawm, a people marked by certainty.",
+            "bn": "হাযা বাসাইরু লিন্নাসি ওয়া হুদান ওয়া রাহমাতুন লিকাওমিন ইউকিনূন: এ হলো মানুষের জন্য অন্তর্দৃষ্টি, আর দৃঢ় বিশ্বাসী লোকদের জন্য হিদায়াত ও রহমত। আরবিতে আয়াতটি সাতটি শব্দের। উদ্দেশ্য একটাই, ইঙ্গিতবাচক শব্দ হাযা, অর্থাৎ এ। তার সম্পর্কে বলা হয়েছে তিনটি কথা: বাসাইর, অন্তর্দৃষ্টিসমূহ; হুদা, হিদায়াত; আর রাহমা, রহমত। বাহ্যিক গঠনে প্রাপকও দুই দল। একদিকে আন-নাস, সাধারণভাবে সব মানুষ। অন্যদিকে একটি সরু দল, এমন এক কওম যাদের পরিচয় ইয়াকীন।"
+          },
+          {
+            "en": "The verse comes straight after a command and its reason. In 45:18 the Prophet ﷺ is told that he has been set on a shari'a, a way, of the matter, and is to follow it and not the desires of those who do not know. 45:19 gives the reason and ends on Allah as the ally of the muttaqin; that verse has its own article. Here the attention moves from the one commanded to what he was given, and the commentators first settle which this is meant.",
+            "bn": "আয়াতটি এসেছে একটি আদেশ আর তার কারণের ঠিক পরে। ৪৫:১৮ আয়াতে নবী ﷺ-কে বলা হয়েছে, তাঁকে দ্বীনের এক শরীয়তের উপর দাঁড় করানো হয়েছে। তিনি তা-ই মেনে চলবেন, যারা জানে না তাদের খেয়ালখুশি নয়। ৪৫:১৯ আয়াত সে আদেশের কারণ বলে, আর শেষ হয় এ কথায় যে আল্লাহ মুত্তাকীদের অভিভাবক। সে আয়াতের আলাদা প্রবন্ধ আছে। এখানে দৃষ্টি সরে যায় যাঁকে আদেশ দেওয়া হলো তাঁর থেকে, তাঁকে যা দেওয়া হলো তার দিকে। তাই তাফসীরকারেরা প্রথমেই ঠিক করেন, এ বলতে কোনটি বোঝানো হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "This, Meaning the Book",
+          "bn": "এ মানে এই কিতাব"
+        },
+        "p": [
+          {
+            "en": "Every commentator consulted reads hadha as the Qur'an. Ibn Kathir says it in two words, ya'ni al-Qur'an, he means the Qur'an, and his English abridgement adds that the phrase is in reference to the Qur'an. Al-Baghawi says the same, and as-Sa'di fills it out as the noble Qur'an and the wise Reminder. At-Tabari is the most specific: this Book which We sent down to you, O Muhammad. The Muyassar keeps nearly his wording, and at-Tabari reports Ibn Zayd answering with one word: the Qur'an.",
+            "bn": "যতজন তাফসীরকারের লেখা দেখা হয়েছে, সবাই হাযা বলতে কুরআন বুঝেছেন। ইবন কাসীর দুটি শব্দেই সেরে নেন: ইয়া'নিল কুরআন, অর্থাৎ কুরআন। তাঁর ইংরেজি সংক্ষিপ্ত সংস্করণও যোগ করে, কথাটি কুরআনকে লক্ষ্য করে। বাগাভীও তা-ই বলেন। সা'দী একে একটু বিস্তার করেন: সম্মানিত কুরআন আর প্রজ্ঞাময় যিকর। তাবারী সবচেয়ে নির্দিষ্ট: হে মুহাম্মাদ, এ সেই কিতাব যা আমি তোমার উপর নাযিল করেছি। মুয়াসসার প্রায় তাঁরই ভাষা রেখেছে। আর তাবারী ইবন যায়দ থেকে বর্ণনা করেন, তিনি একটিমাত্র শব্দে জবাব দিয়েছিলেন: কুরআন।"
+          },
+          {
+            "en": "Al-Qurtubi adds the grammar and a variant. Hadha basa'ir, he says, is ibtida' wa khabar, a subject and its predicate: this which I sent down to you is proofs and evidences. Anyone can see that the pointing word is singular and the predicate plural, so that one Book is called many insights. Al-Qurtubi then notes, naming no reader, that it was also read hadhihi basa'ir, these are insights, which he explains as these verses. The text as commonly recited has hadha; the variant is only recorded here.",
+            "bn": "কুরতুবী যোগ করেন ব্যাকরণ আর একটি ভিন্ন কিরাআত। তিনি বলেন, হাযা বাসাইর হলো ইবতিদা ও খবর, উদ্দেশ্য আর বিধেয়: আমি তোমার উপর যা নাযিল করেছি তা প্রমাণ ও দলিল। যে কেউ দেখতে পান, ইঙ্গিতবাচক শব্দটি একবচন আর বিধেয় বহুবচন। একটি কিতাবকে বলা হচ্ছে বহু অন্তর্দৃষ্টি। এরপর কুরতুবী কোনো কারীর নাম না বলে জানান, একে হাযিহি বাসাইরও পড়া হয়েছে, অর্থাৎ এগুলো অন্তর্দৃষ্টি। তাঁর ব্যাখ্যায় এগুলো মানে এই আয়াতগুলো। সাধারণত যে পাঠ তিলাওয়াত হয় তাতে আছে হাযা। ভিন্ন পাঠটির শুধু উল্লেখ রইল এখানে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seeing Truth Apart From Falsehood",
+          "bn": "হক থেকে বাতিল আলাদা করে দেখা"
+        },
+        "p": [
+          {
+            "en": "Basa'ir is the plural of basira, and at-Tabari says so in those words. He explains it by what it lets people do: yubsiruna bihi al-haqq min al-batil, by it they see the truth apart from falsehood, and by it they know sabil ar-rashad, the way of right guidance. His verb yubsiruna, they see, comes from the same root as basa'ir. The Muyassar repeats both clauses. On this gloss the Qur'an is less a thing to be looked at than the light by which people see.",
+            "bn": "বাসাইর হলো বাসীরা শব্দের বহুবচন, তাবারী ঠিক এ কথাই বলেন। শব্দটি মানুষকে কী করতে দেয়, তা দিয়েই তিনি এর ব্যাখ্যা করেন: ইউবসিরূনা বিহিল হাক্কা মিনাল বাতিল। এর দ্বারা তারা হককে বাতিল থেকে আলাদা করে দেখে। আর এর দ্বারা চেনে সাবীলুর রাশাদ, সঠিক দিশার পথ। তাঁর ক্রিয়াপদ ইউবসিরূন, তারা দেখে, এসেছে বাসাইরের ধাতু থেকেই। মুয়াসসার দুটি অংশই হুবহু রেখেছে। এ ব্যাখ্যায় কুরআন শুধু তাকিয়ে দেখার জিনিস নয়। কুরআন সেই আলো, যার সাহায্যে মানুষ দেখে।"
+          },
+          {
+            "en": "Al-Baghawi and al-Qurtubi give the word a practical edge. Al-Baghawi calls the basa'ir ma'alim, landmarks, for people in the hudud and the ahkam, the limits and the rulings, by which they see. Al-Qurtubi uses the same phrase and puts two words before it: barahin wa dala'il, proofs and evidences. A landmark is what a traveller checks to know where he stands. In their reading the insights include knowing where the limits lie and what is required, not only knowing what is true.",
+            "bn": "বাগাভী ও কুরতুবী শব্দটিকে বাস্তব জীবনের দিকে টানেন। বাগাভী বাসাইরকে বলেন মাআলিম, চিহ্ন বা নিশানা, যা মানুষকে হুদূদ ও আহকাম, মানে সীমারেখা আর বিধানের ব্যাপারে পথ দেখায়, আর এগুলোর সাহায্যে তারা দেখে। কুরতুবীও একই কথা বলেন, তবে আগে দুটি শব্দ জুড়ে দেন: বারাহীন ও দালাইল, প্রমাণ ও দলিল। পথিক নিজের অবস্থান বুঝতে যে নিশানা মিলিয়ে নেয়, মাআলিম তেমন জিনিস। তাঁদের ব্যাখ্যায় অন্তর্দৃষ্টি মানে শুধু কোনটা সত্য তা জানা নয়। সীমা কোথায়, আর কী করা জরুরি, সেটা জানাও এর ভেতরে পড়ে।"
+          },
+          {
+            "en": "As-Sa'di widens it again. By the Qur'an, he says, tabsira, insight, comes to people fi jami' al-umur, in all matters. The glosses do not compete. At-Tabari and the Muyassar speak of telling truth from falsehood and finding the right way; al-Baghawi and al-Qurtubi of proofs and landmarks in law; as-Sa'di of insight in everything. Each commentator stresses a different part of the same seeing, and the plural basa'ir has room for all of them.",
+            "bn": "সা'দী পরিধিটা আবার বড় করেন। তিনি বলেন, কুরআনের দ্বারা মানুষ তাবসিরা, অর্থাৎ অন্তর্দৃষ্টি পায় ফী জামী'ইল উমূর, সব বিষয়ে। ব্যাখ্যাগুলো একে অন্যের প্রতিদ্বন্দ্বী নয়। তাবারী ও মুয়াসসারের কথা হক আর বাতিল আলাদা করা আর সঠিক পথ চেনা নিয়ে। বাগাভী ও কুরতুবীর কথা বিধানের প্রমাণ ও নিশানা নিয়ে। সা'দীর কথা সব কিছুতে অন্তর্দৃষ্টি নিয়ে। একই দেখার ভিন্ন ভিন্ন দিকে প্রত্যেকে জোর দেন, আর বহুবচন বাসাইর শব্দে সবার জায়গা হয়ে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Eyes Inside the Chest",
+          "bn": "বুকের ভেতরের চোখ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari closes his gloss with a report from Ibn Zayd, through Yunus and Ibn Wahb. On the words this is insight and guidance and mercy, Ibn Zayd said: the Qur'an. Then he said: all of this is only in the heart, and hearing and sight are in the heart. He recited 22:46, it is not the eyes that are blinded, but blinded are the hearts which are within the breasts, and added that this is not the sight of this world, nor its hearing.",
+            "bn": "তাবারী তাঁর ব্যাখ্যা শেষ করেন ইবন যায়দের একটি বর্ণনা দিয়ে, যা এসেছে ইউনুস ও ইবন ওয়াহবের সূত্রে। এ হলো অন্তর্দৃষ্টি, হিদায়াত ও রহমত, এই কথার ব্যাপারে ইবন যায়দ বলেন: কুরআন। তারপর বলেন, এর সবটাই কেবল অন্তরে। শোনা আর দেখাও অন্তরে। তিনি ২২:৪৬ আয়াত পাঠ করেন: চোখ অন্ধ হয় না, অন্ধ হয় বুকের ভেতরের অন্তর। তারপর যোগ করেন, এ দুনিয়ার চোখের দেখা নয়, দুনিয়ার কানের শোনাও নয়।"
+          },
+          {
+            "en": "His remark bears on what basa'ir means. The insight spoken of is not a matter of the eyes, which work for believer and denier alike. It is a seeing done in the heart, and a heart can be blind while the eyes are sound. Read with Ibn Zayd's words, that is one way to understand how the same recited verses can be insight to one listener and pass another by. The Qur'an uses the same root in 6:104: insights have come from your Lord, so whoever sees does so for himself, and whoever is blind, it is against himself.",
+            "bn": "বাসাইর শব্দের অর্থ বোঝায় তাঁর কথাটি কাজে লাগে। এখানে যে অন্তর্দৃষ্টির কথা, তা চোখের ব্যাপার নয়। চোখ তো মু'মিন আর অস্বীকারকারী দুজনেরই সমান কাজ করে। এ দেখা ঘটে অন্তরে, আর চোখ ভালো থাকলেও অন্তর অন্ধ হতে পারে। ইবন যায়দের কথার আলোয় বোঝা যায়, একই তিলাওয়াত কেন এক শ্রোতার কাছে অন্তর্দৃষ্টি হয়ে ওঠে আর আরেকজনকে ছুঁয়েও যায় না। এটা বোঝার একটি পথ মাত্র। ৬:১০৪ আয়াতে কুরআন একই ধাতু ব্যবহার করেছে: তোমাদের রবের কাছ থেকে অন্তর্দৃষ্টি এসেছে। যে দেখবে, নিজের জন্যই দেখবে। আর যে অন্ধ থাকবে, তার দায় তার নিজের উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "All People, Then the Certain",
+          "bn": "সব মানুষ, তারপর বিশ্বাসীরা"
+        },
+        "p": [
+          {
+            "en": "Why does the circle narrow from people to a people who are certain? At-Tabari explains it as a singling out. Allah, he says, singled out the certain as those for whom it is insight, guidance and mercy, because they are the ones who benefited from it, unlike those of the people of kufr who denied it, for whom it was 'aman, blindness, and grief. His sentence includes basa'ir among what the certain receive, so on his reading the narrowing is about who benefits, not about who is addressed.",
+            "bn": "মানুষ থেকে বৃত্তটা কেন ছোট হয়ে দৃঢ় বিশ্বাসী লোকদের দিকে এলো? তাবারী একে দেখেন বিশেষভাবে বেছে নেওয়া হিসেবে। তিনি বলেন, আল্লাহ ইয়াকীনওয়ালাদের আলাদা করে উল্লেখ করেছেন, এ কিতাব তাদের জন্য অন্তর্দৃষ্টি, হিদায়াত ও রহমত। কারণ উপকার তারাই পেয়েছে। কুফরের লোকদের মধ্যে যারা একে অস্বীকার করেছিল, তারা পায়নি। তাদের জন্য তা ছিল আমা, অন্ধত্ব, আর দুঃখ। লক্ষ করুন, তাঁর বাক্যে বাসাইরও ইয়াকীনওয়ালাদের প্রাপ্তির তালিকায় আছে। তাই তাঁর ব্যাখ্যায় বৃত্ত ছোট হয়েছে কে উপকার পেল সেই হিসাবে, কাকে সম্বোধন করা হলো সেই হিসাবে নয়।"
+          },
+          {
+            "en": "At-Tabari cites no verse for his last words, but they recall 41:44, where the Qur'an is guidance and healing for those who believe and blindness upon those who do not. As-Sa'di reads the two halves as two effects. Insight comes by the Qur'an to people in all matters, and through it the benefit reaches the believers, as guidance and mercy. He ends with the other side: by it the proof is established against whoever persists and is obstinate, man asarra wa 'anad.",
+            "bn": "শেষ কথাগুলোর জন্য তাবারী কোনো আয়াতের উল্লেখ করেননি, তবে তা মনে করিয়ে দেয় ৪১:৪৪ আয়াতকে। সেখানে কুরআন মু'মিনদের জন্য হিদায়াত ও শিফা, আর যারা ঈমান আনে না তাদের জন্য অন্ধত্ব। সা'দী আয়াতের দুই অংশকে দেখেন দুটি ফল হিসেবে। কুরআনের দ্বারা সব বিষয়ে মানুষের অন্তর্দৃষ্টি তৈরি হয়। আর এর মাধ্যমেই মু'মিনদের কাছে উপকার পৌঁছায়, হিদায়াত ও রহমতের রূপে। শেষে তিনি অন্য দিকটাও বলেন: যে জেদ ধরে থাকে আর হঠকারিতা করে, মান আসাররা ওয়া আনাদ, তার বিরুদ্ধে এর দ্বারা প্রমাণ কায়েম হয়ে যায়।"
+          },
+          {
+            "en": "So at-Tabari speaks of blindness and grief for the deniers, and as-Sa'di of a proof standing against the obstinate. Both are kept side by side, with neither preferred. Both commentators describe how a Book works on those who meet it, and they name the deniers by their stance toward it, not as any group of people living now. The verse describes what it describes and licenses nothing against any living person or community. What it hands the reader is a question about his own reading.",
+            "bn": "অর্থাৎ তাবারী অস্বীকারকারীদের জন্য অন্ধত্ব আর দুঃখের কথা বলেন, আর সা'দী বলেন হঠকারীদের বিরুদ্ধে দাঁড়িয়ে থাকা প্রমাণের কথা। দুটি ব্যাখ্যাই পাশাপাশি রইল, কোনোটিকে প্রাধান্য দেওয়া হলো না। দুজনই বলছেন, একটি কিতাব যাদের কাছে পৌঁছায় তাদের উপর কীভাবে কাজ করে। অস্বীকারকারীদের তাঁরা চিনিয়েছেন কিতাবের প্রতি তাদের অবস্থান দিয়ে, আজকের কোনো দলের নাম দিয়ে নয়। আয়াতটি যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে। আজকের কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। পাঠকের হাতে এ আয়াত তুলে দেয় তার নিজের পড়া নিয়ে একটি প্রশ্ন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Certain of a Sent-Down Book",
+          "bn": "নাযিল হওয়া কিতাবে ইয়াকীন"
+        },
+        "p": [
+          {
+            "en": "Certain of what? The term itself is not explained again here; 45:4, which also ends li-qawmin yuqinun, has a section on it. For this verse at-Tabari gives the object of the certainty directly: certain of the truth of the soundness of this Qur'an, and that it is tanzil, a sending down, from Allah al-'Aziz al-Hakim, the Mighty, the Wise. The Muyassar uses the same words. Ibn Kathir's English abridgement renders the phrase as people who have faith with certainty.",
+            "bn": "ইয়াকীন কোন বিষয়ে? শব্দটির ব্যাখ্যা এখানে আবার করা হচ্ছে না। ৪৫:৪ আয়াতও শেষ হয়েছে লিকাওমিন ইউকিনূন দিয়ে, আর সেখানে এ নিয়ে আলাদা অংশ আছে। এ আয়াতে তাবারী ইয়াকীনের বিষয়টি সরাসরি বলে দেন: এ কুরআন যে সত্য ও নির্ভুল, আর তা যে আল্লাহ আল-আযীয আল-হাকীম, মহাপরাক্রমশালী প্রজ্ঞাময়ের কাছ থেকে তানযীল, নাযিল হওয়া বাণী, সে বিষয়ে যাদের ইয়াকীন আছে। মুয়াসসারও একই শব্দ ব্যবহার করেছে। ইবন কাসীরের ইংরেজি সংক্ষিপ্ত সংস্করণ কথাটির অনুবাদ করেছে: যারা দৃঢ় বিশ্বাসের সঙ্গে ঈমান রাখে।"
+          },
+          {
+            "en": "At-Tabari's phrase is the surah's own opening. 45:2 reads: the sending down of the Book is from Allah, al-'Aziz, al-Hakim. In his gloss, then, the certain of this verse are those who hold that opening sentence to be true. As-Sa'di adds that the relation runs both ways. Those who are certain are guided by the Qur'an, and by it, he says, their faith and their certainty increase. On his account certainty is a condition for receiving the guidance and also one of its fruits.",
+            "bn": "তাবারীর কথাটি আসলে সূরার নিজেরই শুরুর বাক্য। ৪৫:২ আয়াতে আছে: এ কিতাব নাযিল হয়েছে মহাপরাক্রমশালী প্রজ্ঞাময় আল্লাহর কাছ থেকে। তাঁর ব্যাখ্যায় তাই এ আয়াতের ইয়াকীনওয়ালা তারাই, যারা সূরার প্রথম কথাটিকে সত্য বলে মেনে নিয়েছে। সা'দী যোগ করেন, সম্পর্কটা দুই দিকেই চলে। ইয়াকীনওয়ালারা কুরআন থেকে হিদায়াত পায়। আবার তিনি বলেন, কুরআনের দ্বারা তাদের ঈমান আর ইয়াকীন বাড়ে। তাঁর ব্যাখ্যায় ইয়াকীন হিদায়াত পাওয়ার শর্তও, আবার হিদায়াতের একটি ফলও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Guidance Here, Mercy Where",
+          "bn": "হিদায়াত এখানে, রহমত কোথায়"
+        },
+        "p": [
+          {
+            "en": "Wa hudan, and guidance. At-Tabari gives one word, rashad, right direction. Al-Qurtubi gives rushd and adds a destination: a road that leads to the Garden for whoever takes it, li-man akhadha bihi. As-Sa'di says where the guidance reaches: the certain are guided by it to the straight path in the usul of the religion and its furu', its roots and its branches. Al-Qurtubi's condition is worth noticing. Guidance is described as a road, and a road brings only those who walk it.",
+            "bn": "ওয়া হুদান, আর হিদায়াত। তাবারী একটি শব্দেই বলেন: রাশাদ, সঠিক দিশা। কুরতুবী বলেন রুশদ, আর সঙ্গে একটি গন্তব্য জুড়ে দেন: এমন পথ, যা জান্নাতে পৌঁছে দেয় তাকে, যে তা ধরে, লিমান আখাযা বিহি। সা'দী বলেন হিদায়াত কতদূর পৌঁছায়: ইয়াকীনওয়ালারা এর দ্বারা সিরাতুল মুস্তাকীমের দিশা পায়, দ্বীনের উসূল আর ফুরূ' দুটোতেই, মানে মূল আর শাখা উভয় ক্ষেত্রে। কুরতুবীর শর্তটা খেয়াল করার মতো। হিদায়াতকে বলা হয়েছে পথ, আর পথ কেবল তাকেই গন্তব্যে নেয়, যে সে পথে চলে।"
+          },
+          {
+            "en": "Wa rahmatun, and mercy. Here two commentators place the mercy differently. Al-Qurtubi says: mercy in the Hereafter, fi al-akhira, for a people who are certain. As-Sa'di describes the mercy as the good, the joy and the happiness that come by the Qur'an in this world and the next, wa hiya ar-rahma, and that is the mercy. One locates it after death; the other spreads it across both lives. They are reported here as they stand, and neither is preferred.",
+            "bn": "ওয়া রাহমাতুন, আর রহমত। এখানে দুজন তাফসীরকার রহমতকে দুই জায়গায় রাখেন। কুরতুবী বলেন, রহমত আখিরাতে, ফিল আখিরাহ, ইয়াকীনওয়ালাদের জন্য। সা'দী রহমতের বর্ণনা দেন এভাবে: কুরআনের দ্বারা দুনিয়া ও আখিরাতে যে কল্যাণ, আনন্দ আর সৌভাগ্য আসে, ওয়া হিয়ার রাহমা, সেটাই রহমত। একজন রহমতকে রাখেন মৃত্যুর পরে। অন্যজন ছড়িয়ে দেন দুই জীবন জুড়ে। দুটি মতই যেমন আছে তেমন রইল, কোনোটিকে অগ্রাধিকার দেওয়া হলো না।"
+          },
+          {
+            "en": "As-Sa'di then names what the Qur'an does inside the certain. By it their souls are purified, their minds grow, and their faith and certainty increase. His list moves from the self to the intellect to belief. On his account what the certain receive is not only a reward that waits; it is also a change in the one who reads, visible before any reward arrives. Al-Qurtubi's short gloss does not take up this side of the question. It names the Hereafter and stops there.",
+            "bn": "এরপর সা'দী বলেন, ইয়াকীনওয়ালাদের ভেতরে কুরআন কী কাজ করে। এর দ্বারা তাদের নফস পবিত্র হয়, বুদ্ধি বাড়ে, ঈমান আর ইয়াকীন বৃদ্ধি পায়। তাঁর তালিকা নফস থেকে বুদ্ধিতে, বুদ্ধি থেকে ঈমানে এগোয়। তাঁর ব্যাখ্যায় ইয়াকীনওয়ালারা যা পায়, তা শুধু অপেক্ষায় থাকা পুরস্কার নয়। পাঠকের ভেতরেও একটা বদল আসে, আর পুরস্কার আসার আগেই তা দেখা যায়। কুরতুবীর সংক্ষিপ্ত ব্যাখ্যা প্রশ্নের এ দিকটা নিয়ে কিছু বলে না। আখিরাতের নাম বলে সেখানেই থেমে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Phrase Heard Twice Before",
+          "bn": "আগেও দুবার শোনা কথা"
+        },
+        "p": [
+          {
+            "en": "The phrase is not unique to this verse. In 7:203 the Prophet ﷺ is told to say, when they ask for a sign: this is basa'ir from your Lord, and guidance and mercy for a people who believe. In 28:43 the Book given to Musa (AS) is called basa'ir for people, and guidance and mercy, that they might be reminded. The same three nouns describe the Torah there and the Qur'an here. The commentaries fetched for this verse do not draw the line; the text itself does.",
+            "bn": "এ বাক্যাংশ শুধু এ আয়াতেই নেই। ৭:২০৩ আয়াতে লোকেরা যখন নিদর্শন চায়, তখন নবী ﷺ-কে বলতে বলা হয়েছে: এ তোমাদের রবের কাছ থেকে বাসাইর, আর ঈমানদার লোকদের জন্য হিদায়াত ও রহমত। ২৮:৪৩ আয়াতে মূসা (আঃ)-কে দেওয়া কিতাবকে বলা হয়েছে মানুষের জন্য বাসাইর, হিদায়াত ও রহমত, যাতে তারা উপদেশ নেয়। একই তিনটি শব্দে সেখানে তাওরাতের বর্ণনা, আর এখানে কুরআনের। এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, সেগুলো এ মিল দেখায়নি। মিলটা কুরআনের পাঠেই চোখে পড়ে।"
+          },
+          {
+            "en": "The endings differ, and anyone can see it: yu'minun in 7:203, yatadhakkarun in 28:43, yuqinun here. Why each passage closes the phrase as it does, these sources do not say, so the question is left open. Nor does any tafsir consulted attach a hadith or an occasion of revelation to this verse. Ma'arif al-Qur'an, whose comment covers 45:18 to 45:20, discusses only the status of earlier shari'as, which belongs to 45:18. What the commentaries give here is a set of short glosses, reported as given.",
+            "bn": "শেষ শব্দগুলো আলাদা, তা যে কেউ দেখতে পান। ৭:২০৩ আয়াতে ইউ'মিনূন, ২৮:৪৩ আয়াতে ইয়াতাযাক্কারূন, আর এখানে ইউকিনূন। প্রতিটি জায়গায় বাক্যাংশটি কেন এভাবে শেষ হলো, এই সূত্রগুলো তা বলে না, তাই প্রশ্নটা খোলাই রইল। যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটি এ আয়াতের সঙ্গে কোনো হাদীস বা শানে নুযূল যুক্ত করেনি। মাআরিফুল কুরআনের আলোচনা ৪৫:১৮ থেকে ৪৫:২০ পর্যন্ত একসঙ্গে, কিন্তু তাতে আছে শুধু আগের শরীয়তগুলোর বিধানগত অবস্থান, যা ৪৫:১৮ আয়াতের বিষয়। এখানে তাফসীরগুলো দিয়েছে কয়েকটি সংক্ষিপ্ত ব্যাখ্যা, সেগুলো যেমন আছে তেমনই তুলে ধরা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reading as One Who Looks",
+          "bn": "দেখতে চাওয়া পাঠকের পড়া"
+        },
+        "p": [
+          {
+            "en": "The verse makes a claim about a Book and leaves the reader to find his place in it. Insight is offered to all people. Guidance and mercy are named for those who are certain, and in at-Tabari's words, for those who benefited. Nothing in the wording suggests that the light runs short. What varies is the one receiving it. Ibn Zayd's remark puts the matter where it belongs: the seeing is done in the heart, so any question about a reading is a question about the heart that brings it.",
+            "bn": "আয়াতটি একটি কিতাব সম্পর্কে একটি দাবি রাখে, আর পাঠককে ছেড়ে দেয় সেখানে নিজের জায়গা খুঁজে নিতে। অন্তর্দৃষ্টি সব মানুষের সামনে রাখা। হিদায়াত আর রহমতের কথা বলা হয়েছে ইয়াকীনওয়ালাদের জন্য, তাবারীর ভাষায় যারা উপকার নিয়েছে তাদের জন্য। শব্দগুলোতে এমন কিছু নেই, যা থেকে মনে হয় আলোর কমতি আছে। তফাত গ্রহণকারীর মধ্যে। ইবন যায়দের কথা বিষয়টাকে ঠিক জায়গায় রাখে: দেখা ঘটে অন্তরে। তাই কোনো পড়া নিয়ে প্রশ্ন আসলে সেই অন্তর নিয়ে প্রশ্ন, যা নিয়ে পাঠক পড়তে বসে।"
+          },
+          {
+            "en": "That gives a practical test. After a reading, can I name something I now see as true or false that I did not see clearly before? Has a way of acting become plainer, a limit I had blurred or a duty I had let slide? As-Sa'di's list suggests a further check: is anything in me being purified, is my understanding growing, is my certainty firmer than it was? If those questions find answers, the verse's three nouns are at work. If not, the remedy is the same Book, read again, wanting to see.",
+            "bn": "এ থেকে একটা বাস্তব পরীক্ষা পাওয়া যায়। পড়া শেষে আমি কি এমন কিছুর নাম বলতে পারি, যাকে আগে পরিষ্কার দেখিনি, অথচ এখন সত্য বা মিথ্যা বলে দেখছি? চলার কোনো পথ কি আরও স্পষ্ট হলো, যেমন এমন কোনো সীমা যা ঝাপসা করে ফেলেছিলাম, বা এমন কোনো দায়িত্ব যা ঢিলে দিয়েছিলাম? সা'দীর তালিকা আরেকটি যাচাইয়ের দিকে ইঙ্গিত করে: আমার ভেতরে কিছু কি পবিত্র হচ্ছে, বুঝ কি বাড়ছে, ইয়াকীন কি আগের চেয়ে মজবুত? এসব প্রশ্নের জবাব মিললে আয়াতের তিনটি শব্দ কাজ করছে। না মিললে ওষুধ সেই একই কিতাব, দেখার ইচ্ছা নিয়ে আবার পড়া।"
+          }
+        ]
+      }
+    ]
+  },
   "45:22": {
     "sections": [
       {

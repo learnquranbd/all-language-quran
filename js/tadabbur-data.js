@@ -53889,6 +53889,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Spend your words and hours as someone who will meet a promised Day; turn from vain talk and idle play, and leave the final word on others to Allah.",
     "lessonBn": "কথা আর সময় খরচ করুন এমন মানুষের মতো, যাকে ওয়াদা করা এক দিনের মুখোমুখি হতে হবে। অনর্থক কথা আর অসার খেলা থেকে সরে আসুন, আর অন্যদের চূড়ান্ত ফয়সালা আল্লাহর হাতে ছেড়ে দিন।"
+  },
+  "45:20": {
+    "reflectionEn": "Two people can sit with the same page and leave with different things. For one, what was blurred grows clear: true and false come apart, a right way shows, and the reading leaves mercy behind it. For the other the page stays dark, and is closed unread. The verse calls this Book insight for all people, and then names guidance and mercy for those who are certain. The light was offered to everyone and kept from no one. What differs is whether the eyes were opened, and the eyes meant here are in the heart. So the question is not whether the Qur'an gives sight. It is whether I come to it wanting to see, and whether what I see changes where I walk.",
+    "reflectionBn": "একই পাতা সামনে নিয়ে দুজন মানুষ বসতে পারে, আর উঠে যেতে পারে দুই রকম জিনিস নিয়ে। একজনের কাছে ঝাপসা জিনিস পরিষ্কার হয়ে ওঠে। সত্য আর মিথ্যা আলাদা হয়ে যায়, সঠিক পথ চোখে পড়ে, আর পড়া শেষে মনে রহমতের ছোঁয়া থেকে যায়। অন্যজনের কাছে পাতাটা অন্ধকারই থাকে, না পড়েই সে তা বন্ধ করে দেয়। আয়াত এ কিতাবকে সব মানুষের জন্য অন্তর্দৃষ্টি বলেছে, তারপর হিদায়াত আর রহমতের কথা বলেছে তাদের জন্য, যারা দৃঢ় বিশ্বাস রাখে। আলো সবার সামনে রাখা হয়েছিল, কাউকে বঞ্চিত করা হয়নি। তফাত শুধু চোখ খোলা ছিল কি না, আর এখানে যে চোখের কথা, তা থাকে অন্তরে। তাই প্রশ্নটা এ নয় যে কুরআন দেখার আলো দেয় কি না। প্রশ্ন হলো, আমি কি দেখতে চেয়ে তার কাছে যাই? আর যা দেখি, তা কি আমার চলার পথ বদলে দেয়?",
+    "pointsEn": [
+      "The last time I read the Qur'an, what did I come away seeing more clearly, and what did I do about it?",
+      "Do I open it looking for support for what I already think, or ready to be shown something I had not seen?",
+      "Where in my life do I most need to tell true from false right now, and have I brought that question to the Book?",
+      "Is my certainty about the Qur'an something I simply assume, or something that grows as I read it and act on it?",
+      "How would my week change if I treated each reading as guidance to follow and not only pages to finish?"
+    ],
+    "pointsBn": [
+      "শেষবার কুরআন পড়ে আমি কোন জিনিসটা আগের চেয়ে পরিষ্কার দেখেছিলাম, আর সে অনুযায়ী কী করেছিলাম?",
+      "আমি কি কুরআন খুলি নিজের আগের ধারণার পক্ষে সমর্থন খুঁজতে, নাকি এমন কিছু দেখার জন্য তৈরি হয়ে, যা আগে দেখিনি?",
+      "এই মুহূর্তে জীবনের কোন জায়গায় সত্য আর মিথ্যা আলাদা করা আমার সবচেয়ে বেশি দরকার? সে প্রশ্ন নিয়ে কি আমি কিতাবের কাছে গিয়েছি?",
+      "কুরআনের ব্যাপারে আমার দৃঢ় বিশ্বাস কি শুধু ধরে নেওয়া একটা জিনিস, নাকি পড়া আর আমলের সঙ্গে সঙ্গে তা বাড়ে?",
+      "প্রতিবারের তিলাওয়াতকে যদি শুধু শেষ করার পাতা না ভেবে মেনে চলার হিদায়াত ভাবতাম, তাহলে আমার সপ্তাহটা কেমন বদলে যেত?"
+    ],
+    "lessonEn": "Come to the Qur'an wanting to see: let it show you true from false, and act on what it shows, so that its guidance and mercy become yours.",
+    "lessonBn": "দেখার ইচ্ছা নিয়ে কুরআনের কাছে যান। সত্য আর মিথ্যা আলাদা করে দেখার সুযোগ তাকে দিন, আর যা দেখায় সে অনুযায়ী আমল করুন, যাতে তার হিদায়াত আর রহমত আপনার হয়ে যায়।"
   }
 };
 
