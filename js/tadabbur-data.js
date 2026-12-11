@@ -56203,6 +56203,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "A mind that believes learns from those who defied Allah before it: keep taqwa, and let the reminder He sent down be a voice you answer.",
     "lessonBn": "ঈমানদার বুদ্ধি নিজের আগে যারা আল্লাহর অবাধ্য হয়েছে তাদের থেকে শেখে: তাকওয়া ধরে রাখুন, আর তাঁর নাযিল করা উপদেশকে এমন ডাক বানান, যাতে আপনি সাড়া দেন।"
+  },
+  "59:11": {
+    "reflectionEn": "Three promises, each one sealed with an oath: if you are driven out, we leave with you; we will never obey anyone against you; if you are fought, we will help you. Then a single line answers them all: Allah testifies that they are liars. The next verse spells it out, and not one of the three is kept. The verse describes hypocrites in Madinah at one moment, and it licenses no suspicion of anyone living. Its question is for me. How often do I say always and never to someone who leans on me, because the words cost nothing today? A promise is weighed on the day it falls due, not on the day it is made. When that day comes, will my word still be standing?",
+    "reflectionBn": "তিনটি প্রতিশ্রুতি, প্রতিটিই কসম দিয়ে পাকা করা: তোমাদের বের করে দেওয়া হলে আমরাও তোমাদের সঙ্গে বেরিয়ে যাব; তোমাদের ব্যাপারে আমরা কখনো কারও কথা মানব না; তোমাদের সঙ্গে যুদ্ধ হলে আমরা তোমাদের সাহায্য করব। তারপর এক বাক্যেই সবগুলোর জবাব: আল্লাহ সাক্ষ্য দিচ্ছেন, তারা মিথ্যাবাদী। পরের আয়াত খুলে বলে দেয়, তিনটির একটিও রাখা হবে না। আয়াতটি মদীনার এক সময়ের মুনাফিকদের কথা বলছে। আজকের কোনো মানুষকে সন্দেহ করার অনুমতি এতে নেই। প্রশ্নটা বরং আমার জন্য। যে আমার উপর ভরসা করে, তাকে আমি কতবার 'সবসময়' আর 'কখনো না' বলে ফেলি, শুধু এ জন্য যে আজ কথাগুলোর কোনো দাম দিতে হচ্ছে না? প্রতিশ্রুতির ওজন মাপা হয় যেদিন তা পূরণের সময় আসে সেদিন, যেদিন মুখে বলা হয় সেদিন নয়। সে দিনটা এলে আমার কথা কি তখনো দাঁড়িয়ে থাকবে?",
+    "pointsEn": [
+      "Which promise have I made lately mainly because it was easy to say in the moment?",
+      "When I tell someone always or never, have I counted what keeping it will cost me?",
+      "Is anyone still waiting on help I once promised and quietly stopped meaning to give?",
+      "Do my loyalties follow what is true, or simply whoever stands against the people I dislike?",
+      "Before I call anyone a hypocrite, do I remember that only Allah testifies to what a heart holds?"
+    ],
+    "pointsBn": [
+      "সম্প্রতি কোন প্রতিশ্রুতিটা আমি দিয়েছি মূলত এ জন্য যে সেই মুহূর্তে বলে ফেলা সহজ ছিল?",
+      "কাউকে যখন 'সবসময়' বা 'কখনো না' বলি, কথা রাখতে কী দাম দিতে হবে তা কি হিসাব করে দেখেছি?",
+      "এমন কেউ কি আছে, যে এখনো আমার একসময় দেওয়া সাহায্যের অপেক্ষায়, অথচ সে সাহায্য দেওয়ার ইচ্ছা আমি চুপচাপ ছেড়ে দিয়েছি?",
+      "আমার পক্ষ নেওয়া কি সত্যের পেছনে চলে, নাকি শুধু তাদের পেছনে, যারা আমার অপছন্দের মানুষদের বিরুদ্ধে দাঁড়ায়?",
+      "কাউকে মুনাফিক বলার আগে কি মনে রাখি যে অন্তরে কী আছে তার সাক্ষ্য দেন একমাত্র আল্লাহ?"
+    ],
+    "lessonEn": "Promise only what you mean to keep, keep it when the cost arrives, and leave the judgement of other people's hearts to Allah.",
+    "lessonBn": "যা রাখার নিয়ত আছে শুধু তারই প্রতিশ্রুতি দিন, দাম দেওয়ার সময় এলেও তা রাখুন, আর অন্যের অন্তরের বিচার আল্লাহর হাতে ছেড়ে দিন।"
   }
 };
 

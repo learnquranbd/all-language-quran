@@ -931,6 +931,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "59:11": {
+    "sections": [
+      {
+        "h": {
+          "en": "Looking With the Heart",
+          "bn": "হৃদয়ের দৃষ্টিতে তাকানো"
+        },
+        "p": [
+          {
+            "en": "Alam tara ila alladhina nafaqu: have you not seen those who practised hypocrisy? The verse opens a new scene in al-Hashr. Verses 59:8 to 59:10 have just named three companies of believers: the emigrants, the Helpers, and those who came after them. Now the surah turns to a fourth group, who lived in the same town and made a very different kind of promise. At-Tabari spells out the address. Allah says to His Prophet Muhammad ﷺ: have you not looked with the eye of your heart, O Muhammad, and seen them?",
+            "bn": "আলাম তারা ইলাল্লাযীনা নাফাকূ: তুমি কি তাদের দেখোনি, যারা মুনাফিকী করেছে? এখান থেকে সূরা হাশরে নতুন একটি দৃশ্য শুরু। ৫৯:৮ থেকে ৫৯:১০ আয়াতে এইমাত্র মুমিনদের তিনটি দলের কথা এসেছে: মুহাজির, আনসার, আর তাদের পরে যারা এসেছে। এবার সূরা ফেরে চতুর্থ এক দলের দিকে। তারা থাকত একই শহরে, কিন্তু তাদের প্রতিশ্রুতি ছিল একেবারে অন্য রকম। সম্বোধনটা তাবারী খুলে বলেন। আল্লাহ তাঁর নবী মুহাম্মাদ ﷺ-কে বলছেন: হে মুহাম্মাদ, তুমি কি অন্তরের চোখে তাকিয়ে তাদের দেখোনি?"
+          },
+          {
+            "en": "Al-Baghawi defines the verb at once: nafaqu means they showed outwardly the opposite of what they hid within. Two commentators hear wonder in the opening question, placed differently. As-Sa'di says Allah expresses wonder at the state of the hypocrites, who raised hopes in their brothers among the People of the Book that they would help them and side with them against the believers. Al-Qurtubi places the wonder on the other party: at the Jews being taken in by the hypocrites' promise of help, though they knew these men held to no religion and no book.",
+            "bn": "বাগাভী শুরুতেই ক্রিয়াটির অর্থ বলে দেন: নাফাকূ মানে, ভেতরে যা লুকিয়ে রেখেছিল, বাইরে দেখিয়েছে তার উল্টো। দুজন তাফসীরকার শুরুর প্রশ্নটিতে বিস্ময়ের সুর শোনেন, তবে বিস্ময়টা রাখেন দুই জায়গায়। সা'দী বলেন, আল্লাহ বিস্ময় প্রকাশ করছেন মুনাফিকদের অবস্থা দেখে। আহলে কিতাবের মধ্যে তাদের ভাইদের মনে তারা আশা জাগিয়েছিল যে তারা তাদের সাহায্য করবে, মুমিনদের বিরুদ্ধে তাদের পাশে দাঁড়াবে। কুরতুবী বিস্ময়টা রাখেন অন্য পক্ষের উপর। ইহুদিরা জানত, এই লোকেরা কোনো দীন বা কিতাবে বিশ্বাস রাখে না। তবু তারা মুনাফিকদের সাহায্যের প্রতিশ্রুতিতে ভুলে গেল, বিস্ময় সেখানেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Lists of Names",
+          "bn": "নামের তিনটি তালিকা"
+        },
+        "p": [
+          {
+            "en": "Who were they? At-Tabari gives three answers. The first comes through Ibn Ishaq from Yazid ibn Ruman, and at-Tabari introduces the names with fima dhukira, as is reported: Abdullah ibn Ubayy ibn Salul, Wadi'a and Malik, the two sons of Nawfal, Suwayd and Da'is. When the Messenger of Allah ﷺ came against Banu an-Nadir, these men sent them word: hold firm and defend yourselves, for we will not hand you over; if you are fought we will fight with you, and if you go out we will go out with you.",
+            "bn": "এরা কারা? তাবারী তিনটি উত্তর দেন। প্রথমটি ইবন ইসহাকের মাধ্যমে ইয়াযীদ ইবন রূমান থেকে। নামগুলো আনার আগে তাবারী বলে নেন 'ফীমা যুকিরা', অর্থাৎ যেমনটা বর্ণিত আছে। নামগুলো হলো: আবদুল্লাহ ইবন উবাই ইবন সালূল, নাওফালের দুই ছেলে ওয়াদীআ ও মালিক, সুওয়াইদ ও দাইস। রাসূলুল্লাহ ﷺ যখন যুদ্ধের জন্য বনু নাযীরের কাছে গেলেন, এরা তাদের কাছে খবর পাঠাল: শক্ত হয়ে থাকো, নিজেদের রক্ষা করো, আমরা তোমাদের শত্রুর হাতে তুলে দেব না। তোমাদের সঙ্গে যুদ্ধ হলে আমরাও তোমাদের সঙ্গে লড়ব, আর তোমরা বেরিয়ে গেলে আমরাও বেরিয়ে যাব।"
+          },
+          {
+            "en": "The second answer is Mujahid's, reaching at-Tabari through Ibn Abi Najih by two routes: Abdullah ibn Ubayy ibn Salul, Rifa'a or Rafi'a ibn Tabut, Abdullah ibn Nabtal and Aws ibn Qayzi. At-Tabari even keeps a transmitter's hesitation. In one route the name wavers between Rifa'a and Rafi'a; al-Harith's route says Rifa'a and, at-Tabari notes, did not doubt it. The third answer is from Ibn Abbas, through Ibn Ishaq, from Ikrima or Sa'id ibn Jubayr: Abdullah ibn Ubayy ibn Salul and his companions, and whoever among them was on the same course.",
+            "bn": "দ্বিতীয় উত্তর মুজাহিদের। ইবন আবী নাজীহের মাধ্যমে দুটি সূত্রে তা তাবারীর কাছে পৌঁছেছে: আবদুল্লাহ ইবন উবাই ইবন সালূল, রিফাআ বা রাফিআ ইবন তাবূত, আবদুল্লাহ ইবন নাবতাল আর আউস ইবন কাইযী। একজন বর্ণনাকারীর দ্বিধাটুকুও তাবারী রেখে দিয়েছেন। এক সূত্রে নামটি রিফাআ না রাফিআ, তা নিয়ে দোলাচল আছে। হারিসের সূত্রে নামটি রিফাআ, আর তাবারী জানান, তিনি এতে কোনো সন্দেহ করেননি। তৃতীয় উত্তর ইবন আব্বাস (রাঃ)-এর। ইবন ইসহাকের মাধ্যমে, ইকরিমা অথবা সাঈদ ইবন জুবাইর থেকে তা এসেছে: আবদুল্লাহ ইবন উবাই ইবন সালূল ও তার সঙ্গীরা, আর তাদের মধ্যে যারা একই পথে ছিল।"
+          },
+          {
+            "en": "Al-Qurtubi gives a list of his own. Among the hypocrites, he says, were Abdullah ibn Ubayy ibn Salul, Abdullah ibn Nabtal and Rifa'a ibn Zayd, or, it is said, Rafi'a ibn Tabut, and Aws ibn Qayzi. They were of the Ansar, he adds, but they turned hypocrite. Ibn Kathir and al-Baghawi name only the head of the group: Abdullah ibn Ubayy and his like, says Ibn Kathir; Abdullah ibn Ubayy and his companions, says al-Baghawi. How the siege itself unfolded belongs to 59:2 and is not retold here.",
+            "bn": "কুরতুবী নিজের একটি তালিকা দেন। তাঁর ভাষায়, মুনাফিকদের মধ্যে ছিল আবদুল্লাহ ইবন উবাই ইবন সালূল, আবদুল্লাহ ইবন নাবতাল আর রিফাআ ইবন যায়দ, কারও মতে রাফিআ ইবন তাবূত, আর আউস ইবন কাইযী। তিনি আরও বলেন, এরা আনসারদেরই লোক ছিল, কিন্তু মুনাফিক হয়ে গিয়েছিল। ইবন কাসীর আর বাগাভী শুধু দলের মাথার নাম নেন। ইবন কাসীর বলেন, আবদুল্লাহ ইবন উবাই ও তার মতো লোকেরা। বাগাভী বলেন, আবদুল্লাহ ইবন উবাই ও তার সঙ্গীরা। অবরোধটা কীভাবে ঘটেছিল, সে আলোচনা ৫৯:২ আয়াতের, এখানে তার পুনরাবৃত্তি নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Brothers by Disbelief",
+          "bn": "কুফরের সূত্রে ভাই"
+        },
+        "p": [
+          {
+            "en": "Yaquluna li-ikhwanihim alladhina kafaru min ahl al-kitab: they say to their brothers who disbelieved among the People of the Scripture. Which brothers? Ibn Abbas, in at-Tabari's chain, says Banu an-Nadir, and al-Muyassar says the same: the Jews of Banu an-Nadir. Al-Baghawi and al-Qurtubi name two tribes, the Jews of Qurayza and an-Nadir. Al-Qurtubi then records a further reading, introduced with qila, it is said: that the words if you are expelled, we will go out with you, were spoken by Banu an-Nadir to Qurayza.",
+            "bn": "ইয়াকূলূনা লি-ইখওয়ানিহিমুল্লাযীনা কাফারূ মিন আহলিল কিতাব: আহলে কিতাবের মধ্যে যারা কুফরী করেছে, নিজেদের সেই ভাইদের তারা বলে। কোন ভাই? তাবারীর সনদে ইবন আব্বাস (রাঃ) বলেন, বনু নাযীর। মুয়াসসারও একই কথা বলে: বনু নাযীরের ইহুদিরা। বাগাভী আর কুরতুবী দুটি গোত্রের নাম নেন: কুরাইযা ও নাযীরের ইহুদিরা। এরপর কুরতুবী 'কীলা', অর্থাৎ 'বলা হয়' কথাটি দিয়ে আরেকটি মত আনেন। সে মতে 'তোমাদের বের করে দেওয়া হলে আমরাও তোমাদের সঙ্গে বেরিয়ে যাব' কথাটি ছিল বনু নাযীরের, কুরাইযাকে বলা।"
+          },
+          {
+            "en": "Why brothers? The hypocrites professed Islam, yet the verse calls these men their brothers. Al-Baghawi explains: Allah made them the hypocrites' brothers in religion, because they were disbelievers like them. Al-Muyassar puts it in two words: brothers in disbelief. Both read it as the bond the verse brings to light. What the hypocrites showed in public was one thing; where they placed their trust and their loyalty was another, which is exactly al-Baghawi's definition of the verb nafaqu. A reader may take from this that a loyalty, once it is spoken, tells where a heart already stands.",
+            "bn": "ভাই কেন? মুনাফিকরা তো মুখে ইসলামের দাবি করত, তবু আয়াত এই লোকদের বলছে তাদের ভাই। বাগাভী ব্যাখ্যা দেন: আল্লাহ এদের মুনাফিকদের দীনি ভাই বানিয়েছেন, কারণ এরাও তাদের মতোই কাফির। মুয়াসসার দুই শব্দে বলে: কুফরের ভাই। দুজনেই একে পড়েন সেই বন্ধন হিসেবে, যা আয়াতটি সামনে এনে দেয়। মুনাফিকরা প্রকাশ্যে যা দেখাত তা একটা জিনিস। তাদের ভরসা আর আনুগত্য কোথায় ছিল, তা আরেকটা জিনিস। নাফাকূ শব্দের বাগাভীর সংজ্ঞাও ঠিক এটাই। পাঠক এখান থেকে নিতে পারেন: আনুগত্যের কথা মুখে এলে বোঝা যায়, অন্তর আগে থেকেই কোথায় দাঁড়িয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Pledges in One Breath",
+          "bn": "এক নিঃশ্বাসে তিন অঙ্গীকার"
+        },
+        "p": [
+          {
+            "en": "The promise has three parts. La'in ukhrijtum la-nakhrujanna ma'akum: if you are expelled, we will surely go out with you. At-Tabari: if you are expelled from your homes and dwellings and driven from them, we will go out with you, and be driven from our own dwellings and homes alongside you. Al-Baghawi says expelled from Madinah, and al-Muyassar names who would do the expelling: if Muhammad and those with him drive you from your dwellings. The offer, read at-Tabari's way, was large. Men with houses of their own were promising to become exiles.",
+            "bn": "প্রতিশ্রুতির তিনটি অংশ। লাইন উখরিজতুম লানাখরুজান্না মাআকুম: তোমাদের বের করে দেওয়া হলে আমরা অবশ্যই তোমাদের সঙ্গে বেরিয়ে যাব। তাবারীর ব্যাখ্যা: তোমাদের যদি ঘরবাড়ি থেকে বের করে দেওয়া হয়, উচ্ছেদ করা হয়, আমরাও তোমাদের সঙ্গে বেরিয়ে যাব, তোমাদের সঙ্গে নিজেদের ঘরবাড়ি থেকেও উচ্ছেদ হব। বাগাভী বলেন, মদীনা থেকে বের করে দেওয়া। মুয়াসসার জানিয়ে দেয় কে বের করবে: মুহাম্মাদ ও তাঁর সঙ্গীরা যদি তোমাদের ঘর থেকে বের করে দেয়। তাবারীর ব্যাখ্যায় পড়লে প্রস্তাবটা ছিল বিরাট। নিজেদের ঘরবাড়ি আছে এমন লোকেরা কথা দিচ্ছিল, তারাও নির্বাসিত হবে।"
+          },
+          {
+            "en": "Wa la nuti'u fikum ahadan abada: and we will never obey anyone concerning you. Here the commentators differ over whom the speakers had in mind. At-Tabari: we will not obey anyone who asks us to forsake you and give up supporting you. Al-Muyassar adds: or to stop going out with you. Al-Baghawi: anyone who asks us to forsake you and oppose you. Al-Qurtubi is more pointed: they meant Muhammad ﷺ, we will not obey him in fighting you. As-Sa'di widens the circle: we will not obey anyone who blames us, or tries to frighten us, for helping you.",
+            "bn": "ওয়া লা নুতীউ ফীকুম আহাদান আবাদা: আর তোমাদের ব্যাপারে আমরা কখনো কারও কথা মানব না। কার কথা না মানার কথা বলছিল, এ নিয়ে তাফসীরকারদের ব্যাখ্যা আলাদা। তাবারী: যে আমাদের বলবে তোমাদের ফেলে চলে যেতে আর তোমাদের সাহায্য ছেড়ে দিতে, তার কথা আমরা মানব না। মুয়াসসার যোগ করে: কিংবা তোমাদের সঙ্গে বেরিয়ে যাওয়া বাদ দিতে বলবে যে। বাগাভী: যে আমাদের বলবে তোমাদের ফেলে যেতে আর তোমাদের বিরোধিতা করতে। কুরতুবী সরাসরি বলেন: তারা বোঝাচ্ছিল মুহাম্মাদ ﷺ-কে, তোমাদের বিরুদ্ধে যুদ্ধের ব্যাপারে আমরা তাঁর কথা মানব না। সা'দী পরিধি বাড়িয়ে দেন: তোমাদের সাহায্য করার জন্য যে আমাদের দোষারোপ করবে বা ভয় দেখাবে, তার কথা আমরা মানব না।"
+          },
+          {
+            "en": "Wa in qutiltum la-nansurannakum: and if you are fought, we will surely help you. At-Tabari: if Muhammad ﷺ and those with him fight you, we will help you against them, O company of the Nadir. Al-Muyassar: we will aid you against them. A reader can hear how the speech is built. The first and last pledges carry the Arabic of emphasis, a la- at the front and a doubled nun at the end, and the middle one is sealed with abada, ever. That is what gives the closing line of the verse its force.",
+            "bn": "ওয়া ইন কূতিলতুম লানানসুরান্নাকুম: আর তোমাদের সঙ্গে যুদ্ধ হলে আমরা অবশ্যই তোমাদের সাহায্য করব। তাবারী: হে নাযীরের লোকেরা, মুহাম্মাদ ﷺ ও তাঁর সঙ্গীরা তোমাদের সঙ্গে যুদ্ধ করলে আমরা তাদের বিরুদ্ধে তোমাদের সাহায্য করব। মুয়াসসার: তাদের বিরুদ্ধে আমরা তোমাদের সহযোগিতা করব। কথাগুলো কীভাবে গাঁথা, পাঠক তা শুনতে পান। প্রথম আর শেষ অঙ্গীকারে আরবির জোর দেওয়ার রীতি আছে: শুরুতে একটি লা, শেষে দ্বিত্বযুক্ত নূন। মাঝেরটিতে মোহর হিসেবে বসেছে আবাদা, কখনো। আয়াতের শেষ বাক্যটির ধার আসে এখান থেকেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Testimony Against the Pledge",
+          "bn": "অঙ্গীকারের বিরুদ্ধে সাক্ষ্য"
+        },
+        "p": [
+          {
+            "en": "Wallahu yashhadu innahum la-kadhibun: and Allah testifies that they are liars. The commentators agree on where the lie lay: in the promise. At-Tabari: Allah testifies that these hypocrites, who promised Banu an-Nadir help against Muhammad ﷺ, are liars in what they promised them. Al-Muyassar says the same in fewer words. As-Sa'di calls it the promise with which they deluded their brothers. Al-Qurtubi gives the lie a double field: liars in their saying and in their doing.",
+            "bn": "ওয়াল্লাহু ইয়াশহাদু ইন্নাহুম লাকাযিবূন: আর আল্লাহ সাক্ষ্য দিচ্ছেন, তারা অবশ্যই মিথ্যাবাদী। মিথ্যাটা কোথায় ছিল, এ ব্যাপারে তাফসীরকারেরা একমত: প্রতিশ্রুতিতে। তাবারী বলেন, আল্লাহ সাক্ষ্য দিচ্ছেন যে মুহাম্মাদ ﷺ-এর বিরুদ্ধে বনু নাযীরকে সাহায্যের প্রতিশ্রুতি দিয়েছিল যে মুনাফিকরা, তারা সেই প্রতিশ্রুতিতে মিথ্যাবাদী। মুয়াসসার একই কথা বলে আরও সংক্ষেপে। সা'দী একে বলেন সেই প্রতিশ্রুতি, যা দিয়ে তারা নিজেদের ভাইদের ধোঁকা দিয়েছিল। কুরতুবী মিথ্যাকে দুই জায়গায় রাখেন: কথায়ও মিথ্যাবাদী, কাজেও।"
+          },
+          {
+            "en": "Ibn Kathir explains the lie in two ways and does not choose between them. Either they said it to the Nadir intending, from the start, not to keep it; or what they said would simply not come about from them. The first places the lie in the heart at the moment of speaking. The second places it in what followed: whatever was meant, the deed never came. Ibn Kathir joins the two with either and or, and leaves them side by side. A similar phrase, Allah testifies that the hypocrites are liars, closes 63:1, and is taken up there.",
+            "bn": "ইবন কাসীর মিথ্যাটাকে দুইভাবে ব্যাখ্যা করেন, কোনোটিকে বেছে নেন না। হয় তারা নাযীরকে কথাটা বলেছিল শুরু থেকেই তা না রাখার নিয়তে। নয়তো তারা যা বলেছিল, তা তাদের দিয়ে ঘটার ছিল না। প্রথম অর্থে মিথ্যাটা অন্তরে, কথা বলার মুহূর্তেই। দ্বিতীয় অর্থে মিথ্যাটা পরের ঘটনায়: নিয়ত যা-ই থাকুক, কাজটা আর আসেনি। ইবন কাসীর দুটিকে 'হয়' আর 'নয়তো' দিয়ে জুড়ে পাশাপাশি রেখে দেন। আল্লাহ সাক্ষ্য দিচ্ছেন যে মুনাফিকরা মিথ্যাবাদী, কাছাকাছি এই বাক্যে ৬৩:১ আয়াত শেষ হয়। তার আলোচনা সেখানেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said Before It Happened",
+          "bn": "ঘটার আগেই বলা"
+        },
+        "p": [
+          {
+            "en": "The verse does not leave its verdict as a bare assertion. The very next verse, 59:12, answers the three pledges one by one: if they are expelled, they will not leave with them; if they are fought, they will not help them; and even if they should help them, they will turn their backs, and then they will not be helped. 59:13 names what lies underneath: the believers were more feared in their breasts than Allah. Both verses carry their own study. Here they matter for one thing only: the denial was given before the event.",
+            "bn": "আয়াতটি তার রায়কে শুধু একটি ঘোষণা হিসেবে রেখে দেয় না। ঠিক পরের আয়াত, ৫৯:১২, তিনটি অঙ্গীকারের জবাব দেয় একে একে: তাদের বের করে দেওয়া হলে এরা তাদের সঙ্গে বেরোবে না; তাদের সঙ্গে যুদ্ধ হলে এরা তাদের সাহায্য করবে না; আর সাহায্য করলেও এরা পিঠ দেখিয়ে পালাবে, তারপর তারা আর কোনো সাহায্য পাবে না। ৫৯:১৩ আয়াত বলে দেয় ভেতরের কারণ: তাদের অন্তরে আল্লাহর চেয়ে মুমিনদের ভয়ই বেশি। এ দুটি আয়াতের আলোচনা তাদের নিজ নিজ জায়গায়। এখানে শুধু একটি কথাই জরুরি: অস্বীকারটা এসেছিল ঘটনার আগে।"
+          },
+          {
+            "en": "Al-Qurtubi draws the conclusion in so many words. In this, he says, is a proof of the truth of the prophethood of Muhammad ﷺ by way of knowledge of the unseen: for they were expelled, and the hypocrites did not go out with them; and they were fought, and the hypocrites did not help them, just as Allah said. Yazid ibn Ruman's report in at-Tabari tells the same from the other side. The Nadir waited for the help they had been promised, and the promisers did nothing. Allah then cast terror into their hearts.",
+            "bn": "কুরতুবী সিদ্ধান্তটা সরাসরি বলেন। তাঁর মতে এতে গায়েবের জ্ঞানের দিক থেকে মুহাম্মাদ ﷺ-এর নবুওয়াতের সত্যতার প্রমাণ আছে। কারণ তাদের বের করে দেওয়া হলো, মুনাফিকরা তাদের সঙ্গে বেরোল না। তাদের সঙ্গে যুদ্ধ হলো, মুনাফিকরা তাদের সাহায্য করল না, ঠিক যেমন আল্লাহ বলেছিলেন। তাবারীতে ইয়াযীদ ইবন রূমানের বর্ণনা একই কথা বলে অন্য দিক থেকে। প্রতিশ্রুত সাহায্যের অপেক্ষায় ছিল নাযীর, অথচ প্রতিশ্রুতিদাতারা কিছুই করল না। তারপর আল্লাহ তাদের অন্তরে ভীতি ঢেলে দিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verdict Only Allah Gives",
+          "bn": "যে রায় শুধু আল্লাহর"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes a group of hypocrites in Madinah and a tribe the commentators name, Banu an-Nadir, with Qurayza added by al-Baghawi and al-Qurtubi, at one moment in the Prophet's lifetime ﷺ. It describes what it describes. It licenses nothing against Jews, against the People of the Scripture today, or against any living person or community. It offers no map for present-day politics, alliances or conflicts, and no commentary fetched for this verse reads it as one.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি নবী ﷺ-এর জীবদ্দশার এক নির্দিষ্ট সময়ে মদীনার একদল মুনাফিক আর তাফসীরকারদের নাম নেওয়া একটি গোত্রের কথা বলে। গোত্রটি বনু নাযীর, বাগাভী ও কুরতুবী তার সঙ্গে কুরাইযাকেও যোগ করেন। আয়াতটি যা বর্ণনা করে, কেবল তা-ই বর্ণনা করে। ইহুদিদের বিরুদ্ধে, আজকের আহলে কিতাবের বিরুদ্ধে, কিংবা কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। আজকের রাজনীতি, জোট বা সংঘাতের কোনো নকশাও এতে নেই। এ আয়াতের জন্য পড়া কোনো তাফসীর একে সেভাবে পড়েনি।"
+          },
+          {
+            "en": "Nor does it license calling a fellow Muslim a hypocrite. The verdict here was Allah's, given about men whose inner state He knew, and even their names reach us through reports, not through the verse. At-Tabari introduces Yazid ibn Ruman's list with as is reported, and the lists, as seen above, do not fully agree. Whoever borrows the verse to label a neighbour, a rival or a community has taken a testimony that only Allah can give and put it in his own mouth. The verse turns the reader's eye inward, towards his own promises.",
+            "bn": "কোনো মুসলিম ভাইকে মুনাফিক বলার অনুমতিও এ আয়াত দেয় না। এখানে রায় দিয়েছেন আল্লাহ, এমন লোকদের সম্পর্কে যাদের অন্তরের অবস্থা তিনি জানতেন। তাদের নামও আমাদের কাছে এসেছে বর্ণনার মাধ্যমে, আয়াতের মাধ্যমে নয়। ইয়াযীদ ইবন রূমানের তালিকা আনার আগে তাবারী বলে নেন 'যেমনটা বর্ণিত আছে'। আর উপরে দেখা গেছে, তালিকাগুলো পুরোপুরি মেলে না। প্রতিবেশী, প্রতিদ্বন্দ্বী বা কোনো গোষ্ঠীর গায়ে তকমা লাগাতে যে এ আয়াত ধার করে, সে এমন এক সাক্ষ্য নিজের মুখে তুলে নেয়, যা দেওয়ার অধিকার শুধু আল্লাহর। আয়াতটি পাঠকের দৃষ্টি ফেরায় ভেতরের দিকে, তার নিজের প্রতিশ্রুতিগুলোর দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Words That Cost Nothing Today",
+          "bn": "আজ যে কথার দাম লাগে না"
+        },
+        "p": [
+          {
+            "en": "No commentary fetched for this verse attaches a hadith to it. The general narration on the signs of a hypocrite, which counts breaking a promise among them, is in Sahih al-Bukhari (33); it is not tied to this verse and is quoted in full under 63:1. Here the commentators' own words carry the point. As-Sa'di calls the pledge the promise with which they deluded their brothers, and al-Qurtubi speaks of the Jews being taken in by it.",
+            "bn": "এ আয়াতের জন্য পড়া কোনো তাফসীর এর সঙ্গে কোনো হাদীস যুক্ত করেনি। মুনাফিকের আলামত নিয়ে যে সাধারণ হাদীস, যাতে ওয়াদা ভঙ্গকেও আলামতের মধ্যে গোনা হয়েছে, তা সহীহ বুখারীতে (৩৩) আছে। হাদীসটি এ আয়াতের সঙ্গে যুক্ত নয়, আর ৬৩:১ আয়াতের আলোচনায় তা পুরোটা উদ্ধৃত হয়েছে। এখানে কথাটা বহন করে তাফসীরকারদের নিজেদের ভাষা। সা'দী অঙ্গীকারটিকে বলেন সেই প্রতিশ্রুতি, যা দিয়ে তারা নিজেদের ভাইদের ধোঁকা দিয়েছিল। আর কুরতুবী বলেন, ইহুদিরা এ প্রতিশ্রুতিতে ভুলে গিয়েছিল।"
+          },
+          {
+            "en": "The hypocrites' pledge was cheap on the day it was spoken. It cost nothing to say we will leave with you while no one was leaving, or we will help you while no one was fighting. Its price fell due only when the siege came. Many broken promises are made the same way: in a warm moment, to someone who needs to hear them. I will always be there. I will never let you down. The verse does not ask the reader to stop promising. It asks him to promise knowing that he will be asked to pay.",
+            "bn": "যেদিন মুনাফিকরা অঙ্গীকারটা করেছিল, সেদিন তা ছিল সস্তা। কেউ যখন বেরোচ্ছে না, তখন 'আমরা তোমাদের সঙ্গে বেরিয়ে যাব' বলতে কিছু লাগে না। কেউ যখন লড়ছে না, তখন 'আমরা তোমাদের সাহায্য করব' বলতেও কিছু লাগে না। দাম দেওয়ার সময় এল অবরোধের সঙ্গে। অনেক ভাঙা প্রতিশ্রুতি এভাবেই দেওয়া হয়: আবেগের মুহূর্তে, এমন কাউকে, যার কথাটা শোনা দরকার। আমি সবসময় পাশে থাকব। তোমাকে কখনো হতাশ করব না। আয়াতটি পাঠককে প্রতিশ্রুতি দেওয়া বন্ধ করতে বলে না। বলে, এমনভাবে কথা দিন, যেন জানেন একদিন এর দাম চাওয়া হবে।"
+          },
+          {
+            "en": "So the verse leaves the reader a test to take at home. Which promises have I made to a spouse, a parent, a friend or a colleague because the words were easy that day? Which of them am I still keeping, and which have I quietly let go? The likeness in 59:16 follows a pledge of this kind to its end, and will be studied in its place. For now it is enough to make one promise smaller and truer this week, and then to keep it when keeping it costs something.",
+            "bn": "তাই আয়াতটি পাঠকের হাতে এমন এক পরীক্ষা রেখে যায়, যা ঘরে বসেই দেওয়া যায়। স্বামী বা স্ত্রী, মা-বাবা, বন্ধু বা সহকর্মীকে কোন প্রতিশ্রুতিগুলো দিয়েছি শুধু এ জন্য যে সেদিন কথাগুলো বলা সহজ ছিল? তার কোনগুলো এখনো রাখছি, আর কোনগুলো চুপচাপ ছেড়ে দিয়েছি? ৫৯:১৬ আয়াতের উপমা এমন অঙ্গীকারকে তার শেষ পর্যন্ত অনুসরণ করে। তার আলোচনা হবে তার নিজের জায়গায়। আপাতত এ সপ্তাহে একটি প্রতিশ্রুতিকে ছোট আর সত্য করে নিন। তারপর তা রাখুন, যখন রাখতে কিছু দাম দিতে হয় তখনও।"
+          }
+        ]
+      }
+    ]
+  },
   "59:14": {
     "sections": [
       {
