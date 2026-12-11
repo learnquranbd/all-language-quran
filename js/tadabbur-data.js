@@ -57481,6 +57481,46 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Denial settles in the heart and wickedness in the deeds; guard both now, acknowledging Allah's favours within and keeping His limits without, and ask Him for pardon and well-being.",
     "lessonBn": "অস্বীকার বাসা বাঁধে হৃদয়ে, পাপাচার আমলে। এখনই দুটোকেই পাহারা দিন: ভেতরে আল্লাহর নিয়ামত স্বীকার করুন, বাইরে তাঁর সীমা মেনে চলুন, আর তাঁর কাছে ক্ষমা ও নিরাপত্তা চান।"
+  },
+  "81:20": {
+    "reflectionEn": "Two possessors share one short line. The angel who brought the Qur'an is possessed of power, and he stands secure in rank with the Possessor of the Throne. His strength is not left vague: the commentators tie it to carrying out what he is commanded, and they place his honour in where he stands with his Lord, not in what anyone on earth thinks of him. Both the strength and the standing are measured by the One who gave them. I have some strength too, and some standing among people. Do I spend that strength on what Allah has asked of me, or on what I happen to want? And whose regard am I really working for?",
+    "reflectionBn": "ছোট্ট এক আয়াতে দুই অধিকারীর কথা। যে ফেরেশতা কুরআন নিয়ে এসেছেন, তিনি শক্তির অধিকারী, আর আরশের অধিকারীর কাছে তাঁর আসন সুদৃঢ়। তাঁর শক্তির কথা অস্পষ্ট রাখা হয়নি। তাফসীরকারেরা সেটাকে বেঁধে দেন তাঁকে দেওয়া হুকুম পালনের সঙ্গে। আর তাঁর সম্মান তাঁরা খোঁজেন রবের কাছে তাঁর অবস্থানে, দুনিয়ার কেউ তাঁকে কী ভাবল তাতে নয়। শক্তি আর মর্যাদা, দুটোরই মাপকাঠি সেই সত্তা, যিনি এগুলো দিয়েছেন। আমারও কিছু শক্তি আছে, মানুষের মাঝে কিছু মর্যাদাও আছে। সেই শক্তি আমি কোথায় খরচ করি? আল্লাহ যা চেয়েছেন তাতে, নাকি মনে যা আসে তাতে? আর সত্যি বলতে আমি কার চোখে দাম পেতে খাটছি?",
+    "pointsEn": [
+      "Where did my strength go this week: into what Allah has asked of me, or into what I wanted for myself?",
+      "If my standing were measured only by where I stand with Allah, what would I change about how I spend my day?",
+      "Do I handle the Qur'an with the care owed to a message sent through so honoured and capable a carrier?",
+      "When someone I trust gives me a task, do I carry out the whole of it, or only the parts that suit me?",
+      "Which praise from people have I been chasing that counts for nothing with the Possessor of the Throne?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে আমার শক্তি কোথায় গেল? আল্লাহ যা চেয়েছেন তাতে, নাকি নিজের শখ মেটাতে?",
+      "আমার মর্যাদা যদি শুধু আল্লাহর কাছে আমার অবস্থান দিয়েই মাপা হতো, তাহলে দিনটা কাটানোর ধরনে আমি কী বদলাতাম?",
+      "এত সম্মানিত আর সক্ষম বাহকের হাতে যে বার্তা এসেছে, কুরআনকে কি আমি সেই যত্ন দিয়ে ধরি?",
+      "ভরসার কোনো মানুষ আমাকে কোনো দায়িত্ব দিলে আমি কি পুরোটা পালন করি, নাকি শুধু যে অংশটুকু আমার সুবিধামতো?",
+      "মানুষের কোন প্রশংসার পেছনে আমি ছুটছি, যার আরশের অধিকারীর কাছে কোনো দামই নেই?"
+    ],
+    "lessonEn": "Spend whatever strength you have on carrying out what Allah commands, and seek standing with Him rather than with people.",
+    "lessonBn": "যতটুকু শক্তি আছে, তা আল্লাহর হুকুম পালনে খরচ করুন, আর মানুষের কাছে নয়, তাঁর কাছে মর্যাদা খুঁজুন।"
+  },
+  "81:10": {
+    "reflectionEn": "Every day I fill a page I never see. Words, glances, small kindnesses, small cruelties: all of it is written, and when my life ends the page is folded away. This verse is the moment the fold comes open: and when the pages are spread. Nothing on the page will be new to it; everything was there, only closed. One reading has the sheets opened, another has each one handed to its owner, in the right hand or the left. Either way the page is mine, and I filled it. So the question is not whether it will be read. It is what I am adding to it today, while the pen is still moving and the page can still be mended.",
+    "reflectionBn": "প্রতিদিন আমি এমন এক পাতা ভরাই, যা নিজে কখনো দেখি না। মুখের কথা, চোখের চাহনি, ছোট ছোট দয়া, ছোট ছোট নিষ্ঠুরতা, সবই সেখানে লেখা হয়ে যাচ্ছে। জীবন ফুরালে পাতাটা ভাঁজ করে তুলে রাখা হবে। এ আয়াত সেই মুহূর্তের কথা বলে, যখন ভাঁজ খুলে যাবে: আর যখন আমলনামাগুলো মেলে ধরা হবে। পাতায় নতুন কিছু থাকবে না। সবই ছিল, শুধু বন্ধ ছিল। এক ব্যাখ্যায় পাতাগুলো খুলে দেওয়া হয়, আরেক ব্যাখ্যায় প্রত্যেকের পাতা তার হাতে তুলে দেওয়া হয়, ডান হাতে কিংবা বাঁ হাতে। যেভাবেই হোক, পাতাটা আমার, ভরিয়েছিও আমি। তাই প্রশ্নটা এই নয় যে পাতাটা পড়া হবে কি না। প্রশ্ন হলো, কলম যখন এখনো চলছে আর পাতা এখনো শোধরানো যায়, আজ আমি তাতে কী যোগ করছি?",
+    "pointsEn": [
+      "If my page for this past week were spread open in front of me now, which line would I most want to read, and which would I hurry past?",
+      "What am I adding to my record without noticing it: habits of the tongue, of the eyes, of the screen in my hand?",
+      "Is there a wrong on my page that I can still put right with the person I did it to, before the page is folded?",
+      "Do I treat some deeds, good or bad, as too small to be written down?",
+      "Which deed would I most want to find in my right hand on that Day, and what one step toward it can I take today?"
+    ],
+    "pointsBn": [
+      "গত এক সপ্তাহের পাতাটা যদি এখনই আমার সামনে মেলে ধরা হতো, কোন লাইনটা আমি সবচেয়ে আগ্রহ নিয়ে পড়তাম, আর কোনটা তাড়াতাড়ি পার হয়ে যেতে চাইতাম?",
+      "না বুঝেই আমি আমলনামায় কী জমা করে চলেছি? জিহ্বার অভ্যাস, চোখের অভ্যাস, হাতের মোবাইলের অভ্যাস?",
+      "আমার পাতায় কি এমন কোনো অন্যায় আছে, যা পাতা ভাঁজ হওয়ার আগে যার সঙ্গে করেছি তার কাছে গিয়ে এখনো মিটিয়ে নেওয়া যায়?",
+      "ভালো হোক বা মন্দ, কোনো কোনো আমলকে কি আমি এত ছোট ভাবি যে তা লেখার যোগ্যই মনে করি না?",
+      "সেদিন ডান হাতে কোন আমলটা পেলে আমি সবচেয়ে খুশি হতাম, আর তার দিকে আজ একটা কোন পদক্ষেপ নিতে পারি?"
+    ],
+    "lessonEn": "Your record is being written now and will be opened before you. Write today what you would be glad to read then, and mend what you can while the page is open.",
+    "lessonBn": "আপনার আমলনামা এখনই লেখা হচ্ছে, আর একদিন তা আপনার সামনে খুলে ধরা হবে। সেদিন যা পড়ে খুশি হবেন, আজ তা-ই লিখুন, আর পাতা খোলা থাকতেই যা শোধরানো যায় শুধরে নিন।"
   }
 };
 

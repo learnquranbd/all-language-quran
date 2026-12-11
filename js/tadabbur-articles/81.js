@@ -579,6 +579,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "81:10": {
+    "sections": [
+      {
+        "h": {
+          "en": "Three Words, a Page Laid Open",
+          "bn": "তিন শব্দে মেলে ধরা পাতা"
+        },
+        "p": [
+          {
+            "en": "Wa-idha as-suhufu nushirat: and when the pages are spread. The verse is three Arabic words, the ninth of the twelve clauses in this surah that open with idha, when. Just before it a girl buried alive is asked for what sin she was killed (81:8 and 81:9); just after it the sky is stripped away (81:11), a scene this series does not take up on its own. None of these clauses completes its sentence until 81:14, where a soul knows what it has brought, and the pages belong to that answer.",
+            "bn": "ওয়া ইযাস সুহুফু নুশিরাত: আর যখন আমলনামাগুলো মেলে ধরা হবে। আয়াতটি আরবিতে তিনটি শব্দের। এ সূরায় ইযা, অর্থাৎ যখন, দিয়ে শুরু হওয়া বারোটি বাক্যাংশের এটি নবম। ঠিক আগে জীবন্ত পুঁতে ফেলা মেয়েটিকে জিজ্ঞেস করা হয়, কোন অপরাধে তাকে হত্যা করা হলো (৮১:৮ ও ৮১:৯)। ঠিক পরে আকাশের আবরণ সরিয়ে নেওয়া হয় (৮১:১১), যে দৃশ্য নিয়ে এ সিরিজে আলাদা আলোচনা নেই। এই বাক্যাংশগুলোর কোনোটিই নিজের বাক্য শেষ করে না। শেষ হয় ৮১:১৪-এ, যেখানে প্রত্যেক প্রাণ জানতে পারে সে কী নিয়ে এসেছে। আমলনামার কথাও সেই জবাবেরই অংশ।"
+          },
+          {
+            "en": "As-suhuf is the plural of sahifa, a sheet of writing. Nushirat is passive: the pages are spread, and the verse does not say who spreads them. Short as it is, the verb has drawn two kinds of comment. The first concerns what the spreading does to the pages: whether they are unfolded where they lie or sent out to the hands of their owners. The second concerns the verb's sound, since it is recited both light and with its middle letter doubled. This article takes each in turn, and then the early sayings that turn the verse toward its reader.",
+            "bn": "সুহুফ শব্দটি সহীফার বহুবচন, অর্থাৎ লেখার পাতা। নুশিরাত কর্মবাচ্য ক্রিয়া: পাতাগুলো মেলে ধরা হবে, কিন্তু কে মেলে ধরবে, আয়াত তা বলে না। ছোট্ট এই ক্রিয়াকে ঘিরে দুই ধরনের আলোচনা হয়েছে। প্রথমটি এ নিয়ে যে মেলে ধরার ফলে পাতার কী হয়: যেখানে আছে সেখানেই খোলা হয়, নাকি মালিকদের হাতে হাতে পৌঁছে দেওয়া হয়। দ্বিতীয়টি ক্রিয়ার উচ্চারণ নিয়ে, কারণ একে হালকা করেও পড়া হয়, মাঝের অক্ষরে তাশদীদ দিয়েও পড়া হয়। এ লেখা একে একে দুটিই দেখবে, তারপর দেখবে পূর্বসূরিদের সেই কথাগুলো, যা আয়াতকে পাঠকের দিকে ফিরিয়ে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Records the Angels Wrote",
+          "bn": "ফেরেশতাদের হাতে লেখা দফতর"
+        },
+        "p": [
+          {
+            "en": "On what the pages are, the sources agree: they are the records of deeds. At-Tabari glosses the verse as the sheets of the servants' deeds, spread for them after they had been folded over what is written in them of good deeds and bad. He adds that the people of interpretation said the same, and brings Qatada as his witness. As-Sa'di describes the sheets as holding what the doers did of good and evil. Al-Baghawi calls them the sheets of deeds, and the Muyassar the records of deeds.",
+            "bn": "পাতাগুলো কী, এ নিয়ে সব সূত্র একমত: মানুষের আমলের দফতর। তাবারী আয়াতের ব্যাখ্যা দেন এভাবে: বান্দাদের আমলনামা তাদের সামনে মেলে ধরা হবে। এর আগে সেগুলো ভাঁজ করা ছিল, ভেতরে লেখা ছিল নেকি আর গুনাহ। তিনি যোগ করেন, তাফসীরের আলেমরাও এ কথাই বলেছেন, আর সাক্ষী হিসেবে কাতাদার বক্তব্য আনেন। সা'দীর ভাষায়, আমলকারীরা ভালো-মন্দ যা করেছে, এসব পাতায় তা-ই ধরা আছে। বাগাভী এদের বলেন আমলের সহীফা, মুয়াসসারও বলে আমলনামা।"
+          },
+          {
+            "en": "Al-Qurtubi gives a page its history. These are the sheets of deeds in which the angels wrote what their owners did of good and evil. They are folded at death and spread on the Day of Resurrection, and each person then stands over his own sheet and learns what is in it. At that point, he says, the person speaks the words that 18:49 records of those who find their book. He also cites Muqatil: when a person dies the sheet of his deeds is folded, and on the Day of Resurrection it is spread.",
+            "bn": "কুরতুবী একটি পাতার পুরো জীবনকাহিনি বলে দেন। এগুলো সেই আমলনামা, যেখানে মালিকেরা ভালো-মন্দ যা করেছে, ফেরেশতারা তা লিখে রেখেছেন। মৃত্যুর সময় পাতা ভাঁজ করা হয়, কিয়ামতের দিন আবার খোলা হয়। তখন প্রত্যেকে নিজের পাতার সামনে দাঁড়ায়, আর জেনে নেয় তাতে কী আছে। কুরতুবী বলেন, তখনই মানুষের মুখে উঠে আসে সেই কথা, যা ১৮:৪৯ আয়াত নিজের আমলনামা দেখা লোকদের মুখে তুলে ধরেছে। মুকাতিলের কথাও তিনি আনেন: মানুষ মারা গেলে তার আমলনামা ভাঁজ করা হয়, আর কিয়ামতের দিন তা মেলে ধরা হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Unfolded, or Put Into a Hand",
+          "bn": "ভাঁজ খোলা, নাকি হাতে তুলে দেওয়া"
+        },
+        "p": [
+          {
+            "en": "What, then, does nushirat do to the pages? The answers fall into two groups. For at-Tabari, al-Qurtubi and Muqatil, spreading is the undoing of a fold: the sheet was closed at death and is now opened. Al-Qurtubi puts it in a single word, futihat, they are opened, after having been folded. Al-Baghawi says the sheets of deeds are spread out for the reckoning. The Muyassar uses another verb, 'uridat, they are displayed or set out. In this group the stress falls on a record laid bare before the one it belongs to.",
+            "bn": "তাহলে নুশিরাত পাতাগুলোর কী করে? জবাবগুলো দুই ভাগে পড়ে। তাবারী, কুরতুবী ও মুকাতিলের কাছে মেলে ধরা মানে ভাঁজ খোলা। মৃত্যুর সময় পাতা বন্ধ হয়েছিল, এখন খুলে দেওয়া হলো। কুরতুবী কথাটা এক শব্দে বলেন: ফুতিহাত, অর্থাৎ ভাঁজ করা থাকার পর খোলা হলো। বাগাভী বলেন, হিসাবের জন্য আমলনামাগুলো ছড়িয়ে মেলে ধরা হবে। মুয়াসসার ভিন্ন একটি ক্রিয়া ব্যবহার করে: উরিদাত, অর্থাৎ সামনে পেশ করা হলো। এই দলের ব্যাখ্যায় জোর পড়ে এক জায়গায়: যার দফতর, তার সামনেই তা খোলাখুলি উন্মুক্ত।"
+          },
+          {
+            "en": "As-Sa'di reads the same word as a distribution. The sheets are spread, he says, and parcelled out to their people: one takes his book in his right hand, another in his left, or from behind his back. Ibn Kathir's whole comment on the verse opens with ad-Dahhak, who said that every person is given his sheet in his right hand or in his left. The abridged English of Ibn Kathir heads the passage as the distribution of the pages, and renders the last verb of Qatada's saying as distributed, which leans the same way.",
+            "bn": "সা'দী একই শব্দকে পড়েন বণ্টন অর্থে। তাঁর ভাষায়, আমলনামাগুলো মেলে ধরা হবে, আর মালিকদের মধ্যে ভাগ করে দেওয়া হবে। কেউ নিজের আমলনামা নেবে ডান হাতে, কেউ বাঁ হাতে, কেউ পিঠের পেছন দিক থেকে। ইবন কাসীর এ আয়াতে তাঁর পুরো আলোচনা শুরু করেন দাহহাকের কথা দিয়ে: প্রত্যেক মানুষকে তার আমলনামা দেওয়া হবে, ডান হাতে নয়তো বাঁ হাতে। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণও অংশটির শিরোনাম দিয়েছে পাতাগুলোর বণ্টন। কাতাদার কথার শেষ ক্রিয়াটিকেও সেখানে বণ্টন অর্থে অনুবাদ করা হয়েছে, ঝোঁকটা একই দিকে।"
+          },
+          {
+            "en": "The two pictures do not cancel each other, and none of these commentators sets one against the other. A sheet can be unfolded and also placed in a hand. Elsewhere the Qur'an speaks of a book taken in the right hand (69:19), in the left (69:25) and from behind the back (84:10), and of a book that a person meets spread open (17:13). This article leaves the stress where each source puts it and does not choose between them.",
+            "bn": "দুটি ছবি একটি আরেকটিকে বাতিল করে না। এই তাফসীরকারদের কেউ একটিকে অন্যটির বিপরীতে দাঁড় করাননি। একটি পাতা খোলাও যায়, আবার হাতে তুলেও দেওয়া যায়। কুরআনের অন্য জায়গায় ডান হাতে আমলনামা পাওয়ার কথা আছে (৬৯:১৯), বাঁ হাতে পাওয়ার কথা আছে (৬৯:২৫), পিঠের পেছন দিক থেকে পাওয়ার কথাও আছে (৮৪:১০)। আবার এমন আমলনামার কথাও আছে, যা মানুষ খোলা অবস্থায় পাবে (১৭:১৩)। এ লেখা প্রতিটি সূত্রের জোর যেখানে, সেখানেই রেখে দিচ্ছে, দুইয়ের মধ্যে কোনোটিকে বেছে নিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Ways to Recite Nushirat",
+          "bn": "নুশিরাত তিলাওয়াতের দুই ধরন"
+        },
+        "p": [
+          {
+            "en": "The verb is recited in two ways. Read light, nushirat, it is the plain passive: the pages are spread. Read with its middle letter doubled, nushshirat, it takes the form that the commentators tie either to many objects or to a spreading done again and again, as the next section shows. Both are recited readings, and the commentators who list their readers do not list them alike. At-Tabari gives the light reading to the general body of Madinan readers and to some Kufans, and the doubled reading to some Makkan readers and the general body of Kufans.",
+            "bn": "ক্রিয়াটি দুইভাবে তিলাওয়াত করা হয়। হালকা করে পড়লে নুশিরাত, সাধারণ কর্মবাচ্য: পাতাগুলো মেলে ধরা হবে। মাঝের অক্ষরে তাশদীদ দিয়ে পড়লে নুশশিরাত। এই রূপটিকে তাফসীরকারেরা জুড়েছেন হয় বহু জিনিসের সঙ্গে, নয়তো বারবার মেলে ধরার সঙ্গে, পরের অংশে তা আসছে। দুটিই প্রচলিত কিরাআত। তবে যাঁরা কারীদের তালিকা দেন, তাঁদের তালিকা এক রকম নয়। তাবারীর মতে হালকা পাঠ মদীনার কারীদের অধিকাংশের এবং কূফার কিছু কারীর। তাশদীদের পাঠ মক্কার কিছু কারীর এবং কূফার কারীদের অধিকাংশের।"
+          },
+          {
+            "en": "Al-Qurtubi names four readers for the light form, Nafi', Ibn 'Amir, 'Asim and Abu 'Amr, and says the rest read it doubled. Al-Baghawi gives the light form to the people of Madina and of Sham, to 'Asim and to Ya'qub, and the doubled form to the others. Set side by side, the lists do not match exactly. Abu 'Amr stands among the light readers in al-Qurtubi but not in al-Baghawi's list, Ya'qub is named only by al-Baghawi, and at-Tabari speaks of cities rather than names. Each list is given here as its author gives it.",
+            "bn": "কুরতুবী হালকা পাঠের চারজন কারীর নাম বলেন: নাফি', ইবন আমির, আসিম ও আবু আমর। বাকিরা, তাঁর ভাষায়, তাশদীদ দিয়ে পড়েছেন। বাগাভী হালকা পাঠ দেন মদীনা ও শামের লোকদের, আসিমকে ও ইয়াকুবকে, আর তাশদীদের পাঠ দেন অন্যদের। তালিকাগুলো পাশাপাশি রাখলে পুরো মেলে না। আবু আমর কুরতুবীর তালিকায় হালকা পাঠের দলে, কিন্তু বাগাভীর তালিকায় সে দলে নেই। ইয়াকুবের নাম শুধু বাগাভীই নেন। আর তাবারী নাম না বলে বলেন শহরের কথা। প্রতিটি তালিকা এখানে রাখা হলো ঠিক যেভাবে এর লেখক দিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Once for Proof, Again for Rebuke",
+          "bn": "একবার প্রমাণে, বারবার ভর্ৎসনায়"
+        },
+        "p": [
+          {
+            "en": "Why read it doubled? At-Tabari reports the argument of those who did. They pointed to 74:52, where the Qur'an speaks of suhufan munashsharah, pages spread out, with the doubled form and not manshura. The doubling sits well there, they said, because it reports about a group, just as one says kibash mudhabbaha of many rams slaughtered, while of a single ram one would say madhbuha, with the light form. Many pages, on this argument, call for the doubled verb. At-Tabari sets this out as their reasoning.",
+            "bn": "তাশদীদ দিয়ে কেন পড়া? যাঁরা এভাবে পড়েছেন, তাবারী তাঁদের যুক্তি তুলে ধরেন। তাঁরা দেখিয়েছেন ৭৪:৫২ আয়াত, যেখানে কুরআন বলে সুহুফান মুনাশশারাহ, মেলে ধরা পাতা। সেখানে তাশদীদের রূপ এসেছে, মানশূরাহ আসেনি। তাঁদের কথা, তাশদীদ সেখানে মানিয়েছে কারণ খবরটা বহু জিনিস সম্পর্কে। যেমন অনেক জবাই করা দুম্বাকে বলা হয় কিবাশ মুযাব্বাহা, অথচ একটিমাত্র দুম্বা হলে হালকা রূপে বলা হতো মাযবূহা। এ যুক্তিতে বহু পাতার জন্য তাশদীদের ক্রিয়াই মানানসই। তাবারী এটিকে তাঁদের যুক্তি হিসেবেই উল্লেখ করেন।"
+          },
+          {
+            "en": "Al-Qurtubi explains the two readings by what each adds to the scene. The light reading means the pages are spread once, since once is enough to establish the proof. The doubled reading means the spreading is repeated, to press home the rebuke of the one who disobeyed and the glad tidings of the one who obeyed. He then adds a third explanation, introduced with qila, it is said: the doubling is for the spreading done again and again, by the person himself and by the angels who stand witness over him.",
+            "bn": "কুরতুবী দুই পাঠের ব্যাখ্যা দেন, কোনটি দৃশ্যে কী যোগ করে তা দিয়ে। হালকা পাঠের অর্থ, পাতা একবারই মেলে ধরা হবে, কারণ প্রমাণ কায়েম করতে একবারই যথেষ্ট। তাশদীদের পাঠের অর্থ, মেলে ধরা হবে বারবার। এতে নাফরমানের প্রতি ভর্ৎসনা আরও জোরালো হয়, আর অনুগত বান্দার সুসংবাদও আরও গভীর হয়। এরপর 'বলা হয়' কথাটি জুড়ে তিনি তৃতীয় একটি ব্যাখ্যা আনেন: বারবার মেলে ধরার কাজটা করবে মানুষ নিজে, আর তার উপর সাক্ষী ফেরেশতারাও।"
+          },
+          {
+            "en": "None of these explanations makes one reading right and the other wrong. They are offered as ways in which each recited form carries meaning, and al-Qurtubi gives the third only as something said, without naming who said it. The 74:52 passage, with its pages spread out, has its own reflection in this series, which is where its context belongs.",
+            "bn": "এর কোনো ব্যাখ্যাই একটি পাঠকে সঠিক আর অন্যটিকে ভুল বানায় না। প্রতিটি তিলাওয়াতের রূপ কীভাবে অর্থ বহন করে, ব্যাখ্যাগুলো শুধু সেটাই দেখায়। তৃতীয় ব্যাখ্যাটি কুরতুবী দেন কেবল 'বলা হয়' হিসেবে, কে বলেছেন তা জানান না। মেলে ধরা পাতার কথা যেখানে আছে, সেই ৭৪:৫২ আয়াতের আলাদা আলোচনা এ সিরিজেই আছে। তার প্রেক্ষাপট সেখানেই দেখা ভালো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Dictated, Folded, Spread Again",
+          "bn": "বলে লেখানো, ভাঁজ, আবার খোলা"
+        },
+        "p": [
+          {
+            "en": "The early comment most often carried on this verse is Qatada's. At-Tabari gives it with his chain, from Bishr, from Yazid, from Sa'id, from Qatada: your sheet, son of Adam, has what is in it dictated, then it is folded, then it is spread over you on the Day of Resurrection. Ibn Kathir carries the same saying in a form that speaks to the reader directly, son of Adam, you dictate into it, and closes with a line that at-Tabari's text does not have: so let a man look at what he dictates in his sheet.",
+            "bn": "এ আয়াতে পূর্বসূরিদের যে কথাটি সবচেয়ে বেশি উদ্ধৃত হয়, সেটি কাতাদার। তাবারী তা আনেন নিজের সনদে: বিশর থেকে, ইয়াযীদ থেকে, সাঈদ থেকে, কাতাদা থেকে। কথাটি এই: হে আদম সন্তান, তোমার আমলনামায় যা আছে তা বলে বলে লেখানো হয়, তারপর ভাঁজ করা হয়, তারপর কিয়ামতের দিন তোমার সামনে মেলে ধরা হবে। ইবন কাসীর একই কথা আনেন পাঠককে সরাসরি সম্বোধন করে: হে আদম সন্তান, তুমি তাতে লেখাও। শেষে এমন একটি বাক্যও আছে, যা তাবারীর পাঠে নেই: তাই প্রত্যেকে যেন দেখে নেয়, নিজের আমলনামায় সে কী লেখাচ্ছে।"
+          },
+          {
+            "en": "The verb carries the lesson. In Qatada's picture the person does not hold the pen; he dictates, and others do the writing, as al-Qurtubi says the angels write. Every word and act is a sentence spoken into a record that someone else keeps. The sheet is folded when life ends and opened on the Day as it was dictated. Whatever a person hopes to find in it has to be spoken into it now, because after the fold the dictation is over and only the reading remains.",
+            "bn": "আসল শিক্ষাটা ক্রিয়াটির ভেতরেই। কাতাদার ছবিতে কলম মানুষের হাতে নেই। সে বলে যায়, আর লেখেন অন্যরা, যেমন কুরতুবী বলেন ফেরেশতারা লেখেন। প্রতিটি কথা আর প্রতিটি কাজ যেন একেকটি বাক্য, যা মুখে বলে অন্যের রাখা দফতরে তুলে দেওয়া হচ্ছে। জীবন শেষ হলে পাতা ভাঁজ হয়, আর কিয়ামতের দিন খোলা হয় ঠিক যেভাবে লেখানো হয়েছিল। কেউ সেখানে যা পেতে চায়, তা এখনই বলে লেখাতে হবে। ভাঁজ পড়ে গেলে লেখানোর পালা শেষ, বাকি থাকে শুধু পড়া।"
+          },
+          {
+            "en": "Al-Qurtubi also records, without a chain, that 'Umar (RA), whenever he recited this verse, would say: ilayka yusaqu al-amru ya ibna Adam, to you the matter is being driven, son of Adam. The words turn the scene from a distant sight into an address. Al-Qurtubi further points back to what he had set down under Surat al-Isra' on the folding and spreading of the record, a saying that the reflection on 17:13 already takes up, so it is not repeated here.",
+            "bn": "কুরতুবী সনদ ছাড়া আরও উল্লেখ করেন, উমর (রাঃ) যখনই এ আয়াত পড়তেন, বলতেন: ইলাইকা ইউসাকুল আমরু ইয়া ইবনা আদাম, হে আদম সন্তান, ব্যাপারটা তোমার দিকেই হাঁকিয়ে আনা হচ্ছে। এ কথায় দূরের দৃশ্যটা হয়ে যায় সরাসরি সম্বোধন। কুরতুবী সূরা ইসরার আলোচনায় আমলনামা ভাঁজ করা ও মেলে ধরা নিয়ে যা লিখেছিলেন, সেদিকেও ইঙ্গিত করেন। সে বক্তব্য ১৭:১৩ আয়াতের আলোচনায় আগেই এসেছে, তাই এখানে আর পুনরাবৃত্তি করা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Reports Left Unquoted",
+          "bn": "উদ্ধৃতি ছাড়া রাখা দুটি বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi relays two more reports on this verse, and both are only mentioned here. The first comes from Marthad ibn Wada'a and is given as his own words, not raised to the Prophet ﷺ. It describes how the sheets reach their owners on the Day, and as al-Qurtubi gives it, the report draws on 69:22 to 69:24 and 56:42 to 56:44. He gives it without a chain or a grading. It speaks of the unseen, so its details are not retold, and nothing in this article rests on it.",
+            "bn": "এ আয়াতে কুরতুবী আরও দুটি বর্ণনা আনেন। এখানে দুটিরই শুধু উল্লেখ করা হলো। প্রথমটি মারসাদ ইবন ওয়াদাআর, তাঁর নিজের কথা হিসেবেই এসেছে, নবী ﷺ পর্যন্ত পৌঁছানো নয়। কিয়ামতের দিন আমলনামাগুলো কীভাবে মালিকদের কাছে পৌঁছায়, তা এর বিষয়। কুরতুবী যেভাবে এনেছেন, তাতে বর্ণনাটি ৬৯:২২ থেকে ৬৯:২৪ এবং ৫৬:৪২ থেকে ৫৬:৪৪ আয়াতের কথা টেনে আনে। সনদ বা মান কোনোটিই তিনি দেন না। বিষয়টি গায়েবের, তাই এর খুঁটিনাটি এখানে বলা হলো না, আর এ লেখার কোনো কথা এর উপর দাঁড়িয়ে নেই।"
+          },
+          {
+            "en": "The second is introduced with ruwiya, it is reported, and is raised to the Prophet ﷺ through Umm Salama (RA). Its topic is the people gathered on the Day and what will keep them occupied. Al-Qurtubi names no collection and gives no grading, and no collection entry for it was confirmed in preparing this article, so its wording is not given. None of the commentaries read for this verse attaches a sound hadith to it, and the article leaves that slot empty rather than fill it with a weaker report.",
+            "bn": "দ্বিতীয়টি শুরু হয় 'বর্ণিত আছে' কথাটি দিয়ে, আর উম্মে সালামা (রাঃ)-এর সূত্রে নবী ﷺ পর্যন্ত পৌঁছানো বলে উল্লেখ করা হয়েছে। এর বিষয় কিয়ামতের দিন সমবেত মানুষ, আর কোন ব্যাপার তাদের ব্যস্ত রাখবে। কুরতুবী কোনো হাদীসগ্রন্থের নাম বলেন না, মানও উল্লেখ করেন না। এ লেখা তৈরির সময় কোনো হাদীসগ্রন্থে বর্ণনাটি নিশ্চিত করা যায়নি, তাই এর ভাষা এখানে দেওয়া হলো না। এ আয়াতের জন্য পড়া কোনো তাফসীর এর সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি। দুর্বলতর বর্ণনা দিয়ে সেই ফাঁক ভরানো হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Writing the Page You Will Read",
+          "bn": "যে পাতা পড়বেন, তা আজ লেখা"
+        },
+        "p": [
+          {
+            "en": "Several of the signs before this verse happen to the sun, the stars, the mountains and the seas. This verse concerns what each person has put on record. After it the sky is stripped away, and the run closes with the Fire kindled, the Garden brought near and a soul knowing what it has brought (81:12 to 81:14), each treated in its own reflection. The pages stand in the middle of that sequence, between the question put to the buried girl and the answer every soul receives.",
+            "bn": "এ আয়াতের আগের কয়েকটি আলামত ঘটে সূর্য, তারা, পাহাড় আর সমুদ্রের উপর। এটি কিন্তু প্রত্যেক মানুষের নিজের দফতরে তোলা কথা নিয়ে। এর পরে আকাশের আবরণ সরিয়ে নেওয়া হয়। তারপর ধারাটি শেষ হয় জাহান্নামের আগুন উসকে দেওয়া, জান্নাত কাছে আনা আর প্রত্যেক প্রাণের জেনে নেওয়ার দৃশ্যে যে সে কী নিয়ে এসেছে (৮১:১২ থেকে ৮১:১৪)। প্রতিটি নিয়ে আলাদা আলোচনা আছে। আমলনামার আয়াতটি দাঁড়িয়ে আছে মাঝখানে: পুঁতে ফেলা মেয়েটির কাছে করা প্রশ্ন আর প্রত্যেক প্রাণের পাওয়া জবাবের মাঝে।"
+          },
+          {
+            "en": "The pages are not only a threat. At-Tabari says they hold good deeds as well as bad, and al-Qurtubi's account of the doubled reading gives the spreading two effects at once: rebuke for the one who disobeyed and glad tidings for the one who obeyed. The same act of opening frightens one reader and delights another. What makes the difference is nothing that happens on the Day itself. It is what was dictated into the sheet before it was folded.",
+            "bn": "আমলনামা শুধুই ভয়ের বিষয় নয়। তাবারী বলেন, এতে গুনাহর পাশাপাশি নেকিও লেখা আছে। তাশদীদের পাঠ নিয়ে কুরতুবীর ব্যাখ্যায়ও মেলে ধরার দুটি ফল একসঙ্গে: নাফরমানের জন্য ভর্ৎসনা, অনুগতের জন্য সুসংবাদ। একই পাতা খোলা হচ্ছে, অথচ একজন ভয়ে কাঁপছে, আরেকজন খুশিতে ভরে উঠছে। পার্থক্যটা সেদিনের কোনো ঘটনায় তৈরি হয় না। তৈরি হয় ভাঁজ পড়ার আগে পাতায় কী লেখানো হয়েছিল, তা দিয়ে।"
+          },
+          {
+            "en": "Qatada's closing line is where the verse meets its reader: let a man look at what he dictates in his sheet. The page will be spread whether the verb is read light or doubled, whether it is opened once for proof or again for rebuke and good news, and whether it is unfolded where it lies or put into a hand. What can still be chosen is what it says. The verse describes a scene that awaits every person and names no one, so its weight falls first on whoever is reading it.",
+            "bn": "কাতাদার শেষ বাক্যেই আয়াতটি পাঠকের সঙ্গে মুখোমুখি হয়: প্রত্যেকে যেন দেখে নেয়, নিজের আমলনামায় সে কী লেখাচ্ছে। ক্রিয়াটি হালকা পড়া হোক বা তাশদীদ দিয়ে, পাতা একবার খোলা হোক প্রমাণের জন্য বা বারবার ভর্ৎসনা আর সুসংবাদের জন্য, যেখানে আছে সেখানেই খোলা হোক বা হাতে তুলে দেওয়া হোক, পাতা মেলে ধরা হবেই। এখনো যা বেছে নেওয়া যায়, তা হলো পাতায় কী লেখা থাকবে। আয়াতটি এমন এক দৃশ্যের কথা বলে, যা প্রত্যেক মানুষের জন্য অপেক্ষা করছে। কারও নাম এতে নেই, তাই এর ভার সবার আগে পড়ে যে পড়ছে তার উপর।"
+          }
+        ]
+      }
+    ]
+  },
   "81:12": {
     "sections": [
       {
@@ -1146,6 +1294,146 @@ Object.assign(TADABBUR_ARTICLES, {
           {
             "en": "What the verse asks of a reader is small to say and large to keep. It asks that the Qur'an be heard as a word that arrived: carried, not composed by its carrier, and sent by way of an envoy whom the commentators describe as honoured, strong and trustworthy. Each recitation since is a further handing on. A reader who keeps that in view will treat the text as something entrusted, adding nothing and dropping nothing, which is the very quality as-Sa'di found in the angel who first carried it down.",
             "bn": "আয়াতটি পাঠকের কাছে যা চায়, তা বলা সহজ, ধরে রাখা কঠিন। চায়, কুরআনকে শোনা হোক এমন এক বাণী হিসেবে, যা এসে পৌঁছেছে। বাহক তা বয়ে এনেছেন, রচনা করেননি। আর তা এসেছে এমন এক দূতের হাত হয়ে, তাফসীরকারেরা যাঁকে বলেন সম্মানিত, শক্তিশালী, বিশ্বস্ত। তারপর থেকে প্রতিটি তিলাওয়াত সেই হাতবদলেরই আরেক ধাপ। এ কথা যে পাঠক মনে রাখেন, তিনি এই বাণীকে আমানত হিসেবে আগলে রাখবেন, কিছু যোগ না করে, কিছু বাদ না দিয়ে। সা'দী ঠিক এই গুণটিই দেখেছিলেন সেই ফেরেশতার মধ্যে, যিনি প্রথম এটি নিয়ে নেমে এসেছিলেন।"
+          }
+        ]
+      }
+    ]
+  },
+  "81:20": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Possessors in One Line",
+          "bn": "এক আয়াতে দুই অধিকারী"
+        },
+        "p": [
+          {
+            "en": "Dhi quwwatin 'inda dhi l-'arshi makin: possessed of power, secure in rank with the Owner of the Throne. Six words in Arabic, and one small word among them appears twice. Dhi means possessor of, and the verse uses it first for the messenger and then for his Lord. The angel is the possessor of power; Allah is the Possessor of the Throne. The verse sets the two possessors side by side, and then, with the single word makin, says how the first of them stands in relation to the second.",
+            "bn": "যী কুওওয়াতিন ইনদা যিল আরশি মাকীন: শক্তির অধিকারী, আরশের মালিকের কাছে মর্যাদায় সুপ্রতিষ্ঠিত। আরবিতে ছয়টি শব্দ, তার মধ্যে ছোট্ট একটি শব্দ এসেছে দুবার। যী মানে অধিকারী। আয়াত শব্দটি প্রথমে ব্যবহার করেছে বার্তাবাহকের জন্য, তারপর তাঁর রবের জন্য। ফেরেশতা শক্তির অধিকারী, আর আল্লাহ আরশের অধিকারী। দুই অধিকারীকে আয়াত পাশাপাশি রেখেছে। তারপর মাকীন, এই একটি শব্দে জানিয়ে দিয়েছে প্রথমজন দ্বিতীয়জনের কাছে কোন অবস্থানে আছেন।"
+          },
+          {
+            "en": "The verse continues the sentence begun in 81:19. Dhi stands in the genitive, agreeing with rasulin karim, a noble messenger, so each quality hangs on that noun, and 81:21 adds two more: obeyed there, and trustworthy. Who the messenger is has its own page under 81:19, and the identification is not argued again here. The commentaries gathered for this verse gloss it with Jibril (AS) in view, al-Qurtubi with a qualification taken up below. What remains is what each phrase of 81:20 receives from them.",
+            "bn": "আয়াতটি ৮১:১৯-এ শুরু হওয়া বাক্যেরই ধারাবাহিকতা। যী শব্দটি সম্বন্ধপদে আছে, মিল রেখেছে রাসূলিন কারীম, অর্থাৎ সম্মানিত বার্তাবাহকের সঙ্গে। তাই প্রতিটি গুণ ওই বিশেষ্যের সঙ্গেই যুক্ত। ৮১:২১ আরও দুটি গুণ যোগ করে: সেখানে মান্য, আর বিশ্বস্ত। বার্তাবাহক কে, সে আলোচনা আছে ৮১:১৯-এর পাতায়, এখানে তা আবার তোলা হচ্ছে না। এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, সবগুলোই জিবরাঈল (আঃ)-কে সামনে রেখে ব্যাখ্যা করে। কুরতুবী শুধু একটা শর্ত জুড়ে দেন, যার কথা নিচে আসছে। বাকি থাকে এই প্রশ্ন: ৮১:২০-এর প্রতিটি অংশ তাঁদের কাছ থেকে কী ব্যাখ্যা পায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Power Measured by the Command",
+          "bn": "হুকুমের মাপে শক্তি"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di glosses dhi quwwa with one short phrase: 'ala ma amarahu Allahu bihi, upon what Allah commanded him. The power is named by its object. The Muyassar says the same in its own words: possessed of power in carrying out what he is commanded. At-Tabari's gloss, already cited under 81:19, points the same way. On all three readings the verse is not praising strength in the abstract. It praises a capacity that matches the commission, so that nothing the messenger is sent to do lies beyond him.",
+            "bn": "সা'দী যী কুওওয়াহর ব্যাখ্যা দেন ছোট্ট এক বাক্যাংশে: আলা মা আমারাহুল্লাহু বিহি, আল্লাহ তাঁকে যা হুকুম করেছেন তার উপর। শক্তির পরিচয় এখানে তার লক্ষ্য দিয়ে। মুয়াসসারও নিজের ভাষায় একই কথা বলে: যে হুকুম তাঁকে দেওয়া হয়, তা কার্যকর করার শক্তি তাঁর আছে। তাবারীর ব্যাখ্যা, যা ৮১:১৯-এর আলোচনায় এসেছে, একই দিকে ইঙ্গিত করে। তিনটি ব্যাখ্যার কোনোটিতেই আয়াত শক্তির বিমূর্ত প্রশংসা করছে না। প্রশংসা সেই সামর্থ্যের, যা দায়িত্বের মাপে মাপা। বার্তাবাহককে যে কাজে পাঠানো হয়, তার কোনোটাই তাঁর সাধ্যের বাইরে নয়।"
+          },
+          {
+            "en": "Ibn Kathir reaches for another verse. Dhi quwwa, he writes, is like 53:5 to 53:6: taught to him by one intense in strength, possessed of soundness. Then he glosses: shadid al-khalq, shadid al-batsh wa-l-fi'l, mighty in creation, mighty in strength and in action, as the English abridgement renders it. The three terms move from what the angel is, to what he can do, to what he does. The verse 53:5 has its own page; here it serves only as Ibn Kathir uses it, a second description of the same strength.",
+            "bn": "ইবন কাসীর আরেকটি আয়াতের দিকে হাত বাড়ান। তিনি লেখেন, যী কুওওয়াহ ৫৩:৫ ও ৫৩:৬-এর মতো: তাঁকে শিক্ষা দিয়েছেন প্রবল শক্তিধর, সুদৃঢ় গঠনের অধিকারী। তারপর ব্যাখ্যা দেন: শাদীদুল খালক, শাদীদুল বাতশি ওয়াল ফি'ল। অর্থাৎ সৃষ্টিতে প্রবল, শক্তিতে প্রবল, কাজেও প্রবল। ইংরেজি সংক্ষিপ্ত সংস্করণ এভাবেই অনুবাদ করেছে। তিনটি শব্দ ক্রমে এগোয়: ফেরেশতা কেমন, তিনি কী পারেন, আর তিনি কী করেন। ৫৩:৫ আয়াতের আলাদা পাতা আছে। এখানে আয়াতটি শুধু সেভাবেই কাজে লাগছে, যেভাবে ইবন কাসীর লাগিয়েছেন: একই শক্তির দ্বিতীয় বর্ণনা হিসেবে।"
+          },
+          {
+            "en": "Al-Qurtubi's gloss is shorter, and conditional: for whoever makes him Jibril, his power is evident. The condition is there because al-Qurtubi also records, under 81:19, the reading that takes the messenger to be the Prophet ﷺ, and on that reading the word power is glossed differently, as the page for 81:19 shows. For those who take the messenger to be Jibril, al-Qurtubi needs no argument. The power is plain, and he moves at once to an example of it.",
+            "bn": "কুরতুবীর ব্যাখ্যা আরও ছোট, আর শর্তযুক্ত: যারা তাঁকে জিবরাঈল ধরেন, তাদের কাছে তাঁর শক্তি সুস্পষ্ট। শর্তটা আছে কারণ ৮১:১৯-এ কুরতুবী আরেকটি মতও উল্লেখ করেছেন, যেখানে বার্তাবাহক বলতে নবী ﷺ-কে বোঝানো হয়েছে। সেই মতে শক্তি শব্দের ব্যাখ্যা হয় অন্যভাবে, ৮১:১৯-এর পাতায় তা দেখানো আছে। যারা বার্তাবাহককে জিবরাঈল ধরেন, তাদের জন্য কুরতুবীর কোনো যুক্তির দরকার পড়ে না। শক্তি তো স্পষ্ট। তাই তিনি সরাসরি তার একটি দৃষ্টান্তে চলে যান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Towns Carried on a Wing",
+          "bn": "ডানায় বয়ে নেওয়া জনপদ"
+        },
+        "p": [
+          {
+            "en": "The example al-Qurtubi gives is a report from ad-Dahhak from Ibn 'Abbas: among his power was his uprooting of the cities of Lut's people with the qawadim of his wing, its leading feathers. As-Sa'di gives the same instance without naming anyone: among his power is that he overturned the homes of Lut's people upon them and destroyed them. Al-Baghawi tells it at greater length. He plucked the villages of Lut's people up from the black water, carried them on his wing, raised them to the sky, and then overturned them.",
+            "bn": "কুরতুবী যে দৃষ্টান্ত দেন, তা দাহহাকের সূত্রে ইবন আব্বাস (রাঃ)-এর বর্ণনা: তাঁর শক্তির একটি নমুনা হলো, তিনি ডানার কাওয়াদিম, অর্থাৎ সামনের পালক দিয়ে লূত জাতির শহরগুলো উপড়ে ফেলেছিলেন। সা'দী কারও নাম না নিয়ে একই দৃষ্টান্ত দেন: তাঁর শক্তির একটি নমুনা, তিনি লূত জাতির ঘরবাড়ি তাদের উপরই উল্টে দিয়ে তাদের ধ্বংস করেছিলেন। বাগাভী আরও বিস্তারে বলেন। কালো পানির ভেতর থেকে তিনি লূত জাতির জনপদগুলো উপড়ে তোলেন, ডানায় বয়ে আকাশে তুলে নেন, তারপর উল্টে দেন।"
+          },
+          {
+            "en": "None of the three gives a full chain for these details or grades them, and al-Baghawi names no source at all. They are reported here as each commentator gives them, and nothing further is built on them. The Qur'an's own account stands in 11:82 and 15:74: We made its highest part its lowest. Those verses say We made, and do not name the one who carried it out. The event itself is set out on the page for 11:82. On this verse the commentators use it for one purpose: as the measure of the phrase possessed of power.",
+            "bn": "এ বিবরণগুলোর জন্য তিনজনের কেউই পূর্ণ সনদ দেননি, মানও যাচাই করেননি। আর বাগাভী তো কোনো সূত্রই উল্লেখ করেননি। তাই প্রত্যেক তাফসীরকার যেভাবে দিয়েছেন, এখানে সেভাবেই উল্লেখ করা হলো, এর উপর আর কিছু দাঁড় করানো হচ্ছে না। কুরআনের নিজের বর্ণনা আছে ১১:৮২ ও ১৫:৭৪ আয়াতে: আমি জনপদটির উপরিভাগকে নিচে করে দিলাম। সেখানে আল্লাহ বলেছেন আমি করলাম, কে কাজটা সম্পন্ন করেছিলেন তাঁর নাম বলা হয়নি। ঘটনাটির বিস্তারিত আছে ১১:৮২-এর পাতায়। এ আয়াতে তাফসীরকারেরা ঘটনাটি আনেন একটিমাত্র উদ্দেশ্যে: শক্তির অধিকারী কথাটার মাপ বোঝাতে।"
+          },
+          {
+            "en": "One thing needs saying plainly. These reports describe a people the Qur'an says were destroyed, and they describe only what the texts describe. They license nothing against any living person or community, and they are no warrant for any human hand to do harm to anyone. The commentators bring the episode into this verse to show how great a strength is meant by dhi quwwa, and the strength they describe belongs to an angel acting on what he was commanded, which is how as-Sa'di and the Muyassar gloss the phrase.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। এই বর্ণনাগুলো এমন এক জাতির কথা বলে, যাদের ধ্বংসের কথা কুরআন জানিয়েছে। বর্ণনাগুলো ঠিক ততটুকুই বলে, যতটুকু মূল পাঠে আছে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এগুলো কোনো কিছুর অনুমতি দেয় না। কারও ক্ষতি করার জন্য কোনো মানুষের হাতেও এগুলো কোনো সনদ নয়। যী কুওওয়াহ বলতে কত বড় শক্তি বোঝানো হয়েছে, তা দেখাতেই তাফসীরকারেরা ঘটনাটি এ আয়াতে আনেন। আর যে শক্তির কথা তাঁরা বলেন, তা এক ফেরেশতার শক্তি, যিনি হুকুম মোতাবেক কাজ করেন। সা'দী ও মুয়াসসার শব্দটির ব্যাখ্যা এভাবেই দেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Breath, a Cry, a Descent",
+          "bn": "এক ফুঁ, এক চিৎকার, এক অবতরণ"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi does not stop at Lut's people. He adds that the angel saw Iblis speaking to 'Isa (AS) on one of the steep passes of the Holy Land, and blew at him with his wing a single breath that cast him to the farthest mountain in India. He adds that the angel cried one cry at Thamud, and they became jathimin, fallen prone. And he adds that the angel descends from the sky to the earth, and rises again, faster than a bird. Each item opens with the same words, wa annahu, and that he.",
+            "bn": "বাগাভী লূত জাতিতে থেমে যাননি। তিনি যোগ করেন, ফেরেশতা দেখলেন পবিত্র ভূমির এক গিরিপথে ইবলীস ঈসা (আঃ)-এর সঙ্গে কথা বলছে। তখন তিনি ডানা দিয়ে তাকে একটিমাত্র ফুঁ দিলেন, আর সে গিয়ে পড়ল হিন্দুস্তানের সবচেয়ে দূরের পাহাড়ে। তিনি আরও বলেন, ফেরেশতা সামূদ জাতির উপর একবার চিৎকার দিলেন, আর তারা জাসিমীন হয়ে গেল, উপুড় হয়ে পড়ে রইল। আরও বলেন, তিনি আকাশ থেকে পৃথিবীতে নামেন, আবার উঠে যান পাখির চেয়েও দ্রুত। প্রতিটি কথা শুরু হয় একই শব্দে: ওয়া আন্নাহু, আর তিনি।"
+          },
+          {
+            "en": "Al-Baghawi names no source and no chain for any of these, and no other commentary consulted here repeats them. They are recorded as his and taken no further, and nothing is said here about 'Isa (AS) beyond the report's own words. The cry at Thamud echoes the Qur'an's wording in 11:67: the shriek seized those who had wronged, and they became fallen prone in their homes. That verse does not say who raised the cry; the ascription to the angel is al-Baghawi's. Like the report on Lut's people, it licenses nothing against anyone living.",
+            "bn": "এর কোনোটির জন্যই বাগাভী সূত্র বা সনদ উল্লেখ করেননি। এখানে দেখা অন্য কোনো তাফসীরেও কথাগুলো নেই। তাই এগুলো তাঁর বর্ণনা হিসেবেই রাখা হলো, এর বেশি কিছু টানা হচ্ছে না। ঈসা (আঃ) সম্পর্কেও বর্ণনার নিজের শব্দের বাইরে এখানে কিছু বলা হচ্ছে না। সামূদের উপর চিৎকারের কথাটা মনে করিয়ে দেয় ১১:৬৭ আয়াতের ভাষা: যারা জুলুম করেছিল, এক বিকট আওয়াজ তাদের পাকড়াও করল, আর তারা নিজেদের ঘরে উপুড় হয়ে পড়ে রইল। কে সেই আওয়াজ তুলেছিল, ওই আয়াত তা বলে না। ফেরেশতার নাম জোড়া বাগাভীর কাজ। লূত জাতির বর্ণনার মতো এটিও কোনো জীবিত মানুষের বিরুদ্ধে কিছুর অনুমতি দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Rank Is Held",
+          "bn": "মর্যাদা যেখানে প্রতিষ্ঠিত"
+        },
+        "p": [
+          {
+            "en": "The second phrase, 'inda dhi l-'arsh, says where the messenger's standing lies. At-Tabari paraphrases it in one clause: he is makin with the Lord of the Great Throne. For him, then, 'inda belongs with makin, and the phrase says where the security of rank is held. Al-Qurtubi glosses dhi l-'arsh simply as Allah, exalted be His praise, and the Muyassar writes of a lofty standing with Allah. The verse itself does not say with Allah. It names Him by a description, the Possessor of the Throne, and the commentators supply the name.",
+            "bn": "দ্বিতীয় অংশ, ইনদা যিল আরশ, জানায় বার্তাবাহকের মর্যাদা কোথায়। তাবারী পুরো কথাটা এক বাক্যে বলে দেন: তিনি মহান আরশের রবের কাছে মাকীন। অর্থাৎ তাঁর পাঠে ইনদা শব্দটি মাকীনের সঙ্গে যুক্ত, আর অংশটি বলে দেয় সুপ্রতিষ্ঠিত মর্যাদা কোথায়। কুরতুবী যিল আরশের ব্যাখ্যা দেন সোজা আল্লাহ বলে, যাঁর প্রশংসা মহিমান্বিত। মুয়াসসার লেখে, আল্লাহর কাছে তাঁর উঁচু মর্যাদা। আয়াত নিজে কিন্তু আল্লাহর কাছে বলেনি। আল্লাহকে উল্লেখ করেছে একটি পরিচয় দিয়ে, আরশের অধিকারী। নামটা জুড়ে দেন তাফসীরকারেরা।"
+          },
+          {
+            "en": "As-Sa'di arranges the phrase differently, as a quality in its own right. On 'inda dhi l-'arsh he writes that Jibril is brought near with Allah, has a lofty standing, and has a distinction from Allah with which He singled him out. Only then does he come to makin, which he glosses separately. Where at-Tabari joins the words into one clause, as-Sa'di gives each its own gloss. Neither comments on the other's arrangement, and the difference is recorded here as a difference. Beyond these words, none of the commentators discusses what 'inda means, and this page does not either.",
+            "bn": "সা'দী অংশটি সাজান অন্যভাবে, স্বতন্ত্র একটি গুণ হিসেবে। ইনদা যিল আরশ প্রসঙ্গে তিনি লেখেন: জিবরাঈল আল্লাহর নৈকট্যপ্রাপ্ত, তাঁর উঁচু মর্যাদা আছে, আর আছে আল্লাহর দেওয়া এক বিশেষত্ব, যা দিয়ে তিনি তাঁকে আলাদা করেছেন। এরপরই তিনি মাকীনে আসেন, আর তার ব্যাখ্যা দেন আলাদাভাবে। তাবারী শব্দগুলোকে এক বাক্যে জুড়ে দেন, সা'দী প্রত্যেকটিকে দেন নিজস্ব ব্যাখ্যা। কেউই অন্যজনের বিন্যাস নিয়ে মন্তব্য করেননি, তাই পার্থক্যটা এখানে পার্থক্য হিসেবেই রাখা হলো। এই কথাগুলোর বাইরে ইনদা শব্দের অর্থ নিয়ে কোনো তাফসীরকার আলোচনা করেননি, এ পাতাও করছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Makin in Five Glosses",
+          "bn": "পাঁচ ব্যাখ্যায় মাকীন"
+        },
+        "p": [
+          {
+            "en": "Makin is the verse's last word, and the commentators gloss it with makana, a noun from its own root meaning standing, and with manzila, rank. Ibn Kathir writes that he has makana with Allah and a lofty manzila. Al-Qurtubi: possessed of manzila and makana. Al-Baghawi says only fi l-manzila, in rank. The Muyassar, which folds 81:16 to 81:21 into one sentence, calls him the possessor of a lofty makana with Allah. At-Tabari keeps the word makin itself.",
+            "bn": "মাকীন আয়াতের শেষ শব্দ। তাফসীরকারেরা এর ব্যাখ্যা দেন মাকানা দিয়ে, যা একই ধাতুর বিশেষ্য, অর্থ অবস্থান বা মর্যাদা। সঙ্গে আনেন মানযিলা, অর্থাৎ পদমর্যাদা। ইবন কাসীর লেখেন, আল্লাহর কাছে তাঁর মাকানা আছে, আছে উঁচু মানযিলা। কুরতুবী বলেন: মানযিলা ও মাকানার অধিকারী। বাগাভী বলেন শুধু ফিল মানযিলা, পদমর্যাদায়। মুয়াসসার ৮১:১৬ থেকে ৮১:২১ পর্যন্ত এক বাক্যে গেঁথে বলে, আল্লাহর কাছে তিনি উঁচু মাকানার অধিকারী। তাবারী মাকীন শব্দটিই রেখে দেন।"
+          },
+          {
+            "en": "As-Sa'di goes one step further, and among the commentaries consulted here the step is his alone. Makin, he writes, means that he has a makana and a manzila above the ranks of all the angels. The other glosses call the rank lofty without setting it against any other; as-Sa'di makes the comparison explicit. It fits what he says under 81:19 about the angel's place among the angels, but the comparative in this verse is his reading, and it is reported here as his.",
+            "bn": "সা'দী আরও একটা ধাপ এগোন, আর এখানে দেখা তাফসীরগুলোর মধ্যে এই ধাপ কেবল তাঁরই। তিনি লেখেন, মাকীন মানে তাঁর মাকানা ও মানযিলা সব ফেরেশতার মর্যাদার ঊর্ধ্বে। অন্যরা মর্যাদাকে উঁচু বলেছেন, কিন্তু কারও সঙ্গে তুলনা করেননি। সা'দী তুলনাটা স্পষ্ট করে দেন। ৮১:১৯-এ ফেরেশতাদের মাঝে জিবরাঈলের স্থান নিয়ে তিনি যা বলেছেন, তার সঙ্গে এটি মেলে। তবু এ আয়াতে তুলনামূলক কথাটি তাঁর নিজের ব্যাখ্যা, আর এখানে তাঁর নামেই তা উল্লেখ করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seventy, Worded Two Ways",
+          "bn": "সত্তর, দুই রকম ভাষায়"
+        },
+        "p": [
+          {
+            "en": "Two commentators append to makin a statement from Abu Salih. Ibn Kathir gives it as Abu Salih's comment on 'inda dhi l-'arshi makin. It concerns Jibril passing, without asking leave, through seventy coverings, which in Ibn Kathir's wording are veils of light. Al-Qurtubi introduces it with ruwiya, it is reported, and in his wording the seventy are suradiqat, pavilions, rather than veils. The English abridgement of Ibn Kathir used in this app leaves the statement out altogether.",
+            "bn": "দুজন তাফসীরকার মাকীনের সঙ্গে আবূ সালিহের একটি উক্তি জুড়ে দেন। ইবন কাসীর এটিকে ইনদা যিল আরশি মাকীন প্রসঙ্গে আবূ সালিহের মন্তব্য হিসেবে আনেন। বিষয়টি হলো জিবরাঈলের অনুমতি না নিয়েই সত্তরটি আবরণ পেরিয়ে যাওয়া। ইবন কাসীরের ভাষায় সেগুলো নূরের পর্দা। কুরতুবী কথাটি আনেন রুবিয়া, অর্থাৎ বর্ণিত আছে, বলে। তাঁর ভাষায় সত্তরটি পর্দা নয়, সুরাদিকাত, মানে তাঁবু। এই অ্যাপে ইবন কাসীরের যে ইংরেজি সংক্ষিপ্ত সংস্করণ আছে, তাতে উক্তিটি একেবারেই নেই।"
+          },
+          {
+            "en": "Neither commentator gives a chain for it, raises it to the Prophet ﷺ, or grades it. It is Abu Salih's own statement as they relay it, and the two relays do not agree on its wording. It is mentioned here for that reason, and nothing is built on it. The verse is complete without it: the rank is held with the Possessor of the Throne, and the commentators who gloss the word call that rank lofty.",
+            "bn": "দুজনের কেউই এর সনদ দেননি, নবী ﷺ পর্যন্ত পৌঁছাননি, মানও নির্ধারণ করেননি। এটি আবূ সালিহের নিজের কথা, যেমন তাঁরা বর্ণনা করেছেন। আর দুই বর্ণনায় শব্দও মেলে না। এ কারণেই কথাটি এখানে শুধু উল্লেখ করা হলো, এর উপর কিছু দাঁড় করানো হচ্ছে না। আয়াত এ উক্তি ছাড়াই পূর্ণ: মর্যাদা প্রতিষ্ঠিত আরশের অধিকারীর কাছে, আর যে তাফসীরকারেরা শব্দটির ব্যাখ্যা দিয়েছেন, তাঁরা সেই মর্যাদাকে উঁচু বলেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Strength Spent on the Errand",
+          "bn": "দায়িত্বে খরচ হওয়া শক্তি"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries consulted attaches a hadith or an occasion of revelation to this verse. Between them, its two phrases describe the carrier from two sides: what he can do, and where he stands. The next verse, 81:21, adds that he is obeyed there and trustworthy, and Ma'arif al-Qur'an's point about the angels obeying him on the night journey belongs to that quality and was noted under 81:19. A few verses later, 81:25 says whose word the Qur'an is not: not the word of an outcast devil.",
+            "bn": "এখানে দেখা কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদীস বা শানে নুযূল যুক্ত করেনি। আয়াতের দুই অংশ মিলে বাহকের পরিচয় দেয় দুই দিক থেকে: তিনি কী করতে পারেন, আর তিনি কোথায় অবস্থান করেন। পরের আয়াত ৮১:২১ যোগ করে, তিনি সেখানে মান্য ও বিশ্বস্ত। মিরাজের রাতে ফেরেশতারা তাঁর কথা মেনেছিলেন, মাআরিফুল কুরআনের এ কথা সেই গুণেরই অংশ, আর তা ৮১:১৯-এর আলোচনায় এসেছে। কয়েক আয়াত পরে ৮১:২৫ জানায়, কুরআন কার বাণী নয়: কোনো বিতাড়িত শয়তানের বাণী নয়।"
+          },
+          {
+            "en": "The glosses gathered here keep returning to one idea. The power is power over what he is commanded; the rank is rank with his Lord. Neither is measured by how people see him. A reader has far less strength and far less standing, but the shape of the praise still applies. Strength is honoured when it carries out what Allah commands, and standing is worth having when it is standing with Him. The Qur'an reached its first hearers through a carrier described this way, and it asks to be handed on with the same care.",
+            "bn": "এখানে জড়ো করা ব্যাখ্যাগুলো ঘুরে ফিরে একই কথায় আসে। শক্তি মানে হুকুম পালনের শক্তি, আর মর্যাদা মানে রবের কাছে মর্যাদা। মানুষ তাঁকে কীভাবে দেখল, তা দিয়ে কোনোটাই মাপা হয় না। পাঠকের শক্তি আর মর্যাদা এর তুলনায় সামান্য। তবু প্রশংসার ধরনটা তার বেলাতেও খাটে। শক্তির সম্মান তখনই, যখন তা আল্লাহর হুকুম পালনে লাগে। আর মর্যাদা পাওয়ার মতো জিনিস তখনই, যখন তা আল্লাহর কাছে মর্যাদা। কুরআন প্রথম শ্রোতাদের কাছে পৌঁছেছিল এমন গুণের এক বাহকের হাত ধরে। সে তাই চায়, একই যত্নে তাকে পরের হাতে তুলে দেওয়া হোক।"
           }
         ]
       }
