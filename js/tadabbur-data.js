@@ -58273,6 +58273,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Spend your strength on righteous deeds while you have it, for the believer's reward is not cut off when that strength fails.",
     "lessonBn": "শক্তি থাকতে তা নেক আমলে খরচ করুন, কারণ সেই শক্তি ফুরিয়ে গেলেও মুমিনের প্রতিদান ছিন্ন হয় না।"
+  },
+  "94:8": {
+    "reflectionEn": "The surah ends with three Arabic words: and to your Lord, direct your longing. Before them it has counted favours, a chest opened, a load lifted, a name raised, and it has promised twice that ease comes with hardship. Then, once the work is done, it does not say rest and look around for something new to want. It gives the wanting an address. In the Arabic, to your Lord comes first, and the commentators read the word alone into it. So I look at where my wants actually travel when the day's tasks are finished. Do they run to people, to screens, to the next thing I can buy, and reach Allah only when everything else has failed me?",
+    "reflectionBn": "সূরাটি শেষ হয় তিনটি আরবি শব্দে: আর তোমার রবের দিকেই তোমার আকাঙ্ক্ষা ফেরাও। এর আগে সূরা একে একে নিয়ামত গুনিয়েছে। বুক খুলে দেওয়া হয়েছে, বোঝা নামিয়ে দেওয়া হয়েছে, নাম উঁচু করা হয়েছে। দুবার কথা দিয়েছে, কষ্টের সাথেই স্বস্তি আছে। তারপর কাজ শেষ হলে সূরা বলে না, এবার জিরিয়ে নাও আর নতুন কিছু চাওয়ার খোঁজ করো। বরং চাওয়াটাকে একটা ঠিকানা দিয়ে দেয়। আরবিতে 'তোমার রবের দিকে' কথাটা আগে এসেছে, আর তাফসীরকারেরা এখানে 'একমাত্র তাঁরই দিকে' অর্থ পড়েছেন। তাই আমি দেখি, দিনের কাজ ফুরোলে আমার চাওয়াগুলো আসলে কোথায় যায়। মানুষের কাছে, স্ক্রিনের দিকে, পরের কেনাকাটার দিকে ছোটে? আর সব পথ বন্ধ হলে তবেই কি আল্লাহর কাছে পৌঁছায়?",
+    "pointsEn": [
+      "When my work for the day is finished, what is the first thing my heart reaches for?",
+      "Is there a need I have carried to every person I know before I carried it to my Lord?",
+      "When I finish a prayer, do I get up at once, or do I stay a moment to ask Him for something?",
+      "Do I hope for Paradise and fear the Fire when I turn to Allah, or do I turn to Him only out of habit?",
+      "How can my rest stay a real rest without turning into a turning away from Him?"
+    ],
+    "pointsBn": [
+      "দিনের কাজ শেষ হলে আমার মন সবার আগে কিসের দিকে হাত বাড়ায়?",
+      "এমন কোনো প্রয়োজন কি আছে, যা নিয়ে আমি চেনা সব মানুষের কাছে গেছি, অথচ রবের কাছে যাইনি?",
+      "নামাজ শেষ করে আমি কি সঙ্গে সঙ্গে উঠে পড়ি, নাকি একটু বসে তাঁর কাছে কিছু চাই?",
+      "আল্লাহর দিকে ফেরার সময় আমার মনে কি জান্নাতের আশা আর জাহান্নামের ভয় থাকে, নাকি শুধু অভ্যাসের বশে ফিরি?",
+      "আমার অবসর কীভাবে সত্যিকারের বিশ্রাম থাকবে, অথচ তাঁর থেকে মুখ ফিরিয়ে নেওয়া হয়ে যাবে না?"
+    ],
+    "lessonEn": "When your work is done, turn your longing to your Lord alone: bring Him your needs and your hopes before you bring them to anyone else.",
+    "lessonBn": "কাজ শেষ হলে আপনার আকাঙ্ক্ষা একমাত্র আপনার রবের দিকে ফেরান। আপনার প্রয়োজন আর আশা অন্য কারও কাছে নেওয়ার আগে তাঁর কাছে নিয়ে যান।"
   }
 };
 

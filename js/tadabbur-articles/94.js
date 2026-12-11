@@ -314,5 +314,153 @@ Object.assign(TADABBUR_ARTICLES, {
         ]
       }
     ]
+  },
+  "94:8": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Surah's Last Three Words",
+          "bn": "সূরার শেষ তিন শব্দ"
+        },
+        "p": [
+          {
+            "en": "Wa-ila rabbika fa-rghab: and to your Lord direct your longing. In Arabic it is three words, and with them Surat al-Inshirah ends. The surah has counted favours already given, a chest opened, a burden removed, a name raised, and then promised twice that ease comes with hardship. 94:7 turns to what the Prophet ﷺ should do once he is free, fa-idha faraghta fa-nsab, so when you have finished, exert yourself. This verse completes that command by telling him where the effort and the wanting should go.",
+            "bn": "ওয়া ইলা রব্বিকা ফারগাব: আর তোমার রবের দিকেই তোমার আকাঙ্ক্ষা ফেরাও। আরবিতে তিনটি শব্দ, আর এ দিয়েই সূরা আল-ইনশিরাহ শেষ হয়। সূরাটি আগে দেওয়া নিয়ামতগুলো গুনিয়েছে: বুক খুলে দেওয়া, বোঝা নামিয়ে দেওয়া, নাম উঁচু করা। তারপর দুবার কথা দিয়েছে, কষ্টের সাথেই স্বস্তি আছে। ৯৪:৭ আয়াত বলে, অবসর পেলে নবী ﷺ কী করবেন: ফাইযা ফারাগতা ফানসাব, যখন কাজ শেষ করবে, তখন পরিশ্রমে লেগে যাও। এ আয়াত সেই আদেশ পূর্ণ করে। পরিশ্রম আর চাওয়া কোন দিকে যাবে, তা বলে দেয়।"
+          },
+          {
+            "en": "The Arabic places ila rabbika, to your Lord, before the verb, and several commentators hear the word alone in the verse: at-Tabari writes \"rather than anyone else of His creation\", as-Sa'di and the Muyassar add \"alone\" to the phrase, and al-Baghawi relays az-Zajjaj in the same sense. Al-Qurtubi also records a reading, fa-raghghib, with a doubled consonant, which he explains as: make people long for what is with Him. He gives it without naming a reader; the reading in the mushaf is fa-rghab.",
+            "bn": "আরবিতে ইলা রব্বিকা, তোমার রবের দিকে, ক্রিয়ার আগে বসেছে। কয়েকজন তাফসীরকার আয়াতে 'একমাত্র' অর্থটা শোনেন। তাবারী লেখেন, তাঁর সৃষ্টির অন্য কারও দিকে নয়। সা'দী আর মুয়াসসার কথাটির সঙ্গে 'একমাত্র' জুড়ে দেন, আর বাগাভী একই অর্থে যাজ্জাজের কথা উদ্ধৃত করেন। কুরতুবী একটি কিরাআতও উল্লেখ করেন, ফারাগগিব, দ্বিত্ব ব্যঞ্জনসহ। তাঁর ব্যাখ্যায় এর অর্থ: মানুষকে তাঁর কাছে যা আছে তার প্রতি আগ্রহী করে তোলো। কোনো কারীর নাম তিনি দেননি। মুসহাফে যে কিরাআত, তা ফারগাব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wants With One Address",
+          "bn": "চাওয়ার একটাই ঠিকানা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari opens his comment by addressing the Prophet ﷺ by name: and to your Lord, O Muhammad, make your desire, rather than anyone else of His creation. Then he gives the reason the command needed saying. The polytheists among the Prophet's own people had placed their desire, in their needs, in gods and rivals they set up beside Allah. The verse sets the Prophet's wanting apart from that whole arrangement. At-Tabari adds that the people of interpretation said something similar, and then lists the reports that support him.",
+            "bn": "তাবারী তাঁর আলোচনা শুরু করেন নবী ﷺ-কে নাম ধরে সম্বোধন করে: হে মুহাম্মাদ, তোমার রবের দিকেই তোমার আকাঙ্ক্ষা রাখো, তাঁর সৃষ্টির অন্য কারও দিকে নয়। তারপর বলেন, এ আদেশের প্রয়োজন কেন ছিল। নবীর নিজের কওমের মুশরিকরা তাদের প্রয়োজনের আকাঙ্ক্ষা জুড়ে রেখেছিল নানা উপাস্য আর আল্লাহর সমকক্ষ বানানো শরিকদের সঙ্গে। আয়াতটি নবীর চাওয়াকে সেই পুরো ব্যবস্থা থেকে আলাদা করে দেয়। তাবারী যোগ করেন, আহলুত তাবীলও প্রায় একই কথা বলেছেন, তারপর নিজের পক্ষের বর্ণনাগুলো সাজিয়ে দেন।"
+          },
+          {
+            "en": "The first of those reports is Mujahid's, by way of Mansur, through two chains. In one he says: make your intention and your desire to Allah; in the other: make your desire and your intention to your Lord. Ibn Kathir closes his commentary on the surah with nearly the same words from ath-Thawri, adding Mighty and Majestic. Al-Baghawi relays az-Zajjaj: make your desire to Allah alone. Ibn Kathir's abridged gloss is already given in the article on 94:5 and 94:6.",
+            "bn": "সেসব বর্ণনার প্রথমটি মুজাহিদের, মানসূরের মাধ্যমে, দুটি সনদে। একটিতে তিনি বলেন: তোমার নিয়ত আর আকাঙ্ক্ষা আল্লাহর দিকে রাখো। অন্যটিতে: তোমার আকাঙ্ক্ষা আর নিয়ত তোমার রবের দিকে রাখো। ইবন কাসীর সূরার তাফসীর শেষ করেন প্রায় একই কথায়, সাওরীর নামে, আল্লাহর নামের সঙ্গে 'মহান ও পরাক্রমশালী' যোগ করে। বাগাভী যাজ্জাজের কথা আনেন: তোমার আকাঙ্ক্ষা একমাত্র আল্লাহর দিকে রাখো। ইবন কাসীরের সংক্ষিপ্ত তাফসীরের ব্যাখ্যা ৯৪:৫ ও ৯৪:৬ আয়াতের প্রবন্ধে আগেই এসেছে।"
+          },
+          {
+            "en": "At-Tabari's contrast names the polytheists of the Prophet's own people, and it describes what they did then. It licenses no label against any person or community living now; the reader is the person addressed. Mujahid's pairing is worth keeping: intention, the reason a person acts, and desire, what he hopes to receive. Both can drift towards people while the hands stay busy with good work.",
+            "bn": "তাবারীর তুলনায় নাম এসেছে নবীর নিজের কওমের মুশরিকদের, আর তাতে বলা হয়েছে তখন তারা কী করত। আজকের কোনো মানুষ বা জনগোষ্ঠীর গায়ে লেবেল লাগানোর অনুমতি এতে নেই। সম্বোধনটা পাঠকেরই উদ্দেশে। মুজাহিদের কথার জোড়াটা মনে রাখার মতো। নিয়ত হলো মানুষ কেন কাজ করে, আর আকাঙ্ক্ষা হলো সে কী পেতে চায়। হাত ভালো কাজে ব্যস্ত থাকতেও দুটোই চুপিচুপি মানুষের দিকে সরে যেতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Longing Placed Inside the Prayer",
+          "bn": "নামাজের ভেতরে আকাঙ্ক্ষা"
+        },
+        "p": [
+          {
+            "en": "Mujahid has a second report on the verse in at-Tabari, this one by way of Ibn Abi Najih, through two chains that meet in him. Asked about wa-ila rabbika fa-rghab, he said: when you stand to the prayer. Here the longing is given a place as well as a direction. It is the state in which a person should enter the prayer. Ibn Kathir's abridged commentary reads the two closing verses the same way: rise for worship once worldly tasks are done, and stand in it with zeal and complete devotion.",
+            "bn": "তাবারীর কাছে এ আয়াতে মুজাহিদের আরেকটি বর্ণনা আছে, ইবন আবী নাজীহের মাধ্যমে, দুটি সনদ যেখানে এসে মিলেছে। ওয়া ইলা রব্বিকা ফারগাব সম্পর্কে তিনি বলেন: যখন তুমি নামাজে দাঁড়াও। এখানে আকাঙ্ক্ষা শুধু দিক পায় না, একটা জায়গাও পায়। মানুষ এই অবস্থায় নামাজে ঢুকবে। ইবন কাসীরের সংক্ষিপ্ত তাফসীরও শেষ দুই আয়াত একইভাবে পড়ে: দুনিয়ার কাজ শেষ হলে ইবাদতে দাঁড়াও, আর পূর্ণ আগ্রহ ও একাগ্রতা নিয়ে তাতে দাঁড়িয়ে থাকো।"
+          },
+          {
+            "en": "To show what such a prayer needs, the abridged commentary sets two sayings of the Prophet ﷺ beside the verse. Neither was said about this verse; they are parallels. One is in Sahih al-Bukhari (671), from 'A'isha, on supper served when the iqama is called. The other, in Sahih Muslim (560), also from 'A'isha, says that there is no prayer while food is set out or while a person is holding back the call of nature. Set beside the verse, they point to a heart that arrives at the prayer free.",
+            "bn": "এমন নামাজের জন্য কী দরকার, তা দেখাতে সেই সংক্ষিপ্ত তাফসীর আয়াতের পাশে নবী ﷺ-এর দুটি বাণী রাখে। কোনোটিই এ আয়াত সম্পর্কে বলা হয়নি, এগুলো সমান্তরাল দৃষ্টান্ত। একটি সহীহ বুখারীতে (৬৭১), আয়েশা (রাঃ) থেকে, ইকামতের সময় রাতের খাবার পরিবেশিত থাকা প্রসঙ্গে। অন্যটি সহীহ মুসলিমে (৫৬০), সেটিও আয়েশা (রাঃ) থেকে। তাতে আছে, খাবার সামনে রেখে কিংবা প্রাকৃতিক প্রয়োজন চেপে রেখে নামাজ হয় না। আয়াতের পাশে রাখলে এগুলো এমন অন্তরের দিকে ইশারা করে, যা অন্য টান থেকে মুক্ত হয়ে নামাজে পৌঁছায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fear of Fire, Hope of Paradise",
+          "bn": "আগুনের ভয়, জান্নাতের আশা"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi gathers three readings of the verb. First 'Ata': humble yourself before Him in supplication, fearing the Fire and longing for Paradise. In this reading the longing does not stand alone. It is held together with fear, and both are poured out in a humble asking. Second, a view he introduces with \"it was said\": long for Him in all your states. That makes the command a direction for a whole life. Third, az-Zajjaj, already met above: make your desire to Allah alone.",
+            "bn": "বাগাভী ক্রিয়াটির তিনটি ব্যাখ্যা একসঙ্গে আনেন। প্রথমটি আতার: বিনয়ের সঙ্গে তাঁর কাছে মিনতি করো, জাহান্নামকে ভয় করে আর জান্নাতের আশা রেখে। এ ব্যাখ্যায় আকাঙ্ক্ষা একা দাঁড়ায় না। ভয়ের সঙ্গে মিলে থাকে, আর দুটোই ঢেলে দেওয়া হয় বিনীত চাওয়ায়। দ্বিতীয়টি তিনি আনেন 'বলা হয়েছে' বলে: সব অবস্থায় তাঁর দিকে আকাঙ্ক্ষা রাখো। তাহলে আদেশটা হয়ে যায় গোটা জীবনের দিকনির্দেশ। তৃতীয়টি যাজ্জাজের, যা আগেই এসেছে: তোমার আকাঙ্ক্ষা একমাত্র আল্লাহর দিকে রাখো।"
+          },
+          {
+            "en": "As-Sa'di gives the longing a precise object. To your Lord alone, he writes, direct the greatest longing, for your supplication to be answered and your acts of worship to be accepted. On his reading the verse looks past the work just finished to its reception. The effort of 94:7 has been made; what remains is to want, more than anything, that Allah take it. The commentators differ here in emphasis: 'Ata' speaks of fear and hope, the unnamed view of every state, and as-Sa'di of answer and acceptance. None of them sets the others aside.",
+            "bn": "সা'দী আকাঙ্ক্ষাকে একটা নির্দিষ্ট লক্ষ্য দেন। তিনি লেখেন, একমাত্র তোমার রবের দিকে সবচেয়ে বড় আকাঙ্ক্ষা রাখো, যেন তোমার দোয়ার জবাব আসে আর তোমার ইবাদত কবুল হয়। তাঁর পাঠে আয়াতটি সদ্য শেষ হওয়া কাজ পেরিয়ে তাকায় সেই কাজ কবুল হওয়ার দিকে। ৯৪:৭ আয়াতের পরিশ্রম করা হয়ে গেছে। এখন বাকি থাকে সবকিছুর চেয়ে বেশি এটা চাওয়া, যেন আল্লাহ তা গ্রহণ করেন। এখানে তাফসীরকারদের পার্থক্য জোরের জায়গায়। আতা বলেন ভয় আর আশার কথা, নামহীন মতটি সব অবস্থার কথা, আর সা'দী কবুল হওয়ার কথা। কেউ অন্যদের বাতিল করেন না।"
+          },
+          {
+            "en": "Side by side, these readings watch the heart at the moment a task ends, when the natural pull is to look at what was done and feel its size. 'Ata's reading turns that look into humility, because the Fire is still feared. As-Sa'di's turns it into a request, because the work is not yet accepted. The unnamed view will not let the longing wait for the end of a task at all.",
+            "bn": "পাশাপাশি রাখলে এ ব্যাখ্যাগুলো অন্তরকে দেখে কাজ শেষ হওয়ার মুহূর্তে। তখন স্বাভাবিক টান হলো, যা করা হলো তার দিকে তাকিয়ে তার বড়ত্ব অনুভব করা। আতার ব্যাখ্যা সেই দৃষ্টিকে বিনয়ে বদলে দেয়, কারণ জাহান্নামের ভয় তখনো আছে। সা'দীর ব্যাখ্যা তাকে চাওয়ায় বদলে দেয়, কারণ কাজটা এখনো কবুল হয়নি। আর নামহীন মতটি আকাঙ্ক্ষাকে কাজ শেষ হওয়ার অপেক্ষায় বসিয়ে রাখতেই রাজি নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Free From What, Exactly",
+          "bn": "অবসর ঠিক কিসের থেকে"
+        },
+        "p": [
+          {
+            "en": "The two closing verses are read as a pair, and the question is what the Prophet ﷺ is free from. The Muyassar answers: when you have finished with the affairs and occupations of this world, strive hard in worship, and to your Lord alone direct your longing for what is with Him. Ma'arif al-Qur'an is close to this. When he has finished the day's work of teaching and training his followers, and other worldly affairs, he should turn to Allah with all his heart: prayer, remembrance, supplication and asking forgiveness.",
+            "bn": "শেষ দুই আয়াত জোড়া হিসেবে পড়া হয়, আর প্রশ্নটা হলো নবী ﷺ অবসর পাচ্ছেন কিসের থেকে। মুয়াসসার বলে: দুনিয়ার কাজকর্ম আর ব্যস্ততা শেষ হলে ইবাদতে পুরো চেষ্টা লাগাও, আর একমাত্র তোমার রবের কাছে যা আছে, তার দিকে আকাঙ্ক্ষা রাখো। মাআরিফুল কুরআন এর কাছাকাছি। অনুসারীদের শিক্ষা আর তরবিয়তের দিনের কাজ, আর অন্যান্য দুনিয়াবি কাজ শেষ হলে তিনি পুরো অন্তর দিয়ে আল্লাহর দিকে ফিরবেন: নামাজে, জিকিরে, দোয়ায় আর ইস্তিগফারে।"
+          },
+          {
+            "en": "Ma'arif calls this the interpretation of most commentators, notes that some scholars read it differently, and judges this one the closest. It then draws a distinction. The Prophet's labour to reform people was his greatest worship, but an indirect worship, carried out through planning and effort among people. The verse says this is not enough. When he is free of it, he turns to direct worship. Ma'arif suggests that is perhaps why the indirect kind is described as something one can finish, while direct worship lasts a whole life.",
+            "bn": "মাআরিফুল কুরআন এটিকে অধিকাংশ তাফসীরকারের ব্যাখ্যা বলে, উল্লেখ করে যে কিছু আলেম ভিন্নভাবে পড়েছেন, আর এটিকেই সবচেয়ে কাছাকাছি মনে করে। তারপর একটা পার্থক্য টানে। মানুষকে সংশোধনের জন্য নবীর পরিশ্রম ছিল তাঁর সবচেয়ে বড় ইবাদত, তবে তা পরোক্ষ ইবাদত, পরিকল্পনা আর মানুষের মাঝে কাজের মধ্য দিয়ে। আয়াত বলে, এটুকু যথেষ্ট নয়। তা থেকে অবসর পেলে তিনি সরাসরি ইবাদতে ফিরবেন। মাআরিফের ধারণা, সম্ভবত এ কারণেই পরোক্ষ ইবাদতকে এমন কিছু বলা হয়েছে যা শেষ হয়, অথচ সরাসরি ইবাদত চলে সারা জীবন।"
+          },
+          {
+            "en": "As-Sa'di records the other reading with \"it was said\": when you have finished and completed the prayer, exert yourself in supplication, and to your Lord direct your longing in asking for what you need. Those who held this view, he adds, drew from it that supplication and remembrance after the obligatory prayers are part of the law. He closes with \"Allah knows best about that\". So one side places the free time after worldly work, the other after the prayer; both give the longing the same address, and neither is settled here.",
+            "bn": "সা'দী অন্য ব্যাখ্যাটি আনেন 'বলা হয়েছে' বলে: নামাজ শেষ করে পূর্ণ করলে দোয়ায় পরিশ্রম করো, আর নিজের প্রয়োজন চাওয়ায় তোমার রবের দিকে আকাঙ্ক্ষা রাখো। তিনি যোগ করেন, যাঁরা এ মত নিয়েছেন, তাঁরা এখান থেকে ফরজ নামাজের পর দোয়া আর জিকির শরিয়তসম্মত হওয়ার দলিল নিয়েছেন। শেষে বলেন: আল্লাহই এ বিষয়ে ভালো জানেন। তাহলে এক পক্ষের কাছে অবসর আসে দুনিয়ার কাজের পর, অন্য পক্ষের কাছে নামাজের পর। দুই পক্ষই আকাঙ্ক্ষাকে একই ঠিকানা দেয়, আর এখানে কোনোটির পক্ষে রায় দেওয়া হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word to Those Who Teach",
+          "bn": "যাঁরা শেখান, তাঁদের প্রতি"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an draws a note from this reading for a particular group: scholars engaged in teaching, calling people to the faith and reforming society. They should not neglect direct worship. Some time should be set aside specifically, in private, for attentiveness to Allah and His remembrance. Ma'arif appeals to the biographies of the righteous predecessors as testimony that without this neither teaching nor preaching takes effect; it is left without light and blessing. The note is Ma'arif's own application, and it is offered as counsel.",
+            "bn": "এ ব্যাখ্যা থেকে মাআরিফুল কুরআন একটি বিশেষ দলের জন্য একটি নোট টানে: যে আলেমরা শিক্ষা, দাওয়াত আর সমাজ সংশোধনের কাজে আছেন। তাঁরা যেন সরাসরি ইবাদতে গাফেল না হন। আলাদা করে, একান্তে, আল্লাহর দিকে মনোযোগ আর তাঁর জিকিরের জন্য কিছু সময় রাখা দরকার। মাআরিফ সালাফে সালেহীনের জীবনীকে সাক্ষী হিসেবে আনে: এ ছাড়া শিক্ষা বা দাওয়াত কোনোটাই কাজে আসে না, তাতে নূর আর বরকত থাকে না। নোটটি মাআরিফের নিজের প্রয়োগ, আর তা এসেছে উপদেশ হিসেবে।"
+          },
+          {
+            "en": "A second note in Ma'arif turns back to the verb of 94:7. Fa-nsab comes from nasab, to be tired, so the verse means that a person should tire himself in acts of worship and not perform them only when it is convenient. Ma'arif adds that binding oneself to a wazifah, a regular course of voluntary worship, is itself exerting, however small it is. Read with 94:8, the longing is not left to moods.",
+            "bn": "মাআরিফের দ্বিতীয় নোট ফিরে যায় ৯৪:৭ আয়াতের ক্রিয়ার দিকে। ফানসাব এসেছে নাসাব থেকে, যার অর্থ ক্লান্ত হওয়া। তাই আয়াতের অর্থ, মানুষ ইবাদতে নিজেকে খাটাবে, শুধু সুবিধামতো সময়ে ইবাদত করবে না। মাআরিফ যোগ করে, নিয়মিত নফল আমলের একটা অজিফা নিজের ওপর বেঁধে নেওয়াও পরিশ্রমের কাজ, তা যত অল্পই হোক। ৯৪:৮ আয়াতের সঙ্গে পড়লে আকাঙ্ক্ষা আর মেজাজের ওপর ছেড়ে দেওয়া থাকে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Play on the Day of 'Id",
+          "bn": "ঈদের দিনের খেলা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di adds a warning to his gloss: do not be of those who, when they have finished and become free, play and turn away from their Lord and from His remembrance, and so become of the losers. The warning describes a pattern, free time that drifts into heedlessness, and it names no one. It licenses no verdict on any person or group that is seen relaxing. The reader is the person addressed: where do his own free hours tend to go?",
+            "bn": "সা'দী তাঁর ব্যাখ্যার সঙ্গে একটি সতর্কবাণী জুড়ে দেন: তাদের মতো হয়ো না, যারা কাজ শেষ করে অবসর পেলে খেলায় মাতে আর নিজের রব ও তাঁর জিকির থেকে মুখ ফিরিয়ে নেয়, ফলে ক্ষতিগ্রস্তদের দলে চলে যায়। সতর্কবাণীটি একটা ধরন বর্ণনা করে: অবসর, যা গড়িয়ে গাফিলতিতে নামে। এতে কারও নাম নেই। কাউকে বা কোনো দলকে বিশ্রাম নিতে দেখে তাদের ব্যাপারে রায় দেওয়ার অনুমতিও এতে নেই। সম্বোধন পাঠকের প্রতি: তাঁর নিজের অবসরের ঘণ্টাগুলো সাধারণত কোথায় যায়?"
+          },
+          {
+            "en": "Al-Qurtubi relays a discussion from Ibn al-'Arabi on how far a rebuke of play may go. It is reported, Ibn al-'Arabi says, that Shurayh passed some people playing on the day of 'Id and said: this is not what the Lawgiver commanded. Ibn al-'Arabi answers that the remark needs examining. The Abyssinians played with leather shields and spears in the mosque on the day of 'Id while the Prophet ﷺ watched, and he cites the episode of Abu Bakr and the two singing girls in 'A'isha's room.",
+            "bn": "কুরতুবী ইবনুল আরাবী থেকে একটি আলোচনা আনেন: খেলাধুলার নিন্দা কতদূর যেতে পারে। ইবনুল আরাবী বলেন, বর্ণিত আছে, শুরাইহ ঈদের দিন একদল লোককে খেলতে দেখে বলেছিলেন: শরিয়তপ্রণেতা এর আদেশ দেননি। ইবনুল আরাবীর জবাব, কথাটা ভেবে দেখার মতো। কারণ ঈদের দিন হাবশিরা মসজিদে চামড়ার ঢাল আর বর্শা নিয়ে খেলেছিল, আর নবী ﷺ তা দেখছিলেন। সঙ্গে তিনি আয়েশা (রাঃ)-এর ঘরে আবু বকর (রাঃ) আর গান গাওয়া দুই বালিকার ঘটনাটিও উল্লেখ করেন।"
+          },
+          {
+            "en": "Al-Qurtubi names no collection for these reports, which were not said about this verse; the episode of the two girls is in Sahih al-Bukhari (952), and the Abyssinians' display is in al-Bukhari too (949, 987). The passage closes: unbroken, ceaseless toil is not required, and is in fact disliked for people. As-Sa'di warns against play that becomes a turning away from the Lord and His remembrance. The passage in al-Qurtubi defends the rest that the Prophet ﷺ himself allowed on the day of 'Id. Whatever the free hour holds, the verse asks that the longing beneath it go to the Lord.",
+            "bn": "কুরতুবী এ বর্ণনাগুলোর কোনো গ্রন্থের নাম দেননি, আর এগুলো এ আয়াত সম্পর্কে বলা হয়নি। দুই বালিকার ঘটনা সহীহ বুখারীতে আছে (৯৫২), হাবশিদের খেলা দেখানোর ঘটনাও বুখারীতে (৯৪৯ ও ৯৮৭)। আলোচনাটি শেষ হয় এ কথায়: বিরতিহীন, অবিরাম খাটুনি জরুরি নয়, বরং মানুষের জন্য তা অপছন্দনীয়। সা'দী সাবধান করেন সেই খেলা থেকে, যা রব আর তাঁর জিকির থেকে মুখ ফেরানো হয়ে যায়। কুরতুবীর উদ্ধৃত আলোচনা সেই বিশ্রামের পক্ষে দাঁড়ায়, যা নবী ﷺ নিজে ঈদের দিন অনুমোদন করেছিলেন। অবসরের সময়টায় যা-ই থাকুক, আয়াত চায় তার নিচের আকাঙ্ক্ষা রবের দিকেই যাক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Surah Sets You Down",
+          "bn": "সূরা আপনাকে যেখানে রেখে যায়"
+        },
+        "p": [
+          {
+            "en": "Both at-Tabari and Ibn Kathir end their comment on this verse by marking the end of the surah's commentary, and it ends far from where it began. The surah opened with a question about a chest already widened, the subject of the article on 94:1, and it closes with longing turned towards the Lord. No tafsir fetched for this verse attaches a hadith or an occasion of revelation to it directly; the narrations above are parallels the commentators brought in, and they are reported here as such.",
+            "bn": "তাবারী আর ইবন কাসীর দুজনেই এ আয়াতের আলোচনা শেষ করেন সূরার তাফসীর শেষ হওয়ার ঘোষণা দিয়ে। আর সূরা শেষ হয় শুরুর জায়গা থেকে অনেক দূরে। সূরার শুরু হয়েছিল আগেই খুলে দেওয়া এক বুক নিয়ে প্রশ্ন দিয়ে, যা ৯৪:১ আয়াতের প্রবন্ধের বিষয়। আর শেষ হয় রবের দিকে ফেরানো আকাঙ্ক্ষায়। এ আয়াতের জন্য যে তাফসীরগুলো পড়া হয়েছে, তার কোনোটি সরাসরি এর সঙ্গে কোনো হাদীস বা শানে নুযূল জোড়েনি। ওপরের বর্ণনাগুলো তাফসীরকারদের আনা সমান্তরাল দৃষ্টান্ত, আর সেভাবেই এখানে উল্লেখ করা হয়েছে।"
+          },
+          {
+            "en": "Whichever reading a reader follows, the verse meets him at the same moment: when something is finished. For one view that moment is the end of the day's work, for another the end of the prayer. Either way the verse asks for a pause, long enough to send the wanting to its proper address. Mujahid's words fit in that pause: make your intention and your desire to Allah. The differences remain, and so does the direction they share.",
+            "bn": "পাঠক যে ব্যাখ্যাই নিন, আয়াত তাঁর সঙ্গে দেখা করে একই মুহূর্তে: যখন কিছু একটা শেষ হয়। এক মতে সে মুহূর্ত দিনের কাজের শেষ, আরেক মতে নামাজের শেষ। দুই ক্ষেত্রেই আয়াত চায় একটু থামা, যাতে চাওয়াটা তার আসল ঠিকানায় পাঠানো যায়। সেই বিরতিতে মুজাহিদের কথাটা মানিয়ে যায়: তোমার নিয়ত আর আকাঙ্ক্ষা আল্লাহর দিকে রাখো। পার্থক্যগুলো থেকেই যায়, আর থেকে যায় তাঁদের অভিন্ন দিক।"
+          }
+        ]
+      }
+    ]
   }
 });
