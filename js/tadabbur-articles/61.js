@@ -763,6 +763,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "61:12": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Return on the Trade",
+          "bn": "লেনদেনের প্রতিদান"
+        },
+        "p": [
+          {
+            "en": "Yaghfir lakum dhunubakum wa yudkhilkum jannatin tajri min tahtiha al-anhar: He will forgive you your sins and admit you to gardens beneath which rivers flow. Two verses earlier, 61:10 asked the believers whether they wished to be shown a transaction that would save them from a painful punishment, and 61:11 named it: faith in Allah and His Messenger, and striving in His cause with wealth and self. This verse states what the transaction earns. It is seventeen Arabic words, and it ends with a verdict on all of it.",
+            "bn": "ইয়াগফির লাকুম যুনূবাকুম ওয়া ইউদখিলকুম জান্নাতিন তাজরী মিন তাহতিহাল আনহার: তিনি তোমাদের গুনাহ মাফ করবেন এবং তোমাদের এমন জান্নাতে দাখিল করবেন, যার নিচ দিয়ে নদী বয়ে চলে। দুই আয়াত আগে, ৬১:১০-এ, মুমিনদের জিজ্ঞেস করা হয়েছিল, তারা কি এমন এক ব্যবসার সন্ধান চায় যা তাদের মর্মান্তিক আযাব থেকে বাঁচাবে। ৬১:১১ সে ব্যবসার নাম বলে দিয়েছে: আল্লাহ ও তাঁর রসূলের প্রতি ঈমান, আর মাল ও জান দিয়ে তাঁর পথে জিহাদ। এ আয়াত জানায়, সে ব্যবসায় লাভ কী। আরবিতে মাত্র সতেরোটি শব্দ, আর শেষে পুরো বিষয়টির উপর এক রায়।"
+          },
+          {
+            "en": "Ibn Kathir reads the verse as Allah's own voice taking up the promise: if you do what I commanded you and pointed you to, I will forgive you your slips and admit you to the gardens, the good dwellings and the high ranks. That, he says, is why the verse continues as it does. The Muyassar opens its gloss the same way, with a condition addressed to the believers: if you do what Allah commanded you. Both read every blessing that follows as hanging on the deed that came before.",
+            "bn": "ইবন কাসীর আয়াতটিকে পড়েন আল্লাহর নিজের প্রতিশ্রুতি হিসেবে: আমি তোমাদের যা আদেশ করেছি আর যে পথ দেখিয়েছি, তা যদি তোমরা কর, তবে তোমাদের পদস্খলন মাফ করব, আর তোমাদের দাখিল করব জান্নাতে, পবিত্র আবাসে, উঁচু মর্যাদায়। তাঁর মতে এ কারণেই আয়াতের বাকি অংশ এভাবে এসেছে। মুয়াসসারও তার ব্যাখ্যা শুরু করে মুমিনদের প্রতি একটি শর্ত দিয়ে: আল্লাহ তোমাদের যা আদেশ করেছেন, তা যদি তোমরা কর। দুজনের পাঠেই পরের প্রতিটি নিয়ামত ঝুলে আছে আগের কাজটির উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Shown the Way, Then Walking It",
+          "bn": "পথ দেখা আর পথ চলা"
+        },
+        "p": [
+          {
+            "en": "The first verb, yaghfir, is jussive, and the grammarians asked what it answers. The disagreement of al-Farra' with al-Mubarrad and az-Zajjaj over that is set out on 61:10. On this verse al-Qurtubi adds the objection behind that debate. Al-Mahdawi says that unless the question is understood as an offer of faith and striving, the sense would become: if you are shown the way, He forgives you; and forgiveness is tied to accepting and believing, not to being shown. Az-Zajjaj puts it plainly: it is not when He points them to what benefits them that He forgives them, but when they believe and strive.",
+            "bn": "প্রথম ক্রিয়া ইয়াগফির জযমযুক্ত, আর ব্যাকরণবিদেরা প্রশ্ন তুলেছেন, এটা কিসের জবাব। এ নিয়ে মুবাররাদ ও যাজ্জাজের সঙ্গে ফাররার মতভেদ ৬১:১০-এর আলোচনায় এসেছে। এ আয়াতে কুরতুবী সে বিতর্কের পেছনের আপত্তিটা তুলে ধরেন। মাহদাবী বলেন, প্রশ্নটিকে ঈমান ও জিহাদের প্রস্তাব হিসেবে না বুঝলে অর্থ দাঁড়ায়: তোমাদের পথ দেখানো হলেই তিনি মাফ করবেন। অথচ মাগফিরাত বাঁধা আছে কবুল করা আর ঈমান আনার সঙ্গে, শুধু পথ দেখার সঙ্গে নয়। যাজ্জাজ সোজা কথায় বলেন: কল্যাণের পথ দেখিয়ে দিলেই তিনি তাদের মাফ করেন না, মাফ করেন যখন তারা ঈমান আনে আর জিহাদ করে।"
+          },
+          {
+            "en": "Al-Qurtubi then records that Zayd ibn 'Ali read the verbs of 61:11 as tu'minu and tujahidu, commands with the lam of command left unspoken, and he cites a line of poetry in which that lam is dropped. He also notes that some reciters merged the ra of yaghfir into the lam that follows, saying yaghfil-lakum. He judges it better not to merge, because ra is a strong, repeated letter, and the stronger sound is not absorbed into the weaker.",
+            "bn": "কুরতুবী আরও লিখেছেন, যায়দ ইবন আলী ৬১:১১-এর ক্রিয়া দুটি পড়েছেন তুমিনূ ও তুজাহিদূ রূপে, অর্থাৎ আদেশসূচক লাম উহ্য রেখে আদেশ হিসেবে। লাম বাদ পড়ার এমন ব্যবহারের সাক্ষী হিসেবে তিনি একটি কবিতার চরণও আনেন। তিনি এটাও জানান, কিছু কারী ইয়াগফিরের রা-কে পরের লামের সঙ্গে মিলিয়ে পড়তেন: ইয়াগফিল্লাকুম। তাঁর বিচারে না মেলানোই ভালো। কারণ রা শক্তিশালী, বারবার কম্পিত হওয়া হরফ, আর শক্তিশালী ধ্বনি দুর্বলতর ধ্বনির ভেতরে বিলীন হয় না।"
+          },
+          {
+            "en": "The grammar carries a point any reader can hold. The surah opened in 61:2 by asking the believers why they say what they do not do. Here the promise is attached to the doing. Hearing the offer, admiring it, even explaining it to others, is not yet the trade. On al-Mahdawi's and az-Zajjaj's reasoning, forgiveness waits on faith and striving that are actually taken up, and the verb's form records that the reward is conditional on the deed.",
+            "bn": "ব্যাকরণের এ আলোচনায় এমন একটা কথা আছে যা যেকোনো পাঠক ধরে রাখতে পারেন। সূরাটি ৬১:২-এ শুরু হয়েছিল এই প্রশ্ন দিয়ে: তোমরা যা কর না, তা বল কেন? এখানে প্রতিশ্রুতি বাঁধা হয়েছে কাজের সঙ্গে। প্রস্তাব শোনা, তার প্রশংসা করা, এমনকি অন্যকে বুঝিয়ে বলাও এখনো ব্যবসা নয়। মাহদাবী ও যাজ্জাজের যুক্তিতে মাগফিরাত অপেক্ষা করে সেই ঈমান আর জিহাদের জন্য, যা সত্যিই গ্রহণ করা হয়েছে। ক্রিয়াটির রূপই জানিয়ে দেয়, প্রতিদান কাজের শর্তে বাঁধা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sins Covered, Then Overlooked",
+          "bn": "গুনাহ ঢেকে, তারপর ক্ষমা"
+        },
+        "p": [
+          {
+            "en": "Forgiveness comes first in the list, before any garden. At-Tabari explains yaghfir lakum dhunubakum as: your Lord will cover your sins over for you if you do that, and so pass over them and pardon you. The covering is the root sense of ghafr, and at-Tabari moves from it to the two acts that follow, overlooking and pardoning. The Muyassar uses the same verb of covering, yastur, in its paraphrase. Ibn Kathir calls what is forgiven al-zallat, slips, the missteps of people who are walking a road and sometimes stumble on it.",
+            "bn": "নিয়ামতের তালিকায় মাগফিরাত সবার আগে, কোনো বাগানেরও আগে। তাবারী ইয়াগফির লাকুম যুনূবাকুম ব্যাখ্যা করেন এভাবে: তোমরা যদি এ কাজ কর, তোমাদের রব তোমাদের গুনাহ ঢেকে দেবেন, তারপর তা উপেক্ষা করবেন আর তোমাদের মাফ করবেন। গাফরের মূল অর্থই ঢেকে দেওয়া। তাবারী সেখান থেকে চলে যান পরের দুটি কাজে: উপেক্ষা করা আর মাফ করা। মুয়াসসারও তার ব্যাখ্যায় ঢেকে দেওয়ার ক্রিয়া ইয়াসতুর ব্যবহার করে। ইবন কাসীর যা মাফ হয় তাকে বলেন যাল্লাত, পদস্খলন। পথ চলতে গিয়ে মানুষ মাঝে মাঝে যেভাবে হোঁচট খায়, এ সেই রকম ভুল।"
+          },
+          {
+            "en": "As-Sa'di asks which sins are meant and answers broadly. This, he writes, takes in the minor sins and the major ones, because faith in Allah and striving in His cause expiate sins, even if they are major. That is his reading of the verse's unqualified word, your sins, and it is offered here as his. None of the other commentators fetched for this verse divides the sins into kinds; they gloss the forgiveness and move on. As-Sa'di's point is that the verse itself places no limit on the word.",
+            "bn": "সা'দী প্রশ্ন তোলেন, কোন গুনাহের কথা বলা হচ্ছে, আর উত্তর দেন ব্যাপকভাবে। তিনি লেখেন, এতে ছোট গুনাহ আর কবীরা গুনাহ দুটোই পড়ে। কারণ আল্লাহর প্রতি ঈমান আর তাঁর পথে জিহাদ গুনাহের কাফফারা হয়ে যায়, তা কবীরা হলেও। আয়াতের শর্তহীন শব্দ, তোমাদের গুনাহ, এ হলো তার উপর সা'দীর পাঠ, আর এখানে তা তাঁর মত হিসেবেই রাখা হলো। এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার আর কোনোটি গুনাহকে ভাগ করে না। তারা মাগফিরাতের ব্যাখ্যা দিয়ে সামনে এগিয়ে যায়। সা'দীর কথা হলো, আয়াত নিজে শব্দটির কোনো সীমা টানেনি।"
+          },
+          {
+            "en": "The order is worth noticing. A trade is usually described by its profit, yet the first return named here is a debt cleared. As-Sa'di's gloss on the verse begins by summing up the Hereafter's side of the trade as winning Allah's reward and being saved from His punishment, and the verse follows that order: sins forgiven, then gardens entered. Whoever reads it as a ledger finds the old account settled before the new gift is entered.",
+            "bn": "ক্রমটা খেয়াল করার মতো। ব্যবসার বর্ণনা সাধারণত দেওয়া হয় লাভ দিয়ে, অথচ এখানে প্রথম প্রতিদানই হলো ঋণ মিটে যাওয়া। এ আয়াতে সা'দীর ব্যাখ্যা শুরু হয় লেনদেনের আখিরাতের দিকটা গুছিয়ে বলে: আল্লাহর সওয়াব লাভ আর তাঁর আযাব থেকে মুক্তি। আয়াতও সেই ক্রমেই চলে: আগে গুনাহ মাফ, তারপর জান্নাতে প্রবেশ। যে এটাকে হিসাবের খাতা হিসেবে পড়ে, সে দেখে নতুন দান লেখার আগেই পুরনো হিসাব চুকিয়ে দেওয়া হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Rivers Run Beneath",
+          "bn": "নদী বয়ে যায় কিসের নিচে"
+        },
+        "p": [
+          {
+            "en": "Jannatin tajri min tahtiha al-anhar: gardens beneath which rivers flow. The phrase is short, and the commentators name different things for the rivers to run beneath. At-Tabari makes the gardens orchards, basatin, with the rivers running beneath their trees. The Muyassar names two things, the palaces and the trees. As-Sa'di widens the list to four: beneath their dwellings, their palaces, their upper rooms and their trees. Each adds a feature that the verse itself goes on to name a few words later, when it mentions dwellings.",
+            "bn": "জান্নাতিন তাজরী মিন তাহতিহাল আনহার: এমন জান্নাত, যার নিচ দিয়ে নদী বয়ে চলে। কথাটা ছোট, কিন্তু নদী ঠিক কিসের নিচ দিয়ে বয়, তা নিয়ে তাফসীরকারদের ভাষা আলাদা। তাবারী জান্নাতকে বলেন বাসাতীন, ফলের বাগান, আর নদী বয় তার গাছপালার নিচ দিয়ে। মুয়াসসার দুটি জিনিসের নাম নেয়: প্রাসাদ আর গাছ। সা'দী তালিকাটা চারটিতে নিয়ে যান: আবাস, প্রাসাদ, উপরতলার কক্ষ আর গাছপালা। প্রত্যেকেই এমন কিছু যোগ করেন, যার কথা আয়াত নিজেই কয়েক শব্দ পরে আবাসের উল্লেখে তুলে আনে।"
+          },
+          {
+            "en": "As-Sa'di then says what the rivers are, and his words are the wording of 47:15: rivers of water unaltered, rivers of milk whose taste never changes, rivers of wine delicious to those who drink, and rivers of purified honey, and for them in it every kind of fruit. He does not name the verse, but the list is taken from it whole. The plain word al-anhar, the rivers, is filled in from another place in the Qur'an, so that the reader of this verse sees what the reader of the other sees.",
+            "bn": "এরপর সা'দী বলেন নদীগুলো কেমন, আর তাঁর কথা হুবহু ৪৭:১৫-এর ভাষা: নির্মল পানির নদী, দুধের নদী যার স্বাদ বদলায় না, পানকারীদের জন্য সুস্বাদু শরাবের নদী, আর পরিশোধিত মধুর নদী, এবং সেখানে তাদের জন্য থাকবে সব রকমের ফল। তিনি আয়াতের নাম উল্লেখ করেন না, তবে তালিকাটা পুরোপুরি সেখান থেকেই নেওয়া। আল-আনহার, নদীসমূহ, এই সাদামাটা শব্দটিকে তিনি কুরআনের আরেক জায়গা দিয়ে ভরিয়ে দেন। ফলে এ আয়াতের পাঠক সে আয়াতের পাঠকের মতোই ছবিটা দেখতে পান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Dwellings Gathering Every Good",
+          "bn": "সব সৌন্দর্য জমা যে আবাসে"
+        },
+        "p": [
+          {
+            "en": "Wa masakina tayyibatan: and good dwellings. At-Tabari reads the phrase as part of the same entry: and He will also admit you to good dwellings. The Muyassar glosses tayyiba as tahira zakiyya, pure and wholesome. Ibn Kathir pairs the good dwellings with al-darajat al-'aliyat, the high ranks. The same words, good dwellings in gardens of 'Adn, followed by that is the great attainment, also close 9:72, where the verse adds before its verdict that good pleasure from Allah is greater still.",
+            "bn": "ওয়া মাসাকিনা তাইয়িবাতান: আর উত্তম আবাস। তাবারী কথাটিকে একই প্রবেশের অংশ হিসেবে পড়েন: তিনি তোমাদের উত্তম আবাসেও দাখিল করবেন। মুয়াসসার তাইয়িবার ব্যাখ্যা দেয় তাহিরা যাকিয়্যা, পবিত্র ও পরিচ্ছন্ন। ইবন কাসীর উত্তম আবাসের পাশে রাখেন আদ-দারাজাত আল-আলিয়াত, উঁচু মর্যাদা। ঠিক এই শব্দগুচ্ছ, আদন জান্নাতে উত্তম আবাস, আর তার পরে এটাই মহা সাফল্য, ৯:৭২ আয়াতের শেষেও আছে। সেখানে রায়ের আগে আরও যোগ হয়েছে: আর আল্লাহর সন্তুষ্টি সবচেয়ে বড়।"
+          },
+          {
+            "en": "As-Sa'di gives the word tayyiba its widest sense. The dwellings, he writes, gather every good: height and elevation, fine building and adornment. Some of the building is of gold bricks and some of silver; the tents are of pearl and coral; some homes are of emerald and of jewels in the finest colours, so clear that the outside is seen from within and the inside from without. In them is a beauty that no describer can reach and that has never occurred to the heart of anyone in creation.",
+            "bn": "সা'দী তাইয়িবা শব্দটিকে নেন সবচেয়ে বিস্তৃত অর্থে। তিনি লেখেন, এ আবাসে জমা হয়েছে সব রকমের উত্তমতা: উচ্চতা, সুন্দর নির্মাণ, সাজসজ্জা। এর কিছু তৈরি সোনার ইটে, কিছু রুপার ইটে। তাঁবুগুলো মুক্তা আর প্রবালের। কোনো কোনো ঘর পান্না আর সবচেয়ে সুন্দর রঙের রত্নে গড়া। এত স্বচ্ছ যে ভেতর থেকে বাইরেটা দেখা যায়, বাইরে থেকে ভেতরটা। সেখানে এমন সৌন্দর্য আছে, যার বর্ণনা কোনো বর্ণনাকারী দিতে পারে না, আর যা সৃষ্টিজগতের কারও অন্তরে কখনো উদিত হয়নি।"
+          },
+          {
+            "en": "As-Sa'di's upper rooms, seen like a star on the horizon, match a sound narration not attached to this verse. Al-Bukhari records from Abu Sa'id al-Khudri (RA) that the Prophet ﷺ said: The people of Paradise will see the people of the upper rooms above them as they see a brilliant star lingering on the horizon in the east or the west, because of the difference between them in rank. They said: Messenger of Allah, those are the stations of the prophets, which no one else reaches? He said: Rather, by the One in whose hand my soul is, men who believed in Allah and affirmed the messengers (our translation).",
+            "bn": "দিগন্তের তারার মতো দেখা যাওয়া উপরতলার যে ছবি সা'দী আঁকেন, তা মিলে যায় এমন একটি সহীহ বর্ণনার সঙ্গে, যা এ আয়াতের সঙ্গে যুক্ত নয়। বুখারী আবূ সাঈদ খুদরী (রাঃ) থেকে বর্ণনা করেন, নবী ﷺ বলেছেন: জান্নাতবাসীরা তাদের উপরের কক্ষের বাসিন্দাদের এমনভাবে দেখবে, যেমন তারা পূর্ব বা পশ্চিম দিগন্তে মিলিয়ে যেতে থাকা উজ্জ্বল তারা দেখে, তাদের মধ্যে মর্যাদার পার্থক্যের কারণে। তাঁরা বললেন: হে আল্লাহর রসূল, ওগুলো তো নবীদের মর্যাদা, অন্য কেউ সেখানে পৌঁছাতে পারবে না? তিনি বললেন: অবশ্যই পারবে। যাঁর হাতে আমার প্রাণ, তাঁর কসম, তারা সেই লোকেরা যারা আল্লাহর প্রতি ঈমান এনেছে আর রসূলদের সত্য বলে মেনেছে (আমাদের অনুবাদ)।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Descriptions Left Unquoted",
+          "bn": "উদ্ধৃতি ছাড়া রাখা বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "On the words good dwellings, al-Qurtubi brings a report through Abu al-Husayn al-Ajurri from al-Hasan, who said he asked 'Imran ibn Husayn and Abu Hurayra (RA) about the verse, and that they raised their answer to the Prophet ﷺ with a description of the dwellings. Al-Qurtubi names no collection of the six books for it and gives no grading. Words attributed to the Prophet ﷺ are quoted in these articles only when a sound source confirms them, so the report is mentioned here and its content is left aside. No commentary fetched for this verse attaches a sound hadith to it.",
+            "bn": "উত্তম আবাস কথাটির আলোচনায় কুরতুবী আবুল হুসাইন আজুররীর সূত্রে হাসান থেকে একটি বর্ণনা আনেন। হাসান বলেন, তিনি ইমরান ইবন হুসাইন ও আবূ হুরায়রা (রাঃ)-কে আয়াতটি সম্পর্কে জিজ্ঞেস করেছিলেন, আর তাঁরা নবী ﷺ-এর বরাতে আবাসগুলোর একটি বর্ণনা দেন। কুরতুবী এর জন্য প্রসিদ্ধ ছয়টি হাদীসগ্রন্থের কোনোটির নাম নেন না, কোনো মানও উল্লেখ করেন না। নবী ﷺ-এর নামে বলা কথা এ প্রবন্ধগুলোতে উদ্ধৃত হয় কেবল তখনই, যখন কোনো সহীহ সূত্র তা নিশ্চিত করে। তাই বর্ণনাটির শুধু উল্লেখ রইল, তার বিষয়বস্তু এখানে আনা হলো না। এ আয়াতের জন্য দেখা কোনো তাফসীর আয়াতটির সঙ্গে কোনো সহীহ হাদীস যুক্ত করে না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, commenting on 61:11 and this verse together, says that the dwellings come with every kind of comfort, as the Prophet ﷺ explained the phrase, but it quotes no wording and names no source, so nothing is built on the remark here. The restraint suits the verse. It calls the dwellings good and leaves the rest unsaid, and as-Sa'di, after his long description, says that no one can grasp that beauty until they see it and take delight in it.",
+            "bn": "মাআরিফুল কুরআন ৬১:১১ আর এ আয়াত একসঙ্গে আলোচনা করে বলে, এ আবাসে থাকবে সব রকমের আরাম, যেমনটা নবী ﷺ এ শব্দের ব্যাখ্যায় বলেছেন। কিন্তু সেখানে কোনো ভাষ্য উদ্ধৃত নেই, কোনো সূত্রের নামও নেই। তাই এখানে সে কথার উপর কিছু দাঁড় করানো হলো না। এ সংযম আয়াতের সঙ্গেও মানানসই। আয়াত আবাসকে উত্তম বলে, বাকিটা না বলেই রেখে দেয়। সা'দীও দীর্ঘ বর্ণনার পর বলেন, সে সৌন্দর্য নিজের চোখে দেখে উপভোগ না করা পর্যন্ত কেউ তা বুঝে উঠতে পারবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Home With No Departure",
+          "bn": "যে ঘর থেকে বিদায় নেই"
+        },
+        "p": [
+          {
+            "en": "Fi jannati 'adn: in gardens of 'Adn. At-Tabari explains it as orchards of residence, la za'na 'anha, with no departing from them. Al-Qurtubi gives the single word iqama, residence. The Muyassar makes it gardens of lasting residence that do not come to an end. As-Sa'di gives the reason for the name: the Garden is called 'Adn because its people stay in it, never leave it, and do not wish for any move away from it, words that echo 18:108, la yabghuna 'anha hiwala, they will seek no move away from it.",
+            "bn": "ফী জান্নাতি আদন: আদনের জান্নাতে। তাবারী ব্যাখ্যা দেন, স্থায়ী বসবাসের বাগান, লা যা'না আনহা, যেখান থেকে চলে যাওয়া নেই। কুরতুবী এক শব্দে বলেন ইকামা, বসবাস। মুয়াসসার বলে, স্থায়ী বসবাসের জান্নাত, যা কখনো শেষ হয় না। সা'দী নামের কারণ জানান: জান্নাতকে আদন বলা হয়, কারণ এর বাসিন্দারা সেখানে থেকে যায়, কখনো বেরিয়ে যায় না, আর সেখান থেকে অন্য কোথাও যেতে চায়ও না। তাঁর এ কথায় ১৮:১০৮-এর প্রতিধ্বনি আছে: লা ইয়াবগূনা আনহা হিওয়ালা, তারা সেখান থেকে অন্য কোথাও যেতে চাইবে না।"
+          },
+          {
+            "en": "As-Sa'di adds two remarks on what such a home would do to the heart. Were it not that Allah created the people of Paradise with a complete creation that does not admit of ending, he writes, they would almost die of joy. And part of Allah's wisdom, he says, is this: had He shown creation the Garden when He created it, none would have held back from it, and life in this troubled world, its comfort mixed with pain and its joy with grief, would never have pleased them.",
+            "bn": "এমন ঘর মানুষের মনে কী ঘটাবে, তা নিয়ে সা'দী দুটি কথা যোগ করেন। তিনি লেখেন, আল্লাহ যদি জান্নাতবাসীদের এমন পূর্ণাঙ্গ গঠনে সৃষ্টি না করতেন যার বিনাশ নেই, তবে আনন্দে তারা প্রায় মরেই যেত। তিনি আরও বলেন, আল্লাহর হিকমতের একটা দিক এই: জান্নাত সৃষ্টির সময় তিনি যদি তা সৃষ্টিজগৎকে দেখাতেন, তবে কেউই তা থেকে পিছিয়ে থাকত না। আর এই দুনিয়ার জীবন, যার আরামে মিশে আছে কষ্ট আর আনন্দে মিশে আছে দুঃখ, তাদের কাছে কখনো ভালো লাগত না।"
+          },
+          {
+            "en": "A sound narration that is not attached to this verse names the Garden of 'Adn. Al-Bukhari records: Narrated 'Abdullah bin Qais: Allah's Messenger (ﷺ) said, \"Two gardens, the utensils and the contents of which are of silver, and two other gardens, the utensils and contents of which are of gold. And nothing will prevent the people who will be in the Garden of Eden from seeing their Lord except the curtain of Majesty over His Face.\" Every dwelling in this world is left in the end; the verse promises one that is not.",
+            "bn": "এ আয়াতের সঙ্গে যুক্ত নয় এমন একটি সহীহ বর্ণনায় আদন জান্নাতের নাম এসেছে। বুখারী বর্ণনা করেন, আবদুল্লাহ ইবন কায়স (রাঃ) থেকে, আল্লাহর রসূল ﷺ বলেছেন: দুটি জান্নাত, যার পাত্র ও ভেতরের সবকিছু রুপার, আর অন্য দুটি জান্নাত, যার পাত্র ও ভেতরের সবকিছু সোনার। আর আদন জান্নাতে লোকদের ও তাদের রবকে দেখার মাঝে তাঁর চেহারার উপর মহিমার চাদর ছাড়া আর কোনো আড়াল থাকবে না। দুনিয়ার প্রতিটি ঘরই একদিন ছেড়ে যেতে হয়। আয়াত এমন এক ঘরের প্রতিশ্রুতি দেয়, যা ছাড়তে হবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Win Comes After It",
+          "bn": "যার পরে আর জয় নেই"
+        },
+        "p": [
+          {
+            "en": "Dhalika al-fawz al-'azim: that is the great attainment. The commentators read the word differently. At-Tabari makes it the great deliverance from the Hereafter's punishment and its terrors, which looks back to the rescue promised in 61:10. Al-Qurtubi makes it lasting, great happiness, and adds that the root of fawz is winning what is sought. The Muyassar calls it the win after which there is no win; as-Sa'di, the win that has no equal.",
+            "bn": "যালিকাল ফাওযুল আযীম: এটাই মহা সাফল্য। শব্দটি তাফসীরকারেরা ভিন্নভাবে পড়েন। তাবারীর কাছে এটা আখিরাতের আযাব আর তার ভয়াবহতা থেকে মহা মুক্তি, যা ফিরে তাকায় ৬১:১০-এ প্রতিশ্রুত উদ্ধারের দিকে। কুরতুবীর কাছে এটা স্থায়ী, বিরাট সুখ। তিনি যোগ করেন, ফাওযের মূল অর্থ যা চাওয়া হয়েছিল তা পেয়ে যাওয়া। মুয়াসসার বলে, এমন জয় যার পরে আর কোনো জয় নেই। সা'দী বলেন, এমন জয় যার কোনো তুলনা নেই।"
+          },
+          {
+            "en": "As-Sa'di closes by calling all this the reward of the Hereafter. The worldly favour, help from Allah and a near victory, waits in 61:13, where Ibn Kathir cites 47:7 and 22:40. The striving meant is the one 61:11 names, as the commentators explain it there; this verse names no present enemy and licenses nothing against any living person or community. What it leaves the reader is a measure: a win is great when nothing after it can take it away.",
+            "bn": "সা'দী শেষে এ সবকিছুকে বলেন আখিরাতের প্রতিদান। দুনিয়ার নিয়ামত, আল্লাহর সাহায্য আর আসন্ন বিজয়, আসছে ৬১:১৩-এ, যেখানে ইবন কাসীর ৪৭:৭ ও ২২:৪০ উদ্ধৃত করেন। এখানে যে জিহাদের কথা, তা ৬১:১১-এ বলা জিহাদ, তাফসীরকারেরা সেখানে যেভাবে ব্যাখ্যা করেছেন। এ আয়াত বর্তমানের কোনো শত্রুর নাম নেয় না, কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছুরই অনুমতি দেয় না। পাঠকের জন্য এটা রেখে যায় একটা মাপকাঠি: সেই জয়ই বড়, যার পরে কোনো কিছু তা কেড়ে নিতে পারে না।"
+          }
+        ]
+      }
+    ]
+  },
   "61:14": {
     "sections": [
       {

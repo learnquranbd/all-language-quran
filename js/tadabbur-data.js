@@ -55803,6 +55803,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Closeness to Allah is not a title any group owns; it shows in deeds sent ahead that would make meeting Him something to welcome.",
     "lessonBn": "আল্লাহর নৈকট্য কোনো দলের দখলে থাকা উপাধি নয়। তা দেখা যায় আগে পাঠানো সেই আমলে, যার কারণে তাঁর সঙ্গে সাক্ষাৎ হয়ে ওঠে আনন্দের প্রতীক্ষা।"
+  },
+  "61:12": {
+    "reflectionEn": "Before a single garden is described, the verse names forgiveness. It arrives as the answer to a deal already set out: believe in Allah and His Messenger, and strive in His cause with your wealth and your selves. Only then come the gardens, the rivers running beneath them, the good dwellings in gardens of staying, and a verdict: that is the great attainment. The promise is tied to the doing. Being shown the way is not the same as walking it. So I ask what good I have only heard about and never begun. And I ask what I call winning, and whether it would still look like a win beside a home I never have to leave.",
+    "reflectionBn": "কোনো বাগানের বর্ণনা আসার আগেই আয়াতটি মাগফিরাতের কথা বলে। এটা আসে আগে থেকে খুলে বলা এক লেনদেনের জবাব হয়ে: আল্লাহ ও তাঁর রসূলের প্রতি ঈমান আনো, আর নিজের মাল ও জান দিয়ে তাঁর পথে চেষ্টা কর। তারপরই আসে জান্নাত, যার নিচ দিয়ে নদী বয়ে চলে, চিরস্থায়ী বাগানে পবিত্র আবাস, আর শেষে এক রায়: এটাই মহা সাফল্য। প্রতিশ্রুতি বাঁধা আছে কাজের সঙ্গে। পথ দেখানো আর পথ চলা এক জিনিস নয়। তাই নিজেকে জিজ্ঞেস করি, কোন নেক কাজের কথা শুধু শুনেই গেছি, কখনো শুরু করিনি? আর যাকে আমি জেতা বলি, এমন এক ঘরের পাশে রাখলে সেটা কি তখনো জেতা মনে হবে, যে ঘর কোনোদিন ছেড়ে যেতে হবে না?",
+    "pointsEn": [
+      "Which good deed have I been shown many times and still not begun?",
+      "When I picture success, does forgiveness come first in the picture, as it does in this verse, or does it not appear at all?",
+      "What am I giving my wealth and my effort to this year, and what does that exchange promise me in return?",
+      "Which home in this world do I most fear leaving, and what changes when I think of a dwelling with no departure?",
+      "What would I honestly count as a win with no win after it?"
+    ],
+    "pointsBn": [
+      "কোন নেক কাজের পথ আমাকে বারবার দেখানো হয়েছে, অথচ আমি এখনো শুরুই করিনি?",
+      "সাফল্যের ছবি যখন মনে আঁকি, তাতে কি এ আয়াতের মতো মাগফিরাত সবার আগে থাকে, নাকি সেখানে তার জায়গাই নেই?",
+      "এ বছর আমার টাকা আর পরিশ্রম কোথায় ঢালছি? আর সে লেনদেন বদলে আমাকে কী দেওয়ার কথা দেয়?",
+      "দুনিয়ার কোন ঘর ছেড়ে যেতে আমার সবচেয়ে বেশি ভয়? আর এমন আবাসের কথা ভাবলে কী বদলায়, যেখান থেকে আর কোথাও যেতে হবে না?",
+      "সত্যি বলতে, কোন জয়কে আমি এমন জয় বলব, যার পরে আর কোনো জয় নেই?"
+    ],
+    "lessonEn": "Act on the deal you have been shown, faith and striving with what you own, for its return begins with forgiveness and ends in a home you never leave.",
+    "lessonBn": "যে লেনদেনের পথ আপনাকে দেখানো হয়েছে, ঈমান আর নিজের সামর্থ্য দিয়ে চেষ্টা, তা কাজে পরিণত করুন। এর প্রতিদান শুরু হয় মাগফিরাত দিয়ে, আর শেষ হয় এমন ঘরে যা কখনো ছাড়তে হয় না।"
   }
 };
 
