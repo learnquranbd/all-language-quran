@@ -1627,6 +1627,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "47:25": {
+    "sections": [
+      {
+        "h": {
+          "en": "Right After the Locked Hearts",
+          "bn": "তালাবদ্ধ অন্তরের ঠিক পরে"
+        },
+        "p": [
+          {
+            "en": "Inna alladhina irtaddu 'ala adbarihim: indeed, those who turned back on their backs. The verse comes directly after 47:24, which asked whether there are locks upon hearts, and it answers with a portrait rather than an argument. It has two halves. The first describes a movement: people went back the way they had come, and the verse fixes the moment, min ba'di ma tabayyana lahumu al-huda, after guidance had become clear to them. The second half names the cause: ash-shaytanu sawwala lahum, Satan made it seem fair to them, and then wa-amla lahum, a verb whose subject the commentators dispute.",
+            "bn": "ইন্নাল্লাযীনার তাদ্দূ আলা আদবারিহিম: নিশ্চয় যারা পিঠ ফিরিয়ে পেছনে চলে গেছে। ৪৭:২৪ আয়াত জানতে চেয়েছিল, অন্তরে কি তালা লাগানো? তার ঠিক পরেই এ আয়াত, আর এর জবাব কোনো যুক্তি নয়, একটা ছবি। আয়াতের দুটি ভাগ। প্রথম ভাগে এক চলাচলের বর্ণনা: লোকগুলো যে পথে এসেছিল, সে পথেই ফিরে গেছে। সময়টাও আয়াত বেঁধে দেয়: মিন বা'দি মা তাবাইয়ানা লাহুমুল হুদা, অর্থাৎ হিদায়াত তাদের কাছে স্পষ্ট হয়ে যাওয়ার পর। দ্বিতীয় ভাগে কারণ: আশ-শাইতানু সাওওয়ালা লাহুম, শয়তান কাজটাকে তাদের চোখে সুন্দর করে দেখিয়েছে। তারপর ওয়া আমলা লাহুম। এই ক্রিয়ার কর্তা কে, তা নিয়ে তাফসীরকারেরা একমত নন।"
+          },
+          {
+            "en": "The order matters for anyone reading slowly. Nothing in the verse says the guidance was dim or the proof weak. At-Tabari draws this out: they went back as disbelievers in Allah after the truth and the straight path had become plain to them, they recognised the clear proof, and then they preferred error to guidance, in obstinacy against the command of Allah, after knowledge. As-Sa'di makes the same point from the other side. Their turning, he says, came from no evidence that guided them and no proof, only from the enticement of their enemy Satan and his adorning.",
+            "bn": "যে ধীরে পড়ে, তার কাছে এই ক্রমটা গুরুত্বপূর্ণ। হিদায়াত ঝাপসা ছিল বা প্রমাণ দুর্বল ছিল, এমন কোনো কথা আয়াতে নেই। তাবারী কথাটা খুলে বলেন। সত্য আর সোজা পথ তাদের সামনে পরিষ্কার হয়ে গিয়েছিল, স্পষ্ট প্রমাণ তারা চিনেছিল। তারপরও জেনেবুঝে, আল্লাহর হুকুমের বিরুদ্ধে জেদ ধরে, হিদায়াতের বদলে গোমরাহিকে বেছে নিয়েছে এবং আল্লাহকে অস্বীকার করে ফিরে গেছে। সা'দী একই কথা বলেন উল্টো দিক থেকে। তাঁর ভাষায়, এই ফিরে যাওয়ার পেছনে কোনো দলিল ছিল না, কোনো প্রমাণও ছিল না। ছিল কেবল তাদের শত্রু শয়তানের প্ররোচনা আর সাজিয়ে দেখানো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Walking Backwards on Their Heels",
+          "bn": "গোড়ালির উপর পেছনে হাঁটা"
+        },
+        "p": [
+          {
+            "en": "'Ala adbarihim, on their backs, pictures a retreat along the road already travelled. At-Tabari glosses the phrase as raja'u al-qahqara 'ala a'qabihim, they went back walking backwards on their heels, disbelievers in Allah. The Muyassar uses almost the same words: they turned away from guidance and faith and went back on their heels, disbelieving in Allah, after the truth had become plain to them. Al-Baghawi is briefest of all: they went back as disbelievers. None of them softens the verb; each says the destination was disbelief.",
+            "bn": "আলা আদবারিহিম, অর্থাৎ পিঠের দিকে। ছবিটা এমন, যেন কেউ যে পথ পেরিয়ে এসেছে, সে পথেই পিছু হটছে। তাবারী এর ব্যাখ্যা দেন: রাজাউল কাহকারা আলা আ'কাবিহিম, তারা গোড়ালির উপর ভর দিয়ে উল্টো পায়ে ফিরে গেছে, আল্লাহকে অস্বীকারকারী হয়ে। মুয়াসসারের ভাষাও প্রায় এক: হিদায়াত আর ঈমান থেকে তারা মুখ ফিরিয়েছে, সত্য পরিষ্কার হওয়ার পরও আল্লাহকে অস্বীকার করে গোড়ালির উপর ফিরে গেছে। বাগাভী সবচেয়ে সংক্ষেপে বলেন: তারা কাফির হয়ে ফিরে গেছে। এঁদের কেউই ক্রিয়াটিকে নরম করেননি। সবাই বলেছেন, শেষ ঠিকানা ছিল কুফর।"
+          },
+          {
+            "en": "Ibn Kathir names both ends of the movement: they parted from faith and returned to disbelief. As-Sa'di describes them as those who turn back from guidance and faith, on their heels, to misguidance and ingratitude. Read together, the commentators agree on the shape of the act before they ask who did it. A way was known and its end was seen, and then the people who knew it faced about. The image is of direction rather than distance: what the verse records is which way they were facing when guidance stood plainly in front of them.",
+            "bn": "ইবন কাসীর চলাচলের দুই প্রান্তই উল্লেখ করেন: তারা ঈমান ছেড়ে দিয়েছে আর কুফরে ফিরে গেছে। সা'দী তাদের বর্ণনা দেন এভাবে: যারা হিদায়াত ও ঈমান থেকে গোড়ালির উপর ফিরে গেছে গোমরাহি আর অকৃতজ্ঞতার দিকে। সবগুলো পাশাপাশি পড়লে দেখা যায়, কাজটা কারা করেছে সে প্রশ্নের আগেই কাজের ধরন নিয়ে তাফসীরকারেরা একমত। পথ জানা ছিল, তার শেষটাও দেখা গিয়েছিল। তারপর যারা জানত, তারাই উল্টো দিকে ঘুরে দাঁড়াল। ছবিটা দূরত্বের নয়, দিকের। হিদায়াত যখন চোখের সামনে স্পষ্ট দাঁড়িয়ে, তখন তারা কোন দিকে মুখ করে ছিল, আয়াত সেটাই লিখে রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "People of the Book, or Hypocrites?",
+          "bn": "আহলে কিতাব, নাকি মুনাফিক?"
+        },
+        "p": [
+          {
+            "en": "Who are they? At-Tabari reports Qatada by two chains. In the first, they are the People of the Book, who know of the sending of Muhammad ﷺ, the Prophet of Allah, and of his Companions, and then disbelieve in him. In the second, they find him written down with them. Al-Qurtubi gives Qatada's reading as the disbelievers among the People of the Book, who disbelieved in the Prophet ﷺ after they had recognised his description with them, and adds that Ibn Jurayj said it. Al-Baghawi reports Qatada likewise: they found his description in their book.",
+            "bn": "এরা কারা? তাবারী কাতাদার মত দুটি সনদে বর্ণনা করেন। প্রথমটিতে আছে, এরা আহলে কিতাব। আল্লাহর নবী মুহাম্মাদ ﷺ-এর আগমন আর তাঁর সাহাবিদের কথা তারা জানে, তারপরও তাঁকে অস্বীকার করে। দ্বিতীয়টিতে আছে, তারা তাঁর কথা নিজেদের কাছে লেখা অবস্থায় পায়। কুরতুবী কাতাদার মত এভাবে দেন: এরা আহলে কিতাবের মধ্যে যারা কুফরি করেছে। নবী ﷺ-এর পরিচয়-বর্ণনা নিজেদের কাছে চিনে নেওয়ার পরও তারা তাঁকে অস্বীকার করেছে। তিনি যোগ করেন, ইবন জুরাইজও এ কথা বলেছেন। বাগাভীও কাতাদার মত একইভাবে আনেন: নিজেদের কিতাবে তারা তাঁর বর্ণনা পেয়েছিল।"
+          },
+          {
+            "en": "The other side is reported by at-Tabari from ad-Dahhak and from Ibn 'Abbas (RA): they are the people of hypocrisy. Each of them reads the passage on to a later point, ad-Dahhak as far as fa-ahbata a'malahum in 47:28 and Ibn 'Abbas as far as israrahum in 47:26. Al-Qurtubi and al-Baghawi name Ibn 'Abbas, ad-Dahhak and as-Suddi together for this reading: they are the hypocrites. Al-Qurtubi also gives the content of their turning back: they held back from fighting after they had come to know of it in the Qur'an.",
+            "bn": "অন্য মতটি তাবারী বর্ণনা করেন দাহহাক এবং ইবন আব্বাস (রাঃ) থেকে: এরা নিফাকের লোক, অর্থাৎ মুনাফিক। দুজনেই আয়াতটিকে পরের দিকে টেনে পড়েন। দাহহাক পড়েন ৪৭:২৮ আয়াতের ফাআহবাতা আ'মালাহুম পর্যন্ত, আর ইবন আব্বাস ৪৭:২৬ আয়াতের ইসরারাহুম পর্যন্ত। কুরতুবী আর বাগাভী এই মতের পক্ষে ইবন আব্বাস, দাহহাক ও সুদ্দীর নাম একসঙ্গে আনেন: এরা মুনাফিক। কুরতুবী তাদের ফিরে যাওয়ার বিষয়বস্তুও জানান। কুরআনে যুদ্ধের কথা জানার পরও তারা যুদ্ধ থেকে বসে ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Reason From the Next Verse",
+          "bn": "পরের আয়াত থেকে যুক্তি"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does not leave the two readings level. To him the description resembles the people of hypocrisy more than the People of the Book, and he gives his reason. Allah has told us, he says, that their turning back came about through their saying to those who disliked what Allah sent down, 'We will obey you in part of the matter', which is 47:26. Had the verse described the People of the Book, their denial of Muhammad ﷺ would have been enough to report about them, without explaining their apostasy by something they said.",
+            "bn": "তাবারী দুই মতকে সমান রেখে দেন না। তাঁর বিবেচনায় এই বর্ণনা আহলে কিতাবের চেয়ে মুনাফিকদের সঙ্গেই বেশি মেলে, আর কারণটাও তিনি বলেন। আল্লাহ জানিয়েছেন, তাদের ফিরে যাওয়া ঘটেছে একটি কথার কারণে। আল্লাহর নাযিল করা বিষয় যারা অপছন্দ করে, তাদের তারা বলেছিল: কোনো কোনো ব্যাপারে আমরা তোমাদের কথা মানব। এটি ৪৭:২৬ আয়াত। তাবারীর যুক্তি, আয়াতটি যদি আহলে কিতাবের বর্ণনা হতো, তবে মুহাম্মাদ ﷺ-কে অস্বীকার করার কথা বলাই যথেষ্ট ছিল। তাদের মুরতাদ হওয়াকে কোনো বলা কথার সঙ্গে জুড়ে ব্যাখ্যা করার দরকার পড়ত না।"
+          },
+          {
+            "en": "That is at-Tabari's argument, and it rests on the link that dhalika, that is because, draws between the two verses. Ibn Kathir's abridged commentary, reading on into 47:26, calls the secret dealing 'the common practice of the hypocrites who declare the opposite of what they conceal'. Qatada's reading still stands in the sources: al-Qurtubi and al-Baghawi put it first and set the other beside it without choosing. Both readings remain in the commentaries, and this article settles neither. What the verse asks of its reader does not wait on the answer.",
+            "bn": "এটি তাবারীর নিজের যুক্তি, আর তা দাঁড়িয়ে আছে যালিকা শব্দের উপর, অর্থাৎ এ কারণেই, যা দুই আয়াতকে জুড়ে দেয়। ইবন কাসীরের সংক্ষিপ্ত তাফসীর ৪৭:২৬ আয়াতে গিয়ে এই গোপন আঁতাতকে বলে মুনাফিকদের চিরাচরিত স্বভাব: মনে যা লুকায়, মুখে বলে তার উল্টো। তবু কাতাদার মত উৎসগুলোতে টিকে আছে। কুরতুবী আর বাগাভী সেটিকে আগে রাখেন, আর অন্য মতটি পাশে রাখেন, কোনোটিকে বেছে না নিয়ে। দুই মতই তাফসীরে রয়ে গেছে, এই লেখা কোনোটির পক্ষে রায় দেয় না। আয়াতটি পাঠকের কাছে যা চায়, তা এ প্রশ্নের জবাবের অপেক্ষায় থাকে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sawwala: Dressed Up as Fair",
+          "bn": "সাওওয়ালা: সাজিয়ে সুন্দর দেখানো"
+        },
+        "p": [
+          {
+            "en": "Ash-shaytanu sawwala lahum: Satan made it seem fair to them. Qatada's gloss, by both of at-Tabari's chains, is a single verb, zayyana lahum, he adorned it for them, and at-Tabari takes the object to be the turning back itself: Satan adorned for them their retreat on their heels after guidance had become clear. Al-Qurtubi gives al-Hasan's wording, he adorned their sins for them, and the Muyassar says the same. Al-Baghawi has he adorned the ugly for them, and Ibn Kathir he adorned it and made it seem good.",
+            "bn": "আশ-শাইতানু সাওওয়ালা লাহুম: শয়তান তাদের চোখে কাজটাকে সুন্দর করে দেখিয়েছে। তাবারীর দুই সনদেই কাতাদার ব্যাখ্যা একটিমাত্র ক্রিয়া: যাইয়ানা লাহুম, সে তাদের জন্য সাজিয়ে দিয়েছে। তাবারী বলেন, সাজানো জিনিসটা হলো খোদ ফিরে যাওয়া। হিদায়াত স্পষ্ট হওয়ার পর গোড়ালির উপর পিছু হটাকেই শয়তান তাদের কাছে সুন্দর করে তুলেছে। কুরতুবী হাসানের ভাষা আনেন: সে তাদের গুনাহগুলো তাদের চোখে সুন্দর করেছে। মুয়াসসারও তাই বলে। বাগাভীর কথায়, সে কুৎসিত জিনিসকে তাদের কাছে সুন্দর করে দেখিয়েছে। আর ইবন কাসীর বলেন, সে তা সাজিয়েছে আর ভালো বলে দেখিয়েছে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an calls taswil the act of decking out evil works as fair to some people. Notice what none of these glosses claims. Satan is not said to have refuted the guidance or brought a rival proof; he worked on how the turning looked. Adorning changes how a thing appears, not what it is: the wrong stays the wrong it was, only dressed. As-Sa'di closes his short comment by citing 4:120, which says of Satan: he promises them and arouses desire in them, but Satan does not promise them except delusion.",
+            "bn": "মাআরিফুল কুরআন তাসউইলের ব্যাখ্যা দেয় এভাবে: মন্দ কাজকে কিছু মানুষের চোখে সুন্দর করে সাজিয়ে দেখানো। লক্ষ করুন, এসব ব্যাখ্যার কোনোটিই কী দাবি করে না। শয়তান হিদায়াতকে খণ্ডন করেছে বা পাল্টা কোনো প্রমাণ এনেছে, এমন কথা কেউ বলেননি। সে কাজ করেছে ফিরে যাওয়ার চেহারা নিয়ে। সাজালে কোনো জিনিসের চেহারা বদলায়, আসল রূপ বদলায় না। অন্যায় অন্যায়ই থাকে, শুধু তার গায়ে পোশাক ওঠে। সা'দী তাঁর ছোট্ট ব্যাখ্যা শেষ করেন ৪:১২০ আয়াত উল্লেখ করে, যেখানে শয়তান সম্পর্কে বলা হয়েছে: সে তাদের প্রতিশ্রুতি দেয় আর মনে আকাঙ্ক্ষা জাগায়, কিন্তু শয়তানের প্রতিশ্রুতি প্রতারণা ছাড়া কিছু নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Respite Given by Whom?",
+          "bn": "অবকাশ দিল কে?"
+        },
+        "p": [
+          {
+            "en": "Wa-amla lahum is where the commentators part. On one reading the subject is still Satan. Al-Qurtubi gives it from al-Hasan: Satan stretched out hope for them and promised them long life. Al-Baghawi, on the common reading, explains it as Satan giving them respite, stretching out hope for them, and the Muyassar, continuing its sentence about Satan, says he stretched out hope for them. As-Sa'di speaks of an imla' that comes from Satan. Ibn Kathir glosses it as gharrahum wa-khada'ahum: he deluded them and deceived them.",
+            "bn": "ওয়া আমলা লাহুম, এখানে এসে তাফসীরকারদের পথ আলাদা হয়ে যায়। একটি ব্যাখ্যায় কর্তা এখনো শয়তান। কুরতুবী হাসান থেকে আনেন: শয়তান তাদের আশা লম্বা করে দিয়েছে আর দীর্ঘ জীবনের প্রতিশ্রুতি দিয়েছে। বাগাভী প্রচলিত কিরাআত ধরে বলেন, শয়তান তাদের অবকাশ দিয়েছে, তাদের আশা টেনে লম্বা করেছে। মুয়াসসার শয়তানকে নিয়েই বাক্যটি চালিয়ে যায়: সে তাদের আশা লম্বা করেছে। সা'দী এমন ইমলার কথা বলেন, যা শয়তানের দিক থেকে আসে। আর ইবন কাসীরের ব্যাখ্যা: গাররাহুম ওয়া খাদাআহুম, সে তাদের ধোঁকায় ফেলেছে আর প্রতারণা করেছে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an also ascribes both acts in the verse to the devil, explaining imla' as giving respite: first he made their evil works look good to them, and then he prolonged their false hopes, which will never be fulfilled. At-Tabari reads the clause the other way. Wa-amla lahum, he says, means that Allah extended their terms for a stretch of time, and he spells the sentence out as: Satan made it seem fair to them, and Allah gave them respite. On his reading the verse has two agents, not one.",
+            "bn": "মাআরিফুল কুরআনও আয়াতের দুটি কাজই শয়তানের উপর আরোপ করে, আর ইমলা অর্থ করে অবকাশ দেওয়া। প্রথমে সে তাদের মন্দ কাজগুলো তাদের চোখে ভালো করে দেখিয়েছে, তারপর তাদের মিথ্যা আশা লম্বা করেছে, যে আশা কখনো পূরণ হবে না। তাবারী বাক্যাংশটি পড়েন অন্যভাবে। তাঁর মতে ওয়া আমলা লাহুম মানে, আল্লাহ তাদের আয়ু কিছুকালের জন্য বাড়িয়ে দিয়েছেন। পুরো বাক্যটা তিনি এভাবে খুলে বলেন: শয়তান তাদের চোখে সুন্দর করে দেখিয়েছে, আর আল্লাহ তাদের অবকাশ দিয়েছেন। তাঁর পাঠে আয়াতে কর্তা একজন নয়, দুজন।"
+          },
+          {
+            "en": "Al-Qurtubi reports the same view from al-Farra' and al-Mufaddal: the one who gave them respite in hope and lengthened their terms is Allah. Al-Kalbi and Muqatil, in al-Qurtubi, gloss amla as amhalahum, He granted them a delay, so that Allah gave them respite by postponing their punishment. Al-Qurtubi also cites al-Mahdawi: whoever reads wa-amla lahum takes the subject to be Allah, though it has also been said, Satan. In one picture, Satan lengthens their hope; in the other, Allah grants the delay. Neither is settled here.",
+            "bn": "কুরতুবী একই মত আনেন ফাররা ও মুফাদ্দাল থেকে: যিনি আশায় তাদের অবকাশ দিয়েছেন আর আয়ু বাড়িয়েছেন, তিনি আল্লাহ। কুরতুবীতে কালবী ও মুকাতিল আমলা শব্দের অর্থ করেন আমহালাহুম, তিনি তাদের সময় দিয়েছেন। সে হিসেবে আল্লাহ তাদের শাস্তি পিছিয়ে দিয়ে অবকাশ দিয়েছেন। কুরতুবী মাহদাবীর কথাও আনেন: যে ওয়া আমলা লাহুম পড়ে, তার কাছে কর্তা আল্লাহ। তবে এ কথাও বলা হয়েছে যে কর্তা শয়তান। এক ছবিতে শয়তান তাদের আশা লম্বা করে, অন্য ছবিতে আল্লাহ সময় দেন। এখানে কোনোটির পক্ষে রায় দেওয়া হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Amla, Umliya, Umli",
+          "bn": "আমলা, উমলিয়া, উমলী"
+        },
+        "p": [
+          {
+            "en": "The dispute over the subject runs through the readings as well. At-Tabari reports that most readers of the Hijaz and Kufa read wa-amla lahum, with an open alif, which he takes to mean that Allah gave them respite. Some readers of Medina and Basra read wa-umliya lahum, in the passive, naming no agent: respite was given to them. Al-Qurtubi names Abu 'Amr among those who read it so, and al-Baghawi attributes this reading to the people of Basra. The passive leaves the giver of respite unnamed.",
+            "bn": "কর্তা নিয়ে মতভেদ কিরাআতের মধ্যেও ছড়িয়ে আছে। তাবারী জানান, হিজায আর কূফার অধিকাংশ কারী পড়েন ওয়া আমলা লাহুম, আলিফে যবর দিয়ে। তাঁর মতে এর অর্থ, আল্লাহ তাদের অবকাশ দিয়েছেন। মদীনা আর বসরার কিছু কারী পড়েন ওয়া উমলিয়া লাহুম, কর্মবাচ্যে, কর্তার নাম ছাড়া: তাদের অবকাশ দেওয়া হয়েছে। কুরতুবী এভাবে পড়েছেন এমন কারীদের মধ্যে আবু আমরের নাম নেন, আর বাগাভী এ কিরাআতকে বসরার লোকদের দিকে সম্পৃক্ত করেন। এই পাঠে অবকাশদাতার নাম অনুল্লেখিত থাকে।"
+          },
+          {
+            "en": "A third reading, wa-umli lahum, makes Allah the speaker: and I give them respite. At-Tabari reports it from Mujahid; al-Qurtubi adds Ibn Hurmuz, al-Jahdari and Ya'qub, and al-Baghawi says it is also narrated from Ya'qub. Al-Qurtubi records that Abu Hatim preferred it, because the open alif could suggest that Satan grants the respite, and that, he said, is not so. Abu 'Ubayd chose the common reading instead, saying that the meaning is already known, and he gave an example from another sura.",
+            "bn": "তৃতীয় কিরাআত ওয়া উমলী লাহুম, যেখানে বক্তা স্বয়ং আল্লাহ: আর আমি তাদের অবকাশ দিই। তাবারী এটি মুজাহিদ থেকে বর্ণনা করেন। কুরতুবী এর সঙ্গে ইবন হুরমুয, জাহদারী ও ইয়াকুবের নাম যোগ করেন, আর বাগাভী বলেন, ইয়াকুব থেকেও এটি বর্ণিত। কুরতুবী জানান, আবু হাতিম এ কিরাআতই পছন্দ করেছেন। কারণ আলিফে যবর দিলে মনে হতে পারে, অবকাশ দিচ্ছে শয়তান, অথচ তাঁর মতে ব্যাপারটা তেমন নয়। আবু উবাইদ অবশ্য বেছে নিয়েছেন সাধারণের কিরাআত, এই বলে যে অর্থ তো জানাই আছে। এর পক্ষে তিনি অন্য এক সূরা থেকে উদাহরণও দেন।"
+          },
+          {
+            "en": "Abu 'Ubayd's evidence, as al-Qurtubi gives it, is 48:9, where the verbs of a single sentence turn to different persons: the glorifying goes back to Allah, and the honouring and respecting go back to the Messenger. The example implies that a reader can pass from Satan in sawwala to Allah in amla without confusion. At-Tabari, for his part, judges the open-alif reading the most correct, because it is the one widespread among the readers of the cities, though, he adds, the readings share a sense in which their meanings come close.",
+            "bn": "আবু উবাইদের দলিল, কুরতুবী যেভাবে আনেন, ৪৮:৯ আয়াত। সেখানে একই বাক্যের ক্রিয়াগুলো ভিন্ন ভিন্ন জনের দিকে ফিরেছে: তাসবীহ ফিরেছে আল্লাহর দিকে, আর সম্মান ও মর্যাদা দেওয়া ফিরেছে রাসূলের দিকে। উদাহরণটি ইঙ্গিত দেয়, পাঠক সাওওয়ালার শয়তান থেকে আমলার আল্লাহতে চলে যেতে পারেন, কোনো বিভ্রান্তি ছাড়াই। তাবারী নিজে আলিফে যবরের কিরাআতকেই সবচেয়ে সঠিক মনে করেন, কারণ শহরগুলোর কারীদের মধ্যে এটিই ব্যাপকভাবে প্রচলিত। তবে তিনি যোগ করেন, সব কিরাআতের অর্থ একটা জায়গায় এসে কাছাকাছি হয়ে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing Here Against Anyone",
+          "bn": "এখানে কারও বিরুদ্ধে কিছু নেই"
+        },
+        "p": [
+          {
+            "en": "Because the verse speaks of turning back, it must be said plainly what it does not do. It describes the people it describes, whether the hypocrites, as Ibn 'Abbas (RA) and at-Tabari read it, or those of the People of the Book whom Qatada had in view. It licenses nothing against any living person or community: not against Jews or Christians today, and not against any Muslim whose heart someone claims to read. It sets out no ruling on anyone, and this article draws none from it.",
+            "bn": "আয়াতটি পেছনে ফিরে যাওয়ার কথা বলে, তাই এটি কী করে না, তা স্পষ্ট করে বলা দরকার। আয়াত যাদের বর্ণনা দেয়, কেবল তাদেরই দেয়। তারা মুনাফিক হোক, যেমন ইবন আব্বাস (রাঃ) ও তাবারী পড়েছেন, কিংবা কাতাদার কথামতো আহলে কিতাবের সেই লোকেরা। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো অনুমতি দেয় না। আজকের ইহুদি বা খ্রিস্টানদের বিরুদ্ধে নয়, আর এমন কোনো মুসলিমের বিরুদ্ধেও নয়, যার অন্তর পড়ে ফেলার দাবি কেউ করে। আয়াতটি কারও ব্যাপারে কোনো বিধান দেয় না, আর এই লেখাও এ থেকে কোনো বিধান বের করে না।"
+          },
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it, and none is offered here. The next verse gives the cause in their own words, 'We will obey you in part of the matter', and adds that Allah knows what they conceal; 47:27 then turns to the hour when the angels take them. Within 47:25 itself the sequence is the warning: guidance became clear, then the turning was made to look fair, then hope was stretched out. The place to look for that sequence is your own heart.",
+            "bn": "এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি, তাই এখানেও কোনো হাদীস আনা হয়নি। পরের আয়াত তাদের নিজেদের কথায় কারণটা জানায়: কোনো কোনো ব্যাপারে আমরা তোমাদের কথা মানব। সঙ্গে বলে, তারা যা লুকায় আল্লাহ তা জানেন। তারপর ৪৭:২৭ আয়াত চলে যায় সেই মুহূর্তে, যখন ফেরেশতারা তাদের জান কবজ করবে। ৪৭:২৫ আয়াতের ভেতরেই ক্রমটা সতর্কবাণী: হিদায়াত স্পষ্ট হলো, তারপর ফিরে যাওয়াকে সুন্দর করে দেখানো হলো, তারপর আশা লম্বা করা হলো। এই ক্রম খুঁজতে হবে নিজের অন্তরেই।"
+          },
+          {
+            "en": "For a reader, the second verb is the harder to hear. Whoever is taken to give it, a lengthened hope is quiet. It does not argue against guidance; it only suggests that acting on it can wait. The verse does not name these people to satisfy curiosity about them. It sets their pattern beside the question of 47:24 about pondering the Qur'an, so that whoever reads can ask whether the adorning, or the stretched-out hope, has already begun in them.",
+            "bn": "পাঠকের কাছে দ্বিতীয় ক্রিয়াটিই শুনতে বেশি কঠিন। কর্তা যাকেই ধরা হোক, লম্বা আশা চুপচাপ কাজ করে। সে হিদায়াতের বিরুদ্ধে তর্ক করে না, শুধু কানে কানে বলে, মানাটা পরে হলেও চলবে। এই লোকদের নিয়ে কৌতূহল মেটানোর জন্য আয়াত তাদের কথা বলেনি। ৪৭:২৪ আয়াতে কুরআন নিয়ে চিন্তা করার যে প্রশ্ন, তার পাশেই আয়াত তাদের ধরনটা রেখে দেয়। যাতে যে পড়ে, সে নিজেকে জিজ্ঞেস করতে পারে: সাজিয়ে দেখানো কিংবা লম্বা আশা কি আমার ভেতরেও শুরু হয়ে গেছে?"
+          }
+        ]
+      }
+    ]
+  },
   "47:29": {
     "sections": [
       {

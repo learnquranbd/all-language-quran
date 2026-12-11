@@ -53949,6 +53949,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Ground your certainty in evidence from your Lord and act on it, and distrust any deed that looks good only because you already wanted it.",
     "lessonBn": "আপনার নিশ্চয়তাকে রবের দেওয়া প্রমাণের উপর দাঁড় করান এবং সে অনুযায়ী আমল করুন। আর যে কাজ শুধু আগে থেকে চাইছিলেন বলেই ভালো লাগে, তাকে সন্দেহের চোখে দেখুন।"
+  },
+  "47:25": {
+    "reflectionEn": "The verse does not describe people who never saw the way. It describes people to whom guidance had become clear, and who then walked backwards on their own heels. What moved them was no better argument. Satan made the turning look fair, and hope was stretched out before them: there is time, there is always later. The commentators differ over who these people were, and over who did the stretching, but the pattern needs no name to be recognised. Knowing the way does not protect a heart that keeps postponing. So the question for me is not whether I know the way. It is whether something I find attractive is quietly walking me back from it, while I tell myself there is plenty of time.",
+    "reflectionBn": "আয়াতটি এমন মানুষের কথা বলছে না, যারা পথ কখনো দেখেনি। বলছে তাদের কথা, যাদের সামনে হিদায়াত স্পষ্ট হয়ে গিয়েছিল, তারপরও তারা নিজের গোড়ালির উপর ভর করে পেছন দিকে হেঁটে গেছে। কোনো জোরালো যুক্তি তাদের ফেরায়নি। শয়তান ফিরে যাওয়াটাকে সুন্দর করে দেখিয়েছে, আর সামনে আশা লম্বা করে বিছিয়ে দেওয়া হয়েছে: সময় তো আছে, পরে দেখা যাবে। এরা কারা ছিল, আর আশা লম্বা করেছিল কে, তা নিয়ে তাফসীরকারদের মতভেদ আছে। কিন্তু ধরনটা চিনতে কোনো নামের দরকার পড়ে না। যে মন কেবল পিছিয়ে দেয়, পথ জানা থাকলেও তা তাকে বাঁচায় না। তাই আমার প্রশ্ন এটা নয় যে আমি পথ চিনি কি না। প্রশ্ন হলো, ভালো লাগে এমন কোনো কিছু কি আমাকে চুপচাপ সে পথ থেকে পেছনে টেনে নিচ্ছে, আর আমি নিজেকে বোঝাচ্ছি যে ফেরার অনেক সময় বাকি?",
+    "pointsEn": [
+      "What have I come to know clearly, and then set aside because acting on it felt costly?",
+      "Which wrong of mine has been made to look fair to me, and what softer name do I give it to keep it comfortable?",
+      "Where am I telling myself 'later', as if a long life had been promised to me?",
+      "Whose voice pulls me back, even in part of the matter, from what I already know to be right?",
+      "When I read about those who turned back, do I look at my own steps before I judge anyone else's?"
+    ],
+    "pointsBn": [
+      "কোন কথাটা আমি স্পষ্ট বুঝেছি, অথচ মানতে গেলে দাম দিতে হবে বলে সরিয়ে রেখেছি?",
+      "আমার কোন অন্যায়টা আমার চোখে সুন্দর হয়ে উঠেছে? সেটাকে আরামে রাখতে আমি কোন নরম নাম দিয়ে ডাকি?",
+      "কোথায় আমি নিজেকে বলছি 'পরে করব', যেন লম্বা হায়াতের ওয়াদা আমাকে দেওয়া হয়েছে?",
+      "কার কথা আমাকে, অন্তত কোনো কোনো ব্যাপারে হলেও, সঠিক বলে জানা পথ থেকে পেছনে টানে?",
+      "যারা পেছনে ফিরে গেছে তাদের কথা পড়ার সময় অন্যের বিচার করার আগে আমি কি নিজের পায়ের দিকে তাকাই?"
+    ],
+    "lessonEn": "Knowing the way is no shield on its own: watch for whatever makes a wrong look fair to you, and do not let the hope of long life delay your return.",
+    "lessonBn": "পথ জানা থাকাই যথেষ্ট রক্ষাকবচ নয়। যা কিছু অন্যায়কে আপনার চোখে সুন্দর করে তোলে, সে ব্যাপারে সজাগ থাকুন, আর লম্বা হায়াতের আশায় আল্লাহর দিকে ফেরা পিছিয়ে দেবেন না।"
   }
 };
 
