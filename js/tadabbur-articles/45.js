@@ -1659,6 +1659,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "45:31": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Other Arm of the Division",
+          "bn": "ভাগের অপর দিক"
+        },
+        "p": [
+          {
+            "en": "Wa-amma alladhina kafaru: and as for those who disbelieved. Twelve Arabic words complete a scene that opened in 45:28, where every nation kneels and is called to its record, and ran on through 45:29, where that record speaks about them in truth. Then 45:30 opened a division with fa-amma: as for those who believed and did righteous deeds, their Lord admits them into His mercy. This verse is the second arm of that division. Ibn Kathir, in the abridged English rendering, introduces the passage as Allah's judgement in His creation on the Day of Resurrection.",
+            "bn": "ওয়া আম্মাল্লাযীনা কাফারূ: আর যারা কুফরী করেছিল। আরবিতে বারোটি শব্দ, আর তা দিয়ে শেষ হচ্ছে এমন এক দৃশ্য, যা শুরু হয়েছিল ৪৫:২৮ আয়াতে। সেখানে প্রত্যেক জাতি নতজানু, প্রত্যেককে ডাকা হচ্ছে তার আমলনামার দিকে। ৪৫:২৯ আয়াতে সেই আমলনামা তাদের ব্যাপারে সত্য কথা বলে। তারপর ৪৫:৩০ আয়াত ফা-আম্মা দিয়ে একটা ভাগ শুরু করে: যারা ঈমান এনেছে আর নেক আমল করেছে, তাদের রব তাদেরকে নিজের রহমতে দাখিল করবেন। এ আয়াত সেই ভাগের দ্বিতীয় দিক। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ পুরো অংশটাকে পরিচয় করিয়ে দেয় কিয়ামতের দিন সৃষ্টির ব্যাপারে আল্লাহর ফায়সালা হিসেবে।"
+          },
+          {
+            "en": "The two arms are not built alike. For the believers, 45:30 states an outcome at once and calls it the clear attainment. For those who disbelieved, this verse states no outcome at all. It puts a question to them, then two charges in the past tense: you were arrogant, and you were a criminal people. The address runs on into 45:32, and what befalls them is told from 45:33 onward. Before anything is done to them, they are reminded of what had already been done for them: the verses had been recited to them.",
+            "bn": "দুই দিকের গড়ন এক রকম নয়। মুমিনদের বেলায় ৪৫:৩০ আয়াত সঙ্গে সঙ্গে পরিণতি জানিয়ে দেয়, আর সেটাকে বলে সুস্পষ্ট সাফল্য। কুফরকারীদের বেলায় এ আয়াত কোনো পরিণতির কথাই বলে না। বলে একটা প্রশ্ন, তারপর অতীতকালের দুটি অভিযোগ: তোমরা অহংকার করেছিলে, আর তোমরা ছিলে অপরাধী এক জাতি। এই সম্বোধন গড়িয়ে যায় ৪৫:৩২ আয়াত পর্যন্ত, আর তাদের কী ঘটবে তা আসে ৪৫:৩৩ থেকে। তাদের উপর কিছু করার আগে মনে করিয়ে দেওয়া হচ্ছে, তাদের জন্য আগেই কী করা হয়েছিল। আয়াতগুলো তাদের পড়ে শোনানো হয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Supplying It Will Be Said",
+          "bn": "উহ্য 'বলা হবে'"
+        },
+        "p": [
+          {
+            "en": "The verse moves from speaking about them, those who disbelieved, straight into speaking to them: were not My verses recited to you? All six Arabic commentaries fetched for it fill the gap with the same words. At-Tabari, al-Qurtubi, as-Sa'di and the Muyassar write fa-yuqalu lahum, so it will be said to them; al-Baghawi writes yuqalu lahum; Ibn Kathir writes that this is said to them. There is no disagreement here, and the bracketed words in the English translation do the same work.",
+            "bn": "আয়াতটি তাদের সম্পর্কে কথা বলতে বলতে, মানে যারা কুফরী করেছিল, হঠাৎ সরাসরি তাদেরকেই সম্বোধন করে: আমার আয়াত কি তোমাদের কাছে পড়ে শোনানো হয়নি? এ আয়াতের জন্য যে ছয়টি আরবি তাফসীর আনা হয়েছে, সবগুলো এই ফাঁক একই কথা দিয়ে পূরণ করে। তাবারী, কুরতুবী, সা'দী আর মুয়াসসার লেখেন ফা-ইউকালু লাহুম, অর্থাৎ তাদেরকে বলা হবে। বাগাভী লেখেন ইউকালু লাহুম। ইবন কাসীর লেখেন, তাদেরকে এ কথা বলা হবে। এখানে কোনো মতভেদ নেই। বাংলা অনুবাদের 'তাদেরকে বলা হবে' কথাটিও ঠিক এই কাজই করে।"
+          },
+          {
+            "en": "At-Tabari stops on a point of grammar this raises. Amma, as for, is answered by fa, so where is it? His answer: it is the fa inside a-fa-lam. Spelled out, the sentence would run fa-yuqalu lahum a-lam, so it is said to them: were not. Once yuqalu was dropped, the question's hamza, which must come first, took the front and the fa was set after it. He adds that the Arabs sometimes drop that fa altogether along with the verb, citing 3:106.",
+            "bn": "এখান থেকে একটা ব্যাকরণের প্রশ্ন ওঠে, আর তাবারী সেখানে থামেন। আম্মা শব্দের জবাবে ফা আসে, তাহলে এখানে সেটা কোথায়? তাঁর উত্তর: আফালাম শব্দের ভেতরের ফা-ই সেটা। পুরো বাক্য খুলে বললে হতো ফা-ইউকালু লাহুম আলাম, অর্থাৎ তাদেরকে বলা হবে: কি হয়নি? ইউকালু শব্দটি বাদ পড়ার পর প্রশ্নবোধক হামযা, যাকে বাক্যের শুরুতেই থাকতে হয়, সামনে চলে আসে, আর ফা বসে তার পরে। তিনি আরও বলেন, এমন জায়গায় ক্রিয়াপদের সঙ্গে আরবরা কখনো ফা-টাকেও পুরোপুরি ফেলে দেয়, আর দৃষ্টান্ত হিসেবে আনেন ৩:১০৬।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whom the Question Meets",
+          "bn": "প্রশ্নটা যাদের সামনে"
+        },
+        "p": [
+          {
+            "en": "Who are those who disbelieved? At-Tabari describes them as those who denied the oneness of Allah and refused to single Him out for divinity in this world. The Muyassar gives three marks: they denied that Allah is the true God, belied His messengers, and did not act by His law. As-Sa'di says simply that they disbelieved in Allah. The descriptions differ in detail but point the same way. The kufr in view is a refusal of Allah Himself and of the message He sent.",
+            "bn": "যারা কুফরী করেছিল, তারা কারা? তাবারীর বর্ণনায় তারা সেই লোক, যারা আল্লাহর একত্ব অস্বীকার করেছিল আর দুনিয়াতে উলূহিয়াতের জন্য একমাত্র তাঁকে মানতে রাজি হয়নি। মুয়াসসার তিনটি আলামত দেয়। তারা অস্বীকার করেছিল যে আল্লাহই সত্য ইলাহ, তাঁর রাসূলদের মিথ্যা বলেছিল, আর তাঁর শরীয়ত অনুযায়ী আমল করেনি। সা'দী সংক্ষেপে বলেন, তারা আল্লাহর সঙ্গে কুফরী করেছিল। খুঁটিনাটিতে বর্ণনাগুলো আলাদা, কিন্তু দিক একটাই। এখানে যে কুফরের কথা, তা খোদ আল্লাহকে আর তাঁর পাঠানো বার্তাকে প্রত্যাখ্যান।"
+          },
+          {
+            "en": "Two of the commentaries fix the time of the recitation. At-Tabari and the Muyassar both add fi al-dunya: were not My verses recited to you in the world? The question is asked on the Day, about a life already over. Ibn Kathir rephrases it with a name of Allah: were not the verses of ar-Rahman, the Most Merciful, read to you? In the verse itself the verses are ayati, My verses. The One whose record has just spoken now asks about His own words.",
+            "bn": "দুটি তাফসীর তিলাওয়াতের সময়টা নির্দিষ্ট করে দেয়। তাবারী আর মুয়াসসার দুজনেই যোগ করেন ফিদ-দুনইয়া: দুনিয়াতে কি আমার আয়াত তোমাদের পড়ে শোনানো হয়নি? প্রশ্নটা করা হচ্ছে সেই দিনে, এমন এক জীবন নিয়ে যা আগেই শেষ হয়ে গেছে। ইবন কাসীর প্রশ্নটা নতুন করে বলেন আল্লাহর একটি নাম জুড়ে: আর-রহমানের, পরম দয়াময়ের আয়াত কি তোমাদের পড়ে শোনানো হয়নি? আয়াতে শব্দটি আয়াতী, আমার আয়াত। যাঁর আমলনামা এইমাত্র কথা বলল, তিনিই এখন নিজের বাণীর কথা জিজ্ঞেস করছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Question Meant to Reproach",
+          "bn": "জানতে নয়, ভর্ৎসনায় প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi names the form: istifham tawbikh, a question of rebuke. Ibn Kathir and the Muyassar describe the words as said taqri'an wa tawbikhan, in reproach and rebuke, and as-Sa'di uses the same pair in the other order. None of them reads it as a request for information. The answer is already known to those who hear it, since they were the ones the verses were recited to. Its force lies in making them face a fact they cannot deny before the charges against them are named.",
+            "bn": "কুরতুবী প্রশ্নটার ধরন বলে দেন: ইসতিফহামু তাওবীখ, ভর্ৎসনার প্রশ্ন। ইবন কাসীর আর মুয়াসসার বলেন, কথাগুলো বলা হবে তাকরী'আন ওয়া তাওবীখান, তিরস্কার আর ভর্ৎসনা হিসেবে। সা'দীও একই জোড়া শব্দ ব্যবহার করেন, শুধু উল্টো ক্রমে। তাঁদের কেউই একে তথ্য জানতে চাওয়া প্রশ্ন হিসেবে পড়েন না। যাদেরকে জিজ্ঞেস করা হচ্ছে, উত্তরটা তারা আগে থেকেই জানে, কারণ আয়াতগুলো তাদেরকেই পড়ে শোনানো হয়েছিল। প্রশ্নের জোর এখানেই। অভিযোগ উচ্চারণের আগে তাদেরকে এমন এক সত্যের মুখোমুখি করা হচ্ছে, যা অস্বীকার করার উপায় তাদের নেই।"
+          },
+          {
+            "en": "The verb chosen for what reached them is tutla, recited. The verse does not say that the verses existed somewhere, or that they could have been found by someone who looked. It says they were recited to them, 'alaykum, addressed and heard. Ibn Kathir's paraphrase uses quri'at, read out. The point the question presses is that the message had come within reach. What follows in the verse is therefore not a story of people who never heard, but of people who heard and answered with pride.",
+            "bn": "তাদের কাছে যা পৌঁছেছিল, তার জন্য বেছে নেওয়া ক্রিয়াপদ তুতলা, পড়ে শোনানো হতো। আয়াত বলছে না যে আয়াতগুলো কোথাও ছিল, কিংবা কেউ খুঁজলে পেয়ে যেত। বলছে, সেগুলো তাদেরকে পড়ে শোনানো হয়েছিল, আলাইকুম, তোমাদের উদ্দেশে, তোমাদের কানে। ইবন কাসীর ব্যাখ্যায় বলেন কুরি'আত, পড়া হয়েছিল। প্রশ্ন যে কথার উপর চাপ দেয় তা হলো, বার্তা তাদের নাগালে এসে গিয়েছিল। তাই আয়াতের বাকি অংশ এমন লোকদের কাহিনি নয়, যারা কখনো শোনেনি। এ কাহিনি তাদের, যারা শুনেছিল আর জবাব দিয়েছিল অহংকার দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Proud Against Which Step",
+          "bn": "অহংকার কোন ধাপে আটকায়"
+        },
+        "p": [
+          {
+            "en": "Fa-stakbartum: and you were arrogant. The commentators name what the pride was set against. At-Tabari and the Muyassar say they were too proud to listen to the verses and to believe in them. Ibn Kathir says they were too proud to follow them, and turned away when they heard them. Al-Qurtubi says they were too proud to accept them. As-Sa'di puts three verbs together: you were proud towards them, you turned away, and you disbelieved in them.",
+            "bn": "ফাসতাকবারতুম: তখন তোমরা অহংকার করেছিলে। অহংকারটা কিসের বিরুদ্ধে ছিল, তাফসীরকারেরা তা নাম ধরে বলেন। তাবারী আর মুয়াসসারের মতে, আয়াত শুনতে আর তাতে ঈমান আনতে তারা নিজেদের বড় মনে করেছিল। ইবন কাসীর বলেন, আয়াত মেনে চলতে তারা অহংকার করেছিল, আর শোনার সময় মুখ ফিরিয়ে নিয়েছিল। কুরতুবীর কথায়, আয়াত কবুল করতে তারা অহংকার করেছিল। সা'দী তিনটি ক্রিয়া পাশাপাশি রাখেন: তোমরা আয়াতের সামনে অহংকার করেছ, মুখ ফিরিয়েছ, আর সেগুলোর সঙ্গে কুফরী করেছ।"
+          },
+          {
+            "en": "These are not rival readings, and none of the commentators argues against another. Laid side by side, they mark the steps a verse asks of its hearer: to listen, to accept, to believe, to follow. In their glosses pride can stop a person at any one of them. At-Tabari's wording has them too proud even to listen; Ibn Kathir's has them hearing and then turning away. Both fit the verse, which says only that the recitation came and pride answered it.",
+            "bn": "এগুলো পরস্পরবিরোধী ব্যাখ্যা নয়, আর কোনো তাফসীরকার অন্যজনের বিরুদ্ধে যুক্তিও দেন না। পাশাপাশি রাখলে দেখা যায়, একটা আয়াত তার শ্রোতার কাছে কয়েকটি ধাপ চায়: শোনা, কবুল করা, ঈমান আনা, মেনে চলা। তাঁদের ব্যাখ্যায় অহংকার মানুষকে যেকোনো একটি ধাপেই আটকে দিতে পারে। তাবারীর ভাষায় তারা শুনতেই রাজি ছিল না। ইবন কাসীরের ভাষায় তারা শুনেছে, তারপর মুখ ফিরিয়েছে। দুটোই আয়াতের সঙ্গে মেলে, কারণ আয়াত শুধু এটুকু বলে যে তিলাওয়াত এসেছিল আর অহংকার তার জবাব দিয়েছিল।"
+          },
+          {
+            "en": "The surah has drawn this figure before. In 45:8 a man hears Allah's verses recited to him and then persists in arrogance as if he had not heard them. There the scene is this world; here it is the Day, and the same pairing of recitation and pride is held up to those who chose it. The Day does not introduce a new charge. It returns to them the very response they gave while the verses were still reaching them.",
+            "bn": "এই ছবি সূরাটি আগেও এঁকেছে। ৪৫:৮ আয়াতে এক লোক তার সামনে পড়া আল্লাহর আয়াত শোনে, তারপর এমনভাবে অহংকারে অটল থাকে যেন সে শোনেইনি। সেখানে দৃশ্যটা এই দুনিয়ার, আর এখানে কিয়ামতের দিনের। তিলাওয়াত আর অহংকারের সেই একই জোড়া এখন তুলে ধরা হচ্ছে তাদের সামনে, যারা তা বেছে নিয়েছিল। সেদিন নতুন কোনো অভিযোগ আনা হয় না। আয়াত যখন তাদের কাছে পৌঁছাচ্ছিল, তখন তারা যে জবাব দিয়েছিল, সেটাই তাদের কাছে ফিরিয়ে দেওয়া হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The One Who Earns His Crime",
+          "bn": "যে নিজের অপরাধ নিজে কামায়"
+        },
+        "p": [
+          {
+            "en": "Wa-kuntum qawman mujrimin: and you were a criminal people. Al-Qurtubi explains the word from its root. The Arabs say of a man, fulan jarimatu ahlihi, so-and-so is his family's jarima, when he is the one who earns for them. The mujrim, then, is one who has made himself earn sins. He adds a verse: Shall We then treat the Muslims like the mujrimin? (68:35). There the mujrim stands as the opposite of the Muslim, so here, he concludes, it means one whose sin is disbelief.",
+            "bn": "ওয়া কুনতুম কাওমান মুজরিমীন: আর তোমরা ছিলে অপরাধী এক জাতি। কুরতুবী শব্দটার ব্যাখ্যা দেন তার মূল থেকে। আরবরা কোনো লোক সম্পর্কে বলে, ফুলানুন জারীমাতু আহলিহী, অমুক তার পরিবারের জারীমা, যখন সে-ই তাদের জন্য উপার্জন করে। তাহলে মুজরিম সেই লোক, যে নিজের জন্য গুনাহ কামিয়েছে। এর সঙ্গে তিনি একটি আয়াত আনেন: আমি কি মুসলিমদেরকে মুজরিমদের মতো গণ্য করব? (৬৮:৩৫)। সেখানে মুজরিম মুসলিমের বিপরীত। তাই তাঁর সিদ্ধান্ত, এখানে শব্দটির অর্থ সেই লোক, যার গুনাহ হলো কুফর।"
+          },
+          {
+            "en": "The others take the word in the same direction. At-Tabari: a people who earned sins and disbelief in Allah, who did not believe in a return and did not believe in reward or punishment. The Muyassar calls them mushrikin who earned sins and did not believe in reward or punishment. Al-Baghawi gives two words, mutakabbirin kafirin, arrogant and disbelieving, folding the pride of the previous clause into the name. Ibn Kathir says they were criminals in their deeds, along with the denial their hearts contained.",
+            "bn": "অন্যরাও শব্দটাকে একই দিকে নেন। তাবারী বলেন, তারা এমন জাতি, যারা গুনাহ আর আল্লাহর সঙ্গে কুফরী কামিয়েছিল, পুনরুত্থানে বিশ্বাস করত না, সওয়াব বা শাস্তিতেও বিশ্বাস করত না। মুয়াসসার তাদেরকে বলে মুশরিক, যারা গুনাহ কামাত আর সওয়াব-শাস্তিতে ঈমান রাখত না। বাগাভী দেন মাত্র দুটি শব্দ, মুতাকাব্বিরীন কাফিরীন, অহংকারী ও কাফির। আগের বাক্যের অহংকারকে তিনি এই নামের ভেতরেই গেঁথে দেন। ইবন কাসীর বলেন, তারা অপরাধী ছিল তাদের কাজে, তার সঙ্গে ছিল অন্তরে লুকানো অস্বীকার।"
+          },
+          {
+            "en": "Read together, these glosses place the crime in two places at once. Ibn Kathir names both outright, the deeds and the heart. At-Tabari sets the earning of sins beside the refusal to believe in the return. The Muyassar and at-Tabari both tie it to disbelief in reward and punishment, which sits close to the doubt about the Hour that the next verse quotes from them. On these readings mujrimin is not a word for one bad act. It describes a people whose deeds and whose denial fed each other.",
+            "bn": "ব্যাখ্যাগুলো একসঙ্গে পড়লে দেখা যায়, অপরাধটা একসঙ্গে দুই জায়গায়। ইবন কাসীর সরাসরি দুটোরই নাম নেন: কাজ আর অন্তর। তাবারী গুনাহ কামানোর পাশে রাখেন পুনরুত্থানে বিশ্বাস না করাকে। মুয়াসসার আর তাবারী দুজনেই একে বেঁধে দেন সওয়াব ও শাস্তিতে অবিশ্বাসের সঙ্গে, আর এটা পরের আয়াতে উদ্ধৃত কিয়ামত নিয়ে তাদের সন্দেহের খুব কাছাকাছি। এই ব্যাখ্যা অনুযায়ী মুজরিমীন কোনো একটা মন্দ কাজের নাম নয়। এ শব্দ এমন এক জাতির বর্ণনা, যাদের আমল আর অস্বীকার একে অপরকে পুষ্ট করেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Greatest Gift Refused",
+          "bn": "সবচেয়ে বড় নিয়ামত প্রত্যাখ্যান"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di alone says what the recited verses had done for them. They had pointed you, he writes, to what sets you right and forbidden you what harms you, and they were the greatest blessing that reached you, had you been granted success in taking it. Then come his three verbs of refusal. Then his verdict: so you committed the greatest offence, wa-ajramtum ashadd al-jurm, and you perpetrated the gravest crime. His verb is built on the same root as mujrimin.",
+            "bn": "পড়ে শোনানো আয়াতগুলো তাদের জন্য কী করেছিল, তা বলেন শুধু সা'দী। তিনি লেখেন, যাতে তোমাদের কল্যাণ, আয়াতগুলো সেদিকে তোমাদের পথ দেখিয়েছিল, আর যাতে তোমাদের ক্ষতি, তা থেকে নিষেধ করেছিল। তোমাদের কাছে যত নিয়ামত পৌঁছেছে, এগুলো ছিল তার মধ্যে সবচেয়ে বড়, যদি তা গ্রহণের তাওফীক তোমাদের হতো। এরপর আসে প্রত্যাখ্যানের সেই তিনটি ক্রিয়া। তারপর তাঁর রায়: ফলে তোমরা সবচেয়ে বড় অন্যায় করেছ, ওয়া আজরামতুম আশাদ্দাল জুরম, সবচেয়ে গুরুতর অপরাধ করেছ। তাঁর এই ক্রিয়াপদ মুজরিমীন শব্দের একই মূল থেকে গড়া।"
+          },
+          {
+            "en": "On his reading the size of the crime follows the size of what was refused. The verses were not a burden laid on them but the largest good that had come their way, and turning from the largest good is the largest wrong. He closes with fa-l-yawma tujzawna ma kuntum ta'malun, so today you are recompensed for what you used to do, the words of 45:28 brought back. The question, the charges and the recompense are tied, in his few lines, into one account.",
+            "bn": "তাঁর ব্যাখ্যায় অপরাধ কত বড়, তা মাপা হয় প্রত্যাখ্যান করা জিনিসটা কত বড় ছিল তা দিয়ে। আয়াতগুলো তাদের ঘাড়ে চাপানো বোঝা ছিল না। ছিল তাদের কাছে আসা সবচেয়ে বড় কল্যাণ। আর সবচেয়ে বড় কল্যাণ থেকে মুখ ফেরানোই সবচেয়ে বড় অন্যায়। তিনি শেষ করেন ফাল-ইয়াওমা তুজযাওনা মা কুনতুম তা'মালূন দিয়ে, অর্থাৎ আজ তোমাদেরকে প্রতিফল দেওয়া হবে তোমরা যা করতে তার। এ হলো ৪৫:২৮ আয়াতের কথাই, আবার ফিরে আসা। তাঁর কয়েক লাইনের ভেতরে প্রশ্ন, অভিযোগ আর প্রতিফল একই হিসাবে বাঁধা পড়ে যায়।"
+          },
+          {
+            "en": "No hadith is attached to this verse in any of the commentaries fetched for it. The two narrations Ibn Kathir quotes in the same stretch of his commentary belong to the verses beside it: one, on Allah's mercy, to 45:30, and the other, on being forgotten as one forgot, to 45:34. They are left to those verses. What this verse offers is carried by its own words and by the commentators' reading of them, and that is enough to work with.",
+            "bn": "এ আয়াতের জন্য আনা কোনো তাফসীরেই আয়াতটির সঙ্গে কোনো হাদীস যুক্ত নেই। ইবন কাসীর তাঁর তাফসীরের এই অংশে যে দুটি বর্ণনা আনেন, সেগুলো পাশের আয়াতগুলোর। এর একটি আল্লাহর রহমত নিয়ে, সেটা ৪৫:৩০ আয়াতের। অন্যটি যে যেমন ভুলেছিল তাকে তেমন ভুলে যাওয়া নিয়ে, সেটা ৪৫:৩৪ আয়াতের। সেগুলো সেই আয়াতগুলোর জন্যই রেখে দেওয়া হলো। এ আয়াত যা দেয়, তা বহন করে তার নিজের শব্দ আর সেই শব্দের ব্যাপারে তাফসীরকারদের ব্যাখ্যা। কাজ করার জন্য এটুকুই যথেষ্ট।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heard by the Reader Today",
+          "bn": "জীবিত কারও উপর রায় নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what will be said on the Day to those who disbelieved, whom at-Tabari identifies as those who denied the oneness of Allah. It names no one now living. It gives no reader licence to point at a neighbour, a relative, a colleague or any community and call them the criminal people of this verse. Where anyone ends is for Allah to judge. The verse is His speech about His Day, not a label handed out for use.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি বর্ণনা করে, সেই দিন যারা কুফরী করেছিল তাদেরকে কী বলা হবে। তাবারী তাদের পরিচয় দেন আল্লাহর একত্ব অস্বীকারকারী হিসেবে। আজ বেঁচে থাকা কারও নাম আয়াতে নেই। প্রতিবেশী, আত্মীয়, সহকর্মী বা কোনো সম্প্রদায়ের দিকে আঙুল তুলে তাদেরকে এ আয়াতের অপরাধী জাতি বলার কোনো অনুমতি এ আয়াত কোনো পাঠককে দেয় না। কে কোথায় পৌঁছাবে, সে ফায়সালা আল্লাহর। আয়াতটি তাঁর দিন সম্পর্কে তাঁরই বাণী, কারও গায়ে সাঁটার লেবেল নয়।"
+          },
+          {
+            "en": "What the verse can do for a believer is narrower and more useful. The verses are still being recited, in prayer, in a lesson, on a phone in a quiet room. The commentators named the steps pride can block: listening, accepting, believing, following. A reader can test each without making himself the subject of this verse. Do I listen, or let the recitation pass as sound? When a verse asks me to change, do I accept it or turn aside?",
+            "bn": "একজন মুমিনের জন্য আয়াতটি যা করতে পারে, তা আরও সীমিত, তবে বেশি কাজের। আয়াত এখনো পড়ে শোনানো হচ্ছে, নামাযে, দারসে, নিরিবিলি ঘরে ফোনের পর্দায়। তাফসীরকারেরা সেই ধাপগুলোর নাম বলে দিয়েছেন, যেখানে অহংকার আটকে দিতে পারে: শোনা, কবুল করা, ঈমান আনা, মেনে চলা। নিজেকে এ আয়াতের লক্ষ্য না বানিয়েও প্রত্যেক পাঠক এগুলো যাচাই করতে পারেন। আমি কি মন দিয়ে শুনি, নাকি তিলাওয়াতকে শুধু আওয়াজ হয়ে চলে যেতে দিই? কোনো আয়াত যখন আমাকে বদলাতে বলে, আমি কি তা কবুল করি, নাকি পাশ কাটিয়ে যাই?"
+          },
+          {
+            "en": "As-Sa'di's line gives the test its weight. If the verses are the greatest blessing that reaches a person, then the question on the Day is also a question about gratitude. It asks what was done with the largest gift ever placed within reach. A believer who hears the verse now still has time to answer it with deeds rather than with words on the Day, and to let each recitation that reaches him find him listening.",
+            "bn": "সা'দীর কথা এই যাচাইকে ভারী করে তোলে। আয়াত যদি মানুষের কাছে পৌঁছানো সবচেয়ে বড় নিয়ামত হয়, তবে সেদিনের প্রশ্নটা শোকরেরও প্রশ্ন। প্রশ্নটা জানতে চায়, নাগালের মধ্যে রাখা সবচেয়ে বড় উপহারটা নিয়ে কী করা হয়েছিল। যে মুমিন আজ আয়াতটি শুনছেন, তাঁর হাতে এখনো সময় আছে। সেদিন মুখের কথা দিয়ে নয়, আজই আমল দিয়ে তিনি এ প্রশ্নের জবাব দিতে পারেন, আর এমনভাবে বাঁচতে পারেন যে প্রতিটি তিলাওয়াত তাঁকে মনোযোগী অবস্থায় পায়।"
+          }
+        ]
+      }
+    ]
+  },
   "45:32": {
     "sections": [
       {

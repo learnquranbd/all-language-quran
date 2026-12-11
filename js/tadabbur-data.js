@@ -53749,6 +53749,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Read the promise and the warning together; let the warning steer your own deeds while you can still choose, and never use it to name who others will be.",
     "lessonBn": "প্রতিশ্রুতি আর সতর্কবাণী একসঙ্গে পড়ুন। বেছে নেওয়ার সময় থাকতে থাকতে সতর্কবাণী দিয়ে নিজের আমল ঠিক করুন, আর তা দিয়ে কখনো ঠিক করে দেবেন না অন্যেরা কোথায় যাবে।"
+  },
+  "45:31": {
+    "reflectionEn": "On the Day every nation kneels, the believers are taken into His mercy in one short line. The others are not sentenced first. They are asked a question: were not My verses recited to you? The verses had not been hidden from them. They were read aloud in the world, within their hearing. What stood between them and the verses was not distance but pride: too proud to listen, to believe, to follow. Then comes the name for what that made them, a people of crimes. The question is put on that Day to those who refused. It reaches me now, while the verses are still being recited. When I hear them, what do I actually do with them?",
+    "reflectionBn": "যেদিন প্রত্যেক জাতি নতজানু হয়ে থাকবে, সেদিন মুমিনদের কথা এক ছোট্ট বাক্যে শেষ: রব তাদেরকে নিজের রহমতে ঢুকিয়ে নেবেন। অন্যদের বেলায় আগে রায় আসে না, আসে একটা প্রশ্ন: আমার আয়াত কি তোমাদের কাছে পড়ে শোনানো হয়নি? আয়াতগুলো তাদের কাছ থেকে লুকিয়ে রাখা হয়নি। দুনিয়াতে তাদের কানের কাছেই সেগুলো পড়া হয়েছে। মাঝখানে দূরত্ব ছিল না, ছিল অহংকার। শুনতে, বিশ্বাস করতে, মেনে চলতে তারা নিজেদের বড় ভেবেছে। তারপর আসে সেই নাম, যা ওই অহংকার তাদের বানিয়েছিল: অপরাধী এক জাতি। প্রশ্নটা সেদিন করা হবে তাদেরকে, যারা মুখ ফিরিয়েছিল। কিন্তু আমার কাছে তা পৌঁছে যাচ্ছে আজই, যখন আয়াতগুলো এখনো পড়ে শোনানো হচ্ছে। শোনার পর আমি আসলে সেগুলো নিয়ে কী করি?",
+    "pointsEn": [
+      "When did I last hear a verse recited and let it pass without asking what it wanted of me?",
+      "Is there a verse I already know I am not following, and what kind of pride keeps me from it?",
+      "Do I let the Qur'an stop at my ears as sound, or do I let it reach belief and then my deeds?",
+      "If I were asked today what I did with the verses I have heard this year, what would I answer?",
+      "Where do I turn away the moment a reminder touches something I do not want to change?"
+    ],
+    "pointsBn": [
+      "শেষ কবে একটা আয়াত পড়া শুনে আমি তা পার হয়ে গেছি, অথচ একবারও ভাবিনি আয়াতটা আমার কাছে কী চায়?",
+      "এমন কোনো আয়াত কি আছে, যা আমি মানছি না বলে নিজেই জানি? কোন ধরনের অহংকার আমাকে তা থেকে আটকে রাখে?",
+      "কুরআনকে আমি কি শুধু কানের আওয়াজ হয়ে থেমে যেতে দিই, নাকি তাকে ঈমান পর্যন্ত, তারপর আমল পর্যন্ত পৌঁছাতে দিই?",
+      "আজ যদি আমাকে জিজ্ঞেস করা হয়, এ বছর যত আয়াত শুনেছি সেগুলো নিয়ে কী করেছি, আমার জবাব কী হবে?",
+      "কোনো নসিহত যখন এমন কিছুতে হাত দেয় যা আমি বদলাতে চাই না, তখন কোথায় আমি সঙ্গে সঙ্গে মুখ ফিরিয়ে নিই?"
+    ],
+    "lessonEn": "Allah's verses are recited to you now: meet them with listening, belief and obedience rather than pride, so that the Day's question finds you with an answer.",
+    "lessonBn": "আল্লাহর আয়াত আজই আপনাকে পড়ে শোনানো হচ্ছে। অহংকার নয়, মনোযোগ, ঈমান আর আনুগত্য নিয়ে সেগুলো গ্রহণ করুন, যাতে সেদিনের প্রশ্নের সামনে আপনার কাছে জবাব থাকে।"
   }
 };
 
