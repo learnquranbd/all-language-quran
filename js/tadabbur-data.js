@@ -58353,6 +58353,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Gathering wealth is not the fault this verse names; gathering and counting it while Allah's due and the good it could do go unpaid is.",
     "lessonBn": "সম্পদ জমানো নিজে এ আয়াতের দোষ নয়। দোষ হলো জমিয়ে জমিয়ে গোনা, অথচ আল্লাহর হক আর এ সম্পদ দিয়ে যে ভালো হতে পারত, তা আদায় না করা।"
+  },
+  "111:5": {
+    "reflectionEn": "The surah closes on a neck. Where a woman of rank might wear a necklace, the verse places a rope of twisted fibre. Those who explain it differ over what the rope is, palm fibre or iron, and over when it is tied, in this life or in the Fire. One reading sees her gathering wrongs on her back as one gathers firewood, with a rope already waiting for her neck. The verse speaks of one woman of that time, and it licenses nothing against any woman or family today. It does put a question to me. What am I gathering, day after day, and what am I fastening around my own neck by carrying it?",
+    "reflectionBn": "সূরাটি শেষ হয় একটি গলায় এসে। সম্ভ্রান্ত নারী যেখানে হার পরেন, আয়াত সেখানে রাখে পাকানো আঁশের দড়ি। ব্যাখ্যাকারেরা মতভেদ করেছেন দড়িটা কিসের, খেজুর-আঁশের না লোহার, তা নিয়ে। কখন তা বাঁধা হবে, এই জীবনে না আগুনে, তা নিয়েও। এক ব্যাখ্যায় তাকে দেখা যায় এমনভাবে, যেন কেউ পিঠে লাকড়ি জড়ো করছে, অথচ সে জড়ো করছে গুনাহ, আর তার গলার দড়ি আগে থেকেই তৈরি। আয়াতটি সে যুগের একজন নারীর কথা বলে। আজকের কোনো নারী বা কোনো পরিবারের বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না। তবে আমার কাছে একটা প্রশ্ন রেখে যায়। দিনের পর দিন আমি কী জড়ো করছি? আর তা বয়ে বেড়াতে গিয়ে নিজের গলায় কী বেঁধে নিচ্ছি?",
+    "pointsEn": [
+      "What have I been gathering lately, in words, habits or grudges, that I would not want fastened to me?",
+      "Is there something I treat as an ornament, a possession or a status, that I have put to work against what is right?",
+      "When a verse describes the end of someone who opposed the truth, do I look first at myself, or at the people I already dislike?",
+      "Whose hardship have I made heavier by what I said about them or placed in their path?",
+      "What would it take for me to set down one burden this week before it sets around my neck?"
+    ],
+    "pointsBn": [
+      "কথায়, অভ্যাসে বা মনের ক্ষোভে ইদানীং আমি কী জমিয়েছি, যা নিজের গায়ে বাঁধা দেখতে চাইব না?",
+      "আমার কোনো সম্পদ বা মর্যাদা, যাকে আমি অলংকারের মতো দেখি, তা কি কখনো সঠিক পথের বিরুদ্ধে কাজে লাগিয়েছি?",
+      "সত্যের বিরোধিতাকারী কারও পরিণতির বর্ণনা পড়লে আমি কি আগে নিজের দিকে তাকাই, নাকি যাদের আগে থেকেই অপছন্দ করি তাদের দিকে?",
+      "আমার বলা কোনো কথা বা কারও পথে রাখা কোনো বাধা কি কারও কষ্ট আরও ভারী করেছে?",
+      "এ সপ্তাহে একটা বোঝা গলায় চেপে বসার আগেই নামিয়ে রাখতে আমার কী করা দরকার?"
+    ],
+    "lessonEn": "What you gather in life is what you carry: guard what you collect and never use your wealth or standing against the truth; the verse condemns no one living.",
+    "lessonBn": "জীবনে যা জড়ো করবেন, তা-ই বয়ে বেড়াতে হবে। তাই কী জমাচ্ছেন সে ব্যাপারে সতর্ক থাকুন, আর নিজের সম্পদ বা মর্যাদা সত্যের বিরুদ্ধে কাজে লাগাবেন না। আয়াতটি আজকের কাউকে দোষী সাব্যস্ত করে না।"
   }
 };
 

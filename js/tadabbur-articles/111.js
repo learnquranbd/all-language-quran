@@ -298,5 +298,145 @@ Object.assign(TADABBUR_ARTICLES, {
         ]
       }
     ]
+  },
+  "111:5": {
+    "sections": [
+      {
+        "h": {
+          "en": "Five Words on Her Neck",
+          "bn": "তার গলায় পাঁচটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Fi jidiha hablun min masad: on her neck, a rope of masad. The verse has five Arabic words: fi, on or in; jidiha, her neck; hablun, a rope; min, of; and masad, the word the commentators argue over. At-Tabari glosses jid as the neck and notes that the Arabs call the neck jid, citing a line of Dhu r-Rumma. Al-Qurtubi does the same with a line of Imru' al-Qays that likens a woman's neck to the neck of a white gazelle. Ibn Zayd, in at-Tabari's chain, uses the everyday word: fi raqabatiha, on her neck.",
+            "bn": "ফী জীদিহা হাবলুম মিম মাসাদ: তার গলায় মাসাদের একটি দড়ি। আয়াতে আরবি শব্দ পাঁচটি। ফী মানে উপরে বা ভেতরে, জীদিহা তার গলা, হাবলুন দড়ি, মিন অর্থ থেকে বা দিয়ে তৈরি, আর মাসাদ। তাফসীরকারদের মতভেদ এই শেষ শব্দটিকে ঘিরে। তাবারী জীদ-এর অর্থ করেন গলা, আর বলেন আরবরা গলাকে জীদ বলে। সাক্ষী হিসেবে আনেন যুর-রুম্মার একটি পঙ্‌ক্তি। কুরতুবীও একই কাজ করেন ইমরুল কায়সের এক পঙ্‌ক্তি দিয়ে, যেখানে এক নারীর গলাকে তুলনা করা হয়েছে সাদা হরিণের গলার সঙ্গে। তাবারীর সনদে ইবন যায়দ ব্যবহার করেন রোজকার শব্দটি: ফী রাকাবাতিহা, তার গলায়।"
+          },
+          {
+            "en": "The woman is the one named in the verse before. 111:4 reads: and his wife, the carrier of firewood, and 111:5 completes the sentence by saying what hangs on her neck. Ibn Kathir names her: Umm Jamil, 'Arwa bint Harb ibn Umayya, the sister of Abu Sufyan, one of the leading women of Quraysh, who supported her husband in his disbelief, rejection and obstinacy. What carrier of firewood means is the business of 111:4, and the occasion of the surah belongs to 111:1. This article stays with the rope: what it is made of, and when it is tied.",
+            "bn": "নারীটি সেই, যার কথা আগের আয়াতে এসেছে। ১১১:৪ বলে: আর তার স্ত্রী, যে লাকড়ি বহন করে। ১১১:৫ সেই বাক্যটিই শেষ করে, তার গলায় কী ঝুলছে তা জানিয়ে। ইবন কাসীর তার পরিচয় দেন। তার নাম উম্মু জামীল, আরওয়া বিনতে হারব ইবন উমাইয়া, আবু সুফিয়ানের বোন। কুরাইশের নেতৃস্থানীয় নারীদের একজন, যে কুফর, অস্বীকার আর জেদে স্বামীর পাশে দাঁড়িয়েছিল। লাকড়ি বহনের অর্থ কী, তা ১১১:৪ আয়াতের আলোচনা। আর সূরা নাজিলের প্রেক্ষাপট ১১১:১ আয়াতের বিষয়। এ লেখা থাকবে দড়িটা নিয়েই: তা কী দিয়ে তৈরি, আর কখন বাঁধা হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fibre, Tree or Iron Chain",
+          "bn": "আঁশ, গাছ, না লোহার শিকল"
+        },
+        "p": [
+          {
+            "en": "The first answer is palm fibre. Ibn Kathir quotes at-Tabari's chain to ash-Sha'bi: al-masad is al-lif, fibre. Al-Baghawi gives the same from ash-Sha'bi and Muqatil, and al-Qurtubi's own first gloss is of fibre, backed by a line of an-Nabigha. Al-Qurtubi adds that such a rope may also be made of camel hides or camel hair, and reports Abu 'Ubayda's view that it is a rope of wool. Al-Jawhari, quoted by Ibn Kathir, defines masad as fibre and also as a rope of fibre or palm leaves.",
+            "bn": "প্রথম উত্তর খেজুর গাছের আঁশ। ইবন কাসীর তাবারীর সনদে শা'বী থেকে উদ্ধৃত করেন: আল-মাসাদ হলো আল-লীফ, অর্থাৎ আঁশ। বাগাভী একই কথা আনেন শা'বী ও মুকাতিল থেকে। কুরতুবী নিজেও প্রথমে অর্থ করেন আঁশ, আর তার পক্ষে আনেন নাবিগার একটি পঙ্‌ক্তি। তিনি যোগ করেন, এমন দড়ি উটের চামড়া বা উটের পশম দিয়েও হতে পারে। আবু উবাইদার মতও তিনি জানান: পশমের দড়ি। ইবন কাসীরের উদ্ধৃতিতে জাওহারী বলেন, মাসাদ মানে আঁশ, আবার আঁশ বা খেজুর পাতার দড়িও।"
+          },
+          {
+            "en": "A second group ties the word to place and plant. At-Tabari's chain through al-'Awfi has Ibn 'Abbas saying: they are ropes found at Makka. Ad-Dahhak, in the same chapter, says: a rope of trees, the rope she used to gather firewood with. Ibn Zayd speaks of ropes from a tree that grows in Yemen and has masad, which used to be twisted; al-Baghawi reports him with a tree in Yemen called masad, and al-Qurtubi gives the Yemeni tree to al-Hasan. The same report then adds, each with it is said, two more sayings: masad is the stick in a pulley, and masad is a necklace of cowrie shells.",
+            "bn": "দ্বিতীয় একদল শব্দটিকে জুড়ে দেন জায়গা আর গাছের সঙ্গে। আওফীর সূত্রে তাবারীর সনদে ইবন আব্বাস বলেন: এগুলো মক্কায় পাওয়া যায় এমন দড়ি। একই অধ্যায়ে দাহহাক বলেন: গাছের দড়ি, সেই দড়ি যা দিয়ে সে লাকড়ি কুড়াত। ইবন যায়দ বলেন ইয়ামানে জন্মানো এক গাছের দড়ির কথা, যার মাসাদ আছে আর যা পাকানো হতো। বাগাভীর বর্ণনায় ইবন যায়দ বলেন, ইয়ামানের একটি গাছ, যার নাম মাসাদ। আর কুরতুবী ইয়ামানের গাছের কথাটি দেন হাসানের নামে। একই বর্ণনায় এরপর 'বলা হয়' দিয়ে আরও দুটি কথা আসে: মাসাদ হলো কপিকলের লাঠি, আবার মাসাদ হলো কড়ির মালা।"
+          },
+          {
+            "en": "The third group hears iron. 'Urwa ibn az-Zubayr, in three of at-Tabari's chains, says: a chain whose length is seventy cubits, and in one of them, a chain of iron. Mujahid, through al-A'mash, says simply: of iron. Through other chains Mujahid makes it the iron rod of a pulley, and 'Ikrima the iron in the middle of the pulley. Ibn Kathir has Mujahid call it a collar of iron, asking: do you not see that the Arabs call the pulley masad? Al-Baghawi gives the seventy-cubit chain to Ibn 'Abbas and 'Urwa, entering at her mouth and leaving below, the rest of it around her neck.",
+            "bn": "তৃতীয় দল শব্দটির মধ্যে শোনেন লোহার আওয়াজ। তাবারীর তিনটি সনদে উরওয়া ইবনুয যুবাইর বলেন: এমন শিকল, যার দৈর্ঘ্য সত্তর হাত। এর একটিতে আছে, লোহার শিকল। আ'মাশের সূত্রে মুজাহিদ শুধু বলেন: লোহার তৈরি। অন্য সনদগুলোতে মুজাহিদ একে বলেন কপিকলের লোহার দণ্ড, আর ইকরিমা বলেন কপিকলের মাঝখানের লোহা। ইবন কাসীরের বর্ণনায় মুজাহিদ একে বলেন লোহার বেড়ি, আর প্রশ্ন রাখেন: আরবরা কপিকলকে মাসাদ বলে, দেখো না? বাগাভী সত্তর হাতের শিকলের কথাটি দেন ইবন আব্বাস ও উরওয়ার নামে। তা তার মুখ দিয়ে ঢুকে নিচ দিয়ে বের হবে, আর বাকিটা জড়ানো থাকবে গলায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Twisted From Many Strands",
+          "bn": "নানা আঁশে পাকানো দড়ি"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does not leave the list hanging. The most correct of these sayings to him is that it is a rope gathered from different kinds, and that, he says, is why the people of interpretation differed over it. His evidence is a rajaz line about a masad twisted from she-camels: the poet made its twisting from various things. So too the masad on the neck of Abu Lahab's wife, he says, was twisted from various things, of fibre, iron and bark, and set on her neck as a collar like a necklace of cowries.",
+            "bn": "তাবারী তালিকাটা ঝুলিয়ে রেখে যান না। তাঁর কাছে সবচেয়ে সঠিক কথা হলো, এটি নানা রকম জিনিস মিলিয়ে তৈরি দড়ি। তিনি বলেন, এ কারণেই ব্যাখ্যাকারেরা এর অর্থে ভিন্ন ভিন্ন কথা বলেছেন। প্রমাণ হিসেবে আনেন রাজায ছন্দের একটি পঙ্‌ক্তি, যেখানে উটনীর চামড়া থেকে পাকানো মাসাদের কথা আছে। কবি তার পাক দিয়েছেন নানা জিনিস থেকে। তাবারী বলেন, আবু লাহাবের স্ত্রীর গলার মাসাদও তেমনি পাকানো হয়েছে নানা জিনিসে: আঁশ, লোহা আর গাছের বাকল দিয়ে। আর তা তার গলায় পরানো হয়েছে কড়ির মালার মতো বেড়ি করে।"
+          },
+          {
+            "en": "The root supports his reading. Al-Qurtubi, giving al-Jawhari, explains masad as twisting: masada hablahu is said of a man who twists his rope well, and a beast is mamsud when its frame is tightly knit. Al-Baghawi says masad is whatever is twisted and made firm, of any material, so that the chain on her neck was twisted firmly out of iron. Ma'arif al-Qur'an, citing al-Qamus, separates masd, with a still s, the act of twisting rope tightly, from masad, fibres, and lists ropes of palm fibre beside a coil formed by winding iron strands together.",
+            "bn": "শব্দের মূলও তাঁর পড়াকে সমর্থন করে। কুরতুবী জাওহারীর বরাতে বলেন, মাসাদ মানে পাকানো। কেউ নিজের দড়ি ভালো করে পাকালে বলা হয় মাসাদা হাবলাহু। আর যে পশুর শরীর মজবুত করে গাঁথা, তাকে বলা হয় মামসূদ। বাগাভী বলেন, যেকোনো জিনিস দিয়ে পাকিয়ে মজবুত করা হয়েছে এমন সবকিছুই মাসাদ। তাই তার গলার শিকলটি লোহা দিয়ে শক্ত করে পাকানো। মাআরিফুল কুরআন কামূসের বরাতে দুটি শব্দ আলাদা করে। সাকিন দিয়ে মাসদ মানে দড়ি শক্ত করে পাকানোর কাজ, আর মাসাদ মানে আঁশ। তালিকায় খেজুর-আঁশের দড়ির পাশেই আছে লোহার তার পেঁচিয়ে বানানো কুণ্ডলী।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Necklace Spent Against Him",
+          "bn": "যে হার খরচ হতো তাঁর বিরুদ্ধে"
+        },
+        "p": [
+          {
+            "en": "Some early readers heard in the word not a rope but an ornament. Qatada, in two of at-Tabari's chains, says: a necklace of cowries. Al-Qurtubi explains wada' as white beads that come out of the sea, varying in size. Al-Hasan, in al-Qurtubi, says it was only beads on her neck, and al-Baghawi reports him as speaking of costly beads. At-Tabari folds this view into his own: the twisted rope is set on her as a collar like a necklace of cowries. The neck the poets praised and the beads it carried are the setting into which the verse puts its rope.",
+            "bn": "প্রথম যুগের কেউ কেউ শব্দটির মধ্যে দড়ি নয়, অলংকার দেখেছেন। তাবারীর দুটি সনদে কাতাদা বলেন: কড়ির মালা। কুরতুবী বুঝিয়ে দেন, ওয়াদা' হলো সমুদ্র থেকে ওঠা সাদা পুঁতি, ছোট-বড় নানা আকারের। কুরতুবীর বর্ণনায় হাসান বলেন, তার গলায় ছিল শুধু কিছু পুঁতি। বাগাভী তাঁর কথা আনেন দামি পুঁতি হিসেবে। তাবারী এ মতটিকে নিজের মতের ভেতরে টেনে নেন: পাকানো দড়িটি তার গলায় পরানো হয় কড়ির মালার মতো বেড়ি করে। কবিরা যে গলার প্রশংসা করেছেন, আর সে গলায় যে পুঁতি ঝুলত, আয়াত তার দড়িটা রাখে ঠিক সেখানেই।"
+          },
+          {
+            "en": "Sa'id ibn al-Musayyab tells why. She had a splendid necklace, al-Qurtubi adds of jewels, and she said: I will spend it in enmity to Muhammad. In al-Qurtubi she swears by al-Lat and al-'Uzza. Ibn Kathir explains the saying: so Allah gave her in its place a rope on her neck of the masad of the Fire. Al-Qurtubi puts it as a punishment on her neck on the Day of Resurrection. In this reading the verse answers an act. The thing she meant to wear and spend against the Prophet ﷺ is replaced, at the very place she wore it, by a rope.",
+            "bn": "কেন, তা বলেন সাঈদ ইবনুল মুসাইয়িব। তার একটা চমৎকার হার ছিল, কুরতুবী যোগ করেন যে তা ছিল জহরতের। সে বলেছিল: এটা আমি মুহাম্মাদের শত্রুতায় খরচ করব। কুরতুবীর বর্ণনায় সে লাত আর উযযার কসম খায়। ইবন কাসীর কথাটির ব্যাখ্যা দেন এভাবে: ফলে আল্লাহ তার বদলে তার গলায় দিলেন আগুনের মাসাদের এক দড়ি। কুরতুবী বলেন, কিয়ামতের দিন সেটাই হবে তার গলার শাস্তি। এই পড়ায় আয়াতটি একটি কাজের জবাব। যে জিনিস সে পরত আর নবী ﷺ-এর বিরুদ্ধে খরচ করতে চেয়েছিল, যেখানে সে তা পরত ঠিক সেখানেই তার জায়গা নেয় একটি দড়ি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tied Here or in the Fire",
+          "bn": "এখানেই বাঁধা, না আগুনে"
+        },
+        "p": [
+          {
+            "en": "One answer ties the rope in this life. Al-Qurtubi reports ad-Dahhak and others: she gathered firewood with a rope of fibre that she put on her neck, and Allah strangled her with it; in the Hereafter it is a rope of fire. Al-Baghawi tells how: one day, carrying a bundle, she tired, sat on a stone to rest, and an angel pulled her from behind and so destroyed her. Ma'arif al-Qur'an, through Mazhari, gives a version to ash-Sha'bi and Muqatil, then sets it aside: such conduct was hardly conceivable in that wealthy household, so most commentators preferred the Hereafter sense.",
+            "bn": "এক উত্তরে দড়িটা বাঁধা হয় এই জীবনেই। কুরতুবী দাহহাক ও অন্যদের কথা আনেন: সে আঁশের দড়ি দিয়ে লাকড়ি কুড়াত, দড়িটা থাকত তার গলায়, আর আল্লাহ সেই দড়ি দিয়েই তার শ্বাস রোধ করেন। আখিরাতে তা আগুনের দড়ি। কীভাবে, তা বাগাভী বলেন। একদিন লাকড়ির বোঝা নিয়ে সে ক্লান্ত হয়ে একটা পাথরে জিরোতে বসে, আর একজন ফেরেশতা পেছন থেকে তাকে টেনে ধরে তার জীবন শেষ করে দেন। মাআরিফুল কুরআন মাজহারীর বরাতে এর একটি রূপ দেয় শা'বী ও মুকাতিলের নামে। তারপর তা সরিয়ে রাখে: অমন ধনী ঘরে এমন আচরণ প্রায় অকল্পনীয়, তাই বেশির ভাগ তাফসীরকার আখিরাতের অর্থটিকেই অগ্রাধিকার দিয়েছেন।"
+          },
+          {
+            "en": "The other answer ties it in the Fire. Ibn Kathir reports Mujahid and 'Urwa: of the masad of the Fire, and Ibn Zayd, in at-Tabari, calls it a rope of fire on her neck. The Muyassar describes a tightly twisted rope of coarse, strong fibre by which she is raised in the fire of Jahannam and then flung to its bottom. Ibn Kathir gives the same picture from some scholars: raised by it to the brink, flung to the bottom, and so on, always. His own opening gloss ties 111:4 to this verse: she will carry firewood and throw it on her husband, to add to what he is in.",
+            "bn": "অন্য উত্তরে দড়িটা বাঁধা হয় আগুনে। ইবন কাসীর মুজাহিদ ও উরওয়ার কথা আনেন: আগুনের মাসাদ দিয়ে তৈরি। তাবারীর বর্ণনায় ইবন যায়দ একে বলেন তার গলায় আগুনের দড়ি। মুয়াসসার বর্ণনা দেয় খসখসে, শক্ত আঁশের মজবুত করে পাকানো এক দড়ির। তা দিয়ে তাকে জাহান্নামের আগুনে ওপরে তোলা হবে, তারপর ছুড়ে ফেলা হবে তলায়। ইবন কাসীর একই ছবি আনেন কিছু আলেমের নামে: তা দিয়ে তাকে কিনারা পর্যন্ত তোলা হবে, তলায় ছুড়ে ফেলা হবে, আর এভাবেই চলতে থাকবে, সবসময়। তাঁর নিজের শুরুর ব্যাখ্যা ১১১:৪ আয়াতকে এ আয়াতের সঙ্গে জোড়ে: সে লাকড়ি বয়ে এনে স্বামীর উপর ফেলবে, যাতে তার শাস্তি আরও বাড়ে।"
+          },
+          {
+            "en": "As-Sa'di gives two readings and settles neither. In one, she gathers sins on her back as one gathers firewood, a rope of fibre ready for her neck; in the other, she carries firewood onto her husband in the Fire, the rope on her neck. Al-Qurtubi asks how a rope she gathered wood with could last in the Fire, and answers that Allah can renew it each time it burns. He also relays, under it is said, that the rope figures being forsaken, held back from faith by the wretchedness gone before for her; that touches decree, and this article settles nothing on it.",
+            "bn": "সা'দী দুটি পড়া দেন, কোনোটিকে চূড়ান্ত করেন না। একটিতে সে পিঠে গুনাহ জড়ো করে, যেমন কেউ লাকড়ি জড়ো করে, আর তার গলার জন্য আঁশের দড়ি তৈরি হয়ে আছে। অন্যটিতে সে আগুনের ভেতরে স্বামীর উপর লাকড়ি বয়ে আনে, তার গলায় ঝোলানো মাসাদের দড়ি। কুরতুবী একটি আপত্তি তোলেন: যে দড়ি দিয়ে সে লাকড়ি কুড়াত, তা আগুনে টিকবে কীভাবে? তাঁর জবাব, প্রতিবার পুড়ে গেলে আল্লাহ তা নতুন করে দিতে সক্ষম। তিনি 'বলা হয়' দিয়ে আরও একটি মত আনেন: দড়িটা আসলে খিযলান, অর্থাৎ পরিত্যক্ত হওয়ার প্রতীক। আগে থেকে তার জন্য যে দুর্ভাগ্য স্থির ছিল, তা তাকে ঈমান থেকে বেঁধে রেখেছে। এটি তাকদীরের প্রশ্ন ছুঁয়ে যায়, আর এ লেখা সে বিষয়ে কোনো মীমাংসা করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Foretold While Both Still Lived",
+          "bn": "দুজন জীবিত থাকতেই ভবিষ্যদ্বাণী"
+        },
+        "p": [
+          {
+            "en": "Three commentators close the surah on the same point. Ibn Kathir reports that the scholars said: in this surah is a manifest miracle and a clear proof of prophethood, for since it came down and told of the wretchedness of the two and their not believing, neither was brought to believe, not outwardly or inwardly, not in secret or openly. As-Sa'di makes it a dazzling sign: the surah came down while Abu Lahab and his wife had not yet died, said they would be punished in the Fire without fail, which meant they would not accept Islam, and it happened as the Knower of the unseen had told.",
+            "bn": "তিনজন তাফসীরকার সূরাটি শেষ করেন একই কথায়। ইবন কাসীর জানান, আলেমরা বলেছেন: এ সূরায় আছে প্রকাশ্য মুজিযা আর নবুওয়াতের স্পষ্ট প্রমাণ। কারণ এটি নাজিল হয়ে যখন দুজনের দুর্ভাগ্য আর ঈমান না আনার খবর দিল, তখন থেকে তাদের কেউই ঈমান আনার সুযোগ পায়নি। বাইরে নয়, ভেতরেও নয়, গোপনেও নয়, প্রকাশ্যেও নয়। সা'দী একে বলেন এক বিস্ময়কর নিদর্শন। সূরাটি যখন নাজিল হয়, আবু লাহাব আর তার স্ত্রী তখনো বেঁচে। সূরা জানাল, তাদের আগুনে শাস্তি হবেই, আর এর অনিবার্য অর্থ তারা ইসলাম গ্রহণ করবে না। অদৃশ্য ও দৃশ্যের জ্ঞানী যেমন জানিয়েছিলেন, ঠিক তেমনই ঘটল।"
+          },
+          {
+            "en": "Al-Qurtubi frames it with a condition: the ruling that the two remain in the Fire depends on their remaining in disbelief until death; when they died disbelieving, the report about them proved true, and in that is a miracle for the Prophet ﷺ. The three agree on the outcome and differ on how they state the link. The proof rests on a surah about two living people, who could have contradicted it with one word of faith. Neither did, and Ibn Kathir stresses not even outwardly. Al-Qurtubi then tells how each died; Abu Lahab's end belongs to the husband's verses.",
+            "bn": "কুরতুবী বিষয়টি দাঁড় করান একটি শর্ত দিয়ে। তিনি বলেন, দুজন আগুনে থাকবে, এই রায় শর্তযুক্ত: মৃত্যু পর্যন্ত কুফরের উপর থাকা। তারা যখন কুফরের উপরই মারা গেল, তাদের সম্পর্কে দেওয়া খবর সত্য প্রমাণিত হলো। এতেই নবী ﷺ-এর মুজিযা। ফলাফলে তিনজন একমত, পার্থক্য কেবল যোগসূত্রটা বলার ধরনে। খেয়াল করুন, প্রমাণটা কিসের উপর দাঁড়িয়ে। দুজন জীবিত মানুষকে নিয়ে একটি সূরা, যারা ঈমানের একটিমাত্র কথা বলেই একে মিথ্যা প্রমাণ করতে পারত। কেউই বলেনি, ইবন কাসীর জোর দিয়ে বলেন, বাইরে দেখানোর জন্যও নয়। কুরতুবী এরপর জানান দুজনের মৃত্যু কীভাবে হলো। আবু লাহাবের পরিণতি অবশ্য স্বামীর আয়াতগুলোর বিষয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reports That Stay at the Edge",
+          "bn": "যে বর্ণনাগুলো কিনারায় থাকে"
+        },
+        "p": [
+          {
+            "en": "No hadith in the tafsir texts fetched for this verse explains the rope, and this article does not borrow one. Ibn Kathir relays from Ibn Abi Hatim a report from Asma' bint Abi Bakr about Umm Jamil coming, stone in hand, after the surah came down, to where the Prophet ﷺ sat with Abu Bakr, and not seeing him; he cites 17:45 beside it. He relays a similar report from al-Bazzar, from Ibn 'Abbas, noting al-Bazzar's remark that he knows it by no better chain. Neither is graded in the text, so both are only mentioned here.",
+            "bn": "এ আয়াতের জন্য সংগৃহীত তাফসীরগুলোতে এমন কোনো হাদীস নেই যা দড়িটির ব্যাখ্যা দেয়, আর এ লেখাও অন্য জায়গা থেকে ধার করে আনে না। ইবন কাসীর ইবন আবি হাতিমের সূত্রে আসমা বিনতে আবি বকর (রাঃ)-এর একটি বর্ণনা আনেন। সূরা নাজিলের পর উম্মু জামীল হাতে পাথর নিয়ে সেখানে আসে, যেখানে নবী ﷺ আবু বকর (রাঃ)-এর সঙ্গে বসে ছিলেন, অথচ তাঁকে দেখতে পায়নি। পাশে তিনি ১৭:৪৫ আয়াত উল্লেখ করেন। বাযযারের সূত্রে ইবন আব্বাস থেকে একই ধরনের একটি বর্ণনাও তিনি আনেন, সঙ্গে বাযযারের মন্তব্য: এর চেয়ে ভালো সনদে তিনি এটি জানেন না। লেখায় কোনোটিরই মান নির্ধারণ নেই, তাই এখানে কেবল উল্লেখ করা হলো।"
+          },
+          {
+            "en": "What carrier of firewood means, whether spreading tales or laying thorns in the Prophet's ﷺ path, is the subject of 111:4, and Ibn Kathir lists names for each view. The sayings gathered above come from early scholars and lexicographers, not from the Prophet ﷺ, and each is given here under the name that carries it. Where they differ, on the material of the rope and on when it is tied, the difference is left standing.",
+            "bn": "লাকড়ি বহনের অর্থ কী, কথা লাগানো, নাকি নবী ﷺ-এর পথে কাঁটা বিছানো, তা ১১১:৪ আয়াতের আলোচনা। কোন মতের পক্ষে কারা, ইবন কাসীর নাম ধরে জানান। ওপরে যে উক্তিগুলো জড়ো করা হলো, সেগুলো প্রথম যুগের আলেম আর ভাষাবিদদের কথা, নবী ﷺ-এর বাণী নয়। প্রতিটি এখানে এসেছে যার নামে তা বর্ণিত, তার নামেই। দড়ির উপাদান আর তা বাঁধার সময় নিয়ে যেখানে তাঁরা ভিন্নমত, সেই ভিন্নমত যেমন ছিল তেমনই রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Her Rope, Not Ours to Tie",
+          "bn": "তার দড়ি, আমাদের বাঁধার নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes one named woman of the Prophet's ﷺ own time and what the text says of her, and it licenses nothing against any living person or community. It is no ground for any judgement on women, on her kin, or on any family or clan today. It does not license calling anyone a carrier of firewood or hanging this rope on anyone's neck. The Qur'an named her; no reader is given the right to name another in her place, and this article adds nothing to what the sources say.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি নবী ﷺ-এর সময়ের একজন নির্দিষ্ট নারীর কথা বলে, আর তার সম্পর্কে আয়াতে যা আছে, শুধু তা-ই। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না। নারীদের সম্পর্কে, তার আত্মীয়দের সম্পর্কে, কিংবা আজকের কোনো পরিবার বা গোত্র সম্পর্কে কোনো রায়ের ভিত্তিও এটি নয়। কাউকে লাকড়ি বহনকারী বলা, বা কারও গলায় এই দড়ি ঝোলানোর অনুমতিও এতে নেই। কুরআন তার নাম নিয়েছে। কোনো পাঠককে তার জায়গায় অন্য কারও নাম বসানোর অধিকার দেওয়া হয়নি। আর উৎসগুলো যা বলে, এ লেখা তার সঙ্গে কিছুই যোগ করে না।"
+          },
+          {
+            "en": "The verse can still be read inward. As-Sa'di's first reading turns the firewood into a load of sins and the rope into what waits for whoever carries it. Sa'id ibn al-Musayyab's report turns an ornament set against the truth into the very thing that binds. Neither needs a name attached to be heard. Every reader carries something on the back and wears something at the neck, and the surah asks, by its last image, what those are. The rope belongs to her; the question belongs to each of us.",
+            "bn": "তবু আয়াতটি নিজের দিকে ফিরিয়ে পড়া যায়। সা'দীর প্রথম পড়ায় লাকড়ি হয়ে যায় গুনাহর বোঝা, আর দড়ি হয়ে যায় সেই জিনিস, যা বোঝা বহনকারীর জন্য অপেক্ষা করে। সাঈদ ইবনুল মুসাইয়িবের বর্ণনায় সত্যের বিরুদ্ধে কাজে লাগানো অলংকারই হয়ে ওঠে বাঁধন। এ দুটি শুনতে কারও নাম জুড়ে দেওয়ার দরকার পড়ে না। প্রত্যেক পাঠকের পিঠে কিছু না কিছু বোঝা আছে, গলায় কিছু না কিছু ঝোলে। শেষ ছবিটি দিয়ে সূরা জানতে চায়, সেগুলো কী। দড়িটা তার, প্রশ্নটা আমাদের প্রত্যেকের।"
+          }
+        ]
+      }
+    ]
   }
 });
