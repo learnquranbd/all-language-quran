@@ -56563,6 +56563,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "This verse is a supposition that never came true: the Messenger ﷺ conveyed only what he was given. So never put words in the mouth of Allah or His Messenger.",
     "lessonBn": "আয়াতটি এমন এক ধরে-নেওয়া কথা যা কখনো ঘটেনি: রাসূল ﷺ যা পেয়েছেন, শুধু তা-ই পৌঁছে দিয়েছেন। তাই আল্লাহ বা তাঁর রাসূলের মুখে কখনো নিজের কথা বসাবেন না।"
+  },
+  "70:17": {
+    "reflectionEn": "Four Arabic words, and the Fire is no longer only described. It calls. Whom does it call? The one who turned his back and turned away. The turning came first, in this world, one step at a time: away from obedience, away from the truth, away from a Book that was there to be read. The call comes later, and it answers that turning. Some read it as a real voice naming its own; others read it as a way of saying that the turned-away end up there. Either way, the verse names no one living, and it is not a list to fit other people into. It asks about direction. Which way am I facing now, while other calls can still be answered?",
+    "reflectionBn": "আরবিতে মাত্র চারটি শব্দ, আর আগুন এখন শুধু বর্ণনার বিষয় নয়। সে ডাকে। কাকে ডাকে? যে পিঠ ফিরিয়ে চলে গিয়েছিল, মুখ ঘুরিয়ে নিয়েছিল তাকে। মুখ ফেরানোটা আগে ঘটেছে, এই দুনিয়াতেই, ধাপে ধাপে। আনুগত্য থেকে সরে যাওয়া, সত্য থেকে সরে যাওয়া, পড়ার জন্য হাতের কাছে থাকা কিতাব থেকে সরে যাওয়া। ডাকটা আসে পরে, সেই মুখ ফেরানোর জবাব হয়ে। কেউ একে সত্যিকারের কণ্ঠ বলে পড়েছেন, যা নিজের লোকদের নাম ধরে ডাকে। কেউ পড়েছেন কথার ধরন হিসেবে: মুখ ফেরানো লোকদের শেষ ঠিকানা সেখানেই। যেভাবেই পড়ি, আয়াতটি কোনো জীবিত মানুষের নাম নেয় না। অন্যদের বসিয়ে দেওয়ার তালিকাও এটা নয়। প্রশ্নটা দিকের। অন্য ডাকে সাড়া দেওয়ার সময় যখন এখনো আছে, আমি এখন কোন দিকে মুখ করে আছি?",
+    "pointsEn": [
+      "Is there a reminder I have heard more than once and kept walking past, as if turning my back on it cost nothing?",
+      "Where is my turning in the heart, and where is it only in the hands: something I believe but do not do?",
+      "Which call reaches me most days, the adhan, a verse, a friend's honest word, and how quickly do I answer it?",
+      "When I read about those whom the Fire calls, do I look for myself in the description, or only for other people?",
+      "What would it take today to turn around, and not merely stop walking away?"
+    ],
+    "pointsBn": [
+      "এমন কোনো উপদেশ কি আছে, যা আমি বারবার শুনেছি আর পাশ কাটিয়ে চলে গেছি, যেন তার দিকে পিঠ ফেরানোয় কিছুই হারায় না?",
+      "আমার মুখ ফেরানো কোথায় অন্তরে, আর কোথায় শুধু হাতে-পায়ে: যা বিশ্বাস করি অথচ আমলে আনি না?",
+      "প্রায় প্রতিদিন কোন ডাক আমার কাছে পৌঁছায়: আজান, কোনো আয়াত, কোনো বন্ধুর সৎ পরামর্শ? আর আমি কত তাড়াতাড়ি তাতে সাড়া দিই?",
+      "আগুন যাদের ডাকে, তাদের বর্ণনা পড়ার সময় আমি কি সেখানে নিজেকে খুঁজি, নাকি শুধু অন্যদের?",
+      "শুধু দূরে সরে যাওয়া থামানো নয়, আজ পুরোপুরি ঘুরে দাঁড়াতে আমার কী লাগবে?"
+    ],
+    "lessonEn": "Turning away happens in this life, a little at a time; turn back toward obedience and the truth now, while other calls can still reach you.",
+    "lessonBn": "মুখ ফিরিয়ে নেওয়া ঘটে এই জীবনেই, একটু একটু করে। অন্য ডাক যখন এখনো আপনার কাছে পৌঁছাতে পারে, এখনই আনুগত্য আর সত্যের দিকে ফিরে আসুন।"
   }
 };
 

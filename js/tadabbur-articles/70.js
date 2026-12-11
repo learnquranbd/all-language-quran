@@ -899,6 +899,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "70:17": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Fire Begins to Call",
+          "bn": "আগুন এবার ডাকতে শুরু করে"
+        },
+        "p": [
+          {
+            "en": "Tad'u man adbara wa tawalla: it calls whoever turned his back and turned away. Four Arabic words, and the passage changes direction. In 70:15 the Fire was named Laza, after the criminal's long wish for ransom in 70:11 to 70:14 had been refused with a single word. In 70:16 it was described by what it does to the body. Here, for the first time in the passage, it reaches toward people: it calls. The ransom, the kin and the naming are treated in the articles on 70:11, 70:13 and 70:15, and are not retold here.",
+            "bn": "তাদ'উ মান আদবারা ওয়া তাওয়াল্লা: সে ডাকে তাকে, যে পিঠ ফিরিয়েছিল আর মুখ ঘুরিয়ে নিয়েছিল। আরবিতে মাত্র চারটি শব্দ, অথচ এখানে এসে বর্ণনার গতিপথ বদলে যায়। ৭০:১১ থেকে ৭০:১৪ পর্যন্ত অপরাধী মুক্তিপণ দিয়ে বাঁচতে চেয়েছিল, আর এক শব্দে সে আশা নাকচ হয়েছিল। তারপর ৭০:১৫ আয়াতে আগুনের নাম বলা হয় লাযা। ৭০:১৬ আয়াতে শরীরের সঙ্গে সে কী করে, তার বর্ণনা আসে। এবার, এই অংশে প্রথমবার, আগুন নিজেই মানুষের দিকে হাত বাড়ায়: সে ডাকে। মুক্তিপণ, আত্মীয়স্বজন আর নামকরণের আলোচনা আছে ৭০:১১, ৭০:১৩ ও ৭০:১৫ আয়াতের প্রবন্ধে। এখানে সেগুলো আবার বলা হবে না।"
+          },
+          {
+            "en": "The subject of the verb is the Fire, and the commentators say so in their own words. At-Tabari writes that Laza calls to itself, ila nafsiha, whoever turned back. Al-Baghawi says the same of an-nar, the Fire, also ila nafsiha. As-Sa'di supplies ilayha, to it, inside the verse. The sentence runs straight on into 70:18, wa-jama'a fa-aw'a, and gathered and hoarded; that clause has its own commentary and is only pointed to here. This article stays with the call and with the two verbs of turning.",
+            "bn": "ক্রিয়াটির কর্তা আগুন, আর তাফসীরকারেরা নিজেদের ভাষায় সেটাই বলেন। তাবারী লেখেন, লাযা নিজের দিকে ডাকে, ইলা নাফসিহা, তাকে যে পিঠ ফিরিয়েছিল। বাগাভীও আন-নার, অর্থাৎ আগুন সম্পর্কে একই কথা বলেন, সেখানেও ইলা নাফসিহা। সা'দী আয়াতের ভেতরেই জুড়ে দেন ইলাইহা, তার দিকে। বাক্যটি না থেমে চলে যায় ৭০:১৮ আয়াতে: ওয়া জামাআ ফাআওআ, আর সে জমা করেছিল, তারপর আগলে রেখেছিল। সে অংশের আলাদা ব্যাখ্যা আছে, এখানে শুধু ইঙ্গিত দেওয়া হলো। এই প্রবন্ধ থাকবে ডাক আর মুখ ফেরানোর দুটি ক্রিয়া নিয়েই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "To Me, O Disbeliever",
+          "bn": "আমার দিকে এসো, হে কাফির"
+        },
+        "p": [
+          {
+            "en": "What kind of call is it? Al-Qurtubi's first answer is a gloss on the verse itself: its calling is that it says ilayya ya mushrik, ilayya ya kafir, to me, O associator, to me, O disbeliever. Al-Baghawi gives almost the same words with one change: ilayya ya mushrik, ilayya ya munafiq, to me, O associator, to me, O hypocrite, followed by a doubled ilayya, ilayya. In both, the call is speech, addressed to its hearers by what they were, and drawing them toward the one who speaks.",
+            "bn": "ডাকটা কেমন? কুরতুবীর প্রথম উত্তর আয়াতেরই ব্যাখ্যা: তার ডাক হলো এই কথা বলা, ইলাইয়্যা ইয়া মুশরিক, ইলাইয়্যা ইয়া কাফির। আমার দিকে এসো, হে মুশরিক। আমার দিকে এসো, হে কাফির। বাগাভী প্রায় একই শব্দ আনেন, শুধু একটা জায়গায় বদল আছে: ইলাইয়্যা ইয়া মুশরিক, ইলাইয়্যা ইয়া মুনাফিক, হে মুশরিক, হে মুনাফিক, আমার দিকে এসো। তারপর দুবার ইলাইয়্যা, ইলাইয়্যা। দুজনের কাছেই ডাকটা সত্যিকারের কথা। শ্রোতারা যা ছিল, সেই পরিচয়ে তাদের সম্বোধন করা হয়, আর টেনে আনা হয় বক্তার দিকে।"
+          },
+          {
+            "en": "Both commentators then cite Ibn 'Abbas. In al-Qurtubi's wording, it calls the disbelievers and the hypocrites by their names, bi-asma'ihim, in a fluent tongue, bi-lisan fasih: to me, O disbeliever, to me, O hypocrite. Then it picks them up as a bird picks up grain. Al-Baghawi has the same report from Ibn 'Abbas, with the names, the fluent tongue and the bird, though without the quoted words of the call. Neither gives a chain for it in the text fetched here; each names Ibn 'Abbas and moves on.",
+            "bn": "এরপর দুজনেই ইবন আব্বাস (রাঃ)-এর কথা আনেন। কুরতুবীর ভাষ্যে, আগুন কাফির আর মুনাফিকদের ডাকে তাদের নাম ধরে, বিআসমাইহিম, স্পষ্ট ভাষায়, বিলিসানিন ফাসীহ: আমার দিকে এসো, হে কাফির। আমার দিকে এসো, হে মুনাফিক। তারপর তাদের খুঁটে তুলে নেয়, যেমন পাখি দানা খুঁটে তোলে। বাগাভীও ইবন আব্বাস (রাঃ) থেকে একই বর্ণনা আনেন। নাম ধরে ডাকা, স্পষ্ট ভাষা আর পাখির ছবি সবই আছে, শুধু ডাকের শব্দগুলো উদ্ধৃত নেই। এখানে আনা পাঠে কেউই এর সনদ দেননি। দুজনেই ইবন আব্বাস (রাঃ)-এর নাম বলে সামনে এগিয়ে যান।"
+          },
+          {
+            "en": "Ibn Kathir draws the same picture without naming anyone. The Fire calls its own, he writes, on the Day of Resurrection, bi-lisan talq dhalq, with a free and eloquent tongue, and then picks them out from among the people of the gathering, min bayni ahl al-mahshar, as a bird picks grain. His addition is the setting. The picking happens in the crowd of the Last Day, so those who are called are drawn out from everyone else standing there.",
+            "bn": "ইবন কাসীর একই ছবি আঁকেন, তবে কারও নাম না নিয়ে। তিনি লেখেন, কিয়ামতের দিন আগুন নিজের লোকদের ডাকবে বিলিসানিন তালকিন যালক, সাবলীল ও স্পষ্ট ভাষায়। তারপর হাশরের ময়দানের মানুষের ভিড় থেকে, মিন বাইনি আহলিল মাহশার, তাদের খুঁটে তুলে নেবে, যেমন পাখি দানা খুঁটে তোলে। তাঁর সংযোজন হলো জায়গাটা। খুঁটে তোলা ঘটে শেষ দিনের ভিড়ের মধ্যে। ফলে যাদের ডাকা হয়, তাদের আলাদা করে টেনে নেওয়া হয় সেখানে দাঁড়ানো সবার ভেতর থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When a Call Means Ruin",
+          "bn": "যখন ডাক মানে ধ্বংস"
+        },
+        "p": [
+          {
+            "en": "A second line of reading takes tad'u in a sense the Arabic verb can carry beyond summoning. Al-Qurtubi reports Tha'lab: tad'u means tuhliku, it destroys. Tha'lab supports it from the way the Arabs speak, da'aka Allah, literally may Allah call you, used to mean may Allah destroy you. On this reading the verse says that the Fire ruins whoever turned away, and the question of a voice does not arise at all.",
+            "bn": "দ্বিতীয় এক ধারার পাঠে তাদ'উ শব্দটি নেওয়া হয় এমন অর্থে, যা আরবি ক্রিয়াটি ডাকার বাইরেও বহন করতে পারে। কুরতুবী সা'লাবের কথা আনেন: তাদ'উ মানে তুহলিকু, ধ্বংস করে। সা'লাব এর পক্ষে আরবদের কথার ধরন দেখান। তারা বলে দাআকাল্লাহ। শব্দে শব্দে এর মানে আল্লাহ তোমাকে ডাকুন, কিন্তু বোঝানো হয়: আল্লাহ তোমাকে ধ্বংস করুন। এই পাঠে আয়াতের কথা হলো, যে মুখ ফিরিয়েছিল আগুন তাকে ধ্বংস করে। কণ্ঠস্বরের প্রশ্ন তখন আর ওঠেই না।"
+          },
+          {
+            "en": "Al-Khalil appears in both commentators, but they report him differently. In al-Qurtubi, al-Khalil says the Fire's call is not like the call ta'alaw, come here; rather, its calling them is its being enabled to punish them. In al-Baghawi, marked hukiya, it is related, al-Khalil says that tad'u means tu'adhdhibu, it punishes, and cites a Bedouin who said to another, da'aka Allah, meaning may Allah punish you. So one idiom serves Tha'lab for destroying and serves al-Khalil, in al-Baghawi's report, for punishing.",
+            "bn": "খলীলের নাম দুই তাফসীরেই আছে, তবে তাঁর কথা দুজন আনেন দুইভাবে। কুরতুবীর বর্ণনায় খলীল বলেন, আগুনের ডাক তাআলাও, মানে এদিকে এসো, এমন ডাকের মতো নয়। বরং তাদের ডাকা মানে তাদের শাস্তি দেওয়ার ক্ষমতা আগুনের হাতে আসা। বাগাভী কথাটা আনেন হুকিয়া, অর্থাৎ বর্ণিত আছে, বলে। সেখানে খলীল বলেন, তাদ'উ মানে তুআযযিবু, শাস্তি দেয়। প্রমাণ হিসেবে তিনি এক বেদুইনের কথা আনেন, যে আরেকজনকে বলেছিল দাআকাল্লাহ, মানে আল্লাহ তোমাকে শাস্তি দিন। একই বাগধারা সা'লাবের কাছে ধ্বংসের অর্থ দেয়, আর বাগাভীর বর্ণনায় খলীলের কাছে শাস্তির।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Keepers, or a Buzzing Fly",
+          "bn": "রক্ষীরা, নাকি গুনগুনে মাছি"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records two further views, each introduced with qila, it has been said. In the first, the ones who call are the keepers of Jahannam, khazanat Jahannam, and their call is ascribed to the Fire, udifa du'a'uhum ilayha. On this view the speech is real, but the speakers are those set over the Fire, and the verse names the place in place of its keepers. The verb keeps its plain sense of calling; only the speaker changes.",
+            "bn": "কুরতুবী আরও দুটি মত উল্লেখ করেন, দুটোই কীলা, অর্থাৎ বলা হয়েছে, দিয়ে শুরু। প্রথমটিতে ডাকে জাহান্নামের রক্ষীরা, খাযানাতু জাহান্নাম। তাদের ডাককে আগুনের নামে জুড়ে দেওয়া হয়েছে, উদীফা দুআউহুম ইলাইহা। এই মতে কথাটা সত্যিকারের, তবে বক্তা আগুনের দায়িত্বে থাকা রক্ষীরা। আয়াত তাদের বদলে জায়গাটার নাম নিয়েছে। ক্রিয়াটি ডাকার সাধারণ অর্থেই থাকে, শুধু বক্তা বদলায়।"
+          },
+          {
+            "en": "In the second, the verse is darb mathal, a likeness. The end, masir, of whoever turned back and turned away is the Fire, so it is as if the Fire were the one calling them. Al-Qurtubi supports this with a line of poetry about a valley in which al-'adid al-abkam calls the travellers, and he explains al-'adid al-abkam as the fly. The fly does not call, he says; its buzzing drew attention to the place, and so it was said to call. On this reading the verse describes where a road ends, in the language of a summons.",
+            "bn": "দ্বিতীয় মতে আয়াতটি দারবু মাসাল, একটি উপমা। যে পিঠ ফিরিয়েছিল আর মুখ ঘুরিয়েছিল, তার মাসীর, অর্থাৎ শেষ গন্তব্য, আগুনই। তাই মনে হয় আগুনই যেন তাদের ডেকে নিচ্ছে। কুরতুবী এর পক্ষে কবিতার একটি চরণ আনেন। সেখানে এক উপত্যকার কথা আছে, যেখানে আল-আদীদুল আবকাম পথিকদের ডাকে। আল-আদীদুল আবকামের ব্যাখ্যা তিনি দেন মাছি। মাছি তো ডাকে না, তিনি বলেন। তার গুনগুন জায়গাটার দিকে মনোযোগ টেনেছে, তাই বলা হয়েছে সে ডাকে। এই পাঠে আয়াতটি ডাকের ভাষায় জানিয়ে দেয়, পথটা কোথায় গিয়ে শেষ হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Al-Qurtubi's Own Preference",
+          "bn": "কুরতুবী যে মত বেছে নেন"
+        },
+        "p": [
+          {
+            "en": "Having set out the views, al-Qurtubi gives his own with qultu, I say: the first view is the reality, al-haqiqa. He means the call in speech with which he opened, ilayya ya kafir. He grounds it in what he has explained earlier through verses of the Qur'an and sound reports, al-akhbar as-sahiha. He does not list those verses or reports in the passage fetched for this verse, so this article does not supply them on his behalf. The preference is his, and the other readings stay on the record beside it.",
+            "bn": "মতগুলো সাজিয়ে দেওয়ার পর কুরতুবী নিজের মত দেন কুলতু, অর্থাৎ আমি বলি, দিয়ে: প্রথম মতটিই বাস্তবতা, আল-হাকীকা। তিনি বোঝাচ্ছেন শুরুতে আনা সেই মুখের ডাক, ইলাইয়্যা ইয়া কাফির। এর ভিত্তি হিসেবে তিনি দেখান আগে কুরআনের আয়াত আর সহীহ বর্ণনা, আল-আখবারুস সহীহা, দিয়ে যা ব্যাখ্যা করেছেন তা। এই আয়াতের জন্য আনা অংশে সেই আয়াত বা বর্ণনাগুলোর তালিকা তিনি দেননি। তাই এই প্রবন্ধও নিজে থেকে সেগুলো তাঁর নামে জুড়ে দিচ্ছে না। পছন্দটা তাঁর নিজের, আর বাকি পাঠগুলোও তার পাশে নথিতে থেকে যায়।"
+          },
+          {
+            "en": "He then adds a remark from al-Qushayri: the Fire's calling happens by life being created in it at the moment it calls, and breaks in the ordinary course of things will be many tomorrow, khawariq al-'ada ghadan kathira. The sentence answers the obvious question of how fire could speak, without turning the speech into a figure. The commentators fetched here therefore range from a voice that names, through ruin and punishment, to a likeness. This article lays the readings side by side, each under its own name, and settles none of them.",
+            "bn": "এরপর তিনি কুশাইরীর একটি মন্তব্য যোগ করেন। আগুন যখন ডাকবে, তখন তার মধ্যে প্রাণ সৃষ্টি করা হবে, আর এভাবেই সে ডাকবে। আগামীকাল স্বাভাবিক নিয়ম ভাঙার ঘটনা হবে অনেক, খাওয়ারিকুল আদাতি গাদান কাসীরা। আগুন কীভাবে কথা বলবে, এই স্বাভাবিক প্রশ্নের জবাব এ বাক্যে আছে, আর কথাটাকে উপমায় না নামিয়েই। এখানে আনা তাফসীরগুলোর পরিসর তাই নাম ধরে ডাকা কণ্ঠ থেকে শুরু, তারপর ধ্বংস আর শাস্তি, শেষে উপমা। এই প্রবন্ধ প্রতিটি পাঠ তার নিজের নামে পাশাপাশি রাখে, কোনোটির পক্ষে রায় দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Verbs of Turning",
+          "bn": "মুখ ফেরানোর দুই ক্রিয়া"
+        },
+        "p": [
+          {
+            "en": "Adbara wa tawalla: he turned his back and turned away. At-Tabari gives each verb its own object. Laza calls whoever turned back in this world from obedience to Allah, 'an ta'at Allah, and turned away from belief in His Book and His messengers. He adds that the people of interpretation said the like, and names them. Qatada, through Sa'id: adbara is from obedience to Allah, and tawalla is from the Book of Allah and from His right, 'an haqqihi. Mujahid, through Ibn Abi Najih, gives one phrase for the verse: from the truth, 'an al-haqq.",
+            "bn": "আদবারা ওয়া তাওয়াল্লা: সে পিঠ ফিরিয়েছিল, মুখ ঘুরিয়ে নিয়েছিল। তাবারী দুই ক্রিয়াকে আলাদা আলাদা বিষয়ের সঙ্গে জোড়েন। দুনিয়ায় যে আল্লাহর আনুগত্য থেকে, আন তাআতিল্লাহ, পিঠ ফিরিয়েছিল, আর তাঁর কিতাব ও রাসূলদের প্রতি ঈমান থেকে মুখ ঘুরিয়েছিল, লাযা তাকেই ডাকে। তিনি জানান, তাফসীরের আলেমরাও এমনই বলেছেন, তারপর তাঁদের নাম আনেন। সাঈদের সূত্রে কাতাদা: আদবারা মানে আল্লাহর আনুগত্য থেকে, আর তাওয়াল্লা মানে আল্লাহর কিতাব আর তাঁর হক থেকে, আন হাক্কিহি। ইবন আবী নাজীহের সূত্রে মুজাহিদ পুরো আয়াতের জন্য একটিমাত্র কথা বলেন: সত্য থেকে, আনিল হাক্ক।"
+          },
+          {
+            "en": "Al-Qurtubi repeats at-Tabari's division in shorter form: he turned back in this world from obedience to Allah and turned away from belief. Al-Baghawi pairs the verbs differently: man adbara 'ala al-iman, whoever turned his back on belief, and tawalla 'an al-haqq, turned away from the truth. As-Sa'di joins both into one movement: he turned his back on following the truth and turned aside from it, so that he had no aim in it. Al-Muyassar has him turning away from the truth in this world and leaving obedience to Allah and His Messenger.",
+            "bn": "কুরতুবী তাবারীর ভাগটাই ছোট করে বলেন: দুনিয়ায় সে আল্লাহর আনুগত্য থেকে পিঠ ফিরিয়েছিল, আর ঈমান থেকে মুখ ঘুরিয়েছিল। বাগাভী ক্রিয়া দুটিকে অন্যভাবে জোড়েন: মান আদবারা আলাল ঈমান, যে ঈমানের দিকে পিঠ ফিরিয়েছিল, আর তাওয়াল্লা আনিল হাক্ক, সত্য থেকে মুখ ঘুরিয়েছিল। সা'দী দুটোকে একটি চলায় মিলিয়ে দেন। সে সত্যের অনুসরণ থেকে পিঠ ফিরিয়েছিল, তা থেকে সরে গিয়েছিল, সত্যে তার কোনো আগ্রহই ছিল না। মুয়াসসারের ভাষায়, দুনিয়ায় সে সত্য থেকে মুখ ফিরিয়েছিল, আর আল্লাহ ও তাঁর রাসূলের আনুগত্য ছেড়ে দিয়েছিল।"
+          },
+          {
+            "en": "Ibn Kathir reads the pair as covering the whole person. Those whom the Fire calls were of those who adbara wa tawalla, he says, meaning that he denied with his heart, kadhdhaba bi-qalbihi, and abandoned deeds with his limbs, taraka al-'amal bi-jawarihihi. He does not tie one verb to the heart and the other to the limbs; he glosses them together. In at-Tabari the split runs between obedience and belief, in Ibn Kathir between heart and limbs, and in Mujahid there is no split at all, only the truth turned from. The readings overlap far more than they conflict.",
+            "bn": "ইবন কাসীর জোড়াটিকে পড়েন গোটা মানুষকে ঘিরে। তিনি বলেন, আগুন যাদের ডাকে, তারা ছিল আদবারা ওয়া তাওয়াল্লার দলে। অর্থাৎ সে অন্তর দিয়ে অস্বীকার করেছিল, কাযযাবা বিকালবিহি, আর অঙ্গপ্রত্যঙ্গ দিয়ে আমল ছেড়ে দিয়েছিল, তারাকাল আমালা বিজাওয়ারিহিহি। একটি ক্রিয়াকে অন্তরের সঙ্গে আর অন্যটিকে হাত-পায়ের সঙ্গে তিনি আলাদা করে বাঁধেন না। দুটোর ব্যাখ্যা দেন একসঙ্গে। তাবারীর কাছে ভাগটা আনুগত্য আর ঈমানের মধ্যে। ইবন কাসীরের কাছে অন্তর আর অঙ্গের মধ্যে। মুজাহিদের কাছে কোনো ভাগই নেই, আছে শুধু সত্য থেকে সরে যাওয়া। পাঠগুলোর মধ্যে বিরোধের চেয়ে মিলই অনেক বেশি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Hold Over the Believer",
+          "bn": "মুমিনের উপর কোনো কর্তৃত্ব নেই"
+        },
+        "p": [
+          {
+            "en": "At-Tabari closes his entry with a report from Ibn Zayd that reads the verse as a limit. The Fire, he says, has no authority, sultan, except over the disgrace of whoever disbelieved, turned away and turned back from Allah; as for whoever believed in Allah and His Messenger, it has no authority over him. On this reading the verse does more than describe whom the Fire calls. It also marks whom it does not. The words are Ibn Zayd's, relayed by at-Tabari through Ibn Wahb, and they are kept here under his name.",
+            "bn": "তাবারী তাঁর আলোচনা শেষ করেন ইবন যায়দের একটি বক্তব্য দিয়ে, যা আয়াতটিকে পড়ে একটি সীমারেখা হিসেবে। তিনি বলেন, আগুনের কোনো কর্তৃত্ব, সুলতান, নেই, আছে কেবল তার লাঞ্ছনার উপর, যে কুফরি করেছে, মুখ ঘুরিয়েছে আর আল্লাহ থেকে পিঠ ফিরিয়েছে। আর যে আল্লাহ ও তাঁর রাসূলের প্রতি ঈমান এনেছে, তার উপর আগুনের কোনো কর্তৃত্ব নেই। এই পাঠে আয়াতটি শুধু জানায় না আগুন কাকে ডাকে। কাকে ডাকে না, সেটাও চিহ্নিত করে। কথাগুলো ইবন যায়দের, তাবারী এনেছেন ইবন ওয়াহবের সূত্রে। এখানে সেগুলো তাঁর নামেই রাখা হলো।"
+          },
+          {
+            "en": "Ibn Kathir describes those called in stronger terms: the Fire calls to itself its children, abna'aha, whom Allah created for it and for whom He decreed that in the worldly life they would do its deeds. That is his wording, and in the same sentence he explains who they are by what they did, through the denial in the heart and the deeds abandoned described above. As-Sa'di closes on the Fire itself: it calls them to itself and makes ready to blaze with them, tasta'iddu li-l-iltihab bihim.",
+            "bn": "ইবন কাসীর ডাকা লোকদের বর্ণনা দেন আরও কঠিন ভাষায়। আগুন নিজের দিকে ডাকে তার সন্তানদের, আবনাআহা, যাদের আল্লাহ তার জন্যই সৃষ্টি করেছেন, আর যাদের ব্যাপারে নির্ধারণ করেছেন যে দুনিয়ার জীবনে তারা তারই উপযুক্ত আমল করবে। এ ভাষা ইবন কাসীরের। একই আলোচনায় তিনি তাদের পরিচয় দেন তাদের কাজ দিয়ে: অন্তরের অস্বীকার আর পরিত্যক্ত আমল, যার কথা আগে এসেছে। সা'দী শেষ করেন আগুনকে নিয়েই। সে তাদের নিজের দিকে ডাকে, আর তাদের নিয়ে জ্বলে ওঠার প্রস্তুতি নেয়, তাসতাইদ্দু লিল ইলতিহাবি বিহিম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Call With No Names Today",
+          "bn": "আজ কারও নাম ধরে নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes those whom the Fire calls, and the commentators name them only by type: the associator, the disbeliever, the hypocrite, whoever turned from obedience and belief. It names no one living. It gives nobody a licence to point at a neighbour, a relative, a rival or a community and declare that the Fire is calling them. The words in al-Qurtubi and al-Baghawi describe a scene of the Last Day, not a verdict for anyone to pass on another person in this world.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আগুন যাদের ডাকে, আয়াতটি তাদের বর্ণনা দেয়, আর তাফসীরকারেরা তাদের পরিচয় দেন কেবল ধরন দিয়ে: মুশরিক, কাফির, মুনাফিক, যে আনুগত্য আর ঈমান থেকে মুখ ফিরিয়েছে। কোনো জীবিত মানুষের নাম আয়াতে নেই। প্রতিবেশী, আত্মীয়, প্রতিদ্বন্দ্বী বা কোনো জনগোষ্ঠীর দিকে আঙুল তুলে আগুন তাদের ডাকছে, এমন ঘোষণা দেওয়ার অনুমতি এ আয়াত কাউকে দেয় না। কুরতুবী আর বাগাভীর বর্ণনা শেষ দিনের একটি দৃশ্য। দুনিয়ায় অন্য কারও উপর রায় দেওয়ার জন্য তা নয়।"
+          },
+          {
+            "en": "None of the eight commentaries fetched for this verse attaches a hadith to 70:17 itself, and none reports an occasion of revelation for it. Ibn Kathir, in his grouped comment, quotes a prophetic saying on holding back wealth. It is in Sahih al-Bukhari (1434), from Asma' bint Abi Bakr, but it comments on the word aw'a in 70:18 and is left to that verse. The notes in Ma'arif al-Qur'an on gathering and hoarding belong there too. Al-Qurtubi's appeal to sound reports names none, so none is added here.",
+            "bn": "এই আয়াতের জন্য আনা আটটি তাফসীরের কোনোটিই ৭০:১৭ আয়াতের সঙ্গে সরাসরি কোনো হাদীস যুক্ত করেনি, নাযিলের কোনো প্রেক্ষাপটও জানায়নি। ইবন কাসীর এখানে কয়েকটি আয়াত একসঙ্গে ব্যাখ্যা করতে গিয়ে সম্পদ আটকে রাখা নিয়ে নবী ﷺ-এর একটি বাণী আনেন। সেটি সহীহ বুখারীতে আছে (১৪৩৪), আসমা বিনত আবী বকর (রাঃ)-এর সূত্রে। তবে তা ৭০:১৮ আয়াতের আওআ শব্দের ব্যাখ্যা, তাই সে আয়াতের জন্যই রাখা হলো। জমা করা আর আগলে রাখা নিয়ে মাআরিফুল কুরআনের কথাগুলোও সেখানকার। কুরতুবী সহীহ বর্ণনার কথা বললেও কোনোটির নাম দেননি, তাই এখানে কিছু যোগ করা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Turning Around While There Is Time",
+          "bn": "সময় থাকতেই ঘুরে দাঁড়ানো"
+        },
+        "p": [
+          {
+            "en": "The order inside the verse teaches something on its own. The turning comes first, and at-Tabari and al-Qurtubi both place it fi ad-dunya, in this world. The call comes after, on the Day Ibn Kathir describes, when those who turned away are picked out of the crowd. Whatever one makes of the call, as a voice, as ruin or as a likeness, every reading agrees that it answers a direction already taken. That is why the verse repays slow reading now, while the direction can still change.",
+            "bn": "আয়াতের ভেতরের ক্রমটাই একটা শিক্ষা দেয়। মুখ ফেরানো আসে আগে, আর তাবারী ও কুরতুবী দুজনেই তার জায়গা বলেন ফিদ দুনিয়া, এই দুনিয়ায়। ডাক আসে পরে, সেই দিনে, যার ছবি ইবন কাসীর আঁকেন: মুখ ফেরানো লোকদের ভিড়ের ভেতর থেকে খুঁটে তোলা হয়। ডাকটাকে কণ্ঠ, ধ্বংস বা উপমা, যেভাবেই বুঝি, সব পাঠ একটা কথায় একমত। ডাকটা আসে আগেই বেছে নেওয়া এক দিকের জবাব হয়ে। তাই এখনই আয়াতটি ধীরে পড়ার মূল্য আছে, যখন দিক বদলানোর সুযোগ এখনো খোলা।"
+          },
+          {
+            "en": "The opposite of the two verbs lies in the commentators' own glosses: obedience to Allah, belief in His Book and His messengers, His right, the truth. Each is something a person can turn toward today. The surah itself turns soon after, in 70:19, to the human being created anxious, and in 70:22 to those who pray, named as the exception. A reader who hears the Fire's call described has heard it in time. That hearing is a mercy, because it comes while another call, to obedience and to the truth, can still be answered first.",
+            "bn": "দুই ক্রিয়ার উল্টোটা তাফসীরকারদের ব্যাখ্যাতেই আছে: আল্লাহর আনুগত্য, তাঁর কিতাব ও রাসূলদের প্রতি ঈমান, তাঁর হক, সত্য। এর প্রতিটির দিকেই মানুষ আজ ফিরতে পারে। সূরাটিও এর পরপরই মোড় নেয়। ৭০:১৯ আয়াতে আসে অস্থির করে সৃষ্টি করা মানুষের কথা, আর ৭০:২২ আয়াতে নামাযীদের কথা, যাদের আলাদা করে ব্যতিক্রম বলা হয়েছে। আগুনের ডাকের বর্ণনা যে পাঠক শুনল, সে সময় থাকতেই শুনল। এই শোনাটাই রহমত। কারণ এখনো আরেকটি ডাক, আনুগত্য আর সত্যের ডাক, সবার আগে কবুল করার সুযোগ আছে।"
+          }
+        ]
+      }
+    ]
+  },
   "70:19": {
     "sections": [
       {
