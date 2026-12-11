@@ -58213,6 +58213,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Need is no disgrace and sufficiency is a gift: thank the One who enriched you, and seek the wealth that lives in a content heart.",
     "lessonBn": "অভাব কোনো লজ্জা নয়, আর সচ্ছলতা আল্লাহর দান। যিনি অভাব দূর করেছেন তাঁর শুকরিয়া আদায় করুন, আর সেই সম্পদ খুঁজুন যা থাকে তুষ্ট হৃদয়ে।"
+  },
+  "96:8": {
+    "reflectionEn": "Four Arabic words answer everything the verses before them describe. A man looked at what he held, decided he needed no one, and overstepped. The reply does not argue with his wealth or count the people behind him. It simply says where he is going: to your Lord is the return. Whatever he gathered, he will carry back to the One who gave it, and he will be asked about it. A traveller who knows where the road ends packs differently. So I ask what I am carrying, and whether I would be glad to hand it over as it is. Do I live like someone on the way home, or like someone who thinks he is staying here?",
+    "reflectionBn": "চারটি আরবি শব্দ। আগের আয়াতগুলো যা বলেছে, তার পুরো জবাব এতেই। এক লোক নিজের হাতের সম্পদের দিকে তাকাল, ভাবল তার আর কাউকে লাগবে না, তারপর সীমা ছাড়িয়ে গেল। জবাবটা তার সম্পদ নিয়ে তর্ক করে না, তার পেছনের লোক গোনে না। শুধু জানিয়ে দেয় সে কোথায় যাচ্ছে: আপনার রবের দিকেই ফিরে যাওয়া। যা কিছু সে জমিয়েছে, সব নিয়ে তাকে ফিরতে হবে যিনি দিয়েছেন তাঁর কাছে, আর সে সম্পর্কে জিজ্ঞাসা হবে। পথ কোথায় শেষ, যে মুসাফির জানে, সে ব্যাগ গোছায় অন্যভাবে। তাই নিজেকে জিজ্ঞেস করি, আমি কী বয়ে নিয়ে চলেছি? যেমন আছে তেমন অবস্থায় তা ফেরত দিতে কি আমি খুশি হব? আমি কি বাড়ির পথের যাত্রীর মতো চলি, নাকি এমনভাবে, যেন এখানেই থেকে যাব?",
+    "pointsEn": [
+      "If I were asked today where my money came from and where it went, which part of the answer would I rather not give?",
+      "What have I come to feel I need from no one, not even from Allah?",
+      "How many unseen hands brought me the last meal I ate, and when did I last thank the One who set them all to work?",
+      "Which act of obedience have I let slip because the return feels far away?",
+      "When I think of going back to my Lord, is my first feeling fear, hope, or nothing at all, and what does that tell me?"
+    ],
+    "pointsBn": [
+      "আজ যদি আমাকে জিজ্ঞেস করা হয়, আমার টাকা কোথা থেকে এল আর কোথায় গেল, জবাবের কোন অংশটা আমি দিতে চাইব না?",
+      "কোন জিনিসের ব্যাপারে আমি ভাবতে শুরু করেছি যে তার জন্য কাউকে লাগে না, এমনকি আল্লাহকেও না?",
+      "শেষ যে খাবারটা খেয়েছি, তা আমার মুখে পৌঁছাতে কত অদেখা হাত খেটেছে? যিনি তাদের সবাইকে কাজে লাগিয়েছেন, তাঁর শোকর শেষ কবে আদায় করেছি?",
+      "ফিরে যাওয়ার দিনটা দূরে মনে হয় বলে কোন আমলটা আমি ঢিলে করে ফেলেছি?",
+      "রবের কাছে ফিরে যাওয়ার কথা ভাবলে প্রথমে কী জাগে, ভয়, আশা, নাকি কিছুই না? এ থেকে নিজের সম্পর্কে কী জানতে পারি?"
+    ],
+    "lessonEn": "Live as one who is returning to your Lord, and hold whatever you gather as something you will be asked about: where it came from and where it went.",
+    "lessonBn": "রবের কাছে ফিরে যাচ্ছেন, এমন মানুষের মতো বাঁচুন। যা কিছু জমান, মনে রাখুন তা নিয়ে জিজ্ঞাসা হবে: কোথা থেকে এল আর কোথায় গেল।"
   }
 };
 

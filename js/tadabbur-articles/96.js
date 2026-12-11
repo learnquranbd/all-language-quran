@@ -595,6 +595,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "96:8": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Reply After the Charge",
+          "bn": "অভিযোগের পরে জবাব"
+        },
+        "p": [
+          {
+            "en": "Inna ila rabbika ar-ruj'a: indeed, to your Lord is the return. The verse is four Arabic words, and it comes straight after two verses that make a charge. 96:6 says that man oversteps, and 96:7 gives the reason: because he sees himself self-sufficient. This verse adds no third accusation. It names a destination. The article on 96:7 has already followed the commentators through the charge, so this one stays with the reply and names its neighbours only as its setting.",
+            "bn": "ইন্না ইলা রব্বিকার রুজআ: নিশ্চয়ই আপনার রবের দিকেই ফিরে যাওয়া। আরবিতে আয়াতটি চারটি শব্দের। ঠিক আগের দুই আয়াতে একটা অভিযোগ উঠেছে। ৯৬:৬ বলেছে, মানুষ সীমা ছাড়িয়ে যায়। ৯৬:৭ তার কারণ দেখিয়েছে: সে নিজেকে অভাবমুক্ত মনে করে। এ আয়াত তৃতীয় কোনো অভিযোগ যোগ করে না, বরং একটা গন্তব্যের নাম বলে। অভিযোগের দিকটা তাফসীরকারদের সঙ্গে মিলিয়ে ৯৬:৭-এর লেখায় আগেই দেখা হয়েছে। তাই এ লেখা থাকবে জবাবটির সঙ্গে, আশপাশের আয়াত আসবে শুধু প্রেক্ষাপট হয়ে।"
+          },
+          {
+            "en": "The surah opened by telling the Prophet ﷺ to read in the name of a Lord who created and who taught by the pen. Then 96:6 turned to a man who takes the gifts and forgets the Giver. Here the word Lord comes back, rabbika, your Lord, and in the Arabic order it is heard before the return itself. The ending, ar-ruj'a, carries the same long final vowel as yatgha and istaghna before it and yanha and salla after it, so the reply sounds in the same key as the charge.",
+            "bn": "সূরার শুরুতে নবী ﷺ-কে বলা হয়েছিল সেই রবের নামে পড়তে, যিনি সৃষ্টি করেছেন, যিনি কলম দিয়ে শিখিয়েছেন। তারপর ৯৬:৬ ফিরল এমন এক মানুষের দিকে, যে দান নেয় কিন্তু দাতাকে ভুলে যায়। এ আয়াতে রব শব্দটা আবার ফিরে এসেছে: রব্বিকা, আপনার রব। আরবি বাক্যে ফিরে যাওয়ার কথা আসার আগেই কানে পৌঁছায় আপনার রবের দিকে। শেষ শব্দ আর-রুজআ শেষ হয়েছে সেই দীর্ঘ স্বরে, যা আগে ইয়াতগা ও ইসতাগনা-য় আর পরে ইয়ানহা ও সাল্লা-য় শোনা যায়। জবাবটা তাই অভিযোগের সুরেই বাজে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Noun Made for Returning",
+          "bn": "ফেরার নামেই এক শব্দ"
+        },
+        "p": [
+          {
+            "en": "The commentators who stop on the word itself agree on what it is. Al-Qurtubi writes that ar-ruj'a, al-marji' and ar-ruju' are all masdars, verbal nouns, and that one says raja'a ilayhi ruju'an, marji'an and ruj'a, the last on the pattern fu'la. Al-Baghawi says the same in a bracketed line: ar-ruj'a is a masdar on the pattern fu'la. Ma'arif al-Qur'an gives a parallel a reader may know, calling it a verbal noun like bushra, good news, and draws from it that all will be returning to their Lord.",
+            "bn": "যাঁরা শব্দটার উপর থেমেছেন, তাঁরা এর পরিচয়ে একমত। কুরতুবী লেখেন, আর-রুজআ, আল-মারজি আর আর-রুজূ, তিনটিই মাসদার, অর্থাৎ ক্রিয়াবাচক বিশেষ্য। আরবিতে বলা হয় রাজাআ ইলাইহি রুজূআন, মারজিআন, রুজআ। শেষেরটি ফুলা ওজনে। বাগাভীও বন্ধনীর ভেতরে এক লাইনে একই কথা বলেন: আর-রুজআ ফুলা ওজনের মাসদার। মাআরিফুল কুরআন পাঠকের চেনা একটা তুলনা টানে: শব্দটা বুশরা, মানে সুসংবাদ, শব্দের মতোই ক্রিয়াবাচক বিশেষ্য। এখান থেকে সে টানে এই অর্থ, সবাইকেই তাদের রবের কাছে ফিরে যেতে হবে।"
+          },
+          {
+            "en": "The verse, as worded, names the act and not the actor. It does not say he will return, or you will return; it says the returning belongs to your Lord. On where and when, the commentators are brief. Al-Baghawi glosses the word as al-marji' fil-akhira, the return in the Hereafter. Ibn Kathir's Arabic pairs two words, al-masir wal-marji', the destination and the return, and places both with Allah. Neither gloss lingers on the moment of death; both look to what waits after it.",
+            "bn": "আয়াতের শব্দে আছে কাজটার নাম, কে করছে তার নাম নেই। বলা হয়নি সে ফিরবে, বা আপনি ফিরবেন। বলা হয়েছে, ফিরে যাওয়াটা আপনার রবের দিকেই। কোথায় আর কখন, এ নিয়ে তাফসীরকারেরা অল্প কথায় সারেন। বাগাভী অর্থ করেন আল-মারজিউ ফিল আখিরাহ, আখিরাতে ফিরে যাওয়া। ইবন কাসীর আরবিতে দুটি শব্দ পাশাপাশি রাখেন, আল-মাসীর ওয়াল-মারজি, গন্তব্য আর প্রত্যাবর্তন, আর দুটিকেই রাখেন আল্লাহর কাছে। মৃত্যুর মুহূর্তে কেউই থামেন না। দুজনেরই চোখ তার পরে যা অপেক্ষা করছে সেদিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Lord, Whose Return",
+          "bn": "কার রব, কার ফেরা"
+        },
+        "p": [
+          {
+            "en": "Who is addressed by your Lord, and who is returning? At-Tabari answers both in one line: inna ila rabbika ya Muhammad marji'ahu, to your Lord, O Muhammad, is his return. On this reading the verse is spoken to the Prophet ﷺ about the man of the previous verses, and the one returning is that man. Al-Qurtubi reads it the same way: marji'u man hadha wasfuhu, the return of the one so described. He then adds, in Allah's own voice, fa-nujazihi, and We will recompense him.",
+            "bn": "আপনার রব বলে কাকে সম্বোধন করা হচ্ছে, আর ফিরছে কে? তাবারী এক লাইনে দুটোরই জবাব দেন: ইন্না ইলা রব্বিকা ইয়া মুহাম্মাদু মারজিআহু, হে মুহাম্মাদ, আপনার রবের দিকেই তার ফিরে যাওয়া। এ পাঠে কথাটা নবী ﷺ-কে বলা হচ্ছে আগের আয়াতের সেই লোকটির ব্যাপারে, আর ফিরবে সেই লোকটিই। কুরতুবীও একইভাবে পড়েন: মারজিউ মান হাযা ওয়াসফুহু, এমন বৈশিষ্ট্যের লোকের ফিরে যাওয়া। তারপর আল্লাহর নিজের ভাষায় যোগ করেন: ফা-নুজাযীহি, আর আমি তাকে প্রতিফল দেব।"
+          },
+          {
+            "en": "Ibn Kathir frames it differently. Allah, he writes, threatened the man, warned him and admonished him, and his gloss then turns to that man directly: to Allah is the destination and the return, wa sa-yuhasibuka 'ala malika, and He will call you to account for your wealth. The Muyassar, which treats 96:7 and 96:8 together, widens the audience: let every tyrant know that the destination is to Allah. Ma'arif al-Qur'an widens it further still, to everyone, since all will be returning to their Lord.",
+            "bn": "ইবন কাসীরের উপস্থাপন আলাদা। তিনি লেখেন, আল্লাহ লোকটিকে হুমকি দিলেন, সতর্ক করলেন, উপদেশ দিলেন। তারপর তাঁর ব্যাখ্যা সরাসরি সেই লোকটির দিকে ফেরে: আল্লাহর কাছেই গন্তব্য, তাঁর কাছেই ফেরা, ওয়া সা-ইউহাসিবুকা আলা মালিকা, আর তিনি তোমার সম্পদের হিসাব নেবেন। মুয়াসসার ৯৬:৭ ও ৯৬:৮ একসঙ্গে ব্যাখ্যা করে শ্রোতার পরিধি বাড়িয়ে দেয়: প্রত্যেক সীমালঙ্ঘনকারী জেনে রাখুক, শেষ গন্তব্য আল্লাহর কাছে। মাআরিফুল কুরআন পরিধি আরও বাড়ায়, সবার কাছে, কারণ সবাইকেই রবের কাছে ফিরতে হবে।"
+          },
+          {
+            "en": "The readings differ in whom the sentence faces: the Prophet ﷺ, told about his opponent; the transgressor himself, warned to his face; or every person who will ever live. The commentators do not argue the point with each other, and this article records each reading under its own name without choosing between them. On any of them, the man of 96:7, who saw himself in need of no one, learns that he does not even decide where his own road ends.",
+            "bn": "পাঠগুলোর পার্থক্য হলো বাক্যটা কার দিকে মুখ করে আছে। নবী ﷺ-এর দিকে, তাঁকে প্রতিপক্ষের খবর দিতে? সীমালঙ্ঘনকারীর দিকে, তাকে সরাসরি সতর্ক করতে? নাকি দুনিয়ার প্রতিটি মানুষের দিকে? তাফসীরকারেরা এ নিয়ে পরস্পরের সঙ্গে তর্ক করেননি। এ লেখাও প্রতিটি পাঠ তার বক্তার নামে রেখে দেয়, কোনোটাকে বেছে নেয় না। যেটাই ধরা হোক, ৯৬:৭-এর সেই লোক, যে ভেবেছিল তার কাউকে লাগে না, জেনে যায় যে নিজের পথ কোথায় শেষ হবে, সেটাও তার হাতে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Threat, Warning and Counsel",
+          "bn": "হুমকি, সতর্কতা আর নসিহত"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir names what the verse does with three verbs: tahaddadahu wa tawa''adahu wa wa'azahu, He threatened him, warned him and admonished him. As this article reads the three, the first two look at what is coming, while the third is counsel, and counsel is only given while there is still time to take it. At-Tabari spells out the threat: whoever returns will taste of His painful punishment ma la qibala lahu bihi, what he has no power to bear.",
+            "bn": "আয়াতটি কী করে, ইবন কাসীর তা তিনটি ক্রিয়ায় বলেন: তাহাদ্দাদাহু ওয়া তাওয়াআদাহু ওয়া ওয়াআযাহু, তিনি তাকে হুমকি দিলেন, সতর্ক করলেন, নসিহত করলেন। এ লেখার পাঠে প্রথম দুটি তাকিয়ে আছে সামনে কী আসছে তার দিকে। তৃতীয়টি নসিহত, আর নসিহত করা হয় তখনই, যখন তা মেনে নেওয়ার সময় এখনো বাকি। হুমকিটা খুলে বলেন তাবারী: যে ফিরবে, সে তাঁর যন্ত্রণাদায়ক শাস্তির এমন স্বাদ নেবে, মা লা কিবালা লাহু বিহি, যা সইবার কোনো ক্ষমতা তার নেই।"
+          },
+          {
+            "en": "Al-Qurtubi and the Muyassar speak of recompense rather than of punishment alone. Al-Qurtubi's fa-nujazihi, We will recompense him, and the Muyassar's fa-yujazi kulla insanin bi-'amalihi, He repays every person according to his deed, frame the return as a reckoning that weighs what was done. For the wealth the man of 96:7 leaned on, Ibn Kathir's gloss supplies what will be asked, as the article on that verse noted: where it was gathered from, and on what it was spent.",
+            "bn": "কুরতুবী আর মুয়াসসার শুধু শাস্তির কথা বলেন না, বলেন প্রতিফলের কথা। কুরতুবীর ফা-নুজাযীহি, আমি তাকে প্রতিফল দেব, আর মুয়াসসারের ফা-ইউজাযী কুল্লা ইনসানিন বি-আমালিহি, তিনি প্রত্যেক মানুষকে তার আমল অনুযায়ী প্রতিদান দেবেন। দুটো কথাই ফিরে যাওয়াকে দেখায় এমন এক হিসাব হিসেবে, যেখানে করা কাজ মাপা হবে। ৯৬:৭-এর লোকটি যে সম্পদে ভর দিয়েছিল, তা নিয়ে কী জিজ্ঞাসা হবে, ইবন কাসীরের ব্যাখ্যা তা বলে দেয়, যেমন সে আয়াতের লেখায় আগেই এসেছে: কোথা থেকে জমিয়েছে, আর কিসে খরচ করেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Who Are Never Full",
+          "bn": "দুই ক্ষুধার্ত, যাদের পেট ভরে না"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir follows this verse with a saying of 'Abdullah, through a chain he gives from Ibn Abi Hatim. 'Abdullah said: 'Two hungry ones are never sated, the one with knowledge and the one with the world, and they are not alike. As for the one with knowledge, he grows in the good pleasure of the Most Merciful; as for the one with the world, he goes ever further in transgression' (our translation). Then he recited 96:6 and 96:7, and for the other he recited 35:28.",
+            "bn": "এ আয়াতের পরে ইবন কাসীর আবদুল্লাহর একটি উক্তি আনেন, ইবন আবী হাতিমের সনদে। আবদুল্লাহ বলেন: 'দুই ক্ষুধার্তের পেট কখনো ভরে না, জ্ঞানের অধিকারী আর দুনিয়ার অধিকারী। তারা দুজন সমান নয়। জ্ঞানের অধিকারী দয়াময়ের সন্তুষ্টিতে বাড়তেই থাকে। আর দুনিয়ার অধিকারী সীমালঙ্ঘনে আরও এগিয়ে যেতে থাকে' (আমাদের অনুবাদ)। তারপর তিনি ৯৬:৬ ও ৯৬:৭ তিলাওয়াত করেন, আর অন্যজনের জন্য তিলাওয়াত করেন ৩৫:২৮।"
+          },
+          {
+            "en": "Ibn Kathir adds that the saying has also been narrated raised to the Messenger of Allah ﷺ, and he names no source and no grading for that form. This article therefore gives the words as 'Abdullah's own, as Ibn Abi Hatim's chain presents them, and builds nothing on the raised form. Placed beside this verse, the saying sets two hungers side by side. Both keep wanting more. One ends nearer the pleasure of the Most Merciful; the other runs on into the tughyan that 96:6 named.",
+            "bn": "ইবন কাসীর যোগ করেন, কথাটি আল্লাহর রাসূল ﷺ পর্যন্ত মারফূ সূত্রেও বর্ণিত হয়েছে। তবে সে রূপের কোনো উৎস বা মান তিনি উল্লেখ করেননি। তাই এ লেখা কথাগুলোকে আবদুল্লাহর নিজের কথা হিসেবেই রাখে, ইবন আবী হাতিমের সনদ যেভাবে এনেছে, আর মারফূ রূপের উপর কিছুই দাঁড় করায় না। এ আয়াতের পাশে রাখলে উক্তিটি দুই ক্ষুধাকে মুখোমুখি দাঁড় করায়। দুটোই আরও চায়। একটা শেষ হয় দয়াময়ের সন্তুষ্টির কাছাকাছি গিয়ে, অন্যটা গড়িয়ে যায় সেই তুগইয়ানের দিকে, যার কথা ৯৬:৬ বলেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asked Before the Feet Move",
+          "bn": "পা নড়ার আগেই প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "None of the commentators fetched for this verse attaches a sound hadith of the Prophet ﷺ to 96:8 itself. The report of Abu Hurayrah that Ibn Kathir brings in this passage, about Abu Jahl's threat against the Prophet ﷺ at prayer, belongs to the verses from 96:9 onward, and the article on 96:7 has already named it. One general narration, which is not tied to this verse and which no tafsir here cites, speaks to the same questioning that Ibn Kathir's gloss describes.",
+            "bn": "এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই ৯৬:৮-এর সঙ্গে নবী ﷺ-এর কোনো সহীহ হাদীস যুক্ত করেনি। এ অংশে ইবন কাসীর আবু হুরায়রা (রাঃ)-এর যে বর্ণনা আনেন, নামাযরত নবী ﷺ-কে আবু জাহলের হুমকি নিয়ে, তা ৯৬:৯ থেকে পরের আয়াতগুলোর বিষয়, আর ৯৬:৭-এর লেখায় তার উল্লেখ হয়ে গেছে। তবে একটি সাধারণ বর্ণনা আছে, এ আয়াতের সঙ্গে যুক্ত নয়, এখানকার কোনো তাফসীরও তা আনেনি। ইবন কাসীরের ব্যাখ্যায় যে জিজ্ঞাসার কথা, সেটির কথাই বলে এ বর্ণনা।"
+          },
+          {
+            "en": "At-Tirmidhi (2417) records from Abu Barzah al-Aslami (RA) that the Prophet ﷺ said a servant's feet will not move on the Day of Resurrection until he is asked about his life, his knowledge, his body, and his wealth, how he earned it and where he spent it. At-Tirmidhi grades it hasan sahih. Its full wording is quoted in the article on 15:92. The verse names the return; the narration names some of what is asked on arrival, and its clause on wealth runs close to Ibn Kathir's gloss here.",
+            "bn": "তিরমিযী (২৪১৭) আবু বারযা আসলামী (রাঃ) থেকে বর্ণনা করেন, নবী ﷺ বলেছেন, কিয়ামতের দিন বান্দার পা নড়বে না যতক্ষণ না তাকে জিজ্ঞেস করা হবে তার আয়ু, তার জ্ঞান, তার দেহ আর তার সম্পদ সম্পর্কে: কীভাবে উপার্জন করেছে, কোথায় খরচ করেছে। তিরমিযী একে হাসান সহীহ বলেছেন। এর পূর্ণ ভাষ্য উদ্ধৃত হয়েছে ১৫:৯২-এর লেখায়। আয়াতটি বলে ফিরে যাওয়ার কথা। বর্ণনাটি বলে পৌঁছানোর পর কী কী জিজ্ঞেস করা হবে, আর সম্পদ নিয়ে তার কথাটা এখানে ইবন কাসীরের ব্যাখ্যার খুব কাছাকাছি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Morsel and the Bazaar",
+          "bn": "এক লোকমা আর প্রয়োজনের বাজার"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an reads the verse on two levels and says so. The apparent meaning, it writes, is returning to the Lord after death, giving account of good and bad deeds, and seeing with one's own eyes the evil consequences of arrogance. The profounder meaning is that man, though endowed with great powers and created in the best make, errs grievously if he thinks he can do without Allah's help and guidance, since his capacities, alone or together with others, are at best limited.",
+            "bn": "মাআরিফুল কুরআন আয়াতটি দুই স্তরে পড়ে, আর তা খোলাখুলিই বলে। বাহ্যিক অর্থ, সে লেখে, মৃত্যুর পর রবের কাছে ফিরে যাওয়া, ভালো-মন্দ আমলের হিসাব দেওয়া, আর অহংকারের মন্দ পরিণাম নিজের চোখে দেখা। গভীরতর অর্থ হলো, মানুষকে বিরাট ক্ষমতা দেওয়া হয়েছে, সবচেয়ে সুন্দর গড়নে সৃষ্টি করা হয়েছে, তবু সে মারাত্মক ভুল করে যদি ভাবে আল্লাহর সাহায্য আর হিদায়াত ছাড়াই তার চলবে। কারণ একা হোক বা দল বেঁধে, তার সামর্থ্যের একটা সীমা আছেই।"
+          },
+          {
+            "en": "From there Ma'arif turns to people's need of each other. Allah made man a social being, it says, and a fresh morsel that we swallow without a thought is the work of thousands of people and animals over a long time, none of them our servants. It was Allah who inspired someone to farm, someone else to work wood or iron, others to trade, and so set up a bazaar of human needs that no government or individual could build. Careful thought along this line, Ma'arif concludes, leads back to the verse.",
+            "bn": "এরপর মাআরিফুল কুরআন আসে মানুষের পরস্পরের প্রয়োজনের কথায়। আল্লাহ মানুষকে সামাজিক জীব বানিয়েছেন। যে তাজা লোকমাটা আমরা না ভেবেই গিলে ফেলি, তার পেছনে দীর্ঘ সময় খেটেছে হাজারো মানুষ আর পশু, তাদের কেউই আমাদের চাকর নয়। আল্লাহই কারও মনে চাষি হওয়ার ইচ্ছা দিয়েছেন, কারও মনে কাঠ বা লোহার কাজ, কারও মনে ব্যবসা। এভাবেই তিনি মানুষের প্রয়োজনের এমন এক বাজার বসিয়েছেন, যা কোনো সরকার বা কোনো ব্যক্তি বসাতে পারত না। মাআরিফুল কুরআনের উপসংহার: এ পথে মন দিয়ে ভাবলে শেষে এ আয়াতেই ফিরে আসতে হয়।"
+          },
+          {
+            "en": "Set beside 96:7, this second reading meets the man who saw himself self-sufficient on his own ground. In Ma'arif's words, if he thinks deeply he will find that he needs Allah for every movement and pause, and its closing line reads the verse as a witness that ultimately all things are under Divine power and wisdom. Both levels belong to Ma'arif, and this article keeps them in the order it gives them.",
+            "bn": "৯৬:৭-এর পাশে রাখলে এই দ্বিতীয় পাঠ নিজেকে অভাবমুক্ত ভাবা লোকটিকে তার নিজের মাঠেই ধরে ফেলে। মাআরিফুল কুরআনের কথায়, গভীরভাবে ভাবলে সে দেখবে, প্রতিটি নড়াচড়া আর প্রতিটি থেমে থাকার জন্য তার আল্লাহকে দরকার। শেষ লাইনে সে আয়াতটিকে পড়ে এই সাক্ষ্য হিসেবে যে, শেষ পর্যন্ত সবকিছুই আল্লাহর কুদরত আর হিকমতের অধীন। দুটি স্তরই মাআরিফুল কুরআনের, আর এ লেখা সেগুলো তার দেওয়া ক্রমেই রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Forgetting Where the Road Ends",
+          "bn": "পথের শেষটা ভুলে যাওয়া"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di reads the verse as the very thing the transgressor has lost sight of. Wa nasiya, he forgot, that to his Lord is the return, and he did not fear the recompense. Then as-Sa'di traces where that forgetting can lead. Rubbama, it may be, his state reaches the point where he leaves guidance himself and calls others to leave it too, and forbids the prayer, which as-Sa'di calls the best of the deeds of faith.",
+            "bn": "সা'দী আয়াতটিকে পড়েন ঠিক সেই জিনিস হিসেবে, যা সীমালঙ্ঘনকারী চোখের আড়াল করে ফেলেছে। ওয়া নাসিয়া, সে ভুলে গেছে যে তার রবের কাছেই ফিরে যাওয়া, আর প্রতিফলের ভয় করেনি। তারপর সা'দী দেখান, এ ভুলে যাওয়া কোথায় গিয়ে ঠেকতে পারে। রুব্বামা, হতে পারে, তার অবস্থা এমন জায়গায় পৌঁছায় যে সে নিজে হিদায়াত ছেড়ে দেয়, অন্যদেরও ছাড়তে ডাকে, আর নামাযে বাধা দেয়। সেই নামায, যাকে সা'দী বলেন ঈমানের আমলগুলোর মধ্যে শ্রেষ্ঠ।"
+          },
+          {
+            "en": "That last clause is a bridge. The next verses, 96:9 and 96:10, ask: have you seen the one who forbids a servant when he prays? Taken with 96:7, the sequence runs from seeing oneself as needing nothing, through forgetting the return, to standing in the way of someone else's worship; as-Sa'di's line on this verse supplies the last two steps. This article only points to those verses and goes no further into them. What it takes from as-Sa'di is that the forgetting comes first.",
+            "bn": "শেষ কথাটা একটা সেতু। পরের দুই আয়াত, ৯৬:৯ ও ৯৬:১০, প্রশ্ন করে: তুমি কি তাকে দেখেছ, যে এক বান্দাকে নামায পড়তে নিষেধ করে? ৯৬:৭ সঙ্গে নিলে ধাপগুলো দাঁড়ায় এমন: প্রথমে নিজেকে কারও মুখাপেক্ষী না ভাবা, তারপর ফিরে যাওয়ার কথা ভুলে যাওয়া, শেষে অন্যের ইবাদতের পথে বাধা হয়ে দাঁড়ানো। শেষ দুটি ধাপ এসেছে এ আয়াতে সা'দীর কথা থেকে। এ লেখা ওই আয়াতগুলোর দিকে শুধু ইশারা করে, ভেতরে ঢোকে না। সা'দীর কাছ থেকে সে নেয় একটাই কথা: ভুলে যাওয়াটা আসে সবার আগে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Spoken to the One Reading",
+          "bn": "কথাটা পাঠকের উদ্দেশে"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse answers the man described in 96:6 and 96:7, and some reports in this passage name Abu Jahl, one man in the Prophet's ﷺ own lifetime. The verse describes what its text describes and licenses nothing against any living person or community. It gives no one a warrant to point at a rich or powerful person and announce that this is the one whose return will go badly. The return is to the Lord, and so is the judgment; the person this verse reaches today is the reader.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি জবাব দিচ্ছে ৯৬:৬ ও ৯৬:৭-এ বর্ণিত লোকটিকে, আর এ অংশের কিছু বর্ণনায় আবু জাহলের নাম এসেছে, যিনি নবী ﷺ-এর জীবদ্দশার একজন মানুষ। আয়াতটি তার শব্দে যা বলে, শুধু সেটুকুই বলে। জীবিত কোনো মানুষ বা কোনো গোষ্ঠীর বিরুদ্ধে কিছু করার অনুমতি এটা দেয় না। কোনো ধনী বা ক্ষমতাবান লোকের দিকে আঙুল তুলে কাউকে বলার অধিকার দেয় না যে, এরই ফিরে যাওয়াটা খারাপ হবে। ফিরে যাওয়া রবের কাছে, বিচারও তাঁরই। আজ এ আয়াত যার কাছে পৌঁছায়, সে হলো পাঠক নিজে।"
+          },
+          {
+            "en": "What follows is this article's own reading, not a claim of the commentators. The man of 96:7 forgot the return because his hands were full. The verse, read this way, asks me to keep the end in view while my own hands are still full: a salary, a skill, a family behind me. It asks me to put to myself, before I am asked, the question Ibn Kathir gives: where did this come from, and where is it going? A question answered in advance is lighter to carry back.",
+            "bn": "এখান থেকে যা বলা হচ্ছে, তা এ লেখার নিজের পাঠ, তাফসীরকারদের দাবি নয়। ৯৬:৭-এর লোকটি ফিরে যাওয়ার কথা ভুলেছিল, কারণ তার হাত ভরা ছিল। এভাবে পড়লে আয়াতটি আমাকে বলে, আমার হাতও যখন ভরা, বেতন, দক্ষতা, পেছনে দাঁড়ানো পরিবার, তখনই শেষটা চোখের সামনে রাখতে। জিজ্ঞাসা আসার আগে নিজেকেই সেই প্রশ্ন করতে, যা ইবন কাসীর বলেছেন: এটা কোথা থেকে এল, আর কোথায় যাচ্ছে? যে প্রশ্নের জবাব আগে থেকে তৈরি, তা বয়ে নিয়ে ফেরা হালকা।"
+          },
+          {
+            "en": "Still on this article's own reading, 'Abdullah's two hungers offer a test. Hunger does not switch off, so the question is what it is fed. A hunger for knowledge that draws one nearer the pleasure of the Most Merciful, and a hunger for the world that runs on into transgression, can live in one person on the same day. The return in 96:8 is the same for both of them. What differs is what each one brings back to the Lord.",
+            "bn": "এ লেখার নিজের পাঠেই বলি, আবদুল্লাহর দুই ক্ষুধা একটা পরীক্ষা হয়ে দাঁড়ায়। ক্ষুধা তো বন্ধ হয় না, প্রশ্ন হলো তাকে কী খাওয়ানো হচ্ছে। যে জ্ঞানের ক্ষুধা দয়াময়ের সন্তুষ্টির কাছে টেনে নেয়, আর যে দুনিয়ার ক্ষুধা গড়িয়ে যায় সীমালঙ্ঘনের দিকে, দুটোই একই মানুষের ভেতরে একই দিনে বাস করতে পারে। ৯৬:৮-এর ফিরে যাওয়া দুজনের জন্যই এক। পার্থক্য শুধু, কে রবের কাছে কী নিয়ে ফেরে।"
+          }
+        ]
+      }
+    ]
+  },
   "96:11-12": {
     "sections": [
       {
