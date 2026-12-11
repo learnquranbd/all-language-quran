@@ -11,6 +11,138 @@
 var TADABBUR_ARTICLES = window.TADABBUR_ARTICLES = (window.TADABBUR_ARTICLES || {});
 
 Object.assign(TADABBUR_ARTICLES, {
+  "72:1": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Surah That Opens With Say",
+          "bn": "‘বলুন’ দিয়ে যে সূরার শুরু"
+        },
+        "p": [
+          {
+            "en": "Qul uhiya ilayya annahu stama'a nafarun mina l-jinni fa-qalu inna sami'na qur'anan 'ajaba: say, it has been revealed to me that a company of the jinn listened, and they said, we have heard a wondrous recitation. Al-Qurtubi notes that the surah is Makkan by everyone's account. It opens with a command to speak. Ibn Kathir reads it as Allah ordering His Messenger to tell his people that the jinn listened to the Qur'an, believed in it, affirmed its truth and yielded to it.",
+            "bn": "কুল উহিয়া ইলাইয়া আন্নাহুসতামাআ নাফারুম মিনাল জিন্নি ফাকালূ ইন্না সামি'না কুরআনান আজাবা: বলুন, আমার কাছে ওহী এসেছে যে, জ্বিনদের একটি দল কান পেতে শুনেছে, তারপর বলেছে, আমরা এক আশ্চর্য কুরআন শুনেছি। কুরতুবী জানান, সূরাটি সবার মতেই মক্কী। এর প্রথম শব্দই কথা বলার আদেশ। ইবন কাসীরের ব্যাখ্যায়, আল্লাহ তাঁর রাসূলকে বলছেন নিজের কওমকে জানিয়ে দিতে: জ্বিনেরা কুরআন শুনেছে, তাতে ঈমান এনেছে, একে সত্য বলে মেনেছে, আর এর সামনে মাথা নত করেছে।"
+          },
+          {
+            "en": "As-Sa'di names the audience: say, O Messenger, to the people. What follows the command is not something the Prophet ﷺ had seen for himself. Al-Qurtubi glosses the verb as Allah revealing to him, on the tongue of Jibril, that a company of jinn had listened to him, and adds that he had no knowledge of it before the revelation came; this, he says, is the view of Ibn 'Abbas (RA) and others. The report at-Tabari gives from Ibn 'Abbas on this verse ends with the line: what was revealed to him was the speech of the jinn.",
+            "bn": "কাদের বলতে হবে, সা'দী তা স্পষ্ট করে দেন: হে রাসূল, মানুষকে বলুন। আদেশের পরে যে খবর আসে, তা নবী ﷺ নিজের চোখে দেখে বলেননি। কুরতুবী ক্রিয়াটির ব্যাখ্যা দেন এভাবে: আল্লাহ জিবরীলের মুখে তাঁকে জানালেন যে একদল জ্বিন তাঁর তিলাওয়াত শুনেছে। সঙ্গে যোগ করেন, ওহী আসার আগে তিনি এ বিষয়ে কিছুই জানতেন না, আর ইবন আব্বাস (রাঃ) ও অন্যদের মত এটাই। এ আয়াতে তাবারী ইবন আব্বাস থেকে যে বর্ণনা আনেন, তার শেষ কথাটা হলো: তাঁর কাছে ওহী হিসেবে এসেছিল জ্বিনদের কথাই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ibn Abi 'Abla's Reading",
+          "bn": "ইবন আবী আবলার কিরাআত"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records a variant on the first verb. The common reading is uhiya, the passive of awha, to reveal. Ibn Abi 'Abla read it on the older form: Arabic says both awha ilayhi and waha ilayhi, and in the passive of the simpler verb the opening w turns into a hamza. Al-Qurtubi compares wa-idha r-rusulu uqqitat in 77:11, where the same change has happened to a word from waqt, time. The meaning does not move; the reading shows the verb resting on a root that also has a plainer form.",
+            "bn": "প্রথম ক্রিয়াটির একটি ভিন্ন পাঠ কুরতুবী উল্লেখ করেন। প্রচলিত পাঠ উহিয়া, আওহা অর্থাৎ ওহী পাঠানো থেকে কর্মবাচ্য। ইবন আবী আবলা পড়েছেন মূল রূপের উপর। আরবীতে আওহা ইলাইহি আর ওয়াহা ইলাইহি দুটোই বলা হয়। সহজ ক্রিয়াটির কর্মবাচ্যে শুরুর ওয়াও হামযায় বদলে যায়। কুরতুবী তুলনা টানেন ৭৭:১১ আয়াতের ওয়া ইযার রুসুলু উক্কিতাত দিয়ে। সেখানে ওয়াক্ত, অর্থাৎ সময় থেকে আসা শব্দে একই বদল ঘটেছে। অর্থ এতে নড়ে না। পাঠটি শুধু দেখায়, ক্রিয়াটির ধাতুর একটি সরল রূপও আছে।"
+          },
+          {
+            "en": "Nafar, Ma'arif al-Qur'an explains, is used for a group of three to ten, and it adds that these jinn are said to have been nine, from a place called Nasibin. At-Tabari supplies the object of the listening: they listened to this Qur'an, then said to their people, once they had heard it, the words that follow. The Muyassar puts the whole clause in the Prophet's own voice: a company of jinn listened to my recitation of the Qur'an. The verse itself names no place, no hour and no number. Those details come from the reports below.",
+            "bn": "মাআরিফুল কুরআন জানায়, নাফার শব্দটি তিনজন থেকে দশজনের দলের জন্য ব্যবহৃত হয়। সঙ্গে বলে, এই জ্বিনেরা নাসীবীন নামের জায়গার নয়জন ছিল বলে বর্ণিত আছে। কী শুনেছিল, তাবারী তা জুড়ে দেন: তারা শুনেছিল এই কুরআন, আর শোনার পর নিজেদের লোকদের গিয়ে পরের কথাগুলো বলেছিল। মুয়াসসার পুরো বাক্যটা নবীর নিজের মুখে বসিয়ে দেয়: একদল জ্বিন আমার কুরআন তিলাওয়াত মন দিয়ে শুনেছে। আয়াত নিজে কোনো জায়গা, সময় বা সংখ্যার নাম নেয় না। এসব খুঁটিনাটি আসে নিচের বর্ণনাগুলো থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Known Only Through Revelation",
+          "bn": "জানলেন কেবল ওহীর মাধ্যমে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi asks the question directly: did the Prophet ﷺ see them or not? The apparent sense of the Qur'an, he says, is that he did not, because of the word istama'a, listened, here, and because of 46:29, where Allah turned a company of jinn towards him to listen to the Qur'an. Ma'arif al-Qur'an draws the same lesson from the opening words: say, it has been revealed to me shows that he did not see the group who heard him recite, and that Allah informed him by revealing this surah.",
+            "bn": "কুরতুবী সরাসরি প্রশ্ন তোলেন: নবী ﷺ কি তাদের দেখেছিলেন? তাঁর মতে কুরআনের বাহ্যিক অর্থ বলে, দেখেননি। প্রমাণ এখানকার ইসতামাআ, অর্থাৎ কান পেতে শুনল শব্দটি। আরেক প্রমাণ ৪৬:২৯, যেখানে আল্লাহ একদল জ্বিনকে কুরআন শোনার জন্য তাঁর দিকে ফিরিয়ে দিয়েছিলেন। মাআরিফুল কুরআন সূরার প্রথম কথাগুলো থেকেই একই শিক্ষা নেয়। ‘বলুন, আমার কাছে ওহী এসেছে’ কথাটি দেখায়, যে দলটি তাঁর তিলাওয়াত শুনেছিল তাদের তিনি দেখেননি। আল্লাহ এই সূরা নাযিল করেই তাঁকে খবরটা দিয়েছেন।"
+          },
+          {
+            "en": "Then the report. Sahih Muslim 449 and Jami' at-Tirmidhi 3323, both from Ibn 'Abbas (RA) through Sa'id ibn Jubayr, open with his statement that the Messenger of Allah ﷺ did not recite the Qur'an to the jinn and did not see them. At-Tirmidhi grades his version hasan sahih. These are the two collections al-Qurtubi names, and Ma'arif adds al-Bukhari. Al-Bukhari's versions, 773 and 4921 in the Dar-us-Salam numbering, tell the same journey by the same chain, but the opening sentence about not reciting and not seeing is absent from both pages.",
+            "bn": "এবার বর্ণনা। সহীহ মুসলিম ৪৪৯ আর জামে তিরমিযী ৩৩২৩, দুটোই ইবন আব্বাস (রাঃ) থেকে সাঈদ ইবন জুবাইরের সূত্রে এসেছে। দুটোর শুরুতেই তাঁর কথা: আল্লাহর রাসূল ﷺ জ্বিনদের কুরআন পড়ে শোনাননি, তাদের দেখেনওনি। তিরমিযী তাঁর বর্ণনাকে হাসান সহীহ বলেছেন। কুরতুবী এই দুই সংকলনের নামই নেন, মাআরিফুল কুরআন বুখারীর নামও যোগ করে। দারুস সালাম ক্রমে বুখারীর ৭৭৩ ও ৪৯২১ নম্বরে একই সূত্রে একই সফরের কথা আছে। কিন্তু না পড়ে শোনানো আর না দেখার ওই প্রথম বাক্যটি দুই পাতার কোনোটিতেই নেই।"
+          },
+          {
+            "en": "The narration's story, in brief: the jinn, barred from the news of the sky, searched east and west and came upon him at Nakhla, on the road to the 'Ukaz market, leading his Companions in the dawn prayer. 72:8 quotes al-Bukhari's wording of it in full. At-Tabari adds a report from ad-Dahhak: the Prophet ﷺ did not know of them and did not sense that they had been turned towards him until Allah revealed this verse. That is the commentators' point, and it is no lack in him. 72:26 and 72:27 say Allah shows His unseen to a messenger He chooses.",
+            "bn": "বর্ণনার কাহিনি সংক্ষেপে এই: আকাশের খবর থেকে বাধা পেয়ে জ্বিনেরা পূর্ব-পশ্চিম খুঁজে বেড়াল, আর উকায বাজারের পথে নাখলায় তাঁকে পেল, তিনি তখন সাহাবীদের নিয়ে ফজরের নামাজ পড়াচ্ছিলেন। ৭২:৮ আয়াতের লেখায় বুখারীর ভাষ্য পুরোটা উদ্ধৃত আছে। তাবারী দাহহাক থেকে আরেকটি বর্ণনা আনেন: আল্লাহ এ আয়াত নাযিল না করা পর্যন্ত নবী ﷺ তাদের কথা জানতেন না, তাদের যে তাঁর দিকে ফেরানো হয়েছে, তাও টের পাননি। তাফসীরকারদের কথাটা এটাই, আর এতে তাঁর কোনো কমতি নেই। ৭২:২৬ ও ৭২:২৭ বলে, আল্লাহ তাঁর গায়েবের খবর দেন তাঁর বেছে নেওয়া রাসূলকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Report Is Not Like Seeing",
+          "bn": "শোনা খবর চোখে দেখার মতো নয়"
+        },
+        "p": [
+          {
+            "en": "Ibn Mas'ud (RA) tells of another night. In Sahih Muslim 450, quoted whole under 46:29, he says none of them was with the Prophet ﷺ on the Night of the Jinn: they lost him, searched the valleys, and at dawn he came from the direction of Hira' and told them a caller of the jinn had come, and he had gone and recited the Qur'an to them. Al-Qurtubi gives it through 'Alqama without naming a collection. Under the same number Muslim adds his words: “I was not with the Messenger of Allah (ﷺ) but I wish I were with him.”",
+            "bn": "ইবন মাসঊদ (রাঃ) আরেক রাতের কথা বলেন। সহীহ মুসলিম ৪৫০, যা ৪৬:২৯ আয়াতের লেখায় পুরোটা উদ্ধৃত, সেখানে তিনি জানান, জ্বিনের রাতে তাঁদের কেউ নবী ﷺ-এর সঙ্গে ছিলেন না। তাঁরা তাঁকে হারিয়ে ফেলেন, উপত্যকায় উপত্যকায় খোঁজেন। ভোরে তিনি হেরার দিক থেকে এসে বলেন, জ্বিনদের এক আহ্বানকারী এসেছিল, তিনি তার সঙ্গে গিয়ে তাদের কুরআন শুনিয়েছেন। কুরতুবী আলকামার সূত্রে বর্ণনাটি আনেন, সংকলনের নাম বলেন না। একই নম্বরের নিচে মুসলিম তাঁর এ কথাও আনেন: “আমি আল্লাহর রাসূল ﷺ-এর সঙ্গে ছিলাম না, তবে মনে বড় সাধ, যদি থাকতাম।” (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "Al-Qurtubi sets out the views without forcing them together. He records, under the words it has been said, that the Prophet ﷺ did see the jinn on the Night of the Jinn, and the line adds that this is the better established view. He quotes Ibn al-'Arabi preferring Ibn Mas'ud: he knew the matter better than Ibn 'Abbas, because he was present at it while Ibn 'Abbas heard of it, and report is not like seeing. On this side, Ibn Mas'ud's account of the night outweighs Ibn 'Abbas's statement that the Prophet ﷺ neither recited to the jinn nor saw them.",
+            "bn": "কুরতুবী মতগুলো পাশাপাশি রাখেন, জোর করে মেলান না। ‘বলা হয়েছে’ কথাটি দিয়ে তিনি আনেন যে জ্বিনের রাতে নবী ﷺ জ্বিনদের দেখেছিলেন, আর বাক্যটি জুড়ে দেয়, এ মতই বেশি প্রতিষ্ঠিত। তারপর ইবনুল আরাবীর কথা উদ্ধৃত করেন, যিনি ইবন মাসঊদকে অগ্রাধিকার দেন। তাঁর যুক্তি, ইবন আব্বাসের চেয়ে ইবন মাসঊদ বিষয়টা ভালো জানতেন, কারণ তিনি ঘটনাস্থলে ছিলেন আর ইবন আব্বাস শুনেছেন। আর শোনা খবর চোখে দেখার মতো নয়। এ পক্ষের কাছে রাতের ঘটনা নিয়ে ইবন মাসঊদের বর্ণনা ভারী, ইবন আব্বাসের ‘না পড়ে শুনিয়েছেন, না দেখেছেন’ কথার চেয়ে।"
+          },
+          {
+            "en": "Others make them two occasions. Al-Qurtubi reports a view that the jinn came twice, once at Makkah, as Ibn Mas'ud told, and once at Nakhla, as Ibn 'Abbas told. Al-Bayhaqi, in al-Qurtubi's quotation, puts it in order: what Ibn 'Abbas related was the first time the jinn heard the Prophet's recitation and learned of his state, and at that time he neither recited to them nor saw them; afterwards the caller of the jinn came to him another time, and he went and recited to them, as Ibn Mas'ud related.",
+            "bn": "অন্যরা দুটিকে দুই উপলক্ষ বলে ধরেন। কুরতুবী একটি মত আনেন যে জ্বিনেরা দুবার এসেছিল: একবার মক্কায়, যার কথা ইবন মাসঊদ বলেছেন, আরেকবার নাখলায়, যার কথা ইবন আব্বাস বলেছেন। কুরতুবীর উদ্ধৃতিতে বাইহাকী বিষয়টা ক্রমে সাজান। ইবন আব্বাস যা বলেছেন, তা জ্বিনদের প্রথমবার নবী ﷺ-এর তিলাওয়াত শোনা আর তাঁর অবস্থা জানার ঘটনা। তখন তিনি তাদের পড়েও শোনাননি, দেখেনওনি। পরে আরেকবার জ্বিনদের আহ্বানকারী তাঁর কাছে আসে, তিনি তার সঙ্গে গিয়ে তাদের কুরআন শোনান, যেমনটা ইবন মাসঊদ বলেছেন।"
+          },
+          {
+            "en": "Al-Bayhaqi adds a further remark: the sound hadiths show that Ibn Mas'ud was not with the Prophet ﷺ on the Night of the Jinn, and went with him only when he was taken to see their traces, though it is narrated by other routes that he was with him that night. Ma'arif al-Qur'an takes the reconciling side too. It calls the Night of the Jinn a separate meeting that came after the one in this surah, and cites 'Allama Khafaji that reliable hadiths confirm jinn delegations met the Prophet ﷺ six times. Each position stays with the one who holds it.",
+            "bn": "বাইহাকী আরও একটি কথা যোগ করেন। সহীহ হাদীসগুলো দেখায়, জ্বিনের রাতে ইবন মাসঊদ নবী ﷺ-এর সঙ্গে ছিলেন না। তিনি সঙ্গে গিয়েছিলেন কেবল তখন, যখন নবী ﷺ তাঁদের জ্বিনদের চিহ্ন দেখাতে নিয়ে যান। তবে অন্য কয়েকটি সূত্রে বর্ণিত আছে যে সে রাতে তিনি সঙ্গে ছিলেন। মাআরিফুল কুরআনও মেলানোর পক্ষে। তার মতে জ্বিনের রাত আলাদা এক সাক্ষাৎ, যা এ সূরায় বর্ণিত ঘটনার পরে ঘটেছে। আল্লামা খাফাজীর বরাতে সে জানায়, নির্ভরযোগ্য হাদীস অনুযায়ী জ্বিনদের প্রতিনিধিদল ছয়টি উপলক্ষে নবী ﷺ-এর সঙ্গে দেখা করেছে। প্রতিটি মত তার ধারকের কাছেই থাকুক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Dawn Prayer or Night Vigil",
+          "bn": "ফজরের নামাজ, না রাতের তাহাজ্জুদ"
+        },
+        "p": [
+          {
+            "en": "The setting is told two ways, and 46:29 sets the placements side by side. In Ibn 'Abbas's report the Prophet ﷺ was at Nakhla with his Companions, heading for the 'Ukaz market and leading the dawn prayer. Ad-Dahhak, in at-Tabari, has the same hour, and says the jinn went back to their people as warners, meaning believers. Ma'arif al-Qur'an retells that account, but its closing note, from Tafsir Mazhari and Ibn Ishaq, places the event at Nakhla on the road back from Ta'if, in tahajjud late at night. The Ta'if supplication and the story of 'Addas belong to that journey.",
+            "bn": "ঘটনার পটভূমি দুইভাবে বর্ণিত, আর ৪৬:২৯ আয়াতের লেখায় দুটি অবস্থান পাশাপাশি রাখা আছে। ইবন আব্বাসের বর্ণনায় নবী ﷺ সাহাবীদের নিয়ে উকায বাজারের দিকে যাচ্ছিলেন, নাখলায় ফজরের নামাজ পড়াচ্ছিলেন। তাবারীতে দাহহাকের বর্ণনাতেও একই সময়। তিনি বলেন, জ্বিনেরা সতর্ককারী হয়ে নিজেদের লোকদের কাছে ফিরে গেল, অর্থাৎ ঈমানদার হয়ে। মাআরিফুল কুরআন এ বর্ণনা তুলে ধরে ঠিকই, কিন্তু শেষ মন্তব্যে তাফসীরে মাযহারী আর ইবন ইসহাকের সূত্রে ঘটনাটিকে বসায় তাইফ থেকে ফেরার পথে, নাখলায়, শেষ রাতের তাহাজ্জুদে। তাইফের দুআ আর আদ্দাসের কাহিনি ওই সফরেরই অংশ।"
+          },
+          {
+            "en": "Who they were is told several ways, all attributed. Al-Baghawi says nine of the jinn of Nasibin, or seven. Ad-Dahhak, in at-Tabari, calls them nobles and chiefs of the jinn from Nasibin. Zirr, in al-Qurtubi, gives seven, three from Harran and four from Nasibin, and also names the band of Zawba'a; at-Tabari's version counts nine, Zawba'a among them. Al-Qurtubi notes a view that those who came at Makkah were jinn of Nasibin and those at Nakhla jinn of Ninawa. 'Ikrima, in al-Qurtubi, says the surah being recited was Iqra', 96.",
+            "bn": "তারা কারা ছিল, তা নিয়েও কয়েক রকম বর্ণনা, প্রত্যেকটি তার বর্ণনাকারীর নামে। বাগাভী বলেন, নাসীবীনের জ্বিনদের নয়জন, অথবা সাতজন। তাবারীতে দাহহাক তাদের বলেন নাসীবীনের জ্বিনদের সম্ভ্রান্ত আর নেতৃস্থানীয়রা। কুরতুবীতে যির বলেন সাতজন: তিনজন হাররানের, চারজন নাসীবীনের। তিনি যাওবাআর দলের কথাও বলেন। তাবারীর বর্ণনায় তারা নয়জন, যাওবাআ তাদের একজন। কুরতুবী একটি মত আনেন যে মক্কায় যারা এসেছিল তারা নাসীবীনের জ্বিন, আর নাখলায় যারা এসেছিল তারা নীনাওয়ার। কুরতুবীতে ইকরিমা বলেন, তখন যে সূরা পড়া হচ্ছিল তা ইকরা, অর্থাৎ ৯৬ নম্বর সূরা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Made It Wondrous",
+          "bn": "কী একে আশ্চর্য করল"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi lists what the commentators have heard in 'ajab, wonder. A wonder in the eloquence of its speech; or in the eloquence of its admonitions; or in the greatness of its blessing; or a mighty recitation whose like is not found; or, simply, great. Al-Baghawi records Ibn 'Abbas (RA) glossing it as baligh, eloquent and reaching its mark, and then unpacks the word: qur'anan dha 'ajab, a recitation possessing wonder, wondered at for its eloquence.",
+            "bn": "আজাব, অর্থাৎ বিস্ময় শব্দে তাফসীরকারেরা কী কী শুনেছেন, কুরতুবী তা সাজিয়ে দেন। কারও মতে এর ভাষার অলংকারে বিস্ময়। কারও মতে এর উপদেশের অলংকারে। কারও মতে এর বরকতের বিশালতায়। কারও মতে এ এমন মহিমাময় কুরআন, যার জুড়ি মেলে না। কেউ বলেন, সোজা কথায় মহান। বাগাভী ইবন আব্বাস (রাঃ)-এর ব্যাখ্যা আনেন: বালীগ, অর্থাৎ অলংকারপূর্ণ, যা লক্ষ্যে গিয়ে পৌঁছায়। তারপর বাগাভী শব্দটা খুলে বলেন: কুরআনান যা আজাব, বিস্ময়ে ভরা কুরআন, যার অলংকার দেখে মানুষ বিস্মিত হয়।"
+          },
+          {
+            "en": "The Muyassar widens the list beyond style: a recitation wondrous in its eloquence and clarity, in its wisdom, its rulings and its reports, calling to truth and guidance. As-Sa'di places it among the precious wonders and the lofty aims. None of these glosses contradicts another. Each names a different face of what struck the listeners, and the jinn's own words in 72:2 name one more, that it guides to right conduct. That verse is the next to be read and is left to its own place.",
+            "bn": "মুয়াসসার তালিকাটা ভাষার সৌন্দর্যের বাইরে নিয়ে যায়। তার ব্যাখ্যায় এ কুরআন বিস্ময়কর তার অলংকার আর স্পষ্টতায়, তার হিকমত, বিধান আর সংবাদে, আর তা ডাকে সত্য ও হিদায়াতের দিকে। সা'দী একে রাখেন মূল্যবান বিস্ময় আর উঁচু লক্ষ্যের মধ্যে। এসব ব্যাখ্যা একে অন্যের বিরোধী নয়। প্রতিটি শ্রোতাদের মুগ্ধ করা জিনিসের একেকটি দিক দেখায়। ৭২:২ আয়াতে জ্বিনদের নিজেদের কথা আরও একটি দিক জানায়: তা সঠিক পথ দেখায়। সে আয়াত পরের পাঠ, তার আলোচনা তার জায়গাতেই থাকুক।"
+          },
+          {
+            "en": "As-Sa'di also tells how the wonder reached them. Allah turned them towards His Messenger to hear His verses, so that the proof would stand against them, the blessing be completed for them, and they become warners to their people; and He commanded His Messenger to relate their news to the people. When they came near, they said listen in silence, the words of 46:29. When they fell silent, they understood its meanings, and its truths reached their hearts. Only then did they say, we have heard a wondrous recitation.",
+            "bn": "বিস্ময়টা তাদের কাছে কীভাবে পৌঁছাল, সা'দী তাও বলেন। আল্লাহ তাদের তাঁর রাসূলের দিকে ফিরিয়ে দিয়েছিলেন তাঁর আয়াত শোনার জন্য, যাতে তাদের উপর দলীল প্রতিষ্ঠিত হয়, তাদের উপর নিয়ামত পূর্ণ হয়, আর তারা নিজেদের কওমের জন্য সতর্ককারী হয়। আর রাসূলকে আদেশ দিলেন মানুষের কাছে তাদের খবর বলতে। কাছে এসে তারা বলল, চুপ করে শোনো, ৪৬:২৯ আয়াতের কথা। চুপ হওয়ার পর তারা এর অর্থ বুঝল, এর সত্যগুলো তাদের অন্তরে পৌঁছাল। তারপরই তারা বলল, আমরা এক আশ্চর্য কুরআন শুনেছি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Silence Before the Verdict",
+          "bn": "রায়ের আগে নীরবতা"
+        },
+        "p": [
+          {
+            "en": "The order in as-Sa'di's account is worth keeping. The jinn did not judge the recitation first and listen afterwards; they fell silent, they understood, and then they spoke. Their report to their people opens with what they heard, not with who they were or where they had been. The surah goes on in their voice: their confession about their Lord in 72:3, their search of the sky in 72:8 and 72:9, their own good and their own failings in 72:11. Later verses, among them 72:13 and 72:19, return to them, each with its own questions.",
+            "bn": "সা'দীর বর্ণনায় যে ক্রম, তা মনে রাখার মতো। জ্বিনেরা আগে রায় দিয়ে পরে শোনেনি। তারা চুপ হয়েছে, বুঝেছে, তারপর কথা বলেছে। নিজেদের লোকদের কাছে তাদের খবরের শুরু যা শুনেছে তা দিয়ে, তারা কে বা কোথায় ছিল তা দিয়ে নয়। সূরাটি এরপর তাদের মুখেই এগোয়: ৭২:৩ আয়াতে রবের ব্যাপারে তাদের স্বীকারোক্তি, ৭২:৮ ও ৭২:৯ আয়াতে আকাশ খোঁজার কথা, ৭২:১১ আয়াতে তাদের ভালো আর তাদের ত্রুটি। পরের কিছু আয়াত, যেমন ৭২:১৩ ও ৭২:১৯, আবার তাদের কথায় ফেরে, প্রতিটির নিজস্ব প্রশ্ন নিয়ে।"
+          },
+          {
+            "en": "The verse describes a company of jinn in the unseen, as the Qur'an and the reports above describe them. It licenses nothing against any living person or community, and gives no one warrant to claim dealings with jinn or to brand others as being in league with them. What it leaves the reader is a pattern of listening. Words a person may have heard a thousand times were heard by these listeners once, and they called them a wonder. The question the verse puts is whether we still hear them that way.",
+            "bn": "আয়াতটি গায়েবের জগতের একদল জ্বিনের বর্ণনা দেয়, কুরআন আর ওপরের বর্ণনাগুলো যেভাবে দেয়, ঠিক সেভাবে। এতে কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি নেই। জ্বিনদের সঙ্গে লেনদেনের দাবি করার, বা কাউকে তাদের দোসর বলে দাগিয়ে দেওয়ার অধিকারও এ আয়াত কাউকে দেয় না। পাঠকের হাতে এ আয়াত রেখে যায় শোনার একটা ধরন। যে কথা একজন মানুষ হয়তো হাজারবার শুনেছে, এই শ্রোতারা তা একবার শুনেই বিস্ময় বলেছিল। আয়াতটির প্রশ্ন, আমরা কি এখনো সেভাবে শুনি?"
+          }
+        ]
+      }
+    ]
+  },
   "72:3": {
     "sections": [
       {

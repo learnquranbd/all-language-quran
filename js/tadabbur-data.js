@@ -56843,6 +56843,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The unseen is not reached by eavesdropping; what Allah wants known He has sent down openly, so seek it in His Book and not from those who claim to have overheard.",
     "lessonBn": "আড়ি পেতে গায়েবের নাগাল পাওয়া যায় না। আল্লাহ যা জানাতে চান, তা তিনি প্রকাশ্যে নাজিল করেছেন, তাই তা খুঁজুন তাঁর কিতাবে, আড়ি পেতে শোনার দাবিদারদের কাছে নয়।"
+  },
+  "72:1": {
+    "reflectionEn": "The surah opens with Say, and then a report the Prophet ﷺ could not have given on his own: a company of jinn had listened to him reciting, and he had not known they were there. Their first words to their people were not about themselves. They said they had heard a recitation that was a wonder. They had gone out looking for something else, and what stopped them in their tracks was the Qur'an. They fell silent, they listened, and its meanings reached their hearts. I hear the same words every day, often with half my mind elsewhere. When did I last fall quiet for them? And if an unseen listener heard me recite, what would they carry home to tell?",
+    "reflectionBn": "সূরাটি শুরু হয় ‘বলুন’ দিয়ে। তারপর এমন এক খবর, যা নবী ﷺ নিজে থেকে দিতে পারতেন না। একদল জ্বিন তাঁর তিলাওয়াত শুনে গেছে, অথচ তিনি টেরও পাননি যে তারা সেখানে ছিল। নিজেদের লোকদের কাছে ফিরে তারা প্রথমে নিজেদের কথা বলেনি। বলেছে, আমরা এক আশ্চর্য কুরআন শুনে এসেছি। তারা বেরিয়েছিল অন্য কিছুর খোঁজে, পথ আটকে দাঁড়াল কুরআন। তারা চুপ করল, কান পেতে শুনল, আর তার অর্থ পৌঁছে গেল তাদের অন্তরে। আমি তো রোজই এই কথাগুলো শুনি, প্রায়ই মনের অর্ধেকটা থাকে অন্য কোথাও। শেষ কবে এগুলোর জন্য সত্যি চুপ হয়েছি? আর অদৃশ্য কোনো শ্রোতা যদি আমার তিলাওয়াত শুনত, সে ঘরে ফিরে কী গল্প করত?",
+    "pointsEn": [
+      "When did I last fall completely silent for the Qur'an, instead of letting it play in the background of something else?",
+      "If I described honestly to my family what I heard in my last recitation, what would I actually have to tell them?",
+      "Which part of the Qur'an still strikes me as a wonder, and which parts have I simply grown used to?",
+      "My recitation may reach hearers I never see; how would that change the care I give it, and the way I live what I recite?",
+      "When a search I began for some other reason brings me face to face with the truth, do I let it end there?"
+    ],
+    "pointsBn": [
+      "শেষ কবে কুরআনের জন্য পুরোপুরি চুপ হয়েছি? নাকি অন্য কাজের ফাঁকে সেটা পেছনে বাজতেই থাকে?",
+      "শেষ তিলাওয়াতে কী শুনলাম, তা যদি পরিবারের লোকদের সৎভাবে বলতে হয়, আসলে বলার মতো কী আমার কাছে আছে?",
+      "কুরআনের কোন অংশ এখনো আমাকে বিস্মিত করে, আর কোন অংশগুলো শুধু অভ্যাস হয়ে গেছে?",
+      "আমার তিলাওয়াত হয়তো এমন শ্রোতার কাছেও পৌঁছায়, যাদের আমি কখনো দেখি না। এ কথা মনে থাকলে তিলাওয়াতে আমার যত্ন, আর যা পড়ি তা জীবনে আনার ধরন কি বদলাত?",
+      "অন্য কোনো কারণে শুরু করা খোঁজ যখন আমাকে সত্যের মুখোমুখি দাঁড় করায়, আমি কি সেখানেই থামতে রাজি থাকি?"
+    ],
+    "lessonEn": "Fall silent for the Qur'an and let its meaning reach your heart; the jinn heard it once and called it a wonder, so never let familiarity dull it for you.",
+    "lessonBn": "কুরআনের জন্য চুপ হোন, তার অর্থ অন্তরে পৌঁছাতে দিন। জ্বিনেরা একবার শুনেই একে আশ্চর্য বলেছিল, তাই অভ্যাস যেন কখনো আপনার কাছে এর স্বাদ ফিকে না করে।"
   }
 };
 
