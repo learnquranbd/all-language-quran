@@ -923,6 +923,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "51:13": {
+    "sections": [
+      {
+        "h": {
+          "en": "No Year, No Hour, a Scene",
+          "bn": "সাল নেই, ক্ষণ নেই, শুধু দৃশ্য"
+        },
+        "p": [
+          {
+            "en": "Yawma hum 'ala n-nari yuftanun: the Day they are tried upon the Fire. In Arabic the verse is five words, and it follows straight on from the question of 51:12, when is the Day of Recompense? It gives no year and no hour. It names the Day by what happens to the askers on it. Al-Muyassar, reading 51:13 and 51:14 together, puts the link in two phrases: the Day of recompense, the Day they are punished by burning with the Fire.",
+            "bn": "ইয়াওমা হুম আলান নারি ইউফতানূন: যেদিন তাদের আগুনের উপর পরীক্ষা করা হবে। আরবিতে আয়াতটি পাঁচটি শব্দের, আর তা আসে ৫১:১২ আয়াতের প্রশ্নের ঠিক পরেই: প্রতিফল দিবস কবে? এখানে কোনো বছর নেই, কোনো ক্ষণও নেই। দিনটাকে চেনানো হয়েছে সেদিন প্রশ্নকারীদের কী হবে তা দিয়ে। মুয়াসসার ৫১:১৩ ও ৫১:১৪ একসঙ্গে পড়ে, আর দুটি বাক্যাংশে যোগসূত্রটা ধরিয়ে দেয়: প্রতিফলের দিন, যেদিন আগুনে পুড়িয়ে তাদের শাস্তি দেওয়া হবে।"
+          },
+          {
+            "en": "Al-Baghawi and al-Qurtubi draw the same link through the grammar, supplying a phrase the verse leaves unsaid: this recompense will be on the Day they are upon the Fire. The question treated the Day as a matter of timing; the answer treats it as a matter of condition, and the condition belongs to those who asked. This article follows the commentators through the key verb, yuftanun, through the small preposition 'ala, and through the ending of the first word, and then asks what a reader is meant to carry away.",
+            "bn": "বাগাভী ও কুরতুবী একই যোগসূত্র টানেন ব্যাকরণের পথে। আয়াতে যে কথাটা উহ্য, তাঁরা তা জুড়ে দেন: এই প্রতিফল হবে সেদিন, যেদিন তারা আগুনের উপর থাকবে। প্রশ্নটা দিনটাকে দেখেছিল সময়ের হিসাব হিসেবে। জবাব দেখায় অবস্থা, আর সে অবস্থা প্রশ্নকারীদেরই। এ লেখা তাফসীরকারদের সঙ্গে আয়াতের মূল ক্রিয়া ইউফতানূন, ছোট্ট অব্যয় 'আলা' আর প্রথম শব্দের শেষ স্বরচিহ্ন পেরিয়ে যাবে। তারপর দেখবে, পাঠকের হাতে আয়াতটি কী রেখে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Gold Laid Upon the Coals",
+          "bn": "জ্বলন্ত কয়লায় রাখা সোনা"
+        },
+        "p": [
+          {
+            "en": "Yuftanun comes from fitna, and the commentators who explain it reach again and again for the same picture: gold in the fire. At-Tabari records Mujahid's gloss, through Ibn Abi Najih: as gold is tried in the fire. He records 'Ikrima saying they are punished in the Fire, burnt in it, and adding, do you not see that when gold is thrown into the fire it is said futina? Ad-Dahhak, in another of his reports, says they are cooked, as gold is tried by fire.",
+            "bn": "ইউফতানূন এসেছে ফিতনা থেকে। যাঁরা শব্দটির ব্যাখ্যা দিয়েছেন, তাঁরা বারবার একই ছবির কাছে ফেরেন: আগুনে সোনা। তাবারী ইবন আবী নাজীহের সূত্রে মুজাহিদের ব্যাখ্যা আনেন: যেভাবে সোনাকে আগুনে পরীক্ষা করা হয়। ইকরিমার কথাও তিনি আনেন: তাদের আগুনে শাস্তি দেওয়া হবে, তাতে পোড়ানো হবে। সঙ্গে ইকরিমা যোগ করেন, দেখো না, সোনা আগুনে ফেলা হলে বলা হয় 'ফুতিনা'? তাবারীর আরেক বর্ণনায় দাহহাক বলেন, তাদের রান্না করা হবে, যেভাবে আগুনে সোনা পরীক্ষা করা হয়।"
+          },
+          {
+            "en": "Other reports keep the burning without the image. At-Tabari has Mujahid, through Mansur, saying yundajun bi-n-nar, they are cooked through by the Fire, and by another chain simply yuhraqun, they are burnt. The same plain word comes from 'Ikrima through Sufyan, from Sufyan himself, and from Ibn Zayd. From Ibn 'Abbas he records, by one chain, a single word: yu'adhdhabun, they are punished.",
+            "bn": "কিছু বর্ণনায় ছবিটা নেই, শুধু পোড়ানোর কথা আছে। তাবারী মানসূরের সূত্রে মুজাহিদের কথা আনেন: ইউনদাজূনা বিন নার, আগুনে তাদের পুরোপুরি পাকানো হবে। আরেক সূত্রে মুজাহিদ সোজা বলেন: ইউহরাকূন, তাদের পোড়ানো হবে। এই সাদামাটা শব্দটাই এসেছে সুফইয়ানের সূত্রে ইকরিমা থেকে, সুফইয়ানের নিজের কাছ থেকে এবং ইবন যায়দ থেকে। আর ইবন আব্বাস (রাঃ) থেকে একটি সূত্রে তাবারী আনেন মাত্র একটি শব্দ: ইউআযযাবূন, তাদের শাস্তি দেওয়া হবে।"
+          },
+          {
+            "en": "Ibn Kathir sorts the early authorities into two lists. Ibn 'Abbas, Mujahid, al-Hasan and several others said yuftanun means they are punished, and Mujahid added, as gold is tried upon the fire. Another group, Mujahid again, 'Ikrima, Ibrahim an-Nakha'i, Zayd ibn Aslam and Sufyan ath-Thawri, said it means they are burnt. Mujahid stands on both lists, and both describe the punishment of the Fire; they differ only in how plainly to name it.",
+            "bn": "ইবন কাসীর প্রাচীন আলেমদের দুটি তালিকায় সাজান। ইবন আব্বাস (রাঃ), মুজাহিদ, হাসান ও আরও কয়েকজন বলেছেন, ইউফতানূন মানে তাদের শাস্তি দেওয়া হবে। মুজাহিদ যোগ করেছেন: যেভাবে সোনাকে আগুনের উপর পরীক্ষা করা হয়। আরেক দলে আছেন আবারও মুজাহিদ, সঙ্গে ইকরিমা, ইবরাহীম নাখঈ, যায়দ ইবন আসলাম ও সুফইয়ান সাওরী। তাঁদের মতে এর অর্থ, তাদের পোড়ানো হবে। মুজাহিদের নাম দুই তালিকাতেই আছে। দুটোই আগুনের শাস্তির কথা বলে, তফাত কেবল কতটা খোলাখুলি তা বলা হচ্ছে তাতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Testing at the Root",
+          "bn": "শব্দের গোড়ায় যাচাই"
+        },
+        "p": [
+          {
+            "en": "At-Tabari sets out the disagreement and then states his choice. The more correct of the two views, he says, is that of those who said they are punished by burning, because the root sense of fitna is ikhtibar, testing. Arabic says fatantu adh-dhahaba bi-n-nar, I tried the gold with fire, when it is heated in order to know its quality. So in this verse, he concludes, they are burnt by the Fire as gold is burnt by it.",
+            "bn": "মতভেদটা তুলে ধরার পর তাবারী নিজের পছন্দ জানান। তাঁর মতে দুই মতের মধ্যে বেশি সঠিক তাঁদের কথা, যাঁরা বলেছেন: আগুনে পুড়িয়ে তাদের শাস্তি দেওয়া হবে। কারণ ফিতনার মূল অর্থ ইখতিবার, পরীক্ষা। আরবিতে বলা হয় ফাতানতুয যাহাবা বিন নার, আমি আগুনে সোনা পরীক্ষা করলাম, যখন মান জানার জন্য সোনাটা আগুনে তাপ দেওয়া হয়। তাই তাবারীর সিদ্ধান্ত, এ আয়াতেও তাদের আগুনে পোড়ানো হবে, যেমন সোনা আগুনে পোড়ে।"
+          },
+          {
+            "en": "Al-Qurtubi reasons the same way in fewer words: yuftanun means yuhraqun, they are burnt, from the saying fatantu adh-dhahab, I burnt the gold to test it, and the root of fitna is testing. He also relays Ibn 'Abbas: yuftanun, they are punished. Then he cites a line of verse in which a poet calls every servant of Allah in the hollow of Makka oppressed, overpowered and maftun, the participle of the same verb set beside words for oppression.",
+            "bn": "কুরতুবী একই যুক্তি দেন আরও অল্প কথায়। ইউফতানূন মানে ইউহরাকূন, তাদের পোড়ানো হবে। কথাটা এসেছে আরবদের এই উক্তি থেকে: ফাতানতুয যাহাব, যাচাই করতে সোনা পুড়িয়েছি। আর ফিতনার মূল অর্থ পরীক্ষা। তিনি ইবন আব্বাস (রাঃ)-এর কথাও আনেন: ইউফতানূন মানে তাদের শাস্তি দেওয়া হবে। তারপর এক কবির পঙক্তি উদ্ধৃত করেন, যেখানে মক্কার উপত্যকায় আল্লাহর প্রত্যেক বান্দাকে বলা হয়েছে নিপীড়িত, পরাভূত ও মাফতূন। শব্দটা একই ক্রিয়া থেকে, আর বসেছে নিপীড়নের শব্দগুলোর পাশে।"
+          },
+          {
+            "en": "Al-Baghawi joins both glosses: they are punished and burnt by it, as gold is tried by fire. In all of these texts the gold is the bridge between the word's everyday sense, putting something to the test, and its sense in this verse. The askers had held the Day up to their doubt. In the verse, it is they who are on the fire.",
+            "bn": "বাগাভী দুটো ব্যাখ্যাই একসঙ্গে আনেন: তাদের শাস্তি দেওয়া হবে, আগুনে পোড়ানো হবে, যেভাবে আগুনে সোনা পরীক্ষা করা হয়। এসব লেখায় সোনার ছবিটাই সেতু। এক পাশে শব্দের রোজকার অর্থ, কোনো কিছু যাচাই করা। অন্য পাশে এ আয়াতে তার অর্থ। প্রশ্নকারীরা দিনটাকে মেপেছিল নিজেদের সন্দেহের দাঁড়িপাল্লায়। আয়াতে আগুনের উপর আছে তারাই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Upon the Fire, or By It",
+          "bn": "আগুনের উপর, নাকি আগুন দিয়ে"
+        },
+        "p": [
+          {
+            "en": "The small word 'ala, upon, also drew comment. At-Tabari glosses the verse by keeping it: on the Day they are upon the fire of Jahannam, tried. Al-Baghawi records, under the words it is said, that 'ala here carries the sense of bi, so the phrase means by the Fire. On that reading the preposition names the instrument of the punishment rather than its place. Neither reading changes what the verse reports; they differ on whether 'ala pictures a position or a means.",
+            "bn": "ছোট্ট শব্দ 'আলা', মানে উপরে, তা নিয়েও কথা হয়েছে। তাবারী শব্দটা রেখেই ব্যাখ্যা দেন: যেদিন তারা জাহান্নামের আগুনের উপর থাকবে, তাদের পরীক্ষা করা হবে। বাগাভী 'বলা হয়' বলে একটি মত আনেন: এখানে 'আলা' এসেছে 'বি'-এর অর্থে, তাই অর্থ দাঁড়ায় আগুন দিয়ে। এ পড়ায় অব্যয়টি শাস্তির জায়গা নয়, শাস্তির উপকরণ বোঝায়। কোনো পড়াই আয়াতের খবর বদলায় না। তফাত শুধু এখানে: 'আলা' কি একটা অবস্থান দেখাচ্ছে, নাকি একটা মাধ্যম?"
+          },
+          {
+            "en": "The early reports themselves move between prepositions as they reach for the gold. In Ibn Kathir's wording Mujahid says as gold is tried 'ala n-nar, upon the fire. In at-Tabari's chain through Ibn Abi Najih he says fi n-nar, in the fire. Ad-Dahhak says bi-n-nar, by the fire, and 'Ikrima says they are punished fi n-nar. The shift does not seem to weigh with them: each uses the preposition that suits the picture, and the picture stays the same.",
+            "bn": "সোনার ছবি ধরতে গিয়ে প্রাচীন বর্ণনাগুলো নিজেরাই এক অব্যয় থেকে আরেক অব্যয়ে সরে যায়। ইবন কাসীরের ভাষ্যে মুজাহিদ বলেন, যেভাবে সোনাকে আলান নার, আগুনের উপর পরীক্ষা করা হয়। তাবারীতে ইবন আবী নাজীহের সূত্রে তিনিই বলেন ফিন নার, আগুনের ভেতরে। দাহহাক বলেন বিন নার, আগুন দিয়ে। আর ইকরিমা বলেন, তাদের ফিন নার শাস্তি দেওয়া হবে। এই অদলবদল তাঁদের কাছে বড় ব্যাপার বলে মনে হয় না। যিনি যে অব্যয় ছবির সঙ্গে মানানসই পেয়েছেন, সেটাই নিয়েছেন। ছবিটা থেকেছে একই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Belied, or Asked at the Brink",
+          "bn": "মিথ্যার দায়, নাকি কিনারায় প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Not every reading takes yuftanun as burning. At-Tabari opens a second group with the words, others said: rather, it means that they yukadhdhabun, a verb from the root of lying. The only report he gives for it is ad-Dahhak's, the same report that says they are cooked, which goes on: it is also said that yuftanun means yukadhdhabun; all of this is said. Nothing more is explained, and the doubled verb in his wording can be heard as being given the lie or as giving it.",
+            "bn": "সব ব্যাখ্যা ইউফতানূনকে পোড়ানো অর্থে নেয়নি। তাবারী আরেকটি দলের কথা শুরু করেন এভাবে: অন্যরা বলেছেন, বরং এর অর্থ তারা ইউকাযযাবূন। ক্রিয়াটি মিথ্যা শব্দের ধাতু থেকে। এ মতের পক্ষে তিনি একটিমাত্র বর্ণনা দেন, দাহহাকের। এটা সেই বর্ণনাই, যেখানে আছে 'তাদের রান্না করা হবে', আর তা এগিয়ে বলে: এ-ও বলা হয় যে ইউফতানূন মানে ইউকাযযাবূন, এসবই বলা হয়। এর বেশি ব্যাখ্যা নেই। তাঁর লেখার দ্বিত্বযুক্ত ক্রিয়াটি দুভাবে শোনা যায়: তাদের মিথ্যাবাদী সাব্যস্ত করা হবে, কিংবা তারাই মিথ্যা সাব্যস্ত করবে।"
+          },
+          {
+            "en": "At-Tabari also records a report from Ibn 'Abbas, by a chain different from the chain that gave they are punished, which reads 51:12 and 51:13 together. Their fitna, it says, is that they asked about the Day of Din while they were held standing at the Fire, and it quotes 51:14: taste your fitna, this is what you sought to hasten. When they were made to stand, they said, in the words of 37:20, woe to us, this is the Day of Recompense; and Allah said, in 37:21, this is the Day of Decision which you used to deny.",
+            "bn": "তাবারী ইবন আব্বাস (রাঃ) থেকে আরেকটি বর্ণনাও আনেন। এর সূত্র 'তাদের শাস্তি দেওয়া হবে' বর্ণনার সূত্র থেকে আলাদা, আর এটি ৫১:১২ ও ৫১:১৩ একসঙ্গে পড়ে। বর্ণনায় আছে: তাদের ফিতনা হলো, তারা প্রতিফল দিবস নিয়ে প্রশ্ন করেছিল এমন অবস্থায়, যখন তাদের আগুনের সামনে দাঁড় করিয়ে রাখা হয়েছে। এরপর তাতে ৫১:১৪ উদ্ধৃত হয়েছে: তোমাদের ফিতনার স্বাদ নাও, এটাই তা, যা নিয়ে তোমরা তাড়াহুড়া করতে। দাঁড় করানোর পর তারা বলল, ৩৭:২০ আয়াতের ভাষায়: হায় আমাদের দুর্ভোগ, এ তো প্রতিফল দিবস! আর আল্লাহ বললেন, ৩৭:২১ আয়াতে: এটাই ফয়সালার দিন, যাকে তোমরা মিথ্যা বলতে।"
+          },
+          {
+            "en": "At-Tabari lists that report among those for punishment, though its wording ties the fitna to their asking. So three explanations stand: punished and burnt, as gold is tried, held by most and chosen by at-Tabari; given the lie, relayed by ad-Dahhak as also said; and the asking at the Fire, from Ibn 'Abbas by this second chain. Beyond at-Tabari's stated choice, this article settles nothing between them.",
+            "bn": "তাবারী বর্ণনাটি রেখেছেন শাস্তির পক্ষের বর্ণনাগুলোর মধ্যেই, যদিও এর ভাষা ফিতনাকে জুড়ে দেয় তাদের প্রশ্নের সঙ্গে। ফলে তিনটি ব্যাখ্যা দাঁড়িয়ে থাকে। প্রথমটি শাস্তি ও দহন, যেভাবে সোনা পরীক্ষা করা হয়; এটি অধিকাংশের মত, তাবারীরও পছন্দ। দ্বিতীয়টি মিথ্যাবাদী সাব্যস্ত হওয়া, যা দাহহাক 'এ-ও বলা হয়' বলে এনেছেন। তৃতীয়টি আগুনের সামনে প্রশ্ন, ইবন আব্বাস (রাঃ) থেকে এই দ্বিতীয় সূত্রে। তাবারীর ঘোষিত পছন্দের বাইরে এ লেখা কোনোটির পক্ষে রায় দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Yawma Takes a Fatha",
+          "bn": "ইয়াওমা শব্দে যবর কেন"
+        },
+        "p": [
+          {
+            "en": "Grammarians asked why yawma, the verse's first word, ends in a fatha. At-Tabari reports that some Basran grammarians took it as an adverb of time: the question meant when is the Day of Din, and the answer came, on the Day they are tried upon the Fire, because that Day is long, with the reckoning in it and their trial upon the Fire. Some Kufan grammarians said a day joined to a clause may take this ending, and that yawmu would also have been possible, though no reciter read it so.",
+            "bn": "আয়াতের প্রথম শব্দ ইয়াওমা কেন যবর নিয়ে শেষ হয়েছে, ব্যাকরণবিদেরা সে প্রশ্নও তুলেছেন। তাবারী জানান, বসরার কিছু ব্যাকরণবিদ একে সময় বোঝানো জরফ ধরেছেন। প্রশ্নের অর্থ ছিল, প্রতিফল দিবস কবে? আর জবাব এল, সেদিন, যেদিন তাদের আগুনের উপর পরীক্ষা করা হবে। কারণ সে দিন দীর্ঘ, তাতেই হিসাব, তাতেই আগুনের উপর তাদের পরীক্ষা। কূফার কিছু ব্যাকরণবিদ বলেছেন, কোনো বাক্যের সঙ্গে জোড়া 'দিন' শব্দ এই যবর নিতে পারে। পেশ দিয়ে ইয়াওমু পড়াও চলত, তবে কোনো কারী তা পড়েননি।"
+          },
+          {
+            "en": "Another Kufan called it an incomplete annexation: the word takes the accusative while its sense is nominative, as when someone asks, when is your day? and you answer, Thursday. At-Tabari accepts this account of the ending. Al-Qurtubi supplies this recompense is on the Day, and records a view that yawma is fixed in form, its place accusative on that reading or nominative as a substitute for yawm ad-din. He quotes az-Zajjaj on the same pattern. The grammar confirms what the placement shows: 51:13 replies to 51:12.",
+            "bn": "কূফার আরেকজন একে বলেছেন অসম্পূর্ণ ইযাফত: শব্দটি যবর নেয়, কিন্তু অর্থে তা পেশের জায়গায়। যেমন কেউ জিজ্ঞেস করল, তোমার দিনটা কবে? আর জবাব এল, বৃহস্পতিবার। যবরের এই ব্যাখ্যাই তাবারী গ্রহণ করেন। কুরতুবী উহ্য কথা জুড়ে পড়েন: এই প্রতিফল সেদিন। তিনি আরেকটি মতও আনেন যে ইয়াওমা রূপে অপরিবর্তনীয়। বাক্যে তার জায়গা হয় ওই উহ্য কথার সূত্রে যবরের, নয়তো ইয়াওমুদ্দীনের বদল হিসেবে পেশের। একই ধাঁচ নিয়ে তিনি যাজ্জাজের কথাও উদ্ধৃত করেন। ব্যাকরণ তা-ই নিশ্চিত করে, যা আয়াতের অবস্থান দেখায়: ৫১:১৩ হলো ৫১:১২-এর জবাব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Punished for What They Hid",
+          "bn": "ভেতরে লুকানো ময়লার শাস্তি"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di gives the verse a single line and spends it on the cause: they are punished because of the filth, inward and outward, that they kept folded within themselves. His verb, intawaw 'ala, pictures something wrapped up and carried inside. On his reading, the cause of the punishment lies in what they carried within them and kept. The commentaries consulted say nothing about which particular deeds are meant, and the verse itself names only the Fire and the trial.",
+            "bn": "সা'দী আয়াতটির জন্য রেখেছেন একটিমাত্র বাক্য, আর তা খরচ করেছেন কারণ বলতে: ভেতরে ও বাইরে যে নোংরামি তারা নিজেদের মধ্যে গুটিয়ে রেখেছিল, তার জন্য তাদের শাস্তি দেওয়া হবে। তাঁর ক্রিয়া ইনতাওয়াও আলা, যাতে ছবি আছে কোনো কিছু মুড়িয়ে ভেতরে বয়ে বেড়ানোর। তাঁর পড়ায় শাস্তির কারণ সেই জিনিস, যা তারা ভেতরে বয়ে বেড়িয়েছে আর আঁকড়ে রেখেছে। কোন নির্দিষ্ট আমল বোঝানো হয়েছে, দেখা তাফসীরগুলো তা বলে না। আয়াত নিজেও শুধু আগুন আর পরীক্ষার কথা বলে।"
+          },
+          {
+            "en": "The surrounding verses fill in the picture, and this article only points to them. 51:10 and 51:11 have already named the askers al-kharrasun, those who speak by guesswork, heedless in a flood. 51:14, which al-Muyassar reads with this verse, gives the words said to them: taste your fitna, this is what you sought to hasten. Then 51:15 turns to the people of taqwa in gardens and springs, the turn Ma'arif al-Qur'an notes when it says that after the disbelievers several verses describe the righteous.",
+            "bn": "আশপাশের আয়াতগুলো ছবিটা পূর্ণ করে, এ লেখা শুধু সেদিকে ইশারা করবে। ৫১:১০ ও ৫১:১১ আগেই প্রশ্নকারীদের নাম দিয়েছে আল-খাররাসূন: যারা অনুমানে কথা বলে, অজ্ঞতার প্লাবনে উদাসীন। মুয়াসসার যে ৫১:১৪ এ আয়াতের সঙ্গে মিলিয়ে পড়ে, তাতে আছে তাদের উদ্দেশে বলা কথা: তোমাদের ফিতনার স্বাদ নাও, এটাই তা, যা নিয়ে তোমরা তাড়াহুড়া করতে। তারপর ৫১:১৫ ফেরে মুত্তাকীদের দিকে, যারা জান্নাত আর ঝর্ণার মাঝে। মাআরিফুল কুরআন এই মোড়ের কথা বলে: কাফিরদের কথার পর কয়েকটি আয়াত নেককারদের বর্ণনা দেয়।"
+          },
+          {
+            "en": "On hadith, none of the commentaries consulted for this verse attaches a narration to it, and this article quotes none. The early material is the word of Ibn 'Abbas and the early scholars after him on the meaning of yuftanun, recorded with its chains by at-Tabari and relayed more briefly by Ibn Kathir and al-Qurtubi. None of it is raised to the Prophet ﷺ, and it is read here as what it is: scholars explaining a word.",
+            "bn": "হাদীসের কথা: এ আয়াতের জন্য দেখা কোনো তাফসীরই এর সঙ্গে কোনো বর্ণনা জুড়ে দেয়নি, তাই এ লেখাও কোনো হাদীস উদ্ধৃত করছে না। প্রাচীন উপাদান বলতে ইউফতানূনের অর্থ নিয়ে ইবন আব্বাস (রাঃ) ও তাঁর পরের প্রাচীন আলেমদের কথা। তাবারী সেগুলো সনদসহ সংকলন করেছেন, ইবন কাসীর ও কুরতুবী এনেছেন সংক্ষেপে। এর কোনোটিই নবী ﷺ পর্যন্ত পৌঁছায় না। এখানে তা পড়া হয়েছে আসলে যা, সেভাবেই: একটি শব্দের ব্যাখ্যায় আলেমদের কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Warning, Not a Brand",
+          "bn": "সতর্কবাণী, কারও গায়ে ছাপ নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes those the passage names: people who spoke by guesswork about the Day and asked when it would come, as they did then. It reports their end and licenses nothing against any living person or community. No reader may take it as a label for a neighbour, a relative or a people today, or as a way of placing anyone on the Fire. That judgement belongs to Allah, and the verse speaks only of those He describes.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি বলছে শুধু তাদের কথা, যাদের এই অংশ চিহ্নিত করেছে: সেই সময়ের মানুষ, যারা দিনটা নিয়ে অনুমানে কথা বলত আর জানতে চাইত তা কবে আসবে। আয়াত তাদের পরিণতির খবর দেয়। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছুর অনুমতি দেয় না। আজকের কোনো প্রতিবেশী, আত্মীয় বা জাতির গায়ে এটা তকমা হিসেবে লাগানো যায় না, কাউকে আগুনে বসিয়ে দেওয়ার উপায় হিসেবেও নয়। সে বিচার আল্লাহর, আর আয়াত শুধু তাদের কথাই বলে, যাদের তিনি বর্ণনা করেছেন।"
+          },
+          {
+            "en": "What the verse does hand a reader is the image the commentators kept returning to. Gold is put into fire so that its quality becomes known. In this life a hardship can still work like that heat: what is false in a person can come to light and be turned from, while there is time for tawba. The askers met the warning with a question about its date. A reader can let the same warning do its work now, while it is still a warning.",
+            "bn": "আয়াতটি পাঠকের হাতে যা তুলে দেয়, তা সেই ছবি, যার কাছে তাফসীরকারেরা বারবার ফিরেছেন। সোনা আগুনে দেওয়া হয় তার মান জানার জন্য। এ জীবনে কষ্ট এখনো সেই তাপের মতো কাজ করতে পারে। মানুষের ভেতরের মিথ্যাটা প্রকাশ পায়, আর তওবার সময় থাকতেই সেখান থেকে ফিরে আসা যায়। প্রশ্নকারীরা সতর্কবাণীর জবাব দিয়েছিল তার তারিখ জানতে চেয়ে। পাঠক সেই একই সতর্কবাণীকে এখনই কাজ করতে দিতে পারেন, যতক্ষণ তা সতর্কবাণী হয়েই আছে।"
+          },
+          {
+            "en": "So the useful response is to examine rather than to calculate. What in my conduct would not survive being tested? Which habit, of guesswork about others or of putting off what I know is due, would I want burnt away now? The surah gives no hour. It gives the scene, then the words of 51:14, then the gardens of 51:15, and leaves each listener between them, still able to turn.",
+            "bn": "তাই কাজের জবাব হিসাব কষা নয়, নিজেকে যাচাই করা। আমার আচরণের কোন অংশ পরীক্ষায় টিকবে না? অন্যদের নিয়ে অনুমানে কথা বলা, কিংবা যা পাওনা জানি তা ফেলে রাখা, এমন কোন অভ্যাস আমি এখনই পুড়িয়ে ফেলতে চাই? সূরা কোনো ক্ষণ জানায় না। জানায় দৃশ্যটা, তারপর ৫১:১৪-এর কথা, তারপর ৫১:১৫-এর বাগান। আর প্রত্যেক শ্রোতাকে রেখে যায় এ দুয়ের মাঝখানে, যখন এখনো ফেরার পথ খোলা।"
+          }
+        ]
+      }
+    ]
+  },
   "51:15": {
     "sections": [
       {

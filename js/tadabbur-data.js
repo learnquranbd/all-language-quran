@@ -54829,6 +54829,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Return every greeting with one as good or better, and honour the guest at your door before you know who they are.",
     "lessonBn": "প্রতিটি সালামের জবাব দিন সমান বা আরও উত্তম করে, আর দরজায় আসা মেহমানকে সম্মান করুন তার পরিচয় জানার আগেই।"
+  },
+  "51:13": {
+    "reflectionEn": "They had asked when the Day of Recompense would come. The reply gives no date. It gives a scene: the Day they are tried upon the Fire. The verb is the one Arabic uses for putting gold into fire to learn what it is made of. In this life, heat that tests can still refine: what is false in a person comes to light and can be turned from, while there is time. In this verse the testing comes when that time has closed. The same Book that warns of that Fire reaches me now, while refining is still possible. Which hardships am I letting purify me, and which am I only waiting out?",
+    "reflectionBn": "তারা জানতে চেয়েছিল, প্রতিফল দিবস কবে আসবে। জবাবে কোনো তারিখ আসেনি, এসেছে একটা দৃশ্য: সেদিন তাদের আগুনের উপর পরীক্ষা করা হবে। আরবিতে এখানে যে ক্রিয়া, সোনা আগুনে দিয়ে তার খাঁটি-ভেজাল যাচাই করার বেলায়ও সেটাই বলা হয়। দুনিয়ার জীবনে পরীক্ষার তাপ মানুষকে এখনো খাঁটি করতে পারে। ভেতরের মিথ্যাটা ধরা পড়ে, সময় থাকতে সেখান থেকে ফিরে আসা যায়। এ আয়াতের পরীক্ষা আসে সেই সময় ফুরোনোর পর। যে কিতাব ওই আগুনের সতর্কবাণী শোনায়, তা আমার কাছে পৌঁছেছে এখনই, যখন খাঁটি হওয়ার পথ খোলা। কোন কষ্টগুলোকে আমি আমাকে শুদ্ধ করতে দিচ্ছি, আর কোনগুলো শুধু পার হওয়ার অপেক্ষায় কাটিয়ে দিচ্ছি?",
+    "pointsEn": [
+      "When I think about the Day of Recompense, is my question about its date or about my readiness?",
+      "Which hardship of the past month could have refined me, had I met it with patience instead of complaint?",
+      "What is there in my heart or my conduct that I would rather have burnt away now than carry to that Day?",
+      "Do I hear warnings of the Fire as being about other people, or do I let them speak first to me?",
+      "What can I do this week to show that I believe the Day is real, and not only that I know its name?"
+    ],
+    "pointsBn": [
+      "প্রতিফল দিবসের কথা ভাবলে আমার প্রশ্নটা কী নিয়ে থাকে, তারিখ নিয়ে, নাকি আমার প্রস্তুতি নিয়ে?",
+      "গত এক মাসের কোন কষ্টটা আমাকে খাঁটি করতে পারত, যদি অভিযোগ না করে সবর দিয়ে তার মোকাবিলা করতাম?",
+      "আমার মনে বা আচরণে এমন কী আছে, যা ওই দিন পর্যন্ত বয়ে নেওয়ার চেয়ে এখনই পুড়িয়ে ফেলতে চাইব?",
+      "জাহান্নামের সতর্কবাণী শুনলে আমি কি ভাবি এ কথা অন্যদের জন্য, নাকি আগে নিজের দিকে তাকাই?",
+      "দিনটা যে সত্য, শুধু তার নাম জানি তা নয়, এ সপ্তাহে কোন কাজ দিয়ে আমি তা দেখাতে পারি?"
+    ],
+    "lessonEn": "Let the trials of this life refine you while refining is still possible, and answer the warning of the Fire with repentance, not with questions about its date.",
+    "lessonBn": "দুনিয়ার পরীক্ষাগুলোকে আপনাকে খাঁটি করতে দিন, যতক্ষণ খাঁটি হওয়ার সুযোগ আছে। আর জাহান্নামের সতর্কবাণীর জবাব দিন তওবা দিয়ে, তার তারিখ নিয়ে প্রশ্ন তুলে নয়।"
   }
 };
 
