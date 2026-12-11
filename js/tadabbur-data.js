@@ -57737,6 +57737,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The grave is not the end of the story; the graves will give back their people alive, so send ahead now the deeds you want to find there.",
     "lessonBn": "কবর গল্পের শেষ নয়। কবর তার মানুষদের জীবিত ফিরিয়ে দেবে, তাই সেখানে যে আমল পেতে চান, এখনই তা আগে পাঠিয়ে দিন।"
+  },
+  "83:5": {
+    "reflectionEn": "The verse before asked whether those who give short measure do not think they will be raised. This one says what for: a tremendous Day. Two words, and the Day is not yet named; the next verse names it by what happens in it, when people stand before the Lord of the worlds. The shortfall in the scale was small, a little grain at the brim, a sliver of weight. The Day it is raised for is not small. That mismatch is the whole warning. I keep my small dealings small in my own eyes because I picture them on an ordinary day. What would change in them if I pictured them on that one?",
+    "reflectionBn": "আগের আয়াত প্রশ্ন করেছিল, যারা মাপে কম দেয় তারা কি ভাবে না যে তাদের আবার ওঠানো হবে? এ আয়াত বলে কীসের জন্য: এক মহা দিবসের জন্য। মাত্র দুটি শব্দ, দিনটির নামও এখনো বলা হয়নি। পরের আয়াত সেদিনের ঘটনা দিয়েই তাকে চিনিয়ে দেয়: মানুষ দাঁড়াবে বিশ্বজগতের রবের সামনে। দাঁড়িপাল্লায় কমতি ছিল সামান্য, পাত্রের কিনারে একটু শস্য, ওজনে এক চিলতে ফাঁক। কিন্তু যে দিনের জন্য ওঠানো হবে, সে দিন সামান্য নয়। এই অমিলটাই পুরো সতর্কবাণী। নিজের ছোটখাটো লেনদেনকে আমি ছোট ভাবি, কারণ সেগুলোকে আমি কল্পনা করি সাধারণ কোনো দিনের ভেতরে। সেদিনের ভেতরে রেখে দেখলে কী কী বদলে যেত?",
+    "pointsEn": [
+      "Which small shortfall in my work, my word or my dealings have I excused because it seemed too slight to matter?",
+      "When I hear of the Day of Resurrection, does it still sound tremendous to me, or has the phrase grown so familiar that it passes without weight?",
+      "If I were raised tomorrow, which of today's measures would I wish I had given more fully?",
+      "Do I fear that Day for myself first, before I start thinking about who else ought to fear it?",
+      "What habit could keep the thought of standing before the Lord of the worlds close to me on an ordinary day?"
+    ],
+    "pointsBn": [
+      "আমার কাজে, কথায় বা লেনদেনে কোন ছোট কমতিকে আমি মাফ করে দিয়েছি, এত সামান্য যে ধরার মতো নয় ভেবে?",
+      "কিয়ামতের দিনের কথা শুনলে সেটা কি এখনো আমার কাছে ভয়াবহ শোনায়, নাকি কথাটা এত চেনা হয়ে গেছে যে কোনো ভার ছাড়াই কানের পাশ দিয়ে চলে যায়?",
+      "কাল যদি আমাকে ওঠানো হয়, আজকের কোন মাপটা আরও পূর্ণ করে দিলে ভালো হতো বলে আফসোস হবে?",
+      "সেদিনের ভয় কি আমি আগে নিজের জন্য করি, নাকি শুরুতেই ভাবতে বসি আর কার এটা ভয় করা উচিত?",
+      "কোন অভ্যাসটা সাধারণ একটা দিনেও বিশ্বজগতের রবের সামনে দাঁড়ানোর কথা আমার কাছে কাছে রাখতে পারে?"
+    ],
+    "lessonEn": "Small dealings are raised for a tremendous Day. Weigh today's slight things against that Day, and fear it for yourself before you think of anyone else.",
+    "lessonBn": "ছোট ছোট লেনদেনও ওঠানো হবে এক মহা দিবসের জন্য। আজকের সামান্য জিনিসগুলো সেদিনের পাল্লায় মেপে দেখুন, আর অন্য কারও কথা ভাবার আগে নিজের জন্য সেদিনকে ভয় করুন।"
   }
 };
 

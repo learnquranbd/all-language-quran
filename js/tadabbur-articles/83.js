@@ -315,6 +315,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "83:5": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Day Left Unnamed",
+          "bn": "নাম না-বলা এক দিন"
+        },
+        "p": [
+          {
+            "en": "Li-yawmin 'azim: for a tremendous Day. In Arabic the verse is two words, a noun and its adjective, with the small preposition li-, for, fixed to the front of the noun. It does not open a new sentence. It finishes the question that 83:4 put about those who give short measure: do they not think that they will be raised? This verse says what they are raised for. Al-Muyassar folds it straight into the raising: their being raised, it writes, will be on a Day great in horror. The verse adds no verb of its own.",
+            "bn": "লিয়াওমিন আযীম: এক মহা দিবসের জন্য। আরবিতে আয়াতটি দুটি শব্দ, একটি বিশেষ্য আর তার বিশেষণ। বিশেষ্যের সামনে জোড়া আছে ছোট্ট অব্যয় লি, অর্থ জন্য। এখানে নতুন কোনো বাক্য শুরু হচ্ছে না। ৮৩:৪ আয়াত যারা মাপে কম দেয় তাদের নিয়ে যে প্রশ্ন তুলেছিল, এ আয়াত সেটাই শেষ করে: তারা কি ভাবে না যে তাদের আবার ওঠানো হবে? কীসের জন্য ওঠানো হবে, তা বলছে এই আয়াত। মুয়াসসার একে সরাসরি পুনরুত্থানের সঙ্গে গেঁথে দেয়: তাদের ওঠানো হবে এমন এক দিনে, যার বিভীষিকা বিশাল। আয়াতের নিজের কোনো ক্রিয়াপদ নেই।"
+          },
+          {
+            "en": "The noun is indefinite: a day, not the day. For the length of these two words the verse does not say which day it means, only how great it is. The next verse supplies the name by describing what happens in it: the Day when mankind will stand before the Lord of the worlds (83:6). The commentators consulted here do not wait for it. Al-Qurtubi and al-Baghawi identify the Day in the same breath as the gloss: it is the Day of Resurrection. Neither records another candidate, and none of the texts read for this verse disputes it.",
+            "bn": "বিশেষ্যটি অনির্দিষ্ট: একটি দিন, নির্দিষ্ট করে 'সেই দিন' নয়। এ দুটি শব্দ যতক্ষণ চলে, আয়াত জানায় না কোন দিনের কথা বলছে, জানায় কেবল দিনটি কত বড়। নামটা আসে পরের আয়াতে, সেদিন কী ঘটবে তার বর্ণনা দিয়ে: যেদিন মানুষ বিশ্বজগতের প্রতিপালকের সামনে দাঁড়াবে (৮৩:৬)। তবে এখানে যাঁদের তাফসীর পড়া হয়েছে, তাঁরা সে পর্যন্ত অপেক্ষা করেন না। কুরতুবী আর বাগাভী শব্দের ব্যাখ্যার সঙ্গে সঙ্গেই দিনটিকে চিনিয়ে দেন: এটা কিয়ামতের দিন। দুজনের কেউই অন্য কোনো সম্ভাবনার কথা আনেন না, আর এ আয়াতের জন্য পড়া কোনো তাফসীরেই এ নিয়ে দ্বিমত নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Horror, Fright, and Weight",
+          "bn": "বিভীষিকা, আতঙ্ক আর গুরুভার"
+        },
+        "p": [
+          {
+            "en": "At-Tabari restates the verse and then glosses the adjective in three short phrases: 'azimin sha'nuhu, ha'ilin amruhu, fazi'in hawluhu. Great in its standing, fearsome in its affair, dreadful in its terror. Each phrase pairs a word of size or fear with something belonging to the Day. He does not say here what the terror consists of; he names what it does to whoever faces it. Al-Qurtubi keeps only the first of those ideas. The Day is great in its sha'n, its matter or standing, he writes, and it is the Day of Resurrection.",
+            "bn": "তাবারী আয়াতটি আবার উচ্চারণ করে বিশেষণটির ব্যাখ্যা দেন ছোট ছোট তিনটি কথায়: আযীমিন শা'নুহু, হাইলিন আমরুহু, ফাযীইন হাওলুহু। এর মর্যাদা বিশাল, এর ব্যাপার ভীতিকর, এর বিভীষিকা ভয়ংকর। প্রতিটি কথায় বড়ত্ব বা ভয়ের একটি শব্দ জোড়া হয়েছে দিনটির কোনো একটি দিকের সঙ্গে। সেই বিভীষিকা আসলে কী, তাবারী এখানে তা খুলে বলেন না। তিনি বলেন, যে তার মুখোমুখি হবে তার উপর এর প্রভাব কী। কুরতুবী রাখেন শুধু প্রথম ভাবটি। তাঁর ভাষায়, দিনটি তার শা'ন, অর্থাৎ ব্যাপার ও মর্যাদায় বিশাল, আর তা কিয়ামতের দিন।"
+          },
+          {
+            "en": "Ibn Kathir, in his Arabic, piles up three descriptions of his own: 'azim al-hawl, kathir al-faza', jalil al-khatb. Great in horror, abundant in fright, weighty in its affair. His English abridgement keeps the sense: a Day that contains great horror and tremendous fright. Al-Muyassar uses the first of them, 'azim al-hawl, great in horror. So the word hawl, terror, appears in three of the glosses, and the Day's sha'n or amr, its matter, in two. The texts agree. They look at one Day from two sides: how great its business is, and how much fear it brings.",
+            "bn": "ইবন কাসীর তাঁর আরবি তাফসীরে নিজের তিনটি বর্ণনা পরপর সাজান: আযীমুল হাওল, কাসীরুল ফাযা', জালীলুল খাতব। বিভীষিকায় বিশাল, আতঙ্কে ভরপুর, ব্যাপারে গুরুভার। তাঁর ইংরেজি সংক্ষিপ্ত সংস্করণেও ভাবটি আছে: এমন এক দিন, যাতে আছে প্রচণ্ড বিভীষিকা আর ভীষণ আতঙ্ক। মুয়াসসার নেয় এর প্রথমটি, আযীমুল হাওল, বিভীষিকায় বিশাল। ফলে হাওল, অর্থাৎ বিভীষিকা, শব্দটি এসেছে তিনটি ব্যাখ্যায়, আর দিনের শা'ন বা আমর, অর্থাৎ ব্যাপার, এসেছে দুটিতে। তাফসীরগুলোর মধ্যে কোনো বিরোধ নেই। একই দিনকে তাঁরা দেখছেন দুই দিক থেকে: এর কাজ কত বড়, আর এ কতটা ভয় নিয়ে আসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Loss Counts Then",
+          "bn": "সেদিন কার ক্ষতি গোনা হবে"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir ends his Arabic gloss with a consequence: man khasira fihi udkhila naran hamiyah, whoever loses on that Day is made to enter a scorching Fire. His English abridgement keeps the clause: whoever loses on this Day will be made to enter into a blazing fire. The verb khasira, to lose, comes from the root kh-s-r. So does yukhsirun in 83:3, the word for what the mutaffifin do when they measure out to others: they cause loss. Ibn Kathir does not point to the echo. It is there in the letters, and noticing it is this article's own observation.",
+            "bn": "ইবন কাসীর তাঁর আরবি ব্যাখ্যা শেষ করেন একটি পরিণতির কথা বলে: মান খাসিরা ফীহি উদখিলা নারান হামিয়াহ, সেদিন যে ক্ষতিগ্রস্ত হবে, তাকে ঢোকানো হবে জ্বলন্ত আগুনে। তাঁর ইংরেজি সংক্ষিপ্ত সংস্করণেও কথাটা আছে। খাসিরা, অর্থাৎ ক্ষতিগ্রস্ত হওয়া, ক্রিয়াটি এসেছে খ-স-র ধাতু থেকে। ৮৩:৩ আয়াতের ইউখসিরূনও একই ধাতুর। মুতাফফিফরা অন্যকে মেপে দেওয়ার সময় যা করে, এ শব্দ সেটাই বোঝায়: তারা ক্ষতি করে, কম দেয়। এই প্রতিধ্বনির দিকে ইবন কাসীর ইঙ্গিত করেন না। মিলটা অক্ষরের ভেতরেই আছে, আর সেটা লক্ষ করা এ লেখার নিজস্ব পর্যবেক্ষণ।"
+          },
+          {
+            "en": "Read side by side, the two verses reverse the scale. In 83:3 the mutaffif causes someone else a small loss. In Ibn Kathir's gloss on 83:5 the loss that matters is the loser's own, and it is not small. The short measure is slight by design: a little grain kept back at the brim, a sliver taken off the weight. The verse sets that slightness against a Day every gloss calls great. Al-Muyassar adds that on it Allah reckons with people over little and much. As-Sa'di uses the same phrase, already quoted under 83:4, and it is not repeated here.",
+            "bn": "দুটি আয়াত পাশাপাশি পড়লে দাঁড়িপাল্লাটা উল্টে যায়। ৮৩:৩ আয়াতে মুতাফফিফ অন্যের সামান্য ক্ষতি করে। ৮৩:৫ আয়াতে ইবন কাসীরের ব্যাখ্যায় যে ক্ষতির হিসাব হবে, তা ক্ষতিগ্রস্তের নিজের, আর তা মোটেও সামান্য নয়। মাপের কমতি তো ইচ্ছে করেই সামান্য রাখা হয়: পাত্রের কিনারে একটু শস্য আটকে রাখা, ওজন থেকে এক চিলতে সরিয়ে নেওয়া। আয়াতটি এই সামান্যকে দাঁড় করায় এমন এক দিনের সামনে, যাকে প্রতিটি ব্যাখ্যা বিশাল বলেছে। মুয়াসসার যোগ করে, সেদিন আল্লাহ অল্প-বেশি সবকিছুর হিসাব নেবেন। সা'দীও একই কথা বলেছেন, যা ৮৩:৪ আয়াতের আলোচনায় এসে গেছে, তাই এখানে আর বলা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Barefoot Before the Lord",
+          "bn": "খালি পায়ে রবের সামনে"
+        },
+        "p": [
+          {
+            "en": "What makes the Day great is spelled out in 83:6, a verse with its own entry, and the commentators read the two together. Al-Muyassar runs straight on: a Day on which people stand before Allah, who reckons with them, and they are humbled in it before Allah, the Lord of the worlds. Ibn Kathir's English abridgement, on 83:6, says they will stand barefooted, naked and uncircumcised, at a station that will be difficult, hard and distressful for the criminals, covered by a command from Allah that strength and the senses cannot bear.",
+            "bn": "দিনটি কেন এত বড়, তা খুলে বলা হয়েছে ৮৩:৬ আয়াতে। সে আয়াতের আলোচনা আলাদা, তবে তাফসীরকারেরা দুটিকে একসঙ্গেই পড়েন। মুয়াসসার এক টানে বলে যায়: এমন এক দিন, যেদিন মানুষ আল্লাহর সামনে দাঁড়াবে, তিনি তাদের হিসাব নেবেন, আর সেদিন তারা বিশ্বজগতের রব আল্লাহর সামনে বিনীত হয়ে থাকবে। ৮৩:৬ আয়াতের আলোচনায় ইবন কাসীরের ইংরেজি সংক্ষিপ্ত সংস্করণ বলে, তারা দাঁড়াবে খালি পায়ে, বস্ত্রহীন, খতনাহীন অবস্থায়। অপরাধীদের জন্য সে জায়গা হবে কঠিন, কষ্টের আর দুর্বিষহ। আল্লাহর এমন এক আদেশ তাদের ঢেকে ফেলবে, যা সইবার শক্তি দেহে বা ইন্দ্রিয়ে থাকবে না।"
+          },
+          {
+            "en": "Ibn Kathir then relays two statements on how long the standing lasts, both of which he says Ibn Jarir, that is at-Tabari, recorded. From Ibn Mas'ud (RA): they will stand for forty years with their heads raised toward the sky, and no one will speak to them. From Ibn 'Umar (RA): they will stand for a hundred years. These are Companions' words as Ibn Kathir gives them, not raised to the Prophet ﷺ, and at-Tabari's own pages on 83:6 were not read for this article. The figures differ, and the difference is left as it stands.",
+            "bn": "এরপর ইবন কাসীর দাঁড়িয়ে থাকার মেয়াদ নিয়ে দুটি উক্তি আনেন। তাঁর ভাষ্যে দুটিই ইবন জারীর, অর্থাৎ তাবারী, বর্ণনা করেছেন। ইবন মাসউদ (রাঃ) থেকে: তারা আকাশের দিকে মাথা তুলে ৪০ বছর দাঁড়িয়ে থাকবে, কেউ তাদের সঙ্গে কথা বলবে না। ইবন উমার (রাঃ) থেকে: তারা দাঁড়িয়ে থাকবে ১০০ বছর। দুটিই সাহাবিদের কথা, ইবন কাসীর যেভাবে এনেছেন সেভাবে। নবী ﷺ পর্যন্ত এগুলো পৌঁছানো হয়নি, আর ৮৩:৬ আয়াতে তাবারীর নিজের পাতা এ লেখার জন্য পড়া হয়নি। দুই সংখ্যার মধ্যে পার্থক্য আছে, পার্থক্যটা যেমন আছে তেমনই রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sweat Up to the Ears",
+          "bn": "কান অবধি ঘাম"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir's first narration comes from Ibn 'Umar (RA), through Malik from Nafi'. He adds that al-Bukhari recorded it from Malik and from 'Abdullah ibn 'Awn, and that Muslim recorded it by two routes. In Sahih al-Bukhari 4938, 'Abdullah ibn 'Umar (RA) narrates: \"The Prophet (ﷺ) said, 'On the Day when all mankind will stand before the Lord of the Worlds, some of them will be enveloped in their sweat up to the middle of their ears.'\" The Prophet ﷺ recites the words of 83:6 and then completes the picture they open.",
+            "bn": "ইবন কাসীরের প্রথম বর্ণনাটি ইবন উমার (রাঃ) থেকে, মালিক হয়ে নাফি'র সূত্রে। তিনি যোগ করেন, বুখারী এটি এনেছেন মালিক ও আবদুল্লাহ ইবন আওন দুজনের সূত্রে, আর মুসলিম এনেছেন দুটি সূত্রে। সহীহ বুখারীর ৪৯৩৮ নম্বরে আবদুল্লাহ ইবন উমার (রাঃ) বর্ণনা করেন, নবী ﷺ বলেছেন: \"যেদিন সমস্ত মানুষ বিশ্বজগতের প্রতিপালকের সামনে দাঁড়াবে, সেদিন তাদের কেউ কেউ কানের মাঝ বরাবর পর্যন্ত নিজের ঘামে ডুবে থাকবে।\" (আমাদের অনুবাদ) নবী ﷺ ৮৩:৬ আয়াতের শব্দগুলো পাঠ করেন, তারপর সে শব্দ যে দৃশ্য খুলে দেয়, তা পূর্ণ করে দেন।"
+          },
+          {
+            "en": "Al-Bukhari gives it again at 6531 through Ibn 'Awn, and Sahih Muslim 2862 carries it through several chains from Nafi', which fits Ibn Kathir's description. One limit needs stating. This narration is on 83:6: it quotes that verse and describes its Day. No commentary read here attaches a hadith to the two words of 83:5 on their own. It belongs here only because 83:6 names the Day that this verse calls tremendous, and the narration shows a little of what that greatness means for those standing in it.",
+            "bn": "বুখারী ৬৫৩১ নম্বরে ইবন আওনের সূত্রে এটি আবার এনেছেন, আর সহীহ মুসলিমের ২৮৬২ নম্বরে নাফি' থেকে কয়েকটি সূত্রে এটি আছে। ইবন কাসীরের বর্ণনার সঙ্গে তা মিলে যায়। তবে একটা সীমা পরিষ্কার করে বলা দরকার। এ হাদিস ৮৩:৬ আয়াত নিয়ে। এতে সে আয়াত উদ্ধৃত হয়েছে, আর তার দিনেরই বর্ণনা আছে। এখানে পড়া কোনো তাফসীর ৮৩:৫ আয়াতের এ দুটি শব্দের সঙ্গে আলাদা করে কোনো হাদিস জোড়েনি। হাদিসটি এখানে এসেছে কেবল এ কারণে যে, এ আয়াত যে দিনকে মহা দিবস বলেছে, ৮৩:৬ আয়াত সেই দিনেরই নাম বলে। আর যারা সেদিন দাঁড়াবে, তাদের জন্য সেই বিশালতার অর্থ কী, হাদিসটি তার খানিকটা দেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Each by the Measure of Deeds",
+          "bn": "যার যার আমলের মাপে"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir's second narration is from al-Miqdad ibn al-Aswad (RA). He gives it in Imam Ahmad's wording and says Muslim and at-Tirmidhi recorded it. The entry in Sahih Muslim, 2864, was fetched for this article, and what follows is a summary of it, not a quotation. In summary: al-Miqdad's report in Sahih Muslim 2864 describes the sun brought near on that Day and people standing in sweat by the measure of their deeds, some to the ankles and some fully bridled by it.",
+            "bn": "ইবন কাসীরের দ্বিতীয় বর্ণনাটি মিকদাদ ইবনুল আসওয়াদ (রাঃ) থেকে। তিনি এটি আনেন ইমাম আহমাদের শব্দে, আর বলেন, মুসলিম ও তিরমিযী এটি বর্ণনা করেছেন। সহীহ মুসলিমের ২৮৬৪ নম্বর বর্ণনাটি এ লেখার জন্য খুলে দেখা হয়েছে। নিচে তার সারকথা দেওয়া হলো, হুবহু উদ্ধৃতি নয়। সারকথা: সহীহ মুসলিমের ২৮৬৪ নম্বরে মিকদাদ (রাঃ)-এর বর্ণনায় আছে, সেদিন সূর্যকে কাছে আনা হবে, আর মানুষ নিজ নিজ আমলের মাপে ঘামে দাঁড়িয়ে থাকবে। কারও ঘাম থাকবে গোড়ালি পর্যন্ত, আর কাউকে ঘাম পুরোপুরি লাগামের মতো আটকে ধরবে।"
+          },
+          {
+            "en": "The narration is in Sahih Muslim. Like Ibn 'Umar's, it describes the standing of 83:6 and is not attached to the words of 83:5 themselves. It is given here as a summary rather than a quotation: the English rendering available for it could not be quoted as it stands, and this article does not set its own wording of a hadith inside quotation marks. What matters in it for this verse is plain: the Day is shared, but the sweat is not.",
+            "bn": "বর্ণনাটি সহীহ মুসলিমে আছে। ইবন উমার (রাঃ)-এর বর্ণনার মতো এটিও ৮৩:৬ আয়াতের দাঁড়িয়ে থাকার বর্ণনা, ৮৩:৫ আয়াতের শব্দের সঙ্গে সরাসরি জোড়া নয়। এখানে এটি উদ্ধৃতি হিসেবে নয়, সারকথা হিসেবে এসেছে। এর যে ইংরেজি অনুবাদ পাওয়া যায়, তা যেমন আছে তেমন উদ্ধৃত করার মতো নয়, আর হাদিসের নিজের করা অনুবাদ এ লেখা উদ্ধৃতিচিহ্নের ভেতরে রাখে না। এ আয়াতের জন্য এর যে খুঁটিনাটি জরুরি তা হলো: দিনটি সবার জন্য এক, কিন্তু ঘাম সবার এক নয়।"
+          },
+          {
+            "en": "One phrase in it rewards a second look: 'ala qadri a'malihim, according to the measure of their deeds. The surah opened on people who gave short measure. In this narration the Day itself works by measure, and the sweat rises to exactly what each person did. Neither Muslim nor Ibn Kathir draws that link; it is offered here as a reflection, not as their reading. It also shows something the bare adjective cannot. The Day is tremendous for everyone who stands in it, yet it is not the same for everyone, and what decides the difference is the deeds.",
+            "bn": "বর্ণনার একটি কথা আবার ভেবে দেখার মতো: আলা কাদরি আ'মালিহিম, নিজ নিজ আমলের পরিমাণ অনুযায়ী। সূরাটি শুরু হয়েছিল মাপে কম দেওয়া লোকদের কথা দিয়ে। এ হাদিসে খোদ সেই দিনটাই চলে মাপ ধরে। প্রত্যেকে যা করেছে, ঘাম ওঠে ঠিক ততখানি। এ যোগসূত্র মুসলিম বা ইবন কাসীর কেউই টানেননি। এখানে এটা ভাবনা হিসেবে রাখা হলো, তাঁদের ব্যাখ্যা হিসেবে নয়। শুধু বিশেষণটি যা দেখাতে পারে না, হাদিসটি তা-ও দেখায়। সেদিন যারা দাঁড়াবে, সবার জন্যই দিনটি ভয়াবহ। তবু সবার জন্য দিনটি এক রকম নয়, আর পার্থক্যটা ঠিক করে দেয় আমল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Fear Prophets Voiced",
+          "bn": "নবীদের মুখে এই ভয়"
+        },
+        "p": [
+          {
+            "en": "The pair yawm 'azim, a tremendous day, recurs in the Qur'an, and almost every time it follows the word 'adhab: the punishment of a tremendous day. Three times the Prophet ﷺ is told to say it of himself: \"Say, 'Indeed I fear, if I should disobey my Lord, the punishment of a tremendous Day'\" (6:15, and again in 10:15 and 39:13). Nuh (AS) says it to his people (7:59), Hud (AS) to 'Ad (26:135 and 46:21), Salih (AS) over the she-camel (26:156). In 19:37 it is the scene of a tremendous Day. Here, in 83:5, the Day stands alone, without the word punishment.",
+            "bn": "ইয়াওমুন আযীম, মহা দিবস, শব্দজোড়টি কুরআনে বারবার এসেছে, আর প্রায় প্রতিবারই আযাব শব্দের পরে: মহা দিবসের শাস্তি। নবী ﷺ-কে তিনবার নিজের ব্যাপারে এ কথা বলতে বলা হয়েছে: \"বল, যদি আমি আমার রবের অবাধ্য হই, তবে আমি বড় (ভয়াবহ) দিনের শাস্তির ভয় করি\" (৬:১৫, আবার ১০:১৫ ও ৩৯:১৩ আয়াতে)। নূহ (আঃ) তাঁর কওমকে এ কথা বলেছেন (৭:৫৯), হূদ (আঃ) বলেছেন আদ জাতিকে (২৬:১৩৫ ও ৪৬:২১), সালিহ (আঃ) বলেছেন উটনীর ব্যাপারে (২৬:১৫৬)। ১৯:৩৭ আয়াতে এসেছে মহা দিবসের উপস্থিতির কথা। আর এখানে, ৮৩:৫ আয়াতে, শাস্তি শব্দটি ছাড়াই দিনটি একা দাঁড়িয়ে আছে।"
+          },
+          {
+            "en": "The fear the verse asks of those who give short measure is a fear the Prophet ﷺ was told to voice about himself first. Ibn Kathir, on 83:6, points to his practice. In Sunan Abu Dawud 766, 'A'ishah (RA) describes how he began his night prayer: takbir, praise, glorification, tahlil and seeking forgiveness, each repeated; then a short supplication for forgiveness, guidance, provision and well-being; and he would seek refuge in Allah from the hardship of standing on the Day of Resurrection. Abu Dawud gives no grading on the page. It concerns his practice in general and is not attached to this verse.",
+            "bn": "মাপে যারা কম দেয়, তাদের কাছে আয়াতটি যে ভয় চায়, সেই ভয়ের কথা নবী ﷺ-কে আগে নিজের ব্যাপারেই বলতে বলা হয়েছে। ৮৩:৬ আয়াতের আলোচনায় ইবন কাসীর তাঁর আমলের দিকে ইঙ্গিত করেন। সুনান আবু দাউদের ৭৬৬ নম্বরে আয়িশা (রাঃ) জানান, রাতের নামায তিনি কীভাবে শুরু করতেন: তাকবীর, হামদ, তাসবীহ, তাহলীল আর ইস্তিগফার, প্রতিটি কয়েকবার করে। তারপর মাগফিরাত, হিদায়াত, রিযিক আর সুস্থতার জন্য ছোট একটি দোয়া। আর তিনি কিয়ামতের দিন দাঁড়িয়ে থাকার কষ্ট থেকে আল্লাহর আশ্রয় চাইতেন। আবু দাউদ সেখানে কোনো মান উল্লেখ করেননি। বর্ণনাটি তাঁর সাধারণ আমল নিয়ে, এ আয়াতের সঙ্গে জোড়া নয়।"
+          },
+          {
+            "en": "One occurrence sits close to this surah's subject. Shu'ayb (AS) tells the people of the thicket: \"Give full measure and do not be of those who cause loss\" (26:181). Those who cause loss, al-mukhsirin, comes from the same root as yukhsirun in 83:3. They denied him, and the punishment of the day of the black cloud seized them: \"Indeed, it was the punishment of a terrible day\" (26:189). There the great day is one that came in this world. Here al-Qurtubi and al-Baghawi identify it as the Resurrection. The link between the two passages is this article's observation, not a commentator's.",
+            "bn": "একটি জায়গা এ সূরার বিষয়ের খুব কাছাকাছি। শুআইব (আঃ) বনের অধিবাসীদের বলেছিলেন: \"মাপে পূর্ণ মাত্রায় দাও আর যারা মাপে কম দেয় তাদের অন্তর্ভুক্ত হয়ো না\" (২৬:১৮১)। যারা কম দেয়, আরবিতে আল-মুখসিরীন, শব্দটি ৮৩:৩ আয়াতের ইউখসিরূনের ধাতু থেকেই। তারা তাঁকে প্রত্যাখ্যান করল, ফলে মেঘাচ্ছন্ন দিনের শাস্তি তাদের পাকড়াও করল: \"তা ছিল এক মহা দিবসের ‘আযাব\" (২৬:১৮৯)। সেখানে মহা দিবস বলতে দুনিয়াতেই নেমে আসা একটি দিন। আর এখানে কুরতুবী ও বাগাভী দিনটিকে কিয়ামত বলে চিনিয়েছেন। দুই জায়গার এ যোগসূত্র এ লেখার নিজের পর্যবেক্ষণ, কোনো তাফসীরকারের নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nobody Else's Name Here",
+          "bn": "এখানে অন্য কারও নাম নেই"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse completes a question about the mutaffifin of 83:1 to 83:3, and 26:189 describes what befell one people in their own time. Both describe what the text describes, and they license nothing against any living person, trade or community. They give no one leave to say which seller today is headed for that Day's loss. The sweat that rises by the measure of deeds, in Muslim's narration, is a scene of the Day itself. It is not a ranking anyone may hand out now, and whoever uses it that way has misread it.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। এ আয়াত ৮৩:১ থেকে ৮৩:৩ আয়াতের মুতাফফিফদের নিয়ে তোলা একটি প্রশ্ন শেষ করে। আর ২৬:১৮৯ আয়াত বলে একটি জাতির উপর তাদের নিজেদের সময়ে কী নেমে এসেছিল। দুটি জায়গাই কেবল তা-ই বলে, যা পাঠে আছে। কোনো জীবিত মানুষ, পেশা বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এরা দেয় না। আজকের কোন বিক্রেতা সেদিনের ক্ষতির দিকে যাচ্ছে, তা বলার অধিকারও কাউকে দেয় না। মুসলিমের বর্ণনায় আমলের মাপে ঘাম ওঠার যে ছবি, তা খোদ সেই দিনের দৃশ্য। এখন বসে কাউকে স্তর ভাগ করে দেওয়ার তালিকা এটা নয়। কেউ একে সেভাবে ব্যবহার করলে সে এর অর্থই ভুল বুঝেছে।"
+          },
+          {
+            "en": "What the verse leaves the reader is a question of proportion. The short measure is small; the Day is tremendous; and the Prophet ﷺ was told to say that he feared it. So the useful move is to set this day's small dealings against that one: the hour cut short, the promise half kept, the sum rounded in one's own favour, the word that was nearly true. Then the question of 83:4 and 83:5 can be asked in the first person, with nobody else in view: do I not think that I will be raised, for a tremendous Day?",
+            "bn": "আয়াতটি পাঠকের হাতে রেখে যায় অনুপাতের একটি প্রশ্ন। মাপের কমতি সামান্য, দিনটি বিশাল, আর নবী ﷺ-কে বলতে বলা হয়েছে যে তিনি সেদিনকে ভয় করেন। তাই কাজের কথা হলো আজকের ছোট ছোট লেনদেনকে সেদিনের পাশে রেখে দেখা। কাজের সময় থেকে কেটে নেওয়া এক ঘণ্টা, অর্ধেক রাখা কথা, নিজের দিকে গোল করে নেওয়া হিসাব, প্রায় সত্যি একটা কথা। তারপর ৮৩:৪ ও ৮৩:৫ আয়াতের প্রশ্নটা নিজেকেই করা যায়, অন্য কাউকে সামনে না রেখে: আমি কি ভাবি না যে আমাকে আবার ওঠানো হবে, এক মহা দিবসের জন্য?"
+          }
+        ]
+      }
+    ]
+  },
   "83:7": {
     "sections": [
       {
