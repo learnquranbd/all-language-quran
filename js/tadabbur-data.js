@@ -58093,6 +58093,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah answers to no one for what He decrees; you will answer for what you do, so weigh the outcome of a deed before you do it.",
     "lessonBn": "আল্লাহ তাঁর ফয়সালার জন্য কারও কাছে জবাবদিহি করেন না; আপনাকে কিন্তু নিজের কাজের জবাব দিতে হবে। তাই কোনো কাজ করার আগে তার পরিণাম মেপে নিন।"
+  },
+  "90:6": {
+    "reflectionEn": "Four words, and the whole of a man's pride is in them: I have spent wealth in heaps. He wants it known how much went out of his hand. The verse does not stop to count with him. It sets his boast between two questions: does he think no one has power over him, and does he think no one saw him? The word he uses for spending means, at its root, to destroy. Wealth spent to be seen, or spent against the truth, is wealth lost, however large the pile. The question the verse leaves me is not how much I have spent, but where it went, for whom, and who was watching while I spent it.",
+    "reflectionBn": "মাত্র চারটি শব্দ, অথচ একজন মানুষের পুরো অহংকার এর ভেতরে: আমি স্তূপে স্তূপে সম্পদ উড়িয়েছি। সে চায় সবাই জানুক, তার হাত দিয়ে কত কিছু বেরিয়ে গেছে। আয়াত তার সঙ্গে বসে হিসাব মেলায় না। তার বড়াইটাকে রেখে দেয় দুটি প্রশ্নের মাঝখানে: সে কি ভাবে তার উপর কারও ক্ষমতা নেই? সে কি ভাবে কেউ তাকে দেখেনি? খরচ বোঝাতে সে যে শব্দ বলছে, তার মূল অর্থ ধ্বংস করা। লোক দেখাতে খরচ করা সম্পদ, কিংবা সত্যের বিরুদ্ধে ঢালা সম্পদ, স্তূপ যত বড়ই হোক, হারানো সম্পদ। আয়াতটি আমার সামনে যে প্রশ্ন রেখে যায় তা এই নয় যে কত খরচ করেছি। প্রশ্ন হলো, কোথায় গেল, কার জন্য গেল, আর খরচের সময় কে দেখছিলেন।",
+    "pointsEn": [
+      "When I mention what I have given or spent, is it to thank Allah, or so that people will know the size of it?",
+      "Which of my regular expenses would I rather nobody looked at closely, and what does that tell me?",
+      "If I listed last month's spending, how much of it went on desires that left nothing behind but the wish for more?",
+      "Is any of my money, time or effort going against what I know to be true, even indirectly?",
+      "What is one thing I can spend on this week that I would be glad to have sent ahead?"
+    ],
+    "pointsBn": [
+      "নিজের দান বা খরচের কথা যখন তুলি, তা কি আল্লাহর শুকরিয়া আদায়ের জন্য, নাকি যাতে লোকে বুঝে নেয় পরিমাণটা কত বড়?",
+      "নিয়মিত কোন খরচগুলোর দিকে কেউ খুঁটিয়ে তাকাক, তা আমি চাই না? এ থেকে নিজের সম্পর্কে কী বুঝি?",
+      "গত মাসের খরচের তালিকা করলে এর কতটা গেছে এমন চাহিদায়, যা আরও চাওয়ার তাড়না ছাড়া কিছুই রেখে যায়নি?",
+      "আমার টাকা, সময় বা শ্রমের কোনো অংশ কি, ঘুরপথে হলেও, এমন কিছুর পেছনে যাচ্ছে যাকে আমি জানি সত্যের বিরোধী?",
+      "এ সপ্তাহে এমন কোন একটি খাতে খরচ করতে পারি, যা আগেভাগে পাঠিয়ে রাখতে পেরে পরে খুশি হব?"
+    ],
+    "lessonEn": "Wealth is not measured by the size of what you spent but by where it went; spending for show or against the truth is loss, and Allah sees every portion.",
+    "lessonBn": "সম্পদের মাপ খরচের পরিমাণে নয়, খরচ কোথায় গেল তাতে। লোক দেখানো বা সত্যের বিরুদ্ধে খরচ আসলে ক্ষতি, আর প্রতিটি অংশই আল্লাহ দেখেন।"
   }
 };
 

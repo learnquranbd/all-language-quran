@@ -311,6 +311,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "90:6": {
+    "sections": [
+      {
+        "h": {
+          "en": "Four Words of Pride",
+          "bn": "চার শব্দের অহংকার"
+        },
+        "p": [
+          {
+            "en": "Yaqulu ahlaktu malan lubada: he says, I have spent wealth in abundance. The verse is four Arabic words, and it stands between two questions that both open with a-yahsabu, does he think. In 90:5 the question is whether he thinks no one has power over him; in 90:7, whether he thinks no one has seen him. The boast is placed inside that frame, so the reader meets the claim already surrounded by its answer, before the man has finished making it.",
+            "bn": "ইয়াকূলু আহলাকতু মালান লুবাদা: সে বলে, আমি প্রচুর সম্পদ খরচ করেছি। আরবিতে আয়াতটি মাত্র চারটি শব্দের। এর দুই পাশে দুটি প্রশ্ন, দুটোরই শুরু আ-ইয়াহসাবু দিয়ে, অর্থাৎ সে কি মনে করে। ৯০:৫ আয়াতে প্রশ্ন, সে কি ভাবে তার উপর কারও ক্ষমতা নেই। ৯০:৭ আয়াতে প্রশ্ন, সে কি ভাবে কেউ তাকে দেখেনি। বড়াইটা বসানো হয়েছে এই দুই প্রশ্নের ফ্রেমের ভেতরে। ফলে পাঠক দাবিটা শোনার সময়েই দেখতে পান, জবাব তাকে চারদিক থেকে ঘিরে আছে।"
+          },
+          {
+            "en": "Al-Muyassar names the tone in a single word: he says it mutabahiyan, boasting, I spent much wealth. It then runs straight on into the next verse: does he think, in this deed of his, that Allah, Mighty and Majestic, does not see him and will not hold him to account for the small and the great? Ibn Kathir glosses the verse with a wider subject: the son of Adam says, I spent much wealth. The boast belongs to one man, and its shape to anyone who treats spending as a trophy.",
+            "bn": "মুয়াসসার এক শব্দে সুরটা ধরিয়ে দেয়: সে বলে মুতাবাহিয়ান, অর্থাৎ বড়াই করে, আমি অনেক সম্পদ খরচ করেছি। তারপর সোজা চলে যায় পরের আয়াতে: সে কি তার এই কাজে মনে করে যে মহাপরাক্রমশালী আল্লাহ তাকে দেখছেন না, ছোট-বড় কোনো কিছুর হিসাব তার কাছ থেকে নেবেন না? ইবন কাসীর আয়াতের কর্তাকে আরও বড় করে দেখেন: আদম সন্তান বলে, আমি অনেক সম্পদ খরচ করেছি। বড়াইটা একজন মানুষের, কিন্তু এর ধাঁচ তাদের সবার, যারা খরচকে ট্রফির মতো সাজিয়ে রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heaped Until It Clings",
+          "bn": "স্তূপ জমে লেপ্টে আছে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari explains lubad from its root. It is a form from at-talabbud, he says, which means what is much, piled one part on another, and he gives the verb behind it: labida bil-ard yalbudu, said of a thing when it sticks to the ground. The picture is of wealth so heaped that its layers press together and cling. He then says that the people of interpretation said the same as he did, and lists them with their chains of narration.",
+            "bn": "তাবারী লুবাদ শব্দটি বোঝান তার মূল থেকে। তাঁর মতে এটি এসেছে আত-তালাব্বুদ থেকে, যার অর্থ প্রচুর, একটার উপর আরেকটা চাপানো। শব্দের পেছনের ক্রিয়াটাও তিনি দেখান: লাবিদা বিল-আরদি ইয়ালবুদু, কোনো কিছু মাটির সঙ্গে সেঁটে গেলে এ কথা বলা হয়। ছবিটা এমন সম্পদের, যা এত স্তূপ হয়ে জমেছে যে স্তরগুলো একটার সঙ্গে আরেকটা চেপে লেগে আছে। এরপর তাবারী বলেন, তাফসীরের আলেমরাও তাঁর মতোই বলেছেন, আর বর্ণনার সূত্রসহ তাঁদের নাম একে একে উল্লেখ করেন।"
+          },
+          {
+            "en": "In the reports he gives, Ibn 'Abbas says that by al-lubad is meant much wealth. Mujahid, through Ibn Abi Najih by more than one route, says simply: much. Qatadah, in two chains, says the same, and Ibn Zayd defines al-lubad as al-kathir, the abundant. Ibn Kathir names Mujahid, al-Hasan, Qatadah, as-Suddi and others for the meaning much. On the sense of the word the early reports do not divide. They agree that lubad speaks of quantity.",
+            "bn": "তাবারীর উদ্ধৃত বর্ণনায় ইবন আব্বাস (রাঃ) বলেন, লুবাদ মানে প্রচুর সম্পদ। ইবন আবী নাজীহের মাধ্যমে একাধিক সূত্রে মুজাহিদের কথা ছোট্ট: প্রচুর। দুই সূত্রে কাতাদাও একই কথা বলেন। ইবন যায়দ লুবাদের সংজ্ঞা দেন আল-কাসীর, অর্থাৎ যা অঢেল। ইবন কাসীর প্রচুর অর্থের পক্ষে নাম নেন মুজাহিদ, হাসান, কাতাদা, সুদ্দী ও আরও কয়েকজনের। শব্দের অর্থ নিয়ে প্রথম যুগের বর্ণনাগুলোতে কোনো মতভেদ নেই। সবাই একমত, লুবাদ পরিমাণের কথা বলে।"
+          },
+          {
+            "en": "The later commentators add texture without changing the sense. Al-Qurtubi gives kathiran mujtami'an, much and gathered together. As-Sa'di gives much, some of it on top of some. Al-Baghawi gives much, some on some, from at-talbid. Every one of these pictures is a pile, not a stream: wealth imagined as a mass that can be pointed at and admired. That is the image the boaster chooses for himself, and it is the image the verses around him take apart.",
+            "bn": "পরের যুগের তাফসীরকারেরা অর্থ না বদলে ছবিটায় আরও রং দেন। কুরতুবী বলেন কাসীরান মুজতামিআন, প্রচুর এবং একত্রে জমানো। সা'দী বলেন, প্রচুর, এক অংশ আরেক অংশের উপরে। বাগাভী বলেন, প্রচুর, একটার উপর আরেকটা, আত-তালবীদ থেকে। প্রতিটি ছবিই স্তূপের, প্রবাহের নয়। সম্পদকে ভাবা হচ্ছে এমন এক পিণ্ড হিসেবে, যার দিকে আঙুল তুলে দেখানো যায়, তারিফ কুড়ানো যায়। বড়াইকারী নিজের জন্য এই ছবিটাই বেছে নেয়। আর আশপাশের আয়াতগুলো ঠিক এই ছবিটাই ভেঙে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lubad or Lubbad",
+          "bn": "লুবাদ, না লুব্বাদ"
+        },
+        "p": [
+          {
+            "en": "The word was recited in two ways. At-Tabari reports that the general body of the readers of the great cities recited lubadan, with the ba light, while Abu Ja'far recited lubbadan, with the ba doubled. At-Tabari then states his own choice: the correct reading is the light reading, because the authoritative consensus, ijma' al-hujja, stands behind it. That is his judgement, given as his and in a single sentence, and it is reported here as his.",
+            "bn": "শব্দটি দুইভাবে পড়া হয়েছে। তাবারী জানান, বড় বড় নগরের কারীদের অধিকাংশ পড়েছেন লুবাদান, বা হরফে তাশদীদ ছাড়া। আর আবু জা'ফর পড়েছেন লুব্বাদান, বা হরফে তাশদীদ দিয়ে। এরপর তাবারী নিজের পছন্দ জানান: সঠিক পাঠ তাশদীদ ছাড়া, কারণ নির্ভরযোগ্য ইজমা, ইজমাউল হুজ্জাহ, এর পক্ষে। এটি তাবারীর নিজের রায়। তিনি তা দিয়েছেন এক বাক্যে, আর এখানেও তা তাঁর রায় হিসেবেই উল্লেখ করা হলো।"
+          },
+          {
+            "en": "Al-Baghawi reports the same two readings and explains the grammar of each, without ranking them. Abu Ja'far's lubbad, he says, is the plural of labid, on the pattern of raki' and rukka'. The others read it light as the plural of lubdah, and it was also said to be a singular, like qutham and hutam. Plural or singular, light or doubled, the meaning the commentators give does not move: a great deal, heaped together. The difference is over the form of the word, not over what the man claimed.",
+            "bn": "বাগাভী একই দুই পাঠ উল্লেখ করেন এবং কোনোটাকে এগিয়ে না রেখে দুটোর ব্যাকরণ ব্যাখ্যা করেন। তাঁর মতে আবু জা'ফরের লুব্বাদ হলো লাবিদের বহুবচন, যেমন রাকি' থেকে রুক্কা'। অন্যরা তাশদীদ ছাড়া পড়েছেন লুবদার বহুবচন হিসেবে। আবার কারও মতে এটি একবচন, কুসাম ও হুতামের মতো। বহুবচন হোক বা একবচন, তাশদীদসহ হোক বা ছাড়া, তাফসীরকারদের দেওয়া অর্থ একই থাকে: অনেক, একত্রে স্তূপ করা। মতভেদ শব্দের গড়ন নিয়ে, লোকটির দাবি নিয়ে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Spending Called Ruin",
+          "bn": "খরচের নাম যখন ধ্বংস"
+        },
+        "p": [
+          {
+            "en": "Ahlaktu is literally I made it perish, from the same root as halak, ruin. The commentators gloss it plainly. Al-Qurtubi: ahlaktu means anfaqtu, I spent. Al-Baghawi: ya'ni anfaqtu, that is, I spent. Ibn Kathir has the son of Adam say anfaqtu, and al-Muyassar likewise gives anfaqtu. So the sense is settled: he is talking about spending. The question left over is why the verse reports his spending with a word whose first meaning is destruction.",
+            "bn": "আহলাকতু শব্দের আক্ষরিক অর্থ, আমি ধ্বংস করে দিয়েছি। ধ্বংস অর্থের হালাক শব্দটিও একই মূল থেকে। তাফসীরকারেরা অবশ্য সোজা অর্থই দেন। কুরতুবী বলেন, আহলাকতু মানে আনফাকতু, আমি খরচ করেছি। বাগাভীও বলেন, অর্থাৎ আমি খরচ করেছি। ইবন কাসীরের ভাষ্যে আদম সন্তান বলে আনফাকতু, আর মুয়াসসারও একই শব্দ দেয়। তাই অর্থ নিয়ে সংশয় নেই, লোকটি খরচের কথাই বলছে। প্রশ্ন থাকে একটাই: তার খরচের কথা আয়াত কেন এমন শব্দে বলল, যার প্রথম অর্থ ধ্বংস?"
+          },
+          {
+            "en": "As-Sa'di answers that question. Allah, he says, called spending on desires and on sins an ihlak, a destroying, because the spender gets no benefit from what he spent. Nothing comes back to him from it except regret, loss, weariness and want. It is not like whoever spends seeking Allah's pleasure in the way of good, for that person has traded with Allah and gained many times over what he spent. On this reading the word carries a verdict inside the boast.",
+            "bn": "সা'দী এ প্রশ্নের জবাব দেন। তিনি বলেন, প্রবৃত্তির চাহিদা আর গুনাহের পেছনে খরচকে আল্লাহ ইহলাক, অর্থাৎ ধ্বংস নাম দিয়েছেন। কারণ খরচকারী যা খরচ করল তা থেকে কোনো উপকার পায় না। আফসোস, ক্ষতি, ক্লান্তি আর অভাব ছাড়া কিছুই তার কাছে ফিরে আসে না। আল্লাহর সন্তুষ্টির জন্য কল্যাণের পথে যে খরচ করে, তার ব্যাপার আলাদা। সে আল্লাহর সঙ্গে ব্যবসা করেছে, আর খরচের বহু গুণ লাভ করেছে। এই পাঠে বড়াইয়ের শব্দটার ভেতরেই রায় লুকিয়ে আছে।"
+          },
+          {
+            "en": "Read this way, the man's sentence turns against him as he speaks it. He means to say how much he gave out; the verb he is given says how much he lost. As-Sa'di's contrast is not between spending and hoarding but between two destinations for the same money, one that consumes it and one that multiplies it. This verse names only the first. The surah names the second a few verses later, when it describes the steep pass as freeing a neck and feeding on a day of hunger (90:13 and 90:14).",
+            "bn": "এভাবে পড়লে লোকটির কথাই উল্টো তার বিপক্ষে দাঁড়ায়। সে বোঝাতে চায় কত কিছু সে বিলিয়েছে, অথচ তার মুখে বসানো ক্রিয়াটি বলে, কত কিছু সে হারিয়েছে। সা'দীর তুলনা খরচ আর জমিয়ে রাখার মধ্যে নয়। তুলনা একই টাকার দুই গন্তব্যের মধ্যে: একটি তাকে গিলে খায়, অন্যটি তাকে বহু গুণ করে। এই আয়াত শুধু প্রথমটির কথা বলে। দ্বিতীয়টির নাম সূরাটি দেয় কয়েক আয়াত পরে, যখন দুর্গম গিরিপথের পরিচয় দেয় দাস মুক্ত করা আর ক্ষুধার দিনে খাবার দেওয়া বলে (৯০:১৩ ও ৯০:১৪)।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Spent Against the Messenger",
+          "bn": "রাসূলের বিরুদ্ধে ঢালা সম্পদ"
+        },
+        "p": [
+          {
+            "en": "Two commentators say what the money went on. At-Tabari: this strong, hardy man says, I destroyed much wealth in enmity to Muhammad ﷺ and spent it on that; and he is lying in what he says. Al-Baghawi likewise places the spending fi 'adawat Muhammad ﷺ, in enmity to Muhammad. At-Tabari's addition is pointed: the boast is not only vain but false. He does not specify which part was false, the sum or the spending itself, and nothing should be added to what he says.",
+            "bn": "টাকাগুলো কোন খাতে গিয়েছিল, দুজন তাফসীরকার তা বলেন। তাবারী বলেন, এই শক্তপোক্ত লোকটি বলে, মুহাম্মাদ ﷺ-এর সঙ্গে শত্রুতায় আমি অনেক সম্পদ ধ্বংস করেছি, সে পথে তা খরচ করেছি। আর এ কথায় সে মিথ্যাবাদী। বাগাভীও খরচটাকে রাখেন মুহাম্মাদ ﷺ-এর শত্রুতার খাতে। তাবারীর সংযোজনটা তীক্ষ্ণ: বড়াইটা শুধু অসার নয়, মিথ্যাও। কোন অংশটা মিথ্যা, টাকার অঙ্ক নাকি খরচের ঘটনাটাই, তিনি তা খুলে বলেননি। তাই তাঁর কথার সঙ্গে কিছু যোগ করা ঠিক হবে না।"
+          },
+          {
+            "en": "The reports naming the man, and the different names given for him, are set out under 90:4 and 90:8 and are not repeated here. What matters for this verse is the pairing the two commentators make: the spending was a campaign against the Messenger ﷺ, and the boast was its trophy. The verse describes what the text describes, a boasting enemy of the Prophet ﷺ, and licenses nothing against any living person or community. It is not a label to fix on anyone today.",
+            "bn": "লোকটি কে ছিল, তার নাম নিয়ে কোন কোন বর্ণনা আছে, সেসব ৯০:৪ ও ৯০:৮ আয়াতের আলোচনায় এসেছে, এখানে আর বলা হচ্ছে না। এই আয়াতের জন্য জরুরি হলো দুই তাফসীরকারের জুড়ে দেওয়া কথাটা: খরচ ছিল রাসূল ﷺ-এর বিরুদ্ধে এক অভিযান, আর বড়াই ছিল সেই অভিযানের ট্রফি। আয়াতটি শুধু সেটুকুই বর্ণনা করে, যা পাঠে আছে: নবী ﷺ-এর এক দাম্ভিক শত্রু। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো অনুমতি দেয় না। আজ কারও গায়ে সেঁটে দেওয়ার তকমাও এটি নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Any Son of Adam Speaking",
+          "bn": "যেকোনো আদম সন্তানের কথা"
+        },
+        "p": [
+          {
+            "en": "Not every commentator keeps the verse on one man. Ibn Kathir opens his gloss with yaqulu ibn Adam, the son of Adam says, and under the verse before he carries Qatadah: the son of Adam thinks he will not be asked about this wealth of his, how he earned it and how he spent it. Al-Hasan, in the same place, reads 90:5 as thinking no one is able to take his wealth. On this reading the man of the verse is a type, and the type is a common one.",
+            "bn": "সব তাফসীরকার আয়াতটিকে একজন মানুষের মধ্যে আটকে রাখেন না। ইবন কাসীর ব্যাখ্যা শুরু করেন ইয়াকূলু ইবনু আদম দিয়ে, অর্থাৎ আদম সন্তান বলে। আগের আয়াতের আলোচনায় তিনি কাতাদার কথা আনেন: আদম সন্তান মনে করে, তার এই সম্পদ নিয়ে তাকে জিজ্ঞেস করা হবে না, কীভাবে কামাল আর কোথায় খরচ করল। একই জায়গায় হাসান ৯০:৫ আয়াতের অর্থ করেন, সে মনে করে কেউ তার সম্পদ কেড়ে নিতে পারবে না। এই পাঠে আয়াতের লোকটি একটি ধরন, আর ধরনটা খুব চেনা।"
+          },
+          {
+            "en": "The verse after supplies the answer to the boast. Mujahid, in Ibn Kathir, reads 90:7 as: does he think that Allah, the Mighty and Majestic, does not see him? Ma'arif al-Qur'an, in its grouped note, says that he should realise his Creator watches every action of his. Al-Muyassar joins the two verses in one sentence: does he think Allah does not see him and will not call him to account for the small and the great? The heap he points to is the very thing that will be weighed.",
+            "bn": "বড়াইয়ের জবাব আসে পরের আয়াতে। ইবন কাসীরের উদ্ধৃতিতে মুজাহিদ ৯০:৭ আয়াতের অর্থ করেন: সে কি মনে করে মহাপরাক্রমশালী আল্লাহ তাকে দেখেন না? মাআরিফুল কুরআন কয়েক আয়াতের সম্মিলিত আলোচনায় বলে, তার বোঝা উচিত, তার স্রষ্টা তার প্রতিটি কাজ দেখছেন। মুয়াসসার দুই আয়াতকে একটি বাক্যে জুড়ে দেয়: সে কি ভাবে আল্লাহ তাকে দেখছেন না, ছোট-বড় কোনো কিছুর হিসাব নেবেন না? যে স্তূপের দিকে সে আঙুল তোলে, ওজন তো হবে ঠিক সেটারই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Is Truly Yours",
+          "bn": "সম্পদের কতটুকু আপনার"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries fetched attaches a hadith of the Prophet ﷺ to this verse. Two sound narrations speak to its theme in general, though no source fetched ties either to 90:6. The first is in Sahih Muslim (2958), from Mutarrif's father, heard as the Prophet ﷺ recited Alhakumu at-takathur: the son of Adam says my wealth, my wealth, yet all he truly has of it is what he ate and used up, wore and wore out, or gave in charity and sent ahead. It is quoted in full under 57:7.",
+            "bn": "যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস জুড়ে দেয়নি। আয়াতের বিষয়ের সঙ্গে সাধারণভাবে মেলে এমন দুটি সহীহ বর্ণনা আছে, তবে কোনো উৎসই সেগুলোকে ৯০:৬ আয়াতের সঙ্গে যুক্ত করেনি। প্রথমটি সহীহ মুসলিমে (২৯৫৮), মুতাররিফের পিতার বর্ণনা। নবী ﷺ তখন আলহাকুমুত তাকাসুর তিলাওয়াত করছিলেন। হাদীসের মর্ম এই: আদম সন্তান বলে আমার সম্পদ, আমার সম্পদ, অথচ তার আসল ভাগ শুধু যা সে খেয়ে শেষ করেছে, পরে পুরোনো করেছে, কিংবা সদকা করে আগে পাঠিয়েছে। পুরো হাদীসটি ৫৭:৭ আয়াতের আলোচনায় উদ্ধৃত আছে।"
+          },
+          {
+            "en": "The narration sorts wealth much as as-Sa'di's note does. What was eaten is used up and what was worn is worn out; only what was given in charity is described as sent forward. Muslim includes it in his Sahih and adds no separate grading of his own. Set beside the boast of 90:6, it changes the unit of measure. The man counts the heap that left his hand. The hadith counts only what arrives ahead of its owner.",
+            "bn": "সা'দীর আলোচনার মতো এই বর্ণনাও সম্পদকে ভাগ করে। যা খাওয়া হলো তা ফুরিয়ে গেল, যা পরা হলো তা পুরোনো হয়ে গেল। শুধু সদকার বেলায় বলা হলো, তা আগে পাঠানো হয়েছে। ইমাম মুসলিম হাদীসটি তাঁর সহীহ গ্রন্থে এনেছেন, আলাদা কোনো মান নির্ধারণ করেননি। ৯০:৬ আয়াতের বড়াইয়ের পাশে রাখলে মাপার এককটাই বদলে যায়। লোকটি গোনে হাত থেকে বেরিয়ে যাওয়া স্তূপ। হাদীস গোনে শুধু সেটুকু, যা মালিকের আগে গিয়ে পৌঁছায়।"
+          },
+          {
+            "en": "The second is in Jami' at-Tirmidhi (2417), from Abu Barzah al-Aslami, that the Messenger of Allah ﷺ said: \"The feet of a servant will not move on the Day of Resurrection until he is asked about his life, in what he used it up; about his knowledge, what he did with it; about his wealth, from where he earned it and on what he spent it; and about his body, in what he wore it out\" (our translation). At-Tirmidhi grades it hasan sahih. It is general, not about this verse, but it states outright the question Qatadah heard in 90:5.",
+            "bn": "দ্বিতীয়টি জামি' তিরমিযীতে (২৪১৭)। আবু বারযা আসলামী (রাঃ) বর্ণনা করেন, রাসূলুল্লাহ ﷺ বলেছেন: \"কিয়ামতের দিন বান্দার পা নড়বে না, যতক্ষণ না তাকে জিজ্ঞেস করা হবে: তার জীবন সম্পর্কে, কিসে তা শেষ করেছে; তার জ্ঞান সম্পর্কে, তা দিয়ে কী করেছে; তার সম্পদ সম্পর্কে, কোথা থেকে উপার্জন করেছে আর কোথায় খরচ করেছে; আর তার শরীর সম্পর্কে, কিসে তা জীর্ণ করেছে।\" (আমাদের অনুবাদ) ইমাম তিরমিযী একে হাসান সহীহ বলেছেন। হাদীসটি সাধারণ, এ আয়াত নিয়ে নয়। তবু ৯০:৫ আয়াতে কাতাদা যে প্রশ্ন শুনেছিলেন, এ হাদীস তা সরাসরি বলে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Measured by Where It Went",
+          "bn": "মাপ হবে গন্তব্য দিয়ে"
+        },
+        "p": [
+          {
+            "en": "The boast of 90:6 measures wealth by its bulk: lubad, heaped, gathered, piled one on another. Every commentator fetched keeps that picture, because it is the man's own picture. What the surrounding verses add is a different measure. One question asks whether anyone has power over him; the next asks whether anyone saw him. Set between them, the heap stops being a monument and becomes evidence. The more of it there was, the more there is to answer for.",
+            "bn": "৯০:৬ আয়াতের বড়াই সম্পদ মাপে তার আকার দিয়ে: লুবাদ, স্তূপ, জমানো, একটার উপর আরেকটা। যত তাফসীর দেখা হয়েছে, সবাই ছবিটা রেখে দেন, কারণ ছবিটা লোকটির নিজের আঁকা। আশপাশের আয়াতগুলো যোগ করে অন্য এক মাপকাঠি। এক প্রশ্ন জানতে চায়, তার উপর কারও ক্ষমতা আছে কি না। পরের প্রশ্ন জানতে চায়, কেউ তাকে দেখেছে কি না। এ দুইয়ের মাঝে পড়ে স্তূপটা আর স্মৃতিস্তম্ভ থাকে না, হয়ে যায় সাক্ষ্য। যত বেশি ছিল, জবাবও দিতে হবে তত বেশির।"
+          },
+          {
+            "en": "For a reader today, the verse is less about one enemy of the Prophet ﷺ than about a habit of speech. People still announce how much they spent on a wedding, a house or a cause, and say it to be admired. The verse does not forbid spending, and as-Sa'di is explicit that spending for Allah is a trade that profits many times over. It asks where the money went and whether the spender remembered who was watching. Those two questions decide whether a pile was destroyed or sent ahead.",
+            "bn": "আজকের পাঠকের কাছে আয়াতটি নবী ﷺ-এর একজন শত্রুর কাহিনির চেয়ে বেশি, কথা বলার এক অভ্যাসের ছবি। মানুষ এখনো ঘোষণা দিয়ে বলে, বিয়েতে, বাড়িতে বা কোনো উদ্যোগে কত টাকা ঢেলেছে, আর বলে তারিফ পাওয়ার আশায়। আয়াত খরচ করতে নিষেধ করে না। সা'দী তো স্পষ্ট বলেছেন, আল্লাহর জন্য খরচ বহু গুণ লাভের ব্যবসা। আয়াত জানতে চায়, টাকা কোথায় গেল, আর খরচের সময় খরচকারীর মনে ছিল কি না কে দেখছেন। এ দুই প্রশ্নের জবাবেই ঠিক হয়, স্তূপটা ধ্বংস হলো, নাকি আগে পাঠানো হলো।"
+          }
+        ]
+      }
+    ]
+  },
   "90:8": {
     "sections": [
       {
