@@ -54189,6 +54189,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The Lord who owns the heavens and the earth is the One who sent the Qur'an, so let your certainty about His creation carry over into trust in His word.",
     "lessonBn": "যে রব আকাশমণ্ডলী ও পৃথিবীর মালিক, কুরআন তিনিই পাঠিয়েছেন। তাই তাঁর সৃষ্টি নিয়ে আপনার যে নিশ্চয়তা, তা তাঁর বাণীর উপর ভরসা পর্যন্ত পৌঁছে দিন।"
+  },
+  "44:35-36": {
+    "reflectionEn": "They point to the graves. Fathers and grandfathers went into the ground and not one has walked back, so they conclude there is only the first death and no raising after it. Then they turn it into a dare: bring our forefathers back, if you are truthful. The argument feels strong because the silence of the dead is real; most of us have stood at a grave that gave no answer. But a return on our schedule was never what was promised. The verses that follow name a Day already set for all of them. Am I living as though that silence were the last word? And what would change if I took the promised Day as seriously as I take the grave?",
+    "reflectionBn": "তারা কবরের দিকে আঙুল তোলে। বাপ-দাদারা মাটির নিচে গেছে, একজনও হেঁটে ফিরে আসেনি। তাই তাদের সিদ্ধান্ত: প্রথম মৃত্যুটাই সব, এরপর আর ওঠানো নেই। তারপর এ কথাকেই তারা চ্যালেঞ্জ বানায়: সত্যবাদী হলে আমাদের বাপ-দাদাদের ফিরিয়ে আনো। যুক্তিটা জোরালো মনে হয়, কারণ মৃতদের নীরবতা সত্যি। আমাদের অনেকেই এমন কবরের পাশে দাঁড়িয়েছি, যেখান থেকে কোনো জবাব আসেনি। কিন্তু আমাদের বেঁধে দেওয়া সময়ে ফিরে আসার কথা কখনো দেওয়া হয়নি। পরের আয়াতগুলো তাদের সবার জন্য আগে থেকে ঠিক করা এক দিনের কথা বলে। আমি কি এমনভাবে বাঁচছি, যেন ওই নীরবতাই শেষ কথা? কবরকে আমি যতটা গুরুত্ব দিই, প্রতিশ্রুত দিনটাকে ততটা দিলে আমার জীবনে কী বদলাত?",
+    "pointsEn": [
+      "Which loss of someone close has quietly convinced me that death ends the story, even though I would never say so aloud?",
+      "When I ask for proof of the unseen, am I asking in order to understand, or setting terms that Allah never agreed to?",
+      "If the people I have buried will stand again on a set Day, what do I owe them now in prayer and in how I speak of them?",
+      "What in my week would look different if I planned for being raised and questioned, and not only for growing old?",
+      "When someone dares me to prove my faith on the spot, do I answer with calm and with what Allah has said, or with heat?"
+    ],
+    "pointsBn": [
+      "কোন প্রিয়জনকে হারানোর পর ভেতরে ভেতরে আমি মেনে নিয়েছি যে মৃত্যুতেই সব শেষ, যদিও মুখে কখনো তা বলব না?",
+      "অদৃশ্যের প্রমাণ যখন চাই, তখন কি বোঝার জন্য চাই, নাকি এমন শর্ত জুড়ে দিই যা আল্লাহ কখনো মেনে নেননি?",
+      "যাদের আমি কবরে রেখে এসেছি, তারা যদি নির্ধারিত দিনে আবার দাঁড়ায়, তবে আজ দোয়ায় আর তাদের নিয়ে কথাবার্তায় তাদের প্রতি আমার কী দায়?",
+      "শুধু বুড়ো হওয়ার প্রস্তুতি নয়, আবার উঠে হিসাব দেওয়ার প্রস্তুতি নিলে আমার এই সপ্তাহটা কেমন অন্যরকম হতো?",
+      "কেউ যখন হাতেনাতে ঈমানের প্রমাণ দেখাতে চ্যালেঞ্জ করে, আমি কি শান্ত থেকে আল্লাহর কথা দিয়ে জবাব দিই, নাকি রেগে উঠি?"
+    ],
+    "lessonEn": "The dead not returning now proves nothing against the Day Allah has set; live today as one who will be raised and asked.",
+    "lessonBn": "মৃতরা এখন ফিরে আসছে না, এতে আল্লাহর ঠিক করা দিনের বিরুদ্ধে কিছুই প্রমাণ হয় না। আজ এমনভাবে বাঁচুন, যেন আপনাকে আবার ওঠানো হবে আর জিজ্ঞেস করা হবে।"
   }
 };
 

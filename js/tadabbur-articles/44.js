@@ -2203,6 +2203,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "44:35-36": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Speakers Behind Ha'ula'i",
+          "bn": "হা-উলা-ই কারা"
+        },
+        "p": [
+          {
+            "en": "The surah has just told of Musa (AS), Pharaoh and the Children of Israel: a people drowned, another saved, chosen and then tested by signs. Then 44:34 turns back to the present in three words, inna ha'ula'i la-yaquluna, indeed these people are saying. The two verses studied here are what they say. Al-Muyassar names the speakers directly as the idolaters of your own people, O Messenger, so the story of Egypt closes and the Prophet's ﷺ own hearers in Makkah step into view.",
+            "bn": "সূরাটি এইমাত্র মূসা (আঃ), ফেরাউন আর বানী ইসরাঈলের কথা শেষ করেছে। এক জাতি ডুবেছে, আরেক জাতি রক্ষা পেয়েছে, বাছাই হয়েছে, তারপর নিদর্শন দিয়ে পরীক্ষার মুখে পড়েছে। এরপর ৪৪:৩৪ তিনটি শব্দে বর্তমানে ফিরে আসে: ইন্না হা-উলা-ই লাইয়াকূলূন, এরা তো বলেই চলেছে। এখানে আলোচিত দুই আয়াত তাদের সেই কথা। মুয়াসসার বক্তাদের সরাসরি চিনিয়ে দেয়: হে রাসূল, আপনার নিজের কওমের মুশরিকরা। মিসরের কাহিনি এখানে থামে, আর সামনে এসে দাঁড়ায় মক্কায় নবী ﷺ-এর নিজের শ্রোতারা।"
+          },
+          {
+            "en": "At-Tabari brings Qatada's comment through his chain: the Arab idolaters said it. Ibn Kathir opens by saying that Allah is censuring the idolaters for denying the raising and the return, and for holding that there is nothing but this worldly life, no life after death and no resurrection. As-Sa'di catches their tone in one word, mustab'idin: they spoke as people who found the raising far-fetched, beyond belief. The verses report an argument made in that dismissive voice, and its two halves come next.",
+            "bn": "তাবারী নিজের সনদে কাতাদার মন্তব্য আনেন: আরবের মুশরিকরা এ কথা বলেছিল। ইবন কাসীর শুরুতেই বলেন, আল্লাহ এখানে মুশরিকদের তিরস্কার করছেন। তারা পুনরুত্থান আর প্রত্যাবর্তন অস্বীকার করত। তাদের ধারণা ছিল, দুনিয়ার এই জীবনটুকুই সব, মৃত্যুর পর আর জীবন নেই, ওঠানোও নেই। সা'দী তাদের সুরটা ধরেন একটা শব্দে, মুসতাবইদীন: পুনরুত্থানকে তারা অসম্ভব, অবিশ্বাস্য মনে করে কথাটা বলেছিল। আয়াত দুটি সেই তাচ্ছিল্যের সুরে বলা এক যুক্তি তুলে ধরে, আর যুক্তিটার দুই অংশ সামনে আসছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Death Called the First",
+          "bn": "যে মৃত্যুকে প্রথম বলা হলো"
+        },
+        "p": [
+          {
+            "en": "In hiya illa mawtatuna al-ula: there is nothing but our first death. The sentence is built as a negation followed by illa, a frame that shuts out every other possibility. Al-Qurtubi's note on it is grammatical. He parses it as subject and predicate, and sets it beside two phrases with the same frame: in hiya illa fitnatuka in 7:155, and in hiya illa hayatuna al-dunya, words found in 6:29 and 23:37. Those last two places also report people who denied that anyone would be raised.",
+            "bn": "ইন হিয়া ইল্লা মাওতাতুনাল উলা: আমাদের প্রথম মৃত্যু ছাড়া আর কিছুই নেই। বাক্যটি গড়া হয়েছে না-বোধক কথার পর ইল্লা দিয়ে। এই গড়নে বাকি সব সম্ভাবনার দরজা বন্ধ হয়ে যায়। কুরতুবীর মন্তব্য এখানে ব্যাকরণের। তিনি একে উদ্দেশ্য ও বিধেয় হিসেবে বিশ্লেষণ করেন, আর একই গড়নের দুটি বাক্যের পাশে রাখেন: ৭:১৫৫ আয়াতের ইন হিয়া ইল্লা ফিতনাতুক, আর ইন হিয়া ইল্লা হায়াতুনাদ দুনইয়া, যে কথাটি আছে ৬:২৯ ও ২৩:৩৭ আয়াতে। শেষের এই দুই জায়গাতেও এমন লোকদের কথা আছে, যারা মানত না যে কাউকে আবার ওঠানো হবে।"
+          },
+          {
+            "en": "Why call it the first death if there is to be no second? Al-Baghawi reads the phrase as the only death there is: no death but this one that we die in the world, and no raising after it. Al-Muyassar puts it as the death we die, the first and the last. As-Sa'di spells out everything the sentence denies: there is only the life of this world, so no raising, no being brought forth, no Garden and no Fire. In their mouths, the word first carries the meaning of only.",
+            "bn": "দ্বিতীয় মৃত্যুই যদি না থাকে, তবে একে প্রথম বলা কেন? বাগাভী অংশটা পড়েন একমাত্র মৃত্যু হিসেবে: দুনিয়ায় আমরা যে মৃত্যু মরি, সেটা ছাড়া আর কোনো মৃত্যু নেই, তারপর কোনো ওঠানোও নেই। মুয়াসসার বলে, এ সেই মৃত্যু যা আমরা মরি, এটাই প্রথম, এটাই শেষ। সা'দী খুলে দেখান বাক্যটা কী কী অস্বীকার করছে। শুধু দুনিয়ার জীবনই আছে, তাই না আছে পুনরুত্থান, না আছে কবর থেকে বের হওয়া, না জান্নাত, না জাহান্নাম। তাদের মুখে প্রথম শব্দটার মানে আসলে একমাত্র।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Word for Being Raised",
+          "bn": "ওঠানোর শব্দটি"
+        },
+        "p": [
+          {
+            "en": "Wa ma nahnu bi-munsharin: and we are not going to be raised. Every commentary fetched for the verse glosses munsharin the same way, as mab'uthin, people who are raised. Qatada says so in at-Tabari's report, al-Qurtubi and al-Baghawi say so, and al-Baghawi adds the time: raised after this death of ours. On the next verse al-Qurtubi gives the verb behind the noun, anshara Allahu al-mawta fa-nasharu, Allah raised the dead and they rose, and repeats that al-manshurun are al-mab'uthun.",
+            "bn": "ওয়া মা নাহনু বিমুনশারীন: আর আমাদের আবার ওঠানো হবে না। এ আয়াতের জন্য যত তাফসীর আনা হয়েছে, সবগুলোই মুনশারীন শব্দের মানে করে একভাবে: মাবঊসীন, যাদের পুনরুত্থিত করা হবে। তাবারীর বর্ণনায় কাতাদা এ কথাই বলেন। কুরতুবী আর বাগাভীও তাই বলেন, আর বাগাভী সময়টাও জুড়ে দেন: আমাদের এই মৃত্যুর পর ওঠানো। পরের আয়াতে কুরতুবী বিশেষ্যটির পেছনের ক্রিয়াটিও দেখান: আনশারাল্লাহুল মাওতা ফানাশারূ, আল্লাহ মৃতদের ওঠালেন আর তারা উঠে দাঁড়াল। তিনি আবারও বলেন, মানশূরূন মানে মাবঊসূন।"
+          },
+          {
+            "en": "Al-Muyassar adds what the raising is for. The deniers say they will not be raised after their death for the reckoning, the reward and the punishment. That is where the denial bites. Two other verses carry nearly the same sentence with mab'uthin in place of munsharin: wa ma nahnu bi-mab'uthin closes both 6:29 and 23:37. Across those places the claim stays the same, and al-Muyassar's gloss shows what hangs on it. To deny the raising is to deny that anyone will be asked about what they did.",
+            "bn": "ওঠানো কীসের জন্য, মুয়াসসার সেটাও যোগ করে। অস্বীকারকারীরা বলে, মৃত্যুর পর হিসাব, পুরস্কার আর শাস্তির জন্য তাদের ওঠানো হবে না। অস্বীকারের আসল ধার এখানেই। আরও দুটি আয়াতে প্রায় একই বাক্য আছে, শুধু মুনশারীনের জায়গায় মাবঊসীন: ওয়া মা নাহনু বিমাবঊসীন দিয়ে শেষ হয়েছে ৬:২৯ ও ২৩:৩৭ দুটোই। সব জায়গায় দাবিটা এক, আর মুয়াসসারের ব্যাখ্যা দেখায় এর সঙ্গে কী জড়িয়ে আছে। পুনরুত্থান অস্বীকার করা মানে এটা অস্বীকার করা যে কাউকে তার কাজের হিসাব দিতে হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Dare Built on Graves",
+          "bn": "কবর দেখিয়ে চ্যালেঞ্জ"
+        },
+        "p": [
+          {
+            "en": "Then comes the demand of 44:36, fa'tu bi-aba'ina in kuntum sadiqin: then bring our forefathers, if you are truthful. Ibn Kathir names what it rests on. They argued from their fathers who had gone before them, who went and did not come back; if the raising is true, they said, then bring our fathers. At-Tabari spells out what truthful refers to here: truthful that Allah will raise us after we have decayed in our graves, and give us life again after our death.",
+            "bn": "এরপর ৪৪:৩৬ আয়াতের দাবি: ফা'তূ বিআবা-ইনা ইন কুনতুম সাদিকীন, তোমরা সত্যবাদী হলে আমাদের বাপ-দাদাদের এনে দেখাও। দাবিটা কীসের উপর দাঁড়িয়ে, ইবন কাসীর তা বলে দেন। তাদের যুক্তি ছিল আগে চলে যাওয়া বাপ-দাদারা, যারা গেছে কিন্তু আর ফেরেনি। তারা বলত, পুনরুত্থান সত্যি হলে আমাদের বাপ-দাদাদের এনে দেখাও। সত্যবাদী বলতে এখানে কী বোঝানো হচ্ছে, তাবারী তা খুলে বলেন: এই কথায় সত্যবাদী যে কবরে আমরা পচে-গলে যাওয়ার পর আল্লাহ আমাদের ওঠাবেন, মৃত্যুর পর আবার জীবন দেবেন।"
+          },
+          {
+            "en": "Al-Baghawi and al-Muyassar read the condition the same way: truthful in saying that the dead will be raised alive from the graves. As-Sa'di hears a harder edge. They said it, he writes, mutajarri'ina 'ala rabbihim mu'jizina lahu, emboldened against their Lord and treating Him as unable. The Qur'an records the same dare in almost the same words at 45:25, and there it adds a comment: when Our clear verses are recited to them, their only argument is to say, bring our fathers, if you are truthful.",
+            "bn": "বাগাভী আর মুয়াসসার শর্তটা একইভাবে পড়েন: এই কথায় সত্যবাদী যে মৃতদের কবর থেকে জীবিত করে ওঠানো হবে। সা'দী এতে আরও কড়া সুর শোনেন। তাঁর ভাষায় তারা কথাটা বলেছিল মুতাজার্রিঈনা আলা রাব্বিহিম মুজিযীনা লাহূ, রবের বিরুদ্ধে দুঃসাহস দেখিয়ে আর তাঁকে অক্ষম ঠাউরে। কুরআন প্রায় হুবহু একই চ্যালেঞ্জ ৪৫:২৫ আয়াতেও উদ্ধৃত করেছে, আর সেখানে একটা মন্তব্যও জুড়েছে: আমার সুস্পষ্ট আয়াত যখন তাদের পড়ে শোনানো হয়, তখন তাদের একমাত্র যুক্তি এই যে, সত্যবাদী হলে আমাদের বাপ-দাদাদের এনে দেখাও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Man, a Plural Verb",
+          "bn": "একজনের প্রতি বহুবচন"
+        },
+        "p": [
+          {
+            "en": "Fa'tu is a plural command, yet the demand was put to the Prophet ﷺ. Who, then, is being addressed? At-Tabari says they spoke to Muhammad ﷺ, and that he alone was addressed in the form used for a whole group. He points to two parallels: ya ayyuha al-nabiyyu idha tallaqtumu al-nisa', O Prophet, when you divorce women, in 65:1, and rabbi irji'un, my Lord, send me back, in 23:99. In both, the plural form is used where one is addressed.",
+            "bn": "ফা'তূ বহুবচনের আদেশ, অথচ দাবিটা তোলা হয়েছিল নবী ﷺ-এর সামনে। তাহলে সম্বোধন কাকে? তাবারী বলেন, তারা কথা বলছিল মুহাম্মাদ ﷺ-এর সঙ্গে, আর একা তাঁকেই ডাকা হয়েছে দলের জন্য ব্যবহৃত রূপে। তিনি দুটি নজির দেখান। ৬৫:১ আয়াতে ইয়া আইয়ুহান নাবিয়্যু ইযা তাল্লাকতুমুন নিসা, হে নবী, যখন তোমরা স্ত্রীদের তালাক দাও। আর ২৩:৯৯ আয়াতে রাব্বির জিঊন, হে আমার রব, আমাকে ফেরত পাঠান। দুই জায়গাতেই সম্বোধিত একজন, কিন্তু রূপটা বহুবচনের।"
+          },
+          {
+            "en": "Al-Qurtubi keeps two views. The first is al-Farra's: the command is addressed to the Prophet ﷺ alone, like rabbi irji'un. The second he introduces with qila, it was said: it is addressed to him and to his followers. Al-Muyassar's gloss takes the second line without arguing for it: bring, O Muhammad, you and those with you. The commentaries leave both readings standing, and so does this page. On either reading, the dare falls on those who carried the message of the raising.",
+            "bn": "কুরতুবী দুটি মতই রাখেন। প্রথমটি ফাররার: আদেশটা শুধু নবী ﷺ-কে, যেমন রাব্বির জিঊন। দ্বিতীয়টি তিনি আনেন কীলা, অর্থাৎ বলা হয়েছে, দিয়ে: সম্বোধন তাঁকে আর তাঁর অনুসারীদের। মুয়াসসারের ব্যাখ্যা কোনো তর্কে না গিয়ে দ্বিতীয় পথটাই নেয়: হে মুহাম্মাদ, আপনি আর আপনার সঙ্গীরা এনে দেখান। তাফসীরগুলো দুটি মতই খোলা রেখেছে, এ লেখাও তাই রাখছে। যেভাবেই পড়া হোক, চ্যালেঞ্জটা গিয়ে পড়ে তাঁদের উপর, যাঁরা পুনরুত্থানের বার্তা বয়ে এনেছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Raised Once the World Ends",
+          "bn": "দুনিয়া ফুরোলে তবে ফেরা"
+        },
+        "p": [
+          {
+            "en": "The verses quote the demand and do not stop to answer it. Ibn Kathir does. He calls it hujja batila wa shubha fasida, a false argument and a corrupt doubt, because the return happens on the Day of Resurrection, not in this world. It comes after the world has run out, gone and emptied, when Allah brings all creation back as a new creation and makes the wrongdoers fuel for the Fire. On that day, in words that echo 2:143, you will be witnesses over people and the Messenger a witness over you.",
+            "bn": "আয়াত দুটি দাবিটা উদ্ধৃত করে, থেমে জবাব দেয় না। ইবন কাসীর জবাব দেন। তিনি একে বলেন হুজ্জাতুন বাতিলা ওয়া শুবহাতুন ফাসিদা, বাতিল যুক্তি আর পচা সংশয়। কারণ ফিরে আসা ঘটবে কিয়ামতের দিন, এই দুনিয়ায় নয়। দুনিয়া ফুরিয়ে যাবে, বিদায় নেবে, খালি হয়ে যাবে, তারপর আল্লাহ সব সৃষ্টিকে নতুন করে ফিরিয়ে আনবেন আর জালিমদের বানাবেন জাহান্নামের ইন্ধন। সেদিন, ২:১৪৩ আয়াতের কথার প্রতিধ্বনিতে, তোমরা মানুষের উপর সাক্ষী হবে আর রাসূল হবেন তোমাদের উপর সাক্ষী।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, drawing on Bayan al-Qur'an, explains the silence. Allah gave no answer here, it says, because the answer was too obvious to need stating: the resurrection will happen on the Day of Judgement, not in this world. Life and death here run by set natural laws and wisdom. That Allah is not bringing back now those who died long ago does not show that He cannot give life after death in the Hereafter. In its own logical terms, denying a particular does not deny the general.",
+            "bn": "মাআরিফুল কুরআন বয়ানুল কুরআনের সূত্রে এই নীরবতার ব্যাখ্যা দেয়। সেখানে বলা হয়, আল্লাহ এখানে জবাব দেননি, কারণ জবাবটা এত স্পষ্ট যে বলার দরকার পড়ে না। পুনরুত্থান হবে বিচারের দিন, এই দুনিয়ায় নয়। এখানকার জীবন-মৃত্যু চলে নির্দিষ্ট প্রাকৃতিক নিয়ম আর হিকমত মেনে। বহু আগে মারা যাওয়া মানুষদের আল্লাহ এখন ফিরিয়ে আনছেন না। এতে প্রমাণ হয় না যে আখিরাতে মৃত্যুর পর তিনি জীবন দিতে পারবেন না। মাআরিফের নিজের যুক্তির ভাষায়, বিশেষ কিছুর না-থাকা দিয়ে সাধারণ সত্যের না-থাকা প্রমাণ হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Recompense, Not a Second Trial",
+          "bn": "প্রতিদানের জন্য, পরীক্ষার জন্য নয়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi presses on a different weakness, in a passage he credits to al-Mawardi. He counts the demand among adh'af al-shubuhat, the weakest of doubts, because the return is for recompense, li-l-jaza', and not for a fresh burden of duty, li-l-taklif. The demand, on his reading, comes to this: if you are truthful that they will be brought back to be repaid, bring them back now to be tested again. It asks for something the promise never contained, and then treats its absence as a refutation.",
+            "bn": "কুরতুবী আরেক দুর্বলতায় চাপ দেন, আর এ অংশের কৃতিত্ব দেন মাওয়ারদীকে। তিনি দাবিটাকে গোনেন আদআফুশ শুবুহাত, অর্থাৎ সবচেয়ে দুর্বল সংশয়ের মধ্যে। কারণ ফিরিয়ে আনা হবে প্রতিদানের জন্য, লিলজাযা, নতুন করে দায়িত্ব চাপানোর জন্য নয়, লিততাকলীফ নয়। তাঁর পড়ায় দাবিটা দাঁড়ায় এমন: তারা প্রতিফল পেতে ফিরবে, এ কথায় তুমি সত্যবাদী হলে এখনই তাদের ফিরিয়ে আনো, যাতে আবার পরীক্ষা দেয়। প্রতিশ্রুতিতে যা কখনো ছিল না, দাবিটা সেটাই চায়। তারপর সেটা না পেয়ে একে খণ্ডন বলে চালায়।"
+          },
+          {
+            "en": "As-Sa'di answers from another side. He calls the demand the proposal of ignorant, stubborn people, far wide of the mark, and asks what necessary link there is between the truth of the Messenger ﷺ and his bringing their fathers back. The signs of the truth of what he brought them, as-Sa'di writes, had already been established, and had come in a vast, unbroken stream from every direction. For as-Sa'di, the Messenger's truthfulness was never staked on producing whatever wonder his hearers chose to name.",
+            "bn": "সা'দী জবাব দেন আরেক দিক থেকে। তিনি দাবিটাকে বলেন অজ্ঞ, একগুঁয়ে লোকদের আবদার, লক্ষ্য থেকে বহু দূরে। তারপর প্রশ্ন তোলেন: রাসূল ﷺ-এর সত্যতা আর তাদের বাপ-দাদাদের ফিরিয়ে আনার মধ্যে অনিবার্য সম্পর্কটা কোথায়? সা'দী লেখেন, তিনি যা নিয়ে এসেছিলেন, তার সত্যতার নিদর্শন আগেই প্রতিষ্ঠিত হয়ে গিয়েছিল। চারদিক থেকে বিপুল ধারায়, বিরতিহীনভাবে সেগুলো এসেছিল। সা'দীর দৃষ্টিতে রাসূলের সত্যবাদিতা কখনো এ শর্তে বাঁধা ছিল না যে শ্রোতারা যে অলৌকিক কাণ্ডের নাম নেবে, তিনি সেটাই ঘটিয়ে দেখাবেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Name Without a Chain",
+          "bn": "সনদহীন এক নাম"
+        },
+        "p": [
+          {
+            "en": "Was one particular man behind the demand? Al-Qurtubi relays, under qila and with no chain, that the speaker among the unbelievers of Quraysh was Abu Jahl, asking for two of their forefathers to be raised, Qusayy ibn Kilab among them. He gives no source for it, and no other commentary fetched for these verses repeats it. It is noted here as a report he relays, not as an established occasion of revelation, and nothing on this page rests on it.",
+            "bn": "দাবির পেছনে কি নির্দিষ্ট কোনো লোক ছিল? কুরতুবী কীলা বলে, কোনো সনদ ছাড়া, এক বর্ণনা আনেন: কুরাইশের কাফিরদের মধ্যে বক্তা ছিল আবু জাহল, যে তাদের দুজন পূর্বপুরুষকে ওঠানোর দাবি করেছিল, যাদের একজন কুসাই ইবন কিলাব। কুরতুবী এর কোনো উৎস দেন না, আর এ আয়াতগুলোর জন্য আনা অন্য কোনো তাফসীরও কথাটা বলে না। তাই এটা এখানে শুধু তাঁর আনা একটা বর্ণনা হিসেবে উল্লেখ হলো, প্রতিষ্ঠিত শানে নুযূল হিসেবে নয়। এ লেখার কোনো কথা এর উপর দাঁড়িয়ে নেই।"
+          },
+          {
+            "en": "None of the commentaries fetched for 44:35 and 44:36 attaches a hadith to either verse, so none is quoted. These verses describe what the text describes: the Makkan idolaters who denied the raising and dared the Prophet ﷺ to produce their dead. They license nothing against any living person or community, and give no warrant for labelling a neighbour as one of them. Someone wrestling with doubt about the Hereafter is still asking, and the reply that follows these verses names a Day.",
+            "bn": "৪৪:৩৫ ও ৪৪:৩৬ আয়াতের জন্য আনা কোনো তাফসীর এ দুই আয়াতের কোনোটির সঙ্গে কোনো হাদীস জোড়েনি, তাই এখানে কোনো হাদীস উদ্ধৃত হয়নি। আয়াত দুটি শুধু তা-ই বর্ণনা করে, যা পাঠে আছে: মক্কার সেই মুশরিকরা, যারা পুনরুত্থান অস্বীকার করেছিল আর নবী ﷺ-কে তাদের মৃতদের হাজির করার চ্যালেঞ্জ দিয়েছিল। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো অনুমতি দেয় না। প্রতিবেশীকে এদের একজন বলে দাগিয়ে দেওয়ারও কোনো ছাড়পত্র দেয় না। আখিরাত নিয়ে যে সংশয়ে ভুগছে, সে এখনো প্রশ্ন করছে। আর এ আয়াতগুলোর পরে যে জবাব আসে, তা একটা দিনের নাম বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Grave Stays Silent",
+          "bn": "কবর যখন চুপ থাকে"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi notes what comes next: after their demand, Allah put them in fear of the like of the punishment that fell on the nations before them. That is 44:37 and its question about the people of Tubba'. Then 44:38 and 44:39 speak of a creation made with purpose, and 44:40 gives the time the deniers were asking about, a Day of Decision appointed for them all. The forefathers they demanded will stand again, but at a time Allah has set, not in answer to a dare.",
+            "bn": "এরপর কী আসছে, বাগাভী তা জানিয়ে দেন: তাদের দাবির পর আল্লাহ তাদের ভয় দেখালেন আগের জাতিগুলোর উপর নেমে আসা শাস্তির মতো শাস্তির। সেটাই ৪৪:৩৭, যেখানে তুব্বা সম্প্রদায়ের কথা প্রশ্ন আকারে এসেছে। তারপর ৪৪:৩৮ ও ৪৪:৩৯ বলে উদ্দেশ্য নিয়ে গড়া এক সৃষ্টির কথা। আর ৪৪:৪০ সেই সময়টা জানিয়ে দেয়, যার কথা অস্বীকারকারীরা তুলছিল: ফয়সালার দিন, তাদের সবার জন্য নির্ধারিত। যে বাপ-দাদাদের তারা দাবি করেছিল, তারা আবার দাঁড়াবে। তবে আল্লাহর ঠিক করা সময়ে, কারও চ্যালেঞ্জের জবাবে নয়।"
+          },
+          {
+            "en": "The argument in these verses is not strange to anyone who has buried a parent. The grave gives no answer, and the people we lost have not come back to tell us anything. The reply does not deny that silence; it moves the question from now to then. The honest test for a reader is whether the silence of the dead decides how we live, or the word of Him who promised to raise them. The first death is real. The verses deny only that it is the last word.",
+            "bn": "যে কখনো মা-বাবাকে কবরে রেখে এসেছে, এ আয়াতের যুক্তি তার অচেনা নয়। কবর কোনো জবাব দেয় না। যাদের হারিয়েছি, তারা ফিরে এসে কিছু বলে যায়নি। আল্লাহর জবাব এই নীরবতাকে অস্বীকার করে না, প্রশ্নটাকে এখন থেকে সরিয়ে নিয়ে যায় সেই দিনে। পাঠকের জন্য সৎ পরীক্ষাটা এই: আমাদের জীবন কে চালাবে, মৃতদের নীরবতা, নাকি যিনি তাদের ওঠানোর কথা দিয়েছেন তাঁর বাণী? প্রথম মৃত্যু সত্য। আয়াতগুলো শুধু এটুকু মানে না যে সেটাই শেষ কথা।"
+          }
+        ]
+      }
+    ]
+  },
   "44:38": {
     "sections": [
       {
