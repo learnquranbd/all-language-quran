@@ -11,6 +11,150 @@
 var TADABBUR_ARTICLES = window.TADABBUR_ARTICLES = (window.TADABBUR_ARTICLES || {});
 
 Object.assign(TADABBUR_ARTICLES, {
+  "49:2": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Second Courtesy",
+          "bn": "আদবের দ্বিতীয় পাঠ"
+        },
+        "p": [
+          {
+            "en": "The surah opens with two commands about how believers stand before the Messenger ﷺ. 49:1 forbids putting oneself forward before Allah and His Messenger; 49:2 moves from deciding to speaking. Ibn Kathir calls it adab thanin, a second courtesy by which Allah trained the believers. It holds two prohibitions. La tarfa'u aswatakum fawqa sawti n-nabiyy: do not raise your voices above the voice of the Prophet. Wa la tajharu lahu bi-l-qawli ka-jahri ba'dikum li-ba'd: and do not be loud to him in speech as you are loud to one another.",
+            "bn": "রসূল ﷺ-এর সামনে মু'মিনরা কীভাবে দাঁড়াবে, সূরাটি শুরু হয় সে বিষয়ে দুটি আদেশ দিয়ে। ৪৯:১ নিষেধ করে আল্লাহ ও তাঁর রসূলের আগে বেড়ে যেতে। ৪৯:২ সিদ্ধান্তের প্রসঙ্গ ছেড়ে আসে কথা বলার প্রসঙ্গে। ইবন কাসীর একে বলেন আদাবুন সানিন, দ্বিতীয় এক আদব, যা দিয়ে আল্লাহ মু'মিনদের গড়ে তুলেছেন। এতে নিষেধ দুটি। লা তারফাউ আসওয়াতাকুম ফাওকা সাওতিন নাবিয়্যি: নবীর আওয়াজের উপর তোমাদের আওয়াজ উঁচু কোরো না। ওয়া লা তাজহারু লাহু বিল কাওলি কাজাহরি বা'দিকুম লিবা'দ: আর তোমরা একজন আরেকজনের সঙ্গে যেমন জোরে কথা বলো, তাঁর সঙ্গে তেমন জোরে কথা বোলো না।"
+          },
+          {
+            "en": "The two are not the same. The first concerns a voice set over his while he speaks; the second concerns the manner of addressing him at all. As-Sa'di reads both as courtesy in speech: the speaker lowers his voice and addresses him with gentleness, honour and reverence. The Muyassar gives the reason: set him apart in how you address him, as he was set apart from others in being chosen to carry his Lord's message, and in the duty to believe in him, love him, obey him and follow him.",
+            "bn": "দুটি এক কথা নয়। প্রথমটি তাঁর কথা চলার সময় তাঁর আওয়াজ ছাপিয়ে ওঠা আওয়াজ নিয়ে। দ্বিতীয়টি তাঁকে সম্বোধন করার ধরন নিয়েই। সা'দী দুটিকেই কথাবার্তার আদব হিসেবে পড়েন: যে কথা বলবে, সে গলা নামিয়ে কোমলতা, সম্মান আর শ্রদ্ধা নিয়ে তাঁকে সম্বোধন করবে। মুয়াসসার কারণটাও বলে দেয়: সম্বোধনে তাঁকে আলাদা মর্যাদা দাও। কারণ রবের রিসালাত বহনের জন্য মনোনীত হয়ে তিনি অন্যদের থেকে আলাদা হয়েছেন, আর তাঁর প্রতি ঈমান, ভালোবাসা, আনুগত্য ও অনুসরণ আবশ্যক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Called Like Anyone Else",
+          "bn": "আর দশজনের মতো ডাক নয়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari paraphrases the first clause pointedly: do not raise your voices above his, tatajahhamunahu bi-l-kalam, meeting him with rough words and being harsh with him in address. The second clause he reads as a matter of calling: do not call him as you call one another, ya Muhammad. Mujahid, in his report, says: do not call out to him, but say gently, ya Rasula llah. Qatada says they used to be loud with him and raise their voices, so Allah admonished them and forbade it.",
+            "bn": "প্রথম অংশের ব্যাখ্যায় তাবারী বেশ স্পষ্ট: তাঁর আওয়াজের উপর আওয়াজ তুলো না, তাতাজাহ্হামূনাহু বিল কালাম, অর্থাৎ রূঢ় কথায় তাঁর মুখোমুখি হয়ো না, সম্বোধনে কঠোর হয়ো না। দ্বিতীয় অংশকে তিনি ডাকার প্রসঙ্গ হিসেবে পড়েন: তোমরা একজন আরেকজনকে যেভাবে 'ইয়া মুহাম্মাদ' বলে ডাকো, তাঁকে সেভাবে ডেকো না। তাঁর বর্ণনায় মুজাহিদ বলেন: তাঁকে হাঁক দিয়ে ডেকো না, বরং নরম সুরে বলো, ইয়া রাসূলাল্লাহ। কাতাদা বলেন, তারা তাঁর সঙ্গে জোরে কথা বলত, আওয়াজ উঁচু করত। তাই আল্লাহ তাদের উপদেশ দিলেন এবং তা থেকে নিষেধ করলেন।"
+          },
+          {
+            "en": "Ad-Dahhak, also in at-Tabari, joins the verse to 24:63, do not make the calling of the Messenger among you like your calling of one another: Allah forbade them to call him as they called each other, and told them to honour him and call him by the name of prophethood. Al-Qurtubi says the same: not ya Muhammad or ya Ahmad, but ya Nabiyya llah, ya Rasula llah, out of reverence. Ibn Kathir cites 24:63 as well and asks for sakina, waqar and ta'zim: calm, dignity and reverence. Al-Qurtubi also records, as 'it is said', that hypocrites raised their voices before him so that weaker Muslims would copy them.",
+            "bn": "তাবারীর বর্ণনাতেই দাহ্হাক এ আয়াতকে জুড়ে দেন ২৪:৬৩-এর সঙ্গে, যেখানে বলা হয়েছে, তোমরা রসূলের ডাককে নিজেদের পারস্পরিক ডাকের মতো গণ্য কোরো না। তাঁর ব্যাখ্যায়, পরস্পরকে যেভাবে ডাকে সেভাবে তাঁকে ডাকতে আল্লাহ নিষেধ করলেন, আর আদেশ দিলেন তাঁকে সম্মান করতে এবং নবুওয়তের নাম ধরে ডাকতে। কুরতুবীও একই কথা বলেন: ইয়া মুহাম্মাদ বা ইয়া আহমাদ নয়, বরং শ্রদ্ধাভরে ইয়া নাবিয়্যাল্লাহ, ইয়া রাসূলাল্লাহ। ইবন কাসীরও ২৪:৬৩ উদ্ধৃত করেন, আর চান প্রশান্তি, গাম্ভীর্য ও সম্মান। কুরতুবী 'বলা হয়' বলে একটি মতও আনেন: মুনাফিকরা তাঁর সামনে গলা চড়াত, যাতে দুর্বল মুসলমানরা তাদের দেখাদেখি তা-ই করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Loudness of One Kind",
+          "bn": "এক বিশেষ ধরনের উঁচু গলা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi draws a limit from one letter. The ka of ka-jahri, he says, is for comparison, and it shows they were not forbidden loudness outright, as if they might speak to him only in whispers. They were forbidden a particular loudness: the kind they were used to among themselves, which takes no account of the majesty of prophethood. Then he pictures the gathering: when he speaks and you speak, lower your voices so that his speech prevails over yours and his distinction stands out among you like the markings of a piebald horse.",
+            "bn": "একটি অক্ষর থেকে কুরতুবী একটি সীমা বের করেন। কাজাহরি শব্দের 'কা' তুলনার জন্য। এতে বোঝা যায়, সব রকম জোরে কথা বলাই তাদের জন্য নিষিদ্ধ হয়নি, যেন তাঁর সঙ্গে কেবল ফিসফিস করেই কথা বলা চলে। নিষিদ্ধ হয়েছে বিশেষ এক ধরনের উঁচু গলা: নিজেদের মধ্যে যে ঢঙে তারা অভ্যস্ত, যেখানে নবুওয়তের মহিমার কোনো খেয়াল থাকে না। তারপর তিনি মজলিসের ছবি আঁকেন। তিনি যখন কথা বলেন আর তোমরাও বলো, তখন গলা এতটা নামিয়ে রাখো যাতে তাঁর কথা তোমাদের কথার উপর প্রবল থাকে। তোমাদের মাঝে তাঁর বৈশিষ্ট্য যেন সাদা-কালো ছোপওয়ালা ঘোড়ার দাগের মতো আলাদা করে চোখে পড়ে।"
+          },
+          {
+            "en": "He adds two clarifications. The loudness meant is not loudness intended as contempt, for that would be kufr, and those addressed are believers; it is a voice that does not suit the awe in which the great are held. Nor does the prohibition reach loudness in war, in disputing an obstinate opponent or in frightening an enemy. He cites the day of Hunayn. Sahih Muslim (1775) has al-'Abbas (RA) recalling that the Prophet ﷺ told him to call out to the people of al-Samura, and that he, a man with a loud voice, called at the top of his voice.",
+            "bn": "তিনি আরও দুটি বিষয় পরিষ্কার করেন। এখানে তাচ্ছিল্যের উদ্দেশ্যে গলা চড়ানোর কথা বলা হচ্ছে না, কারণ তা কুফর, অথচ যাদের সম্বোধন করা হয়েছে তারা মু'মিন। উদ্দেশ্য এমন আওয়াজ, যা বড়দের প্রতি সমীহের সঙ্গে খাপ খায় না। আবার যুদ্ধে, একগুঁয়ে প্রতিপক্ষের সঙ্গে বিতর্কে বা শত্রুকে ভয় দেখাতে গলা চড়ানো এ নিষেধের আওতায় পড়ে না। তিনি হুনাইনের দিনের কথা আনেন। সহীহ মুসলিমে (১৭৭৫) আব্বাস (রাঃ) নিজে স্মরণ করেন, নবী ﷺ তাঁকে বলেছিলেন সামুরার লোকদের ডাক দিতে। আব্বাস ছিলেন উঁচু গলার মানুষ, তিনি গলার সর্বশক্তি দিয়ে ডাক দিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lest, or So That Not",
+          "bn": "যাতে না হয়, নাকি এই ভয়ে"
+        },
+        "p": [
+          {
+            "en": "An tahbata a'malukum: the grammar of the clause is disputed, and at-Tabari sets out the dispute. His own paraphrase is an la tahbata: so that your deeds do not come to nothing and go to waste, with no reward and no recompense for them, because you raised your voices over your Prophet's voice and spoke loudly to him as to one another. Some Kufan grammarians, he reports, read it as la tahbat, so that not, and point to the reading of 'Abdullah (Ibn Mas'ud), fa-tahbat a'malukum, as evidence.",
+            "bn": "আন তাহবাতা আ'মালুকুম: এ অংশের ব্যাকরণ নিয়ে মতভেদ আছে, তাবারী তা গুছিয়ে তুলে ধরেন। তাঁর নিজের ব্যাখ্যা 'আন লা তাহবাতা': যাতে তোমাদের আমল নিষ্ফল হয়ে বরবাদ না হয়, যার কোনো সওয়াব বা প্রতিদান তোমরা পাবে না। কারণ তোমরা নবীর আওয়াজের উপর আওয়াজ তুলেছ, একজন আরেকজনের সঙ্গে যেমন বলো, তাঁর সঙ্গে তেমন জোরে কথা বলেছ। তিনি জানান, কুফার কিছু ব্যাকরণবিদ এর অর্থ করেন 'লা তাহবাত', যাতে না হয়। প্রমাণ হিসেবে তাঁরা আবদুল্লাহ (ইবন মাসউদ, রাঃ)-এর কিরাআত 'ফাতাহবাত আ'মালুকুম' দেখান।"
+          },
+          {
+            "en": "Some Basran grammarians read it as makhafata an tahbata, for fear that your deeds come to nothing, as in the phrase: he propped up the wall lest it lean. Al-Qurtubi records both camps: min ajli an tahbata for the Basrans, li'alla tahbata for the Kufans. He adds az-Zajjaj, for whom the implied particle is a lam of outcome: and so your deeds come to nothing. Al-Baghawi gives li'alla first and the fear reading as 'it is said'. Wa antum la tash'urun, at-Tabari says, means: while you do not know and are not aware.",
+            "bn": "বসরার কিছু ব্যাকরণবিদ পড়েন 'মাখাফাতা আন তাহবাতা', তোমাদের আমল নিষ্ফল হয়ে যাওয়ার ভয়ে। যেমন বলা হয়, দেয়াল হেলে পড়ার ভয়ে সে ঠেস দিল। কুরতুবী দুই পক্ষকেই উল্লেখ করেন: বসরিদের মতে 'মিন আজলি আন তাহবাতা', কুফিদের মতে 'লিআল্লা তাহবাতা'। তিনি যাজ্জাজের মতও আনেন। তাঁর কাছে এখানে উহ্য আছে পরিণতি বোঝানোর লাম, অর্থাৎ ফলে তোমাদের আমল নিষ্ফল হয়ে যাবে। বাগাভী আগে 'লিআল্লা' বলেন, আর ভয়ের অর্থটি আনেন 'বলা হয়' দিয়ে। ওয়া আনতুম লা তাশউরূন, তাবারীর ভাষায়: অথচ তোমরা জানো না, টেরও পাও না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "His Displeasure, Then Allah's",
+          "bn": "তাঁর অসন্তোষ, তারপর আল্লাহর"
+        },
+        "p": [
+          {
+            "en": "How could raised voices empty a person's deeds? Ibn Kathir answers through the Prophet's ﷺ own feeling. Allah forbade raising the voice in his presence, he writes, for fear that he would be angered by it, that Allah would be angered at his anger, and would then void the deeds of whoever angered him while that person did not know. The chain runs from a careless voice to the Prophet's ﷺ displeasure and on to Allah's, and whoever began it may notice none of it.",
+            "bn": "উঁচু গলা কীভাবে মানুষের আমল খালি করে দিতে পারে? ইবন কাসীর উত্তর দেন নবী ﷺ-এর মনের দিক থেকে। তিনি লেখেন, আল্লাহ তাঁর সামনে গলা চড়াতে নিষেধ করেছেন এই ভয়ে যে এতে তিনি রাগ করবেন। তাঁর রাগে আল্লাহও রাগান্বিত হবেন। তখন যে তাঁকে রাগিয়েছে, আল্লাহ তার আমল নিষ্ফল করে দেবেন, অথচ সে কিছুই জানবে না। শিকলটা এভাবে চলে: অসতর্ক এক আওয়াজ, তা থেকে নবী ﷺ-এর অসন্তোষ, তা থেকে আল্লাহর অসন্তোষ। আর যে শুরু করেছিল, সে হয়তো এর কিছুই টের পায় না।"
+          },
+          {
+            "en": "Ibn Kathir supports this with a hadith he cites as being in the Sahih, about a word spoken without heed. Al-Bukhari's wording (6478), from Abu Hurayra (RA), from the Prophet ﷺ, is: \"A slave (of Allah) may utter a word which pleases Allah without giving it much importance, and because of that Allah will raise him to degrees (of reward): a slave (of Allah) may utter a word (carelessly) which displeases Allah without thinking of its gravity and because of that he will be thrown into the Hell-Fire.\" The narration is general and not attached to this verse, and Ibn Kathir's own quotation runs a little differently.",
+            "bn": "এর সমর্থনে ইবন কাসীর অবহেলায় বলা কথা নিয়ে একটি হাদীস আনেন, যা তিনি 'সহীহে আছে' বলে উল্লেখ করেন। বুখারীর (৬৪৭৮) শব্দে, আবু হুরায়রা (রাঃ) থেকে, নবী ﷺ বলেছেন: \"বান্দা কখনো আল্লাহর সন্তুষ্টির এমন কথা বলে, যার প্রতি সে তেমন খেয়ালই করে না, অথচ এর কারণে আল্লাহ তার মর্যাদা বহু ধাপ উঁচু করে দেন। আবার বান্দা কখনো আল্লাহর অসন্তুষ্টির এমন কথা বলে, যার প্রতি সে খেয়ালই করে না, অথচ এর কারণে সে জাহান্নামে তলিয়ে যায়।\" বর্ণনাটি সাধারণ, এই আয়াতের সঙ্গে যুক্ত নয়। ইবন কাসীর নিজে যে শব্দে উদ্ধৃত করেছেন, তা একটু ভিন্ন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Hard Question Faced",
+          "bn": "কঠিন প্রশ্নের মুখোমুখি"
+        },
+        "p": [
+          {
+            "en": "The clause raises a hard question, and two of the sources face it. Al-Qurtubi's last point opens with az-Zajjaj and then states that the verse does not entail that a person disbelieves without knowing it. As a disbeliever does not become a believer except by choosing faith over disbelief, so a believer does not become a disbeliever without intending disbelief and choosing it, and this, he says, is by consensus.",
+            "bn": "এ অংশ একটি কঠিন প্রশ্ন তোলে, আর দুটি উৎস সরাসরি তার মুখোমুখি হয়। কুরতুবীর শেষ আলোচনা শুরু হয় যাজ্জাজকে দিয়ে, তারপর বলা হয়: এ আয়াত থেকে এটা আবশ্যক হয় না যে মানুষ না জেনেই কাফির হয়ে যায়। কাফির যেমন কুফরের বদলে ঈমান বেছে না নিলে মু'মিন হয় না, তেমনি মু'মিনও কুফরের ইচ্ছা না করলে এবং তা বেছে না নিলে কাফির হয় না। তিনি বলেন, এ ব্যাপারে ইজমা আছে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an states the difficulty in full: on a principle it calls agreed, only disbelief destroys good deeds and no sin does, and disbelief, like faith, is chosen. It answers from Bayan al-Qur'an. Raising the voice over his amounts to discourtesy and so to vexing him, which the Companions would never intend; but some sins are such that whoever commits them loses the divine help to repent, sinks further, and is led at last to disbelief, which voids deeds. Never having meant the first hurt, he does not perceive the road he took. This article reports these answers and takes no side.",
+            "bn": "মাআরিফুল কুরআন সমস্যাটা পুরোপুরি তুলে ধরে। তার ভাষায় সর্বসম্মত এক মূলনীতি হলো, নেক আমল নষ্ট করে কেবল কুফর, কোনো গুনাহ নয়। আর ঈমানের মতো কুফরও মানুষ নিজে বেছে নেয়। জবাবটা সে আনে বয়ানুল কুরআন থেকে। তাঁর আওয়াজের উপর আওয়াজ তোলা বেয়াদবি, আর তা তাঁকে কষ্ট দেওয়ারই শামিল। সাহাবীরা ইচ্ছা করে তা কখনো করতেন না। তবে কিছু গুনাহের ধরন এমন যে, যে তা করে সে তওবার তাওফীক হারায়, আরও গভীরে ডুবে যায়, শেষে কুফরে গিয়ে পৌঁছায়, যা আমল নষ্ট করে। প্রথম কষ্টটা সে ইচ্ছা করে দেয়নি বলে কোন পথে এখানে এল, তা টেরও পায় না। এ লেখা কেবল এসব জবাব তুলে ধরে, কোনো পক্ষ নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Thabit Stays at Home",
+          "bn": "ঘরে বসে রইলেন সাবিত"
+        },
+        "p": [
+          {
+            "en": "One Companion heard the verse as if it named him. Al-Qurtubi identifies him as Thabit ibn Qays ibn Shammas al-Khazraji (RA), an eloquent orator known for it, called the khatib of the Messenger of Allah ﷺ as Hassan was called his poet. Al-Bukhari records what followed from Anas ibn Malik (RA); Ibn Kathir cites it, and al-Qurtubi gives it as in the two Sahihs, in al-Bukhari's wording.",
+            "bn": "একজন সাহাবী আয়াতটি শুনলেন যেন তাতে তাঁরই নাম লেখা। কুরতুবী তাঁর পরিচয় দেন: সাবিত ইবন কায়স ইবন শাম্মাস আল-খাযরাজী (রাঃ), সুবক্তা হিসেবে যাঁর খ্যাতি ছিল। হাসসানকে যেমন বলা হতো আল্লাহর রাসূল ﷺ-এর কবি, তাঁকে তেমনি বলা হতো তাঁর খতীব। এরপর কী ঘটল, বুখারী তা আনাস ইবন মালিক (রাঃ) থেকে লিপিবদ্ধ করেছেন। ইবন কাসীর তা উদ্ধৃত করেন, আর কুরতুবী একে দুই সহীহ গ্রন্থের বর্ণনা বলে বুখারীর শব্দে আনেন।"
+          },
+          {
+            "en": "In al-Bukhari (4846), Anas says: The Prophet (ﷺ) missed Thabit bin Qais for a period (So he inquired about him). A man said. \"O Allah's Apostle! I will bring you his news.\" So he went to Thabit and found him sitting in his house and bowing his head. The man said to Thabit, \" 'What is the matter with you?\" Thabit replied that it was an evil affair, for he used to raise his voice above the voice of the Prophet (ﷺ) and so all his good deeds had been annulled, and he considered himself as one of the people of the Fire.",
+            "bn": "বুখারীতে (৪৮৪৬) আনাস (রাঃ) বলেন: নবী ﷺ সাবিত ইবন কায়সকে দেখতে পেলেন না। এক ব্যক্তি বলল, হে আল্লাহর রাসূল, আমি আপনাকে তাঁর খবর এনে দেব। সে তাঁর কাছে গিয়ে দেখল, তিনি ঘরে বসে আছেন, মাথা নিচু করে। সে জিজ্ঞেস করল, আপনার কী হয়েছে? তিনি বললেন, খারাপ অবস্থা। সে নবী ﷺ-এর আওয়াজের উপর নিজের আওয়াজ উঁচু করত, তাই তার আমল নষ্ট হয়ে গেছে, সে জাহান্নামীদের একজন।"
+          },
+          {
+            "en": "The narration goes on: Then the man returned to the Prophet (ﷺ) and told him that Thabit had said, so-and-so. (Musa bin Anas) said: The man returned to Thabit with great glad tidings. The Prophet (ﷺ) said to the man. \"Go back to him and say to him: \"You are not from the people of the Hell Fire, but from the people of Paradise.\" The man most frightened by the verse received his answer without having asked for it.",
+            "bn": "বর্ণনা চলতে থাকে: লোকটি নবী ﷺ-এর কাছে এসে জানাল, সাবিত এই এই কথা বলেছেন। মূসা ইবন আনাস বলেন, এরপর লোকটি দ্বিতীয়বার তাঁর কাছে ফিরে গেল এক বিরাট সুসংবাদ নিয়ে। নবী ﷺ বলেছিলেন: তার কাছে যাও, তাকে বলো, তুমি জাহান্নামীদের একজন নও, বরং তুমি জান্নাতীদের একজন। আয়াতটি শুনে যিনি সবচেয়ে বেশি ভয় পেয়েছিলেন, উত্তরটা তাঁর কাছে পৌঁছে গেল, তিনি চাওয়ার আগেই।"
+          },
+          {
+            "en": "Muslim (119) has the story from Anas by several routes, which name the verse. In one, the Prophet ﷺ asks Sa'd ibn Mu'adh (RA), Thabit's neighbour, about him. Ibn Kathir notes that three other routes do not mention Sa'd, and holds that Sa'd was not alive when the verse came down: he died a few days after Banu Qurayza in the year 5 AH, while the verse came down about the Banu Tamim delegation, and the delegations came in the year 9 AH. One of those routes adds Anas's words: \"We observed a man, one of the dwellers of Paradise, walking about amongst us.\"",
+            "bn": "মুসলিম (১১৯) আনাস (রাঃ) থেকে ঘটনাটি কয়েকটি সূত্রে এনেছেন, আর সেগুলোতে আয়াতটির উল্লেখ আছে। একটি সূত্রে নবী ﷺ সাবিতের প্রতিবেশী সা'দ ইবন মুআয (রাঃ)-কে তাঁর কথা জিজ্ঞেস করেন। ইবন কাসীর লক্ষ করেন, অন্য তিনটি সূত্রে সা'দের নাম নেই। তাঁর মতে আয়াত নাযিলের সময় সা'দ জীবিত ছিলেন না: বনু কুরাইযার কয়েক দিন পর, হিজরি ৫ সনে তিনি ইন্তেকাল করেন। আর আয়াতটি নাযিল হয় বনু তামীমের প্রতিনিধিদল উপলক্ষে, প্রতিনিধিদলগুলো এসেছিল হিজরি ৯ সনে। ওই সূত্রগুলোর একটিতে আনাস (রাঃ)-এর এ কথাও আছে: \"আমরা দেখতাম, জান্নাতীদের একজন মানুষ আমাদের মাঝে চলাফেরা করছেন।\""
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Longer Reports, Other Occasions",
+          "bn": "দীর্ঘ বর্ণনা, অন্য প্রেক্ষাপট"
+        },
+        "p": [
+          {
+            "en": "Longer versions of Thabit's story appear in the commentaries, with weaker standing. At-Tabari relays one through Thabit's grandson Isma'il from his father, in which Thabit weeps in the road, meets 'Asim ibn 'Adi, and has his wife nail shut the door of his horse's stable on him; al-Baghawi gives it as 'it is related'. At-Tabari adds versions from az-Zuhri, with no Companion named, from Shamir ibn 'Atiyya and from 'Ikrima, and al-Qurtubi one from 'Ata' al-Khurasani through Thabit's daughter. Several end at al-Yamama, as does one Ibn Kathir cites from Ahmad. None is graded here; they are mentioned only.",
+            "bn": "সাবিতের ঘটনার দীর্ঘতর বর্ণনাও তাফসীরে আছে, তবে সেগুলোর ভিত দুর্বল। তাবারী একটি আনেন সাবিতের নাতি ইসমাঈলের সূত্রে, তাঁর বাবা থেকে। তাতে সাবিত পথে বসে কাঁদেন, আসিম ইবন আদীর সঙ্গে দেখা হয়, আর স্ত্রীকে দিয়ে ঘোড়ার আস্তাবলের দরজা নিজের উপর পেরেক মেরে বন্ধ করান। বাগাভী এটি আনেন 'বর্ণিত আছে' বলে। তাবারী আরও আনেন যুহরীর বর্ণনা, যাতে কোনো সাহাবীর নাম নেই, এবং শামির ইবন আতিয়্যা ও ইকরিমার বর্ণনা। কুরতুবী আনেন আতা আল-খুরাসানীর বর্ণনা, সাবিতের মেয়ের সূত্রে। কয়েকটির শেষ ইয়ামামায়, ইবন কাসীর আহমাদ থেকে যেটি আনেন সেটিরও। এখানে এগুলোর কোনো মান বলা হয়নি, তাই শুধু উল্লেখ করা হলো।"
+          },
+          {
+            "en": "Which event the verse answered is also reported more than one way. Ibn Kathir begins with the report that it came down about Abu Bakr and 'Umar (RA), \"the two righteous persons\" of al-Bukhari's account (4845) of the Banu Tamim delegation, told in full in the article on 49:3. Al-Qurtubi adds, from al-Mahdawi, a report from 'Ali (RA) about a dispute over Hamza's daughter, and another about the Tamim boasting contest that Thabit and Hassan answered; both are mentioned only. The verse sits between 49:1 and the praise of 49:3, with the calling from behind the chambers to follow in 49:4 and 49:5.",
+            "bn": "আয়াতটি কোন ঘটনার প্রেক্ষিতে নাযিল হয়েছে, তা নিয়েও একাধিক বর্ণনা আছে। ইবন কাসীর শুরু করেন এই বর্ণনা দিয়ে যে আয়াতটি নাযিল হয়েছে আবু বকর ও উমার (রাঃ)-কে উপলক্ষ করে। বনু তামীমের প্রতিনিধিদল নিয়ে বুখারীর (৪৮৪৫) বর্ণনায় এঁরাই সেই \"দুই নেককার মানুষ\", পুরো ঘটনা ৪৯:৩-এর প্রবন্ধে আছে। কুরতুবী মাহদাভীর সূত্রে আলী (রাঃ)-এর একটি বর্ণনা আনেন, হামযার মেয়েকে নিয়ে এক বিবাদ প্রসঙ্গে। আরেকটি আনেন তামীমের গর্ব-প্রতিযোগিতা নিয়ে, যার জবাব দিয়েছিলেন সাবিত ও হাসসান। দুটিই শুধু উল্লেখ করা হলো। আয়াতটির অবস্থান ৪৯:১ আর ৪৯:৩-এর প্রশংসার মাঝে, এরপর ৪৯:৪ ও ৪৯:৫-এ আসে হুজরার পেছন থেকে ডাকার প্রসঙ্গ।"
+          },
+          {
+            "en": "Ibn Kathir reports that the scholars disliked raising the voice at his grave as it was disliked in his lifetime, since he is honoured living and in his grave. Al-Qurtubi says some scholars disliked it at his grave, and some in the gatherings of scholars, as heirs of the prophets; Ibn al-'Arabi on his hadith being read is set out under 49:3. Ibn Kathir also mentions, as reported, 'Umar (RA) rebuking two men from at-Ta'if for raised voices in the Prophet's mosque. These are the scholars' positions; this article adds no ruling.",
+            "bn": "ইবন কাসীর জানান, আলেমগণ তাঁর কবরের কাছে গলা চড়ানো অপছন্দ করেছেন, যেমন তাঁর জীবদ্দশায় তা অপছন্দনীয় ছিল। কারণ জীবিত অবস্থায় যেমন, কবরেও তেমনি তিনি সম্মানিত। কুরতুবী বলেন, কিছু আলেম তাঁর কবরের কাছে, আর কিছু আলেম উলামার মজলিসে গলা চড়ানো অপছন্দ করেছেন, কারণ তাঁরা নবীদের উত্তরসূরি। তাঁর হাদীস পাঠের সময় নিয়ে ইবনুল আরাবীর মত ৪৯:৩-এর প্রবন্ধে আছে। ইবন কাসীর 'বর্ণিত আছে' বলে আরও উল্লেখ করেন, তায়েফের দুই ব্যক্তি মসজিদে নববীতে গলা চড়ালে উমার (রাঃ) তাদের তিরস্কার করেছিলেন। এগুলো আলেমদের মত, এ লেখা নিজে কোনো বিধান দেয় না।"
+          }
+        ]
+      }
+    ]
+  },
   "49:3": {
     "sections": [
       {

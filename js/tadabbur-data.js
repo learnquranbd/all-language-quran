@@ -54449,6 +54449,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah's promise is true even when its time is not yours to set: wait for it with trust, say in sha' Allah, and look for the good He may be keeping in a delay.",
     "lessonBn": "আল্লাহর ওয়াদা সত্য, যদিও তার সময় ঠিক করার ভার আপনার নয়। ভরসা রেখে অপেক্ষা করুন, ইনশাআল্লাহ বলুন, আর দেরির ভেতরে তিনি যে কল্যাণ রেখে দিতে পারেন, তা খুঁজে দেখুন।"
+  },
+  "49:2": {
+    "reflectionEn": "The verse forbids two things: letting my voice climb over the voice of the Prophet ﷺ, and speaking to him the way people speak to one another, freely and without restraint. Then it gives a warning that should stop anyone short: deeds can come to nothing while a person does not even notice. It does not forbid every loud word. It forbids the voice that has forgotten whom it is speaking to. He is no longer among us in person, yet his words are still read out, quoted and argued over. How do I behave when they are? Do I listen as someone being addressed, or talk over them with my own certainty? And what small habits of mine might be emptying my deeds while I perceive nothing?",
+    "reflectionBn": "আয়াতটি দুটি জিনিস নিষেধ করে। নবী ﷺ-এর আওয়াজের উপর নিজের আওয়াজ তোলা যাবে না, আর মানুষ নিজেদের মধ্যে যেমন খোলামেলা, লাগামছাড়া ঢঙে কথা বলে, তাঁর সঙ্গে সেভাবে বলা যাবে না। তারপর আসে এমন এক সতর্কবাণী, যা শুনে যে কারও থমকে যাওয়ার কথা: আমল নিষ্ফল হয়ে যেতে পারে, অথচ মানুষ টেরও পায় না। সব উঁচু কথাই এখানে নিষিদ্ধ নয়। নিষিদ্ধ সেই আওয়াজ, যে ভুলে গেছে কার সঙ্গে কথা বলছে। তিনি আজ সশরীরে আমাদের মাঝে নেই, কিন্তু তাঁর কথা এখনো পড়া হয়, উদ্ধৃত হয়, তা নিয়ে তর্ক হয়। তখন আমি কেমন আচরণ করি? যাকে উদ্দেশ করে বলা হচ্ছে, তার মতো কান পেতে শুনি, নাকি নিজের নিশ্চয়তা দিয়ে তাঁর কথার উপর কথা চাপাই? আর আমার কোন ছোট ছোট অভ্যাস হয়তো নিঃশব্দে আমার আমল খালি করে দিচ্ছে, অথচ আমি কিছুই টের পাচ্ছি না?",
+    "pointsEn": [
+      "When a saying of the Prophet ﷺ is read out where I am sitting, do I fall quiet, or carry on talking over it?",
+      "In my last argument about the religion, did my voice rise because the truth needed it, or because I wanted to win?",
+      "Do I speak about the Prophet ﷺ in a careless, offhand tone that I would never use for someone I deeply respect?",
+      "Which of my habits could be wearing away my deeds without my noticing, and when did I last stop to ask?",
+      "Do I fear for my own deeds as readily as I feel sure about other people's faults?"
+    ],
+    "pointsBn": [
+      "আমি যেখানে বসে আছি, সেখানে নবী ﷺ-এর কোনো বাণী পড়া হলে আমি কি চুপ হয়ে যাই, নাকি তার উপর দিয়েই কথা বলে যাই?",
+      "দ্বীন নিয়ে শেষ যে তর্কটা করেছি, তাতে আমার গলা কি চড়েছিল সত্যের প্রয়োজনে, নাকি জেতার জেদে?",
+      "নবী ﷺ-কে নিয়ে কথা বলার সময় আমি কি এমন হালকা, অবহেলার সুরে বলি, যে সুরে গভীর শ্রদ্ধার কোনো মানুষের কথাও কখনো বলতাম না?",
+      "আমার কোন অভ্যাসগুলো হয়তো টের না পেতেই আমার আমল ক্ষয় করে দিচ্ছে? শেষ কবে থেমে নিজেকে এ প্রশ্ন করেছি?",
+      "অন্যের দোষ নিয়ে আমি যত সহজে নিশ্চিত হই, নিজের আমল নিয়ে কি তত সহজে ভয় পাই?"
+    ],
+    "lessonEn": "Speak of the Prophet ﷺ and listen to his words with a lowered voice and reverence, and guard against careless habits that can empty your deeds unnoticed.",
+    "lessonBn": "নবী ﷺ-এর কথা বলুন আর তাঁর বাণী শুনুন নিচু গলায়, শ্রদ্ধা নিয়ে। আর সেই অসতর্ক অভ্যাসগুলো থেকে সাবধান থাকুন, যা টের না পেতেই আমল খালি করে দিতে পারে।"
   }
 };
 
