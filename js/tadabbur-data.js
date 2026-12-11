@@ -54629,6 +54629,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When people scheme against what is right, keep to your work and trust Allah; the verse names the plotters, not their target, as the ones who are caught.",
     "lessonBn": "লোকে যখন সত্যের বিরুদ্ধে ফন্দি আঁটে, নিজের কাজে অটল থাকুন আর আল্লাহর উপর ভরসা রাখুন। আয়াতটি বলছে, ফাঁদে পড়ে চক্রান্তকারীরাই, যাদের বিরুদ্ধে চক্রান্ত তারা নয়।"
+  },
+  "52:23": {
+    "reflectionEn": "A gathering in the Garden: people seated together, a cup passing from one hand to the next. The verse does not stop at the cup; it names what will be missing there: no idle talk, and nothing sinful. Take away the empty words and the wounding ones, and what remains is speech that is clean, kind and glad, among people who want only good for each other. This describes the next world; it is not a pattern to copy with any drink in this one. Yet it measures the gatherings I sit in now, over tea or in a group chat. How much of what passes between us is empty, and how much of it hurts or deceives? Would I want that talk to follow me into that company?",
+    "reflectionBn": "জান্নাতের এক মজলিস। মানুষেরা একসঙ্গে বসে আছে, এক হাত থেকে আরেক হাতে পানপাত্র ঘুরছে। আয়াতটি পাত্রের কথা বলেই থেমে যেতে পারত। কিন্তু সে জানিয়ে দেয়, সেখানে কী থাকবে না: কোনো বেহুদা কথা নেই, কোনো গুনাহর কথাও নেই। ফাঁপা কথা আর আঘাত করা কথা সরিয়ে নিলে যা বাকি থাকে, তা পরিষ্কার, কোমল আর আনন্দের কথা, এমন মানুষদের মাঝে যারা একে অপরের ভালোই কেবল চায়। এ ছবি আখিরাতের। দুনিয়ার কোনো পানীয় নিয়ে এর অনুকরণ করার কিছু এখানে নেই। তবু আজ যেসব আসরে আমি বসি, খাবারের টেবিলে, চায়ের আড্ডায়, গ্রুপ চ্যাটে, সেগুলো মাপার একটা মানদণ্ড এ আয়াত দিয়ে দেয়। আমাদের মাঝে যা কথা হয়, তার কতটা ফাঁপা, আর কতটা কাউকে কষ্ট দেয় বা ধোঁকা দেয়? সেই মজলিসে কি আমি এই কথাগুলো সঙ্গে নিয়ে যেতে চাইব?",
+    "pointsEn": [
+      "In the last gathering I sat in, how much of the talk was empty, and how much of it did anyone any good?",
+      "Is there someone I mock or speak ill of whenever a certain group of friends gets together?",
+      "Do I lie, even lightly, to make a story funnier or to make myself look better among friends?",
+      "What would change if I judged a good evening by what was said in it rather than by what was served?",
+      "Which gathering in my week could I gently steer away from quarrelling and towards words that leave people glad?"
+    ],
+    "pointsBn": [
+      "শেষ যে আসরে বসেছিলাম, সেখানকার কথার কতটা ছিল ফাঁপা, আর কতটা কারও কোনো উপকারে এসেছে?",
+      "নির্দিষ্ট কিছু বন্ধু একসঙ্গে হলেই কি এমন কেউ আছে, যাকে নিয়ে আমি ঠাট্টা করি বা যার নিন্দা করি?",
+      "গল্পটা আরও মজার করতে, বা বন্ধুদের সামনে নিজেকে একটু বড় দেখাতে, আমি কি হালকা করে হলেও মিথ্যা বলি?",
+      "একটা সন্ধ্যা ভালো কাটল কি না, তা যদি পরিবেশন করা খাবার দিয়ে নয়, বলা কথা দিয়ে মাপতাম, তাহলে কী বদলাত?",
+      "সপ্তাহের কোন আসরটিকে আমি আলতো করে ঝগড়া থেকে সরিয়ে এমন কথার দিকে নিতে পারি, যা মানুষকে খুশি করে বিদায় দেয়?"
+    ],
+    "lessonEn": "The Garden's gatherings are free of idle talk and of sin; let that be the measure of your gatherings now, and keep your words free of waste, lies and insult.",
+    "lessonBn": "জান্নাতের মজলিসে বেহুদা কথা নেই, গুনাহও নেই। আজকের আপনার আসরগুলোও সেই মাপে মাপুন, আর নিজের কথাকে অপচয়, মিথ্যা ও অপমান থেকে মুক্ত রাখুন।"
   }
 };
 

@@ -1335,6 +1335,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "52:23": {
+    "sections": [
+      {
+        "h": {
+          "en": "Eight Words at the Table",
+          "bn": "দস্তরখানে আটটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "The passage that opens at 52:17 describes the people of the Garden one gift at a time. In 52:19 they are told to eat and drink at ease, in 52:20 they recline on couches set in rows, and in 52:22 Allah supplies them with fruit and with meat of whatever they desire. Verse 52:23 stays at that table: yatanaza'una fiha ka'san la laghwun fiha wa la ta'thim, there they pass a cup among themselves, in which there is no idle talk and no sin. In Arabic the whole verse is eight words.",
+            "bn": "৫২:১৭ থেকে যে অংশ শুরু হয়েছে, তা জান্নাতবাসীদের ছবি আঁকে একটার পর একটা দান দিয়ে। ৫২:১৯ আয়াতে তাদের বলা হয়, তৃপ্তির সঙ্গে খাও আর পান কর। ৫২:২০ আয়াতে তারা সারি করে সাজানো আসনে হেলান দিয়ে বসে। ৫২:২২ আয়াতে আল্লাহ তাদের দেন ফলমূল আর মনের চাহিদামতো গোশত। ৫২:২৩ আয়াত সেই দস্তরখানেই থেকে যায়: ইয়াতানাযা'উনা ফীহা কা'সান লা লাগউন ফীহা ওয়া লা তা'সীম। সেখানে তারা পরস্পরের মধ্যে একটি পানপাত্র আদান-প্রদান করবে, যাতে না আছে কোনো বেহুদা কথা, না কোনো গুনাহ। আরবিতে গোটা আয়াত মাত্র আটটি শব্দ।"
+          },
+          {
+            "en": "Three of those words show the cup changing hands; the other five name what is absent from it. The commentaries fetched for the verse are short, yet they part ways in useful places: on what the verb pictures, on what a ka's is, on whether the second fiha means the cup or the Garden, on the meaning of laghw and of ta'thim, and on how the two nouns are recited. Each difference is kept as a difference here. The next verse, 52:24, turns to those who serve them and is treated on its own page.",
+            "bn": "এর তিনটি শব্দে দেখা যায় পাত্র হাতবদল হচ্ছে, বাকি পাঁচটি শব্দ জানায় সেখানে কী নেই। এ আয়াতের যেসব তাফসীর সংগ্রহ করা হয়েছে, সেগুলো ছোট। তবু কয়েকটি জায়গায় তাদের পথ আলাদা হয়ে গেছে, আর সেই জায়গাগুলোই কাজের। ক্রিয়াটি কোন ছবি আঁকে, কা'স জিনিসটা কী, দ্বিতীয় ফীহা পাত্রকে বোঝায় নাকি জান্নাতকে, লাগও আর তা'সীমের অর্থ কী, আর শব্দ দুটি কীভাবে তিলাওয়াত হয়। প্রতিটি মতভেদ এখানে মতভেদ হিসেবেই রাখা হলো। পরের আয়াত ৫২:২৪ তাদের সেবকদের কথা বলে, সে আলোচনা তার নিজের পাতায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Handing and Taking in Turn",
+          "bn": "পালা করে দেওয়া-নেওয়া"
+        },
+        "p": [
+          {
+            "en": "Yatanaza'una is a verb of shared action, in which each person both gives and receives. At-Tabari explains it with two phrases: yata'atawna, they hand one another the cup of drink, and yatadawalunaha baynahum, they pass it round among themselves. He supports the usage with a line of the poet al-Akhtal, who speaks of passing good, cool wine back and forth with a companion as the cocks crowed and the night traveller's halt drew near. Al-Baghawi glosses the verb with two near synonyms of his own: yata'atawna wa yatanawaluna, they hand it over and they take it.",
+            "bn": "ইয়াতানাযা'উনা এমন এক ক্রিয়া, যেখানে কাজটা যৌথ। প্রত্যেকে দেয়ও, নেয়ও। তাবারী একে খুলে বলেন দুটি কথায়: ইয়াতা'আতাওনা, তারা একে অপরের হাতে পানীয়ের পাত্র তুলে দেয়, আর ইয়াতাদাওয়ালূনাহা বাইনাহুম, নিজেদের মাঝে তা ঘুরিয়ে দেয়। এ ব্যবহারের পক্ষে তিনি কবি আখতালের একটি পঙক্তি আনেন। সেখানে কবি বলেন, মোরগ ডেকে উঠেছে, রাতের পথিকের থামার সময় হয়ে এসেছে, আর এক সঙ্গীর সঙ্গে তিনি উত্তম ঠান্ডা শরাব পালা করে দেওয়া-নেওয়া করছিলেন। বাগাভীও প্রায় সমার্থক দুটি শব্দে অর্থ দেন: ইয়াতা'আতাওনা ওয়া ইয়াতানাওয়ালূনা, তারা হাতে তুলে দেয়, আর হাত থেকে নেয়।"
+          },
+          {
+            "en": "Al-Qurtubi says that some of them take the cup from others, and he names who is at the table: the believer, his spouses and his servants in the Garden. Alongside al-Akhtal he cites a line of Imru' al-Qays in which the same verb is used of conversation, tanaza'na al-hadith, we passed the talk between us. As-Sa'di pictures cups of rahiq and of wine going round, and the people of the Garden handing them to one another. The Muyassar says one of them passes it to his companion, so that their joy may be complete. None of these texts reads the verb here as a quarrel.",
+            "bn": "কুরতুবী বলেন, তাদের কেউ কেউ অন্যের হাত থেকে পাত্র নেয়। দস্তরখানে কারা আছে, তাও তিনি বলে দেন: মুমিন নিজে, তার স্ত্রীরা আর জান্নাতে তার সেবকেরা। আখতালের পাশাপাশি তিনি ইমরুল কায়সের একটি পঙক্তি আনেন, যেখানে একই ক্রিয়া এসেছে কথাবার্তার বেলায়: তানাযা'নাল হাদীস, আমরা পরস্পর কথা চালাচালি করলাম। সা'দীর ছবিতে রাহীক আর শরাবের পাত্র ঘুরছে, আর জান্নাতবাসীরা সেগুলো একে অপরের হাতে দিচ্ছে। মুয়াসসার বলে, একজন তার সঙ্গীর হাতে তুলে দেয়, যাতে তাদের আনন্দ পূর্ণ হয়। এসব লেখার কোনোটিই এখানে ক্রিয়াটিকে ঝগড়া অর্থে পড়েনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Full, or Not a Ka's",
+          "bn": "ভরা না হলে কা'স নয়"
+        },
+        "p": [
+          {
+            "en": "What is in the cup? Ibn Kathir says they hand one another a cup, meaning of wine, and names ad-Dahhak for that gloss. The Muyassar also says a cup of wine, and as-Sa'di speaks of cups of rahiq and of wine. Al-Qurtubi defines the word itself: a ka's is the vessel of wine, and any vessel filled with a drink or with something else; once it is empty, it is no longer called a ka's. On his account the noun already holds the picture of a full cup.",
+            "bn": "পাত্রে কী আছে? ইবন কাসীর বলেন, তারা একে অপরের হাতে একটি পাত্র তুলে দেয়, মানে শরাবের পাত্র, আর এ ব্যাখ্যা তিনি দাহহাকের নামে দেন। মুয়াসসারও বলে শরাবের পাত্র, সা'দী বলেন রাহীক আর শরাবের পাত্রের কথা। কুরতুবী শব্দটিরই সংজ্ঞা দেন। কা'স হলো শরাবের পাত্র, আর পানীয় বা অন্য কিছুতে ভরা যেকোনো পাত্র। খালি হয়ে গেলে তাকে আর কা'স বলা হয় না। তাঁর ব্যাখ্যা অনুযায়ী শব্দটির ভেতরেই একটি ভরা পাত্রের ছবি রয়ে গেছে।"
+          },
+          {
+            "en": "Al-Qurtubi notes that he has treated the verb and the word ka's before, in as-Saffat. Ibn Kathir points to that surah too. The wine of the Hereafter, he says, is described in 37:46 and 37:47, white and delicious to those who drink, with no ghawl in it and no loss of their senses from it, and in 56:19, where they suffer no headache from it and no intoxication. The present verse adds a description of its own to those two: a cup that brings with it neither laghw nor ta'thim.",
+            "bn": "কুরতুবী জানান, ক্রিয়াটি আর কা'স শব্দ নিয়ে তিনি আগেই সূরা সাফফাতে আলোচনা করেছেন। ইবন কাসীরও সেই সূরার দিকে ইশারা করেন। তাঁর কথায়, আখিরাতের শরাবের বর্ণনা এসেছে ৩৭:৪৬ ও ৩৭:৪৭ আয়াতে: সাদা, পানকারীদের জন্য সুস্বাদু, তাতে কোনো গাওল নেই, তা পান করে তারা হুঁশও হারায় না। আরও এসেছে ৫৬:১৯ আয়াতে: তাতে তাদের মাথা ধরে না, তারা মাতালও হয় না। আমাদের আয়াত এ দুই বর্ণনার সঙ্গে নিজের একটি কথা যোগ করে: এমন পাত্র, যার সঙ্গে আসে না কোনো লাগও, কোনো তা'সীমও না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "In the Cup, or the Garden?",
+          "bn": "পাত্রে, নাকি জান্নাতে?"
+        },
+        "p": [
+          {
+            "en": "The verse uses fiha twice. The first, in yatanaza'una fiha, sets the exchange in the Garden, as the Muyassar makes explicit: they hand one another, in the Garden, a cup. The second, in la laghwun fiha, could look back to the cup or to the Garden, and here the texts divide. At-Tabari opens his gloss with no falsehood in the Garden, but then states that the pronoun refers to the ka's: its people have no idle talk and no sin over it, because of the drink it holds.",
+            "bn": "আয়াতে ফীহা এসেছে দুবার। প্রথমটি, ইয়াতানাযা'উনা ফীহা, আদান-প্রদানের জায়গা হিসেবে জান্নাতকে দেখায়। মুয়াসসার কথাটা খোলাখুলিই বলে: জান্নাতে তারা একে অপরকে একটি পাত্র তুলে দেয়। দ্বিতীয়টি, লা লাগউন ফীহা, পেছনের পাত্রকেও বোঝাতে পারে, জান্নাতকেও। এখানেই লেখাগুলো ভাগ হয়ে যায়। তাবারী শুরু করেন 'জান্নাতে কোনো বাতিল নেই' বলে। কিন্তু তারপরই স্পষ্ট করেন, সর্বনামটি কা'সের দিকে ফিরেছে। অর্থাৎ পাত্রে যে পানীয় আছে, তার কারণে সেখানকার মানুষদের মাঝে কোনো বেহুদা কথা নেই, গুনাহও নেই।"
+          },
+          {
+            "en": "Al-Qurtubi gives both. His first reading is in the cup: no idle talk passes between them, and nothing sinful. Then, under qila, it is said, he records the other: no idle talk in the Garden. As-Sa'di takes the Garden reading without mentioning the cup: there is no idle speech in the Garden. Ibn Kathir's wording leans towards the cup, since he says they do not speak, on account of it, with idle words. None of these commentators argues against the other reading, and this article does not choose between them.",
+            "bn": "কুরতুবী দুটোই দেন। তাঁর প্রথম ব্যাখ্যা: পাত্রে, অর্থাৎ তাদের মাঝে কোনো বেহুদা কথা চলে না, গুনাহর কিছুও না। তারপর 'কীলা', অর্থাৎ 'বলা হয়েছে', এ শব্দের অধীনে তিনি অন্য মতটি আনেন: জান্নাতে কোনো বেহুদা কথা নেই। সা'দী পাত্রের কথা না তুলে জান্নাতের ব্যাখ্যাই নেন: জান্নাতে কোনো লাগও কথা নেই। ইবন কাসীরের ভাষা পাত্রের দিকে ঝুঁকে আছে, কারণ তিনি বলেন, এর কারণে তারা অর্থহীন কথা বলে না। এই তাফসীরকারদের কেউ অন্য মতের বিরুদ্ধে যুক্তি দেননি। এ লেখাও দুটির মধ্যে কোনোটিকে বেছে নিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Falsehood, Excess and Abuse",
+          "bn": "বাতিল, বাড়তি আর গালমন্দ"
+        },
+        "p": [
+          {
+            "en": "Laghw draws the most glosses. Ibn 'Abbas, in the chain at-Tabari gives and again in Ibn Kathir, says laghw is batil, falsehood. Qatada says the same in at-Tabari's two chains from him, and adds a reason: falsehood belonged to this world, where it came with Shaytan; in the Garden there is none. Al-Baghawi also reports the falsehood gloss from Qatada. Mujahid, in at-Tabari and in Ibn Kathir, puts it as something done between people: la yastabbuna, they do not revile one another.",
+            "bn": "লাগও শব্দের ব্যাখ্যা এসেছে সবচেয়ে বেশি। তাবারীর দেওয়া সনদে, আবার ইবন কাসীরেও, ইবন আব্বাস (রাঃ) বলেন, লাগও মানে বাতিল, অর্থাৎ অসার মিথ্যা কথা। তাবারীতে কাতাদার দুটি সনদেও একই কথা, সঙ্গে একটা কারণও। বাতিল ছিল দুনিয়ার জিনিস, সেখানে তা আসত শয়তানের হাত ধরে। জান্নাতে তার কোনো জায়গা নেই। বাগাভীও কাতাদা থেকে বাতিলের এই ব্যাখ্যা বর্ণনা করেন। তাবারী আর ইবন কাসীর মুজাহিদ থেকে আনেন মানুষের পারস্পরিক আচরণের দিকটা: লা ইয়াসতাব্বূন, তারা একে অপরকে গালি দেয় না।"
+          },
+          {
+            "en": "Al-Baghawi gathers further glosses. Muqatil bin Hayyan says there is no fudul in it, no superfluous talk. Sa'id bin al-Musayyib says there is no rafath, no obscene speech. Ibn Zayd says there is no reviling in it and no quarrelling. Al-Qutaybi gives a cause: their minds do not leave them, so they do not fall into idle and obscene talk. Ibn Kathir's own gloss runs close to that: laghi speech is hadhayan, raving, of the kind drinkers among the people of this world utter.",
+            "bn": "বাগাভী আরও কয়েকটি ব্যাখ্যা একত্র করেন। মুকাতিল ইবন হাইয়ান বলেন, তাতে কোনো ফুযূল নেই, মানে বাড়তি অপ্রয়োজনীয় কথা নেই। সাঈদ ইবনুল মুসাইয়্যিব বলেন, তাতে রাফাস নেই, অশ্লীল কথা নেই। ইবন যায়দ বলেন, সেখানে গালাগালি নেই, ঝগড়াও নেই। কুতাইবী কারণ দেখান: তাদের বুদ্ধি লোপ পায় না, তাই তারা অর্থহীন বা অশ্লীল কথায় জড়ায় না। ইবন কাসীরের নিজের ব্যাখ্যাও এর কাছাকাছি। তাঁর মতে লাগও কথা মানে হাযায়ান, অর্থাৎ প্রলাপ, যেমনটা দুনিয়ার শরাবপায়ীরা বকে থাকে।"
+          },
+          {
+            "en": "As-Sa'di gives the widest definition: laghw is speech in which there is no benefit. None of these commentators argues against another, and they do not rank the glosses. Read side by side, they name different sides of one loss. Falsehood, superfluous words, reviling, quarrelling, obscenity and the raving of a clouded mind all leave a gathering poorer than it was, and the verse, as they explain it, removes every one of them from the cup that goes round.",
+            "bn": "সবচেয়ে প্রশস্ত সংজ্ঞা দেন সা'দী: লাগও হলো এমন কথা, যাতে কোনো উপকার নেই। এই তাফসীরকারদের কেউ অন্যের বিরুদ্ধে যুক্তি দেননি, কোনো ব্যাখ্যাকে আগে-পরেও সাজাননি। পাশাপাশি পড়লে মনে হয়, তাঁরা একই ক্ষতির ভিন্ন ভিন্ন দিকের নাম বলছেন। মিথ্যা, বাড়তি কথা, গালাগালি, ঝগড়া, অশ্লীলতা আর ঘোলাটে মাথার প্রলাপ, এর প্রতিটিই একটি মজলিসকে আগের চেয়ে গরিব করে দিয়ে যায়। তাঁদের ব্যাখ্যায় আয়াতটি ঘুরে চলা পাত্র থেকে এর সবকটিকেই সরিয়ে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lying, or Being Made Sinful",
+          "bn": "মিথ্যা, নাকি গুনাহগার হওয়া"
+        },
+        "p": [
+          {
+            "en": "Ta'thim draws two kinds of answer. One reads it as a kind of speech. Ibn 'Abbas, in at-Tabari's chain and in Ibn Kathir and al-Qurtubi, says ta'thim is kadhib, lying. Al-Qurtubi adds ad-Dahhak: there is no lying among them, one to another. Ibn Kathir glosses the sinful element as fuhsh, foul talk, again of the kind this world's drinkers utter. The Muyassar joins speech and sin in one phrase: there is no talk in which there is sin or disobedience.",
+            "bn": "তা'সীম শব্দের উত্তর এসেছে দুই রকম। একদল একে কথার একটি ধরন হিসেবে পড়েন। তাবারীর সনদে, ইবন কাসীরে আর কুরতুবীতে ইবন আব্বাস (রাঃ) বলেন, তা'সীম মানে কাযিব, মিথ্যা। কুরতুবী দাহহাকের কথাও আনেন: তাদের মাঝে একে অপরের সঙ্গে কোনো মিথ্যার কারবার নেই। ইবন কাসীর গুনাহর অংশটির ব্যাখ্যা দেন ফুহশ দিয়ে, অর্থাৎ নোংরা কথা, এখানেও দুনিয়ার শরাবপায়ীদের মুখের মতো। মুয়াসসার কথা আর গুনাহকে এক বাক্যে জুড়ে দেয়: সেখানে এমন কোনো কথা নেই, যাতে গুনাহ বা নাফরমানি আছে।"
+          },
+          {
+            "en": "The other reads it as an act and its effect. At-Tabari explains it as no deed there that makes its doer sinful, and records the lying gloss only after it, under qila. Mujahid says wa la yu'aththimun, nor do they fall into sin. Al-Qurtubi works from the shape of the word: ta'thim is the taf'il form of ithm, so the cup does not make them sinners, because it is permitted to them. Al-Baghawi says nothing comes from them that would make them sinful, and adds under qila that they do not sin in drinking it.",
+            "bn": "অন্যদল একে দেখেন কাজ আর তার ফল হিসেবে। তাবারী বলেন, সেখানে এমন কোনো কাজ নেই, যা কর্তাকে গুনাহগার করে। মিথ্যার ব্যাখ্যাটি তিনি আনেন এর পরে, 'কীলা' বলে। মুজাহিদ বলেন, ওয়া লা ইউআসসিমূন, তারা গুনাহেও জড়ায় না। কুরতুবী এগোন শব্দের গঠন থেকে। তা'সীম হলো ইসম শব্দের তাফ'ঈল রূপ, তাই সেই পাত্র তাদের গুনাহগার বানায় না, কারণ তাদের জন্য তা বৈধ। বাগাভী বলেন, তাদের দিক থেকে এমন কিছু ঘটে না যা তাদের গুনাহগার করে। আর 'কীলা' বলে যোগ করেন, তা পান করায় তাদের কোনো গুনাহ হয় না।"
+          },
+          {
+            "en": "Al-Baghawi also cites az-Zajjaj, whose wording ties the two words together: nothing passes between them that is idle or that carries sin, as it passes among drinkers of wine in this world. The speech readings name what is not said in that gathering; the act readings say why nothing in it can stain them. The sources keep both, and this article keeps both with them.",
+            "bn": "বাগাভী যাজ্জাজের কথাও আনেন, যেখানে দুটি শব্দ একসঙ্গে বাঁধা: তাদের মাঝে অর্থহীন কিছু বা গুনাহর কিছু চলে না, যেমনটা দুনিয়ায় শরাবপায়ীদের মাঝে চলে। কথার দিক থেকে যাঁরা পড়েন, তাঁরা জানান সেই মজলিসে কী বলা হয় না। কাজের দিক থেকে যাঁরা পড়েন, তাঁরা জানান কেন সেখানকার কোনো কিছুই তাদের কলুষিত করতে পারে না। উৎসগুলো দুটোই রেখেছে, এ লেখাও তাদের সঙ্গে দুটোই রাখল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Laghwun or Laghwa",
+          "bn": "লাগউন, নাকি লাগওয়া"
+        },
+        "p": [
+          {
+            "en": "The two nouns are recited in two ways. At-Tabari reports that most readers of Madina and Kufa recite la laghwun fiha wa la ta'thimun, nominative with tanwin, as a statement that there is no idle talk and no sin in the cup. Some readers of Basra recite la laghwa fiha wa la ta'thima, accusative without tanwin, which he calls the form of tabri'a, the negation of the whole kind. Al-Qurtubi names the readers of the second form: Ibn Kathir, Ibn Muhaysin and Abu 'Amr. The Ibn Kathir here is a reciter, not the commentator quoted elsewhere on this page.",
+            "bn": "শব্দ দুটি তিলাওয়াত হয় দুইভাবে। তাবারী জানান, মদীনা ও কূফার অধিকাংশ কারী পড়েন লা লাগউন ফীহা ওয়া লা তা'সীমুন, পেশ আর তানবীনসহ, একটি খবর হিসেবে: পাত্রে কোনো বেহুদা কথা নেই, গুনাহও নেই। বসরার কিছু কারী পড়েন লা লাগওয়া ফীহা ওয়া লা তা'সীমা, যবরসহ, তানবীন ছাড়া। তাবারী একে বলেন তাবরিয়ার রূপ, যাতে গোটা জাতটাকেই নাকচ করা হয়। দ্বিতীয় পাঠের কারীদের নাম দেন কুরতুবী: ইবন কাসীর, ইবন মুহাইসিন আর আবু আমর। এখানে ইবন কাসীর একজন কারী, এ লেখায় অন্যত্র উদ্ধৃত তাফসীরকার নন।"
+          },
+          {
+            "en": "At-Tabari's verdict is measured. Both are well-known readings, he says, and whoever recites either one is correct. The nominative with tanwin pleases him more, because more readers recite it and because he holds it the sounder of the two meanings. Al-Qurtubi gives the rest of the readers the nominative and refers back to his discussion of the same pattern at 2:254, wa la khullatun wa la shafa'a. Neither commentator treats the second reading as a mistake.",
+            "bn": "তাবারীর রায় মাপা। তিনি বলেন, দুটিই সুপরিচিত পাঠ, যে কোনো একটিতে তিলাওয়াত করলে পাঠক ঠিকই পড়লেন। তবে পেশ আর তানবীনের পাঠ তাঁর বেশি পছন্দ, কারণ বেশি কারী এভাবে পড়েন, আর তাঁর মতে দুটি অর্থের মধ্যে এটিই বেশি শুদ্ধ। কুরতুবী বাকি কারীদের পাঠ পেশ আর তানবীনসহ বলে উল্লেখ করেন, আর একই গঠনের আলোচনার জন্য ২:২৫৪ আয়াতের দিকে ফিরিয়ে দেন: ওয়া লা খুল্লাতুন ওয়া লা শাফা'আ। দুজনের কেউই দ্বিতীয় পাঠকে ভুল বলেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Talk Fit for the Guests",
+          "bn": "মেহমানদের উপযুক্ত কথা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di draws a conclusion from the two negations. Once both are removed, he says, a third thing is established: their speech in the Garden is peace, good and pure, gladdening souls and delighting hearts. They keep one another the finest company and share the most pleasant fellowship over the cup, and they hear from their Lord only what cools their eyes and shows His pleasure with them. In his reading, the verse describes a conversation by naming what it lacks.",
+            "bn": "দুটি নাকচ থেকে সা'দী একটি সিদ্ধান্তে পৌঁছান। দুটিই যখন সরে গেল, তখন তৃতীয় একটি জিনিস প্রতিষ্ঠিত হলো: জান্নাতে তাদের কথা হবে সালাম, উত্তম আর পবিত্র, যা প্রাণ জুড়ায়, মনকে খুশি করে। তারা একে অপরের সঙ্গে সবচেয়ে সুন্দর সাহচর্যে থাকবে, পাত্রের আসরে সবচেয়ে মধুর সঙ্গ উপভোগ করবে। আর তাদের রবের কাছ থেকে তারা কেবল তা-ই শুনবে, যা তাদের চোখ জুড়ায় আর তাদের প্রতি তাঁর সন্তুষ্টির কথা জানায়। তাঁর পাঠে আয়াতটি একটি কথোপকথনের ছবি আঁকে, কী নেই তা বলে দিয়ে।"
+          },
+          {
+            "en": "Al-Qurtubi quotes Ibn 'Ata', who asks what idle talk there could be in a gathering whose place is the Garden of 'Adn, whose cupbearers are the angels, whose drinking is upon the remembrance of Allah, whose fragrance and greeting come from Allah, and whose people are the guests of Allah. Ibn Kathir frames the verse as a cleansing: Allah freed the wine of the Hereafter from the filth and harm of this world's wine. The Muyassar says it plainly: this drink is unlike the wine of this world, and it does not take away the drinker's mind.",
+            "bn": "কুরতুবী ইবন আতার একটি কথা উদ্ধৃত করেন। তিনি প্রশ্ন করেন, সেই মজলিসে কী বেহুদা কথা থাকতে পারে, যার জায়গা জান্নাতে আদন, যার পরিবেশনকারী ফেরেশতারা, যার পান চলে আল্লাহর জিকিরের উপর, যার সুগন্ধি আর সালাম আসে আল্লাহর কাছ থেকে, আর যার লোকেরা আল্লাহর মেহমান? ইবন কাসীর আয়াতটিকে দেখেন এক পরিশুদ্ধি হিসেবে: আল্লাহ আখিরাতের শরাবকে দুনিয়ার শরাবের নোংরামি আর ক্ষতি থেকে মুক্ত করেছেন। মুয়াসসার সোজা ভাষায় বলে, এ পানীয় দুনিয়ার শরাবের মতো নয়, তা পানকারীর বুদ্ধি কেড়ে নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Measuring Our Own Gatherings",
+          "bn": "নিজেদের আসরের মাপকাঠি"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it, so none is offered here. The verse describes the Garden and what is permitted to its people there; it says nothing to allow any drink in this world, and it licenses nothing here. The comparisons with this world's wine above are the commentators' own words. What the verse does give a reader now is the list they drew up: falsehood, lying, reviling, quarrelling, obscenity and empty talk are all absent from that gathering.",
+            "bn": "এ আয়াতের জন্য সংগ্রহ করা তাফসীরগুলোর কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি, তাই এখানে কোনো হাদীস আনা হলো না। আয়াতটি জান্নাতের কথা বলে, আর সেখানে জান্নাতবাসীদের জন্য যা বৈধ, তার কথা। দুনিয়ার কোনো পানীয়কে বৈধ করার কোনো কথা এতে নেই, এখানে কোনো কিছুর অনুমতিও এ আয়াত দেয় না। দুনিয়ার শরাবের সঙ্গে উপরের তুলনাগুলো তাফসীরকারদের নিজেদের কথা। আজকের পাঠকের হাতে আয়াতটি দেয় তাঁদের তৈরি তালিকাটি: মিথ্যা, বাতিল, গালাগালি, ঝগড়া, অশ্লীলতা আর ফাঁপা কথা, এর কোনোটিই সেই মজলিসে নেই।"
+          },
+          {
+            "en": "That list can be held up against any meal with family or evening with friends. Mujahid's gloss, that they do not revile one another, and Ibn Zayd's, that they do not quarrel, describe talk that leaves no one wounded. Ibn 'Abbas's lying and as-Sa'di's speech with no benefit describe words that leave nothing good behind. The hope of sitting at that table one day is a reason to guard the tongue at this one, and to let what is said here be true, kind and glad.",
+            "bn": "পরিবারের সঙ্গে খাবার হোক বা বন্ধুদের সঙ্গে সন্ধ্যার আড্ডা, যেকোনো একটি আসরকে এই তালিকার সামনে রাখা যায়। মুজাহিদের ব্যাখ্যা, তারা একে অপরকে গালি দেয় না, আর ইবন যায়দের ব্যাখ্যা, তারা ঝগড়া করে না, এমন কথার ছবি দেয় যাতে কেউ আহত হয় না। ইবন আব্বাস (রাঃ)-এর মিথ্যা আর সা'দীর উপকারহীন কথা এমন কথার নাম, যা ভালো কিছু রেখে যায় না। একদিন সেই দস্তরখানে বসার আশা আজকের দস্তরখানে জিহ্বা সামলানোর কারণ হতে পারে। এখানে যা বলি, তা হোক সত্য, কোমল আর আনন্দের।"
+          }
+        ]
+      }
+    ]
+  },
   "52:24": {
     "sections": [
       {
