@@ -57817,6 +57817,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Every earthly seat of power passes; the Throne belongs to Allah, the Glorious. Fear no power over you more than His, and ask Him as the Giver whose generosity has no limit.",
     "lessonBn": "দুনিয়ার সব ক্ষমতার আসন একদিন চলে যায়, আরশ আল্লাহর, যিনি মহিমাময়। কোনো ক্ষমতাকে তাঁর চেয়ে বেশি ভয় করবেন না, আর তাঁর কাছে চান এমন দাতার কাছে চাওয়ার মতো, যাঁর দানের সীমা নেই।"
+  },
+  "85:11": {
+    "reflectionEn": "One verse names the punishment of those who tormented believers for their faith. The very next names what waits for the believers: gardens with rivers running beneath them, and a verdict, that is the great triumph. At the rim of the ditch it looked otherwise. The watchers sat beside it, and the faithful went into the fire. The verse does not argue with that scene; it simply states how the matter ends. Success is not counted on the day of loss but at the close. That changes how I weigh my own small costs for faith: sleep given up for prayer, a profit refused, mockery borne in silence. Do I count them as losses, or as part of the price of the great triumph?",
+    "reflectionBn": "এক আয়াতে শাস্তির কথা, তাদের জন্য যারা ঈমানের কারণে মু'মিনদের নির্যাতন করেছিল। ঠিক পরের আয়াতে মু'মিনদের জন্য কী অপেক্ষা করছে তার কথা: জান্নাত, যার নিচ দিয়ে বয়ে চলেছে নদী। তারপর একটি রায়: এটাই বিরাট সাফল্য। গর্তের কিনারায় দাঁড়িয়ে কিন্তু ছবিটা উল্টো দেখাচ্ছিল। দর্শকেরা পাশে বসে ছিল, আর ঈমানদারেরা গিয়েছিল আগুনে। আয়াতটি সেই দৃশ্য নিয়ে তর্ক করে না। শুধু জানিয়ে দেয়, শেষটা কোথায় গিয়ে দাঁড়ায়। লোকসানের দিনে সাফল্যের হিসাব হয় না, হয় শেষে। এ কথা আমার নিজের ছোট ছোট ত্যাগের হিসাবও বদলে দেয়: নামাযের জন্য ছেড়ে দেওয়া ঘুম, ফিরিয়ে দেওয়া মুনাফা, চুপচাপ সয়ে যাওয়া ঠাট্টা। এগুলোকে কি আমি লোকসান ধরি, নাকি বিরাট সাফল্যের দামের অংশ?",
+    "pointsEn": [
+      "What have I counted as a loss this year that, measured by this verse, may be part of the price of the great triumph?",
+      "Do my faith and my deeds keep pace with each other, or does one of them carry the other's share?",
+      "When I picture success, whose picture is it: the one seen from the rim of the ditch, or the one this verse draws?",
+      "Which righteous deed have I put off because its reward felt too far away to matter today?",
+      "When I hear of believers suffering for their faith, does this promise move me to pray for them and help them, or only to look on?"
+    ],
+    "pointsBn": [
+      "এ বছর কোন জিনিসকে আমি লোকসান বলে ধরেছি, অথচ এ আয়াতের মাপে সেটা হয়তো বিরাট সাফল্যের দামের অংশ?",
+      "আমার ঈমান আর আমল কি পাশাপাশি চলে, নাকি একটা আরেকটার ভাগের বোঝাও টেনে নিচ্ছে?",
+      "সাফল্যের ছবি যখন মনে আঁকি, সেটা কার আঁকা ছবি? গর্তের কিনারা থেকে দেখা ছবি, নাকি এ আয়াত যে ছবি আঁকে?",
+      "পুরস্কার অনেক দূরে মনে হয় বলে কোন নেক আমলটা আমি পিছিয়ে রেখেছি?",
+      "ঈমানের জন্য মু'মিনদের কষ্ট পাওয়ার খবর শুনলে এ প্রতিশ্রুতি কি আমাকে তাদের জন্য দোয়া করতে আর পাশে দাঁড়াতে নাড়া দেয়, নাকি আমি শুধু তাকিয়ে থাকি?"
+    ],
+    "lessonEn": "Measure success by where things end, not by how they look today: faith joined with righteous deeds leads to the gardens Allah calls the great triumph.",
+    "lessonBn": "আজ কেমন দেখাচ্ছে তা দিয়ে নয়, শেষটা কোথায় গিয়ে দাঁড়ায় তা দিয়ে সাফল্য মাপুন। ঈমানের সাথে নেক আমল মিললে তা পৌঁছে দেয় সেই জান্নাতে, যাকে আল্লাহ বলেছেন বিরাট সাফল্য।"
   }
 };
 

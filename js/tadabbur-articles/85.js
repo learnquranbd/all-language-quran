@@ -595,6 +595,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "85:11": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Fire, the Gardens",
+          "bn": "আগুনের পরে বাগান"
+        },
+        "p": [
+          {
+            "en": "Inna alladhina amanu wa-'amilu al-salihati lahum jannatun tajri min tahtiha al-anharu, dhalika al-fawzu al-kabir: indeed, those who believed and did righteous deeds will have gardens beneath which rivers flow; that is the great triumph. The verse runs to fourteen Arabic words and falls into two parts. The first is a promise opened by inna: a subject, those who believed and did righteous deeds, and what is theirs, lahum, gardens with rivers. The second, after the pause mark, is a verdict of three words passed on that promise.",
+            "bn": "ইন্নাল্লাযীনা আমানূ ওয়া আমিলুস সালিহাতি লাহুম জান্নাতুন তাজরী মিন তাহতিহাল আনহারু, যালিকাল ফাওযুল কাবীর: নিশ্চয়ই যারা ঈমান এনেছে আর নেক আমল করেছে, তাদের জন্য আছে জান্নাত, যার নিচ দিয়ে নদী বয়ে চলে। এটাই বিরাট সাফল্য। আরবিতে আয়াতটি চৌদ্দ শব্দের, আর তার দুটি ভাগ। প্রথম ভাগ ইন্না দিয়ে শুরু হওয়া এক প্রতিশ্রুতি। তাতে আছে কারা, অর্থাৎ যারা ঈমান এনেছে ও নেক আমল করেছে, আর তাদের কী, লাহুম: নদীওয়ালা জান্নাত। দ্বিতীয় ভাগ আসে বিরতির চিহ্নের পরে। সেখানে তিনটি শব্দে ওই প্রতিশ্রুতির উপর একটি রায় দেওয়া হয়েছে।"
+          },
+          {
+            "en": "The verse sits beside 85:10 in the same mould, and that entry is not retold here. Both open with inna alladhina and both run to fourteen words; where 85:10 gave its subjects lahum twice, 85:11 gives a single lahum and then steps back to name what the gift amounts to. The demonstrative dhalika, that, points at what has just been described, the gardens and their rivers. At-Tabari's paraphrase spells it out: this, which is for these believers in the hereafter, is the great success.",
+            "bn": "আয়াতটি ৮৫:১০-এর পাশে একই ছাঁচে বসানো। সে আয়াতের আলোচনা এখানে আবার বলা হবে না। দুটোই শুরু হয়েছে ইন্নাল্লাযীনা দিয়ে, দুটোই চৌদ্দ শব্দের। ৮৫:১০ তার লোকদের কথা বলতে লাহুম এনেছিল দুবার। ৮৫:১১ লাহুম আনে একবার, তারপর একটু সরে দাঁড়িয়ে বলে দেয় এই দানের মূল্য কত। যালিকা মানে ওটা। শব্দটি ইশারা করে এইমাত্র যা বলা হলো তার দিকে, অর্থাৎ জান্নাত আর তার নদী। তাবারী তাঁর ব্যাখ্যায় কথাটা খুলে বলেন: আখিরাতে এই মু'মিনদের জন্য যা আছে, সেটাই বিরাট সাফল্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Set Against the Burning",
+          "bn": "দহনের ঠিক বিপরীতে"
+        },
+        "p": [
+          {
+            "en": "The commentators read the verse first by where it stands. As-Sa'di opens with a sentence about order: having mentioned the punishment of the wrongdoers, He mentioned the reward of the believers. Al-Baghawi says much the same in a few words: then He mentioned what He had prepared for the believers. Neither treats the verse as a new subject. On their reading it is the second half of a pair, so that two outcomes stand in view at once: the one just announced for those who persecuted and did not repent, and this one.",
+            "bn": "তাফসীরকারেরা আয়াতটি প্রথমে পড়েন তার অবস্থান দিয়ে। সা'দী শুরু করেন ক্রমের কথা বলে: যালিমদের শাস্তির কথা বলার পর আল্লাহ মু'মিনদের প্রতিদানের কথা বললেন। বাগাভীও অল্প কথায় প্রায় একই কথা বলেন: তারপর তিনি উল্লেখ করলেন মু'মিনদের জন্য কী প্রস্তুত রেখেছেন। দুজনের কেউই একে নতুন প্রসঙ্গ ধরেন না। তাঁদের পাঠে এটি এক জোড়ার দ্বিতীয় অর্ধেক। ফলে দুটি পরিণাম একসাথে চোখের সামনে থাকে। একটি এইমাত্র ঘোষিত হয়েছে তাদের জন্য, যারা নির্যাতন করেছে আর তাওবা করেনি। অন্যটি এই আয়াতের।"
+          },
+          {
+            "en": "Ibn Kathir makes the contrast explicit. In his Arabic, Allah informs about His believing servants that they will have gardens beneath which rivers flow, abiding in them for ever, unlike what He prepared for His enemies of al-hariq and al-jahim, the burning and the Blaze. Then comes a small link: li-hadha, for this reason, He said, that is the great triumph. On his reading the verdict takes its size from the contrast. The words abiding in them for ever are his gloss; the verse itself does not say them here.",
+            "bn": "ইবন কাসীর বৈপরীত্যটা স্পষ্ট করে দেন। তাঁর আরবি তাফসীরে আছে: আল্লাহ তাঁর মু'মিন বান্দাদের সম্পর্কে জানাচ্ছেন, তাদের জন্য আছে জান্নাত, যার নিচ দিয়ে নদী বয়ে চলে, সেখানে তারা চিরকাল থাকবে। এটা তাঁর শত্রুদের জন্য প্রস্তুত করা হারীক ও জাহীমের, অর্থাৎ দহন ও জ্বলন্ত আগুনের বিপরীত। এরপর তিনি ছোট্ট একটি যোগসূত্র দেন: লি-হাযা, এ কারণেই তিনি বলেছেন, এটাই বিরাট সাফল্য। তাঁর পাঠে রায়টা বড় হয়েছে ওই বৈপরীত্য থেকেই। তবে চিরকাল থাকবে কথাটা তাঁর ব্যাখ্যা। এ আয়াতে শব্দগুলো নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Burned, and Every Believer",
+          "bn": "দগ্ধ মু'মিনেরা, আর সব মু'মিন"
+        },
+        "p": [
+          {
+            "en": "Who are those who believed? At-Tabari answers in two steps. They are those who affirmed the oneness of Allah, and they are these people whom the Companions of the Ditch burned, and others besides them from all the people of tawhid. The first step anchors the promise in the story the surah has just told: the believers who went into the fire are named first among those it covers. The second step opens it outward, so that the verse reaches every person who affirms His oneness.",
+            "bn": "যারা ঈমান এনেছে, তারা কারা? তাবারী উত্তর দেন দুই ধাপে। তারা সেই লোক, যারা আল্লাহর একত্বকে স্বীকার করেছে। তারা হলো সেই সম্প্রদায়, যাদের গর্তওয়ালারা পুড়িয়ে মেরেছিল, আর তাদের বাইরে তাওহীদের অনুসারী সব মানুষ। প্রথম ধাপ প্রতিশ্রুতিটিকে বেঁধে দেয় সূরাটি এইমাত্র যে ঘটনা বলেছে তার সাথে। যে মু'মিনেরা আগুনে গিয়েছিলেন, এ প্রতিশ্রুতির আওতায় তাঁদের নাম আসে সবার আগে। দ্বিতীয় ধাপ দরজাটা বাইরের দিকে খুলে দেয়। ফলে আয়াতটি পৌঁছে যায় এমন প্রত্যেক মানুষের কাছে, যে স্বীকার করে আল্লাহ এক।"
+          },
+          {
+            "en": "Al-Qurtubi's gloss is shorter: ha'ula'i alladhina kanu amanu billah, these who had believed in Allah, that is, affirmed Him and His messengers. His demonstrative these and his past tense, had believed, point back to people already in view, though he does not name them. The Muyassar defines the belief as saddaqu Allaha wa rasulahu, they affirmed Allah and His Messenger ﷺ, and says nothing of the ditch. None of the commentators fetched for this verse limits the promise to the burned; at-Tabari alone says outright that it reaches beyond them.",
+            "bn": "কুরতুবীর ব্যাখ্যা আরও সংক্ষিপ্ত: হা-উলা-ইল্লাযীনা কানূ আমানূ বিল্লাহ, এরা, যারা আল্লাহর প্রতি ঈমান এনেছিল, অর্থাৎ তাঁকে ও তাঁর রাসূলদের সত্য বলে মেনেছিল। তাঁর এরা শব্দটি আর অতীতকাল ঈমান এনেছিল ইশারা করে এমন লোকদের দিকে, যারা আগে থেকেই আলোচনায় আছে। তবে তিনি তাদের নাম নেন না। মুয়াসসার ঈমানের অর্থ করে সাদ্দাকুল্লাহা ওয়া রাসূলাহু: তারা আল্লাহ ও তাঁর রাসূল ﷺ-কে সত্য বলে মেনেছে। গর্তের কথা সেখানে নেই। এ আয়াতের জন্য পড়া তাফসীরগুলোর কোনোটিই প্রতিশ্রুতিটিকে দগ্ধ মু'মিনদের মধ্যে সীমিত রাখে না। আর তাঁদের ছাড়িয়েও যে তা পৌঁছায়, এ কথা খোলাখুলি বলেন তাবারী।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hearts and Limbs Together",
+          "bn": "অন্তর আর অঙ্গ একসাথে"
+        },
+        "p": [
+          {
+            "en": "The verse joins two verbs, amanu and 'amilu, believed and did. As-Sa'di gives each its seat: they believed with their hearts, and did righteous deeds with their limbs. At-Tabari defines the deeds by obedience: they acted in obedience to Allah, followed His command, and refrained from what He forbade them. His definition has two edges, doing and leaving. The Muyassar expands al-salihat to al-a'mal al-salihat, the righteous deeds, and adds nothing more. Each of them keeps the second verb beside the first, and none lets it fall away.",
+            "bn": "আয়াতটি দুটি ক্রিয়াকে জুড়ে দিয়েছে: আমানূ আর আমিলূ, ঈমান এনেছে আর আমল করেছে। সা'দী দুটোর জায়গা ঠিক করে দেন। ঈমান এনেছে অন্তর দিয়ে, নেক আমল করেছে অঙ্গপ্রত্যঙ্গ দিয়ে। তাবারী আমলকে বোঝান আনুগত্য দিয়ে: তারা আল্লাহর আনুগত্যে কাজ করেছে, তাঁর হুকুম মেনেছে, আর যা থেকে তিনি নিষেধ করেছেন তা থেকে বিরত থেকেছে। তাঁর সংজ্ঞার দুটি দিক: করা আর ছাড়া। মুয়াসসার আস-সালিহাতকে খুলে লেখে আল-আমালুস সালিহা, নেক কাজসমূহ। এর বেশি কিছু যোগ করে না। তিনজনই দ্বিতীয় ক্রিয়াটিকে প্রথমটির পাশে রাখেন। কেউ সেটাকে বাদ পড়তে দেন না।"
+          },
+          {
+            "en": "The pairing of belief and deeds is common in the Qur'an. The exact opening of this verse, inna alladhina amanu wa-'amilu al-salihati lahum jannat, occurs by a search of the Arabic text in one other verse, 31:8, where the gardens are named gardens of bliss. Here it follows 85:8, which named faith as the only charge against the believers. In our reading, that is worth a pause: a faith that cost its holders their lives is described in the same two words as the faith of anyone who believes and acts on it in quieter days.",
+            "bn": "ঈমান আর আমলের এই জোড় কুরআনে বহুবার এসেছে। তবে এ আয়াতের হুবহু শুরুটা, ইন্নাল্লাযীনা আমানূ ওয়া আমিলুস সালিহাতি লাহুম জান্নাত, আরবি পাঠে খুঁজলে আর একটিমাত্র আয়াতে পাওয়া যায়: ৩১:৮। সেখানে জান্নাতের নাম নিয়ামতে ভরা জান্নাত। এখানে আয়াতটি এসেছে ৮৫:৮-এর পরে, যেখানে বলা হয়েছে মু'মিনদের বিরুদ্ধে অভিযোগ ছিল একটাই, তাদের ঈমান। আমাদের পাঠে এখানে একটু থামার মতো কথা আছে। যে ঈমানের দাম তার ধারকেরা দিয়েছিলেন প্রাণ দিয়ে, সেটাকেও বলা হয়েছে সেই দুই শব্দেই, যা দিয়ে বলা হয় শান্ত দিনে ঈমান এনে সে অনুযায়ী চলা যেকোনো মানুষের কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Orchards and What Runs Beneath",
+          "bn": "বাগান, আর তার নিচের ধারা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari and al-Qurtubi both gloss jannat as basatin, orchards or planted gardens. At-Tabari places them and fills the rivers in a single sentence: for them, in the hereafter, with Allah, are orchards beneath which flow the rivers, and wine, milk and honey. He does not stop to describe each of them; he lists them, and moves on to the verdict. The phrase with Allah, 'inda Allah, is his addition; in our reading it places the reward beyond the reach of any persecutor.",
+            "bn": "তাবারী ও কুরতুবী দুজনেই জান্নাতের অর্থ করেন বাসাতীন, অর্থাৎ গাছপালায় ভরা বাগান। তাবারী এক বাক্যেই জায়গাটা দেখিয়ে দেন আর নদীগুলোর কথা বলেন: তাদের জন্য আখিরাতে আল্লাহর কাছে আছে বাগান, যার নিচ দিয়ে বয়ে চলে নদী, আর মদ, দুধ ও মধু। প্রত্যেকটির বর্ণনায় তিনি থামেন না। শুধু নামগুলো বলে রায়ের দিকে এগিয়ে যান। আল্লাহর কাছে, ইন্দাল্লাহ, কথাটা তাঁর সংযোজন। আমাদের পাঠে কথাটা প্রতিদানকে রাখে এমন জায়গায়, যেখানে কোনো নির্যাতনকারীর হাত পৌঁছায় না।"
+          },
+          {
+            "en": "Al-Qurtubi describes the four rivers in the wording of 47:15, which that entry treats in full: water that does not go stale, milk whose taste does not change, wine delicious to those who drink it, and rivers of purified honey. The Muyassar answers a different question, the question of what the rivers run beneath. Its paraphrase reads: gardens beneath whose palaces and trees the rivers flow. Three commentators, then, three emphases: at-Tabari names what flows, al-Qurtubi describes it, and the Muyassar places it.",
+            "bn": "কুরতুবী চারটি নদীর বর্ণনা দেন ৪৭:১৫ আয়াতের ভাষায়, যার পূর্ণ আলোচনা সেই আয়াতের লেখায় আছে: এমন পানি যা কখনো বাসি হয় না, এমন দুধ যার স্বাদ বদলায় না, পানকারীদের জন্য সুস্বাদু মদ, আর পরিশোধিত মধুর নদী। মুয়াসসার উত্তর দেয় অন্য একটি প্রশ্নের: নদীগুলো কিসের নিচ দিয়ে বয়ে যায়? তার ব্যাখ্যায় আছে: এমন জান্নাত, যার প্রাসাদ ও গাছের নিচ দিয়ে নদী বয়ে চলে। তাহলে তিনজন তাফসীরকার, তিন রকম জোর। তাবারী বলেন কী বয়ে যায়, কুরতুবী তার বর্ণনা দেন, আর মুয়াসসার দেখায় কোথায় বয়ে যায়।"
+          },
+          {
+            "en": "The promise itself is familiar. A search of the Arabic text finds tajri min tahtiha al-anhar, rivers flow beneath it, word for word in 34 verses. A reader who knows the Qur'an has met these gardens many times before reaching Surat al-Buruj. What is distinctive about this verse lies less in the picture than in the three words that close it, and in the place where they are spoken: straight after a fire that consumed believers, and a sentence of burning on those who lit it.",
+            "bn": "প্রতিশ্রুতিটা নিজে পরিচিত। আরবি পাঠে খুঁজলে তাজরী মিন তাহতিহাল আনহার, যার নিচ দিয়ে নদী বয়ে চলে, হুবহু এই শব্দে পাওয়া যায় ৩৪টি আয়াতে। কুরআন যিনি পড়েন, সূরা বুরূজে পৌঁছানোর আগেই এই জান্নাতের সাথে তাঁর বহুবার দেখা হয়ে গেছে। এ আয়াতের বিশেষত্ব তাই ছবিতে ততটা নয়। বিশেষত্ব শেষের তিনটি শব্দে, আর সেগুলো কোথায় বলা হলো তাতে। ঠিক এমন এক আগুনের পরে, যা মু'মিনদের গ্রাস করেছিল, আর যারা সে আগুন জ্বেলেছিল তাদের উপর দহনের রায়ের পরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kabir Here, 'Azim Elsewhere",
+          "bn": "এখানে কাবীর, অন্যত্র আযীম"
+        },
+        "p": [
+          {
+            "en": "A search of the Arabic text finds al-fawz al-kabir, the great triumph, in this verse only. The usual phrase is al-fawz al-'azim, the immense triumph, which closes 13 verses, among them 4:13, 9:72, 61:12 and 64:9; fawzan 'aziman, an immense triumph, comes in three more, 4:73, 33:71 and 48:5. Twice the Qur'an says al-fawz al-mubin, the clear triumph, at 6:16 and 45:30. So the closing words of 85:11 are found nowhere else in the Book.",
+            "bn": "আরবি পাঠে খুঁজলে আল-ফাওযুল কাবীর, বিরাট সাফল্য, পাওয়া যায় কেবল এই আয়াতে। প্রচলিত বাক্যাংশ হলো আল-ফাওযুল আযীম, মহাসাফল্য। এটি এসেছে ১৩টি আয়াতের শেষে, যেমন ৪:১৩, ৯:৭২, ৬১:১২ ও ৬৪:৯। ফাওযান আযীমা, এক মহাসাফল্য, এসেছে আরও তিনটি আয়াতে: ৪:৭৩, ৩৩:৭১ ও ৪৮:৫। দুবার কুরআন বলেছে আল-ফাওযুল মুবীন, সুস্পষ্ট সাফল্য: ৬:১৬ ও ৪৫:৩০ আয়াতে। অর্থাৎ ৮৫:১১-এর শেষ শব্দগুলো গোটা কিতাবে আর কোথাও নেই।"
+          },
+          {
+            "en": "The commentators fetched here treat the two words as one meaning. Al-Qurtubi glosses al-kabir as al-'azim and adds alladhi la fawza yushbihuh, the triumph that no other triumph resembles. The Muyassar simply writes al-fawz al-'azim in its paraphrase. None of the commentaries consulted for this verse remarks on why kabir appears here and nowhere else, and this entry does not supply a reason of its own. What can be said is what the count shows: the verse closes on a word chosen once.",
+            "bn": "এখানে পড়া তাফসীরকারেরা দুটি শব্দকে একই অর্থে নেন। কুরতুবী আল-কাবীরের অর্থ করেন আল-আযীম, আর যোগ করেন: আল্লাযী লা ফাওযা ইউশবিহুহু, এমন সাফল্য যার মতো আর কোনো সাফল্য নেই। মুয়াসসার তার ব্যাখ্যায় সরাসরি লিখে দেয় আল-ফাওযুল আযীম। এ আয়াতের জন্য পড়া কোনো তাফসীরই বলে না কেন এখানে কাবীর এসেছে আর অন্য কোথাও আসেনি। এই লেখাও নিজের থেকে কোনো কারণ বানিয়ে দেবে না। শুধু এটুকু বলা যায়, গণনা যা দেখায়: আয়াতটি শেষ হয়েছে এমন এক বাক্যাংশে, যা কুরআনে একবারই এসেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Was Sought, What Was Found",
+          "bn": "যা চাওয়া হয়েছিল, যা মিলল"
+        },
+        "p": [
+          {
+            "en": "At-Tabari defines the triumph by what the believers were after. It is al-zafar al-kabir, the great success, in what they sought and strove for through their faith in Allah in this world, and through doing there what Allah commanded them and was pleased with from them. His sentence ties the gardens back to the deeds of the earlier clause: what was pursued in this world is what is obtained in the next. Success, in his wording, means reaching the very thing that was sought.",
+            "bn": "তাবারী সাফল্যকে বোঝান মু'মিনেরা যা চেয়েছিল তা দিয়ে। এটা আয-যাফারুল কাবীর, বিরাট সফলতা, সেই জিনিসে যা তারা দুনিয়াতে আল্লাহর প্রতি ঈমানের মাধ্যমে চেয়েছিল ও খুঁজেছিল, আর দুনিয়াতে আল্লাহ যা হুকুম করেছেন এবং তাদের থেকে যা পছন্দ করেছেন তা পালনের মাধ্যমে। তাঁর বাক্যটি জান্নাতকে আবার বেঁধে দেয় আগের অংশের আমলের সাথে। দুনিয়াতে যার পেছনে ছোটা হয়েছিল, আখিরাতে সেটাই হাতে আসে। তাঁর ভাষায় সাফল্য মানে যে জিনিসের দিকে হাত বাড়ানো হয়েছিল, সেটা পেয়ে যাওয়া।"
+          },
+          {
+            "en": "As-Sa'di puts the weight elsewhere. The great triumph, he writes, is the one by which success is gained in the pleasure of Allah and the abode of His honour, dar karamatih. For him the gardens matter as the house of One who is pleased, and the pleasure comes first in his sentence. The two readings do not contradict each other. At-Tabari looks at the triumph from the side of the believers who sought it; as-Sa'di looks at it from the side of the Lord who grants it, and names His pleasure as its heart.",
+            "bn": "সা'দী জোর দেন অন্য জায়গায়। তিনি লেখেন, বিরাট সাফল্য সেটাই, যার মাধ্যমে আল্লাহর সন্তুষ্টি আর তাঁর সম্মানের আবাস, দারু কারামাতিহী, লাভ করা যায়। তাঁর কাছে জান্নাতের মূল্য এই যে সেটা এমন একজনের ঘর, যিনি সন্তুষ্ট। তাঁর বাক্যে সন্তুষ্টির কথা আসে আগে। দুটি পাঠ পরস্পরবিরোধী নয়। তাবারী সাফল্যকে দেখেন মু'মিনদের দিক থেকে, যারা তা চেয়েছিল। সা'দী দেখেন রবের দিক থেকে, যিনি তা দান করেন, আর তাঁর সন্তুষ্টিকেই বলেন এর প্রাণ।"
+          },
+          {
+            "en": "What follows is our own reading, not a commentator's. At the rim of the ditch, by any worldly count, the believers lost: they were the ones in the fire, and the others sat and watched. The verse does not dispute the scene; it names a different end to it and calls that end the great triumph. A reader may take from this that success is measured at the close of the matter, not at its most visible moment. The verse describes what that story describes and the reward it names; it licenses nothing against any living person or community.",
+            "bn": "এর পরের কথাগুলো আমাদের নিজেদের পাঠ, কোনো তাফসীরকারের নয়। গর্তের কিনারায় দুনিয়ার যেকোনো হিসাবে মু'মিনেরাই হেরেছিলেন। আগুনে গিয়েছিলেন তাঁরা, আর অন্যরা বসে বসে দেখছিল। আয়াতটি সেই দৃশ্য অস্বীকার করে না। বরং তার ভিন্ন এক পরিণামের কথা বলে, আর সেই পরিণামকেই বলে বিরাট সাফল্য। পাঠক এখান থেকে বুঝে নিতে পারেন, সাফল্য মাপা হয় ব্যাপারটা শেষ হলে, তা সবচেয়ে চোখে পড়ার মুহূর্তে নয়। আয়াতটি সেই কাহিনির বর্ণনা আর তার ঘোষিত প্রতিদানের কথাই বলে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এটি দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reading On Toward the Throne",
+          "bn": "আরশের দিকে পড়তে পড়তে"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it, and none reports an occasion of revelation; this entry reads it by its placement. Al-Baghawi files under this verse his note on where the oath that opened the surah finds its answer, and the entry on 85:1 sets that question out in full, so it is not repeated here. Ma'arif al-Qur'an's commentary covering 85:10 to 85:19 speaks of 85:10 alone and says nothing on this verse.",
+            "bn": "এ আয়াতের জন্য পড়া কোনো তাফসীর এর সাথে কোনো হাদীস যুক্ত করেনি, আর কোনোটিতে নাযিলের কোনো প্রেক্ষাপটও বর্ণিত হয়নি। তাই এ লেখা আয়াতটি পড়েছে তার অবস্থান দিয়ে। সূরার শুরুর শপথের জবাব কোথায়, এ নিয়ে বাগাভী তাঁর মন্তব্যটি রেখেছেন এই আয়াতের অধীনে। সেই প্রশ্নের পূর্ণ আলোচনা আছে ৮৫:১ আয়াতের লেখায়, তাই এখানে আবার বলা হলো না। মাআরিফুল কুরআনের যে আলোচনা ৮৫:১০ থেকে ৮৫:১৯ পর্যন্ত জুড়ে আছে, তাতে কথা শুধু ৮৫:১০ নিয়ে। এ আয়াত নিয়ে সেখানে কিছু নেই।"
+          },
+          {
+            "en": "After the promise the surah turns to Allah Himself. 85:12 declares that the seizing of your Lord is severe, and 85:13 that it is He who begins creation and repeats it. Then come the two names of 85:14, the Forgiving, the Loving, set out in their own entry, and the Throne of 85:15. The abridged English of Ibn Kathir heads this whole stretch with one title that pairs the reward of the righteous with the harsh seizing of Allah's enemies. Read in order, the passage moves from the reward to the One who gives it.",
+            "bn": "প্রতিশ্রুতির পরে সূরাটি ফিরে যায় আল্লাহর নিজের কথায়। ৮৫:১২ ঘোষণা করে, তোমার রবের পাকড়াও বড় কঠিন। ৮৫:১৩ বলে, তিনিই সৃষ্টির সূচনা করেন, আবার তার পুনরাবৃত্তি ঘটান। তারপর আসে ৮৫:১৪-এর দুটি নাম, ক্ষমাশীল ও প্রেমময়, যার আলোচনা আছে আলাদা লেখায়। তারপর ৮৫:১৫-এর আরশ। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ এই পুরো অংশের একটাই শিরোনাম দেয়: নেককারদের প্রতিদান, আর আল্লাহর শত্রুদের কঠোর পাকড়াও। ক্রম ধরে পড়লে অংশটি প্রতিদান থেকে এগিয়ে যায় প্রতিদানদাতার দিকে।"
+          },
+          {
+            "en": "For a reader today the verse asks a plain question about how success is counted. The ledger it keeps has two columns, faith in the heart and deeds of the limbs, and its total is announced only at the end. On our reading, a day of loss for the sake of faith does not appear in that ledger as a loss. The verse does not promise that such days will be few or light. It promises gardens, rivers and a verdict, and leaves the reader to decide which reckoning to live by.",
+            "bn": "আজকের পাঠকের কাছে আয়াতটি একটা সোজা প্রশ্ন রাখে: সাফল্যের হিসাব কীভাবে হয়? এ হিসাবের খাতায় দুটি ঘর: অন্তরের ঈমান আর অঙ্গের আমল। মোট যোগফল ঘোষণা হয় একেবারে শেষে। আমাদের পাঠে, ঈমানের জন্য লোকসানের যে দিন, সে খাতায় তা লোকসান হিসেবে লেখা হয় না। আয়াতটি এমন কথা দেয় না যে এমন দিন কম আসবে বা হালকা হবে। কথা দেয় জান্নাতের, নদীর, আর একটি রায়ের। কোন হিসাব ধরে জীবন চালাবেন, সে সিদ্ধান্ত পাঠকের হাতে।"
+          }
+        ]
+      }
+    ]
+  },
   "85:14": {
     "sections": [
       {
