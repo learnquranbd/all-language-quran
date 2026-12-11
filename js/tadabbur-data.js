@@ -56163,6 +56163,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Guard your remembrance of Allah, for it is what Satan takes first; hold this verse up to your own heart instead of using it as a label for others.",
     "lessonBn": "আল্লাহর জিকির আগলে রাখুন, কারণ শয়তান প্রথমে এটাই কেড়ে নেয়। আর এ আয়াতকে অন্যের গায়ে লাগানোর তকমা না বানিয়ে নিজের অন্তরের সামনে ধরুন।"
+  },
+  "60:6": {
+    "reflectionEn": "The surah has already shown Ibrahim and those with him: their clear break with what their people worshipped, and their prayer of reliance on Allah. Now the model is held up a second time, and this time the verse names who will take it: whoever hopes for Allah and the Last Day. That is an honest condition. Standing clear of what your people hold dear is not easy, and the verse does not pretend it is. What makes the heavy thing light is what you are hoping for. Then a closing line: whoever turns away, Allah is the Free of need, the Praised. My turning costs Him nothing. So I ask what my hope is fixed on, and whether it is strong enough to carry what the model asks.",
+    "reflectionBn": "ইবরাহীম ও তাঁর সঙ্গীদের কথা সূরা আগেই শুনিয়েছে। নিজের লোকেরা যার ইবাদত করত, তা থেকে তাঁরা পরিষ্কারভাবে সরে দাঁড়িয়েছিলেন, তারপর আল্লাহর উপর ভরসার দোয়া করেছিলেন। এবার সেই আদর্শ দ্বিতীয়বার সামনে আনা হলো, আর এবার আয়াত বলে দিল কে তা গ্রহণ করবে: যে আল্লাহ ও শেষ দিবসের আশা রাখে। শর্তটা সৎ। আপন লোকদের প্রিয় জিনিস থেকে আলাদা হয়ে দাঁড়ানো সহজ নয়, আয়াতও সহজ বলে ভান করে না। ভারী কাজকে হালকা করে দেয় সেই জিনিস, যার আশায় আপনি আছেন। শেষে ছোট্ট এক বাক্য: কেউ মুখ ফিরিয়ে নিলে আল্লাহ তো অমুখাপেক্ষী, প্রশংসিত। আমার মুখ ফেরানোয় তাঁর কিছুই যায় আসে না। তাই নিজেকে জিজ্ঞেস করি, আমার আশা আসলে কিসের উপর বাঁধা? আদর্শ যা চায়, সে ভার বইবার মতো জোর কি সেই আশার আছে?",
+    "pointsEn": [
+      "The people whose example I actually follow: what are they hoping for, and is it what I say I hope for?",
+      "Where is it hardest for me to be clear about my faith in front of my own family, and what would make it lighter?",
+      "Does my hope in Allah and the Last Day change what I find heavy, or does it live only in my words?",
+      "When I turn from something Allah asked of me, do I quietly behave as if it costs Him and not me?",
+      "Whose example have I been copying by habit, without ever choosing it?"
+    ],
+    "pointsBn": [
+      "যাঁদের দেখে আমি আসলে চলি, তাঁরা কিসের আশা করেন? আমি মুখে যার আশার কথা বলি, তা কি একই জিনিস?",
+      "নিজের পরিবারের সামনে ঈমানের ব্যাপারে স্পষ্ট থাকা আমার কাছে কোথায় সবচেয়ে কঠিন লাগে? কী থাকলে কাজটা হালকা হতো?",
+      "আল্লাহ ও শেষ দিবসের প্রতি আমার আশা কি আমার কাছে ভারী জিনিসগুলোকে হালকা করে, নাকি সে আশা শুধু মুখের কথায় থাকে?",
+      "আল্লাহ যা চেয়েছেন তা থেকে মুখ ফেরালে আমি কি মনে মনে এমন আচরণ করি, যেন ক্ষতিটা তাঁর, আমার নয়?",
+      "কার দৃষ্টান্ত আমি না বেছেই শুধু অভ্যাসের বশে অনুসরণ করে চলেছি?"
+    ],
+    "lessonEn": "Hope fixed on Allah and the Last Day is what makes the prophets' hard example bearable; whoever turns from it harms only himself, for Allah needs no one and is praised.",
+    "lessonBn": "আল্লাহ ও শেষ দিবসের উপর আশা বাঁধা থাকলে নবীদের কঠিন আদর্শও বহন করা যায়। যে মুখ ফেরায় সে নিজেরই ক্ষতি করে, কারণ আল্লাহ কারও মুখাপেক্ষী নন, তিনি প্রশংসিত।"
   }
 };
 

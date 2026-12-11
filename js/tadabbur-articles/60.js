@@ -467,6 +467,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "60:6": {
+    "sections": [
+      {
+        "h": {
+          "en": "Held Up a Second Time",
+          "bn": "দ্বিতীয়বার সামনে আনা আদর্শ"
+        },
+        "p": [
+          {
+            "en": "Laqad kana lakum fihim uswatun hasanah: there has certainly been for you in them an excellent pattern. The verse is nineteen words in Arabic, and it closes the passage on Ibrahim (AS) that began at 60:4. There the model was set out at length: the open break of Ibrahim and those with him from their people's worship, the one saying of his that is not to be copied, and the prayer of reliance that runs on into 60:5. Here the same word uswa returns, now with a condition attached to it and a warning after it.",
+            "bn": "লাকাদ কানা লাকুম ফীহিম উসওয়াতুন হাসানাহ: নিশ্চয়ই তাদের মধ্যে তোমাদের জন্য উত্তম আদর্শ রয়েছে। আরবিতে আয়াতটি উনিশ শব্দের। ৬০:৪ থেকে ইবরাহীম (আঃ)-কে নিয়ে যে আলোচনা শুরু হয়েছিল, এ আয়াতে তা শেষ হয়। সেখানে আদর্শটা খুলে বলা হয়েছিল বিস্তারিতভাবে। ইবরাহীম ও তাঁর সঙ্গীরা নিজেদের লোকদের উপাসনা থেকে প্রকাশ্যে সম্পর্ক ছিন্ন করেছিলেন। তাঁর একটি কথাকে অনুসরণের বাইরে রাখা হয়েছিল। আর ভরসার যে দোয়া, তা গড়িয়ে গেছে ৬০:৫ পর্যন্ত। এখানে উসওয়া শব্দটি আবার ফিরে আসে, এবার সঙ্গে একটি শর্ত আর পেছনে একটি সতর্কবাণী নিয়ে।"
+          },
+          {
+            "en": "The surah's order shows why the words land where they do. Al-Mumtahanah opened at 60:1 with the ban on taking Allah's enemies as allies and the secret letter sent toward Makkah. The Ibrahim passage gave that ban a face. This verse turns the face back toward the listener: the model was for you, and for a particular kind of you. Straight after it, 60:7 opens a door of hope that affection may yet come between the believers and some of those they now opposed. The verse is the hinge between the two.",
+            "bn": "শব্দগুলো ঠিক এখানে কেন, সূরার বিন্যাস থেকেই তা বোঝা যায়। আল-মুমতাহিনা শুরু হয়েছিল ৬০:১ আয়াতে, আল্লাহর শত্রুদের বন্ধু না বানানোর নিষেধ আর মক্কার দিকে পাঠানো গোপন চিঠির ঘটনা দিয়ে। ইবরাহীমের আলোচনা সেই নিষেধকে একটা চেহারা দিয়েছে। এ আয়াত সেই চেহারাটা শ্রোতার দিকে ঘুরিয়ে দেয়: আদর্শটা তোমাদেরই জন্য, তবে তোমাদের মধ্যে বিশেষ এক ধরনের মানুষের জন্য। ঠিক এর পরেই ৬০:৭ আশার দরজা খোলে: ঈমানদাররা এখন যাদের বিপক্ষে, তাদের কারও সঙ্গে হয়তো একদিন ভালোবাসা তৈরি হবে। আয়াতটি তাই দুই পর্বের মাঝের জোড়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why the Model Comes Twice",
+          "bn": "আদর্শের কথা কেন দুবার"
+        },
+        "p": [
+          {
+            "en": "The commentators ask the obvious question: why repeat what 60:4 has just said? Ibn Kathir's answer is emphasis. This, he writes, confirms what came before, and the exception made before applies here as well, because the model affirmed here is the first one itself. On his reading the verse offers no second or wider model. The same pattern, with Ibrahim's saying to his father still left out of it, is simply pressed home a second time.",
+            "bn": "তাফসীরকারেরা স্বাভাবিক প্রশ্নটাই তোলেন: ৬০:৪ যা এইমাত্র বলেছে, তা আবার কেন? ইবন কাসীরের জবাব, জোর দেওয়ার জন্য। তাঁর ভাষায়, এ আগের কথারই দৃঢ় পুনরুক্তি। আগে যে ব্যতিক্রম করা হয়েছিল, তা এখানেও খাটে, কারণ এখানে যে আদর্শের কথা বলা হলো তা হুবহু আগেরটাই। তাঁর পাঠে এ আয়াতে দ্বিতীয় বা আরও বড় কোনো আদর্শ নেই। পিতাকে বলা ইবরাহীমের সেই কথাটি বাইরে রেখেই একই আদর্শকে দ্বিতীয়বার জোর দিয়ে বলা হয়েছে।"
+          },
+          {
+            "en": "Al-Qurtubi first says what the model consists of here: disavowal of the disbelievers. He then records two explanations of the repetition, each under the words it is said. One is that it was repeated for emphasis. The other is that the second verse came down some time after the first, and he adds: how many repetitions of this kind there are in the Qur'an. He sets the two side by side and does not choose between them.",
+            "bn": "কুরতুবী প্রথমে বলে দেন, এখানে আদর্শটা কিসে: কাফিরদের থেকে সম্পর্কমুক্তির ঘোষণায়। তারপর পুনরাবৃত্তির দুটি ব্যাখ্যা তিনি আনেন, দুটোই 'বলা হয়' দিয়ে। একটি হলো, জোর দেওয়ার জন্য কথাটা আবার বলা হয়েছে। অন্যটি হলো, দ্বিতীয় আয়াতটি প্রথমটির কিছুকাল পরে নাযিল হয়েছে। সঙ্গে তিনি যোগ করেন: কুরআনে এ ধরনের পুনরাবৃত্তি কতই না বেশি! দুটিকে তিনি পাশাপাশি রাখেন, কোনোটিকে বেছে নেন না।"
+          },
+          {
+            "en": "As-Sa'di frames it differently again. Then He repeated the urging to follow them, he writes, so for him the second mention is a renewed call to act rather than a restatement of fact. Three answers are on the record, then: an emphasis that carries the earlier exception with it, a later revelation that reuses the wording, and a fresh urging. The fetched texts do not rank them, and this article leaves them side by side. Each one sends the listener back to look at the model again.",
+            "bn": "সা'দী বিষয়টা দেখেন আরেক দিক থেকে। তাঁর ভাষায়, এরপর আল্লাহ তাঁদের অনুসরণের তাগিদ আবার দিলেন। তাঁর কাছে দ্বিতীয় উল্লেখটা তাই তথ্যের পুনরাবৃত্তি নয়, কাজের দিকে নতুন ডাক। তাহলে তিনটি জবাব পাওয়া গেল। একটি জোর দেওয়া, যার সঙ্গে আগের ব্যতিক্রমও চলে আসে। একটি পরে নাযিল হওয়া, যেখানে একই শব্দ আবার এসেছে। আর একটি নতুন তাগিদ। যে তাফসীরগুলো পড়া হয়েছে, সেগুলো এদের মধ্যে কোনো ক্রম বেঁধে দেয় না, এ লেখাও তিনটিকে পাশাপাশি রেখে দেয়। প্রতিটিই শ্রোতাকে আদর্শের দিকে আবার তাকাতে বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whom 'In Them' Gathers",
+          "bn": "'তাদের মধ্যে' বলতে কারা"
+        },
+        "p": [
+          {
+            "en": "Fihim, in them, gathers the people of 60:4 into one pronoun. Al-Muyassar and al-Baghawi read it plainly as Ibrahim and those with him, and al-Muyassar calls the model a praiseworthy example, qudwa hamida. At-Tabari also glosses uswa as qudwa, an example to follow, and widens the circle: Ibrahim and those with him of the prophets and messengers. Al-Qurtubi writes: in Ibrahim and those with him of the prophets and the awliya', the friends of Allah.",
+            "bn": "ফীহিম, অর্থাৎ তাদের মধ্যে। ৬০:৪-এর মানুষগুলোকে এই একটি সর্বনাম এক জায়গায় জড়ো করে। মুয়াসসার ও বাগাভী সোজাসুজি পড়েন: ইবরাহীম ও তাঁর সঙ্গীরা। মুয়াসসার আদর্শটাকে বলেন কুদওয়া হামীদা, প্রশংসনীয় দৃষ্টান্ত। তাবারীও উসওয়ার অর্থ করেন কুদওয়া, অনুসরণযোগ্য দৃষ্টান্ত, তবে পরিধিটা বাড়িয়ে দেন: ইবরাহীম ও তাঁর সঙ্গে থাকা নবী-রাসূলগণ। কুরতুবী লেখেন: ইবরাহীম ও তাঁর সঙ্গে থাকা নবীগণ ও আউলিয়া, অর্থাৎ আল্লাহর বন্ধুরা।"
+          },
+          {
+            "en": "So the commentators differ on how far the pronoun reaches: to Ibrahim and his company, to the prophets and messengers with him, or to prophets and friends of Allah together. Who exactly those with him were is a question 60:4 already takes up, with the readings on the record there, and it is not reopened here. What this verse adds is that the pattern is plural. The listener is not asked to copy one man's resolve in isolation, but to stand in a line of people who stood the same way.",
+            "bn": "সর্বনামটি কত দূর পর্যন্ত যায়, তা নিয়ে তাই তাফসীরকারদের মধ্যে ভিন্নতা আছে। কারও মতে ইবরাহীম ও তাঁর দল, কারও মতে তাঁর সঙ্গী নবী-রাসূলগণ, কারও মতে নবী ও আল্লাহর বন্ধুরা একসঙ্গে। তাঁর সঙ্গীরা ঠিক কারা ছিলেন, সে প্রশ্ন ৬০:৪ আয়াতের আলোচনায় এসেছে, মতগুলোও সেখানেই আছে। এখানে তা আবার খোলা হচ্ছে না। এ আয়াত যা যোগ করে তা হলো, আদর্শটা বহুবচনে। শ্রোতাকে একা একজন মানুষের দৃঢ়তা নকল করতে বলা হচ্ছে না। বলা হচ্ছে, যাঁরা একইভাবে দাঁড়িয়েছিলেন, তাঁদের সারিতে এসে দাঁড়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "For Whoever Hopes",
+          "bn": "যে আশা রাখে, তার জন্য"
+        },
+        "p": [
+          {
+            "en": "Li-man kana yarju Allaha wa-l-yawma l-akhir: for whoever hopes for Allah and the Last Day. Al-Baghawi reads the phrase grammatically as a badal from lakum, a restatement of the you: the model is for you, that is, for whoever hopes. The verse therefore does not hand the pattern to everyone who hears it; it names the hearer it is meant for. Ibn Kathir calls the phrase a stirring, tahyij, toward the model, aimed at everyone who affirms Allah and the Return.",
+            "bn": "লিমান কানা ইয়ারজুল্লাহা ওয়াল ইয়াওমাল আখির: যে আল্লাহ ও শেষ দিবসের আশা রাখে, তার জন্য। বাগাভী ব্যাকরণের দিক থেকে একে লাকুম শব্দের বদল ধরেন, মানে 'তোমাদের' কথাটাকেই নতুন করে বলা। আদর্শটা তোমাদের জন্য, অর্থাৎ যে আশা রাখে তার জন্য। আয়াত তাই আদর্শটি সব শ্রোতার হাতে তুলে দিচ্ছে না, বলে দিচ্ছে এটা কার জন্য। ইবন কাসীর এ অংশকে বলেন তাহয়ীজ, অর্থাৎ আদর্শের দিকে উসকে দেওয়া। আল্লাহ ও পরকালে ফেরাকে যে-ই স্বীকার করে, এ ডাক তার সবার প্রতি।"
+          },
+          {
+            "en": "What is hoped for is spelled out in different ways. At-Tabari: whoever among you hopes to meet Allah, hopes for the reward of Allah, and hopes for safety on the Last Day. Al-Muyassar: whoever longs for good from Allah in this world and the Hereafter. At-Tabari's reading looks toward the meeting and what follows it; al-Muyassar's lets the hope take in good in this life as well. Both make the hope concrete enough to be weighed against what following the model will cost.",
+            "bn": "কিসের আশা, তা একাধিকভাবে খুলে বলা হয়েছে। তাবারী বলেন: তোমাদের মধ্যে যে আল্লাহর সাক্ষাৎ, আল্লাহর প্রতিদান আর শেষ দিবসে মুক্তির আশা রাখে। মুয়াসসার বলেন: যে দুনিয়া ও আখিরাতে আল্লাহর কাছ থেকে কল্যাণের আকাঙ্ক্ষা করে। তাবারীর পাঠের দৃষ্টি সাক্ষাৎ আর তার পরের দিকে। মুয়াসসারের পাঠ এ জীবনের কল্যাণকেও আশার মধ্যে রাখে। দুটোই আশাকে এতটা স্পষ্ট করে দেয় যে আদর্শ অনুসরণের দামের সঙ্গে তাকে মেপে দেখা যায়।"
+          },
+          {
+            "en": "Al-Baghawi gives the verb another colour. Having called the phrase a badal, he explains that the model is for whoever fears Allah and fears the punishment of the Hereafter. So the same word yarju is glossed with hope by at-Tabari and al-Muyassar and with fear by al-Baghawi, and the fetched texts leave both on the page. The phrase also appears, word for word, in 33:21, where the excellent model is the Messenger of Allah ﷺ. That verse is noted here only as the parallel.",
+            "bn": "বাগাভী ক্রিয়াটিতে আরেক রং দেন। বদলের কথা বলার পর তিনি ব্যাখ্যা করেন: এ আদর্শ তার জন্য, যে আল্লাহকে ভয় করে এবং আখিরাতের শাস্তিকে ভয় করে। ফলে একই ইয়ারজু শব্দের অর্থ তাবারী ও মুয়াসসার করেছেন আশা দিয়ে, বাগাভী করেছেন ভয় দিয়ে। যে তাফসীরগুলো পড়া হয়েছে, সেগুলো দুটোকেই রেখে দেয়। হুবহু একই বাক্যাংশ আছে ৩৩:২১ আয়াতেও, যেখানে উত্তম আদর্শ হলেন আল্লাহর রাসূল ﷺ। সে আয়াতের কথা এখানে কেবল সমান্তরাল হিসেবে উল্লেখ করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Heavy Grows Light",
+          "bn": "ভারী যখন হালকা হয়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di puts the condition to work. Not everyone, he writes, finds this model easy; it is made easy only for whoever hopes for Allah and the Last Day. Faith and counting on the reward, he explains, make every hardship easy for a servant and make every large thing seem small to him. They also oblige him to follow Allah's righteous servants, the prophets and the messengers, all the more, because he sees himself as needing that to the utmost degree.",
+            "bn": "সা'দী শর্তটিকে কাজে লাগান। তিনি লেখেন, এ আদর্শ সবার জন্য সহজ নয়। সহজ কেবল তার জন্য, যে আল্লাহ ও শেষ দিবসের আশা রাখে। তাঁর ব্যাখ্যায়, ঈমান আর প্রতিদানের প্রত্যাশা বান্দার কাছে সব কঠিনকে সহজ করে দেয়, সব বেশিকে কম করে দেখায়। আল্লাহর নেক বান্দা, নবী ও রাসূলদের আরও বেশি করে অনুসরণ তার উপর জরুরি করে দেয়। কারণ সে নিজেকে এর চরম মুখাপেক্ষী বলে দেখে।"
+          },
+          {
+            "en": "Read this way, the clause names what makes the model possible, not only whom it is for. The model of 60:4 asks a believer to stand clear of what his own people worship, and the commentators knew what that meant in practice. Al-Baghawi relays from Muqatil that when Allah commanded the believers to hold the disbelievers as enemies, they showed open enmity and disavowal to their idolater relatives. Al-Qurtubi records that when this came down the Muslims took their idolater relatives as enemies, that Allah knew how deeply they felt it, and that 60:7 came down. That verse is its own subject.",
+            "bn": "এভাবে পড়লে শর্তটা শুধু বলে না আদর্শ কার জন্য, বলে কিসের জোরে তা সম্ভব হয়। ৬০:৪-এর আদর্শ ঈমানদারকে বলে নিজের লোকদের উপাস্য থেকে আলাদা হয়ে দাঁড়াতে। বাস্তবে এর মানে কী ছিল, তাফসীরকারেরা জানতেন। বাগাভী মুকাতিল থেকে বর্ণনা করেন: আল্লাহ যখন ঈমানদারদের কাফিরদের সঙ্গে শত্রুতার আদেশ দিলেন, ঈমানদাররা তাদের মুশরিক আত্মীয়দের প্রতি প্রকাশ্যে শত্রুতা ও সম্পর্কচ্ছেদ দেখাল। কুরতুবী লেখেন, এ আয়াত নাযিল হলে মুসলমানরা মুশরিক আত্মীয়দের সঙ্গে শত্রুতা করল। আল্লাহ জানতেন এতে তাদের মনে কত গভীর কষ্ট, তাই নাযিল হলো ৬০:৭। সে আয়াতের আলোচনা আলাদা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Turning Away, and From What",
+          "bn": "মুখ ফেরানো, কিসের থেকে"
+        },
+        "p": [
+          {
+            "en": "Wa-man yatawalla: and whoever turns away. The verb leaves its object unstated, and the commentators fill it in. Ibn Kathir: from what Allah commanded. Al-Qurtubi: from Islam and from accepting these admonitions. As-Sa'di: from obedience to Allah and from following His messengers. Al-Baghawi: he turns away from faith and takes the disbelievers as allies. Al-Muyassar joins both halves: he turns from what Allah urged on him, following His prophets, and befriends the enemies of Allah.",
+            "bn": "ওয়া মান ইয়াতাওয়াল্লা: আর যে মুখ ফিরিয়ে নেয়। কিসের থেকে, ক্রিয়াটি তা বলে না। তাফসীরকারেরা ফাঁকটা পূরণ করেন। ইবন কাসীর: আল্লাহ যা আদেশ করেছেন তা থেকে। কুরতুবী: ইসলাম থেকে, আর এই উপদেশগুলো গ্রহণ করা থেকে। সা'দী: আল্লাহর আনুগত্য ও তাঁর রাসূলদের অনুসরণ থেকে। বাগাভী: সে ঈমান থেকে মুখ ফেরায় আর কাফিরদের বন্ধু বানায়। মুয়াসসার দুই দিক একসঙ্গে ধরেন: নবীদের অনুসরণের যে ডাক আল্লাহ দিয়েছেন, তা থেকে সে মুখ ফেরায়, আর আল্লাহর শত্রুদের বন্ধু বানায়।"
+          },
+          {
+            "en": "At-Tabari gives the fullest picture. Whoever turns, he writes, from what Allah commanded him and urged him to, whether among you or others, turns his back in arrogance, takes the enemies of Allah as allies and extends affection to them. That last phrase repeats the wording of 60:1, tulquna ilayhim bi-l-mawadda, so the turning he describes is the very act the surah opened by forbidding. As-Sa'di adds the consequence: such a person will harm only himself, and will not harm Allah in the least.",
+            "bn": "সবচেয়ে পূর্ণ ছবিটা দেন তাবারী। তাঁর ভাষায়, তোমাদের মধ্যে হোক বা অন্যদের মধ্যে, যে আল্লাহর আদেশ ও আহ্বান থেকে মুখ ফেরায়, সে অহংকারে পিঠ দেখিয়ে চলে যায়, আল্লাহর শত্রুদের বন্ধু বানায় এবং তাদের দিকে ভালোবাসা ছুড়ে দেয়। শেষ কথাটি ৬০:১ আয়াতেরই ভাষা, তুলকূনা ইলাইহিম বিল মাওয়াদ্দাহ। ফলে তাঁর বর্ণনার মুখ ফেরানো ঠিক সেই কাজ, যা নিষেধ করে সূরা শুরু হয়েছিল। সা'দী জুড়ে দেন পরিণামটা: এমন লোক নিজেরই ক্ষতি করবে, আল্লাহর সামান্যতম ক্ষতিও করতে পারবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rich Beyond Need, and Praised",
+          "bn": "অভাবহীন, আর প্রশংসিত"
+        },
+        "p": [
+          {
+            "en": "Fa-inna Allaha huwa l-Ghaniyyu l-Hamid: then Allah, He is the Free of need, the Praised. Ibn Kathir sets it beside 14:8, where the same two names follow the case of everyone on earth disbelieving. He then relays from 'Ali ibn Abi Talha that Ibn 'Abbas said al-Ghani is the One whose richness is complete, and that is Allah; this is His attribute and befits none but Him, He has no equal and nothing is like Him. Ibn Kathir explains al-Hamid as the One praised in all His acts and words.",
+            "bn": "ফাইন্নাল্লাহা হুওয়াল গানিয়্যুল হামীদ: তবে আল্লাহ, তিনিই অমুখাপেক্ষী, প্রশংসিত। ইবন কাসীর একে রাখেন ১৪:৮ আয়াতের পাশে। সেখানে পৃথিবীর সবাই কুফরি করলেও আল্লাহ অমুখাপেক্ষী ও প্রশংসিত, এ কথা বলা হয়েছে একই দুই নামে। এরপর তিনি আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ)-এর বক্তব্য আনেন: গানী তিনি, যাঁর অভাবহীনতা পূর্ণ, আর তিনি আল্লাহ। এ গুণ তাঁরই, আর কারও জন্য তা শোভা পায় না। তাঁর সমকক্ষ কেউ নেই, তাঁর মতো কিছুই নেই। হামীদের অর্থ ইবন কাসীর করেন: যিনি তাঁর সব কাজে ও সব কথায় প্রশংসিত।"
+          },
+          {
+            "en": "The others say what His freedom from need means here. At-Tabari: Allah is free of need of this person's faith in Him and obedience to Him, and of all His creation. Al-Qurtubi: He did not impose worship on them out of any need of them. Al-Baghawi: free of His creation; al-Muyassar: free of His servants. As-Sa'di: His is complete, absolute richness in every respect, so He needs none of His creation in any way. None of them leaves room for the idea that a person's turning away costs Allah anything.",
+            "bn": "এখানে তাঁর অমুখাপেক্ষিতার অর্থ কী, অন্যরা তা খুলে বলেন। তাবারী: সেই মানুষের ঈমান ও আনুগত্য থেকে, এমনকি গোটা সৃষ্টি থেকেই আল্লাহ অমুখাপেক্ষী। কুরতুবী: তাদের প্রতি কোনো প্রয়োজনের কারণে তিনি তাদের উপর ইবাদতের দায়িত্ব দেননি। বাগাভী: সৃষ্টি থেকে তিনি অমুখাপেক্ষী। মুয়াসসার: বান্দাদের থেকে তিনি অমুখাপেক্ষী। সা'দী: সব দিক থেকে পূর্ণ ও শর্তহীন অভাবহীনতা তাঁর, তাই সৃষ্টির কারও প্রতি কোনোভাবেই তাঁর প্রয়োজন নেই। কেউ মুখ ফেরালে আল্লাহর কিছু হারায়, এমন ধারণার জায়গা এঁদের কারও কথায় নেই।"
+          },
+          {
+            "en": "Al-Hamid draws a range of glosses. At-Tabari: praised among those who know His favours and blessings toward them. Al-Baghawi: praiseworthy toward His friends and those who obey Him. Al-Qurtubi: praised in Himself and His attributes. Al-Muyassar: in His essence and attributes, praised in every state. As-Sa'di extends it to His essence, names, attributes and acts. The pairing closes the verse on a steady note: whoever turns away is the loser, and He who is turned from remains rich and praised.",
+            "bn": "হামীদ শব্দের ব্যাখ্যাও নানা রকম। তাবারী: যারা তাঁর অনুগ্রহ ও নিয়ামত চেনে, তাদের কাছে তিনি প্রশংসিত। বাগাভী: তাঁর বন্ধু ও অনুগত বান্দাদের প্রতি তিনি প্রশংসনীয়। কুরতুবী: নিজ সত্তায় ও গুণাবলিতে প্রশংসিত। মুয়াসসার: সত্তা ও গুণে প্রশংসিত, সব অবস্থায় প্রশংসিত। সা'দী একে ছড়িয়ে দেন তাঁর সত্তা, নাম, গুণ ও কাজ পর্যন্ত। দুই নামের জোড়ায় আয়াত শেষ হয় শান্ত সুরে। যে মুখ ফেরায়, হারায় সে-ই। যাঁর থেকে মুখ ফেরানো হলো, তিনি থাকেন অভাবহীন ও প্রশংসিত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Model Inside Its Limits",
+          "bn": "সীমার ভেতরের আদর্শ"
+        },
+        "p": [
+          {
+            "en": "No tafsir fetched for this verse attaches a hadith to it. The verse speaks of Ibrahim (AS) and those with him, who stood clear of their own people's worship in their time, and of the believers addressed when the surah came down. It describes what the text describes. It licenses nothing against any living person or community, and it is no charter for hostility toward one's disbelieving relatives today. Al-Qurtubi places the model in disavowal of the disbelievers, and 60:4 itself ties that disavowal to a condition: until they believe in Allah alone.",
+            "bn": "এ আয়াতের জন্য যে তাফসীরগুলো আনা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি। আয়াতটি কথা বলে ইবরাহীম (আঃ) ও তাঁর সঙ্গীদের নিয়ে, যাঁরা নিজেদের যুগে নিজেদের লোকদের উপাসনা থেকে আলাদা হয়ে দাঁড়িয়েছিলেন, আর সূরা নাযিলের সময়ের ঈমানদারদের নিয়ে। আয়াত যা বর্ণনা করে, তা-ই বর্ণনা করে। আজকের কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে কিছু করার অনুমতি এটি দেয় না। নিজের অমুসলিম আত্মীয়দের প্রতি শত্রুতা দেখানোর সনদও এটি নয়। কুরতুবী আদর্শটা দেখেন কাফিরদের থেকে সম্পর্কমুক্তির মধ্যে, আর ৬০:৪ নিজেই সেই সম্পর্কমুক্তিকে একটি শর্তে বেঁধেছে: যতক্ষণ না তারা এক আল্লাহর প্রতি ঈমান আনে।"
+          },
+          {
+            "en": "The surah draws its own boundary. Right after this verse, 60:7 holds out the hope of affection between the believers and some of those they had opposed, and 60:8 says that Allah does not forbid kindness and justice toward those who have not fought the believers over religion or driven them from their homes. The pattern held up here sits inside those limits, and it offers no programme for present-day politics. What it asks of a reader is a question about hope: what am I counting on, and is it strong enough to carry what faith costs?",
+            "bn": "সূরা নিজেই সীমানা টেনে দেয়। এ আয়াতের ঠিক পরে ৬০:৭ আশা জাগায়, ঈমানদাররা যাদের বিপক্ষে ছিল তাদের কারও সঙ্গে ভালোবাসা তৈরি হতে পারে। আর ৬০:৮ বলে, দীনের কারণে যারা ঈমানদারদের সঙ্গে যুদ্ধ করেনি এবং ঘরবাড়ি থেকে বের করে দেয়নি, তাদের প্রতি সদাচরণ ও ন্যায়বিচার আল্লাহ নিষেধ করেন না। এ আয়াতের আদর্শ এই সীমানার ভেতরেই। আজকের রাজনীতিতে প্রয়োগের কোনো নকশা এতে নেই। পাঠকের কাছে এর চাওয়া আশাকে ঘিরে একটি প্রশ্ন: আমি আসলে কিসের উপর ভরসা করে আছি, আর ঈমানের দাম বইবার মতো জোর কি তাতে আছে?"
+          }
+        ]
+      }
+    ]
+  },
   "60:8": {
     "sections": [
       {
