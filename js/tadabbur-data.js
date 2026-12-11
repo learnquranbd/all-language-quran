@@ -56523,6 +56523,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "On that Day the angels stand humbled on the sky's edges and the Throne is borne above them; stand humbled before your Lord now, before you are brought forward.",
     "lessonBn": "সেদিন ফেরেশতারা আকাশের কিনারায় বিনীত হয়ে দাঁড়াবেন, আর তাঁদের ঊর্ধ্বে বহন করা হবে আরশ। হাজির করার আগেই আজ রবের সামনে বিনীত হয়ে দাঁড়ান।"
+  },
+  "69:29": {
+    "reflectionEn": "He has spoken of his wealth; now he speaks of the other thing he leaned on. My authority, he says, has perished from me. Three Arabic words. Some read that authority as his proof, the argument he thought he could plead for himself. Others read it as his power in the world: the people who obeyed him and the standing he enjoyed. Either way, it was real once, and it is gone at the very hour he needs it. The verse describes one man on that Day and names no one living. Yet every person holds some authority, over a household, a task, a tongue, a few people who listen. What am I doing with mine, and what will I have to say for it?",
+    "reflectionBn": "সম্পদের কথা সে বলে ফেলেছে। এবার বলছে আরেকটি জিনিসের কথা, যার উপর সে ভর দিয়েছিল। আমার ক্ষমতা আমার কাছ থেকে হারিয়ে গেছে। আরবিতে মাত্র তিনটি শব্দ। কেউ এই ক্ষমতাকে পড়েন তার প্রমাণ হিসেবে, যে যুক্তি দেখিয়ে সে নিজেকে বাঁচাতে পারবে ভেবেছিল। কেউ পড়েন দুনিয়ার ক্ষমতা হিসেবে: যারা তার হুকুম মানত, যে মর্যাদা সে ভোগ করত। যেভাবেই পড়ি, জিনিসটা একসময় সত্যিই ছিল। আর ঠিক যে মুহূর্তে তার সবচেয়ে দরকার, তখনই তা নেই। আয়াতটি সেদিনের একজন মানুষের ছবি আঁকে, জীবিত কারও নাম নেয় না। তবু প্রত্যেক মানুষের হাতে কিছু না কিছু ক্ষমতা আছে: একটি পরিবার, একটি দায়িত্ব, নিজের জবান, কয়েকজন মানুষ যারা তার কথা শোনে। আমার ক্ষমতা দিয়ে আমি কী করছি, আর তার পক্ষে সেদিন কী বলার থাকবে?",
+    "pointsEn": [
+      "Over whom or what do I hold some authority today, at home, at work or among friends, and do I think of it as something I will be asked about?",
+      "If I had to plead for myself tonight, what argument would I have beyond my good intentions?",
+      "Which piece of standing or influence do I lean on as if it will always be there?",
+      "When people obey me or listen to me, do I use it to bring them nearer to what is right, or only to get my own way?",
+      "What would be left of my authority if every title and every follower were taken from me tomorrow?"
+    ],
+    "pointsBn": [
+      "আজ ঘরে, কাজে বা বন্ধুদের মাঝে কার বা কিসের উপর আমার কিছুটা কর্তৃত্ব আছে? এমন কিছু হিসেবে কি আমি তা দেখি, যার জন্য আমাকে জিজ্ঞাসা করা হবে?",
+      "আজ রাতেই যদি নিজের পক্ষে কথা বলতে হয়, ভালো নিয়তের বাইরে আমার হাতে কী যুক্তি আছে?",
+      "কোন মর্যাদা বা প্রভাবের উপর আমি এমনভাবে ভর দিয়ে আছি, যেন তা চিরকাল থাকবে?",
+      "মানুষ যখন আমার কথা মানে বা শোনে, আমি কি তাদের সঠিক পথের কাছে আনতে তা কাজে লাগাই, নাকি শুধু নিজের মর্জি চালাতে?",
+      "কাল যদি আমার সব পদবি আর সব অনুসারী কেড়ে নেওয়া হয়, আমার ক্ষমতার কতটুকু বাকি থাকবে?"
+    ],
+    "lessonEn": "Every authority you hold, over people, work or words, will one day be gone from you; use it now in ways you will be glad to answer for.",
+    "lessonBn": "মানুষ, কাজ বা কথার উপর আপনার যত ক্ষমতা আছে, একদিন সবই আপনার কাছ থেকে চলে যাবে। তাই এখনই তা এমনভাবে কাজে লাগান, যার জবাব দিতে সেদিন আপনি খুশি হবেন।"
   }
 };
 

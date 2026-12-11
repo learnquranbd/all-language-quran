@@ -1899,6 +1899,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "69:29": {
+    "sections": [
+      {
+        "h": {
+          "en": "Three Words, a Second Loss",
+          "bn": "তিন শব্দে দ্বিতীয় হারানো"
+        },
+        "p": [
+          {
+            "en": "Halaka 'anni sultaniyah: my authority has gone from me. In Arabic it is three words, and it completes a pair. In 69:28 the man who was handed his record in his left hand said that his wealth had not availed him; here he names the second thing he leaned on. Ibn Kathir explains the two verses in a single sentence, and the Muyassar paraphrases 69:25 to 69:29 as one passage, which this verse closes. Then, in 69:30, the answer comes as a command: seize him and shackle him.",
+            "bn": "হালাকা আন্নী সুলতানিয়াহ: আমার ক্ষমতা আমার কাছ থেকে হারিয়ে গেছে। আরবিতে তিনটি শব্দ, আর এ আয়াত একটি জোড়া পূর্ণ করে। ৬৯:২৮ আয়াতে বাম হাতে আমলনামা পাওয়া লোকটি বলেছিল, তার সম্পদ তার কোনো কাজে আসেনি। এখানে সে নাম নেয় দ্বিতীয় জিনিসটির, যার উপর সে ভর দিয়েছিল। ইবন কাসীর দুই আয়াতের ব্যাখ্যা দেন একটিমাত্র বাক্যে। মুয়াসসার ৬৯:২৫ থেকে ৬৯:২৯ পর্যন্ত পুরো অংশের ভাবার্থ দেয় একটানা, আর সেই অংশ শেষ হয় এই আয়াতে। এরপর ৬৯:৩০ আয়াতে জবাব আসে হুকুম হয়ে: ওকে ধর, ওর গলায় বেড়ি পরাও।"
+          },
+          {
+            "en": "The verse adds nothing to the scene. There is no new speaker and no new setting; the lament simply runs on. Its last word ends in the ha of the pause, explained under 69:19, which also closes kitabiyah, hisabiyah and maliyah before it. What is new is the noun. Wealth is something a man can count and hold. Sultan is harder to hold, and the commentators read for this verse do not agree on what the man had in mind when he named it.",
+            "bn": "দৃশ্যে আয়াতটি নতুন কিছু যোগ করে না। নতুন কোনো বক্তা নেই, নতুন কোনো পটভূমিও নেই। আক্ষেপ শুধু চলতেই থাকে। শেষ শব্দটির শেষে আছে থামার হা, যার ব্যাখ্যা এসেছে ৬৯:১৯ আয়াতের আলোচনায়। আগের কিতাবিয়াহ, হিসাবিয়াহ আর মালিয়াহ শব্দও একই ধ্বনিতে শেষ হয়েছে। নতুন শুধু বিশেষ্যটি। সম্পদ গোনা যায়, হাতে ধরা যায়। সুলতান ধরে রাখা এত সহজ নয়। আর এ আয়াতের জন্য পড়া তাফসীরগুলো একমত নয় যে শব্দটি বলার সময় লোকটির মনে কী ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Strayed, Passed, Blown Away",
+          "bn": "হারাল, সরে গেল, উড়ে গেল"
+        },
+        "p": [
+          {
+            "en": "Halaka is the plain verb for perishing, and with 'an, from me, it tells of something lost to its owner. Each commentator explains it with a verb of his own. At-Tabari writes dhahabat 'anni hujaji wa dallat: my proofs went from me and strayed. Ibn 'Abbas, in the report at-Tabari gives through Muhammad ibn Sa'd and his family, says dallat 'anni kullu bayyina, every clear evidence strayed from me, fa-lam tughni 'anni shay'an, and it availed me nothing. Ad-Dahhak, also in at-Tabari, says bayyinati dallat 'anni: my evidence strayed from me.",
+            "bn": "হালাকা ধ্বংস হওয়ার সাধারণ ক্রিয়া। সঙ্গে আন্নী, আমার কাছ থেকে, যোগ হলে বোঝায় এমন কিছু, যা মালিকের হাতছাড়া হয়ে গেছে। প্রত্যেক তাফসীরকার নিজের একটি ক্রিয়া দিয়ে শব্দটি বোঝান। তাবারী লেখেন যাহাবাত আন্নী হুজাজী ওয়া দাল্লাত: আমার প্রমাণগুলো আমার কাছ থেকে চলে গেছে, হারিয়ে গেছে। মুহাম্মাদ ইবন সা'দ ও তাঁর পরিবারের সূত্রে তাবারী ইবন আব্বাস (রাঃ)-এর কথা আনেন: দাল্লাত আন্নী কুল্লু বাইয়িনাহ, প্রতিটি স্পষ্ট প্রমাণ আমার কাছ থেকে হারিয়ে গেছে, ফালাম তুগনি আন্নী শাইআ, আমার কোনো কাজেই আসেনি। তাবারীতেই দাহহাক বলেন, বাইয়িনাতী দাল্লাত আন্নী: আমার প্রমাণ আমার কাছ থেকে হারিয়ে গেছে।"
+          },
+          {
+            "en": "Ibn 'Abbas's wording borrows the verb of the verse before. Lam tughni, it availed nothing, is the aghna of 69:28, so the evidence fails him exactly as the wealth did. Al-Baghawi, reporting Ibn Zayd, uses another verb: zala 'anni mulki wa quwwati, my kingship and my strength have passed away from me. As-Sa'di uses two, dhahaba wa-dmahalla, it went and dwindled away, and then says it all went adraja r-riyah, down the paths of the wind. The verbs differ, and so does what was lost.",
+            "bn": "ইবন আব্বাস (রাঃ)-এর কথায় আগের আয়াতের ক্রিয়াটিই ফিরে এসেছে। লাম তুগনি, কোনো কাজে আসেনি, এ তো ৬৯:২৮ আয়াতের আগনা। সম্পদ যেভাবে তাকে ব্যর্থ করেছে, প্রমাণও ঠিক সেভাবেই করল। বাগাভী ইবন যায়দের কথা আনেন অন্য ক্রিয়ায়: যালা আন্নী মুলকী ওয়া কুওয়াতী, আমার রাজত্ব আর আমার শক্তি আমার কাছ থেকে সরে গেছে। সা'দী আনেন দুটি ক্রিয়া, যাহাবা ওয়াদমাহাল্লা, চলে গেছে, মিলিয়ে গেছে। তারপর বলেন, সবই গেছে আদরাজার রিয়াহ, বাতাসের পথে উড়ে। ক্রিয়া আলাদা, আর যা হারাল তা নিয়েও মত আলাদা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Plea That Went Missing",
+          "bn": "যে যুক্তি খুঁজে পাওয়া গেল না"
+        },
+        "p": [
+          {
+            "en": "The first reading takes sultan as proof. At-Tabari states it as his own: fa-la hujjata li ahtajju biha, I have no proof left to argue with. He adds that the people of interpretation said something similar, and lists them. 'Ikrima and Mujahid each give one word, hujjati, my proof; Ibn 'Abbas and ad-Dahhak speak of evidence, as quoted above. Al-Qurtubi opens with what he calls Ibn 'Abbas's explanation, halakat 'anni hujjati, my proof has perished from me, and names Mujahid, 'Ikrima, as-Suddi and ad-Dahhak as holding the same.",
+            "bn": "প্রথম পাঠে সুলতান মানে প্রমাণ। তাবারী এটিকে নিজের মত হিসেবেই বলেন: ফালা হুজ্জাতা লী আহতাজ্জু বিহা, যুক্তি দেখানোর মতো কোনো প্রমাণ আমার আর নেই। তিনি জানান, তাফসীরের আলেমরাও এ রকম কথা বলেছেন, আর তাঁদের তালিকা দেন। ইকরিমা ও মুজাহিদ একটি শব্দই বলেন, হুজ্জাতী, আমার প্রমাণ। ইবন আব্বাস (রাঃ) ও দাহহাক বলেন স্পষ্ট প্রমাণের কথা, যা আগেই উদ্ধৃত হয়েছে। কুরতুবী শুরু করেন যাকে তিনি ইবন আব্বাস (রাঃ)-এর ব্যাখ্যা বলেন তা দিয়ে: হালাকাত আন্নী হুজ্জাতী, আমার প্রমাণ আমার কাছ থেকে ধ্বংস হয়ে গেছে। তিনি জানান, মুজাহিদ, ইকরিমা, সুদ্দী ও দাহহাকেরও একই কথা।"
+          },
+          {
+            "en": "Al-Baghawi gives dallat 'anni hujjati, my proof has strayed from me, and credits it to most of the commentators. The Muyassar folds it into its paraphrase of the whole speech: my proof has gone from me, wa lam ya'ud li hujjatun ahtajju biha, and no proof is left me to argue with. Ma'arif al-Qur'an gives it as the word's second sense: today I have no argument in favour of protecting myself against punishment. None of these glosses says what his arguments had been, only that none of them remained.",
+            "bn": "বাগাভী বলেন দাল্লাত আন্নী হুজ্জাতী, আমার প্রমাণ আমার কাছ থেকে হারিয়ে গেছে, আর জানান যে বেশির ভাগ তাফসীরকারের মত এটাই। মুয়াসসার কথাটি গেঁথে দেয় পুরো বক্তব্যের ভাবার্থের ভেতরে: আমার প্রমাণ আমার কাছ থেকে চলে গেছে, ওয়ালাম ইয়াউদ লী হুজ্জাতুন আহতাজ্জু বিহা, যুক্তি দেখানোর মতো কোনো প্রমাণ আর আমার রইল না। মাআরিফুল কুরআন এটিকে শব্দের দ্বিতীয় অর্থ হিসেবে আনে: আজ শাস্তি থেকে নিজেকে বাঁচানোর পক্ষে আমার কোনো যুক্তি নেই। তার যুক্তিগুলো কী ছিল, এই ব্যাখ্যাগুলোর কোনোটিই তা বলে না। শুধু এটুকু বলে যে একটিও আর অবশিষ্ট নেই।"
+          },
+          {
+            "en": "Al-Baghawi adds a line from Muqatil that fixes the moment: he says this when his limbs testify against him to shirk, hina shahidat 'alayhi l-jawarihu bi-sh-shirk. The Qur'an describes such testimony elsewhere: That Day, We will seal over their mouths, and their hands will speak to Us, and their feet will testify about what they used to earn (36:65). Muqatil does not cite that verse; setting the two side by side is our step. On his reading, the man says it at the point where his own body has already spoken against him.",
+            "bn": "বাগাভী মুকাতিলের একটি কথা যোগ করেন, যা মুহূর্তটি চিনিয়ে দেয়: সে এ কথা বলবে তখন, যখন তার অঙ্গপ্রত্যঙ্গ তার বিরুদ্ধে শিরকের সাক্ষ্য দেবে, হীনা শাহিদাত আলাইহিল জাওয়ারিহু বিশ-শিরক। এমন সাক্ষ্যের বর্ণনা কুরআনে অন্যত্রও আছে: আজ আমি তাদের মুখে মোহর মেরে দেব, তাদের হাত আমার সঙ্গে কথা বলবে, আর তারা যা অর্জন করত তার সাক্ষ্য দেবে তাদের পা (৩৬:৬৫)। মুকাতিল এ আয়াত উল্লেখ করেননি। দুটিকে পাশাপাশি রাখা আমাদের কাজ। তাঁর পাঠে লোকটি কথাটি বলে ঠিক তখন, যখন তার নিজের শরীরই তার বিরুদ্ধে কথা বলে ফেলেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Obeyed Among His Companions",
+          "bn": "সঙ্গীদের মাঝে যার হুকুম চলত"
+        },
+        "p": [
+          {
+            "en": "The second reading takes sultan as power in the world. At-Tabari reports it after the words wa qala akharun, and others said: by sultan in this place is meant al-mulk, kingship. His one named witness is Ibn Zayd, who glosses it as sultan ad-dunya, the authority of this world. Al-Qurtubi gives Ibn Zayd's view in a fuller form, his authority in the world, which is kingship, and his text then goes on with a sentence about the man himself: wa kana hadha r-rajulu muta'an fi ashabihi, this man was obeyed among his companions.",
+            "bn": "দ্বিতীয় পাঠে সুলতান মানে দুনিয়ার ক্ষমতা। তাবারী এ মত আনেন ওয়া কালা আখারূন, অন্যরা বলেছেন, এই কথার পরে: এখানে সুলতান মানে আল-মুলক, রাজত্ব। নাম ধরে তিনি একজনেরই কথা আনেন, ইবন যায়দ। তাঁর ব্যাখ্যা: সুলতানুদ-দুনইয়া, দুনিয়ার ক্ষমতা। কুরতুবী ইবন যায়দের মত আরেকটু খুলে বলেন: দুনিয়াতে তার যে ক্ষমতা ছিল, অর্থাৎ রাজত্ব। তারপর তাঁর লেখায় লোকটির সম্পর্কে একটি বাক্য আসে: ওয়া কানা হাযার-রাজুলু মুতাআন ফী আসহাবিহি, এই লোকটির হুকুম তার সঙ্গীদের মাঝে মানা হত।"
+          },
+          {
+            "en": "As-Sa'di reads the verse along the same line without naming anyone. What failed the man, he says, were al-junud al-kathira, many troops, al-'udad al-khatira, formidable equipment, and al-jah al-'arid, wide standing. All of it went down the paths of the wind; because of it the trades and the profits were missed, and in its place came worries, griefs and sorrows. Ibn Kathir's Arabic glosses the verse with jah, standing: neither my wealth nor my standing pushed away from me Allah's punishment. His English abridgement renders jah as honour.",
+            "bn": "সা'দী কারও নাম না নিয়ে একই ধারায় আয়াতটি পড়েন। তাঁর কথায় লোকটির কাজে আসেনি আল-জুনূদুল কাসীরা, বিপুল সেনাদল, আল-উদাদুল খাতীরা, ভারী সাজসরঞ্জাম, আর আল-জাহুল আরীদ, বিস্তৃত মর্যাদা। সবই উড়ে গেছে বাতাসের পথে। তার কারণে হাতছাড়া হয়েছে ব্যবসা আর লাভ, আর তার জায়গায় এসেছে দুশ্চিন্তা, দুঃখ আর বিষাদ। ইবন কাসীরের আরবি ব্যাখ্যায় শব্দটি জাহ, মর্যাদা: আমার সম্পদ বা আমার মর্যাদা কোনোটিই আল্লাহর আযাব আমার কাছ থেকে ঠেকাতে পারেনি। তাঁর সংক্ষিপ্ত ইংরেজি সংস্করণে জাহ-এর অনুবাদ সম্মান।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an makes this its main reading. Literally, it says, sultan yields the sense of power or overpowering, which is why a government is called saltanah and a ruler a sultan. When people gain power and political ascendancy in the world, it goes on, they become proud, hold sway over others and commit injustices; in the Hereafter all of that will vanish, and the unjust and proud rulers will have no army to obey or support them. Beside this sits the Qur'an's question for that Day: To whom belongs all sovereignty this Day? To Allah, the One, the Prevailing (40:16).",
+            "bn": "মাআরিফুল কুরআন এটিকেই প্রধান পাঠ হিসেবে নেয়। তার ভাষ্যে সুলতান শব্দের আক্ষরিক অর্থ ক্ষমতা বা প্রবল হওয়া। সে কারণেই সরকারকে বলে সালতানাত, আর শাসককে সুলতান। মাআরিফ আরও বলে, দুনিয়াতে ক্ষমতা আর রাজনৈতিক প্রাধান্য পেলে মানুষ অহংকারী হয়, অন্যদের উপর দাপট চালায়, জুলুম করে। আখিরাতে সে সবই মিলিয়ে যাবে। অত্যাচারী আর অহংকারী শাসকদের হুকুম মানার বা পাশে দাঁড়ানোর মতো কোনো বাহিনী থাকবে না। এখানে মনে পড়ে সেদিনের জন্য কুরআনের নিজের প্রশ্ন: আজ একচ্ছত্র কর্তৃত্ব কার? একমাত্র, মহাপরাক্রমশালী আল্লাহর (৪০:১৬)।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Both Readings Kept Open",
+          "bn": "দুই পাঠই রইল পাশাপাশি"
+        },
+        "p": [
+          {
+            "en": "Set side by side, the commentators divide clearly. Proof is at-Tabari's own reading, and he gives the kingship view only after the words others said. Al-Baghawi credits proof to most commentators, the Muyassar gives nothing else, and al-Qurtubi puts Ibn 'Abbas's proof first and the kingship reading second, as Ibn Zayd's. Power in the world is Ibn Zayd's reading and as-Sa'di's, and it is the main sense in Ma'arif al-Qur'an, which keeps proof as a second. Ibn Kathir's jah, standing, is a wording of his own.",
+            "bn": "পাশাপাশি রাখলে এ আয়াতের তাফসীরকারদের ভাগটা বেশ পরিষ্কার। প্রমাণের পাঠ তাবারীর নিজের, আর রাজত্বের মতটি তিনি আনেন কেবল 'অন্যরা বলেছেন' কথাটির পরে। বাগাভী প্রমাণের পাঠকে বলেন বেশির ভাগ তাফসীরকারের মত। মুয়াসসার এ ছাড়া আর কিছু বলে না। কুরতুবী আগে আনেন ইবন আব্বাস (রাঃ)-এর প্রমাণের পাঠ, পরে ইবন যায়দের মত হিসেবে রাজত্বের পাঠ। অন্য দিকে দুনিয়ার ক্ষমতার পাঠ ইবন যায়দের, সা'দীর, আর মাআরিফুল কুরআনের প্রধান পাঠও এটি, যদিও প্রমাণকে সে দ্বিতীয় অর্থ হিসেবে রেখে দেয়। ইবন কাসীরের জাহ, মর্যাদা, তাঁর নিজস্ব শব্দ।"
+          },
+          {
+            "en": "This article does not choose between them. Ma'arif itself notes that sultan also stands for authority, proof or argument, so the word can carry either. Both readings end in the same place. Whatever the man relied on, a case he could make or people who would do his bidding, is gone at the hour he reaches for it. The proof reading looks at what he could say for himself; the power reading looks at what he could command. On that Day neither speaks for him.",
+            "bn": "এ লেখা দুটির মধ্যে কোনোটিকে বেছে নেয় না। মাআরিফ নিজেই বলে, সুলতান শব্দ কর্তৃত্ব, প্রমাণ বা যুক্তিও বোঝায়। কাজেই শব্দটি দুই অর্থই বইতে পারে। দুই পাঠ শেষে এক জায়গাতেই পৌঁছায়। লোকটি যার উপর ভরসা করেছিল, নিজের পক্ষে দাঁড় করানো কোনো যুক্তি হোক বা তার হুকুম তামিল করার লোকজন, হাত বাড়ানোর মুহূর্তেই তা আর নেই। প্রমাণের পাঠ দেখে সে নিজের পক্ষে কী বলতে পারত। ক্ষমতার পাঠ দেখে সে কী হুকুম দিতে পারত। সেদিন কোনোটিই তার হয়ে কথা বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Qatada's Wider Circle",
+          "bn": "কাতাদার বড় পরিসর"
+        },
+        "p": [
+          {
+            "en": "Among the reports at-Tabari gives for this verse is one from Qatada that turns the word outward. Ama wa-llahi ma kullu man dakhala n-nara kana amira qaryatin yajbiha: by Allah, not everyone who entered the Fire was the governor of a town who collected its taxes. Wa lakinna llaha khalaqahum, wa sallatahum 'ala aqranihim: but Allah created them and gave them power over their peers, wa amarahum bi-ta'ati llah, wa nahahum 'an ma'siyati llah, and commanded them to obey Allah and forbade them to disobey Him.",
+            "bn": "এ আয়াতের জন্য তাবারী যেসব বর্ণনা আনেন, তার একটি কাতাদার। সেটি শব্দটিকে বাইরের দিকে খুলে দেয়। আমা ওয়াল্লাহি মা কুল্লু মান দাখালান-নারা কানা আমীরা কারইয়াতিন ইয়াজবীহা: আল্লাহর কসম, যারা জাহান্নামে ঢুকেছে তাদের সবাই কোনো জনপদের শাসক ছিল না, যে সেখান থেকে কর আদায় করত। ওয়ালাকিন্নাল্লাহা খালাকাহুম ওয়া সাল্লাতাহুম আলা আকরানিহিম: বরং আল্লাহ তাদের সৃষ্টি করেছেন, আর তাদের সমকক্ষদের উপর তাদের ক্ষমতা দিয়েছেন। ওয়া আমারাহুম বিতাআতিল্লাহ, ওয়া নাহাহুম আন মা'সিয়াতিল্লাহ: আর তাদের আল্লাহর আনুগত্যের হুকুম দিয়েছেন, তাঁর নাফরমানি করতে নিষেধ করেছেন।"
+          },
+          {
+            "en": "Qatada's words keep the verse from belonging to governors alone. As we read them, the power he means is the sway any person holds over those around him, and it came with a command and a prohibition attached. At-Tabari files this report among those he lists after his own proof reading, before the words others said, and he adds no comment on it. On Qatada's line, the man of this verse could be anyone who was given some say over others and was told, along with it, what Allah commanded and what He forbade.",
+            "bn": "কাতাদার কথা আয়াতটিকে শুধু শাসকদের জন্য সীমিত থাকতে দেয় না। আমরা যেভাবে বুঝি, তিনি যে ক্ষমতার কথা বলছেন তা হল আশপাশের মানুষের উপর যেকোনো মানুষের প্রভাব। আর সেই ক্ষমতার সঙ্গেই এসেছিল একটি হুকুম ও একটি নিষেধ। তাবারী বর্ণনাটি রাখেন নিজের প্রমাণের পাঠের পরে দেওয়া বর্ণনাগুলোর মধ্যে, 'অন্যরা বলেছেন' কথাটির আগে। এ নিয়ে তিনি আলাদা কোনো মন্তব্য করেন না। কাতাদার কথা ধরে চললে এ আয়াতের লোকটি যে কেউ হতে পারে, যাকে অন্যদের উপর কিছুটা কর্তৃত্ব দেওয়া হয়েছিল, আর সঙ্গে জানিয়ে দেওয়া হয়েছিল আল্লাহ কী হুকুম করেন, কী নিষেধ করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Hadith Held Apart",
+          "bn": "এ আয়াতে বাঁধা নয় এমন হাদীস"
+        },
+        "p": [
+          {
+            "en": "None of the tafsir texts fetched for this verse attaches a hadith to it, and none gives an occasion of revelation. The narrations Ibn Kathir brings into this passage concern the neighbouring verses, among them a report about the chain of 69:32. One sound narration does speak to Qatada's point, though no commentator read here connects it with this verse. It is cited below as a general teaching, not as an explanation of 69:29.",
+            "bn": "এ আয়াতের জন্য আনা তাফসীরগুলোর কোনোটিই এর সঙ্গে কোনো হাদীস জোড়ে না, শানে নুযূলও বলে না। এ অংশে ইবন কাসীর যেসব বর্ণনা আনেন, সেগুলো পাশের আয়াতগুলো নিয়ে। তার একটি ৬৯:৩২ আয়াতের শিকল সম্পর্কে। তবে একটি সহীহ হাদীস কাতাদার কথার সঙ্গে মেলে, যদিও এখানে পড়া কোনো তাফসীরকার একে এ আয়াতের সঙ্গে যুক্ত করেননি। নিচে হাদীসটি আসছে সাধারণ শিক্ষা হিসেবে, ৬৯:২৯ আয়াতের ব্যাখ্যা হিসেবে নয়।"
+          },
+          {
+            "en": "Al-Bukhari records in his Sahih (7138), from 'Abdullah ibn 'Umar, that Allah's Messenger ﷺ said: \"Surely! Everyone of you is a guardian and is responsible for his charges: The Imam (ruler) of the people is a guardian and is responsible for his subjects; a man is the guardian of his family (household) and is responsible for his subjects; a woman is the guardian of her husband's home and of his children and is responsible for them; and the slave of a man is a guardian of his master's property and is responsible for it. Surely, everyone of you is a guardian and responsible for his charges.\"",
+            "bn": "বুখারী তাঁর সহীহ গ্রন্থে (৭১৩৮) আবদুল্লাহ ইবন উমার (রাঃ) থেকে বর্ণনা করেছেন, রসূলুল্লাহ ﷺ বলেছেন: \"শোনো! তোমরা প্রত্যেকেই রক্ষক, আর প্রত্যেককেই তার অধীনদের ব্যাপারে জিজ্ঞাসা করা হবে। মানুষের উপর যে ইমাম, সে রক্ষক, তাকে তার অধীনদের ব্যাপারে জিজ্ঞাসা করা হবে। পুরুষ তার ঘরের লোকদের রক্ষক, তাকে তার অধীনদের ব্যাপারে জিজ্ঞাসা করা হবে। নারী তার স্বামীর ঘরের লোকজন ও সন্তানদের রক্ষক, তাকে তাদের ব্যাপারে জিজ্ঞাসা করা হবে। আর কারও দাস তার মনিবের সম্পদের রক্ষক, তাকে সে ব্যাপারে জিজ্ঞাসা করা হবে। শোনো! তোমরা প্রত্যেকেই রক্ষক, আর প্রত্যেককেই তার অধীনদের ব্যাপারে জিজ্ঞাসা করা হবে।\" (আমাদের অনুবাদ)"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Ruler Named Here",
+          "bn": "এখানে কোনো শাসকের নাম নেই"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what it describes: one man on the Day of Resurrection, holding his record in his left hand, speaking of what he has lost. It licenses nothing against any living person, ruler, state or community. Ma'arif al-Qur'an's words about proud and unjust rulers are its description of what power can do to people and of what becomes of it in the Hereafter. They name no one, and reading them as a verdict on any government or leader today steps outside both the verse and the commentary.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে: কিয়ামতের দিন একজন মানুষ, বাম হাতে তার আমলনামা, যা হারিয়েছে তার কথা বলছে। জীবিত কোনো মানুষ, শাসক, রাষ্ট্র বা জনগোষ্ঠীর বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। অহংকারী ও অত্যাচারী শাসকদের নিয়ে মাআরিফুল কুরআনের কথাগুলো তার নিজের বর্ণনা: ক্ষমতা মানুষকে কী বানাতে পারে, আর আখিরাতে সেই ক্ষমতার কী দশা হয়। সেখানে কারও নাম নেই। আজকের কোনো সরকার বা নেতার উপর রায় হিসেবে সেগুলো পড়লে আয়াত ও তাফসীর দুটিরই সীমা ছাড়িয়ে যাওয়া হয়।"
+          },
+          {
+            "en": "The grounds of this man's sentence are given a few verses on, and they are not the holding of power as such: he did not believe in Allah, the Most Great, and he did not urge the feeding of the poor (69:33, 69:34). Qatada's report, too, refuses to make the verse about governors alone. It turns the verse towards everyone who has been given some say over others, the reader included.",
+            "bn": "এই লোকটির শাস্তির কারণ বলা হয়েছে কয়েক আয়াত পরে, আর তা নিছক ক্ষমতা হাতে থাকা নয়। সে মহান আল্লাহর উপর ঈমান আনত না, আর মিসকীনকে খাবার দিতে উৎসাহ দিত না (৬৯:৩৩, ৬৯:৩৪)। কাতাদার বর্ণনাও আয়াতটিকে শুধু শাসকদের ব্যাপার বানাতে রাজি নয়। তা আয়াতটিকে ফিরিয়ে দেয় এমন প্রত্যেকের দিকে, যাকে অন্যদের উপর কিছুটা কর্তৃত্ব দেওয়া হয়েছে। পাঠকও তার বাইরে নন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Authority Lent for a Season",
+          "bn": "কিছু দিনের জন্য ধার দেওয়া ক্ষমতা"
+        },
+        "p": [
+          {
+            "en": "Read as a mirror, the verse leaves the reader holding both things the man lost. There is the plea, what a person will be able to say for himself, and on that Day it will rest on what he did, not on how well he argues. And there is the sway: a household, a team, a class, a following, even a single person who listens. Of those gathered on that Day the Qur'an says: And stop them; indeed, they are to be questioned (37:24).",
+            "bn": "আয়নার মতো করে পড়লে দেখা যায়, লোকটি যে দুটি জিনিস হারিয়েছে, পাঠকের হাতে দুটিই এখনো আছে। একটি হল যুক্তি, নিজের পক্ষে মানুষ যা বলতে পারবে। সেদিন তা নির্ভর করবে সে কী করেছে তার উপর, কত ভালো তর্ক করতে পারে তার উপর নয়। আরেকটি হল প্রভাব: একটি পরিবার, একটি দল, একটি শ্রেণিকক্ষ, কিছু অনুসারী, এমনকি কথা শোনে এমন একজন মানুষ। সেদিন সমবেত লোকদের সম্পর্কে কুরআন বলে: ওদের থামাও, ওদের অবশ্যই জিজ্ঞাসা করা হবে (৩৭:২৪)।"
+          },
+          {
+            "en": "Neither is ours to keep. Both are lent, and the verse shows how they end for a man who held them with no thought of giving them back. For the reader they have not yet perished. The time to build a case is while deeds can still be added to the record, and the time to use authority well is while people still answer to it. His words leave one plain question: when what I hold today is gone from me, what will have been done with it?",
+            "bn": "কোনোটিই চিরকাল আমাদের কাছে থাকার নয়। দুটিই ধার। যে লোক ফেরত দেওয়ার কথা না ভেবে সেগুলো আঁকড়ে ছিল, তার বেলায় শেষটা কেমন হয়, আয়াত তা দেখায়। পাঠকের কাছে সেগুলো এখনো হারিয়ে যায়নি। নিজের পক্ষে যুক্তি গড়ার সময় এখনই, যখন আমলনামায় নতুন আমল যোগ হতে পারে। ক্ষমতা ঠিকভাবে কাজে লাগানোর সময়ও এখনই, যখন মানুষ এখনো তার কথা শোনে। লোকটির কথা একটি সহজ প্রশ্ন রেখে যায়: আজ যা আমার হাতে আছে, তা যখন আমার কাছ থেকে চলে যাবে, ততদিনে তা দিয়ে কী করা হয়ে থাকবে?"
+          }
+        ]
+      }
+    ]
+  },
   "69:31": {
     "sections": [
       {
