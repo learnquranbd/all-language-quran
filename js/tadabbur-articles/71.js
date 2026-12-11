@@ -731,6 +731,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "71:14": {
+    "sections": [
+      {
+        "h": {
+          "en": "Three Words Behind a Rebuke",
+          "bn": "এক ভর্ৎসনার পেছনে তিন শব্দ"
+        },
+        "p": [
+          {
+            "en": "Wa-qad khalaqakum atwara: while He has created you in stages. The verse is three Arabic words, and the first of them, wa-qad, while He has, does not let it stand alone. It completes the question asked a moment before, in 71:13: what is the matter with you that you do not hold Allah in due awe? The speaker is still Nuh (AS), quoting to his Lord the words he says he told his people, an appeal that began with forgiveness in 71:10 and runs on through the heavens and the earth to 71:20.",
+            "bn": "ওয়া কাদ খালাকাকুম আতওয়ারা: অথচ তিনিই তোমাদের সৃষ্টি করেছেন নানা স্তরে। আরবিতে আয়াতটি তিনটি শব্দ। প্রথম শব্দ ওয়া কাদ, মানে অথচ তিনি তো। এই শব্দই আয়াতটিকে একা দাঁড়াতে দেয় না, জুড়ে দেয় ঠিক আগের প্রশ্নের সঙ্গে। ৭১:১৩ আয়াতে প্রশ্ন ছিল: তোমাদের কী হলো, আল্লাহর মর্যাদাকে তোমরা যথাযথ ভয় কর না কেন? বক্তা এখনো নূহ (আঃ)। কওমকে তিনি কী বলেছিলেন, তা তিনি শোনাচ্ছেন নিজের রবকে। সে আহ্বান শুরু হয়েছিল ৭১:১০ আয়াতে মাগফিরাতের কথা দিয়ে, আর আসমান ও জমিন হয়ে তা চলেছে ৭১:২০ পর্যন্ত।"
+          },
+          {
+            "en": "At-Tabari lists several readings of that question. Ibn 'Abbas and Mujahid are reported as saying you do not see greatness for Allah; Qatada, you do not hope for an outcome from Allah; Ibn Zayd, al-waqar is obedience. His own choice is: why do you not fear Allah's greatness? The Arabs, he explains, use raja', hope, in the place of fear when a negation comes with it, and he cites a line of Abu Dhu'ayb about a honey-gatherer who, stung by the bees, does not fear their sting. As-Sa'di reads it the same way.",
+            "bn": "প্রশ্নটির কয়েকটি ব্যাখ্যা তাবারী তুলে ধরেন। ইবন আব্বাস (রাঃ) ও মুজাহিদ থেকে বর্ণিত: তোমরা আল্লাহর মহিমা দেখতে পাও না। কাতাদা বলেন: আল্লাহর কাছ থেকে কোনো পরিণামের আশা কর না। ইবন যায়দের মতে ওয়াকার মানে আনুগত্য। তাবারী নিজে বেছে নেন এই অর্থ: আল্লাহর মহিমাকে তোমরা ভয় কর না কেন? তাঁর ব্যাখ্যা, না-বাচক শব্দ সঙ্গে এলে আরবরা রাজা, মানে আশা, শব্দটি ভয়ের অর্থে ব্যবহার করে। প্রমাণ হিসেবে তিনি কবি আবু যুআইবের একটি চরণ আনেন। মধু সংগ্রহকারীকে মৌমাছি হুল ফোটায়, অথচ সে হুলের ভয় করে না। সা'দীও একই অর্থ নেন।"
+          },
+          {
+            "en": "So the verse is the evidence brought for the rebuke. The Muyassar binds the two into one sentence: what is wrong with you, O people, that you do not fear Allah's greatness and authority, when He created you in graded stages? Al-Qurtubi closes his note on 71:13 with the words then He pointed them to that, and quotes this verse. As-Sa'di adds that Allah has no standing among them. The answer to a heart that does not feel Allah's greatness is a look at how that heart came to be.",
+            "bn": "অর্থাৎ ভর্ৎসনার পক্ষে প্রমাণ হিসেবেই এ আয়াত এসেছে। মুয়াসসার দুটিকে বেঁধে দেয় একটি বাক্যে: হে কওম, তোমাদের কী হলো, আল্লাহর মহিমা ও ক্ষমতাকে ভয় কর না, অথচ তিনি তোমাদের সৃষ্টি করেছেন ধাপে ধাপে? ৭১:১৩ আয়াতের আলোচনা কুরতুবী শেষ করেন এই কথায়: তারপর তিনি তাদের সেদিকে পথ দেখালেন। এরপরই তিনি এ আয়াত উদ্ধৃত করেন। সা'দী যোগ করেন, তাদের কাছে আল্লাহর কোনো কদরই ছিল না। যে অন্তর আল্লাহর মহিমা টের পায় না, তার জবাব হলো একবার ফিরে দেখা, সে অন্তর নিজে কীভাবে তৈরি হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Tawr Is One Turn",
+          "bn": "তাওর মানে এক পালা"
+        },
+        "p": [
+          {
+            "en": "Atwar is the plural of tawr, and al-Qurtubi gives its sense in the language: al-marra, one time, a single turn. Al-Baghawi glosses the plural with a near synonym, tarat, times, and then with halan ba'da hal, state after state. At-Tabari uses the same phrase: He created you state after state, a tawr as a drop, a tawr as a clot, a tawr as a lump of flesh. Each stage is one turn of the making, then it gives way to the next. Nothing in the word says the stages were few.",
+            "bn": "আতওয়ার শব্দটি তাওরের বহুবচন। ভাষায় এর অর্থ কী, কুরতুবী তা বলে দেন: আল-মাররা, মানে একবার, এক পালা। বাগাভী বহুবচনটির ব্যাখ্যা দেন কাছাকাছি অর্থের আরেকটি শব্দে, তারাত, মানে বারবার। তারপর বলেন হালান বা'দা হাল, এক অবস্থার পর আরেক অবস্থা। তাবারীও একই কথা বলেন: তিনি তোমাদের সৃষ্টি করেছেন এক অবস্থার পর আরেক অবস্থায়। এক পালায় ফোঁটা, এক পালায় জমাট রক্ত, এক পালায় মাংসপিণ্ড। প্রতিটি ধাপ গড়ার কাজের একেকটি পালা, যা শেষ হলে জায়গা ছেড়ে দেয় পরেরটিকে। ধাপ যে অল্প কয়টি, শব্দে এমন কোনো ইঙ্গিত নেই।"
+          },
+          {
+            "en": "At-Tabari then says that the people of interpretation said much as he did, and he quotes no one who read the word another way. Al-Qurtubi draws the force out of it: whoever did this and had power over it is the more deserving that you magnify Him. The argument is short. You did not make your first turn, nor the turn after it. He who did has a claim on your awe, and that awe was exactly what 71:13 found missing in Nuh's people.",
+            "bn": "এরপর তাবারী বলেন, তাফসীরের আলেমগণ তাঁর কথার মতোই বলেছেন। শব্দটিকে অন্যভাবে পড়েছেন, এমন কারও কথা তিনি আনেন না। কুরতুবী এর জোরটা বের করে আনেন: যিনি এ কাজ করেছেন এবং এতে সক্ষম, তাঁকেই তোমাদের সম্মান করা বেশি সংগত। যুক্তিটি ছোট। নিজের প্রথম পালা আপনি নিজে গড়েননি, তার পরেরটিও না। যিনি গড়েছেন, আপনার ভয় ও সম্মান তাঁর পাওনা। আর ৭১:১৩ আয়াত নূহ (আঃ)-এর কওমের মধ্যে ঠিক এ জিনিসটিরই অভাব দেখেছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Drop, Clot, Then Lump",
+          "bn": "ফোঁটা, রক্তপিণ্ড, তারপর মাংসপিণ্ড"
+        },
+        "p": [
+          {
+            "en": "The reading most of the commentators give first is the womb. At-Tabari reports from Ibn 'Abbas: a drop, then a clot, then a lump of flesh. He reports the same three words from ad-Dahhak. Al-Qurtubi gives it from Ibn 'Abbas too and adds: that is, stage after stage until the creation is complete, as mentioned in Surat al-Mu'minun. Al-Baghawi has the same list and the same ending, up to the completion of the creation. The three nouns are nutfa, 'alaqa and mudgha.",
+            "bn": "বেশির ভাগ তাফসীরকার প্রথমে যে ব্যাখ্যা দেন, তা মায়ের গর্ভের কথা। তাবারী ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন: প্রথমে ফোঁটা, তারপর জমাট রক্ত, তারপর মাংসপিণ্ড। একই তিনটি শব্দ তিনি দাহহাক থেকেও আনেন। কুরতুবীও কথাটি ইবন আব্বাস (রাঃ) থেকে উদ্ধৃত করেন, আর যোগ করেন: অর্থাৎ এক ধাপের পর আরেক ধাপ, সৃষ্টি পূর্ণ হওয়া পর্যন্ত, যেমন সূরা মুমিনূনে বলা হয়েছে। বাগাভীর তালিকাও এক, শেষও একই কথায়: সৃষ্টি পূর্ণ হওয়া পর্যন্ত। আরবি তিনটি শব্দ হলো নুতফা, আলাকা আর মুদগা।"
+          },
+          {
+            "en": "Ibn Kathir opens with it has been said, and then names those who said it: Ibn 'Abbas, 'Ikrima, Qatada, Yahya ibn Rafi', as-Suddi and Ibn Zayd. The Muyassar takes the list one step further and calls the stages graded: a drop, then a clot, then a lump, then bones and flesh. In all of these the stages belong to the time before birth, and in all of them the verse points to what each listener once was, long before any of them could deny or affirm anything.",
+            "bn": "ইবন কাসীর শুরু করেন 'বলা হয়েছে' কথাটি দিয়ে, তারপর যাঁরা বলেছেন তাঁদের নাম দেন: ইবন আব্বাস (রাঃ), ইকরিমা, কাতাদা, ইয়াহইয়া ইবন রাফি', সুদ্দী আর ইবন যায়দ। মুয়াসসার তালিকাটিকে আরও একটি ধাপ এগিয়ে নেয়, আর ধাপগুলোকে বলে পর্যায়ক্রমিক: ফোঁটা, তারপর জমাট রক্ত, তারপর মাংসপিণ্ড, তারপর হাড় আর মাংস। এসব ব্যাখ্যায় ধাপগুলো জন্মের আগের সময়ের। আর সবগুলোতেই আয়াত আঙুল তোলে প্রত্যেক শ্রোতা একসময় যা ছিল তার দিকে। তখনো সে কিছু অস্বীকার বা স্বীকার করার মতো হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mujahid Begins From Dust",
+          "bn": "মুজাহিদের তালিকা শুরু মাটিতে"
+        },
+        "p": [
+          {
+            "en": "Mujahid's list, in the chain at-Tabari gives through Ibn Abi Najih, starts one step earlier: from dust, then from a drop, then from a clot, then what is mentioned, until His creation of him is complete. In another chain, through Mansur, Mujahid keeps to a drop and then a clot, and sums it up as one thing after another. Dust before the drop widens the frame. The surah itself returns to the earth in 71:17, where Allah causes them to grow from it, and that verse can take up the theme.",
+            "bn": "তাবারী ইবন আবী নাজীহের সূত্রে মুজাহিদের যে তালিকা আনেন, তা শুরু হয় এক ধাপ আগে: মাটি থেকে, তারপর ফোঁটা থেকে, তারপর জমাট রক্ত থেকে, তারপর যা যা উল্লেখ আছে, যতক্ষণ না তার সৃষ্টি পূর্ণ হয়। মানসূরের সূত্রে আরেক বর্ণনায় মুজাহিদ শুধু ফোঁটা আর জমাট রক্তের কথা বলেন, আর সারকথা দেন এভাবে: একটির পর আরেকটি। ফোঁটার আগে মাটিকে রাখায় ছবির পরিসর বড় হয়ে যায়। সূরাটিও ৭১:১৭ আয়াতে মাটির কথায় ফিরে আসে, যেখানে আল্লাহ তাদের মাটি থেকে উদগত করেন। সে প্রসঙ্গ সে আয়াতের।"
+          },
+          {
+            "en": "Qatada is given in two chains. In the longer, from Sa'id, he names a drop, then a clot, then bones; then Allah clothed the bones with flesh, then produced him as another creation and made hair grow on him, and Qatada ends with the words so blessed is Allah, the best of creators, the close of 23:14. In the shorter, from Ma'mar, he says a drop, then a clot, then a creation, stage after stage. Both chains keep the same order: the drop first, the clot after it.",
+            "bn": "কাতাদার কথা এসেছে দুই সূত্রে। সাঈদের সূত্রে লম্বা বর্ণনায় তিনি বলেন: ফোঁটা, তারপর জমাট রক্ত, তারপর হাড়। এরপর আল্লাহ হাড়কে মাংসে ঢেকে দিলেন, তারপর তাকে গড়ে তুললেন আরেক সৃষ্টিরূপে, আর তার গায়ে চুল গজালেন। কাতাদা কথা শেষ করেন এই শব্দে: অতএব কত মহান আল্লাহ, শ্রেষ্ঠ স্রষ্টা। এটি ২৩:১৪ আয়াতের শেষাংশ। মা'মারের সূত্রে ছোট বর্ণনায় তিনি বলেন: ফোঁটা, তারপর জমাট রক্ত, তারপর এক ধাপের পর আরেক ধাপে সৃষ্টি। দুই সূত্রেই ক্রম এক: আগে ফোঁটা, তার পরে জমাট রক্ত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Blood Mixes With the Drop",
+          "bn": "ফোঁটার সঙ্গে যখন রক্ত মেশে"
+        },
+        "p": [
+          {
+            "en": "Ibn Zayd, as at-Tabari reports him, gives the fullest list and the only one with an extra step. First a tawr as the drop; then a tawr as amshaj, mingled, when the blood mixes with the drop; then the blood overcomes the drop and it becomes a clot; then it becomes a lump of flesh, then bones, then the bones are clothed with flesh. Of the voices at-Tabari quotes on this verse, Ibn Zayd alone names that mingled stage between the drop and the clot.",
+            "bn": "তাবারীর বর্ণনায় ইবন যায়দের তালিকাই সবচেয়ে পূর্ণ, আর একমাত্র তাতেই একটি বাড়তি ধাপ আছে। প্রথম পালায় ফোঁটা। তারপর এক পালায় আমশাজ, মানে মিশ্রিত, যখন ফোঁটার সঙ্গে রক্ত মিশে যায়। তারপর রক্ত ফোঁটাকে ছাপিয়ে যায়, আর তা হয়ে যায় জমাট রক্ত। এরপর মাংসপিণ্ড, তারপর হাড়, তারপর হাড়কে মাংসে ঢেকে দেওয়া। এ আয়াতে তাবারী যাঁদের কথা আনেন, তাঁদের মধ্যে কেবল ইবন যায়দই ফোঁটা আর জমাট রক্তের মাঝে এই মিশ্রণের ধাপটির নাম নেন।"
+          },
+          {
+            "en": "These lists are drawn from the Qur'an's own wording, and al-Qurtubi sends the reader to al-Mu'minun, where 23:12 to 23:14 set the stages out in order. That passage is the parallel to read beside this verse. The commentators cited here make no claim about the stages beyond these lists, and this article makes none either. Nor does any of them attach a hadith to the verse, so none is quoted here. Their point is not anatomy. It is that the listener was made, turn by turn, by Someone else.",
+            "bn": "এ তালিকাগুলো নেওয়া হয়েছে কুরআনের নিজের শব্দ থেকে। কুরতুবী পাঠককে পাঠান সূরা মুমিনূনে, যেখানে ২৩:১২ থেকে ২৩:১৪ আয়াতে ধাপগুলো ক্রম ধরে বলা আছে। এ আয়াতের পাশে রেখে পড়ার মতো অংশ সেটিই। এখানে যেসব তাফসীরকারের কথা এসেছে, ধাপগুলো নিয়ে এ তালিকার বাইরে তাঁরা আর কোনো দাবি করেন না, এ লেখাও করছে না। কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদীসও জুড়ে দেয়নি, তাই এখানে কোনো হাদীস উদ্ধৃত হয়নি। তাঁদের মূল কথা শরীরতত্ত্ব নয়। মূল কথা হলো, শ্রোতাকে পালায় পালায় গড়েছেন অন্য কেউ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Stages After the Womb",
+          "bn": "গর্ভের পরের পালাগুলো"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di carries the word past birth. Atwar, he says, is creation after creation: in the mother's belly, then in the time of nursing, then in childhood, then at the age of discernment, then in youth, and on to wherever a person's creation finally reaches. On this reading the stages did not stop when the listener was born. They are still running, and the person hearing Nuh's question is standing in one of them while he refuses to give Allah His due.",
+            "bn": "সা'দী শব্দটিকে নিয়ে যান জন্মের পরেও। তাঁর কথায় আতওয়ার মানে এক সৃষ্টির পর আরেক সৃষ্টি: মায়ের পেটে, তারপর দুধ পানের সময়ে, তারপর শৈশবে, তারপর ভালো-মন্দ বোঝার বয়সে, তারপর যৌবনে, আর এভাবে মানুষের সৃষ্টি শেষ পর্যন্ত যেখানে গিয়ে পৌঁছায় সেখান পর্যন্ত। এ ব্যাখ্যায় শ্রোতা জন্ম নেওয়ার সঙ্গে সঙ্গে ধাপগুলো থেমে যায়নি। এখনো চলছে। নূহ (আঃ)-এর প্রশ্ন যে শুনছে, সে নিজেও তখন এমনই একটি ধাপে দাঁড়িয়ে, অথচ আল্লাহর হক দিতে অস্বীকার করছে।"
+          },
+          {
+            "en": "Al-Qurtubi records three wider readings, each introduced with it was said and none given a name. One: atwar means children, then youths, then the old and the weak, then the strong. Another: kinds of people, healthy and sick, seeing and blind, rich and poor. A third: their differing in character and in deeds. These read the plural as the many conditions people pass through or are spread across, rather than the turns of one body's forming. He sets all three after the report from Ibn 'Abbas.",
+            "bn": "কুরতুবী আরও বিস্তৃত তিনটি ব্যাখ্যা আনেন। প্রতিটির শুরুতে 'বলা হয়েছে', কারও নাম নেই। একটি: আতওয়ার মানে শিশু, তারপর তরুণ, তারপর বৃদ্ধ ও দুর্বল, তারপর শক্তিমান। আরেকটি: মানুষের নানা ধরন, সুস্থ ও অসুস্থ, দৃষ্টিমান ও অন্ধ, ধনী ও গরিব। তৃতীয়টি: চরিত্র ও আমলে মানুষে মানুষে পার্থক্য। এসব ব্যাখ্যা বহুবচনটিকে পড়ে একটি শরীর গড়ার পালা হিসেবে নয়, বরং মানুষ যেসব অবস্থা পেরোয় বা যেসব অবস্থায় ছড়িয়ে থাকে, সেগুলো হিসেবে। তিনটিকেই তিনি রাখেন ইবন আব্বাস (রাঃ)-এর বর্ণনার পরে।"
+          },
+          {
+            "en": "The two sets of readings sit side by side in the sources. At-Tabari's authorities all read the stages as the forming of the body, and he records no other view. The wider senses come in as-Sa'di's own gloss and in al-Qurtubi's unnamed reports. The sources do not rank them against each other beyond that order, and neither will this article. What both share is the plural: whichever stages are meant, there were many, and the listener chose none of them.",
+            "bn": "উৎসগুলোতে দুই ধরনের ব্যাখ্যা পাশাপাশি আছে। তাবারী যাঁদের কথা আনেন, তাঁরা সবাই ধাপগুলোকে পড়েছেন শরীর গড়ে ওঠার ধাপ হিসেবে, আর অন্য কোনো মত তিনি উল্লেখ করেন না। বিস্তৃত অর্থগুলো এসেছে সা'দীর নিজের ব্যাখ্যায় আর কুরতুবীর নামহীন বর্ণনায়। এই ক্রমের বাইরে উৎসগুলো এদের মধ্যে কোনটি অগ্রগণ্য তা বলে না, এ লেখাও বলবে না। দুই ধরনেরই মিল বহুবচনে। যে ধাপের কথাই হোক, ধাপ ছিল অনেক, আর শ্রোতা তার একটিও বেছে নেয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Sign Carried Within",
+          "bn": "নিজের ভেতরে বয়ে চলা নিদর্শন"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi opens his note on the verse with its purpose: He placed for you, within yourselves, a sign that points to His oneness. The proof Nuh (AS) brings first is not far off in the sky or out in the fields. It is the listener's own body and history. Every person who heard him had passed through these turns, and none could say he had arranged them. The question of 71:13 is answered from the nearest evidence there is, before the appeal lifts the eyes to anything else.",
+            "bn": "আয়াতের আলোচনা কুরতুবী শুরু করেন তার উদ্দেশ্য দিয়ে: তিনি তোমাদের নিজেদের ভেতরেই রেখেছেন এক নিদর্শন, যা তাঁর একত্বের দিকে পথ দেখায়। নূহ (আঃ) প্রথম যে প্রমাণ সামনে আনেন, তা দূর আকাশে নয়, মাঠে-প্রান্তরেও নয়। তা শ্রোতার নিজের শরীর আর নিজের অতীত। যারা তাঁর কথা শুনেছিল, তাদের প্রত্যেকে এই পালাগুলো পেরিয়ে এসেছে, আর কেউ বলতে পারত না যে সে নিজে এগুলো সাজিয়েছে। ৭১:১৩ আয়াতের প্রশ্নের জবাব আসে সবচেয়ে কাছের প্রমাণ দিয়ে, অন্য কোনো দিকে চোখ তোলার আগে।"
+          },
+          {
+            "en": "As-Sa'di draws two conclusions. The One who alone created and alone arranged this wondrous ordering must alone be singled out for worship and tawhid. And in reminding them how they began, there is a prompt to accept the return: the One who brought them into being from nothing is able to bring them back after their death. So the verse argues both for His oneness and for the life to come, and it does so from what the listener already knows about himself.",
+            "bn": "সা'দী এ থেকে দুটি সিদ্ধান্ত টানেন। যিনি একাই সৃষ্টি করেছেন আর একাই এই বিস্ময়কর ব্যবস্থা সাজিয়েছেন, ইবাদত ও তাওহীদে একমাত্র তাঁকেই আলাদা করে নেওয়া জরুরি। আর তাদের শুরুর কথা মনে করিয়ে দেওয়ার মধ্যে আছে পুনরুত্থান মেনে নেওয়ার ইঙ্গিত। যিনি তাদের শূন্য থেকে অস্তিত্বে এনেছেন, মৃত্যুর পর তাদের ফিরিয়ে আনতেও তিনি সক্ষম। ফলে আয়াতটি একসঙ্গে দুটি কথার পক্ষে যুক্তি দেয়: আল্লাহর একত্ব আর আখিরাত। আর যুক্তিটা দাঁড় করায় শ্রোতা নিজের সম্পর্কে যা আগে থেকেই জানে, তার উপর।"
+          },
+          {
+            "en": "From here the appeal widens. In 71:15 Nuh (AS) turns their eyes to the seven heavens in layers, and that verse has its own entry. The earth comes in 71:17 to 71:20: they were made to grow from it, they will be returned into it and brought out again in 71:18, and in 71:19 it is spread out for them. Each of those has its own place. This verse stays with the first and closest sign, the sign every listener carries.",
+            "bn": "এখান থেকে আহ্বানটি প্রশস্ত হয়। ৭১:১৫ আয়াতে নূহ (আঃ) তাদের চোখ ফেরান স্তরে স্তরে সাজানো সাতটি আসমানের দিকে, তার আলোচনা সে আয়াতের নিজের অংশে। জমিনের কথা আসে ৭১:১৭ থেকে ৭১:২০ আয়াতে। মাটি থেকে তাদের উদগত করা হয়েছে, ৭১:১৮ আয়াতে বলা হয়েছে সেখানেই তাদের ফিরিয়ে নিয়ে আবার বের করা হবে, আর ৭১:১৯ আয়াতে জমিন তাদের জন্য বিছিয়ে দেওয়া। এগুলোর প্রতিটির নিজস্ব জায়গা আছে। এ আয়াত থাকে প্রথম ও সবচেয়ে কাছের নিদর্শনটি নিয়ে, যা প্রত্যেক শ্রোতা নিজের ভেতরে বয়ে বেড়ায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said First to Nuh's People",
+          "bn": "প্রথমে শুনেছিল নূহের কওম"
+        },
+        "p": [
+          {
+            "en": "The verse reports what Nuh (AS) said to his own people, who did not answer him and whose end the surah records in 71:25. It describes that address and nothing more. It licenses nothing against any living person or community: it gives no one the right to call a neighbour, a family or a nation the people of Nuh, and it is not a sentence passed on anyone who today struggles with doubt. The rebuke was spoken by a prophet, to the people he was sent to.",
+            "bn": "আয়াতটি জানায়, নূহ (আঃ) নিজের কওমকে কী বলেছিলেন। তারা তাঁর ডাকে সাড়া দেয়নি, আর তাদের পরিণতির কথা সূরাটি বলেছে ৭১:২৫ আয়াতে। আয়াত শুধু সেই ভাষণের বর্ণনা দেয়, এর বেশি কিছু নয়। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো অনুমতি দেয় না। প্রতিবেশী, পরিবার বা কোনো জাতিকে নূহের কওম বলে দাগিয়ে দেওয়ার অধিকার কাউকে দেয় না। আজ যে মানুষ সন্দেহের সঙ্গে লড়ছে, তার উপরও এটি কোনো রায় নয়। ভর্ৎসনাটি এক নবীর মুখের, যাদের কাছে তাঁকে পাঠানো হয়েছিল তাদের উদ্দেশে।"
+          },
+          {
+            "en": "Yet the argument still reaches the reader, because it rests on a fact true of everyone. Each of us was once a drop, then a clot, then a lump, and later a child who could not yet tell right from wrong. None of those turns was ours to choose. If that is remembered, awe of Allah has somewhere to begin, gentleness towards those at weaker stages comes more easily, and the return after death sounds less strange. The first evidence for the One who made you is you.",
+            "bn": "তবু যুক্তিটি পাঠকের কাছেও পৌঁছায়, কারণ এর ভিত্তি এমন এক সত্য যা সবার বেলায় খাটে। আমরা প্রত্যেকে একসময় ছিলাম ফোঁটা, তারপর জমাট রক্ত, তারপর মাংসপিণ্ড। পরে হয়েছি এমন শিশু, যে ভালো-মন্দ আলাদা করতে পারত না। এর কোনো পালাই আমরা নিজেরা বেছে নিইনি। কথাটা মনে থাকলে আল্লাহর প্রতি ভয় ও সম্মানের একটা শুরু মেলে। দুর্বল ধাপে থাকা মানুষের প্রতি কোমল হওয়া সহজ হয়। আর মৃত্যুর পর ফিরে আসার কথাও আর অদ্ভুত শোনায় না। যিনি আপনাকে গড়েছেন, তাঁর প্রথম প্রমাণ আপনি নিজেই।"
+          }
+        ]
+      }
+    ]
+  },
   "71:15": {
     "sections": [
       {

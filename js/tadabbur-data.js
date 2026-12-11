@@ -56763,6 +56763,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The Qur'an is Allah's speech, conveyed by a noble messenger; hear it as His word, not a reciter's, and pass it on exactly as it came to you.",
     "lessonBn": "কুরআন আল্লাহর কালাম, এক সম্মানিত রসূল তা পৌঁছে দিয়েছেন। একে কোনো পাঠকের নয়, তাঁরই বাণী হিসেবে শুনুন, আর যেমন পেয়েছেন ঠিক তেমনই অন্যের কাছে পৌঁছে দিন।"
+  },
+  "71:14": {
+    "reflectionEn": "Three Arabic words, set against a question. Nuh has asked his people why they do not hold Allah in awe, and here is the reason they should: He created you in stages. Not all at once, and not by your own design. There was a time you were a drop, then something clinging, then a small lump, then bones clothed in flesh, then a child, a youth, and whatever you are now. Every one of those stages happened to you before you could choose it. It is a sign carried inside you, close enough to touch and easy to overlook. Which stage am I in now, and do I treat it as my own work?",
+    "reflectionBn": "আরবিতে তিনটি শব্দ, আর সেগুলো দাঁড়িয়ে আছে একটি প্রশ্নের সামনে। নূহ (আঃ) তাঁর কওমকে জিজ্ঞেস করেছেন, আল্লাহর মর্যাদাকে তোমরা কেন ভয় কর না? জবাবে এ আয়াত: তিনি তো তোমাদের সৃষ্টি করেছেন ধাপে ধাপে। এক ধাক্কায় নয়, আর আপনার নিজের নকশায়ও নয়। একসময় আপনি ছিলেন এক ফোঁটা পানি, তারপর লেগে থাকা কিছু, তারপর ছোট্ট একটি মাংসপিণ্ড, তারপর মাংসে মোড়া হাড়। এরপর শিশু, তরুণ, আর আজ যা আছেন তা। এর কোনো ধাপই আপনি বেছে নেননি, বেছে নেওয়ার আগেই সব ঘটে গেছে। এ এক নিদর্শন, যা আপনি নিজের ভেতরেই বয়ে বেড়ান। এত কাছে যে ছোঁয়া যায়, অথচ সহজেই চোখ এড়িয়ে যায়। আমি এখন কোন ধাপে আছি? আর এ ধাপটাকে কি আমি নিজের কৃতিত্ব বলে ধরে নিয়েছি?",
+    "pointsEn": [
+      "When did I last think about the stages I passed through before I could know anything, and who carried me through them?",
+      "What in my life do I take credit for that was, in truth, given to me one stage at a time?",
+      "If the One who formed me from a drop brought me through every stage, why would I doubt that He can bring me back after death?",
+      "Is my awe of Allah growing as I move from one stage of life to the next, or has familiarity dulled it?",
+      "How do I treat people who are at a weaker stage than mine: the very young, the sick and the old?"
+    ],
+    "pointsBn": [
+      "কিছু বোঝার বয়স হওয়ার আগে যেসব ধাপ পেরিয়ে এসেছি, সেগুলোর কথা শেষ কবে ভেবেছি? আর কে আমাকে সেসব পার করিয়ে এনেছেন?",
+      "জীবনের কোন জিনিসকে আমি নিজের অর্জন বলে দাবি করি, অথচ আসলে তা আমাকে দেওয়া হয়েছে ধাপে ধাপে?",
+      "যিনি এক ফোঁটা পানি থেকে গড়ে প্রতিটি ধাপ পার করিয়েছেন, মৃত্যুর পর তিনি আবার ফিরিয়ে আনতে পারবেন কি না, তা নিয়ে আমার সন্দেহ কেন?",
+      "জীবনের এক ধাপ থেকে আরেক ধাপে যেতে যেতে আল্লাহর প্রতি আমার ভয় ও সম্মান কি বাড়ছে, নাকি অভ্যাসে তা ফিকে হয়ে যাচ্ছে?",
+      "যারা আমার চেয়ে দুর্বল ধাপে আছে, যেমন ছোট শিশু, অসুস্থ মানুষ আর বৃদ্ধ, তাদের সঙ্গে আমি কেমন আচরণ করি?"
+    ],
+    "lessonEn": "You were made stage by stage, and chose none of the stages; let that move you to hold Allah in awe and worship Him alone.",
+    "lessonBn": "আপনাকে গড়া হয়েছে ধাপে ধাপে, আর কোনো ধাপই আপনি বেছে নেননি; এ কথা ভেবে আল্লাহকে যথাযথ ভয় ও সম্মান করুন, আর ইবাদত করুন কেবল তাঁরই।"
   }
 };
 
