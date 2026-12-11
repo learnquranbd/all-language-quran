@@ -303,6 +303,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "62:6": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Claim Meets Its Test",
+          "bn": "দাবির সামনে পরীক্ষা"
+        },
+        "p": [
+          {
+            "en": "Qul ya-ayyuha-lladhina hadu in za'amtum annakum awliya'u lillahi min duni n-nas, fa-tamannawu l-mawta in kuntum sadiqin: say, O you who are Jews, if you claim that you are the allies of Allah to the exclusion of other people, then wish for death, if you are truthful. The verse comes straight after the parable of 62:5, the donkey carrying volumes, and opens the short passage that runs to 62:8. Ibn Kathir's abridged English treats 62:5 to 62:8 as one unit.",
+            "bn": "কুল ইয়া আইয়্যুহাল্লাযীনা হাদূ ইন যাআমতুম আন্নাকুম আওলিয়াউ লিল্লাহি মিন দূনিন নাস, ফাতামান্নাউল মাওতা ইন কুনতুম সাদিকীন: বলো, হে ইহুদিরা, তোমরা যদি দাবি করো যে অন্য সব মানুষকে বাদ দিয়ে কেবল তোমরাই আল্লাহর বন্ধু, তাহলে মৃত্যু কামনা করো, যদি তোমরা সত্যবাদী হও। আয়াতটি এসেছে ৬২:৫-এর দৃষ্টান্তের ঠিক পরে, যেখানে গাধা কিতাবের বোঝা বয়ে বেড়ায়। এখান থেকে শুরু হয় ছোট্ট একটি অংশ, যা গিয়ে থামে ৬২:৮ আয়াতে। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ ৬২:৫ থেকে ৬২:৮ পর্যন্ত পুরোটা একসঙ্গে আলোচনা করে।"
+          },
+          {
+            "en": "The shape is a command wrapped around two conditions. The Prophet ﷺ is told qul, say, so the words are his to deliver and Allah's to author. Then comes the first condition, in za'amtum, if you claim; then the demand, fa-tamannaw, then wish; and a second condition closes the verse, in kuntum sadiqin, if you are truthful. At-Tabari opens his comment by restating the address: say, O Muhammad, to the Jews.",
+            "bn": "আয়াতের গড়নটা এমন: একটি আদেশ, তাকে ঘিরে দুটি শর্ত। নবী ﷺ-কে বলা হচ্ছে কুল, বলো। অর্থাৎ কথাগুলো পৌঁছে দেবেন তিনি, কিন্তু কথার মালিক আল্লাহ। প্রথমে শর্ত: ইন যাআমতুম, যদি তোমরা দাবি করো। তারপর দাবি পূরণের আহ্বান: ফাতামান্নাউ, তবে কামনা করো। শেষে আরেকটি শর্তে আয়াত থামে: ইন কুনতুম সাদিকীন, যদি তোমরা সত্যবাদী হও। তাবারী তাঁর ব্যাখ্যা শুরু করেন সম্বোধনটা আবার বলে: হে মুহাম্মাদ, ইহুদিদের বলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Are Alladhina Hadu",
+          "bn": "আল্লাযীনা হাদূ কারা"
+        },
+        "p": [
+          {
+            "en": "Alladhina hadu is rendered in most translations as those who are Jews, and at-Tabari's own paraphrase, say to the Jews, takes it in that plain sense. He also records a second gloss, through Yunus from Ibn Wahb, from Ibn Zayd: qul ya-ayyuha-lladhina hadu means say, O you who repented, and it is addressed to the Jews. Ibn Zayd draws the gloss from the words of Musa (AS) in 7:156, inna hudna ilayk, which he explains as we have repented to You. On that gloss, the very name by which they are called carries a memory of turning back to Allah.",
+            "bn": "আল্লাযীনা হাদূ, অধিকাংশ অনুবাদে এর অর্থ ইহুদিরা। তাবারীর নিজের ব্যাখ্যাও সোজা এই অর্থে: ইহুদিদের বলো। তবে তিনি আরেকটি ব্যাখ্যাও সংকলন করেন, ইউনুস থেকে, তিনি ইবন ওয়াহব থেকে, তিনি ইবন যায়দ থেকে। ইবন যায়দের মতে কুল ইয়া আইয়্যুহাল্লাযীনা হাদূ মানে: বলো, হে তওবাকারীরা। আর সম্বোধনটা ইহুদিদের প্রতি। এই ব্যাখ্যা তিনি নিয়েছেন ৭:১৫৬ আয়াতে মূসা (আঃ)-এর কথা থেকে: ইন্না হুদনা ইলাইক। ইবন যায়দ এর অর্থ করেন, আমরা তোমার কাছে তওবা করেছি। এই ব্যাখ্যা ধরলে যে নামে তাদের ডাকা হচ্ছে, সেই নামের ভেতরেই আল্লাহর দিকে ফিরে আসার স্মৃতি লুকিয়ে আছে।"
+          },
+          {
+            "en": "Al-Muyassar words the address more sharply. Its paraphrase runs: say, O Messenger, to those who held fast to the Jewish religion in its altered form, if you have claimed, falsely, that you are the beloved of Allah apart from other people, then wish for death, if you are truthful in claiming that Allah loves you. Ma'arif al-Qur'an is harsher still, naming their disbelief, their associating of partners with Allah and their moral aberration alongside the claim. These are the commentators' own words, reported here as theirs. The verse itself names a claim and sets a test.",
+            "bn": "মুয়াসসার সম্বোধনটা আরও কড়া ভাষায় বলে। তার ব্যাখ্যা: হে রাসূল, যারা বিকৃত ইহুদি ধর্ম আঁকড়ে ধরেছে, তাদের বলুন, তোমরা যদি মিথ্যা দাবি করে থাকো যে অন্য মানুষকে বাদ দিয়ে তোমরাই আল্লাহর প্রিয়, তবে মৃত্যু কামনা করো, যদি আল্লাহর ভালোবাসার দাবিতে তোমরা সত্যবাদী হও। মাআরিফুল কুরআনের ভাষা আরও কঠোর। দাবির পাশাপাশি সেখানে তাদের কুফর, শিরক আর নৈতিক বিচ্যুতির কথাও আসে। এগুলো তাফসীরকারদের নিজেদের কথা, এখানে তাঁদের নামেই উদ্ধৃত। আয়াত নিজে শুধু একটা দাবির কথা বলে, আর সেই দাবির সামনে একটা পরীক্ষা রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Allies Apart From Everyone",
+          "bn": "সবাইকে বাদ দিয়ে বন্ধু"
+        },
+        "p": [
+          {
+            "en": "What exactly were they claiming? Al-Muyassar glosses za'amtum as idda'aytum, you have claimed. Al-Qurtubi supplies the claim from elsewhere in the Qur'an: when the Jews laid claim to distinction and said, we are the sons of Allah and His beloved, the words reported in 5:18, Allah said, if you claim that you are the allies of Allah to the exclusion of other people. Al-Baghawi ties the closing condition to the same words: if you are truthful that you are the sons of Allah and His beloved.",
+            "bn": "তারা আসলে কী দাবি করত? মুয়াসসার যাআমতুম শব্দের ব্যাখ্যা দেয় ইদ্দাআইতুম দিয়ে, অর্থাৎ তোমরা দাবি করেছ। দাবিটা কী, কুরতুবী তা কুরআনের অন্য জায়গা থেকে এনে দেখান। ইহুদিরা যখন নিজেদের শ্রেষ্ঠত্ব দাবি করল আর বলল, আমরা আল্লাহর পুত্র ও তাঁর প্রিয়জন, যে কথা ৫:১৮ আয়াতে উদ্ধৃত, তখন আল্লাহ বললেন: তোমরা যদি দাবি করো যে অন্য মানুষকে বাদ দিয়ে তোমরাই আল্লাহর বন্ধু। বাগাভীও আয়াতের শেষ শর্তটা একই কথার সঙ্গে জুড়ে দেন: যদি তোমরা এ দাবিতে সত্যবাদী হও যে তোমরা আল্লাহর পুত্র ও তাঁর প্রিয়জন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an sets 5:18 beside a second claim, from 2:111: no one shall ever enter Paradise unless he is a Jew. Taken together, it says, they believed themselves safe and immune from the punishment of the Hereafter, and thought the blessings of Paradise their personal property. As-Sa'di states the claim more briefly: that they were on the truth and were the allies of Allah. Al-Muyassar renders awliya' as ahibba', the beloved, while at-Tabari keeps the word and draws out what it would mean for them.",
+            "bn": "মাআরিফুল কুরআন ৫:১৮ আয়াতের পাশে আরেকটি দাবি রাখে, ২:১১১ আয়াত থেকে: ইহুদি ছাড়া কেউ কখনো জান্নাতে যাবে না। দুটো মিলিয়ে মাআরিফ বলে, তারা নিজেদের আখিরাতের শাস্তি থেকে নিরাপদ ও মুক্ত ভাবত। জান্নাতের নিয়ামতকে মনে করত নিজেদের ব্যক্তিগত সম্পত্তি। সা'দী দাবিটা আরও সংক্ষেপে বলেন: তারা হকের উপর আছে আর তারাই আল্লাহর বন্ধু। মুয়াসসার আওলিয়া শব্দের অর্থ করে আহিব্বা, অর্থাৎ প্রিয়জন। তাবারী শব্দটা রেখে দেন, আর দেখান দাবিটা সত্য হলে তার মানে কী দাঁড়ায়।"
+          },
+          {
+            "en": "The phrase min duni n-nas, to the exclusion of people, is where two commentators part. At-Tabari reads it as wide as it sounds: siwakum, besides you, that is, everyone else. Al-Baghawi reads it narrowly and concretely: min duni Muhammad ﷺ wa-ashabihi, to the exclusion of Muhammad and his Companions. On the first reading the claim is a monopoly on Allah's friendship against all humankind. On the second it is a verdict given by a party to a live dispute with the Prophet ﷺ and those around him. The two readings stand side by side, with no verdict between them here.",
+            "bn": "মিন দূনিন নাস, অর্থাৎ অন্য মানুষকে বাদ দিয়ে। এই কথার ব্যাখ্যায় দুই তাফসীরকারের পথ আলাদা হয়ে যায়। তাবারী একে যতটা ব্যাপক শোনায় ততটাই ব্যাপক ধরেন: সিওয়াকুম, তোমরা ছাড়া, মানে বাকি সবাই। বাগাভী ধরেন সংকীর্ণ ও নির্দিষ্ট অর্থে: মিন দূনি মুহাম্মাদিন ﷺ ওয়া আসহাবিহি, মুহাম্মাদ ও তাঁর সাহাবিদের বাদ দিয়ে। প্রথম পাঠে দাবিটা গোটা মানবজাতির বিপরীতে আল্লাহর বন্ধুত্বের একচেটিয়া দখল। দ্বিতীয় পাঠে তা নবী ﷺ ও তাঁর সঙ্গীদের সঙ্গে চলমান এক বিরোধে এক পক্ষের রায়। দুটো পাঠই এখানে পাশাপাশি থাকল, কোনোটার পক্ষে রায় না দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Death Settles It",
+          "bn": "মৃত্যু কেন মীমাংসা করে"
+        },
+        "p": [
+          {
+            "en": "Why should death be the test? At-Tabari spells out the reasoning. If you are truthful in your saying that you are Allah's allies apart from other people, then know that Allah does not punish His allies; He honours them and grants them bliss. So if you are right in what you say, wish for death, so that you may rest from the distress of this world, its worries and its griefs, and pass by death to the repose of the Gardens and their bliss. The test, in his reading, asks them only to want what their own claim promises.",
+            "bn": "মৃত্যুই কেন পরীক্ষা? তাবারী যুক্তিটা খুলে বলেন। অন্য মানুষকে বাদ দিয়ে তোমরাই আল্লাহর বন্ধু, এ কথায় যদি তোমরা সত্যবাদী হও, তবে জেনে রাখো, আল্লাহ তাঁর বন্ধুদের শাস্তি দেন না। বরং তাদের সম্মান দেন, নিয়ামতে রাখেন। কাজেই নিজেদের কথায় তোমরা যদি সঠিক হও, মৃত্যু কামনা করো। তাতে দুনিয়ার কষ্ট, দুশ্চিন্তা আর দুঃখ থেকে মুক্তি পাবে, আর মৃত্যুর পথ ধরে পৌঁছে যাবে জান্নাতের প্রশান্তি ও নিয়ামতে। তাবারীর পাঠে পরীক্ষাটা তাদের কাছে শুধু এটুকুই চায়: নিজেদের দাবি যা প্রতিশ্রুতি দেয়, তা-ই তারা কামনা করুক।"
+          },
+          {
+            "en": "Al-Qurtubi gives the same logic in fewer words: for the allies of Allah there is honour with Him, so wish for death, that you may reach what the allies of Allah reach. Al-Baghawi puts it as a road: death is what brings you to Him. In all three the claim and the wish belong together. Whoever is certain that the house ahead is a house of honour has no reason to dread its door, and a dread of the door says something about what one expects to find behind it.",
+            "bn": "কুরতুবী একই যুক্তি দেন আরও কম কথায়: আল্লাহর বন্ধুদের জন্য তাঁর কাছে আছে সম্মান। তাই মৃত্যু কামনা করো, যাতে আল্লাহর বন্ধুরা যেখানে পৌঁছায় তোমরাও সেখানে পৌঁছাতে পারো। বাগাভী কথাটা বলেন পথের ছবিতে: মৃত্যুই তোমাদের তাঁর কাছে পৌঁছে দেয়। তিনজনের ব্যাখ্যাতেই দাবি আর কামনা একসঙ্গে বাঁধা। সামনের ঘর যে সম্মানের ঘর, এ বিষয়ে যে নিশ্চিত, তার দরজাকে ভয় পাওয়ার কোনো কারণ নেই। দরজার প্রতি ভয় বরং বলে দেয়, ভেতরে কী আছে বলে মানুষটা আশঙ্কা করছে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an makes the argument at length. If a person believes the blessings of the Hereafter to be immeasurably better than those of this world, he must of necessity wish for death, so as to enter Paradise sooner. If he is sure that eternal blessings await him as soon as he dies, a wise man would naturally wish for death in his heart. That, it says, is why the Prophet ﷺ was told to put this challenge: reason itself demands the wish of anyone who holds the claim.",
+            "bn": "মাআরিফুল কুরআন যুক্তিটা বিস্তারিত বলে। কেউ যদি বিশ্বাস করে আখিরাতের নিয়ামত দুনিয়ার নিয়ামতের চেয়ে অপরিমেয় উত্তম, তবে জান্নাতে তাড়াতাড়ি পৌঁছাতে তার মৃত্যু কামনা করাই স্বাভাবিক। মরার সঙ্গে সঙ্গেই চিরস্থায়ী নিয়ামত মিলবে, এ বিষয়ে যে নিশ্চিত, এমন বুদ্ধিমান মানুষ মনে মনে মৃত্যু কামনা করবেই। মাআরিফ বলে, এ কারণেই নবী ﷺ-কে এই চ্যালেঞ্জ দিতে বলা হয়েছে। দাবিটা যে ধরে রাখে, যুক্তিই তার কাছে এই কামনা দাবি করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wish It, or Invoke It",
+          "bn": "কামনা, নাকি মৃত্যুর দোয়া"
+        },
+        "p": [
+          {
+            "en": "Not every commentator hears fa-tamannaw in the same way. For at-Tabari, al-Qurtubi and Ma'arif al-Qur'an the wish is a longing for their own death, the natural desire of someone sure of reaching honour, and at-Tabari adds rest from the world's grief. Al-Baghawi moves it into speech: fa-d'u bi-l-mawti 'ala anfusikum, call down death upon yourselves. In his gloss the wish is no longer only an inner state but a prayer said aloud, against oneself.",
+            "bn": "ফাতামান্নাউ শব্দটা সব তাফসীরকার একভাবে শোনেন না। তাবারী, কুরতুবী ও মাআরিফুল কুরআনের কাছে কামনাটা নিজের মৃত্যুর জন্য আকাঙ্ক্ষা। যে সম্মানে পৌঁছানোর ব্যাপারে নিশ্চিত, তার স্বাভাবিক চাওয়া। তাবারী এর সঙ্গে যোগ করেন দুনিয়ার দুঃখ থেকে মুক্তির কথা। বাগাভী কামনাটাকে মুখের কথায় নিয়ে আসেন: ফাদউ বিলমাওতি আলা আনফুসিকুম, নিজেদের উপর মৃত্যুর দোয়া করো। তাঁর ব্যাখ্যায় কামনা আর কেবল মনের অবস্থা নয়। তা মুখে উচ্চারিত দোয়া, নিজের বিরুদ্ধেই।"
+          },
+          {
+            "en": "Ibn Kathir reads it as a two-sided appeal. If you claim that you are on guidance and that Muhammad ﷺ and his Companions are astray, he paraphrases, then invoke death upon whichever of the two parties is the misguided one, if you are truthful in what you claim. In his abridged English he adds that he explained the same meaning under the parallel challenge in Surah al-Baqarah, 2:94 to 2:96: the challenge was for them to invoke Allah to destroy the misguided group, whether themselves or their opponents.",
+            "bn": "ইবন কাসীর একে পড়েন দুই পক্ষের সামনে রাখা আহ্বান হিসেবে। তাঁর ব্যাখ্যা: তোমরা যদি দাবি করো যে তোমরা হিদায়াতের উপর আছ আর মুহাম্মাদ ﷺ ও তাঁর সাহাবিরা গোমরাহ, তবে দুই দলের মধ্যে যে দল গোমরাহ, তার উপর মৃত্যুর দোয়া করো, যদি নিজেদের দাবিতে সত্যবাদী হও। সংক্ষিপ্ত ইংরেজি সংস্করণে তিনি আরও বলেন, সূরা বাকারায় একই ধরনের চ্যালেঞ্জে, ২:৯৪ থেকে ২:৯৬ আয়াতে, তিনি এই অর্থ ব্যাখ্যা করেছেন। সেখানে চ্যালেঞ্জ ছিল আল্লাহর কাছে গোমরাহ দলের ধ্বংস চাওয়া, সে দল তারা নিজেরা হোক বা তাদের প্রতিপক্ষ।"
+          },
+          {
+            "en": "So there are two pictures. In one, a people is asked to want for itself the death that its own claim calls a homecoming. In the other, two communities stand before one test, each staking itself on being in the right, and Ibn Kathir sets beside it the similar challenge in 3:61. The sources fetched for this verse give both pictures, and this article leaves them side by side. The article on 62:8 sets out Ibn Kathir's parallels in 2:94 to 2:96, 3:61 and 19:75, and they are not retold here.",
+            "bn": "তাহলে ছবি দুটো। একটিতে একটি সম্প্রদায়কে বলা হচ্ছে, তোমাদের দাবি যে মৃত্যুকে ঘরে ফেরা বলে, নিজেদের জন্য সেটাই চাও। অন্যটিতে দুই সম্প্রদায় একই পরীক্ষার সামনে দাঁড়ানো, প্রত্যেকে নিজেকে বাজি রাখছে হকের পক্ষে থাকার দাবিতে। ইবন কাসীর এর পাশে রাখেন ৩:৬১ আয়াতের অনুরূপ চ্যালেঞ্জ। এ আয়াতের জন্য সংগৃহীত সূত্রগুলো দুটো ছবিই দেয়, আর এ প্রবন্ধ দুটোকেই পাশাপাশি রেখে দিল। ২:৯৪ থেকে ২:৯৬, ৩:৬১ ও ১৯:৭৫ আয়াতে ইবন কাসীরের দেখানো মিলগুলো ৬২:৮-এর প্রবন্ধে বলা আছে, এখানে আর পুনরাবৃত্তি হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Light Test, Left Untaken",
+          "bn": "সহজ পরীক্ষা, তবু এড়িয়ে যাওয়া"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di draws the conclusion. This, he says, was a light matter. Had they known that they were on the truth, they would not have held back from a challenge which Allah made a proof of their truthfulness if they wished for death, and of their lying if they did not. Since no such wish came from them, though the challenge was announced to them openly, it became known that they themselves knew their position to be false and unsound. On his account the test cost only a sentence, and the sentence was not said.",
+            "bn": "এই অংশ যে সিদ্ধান্তের দিকে ডাকে, সা'দী তা স্পষ্ট করে বলেন। তাঁর মতে ব্যাপারটা ছিল হালকা। নিজেরা হকের উপর আছে বলে তারা জানলে এই চ্যালেঞ্জ থেকে পিছিয়ে যেত না। আল্লাহ একে প্রমাণ বানিয়েছিলেন: মৃত্যু কামনা করলে তারা সত্যবাদী, না করলে মিথ্যাবাদী। প্রকাশ্যে ঘোষণা দেওয়ার পরও তাদের কাছ থেকে এমন কামনা আসেনি। তাতেই বোঝা গেল, নিজেদের অবস্থান যে বাতিল ও ভ্রান্ত, তা তারা নিজেরাই জানত। সা'দীর বিবরণে পরীক্ষাটার দাম ছিল শুধু একটি বাক্য, আর সেই বাক্যটাই উচ্চারিত হয়নি।"
+          },
+          {
+            "en": "The verse that follows, 62:7, gives the answer in advance: they will never wish for it, because of what their hands have sent ahead. Ibn Kathir's abridged English also relays, from Imam Ahmad, a report of Ibn 'Abbas that bears on this challenge, with no grading of its own. Its wording is not quoted here, because the checks made for the article on 62:8 did not find that part of the report in the wordings of al-Bukhari and at-Tirmidhi. No commentator fetched for 62:6 attaches a sound hadith to this verse.",
+            "bn": "পরের আয়াত ৬২:৭ জবাবটা আগেভাগেই দিয়ে দেয়: নিজেদের হাতে আগে পাঠানো আমলের কারণে তারা কখনো তা কামনা করবে না। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ ইমাম আহমাদ থেকে ইবন আব্বাস (রাঃ)-এর একটি বর্ণনাও আনে, যা এই চ্যালেঞ্জের সঙ্গে সম্পর্কিত। সেখানে এর কোনো মান উল্লেখ নেই। বর্ণনাটির ভাষা এখানে উদ্ধৃত হলো না। কারণ ৬২:৮-এর প্রবন্ধের জন্য যাচাই করতে গিয়ে বুখারী ও তিরমিযীর ভাষ্যে বর্ণনার ওই অংশ পাওয়া যায়নি। ৬২:৬-এর জন্য সংগৃহীত কোনো তাফসীর এ আয়াতের সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Call to Long for Death",
+          "bn": "মৃত্যু চাওয়ার আহ্বান নয়"
+        },
+        "p": [
+          {
+            "en": "A reader could draw the wrong lesson here, as if longing for death were itself the sign of true faith. The challenge was put to one particular claim, that of exclusive friendship with Allah, and the commentators read it as a test of that claim. None of the commentaries fetched here turns it into a rule of devotion for anyone else. Even Ma'arif al-Qur'an's wise man who wishes for death is built on the claimants' own premise: if they are His children and His beloved, reason demands the wish.",
+            "bn": "এখানে কেউ ভুল শিক্ষা নিতে পারেন, যেন মৃত্যুর আকাঙ্ক্ষাই খাঁটি ঈমানের নিশানা। চ্যালেঞ্জটা দেওয়া হয়েছিল একটি নির্দিষ্ট দাবির সামনে: কেবল আমরাই আল্লাহর বন্ধু। তাফসীরকারেরাও একে সেই দাবির পরীক্ষা হিসেবেই পড়েন। এখানে সংগৃহীত কোনো তাফসীর একে অন্য কারও জন্য ইবাদতের নিয়ম বানায়নি। মাআরিফুল কুরআনের সেই বুদ্ধিমান মানুষ, যে মৃত্যু কামনা করে, সেও দাঁড়িয়ে আছে দাবিদারদের নিজেদের ভিত্তির উপর: তারা যদি সত্যিই আল্লাহর সন্তান ও প্রিয়জন হয়, তবে যুক্তিই এই কামনা দাবি করে।"
+          },
+          {
+            "en": "For the believer's own conduct there is a general hadith, which no commentator fetched here attaches to this verse. In Sahih al-Bukhari (5671), Anas bin Malik narrated that the Prophet (ﷺ) said, 'None of you should wish for death because of a calamity befalling him; but if he has to wish for death, he should say: \"O Allah! Keep me alive as long as life is better for me, and let me die if death is better for me.\"' The believer hands the timing back to Allah, and asks only for whichever is better.",
+            "bn": "মুমিনের নিজের আচরণের জন্য আছে একটি সাধারণ হাদীস। এখানে সংগৃহীত কোনো তাফসীর একে এ আয়াতের সঙ্গে যুক্ত করেনি। সহীহ বুখারীতে (৫৬৭১) আনাস ইবন মালিক (রাঃ) বর্ণনা করেন, নবী ﷺ বলেছেন: 'তোমাদের কেউ যেন তার উপর আসা কোনো বিপদের কারণে মৃত্যু কামনা না করে। যদি একান্তই মৃত্যু কামনা করতে হয়, তবে সে যেন বলে: হে আল্লাহ, যতদিন বেঁচে থাকা আমার জন্য ভালো, ততদিন আমাকে বাঁচিয়ে রাখো, আর মৃত্যু যখন আমার জন্য ভালো, তখন আমাকে মৃত্যু দাও।' (আমাদের অনুবাদ) মুমিন সময়টা আল্লাহর হাতেই ফিরিয়ে দেয়। শুধু চায়, যা ভালো তা-ই হোক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Read Within Its Own Time",
+          "bn": "নিজের সময়ের ভেতরে পড়া"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse addresses one religious community in the Prophet's ﷺ own time, the group at-Tabari names when he restates the address, and this article reports only what the commentators wrote about that group. The sharper words of al-Muyassar and Ma'arif al-Qur'an are theirs and stay attributed to them. The verse describes what the text describes, and it licenses nothing against any living person or community: no judgement on Jews today, and no use in any present-day political quarrel.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি নবী ﷺ-এর নিজের যুগের একটি ধর্মীয় সম্প্রদায়কে সম্বোধন করে। তাবারী সম্বোধনটা আবার বলার সময় সেই দলের নাম নেন। এ প্রবন্ধ শুধু সেই দল সম্পর্কে তাফসীরকারদের লেখাটুকুই তুলে ধরে। মুয়াসসার ও মাআরিফুল কুরআনের কড়া ভাষা তাঁদের নিজেদের, তাঁদের নামেই থাকল। আয়াত যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। আজকের ইহুদিদের উপর কোনো রায় এতে নেই, আজকের কোনো রাজনৈতিক বিবাদে একে ব্যবহারেরও সুযোগ নেই।"
+          },
+          {
+            "en": "What the verse tests is a kind of claim, and that kind of claim has no single owner. Any person or group can come to feel that Allah's favour is theirs by name, by birth or by belonging, and that other people stand further off. The verse answers such a feeling not with an argument about labels but with a question about readiness: if you are so sure of the welcome, would you be glad to go now? The verse after it turns attention to the hands, and to what they have sent ahead.",
+            "bn": "আয়াতটি যে ধরনের দাবি যাচাই করে, সে ধরনের দাবির কোনো একক মালিক নেই। যে কোনো মানুষ বা দল ভাবতে শুরু করতে পারে, আল্লাহর অনুগ্রহ তাদের প্রাপ্য নামের জোরে, বংশের জোরে বা দলের সদস্য হওয়ার জোরে, আর বাকিরা একটু দূরে। এমন ধারণার জবাব আয়াত পরিচয় নিয়ে তর্ক করে দেয় না। দেয় প্রস্তুতি নিয়ে একটা প্রশ্ন করে: স্বাগত জানানো হবে বলে এত নিশ্চিত হলে, এখনই যেতে কি খুশি হবে? পরের আয়াত দৃষ্টি ফেরায় হাতের দিকে, হাত আগে কী পাঠিয়েছে তার দিকে।"
+          },
+          {
+            "en": "Read that way, the verse turns back on whoever reads it. The hadith of Anas forbids wishing for death because of hardship, so the believer's answer cannot be a wish to die. It is the slower work of making the meeting something to welcome rather than to fear: deeds sent ahead, wrongs put right, and a hope in Allah's love that moves the hands instead of resting them. The test put to others long ago becomes, for its reader, a quiet question about his own heart.",
+            "bn": "এভাবে পড়লে আয়াতটি পাঠকের দিকেই ফিরে আসে। আনাস (রাঃ)-এর হাদীস বিপদের কারণে মৃত্যু কামনা নিষেধ করে। তাই মুমিনের জবাব মরতে চাওয়া হতে পারে না। জবাবটা ধীর, ধৈর্যের কাজ: আল্লাহর সঙ্গে সাক্ষাৎকে ভয়ের নয়, আনন্দের করে তোলা। আগে নেক আমল পাঠানো, অন্যায়ের প্রতিকার করা, আর আল্লাহর ভালোবাসার এমন আশা রাখা, যা হাতকে থামিয়ে দেয় না, কাজে লাগায়। অনেক আগে অন্যদের সামনে রাখা পরীক্ষা পাঠকের জন্য হয়ে ওঠে নিজের অন্তর নিয়ে এক নীরব প্রশ্ন।"
+          }
+        ]
+      }
+    ]
+  },
   "62:8": {
     "sections": [
       {

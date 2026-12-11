@@ -55783,6 +55783,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let your heart agree with what your tongue says, for a true sentence spoken without belief still counts as a lie before Allah.",
     "lessonBn": "মুখে যা বলেন অন্তর যেন তার সঙ্গে একমত থাকে, কারণ বিশ্বাস ছাড়া বলা সত্য কথাও আল্লাহর কাছে মিথ্যা বলেই গণ্য।"
+  },
+  "62:6": {
+    "reflectionEn": "A claim of closeness costs nothing while life is easy. This verse tests one such claim at the point where it would cost everything. A community of the Prophet's time said that it alone was dear to Allah, above all other people. The answer came back: if that is true, then wish for death, since death only brings a friend home to the One who honours him. The next verse says they would never wish for it, because of what their hands had sent ahead. This is no call to long for death; it is a mirror. I too can say that Allah loves me, and feel safe inside a name. But what have my hands sent ahead, and would I be glad to meet it?",
+    "reflectionBn": "জীবন যখন সহজ, তখন আল্লাহর নৈকট্যের দাবি করতে কিছুই লাগে না। এ আয়াত এমন এক দাবিকে যাচাই করে ঠিক সেই জায়গায়, যেখানে দাবি টিকিয়ে রাখতে সবকিছু বাজি রাখতে হয়। নবী ﷺ-এর যুগের এক সম্প্রদায় বলত, সব মানুষের মধ্যে কেবল তারাই আল্লাহর প্রিয়। জবাব এল: কথাটা সত্য হলে মৃত্যু কামনা করো। কারণ মৃত্যু তো বন্ধুকে তাঁর কাছেই পৌঁছে দেয়, যিনি তাকে সম্মান দেবেন। পরের আয়াত জানিয়ে দেয়, নিজেদের হাতে আগে পাঠানো আমলের কারণে তারা কখনো তা কামনা করবে না। এ আয়াত মৃত্যু চাওয়ার ডাক নয়, এক আয়না। আমিও তো বলতে পারি, আল্লাহ আমাকে ভালোবাসেন। একটা পরিচয়ের ভেতরে নিজেকে নিরাপদও ভাবতে পারি। কিন্তু আমার হাত আগে কী পাঠিয়েছে? সেটার মুখোমুখি হতে কি আমি খুশি হব?",
+    "pointsEn": [
+      "If I am honest, what in my life today would make the thought of meeting Allah unwelcome?",
+      "Do I lean on a name, a family or a group to feel safe with Allah, more than on what my hands have sent ahead?",
+      "When I say that Allah loves me, is it a hope that moves me to act, or a claim that excuses me from acting?",
+      "What one deed could I send ahead this week that I would be glad to find waiting for me?",
+      "Have I ever counted other people as further from Allah than me, without knowing anything of their hearts?"
+    ],
+    "pointsBn": [
+      "সত্যি করে বললে, আজ আমার জীবনের কোন জিনিসটা আল্লাহর সঙ্গে সাক্ষাতের চিন্তাকে অস্বস্তিকর করে তোলে?",
+      "আল্লাহর কাছে নিরাপদ বোধ করতে আমি কি নিজের আমলের চেয়ে বেশি ভরসা করি কোনো নাম, বংশ বা দলের উপর?",
+      "যখন বলি আল্লাহ আমাকে ভালোবাসেন, তখন সেটা কি আমাকে আমলে টেনে নেওয়া আশা, নাকি আমল থেকে ছুটি দেওয়া দাবি?",
+      "এ সপ্তাহে কোন একটা আমল আগে পাঠাতে পারি, যা সামনে অপেক্ষায় পেলে আমি খুশি হব?",
+      "কারও অন্তরের খবর না জেনেই কি কখনো তাকে আমার চেয়ে আল্লাহ থেকে দূরে বলে ধরে নিয়েছি?"
+    ],
+    "lessonEn": "Closeness to Allah is not a title any group owns; it shows in deeds sent ahead that would make meeting Him something to welcome.",
+    "lessonBn": "আল্লাহর নৈকট্য কোনো দলের দখলে থাকা উপাধি নয়। তা দেখা যায় আগে পাঠানো সেই আমলে, যার কারণে তাঁর সঙ্গে সাক্ষাৎ হয়ে ওঠে আনন্দের প্রতীক্ষা।"
   }
 };
 
