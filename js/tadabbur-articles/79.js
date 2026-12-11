@@ -2391,6 +2391,142 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "79:37": {
+    "sections": [
+      {
+        "h": {
+          "en": "Three Words Open a Portrait",
+          "bn": "তিন শব্দে এক ছবির শুরু"
+        },
+        "p": [
+          {
+            "en": "Fa-amma man tagha: so as for the one who transgressed. The verse is three Arabic words long, and it follows straight on from the scene of 79:34 to 79:36. The greatest Overwhelming Calamity arrives, man remembers what he strove for, and the Blaze is brought out for whoever sees. Into that scene the verse brings a single person, drawn with a single verb. The sentence it opens is not finished here: its second act comes in 79:38, he preferred the life of this world, and its answer in 79:39, whose own reflection already treats the shape of the whole condition.",
+            "bn": "ফা-আম্মা মান তাগা: তবে যে সীমালঙ্ঘন করেছিল। আয়াতটি মাত্র তিনটি আরবি শব্দের, আর এটি সরাসরি এসেছে ৭৯:৩৪ থেকে ৭৯:৩৬ আয়াতের দৃশ্যের পরে। মহাসংকট এসে পড়ে, মানুষ মনে করে সে কীসের জন্য খেটেছিল, আর যে দেখতে পায় তার সামনে জাহান্নাম খুলে রাখা হয়। সেই দৃশ্যের মাঝখানে আয়াতটি একজন মানুষকে এনে দাঁড় করায়, আর তাকে আঁকে মাত্র একটা ক্রিয়া দিয়ে। যে বাক্য এখানে শুরু হলো, তা এখানেই শেষ নয়। তার দ্বিতীয় কাজটি আসে ৭৯:৩৮ আয়াতে: সে দুনিয়ার জীবনকে প্রাধান্য দিয়েছিল। আর জবাব আসে ৭৯:৩৯ আয়াতে, যার নিজের আলোচনায় পুরো শর্তটির গড়ন নিয়ে কথা হয়ে গেছে।"
+          },
+          {
+            "en": "This article stays with the three words, and above all with the verb. Tagha is in the past tense. Set beside the Day that 79:34 describes, it looks back at a life already lived, and the Bengali translation printed with the verse makes that explicit with a bracket, in the world. The subject is man, whoever: no name, no tribe and no century is attached to him. What he did is given in one word, and almost all of the commentators' work on this verse is the work of unfolding that word and saying how far it reaches.",
+            "bn": "এ লেখা থাকবে ওই তিনটি শব্দের সঙ্গে, বিশেষ করে ক্রিয়াটির সঙ্গে। তাগা অতীত কালের ক্রিয়া। ৭৯:৩৪ আয়াত যে দিনের কথা বলে, সেদিনের পাশে রাখলে এটি পেছন ফিরে তাকায় এমন এক জীবনের দিকে, যা যাপন করা হয়ে গেছে। এখানে ছাপা বাংলা অনুবাদ বন্ধনীতে '(দুনিয়ায়)' লিখে কথাটা খোলাসা করে দিয়েছে। কর্তা হলো মান, অর্থাৎ যে-ই হোক। তার সঙ্গে কোনো নাম, গোত্র বা যুগ জুড়ে দেওয়া হয়নি। সে কী করেছিল, তা বলা হয়েছে একটিমাত্র শব্দে। এ আয়াতে তাফসীরকারদের প্রায় সব কাজ ওই শব্দটা খুলে বলা, আর সেটা কতদূর পৌঁছায় তা দেখানো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Water, Sight, Scales and Man",
+          "bn": "পানি, দৃষ্টি, পাল্লা ও মানুষ"
+        },
+        "p": [
+          {
+            "en": "Elsewhere in the Qur'an the same verb reaches things that have no will at all. In 69:11 it is used of water: lamma tagha al-ma', which the English printed here renders when the water overflowed. In 53:17 it is used of sight: ma zagha al-basaru wa ma tagha, the sight did not swerve, nor did it transgress, and the printed English adds [its limit]. In 55:8 it is used of weighing: alla tatghaw fi al-mizan, that you not transgress within the balance. In each of these, something has a measure, and the verb names going past it.",
+            "bn": "কুরআনের অন্য জায়গায় একই ক্রিয়া এমন জিনিসের বেলায়ও এসেছে, যাদের কোনো ইচ্ছাশক্তিই নেই। ৬৯:১১ আয়াতে তা পানির কথা: লাম্মা তাগাল মা, এখানে ছাপা অনুবাদে যখন পানি কূল ছাপিয়ে সীমা ছাড়িয়ে গেল। ৫৩:১৭ আয়াতে তা দৃষ্টির কথা: মা যাগাল বাসারু ওয়া মা তাগা, দৃষ্টি বিভ্রান্ত হয়নি, সীমাও ছাড়ায়নি। ৫৫:৮ আয়াতে তা মাপজোখের কথা: আল্লা তাতগাও ফিল মীযান, যাতে তোমরা মানদণ্ডে সীমালঙ্ঘন না করো। প্রতিটি জায়গায় কোনো কিছুর একটা মাপ আছে, আর ক্রিয়াটি বোঝায় সেই মাপ পেরিয়ে যাওয়া।"
+          },
+          {
+            "en": "Applied to a person, the same picture becomes a moral one. 96:6 and 96:7 say that man transgresses because he sees himself self-sufficient, and earlier in this surah, at 79:17, the verb is used of Pharaoh, a verse cited here only by its place. None of the commentaries fetched for 79:37 draws these lines. They are this article's own reading of the printed verse texts, and nothing in them is attributed to a commentator. What the commentators did do on this verse was say which limit the transgressor went past, and how far beyond it he went.",
+            "bn": "মানুষের বেলায় এলে একই ছবি নৈতিক রূপ নেয়। ৯৬:৬ ও ৯৬:৭ আয়াত বলে, মানুষ সীমালঙ্ঘন করে, কারণ সে নিজেকে অভাবমুক্ত মনে করে। এ সূরাতেই আগে ৭৯:১৭ আয়াতে ক্রিয়াটি এসেছে ফেরাউনের বেলায়। সে আয়াতের কথা এখানে শুধু জায়গাটা দেখিয়ে রাখা হলো। ৭৯:৩৭ আয়াতের জন্য আনা কোনো তাফসীর এই যোগসূত্রগুলো টানেনি। এগুলো ছাপা আয়াতগুলো থেকে এ লেখার নিজের পাঠ, কোনো তাফসীরকারের নামে কিছু চাপানো হচ্ছে না। তাফসীরকারেরা এ আয়াতে যা করেছেন তা হলো, সীমালঙ্ঘনকারী কোন সীমা পেরিয়েছিল আর কতদূর গিয়েছিল, সেটা বলা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Insolent, Disobedient, Too Proud",
+          "bn": "ঔদ্ধত্য, নাফরমানি, অহংকার"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's gloss gives three verbs where the verse has one. Fa-amma man 'ata 'ala rabbihi, as for whoever was insolent towards his Lord; wa 'asahu, and disobeyed Him; wa istakbara 'an 'ibadatihi, and was too proud to worship Him. Every clause is aimed at the Lord. The insolence is towards Him, the disobedience is of Him, and the pride is a refusal of His worship. On at-Tabari's wording, tagha is not excess in the abstract. It is a stance taken against Allah, stated three ways in a single sentence. In his hands the verse's one word becomes a portrait of a servant turned against his Lord.",
+            "bn": "আয়াতে ক্রিয়া একটি, তাবারীর ব্যাখ্যায় তিনটি। ফা-আম্মা মান আতা আলা রাব্বিহি: যে তার রবের প্রতি ঔদ্ধত্য দেখিয়েছিল। ওয়া আসাহু: আর তাঁর নাফরমানি করেছিল। ওয়াসতাকবারা আন ইবাদাতিহি: আর অহংকারে তাঁর ইবাদত থেকে দূরে থেকেছিল। প্রতিটি অংশেই কাজটির লক্ষ্য রব। ঔদ্ধত্য তাঁর প্রতি, নাফরমানি তাঁর হুকুমের, আর অহংকার মানে তাঁর ইবাদতকে প্রত্যাখ্যান। তাবারীর কথায় তাগা তাই নিছক বাড়াবাড়ি নয়। এ হলো আল্লাহর বিরুদ্ধে নেওয়া একটা অবস্থান, যা তিনি একই বাক্যে তিনভাবে বলেছেন। আয়াতের একটি শব্দ তাঁর হাতে হয়ে ওঠে রবের বিরুদ্ধে ঘুরে দাঁড়ানো এক বান্দার ছোট্ট ছবি।"
+          },
+          {
+            "en": "He then supports the gloss with one early voice. Through two chains that meet at Ibn Abi Najih, one passing through 'Isa and the other through Warqa', he relays Mujahid on the word tagha: qala 'asa, he said, he disobeyed. Mujahid's gloss is a single word, and it is the middle one of at-Tabari's three verbs. At-Tabari does not set Mujahid against his own reading. He places the single word beside it as support, so that in his entry the core of the transgression is disobedience, with insolence and pride named alongside it.",
+            "bn": "এরপর তিনি ব্যাখ্যাটির পক্ষে পূর্বসূরিদের একজনের কথা আনেন। দুটি সনদে, যার একটি ঈসার মাধ্যমে আর অন্যটি ওয়ারকার মাধ্যমে এসে ইবন আবী নাজীহ-এ মিলেছে, তিনি তাগা শব্দ নিয়ে মুজাহিদের কথা বর্ণনা করেন: কালা আসা, তিনি বললেন, নাফরমানি করেছিল। মুজাহিদের ব্যাখ্যা একটিমাত্র শব্দ, আর সেটাই তাবারীর তিনটি ক্রিয়ার মাঝেরটি। তাবারী মুজাহিদকে নিজের পাঠের বিপরীতে দাঁড় করাননি। বরং শব্দটিকে সমর্থন হিসেবে পাশে রেখেছেন। ফলে তাঁর আলোচনায় সীমালঙ্ঘনের মূলে আছে নাফরমানি, আর তার পাশে নাম এসেছে ঔদ্ধত্য ও অহংকারের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Boundary Allah Drew",
+          "bn": "আল্লাহর টানা সীমারেখা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi quotes 79:37 and 79:38 together and glosses them with one phrase: ay tajawaza al-hadd fi al-'isyan, meaning he went beyond the limit in disobedience. The key noun is al-hadd, the limit. His phrase keeps Mujahid's disobedience, 'isyan, and adds a measure to it: the transgressor is not simply one who disobeyed, but one whose disobedience went past a line. Al-Qurtubi does not say at this verse where that line runs. His gloss marks only that there is a line, and that the man of this verse crossed it. He adds no separate gloss here for the second act in 79:38, which he quotes beside it.",
+            "bn": "কুরতুবী ৭৯:৩৭ ও ৭৯:৩৮ আয়াত একসঙ্গে উদ্ধৃত করে একটিমাত্র বাক্যাংশে ব্যাখ্যা দেন: আই তাজাওয়াযাল হাদ্দা ফিল ইসইয়ান, অর্থাৎ নাফরমানিতে সে সীমা ছাড়িয়ে গিয়েছিল। মূল শব্দ আল-হাদ্দ, সীমা। মুজাহিদের নাফরমানি, ইসইয়ান, তাঁর কথায় রয়ে গেছে, তবে সঙ্গে যোগ হয়েছে একটা মাপ। সীমালঙ্ঘনকারী শুধু নাফরমানি করেনি, তার নাফরমানি একটা রেখা পার হয়ে গেছে। রেখাটা ঠিক কোথায়, কুরতুবী এ আয়াতে তা বলেন না। তাঁর ব্যাখ্যা শুধু জানায় যে রেখা একটা আছে, আর এ আয়াতের মানুষটি তা পার হয়েছে। ৭৯:৩৮ আয়াতের দ্বিতীয় কাজটি তিনি পাশে উদ্ধৃত করেন, কিন্তু এখানে তার আলাদা ব্যাখ্যা দেন না।"
+          },
+          {
+            "en": "As-Sa'di begins from almost the same words, jawaza al-hadd, he went beyond the limit, and then says how: bi-an tajarra'a 'ala al-ma'asi al-kibar, by daring to commit the major sins, wa lam yaqtasir 'ala ma haddahu Allah, and not keeping within what Allah had set as a limit. The verb haddahu shares its root with al-hadd, so in his sentence the limit has an author: it is a boundary Allah drew. His measure is the most specific of the glosses fetched here. It names a kind of deed, major sins, and the attitude behind it, daring.",
+            "bn": "সা'দী শুরু করেন প্রায় একই কথায়: জাওয়াযাল হাদ্দ, সে সীমা ছাড়িয়ে গেল। তারপর বলেন কীভাবে: বি-আন তাজাররাআ আলাল মাআসিল কিবার, বড় বড় গুনাহে দুঃসাহস দেখিয়ে, ওয়া লাম ইয়াকতাসির আলা মা হাদ্দাহুল্লাহ, আর আল্লাহ যে সীমা বেঁধে দিয়েছেন তার ভেতরে না থেকে। হাদ্দাহু ক্রিয়া আর আল-হাদ্দ একই ধাতু থেকে। তাই তাঁর বাক্যে সীমার একজন রচয়িতা আছেন: এ সীমারেখা আল্লাহর টানা। এখানে আনা ব্যাখ্যাগুলোর মধ্যে তাঁর মাপটাই সবচেয়ে নির্দিষ্ট। তিনি কাজের ধরন বলেন, কবীরা গুনাহ, আর তার পেছনের মনোভাবও বলেন, দুঃসাহস।"
+          },
+          {
+            "en": "Read together, the two glosses differ in what they count as past the limit. Al-Qurtubi speaks of disobedience in general, 'isyan, and lets the noun hadd carry the measure. As-Sa'di narrows it to al-ma'asi al-kibar, the major sins, and adds the inner attitude, tajarra'a, he dared. Neither text says the other is wrong, and this article does not set one against the other. What they share is the picture of a boundary that was there to be kept, and of a person who stepped past it rather than stopping at it.",
+            "bn": "দুটি ব্যাখ্যা একসঙ্গে পড়লে দেখা যায়, কোনটাকে সীমা পেরোনো ধরা হবে, সেখানে দুজনের মাপ আলাদা। কুরতুবী সাধারণভাবে নাফরমানির কথা বলেন, ইসইয়ান, আর মাপের ভারটা ছেড়ে দেন হাদ্দ শব্দের উপর। সা'দী তা সরু করে আনেন আল-মাআসিল কিবার, অর্থাৎ কবীরা গুনাহ পর্যন্ত, আর যোগ করেন ভেতরের মনোভাব: তাজাররাআ, সে দুঃসাহস দেখাল। কোনো লেখাই অন্যটিকে ভুল বলে না, এ লেখাও একটিকে অন্যটির বিপরীতে দাঁড় করাচ্ছে না। দুজনের মিল এই ছবিতে: একটা সীমা ছিল যা মেনে চলার কথা, আর একজন মানুষ সেখানে না থেমে তা পেরিয়ে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From Disbelief to Major Sins",
+          "bn": "কুফর থেকে কবীরা গুনাহ পর্যন্ত"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi's entry places the transgression elsewhere. After quoting the verse he adds two words: fi kufrihi, in his disbelief. On his reading, tagha describes a disbeliever going to excess in disbelief itself. Ibn Kathir's Arabic gloss is three words, ay tamarrada wa 'ata: that is, he rebelled and was insolent, sharing the verb 'ata with at-Tabari. Ahsanul Bayaan, the Bengali commentary carried in this app, joins two of the readings in one footnote: he went beyond the limit in disbelief and in disobedience. It holds al-Baghawi's word and Mujahid's word together without choosing between them.",
+            "bn": "বাগাভীর ব্যাখ্যা সীমালঙ্ঘনকে রাখে অন্য জায়গায়। আয়াতটি উদ্ধৃত করে তিনি দুটি শব্দ যোগ করেন: ফী কুফরিহি, তার কুফরিতে। তাঁর পাঠে তাগা মানে একজন কাফির কুফরিতেই বাড়াবাড়ি করেছে। ইবন কাসীরের আরবি ব্যাখ্যা তিনটি শব্দের: আই তামাররাদা ওয়া আতা, অর্থাৎ সে বিদ্রোহ করেছিল আর ঔদ্ধত্য দেখিয়েছিল। আতা ক্রিয়াটি তাবারীর ব্যাখ্যাতেও আছে। এ অ্যাপে থাকা বাংলা তাফসীর আহসানুল বায়ান একই টীকায় দুটি পাঠকে জুড়ে দেয়: 'কুফরী এবং অবাধ্যতায় সীমা ছাড়িয়ে গেছে।' বাগাভীর শব্দ আর মুজাহিদের শব্দ সেখানে পাশাপাশি থাকে, কোনোটাকে বেছে নেওয়া হয় না।"
+          },
+          {
+            "en": "Set side by side, the glosses name a range rather than a single point. At one end stands al-Baghawi's disbelief. Towards the other stand as-Sa'di's daring of the major sins and al-Qurtubi's disobedience past the limit, with Mujahid's single word, disobeyed, and the insolence and pride of at-Tabari and Ibn Kathir in between. The texts do not argue with one another, and none of them says at this verse whether the portrait reaches a believer who sins gravely. This article reports the range as it stands, takes no side on that question, and settles none of it.",
+            "bn": "ব্যাখ্যাগুলো পাশাপাশি রাখলে একটা বিন্দু নয়, একটা বিস্তার চোখে পড়ে। এক প্রান্তে বাগাভীর কুফর। অন্য দিকে সা'দীর কবীরা গুনাহে দুঃসাহস আর কুরতুবীর সীমা ছাড়ানো নাফরমানি। মাঝখানে মুজাহিদের একটিমাত্র শব্দ, নাফরমানি করেছিল, আর তাবারী ও ইবন কাসীরের ঔদ্ধত্য ও অহংকার। লেখাগুলো একে অপরের সঙ্গে তর্ক করে না। আর গুরুতর গুনাহে জড়ানো কোনো মুমিন এ ছবির ভেতরে পড়েন কি না, এ আয়াতে তাঁদের কেউ সে কথা বলেননি। এ লেখা বিস্তারটা যেমন আছে তেমনই জানাল। ওই প্রশ্নে কোনো পক্ষ নিচ্ছে না, আর কোনো মীমাংসাও টানছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Reports Given Without Chains",
+          "bn": "সনদহীন দুটি বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi adds a report about whom the verse concerns, introduced with qila, it was said: it came down about an-Nadr and his son al-Harith, and it is general for every disbeliever who preferred the life of this world to the Hereafter. He gives no chain and names no one who said it. It was not confirmed as an established cause of revelation on any page fetched for this verse, so nothing in this article rests on it. The same sentence that names the two men also turns at once away from them, to everyone who fits the description.",
+            "bn": "কুরতুবী আয়াতটি কাকে নিয়ে, সে বিষয়ে একটি বর্ণনা আনেন কীলা দিয়ে, অর্থাৎ বলা হয়েছে: এটি নাযিল হয়েছিল নাদর ও তার ছেলে হারিসকে নিয়ে, আর এটি এমন প্রত্যেক কাফিরের জন্য প্রযোজ্য, যে আখিরাতের উপর দুনিয়ার জীবনকে প্রাধান্য দিয়েছে। তিনি কোনো সনদ দেন না, কে বলেছেন তাও জানান না। এ আয়াতের জন্য দেখা কোনো পাতায় একে প্রতিষ্ঠিত শানে নুযূল হিসেবে নিশ্চিত পাওয়া যায়নি। তাই এ লেখার কোনো কথা এর উপর দাঁড়িয়ে নেই। যে বাক্য দুজনের নাম নেয়, সেই বাক্যই সঙ্গে সঙ্গে তাদের ছাড়িয়ে যায় সেই প্রত্যেকের দিকে, যার সঙ্গে বর্ণনাটা মেলে।"
+          },
+          {
+            "en": "He also relays, with ruwiya, it is reported, and again without a chain, a short saying of Yahya ibn Abi Kathir that applies the verb tagha to indulgence at a single meal. It is Yahya's own saying, not a word of the Prophet ﷺ, and al-Qurtubi adds no comment to it. This article notes that al-Qurtubi cites it at this verse and builds nothing on it, neither a ruling nor a reflection. Like the report about the two men, it is left where al-Qurtubi placed it, and the reading of the verse here rests on the glosses set out above.",
+            "bn": "রুউইয়া, অর্থাৎ বর্ণিত আছে, এ কথা বলে এবং এবারও কোনো সনদ ছাড়া কুরতুবী ইয়াহইয়া ইবন আবী কাসীরের একটি ছোট উক্তি আনেন, যেখানে তাগা ক্রিয়াটিকে এক বেলার খাবারে বিলাসিতার সঙ্গে জোড়া হয়েছে। এটি ইয়াহইয়ার নিজের কথা, নবী ﷺ-এর বাণী নয়, আর কুরতুবী এর সঙ্গে কোনো মন্তব্যও জোড়েননি। এ লেখা শুধু জানিয়ে রাখছে যে কুরতুবী এ আয়াতে কথাটি এনেছেন। এর উপর কোনো বিধান বা উপদেশ দাঁড় করানো হচ্ছে না। ওই দুজনের বর্ণনার মতো এটিও রইল কুরতুবী যেখানে রেখেছেন সেখানেই। এখানে আয়াতের পাঠ দাঁড়িয়ে আছে উপরের ব্যাখ্যাগুলোর উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A State Described, No One Named",
+          "bn": "ছবি আছে, নাম নেই"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it, and this article quotes none. It rests instead on the three words and on the glosses fetched for them. The verse is drawn in the third person and in general terms: man tagha, whoever transgressed. Even where al-Qurtubi relays two names, the same sentence widens to every disbeliever who preferred this world, and the verse itself names no one at all. What it describes is a state and a direction, carried by one past-tense verb and completed by the two verses that follow it, which supply the second act and the end.",
+            "bn": "এ আয়াতের জন্য আনা কোনো তাফসীর এর সঙ্গে কোনো হাদীস যুক্ত করেনি, এ লেখাও কোনো হাদীস উদ্ধৃত করছে না। এ লেখা দাঁড়িয়ে আছে আয়াতের তিনটি শব্দ আর সেগুলোর জন্য আনা ব্যাখ্যার উপর। আয়াতটি বলা হয়েছে নাম পুরুষে, সাধারণ ভাষায়: মান তাগা, যে-ই সীমালঙ্ঘন করেছিল। কুরতুবী যেখানে দুজনের নাম আনেন, সেখানেও একই বাক্য ছড়িয়ে যায় দুনিয়াকে প্রাধান্য দেওয়া প্রত্যেক কাফিরের দিকে। আর আয়াত নিজে কারও নাম নেয় না। এ আয়াত বর্ণনা করে একটা অবস্থা আর একটা গতিপথ। তা বহন করে একটিমাত্র অতীত কালের ক্রিয়া, আর পূর্ণ হয় পরের দুটি আয়াতে, যেখানে আসে দ্বিতীয় কাজটি এবং শেষ পরিণতি।"
+          },
+          {
+            "en": "That needs saying plainly. The verse describes what it describes: a transgressor seen from the Day of Reckoning. It names no living person and no community, and it licenses nothing against anyone, neither a verdict on a neighbour's faith nor a label for a group. The commentators place the word at different points, from disbelief to major sins, and that very range is a reason for care. A reader who uses the verse to sort other people has turned a warning addressed to himself into a judgement he was never given the right to pass.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াত যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে: হিসাবের দিন থেকে দেখা এক সীমালঙ্ঘনকারী। আজকের কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের নাম এতে নেই। কারও বিরুদ্ধে কোনো কিছুর অনুমতিও এটি দেয় না। প্রতিবেশীর ঈমান নিয়ে রায় দেওয়ার অনুমতি নয়, কোনো দলের গায়ে তকমা লাগানোরও নয়। তাফসীরকারেরা শব্দটাকে রেখেছেন ভিন্ন ভিন্ন জায়গায়, কুফর থেকে কবীরা গুনাহ পর্যন্ত। এই বিস্তার নিজেই সাবধান হওয়ার কারণ। যে পাঠক এ আয়াত দিয়ে অন্যদের ভাগ করে, সে নিজের জন্য আসা সতর্কবাণীকে বানিয়ে ফেলে এমন এক রায়, যা দেওয়ার অধিকার তাকে কখনো দেওয়া হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where My Own Line Runs",
+          "bn": "আমার নিজের সীমারেখা কোথায়"
+        },
+        "p": [
+          {
+            "en": "Read as a mirror, the glosses hand the reader several questions to put to himself. As-Sa'di speaks of a limit that Allah set and of not stopping at it; at-Tabari speaks of insolence, disobedience and pride towards one's Lord; Mujahid's single word, disobeyed, is the plainest of all. None of these needs a throne or an army. Each can happen in an ordinary week, in what one does with money, speech, time or a command one already knows, and each can be noticed by the one doing it long before anyone else sees it.",
+            "bn": "আয়নার মতো করে পড়লে ব্যাখ্যাগুলো পাঠকের হাতে কয়েকটা প্রশ্ন তুলে দেয়, যা তাকে নিজেকেই করতে হবে। সা'দী বলেন আল্লাহর বেঁধে দেওয়া সীমার কথা, আর সেখানে না থামার কথা। তাবারী বলেন রবের প্রতি ঔদ্ধত্য, নাফরমানি আর অহংকারের কথা। মুজাহিদের একটিমাত্র শব্দ, নাফরমানি করেছিল, সবচেয়ে সাদামাটা। এর কোনোটার জন্য সিংহাসন বা সেনাবাহিনী লাগে না। সাধারণ যেকোনো সপ্তাহেই এসব ঘটতে পারে: টাকাপয়সায়, কথায়, সময়ে, কিংবা জানা কোনো হুকুমের বেলায়। আর অন্য কেউ দেখার অনেক আগেই যে করছে সে নিজে তা টের পেতে পারে।"
+          },
+          {
+            "en": "The past tense of tagha also leaves something open for whoever hears it now. It describes a life looked back on from a Day that has not yet come for the reader, so the life he is living is still unfinished and can still change course. The next verse adds the second act, preferring the life of this world, and the one after it names the end. Between the first verb and that end lies every choice still open to the listener, and the verse leaves those choices with him rather than with anyone watching him.",
+            "bn": "তাগা ক্রিয়ার অতীত কাল আজকের শ্রোতার জন্য একটা পথও খোলা রাখে। এটি বর্ণনা করে এমন এক জীবন, যার দিকে পেছন ফিরে তাকানো হচ্ছে এমন এক দিন থেকে, যা পাঠকের জন্য এখনো আসেনি। তাই পাঠক যে জীবন যাপন করছে তা এখনো অসমাপ্ত, এখনো তার মোড় ঘোরানো যায়। পরের আয়াত যোগ করে দ্বিতীয় কাজটি, দুনিয়ার জীবনকে প্রাধান্য দেওয়া, আর তার পরেরটি জানায় শেষ পরিণতি। প্রথম ক্রিয়া আর সেই পরিণতির মাঝখানে আছে শ্রোতার সামনে খোলা প্রতিটি সিদ্ধান্ত। আয়াত সেই সিদ্ধান্তগুলো তার হাতেই রেখে যায়, তার দিকে তাকিয়ে থাকা অন্য কারও হাতে নয়।"
+          }
+        ]
+      }
+    ]
+  },
   "79:39": {
     "sections": [
       {

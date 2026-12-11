@@ -57621,6 +57621,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The One who brought you from a drop to the grave will raise you when He wills; spend the time before your grave on what you will want that Day.",
     "lessonBn": "যিনি আপনাকে এক ফোঁটা থেকে কবর পর্যন্ত নিয়ে এসেছেন, তিনি যখন চাইবেন তখনই আপনাকে আবার জীবিত করবেন। তাই কবরের আগের সময়টা খরচ করুন সেদিনের কাজে।"
+  },
+  "79:37": {
+    "reflectionEn": "On the Day the Fire is brought into view, one life is summed up in a single word: he transgressed. Not a list of deeds, only the direction they took. The commentators unfold the word in several ways: going past the limit Allah set, disobeying Him, being too proud to worship Him, daring the major sins. Each of these can begin small, in a habit or in a command quietly set aside, and the one doing it can notice it before anyone else does. The verb is in the past tense, spoken of a life already over. Mine is not over yet. So the question this verse leaves is not about anyone else. Where, today, am I stepping past a line I know is there?",
+    "reflectionBn": "যেদিন জাহান্নাম চোখের সামনে এনে রাখা হবে, সেদিন একটা গোটা জীবনের সারকথা বলা হবে এক শব্দে: সে সীমালঙ্ঘন করেছিল। আমলের লম্বা তালিকা নয়, আমলগুলো কোন দিকে গিয়েছিল শুধু সেটুকু। তাফসীরকারেরা শব্দটা কয়েকভাবে খুলে বলেছেন। আল্লাহর বেঁধে দেওয়া সীমা পেরিয়ে যাওয়া, তাঁর নাফরমানি করা, অহংকারে তাঁর ইবাদত থেকে মুখ ফিরিয়ে নেওয়া, বড় বড় গুনাহে দুঃসাহস দেখানো। এর প্রতিটির শুরু হতে পারে ছোট কিছু দিয়ে: একটা অভ্যাস, কিংবা চুপচাপ পাশে সরিয়ে রাখা একটা হুকুম। আর যে করছে, অন্য কারও আগে সে নিজেই তা টের পেতে পারে। ক্রিয়াটি অতীত কালের, এমন এক জীবনের কথা যা ফুরিয়ে গেছে। আমার জীবন এখনো ফুরায়নি। তাই আয়াতের প্রশ্নটা অন্য কাউকে নিয়ে নয়। আজ আমি কোথায় এমন একটা রেখা পার হচ্ছি, যে রেখার কথা আমি ভালো করেই জানি?",
+    "pointsEn": [
+      "Which limit that Allah has set do I already know I keep stepping past, and what would it take for me to stop at it?",
+      "Is there a command I have never refused in words but have quietly stopped obeying?",
+      "Where does pride keep me from an act of worship, even a small one, that I know is due from me?",
+      "When I read a warning like this, does my mind go first to my own record or to someone else's?",
+      "If my life so far were summed up in one word, what word would I want it to be, and what could I change this week to move towards it?"
+    ],
+    "pointsBn": [
+      "আল্লাহর বেঁধে দেওয়া কোন সীমাটা আমি বারবার পেরিয়ে যাচ্ছি বলে নিজেই জানি? সেখানে থামতে আমার কী লাগবে?",
+      "এমন কোনো হুকুম কি আছে, যা মুখে কখনো অস্বীকার করিনি, অথচ চুপচাপ মানা ছেড়ে দিয়েছি?",
+      "কোন ইবাদত, ছোট হলেও, আমার উপর পাওনা বলে জানি, অথচ অহংকার আমাকে তা থেকে আটকে রাখে?",
+      "এমন সতর্কবাণী পড়লে আমার মন আগে যায় কোথায়: নিজের আমলনামায়, নাকি অন্য কারও?",
+      "এ পর্যন্ত আমার জীবনকে এক শব্দে বলতে হলে কোন শব্দটা আমি চাইতাম? সেদিকে এগোতে এ সপ্তাহে কী বদলাতে পারি?"
+    ],
+    "lessonEn": "Transgression is going past the limit Allah set. Look for that line in your own life today and stop at it, rather than measuring anyone else against this verse.",
+    "lessonBn": "সীমালঙ্ঘন মানে আল্লাহর বেঁধে দেওয়া সীমা পেরিয়ে যাওয়া। এ আয়াত দিয়ে অন্য কাউকে না মেপে আজ নিজের জীবনে সেই রেখাটা খুঁজুন, আর সেখানেই থামুন।"
   }
 };
 
