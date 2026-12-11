@@ -11,6 +11,166 @@
 var TADABBUR_ARTICLES = window.TADABBUR_ARTICLES = (window.TADABBUR_ARTICLES || {});
 
 Object.assign(TADABBUR_ARTICLES, {
+  "80:1": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Verbs, No Name Given",
+          "bn": "দুটি ক্রিয়া, নাম নেই কারও"
+        },
+        "p": [
+          {
+            "en": "'Abasa wa-tawalla: he frowned and turned away. The surah opens with two Arabic words, both verbs in the past tense, and neither is given a subject by name. Al-Qurtubi notes that the surah is Makkan by the statement of all, and counts forty-one verses in it. Its first ten verses keep to a single scene, and the articles on 80:3, 80:4, 80:7, 80:9 and 80:11 have already worked through most of it. This page stays with the opening pair of words and what the commentators found in them.",
+            "bn": "আবাসা ওয়া তাওয়াল্লা: সে ভ্রু কুঁচকাল এবং মুখ ফিরিয়ে নিল। আরবিতে সূরাটির শুরু মাত্র দুটি শব্দে। দুটিই অতীতকালের ক্রিয়া, আর কোনোটির কর্তার নাম বলা হয়নি। কুরতুবী জানান, সবার মতেই সূরাটি মক্কায় নাযিল, আয়াত একচল্লিশটি। প্রথম দশটি আয়াত একটিমাত্র দৃশ্য ঘিরে। সেই দৃশ্যের বেশিরভাগ আলোচনা ৮০:৩, ৮০:৪, ৮০:৭, ৮০:৯ ও ৮০:১১ আয়াতের প্রবন্ধে আগেই হয়ে গেছে। এই পাতা থাকবে শুরুর ওই দুটি শব্দ নিয়ে, আর তাফসীরকারেরা তাতে কী পেয়েছেন তা নিয়ে।"
+          },
+          {
+            "en": "Two things are fresh here. One is the words themselves: what a frown is in Arabic, what turning away covers, and how the clause after them is joined on. The other is the manner of telling, since the verbs speak about someone absent rather than to someone present. The scene's main report, Aishah's (RA) in at-Tirmidhi, is quoted whole on 80:7, so it is pointed to below, not retold.",
+            "bn": "এখানে নতুন কথা দুটি। একটি হলো শব্দগুলো নিজেই: আরবিতে ভ্রুকুটি কাকে বলে, মুখ ফেরানো বলতে কতটুকু বোঝায়, আর পরের বাক্যাংশটি কীভাবে এর সঙ্গে জোড়া লাগে। অন্যটি বলার ধরন। ক্রিয়া দুটি সামনে থাকা কাউকে সম্বোধন করে না, অনুপস্থিত কারও কথা বলে। দৃশ্যটির মূল বর্ণনা আয়েশা (রাঃ)-এর, তিরমিযীতে আছে। ৮০:৭ আয়াতের প্রবন্ধে তা পুরোটা উদ্ধৃত হয়েছে। তাই এখানে আবার না বলে শুধু সেদিকে ইশারা করা হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Face Drawn Together",
+          "bn": "কুঁচকে আসা মুখ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari glosses 'abasa as qabada wajhahu takarruhan: he drew his face together in dislike. Al-Qurtubi and al-Baghawi both explain it with a near-synonym, kalaha, and al-Qurtubi adds the pairing people use, 'abasa wa basara. The pair is the Qur'an's own at 74:22, thumma 'abasa wa basar, in another surah and about another man. The root occurs in only three verses: 74:22, 76:10, where the Day itself is called 'abus, and here.",
+            "bn": "তাবারী আবাসার ব্যাখ্যা দেন এভাবে: কাবাদা ওয়াজহাহু তাকাররুহান, অপছন্দে সে মুখ কুঁচকে নিল। কুরতুবী ও বাগাভী দুজনেই এর কাছাকাছি অর্থের আরেকটি শব্দ দিয়ে বোঝান: কালাহা। কুরতুবী সেই সঙ্গে লোকমুখে চলা জোড়টিও উল্লেখ করেন, আবাসা ওয়া বাসারা। জোড়টি কুরআনেই আছে, ৭৪:২২ আয়াতে: সুম্মা আবাসা ওয়া বাসার। তবে সেটি ভিন্ন সূরায়, ভিন্ন এক লোকের কথা। এই ধাতু কুরআনে মাত্র তিনটি আয়াতে এসেছে: ৭৪:২২, ৭৬:১০, যেখানে খোদ কিয়ামতের দিনটিকে আবূস বলা হয়েছে, আর এই আয়াত।"
+          },
+          {
+            "en": "For tawalla, al-Qurtubi and al-Baghawi say a'rada bi-wajhihi, he turned his face aside; at-Tabari says simply a'rada, he turned away. As-Sa'di separates the two verbs by where each happens: 'abasa, he frowned, in his face; tawalla, he turned away, with his body. On that reading the verse names two movements, one of expression and one of posture. The Muyassar, explaining 80:1 and 80:2 together, says that change and frowning showed in the Messenger's face ﷺ, and that he turned aside.",
+            "bn": "তাওয়াল্লার ব্যাখ্যায় কুরতুবী ও বাগাভী বলেন: আরাদা বিওয়াজহিহি, সে মুখ সরিয়ে নিল। তাবারী শুধু বলেন আরাদা, সে ফিরে গেল। সা'দী দুটি ক্রিয়াকে আলাদা করেন কোথায় ঘটছে তা দিয়ে। আবাসা ঘটেছে চেহারায়, আর তাওয়াল্লা ঘটেছে শরীরে। এই পাঠে আয়াতটি দুটি নড়াচড়ার কথা বলে: একটি মুখভঙ্গির, অন্যটি দেহভঙ্গির। মুয়াসসার ৮০:১ ও ৮০:২ একসঙ্গে ব্যাখ্যা করে বলে, রাসূল ﷺ-এর চেহারায় পরিবর্তন আর বিরক্তির ছাপ ফুটে উঠেছিল, আর তিনি পাশ ফিরে নিয়েছিলেন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an gives the plain English: he frowned, and he turned aside. Ibn Kathir's Arabic says he frowned in the face of Ibn Umm Maktum, turned from him and faced the other man. None of the commentators consulted adds a harsher act to these two. The verse names a look and a turn and stops there. By any outward measure that is small, and the surah still opens with it.",
+            "bn": "মাআরিফুল কুরআন সোজা ইংরেজিতে অর্থ দেয়: তিনি ভ্রু কুঁচকালেন, আর পাশ ফিরলেন। ইবন কাসীরের আরবি পাঠ বলে, তিনি ইবনে উম্মে মাকতুম (রাঃ)-এর দিকে ভ্রু কুঁচকালেন, তাঁর থেকে মুখ ফিরিয়ে অন্য লোকটির দিকে মনোযোগ দিলেন। যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এ দুটির চেয়ে কঠিন কোনো কাজের কথা যোগ করেনি। আয়াতে আছে একটি চাহনি আর একটি ঘুরে বসা, এর বেশি কিছু নয়। বাইরের মাপে খুবই ছোট ব্যাপার, তবু সূরাটি এটি দিয়েই শুরু হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Because He Came, or Asking",
+          "bn": "কারণ, নাকি প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "The next words, an ja'ahu al-a'ma, belong to 80:2, but two commentators read them as finishing this verse's thought. Al-Qurtubi parses an as standing in the accusative because it is a maf'ul lahu, an object of reason, and gives the sense: li-an ja'ahu al-a'ma, because the blind man came to him. At-Tabari gives the same gloss in the same words. On this reading the opening is one sentence across two verses: he frowned and turned away because the blind man came.",
+            "bn": "পরের শব্দগুলো, আন জাআহুল আ'মা, ৮০:২ আয়াতের অংশ। তবু দুজন তাফসীরকার এগুলোকে এই আয়াতের কথার সমাপ্তি হিসেবে পড়েন। কুরতুবীর ব্যাকরণ বিশ্লেষণে 'আন' নসব অবস্থায় আছে, কারণ এটি মাফঊল লাহু, অর্থাৎ কাজের কারণ বোঝায়। তিনি অর্থ দেন: লিআন জাআহুল আ'মা, কারণ অন্ধ লোকটি তার কাছে এসেছিল। তাবারীও হুবহু একই শব্দে একই ব্যাখ্যা দেন। এই পাঠে দুই আয়াত মিলে একটিই বাক্য: অন্ধ লোকটি এসেছিল বলে সে ভ্রু কুঁচকাল আর মুখ ফিরিয়ে নিল।"
+          },
+          {
+            "en": "At-Tabari then records a variant. Some reciters, he says, lengthened the alif and read a-an ja'ahu, as if the sense were a question: is it because the blind man came that he frowned and turned away? He compares it with a-an kana dha malin wa banin at 68:14, read by some with the alif lengthened and by others short. He reports it as something mentioned, without weighing it. Either way, the cause is named in the next verse, and it is the arrival of one man.",
+            "bn": "এরপর তাবারী একটি ভিন্ন পাঠের কথা লেখেন। তিনি বলেন, কোনো কোনো কারী আলিফটি টেনে লম্বা করে পড়তেন: আ-আন জাআহু। তখন অর্থটা যেন প্রশ্নের মতো দাঁড়ায়: অন্ধ লোকটি এসেছে বলেই কি সে ভ্রু কুঁচকাল আর মুখ ফেরাল? তিনি এর তুলনা দেন ৬৮:১৪ আয়াতের আ-আন কানা যা মালিন ওয়া বানীন দিয়ে, যা কেউ আলিফ লম্বা করে পড়েছেন, কেউ ছোট করে। তিনি একে 'উল্লেখ করা হয়' বলে আনেন, কোনো পক্ষে রায় দেন না। যেভাবেই পড়া হোক, কারণটা পরের আয়াতেই বলা আছে: একজন মানুষের আগমন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Told as of Someone Absent",
+          "bn": "অনুপস্থিতের মতো করে বলা"
+        },
+        "p": [
+          {
+            "en": "The verbs are in the third person. Al-Qurtubi's fifth point draws attention to this in a passage he reports from Ibn Zayd: Allah revealed 'abasa wa-tawalla in the form of speaking about someone absent, ta'ziman lahu, out of honour for him, and did not say 'abasta wa-tawallayta, you frowned and you turned away. All the commentators consulted who name the subject read the verbs as concerning the Messenger ﷺ, so the point is about the manner of telling, not about who is meant.",
+            "bn": "ক্রিয়া দুটি সামনে থাকা কাউকে 'তুমি' বলে না, অনুপস্থিত কারও সংবাদ দেয়। কুরতুবী তাঁর পঞ্চম আলোচনায় ইবন যায়দের সূত্রে বিষয়টি তুলে ধরেন। আল্লাহ আবাসা ওয়া তাওয়াল্লা নাযিল করেছেন অনুপস্থিতের সংবাদ দেওয়ার ভঙ্গিতে, তা'যীমান লাহু, তাঁর সম্মানার্থে। তিনি বলেননি আবাসতা ওয়া তাওয়াল্লাইতা, তুমি ভ্রু কুঁচকালে আর মুখ ফেরালে। যেসব তাফসীর কর্তার কথা বলেছে, সবগুলোই ক্রিয়া দুটিকে রাসূল ﷺ-এর বলে পড়ে। কাজেই প্রশ্নটা কে, তা নিয়ে নয়, কীভাবে বলা হলো তা নিয়ে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an goes further. Since the person concerned is himself addressed, it says, the verbs might have been in the second person; the third person maintains his honour, as if the attitude had been shown by someone else. Then at 80:3, wa-ma yudrika, the address turns to the second person, and this too, it says, honours and consoles him. Ma'arif also calls his conduct an ijtihad, a judgement of his own reasoning, which the surah did not confirm. These readings are reported here as its own.",
+            "bn": "মাআরিফুল কুরআন আরও এগিয়ে যায়। তার মতে যাঁর কথা হচ্ছে, তাঁকেই যেহেতু সম্বোধন করা হচ্ছে, ক্রিয়া দুটিতে সরাসরি 'তুমি' আসতে পারত। অনুপস্থিতের ভঙ্গিতে বলায় তাঁর সম্মান রক্ষা পেয়েছে, যেন আচরণটা অন্য কারও। তারপর ৮০:৩ আয়াতে, ওয়া মা ইউদরীকা, কথা সরাসরি তাঁকে 'তুমি' বলে সম্বোধন করে। মাআরিফ বলে, এটিও তাঁর সম্মান আর সান্ত্বনার জন্য। মাআরিফ তাঁর আচরণকে ইজতিহাদ বলে, অর্থাৎ নিজের বিবেচনায় পৌঁছানো সিদ্ধান্ত, যা সূরাটি সমর্থন করেনি। এসব পাঠ এখানে মাআরিফের নিজের কথা হিসেবেই উল্লেখ করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Company He Was In",
+          "bn": "সেদিন কাদের সঙ্গে ছিলেন"
+        },
+        "p": [
+          {
+            "en": "The verse names neither the man who came nor the man he interrupted, and at-Tirmidhi's report, quoted on 80:7, calls the second only a revered man of the idolaters. Al-Qurtubi gathers the names others proposed. It is said, he writes, that it was al-Walid ibn al-Mughira, and Ibn al-'Arabi says the Maliki scholars held this. Qatada names Umayya ibn Khalaf, and in a second report Ubayy ibn Khalaf. Mujahid says there were three: 'Utba and Shayba, the sons of Rabi'a, and Ubayy ibn Khalaf. 'Ata' names 'Utba ibn Rabi'a.",
+            "bn": "আয়াতে আগন্তুকের নাম নেই, যাঁর কথার মাঝে তিনি এসে পড়েছিলেন তাঁর নামও নেই। ৮০:৭-এ উদ্ধৃত তিরমিযীর বর্ণনা দ্বিতীয়জনকে শুধু মুশরিকদের এক গণ্যমান্য লোক বলে। অন্যরা যেসব নাম বলেছেন, কুরতুবী সেগুলো একত্র করেন। তিনি লেখেন, বলা হয় লোকটি ছিল ওয়ালীদ ইবনুল মুগীরা, আর ইবনুল আরাবী জানান মালিকী আলেমরা এ কথা বলেছেন। কাতাদা বলেন উমাইয়া ইবন খালাফ, তাঁর আরেক বর্ণনায় উবাই ইবন খালাফ। মুজাহিদের মতে তারা ছিল তিনজন: রাবীআর দুই ছেলে উতবা ও শাইবা, আর উবাই ইবন খালাফ। আতা বলেন উতবা ইবন রাবীআ।"
+          },
+          {
+            "en": "Sufyan ath-Thawri says the Prophet ﷺ was with his uncle al-'Abbas. Az-Zamakhshari, as al-Qurtubi quotes him, gives a longer list of Quraysh's leading men: 'Utba and Shayba, Abu Jahl, al-'Abbas ibn 'Abd al-Muttalib, Umayya ibn Khalaf and al-Walid ibn al-Mughira, whom he was inviting to Islam in the hope that others would accept it with them. At-Tabari's long report from Ibn 'Abbas (RA) names 'Utba ibn Rabi'a, Abu Jahl and al-'Abbas, and Ma'arif al-Qur'an gives the same three, adding that al-'Abbas had not yet accepted Islam.",
+            "bn": "সুফিয়ান সাওরী বলেন, নবী ﷺ তখন তাঁর চাচা আব্বাসের সঙ্গে ছিলেন। কুরতুবীর উদ্ধৃতিতে যামাখশারী কুরাইশ নেতাদের আরও লম্বা তালিকা দেন: উতবা ও শাইবা, আবু জাহল, আব্বাস ইবন আবদুল মুত্তালিব, উমাইয়া ইবন খালাফ আর ওয়ালীদ ইবনুল মুগীরা। তিনি তাদের ইসলামের দাওয়াত দিচ্ছিলেন, আশা ছিল তারা মুসলিম হলে তাদের দেখে অন্যরাও হবে। ইবন আব্বাস (রাঃ) থেকে তাবারীর দীর্ঘ বর্ণনায় আছে তিনটি নাম: উতবা ইবন রাবীআ, আবু জাহল ও আব্বাস। মাআরিফুল কুরআনও এই তিনজনের কথা বলে, সঙ্গে যোগ করে যে আব্বাস তখনো ইসলাম গ্রহণ করেননি।"
+          },
+          {
+            "en": "Ibn al-'Arabi, as al-Qurtubi quotes him, rejects the names of al-Walid, Umayya and al-'Abbas as baseless, on a historical argument this article does not take up. So the identification stays an open disagreement: several names from several authorities, and one scholar who rejects the best known of them. Whoever the man was, the verse describes one meeting at one moment. It licenses nothing against any living person, family or community, and it turns no tribe or people today into the men of that gathering.",
+            "bn": "কুরতুবীর উদ্ধৃতিতে ইবনুল আরাবী ওয়ালীদ, উমাইয়া ও আব্বাসের নাম ভিত্তিহীন বলে নাকচ করে দেন। তাঁর যুক্তিটা ইতিহাস নিয়ে, এই প্রবন্ধ সে আলোচনায় যাবে না। ফলে লোকটি কে, এ প্রশ্নে মতভেদ খোলাই থাকে। একদিকে কয়েকজনের কাছ থেকে কয়েকটি নাম, অন্যদিকে একজন আলেম, যিনি এর প্রধান কয়েকটি বাতিল করেন। লোকটি যে-ই হোক, আয়াতটি এক মুহূর্তের একটি বৈঠকের কথা বলে। কোনো জীবিত মানুষ, পরিবার বা সম্প্রদায়ের বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না। আজকের কোনো গোত্র বা জাতিকেও সেই বৈঠকের লোক বানিয়ে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Blind Man's Insistence",
+          "bn": "অন্ধ সাহাবির পীড়াপীড়ি"
+        },
+        "p": [
+          {
+            "en": "Some commentators also look at the newcomer's side, and here care is needed, since he was a Companion. Al-Qurtubi's fourth point reports from the scholars of his school that what Ibn Umm Maktum (RA) did would have been a lapse in manners, su' al-adab, had he known that the Prophet ﷺ was occupied and hoping for those men's Islam. The condition carries the weight: the judgement depends on his knowing, and al-Qurtubi's own account of the scene says that he did not know.",
+            "bn": "কোনো কোনো তাফসীরকার আগন্তুকের দিকটাও দেখেন। এখানে সাবধান থাকা দরকার, কারণ তিনি একজন সাহাবি। কুরতুবী তাঁর চতুর্থ আলোচনায় নিজের মাযহাবের আলেমদের কথা আনেন। নবী ﷺ যে অন্যদের নিয়ে ব্যস্ত, আর তাদের ইসলাম গ্রহণের আশা করছেন, ইবনে উম্মে মাকতুম (রাঃ) তা জানলে তাঁর কাজটি হতো সূউল আদাব, আদবের ঘাটতি। পুরো রায়টাই ঝুলে আছে ওই শর্তের উপর, তিনি জানতেন কি না। আর কুরতুবী নিজেই দৃশ্যটির বর্ণনায় বলেছেন, তিনি জানতেন না।"
+          },
+          {
+            "en": "Ibn Zayd, in al-Qurtubi's fifth point, explains the frown by what came before it: the Prophet ﷺ signalled to the man leading Ibn Umm Maktum to hold him back, and he pushed his guide away and insisted on speaking. Ibn Zayd calls this a kind of jafa', a roughness of manner. Ma'arif al-Qur'an, naming no one, finds his excuse in the verse's word blind: he could not see what the Prophet ﷺ was doing or with whom, so he was not to be met with aversion.",
+            "bn": "কুরতুবীর পঞ্চম আলোচনায় ইবন যায়দ ভ্রুকুটির কারণ খোঁজেন তার আগের ঘটনায়। নবী ﷺ ইবনে উম্মে মাকতুমকে যে লোক পথ দেখিয়ে আনছিল, তাকে ইশারা করেছিলেন তাঁকে থামাতে। কিন্তু তিনি সঙ্গীকে ঠেলে সরিয়ে দেন, কথা বলবেনই বলে জিদ ধরেন। ইবন যায়দ একে বলেন এক ধরনের জাফা, আচরণের রুক্ষতা। মাআরিফুল কুরআন কারও নাম না নিয়ে আয়াতের ভেতরেই ওজর খুঁজে পায়। তার মতে 'অন্ধ' শব্দটিই তাঁর ওজর। নবী ﷺ কী করছেন, কার সঙ্গে কথা বলছেন, তিনি তা দেখতে পাননি। তাই তাঁর প্রতি বিরক্তি দেখানোর কারণ ছিল না।"
+          },
+          {
+            "en": "Ma'arif draws a rule from that: an excusable person who unwittingly breaks a rule of etiquette should not be reprimanded. The two versions of Ibn Kathir differ on one detail here. The abridged English says the Prophet ﷺ asked Ibn Umm Maktum to wait a moment. The Arabic says only that he wished the man would hold back at that hour, so that he could go on speaking to the other in hope of his guidance. The article on 80:3 followed the English; the Arabic is noted here.",
+            "bn": "মাআরিফ এখান থেকে একটি নীতি বের করে: ওজর আছে এমন কেউ না বুঝে আদবের কোনো নিয়ম ভাঙলে তাকে তিরস্কার করা উচিত নয়। এখানে ইবন কাসীরের দুই সংস্করণে একটি খুঁটিনাটি মেলে না। সংক্ষিপ্ত ইংরেজি সংস্করণ বলে, নবী ﷺ ইবনে উম্মে মাকতুমকে একটু অপেক্ষা করতে বলেছিলেন। আরবি পাঠে শুধু এটুকু আছে যে তিনি চাইছিলেন লোকটি ওই সময়টুকু থেমে থাকুক, যাতে অন্যজনের সঙ্গে কথা চালিয়ে যেতে পারেন, তার হেদায়েতের আশায়। ৮০:৩-এর প্রবন্ধ ইংরেজি পাঠ অনুসরণ করেছিল। এখানে আরবি পাঠটি উল্লেখ করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reasons the Scholars Offer",
+          "bn": "আলেমদের দেখানো কারণ"
+        },
+        "p": [
+          {
+            "en": "Why was the correction addressed to him at all? Al-Qurtubi, still citing the scholars of his school, gives two reasons. Allah admonished him so that the hearts of ahl as-Suffa would not be broken; or to teach that the poor believer is better than the rich man, and that turning to the believer is more fitting, though seeking the faith of the wealthy was also a kind of benefit. He also records, with qila, it is said, that the Prophet ﷺ meant to win the other man over, trusting the faith already in Ibn Umm Maktum's heart, and he cites a saying of the Prophet ﷺ in support.",
+            "bn": "সংশোধনটা তাঁকেই উদ্দেশ করে এল কেন? কুরতুবী তাঁর মাযহাবের আলেমদের বরাতে দুটি কারণ দেন। আল্লাহ তাঁকে তিরস্কার করলেন যাতে আহলে সুফফার মন ভেঙে না যায়। অথবা এটা শেখাতে যে গরিব মুমিন ধনী লোকের চেয়ে উত্তম, আর মুমিনের দিকে মনোযোগ দেওয়াই বেশি সংগত। যদিও ধনীদের ঈমানের আশায় তাদের দিকে ফেরাতেও এক ধরনের কল্যাণ ছিল। 'কীলা', বলা হয়, দিয়ে তিনি আরেকটি মতও আনেন: নবী ﷺ অন্য লোকটির মন জয় করতে চেয়েছিলেন, কারণ ইবনে উম্মে মাকতুমের অন্তরের ঈমান নিয়ে তিনি নিশ্চিন্ত ছিলেন। এর সমর্থনে কুরতুবী নবী ﷺ-এর একটি বাণী উল্লেখ করেন।"
+          },
+          {
+            "en": "As-Sa'di puts the setting briefly: the Prophet ﷺ was eager for people's guidance and leaned toward the rich man in hope of his guidance and purification, so Allah admonished him with this gentle admonition, al-'itab al-latif. Ma'arif al-Qur'an gives the reasoning it ascribes to him: a breach of a gathering's manners may call for correction, and removing disbelief comes first. Its answer is that what is doubtful cannot be preferred over what is certain; as-Sa'di's similar principle is set out on 80:7, and al-Qushayri's phrase for the moment is on 80:11.",
+            "bn": "সা'দী অল্প কথায় প্রেক্ষাপট বলে দেন। নবী ﷺ মানুষের হেদায়েতের জন্য ব্যাকুল ছিলেন। ধনী লোকটির হেদায়েত আর পরিশুদ্ধির আশায় তিনি তার দিকে ঝুঁকেছিলেন। তাই আল্লাহ তাঁকে এই কোমল তিরস্কার করলেন, আল-ইতাবুল লাতীফ। মাআরিফুল কুরআন তাঁর বিবেচনাটা এভাবে ব্যাখ্যা করে: মজলিসের আদব ভাঙলে শুধরে দেওয়ার প্রয়োজন হতে পারে, আর কুফর দূর করার কাজ সবার আগে। মাআরিফের জবাব: সন্দেহপূর্ণ জিনিসকে নিশ্চিত জিনিসের উপর প্রাধান্য দেওয়া যায় না। সা'দীর কাছাকাছি নীতিটি আছে ৮০:৭-এ। আর মুহূর্তটিকে কুশাইরী কী নামে ডেকেছেন, তা আছে ৮০:১১-এ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Chains Behind the Occasion",
+          "bn": "ঘটনার বর্ণনাসূত্র"
+        },
+        "p": [
+          {
+            "en": "The main narration is Aishah's (RA): at-Tirmidhi records, as number 3331, that 'Abasa was revealed about Ibn Umm Maktum, the blind man, and its wording is quoted whole on 80:7. At-Tirmidhi grades it hasan gharib, and notes that some narrated it from Hisham ibn 'Urwa from his father without mentioning Aishah. Al-Qurtubi gives that shorter form from Malik, and at-Tabari carries both: one chain to Aishah, and one through Waki' that stops at 'Urwa.",
+            "bn": "মূল বর্ণনাটি আয়েশা (রাঃ)-এর। তিরমিযী ৩৩৩১ নম্বরে বর্ণনা করেন যে সূরা আবাসা অন্ধ সাহাবি ইবনে উম্মে মাকতুমকে নিয়ে নাযিল হয়েছিল। এর পুরো ভাষ্য ৮০:৭-এ উদ্ধৃত আছে। তিরমিযী একে হাসান গরীব বলেছেন। তিনি আরও জানান, কেউ কেউ হিশাম ইবনে উরওয়া থেকে তাঁর পিতার সূত্রে বর্ণনাটি এনেছেন, আয়েশা (রাঃ)-এর নাম ছাড়াই। কুরতুবী সেই সংক্ষিপ্ত রূপটি আনেন ইমাম মালিকের সূত্রে। তাবারী দুটোই রাখেন: একটি সনদ আয়েশা (রাঃ) পর্যন্ত, আরেকটি ওয়াকীর মাধ্যমে, যা উরওয়াতে গিয়ে থামে।"
+          },
+          {
+            "en": "Other reports are only mentioned here, and nothing is built on them. At-Tabari gives a longer account from Ibn 'Abbas (RA), through Muhammad ibn Sa'd and his forebears, with no grading. Al-Qurtubi relays from Sufyan ath-Thawri, without a chain, how the Prophet ﷺ received Ibn Umm Maktum (RA) afterwards, and that he twice left him in charge of Madinah. He also quotes Anas (RA) as seeing him at al-Qadisiyya carrying a black banner.",
+            "bn": "অন্য বর্ণনাগুলো এখানে শুধু উল্লেখ করা হলো, এগুলোর উপর কিছু দাঁড় করানো হয়নি। তাবারী ইবন আব্বাস (রাঃ) থেকে আরও লম্বা একটি বর্ণনা আনেন, মুহাম্মাদ ইবন সা'দ ও তাঁর পূর্বপুরুষদের সূত্রে, কোনো মান নির্ণয় ছাড়া। কুরতুবী সুফিয়ান সাওরী থেকে সনদ ছাড়াই উল্লেখ করেন, পরে নবী ﷺ ইবনে উম্মে মাকতুমকে (রাঃ) কীভাবে গ্রহণ করতেন, আর দুবার তাঁকে মদীনার দায়িত্বে রেখে গিয়েছিলেন। আনাস (রাঃ) থেকেও তিনি আনেন যে কাদিসিয়ায় তিনি তাঁকে কালো পতাকা হাতে দেখেছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Frown He Could Not See",
+          "bn": "যে ভ্রুকুটি তিনি দেখেননি"
+        },
+        "p": [
+          {
+            "en": "One corollary of Ma'arif's point about the word blind is drawn here, not by Ma'arif. If Ibn Umm Maktum (RA) could not see whom the Prophet ﷺ was speaking with, he could not see the frown either. The look that the opening verb records passed unseen by the man it fell on. The Qur'an recorded it all the same, and placed it first in a surah recited ever since.",
+            "bn": "'অন্ধ' শব্দ নিয়ে মাআরিফের কথা থেকে একটি সিদ্ধান্ত টানা যায়। সিদ্ধান্তটা এই প্রবন্ধের, মাআরিফের নয়। নবী ﷺ কার সঙ্গে কথা বলছেন, ইবনে উম্মে মাকতুম (রাঃ) তা যদি দেখতে না পান, তাহলে ভ্রুকুটিটাও তিনি দেখেননি। শুরুর ক্রিয়াটি যে চাহনির কথা বলে, যাঁর দিকে তা গিয়েছিল তাঁর চোখেই তা ধরা পড়েনি। তবু কুরআন তা লিখে রেখেছে, আর রেখেছে এমন এক সূরার একেবারে শুরুতে, যা তখন থেকে তিলাওয়াত হয়ে আসছে।"
+          },
+          {
+            "en": "For a reader today the verse is short enough to carry through a day. A face speaks before the tongue does, and the people easiest to frown at are those who cannot see it, cannot answer back, or cannot help our plans. The opening asks for two kinds of watchfulness: over the face we turn toward someone who comes asking, and over where the body turns when a more important-seeming person is in the room.",
+            "bn": "আজকের পাঠকের জন্য আয়াতটি এত ছোট যে সারাদিন সঙ্গে রাখা যায়। মুখ খোলার আগেই চেহারা কথা বলে। আর ভ্রু কুঁচকানো সবচেয়ে সহজ তাদের দিকে, যারা তা দেখতে পায় না, পাল্টা কিছু বলতে পারে না, কিংবা আমাদের কোনো কাজে আসে না। সূরার শুরু দুই জায়গায় সতর্ক থাকতে বলে। যে কিছু জানতে আসে, তার দিকে আপনি কোন চেহারা ফেরান। আর ঘরে বেশি গুরুত্বপূর্ণ মনে হয় এমন কেউ থাকলে আপনার শরীর কোন দিকে ঘোরে।"
+          }
+        ]
+      }
+    ]
+  },
   "80:3": {
     "sections": [
       {

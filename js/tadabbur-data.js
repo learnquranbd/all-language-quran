@@ -57697,6 +57697,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Nothing in creation is too vast to be undone on that Day. Let the seas you see today remind you to prepare what you will bring to it.",
     "lessonBn": "সৃষ্টির কোনো কিছুই এত বিশাল নয় যে সেদিন তা ভেঙে পড়বে না। আজ যে সমুদ্র দেখেন, তা যেন আপনাকে মনে করিয়ে দেয় সেদিনের জন্য কী নিয়ে যাবেন তা তৈরি করতে।"
+  },
+  "80:1": {
+    "reflectionEn": "The surah opens with two verbs and no name: he frowned and turned away. A frown is among the smallest things a person does, a tightening of the face that is over in a moment, yet here it stands in revelation, recited in prayer to this day. The next verse gives the cause in the Qur'an's own words: because the blind man came. The one it fell on could not see it. The Qur'an set it down anyway, for every reader to weigh what a face can say. How much do I tell people with my face before I say a word? And whom do I turn from because I assume they will never notice, or because they cannot help with what I am busy doing?",
+    "reflectionBn": "সূরাটি শুরু হয় দুটি ক্রিয়া দিয়ে, কারও নাম ছাড়াই: সে ভ্রু কুঁচকাল এবং মুখ ফিরিয়ে নিল। ভ্রু কুঁচকানো মানুষের সবচেয়ে ছোট কাজগুলোর একটি। মুখটা এক মুহূর্তের জন্য টান টান হয়, তারপর মিলিয়ে যায়। অথচ সেই মুহূর্তটুকু ওহিতে জায়গা পেয়েছে, আজও নামাজে তিলাওয়াত হয়। পরের আয়াতেই কুরআন নিজের ভাষায় কারণ জানায়: কারণ অন্ধ লোকটি এসেছিল। যার দিকে ভ্রুকুটি গিয়েছিল, তিনি তা দেখতেই পাননি। তবু কুরআন তা লিখে রেখেছে, যাতে প্রত্যেক পাঠক ভেবে দেখে মুখ কত কথা বলে। মুখ খোলার আগেই আমি চেহারা দিয়ে মানুষকে কতটা বলে দিই? আর কার কাছ থেকে আমি মুখ ফিরিয়ে নিই, এই ভেবে যে সে টেরই পাবে না, কিংবা আমার ব্যস্ততায় তার কোনো কাজে আসার নেই?",
+    "pointsEn": [
+      "Whose arrival did I last meet with a tightened face, and what was I protecting when I did?",
+      "When I am busy with someone I think important, how do I treat the person who interrupts?",
+      "Do I keep a kinder face for people who can see me than for those who cannot, or who will never find out?",
+      "When this correction of the Messenger ﷺ is recited, do I hear it as a lesson for my own conduct, or only as history?",
+      "Who in my life keeps asking me for help, and how do I want my face to answer them next time?"
+    ],
+    "pointsBn": [
+      "শেষবার কার আগমনে আমার মুখ টান টান হয়ে গিয়েছিল? তখন আমি আসলে কী আগলে রাখতে চাইছিলাম?",
+      "যাকে গুরুত্বপূর্ণ মনে করি তার সঙ্গে ব্যস্ত থাকার সময় কেউ মাঝখানে এসে পড়লে আমি তার সঙ্গে কেমন আচরণ করি?",
+      "যারা আমাকে দেখতে পায় তাদের জন্য কি আমি নরম চেহারা রাখি, আর যারা দেখতে পায় না বা কোনোদিন জানবে না তাদের জন্য অন্যরকম?",
+      "রাসূল ﷺ-এর প্রতি এই সংশোধনের আয়াত যখন তিলাওয়াত হয়, আমি কি একে নিজের আচরণের শিক্ষা হিসেবে শুনি, নাকি কেবল অতীতের ঘটনা হিসেবে?",
+      "আমার জীবনে কে বারবার সাহায্য চাইতে আসে? পরের বার আমার চেহারা তাকে কী উত্তর দিক, তা কি আমি ভেবে রেখেছি?"
+    ],
+    "lessonEn": "Watch your face as closely as your words: a frown at someone who comes seeking good is noticed by Allah, even when that person cannot see it.",
+    "lessonBn": "কথার মতো চেহারার দিকেও খেয়াল রাখুন। যে কল্যাণের খোঁজে আসে, তার দিকে ভ্রু কুঁচকালে আল্লাহ তা দেখেন, সে নিজে দেখতে না পেলেও।"
   }
 };
 
