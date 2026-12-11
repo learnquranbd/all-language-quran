@@ -879,6 +879,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "80:15": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Words, Then the Hands",
+          "bn": "দুই শব্দে ধারকের হাত"
+        },
+        "p": [
+          {
+            "en": "Bi-aydi safarah: by the hands of safara. In Arabic the verse is two words, and it completes a description that began at 80:13. The reminder is in honoured sheets (80:13), raised and purified (80:14), and now those sheets are placed in hands. At-Tabari reads the line exactly that way: the honoured scrolls are in the hands of safara. The next verse, 80:16, gives those hands two more adjectives, noble and dutiful, and is left here as the verse that finishes the sentence.",
+            "bn": "বিআইদী সাফারাহ: সাফারার হাতে। আরবিতে আয়াতটি মাত্র দুটি শব্দ। যে বর্ণনা শুরু হয়েছিল ৮০:১৩ আয়াতে, এখানে এসে তা পূর্ণ হয়। উপদেশটি আছে সম্মানিত সহীফায় (৮০:১৩), সেগুলো সমুন্নত ও পবিত্র (৮০:১৪), আর এবার সেই সহীফাগুলো রাখা হলো কারও হাতে। তাবারী আয়াতটি ঠিক এভাবেই পড়েন: সম্মানিত সহীফাগুলো সাফারার হাতে। পরের আয়াত ৮০:১৬ সেই হাতের মালিকদের আরও দুটি গুণ দেয়, সম্মানিত ও পুণ্যবান। বাক্যটি সেখানেই শেষ হয়, তাই সে আয়াতের কথা এখানে শুধু উল্লেখ করা হলো।"
+          },
+          {
+            "en": "The whole question of this verse sits in its second word. Safara is a broken plural, and the commentators do not agree on whom it names. At-Tabari says so at the outset: the people of interpretation differed over who they are. He lists three answers, scribes, readers and angels, and Ibn Kathir and al-Qurtubi add a fourth from one early voice: the Companions of the Prophet ﷺ. This article sets those readings side by side, in the words of those who hold them, and gives at-Tabari's own preference as his.",
+            "bn": "আয়াতের পুরো প্রশ্নটা লুকিয়ে আছে দ্বিতীয় শব্দে। সাফারাহ একটি বহুবচন, আর এটি কাদের বোঝায় তা নিয়ে মুফাসসিরগণ একমত নন। তাবারী শুরুতেই সে কথা বলে দেন: এরা কারা, তা নিয়ে তাফসীরবিদদের মধ্যে মতভেদ হয়েছে। তিনি তিনটি উত্তর আনেন: লেখক, পাঠক ও ফেরেশতা। ইবন কাসীর ও কুরতুবী প্রথম যুগের এক ব্যক্তির চতুর্থ একটি মতও আনেন: এরা নবী ﷺ-এর সাহাবিগণ। এ লেখায় মতগুলো পাশাপাশি রাখা হয়েছে, যাঁর যে মত তাঁর ভাষাতেই। আর তাবারীর নিজের পছন্দ তাঁর নামেই দেওয়া হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Writing, Dawn and an Unveiled Face",
+          "bn": "লেখা, ভোরের আলো, খোলা মুখ"
+        },
+        "p": [
+          {
+            "en": "Begin with the root s-f-r. Al-Baghawi and al-Qurtubi both record safartu in the sense of katabtu, I wrote. From it, they say, a writer is called sāfir and a book sifr, with the plural asfar. Al-Qurtubi sets the plural beside a familiar pair, katib and katabah: one sāfir, many safarah. On this reading the word in 80:15 already holds the idea of writing, and the safara are those whose work is the written page.",
+            "bn": "শুরু করা যাক স-ফ-র ধাতু দিয়ে। বাগাভী ও কুরতুবী দুজনেই লিখেছেন, সাফারতু মানে কাতাবতু, আমি লিখলাম। তাঁদের ভাষ্যে, এ থেকেই লেখককে বলা হয় সাফির, আর কিতাবকে সিফর, যার বহুবচন আসফার। কুরতুবী এর পাশে রাখেন চেনা একটি জোড়া, কাতিব ও কাতাবাহ। ঠিক তেমনি একজন সাফির, অনেকে মিলে সাফারাহ। এ ব্যাখ্যায় ৮০:১৫ আয়াতের শব্দটির ভেতরেই লেখার ধারণা আছে। সাফারা তাঁরা, লিখিত পাতাই যাঁদের কাজ।"
+          },
+          {
+            "en": "Al-Qurtubi then gives az-Zajjaj on why writing should share a root with other meanings. A book is called sifr, and a writer sāfir, says az-Zajjaj, because the sense is making a thing plain and clear. The Arabs say asfara as-subh when the dawn grows bright, and safarat al-mar'ah when a woman uncovers her face. On this account writing belongs to the same family as daybreak: each brings into view what was hidden.",
+            "bn": "লেখার সঙ্গে আরও কিছু অর্থ কেন একই ধাতুতে, সে ব্যাখ্যা কুরতুবী আনেন যাজ্জাজ থেকে। যাজ্জাজ বলেন, কিতাবকে সিফর আর লেখককে সাফির বলা হয়, কারণ এর মূল অর্থ কোনো কিছু খুলে স্পষ্ট করে দেওয়া। আরবরা বলে আসফারাস সুবহ, যখন ভোর ফর্সা হয়ে আসে। আবার বলে সাফারাতিল মারআহ, যখন কোনো নারী মুখের নেকাব সরায়। এ হিসাবে লেখা আর ভোরের আলো একই পরিবারের। দুটোই আড়ালের জিনিসকে চোখের সামনে আনে।"
+          },
+          {
+            "en": "A third branch is the envoy. Az-Zajjaj, in al-Qurtubi, derives from the same root safartu bayna al-qawm, I made peace between the people, and al-Qurtubi notes that al-Farra' said the same and cited a line of verse: wa ma ada'u s-sifarata bayna qawmi, roughly, I do not give up acting as envoy among my people, nor walk in deceit when I walk. The safir, al-Qurtubi says, is the messenger and the one who mends things between people. He adds, as something that is said, that copyists are called sufara' in Hebrew.",
+            "bn": "তৃতীয় শাখাটি দূতের। কুরতুবীর উদ্ধৃতিতে যাজ্জাজ একই ধাতু থেকে আনেন সাফারতু বাইনাল কাওম, অর্থাৎ আমি লোকদের মধ্যে মীমাংসা করে দিলাম। কুরতুবী জানান, ফাররাও একই কথা বলেছেন এবং একটি কবিতার চরণ শুনিয়েছেন। তার মোটামুটি অর্থ: আমি আমার গোত্রের মাঝে দূতের কাজ ছাড়ি না, আর যখন চলি, প্রতারণা নিয়ে চলি না। কুরতুবীর ভাষায় সাফীর হলো বার্তাবাহক, যে মানুষের মাঝে সম্পর্ক জোড়া লাগায়। তিনি 'বলা হয়' বলে আরও জানান, হিব্রু ভাষায় অনুলিপিকারদের সুফারা বলা হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Scribes Here, Readers There",
+          "bn": "এক সনদে লেখক, অন্যটিতে পাঠক"
+        },
+        "p": [
+          {
+            "en": "The first reading at-Tabari reports is scribes, katabah. He gives it from Ibn Abbas (RA) through a chain that runs by way of Abu Salih and Mu'awiyah, and from Qatada through Ma'mar. Al-Qurtubi has Abu Salih's report from Ibn Abbas too, adds that Mujahid said the same, and explains whom it means: the noble angels who write down the deeds of the servants. Al-Baghawi gives the scribes reading from Ibn Abbas and Mujahid and identifies them the same way, as the noble recording angels.",
+            "bn": "তাবারী প্রথম যে মত আনেন, তা হলো লেখক, কাতাবাহ। তিনি এটি বর্ণনা করেন ইবন আব্বাস (রাঃ) থেকে, আবূ সালিহ ও মুআবিয়ার মাধ্যমে আসা এক সনদে। কাতাদা থেকেও আনেন, মা'মারের সূত্রে। কুরতুবীও ইবন আব্বাস থেকে আবূ সালিহের বর্ণনাটি আনেন, সঙ্গে জানান যে মুজাহিদও একই কথা বলেছেন। এ লেখক কারা, সেটাও তিনি খুলে বলেন: সেই সম্মানিত ফেরেশতারা, যাঁরা বান্দাদের আমল লিখে রাখেন। বাগাভী ইবন আব্বাস ও মুজাহিদ থেকে লেখকের মতটি আনেন, আর তাঁদেরও চিহ্নিত করেন সম্মানিত লেখক ফেরেশতা হিসেবে।"
+          },
+          {
+            "en": "So in these three commentaries scribes and angels are not rival answers; the scribes are angels. Ma'arif al-Qur'an, giving the same view from Ibn Abbas and Mujahid, leaves it wider. If safarah is the plural of a word for scribe, it says, it could refer to the recording angels, or to the prophets and those aides of theirs who wrote down the revelation. That second possibility, of human writers of revelation, is Ma'arif's own widening; none of the Arabic commentaries consulted for this verse puts it in those terms.",
+            "bn": "তাহলে এই তিনটি তাফসীরে লেখক আর ফেরেশতা পরস্পরবিরোধী উত্তর নয়। লেখকরাই ফেরেশতা। মাআরিফুল কুরআনও একই মত ইবন আব্বাস ও মুজাহিদ থেকে আনে, তবে পরিসর একটু বাড়িয়ে দেয়। তার ভাষ্যে, সাফারাহ যদি লেখক অর্থের কোনো শব্দের বহুবচন হয়, তবে তা আমল লেখক ফেরেশতাদের বোঝাতে পারে। আবার নবীগণ (আঃ) এবং ওহি লিখে রাখা তাঁদের সহযোগীদেরও বোঝাতে পারে। মানুষ ওহি-লেখকের এই দ্বিতীয় সম্ভাবনা মাআরিফের নিজস্ব সম্প্রসারণ। এ আয়াতের জন্য দেখা আরবি তাফসীরগুলোর কোনোটি কথাটা এভাবে বলে না।"
+          },
+          {
+            "en": "The second reading is readers, qurra'. At-Tabari gives it from Qatada by a different chain, through Sa'id, and al-Qurtubi gives Qatada's reason: they are readers because they read the asfar, the books. Ibn Kathir adds a report through Ibn Jurayj from Ibn Abbas that safara is a Nabatean word meaning readers. Qatada therefore appears on both sides, scribes in one chain and readers in another, and al-Qurtubi notes that a second report from him matches Ibn Abbas's view.",
+            "bn": "দ্বিতীয় মত হলো পাঠক, কুররা। তাবারী এটিও কাতাদা থেকে আনেন, তবে ভিন্ন সনদে, সাঈদের সূত্রে। কুরতুবী কাতাদার যুক্তিটাও দেন: তাঁরা পাঠক, কারণ তাঁরা আসফার অর্থাৎ কিতাবগুলো পাঠ করেন। ইবন কাসীর আরেকটি বর্ণনা যোগ করেন, ইবন জুরাইজের মাধ্যমে ইবন আব্বাস থেকে: সাফারাহ নাবাতি ভাষার শব্দ, এর অর্থ পাঠকগণ। ফলে কাতাদার নাম দুই দিকেই পাওয়া যায়। একটি সনদে তিনি বলেন লেখক, আরেকটিতে পাঠক। কুরতুবীও জানান, তাঁর থেকে আরেকটি বর্ণনা ইবন আব্বাসের মতের সঙ্গে মেলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Envoys Sent Down With Revelation",
+          "bn": "ওহি নিয়ে নেমে আসা দূত"
+        },
+        "p": [
+          {
+            "en": "The third reading is the angels, stated as such. At-Tabari gives it from Ibn Abbas by another chain, and from Ibn Zayd, who defines the safara as those who tally the deeds. Ibn Kathir lists Ibn Abbas, Mujahid, ad-Dahhak and Ibn Zayd for it. Al-Baghawi puts it as the view of others: the safara are the messengers among the angels, and the safir of a people is he who goes between them to make peace, as in the phrase safartu bayna al-qawm.",
+            "bn": "তৃতীয় মত সরাসরি ফেরেশতা। তাবারী এটি ইবন আব্বাস থেকে আরেকটি সনদে আনেন। ইবন যায়দ থেকেও আনেন, যিনি সাফারার সংজ্ঞা দেন এভাবে: যাঁরা আমলের হিসাব গুনে রাখেন। ইবন কাসীর এ মতের পক্ষে ইবন আব্বাস, মুজাহিদ, দাহহাক ও ইবন যায়দের নাম নেন। বাগাভী এটিকে অন্যদের মত হিসেবে আনেন: সাফারা হলেন ফেরেশতাদের মধ্যকার বার্তাবাহকেরা। কোনো গোত্রের সাফীর সেই ব্যক্তি, যে তাদের মাঝে গিয়ে মীমাংসা করে দেয়, যেমন বলা হয় সাফারতু বাইনাল কাওম।"
+          },
+          {
+            "en": "Here the singular changes, and with it the picture. Al-Baghawi points it out: on the scribes reading, one of them is a sāfir, a writer; on the envoys reading, one of them is a safīr, a messenger. Al-Qurtubi himself opens his comment with the envoy meaning: the angels whom Allah made envoys between Himself and His messengers. They are barara, he says, dutiful, because they were never soiled by disobedience. The word for the hands and the word for their character are explained together.",
+            "bn": "এখানে একবচন বদলে যায়, আর সঙ্গে বদলায় ছবিটাও। বাগাভী বিষয়টি দেখিয়ে দেন। লেখকের ব্যাখ্যায় তাঁদের একজন সাফির, অর্থাৎ লেখক। দূতের ব্যাখ্যায় একজন সাফীর, অর্থাৎ বার্তাবাহক। কুরতুবী নিজে তাঁর আলোচনা শুরুই করেন দূতের অর্থ দিয়ে: সেই ফেরেশতারা, যাঁদের আল্লাহ নিজের ও তাঁর রাসূলদের মাঝে দূত বানিয়েছেন। তিনি বলেন, তাঁরা বারারা, পুণ্যবান, কারণ কোনো নাফরমানির দাগ তাঁদের গায়ে লাগেনি। হাতের মালিক কারা আর তাঁদের চরিত্র কেমন, দুটোর ব্যাখ্যা তিনি একসঙ্গে দেন।"
+          },
+          {
+            "en": "As-Sa'di gives a single line: they are the angels, the envoys between Allah and His servants. Ibn Kathir also cites al-Bukhari's short gloss: safara, the angels; safartu, I made peace between them; and the angels, when they come down with Allah's revelation and its delivery, are made like the envoy who reconciles a people. Al-Qurtubi speaks of envoys between Allah and His messengers, as-Sa'di of envoys between Allah and His servants. In both, the picture is of a trusted go-between who carries what he was sent with.",
+            "bn": "সা'দী এক লাইনে বলেন: তাঁরা ফেরেশতা, আল্লাহ ও তাঁর বান্দাদের মাঝে দূত। ইবন কাসীর বুখারীর ছোট একটি ব্যাখ্যাও আনেন: সাফারা মানে ফেরেশতা। সাফারতু মানে আমি তাদের মাঝে মীমাংসা করে দিলাম। ফেরেশতারা যখন আল্লাহর ওহি নিয়ে নামেন এবং তা পৌঁছে দেন, তখন তাঁদের তুলনা করা হয়েছে সেই দূতের সঙ্গে, যে কোনো জাতির মধ্যে মীমাংসা করে। কুরতুবী বলেন আল্লাহ ও রাসূলদের মাঝে দূতের কথা, সা'দী আল্লাহ ও বান্দাদের মাঝে। দুজনের ছবিতেই আছেন এক বিশ্বস্ত মধ্যস্থ, যাঁকে যা দিয়ে পাঠানো হয়, তিনি তা-ই বয়ে আনেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "At-Tabari Chooses, and Gathers",
+          "bn": "তাবারীর বাছাই, সব মতের ঠাঁই"
+        },
+        "p": [
+          {
+            "en": "After the three readings, at-Tabari states his preference. The most correct view, he says, is that they are the angels who go as envoys between Allah and His messengers with revelation. He grounds it in ordinary usage: the safir of a people is he who works between them for reconciliation, and safartu bayna al-qawm means I made peace between them. He then cites the same line of verse that al-Qurtubi gives from al-Farra', about never giving up the envoy's task among the poet's own people.",
+            "bn": "তিনটি মত আনার পর তাবারী নিজের পছন্দ জানান। তাঁর মতে সবচেয়ে সঠিক কথা হলো, এরা সেই ফেরেশতা, যাঁরা আল্লাহ ও তাঁর রাসূলদের মাঝে ওহি নিয়ে দূত হিসেবে যাতায়াত করেন। এর ভিত্তি তিনি খোঁজেন আরবদের সাধারণ ভাষায়। কোনো গোত্রের সাফীর সেই লোক, যে তাদের মাঝে মীমাংসার জন্য ছোটাছুটি করে। কেউ লোকদের মধ্যে আপস করিয়ে দিলে বলা হয় সাফারতু বাইনাল কাওম। এরপর তিনি সেই কবিতার চরণটিই আনেন, যা কুরতুবী ফাররা থেকে উদ্ধৃত করেছেন: গোত্রের মাঝে দূতের কাজ কখনো না ছাড়ার কথা।"
+          },
+          {
+            "en": "His preference is not a dismissal. If the verse is read his way, he says, it still holds what was meant by those who said scribes and by those who said readers, because it is the angels who read the books and who go between Allah and His messengers. Ibn Kathir reports him in short form: Ibn Jarir said the correct view is that the safara are the angels. The judgement is at-Tabari's. Al-Qurtubi and as-Sa'di also open with the envoy angels, while al-Baghawi and Ma'arif lead with the scribes.",
+            "bn": "তবে তাঁর পছন্দ অন্য মতগুলোকে বাতিল করে না। তিনি বলেন, আয়াতটি তাঁর মতো করে পড়লেও লেখক আর পাঠকের মত দুটির অর্থ এর ভেতরে থেকে যায়। কারণ ফেরেশতারাই কিতাবগুলো পাঠ করেন, আর তাঁরাই আল্লাহ ও তাঁর রাসূলদের মাঝে দূত হয়ে যাতায়াত করেন। ইবন কাসীর তাঁর কথা সংক্ষেপে আনেন: ইবন জারীর বলেছেন, সঠিক হলো সাফারা মানে ফেরেশতা। এ রায় তাবারীর নিজের। কুরতুবী ও সা'দীও শুরু করেন দূত-ফেরেশতা দিয়ে। আর বাগাভী ও মাআরিফ আগে আনেন লেখকের মত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Were the Companions Meant?",
+          "bn": "সাহাবিরাই কি উদ্দেশ্য?"
+        },
+        "p": [
+          {
+            "en": "One early reading goes in another direction. Wahb ibn Munabbih, as Ibn Kathir and al-Qurtubi both report, said that those meant by bi-aydi safaratin kiramin bararah are the Companions of the Prophet ﷺ. Neither commentary sets out his reasoning, and none is supplied here. It is reported as a single sentence, and it stands in their lists beside the scribes, the readers and the angels, as one of the views that were held about this word in the early generations.",
+            "bn": "প্রথম যুগের একটি মত একেবারে অন্য দিকে যায়। ইবন কাসীর ও কুরতুবী দুজনেই জানান, ওয়াহব ইবন মুনাব্বিহ বলেছেন: বিআইদী সাফারাতিন কিরামিন বারারাহ বলতে নবী ﷺ-এর সাহাবিদের বোঝানো হয়েছে। তাঁর যুক্তি কী ছিল, দুই তাফসীরের কোনোটিই তা বলে না, তাই এখানেও নিজের থেকে কিছু জোড়া হলো না। মতটি এসেছে একটিমাত্র বাক্যে। লেখক, পাঠক আর ফেরেশতার পাশে এটিও তাঁদের তালিকায় স্থান পেয়েছে, প্রথম যুগে এ শব্দ নিয়ে যেসব মত ছিল তার একটি হিসেবে।"
+          },
+          {
+            "en": "Al-Qurtubi follows it at once with a firm reply from Ibn al-'Arabi. The Companions of the Messenger of Allah ﷺ, Ibn al-'Arabi says, truly were safara, noble and dutiful; but they are not the ones meant by this verse, nor anywhere near those meant by it. It is, he says, a word reserved for the angels when it is used without qualification. No one else shares it with them, and no one else enters its scope alongside them.",
+            "bn": "কুরতুবী সঙ্গে সঙ্গেই ইবনুল আরাবীর দৃঢ় একটি জবাব আনেন। ইবনুল আরাবী বলেন, রাসূলুল্লাহ ﷺ-এর সাহাবিগণ সত্যিই সাফারা ছিলেন, সম্মানিত ও পুণ্যবান ছিলেন। কিন্তু এ আয়াতে তাঁদের বোঝানো হয়নি। যাঁদের বোঝানো হয়েছে, তাঁদের কাছাকাছিও তাঁরা নন। তাঁর মতে, শব্দটি কোনো শর্ত ছাড়া বলা হলে তা কেবল ফেরেশতাদের জন্য নির্দিষ্ট। এতে তাঁদের সঙ্গে আর কেউ শরিক নয়, আর কেউ এর আওতায় ঢোকে না।"
+          },
+          {
+            "en": "So the disagreement is real, and it is set down here as it stands: Wahb ibn Munabbih names the Companions, and Ibn al-'Arabi rejects that reading on the grounds of how the word is used. Ma'arif's possibility of human writers of revelation also reaches beyond the angels, though it does not name the Companions. This article does not decide between them. What both sides share is regard: neither treats the Companions as less than noble and dutiful, and even the rejection opens by affirming it.",
+            "bn": "মতভেদটা তাই সত্যিকারের, আর এখানে তা যেমন আছে তেমনই রাখা হলো। ওয়াহব ইবন মুনাব্বিহ সাহাবিদের নাম নেন। ইবনুল আরাবী শব্দটির ব্যবহারের ভিত্তিতে সে ব্যাখ্যা প্রত্যাখ্যান করেন। মাআরিফ যে মানুষ ওহি-লেখকদের সম্ভাবনার কথা বলে, সেটিও ফেরেশতাদের গণ্ডি ছাড়িয়ে যায়, যদিও তা সাহাবিদের নাম নেয় না। এ লেখা তাঁদের মধ্যে কোনো রায় দেয় না। দুই পক্ষের মধ্যে মিল আছে সম্মানে। কেউই সাহাবিদের সম্মানিত ও পুণ্যবান হওয়ার চেয়ে কম কিছু মনে করেন না। প্রত্যাখ্যানটিও শুরু হয় সে কথা মেনে নিয়েই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "In Company With the Safara",
+          "bn": "সাফারার সঙ্গী যে পাঠক"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries consulted gives an occasion of revelation for this verse, so none is given here. Al-Qurtubi does, however, bring a hadith that uses the verse's own phrase. He cites it from 'A'isha (RA) as a saying of the Prophet ﷺ, calls it agreed upon, and gives al-Bukhari's wording. It is not a report about this verse's meaning or about why it came down; it borrows the verse's words for a promise about those who recite the Qur'an.",
+            "bn": "এ আয়াত নাজিলের কোনো প্রেক্ষাপট দেখা তাফসীরগুলোর কোনোটিতে নেই, তাই এখানেও তা দেওয়া হলো না। তবে কুরতুবী একটি হাদীস আনেন, যাতে আয়াতের নিজের শব্দগুলোই ব্যবহৃত হয়েছে। তিনি এটি আয়িশা (রাঃ) থেকে নবী ﷺ-এর বাণী হিসেবে উদ্ধৃত করেন, একে মুত্তাফাকুন আলাইহি বলেন, আর শব্দগুলো দেন বুখারীর বর্ণনা থেকে। হাদীসটি এ আয়াতের অর্থ বা নাজিলের কারণ নিয়ে নয়। কুরআন পাঠকারীদের জন্য একটি সুসংবাদ দিতে এটি আয়াতের শব্দ ধার করে।"
+          },
+          {
+            "en": "Sahih al-Bukhari 4937 gives it thus: Narrated Aisha: The Prophet (ﷺ) said, \"Such a person as recites the Qur'an and masters it by heart, will be with the noble righteous scribes (in Heaven). And such a person exerts himself to learn the Qur'an by heart, and recites it with great difficulty, will have a double reward.\" The Arabic behind the noble righteous scribes is as-safarati l-kirami l-bararah, the very words of 80:15 and 80:16.",
+            "bn": "সহীহ বুখারী ৪৯৩৭-এ হাদীসটি এভাবে এসেছে: আয়িশা (রাঃ) থেকে বর্ণিত, নবী ﷺ বলেছেন, \"যে ব্যক্তি কুরআন পড়ে এবং তা তার মুখস্থ ও আয়ত্তে থাকে, সে সম্মানিত পুণ্যবান সাফারার সঙ্গে থাকবে। আর যে ব্যক্তি কুরআন পড়ে, বারবার তার কাছে ফিরে আসে, অথচ তা তার জন্য খুব কঠিন, তার জন্য রয়েছে দুটি পুরস্কার।\" (আমাদের অনুবাদ) সম্মানিত পুণ্যবান সাফারা কথাটির পেছনে আরবি শব্দগুলো হলো আসসাফারাতিল কিরামিল বারারাহ। হুবহু ৮০:১৫ ও ৮০:১৬ আয়াতের শব্দ।"
+          },
+          {
+            "en": "Muslim records it as well (Sahih Muslim 798), with a different opening: al-mahiru bil-Qur'an, the one skilled in the Qur'an. Only al-Bukhari's wording is quoted here, as al-Qurtubi chose it. One detail of Muslim's English version is still worth noting: there the same Arabic phrase is rendered as the noble, upright, recording angels, where al-Bukhari's English has scribes. The translators' two choices mirror the range of readings the verse itself received.",
+            "bn": "মুসলিমও হাদীসটি বর্ণনা করেছেন (সহীহ মুসলিম ৭৯৮), তবে ভিন্ন শুরু দিয়ে: আলমাহিরু বিলকুরআন, অর্থাৎ কুরআনে দক্ষ ব্যক্তি। কুরতুবী যেহেতু বুখারীর শব্দ বেছে নিয়েছেন, এখানে কেবল সেটিই উদ্ধৃত হলো। তবে মুসলিমের ইংরেজি অনুবাদের একটি দিক লক্ষ করার মতো। সেখানে একই আরবি শব্দগুচ্ছের অর্থ করা হয়েছে সম্মানিত, সৎ, আমল লেখক ফেরেশতা, যেখানে বুখারীর ইংরেজি অনুবাদে আছে লেখক। অনুবাদকদের এই দুই রকম বাছাইয়ে আয়াতটির ব্যাখ্যার বৈচিত্র্যই যেন ফুটে ওঠে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hands the Reminder Passes Through",
+          "bn": "যে হাত ঘুরে উপদেশ আসে"
+        },
+        "p": [
+          {
+            "en": "The surah opened with a frown and a turning away when a blind man came (80:1 to 80:2), and 80:11 called what it says a reminder. These verses then tell the reader where that reminder stands: in honoured sheets, raised and purified, in the hands of safara. However the word is read, each reading describes care. In the commentators' words, the envoys go between Allah and His messengers, the scribes write, and the readers read the books. None of the readings pictures a careless hand.",
+            "bn": "সূরাটি শুরু হয়েছিল ভ্রূকুঞ্চন আর মুখ ফিরিয়ে নেওয়া দিয়ে, যখন এক অন্ধ ব্যক্তি এসেছিলেন (৮০:১ ও ৮০:২)। এরপর ৮০:১১ আয়াত এ বাণীকে বলেছে উপদেশ। এই আয়াতগুলো পাঠককে জানায়, সে উপদেশের স্থান কোথায়: সম্মানিত সহীফায়, যা সমুন্নত ও পবিত্র, আর যা সাফারার হাতে। শব্দটি যেভাবেই পড়া হোক, প্রতিটি ব্যাখ্যায় যত্নের ছবি। মুফাসসিরদের ভাষায় দূতেরা আল্লাহ ও রাসূলদের মাঝে যাতায়াত করেন, লেখকেরা লেখেন, পাঠকেরা কিতাব পাঠ করেন। কোনো ব্যাখ্যাতেই অযত্নের হাত নেই।"
+          },
+          {
+            "en": "For a reader today the verse sets a standard rather than a rule. Most of the commentators place the Qur'an in angelic hands that the next verse calls noble and dutiful. The hadith al-Qurtubi brings under this verse then opens that company to the one who recites well, and gives a double reward to the one who struggles. That leaves a quiet question for each of us: when the pages reach my own hands, do I keep up the care with which they were carried?",
+            "bn": "আজকের পাঠকের জন্য আয়াতটি কোনো বিধান নয়, বরং একটি মানদণ্ড। বেশিরভাগ মুফাসসির কুরআনকে রাখেন ফেরেশতাদের হাতে, পরের আয়াত যাঁদের বলে সম্মানিত ও পুণ্যবান। কুরতুবী এ আয়াতের অধীনে যে হাদীস আনেন, তা সেই সঙ্গ খুলে দেয় ভালোভাবে পাঠকারীর জন্য, আর যে কষ্ট করে পড়ে, তাকে দেয় দুটি পুরস্কার। তাই আমাদের প্রত্যেকের সামনে একটি নীরব প্রশ্ন থাকে। সহীফাগুলো যখন আমার হাতে পৌঁছায়, যে যত্নে তা বয়ে আনা হয়েছে, আমি কি সে যত্ন ধরে রাখি?"
+          }
+        ]
+      }
+    ]
+  },
   "80:17": {
     "sections": [
       {

@@ -57561,6 +57561,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Even the mountains did not set themselves; Allah fixed them so the earth holds steady under you. Notice the steadiness you live on, and thank the One who gives it.",
     "lessonBn": "পাহাড়ও নিজে নিজে বসে যায়নি। আল্লাহ সেগুলো গেড়ে দিয়েছেন, যাতে আপনার পায়ের নিচের জমিন স্থির থাকে। যে স্থিরতার ওপর বেঁচে আছেন, তা খেয়াল করুন আর যিনি দিয়েছেন তাঁর শুকরিয়া আদায় করুন।"
+  },
+  "80:15": {
+    "reflectionEn": "Two Arabic words: by the hands of safara. The honoured, raised and purified sheets of the verses before are not left lying unattended. They are held. Whose hands they are is read in more than one way: angels who carry revelation between Allah and His messengers, angels who write, or those who read it aloud. The word itself gathers writing, making a thing clear, and the envoy who goes between people to set matters right. Before the Qur'an ever reached my hands, it passed through hands described as noble and dutiful. That should change how I hold it. Do I let it sit closed on a shelf, or do I read it, make it plain, and carry it on with the same care?",
+    "reflectionBn": "আরবিতে মাত্র দুটি শব্দ: সাফারার হাতে। আগের আয়াতগুলোতে যে সম্মানিত, সমুন্নত ও পবিত্র সহীফার কথা এসেছে, সেগুলো অযত্নে পড়ে নেই। কারও হাতে সেগুলো ধরা আছে। সে হাত কাদের, তা নিয়ে একাধিক ব্যাখ্যা আছে। কেউ বলেন, তাঁরা ফেরেশতা, যাঁরা আল্লাহ ও তাঁর রাসূলদের মাঝে ওহি বয়ে আনেন। কেউ বলেন, লেখক ফেরেশতা। কেউ বলেন, যাঁরা তা পাঠ করেন। শব্দটির ভেতরেই আছে লেখা, কোনো কিছু স্পষ্ট করে তোলা, আর মানুষের মাঝে মীমাংসা করে দেওয়া দূতের ছবি। আমার হাতে পৌঁছানোর আগে কুরআন এমন হাত ঘুরে এসেছে, যাদের বলা হয়েছে সম্মানিত ও পুণ্যবান। তাহলে আমি তা কীভাবে ধরব? তাকের উপর বন্ধ করে রেখে দেব, নাকি পড়ব, অন্যের কাছে স্পষ্ট করব, আর সেই একই যত্নে সামনে বয়ে নিয়ে যাব?",
+    "pointsEn": [
+      "The Qur'an came to me through hands called noble and dutiful; what kind of hands am I offering it now?",
+      "When did I last open the mushaf only to read it, not to look something up or to finish a duty?",
+      "An envoy goes between people to set things right: when I quote the Qur'an to others, does it bring hearts together or only win an argument?",
+      "If reading it is hard for me, do I let the difficulty keep me away, or keep coming back and trying?",
+      "What one thing I have understood from the Qur'an could I make plain to someone else this week?"
+    ],
+    "pointsBn": [
+      "কুরআন আমার কাছে এসেছে সম্মানিত ও পুণ্যবান হাত ঘুরে। এখন আমি কেমন হাতে তাকে ধরে আছি?",
+      "শেষ কবে আমি মুসহাফ খুলেছি শুধু পড়ার জন্য, কিছু খুঁজে দেখা বা কোনো দায় সারার জন্য নয়?",
+      "দূত মানুষের মাঝে গিয়ে বিবাদ মিটিয়ে দেয়। আমি যখন অন্যকে কুরআনের কথা শোনাই, তাতে কি মন কাছে আসে, নাকি শুধু তর্কে জেতা হয়?",
+      "পড়তে কষ্ট হলে আমি কি সেই কষ্টের কারণে দূরে সরে থাকি, নাকি বারবার ফিরে এসে চেষ্টা চালিয়ে যাই?",
+      "কুরআন থেকে যা বুঝেছি, তার কোন একটা কথা এ সপ্তাহে আরেকজনের কাছে সহজ করে বুঝিয়ে দিতে পারি?"
+    ],
+    "lessonEn": "The Qur'an reached you through noble, trusted hands; receive it with honour, read it with care, and pass it on as faithfully as it was carried to you.",
+    "lessonBn": "কুরআন আপনার কাছে এসেছে সম্মানিত ও বিশ্বস্ত হাত ঘুরে। সম্মানের সঙ্গে তা গ্রহণ করুন, যত্ন নিয়ে পড়ুন, আর যেভাবে বিশ্বস্ততার সঙ্গে তা বয়ে আনা হয়েছে, সেভাবেই অন্যের কাছে পৌঁছে দিন।"
   }
 };
 
