@@ -54907,6 +54907,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Speak of Allah only with what befits Him, and never assign to Him, or to anyone, a share you would refuse for yourself.",
     "lessonBn": "আল্লাহর কথা বলুন কেবল তাঁর শান অনুযায়ী, আর নিজের বেলায় যে ভাগ প্রত্যাখ্যান করতেন, তা কখনো তাঁর নামে বা অন্য কারও ভাগে বসাবেন না।"
+  },
+  "53:29": {
+    "reflectionEn": "Eleven Arabic words, and the first is a command to the Prophet ﷺ: turn away. Not from a tribe or a nation, but from a description. The one described has turned his back on Allah's reminder and wants nothing except the life of this world. The verse before has just said that a guess is no substitute for the truth; this one names the person for whom the guess is enough. The fault is not owning a house or earning a wage. It sits in the words nothing but: a wanting that stops at the edge of this world. So before I look for that person anywhere else, I look at my own day. What did I want from it, and where did my wanting stop?",
+    "reflectionBn": "আরবিতে এগারোটি শব্দ, আর প্রথমটিই নবী ﷺ-এর প্রতি এক নির্দেশ: মুখ ফিরিয়ে নাও। কোনো গোত্র বা জাতি থেকে নয়, একটি স্বভাব থেকে। যার কথা বলা হচ্ছে, সে আল্লাহর যিকর থেকে পিঠ ফিরিয়ে নিয়েছে, আর দুনিয়ার জীবন ছাড়া কিছুই চায় না। ঠিক আগের আয়াত বলে দিয়েছে, অনুমান সত্যের জায়গা নিতে পারে না। এ আয়াত চিনিয়ে দেয় সেই মানুষকে, যার কাছে অনুমানটুকুই যথেষ্ট। দোষটা বাড়ি থাকা বা রোজগার করায় নয়। দোষ লুকিয়ে আছে 'ছাড়া কিছুই না' কথাটায়, এমন চাওয়ায় যা দুনিয়ার কিনারায় এসে থেমে যায়। তাই সেই মানুষকে অন্য কোথাও খোঁজার আগে আমি নিজের দিনটার দিকে তাকাই। আজ আমি কী চেয়েছি? আর আমার চাওয়া থেমেছে কোথায়?",
+    "pointsEn": [
+      "When the Qur'an is recited near me, do I turn toward it, or does it pass over me like background noise?",
+      "If I listed everything I wanted today, would anything on the list reach beyond this world?",
+      "Do my plans leave any room for what is with Allah, or do they end where my salary, my home and my name end?",
+      "When I am tempted to fit this description onto someone else, have I first asked it of myself?",
+      "What is one hour this week I could give to something whose return comes only in the Hereafter?"
+    ],
+    "pointsBn": [
+      "আমার কাছে কুরআন তিলাওয়াত হলে আমি কি সেদিকে মন ফেরাই, নাকি তা পেছনের কোনো শব্দের মতো পাশ কাটিয়ে চলে যায়?",
+      "আজ যা যা চেয়েছি তার একটা তালিকা করলে, তার কোনোটা কি দুনিয়া পেরিয়ে যায়?",
+      "আমার পরিকল্পনায় আল্লাহর কাছে যা আছে তার জন্য কি কোনো জায়গা থাকে, নাকি বেতন, বাড়ি আর নামডাক যেখানে শেষ, পরিকল্পনাও সেখানেই শেষ?",
+      "এ বর্ণনা অন্য কারও গায়ে লাগিয়ে দিতে ইচ্ছে হলে, আগে কি প্রশ্নটা নিজেকে করেছি?",
+      "এ সপ্তাহে এমন কোন এক ঘণ্টা আমি দিতে পারি, যার প্রতিদান শুধু আখিরাতেই মিলবে?"
+    ],
+    "lessonEn": "Do not let this world be the whole of what you want: keep turning toward Allah's reminder, and examine your own heart before fitting this verse onto anyone else.",
+    "lessonBn": "দুনিয়াকে আপনার সমস্ত চাওয়া বানিয়ে ফেলবেন না। আল্লাহর যিকরের দিকে বারবার ফিরে আসুন, আর এ আয়াত অন্য কারও গায়ে লাগানোর আগে নিজের মনটা যাচাই করুন।"
   }
 };
 

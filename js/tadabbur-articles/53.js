@@ -1643,6 +1643,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "53:29": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Command After the Guesswork",
+          "bn": "অনুমানের পরে এক নির্দেশ"
+        },
+        "p": [
+          {
+            "en": "Fa-a'rid 'an man tawalla 'an dhikrina wa lam yurid illa l-hayata d-dunya: so turn away from whoever turns his back on Our reminder and wants nothing but the life of this world. In Arabic it is eleven words. It follows 53:28, which closed on the line that guesswork avails nothing against the truth. The passage has been describing people who named idols and called the angels female; now it stops describing them and gives an instruction about how they are to be met.",
+            "bn": "ফা-আ'রিদ আন মান তাওয়াল্লা আন যিকরিনা ওয়া লাম ইউরিদ ইল্লাল হায়াতাদ দুনইয়া: কাজেই যে আমার যিকর থেকে পিঠ ফিরিয়ে নেয় আর দুনিয়ার জীবন ছাড়া কিছুই চায় না, তার দিক থেকে মুখ ফিরিয়ে নাও। আরবিতে ১১টি শব্দ। এর আগে ৫৩:২৮ আয়াত শেষ হয়েছে এই কথায় যে, সত্যের মোকাবিলায় অনুমান কোনো কাজে আসে না। এতক্ষণ যাদের কথা চলছিল, তারা মূর্তির নাম রেখেছিল আর ফেরেশতাদের নারী বলে ডেকেছিল। এবার বর্ণনা থামে। আসে এক নির্দেশ: এদের সঙ্গে কেমন আচরণ হবে।"
+          },
+          {
+            "en": "At-Tabari reads the command as Allah, exalted be His praise, speaking to His Prophet Muhammad ﷺ: leave, O Muhammad, whoever has turned his back on the remembrance of Allah and has not believed in Him so as to affirm His oneness. On his reading the verse is addressed to one person, the Messenger, and concerns how he is to spend his effort on those who have already walked away from the message he brought.",
+            "bn": "তাবারীর পাঠে নির্দেশটি আসছে আল্লাহর পক্ষ থেকে, তাঁর নবী মুহাম্মাদ ﷺ-এর প্রতি: হে মুহাম্মাদ, যে আল্লাহর যিকর থেকে পিঠ ফিরিয়ে চলে গেছে, তাঁর উপর ঈমান আনেনি, তাঁর একত্ব মেনে নেয়নি, তাকে ছেড়ে দাও। তাঁর ব্যাখ্যায় আয়াতের সম্বোধন একজনের দিকে, তিনি রাসূল ﷺ। কথাটা হলো, যে বার্তা তিনি নিয়ে এসেছেন, তা থেকে যারা আগেই সরে গেছে, তাদের পেছনে তিনি নিজের শ্রম কীভাবে খরচ করবেন।"
+          },
+          {
+            "en": "As-Sa'di makes the link with what came before explicit. Since it was the settled habit of the people just described, he writes, that they had no aim in following the truth, their aim and purpose being only what their souls desired, Allah ordered His Messenger to turn away from whoever turned from His reminder. The phrase about the soul's desire looks back to 53:23, which already has its own entry; here it serves only to show why the command arrives at this point.",
+            "bn": "আগের আয়াতগুলোর সঙ্গে যোগসূত্রটা সা'দী খুলে বলেন। তিনি লেখেন, এখানে যাদের কথা বলা হয়েছে, তাদের পুরোনো অভ্যাস ছিল এই: সত্য মানার কোনো উদ্দেশ্য তাদের ছিল না। তাদের লক্ষ্য আর চাওয়া ছিল শুধু মন যা চায় তা-ই। তাই আল্লাহ তাঁর রাসূলকে আদেশ দিলেন, যে তাঁর যিকর থেকে মুখ ফিরিয়েছে, তার দিক থেকে মুখ ফিরিয়ে নিতে। মনের চাওয়ার কথাটা ৫৩:২৩ আয়াতের দিকে ইঙ্গিত করে, যার আলোচনা আলাদাভাবে আছে। এখানে তা শুধু দেখায়, নির্দেশটি ঠিক এ জায়গায় কেন এল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Leave Him, or Shun Him",
+          "bn": "ছেড়ে দেওয়া, নাকি বর্জন করা"
+        },
+        "p": [
+          {
+            "en": "The verse names two acts of turning with two different verbs. The Prophet ﷺ is told a'rid, turn away; the man described is he who tawalla, who turned his back. At-Tabari glosses the man's act with adbara, he went off with his back turned, and the command with da', leave him. On his wording the instruction is to let such a man go: to stop pressing the message on someone who has already turned and walked away from it.",
+            "bn": "আয়াতে মুখ ফেরানোর কথা দুবার এসেছে, দুটি আলাদা ক্রিয়ায়। নবী ﷺ-কে বলা হচ্ছে আ'রিদ, মুখ ফিরিয়ে নাও। আর যার কথা বলা হচ্ছে, সে তাওয়াল্লা, পিঠ ফিরিয়ে নিয়েছে। তাবারী লোকটির কাজকে বোঝান আদবারা দিয়ে, অর্থাৎ পেছন ফিরে চলে গেছে। আর নির্দেশটিকে বোঝান দা' দিয়ে, অর্থাৎ তাকে ছেড়ে দাও। তাঁর ভাষায় নির্দেশটা হলো এমন লোককে যেতে দেওয়া। যে আগেই পেছন ফিরে চলে গেছে, তার উপর বার্তাটা আর চাপাচাপি না করা।"
+          },
+          {
+            "en": "Ibn Kathir's Arabic says more. Turn away, he writes, from the one who turned away from the truth, wa-hjurhu: and shun him. The English abridgement of his work gives it as 'stay away from those who turn away from the Truth and shun them.' So one commentator has 'leave him' and the other 'turn from him and shun him'. Both are set down here as each wrote it, and this entry does not choose between them.",
+            "bn": "ইবন কাসীরের আরবি ভাষ্য আরেকটু এগিয়ে যায়। তিনি লেখেন, যে সত্য থেকে মুখ ফিরিয়েছে, তার দিক থেকে মুখ ফিরিয়ে নাও, ওয়াহজুরহু: আর তাকে বর্জন করো। তাঁর তাফসীরের ইংরেজি সংক্ষেপে কথাটা এসেছে এভাবে: যারা সত্য থেকে মুখ ফেরায়, তাদের থেকে দূরে থাকো আর তাদের বর্জন করো। তাহলে একজনের কথা 'তাকে ছেড়ে দাও', অন্যজনের কথা 'তার দিক থেকে মুখ ফেরাও, তাকে বর্জন করো'। দুটোই এখানে রাখা হলো যেভাবে তাঁরা লিখেছেন। কোনটা ঠিক, এ আলোচনা তা বেছে নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Dhikrina Read Five Ways",
+          "bn": "যিকরিনার পাঁচ রকম পাঠ"
+        },
+        "p": [
+          {
+            "en": "Dhikrina, 'Our reminder', is not glossed the same way by every commentator fetched for this verse. Al-Muyassar says plainly that it is the Qur'an. Al-Baghawi says the same first, then adds, with 'it was said', that it means faith. Al-Qurtubi joins the two: the Qur'an and faith. As-Sa'di gathers several names for the one thing: the wise reminder, the mighty Qur'an, the noble tidings.",
+            "bn": "যিকরিনা, 'আমার যিকর', এ শব্দের ব্যাখ্যা এ আয়াতের জন্য সংগৃহীত সব তাফসীরে এক নয়। মুয়াসসার সোজাসুজি বলে, এ হলো কুরআন। বাগাভীও প্রথমে তা-ই বলেন। তারপর 'বলা হয়েছে' কথাটি জুড়ে এনে যোগ করেন, এর অর্থ ঈমান। কুরতুবী দুটি একসঙ্গে ধরেন: কুরআন ও ঈমান। সা'দী একই জিনিসের কয়েকটি নাম পাশাপাশি রাখেন: প্রজ্ঞাময় যিকর, মহান কুরআন, সম্মানিত সংবাদ।"
+          },
+          {
+            "en": "At-Tabari reads it differently. For him the man turned from the remembrance of Allah, and the sign of it is that he did not believe in Him and so affirm His oneness. Ibn Kathir's Arabic uses a wider word still: the man turned away from al-haqq, the truth. So the reminder is the revealed Book for some, faith for another, the remembrance of Allah with belief in His oneness for at-Tabari, and the truth itself for Ibn Kathir.",
+            "bn": "তাবারী পড়েন অন্যভাবে। তাঁর মতে লোকটি মুখ ফিরিয়েছে আল্লাহর যিকর থেকে। তার প্রমাণ, সে আল্লাহর উপর ঈমান আনেনি, তাঁর একত্ব মেনে নেয়নি। ইবন কাসীরের আরবিতে শব্দটা আরও বড়: লোকটি মুখ ফিরিয়েছে আল-হাক্ক থেকে, অর্থাৎ সত্য থেকে। তাহলে কারও কাছে যিকর মানে অবতীর্ণ কিতাব, একজনের কাছে ঈমান। তাবারীর কাছে তা আল্লাহর যিকর আর তাঁর একত্বে বিশ্বাস। ইবন কাসীরের কাছে খোদ সত্য।"
+          },
+          {
+            "en": "These readings are kept side by side here, not ranked. They lie close to one another, yet they are not the same claim, and each commentator chose his own word. As-Sa'di adds a consequence worth holding on to: by turning from that reminder, the man turned away from al-'ulum an-nafi'a, the knowledge that benefits. The phrase prepares for the next verse, which speaks of how far their knowledge reaches.",
+            "bn": "এ ব্যাখ্যাগুলো এখানে পাশাপাশি রাখা হলো, কোনোটাকে ওপরে-নিচে সাজানো হয়নি। একটা আরেকটার কাছাকাছি, তবু হুবহু এক দাবি নয়। প্রত্যেক মুফাসসির নিজের শব্দ বেছে নিয়েছেন। সা'দী এর সঙ্গে একটি ফল জুড়ে দেন, যা মনে রাখার মতো: ওই যিকর থেকে মুখ ফিরিয়ে লোকটি আসলে উপকারী জ্ঞান থেকে মুখ ফিরিয়েছে। কথাটা পরের আয়াতের জন্য জমি তৈরি করে, যেখানে আলোচনা তাদের জ্ঞানের দৌড় নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Al-Qurtubi on Abrogation",
+          "bn": "মানসূখ নিয়ে কুরতুবীর কথা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi alone, among the commentaries fetched for this verse, adds a word on its standing: wa hadha mansukhun bi-ayat as-sayf, this is abrogated by the verse of the sword. That is his view, recorded here as his. At-Tabari, Ibn Kathir, as-Sa'di, al-Baghawi and al-Muyassar, in the passages fetched on this verse, say nothing about abrogation either way. This entry takes no side on the question and does not try to settle it.",
+            "bn": "এ আয়াতের জন্য সংগৃহীত তাফসীরগুলোর মধ্যে শুধু কুরতুবী এর বিধানগত অবস্থান নিয়ে একটি কথা যোগ করেন: ওয়া হাযা মানসূখুন বি-আয়াতিস সাইফ, এটি তরবারির আয়াত দ্বারা মানসূখ। এটা তাঁর মত, আর এখানে তাঁর মত হিসেবেই রাখা হলো। তাবারী, ইবন কাসীর, সা'দী, বাগাভী ও মুয়াসসার এ আয়াতের যে অংশ সংগ্রহ করা হয়েছে, সেখানে মানসূখ হওয়া বা না হওয়া নিয়ে কিছুই বলেন না। এ প্রশ্নে এ আলোচনা কোনো পক্ষ নেয় না, মীমাংসারও চেষ্টা করে না।"
+          },
+          {
+            "en": "Al-Qurtubi also names an occasion. On wa lam yurid illa l-hayata d-dunya he writes that it was revealed about an-Nadr, and adds, with 'it was said', that it was about al-Walid. He gives no chain for either report, and no other commentary fetched for this verse names anyone. So the two names are recorded here as al-Qurtubi's mention and nothing more, and the meaning of the verse is not built on either of them.",
+            "bn": "কুরতুবী একটি শানে নুযূলেরও উল্লেখ করেন। ওয়া লাম ইউরিদ ইল্লাল হায়াতাদ দুনইয়া প্রসঙ্গে তিনি লেখেন, এটি নাযিল হয়েছে নাদরের ব্যাপারে। তারপর 'বলা হয়েছে' কথাটি জুড়ে যোগ করেন: ওয়ালিদের ব্যাপারে। দুটি বর্ণনার কোনোটির সনদ তিনি দেননি। এ আয়াতের জন্য সংগৃহীত অন্য কোনো তাফসীরে কারও নাম আসেনি। তাই নাম দুটি এখানে থাকল শুধু কুরতুবীর উল্লেখ হিসেবে। আয়াতের অর্থ এর কোনোটির উপর দাঁড় করানো হয়নি।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes a condition: turning from Allah's reminder and wanting nothing but this world. As the commentators explain it, the turning away it commands is an instruction to the Prophet ﷺ about people who had turned from his message. It names no living people. It gives no licence to anyone today to boycott, shun or write off a neighbour, a relative or a community by pinning this description on them.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি একটি অবস্থার বর্ণনা দেয়: আল্লাহর যিকর থেকে মুখ ফেরানো আর দুনিয়া ছাড়া কিছু না চাওয়া। তাফসীরকারদের ব্যাখ্যায়, এখানে মুখ ফিরিয়ে নেওয়ার যে আদেশ, তা নবী ﷺ-এর প্রতি এক নির্দেশ, সেই লোকদের ব্যাপারে যারা তাঁর বার্তা থেকে সরে গিয়েছিল। আজকের কোনো জীবিত মানুষের নাম এতে নেই। এ বর্ণনা কারও গায়ে সেঁটে দিয়ে প্রতিবেশী, আত্মীয় বা কোনো সম্প্রদায়কে বয়কট করা, বর্জন করা বা বাতিলের খাতায় ফেলার কোনো অনুমতি এ আয়াত আজ কাউকে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing Wanted Past This Life",
+          "bn": "এ জীবনের ওপারে কোনো চাওয়া নেই"
+        },
+        "p": [
+          {
+            "en": "Wa lam yurid illa l-hayata d-dunya: and he wanted nothing but the life of this world. The clause is a denial followed by an exception, so its weight falls on the restriction. At-Tabari explains it as a contrast: he did not seek what is with Allah in the Home of the Hereafter, but sought the adornment of the life of this world and wanted to remain in it. On his reading the fault is a wanting that has shut the Hereafter out.",
+            "bn": "ওয়া লাম ইউরিদ ইল্লাল হায়াতাদ দুনইয়া: আর সে দুনিয়ার জীবন ছাড়া কিছুই চায়নি। বাক্যটা আগে না বলে, তারপর ব্যতিক্রম আনে। তাই জোর পড়ে সীমা টানার উপর। তাবারী এটাকে বোঝান এক তুলনা দিয়ে: আখিরাতের ঘরে আল্লাহর কাছে যা আছে, সে তা চায়নি। চেয়েছে দুনিয়ার জীবনের সাজসজ্জা, আর চেয়েছে সেখানেই থেকে যেতে। তাঁর পাঠে দোষটা এমন এক চাওয়ায়, যা আখিরাতকে বাইরে রেখে দরজা বন্ধ করে দিয়েছে।"
+          },
+          {
+            "en": "As-Sa'di turns the clause into a principle about action. This, he says, is the furthest reach of the man's will, and it is well known that a servant acts only for the thing he wants. What a person wants decides what he does. On that principle, a man whose wanting stops at this world will spend his effort there too, and the shape of his days will show his will long before his words admit it.",
+            "bn": "সা'দী বাক্যটাকে আমলের এক মূলনীতিতে রূপ দেন। তিনি বলেন, এ-ই লোকটির ইচ্ছার শেষ সীমা। আর এটা জানা কথা যে, বান্দা কেবল সেই জিনিসের জন্যই কাজ করে, যা সে চায়। মানুষ যা চায়, তা-ই ঠিক করে দেয় সে কী করবে। এ নীতি ধরে এগোলে, যার চাওয়া দুনিয়াতে এসে থেমে যায়, তার শ্রমও সেখানেই খরচ হবে। মুখে স্বীকার করার অনেক আগেই তার দিনগুলোর ধরন বলে দেবে সে আসলে কী চায়।"
+          },
+          {
+            "en": "Ibn Kathir's Arabic gives the clause two parts: rather, the most of his concern and the reach of his knowledge is this world, fa-dhaka huwa ghayatu ma la khayra fih, and that is the utmost of what has no good in it. The English abridgement renders it 'whose aim and knowledge are concentrated on this life; this is the goal of those who have no goodness in them.' For Ibn Kathir, concern and knowledge have both stopped at the same border.",
+            "bn": "ইবন কাসীরের আরবিতে বাক্যটার দুটি দিক: বরং তার চিন্তার সবচেয়ে বড় অংশ আর তার জ্ঞানের দৌড়, দুটোই দুনিয়া। ফা-যাকা হুয়া গায়াতু মা লা খাইরা ফীহ: আর এটাই সেই জিনিসের শেষ সীমা, যাতে কোনো কল্যাণ নেই। ইংরেজি সংক্ষেপে কথাটা এসেছে এভাবে: যাদের লক্ষ্য আর জ্ঞান এ জীবনেই কেন্দ্রীভূত, এটাই তাদের লক্ষ্য যাদের মধ্যে কোনো কল্যাণ নেই। ইবন কাসীরের কাছে চিন্তা আর জ্ঞান, দুটোই একই সীমানায় এসে থেমে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Their Knowing Ends",
+          "bn": "যেখানে তাদের জানা শেষ"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir's word mablagh, reach or extent, is the word of the very next verse, 53:30: dhalika mablaghuhum min al-'ilm, that is the extent of their knowledge. Al-Muyassar, treating the two verses together, says that what they are on is the end-point of their knowledge and their goal. The English abridgement of Ibn Kathir explains 53:30 as saying that seeking this life and striving hard in its affairs is the best knowledge they have acquired.",
+            "bn": "ইবন কাসীর যে শব্দটি ব্যবহার করেছেন, মাবলাগ, অর্থাৎ দৌড় বা সীমা, সেটা ঠিক পরের আয়াত ৫৩:৩০-এর শব্দ: যালিকা মাবলাগুহুম মিনাল ইলম, এ-ই তাদের জ্ঞানের দৌড়। মুয়াসসার দুটি আয়াত একসঙ্গে ব্যাখ্যা করে বলে, তারা যে অবস্থায় আছে, সেটাই তাদের জ্ঞানের শেষ সীমা আর তাদের লক্ষ্য। ইবন কাসীরের ইংরেজি সংক্ষেপ ৫৩:৩০-এর ব্যাখ্যায় বলে, এ জীবনের পেছনে ছোটা আর এর কাজকর্মে প্রাণপণ খাটা, এটুকুই তাদের অর্জিত সেরা জ্ঞান।"
+          },
+          {
+            "en": "That verse has its own place, and this entry only points to it. What matters here is that the commentators read 53:29 as leading straight into 53:30: a wanting limited to this world brings a knowing limited to this world. As-Sa'di's phrase from earlier fits the same line. The man who turned from the reminder turned from the knowledge that benefits, and what he kept is the knowledge that serves the life he wanted.",
+            "bn": "ওই আয়াতের আলোচনা আলাদা। এখানে শুধু তার দিকে ইঙ্গিত করা হলো। এখানে যা দরকারি তা হলো, তাফসীরকারেরা ৫৩:২৯-কে পড়েন সরাসরি ৫৩:৩০-এর দিকে এগিয়ে যাওয়া এক কথা হিসেবে। চাওয়া যদি দুনিয়াতে আটকে থাকে, জানাও দুনিয়াতেই আটকে যায়। সা'দীর আগের কথাটাও একই সুরে মেলে। যে যিকর থেকে মুখ ফিরিয়েছে, সে উপকারী জ্ঞান থেকেই মুখ ফিরিয়েছে। তার হাতে রয়ে গেছে শুধু সেই জ্ঞান, যা তার চাওয়া জীবনের কাজে লাগে।"
+          },
+          {
+            "en": "Ibn Kathir's English abridgement adds a 'reported supplication' on this theme without naming a collection. At-Tirmidhi records a supplication on this theme from Ibn 'Umar (3502) and grades it hasan gharib. Under the rule this series follows for reports a collector grades gharib, it is mentioned here and not quoted, and nothing is built on it. No commentary fetched for this verse attaches to it a hadith graded sound, and this entry adds none.",
+            "bn": "ইবন কাসীরের ইংরেজি সংক্ষেপ এ বিষয়ে একটি 'বর্ণিত দোয়া' যোগ করে, তবে কোন সংকলনের, তা বলে না। তিরমিযী ইবন উমর (রাঃ) থেকে এ বিষয়ের একটি দোয়া বর্ণনা করেছেন (৩৫০২), আর নিজেই সেটাকে হাসান গারীব বলেছেন। সংকলক যে বর্ণনাকে গারীব বলেন, সে ব্যাপারে এ ধারাবাহিকের নিয়ম মেনে এটার শুধু উল্লেখ থাকল। উদ্ধৃতি দেওয়া হলো না, এর উপর কিছু দাঁড় করানোও হলো না। এ আয়াতের জন্য সংগৃহীত কোনো তাফসীর এর সঙ্গে সহীহ মানের কোনো হাদীস যুক্ত করেনি। এ আলোচনাও কোনো হাদীস যোগ করছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Mirror Before a Label",
+          "bn": "তকমা লাগানোর আগে আয়না"
+        },
+        "p": [
+          {
+            "en": "Al-Muyassar draws a wider lesson from the two verses together. In this, it says, is a severe warning to the disobedient who turn away from acting on the Book of Allah and the Sunnah of His Messenger ﷺ, preferring the desire of the self and the shares of this world to the Hereafter. That is al-Muyassar's application, and it is worth noticing where it points: at people who know the Book and leave acting on it.",
+            "bn": "মুয়াসসার দুটি আয়াত থেকে একসঙ্গে আরও বড় এক শিক্ষা টানে। সে বলে, এতে কঠোর সতর্কবার্তা আছে সেই নাফরমানদের জন্য, যারা আল্লাহর কিতাব আর তাঁর রাসূল ﷺ-এর সুন্নাহর উপর আমল থেকে মুখ ফিরিয়ে নেয়, আর আখিরাতের চেয়ে মনের খেয়াল আর দুনিয়ার ভাগকে বেশি গুরুত্ব দেয়। এ প্রয়োগ মুয়াসসারের নিজের। খেয়াল করার মতো বিষয়, এর আঙুল কোন দিকে: সেই লোকদের দিকে, যারা কিতাব জানে, তবু তার উপর আমল ছেড়ে দেয়।"
+          },
+          {
+            "en": "Read that way, the verse is a mirror before it is a description of others. The honest question is not who out there fits these words, but how much of my own week has turned its back on the reminder, and how much of my wanting stops at this world. A person can pray and recite and still let salary, comfort and standing set the shape of his days. The verse asks me to notice where my own wanting stops.",
+            "bn": "এভাবে পড়লে আয়াতটা অন্যদের বর্ণনা হওয়ার আগে নিজের জন্য এক আয়না। সৎ প্রশ্নটা এই নয় যে বাইরে কে এ কথার সঙ্গে মেলে। প্রশ্নটা হলো, আমার নিজের সপ্তাহের কতখানি যিকর থেকে পিঠ ফিরিয়ে আছে, আর আমার চাওয়ার কতখানি দুনিয়াতে এসে থেমে যায়। মানুষ নামাজ পড়ে, তিলাওয়াত করে, তবু তার দিনের ছক বেঁধে দেয় বেতন, আরাম আর মর্যাদা। আয়াতটা আমাকে বলে, খেয়াল করো, তোমার চাওয়া কোথায় গিয়ে থামে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Strays Is His to Know",
+          "bn": "কে পথহারা, তিনিই জানেন"
+        },
+        "p": [
+          {
+            "en": "A little further on, 53:33 opens with the same verb: have you seen the one who tawalla, who turned away? The surah comes back to the figure, and that verse will have its own entry. Between them, 53:30 says that your Lord knows best who strays from His way and who is guided. Whatever the reader draws from this verse, the final verdict on any person stays there, with Allah, and not with the reader.",
+            "bn": "আরেকটু সামনে ৫৩:৩৩ শুরু হয় একই ক্রিয়া দিয়ে: তুমি কি তাকে দেখেছ, যে তাওয়াল্লা, মুখ ফিরিয়ে নিয়েছে? সূরা আবার সেই চরিত্রের কাছে ফিরে আসে, আর ওই আয়াতের আলোচনা আলাদাভাবে আসবে। মাঝখানে ৫৩:৩০ বলে, তোমার রব ভালো জানেন কে তাঁর পথ থেকে বিচ্যুত হয়েছে আর কে হিদায়াত পেয়েছে। এ আয়াত থেকে পাঠক যা-ই নিক, কোনো মানুষের ব্যাপারে চূড়ান্ত রায় থাকে সেখানেই, আল্লাহর কাছে। পাঠকের হাতে নয়।"
+          },
+          {
+            "en": "What is left for the reader is the practice the verse points to. Turn toward the reminder when it is recited, rather than letting it pass as background. Keep a share of each day for what is with Allah in the Hereafter, the very thing at-Tabari says this man did not seek. And let the world be a place of work and provision, without letting it become the whole of what you want.",
+            "bn": "পাঠকের জন্য থাকে সেই অভ্যাস, যার দিকে আয়াতটা ইশারা করে। কুরআন তিলাওয়াত হলে সেদিকে মন ফেরান, পেছনের কোনো আওয়াজের মতো পাশ কাটিয়ে যেতে দেবেন না। প্রতিদিনের একটা ভাগ রাখুন আখিরাতে আল্লাহর কাছে যা আছে তার জন্য। তাবারীর কথায়, ঠিক এই জিনিসটাই ওই লোকটি চায়নি। আর দুনিয়াকে কাজ আর রিজিকের জায়গা হিসেবে নিন, কিন্তু সেটাকে আপনার সমস্ত চাওয়া হয়ে উঠতে দেবেন না।"
+          }
+        ]
+      }
+    ]
+  },
   "53:31": {
     "sections": [
       {
