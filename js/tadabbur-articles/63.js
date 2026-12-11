@@ -443,6 +443,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "63:5": {
+    "sections": [
+      {
+        "h": {
+          "en": "Come, and Be Prayed For",
+          "bn": "এসো, তোমাদের জন্য চাওয়া হবে"
+        },
+        "p": [
+          {
+            "en": "Wa idha qila lahum ta'alaw yastaghfir lakum rasulu Allah: and when it is said to them, come, the Messenger of Allah will ask forgiveness for you. The surah has spent four verses on the hypocrites: their testimony, their oaths, their sealed hearts, their impressive bodies that start at every shout. Now it records a single scene, a door opened to them and their answer to it. The verse runs to 14 words in Arabic, and they fall into three movements: an invitation, a turning of heads, and a look at what lay beneath the turning.",
+            "bn": "ওয়া ইযা কীলা লাহুম তাআলাও ইয়াসতাগফির লাকুম রাসূলুল্লাহ: আর যখন তাদের বলা হয়, এসো, আল্লাহর রসূল তোমাদের জন্য ক্ষমা চাইবেন। মুনাফিকদের নিয়ে সূরা এর আগে চারটি আয়াত খরচ করেছে। তাদের সাক্ষ্য, তাদের কসম, তাদের মোহর-আঁটা অন্তর, আর তাদের সেই চোখ-জুড়ানো দেহ, যা প্রতিটি চিৎকারে চমকে ওঠে। এবার সূরা একটিমাত্র দৃশ্য তুলে ধরে: তাদের সামনে একটা দরজা খুলে দেওয়া হলো, আর তারা কী জবাব দিল। আরবিতে আয়াতটি ১৪টি শব্দের। শব্দগুলো তিনটি ধাপে ভাগ হয়ে যায়: একটা ডাক, মাথা ঘুরিয়ে নেওয়া, আর সেই ঘুরিয়ে নেওয়ার নিচে কী ছিল তার দিকে এক নজর।"
+          },
+          {
+            "en": "The wording repays a slow reading. Qila, it is said, leaves the speaker unnamed, and the sources fill that gap in different ways, as later sections show. Al-Muyassar renders ta'alaw as aqbilu, come forward. Yastaghfir stands as the answer to that call: come, and he will ask. Then lawwaw ru'usahum, they twisted their heads, and wa ra'aytahum yasudduna wa hum mustakbirun, and you see them turning away while they are arrogant. The next verse, 63:6, gives the verdict on this scene, and this article leaves that verdict in its place.",
+            "bn": "শব্দগুলো ধীরে পড়ার মতো। কীলা, অর্থাৎ বলা হয়। কে বলল, আয়াত তা জানায় না। সূত্রগুলো এই ফাঁক ভরেছে নানাভাবে, পরের অংশগুলোতে তা আসবে। মুয়াসসার তাআলাও-এর অর্থ করেছে আকবিলূ, মানে এগিয়ে এসো। ইয়াসতাগফির সেই ডাকেরই জবাব: এসো, তিনি চাইবেন। তারপর লাওয়াও রুঊসাহুম, তারা মাথা মোচড়াল। এরপর ওয়া রাআইতাহুম ইয়াসুদ্দূনা ওয়া হুম মুসতাকবিরূন: আর তুমি দেখবে তারা মুখ ফিরিয়ে চলে যাচ্ছে, অথচ তারা অহংকারী। এ দৃশ্যের রায় আসে পরের আয়াতে, ৬৩:৬-এ। এই লেখা সে রায়কে তার জায়গাতেই রেখে দিচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Invitation Offered",
+          "bn": "ডাকের ভেতরে যা ছিল"
+        },
+        "p": [
+          {
+            "en": "Who did the inviting? Al-Qurtubi opens with a picture: when the Qur'an came down describing them, their own kinsfolk walked over and said, you have been exposed by hypocrisy, so repent to the Messenger of Allah from it and ask him to seek forgiveness for you. At-Tabari, in his summary of what was reported, has the words said to 'Abdullah ibn Ubayy after he had sworn his denial: if only you went to the Messenger of Allah and asked him to seek forgiveness for you. In one of Qatada's lines in at-Tabari, it was his own people who said it.",
+            "bn": "ডাকটা দিল কারা? কুরতুবী শুরু করেন একটা ছবি দিয়ে। কুরআন যখন তাদের স্বভাব বর্ণনা করে নাযিল হলো, তাদের নিজেদের গোত্রের লোকেরা তাদের কাছে গিয়ে বলল: নিফাকের কারণে তোমরা ধরা পড়ে গেছ। কাজেই আল্লাহর রসূলের কাছে গিয়ে নিফাক থেকে তওবা করো, আর তাঁকে বলো তোমাদের জন্য ক্ষমা চাইতে। তাবারী যা বর্ণিত হয়েছে তার সারকথা দিতে গিয়ে বলেন, আবদুল্লাহ ইবন উবাই কসম খেয়ে অস্বীকার করার পর তাকে বলা হলো: তুমি যদি আল্লাহর রসূলের কাছে গিয়ে তাঁকে তোমার জন্য ক্ষমা চাইতে বলতে! তাবারীতে কাতাদার এক বর্ণনায় আছে, কথাটা বলেছিল তার নিজের লোকেরাই।"
+          },
+          {
+            "en": "And what were they being offered? Al-Muyassar spells it out: come forward repenting and apologising for the evil words and foolish talk that came from you, and the Messenger of Allah will ask Allah for forgiveness and pardon for your sins. As-Sa'di gives the purpose of it: forgiveness for what came from you, so that your condition may be set right and your deeds accepted. Al-Qurtubi records a further reading under the words it is said: yastaghfir lakum here means he will call you to repent from hypocrisy, since repentance is itself a seeking of forgiveness.",
+            "bn": "আর তাদের সামনে রাখা হয়েছিল কী? মুয়াসসার খুলে বলে: তোমাদের মুখ থেকে যে মন্দ কথা আর বেহুদা বুলি বেরিয়েছে, তার জন্য তওবা করে, ওজর পেশ করে এগিয়ে এসো। আল্লাহর রসূল আল্লাহর কাছে তোমাদের গুনাহের মাগফিরাত আর মাফ চাইবেন। সা'দী জানান এর উদ্দেশ্য: তোমাদের যা ঘটেছে তার ক্ষমা, যাতে তোমাদের অবস্থা শুধরে যায় আর আমল কবুল হয়। কুরতুবী 'বলা হয়েছে' কথাটির অধীনে আরেকটি ব্যাখ্যা আনেন। তা হলো, এখানে ইয়াসতাগফির লাকুম মানে তিনি তোমাদের নিফাক থেকে তওবা করতে ডাকবেন, কারণ তওবা নিজেই এক রকম ইস্তিগফার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Shake or a Turn",
+          "bn": "মাথা নাড়া, না মুখ ফেরানো"
+        },
+        "p": [
+          {
+            "en": "What exactly did their heads do? Some of the sources hear mockery in the gesture. At-Tabari explains lawwaw ru'usahum as they moved and shook them in mockery of the Messenger of Allah ﷺ and of his asking forgiveness. Al-Qurtubi gives Ibn 'Abbas's gloss: they moved them in mockery and refusal. Al-Muyassar says they tilted their heads and moved them, mocking and arrogant. On this reading the gesture is a scornful shake, the head saying aloud what the tongue chose not to say.",
+            "bn": "তাদের মাথা ঠিক কী করেছিল? একদল সূত্র এই ভঙ্গিতে বিদ্রূপ দেখে। তাবারী লাওয়াও রুঊসাহুম-এর ব্যাখ্যা করেন এভাবে: আল্লাহর রসূল ﷺ আর তাঁর ক্ষমা চাওয়াকে ঠাট্টা করে তারা মাথা নাড়ল, ঝাঁকাল। কুরতুবী আনেন ইবন আব্বাস (রাঃ)-এর ব্যাখ্যা: বিদ্রূপ আর অস্বীকৃতি নিয়ে তারা মাথা নাড়ল। মুয়াসসার বলে, তারা মাথা কাত করল, নাড়ল, ঠাট্টা আর অহংকার নিয়ে। এই পাঠে ভঙ্গিটা তাচ্ছিল্যের ঝাঁকুনি। মুখ যা বলতে চায়নি, মাথা তা জোরেশোরে বলে দিল।"
+          },
+          {
+            "en": "Others hear aversion. Al-Baghawi says they bent their heads aside and turned their faces away, out of distaste for the asking of forgiveness. Ibn Kathir says they turned from what was said to them and refused it, out of arrogance and contempt for it. As-Sa'di puts the stress on refusal: they twisted their heads as a refusal to ask the Messenger ﷺ for his prayer, and refused it in the strongest way. Both sides agree that the answer was no. They differ over whether the head shook in scorn or turned away in distaste.",
+            "bn": "আরেক দল সূত্র এতে বিতৃষ্ণা দেখে। বাগাভী বলেন, ইস্তিগফারের প্রতি অনীহা থেকে তারা মাথা একপাশে বাঁকাল, মুখ ফিরিয়ে নিল। ইবন কাসীর বলেন, অহংকার আর অবজ্ঞা নিয়ে তাদের যা বলা হয়েছিল তা থেকে তারা মুখ ফিরিয়ে নিল, প্রত্যাখ্যান করল। সা'দী জোর দেন প্রত্যাখ্যানের উপর। রসূল ﷺ-এর কাছে দোয়া চাওয়ার প্রস্তাব নাকচ করতেই তারা মাথা মোচড়াল, আর সবচেয়ে কঠিনভাবে তা ফিরিয়ে দিল। জবাব যে 'না' ছিল, এ নিয়ে দুই দলই একমত। তফাত শুধু এখানে: মাথাটা কি তাচ্ছিল্যে নড়েছিল, নাকি অনীহায় অন্য দিকে ঘুরেছিল।"
+          },
+          {
+            "en": "At-Tabari's reports put words to the gesture. In Qatada's line, Ibn Ubayy began twisting his head, as if to say: I will not do it, and a lie has been told about me. In Mujahid's, he twisted his head and said: what did I say? At-Tabari's own summary draws the meaning out plainly: the head-twisting signalled that he would not do what they had urged on him. So the movement was more than a reflex. It was an answer, given without the honesty of words.",
+            "bn": "তাবারীর বর্ণনাগুলো ভঙ্গিটাকে ভাষা দেয়। কাতাদার বর্ণনায় ইবন উবাই মাথা মোচড়াতে লাগল, যেন বলছে: আমি এটা করব না, আমার নামে মিথ্যা রটানো হয়েছে। মুজাহিদের বর্ণনায় সে মাথা মুচড়ে বলল: আমি কী বলেছি? তাবারী নিজের সারকথায় অর্থটা পরিষ্কার করে দেন। মাথা মোচড়ানোর মানে ছিল, লোকেরা তাকে যা করার পরামর্শ দিয়েছে, সে তা করবে না। কাজেই নড়াচড়াটা নিছক অভ্যাসের বশে ছিল না। এটা ছিল একটা জবাব, তবে মুখের কথার সততা ছাড়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Once, or Over and Over",
+          "bn": "একবার, নাকি বারবার"
+        },
+        "p": [
+          {
+            "en": "The verb has two readings. At-Tabari reports that the readers recited lawwaw with a doubled waw, telling that they repeated the shaking of their heads and did it a great deal, except Nafi', who read lawaw with a single waw, meaning they did it once. At-Tabari judges the doubled reading correct, on the consensus of the authoritative readers. Al-Baghawi names Nafi' and Ya'qub for the lighter form and explains the doubled one in the same way: they did it time after time.",
+            "bn": "ক্রিয়াটির দুটি কিরাআত আছে। তাবারী জানান, কারীরা পড়েছেন লাওওয়াও, ওয়াও দ্বিত্ব করে। এতে বোঝায়, তারা বারবার মাথা ঝাঁকিয়েছে, অনেকবার নেড়েছে। ব্যতিক্রম শুধু নাফে', তিনি পড়েছেন লাওয়াও, এক ওয়াও দিয়ে। তাতে অর্থ দাঁড়ায়, কাজটা তারা একবার করেছে। তাবারীর বিচারে দ্বিত্বের কিরাআতই সঠিক, কারণ নির্ভরযোগ্য কারীদের ইজমা এর পক্ষে। বাগাভী হালকা রূপটির জন্য নাফে' ও ইয়াকুবের নাম বলেন। দ্বিত্বের কিরাআতের ব্যাখ্যাও তিনি একইভাবে দেন: তারা কাজটা করেছে একবারের পর আরেকবার।"
+          },
+          {
+            "en": "Al-Qurtubi adds a grammarians' quarrel. Abu 'Ubayd chose the doubled form and said it is the act of a group. An-Nahhas called that a mistake, since the verse came down about 'Abdullah ibn Ubayy alone, who moved his head in mockery when told to come. How, then, can one man be reported with a plural verb? Because the Arabs do this when they speak of a person without naming him, and Sibawayh cited a line by Hassan (RA) addressing one man in the plural. The passage closes by allowing a further possibility: the verb tells of him and of whoever did as he did.",
+            "bn": "কুরতুবী এখানে ব্যাকরণবিদদের একটা বিতর্ক যোগ করেন। আবু উবায়দ দ্বিত্বের রূপটা বেছে নিয়ে বলেছেন, এটা একটা দলের কাজ। নাহহাস এটাকে ভুল বলেছেন। তাঁর যুক্তি, আয়াতটি নাযিল হয়েছে শুধু আবদুল্লাহ ইবন উবাইকে নিয়ে, যাকে আসতে বলা হলে সে ঠাট্টা করে মাথা নেড়েছিল। তাহলে একজন মানুষের কথা বহুবচনের ক্রিয়ায় কেন? কারণ নাম না নিয়ে কারও কথা বলার সময় আরবরা এমনটা করে থাকে। সীবাওয়াইহ এর প্রমাণে হাসসান (রাঃ)-এর একটি পঙক্তি এনেছেন, যেখানে একজন মানুষকে বহুবচনে সম্বোধন করা হয়েছে। অংশটির শেষে আরেকটি সম্ভাবনাও খোলা রাখা হয়েছে: ক্রিয়াটি তার কথা বলে, আর তার মতো যে-ই একই কাজ করেছে তাদেরও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Too Proud to Walk Over",
+          "bn": "হেঁটে আসতেও অহংকার"
+        },
+        "p": [
+          {
+            "en": "The second half of the verse names the cause. At-Tabari reads yasudduna as turning their faces away from what they were called to, and mustakbirun as too proud to go over to the Messenger of Allah ﷺ so that he might ask forgiveness for them. Al-Baghawi has them too proud for the Messenger's asking of forgiveness. Al-Qurtubi has them turning from the Messenger, too proud for faith. Al-Muyassar has them turning away from the Prophet, too proud to do what was asked of them. The same root appeared in 63:2, and here these sources read it as their own turning away.",
+            "bn": "আয়াতের দ্বিতীয় অর্ধেক কারণটা বলে দেয়। তাবারীর ব্যাখ্যায় ইয়াসুদ্দূনা মানে, যেদিকে ডাকা হয়েছে সেদিক থেকে তারা মুখ ঘুরিয়ে নেয়। আর মুসতাকবিরূন মানে, আল্লাহর রসূল ﷺ-এর কাছে গিয়ে নিজেদের জন্য ক্ষমা চাওয়াতে তাদের অহংকারে বাধে। বাগাভীর মতে রসূলের ইস্তিগফারের ব্যাপারেই তারা অহংকারী। কুরতুবীর মতে তারা রসূল থেকে মুখ ফেরায়, ঈমানের প্রশ্নে অহংকার দেখায়। মুয়াসসার বলে, তারা নবীর দিক থেকে মুখ ফিরিয়ে নেয়, তাদের যা করতে বলা হয়েছে তা মানতে অহংকার করে। একই ধাতু এসেছিল ৬৩:২ আয়াতে। এখানে এই সূত্রগুলো একে পড়েছে তাদের নিজেদের মুখ ফিরিয়ে নেওয়া হিসেবে।"
+          },
+          {
+            "en": "As-Sa'di reads the clause more widely. They turn from the truth out of hatred of it, he says, and they are too proud to follow it, out of transgression and obstinacy. Ibn Kathir ties the two halves of the verse together: they turned away in arrogance and in contempt for what was said to them, and that, he says, is why Allah went on to say, and you see them turning away while they are arrogant. On his reading the head-twisting and the arrogance are one event seen from outside and from within.",
+            "bn": "সা'দী বাক্যাংশটিকে আরও বড় পরিসরে পড়েন। তাঁর কথায়, সত্যের প্রতি বিদ্বেষ থেকে তারা সত্য থেকে মুখ ফেরায়। আর সীমালঙ্ঘন ও হঠকারিতার কারণে সত্যের অনুসরণে তাদের অহংকারে বাধে। ইবন কাসীর আয়াতের দুই অর্ধেককে এক সুতোয় গাঁথেন। অহংকার আর তাদের বলা কথার প্রতি অবজ্ঞা নিয়েই তারা মুখ ফিরিয়েছিল। তিনি বলেন, এজন্যই আল্লাহ এরপর বললেন: আর তুমি দেখবে তারা মুখ ফিরিয়ে চলে যাচ্ছে, অথচ তারা অহংকারী। তাঁর পাঠে মাথা মোচড়ানো আর অহংকার একই ঘটনা। একটা বাইরে থেকে দেখা, অন্যটা ভেতর থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Zayd's Report Ends Here",
+          "bn": "যায়দের বর্ণনার শেষ দৃশ্য"
+        },
+        "p": [
+          {
+            "en": "A sound report records this very scene. Zayd ibn Arqam (RA), in Sahih al-Bukhari 4903, tells of a journey in which the people suffered hardship, of Ibn Ubayy's two sentences, of his sworn denial, and of Zayd's distress until Allah revealed the opening of the surah confirming him. The report then closes on this verse: \"So the Prophet ﷺ called them that they might ask Allah to forgive them, but they turned their heads aside.\" The Arabic, li-yastaghfira lahum, makes the Prophet ﷺ the one who would do the asking.",
+            "bn": "এই দৃশ্যটাই ধরা আছে একটি সহীহ বর্ণনায়। সহীহ বুখারী ৪৯০৩-এ যায়দ ইবন আরকাম (রাঃ) এক সফরের কথা বলেন, যেখানে লোকেরা কষ্টে পড়েছিল। তারপর ইবন উবাইয়ের দুটি কথা, তার কসম খেয়ে অস্বীকার, আর যায়দের মনোকষ্টের কথা, যতক্ষণ না আল্লাহ সূরার শুরুর আয়াত নাযিল করে তাঁর কথা সত্য বলে জানালেন। বর্ণনাটি শেষ হয় এই আয়াতের দৃশ্য দিয়ে: 'তখন নবী ﷺ তাদের ডাকলেন, যাতে তাদের জন্য ক্ষমা চাওয়া যায়, কিন্তু তারা মাথা ঘুরিয়ে নিল।' আরবি শব্দ লিয়াসতাগফিরা লাহুম স্পষ্ট করে দেয়, চাওয়ার কাজটা করতেন নবী ﷺ নিজে।"
+          },
+          {
+            "en": "Sahih Muslim 2772 carries the same report from Zayd, by way of Zuhayr ibn Mu'awiya from Abu Ishaq, and ends the same way: the Messenger of Allah ﷺ called them so that he might seek forgiveness for them, and they twisted their heads. Al-Qurtubi notes that al-Bukhari, Muslim and at-Tirmidhi record the story in meaning. Both reports speak of them in the plural, a detail the reader may set beside the grammarians' quarrel above, which this article leaves open. The quarrel at the water and the denial belong to 63:7, where the story is told in full.",
+            "bn": "সহীহ মুসলিম ২৭৭২-এ একই বর্ণনা আছে যায়দ থেকে, যুহাইর ইবন মুআবিয়া হয়ে আবু ইসহাকের সূত্রে। শেষটাও একই রকম: আল্লাহর রসূল ﷺ তাদের ডাকলেন, যাতে তিনি তাদের জন্য ক্ষমা চাইতে পারেন, আর তারা মাথা মোচড়াল। কুরতুবী জানান, বুখারী, মুসলিম ও তিরমিযী ঘটনাটি অর্থের দিক থেকে বর্ণনা করেছেন। দুই বর্ণনাতেই তাদের কথা এসেছে বহুবচনে। পাঠক চাইলে এ বিষয়টা ওপরের ব্যাকরণবিদদের বিতর্কের পাশে রেখে দেখতে পারেন, তবে এই লেখা সে বিতর্কের মীমাংসা করছে না। পানি নিয়ে ঝগড়া আর অস্বীকারের পুরো কাহিনি ৬৩:৭ আয়াতের আলোচনায় বলা হয়েছে।"
+          },
+          {
+            "en": "At-Tabari states, as what has been reported, that all these verses were meant for 'Abdullah ibn Ubayy ibn Salul, and that Allah sent down the surah about him from beginning to end. He adds that the people of interpretation said the same and the reports came with it. He also relays, from Bashir ibn Muslim, a sarcastic retort Ibn Ubayy is said to have made about what more could be asked of him; al-Qurtubi gives it under the words it is said. Neither grades it, and nothing here rests on it.",
+            "bn": "তাবারী 'যা বর্ণিত হয়েছে' বলে জানান, এই আয়াতগুলো সবই আবদুল্লাহ ইবন উবাই ইবন সালূলকে নিয়ে, আর আল্লাহ পুরো সূরাটি শুরু থেকে শেষ পর্যন্ত তাকে নিয়েই নাযিল করেছেন। তিনি যোগ করেন, তাফসীরকারেরাও এমনটাই বলেছেন, আর বর্ণনাগুলোও এ কথাই বলে। বাশীর ইবন মুসলিম থেকে তিনি ইবন উবাইয়ের একটা ব্যঙ্গাত্মক জবাবের কথাও আনেন, যেখানে সে বলেছিল বলে কথিত, তার কাছে আর কী চাওয়ার বাকি আছে। কুরতুবী এটি এনেছেন 'বলা হয়েছে' কথাটির অধীনে। তাঁদের কেউই এর মান যাচাই করে কিছু বলেননি, আর এখানে এর উপর কিছু দাঁড় করানো হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Friday After Uhud",
+          "bn": "উহুদের পরের এক জুমা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir's English abridgement adds a second setting, from Ibn Ishaq's Sirah, which Ibn Ishaq says Ibn Shihab narrated to him. Every Friday, as the Prophet ﷺ sat on the minbar before the sermon, Ibn Ubayy, a chief of his people, would stand and urge the people to support, honour and obey him. After Uhud, though he had gone back to Madinah with a third of the army, he stood to say the same words. The Muslims held on to his clothes and told him to sit, that he was not worthy after what he had done.",
+            "bn": "ইবন কাসীরের ইংরেজি সংক্ষেপ আরেকটি প্রেক্ষাপট যোগ করে। এটি ইবন ইসহাকের সীরাহ থেকে, আর ইবন ইসহাক বলেন, ঘটনাটি তাঁকে শুনিয়েছেন ইবন শিহাব। প্রতি জুমায় নবী ﷺ খুতবার আগে মিম্বারে বসলে ইবন উবাই উঠে দাঁড়াত। সে ছিল তার কওমের সর্দার। সে লোকদের বলত তাঁকে সাহায্য করতে, সম্মান করতে, তাঁর কথা মানতে। উহুদের পর, সেনাবাহিনীর এক-তৃতীয়াংশ নিয়ে মদীনায় ফিরে আসা সত্ত্বেও, সে আবার একই কথা বলতে দাঁড়াল। মুসলমানরা তার কাপড় টেনে ধরে বলল, বসো। যা করেছ, তারপর তুমি এখানে দাঁড়ানোর যোগ্য নও।"
+          },
+          {
+            "en": "He left the mosque saying he had only wanted to support the Prophet. Some men of the Ansar met him at the gate and told him to go back so that the Messenger of Allah might ask Allah to forgive him. His reply, in this account: \"By Allah, I do not wish that he ask Allah to forgive me.\" Al-Qurtubi carries something close from Ibn 'Abbas, without naming Uhud: told that his speeches were no use while the Messenger ﷺ was displeased, and to go so that he might seek forgiveness for him, Ibn Ubayy refused to go.",
+            "bn": "সে মসজিদ থেকে বেরিয়ে গেল এই বলতে বলতে যে, সে তো শুধু নবীকে সাহায্যই করতে চেয়েছিল। দরজায় কয়েকজন আনসার তার সামনে পড়ল। তারা বলল, ফিরে যাও, যাতে আল্লাহর রসূল তোমার জন্য আল্লাহর কাছে ক্ষমা চান। এই বর্ণনায় তার জবাব: 'আল্লাহর কসম, আমি চাই না তিনি আমার জন্য আল্লাহর কাছে ক্ষমা চান।' কুরতুবী ইবন আব্বাস (রাঃ) থেকে প্রায় একই রকম কথা আনেন, তবে উহুদের নাম নেন না। ইবন উবাইকে বলা হলো, রসূল ﷺ অসন্তুষ্ট থাকলে তোমার এসব বক্তৃতায় কোনো লাভ নেই, যাও, তিনি তোমার জন্য ক্ষমা চাইবেন। সে যেতে অস্বীকার করল।"
+          },
+          {
+            "en": "So the sources give two settings. Al-Qurtubi places the occasion on the campaign against Banu al-Mustaliq at the water of al-Muraysi', and at-Tabari's chains from Zayd tie it to the denial on a campaign. Ibn Kathir's abridgement relays from Qatada and as-Suddi a young relative's report and a sworn denial, after which Ibn Ubayy turned his head away. Ibn Ishaq's account sets the refusal on a Friday after Uhud. Ma'arif adds, citing al-Mazhari, that Ibn Ubayy died soon afterwards. The sources do not reconcile these settings, and this article does not choose between them.",
+            "bn": "তাহলে সূত্রগুলো দুটি প্রেক্ষাপট দেয়। কুরতুবী ঘটনাটিকে রাখেন মুরায়সী' নামের পানির ধারে বনু মুস্তালিকের অভিযানে। তাবারীর সনদগুলো যায়দ থেকে বিষয়টিকে জোড়ে এক অভিযানে কসম খেয়ে অস্বীকারের সঙ্গে। ইবন কাসীরের সংক্ষেপ কাতাদা ও সুদ্দী থেকে আনে এক কিশোর আত্মীয়ের খবর দেওয়া আর কসম খেয়ে অস্বীকারের কথা, যার পর ইবন উবাই মাথা ঘুরিয়ে নিয়েছিল। ইবন ইসহাকের বর্ণনা প্রত্যাখ্যানটিকে রাখে উহুদের পরের এক জুমায়। মাআরিফুল কুরআন মাযহারীর বরাতে যোগ করে, এর কিছুদিন পরই ইবন উবাই মারা যায়। সূত্রগুলো এই প্রেক্ষাপটগুলোর মধ্যে সমন্বয় করেনি, এই লেখাও কোনোটিকে বেছে নিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kindness Hidden in a Refusal",
+          "bn": "প্রত্যাখ্যানের ভেতরে অনুগ্রহ"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di ends his comment with an unexpected turn. This was their state when they were called to seek the Messenger's prayer, he says, and it was from Allah's kindness to His Messenger, and His honouring of him, that they did not come to him so that he would ask forgiveness for them. The next verse, 63:6, says that whether he asked for them or not, it would be the same for them, and Ibn Kathir's abridgement points to a parallel in Surah Bara'ah. Those verdicts belong to their own verses.",
+            "bn": "সা'দী তাঁর আলোচনা শেষ করেন অপ্রত্যাশিত এক মোড়ে। তিনি বলেন, রসূলের দোয়া চাইতে ডাকা হলে তাদের অবস্থা ছিল এমনই। আর তারা যে তাঁর কাছে আসেনি, ফলে তাঁকে তাদের জন্য ক্ষমা চাইতে হয়নি, এটা ছিল তাঁর রসূলের প্রতি আল্লাহর অনুগ্রহ আর সম্মান। পরের আয়াত, ৬৩:৬, বলে দেয়: তিনি তাদের জন্য ক্ষমা চান বা না চান, তাদের জন্য দুটোই সমান। ইবন কাসীরের সংক্ষেপ এর সমান্তরাল একটি কথার দিকে ইঙ্গিত করে সূরা বারাআতে। সেসব রায় নিজ নিজ আয়াতের আলোচনার জন্য তোলা রইল।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes particular men in the lifetime of the Prophet ﷺ, whose state Allah made known by revelation. It describes what it describes and licenses nothing against any living person or community. It gives no one the right to call a fellow Muslim a hypocrite, to read shyness or hesitation as arrogance, or to extend the verdict on Ibn Ubayy to anyone alive. What it leaves the reader is a mirror. When someone says to me, go and put it right, does my own head turn away?",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি নবী ﷺ-এর জীবদ্দশার নির্দিষ্ট কিছু মানুষের বর্ণনা দেয়, যাদের ভেতরের অবস্থা আল্লাহ ওহির মাধ্যমে জানিয়ে দিয়েছিলেন। আয়াত যা বর্ণনা করে, শুধু সেটুকুই বর্ণনা করে। আজকের কোনো জীবিত মানুষ বা কোনো জনগোষ্ঠীর বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। কোনো মুসলিম ভাইকে মুনাফিক বলার, কারও লজ্জা বা দ্বিধাকে অহংকার ভেবে নেওয়ার, কিংবা ইবন উবাইয়ের উপর দেওয়া রায় কোনো জীবিত মানুষের উপর টেনে আনার অধিকার এ আয়াত কাউকে দেয় না। পাঠকের জন্য এ আয়াত রেখে যায় একটা আয়না। কেউ যখন আমাকে বলে, যাও, ব্যাপারটা ঠিক করে এসো, আমার মাথাও কি অন্য দিকে ঘুরে যায়?"
+          }
+        ]
+      }
+    ]
+  },
   "63:7": {
     "sections": [
       {

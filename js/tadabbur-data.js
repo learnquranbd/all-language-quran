@@ -55823,6 +55823,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Act on the deal you have been shown, faith and striving with what you own, for its return begins with forgiveness and ends in a home you never leave.",
     "lessonBn": "যে লেনদেনের পথ আপনাকে দেখানো হয়েছে, ঈমান আর নিজের সামর্থ্য দিয়ে চেষ্টা, তা কাজে পরিণত করুন। এর প্রতিদান শুরু হয় মাগফিরাত দিয়ে, আর শেষ হয় এমন ঘরে যা কখনো ছাড়তে হয় না।"
+  },
+  "63:5": {
+    "reflectionEn": "Someone says to them: come, the Messenger of Allah will ask forgiveness for you. The way back is open, and the one who would speak for them is ready. All that is asked is a short walk. Instead they turn their heads aside, and the verse names what held them back: they were too proud. Mercy was not in short supply. The walk was the problem, and what the walk would admit. The verse describes particular men of its own time and gives no one a licence to read it into another person's heart. It holds up a mirror instead. When someone tells me I was wrong, how quickly does my head turn away? Is there an apology I keep refusing only because making it means going to someone?",
+    "reflectionBn": "তাদের বলা হয়: এসো, আল্লাহর রসূল তোমাদের জন্য ক্ষমা চাইবেন। ফেরার পথ খোলা, যিনি তাদের হয়ে আল্লাহর কাছে চাইবেন তিনিও প্রস্তুত। চাওয়া হয়েছে শুধু অল্প একটু হেঁটে আসা। অথচ তারা মাথা ঘুরিয়ে নেয়। আয়াত নিজেই বলে দেয়, কী তাদের আটকে রাখল: অহংকার। রহমতের অভাব ছিল না। আটকে ছিল হাঁটাটুকুতে, আর সেই হাঁটা যে স্বীকারোক্তি বহন করত, তাতে। আয়াতটি তার নিজের সময়ের নির্দিষ্ট কিছু মানুষের বর্ণনা দেয়। অন্য কারও অন্তরে এটা বসিয়ে দেখার অনুমতি কাউকে দেয় না। বরং এ এক আয়না। কেউ যখন বলে আমি ভুল করেছি, আমার মাথা কত তাড়াতাড়ি অন্য দিকে ঘুরে যায়? এমন কোনো ক্ষমা চাওয়া কি আছে, যা আমি এড়িয়ে যাচ্ছি শুধু এ কারণে যে, তার জন্য কারও কাছে হেঁটে যেতে হবে?",
+    "pointsEn": [
+      "When someone points me toward an apology, is my first movement toward them or away from them?",
+      "Which apology have I postponed only because it means walking up to someone I would rather not face?",
+      "Do I ever answer sincere advice with a shake of the head or a mocking smile instead of a reply?",
+      "When I seek Allah's forgiveness for wronging someone, do I also go to that person, or do I let the private prayer excuse me from the visit?",
+      "How can I make the way back easy for someone who has wronged me?"
+    ],
+    "pointsBn": [
+      "কেউ যখন আমাকে ক্ষমা চাইতে বলে, আমার প্রথম পা কি তার দিকে এগোয়, নাকি উল্টো দিকে?",
+      "কোন ক্ষমা চাওয়াটা আমি ফেলে রেখেছি শুধু এজন্য যে, এমন একজনের সামনে গিয়ে দাঁড়াতে হবে যার মুখোমুখি হতে মন চায় না?",
+      "আন্তরিক কোনো নসিহতের জবাবে আমি কি কখনো কথা না বলে মাথা নেড়েছি বা বিদ্রূপের হাসি হেসেছি?",
+      "কারও উপর অন্যায় করে আল্লাহর কাছে ইস্তিগফার করলে আমি কি সেই মানুষটার কাছেও যাই? নাকি একান্ত দোয়াকেই তার কাছে না যাওয়ার অজুহাত বানাই?",
+      "যে আমার উপর অন্যায় করেছে, তার ফিরে আসার পথ আমি কীভাবে সহজ করে দিতে পারি?"
+    ],
+    "lessonEn": "When you are invited back to forgiveness, walk toward it, and never let pride turn your head from a door that is being held open for you.",
+    "lessonBn": "ক্ষমার দিকে যখন আপনাকে ডাকা হয়, সেদিকে এগিয়ে যান। আপনার জন্য খুলে রাখা দরজা থেকে অহংকার যেন আপনার মাথা ফিরিয়ে না দেয়।"
   }
 };
 
