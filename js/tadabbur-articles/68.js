@@ -615,6 +615,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "68:10": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Refusal Takes a Face",
+          "bn": "নিষেধের সামনে এক চেহারা"
+        },
+        "p": [
+          {
+            "en": "Wa-la tuti' kulla hallafin mahin: and do not obey every habitual swearer, worthless. In Arabic it is five words. Two verses earlier the Prophet ﷺ was told not to obey the deniers (68:8), and 68:9 named what the deniers wanted: they wished he would soften, so that they might soften too. Here the same verb returns, but its object is no longer a group named by its denial. It is a type drawn by its habits, and the first two strokes are an oath taken too often and a word, mahin, that the commentators read in several ways.",
+            "bn": "ওয়া লা তুতি' কুল্লা হাল্লাফিম মাহীন: আর তুমি মেনো না এমন প্রত্যেককে, যে খুব বেশি কসম খায়, যে হীন। আরবিতে পাঁচটি শব্দ। দুই আয়াত আগে নবী ﷺ-কে বলা হয়েছিল মিথ্যারোপকারীদের কথা না মানতে (৬৮:৮)। ৬৮:৯ জানিয়ে দেয় তারা কী চাইছিল: তিনি একটু নরম হলে তারাও নরম হবে। এখানে সেই ক্রিয়াটাই ফিরে আসে, তবে এবার যাকে মানতে নিষেধ, সে আর অস্বীকারের নামে চেনা কোনো দল নয়। সে এক ধরনের মানুষ, যাকে আঁকা হয়েছে তার অভ্যাস দিয়ে। ছবির প্রথম দুটি রেখা হলো বারবার খাওয়া কসম, আর মাহীন শব্দটি, যার অর্থ তাফসীরকারেরা নানাভাবে করেছেন।"
+          },
+          {
+            "en": "At-Tabari opens by restating the address: do not obey, O Muhammad, anyone given to much swearing by falsehood. The Muyassar, which paraphrases 68:10 to 68:15 in one continuous passage, also turns to the Messenger and then strings the traits together without a pause. Ma'arif al-Qur'an marks the movement as well: the verse before forbade compromise with the unbelievers in general in matters of religion, while this one forbids yielding to a particular kind of leader of falsehood. The word kull, every, keeps the description open beyond any one man.",
+            "bn": "তাবারী শুরুতেই সম্বোধনটা আবার বলে নেন: হে মুহাম্মাদ, যে বাতিল বিষয়ে বেশি বেশি কসম খায়, তার কথা মানবেন না। মুয়াসসার ৬৮:১০ থেকে ৬৮:১৫ পর্যন্ত গোটা অংশটাকে এক টানা ব্যাখ্যায় বুনে দেয়। সেও রাসূলকে সম্বোধন করে শুরু করে, তারপর একের পর এক দোষ গেঁথে যায়, মাঝে কোনো বিরতি নেই। মাআরিফুল কুরআনও এই সরে আসাটা লক্ষ করে। আগের আয়াতে নিষেধ ছিল দ্বীনের ব্যাপারে সাধারণভাবে কাফেরদের সঙ্গে কোনো আপস না করার। এ আয়াতে নিষেধ বিশেষ এক ধরনের বাতিলপন্থী নেতার কাছে নতি স্বীকারের। কুল্ল শব্দটি, মানে প্রত্যেক, বর্ণনাটাকে কোনো একজন মানুষে আটকে রাখে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Swearing, and Swearing Again",
+          "bn": "কসমের পর কসম"
+        },
+        "p": [
+          {
+            "en": "Hallaf is a word of repetition, and every gloss consulted here reads it that way. Al-Qurtubi and as-Sa'di give the same two words, kathir al-half, much given to swearing. At-Tabari and al-Baghawi add what the oaths are about: much swearing by falsehood, bil-batil. So the word does not describe a man who once took an oath. It describes a habit, and in two of these readings a habit of swearing to what is false. The fault lies in how often, and in what for.",
+            "bn": "হাল্লাফ শব্দে আছে বারবার করার ভাব, আর এখানে দেখা প্রতিটি ব্যাখ্যা শব্দটাকে সেভাবেই পড়ে। কুরতুবী আর সা'দী একই দুটি শব্দ দেন: কাসীরুল হালফ, যে খুব বেশি কসম খায়। তাবারী আর বাগাভী কসমের বিষয়টাও জুড়ে দেন: বাতিলের পক্ষে বেশি বেশি কসম, বিল-বাতিল। তাহলে শব্দটি এমন লোকের কথা বলছে না, যে জীবনে একবার কসম খেয়েছে। এটা একটা অভ্যাসের বর্ণনা। আর দুটি ব্যাখ্যায় সে অভ্যাস মিথ্যার পক্ষে কসম খাওয়ার। দোষটা তাই কতবার, আর কিসের জন্য, সেখানে।"
+          },
+          {
+            "en": "Al-Hasan, as Ibn Kathir (ar) reports him, opens the first word differently: every hallaf is a mukabir, an obstinate one who contends and will not yield, and mahin means weak. The same al-Hasan appears in at-Tabari, through Ma'mar, in plainer words: every one given to much swearing, mahin, weak. The two reports agree on weakness and differ on the first word, one reading it by its frequency and the other by the stance behind it. Both are reported from him, and the article leaves them side by side.",
+            "bn": "ইবন কাসীর (আরবি) হাসানের যে কথা আনেন, তাতে প্রথম শব্দটার ব্যাখ্যা অন্য রকম: প্রত্যেক হাল্লাফ হলো মুকাবির, মানে একগুঁয়ে লোক, যে তর্ক করে যায় আর হার মানে না। আর মাহীন মানে দুর্বল। তাবারীতে মা'মারের সূত্রে সেই হাসানেরই কথা আসে আরও সাদামাটা ভাষায়: যে খুব বেশি কসম খায়, মাহীন, দুর্বল। দুটি বর্ণনা দুর্বলতার কথায় একমত। তফাত প্রথম শব্দে: একটি তাকে পড়ে কসমের সংখ্যা দিয়ে, অন্যটি তার পেছনের মনোভাব দিয়ে। দুটিই তাঁর থেকে বর্ণিত, তাই এ লেখা দুটিকে পাশাপাশি রেখে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hiding Behind Allah's Names",
+          "bn": "আল্লাহর নামের আড়ালে"
+        },
+        "p": [
+          {
+            "en": "Why would anyone swear so much? Ibn Kathir (ar) answers in a single sentence. The liar, because of his weakness and his baseness, shields himself with his false oaths, by which he makes bold with the names of Allah, using them at every moment and out of their place. The picture is of a man whose bare word has stopped working, so he props it up with the weightiest words a believer can say, and spends them on whatever the moment happens to need.",
+            "bn": "কেউ এত কসম খায় কেন? ইবন কাসীর (আরবি) এক বাক্যে উত্তর দেন। মিথ্যুক নিজের দুর্বলতা আর হীনতার কারণে মিথ্যা কসমকে ঢাল বানায়। সেই কসমে সে আল্লাহর নাম নিয়ে দুঃসাহস দেখায়, আর যখন-তখন, অস্থানে সেগুলো ব্যবহার করে। ছবিটা এমন এক মানুষের, যার শুধু মুখের কথায় আর কাজ হয় না। তাই কথাটা খাড়া রাখতে সে টেনে আনে সবচেয়ে ভারী শব্দগুলো, যা একজন মুমিন উচ্চারণ করতে পারে। তারপর মুহূর্তের যা দরকার, তাতেই সেগুলো খরচ করে ফেলে।"
+          },
+          {
+            "en": "As-Sa'di reaches the same place by a chain. The man who swears much cannot be that way, he says, without being a liar, and he cannot be a liar without being mahin: base of soul, short of aspiration, with no aspiration toward good, his will spent on the wants of a base self. In his reading the verse's two words become cause and effect. Frequent oaths point to lying, and lying points back to a small soul that wants little beyond itself.",
+            "bn": "সা'দী একই জায়গায় পৌঁছান একটা শিকল ধরে। তিনি বলেন, যে বেশি কসম খায়, সে মিথ্যুক না হয়ে এমন হতে পারে না। আর মিথ্যুক হতে পারে না মাহীন না হয়ে। মাহীন মানে যার মন নিচু, হিম্মত খাটো, কল্যাণের দিকে যার কোনো আগ্রহ নেই। তার সব ইচ্ছা ঘোরে নিজের হীন নফসের কামনার চারপাশে। তাঁর ব্যাখ্যায় আয়াতের শব্দ দুটি হয়ে যায় কারণ আর ফল। ঘন ঘন কসম মিথ্যার দিকে ইশারা করে, আর মিথ্যা ফিরে ইশারা করে এক ছোট মনের দিকে, যে নিজের বাইরে প্রায় কিছুই চায় না।"
+          },
+          {
+            "en": "Neither commentator makes the oath itself the fault. Both read the verse as describing what the oath has come to cover. The Qur'an tells believers, wa-hfazu aymanakum, and guard your oaths (5:89), in the verse that sets out the expiation for broken oaths. Whoever guards his oaths uses them sparingly. The hallaf has done the opposite: he has made the name of Allah a tool for being believed, and the habit itself becomes the evidence against him.",
+            "bn": "দুজনের কেউই কসমকে নিজে দোষ বলেননি। দুজনেই আয়াতটাকে পড়েন এভাবে: কসম দিয়ে আসলে কী ঢাকা হচ্ছে, আয়াত তারই বর্ণনা। কুরআন মুমিনদের বলে, ওয়াহফাজূ আইমানাকুম, তোমরা তোমাদের কসমের হেফাজত করো (৫:৮৯)। ভাঙা কসমের কাফফারার বিধান এসেছে সেই আয়াতেই। যে কসমের হেফাজত করে, সে কসম খায় মেপে মেপে। হাল্লাফ করেছে ঠিক উল্টোটা। আল্লাহর নামকে সে বানিয়েছে বিশ্বাস আদায়ের হাতিয়ার, আর এই অভ্যাসটাই শেষে তার বিরুদ্ধে সাক্ষী হয়ে দাঁড়ায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Weak, or Simply a Liar",
+          "bn": "দুর্বল, নাকি সোজা মিথ্যুক"
+        },
+        "p": [
+          {
+            "en": "The real disagreement in this verse sits in its last word. Mujahid, in al-Qurtubi and Ibn Kathir (ar), says mahin is the weak-hearted, ad-da'if al-qalb; at-Tabari carries his report as simply weak. At-Tabari makes weak his own reading: mahin, he writes, means weak, and the people of interpretation said much the same. Al-Hasan, in both reports above, agrees. On this side the word names a lack of strength, and what follows from it is left for the rest of the portrait to show.",
+            "bn": "এ আয়াতের আসল মতভেদ তার শেষ শব্দে। কুরতুবী আর ইবন কাসীর (আরবি) মুজাহিদের কথা আনেন: মাহীন মানে দুর্বল মনের মানুষ, আদ-দঈফুল কালব। তাবারী তাঁর বর্ণনাটা আনেন শুধু দুর্বল শব্দে। তাবারী নিজেও এই অর্থটাই বেছে নেন। তিনি লেখেন, মাহীন হলো দুর্বল লোক, আর তাফসীরের আলেমরাও প্রায় এ কথাই বলেছেন। ওপরের দুটি বর্ণনাতেই হাসানও তাঁদের সঙ্গে। এই পক্ষে শব্দটা বোঝায় শক্তির অভাব। তা থেকে কী জন্মায়, সেটা দেখানোর ভার ছবির বাকি অংশের।"
+          },
+          {
+            "en": "Ibn Abbas (RA), reported in at-Tabari, al-Qurtubi, al-Baghawi and Ibn Kathir, says mahin is the liar. At-Tabari, who has chosen weak, does not brush this aside. He reckons it was read so because anyone described by baseness is described by a baseness of soul he carries, and the liar is the same: he lies only because his own soul is low in his eyes. Al-Baghawi says nearly the same, calling the liar reading close to the first, since a man lies only from the baseness of his soul. In al-Qurtubi the report is followed by a short line: and the liar is mahin.",
+            "bn": "ইবন আব্বাস (রাঃ) বলেন, মাহীন মানে মিথ্যুক। তাবারী, কুরতুবী, বাগাভী আর ইবন কাসীর সবাই তাঁর এ কথা এনেছেন। তাবারী দুর্বল অর্থ বেছে নিলেও এ মত উড়িয়ে দেন না। তাঁর ধারণা, এভাবে পড়ার কারণ হলো, কাউকে হীন বলা হয় তার ভেতরের নিচু মনের জন্যই। মিথ্যুকও তেমন: নিজের কাছে নিজের মন নিচু বলেই সে মিথ্যা বলে। বাগাভীও প্রায় একই কথা বলেন। তাঁর মতে মিথ্যুক অর্থটা প্রথম অর্থের কাছাকাছি, কারণ মানুষ মিথ্যা বলে নিজের মনের হীনতা থেকেই। কুরতুবীতে বর্ণনাটির ঠিক পরেই ছোট্ট একটা বাক্য আছে: আর মিথ্যুক তো হীনই।"
+          },
+          {
+            "en": "So the two readings are not as far apart as they first look, and at-Tabari and al-Baghawi each build the bridge between them. Still, they are two readings. One puts weakness first and lets lying follow; the other names the lie and finds weakness underneath it. The Muyassar's paraphrase carries both in a row: much given to swearing, a liar, despised. Ibn Kathir (en) gives two words in brackets, liar or worthless person. This article names both sides and does not settle between them.",
+            "bn": "তাহলে দুটি অর্থ প্রথম দেখায় যতটা দূরের মনে হয়, ততটা নয়। তাবারী আর বাগাভী দুজনেই তাদের মাঝে সেতু বেঁধে দেন। তবু অর্থ দুটি আলাদাই থাকে। একটি আগে রাখে দুর্বলতা, মিথ্যা আসে তার পরে। অন্যটি আগে মিথ্যার নাম নেয়, তারপর তার নিচে খুঁজে পায় দুর্বলতা। মুয়াসসারের ব্যাখ্যায় দুটিই পরপর এসেছে: বেশি কসম খায়, মিথ্যুক, তুচ্ছ। ইবন কাসীর (ইংরেজি) বন্ধনীতে দুটি শব্দ দেন: মিথ্যুক, অথবা অপদার্থ লোক। এ লেখা দুই পক্ষের কথাই বলে, কোনোটির পক্ষে রায় দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "More Ways to Be Low",
+          "bn": "হীনতার আরও কয়েক রূপ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi gathers further glosses, and they widen the word in different directions. Al-Hasan and Qatada read it as al-mikthar fi ash-sharr, much given to evil; at-Tabari carries this from both men as well. Al-Kalbi says it is the wicked, the incapable. Others, left unnamed, say it means despised before Allah. Ibn Shajara says the abased. Ar-Rummani says the low, made so by how much vile conduct he does. Al-Baghawi's own first gloss sits among these: weak, despised.",
+            "bn": "কুরতুবী আরও কিছু ব্যাখ্যা জড়ো করেন, আর সেগুলো শব্দটাকে নানা দিকে ছড়িয়ে দেয়। হাসান আর কাতাদা একে পড়েন আল-মিকসার ফিশ-শার্র, মানে যে খুব বেশি মন্দ কাজ করে। তাবারীও এ কথা দুজনের কাছ থেকে এনেছেন। কালবী বলেন, মাহীন হলো পাপাচারী, অক্ষম লোক। নাম না নিয়ে কেউ কেউ বলেছেন, এর অর্থ আল্লাহর কাছে তুচ্ছ। ইবন শাজারা বলেন, লাঞ্ছিত। রুম্মানী বলেন, নিচু লোক, যে নিচে নেমেছে নিজের অজস্র জঘন্য কাজের কারণে। বাগাভীর নিজের প্রথম ব্যাখ্যাও এদের মধ্যেই পড়ে: দুর্বল, তুচ্ছ।"
+          },
+          {
+            "en": "These are not a single meaning in different words. Some describe what the man is in himself: weak, incapable, given to evil. Some describe where he stands: despised before Allah, abased, low. Ar-Rummani joins the two, since in his reading the man is low because of what he keeps doing. The reader does not need to pick a gloss to see what the verse says about obedience. Whichever gloss is taken, this is not someone whose lead a believer has any reason to follow.",
+            "bn": "এগুলো একই অর্থের ভিন্ন ভিন্ন শব্দ নয়। কিছু ব্যাখ্যা বলে লোকটা নিজে কেমন: দুর্বল, অক্ষম, মন্দে ডুবে থাকা। কিছু বলে তার অবস্থান কোথায়: আল্লাহর কাছে তুচ্ছ, লাঞ্ছিত, নিচু। রুম্মানী দুটিকে জুড়ে দেন। তাঁর ব্যাখ্যায় লোকটা নিচু, কারণ সে বারবার যা করে তা-ই তাকে নিচে নামায়। আনুগত্যের ব্যাপারে আয়াত কী বলছে, তা বুঝতে পাঠককে একটা অর্থ বেছে নিতে হবে না। যে ব্যাখ্যাই ধরা হোক, এমন লোকের পেছনে চলার কোনো কারণ একজন মুমিনের নেই।"
+          },
+          {
+            "en": "Al-Qurtubi also gives the word's build two ways. Mahin may be the pattern fa'il from mahana, which here means paucity, a paucity of judgement and discernment; al-Baghawi reports this build under 'it is said'. Or it may be fa'il standing for muf'al, so that mahin means muhan, a person made low. The first makes the lowness a lack in the man's own judgement. The second makes it something done to him. The commentators lay out both builds and leave the choice open.",
+            "bn": "শব্দটার গঠনও কুরতুবী দুইভাবে দেখান। মাহীন হতে পারে মাহানা থেকে ফাঈল ওজনের শব্দ, আর মাহানা এখানে মানে কমতি, বিচারবুদ্ধি আর ভালো-মন্দ চেনার কমতি। বাগাভী এই মতটা আনেন 'বলা হয়' কথাটি দিয়ে। অথবা এটা হতে পারে মুফআল অর্থে ফাঈল, তখন মাহীন মানে মুহান, যাকে নিচু করা হয়েছে। প্রথম অর্থে হীনতা লোকটার নিজের বিচারবুদ্ধির ঘাটতি। দ্বিতীয় অর্থে তা এমন কিছু, যা তার ওপর ঘটানো হয়েছে। তাফসীরকারেরা দুই গঠনই সামনে রাখেন, কোনোটা বেছে দেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said of Some, Meant for All",
+          "bn": "কয়েকজনকে নিয়ে, সবার জন্য"
+        },
+        "p": [
+          {
+            "en": "The sources also name the man in view, and they do not agree. Al-Qurtubi gives four candidates: al-Akhnas ibn Shariq, on the word of ash-Sha'bi, as-Suddi and Ibn Ishaq; al-Aswad ibn Abd Yaghuth or Abd ar-Rahman ibn al-Aswad, from Mujahid; al-Walid ibn al-Mughira, from Muqatil; and Abu Jahl ibn Hisham, from Ibn Abbas. Al-Baghawi reports al-Walid, then al-Aswad as another view, and al-Akhnas from Ata'. Ma'arif al-Qur'an names al-Walid through Ibn Jarir from Ibn Abbas. The article on 68:11 discusses the names, and this article chooses none.",
+            "bn": "লোকটা কে, সে বিষয়েও উৎসগুলো নাম দেয়, তবে এক নাম দেয় না। কুরতুবী চারটি নাম আনেন। শা'বী, সুদ্দী আর ইবন ইসহাকের মতে আখনাস ইবন শারীক। মুজাহিদের মতে আসওয়াদ ইবন আবদে ইয়াগূস, অথবা আবদুর রহমান ইবনুল আসওয়াদ। মুকাতিলের মতে ওয়ালীদ ইবনুল মুগীরা। আর ইবন আব্বাসের মতে আবু জাহল ইবন হিশাম। বাগাভী নিজে ওয়ালীদের নাম বর্ণনা করেন, আরেক মত হিসেবে আসওয়াদের, আর আতা থেকে আখনাসের। মাআরিফুল কুরআন ইবন জারীরের সূত্রে ইবন আব্বাস থেকে ওয়ালীদের নাম নেয়। নামগুলো নিয়ে আলোচনা আছে ৬৮:১১-এর লেখায়। এ লেখা কোনোটিই বেছে নেয় না।"
+          },
+          {
+            "en": "One detail touches this verse's own word. In Muqatil's report, as al-Qurtubi gives it, al-Walid offered the Prophet ﷺ wealth and swore to give it if he turned back from his religion. The Muyassar also names al-Walid, then adds that although these verses came down concerning some of the idolaters, they carry a warning to the Muslim against going along with whoever has these blameworthy traits. That sentence turns the verse from a portrait of an opponent toward the reader, and the rest of this article follows it there.",
+            "bn": "একটা খুঁটিনাটি এ আয়াতের নিজের শব্দের সঙ্গে জড়িয়ে আছে। কুরতুবী মুকাতিলের যে বর্ণনা আনেন, তাতে ওয়ালীদ নবী ﷺ-কে সম্পদের প্রস্তাব দিয়েছিল। সে কসম খেয়েছিল, তিনি নিজের দ্বীন থেকে ফিরে এলে সম্পদ দেবে। মুয়াসসারও ওয়ালীদের নাম নেয়। তারপর যোগ করে, এ আয়াতগুলো কয়েকজন মুশরিককে নিয়ে নাজিল হলেও এতে মুসলিমের জন্য সতর্কবার্তা আছে: এসব নিন্দনীয় গুণ যার মধ্যে আছে, তার সঙ্গে তাল মেলানো যাবে না। এই বাক্যটাই আয়াতকে এক প্রতিপক্ষের ছবি থেকে ঘুরিয়ে দেয় পাঠকের দিকে। এ লেখার বাকিটা সেই পথ ধরেই চলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Type, Not a Neighbour",
+          "bn": "একটা ধরন, কোনো প্রতিবেশী নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: a man, or a kind of man, who opposed the Prophet ﷺ, and whose oaths and lowness are part of why he was not to be obeyed. It licenses nothing against any living person or community. It gives no one the right to call a colleague, a rival or a public figure the hallaf mahin of 68:10. The word kull, every, names a type, not a person anyone may now point at.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি ঠিক ততটুকুই বর্ণনা করে, যতটুকু তার শব্দে আছে: এমন এক মানুষ, বা এক ধরনের মানুষ, যে নবী ﷺ-এর বিরোধিতা করেছিল, আর যার কসম আর হীনতা তাকে না মানার কারণের অংশ। কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো অনুমতি দেয় না। কোনো সহকর্মী, প্রতিদ্বন্দ্বী বা পরিচিত কোনো মুখকে ৬৮:১০-এর হাল্লাফ মাহীন বলে ডাকার অধিকার এটি কাউকে দেয় না। কুল্ল শব্দটি, মানে প্রত্যেক, একটা ধরন চেনায়। আজ কারও দিকে আঙুল তোলার মতো কোনো ব্যক্তিকে নয়।"
+          },
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to 68:10 itself. Ibn Kathir (en) treats 68:8 to 68:16 together and brings narrations under the verses that follow: some at 68:11 on talebearing, and one at 68:13 on the people of Paradise and of the Fire. They belong to those verses and are left there. The neighbouring traits of the passage are taken up on their own verses, and the article on 68:14 follows the wealth and sons that come after them.",
+            "bn": "এ আয়াতের জন্য সংগ্রহ করা কোনো তাফসীরই ৬৮:১০-এর সঙ্গে সরাসরি কোনো হাদীস জোড়ে না। ইবন কাসীর (ইংরেজি) ৬৮:৮ থেকে ৬৮:১৬ পর্যন্ত একসঙ্গে আলোচনা করেন, আর হাদীস আনেন পরের আয়াতগুলোর অধীনে। কয়েকটি ৬৮:১১-এ, চোগলখুরি নিয়ে। একটি ৬৮:১৩-এ, জান্নাতবাসী আর জাহান্নামবাসীদের নিয়ে। সেগুলো ওই আয়াতগুলোরই, তাই সেখানেই রেখে দেওয়া হলো। এই অংশের পাশের দোষগুলোর আলোচনা আছে যার যার আয়াতে। আর তার পরে আসা সম্পদ ও সন্তানের কথা নিয়ে চলে ৬৮:১৪-এর লেখা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before the Next Wallahi",
+          "bn": "পরের 'ওয়াল্লাহি' বলার আগে"
+        },
+        "p": [
+          {
+            "en": "The verse is addressed to the Prophet ﷺ, and it is about whom he should not obey. Read by a believer now, it asks two things. The first is about whom I follow. A person who swears readily and often can sound more certain than one who does not, and certainty persuades. Both readings of mahin, the weak and the lying, warn that the force of an oath says little about the worth of the one who takes it. A confident oath is no reason to follow anyone.",
+            "bn": "আয়াতের সম্বোধন নবী ﷺ-এর প্রতি, আর বিষয় হলো তিনি কার কথা মানবেন না। আজ একজন মুমিন যখন পড়েন, আয়াতটি তাঁর কাছে দুটি প্রশ্ন রাখে। প্রথমটি হলো, আমি কার পেছনে চলি। যে লোক সহজে আর ঘন ঘন কসম খায়, তাকে অনেক সময় যে খায় না তার চেয়ে বেশি নিশ্চিত শোনায়। আর নিশ্চিত সুর মানুষকে টানে। মাহীনের দুটি অর্থই, দুর্বল আর মিথ্যুক, সাবধান করে দেয়: কসমের জোর দেখে কসমকারীর দাম বোঝা যায় না। জোরালো কসম কারও পেছনে চলার কোনো কারণ নয়।"
+          },
+          {
+            "en": "The second question is about me. Ibn Kathir's description is of a man who uses Allah's names at every moment and out of their place. Many of us add by Allah to sentences that did not need it, to win an argument, close a sale or excuse a lateness. The verse does not call every such slip a sign of lying. It does make me ask why my plain word was not enough, and whether the habit is teaching the people around me to discount it.",
+            "bn": "দ্বিতীয় প্রশ্নটা আমাকে নিয়েই। ইবন কাসীর যে মানুষের ছবি আঁকেন, সে আল্লাহর নাম নেয় যখন-তখন, অস্থানে। আমরা অনেকেই এমন কথায় 'আল্লাহর কসম' জুড়ে দিই, যেখানে তার দরকার ছিল না। তর্কে জিততে, বিক্রি পাকা করতে, কিংবা দেরির অজুহাত দিতে। এমন প্রতিটি ফসকে যাওয়া কথাকে আয়াত মিথ্যার আলামত বলে না। তবে প্রশ্নটা তোলে: আমার সাদা কথা কেন যথেষ্ট হলো না? আর এই অভ্যাস কি চারপাশের মানুষকে শিখিয়ে দিচ্ছে আমার কথাকে কম দাম দিতে?"
+          },
+          {
+            "en": "As-Sa'di's reading ends on aspiration, himma: the low man has none for good and spends his will on the small wants of the self. That is the root to tend, more than the tongue. Someone whose aim is good has less to hide, and so less need of oaths to hide it. Guard your oaths, says 5:89. One way to guard them is to need them rarely, keeping my plain word true and keeping Allah's name for the moments that truly call for it.",
+            "bn": "সা'দীর ব্যাখ্যা শেষ হয় হিম্মতের কথায়। হীন মানুষের কল্যাণের দিকে কোনো আগ্রহ নেই, তার সব ইচ্ছা খরচ হয় নফসের ছোট ছোট চাওয়ায়। জিভের চেয়ে বেশি যত্ন দরকার এই শিকড়ের। যার লক্ষ্য কল্যাণ, তার লুকানোর কিছু কম, তাই কসমের আড়ালও তার কম লাগে। ৫:৮৯ বলে, তোমাদের কসমের হেফাজত করো। হেফাজতের একটা পথ হলো কসমের দরকারই কমিয়ে আনা: নিজের সাদা কথাকে সত্য রাখা, আর আল্লাহর নাম তুলে রাখা সেই মুহূর্তগুলোর জন্য, যখন সত্যিই তার দরকার।"
+          }
+        ]
+      }
+    ]
+  },
   "68:11": {
     "sections": [
       {

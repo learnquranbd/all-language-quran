@@ -56383,6 +56383,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Promise Allah to stay away from what He forbids, obey only in what is right, and trust that His forgiveness waits for whoever keeps returning.",
     "lessonBn": "আল্লাহ যা নিষেধ করেছেন তা থেকে দূরে থাকার অঙ্গীকার করুন, আনুগত্য করুন শুধু ভালো কাজে, আর ভরসা রাখুন যে বারবার ফিরে আসা মানুষের জন্য তাঁর ক্ষমা অপেক্ষা করে।"
+  },
+  "68:10": {
+    "reflectionEn": "Five words, and the first stroke of a portrait. The Prophet ﷺ has just been told not to obey the deniers, who wished he would soften so that they might soften too. Now the refusal narrows to a type: everyone quick to swear, and mahin, a word read as weak, as lying, and as low. Why would anyone swear so often? Perhaps because his plain word no longer carries weight, so he borrows Allah's name to hold it up. The verse names a type, not a neighbour to point at. It is a mirror. How often do my sentences need an oath before anyone believes them, and whose easy oaths have I let lead me?",
+    "reflectionBn": "পাঁচটি শব্দ, আর একটা ছবির প্রথম রেখা। নবী ﷺ-কে এইমাত্র বলা হয়েছে মিথ্যারোপকারীদের কথা না মানতে। তারা চাইত, তিনি একটু নরম হলে তারাও নরম হবে। এবার নিষেধটা এসে ঠেকে এক ধরনের মানুষে: যে কথায় কথায় কসম খায়, আর যে মাহীন। শব্দটার অর্থ কেউ করেছেন দুর্বল, কেউ মিথ্যুক, কেউ হীন। মানুষ এত কসম খায় কেন? হয়তো তার সাদা কথার আর কোনো ওজন নেই, তাই কথাটা দাঁড় করাতে সে আল্লাহর নাম ধার করে। আয়াতটি চেনায় একটা ধরন, আঙুল তোলার মতো কোনো প্রতিবেশীকে নয়। এ এক আয়না। আমার কথা বিশ্বাস করাতে কতবার কসম লাগে? আর কার অনায়াস কসম আমাকে পথ দেখিয়ে নিয়ে গেছে?",
+    "pointsEn": [
+      "When did I last add 'by Allah' to something that did not need it, and what was I trying to cover?",
+      "Is my plain yes or no trusted, or do people wait for me to swear before they believe me?",
+      "Whose confident oaths have I let decide what I do, without asking whether they were true?",
+      "When I want to be believed, do I reach for a stronger oath or for a better record?",
+      "Where does my effort go most days: toward some good, or toward the small wants of the self?"
+    ],
+    "pointsBn": [
+      "শেষ কবে এমন কথায় 'আল্লাহর কসম' জুড়ে দিয়েছি, যেখানে তার দরকারই ছিল না? তখন আসলে কী ঢাকতে চাইছিলাম?",
+      "আমার সাধারণ হ্যাঁ বা না কি মানুষ বিশ্বাস করে, নাকি কসম না খাওয়া পর্যন্ত তারা অপেক্ষা করে?",
+      "কার জোরালো কসম শুনে আমি কাজ ঠিক করেছি, অথচ কসমগুলো সত্য ছিল কি না একবারও জিজ্ঞেস করিনি?",
+      "বিশ্বাস পেতে চাইলে আমি কোনটা খুঁজি: আরও কড়া একটা কসম, নাকি আরও ভালো একটা আমলনামা?",
+      "বেশির ভাগ দিন আমার চেষ্টা যায় কোন দিকে: কোনো কল্যাণের দিকে, নাকি নফসের ছোট ছোট চাওয়ার দিকে?"
+    ],
+    "lessonEn": "Let your plain word be enough to be believed, keep Allah's name for oaths that truly need it, and never let anyone's ready swearing decide whom you follow.",
+    "lessonBn": "আপনার সাদা কথাই যেন বিশ্বাসের জন্য যথেষ্ট হয়। আল্লাহর নাম রাখুন সেই কসমের জন্য, যার সত্যিই দরকার। আর কারও অনায়াস কসম যেন ঠিক না করে দেয়, আপনি কার পেছনে চলবেন।"
   }
 };
 
