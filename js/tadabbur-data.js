@@ -54329,6 +54329,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not let knowing a surah's name stand in for knowing the surah: leave what is withheld with Allah, and give your attention to the signs He made plain.",
     "lessonBn": "সূরার নাম জানাকে সূরা চেনা ভেবে বসবেন না। যা গোপন রাখা হয়েছে তা আল্লাহর কাছে সোপর্দ করুন, আর তিনি যে নিদর্শনগুলো স্পষ্ট করেছেন, সেদিকে মনোযোগ দিন।"
+  },
+  "50:18": {
+    "reflectionEn": "Eight Arabic words, and the verb in the middle of them is the one used for spitting food out of the mouth. A word, once it leaves, is out. It cannot be swallowed back. And the verse says that whatever comes out, a watcher is with it, ready. Some read this as every word, even the groan of a sick man; others as only the words that carry reward or sin. Either way, nothing I say slips past unseen. That is not meant to make me silent. A single good word can carry further than I ever imagined, and so can a careless one. So before the next sentence leaves my mouth, I can ask a plain question: would I be glad to find this one written?",
+    "reflectionBn": "আরবিতে আটটি শব্দ। মাঝখানের ক্রিয়াটি সেই শব্দ, যা দিয়ে মুখ থেকে খাবার ফেলে দেওয়া বোঝায়। কথা একবার বেরিয়ে গেলে বেরিয়েই গেল, আর গিলে ফেরানো যায় না। আয়াত বলছে, যা-ই বের হোক, তার কাছে একজন প্রহরী হাজির, প্রস্তুত। কেউ বুঝেছেন প্রতিটি কথাই লেখা হয়, অসুস্থ মানুষের কাতরানিও। কেউ বুঝেছেন শুধু সেই কথা, যাতে নেকি বা গুনাহ আছে। যেভাবেই বুঝি, আমার মুখের কোনো কথা অদেখা থেকে যায় না। এর উদ্দেশ্য আমাকে বোবা বানানো নয়। একটা ভালো কথা আমার ধারণার চেয়ে অনেক দূর পৌঁছাতে পারে, একটা বেখেয়াল কথাও তাই। তাই পরের বাক্যটা মুখ থেকে বের হওয়ার আগে নিজেকে সোজা একটা প্রশ্ন করা যায়: এটা লেখা অবস্থায় পেলে আমি কি খুশি হব?",
+    "pointsEn": [
+      "Which words did I say today that I would rather not find written, and which would I be glad to see?",
+      "When I speak in anger or in jest, do I remember that the word is already out and cannot be pulled back?",
+      "Is there a good word I have been holding back, a thanks, an apology or a piece of sound advice, that I could say today?",
+      "When I notice I have said something wrong, how quickly do I turn to asking Allah's forgiveness?",
+      "Do I measure my speech by how it sounds to people, or by how it will read on that page?"
+    ],
+    "pointsBn": [
+      "আজ মুখ থেকে কোন কথাগুলো বেরিয়েছে, যা লেখা অবস্থায় দেখতে চাই না? আর কোনগুলো দেখে খুশি হব?",
+      "রাগের মাথায় বা ঠাট্টার ছলে কথা বলার সময় কি মনে থাকে যে কথাটা বেরিয়ে গেছে, আর ফেরানো যাবে না?",
+      "শুকরিয়া, ক্ষমা চাওয়া বা ভালো কোনো পরামর্শ, এমন কোনো ভালো কথা কি আটকে রেখেছি, যা আজই বলা যায়?",
+      "ভুল কিছু বলে ফেলেছি টের পেলে কত তাড়াতাড়ি আল্লাহর কাছে ইস্তিগফার করি?",
+      "নিজের কথা আমি কী দিয়ে মাপি: মানুষের কানে কেমন শোনাল, নাকি সেই পাতায় কেমন দেখাবে?"
+    ],
+    "lessonEn": "Every word that leaves your mouth has a ready witness; weigh it before you speak, and do not let any good word go unsaid.",
+    "lessonBn": "মুখ থেকে বের হওয়া প্রতিটি কথার একজন প্রস্তুত সাক্ষী আছে। বলার আগে কথাটা মেপে নিন, আর কোনো ভালো কথা না বলে রেখে দেবেন না।"
   }
 };
 

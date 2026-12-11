@@ -915,6 +915,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "50:18": {
+    "sections": [
+      {
+        "h": {
+          "en": "Eight Words After the Receivers",
+          "bn": "দুই গ্রহণকারীর পরে আটটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Ma yalfizu min qawlin illa ladayhi raqibun 'atid: he utters no word except that with him is a watcher, ready. In Arabic it is eight words. The sentence began two verses earlier, at 50:16, where Allah says He knows what a person's soul whispers to him and is nearer to him than his jugular vein. 50:17 then places the two receivers, seated on the right and on the left. This verse narrows the lens from the whole person to what leaves him: his speech. After it come the stupor of death (50:19), the Horn (50:20) and the companion's ready record (50:23).",
+            "bn": "মা ইয়ালফিযু মিন কাওলিন ইল্লা লাদাইহি রাকীবুন আতীদ: সে যে কথাই উচ্চারণ করে, তার কাছে একজন প্রহরী হাজির থাকে, প্রস্তুত। আরবিতে আটটি শব্দ। বাক্যটা শুরু হয়েছিল দুই আয়াত আগে, ৫০:১৬-এ। সেখানে আল্লাহ বলেছেন, মানুষের মন তাকে কী কুমন্ত্রণা দেয় তা তিনি জানেন, আর তিনি তার গলার শিরার চেয়েও কাছে। ৫০:১৭ এরপর দুই গ্রহণকারীকে বসিয়ে দেয় ডানে আর বামে। এই আয়াত চোখটা গোটা মানুষ থেকে সরিয়ে আনে তার ভেতর থেকে যা বেরিয়ে আসে সেদিকে: তার কথা। এরপর আসে মৃত্যুর যন্ত্রণা (৫০:১৯), শিঙ্গা (৫০:২০) আর সঙ্গীর প্রস্তুত আমলনামা (৫০:২৩)।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Cast Out Like a Mouthful",
+          "bn": "মুখ থেকে ফেলে দেওয়া গ্রাস"
+        },
+        "p": [
+          {
+            "en": "The verb is yalfizu, from the root l-f-z. Al-Qurtubi explains that it is taken from lafz at-ta'am, the casting of food out of the mouth. Al-Baghawi says the same in his own words: he speaks a word and yalfizuhu, that is, throws it from his mouth. The image is physical. A word is not imagined here as a thought that drifts away, but as something that has left the body, the way a mouthful does once it has been spat out. It is now outside, where it can be seen and taken hold of.",
+            "bn": "ক্রিয়াটি ইয়ালফিযু, ল-ফ-য ধাতু থেকে। কুরতুবী বলেন, শব্দটি এসেছে লাফযুত তাআম থেকে, অর্থাৎ মুখ থেকে খাবার বের করে ফেলা। বাগাভী নিজের ভাষায় একই কথা বলেন: সে কথা বলে আর তা ছুড়ে ফেলে, মানে মুখ থেকে বের করে দেয়। ছবিটা শরীরী। এখানে কথাকে ভাবা হয়নি এমন চিন্তা হিসেবে, যা ভেসে মিলিয়ে যায়। কথা যেন শরীর ছেড়ে বেরিয়ে যাওয়া জিনিস, মুখ থেকে ফেলে দেওয়া গ্রাসের মতো। এখন তা বাইরে, যেখানে তাকে দেখা যায়, ধরা যায়।"
+          },
+          {
+            "en": "Min qawlin, of any word, keeps the net wide. Ibn Kathir glosses it as he does not speak a single word, kalimah, and at-Tabari as whatever word a person utters and speaks. Al-Muyassar gives the plain sense in one line: whatever a person says, there is an angel with him who watches his speech and writes it, present and prepared for that. Set beside 50:16, the contrast is clear. There the whisper of the soul was known to Allah; here the word that has left the mouth is met by a recorder.",
+            "bn": "মিন কাওলিন, অর্থাৎ যেকোনো কথা, জালটাকে চওড়া রাখে। ইবন কাসীর এর ব্যাখ্যা করেন: সে একটি শব্দও উচ্চারণ করে না। তাবারী বলেন: মানুষ যে কথাই মুখে আনে ও বলে। মুয়াসসার এক লাইনে সরল অর্থটা দেয়: মানুষ যা-ই বলে, তার কাছে একজন ফেরেশতা থাকেন, যিনি তার কথার উপর নজর রাখেন ও লেখেন, সে কাজের জন্য হাজির ও প্রস্তুত। ৫০:১৬-এর পাশে রাখলে পার্থক্যটা পরিষ্কার হয়। সেখানে মনের কুমন্ত্রণা আল্লাহর জানা ছিল। এখানে মুখ থেকে বেরিয়ে যাওয়া কথাকে গ্রহণ করছে একজন লেখক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Follower, Keeper and Witness",
+          "bn": "অনুসরণকারী, সংরক্ষক, সাক্ষী"
+        },
+        "p": [
+          {
+            "en": "Raqib is the first of the two closing words. Al-Qurtubi lists three ways of reading it. It is he who follows a person's affairs; it is the guardian or keeper, al-hafiz, which he attributes to as-Suddi; and it is the witness, which he attributes to ad-Dahhak. At-Tabari and al-Baghawi both gloss it as hafiz, a keeper who preserves what is said. As-Sa'di puts it as a watcher over him. The three readings are not rivals: whoever follows the words keeps them, and whoever keeps them can testify.",
+            "bn": "শেষের দুটি শব্দের প্রথমটি রাকীব। কুরতুবী এটি পড়ার তিনটি দিক উল্লেখ করেন। এক, যে মানুষের কাজকর্মের পিছু পিছু থাকে। দুই, রক্ষক বা সংরক্ষক, আল-হাফিয, এ মত তিনি সুদ্দীর নামে বলেন। তিন, সাক্ষী, এ মত দাহহাকের। তাবারী ও বাগাভী দুজনেই এর অর্থ করেন হাফিয, যে বলা কথা সংরক্ষণ করে। সা'দী বলেন: যে তার উপর নজর রাখে। তিনটি অর্থ পরস্পরবিরোধী নয়। যে কথার পিছু নেয়, সে-ই তা সংরক্ষণ করে, আর যে সংরক্ষণ করে, সে-ই সাক্ষ্য দিতে পারে।"
+          },
+          {
+            "en": "'Atid also has two readings in al-Qurtubi: present and never absent, or a keeper made ready either for keeping or for witness. He cites al-Jawhari that al-'atid is the thing present and prepared, and the verb a'tadat in 12:31, where a banquet was made ready. His own judgement is that all of it returns to the sense of presence, and he quotes a line of poetry to show it. At-Tabari gives mu'add, prepared; al-Baghawi, present wherever the person is; as-Sa'di, present to his state. The same word closes 50:23, where the record itself is presented as 'atid.",
+            "bn": "আতীদ শব্দেরও কুরতুবীর কাছে দুটি অর্থ: যে হাজির থাকে, কখনো অনুপস্থিত হয় না; অথবা সংরক্ষক, যাকে প্রস্তুত রাখা হয়েছে হয় হেফাজতের জন্য, নয়তো সাক্ষ্যের জন্য। তিনি জাওহারীর উদ্ধৃতি দেন: আল-আতীদ মানে হাজির ও প্রস্তুত জিনিস। সঙ্গে আনেন ১২:৩১-এর আ'তাদাত ক্রিয়া, যেখানে ভোজের আসন প্রস্তুত করা হয়েছিল। তাঁর নিজের মত, সব অর্থই শেষ পর্যন্ত উপস্থিতির দিকে ফেরে, আর তা দেখাতে তিনি একটি কবিতার লাইন উদ্ধৃত করেন। তাবারী বলেন মুআদ্দ, প্রস্তুত। বাগাভী বলেন, মানুষ যেখানেই থাকুক, সে হাজির। সা'দী বলেন, তার অবস্থার কাছে হাজির। একই শব্দে শেষ হয় ৫০:২৩, যেখানে খোদ আমলনামাকেই আতীদ বলে পেশ করা হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Word, or Only the Weighty",
+          "bn": "সব কথা, নাকি শুধু ভারী কথা"
+        },
+        "p": [
+          {
+            "en": "How much does the watcher write? The early commentators split into two camps, and the tafsirs keep both. On one side, every word. At-Tabari reports al-Hasan and Qatada: nothing a person speaks but it is written against him. Ibn Zayd, also in at-Tabari, says that Allah placed with him one who writes everything he utters. Al-Qurtubi relays Abu l-Jawza' and Mujahid that everything is written against a person, even his groaning in illness, and al-Baghawi has the same from Mujahid.",
+            "bn": "প্রহরী কতটুকু লেখেন? প্রথম যুগের তাফসীরকারেরা দুই দলে ভাগ হয়ে যান, আর তাফসীরগ্রন্থগুলো দুটো মতই ধরে রেখেছে। এক দিকে, প্রতিটি কথা। তাবারী হাসান বসরী ও কাতাদার মত আনেন: মানুষ যা-ই বলে, তা তার নামে লেখা হয়। তাবারীতেই ইবন যায়দ বলেন, আল্লাহ তার সঙ্গে এমন একজনকে রেখেছেন, যে তার মুখের প্রতিটি কথা লেখে। কুরতুবী আবুল জাওযা ও মুজাহিদের কথা আনেন: মানুষের সবকিছুই লেখা হয়, অসুখে তার কাতরানি পর্যন্ত। বাগাভীতেও মুজাহিদ থেকে একই কথা আছে।"
+          },
+          {
+            "en": "On the other side, only what counts. 'Ikrima, as at-Tabari, al-Qurtubi and al-Baghawi all report him, held that the two write only what brings reward or sin, the good and the evil. Ibn Kathir names Ibn 'Abbas for this second view, and Ma'arif al-Qur'an follows him in doing so. Ibn Kathir then gives his own weighing: the apparent sense of the verse is the first view, because its words are general, he utters no word at all except that a watcher is with him. Ma'arif records that preference too.",
+            "bn": "অন্য দিকে, শুধু যা হিসাবে ধরা হয়। ইকরিমার মত, তাবারী, কুরতুবী ও বাগাভী তিনজনেই যা উল্লেখ করেন: দুই ফেরেশতা শুধু সেটুকুই লেখেন, যাতে সওয়াব বা গুনাহ আছে, ভালো বা মন্দ। ইবন কাসীর এ দ্বিতীয় মতের সঙ্গে ইবন আব্বাস (রাঃ)-এর নাম জোড়েন, মাআরিফুল কুরআনও তাঁর অনুসরণে তাই বলে। এরপর ইবন কাসীর নিজের বিচার দেন। তাঁর মতে আয়াতের বাহ্যিক অর্থ প্রথম মতের পক্ষে, কারণ শব্দগুলো ব্যাপক: সে কোনো কথাই বলে না, যার কাছে প্রহরী নেই। মাআরিফুল কুরআনও তাঁর এ পছন্দ উল্লেখ করেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Written, Then Sifted on Thursday",
+          "bn": "লেখা হয়, বৃহস্পতিবার বাছাই"
+        },
+        "p": [
+          {
+            "en": "A third report brings the two together. Ibn Kathir relays it from 'Ali ibn Abi Talha, from Ibn 'Abbas: everything a person says is written, good or evil, so that even his saying I ate, I drank, I went, I came, I saw is written. Then on Thursday his words and deeds are presented, and what in it was good or evil is confirmed, and the rest is thrown aside. Ibn 'Abbas connects this to 13:39: Allah erases what He wills and confirms, and with Him is the Mother of the Book.",
+            "bn": "তৃতীয় একটি বর্ণনা দুই মতকে এক জায়গায় আনে। ইবন কাসীর তা আনেন আলী ইবন আবী তালহা থেকে, তিনি ইবন আব্বাস (রাঃ) থেকে। মানুষ যা বলে, ভালো হোক বা মন্দ, সবই লেখা হয়, এমনকি তার এই কথাটুকুও: খেলাম, পান করলাম, গেলাম, এলাম, দেখলাম। তারপর বৃহস্পতিবারে তার কথা ও কাজ পেশ করা হয়। এর মধ্যে যা ভালো বা মন্দ, তা বহাল রাখা হয়, আর বাকিটা ফেলে দেওয়া হয়। ইবন আব্বাস (রাঃ) একে মেলান ১৩:৩৯-এর সঙ্গে: আল্লাহ যা চান মুছে দেন, যা চান বহাল রাখেন, আর তাঁর কাছেই রয়েছে মূল কিতাব।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an presents this report as the way both views can be accommodated: first all is recorded, then only what bears on reward or sin is kept. Its English names the narrator as Abu Talhah, but Ibn Kathir's Arabic, which it is following, has 'Ali ibn Abi Talha. Al-Qurtubi carries a similar idea under the word qila, it has been said: all that a person speaks is written, and at the end of the day the merely permissible is erased, such as go, sit, eat, which carries neither reward nor burden.",
+            "bn": "মাআরিফুল কুরআন এ বর্ণনাকে দুই মতের মধ্যে সমন্বয়ের পথ হিসেবে দেখায়: আগে সবকিছু লেখা হয়, তারপর শুধু সওয়াব বা গুনাহের সঙ্গে যুক্ত কথাগুলো রাখা হয়। এর ইংরেজি পাঠে বর্ণনাকারীর নাম এসেছে আবু তালহা, কিন্তু যে ইবন কাসীরকে এটি অনুসরণ করছে, তাঁর আরবি পাঠে আছে আলী ইবন আবী তালহা। কুরতুবী 'বলা হয়েছে' কথাটি দিয়ে কাছাকাছি একটি ধারণা আনেন। মানুষ যা বলে সবই লেখা হয়, আর দিনের শেষে নিছক মুবাহ কথাগুলো মুছে ফেলা হয়, যেমন: চলো, বসো, খাও, যাতে সওয়াবও নেই, গুনাহও নেই।"
+          },
+          {
+            "en": "Ibn Kathir closes his comment with a story introduced only by it is mentioned, about Imam Ahmad and groaning during his illness. It comes without a chain, so it is noted here and nothing is built on it. What the reconciling report does offer is a measure of relief. The ordinary talk of a day, asking for water or saying where one is going, is not a sin to be anxious about. The weight falls on the words that carry good or harm, and those are kept.",
+            "bn": "ইবন কাসীর তাঁর আলোচনা শেষ করেন একটি ঘটনা দিয়ে, যার শুরুতে শুধু আছে 'উল্লেখ করা হয়'। ঘটনাটা ইমাম আহমাদ আর তাঁর অসুখের সময়ের কাতরানি নিয়ে। এর কোনো সনদ দেওয়া হয়নি, তাই এখানে শুধু উল্লেখ রইল, এর উপর কিছু দাঁড় করানো হলো না। সমন্বয়ের বর্ণনাটি বরং কিছুটা স্বস্তি দেয়। দিনের সাধারণ কথাবার্তা, পানি চাওয়া বা কোথায় যাচ্ছি তা বলা, এমন গুনাহ নয় যা নিয়ে দুশ্চিন্তা করতে হবে। ভার পড়ে সেই কথাগুলোর উপর, যাতে কল্যাণ বা ক্ষতি আছে। সেগুলো রেখে দেওয়া হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Knowing Where It Reaches",
+          "bn": "কোথায় পৌঁছায়, জানা নেই"
+        },
+        "p": [
+          {
+            "en": "Under this verse Ibn Kathir cites a hadith of Bilal ibn al-Harith al-Muzani, from Imam Ahmad, and notes that at-Tirmidhi, an-Nasa'i and Ibn Majah also collected it. In Jami' at-Tirmidhi (2319) the Prophet ﷺ says: 'Indeed one of you says a statement pleasing to Allah, not realizing that you have achieved what you have achieved. Then for it, Allah writes for him His pleasure until the Day of Meeting Him. And one of you says a statement angering Allah, not realizing that you have achieved what you have achieved. Then for it, Allah writes for him His anger until the Day of Meeting with Him.'",
+            "bn": "এ আয়াতের আলোচনায় ইবন কাসীর ইমাম আহমাদ থেকে বিলাল ইবনুল হারিস আল-মুযানী (রাঃ)-এর একটি হাদীস আনেন, আর জানান যে তিরমিযী, নাসাঈ ও ইবন মাজাহও তা সংকলন করেছেন। জামে তিরমিযীতে (২৩১৯) নবী ﷺ বলেন: 'তোমাদের কেউ আল্লাহর সন্তুষ্টির এমন কথা বলে, যা কতদূর পৌঁছাবে সে ধারণাও করে না। অথচ সে কারণে আল্লাহ তার জন্য তাঁর সাথে সাক্ষাতের দিন পর্যন্ত নিজের সন্তুষ্টি লিখে দেন। আর তোমাদের কেউ আল্লাহর অসন্তুষ্টির এমন কথা বলে, যা কতদূর পৌঁছাবে সে ধারণাও করে না। অথচ সে কারণে আল্লাহ তার বিরুদ্ধে তাঁর সাথে সাক্ষাতের দিন পর্যন্ত নিজের অসন্তুষ্টি লিখে দেন।' (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "At-Tirmidhi grades it hasan sahih and adds that there is a report on the topic from Umm Habiba. Ibn Kathir also mentions a witness to it in the Sahih, without quoting it. Under Ahmad's chain, the narrator 'Alqama used to say, as Ibn Kathir's English renders it, 'How many words did I not utter because of the Hadith that Bilal bin Al-Harith narrated.' In Ibn Majah (3969), where Ibn Majah himself gives no grading, 'Alqama ibn Waqqas tells the hadith to a man of standing who visited the rulers and spoke before them, and says he had himself held back words because of it.",
+            "bn": "তিরমিযী একে হাসান সহীহ বলেছেন, আর যোগ করেছেন যে এ বিষয়ে উম্মে হাবীবা (রাঃ) থেকেও বর্ণনা আছে। ইবন কাসীর সহীহ গ্রন্থে এর একটি সমর্থক বর্ণনার কথাও বলেন, তবে তা উদ্ধৃত করেন না। আহমাদের সনদে বর্ণনাকারী আলকামা বলতেন, ইবন কাসীরের ইংরেজি পাঠ অনুযায়ী: 'বিলাল ইবনুল হারিসের বর্ণিত হাদীসের কারণে কত কথাই না আমি মুখে আনিনি!' (আমাদের অনুবাদ) ইবন মাজাহর (৩৯৬৯) বর্ণনায়, যেখানে ইবন মাজাহ নিজে কোনো মান উল্লেখ করেননি, আলকামা ইবন ওয়াক্কাস হাদীসটি শোনান এমন এক সম্মানিত ব্যক্তিকে, যিনি শাসকদের কাছে যাতায়াত করতেন আর তাদের সামনে কথা বলতেন। সঙ্গে জানান, এ হাদীসের কারণে তিনি নিজেও অনেক কথা বলা থেকে বিরত থেকেছেন।"
+          },
+          {
+            "en": "The hadith sits naturally beside the verse. The verse says a watcher is ready at every word; the hadith says the speaker often has no idea how far a word will carry. Both halves matter. A word of Allah's pleasure, said lightly and soon forgotten, may be written for a person until he meets his Lord, and so may a careless word of the opposite kind. 'Alqama did not take this as a reason to stop speaking, but as a reason to weigh what he said, above all in the presence of power.",
+            "bn": "হাদীসটি আয়াতের পাশে স্বাভাবিকভাবেই বসে যায়। আয়াত বলে, প্রতিটি কথার কাছে প্রহরী প্রস্তুত। হাদীস বলে, যে বলছে সে প্রায়ই জানে না কথাটা কতদূর যাবে। দুটো দিকই জরুরি। আল্লাহর সন্তুষ্টির একটা কথা, হালকাভাবে বলা আর তাড়াতাড়ি ভুলে যাওয়া, রবের সাথে সাক্ষাৎ পর্যন্ত তার নামে লেখা থাকতে পারে। উল্টো দিকের একটা বেখেয়াল কথাও তাই। আলকামা একে কথা বন্ধ করার কারণ হিসেবে নেননি। নিয়েছেন কথা মেপে বলার কারণ হিসেবে, বিশেষ করে ক্ষমতাবানদের সামনে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hold Off, Perhaps He Repents",
+          "bn": "থামো, হয়তো সে তওবা করবে"
+        },
+        "p": [
+          {
+            "en": "Several early figures describe a pause between the slip and the writing. Ibn Kathir relays from al-Ahnaf ibn Qays, through Ibn Abi Hatim, that the companion of the right writes the good and is set in command over the companion of the left. When the servant commits a wrong, he tells him: hold. If the servant asks Allah's forgiveness, he forbids him to write it; if he refuses, it is written. At-Tabari has Ibrahim at-Taymi: the companion of the right says to the other, hold off, perhaps he will repent.",
+            "bn": "প্রথম যুগের কয়েকজন ভুল হওয়া আর লেখার মাঝখানে একটা বিরতির কথা বলেন। ইবন কাসীর ইবন আবী হাতিমের সূত্রে আহনাফ ইবন কায়স থেকে আনেন: ডান দিকের সঙ্গী ভালো লেখেন, আর তাঁকে বাম দিকের সঙ্গীর উপর আমীর বানানো হয়েছে। বান্দা কোনো ভুল করলে তিনি তাঁকে বলেন: থামো। বান্দা আল্লাহর কাছে ইস্তিগফার করলে তিনি তা লিখতে নিষেধ করেন। আর সে অস্বীকার করলে তা লেখা হয়। তাবারীতে ইবরাহীম তাইমীর কথা আছে: ডান দিকের সঙ্গী অন্যজনকে বলেন, থামো, হয়তো সে তওবা করবে।"
+          },
+          {
+            "en": "Sufyan, in at-Tabari, says it reached him that the writer of good deeds is in command over the writer of bad ones, and when a person sins he says: do not hurry, perhaps he will seek forgiveness. These are their own sayings, not words of the Prophet ﷺ. Some commentators also relay reports raised to him on this theme: al-Baghawi one from Abu Umama through ath-Tha'labi's chain, and al-Qurtubi others, one of which he himself calls gharib. None is graded sound there, so none is quoted here.",
+            "bn": "তাবারীতে সুফিয়ান বলেন, তাঁর কাছে খবর পৌঁছেছে যে নেকি-লেখক গুনাহ-লেখকের উপর আমীর। মানুষ গুনাহ করলে তিনি বলেন: তাড়াহুড়া কোরো না, হয়তো সে ইস্তিগফার করবে। এগুলো তাঁদের নিজেদের কথা, নবী ﷺ-এর বাণী নয়। কয়েকজন তাফসীরকার এ বিষয়ে নবী ﷺ পর্যন্ত পৌঁছানো কিছু বর্ণনাও আনেন। বাগাভী আনেন সা'লাবীর সনদে আবু উমামা (রাঃ) থেকে একটি, আর কুরতুবী আনেন আরও কয়েকটি, যার একটিকে তিনি নিজেই গরীব বলেছেন। সেখানে কোনোটিকেই সহীহ বলা হয়নি, তাই এখানে কোনোটিই উদ্ধৃত করা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Page Spread Out for You",
+          "bn": "আপনার জন্য বিছানো পাতা"
+        },
+        "p": [
+          {
+            "en": "Al-Hasan al-Basri recited 50:17 and then addressed his listeners, in words that at-Tabari and Ibn Kathir both preserve. Son of Adam, a page has been spread out for you, and two noble angels have been put in charge of you, one on your right and one on your left. The one on your right keeps your good deeds and the one on your left keeps your bad deeds. So do what you will, little or much, until, when you die, your page is folded.",
+            "bn": "হাসান বসরী ৫০:১৭ তিলাওয়াত করে শ্রোতাদের উদ্দেশে যা বলেছিলেন, তাবারী ও ইবন কাসীর দুজনেই তা সংরক্ষণ করেছেন। হে আদম সন্তান, তোমার জন্য একটি পাতা বিছিয়ে দেওয়া হয়েছে, আর তোমার উপর নিযুক্ত করা হয়েছে দুজন সম্মানিত ফেরেশতা, একজন তোমার ডানে, অন্যজন বামে। ডানেরজন তোমার নেকিগুলো সংরক্ষণ করেন, বামেরজন তোমার গুনাহগুলো। তাই যা খুশি করো, কম বা বেশি। শেষে যখন তুমি মারা যাবে, তোমার পাতা গুটিয়ে নেওয়া হবে।"
+          },
+          {
+            "en": "It is placed on your neck, with you in your grave, until you come out on the Day of Resurrection. At that point, he says, come the words of 17:13 and 17:14: every person's fate has been fastened to his neck, and a book will be brought out for him which he will find spread open; read your book; sufficient is your own self against you this Day as accountant. Al-Hasan then adds his own verdict: by Allah, He who made you the reckoner of your own self has dealt with you justly.",
+            "bn": "তারপর তা তোমার গলায় বেঁধে দেওয়া হবে, কবরে তোমার সঙ্গেই থাকবে, যতক্ষণ না কিয়ামতের দিন তুমি বের হও। তিনি বলেন, তখনই আসবে ১৭:১৩ ও ১৭:১৪-এর কথা: প্রত্যেক মানুষের ভাগ্য তার গলায় জুড়ে দেওয়া হয়েছে, আর তার জন্য বের করা হবে এক কিতাব, যা সে খোলা অবস্থায় পাবে। তোমার কিতাব পড়ো, আজ তোমার হিসাব নেওয়ার জন্য তুমি নিজেই যথেষ্ট। এরপর হাসান বসরী নিজের রায় জুড়ে দেন: আল্লাহর কসম, যিনি তোমাকে তোমার নিজের হিসাবরক্ষক বানিয়েছেন, তিনি তোমার প্রতি ন্যায়বিচারই করেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before the Next Sentence",
+          "bn": "পরের বাক্যের আগে"
+        },
+        "p": [
+          {
+            "en": "The verse does not ask for silence. It asks for presence of mind, since the watcher is present. Before speaking, a simple test helps: is this word one I would be glad to find written? Much of what we regret is said in anger, in mockery, in passing on what we heard about someone, or in a promise made too easily. Much of what we fail to say is small and good: a word of thanks, an apology, advice given sincerely, a remembrance of Allah when the tongue is idle.",
+            "bn": "আয়াতটি চুপ থাকতে বলে না। বলে সজাগ থাকতে, কারণ প্রহরী হাজির। কথা বলার আগে একটা সহজ পরীক্ষা কাজে দেয়: এ কথাটা লেখা অবস্থায় পেলে আমি কি খুশি হব? যে কথার জন্য আমরা পরে আফসোস করি, তার বেশিরভাগ বেরোয় রাগে, ঠাট্টায়, কারও সম্পর্কে শোনা কথা ছড়াতে গিয়ে, কিংবা খুব সহজে দেওয়া ওয়াদায়। আর যা বলা হয়ে ওঠে না, তার বেশিরভাগ ছোট আর ভালো: একটা শুকরিয়া, ক্ষমা চাওয়া, আন্তরিক পরামর্শ, জিহ্বা অলস থাকলে আল্লাহর জিকির।"
+          },
+          {
+            "en": "Bilal's hadith turns both lists into something serious. The careless word may travel further than its speaker meant, and so may the good one. The scholars' difference about everyday talk need not trouble anyone, because on every view the words that carry good or harm are kept. And the early counsel about the pause before writing leaves a door in plain sight: when a word has gone wrong, ask forgiveness while the page is still open. The next sentence has not yet been spoken; it can still be one worth keeping.",
+            "bn": "বিলাল (রাঃ)-এর হাদীস দুটো তালিকাকেই গুরুতর করে তোলে। বেখেয়ালে বলা কথা বক্তার ইচ্ছার চেয়ে দূরে যেতে পারে, ভালো কথাও তাই। রোজকার কথাবার্তা নিয়ে আলেমদের মতভেদে কারও দুশ্চিন্তার কারণ নেই, কারণ সব মতেই কল্যাণ বা ক্ষতির কথাগুলো রেখে দেওয়া হয়। আর লেখার আগে বিরতি নিয়ে প্রথম যুগের সেই পরামর্শ একটা দরজা চোখের সামনে খোলা রাখে: কোনো কথা ভুল হয়ে গেলে পাতা খোলা থাকতেই ইস্তিগফার করুন। পরের বাক্যটা এখনো বলা হয়নি। সেটা এখনো রেখে দেওয়ার মতো কথা হতে পারে।"
+          }
+        ]
+      }
+    ]
+  },
   "50:20": {
     "sections": [
       {
