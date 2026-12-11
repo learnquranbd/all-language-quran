@@ -53929,6 +53929,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not treat wealth, family or powerful friends as a shield against Allah: none of them avails on that Day, so lean on Him and use what you have for Him.",
     "lessonBn": "ধনসম্পদ, পরিবার বা ক্ষমতাবান বন্ধুকে আল্লাহর বিরুদ্ধে ঢাল বানাবেন না। সেদিন এদের কেউ কাজে আসবে না। তাই ভরসা রাখুন তাঁর উপর, আর যা আছে তা খরচ করুন তাঁর জন্য।"
+  },
+  "47:14": {
+    "reflectionEn": "Two people are set side by side inside one question. One stands on clear evidence from his Lord: he knows what he holds and why, and what he does follows from what he knows. The other has had his bad deed dressed up until it looks good to him, so he keeps at it, following whatever his own wants call for. The question needs no answer; the two are not alike. What unsettles me is that the second man does not feel lost. He feels sure. So the real test is not how certain I feel. It is what my certainty stands on: evidence from my Lord, or only the pleasant look of something I already wanted.",
+    "reflectionBn": "একটি প্রশ্নের ভেতরে দুজন মানুষকে পাশাপাশি দাঁড় করানো হয়েছে। একজন দাঁড়িয়ে আছে তার রবের দেওয়া সুস্পষ্ট প্রমাণের উপর। সে জানে সে কী মানে, কেন মানে, আর তার আমল চলে সেই জানা অনুযায়ী। অন্যজনের মন্দ কাজকে এমনভাবে সাজিয়ে দেওয়া হয়েছে যে সেটাই তার চোখে সুন্দর লাগে। তাই সে তা করেই যায়, মন যা চায় তার পেছনে ছোটে। প্রশ্নের জবাব দিতে হয় না, দুজন কখনো সমান নয়। আমাকে যা ভাবায় তা হলো, দ্বিতীয় লোকটি নিজেকে পথহারা মনে করে না। সে নিশ্চিত। তাহলে আসল পরীক্ষা আমি কতটা নিশ্চিত বোধ করি তা নয়। আসল প্রশ্ন, আমার নিশ্চয়তা কিসের উপর দাঁড়িয়ে: রবের দেওয়া প্রমাণের উপর, নাকি এমন কিছুর সুন্দর চেহারার উপর, যা আমি আগে থেকেই চাইছিলাম?",
+    "pointsEn": [
+      "What do I do regularly that I have never once checked against guidance from my Lord, simply because it feels right?",
+      "When a wrong deed starts to look attractive to me, what is usually dressing it up: a whisper, a habit, or my own excuses?",
+      "Can I name one thing in my religion that I hold with real insight, knowing what it is and why, and then acting on it?",
+      "Where has my own wanting quietly become my guide, so that I follow it and call it conviction?",
+      "Do I read this verse to sort other people, or to ask which of the two I resemble today?"
+    ],
+    "pointsBn": [
+      "নিয়মিত এমন কী করি, যা ঠিক মনে হয় বলে কখনো একবারও রবের হিদায়াতের সঙ্গে মিলিয়ে দেখিনি?",
+      "কোনো মন্দ কাজ যখন আমার চোখে আকর্ষণীয় হয়ে ওঠে, সাধারণত কে তাকে সাজিয়ে দেয়: কোনো কুমন্ত্রণা, পুরনো অভ্যাস, নাকি আমার নিজের অজুহাত?",
+      "দ্বীনের এমন একটি বিষয়ের নাম কি বলতে পারি, যা আমি সত্যিকারের অন্তর্দৃষ্টি নিয়ে মানি, অর্থাৎ জানি সেটা কী আর কেন, তারপর সে অনুযায়ী আমলও করি?",
+      "কোথায় আমার নিজের চাওয়া চুপিচুপি আমার পথপ্রদর্শক হয়ে গেছে, আর আমি তার পেছনে চলে তাকে দৃঢ় বিশ্বাস বলে চালিয়ে দিচ্ছি?",
+      "এ আয়াত কি আমি অন্যদের ভাগ করার জন্য পড়ি, নাকি নিজেকে জিজ্ঞেস করার জন্য, আজ আমি দুজনের কার মতো?"
+    ],
+    "lessonEn": "Ground your certainty in evidence from your Lord and act on it, and distrust any deed that looks good only because you already wanted it.",
+    "lessonBn": "আপনার নিশ্চয়তাকে রবের দেওয়া প্রমাণের উপর দাঁড় করান এবং সে অনুযায়ী আমল করুন। আর যে কাজ শুধু আগে থেকে চাইছিলেন বলেই ভালো লাগে, তাকে সন্দেহের চোখে দেখুন।"
   }
 };
 

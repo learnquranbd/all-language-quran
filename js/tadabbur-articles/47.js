@@ -883,6 +883,142 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "47:14": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Question After Fallen Towns",
+          "bn": "ধ্বংস হওয়া জনপদের পরে প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Afa-man kana 'ala bayyinatin min rabbihi: is the one who stands on clear evidence from his Lord like the one to whom the evil of his deed has been made fair? The verse is thirteen Arabic words and one question, and it ends without an answer. It comes straight after 47:13, where Allah tells His Messenger ﷺ of towns stronger than the town that drove him out, destroyed with no one to help them. Two kinds of people have already been set apart in the verses before; now they are placed side by side in a single sentence.",
+            "bn": "আফামান কানা আলা বাইয়িনাতিম মির রাব্বিহী: যে তার রবের পক্ষ থেকে আসা সুস্পষ্ট প্রমাণের উপর দাঁড়িয়ে আছে, সে কি তার মতো, যার কাছে তার মন্দ আমলকে সুন্দর করে দেখানো হয়েছে? আরবীতে আয়াতটি তেরো শব্দের, পুরোটা একটিই প্রশ্ন, আর শেষ হয় কোনো উত্তর ছাড়াই। ঠিক আগের আয়াতে, ৪৭:১৩-এ, আল্লাহ তাঁর রাসূল ﷺ-কে এমন সব জনপদের কথা জানান, যেগুলো তাঁকে বের করে দেওয়া জনপদের চেয়ে শক্তিশালী ছিল, তবু ধ্বংস হয়েছে, কেউ তাদের সাহায্যে আসেনি। আগের আয়াতগুলো দুই ধরনের মানুষকে আলাদা করে দেখিয়েছে। এবার তাদের এক বাক্যে পাশাপাশি দাঁড় করানো হলো।"
+          },
+          {
+            "en": "Al-Qurtubi names the letter that opens it: the alif here is an alif of taqrir, a question that draws an admission out of the listener rather than asking for information. The answer is left unsaid because it does not need saying. Ibn Kathir supplies it in three Arabic words, laysa hadha ka-hadha, this one is not like that one. Al-Muyassar closes its paraphrase with la yastawun, they are not equal, and as-Sa'di opens his comment the same way: the one is not equal to the other.",
+            "bn": "শুরুর হরফটির পরিচয় দেন কুরতুবী। তাঁর ভাষায় এখানে আলিফটি তাকরীরের আলিফ, অর্থাৎ এমন প্রশ্ন যা তথ্য জানতে চায় না, শ্রোতার মুখ থেকে স্বীকারোক্তি বের করে আনে। উত্তরটা বলা হয়নি, কারণ বলার দরকারই নেই। ইবন কাসীর আরবী তিনটি শব্দে সেটা পূরণ করে দেন: লাইসা হাযা কাহাযা, এ ওর মতো নয়। মুয়াসসার তার ব্যাখ্যা শেষ করে লা ইয়াসতাউন বলে, তারা সমান নয়। সা'দীও তাঁর আলোচনা শুরু করেন একই কথায়: একজন আরেকজনের সমান নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ground Under the Feet",
+          "bn": "পায়ের নিচের মাটি"
+        },
+        "p": [
+          {
+            "en": "What is the bayyina the first man stands on? At-Tabari answers with three nouns: burhan, hujja and bayan, proof, argument and clear showing, concerning the command of his Lord and knowledge of His oneness. Then he says what that knowledge does: such a man worships Allah with insight from it, knowing that he has a Lord who will repay his obedience with the Garden and his wrongdoing and disobedience with the Fire. In at-Tabari's reading the evidence is not an idea held at a distance; it shapes how the man worships.",
+            "bn": "প্রথম ব্যক্তি যে বাইয়িনার উপর দাঁড়িয়ে, সেটা কী? তাবারী উত্তর দেন তিনটি শব্দে: বুরহান, হুজ্জাহ ও বায়ান, অর্থাৎ প্রমাণ, যুক্তি আর স্পষ্ট করে দেখানো। এর বিষয় তার রবের আদেশ এবং তাঁর একত্বের জ্ঞান। তারপর তিনি বলেন, এ জ্ঞান মানুষটির জীবনে কী করে। সে আল্লাহর ইবাদত করে সেই জ্ঞান থেকে পাওয়া অন্তর্দৃষ্টি নিয়ে। সে জানে, তার এমন এক রব আছেন, যিনি আনুগত্যের প্রতিদানে জান্নাত দেবেন, আর অন্যায় ও নাফরমানির প্রতিফলে জাহান্নাম। তাবারীর পাঠে প্রমাণটা দূরে রাখা কোনো ধারণা নয়, তা মানুষটির ইবাদতের ধরন গড়ে দেয়।"
+          },
+          {
+            "en": "Ibn Kathir gives the word two sources. The man is on basira and yaqin, clear sight and certainty, in the matter of Allah and His religion: first through what Allah sent down in His Book of guidance and knowledge, and then through the upright fitra, the sound natural disposition, on which Allah formed him. One source comes from outside the man, sent down to him; the other was placed within him at his making. In Ibn Kathir's wording the two work together, and the certainty rests on both of them.",
+            "bn": "ইবন কাসীর এ শব্দের দুটি উৎস দেখান। মানুষটি আছে বাসীরাহ ও ইয়াকীনের উপর, অর্থাৎ স্বচ্ছ দৃষ্টি ও দৃঢ় বিশ্বাসের উপর, আল্লাহর বিষয়ে আর তাঁর দ্বীনের বিষয়ে। এর এক উৎস আল্লাহ তাঁর কিতাবে যে হিদায়াত ও জ্ঞান নাযিল করেছেন। আরেক উৎস সেই সঠিক ফিতরাত, অর্থাৎ সুস্থ স্বভাব, যার উপর আল্লাহ তাকে গড়েছেন। একটি এসেছে বাইরে থেকে, তার কাছে নাযিল হয়ে। অন্যটি তাকে বানানোর সময়ই তার ভেতরে রাখা হয়েছে। ইবন কাসীরের কথায় দুটি একসঙ্গে কাজ করে, আর নিশ্চয়তা দাঁড়িয়ে থাকে দুটির উপরই।"
+          },
+          {
+            "en": "Al-Qurtubi gathers two shorter glosses. From Ibn 'Abbas (RA) he reports that 'ala bayyinatin means on firmness and certainty, thabat and yaqin. And he says plainly that al-bayyina here is al-wahy, the revelation. Al-Muyassar stays close to at-Tabari's wording: on a clear proof from his Lord and knowledge of His oneness. Al-Baghawi's gloss is the briefest of all, certainty in his religion. Read together, the commentators describe one ground from several sides: revelation, proof, knowledge of Allah's oneness, firmness, and the sight these give.",
+            "bn": "কুরতুবী আরও দুটি সংক্ষিপ্ত ব্যাখ্যা এনেছেন। ইবন আব্বাস (রাঃ) থেকে তিনি বর্ণনা করেন, আলা বাইয়িনাহ মানে স্থিরতা ও দৃঢ় বিশ্বাসের উপর, সাবাত ও ইয়াকীন। আর তিনি সোজাসুজি বলেন, এখানে বাইয়িনা মানে ওহী। মুয়াসসার তাবারীর ভাষার কাছাকাছি থাকে: রবের পক্ষ থেকে সুস্পষ্ট প্রমাণ এবং তাঁর একত্বের জ্ঞানের উপর। বাগাভীর ব্যাখ্যা সবচেয়ে ছোট: নিজের দ্বীনের ব্যাপারে দৃঢ় বিশ্বাস। একসঙ্গে পড়লে দেখা যায়, তাফসীরকারেরা একই ভিত্তিকে কয়েক দিক থেকে বর্ণনা করছেন: ওহী, প্রমাণ, আল্লাহর একত্বের জ্ঞান, স্থিরতা, আর এসব থেকে পাওয়া দৃষ্টি।"
+          },
+          {
+            "en": "As-Sa'di puts the same idea in terms of a life. The first man, he says, is on insight in the matter of his religion, 'ilman wa 'amalan, in knowledge and in practice. He has known the truth and followed it, and he hopes for what Allah has promised the people of the truth. Three things are named in that one line: knowing, following, and hoping. On this reading a man is not on the bayyina because he can state it; he is on it when what he knows has become what he does.",
+            "bn": "সা'দী একই কথা বলেন একটি জীবনের ভাষায়। তাঁর মতে প্রথম ব্যক্তি নিজের দ্বীনের ব্যাপারে অন্তর্দৃষ্টির উপর আছে, ইলমান ওয়া আমালান, জ্ঞানে ও আমলে। সে সত্যকে জেনেছে, তারপর তার অনুসরণ করেছে। আর সত্যপন্থীদের জন্য আল্লাহ যা প্রতিশ্রুতি দিয়েছেন, তার আশা রাখে। এক লাইনে তিনটি জিনিস এসেছে: জানা, মানা আর আশা রাখা। এ পাঠ অনুযায়ী বাইয়িনা মুখে বলতে পারলেই কেউ তার উপর দাঁড়িয়ে যায় না। দাঁড়ায় তখন, যখন তার জানাটা তার কাজে পরিণত হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Named Figures, Open Description",
+          "bn": "নির্দিষ্ট নাম, খোলা বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "Some commentators give the two figures names. Al-Qurtubi reports from Abu l-'Aliya that the one on clear evidence is Muhammad ﷺ, and adds that the bayyina is the revelation. At-Tabari records the same view in a passive voice, wa-qila, it has been said: the one meant by the first half is our Prophet, and those meant by the second half are the idolaters. Al-Baghawi widens the first side to include the believers: Muhammad and the believers, on certainty in his religion. On the other side, al-Qurtubi and al-Baghawi both name Abu Jahl together with the idolaters.",
+            "bn": "কোনো কোনো তাফসীরকার দুজনের নাম বলে দেন। কুরতুবী আবুল আলিয়া থেকে বর্ণনা করেন, সুস্পষ্ট প্রমাণের উপর যিনি আছেন তিনি মুহাম্মাদ ﷺ। সঙ্গে যোগ করেন, বাইয়িনা হলো ওহী। তাবারী একই মত উল্লেখ করেন ওয়া কীলা বলে, অর্থাৎ বলা হয়েছে: প্রথম অংশে উদ্দেশ্য আমাদের নবী, আর দ্বিতীয় অংশে উদ্দেশ্য মুশরিকরা। বাগাভী প্রথম পক্ষকে আরও বড় করে মু'মিনদেরও এর মধ্যে আনেন: মুহাম্মাদ ﷺ ও মু'মিনরা, যারা দ্বীনের ব্যাপারে দৃঢ় বিশ্বাসের উপর আছেন। অন্য পক্ষে কুরতুবী ও বাগাভী দুজনেই মুশরিকদের সঙ্গে আবু জাহলের নাম নেন।"
+          },
+          {
+            "en": "Others keep to the description. At-Tabari's own paraphrase, before he records the naming, speaks of whoever is on proof from his Lord. Ibn Kathir's gloss names no one, and neither does as-Sa'di, who speaks of the people of truth and the people of error as two parties. The two kinds of reading sit together without strain: a first setting in Makkah, where the contrast had faces, and a description whose terms fit anyone who comes to the verse. This article keeps both, and reads the verse in its general sense without discarding the names.",
+            "bn": "অন্যরা বর্ণনাতেই থেমে থাকেন। নাম উল্লেখের আগে তাবারীর নিজের ব্যাখ্যা কথা বলে এমন যে কারও সম্পর্কে, যে রবের পক্ষ থেকে প্রমাণের উপর আছে। ইবন কাসীরের ব্যাখ্যায় কারও নাম নেই। সা'দীর আলোচনাতেও নেই। তিনি সত্যপন্থী আর পথভ্রষ্টদের কথা বলেন দুটি দল হিসেবে। দুই ধরনের পাঠ পাশাপাশি থাকতে পারে, কোনো টানাপোড়েন ছাড়াই। একদিকে মক্কার প্রথম প্রেক্ষাপট, যেখানে এ তুলনার চেহারা ছিল চেনা। অন্যদিকে এমন বর্ণনা, যার শর্ত আয়াতের কাছে আসা যে কারও উপর খাটে। এ প্রবন্ধ দুটোই রাখে। নামগুলো বাদ না দিয়ে আয়াতকে তার সাধারণ অর্থে পড়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Made Fair, but by Whom?",
+          "bn": "সুন্দর দেখাল, কিন্তু কে দেখাল?"
+        },
+        "p": [
+          {
+            "en": "Zuyyina lahu su'u 'amalihi: the evil of his deed was made to seem fair to him. The verb is passive, and the verse does not say who did the adorning. At-Tabari fills the gap with Satan. Like the one, he writes, for whom Satan has made his ugly and evil deed seem good, showing it to him as beautiful, so that he remains fixed in doing it. Al-Muyassar repeats the same wording: the one for whom Satan has made his ugly deed seem good. In both, the adorner is an outside voice that dresses the deed up.",
+            "bn": "যুইয়িনা লাহু সূউ আমালিহী: তার মন্দ আমলকে তার কাছে সুন্দর করে দেখানো হয়েছে। ক্রিয়াটি কর্মবাচ্যে, কে সাজিয়েছে আয়াত তা বলে না। তাবারী এ ফাঁকটা পূরণ করেন শয়তান দিয়ে। তাঁর ভাষায়: সেই লোকের মতো, যার কাছে শয়তান তার কুৎসিত ও মন্দ কাজকে ভালো করে দেখিয়েছে, তাকে সুন্দর হিসেবে দেখিয়েছে, ফলে সে সেই কাজে লেগেই থাকে। মুয়াসসারও একই কথা বলে: যার কাছে শয়তান তার কুৎসিত কাজকে ভালো করে দেখিয়েছে। দুজনের পাঠেই সাজানোর কাজটা করে বাইরের এক কণ্ঠ, যে কাজটাকে সাজিয়ে-গুছিয়ে সামনে আনে।"
+          },
+          {
+            "en": "Al-Qurtubi lays out three possibilities and keeps all of them. This adorning, he says, is from Allah by way of creation. It may also be from Satan, by way of calling and whispering, du'a' wa waswasa. And it may be from the disbeliever himself: he made his evil deed fair to his own eyes and persisted in disbelief. Al-Qurtubi also says what the evil deed was in the verse's first setting, the worship of idols, and al-Baghawi says the same. The three answers to who adorned it stand side by side in al-Qurtubi's text.",
+            "bn": "কুরতুবী তিনটি সম্ভাবনা সাজিয়ে দেন এবং তিনটিই রাখেন। তিনি বলেন, এ সাজানো আল্লাহর পক্ষ থেকে, সৃষ্টির দিক দিয়ে। আবার হতে পারে শয়তানের পক্ষ থেকে, ডাক ও কুমন্ত্রণার মাধ্যমে, দুআ ওয়া ওয়াসওয়াসা। আবার হতে পারে কাফির নিজেই করেছে: নিজের মন্দ কাজকে সে নিজের চোখে সুন্দর বানিয়েছে আর কুফরে অটল থেকেছে। আয়াতের প্রথম প্রেক্ষাপটে মন্দ কাজটা কী ছিল, তাও কুরতুবী বলেন: মূর্তিপূজা। বাগাভীও তাই বলেন। কে সাজাল, এর তিন উত্তর কুরতুবীর লেখায় পাশাপাশি দাঁড়িয়ে আছে।"
+          },
+          {
+            "en": "How these three relate, the work of creating and the work of choosing, is a question on which theologians have long differed, and this article does not settle it. What all three readings leave untouched is the verse's own name for the deed. It is still su', evil, while it looks beautiful to the man doing it. The adorning changes how the deed appears to him, and the verse's word for it does not change. Whoever made it fair, the verse goes on calling the thing by what it is.",
+            "bn": "এই তিনটি কীভাবে একসঙ্গে মেলে, সৃষ্টি করা আর বেছে নেওয়ার সম্পর্ক কী, এ নিয়ে আলেমদের একেক দলের মধ্যে বহু দিনের মতভেদ আছে। এ প্রবন্ধ সে মীমাংসায় যায় না। তবে তিন পাঠের কোনোটিই আয়াতের নিজের দেওয়া নামটা বদলায় না। যে কাজ করছে তার চোখে সুন্দর লাগার সময়ও কাজটা সূ, মন্দ। সাজানোর ফলে তার চোখে কাজের চেহারা বদলায়। আয়াতে তার নাম বদলায় না। যে-ই সাজিয়ে থাকুক, আয়াত জিনিসটাকে তার আসল নামেই ডেকে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From One Man to a Crowd",
+          "bn": "একজন থেকে একটি দল"
+        },
+        "p": [
+          {
+            "en": "A small turn in the grammar is easy to miss in translation. The second half begins in the singular: man zuyyina lahu su'u 'amalihi, the one to whom the evil of his deed was made fair. Then, without a pause, it closes in the plural: wa-ttaba'u ahwa'ahum, and they followed their desires. Al-Qurtubi explains the shift in one line: su', in the singular, is said on the form of the word man, whoever, and ittaba'u on its meaning. Man is singular in shape, yet it can stand for many people. The sentence begins with one person and ends with a crowd.",
+            "bn": "অনুবাদে সহজে চোখ এড়িয়ে যায় এমন একটি ছোট মোড় আছে ব্যাকরণে। দ্বিতীয় অংশ শুরু হয় একবচনে: মান যুইয়িনা লাহু সূউ আমালিহী, যার কাছে তার মন্দ আমলকে সুন্দর করে দেখানো হয়েছে। তারপর থামা ছাড়াই শেষ হয় বহুবচনে: ওয়াত্তাবাউ আহওয়াআহুম, আর তারা নিজেদের খেয়ালখুশির অনুসরণ করেছে। কুরতুবী এক লাইনে এ বদলের কারণ বলেন: একবচনের সূ এসেছে মান শব্দের, অর্থাৎ 'যে'-র, গঠন অনুযায়ী, আর ইত্তাবাউ এসেছে তার অর্থ অনুযায়ী। মান দেখতে একবচন, অথচ তা অনেক মানুষকে বোঝাতে পারে। বাক্যটা শুরু হয় একজন মানুষ দিয়ে, শেষ হয় একটি দল দিয়ে।"
+          },
+          {
+            "en": "At-Tabari explains what the crowd followed. Wa-ttaba'u ahwa'ahum, he says, means that they followed what their own selves called them to: disobedience to Allah and the worship of idols, without having any proof or argument, burhan or hujja, for what they did. Al-Qurtubi gives the bare meaning of ahwa'ahum as what they craved. Al-Muyassar keeps at-Tabari's line: the man followed what his own self called him to, of disobedience to Allah and the worship of other than Him, with no argument and no proof.",
+            "bn": "দলটি কিসের পেছনে চলেছে, তাবারী তা ব্যাখ্যা করেন। তাঁর মতে ওয়াত্তাবাউ আহওয়াআহুম মানে, তাদের নফস তাদের যে দিকে ডেকেছে তারা সেদিকেই চলেছে: আল্লাহর নাফরমানি আর মূর্তিপূজা। অথচ যা তারা করত, তার পক্ষে তাদের কাছে কোনো প্রমাণ বা যুক্তি ছিল না, না বুরহান, না হুজ্জাহ। কুরতুবী আহওয়াআহুমের সাদামাটা অর্থ দেন: যা তারা কামনা করেছে। মুয়াসসার তাবারীর পথই ধরে: তার নফস তাকে যে দিকে ডেকেছে সে তা-ই অনুসরণ করেছে, আল্লাহর নাফরমানি আর তিনি ছাড়া অন্যের ইবাদত, কোনো যুক্তি ও প্রমাণ ছাড়াই।"
+          },
+          {
+            "en": "Set at-Tabari's two glosses beside each other and a symmetry appears. He opened the verse with burhan and hujja as the ground of the first man; he closes it by saying the followers of desire had no burhan and no hujja. The same two words mark both men, present in one and absent in the other. The phrase wa-ttaba'u ahwa'ahum returns two verses later, at the end of 47:16, about those who listened to the Prophet ﷺ and came away asking what he had just said.",
+            "bn": "তাবারীর দুটি ব্যাখ্যা পাশাপাশি রাখলে একটা মিল চোখে পড়ে। আয়াতের শুরুতে প্রথম জনের ভিত্তি হিসেবে তিনি বুরহান ও হুজ্জাহর কথা বলেছিলেন। আয়াতের শেষে বলেন, খেয়ালখুশির অনুসারীদের কাছে না ছিল বুরহান, না হুজ্জাহ। একই দুটি শব্দ দুজনকে চিহ্নিত করে, একজনের কাছে তা আছে, অন্যজনের কাছে নেই। ওয়াত্তাবাউ আহওয়াআহুম কথাটি দুই আয়াত পরে, ৪৭:১৬-এর শেষে, আবার ফিরে আসে। সেখানে কথা তাদের নিয়ে, যারা নবী ﷺ-এর কথা শুনে বেরিয়ে এসে জিজ্ঞেস করত, এই মাত্র তিনি কী বললেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Blind, Yet Sure of Himself",
+          "bn": "অন্ধ, তবু নিজের ব্যাপারে নিশ্চিত"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di draws the second man with one detail the others leave out. He is a'ma al-qalb, blind of heart: he has rejected the truth and lost it, and followed his desire with no guidance from Allah. And with all that, as-Sa'di adds, he holds that what he is on is the truth. The adorning has done its work completely. The man does not experience himself as astray. Then as-Sa'di exclaims at the distance: how far apart the two parties are, and how great the gap between the people of truth and the people of error.",
+            "bn": "দ্বিতীয় জনের ছবি আঁকতে গিয়ে সা'দী এমন একটি দিক যোগ করেন, যা অন্যরা বলেননি। সে আ'মাল কালব, অন্তরের দিক থেকে অন্ধ। সত্যকে সে প্রত্যাখ্যান করেছে, হারিয়ে ফেলেছে, আর আল্লাহর হিদায়াত ছাড়াই নিজের খেয়ালের পেছনে চলেছে। সা'দী বলেন, এত কিছুর পরও সে মনে করে, যে পথে সে আছে সেটাই সত্য। সাজানোর কাজ পুরোপুরি সফল হয়েছে। লোকটি নিজেকে পথহারা বলে টেরই পায় না। তারপর সা'দী বিস্ময় প্রকাশ করেন: দুই দলের মধ্যে ব্যবধান কত দূরের! সত্যপন্থী আর পথভ্রষ্টদের ফারাক কত বিশাল!"
+          },
+          {
+            "en": "Ibn Kathir sets the verse beside two others that make the same comparison. The first is 13:19: is the one who knows that what was sent down to you from your Lord is the truth like one who is blind? The second is 59:20: not equal are the people of the Fire and the people of the Garden, and the people of the Garden are the ones who succeed. The first speaks of knowing against blindness, the second of two final homes. As-Sa'di's word for the second man here is the same word, a'ma, blind, that 13:19 uses.",
+            "bn": "ইবন কাসীর এ আয়াতকে আরও দুটি আয়াতের পাশে রাখেন, যেখানে একই তুলনা এসেছে। প্রথমটি ১৩:১৯: তোমার রবের পক্ষ থেকে তোমার কাছে যা নাযিল হয়েছে তা সত্য, যে এ কথা জানে, সে কি অন্ধের মতো? দ্বিতীয়টি ৫৯:২০: জাহান্নামের অধিবাসী আর জান্নাতের অধিবাসী সমান নয়, জান্নাতের অধিবাসীরাই সফল। প্রথম আয়াতে তুলনা জানা আর অন্ধত্বের মধ্যে, দ্বিতীয়টিতে দুই শেষ ঠিকানার মধ্যে। এখানে দ্বিতীয় জনের জন্য সা'দী যে শব্দ ব্যবহার করেন, আ'মা বা অন্ধ, ১৩:১৯ আয়াতেও সেই শব্দই এসেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which of the Two Today",
+          "bn": "আজ আমি দুজনের কোনজন"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it, and none gives an occasion of revelation beyond naming the figures meant. The comparison does not end here. The next verse, 47:15, carries it on, setting the Garden promised to the mindful against those who stay in the Fire, and the article on that verse treats it. A few verses later, 47:18 asks whether they are waiting for anything but the Hour. This verse is the hinge between the two: before the rewards are described, the two kinds of people are weighed.",
+            "bn": "এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি। উদ্দিষ্ট ব্যক্তিদের নাম বলার বাইরে কোনো শানে নুযূলও কেউ দেয়নি। তুলনাটা এখানে শেষ হয় না। পরের আয়াত ৪৭:১৫ তা এগিয়ে নেয়। সেখানে মুত্তাকীদের প্রতিশ্রুত জান্নাতকে রাখা হয়েছে জাহান্নামে চিরকাল থাকা লোকদের বিপরীতে, আর সে আয়াতের প্রবন্ধে তার আলোচনা আছে। কয়েক আয়াত পরে ৪৭:১৮ জিজ্ঞেস করে, তারা কি কিয়ামত ছাড়া আর কিছুর অপেক্ষায় আছে? এ আয়াত দুটির মাঝখানের সংযোগ: প্রতিদানের বর্ণনার আগে দুই ধরনের মানুষকে ওজন করা হয়।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes what it describes: a man on clear evidence from his Lord and a man whose evil deed was made fair to him, whom some commentators identify as the Prophet ﷺ and the idolaters of Makkah with Abu Jahl. It licenses nothing against any living person or community. It hands no one a list of who today stands on the bayyina and who follows his desires, and it gives no one leave to treat a neighbour as the second man. The verdict on hearts and deeds belongs to Allah alone.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াত যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে: একজন মানুষ রবের সুস্পষ্ট প্রমাণের উপর, আরেকজনের মন্দ কাজ তার চোখে সুন্দর করে দেখানো হয়েছে। কোনো কোনো তাফসীরকার এদের চিহ্নিত করেছেন নবী ﷺ এবং আবু জাহলসহ মক্কার মুশরিকদের সঙ্গে। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে আয়াতটি কোনো কিছুর অনুমতি দেয় না। আজ কে বাইয়িনার উপর আর কে খেয়ালখুশির অনুসারী, এমন কোনো তালিকা আয়াত কারও হাতে তুলে দেয় না। প্রতিবেশীকে দ্বিতীয় জন হিসেবে দেখার অনুমতিও দেয় না। অন্তর আর আমলের বিচার কেবল আল্লাহর।"
+          },
+          {
+            "en": "What the verse does give is a mirror. If, as as-Sa'di says, the second man is sure he is right, then no reader can trust the feeling of being right to tell him which man he is. The commentators offer better tests. Is my certainty drawn from what Allah sent down and from the sound nature He placed in me, as Ibn Kathir describes? Has my knowing become doing, as as-Sa'di asks? And when a deed looks beautiful to me, could I point to any proof for it, or only to my wanting it?",
+            "bn": "আয়াত যা দেয়, তা একটি আয়না। সা'দীর কথামতো দ্বিতীয় লোকটি যদি নিজেকে সঠিক বলে নিশ্চিত থাকে, তাহলে সঠিক হওয়ার অনুভূতি দিয়ে কোনো পাঠক নিজের সম্পর্কে নিশ্চিত হতে পারে না, সে কোন জন। তাফসীরকারেরা এর চেয়ে ভালো মাপকাঠি দেন। আমার নিশ্চয়তা কি আল্লাহর নাযিল করা কিতাব আর তাঁর দেওয়া সুস্থ স্বভাব থেকে এসেছে, যেমনটা ইবন কাসীর বলেন? আমার জানা কি আমলে পরিণত হয়েছে, যেমনটা সা'দী জানতে চান? আর কোনো কাজ যখন আমার চোখে সুন্দর লাগে, তার পক্ষে কি কোনো প্রমাণ দেখাতে পারি, নাকি শুধু আমার চাওয়াটুকু?"
+          }
+        ]
+      }
+    ]
+  },
   "47:15": {
     "sections": [
       {
