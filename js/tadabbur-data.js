@@ -56143,6 +56143,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Family deserves love and care, but no relative can stand in for you before Allah, so never buy their approval with what He has forbidden.",
     "lessonBn": "পরিবার ভালোবাসা ও যত্নের হকদার, কিন্তু আল্লাহর সামনে কোনো আত্মীয় আপনার হয়ে দাঁড়াতে পারবে না। তাই তাঁর নিষেধ করা জিনিস দিয়ে কখনো তাদের সন্তুষ্টি কিনবেন না।"
+  },
+  "58:19": {
+    "reflectionEn": "The verse does not describe a sudden capture. It says Satan gained the mastery over them, and what he took from them was the remembrance of Allah. Nothing loud goes first. A prayer is delayed, then missed. A morning passes without His name. The Qur'an stays on the shelf for a week, then a season. No one decides to join a party of Satan. A person stops remembering, and the forgetting does the enlisting. The verse speaks of the hypocrites described in the verses before it, and it gives me no licence to point it at anyone else. It sends me to my own day instead: what slipped first, and what has been quietly gaining ground since?",
+    "reflectionBn": "আয়াতটি হঠাৎ কোনো দখলের কথা বলছে না। বলছে, শয়তান তাদের উপর প্রভাব খাটিয়ে বসেছে, আর তাদের কাছ থেকে সে কেড়ে নিয়েছে আল্লাহর জিকির। শুরুটা হয় নিঃশব্দে। এক ওয়াক্ত নামায পিছিয়ে যায়, তারপর ছুটে যায়। একটা সকাল কেটে যায় তাঁর নাম ছাড়াই। কুরআন তাকে পড়ে থাকে এক সপ্তাহ, তারপর গোটা একটা মৌসুম। কেউ ভেবেচিন্তে শয়তানের দলে নাম লেখায় না। মানুষ শুধু মনে রাখা ছেড়ে দেয়, আর ভুলে যাওয়াই তাকে দলে টেনে নেয়। আয়াতটি আগের আয়াতগুলোতে বর্ণিত মুনাফিকদের কথা বলছে। অন্য কারও দিকে আঙুল তোলার অনুমতি এতে আমার জন্য নেই। বরং এ আয়াত আমাকে নিজের দিনের দিকে ফিরিয়ে দেয়: প্রথমে কী হাতছাড়া হয়েছিল, আর তারপর থেকে চুপিচুপি কী জায়গা দখল করে চলেছে?",
+    "pointsEn": [
+      "Which part of my remembrance of Allah has thinned without my noticing, and when did it begin?",
+      "Do I treat forgetting Him as harmless, when this verse puts it at the centre of what ruins a person?",
+      "Do I pray with others and keep their company, or have I drifted to the edge where I stand alone?",
+      "When I hear the words party of Satan, do I think first of other people or of my own heart?",
+      "What am I trading away this week for something quick, and what am I getting in return?"
+    ],
+    "pointsBn": [
+      "আল্লাহর জিকিরের কোন অংশটা আমার অজান্তে পাতলা হয়ে গেছে? আর সেটা শুরু হয়েছিল কবে?",
+      "তাঁকে ভুলে যাওয়াকে আমি কি নিরীহ ব্যাপার মনে করি, অথচ এ আয়াত একে মানুষের সর্বনাশের মাঝখানে রেখেছে?",
+      "আমি কি অন্যদের সঙ্গে জামাতে নামায পড়ি, তাদের সঙ্গ ধরে রাখি? নাকি ধীরে ধীরে কিনারায় সরে গিয়ে একা দাঁড়িয়ে আছি?",
+      "শয়তানের দল কথাটা শুনলে প্রথমে আমার মনে কার কথা আসে, অন্য মানুষের, নাকি নিজের অন্তরের?",
+      "এ সপ্তাহে তাড়াতাড়ি পাওয়া যায় এমন কিছুর জন্য আমি কী ছেড়ে দিচ্ছি? আর বিনিময়ে পাচ্ছি কী?"
+    ],
+    "lessonEn": "Guard your remembrance of Allah, for it is what Satan takes first; hold this verse up to your own heart instead of using it as a label for others.",
+    "lessonBn": "আল্লাহর জিকির আগলে রাখুন, কারণ শয়তান প্রথমে এটাই কেড়ে নেয়। আর এ আয়াতকে অন্যের গায়ে লাগানোর তকমা না বানিয়ে নিজের অন্তরের সামনে ধরুন।"
   }
 };
 

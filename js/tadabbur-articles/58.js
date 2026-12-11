@@ -1507,6 +1507,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "58:19": {
+    "sections": [
+      {
+        "h": {
+          "en": "What Lay Beneath the Oaths",
+          "bn": "শপথগুলোর নিচে যা ছিল"
+        },
+        "p": [
+          {
+            "en": "The verse closes a portrait that opens at 58:14. There Allah points to people who took as allies a people with whom He was angry; they belong neither to the believers nor to the others, and they swear to falsehood knowingly. 58:16 says they made their oaths a screen, 58:17 that their wealth and children will avail them nothing, and 58:18 that on the Day He raises them they will swear to Him as they swore to the believers, thinking they stand on something. Then the verdict: they are the liars.",
+            "bn": "আয়াতটি এক ছবির শেষ টান, যে ছবি শুরু হয়েছে ৫৮:১৪ আয়াতে। সেখানে আল্লাহ দেখান এমন লোকদের, যারা বন্ধু বানিয়েছে এমন সম্প্রদায়কে যাদের উপর তিনি রাগান্বিত। তারা না মুমিনদের লোক, না ওদের লোক, আর জেনেশুনে মিথ্যা শপথ করে। ৫৮:১৬ বলে, তারা শপথকে ঢাল বানিয়েছে। ৫৮:১৭ বলে, তাদের ধনসম্পদ আর সন্তান কোনো কাজে আসবে না। ৫৮:১৮ বলে, যেদিন তিনি তাদের ওঠাবেন, সেদিন তারা তাঁর কাছেও শপথ করবে, যেমন মুমিনদের কাছে করত, আর ভাববে তারা কোনো ভিত্তির উপর আছে। তারপর রায়: তারাই মিথ্যাবাদী।"
+          },
+          {
+            "en": "This verse names what lies beneath all of that. As-Sa'di opens his comment by tying it to what came before: what happened to them, he says, came from Satan's mastery over them, Satan who took hold of them, made their deeds seem fair to them and made them forget the remembrance of Allah. Ibn Kathir, in the abridged English, moves from the oath on the Day straight to this verse, having observed on 58:18 that whoever lives on a path will most likely die on it and be raised upon it.",
+            "bn": "এ আয়াত বলে দেয়, এসবের নিচে কী আছে। সা'দী তাঁর ব্যাখ্যা শুরু করেন আগের কথার সঙ্গে জুড়ে দিয়ে। তিনি বলেন, তাদের যা ঘটেছে তা এসেছে তাদের উপর শয়তানের আধিপত্য থেকে। শয়তান তাদের দখল করে নিয়েছে, তাদের আমল তাদের চোখে সুন্দর করে দেখিয়েছে, আর আল্লাহর জিকির ভুলিয়ে দিয়েছে। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ কিয়ামতের দিনের শপথ থেকে সোজা এ আয়াতে চলে আসে। তার আগে ৫৮:১৮ প্রসঙ্গে তিনি বলেন, যে যে পথে জীবন কাটায়, খুব সম্ভব সে পথেই তার মৃত্যু হয়, আর সে পথেই তাকে ওঠানো হবে।"
+          },
+          {
+            "en": "Read that way, the verse is an explanation as much as a sentence passed. The oaths, the divided loyalty and the confidence of thinking oneself on something are symptoms; the cause is a heart that has been mastered and has lost its remembrance. The verse does not begin with the label party of Satan. It begins with what happened to these people, and only afterwards gives the name that follows from it.",
+            "bn": "এভাবে পড়লে আয়াতটি শুধু রায় নয়, কারণেরও ব্যাখ্যা। শপথ, দুই দিকে আনুগত্য, নিজেকে কোনো ভিত্তির উপর ভাবার আত্মতুষ্টি, এগুলো উপসর্গ মাত্র। আসল কারণ এমন এক অন্তর, যার উপর আধিপত্য চলছে আর যে জিকির হারিয়ে ফেলেছে। আয়াতটি 'শয়তানের দল' তকমা দিয়ে শুরু হয় না। শুরু হয় এই লোকদের সঙ্গে কী ঘটেছে তা দিয়ে। নামটা আসে তার পরে, সেই ঘটনারই ফল হিসেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Overcome, Encompassed, Gathered In",
+          "bn": "পরাভূত, পরিবেষ্টিত, একত্রিত"
+        },
+        "p": [
+          {
+            "en": "Istahwadha 'alayhim ash-shaytan. At-Tabari gives a single word for the verb: ghalaba, Satan overcame them. Al-Baghawi pairs two: he overcame and took control, ghalaba wa-istawla. The Muyassar uses the same pair and adds where it led: Satan overcame them and took control of them until they abandoned Allah's commands and acting in obedience to Him. Ibn Kathir locates the mastery: Satan took over their hearts, he says, until he made them forget to remember Allah, Mighty and Majestic.",
+            "bn": "ইসতাহওয়াযা আলাইহিমুশ শাইতান। তাবারী ক্রিয়াটির অর্থ দেন এক শব্দে: গালাবা, শয়তান তাদের পরাভূত করেছে। বাগাভী দুটি শব্দ জোড়া দেন: গালাবা ওয়াসতাওলা, পরাভূত করেছে আর দখল নিয়েছে। মুয়াসসার একই জোড়া ব্যবহার করে, সঙ্গে বলে দেয় তা কোথায় গিয়ে ঠেকেছে। শয়তান তাদের পরাভূত করেছে, তাদের দখল নিয়েছে, শেষে তারা আল্লাহর আদেশ আর তাঁর আনুগত্যের আমল ছেড়ে দিয়েছে। ইবন কাসীর আধিপত্যের জায়গাটা নির্দিষ্ট করে দেন। তিনি বলেন, শয়তান তাদের অন্তর দখল করেছে, এমনকি মহিমান্বিত আল্লাহকে স্মরণ করার কথাই তাদের ভুলিয়ে দিয়েছে।"
+          },
+          {
+            "en": "Al-Qurtubi lays out several readings. Satan overcame them and rose above them, he begins, and he names the means: by his whispering in this world. Then, introduced with it is said: he grew strong over them. Then al-Mufaddal's reading: he encompassed them, ahata bihim. Each gives the mastery a different shape: to overcome is to win a contest, to rise above is to stand over the beaten, to grow strong is to gain power, to encompass is to close every side.",
+            "bn": "কুরতুবী একাধিক অর্থ সাজিয়ে দেন। শুরুতে তিনি বলেন: শয়তান তাদের পরাভূত করেছে, তাদের উপরে চড়ে বসেছে। মাধ্যমটাও তিনি বলে দেন: দুনিয়াতে তার ওয়াসওয়াসার মাধ্যমে। তারপর 'বলা হয়' কথাটি দিয়ে আনেন আরেক অর্থ: সে তাদের উপর শক্তিশালী হয়ে উঠেছে। তারপর মুফাদ্দালের অর্থ: সে তাদের ঘিরে ফেলেছে, আহাতা বিহিম। প্রতিটি অর্থ আধিপত্যকে আলাদা চেহারা দেয়। পরাভূত করা মানে লড়াইয়ে জেতা। উপরে চড়ে বসা মানে হেরে যাওয়া লোকের মাথার উপর দাঁড়ানো। শক্তিশালী হওয়া মানে ক্ষমতা জমানো। আর ঘিরে ফেলা মানে চারদিকের সব পথ বন্ধ করা।"
+          },
+          {
+            "en": "Then al-Qurtubi offers a fourth possibility of his own: he gathered them and drew them together. He supports it from usage, since one says ahwadha ash-shay' for gathering a thing and joining part of it to part. And he closes the circle himself: if Satan has gathered them, he has overcome them, grown strong over them and encompassed them. On this reading the verb holds the other three inside it, and it sits naturally beside the next clause, where those gathered are given a single collective name.",
+            "bn": "এরপর কুরতুবী নিজের পক্ষ থেকে চতুর্থ একটি সম্ভাবনা দেখান: শয়তান তাদের জড়ো করেছে, একসঙ্গে টেনে নিয়েছে। প্রমাণ হিসেবে তিনি ভাষার ব্যবহার আনেন। আরবরা বলে আহওয়াযাশ শাই, মানে জিনিসটা জড়ো করল, তার এক অংশ আরেক অংশের সঙ্গে মিলিয়ে দিল। তারপর তিনি নিজেই বৃত্তটা পূর্ণ করেন। শয়তান যদি তাদের জড়ো করে থাকে, তবে সে তাদের পরাভূতও করেছে, তাদের উপর শক্তিশালীও হয়েছে, তাদের ঘিরেও ফেলেছে। এই অর্থে ক্রিয়াটি বাকি তিনটিকে নিজের ভেতরে ধরে রাখে। পরের বাক্যের সঙ্গেও এটা সহজে মেলে, যেখানে জড়ো হওয়া লোকগুলো পায় একটিমাত্র সমষ্টিগত নাম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Was Made to Slip",
+          "bn": "যা ভুলিয়ে দেওয়া হলো"
+        },
+        "p": [
+          {
+            "en": "Fa-ansahum dhikra Allah: so he made them forget the remembrance of Allah. The forgetting follows from the mastery; in Ibn Kathir's wording, Satan's hold on their hearts went on until it produced it. Al-Qurtubi asks what exactly was forgotten. He answers with Allah's commands to act in obedience to Him, and then, introduced with it is said, with Allah's deterrents, the warnings that forbid disobeying Him. Read the first way, they lost sight of what they were told to do; read the second way, of what they were told to avoid.",
+            "bn": "ফা আনসাহুম যিকরাল্লাহ: ফলে সে তাদের আল্লাহর জিকির ভুলিয়ে দিয়েছে। ভুলে যাওয়াটা এসেছে আধিপত্যের ফল হিসেবে। ইবন কাসীরের ভাষায়, তাদের অন্তরে শয়তানের দখল চলতে চলতে শেষে এই ভুলে যাওয়া ঘটিয়েছে। কুরতুবী প্রশ্ন তোলেন, ঠিক কী ভুলিয়ে দেওয়া হয়েছিল। তাঁর উত্তর: আল্লাহর আদেশ, যা তাঁর আনুগত্যের আমল করতে বলে। এরপর 'বলা হয়' দিয়ে আনেন আরেকটি উত্তর: আল্লাহর নিষেধ ও সতর্কবাণী, যা তাঁর নাফরমানি থেকে ফেরায়। এক অর্থে তারা ভুলেছে কী করতে বলা হয়েছিল। অন্য অর্থে ভুলেছে কী থেকে দূরে থাকতে বলা হয়েছিল।"
+          },
+          {
+            "en": "He then turns to the word itself. Nisyan, he notes, can mean heedlessness, ghafla, and it can mean abandoning, tark, and both senses are possible here. He does not choose between them, and this page leaves both standing. On the first, the remembrance slipped away unnoticed. On the second, they knew it and set it aside. The Muyassar's paraphrase uses the verb of leaving: Satan took control of them until they left, taraku, Allah's commands and acting in obedience to Him.",
+            "bn": "এরপর তিনি শব্দটির দিকেই নজর দেন। তিনি বলেন, নিসইয়ান মানে কখনো গাফিলতি, আবার কখনো ছেড়ে দেওয়া, তারক। এখানে দুটো অর্থই সম্ভব। তিনি কোনোটাকে বেছে নেন না, আমরাও দুটোকেই রেখে দিচ্ছি। প্রথম অর্থে জিকির তাদের অজান্তে সরে গেছে। দ্বিতীয় অর্থে তারা জানত, তবু সরিয়ে রেখেছে। মুয়াসসারের ব্যাখ্যায় আছে ছেড়ে দেওয়ার ক্রিয়াটিই: শয়তান তাদের দখল নিয়েছে, শেষে তারা আল্লাহর আদেশ আর তাঁর আনুগত্যের আমল ছেড়ে দিয়েছে, তারাকূ।"
+          },
+          {
+            "en": "As-Sa'di sets the forgetting inside a wider account of Satan's work. Satan took hold of them, he says, made their deeds seem fair to them and made them forget the remembrance of Allah, and he is the clear enemy who wants nothing for them but harm. Ibn Kathir adds a sentence that widens the verse beyond its first subjects: and so he does with everyone over whom he gains mastery. The forgetting, on that sentence, is not peculiar to one group. It is what this mastery produces wherever it takes hold.",
+            "bn": "সা'দী এই ভুলে যাওয়াকে শয়তানের কাজের বড় এক বিবরণের ভেতরে রাখেন। তিনি বলেন, শয়তান তাদের দখল করেছে, তাদের আমল তাদের চোখে সুন্দর করে দেখিয়েছে, আল্লাহর জিকির ভুলিয়ে দিয়েছে। আর সে প্রকাশ্য শত্রু, তাদের জন্য অমঙ্গল ছাড়া সে আর কিছুই চায় না। ইবন কাসীর এমন একটি বাক্য যোগ করেন, যা আয়াতটিকে তার প্রথম লক্ষ্যের বাইরেও ছড়িয়ে দেয়: যার উপরই সে আধিপত্য পায়, তার সঙ্গে সে এমনটাই করে। এই বাক্য অনুযায়ী ভুলে যাওয়াটা কোনো এক দলের বিশেষ ব্যাপার নয়। এই আধিপত্য যেখানেই জেঁকে বসে, সেখানেই এর ফল এমন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Three Do Not Pray",
+          "bn": "যেখানে তিনজন নামায কায়েম করে না"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir brings one hadith under this verse, and he brings it for the verb. He gives Abu Dawud's chain: Ahmad ibn Yunus, from Za'ida, from as-Sa'ib ibn Hubaysh, from Ma'dan ibn Abi Talha al-Ya'mari, from Abu ad-Darda'. The same chain stands on the quranx page for Abu Dawud's Sunan, number 547 in the Dar-us-Salam numbering, and in its Arabic the Prophet ﷺ uses the very wording of this verse: istahwadha 'alayhim ash-shaytan, Satan has gained the mastery over them.",
+            "bn": "ইবন কাসীর এ আয়াতের অধীনে একটি হাদীস আনেন, আর আনেন ক্রিয়াটির জন্যই। তিনি আবু দাউদের সনদ উল্লেখ করেন: আহমাদ ইবন ইউনুস, যাইদা থেকে, তিনি আস-সাইব ইবন হুবাইশ থেকে, তিনি মা'দান ইবন আবী তালহা আল-ইয়া'মারী থেকে, তিনি আবুদ দারদা (রাঃ) থেকে। কুরআনএক্স ওয়েবসাইটে আবু দাউদের সুনানের পাতায় এই একই সনদ আছে, দারুস সালাম নম্বর অনুযায়ী হাদীস ৫৪৭। এর আরবী পাঠে নবী ﷺ ঠিক এ আয়াতের শব্দগুলোই ব্যবহার করেছেন: ইসতাহওয়াযা আলাইহিমুশ শাইতান, শয়তান তাদের উপর আধিপত্য পেয়ে গেছে।"
+          },
+          {
+            "en": "In that page's English: \"Narrated AbudDarda': I heard the Messenger of Allah (ﷺ) say: If there are three men in a village or in the desert among whom prayer is not offered (in congregation), the devil has got the mastery over them. So observe (prayer) in congregation), for the wolf eats only the straggling animal. Sa'ib said: By the word Jama'ah he meant saying prayer in company or in congregation.\" Abu Dawud gives no grading for it on the page consulted.",
+            "bn": "আবুদ দারদা (রাঃ) বলেন, আমি আল্লাহর রসূল ﷺ-কে বলতে শুনেছি: \"কোনো গ্রামে বা মরুভূমিতে তিনজন মানুষ থাকলে, আর তাদের মধ্যে নামায কায়েম না হলে, শয়তান অবশ্যই তাদের উপর আধিপত্য পেয়ে যায়। কাজেই তুমি জামাআত আঁকড়ে ধরো, কারণ নেকড়ে তো দলছুট পশুটাকেই খায়।\" যাইদা বলেন, সাইব বলেছেন: জামাআত বলতে তিনি জামাতে নামায বুঝিয়েছেন। (আমাদের অনুবাদ) যে পাতা দেখা হয়েছে, তাতে আবু দাউদ এর কোনো মান উল্লেখ করেননি।"
+          },
+          {
+            "en": "The narration is not given as the verse's occasion. On that question, al-Qurtubi relays at 58:14, from Ibn 'Abbas and without a grading, a report of false oaths that ends with 58:18 and 58:19 coming down, while at-Tabari ties a like report to 58:14; the page for 58:17 sets out both. The hadith's link here is the shared verb. Where prayer is not established among a few people living together, Satan has the mastery. The remedy named is the congregation, and the wolf takes the straggler.",
+            "bn": "এই বর্ণনা আয়াতটির নাযিলের উপলক্ষ হিসেবে আসেনি। উপলক্ষের প্রশ্নে কুরতুবী ৫৮:১৪ আয়াতের আলোচনায় ইবন আব্বাস (রাঃ) থেকে, কোনো মান উল্লেখ ছাড়াই, মিথ্যা শপথের একটি ঘটনা বর্ণনা করেন, যার শেষে ৫৮:১৮ ও ৫৮:১৯ নাযিল হয়। আর তাবারী এমনই এক বর্ণনাকে যুক্ত করেন ৫৮:১৪ আয়াতের সঙ্গে। দুটোই ৫৮:১৭ আয়াতের পাতায় আলোচিত হয়েছে। এখানে হাদীসটির সঙ্গে যোগসূত্র শুধু একই ক্রিয়া। একসঙ্গে থাকা কয়েকজন মানুষের মধ্যে যেখানে নামায কায়েম হয় না, সেখানে শয়তান আধিপত্য পায়। প্রতিকার হিসেবে এসেছে জামাআত, আর নেকড়ে ধরে দলছুট পশুটাকেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Party Known by Its State",
+          "bn": "অবস্থা দিয়ে চেনা এক দল"
+        },
+        "p": [
+          {
+            "en": "Ula'ika hizbu ash-shaytan: those are the party of Satan. At-Tabari glosses hizb as his troops and his followers. Al-Qurtubi gives his faction and his band, ta'ifatuhu wa-rahtuhu. The Muyassar: the party of Satan and his followers. Ibn Kathir defines the term by the verse's own first half: those over whom Satan has gained mastery, so that he made them forget the remembrance of Allah. On every gloss it is a body of people who follow; on Ibn Kathir's it is identified only by what has happened inside them.",
+            "bn": "উলাইকা হিযবুশ শাইতান: এরাই শয়তানের দল। তাবারী হিযব শব্দের অর্থ করেন তার বাহিনী আর তার অনুসারী। কুরতুবী বলেন তার গোষ্ঠী আর তার দলবল, তাইফাতুহু ওয়া রাহতুহু। মুয়াসসারে আছে: শয়তানের দল ও তার অনুসারীরা। ইবন কাসীর শব্দটির সংজ্ঞা দেন আয়াতের প্রথম অর্ধেক দিয়েই: যাদের উপর শয়তান আধিপত্য পেয়েছে, ফলে তাদের আল্লাহর জিকির ভুলিয়ে দিয়েছে। প্রতিটি ব্যাখ্যায় এরা এমন এক দল, যারা কারও পেছনে চলে। আর ইবন কাসীরের ব্যাখ্যায় এদের চেনা যায় কেবল তাদের ভেতরে কী ঘটেছে তা দিয়ে।"
+          },
+          {
+            "en": "That shapes how the name is read. No one in the verse signs up, swears loyalty or claims the title. Membership is described from within: a heart mastered and a remembrance lost. As-Sa'di, on this verse, quotes another passage about the same enemy: he only invites his party to be among the companions of the blaze (35:6). The call there is Satan's, and so is the end it leads to. The party is invited by him, gathered by him, and on al-Qurtubi's fourth reading of istahwadha, held together by him.",
+            "bn": "নামটা কীভাবে পড়তে হবে, সেটা এখান থেকেই ঠিক হয়। আয়াতে কেউ নাম লেখায় না, আনুগত্যের শপথ করে না, উপাধিটাও দাবি করে না। সদস্যপদের বিবরণ দেওয়া হয়েছে ভেতর থেকে: দখল হয়ে যাওয়া অন্তর আর হারিয়ে যাওয়া জিকির। সা'দী এ আয়াতের ব্যাখ্যায় একই শত্রু সম্পর্কে আরেকটি আয়াত উদ্ধৃত করেন: সে তো তার দলকে ডাকে শুধু এজন্য যে তারা জ্বলন্ত আগুনের বাসিন্দা হবে (৩৫:৬)। ডাকটা শয়তানের, আর যে পরিণতির দিকে ডাকে সেটাও তারই ঠিক করা। দলটাকে সে-ই ডাকে, সে-ই জড়ো করে। আর কুরতুবীর চতুর্থ অর্থ ধরলে, সে-ই তাদের একসঙ্গে বেঁধে রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sold at a Loss",
+          "bn": "লোকসানে বিকিয়ে দেওয়া"
+        },
+        "p": [
+          {
+            "en": "Ala inna hizba ash-shaytani humu al-khasirun: unquestionably, the party of Satan, they are the losers. At-Tabari explains al-khasirun as al-halikun al-maghbunun fi safqatihim, the ruined, those cheated in their bargain. Al-Qurtubi takes up the same picture of trade and names the goods. They lost in their sale, he says, because they sold the Garden for Hell, and sold guidance for misguidance. Both hear in the word a deal in which what came back was worth far less.",
+            "bn": "আলা ইন্না হিযবাশ শাইতানি হুমুল খাসিরূন: জেনে রাখো, শয়তানের দলই ক্ষতিগ্রস্ত। তাবারী আল-খাসিরূন শব্দের ব্যাখ্যা দেন আল-হালিকূন আল-মাগবূনূন ফী সাফকাতিহিম বলে: যারা ধ্বংস হয়েছে, যারা নিজেদের লেনদেনে ঠকেছে। কুরতুবী একই বাণিজ্যের ছবি ধরে রাখেন, আর পণ্যগুলোর নামও বলে দেন। তিনি বলেন, তারা তাদের বেচাকেনায় লোকসান করেছে, কারণ জান্নাতের বদলে জাহান্নাম কিনেছে, হিদায়াতের বদলে গোমরাহি। দুজনেই শব্দটার ভেতরে এমন এক সওদা দেখতে পান, যেখানে বদলে যা এসেছে তার দাম অনেক কম।"
+          },
+          {
+            "en": "As-Sa'di counts what went: they lost their religion and their world, themselves and their families. The Muyassar gives the loss its span: they are the losers in this world and in the Hereafter. Read together, the glosses leave nothing outside the loss. It is not one poor trade; it is the whole account. And the verse delivers the verdict with ala, unquestionably, as the translation renders it, so that the listener is called to attention before the word is spoken.",
+            "bn": "সা'দী গুনে দেখান কী কী গেছে: তারা হারিয়েছে নিজেদের দ্বীন ও দুনিয়া, নিজেদের সত্তা ও পরিবার। মুয়াসসার ক্ষতির পরিসর বলে দেয়: তারা দুনিয়া ও আখিরাত দুই জায়গাতেই ক্ষতিগ্রস্ত। ব্যাখ্যাগুলো একসঙ্গে পড়লে ক্ষতির বাইরে আর কিছু বাকি থাকে না। এটা একটা খারাপ সওদা নয়, পুরো হিসাবটাই লোকসানের। আর আয়াতটি রায় শোনায় 'আলা' দিয়ে, অনুবাদে যার অর্থ 'জেনে রাখো'। শব্দটা উচ্চারণের আগেই শ্রোতাকে সজাগ করে দেওয়া হয়।"
+          },
+          {
+            "en": "The same frame recurs across the passage. 58:18 ended: ala innahum humu al-kadhibun, unquestionably, it is they who are the liars. This verse ends: ala inna hizba ash-shaytani humu al-khasirun. And 58:22 will end: ala inna hizba Allahi humu al-muflihun, unquestionably, the party of Allah, they are the successful. Three verdicts share one frame: the truth about their claim, what they became, and the party with the opposite end.",
+            "bn": "একই কাঠামো গোটা অংশে বারবার ফিরে আসে। ৫৮:১৮ শেষ হয়েছিল এভাবে: আলা ইন্নাহুম হুমুল কাযিবূন, জেনে রেখো, তারাই মিথ্যাবাদী। এ আয়াত শেষ হয়: আলা ইন্না হিযবাশ শাইতানি হুমুল খাসিরূন। আর ৫৮:২২ শেষ হবে: আলা ইন্না হিযবাল্লাহি হুমুল মুফলিহূন, জেনে রেখো, আল্লাহর দলই সফল। একই কাঠামোয় তিনটি রায়: তাদের দাবির আসল সত্য, তারা কী হয়ে গেছে, আর বিপরীত পরিণতির সেই দল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Overcoming Belongs Elsewhere",
+          "bn": "শেষ বিজয় অন্য কারও"
+        },
+        "p": [
+          {
+            "en": "The two verses in between give the frame its turn. In 58:20 those who oppose Allah and His Messenger will be among the most humbled, and in 58:21 Allah has written: I will surely overcome, I and My messengers. The verb there, la-aghlibanna, is from ghalaba, the very word at-Tabari, al-Baghawi and the Muyassar used to explain istahwadha. Satan's mastery over his party is real, but the passage does not leave overcoming with him. It assigns it to Allah and His messengers.",
+            "bn": "মাঝের দুই আয়াত কাঠামোটাকে মোড় ঘুরিয়ে দেয়। ৫৮:২০ বলে, যারা আল্লাহ ও তাঁর রসূলের বিরোধিতা করে তারা সবচেয়ে লাঞ্ছিতদের মধ্যে থাকবে। ৫৮:২১ বলে, আল্লাহ লিখে দিয়েছেন: অবশ্যই আমি ও আমার রসূলগণ বিজয়ী হব। সেখানে ক্রিয়াটি লাআগলিবান্না, এসেছে গালাবা থেকে। এটাই সেই শব্দ, যা দিয়ে তাবারী, বাগাভী আর মুয়াসসার ইসতাহওয়াযার ব্যাখ্যা করেছেন। নিজের দলের উপর শয়তানের আধিপত্য সত্যি। কিন্তু এই অংশ বিজয়কে তার হাতে রেখে দেয় না। শেষ কথা হিসেবে বিজয়কে সঁপে দেয় আল্লাহ ও তাঁর রসূলদের হাতে।"
+          },
+          {
+            "en": "Then 58:22 describes the other party: people who do not love those who oppose Allah and His Messenger, even their own kin, in whose hearts He has written faith, and it names them the party of Allah, the successful. Its glosses belong to its own page. It is enough to see the pairing. One party is defined by what was taken from it, the remembrance of Allah. The other is defined by what was written into it, faith.",
+            "bn": "তারপর ৫৮:২২ অন্য দলটির বর্ণনা দেয়। তারা আল্লাহ ও তাঁর রসূলের বিরোধীদের ভালোবাসে না, সে বিরোধী নিজের আত্মীয় হলেও। আল্লাহ তাদের অন্তরে ঈমান লিখে দিয়েছেন। আয়াতটি তাদের নাম দেয় আল্লাহর দল, সফলকাম। সে আয়াতের ব্যাখ্যাগুলো তার নিজের পাতায় আছে। জোড়াটা চোখে পড়াই যথেষ্ট। একটি দলের পরিচয় তার কাছ থেকে কী কেড়ে নেওয়া হয়েছে তা দিয়ে: আল্লাহর জিকির। অন্য দলের পরিচয় তার ভেতরে কী লিখে দেওয়া হয়েছে তা দিয়ে: ঈমান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Held Up to One's Own Heart",
+          "bn": "নিজের অন্তরের সামনে ধরা আয়না"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes the people of this passage as the text describes them: hypocrites whose hearts were mastered and whose oaths covered what they were. It licenses nothing against any living person or community. It does not let anyone call a present-day group, movement or neighbour the party of Satan, and none of the commentaries fetched for it puts it to such use. The name is given by a condition of the heart, and that is something no onlooker can see.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি এই অংশের লোকদের বর্ণনা দেয় ঠিক যেভাবে কুরআন তাদের বর্ণনা করেছে: এমন মুনাফিক, যাদের অন্তর দখল হয়ে গিয়েছিল আর শপথ দিয়ে যারা নিজেদের আসল চেহারা ঢেকে রাখত। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। আজকের কোনো দল, আন্দোলন বা প্রতিবেশীকে শয়তানের দল বলে ডাকার ছাড়পত্রও এতে নেই। এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই একে এভাবে ব্যবহার করেনি। নামটা আসে অন্তরের এক অবস্থা থেকে, আর সে অবস্থা বাইরে থেকে কেউ দেখতে পায় না।"
+          },
+          {
+            "en": "What the verse does invite is a look inward. Ibn Kathir's sentence, so he does with everyone he masters, makes the process general, and the hadith brings it down to three people in a village. The process is quiet: a mastery that grows, and a remembrance that slips, by heedlessness or by being set aside, as al-Qurtubi allows. The guard the verse points to is the very thing that was lost, the remembrance of Allah, and the hadith names one of its homes: prayer established together, so that no one is left at the edge.",
+            "bn": "এ আয়াত যা চায় তা হলো নিজের ভেতরে তাকানো। ইবন কাসীরের বাক্যটি, যার উপরই সে আধিপত্য পায় তার সঙ্গে এমনটাই করে, ব্যাপারটিকে সবার জন্য সাধারণ করে দেয়। আর হাদীসটি একে নামিয়ে আনে এক গ্রামের তিনজন মানুষের স্তরে। পুরো ব্যাপারটা ঘটে নিঃশব্দে। আধিপত্য ধীরে বাড়ে, আর জিকির হাত থেকে ফসকে যায়, গাফিলতিতে হোক বা ছেড়ে দেওয়ায়, কুরতুবী দুটোই সম্ভব বলেছেন। আয়াত যে পাহারার দিকে ইঙ্গিত করে, তা ঠিক সেই জিনিস যা হারিয়ে গিয়েছিল: আল্লাহর জিকির। আর হাদীস তার একটি ঠিকানা বলে দেয়: একসঙ্গে কায়েম করা নামায, যাতে কেউ কিনারায় একা পড়ে না থাকে।"
+          }
+        ]
+      }
+    ]
+  },
   "58:22": {
     "sections": [
       {
