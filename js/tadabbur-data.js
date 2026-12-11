@@ -56343,6 +56343,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Remember that the One who gives you every provision could withhold it, so worship Him alone, and soften rather than stiffen when the truth reaches you.",
     "lessonBn": "মনে রাখুন, যিনি আপনাকে সব রিযক দেন, তিনি চাইলে তা আটকেও দিতে পারেন। তাই কেবল তাঁরই ইবাদত করুন, আর সত্য সামনে এলে শক্ত না হয়ে নরম হোন।"
+  },
+  "67:10": {
+    "reflectionEn": "Inside the Fire, a group answers the keepers: yes, a warner came, and we called him a liar. Then they say one thing more: if only we had been listening, or reasoning, we would not be among the people of the Blaze. They do not blame the message, or a lack of warning. They name two things they had all along and left unused: an ear that could have heard and a mind that could have weighed what it heard. The regret is real, but it comes where it can no longer help. I read the same verse now, while it still can. What am I hearing these days without really listening? And what do I already know to be true that I have not let myself think through?",
+    "reflectionBn": "আগুনের ভেতর থেকে একদল লোক রক্ষীদের জবাব দেয়: হ্যাঁ, সতর্ককারী এসেছিলেন, আমরাই তাঁকে মিথ্যাবাদী বলেছিলাম। তারপর তারা আরেকটা কথা বলে: আমরা যদি শুনতাম, কিংবা বুঝতাম, তাহলে আজ জ্বলন্ত আগুনের বাসিন্দাদের দলে থাকতাম না। দোষটা তারা বার্তার ঘাড়ে চাপায় না, সতর্কবাণী না পাওয়ার অজুহাতও দেয় না। তারা নাম নেয় এমন দুটি জিনিসের, যা সারাজীবন তাদের কাছেই ছিল, অথচ কাজে লাগায়নি: শোনার মতো কান, আর শোনা কথা যাচাই করার মতো বুদ্ধি। আফসোসটা খাঁটি, কিন্তু এসেছে এমন জায়গায়, যেখানে তা আর কোনো কাজে আসে না। এই আয়াতই আমি পড়ছি এখন, যখন কাজে আসার সময় আছে। আজকাল কোন কথা আমি কানে শুনছি ঠিকই, অথচ মন দিয়ে শুনছি না? আর কোন সত্য আমি আগে থেকেই জানি, অথচ নিজেকে তা ভেবে দেখার সুযোগ দিইনি?",
+    "pointsEn": [
+      "Which reminder have I heard so often that I no longer actually listen to it?",
+      "When a warning reaches me, do I listen like someone looking for the truth, or like someone waiting for it to end?",
+      "Is there something I already understand to be right that I avoid thinking through, because I can see where it would lead?",
+      "Do I treat my hearing and my mind as gifts I will be asked about, or only as tools for getting what I want?",
+      "What would I wish, on that Day, that I had listened to this week?"
+    ],
+    "pointsBn": [
+      "কোন উপদেশ আমি এতবার শুনেছি যে এখন আর আসলে কান দিয়ে শুনি না?",
+      "কোনো সতর্কবাণী কানে এলে আমি কি সত্য খুঁজছে এমন মানুষের মতো শুনি, নাকি কথাটা কখন শেষ হবে সেই অপেক্ষায় থাকি?",
+      "এমন কিছু কি আছে, যা ঠিক বলে আমি আগেই বুঝি, তবু ভেবে দেখা এড়িয়ে চলি, কারণ জানি ভাবলে কোথায় গিয়ে দাঁড়াতে হবে?",
+      "শোনার শক্তি আর বুদ্ধিকে আমি কি এমন নিয়ামত মনে করি যার হিসাব দিতে হবে, নাকি শুধু নিজের চাওয়া আদায়ের হাতিয়ার?",
+      "সেই দিনে দাঁড়িয়ে আমি কী চাইব, এ সপ্তাহে কোন কথাটা মন দিয়ে শুনলে ভালো হতো?"
+    ],
+    "lessonEn": "Use the hearing and the mind Allah gave you while a warning can still help you: listen as one who seeks the truth, and think it through before regret comes too late.",
+    "lessonBn": "আল্লাহ যে শোনার শক্তি আর বুদ্ধি দিয়েছেন, সতর্কবাণী কাজে আসার সময় থাকতেই তা কাজে লাগান: সত্য খোঁজে এমন মানুষের মতো শুনুন, আর আফসোস দেরিতে আসার আগেই ভেবে দেখুন।"
   }
 };
 

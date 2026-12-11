@@ -599,6 +599,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "67:10": {
+    "sections": [
+      {
+        "h": {
+          "en": "Wa-Qalu: A Further Admission",
+          "bn": "ওয়া কালু: আরও এক স্বীকারোক্তি"
+        },
+        "p": [
+          {
+            "en": "Wa-qalu law kunna nasma'u aw na'qilu ma kunna fi ashab as-sa'ir: and they will say, if only we had been listening or reasoning, we would not be among the companions of the Blaze. The keepers' question in 67:8 has already been answered in 67:9, with a yes and an admission that the warner was denied. This verse is a further sentence from the same mouths, and it turns from what the warner did to what the speakers themselves failed to do.",
+            "bn": "ওয়া কালু লাও কুন্না নাসমাউ আও না'কিলু মা কুন্না ফী আসহাবিস সাঈর: তারা আরও বলবে, আমরা যদি শুনতাম অথবা বুঝতাম, তাহলে জ্বলন্ত আগুনের বাসিন্দাদের মধ্যে থাকতাম না। রক্ষীদের যে প্রশ্ন ৬৭:৮ আয়াতে এসেছে, তার জবাব ৬৭:৯ আয়াতেই দেওয়া হয়ে গেছে: হ্যাঁ, সতর্ককারী এসেছিলেন, আর আমরা তাঁকে অস্বীকার করেছিলাম। এ আয়াতে একই মুখ থেকে আরেকটা কথা বেরোয়। এবার আলোচনা সতর্ককারী কী করেছিলেন তা নিয়ে নয়, তারা নিজেরা কী করেনি তা নিয়ে।"
+          },
+          {
+            "en": "At-Tabari reads this verse and the next together and names the speakers: the group that was thrown into the Fire, speaking to its keepers. He then supplies the time words the Arabic leaves unsaid. If we had, in the world, been listening to the warners and the counsel they brought us, or understanding from them what they were calling us to, we would not today be among the people of the Fire. His paraphrase stretches the verse between two moments: the world, where listening was possible, and the day on which it is regretted.",
+            "bn": "তাবারী এ আয়াত আর পরের আয়াতকে একসঙ্গে পড়েন এবং বক্তাদের পরিচয় দেন: যে দলকে আগুনে ফেলা হয়েছে, তারা কথা বলছে জাহান্নামের রক্ষীদের সঙ্গে। আরবিতে যে সময়ের শব্দগুলো উহ্য, তিনি সেগুলো যোগ করে দেন। দুনিয়ায় যদি আমরা সতর্ককারীদের কথা আর তাঁদের আনা নসীহত শুনতাম, কিংবা তাঁরা আমাদের যেদিকে ডাকতেন তা তাঁদের কাছ থেকে বুঝে নিতাম, তাহলে আজ আমরা আগুনের বাসিন্দাদের মধ্যে থাকতাম না। তাঁর এই ব্যাখ্যায় আয়াতটি দুই মুহূর্তের মাঝে টানা: দুনিয়া, যেখানে শোনা সম্ভব ছিল, আর সেই দিন, যেদিন না শোনার আফসোস।"
+          },
+          {
+            "en": "Two commentators name the tone of the sentence with the same word. The Muyassar opens its gloss with and they said, mu'tarifin, acknowledging. As-Sa'di says they spoke acknowledging that they were not fit for guidance and right direction. The next verse then uses the verb outright, fa-'tarafu bi-dhanbihim, so they confessed their sin, and what follows that confession belongs to 67:11. Here the acknowledgement still takes the form of a wish about the past, and the wish names exactly two things.",
+            "bn": "দুজন তাফসীরকার বাক্যটির সুর একই শব্দে ধরেছেন। মুয়াসসার ব্যাখ্যা শুরু করে এভাবে: তারা বলল, মু'তারিফীন, অর্থাৎ স্বীকার করে। সা'দী বলেন, তারা কথাটা বলেছিল এই স্বীকারোক্তি নিয়ে যে হেদায়েত আর সঠিক পথের যোগ্য তারা ছিল না। পরের আয়াত ক্রিয়াটি সরাসরি ব্যবহার করে: ফা'তারাফূ বিযামবিহিম, তারা নিজেদের গুনাহ স্বীকার করল। সেই স্বীকারোক্তির পরে যা আসে, তা ৬৭:১১ আয়াতের আলোচনা। এখানে স্বীকারোক্তি এখনো অতীত নিয়ে এক আক্ষেপের রূপে, আর সেই আক্ষেপে নাম আসে ঠিক দুটি জিনিসের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heard From the Warners",
+          "bn": "সতর্ককারীদের মুখে যা শোনার ছিল"
+        },
+        "p": [
+          {
+            "en": "Nasma': listening to what? The commentators agree that the object is the message. At-Tabari: from the warners, the counsel they brought us. Al-Baghawi: from the messengers, what they brought us. Al-Qurtubi glosses the nudhur, the warners, as the messengers, and has them heard for what they came with. Ibn Kathir, in Arabic, has the speakers say: or had we heard what Allah sent down of the truth. As-Sa'di names the same object: hearing what Allah sent down and what the messengers brought.",
+            "bn": "নাসমাউ: কী শোনা? তাফসীরকারেরা একমত যে শোনার বিষয় বার্তাটি। তাবারী: সতর্ককারীদের কাছ থেকে, তাঁরা আমাদের যে নসীহত এনেছিলেন। বাগাভী: রাসূলদের কাছ থেকে, তাঁরা আমাদের কাছে যা নিয়ে এসেছিলেন। কুরতুবী নুযুর, অর্থাৎ সতর্ককারীদের ব্যাখ্যা করেন রাসূল বলে, আর শোনার বিষয় বলেন তাঁদের আনা বার্তা। ইবন কাসীর আরবি তাফসীরে বক্তাদের মুখে বসান: কিংবা আল্লাহ যে সত্য নাযিল করেছেন তা যদি শুনতাম। সা'দীও একই বিষয়ের নাম নেন: আল্লাহ যা নাযিল করেছেন আর রাসূলগণ যা নিয়ে এসেছেন, তা শোনা।"
+          },
+          {
+            "en": "So the hearing they regret is not hearing in general. Sounds reached them well enough; in 67:9 they report that a warner came and that they denied him. What they missed was the content, heard as words addressed to them. Na'qil gets the same treatment. At-Tabari has or understood from them what they were calling us to; al-Baghawi writes na'qilu minhum and al-Qurtubi na'qilu 'anhum, understand from them. In each case reasoning is given a definite object, the call of the warners, and not cleverness in the abstract.",
+            "bn": "অতএব যে শোনার জন্য তাদের আফসোস, তা সাধারণ অর্থে কানে শব্দ যাওয়া নয়। শব্দ তো তাদের কানে ঠিকই পৌঁছেছিল। ৬৭:৯ আয়াতে তারা নিজেরাই বলে, সতর্ককারী এসেছিলেন আর তারা তাঁকে অস্বীকার করেছিল। তারা যা হারিয়েছে, তা হলো বার্তার মর্ম, নিজেদের উদ্দেশে বলা কথা হিসেবে শোনা। না'কিল শব্দটির ব্যাখ্যাও একই ধাঁচের। তাবারী বলেন, কিংবা তাঁরা আমাদের যেদিকে ডাকতেন তা তাঁদের কাছ থেকে বুঝতাম। বাগাভী লেখেন না'কিলু মিনহুম, কুরতুবী না'কিলু আনহুম: তাঁদের কাছ থেকে বুঝতাম। প্রতিটি ব্যাখ্যায় বোঝার একটা নির্দিষ্ট বিষয় আছে, সতর্ককারীদের ডাক। বিমূর্ত চালাকি বা মেধার কথা এখানে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heard as One Who Takes In",
+          "bn": "মনে গেঁথে নেওয়ার মতো শোনা"
+        },
+        "p": [
+          {
+            "en": "Ibn Abbas is quoted on the verse by both al-Qurtubi and al-Baghawi, in nearly the same words: if only we had heard the guidance, or understood it. Al-Baghawi's wording carries a further clause, fa-na'malu bihi, and acted upon it. With that addition the regret reaches past the ear and the mind to what a person does. On this report, listening and understanding were meant to end in action, and the speakers in the Fire are regretting a chain that broke at its very first link.",
+            "bn": "ইবন আব্বাস (রাঃ)-এর ব্যাখ্যা কুরতুবী আর বাগাভী দুজনেই এনেছেন, প্রায় একই শব্দে: আমরা যদি হেদায়েতের কথা শুনতাম, কিংবা তা বুঝতাম। বাগাভীর বর্ণনায় আরেকটা অংশ যোগ হয়েছে: ফানা'মালু বিহি, আর সে অনুযায়ী আমল করতাম। এই সংযোজনে আফসোস কান আর বুদ্ধি পেরিয়ে মানুষের কাজ পর্যন্ত গিয়ে পৌঁছায়। এ বর্ণনা অনুযায়ী শোনা আর বোঝার শেষ গন্তব্য ছিল আমল। আগুনের ভেতরের বক্তারা আফসোস করছে এমন এক শিকলের জন্য, যা প্রথম কড়াতেই ছিঁড়ে গিয়েছিল।"
+          },
+          {
+            "en": "A second gloss describes the kind of listening and reasoning meant. Al-Baghawi gives it in the name of az-Zajjaj: if only we had heard as one hears who takes in and reflects, or reasoned as one reasons who distinguishes and looks, we would not be among the people of the Fire. Al-Qurtubi has nearly the same words, following Ibn Abbas's gloss after an or, with no separate name attached. The two commentators thus carry one gloss, named in the first and unnamed in the second.",
+            "bn": "দ্বিতীয় এক ব্যাখ্যা বলে, কেমন শোনা আর কেমন বোঝার কথা হচ্ছে। বাগাভী তা এনেছেন যাজ্জাজের নামে: আমরা যদি শুনতাম সেই মানুষের মতো, যে কথা মনে গেঁথে নেয় আর তা নিয়ে ভাবে, কিংবা বুঝতাম সেই মানুষের মতো, যে ভালো-মন্দ আলাদা করে আর খুঁটিয়ে দেখে, তাহলে আগুনের বাসিন্দাদের মধ্যে থাকতাম না। কুরতুবী প্রায় একই কথা এনেছেন ইবন আব্বাস (রাঃ)-এর ব্যাখ্যার পরে 'অথবা' দিয়ে জুড়ে, আলাদা কারও নাম ছাড়া। ফলে দুজন তাফসীরকার একই ব্যাখ্যা বহন করছেন, একজন নামসহ, অন্যজন নাম ছাড়া।"
+          },
+          {
+            "en": "The Muyassar compresses the thought into a sentence: had we listened as a seeker of the truth listens, or thought about what we were being called to, we would not be counted among the people of the Fire. On these glosses, the speakers do not regret a lack of ears or brains. They regret a manner of hearing that takes the message in and looks for the truth in it, and a use of the mind that weighs and discerns. Two other commentators word it more starkly, as a later section shows.",
+            "bn": "মুয়াসসার পুরো ভাবটা এক বাক্যে গুটিয়ে আনে: সত্য খোঁজে এমন মানুষ যেভাবে শোনে, আমরা যদি সেভাবে শুনতাম, কিংবা যেদিকে আমাদের ডাকা হচ্ছিল তা নিয়ে ভাবতাম, তাহলে আগুনের বাসিন্দাদের কাতারে গোনা হতাম না। এসব ব্যাখ্যা অনুযায়ী বক্তাদের আফসোস কান বা মগজের অভাব নিয়ে নয়। আফসোস শোনার এক ধরন নিয়ে, যে শোনা বার্তাটাকে ভেতরে নেয় আর তাতে সত্য খোঁজে। আর বুদ্ধির এমন ব্যবহার নিয়ে, যা ওজন করে আর পার্থক্য করে। অন্য দুজন তাফসীরকার কথাটা আরও কঠোর ভাষায় বলেছেন, পরের এক অংশে তা আসছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Both Roads to Guidance Closed",
+          "bn": "হেদায়েতের দুই পথই বন্ধ"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di explains why the verse names these two faculties. In saying it, he writes, they denied that they had the roads of guidance at all. The first is hearing what Allah sent down and the messengers brought. The second is the reason that benefits its owner: it brings him to the realities of things, leads him to prefer what is good, and holds him back from everything whose outcome is blameworthy. Then he closes the account in a short line: so they had neither hearing nor reason.",
+            "bn": "আয়াতটি কেন এই দুটি শক্তিরই নাম নেয়, সা'দী তা ব্যাখ্যা করেন। তাঁর মতে, এ কথা বলে তারা নিজেরাই স্বীকার করল যে হেদায়েতের পথগুলো তাদের কাছে ছিল না। প্রথম পথ: আল্লাহ যা নাযিল করেছেন আর রাসূলগণ যা এনেছেন, তা শোনা। দ্বিতীয় পথ: এমন বুদ্ধি, যা তার মালিকের উপকারে আসে। সে বুদ্ধি তাকে বিষয়ের আসল রূপ পর্যন্ত পৌঁছে দেয়, ভালোকে বেছে নিতে শেখায়, আর যে কাজের পরিণাম নিন্দনীয় তা থেকে ফিরিয়ে রাখে। তারপর ছোট্ট এক বাক্যে হিসাব শেষ করেন: ফলে তাদের না ছিল শোনা, না ছিল বুদ্ধি।"
+          },
+          {
+            "en": "He then sets them against their opposites, the people of certainty and knowledge, of truthfulness and faith. These, he says, supported their faith with both kinds of proof. With the proofs of hearing, al-adilla as-sam'iyya, they heard what came from Allah and what His Messenger brought, as knowledge, recognition and practice. With the proofs of reason, al-adilla al-'aqliyya, they knew guidance from misguidance, the beautiful from the ugly, and good from evil. Their share of faith, he adds, follows what Allah has granted them of holding to both the reasoned and the transmitted.",
+            "bn": "এরপর তিনি তাদের বিপরীত দলটির কথা বলেন: ইয়াকীন আর মারিফাতের মানুষ, সত্যবাদিতা আর ঈমানের মানুষ। তাঁর ভাষায়, এঁরা নিজেদের ঈমানকে দুই ধরনের দলিল দিয়ে মজবুত করেছেন। শ্রুতির দলিল, আল-আদিল্লা আস-সাম'ইয়্যা দিয়ে তাঁরা শুনেছেন আল্লাহর কাছ থেকে যা এসেছে আর তাঁর রাসূল যা এনেছেন, জ্ঞান, উপলব্ধি আর আমল হিসেবে। বুদ্ধির দলিল, আল-আদিল্লা আল-আকলিয়্যা দিয়ে তাঁরা চিনেছেন হেদায়েত আর গোমরাহি, সুন্দর আর কুৎসিত, ভালো আর মন্দ। তিনি যোগ করেন, ঈমানে তাঁদের অংশ ততটুকু, যতটুকু আল্লাহ তাঁদের বুদ্ধির কথা আর বর্ণিত কথা দুটোই মেনে চলার তাওফীক দিয়েছেন।"
+          },
+          {
+            "en": "On his frame, hearing names what reaches a person from outside, the revelation and the messenger who brings it, and reason names what a person can recognise when they weigh it. His last line returns the matter to Allah: glory be to Him who singles out with His favour whom He wills, grants His gift to whom He wills of His servants, and forsakes whoever is not fit for good. The verse leaves the regret with the speakers, and as-Sa'di leaves the outcome with Allah.",
+            "bn": "তাঁর এই কাঠামোয় শোনা মানে বাইরে থেকে মানুষের কাছে যা আসে: ওহী, আর তা বয়ে আনা রাসূল। বুদ্ধি মানে মানুষ নিজে ওজন করে যা চিনতে পারে। সা'দীর শেষ বাক্য বিষয়টাকে আল্লাহর কাছে ফিরিয়ে দেয়: পবিত্র তিনি, যিনি যাকে চান নিজের অনুগ্রহে বিশেষ করে নেন, বান্দাদের মধ্যে যাকে চান দান করেন, আর যে কল্যাণের যোগ্য নয় তাকে সাহায্য থেকে বঞ্চিত রাখেন। আয়াত আফসোসটা রেখে দেয় বক্তাদের কাছে, আর সা'দী পরিণতিটা রেখে দেন আল্লাহর হাতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Remorse With No Use Left",
+          "bn": "যে অনুশোচনা আর কাজে আসে না"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir has them say: had we had minds that we benefited from, or heard what Allah sent down of the truth, we would not have been in the disbelief in Allah and the self-delusion about Him that we were in. But we had no understanding by which to take in what the messengers brought, and no reason to guide us to following them. In the abridged English he frames the verse by its timing: they have no recourse but to blame themselves, and they feel remorse when remorse will be of no benefit to them.",
+            "bn": "ইবন কাসীর তাদের মুখে বসান: আমাদের যদি এমন বুদ্ধি থাকত যা থেকে আমরা উপকার নিতাম, কিংবা আল্লাহ যে সত্য নাযিল করেছেন তা শুনতাম, তাহলে আল্লাহর সঙ্গে কুফরি আর তাঁর ব্যাপারে আত্মপ্রবঞ্চনার যে অবস্থায় ছিলাম, তাতে থাকতাম না। কিন্তু রাসূলগণ যা এনেছিলেন তা ধারণ করার মতো বোধ আমাদের ছিল না, তাঁদের অনুসরণের পথ দেখানোর মতো বুদ্ধিও ছিল না। সংক্ষিপ্ত ইংরেজি সংস্করণে তিনি আয়াতটির সময়টা চিনিয়ে দেন: নিজেদের দোষ দেওয়া ছাড়া তাদের আর কোনো উপায় থাকবে না, আর তারা অনুতপ্ত হবে এমন সময়ে, যখন অনুতাপ তাদের কোনো উপকারে আসবে না।"
+          },
+          {
+            "en": "Al-Qurtubi draws a stronger inference. After the glosses he writes that this shows the disbeliever was given nothing of reason at all, and he sends the reader back to what he set out on the matter under Surat at-Tur. The inference is his, and it stays attached to his name here. The verse itself is worded as a wish in the speakers' own mouths, law kunna, if only we had been, and the Qur'an elsewhere speaks of hearts and ears that people have and do not use, as the next section shows.",
+            "bn": "কুরতুবী এখান থেকে আরও কঠোর একটা সিদ্ধান্ত টানেন। ব্যাখ্যাগুলোর পরে তিনি লেখেন, এ থেকে বোঝা যায় কাফিরকে বুদ্ধির কিছুই দেওয়া হয়নি। আর এ বিষয়ে সূরা তূরে তিনি যা বলেছেন, পাঠককে সেখানে ফিরে যেতে বলেন। সিদ্ধান্তটা তাঁর, তাই এখানেও তা তাঁর নামের সঙ্গেই থাকছে। আয়াতটি নিজে বক্তাদের মুখে এক আক্ষেপের রূপে: লাও কুন্না, আমরা যদি হতাম। আর কুরআন অন্য জায়গায় এমন হৃদয় আর কানের কথা বলে, যা মানুষের আছে অথচ সে কাজে লাগায় না। পরের অংশে তা আসছে।"
+          },
+          {
+            "en": "The commentators therefore lean in two directions, and both deserve a hearing. On the glosses of Ibn Abbas, az-Zajjaj and the Muyassar, the speakers regret a way of hearing and a way of reasoning that they did not take. On Ibn Kathir's paraphrase and al-Qurtubi's inference, they confess to having had no understanding that served them at all. This article does not decide between the two. Both share the confession itself, made at the one point where, as Ibn Kathir says, it can no longer bring any benefit.",
+            "bn": "ফলে তাফসীরকারদের ঝোঁক দুই দিকে, আর দুটোই শোনার মতো। ইবন আব্বাস (রাঃ), যাজ্জাজ আর মুয়াসসারের ব্যাখ্যায় বক্তারা আফসোস করছে শোনার এক ধরন আর বোঝার এক ধরনের জন্য, যা তারা বেছে নেয়নি। ইবন কাসীরের ব্যাখ্যা আর কুরতুবীর সিদ্ধান্তে তারা স্বীকার করছে, এমন কোনো বোধই তাদের ছিল না যা তাদের কাজে আসে। এই লেখা দুটোর মধ্যে রায় দেয় না। দুটোতেই আছে একই স্বীকারোক্তি, যা আসে ঠিক সেই মুহূর্তে, যখন ইবন কাসীরের ভাষায় তা আর কোনো উপকার বয়ে আনতে পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hearts to Reason With",
+          "bn": "যে হৃদয় দিয়ে বোঝা যায়"
+        },
+        "p": [
+          {
+            "en": "The Qur'an joins hearing and reasoning in other places, and reading those verses beside this one sharpens it. In 22:46 the question is put to people still in this world: have they not travelled through the land, so that they would have hearts with which to reason or ears with which to hear? The same two verbs, ya'qilun and yasma'un, are joined by the same aw, or, as in our verse. Then the verse explains: it is not the eyes that are blinded, but the hearts within the breasts.",
+            "bn": "কুরআন অন্য জায়গাতেও শোনা আর বোঝাকে পাশাপাশি রাখে। সেই আয়াতগুলো এর পাশে রেখে পড়লে এ আয়াতের অর্থ আরও ধারালো হয়। ২২:৪৬ আয়াতে প্রশ্নটা করা হয় এমন মানুষদের, যারা এখনো দুনিয়ায়: তারা কি যমীনে ভ্রমণ করেনি, যাতে তাদের এমন হৃদয় হয় যা দিয়ে বোঝে, কিংবা এমন কান যা দিয়ে শোনে? আরবিতে সেখানেও এই দুটি ক্রিয়া, ইয়া'কিলূন আর ইয়াসমাঊন, জুড়েছে সেই একই 'আও' বা 'অথবা' দিয়ে, যেমনটা আমাদের আয়াতে। তারপর আয়াতটি বলে: চোখ তো অন্ধ হয় না, অন্ধ হয় বুকের ভেতরের হৃদয়।"
+          },
+          {
+            "en": "Surat Qaf names the opposite case. In 50:37, after recalling the many generations destroyed before, it says that in this there is a reminder for whoever has a heart, or lends his hearing while he is present. Aw again joins the two, and the listening is described with care: alqa as-sam'a wa-huwa shahid, he gives his ear while attending. Read beside 67:10, the verse in Qaf describes what the speakers in the Fire wish they had done: a heart that understood, or an ear given fully while the reminder was still being spoken.",
+            "bn": "সূরা কাফ উল্টো দিকটা দেখায়। ৫০:৩৭ আয়াতে, আগের বহু ধ্বংস হওয়া জাতির কথা মনে করিয়ে দেওয়ার পর বলা হয়: এতে উপদেশ আছে তার জন্য, যার হৃদয় আছে, কিংবা যে উপস্থিত মন নিয়ে কান পাতে। এখানেও 'আও' দুটিকে জুড়েছে, আর শোনার বর্ণনা এসেছে যত্নের সঙ্গে: আলকাস সাম'আ ওয়া হুয়া শাহীদ, সে কান পেতে দেয়, মনোযোগ নিয়ে। ৬৭:১০ আয়াতের পাশে রাখলে সূরা কাফের আয়াতটি সেই কাজেরই ছবি আঁকে, যা আগুনের বক্তারা আফসোস করে বলছে করলে ভালো হতো: বোঝার মতো হৃদয়, কিংবা উপদেশ চলাকালেই পুরো মনোযোগে পেতে দেওয়া কান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Gift, Then a Question",
+          "bn": "আগে দান, পরে প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Al-Mulk itself returns to these faculties a few verses on. In 67:23 the Prophet ﷺ is told to say: it is He who brought you into being and made for you hearing, sight and hearts; little are you grateful. The hearing the speakers regret in 67:10 is named in 67:23 as a gift, and the af'ida, the hearts, are where reasoning happens, as 22:46 put it. Ingratitude there and regret here sit at the two ends of one line: a gift left unused in the world, then mourned in the Fire.",
+            "bn": "সূরা মুলক নিজেই কয়েক আয়াত পরে এই শক্তিগুলোর কাছে ফিরে আসে। ৬৭:২৩ আয়াতে নবী ﷺ-কে বলতে বলা হয়: তিনিই তোমাদের সৃষ্টি করেছেন, আর তোমাদের দিয়েছেন শোনার শক্তি, দেখার শক্তি আর হৃদয়; তোমরা শোকর করো খুব অল্পই। ৬৭:১০ আয়াতে যে শোনার জন্য বক্তাদের আফসোস, ৬৭:২৩ আয়াতে তারই নাম এসেছে দান হিসেবে। আর আফইদা, অর্থাৎ হৃদয়, সেখানেই বোঝার কাজ হয়, ২২:৪৬ আয়াত যেমন বলেছে। ওখানে অকৃতজ্ঞতা, এখানে আফসোস: একই রেখার দুই প্রান্ত। দুনিয়ায় পড়ে থাকা অব্যবহৃত দান, তারপর আগুনে তার জন্য বিলাপ।"
+          },
+          {
+            "en": "In 17:36 the same faculties stand under a question: the hearing, the sight and the heart, each of these will be asked about. No commentary consulted for 67:10 attaches a sound hadith to it. Al-Qurtubi relays a report from Abu Sa'id al-Khudri, raised to the Prophet ﷺ, that cites this verse; he names no collection and gives no grading, so it is only mentioned here and nothing rests on it. A narration that Ibn Kathir relays from Ahmad bears on the confession in 67:11 and is left for that verse.",
+            "bn": "১৭:৩৬ আয়াতে এই শক্তিগুলোই এক প্রশ্নের মুখে দাঁড়ায়: কান, চোখ আর হৃদয়, এদের প্রত্যেকটি সম্পর্কে জিজ্ঞাসা করা হবে। ৬৭:১০ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে কোনো সহীহ হাদীস জোড়েনি। কুরতুবী আবু সাঈদ খুদরী (রাঃ)-এর সূত্রে নবী ﷺ পর্যন্ত পৌঁছানো একটি বর্ণনা আনেন, যাতে এ আয়াতের উল্লেখ আছে। তিনি কোনো হাদীসগ্রন্থের নাম বলেননি, মানও জানাননি। তাই এখানে শুধু উল্লেখ করা হলো, এর উপর কিছু দাঁড় করানো হয়নি। ইবন কাসীর আহমাদ থেকে যে বর্ণনা আনেন, তা ৬৭:১১ আয়াতের স্বীকারোক্তির সঙ্গে সম্পর্কিত, তাই সেটি সেই আয়াতের জন্য রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Listening Before Law Kunna",
+          "bn": "লাও কুন্না বলার আগেই শোনা"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse reports what the people of the Fire will say, on the Day it describes. It licenses nothing against any living person or community, and it gives no reader a way of deciding who will be among them; that belongs to Allah alone, as the lesson drawn from 67:8 already says. The speakers' words are about themselves, and the one use the verse offers a reader is to hear them as words that could be about oneself.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি জানায়, যে দিনের কথা সে বলছে, সেদিন আগুনের বাসিন্দারা কী বলবে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। কে তাদের দলে থাকবে, তা ঠিক করার কোনো উপায়ও কোনো পাঠকের হাতে তুলে দেয় না। সে বিচার শুধু আল্লাহর, ৬৭:৮ আয়াতের শিক্ষাতেও সে কথা বলা হয়েছে। বক্তাদের কথা তাদের নিজেদের সম্পর্কে। পাঠকের জন্য আয়াতটির একটাই ব্যবহার: কথাগুলো এমনভাবে শোনা, যেন তা নিজের সম্পর্কেও হতে পারে।"
+          },
+          {
+            "en": "The wish in the verse looks back: if only we had been listening. Read now, it still points forward for the reader. Listen to the Qur'an as a seeker of the truth listens, ready to be addressed by it. Weigh what it says as someone who discerns and looks, and let understanding run on into action, as the report from Ibn Abbas in al-Baghawi has it. And a few verses on, 67:12 promises forgiveness and a great reward to those who fear their Lord unseen.",
+            "bn": "আয়াতের আক্ষেপটা পেছনের দিকে তাকায়: আমরা যদি শুনতাম। কিন্তু পাঠক যখন আজ তা পড়েন, তখন সেটা তাঁকে সামনের দিকে দেখায়। সত্য খোঁজে এমন মানুষ যেভাবে শোনে, কুরআন সেভাবে শুনুন, যেন কথাটা আপনাকেই বলা হচ্ছে। যে ভালো-মন্দ আলাদা করে আর খুঁটিয়ে দেখে, তার মতো করে কথাগুলো ওজন করুন। আর বোঝাকে আমল পর্যন্ত গড়াতে দিন, বাগাভীতে ইবন আব্বাস (রাঃ)-এর বর্ণনা যেমন বলে। কয়েক আয়াত পরেই ৬৭:১২ আয়াত ক্ষমা আর মহা পুরস্কারের প্রতিশ্রুতি দেয় তাদের, যারা না দেখেও নিজেদের রবকে ভয় করে।"
+          }
+        ]
+      }
+    ]
+  },
   "67:12": {
     "sections": [
       {
