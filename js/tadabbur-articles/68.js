@@ -1055,6 +1055,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "68:15": {
+    "sections": [
+      {
+        "h": {
+          "en": "Seven Words in His Voice",
+          "bn": "সাত শব্দে তার নিজের গলা"
+        },
+        "p": [
+          {
+            "en": "Idha tutla 'alayhi ayatuna qala asatiru al-awwalin: when Our verses are recited to him, he says, legends of the former peoples. In Arabic it is seven words. The verses before it have described one man by his habits. 68:10 forbids obeying every habitual swearer held in contempt; 68:11 to 68:13 add the backbiter, the carrier of talk, the hinderer of good, the transgressor, the sinner, the harsh one and the zanim; and 68:14 names what he possessed, wealth and sons. Here, for the first time in the passage, the portrait quotes him.",
+            "bn": "ইযা তুতলা আলাইহি আয়াতুনা কালা আসাতীরুল আওয়ালীন: তার কাছে যখন আমার আয়াত পড়া হয়, সে বলে, আগের লোকদের কিসসা। আরবিতে সাতটি শব্দ। এর আগের আয়াতগুলো একজন মানুষকে চিনিয়েছে তার স্বভাব দিয়ে। ৬৮:১০ নিষেধ করেছে কথায় কথায় কসম খাওয়া হীন লোকের কথা মানতে। ৬৮:১১ থেকে ৬৮:১৩ যোগ করেছে আরও কিছু: পেছনে নিন্দা করা, কথা লাগিয়ে বেড়ানো, ভালো কাজে বাধা দেওয়া, সীমালঙ্ঘন, গুনাহ, রূঢ়তা আর যানীম হওয়া। ৬৮:১৪ জানিয়েছে তার কী ছিল: সম্পদ আর পুত্রসন্তান। এই আয়াতে এসে প্রথমবার বর্ণনাটি লোকটির নিজের কথা তুলে ধরে।"
+          },
+          {
+            "en": "What he says is short. The verse spends five words setting the scene and gives him two: asatir al-awwalin. Ayatuna, Our verses, is Allah speaking of His own words, so the sentence has Allah Himself reporting the reply that was made to them. Ma'arif al-Qur'an, treating 68:10 to 68:15 together, reads these verses as a description of the man's bad manners and arrogance, which leads into the brand of 68:16. That next verse, We will brand him upon the snout, belongs to its own page, and this page stays with the reply.",
+            "bn": "তার কথা খুবই ছোট। আয়াতটি পাঁচ শব্দে দৃশ্যটা সাজায়, আর তাকে দেয় দুই শব্দ: আসাতীরুল আওয়ালীন। আয়াতুনা, আমার আয়াত, এখানে আল্লাহ নিজের বাণীর কথা বলছেন। ফলে নিজের বাণীর জবাবে কী বলা হয়েছিল, সেটা আল্লাহ নিজেই আমাদের শোনাচ্ছেন। মাআরিফুল কুরআন ৬৮:১০ থেকে ৬৮:১৫ এক সঙ্গে আলোচনা করে। তার মতে এই আয়াতগুলো লোকটির বদ আচরণ আর অহংকারের বর্ণনা, যার পরে আসে ৬৮:১৬-এর দাগ দেওয়ার কথা। আমি তার শুঁড়ের উপর দাগ দেব, পরের এই আয়াত তার নিজের পাতায় থাকুক। এখানে আমরা থাকব জবাবটার সঙ্গে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Condition and Its Reply",
+          "bn": "শর্ত আর তার জবাব"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi, on this verse, explains how the sentence is built. Idha, when, is joined to the clause that comes after it, and qala, he says, is jawab al-jaza', the answer of the condition. From this he draws a point that concerns the verse before. Neither tutla nor qala can govern the an kana of 68:14, because what follows idha does not act on what precedes it, and an answer cannot govern a word placed before its condition: a governing word must come first, an answer must come after, and it cannot be both at once.",
+            "bn": "এই আয়াতে কুরতুবী বাক্যটির গঠন খুলে দেখান। ইযা, অর্থাৎ যখন, যুক্ত থাকে তার পরের বাক্যাংশের সঙ্গে। আর কালা, সে বলে, হলো জাওয়াবুল জাযা, শর্তের জবাব। এখান থেকে তিনি আগের আয়াত নিয়ে একটা কথা বের করেন। ৬৮:১৪-এর আন কানা শব্দকে তুতলা বা কালা কোনোটাই নিয়ন্ত্রণ করতে পারে না। কারণ ইযার পরে যা আসে, তা ইযার আগের শব্দে কাজ করে না। আবার শর্তের জবাব শর্তের আগে রাখা শব্দকে নিয়ন্ত্রণ করতে পারে না। নিয়ন্ত্রক শব্দকে আগে থাকতে হয়, জবাবকে থাকতে হয় পরে, একই সঙ্গে দুটো হওয়া সম্ভব নয়।"
+          },
+          {
+            "en": "That grammar settles a question the page on 68:14 lays out, and it is not retold here. Read as a sentence about the man, the shape says something too. The condition is the recitation and the answer is his reply, and in the verse's own wording nothing stands between them. The verb tutla is passive, so the verse does not name the reciter. The Muyassar supplies a word of its own: fa-idha qara'a 'alayhi ahadun, if anyone recited the verses of the Qur'an to him, he denied them. Whoever brought him the verses, the answer was the same.",
+            "bn": "এই ব্যাকরণ যে প্রশ্নের মীমাংসা করে, ৬৮:১৪-এর পাতায় তা সাজানো আছে, এখানে আর বলা হলো না। তবে বাক্যটিকে লোকটির ছবি হিসেবে পড়লে গঠনটাও কিছু বলে। শর্ত হলো তিলাওয়াত, জবাব হলো তার উত্তর। আয়াতের নিজের শব্দে এ দুয়ের মাঝখানে আর কিছু নেই। তুতলা ক্রিয়াটি কর্মবাচ্যে, তাই কে পড়ে শোনাচ্ছে আয়াত তা বলে না। মুয়াসসার নিজের একটা শব্দ বসিয়ে দেয়: ফা ইযা কারাআ আলাইহি আহাদুন, যে কেউ তাকে কুরআনের আয়াত পড়ে শোনালেই সে তা মিথ্যা বলত। আয়াত যে-ই নিয়ে আসুক, জবাব ছিল একই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mockery, Fable, Borrowed Lie",
+          "bn": "ঠাট্টা, উপকথা, ধার করা মিথ্যা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari paraphrases the reply in a full sentence: when the verses of Our Book are read to him, he says, hadha mimma katabahu al-awwalun, this is among what the ancients wrote. Then he gives the reason it was said: istihza'an bihi wa inkaran minhu an yakuna dhalika min 'ind Allah, in mockery of it, and in denial on his part that it is from Allah. Two motives sit in that clause. One is a tone, the scoffer's laugh. The other is a claim about origin: whatever the verses say, they did not come from Allah.",
+            "bn": "তাবারী জবাবটিকে একটা পূর্ণ বাক্যে খুলে বলেন: আমার কিতাবের আয়াত যখন তাকে পড়ে শোনানো হয়, সে বলে, হাযা মিম্মা কাতাবাহুল আওয়ালূন, এ তো আগের লোকেরা যা লিখে গেছে তারই অংশ। তারপর বলেন কেন এ কথা বলা হতো: ইসতিহযাআন বিহী ওয়া ইনকারান মিনহু আন ইয়াকূনা যালিকা মিন ইনদিল্লাহ। মানে, ঠাট্টা করে, আর এটা আল্লাহর কাছ থেকে এসেছে তা অস্বীকার করে। ছোট্ট এই অংশে দুটি উদ্দেশ্য আছে। একটা হলো সুর, বিদ্রূপকারীর হাসি। অন্যটা উৎস নিয়ে দাবি: আয়াতে যা-ই থাকুক, তা আল্লাহর কাছ থেকে আসেনি।"
+          },
+          {
+            "en": "Al-Qurtubi defines the phrase with three nouns: asatir al-awwalin are their abatil, turrahat and khurafat, their falsehoods, trifles and fables. He adds wa qad taqaddam, it has already been discussed, pointing back to an earlier place in his commentary; the page on 16:24 records his gloss on that verse. The Muyassar's paraphrase uses two of the same nouns. When anyone recited the verses of the Qur'an to him, it says, he denied them and said, these are abatil al-awwalin wa khurafatuhum, the falsehoods of the ancients and their fables. For both, the label is a charge that the verses are false.",
+            "bn": "কুরতুবী শব্দবন্ধটির অর্থ দেন তিনটি বিশেষ্য দিয়ে: আসাতীরুল আওয়ালীন মানে তাদের আবাতীল, তুররাহাত আর খুরাফাত, অর্থাৎ মিথ্যা কথা, অর্থহীন বুলি আর উপকথা। সঙ্গে যোগ করেন ওয়া কাদ তাকাদ্দাম, এ নিয়ে আগেই আলোচনা হয়েছে। মানে তাঁর তাফসীরের আগের কোনো জায়গার দিকে ইঙ্গিত, ১৬:২৪-এর পাতায় সেই আয়াতে তাঁর ব্যাখ্যা দেওয়া আছে। মুয়াসসারও এর দুটি শব্দই ব্যবহার করে। কেউ তাকে কুরআনের আয়াত পড়ে শোনালে সে তা মিথ্যা বলত আর বলত, এগুলো আবাতীলুল আওয়ালীন ওয়া খুরাফাতুহুম, আগের লোকদের মিথ্যা কথা আর উপকথা। দুজনের কাছেই তকমাটা আসলে আয়াতকে মিথ্যা বলার অভিযোগ।"
+          },
+          {
+            "en": "Ibn Kathir (ar) gives the verse one sentence with three verbs: kafara bi-ayat Allah wa a'rada 'anha wa za'ama annaha kadhib ma'khudh min asatir al-awwalin. He disbelieved in Allah's verses, turned away from them, and claimed that they were a lie taken from the legends of the ancients. In his wording the label carries two accusations at once: the verses are false, and they are borrowed. Ibn Kathir (en) gives the same sentence and frames it as the way the man responded to the favours of wealth and children, a link taken up below.",
+            "bn": "ইবন কাসীর (আরবি) আয়াতটির জন্য একটি বাক্যে তিনটি ক্রিয়া ব্যবহার করেন: কাফারা বিআয়াতিল্লাহ, ওয়া আরাদা আনহা, ওয়া যাআমা আন্নাহা কাযিবুন মা'খূযুন মিন আসাতীরিল আওয়ালীন। সে আল্লাহর আয়াত অস্বীকার করল, সেগুলো থেকে মুখ ফিরিয়ে নিল, আর দাবি করল যে এগুলো আগের লোকদের কিসসা থেকে নেওয়া মিথ্যা। তাঁর ভাষায় তকমাটা একসঙ্গে দুটি অভিযোগ বহন করে: আয়াতগুলো মিথ্যা, আর এগুলো অন্য জায়গা থেকে ধার করা। ইবন কাসীর (ইংরেজি) একই কথা বলেন, আর একে দেখান সম্পদ ও সন্তানের নিয়ামতের প্রতি লোকটির জবাব হিসেবে। সে প্রসঙ্গে একটু পরে আসছি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Perhaps True, Perhaps Not",
+          "bn": "সত্যও হতে পারে, মিথ্যাও"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di's wording is different, and it repays a slower reading. Because of his many possessions and children, he says, the man transgressed and grew arrogant towards the truth, and pushed it away when it came to him, wa ja'alahu min jumlat asatir al-awwalin allati yumkinu sidquha wa kadhibuha: and counted it among the mass of the legends of the ancients, the kind that may be true or may be false. The page on 68:14 quotes this sentence in passing. Its last clause deserves a section of its own.",
+            "bn": "সা'দীর ভাষা আলাদা, আর তা ধীরে পড়ার মতো। তিনি বলেন, বিপুল সম্পদ আর সন্তানের কারণে লোকটি সীমা ছাড়াল, সত্যের সামনে অহংকার করল, আর সত্য যখন তার কাছে এল, সে তা ঠেলে সরিয়ে দিল। তারপর: ওয়া জাআলাহু মিন জুমলাতি আসাতীরিল আওয়ালীন, আল্লাতী ইউমকিনু সিদকুহা ওয়া কাযিবুহা। মানে, সে একে আগের লোকদের কিসসার ভিড়ে ফেলে দিল, যেসব কিসসা সত্যও হতে পারে, মিথ্যাও হতে পারে। ৬৮:১৪-এর পাতায় এই বাক্যটি প্রসঙ্গক্রমে এসেছে। কিন্তু এর শেষ অংশটুকু আলাদা করে ভাবার দাবি রাখে।"
+          },
+          {
+            "en": "In the other glosses the man mocks the verses, denies they came from Allah, or calls them lies. On as-Sa'di's wording he does something quieter. He does not need to prove anything false. He places the revelation on a shelf of old tales, where truth and falsehood sit together and nobody is obliged to choose between them. A claim that the verses were lies would at least have to be argued. Calling them lore asks for no argument at all. It lowers revelation, which commands and warns, to stories that can be heard and then left where they were. Pushing the truth away can be done that politely.",
+            "bn": "অন্য ব্যাখ্যাগুলোতে লোকটি আয়াত নিয়ে ঠাট্টা করে, এগুলো আল্লাহর কাছ থেকে আসার কথা অস্বীকার করে, কিংবা সরাসরি মিথ্যা বলে। সা'দীর ভাষা অনুযায়ী সে করে আরও নিঃশব্দ একটা কাজ। কোনো কিছু মিথ্যা প্রমাণ করার দায় তার নেই। সে ওহিকে তুলে রাখে পুরোনো গল্পের তাকে, যেখানে সত্য আর মিথ্যা পাশাপাশি থাকে, আর কাউকে বেছে নিতে হয় না কোনটা কী। আয়াতকে মিথ্যা বললে অন্তত তর্ক করতে হতো। কিসসা বললে কোনো তর্কই লাগে না। যে ওহি আদেশ দেয়, সতর্ক করে, তাকে নামিয়ে আনা হয় এমন গল্পে, যা শুনে যেখানে ছিল সেখানেই রেখে দেওয়া যায়। সত্যকে ঠেলে সরানোর কাজটা এত ভদ্রভাবেও করা যায়।"
+          },
+          {
+            "en": "The difference matters to a reader. Open mockery is easy to recognise and to refuse. The quieter move is harder to notice, because it sounds measured: these are old stories, perhaps true, perhaps not. As-Sa'di puts two verbs before it, tagha wa-stakbara, he transgressed and was arrogant, and ties them to the wealth and children of 68:14. On his reading, then, the calm filing was not neutrality. It was arrogance that had found a reasonable voice, and it had already pushed the truth away before it spoke.",
+            "bn": "পাঠকের জন্য এই পার্থক্যটা জরুরি। খোলাখুলি ঠাট্টা সহজেই চেনা যায়, ফিরিয়েও দেওয়া যায়। নিঃশব্দ কৌশলটা চোখে পড়ে কম, কারণ শুনতে মাপা মাপা লাগে: এগুলো পুরোনো গল্প, সত্যও হতে পারে, না-ও হতে পারে। সা'দী এর আগে দুটি ক্রিয়া বসান, তাগা ওয়াসতাকবারা, সে সীমা ছাড়াল আর অহংকার করল। আর এ দুটিকে জুড়ে দেন ৬৮:১৪-এর সম্পদ ও সন্তানের সঙ্গে। তাঁর পাঠে তাই এই শান্ত তাকে-তোলা নিরপেক্ষতা ছিল না। ছিল অহংকার, যে একটা যুক্তিসংগত গলা খুঁজে পেয়েছে। মুখ খোলার আগেই সে সত্যকে ঠেলে সরিয়ে দিয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Favours Repaid in Disbelief",
+          "bn": "নিয়ামতের বদলে কুফর"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi reads the verse as the end of an exchange: ja'ala mujazat al-ni'am allati khawwalahu min al-banin wa-l-mal al-kufra bi-ayatina, he made disbelief in Our verses the repayment for the favours granted him, of sons and wealth. Mujazat is a return made for something received. The man was given, and what he gave back was the rejection of the very verses recited to him. Ibn Kathir (en) makes the same link in other words: this is how he responds to the favours Allah bestowed on him of wealth and children.",
+            "bn": "বাগাভী আয়াতটিকে পড়েন একটা লেনদেনের শেষ ধাপ হিসেবে: জাআলা মুজাযাতান নিআমিল্লাতী খাওয়ালাহু মিনাল বানীনা ওয়াল মালি আলকুফরা বিআয়াতিনা। মানে, পুত্রসন্তান আর সম্পদের যে নিয়ামত তাকে দেওয়া হয়েছিল, তার বিনিময় সে দিল আমার আয়াত অস্বীকার করে। মুজাযাত মানে কিছু পাওয়ার বদলে কিছু ফিরিয়ে দেওয়া। লোকটিকে দেওয়া হয়েছিল, আর সে ফিরিয়ে দিল তাকে পড়ে শোনানো আয়াতকে প্রত্যাখ্যান করে। ইবন কাসীর (ইংরেজি) অন্য শব্দে একই সম্পর্ক টানেন: আল্লাহ তাকে সম্পদ আর সন্তানের যে নিয়ামত দিয়েছিলেন, তার জবাব সে দেয় এভাবে।"
+          },
+          {
+            "en": "The others build the same bridge between the two verses. The Muyassar: because he was a holder of wealth and sons he transgressed and was arrogant towards the truth, and when anyone recited the verses to him he denied them. As-Sa'di, as above, puts the wealth and children first and the arrogance after. Al-Baghawi then gives the two readings of an kana, and al-Qurtubi the words it may attach to. Those belong to 68:14, whose page sets them out. Here it is enough that on each account the reply of 68:15 comes after the gifts.",
+            "bn": "বাকিরাও দুই আয়াতের মাঝে একই সেতু বাঁধেন। মুয়াসসার বলে: সম্পদ আর পুত্রসন্তানের মালিক ছিল বলে সে সীমা ছাড়িয়েছিল, সত্যের সামনে অহংকার করেছিল, আর কেউ তাকে আয়াত পড়ে শোনালে তা মিথ্যা বলত। সা'দীও, আগেই যেমন দেখা গেল, আগে আনেন সম্পদ ও সন্তান, পরে অহংকার। এরপর বাগাভী আন কানার দুই পাঠ উল্লেখ করেন, আর কুরতুবী দেখান শব্দটি কোন কোন শব্দের সঙ্গে যুক্ত হতে পারে। সেগুলো ৬৮:১৪-এর বিষয়, তার পাতায় সাজানো আছে। এখানে এটুকুই যথেষ্ট: প্রতিটি ব্যাখ্যায় ৬৮:১৫-এর জবাব আসে দানের পরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Read Beside al-Muddaththir",
+          "bn": "সূরা মুদ্দাসসিরের পাশে রেখে"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir introduces a parallel with ka-qawlihi, like His saying, and quotes Surat al-Muddaththir, 74:11 to 74:26 in the Arabic and through 74:30 in the abridged English. The passage opens: leave Me with the one I created alone, and to whom I granted extensive wealth, and children present with him. 74:15 and 74:16 go on: then he desires that I should add more. No! Indeed, he has been toward Our verses obstinate. The same word ayatuna stands in both surahs, and so do the same two gifts, wealth and sons.",
+            "bn": "ইবন কাসীর কা-কাওলিহী, অর্থাৎ যেমন আল্লাহ বলেছেন, বলে একটা মিল দেখান, আর উদ্ধৃত করেন সূরা মুদ্দাসসির। আরবিতে ৭৪:১১ থেকে ৭৪:২৬, সংক্ষিপ্ত ইংরেজিতে ৭৪:৩০ পর্যন্ত। অংশটি শুরু হয় এভাবে: ছেড়ে দাও আমাকে তার সঙ্গে, যাকে আমি একা সৃষ্টি করেছি, যাকে দিয়েছি অঢেল সম্পদ, আর চোখের সামনে থাকা ছেলেরা। ৭৪:১৫ ও ৭৪:১৬ আয়াতে আছে: এরপরও সে লোভ করে যে আমি আরও দেব। কক্ষনো না, সে আমার আয়াতের বিরুদ্ধে ছিল একগুঁয়ে। দুই সূরাতেই আছে একই শব্দ আয়াতুনা, আছে একই দুটি দান, সম্পদ আর পুত্রসন্তান।"
+          },
+          {
+            "en": "The passage Ibn Kathir quotes ends with that man's own verdict in 74:24 and 74:25: this is not but magic imitated, this is not but the word of a human being. Set beside 68:15, it is a second reply of the same kind to the recitation of Our verses. The page on 16:24 follows Ibn Kathir further on that pairing, and the pages on 6:25 and 83:14 trace asatir al-awwalin through the Qur'an; 83:13 repeats 68:15 word for word. As for who is meant here, as-Sa'di and the Muyassar name al-Walid b. al-Mughira, as-Sa'di adding 'or another'; 68:11 sets out the names.",
+            "bn": "ইবন কাসীরের উদ্ধৃত অংশটি শেষ হয় ৭৪:২৪ ও ৭৪:২৫ আয়াতে সেই লোকের নিজের রায় দিয়ে: এ তো আগে থেকে চলে আসা জাদু ছাড়া কিছু নয়, এ তো মানুষের কথা মাত্র। ৬৮:১৫-এর পাশে রাখলে এটা আমার আয়াতের তিলাওয়াতের জবাবে একই ধাঁচের দ্বিতীয় উত্তর। এই জোড়া নিয়ে ইবন কাসীরের কথা আরও বিস্তারিত আছে ১৬:২৪-এর পাতায়। আর ৬:২৫ ও ৮৩:১৪-এর পাতা কুরআনজুড়ে আসাতীরুল আওয়ালীন শব্দবন্ধের খোঁজ নিয়েছে। ৮৩:১৩ হুবহু ৬৮:১৫-এর পুনরাবৃত্তি। এখানে কার কথা বলা হচ্ছে? সা'দী ও মুয়াসসার নাম নেন ওয়ালীদ ইবনুল মুগীরার, সা'দী সঙ্গে যোগ করেন 'অথবা অন্য কেউ'। নামগুলোর আলোচনা আছে ৬৮:১১-এর পাতায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Warning for the Believer",
+          "bn": "মুমিনের জন্য সতর্কবার্তা"
+        },
+        "p": [
+          {
+            "en": "The Muyassar closes its paraphrase of 68:10 to 68:15 with a sentence about the reader. Although these verses came down concerning some of the idolaters, such as al-Walid b. al-Mughira, they carry tahdhir, a warning, to the Muslim against muwafaqa, agreeing with or matching, whoever has these blameworthy traits. As-Sa'di makes a related point that the page on 68:14 gives in full: a verse may come down about a particular person so that a general rule becomes clear through it, and it then applies to everyone who carries the description.",
+            "bn": "৬৮:১০ থেকে ৬৮:১৫-এর ব্যাখ্যা মুয়াসসার শেষ করে পাঠককে নিয়ে একটি বাক্যে। এই আয়াতগুলো যদিও কিছু মুশরিককে নিয়ে নাযিল হয়েছে, যেমন ওয়ালীদ ইবনুল মুগীরা, তবু এতে মুসলিমের জন্য তাহযীর আছে, অর্থাৎ সতর্কবার্তা। সতর্কবার্তাটা মুওয়াফাকা নিয়ে, মানে এসব নিন্দনীয় স্বভাবের মানুষের সঙ্গে সায় দেওয়া বা তাদের মতো হয়ে যাওয়া। সা'দীও কাছাকাছি একটা কথা বলেন, ৬৮:১৪-এর পাতায় তা পুরোটা আছে: কোনো আয়াত কখনো নির্দিষ্ট এক ব্যক্তিকে উপলক্ষ করে নাযিল হয়, যাতে তার মাধ্যমে একটা সাধারণ নিয়ম স্পষ্ট হয়। তারপর সে বর্ণনা যার মধ্যে পাওয়া যাবে, আয়াত তার উপরই প্রযোজ্য।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes what it describes: a man of that time who met the recitation of the Qur'an with contempt. It licenses nothing against any living person or community. It gives no one a name to pin on a neighbour, a relative, a stranger or anyone who doubts, and no warrant for harshness towards them. The Muyassar's warning points the other way, at the believer, and asks whether any of these traits, the swearing, the carrying of talk, the arrogance that waves the verses off, has found room in him.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি যা বর্ণনা করে, তা-ই বর্ণনা করে: সেই সময়ের এক লোক, যে কুরআনের তিলাওয়াতের জবাব দিয়েছিল তাচ্ছিল্য দিয়ে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। প্রতিবেশী, আত্মীয়, অপরিচিত কিংবা সন্দেহে থাকা কারও গায়ে এই নাম সেঁটে দেওয়ার অধিকার কাউকে দেয় না, তাদের সঙ্গে রূঢ় হওয়ার ছাড়পত্রও দেয় না। মুয়াসসারের সতর্কবার্তা বরং উল্টো দিকে, মুমিনের দিকে ফেরে। সে জানতে চায়, কথায় কথায় কসম, কথা লাগানো, কিংবা আয়াতকে তুচ্ছ করে উড়িয়ে দেওয়ার অহংকার, এর কোনোটা কি তার ভেতরে জায়গা পেয়েছে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Between Recitation and Reply",
+          "bn": "তিলাওয়াত আর জবাবের মাঝখানে"
+        },
+        "p": [
+          {
+            "en": "The surah opened with an oath: Nun, by the pen and what they inscribe, wa ma yasturun (68:1). The verb yasturun and the noun asatir share the same root letters, s-t-r, and at-Tabari's gloss on 68:15 turns on writing: mimma katabahu al-awwalun, among what the ancients wrote. The surah begins by swearing by what is written, and in this verse a man waves the revelation away as old writing. No commentator consulted here draws that link. It is offered as a reading of the surah's own words, for the reader to weigh.",
+            "bn": "সূরাটি শুরু হয়েছিল এক শপথ দিয়ে: নূন, কলমের শপথ, আর তারা যা লেখে তার শপথ, ওয়া মা ইয়াসতুরূন (৬৮:১)। ইয়াসতুরূন ক্রিয়া আর আসাতীর বিশেষ্য, দুটোর মূল অক্ষর একই: স-ত-র। আর ৬৮:১৫-এ তাবারীর ব্যাখ্যাও ঘোরে লেখাকে ঘিরে: মিম্মা কাতাবাহুল আওয়ালূন, আগের লোকেরা যা লিখে গেছে তারই অংশ। সূরা শুরু হয় লেখার শপথে, আর এই আয়াতে একজন ওহিকে উড়িয়ে দেয় পুরোনো লেখা বলে। যেসব তাফসীর দেখা হয়েছে, তার কোনোটিতে এই যোগসূত্র টানা হয়নি। এটা সূরার নিজের শব্দ থেকে একটা পাঠ মাত্র, পাঠক নিজে বিচার করে দেখবেন।"
+          },
+          {
+            "en": "Read inward, the verse asks a hard question of people who would never say its two words. Familiarity can do what the man did. A verse heard since childhood, a story known by heart, can be filed away before it is heard: I know this one. As-Sa'di's phrase, tales that may be true or false, describes an attitude as much as a sentence, a way of holding scripture at arm's length. The man of 68:15 had the verses recited to him and answered at once. A believer can answer at once too, without listening.",
+            "bn": "নিজের দিকে ফিরিয়ে পড়লে আয়াতটি এমন মানুষকেও কঠিন প্রশ্ন করে, যারা এই দুই শব্দ কোনোদিন মুখে আনবে না। চেনা হয়ে যাওয়াও সেই কাজ করতে পারে, যা লোকটি করেছিল। ছোটবেলা থেকে শোনা আয়াত, মুখস্থ কাহিনি, শোনার আগেই তাকে তুলে রাখা যায়: এটা তো জানি। সা'দীর কথা, এমন কিসসা যা সত্যও হতে পারে মিথ্যাও, শুধু একটা বাক্য নয়, একটা মনোভাবও। কিতাবকে হাত বাড়ানো দূরত্বে রেখে দেওয়ার মনোভাব। ৬৮:১৫-এর লোকটিকে আয়াত পড়ে শোনানো হয়েছিল, আর সে সঙ্গে সঙ্গে জবাব দিয়েছিল। একজন মুমিনও সঙ্গে সঙ্গে জবাব দিয়ে ফেলতে পারে, না শুনেই।"
+          },
+          {
+            "en": "None of the commentators consulted here attaches a hadith to 68:15, and none is offered. The verse that follows answers the man, We will brand him upon the snout (68:16), and that belongs to its own page, as does the opening command of 68:10. What this verse leaves with each reader is the moment between recitation and reply. The man filled it with a label. The same moment returns whenever the Qur'an is read aloud, and what fills it is chosen again each time, by the one who is listening.",
+            "bn": "যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই ৬৮:১৫-এর সঙ্গে কোনো হাদীস যুক্ত করেনি, তাই এখানেও কোনো হাদীস আনা হলো না। পরের আয়াতেই লোকটির জবাব আসে, আমি তার শুঁড়ের উপর দাগ দেব (৬৮:১৬)। সে আয়াতের আলোচনা তার নিজের পাতায়, ৬৮:১০-এর শুরুর নিষেধাজ্ঞার আলোচনাও তেমনি। এই আয়াত প্রত্যেক পাঠকের হাতে রেখে যায় তিলাওয়াত আর জবাবের মাঝখানের মুহূর্তটুকু। লোকটি সেটা ভরেছিল একটা তকমা দিয়ে। যখনই কুরআন জোরে পড়া হয়, সেই মুহূর্ত ফিরে আসে। আর প্রতিবার নতুন করে ঠিক হয়, তা কী দিয়ে ভরবে, ঠিক করে যে শুনছে সে-ই।"
+          }
+        ]
+      }
+    ]
+  },
   "68:17": {
     "sections": [
       {

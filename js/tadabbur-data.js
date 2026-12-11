@@ -56443,6 +56443,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not settle your own outcome with Allah by assumption; take your hope from what He has revealed, and never count obedience and disobedience as equal when He does not.",
     "lessonBn": "আল্লাহর কাছে নিজের পরিণতি অনুমানে ঠিক করে নেবেন না। আশা নিন তাঁর নাযিল করা কথা থেকে, আর আনুগত্য ও নাফরমানিকে কখনো সমান ভাববেন না, কারণ তিনি এ দুটিকে সমান ধরেন না।"
+  },
+  "68:15": {
+    "reflectionEn": "Seven Arabic words, and for the first time in this portrait the man himself speaks. Our verses are recited to him, and his whole reply is two words: legends of the ancients. He does not say what is wrong with them. He gives them a shelf: old stories, the kind people retell without asking whether they are true. The verse before named what he had been given, wealth and sons, and this is how he met the gift. The same sentence returns word for word later in the Qur'an. I may never say those words aloud. But when a verse I have heard a hundred times is read, do I listen, or file it away as familiar before it reaches me?",
+    "reflectionBn": "আরবিতে সাতটি শব্দ, আর এই বর্ণনায় এই প্রথম লোকটি নিজের মুখে কথা বলে। তার সামনে আমার আয়াত পড়া হয়, আর তার পুরো জবাব মাত্র দুই শব্দের: আগের লোকদের কিসসা। আয়াতগুলোতে কী ভুল, সে তা বলে না। সে শুধু সেগুলোর জন্য একটা তাক ঠিক করে দেয়: পুরোনো গল্প, যা মানুষ মুখে মুখে চালায়, সত্য কি না সে প্রশ্ন না তুলেই। আগের আয়াত জানিয়েছে তাকে কী দেওয়া হয়েছিল, সম্পদ আর পুত্রসন্তান। সেই দানের জবাব সে দিয়েছে এভাবে। হুবহু এই বাক্য কুরআনে পরে আরেক জায়গায় আবার এসেছে। হয়তো এই কথা আমি কোনোদিন মুখে আনব না। কিন্তু যে আয়াত শতবার শুনেছি, তা যখন পড়া হয়, আমি কি সত্যিই শুনি? নাকি কানে পৌঁছানোর আগেই 'চেনা জিনিস' বলে সরিয়ে রাখি?",
+    "pointsEn": [
+      "Which verses have I stopped hearing because I am sure I already know them?",
+      "When a reminder makes me uncomfortable, do I answer what it says, or only give it a label?",
+      "Has anything I have been given, money, family or standing, made me slower to listen when the Qur'an is recited?",
+      "Do I read the Qur'an's stories as lessons addressed to me, or as accounts of people long gone?",
+      "When I hear the Qur'an waved away as old, does my own neglect of it quietly agree?"
+    ],
+    "pointsBn": [
+      "কোন কোন আয়াত আমি আর শুনি না, কারণ নিশ্চিত হয়ে বসে আছি যে ওগুলো আমার জানা?",
+      "কোনো উপদেশ অস্বস্তিতে ফেললে আমি কি তার কথার জবাব দিই, নাকি শুধু একটা তকমা লাগিয়ে দিই?",
+      "আমাকে যা দেওয়া হয়েছে, টাকা, পরিবার বা মর্যাদা, তা কি কুরআন তিলাওয়াতের সময় আমার শোনাকে ধীর করে দিয়েছে?",
+      "কুরআনের কাহিনিগুলো কি আমি আমার জন্য পাঠানো শিক্ষা হিসেবে পড়ি, নাকি বহু আগে চলে যাওয়া মানুষের বিবরণ হিসেবে?",
+      "কেউ কুরআনকে পুরোনো বলে উড়িয়ে দিলে আমার নিজের অবহেলা কি চুপচাপ তার সঙ্গে সায় দেয়?"
+    ],
+    "lessonEn": "When the Qur'an is recited to you, listen to what it says before deciding what it is, and never let familiarity or plenty turn revelation into old stories in your ears.",
+    "lessonBn": "আপনার সামনে কুরআন পড়া হলে আগে শুনুন সে কী বলছে, তারপর ভাবুন। চেনা হয়ে যাওয়া বা প্রাচুর্য যেন কখনো ওহিকে আপনার কানে পুরোনো গল্প বানিয়ে না দেয়।"
   }
 };
 
