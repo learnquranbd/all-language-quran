@@ -56063,6 +56063,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let your oaths carry the truth and never cover a lie; honour the Name of Allah in your speech, and read this warning as addressed to your own heart.",
     "lessonBn": "আপনার শপথ যেন সত্য বহন করে, কখনো মিথ্যার আড়াল না হয়। কথায় আল্লাহর নামকে সম্মান করুন, আর এ সতর্কবাণী নিজের অন্তরের উদ্দেশেই পড়ুন।"
+  },
+  "57:10": {
+    "reflectionEn": "The verse opens with a question that has no good answer: what is stopping you from spending in Allah's way, when the heavens and the earth are His inheritance? Whatever I hold will leave my hands, or I will leave it. Then the verse ranks people. Those who gave and struggled when the believers were few and the cost was high stand higher than those who gave once the way was easy. Yet it closes the ranking with a promise to both: Allah has promised the best to each, and He knows what you do. So the question is not whether I came early. It is whether I am giving now, while giving still costs me something, before the wealth goes to its Heir without me.",
+    "reflectionBn": "আয়াতের শুরুতেই এমন এক প্রশ্ন, যার কোনো ভালো জবাব নেই: আসমান ও যমীনের উত্তরাধিকার যখন আল্লাহর, তখন তাঁর পথে খরচ করতে তোমাদের বাধা কোথায়? আমার হাতে যা আছে, হয় তা আমার হাত থেকে চলে যাবে, নয়তো আমিই তা ফেলে চলে যাব। এরপর আয়াত মানুষের মধ্যে স্তর ভাগ করে। ঈমানদারেরা যখন অল্প আর দাম যখন চড়া, তখন যারা দিয়েছে ও লড়েছে, তারা তাদের চেয়ে উঁচুতে, যারা দিয়েছে পথ সহজ হয়ে যাওয়ার পর। তবু স্তরভাগের পরেই আসে দুই দলের জন্য এক ওয়াদা: প্রত্যেককেই আল্লাহ কল্যাণের কথা দিয়েছেন, আর তোমরা যা করো তিনি তা জানেন। তাই আসল প্রশ্ন এটা নয় যে আমি আগে এসেছি কি না। প্রশ্ন হলো, দেওয়াটা যখন এখনো আমার কাছে কষ্টের, তখন কি আমি দিচ্ছি? সম্পদ আমাকে ছাড়াই তার আসল ওয়ারিসের কাছে চলে যাওয়ার আগে?",
+    "pointsEn": [
+      "If someone asked me today what stops me from giving, what honest answer would I have?",
+      "Which of my possessions am I holding as if it will stay with me, when it will pass to another or I will leave it?",
+      "When was the last time my giving actually cost me something I felt?",
+      "Do I wait for a good cause to become safe and popular before I support it?",
+      "When I hear that some are ranked above others, do I remember that the best was promised to both?"
+    ],
+    "pointsBn": [
+      "আজ কেউ যদি জিজ্ঞেস করে, দান করতে আমাকে কী আটকে রাখে, তাহলে সৎভাবে আমার জবাব কী হবে?",
+      "আমার কোন জিনিসটা আমি এমনভাবে আঁকড়ে আছি যেন চিরকাল আমার কাছেই থাকবে, অথচ হয় তা অন্যের হাতে যাবে, নয়তো আমিই তা ছেড়ে যাব?",
+      "শেষ কবে আমার দান সত্যিই আমার এমন কিছু খরচ করিয়েছে, যার অভাব আমি টের পেয়েছি?",
+      "কোনো ভালো কাজ নিরাপদ আর জনপ্রিয় হয়ে ওঠার আগ পর্যন্ত কি আমি তার পাশে দাঁড়াতে অপেক্ষা করি?",
+      "কাউকে অন্যদের উপরে মর্যাদা দেওয়ার কথা শুনলে কি আমার মনে থাকে যে কল্যাণের ওয়াদা দুই দলকেই দেওয়া হয়েছে?"
+    ],
+    "lessonEn": "Give in Allah's way now, while it still costs you, because everything you hold returns to Him whether you give it or not.",
+    "lessonBn": "আল্লাহর পথে এখনই দিন, যখন দেওয়াটা এখনো আপনার কাছে কষ্টের; কারণ আপনার হাতের সবকিছু তাঁর কাছেই ফিরে যাবে, আপনি দিন বা না দিন।"
   }
 };
 

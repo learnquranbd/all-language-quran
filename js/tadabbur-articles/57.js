@@ -747,6 +747,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "57:10": {
+    "sections": [
+      {
+        "h": {
+          "en": "Asked Again, Now About Wealth",
+          "bn": "আবার প্রশ্ন, এবার সম্পদ নিয়ে"
+        },
+        "p": [
+          {
+            "en": "Wa ma lakum alla tunfiqu fi sabili llah: and what is the matter with you that you do not spend in the way of Allah? 57:8 asked the same question about faith, wa ma lakum la tu'minuna billah, and 57:9 answered it with the clear verses sent down to bring people into the light. Now the question moves from belief to wealth. 57:7 had already given both commands, believe and spend. This verse presses the second, as a question rather than an order.",
+            "bn": "ওয়া মা লাকুম আল্লা তুনফিকূ ফী সাবীলিল্লাহ: তোমাদের কী হলো যে তোমরা আল্লাহর পথে খরচ করো না? ৫৭:৮ ঠিক এই প্রশ্নই করেছিল ঈমান নিয়ে, ওয়া মা লাকুম লা তু'মিনূনা বিল্লাহ। ৫৭:৯ তার জবাব দিয়েছিল সেই সুস্পষ্ট আয়াতগুলোর কথা বলে, যা মানুষকে আলোর দিকে বের করে আনতে নাযিল হয়। এবার প্রশ্ন ঈমান থেকে সরে এল সম্পদে। ঈমান আনো আর খরচ করো, এই দুই হুকুম ৫৭:৭ আগেই দিয়েছিল। এ আয়াত দ্বিতীয় হুকুমটার উপর জোর দেয়, তবে আদেশের সুরে নয়, প্রশ্নের সুরে।"
+          },
+          {
+            "en": "Al-Qurtubi reads the question as a rebuke, tawbikh, for not spending. What holds you back, he paraphrases, from spending in Allah's way and in what brings you near your Lord, when you will die and leave your wealth behind, and it will pass to Allah? Al-Baghawi says nearly the same. As-Sa'di widens the way of Allah to every path of good, and gives the question a second half: and what obliges you to be miserly?",
+            "bn": "কুরতুবীর মতে প্রশ্নটা আসলে তিরস্কার, তাওবীখ, খরচ না করার জন্য। তাঁর ব্যাখ্যায় কথাটা দাঁড়ায় এমন: আল্লাহর পথে আর রবের নৈকট্য এনে দেয় এমন কাজে খরচ করতে কী তোমাদের আটকায়? তোমরা তো মারা যাবে, সম্পদ পেছনে রেখে যাবে, আর তা চলে যাবে আল্লাহর কাছে। বাগাভীর কথাও প্রায় একই। সা'দী আল্লাহর পথকে ছড়িয়ে দেন কল্যাণের সব পথে। প্রশ্নের সঙ্গে তিনি আরেকটা অংশও জুড়ে দেন: কৃপণ হতে কী তোমাদের বাধ্য করছে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wealth Bound for One Heir",
+          "bn": "এক ওয়ারিসের দিকে সম্পদ"
+        },
+        "p": [
+          {
+            "en": "Wa lillahi mirathu s-samawati wa l-ard: and to Allah belongs the inheritance of the heavens and the earth. Al-Qurtubi explains the image: the heavens and the earth return to Him as those in them pass away, as an inheritance returns to its rightful heir. The Muyassar says it in a line: He inherits everything in them, and no one is left owning anything in them. That is why the question has no good answer.",
+            "bn": "ওয়া লিল্লাহি মীরাসুস সামাওয়াতি ওয়াল আরদ: আসমান ও যমীনের উত্তরাধিকার আল্লাহরই। কুরতুবী ছবিটা খুলে বলেন। আসমান ও যমীনে যারা আছে তারা একে একে বিদায় নেয়, আর দুটোই ফিরে যায় তাঁর কাছে, যেমন মীরাস ফিরে যায় তার হকদারের কাছে। মুয়াসসার এক বাক্যে বলে: এ দুয়ের ভেতরের সবকিছুর ওয়ারিস তিনিই, সেখানে কোনো কিছুর মালিক হয়ে কেউ টিকে থাকবে না। প্রশ্নটার যে ভালো জবাব নেই, তার কারণ এটাই।"
+          },
+          {
+            "en": "At-Tabari turns the image into a warning about time. Your wealth is going to Allah, he says, if you do not spend it in His way during your life, because His is the inheritance of the heavens and the earth. Allah urged them here towards their own share: spend your wealth in Allah's way so that it becomes a store for you with Him, dhukhr, before you die and can no longer do it, and the wealth becomes the inheritance of Him whose are the heavens and the earth.",
+            "bn": "তাবারী ছবিটাকে সময়ের সতর্কবাণী বানিয়ে দেন। তিনি বলেন, জীবদ্দশায় আল্লাহর পথে খরচ না করলেও তোমাদের সম্পদ আল্লাহর কাছেই যাচ্ছে, কারণ আসমান ও যমীনের মীরাস তাঁর। আল্লাহ এখানে তাদেরকে তাদের নিজেদের ভাগের দিকেই ডেকেছেন। আল্লাহর পথে সম্পদ খরচ করো, যাতে তা তাঁর কাছে তোমাদের সঞ্চয় হয়ে থাকে, যাকে তিনি বলেন যুখর। মৃত্যু এসে গেলে আর তা পারবে না, তখন সম্পদ হয়ে যাবে সেই সত্তার মীরাস, আসমান ও যমীন যাঁর।"
+          },
+          {
+            "en": "As-Sa'di puts it in two directions: all wealth will move out of your hands, or you will be moved out of it, and ownership returns to its Owner, so seize the chance to spend while it is still in your hands. Ma'arif al-Qur'an asks why the verse says mirath at all. An inheritance passes to the heirs by law, with no choice left to the deceased; so all that people are thought to own returns to Allah whether they like it or not. What is spent in His way, it adds, becomes the spender's lasting property.",
+            "bn": "সা'দী কথাটা দুই দিক থেকে বলেন। হয় সব সম্পদ তোমাদের হাত থেকে সরে যাবে, নয়তো তোমাদেরকেই সম্পদ থেকে সরিয়ে নেওয়া হবে। তারপর মালিকানা ফিরে যাবে আসল মালিকের কাছে। তাই হাতে থাকতে থাকতেই খরচের সুযোগটা কাজে লাগাও। মাআরিফুল কুরআন প্রশ্ন তোলে, আয়াত এখানে মীরাস শব্দটাই কেন বেছে নিল। মীরাস ওয়ারিসের কাছে যায় শরীয়তের বিধানে, মৃত ব্যক্তির সেখানে কোনো এখতিয়ার থাকে না। ঠিক তেমনি মানুষ যা কিছুর মালিক বলে মনে হয়, সবই আল্লাহর কাছে ফিরবে, মানুষ চাক বা না চাক। তাঁর পথে যা খরচ হয়, সেটাই হয়ে থাকে খরচকারীর স্থায়ী সম্পদ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Fear of Running Short",
+          "bn": "অভাবের ভয় যেখানে অমূলক"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir reads the clause as an answer to fear. Spend, he paraphrases, and do not fear poverty or running short, because the One in whose way you spend owns the heavens and the earth. He points to 34:39, whatever you spend of anything He will replace, and to 16:96, what is with you runs out and what is with Allah remains. Whoever relies on Allah spends, he concludes, and does not fear scarcity from the Lord of the Throne.",
+            "bn": "একই অংশে ইবন কাসীর ভয়ের জবাব শুনতে পান। তাঁর ব্যাখ্যায়: খরচ করো, অভাব বা টানাটানির ভয় কোরো না। যাঁর পথে খরচ করছ, আসমান ও যমীনের মালিক তিনিই। তিনি ৩৪:৩৯ আয়াতের দিকে ইশারা করেন: তোমরা যা কিছুই খরচ করো, তিনি তার বদলা দেন। আর ৩৪:৩৯-এর পাশে রাখেন ১৬:৯৬: তোমাদের কাছে যা আছে তা ফুরিয়ে যায়, আর আল্লাহর কাছে যা আছে তা থেকে যায়। তাঁর উপসংহার, যে আল্লাহর উপর ভরসা করে সে খরচ করে, আরশের মালিকের কাছ থেকে অভাবের ভয় করে না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, citing al-Mazhari, attaches a report from at-Tirmidhi to the word mirath. At-Tirmidhi's wording reads in full: Abu Maisarah narrated from 'Aishah that they had slaughtered a sheep, so the Prophet (s.a.w) said: \"What remains of it?\" She said: \"Nothing remains of it except its shoulder.\" He said: \"All of it remains except its shoulder.\" (Jami' at-Tirmidhi 2470) At-Tirmidhi grades it sahih. It is a general narration, not about this verse, but it states the verse's arithmetic: what is given is what stays.",
+            "bn": "মাআরিফুল কুরআন মাযহারীর বরাতে মীরাস শব্দের সঙ্গে তিরমিযীর একটি বর্ণনা জুড়ে দেয়। তিরমিযীর পুরো বর্ণনা এই: আবু মাইসারা আয়েশা (রাঃ) থেকে বর্ণনা করেন, তাঁরা একটি ছাগল যবেহ করেছিলেন। নবী ﷺ জিজ্ঞেস করলেন, \"এর কী বাকি আছে?\" তিনি বললেন, \"কাঁধটুকু ছাড়া আর কিছু বাকি নেই।\" নবী ﷺ বললেন, \"কাঁধটুকু ছাড়া সবটাই বাকি আছে।\" (আমাদের অনুবাদ) (জামে তিরমিযী ২৪৭০) তিরমিযী একে সহীহ বলেছেন। এটা সাধারণ বর্ণনা, এ আয়াতের সঙ্গে সরাসরি যুক্ত নয়। তবু আয়াতের হিসাবটা এখানে স্পষ্ট: যা বিলিয়ে দেওয়া হয়েছে, সেটাই থেকে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Opening Draws the Line",
+          "bn": "কোন বিজয়ে সীমারেখা"
+        },
+        "p": [
+          {
+            "en": "La yastawi minkum man anfaqa min qabli l-fathi wa qatal: not equal among you is the one who spent before the fath and fought. The commentators differ over which fath, opening or conquest, is meant. Ibn Kathir says the majority, al-jumhur, take it as the conquest of Makka, and al-Qurtubi and al-Baghawi credit that to most commentators. At-Tabari gives it from Qatada and Zayd ibn Aslam. Qatada is plain: there were two fightings, one better than the other, and two spendings, one better than the other, and those before the conquest of Makka were better.",
+            "bn": "লা ইয়াসতাওয়ী মিনকুম মান আনফাকা মিন কাবলিল ফাতহি ওয়া কাতাল: তোমাদের মধ্যে যে ফাতহের আগে খরচ করেছে ও লড়েছে, সে সমান নয়। কোন ফাতহ, কোন বিজয়ের কথা বলা হচ্ছে, তা নিয়ে মুফাসসিরদের মতভেদ আছে। ইবন কাসীর বলেন, অধিকাংশ আলেম, আল-জুমহূর, একে মক্কা বিজয় ধরেন। কুরতুবী ও বাগাভীও একে বেশিরভাগ মুফাসসিরের মত বলেছেন। তাবারী এ মত এনেছেন কাতাদা ও যায়দ ইবন আসলাম থেকে। কাতাদার কথা সোজাসাপ্টা: লড়াই ছিল দুটি, একটা অন্যটার চেয়ে উত্তম। খরচও ছিল দুটি, একটা অন্যটার চেয়ে উত্তম। মক্কা বিজয়ের আগেরগুলোই ছিল উত্তম।"
+          },
+          {
+            "en": "Others place the line at al-Hudaybiya. At-Tabari relays from ash-Sha'bi, through several chains: the dividing line between the two hijras is the opening of al-Hudaybiya. Al-Qurtubi names az-Zuhri beside ash-Sha'bi for this view, and at-Tabari makes it his own preference. As-Sa'di chooses it too, and calls the settlement the greatest of the openings: through it Islam spread, Muslims and unbelievers mixed, and the call to the religion went out with no one to block it, so people entered Allah's religion in crowds.",
+            "bn": "অন্যদের মতে সীমারেখা হুদাইবিয়া। তাবারী কয়েকটি সূত্রে শা'বীর কথা এনেছেন: দুই হিজরতের মাঝের সীমারেখা হলো হুদাইবিয়ার বিজয়। কুরতুবী এ মতে শা'বীর পাশে যুহরীর নামও নিয়েছেন। তাবারী নিজেও এ মতকেই অগ্রাধিকার দেন। সা'দীও এটাই বেছে নেন। তাঁর মতে ওই সন্ধি ছিল সবচেয়ে বড় বিজয়। এর মাধ্যমে ইসলাম ছড়িয়েছে, মুসলিম আর অমুসলিমরা মেলামেশা করেছে, দ্বীনের দাওয়াত পৌঁছেছে কোনো বাধা ছাড়াই। ফলে মানুষ দলে দলে আল্লাহর দ্বীনে ঢুকেছে।"
+          },
+          {
+            "en": "Mujahid, in at-Tabari's first group, reads the line through faith and emigration rather than a date: believed and then spent, and whoever emigrated is not like whoever did not. The Muyassar and Ma'arif al-Qur'an take Makka. Ibn Kathir, al-Qurtubi and al-Baghawi record only the Makka and Hudaybiya views, and do not bring in Mujahid's. The views stand side by side, and this page settles none of them.",
+            "bn": "তাবারীর প্রথম দলে মুজাহিদ সীমারেখাটা দেখেন তারিখ দিয়ে নয়, ঈমান আর হিজরত দিয়ে: ঈমান এনেছে তারপর খরচ করেছে, আর যে হিজরত করেছে সে হিজরত না করা লোকের মতো নয়। মুয়াসসার ও মাআরিফুল কুরআন মক্কা বিজয়ের মত নেয়। ইবন কাসীর, কুরতুবী ও বাগাভী কেবল মক্কা ও হুদাইবিয়ার মত দুটো উল্লেখ করেন, মুজাহিদের মত আনেন না। মুফাসসিরদের মতগুলো এখানে পাশাপাশি রাখা হলো, এর কোনোটির পক্ষে রায় দেওয়া হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Report Ibn Kathir Weighs",
+          "bn": "যে বর্ণনা ইবন কাসীর যাচাই করেন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's preference rests on a report from Abu Sa'id al-Khudri, given through two chains and set in the year of al-Hudaybiya. Ibn Kathir quotes both chains and calls the report gharib in this wording. Since its words raised to the Prophet ﷺ are relayed only by commentators, it is mentioned, not quoted, and nothing rests on it. Ash-Sha'bi's account in at-Tabari, which also has the verse revealed at al-Hudaybiya, is a Successor's report and is likewise only mentioned.",
+            "bn": "তাবারীর অগ্রাধিকারের ভিত্তি আবু সাঈদ খুদরী (রাঃ)-এর একটি বর্ণনা, যা তিনি দুটি সূত্রে এনেছেন, আর যার প্রেক্ষাপট হুদাইবিয়ার বছর। ইবন কাসীর দুটি সূত্রই উদ্ধৃত করে বলেন, এই বর্ণনাভঙ্গিতে হাদীসটি গরীব। এতে নবী ﷺ-এর নামে কথা আছে, যা কেবল এই মুফাসসিররাই বর্ণনা করেছেন। তাই এখানে শুধু এর উল্লেখ থাকল, উদ্ধৃতি নয়, আর এর উপর কোনো কথা দাঁড় করানো হলো না। তাবারীতে শা'বীর যে বর্ণনায় আয়াতটি হুদাইবিয়ায় নাযিল হওয়ার কথা আছে, সেটাও একজন তাবেয়ীর বর্ণনা, তাই তারও শুধু উল্লেখই থাকল।"
+          },
+          {
+            "en": "Ibn Kathir then offers a way to hold the two together. If the Hudaybiya setting is preserved, he says, the verse may have come down before the conquest as news of what would follow it. He compares Surat al-Muzzammil, which is Makkan and among the first revealed, yet speaks in 73:20 of others who fight in Allah's way: glad tidings of what was still to come. This verse may be the same, he says, and ends with wallahu a'lam. It stays a possibility, not a ruling.",
+            "bn": "এরপর ইবন কাসীর দুই মতকে একসঙ্গে রাখার একটা পথ দেখান। তিনি বলেন, হুদাইবিয়ার প্রেক্ষাপট যদি সংরক্ষিত হয়ে থাকে, তাহলে হতে পারে আয়াতটি মক্কা বিজয়ের আগেই নাযিল হয়েছে, পরে যা ঘটবে তার খবর হিসেবে। তুলনা হিসেবে তিনি সূরা মুযযাম্মিলের কথা বলেন। সূরাটি মাক্কী, প্রথম দিকে নাযিল হওয়া সূরাগুলোর একটি, অথচ ৭৩:২০ আয়াতে আল্লাহর পথে লড়াইকারী আরেক দলের কথা আছে। সেটা ছিল সামনে যা আসছে তার সুসংবাদ। তাঁর মতে এ আয়াতও তেমন হতে পারে, আর শেষে তিনি বলেন, আল্লাহই ভালো জানেন। তাঁর প্রস্তাবটা একটা সম্ভাবনা হয়েই থাকল, চূড়ান্ত রায় নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Giving Cost the Most",
+          "bn": "দান যখন সবচেয়ে দামি"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi points to a gap in the sentence. It names only one party, the one who spent before the fath and fought, and leaves the other unsaid: not equal is that one and the one who spent after the conquest and fought. The second was dropped, he says, because the speech points to it, and at-Tabari makes the same observation. The next clause then states the comparison openly: those are greater in degree than the ones who spent afterwards and fought.",
+            "bn": "কুরতুবী বাক্যের একটা ফাঁকের দিকে ইশারা করেন। বাক্যে কেবল এক দলের নাম আছে, যারা ফাতহের আগে খরচ করেছে ও লড়েছে। অন্য দলের কথা বলা হয়নি: তারা সমান নয় তাদের সঙ্গে, যারা বিজয়ের পরে খরচ করেছে ও লড়েছে। তাঁর মতে দ্বিতীয় অংশটা বাদ পড়েছে, কারণ কথার ধারাই তা বুঝিয়ে দেয়। তাবারীও একই কথা বলেন। পরের অংশে তুলনাটা খোলাখুলি এসে যায়: যারা পরে খরচ করেছে ও লড়েছে, তাদের চেয়ে এরা মর্যাদায় বড়।"
+          },
+          {
+            "en": "Why should the earlier spending weigh more? Al-Qurtubi answers in one line: people's need was greater because Islam was weak, doing it was harder on those who spent then, and the reward is according to the toil, al-ajru 'ala qadri n-nasab. Ibn Kathir frames the contrast by numbers. Before the conquest of Makka things were severe, and only the truthful, as-siddiqun, believed. After it, Islam rose high and people entered Allah's religion in crowds.",
+            "bn": "আগের খরচের ওজন বেশি কেন? কুরতুবীর জবাব এক বাক্যে। ইসলাম তখন দুর্বল ছিল বলে মানুষের প্রয়োজন ছিল বেশি। তখন যারা খরচ করেছে, তাদের পক্ষে কাজটা ছিল অনেক কঠিন। আর সওয়াব হয় কষ্টের মাপে, আল-আজরু আলা কাদরিন নাসাব। ইবন কাসীর একই পার্থক্য দেখান সংখ্যার দিক থেকে। মক্কা বিজয়ের আগে অবস্থা ছিল কঠিন, তখন সিদ্দীকরা, অর্থাৎ পরম সত্যবাদীরা ছাড়া কেউ ঈমান আনত না। বিজয়ের পর ইসলাম প্রবলভাবে প্রকাশ পেল, আর মানুষ দলে দলে আল্লাহর দ্বীনে প্রবেশ করল।"
+          },
+          {
+            "en": "As-Sa'di explains it under his own reading. Before al-Hudaybiya, the Muslims could call to the religion only in places whose people had accepted Islam, such as Madina and its surroundings, and whoever accepted Islam in Makka or other lands of the idolaters was harmed and lived in fear. That is why, he says, most of the forerunners and the most virtuous of the Companions accepted Islam before the fath. In each account the ranking follows the circumstances: the same gift counts for more when giving it costs more.",
+            "bn": "সা'দী নিজের মত অনুযায়ী বিষয়টা ব্যাখ্যা করেন। হুদাইবিয়ার আগে মুসলিমরা দ্বীনের দাওয়াত দিতে পারত কেবল সেসব জায়গায়, যেখানকার মানুষ ইসলাম গ্রহণ করেছে, যেমন মদীনা ও তার আশপাশ। মক্কা বা মুশরিকদের অন্য এলাকায় কেউ ইসলাম গ্রহণ করলে তাকে কষ্ট দেওয়া হতো, সে ভয়ে ভয়ে থাকত। তাঁর মতে এ কারণেই অগ্রগামী ও শ্রেষ্ঠ সাহাবিদের বেশিরভাগ ইসলাম গ্রহণ করেছিলেন ফাতহের আগে। প্রতিটি ব্যাখ্যাতেই মর্যাদার ক্রম পরিস্থিতির সঙ্গে বাঁধা। দেওয়াটা যখন বেশি কষ্টের, একই দানের দামও তখন বেশি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Double Handful Against Uhud",
+          "bn": "উহুদের বিপরীতে এক মুদ"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir sets beside the verse a hadith he places in the Sahih. Al-Bukhari's wording reads in full: Narrated Abu Sa`id: The Prophet (ﷺ) said, \"Do not abuse my companions for if any one of you spent gold equal to Uhud (in Allah's Cause) it would not be equal to a Mud or even a half Mud spent by one of them.\" (Sahih al-Bukhari 3673) A mudd is a double handful. Muslim records it as well (2541). It concerns the Companions generally, not this verse's revelation.",
+            "bn": "ইবন কাসীর আয়াতের পাশে একটি হাদীস রাখেন, যা তাঁর ভাষায় সহীহ গ্রন্থে আছে। বুখারীর পুরো বর্ণনা এই: আবু সাঈদ (রাঃ) থেকে বর্ণিত, নবী ﷺ বলেছেন, \"তোমরা আমার সাহাবিদের গালি দিয়ো না। তোমাদের কেউ যদি উহুদ পাহাড় সমান সোনাও খরচ করে, তবু তা তাঁদের কারও এক মুদ, এমনকি আধা মুদের সমানও হবে না।\" (আমাদের অনুবাদ) (সহীহ বুখারী ৩৬৭৩) মুদ হলো দুই হাতের এক আঁজলা। মুসলিমও এটি বর্ণনা করেছেন (২৫৪১)। হাদীসটি সাধারণভাবে সাহাবিদের সম্পর্কে, এ আয়াত নাযিলের কোনো বর্ণনা নয়।"
+          },
+          {
+            "en": "On the closing words, wallahu bima ta'maluna khabir, Ibn Kathir says Allah graded the reward through His knowledge: He knew the earlier group's intention and full sincerity, and that they spent in hardship and scarcity. He adds a hadith an-Nasa'i records in full, from Abu Hurayra: the Messenger of Allah ﷺ said, \"A dirham has outstripped a hundred thousand dirhams.\" They said, \"How?\" He said, \"A man had two dirhams and gave one of them in charity, and another man went to a portion of his wealth, took a hundred thousand dirhams from it and gave them in charity.\" (our translation) (Sunan an-Nasa'i 2527) An-Nasa'i gives no grading for it.",
+            "bn": "শেষ অংশ, ওয়াল্লাহু বিমা তা'মালূনা খাবীর, সম্পর্কে ইবন কাসীর বলেন, আল্লাহ নিজের জ্ঞান দিয়েই প্রতিদানে তারতম্য করেছেন। আগের দলের নিয়ত, তাদের পূর্ণ ইখলাস, আর কষ্ট, অভাব ও সংকটের মধ্যে তাদের খরচ, সবই তিনি জানতেন। এর সঙ্গে তিনি একটি ছোট হাদীস আনেন, যা নাসাঈ পুরোটা বর্ণনা করেছেন: আবু হুরায়রা (রাঃ) থেকে বর্ণিত, রাসূলুল্লাহ ﷺ বলেছেন, \"এক দিরহাম এক লাখ দিরহামকে ছাড়িয়ে গেছে।\" সাহাবিরা বললেন, \"কীভাবে?\" তিনি বললেন, \"এক লোকের ছিল দুই দিরহাম, তার একটি সে সদকা করল। আরেক লোক তার বিপুল সম্পদের এক পাশ থেকে এক লাখ দিরহাম তুলে নিয়ে সদকা করল।\" (আমাদের অনুবাদ) (সুনান নাসাঈ ২৫২৭) নাসাঈ এর কোনো মান উল্লেখ করেননি।"
+          },
+          {
+            "en": "Al-Baghawi relays from al-Kalbi that the verse came down about Abu Bakr as-Siddiq, the first to accept Islam and the first to spend his wealth in Allah's way, and al-Qurtubi gives al-Kalbi's line too. That is al-Kalbi's statement, not an established cause of revelation. Ibn Kathir says Abu Bakr has the fullest share of the verse, since he spent all his wealth seeking Allah's face. A longer report from Ibn 'Umar about Abu Bakr's cloak, in al-Baghawi and al-Qurtubi, has a chain Ibn Kathir calls weak, and it is left aside.",
+            "bn": "বাগাভী কালবী থেকে বর্ণনা করেন, আয়াতটি নাযিল হয়েছে আবু বকর সিদ্দীক (রাঃ)-এর ব্যাপারে, যিনি সবার আগে ইসলাম গ্রহণ করেছেন এবং আল্লাহর পথে সবার আগে নিজের সম্পদ খরচ করেছেন। কুরতুবীও কালবীর এ কথা এনেছেন। তবে এটা কালবীর বক্তব্য, প্রতিষ্ঠিত শানে নুযূল নয়। ইবন কাসীর বলেন, এ আয়াতের সবচেয়ে বড় ভাগ আবু বকর (রাঃ)-এর, কারণ তিনি আল্লাহর সন্তুষ্টির জন্য তাঁর সব সম্পদ খরচ করেছিলেন। আবু বকর (রাঃ)-এর আবা নিয়ে ইবন উমার (রাঃ)-এর একটি দীর্ঘ বর্ণনা বাগাভী ও কুরতুবীতে আছে। ইবন কাসীর এর সনদকে দুর্বল বলেছেন, তাই সেটা এখানে আনা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Best, Promised to Each",
+          "bn": "কল্যাণের ওয়াদা সবার জন্য"
+        },
+        "p": [
+          {
+            "en": "Then the verse turns: wa kullan wa'ada llahu l-husna, and to each Allah has promised the best. Mujahid and Qatada, in at-Tabari, say al-husna is the Garden, and the Muyassar says the same of both parties. Al-Baghawi adds 'Ata': the degrees of the Garden differ, and those who spent before the fath are in the best of them. Ibn 'Amir read wa kullun, in the nominative, as it stands in the copies of the people of Sham; the rest read wa kullan, as al-Qurtubi and al-Baghawi report.",
+            "bn": "এরপর আয়াত মোড় নেয়: ওয়া কুল্লান ওয়া'আদাল্লাহুল হুসনা, আর প্রত্যেককেই আল্লাহ কল্যাণের ওয়াদা দিয়েছেন। তাবারীতে মুজাহিদ ও কাতাদা বলেন, আল-হুসনা মানে জান্নাত। মুয়াসসারও দুই দলের ব্যাপারে একই কথা বলে। বাগাভী আতার মত যোগ করেন: জান্নাতের স্তরগুলো একটার চেয়ে আরেকটা উঁচু, আর যারা ফাতহের আগে খরচ করেছে, তারা থাকবে সবচেয়ে উঁচু স্তরে। ইবন আমির পড়েছেন ওয়া কুল্লুন, পেশ দিয়ে, যেমনটা শামের মুসহাফগুলোতে লেখা। বাকিরা পড়েছেন ওয়া কুল্লান। কুরতুবী ও বাগাভী দুটো কিরাআতই উল্লেখ করেছেন।"
+          },
+          {
+            "en": "Ibn Kathir and as-Sa'di both explain why the clause is there. Praise of the first group alone might make someone imagine blame of the second, so the verse praises the second as well, while keeping the first above it. Ibn Kathir compares 4:95, which ranks those who strive over those who stay behind with the very same words, wa kullan wa'ada llahu l-husna, and the hadith in Muslim's Sahih (2664) that ranks the strong believer above the weak and then adds that there is good in each. As-Sa'di draws the conclusion: this shows the merit of all the Companions.",
+            "bn": "অংশটা কেন এল, ইবন কাসীর ও সা'দী দুজনেই তা ব্যাখ্যা করেন। কেবল প্রথম দলের প্রশংসা থাকলে কেউ ভাবতে পারত দ্বিতীয় দলের নিন্দা করা হচ্ছে। তাই প্রথম দলকে উপরে রেখেও আয়াত দ্বিতীয় দলের প্রশংসা করেছে। ইবন কাসীর তুলনা টানেন ৪:৯৫ আয়াতের সঙ্গে। সেখানে জিহাদকারীদের ঘরে বসে থাকাদের উপরে মর্যাদা দেওয়া হয়েছে, আর ঠিক একই শব্দ এসেছে: ওয়া কুল্লান ওয়া'আদাল্লাহুল হুসনা। মুসলিমের সহীহ গ্রন্থের হাদীসের (২৬৬৪) সঙ্গেও তিনি তুলনা করেন, যেখানে শক্তিশালী মুমিনকে দুর্বল মুমিনের উপরে রেখে বলা হয়েছে, প্রত্যেকের মধ্যেই কল্যাণ আছে। সা'দীর উপসংহার: এ থেকে সব সাহাবির মর্যাদা প্রমাণিত হয়।"
+          },
+          {
+            "en": "The verse ranks people who gave and fought at one moment in history, before and after the fath, under the Prophet ﷺ, and its fighting is that historic fighting. It licenses no present-day cause to claim it, and no one to rank, blame or speak against any of those it promises the best. What it leaves the reader is the opening question, and the next verse, 57:11, follows it with an invitation: who will lend Allah a goodly loan?",
+            "bn": "আয়াতটি ইতিহাসের একটি নির্দিষ্ট সময়ের মানুষের মধ্যে স্তর ভাগ করে, যারা নবী ﷺ-এর সময়ে ফাতহের আগে ও পরে দান করেছে ও লড়েছে। এখানে লড়াই মানে সেই ঐতিহাসিক লড়াই। আজকের কোনো পক্ষ নিজের পক্ষে এ আয়াত দাবি করতে পারে না। আর আয়াত যাদের কল্যাণের ওয়াদা দিয়েছে, তাদের কাউকে ছোট করা, দোষ দেওয়া বা তাঁদের বিরুদ্ধে কথা বলার অনুমতিও কাউকে দেয় না। পাঠকের জন্য থেকে যায় শুরুর প্রশ্নটা। পরের আয়াত, ৫৭:১১, তার পরেই এক আহ্বান রাখে: কে আছে যে আল্লাহকে উত্তম ঋণ দেবে?"
+          }
+        ]
+      }
+    ]
+  },
   "57:12": {
     "sections": [
       {
