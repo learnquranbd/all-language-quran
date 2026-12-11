@@ -55923,6 +55923,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Hold the Qur'an as the truth it is: do not deny it, and do not soften it away to please those who do; speak of it openly and without fear.",
     "lessonBn": "কুরআনকে সত্য বলেই ধরে রাখুন। একে অস্বীকার করবেন না, অস্বীকারকারীদের খুশি রাখতে নরমও করে ফেলবেন না; নির্ভয়ে খোলাখুলি এর কথা বলুন।"
+  },
+  "57:2": {
+    "reflectionEn": "Everything I call mine sits inside a dominion that is not mine. The house, the hours, the breath in my chest: the verse places all of it under one Owner, whose command runs through the heavens and the earth with nothing able to refuse it. Then it names the two things I can neither start nor stop. He gives life and He causes death. I did not choose the day I began, and I will not choose the day I end. The last clause closes every gap: nothing He wills is beyond Him. This is not meant to frighten me into stillness. It frees me from pretending to be the owner, so that I can live as a trusted guest in what belongs to Him.",
+    "reflectionBn": "যা কিছুকে আমি নিজের বলি, সবই এমন এক রাজত্বের ভেতরে, যা আমার নয়। ঘর, সময়, বুকের ভেতরের শ্বাস, আয়াতটি সব কিছু রাখে এক মালিকের অধীনে। আসমান ও যমীন জুড়ে তাঁর হুকুম চলে, কেউ তা ঠেকাতে পারে না। তারপর আয়াত এমন দুটি জিনিসের নাম নেয়, যা আমি শুরুও করতে পারি না, থামাতেও পারি না। তিনিই জীবন দেন, তিনিই মৃত্যু দেন। কোন দিন আমার শুরু হবে, তা আমি বেছে নিইনি। কোন দিন শেষ হবে, তাও বেছে নেব না। শেষ বাক্যটি সব ফাঁক বন্ধ করে দেয়: তিনি যা চান, কিছুই তাঁর সাধ্যের বাইরে নয়। এ কথা আমাকে ভয়ে অসাড় করার জন্য নয়। বরং মালিক সাজার ভান থেকে এ আমাকে মুক্তি দেয়, যাতে তাঁর জিনিসের মধ্যে আমি থাকতে পারি বিশ্বস্ত মেহমানের মতো।",
+    "pointsEn": [
+      "Which thing in my life do I hold as if it were finally mine, and how would I treat it if I remembered whose dominion it sits in?",
+      "My life began without my choosing and will end without my choosing. What do I want to have done with the part in between?",
+      "When I fear a person's power over my livelihood or my standing, do I remember who gives and who withholds?",
+      "Is there a hope I have given up on because it seemed impossible, when nothing He wills is beyond Him?",
+      "What would change in how I spend today if I truly believed that my term is already set by Him?"
+    ],
+    "pointsBn": [
+      "জীবনের কোন জিনিসটা আমি এমনভাবে আঁকড়ে আছি, যেন তা চূড়ান্তভাবে আমারই? যদি মনে রাখতাম সেটা কার রাজত্বের ভেতরে আছে, তবে তার সঙ্গে আমার আচরণ কেমন হতো?",
+      "আমার জীবন শুরু হয়েছে আমার পছন্দ ছাড়া, শেষও হবে আমার পছন্দ ছাড়া। মাঝখানের অংশটুকু দিয়ে আমি কী করে যেতে চাই?",
+      "কোনো মানুষের হাতে আমার রুজি বা সম্মান আছে ভেবে যখন ভয় পাই, তখন কি মনে রাখি আসলে কে দেন আর কে আটকে রাখেন?",
+      "অসম্ভব মনে হয়েছে বলে কোন আশা আমি ছেড়ে দিয়েছি, অথচ তিনি যা চান কিছুই তাঁর সাধ্যের বাইরে নয়?",
+      "যদি সত্যিই বিশ্বাস করতাম যে আমার মেয়াদ তিনি আগেই ঠিক করে রেখেছেন, তবে আজকের দিনটা কাটানোর ধরন কতটা বদলে যেত?"
+    ],
+    "lessonEn": "Hold everything you have as belonging to Allah, who alone gives life and death, and fear no one's power over you more than His.",
+    "lessonBn": "যা কিছু আপনার হাতে আছে, তা জীবন ও মৃত্যুর একমাত্র মালিক আল্লাহর বলে গণ্য করুন, আর আপনার উপর কারও ক্ষমতাকে তাঁর ক্ষমতার চেয়ে বেশি ভয় করবেন না।"
   }
 };
 

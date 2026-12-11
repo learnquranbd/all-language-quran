@@ -155,6 +155,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "57:2": {
+    "sections": [
+      {
+        "h": {
+          "en": "From Glorification to Ownership",
+          "bn": "তাসবীহ থেকে মালিকানায়"
+        },
+        "p": [
+          {
+            "en": "Lahu mulku as-samawati wa al-ard, yuhyi wa yumit, wa huwa 'ala kulli shay'in qadir. His is the dominion of the heavens and the earth; He gives life and causes death; and He has power over all things. Eleven Arabic words in three clauses, and none of them is a command. The surah's opening verse reported that everything in the heavens and the earth glorifies Allah. This verse reports whose those heavens and that earth are, and what He does within them.",
+            "bn": "লাহু মুলকুস সামাওয়াতি ওয়াল আরদ, ইউহয়ী ওয়া ইউমীত, ওয়া হুওয়া আলা কুল্লি শাইইন কাদীর। আসমান ও যমীনের রাজত্ব তাঁরই। তিনি জীবন দেন, মৃত্যু দেন। আর তিনি সব কিছুর উপর ক্ষমতাবান। আরবিতে ১১টি শব্দ, তিনটি বাক্যাংশ, কোথাও কোনো আদেশ নেই। সূরার প্রথম আয়াত জানিয়েছিল, আসমান ও যমীনে যা আছে সবই আল্লাহর তাসবীহ করে। এ আয়াত জানায়, সেই আসমান ও যমীন কার, আর তার ভেতরে তিনি কী করেন।"
+          },
+          {
+            "en": "As-Sa'di marks the turn in a single phrase: thumma akhbara 'an 'umumi mulkihi, then He told of the all-embracing reach of His dominion. The order matters. First the creation is shown at worship; then He whom it worships is shown to be its owner. The surah keeps this reporting voice until its first command at 57:7, and on the way it repeats the opening clause word for word at 57:5, His is the dominion of the heavens and the earth, this time joined to the return of all matters to Allah.",
+            "bn": "সা'দী এই মোড়টা ধরেন এক বাক্যে: সুম্মা আখবারা আন উমূমি মুলকিহি, তারপর তিনি তাঁর রাজত্বের সর্বব্যাপিতার খবর দিলেন। ক্রমটা গুরুত্বপূর্ণ। আগে দেখানো হলো সৃষ্টি ইবাদতে রত। তারপর দেখানো হলো, যাঁর ইবাদত সে করছে, তিনিই তার মালিক। ৫৭:৭ আয়াতে প্রথম আদেশ আসার আগ পর্যন্ত সূরা এই বিবরণের সুরেই চলে। পথে ৫৭:৫ আয়াতে প্রথম বাক্যাংশটি হুবহু ফিরে আসে, আসমান ও যমীনের রাজত্ব তাঁরই। সেখানে তার সঙ্গে জুড়ে আছে সব বিষয় আল্লাহর দিকে ফিরে যাওয়ার কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Owning and Commanding at Once",
+          "bn": "মালিকানা ও হুকুম একসঙ্গে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi reads the first word, lahu, as exclusive: infarada bi-dhalika, He alone holds it. He then defines the noun. Al-mulk, he says, is an expression for al-milk, ownership, together with nufudh al-amr, the carrying-out of command. Among people the two often come apart: an owner may be unable to act on what he owns, and a ruler may give orders over what is not his. In this verse both meet in one holder. From that definition al-Qurtubi draws three descriptions: He is al-malik, the King; al-qadir, the Able; al-qahir, the Subduer.",
+            "bn": "কুরতুবী প্রথম শব্দ লাহু-কে পড়েন একচ্ছত্র অর্থে: ইনফারাদা বিযালিকা, এ রাজত্ব শুধু তাঁরই। এরপর তিনি শব্দটির সংজ্ঞা দেন। তাঁর মতে আল-মুলক বোঝায় দুটি জিনিস একসঙ্গে: আল-মিলক, অর্থাৎ মালিকানা, আর নুফূযুল আমর, অর্থাৎ হুকুম কার্যকর হওয়া। মানুষের বেলায় এ দুটি প্রায়ই আলাদা হয়ে যায়। কেউ মালিক হয়েও নিজের জিনিসে ইচ্ছা খাটাতে পারে না, আবার কোনো শাসক এমন জিনিসের উপর হুকুম চালায়, যা তার নয়। এ আয়াতে দুটিই একই সত্তার হাতে। এই সংজ্ঞা থেকে কুরতুবী তিনটি গুণ টানেন: তিনি আল-মালিক, অধিপতি; আল-কাদির, সক্ষম; আল-কাহির, পরাক্রমে সবকিছুকে বশে রাখেন যিনি।"
+          },
+          {
+            "en": "At-Tabari renders mulk as sultan, authority: lahu sultanu as-samawati wa al-ard wa ma fihinna, His is the authority over the heavens and the earth and whatever is in them. He then adds what that authority means for those under it. La shay'a fihinna yaqdiru 'ala al-imtina'i minhu: nothing in them is able to hold out against Him. Over all of them He is nafidh al-amr, His command carried out, and madi al-hukm, His judgment taking effect. His gloss looks at the dominion from below, from the side of those who cannot refuse it.",
+            "bn": "তাবারী মুলক-এর অর্থ করেন সুলতান, অর্থাৎ কর্তৃত্ব: লাহু সুলতানুস সামাওয়াতি ওয়াল আরদি ওয়া মা ফীহিন্না, আসমান, যমীন আর এ দুয়ের মধ্যে যা কিছু আছে, সবকিছুর উপর কর্তৃত্ব তাঁর। তারপর তিনি বলেন, অধীনদের জন্য এ কর্তৃত্বের মানে কী। লা শাইআ ফীহিন্না ইয়াকদিরু আলাল ইমতিনাই মিনহু: এগুলোর কোনো কিছুই তাঁকে ঠেকিয়ে রাখতে পারে না। তাদের সবার উপর তিনি নাফিযুল আমর, তাঁর হুকুম কার্যকর হয়েই থাকে; মাদিল হুকম, তাঁর ফয়সালা চলেই যায়। তাবারীর ব্যাখ্যা রাজত্বকে দেখে নিচ থেকে, যারা তা অস্বীকার করতে পারে না, তাদের দিক থেকে।"
+          },
+          {
+            "en": "The two glosses are layers, not rivals. Al-Qurtubi defines the word and names the attributes it implies; at-Tabari describes how the same dominion is felt by everything inside it. Both put the weight on command, not on mere possession. A title deed over the heavens and the earth would already be vast, but the verse claims more: that every order given in them is His, and that no part of the creation stands outside the reach of what He decides.",
+            "bn": "দুটো ব্যাখ্যা একটি আরেকটির প্রতিদ্বন্দ্বী নয়, বরং স্তরে স্তরে সাজানো। কুরতুবী শব্দের সংজ্ঞা দেন, আর তা থেকে যে গুণগুলো আসে সেগুলোর নাম বলেন। তাবারী দেখান, ভেতরে থাকা প্রতিটি জিনিস এই একই রাজত্বকে কীভাবে অনুভব করে। দুজনেরই জোর হুকুমের উপর, নিছক দখলের উপর নয়। আসমান ও যমীনের দলিল কারও নামে থাকলেই তা বিশাল ব্যাপার হতো। কিন্তু আয়াত দাবি করে তার চেয়েও বেশি: সেখানে দেওয়া প্রতিটি হুকুম তাঁর, আর সৃষ্টির কোনো অংশই তাঁর ফয়সালার নাগালের বাইরে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Owner Who Disposes",
+          "bn": "যে মালিক বণ্টন করেন"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir opens his gloss on the verse with one phrase: huwa al-maliku al-mutasarrifu fi khalqihi, He is the Owner who disposes of His creation, managing and turning it as He chooses. Al-Muyassar uses the same words, after first adding wa ma fihima, and whatever is in the two, so that the dominion covers the contents as well as the places. Ibn Kathir then gives the disposing a concrete form: yu'ti man yasha'u ma yasha', He gives whom He wills what He wills. Ownership here is active. It is seen in what is handed out and to whom.",
+            "bn": "ইবন কাসীর আয়াতের ব্যাখ্যা শুরু করেন একটি বাক্যাংশে: হুওয়াল মালিকুল মুতাসাররিফু ফী খালকিহি, তিনি সেই মালিক, যিনি নিজের সৃষ্টিতে নিজের ইচ্ছামতো কাজ চালান, যেমন চান তেমনি ঘুরিয়ে দেন। মুয়াসসার একই কথা বলে, তবে আগে জুড়ে দেয় ওয়া মা ফীহিমা, আর এ দুটির মধ্যে যা কিছু আছে। ফলে রাজত্ব শুধু জায়গা নয়, তার ভেতরের সবকিছুকেও ঘিরে নেয়। ইবন কাসীর এরপর এ কর্তৃত্বের একটা স্পষ্ট চেহারা দেখান: ইউ'তী মান ইয়াশাউ মা ইয়াশা, যাকে চান, যা চান, তিনি দেন। মালিকানা এখানে সক্রিয়। কী দেওয়া হলো আর কাকে, তাতেই তা চোখে পড়ে।"
+          },
+          {
+            "en": "As-Sa'di explains the dominion through three names: al-khaliq, ar-raziq, al-mudabbir, the Creator of the heavens and the earth, their Provider, and the One who directs them, all bi-qudratihi, by His power. Al-Qurtubi relays a narrower reading under qila, it has been said: the dominion here means khaza'in al-matar wa an-nabat wa sa'ir ar-rizq, the treasuries of rain, of plants and of every kind of provision. The Qur'an speaks of such treasuries elsewhere, at 15:21 and 63:7. On either reading, what reaches a creature from the sky or the soil comes out of what is His.",
+            "bn": "সা'দী রাজত্বের ব্যাখ্যা দেন তিনটি নামে: আল-খালিক, আর-রাযিক, আল-মুদাব্বির। তিনি আসমান ও যমীনের স্রষ্টা, রিযিকদাতা, আর সেগুলোর পরিচালক, সবই বিকুদরাতিহি, নিজ ক্ষমতায়। কুরতুবী 'কীলা', অর্থাৎ 'বলা হয়েছে' কথাটি দিয়ে একটি সংকীর্ণ ব্যাখ্যাও আনেন। এখানে রাজত্ব মানে খাযাইনুল মাতারি ওয়ান নাবাতি ওয়া সাইরির রিযক: বৃষ্টির ভান্ডার, উদ্ভিদের ভান্ডার, আর সব রকম রিযিকের ভান্ডার। কুরআনের অন্য জায়গাতেও এমন ভান্ডারের কথা আছে, ১৫:২১ ও ৬৩:৭ আয়াতে। যে ব্যাখ্যাই ধরা হোক, আকাশ বা মাটি থেকে যা কিছু কোনো প্রাণীর কাছে পৌঁছায়, তা আসে তাঁরই মালিকানা থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Life, and Which Death?",
+          "bn": "কোন জীবন, কোন মৃত্যু?"
+        },
+        "p": [
+          {
+            "en": "Yuhyi wa yumit: He gives life and causes death. Al-Qurtubi records two ways of reading the pair. On the first, yumitu al-ahya'a fi ad-dunya wa yuhyi al-amwata li-al-ba'th: He makes the living die in this world, and He brings the dead to life for the raising. On the second, which he introduces with qila, yuhyi an-nutafa wa hiya mawat wa yumitu al-ahya': He gives life to the drops of fluid from which a person is formed, though they are lifeless, and He makes the living die.",
+            "bn": "ইউহয়ী ওয়া ইউমীত: তিনি জীবন দেন, মৃত্যু দেন। কুরতুবী এই জোড়াটির দুই রকম পাঠ উল্লেখ করেন। প্রথম পাঠে: ইউমীতুল আহইয়াআ ফিদ দুনইয়া ওয়া ইউহয়িল আমওয়াতা লিল বা'স। দুনিয়ায় তিনি জীবিতদের মৃত্যু দেন, আর পুনরুত্থানের জন্য মৃতদের জীবিত করেন। দ্বিতীয় পাঠটি তিনি আনেন 'কীলা' দিয়ে: ইউহয়িন নুতাফা ওয়া হিয়া মাওয়াত, ওয়া ইউমীতুল আহইয়া। যে বীর্যবিন্দু থেকে মানুষ গড়ে ওঠে, তা প্রাণহীন হলেও তিনি তাতে জীবন দেন, আর জীবিতদের মৃত্যু দেন।"
+          },
+          {
+            "en": "The two readings differ in where they place the giving of life. The first sets it after death, at the resurrection, so that the pair spans this world and the next. The second sets it before birth, at the start of a person's existence, so that the pair spans a single lifetime from its beginning to its end. Al-Qurtubi names both and does not choose. The article leaves the question where he left it.",
+            "bn": "দুই পাঠের পার্থক্য হলো, জীবন দেওয়ার মুহূর্তটা কোথায় বসানো হয়েছে। প্রথম পাঠ তা রাখে মৃত্যুর পরে, পুনরুত্থানের সময়। তাতে জোড়াটি দুনিয়া থেকে আখিরাত পর্যন্ত বিস্তৃত হয়। দ্বিতীয় পাঠ তা রাখে জন্মেরও আগে, মানুষের অস্তিত্বের সূচনায়। তাতে জোড়াটি একটিমাত্র জীবনকে ধরে, শুরু থেকে শেষ পর্যন্ত। কুরতুবী দুটোই উল্লেখ করেন, কোনোটিকে বেছে নেন না। এ লেখাও প্রশ্নটিকে সেখানেই রেখে দেয়, যেখানে তিনি রেখেছেন।"
+          },
+          {
+            "en": "Al-Qurtubi adds a note on grammar. The verb yuhyi can stand in the nominative, as a new statement meaning wa huwa yuhyi wa yumit, and He gives life and causes death. Or it can be read in the accusative as a hal, a clause of state, attached to the pronoun in lahu, so that the sense becomes: His is the dominion of the heavens and the earth, giving life and causing death. On the second analysis the giving of life and death is not a separate claim but the very form His dominion takes.",
+            "bn": "কুরতুবী এখানে ব্যাকরণের একটি কথাও যোগ করেন। ইউহয়ী শব্দটি পেশযুক্ত অবস্থায় নতুন বাক্য হতে পারে, যার মানে ওয়া হুওয়া ইউহয়ী ওয়া ইউমীত, আর তিনিই জীবন দেন ও মৃত্যু দেন। আবার একে যবরযুক্ত ধরে 'হাল' হিসেবেও পড়া যায়, যা লাহু-এর সর্বনামের অবস্থা বর্ণনা করে। তখন অর্থ দাঁড়ায়: আসমান ও যমীনের রাজত্ব তাঁর, জীবনদাতা ও মৃত্যুদাতা হিসেবে। এই দ্বিতীয় বিশ্লেষণে জীবন ও মৃত্যু দেওয়া আলাদা কোনো দাবি নয়। বরং সেটাই তাঁর রাজত্বের আসল চেহারা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Lifeless Drop, Turned and Breathed",
+          "bn": "প্রাণহীন বিন্দু, রূহ ফুঁকে দেওয়া"
+        },
+        "p": [
+          {
+            "en": "At-Tabari explains the first verb by bringing into being: yuhyi ma yasha'u min al-khalq, bi-an yujidahu kayfa yasha', He gives life to whatever of His creation He wills by bringing it into existence however He wills. His example follows: an yuhditha min an-nutfati al-mayyitati hayawanan, that He produces a living being from the lifeless drop, bi-nafkhi ar-ruhi fiha, by breathing the spirit into it, min ba'di taratin yuqallibuha fiha, after stages through which He turns it. He closes with wa nahwa dhalika min al-ashya', and other things like that, so the drop is one instance, not the limit.",
+            "bn": "তাবারী প্রথম ক্রিয়ার ব্যাখ্যা দেন অস্তিত্ব দানের অর্থে: ইউহয়ী মা ইয়াশাউ মিনাল খালক, বিআন ইউজিদাহু কাইফা ইয়াশা। নিজের সৃষ্টির যাকে চান, যেভাবে চান অস্তিত্বে এনে তিনি তাকে জীবন দেন। তারপর তাঁর উদাহরণ: প্রাণহীন বীর্যবিন্দু থেকে তিনি জীবন্ত প্রাণী সৃষ্টি করেন, বিনাফখির রূহি ফীহা, তাতে রূহ ফুঁকে দিয়ে, মিন বা'দি তারাতিন ইউকাল্লিবুহা ফীহা, কয়েকটি ধাপ পার করিয়ে নেওয়ার পর। শেষে তিনি বলেন ওয়া নাহওয়া যালিকা মিনাল আশইয়া, আর এ রকম আরও অনেক কিছু। অর্থাৎ বীর্যবিন্দু শুধু একটি উদাহরণ, সীমারেখা নয়।"
+          },
+          {
+            "en": "His word taratin, stages, has a counterpart in the Qur'an's own account at 23:12 to 23:14: the drop placed in a firm lodging, then made a clinging clot, then a lump, then bones clothed with flesh, and then, thumma ansha'nahu khalqan akhar, brought forth as another creation. At-Tabari does not cite that passage here, and the article does not put it in his mouth. It is set beside his gloss only because both describe the same movement, from a drop without life to a creature that breathes.",
+            "bn": "তাবারীর 'তারাত' বা ধাপ শব্দটির সঙ্গে মিলে যায় কুরআনের নিজের বিবরণ, ২৩:১২ থেকে ২৩:১৪ আয়াতে। বীর্যবিন্দুকে রাখা হয় সংরক্ষিত আধারে, তারপর তা হয় জমাট রক্ত, তারপর মাংসপিণ্ড, তারপর হাড়, হাড়কে ঢেকে দেওয়া হয় মাংসে। তারপর, সুম্মা আনশা'নাহু খালকান আখার, তাকে গড়ে তোলা হয় এক নতুন সৃষ্টিরূপে। তাবারী এখানে ওই আয়াতগুলো উদ্ধৃত করেননি, এ লেখাও তাঁর নামে তা চাপায় না। পাশাপাশি রাখা হলো শুধু এ কারণে যে দুটোই একই যাত্রার বর্ণনা: প্রাণহীন বিন্দু থেকে শ্বাস নেওয়া প্রাণী।"
+          },
+          {
+            "en": "For the second verb at-Tabari gives a precise order: yumitu ma yasha'u min al-ahya'i ba'da al-hayat, ba'da bulughihi ajalahu, fa-yufnihi. He makes die whichever of the living He wills, after life, once that one has reached its term, and so brings it to an end. Death in this gloss comes neither early nor late. It waits on the ajal, the appointed term. Unlike al-Qurtubi's first reading, at-Tabari's comment on this verse does not mention the raising; he stays with the span between the drop and the term.",
+            "bn": "দ্বিতীয় ক্রিয়ার জন্য তাবারী একটি নির্দিষ্ট ক্রম দেন: ইউমীতু মা ইয়াশাউ মিনাল আহইয়াই বা'দাল হায়াত, বা'দা বুলূগিহি আজালাহু, ফাইউফনীহি। জীবিতদের যাকে চান, জীবনের পরে, তার নির্ধারিত মেয়াদ পূর্ণ হলে, তিনি মৃত্যু দেন এবং তাকে শেষ করে দেন। এই ব্যাখ্যায় মৃত্যু আগেও আসে না, পরেও না। সে অপেক্ষা করে আজালের জন্য, অর্থাৎ নির্ধারিত মেয়াদের জন্য। কুরতুবীর প্রথম পাঠের মতো তাবারী এ আয়াতের ব্যাখ্যায় পুনরুত্থানের কথা তোলেন না। তিনি থাকেন বিন্দু থেকে মেয়াদ পর্যন্ত সময়টুকুর ভেতরেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Honour and Abasement Too",
+          "bn": "সম্মান ও অপমানও তাঁর হাতে"
+        },
+        "p": [
+          {
+            "en": "Wa huwa 'ala kulli shay'in qadir: and He has power over all things. The commentators gloss the clause in three ways that point the same way. Al-Qurtubi: Allahu la yu'jizuhu shay', nothing can leave Allah unable. Ibn Kathir and al-Muyassar: ma sha'a kana wa ma lam yasha' lam yakun, what He wills comes to be, and what He does not will does not come to be. At-Tabari: dhu qudra, la yata'adhdharu 'alayhi shay'un aradah, possessed of power, with nothing He wills being beyond Him.",
+            "bn": "ওয়া হুওয়া আলা কুল্লি শাইইন কাদীর: আর তিনি সব কিছুর উপর ক্ষমতাবান। তাফসীরকারেরা এই অংশের তিন রকম ব্যাখ্যা দেন, তবে তিনটিই এক দিকে ইঙ্গিত করে। কুরতুবী: আল্লাহু লা ইউ'জিযুহু শাই, কোনো কিছুই আল্লাহকে অক্ষম করতে পারে না। ইবন কাসীর ও মুয়াসসার: মা শাআ কানা ওয়া মা লাম ইয়াশা' লাম ইয়াকুন, তিনি যা চান তা হয়, আর যা চান না তা হয় না। তাবারী: যূ কুদরা, লা ইয়াতাআযযারু আলাইহি শাইউন আরাদাহু, তিনি ক্ষমতার অধিকারী, তিনি যা চান তার কিছুই তাঁর পক্ষে কঠিন নয়।"
+          },
+          {
+            "en": "At-Tabari then lists what that power covers: min ihya'in wa imatatin wa i'zazin wa idhlal, giving life and death, raising to honour and bringing low, wa ghayri dhalika min al-umur, and other matters besides. The list carries the verse's middle clause into the social world. Life and death are not the only things He gives and takes; standing among people is in the same hand. The Qur'an says this outright at 3:26, You honour whom You will and You humble whom You will, a verse that also ends, Indeed, You are over all things competent.",
+            "bn": "এরপর তাবারী গুনে দেখান, এই ক্ষমতা কোন কোন জিনিসকে ঘিরে আছে: মিন ইহইয়াইন ওয়া ইমাতাতিন ওয়া ই'যাযিন ওয়া ইযলাল, জীবন ও মৃত্যু দেওয়া, সম্মান দেওয়া ও অপমানিত করা, ওয়া গাইরি যালিকা মিনাল উমূর, আরও নানা বিষয়। এ তালিকা আয়াতের মাঝের অংশকে টেনে আনে মানুষের সমাজজীবনে। শুধু জীবন আর মৃত্যুই তিনি দেন ও নেন, এমন নয়। মানুষের মধ্যে কার কী মর্যাদা, তাও একই হাতে। ৩:২৬ আয়াত কথাটা সরাসরি বলে: যাকে ইচ্ছা তুমি সম্মান দাও, যাকে ইচ্ছা অপদস্থ কর। সে আয়াতও শেষ হয় এই বলে: নিশ্চয়ই তুমি সকল বিষয়ে ক্ষমতাবান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Pairing Heard Elsewhere",
+          "bn": "অন্য আয়াতেও একই জোড়া"
+        },
+        "p": [
+          {
+            "en": "The two halves of this verse, dominion and the giving of life and death, travel together in other places too. At 9:116: Indeed, to Allah belongs the dominion of the heavens and the earth; He gives life and causes death; and you have no protector or helper besides Allah. At 7:158 the Messenger ﷺ is told to announce himself as sent from Him to whom belongs the dominion of the heavens and the earth, who gives life and causes death, and the verse goes straight on: so believe in Allah and His Messenger.",
+            "bn": "এ আয়াতের দুই অংশ, রাজত্ব আর জীবন-মৃত্যু দেওয়া, কুরআনের অন্য জায়গাতেও একসঙ্গে আসে। ৯:১১৬ আয়াতে: আকাশমণ্ডলী ও পৃথিবীর রাজত্ব আল্লাহরই, তিনিই জীবন দেন, তিনিই মৃত্যু ঘটান, আর আল্লাহ ছাড়া তোমাদের কোনো অভিভাবক নেই, কোনো সাহায্যকারীও নেই। ৭:১৫৮ আয়াতে রাসূল ﷺ-কে বলতে বলা হয়েছে, তিনি এসেছেন সেই সত্তার পক্ষ থেকে, যিনি আকাশ ও পৃথিবীর রাজত্বের মালিক, যিনি জীবন দেন ও মৃত্যু আনেন। আর আয়াতটি সঙ্গে সঙ্গেই বলে: কাজেই আল্লাহ ও তাঁর রাসূলের প্রতি ঈমান আনো।"
+          },
+          {
+            "en": "That second sequence is worth noticing, because Surat al-Hadid follows a similar path over a longer stretch. Here the dominion and the giving of life and death come at 57:2, and the command to believe in Allah and His Messenger arrives at 57:7. The order in both places is the same: first who He is and what He holds, then what is asked. This is an observation on the wording; none of the commentaries consulted for this verse makes it.",
+            "bn": "দ্বিতীয় আয়াতের এই ক্রমটা খেয়াল করার মতো, কারণ সূরা হাদীদও লম্বা পরিসরে প্রায় একই পথে চলে। এখানে রাজত্ব আর জীবন-মৃত্যুর কথা আসে ৫৭:২ আয়াতে, আর আল্লাহ ও তাঁর রাসূলের প্রতি ঈমান আনার আদেশ আসে ৫৭:৭ আয়াতে। দুই জায়গাতেই ক্রম একই: আগে তিনি কে আর কী তাঁর হাতে, তারপর কী চাওয়া হচ্ছে। এ তুলনা শব্দবিন্যাস দেখে করা একটি পর্যবেক্ষণ মাত্র। এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, সেগুলোর কোনোটিতে এ কথা নেই।"
+          },
+          {
+            "en": "A third parallel joins all three clauses. Surat al-Mulk opens: Blessed is He in whose hand is the dominion, and He has power over all things, and continues at 67:2, who created death and life to test you, which of you is best in deed. There the pairing is given a purpose, a test of deeds. As for narrations, none of the commentaries read for this verse attaches a hadith to 57:2 itself; the reports they bring belong to the surah's opening and to 57:3.",
+            "bn": "তৃতীয় একটি সমান্তরাল আয়াত তিনটি অংশকেই একসঙ্গে ধরে। সূরা মুলক শুরু হয় এভাবে: মহান তিনি, যাঁর হাতে রাজত্ব, আর তিনি সব কিছুর উপর ক্ষমতাবান। তারপর ৬৭:২ আয়াতে: যিনি মৃত্যু ও জীবন সৃষ্টি করেছেন তোমাদের পরীক্ষা করার জন্য, আমলের দিক থেকে তোমাদের মধ্যে কে উত্তম। সেখানে এই জোড়ার একটা উদ্দেশ্যও বলে দেওয়া হয়েছে: আমলের পরীক্ষা। আর হাদীসের কথা: এ আয়াতের জন্য পড়া তাফসীরগুলোর কোনোটিই ৫৭:২ আয়াতের সঙ্গে নির্দিষ্ট কোনো হাদীস যুক্ত করেনি। তারা যেসব বর্ণনা আনে, সেগুলো সূরার শুরুর আর ৫৭:৩ আয়াতের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Guests Until the Appointed Term",
+          "bn": "নির্ধারিত মেয়াদ পর্যন্ত মেহমান"
+        },
+        "p": [
+          {
+            "en": "Read with its commentators, the verse leaves the reader with a modest place. The heavens and the earth are His by ownership and by command; nothing in them can hold out against Him. What a person receives, he receives from the Owner who gives whom He wills what He wills. His life began as a lifeless drop that was turned through stages before the spirit came, and it will end when his term is reached, not a moment before. Nothing in that span is beyond the One who decided it.",
+            "bn": "তাফসীরকারদের সঙ্গে পড়লে আয়াতটি পাঠককে একটি বিনয়ী জায়গায় দাঁড় করায়। মালিকানা আর হুকুম, দুই দিক থেকেই আসমান ও যমীন তাঁর, কোনো কিছুই তাঁকে ঠেকাতে পারে না। মানুষ যা পায়, তা পায় সেই মালিকের কাছ থেকে, যিনি যাকে চান যা চান দেন। তার জীবন শুরু হয়েছিল প্রাণহীন এক বিন্দু হিসেবে, রূহ আসার আগে যাকে কয়েকটি ধাপ পার করানো হয়েছিল। আর জীবন শেষ হবে তখনই, যখন তার মেয়াদ পূর্ণ হবে, এক মুহূর্তও আগে নয়। এই পুরো সময়ের কিছুই তাঁর সাধ্যের বাইরে নয়, যিনি তা ঠিক করেছেন।"
+          },
+          {
+            "en": "That is not a counsel of helplessness. It removes two burdens: the pretence of owning what is only held for a while, and the fear of any creature's power over one's livelihood or standing, since honour and abasement are in the same hand as life and death. The surah draws its own conclusions later. 57:7 turns this ownership into a command to spend, and 57:10 returns to it as the inheritance of the heavens and the earth. The next step in the reading is 57:3, He is the First and the Last.",
+            "bn": "এ কথা অসহায়ত্বের উপদেশ নয়। বরং এ দুটি বোঝা নামিয়ে দেয়। একটি হলো, কিছুদিনের জন্য হাতে পাওয়া জিনিসের মালিক সাজার ভান। অন্যটি হলো, রুজি বা সম্মানের ব্যাপারে কোনো সৃষ্টির ক্ষমতাকে ভয় পাওয়া, কারণ সম্মান আর অপমানও সেই একই হাতে, যে হাতে জীবন ও মৃত্যু। সূরা নিজেই পরে এর ফল টেনেছে। ৫৭:৭ আয়াত এই মালিকানাকে ব্যয় করার আদেশে রূপ দেয়, আর ৫৭:১০ আয়াত আসমান ও যমীনের উত্তরাধিকারের কথা বলে আবার এখানে ফেরে। পাঠের পরের ধাপ ৫৭:৩ আয়াত: তিনিই প্রথম, তিনিই শেষ।"
+          }
+        ]
+      }
+    ]
+  },
   "57:4": {
     "sections": [
       {
