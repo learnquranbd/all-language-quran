@@ -1051,6 +1051,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "53:21": {
+    "sections": [
+      {
+        "h": {
+          "en": "Four Words After the Idols",
+          "bn": "মূর্তিগুলোর পরে চার শব্দ"
+        },
+        "p": [
+          {
+            "en": "A-lakumu adh-dhakaru wa-lahu al-untha: is the male for you, and for Him the female? In Arabic it is four words. It follows directly on 53:19 and 53:20, where the surah asks its hearers whether they have considered al-Lat, al-'Uzza and Manat, the third, the other one. The idols are not described again here; the entry on 53:19 sets out what is reported about them. What matters for this verse is the turn. The question that began with have you considered now presses a second question, about what the hearers assign to Allah and what they keep for themselves.",
+            "bn": "আ-লাকুমুয যাকারু ওয়া লাহুল উনসা: তোমাদের জন্য পুত্র, আর তাঁর জন্য কন্যা? আরবিতে মাত্র চারটি শব্দ। আয়াতটি এসেছে ঠিক ৫৩:১৯ ও ৫৩:২০-এর পরে। সেখানে সূরা শ্রোতাদের জিজ্ঞেস করেছে, তোমরা কি লাত, উযযা আর তৃতীয় আরেকটি মানাতের কথা ভেবে দেখেছ? মূর্তিগুলোর বিবরণ এখানে আর দেওয়া হচ্ছে না, তাদের সম্পর্কে যা বর্ণিত আছে তা ৫৩:১৯-এর লেখায় আছে। এ আয়াতে দেখার বিষয় হলো মোড়টা। যে প্রশ্ন শুরু হয়েছিল ভেবে দেখেছ কি দিয়ে, তা এবার আরও একটি প্রশ্ন সামনে আনে: শ্রোতারা আল্লাহর নামে কী বসায়, আর নিজেদের জন্য কী রাখে।"
+          },
+          {
+            "en": "The verse has no verb. It sets two short phrases side by side, each opening with a preposition and a pronoun: la-kum, for you, and la-hu, for Him. Each is followed by its noun with the article, adh-dhakar and al-untha, and the interrogative hamza sits on the first. The last word ends on the same long a that closes 53:19, 53:20 and 53:22, al-'Uzza, al-ukhra and diza, so the question is heard inside the rhyme of the passage. Al-Baghawi, in the text fetched for this verse, quotes it and adds nothing.",
+            "bn": "আয়াতে কোনো ক্রিয়া নেই। পাশাপাশি দুটি ছোট বাক্যাংশ, প্রত্যেকটির শুরুতে একটি অব্যয় আর একটি সর্বনাম: লাকুম, তোমাদের জন্য, আর লাহু, তাঁর জন্য। প্রত্যেকটির পরে আল-যুক্ত একটি শব্দ: আয-যাকার আর আল-উনসা। প্রশ্নের হামযাটি বসেছে প্রথমটির গায়ে। শেষ শব্দটি থামে সেই দীর্ঘ আ-ধ্বনিতে, যা ৫৩:১৯, ৫৩:২০ আর ৫৩:২২-এরও শেষে আছে: আল-উযযা, আল-উখরা, দীযা। ফলে প্রশ্নটা শোনা যায় পুরো অংশের অন্ত্যমিলের ভেতরেই। এ আয়াতের জন্য সংগ্রহ করা বাগাভীর লেখায় শুধু আয়াতটি উদ্ধৃত আছে, বাড়তি কিছু নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asked by Way of Reproach",
+          "bn": "ভর্ৎসনার সুরে প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi names the mode of the question in his opening clause: qala 'ala jihat at-taqri' wat-tawbikh, He said it by way of rebuke and reproach. On that reading the question is not put to draw out an answer, since the hearers already know what they have claimed; it is put to make them face it. Ma'arif al-Qur'an, in its grouped comment on 53:19 to 53:21, uses a gentler word for the same passage: the verses imply a subtle rebuke to the pagans of Makkah, who, without any proof, stooped to worship gods of wood and stone instead of their Creator.",
+            "bn": "প্রশ্নটা কোন সুরে, কুরতুবী তা বলে দেন প্রথম বাক্যেই: কালা আলা জিহাতিত তাকরীই ওয়াত তাওবীখ, কথাটা বলা হয়েছে ধমক আর ভর্ৎসনার ভঙ্গিতে। এ পাঠে প্রশ্নটা উত্তর জানার জন্য নয়। শ্রোতারা নিজেরাই জানে তারা কী দাবি করেছে, প্রশ্ন তাদের সেই দাবির মুখোমুখি দাঁড় করায়। মাআরিফুল কুরআন ৫৩:১৯ থেকে ৫৩:২১ পর্যন্ত একসঙ্গে আলোচনা করে, আর একই অংশের জন্য নরম একটা শব্দ বেছে নেয়: আয়াতগুলোতে মক্কার মুশরিকদের প্রতি সূক্ষ্ম এক ভর্ৎসনা আছে। কোনো প্রমাণ ছাড়াই তারা মহাপরাক্রমশালী স্রষ্টাকে ছেড়ে কাঠ-পাথরের দেবতার পূজায় নেমে এসেছিল।"
+          },
+          {
+            "en": "As-Sa'di's whole comment is the question again, recast in plain words: a-taj'aluna lillahi al-banata bi-za'mikum, wa lakum al-banun? Do you assign daughters to Allah, by your claim, and to yourselves sons? He keeps the interrogative and its force. The Muyassar does the same, opening with a-taj'aluna, do you make. At-Tabari and Ibn Kathir also restate the verse as a question. None of the commentators turns it into a flat statement; each leaves it standing as a question, still waiting for the hearers to face it.",
+            "bn": "সা'দীর পুরো ব্যাখ্যাটা আসলে প্রশ্নটাই, সহজ ভাষায় আবার বলা: আ-তাজআলূনা লিল্লাহিল বানাতি বি-যা'মিকুম, ওয়া লাকুমুল বানূন? তোমাদের দাবি অনুযায়ী তোমরা কি আল্লাহর জন্য কন্যা ঠিক করছ, আর নিজেদের জন্য পুত্র? প্রশ্নের রূপ আর তার ধার, দুটোই তিনি রেখে দেন। মুয়াসসারও তাই করে, শুরু করে আ-তাজআলূনা দিয়ে, তোমরা কি বানাচ্ছ। তাবারী আর ইবন কাসীরও আয়াতটি প্রশ্নের আকারেই নতুন করে বলেন। কোনো তাফসীরকার একে সাদামাটা বিবৃতিতে বদলে দেননি। সবাই প্রশ্নটাকে প্রশ্ন হিসেবেই রেখে দিয়েছেন, যেন শ্রোতারা এখনো এর মুখোমুখি হওয়ার অপেক্ষায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Supplying the Missing Verb",
+          "bn": "না-বলা ক্রিয়াটি"
+        },
+        "p": [
+          {
+            "en": "Because the verse has no verb, each commentator supplies one, and the choice shows what each sees in it. At-Tabari writes a-taz'umuna anna lakum adh-dhakar, do you claim that the male is yours; his verb is za'm, to claim. The Muyassar and as-Sa'di use ja'l, to make or to assign. Ibn Kathir's Arabic uses ja'l as well, and adds a third verb, takhtaruna, you choose. His abridged English commentary puts the whole question in that third verb: do you choose female offspring for Allah, and give preference to yourselves with the males?",
+            "bn": "আয়াতে ক্রিয়া নেই বলে প্রত্যেক তাফসীরকার নিজে একটা ক্রিয়া বসিয়ে নেন। কে কোন ক্রিয়া বাছলেন, তাতেই বোঝা যায় আয়াতে তিনি কী দেখছেন। তাবারী লেখেন আ-তাযউমূনা আন্না লাকুমুয যাকার, তোমরা কি দাবি করো যে পুত্র তোমাদের? তাঁর শব্দ যা'ম, দাবি করা। মুয়াসসার আর সা'দী নেন জা'ল, বানানো বা নির্ধারণ করা। ইবন কাসীরের আরবি লেখাতেও জা'ল আছে, সঙ্গে তৃতীয় একটি ক্রিয়া, তাখতারূন, তোমরা বেছে নাও। তাঁর সংক্ষিপ্ত ইংরেজি তাফসীর পুরো প্রশ্নটাই এই তৃতীয় ক্রিয়ায় বলে: তোমরা কি আল্লাহর জন্য কন্যাসন্তান বেছে নিচ্ছ, আর পুত্রদের দিয়ে নিজেদের অগ্রাধিকার দিচ্ছ?"
+          },
+          {
+            "en": "The verbs differ, but the readings meet. To claim, to assign and to choose all place the act with the speakers: on every gloss the hearers are the ones who did the dividing. One small addition sharpens the point. The Muyassar and as-Sa'di both attach bi-za'mikum, by your claim, to the share given to Allah, and not to the share the speakers kept. In both glosses that share rests on their claim alone. The verse asks about a division, and the commentators agree on who made it.",
+            "bn": "ক্রিয়া আলাদা, কিন্তু পাঠগুলো এক জায়গায় এসে মেলে। দাবি করা, নির্ধারণ করা, বেছে নেওয়া, তিনটিতেই কাজটা বক্তাদের। যে ব্যাখ্যাই ধরা হোক, ভাগটা করেছিল শ্রোতারাই। ছোট্ট একটা সংযোজন কথাটাকে আরও স্পষ্ট করে। মুয়াসসার আর সা'দী দুজনেই বি-যা'মিকুম, তোমাদের দাবি অনুযায়ী, কথাটা জুড়েছেন আল্লাহর নামে বসানো ভাগের সঙ্গে, বক্তারা নিজেদের জন্য যে ভাগ রেখেছিল তার সঙ্গে নয়। দুই ব্যাখ্যাতেই ঐ ভাগের ভিত্তি শুধু তাদের দাবি। আয়াত প্রশ্ন তোলে একটা ভাগাভাগি নিয়ে, আর তাফসীরকারেরা একমত যে ভাগটা করেছিল তারাই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Child, Then a Daughter",
+          "bn": "প্রথমে সন্তান, তারপর কন্যা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir's Arabic gloss unfolds the four words into three steps: a-taj'aluna lahu waladan, wa taj'aluna waladahu untha, wa takhtaruna li-anfusikum adh-dhukur. Do you assign Him a child, and make His child female, and choose males for yourselves? The verse names only the last contrast, the male for you and the female for Him. Ibn Kathir brings into view the step beneath it. Before any question of male or female arises, there is the claim that Allah has offspring at all, and his gloss puts that claim first.",
+            "bn": "ইবন কাসীরের আরবি ব্যাখ্যা চারটি শব্দকে খুলে দেখায় তিনটি ধাপে: আ-তাজআলূনা লাহূ ওয়ালাদান, ওয়া তাজআলূনা ওয়ালাদাহূ উনসা, ওয়া তাখতারূনা লি-আনফুসিকুমুয যুকূর। তোমরা কি তাঁর জন্য সন্তান সাব্যস্ত করছ, সেই সন্তানকে বানাচ্ছ কন্যা, আর নিজেদের জন্য বেছে নিচ্ছ পুত্র? আয়াত সরাসরি বলে শুধু শেষ তুলনাটা: পুত্র তোমাদের, কন্যা তাঁর। ইবন কাসীর এর নিচের ধাপটা সামনে নিয়ে আসেন। পুত্র না কন্যা, সে প্রশ্ন ওঠার আগেই আছে আল্লাহর সন্তান থাকার দাবি। তাঁর ব্যাখ্যায় সেই দাবিটাই প্রথমে।"
+          },
+          {
+            "en": "The order helps the verse to be read rightly. The comparison between the two shares is what the verse puts on the surface, and it is sharp enough to shame. But in Ibn Kathir's sequence the rebuke reaches the first step before it reaches the others: a child assigned to Allah, then a female child, then the better portion kept back. Each stage rests on the one before it. The entry on 53:27 sets out as-Sa'di's way of making a related point on that verse, and it is not repeated here.",
+            "bn": "এ ক্রম আয়াতটি ঠিকভাবে পড়তে সাহায্য করে। দুই ভাগের তুলনাটাই আয়াতের উপরিভাগে, আর লজ্জা দেওয়ার জন্য সেটুকুই যথেষ্ট ধারালো। কিন্তু ইবন কাসীরের ধারায় ধমকটা অন্যগুলোর আগে পৌঁছায় প্রথম ধাপে। প্রথমে আল্লাহর নামে সন্তান, তারপর সেই সন্তান কন্যা, তারপর ভালো ভাগটা নিজের জন্য রেখে দেওয়া। প্রতিটি ধাপ দাঁড়িয়ে আছে আগেরটির উপর। ৫৩:২৭ আয়াতে সা'দী কাছাকাছি একটা কথা নিজের ভঙ্গিতে বলেছেন, সেটা ঐ আয়াতের লেখায় আছে, এখানে আবার বলা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Daughters They Meant",
+          "bn": "কাদের তারা কন্যা বলত"
+        },
+        "p": [
+          {
+            "en": "Who were the daughters in the claim? Al-Qurtubi says the verse came raddan 'alayhim qawlahum, as a reply to their saying: al-mala'ikatu banatu Allah, wal-asnamu banatu Allah, the angels are Allah's daughters, and the idols are Allah's daughters. Ma'arif al-Qur'an names the angels first: they allege that the angels are the daughters of God. Then it adds that, according to other narratives, they also alleged these idols to be His daughters. The abridged Ibn Kathir heads the passage with the angels alone, refuting those who claim that the angels were females.",
+            "bn": "দাবিতে কন্যা বলা হতো কাদের? কুরতুবী বলেন, আয়াতটি এসেছে রাদ্দান আলাইহিম কাওলাহুম, তাদের একটি কথার জবাব হিসেবে। কথাটা ছিল: আল-মালাইকাতু বানাতুল্লাহ, ওয়াল আসনামু বানাতুল্লাহ, ফেরেশতারা আল্লাহর কন্যা, মূর্তিগুলোও আল্লাহর কন্যা। মাআরিফুল কুরআন আগে আনে ফেরেশতাদের: তারা দাবি করত ফেরেশতারা আল্লাহর কন্যা। তারপর যোগ করে, অন্য কিছু বর্ণনা অনুযায়ী তারা এই মূর্তিগুলোকেও তাঁর কন্যা বলত। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি তাফসীর অংশটির শিরোনামে শুধু ফেরেশতাদের কথাই রাখে: যারা ফেরেশতাদের নারী বলে দাবি করে, তাদের খণ্ডন।"
+          },
+          {
+            "en": "At-Tabari, as-Sa'di and the Muyassar, in the texts fetched for this verse, name neither; they speak only of the male and the female. The sources therefore set two objects side by side, the angels and the idols, and this entry leaves them there without choosing. The verse stands just after the three idols are named, and 53:27 later names the angels outright; the entry on that verse treats al-Qurtubi's pairing of the two at length. What this verse adds is the measure by which the claim, whichever object it named, is judged.",
+            "bn": "এ আয়াতের জন্য সংগ্রহ করা তাবারী, সা'দী আর মুয়াসসারের লেখায় কোনোটির নাম নেই। তাঁরা শুধু পুত্র আর কন্যার কথা বলেন। ফলে উৎসগুলো দুটি সম্ভাবনা পাশাপাশি রাখে, ফেরেশতা আর মূর্তি, আর এ লেখা কোনোটিকে বেছে না নিয়ে সেখানেই রেখে দেয়। আয়াতটির অবস্থান তিনটি মূর্তির নাম আসার ঠিক পরে। আবার ৫৩:২৭ পরে সরাসরি ফেরেশতাদের নাম নেয়, আর কুরতুবী যে দুটিকে একসঙ্গে জুড়েছেন, তার বিস্তারিত আলোচনা ঐ আয়াতের লেখায় আছে। এ আয়াত যা যোগ করে তা হলো মাপকাঠিটা। দাবিটা যার ব্যাপারেই হোক, বিচার হয় সেই মাপে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Measured by Their Own Preference",
+          "bn": "তাদের নিজেদের পছন্দের মাপে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari carries the argument in two relative clauses: a-taz'umuna anna lakum adh-dhakar alladhi tardawnahu, wa lillahi al-untha allati la tardawnaha li-anfusikum. Do you claim that the male, which you are pleased with, is yours, and that to Allah belongs the female, which you are not pleased with for yourselves? The Muyassar uses the same pair of clauses almost word for word. Neither states a standard of his own at this point. Both report the hearers' standard, what they were pleased to have and what they were not, and let it speak.",
+            "bn": "তাবারী যুক্তিটা ধরেন দুটি ছোট বাক্যাংশে: আ-তাযউমূনা আন্না লাকুমুয যাকারাল্লাযী তারদাওনাহু, ওয়া লিল্লাহিল উনসাল্লাতী লা তারদাওনাহা লি-আনফুসিকুম। তোমরা কি দাবি করো, যে পুত্রে তোমরা খুশি সে তোমাদের, আর যে কন্যা তোমরা নিজেদের জন্য পছন্দ করো না সে আল্লাহর? মুয়াসসার প্রায় হুবহু একই দুটি বাক্যাংশ ব্যবহার করে। এখানে কেউই নিজের কোনো মাপকাঠি দাঁড় করাননি। দুজনেই জানান শ্রোতাদের নিজেদের মাপ, তারা কী পেয়ে খুশি আর কী পেয়ে খুশি নয়, তারপর সেটাকেই কথা বলতে দেন।"
+          },
+          {
+            "en": "The next verse states the verdict, and at-Tabari's comment on it spells out the reasoning behind the question here. Your division is ja'ira ghayr mustawiya, unjust and uneven, naqisa ghayr tamma, short and incomplete, he says, because ja'altum li-rabbikum min al-walad ma takrahuna li-anfusikum, you assigned to your Lord, of offspring, what you hate for yourselves, wa atharttum anfusakum bima tardawnahu, and favoured yourselves with what pleases you. On his account the fault is the self-preference: they kept what they valued and handed on what they disliked.",
+            "bn": "রায়টা আসে পরের আয়াতে, আর সে আয়াতে তাবারীর ব্যাখ্যা এ আয়াতের পেছনের যুক্তিটা খুলে দেয়। তিনি বলেন, তোমাদের এ ভাগ জাইরা গাইরু মুসতাউইয়া, অন্যায় ও অসমান, নাকিসা গাইরু তাম্মা, কম ও অসম্পূর্ণ। কারণ জাআলতুম লি-রাব্বিকুম মিনাল ওয়ালাদি মা তাকরাহূনা লি-আনফুসিকুম, সন্তানের মধ্যে যা তোমরা নিজেদের জন্য অপছন্দ করো, তা-ই তোমরা তোমাদের রবের জন্য ঠিক করেছ। ওয়া আসারতুম আনফুসাকুম বিমা তারদাওনাহু, আর যাতে তোমরা খুশি, তা দিয়ে নিজেদের অগ্রাধিকার দিয়েছ। তাঁর ব্যাখ্যায় দোষটা এই আত্মপক্ষপাত। নিজের কাছে যা দামি তা রেখেছে, যা অপছন্দ তা অন্যের ঘাড়ে দিয়েছে।"
+          },
+          {
+            "en": "Ibn Kathir's abridged English, also commenting on the next verse, frames the same point from the lesser case to the greater. If the idolaters had made this division between themselves and other created beings, it would already be a division most unfair; how, then, could they make it between themselves and Allah? A split they would have called unjust between people, they proposed between themselves and their Lord. The argument needs no premise the hearers did not already hold. It uses their own sense of fairness against their own claim.",
+            "bn": "ইবন কাসীরের সংক্ষিপ্ত ইংরেজি তাফসীরও পরের আয়াতের আলোচনায় একই কথা বলে ছোট থেকে বড়ের দিকে যুক্তি টেনে। মুশরিকরা যদি এ ভাগাভাগি নিজেদের আর অন্য সৃষ্টির মধ্যে করত, তা-ই হতো চরম অন্যায় ভাগ। তাহলে নিজেদের আর আল্লাহর মধ্যে তারা এ ভাগ করে কী করে? মানুষে মানুষে যে ভাগকে তারা নিজেরাই অন্যায় বলত, সেটাই তারা প্রস্তাব করেছিল নিজেদের আর রবের মধ্যে। এ যুক্তির জন্য এমন কোনো ভিত্তি লাগে না, যা শ্রোতারা আগে থেকে মানত না। তাদের নিজেদের ন্যায়বোধই তাদের দাবির বিরুদ্ধে দাঁড়ায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Their Contempt, Not the Verse's",
+          "bn": "অবজ্ঞা তাদের, আয়াতের নয়"
+        },
+        "p": [
+          {
+            "en": "This needs to be read with care. The dislike in these glosses belongs to the people being answered. At-Tabari and the Muyassar describe the female as what you are not pleased with for yourselves, and the you is theirs. The verse takes their own preference as the measure that convicts them, and nothing in the texts fetched for this verse adopts that preference as a judgement of its own. The verse does not rank female below male. It exposes a contempt and turns it back on those who held it.",
+            "bn": "এ জায়গাটা সাবধানে পড়া দরকার। এসব ব্যাখ্যায় যে অপছন্দের কথা, তা যাদের জবাব দেওয়া হচ্ছে তাদেরই। তাবারী আর মুয়াসসার কন্যাকে বলেন, যা তোমরা নিজেদের জন্য পছন্দ করো না। এই তোমরা মানে ঐ দাবিদাররাই। আয়াত তাদের নিজেদের পছন্দকে মাপকাঠি বানিয়ে তাদেরই দোষী সাব্যস্ত করে। এ আয়াতের জন্য সংগ্রহ করা কোনো লেখা সেই পছন্দকে নিজের রায় হিসেবে গ্রহণ করেনি। আয়াত নারীকে পুরুষের নিচে স্থান দেয় না। সে একটা অবজ্ঞাকে খুলে দেখায়, তারপর তা ফিরিয়ে দেয় যাদের মনে সেটা ছিল তাদের দিকেই।"
+          },
+          {
+            "en": "Nor is this a verse about daughters or about women. What it rebukes is a claim about Allah, made by the pagans of Makkah whom Ma'arif al-Qur'an names, and the rebuke stands on that claim alone. The verse describes what those speakers said, and it licenses nothing against any living person or community. It gives no ground for turning it on anyone today, and none for reading it as a word on the worth of a girl. The entry on 53:27 makes the same point about the angels; here it holds for the four words that come first.",
+            "bn": "এ আয়াত কন্যাদের নিয়েও নয়, নারীদের নিয়েও নয়। এর ধমক আল্লাহ সম্পর্কে একটি দাবির উপর। দাবিটা করেছিল মক্কার সেই মুশরিকরা, মাআরিফুল কুরআন যাদের নাম নিয়েছে, আর ধমকটা শুধু ঐ দাবির উপরেই দাঁড়িয়ে। আয়াতটি ঐ বক্তারা যা বলেছিল তার বর্ণনা দেয়। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। আজ কারও উপর একে প্রয়োগ করার কোনো ভিত্তি নেই, একে কোনো মেয়ের মর্যাদা নিয়ে কথা হিসেবে পড়ারও ভিত্তি নেই। ৫৩:২৭-এর লেখা ফেরেশতাদের ব্যাপারে একই কথা বলেছে। এখানে তা খাটে তার আগে আসা এই চারটি শব্দের বেলায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Toward an Unjust Division",
+          "bn": "অন্যায় ভাগের দিকে"
+        },
+        "p": [
+          {
+            "en": "The question waits one verse for its verdict. 53:22 answers it: tilka idhan qismatun diza, that, then, is an unjust division. At-Tabari's long study of that last word belongs to 53:22, which is not treated here: he reports that the Arabs use the verb of cutting someone's right short and withholding it, and that none of the word's other dialect forms was read in recitation. What matters for 53:21 is that the Qur'an does not leave its own question open. The division the hearers made is named for what it is.",
+            "bn": "প্রশ্নটা তার রায়ের জন্য একটি আয়াত অপেক্ষা করে। ৫৩:২২ জবাব দেয়: তিলকা ইযান কিসমাতুন দীযা, তাহলে তো এটা অন্যায় ভাগাভাগি। শেষ শব্দটি নিয়ে তাবারীর দীর্ঘ আলোচনা ৫৩:২২-এর বিষয়, এখানে তা আনা হচ্ছে না। শুধু এটুকু: তিনি জানান, কারও হক কমিয়ে দেওয়া আর আটকে রাখা বোঝাতে আরবরা এ ক্রিয়া ব্যবহার করে, আর শব্দটির অন্য আঞ্চলিক রূপগুলোর কোনোটিতে কেউ তিলাওয়াত করেনি। ৫৩:২১-এর জন্য জরুরি কথা হলো, কুরআন নিজের প্রশ্নকে ঝুলিয়ে রাখে না। শ্রোতারা যে ভাগ করেছিল, তার আসল নামটাই বলে দেয়।"
+          },
+          {
+            "en": "Then 53:23 goes further: they are nothing but names you have named, you and your fathers, for which Allah sent down no authority; its own entry treats that. Two absences belong here. None of the commentaries fetched for 53:21 attaches a hadith to it. The narration from Ibn 'Abbas that Ibn Kathir's grouped comment cites from al-Bukhari concerns al-Lat in 53:19, and it is not repeated here. None of them gives an occasion of revelation for this verse either, so its place in the passage is its context.",
+            "bn": "তারপর ৫৩:২৩ আরও এগোয়: এগুলো কেবল কিছু নাম, যা তোমরা আর তোমাদের বাপদাদারা রেখেছ, যার পক্ষে আল্লাহ কোনো প্রমাণ নাজিল করেননি। সে আলোচনা ঐ আয়াতের লেখায়। এখানে দুটি অনুপস্থিতির কথা জানিয়ে রাখা দরকার। ৫৩:২১-এর জন্য সংগ্রহ করা কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদিস জোড়েনি। ইবন কাসীরের সম্মিলিত আলোচনায় বুখারী থেকে ইবন আব্বাস (রাঃ)-এর যে বর্ণনা আছে, তা ৫৩:১৯-এর লাত সম্পর্কে, তাই এখানে আনা হলো না। কোনো তাফসীর এ আয়াতের শানে নুযূলও উল্লেখ করেনি। ফলে অংশটির ভেতরে আয়াতের অবস্থানই তার প্রেক্ষাপট।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Share Kept Back",
+          "bn": "নিজের জন্য রাখা ভাগ"
+        },
+        "p": [
+          {
+            "en": "No believer holds the claim this verse answers. But the measure it uses reaches further than its first hearers. They kept for themselves what they were pleased with and assigned to Allah what they disliked, and the verse holds the two shares side by side so that the unfairness speaks for itself. The question for a reader today is whether that habit survives in smaller forms: in what is said about Allah carelessly, or in the better share kept back while what is left over is offered to Him.",
+            "bn": "এ আয়াত যে দাবির জবাব দেয়, কোনো মুমিন তা পোষণ করেন না। তবে আয়াতের মাপকাঠিটা প্রথম শ্রোতাদের ছাড়িয়েও পৌঁছায়। যাতে খুশি তা তারা নিজেদের জন্য রেখেছিল, আর যা অপছন্দ তা আল্লাহর নামে বসিয়েছিল। আয়াত দুটি ভাগ পাশাপাশি রাখে, যাতে অন্যায়টা নিজেই চোখে পড়ে। আজকের পাঠকের প্রশ্ন হলো, ঐ অভ্যাস কি ছোট আকারে টিকে আছে? হয়তো আল্লাহকে নিয়ে বেখেয়ালে বলা কথায়। কিংবা ভালো ভাগটা নিজের জন্য রেখে, বেঁচে যাওয়া অংশটুকু তাঁর জন্য রাখায়।"
+          },
+          {
+            "en": "The same measure can guide how people are treated. At-Tabari's phrase, what you hate for yourselves, can be borrowed as a test for a word before it is spoken, or a judgement before it is passed. If I would call it unjust when it fell on me, it does not become fair because it falls on someone else. And where the subject is Allah, the measure is stricter still. What is said of Him should be only what befits Him, never what the speaker would refuse to have said of himself.",
+            "bn": "মানুষের সঙ্গে আচরণেও এ মাপকাঠি পথ দেখাতে পারে। তাবারীর কথাটা, যা তোমরা নিজেদের জন্য অপছন্দ করো, ধার নিয়ে পরীক্ষা হিসেবে ব্যবহার করা যায়। কোনো কথা মুখে আনার আগে, কোনো রায় দেওয়ার আগে নিজেকে জিজ্ঞেস করা যায়। আমার উপর এলে যাকে অন্যায় বলতাম, অন্যের উপর পড়লে তা ন্যায় হয়ে যায় না। আর কথা যখন আল্লাহকে নিয়ে, মাপকাঠি তখন আরও কড়া। তাঁর সম্পর্কে শুধু তা-ই বলা উচিত যা তাঁর শান অনুযায়ী। এমন কিছু কখনো নয়, যা বক্তা নিজের সম্পর্কে বলা হলে মেনে নিত না।"
+          }
+        ]
+      }
+    ]
+  },
   "53:23": {
     "sections": [
       {

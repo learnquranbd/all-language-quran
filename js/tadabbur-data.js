@@ -54887,6 +54887,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Treat the clear proof that has reached you as leaving you no excuse, and read Pharaoh's story as a sign for your own heart, never as a label for anyone living.",
     "lessonBn": "যে স্পষ্ট প্রমাণ আপনার কাছে পৌঁছেছে, তাকে এমন কিছু ভাবুন যা আপনার সব ওজর শেষ করে দেয়। আর ফেরাউনের কাহিনি নিজের অন্তরের জন্য নিদর্শন হিসেবে পড়ুন, জীবিত কারও গায়ে তকমা হিসেবে কখনো নয়।"
+  },
+  "53:21": {
+    "reflectionEn": "Four words, after three idols have been named: is the male for you, and for Him the female? The question does not argue from a new principle. It takes the speakers' own preference, the share they were pleased to keep for themselves, and holds it beside the share they assigned to their Lord. What they would not accept for themselves, they gave to Him. The fault lies first in claiming a child for Allah at all, and then in the measure they used. The verse judges a claim about Allah, not daughters and not women. So I turn the question on myself. When I speak of Allah, do I give Him less than I would accept for myself?",
+    "reflectionBn": "তিনটি মূর্তির নাম আসার পর চার শব্দের এক প্রশ্ন: তোমাদের জন্য পুত্র, আর তাঁর জন্য কন্যা? প্রশ্নটা নতুন কোনো নীতি দিয়ে যুক্তি সাজায় না। যারা দাবি করছিল, তাদের নিজেদের পছন্দটাই সে সামনে তুলে ধরে। নিজের জন্য যে ভাগ তারা খুশি মনে রেখেছিল, তার পাশে রাখে রবের নামে বসানো ভাগটা। নিজেরা যা মেনে নিত না, সেটাই তারা তাঁর নামে দিয়েছিল। প্রথম দোষ আল্লাহর জন্য সন্তান দাবি করা, তারপর দোষ সেই মাপকাঠিতে। আয়াতের রায় আল্লাহ সম্পর্কে এক দাবির উপর, কন্যাদের উপর নয়, নারীদের উপরও নয়। তাই প্রশ্নটা নিজের দিকে ফেরাই। আল্লাহর কথা বলতে গিয়ে আমি কি তাঁকে এমন কিছু দিই, যা নিজের বেলায় মেনে নিতাম না?",
+    "pointsEn": [
+      "When I speak about Allah, do I measure my words by what is fitting for Him, or by what is convenient for me?",
+      "What do I keep for myself as the better share, while offering Allah what is left over of my time, attention or wealth?",
+      "Is there a judgement I make of others that I would refuse outright if it were made of me?",
+      "Have I ever repeated a claim about the unseen only because people before me said it?",
+      "Do I let a verse that rebukes a false claim become an excuse to look down on any group of people?"
+    ],
+    "pointsBn": [
+      "আল্লাহর কথা বলার সময় আমি কি দেখি কোন কথা তাঁর শান অনুযায়ী, নাকি দেখি কোন কথা আমার সুবিধামতো?",
+      "ভালো ভাগটা নিজের জন্য রেখে সময়, মনোযোগ বা সম্পদের বেঁচে যাওয়া অংশটুকু কি আমি আল্লাহর জন্য রাখি?",
+      "অন্যের সম্পর্কে এমন কোনো রায় কি আমি দিই, যা আমার সম্পর্কে দেওয়া হলে সঙ্গে সঙ্গে প্রত্যাখ্যান করতাম?",
+      "অদৃশ্য জগৎ নিয়ে কোনো দাবি কি আমি শুধু এ কারণেই আওড়েছি যে আগের লোকেরা তা বলে গেছে?",
+      "মিথ্যা দাবিকে ধমক দেওয়া কোনো আয়াতকে কি আমি কোনো দল মানুষকে ছোট করার অজুহাত বানাই?"
+    ],
+    "lessonEn": "Speak of Allah only with what befits Him, and never assign to Him, or to anyone, a share you would refuse for yourself.",
+    "lessonBn": "আল্লাহর কথা বলুন কেবল তাঁর শান অনুযায়ী, আর নিজের বেলায় যে ভাগ প্রত্যাখ্যান করতেন, তা কখনো তাঁর নামে বা অন্য কারও ভাগে বসাবেন না।"
   }
 };
 
