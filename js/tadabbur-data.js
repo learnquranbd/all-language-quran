@@ -54509,6 +54509,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not trust a scheme because it works for a while; on the Day that is coming no plot avails and no helper steps in, so lean on Allah now.",
     "lessonBn": "কোনো ফন্দি কিছুদিন কাজ করছে বলেই তার উপর ভরসা করবেন না। যে দিন আসছে, সেদিন কোনো চক্রান্ত কাজে আসবে না, কোনো সাহায্যকারীও এগিয়ে আসবে না। তাই এখনই আল্লাহর উপর ভরসা করুন।"
+  },
+  "51:57": {
+    "reflectionEn": "A master buys a servant and expects work, wages and meals in return. Right after saying that jinn and humans were made to worship Him, Allah closes that door: I do not want from them any provision, nor do I want them to feed Me. Some commentators hear it as provision for His creatures, some as food for themselves, some as plainly for Him, who needs no one. Whichever way it is read, the worship He asks for does not supply Him with anything. Its benefit returns to the one who worships. So I ask what my prayers are to me. Do I treat them as a payment I make, or as a door opened for my own sake?",
+    "reflectionBn": "মনিব চাকর কেনে কাজ, রোজগার আর খাবারের আশায়। জিন ও মানুষকে তাঁর ইবাদতের জন্য সৃষ্টি করেছেন, এ কথা বলার ঠিক পরেই আল্লাহ সেই ধারণার দরজা বন্ধ করে দেন: আমি তাদের কাছে কোনো রিজিক চাই না, এও চাই না যে তারা আমাকে খাওয়াবে। কোনো তাফসীরকার এখানে বোঝেন তাঁর সৃষ্টির রিজিক, কেউ বোঝেন তাদের নিজেদের খাবার, কেউ সোজাসুজি বলেন, যিনি কারও মুখাপেক্ষী নন, তাঁর নিজের জন্য। যেভাবেই পড়া হোক, তিনি যে ইবাদত চান তা তাঁকে কিছুই জোগায় না। তার লাভ ফেরে ইবাদতকারীর কাছেই। তাই নিজেকে জিজ্ঞেস করি, আমার নামাজ আমার কাছে আসলে কী? আমি কি একে দেনা শোধ ভাবি, নাকি আমার নিজের জন্যই খুলে দেওয়া এক দরজা?",
+    "pointsEn": [
+      "When I pray or fast, do I carry a quiet feeling that I am doing Allah a favour?",
+      "Which of my acts of worship would change if I truly believed it brings Him nothing and brings me everything?",
+      "If feeding one of His servants is counted with Him, whom could I feed or help this week?",
+      "Where do I still behave as if my provision depends on people, rather than on the One who provides for them too?",
+      "What do I expect back from the people who depend on me, and how much of that expectation is fair?"
+    ],
+    "pointsBn": [
+      "নামাজ বা রোজার সময় মনের কোণে কি এমন ভাব থাকে যে আমি আল্লাহর উপকার করছি?",
+      "সত্যিই যদি বিশ্বাস করতাম যে আমার ইবাদত তাঁকে কিছুই দেয় না আর আমাকে সবকিছু দেয়, তাহলে আমার কোন আমলটা বদলে যেত?",
+      "তাঁর কোনো বান্দাকে খাওয়ানো যদি তাঁর কাছে হিসাবে থাকে, এ সপ্তাহে আমি কাকে খাওয়াতে বা সাহায্য করতে পারি?",
+      "কোথায় আমি এখনো এমন চলি যেন আমার রিজিক মানুষের হাতে, অথচ তাদের রিজিকও দেন তিনিই?",
+      "যারা আমার উপর নির্ভর করে, তাদের কাছে আমি বিনিময়ে কী আশা করি, আর সেই আশার কতটুকু ন্যায্য?"
+    ],
+    "lessonEn": "Worship Allah knowing He needs nothing from you, let its benefit return to your own soul, and leave your provision with the One who provides for all.",
+    "lessonBn": "আল্লাহর ইবাদত করুন এ কথা জেনে যে আপনার কাছে তাঁর কোনো প্রয়োজন নেই। এর লাভ ফিরুক আপনার নিজের প্রাণে, আর রিজিকের ভার ছেড়ে দিন তাঁর হাতে, যিনি সবাইকে রিজিক দেন।"
   }
 };
 

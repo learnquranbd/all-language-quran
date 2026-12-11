@@ -2839,6 +2839,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "51:57": {
+    "sections": [
+      {
+        "h": {
+          "en": "Nine Words After the Purpose",
+          "bn": "উদ্দেশ্যের পরে নয়টি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Ma uridu minhum min rizqin wa-ma uridu an yut'imun: I do not want from them any provision, nor do I want them to feed Me. In Arabic the verse is nine words. It follows directly on 51:56, where Allah says He created jinn and humankind only to worship Him, and that verse has its own article. Here the speaker is still Allah, in the first person, and what He says next is what He does not want from those same creatures.",
+            "bn": "মা উরীদু মিনহুম মির রিযকিন ওয়া মা উরীদু আঁই ইউত'ইমূন: আমি তাদের কাছে কোনো রিজিক চাই না, এও চাই না যে তারা আমাকে খাওয়াবে। আরবিতে আয়াতটি নয়টি শব্দের। ঠিক আগের আয়াত ৫১:৫৬-এ আল্লাহ বলেছেন, জিন ও মানুষকে তিনি সৃষ্টি করেছেন কেবল তাঁর ইবাদতের জন্য। সে আয়াতের আলাদা প্রবন্ধ আছে। এখানেও আল্লাহ নিজের কথা নিজেই বলছেন। আর এবার বলছেন, সেই সৃষ্টির কাছ থেকে তিনি কী চান না।"
+          },
+          {
+            "en": "The verse is built from two matching negations. Ma uridu, I do not want, is said twice, and each time it governs a different object: first rizq, provision, then the act of feeding. Ibn Kathir's abridged English renders the pair as I seek not any provision from them nor do I ask that they should feed Me. The verse that follows, 51:58, turns from denial to affirmation and names Allah as the Provider. That verse is not covered here; it is enough to know that the denial does not stand alone.",
+            "bn": "আয়াতটি গড়া দুটি জোড়া না-বাচক বাক্যে। মা উরীদু, আমি চাই না, কথাটি দুবার এসেছে, আর দুবার দুটি আলাদা জিনিসের কথা বলেছে। প্রথমবার রিযক বা জীবিকা, দ্বিতীয়বার খাওয়ানোর কাজ। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি অনুবাদে জোড়াটি এসেছে এভাবে: আমি তাদের কাছে কোনো জীবিকা খুঁজি না, এও চাই না যে তারা আমাকে খাওয়াবে। পরের আয়াত ৫১:৫৮ অস্বীকার থেকে ঘোষণায় যায়, আল্লাহকে রিজিকদাতা বলে নাম দেয়। সে আয়াত এখানে আলোচ্য নয়। এটুকু জানাই যথেষ্ট যে এই অস্বীকার একা দাঁড়িয়ে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Min That Widens",
+          "bn": "এক 'মিন', যা পরিধি বাড়ায়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi starts with a point of grammar. In min rizqin, the min is sila, a connective particle, so the phrase means simply rizqan, provision. He follows it at once with the sense he draws: rather, I am the Provider and the Giver. On his reading the particle leaves the sense unchanged, and the noun stays indefinite. What is denied is not one kind of provision but any provision at all, which is how the English any provision catches it.",
+            "bn": "কুরতুবী শুরু করেন ব্যাকরণের একটি কথা দিয়ে। মিন রিযকিন বাক্যাংশের 'মিন' হলো সিলা, অর্থাৎ সংযোগের অব্যয়। তাই কথাটির মানে দাঁড়ায় শুধু রিযকান, কোনো রিজিক। এর পরপরই তিনি অর্থটি টেনে আনেন: বরং আমিই রিজিকদাতা, আমিই দানকারী। তাঁর ব্যাখ্যায় অব্যয়টি অর্থে কোনো বদল আনে না, আর রিযক শব্দটি অনির্দিষ্টই থাকে। ফলে অস্বীকার কোনো বিশেষ ধরনের রিজিকের নয়, যেকোনো রিজিকের। ইংরেজির any provision কথাটিও সেটাই ধরে।"
+          },
+          {
+            "en": "Al-Muyassar, the plain modern commentary, takes the same turn in almost the same words. After restating the verse it adds: for I am the Provider, the Giver. It then says that He, glory be to Him, is not in need of the creation; rather they are poor before Him in all their states, and He is their Creator, their Provider and the One free of need of them. In both commentaries the denial in 51:57 is already leaning on the name that 51:58 will speak aloud.",
+            "bn": "আধুনিক সহজ তাফসীর মুয়াসসারও প্রায় একই কথায় একই দিকে মোড় নেয়। আয়াতটি আবার বলে সে যোগ করে: কেননা আমিই রিজিকদাতা, দানকারী। তারপর বলে, তিনি পবিত্র, সৃষ্টির কাছে তাঁর কোনো প্রয়োজন নেই। বরং সব অবস্থায় তারাই তাঁর কাছে মুখাপেক্ষী। তিনিই তাদের স্রষ্টা, তিনিই তাদের রিজিকদাতা, আর তিনি তাদের থেকে অমুখাপেক্ষী। দুই তাফসীরেই ৫১:৫৭-এর অস্বীকার ভর দিয়ে আছে সেই নামের উপর, যা ৫১:৫৮ জোরে উচ্চারণ করবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Provision Meant for His Creatures",
+          "bn": "তাঁর সৃষ্টির জন্য রিজিক"
+        },
+        "p": [
+          {
+            "en": "The commentators part ways on one question: provision for whom, and feeding whom? At-Tabari gives his own reading first. I do not want from those I created among jinn and humans any provision that they would provide for My creation, and I do not want from them any sustenance, qut, that they would sustain them with, nor any food, ta'am, that they would feed them with. On this reading the verse is about the creatures' needs, not about Allah's, and the servants are not appointed as feeders of the world.",
+            "bn": "এখানে তাফসীরকারদের পথ আলাদা হয় একটি প্রশ্নে: রিজিক কার জন্য, আর খাওয়ানো কাকে? তাবারী আগে নিজের ব্যাখ্যা দেন। জিন ও মানুষের মধ্যে যাদের আমি সৃষ্টি করেছি, তাদের কাছে আমি এমন রিজিক চাই না যা তারা আমার সৃষ্টিকে দেবে। তাদের কাছে আমি কূত, অর্থাৎ জীবনধারণের রসদও চাই না যা দিয়ে তারা সৃষ্টিকে বাঁচিয়ে রাখবে, কিংবা তা'আম, অর্থাৎ খাবারও চাই না যা তারা সৃষ্টিকে খাওয়াবে। এই পাঠে আয়াতের কথা সৃষ্টির প্রয়োজন নিয়ে, আল্লাহর প্রয়োজন নিয়ে নয়। বান্দাদের দুনিয়ার অন্নদাতা বানানো হয়নি।"
+          },
+          {
+            "en": "Al-Baghawi reads it in the same direction. Ma uridu minhum min rizqin means that they should provide for anyone of My creation, and he adds, or that they should provide for themselves. Wa-ma uridu an yut'imun means that they should feed anyone of My creation. Al-Qurtubi records this reading as well, but under the word qila, it is said: the meaning is, I do not want them to provide for My servants, nor to feed them. So one line runs through all three, though only at-Tabari makes it his own.",
+            "bn": "বাগাভীও একই দিকে পড়েন। মা উরীদু মিনহুম মির রিযকিন মানে, তারা আমার সৃষ্টির কাউকে রিজিক দেবে, তা আমি চাই না। সঙ্গে তিনি যোগ করেন: কিংবা নিজেদের রিজিক জোগাবে, তাও না। আর ওয়া মা উরীদু আঁই ইউত'ইমূন মানে, তারা আমার সৃষ্টির কাউকে খাওয়াবে, তা আমি চাই না। কুরতুবীও এই ব্যাখ্যাটি রেখেছেন, তবে 'কীলা', অর্থাৎ 'বলা হয়' শব্দের অধীনে: অর্থ হলো, আমি চাই না তারা আমার বান্দাদের রিজিক দিক বা তাদের খাওয়াক। তিনজনের মধ্যেই এই সুতো আছে, যদিও একে নিজের মত হিসেবে নেন কেবল তাবারী।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Feeding Their Own Selves",
+          "bn": "নিজেদের মুখের অন্ন"
+        },
+        "p": [
+          {
+            "en": "The second reading comes from Ibn 'Abbas. At-Tabari, after giving his own view, says the people of interpretation said something similar, and cites one report: from Ibn Bashshar, with a chain through Abu l-Jawza', that Ibn 'Abbas said of this verse, yut'imuna anfusahum: that they feed themselves. On these words, what Allah says He does not want is that they should feed themselves: their own keep is not the purpose for which they were created, a purpose the previous verse has already named.",
+            "bn": "দ্বিতীয় ব্যাখ্যাটি ইবন আব্বাস (রাঃ)-এর। নিজের মত দেওয়ার পর তাবারী বলেন, তাফসীরবিদেরাও এর কাছাকাছি কথা বলেছেন। প্রমাণ হিসেবে তিনি একটিমাত্র বর্ণনা আনেন: ইবন বাশশার থেকে, আবুল জাওযার সূত্রে, ইবন আব্বাস (রাঃ) এ আয়াত সম্পর্কে বলেছেন, ইউত'ইমূনা আনফুসাহুম, অর্থাৎ তারা নিজেদের খাওয়াবে। এ কথা অনুযায়ী আল্লাহ যা চান না বলছেন, তা হলো তারা নিজেদের খাওয়াবে। নিজেদের পেট চালানো তাদের সৃষ্টির উদ্দেশ্য নয়। সেই উদ্দেশ্য আগের আয়াতই বলে দিয়েছে।"
+          },
+          {
+            "en": "Al-Qurtubi names the same two: Ibn 'Abbas and Abu l-Jawza' said it means, I do not want them to provide for themselves nor to feed themselves. Notice the small tension inside at-Tabari. He presents the report as agreeing with his reading, yet the words he quotes speak of their own selves, while his own gloss speaks of My creation. Al-Baghawi holds both for provision, anyone of My creation or themselves. The sources leave the two side by side, and so does this article.",
+            "bn": "কুরতুবীও একই দুজনের নাম নেন: ইবন আব্বাস (রাঃ) ও আবুল জাওযা বলেছেন, অর্থ হলো, আমি চাই না তারা নিজেদের রিজিক জোগাক বা নিজেদের খাওয়াক। তাবারীর ভেতরে একটা ছোট টানাপোড়েন চোখে পড়ে। বর্ণনাটিকে তিনি নিজের ব্যাখ্যার সমর্থন হিসেবে আনেন। অথচ উদ্ধৃত কথায় আছে 'নিজেদের', আর তাঁর নিজের ব্যাখ্যায় আছে 'আমার সৃষ্টি'। বাগাভী রিজিকের বেলায় দুটোই রাখেন: সৃষ্টির কেউ, কিংবা তারা নিজেরা। উৎসগুলো দুই ব্যাখ্যাকে পাশাপাশি রেখে দেয়, এই প্রবন্ধও তাই রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The One Who Needs No One",
+          "bn": "যিনি কারও মুখাপেক্ষী নন"
+        },
+        "p": [
+          {
+            "en": "A third group of commentators reads the verse plainly, as Allah speaking of Himself. As-Sa'di paraphrases: He does not want provision from them, nor that they feed Him. Then he exclaims: exalted is Allah, al-Ghani al-Mughni, the Self-Sufficient who makes others sufficient, beyond any need of anyone in any respect. All of creation, he goes on, is poor before Him in each of its needs and requests, the necessary ones and the rest. The verse becomes a statement about who Allah is.",
+            "bn": "তৃতীয় দল আয়াতটিকে সোজাসুজি পড়েন: আল্লাহ এখানে নিজের কথাই বলছেন। সা'দী আয়াতটি নিজের ভাষায় বলেন: তিনি তাদের কাছে রিজিক চান না, এও চান না যে তারা তাঁকে খাওয়াবে। তারপর বলে ওঠেন: আল্লাহ মহান, তিনি আল-গনী আল-মুগনী। নিজে অমুখাপেক্ষী, অন্যকেও অভাবমুক্ত করেন। কোনো দিক থেকেই কারও কাছে তাঁর কোনো প্রয়োজন নেই। তিনি আরও বলেন, গোটা সৃষ্টি তার প্রতিটি প্রয়োজন ও চাওয়ায় তাঁর কাছে মুখাপেক্ষী, জরুরি প্রয়োজনে যেমন, অন্য প্রয়োজনেও তেমন। আয়াতটি এভাবে হয়ে ওঠে আল্লাহর পরিচয়ের ঘোষণা।"
+          },
+          {
+            "en": "Ibn Kathir, after quoting 51:57 and 51:58 together, gives the meaning of the passage. Allah created the servants to worship Him alone with no partner. Whoever obeys Him, He rewards with the fullest reward, and whoever disobeys Him, He punishes with the severest punishment. And He has told that He is not in need of them; rather they are the poor ones before Him in all their states, and He is their Creator and their Provider. His last sentence and al-Muyassar's are nearly word for word the same.",
+            "bn": "ইবন কাসীর ৫১:৫৭ ও ৫১:৫৮ একসঙ্গে উদ্ধৃত করে অংশটির অর্থ বলেন। আল্লাহ বান্দাদের সৃষ্টি করেছেন যেন তারা শরিকহীনভাবে কেবল তাঁরই ইবাদত করে। যে তাঁর আনুগত্য করে, তিনি তাকে পূর্ণতম প্রতিদান দেন। যে নাফরমানি করে, তাকে কঠোরতম শাস্তি দেন। আর তিনি জানিয়ে দিয়েছেন, তাদের কাছে তাঁর কোনো প্রয়োজন নেই। বরং সব অবস্থায় তারাই তাঁর কাছে মুখাপেক্ষী। তিনিই তাদের স্রষ্টা, তিনিই তাদের রিজিকদাতা। তাঁর এই শেষ বাক্য আর মুয়াসসারের বাক্য প্রায় হুবহু এক।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an gathers all three readings into one sentence: by creating jinn and humankind Allah does not stand in need of them, so that they would have to produce sustenance for Him, or for themselves, or for any other of His creatures, or earn to feed Him. It adds that this is said according to the general way of people. So the three readings stand side by side. At-Tabari makes the first his own, but none of the commentators fetched here argues against another's reading, and this article does not choose between them either.",
+            "bn": "মাআরিফুল কুরআন তিনটি ব্যাখ্যাকে একটি বাক্যে জড়ো করে। জিন ও মানুষ সৃষ্টি করে আল্লাহ তাদের মুখাপেক্ষী হননি যে তাদের রিজিক উৎপাদন করতে হবে তাঁর জন্য, কিংবা নিজেদের জন্য, কিংবা তাঁর অন্য কোনো সৃষ্টির জন্য, অথবা উপার্জন করে তাঁকে খাওয়াতে হবে। সে আরও বলে, কথাটি বলা হয়েছে মানুষের সাধারণ রীতি অনুযায়ী। তিনটি ব্যাখ্যা তাই পাশাপাশি দাঁড়িয়ে। তাবারী প্রথমটিকে নিজের মত হিসেবে নেন, কিন্তু এখানে যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই অন্যের ব্যাখ্যার বিরুদ্ধে যুক্তি দেয় না। এই প্রবন্ধও কোনোটি বেছে নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fed Through His Dependants",
+          "bn": "তাঁর পরিজনকে খাওয়ানো"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi raises a question the wording invites. If the verse means feeding His creatures, why does it say feed Me? His answer: Allah ascribes the feeding to Himself because the creatures are 'iyal Allah, Allah's dependants, the household He provides for, and whoever feeds a person's dependants has fed that person. On this reading the feeding in the verse is the feeding of people, and only the way it is spoken of is turned towards Allah, as the One whose household they are.",
+            "bn": "শব্দের গঠন থেকেই একটা প্রশ্ন জাগে, বাগাভী তা তোলেন। আয়াতের কথা যদি সৃষ্টিকে খাওয়ানো হয়, তবে 'আমাকে খাওয়াবে' কেন বলা হলো? তাঁর উত্তর: আল্লাহ খাওয়ানোকে নিজের দিকে সম্বন্ধিত করেছেন, কারণ সৃষ্টি হলো 'ইয়ালুল্লাহ', আল্লাহর পরিজন, যাদের ভরণপোষণ তিনিই করেন। আর কেউ কারও পরিজনকে খাওয়ালে যেন তাকেই খাওয়াল। এই ব্যাখ্যায় আয়াতের খাওয়ানো আসলে মানুষকে খাওয়ানো। শুধু বলার ধরনটা আল্লাহর দিকে ফেরানো, কারণ তারা তাঁরই পরিজন।"
+          },
+          {
+            "en": "He supports this with a hadith, introduced only with as came in the hadith: Allah says, I asked you for food and you did not feed Me (our translation), meaning, you did not feed My servant. Al-Baghawi names no collection. Sahih Muslim records the narration as hadith 2569, from Abu Hurayrah (RA): on the Day of Resurrection Allah will tell a son of Adam that He asked him for food and was not fed. The man asks how he could feed the Lord of the worlds.",
+            "bn": "এর সমর্থনে তিনি একটি হাদিস আনেন, শুধু 'যেমন হাদিসে এসেছে' বলে: আল্লাহ বলেন, আমি তোমার কাছে খাবার চেয়েছিলাম, তুমি আমাকে খাওয়াওনি (আমাদের অনুবাদ)। অর্থাৎ তুমি আমার বান্দাকে খাওয়াওনি। বাগাভী কোনো হাদিসগ্রন্থের নাম বলেন না। সহীহ মুসলিমে বর্ণনাটি আছে ২৫৬৯ নম্বরে, আবু হুরায়রা (রাঃ) থেকে। কিয়ামতের দিন আল্লাহ আদম সন্তানকে বলবেন, তিনি তার কাছে খাবার চেয়েছিলেন, কিন্তু সে খাওয়ায়নি। লোকটি জিজ্ঞেস করবে, আপনি তো জগতসমূহের রব, আপনাকে আমি কীভাবে খাওয়াতাম?"
+          },
+          {
+            "en": "The answer comes back that a certain servant of His asked him for food and he did not feed him, and had he fed him, he would have found that with Allah. The same pattern is repeated for visiting the sick and for giving drink. Muslim does not place this narration under 51:57; it is a general report that al-Baghawi brings to explain the wording. What it shows is the idiom he relies on, in which the Lord speaks of His servant's hunger as His own.",
+            "bn": "জবাব আসবে: আমার অমুক বান্দা তোমার কাছে খাবার চেয়েছিল, তুমি তাকে খাওয়াওনি। তাকে খাওয়ালে তুমি তা আমার কাছে পেতে। রোগী দেখতে যাওয়া আর পানি পান করানোর বেলায়ও একই ধাঁচে কথা এসেছে। ইমাম মুসলিম বর্ণনাটিকে ৫১:৫৭-এর সঙ্গে যুক্ত করেননি। এটি একটি সাধারণ বর্ণনা, যা বাগাভী শব্দের ব্যাখ্যায় টেনে এনেছেন। এতে দেখা যায় সেই বাকরীতি, যার উপর তিনি ভর করেন: রব তাঁর বান্দার ক্ষুধাকে নিজের বলে উল্লেখ করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Ibn Kathir Adds Here",
+          "bn": "ইবন কাসীরের জড়ো করা বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir opens his comment on this passage with a report from 'Abdullah ibn Mas'ud about how the Prophet ﷺ taught him to recite the words of 51:58. That concerns the next verse's wording, not this one, and is left for that verse. He then cites, from Imam Ahmad, a hadith qudsi from Abu Hurayrah (RA) about devoting oneself to worship and how it bears on a person's poverty. At-Tirmidhi (2466) and Ibn Majah (4107) record it too.",
+            "bn": "এ অংশের আলোচনা ইবন কাসীর শুরু করেন আবদুল্লাহ ইবন মাসউদ (রাঃ)-এর একটি বর্ণনা দিয়ে। নবী ﷺ তাঁকে ৫১:৫৮-এর শব্দগুলো কীভাবে পড়িয়েছিলেন, সেটাই তার বিষয়। কথাটা পরের আয়াতের পাঠ নিয়ে, এ আয়াতের নয়, তাই সেটা সে আয়াতের জন্য রইল। এরপর তিনি ইমাম আহমাদ থেকে আবু হুরায়রা (রাঃ)-এর একটি হাদিসে কুদসি আনেন। বিষয়: ইবাদতে নিজেকে নিয়োজিত করা, আর মানুষের অভাবের উপর তার প্রভাব। তিরমিযী (২৪৬৬) ও ইবন মাজাহও (৪১০৭) এটি বর্ণনা করেছেন।"
+          },
+          {
+            "en": "At-Tirmidhi grades it hasan gharib, and in Ibn Majah's chain a narrator adds that, as far as he knows, it was traced back to the Prophet ﷺ. So it is mentioned here, not quoted, and nothing is built on it. Ibn Kathir also relays from Ahmad a report of two brothers, Habbah and Sawa', sons of Khalid, about not despairing of provision; it is ungraded in his text. Last he quotes a saying from some divine books on worship and provision, which is not a hadith.",
+            "bn": "তিরমিযী একে হাসান গরীব বলেছেন। আর ইবন মাজাহর সনদে একজন বর্ণনাকারী যোগ করেন, তিনি যতদূর জানেন, হাদিসটি নবী ﷺ পর্যন্ত পৌঁছানো। তাই এখানে হাদিসটির শুধু উল্লেখ রইল, উদ্ধৃতি নয়, এর উপর কিছু দাঁড় করানো হয়নি। ইবন কাসীর আহমাদ থেকে খালিদের দুই ছেলে হাব্বা ও সাওয়া-র একটি বর্ণনাও আনেন, বিষয় রিজিক থেকে নিরাশ না হওয়া। তাঁর লেখায় এর কোনো মান বলা নেই। শেষে তিনি 'কিছু আসমানি কিতাব' থেকে ইবাদত ও রিজিক নিয়ে একটি উক্তি আনেন। সেটি হাদিস নয়।"
+          },
+          {
+            "en": "None of the commentaries fetched for this verse attaches a sound hadith to it directly. The one sound narration in the discussion, Muslim's report of the servant who asked for food, is general and is brought in by al-Baghawi only to explain how feed Me can be said. What the verse itself says is clear without any of these reports, and the commentators' differences, set out above, concern whom the provision and the feeding are for.",
+            "bn": "এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই সরাসরি আয়াতটির সঙ্গে কোনো সহীহ হাদিস যুক্ত করেনি। আলোচনায় একমাত্র সহীহ বর্ণনা হলো মুসলিমের সেই হাদিস, যেখানে বান্দা খাবার চেয়েছিল। সেটি সাধারণ বর্ণনা। বাগাভী তা এনেছেন শুধু এটুকু বোঝাতে যে 'আমাকে খাওয়াবে' কথাটি কীভাবে বলা যায়। আয়াতের নিজের কথা এসব বর্ণনা ছাড়াই স্পষ্ট। তাফসীরকারদের মতভেদ, যা ওপরে বলা হলো, শুধু এ নিয়ে যে রিজিক আর খাওয়ানো কার জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not a Master Who Profits",
+          "bn": "লাভের আশায় থাকা মনিব নন"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an makes the point with a picture from ordinary life. Even the most affluent of men, when he buys a slave and spends on him, does not do it for nothing. He expects the slave to work for him, help in his tasks, meet his needs and earn a living for his master. Allah, it says, is pure and above all of this. In creating human beings He gains no profit and no benefit. The verse removes the one expectation every human master brings.",
+            "bn": "মাআরিফুল কুরআন কথাটা বোঝায় দৈনন্দিন জীবনের একটি ছবি দিয়ে। সবচেয়ে সচ্ছল মানুষও যখন গোলাম কেনে আর তার পেছনে খরচ করে, এমনি এমনি করে না। সে আশা করে গোলাম তার কাজ করবে, কাজে হাত লাগাবে, প্রয়োজন মেটাবে, মনিবের জন্য রোজগার করবে। মাআরিফ বলে, আল্লাহ এসব থেকে পবিত্র ও বহু ঊর্ধ্বে। মানুষ সৃষ্টি করে তিনি কোনো লাভ বা উপকার পান না। মানুষের প্রত্যেক মনিব যে প্রত্যাশা নিয়ে আসে, আয়াতটি ঠিক সেটাই সরিয়ে দেয়।"
+          },
+          {
+            "en": "That reshapes how worship can be held. If He wants no provision and no food from us, then prayer, fasting and remembrance are not payments made to a master who would otherwise go without. Whatever they bring, they bring to whoever offers them. As-Sa'di's word for all creation is fuqara', the poor, in every need, the necessary and the rest. Worship begins from that admission, not from any thought of doing Allah a service.",
+            "bn": "এতে ইবাদতের প্রতি দৃষ্টিভঙ্গিই বদলে যায়। আমাদের কাছে তিনি যদি রিজিকও না চান, খাবারও না চান, তবে নামাজ, রোজা, জিকির এমন কোনো মনিবকে দেওয়া পাওনা নয়, যে না পেলে অভাবে পড়বে। এসবের যা লাভ, তা পৌঁছায় যে করে তার কাছেই। গোটা সৃষ্টিকে সা'দী বলেন ফুকারা, অভাবী, প্রতিটি প্রয়োজনে, জরুরি প্রয়োজনে যেমন, অন্য প্রয়োজনেও তেমন। ইবাদত শুরু হয় এই স্বীকারোক্তি থেকে, আল্লাহর কোনো উপকার করছি, এমন ভাবনা থেকে নয়।"
+          },
+          {
+            "en": "The first reading adds a quieter lesson. If Allah has not appointed His servants to provide for His creatures, then no one who feeds another is the real source of that person's keep. And al-Baghawi's reading of feed Me, with Muslim's report behind it, shows how near such feeding is counted. The hungry person at the door is one of Allah's dependants. Whoever gives them food has not supplied Allah, yet by Muslim's report what he gave is found with Him.",
+            "bn": "প্রথম ব্যাখ্যা থেকে আরেকটি নিঃশব্দ শিক্ষা আসে। আল্লাহ যদি বান্দাদের সৃষ্টির রিজিকদাতা না বানিয়ে থাকেন, তবে যে কাউকে খাওয়ায়, সে আসলে তার জীবিকার উৎস নয়। আর বাগাভী 'আমাকে খাওয়াবে' কথাটি যেভাবে পড়েন, পেছনে মুসলিমের বর্ণনা নিয়ে, তাতে বোঝা যায় এমন খাওয়ানোর হিসাব কত কাছের। দরজায় দাঁড়ানো ক্ষুধার্ত মানুষটি আল্লাহর পরিজনের একজন। যে তাকে খাবার দেয়, সে আল্লাহকে কিছু জোগায় না। তবু মুসলিমের বর্ণনা অনুযায়ী, যা সে দিল তা আল্লাহর কাছে পাওয়া যাবে।"
+          }
+        ]
+      }
+    ]
+  },
   "51:59": {
     "sections": [
       {
