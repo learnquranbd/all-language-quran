@@ -58133,6 +58133,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When provision narrows, do not read it as Allah's verdict on your worth; it is a test, so count what you still have and answer with patience.",
     "lessonBn": "রিযক সংকুচিত হলে তাকে নিজের মূল্য নিয়ে আল্লাহর রায় ভাববেন না। এ এক পরীক্ষা। তাই যা এখনো আছে তা গুনুন, আর ধৈর্য দিয়ে জবাব দিন।"
+  },
+  "91:2": {
+    "reflectionEn": "Three Arabic words: and by the moon when it follows her. The surah's second oath does not swear by the moon alone but by the moon in a relation, coming after the sun. Some read that following as time: the sun goes down and the moon comes up behind her, or the thin crescent appears once she has gone. Others read it as likeness: the moon takes from her light, and when it is full it shines as she does. Either way, the moon is sworn by for the way it follows. On one reading the light it carries into the night is a light it received. Whose light am I carrying into the dark around me, and am I carrying it faithfully?",
+    "reflectionBn": "তিনটি আরবি শব্দ: শপথ চাঁদের, যখন তা সূর্যের পেছনে আসে। সূরার দ্বিতীয় শপথ শুধু চাঁদের নয়, সূর্যের সঙ্গে তার সম্পর্কের। কেউ এই পেছনে আসাকে পড়েন সময়ের হিসেবে: সূর্য ডোবে, তার পেছনে চাঁদ ওঠে, কিংবা সূর্য চলে গেলে সরু নতুন চাঁদ চোখে পড়ে। কেউ পড়েন মিলের হিসেবে: চাঁদ সূর্যের আলো থেকে নেয়, আর পূর্ণ হলে তারই মতো জ্বলে। যেভাবেই পড়া হোক, চাঁদের শপথ এখানে তার অনুসরণের জন্য। এক পাঠে রাতের ভেতরে সে যে আলো বয়ে নেয়, সেটা তার পাওয়া আলো। আমার চারপাশের অন্ধকারে আমি কার আলো বয়ে বেড়াচ্ছি? আর সেটা কি বিশ্বস্ত হাতে বইছি?",
+    "pointsEn": [
+      "What light have I received, from the Qur'an, from parents or from teachers, that I am meant to carry into someone else's dark hour?",
+      "When I follow someone good, do I keep close behind them, or only follow while it costs me nothing?",
+      "When did I last stop to look at the moon after sunset and remember Who set it on its course?",
+      "Is there a good habit I learned from someone that I would be glad to see others learn from me?",
+      "Do I treat the good in me as my own achievement, or as something given that I must pass on?"
+    ],
+    "pointsBn": [
+      "কুরআন, বাবা-মা বা শিক্ষকদের কাছ থেকে কোন আলো আমি পেয়েছি, যা অন্য কারও অন্ধকার সময়ে পৌঁছে দেওয়ার কথা?",
+      "ভালো কোনো মানুষকে অনুসরণ করলে আমি কি তাঁর কাছাকাছি থাকি, নাকি কেবল ততক্ষণই পিছু নিই যতক্ষণ কিছু খরচ হয় না?",
+      "সূর্য ডোবার পর শেষ কবে চাঁদের দিকে তাকিয়ে মনে করেছি, কে তাকে তার পথে চালিয়েছেন?",
+      "কারও কাছ থেকে শেখা এমন কোনো ভালো অভ্যাস কি আছে, যা অন্যরা আমার কাছ থেকে শিখলে আমি খুশি হতাম?",
+      "আমার ভেতরের ভালোটুকুকে কি আমি নিজের কৃতিত্ব ভাবি, নাকি পাওয়া আমানত, যা সামনে পৌঁছে দিতে হবে?"
+    ],
+    "lessonEn": "The moon is sworn by as it follows the sun: receive light from what guides you, and carry it faithfully into the dark around you.",
+    "lessonBn": "সূর্যের পেছনে আসা চাঁদের শপথ করা হয়েছে: যা আপনাকে পথ দেখায় তার কাছ থেকে আলো নিন, আর সেই আলো বিশ্বস্তভাবে চারপাশের অন্ধকারে পৌঁছে দিন।"
   }
 };
 

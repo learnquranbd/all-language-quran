@@ -163,6 +163,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "91:2": {
+    "sections": [
+      {
+        "h": {
+          "en": "Three Words for the Moon",
+          "bn": "চাঁদের জন্য তিনটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Wa-l-qamari idha talaha: and by the moon when it follows her. Three Arabic words make the surah's second oath, straight after the sun and its brightness in 91:1. The verb tala is masculine, for the moon; the pronoun -ha at its end is feminine and points back to the sun. Most of the glosses consulted here read it that way, so that the moon is sworn by in its relation to the sun. One early report, taken up below, names the day as what the moon follows instead.",
+            "bn": "ওয়াল কামারি ইযা তালাহা: শপথ চাঁদের, যখন তা সূর্যের পেছনে আসে। তিনটি আরবি শব্দে সূরার দ্বিতীয় শপথ, ৯১:১ আয়াতের সূর্য আর তার কিরণের ঠিক পরেই। ক্রিয়া তালা পুংলিঙ্গ, চাঁদের জন্য। তার শেষে জুড়ে থাকা -হা সর্বনামটি স্ত্রীলিঙ্গ, আর তা ফিরে যায় সূর্যের দিকে। এখানে দেখা ব্যাখ্যাগুলোর বেশির ভাগ এভাবেই পড়ে: চাঁদের শপথ সূর্যের সঙ্গে তার সম্পর্কে। তবে প্রথম যুগের একটি বর্ণনা, যা নিচে আসছে, বলে চাঁদ যাকে অনুসরণ করে তা সূর্য নয়, দিন।"
+          },
+          {
+            "en": "Al-Qurtubi gives the word its plain sense first: talaha, that is, it followed her, and he adds the usage behind it: talawtu fulanan, I followed so-and-so. The verse does not swear by the moon at any hour it happens to be in the sky, but idha, when it follows. So the commentators spend their words on a single question: when, and in what way, does the moon follow the sun? Their answers fall into two broad families, following in time and following in likeness, and this article takes them in turn.",
+            "bn": "কুরতুবী আগে শব্দটির সরল অর্থ দেন: তালাহা মানে সে তার পেছনে এল। সঙ্গে আরবদের ব্যবহারও দেখান: তালাওতু ফুলানান, অর্থাৎ আমি অমুকের পিছু নিলাম। আকাশে চাঁদ যখন-তখন থাকলেই এ শপথ নয়। শপথ ইযা দিয়ে বাঁধা, যখন সে অনুসরণ করে। তাই তাফসীরকারেরা তাঁদের কথা খরচ করেন একটিমাত্র প্রশ্নে: চাঁদ কখন, আর কোন অর্থে সূর্যের পেছনে আসে? তাঁদের উত্তর মোটা দাগে দুই ধরনের। এক দল দেখেন সময়ের ক্রম, আরেক দল দেখেন আলোর মিল। এই লেখা দুটোকেই পালা করে দেখবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mujahid's Plain Gloss",
+          "bn": "মুজাহিদের সরল ব্যাখ্যা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari carries the simplest gloss by two chains back to Mujahid. In the first, through Ibn Abi Najih, Mujahid says: tabi'aha, it followed her. In the second, through Qays ibn Sa'd, he turns the phrase round to make the subject plain: it means the sun, when the moon follows it. Ibn Kathir opens his Arabic passage on the verse with the same word from Mujahid, and the English abridgement of Ibn Kathir keeps it: it follows it, meaning the sun. As-Sa'di uses the same verb and says what is followed: it follows her in the stations and in the light.",
+            "bn": "সবচেয়ে সরল ব্যাখ্যাটি তাবারী মুজাহিদ পর্যন্ত দুটি সনদে বর্ণনা করেন। প্রথমটি ইবন আবী নাজীহের সূত্রে, সেখানে মুজাহিদ বলেন: তাবিআহা, সে তার পেছনে এল। দ্বিতীয়টি কায়স ইবন সা'দের সূত্রে। সেখানে তিনি বাক্যটা ঘুরিয়ে কর্তাকে স্পষ্ট করেন: এর মানে সূর্য, যখন চাঁদ তার পেছনে আসে। ইবন কাসীর আরবি তাফসীরে আয়াতের আলোচনা শুরুই করেন মুজাহিদের এই শব্দ দিয়ে। ইবন কাসীরের ইংরেজি সংক্ষেপেও তা আছে: সে তার পেছনে আসে, অর্থাৎ সূর্যের। সা'দী একই ক্রিয়া ব্যবহার করেন এবং কীসে অনুসরণ, তাও বলেন: মনযিলগুলোতে আর আলোতে সে তার পেছনে চলে।"
+          },
+          {
+            "en": "Al-Muyassar, which covers 91:1 to 91:10 in a single running paraphrase, gives the moon one clause: and by the moon when it follows her in rising and in setting. That is all it says, and it marks the plain line every gloss above shares. Where the tafsirs part is in filling out the picture. For some, the following is a matter of the clock: the moon comes up after the sun goes down, or the crescent shows once she has set. For others, it is a matter of light, the moon taking from the sun and growing like her.",
+            "bn": "মুয়াসসার ৯১:১ থেকে ৯১:১০ পর্যন্ত টানা একটি ভাবার্থে বলে গেছে। চাঁদের জন্য সেখানে একটিমাত্র বাক্যাংশ: আর শপথ চাঁদের, যখন তা ওঠায় আর অস্ত যাওয়ায় সূর্যের পেছনে আসে। এর বেশি কিছু সেখানে নেই। ওপরের সব ব্যাখ্যা যে সরল রেখায় একমত, এটুকুই তা দেখিয়ে দেয়। তাফসীরগুলো আলাদা হয় ছবিটা ভরাট করতে গিয়ে। কারও কাছে এই অনুসরণ সময়ের ব্যাপার: সূর্য ডুবলে চাঁদ ওঠে, কিংবা সূর্য অস্ত গেলে নতুন চাঁদ দেখা দেয়। কারও কাছে এটা আলোর ব্যাপার: চাঁদ সূর্যের কাছ থেকে নেয়, আর বেড়ে উঠে তার মতো হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rising as She Sets",
+          "bn": "সূর্য ডোবে, চাঁদ ওঠে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's own paraphrase sets the scene in time. The meaning, he says, is: and the moon when it follows the sun, and that is in the first half of the month: when the sun has set, the moon follows her, rising. His picture is the evening of the waxing month, the moon coming up as the sun goes down. He then lists the reports of those who said this, from Ibn 'Abbas, Mujahid, Qatada and Ibn Zayd, though, as the next sections show, their wordings do not all match his placing.",
+            "bn": "তাবারীর নিজের ভাবার্থ দৃশ্যটাকে সময়ের ভেতরে বসায়। তিনি বলেন, অর্থ হলো: আর চাঁদ, যখন তা সূর্যের পেছনে আসে। এটা মাসের প্রথম অর্ধেকে ঘটে। সূর্য অস্ত গেলে চাঁদ উদিত হয়ে তার পেছনে আসে। তাঁর ছবিটা বাড়ন্ত মাসের সন্ধ্যার: সূর্য নামছে, চাঁদ উঠছে। এরপর তিনি যাঁরা এ কথা বলেছেন তাঁদের বর্ণনা সাজান: ইবন আব্বাস (রাঃ), মুজাহিদ, কাতাদা আর ইবন যায়দ। তবে পরের অংশগুলোতে দেখা যাবে, তাঁদের সবার ভাষ্য তাঁর এই সময়-নির্ধারণের সঙ্গে হুবহু মেলে না।"
+          },
+          {
+            "en": "Al-Baghawi gives the same placing and adds a word about light. It followed her, he writes, and that is in the first half of the month: when the sun sets, the moon follows her in giving light, and comes after her in illumination, khalafaha fi n-nur. His sentence holds both halves of the evening at once. The sun's light goes down, and the moon's light takes up the work of lighting, so that on his wording the following is not only a matter of position in the sky but of the light each gives in turn.",
+            "bn": "বাগাভীও একই সময় বলেন, সঙ্গে আলোর কথা যোগ করেন। তিনি লেখেন, সে তার পেছনে এল, আর তা মাসের প্রথম অর্ধেকে। সূর্য অস্ত গেলে চাঁদ আলো দেওয়ায় তার অনুসরণ করে, আর ঔজ্জ্বল্যে তার পরে আসে: খালাফাহা ফিন নূর। তাঁর এক বাক্যে সন্ধ্যার দুই দিকই ধরা আছে। সূর্যের আলো নেমে যায়, আর আলো দেওয়ার কাজটা হাতে নেয় চাঁদের আলো। তাই বাগাভীর ভাষায় এই অনুসরণ শুধু আকাশে কে কোথায় আছে তার ব্যাপার নয়, পালা করে কে আলো দেয় তারও ব্যাপার।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an's first meaning is close to this but places it differently. The moon following the sun, it says, is seen clearly in the middle of the lunar month, when the full moon rises to dominate the sky with its radiance after sunset. So the two placings differ: at-Tabari and al-Baghawi speak of the first half of the month, Ma'arif of its middle. The verse itself names no night of the month, and nothing here settles one placing against the other. What all of them hold is the order: the sun first, then the moon.",
+            "bn": "মাআরিফুল কুরআনের প্রথম অর্থ এর কাছাকাছি, তবে সময়টা আলাদা জায়গায় বসায়। সেখানে বলা হয়েছে, চাঁদের সূর্যের পেছনে আসা স্পষ্ট দেখা যায় চান্দ্রমাসের মাঝামাঝি, যখন সূর্যাস্তের পর পূর্ণিমার চাঁদ উঠে নিজের দীপ্তিতে আকাশ ছেয়ে ফেলে। ফলে দুটি সময়-নির্ধারণ মেলে না। তাবারী ও বাগাভী বলেন মাসের প্রথম অর্ধেকের কথা, মাআরিফ বলে মাঝামাঝির কথা। আয়াত নিজে মাসের কোনো রাতের নাম নেয়নি। এখানে কোনো একটিকে অন্যটির ওপর জিতিয়ে দেওয়ার কিছু নেই। সবাই যা ধরে রাখেন, তা হলো ক্রম: আগে সূর্য, তারপর চাঁদ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Night of the Crescent",
+          "bn": "নতুন চাঁদের রাত"
+        },
+        "p": [
+          {
+            "en": "Qatada narrows the moment to a single evening. Al-Qurtubi gives his words as: that is only the night of the hilal, the new crescent: when the sun has dropped, the crescent is seen. Ibn Kathir has the same report without the word only: when it follows her, the night of the hilal; when the sun drops, the crescent is seen. Al-Qurtubi folds this sense into his own opening gloss as well: it followed her, and that is when she has dropped and the crescent is seen.",
+            "bn": "কাতাদা মুহূর্তটাকে একটিমাত্র সন্ধ্যায় এনে দাঁড় করান। কুরতুবীর বর্ণনায় তাঁর কথা: এটা কেবল হিলালের রাত, অর্থাৎ নতুন চাঁদের রাত। সূর্য ঢলে পড়লে নতুন চাঁদ দেখা যায়। ইবন কাসীর একই বর্ণনা আনেন, তবে কেবল শব্দটি ছাড়া: যখন তার পেছনে আসে, হিলালের রাত; সূর্য ঢলে পড়লে নতুন চাঁদ দেখা যায়। কুরতুবী নিজের শুরুর ব্যাখ্যাতেও এই অর্থ মিশিয়ে দেন: সে তার পেছনে এল, আর তা হয় যখন সূর্য ঢলে পড়ে এবং নতুন চাঁদ দেখা যায়।"
+          },
+          {
+            "en": "At-Tabari carries Qatada by two chains, and their wordings are not identical. Through Sa'id the report reads: yatluha subhata al-hilal, and when the sun drops the crescent is seen. Through Ma'mar it reads: when it follows her, on the night of the crescent. The first chain does not use the word night, the second does, and both end at the same sight, the thin crescent seen once the sun has gone. Set beside at-Tabari's own first half of the month, Qatada's report narrows the following to a single evening; Ibn Zayd, next, widens it to the whole month.",
+            "bn": "তাবারী কাতাদার কথা দুটি সনদে আনেন, আর দুই বর্ণনার ভাষা হুবহু এক নয়। সাঈদের সূত্রে বর্ণনাটি এমন: ইয়াতলূহা সুবহাতাল হিলাল, আর সূর্য ঢলে পড়লে নতুন চাঁদ দেখা যায়। মা'মারের সূত্রে: যখন তার পেছনে আসে, হিলালের রাতে। প্রথম সনদে রাত শব্দটি নেই, দ্বিতীয়টিতে আছে। তবে দুটোই শেষ হয় একই দৃশ্যে: সূর্য চলে যাওয়ার পর দেখা দেওয়া সরু নতুন চাঁদ। তাবারীর নিজের বলা মাসের প্রথম অর্ধেকের পাশে রাখলে কাতাদার বর্ণনা অনুসরণকে নামিয়ে আনে একটিমাত্র সন্ধ্যায়। আর ইবন যায়দ, যাঁর কথা এরপর, তা ছড়িয়ে দেন গোটা মাসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Behind Her, Then Ahead",
+          "bn": "কখনো পেছনে, কখনো সামনে"
+        },
+        "p": [
+          {
+            "en": "Ibn Zayd reads the verse across the whole month. In at-Tabari's report he begins: this is an oath. Then he explains: the moon follows the sun through the first half of the month, and she follows it through the other half. In the first half he follows her; she is in front and he is behind. When the other half comes, he is in front of her, going before her, and she follows him. Ibn Kathir gives the report more briefly: he follows her in the first half of the month, then she follows him, and he goes before her in the last half.",
+            "bn": "ইবন যায়দ আয়াতটিকে পড়েন গোটা মাস জুড়ে। তাবারীর বর্ণনায় তিনি শুরু করেন এভাবে: এটা শপথ। তারপর ব্যাখ্যা দেন: মাসের প্রথম অর্ধেক চাঁদ সূর্যের পেছনে চলে, আর বাকি অর্ধেক সূর্য চলে চাঁদের পেছনে। প্রথম অর্ধেকে চাঁদ তার অনুসারী, সূর্য সামনে আর চাঁদ পেছনে। শেষ অর্ধেক এলে চাঁদ তার সামনে চলে যায়, আগে আগে চলে, আর সূর্য তার পেছনে আসে। ইবন কাসীর একই বর্ণনা আরও সংক্ষেপে দেন: মাসের প্রথম অর্ধেকে চাঁদ তার পেছনে আসে, তারপর সূর্য তার পেছনে আসে, আর শেষ অর্ধেকে চাঁদ তার আগে আগে চলে।"
+          },
+          {
+            "en": "Al-Qurtubi's form of Ibn Zayd's words is different. When the sun sets in the first half of the month, he reports, the moon follows her by rising; and at the end of the month, it follows her by setting. In this transmission the moon stays the follower in both parts of the month, by rising early in it and by setting late in it, where at-Tabari and Ibn Kathir have the two change places in the second half. The two forms are kept side by side here, each as its mufassir gives it, without choosing between them.",
+            "bn": "কুরতুবীর বর্ণনায় ইবন যায়দের কথার রূপ আলাদা। তিনি বলেন, মাসের প্রথম অর্ধেকে সূর্য অস্ত গেলে চাঁদ উদিত হয়ে তার পেছনে আসে। আর মাসের শেষে চাঁদ তার পেছনে আসে অস্ত যাওয়ার মাধ্যমে। এই বর্ণনায় মাসের দুই অংশেই চাঁদ অনুসারী থাকে: শুরুতে ওঠায়, শেষে ডোবায়। অথচ তাবারী ও ইবন কাসীরের বর্ণনায় দ্বিতীয় অর্ধেকে দুজনের জায়গা বদলে যায়। দুটি রূপই এখানে পাশাপাশি রাখা হলো, যে মুফাসসির যেভাবে এনেছেন ঠিক সেভাবে। কোনটি ঠিক, সে বিচার এখানে করা হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Day, and Qadr",
+          "bn": "দিন, আর কদরের রাত"
+        },
+        "p": [
+          {
+            "en": "Two shorter reports point elsewhere. Through a chain that at-Tabari gives by way of Muhammad ibn Sa'd and that Ibn Kathir calls al-'Awfi's, Ibn 'Abbas says of the verse: yatlu an-nahar, it follows the day. On this report, what the moon follows is the day itself rather than the sun. At-Tabari nevertheless lists it among those who support his own reading, and the English abridgement of Ibn Kathir keeps the same words: it follows the day. Neither mufassir adds an explanation of how the moon follows the day.",
+            "bn": "আরও দুটি ছোট বর্ণনা অন্য দিকে ইঙ্গিত করে। একটি সনদ তাবারী আনেন মুহাম্মাদ ইবন সা'দের পথ ধরে, আর ইবন কাসীর সেটিকে বলেন আওফীর সনদ। সেই সূত্রে ইবন আব্বাস (রাঃ) আয়াতটি সম্পর্কে বলেন: ইয়াতলুন নাহার, সে দিনের পেছনে আসে। এ বর্ণনায় চাঁদ যার অনুসরণ করে, তা সূর্য নয়, খোদ দিন। তবু তাবারী একে নিজের পাঠের পক্ষের বর্ণনাগুলোর মধ্যেই রাখেন। ইবন কাসীরের ইংরেজি সংক্ষেপেও একই কথা: সে দিনের পেছনে আসে। চাঁদ কীভাবে দিনের পেছনে আসে, তার ব্যাখ্যা দুই মুফাসসিরের কেউই যোগ করেননি।"
+          },
+          {
+            "en": "Ibn Kathir's Arabic text closes its passage with the briefest report of all: Malik, from Zayd ibn Aslam: when it follows her, laylat al-qadr, the Night of Decree. Ibn Kathir gives it without comment, and none of the other tafsirs consulted here carries it. This article reports it as he does and does not try to work out how the Night of Decree would fit the words of the verse.",
+            "bn": "ইবন কাসীরের আরবি তাফসীরে আলোচনাটি শেষ হয় সবচেয়ে ছোট বর্ণনা দিয়ে: মালিক, যায়দ ইবন আসলাম থেকে: যখন তার পেছনে আসে, অর্থাৎ লাইলাতুল কদর, কদরের রাত। ইবন কাসীর কোনো মন্তব্য ছাড়াই এটি দেন। এখানে দেখা অন্য কোনো তাফসীরে এ বর্ণনা নেই। এই লেখাও তাঁর মতোই এটি তুলে ধরছে। কদরের রাত আয়াতের শব্দের সঙ্গে কীভাবে মেলে, তা খুঁজে বের করার চেষ্টা এখানে করা হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Like Her in Light",
+          "bn": "আলোয় তারই মতো"
+        },
+        "p": [
+          {
+            "en": "The second family of readings hears tala less as coming after and more as taking from or matching. Al-Qurtubi reports al-Farra': talaha, akhadha minha, it took from her, and explains that al-Farra' holds that the moon takes from the light of the sun. On this reading the moon follows the sun the way a student follows a teacher, by drawing on what the teacher has. Al-Qurtubi records it in a single line and does not weigh it against the other readings, and nothing further on the point appears in the texts consulted here.",
+            "bn": "দ্বিতীয় ধরনের পাঠে তালা শব্দে পেছনে আসার চেয়ে বেশি শোনা যায় নেওয়া বা মিলে যাওয়ার অর্থ। কুরতুবী ফাররার কথা আনেন: তালাহা মানে আখাযা মিনহা, সে তার কাছ থেকে নিল। কুরতুবী বুঝিয়ে দেন, ফাররার মত হলো চাঁদ সূর্যের আলো থেকে নেয়। এ পাঠে চাঁদ সূর্যের অনুসরণ করে যেমন ছাত্র শিক্ষকের অনুসরণ করে, শিক্ষকের কাছে যা আছে তা থেকে নিয়ে। কুরতুবী কথাটা এক লাইনে লিখে রাখেন, অন্য পাঠগুলোর সঙ্গে ওজন করে দেখেন না। এখানে দেখা লেখাগুলোতে এ বিষয়ে এর বেশি কিছু নেই।"
+          },
+          {
+            "en": "Az-Zajjaj takes the likeness further. Al-Qurtubi introduces the reading with 'a group said': when the moon has become level and round, it is like her in brightness and light, and he adds that az-Zajjaj said it. Al-Baghawi gives az-Zajjaj in a fuller form: that is when it has become round, meaning its light is complete, following the sun in giving light, and that is in al-layali al-bid, the white nights. On this reading the moon follows the sun most fully when it is full, shining as she shines.",
+            "bn": "যাজ্জাজ মিলের কথাটা আরও এগিয়ে নেন। কুরতুবী পাঠটি আনেন 'একদল বলেছেন' কথা দিয়ে: চাঁদ যখন পূর্ণ হয়ে গোল হয়, তখন দীপ্তি আর আলোয় সে সূর্যের মতো হয়। সঙ্গে জানান, যাজ্জাজও এ কথা বলেছেন। বাগাভী যাজ্জাজের কথা আরও খুলে আনেন: এটা তখন, যখন চাঁদ গোল হয়ে যায়, মানে তার আলো পূর্ণ হয়, আলো দেওয়ায় সে সূর্যের অনুসারী। আর তা হয় আল-লায়ালিল বীযে, শুভ্র রাতগুলোতে। এ পাঠে চাঁদ সূর্যের অনুসরণ সবচেয়ে পূর্ণভাবে করে তখনই, যখন সে নিজে পূর্ণ, সূর্যের মতোই জ্বলজ্বলে।"
+          },
+          {
+            "en": "As-Sa'di's short gloss carries both ideas in two nouns: it follows her in the stations and in the light. Ma'arif al-Qur'an's second meaning sits close to az-Zajjaj: just as the sun is seen in full in broad light, so the moon, following the sun, becomes full. The difference between the families is kept here as the commentators leave it. Some read the following as order in time, others as likeness in light, and none of the texts consulted here sets the two families against each other or rules between them.",
+            "bn": "সা'দীর ছোট ব্যাখ্যা দুটি বিশেষ্যে দুই ভাবনাই ধরে রাখে: মনযিলগুলোতে আর আলোতে সে তার পেছনে চলে। মাআরিফুল কুরআনের দ্বিতীয় অর্থ যাজ্জাজের কাছাকাছি: দিনের আলোয় সূর্য যেমন পুরোপুরি দেখা যায়, তেমনি সূর্যের অনুসারী চাঁদও পূর্ণ হয়ে ওঠে। দুই ধরনের পাঠের এই পার্থক্য এখানে সেভাবেই রাখা হলো, যেভাবে তাফসীরকারেরা রেখে গেছেন। কেউ অনুসরণকে পড়েন সময়ের ক্রম হিসেবে, কেউ আলোর মিল হিসেবে। এখানে দেখা কোনো লেখাই এ দুই ধরনকে একে অন্যের মুখোমুখি দাঁড় করায়নি, কোনটি ঠিক সে রায়ও দেয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Light Carried Forward",
+          "bn": "পাওয়া আলো, এগিয়ে দেওয়া"
+        },
+        "p": [
+          {
+            "en": "None of the tafsirs consulted for this verse attaches a hadith to it. The surah's report about recitation in prayer belongs with 91:1, and its oaths run on to the soul and its outcome, treated at 91:7 and 91:9. The next oath, by the day when it displays her, is 91:3, and the night that covers her in 91:4 has its own place. Here the moon is sworn by not for its size or beauty but for the way it follows.",
+            "bn": "এ আয়াতের জন্য দেখা কোনো তাফসীর এর সঙ্গে কোনো হাদীস যুক্ত করেনি। নামাজে এ সূরা পড়ার বর্ণনাটির জায়গা ৯১:১ আয়াতের আলোচনায়। আর শপথগুলো এগিয়ে যায় প্রাণ ও তার পরিণতির দিকে, যার আলোচনা ৯১:৭ ও ৯১:৯ আয়াতে। পরের শপথ দিনের, যখন তা সূর্যকে উদ্ভাসিত করে: ৯১:৩। আর যে রাত সূর্যকে ঢেকে নেয়, ৯১:৪ আয়াতে তার আলাদা জায়গা। এখানে চাঁদের শপথ তার আকার বা সৌন্দর্যের জন্য নয়, তার অনুসরণের ধরনের জন্য।"
+          },
+          {
+            "en": "Almost every reading in this article honours the moon for a relation. It comes up behind the sun at sunset, or shows as the crescent once she has gone, or trades places with her across the month, or takes from her light and grows like her when full. The moon is not praised for standing alone. For the reader there is a quiet lesson in that. The light a believer carries is also received, from revelation and from those who taught it, and its worth lies in being carried faithfully into the dark hours of others.",
+            "bn": "এই লেখার প্রায় প্রতিটি পাঠ চাঁদকে সম্মান দেয় একটা সম্পর্কের কারণে। সূর্যাস্তে সে সূর্যের পেছনে ওঠে, কিংবা সূর্য চলে গেলে নতুন চাঁদ হয়ে দেখা দেয়, কিংবা মাস জুড়ে তার সঙ্গে জায়গা বদল করে, কিংবা তার আলো থেকে নিয়ে পূর্ণ হয়ে তারই মতো হয়ে ওঠে। একা দাঁড়িয়ে থাকার জন্য চাঁদের প্রশংসা হয়নি। পাঠকের জন্য এখানে চুপচাপ একটা শিক্ষা আছে। মুমিন যে আলো বয়ে বেড়ান, তাও পাওয়া আলো: ওহী থেকে, আর যাঁরা তা শিখিয়েছেন তাঁদের কাছ থেকে। তার মূল্য হলো সেই আলো বিশ্বস্তভাবে অন্যের অন্ধকার সময়ে পৌঁছে দেওয়া।"
+          },
+          {
+            "en": "The verse also asks to be looked at. The moon rising after sunset, the crescent on its first evening, the full moon of the white nights: each reading the commentators give sends the listener outside, to watch the sky and see the order they describe. Allah swears by it, and a few verses on, the surah tells of a soul shown its wickedness and its righteousness in 91:8. To notice the moon keeping its place behind the sun, evening after evening, is a fitting way to begin thinking about where your own soul is keeping its place.",
+            "bn": "আয়াতটি তাকিয়ে দেখারও আহ্বান জানায়। সূর্যাস্তের পর ওঠা চাঁদ, প্রথম সন্ধ্যার নতুন চাঁদ, শুভ্র রাতগুলোর পূর্ণিমা: তাফসীরকারদের প্রতিটি পাঠ শ্রোতাকে বাইরে পাঠায়, আকাশে তাকিয়ে তাঁদের বলা বিন্যাসটা নিজের চোখে দেখতে। আল্লাহ এর শপথ করেছেন। আর কয়েক আয়াত পরে, ৯১:৮ আয়াতে, সূরাটি বলে এমন প্রাণের কথা, যাকে তার অসৎকর্ম ও সৎকর্ম চিনিয়ে দেওয়া হয়েছে। সন্ধ্যার পর সন্ধ্যা চাঁদকে সূর্যের পেছনে নিজের জায়গায় থাকতে দেখা, নিজের প্রাণ কোথায় দাঁড়িয়ে আছে তা ভাবা শুরু করার ভালো একটা উপায়।"
+          }
+        ]
+      }
+    ]
+  },
   "91:4": {
     "sections": [
       {
