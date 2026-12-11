@@ -53909,6 +53909,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Come to the Qur'an wanting to see: let it show you true from false, and act on what it shows, so that its guidance and mercy become yours.",
     "lessonBn": "দেখার ইচ্ছা নিয়ে কুরআনের কাছে যান। সত্য আর মিথ্যা আলাদা করে দেখার সুযোগ তাকে দিন, আর যা দেখায় সে অনুযায়ী আমল করুন, যাতে তার হিদায়াত আর রহমত আপনার হয়ে যায়।"
+  },
+  "45:10": {
+    "reflectionEn": "Three verses draw a man who hears Allah's verses, carries on as if he had not heard them, and turns whatever he learns of them into a joke. Then this verse turns to what waits for such people: Hell, and nothing they relied on standing between them and it. What they earned does not help. Those they took as protectors besides Allah do not help either. I hope I am not that man, but I lean on things too. Savings, children, a good name, people with influence who would speak up for me. None of these is wrong to have. The question is which of them I am quietly treating as a shield against Allah, and what I would be left holding if each one stepped aside.",
+    "reflectionBn": "তিনটি আয়াত জুড়ে এক মানুষের ছবি। আল্লাহর আয়াত তার কানে পৌঁছায়, তবু সে এমনভাবে চলে যেন কিছুই শোনেনি। আর যেটুকু জানে, তা নিয়ে তামাশা করে। এরপর এ আয়াত জানায়, এমন লোকদের জন্য কী অপেক্ষা করছে: জাহান্নাম। আর যার উপর তারা ভরসা করত, তার কিছুই মাঝখানে এসে দাঁড়াবে না। তাদের উপার্জন কাজে আসবে না। আল্লাহকে ছেড়ে যাদের অভিভাবক বানিয়েছিল, তারাও না। আশা করি আমি সেই লোক নই। তবু আমিও তো কিছু না কিছুর উপর ভর দিই। সঞ্চয়, সন্তান, সুনাম, প্রভাবশালী চেনাজানা মানুষ, যারা দরকারে আমার হয়ে কথা বলবে। এগুলো থাকা দোষের কিছু নয়। প্রশ্ন হল, এর কোনটাকে আমি মনে মনে আল্লাহর বিরুদ্ধে ঢাল বানিয়ে রেখেছি? আর একে একে সবাই সরে দাঁড়ালে আমার হাতে কী থাকবে?",
+    "pointsEn": [
+      "When I picture the worst happening, what does my mind reach for first: my money, my family, someone with influence, or Allah?",
+      "Is there a verse I have heard many times and still carry on as if I had never heard it?",
+      "Of everything I have earned this year, how much have I put towards what will still be of use to me after death?",
+      "Whose approval do I follow even when it pulls me away from what Allah has made plain?",
+      "Have I ever laughed along when someone made light of the Qur'an, and what would it have cost me to stay silent or to speak?"
+    ],
+    "pointsBn": [
+      "সবচেয়ে খারাপটা ঘটছে ভাবলে আমার মন প্রথমে কীসের দিকে ছোটে? টাকা, পরিবার, প্রভাবশালী কেউ, নাকি আল্লাহ?",
+      "এমন কোনো আয়াত কি আছে, যা বহুবার শুনেছি, অথচ চলছি এমনভাবে যেন কখনো শুনিনি?",
+      "এ বছর যা কামিয়েছি, তার কতটুকু এমন কাজে লাগিয়েছি যা মৃত্যুর পরও আমার উপকারে আসবে?",
+      "আল্লাহ যা স্পষ্ট করে দিয়েছেন, তা থেকে টেনে সরালেও আমি কার খুশির পেছনে চলি?",
+      "কেউ কুরআন নিয়ে হালকা কথা বললে আমি কি কখনো হাসিতে যোগ দিয়েছি? চুপ থাকতে বা মুখ খুলতে আমার কী-ই বা খরচ হত?"
+    ],
+    "lessonEn": "Do not treat wealth, family or powerful friends as a shield against Allah: none of them avails on that Day, so lean on Him and use what you have for Him.",
+    "lessonBn": "ধনসম্পদ, পরিবার বা ক্ষমতাবান বন্ধুকে আল্লাহর বিরুদ্ধে ঢাল বানাবেন না। সেদিন এদের কেউ কাজে আসবে না। তাই ভরসা রাখুন তাঁর উপর, আর যা আছে তা খরচ করুন তাঁর জন্য।"
   }
 };
 

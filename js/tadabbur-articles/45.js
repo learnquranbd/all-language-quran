@@ -787,6 +787,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "45:10": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Punishment Given Its Contents",
+          "bn": "শাস্তির ভেতরটা খুলে দেখানো"
+        },
+        "p": [
+          {
+            "en": "Verse 45:9 closes on a short sentence: ula'ika lahum 'adhabun muhin, those will have a humiliating punishment. Verse 45:10 begins with no joining word and says what that punishment holds. Ibn Kathir reads the order in exactly this way. Having described the liar who hears Allah's verses, persists as though he had not heard them, and makes a jest of what he learns, he writes that Allah then explained the punishment that would befall such a person on the Day of his return.",
+            "bn": "৪৫:৯ আয়াত শেষ হয় ছোট্ট এক বাক্যে: উলাইকা লাহুম আযাবুম মুহীন, তাদের জন্য আছে অপমানজনক শাস্তি। ৪৫:১০ আয়াত কোনো সংযোজক শব্দ ছাড়াই শুরু হয়, আর জানিয়ে দেয় সেই শাস্তির ভেতরে কী আছে। ইবন কাসীর ক্রমটা ঠিক এভাবেই পড়েন। যে মিথ্যুক আল্লাহর আয়াত শোনে, তারপর এমনভাবে জিদ ধরে থাকে যেন শোনেইনি, আর যা জানে তা নিয়ে তামাশা করে, তার বর্ণনা শেষ করে তিনি লেখেন: এরপর আল্লাহ ব্যাখ্যা করলেন, ফিরে যাওয়ার দিনে এমন লোকের উপর কোন শাস্তি নেমে আসবে।"
+          },
+          {
+            "en": "The grammar shifts on the way. Verses 45:7, 45:8 and 45:9 speak of one figure in the singular: every sinful liar, who hears, who persists, who takes the verses as a jest. With ula'ika lahum the speech turns plural, and 45:10 keeps the plural throughout: before them, from them, what they earned, what they took. Ibn Kathir's gloss makes the same move. Min wara'ihim jahannam, he explains, means that everyone who bears that description will end up in Hell on the Day of Resurrection.",
+            "bn": "পথে ব্যাকরণও বদলে যায়। ৪৫:৭, ৪৫:৮ ও ৪৫:৯ আয়াতে কথা হচ্ছিল একবচনে, এক ব্যক্তিকে নিয়ে: প্রত্যেক পাপী মিথ্যুক, যে শোনে, যে জিদ ধরে, যে আয়াতকে তামাশার বস্তু বানায়। উলাইকা লাহুম থেকে কথা বহুবচনে চলে আসে। ৪৫:১০ আয়াতও পুরোটা বহুবচনেই থাকে: তাদের সামনে, তাদের থেকে, তারা যা কামিয়েছে, তারা যাদের ধরেছে। ইবন কাসীরের ব্যাখ্যাও একই পথে চলে। তাঁর মতে মিন ওয়ারাইহিম জাহান্নাম মানে, এই বৈশিষ্ট্য যার মধ্যেই থাকবে, কিয়ামতের দিন সে জাহান্নামে গিয়ে পৌঁছাবে।"
+          },
+          {
+            "en": "Who that sinful liar was is taken up in the article on 45:7 and is not repeated here, and the portrait itself belongs to 45:8. What matters for this verse is that it answers what came before. It takes the punishment just named and fills it with three things. Hell lies in their path. Nothing they gathered will help them. No one they relied on will help them. A closing clause then names the punishment once more, this time as great.",
+            "bn": "সেই পাপী মিথ্যুক কে ছিল, সে আলোচনা ৪৫:৭ আয়াতের প্রবন্ধে আছে, এখানে তা আর বলা হবে না। তার চরিত্রের ছবিটাও ৪৫:৮ আয়াতের বিষয়। এ আয়াতের বেলায় আসল কথা হল, আগে যা বলা হয়েছে, এটি তারই জবাব। সদ্য উল্লেখ করা শাস্তিকে এটি তিনটি জিনিস দিয়ে ভরে দেয়। তাদের পথে আছে জাহান্নাম। যা জমিয়েছে, তা কোনো কাজে আসবে না। যাদের উপর ভরসা করেছে, তারাও কাজে আসবে না। শেষ বাক্যে শাস্তির কথা আরেকবার আসে, এবার তাকে বলা হয় মহা শাস্তি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wara': Ahead or Behind",
+          "bn": "ওয়ারা: সামনে, না পেছনে"
+        },
+        "p": [
+          {
+            "en": "The first phrase is min wara'ihim jahannam, and the word wara' carries the verse's one real disagreement. Ma'arif al-Qur'an notes that in Arabic it mostly means behind and occasionally means in front. Most commentators, it says, took it here to mean in front, and its own translation follows them. Al-Qurtubi relays that reading from Ibn 'Abbas: min wara'ihim means amamahum, ahead of them. He sets beside it 14:16, min wara'ihi jahannam, read the same way, and a line of old Arabic verse in which wara'i is used for what still lies ahead.",
+            "bn": "প্রথম বাক্যাংশ মিন ওয়ারাইহিম জাহান্নাম। আয়াতের একমাত্র প্রকৃত মতভেদ লুকিয়ে আছে ওয়ারা শব্দটিতে। মাআরিফুল কুরআন জানায়, আরবিতে শব্দটি বেশির ভাগ সময় পেছন অর্থে আসে, মাঝে মাঝে সামনে অর্থেও। তার ভাষ্যে, অধিকাংশ তাফসীরকার এখানে সামনে অর্থ নিয়েছেন, আর তার নিজের অনুবাদও সে পথেই গেছে। কুরতুবী এই অর্থ ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন: মিন ওয়ারাইহিম মানে আমামাহুম, তাদের সামনে। পাশে তিনি রাখেন ১৪:১৬ আয়াত, মিন ওয়ারাইহী জাহান্নাম, যা একইভাবে পড়া হয়। সঙ্গে আনেন প্রাচীন আরবি কবিতার একটি চরণ, যেখানে ওয়ারাঈ বলা হয়েছে সামনে যা এখনো বাকি তার জন্য।"
+          },
+          {
+            "en": "At-Tabari takes the same side. He explains the phrase as min bayni aydihim, before them, and says he has already set out earlier why what lies in front of a person can be called his wara', so he does not repeat it. Ahead of them, he writes, is the fire of Hell, and they will come down to it. Al-Baghawi glosses the phrase with the single word amamahum, and the Muyassar writes plainly: in front of these mockers of Allah's verses is Hell.",
+            "bn": "তাবারীও এই দিকেই। তিনি বাক্যাংশটির ব্যাখ্যা দেন মিন বাইনি আইদীহিম, তাদের সামনে। আর বলেন, মানুষের সামনে যা আছে তাকে কেন তার ওয়ারা বলা যায়, সে কারণ তিনি আগেই অন্য জায়গায় বুঝিয়েছেন, তাই আর পুনরাবৃত্তি করছেন না। তাঁর ভাষায়, তাদের সামনে জাহান্নামের আগুন, আর সেখানে তারা গিয়ে নামবে। বাগাভী এক শব্দে ব্যাখ্যা সারেন: আমামাহুম। মুয়াসসার সোজা কথায় লেখে: আল্লাহর আয়াত নিয়ে এই ঠাট্টাকারীদের সামনে আছে জাহান্নাম।"
+          },
+          {
+            "en": "Al-Qurtubi's own first gloss runs the other way. Behind what they are in, he writes, of self-exaltation in this world and arrogance towards the truth, lies Hell. Ma'arif al-Qur'an reports this as the view of some commentators, cites al-Qurtubi for it, and draws the picture: for those living in haughtiness and arrogance, the fire of Hell is trailing after them. Both readings arrive at the same Hell. One places it at the end of the road they are walking; the other places it behind the pride they walk in. Neither is set aside here.",
+            "bn": "কুরতুবীর নিজের প্রথম ব্যাখ্যা উল্টো দিকে যায়। তিনি লেখেন, দুনিয়াতে তারা যে আত্মগর্ব আর সত্যের প্রতি যে অহংকারের মধ্যে আছে, তার পেছনে রয়েছে জাহান্নাম। মাআরিফুল কুরআন একে কিছু তাফসীরকারের মত বলে উল্লেখ করে, সূত্র হিসেবে কুরতুবীর নাম নেয়, আর ছবিটা এঁকে দেয় এভাবে: যারা দম্ভ আর অহংকারে দিন কাটায়, জাহান্নামের আগুন তাদের পিছু পিছু আসছে। দুই ব্যাখ্যাই একই জাহান্নামে গিয়ে থামে। একটি তাকে রাখে তাদের চলার পথের শেষ মাথায়। অন্যটি রাখে সেই অহংকারের পেছনে, যার ভেতরে তারা চলাফেরা করে। এখানে কোনোটিকেই বাদ দেওয়া হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hell, Left Undescribed",
+          "bn": "বর্ণনাহীন শুধু একটি নাম"
+        },
+        "p": [
+          {
+            "en": "The verse gives Hell no description: no fire, no drink, no chains, only the name. As-Sa'di reads that bareness as a point in itself. After noting that Allah has told of a painful punishment for such a person, he adds that Hell lying min wara'ihim is enough by itself as their grievous penalty. At-Tabari supplies only a verb, hum wariduha, they will come down to it. Ibn Kathir supplies only a time: they will reach it on the Day of Resurrection.",
+            "bn": "আয়াত জাহান্নামের কোনো বর্ণনা দেয় না। আগুন নেই, পানীয় নেই, শিকল নেই, আছে শুধু নামটুকু। সা'দী এই নিরাভরণ ভাবটাকেই আলাদা এক বার্তা হিসেবে পড়েন। এমন লোকের জন্য আল্লাহ যন্ত্রণাদায়ক শাস্তির খবর দিয়েছেন, এ কথা বলার পর তিনি যোগ করেন: মিন ওয়ারাইহিম জাহান্নাম, এটুকুই তাদের কঠিন শাস্তির জন্য যথেষ্ট। তাবারী জুড়ে দেন শুধু একটি ক্রিয়া, হুম ওয়ারিদূহা, তারা সেখানে গিয়ে নামবে। ইবন কাসীর জুড়ে দেন শুধু সময়টা: কিয়ামতের দিন তারা সেখানে পৌঁছাবে।"
+          },
+          {
+            "en": "Al-Baghawi frames the phrase as a contrast between two lives: they are in this world now, and in the Hereafter the Fire is theirs, and they will enter it. The parallel al-Qurtubi cites, 14:16, does go straight on to what is given to drink there. Verse 45:10 does not. It moves at once from the name of the place to the things that will fail to help, turning the reader's eye from Hell to the people heading towards it and to what they thought would keep them safe.",
+            "bn": "বাগাভী বাক্যাংশটিকে দুই জীবনের তুলনা হিসেবে সাজান। এখন তারা দুনিয়াতে আছে, আর আখিরাতে আগুন তাদের জন্যই, সেখানে তারা ঢুকবে। কুরতুবী যে সমান্তরাল আয়াত টেনেছেন, সেই ১৪:১৬ আয়াত সঙ্গে সঙ্গে বলে দেয় সেখানে কী পান করানো হবে। ৪৫:১০ আয়াত তা বলে না। জায়গার নাম নিয়েই সে চলে যায় সেই জিনিসগুলোর কথায়, যা কোনো কাজে আসবে না। পাঠকের চোখ তখন জাহান্নাম থেকে সরে যায় সেদিকে এগিয়ে চলা মানুষগুলোর দিকে, আর তারা যা দিয়ে নিজেদের নিরাপদ ভেবেছিল, তার দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whatever They Had Earned",
+          "bn": "যা কিছু তারা কামিয়েছিল"
+        },
+        "p": [
+          {
+            "en": "Wa-la yughni 'anhum ma kasabu shay'an: what they earned will not avail them in the least. The final shay'an makes the denial total; not a little, not anything. At-Tabari names what it fails to avail them against: the punishment of Hell, when they are punished with it. He also places the earning in time. It is ma kasabu fi d-dunya, what they earned in this world, while the failure falls on the Day itself, when the earning can no longer be added to.",
+            "bn": "ওয়ালা ইউগনী আনহুম মা কাসাবূ শাইআ: তারা যা কামিয়েছে, তা তাদের কিছুমাত্র কাজে আসবে না। শেষের শাইআ শব্দটি না-বাচক কথাকে পূর্ণ করে দেয়। অল্পও না, কিছুই না। কীসের বিপরীতে কাজে আসবে না, তাবারী তা বলে দেন: জাহান্নামের শাস্তি, যখন সেই শাস্তি তাদের দেওয়া হবে। উপার্জনের সময়টাও তিনি চিহ্নিত করেন। তা হল মা কাসাবূ ফিদ দুনইয়া, দুনিয়াতে যা কামিয়েছে। আর ব্যর্থতাটা আসে সেই দিনে, যখন উপার্জনে আর কিছু যোগ করা যায় না।"
+          },
+          {
+            "en": "The commentators differ on what ma kasabu covers. At-Tabari reads it as wealth and children, and so do Ibn Kathir, the Muyassar and al-Qurtubi. Al-Qurtubi gives a parallel in the Qur'an's own words: lan tughniya 'anhum amwaluhum wa-la awladuhum mina Allahi shay'an, their wealth and their children will not avail them against Allah at all, a wording found at 3:10, 3:116 and 58:17. Al-Baghawi and as-Sa'di gloss ma kasabu as wealth alone, min al-amwal, and say nothing of children.",
+            "bn": "মা কাসাবূ কতদূর পর্যন্ত বিস্তৃত, তা নিয়ে তাফসীরকারদের মত আলাদা। তাবারী একে পড়েন সম্পদ আর সন্তান হিসেবে। ইবন কাসীর, মুয়াসসার ও কুরতুবীও তাই বলেন। কুরতুবী কুরআনের নিজের ভাষা থেকে একটি সমান্তরাল দেখান: লান তুগনিয়া আনহুম আমওয়ালুহুম ওয়ালা আওলাদুহুম মিনাল্লাহি শাইআ, আল্লাহর বিপক্ষে তাদের সম্পদ ও সন্তান তাদের কিছুই কাজে আসবে না। এ শব্দগুলো পাওয়া যায় ৩:১০, ৩:১১৬ ও ৫৮:১৭ আয়াতে। অন্যদিকে বাগাভী ও সা'দী মা কাসাবূ-র ব্যাখ্যা দেন শুধু সম্পদ দিয়ে, মিনাল আমওয়াল। সন্তানের কথা তাঁরা বলেন না।"
+          },
+          {
+            "en": "The verse itself names neither; it says only what they earned. The same root returns soon after, where 45:14 ends liyajziya qawman bima kanu yaksibun, so that He may repay a people for what they used to earn. In 45:10 their earning is what fails to protect them. In 45:14 it is what they are repaid for. Within one short passage, the earnings people counted on as a shield have become the very thing that is weighed. The commentators fetched here do not draw this link; it is ours.",
+            "bn": "আয়াত নিজে এর কোনোটারই নাম নেয় না। শুধু বলে, তারা যা কামিয়েছে। একটু পরেই একই ধাতু আবার ফিরে আসে। ৪৫:১৪ আয়াত শেষ হয় লিইয়াজযিয়া কাওমাম বিমা কানূ ইয়াকসিবূন দিয়ে, যাতে তিনি এক সম্প্রদায়কে তাদের কামাইয়ের প্রতিদান দেন। ৪৫:১০ আয়াতে তাদের কামাই তাদের রক্ষা করতে পারে না। ৪৫:১৪ আয়াতে সেই কামাইয়েরই প্রতিদান দেওয়া হয়। ছোট্ট এক অংশের ভেতরেই, যে উপার্জনকে মানুষ ঢাল ভেবেছিল, সেটাই হয়ে যায় দাঁড়িপাল্লায় ওঠার জিনিস। এ সংযোগ তাফসীরকারদের নয়, আমাদের নিজেদের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Patrons Who Step Aside",
+          "bn": "যে অভিভাবকেরা সরে দাঁড়ায়"
+        },
+        "p": [
+          {
+            "en": "The second thing that fails them is ma ttakhadhu min duni Allahi awliya', those they took as protectors besides Allah. Ibn Kathir explains them as the gods they worshipped besides Allah, and the Muyassar and al-Baghawi say the same; al-Qurtubi names them as the idols. At-Tabari widens the circle. He includes the gods they worshipped and also their chiefs, the ones they obeyed in disbelieving in Allah and took as helpers in this world. None of these, he says, will avail them on that Day against the punishment of Hell.",
+            "bn": "দ্বিতীয় যে জিনিসটি তাদের কাজে আসবে না, তা হল মা ত্তাখাযূ মিন দূনিল্লাহি আওলিয়া, আল্লাহকে ছেড়ে যাদের তারা অভিভাবক বানিয়েছিল। ইবন কাসীর এর ব্যাখ্যা দেন, আল্লাহকে ছেড়ে যেসব উপাস্যের তারা ইবাদত করত। মুয়াসসার আর বাগাভীও একই কথা বলেন। কুরতুবী তাদের নাম দেন মূর্তি। তাবারী বৃত্তটা বড় করেন। উপাস্যদের সঙ্গে তিনি ধরেন তাদের নেতাদেরও, আল্লাহকে অস্বীকারের পথে যাদের কথা তারা মানত, আর দুনিয়াতে যাদের সাহায্যকারী বানিয়েছিল। তাঁর ভাষায়, সেদিন জাহান্নামের শাস্তির বিপরীতে এদের কেউ তাদের কোনো কাজে আসবে না।"
+          },
+          {
+            "en": "As-Sa'di explains what these patrons were for and how they failed. The people sought help from them, he writes, and those patrons forsook them at the very moment they needed them most, had they been of any use at all. The verb ittakhadhu points the same way. These protectors were taken: chosen and set up by the people themselves, and placed min duni Allah, in place of Him. A support that a person builds for himself is exactly what can give way beneath him.",
+            "bn": "এই অভিভাবকদের কাছে মানুষ কী চাইত আর তারা কীভাবে ব্যর্থ হল, সা'দী তা খুলে বলেন। তাঁর ভাষায়, মানুষ তাদের কাছে সাহায্য চাইত, আর যখন তাদের সবচেয়ে বেশি দরকার হল, ঠিক তখনই তারা হাত গুটিয়ে নিল। অবশ্য আদৌ যদি তাদের উপকার করার সাধ্য থাকত। ইত্তাখাযূ ক্রিয়াটিও একই দিকে ইশারা করে। এই অভিভাবকদের ধরা হয়েছিল। মানুষ নিজেরাই তাদের বেছে নিয়েছিল, দাঁড় করিয়েছিল, আর বসিয়েছিল মিন দূনিল্লাহ, আল্লাহর জায়গায়। নিজের হাতে গড়া ভরসা ঠিক সেটাই, যা পায়ের নিচ থেকে সরে যেতে পারে।"
+          },
+          {
+            "en": "The passage comes back to this word. Verse 45:19 speaks of awliya' again, and of those who cannot avail anyone against Allah, and its article takes that up; it is not retold here. In 45:10 the word stands between wealth and Hell, and it shares the fate of the wealth. It is another thing leaned on that gives way when the weight finally comes.",
+            "bn": "এ অংশ আবার এই শব্দে ফিরে আসে। ৪৫:১৯ আয়াতে আবার আওলিয়ার কথা আছে, আর আছে তাদের কথা, যারা আল্লাহর বিপক্ষে কারও কোনো কাজে আসে না। সে আলোচনা ওই আয়াতের প্রবন্ধে আছে, এখানে আর বলা হচ্ছে না। ৪৫:১০ আয়াতে শব্দটি দাঁড়িয়ে আছে সম্পদ আর জাহান্নামের মাঝখানে। পরিণতিও তার সম্পদেরই মতো। ভার যখন সত্যিই চাপে, তখন ভেঙে পড়া আরেকটি ভরসা মাত্র।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Painful, Humiliating, Then Great",
+          "bn": "যন্ত্রণা, লাঞ্ছনা, তারপর বিশালতা"
+        },
+        "p": [
+          {
+            "en": "The verse closes with wa-lahum 'adhabun 'azim, and they will have a great punishment. Read within its run of verses, this is the third word given to that punishment. In 45:8 the liar is given tidings of a punishment that is alim, painful. In 45:9 it is muhin, humiliating. Here it is 'azim, great. Verse 45:11 then speaks of a painful punishment min rijz, of a foul kind. Each word adds a side to the same reality: the pain of it, the disgrace of it, the size of it. No commentary fetched here lines the words up; the sequence is our reading.",
+            "bn": "আয়াত শেষ হয় ওয়া লাহুম আযাবুন আযীম দিয়ে, আর তাদের জন্য আছে মহা শাস্তি। আশপাশের আয়াতগুলোর সঙ্গে মিলিয়ে পড়লে দেখা যায়, এই শাস্তির জন্য এটি তৃতীয় বিশেষণ। ৪৫:৮ আয়াতে মিথ্যুককে খবর দেওয়া হয় আলীম, যন্ত্রণাদায়ক শাস্তির। ৪৫:৯ আয়াতে শাস্তিটি মুহীন, অপমানজনক। এখানে তা আযীম, মহা। এরপর ৪৫:১১ আয়াত বলে মিন রিজয, জঘন্য ধরনের যন্ত্রণাদায়ক শাস্তির কথা। প্রতিটি শব্দ একই বাস্তবতার একেকটি দিক খুলে দেয়: তার যন্ত্রণা, তার লাঞ্ছনা, তার বিশালতা। যেসব তাফসীর দেখা হয়েছে, তার কোনোটি শব্দগুলোকে এভাবে পাশাপাশি সাজায়নি। এ বিন্যাস আমাদের নিজেদের পাঠ।"
+          },
+          {
+            "en": "The commentators fill out the last word briefly. Al-Qurtubi glosses 'azim as da'im mu'lim, lasting and painful. The Muyassar adds the same second word, writing a great and painful punishment. At-Tabari places it: they will have from Allah, on that Day, a great punishment in Hell. Ibn Kathir repeats the phrase without comment. Taken together, their glosses keep the great punishment from staying an abstraction. It has a source, a time and a place, and al-Qurtubi adds a duration.",
+            "bn": "শেষ শব্দটিকে তাফসীরকারেরা সংক্ষেপে খুলে দেন। কুরতুবী আযীম-এর ব্যাখ্যা দেন দাইম মু'লিম দিয়ে, স্থায়ী ও যন্ত্রণাদায়ক। মুয়াসসারও দ্বিতীয় শব্দটি যোগ করে, লেখে মহা ও যন্ত্রণাদায়ক শাস্তি। তাবারী এর ঠিকানা বলে দেন: সেদিন আল্লাহর পক্ষ থেকে জাহান্নামে তাদের জন্য থাকবে মহা শাস্তি। ইবন কাসীর বাক্যাংশটি কোনো মন্তব্য ছাড়াই উল্লেখ করেন। সব মিলিয়ে তাঁদের ব্যাখ্যায় মহা শাস্তি আর বিমূর্ত কোনো ধারণা থাকে না। এর উৎস আছে, সময় আছে, জায়গা আছে। আর কুরতুবী যোগ করেন তার স্থায়িত্ব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "These Mockers, No One Named",
+          "bn": "এই ঠাট্টাকারীরা, কারও নাম নয়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari and the Muyassar both say whom the verse is about: these mockers of Allah's verses, the ones just described. Ibn Kathir widens it only by description, to everyone who bears those traits. The verse describes what the text describes: the end of people who heard Allah's verses, persisted in arrogance and made a jest of them. It licenses nothing against any living person or community. It hands no one a list of names, no right to declare a particular person bound for Hell, and no warrant to treat anyone with less than justice.",
+            "bn": "আয়াত কাদের নিয়ে, তাবারী আর মুয়াসসার দুজনেই তা বলে দেন: আল্লাহর আয়াত নিয়ে এই ঠাট্টাকারীরা, যাদের বর্ণনা এইমাত্র এল। ইবন কাসীর পরিধি বাড়ান কেবল বৈশিষ্ট্যের ভিত্তিতে, এ বৈশিষ্ট্য যার মধ্যেই থাকবে। আয়াত শুধু সেটুকুই বর্ণনা করে, যা তার পাঠে আছে: এমন লোকদের পরিণতি, যারা আল্লাহর আয়াত শুনেছে, অহংকারে অটল থেকেছে আর তা নিয়ে তামাশা করেছে। জীবিত কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। কারও হাতে নামের তালিকা তুলে দেয় না, নির্দিষ্ট কাউকে জাহান্নামী ঘোষণার অধিকার দেয় না, কারও প্রতি ইনসাফের চেয়ে কম আচরণের ছাড়পত্রও দেয় না।"
+          },
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it, so this article quotes none. What the verse offers instead is its own clear order: a punishment named, then opened up piece by piece. That order is addressed first to the listener's own heart. It describes an end so that whoever hears it can turn back before reaching it, not so that he can assign it to someone else.",
+            "bn": "এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি। তাই এ প্রবন্ধেও কোনো হাদীস উদ্ধৃত হয়নি। আয়াত তার বদলে দেয় নিজের স্পষ্ট বিন্যাস: আগে শাস্তির নাম, তারপর ধাপে ধাপে তার ভেতরটা খোলা। এ বিন্যাসের প্রথম ঠিকানা শ্রোতার নিজের হৃদয়। একটা পরিণতির কথা বলা হচ্ছে, যাতে যে শোনে সে সেখানে পৌঁছানোর আগেই ফিরে আসতে পারে। অন্য কারও ঘাড়ে সেটা চাপিয়ে দেওয়ার জন্য নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Counting One's Own Supports",
+          "bn": "নিজের ভরসাগুলোর হিসাব"
+        },
+        "p": [
+          {
+            "en": "The verse lists two kinds of support and finds both empty: what a person has acquired, and those a person has taken as patrons. Most lives lean on both. There is income and savings, children who will look after us, colleagues and acquaintances who can open doors. None of this is condemned in itself; the verse speaks of people who held such things while mocking the verses. The question it leaves the reader is which of them he has begun to treat as standing in for Allah.",
+            "bn": "আয়াত দুই ধরনের ভরসার কথা বলে, আর দুটোকেই ফাঁপা দেখায়: মানুষ যা অর্জন করে, আর যাদের সে অভিভাবক বানায়। প্রায় সব জীবনই এ দুটোর উপর ভর দিয়ে চলে। আয়-রোজগার আর সঞ্চয় আছে, আছে সন্তান যারা দেখাশোনা করবে, আছে সহকর্মী আর চেনাজানা মানুষ যারা দরজা খুলে দিতে পারে। এর কোনোটাই নিজে থেকে নিন্দনীয় নয়। আয়াতের কথা এমন লোকদের নিয়ে, যারা এসব হাতে নিয়েই আয়াত নিয়ে তামাশা করত। পাঠকের জন্য সে রেখে যায় একটি প্রশ্ন: এর কোনটাকে আমি আল্লাহর জায়গায় বসাতে শুরু করেছি?"
+          },
+          {
+            "en": "One way to read the verse slowly is to name one's supports one at a time and ask of each: what will this do for me before Allah? Some answers will be nothing at all. Others may change once the thing is put to use for His sake. As-Sa'di's picture of patrons who walk away at the hour of greatest need is a reason to choose, now, a protector who does not walk away, and 45:19 names Him as the Protector of those who are mindful of Him.",
+            "bn": "আয়াতটি ধীরে পড়ার একটা উপায় হল নিজের ভরসাগুলোর নাম একে একে লেখা, আর প্রতিটিকে জিজ্ঞেস করা: আল্লাহর সামনে এটা আমার কী কাজে আসবে? কোনোটার উত্তর হবে, কিছুই না। কোনোটার উত্তর বদলে যেতে পারে, যদি জিনিসটা তাঁর সন্তুষ্টির পথে কাজে লাগানো হয়। সবচেয়ে দরকারের মুহূর্তে অভিভাবকদের সরে যাওয়ার যে ছবি সা'দী আঁকেন, তা এখনই এমন অভিভাবক বেছে নেওয়ার কারণ, যিনি কখনো সরে যান না। ৪৫:১৯ আয়াত তাঁর পরিচয় দেয়: তাকওয়া অবলম্বনকারীদের অভিভাবক আল্লাহ।"
+          }
+        ]
+      }
+    ]
+  },
   "45:12": {
     "sections": [
       {
