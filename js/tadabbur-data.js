@@ -55485,6 +55485,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The Hour is near and its time is known to Allah alone: let its nearness move you to prepare now, not to calculate when it will come.",
     "lessonBn": "কিয়ামত কাছে, আর তার সময় কেবল আল্লাহই জানেন। তার নৈকট্য যেন আপনাকে কবে আসবে সেই হিসাবে নয়, এখনই প্রস্তুতিতে নামিয়ে দেয়।"
+  },
+  "56:19": {
+    "reflectionEn": "The cup from the flowing spring comes with two promises in five words: no headache from it, and no draining of the mind. Whatever makes this world's drink a ruin is missing from the Garden's, and what is left is pleasure among friends who stay clear-headed together. The verse is a promise to those who obey, not a permission for now. Here that cup is forbidden, and whoever reaches for it gives away the one that is kept. Still, the verse quietly teaches what real enjoyment is: a pleasure that leaves no ache behind and costs no one their reason. Which of my pleasures today would pass that test? And which ones leave me paying for them afterwards?",
+    "reflectionBn": "প্রবাহিত ঝর্ণার পেয়ালা আসে পাঁচ শব্দে দুটি প্রতিশ্রুতি নিয়ে: তা থেকে মাথাব্যথা হবে না, বুদ্ধিও শুকিয়ে যাবে না। দুনিয়ার পানীয়কে যা সর্বনাশা করে তোলে, জান্নাতের পানীয়তে তার কিছুই নেই। থাকে শুধু আনন্দ, এমন সঙ্গীদের মাঝে যাদের মাথা পরিষ্কারই থাকে। এ আয়াত অনুগত বান্দাদের জন্য প্রতিশ্রুতি, এখনকার জন্য কোনো অনুমতি নয়। এখানে ওই পেয়ালা হারাম, আর যে এখানে তার দিকে হাত বাড়ায়, সে জমা রাখা পেয়ালাটাই হারিয়ে বসে। তবু আয়াতটি চুপচাপ শিখিয়ে দেয় আসল আনন্দ কাকে বলে: যে আনন্দ পেছনে কোনো ব্যথা রেখে যায় না, কারও বুদ্ধিও কেড়ে নেয় না। আজ আমার কোন আনন্দগুলো এই পরীক্ষায় টিকবে? আর কোনগুলোর দাম আমাকে পরে চুকাতে হয়?",
+    "pointsEn": [
+      "Which pleasure in my life leaves an ache behind it, and am I still calling it enjoyment?",
+      "What am I willing to leave now for a cup that is kept for those who held back?",
+      "Where do I lose my clarity, whether through anger, screens or company, and what would keep my mind my own?",
+      "When I speak of the Garden's drink, do I keep it clearly apart from what is forbidden here?",
+      "Whose company leaves me clearer than before, and how can I be that company for someone else?"
+    ],
+    "pointsBn": [
+      "আমার জীবনের কোন আনন্দটা পেছনে ব্যথা রেখে যায়, অথচ আমি এখনো তাকে উপভোগ বলে ডাকি?",
+      "যারা নিজেকে সংযত রেখেছে তাদের জন্য জমা রাখা পেয়ালার আশায় আজ আমি কী ছাড়তে রাজি?",
+      "রাগ, স্ক্রিন বা সঙ্গ, কোথায় আমি মাথা ঠিক রাখতে পারি না? কী করলে আমার বুদ্ধি আমার নিজের হাতে থাকবে?",
+      "জান্নাতের পানীয়ের কথা বলার সময় আমি কি সেটাকে এখানকার হারাম জিনিস থেকে স্পষ্ট আলাদা রাখি?",
+      "কার সঙ্গে থাকলে আমার মন আগের চেয়ে পরিষ্কার হয়? আর আমি কীভাবে অন্য কারও জন্য তেমন সঙ্গী হতে পারি?"
+    ],
+    "lessonEn": "The Garden's drink is promised without headache or lost reason to those who obey; leave this world's intoxicants, and seek pleasures that leave no ache behind.",
+    "lessonBn": "জান্নাতের পানীয় মাথাব্যথা আর বুদ্ধিনাশ ছাড়াই অনুগতদের জন্য প্রতিশ্রুত। দুনিয়ার নেশাদ্রব্য ছেড়ে দিন, আর এমন আনন্দ খুঁজুন যা পেছনে কোনো ব্যথা রেখে যায় না।"
   }
 };
 

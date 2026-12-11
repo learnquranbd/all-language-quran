@@ -1355,6 +1355,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "56:19": {
+    "sections": [
+      {
+        "h": {
+          "en": "Five Words Close the Cup",
+          "bn": "পাঁচ শব্দে পেয়ালার বর্ণনা শেষ"
+        },
+        "p": [
+          {
+            "en": "La yusadda'una 'anha wa-la yunzifun: no headache will they have from it, nor will they be drained. Five Arabic words finish a sentence that began two verses earlier. In 56:17 youths made eternal go round those brought near, and 56:18 names what they carry: vessels, pitchers and a cup from a flowing spring. This verse says what that cup does not do. Al-Muyassar, which explains 56:17 to 56:19 as one passage, calls its source a spring of wine running in the Garden, from which their heads do not ache and which does not take away their minds.",
+            "bn": "লা ইউসাদ্দাঊনা আনহা ওয়া লা ইউনযিফূন: তা থেকে তাদের মাথাব্যথা হবে না, আর তারা নিঃশেষও হবে না। আরবিতে পাঁচটি শব্দ, আর এতেই শেষ হয় দুই আয়াত আগে শুরু হওয়া বাক্যটি। ৫৬:১৭ আয়াতে চিরকিশোরেরা নৈকট্যপ্রাপ্তদের চারপাশে ঘুরে বেড়ায়, ৫৬:১৮ বলে তাদের হাতে কী: পানপাত্র, কেটলি আর প্রবাহিত ঝর্ণার পেয়ালা। এ আয়াত জানায়, সেই পেয়ালা কী করে না। মুয়াসসার ৫৬:১৭ থেকে ৫৬:১৯ পর্যন্ত একটি অংশ হিসেবে ব্যাখ্যা করে। তার ভাষায় উৎসটি জান্নাতে বয়ে চলা সুরার ঝর্ণা। তা থেকে তাদের মাথা ধরে না, তাদের বুদ্ধিও তা কেড়ে নেয় না।"
+          },
+          {
+            "en": "The verse is built from two negations joined by wa-la, and it describes the drink only by what it lacks. That choice points the listener to a comparison the commentators make at once. As-Sa'di writes that their heads do not ache from it as this world's wine makes its drinker's head ache, and that their minds are not drained by it as happens with this world's wine. Ibn Kathir reads the pair together and adds a turn: their minds stay steady even with its delighting strength and the pleasure it brings. Fruit follows in 56:20.",
+            "bn": "আয়াতটি দুটি না-বাচক কথায় গড়া, মাঝে শুধু ওয়া লা। পানীয়টির পরিচয় দেওয়া হয়েছে কেবল তাতে কী নেই, তা দিয়ে। এতে শ্রোতার মন আপনা থেকেই একটা তুলনার দিকে যায়, আর তাফসীরকারেরা সে তুলনা সঙ্গে সঙ্গেই টানেন। সা'দী লেখেন, দুনিয়ার মদ যেমন পানকারীর মাথা ধরিয়ে দেয়, এ পানীয়তে তাদের মাথা ধরবে না। দুনিয়ার মদে যেমন বুদ্ধি লোপ পায়, এতে তেমন হবে না। ইবন কাসীর দুটো কথা একসঙ্গে পড়েন, আর যোগ করেন: এর মনমাতানো তেজ আর এর আনন্দের মাঝেও তাদের বুদ্ধি স্থির থাকে। এরপর ৫৬:২০ আয়াতে আসে ফলমূলের কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Ache Named From Splitting",
+          "bn": "ফাটল থেকে ব্যথার নাম"
+        },
+        "p": [
+          {
+            "en": "Yusadda'una is a passive verb from the root s-d-'. Ma'arif al-Qur'an traces it to suda', headache, and adds that this world's wine, taken in quantity, gives its drinker a severe headache and makes him dizzy, while the wine of the Garden is free of such harm. Al-Qurtubi's gloss keeps a picture inside the word: la tansadi'u ru'usuhum, their heads do not split. The same root appears in 30:43, yawma'idhin yassadda'un, that Day they will be divided. The root holds both an ache and a parting, and that will matter in the next section.",
+            "bn": "ইউসাদ্দাঊনা কর্মবাচ্য ক্রিয়া, ধাতু স-দ-আ। মাআরিফুল কুরআন একে সুদা' শব্দের সঙ্গে জোড়ে, যার মানে মাথাব্যথা। সেখানে আরও বলা হয়েছে, দুনিয়ার মদ বেশি পান করলে প্রচণ্ড মাথাব্যথা হয়, মাথা ঘোরে। জান্নাতের সুরা এমন ক্ষতি থেকে মুক্ত। কুরতুবীর ব্যাখ্যায় শব্দের ভেতরের ছবিটা টিকে থাকে: লা তানসাদিউ রুঊসুহুম, তাদের মাথা ফেটে যায় না। একই ধাতু এসেছে ৩০:৪৩ আয়াতে, ইয়াওমাইযিন ইয়াস্সাদ্দাঊন, সেদিন তারা আলাদা হয়ে যাবে। ধাতুটির মধ্যে তাই ব্যথাও আছে, বিচ্ছেদও আছে। পরের অংশে এ কথাটা কাজে লাগবে।"
+          },
+          {
+            "en": "At-Tabari's gloss ties the ache to drunkenness: their heads are not made to ache from drinking it so that they grow drunk. He says the people of interpretation held the same, and gives the early glosses with their chains. Sa'id ibn Jubayr: their heads do not ache. Qatada, by two routes: there is no head pain in it, and their heads do not ache. Mujahid, through Mansur: their heads do not ache. Ad-Dahhak: it means pain of the head. Ibn Kathir lists the same reading from Mujahid, 'Ikrima, Sa'id ibn Jubayr, 'Atiyya, Qatada and as-Suddi.",
+            "bn": "তাবারীর ব্যাখ্যায় মাথাব্যথা আর মাতলামি এক সুতোয় বাঁধা: তা পান করে তাদের মাথা ধরে না যে তারা মাতাল হয়ে পড়বে। তিনি বলেন, ব্যাখ্যাকারেরা এ কথাই বলেছেন, তারপর সনদসহ পূর্বসূরিদের ব্যাখ্যা আনেন। সাঈদ ইবন জুবাইর বলেন, তাদের মাথা ধরে না। কাতাদা থেকে দুই সূত্রে: এতে মাথার কোনো যন্ত্রণা নেই, আর তাদের মাথা ধরে না। মানসূরের সূত্রে মুজাহিদ বলেন, তাদের মাথা ধরে না। দাহহাক বলেন, এর মানে মাথার ব্যথা। ইবন কাসীর এই একই ব্যাখ্যা আনেন মুজাহিদ, ইকরিমা, সাঈদ ইবন জুবাইর, আতিয়্যা, কাতাদা ও সুদ্দী থেকে।"
+          },
+          {
+            "en": "One small word carries the phrase: 'anha, from it. At-Tabari unfolds it as 'an shurbiha, and al-Qurtubi and al-Baghawi as min shurbiha, both meaning from drinking it. The ache is denied at its source. The verse does not say the drinkers are soothed afterwards or that the pain passes quickly; it says the drinking itself produces none. Al-Qurtubi puts the point in a single line, and it is the best summary any of the commentators gives: it is pleasure without harm, unlike the drink of this world.",
+            "bn": "পুরো কথাটা ঝুলে আছে একটি ছোট্ট শব্দে: আনহা, তা থেকে। তাবারী এর ব্যাখ্যা করেন আন শুরবিহা বলে, কুরতুবী ও বাগাভী মিন শুরবিহা বলে। দুটোরই অর্থ, তা পান করার ফলে। অর্থাৎ ব্যথাকে নাকচ করা হয়েছে একেবারে গোড়াতেই। আয়াত বলছে না যে পরে ব্যথা সেরে যাবে বা তাড়াতাড়ি কমে যাবে। বলছে, পান করা থেকেই কোনো ব্যথা জন্মায় না। কুরতুবী পুরো কথাটা এক লাইনে বলে দেন, আর তাফসীরকারদের মধ্যে এটাই সবচেয়ে গোছানো সারকথা: এ এক কষ্টহীন আনন্দ, দুনিয়ার পানীয়ের মতো নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mujahid's Reading of Parting",
+          "bn": "মুজাহিদের বিচ্ছেদের পাঠ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi alone, among the commentaries fetched for this verse, reports a different vowelling. Mujahid, he writes, read la yassadda'una, in the sense of la yatasadda'una, they do not part from each other, and he compares it with yawma'idhin yassadda'un in 30:43. On that reading the negation concerns the company rather than the head: those who drink together are not scattered from their gathering. Al-Qurtubi gives it as Mujahid's reading and says nothing about who else read it or how it was received.",
+            "bn": "এ আয়াতের জন্য যে তাফসীরগুলো আনা হয়েছে, তার মধ্যে কেবল কুরতুবী ভিন্ন এক উচ্চারণের খবর দেন। তিনি লেখেন, মুজাহিদ পড়েছেন লা ইয়াস্সাদ্দাঊনা, অর্থাৎ লা ইয়াতাসাদ্দাঊনা: তারা একে অপরের কাছ থেকে আলাদা হয়ে যায় না। এর তুলনা হিসেবে তিনি ৩০:৪৩ আয়াতের ইয়াওমাইযিন ইয়াস্সাদ্দাঊন উল্লেখ করেন। এই পাঠে না-বাচক কথাটা মাথা নিয়ে নয়, মজলিস নিয়ে: যারা একসঙ্গে পান করছে, তারা মজলিস ছেড়ে ছড়িয়ে পড়ে না। কুরতুবী একে মুজাহিদের পাঠ বলেই উল্লেখ করেন। আর কে এভাবে পড়েছেন বা পাঠটি কতটা গৃহীত হয়েছিল, সে বিষয়ে কিছু বলেন না।"
+          },
+          {
+            "en": "Two cautions keep the report in its place. It is not among the readings at-Tabari discusses for this verse, where the only difference among the reciters he records concerns the last word. And at-Tabari's own chain from Mujahid, through Sufyan and Mansur, gives Mujahid's gloss as the ordinary one: their heads do not ache. This article records al-Qurtubi's report as a report and does not set it beside the received recitation. What it does show is how much a single root could carry for the earliest readers of the Qur'an.",
+            "bn": "দুটি সতর্কতা খবরটিকে তার জায়গায় রাখে। প্রথমত, এ আয়াতে তাবারী যে পাঠভেদের আলোচনা করেন, তাতে এটি নেই। তাঁর বর্ণনায় কারীদের মতভেদ কেবল শেষ শব্দটি নিয়ে। দ্বিতীয়ত, সুফিয়ান ও মানসূরের সূত্রে তাবারী মুজাহিদের যে ব্যাখ্যা আনেন, তা সাধারণ ব্যাখ্যাই: তাদের মাথা ধরে না। তাই এই লেখা কুরতুবীর বর্ণনাকে কেবল বর্ণনা হিসেবেই রাখছে, প্রচলিত তিলাওয়াতের পাশে বসাচ্ছে না। তবে এটুকু বোঝা যায়, কুরআনের প্রথম যুগের পাঠকদের কাছে একটি ধাতু কত অর্থ বহন করতে পারত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fatha or Kasra on the Zay",
+          "bn": "যায়ে যবর, না যের"
+        },
+        "p": [
+          {
+            "en": "The second negation is where the reciters divide. At-Tabari reports that most reciters of Madina and Basra read yunzafuna, with a fatha on the zay, and took it to mean that their minds are not drained away. Most reciters of Kufa read yunzifuna, with a kasra, meaning that their drink does not run out. Al-Baghawi notes the same split in a short bracket: they do not become drunk, if it is read with the fatha, and whoever reads the kasra takes it as their drink not running out. The text printed with this verse here carries the kasra.",
+            "bn": "দ্বিতীয় না-বাচক কথাটিতে এসে কারীদের পাঠ দুই ভাগ হয়ে যায়। তাবারী জানান, মদীনা ও বসরার অধিকাংশ কারী পড়েছেন ইউনযাফূনা, যায়ে যবর দিয়ে। তাঁরা এর অর্থ নিয়েছেন, তাদের বুদ্ধি নিঃশেষ হয় না। কূফার অধিকাংশ কারী পড়েছেন ইউনযিফূনা, যায়ে যের দিয়ে। তখন অর্থ দাঁড়ায়, তাদের পানীয় ফুরিয়ে যায় না। বাগাভীও ছোট্ট এক বন্ধনীতে একই ভাগের কথা বলেন: যবর দিয়ে পড়লে মানে, তারা মাতাল হয় না। আর যে যের দিয়ে পড়ে, তার কাছে মানে, তাদের পানীয় শেষ হয় না। এখানে আয়াতটির যে লিপি ছাপা আছে, তাতে যের।"
+          },
+          {
+            "en": "Al-Qurtubi reports the Kufan reading in the same way and widens its meaning: their drink does not run out and their wine does not come to an end. For the fatha reading he glosses that they do not become drunk so that their minds go, and refers the reader back to his discussion in as-Saffat. At-Tabari also points back to as-Saffat. There, he says, he has already set out how the interpreters differed and stated what he holds correct, so he need not repeat it. In as-Saffat the matching words come in 37:47.",
+            "bn": "কুরতুবীও কূফার পাঠ একইভাবে উল্লেখ করেন, আর তার অর্থ একটু বিস্তৃত করেন: তাদের পানীয় ফুরায় না, তাদের সুরাও শেষ হয় না। যবরের পাঠের ব্যাখ্যায় তিনি বলেন, তারা এমন মাতাল হয় না যে বুদ্ধি চলে যায়। এর বিস্তারিত আলোচনার জন্য তিনি পাঠককে সূরা সাফফাতে ফেরত পাঠান। তাবারীও সূরা সাফফাতের দিকে ইঙ্গিত করেন। তাঁর ভাষায়, সেখানে তিনি ব্যাখ্যাকারদের মতভেদ আর নিজের কাছে সঠিক মত দুটোই বলে দিয়েছেন, তাই এখানে আর পুনরাবৃত্তি দরকার নেই। সূরা সাফফাতে মিলে যাওয়া শব্দগুলো এসেছে ৩৭:৪৭ আয়াতে।"
+          },
+          {
+            "en": "His verdict for this verse is plain. Both are known readings, sound in meaning, and whichever of them a reader recites, he is right. He adds that the interpreters differed over the meaning just as the reciters differed over the vowel, and that he will quote some of them here so that no one thinks the meaning in this place differs from the meaning there. This article follows him in naming both readings and settling neither. One gives a mind that is never emptied, the other a cup that is never emptied.",
+            "bn": "এ আয়াতে তাবারীর রায় পরিষ্কার। দুটোই পরিচিত পাঠ, দুটোরই অর্থ সঠিক। যে কারী যেটাই পড়ুক, সে ঠিকই পড়েছে। তিনি যোগ করেন, কারীরা যেমন স্বরচিহ্নে ভিন্ন হয়েছেন, ব্যাখ্যাকারেরাও তেমনি অর্থে ভিন্ন হয়েছেন। কেউ যেন না ভাবে এখানকার অর্থ সেখানকার অর্থ থেকে আলাদা, তাই তিনি এখানেও কয়েকজনের কথা উদ্ধৃত করবেন। এই লেখাও তাঁর পথ ধরে দুটি পাঠেরই নাম নিচ্ছে, কোনোটির পক্ষে রায় দিচ্ছে না। একটি পাঠে বুদ্ধি কখনো খালি হয় না, অন্যটিতে পেয়ালা কখনো খালি হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Well Drawn to the Bottom",
+          "bn": "তলা পর্যন্ত সেঁচা কুয়া"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an explains the root nazf through an image: a well is said to be emptied this way when all its water has been drawn out of it. Here, it says, the meaning is that the spring of a person's mind or senses runs dry. For the Kufan sense al-Qurtubi cites a line of verse: by my life, whether you ran dry or sobered up, what poor drinking companions you were, family of Abjar (our translation). The verb there is anzaftum, you ran dry, set against sobering up, and he offers it for drink that runs out.",
+            "bn": "মাআরিফুল কুরআন নাযফ ধাতুটি বোঝায় একটি ছবি দিয়ে: কুয়ার সব পানি তুলে ফেলে সেটা খালি হয়ে গেলে এ শব্দ বলা হয়। সেখানে বলা হয়েছে, এ আয়াতে মানে হলো মানুষের বুদ্ধি বা চেতনার ঝর্ণা শুকিয়ে যাওয়া। কূফার পাঠের অর্থের পক্ষে কুরতুবী একটি কবিতার চরণ আনেন: আমার জীবনের কসম, তোমাদের পানীয় ফুরিয়ে যাক কিংবা তোমরা হুঁশে ফিরে আসো, হে আবজারের বংশ, পানের সঙ্গী হিসেবে তোমরা ছিলে বড়ই মন্দ (আমাদের অনুবাদ)। চরণটির ক্রিয়া আনযাফতুম, হুঁশে ফেরার বিপরীতে রাখা। কুরতুবী একে পানীয় ফুরিয়ে যাওয়ার অর্থের প্রমাণ হিসেবে দেন।"
+          },
+          {
+            "en": "For the fatha sense at-Tabari gives the early glosses with their chains. Sa'id ibn Jubayr and Mujahid: their minds are not drained; in a second wording from Mujahid, their minds do not go. Ad-Dahhak says the same. Qatada words it as a struggle that never happens: no one is overpowered in his mind. Ibn Kathir reports from the same early group that it does not take their minds away, and adds the line already met above: their minds stay steady with its delighting strength. The image of the emptied well fits both readings.",
+            "bn": "যবরের পাঠের অর্থে তাবারী সনদসহ পূর্বসূরিদের ব্যাখ্যা আনেন। সাঈদ ইবন জুবাইর ও মুজাহিদ বলেন, তাদের বুদ্ধি নিঃশেষ হয় না। মুজাহিদ থেকে আরেক বর্ণনায় আছে, তাদের বুদ্ধি চলে যায় না। দাহহাকও একই কথা বলেন। কাতাদা কথাটা বলেন এমন এক লড়াইয়ের ভাষায়, যা কখনো ঘটে না: কারও বুদ্ধি পরাস্ত হয় না। ইবন কাসীর একই পূর্বসূরিদের থেকে আনেন, তা তাদের বুদ্ধি কেড়ে নেয় না। সঙ্গে আগের সেই কথাটিও: এর মনমাতানো তেজের মাঝেও তাদের বুদ্ধি স্থির থাকে। খালি কুয়ার ছবিটা দুই পাঠেই খাটে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Same Name, None of the Harm",
+          "bn": "নাম এক, ক্ষতির ছিটেফোঁটাও নেই"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir and al-Qurtubi both relay, from ad-Dahhak, a statement of Ibn 'Abbas (RA) that counts the harms which come with wine and says Allah described the wine of the Garden as free of them. The texts fetched here give it no chain beyond the words ad-Dahhak reported from Ibn 'Abbas, and neither commentator grades it. It is a Companion's remark, not words of the Prophet ﷺ, and it is mentioned here only as part of how the commentators read the verse. Nothing in this article rests on it.",
+            "bn": "ইবন কাসীর ও কুরতুবী দুজনেই দাহহাকের সূত্রে ইবন আব্বাস (রাঃ)-এর একটি উক্তি আনেন। তাতে মদের সঙ্গে আসা ক্ষতিগুলো গোনা হয়েছে, আর বলা হয়েছে, আল্লাহ জান্নাতের সুরাকে সেগুলো থেকে মুক্ত বলে বর্ণনা করেছেন। এখানে আনা তাফসীরগুলোতে 'দাহহাক ইবন আব্বাস থেকে বর্ণনা করেছেন', এটুকু ছাড়া এর আর কোনো সনদ নেই। দুজনের কেউ এর মান নিয়েও কিছু বলেননি। এটি একজন সাহাবীর কথা, নবী ﷺ-এর বাণী নয়। তাফসীরকারেরা আয়াতটি কীভাবে পড়েছেন, তার অংশ হিসেবেই কেবল এর উল্লেখ। এই লেখার কোনো কথা এর উপর দাঁড়িয়ে নেই।"
+          },
+          {
+            "en": "As-Sa'di draws a broader rule from the verse itself. Every kind of bliss in the Garden whose kind also exists in this world, he writes, is found there without any blight. He cites 47:15, which promises rivers of water unaltered, of milk whose taste never changes, of wine delicious to those who drink, and of purified honey. Here, he says, Allah has mentioned the Garden's wine and denied it every blight found in this world. The verse shows the pattern in one example: the name is shared, the harm is not.",
+            "bn": "সা'দী আয়াত থেকেই একটি বড় নিয়ম বের করেন। তিনি লেখেন, জান্নাতের যত নিয়ামতের জাত দুনিয়াতেও আছে, জান্নাতে তার কোনোটিতেই কোনো দোষ থাকবে না। প্রমাণ হিসেবে তিনি ৪৭:১৫ আয়াত আনেন। সেখানে প্রতিশ্রুতি আছে এমন পানির নদীর, যা বিকৃত হয় না। এমন দুধের নদীর, যার স্বাদ বদলায় না। পানকারীদের জন্য সুস্বাদু সুরার নদীর, আর পরিশোধিত মধুর নদীর। তিনি বলেন, এখানে আল্লাহ জান্নাতের সুরার কথা বলেছেন, আর দুনিয়ার সুরায় যত দোষ থাকে, সবই তা থেকে নাকচ করেছেন। নাম এক, কিন্তু ক্ষতির ভাগ নেই।"
+          },
+          {
+            "en": "The Qur'an says something close to this of the Garden's cup in as-Saffat. In 37:45 to 37:47 a cup from a flowing spring is passed round, white and delicious to the drinkers: la fiha ghawlun wa-la hum 'anha yunzafun, no bad effect is there in it, nor from it will they be drained. Two surahs, two lists of what is absent, and the same last word. Al-Qurtubi's short gloss on this verse could stand over both passages: pleasure without harm.",
+            "bn": "সূরা সাফফাতেও জান্নাতের পেয়ালা নিয়ে কুরআন প্রায় একই কথা বলে। ৩৭:৪৫ থেকে ৩৭:৪৭ আয়াতে প্রবাহিত ঝর্ণার পেয়ালা ঘুরে ঘুরে পরিবেশন করা হয়, সাদা আর পানকারীদের জন্য সুস্বাদু: লা ফীহা গাওলুন ওয়া লা হুম আনহা ইউনযাফূন, তাতে কোনো ক্ষতিকর কিছু নেই, আর তা থেকে তারা নিঃশেষও হবে না। দুই সূরা, দুই জায়গায় কী নেই তার তালিকা, আর শেষ শব্দটা একই। এ আয়াতে কুরতুবীর ছোট্ট ব্যাখ্যাটি দুই জায়গার উপরই শিরোনাম হতে পারে: কষ্টহীন আনন্দ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Forbidden Here, Kept There",
+          "bn": "এখানে হারাম, সেখানে জমা"
+        },
+        "p": [
+          {
+            "en": "None of this softens what the Qur'an says about wine in this life. In 5:90 khamr is named with gambling, stone altars and divining arrows as defilement from the work of Satan, and the believers are told to avoid it. The verse in al-Waqi'ah describes a drink of the Garden, given to those brought near, and 56:24 calls all of it a reward for what they used to do. It is a promise to the obedient. It gives no permission to drink anything that intoxicates now, and no argument that this world's wine is harmless in small amounts.",
+            "bn": "এসব কথা দুনিয়ার মদ সম্পর্কে কুরআনের বিধানকে একটুও নরম করে না। ৫:৯০ আয়াতে মদকে জুয়া, মূর্তির বেদি আর ভাগ্য নির্ধারণের তীরের সঙ্গে এক কাতারে রেখে শয়তানের কাজের নোংরামি বলা হয়েছে, আর মুমিনদের তা বর্জন করতে বলা হয়েছে। সূরা ওয়াকিআর এ আয়াত বর্ণনা করছে জান্নাতের এক পানীয়, যা নৈকট্যপ্রাপ্তদের দেওয়া হবে। ৫৬:২৪ আয়াত এই সবকিছুকে বলেছে তাদের আমলের প্রতিদান। এটি অনুগতদের জন্য প্রতিশ্রুতি। এখন নেশা জাগায় এমন কিছু পান করার কোনো অনুমতি এতে নেই। দুনিয়ার মদ অল্প পরিমাণে নির্দোষ, এমন যুক্তিও এখান থেকে বের হয় না।"
+          },
+          {
+            "en": "No commentary fetched for this verse attaches a sound hadith to it. A general narration, not tied to this verse, keeps the two drinks apart in plain terms. In Sahih al-Bukhari (5575), from Ibn 'Umar: Allah's Messenger (ﷺ) said, \"Whoever drinks alcoholic drinks in the world and does not repent (before dying), will be deprived of it in the Hereafter.\" The verse and the hadith point the same way. The cup described in 56:19 is kept for those who held back from the forbidden one, and the words about repentance show that the way back stays open while life lasts.",
+            "bn": "এ আয়াতের জন্য আনা কোনো তাফসীর এর সঙ্গে কোনো সহীহ হাদীস জুড়ে দেয়নি। তবে একটি সাধারণ হাদীস, যা এ আয়াতের সঙ্গে যুক্ত নয়, দুই পানীয়কে পরিষ্কার আলাদা করে দেয়। সহীহ বুখারীতে (৫৫৭৫) ইবন উমার (রাঃ) থেকে বর্ণিত, আল্লাহর রাসূল ﷺ বলেছেন: \"যে দুনিয়াতে মদ পান করে, তারপর তা থেকে তওবা করে না, আখিরাতে তাকে তা থেকে বঞ্চিত করা হবে\" (আমাদের অনুবাদ)। আয়াত আর হাদীস একই দিকে ইশারা করে। ৫৬:১৯ আয়াতে বর্ণিত পেয়ালা তাদের জন্য জমা, যারা হারাম পেয়ালা থেকে নিজেকে সরিয়ে রেখেছে। আর হাদীসে তওবার উল্লেখ বলে দেয়, জীবন থাকতে ফেরার পথ খোলা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Joy That Leaves No Ache",
+          "bn": "যে আনন্দ ব্যথা রেখে যায় না"
+        },
+        "p": [
+          {
+            "en": "Read slowly, the verse also says something about the pleasures of this life. A pleasure can be measured by what it leaves behind. This world's drink, as the commentators describe it, takes the head and then the mind; the Garden's leaves both untouched and keeps its delight. Even lawful pleasures here can be taken in a way that aches afterwards: food past need, nights without sleep, company that clouds judgement. The verse offers a quiet test for all of them: does this leave me clearer, or does it drain me?",
+            "bn": "ধীরে পড়লে আয়াতটি দুনিয়ার আনন্দ নিয়েও কিছু বলে। কোনো আনন্দকে মাপা যায় সে পেছনে কী রেখে যায়, তা দিয়ে। তাফসীরকারদের বর্ণনায় দুনিয়ার মদ প্রথমে মাথা, তারপর বুদ্ধি কেড়ে নেয়। জান্নাতের পানীয় দুটোকেই অক্ষত রাখে, অথচ তার স্বাদ পুরোপুরি থাকে। এখানে হালাল আনন্দও এমনভাবে নেওয়া যায় যে পরে ব্যথা থেকে যায়: প্রয়োজনের বেশি খাওয়া, নির্ঘুম রাত, এমন সঙ্গ যা বিচারবুদ্ধি ঘোলা করে দেয়। আয়াতটি এ সবের জন্য একটি নিঃশব্দ পরীক্ষা দেয়: এটা কি আমাকে আরও পরিষ্কার করে, নাকি নিঃশেষ করে দেয়?"
+          },
+          {
+            "en": "The gathering in these verses is shared by all who sit in it. Those brought near recline facing each other in 56:16, they are served together, and the cup costs none of them their reason. The verses that follow keep building the picture, with companions likened to hidden pearls in 56:22 and 56:23 and, in 56:25, a further thing they will not hear there. Whoever hopes to sit in that gathering can begin to practise it now: pleasures that keep the mind clear, company that brings people closer, and a hand kept back from the cup that is forbidden here.",
+            "bn": "এ আয়াতগুলোর মজলিস সবার একসঙ্গে। ৫৬:১৬ আয়াতে নৈকট্যপ্রাপ্তরা মুখোমুখি হেলান দিয়ে বসে, তাদের একসঙ্গে পরিবেশন করা হয়, আর পেয়ালা কারও বুদ্ধি কেড়ে নেয় না। পরের আয়াতগুলো ছবিটাকে আরও পূর্ণ করে। ৫৬:২২ ও ৫৬:২৩ আয়াতে লুকিয়ে রাখা মুক্তোর মতো সঙ্গিনীদের কথা, আর ৫৬:২৫ আয়াতে সেখানে আরেকটি জিনিসের কথা, যা তারা শুনবে না। যে সেই মজলিসে বসার আশা রাখে, সে এখন থেকেই তার অনুশীলন শুরু করতে পারে। এমন আনন্দ, যা বুদ্ধি পরিষ্কার রাখে। এমন সঙ্গ, যা মানুষকে কাছে আনে। আর এখানে হারাম পেয়ালা থেকে গুটিয়ে রাখা হাত।"
+          }
+        ]
+      }
+    ]
+  },
   "56:21": {
     "sections": [
       {
