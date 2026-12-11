@@ -54129,6 +54129,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not wait for a sudden end before you start remembering; the signs have come, and remembrance helps only while there is still time to act on it.",
     "lessonBn": "হঠাৎ শেষ সময় আসার অপেক্ষায় স্মরণ করা ফেলে রাখবেন না। আলামত তো এসেই গেছে, আর স্মরণ কাজে লাগে কেবল ততক্ষণ, যতক্ষণ সে অনুযায়ী আমল করার সময় থাকে।"
+  },
+  "47:38": {
+    "reflectionEn": "The call has already gone out: spend in Allah's way. Some answer it and some hold back, and the verse does not pretend otherwise. Then it turns the miser's sum around. What he keeps, he keeps from himself, because the One who asks is rich and needs none of it, while the one who is asked is needy in every hour of his life. The verse ends on a warning that reaches deeper than money: turn away, and He will bring another people, and they will not be like you. A place in His work is a gift, and it can pass to someone else. When I am asked to give, whose loss do I think I am avoiding? And if I were replaced, would anything be missing?",
+    "reflectionBn": "ডাক তো এসেই গেছে: আল্লাহর পথে খরচ করুন। কেউ সাড়া দেয়, কেউ হাত গুটিয়ে নেয়, আয়াত এ কথা লুকায় না। তারপর কৃপণের হিসাবটা উল্টে দেয়। যা সে আটকে রাখে, তা আসলে নিজের কাছ থেকেই আটকায়। কারণ যিনি চাইছেন, তিনি ধনী, এর কিছুই তাঁর দরকার নেই। আর যার কাছে চাওয়া হচ্ছে, জীবনের প্রতিটি মুহূর্তে সে-ই অভাবী। আয়াতের শেষে আছে এমন এক সতর্কবাণী, যা টাকার ক্ষতির চেয়েও গভীরে লাগে: মুখ ফিরিয়ে নিলে তিনি অন্য এক জাতিকে নিয়ে আসবেন, আর তারা তোমাদের মতো হবে না। তাঁর কাজে জায়গা পাওয়া একটা দান, আর সে জায়গা অন্যের হাতে চলে যেতে পারে। দান করার ডাক এলে আমি আসলে কার ক্ষতি ঠেকাচ্ছি বলে ভাবি? আর আমার জায়গায় অন্য কেউ এলে কি কিছু কম পড়বে?",
+    "pointsEn": [
+      "The last time I was asked to give for a good cause and held back, whom did I really think I was protecting?",
+      "Do I treat my need of Allah as something that comes and goes, or as something that never leaves me?",
+      "Which call to give have I answered only in part, keeping the larger share back for myself?",
+      "If my place in some good work passed to someone else tomorrow, would the work go better or worse?",
+      "When I notice someone else holding back, do I remember that the verse speaks first to me?"
+    ],
+    "pointsBn": [
+      "শেষবার কোনো ভালো কাজে দান চাওয়া হলে যখন হাত গুটিয়ে নিয়েছি, তখন আসলে কাকে বাঁচাচ্ছি বলে ভেবেছিলাম?",
+      "আল্লাহর কাছে আমার অভাবকে কি আমি আসা-যাওয়ার জিনিস মনে করি, নাকি এমন কিছু, যা কখনো আমাকে ছেড়ে যায় না?",
+      "দানের কোন ডাকে আমি কেবল আংশিক সাড়া দিয়েছি, আর বড় ভাগটা নিজের জন্য রেখে দিয়েছি?",
+      "কোনো ভালো কাজে আমার জায়গাটা যদি কাল অন্য কারও হাতে যায়, কাজটা কি আরও ভালো চলবে, নাকি খারাপ?",
+      "অন্য কাউকে হাত গুটাতে দেখলে কি মনে রাখি, এ আয়াত প্রথমে আমাকেই ডাকছে?"
+    ],
+    "lessonEn": "Answer the call to give in Allah's way, for what you withhold you withhold from yourself; He is rich, you are needy, and your place can pass to others.",
+    "lessonBn": "আল্লাহর পথে দানের ডাকে সাড়া দিন। যা আটকে রাখবেন, তা নিজের কাছ থেকেই আটকাবেন। তিনি ধনী, আপনি অভাবী, আর আপনার জায়গা অন্যের হাতে চলে যেতে পারে।"
   }
 };
 

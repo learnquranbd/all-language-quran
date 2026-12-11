@@ -2806,5 +2806,153 @@ Object.assign(TADABBUR_ARTICLES, {
         ]
       }
     ]
+  },
+  "47:38": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Ones Being Called",
+          "bn": "ডাক পড়েছে যাদের"
+        },
+        "p": [
+          {
+            "en": "Ha antum ha'ula'i tud'awna li-tunfiqu fi sabili-llah: here you are, these, being called to spend in Allah's way. The verse follows directly on 47:37, if He were to ask you for it and press you, you would withhold. That was a supposition; this is the call as it actually stands. At-Tabari reads the address as Allah speaking to the believers, and the Muyassar and al-Qurtubi both set the vocative, O believers, inside their paraphrase. It is the last verse of the surah.",
+            "bn": "হা-আনতুম হা-উলা-ই তুদ'আওনা লিতুনফিকূ ফী সাবীলিল্লাহ: দেখো, তোমরাই তো তারা, যাদের আল্লাহর পথে খরচ করতে ডাকা হচ্ছে। আয়াতটি এসেছে ৪৭:৩৭-এর ঠিক পরে, যেখানে বলা হয়েছিল: তিনি যদি তা চাইতেন আর চাপ দিতেন, তোমরা কৃপণতা করতে। সেটা ছিল একটা অনুমানের কথা। এখানে ডাকটা আসল, যেমন আছে তেমন। তাবারী সম্বোধনটিকে মুমিনদের প্রতি আল্লাহর কথা হিসেবে পড়েন। মুয়াসসার আর কুরতুবী দুজনেই নিজেদের ব্যাখ্যার ভেতরে 'হে মুমিনগণ' ডাকটা বসিয়ে দেন। এটিই সূরার শেষ আয়াত।"
+          },
+          {
+            "en": "The pointing word ha comes twice, in ha antum and again in ha'ula'i, and at-Tabari stops to say why. When the Arabs wanted to bring something near and point to it, he explains, they set the pronoun between ha and dha, as in ha anta dha qa'iman, here you are, standing; sometimes they repeated ha with dha, sometimes the first sufficed. He then gives a second view from some grammarians of Basra: the call to attention was placed in two spots for emphasis. Either way, the sentence points at its hearers before it asks them anything.",
+            "bn": "ইঙ্গিতের শব্দ 'হা' এসেছে দুবার, একবার হা-আনতুম-এ, আবার হা-উলা-ই-তে। কেন, তা বলতে তাবারী একটু থামেন। তাঁর ব্যাখ্যা: আরবরা কাউকে কাছে টেনে দেখিয়ে দিতে চাইলে সর্বনামটা বসাত 'হা' আর 'যা'-এর মাঝখানে, যেমন হা-আনতা যা কা-ইমান, এই তো তুমি দাঁড়িয়ে। কখনো 'যা'-এর সঙ্গে 'হা' আবার আনত, কখনো প্রথমটাতেই কাজ চলে যেত। এরপর তিনি বসরার কয়েকজন ব্যাকরণবিদের আরেকটি মত আনেন: সতর্ক করার শব্দটি দুই জায়গায় বসেছে জোর দেওয়ার জন্য। যেভাবেই পড়ি, কিছু চাওয়ার আগে বাক্যটি শ্রোতাদের দিকে আঙুল তুলে দেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Way the Spending Goes",
+          "bn": "খরচের পথ কোনটি"
+        },
+        "p": [
+          {
+            "en": "Fi sabili-llah, in Allah's way, is read at more than one width. At-Tabari glosses the call as being called to spend on jihad against Allah's enemies and on support of His religion, and the Muyassar repeats his words almost exactly. Al-Qurtubi keeps jihad and sets a wider path beside it: in jihad and the way of good. Al-Baghawi reads it otherwise. For him the call is to give out what Allah has made obligatory on you, and the one who withholds is stingy with the zakat binding on him.",
+            "bn": "ফী সাবীলিল্লাহ, আল্লাহর পথে: কথাটা কতটা চওড়া, তাফসীরকারেরা তা একভাবে মাপেন না। তাবারীর ব্যাখ্যায় ডাকটা হলো আল্লাহর শত্রুদের বিরুদ্ধে জিহাদে আর তাঁর দীনের সাহায্যে খরচ করার। মুয়াসসার প্রায় হুবহু তাঁর কথাই বলে। কুরতুবী জিহাদ রাখেন, পাশে আরও চওড়া একটা পথ জুড়ে দেন: জিহাদে আর কল্যাণের পথে। বাগাভী পড়েন অন্যভাবে। তাঁর মতে ডাকটা হলো আল্লাহ যা ফরজ করেছেন তা বের করে দেওয়ার। আর যে আটকে রাখে, সে কৃপণতা করে নিজের উপর ফরজ জাকাত নিয়ে।"
+          },
+          {
+            "en": "As-Sa'di names the nature of the spending more than its channel. You are called to spend, he says, in this manner, the one that holds your benefit in religion and in this world. The readings differ over which spending the verse has in view, war, the obligatory alms, or every good path, and the commentators leave them side by side without one cancelling another. This article leaves them so too.",
+            "bn": "সা'দী খরচের খাত যতটা বলেন, তার চেয়ে বেশি বলেন খরচটা কেমন। তাঁর কথায়, তোমাদের ডাকা হচ্ছে এমনভাবে খরচ করতে, যাতে তোমাদের দীন আর দুনিয়া দুয়েরই কল্যাণ আছে। কোন খরচের কথা আয়াত বলছে, এ নিয়েই মতগুলোর পার্থক্য: যুদ্ধের খরচ, ফরজ জাকাত, নাকি কল্যাণের সব পথ। তাফসীরকারেরা মতগুলো পাশাপাশি রেখে দিয়েছেন, একটা দিয়ে আরেকটা বাতিল করেননি। এ লেখাও সেভাবেই রাখছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Some Among You Hold Back",
+          "bn": "তোমাদের কেউ কেউ হাত গুটায়"
+        },
+        "p": [
+          {
+            "en": "Fa-minkum man yabkhal: yet among you is one who withholds. The verb is from bukhl, stinginess, and min marks a part of the group, not the whole of it. Ibn Kathir's gloss is brief: he does not respond to the call. At-Tabari names the object: stingy with spending in it, in Allah's way. Al-Baghawi, keeping to his own reading of the call, makes it stingy with the zakat obligatory on him. The verse names no one; it records a fact about the community it addressed, in the middle of the call itself.",
+            "bn": "ফামিনকুম মান ইয়াবখাল: অথচ তোমাদের মধ্যে কেউ কেউ কৃপণতা করে। ক্রিয়াটি এসেছে বুখল, অর্থাৎ কৃপণতা থেকে। আর 'মিন' বোঝায় দলের একটা অংশ, পুরো দল নয়। ইবন কাসীরের ব্যাখ্যা ছোট: সে ডাকে সাড়া দেয় না। তাবারী বলে দেন কিসে কৃপণতা: আল্লাহর পথে খরচে। বাগাভী নিজের পড়া ধরে রেখে বলেন, নিজের উপর ফরজ জাকাতে সে কৃপণতা করে। আয়াত কারও নাম নেয় না। যাদের সম্বোধন করছে, সেই সমাজের একটা বাস্তবতা ডাকের মাঝখানেই তুলে ধরে।"
+          },
+          {
+            "en": "As-Sa'di draws an argument from the order of the two verses. You are being called to spend in a way that serves your own good, and still some of you hold back. How then would it be if He asked you and sought your wealth for something you did not see as an immediate benefit? Would you not refuse that all the more? Read this way, the present holding back is the evidence for 47:37: the request that already meets resistance shows what a heavier one would have drawn out.",
+            "bn": "দুই আয়াতের ক্রম থেকে সা'দী একটা যুক্তি দাঁড় করান। তোমাদের ডাকা হচ্ছে এমন খরচে, যাতে তোমাদেরই ভালো, তবুও কেউ কেউ হাত গুটিয়ে নিচ্ছে। তাহলে তিনি যদি এমন কাজে তোমাদের সম্পদ চাইতেন, যাতে তোমরা তাৎক্ষণিক কোনো লাভ দেখো না, তখন কী হতো? তখন তো অস্বীকার করার কথা আরও বেশি। এভাবে পড়লে আজকের এই কৃপণতাই ৪৭:৩৭-এর প্রমাণ। যে চাওয়াতেই বাধা আসছে, তা দেখিয়ে দেয় আরও ভারী চাওয়া কী বের করে আনত।"
+          },
+          {
+            "en": "One caution belongs here. The verse reports that some of those addressed held back; it gives no reader a label to fix on a neighbour, a relative or a fellow worshipper who gave less than expected. No commentator consulted names the ones who withheld, and the verse turns at once to the withholder's own loss, not to his exposure. The question it leaves is for the one reading: when the call reached me, which kind of hearer was I?",
+            "bn": "এখানে একটা সতর্কতা দরকার। আয়াত জানায়, যাদের সম্বোধন করা হয়েছিল তাদের কেউ কেউ হাত গুটিয়েছিল। প্রতিবেশী, আত্মীয় বা মসজিদের কোনো সাথী আশার চেয়ে কম দিলে তার গায়ে তকমা লাগানোর অনুমতি এ আয়াত কাউকে দেয় না। যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই কৃপণদের নাম বলে না। আয়াতও সঙ্গে সঙ্গে চলে যায় কৃপণের নিজের ক্ষতির দিকে, তাকে লোকসমাজে খাটো করার দিকে নয়। যে প্রশ্নটা থেকে যায়, তা পাঠকের নিজের জন্য: ডাক যখন আমার কাছে এলো, আমি কেমন শ্রোতা ছিলাম?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Miser Against Himself",
+          "bn": "কৃপণতা নিজেরই বিরুদ্ধে"
+        },
+        "p": [
+          {
+            "en": "Wa man yabkhal fa-innama yabkhalu 'an nafsihi: and whoever withholds, withholds only from himself. Most of the commentators read 'an as marking where the loss lands. Ibn Kathir: he has only cut short his own reward, and the ill result of it comes back on him. Al-Qurtubi takes 'an in the sense of 'ala, against himself: he denies his own soul the reward and the recompense. As-Sa'di: he has deprived himself of Allah's reward, much good has passed him by, and he does Allah no harm at all by not spending.",
+            "bn": "ওয়ামান ইয়াবখাল ফাইন্নামা ইয়াবখালু 'আন নাফসিহী: আর যে কৃপণতা করে, সে কৃপণতা করে কেবল নিজের থেকেই। বেশিরভাগ তাফসীরকার 'আন' শব্দটি পড়েন ক্ষতিটা কোথায় গিয়ে পড়ে তার চিহ্ন হিসেবে। ইবন কাসীর: সে কেবল নিজের সওয়াবই কমিয়েছে, আর এর মন্দ ফল ফিরে আসে তার নিজের ঘাড়ে। কুরতুবী 'আন'-কে নেন 'আলা অর্থে, অর্থাৎ নিজের বিরুদ্ধে: সে নিজের নফসকে সওয়াব আর প্রতিদান থেকে বঞ্চিত করে। সা'দী: সে নিজেকে আল্লাহর সওয়াব থেকে বঞ্চিত করেছে, অনেক কল্যাণ তার হাতছাড়া হয়েছে, আর খরচ না করে সে আল্লাহর এতটুকু ক্ষতিও করতে পারবে না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an follows the same line in its own words. The miser himself suffers the loss, because he carries the burden of failing an obligation and is deprived of reward in the Hereafter. On this reading the sentence is a piece of accounting. The money stays in the purse, yet the column it was meant for, the one that lasts, is left empty, and the empty column belongs to the one who kept the money, not to anyone else.",
+            "bn": "মাআরিফুল কুরআনও নিজের ভাষায় একই পথে চলে। ক্ষতিটা কৃপণের নিজেরই, কারণ দায়িত্ব পালন না করার বোঝা তাকেই বইতে হবে, আর আখিরাতের সওয়াব থেকে সে বঞ্চিত হবে। এভাবে পড়লে বাক্যটা যেন একটা হিসাবের খাতা। টাকা থলেতেই থেকে যায়, কিন্তু যে ঘরে তা জমা হওয়ার কথা ছিল, যে ঘর টিকে থাকে, সেটা খালি পড়ে থাকে। আর সেই খালি ঘর অন্য কারও নয়, টাকাটা যে আটকে রেখেছে তারই।"
+          },
+          {
+            "en": "At-Tabari reads the same words from the other end. Whoever is stingy with spending in Allah's way, he says, is stingy out of his own soul's stinginess, because if his soul were generous it would not hold back; it would give freely. Here 'an points to the source of the withholding rather than to where the loss falls: the cause lies inside the man. The two readings answer different questions, one asking who pays for stinginess and the other where it comes from, and the commentators leave both standing.",
+            "bn": "তাবারী একই শব্দ পড়েন উল্টো দিক থেকে। তাঁর কথায়, আল্লাহর পথে খরচে যে কৃপণতা করে, সে কৃপণতা করে নিজের নফসের কৃপণতা থেকে। কারণ তার নফস দানশীল হলে আটকে রাখত না, খুশিমনে দিয়ে দিত। এখানে 'আন' দেখায় কৃপণতার উৎস, ক্ষতি কোথায় পড়ে তা নয়। কারণটা লুকিয়ে আছে মানুষটার ভেতরেই। দুই পড়া দুই প্রশ্নের জবাব দেয়। একটা জিজ্ঞেস করে কৃপণতার দাম কে দেয়, অন্যটা জিজ্ঞেস করে কৃপণতা আসে কোথা থেকে। তাফসীরকারেরা দুটোই রেখে দিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rich by Nature, Needy by Nature",
+          "bn": "তিনি চিরধনী, আমরা চিরঅভাবী"
+        },
+        "p": [
+          {
+            "en": "Wa-llahu al-ghaniyyu wa antumu al-fuqara': and Allah is the Rich, and you are the poor. Ibn Kathir reads the pair at its widest. Allah is rich beyond everything besides Him, and everything is always in need of Him; you are poor to Him in your very being. Then he names the kind of description each is. Richness is a description bound to Allah, and poverty is a description bound to creation, from which they are never parted. The need is not a phase that wealth can end.",
+            "bn": "ওয়াল্লাহুল গানিয়্যু ওয়া আনতুমুল ফুকারা: আল্লাহ ধনী, আর তোমরা অভাবী। ইবন কাসীর জোড়াটিকে পড়েন সবচেয়ে চওড়া অর্থে। আল্লাহ তিনি ছাড়া আর সবকিছু থেকে অমুখাপেক্ষী, আর সবকিছু সবসময় তাঁর মুখাপেক্ষী। তোমাদের সত্তাই তাঁর কাছে অভাবী। তারপর তিনি বলে দেন দুটো গুণ কোন জাতের। ধনী হওয়া আল্লাহর এমন গুণ, যা তাঁর সঙ্গে লেগেই আছে। আর অভাব সৃষ্টির এমন গুণ, যা থেকে তারা কখনো আলাদা হয় না। এই অভাব এমন কোনো পর্ব নয়, যা টাকা এসে শেষ করে দেবে।"
+          },
+          {
+            "en": "At-Tabari keeps the pair close to the matter at hand. Allah has no need of your wealth or your spending, because He is rich beyond His creation and the creation needs Him, and you are of His creation; He urged you to spend in His way only to earn you a large share of His reward. He supports it with Ibn Zayd: Allah has no need of you, and you are the more in need of Him. Al-Baghawi: rich beyond your charities and your obedience, while you need Him and the good that is with Him.",
+            "bn": "তাবারী জোড়াটিকে রাখেন সামনের প্রসঙ্গের কাছাকাছি। তোমাদের সম্পদ বা খরচের কোনো দরকার আল্লাহর নেই। কারণ তিনি তাঁর সৃষ্টি থেকে অমুখাপেক্ষী, আর সৃষ্টি তাঁর মুখাপেক্ষী, তোমরাও তাঁর সৃষ্টি। তিনি তোমাদের তাঁর পথে খরচে উৎসাহ দিয়েছেন কেবল এজন্য যে এতে তোমরা তাঁর বিপুল সওয়াব পাবে। এর সমর্থনে তিনি ইবন যায়দের কথা আনেন: তোমাদের কাছে আল্লাহর কোনো প্রয়োজন নেই, তোমরাই বরং তাঁর বেশি মুখাপেক্ষী। বাগাভী: তিনি তোমাদের সদকা আর আনুগত্য থেকে অমুখাপেক্ষী, আর তোমরা তাঁর এবং তাঁর কাছে যে কল্যাণ আছে তার মুখাপেক্ষী।"
+          },
+          {
+            "en": "As-Sa'di stretches the need across every moment: you need Him at all your times, for all your affairs. Al-Qurtubi gives the clause a narrower turn that is easy to miss. He is not in need of your wealth, he writes, and you are the ones who need it. Ma'arif al-Qur'an reads it in the same practical way: Allah is beyond any want, while people need the means of living, so spending in Allah's way is for their own good and meets their own needs.",
+            "bn": "সা'দী এই অভাবকে ছড়িয়ে দেন প্রতিটি মুহূর্তে: তোমাদের সব সময়ে, তোমাদের সব কাজে তাঁকে দরকার। কুরতুবী বাক্যটিকে একটু সরু অর্থে নেন, যা সহজে চোখ এড়িয়ে যায়। তাঁর কথায়, আল্লাহর তোমাদের সম্পদের দরকার নেই, দরকার তোমাদেরই। মাআরিফুল কুরআনও একই বাস্তব দিক থেকে পড়ে। আল্লাহ সব অভাবের ঊর্ধ্বে, অথচ মানুষের দরকার বেঁচে থাকার উপকরণ। তাই আল্লাহর পথে খরচ মানুষের নিজেরই কল্যাণের জন্য, তার নিজেরই প্রয়োজন মেটায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Turn Away, and Be Replaced",
+          "bn": "মুখ ফেরালে বদলে দেওয়া"
+        },
+        "p": [
+          {
+            "en": "Wa in tatawallaw yastabdil qawman ghayrakum: and if you turn away, He will replace you with a people other than you. Turn from what? Ibn Kathir: from obeying Him and following His law. Qatada, in at-Tabari: from My Book and from obeying Me. The Muyassar and as-Sa'di: from faith in Allah and doing what He commands. At-Tabari himself reads it at its strongest, turning back from the religion Muhammad ﷺ brought; He would then destroy you and bring others in your place. Qatada adds: our Lord, by Allah, is able to do that.",
+            "bn": "ওয়া ইন তাতাওয়াল্লাও ইয়াসতাবদিল কাওমান গাইরাকুম: আর যদি তোমরা মুখ ফিরিয়ে নাও, তিনি তোমাদের বদলে অন্য এক জাতিকে আনবেন। মুখ ফেরানো কিসের থেকে? ইবন কাসীর: তাঁর আনুগত্য আর তাঁর শরীয়তের অনুসরণ থেকে। তাবারীর বর্ণনায় কাতাদা: আমার কিতাব আর আমার আনুগত্য থেকে। মুয়াসসার আর সা'দী: আল্লাহর প্রতি ঈমান আর তাঁর আদেশ মানা থেকে। তাবারী নিজে পড়েন সবচেয়ে কঠিন অর্থে: মুহাম্মাদ ﷺ যে দীন এনেছেন, তা থেকে ফিরে যাওয়া। তখন তিনি তোমাদের ধ্বংস করে তোমাদের জায়গায় অন্যদের আনবেন। কাতাদা যোগ করেন: আল্লাহর কসম, আমাদের রব তা করতে সক্ষম।"
+          },
+          {
+            "en": "Thumma la yakunu amthalakum: then they will not be like you. Like you in what? At-Tabari: they will not be stingy with the spending commanded of them, nor neglect any limit of their religion. The Muyassar and as-Sa'di: not like you in turning away; they will obey Allah and His Messenger, and as-Sa'di adds that they will love Allah and His Messenger, citing 5:54. Al-Baghawi: rather better than you and more obedient to Allah. Ibn Kathir: listening and obeying. Ma'arif al-Qur'an sees here how free of need Allah is: not of their wealth only, but of their very existence.",
+            "bn": "সুম্মা লা ইয়াকূনূ আমসালাকুম: তারপর তারা তোমাদের মতো হবে না। কোন দিক থেকে তোমাদের মতো নয়? তাবারী: যে খরচের আদেশ তাদের দেওয়া হবে, তাতে তারা কৃপণতা করবে না, দীনের কোনো সীমাও নষ্ট করবে না। মুয়াসসার আর সা'দী: মুখ ফেরানোর দিক থেকে তারা তোমাদের মতো হবে না, বরং আল্লাহ আর তাঁর রসূলের আনুগত্য করবে। সা'দী যোগ করেন, তারা আল্লাহ আর তাঁর রসূলকে ভালোবাসবে, আর এখানে তিনি ৫:৫৪ উদ্ধৃত করেন। বাগাভী: বরং তারা তোমাদের চেয়ে উত্তম আর আল্লাহর বেশি অনুগত হবে। ইবন কাসীর: তারা শুনবে আর মানবে। মাআরিফুল কুরআন এখানে দেখে আল্লাহ কতটা অমুখাপেক্ষী: শুধু মানুষের সম্পদ নয়, তাদের অস্তিত্বেরও তাঁর দরকার নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who the Others Might Be",
+          "bn": "সেই অন্য জাতি কারা"
+        },
+        "p": [
+          {
+            "en": "Who the other people are, the commentators do not agree, and their answers are reported here, not ranked. Al-Hasan: the non-Arabs. 'Ikrima: Persia and Rome. Al-Kalbi, in al-Baghawi: Kinda and an-Nakha'. At-Tabari reports from Rashid ibn Sa'd, 'Abd ar-Rahman ibn Jubayr and Shurayh ibn 'Ubayd: the people of Yemen; al-Qurtubi adds that these are the Ansar, and gives that too from Ibn 'Abbas, with two more answers from him, the angels and the Followers. Mujahid: whomever He wills, from all the rest of mankind.",
+            "bn": "অন্য জাতিটি কারা, এ নিয়ে তাফসীরকারেরা একমত নন। তাঁদের মতগুলো এখানে শুধু উল্লেখ করা হচ্ছে, কোনোটিকে এগিয়ে রাখা হচ্ছে না। হাসান বসরী: অনারবরা। ইকরিমা: পারস্য আর রোম। বাগাভীর বর্ণনায় কালবী: কিন্দা আর নাখা গোত্র। তাবারী রাশিদ ইবন সা'দ, আবদুর রহমান ইবন জুবাইর আর শুরাইহ ইবন উবাইদের সূত্রে আনেন: ইয়েমেনবাসী। কুরতুবী যোগ করেন, এরাই আনসার, আর ইবন আব্বাস (রাঃ) থেকেও এ মত আনেন। তাঁর কাছ থেকে আরও দুটি জবাব আছে: ফেরেশতারা, আর তাবিঈরা। মুজাহিদ: বাকি সব মানুষের মধ্য থেকে যাদের তিনি চান।"
+          },
+          {
+            "en": "At-Tabari also records, under the words it was mentioned, that the Persians were meant, and he, Ibn Kathir and al-Baghawi relay a report from Abu Hurayra naming Salman al-Farisi's people. Their chains all run through Muslim ibn Khalid az-Zanji; Ibn Kathir notes that he alone narrates it and that some imams spoke against him. Al-Qurtubi cites at-Tirmidhi, whose entry (Tirmidhi 3260) calls it gharib, with criticism in its chain. It is mentioned here only, not quoted, and nothing is built on it.",
+            "bn": "তাবারী 'উল্লেখ করা হয়েছে' কথাটি দিয়ে এ মতও লিখে রাখেন যে এখানে পারসিকদের বোঝানো হয়েছে। তিনি, ইবন কাসীর আর বাগাভী আবু হুরায়রা (রাঃ) থেকে একটি বর্ণনা আনেন, যাতে সালমান ফারসী (রাঃ)-এর জাতির নাম আছে। তাঁদের সব সূত্রই গেছে মুসলিম ইবন খালিদ আয-যানজীর মাধ্যমে। ইবন কাসীর জানান, এটি কেবল তিনিই বর্ণনা করেছেন, আর কয়েকজন ইমাম তাঁর সমালোচনা করেছেন। কুরতুবী তিরমিযীর উদ্ধৃতি দেন। তিরমিযীর বর্ণনাটি (তিরমিযী ৩২৬০) তিনি নিজেই গরীব বলেছেন, আর বলেছেন এর সনদে আপত্তি আছে। তাই এখানে বর্ণনাটির শুধু উল্লেখ থাকল, উদ্ধৃতি নয়, আর এর উপর কিছুই দাঁড় করানো হলো না।"
+          },
+          {
+            "en": "A report about Salman and Persia with similar wording does stand in al-Bukhari (4897) and Muslim (2546), but tied to 62:3, not to this verse. Al-Qurtubi also relays, under it is related, a report from Abu Musa al-Ash'ari about the Prophet's ﷺ joy at this verse, with no chain; it is mentioned only. No commentary consulted attaches a sound hadith to this verse. The verse names no nation, and it licenses nothing for or against any people living now: no ranking of one race above another, and no verdict that any community has been replaced.",
+            "bn": "সালমান (রাঃ) আর পারস্য নিয়ে কাছাকাছি শব্দের একটি বর্ণনা বুখারী (৪৮৯৭) আর মুসলিমে (২৫৪৬) আছে ঠিকই, তবে তা ৬২:৩ আয়াতের সঙ্গে যুক্ত, এ আয়াতের সঙ্গে নয়। কুরতুবী 'বর্ণিত আছে' বলে আবু মূসা আশ'আরী (রাঃ) থেকে একটি বর্ণনা আনেন, যার বিষয় এ আয়াতে নবী ﷺ-এর আনন্দ। এর কোনো সনদ নেই, তাই এখানে শুধু উল্লেখ থাকল। যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে কোনো সহীহ হাদীস যুক্ত করে না। আয়াত কোনো জাতির নাম নেয় না। আজকের কোনো জনগোষ্ঠীর পক্ষে বা বিপক্ষে এটি কিছুরই অনুমতি দেয় না। এক জাতিকে আরেক জাতির উপরে বসানোর সুযোগ এতে নেই, কোনো সমাজকে 'বদলে দেওয়া হয়েছে' বলে রায় দেওয়ারও সুযোগ নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Close Addressed to Believers",
+          "bn": "মুমিনদের দিয়ে সূরার সমাপ্তি"
+        },
+        "p": [
+          {
+            "en": "With this verse the surah ends. At-Tabari closes with the end of the commentary on Surah Muhammad ﷺ; Ibn Kathir and as-Sa'di close it under its other name, Surat al-Qital, the surah of fighting. It opened in 47:1 with those who disbelieve and bar others from Allah's way, whose deeds He has sent astray, and it returned to them in 47:32 and 47:34. It ends not on them but on the believers: a call to spend in that same way, and a warning about turning from it.",
+            "bn": "এ আয়াতেই সূরা শেষ। তাবারী শেষ করেন সূরা মুহাম্মাদ ﷺ-এর তাফসীরের সমাপ্তি বলে। ইবন কাসীর আর সা'দী সূরাটিকে শেষ করেন এর অন্য নামে, সূরাতুল কিতাল, যুদ্ধের সূরা। সূরার শুরু ৪৭:১ আয়াতে, তাদের কথা দিয়ে যারা কুফরী করে আর মানুষকে আল্লাহর পথ থেকে ফেরায়, যাদের আমল তিনি বিফল করে দিয়েছেন। ৪৭:৩২ আর ৪৭:৩৪ আয়াতে আবার তাদের কথা আসে। কিন্তু সূরা শেষ হয় তাদের দিয়ে নয়, মুমিনদের দিয়ে: সেই একই পথে খরচের ডাক, আর তা থেকে মুখ ফেরানোর ব্যাপারে সতর্কবাণী।"
+          },
+          {
+            "en": "The closing sequence makes the turn personal. 47:33 told the believers not to make their deeds void; 47:36 promised them their wages; 47:37 named the stinginess a pressing demand would draw out. Here the call is real, and the verse sets three facts beside it: the loss from holding back falls on whoever holds back; Allah is rich, and whoever is asked is needy without end; and a people who turn away can be replaced. Whether the reader hears this as threat or as mercy shows in what he does next.",
+            "bn": "শেষের এই ধারাবাহিকতা কথাটাকে ব্যক্তিগত করে তোলে। ৪৭:৩৩ মুমিনদের বলেছিল নিজেদের আমল নষ্ট না করতে। ৪৭:৩৬ তাদের প্রতিদানের কথা দিয়েছিল। ৪৭:৩৭ বলেছিল, চাপ দিয়ে চাইলে কোন কৃপণতা বেরিয়ে আসত। এখানে ডাকটা বাস্তব, আর আয়াত তার পাশে তিনটি সত্য রেখে দেয়। আটকে রাখার ক্ষতি পড়ে যে আটকায় তার উপরেই। আল্লাহ ধনী, আর যার কাছে চাওয়া হচ্ছে তার অভাবের শেষ নেই। আর যে জাতি মুখ ফেরায়, তাদের বদলে দেওয়া যায়। পাঠক একে হুমকি হিসেবে শোনে নাকি রহমত হিসেবে, তা বোঝা যাবে এরপর সে কী করে তা দেখে।"
+          }
+        ]
+      }
+    ]
   }
 });
