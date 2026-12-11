@@ -54609,6 +54609,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Live as though Paradise is already near, because the Day is certain to come; keep the duties and leave the sins that mindfulness of Allah asks of you today.",
     "lessonBn": "জান্নাত যেন কাছেই, এভাবে জীবন কাটান, কারণ দিনটা আসবেই। তাকওয়া আজ আপনার কাছে যে ফরজগুলো পালন আর যে গুনাহগুলো বর্জন চায়, তা করে ফেলুন।"
+  },
+  "52:42": {
+    "reflectionEn": "A long run of questions has left the deniers with no argument to stand on, and then one more arrives: or do they intend a plot? When reasoning runs out, scheming is what is left. The verse does not pause to describe the plan. It goes straight to the outcome: those who disbelieve are the ones plotted against. The trap is laid, and the one who lays it is the one caught. First these words comforted the Messenger ﷺ, telling him whose loss such a plot really was. For me they are also a warning. When I lose an argument, do I look for a quiet way to undo the other person? And when people scheme against me, do I believe their plan is not the last word?",
+    "reflectionBn": "একটার পর একটা প্রশ্ন। অস্বীকারকারীদের দাঁড়ানোর মতো কোনো যুক্তি আর অবশিষ্ট নেই। তারপর আরেকটা প্রশ্ন আসে: নাকি তারা চক্রান্ত করতে চায়? যুক্তি ফুরিয়ে গেলে হাতে থাকে শুধু ফন্দি। আয়াতটি ফন্দির খুঁটিনাটি বলতে থামে না, সোজা পরিণামে চলে যায়: যারা কুফরি করেছে, চক্রান্তের শিকার তারাই। ফাঁদ যে পাতে, আটকা পড়ে সে-ই। এ কথা প্রথমে ছিল রাসূল ﷺ-এর জন্য সান্ত্বনা। তাঁকে জানিয়ে দেওয়া হলো, এমন চক্রান্তে আসল ক্ষতিটা কার। আমার জন্য এটা সতর্কবাণীও। তর্কে হেরে গেলে আমি কি চুপিচুপি প্রতিপক্ষকে ঘায়েল করার পথ খুঁজি? আর লোকে আমার বিরুদ্ধে ফন্দি আঁটলে আমি কি বিশ্বাস রাখি যে শেষ কথা তাদের পরিকল্পনা নয়?",
+    "pointsEn": [
+      "When I cannot answer someone's point, do I deal with it honestly, or start looking for a way to discredit the person who made it?",
+      "Is there a plan I am nursing against someone that I would not want brought into the open?",
+      "When I learn that people are working against me, does my first move go to Allah, or to a counter-plot of my own?",
+      "Have I seen a harm I intended for someone come back on me, and what did I take from it?",
+      "Which good work have I let stall because I was busy watching what others might be planning?"
+    ],
+    "pointsBn": [
+      "কারও যুক্তির জবাব দিতে না পারলে আমি কি সৎভাবে সেটা মেনে নিই, নাকি যে কথাটা বলেছে তাকেই হেয় করার রাস্তা খুঁজতে থাকি?",
+      "কারও বিরুদ্ধে এমন কোনো পরিকল্পনা কি মনে পুষে রেখেছি, যা প্রকাশ্যে এলে আমি লজ্জা পেতাম?",
+      "লোকে আমার বিরুদ্ধে কাজ করছে জানতে পারলে আমার প্রথম পদক্ষেপ কি আল্লাহর দিকে যায়, নাকি নিজের একটা পাল্টা ফন্দির দিকে?",
+      "কারও জন্য যে ক্ষতি চেয়েছিলাম, তা কি কখনো আমার ঘাড়েই ফিরে আসতে দেখেছি? তা থেকে কী শিখেছি?",
+      "অন্যরা কী ফন্দি আঁটছে তা নজরে রাখতে গিয়ে কোন ভালো কাজটা আমি থামিয়ে রেখেছি?"
+    ],
+    "lessonEn": "When people scheme against what is right, keep to your work and trust Allah; the verse names the plotters, not their target, as the ones who are caught.",
+    "lessonBn": "লোকে যখন সত্যের বিরুদ্ধে ফন্দি আঁটে, নিজের কাজে অটল থাকুন আর আল্লাহর উপর ভরসা রাখুন। আয়াতটি বলছে, ফাঁদে পড়ে চক্রান্তকারীরাই, যাদের বিরুদ্ধে চক্রান্ত তারা নয়।"
   }
 };
 

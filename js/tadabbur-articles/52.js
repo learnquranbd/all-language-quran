@@ -2487,6 +2487,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "52:42": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Plot After the Questions",
+          "bn": "প্রশ্নমালার পরে চক্রান্ত"
+        },
+        "p": [
+          {
+            "en": "From 52:35 Surah at-Tur becomes a chain of short questions, each opening with am, or. Were they created from nothing, or are they the creators? Did they make the heavens and the earth? Have they a stairway on which they listen? The chain has already passed the daughters in 52:39, the wage in 52:40 and the unseen in 52:41, which are pointed to here rather than retold. Then come seven Arabic words: am yuriduna kaydan, fa-lladhina kafaru humu l-makidun.",
+            "bn": "৫২:৩৫ থেকে সূরা তূর একটানা ছোট ছোট প্রশ্নের সারি হয়ে যায়, প্রতিটির শুরুতে আম, অর্থাৎ নাকি। তারা কি কোনো কিছু ছাড়াই সৃষ্টি হয়েছে, নাকি তারা নিজেরাই স্রষ্টা? আসমান-যমীন কি তারা বানিয়েছে? তাদের কি এমন সিঁড়ি আছে, যাতে উঠে তারা শোনে? এর মধ্যে ৫২:৩৯ আয়াতে কন্যার কথা, ৫২:৪০ আয়াতে পারিশ্রমিকের কথা আর ৫২:৪১ আয়াতে অদৃশ্যের কথা এসে গেছে। সেগুলোর দিকে এখানে শুধু ইঙ্গিত থাকল, আবার বলা হলো না। তারপর আসে আরবির সাতটি শব্দ: আম ইউরীদূনা কাইদান, ফাল্লাযীনা কাফারূ হুমুল মাকীদূন।"
+          },
+          {
+            "en": "The questions before it test claims: to have made themselves, to hold the treasuries, to have a line into heaven. This question asks about intent. Having nothing left to say, do they mean to act instead? At-Tabari renders the opening particle with bal, rather: rather, these associators want, O Muhammad, a plot against you and against Allah's religion. The Muyassar also opens with bal. After it, 52:43 asks whether they have a deity other than Allah; that verse is only pointed to here.",
+            "bn": "আগের প্রশ্নগুলো যাচাই করে কিছু দাবি: নিজেরাই নিজেদের বানানো, ধনভান্ডারের মালিকানা, আকাশের সঙ্গে গোপন যোগাযোগ। এই প্রশ্নটা আলাদা, এটা জানতে চায় নিয়ত। বলার মতো আর কিছু না থাকায় তারা কি এবার কিছু করে বসতে চায়? তাবারী শুরুর আম শব্দটিকে খুলে বলেন বাল, অর্থাৎ বরং, দিয়ে: বরং হে মুহাম্মাদ, এই মুশরিকরা তোমার বিরুদ্ধে আর আল্লাহর দ্বীনের বিরুদ্ধে চক্রান্ত করতে চায়। মুয়াসসারও শুরু করে বাল দিয়ে। এর পরের আয়াত ৫২:৪৩ জিজ্ঞেস করে, আল্লাহ ছাড়া তাদের কি অন্য কোনো ইলাহ আছে। সে আয়াতের দিকে এখানে শুধু ইঙ্গিত থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wanting a Scheme",
+          "bn": "ফন্দি আঁটার বাসনা"
+        },
+        "p": [
+          {
+            "en": "The verb is yuriduna, they want or intend, and its object is kaydan, a plot, left indefinite: some scheme, whatever it may be. The verse speaks of what they are after, not of a plan already carried out. Al-Qurtubi and al-Baghawi both gloss kayd with its near neighbour makr, scheming, and the Muyassar does the same, setting the two words side by side: they want makr against the Messenger of Allah and the believers, and their kayd and their makr return upon themselves.",
+            "bn": "ক্রিয়াটি ইউরীদূনা, তারা চায় বা ইচ্ছা করে। তার কর্ম কাইদান, চক্রান্ত, অনির্দিষ্ট রূপে: কোনো এক ফন্দি, যেমনই হোক। আয়াতটি বলছে তাদের মনের লক্ষ্যের কথা, কাজ সেরে ফেলা কোনো পরিকল্পনার কথা নয়। কুরতুবী আর বাগাভী দুজনেই কাইদের ব্যাখ্যা দেন কাছাকাছি অর্থের শব্দ মাকর দিয়ে। মুয়াসসারও তাই করে, দুটি শব্দ পাশাপাশি রেখে: তারা আল্লাহর রাসূল আর মুমিনদের বিরুদ্ধে মাকর করতে চায়, আর তাদের কাইদ ও মাকর তাদের নিজেদের উপরই ফিরে আসে।"
+          },
+          {
+            "en": "What the plot was for, the commentators put in different words. Al-Baghawi asks the verse's question with a purpose added: a plot against you, to destroy you? As-Sa'di ties the plot to speech. They want, by their disparaging of you and of what you brought, a scheme by which they would void your religion and spoil your affair. In his reading the means is talk, and the aim is both the man and the message he carried, so that the one cannot be struck without the other.",
+            "bn": "চক্রান্তের উদ্দেশ্য কী, তা তাফসীরকারেরা বলেন ভিন্ন ভিন্ন ভাষায়। বাগাভী আয়াতের প্রশ্নটা করেন একটা উদ্দেশ্য জুড়ে দিয়ে: তোমার বিরুদ্ধে চক্রান্ত, তোমাকে ধ্বংস করার জন্য? সা'দী চক্রান্তকে বাঁধেন মুখের কথার সঙ্গে। তাঁর ব্যাখ্যায়, তোমার আর তুমি যা নিয়ে এসেছ তার নিন্দা করে তারা এমন এক ফন্দি চায়, যা দিয়ে তোমার দ্বীনকে বাতিল করবে আর তোমার কাজ পণ্ড করে দেবে। তাঁর পাঠে হাতিয়ার হলো কথা। লক্ষ্য একসঙ্গে মানুষটি আর তাঁর আনা বাণী, একটিকে আঘাত করলে অন্যটিও আঘাত পায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Man, the Message, the Believers",
+          "bn": "রাসূল, দ্বীন আর মুমিনরা"
+        },
+        "p": [
+          {
+            "en": "Whom the plot targets also shifts from one commentary to the next. At-Tabari names the Prophet ﷺ and the religion of Allah: a plot against you, and against Allah's religion. The Muyassar widens the circle to the Messenger of Allah and the believers. Ibn Kathir, in Arabic and in the abridged English, names the Messenger and his Companions. Read together, they describe one hostility seen from different sides: the person who called, the call he made, and the people who answered it.",
+            "bn": "চক্রান্তের লক্ষ্য কে, তাও এক তাফসীর থেকে আরেক তাফসীরে খানিকটা বদলায়। তাবারী নাম করেন নবী ﷺ আর আল্লাহর দ্বীনের: তোমার বিরুদ্ধে আর আল্লাহর দ্বীনের বিরুদ্ধে চক্রান্ত। মুয়াসসার পরিধিটা বাড়িয়ে আনে আল্লাহর রাসূল আর মুমিনদের পর্যন্ত। ইবন কাসীর, আরবিতে এবং সংক্ষিপ্ত ইংরেজি পাঠে, নাম করেন রাসূল আর তাঁর সাহাবিদের। একসঙ্গে পড়লে মনে হয়, একই শত্রুতাকে দেখা হচ্ছে ভিন্ন ভিন্ন দিক থেকে। যিনি ডেকেছেন, যে ডাক তিনি দিয়েছেন, আর যারা সেই ডাকে সাড়া দিয়েছে।"
+          },
+          {
+            "en": "Ibn Kathir adds an aim the others do not spell out: ghurur an-nas, deceiving people. In his reading the question is whether those who say such things about the Messenger and the religion mean by it to mislead the public and to plot against the Messenger and his Companions. The plot then works on two fronts. It is aimed at the believers directly, and it is aimed at onlookers who have not yet made up their minds, who are to be deceived about him.",
+            "bn": "ইবন কাসীর আরেকটা লক্ষ্য যোগ করেন, যা অন্যরা আলাদা করে বলেন না: গুরূরুন নাস, মানুষকে ধোঁকা দেওয়া। তাঁর ব্যাখ্যায় প্রশ্নটা দাঁড়ায় এমন: রাসূল আর দ্বীন সম্পর্কে যারা এসব কথা বলে, তারা কি এ দিয়ে মানুষকে ভুল বোঝাতে আর রাসূল ও তাঁর সাহাবিদের বিরুদ্ধে চক্রান্ত করতে চায়? তাহলে চক্রান্ত চলে দুই দিকে। এক দিকে সরাসরি মুমিনরা। অন্য দিকে যারা দূর থেকে দেখছে আর এখনো মন স্থির করেনি, তাঁর ব্যাপারে তাদের ধোঁকা দেওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Dar an-Nadwa or Every Scheme",
+          "bn": "দারুন নাদওয়া, নাকি সব ফন্দি"
+        },
+        "p": [
+          {
+            "en": "Here the commentators divide on which plot is meant. Al-Qurtubi gives it a place: a scheme against you in Dar an-Nadwa. Al-Baghawi says the same and supplies the outcome: they schemed against him in Dar an-Nadwa and were killed at Badr. Al-Qurtubi closes his own note in nearly the same words: and that is that they were killed at Badr. On this reading the verse has one gathering in view, and its second half points to a single event in which the plotters fell.",
+            "bn": "কোন চক্রান্তের কথা বলা হচ্ছে, এখানে তাফসীরকারেরা দুই ভাগ হয়ে যান। কুরতুবী একটা জায়গার নাম দেন: দারুন নাদওয়ায় তোমার বিরুদ্ধে চক্রান্ত। বাগাভীও একই কথা বলেন এবং পরিণামটাও জানিয়ে দেন: তারা দারুন নাদওয়ায় তাঁর বিরুদ্ধে চক্রান্ত করেছিল, আর বদরে নিহত হয়েছিল। কুরতুবীও তাঁর টীকা শেষ করেন প্রায় একই কথায়: আর তা এভাবে যে, তারা বদরে নিহত হয়েছিল। এই পাঠে আয়াতের সামনে একটি নির্দিষ্ট বৈঠক। আর তার দ্বিতীয় অংশ ইঙ্গিত করে এমন এক ঘটনার দিকে, যেখানে চক্রান্তকারীরাই পড়ে গেল।"
+          },
+          {
+            "en": "Ibn Kathir, at-Tabari, the Muyassar and as-Sa'di name no meeting and no battle. For them the plot is whatever the deniers set going against the Prophet ﷺ, the believers and the religion: their talk about him, their efforts to mislead people, their attempts to void what he brought. In each of their wordings the harm returns on those who made it, with no single event named. The difference is real. Both readings are set down here as their authors gave them, and neither is preferred.",
+            "bn": "ইবন কাসীর, তাবারী, মুয়াসসার আর সা'দী কোনো বৈঠক বা যুদ্ধের নাম করেন না। তাঁদের কাছে চক্রান্ত মানে নবী ﷺ, মুমিনরা আর দ্বীনের বিরুদ্ধে অস্বীকারকারীরা যা কিছু চালু করেছিল: তাঁকে নিয়ে তাদের কথাবার্তা, মানুষকে বিভ্রান্ত করার চেষ্টা, তিনি যা এনেছেন তা বাতিল করার চেষ্টা। তাঁদের প্রত্যেকের ভাষায় ক্ষতি ফিরে যায় যারা ঘটিয়েছে তাদেরই দিকে, কোনো নির্দিষ্ট ঘটনার নাম ছাড়া। পার্থক্যটা সত্যিকারের। এখানে দুটি পাঠই রাখা হলো, যেভাবে তাঁরা বলেছেন, কোনোটির পক্ষ না নিয়ে।"
+          },
+          {
+            "en": "Dar an-Nadwa has already come up in this series, in the reflection on 52:31, and the story is not retold here. None of the commentaries fetched for 52:42 attaches a hadith to the verse, and none gives an occasion of revelation for it. So the verse is read in its own place in the chain of questions, with the two readings of its target set out above. Nothing is added to them from outside the texts that were read for this verse.",
+            "bn": "দারুন নাদওয়ার প্রসঙ্গ এই ধারায় আগেই এসেছে, ৫২:৩১ আয়াতের আলোচনায়। সে কাহিনি এখানে আবার বলা হলো না। ৫২:৪২ আয়াতের যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস যুক্ত করে না, আর কোনোটিই এর নাযিলের কোনো উপলক্ষ বলে না। তাই আয়াতটিকে পড়া হচ্ছে প্রশ্নের সারিতে তার নিজের জায়গায়, আর তার লক্ষ্য নিয়ে ওপরের দুটি পাঠ পাশাপাশি রেখে। এ আয়াতের জন্য যা পড়া হয়েছে, তার বাইরে থেকে কিছু যোগ করা হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word Used Only Here",
+          "bn": "কুরআনে কেবল এখানেই যে শব্দ"
+        },
+        "p": [
+          {
+            "en": "The answer turns on its last word, al-makidun. It comes from the same root as kayd, but it names the other side of the act: not the plotters, but those plotted against. In the text of the Qur'an this form occurs in this verse and nowhere else. The sentence also changes how it names its subject. The questions spoke of them; the answer says alladhina kafaru, those who disbelieve, then picks them up again with hum before the last word: those who disbelieve, they are the ones plotted against.",
+            "bn": "জবাবের ভার শেষ শব্দটির উপর: আল-মাকীদূন। শব্দটি কাইদের ধাতু থেকেই এসেছে, তবে এটা কাজের উল্টো দিকটার নাম। মানে চক্রান্ত যারা করে তারা নয়, যাদের বিরুদ্ধে চক্রান্ত করা হয় তারা। কুরআনের পাঠে শব্দের এই রূপটি শুধু এ আয়াতেই আছে, আর কোথাও নেই। বাক্যটি কর্তার নামও বদলে দেয়। প্রশ্নগুলো বলছিল শুধু 'তারা'। জবাবে আসে আল্লাযীনা কাফারূ, যারা কুফরি করেছে। তারপর শেষ শব্দের আগে হুম, অর্থাৎ তারাই, বলে আবার তাদের ধরা হয়: যারা কুফরি করেছে, চক্রান্তের শিকার তারাই।"
+          },
+          {
+            "en": "The commentators gloss the word in two ways. At-Tabari and al-Qurtubi both give al-mamkur bihim, those against whom the scheme is laid. At-Tabari adds one word, dunaka, which moves the plotters into the place they meant for the Prophet ﷺ: they are the ones schemed against, and not you. Al-Baghawi gives instead al-majziyyun bi-kaydihim, those requited for their plot. One gloss leaves the plotters on the receiving end of a scheme; the other makes what they suffer the wage of what they did.",
+            "bn": "শব্দটির ব্যাখ্যা আসে দুই রকমে। তাবারী আর কুরতুবী দুজনেই বলেন আল-মামকূরু বিহিম, যাদের বিরুদ্ধে ফন্দি আঁটা হয়। তাবারী একটি শব্দ যোগ করেন, দূনাকা, তোমাকে বাদ দিয়ে। এই এক শব্দে চক্রান্তকারীরা গিয়ে দাঁড়ায় সেই জায়গায়, যা তারা নবী ﷺ-এর জন্য ঠিক করেছিল: ফন্দির শিকার তারাই, তুমি নও। বাগাভী বলেন অন্য কথা: আল-মাজযিয়্যূনা বি-কাইদিহিম, যাদের তাদের চক্রান্তের প্রতিফল দেওয়া হয়। এক ব্যাখ্যায় চক্রান্তকারীরা নিজেরাই এক ফন্দির শিকার। অন্য ব্যাখ্যায় তারা যা ভোগ করে, তা তাদের নিজের কাজেরই বদলা।"
+          },
+          {
+            "en": "Elsewhere the Qur'an sets plot against plot in so many words: innahum yakiduna kaydan, wa akidu kaydan, they are planning a plan, and I am planning a plan (86:15 and 86:16). The commentaries on 52:42 do not cite that passage, and nothing is built on it here beyond noticing that the same root answers itself there too. In 52:42 the answer comes in a single participle, and the word itself does not say who turns the plot back on its makers.",
+            "bn": "কুরআনের অন্য জায়গায় চক্রান্তের মোকাবিলায় চক্রান্তের কথা সরাসরি এসেছে: ইন্নাহুম ইয়াকীদূনা কাইদা, ওয়া আকীদু কাইদা। তারা ফন্দি আঁটছে, আর আমিও কৌশল করছি (৮৬:১৫ ও ৮৬:১৬)। ৫২:৪২ আয়াতের তাফসীরগুলো সে আয়াত উদ্ধৃত করে না। এখানে তা থেকে কিছু দাঁড় করানো হলো না, শুধু লক্ষ করা হলো যে সেখানেও একই ধাতু নিজের জবাব দেয়। ৫২:৪২ আয়াতে জবাব আসে একটিমাত্র শব্দে। কে চক্রান্তটা তার হোতাদের দিকে ঘুরিয়ে দেয়, সে কথা শব্দটি নিজে বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Scheme That Comes Home",
+          "bn": "নিজের ঘরে ফেরা ফন্দি"
+        },
+        "p": [
+          {
+            "en": "Most of the commentators describe the same movement, a plot that travels back to its source. Ibn Kathir: the evil outcome of their plot returns only upon themselves. The Muyassar: their kayd and their makr return upon themselves. Al-Baghawi: its harm comes back on them, and their scheming closes in on them. As-Sa'di uses an Arabic idiom: kayduhum fi nuhurihim, their plot is lodged in their own throats, and its harm returns to them. In every one of these wordings it is the plotters who pay.",
+            "bn": "বেশির ভাগ তাফসীরকার একই গতির ছবি আঁকেন: চক্রান্ত ঘুরে ফিরে যায় তার উৎসে। ইবন কাসীর বলেন, তাদের চক্রান্তের কুফল কেবল তাদের নিজেদের উপরই ফিরে আসে। মুয়াসসার বলে, তাদের কাইদ আর মাকর তাদের উপরই ফেরে। বাগাভী বলেন, এর ক্ষতি তাদের দিকেই ফিরে যায়, তাদের ফন্দি তাদেরই ঘিরে ধরে। সা'দী ব্যবহার করেন আরবির এক বাগধারা: কাইদুহুম ফী নুহূরিহিম, তাদের চক্রান্ত তাদের নিজেদের গলাতেই আটকে আছে, আর এর ক্ষতি তাদের দিকেই ফেরে। প্রতিটি ভাষ্যে দাম দেয় চক্রান্তকারীরাই।"
+          },
+          {
+            "en": "Al-Qurtubi, glossing al-makidun, reaches for another verse: wa la yahiqu l-makru s-sayyi'u illa bi-ahlihi, and the evil plot encompasses none but its own people (35:43). He quotes it and moves on. The verb yahiqu, to close in on, appears in al-Baghawi's wording as well, yahiqu makruhum bihim, their scheming closes in on them, though he does not name the verse. So the language of 35:43 runs through two of the readings of 52:42, once cited and once only echoed.",
+            "bn": "আল-মাকীদূন শব্দের ব্যাখ্যায় কুরতুবী আরেকটি আয়াত টেনে আনেন: ওয়ালা ইয়াহীকুল মাকরুস সাইয়্যিউ ইল্লা বিআহলিহ, কু-চক্রান্ত তার হোতাদেরই ঘিরে ধরে (৩৫:৪৩)। তিনি আয়াতটি উদ্ধৃত করেই এগিয়ে যান। ইয়াহীকু ক্রিয়াটি, অর্থাৎ ঘিরে ধরা, বাগাভীর ভাষাতেও আছে: ইয়াহীকু মাকরুহুম বিহিম, তাদের ফন্দি তাদেরই ঘিরে ধরে। তবে তিনি আয়াতটির উল্লেখ করেন না। এভাবে ৩৫:৪৩ আয়াতের ভাষা ৫২:৪২ আয়াতের দুটি ব্যাখ্যার ভেতর দিয়ে বয়ে গেছে, একবার উদ্ধৃতি হয়ে, একবার শুধু প্রতিধ্বনি হয়ে।"
+          },
+          {
+            "en": "Later in the same passage the word comes back. 52:46 speaks of a Day on which their kayd will not avail them at all, nor will they be helped. That verse has its own reflection still to come and is only pointed to here. What it shows for this one is that the surah does not drop the word kayd once it has asked about it: the scheme raised as a question in 52:42 returns a few verses on, already emptied of any use to those who made it.",
+            "bn": "একই অংশে কিছু পরে শব্দটি আবার আসে। ৫২:৪৬ আয়াত বলে এমন এক দিনের কথা, যেদিন তাদের কাইদ তাদের কোনো কাজে আসবে না, আর তারা কোনো সাহায্যও পাবে না। সে আয়াতের আলোচনা পরে আসবে, এখানে শুধু ইঙ্গিত থাকল। এ আয়াতের জন্য এটুকুই দেখার: কাইদ নিয়ে প্রশ্ন তুলে সূরাটি শব্দটাকে ফেলে রেখে যায় না। ৫২:৪২ আয়াতে যে চক্রান্ত প্রশ্ন হয়ে এসেছিল, কয়েক আয়াত পরে তা ফিরে আসে, যারা তা করেছিল তাদের জন্য একেবারে অকেজো হয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Trust Him and Carry On",
+          "bn": "ভরসা রেখে এগিয়ে চলা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does not end with the plotters. He turns to the one plotted against and draws an address out of the verse: they are the ones schemed against, not you, so trust Allah, and go on with what He has commanded you. On his reading the second half of the verse is more than a verdict on the enemy. It is also a word to the Prophet ﷺ about what to do while the scheme is still being laid: rely on his Lord, and keep doing his work.",
+            "bn": "তাবারী চক্রান্তকারীদের কথায় থেমে যান না। তিনি ফিরে তাকান যার বিরুদ্ধে চক্রান্ত, তাঁর দিকে, আর আয়াত থেকে একটি সম্বোধন বের করে আনেন: ফন্দির শিকার তারাই, তুমি নও। কাজেই আল্লাহর উপর ভরসা রাখো, আর তোমাকে যা আদেশ করা হয়েছে, তা নিয়ে এগিয়ে যাও। তাঁর পাঠে আয়াতের দ্বিতীয় অংশ শুধু শত্রুর বিরুদ্ধে রায় নয়। ফন্দি যখন আঁটা চলছে, তখন নবী ﷺ কী করবেন, এ তারও কথা: রবের উপর নির্ভর করা আর নিজের কাজ চালিয়ে যাওয়া।"
+          },
+          {
+            "en": "As-Sa'di speaks of the outcome as already seen. Allah did that, he writes, and praise belongs to Allah: the disbelievers left nothing within their power of scheming undone, and Allah helped His Prophet and His religion against them, forsook them and exacted retribution from them. He names no battle and no date. His reading and al-Baghawi's agree that the outcome came. Where they part is whether to fix it to one day, as al-Baghawi does with Badr, or to leave it as the whole course of events.",
+            "bn": "সা'দী পরিণামের কথা বলেন ঘটে যাওয়া বিষয় হিসেবে। তিনি লেখেন, আল্লাহ তা-ই করেছেন, আর সব প্রশংসা আল্লাহর। কাফিররা চক্রান্তের যতটুকু তাদের সাধ্যে ছিল, কিছুই বাকি রাখেনি। তবু আল্লাহ তাঁর নবী আর তাঁর দ্বীনকে তাদের বিরুদ্ধে সাহায্য করেছেন, তাদের অসহায় ফেলে রেখেছেন, আর তাদের কাছ থেকে প্রতিশোধ নিয়েছেন। কোনো যুদ্ধ বা তারিখের নাম তিনি করেন না। তাঁর আর বাগাভীর পাঠ একমত যে পরিণাম ঘটেছে। পার্থক্য এখানে: বাগাভী যেমন বদরের কথা বলেন, তেমন একটি দিনের সঙ্গে তাকে বাঁধা হবে, নাকি পুরো ঘটনাধারা হিসেবে রাখা হবে।"
+          },
+          {
+            "en": "The passage itself closes in the same key. 52:48, reflected on earlier in this series, tells the Prophet ﷺ to be patient for his Lord's decision, for he is in Our eyes. At-Tabari's trust Allah and go on reads, at this distance, like a first form of that command, though he does not connect the two; the link is only noticed here. Between the two verses the plot is named, its failure is told, and the one it targeted is told to keep going.",
+            "bn": "পুরো অংশটা শেষও হয় একই সুরে। ৫২:৪৮ আয়াত, যার আলোচনা এই ধারায় আগেই হয়েছে, নবী ﷺ-কে বলে তাঁর রবের ফয়সালার অপেক্ষায় ধৈর্য ধরতে, কারণ তিনি আমার চোখের সামনেই আছেন। দূর থেকে দেখলে তাবারীর 'আল্লাহর উপর ভরসা রাখো আর এগিয়ে যাও' কথাটা যেন সেই আদেশেরই প্রথম রূপ। তবে তিনি নিজে দুটিকে জোড়েন না, সংযোগটা এখানে শুধু লক্ষ করা হলো। এ দুই আয়াতের মাঝে চক্রান্তের নাম আসে, তার ব্যর্থতার কথা আসে, আর যার বিরুদ্ধে চক্রান্ত, তাঁকে বলা হয় কাজ চালিয়ে যেতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not a List of Enemies",
+          "bn": "শত্রুর তালিকা নয়"
+        },
+        "p": [
+          {
+            "en": "This should be said plainly. The verse describes what its text describes: the plotting of those who opposed the Prophet ﷺ in his own time, whom the commentators identify as the associators who rejected him, and the end their plotting met. It licenses nothing against any living person or community. It gives no one the right to label a present-day group as the plotters of this verse, or to read anyone's misfortune as proof that they were scheming. Those judgements belong to Allah, not to the reader.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি বর্ণনা করে কেবল সেটুকু, যা এর পাঠে আছে: নবী ﷺ-এর নিজের সময়ে যারা তাঁর বিরোধিতা করেছিল, তাদের চক্রান্ত আর সেই চক্রান্তের পরিণাম। তাফসীরকারেরা তাদের চেনান সেই মুশরিক হিসেবে, যারা তাঁকে প্রত্যাখ্যান করেছিল। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে আয়াতটি কিছুরই অনুমতি দেয় না। আজকের কোনো দলকে এ আয়াতের চক্রান্তকারী বলে দাগিয়ে দেওয়ার, কিংবা কারও বিপদকে তার চক্রান্তের প্রমাণ ধরে নেওয়ার অধিকারও কাউকে দেয় না। এসব বিচার আল্লাহর, পাঠকের নয়।"
+          },
+          {
+            "en": "What the verse can do for a reader now is quieter. For someone who is being worked against, at-Tabari's address carries over as a way of living: trust Allah, and go on with what you were given to do, rather than spending the days tracking other people's plans. For someone tempted to answer a lost argument with a hidden move, the verse shows the other side. A scheme against the truth is described here as one that comes home to the people who made it.",
+            "bn": "আজকের পাঠকের জন্য আয়াতটির কাজ আরও নীরব। যার বিরুদ্ধে কেউ কাজ করছে, তার জন্য তাবারীর সম্বোধন একটা জীবনরীতি হয়ে আসে: আল্লাহর উপর ভরসা রাখুন। অন্যের পরিকল্পনার খোঁজ নিতে নিতে দিন না কাটিয়ে আপনাকে যে কাজ দেওয়া হয়েছে, তা নিয়ে এগিয়ে যান। আর তর্কে হেরে যে গোপন চাল দিয়ে জবাব দিতে চায়, তার সামনে আয়াতটি অন্য দিকটা তুলে ধরে। সত্যের বিরুদ্ধে ফন্দিকে এখানে এমন ফন্দি বলা হয়েছে, যা শেষে তার কারিগরদের কাছেই ফিরে আসে।"
+          }
+        ]
+      }
+    ]
+  },
   "52:44": {
     "sections": [
       {
