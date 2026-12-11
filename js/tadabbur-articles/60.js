@@ -159,6 +159,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "60:3": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Reason Answered in Advance",
+          "bn": "আগেভাগেই দেওয়া জবাব"
+        },
+        "p": [
+          {
+            "en": "Lan tanfa'akum arhamukum wa la awladukum: never will your kin nor your children benefit you. Arham is literally wombs, the ties of blood, and at-Tabari glosses it as your relatives. The verse is thirteen Arabic words in three clauses. It closes the opening passage of Surat al-Mumtahanah, which began in 60:1 with the command not to take Allah's enemies and the believers' enemies as allies, and went on in 60:2 to say what those enemies would do if they gained the upper hand, down to wishing that the believers would disbelieve.",
+            "bn": "লান তানফা'আকুম আরহামুকুম ওয়ালা আওলাদুকুম: তোমাদের আত্মীয়-স্বজন আর তোমাদের সন্তানেরা কখনো তোমাদের উপকারে আসবে না। আরহাম শব্দের আক্ষরিক অর্থ গর্ভ, অর্থাৎ রক্তের বাঁধন। তাবারী এর ব্যাখ্যা দেন আত্মীয়-স্বজন বলে। আরবিতে আয়াতটি তেরো শব্দের, তিনটি বাক্যাংশে ভাগ করা। সূরা মুমতাহিনার শুরুর অংশ এখানে এসে শেষ হয়। ৬০:১ আয়াতে হুকুম এসেছিল, আল্লাহর শত্রু আর ঈমানদারদের শত্রুকে বন্ধু বানিয়ো না। ৬০:২ আয়াত জানিয়েছিল, সুযোগ পেলে সেই শত্রুরা কী করত। তারা এমনকি চাইত, ঈমানদাররা যেন কুফরিতে ফিরে যায়।"
+          },
+          {
+            "en": "Then comes a sentence about family. It names the two bonds that most often pull a person away from a hard command: the relatives one was born among and the children one has raised. The second clause moves the scene to the Day of Resurrection, when Allah separates between people, and the third closes on His sight of what they do. The story behind the surah's opening, a letter sent towards Makkah, belongs to 60:1 and is told there. Here it matters only where the commentators tie it to this verse.",
+            "bn": "এরপর আসে পরিবার নিয়ে একটি বাক্য। কঠিন হুকুম থেকে মানুষকে সবচেয়ে বেশি যে দুই বাঁধন টেনে সরায়, আয়াত সে দুটোরই নাম নেয়। একটি হলো যাদের মাঝে জন্ম, সেই আত্মীয়রা। অন্যটি নিজের হাতে বড় করা সন্তান। দ্বিতীয় বাক্যাংশ দৃশ্যটাকে নিয়ে যায় কিয়ামতের দিনে, যেদিন আল্লাহ মানুষের মাঝে ফয়সালা করবেন। তৃতীয়টি শেষ হয় এ কথায় যে, তারা যা করে তিনি তা দেখেন। সূরার শুরুর পেছনের ঘটনা, মক্কার দিকে পাঠানো একটি চিঠি, ৬০:১ আয়াতের আলোচনায় বলা হয়েছে। এখানে শুধু দেখার বিষয়, তাফসীরকারেরা কোথায় সে ঘটনাকে এ আয়াতের সঙ্গে জোড়েন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hatib's Plea, or Everyone's?",
+          "bn": "হাতিবের অজুহাত, নাকি সবার?"
+        },
+        "p": [
+          {
+            "en": "Two commentaries tie the verse to one man. Al-Qurtubi writes that when Hatib excused himself on the ground that he had children and relatives among the Makkans, the Lord made clear that family and children will benefit nothing on the Day of Resurrection if He is disobeyed for their sake. Ma'arif al-Qur'an says the verse refutes Hatib's plea: he did what he did out of love for his children, and they will be of no help on the Day of Resurrection.",
+            "bn": "দুটি তাফসীর আয়াতটিকে একজন মানুষের সঙ্গে জোড়ে। কুরতুবী লেখেন, হাতিব যখন অজুহাত দিলেন যে মক্কাবাসীদের মাঝে তাঁর সন্তান ও আত্মীয়-স্বজন আছে, তখন রব জানিয়ে দিলেন, তাদের খাতিরে যদি তাঁর নাফরমানি করা হয়, তবে কিয়ামতের দিন পরিবার-পরিজন আর সন্তান কোনো কাজেই আসবে না। মাআরিফুল কুরআনের ভাষায়, আয়াতটি হাতিবের যুক্তি খণ্ডন করে। তিনি যা করেছিলেন, সন্তানের ভালোবাসায় করেছিলেন। অথচ কিয়ামতের দিন সেই সন্তানেরা কোনো সাহায্য করতে পারবে না।"
+          },
+          {
+            "en": "Al-Baghawi keeps the first audience in view and widens the warning. He paraphrases: let not those of your kin, your relatives and your children who are in Makkah draw you or drive you into betraying the Messenger ﷺ and the believers, giving up sincere counsel towards them and befriending their enemies. Your kin will not benefit you, he goes on, nor the children for whose sake you disobeyed Allah. The Makkah detail fixes the moment, but the sentence is shaped for anyone who stands where they stood.",
+            "bn": "বাগাভী প্রথম শ্রোতাদের সামনে রেখেই সতর্কবাণীটাকে ছড়িয়ে দেন। তাঁর ব্যাখ্যা এরকম: মক্কায় থাকা তোমাদের আত্মীয়-স্বজন আর সন্তানেরা যেন তোমাদের টেনে না নেয়, ঠেলে না দেয় রাসূল ﷺ ও ঈমানদারদের সঙ্গে খিয়ানতের দিকে, তাঁদের প্রতি আন্তরিক কল্যাণকামিতা ছেড়ে তাঁদের শত্রুদের বন্ধু বানানোর দিকে। তিনি আরও বলেন, তোমাদের আত্মীয়রা তোমাদের কাজে আসবে না, যে সন্তানদের জন্য তোমরা আল্লাহর নাফরমানি করেছ তারাও না। মক্কার উল্লেখ সময়টাকে চিনিয়ে দেয়। তবে বাক্যটি যে কারও জন্য, যে তাঁদের জায়গায় দাঁড়ায়।"
+          },
+          {
+            "en": "At-Tabari, the Muyassar and as-Sa'di do not name Hatib here. At-Tabari reads a general warning: let not your kin, relatives and children call you to disbelief in Allah and to taking His enemies as allies to whom you extend affection. The Muyassar says relatives and children will avail nothing when you ally with the disbelievers for their sake. As-Sa'di frames it as a reply: if you plead that you ally with the disbelievers for kinship and wealth, your wealth and your children will avail you nothing against Allah.",
+            "bn": "তাবারী, মুয়াসসার আর সা'দী এখানে হাতিবের নাম নেন না। তাবারী আয়াতে দেখেন একটি সাধারণ সতর্কবাণী: তোমাদের আত্মীয়-স্বজন আর সন্তানেরা যেন তোমাদের আল্লাহর সঙ্গে কুফরির দিকে না ডাকে, তাঁর শত্রুদের বন্ধু বানিয়ে তাদের প্রতি ভালোবাসা দেখানোর দিকে না ডাকে। মুয়াসসার বলে, তাদের খাতিরে কাফিরদের সঙ্গে বন্ধুত্ব করলে আত্মীয় বা সন্তান কোনো কাজে আসবে না। সা'দী এটাকে একটি জবাব হিসেবে সাজান। তোমরা যদি যুক্তি দাও, আত্মীয়তা আর সম্পদের খাতিরে আমরা কাফিরদের সঙ্গে বন্ধুত্ব রাখি, তবে জেনে রাখো, আল্লাহর মোকাবেলায় তোমাদের সম্পদ বা সন্তান কিছুই কাজে আসবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Shield Against His Decree",
+          "bn": "তাঁর ফয়সালার সামনে ঢাল নেই"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir gives the verse two edges. Your relatives, he writes, will not benefit you with Allah if Allah intends harm for you; and their benefit will not reach you if you have pleased them with what angers Allah. The first edge is about power: no relative can turn aside what Allah has decided. The second is about the bargain itself. Whoever buys a family's approval with Allah's displeasure does not even receive what he paid for.",
+            "bn": "ইবন কাসীর আয়াতের দুটি দিক দেখান। তিনি লেখেন, আল্লাহ যদি তোমাদের অমঙ্গল চান, তবে তাঁর কাছে তোমাদের আত্মীয়রা কোনো উপকার করতে পারবে না। আর আল্লাহ যাতে নারাজ হন, তা দিয়ে যদি তোমরা তাদের খুশি করো, তবে তাদের উপকারও তোমাদের কাছে পৌঁছাবে না। প্রথম দিকটা ক্ষমতার। আল্লাহ যা ঠিক করেছেন, কোনো আত্মীয় তা ফেরাতে পারে না। দ্বিতীয়টা খোদ সওদার। আল্লাহর অসন্তুষ্টির দামে যে পরিবারের সন্তুষ্টি কেনে, যার জন্য দাম দিল সেটাও সে হাতে পায় না।"
+          },
+          {
+            "en": "He then widens the point. Whoever goes along with his family in disbelief to please them has failed and lost, and his deeds have gone to waste; his kinship with anyone will not benefit him with Allah, even if he is a relative of one of the prophets. The abridged English edition carries the same line: \"Their relation will not benefit them with Allah, even if their relation was with a Prophet.\" Nearness of blood, in this reading, is not nearness to Allah.",
+            "bn": "এরপর তিনি কথাটা আরও বড় পরিসরে নেন। পরিবারকে খুশি রাখতে যে কুফরিতে তাদের সঙ্গে তাল মেলায়, সে ব্যর্থ ও ক্ষতিগ্রস্ত, তার আমল বরবাদ। কারও সঙ্গে তার আত্মীয়তা আল্লাহর কাছে তার কোনো কাজে আসবে না, সে আত্মীয়তা কোনো নবীর সঙ্গে হলেও। তাফসীরটির সংক্ষিপ্ত ইংরেজি সংস্করণেও একই কথা আছে: তাদের আত্মীয়তা আল্লাহর কাছে কোনো কাজে আসবে না, তা কোনো নবীর সঙ্গে হলেও। এই পাঠে রক্তের নৈকট্য আর আল্লাহর নৈকট্য এক জিনিস নয়।"
+          },
+          {
+            "en": "At-Tabari names the benefit that is denied. Your kin and children will not benefit you with Allah on the Day of Resurrection, he writes, so as to ward off Allah's punishment from you on that Day, if you disobeyed Him in this world and disbelieved in Him. The verse does not deny that family helps in this life. It denies that family can stand between a person and the outcome of what he chose for their sake.",
+            "bn": "কোন উপকারটা অস্বীকার করা হচ্ছে, তাবারী তা স্পষ্ট করেন। তিনি লেখেন, দুনিয়ায় যদি তোমরা আল্লাহর নাফরমানি করো আর তাঁর সঙ্গে কুফরি করো, তবে কিয়ামতের দিন তোমাদের আত্মীয় আর সন্তানেরা আল্লাহর কাছে তোমাদের কোনো উপকার করতে পারবে না। সেদিন তারা তোমাদের উপর থেকে আল্লাহর আযাব সরাতে পারবে না। এ জীবনে পরিবার কাজে আসে, আয়াত তা অস্বীকার করে না। আয়াত অস্বীকার করে শুধু এটুকু: যা মানুষ পরিবারের খাতিরে বেছে নিয়েছে, তার পরিণাম আর তার মাঝে পরিবার এসে দাঁড়াতে পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Clause Holds the Day?",
+          "bn": "দিনটি কোন বাক্যাংশের?"
+        },
+        "p": [
+          {
+            "en": "Yawm al-qiyamah stands between the verse's first two clauses, and the mushaf sets a pause mark after wa la awladukum, just before it. Read with that pause, the Day opens the second sentence: on the Day of Resurrection He will separate between you. Read across it, the Day closes the first: your kin and children will not benefit you on the Day of Resurrection. The commentaries read for this verse do not argue the point out, but their paraphrases lean both ways.",
+            "bn": "আয়াতের প্রথম দুই বাক্যাংশের মাঝখানে আছে ইয়াওমাল কিয়ামাহ, কিয়ামতের দিন। মুসহাফে ঠিক তার আগে, ওয়ালা আওলাদুকুম-এর পরে একটি বিরতির চিহ্ন আছে। সেখানে থামলে দিনটি দ্বিতীয় বাক্যের শুরু হয়: কিয়ামতের দিন তিনি তোমাদের মাঝে ফয়সালা করবেন। না থেমে পড়লে দিনটি প্রথম বাক্যের শেষে বসে: কিয়ামতের দিন তোমাদের আত্মীয় আর সন্তানেরা তোমাদের উপকারে আসবে না। এ আয়াতের যে তাফসীরগুলো পড়া হয়েছে, সেগুলোতে প্রশ্নটা নিয়ে কোনো বিতর্ক নেই। তবে তাদের ব্যাখ্যার ধরনে দুই দিকেরই ঝোঁক দেখা যায়।"
+          },
+          {
+            "en": "Al-Qurtubi and Ma'arif al-Qur'an set the Day with the first clause: family will be of no benefit on the Day of Resurrection, and He will decide between you. The Muyassar sets it with the second: relatives and children avail nothing when you ally with the disbelievers for them; on the Day of Resurrection Allah separates between you. Al-Baghawi quotes yawm al-qiyamati yafsilu baynakum as one phrase, and at-Tabari uses the Day in both halves of his paraphrase. The meaning holds either way, and nothing here settles between them.",
+            "bn": "কুরতুবী আর মাআরিফুল কুরআন দিনটিকে প্রথম বাক্যাংশের সঙ্গে রাখেন: কিয়ামতের দিন পরিবার কোনো কাজে আসবে না, আর তিনি তোমাদের মাঝে ফয়সালা করবেন। মুয়াসসার রাখে দ্বিতীয়টির সঙ্গে: তাদের খাতিরে কাফিরদের সঙ্গে বন্ধুত্ব করলে আত্মীয় বা সন্তান কাজে আসবে না, কিয়ামতের দিন আল্লাহ তোমাদের মাঝে পার্থক্য করে দেবেন। বাগাভী ইয়াওমাল কিয়ামাতি ইয়াফসিলু বাইনাকুম একসঙ্গে একটি অংশ হিসেবে উদ্ধৃত করেন। আর তাবারী তাঁর ব্যাখ্যার দুই অংশেই দিনটির উল্লেখ করেন। যেভাবেই পড়া হোক, অর্থ ঠিক থাকে। এখানে কোনো একটিকে চূড়ান্ত বলা হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Each Sent to His Abode",
+          "bn": "যার যার ঠিকানায়"
+        },
+        "p": [
+          {
+            "en": "Yafsilu baynakum: He will separate between you. Four of the commentaries give the separating the same content. At-Tabari: your Lord, O believers, will separate between you on the Day of Resurrection by admitting the people of obedience to Him into the Garden, and the people of disobedience to Him and disbelief in Him into the Fire. The Muyassar and al-Baghawi say the people of His obedience enter the Garden and the people of His disobedience the Fire. Al-Qurtubi names the two groups as the believers and the disbelievers.",
+            "bn": "ইয়াফসিলু বাইনাকুম: তিনি তোমাদের মাঝে ফয়সালা করবেন, আলাদা করে দেবেন। চারটি তাফসীর এই আলাদা করার একই ব্যাখ্যা দেয়। তাবারী বলেন, হে ঈমানদারগণ, কিয়ামতের দিন তোমাদের রব তোমাদের মাঝে এভাবে পার্থক্য করবেন: যারা তাঁর আনুগত্য করেছে তাদের জান্নাতে দেবেন, আর যারা তাঁর নাফরমানি ও কুফরি করেছে তাদের জাহান্নামে। মুয়াসসার আর বাগাভীর কথাও এক: তাঁর আনুগত্যকারীরা জান্নাতে যাবে, তাঁর নাফরমানরা জাহান্নামে। কুরতুবী দুই দলের নাম দেন মুমিন আর কাফির।"
+          },
+          {
+            "en": "The verb answers the plea before it. Kinship had pulled a believer towards the enemy, and the verse shows the Day on which kinship itself comes apart, each person placed by what he did rather than by whom he belonged to. Ma'arif al-Qur'an says it in its own words: all relations on that day will come to an end; parents will flee from their children, and children from their parents. The family one disobeyed Allah to keep will not be standing beside one when the separating is done.",
+            "bn": "ক্রিয়াটি আগের অজুহাতের জবাব দেয়। আত্মীয়তা একজন ঈমানদারকে শত্রুর দিকে টেনেছিল। আর আয়াত দেখায় সেই দিন, যেদিন আত্মীয়তা নিজেই ছিঁড়ে যাবে। কে কার লোক, তা দিয়ে নয়, প্রত্যেকের জায়গা ঠিক হবে সে কী করেছে তা দিয়ে। মাআরিফুল কুরআন নিজের ভাষায় বলে, সেদিন সব সম্পর্ক শেষ হয়ে যাবে। বাবা-মা সন্তানের কাছ থেকে পালাবে, সন্তান পালাবে বাবা-মায়ের কাছ থেকে। যে পরিবারকে ধরে রাখতে আল্লাহর নাফরমানি করা হয়েছিল, ফয়সালার সময় তারা পাশে থাকবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Yafsilu Is Read",
+          "bn": "ইয়াফসিলু কীভাবে পড়া হয়"
+        },
+        "p": [
+          {
+            "en": "The verb itself has several readings, and at-Tabari lists four. Most readers of Madinah, Makkah and Basrah read yufsalu, passive and light: it will be separated between you. Most readers of Kufah except 'Asim read yufassilu, active with a doubled sad. 'Asim read yafsilu, active and light: He will separate. Some readers of Syria read yufassalu, passive and doubled. At-Tabari judges the readings close in meaning and sound in grammar, so whichever of them a reciter reads, he is right.",
+            "bn": "ক্রিয়াটি নিজেও একাধিকভাবে পড়া হয়, আর তাবারী চারটি পাঠের কথা বলেন। মদীনা, মক্কা ও বসরার অধিকাংশ কারী পড়েছেন ইউফসালু, কর্মবাচ্যে, সাদ হালকা: তোমাদের মাঝে আলাদা করা হবে। আসিম ছাড়া কুফার অধিকাংশ কারী পড়েছেন ইউফাসসিলু, কর্তৃবাচ্যে, সাদে তাশদীদ দিয়ে। আসিম পড়েছেন ইয়াফসিলু, কর্তৃবাচ্যে, হালকা: তিনি আলাদা করবেন। সিরিয়ার কিছু কারী পড়েছেন ইউফাসসালু, কর্মবাচ্যে, তাশদীদসহ। তাবারীর রায়, পাঠগুলোর অর্থ কাছাকাছি, ব্যাকরণেও সবগুলো শুদ্ধ। তাই কারী যেটাই পড়ুন, ঠিক পড়েছেন।"
+          },
+          {
+            "en": "Al-Baghawi gives the same forms by the readers' names. 'Asim and Ya'qub read yafsilu; Hamza and al-Kisa'i read yufassilu; Ibn 'Amir reads yufassalu; the rest read yufsalu. The mushaf text shown above has yafsilu, the form all three lists give for 'Asim. Al-Qurtubi counts seven readings and notes that Abu 'Ubayd chose yufsalu. His extra forms lie outside al-Baghawi's list and are his reports alone: nufassilu with a nun from Talhah and an-Nakha'i, a lighter nun form from 'Alqamah, and yufsilu from Qatadah and Abu Haywah.",
+            "bn": "বাগাভী একই পাঠগুলো কারীদের নাম ধরে বলেন। আসিম ও ইয়াকূব পড়েছেন ইয়াফসিলু, হামযা ও কিসাঈ ইউফাসসিলু, ইবন আমির ইউফাসসালু, আর বাকিরা ইউফসালু। উপরে দেওয়া মুসহাফের পাঠ ইয়াফসিলু, তিনটি তালিকাতেই যা আসিমের পাঠ। কুরতুবী সাতটি পাঠ গোনেন এবং জানান, আবু উবাইদ ইউফসালু বেছে নিয়েছিলেন। তাঁর বাড়তি পাঠগুলো বাগাভীর তালিকার বাইরে, এগুলো শুধু তাঁরই বর্ণনা। নূন দিয়ে নুফাসসিলু, তালহা ও নাখাঈ থেকে। নূনসহ হালকা একটি রূপ, আলকামা থেকে। আর ইউফসিলু, কাতাদা ও আবু হাইওয়া থেকে।"
+          },
+          {
+            "en": "Al-Qurtubi also gives the reasoning behind each choice. Those who read it light have in view wa huwa khayru l-fasilin, and He is the best of those who judge between (6:57), and inna yawma l-fasl, the Day of Separation, the phrase that opens 44:40 and 78:17. Those who double it see an act many times repeated, one separation after another. The passive leaves the doer unnamed because He is known; the active returns the verb to Allah; and the nun speaks in the plural of majesty.",
+            "bn": "প্রতিটি পাঠের পেছনের যুক্তিও কুরতুবী দেন। যাঁরা হালকা পড়েন, তাঁদের সামনে আছে ওয়া হুয়া খাইরুল ফাসিলীন, তিনিই শ্রেষ্ঠ ফয়সালাকারী (৬:৫৭)। আরও আছে ইন্না ইয়াওমাল ফাসল, ফয়সালার দিন, যে শব্দগুচ্ছ দিয়ে ৪৪:৪০ ও ৭৮:১৭ শুরু হয়। যাঁরা তাশদীদ দেন, তাঁরা দেখেন বারবার ঘটে চলা একটি কাজ, একের পর এক আলাদা করা। কর্মবাচ্য কর্তার নাম নেয় না, কারণ কর্তা জানা। কর্তৃবাচ্য ক্রিয়াটিকে আল্লাহর দিকে ফেরায়। আর নূন সম্মানসূচক বহুবচনে কথা বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seen, Then Requited",
+          "bn": "দেখা, তারপর প্রতিদান"
+        },
+        "p": [
+          {
+            "en": "Wallahu bima ta'maluna basir: and Allah sees what you do. At-Tabari expands it: Allah has knowledge and sight of your deeds, O people; nothing of them is hidden from Him, He encompasses them all, and He will requite you for them, good with good and evil with evil, so fear Allah for your own selves and beware of Him. The Muyassar adds words to deeds: nothing of your sayings or your actions is hidden from Him. Ma'arif al-Qur'an: no secret will ever remain hidden from Allah.",
+            "bn": "ওয়াল্লাহু বিমা তা'মালূনা বাসীর: তোমরা যা করো, আল্লাহ তা দেখেন। তাবারী কথাটা খুলে বলেন। হে মানুষ, তোমাদের আমল সম্পর্কে আল্লাহ জানেন ও দেখেন। এর কিছুই তাঁর কাছে গোপন নয়, সবই তাঁর আয়ত্তে। তিনি এর প্রতিদান দেবেন: ভালোর বদলে ভালো, মন্দের বদলে মন্দ। তাই নিজেদের ব্যাপারে আল্লাহকে ভয় করো, তাঁর ব্যাপারে সাবধান থাকো। মুয়াসসার আমলের সঙ্গে কথাও যোগ করে: তোমাদের কথা ও কাজের কিছুই তাঁর কাছে লুকানো নয়। মাআরিফুল কুরআনের ভাষায়, কোনো গোপন কথাই আল্লাহর কাছে গোপন থাকবে না।"
+          },
+          {
+            "en": "As-Sa'di ties the closing words back to the warning: because He sees what you do, He warned you against allying with the disbelievers whose alliance harms you. The ending also echoes 60:1, where Allah says He knows best what they concealed and what they declared. A loyalty kept in secret for a family's sake is not secret from Him who will judge it, and the family it was kept for will not answer for it in the believer's place.",
+            "bn": "সা'দী শেষ কথাটিকে সতর্কবাণীর সঙ্গে জুড়ে দেন। তিনি তোমাদের কাজ দেখেন বলেই সেই কাফিরদের সঙ্গে বন্ধুত্ব করতে নিষেধ করেছেন, যাদের বন্ধুত্ব তোমাদের ক্ষতি করে। আয়াতের শেষটা ৬০:১ আয়াতের কথাও মনে করিয়ে দেয়। সেখানে আল্লাহ বলেছেন, তোমরা যা গোপন করো আর যা প্রকাশ করো, তা তিনি সবচেয়ে ভালো জানেন। পরিবারের খাতিরে গোপনে রাখা আনুগত্য বিচারকের কাছে গোপন নয়। আর যাদের জন্য তা রাখা হয়েছিল, ঈমানদারের বদলে তারা এর জবাব দেবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Even a Prophet's Daughter",
+          "bn": "নবীর মেয়েও নন ব্যতিক্রম"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir's words, even if he is a relative of one of the prophets, have a witness in a sound narration, though not one the commentaries read here attach to this verse. The narration itself sets it at the revealing of 26:214, warn your nearest kinsmen. In it the Prophet ﷺ calls on his tribe, his clan, his aunt and his daughter by name, and tells each that he cannot save them from Allah. It is given below in al-Bukhari's wording, as the English translation renders it.",
+            "bn": "ইবন কাসীরের কথা, সে আত্মীয়তা কোনো নবীর সঙ্গে হলেও, এর সমর্থন মেলে একটি সহীহ বর্ণনায়। তবে এখানে পড়া তাফসীরগুলো সে বর্ণনাকে এ আয়াতের সঙ্গে জোড়েনি। বর্ণনাটি নিজেই জানায়, এটি ২৬:২১৪ আয়াত নাজিলের সময়ের কথা: তোমার নিকটতম আত্মীয়দের সতর্ক করো। তাতে নবী ﷺ নাম ধরে ডাকেন নিজের গোত্র, নিজের বংশ, নিজের ফুফু আর নিজের মেয়েকে। প্রত্যেককে জানান, আল্লাহর কাছ থেকে তিনি তাদের বাঁচাতে পারবেন না। নিচে বুখারীর বর্ণনা দেওয়া হলো।"
+          },
+          {
+            "en": "Narrated Abu Huraira: When Allah revealed the Verse: \"Warn your nearest kinsmen,\" Allah's Messenger (ﷺ) got up and said, \"O people of Quraish (or said similar words)! Buy (i.e. save) yourselves (from the Hellfire) as I cannot save you from Allah's Punishment; O Bani `Abd Manaf! I cannot save you from Allah's Punishment, O Safiya, the Aunt of Allah's Messenger (ﷺ)! I cannot save you from Allah's Punishment; O Fatima bint Muhammad! Ask me anything from my wealth, but I cannot save you from Allah's Punishment.\" (Sahih al-Bukhari 2753)",
+            "bn": "আবু হুরাইরা (রাঃ) বর্ণনা করেন, আল্লাহ যখন নাজিল করলেন, তোমার নিকটতম আত্মীয়দের সতর্ক করো, তখন রাসূলুল্লাহ ﷺ দাঁড়িয়ে বললেন: হে কুরাইশ সম্প্রদায় (অথবা এরকম কোনো শব্দ বললেন)! তোমরা নিজেদের কিনে নাও, আল্লাহর কাছ থেকে আমি তোমাদের কোনো কাজে আসব না। হে আবদু মানাফের বংশধর! আল্লাহর কাছ থেকে আমি তোমাদের কোনো কাজে আসব না। হে রাসূলুল্লাহর ফুফু সাফিয়্যা! আল্লাহর কাছ থেকে আমি তোমার কোনো কাজে আসব না। হে মুহাম্মাদের মেয়ে ফাতিমা! আমার সম্পদ থেকে যা খুশি চেয়ে নাও, আল্লাহর কাছ থেকে আমি তোমার কোনো কাজে আসব না। (সহীহ বুখারী ২৭৫৩, আমাদের অনুবাদ)"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kin Still Owed Their Due",
+          "bn": "আত্মীয়ের হক তবু বহাল"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse addresses believers at a time of open war with the Makkans who had driven them from their homes, about siding with those enemies against their own community. It describes what it describes and licenses nothing against any living person or community, and it gives no warrant for treating today's neighbours, relatives or fellow citizens of another faith as enemies. Nor does it make love of family a fault. The fault it names is disobeying Allah for the family's sake.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি সেই ঈমানদারদের উদ্দেশে, যারা তখন মক্কাবাসীদের সঙ্গে খোলা যুদ্ধে ছিলেন। এই মক্কাবাসীরাই তাঁদের ঘরবাড়ি থেকে বের করে দিয়েছিল। কথা হচ্ছিল নিজেদের লোকদের বিরুদ্ধে সেই শত্রুদের পক্ষ নেওয়া নিয়ে। আয়াতটি যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো অনুমতি দেয় না। অন্য ধর্মের প্রতিবেশী, আত্মীয় বা সহনাগরিককে শত্রু ভাবারও কোনো ভিত্তি দেয় না। পরিবারকে ভালোবাসাকেও দোষ বলে না। আয়াত যে দোষের কথা বলে, তা হলো পরিবারের খাতিরে আল্লাহর নাফরমানি।"
+          },
+          {
+            "en": "The surah itself keeps the door open. The next verses, 60:4 to 60:6, hold up Ibrahim (AS) and those with him as a pattern; 60:7 hopes that Allah may yet place affection between the believers and those they had been at enmity with; and 60:8 says Allah does not forbid kindness and justice towards those who did not fight them over religion. Kinship stays a duty. What 60:3 removes is the idea that a relative can carry a person's account before Allah.",
+            "bn": "সূরাটি নিজেই দরজা খোলা রাখে। পরের আয়াতগুলো, ৬০:৪ থেকে ৬০:৬, ইবরাহীম (আঃ) ও তাঁর সঙ্গীদের আদর্শ হিসেবে সামনে আনে। ৬০:৭ আয়াত আশা জাগায়, যাদের সঙ্গে শত্রুতা ছিল, আল্লাহ হয়তো তাদের আর ঈমানদারদের মাঝে ভালোবাসা তৈরি করে দেবেন। ৬০:৮ আয়াত বলে, দীনের কারণে যারা যুদ্ধ করেনি, তাদের প্রতি সদাচার ও ন্যায়বিচার করতে আল্লাহ নিষেধ করেন না। আত্মীয়তার হক তাই বহাল থাকে। ৬০:৩ আয়াত শুধু এই ধারণাটা সরিয়ে দেয় যে, আল্লাহর সামনে কোনো আত্মীয় অন্যের হিসাবের বোঝা বইতে পারবে।"
+          }
+        ]
+      }
+    ]
+  },
   "60:4": {
     "sections": [
       {

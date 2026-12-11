@@ -56123,6 +56123,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Weigh every voice that urges you to disobey Allah by asking where it will be when the deed must be answered for, and refuse it now.",
     "lessonBn": "আল্লাহর নাফরমানির দিকে যে কণ্ঠই ডাকুক, জিজ্ঞেস করুন জবাবদিহির দিন সে কোথায় থাকবে, আর এখনই তাকে না বলে দিন।"
+  },
+  "60:3": {
+    "reflectionEn": "Never will your relatives or your children benefit you. The verse comes straight after a warning against secret loyalty to people at war with the believers, and it answers the reason a heart gives for such loyalty: I did it for my family. Loving one's family is not the fault here. The fault is bending what Allah asks in order to keep people pleased, as if they could stand in for you on the Day He separates between you. They cannot, and He sees what you do. So I ask what I have quietly traded to keep my own people comfortable, and whether I would still make that trade if I pictured that Day, when each stands with his own deeds.",
+    "reflectionBn": "তোমাদের আত্মীয়-স্বজন আর সন্তানেরা কখনো তোমাদের কোনো উপকারে আসবে না। ঈমানদারদের সঙ্গে যুদ্ধে লিপ্ত লোকদের প্রতি গোপন আনুগত্যের বিরুদ্ধে সতর্কবাণীর ঠিক পরেই আয়াতটি আসে। এমন আনুগত্যের পক্ষে মন যে যুক্তি দেয়, আয়াতটি তারই জবাব: আমি তো পরিবারের জন্যই করেছি। পরিবারকে ভালোবাসা এখানে দোষ নয়। দোষ হলো মানুষকে খুশি রাখতে আল্লাহর হুকুম বাঁকিয়ে ফেলা, যেন যেদিন তিনি সবার মাঝে ফয়সালা করবেন, সেদিন তারা আপনার হয়ে দাঁড়াতে পারবে। পারবে না। আর আপনি যা করেন, তিনি তা দেখেন। তাই নিজেকে জিজ্ঞেস করি, আপনজনদের আরামে রাখতে চুপিচুপি আমি কী বিকিয়ে দিয়েছি? যেদিন প্রত্যেকে নিজের আমল নিয়ে একা দাঁড়াবে, সে দিনের ছবি চোখে ভাসলে কি আমি একই সওদা করতাম?",
+    "pointsEn": [
+      "What have I done, or left undone, to keep a relative pleased that I would not want to explain before Allah?",
+      "When I say it was for my family, is that the whole reason, or a shield for something I wanted anyway?",
+      "If no one will carry my deeds for me on that Day, which of them do I need to set right now?",
+      "How do I keep the ties Allah commands with my relatives without letting those ties decide whom I obey?",
+      "Do I act for my family's sake in private as I would if I remembered, in that moment, that Allah sees it?"
+    ],
+    "pointsBn": [
+      "কোনো আত্মীয়কে খুশি রাখতে আমি এমন কী করেছি, বা কী করা বাদ দিয়েছি, যার কৈফিয়ত আল্লাহর সামনে দিতে আমার ভালো লাগবে না?",
+      "যখন বলি, পরিবারের জন্যই করেছি, সেটাই কি পুরো কারণ? নাকি যা এমনিতেই চাইছিলাম, তার সামনে একটা ঢাল?",
+      "সেদিন কেউ যদি আমার আমলের বোঝা বইতে না আসে, তবে কোন আমলগুলো এখনই শুধরে নেওয়া দরকার?",
+      "আল্লাহ আত্মীয়দের সঙ্গে যে সম্পর্ক রাখতে বলেছেন, তা রক্ষা করেও কীভাবে খেয়াল রাখব, যেন সে সম্পর্কই ঠিক না করে আমি কার হুকুম মানব?",
+      "পরিবারের খাতিরে গোপনে যা করি, তখন যদি মনে থাকত আল্লাহ তা দেখছেন, তবুও কি একই কাজ করতাম?"
+    ],
+    "lessonEn": "Family deserves love and care, but no relative can stand in for you before Allah, so never buy their approval with what He has forbidden.",
+    "lessonBn": "পরিবার ভালোবাসা ও যত্নের হকদার, কিন্তু আল্লাহর সামনে কোনো আত্মীয় আপনার হয়ে দাঁড়াতে পারবে না। তাই তাঁর নিষেধ করা জিনিস দিয়ে কখনো তাদের সন্তুষ্টি কিনবেন না।"
   }
 };
 
