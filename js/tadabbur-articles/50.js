@@ -3127,6 +3127,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "50:42": {
+    "sections": [
+      {
+        "h": {
+          "en": "Seven Words After the Call",
+          "bn": "ডাকের পরের সাতটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Yawma yasma'una as-sayhata bi-l-haqq; dhalika yawmu l-khuruj: the Day they hear the Shout in truth; that is the Day of coming out. The verse has seven Arabic words, split by a pause mark into two sentences. The first says what is heard, and the second names the day. It opens with the same word as 50:41, yawma, on the Day. That verse commanded listening: and listen, on the Day the caller calls from a near place. This one turns from the single caller to the many who hear him.",
+            "bn": "ইয়াওমা ইয়াসমাঊনাস সাইহাতা বিল-হাক্ক, যালিকা ইয়াওমুল খুরূজ: যেদিন তারা সত্যিই সেই প্রচণ্ড আওয়াজ শুনবে, সেটাই বের হওয়ার দিন। আরবিতে শব্দ সাতটি। মাঝখানে একটি ওয়াকফের চিহ্ন আয়াতটিকে দুই বাক্যে ভাগ করেছে। প্রথম বাক্য বলে কী শোনা যাবে, দ্বিতীয়টি দিনটির নাম দেয়। আয়াত শুরু হয়েছে ৫০:৪১ আয়াতের শব্দ দিয়েই, ইয়াওমা, যেদিন। সে আয়াতে শোনার আদেশ এসেছিল: কান পেতে শোন, যেদিন ঘোষণাকারী কাছের এক জায়গা থেকে ডাকবে। এ আয়াতে দৃষ্টি সরে যায় একজন ডাকদাতা থেকে অগণিত শ্রোতার দিকে।"
+          },
+          {
+            "en": "The Muyassar reads the two verses as one sentence: listen, O Messenger, on the Day the angel calls by blowing into the horn from a near place, the Day they hear the shout of resurrection in truth. Who the caller is and where he stands is the business of 50:41. Ma'arif al-Qur'an relays there, through Mazhari, a report from Ibn 'Asakir that names him and his place, with a saying of 'Ikrima and a view it cites from al-Qurtubi. None is graded in the texts consulted, and this article builds nothing on them.",
+            "bn": "মুয়াসসার দুই আয়াতকে এক বাক্যে পড়ে: হে রাসূল, শুনুন, যেদিন ফেরেশতা কাছের এক জায়গা থেকে শিঙ্গায় ফুঁ দিয়ে ডাকবে, যেদিন তারা সত্যিই পুনরুত্থানের আওয়াজ শুনবে। ডাকদাতা কে, কোথায় দাঁড়াবেন, সে আলোচনা ৫০:৪১ আয়াতের। মাআরিফুল কুরআন সেখানে মাযহারীর মাধ্যমে ইবন আসাকিরের একটি বর্ণনা আনে, যাতে তাঁর নাম ও জায়গার কথা আছে। সঙ্গে আছে ইকরিমার একটি উক্তি, আর কুরতুবীর বরাতে আরেকটি মত। যেসব লেখা দেখা হয়েছে, তার কোনোটিতে এগুলোর মান বলা নেই। তাই এ লেখা এগুলোর উপর কিছুই দাঁড় করায় না।"
+          },
+          {
+            "en": "So the movement across the two verses runs from one voice to every ear. The Prophet ﷺ is told to listen now, while listening is still an act he performs. On that Day everyone listens, and no one has to be told. The difference between those two kinds of hearing, the one chosen and the one that simply happens, runs under this whole verse, and the article returns to it at the end.",
+            "bn": "দুই আয়াত মিলে গতিটা তাই একটি কণ্ঠ থেকে সব কানের দিকে। নবী ﷺ-কে বলা হচ্ছে এখনই শুনতে, যখন শোনা এখনো নিজের করা একটি কাজ। সেদিন সবাই শুনবে, কাউকে বলে দিতে হবে না। এ দুই রকম শোনার ফারাক, একটি বেছে নেওয়া আর অন্যটি নিজে থেকেই ঘটে যাওয়া, পুরো আয়াতের নিচ দিয়ে বয়ে চলেছে। লেখার শেষে আবার সে কথায় ফিরব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Naming the Shout",
+          "bn": "আওয়াজটির পরিচয়"
+        },
+        "p": [
+          {
+            "en": "The English translation printed with the verse gives as-sayha as the blast [of the Horn], and the Bengali as a terrible sound. The commentators agree on what this sound is, though each words it a little differently. Ibn Kathir says it means an-nafkha fi s-sur, the blowing in the Horn. At-Tabari calls it sayhat al-ba'th mina l-qubur, the shout of raising from the graves. Al-Qurtubi and the Muyassar both say sayhat al-ba'th, the shout of resurrection.",
+            "bn": "আয়াতের সঙ্গে ছাপা ইংরেজি অনুবাদে আস-সাইহা হলো শিঙ্গার প্রচণ্ড ধ্বনি, আর বাংলা অনুবাদে এক ভয়ংকর ধ্বনি। এ আওয়াজ আসলে কী, সে ব্যাপারে তাফসীরকারেরা একমত, যদিও প্রত্যেকের ভাষা একটু আলাদা। ইবন কাসীর বলেন, এর মানে আন-নাফখা ফিস সূর, শিঙ্গায় ফুঁ। তাবারী বলেন সাইহাতুল বা'স মিনাল কুবূর, কবর থেকে উঠিয়ে আনার আওয়াজ। কুরতুবী আর মুয়াসসার দুজনেই বলেন সাইহাতুল বা'স, পুনরুত্থানের আওয়াজ।"
+          },
+          {
+            "en": "Al-Baghawi adds one word: wa-hiya as-sayha al-akhira, and it is the last shout. As-Sa'di describes how it lands rather than what it is: al-muz'ija al-mahula, alarming and terrifying. Which blowing of the Horn is meant was taken up in the article on 50:20, where the Muyassar, al-Qurtubi and al-Baghawi tie that blowing to the raising of the dead. The readings on this verse point the same way, with at-Tabari's from the graves and al-Baghawi's last, so that discussion is not repeated here.",
+            "bn": "বাগাভী একটি শব্দ যোগ করেন: ওয়া হিয়াস সাইহাতুল আখীরা, এটি শেষ আওয়াজ। সা'দী বলেন আওয়াজটি কেমন লাগবে, কী তা নয়: আল-মুযইজা আল-মাহূলা, অস্থির করে দেওয়া, আতঙ্কে ভরা। শিঙ্গার কোন ফুঁ এখানে উদ্দেশ্য, সে আলোচনা ৫০:২০ আয়াতের লেখায় হয়ে গেছে। সেখানে মুয়াসসার, কুরতুবী ও বাগাভী ফুঁটিকে মৃতদের উঠিয়ে আনার সঙ্গে যুক্ত করেছেন। এ আয়াতের ব্যাখ্যাগুলোও একই দিকে ইশারা করে। তাবারী বলেন কবর থেকে, বাগাভী বলেন শেষ। তাই সে আলোচনা এখানে আর ফিরিয়ে আনা হলো না।"
+          },
+          {
+            "en": "On this verse the commentators name the shout's purpose, which is raising, its place in the order, which is last, and its effect on whoever hears it, which is alarm. What it says, if it says anything, is given only in reports attached to 50:41 and to other verses, and those are left aside. The verse tells the listener that the sound will be heard, that it carries the truth, and what follows it.",
+            "bn": "এ আয়াতে তাফসীরকারেরা আওয়াজটির তিনটি দিক বলেন। উদ্দেশ্য: মৃতদের উঠিয়ে আনা। ক্রমে তার জায়গা: সবার শেষে। শ্রোতার উপর প্রভাব: আতঙ্ক। আওয়াজটি কোনো কথা বলবে কি না, বললে কী বলবে, তা এসেছে কেবল ৫০:৪১ ও অন্যান্য আয়াতের সঙ্গে যুক্ত বর্ণনায়। সেগুলো এখানে সরিয়ে রাখা হলো। আয়াত শ্রোতাকে জানায়, আওয়াজটি শোনা যাবে, তা সত্য বয়ে আনবে, আর তারপর কী ঘটবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Creature Within Earshot",
+          "bn": "কোনো সৃষ্টিই বাদ যাবে না"
+        },
+        "p": [
+          {
+            "en": "Yasma'una: they hear. Who are they? The nearest they in the passage are the people of 50:39, whose words the Prophet ﷺ is told to bear with patience, and the same pronoun returns in 50:45: We know best what they say. At-Tabari does not keep it to them. His paraphrase reads yawma yasma'u l-khala'iq, the Day the creatures hear. As-Sa'di says it outright: kullu l-khala'iq, all creatures, hear that shout. The Muyassar and Ibn Kathir leave the pronoun as the verse has it.",
+            "bn": "ইয়াসমাঊন: তারা শুনবে। তারা কারা? এই অংশে সবচেয়ে কাছের তারা হলো ৫০:৩৯ আয়াতের লোকেরা, যাদের কথায় নবী ﷺ-কে ধৈর্য ধরতে বলা হয়েছে। একই সর্বনাম আবার আসে ৫০:৪৫ আয়াতে: তারা যা বলে, আমি তা ভালো করেই জানি। তাবারী সর্বনামটিকে তাদের মধ্যে আটকে রাখেন না। তাঁর ব্যাখ্যা: ইয়াওমা ইয়াসমাউল খালাইক, যেদিন সৃষ্টিকুল শুনবে। সা'দী সরাসরি বলেন: কুল্লুল খালাইক, সব সৃষ্টি সে আওয়াজ শুনবে। মুয়াসসার ও ইবন কাসীর সর্বনামটি আয়াতের মতোই রেখে দেন।"
+          },
+          {
+            "en": "On their reading the hearing has no exceptions. Whoever called the return distant in 50:3 hears it, and so does whoever waited for it all his life. The verb asks nothing of the hearer, neither attention, nor intention, nor a heart that is present. On that Day hearing is simply what happens to everyone. This point is the article's own, drawn from setting the verse beside the others in the passage, and the last section takes it up again.",
+            "bn": "তাঁদের ব্যাখ্যায় এ শোনার কোনো ব্যতিক্রম নেই। ৫০:৩ আয়াতে যে ফিরে আসাকে বহু দূরের কথা বলেছিল, সেও শুনবে। আর যে সারা জীবন এর অপেক্ষায় ছিল, সেও শুনবে। ক্রিয়াটি শ্রোতার কাছে কিছুই চায় না। মনোযোগ না, নিয়ত না, হাজির দিলও না। সেদিন শোনাটা সবার সঙ্গে এমনিই ঘটে যাবে। কথাটা এ লেখার নিজের, এই অংশের অন্য আয়াতগুলোর পাশে আয়াতটিকে রেখে পাওয়া। শেষ অংশে আবার এর কাছে ফিরব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Truth Confirmed, or a Summons",
+          "bn": "সত্যের প্রমাণ, নাকি তলব"
+        },
+        "p": [
+          {
+            "en": "Bi-l-haqq, in truth or with the truth, is read in three ways in the texts consulted. Ibn Kathir says the blowing comes bi-l-haqqi lladhi kana aktharuhum fihi yamtarun, with the truth about which most of them used to argue in doubt. The abridged English edition renders it the truth that most of them discounted and denied. On his reading the haqq is a content: the raising itself, which they disputed, now arriving as a fact no one can dispute.",
+            "bn": "বিল-হাক্ক, সত্যিই বা সত্য নিয়ে। যেসব লেখা দেখা হয়েছে, তাতে এর তিনটি পাঠ আছে। ইবন কাসীর বলেন, শিঙ্গার ফুঁ আসবে বিল-হাক্কিল্লাযী কানা আকসারুহুম ফীহি ইয়ামতারূন, সেই সত্য নিয়ে, যা নিয়ে তাদের বেশিরভাগ সন্দেহে তর্ক করত। তাঁর সংক্ষিপ্ত ইংরেজি সংস্করণে আছে: যে সত্যকে তাদের বেশিরভাগ উড়িয়ে দিয়েছিল আর অস্বীকার করেছিল। তাঁর পাঠে হাক্ক একটি বিষয়বস্তু। পুনরুত্থান নিজেই, যা নিয়ে তারা বিতর্ক করত, এবার এমন বাস্তব হয়ে আসছে, যা নিয়ে আর কেউ বিতর্ক করতে পারবে না।"
+          },
+          {
+            "en": "The Muyassar and as-Sa'di share one phrase: bi-l-haqqi lladhi la shakka fihi wa-la mtira', with the truth in which there is no doubt and no wavering. They use the root Ibn Kathir uses, m-r-y, but turn it around. He speaks of people who doubted; they speak of a truth that leaves no room for doubt. At-Tabari reads the words differently again: bi-l-haqq, ya'ni bi-l-amri bi-l-ijabati lillahi ila mawqifi l-hisab, meaning with the command to answer Allah and come to the place of reckoning.",
+            "bn": "মুয়াসসার ও সা'দীর ভাষা একই: বিল-হাক্কিল্লাযী লা শাক্কা ফীহি ওয়া লামতিরা, এমন সত্য নিয়ে, যাতে কোনো সন্দেহ নেই, কোনো দোদুল্যমানতাও নেই। ইবন কাসীর যে ধাতু ব্যবহার করেছেন, ম-র-ই, তাঁরাও সেটিই ব্যবহার করেন, তবে উল্টো দিক থেকে। ইবন কাসীর বলেন সন্দেহকারী মানুষের কথা। তাঁরা বলেন এমন সত্যের কথা, যেখানে সন্দেহের জায়গাই নেই। তাবারী আবার অন্যভাবে পড়েন: বিল-হাক্ক, ইয়া'নী বিল-আমরি বিল-ইজাবাতি লিল্লাহি ইলা মাওকিফিল হিসাব। অর্থাৎ আল্লাহর ডাকে সাড়া দিয়ে হিসাবের জায়গায় হাজির হওয়ার আদেশ নিয়ে।"
+          },
+          {
+            "en": "So for Ibn Kathir, the Muyassar and as-Sa'di, the haqq is what the shout confirms; for at-Tabari it is what the shout commands. None of the texts sets one reading against the other, and they need not cancel out, but they are different readings and the article keeps both without choosing. One caution belongs here. Ibn Kathir's most of them are people who denied the raising. The verse describes what it describes, and it licenses nothing against any living person or community.",
+            "bn": "তাহলে ইবন কাসীর, মুয়াসসার ও সা'দীর কাছে হাক্ক হলো সেই সত্য, যা আওয়াজটি প্রমাণ করে দেয়। আর তাবারীর কাছে তা আওয়াজটির দেওয়া আদেশ। কোনো লেখাই এক পাঠকে অন্য পাঠের বিপরীতে দাঁড় করায়নি। দুটি একে অন্যকে বাতিলও করে না। তবু পাঠ দুটি আলাদা, আর এ লেখা কোনোটিকে বেছে না নিয়ে দুটিই রাখে। একটি সতর্কতা এখানে দরকার। ইবন কাসীরের তাদের বেশিরভাগ বলতে বোঝায় পুনরুত্থান অস্বীকারকারীদের। আয়াত যা বর্ণনা করে, তা-ই বর্ণনা করে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো অনুমতি দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bi-l-Haqq Three Times in Qaf",
+          "bn": "সূরা কাফে তিনবার বিল-হাক্ক"
+        },
+        "p": [
+          {
+            "en": "The phrase bi-l-haqq occurs three times in Surah Qaf. In 50:5 they denied the truth, kadhdhabu bi-l-haqqi, when it came to them, and so they are in a confused state. In 50:19 the stupor of death comes bi-l-haqq. Here the Shout is heard bi-l-haqq. Read in order, the truth is first offered and refused, then arrives at each person's death, then is heard by everyone at once. This line is the article's own reading of the surah's text; none of the commentaries consulted draws it.",
+            "bn": "সূরা কাফে বিল-হাক্ক কথাটি এসেছে তিনবার। ৫০:৫ আয়াতে: তাদের কাছে সত্য আসার পর তারা তা অস্বীকার করল, কাযযাবূ বিল-হাক্ক, ফলে তারা এক বিভ্রান্ত অবস্থায় পড়ে আছে। ৫০:১৯ আয়াতে মৃত্যুর ঘোর আসে বিল-হাক্ক। আর এখানে প্রচণ্ড আওয়াজটি শোনা যায় বিল-হাক্ক। ক্রম ধরে পড়লে দেখা যায়, সত্য প্রথমে সামনে আনা হয় আর ফিরিয়ে দেওয়া হয়। তারপর তা প্রত্যেকের মৃত্যুর সময় এসে হাজির হয়। শেষে সবাই একসঙ্গে তা শোনে। এ ধারা সূরার ভাষা থেকে এ লেখার নিজের পাঠ। যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটি এ কথা বলেনি।"
+          },
+          {
+            "en": "Ibn Kathir's gloss fits that line without saying so. The truth most of them doubted, in his wording, is the truth the surah's opening records them refusing, when the disbelievers called a warner from among themselves a strange thing (50:2) and the return distant (50:3). The article on 50:44 sets that distant return beside the easy gathering. The point here is narrower: what was refused as a claim comes back as a sound, and a sound cannot be argued with.",
+            "bn": "ইবন কাসীরের ব্যাখ্যা এ ধারার সঙ্গে মিলে যায়, যদিও তিনি নিজে তা বলেননি। তাঁর ভাষায় যে সত্য নিয়ে তাদের বেশিরভাগ সন্দেহ করত, সূরার শুরুতেই তাদের সে সত্য ফিরিয়ে দেওয়ার কথা আছে। ৫০:২ আয়াতে কাফিররা নিজেদের মধ্য থেকে আসা সতর্ককারীকে বলেছিল আজব ব্যাপার। ৫০:৩ আয়াতে ফিরে আসাকে বলেছিল বহু দূরের কথা। ৫০:৪৪ আয়াতের লেখা সেই দূরের ফেরাকে সহজ সমাবেশের পাশে রেখেছে। এখানকার কথাটা আরও ছোট। যে সত্যকে দাবি বলে ফিরিয়ে দেওয়া হয়েছিল, তা ফিরে আসে আওয়াজ হয়ে। আর আওয়াজের সঙ্গে তর্ক চলে না।"
+          },
+          {
+            "en": "The exact words as-sayhatu bi-l-haqq occur in one other place in the Qur'an, 23:41: so the Shout seized them in truth, and We made them as stubble. There the words end one people; here they raise all people. Other verses also name the Shout that seized earlier peoples, such as 11:67 and 15:83. These are the Qur'an's accounts of what befell those it names, the comparison is this article's own, and neither licenses anything against any living person or community.",
+            "bn": "আস-সাইহাতু বিল-হাক্ক, হুবহু এই শব্দগুলো কুরআনে আর মাত্র একটি জায়গায় আছে, ২৩:৪১ আয়াতে: অতঃপর সত্যিই এক প্রচণ্ড আওয়াজ তাদের পাকড়াও করল, আর আমি তাদের খড়কুটোর মতো করে দিলাম। সেখানে এ শব্দগুলো এক জাতিকে শেষ করে দেয়। এখানে তা সব মানুষকে উঠিয়ে আনে। আরও কিছু আয়াতে আগের জাতিদের পাকড়াও করা আওয়াজের কথা আছে, যেমন ১১:৬৭ ও ১৫:৮৩। এগুলো কুরআনের বিবরণ, যাদের নাম সে নিয়েছে তাদের কী হয়েছিল তার বিবরণ। তুলনাটা এ লেখার নিজের। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এর কোনোটিই কোনো অনুমতি দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Out of the Graves, Toward Reckoning",
+          "bn": "কবর থেকে বেরিয়ে হিসাবের পথে"
+        },
+        "p": [
+          {
+            "en": "Dhalika yawmu l-khuruj: that is the Day of coming out. Every commentary consulted says from where. Ibn Kathir: mina l-ajdath, from the tombs. At-Tabari: yawmu khuruji ahli l-qubur min quburihim, the Day the people of the graves come out of their graves, and the Muyassar repeats his words exactly. Al-Baghawi and as-Sa'di say mina l-qubur, from the graves. The day takes its name from one movement, made by everyone who has ever been buried.",
+            "bn": "যালিকা ইয়াওমুল খুরূজ: সেটাই বের হওয়ার দিন। কোথা থেকে বের হওয়া, যেসব তাফসীর দেখা হয়েছে তার প্রতিটি তা বলে দেয়। ইবন কাসীর: মিনাল আজদাস, সমাধি থেকে। তাবারী: ইয়াওমু খুরূজি আহলিল কুবূরি মিন কুবূরিহিম, যেদিন কবরবাসীরা নিজেদের কবর থেকে বের হবে। মুয়াসসার হুবহু তাঁর কথাই বলে। বাগাভী ও সা'দী বলেন মিনাল কুবূর, কবর থেকে। দিনটির নাম এসেছে একটিমাত্র গতি থেকে, যা করবে কবরে রাখা প্রতিটি মানুষ।"
+          },
+          {
+            "en": "Al-Qurtubi gives that plain sense too, the Day of coming out of the graves, but first adds a sentence: wa-ma'na l-khuruji l-ijtima'u ila l-hisab, and the meaning of the coming out is the gathering to the reckoning. On his reading the word looks past the moment of leaving the ground to where people are headed. As-Sa'di adds a different note: the coming out is alladhi nfarada bihi l-qadiru 'ala kulli shay', a work that He who has power over everything does alone. Neither addition contradicts the others.",
+            "bn": "কুরতুবীও সহজ অর্থটা দেন, কবর থেকে বের হওয়ার দিন। তবে তার আগে একটি বাক্য যোগ করেন: ওয়া মা'নাল খুরূজিল ইজতিমাউ ইলাল হিসাব, বের হওয়ার মানে হিসাবের জন্য একত্র হওয়া। তাঁর পাঠে শব্দটি মাটি ছেড়ে ওঠার মুহূর্ত পেরিয়ে দেখে, মানুষ কোথায় যাচ্ছে। সা'দী যোগ করেন অন্য একটি দিক: এই বের করে আনা এমন কাজ, আল্লাযী ইনফারাদা বিহিল কাদিরু আলা কুল্লি শাই, যা সর্বশক্তিমান একাই করেন। দুটি সংযোজনের কোনোটিই অন্যদের কথার বিরোধী নয়।"
+          },
+          {
+            "en": "As-Sa'di's phrase leans on what comes next. Verse 50:43 says it is We who give life and cause death, and to Us is the destination, and 50:44 calls the gathering easy for Us; both have their own discussion. The surah prepared the word earlier too: in 50:11 rain revives a dead land, and kadhalika l-khuruj, thus is the coming out. The article on 50:44 traced that thread, and 50:34's article set this day beside the two other days Qaf names.",
+            "bn": "সা'দীর কথা ভর দেয় পরের আয়াতগুলোর উপর। ৫০:৪৩ আয়াত বলে, আমিই জীবন দিই, আমিই মৃত্যু দিই, আর আমার কাছেই ফিরে আসা। ৫০:৪৪ আয়াত এই সমাবেশকে বলে আমার জন্য সহজ। দুটিরই আলাদা আলোচনা আছে। সূরা এ শব্দের জন্য আগেই জমি তৈরি করেছে। ৫০:১১ আয়াতে বৃষ্টি মৃত জমিকে জীবিত করে, তারপর: কাযালিকাল খুরূজ, এভাবেই হবে বের হওয়া। ৫০:৪৪ আয়াতের লেখা এ সূত্র ধরে এগিয়েছে। আর ৫০:৩৪ আয়াতের লেখা এ দিনকে সূরা কাফের নাম দেওয়া অন্য দুই দিনের পাশে রেখেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Shout, Other Surahs",
+          "bn": "অন্য সূরায় একই আওয়াজ"
+        },
+        "p": [
+          {
+            "en": "The Qur'an names this moment elsewhere with the same noun. In 36:53: it will be but one shout, and at once they are all brought present before Us. Al-Qurtubi, commenting on that verse, says that this is the meaning of 50:42, so the link between the two is his, not only the reader's. And 30:25 joins the call to the same verb: then, when He calls you with a single call from the earth, at once you come forth, takhrujun, from the root of khuruj.",
+            "bn": "কুরআন অন্য জায়গাতেও একই শব্দে এ মুহূর্তের কথা বলে। ৩৬:৫৩ আয়াতে: মাত্র একটি প্রচণ্ড আওয়াজ হবে, আর তক্ষুনি তাদের সবাইকে আমার সামনে হাজির করা হবে। কুরতুবী সে আয়াতের ব্যাখ্যায় ৫০:৪২ আয়াত উদ্ধৃত করে বলেন, এ আয়াতের অর্থও এটাই। তাই দুই আয়াতের সংযোগ কেবল পাঠকের মনে আসা কথা নয়, তাঁরও কথা। আর ৩০:২৫ আয়াত ডাকের সঙ্গে একই ক্রিয়া জুড়ে দেয়: তারপর যখন তিনি তোমাদের মাটি থেকে একটি ডাক দেবেন, তক্ষুনি তোমরা বেরিয়ে আসবে, তাখরুজূন। শব্দটি খুরূজের ধাতু থেকেই।"
+          },
+          {
+            "en": "Ibn Kathir, in the English abridgement of his commentary on 50:41 to 50:45, cites two more verses for the answer that follows the call: 54:8, hastening towards the caller, and 17:52, the Day He calls you and you respond with His praise. Both belong to the hastening of 50:44. None of the commentaries consulted attaches a hadith to this verse. The narration through Anas that Ibn Kathir gives in the same passage stands on 50:44, and is discussed in that verse's article.",
+            "bn": "ইবন কাসীরের তাফসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে ৫০:৪১ থেকে ৫০:৪৫ আয়াতের আলোচনায় ডাকের পরের সাড়া নিয়ে আরও দুটি আয়াত এসেছে। ৫৪:৮, তারা আহ্বানকারীর দিকে ছুটে আসবে। আর ১৭:৫২, যেদিন তিনি তোমাদের ডাকবেন আর তোমরা তাঁর প্রশংসা করতে করতে সাড়া দেবে। দুটিই ৫০:৪৪ আয়াতের ছুটে চলার প্রসঙ্গ। যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে কোনো হাদিস যুক্ত করেনি। ইবন কাসীর একই আলোচনায় আনাস (রাঃ)-এর সূত্রে যে বর্ণনা আনেন, তা ৫০:৪৪ আয়াতের, আর সে আয়াতের লেখায় তার আলোচনা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Listening While It Is Still Chosen",
+          "bn": "শোনা যখন এখনো নিজের হাতে"
+        },
+        "p": [
+          {
+            "en": "Three words from the root of hearing, s-m-', sit within six verses at the close of Qaf. In 50:37 the reminder is for whoever alqa s-sam'a wa-huwa shahid, lends his hearing while present. In 50:41 the Prophet ﷺ is told wa-stami', listen. In 50:42 they all yasma'un, hear. The first two are acts a person chooses; the third is something that happens to everyone. The pairing is this article's own observation from the text, not a commentator's.",
+            "bn": "সূরা কাফের শেষ দিকে ছয়টি আয়াতের ভেতরে শোনার ধাতু স-ম-আ থেকে তিনটি শব্দ এসেছে। ৫০:৩৭ আয়াতে উপদেশ তার জন্য, যে আলকাস সাম'আ ওয়া হুয়া শাহীদ, মন হাজির রেখে কান পেতে শোনে। ৫০:৪১ আয়াতে নবী ﷺ-কে বলা হয়েছে ওয়াসতামি', শোন। আর ৫০:৪২ আয়াতে সবাই ইয়াসমাঊন, শুনবে। প্রথম দুটি মানুষ নিজে বেছে নেয়। তৃতীয়টি সবার সঙ্গে এমনিই ঘটে। এ মিল দেখানোটা সূরার ভাষা থেকে এ লেখার নিজের পর্যবেক্ষণ, কোনো তাফসীরকারের কথা নয়।"
+          },
+          {
+            "en": "That is the practical edge of the verse. The Shout needs no attentive listener. Everything said before it does. A recitation of the Qur'an, a reminder from someone who cares, a warning from the conscience: each can be heard or let pass. The verse does not shame the reader for what was missed. It tells him that a day of hearing without choice is coming, while the days of chosen hearing are still running, and each of them can still be used.",
+            "bn": "আয়াতের ব্যবহারিক শিক্ষাটা এখানেই। সেই আওয়াজের জন্য মনোযোগী শ্রোতা লাগবে না। কিন্তু তার আগে যা কিছু বলা হয়, সবকিছুর জন্য লাগে। কুরআনের তিলাওয়াত, শুভাকাঙ্ক্ষী কারও নসিহত, নিজের বিবেকের সতর্ক করা, প্রতিটিই শোনা যায়, আবার পাশ কাটিয়েও যাওয়া যায়। যা শোনা হয়নি, তার জন্য আয়াত পাঠককে লজ্জা দেয় না। শুধু জানিয়ে দেয়, এমন এক দিন আসছে, যেদিন শোনা আর ইচ্ছার উপর থাকবে না। আর বেছে নিয়ে শোনার দিনগুলো এখনো চলছে, তার প্রতিটি এখনো কাজে লাগানো যায়।"
+          },
+          {
+            "en": "So the verse asks for one small habit. Before reading or hearing the Qur'an, take a moment to be present, as 50:37 puts it, rather than merely in the room. And when a truth one has quietly kept at a distance comes to mind, a truth, in the Muyassar's words, with no doubt in it, treat it now as what it will be then. The Shout will settle every question at once. The listener today can settle some of them first.",
+            "bn": "তাই আয়াত একটি ছোট অভ্যাস চায়। কুরআন পড়া বা শোনার আগে এক মুহূর্ত থেমে মনকে হাজির করুন, যেমন ৫০:৩৭ আয়াত বলে, শুধু শরীরটা ঘরে বসিয়ে রাখবেন না। আর যে সত্যকে চুপচাপ দূরে সরিয়ে রেখেছেন, তা মনে এলে, মুয়াসসারের ভাষায় যে সত্যে কোনো সন্দেহ নেই, সেদিন তা যা হবে, আজই তাকে তা-ই ধরে নিন। সেই আওয়াজ একসঙ্গে সব প্রশ্নের মীমাংসা করে দেবে। আজকের শ্রোতা তার আগেই কিছু প্রশ্নের মীমাংসা নিজে করে নিতে পারেন।"
+          }
+        ]
+      }
+    ]
+  },
   "50:44": {
     "sections": [
       {

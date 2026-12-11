@@ -54749,6 +54749,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Enjoy what Allah gives as His gift, count every harm you are spared as a gift too, and keep your hope of the Garden tied to what you do now.",
     "lessonBn": "আল্লাহ যা দেন তা তাঁর দান জেনে উপভোগ করুন, যে ক্ষতি থেকে বেঁচে যান তাকেও দান বলে গুনুন, আর জান্নাতের আশাকে বেঁধে রাখুন আজকের আমলের সঙ্গে।"
+  },
+  "50:42": {
+    "reflectionEn": "One verse earlier the Prophet ﷺ is told to listen for a Day. Here is what that Day sounds like: a single shout, heard by everyone, in truth, and then the graves let go of the dead. Nobody will need persuading to hear it. The busy, the distracted and the long dead will hear it alike. That is the strange mercy of the verse. It describes the one sound no one can ignore, while I can still choose to listen to the sounds I ignore every day: the Qur'an recited at dawn, a reminder from a friend, a conscience clearing its throat. What I refuse to hear now, I will hear then without being asked.",
+    "reflectionBn": "এক আয়াত আগে নবী ﷺ-কে বলা হয়েছে একটি দিনের জন্য কান পেতে থাকতে। এ আয়াত জানায়, সেদিন কী শোনা যাবে। একটিমাত্র প্রচণ্ড আওয়াজ, সবাই শুনবে, সত্যিই শুনবে, আর তারপর কবর তার মৃতদের ছেড়ে দেবে। সে আওয়াজ শোনাতে কাউকে বোঝাতে হবে না। ব্যস্ত, অন্যমনস্ক, বহু আগে মরে যাওয়া, সবাই সমানভাবে শুনবে। আয়াতটির ভেতরে এক অদ্ভুত রহমত লুকিয়ে আছে। যে আওয়াজ কেউ এড়াতে পারবে না, সেটির কথা আমাকে শোনানো হচ্ছে এমন সময়ে, যখন রোজ যেসব আওয়াজ এড়িয়ে যাই, সেগুলো শোনার সুযোগ এখনো আমার হাতে। ফজরে তিলাওয়াত, বন্ধুর একটি নসিহত, বিবেকের মৃদু খোঁচা। আজ যা শুনতে চাই না, সেদিন তা না চাইতেই শুনতে হবে।",
+    "pointsEn": [
+      "Which reminder reached me this week and passed by, because nothing made me stop and take it in?",
+      "When I read that is the Day of coming out, do I picture myself among those coming out, or only other people?",
+      "Is there a truth I still treat as doubtful in practice, though I would never say so aloud?",
+      "When I sit with the Qur'an, is my mind present too, or only my body in the room?",
+      "If the call could come at any moment, which one matter would I set right first, and why not today?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে কোন নসিহতটা আমার কানে এসে চলে গেল, কারণ থেমে মন দিয়ে শোনার মতো কিছু ঘটেনি?",
+      "সেটাই বের হওয়ার দিন, এ কথা পড়ার সময় আমি কি নিজেকে কবর থেকে বের হওয়া লোকদের মধ্যে দেখি, নাকি শুধু অন্যদের?",
+      "এমন কোনো সত্য কি আছে, যা মুখে কখনো অস্বীকার করব না, অথচ কাজে এখনো সন্দেহের জিনিস বলেই ধরে রেখেছি?",
+      "কুরআন নিয়ে বসলে আমার মনও কি সেখানে থাকে, নাকি শুধু শরীরটা বসে থাকে ঘরে?",
+      "ডাক যদি যেকোনো মুহূর্তে আসতে পারে, তবে কোন একটা বিষয় আমি সবার আগে ঠিক করে নেব? আর আজই কেন নয়?"
+    ],
+    "lessonEn": "Listen now, by choice, to the reminders you could ignore, because a Day is coming when everyone will hear the one call that no one can ignore.",
+    "lessonBn": "যে নসিহত এড়িয়ে যাওয়া যায়, তা আজ নিজের ইচ্ছায় মন দিয়ে শুনুন। এমন দিন আসছে, যেদিন সবাই সেই ডাক শুনবে, যা কেউ এড়াতে পারবে না।"
   }
 };
 
