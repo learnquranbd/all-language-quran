@@ -311,6 +311,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "64:8": {
+    "sections": [
+      {
+        "h": {
+          "en": "An Oath, Then a Command",
+          "bn": "আগে শপথ, তারপর আদেশ"
+        },
+        "p": [
+          {
+            "en": "Fa-aminu bi-llahi wa rasulihi wa-n-nuri alladhi anzalna: so believe in Allah and His Messenger and the light which We have sent down. The verse opens on the small particle fa, so, and a so always looks back. Directly behind it stands 64:7. Those who disbelieve claimed they would never be raised, and the Prophet ﷺ was told to answer them with an oath: yes, by my Lord, you will surely be raised, then you will surely be told what you did, and that is easy for Allah. The command in this verse is built on that oath.",
+            "bn": "ফাআমিনূ বিল্লাহি ওয়া রাসূলিহী ওয়ান নূরিল্লাযী আনযালনা: কাজেই তোমরা ঈমান আনো আল্লাহ, তাঁর রসূল আর সেই নূরের প্রতি, যা আমি নাযিল করেছি। আয়াতের শুরুতেই ছোট্ট অব্যয় 'ফা', মানে 'কাজেই'। এ শব্দ সবসময় পেছনে তাকায়। ঠিক পেছনে আছে ৬৪:৭ আয়াত। কাফিররা দাবি করেছিল, তাদের আর কখনো জীবিত করে ওঠানো হবে না। নবী ﷺ-কে বলা হলো শপথ করে জবাব দিতে: হ্যাঁ, আমার রবের শপথ, তোমাদের অবশ্যই ওঠানো হবে, তারপর তোমরা কী করেছ তা অবশ্যই জানানো হবে, আর আল্লাহর জন্য এ কাজ সহজ। এ আয়াতের আদেশ দাঁড়িয়ে আছে সেই শপথের উপর।"
+          },
+          {
+            "en": "Ibn Kathir, in the abridged English edition of his commentary, counts 64:7 as the third verse in which Allah orders His Messenger to swear by his Lord that the Resurrection will come; the other two are 10:53 and 34:3. That oath is the ground on which this verse stands. Having heard it, the listener is not left to admire a strong answer to an old denial. The very next words tell him what to do with it: believe. The oath settles the question, and the command asks for a response.",
+            "bn": "ইবন কাসীরের তাফসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ বলে, ৬৪:৭ হলো সেই তৃতীয় আয়াত, যেখানে আল্লাহ তাঁর রসূলকে আদেশ দিয়েছেন রবের নামে শপথ করে বলতে যে পুনরুত্থান ঘটবেই। অন্য দুটি হলো ১০:৫৩ আর ৩৪:৩। এ আয়াত দাঁড়িয়ে আছে সেই শপথের ভিতের উপর। শপথ শোনার পর শ্রোতাকে শুধু একটা জোরালো জবাবের তারিফ করার জন্য ছেড়ে দেওয়া হয়নি। ঠিক পরের কথাতেই তাকে বলা হচ্ছে এখন কী করতে হবে: ঈমান আনো। শপথ প্রশ্নের মীমাংসা করে দিল, আর আদেশ চাইছে সাড়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Addressed to the Deniers",
+          "bn": "অস্বীকারকারীদের প্রতি ডাক"
+        },
+        "p": [
+          {
+            "en": "At-Tabari names the addressees outright. He glosses the command as: so affirm Allah and His Messenger, you polytheists who deny the resurrection, and affirm the Messenger's news to you that you will be raised after your death and brought out of your graves after you have decayed. Belief here has a definite content. It is belief in Allah, and it is also belief in the very report the deniers had just rejected. The Muyassar keeps the same address in a short aside: believe in Allah and His Messenger, O polytheists.",
+            "bn": "তাবারী সরাসরি বলে দেন কাদের ডাকা হচ্ছে। তাঁর ব্যাখ্যায় আদেশটা এরকম: হে পুনরুত্থান অস্বীকারকারী মুশরিকরা, আল্লাহ ও তাঁর রসূলকে সত্য বলে মেনে নাও। আর রসূল তোমাদের যে খবর দিয়েছেন, তা-ও মেনে নাও: মৃত্যুর পর তোমাদের ওঠানো হবে, পচে-গলে যাওয়ার পর কবর থেকে বের করে আনা হবে। তাই এখানে ঈমানের একটা নির্দিষ্ট বিষয় আছে। আল্লাহর প্রতি ঈমান তো আছেই, সঙ্গে সেই খবরের প্রতিও, যা অস্বীকারকারীরা এইমাত্র প্রত্যাখ্যান করেছে। মুয়াসসারও ছোট্ট এক টুকরো কথায় একই সম্বোধন রাখে: আল্লাহ ও তাঁর রসূলের প্রতি ঈমান আনো, হে মুশরিকরা।"
+          },
+          {
+            "en": "Al-Qurtubi frames the link as a matter of order: He commanded them to believe after He had made known to them that the Hour would come. As-Sa'di frames it as rescue. Allah mentioned the denial of those who deny the resurrection, he says, and that this denial is what brings on their disbelief in Allah and His signs; then He commanded what protects from ruin and wretchedness, and that is belief in Allah, His Messenger and His Book. One reads the verse as teaching followed by command, the other as danger followed by the way out.",
+            "bn": "কুরতুবী সম্পর্কটা দেখেন ক্রমের দিক থেকে: কিয়ামত আসবেই, এ কথা জানিয়ে দেওয়ার পর আল্লাহ তাদের ঈমানের আদেশ দিলেন। সা'দী দেখেন উদ্ধারের দিক থেকে। তিনি বলেন, পুনরুত্থান অস্বীকারকারীদের অস্বীকারের কথা আল্লাহ উল্লেখ করেছেন, আর এ-ও যে এই অস্বীকারই আল্লাহ ও তাঁর আয়াতের প্রতি তাদের কুফরির কারণ। তারপর তিনি আদেশ দিলেন সেই জিনিসের, যা ধ্বংস আর দুর্ভাগ্য থেকে বাঁচায়: আল্লাহ, তাঁর রসূল আর তাঁর কিতাবের প্রতি ঈমান। একজন আয়াতটি পড়েন জানানোর পরে আদেশ হিসেবে, অন্যজন বিপদের পরে বেরোনোর পথ হিসেবে।"
+          },
+          {
+            "en": "Because the address falls on people who denied the resurrection, one thing should be said plainly. The verse describes their claim, answers it and calls them to believe; it licenses nothing against any living person or community. What it hands the reader is an invitation first spoken to those furthest from it. If the door was opened to them, the reader who already believes has no reason to think it closed to anyone else, and every reason to walk through it again himself.",
+            "bn": "সম্বোধনটা যেহেতু পুনরুত্থান অস্বীকারকারীদের প্রতি, একটা কথা সোজাসুজি বলা দরকার। আয়াতটি তাদের দাবির বর্ণনা দেয়, জবাব দেয়, আর তাদের ঈমানের দিকে ডাকে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এটি দেয় না। পাঠকের হাতে এটি তুলে দেয় এমন এক দাওয়াত, যা প্রথম শোনানো হয়েছিল সবচেয়ে দূরে থাকা মানুষদের। তাদের জন্যই যদি দরজা খোলা হয়ে থাকে, তবে যে পাঠক আগে থেকেই ঈমান এনেছেন, অন্য কারও জন্য দরজা বন্ধ ভাবার কোনো কারণ তাঁর নেই। বরং নিজে আবার সেই দরজা দিয়ে ঢোকার সব কারণই আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Objects of One Verb",
+          "bn": "এক ক্রিয়ার তিন বিষয়"
+        },
+        "p": [
+          {
+            "en": "The verb aminu, believe, takes three objects joined by and: Allah, His Messenger, and the light. As-Sa'di restates them as belief in Allah, His Messenger and His Book, so the third object is the Qur'an under another name. The second object is tied to the first by a possessive, rasulihi, His Messenger; the third is tied to Him by a verb, alladhi anzalna, which We sent down. Neither stands on its own. The Messenger is believed in as His Messenger, and the light as the light He sent.",
+            "bn": "'আমিনূ' (ঈমান আনো) ক্রিয়ার বিষয় তিনটি, 'ওয়া' দিয়ে জোড়া: আল্লাহ, তাঁর রসূল আর নূর। সা'দী তিনটিকে বলেন আল্লাহ, তাঁর রসূল ও তাঁর কিতাবের প্রতি ঈমান। অর্থাৎ তৃতীয়টি অন্য নামে কুরআন। দ্বিতীয়টি প্রথমটির সঙ্গে বাঁধা ছোট্ট 'হী' দিয়ে: রাসূলিহী, তাঁর রসূল। তৃতীয়টি তাঁর সঙ্গে বাঁধা একটি ক্রিয়া দিয়ে: আল্লাযী আনযালনা, যা আমি নাযিল করেছি। কোনোটিই একা দাঁড়িয়ে নেই। রসূলের প্রতি ঈমান মানে তাঁকে আল্লাহর রসূল বলে মানা, আর নূরের প্রতি ঈমান মানে একে আল্লাহর পাঠানো বলে মানা।"
+          },
+          {
+            "en": "The grammar also turns. The first two objects speak of Allah from outside, by name: in Allah, and His Messenger. Then, with the light, the speaker becomes We: the light which We sent down. The same sentence that names Allah from outside ends with Him speaking of His own act. The Book is not offered as a text that happens to be about Allah; it is the thing He Himself says He sent. The surah keeps Allah and the Messenger side by side a few verses on, in 64:12: obey Allah and obey the Messenger.",
+            "bn": "বাক্যের ভঙ্গিও এখানে বদলায়। প্রথম দুটি বিষয়ে আল্লাহর কথা বলা হয়েছে বাইরে থেকে, নাম ধরে: আল্লাহর প্রতি, তাঁর রসূলের প্রতি। তারপর নূরের বেলায় বক্তা নিজেই কথা বলেন: সেই নূর, যা আমি নাযিল করেছি। যে বাক্য আল্লাহর নাম নেয় বাইরে থেকে, সেটিই শেষ হয় তাঁর নিজের মুখে নিজের কাজের কথায়। কিতাবটি তাই আল্লাহ-সম্পর্কিত কোনো লেখা মাত্র নয়। তিনি নিজেই বলছেন, এটি তিনি পাঠিয়েছেন। কয়েক আয়াত পরে ৬৪:১২-তে সূরাটি আল্লাহ ও রসূলকে আবার পাশাপাশি রাখে: আল্লাহর আনুগত্য কর, রসূলের আনুগত্য কর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Book Given the Name Light",
+          "bn": "যে কিতাবের নাম নূর"
+        },
+        "p": [
+          {
+            "en": "On what the light is, the commentaries fetched for this verse speak with one voice. Ibn Kathir, at-Tabari, al-Qurtubi, al-Baghawi and as-Sa'di all say it is the Qur'an, and Ma'arif al-Qur'an says the same. At-Tabari spells out the clause: believe in the light which We sent down, and that is this Qur'an which Allah sent down to His Prophet Muhammad ﷺ. Al-Baghawi says only that it is the Qur'an, and moves on. Where everyone agrees so briefly, there is no dispute to report, only a name to notice.",
+            "bn": "নূর কী, এ প্রশ্নে এ আয়াতের জন্য সংগৃহীত তাফসীরগুলো একই কথা বলে। ইবন কাসীর, তাবারী, কুরতুবী, বাগাভী আর সা'দী সবাই বলেন, এটি কুরআন। মাআরিফুল কুরআনও তা-ই বলে। তাবারী বাক্যাংশটা খুলে বলেন: যে নূর আমি নাযিল করেছি তার প্রতি ঈমান আনো, আর তা হলো এই কুরআন, যা আল্লাহ তাঁর নবী মুহাম্মাদ ﷺ-এর উপর নাযিল করেছেন। বাগাভী শুধু বলেন, তা কুরআন, তারপর এগিয়ে যান। সবাই যখন এত সংক্ষেপে একমত, তখন এখানে বলার মতো কোনো মতভেদ নেই। লক্ষ করার আছে শুধু নামটা।"
+          },
+          {
+            "en": "Al-Qurtubi gives the reason for the name: it is a light by which one is guided out of the darkness of misguidance. As-Sa'di grounds it in the word itself. Light, he says, is the opposite of darkness, and what the Book contains of rulings, laws and reports are lights by which one is guided in the deep darkness of ignorance, and by which one walks in the blackness of a pitch-dark night. The Muyassar, restating the verse, turns its third object into an act: be guided by the Qur'an which He sent down to His Messenger.",
+            "bn": "নামের কারণ কুরতুবী বলেন এভাবে: এটি এমন নূর, যার সাহায্যে মানুষ গোমরাহির অন্ধকার থেকে বেরিয়ে পথ পায়। সা'দী কারণটা খোঁজেন শব্দটির ভেতরেই। তিনি বলেন, নূর অন্ধকারের বিপরীত। কিতাবে যত বিধান, শরীয়ত আর খবর আছে, সবই একেকটি আলো। জাহালতের ঘন অন্ধকারে সেগুলো দিয়ে পথ পাওয়া যায়, নিকষ কালো রাতের আঁধারে সেগুলোর আলোয় হাঁটা যায়। মুয়াসসার আয়াতটি নিজের ভাষায় বলতে গিয়ে তৃতীয় বিষয়টিকে একটি কাজে পরিণত করে: তিনি তাঁর রসূলের উপর যে কুরআন নাযিল করেছেন, তা থেকে হিদায়াত নাও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Shining and Making Things Seen",
+          "bn": "নিজে আলো, অন্যকেও আলোকিত"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an draws out what light does. It fulfils two functions: it is luminous in itself, and it makes other things luminous and bright. The Qur'an, it says, is luminous in itself on account of its miraculous nature, and it illuminates what pleases or displeases Allah, the sacred laws, injunctions and commands, and the realities of the Hereafter, which human beings ought to know. The two functions answer two needs. A reader first needs to know that the Book is true, and then needs to see by it.",
+            "bn": "নূর কী কাজ করে, মাআরিফুল কুরআন তা খুলে দেখায়। আলোর কাজ দুটি: সে নিজে উজ্জ্বল, আর অন্য জিনিসকেও উজ্জ্বল ও স্পষ্ট করে তোলে। মাআরিফুল কুরআনের ভাষায়, কুরআন তার অলৌকিকতার কারণে নিজেই আলোকিত। আর তা আলোকিত করে আল্লাহ কিসে খুশি আর কিসে নারাজ, শরীয়তের বিধান, আদেশ-নিষেধ, আর আখিরাতের সেই বাস্তবতা, যা মানুষের জানা উচিত। দুটি কাজ দুটি প্রয়োজনের জবাব দেয়। পাঠকের প্রথমে জানা দরকার কিতাবটি সত্য, তারপর দরকার তার আলোয় দেখা।"
+          },
+          {
+            "en": "Read beside 64:7, the last item on that list stands out. The deniers' claim was about the Hereafter: they would never be raised. What the verse offers them next is not a further argument to weigh in the dark but a light to see the matter by, and among the things that light shows are the very realities they had denied. The next verse, 64:9, opens on the Day of Gathering, the day the oath of 64:7 promised. The light is named between the oath and the Day it speaks of.",
+            "bn": "৬৪:৭ আয়াতের পাশে রেখে পড়লে তালিকার শেষ বিষয়টি চোখে পড়ে। অস্বীকারকারীদের দাবি ছিল আখিরাত নিয়েই: তাদের আর কখনো ওঠানো হবে না। এরপর আয়াত তাদের সামনে অন্ধকারে বসে মাপার মতো আরেকটা যুক্তি রাখে না। রাখে এমন আলো, যাতে বিষয়টা দেখা যায়। আর সেই আলো যা দেখায়, তার মধ্যে আছে ঠিক সেই বাস্তবতা, যা তারা অস্বীকার করেছিল। পরের আয়াত ৬৪:৯ শুরু হয় একত্র করার দিনের কথা দিয়ে, ৬৪:৭-এর শপথ যে দিনের প্রতিশ্রুতি দিয়েছিল। নূরের উল্লেখ তাই শপথ আর সেই দিনের মাঝখানে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Learning That Loses Its Way",
+          "bn": "পথ হারানো বিদ্যা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di follows his image of light with a strong judgement, and it should be heard as his. Whatever is other than being guided by the Book of Allah, he writes, consists of sciences whose harm is greater than their benefit and whose evil is greater than their good; indeed there is no good or benefit in them, except what agrees with what the messengers brought. The exception is part of the sentence. Quoted without it, the line would say something he did not say.",
+            "bn": "নূরের উপমার পরেই সা'দী একটি কঠোর মন্তব্য করেন, আর সেটিকে তাঁর কথা হিসেবেই শুনতে হবে। তিনি লেখেন, আল্লাহর কিতাব দিয়ে হিদায়াত পাওয়ার বাইরে যা কিছু, সেসব এমন বিদ্যা, যার ক্ষতি উপকারের চেয়ে বেশি, যার মন্দ ভালোর চেয়ে বেশি। বরং তাতে কোনো কল্যাণ বা উপকারই নেই, তবে রসূলগণ যা নিয়ে এসেছেন তার সঙ্গে যা মেলে, সেটুকু ছাড়া। ব্যতিক্রমটুকু বাক্যেরই অংশ। এটুকু বাদ দিয়ে উদ্ধৃত করলে বাক্যটা এমন কথা বলবে, যা তিনি বলেননি।"
+          },
+          {
+            "en": "His sentence is framed around guidance: its subject is whatever stands apart from being guided by the Book. The verse itself says nothing about the sciences. It commands belief in a light. What a reader may take from as-Sa'di without overreaching is the question his line raises: is what I learn being read by that light, or is it being asked to replace it? That question is worth carrying into any study, religious or otherwise, and it is a question for the student before it is a verdict on any subject.",
+            "bn": "তাঁর বাক্যটি হিদায়াতকে ঘিরেই গাঁথা: এর বিষয় হলো আল্লাহর কিতাব দিয়ে হিদায়াত পাওয়ার বাইরে যা কিছু। আয়াতটি নিজে বিদ্যা নিয়ে কিছু বলে না। এটি আদেশ দেয় একটি নূরের প্রতি ঈমানের। সা'দীর কথা থেকে বাড়াবাড়ি না করে পাঠক যা নিতে পারেন, তা হলো তাঁর বাক্যের তোলা প্রশ্নটা: আমি যা শিখছি, তা কি সেই আলোয় পড়ছি, নাকি তাকে দিয়ে সেই আলোর জায়গা নিতে চাইছি? দ্বীনি হোক বা দুনিয়াবি, যেকোনো পড়াশোনায় এ প্রশ্ন সঙ্গে রাখার মতো। কোনো বিষয়ের উপর রায় দেওয়ার আগে এটি শিক্ষার্থীর নিজের কাছে প্রশ্ন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Certainty That Shows in Deeds",
+          "bn": "ইয়াকীন যখন আমলে দেখা দেয়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari glosses aminu with saddiqu, affirm as true. As-Sa'di also says what the command asks for, and his answer goes further. Belief in Allah, His Messenger and His Book, he writes, requires complete conviction and truthful certainty in them, and acting on what that affirmation demands: carrying out the commands and keeping away from the prohibitions. In his reading the verb aminu carries more than assent. It reaches from the heart into the working day, from saying that the Book is a light to walking by it, from accepting the Messenger to following what he brought.",
+            "bn": "তাবারী 'আমিনূ'-র ব্যাখ্যায় বলেন 'সাদ্দিকূ', অর্থাৎ সত্য বলে মেনে নাও। আদেশটা কী চায়, সা'দীও তা বলেন, আর তাঁর জবাব আরও দূর যায়। তাঁর মতে আল্লাহ, তাঁর রসূল ও তাঁর কিতাবের প্রতি ঈমানের দাবি হলো পূর্ণ দৃঢ়তা আর সত্যিকারের ইয়াকীন। সঙ্গে সেই সত্য বলে মেনে নেওয়ার দাবি অনুযায়ী আমল: আদেশ পালন করা, নিষেধ থেকে দূরে থাকা। তাঁর পাঠে 'আমিনূ' ক্রিয়াটি শুধু মৌখিক স্বীকৃতি বহন করে না। তা অন্তর থেকে প্রতিদিনের কাজে গিয়ে পৌঁছায়। কিতাবকে আলো বলা থেকে তার আলোয় হাঁটা পর্যন্ত, রসূলকে মেনে নেওয়া থেকে তিনি যা এনেছেন তার অনুসরণ পর্যন্ত।"
+          },
+          {
+            "en": "The verse's own shape fits his reading. It commands belief, yet its closing line does not say that Allah knows what you believe. It says wa-llahu bima ta'maluna khabir: Allah is Aware of what you do. The word chosen for the end is a word about deeds. A person told to believe in a light is reminded, in the same breath, that what he then does by that light, or does in spite of it, is fully known. Belief is asked first; doing is what the verse leaves ringing in the ear.",
+            "bn": "আয়াতের নিজের গড়নও তাঁর পাঠের সঙ্গে মেলে। আয়াতটি ঈমানের আদেশ দেয়, কিন্তু শেষ বাক্যে বলে না যে তোমরা কী বিশ্বাস কর আল্লাহ তা জানেন। বলে: ওয়াল্লাহু বিমা তা'মালূনা খাবীর, তোমরা যা কর আল্লাহ সে সম্পর্কে পুরোপুরি অবগত। শেষে বেছে নেওয়া শব্দটি কাজের শব্দ। যাকে নূরের প্রতি ঈমান আনতে বলা হলো, একই নিঃশ্বাসে তাকে মনে করিয়ে দেওয়া হলো: সেই আলো মেনে, কিংবা তা উপেক্ষা করে, সে যা-ই করুক, সবই জানা। ঈমান চাওয়া হয়েছে আগে, কিন্তু কানে যে কথাটা বাজতে থাকে, তা কাজের কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not One Deed Slips Past",
+          "bn": "কোনো আমলই আড়ালে নয়"
+        },
+        "p": [
+          {
+            "en": "The commentators gloss khabir closely. At-Tabari: Allah has full awareness of your deeds, you people, encompassing them and counting them all; nothing of them is hidden from Him, and He will recompense you for all of them. Ibn Kathir: nothing of your deeds is hidden from Him. The Muyassar widens the scope slightly: nothing of your deeds or your words is hidden from Him, and He will recompense you for them on the Day of Resurrection. As-Sa'di: so He will recompense you for your deeds, the righteous and the evil.",
+            "bn": "খাবীর শব্দের ব্যাখ্যা তাফসীরকারেরা খুব কাছাকাছি করেন। তাবারী: হে মানুষ, তোমাদের আমল সম্পর্কে আল্লাহ পূর্ণ খবর রাখেন, সবকিছু ঘিরে রেখেছেন, প্রতিটি গুনে রেখেছেন। তার কিছুই তাঁর কাছে গোপন নয়, আর সবকিছুরই তিনি প্রতিদান দেবেন। ইবন কাসীর: তোমাদের কোনো আমলই তাঁর কাছে গোপন থাকে না। মুয়াসসার পরিসর একটু বাড়ায়: তোমাদের কাজ ও কথার কিছুই তাঁর কাছে গোপন নয়, আর কিয়ামতের দিন তিনি এর প্রতিদান দেবেন। সা'দী: তাই তিনি তোমাদের ভালো-মন্দ সব আমলের প্রতিদান দেবেন।"
+          },
+          {
+            "en": "One detail in at-Tabari is worth noticing. He opens the verse with a call to the polytheists who deny the resurrection, but when he reaches the closing line his address becomes you people, ayyuha an-nas. The command was spoken to deniers; the reminder that every deed is counted is, in his gloss, spoken to everyone. The surah had already said in 64:2 that Allah sees what you do; here it says He is aware of it. No commentary fetched for this verse attaches a hadith to it, so none is cited here.",
+            "bn": "তাবারীর ব্যাখ্যায় একটি খুঁটিনাটি লক্ষ করার মতো। আয়াতের শুরুতে তিনি ডাকেন পুনরুত্থান অস্বীকারকারী মুশরিকদের। কিন্তু শেষ বাক্যে পৌঁছে তাঁর সম্বোধন হয়ে যায় 'হে মানুষ' (আইয়ুহান নাস)। আদেশ শোনানো হয়েছিল অস্বীকারকারীদের, কিন্তু প্রতিটি আমল গোনা হচ্ছে, এই স্মরণ তাঁর ব্যাখ্যায় সবার জন্য। সূরাটি ৬৪:২ আয়াতে আগেই বলেছে, তোমরা যা কর আল্লাহ তা দেখেন। এখানে বলছে, তিনি সে সম্পর্কে পুরোপুরি অবগত। এ আয়াতের জন্য সংগৃহীত কোনো তাফসীর এর সঙ্গে কোনো হাদীস যুক্ত করেনি, তাই এখানে কোনো হাদীস উদ্ধৃত হয়নি।"
+          },
+          {
+            "en": "Taken whole, the verse is short: ten Arabic words, a command with three objects and a closing line. Its demand is not short. It asks the reader who has heard that he will be raised and told what he did to believe in the One who will raise him, in the Messenger ﷺ who swore to it, and in the light that shows the way there, and then to live knowing that every deed of that life is in view. The verses that follow describe the Day itself.",
+            "bn": "পুরো আয়াতটা ছোট: দশটি আরবি শব্দ, তিনটি বিষয়সহ একটি আদেশ, আর শেষে একটি বাক্য। কিন্তু এর দাবি ছোট নয়। যে পাঠক শুনেছেন তাঁকে ওঠানো হবে আর তাঁর কাজের খবর দেওয়া হবে, আয়াতটি তাঁকে ঈমান আনতে বলে সেই সত্তার প্রতি, যিনি তাঁকে ওঠাবেন। সেই রসূল ﷺ-এর প্রতি, যিনি এর শপথ করেছেন। আর সেই নূরের প্রতি, যা সেখানে পৌঁছানোর পথ দেখায়। তারপর এমনভাবে বাঁচতে বলে, যেন মনে থাকে, এ জীবনের প্রতিটি কাজই চোখের সামনে। পরের আয়াতগুলো সেই দিনেরই বর্ণনা দেয়।"
+          }
+        ]
+      }
+    ]
+  },
   "64:9": {
     "sections": [
       {

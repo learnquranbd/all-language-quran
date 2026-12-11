@@ -55683,6 +55683,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "After the prayer, go out to earn, serve and learn as a bounty from Allah, and keep remembering Him throughout, for success lies there.",
     "lessonBn": "নামাযের পর আল্লাহর অনুগ্রহ ভেবে রোজগার, সেবা আর শেখার জন্য বেরিয়ে পড়ুন, আর পুরো সময় তাঁকে স্মরণ করতে থাকুন, সাফল্য সেখানেই।"
+  },
+  "64:8": {
+    "reflectionEn": "The verse before this one ends on an oath: yes, by my Lord, you will be raised, then told what you did. This verse begins with so. Because the raising is certain, believe: in Allah, in His Messenger, and in the light He sent down. The Qur'an is called a light here, and a light is not something you only agree with. You walk by it, or you go on stumbling in the dark. Then the closing line: Allah is Aware of what you do. The verse asks for belief first, yet ends on deeds. Do I treat the Qur'an as a light I walk by, or as a book I keep on a shelf? And does what I do this week look like the faith I say I hold?",
+    "reflectionBn": "আগের আয়াত শেষ হয়েছে একটি শপথে: হ্যাঁ, আমার রবের শপথ, তোমাদের অবশ্যই ওঠানো হবে, তারপর জানানো হবে তোমরা কী করেছ। এ আয়াত শুরু হয় 'কাজেই' দিয়ে। ওঠানো যখন নিশ্চিত, তখন ঈমান আনো: আল্লাহর প্রতি, তাঁর রসূলের প্রতি, আর তিনি যে নূর নাযিল করেছেন তার প্রতি। কুরআনকে এখানে নূর বলা হয়েছে। আলোর সঙ্গে শুধু একমত হলে চলে না। হয় তার আলোয় হাঁটতে হয়, নয়তো অন্ধকারে হোঁচট খেতে থাকতে হয়। তারপর ছোট্ট শেষ বাক্য: তোমরা যা কর, আল্লাহ সে সম্পর্কে পুরোপুরি অবগত। আয়াত প্রথমে ঈমান চায়, অথচ শেষ করে আমলের কথায়। কুরআন কি আমার কাছে এমন আলো, যার আলোয় আমি পথ চলি, নাকি তাকের উপর রাখা একটি বই? আর এ সপ্তাহে আমি যা করছি, তা কি আমার মুখে বলা ঈমানের মতো দেখায়?",
+    "pointsEn": [
+      "If I am truly certain that I will be raised and told what I did, what in my plans for this week would change?",
+      "When did I last open the Qur'an to find my way through a real decision, and not only to recite it?",
+      "Which corner of my life have I kept in the dark, where I have not yet let the Book's light reach?",
+      "Does my belief in the Messenger ﷺ show in what I follow, or only in what I say about him?",
+      "Knowing that nothing I do is hidden from Allah, which deed would I quietly stop, and which would I begin?"
+    ],
+    "pointsBn": [
+      "আমাকে ওঠানো হবে আর আমার কাজের খবর জানানো হবে, এ কথায় যদি সত্যিই আমার ইয়াকীন থাকে, তবে এ সপ্তাহের পরিকল্পনায় কী বদলাত?",
+      "শেষ কবে আমি সত্যিকারের কোনো সিদ্ধান্তে পথ খুঁজতে কুরআন খুলেছি, শুধু তিলাওয়াতের জন্য নয়?",
+      "জীবনের কোন কোণটা আমি অন্ধকারে রেখে দিয়েছি, যেখানে কিতাবের আলো এখনো পৌঁছাতে দিইনি?",
+      "রসূল ﷺ-এর প্রতি আমার ঈমান কি আমার অনুসরণে দেখা যায়, নাকি শুধু তাঁর সম্পর্কে আমার কথায়?",
+      "আমার কোনো কাজই আল্লাহর কাছে গোপন নয়, এ কথা জেনে কোন কাজটা আমি চুপচাপ ছেড়ে দেব, আর কোনটা শুরু করব?"
+    ],
+    "lessonEn": "Believe in Allah, His Messenger and the Qur'an He sent down as light, walk by it in your choices, and live knowing He is aware of all you do.",
+    "lessonBn": "আল্লাহ, তাঁর রসূল আর তাঁর নাযিল করা নূর কুরআনের প্রতি ঈমান আনুন, নিজের সিদ্ধান্তে সেই আলোয় পথ চলুন, আর মনে রাখুন, আপনার সব কাজ সম্পর্কে তিনি পুরোপুরি অবগত।"
   }
 };
 
