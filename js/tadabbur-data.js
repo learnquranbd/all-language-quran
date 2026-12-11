@@ -56023,6 +56023,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Give for Allah's sake alone, willingly and without seeking thanks, as a loan He will repay many times over and crown with a noble reward.",
     "lessonBn": "শুধু আল্লাহর সন্তুষ্টির জন্য খুশিমনে দান করুন, কারও শুকরিয়ার আশা না রেখে। এ এমন ঋণ, যা তিনি বহুগুণে ফেরত দেবেন, সঙ্গে দেবেন মর্যাদাপূর্ণ প্রতিদান।"
+  },
+  "59:3": {
+    "reflectionEn": "One small word holds this verse together: lawla, had it not been. Had Allah not written exile for them, something harder would have reached them in this world. So the loss of their homes and the road away from them was the lighter outcome, set by a decree written before the siege began. Then the verse closes the door on any comfort in that: in the Hereafter theirs is the punishment of the Fire. A lighter sentence here is not an acquittal there. I can make the same mistake about myself. When a wrong of mine passes with no visible consequence, do I read the quiet as forgiveness, or as time I have been given to turn back?",
+    "reflectionBn": "পুরো আয়াতটা দাঁড়িয়ে আছে ছোট্ট একটা শব্দের উপর: লাওলা, যদি না হতো। আল্লাহ যদি তাদের জন্য নির্বাসন লিখে না রাখতেন, তবে দুনিয়াতেই এর চেয়ে কঠিন কিছু তাদের উপর নেমে আসত। ঘরবাড়ি হারানো আর সেখান থেকে দূরে চলে যাওয়ার পথ, এটাই ছিল হালকা পরিণতি। অবরোধ শুরুর আগেই সে ফয়সালা লেখা হয়ে ছিল। তারপর আয়াতটি সে স্বস্তির দরজাও বন্ধ করে দেয়: আখিরাতে তাদের জন্য আছে আগুনের শাস্তি। এখানে লঘু সাজা মানে সেখানে খালাস নয়। নিজের ব্যাপারেও আমি একই ভুল করতে পারি। আমার কোনো অন্যায় যখন চোখে পড়ার মতো কোনো পরিণতি ছাড়াই পার হয়ে যায়, সেই নীরবতাকে কি আমি ক্ষমা ভেবে নিই, নাকি ফিরে আসার জন্য পাওয়া সময় হিসেবে দেখি?",
+    "pointsEn": [
+      "When a fault of mine went unpunished, did I take it as Allah's approval, or as a space given to me to repent?",
+      "Which hardship in my life might have been the lighter of two outcomes, with something heavier held back that I never saw?",
+      "Do I judge a person's standing with Allah by how the world treats them, when this verse keeps the two apart?",
+      "If I held my reckoning to be written and certain, what would I set right today instead of later?",
+      "When I read of a people punished in history, do I look for my own conduct in the account, or only for someone else to blame?"
+    ],
+    "pointsBn": [
+      "আমার কোনো দোষের যখন সাজা হয়নি, আমি কি সেটাকে আল্লাহর সম্মতি ধরে নিয়েছি, নাকি তওবার জন্য দেওয়া সুযোগ হিসেবে নিয়েছি?",
+      "আমার জীবনের কোন কষ্টটা হয়তো দুই পরিণতির মধ্যে হালকাটা ছিল, আর ভারীটা আমার অজান্তেই আটকে রাখা হয়েছিল?",
+      "দুনিয়া কারও সঙ্গে কেমন আচরণ করছে, তা দিয়ে কি আমি আল্লাহর কাছে তার মর্যাদা মাপি? অথচ এ আয়াত দুটোকে আলাদা রাখে।",
+      "আমার হিসাব যে লেখা আছে আর নিশ্চিত, এ কথা মনে রাখলে কোন জিনিসটা আমি পরে নয়, আজই ঠিক করে নিতাম?",
+      "ইতিহাসে কোনো জাতির শাস্তির কথা পড়লে আমি কি সেখানে নিজের আমলের ছবি খুঁজি, নাকি শুধু দোষ চাপানোর মতো অন্য কাউকে খুঁজি?"
+    ],
+    "lessonEn": "Do not read a lighter outcome in this world as Allah's acquittal; use every reprieve to turn back to Him before a reckoning that does not pass.",
+    "lessonBn": "দুনিয়ায় হালকা পরিণতিকে আল্লাহর কাছ থেকে খালাস ভেবে নেবেন না। প্রতিটি অবকাশকে কাজে লাগিয়ে তাঁর দিকে ফিরে আসুন, সেই হিসাবের আগে যা কখনো এড়ানো যায় না।"
   }
 };
 

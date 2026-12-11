@@ -159,6 +159,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "59:3": {
+    "sections": [
+      {
+        "h": {
+          "en": "Had It Not Been Written",
+          "bn": "যদি লেখা না থাকত"
+        },
+        "p": [
+          {
+            "en": "Wa law la an kataba Allahu 'alayhimu l-jala'a la-'adhdhabahum fi d-dunya: and had Allah not written exile for them, He would have punished them in this world. The verse is fourteen Arabic words, and it turns on lawla, had it not been for. Something was in place, and because it was in place, something else did not happen. What was in place was a decree of exile. What did not happen was a harsher punishment in this world. The closing clause then adds what no such decree removes.",
+            "bn": "ওয়া লাওলা আন কাতাবাল্লাহু আলাইহিমুল জালাআ লাআযযাবাহুম ফিদ্দুনইয়া: আল্লাহ যদি তাদের জন্য নির্বাসন লিখে না রাখতেন, তবে দুনিয়াতেই তাদের শাস্তি দিতেন। আরবিতে আয়াতটি চৌদ্দ শব্দের, আর এর কেন্দ্রে আছে লাওলা, অর্থাৎ যদি না থাকত। একটা জিনিস আগে থেকে ঠিক করা ছিল, আর সেটা ছিল বলেই আরেকটা জিনিস ঘটেনি। ঠিক করা ছিল নির্বাসনের ফয়সালা। আর যা ঘটেনি, তা হলো দুনিয়ায় এর চেয়ে কঠিন শাস্তি। শেষ অংশে আয়াত এমন এক কথা যোগ করে, যা ওই ফয়সালাও মুছে দেয় না।"
+          },
+          {
+            "en": "The verse follows straight on from 59:2, which tells how He expelled the disbelievers among the People of the Scripture from their homes at the first gathering, and ends with a call to take heed. At-Tabari names the subject in his opening sentence: these Jews of Banu an-Nadir. The article on 59:2 covers the pact, the siege and the houses taken apart, and the article on 59:6 the wealth left behind. This verse asks a narrower question: why exile, and what exile did not settle.",
+            "bn": "আয়াতটি সরাসরি ৫৯:২-এর পরে আসে। সেখানে বলা হয়েছে, আহলে কিতাবের কাফিরদের তিনি প্রথম সমাবেশেই তাদের ঘরবাড়ি থেকে বের করে দিয়েছেন, আর শেষে আছে শিক্ষা নেওয়ার ডাক। তাবারী প্রথম বাক্যেই জানিয়ে দেন এরা কারা: বনু নাযীরের এই ইহুদিরা। চুক্তি, অবরোধ আর ঘর ভাঙার কথা আছে ৫৯:২-এর প্রবন্ধে। রেখে যাওয়া সম্পদের কথা আছে ৫৯:৬-এর প্রবন্ধে। এ আয়াতের প্রশ্ন আরও সরু: নির্বাসন কেন, আর নির্বাসনে কোন হিসাবটা মেটেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Settled Before It Came",
+          "bn": "আসার আগেই স্থির"
+        },
+        "p": [
+          {
+            "en": "Kataba, He wrote. At-Tabari glosses it with two verbs: Allah decreed and wrote exile upon them in Umm al-Kitab, the Mother of the Book. Al-Muyassar likewise pairs writing with decreeing. As-Sa'di presses further: the exile that befell them was written upon them and decreed for them, measured by His measure, a measure that is not exchanged or altered. In each reading the verb means more than a record kept. The outcome was fixed before the events that brought it about.",
+            "bn": "কাতাবা, তিনি লিখেছেন। তাবারী শব্দটার ব্যাখ্যা দেন দুটি ক্রিয়া দিয়ে: আল্লাহ উম্মুল কিতাবে তাদের জন্য নির্বাসন ফয়সালা করে লিখে রেখেছিলেন। মুয়াসসারও লেখা আর ফয়সালাকে একসঙ্গে রাখে। সা'দী আরও এক ধাপ এগোন। তাঁর ভাষায়, যে নির্বাসন তাদের উপর এসেছিল, তা তাদের জন্য লেখা ও নির্ধারিত ছিল, আল্লাহর এমন তাকদীরে মাপা, যা বদলায় না, পাল্টায়ও না। তিনটি ব্যাখ্যাতেই ক্রিয়াটি শুধু খাতায় টুকে রাখা নয়। যে ঘটনাগুলোর ভেতর দিয়ে পরিণতিটা এল, তার আগেই পরিণতি স্থির হয়ে ছিল।"
+          },
+          {
+            "en": "A report reaches further back. Ibn Kathir brings from Ibn Abi Hatim a chain through az-Zuhri to 'Urwa ibn az-Zubayr, who tells of the siege and the surrender and then says that the exile had been written upon them in verses of the Torah, and that they were of a clan whom exile had never struck before. That is the statement of this report, carried by az-Zuhri from 'Urwa, and it stands here as theirs. Nothing fetched for this verse names the Torah passage it has in mind.",
+            "bn": "একটি বর্ণনা আরও পেছনে নিয়ে যায়। ইবন কাসীর ইবন আবী হাতিম থেকে যুহরী হয়ে উরওয়া ইবনুয যুবাইর পর্যন্ত একটি সনদ আনেন। উরওয়া অবরোধ আর আত্মসমর্পণের কথা বলে জানান, এই নির্বাসন তাওরাতের কয়েকটি আয়াতে তাদের জন্য লেখা ছিল। তিনি আরও বলেন, তারা এমন এক গোত্রের লোক, যাদের উপর এর আগে কখনো নির্বাসন আসেনি। কথাটা এই বর্ণনার, যুহরী তা উরওয়া থেকে বহন করেছেন, আর এখানে তা তাঁদের কথা হিসেবেই থাকছে। তাওরাতের ঠিক কোন অংশের কথা বলা হচ্ছে, এ আয়াতের জন্য সংগ্রহ করা কোনো সূত্রে তার উল্লেখ নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Not the Sword?",
+          "bn": "তলোয়ার কেন নয়?"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi, alone among the commentators fetched here, gives a reason for the decree. Had it not been, he writes, that Allah decreed He would exile them from their land, and that they would remain for a while, so that some of them would believe and there would be born to them those who believe. On this reading the exile left room for a future: time for some of them to come to faith, and children yet unborn who would. It stands as al-Qurtubi's explanation, and no other source here repeats it.",
+            "bn": "এখানে যাঁদের তাফসীর দেখা হয়েছে, তাঁদের মধ্যে কেবল কুরতুবীই এই ফয়সালার একটা কারণ দেখান। তিনি লেখেন, আল্লাহ যদি এই ফয়সালা না করতেন যে তাদের দেশ থেকে নির্বাসিত করবেন, আর তারা কিছুকাল টিকে থাকবে, যাতে তাদের কেউ কেউ ঈমান আনে এবং তাদের ঘরে এমন সন্তান জন্মায় যারা ঈমান আনবে। এ ব্যাখ্যায় নির্বাসন ভবিষ্যতের জন্য জায়গা খোলা রাখে। কারও কারও ঈমান আনার সময়, আর অনাগত সন্তান যারা ঈমান আনবে। এটা কুরতুবীর ব্যাখ্যা, এখানকার অন্য কোনো সূত্রে তা নেই।"
+          },
+          {
+            "en": "At-Tabari frames it differently. Had Allah not written exile upon them, He would have punished them in this world with killing and captivity; but He lifted from them the worldly punishment of killing, and made their punishment in this world the exile. On his reading the exile was no pardon. It was the punishment, in a lighter form. Ibn Kathir's passage gives the ground for some worldly punishment: Allah had written that He would punish them in the life of this world, besides what He prepared for them in the Hereafter.",
+            "bn": "তাবারী বিষয়টা দেখেন অন্যভাবে। আল্লাহ যদি তাদের জন্য নির্বাসন না লিখতেন, তবে দুনিয়াতেই হত্যা ও বন্দিত্ব দিয়ে তাদের শাস্তি দিতেন। কিন্তু তিনি হত্যার শাস্তি তাদের উপর থেকে তুলে নিলেন, আর দুনিয়ায় তাদের শাস্তি বানালেন নির্বাসনকেই। তাঁর পাঠে নির্বাসন মাফ নয়। এটাই ছিল শাস্তি, শুধু হালকা রূপে। ইবন কাসীরের আলোচনায় আছে, দুনিয়ায় কোনো না কোনো শাস্তি কেন ছিলই: আল্লাহ লিখে রেখেছিলেন যে দুনিয়ার জীবনেই তাদের শাস্তি দেবেন, আখিরাতে তাদের জন্য যা প্রস্তুত, তার পাশাপাশি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From One Land to Another",
+          "bn": "এক দেশ ছেড়ে আরেক দেশে"
+        },
+        "p": [
+          {
+            "en": "What is al-jala'? At-Tabari defines it as moving from one place to another, from one town to another, says the people of interpretation said the like, and cites Qatada: people going out from one land to another. Ibn 'Abbas, in a report through the 'Awfi family chain, says it is their being taken out of their land to another land. The same passage adds, under it is said, that al-jala' is flight, and gives the verb in two forms: jala al-qawm, the people left their dwellings, and ajlaytuhum, I made them leave.",
+            "bn": "আল-জালা আসলে কী? তাবারী এর সংজ্ঞা দেন এক জায়গা থেকে আরেক জায়গায়, এক শহর থেকে আরেক শহরে সরে যাওয়া। তিনি বলেন, তাফসীরকারেরা এমনটাই বলেছেন, আর কাতাদার কথা আনেন: মানুষের এক দেশ থেকে আরেক দেশে বেরিয়ে যাওয়া। আওফী পরিবারের সনদে ইবন আব্বাস (রাঃ) বলেন, জালা মানে তাদের নিজেদের ভূমি থেকে বের করে অন্য ভূমিতে পাঠানো। একই জায়গায় 'বলা হয়' দিয়ে যোগ করা আছে, জালা মানে পালিয়ে যাওয়া। সেখানে ক্রিয়াটির দুটি রূপও আছে: জালাল কাওম, লোকেরা নিজেরা ঘর ছাড়ল, আর আজলাইতুহুম, আমি তাদের ঘর ছাড়ালাম।"
+          },
+          {
+            "en": "The others keep close to this. Al-Baghawi says simply: going out from the homeland. Al-Qurtubi calls it parting from the homeland, and notes the same pair of forms, jala bi-nafsihi, he left of himself, and ajlahu ghayruhu, another sent him away. Ad-Dahhak, in at-Tabari and in Ibn Kathir, ties the word to the event itself. In Ibn Kathir's wording, He exiled them to Sham and gave every three of them a camel and a water-skin, and he adds: this is the jala'.",
+            "bn": "অন্যরাও এর কাছাকাছি থাকেন। বাগাভী সংক্ষেপে বলেন: স্বদেশ থেকে বেরিয়ে যাওয়া। কুরতুবী বলেন: স্বদেশ ছেড়ে যাওয়া। তিনিও ক্রিয়ার একই জোড়া উল্লেখ করেন। জালা বিনাফসিহি মানে সে নিজে চলে গেল, আর আজলাহু গাইরুহু মানে অন্য কেউ তাকে সরিয়ে দিল। দাহহাক শব্দটাকে ঘটনার সঙ্গেই জুড়ে দেন, তাবারী আর ইবন কাসীর দুজনেই তা এনেছেন। ইবন কাসীরের ভাষ্যে, তিনি তাদের শামে নির্বাসনে পাঠালেন, প্রতি তিনজনকে একটি উট আর একটি পানির মশক দিলেন। দাহহাক যোগ করেন: এটাই জালা।"
+          },
+          {
+            "en": "One reading stands apart. Ibn Kathir reports that 'Ikrima said al-jala' is killing, and in another report from him, annihilation. Every other gloss fetched for this verse makes al-jala' a departure, a leaving of one land for another, while 'Ikrima's two reports make it an ending. Ibn Kathir records both without comment and moves on to Qatada's definition. 'Ikrima's reading is set down here as his, beside the others, and the article does not choose between them.",
+            "bn": "একটি ব্যাখ্যা বাকিদের থেকে আলাদা। ইবন কাসীর জানান, ইকরিমা বলেছেন জালা মানে হত্যা, আর তাঁর থেকে আরেক বর্ণনায়, বিলুপ্তি। এ আয়াতের জন্য সংগ্রহ করা বাকি সব ব্যাখ্যায় জালা মানে চলে যাওয়া, এক দেশ ছেড়ে আরেক দেশে যাওয়া। ইকরিমার দুই বর্ণনায় তা হয়ে যায় শেষ হয়ে যাওয়া। ইবন কাসীর কোনো মন্তব্য ছাড়াই দুটো উল্লেখ করে কাতাদার সংজ্ঞায় চলে যান। ইকরিমার ব্যাখ্যা এখানে তাঁর নামেই, অন্যদের পাশে রাখা থাকল। প্রবন্ধ এদের কোনোটিকে বেছে নিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "With Households, as a Body",
+          "bn": "পরিবারসহ, দল বেঁধে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi then sets al-jala' beside al-ikhraj, expulsion, the word family of akhraja, He expelled, in 59:2. Both carry one meaning, removal to a distance, he says, yet they differ in two ways, and he credits the distinction to al-Mawardi. First, al-jala' is a departure together with family and children, while expulsion may happen with the family left in place. Second, al-jala' only ever befalls a group, while expulsion may befall a single person or a group.",
+            "bn": "এরপর কুরতুবী জালাকে পাশে রাখেন ইখরাজের, অর্থাৎ বহিষ্কারের। ৫৯:২-এ যে আখরাজা, তিনি বের করে দিলেন, এটা সেই শব্দেরই পরিবার। তিনি বলেন, দূরে সরিয়ে দেওয়ার অর্থে দুটো এক, তবু দুই দিক থেকে আলাদা। এই পার্থক্যের কৃতিত্ব তিনি দেন মাওয়ার্দীকে। প্রথমত, জালা হয় স্ত্রী-সন্তানসহ, আর বহিষ্কারে পরিবার পেছনে থেকেও যেতে পারে। দ্বিতীয়ত, জালা কেবল একটা দলের উপরই আসে, আর বহিষ্কার একজনের উপরও হতে পারে, দলের উপরও।"
+          },
+          {
+            "en": "Held up to that distinction, the two neighbouring verses use two words. 59:2 says He expelled them, a verb that can take one person; 59:3 names what the expulsion was, a whole community leaving with its households. No commentator fetched here draws that link between the two verses in so many words. It is offered as a reading of al-Mawardi's distinction, nothing more. What the distinction does show plainly is the weight of the word: al-jala' uproots families together, not individuals one by one.",
+            "bn": "এই পার্থক্য মাথায় রেখে পড়লে পাশাপাশি দুই আয়াতে দুটি শব্দ চোখে পড়ে। ৫৯:২ বলে তিনি তাদের বের করে দিলেন, যে ক্রিয়া একজন মানুষের বেলাতেও খাটে। ৫৯:৩ জানিয়ে দেয় সেই বের করে দেওয়াটা আসলে কী ছিল: একটা গোটা জনগোষ্ঠী ঘরের লোকজন নিয়ে চলে গেল। এখানে দেখা কোনো তাফসীরকার দুই আয়াতের মধ্যে এই যোগসূত্র সরাসরি টানেননি। এটা মাওয়ার্দীর পার্থক্যের আলোয় একটা পাঠ মাত্র। তবে পার্থক্যটা শব্দের ভার স্পষ্ট করে: জালা একজন একজন করে নয়, পুরো পরিবার ধরে উপড়ে ফেলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Killing and Captivity Withheld",
+          "bn": "হত্যা আর বন্দিত্ব থেকে রেহাই"
+        },
+        "p": [
+          {
+            "en": "La-'adhdhabahum fi d-dunya: He would have punished them in this world. With what? The answers agree. At-Tabari says with killing and captivity, and cites az-Zuhri through Ma'mar to the same effect. Yazid ibn Ruman, through Ibn Ishaq in at-Tabari, says: with the sword. Al-Muyassar gives killing and captivity, and Ibn Kathir gives killing, captivity and the like, naming az-Zuhri from 'Urwa, as-Suddi and Ibn Zayd. As-Sa'di keeps it general: theirs would have been another course, of worldly punishment and exemplary penalty.",
+            "bn": "লাআযযাবাহুম ফিদ্দুনইয়া: তিনি দুনিয়াতেই তাদের শাস্তি দিতেন। কী দিয়ে? উত্তরগুলো একই দিকে যায়। তাবারী বলেন হত্যা ও বন্দিত্ব দিয়ে, আর মা'মারের সূত্রে যুহরী থেকেও একই কথা আনেন। ইবন ইসহাকের সূত্রে তাবারীতে ইয়াযীদ ইবন রূমান বলেন: তলোয়ার দিয়ে। মুয়াসসারও বলে হত্যা ও বন্দিত্ব। ইবন কাসীর বলেন হত্যা, বন্দিত্ব আর এ ধরনের কিছু, আর নাম নেন উরওয়া থেকে যুহরীর, সুদ্দীর ও ইবন যায়দের। সা'দী কথাটা সাধারণ রাখেন: তাদের ব্যাপারটা তখন অন্যরকম হতো, দুনিয়ার শাস্তি আর দৃষ্টান্তমূলক সাজায়।"
+          },
+          {
+            "en": "Al-Qurtubi and al-Baghawi each add a comparison: with killing and captivity, as was done with Banu Qurayza. That is their comparison, drawn from the later history of Madinah, and the verse itself names no other tribe. A sound report shows that the two tribes did meet different ends, though it is not attached to this verse. Al-Bukhari records it in his Sahih (4028) from Ibn 'Umar, with no separate grading: the Prophet ﷺ exiled Banu an-Nadir and let Qurayza remain, and when Qurayza later fought, their men were killed. It is described here, not quoted.",
+            "bn": "কুরতুবী আর বাগাভী দুজনেই একটা তুলনা যোগ করেন: হত্যা ও বন্দিত্ব দিয়ে, যেমনটা বনু কুরাইযার সঙ্গে হয়েছিল। তুলনাটা তাঁদের, মদীনার পরবর্তী ইতিহাস থেকে নেওয়া। আয়াত নিজে অন্য কোনো গোত্রের নাম নেয় না। দুই গোত্রের পরিণতি যে আলাদা হয়েছিল, একটি সহীহ বর্ণনা তা দেখায়, যদিও বর্ণনাটি এ আয়াতের সঙ্গে যুক্ত নয়। বুখারী তাঁর সহীহতে (৪০২৮) ইবন উমার (রাঃ) থেকে এটি এনেছেন, আলাদা কোনো মান উল্লেখ করেননি। নবী ﷺ বনু নাযীরকে নির্বাসন দেন, কুরাইযাকে থাকতে দেন, পরে কুরাইযা যুদ্ধে নামলে তাদের পুরুষদের হত্যা করা হয়। বর্ণনাটির সারকথা এখানে বলা হলো, হুবহু উদ্ধৃত করা হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Narrations Around the Verse",
+          "bn": "আয়াত ঘিরে বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "No commentator fetched for this verse attaches a sound hadith to it. What they bring are reports from the Successors and from Ibn 'Abbas. The Ibn 'Abbas report on the terms of the surrender comes through the 'Awfi family chain, in at-Tabari, and in al-Bayhaqi as Ibn Kathir quotes him; ad-Dahhak gives the same terms. Those terms belong to the article on 59:2 and are not retold here. 'Urwa's report on the Torah reaches Ibn Kathir through Ibn Abi Hatim, and its chain stops at 'Urwa.",
+            "bn": "এ আয়াতের জন্য সংগ্রহ করা কোনো তাফসীর এর সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি। তাঁরা যা আনেন, তা তাবেঈদের বর্ণনা আর ইবন আব্বাস (রাঃ)-এর কথা। আত্মসমর্পণের শর্ত নিয়ে ইবন আব্বাসের বর্ণনা এসেছে আওফী পরিবারের সনদে, তাবারীতে, আর বায়হাকীতে, ইবন কাসীর যেভাবে তাঁকে উদ্ধৃত করেছেন। দাহহাকও একই শর্তের কথা বলেন। সেই শর্তগুলো ৫৯:২-এর প্রবন্ধের বিষয়, এখানে আবার বলা হচ্ছে না। তাওরাত নিয়ে উরওয়ার বর্ণনাটি ইবন আবী হাতিমের মাধ্যমে ইবন কাসীরের কাছে পৌঁছেছে, আর এর সনদ উরওয়া পর্যন্ত গিয়েই থেমেছে।"
+          },
+          {
+            "en": "One more report is only mentioned. Al-Bayhaqi, as Ibn Kathir quotes him, adds under it is also narrated, through Ya'qub ibn Muhammad az-Zuhri, a report that the Prophet ﷺ sent Muhammad ibn Maslama to Banu an-Nadir about the time they were given to leave. No grading for it appears in the text fetched here, so its content is not set out and nothing is built on it. The verse's own claim does not depend on any of these reports: exile was written, and a harsher worldly outcome did not come.",
+            "bn": "আরেকটি বর্ণনার শুধু উল্লেখ থাকছে। ইবন কাসীরের উদ্ধৃতিতে বায়হাকী 'আরও বর্ণিত আছে' বলে ইয়াকূব ইবন মুহাম্মাদ আয-যুহরীর সূত্রে একটি বর্ণনা যোগ করেন। বিষয়: নবী ﷺ মুহাম্মাদ ইবন মাসলামা (রাঃ)-কে বনু নাযীরের কাছে পাঠিয়েছিলেন, তাদের চলে যাওয়ার সময় নিয়ে। এখানে সংগ্রহ করা লেখায় এর কোনো মান উল্লেখ নেই। তাই এর বিষয়বস্তু খুলে বলা হচ্ছে না, এর উপর কিছু দাঁড় করানোও হচ্ছে না। আয়াতের নিজের কথা এসব বর্ণনার উপর নির্ভর করে না: নির্বাসন লেখা ছিল, আর দুনিয়ায় এর চেয়ে কঠিন পরিণতি আসেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Escape Is Not Acquittal",
+          "bn": "রেহাই পাওয়া মানে খালাস নয়"
+        },
+        "p": [
+          {
+            "en": "Wa lahum fi l-akhirati 'adhabu n-nar: and in the Hereafter theirs is the punishment of the Fire. Ibn Kathir reads it as fixed and binding, something they cannot avoid. At-Tabari reads the clause as an addition: the Fire, along with the disgrace of this world that came upon them through exile from their land and homes. Yazid ibn Ruman says the same in two words: along with that. The exile, then, was worldly disgrace, and it cancelled nothing of what waited beyond it.",
+            "bn": "ওয়া লাহুম ফিল আখিরাতি আযাবুন নার: আর আখিরাতে তাদের জন্য আছে আগুনের শাস্তি। ইবন কাসীর একে পড়েন অবধারিত ও অনিবার্য হিসেবে, যা থেকে তাদের রেহাই নেই। তাবারী অংশটাকে পড়েন বাড়তি কিছু হিসেবে। নিজেদের ভূমি আর ঘরবাড়ি থেকে নির্বাসনের মধ্য দিয়ে দুনিয়ায় যে লাঞ্ছনা তাদের উপর এসেছে, তার সঙ্গে আছে আগুনও। ইয়াযীদ ইবন রূমান একই কথা বলেন দুই শব্দে: তার সঙ্গে। অর্থাৎ নির্বাসন ছিল দুনিয়ার লাঞ্ছনা, আর এর পরে যা অপেক্ষা করছে, তার কিছুই তাতে বাতিল হয়নি।"
+          },
+          {
+            "en": "As-Sa'di turns the clause into a warning against one particular mistake. Even if the severe punishment of this world passed them by, he writes, theirs in the Hereafter is the punishment of the Fire, whose severity none but Allah can know. So let it not cross their minds that their penalty is over and finished, with nothing of it left; what Allah has prepared for them in the Hereafter is greater and graver. On his reading the verse's last clause exists to stop a reprieve being read as an acquittal.",
+            "bn": "সা'দী এই অংশকে একটা নির্দিষ্ট ভুলের বিরুদ্ধে সতর্কবাণী বানিয়ে দেন। তিনি লেখেন, দুনিয়ার কঠিন শাস্তি তাদের এড়িয়ে গেলেও আখিরাতে তাদের জন্য আছে আগুনের শাস্তি, যার কঠোরতা আল্লাহ ছাড়া কেউ জানে না। তাই তারা যেন মনেও না আনে যে তাদের সাজা শেষ, চুকেবুকে গেছে, কিছুই আর বাকি নেই। আখিরাতে আল্লাহ তাদের জন্য যা প্রস্তুত রেখেছেন, তা আরও বড়, আরও ভয়াবহ। তাঁর পাঠে আয়াতের শেষ অংশটা আছে এ জন্যই, যাতে অবকাশকে কেউ খালাস ভেবে না বসে।"
+          },
+          {
+            "en": "The next verse, 59:4, gives the reason for all of it: that is because they opposed Allah and His Messenger, and whoever opposes Allah, Allah is severe in penalty. The cause it names is conduct, opposition to Allah and His Messenger, and the verse places the cause there. Later in the surah, 59:11 turns to the hypocrites who promised to go out with them, and 59:16 to the likeness of Shaytan. Both belong to their own verses and are not taken up here.",
+            "bn": "পরের আয়াত, ৫৯:৪, এ সবকিছুর কারণ বলে দেয়: এটা এ জন্য যে তারা আল্লাহ ও তাঁর রসূলের বিরোধিতা করেছে, আর যে আল্লাহর বিরোধিতা করে, আল্লাহ শাস্তিদানে কঠোর। আয়াতটি যে কারণের নাম নেয়, তা একটা আচরণ: আল্লাহ ও তাঁর রসূলের বিরোধিতা। কারণটা সে সেখানেই রাখে। সূরার পরের দিকে ৫৯:১১ আসে সেই মুনাফিকদের প্রসঙ্গে, যারা তাদের সঙ্গে বেরিয়ে যাওয়ার কথা দিয়েছিল। আর ৫৯:১৬ আসে শয়তানের দৃষ্টান্ত নিয়ে। দুটোই নিজ নিজ আয়াতের বিষয়, এখানে সেগুলো আলোচনা করা হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Reprieve Read Rightly",
+          "bn": "অবকাশের সঠিক পাঠ"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse speaks of one tribe, Banu an-Nadir, in one city, after a broken pact, as the sources report it. It is a record of what befell them, not a verdict on any people today. It licenses nothing against Jews as a people or against any living person or community, and it gives no warrant for any present-day political claim or act. The comparison with Banu Qurayza belongs to the commentators' history of Madinah and carries no instruction for the present.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি বলছে একটি গোত্রের কথা, বনু নাযীর, একটি শহরে, একটি চুক্তি ভাঙার পর, সূত্রগুলো যেভাবে জানায় সেভাবে। এটা তাদের উপর যা ঘটেছিল তার বিবরণ, আজকের কোনো জাতির উপর রায় নয়। ইহুদিদের একটি জাতি হিসেবে, কিংবা আজ বেঁচে থাকা কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে, আয়াতটি কোনো কিছুর অনুমতি দেয় না। বর্তমান কালের কোনো রাজনৈতিক দাবি বা পদক্ষেপের পক্ষেও এ আয়াত কোনো দলিল নয়। বনু কুরাইযার সঙ্গে তুলনাটা তাফসীরকারদের মদীনার ইতিহাসের অংশ, আজকের জন্য তাতে কোনো নির্দেশ নেই।"
+          },
+          {
+            "en": "What a reader can carry is the verse's own turn. A lighter outcome in this world is easy to mistake for approval: a wrong passes, nothing happens, and the heart concludes that all is well. The verse refuses that conclusion. Something can be held back here and still be waiting there. Al-Qurtubi's reading points to the honest use of any reprieve: time in which faith may still come. While life lasts, that door is open, and the delay is a chance to walk through it.",
+            "bn": "পাঠক এখান থেকে যা নিতে পারেন, তা আয়াতের নিজের মোড়টাই। দুনিয়ায় হালকা পরিণতিকে সম্মতি ভেবে নেওয়া খুব সহজ। কোনো অন্যায় পার হয়ে যায়, কিছুই ঘটে না, আর মন ধরে নেয় সব ঠিক আছে। আয়াত এই সিদ্ধান্ত মানে না। এখানে কিছু আটকে থাকতে পারে, অথচ ওখানে তা ঠিকই অপেক্ষা করছে। কুরতুবীর ব্যাখ্যা অবকাশের সৎ ব্যবহারের দিকে ইশারা করে: এমন সময়, যার ভেতরে ঈমান এখনো আসতে পারে। যতদিন জীবন আছে, সে দরজা খোলা, আর দেরিটুকু সে দরজা দিয়ে ঢোকার সুযোগ।"
+          }
+        ]
+      }
+    ]
+  },
   "59:6": {
     "sections": [
       {
