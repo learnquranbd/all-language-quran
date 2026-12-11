@@ -55145,6 +55145,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Receive justice as a gift Allah set down beside the raised sky, and keep every balance within your reach level, in what you say and in what you do.",
     "lessonBn": "ন্যায়কে গ্রহণ করুন আল্লাহর দান হিসেবে, যা তিনি উঁচু আকাশের পাশেই নামিয়ে রেখেছেন। আর আপনার নাগালের প্রতিটি মানদণ্ড সোজা রাখুন, কথায়ও, কাজেও।"
+  },
+  "55:52": {
+    "reflectionEn": "After the branches and the springs comes fruit: in both gardens, of every fruit, two kinds. Commentators do not settle what the two are. Some say two different sorts, each with a taste and colour the other lacks. Some say fresh and dried, neither falling short of the other. Some say one familiar and one never tasted before. Whichever is meant, the verse counts it as a favour, and the refrain follows: which of the favours of your Lord would you deny? In this life one fruit comes fresh and dried, sweet and sharp, and it is easy to eat without noticing. Do I taste what I am given as a gift, and let it draw me towards the gardens promised to whoever fears standing before his Lord?",
+    "reflectionBn": "ডালপালা আর ঝর্ণার পরে আসে ফলের কথা: দুই বাগানেই প্রত্যেক ফলের দুই রকম। এই দুই রকম আসলে কী, তাফসীরকারেরা তা চূড়ান্ত করে বলেন না। কেউ বলেন দুই আলাদা জাত, প্রত্যেকটির এমন স্বাদ আর রং আছে যা অন্যটির নেই। কেউ বলেন তাজা আর শুকনো, কোনোটি অন্যটির চেয়ে কম নয়। কেউ বলেন একটি চেনা স্বাদের, অন্যটি কখনো না চাখা। যেটাই উদ্দেশ্য হোক, আয়াত এটাকে নি‘মাত হিসেবে গোনে, আর সঙ্গে সঙ্গে প্রশ্ন আসে: তোমাদের রবের কোন নি‘মাতকে অস্বীকার করবে? দুনিয়াতেও একই ফল তাজা আর শুকনো, মিষ্টি আর টক, নানা রূপে আসে। অথচ খেয়াল না করেই খেয়ে ফেলা খুব সহজ। যা পাই, তা কি আমি উপহার হিসেবে চেখে দেখি? আর সে স্বাদ কি আমাকে সেই বাগানের দিকে টানে, যার ওয়াদা আছে রবের সামনে দাঁড়ানোকে যে ভয় করে তার জন্য?",
+    "pointsEn": [
+      "Which food did I eat today without once noticing that it was given to me?",
+      "When I picture the reward of the Hereafter, do I picture more of what I already know, or trust that what is prepared is better than I know?",
+      "Where has the variety in my provision made me restless for the kind I do not have, instead of thankful for the kinds I do?",
+      "What is fear of standing before my Lord asking me to leave this week, and am I willing to leave it?",
+      "Whom could I share the good things on my table with this week, as one way of thanking Allah for them?"
+    ],
+    "pointsBn": [
+      "আজ কোন খাবারটা খেয়েছি একবারও খেয়াল না করে যে এটা আমাকে দেওয়া হয়েছে?",
+      "আখিরাতের প্রতিদানের কথা ভাবলে আমি কি শুধু চেনা জিনিসেরই বেশি পরিমাণ কল্পনা করি, নাকি ভরসা রাখি যে যা প্রস্তুত আছে তা আমার জানার চেয়েও ভালো?",
+      "রিজিকের বৈচিত্র্য কোথায় আমাকে যা আছে তার জন্য শোকরগুজার না বানিয়ে যা নেই তার জন্য অস্থির করে তুলেছে?",
+      "রবের সামনে দাঁড়ানোর ভয় এ সপ্তাহে আমাকে কোন জিনিসটা ছাড়তে বলছে, আর আমি কি তা ছাড়তে রাজি?",
+      "আল্লাহর শোকর আদায়ের একটা উপায় হিসেবে এ সপ্তাহে আমার দস্তরখানের ভালো জিনিস কার সঙ্গে ভাগ করে নিতে পারি?"
+    ],
+    "lessonEn": "Thank Allah for the variety in your provision, and work for His gardens through fear of standing before Him, trusting that what He has prepared surpasses what you know.",
+    "lessonBn": "রিজিকের বৈচিত্র্যের জন্য আল্লাহর শোকর আদায় করুন, আর তাঁর সামনে দাঁড়ানোর ভয় নিয়ে তাঁর বাগানের জন্য আমল করুন। ভরসা রাখুন, তিনি যা প্রস্তুত রেখেছেন তা আপনার জানা সবকিছুর চেয়ে উত্তম।"
   }
 };
 

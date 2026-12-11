@@ -3079,6 +3079,142 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "55:52": {
+    "sections": [
+      {
+        "h": {
+          "en": "Fruit After Branches and Springs",
+          "bn": "ডালপালা ও ঝর্ণার পরে ফল"
+        },
+        "p": [
+          {
+            "en": "Fihima min kulli fakihatin zawjan: in both of them, of every fruit, two kinds. It is five Arabic words, and the first and the last are duals, as the description of the first pair of gardens has been since 55:46. The verse follows the spreading branches of 55:48 and the two flowing springs of 55:50, and it comes before the couches and the low-hanging fruit of 55:54. Ibn Kathir, in the abridged English that treats 55:46 to 55:53 together, joins the steps into one picture: branches that bear every ripened fruit, springs that water those trees, then the fruit itself.",
+            "bn": "ফীহিমা মিন কুল্লি ফাকিহাতিন যাওজান: দুই বাগানেই আছে প্রত্যেক ফলের দুই রকম। আরবিতে পাঁচটি শব্দ, প্রথম আর শেষ শব্দ দ্বিবচন। ৫৫:৪৬ থেকে প্রথম জোড়া বাগানের বর্ণনা এভাবেই চলছে। আয়াতটি আসে ৫৫:৪৮ আয়াতের ছড়ানো ডালপালা আর ৫৫:৫০ আয়াতের দুই প্রবহমান ঝর্ণার পরে, আর ৫৫:৫৪ আয়াতের শয্যা ও নুয়ে থাকা ফলের আগে। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ ৫৫:৪৬ থেকে ৫৫:৫৩ একসঙ্গে আলোচনা করে, আর ধাপগুলো জুড়ে একটি ছবি বানায়। ডালপালায় ঝোলে সব রকম পাকা ফল, ঝর্ণা সেই গাছগুলোয় পানি দেয়, তারপর আসে ফল নিজেই।"
+          },
+          {
+            "en": "Each commentator reads min kulli fakiha as the whole range of fruit. At-Tabari says: in both of them, of every kind of fruit, two sorts. Al-Muyassar says: in these two gardens, of every kind of fruits, two varieties. As-Sa'di says: of all the varieties of fruit. Ibn Kathir widens it in his own words: of all the kinds of fruit, those they know and better than those they know. The verse names no single fruit, no colour and no measure. It gives a scope, every fruit, and a count, two, and leaves the rest open. That open space is where the commentators begin.",
+            "bn": "মিন কুল্লি ফাকিহা বলতে প্রত্যেক তাফসীরকার ফলের পুরো পরিসর বোঝেন। তাবারী বলেন: দুই বাগানেই প্রত্যেক জাতের ফলের দুই রকম। মুয়াসসার বলে: এই দুই বাগানে প্রত্যেক জাতের ফলের দুই প্রকার। সা'দী বলেন: সব প্রকারের ফল থেকে। ইবন কাসীর নিজের ভাষায় পরিসরটা আরও বাড়িয়ে দেন: সব জাতের ফল, যা তারা চেনে আর যা তাদের চেনা ফলের চেয়েও উত্তম। আয়াত কোনো একটি ফলের নাম বলে না, রং বা পরিমাণও না। শুধু একটা পরিসর দেয়, প্রত্যেক ফল, আর একটা সংখ্যা, দুই। বাকিটা খোলা থাকে, আর তাফসীরকারদের কাজ শুরু হয় সেখান থেকেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Sorts, Each Its Own",
+          "bn": "দুই জাত, প্রত্যেকটি আলাদা"
+        },
+        "p": [
+          {
+            "en": "The plainest reading takes zawjan as two kinds. At-Tabari's word for it is darban, two sorts, and al-Muyassar's is sinfan, two varieties. Al-Baghawi joins two words, sinfan wa naw'an, two varieties and two kinds. None of these three says how the two differ. They give the count and the category and stop, as the verse itself does, before the refrain. Both translations on this site take the same line: the English has two kinds, and the Bengali likewise speaks of two types of every fruit. The other readings below are what the commentators add beyond that.",
+            "bn": "সবচেয়ে সোজা পাঠে যাওজান মানে দুই রকম। তাবারীর শব্দ দারবান, দুই ধরন। মুয়াসসারের শব্দ সিনফান, দুই প্রকার। বাগাভী দুটি শব্দ পাশাপাশি রাখেন, সিনফান ওয়া নাও‘আন, দুই প্রকার ও দুই জাত। দুটির মধ্যে পার্থক্যটা কী, এ তিনজনের কেউ বলেন না। সংখ্যা আর শ্রেণি জানিয়েই তাঁরা থামেন, যেমন আয়াতও থেমে যায় পরের প্রশ্নের আগে। এই সাইটের দুই অনুবাদও একই পথে গেছে। ইংরেজিতে আছে দুই রকম, আর বাংলায় প্রত্যেক ফলের দু'টি প্রকার। নিচের অন্য পাঠগুলো এর বাইরে তাফসীরকারদের যোগ করা কথা।"
+          },
+          {
+            "en": "As-Sa'di says what makes the two kinds two. Every kind, he writes, has a pleasure and a colour that the other kind does not have. On his reading the doubling is not repetition: the second kind is no spare copy of the first but a different delight. Al-Qurtubi adds a note of another sort. He glosses zawjan as two kinds and then says that both of them are sweet and give pleasure. As-Sa'di stresses what separates the pair; al-Qurtubi stresses what they share. The two remarks do not contradict each other, but they look at the pair from opposite sides.",
+            "bn": "দুই রকমকে কোন জিনিস দুই বানায়, সা'দী তা বলে দেন। তাঁর ভাষায়, প্রত্যেক প্রকারের নিজস্ব স্বাদ আর রং আছে, যা অন্য প্রকারে নেই। তাঁর পাঠে দ্বিগুণ হওয়া মানে একই জিনিস আবার আসা নয়। দ্বিতীয় প্রকার প্রথমটির বাড়তি নকল নয়, বরং ভিন্ন এক আনন্দ। কুরতুবী অন্য ধরনের একটা কথা যোগ করেন। যাওজানের অর্থ দুই প্রকার বলে তিনি জানান, দুটিই মিষ্টি, দুটিই উপভোগ করা হয়। সা'দী জোর দেন দুটির পার্থক্যে, কুরতুবী জোর দেন দুটির মিলে। কথা দুটি পরস্পরবিরোধী নয়, তবে জোড়াটাকে দেখে দুই বিপরীত দিক থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fresh, Dried, or Unknown",
+          "bn": "তাজা, শুকনো, না অচেনা"
+        },
+        "p": [
+          {
+            "en": "A second reading names the two. Al-Qurtubi reports it with qila, it is said: two sorts, fresh and dry, and this one does not fall short of that one in excellence and goodness. Al-Baghawi reports it with the same qila: in both gardens, of everything that is enjoyed as fruit, two sorts, fresh and dry. Neither names who held this view, and neither prefers it to the first. The clause in al-Qurtubi about neither falling short carries the point. On this reading the dried kind is not a leftover kept for when the fresh is gone; it stands level with the fresh.",
+            "bn": "দ্বিতীয় এক পাঠে দুটির নাম বলা আছে। কুরতুবী কীলা, অর্থাৎ বলা হয়, দিয়ে মতটি আনেন: দুই ধরন, তাজা আর শুকনো, আর মর্যাদা ও উৎকর্ষে একটি অন্যটির চেয়ে কম নয়। বাগাভীও একই কীলা দিয়ে আনেন: দুই বাগানে ফল হিসেবে যা কিছু উপভোগ করা হয়, তার প্রত্যেকটির দুই ধরন, তাজা আর শুকনো। মতটা কার, দুজনের কেউ বলেন না। প্রথম পাঠের উপর একে প্রাধান্যও দেন না। কুরতুবীর 'কম নয়' কথাটাতেই আসল বক্তব্য। এ পাঠে শুকনো ফল তাজা ফুরিয়ে গেলে কাজে লাগার মতো উচ্ছিষ্ট নয়, সে তাজার সমান মর্যাদায় দাঁড়িয়ে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, citing Mazhari, gives this reading too: one kind dried and the other fresh. Then it offers another: one kind will be of normal taste, and the other of some extraordinary flavour. Ma'arif sets the two side by side with may and could and does not choose between them. So the commentaries fetched for this verse carry three ways of naming the pair: two distinct kinds, fresh and dried, and familiar and extraordinary. Each of them fits the verse's words as these commentators read them, and this article leaves them as the commentators left them, open.",
+            "bn": "মাআরিফুল কুরআন মাযহারীর বরাতে এ পাঠটিও দেয়: একটি প্রকার শুকনো, অন্যটি তাজা। তারপর আরেকটি সম্ভাবনা তোলে: এক প্রকার হবে চেনা স্বাদের, অন্যটি অসাধারণ কোনো স্বাদের। মাআরিফ দুটিকে 'হতে পারে' বলে পাশাপাশি রাখে, কোনোটি বেছে নেয় না। ফলে এ আয়াতের জন্য সংগ্রহ করা তাফসীরে জোড়াটির নাম দেওয়ার তিনটি পথ পাওয়া যায়: দুই আলাদা জাত, তাজা আর শুকনো, এবং চেনা আর অসাধারণ। এই তাফসীরকারদের পাঠে প্রতিটিই আয়াতের শব্দের সঙ্গে খাপ খায়। এই প্রবন্ধও সেগুলো খোলা রাখছে, যেমন তাঁরা রেখেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Kind There, Two Here",
+          "bn": "ওখানে এক প্রকার, এখানে দুই"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records one more view, again with qila, that reads the verse as a comparison. On this view the verse is meant to rank these two gardens above the two below them, the pair described from 55:62. Here the springs flow, tajriyan; there, in 55:66, they gush, and gushing is less than flowing. So it is as if the verse said: in those gardens, of every fruit, one kind; and in these, of every fruit, two kinds. The ranking is drawn from the difference in wording between the two descriptions, not from any report.",
+            "bn": "কুরতুবী আরও একটি মত আনেন, এবারও কীলা দিয়ে, যা আয়াতটিকে তুলনা হিসেবে পড়ে। এ মতে আয়াতের উদ্দেশ্য এই দুই বাগানকে নিচের দুই বাগানের উপরে স্থান দেওয়া, যাদের বর্ণনা শুরু ৫৫:৬২ থেকে। এখানে ঝর্ণা প্রবাহিত, তাজরিয়ান। ওখানে, ৫৫:৬৬ আয়াতে, ঝর্ণা উথলে ওঠে, আর উথলে ওঠা প্রবাহিত হওয়ার চেয়ে নিচের স্তরের। তাই আয়াত যেন বলছে: ওই বাগানগুলোয় প্রত্যেক ফলের এক প্রকার, আর এগুলোয় প্রত্যেক ফলের দুই প্রকার। এই ক্রম টানা হয়েছে দুই বর্ণনার শব্দের পার্থক্য থেকে, কোনো বর্ণনা থেকে নয়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an makes a related observation from the other end. Here the verse says of every fruit, which it takes to mean that the first two gardens hold all kinds; verse 68, on the second pair, simply says fruit. The comparison of the two fruit verses is set out in the article on 55:68, and the comparison of the springs in the article on 55:66, so neither is retold here. It is enough to note that this reading treats zawjan as a measure of rank, while the others treat it as a description of variety. The commentators record it without deciding.",
+            "bn": "মাআরিফুল কুরআন অন্য প্রান্ত থেকে কাছাকাছি একটা পর্যবেক্ষণ দেয়। এখানে আয়াত বলছে প্রত্যেক ফলের, যার অর্থ মাআরিফের মতে প্রথম দুই বাগানে সব রকম ফল আছে। আর দ্বিতীয় জোড়া নিয়ে ৬৮ নম্বর আয়াত শুধু বলে ফল। দুই ফলের আয়াতের তুলনা আছে ৫৫:৬৮ আয়াতের প্রবন্ধে, আর ঝর্ণার তুলনা ৫৫:৬৬ আয়াতের প্রবন্ধে। তাই এখানে সেগুলো আবার বলা হচ্ছে না। এটুকু খেয়াল রাখাই যথেষ্ট যে এ পাঠ যাওজানকে মর্যাদার মাপকাঠি হিসেবে দেখে, আর অন্য পাঠগুলো দেখে বৈচিত্র্যের বর্ণনা হিসেবে। তাফসীরকারেরা মতটি উল্লেখ করেন, তবে মীমাংসা করেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Known Fruit, and Better",
+          "bn": "চেনা ফল, আর তার চেয়ে উত্তম"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir's gloss goes further than the count. Of all kinds of fruit, he says, those they know and better than those they know, and of what no eye has seen, no ear has heard, nor has occurred to any human heart. He weaves the last phrase into his own sentence without naming a collection. It is the wording of a hadith qudsi that al-Bukhari records in his Sahih (3244), and its Arabic matches Ibn Kathir's clause word for word. The narration is general, about all that is prepared in Paradise, and not attached to 55:52; its text is quoted in the articles on 55:54 and 52:18.",
+            "bn": "ইবন কাসীরের ব্যাখ্যা সংখ্যার চেয়ে আরও দূরে যায়। তিনি বলেন: সব জাতের ফল, যা তারা চেনে আর যা তাদের চেনা ফলের চেয়ে উত্তম, আর এমন জিনিস যা কোনো চোখ দেখেনি, কোনো কান শোনেনি, কোনো মানুষের মনে কখনো উদয় হয়নি। শেষ বাক্যাংশটা তিনি নিজের বাক্যে বুনে দেন, কোনো হাদীসগ্রন্থের নাম না নিয়ে। এটি এক হাদীসে কুদসীর ভাষা, যা বুখারী তাঁর সহীহ গ্রন্থে এনেছেন (৩২৪৪), আর এর আরবি ইবন কাসীরের বাক্যাংশের সঙ্গে হুবহু মেলে। বর্ণনাটি সাধারণ, জান্নাতে প্রস্তুত সবকিছু নিয়ে, ৫৫:৫২ আয়াতের সঙ্গে বিশেষভাবে যুক্ত নয়। এর পুরো ভাষ্য উদ্ধৃত আছে ৫৫:৫৪ ও ৫২:১৮ আয়াতের প্রবন্ধে।"
+          },
+          {
+            "en": "Ibn Kathir's gloss and the narration he echoes point the same way: the fruit of the verse takes in what can be named and what cannot. That keeps the readings of zawjan in proportion. Whether the two kinds are distinct sorts, fresh and dried, or familiar and extraordinary, each reading describes the pair with words drawn from this world. Ibn Kathir's own phrase, better than those they know, is a reminder that the words reach only so far. The commentators use what they have, and the narration says plainly that the rest has not entered any heart.",
+            "bn": "ইবন কাসীরের ব্যাখ্যা আর বর্ণনাটি একই দিকে ইঙ্গিত করে: আয়াতের ফলের মধ্যে আছে যার নাম বলা যায় তা, আর যার নাম বলা যায় না তা-ও। এতে যাওজানের পাঠগুলো নিজের মাপে থাকে। দুই প্রকার আলাদা জাত হোক, তাজা আর শুকনো হোক, কিংবা চেনা আর অসাধারণ হোক, প্রতিটি পাঠ জোড়াটিকে বর্ণনা করে দুনিয়ার শব্দ দিয়ে। ইবন কাসীরের নিজের কথা, 'চেনা ফলের চেয়ে উত্তম', মনে করিয়ে দেয় শব্দের নাগাল কতটুকু। তাফসীরকারেরা হাতে যা আছে তা-ই ব্যবহার করেন, আর বর্ণনাটি স্পষ্ট বলে দেয়, বাকিটা কোনো মনে উদয় হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Even the Bitter Colocynth",
+          "bn": "তেতো মাকাল ফলও"
+        },
+        "p": [
+          {
+            "en": "Three of the commentators bring in a saying of Ibn Abbas (RA). Ibn Kathir gives it with its chain: Ibrahim ibn al-Hakam ibn Aban, from his father, from 'Ikrima, from Ibn Abbas, who said that there is no fruit in this world, sweet or bitter, but it is in the Garden, even the colocynth. The colocynth, hanzal, is the saying's own example of the bitter. Ibn Kathir gives no grading for the chain, and the words are Ibn Abbas's own. They are not presented as the Prophet's ﷺ, and they should not be read as his.",
+            "bn": "তিনজন তাফসীরকার ইবন আব্বাস (রাঃ)-এর একটি উক্তি আনেন। ইবন কাসীর তা সনদসহ দেন: ইবরাহীম ইবনুল হাকাম ইবন আবান, তাঁর পিতা থেকে, তিনি ইকরিমা থেকে, তিনি ইবন আব্বাস থেকে। ইবন আব্বাস বলেন, দুনিয়ায় মিষ্টি বা তেতো এমন কোনো ফল নেই যা জান্নাতে নেই, এমনকি মাকাল ফলও। মাকাল, আরবিতে হানযাল, তেতোর উদাহরণ হিসেবে উক্তিটি নিজেই এর নাম নেয়। ইবন কাসীর সনদটির কোনো মান উল্লেখ করেন না। কথাগুলো ইবন আব্বাসের নিজের, নবী ﷺ-এর বাণী হিসেবে আসেনি, আর সেভাবে পড়াও ঠিক নয়।"
+          },
+          {
+            "en": "Al-Qurtubi and al-Baghawi relay the saying without a chain, and their wording differs in two places. Al-Qurtubi has tree, shajara, where the other two have fruit, thamara. And both of them end with a clause that Ibn Kathir's version lacks: except that it is sweet. In their version the bitter of this world is found in the Garden, but not as bitter. In Ibn Kathir's version the point is the reach of the list, which leaves out nothing, not even the fruit people avoid. None of the three uses the saying to decide what zawjan means.",
+            "bn": "কুরতুবী আর বাগাভী উক্তিটি সনদ ছাড়া আনেন, আর তাঁদের ভাষা দুই জায়গায় আলাদা। অন্য দুজন যেখানে বলেন ফল, সামারা, কুরতুবী সেখানে বলেন গাছ, শাজারা। আর দুজনেই শেষে একটা কথা জোড়েন যা ইবন কাসীরের সংস্করণে নেই: তবে তা মিষ্টি। তাঁদের সংস্করণে দুনিয়ার তেতো জিনিস জান্নাতে আছে, কিন্তু তেতো হয়ে নয়। ইবন কাসীরের সংস্করণে মূল কথা তালিকার বিস্তার, যেখান থেকে কিছুই বাদ পড়ে না, মানুষ যে ফল এড়িয়ে চলে সেটাও না। তিনজনের কেউই উক্তিটি দিয়ে যাওজানের অর্থ নির্ধারণ করেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing Shared but the Names",
+          "bn": "মিল শুধু নামে"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir then gives a second saying of Ibn Abbas (RA), this time without a chain: there is nothing in this world of what is in the Hereafter except the names. He explains it at once. Between the two, he says, there is a great distance and a clear difference in excellence. On this saying, the fruits of the Garden may carry the names of fruits people know, but the name is where the likeness ends. Ibn Kathir gives no grading for this saying either, and it too is Ibn Abbas's own word, not a narration from the Prophet ﷺ.",
+            "bn": "এরপর ইবন কাসীর ইবন আব্বাস (রাঃ)-এর দ্বিতীয় একটি উক্তি আনেন, এবার সনদ ছাড়া: আখিরাতে যা আছে, তার কিছুই দুনিয়ায় নেই, নামগুলো ছাড়া। সঙ্গে সঙ্গে তিনি এর ব্যাখ্যাও দেন। তাঁর ভাষায়, দুটির মাঝে বিরাট দূরত্ব আর উৎকর্ষে স্পষ্ট ফারাক। এ উক্তি অনুযায়ী জান্নাতের ফল হয়তো মানুষের চেনা ফলের নামই বহন করবে, কিন্তু মিল সেই নামেই শেষ। এ উক্তিরও কোনো মান ইবন কাসীর উল্লেখ করেন না। এটিও ইবন আব্বাসের নিজের কথা, নবী ﷺ থেকে বর্ণিত কিছু নয়।"
+          },
+          {
+            "en": "Ibn Kathir sets the two sayings one after the other, and they pull in different directions. The first says every fruit of this world is found there. The second says nothing there is what it is here, except in name. Read together, they guard against two mistakes: imagining that the Garden lacks what is loved here, and imagining that it is only this world prolonged. The verse speaks of fruit with a word people know, fakiha, and Ibn Kathir's explanation of the second saying is a reminder that the word may be all that the two worlds share.",
+            "bn": "ইবন কাসীর উক্তি দুটি পরপর রাখেন, আর দুটি দুই দিকে টানে। প্রথমটি বলে, দুনিয়ার প্রত্যেক ফল সেখানে আছে। দ্বিতীয়টি বলে, নাম ছাড়া সেখানকার কোনো কিছুই এখানকার মতো নয়। একসঙ্গে পড়লে দুটি দুই ভুল থেকে বাঁচায়। এক ভুল হলো ভাবা যে দুনিয়ার প্রিয় জিনিস জান্নাতে নেই। আরেক ভুল হলো ভাবা যে জান্নাত এই দুনিয়ারই দীর্ঘ রূপ। আয়াত ফলের কথা বলে মানুষের চেনা একটি শব্দে, ফাকিহা। আর দ্বিতীয় উক্তির ব্যাখ্যায় ইবন কাসীর মনে করিয়ে দেন, দুই জগতের মধ্যে হয়তো এই শব্দটুকুই অভিন্ন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Question Over the Fruit",
+          "bn": "ফলের পরে সেই প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Then comes 55:53: so which of the favours of your Lord would you deny? At-Tabari glosses the refrain here in a way tied to this verse: which of the favours of your Lord, which He bestowed on the people of His obedience from that, do you deny? From that points back to the fruit. The question is put to both addressees of the surah, and Ibn Kathir, in the abridged English on 55:46, says the promise of these gardens is general, covering humans and jinn alike, and that those among the jinn who believe and have taqwa will enter Paradise.",
+            "bn": "তারপর আসে ৫৫:৫৩: অতএব তোমাদের রবের কোন কোন নি‘মাতকে অস্বীকার করবে? তাবারী এখানে প্রশ্নটির এমন ব্যাখ্যা দেন যা এ আয়াতের সঙ্গে বাঁধা: তোমাদের রবের যে নি‘মাতগুলো তিনি এর মধ্য থেকে তাঁর আনুগত্যকারীদের দান করেছেন, তার কোনটিকে অস্বীকার করবে? 'এর মধ্য থেকে' কথাটা ফলের দিকেই ফিরে যায়। প্রশ্নটি সূরার দুই শ্রোতাকেই করা হয়। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ ৫৫:৪৬ আয়াতের আলোচনায় বলে, এ বাগানের ওয়াদা সাধারণ, মানুষ ও জ্বিন দুইয়ের জন্যই। জ্বিনদের মধ্যে যারা ঈমান আনে আর তাকওয়া রাখে, তারাও জান্নাতে যাবে।"
+          },
+          {
+            "en": "At-Tabari's phrase, the people of His obedience, names who the fruit is for, and 55:46 has already named the path: the gardens are for whoever fears the standing before his Lord. Ibn Kathir, in the abridged English, describes that person as one who knows that the Hereafter is better and more lasting, so he does what his Lord commands and keeps away from what He forbids. The variety of fruit is not offered as a picture to linger over for its own sake. It is given as a reason to take that path now, while the path is still open.",
+            "bn": "তাবারীর কথা, 'তাঁর আনুগত্যকারীরা', বলে দেয় ফল কাদের জন্য। আর পথের কথা ৫৫:৪৬ আয়াত আগেই বলে দিয়েছে: বাগান তার জন্য, যে রবের সামনে দাঁড়ানোকে ভয় করে। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ এমন একজন মানুষের বর্ণনা দেয় এভাবে: সে জানে আখিরাত উত্তম ও স্থায়ী, তাই রবের হুকুম পালন করে আর তাঁর নিষেধ থেকে দূরে থাকে। ফলের বৈচিত্র্য কেবল মনে মনে ছবি আঁকার জন্য দেওয়া হয়নি। এটা দেওয়া হয়েছে সেই পথে এখনই হাঁটার কারণ হিসেবে, যতক্ষণ পথ খোলা আছে।"
+          },
+          {
+            "en": "For a reader at a table in this world, the verse also turns the eye to what is already given. Fresh and dried, familiar and new, each with its own taste and colour: the readings of zawjan reach for the very differences a person meets in a day's food. If those differences are counted as favours in the description of the Garden, they are favours worth noticing here. The refrain's question can be asked over an ordinary meal as well as over the promise of the next life, and an honest answer begins with thanks for what is on the plate.",
+            "bn": "দুনিয়ার দস্তরখানে বসা পাঠকের চোখও আয়াতটি ফিরিয়ে দেয় যা আগেই দেওয়া হয়েছে তার দিকে। তাজা আর শুকনো, চেনা আর নতুন, প্রত্যেকটির নিজস্ব স্বাদ আর রং: যাওজানের পাঠগুলো সেই পার্থক্যগুলোই টেনে আনে, যা মানুষ রোজকার খাবারে দেখে। জান্নাতের বর্ণনায় এ পার্থক্যগুলো যদি নি‘মাত হিসেবে গোনা হয়, তবে এখানেও এগুলো খেয়াল করার মতো নি‘মাত। প্রশ্নটি আখিরাতের ওয়াদার সামনে যেমন করা যায়, সাধারণ এক বেলার খাবারের সামনেও তেমনি করা যায়। আর সৎ উত্তরের শুরু থালায় যা আছে তার জন্য শোকর দিয়ে।"
+          }
+        ]
+      }
+    ]
+  },
   "55:54": {
     "sections": [
       {
