@@ -463,6 +463,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "92:8": {
+    "sections": [
+      {
+        "h": {
+          "en": "Four Words Answering Four",
+          "bn": "চার শব্দের জবাবে চার শব্দ"
+        },
+        "p": [
+          {
+            "en": "Wa-amma man bakhila wa-staghna: but as for him who withholds and counts himself free of need. In Arabic it is four words, and they answer the four words of 92:5 one for one. There the first portrait opened with fa-amma, as for; here wa-amma opens the second. Where the first man gave, a'ta, this one withholds, bakhila. Where the first guarded himself, ittaqa, this one counts himself free of need, istaghna. The surah has sworn by night and day, by male and female, and said in 92:4 that human strivings are diverse; these verses show two of them.",
+            "bn": "ওয়া আম্মা মান বাখিলা ওয়াসতাগনা: আর যে কৃপণতা করে এবং নিজেকে অমুখাপেক্ষী মনে করে। আরবিতে চারটি শব্দ, আর এগুলো ৯২:৫ আয়াতের চার শব্দের জবাব দেয় একটির বদলে একটি। সেখানে প্রথম ছবিটা শুরু হয়েছিল ফা-আম্মা দিয়ে, অর্থাৎ পক্ষান্তরে যে। এখানে দ্বিতীয় ছবি খোলে ওয়া-আম্মা দিয়ে। প্রথম লোকটি দিয়েছিল, আ'তা; এ লোক আটকে রাখে, বাখিলা। প্রথমজন নিজেকে বাঁচিয়ে চলেছিল, ইত্তাকা; এ লোক নিজেকে কারও মুখাপেক্ষী ভাবে না, ইসতাগনা। সূরাটি রাত ও দিনের, নর ও নারীর শপথ করেছে, তারপর ৯২:৪ আয়াতে বলেছে মানুষের চেষ্টা নানামুখী। এ আয়াতগুলো তারই দুটি দিক দেখায়।"
+          },
+          {
+            "en": "The sentence does not end here. In Arabic, amma opens a statement that is completed by what follows the particle fa, and the completion comes two verses later, in 92:10: We will ease him toward difficulty. Between them stands 92:9, and he denies the best. Ma'arif al-Qur'an, reading 92:7 to 92:10 together, counts three acts on each side: spending in the cause of Allah, fearing Allah and testifying to the kalimah on the first side, and the latter three on the other. This article stays with the first two of those three, and leaves the denial and the easing to their own verses.",
+            "bn": "বাক্যটা এখানে শেষ হয়নি। আরবিতে আম্মা দিয়ে যে কথা শুরু হয়, তা পূর্ণ হয় ফা অব্যয়ের পরের অংশে। সেই পূর্ণতা আসে দুই আয়াত পরে, ৯২:১০ আয়াতে: আমি তার জন্য কঠিন পথ সহজ করে দেব। মাঝখানে আছে ৯২:৯, আর সে উত্তমকে মিথ্যা বলে। মাআরিফুল কুরআন ৯২:৭ থেকে ৯২:১০ পর্যন্ত একসঙ্গে পড়ে প্রত্যেক পক্ষে তিনটি করে কাজ গোনে। এক পক্ষে আল্লাহর পথে খরচ, আল্লাহর ভয় আর কালিমার সাক্ষ্য। অন্য পক্ষে পরের তিনটি। এ লেখা থাকবে ওই তিনটির প্রথম দুটি নিয়ে। অস্বীকার আর সহজ করে দেওয়ার কথা তোলা থাকল নিজ নিজ আয়াতের জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Closing the Hand",
+          "bn": "হাত গুটিয়ে নেওয়া"
+        },
+        "p": [
+          {
+            "en": "What does bakhila take as its object? The verse does not say, and the commentators supply it in close but not identical words. Ibn Kathir, in the Arabic, gives the shortest: he withheld bima 'indahu, what he had. Al-Qurtubi uses a near-synonym and adds a result: danna bima 'indahu, he clung tightly to what he had, fa-lam yabdhul khayran, and so gave out no good. In al-Qurtubi's sentence the miserliness shows itself in what does not happen: good that could have gone out from the man's hand and did not.",
+            "bn": "বাখিলা ক্রিয়াটা কী আটকে রাখার কথা বলছে? আয়াত তা বলে না। তাফসীরকারেরা কাছাকাছি, তবে হুবহু এক নয় এমন শব্দে তা পূরণ করেন। আরবি ইবন কাসীরের কথাটা সবচেয়ে ছোট: সে কৃপণতা করেছে বিমা ইনদাহু, তার কাছে যা ছিল তা নিয়ে। কুরতুবী কাছাকাছি অর্থের আরেকটি শব্দ ব্যবহার করে একটা ফলও জুড়ে দেন: দান্না বিমা ইনদাহু, নিজের যা ছিল তা শক্ত করে আঁকড়ে ধরল, ফালাম ইয়াবজুল খাইরা, ফলে কোনো ভালো কিছুই দিল না। কুরতুবীর বাক্যে কৃপণতা ধরা পড়ে যা ঘটেনি তার মধ্যে। যে কল্যাণ লোকটার হাত দিয়ে বেরোতে পারত, তা বেরোয়নি।"
+          },
+          {
+            "en": "Al-Qurtubi then sends the reader back. He says that the explanation of this miserliness, and its fruit in this world, were given earlier, in Surat Al 'Imran, and that in the Hereafter its end is the Fire, as in this verse. He does not repeat the earlier discussion here, and this article does not rebuild it from elsewhere. It notes only that al-Qurtubi treats the worldly outcome of miserliness in that surah, and reads the present verse, together with what follows it, as pointing to the Fire.",
+            "bn": "এরপর কুরতুবী পাঠককে পেছনে ফেরত পাঠান। তিনি বলেন, এই কৃপণতার ব্যাখ্যা আর দুনিয়াতে এর ফল আগেই সূরা আলে ইমরানে বলা হয়েছে, আর আখিরাতে এর পরিণাম আগুন, যেমন এই আয়াতে আছে। আগের আলোচনা তিনি এখানে আর দোহরান না। এ লেখাও অন্য কোথাও থেকে তা জোড়া লাগাতে যাবে না। শুধু এটুকু বলে রাখা যায় যে কৃপণতার দুনিয়াবি পরিণামের কথা কুরতুবী ওই সূরায় আলোচনা করেছেন। আর এ আয়াতকে, পরের আয়াতগুলোসহ, তিনি আগুনের দিকে ইঙ্গিত হিসেবে পড়েন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Diverted From Its Commanded Ends",
+          "bn": "আদেশের খাত থেকে সরিয়ে রাখা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's own gloss is the fullest. As for him who was miserly, he says, with spending in the way of Allah, and withheld what Allah had bestowed on him of His bounty from being spent on the ends Allah commanded it be spent on. His sentence makes the wealth a gift, ma wahaba Allahu lahu min fadlihi, what Allah granted him out of His favour. The miserliness, in turn, is a refusal to send that gift where its Giver said it should go.",
+            "bn": "তাবারীর নিজের ব্যাখ্যাটাই সবচেয়ে বিস্তারিত। তিনি বলেন, আর যে আল্লাহর পথে খরচ করতে কৃপণতা করল, আর আল্লাহ নিজ অনুগ্রহে তাকে যা দান করেছিলেন, তা সেই খাতে খরচ হতে দিল না, যে খাতে খরচ করার আদেশ আল্লাহ দিয়েছিলেন। তাঁর বাক্যে সম্পদ হয়ে যায় দান: মা ওয়াহাবাল্লাহু লাহু মিন ফাদলিহি, আল্লাহ নিজের অনুগ্রহ থেকে তাকে যা দিয়েছিলেন। আর কৃপণতা মানে সেই দানকে যেখানে পাঠানোর কথা দাতা বলেছিলেন, সেখানে পাঠাতে অস্বীকার করা।"
+          },
+          {
+            "en": "He glosses istaghna in the same breath. The man thought himself free of need of his Lord, and so did not turn to Him in desire, by working for Him in obedience, for increase in what He had conferred on him. In this reading the miser is not only someone who will not give; in at-Tabari's words, he did not turn to Allah in desire either. At-Tabari closes his gloss by saying that the people of interpretation said something similar, and then lists them by their chains, which the next section takes up.",
+            "bn": "একই নিঃশ্বাসে তিনি ইসতাগনার ব্যাখ্যাও দেন। লোকটা নিজেকে রবের অমুখাপেক্ষী ভাবল। তাই রব তাকে যা দিয়েছিলেন, তাতে বাড়তি পাওয়ার আশায় সে আনুগত্যের আমল নিয়ে তাঁর দিকে আগ্রহ ভরে ফেরেনি। এ পাঠে কৃপণ শুধু এমন লোক নয়, যে দিতে চায় না। তাবারীর ভাষায়, সে আল্লাহর দিকে আগ্রহ নিয়েও ফেরেনি। ব্যাখ্যার শেষে তাবারী বলেন, তাফসীরবিদেরাও এর কাছাকাছি কথা বলেছেন। তারপর সনদসহ তাঁদের কথা একে একে আনেন। পরের অংশ সেগুলো নিয়েই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Surplus, Zakat or Allah's Due",
+          "bn": "উদ্বৃত্ত, জাকাত, নাকি আল্লাহর হক"
+        },
+        "p": [
+          {
+            "en": "The reports at-Tabari lists do not all name the same thing withheld. Two come through Dawud ibn Abi Hind from 'Ikrimah from Ibn 'Abbas. In one, the man was miserly bima 'indahu, with what he had. In the other, he was miserly bil-fadl, with the surplus. A third report, through a family chain that at-Tabari opens with Muhammad ibn Sa'd and carries back to Ibn 'Abbas, is the most specific: man aghnahu Allahu fa-bakhila bil-zakah, the one whom Allah made rich, and who then withheld the zakat.",
+            "bn": "তাবারী যে বর্ণনাগুলো আনেন, সেগুলোর সবকটিতে আটকে রাখা জিনিসটা এক নয়। দুটি এসেছে দাউদ ইবন আবী হিন্দ থেকে, তিনি ইকরিমা থেকে, তিনি ইবন আব্বাস (রাঃ) থেকে। একটিতে লোকটা কৃপণতা করেছে বিমা ইনদাহু, নিজের যা ছিল তা নিয়ে। অন্যটিতে বিল-ফাদল, উদ্বৃত্ত নিয়ে। তৃতীয় বর্ণনাটি সবচেয়ে নির্দিষ্ট। এর সনদ পারিবারিক, তাবারী তা শুরু করেন মুহাম্মাদ ইবন সা'দ দিয়ে, আর তা পৌঁছায় ইবন আব্বাস (রাঃ) পর্যন্ত: মান আগনাহুল্লাহু ফাবাখিলা বিয-যাকাহ। অর্থাৎ যাকে আল্লাহ ধনী করেছেন, তারপর সে জাকাত দিতে কৃপণতা করেছে।"
+          },
+          {
+            "en": "Qatadah, in the fourth report, names no amount: as for him who was miserly with haqq Allah 'alayhi, Allah's due upon him. Taken together, the four wordings run from the narrow to the open. The zakat is one named obligation; what he had, the surplus and Allah's due leave the scope wider. Each of them ties the verse to something owed or held back, not to a passing mood. At-Tabari sets them side by side under one heading and does not rank them, and this article does not rank them either.",
+            "bn": "চতুর্থ বর্ণনায় কাতাদা কোনো পরিমাণের নাম নেন না: যে কৃপণতা করেছে হাক্কুল্লাহি আলাইহি নিয়ে, অর্থাৎ তার উপর আল্লাহর যে হক ছিল তা নিয়ে। চারটি কথা একসঙ্গে রাখলে দেখা যায়, সেগুলো সরু থেকে খোলা পর্যন্ত বিস্তৃত। জাকাত একটি নির্দিষ্ট ফরজ। নিজের যা ছিল, উদ্বৃত্ত আর আল্লাহর হক, এগুলোর পরিধি আরও বড়। তবে প্রতিটি কথাই আয়াতকে বেঁধে রাখে কোনো পাওনা বা আটকে রাখা জিনিসের সঙ্গে, মনের ক্ষণিক অবস্থার সঙ্গে নয়। তাবারী এগুলো এক শিরোনামের নিচে পাশাপাশি রাখেন, কোনোটিকে আগে-পরে সাজান না। এ লেখাও সাজাবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Obligatory and the Recommended",
+          "bn": "ফরজ খরচ, নফল খরচ"
+        },
+        "p": [
+          {
+            "en": "Two other commentators widen the object again. Al-Baghawi: he was miserly bil-nafaqah fil-khayr, with spending in good. As-Sa'di: he was miserly with what he was commanded, so that he left both the obligatory spending and the recommended, al-infaq al-wajib wal-mustahabb, and his soul would not consent, lam tasmah nafsuhu, to giving what was due to Allah. As-Sa'di thus counts the voluntary as well as the binding. His sentence also names the place where the refusal happens: in the soul, before it ever reaches the purse.",
+            "bn": "আরও দুই তাফসীরকার পরিধি আবার বাড়ান। বাগাভী বলেন, সে কৃপণতা করেছে বিন-নাফাকাতি ফিল-খাইর, ভালো কাজে খরচ করতে। সা'দী বলেন, তাকে যা আদেশ করা হয়েছিল তাতেই সে কৃপণতা করেছে। ফলে সে ফরজ খরচও ছেড়েছে, নফল খরচও, আল-ইনফাক আল-ওয়াজিব ওয়াল-মুসতাহাব্ব। আল্লাহর যা প্রাপ্য, তা দিতে তার মন রাজি হয়নি, লাম তাসমাহ নাফসুহু। সা'দী তাই বাধ্যতামূলকের সঙ্গে স্বেচ্ছার দানকেও গোনায় ধরেন। তাঁর বাক্য দেখিয়ে দেয় অস্বীকারটা কোথায় ঘটে। টাকার থলিতে পৌঁছানোর আগেই, মনের ভেতরে।"
+          },
+          {
+            "en": "So there is a real difference of scope among the readings. The report through Muhammad ibn Sa'd ties the verse to the zakat. As-Sa'di explicitly includes recommended giving. Al-Baghawi's spending in good and Ibn Kathir's what he had leave the wording open. These are not set out here as rival rulings to be decided between. They are the commentators' own accounts of what the verb withheld, and the reader can keep the narrow reading and the broad one in view together, without the article choosing for him.",
+            "bn": "অতএব বিভিন্ন পাঠের মধ্যে পরিধির সত্যিকার পার্থক্য আছে। মুহাম্মাদ ইবন সা'দের সূত্রের বর্ণনা আয়াতকে জাকাতের সঙ্গে বাঁধে। সা'দী স্পষ্ট করে নফল দানকেও ধরেন। বাগাভীর ভালো কাজে খরচ আর ইবন কাসীরের নিজের যা ছিল, এ দুটো কথা শব্দটাকে খোলা রাখে। এগুলোকে এখানে এমন প্রতিদ্বন্দ্বী বিধান হিসেবে রাখা হচ্ছে না, যার একটাকে বেছে নিতে হবে। ক্রিয়াটি কী আটকে রাখার কথা বলছে, এগুলো সে বিষয়ে তাফসীরকারদের নিজস্ব ব্যাখ্যা। পাঠক সরু ও প্রশস্ত দুই পাঠই একসঙ্গে সামনে রাখতে পারেন। এ লেখা তাঁর হয়ে বেছে দেবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Free of Need, but of What?",
+          "bn": "অমুখাপেক্ষী, কিন্তু কিসের?"
+        },
+        "p": [
+          {
+            "en": "Istaghna comes from the root gh-n-y, the root of wealth and of having no need. The verse gives the verb no object, and the reports supply three. The first report through Dawud from 'Ikrimah from Ibn 'Abbas says istaghna fi nafsihi: he counted himself free of need in himself. The second, by the same route, says istaghna 'an rabbihi: free of need of his Lord. Ibn Kathir's Arabic, also through 'Ikrimah from Ibn 'Abbas, has the second wording: he was miserly with his wealth and free of need of his Lord.",
+            "bn": "ইসতাগনা এসেছে গ-ন-ই ধাতু থেকে। এ ধাতুতে আছে ধন আর প্রয়োজনহীনতা, দুটোই। আয়াত ক্রিয়াটির কোনো কর্ম বলে না, আর বর্ণনাগুলো তিনটি কর্ম জোগায়। দাউদ, ইকরিমা ও ইবন আব্বাস (রাঃ)-এর সূত্রে প্রথম বর্ণনা বলে, ইসতাগনা ফী নাফসিহি: সে নিজের মধ্যে নিজেকে অমুখাপেক্ষী ভেবেছে। একই সূত্রের দ্বিতীয় বর্ণনা বলে, ইসতাগনা আন রাব্বিহি: সে নিজেকে রবের অমুখাপেক্ষী ভেবেছে। আরবি ইবন কাসীরেও ইকরিমা থেকে ইবন আব্বাস (রাঃ)-এর সূত্রে দ্বিতীয় কথাটাই আছে: সম্পদ নিয়ে কৃপণতা করেছে, আর রবের অমুখাপেক্ষী হয়েছে।"
+          },
+          {
+            "en": "Qatadah joins the two: istaghna fi nafsihi 'an rabbihi, he thought himself, within himself, free of need of his Lord. At-Tabari's own gloss has of his Lord. The third object comes from al-Baghawi: istaghna 'an thawab Allah, free of need of Allah's reward, fa-lam yarghab fihi, so that he did not desire it. Al-Muyassar stands close to al-Baghawi with free of need of his Lord's recompense. That difference from at-Tabari has already been set out in the article on 92:11, and is only noted here.",
+            "bn": "কাতাদা দুটিকে এক করেন: ইসতাগনা ফী নাফসিহি আন রাব্বিহি, সে মনে মনে নিজেকে রবের অমুখাপেক্ষী ভেবেছে। তাবারীর নিজের ব্যাখ্যায়ও আছে রবের অমুখাপেক্ষী হওয়ার কথা। তৃতীয় কর্মটি আসে বাগাভী থেকে: ইসতাগনা আন সাওয়াবিল্লাহ, আল্লাহর প্রতিদানের অমুখাপেক্ষী, ফালাম ইয়ারগাব ফীহি, ফলে তার প্রতি তার কোনো আগ্রহ ছিল না। মুয়াসসার বাগাভীর কাছাকাছি থাকে, তার কথা: রবের দেওয়া প্রতিফলের অমুখাপেক্ষী। তাবারীর সঙ্গে এই পার্থক্যের কথা ৯২:১১ আয়াতের লেখায় আগেই আলোচনা হয়েছে। এখানে শুধু উল্লেখ করা হলো।"
+          },
+          {
+            "en": "So: in himself; of his Lord; of his Lord's reward. The first describes how the man sees himself, the second whom he thinks he can do without, the third what he thinks he can do without. The commentators do not argue against one another here, and the article leaves all three standing. One detail in the reports deserves notice. The report that names the zakat calls the man man aghnahu Allahu, the one Allah made rich, from the same root as istaghna. In that wording the riches come from Allah, and the sense of needing nothing is the man's own.",
+            "bn": "তাহলে দাঁড়াল তিনটি: নিজের মধ্যে, রবের, আর রবের প্রতিদানের। প্রথমটি বলে লোকটা নিজেকে কীভাবে দেখে। দ্বিতীয়টি বলে কাকে ছাড়া চলবে বলে সে ভাবে। তৃতীয়টি বলে কী ছাড়া চলবে বলে সে ভাবে। তাফসীরকারেরা এখানে একে অপরের বিরুদ্ধে যুক্তি দেন না, আর এ লেখাও তিনটিকেই রেখে দেয়। বর্ণনাগুলোর একটি খুঁটিনাটি খেয়াল করার মতো। জাকাতের কথা যে বর্ণনায়, তা লোকটাকে বলে মান আগনাহুল্লাহু, যাকে আল্লাহ ধনী করেছেন। শব্দটা ইসতাগনার ধাতু থেকেই। সে কথায় ধন এসেছে আল্লাহর কাছ থেকে, আর কিছুরই দরকার নেই এই ভাবটা লোকটার নিজের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Servitude Left to One Side",
+          "bn": "দাসত্ব একপাশে সরিয়ে রাখা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di reads the word at its deepest. Istaghna 'an Allah, he writes: he thought himself free of need of Allah, so he set His servitude, 'ubudiyyatahu, aside, and did not see his soul as in utter need, ghayat al-iftiqar, of its Lord. Then he gives the reason the need is real. There is no salvation for the soul, no success and no flourishing, except that its Lord be its beloved and the object of its worship, whom it seeks and turns toward.",
+            "bn": "সা'দী শব্দটিকে পড়েন সবচেয়ে গভীরে গিয়ে। তিনি লেখেন, ইসতাগনা আনিল্লাহ: সে নিজেকে আল্লাহর অমুখাপেক্ষী ভেবেছে। তাই আল্লাহর বন্দেগি, উবূদিয়্যাতাহু, একপাশে সরিয়ে রেখেছে। নিজের আত্মাকে সে রবের কাছে চরম মুখাপেক্ষী, গায়াতাল ইফতিকার, হিসেবে দেখেনি। তারপর তিনি বলেন প্রয়োজনটা কেন সত্যি। আত্মার জন্য কোনো মুক্তি নেই, কোনো সাফল্য নেই, কোনো কল্যাণ নেই, যতক্ষণ না তার রবই হন তার ভালোবাসার ও ইবাদতের লক্ষ্য। যাঁর দিকে সে ছুটে যায়, যাঁর দিকে মুখ ফেরায়।"
+          },
+          {
+            "en": "Read this way, the verse's two verbs touch different places. Bakhila concerns the hand and what it holds; istaghna, in as-Sa'di's account, concerns whether the soul still knows its poverty before its Lord. At-Tabari's gloss comes at the same point from another side: the man did not turn to Allah in desire for increase in what he had been given. In both, being free of need is less a fact about how much a person owns than a stance he takes toward Allah.",
+            "bn": "এভাবে পড়লে আয়াতের দুই ক্রিয়া দুই জায়গা ছোঁয়। বাখিলা হাত আর হাতের জিনিস নিয়ে। সা'দীর ব্যাখ্যায় ইসতাগনা এই প্রশ্ন নিয়ে: রবের সামনে নিজের দারিদ্র্য মন এখনো চেনে কি না। তাবারীর ব্যাখ্যা অন্য দিক থেকে একই জায়গায় পৌঁছায়। যা দেওয়া হয়েছিল তাতে বাড়তি পাওয়ার আশায় লোকটা আল্লাহর দিকে আগ্রহ নিয়ে ফেরেনি। দুই ব্যাখ্যাতেই অমুখাপেক্ষিতা কারও সম্পদের পরিমাণের ব্যাপার কম। বেশি হলো আল্লাহর প্রতি তার মনোভাবের ব্যাপার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Name Mentioned, Not Settled",
+          "bn": "একটি নাম, মীমাংসা নয়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi relays, through ad-Dahhak from Ibn 'Abbas, that the passage was revealed about Umayya ibn Khalaf. He gives it without a grading and adds nothing to it, and none of the other commentaries read for this verse repeats it. It is mentioned here as a report al-Qurtubi carries, not as established fact, and nothing in this article is built on it. The other report al-Qurtubi gives, through 'Ikrimah from Ibn 'Abbas, matches the wording already quoted above: miserly with his wealth, free of need of his Lord.",
+            "bn": "কুরতুবী দাহহাকের সূত্রে ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন যে অংশটি উমাইয়া ইবন খালাফ সম্পর্কে নাযিল হয়েছিল। তিনি এর কোনো মান উল্লেখ করেন না, কিছু যোগও করেন না। এ আয়াতের জন্য পড়া অন্য কোনো তাফসীরেও এ বর্ণনা নেই। তাই এখানে এর উল্লেখ শুধু কুরতুবীর আনা এক বর্ণনা হিসেবে, প্রতিষ্ঠিত তথ্য হিসেবে নয়। এ লেখার কোনো কথা এর উপর দাঁড়িয়ে নেই। ইকরিমা থেকে ইবন আব্বাস (রাঃ)-এর সূত্রে কুরতুবীর অন্য বর্ণনাটি উপরে আসা কথার সঙ্গেই মেলে: সম্পদ নিয়ে কৃপণতা, আর রবের অমুখাপেক্ষী হওয়া।"
+          },
+          {
+            "en": "No commentary read for this verse attaches a hadith to it on its own. The verse is recited, together with 92:5 to 92:10, at the close of a narration from 'Ali in Sahih al-Bukhari that Ibn Kathir cites. That narration is set out in the articles on 92:4 and 92:7 and is not retold here; its subject is the easing of 92:7 and 92:10 rather than the two verbs of this verse. Ibn Kathir's further reports on the same question likewise belong with 92:10.",
+            "bn": "এ আয়াতের জন্য পড়া কোনো তাফসীর আলাদা করে এর সঙ্গে কোনো হাদীস জোড়ে না। ইবন কাসীর সহীহ বুখারী থেকে আলী (রাঃ)-এর একটি বর্ণনা আনেন, যার শেষে ৯২:৫ থেকে ৯২:১০ পর্যন্ত আয়াতগুলোর সঙ্গে এ আয়াতটিও তিলাওয়াত করা হয়েছে। সে বর্ণনা ৯২:৪ ও ৯২:৭ আয়াতের লেখায় বলা হয়েছে, এখানে আর দোহরানো হচ্ছে না। তার বিষয় ৯২:৭ ও ৯২:১০ আয়াতের সহজ করে দেওয়া, এ আয়াতের দুই ক্রিয়া নয়। একই প্রশ্নে ইবন কাসীরের অন্য বর্ণনাগুলোও ৯২:১০ আয়াতের আলোচনার জিনিস।"
+          },
+          {
+            "en": "Whatever is made of the report about Umayya, the verse's wording is general: man, whoever. It draws a portrait of a miser who counts himself free of need. It describes this type of person as the text describes him, and licenses nothing against any living person or community. It gives no one a warrant to point at a neighbour, a relative, a rich family or a group and call them this man. Its proper use is as a mirror held up to the reader's own hand and heart.",
+            "bn": "উমাইয়া সম্পর্কিত বর্ণনা নিয়ে যে যা-ই ভাবুন, আয়াতের শব্দ সাধারণ: মান, যে-ই হোক। আয়াতটি এমন এক কৃপণের ছবি আঁকে, যে নিজেকে অমুখাপেক্ষী ভাবে। আয়াত শুধু এই ধরনের মানুষের বর্ণনা দেয়, এর বেশি কিছু নয়। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো অনুমতি দেয় না। প্রতিবেশী, আত্মীয়, কোনো ধনী পরিবার বা কোনো দলের দিকে আঙুল তুলে তাদের এই লোক বলে দাগানোর অধিকার এ আয়াত কাউকে দেয় না। এর আসল ব্যবহার আয়না হিসেবে, যা পাঠক ধরবেন নিজের হাত আর নিজের মনের সামনে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Counting What Is Owed",
+          "bn": "পাওনার হিসাব কষা"
+        },
+        "p": [
+          {
+            "en": "The readings above turn into plain questions. The narrowest asks about the zakat: has it been worked out and paid, in full and on time? The wider readings ask about what lies beyond it: the surplus, spending in good, the recommended giving as-Sa'di names. At-Tabari's gloss adds a direction. Wealth that Allah bestowed has ends He commanded, and the question is whether it reaches them. A practical start is to write down what is owed and to whom, and then, separately, what will be given beyond that.",
+            "bn": "উপরের পাঠগুলো সহজ কিছু প্রশ্নে রূপ নেয়। সবচেয়ে সরু পাঠ জাকাতের কথা জিজ্ঞেস করে: হিসাব কি কষা হয়েছে, পুরোটা কি সময়মতো আদায় হয়েছে? প্রশস্ত পাঠগুলো জিজ্ঞেস করে এর বাইরের কথা: উদ্বৃত্ত, ভালো কাজে খরচ, সা'দী যে নফল দানের কথা বলেন। তাবারীর ব্যাখ্যা একটা দিকও দেখায়। আল্লাহর দেওয়া সম্পদের জন্য তাঁর আদেশ করা খাত আছে। প্রশ্ন হলো, সম্পদ সেখানে পৌঁছায় কি না। শুরুটা হতে পারে লিখে রাখা দিয়ে: কার কাছে কী পাওনা। তারপর আলাদা করে লেখা, এর বাইরে কী দেওয়া হবে।"
+          },
+          {
+            "en": "The second verb asks something no written account can show. Istaghna, whether in himself, of his Lord or of His reward, describes a person who has stopped feeling his need. A simple check follows from that: whether ease and comfort make one's turning to Allah more frequent or less. As-Sa'di places the soul's success in its Lord being the one it loves and seeks. Giving loosens the first knot; remembering that one stands in need before Allah loosens the second.",
+            "bn": "দ্বিতীয় ক্রিয়াটা এমন কিছু জিজ্ঞেস করে, যা কোনো লেখা হিসাবে ধরা পড়ে না। ইসতাগনা, নিজের মধ্যে হোক, রবের হোক বা তাঁর প্রতিদানের, এমন মানুষের কথা বলে যে নিজের প্রয়োজন টের পাওয়া ছেড়ে দিয়েছে। এখান থেকে একটা সহজ যাচাই আসে। স্বচ্ছলতা আর আরাম আসলে আল্লাহর দিকে ফেরা বাড়ে, নাকি কমে? সা'দী আত্মার সাফল্য রাখেন এখানে যে তার রবই হবেন তার ভালোবাসা আর তার খোঁজের লক্ষ্য। দান প্রথম গিঁটটা আলগা করে। আল্লাহর সামনে নিজের প্রয়োজনের কথা মনে রাখা আলগা করে দ্বিতীয়টা।"
+          }
+        ]
+      }
+    ]
+  },
   "92:11": {
     "sections": [
       {

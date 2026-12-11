@@ -58153,6 +58153,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The moon is sworn by as it follows the sun: receive light from what guides you, and carry it faithfully into the dark around you.",
     "lessonBn": "সূর্যের পেছনে আসা চাঁদের শপথ করা হয়েছে: যা আপনাকে পথ দেখায় তার কাছ থেকে আলো নিন, আর সেই আলো বিশ্বস্তভাবে চারপাশের অন্ধকারে পৌঁছে দিন।"
+  },
+  "92:8": {
+    "reflectionEn": "Four Arabic words, and the portrait turns. Against the one who gives stands a man who withholds; against the one who guards himself, a man who thinks he needs no one. The commentators name what he held back in different ways: the zakat, what he owed Allah, spending in good, the obligatory and the extra alike. They read his sense of being free of need in more than one way too: in himself, of his Lord, or of his Lord's reward. The two may grow together. A hand closes on what it was given, and the heart forgets who gave it. So I ask whether my hand is still open, and whether I still feel my need.",
+    "reflectionBn": "আরবিতে মাত্র চারটি শব্দ, আর তাতেই ছবিটা উল্টে যায়। যে দান করে, তার উল্টো দিকে দাঁড়ায় এমন একজন, যে হাত গুটিয়ে রাখে। যে নিজেকে বাঁচিয়ে চলে, তার উল্টো দিকে এমন একজন, যে ভাবে তার কাউকে দরকার নেই। সে কী আটকে রেখেছিল, তাফসীরকারেরা তা বলেন নানা ভাষায়: জাকাত, আল্লাহর হক, ভালো কাজে খরচ, ফরজ আর নফল দুটোই। তার বেপরোয়া ভাবটাও তাঁরা একাধিকভাবে পড়েন: নিজেকে নিজের জন্য যথেষ্ট ভাবা, রবের প্রয়োজন অনুভব না করা, কিংবা রবের প্রতিদানের পরোয়া না করা। দুটো হয়তো একসঙ্গেই বাড়ে। হাত যা পেয়েছে তা আঁকড়ে ধরে, আর মন ভুলে যায় কে দিয়েছিলেন। তাই নিজেকে জিজ্ঞেস করি, আমার হাত কি এখনো খোলা? রবের কাছে নিজের প্রয়োজন কি এখনো টের পাই?",
+    "pointsEn": [
+      "What do I owe this year from what I have, and have I actually worked it out, or let it slide?",
+      "When did I last give something that cost me, beyond what was strictly required?",
+      "Which part of my money do I think of as simply mine, without remembering who gave it?",
+      "Is there a matter in my life where I have stopped asking Allah for help because I think I have it handled?",
+      "When I feel secure, do my prayers grow longer or shorter?"
+    ],
+    "pointsBn": [
+      "আমার যা আছে, তা থেকে এ বছর আমার দেনা কত? হিসাবটা কি সত্যিই কষে দেখেছি, নাকি ফেলে রেখেছি?",
+      "শুধু যতটুকু না দিলেই নয়, তার বাইরে এমন কিছু শেষ কবে দিয়েছি, যা দিতে আমার গায়ে লেগেছে?",
+      "আমার টাকার কোন অংশটাকে আমি স্রেফ নিজের বলে ধরে নিই, কে দিয়েছেন তা মনে না রেখে?",
+      "জীবনের এমন কোনো ব্যাপার কি আছে, যেখানে আল্লাহর সাহায্য চাওয়া ছেড়ে দিয়েছি, কারণ ভাবছি সব আমার হাতেই আছে?",
+      "নিজেকে নিরাপদ মনে হলে আমার দোয়া কি লম্বা হয়, নাকি ছোট?"
+    ],
+    "lessonEn": "Pay what is due from what Allah gave you and give beyond it, and never let comfort persuade you that you no longer need your Lord.",
+    "lessonBn": "আল্লাহ যা দিয়েছেন তা থেকে পাওনা আদায় করুন, তার বাইরেও দিন, আর স্বচ্ছলতা যেন কখনো আপনাকে বোঝাতে না পারে যে রবকে আর দরকার নেই।"
   }
 };
 
