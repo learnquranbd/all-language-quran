@@ -57183,6 +57183,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "You were made one of a pair, by gift and not by choice. Thank Allah for the side you were given, and let your own beginning remind you He can raise you again.",
     "lessonBn": "আপনাকে জোড়ার একজন করে সৃষ্টি করা হয়েছে, নিজের পছন্দে নয়, তাঁর দানে। যে পাশটা পেয়েছেন তার জন্য আল্লাহর শোকর করুন, আর নিজের শুরুটাই আপনাকে মনে করিয়ে দিক, তিনি আবার উঠাতে পারেন।"
+  },
+  "78:16": {
+    "reflectionEn": "Two words end the long list of things Allah has made: and gardens, alfafa, thick and intertwined. Picture an orchard where the trees stand so close that their branches meet overhead, and the fruit of one hangs beside the fruit of the next. One rain fell on all of it, yet each tree gives its own colour, taste and scent. The list began with the ground underfoot and ends in shade and fruit, and the very next verse speaks of the Day of Judgement. The One who can draw a crowded garden out of dry soil can bring people out of the earth again. When I next eat fruit or sit under a tree, do I see the gift, and do I see the Giver?",
+    "reflectionBn": "আল্লাহর সৃষ্টির দীর্ঘ তালিকা শেষ হয় দুটি শব্দে: আর ঘন উদ্যান, আলফাফা, ডালপালায় জড়াজড়ি। এমন এক বাগানের কথা ভাবুন, যেখানে গাছগুলো এত কাছাকাছি যে মাথার উপরে ডালে ডালে মিলে গেছে, এক গাছের ফল ঝুলছে পাশের গাছের ফলের গায়ে। একই বৃষ্টি সবার উপর ঝরেছে, তবু প্রতিটি গাছের রং, স্বাদ আর ঘ্রাণ আলাদা। তালিকা শুরু হয়েছিল পায়ের নিচের মাটি দিয়ে, শেষ হলো ছায়া আর ফলে। আর ঠিক পরের আয়াতেই আসে মীমাংসার দিনের কথা। শুকনো মাটি থেকে যিনি এমন ঘন বাগান বের করে আনেন, মানুষকেও তিনি মাটি থেকে আবার বের করে আনতে পারেন। এরপর যখন ফল খাব বা কোনো গাছের ছায়ায় বসব, আমি কি শুধু নিয়ামতটা দেখব, নাকি নিয়ামতদাতাকেও?",
+    "pointsEn": [
+      "Which fruit or shade did I enjoy this week without once thinking of who made it grow?",
+      "The same water feeds trees that give different fruits. What different gifts has Allah placed in the people around me that I have overlooked?",
+      "If a dead field can come back as a crowded garden, which of my doubts about the raising of the dead still needs an answer?",
+      "Am I using any of Allah's favours to help me disobey Him?",
+      "What small thing could I plant or tend this month, so that a gift I received becomes something I give?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে কোন ফল বা কোন ছায়া আমি উপভোগ করেছি, অথচ একবারও ভাবিনি কে তা জন্মিয়েছেন?",
+      "একই পানি দিয়ে ভিন্ন ভিন্ন ফলের গাছ বেড়ে ওঠে। আমার চারপাশের মানুষগুলোর ভেতরে আল্লাহ যে আলাদা আলাদা গুণ রেখেছেন, তার কোনটা আমি চোখ এড়িয়ে গেছি?",
+      "মরা জমি যদি আবার ঘন বাগান হয়ে ফিরতে পারে, তবে মৃতদের পুনরুত্থান নিয়ে আমার কোন সংশয়ের জবাব এখনো বাকি?",
+      "আল্লাহর কোনো নিয়ামতকে কি আমি তাঁরই নাফরমানির কাজে লাগাচ্ছি?",
+      "এ মাসে কোন ছোট্ট জিনিস আমি লাগাতে বা যত্ন করতে পারি, যাতে পাওয়া নিয়ামত থেকে অন্যকেও কিছু দেওয়া হয়?"
+    ],
+    "lessonEn": "Every fruit and every patch of shade comes from the One who sends the rain. Thank Him for them, and let them remind you that He can bring the dead back to life.",
+    "lessonBn": "প্রতিটি ফল আর প্রতিটি ছায়া আসে তাঁর কাছ থেকে, যিনি বৃষ্টি পাঠান। এগুলোর জন্য তাঁর শোকর আদায় করুন, আর এগুলো আপনাকে মনে করিয়ে দিক যে তিনি মৃতকে আবার জীবিত করতে পারেন।"
   }
 };
 

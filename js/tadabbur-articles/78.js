@@ -871,6 +871,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "78:16": {
+    "sections": [
+      {
+        "h": {
+          "en": "Where the Catalogue of Makings Ends",
+          "bn": "সৃষ্টির তালিকা যেখানে থামে"
+        },
+        "p": [
+          {
+            "en": "Wa-jannatin alfafa: and gardens of entwined growth. In Arabic it is only two words, and with them a long run of verses comes to its close. From 78:6 onward the surah has named one making after another: the ground spread out, the mountains as pegs, people in pairs, sleep, night and day, the seven strong heavens, the blazing lamp, and the water poured down from the clouds. The run ends here, not in the sky, but in an orchard thick with trees.",
+            "bn": "ওয়া জান্নাতিন আলফাফা: আর ঘন, জড়াজড়ি করা উদ্যান। আরবিতে মাত্র দুটি শব্দ, আর এ দুই শব্দেই একটানা চলে আসা আয়াতের সারি থামে। ৭৮:৬ থেকে সূরাটি একের পর এক সৃষ্টির কথা বলে এসেছে: বিছানো জমিন, খুঁটির মতো পাহাড়, জোড়ায় জোড়ায় মানুষ, ঘুম, রাত আর দিন, সাতটি মজবুত আকাশ, জ্বলন্ত প্রদীপ, আর মেঘ থেকে ঝরানো পানি। তালিকার শেষটা আকাশে নয়, গাছে ঠাসা এক বাগানে।"
+          },
+          {
+            "en": "The verse before it gives the purpose of that rain: that We may bring forth thereby grain and plants. The Muyassar, reading 78:15 and 78:16 together, glosses the grain as what people live on and the plants as the herbage that animals eat, and then adds gardens whose trees are entwined with each other. After 78:16 the subject changes at once. Ma'arif al-Qur'an notes that, having named these blessings, the surah returns to its original theme of the Resurrection and the Judgement, which 78:17 opens.",
+            "bn": "আগের আয়াতে সেই বৃষ্টির উদ্দেশ্য বলা হয়েছে: যাতে তা দিয়ে আমি শস্য আর উদ্ভিদ বের করি। মুয়াসসার ৭৮:১৫ ও ৭৮:১৬ একসঙ্গে পড়ে ব্যাখ্যা দেয়: শস্য হলো যা খেয়ে মানুষ বাঁচে, আর উদ্ভিদ হলো পশুর খাওয়ার ঘাস-লতা। তারপর যোগ হয় এমন উদ্যান, যার গাছগুলো একটা আরেকটার সঙ্গে জড়িয়ে আছে। ৭৮:১৬-এর পরেই প্রসঙ্গ বদলে যায়। মাআরিফুল কুরআন লক্ষ করে, এসব নিয়ামতের কথা বলার পর সূরাটি তার মূল বিষয়ে ফিরে যায়: পুনরুত্থান আর বিচার। ৭৮:১৭ সেখান থেকেই শুরু।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Orchards, and the Fruit Unsaid",
+          "bn": "বাগান আর না-বলা ফল"
+        },
+        "p": [
+          {
+            "en": "What are the jannat here? Not the Garden of the next life, but the orchards of this world. At-Tabari, al-Qurtubi and as-Sa'di all gloss the word as basatin, orchards, and Ibn Kathir as basatin and hada'iq, orchards and enclosed gardens. At-Tabari reads the verse as still governed by the verb of 78:15: and so that We bring out by that rain gardens. A garden, then, is yet another thing the water draws out of the ground, alongside the grain and the plants.",
+            "bn": "এখানে জান্নাত বলতে কী বোঝানো হয়েছে? পরকালের জান্নাত নয়, এই দুনিয়ার বাগান। তাবারী, কুরতুবী ও সা'দী তিনজনই শব্দটির অর্থ করেন বাসাতীন, অর্থাৎ ফলের বাগান। ইবন কাসীর বলেন বাসাতীন ও হাদাইক, ফলের বাগান আর ঘেরা উদ্যান। তাবারীর পাঠে আয়াতটি এখনো ৭৮:১৫-এর ক্রিয়ার অধীনে: আর যাতে সেই বৃষ্টি দিয়ে আমি উদ্যানও বের করি। তাহলে বাগানও সেই পানির টেনে আনা আরেকটি জিনিস, শস্য আর উদ্ভিদের পাশাপাশি।"
+          },
+          {
+            "en": "He then makes a further point. Allah said and gardens, but the meaning, at-Tabari explains, is and the fruit of gardens: the word fruit was left out because the speech itself points to it. A garden is not eaten; what it yields is. Al-Qurtubi records a different supplying of the gap, under it is said: the implied sense is and We bring out by it gardens, alfafa, the verb dropped because the context shows it. So at-Tabari supplies a missing noun, while al-Qurtubi's report supplies a missing verb.",
+            "bn": "এরপর তিনি আরেকটি কথা যোগ করেন। আল্লাহ বলেছেন 'আর উদ্যান', কিন্তু তাবারীর ব্যাখ্যায় অর্থ হলো 'আর উদ্যানের ফল'। 'ফল' শব্দটি বাদ পড়েছে, কারণ বাক্যটি নিজেই সেদিকে ইশারা করে। বাগান তো কেউ খায় না, খায় বাগানের ফল। কুরতুবী 'বলা হয়' বলে ফাঁকটা অন্যভাবে পূরণের কথা আনেন: মূল কথা হলো 'আর তা দিয়ে আমি বের করি ঘন উদ্যান', প্রসঙ্গ বুঝিয়ে দেয় বলে ক্রিয়াটি বাদ দেওয়া হয়েছে। অর্থাৎ তাবারী উহ্য ধরেন একটি বিশেষ্য, আর কুরতুবীর বর্ণনা উহ্য ধরে একটি ক্রিয়া।"
+          },
+          {
+            "en": "The two do not cancel each other. Both see the verse leaning on the sentence before it, and both say the hearer can fill in what is unspoken without help. At-Tabari's version keeps the eye on the harvest, the thing that is actually eaten; the second keeps it on the act of bringing out, the same act that 78:15 named for grain and plants. Either way, the two Arabic words carry more than they say aloud, and the listener is trusted to hear the rest.",
+            "bn": "দুটি ব্যাখ্যা একটা আরেকটাকে বাতিল করে না। দুজনেই দেখেন আয়াতটি আগের বাক্যের উপর ভর দিয়ে আছে, আর দুজনেই বলেন, না-বলা অংশটা শ্রোতা নিজেই বুঝে নিতে পারে। তাবারীর ব্যাখ্যা চোখ রাখে ফসলের উপর, যা আসলে খাওয়া হয়। দ্বিতীয়টি চোখ রাখে বের করে আনার কাজটির উপর, ৭৮:১৫ শস্য ও উদ্ভিদের বেলায় যে কাজের কথা বলেছে। যেভাবেই পড়ি, দুটি আরবি শব্দ যতটা মুখে বলে, বহন করে তার চেয়ে বেশি। বাকিটা শোনার ভার শ্রোতার উপর ছেড়ে দেওয়া হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Branches That Close Together",
+          "bn": "ডালে ডালে মিশে যাওয়া"
+        },
+        "p": [
+          {
+            "en": "Then the word that gives the verse its colour: alfafa. At-Tabari glosses it as multaffa mujtami'a, entwined and gathered together, and adds that the people of interpretation said the same. He then lists them by name and chain. Ibn 'Abbas, through 'Ali ibn Abi Talha, said gathered. Ibn 'Abbas again, through a second chain, said gardens entwined with each other. Mujahid said entwined, Qatada by two routes said they entwined with each other, and Sufyan said entwined.",
+            "bn": "এবার সেই শব্দ, যা আয়াতটিকে তার রং দেয়: আলফাফা। তাবারী এর অর্থ করেন মুলতাফ্ফা মুজতামিআ, অর্থাৎ জড়াজড়ি করা ও একত্রে জমাট। তিনি যোগ করেন, তাফসীরকারেরাও এমনই বলেছেন, তারপর সনদসহ তাঁদের নাম গুনিয়ে দেন। আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) বলেছেন: একত্রে জমাট। আরেকটি সূত্রে ইবন আব্বাস (রাঃ)-এর কথা: এমন উদ্যান, যা একটা আরেকটার সঙ্গে জড়িয়ে গেছে। মুজাহিদ বলেছেন: জড়াজড়ি করা। কাতাদা থেকে দুটি সূত্রে এসেছে: একটা আরেকটার সঙ্গে জড়িয়ে গেছে। সুফিয়ান বলেছেন: জড়াজড়ি করা।"
+          },
+          {
+            "en": "The last voice at-Tabari brings adds height to the picture. Ibn Zayd said they are the entwined gardens, some above others. Ibn Kathir keeps to the shortest gloss, gathered, and gives it from Ibn 'Abbas and others. Al-Baghawi says entwined with trees. Across these reports there is no real disagreement about what the word means. The gardens are dense, their trees close, their growth woven together; the reports differ only in which part of that picture each one names.",
+            "bn": "তাবারীর আনা শেষ বর্ণনাটি ছবিতে উচ্চতা যোগ করে। ইবন যায়দ বলেছেন: এগুলো জড়াজড়ি করা উদ্যান, কিছু আরেক কিছুর উপরে। ইবন কাসীর সবচেয়ে ছোট অর্থটিই রাখেন, একত্রে জমাট, আর তা আনেন ইবন আব্বাস (রাঃ) ও অন্যদের থেকে। বাগাভী বলেন: গাছে গাছে জড়ানো। এসব বর্ণনায় শব্দের অর্থ নিয়ে আসল কোনো মতভেদ নেই। উদ্যানগুলো ঘন, গাছগুলো কাছাকাছি, বৃদ্ধি একটার সঙ্গে আরেকটা বোনা। বর্ণনাগুলোর পার্থক্য শুধু এটুকু: ছবির কোন অংশটা কে তুলে ধরেছেন।"
+          },
+          {
+            "en": "Why do the trees entwine? The Muyassar and al-Qurtubi give the same reason in almost the same words: the gardens are entwined with each other because their branches spread out. Al-Qurtubi then explains what that entwining amounts to. The trees in such orchards stand close to each other, and the branches of every tree crowd near one another from their vigour. It is a picture of strength and abundance, not of neglect: growth so full that it closes the gaps between trees.",
+            "bn": "গাছগুলো জড়ায় কেন? মুয়াসসার আর কুরতুবী প্রায় একই ভাষায় একই কারণ দেন: ডালপালা ছড়িয়ে পড়ে বলেই উদ্যানগুলো একটা আরেকটার সঙ্গে জড়িয়ে যায়। কুরতুবী তারপর বুঝিয়ে বলেন এই জড়াজড়ির মানে কী। এমন বাগানে গাছগুলো দাঁড়িয়ে থাকে কাছাকাছি, আর প্রতিটি গাছের ডালপালা নিজের তেজে ঘন হয়ে আসে। এ অযত্নের ছবি নয়, শক্তি আর প্রাচুর্যের ছবি: বৃদ্ধি এত ভরপুর যে গাছে গাছে ফাঁক বুজে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Plural Hunting for Its Singular",
+          "bn": "বহুবচন খোঁজে তার একবচন"
+        },
+        "p": [
+          {
+            "en": "If the meaning is settled, the form is not. Alfaf is a plural, and the scholars of Arabic, at-Tabari says, differed over what its singular is. Some grammarians of Basra said the singular is a short form, laff. Some grammarians of Kufa said it is that short form or lafif. One of those Kufans added a second possibility: alfaf may be the plural of a word that is itself a plural. A thick garden is janna laffa', many such gardens are jannat luff, and luff is then pluralised again as alfaf.",
+            "bn": "অর্থ মীমাংসিত হলেও শব্দের গঠন নিয়ে কথা থেকে যায়। আলফাফ বহুবচন, আর তাবারী বলেন, আরবি ভাষাবিদেরা এর একবচন কী, তা নিয়ে মতভেদ করেছেন। বসরার কিছু ব্যাকরণবিদ বলেছেন, এর একবচন ছোট একটি রূপ: লাফ্ফ। কূফার কিছু ব্যাকরণবিদ বলেছেন: সেই ছোট রূপটি অথবা লাফীফ। সেই কূফীদের একজন দ্বিতীয় আরেকটি সম্ভাবনাও যোগ করেন: আলফাফ হতে পারে এমন শব্দের বহুবচন, যা নিজেই বহুবচন। ঘন একটি বাগান হলো জান্নাতুন লাফ্ফা, এমন অনেক বাগান জান্নাতুন লুফ্ফ, তারপর লুফ্ফ-কে আবার বহুবচন করে বলা হয় আলফাফ।"
+          },
+          {
+            "en": "Another of them, at-Tabari continues, said they had never heard a feminine singular of it used for a tree, so the singular must be laffa', its plural luff, and the plural of luff alfaf: a plural of a plural. Al-Baghawi gives the same two lines in brief. He names the short form and lafif as the singular, and then, under it is said, the plural of a plural through janna laffa' and luff. Neither line strains the meaning; they disagree only about how the word was built.",
+            "bn": "তাবারী আরও জানান, তাঁদের আরেকজন বলেছেন, গাছের বেলায় এ শব্দের স্ত্রীবাচক একবচন তাঁরা কখনো শোনেননি। কাজেই একবচন হলো লাফ্ফা, তার বহুবচন লুফ্ফ, আর লুফ্ফের বহুবচন আলফাফ: বহুবচনের বহুবচন। বাগাভী সংক্ষেপে এই দুটি মতই আনেন। একবচন হিসেবে তিনি সেই ছোট রূপ ও লাফীফের নাম বলেন, তারপর 'বলা হয়' বলে জান্নাতুন লাফ্ফা ও লুফ্ফের পথ ধরে বহুবচনের বহুবচনের কথা আনেন। কোনো মতই অর্থে টান দেয় না। মতভেদ শুধু এ নিয়ে যে শব্দটি কীভাবে গড়া।"
+          },
+          {
+            "en": "Al-Qurtubi widens the field. His own first statement is that the word has no singular at all, like the plurals awza' and akhyaf. Then, under it is said, he gives al-Kisa'i's two singulars, lif with a kasra and luff with a damma, with a line of verse that applies the word to a garden; and from al-Kisa'i and Abu 'Ubayda, lafif, on the pattern of sharif and ashraf. He also has al-Kisa'i relate the plural-of-a-plural view.",
+            "bn": "কুরতুবী আলোচনার পরিসর আরও বাড়ান। তাঁর নিজের প্রথম কথা: শব্দটির কোনো একবচনই নেই, যেমন আওযা আর আখইয়াফ বহুবচন দুটির একবচন নেই। তারপর 'বলা হয়' বলে তিনি আনেন কিসাঈর দুটি একবচন: যেরসহ লিফ্ফ আর পেশসহ লুফ্ফ, সঙ্গে এক লাইন কবিতা, যেখানে শব্দটি বাগানের বেলায় এসেছে। কিসাঈ ও আবু উবায়দা থেকে তিনি আনেন লাফীফ, শারীফ থেকে আশরাফের ধাঁচে। বহুবচনের বহুবচনের মতটিও তিনি কিসাঈর সূত্রে উল্লেখ করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Dense Trees, or Merely Thick?",
+          "bn": "জড়ানো, নাকি শুধু মোটা?"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does not leave the question open. The correct view, he says, is that alfaf is the plural of the short form or of lafif. His reason comes from meaning, not from grammar alone. The people of interpretation agree that the word means entwined. But laffa', the form on which the plural-of-a-plural view rests, means thick or stout, and entwining has nothing to do with thickness. So a derivation through laffa' would pull the word away from what every early gloss says it means.",
+            "bn": "তাবারী প্রশ্নটি খোলা রাখেন না। তাঁর মতে সঠিক কথা হলো, আলফাফ সেই ছোট রূপের বা লাফীফের বহুবচন। তাঁর যুক্তি শুধু ব্যাকরণের নয়, অর্থের। তাফসীরকারেরা একমত যে শব্দটির অর্থ জড়াজড়ি করা। অথচ লাফ্ফা, যার উপর বহুবচনের বহুবচনের মতটি দাঁড়িয়ে, তার অর্থ মোটা বা পুরু। আর জড়াজড়ি হওয়ার সঙ্গে মোটা হওয়ার কোনো সম্পর্ক নেই। কাজেই লাফ্ফা থেকে শব্দটিকে বের করলে তা সরে যায় সেই অর্থ থেকে, যা প্রথম যুগের সব ব্যাখ্যা দিয়েছে।"
+          },
+          {
+            "en": "He then leaves a door half open. The derivation could stand, he adds, only if it is taken to mean thickness of entwining, and in that case it becomes a valid reading. Al-Qurtubi's pages show why the question arises: a tree is called laffa' and trees luff, and the same word describes a woman thick in the shank and full in body, that is, dense. Az-Zamakhshari, quoted by al-Qurtubi, offers yet another derivation: had it been called a plural of multaffa, with the added letters dropped, that would have been sound.",
+            "bn": "তারপর তিনি দরজাটা আধখোলা রাখেন। তিনি বলেন, লাফ্ফা থেকে আসা মতটি টিকতে পারে কেবল তখন, যদি এর মানে ধরা হয় জড়াজড়ির ঘনত্ব। তখন সেটাও একটি গ্রহণযোগ্য দিক। প্রশ্নটা কেন ওঠে, কুরতুবীর আলোচনায় তা বোঝা যায়। গাছকে বলা হয় লাফ্ফা, অনেক গাছকে লুফ্ফ। আর একই শব্দে বোঝানো হয় এমন নারীকে, যার পায়ের গোছা মোটা আর দেহ ভরাট, অর্থাৎ ঘন ও জমাট। কুরতুবী যামাখশারীর আরেকটি মতও উদ্ধৃত করেন: শব্দটিকে মুলতাফ্ফার বহুবচন ধরে বাড়তি অক্ষরগুলো বাদ পড়েছে বললে সেটাও যুক্তিসঙ্গত হতো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Many Fruits in One Patch",
+          "bn": "এক টুকরো জমিতে নানা ফল"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir draws a different lesson from the same density. The gardens, he says, are orchards of varied fruits, of different colours, and of tastes and scents that differ from each other, even though all of this is gathered together in a single patch of earth. That, in his reading, is why Allah said alfafa: the word holds the variety and the closeness at once. The picture invites a further thought of our own: what might have been scattered across distant lands grows here side by side, from one soil.",
+            "bn": "একই ঘনত্ব থেকে ইবন কাসীর ভিন্ন একটি শিক্ষা টানেন। তাঁর কথায়, এসব উদ্যানে আছে নানা রকম ফল, ভিন্ন ভিন্ন রং, আর একটার থেকে আরেকটা আলাদা স্বাদ ও ঘ্রাণ। অথচ সবকিছু জমা হয়ে আছে জমিনের একটিমাত্র টুকরোয়। তাঁর পাঠে এ কারণেই আল্লাহ বলেছেন আলফাফা: শব্দটির মধ্যে বৈচিত্র্য আর ঘনিষ্ঠতা দুটোই একসঙ্গে ধরা। ছবিটা আমাদের আরেকটি ভাবনার দিকেও নিয়ে যায়: যা দূর দূর দেশে ছড়িয়ে থাকতে পারত, তা এখানে পাশাপাশি জন্মায়, একই মাটি থেকে।"
+          },
+          {
+            "en": "He sets beside it 13:4, which describes neighbouring plots of land and gardens of vines, crops and palms, watered with one water, while Allah makes some of them better than others in what they yield. As-Sa'di's gloss points the same way from another side: entwined orchards with every kind of delicious fruit in them. Taken together, these readings let the word speak of plenty in two directions, density of growth and variety of harvest, both coming out of the one rain of 78:14.",
+            "bn": "এর পাশে তিনি রাখেন ১৩:৪, যেখানে আছে পাশাপাশি জমির টুকরো, আর আঙুর, শস্য ও খেজুরের বাগান। সবাইকে একই পানি দেওয়া হয়, অথচ ফলনে আল্লাহ একটাকে আরেকটার চেয়ে ভালো করেন। সা'দীর ব্যাখ্যা অন্য দিক থেকে একই দিকে ইশারা করে: জড়াজড়ি করা বাগান, যাতে আছে সব রকমের সুস্বাদু ফল। দুটি ব্যাখ্যা মিলিয়ে পড়লে শব্দটি প্রাচুর্যের কথা বলে দুই দিক থেকে: বৃদ্ধির ঘনত্বে আর ফলনের বৈচিত্র্যে। আর দুটোই আসে ৭৮:১৪-এর সেই একই বৃষ্টি থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From Favour to Hard Question",
+          "bn": "নিয়ামত থেকে কঠিন প্রশ্নে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di does not let the list end as a description. Having glossed the gardens, he turns to the reader with a question. The One who has blessed you with these immense favours, whose worth cannot be measured and whose number cannot be counted: how do you deny what He has told you of the raising and the resurrection? Or how do you use His favours as help in disobeying Him, and deny them? In his reading the whole list serves as an argument, and this verse brings it to its point.",
+            "bn": "সা'দী তালিকাটিকে শুধু বর্ণনা হিসেবে শেষ হতে দেন না। উদ্যানের অর্থ বলার পর তিনি পাঠকের দিকে ফিরে প্রশ্ন রাখেন। যিনি তোমাদের এমন বিশাল সব নিয়ামত দিয়েছেন, যার মূল্য মাপা যায় না, যার সংখ্যা গোনা যায় না, তিনি পুনরুত্থান আর কবর থেকে ওঠার যে খবর দিয়েছেন, তোমরা তা অস্বীকার করো কীভাবে? কিংবা তাঁরই নিয়ামতকে তাঁর নাফরমানির কাজে লাগাও কীভাবে, আর নিয়ামতগুলোকে অস্বীকার করো? তাঁর পাঠে পুরো তালিকাটাই একটি যুক্তি, আর এ আয়াতে এসে যুক্তিটা তার আসল কথায় পৌঁছায়।"
+          },
+          {
+            "en": "His two questions point in different directions. The first is aimed at the denier of the Resurrection, and it is the question the surah itself is about to answer, since 78:17 opens with the Day of Decision as an appointed time. The second, as we read it, can reach anyone, believer included, who eats the fruit and then spends its strength on what Allah has forbidden. A garden can be received with thanks or used as fuel for ingratitude, and the question leaves each reader to say which.",
+            "bn": "তাঁর দুটি প্রশ্ন দুই দিকে তাক করা। প্রথমটি পুনরুত্থান অস্বীকারকারীর দিকে, আর সূরাটি নিজেই সে প্রশ্নের জবাব দিতে যাচ্ছে, কারণ ৭৮:১৭ শুরু হয় মীমাংসার দিনকে নির্ধারিত সময় বলে ঘোষণা দিয়ে। দ্বিতীয়টি, আমাদের পাঠে, যে কারও কাছে পৌঁছাতে পারে, মুমিনও এর বাইরে নয়, যে ফল খায় আর তার শক্তি খরচ করে আল্লাহর নিষেধ করা কাজে। বাগানকে শোকরের সঙ্গে গ্রহণ করা যায়, আবার নাশোকরির জ্বালানিও বানানো যায়। প্রশ্নটি প্রত্যেক পাঠকের কাছে জানতে চায়: আপনি কোনটা করছেন?"
+          },
+          {
+            "en": "None of the commentators consulted here attaches a hadith to this verse, and none records an occasion of revelation for it. That is no gap to be filled. The verse belongs to a passage that argues from what anyone can see, and its evidence is the orchard itself. The surah will mention gardens again, at 78:32, where walled gardens are among the reward of the God-fearing; the gardens of this world come first, as things people already know.",
+            "bn": "এখানে যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস যুক্ত করে না, কোনোটিই নাযিলের কোনো প্রেক্ষাপটও উল্লেখ করে না। এটা পূরণ করার মতো কোনো ফাঁক নয়। আয়াতটি এমন এক অংশের, যার যুক্তি দাঁড়িয়ে আছে সবার চোখে দেখা জিনিসের উপর, আর তার প্রমাণ বাগানটি নিজেই। সূরাটি ৭৮:৩২-এ আবার বাগানের কথা বলবে, যেখানে মুত্তাকীদের পুরস্কারের মধ্যে আছে প্রাচীরঘেরা উদ্যান। দুনিয়ার বাগান আসে আগে, মানুষের চেনা জিনিস হিসেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sitting Under Entwined Branches",
+          "bn": "জড়ানো ডালের ছায়ায় বসে"
+        },
+        "p": [
+          {
+            "en": "Read slowly, the verse asks the reader to look at an ordinary orchard as the commentators did. The trees stand close, their branches spread and meet, and the fruit hangs in different colours, tastes and scents, fed by the same water. Nothing in that scene is unusual, which is the point. The argument of the surah rests on what is in front of everyone, and its question is whether the one who looks will see the Giver behind the gift.",
+            "bn": "ধীরে পড়লে আয়াতটি পাঠককে বলে, সাধারণ একটি বাগানকে দেখুন তাফসীরকারদের চোখে। গাছগুলো কাছাকাছি দাঁড়িয়ে, ডালপালা ছড়িয়ে মিলে গেছে, আর ভিন্ন ভিন্ন রং, স্বাদ ও ঘ্রাণের ফল ঝুলছে, সবই একই পানিতে পুষ্ট। দৃশ্যটিতে অস্বাভাবিক কিছু নেই, আর আসল কথা সেটাই। সূরার যুক্তি দাঁড়িয়ে আছে সবার চোখের সামনে থাকা জিনিসের উপর। তার প্রশ্ন হলো, যে দেখছে সে কি নিয়ামতের পেছনে নিয়ামতদাতাকে দেখতে পায়?"
+          },
+          {
+            "en": "There are practical ways to hold this. Eat fruit with the name of Allah and thank Him after it. Look at a crowded tree or a neighbour's garden and remember that it came out of dry ground by His leave, as people will come out of the ground on the Day of 78:17. Plant something, or tend what is already planted, so that the favour passes on. And ask as-Sa'di's second question honestly: is any blessing in my hands being spent against the One who gave it?",
+            "bn": "কথাটা জীবনে ধরে রাখার কিছু বাস্তব উপায় আছে। আল্লাহর নাম নিয়ে ফল খান, খাওয়ার পর তাঁর শোকর আদায় করুন। ঘন কোনো গাছ বা প্রতিবেশীর বাগান দেখলে মনে করুন, তাঁর হুকুমে তা শুকনো মাটি থেকে বেরিয়ে এসেছে, যেমন ৭৮:১৭-এর সেই দিনে মানুষ মাটি থেকে বেরিয়ে আসবে। কিছু একটা লাগান, বা যা লাগানো আছে তার যত্ন নিন, যাতে নিয়ামত অন্যের কাছেও পৌঁছায়। আর সা'দীর দ্বিতীয় প্রশ্নটি নিজেকে সততার সঙ্গে করুন: আমার হাতের কোনো নিয়ামত কি তাঁর বিরুদ্ধেই খরচ হচ্ছে, যিনি তা দিয়েছেন?"
+          }
+        ]
+      }
+    ]
+  },
   "78:18": {
     "sections": [
       {
