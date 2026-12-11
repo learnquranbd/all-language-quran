@@ -57717,6 +57717,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Watch your face as closely as your words: a frown at someone who comes seeking good is noticed by Allah, even when that person cannot see it.",
     "lessonBn": "কথার মতো চেহারার দিকেও খেয়াল রাখুন। যে কল্যাণের খোঁজে আসে, তার দিকে ভ্রু কুঁচকালে আল্লাহ তা দেখেন, সে নিজে দেখতে না পেলেও।"
+  },
+  "82:4": {
+    "reflectionEn": "Every grave I have stood beside was closed. Earth was pressed down over it, and the people walked away because there was nothing more to see. This verse names the one moment when that changes: the graves are overturned, turned like a basin whose bottom becomes its top, and those who were laid in them come out alive. It is the last of four scenes, and after it the surah says a soul will know what it sent ahead and what it kept back. The ground I think of as the end of a story is only where the story waits. If the graves will give back their people, what will my own grave give back of me?",
+    "reflectionBn": "যত কবরের পাশে দাঁড়িয়েছি, সবই ছিল বন্ধ। ওপরে মাটি চাপা দেওয়া, আর দেখার কিছু নেই বলে মানুষ ফিরে চলে গেছে। এ আয়াত সেই মুহূর্তের কথা বলে, যখন সব উল্টে যাবে। কবরগুলো ওলটপালট হবে, যেমন চৌবাচ্চা উল্টে দিলে তলা ওপরে উঠে আসে, আর যাদের সেখানে শোয়ানো হয়েছিল তারা জীবিত হয়ে বেরিয়ে আসবে। চারটি দৃশ্যের এটিই শেষ। এরপর সূরা বলে, প্রত্যেক প্রাণ জানবে সে কী আগে পাঠিয়েছে আর কী পেছনে রেখে এসেছে। যে মাটিকে আমি গল্পের শেষ ভাবি, গল্পটা সেখানে আসলে অপেক্ষা করে আছে। কবর যদি তার মানুষদের ফিরিয়ে দেয়, আমার কবর আমার কোন পরিচয় ফিরিয়ে দেবে?",
+    "pointsEn": [
+      "When I last stood at a grave, did I think of it as an ending, or as a place that will one day be opened?",
+      "What have I buried in my life, a wrong done or a duty dropped, that I quietly hope will stay covered?",
+      "If what lies at the bottom will be turned to the top, which of my hidden habits would I least want to see brought up?",
+      "What am I chasing so hard now that, on that Day, I would walk past without a second look?",
+      "What one deed can I send ahead this week so that it is waiting for me when the ground is opened?"
+    ],
+    "pointsBn": [
+      "শেষবার কবরের পাশে দাঁড়িয়ে কি একে সমাপ্তি ভেবেছিলাম, নাকি এমন জায়গা, যা একদিন খুলে দেওয়া হবে?",
+      "জীবনে কী আমি মাটিচাপা দিয়ে রেখেছি, কোনো অন্যায় বা ছেড়ে দেওয়া কোনো দায়িত্ব, যা চুপচাপ ঢাকা থাকুক বলে আশা করি?",
+      "তলার জিনিস যদি ওপরে তুলে আনা হয়, আমার কোন গোপন অভ্যাসটা উঠে আসুক আমি সবচেয়ে কম চাই?",
+      "আজ কোন জিনিসের পেছনে এত দৌড়াচ্ছি, যা সেদিন ফিরেও দেখব না?",
+      "এ সপ্তাহে এমন কোন আমলটা আগে পাঠাতে পারি, যা মাটি খোলার দিন আমার অপেক্ষায় থাকবে?"
+    ],
+    "lessonEn": "The grave is not the end of the story; the graves will give back their people alive, so send ahead now the deeds you want to find there.",
+    "lessonBn": "কবর গল্পের শেষ নয়। কবর তার মানুষদের জীবিত ফিরিয়ে দেবে, তাই সেখানে যে আমল পেতে চান, এখনই তা আগে পাঠিয়ে দিন।"
   }
 };
 

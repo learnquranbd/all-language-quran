@@ -159,6 +159,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "82:4": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Fourth Idha",
+          "bn": "চতুর্থ ইযা"
+        },
+        "p": [
+          {
+            "en": "Wa-idha al-quburu bu'thirat: and when the graves are overturned. Like the three verses before it, this one is three Arabic words: wa-idha, and when; al-qubur, the graves; and a single passive verb. It is the fourth and last of the idha clauses that open Surat al-Infitar. The sky splits in 82:1, the stars scatter in 82:2, the seas burst in 82:3, and here the graves give way. How the four clauses wait for their answer was set out in the study of 82:2 and is not retold here.",
+            "bn": "ওয়া ইযাল কুবূরু বু'সিরাত: আর যখন কবরগুলো উল্টে দেওয়া হবে। আগের তিন আয়াতের মতো এটিও আরবি তিনটি শব্দ। ওয়া ইযা মানে আর যখন, আল-কুবূর মানে কবরগুলো, আর শেষে একটিমাত্র কর্মবাচ্য ক্রিয়া। সূরা ইনফিতার যে ইযা-বাক্যগুলো দিয়ে শুরু হয়, এটি তার চতুর্থ ও শেষটি। ৮২:১-এ আকাশ ফেটে যায়, ৮২:২-এ তারকারা ছড়িয়ে পড়ে, ৮২:৩-এ সমুদ্র ফেটে বেরোয়, আর এখানে এসে কবর ভেঙে পড়ে। চারটি বাক্য কীভাবে তাদের জবাবের অপেক্ষায় থাকে, তা ৮২:২ আয়াতের পাঠে বলা হয়েছে। এখানে আর তার পুনরাবৃত্তি নেই।"
+          },
+          {
+            "en": "Read in order, the four scenes move downward and then inward. Two are in the heavens, one is in the seas that cover the earth, and the last lies beneath the ground. This last is also the only one of the four whose subject holds people. The sky, the stars and the seas are the setting of human life; the graves are where human lives have been laid down. The surah spends three clauses on the world, gives its fourth to the dead, and only then, in 82:5, turns to a living soul.",
+            "bn": "পরপর পড়লে দেখা যায়, দৃশ্যগুলো নামছে নিচের দিকে, তারপর ঢুকছে ভেতরে। দুটি আকাশে, একটি পৃথিবী ঢেকে রাখা সমুদ্রে, আর শেষটি মাটির নিচে। চারটির মধ্যে কেবল এই শেষটির কর্তার ভেতরেই মানুষ আছে। আকাশ, তারা আর সমুদ্র হলো মানুষের জীবনের মঞ্চ। কবর হলো সেই জায়গা, যেখানে মানুষের জীবন শুইয়ে রাখা হয়েছে। সূরা তিনটি বাক্য খরচ করে জগতের জন্য, চতুর্থটি দেয় মৃতদের, আর তারপর ৮২:৫-এ গিয়ে ফেরে এক জীবিত প্রাণের দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Graves Named, People Implied",
+          "bn": "নাম কবরের, কথা মানুষের"
+        },
+        "p": [
+          {
+            "en": "The subject of the verse is al-qubur, the graves themselves, and the passive verb happens to them. The verse does not say who or what is inside. Translators feel the gap. The English rendering used in this app adds [contents of] in brackets and explains scattered as exposed. The Bengali rendering goes straight to the people: when those buried in the graves are raised. Both are supplying what the verse leaves for its hearer to supply.",
+            "bn": "আয়াতের কর্তা আল-কুবূর, স্বয়ং কবরগুলো। কর্মবাচ্য ক্রিয়াটি ঘটে তাদের উপরই। ভেতরে কে আছে বা কী আছে, আয়াত তা বলে না। অনুবাদকেরা এই ফাঁকটা টের পান। এ অ্যাপের ইংরেজি অনুবাদ বন্ধনীতে যোগ করে [contents of], অর্থাৎ ভেতরের জিনিস, আর scattered শব্দের ব্যাখ্যা দেয় exposed, অর্থাৎ উন্মুক্ত। বাংলা অনুবাদ সরাসরি মানুষের কথায় চলে যায়: যখন কবরস্থ মানুষদেরকে উঠানো হবে। আয়াত যা শ্রোতার জন্য রেখে দিয়েছে, দুই অনুবাদই তা পূরণ করছে।"
+          },
+          {
+            "en": "At-Tabari: the graves are stirred up, uthirat, and man fiha min al-mawta, those in them of the dead, are brought out alive. Al-Qurtubi: they are overturned, and what is in them min ahliha, of their people, is brought out alive. Al-Baghawi: what is in them of the dead is raised alive. As-Sa'di: they are made to bring out what is in them of the dead. The Muyassar: the graves are overturned by the raising of man kana fiha, those who were in them.",
+            "bn": "তাবারী বলেন, কবরগুলো নাড়া দেওয়া হবে, উসীরাত, আর মান ফীহা মিনাল মাওতা, ভেতরে থাকা মৃতদের জীবিত বের করে আনা হবে। কুরতুবী বলেন, সেগুলো উল্টে দেওয়া হবে, আর ভেতরে যারা আছে মিন আহলিহা, তার বাসিন্দাদের জীবিত বের করা হবে। বাগাভীর কথায়, ভেতরের মৃতদের জীবিত ওঠানো হবে। সা'দী বলেন, কবরকে দিয়ে তার ভেতরের মৃতদের বের করিয়ে আনা হবে। মুয়াসসার বলে, কবর উল্টে যাবে মান কানা ফীহা, যারা তাতে ছিল, তাদের পুনরুত্থানের মাধ্যমে।"
+          },
+          {
+            "en": "Two small words carry weight here. Three of the five end on ahya', alive: what comes out of the graves is not remains but living people. And al-Qurtubi's ahliha, their people, uses ahl, the word for the people of a house or a town, as if the dead were the graves' residents. The Muyassar's kana, were, puts that residence in the past. Once the verse has happened, the graves are no longer anyone's home, and the people they held are standing outside them.",
+            "bn": "দুটি ছোট শব্দ এখানে বেশ ভার বহন করে। পাঁচজনের তিনজনের কথা শেষ হয় আহইয়া শব্দে, অর্থাৎ জীবিত। কবর থেকে যা বেরোয় তা দেহাবশেষ নয়, জীবন্ত মানুষ। আবার কুরতুবীর আহলিহা শব্দের মূলে আছে আহল, যা ঘর বা জনপদের বাসিন্দাদের বলা হয়। যেন মৃতরা কবরের বাসিন্দা। মুয়াসসারের কানা, অর্থাৎ ছিল, সেই বসবাসকে ঠেলে দেয় অতীতে। আয়াতের ঘটনা ঘটে যাওয়ার পর কবর আর কারও ঘর থাকে না। যাদের সে ধরে রেখেছিল, তারা তখন বাইরে দাঁড়িয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Basin Turned Upside Down",
+          "bn": "উল্টে দেওয়া চৌবাচ্চা"
+        },
+        "p": [
+          {
+            "en": "To show what the verb means, three commentators reach for the same everyday picture, a hawd, a watering basin. At-Tabari: it is said, ba'thara fulanun hawda fulan, so-and-so overturned so-and-so's basin, when he made its bottom its top. Al-Baghawi: ba'thartu al-hawd and bahthartuhu, when you overturned it and made its bottom its top. Al-Qurtubi gives the same pair with a harder verb, idha hadamtahu, when you have torn it down and made its bottom its top.",
+            "bn": "ক্রিয়াটির অর্থ বোঝাতে তিনজন তাফসীরকার একই চেনা ছবির কাছে যান: হাওদ, পানি ধরে রাখার চৌবাচ্চা। তাবারী বলেন, বলা হয় বা'সারা ফুলানুন হাওদা ফুলান, অমুক লোক অমুকের চৌবাচ্চা উল্টে দিয়েছে, যখন সে তার তলা ওপরে তুলে দেয়। বাগাভী বলেন, বা'সারতুল হাওদ আর বাহসারতুহু, যখন আপনি সেটা উল্টে দেন আর তলাকে ওপরে নিয়ে আসেন। কুরতুবী একই জোড়া শব্দ আনেন আরও কড়া একটি ক্রিয়া দিয়ে: ইযা হাদামতাহু, যখন আপনি সেটা ভেঙে ফেলেন আর তলাকে ওপরে তুলে দেন।"
+          },
+          {
+            "en": "The basin is a small, homely object, and that is the strength of the choice. Anyone who heard the word knew what a basin looked like once it had been pulled apart: what had held the water was thrown over, and what lay underneath now lay on top. Applied to the graves, the picture is exact. What was laid lowest and covered over is brought to the surface, and the order of above and below is undone. Al-Qurtubi also gives the image of goods turned back to belly, which the study of 100:8 has already taken up.",
+            "bn": "চৌবাচ্চা ঘরোয়া, ছোট একটা জিনিস, আর উপমার জোর এখানেই। শব্দটা যে শুনত, সে জানত ভেঙে ফেলা চৌবাচ্চা দেখতে কেমন। যা পানি ধরে রাখত তা উল্টে পড়ে আছে, আর যা নিচে ছিল তা এখন ওপরে। কবরের বেলায় ছবিটা হুবহু খাটে। যা সবচেয়ে নিচে শুইয়ে ঢেকে দেওয়া হয়েছিল, তা উঠে আসে ওপরে। ওপর আর নিচের চেনা বিন্যাস ভেঙে যায়। কুরতুবী মালপত্রের পিঠ পেটের দিকে উল্টে দেওয়ার উপমাও আনেন। সেটির আলোচনা ১০০:৮ আয়াতের পাঠে আগেই হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Searched, Moved, Brought Out",
+          "bn": "খোঁজা, নাড়া, বের করা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir keeps two early voices on this verse. Ibn 'Abbas said: buhithat, searched. At-Tabari carries the same gloss with its chain through Mu'awiya and 'Ali, and adds that the people of interpretation said much as he did. That gloss, and at-Tabari's remark that ba'thara and bahthara are two dialect forms of one word, were treated in the study of 100:9, where the same verb appears, and are not repeated here.",
+            "bn": "এ আয়াতে ইবন কাসীর প্রথম যুগের দুটি কণ্ঠ ধরে রেখেছেন। ইবন আব্বাস (রাঃ) বলেছেন: বুহিসাত, তল্লাশি করা হবে। তাবারী মুআবিয়া ও আলীর সূত্রে একই ব্যাখ্যা আনেন, আর যোগ করেন যে ব্যাখ্যাকারেরাও মোটামুটি তাঁর মতোই বলেছেন। এই ব্যাখ্যা, আর বা'সারা ও বাহসারা যে একই শব্দের দুটি আঞ্চলিক রূপ, তাবারীর এ মন্তব্য, দুটোরই আলোচনা হয়েছে ১০০:৯ আয়াতের পাঠে। সেখানেও একই ক্রিয়া এসেছে। তাই এখানে আর পুনরাবৃত্তি নেই।"
+          },
+          {
+            "en": "The second voice is new here. As-Suddi, in Ibn Kathir's Arabic: tub'athiru, tuharraku fa-yakhruju man fiha, the graves are moved, and so those in them come out. The abridged English gives the same: they will be moved and those who are in them will come out. His sentence has an order. The ground moves first, and the coming out follows from it, joined by fa, and so. In his picture the graves themselves stir, and their people emerge because they have stirred.",
+            "bn": "দ্বিতীয় কণ্ঠটি এখানে নতুন। ইবন কাসীরের আরবিতে সুদ্দীর কথা: তুবা'সিরু, তুহাররাকু ফা-ইয়াখরুজু মান ফীহা, কবরগুলো নড়ে উঠবে, ফলে ভেতরের মানুষেরা বেরিয়ে আসবে। সংক্ষিপ্ত ইংরেজি সংস্করণও একই কথা বলে। তাঁর বাক্যে একটা ক্রম আছে। আগে মাটি নড়ে, তারপর তার ফল হিসেবে মানুষ বেরোয়। দুটোকে জুড়ে রেখেছে ফা, যার অর্থ ফলে। তাঁর ছবিতে কবর নিজেই নড়ে ওঠে, আর সেই নড়ার ফলেই তার বাসিন্দারা বাইরে আসে।"
+          },
+          {
+            "en": "Al-Baghawi joins the threads in one line: buhithat, searched; wa qulliba turabuha, and its soil was turned over; and what is in them of the dead was raised alive. He names the soil, the last thing a mourner sees when a grave is closed, and in his account the first thing to give way. Put beside at-Tabari's uthirat, stirred up, and al-Qurtubi's qullibat, overturned, the commentators give a cluster of verbs for one event: searched, moved, turned, stirred, each seeing it from a slightly different side.",
+            "bn": "বাগাভী এক লাইনে সব সুতো জুড়ে দেন: বুহিসাত, তল্লাশি করা হবে; ওয়া কুল্লিবা তুরাবুহা, তার মাটি উল্টে দেওয়া হবে; আর ভেতরের মৃতদের জীবিত ওঠানো হবে। তিনি মাটির কথা আলাদা করে বলেন। কবর বন্ধ করার সময় শোকার্ত মানুষ শেষ যা দেখে, তা এই মাটি। আর তাঁর বর্ণনায় সেটাই প্রথম সরে যায়। তাবারীর উসীরাত, নাড়া দেওয়া, আর কুরতুবীর কুল্লিবাত, উল্টে দেওয়া, এগুলো পাশে রাখলে একই ঘটনার জন্য পাওয়া যায় একগুচ্ছ ক্রিয়া: খোঁজা, নাড়া, উল্টানো, আলোড়িত করা। প্রতিটি ঘটনাটিকে দেখে একটু ভিন্ন দিক থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Overturned by the Raising",
+          "bn": "পুনরুত্থানেই কবর ওলটায়"
+        },
+        "p": [
+          {
+            "en": "A quieter difference lies in how the commentators relate the overturning to the raising. Al-Qurtubi and al-Baghawi describe two acts in sequence: the graves are overturned, and the dead are brought out. As-Sa'di and the Muyassar fold the two into one. As-Sa'di explains the verb by its result, bi-an ukhrijat, by their being made to bring out what is in them of the dead. The Muyassar says the graves are overturned bi-ba'thi man kana fiha, by means of the raising of those who were in them.",
+            "bn": "উল্টে যাওয়া আর পুনরুত্থানের সম্পর্ক তাফসীরকারেরা কীভাবে দেখেন, সেখানে একটা নিচু স্বরের পার্থক্য আছে। কুরতুবী আর বাগাভী দুটি কাজের কথা বলেন, একটির পর আরেকটি। আগে কবর উল্টে দেওয়া হয়, তারপর মৃতদের বের করা হয়। সা'দী আর মুয়াসসার দুটোকে এক করে ফেলেন। সা'দী ক্রিয়াটির ব্যাখ্যা দেন তার ফল দিয়ে: বি-আন উখরিজাত, অর্থাৎ ভেতরের মৃতদের বের করিয়ে আনার মাধ্যমে। মুয়াসসার বলে, কবর উল্টে যায় বি-বা'সি মান কানা ফীহা, যারা তাতে ছিল তাদের পুনরুত্থানের মাধ্যমে।"
+          },
+          {
+            "en": "On that reading the graves are not first broken open so that the dead may leave. The raising of the dead is itself what overturns them. The two descriptions do not compete; the second simply keeps the eye on the people rather than the ground. Ma'arif al-Qur'an, summing up the four opening verses under 82:5, gives the plainest gloss: the graves are overturned, that is, corpses will emerge from their graves.",
+            "bn": "এ ব্যাখ্যায় মৃতরা বেরোবে বলে আগে কবর ভাঙা হয় না। মৃতদের উঠে আসাটাই কবরকে উল্টে দেয়। দুই বর্ণনার মধ্যে কোনো বিরোধ নেই। দ্বিতীয় বর্ণনা শুধু চোখটা মাটি থেকে সরিয়ে মানুষের উপর রাখে। মাআরিফুল কুরআন ৮২:৫ আয়াতের আলোচনায় শুরুর চারটি আয়াতের সারকথা টানে, আর সবচেয়ে সাদামাটা ব্যাখ্যাটা দেয়: কবর উল্টে যাবে, অর্থাৎ মৃতদেহগুলো তাদের কবর থেকে বেরিয়ে আসবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Gold and Silver Within",
+          "bn": "পেটের ভেতরের সোনা-রুপা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records one reading that goes another way. Qala qawmun minhum al-Farra': some, among them al-Farra', said that bu'thirat means akhrajat ma fi batniha min adh-dhahabi wa-l-fiddah, they brought out what is in their bellies of gold and silver. He adds: wa dhalika min ashrat as-sa'a, and that is among the signs of the Hour, that the earth brings out its gold and its silver. On this view what the graves give up is treasure, and the clause names a sign of the Hour.",
+            "bn": "কুরতুবী এমন একটি ব্যাখ্যাও লিখে রাখেন, যা অন্য পথে যায়। কালা কাওমুন মিনহুমুল ফাররা: একদল বলেছেন, তাঁদের মধ্যে ফাররাও আছেন, যে বু'সিরাত মানে আখরাজাত মা ফী বাতনিহা মিনায যাহাবি ওয়াল ফিদ্দাহ, তারা তাদের পেটের ভেতরের সোনা-রুপা বের করে দিল। কুরতুবী যোগ করেন: ওয়া যালিকা মিন আশরাতিস সাআহ, আর এটা কিয়ামতের আলামতগুলোর একটি, যে পৃথিবী তার সোনা-রুপা বের করে দেবে। এ মতে কবর যা ফিরিয়ে দেয় তা গুপ্তধন, আর বাক্যটি কিয়ামতের একটি আলামতের কথা বলে।"
+          },
+          {
+            "en": "The two readings differ, then, on what comes out and on when. For the larger group, at-Tabari, al-Baghawi, as-Sa'di, the Muyassar, as-Suddi in Ibn Kathir, and al-Qurtubi's own first gloss, the graves give up the dead, alive, at the raising. For al-Farra' and those with him, they give up buried gold and silver, as one of the signs before the Hour. Al-Qurtubi places the second view after the first and does not weigh one against the other. The other commentators fetched here do not mention it.",
+            "bn": "তাহলে দুই ব্যাখ্যার পার্থক্য দুই জায়গায়: কী বেরোয়, আর কখন। বড় দলটির মতে কবর ফিরিয়ে দেয় মৃতদের, জীবিত অবস্থায়, পুনরুত্থানের সময়। এ দলে আছেন তাবারী, বাগাভী, সা'দী, মুয়াসসার, ইবন কাসীরের বর্ণনায় সুদ্দী, আর কুরতুবীর নিজের প্রথম ব্যাখ্যা। ফাররা ও তাঁর সঙ্গীদের মতে কবর ফিরিয়ে দেয় মাটিচাপা সোনা-রুপা, কিয়ামতের আগের আলামত হিসেবে। কুরতুবী দ্বিতীয় মতটি রাখেন প্রথমটির পরে, একটিকে অন্যটির চেয়ে ভারী করেন না। এখানে আনা অন্য তাফসীরগুলো এ মতের উল্লেখই করে না।"
+          },
+          {
+            "en": "This study keeps both readings and settles neither. What a reader may notice is only that both turn on the same image: something hidden in the ground, kept out of sight for a long time, brought up into the open. Whether what comes up is the dead or the wealth that people buried, the verse leaves nothing where it was put. Neither the grave nor the hoard is a place where anything stays hidden for good.",
+            "bn": "এ পাঠ দুটি ব্যাখ্যাই রাখে, কোনোটির পক্ষে রায় দেয় না। পাঠক শুধু এটুকু খেয়াল করতে পারেন যে দুটোরই কেন্দ্রে একই ছবি। মাটির নিচে কিছু লুকানো আছে, দীর্ঘ সময় চোখের আড়ালে ছিল, এখন খোলা জায়গায় তুলে আনা হচ্ছে। উঠে আসুক মৃত মানুষ কিংবা মানুষের পুঁতে রাখা সম্পদ, আয়াত কোনো কিছুকেই রাখা জায়গায় থাকতে দেয় না। কবর হোক বা গুপ্তধনের গর্ত, কোথাও কিছু চিরকাল লুকিয়ে থাকে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Treasure Brought to Light",
+          "bn": "আলোয় উঠে আসা ধন"
+        },
+        "p": [
+          {
+            "en": "No commentator fetched for this verse attaches a hadith to it. Ibn Kathir recalls, at the head of the surah, a narration from Ibn 'Umar about reciting this surah together with 81 and 84; his text names no collection, so it is only mentioned here. There is, though, a sound narration about the earth bringing out its gold and silver. None of these texts links it to 82:4, and it speaks of the earth, not of graves. Setting it beside al-Farra''s reading is this study's own choice.",
+            "bn": "এ আয়াতের জন্য আনা কোনো তাফসীর এর সঙ্গে কোনো হাদীস জুড়ে দেয়নি। সূরার শুরুতে ইবন কাসীর ইবন উমর (রাঃ) থেকে একটি বর্ণনার কথা মনে করিয়ে দেন, যার বিষয় ৮১ ও ৮৪ নম্বর সূরার সঙ্গে এ সূরা পাঠ করা। তাঁর লেখায় কোনো হাদীসগ্রন্থের নাম নেই, তাই এখানে শুধু উল্লেখ রইল। তবে পৃথিবীর সোনা-রুপা বের করে দেওয়া নিয়ে একটি সহীহ বর্ণনা আছে। এ তাফসীরগুলোর কোনোটি একে ৮২:৪-এর সঙ্গে যুক্ত করেনি, আর এতে কথা পৃথিবীর, কবরের নয়। ফাররার ব্যাখ্যার পাশে একে রাখা এ পাঠের নিজের সিদ্ধান্ত।"
+          },
+          {
+            "en": "Muslim records it in his Sahih, number 1013, from Abu Huraira, from the Prophet ﷺ. Its gist is that the earth will bring out its buried gold and silver, and that no one will take from it. The full wording is quoted in the study of 99:1 and is not repeated here. What matters for this verse is only the image it shares with al-Farra''s reading: wealth that the ground had hidden, brought up into the open.",
+            "bn": "মুসলিম তাঁর সহীহ গ্রন্থে ১০১৩ নম্বরে আবু হুরায়রা (রাঃ) সূত্রে নবী ﷺ থেকে এটি বর্ণনা করেছেন। এর সারকথা: পৃথিবী তার মাটিচাপা সোনা-রুপা বের করে দেবে, আর কেউ তা থেকে কিছু নেবে না। পুরো ভাষ্য ৯৯:১ আয়াতের পাঠে উদ্ধৃত হয়েছে, এখানে আর পুনরাবৃত্তি নেই। এ আয়াতের জন্য দরকারি শুধু সেই ছবিটুকু, যা ফাররার ব্যাখ্যার সঙ্গে মেলে: মাটি যে সম্পদ লুকিয়ে রেখেছিল, তা খোলা জায়গায় উঠে আসা।"
+          },
+          {
+            "en": "Whichever reading of the verse one follows, the lesson meets the reader at the same place. What the ground finally gives up is either people or treasure. The treasure is only brought into the open; the people are brought out alive, and only they are asked, in the next verse, what they sent ahead and what they kept back. Wealth hidden in the ground and wealth held hard in the hand end the same way: neither goes with its owner into 82:5.",
+            "bn": "আয়াতের যে ব্যাখ্যাই ধরা হোক, শিক্ষা এসে দাঁড়ায় একই জায়গায়। শেষে মাটি ফিরিয়ে দেয় হয় মানুষ, নয় ধন। ধন শুধু খোলা জায়গায় উঠে আসে। মানুষকে তোলা হয় জীবিত অবস্থায়, আর পরের আয়াতে প্রশ্ন ওঠে কেবল তাদের নিয়েই: কী আগে পাঠিয়েছে, কী পেছনে রেখে এসেছে। মাটির নিচে লুকানো সম্পদ আর হাতে শক্ত করে আঁকড়ে রাখা সম্পদ, দুটোর পরিণতি একই। কোনোটিই মালিকের সঙ্গে ৮২:৫-এ পৌঁছায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Brought Out Alive to Know",
+          "bn": "জীবিত ওঠা, জানার জন্য"
+        },
+        "p": [
+          {
+            "en": "The verse is not complete on its own. Al-Qurtubi calls 82:5, a soul will know what it has put forth and kept back, the answer to the opening clause, and explains that in al-Hasan's view the opening is an oath and what it swears to is a soul will know. He also sets 82:5 beside 75:13, man will be informed that Day of what he put forth and kept back. Beyond that, how the four clauses lead to their answer belongs to the study of 82:2.",
+            "bn": "আয়াতটি একা সম্পূর্ণ নয়। কুরতুবী বলেন, ৮২:৫, অর্থাৎ প্রত্যেক প্রাণ জানবে সে কী আগে পাঠিয়েছে আর কী পেছনে রেখেছে, এটিই শুরুর বাক্যের জবাব। তিনি ব্যাখ্যা দেন, আল-হাসানের মতে শুরুর বাক্যগুলো কসম, আর সেই কসম যে কথার উপর, তা হলো প্রত্যেক প্রাণ জানবে। তিনি ৮২:৫-কে ৭৫:১৩ আয়াতের পাশেও রাখেন: সেদিন মানুষকে জানানো হবে সে কী আগে পাঠিয়েছে আর কী পেছনে রেখেছে। এর বাইরে চারটি বাক্য কীভাবে জবাবে গিয়ে মেলে, সে আলোচনা ৮২:২ আয়াতের পাঠের।"
+          },
+          {
+            "en": "The placing still says something. The graves come last of the four, directly before nafs, a soul. Those brought out alive in 82:4 are the ones who know in 82:5. Three commentators said the dead come out alive, and the next verse at once says what that life is for. Ma'arif al-Qur'an explains what a person sent ahead as the good or evil act he has done in his life, and what he left behind as what he failed to do or refrained from doing.",
+            "bn": "তবু বিন্যাসটা কিছু বলে। চারটির মধ্যে কবর আসে সবার শেষে, ঠিক নাফস, অর্থাৎ প্রাণ শব্দটির আগে। ৮২:৪-এ যাদের জীবিত বের করে আনা হলো, ৮২:৫-এ জানবে তারাই। তিনজন তাফসীরকার বলেছেন মৃতরা জীবিত হয়ে বেরোবে, আর পরের আয়াত সঙ্গে সঙ্গে জানিয়ে দেয় সেই জীবন কিসের জন্য। মাআরিফুল কুরআন ব্যাখ্যা করে, আগে পাঠানো মানে জীবনে করা ভালো বা মন্দ আমল। আর পেছনে রেখে আসা মানে যা সে করতে পারেনি বা করা থেকে বিরত থেকেছে।"
+          },
+          {
+            "en": "So the overturned graves do not open onto a blank. The person who rises does so into knowledge of a record already written. For now the ground is closed, and the reader stands on its open side, where the record can still be added to. Every grave a mourner walks away from is still sealed, and the mourner who walks away can still send something ahead. The verse tells of the overturning in advance so that, when it comes, what rises with each soul is something it will be glad to see.",
+            "bn": "তাই উল্টে যাওয়া কবর কোনো শূন্যতায় খোলে না। যে ওঠে, সে ওঠে আগেই লেখা হয়ে যাওয়া এক আমলনামার জ্ঞানের দিকে। আপাতত মাটি বন্ধ। পাঠক দাঁড়িয়ে আছেন তার খোলা পাশে, যেখানে এখনো আমলনামায় কিছু যোগ করা যায়। শোকার্ত মানুষ যে কবর থেকে ফিরে আসে, তা এখনো বন্ধ, আর যে ফিরে আসে সে এখনো কিছু আগে পাঠাতে পারে। আয়াত ঘটনাটি আগেভাগে জানিয়ে দেয়, যাতে তা যখন ঘটবে, প্রত্যেক প্রাণের সঙ্গে এমন কিছু ওঠে, যা দেখে সে খুশি হবে।"
+          }
+        ]
+      }
+    ]
+  },
   "82:6": {
     "sections": [
       {
