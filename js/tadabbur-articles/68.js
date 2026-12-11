@@ -2211,6 +2211,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "68:36-37": {
+    "sections": [
+      {
+        "h": {
+          "en": "Nine Words, Two Questions",
+          "bn": "নয় শব্দে দুটি প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Ma lakum kayfa tahkumun. Am lakum kitabun fihi tadrusun. What is the matter with you? How do you judge? Or do you have a book in which you study? Four Arabic words, then five, and both verses are questions. They come straight after a promise and a question. In 68:34 the surah states that the righteous have, with their Lord, the Gardens of Pleasure; in 68:35 it asks whether the Muslims will be treated like the criminals. These two verses press that question further, and put it to the listeners directly.",
+            "bn": "মা লাকুম কাইফা তাহকুমূন। আম লাকুম কিতাবুন ফীহি তাদরুসূন। তোমাদের কী হয়েছে? কেমন বিচার করছ? নাকি তোমাদের কাছে এমন কোনো কিতাব আছে, যা তোমরা পড়ে থাক? আরবিতে প্রথম আয়াতে চারটি শব্দ, দ্বিতীয়টিতে পাঁচ, আর দুটিই প্রশ্ন। এদের ঠিক আগে আছে একটি প্রতিশ্রুতি আর একটি প্রশ্ন। ৬৮:৩৪ আয়াতে সূরা জানায়, মুত্তাকীদের জন্য তাদের রবের কাছে আছে নিয়ামতে ভরা জান্নাত। ৬৮:৩৫ আয়াতে প্রশ্ন আসে: মুসলিমদের কি অপরাধীদের মতো গণ্য করা হবে? এই দুই আয়াত সেই প্রশ্নকে আরও এগিয়ে নেয়, আর এবার তা সরাসরি শ্রোতাদের সামনে রাখে।"
+          },
+          {
+            "en": "The Muyassar explains 68:35 and 68:36 together, and its paraphrase shows how they join. Shall We make al-khadi'in lillah bit-ta'ah, those who humble themselves to Allah in obedience, like the disbelievers? Then: what is wrong with you, how did you pass this unjust judgement, making them equal in reward? The first verse asks whether Allah would do such a thing; the second asks the listeners how they came to decide that He would. The run of questions goes on after these two, and its later links are treated in the articles on 68:39 and 68:41.",
+            "bn": "মুয়াসসার ৬৮:৩৫ ও ৬৮:৩৬ আয়াতের ব্যাখ্যা দেয় একসঙ্গে, আর তার ভাষ্য থেকেই বোঝা যায় দুটি কীভাবে জোড়া লেগেছে। যারা আনুগত্যের মাধ্যমে আল্লাহর সামনে বিনত হয়, তাদের কি আমি কাফিরদের মতো করে দেব? তারপর: তোমাদের কী হলো, এমন অন্যায় রায় তোমরা কীভাবে দিলে, সওয়াবে দুই দলকে সমান করে দিলে? প্রথম আয়াত জানতে চায়, আল্লাহ কি এমন করবেন। দ্বিতীয়টি শ্রোতাদের জিজ্ঞেস করে, তিনি এমন করবেন বলে তারা সিদ্ধান্তে পৌঁছাল কীভাবে। এ দুটির পরও প্রশ্নের ধারা চলতে থাকে। তার পরের কড়িগুলো নিয়ে আলোচনা আছে ৬৮:৩৯ ও ৬৮:৪১ আয়াতের প্রবন্ধে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verdict Already Passed",
+          "bn": "যে রায় আগেই দেওয়া হয়ে গেছে"
+        },
+        "p": [
+          {
+            "en": "Ma lakum, literally what is with you, is a question that expects no answer. Kayfa tahkumun follows: how do you judge? The verb comes from the root h-k-m, the root of hukm, a ruling or verdict, and al-Qurtubi, as-Sa'di and the Muyassar all use the word hukm in their glosses. None of the commentators reads the verse as a request for information. Each treats what is being asked about as a judgement the listeners have already made, and made wrongly. Where they differ is in what they say was wrong with it.",
+            "bn": "মা লাকুম, আক্ষরিক অর্থে তোমাদের সঙ্গে কী আছে। এ এমন প্রশ্ন, যার কোনো উত্তর আশা করা হয় না। তারপর কাইফা তাহকুমূন: কেমন বিচার করছ? ক্রিয়াটি এসেছে হা-কাফ-মীম ধাতু থেকে, যা থেকে এসেছে হুকুম, মানে রায় বা ফয়সালা। কুরতুবী, সা'দী আর মুয়াসসার তিনজনই নিজেদের ব্যাখ্যায় হুকুম শব্দটি ব্যবহার করেন। তাফসীরকারদের কেউই আয়াতটিকে কিছু জানতে চাওয়ার প্রশ্ন হিসেবে পড়েন না। প্রত্যেকের কাছে প্রশ্নের বিষয়টা এমন এক রায়, যা শ্রোতারা আগেই দিয়ে ফেলেছে, আর রায়টা ভুল। তাঁদের পার্থক্য শুধু এখানে: রায়ের ভুলটা ঠিক কোথায়।"
+          },
+          {
+            "en": "Ibn Kathir's gloss is the shortest: kayfa tazunnuna dhalik, how do you suppose that? He places the fault in what they supposed. The Muyassar changes the tense. Where the verse has the present, tahkumun, its paraphrase has the past, kayfa hakamtum hadha al-hukm al-ja'ir, how did you pass this unjust judgement, as though the verdict were already on record. The same verb returns at the close of 68:39, where the listeners are asked whether they hold oaths from Allah that they will have whatever they judge.",
+            "bn": "ইবন কাসীরের ব্যাখ্যা সবচেয়ে ছোট: কাইফা তাযুন্নূনা যালিক, এমন ধারণা তোমরা কীভাবে কর? ভুলটা তিনি রাখেন তাদের ধারণার মধ্যে। মুয়াসসার কালটাই বদলে দেয়। আয়াতে আছে বর্তমান কালের তাহকুমূন, অথচ তার ভাষ্যে অতীত কাল: কাইফা হাকামতুম হাযাল হুকমাল জাইর, এমন অন্যায় রায় তোমরা কীভাবে দিলে? যেন রায়টা আগেই লেখা হয়ে গেছে। একই ক্রিয়া আবার ফিরে আসে ৬৮:৩৯ আয়াতের শেষে। সেখানে শ্রোতাদের জিজ্ঞেস করা হয়, আল্লাহর কাছ থেকে তাদের কাছে কি এমন শপথ আছে যে, তারা যা রায় দেবে তা-ই পাবে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Equal in His Honour?",
+          "bn": "তাঁর সম্মানে কি দুজন সমান?"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's paraphrase names the two parties and the thing in which they would be made equal. A-taj'aluna al-muti' lillah min 'abidihi wal-'asi lahu minhum fi karamatihi sawa'an: do you make the one of His servants who obeys Allah and the one of them who disobeys Him equal in His honour? Both are called His servants. The question is not whether they belong to Him but whether they will be treated alike, and karama, honour, is at-Tabari's word for what is at stake.",
+            "bn": "তাবারীর ভাষ্যে দুই পক্ষের নাম আছে, আর আছে সেই জিনিসের নাম যাতে তাদের সমান করে দেওয়া হচ্ছে। আতাজআলূনাল মুতীআ লিল্লাহি মিন ইবাদিহি ওয়াল আসিয়া লাহু মিনহুম ফী কারামাতিহি সাওয়াআ: তাঁর বান্দাদের মধ্যে যে আল্লাহর আনুগত্য করে, আর যে তাঁর নাফরমানি করে, তোমরা কি তাঁর সম্মানে দুজনকে সমান করে দিচ্ছ? দুজনকেই বলা হয়েছে তাঁর বান্দা। প্রশ্নটা তাই এ নিয়ে নয় যে তারা তাঁর কি না। প্রশ্ন হলো, দুজনের সঙ্গে কি একই আচরণ হবে। আর যা নিয়ে কথা, তার জন্য তাবারীর শব্দ কারামা, অর্থাৎ সম্মান।"
+          },
+          {
+            "en": "He then gives the meaning as Allah's own address, opening with yaqulu jalla thana'uhu, He says, exalted be His praise: la tusawwu baynahuma, do not make the two equal, for they are not equal with Allah. Bal al-muti' lahu al-karama ad-da'ima, wal-'asi lahu al-hawan al-baqi: rather, the one who obeys Him has lasting honour, and the one who disobeys Him has abiding disgrace. The two outcomes are set as exact opposites, honour against disgrace, and both are given the same permanence.",
+            "bn": "এরপর তিনি অর্থটি তুলে ধরেন আল্লাহর নিজের সম্বোধন হিসেবে। শুরু করেন ইয়াকূলু জাল্লা সানাউহু দিয়ে, অর্থাৎ মহিমান্বিত প্রশংসার অধিকারী তিনি বলছেন: লা তুসাওয়ূ বাইনাহুমা, দুজনকে সমান কোরো না, কারণ আল্লাহর কাছে তারা সমান নয়। বরং যে তাঁর আনুগত্য করে, তার জন্য স্থায়ী সম্মান, আল কারামাতুদ দাইমা। আর যে তাঁর নাফরমানি করে, তার জন্য চিরস্থায়ী লাঞ্ছনা, আল হাওয়ানুল বাকী। দুই পরিণতি একেবারে বিপরীত, সম্মানের সামনে লাঞ্ছনা। অথচ দুটিকেই দেওয়া হয়েছে একই রকম স্থায়িত্ব।"
+          },
+          {
+            "en": "The Muyassar names the two parties in other terms. For al-muslimin in 68:35 it writes those who humble themselves to Allah in obedience, and for al-mujrimin it writes al-kafirin, the disbelievers. At-Tabari writes the obedient and the disobedient. The two pairs describe one division from different sides: the Muyassar by where a person stands in faith, at-Tabari by what a person does. Neither sets his wording against the other's, and nothing in the sources consulted treats the two as rival readings of the verse.",
+            "bn": "মুয়াসসার দুই পক্ষকে চেনায় অন্য শব্দে। ৬৮:৩৫ আয়াতের আল মুসলিমীনের জায়গায় সে লেখে: যারা আনুগত্যের মাধ্যমে আল্লাহর সামনে বিনত হয়। আর আল মুজরিমীনের জায়গায় লেখে আল কাফিরীন, অর্থাৎ কাফিররা। তাবারী লেখেন অনুগত আর নাফরমান। একই ভাগাভাগিকে দুই জোড়া শব্দ দেখায় দুই দিক থেকে। মুয়াসসার দেখায় ঈমানের দিক থেকে মানুষটি কোথায় দাঁড়িয়ে, তাবারী দেখান সে কী করে। কেউ কারও শব্দের বিরোধিতা করেননি। যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এ দুটিকে আয়াতের পরস্পরবিরোধী ব্যাখ্যা হিসেবে দেখে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Crooked Ruling, a Corrupt View",
+          "bn": "বাঁকা রায়, নষ্ট মত"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi gives the judgement a name: hadha al-hukm al-a'waj, this crooked judgement. Then he says what made it crooked. Ka-anna amr al-jaza' mufawwadun ilaykum: as if the matter of recompense had been handed over to you, so that you could rule in it as you wished, that you have of good what the Muslims have. The fault he points to lies not only in what the verdict says but in the seat from which it was given. Recompense was never theirs to assign.",
+            "bn": "কুরতুবী রায়টার একটা নাম দেন: হাযাল হুকমুল আওয়াজ, এই বাঁকা রায়। তারপর বলেন, বাঁকা হলো কেন। কাআন্না আমরাল জাযাই মুফাওয়াদুন ইলাইকুম: যেন প্রতিদানের বিষয়টা তোমাদের হাতে ছেড়ে দেওয়া হয়েছে, আর তোমরা ইচ্ছেমতো তাতে রায় দিতে পার যে, মুসলিমদের ভাগে যে কল্যাণ আছে, তোমাদের ভাগেও তা-ই আছে। তাঁর চোখে ভুলটা শুধু রায়ের কথায় নয়, যে আসনে বসে রায়টা দেওয়া হলো সেখানেও। প্রতিদান বণ্টনের ভার কখনো তাদের হাতে ছিল না।"
+          },
+          {
+            "en": "As-Sa'di frames the point as a general rule. Man zanna annahu yusawwihim fi ath-thawab: whoever thinks that He makes them equal in reward has judged badly, asa'a al-hukm. His judgement, as-Sa'di goes on, is hukmun batil, a false judgement, and his view ra'yun fasid, a corrupt one. The wording names no time, place or people; it is said of anyone who holds the thought. And it uses the same verb as Ibn Kathir, zanna, to think or suppose, so both men locate the error in a supposition.",
+            "bn": "সা'দী কথাটাকে সাধারণ নিয়মের রূপ দেন। মান যান্না আন্নাহু ইউসাওয়ীহিম ফিস সাওয়াব: যে ভাবে, তিনি সওয়াবে তাদের সমান করে দেবেন, সে মন্দ রায় দিল, আসাআল হুকম। সা'দী আরও বলেন, তার রায় হুকমুন বাতিল, অর্থাৎ ভ্রান্ত রায়, আর তার মত রায়ুন ফাসিদ, নষ্ট মত। এ কথায় কোনো কাল, জায়গা বা জনগোষ্ঠীর নাম নেই। যে-ই এমন ভাবনা মনে রাখে, কথাটা তার সম্পর্কেই। ক্রিয়াটিও সেই একই, যা ইবন কাসীর ব্যবহার করেছেন: যান্না, অর্থাৎ ধারণা করা। দুজনই তাই ভুলটা খুঁজে পান একটা ধারণার মধ্যে।"
+          },
+          {
+            "en": "Set side by side, the glosses on 68:36 do not disagree. They look at one wrong verdict from several angles. At-Tabari names what it would deny, the honour owed to obedience. Ibn Kathir names the kind of thought it is, a supposition. The Muyassar calls it unjust and places its harm in reward. Al-Qurtubi calls it crooked and places its error in presumption. As-Sa'di calls it false and its holder's view corrupt. Together they describe one mistake: deciding, without warrant, that obedience makes no difference.",
+            "bn": "৬৮:৩৬ আয়াতের ব্যাখ্যাগুলো পাশাপাশি রাখলে কোনো মতবিরোধ চোখে পড়ে না। একটি ভুল রায়কে তাঁরা দেখেন কয়েকটি দিক থেকে। তাবারী দেখান রায়টা কী অস্বীকার করে: আনুগত্যের প্রাপ্য সম্মান। ইবন কাসীর দেখান এটা কোন জাতের ভাবনা: নিছক ধারণা। মুয়াসসার একে বলে অন্যায়, আর তার ক্ষতি দেখায় সওয়াবের হিসাবে। কুরতুবী একে বলেন বাঁকা, আর ভুলটা দেখান অনধিকার স্পর্ধায়। সা'দী বলেন রায়টা ভ্রান্ত, আর যার রায় তার মত নষ্ট। সব মিলিয়ে তাঁরা একটিই ভুলের বর্ণনা দেন: কোনো দলিল ছাড়াই ধরে নেওয়া যে আনুগত্যে কিছু আসে যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Studied, Memorised, Handed Down",
+          "bn": "পড়া, মুখস্থ, হাতে হাতে পৌঁছানো"
+        },
+        "p": [
+          {
+            "en": "The second question moves from how they judged to the authority for it. Am lakum kitabun: or do you have a book? Al-Baghawi supplies the missing words, nazala min 'ind Allah, sent down from Allah, so the book in question is revealed scripture. Fihi, in it, he glosses as fi hadha al-kitab, in this book, and tadrusun as taqra'un, you read. On his reading the verse asks, in a few words, whether there is a revealed text these people read that tells them so.",
+            "bn": "দ্বিতীয় প্রশ্ন রায়ের ধরন থেকে সরে যায় রায়ের দলিলের দিকে। আম লাকুম কিতাবুন: নাকি তোমাদের কাছে কোনো কিতাব আছে? বাগাভী এখানে না-বলা কথাটুকু জুড়ে দেন: নাযালা মিন ইনদিল্লাহ, যা আল্লাহর কাছ থেকে নাযিল হয়েছে। অর্থাৎ এখানে যে কিতাবের কথা, তা আসমানি কিতাব। ফীহি, তাতে, এর ব্যাখ্যায় তিনি বলেন ফী হাযাল কিতাব, এই কিতাবে। আর তাদরুসূন মানে তাকরাঊন, তোমরা পড়। তাঁর পাঠে আয়াতের প্রশ্ন অল্প কথায় এই: এমন কোনো নাযিল হওয়া কিতাব কি আছে, যা পড়ে এরা এ কথা জেনেছে?"
+          },
+          {
+            "en": "Ibn Kathir, quoting 68:37 and 68:38 together, describes the book such a claim would need. Is there then in your hands a book sent down from heaven, tadrusunahu wa tahfazunahu wa tatadawalunahu, which you study, memorise and pass among yourselves, the later generations taking it from the earlier, containing a firm ruling, as you claim? Each item raises the bar: a text in the hand, kept by study and memory, carried down the generations, and plain enough to settle the matter. His closing words, kama tadda'unahu, as you claim, keep the claim theirs.",
+            "bn": "ইবন কাসীর ৬৮:৩৭ ও ৬৮:৩৮ আয়াত একসঙ্গে উদ্ধৃত করে বলেন, এমন দাবির জন্য কেমন কিতাব লাগবে। তোমাদের হাতে কি আসমান থেকে নাযিল হওয়া এমন কোনো কিতাব আছে, তাদরুসূনাহু ওয়া তাহফাযূনাহু ওয়া তাতাদাওয়ালূনাহু, যা তোমরা পড়, মুখস্থ রাখ, আর নিজেদের মধ্যে হাতবদল কর, পরের প্রজন্ম আগের প্রজন্মের কাছ থেকে নেয়? যাতে আছে পাকা কোনো ফয়সালা, যেমনটা তোমরা দাবি কর? প্রতিটি শর্তে মাপকাঠি আরও উঁচু হয়। হাতে থাকা লেখা, পড়া আর মুখস্থের মাধ্যমে রক্ষা করা, প্রজন্ম থেকে প্রজন্মে পৌঁছানো, আর বিষয়টা মীমাংসা করার মতো স্পষ্ট। শেষের কথাটি, কামা তাদ্দাঊনাহু, যেমনটা তোমরা দাবি কর, দাবিটাকে তাদের ঘাড়েই রেখে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Page Where Both Look Alike",
+          "bn": "যে পাতায় দুজনই এক"
+        },
+        "p": [
+          {
+            "en": "At-Tabari names those addressed: yaqulu ta'ala dhikruhu lil-mushrikina bihi min Quraysh, He says to those of Quraysh who associate partners with Him. His paraphrase ties the book to the verdict of 68:36. Do you, O people, in making the Muslims and the criminals equal in Allah's honour, have a book sent down from Allah, brought to you by one of His messengers, saying that you shall have whatever you choose, so that you study in it what you say? On his reading such a book would also need a messenger to bring it.",
+            "bn": "কাদের সম্বোধন করা হচ্ছে, তাবারী তা জানিয়ে দেন: ইয়াকূলু তাআলা যিকরুহু লিল মুশরিকীনা বিহী মিন কুরাইশ, কুরাইশের যারা তাঁর সঙ্গে শিরক করে, তিনি তাদের বলছেন। তাঁর ভাষ্য কিতাবের প্রশ্নকে বেঁধে দেয় ৬৮:৩৬ আয়াতের রায়ের সঙ্গে। হে লোকেরা, আল্লাহর সম্মানে মুসলিম আর অপরাধীদের যে তোমরা সমান করে দিচ্ছ, তার পক্ষে কি তোমাদের কাছে আল্লাহর কাছ থেকে নাযিল হওয়া কোনো কিতাব আছে, যা তাঁর কোনো রাসূল তোমাদের কাছে নিয়ে এসেছেন? যাতে লেখা আছে, তোমরা যা বেছে নেবে তা-ই পাবে, আর তোমরা যা বলছ তা তাতে পড়ে নাও? তাঁর পাঠে এমন কিতাবের জন্য একজন রাসূলও লাগত, যিনি তা নিয়ে আসবেন।"
+          },
+          {
+            "en": "At-Tabari adds that the people of interpretation said the same, and cites one of them. Ibn Zayd, in a report that reached him through Yunus from Ibn Wahb, explained the verse: fihi alladhi taquluna taqra'unahu, in it is what you say, you read it, which is what tadrusunahu means. Ibn Zayd then recited 35:40, am ataynahum kitaban fa-hum 'ala bayyinatin minhu, or have We given them a book so that they stand on evidence from it, to the end of that verse. At-Tabari records the recitation without further comment.",
+            "bn": "তাবারী জানান, তাফসীরবিদরাও একই কথা বলেছেন, আর তাঁদের একজনের কথা উদ্ধৃত করেন। ইউনুস ও ইবন ওয়াহবের সূত্রে তাঁর কাছে পৌঁছানো বর্ণনায় ইবন যায়দ আয়াতটির ব্যাখ্যা দেন: ফীহিল্লাযী তাকূলূনা তাকরাঊনাহু, তোমরা যা বলছ তা তাতে আছে, তোমরা তা পড়। তাদরুসূনাহু মানে এটাই। এরপর ইবন যায়দ ৩৫:৪০ আয়াত পড়েন: আম আতাইনাহুম কিতাবান ফাহুম আলা বাইয়্যিনাতিম মিনহু, নাকি আমি তাদের এমন কোনো কিতাব দিয়েছি, যার স্পষ্ট প্রমাণের উপর তারা দাঁড়িয়ে আছে? তিনি আয়াতটি শেষ পর্যন্ত পড়েন। তাবারী এই তিলাওয়াতের কথা উল্লেখ করেন, তবে এর উপর আর কোনো মন্তব্য করেন না।"
+          },
+          {
+            "en": "Al-Qurtubi and the Muyassar say what that book would have to contain. Al-Qurtubi's gloss is a single line: do you have a book tajiduna fihi al-muti' kal-'asi, in which you find the obedient like the disobedient? The Muyassar has the same words, calls the book one sent down from heaven, and adds fa-antum tadrusuna fihi ma taqulun, so that you study in it what you say, a phrase at-Tabari also uses. In both glosses the book would have to state exactly what 68:35 denies.",
+            "bn": "সে কিতাবে কী লেখা থাকতে হতো, তা বলেন কুরতুবী আর মুয়াসসার। কুরতুবীর ব্যাখ্যা এক লাইনের: তোমাদের কাছে কি এমন কিতাব আছে, তাজিদূনা ফীহিল মুতীআ কাল আসী, যাতে তোমরা অনুগতকে নাফরমানের মতো দেখতে পাও? মুয়াসসারেও একই শব্দ। সে কিতাবটিকে বলে আসমান থেকে নাযিল হওয়া কিতাব, আর যোগ করে: ফাআনতুম তাদরুসূনা ফীহি মা তাকূলূন, ফলে তোমরা যা বলছ তা তাতে পড়ে নাও। তাবারীও ঠিক এই কথাটি ব্যবহার করেছেন। দুই ব্যাখ্যাতেই সে কিতাবকে বলতে হতো ঠিক সেই কথা, যা ৬৮:৩৫ আয়াত অস্বীকার করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Backing to Lean On",
+          "bn": "দাবির নিচে কোনো ভিত নেই"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di states the conclusion the question is built to reach. Al-mujrimun idha idda'aw dhalik fa-laysa lahum mustanad: the criminals, if they claim that, have no support, no book in which they study and recite that they are of the people of Paradise and that they shall have what they sought and chose. Mustanad is something to lean on, a backing. The question about a book asks for that backing, and as-Sa'di gives the answer the question implies: there is none.",
+            "bn": "প্রশ্নটা যে সিদ্ধান্তে পৌঁছানোর জন্য গড়া, সা'দী সেটাই বলে দেন। আল মুজরিমূনা ইযাদ্দাআও যালিকা ফালাইসা লাহুম মুসতানাদ: অপরাধীরা যদি এমন দাবি করে, তাদের কোনো ভিত্তি নেই। এমন কোনো কিতাব নেই, যা পড়ে আর তিলাওয়াত করে তারা জানবে যে তারা জান্নাতবাসী, আর তারা যা চেয়েছে ও বেছে নিয়েছে তা-ই পাবে। মুসতানাদ মানে যার উপর ভর দেওয়া যায়, পেছনের খুঁটি। কিতাবের প্রশ্ন আসলে সেই খুঁটিই চায়। আর প্রশ্নের ভেতরে যে উত্তর লুকিয়ে আছে, সা'দী তা খুলে বলেন: কোনো খুঁটি নেই।"
+          },
+          {
+            "en": "Several of these glosses already reach into the next verse, which completes the sentence: that indeed for you is whatever you choose (68:38). At-Tabari's 'whatever you choose' and as-Sa'di's 'what they sought and chose' both draw on it, and the Muyassar, explaining the two verses together, ends with a flat reply: laysa lakum dhalik, that is not yours. None of the commentaries consulted attaches a hadith or an occasion of revelation to 68:36 or 68:37, so this article cites neither.",
+            "bn": "এসব ব্যাখ্যার কয়েকটি এর মধ্যেই পরের আয়াতে ঢুকে পড়েছে, যেখানে বাক্যটা পূর্ণ হয়: নিশ্চয়ই তোমাদের জন্য তাতে আছে যা তোমরা পছন্দ কর (৬৮:৩৮)। তাবারীর কথা, যা বেছে নেবে তা-ই পাবে, আর সা'দীর কথা, যা চেয়েছে ও বেছে নিয়েছে, দুটিই সেখান থেকে নেওয়া। মুয়াসসার দুই আয়াত একসঙ্গে ব্যাখ্যা করে শেষ করে এক সোজা জবাবে: লাইসা লাকুম যালিক, ওটা তোমাদের নয়। যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই ৬৮:৩৬ বা ৬৮:৩৭ আয়াতের সঙ্গে কোনো হাদীস বা শানে নুযূল জুড়ে দেয় না। তাই এ প্রবন্ধে এর কোনোটিই নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Checking Hope Against the Book",
+          "bn": "কিতাবের মাপে নিজের আশা"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verses question a claim made by those the passage addresses, whom at-Tabari names as the idolaters of Quraysh and 68:35 calls al-mujrimin, the criminals. They describe what the text describes, and they license nothing against any living person or community. They give no reader the right to sort people into the obedient and the criminals, or to announce anyone's end. That would repeat the very fault al-Qurtubi names: ruling as if the matter of recompense had been handed over to oneself.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াত দুটি প্রশ্ন তোলে সেই দাবির উপর, যা করেছিল এই অংশে সম্বোধিত লোকেরা। তাবারী তাদের পরিচয় দেন কুরাইশের মুশরিক হিসেবে, আর ৬৮:৩৫ আয়াত তাদের বলে আল মুজরিমীন, অপরাধী। আয়াত যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে। আজকের কোনো মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এটি কোনো অনুমতি দেয় না। মানুষকে অনুগত আর অপরাধী দুই ভাগে ভাগ করার, বা কারও শেষ পরিণতি ঘোষণা করার অধিকার কোনো পাঠককে এ আয়াত দেয় না। তা করলে ঠিক সেই ভুলটাই হবে, যার কথা কুরতুবী বলেছেন: যেন প্রতিদানের বিষয়টা নিজের হাতে তুলে দেওয়া হয়েছে, এমন ভেবে রায় দেওয়া।"
+          },
+          {
+            "en": "Turned inward, the verses ask about a different book: the one a Muslim actually holds. A reader of the Qur'an can still carry assumptions it does not support: that belonging is enough, that a good name or a long record settles the account, that a duty put off will cost nothing in the end. Each is a small hukm about one's own outcome. The test of 68:37 applies to it as it applied to the first claim. Is this in the Book I study, or only in what I wish it said?",
+            "bn": "নিজের দিকে ফেরালে আয়াত দুটি আরেকটি কিতাবের কথা জিজ্ঞেস করে: যে কিতাব একজন মুসলিমের হাতে সত্যিই আছে। কুরআন পড়েও মানুষ এমন সব ধারণা বয়ে বেড়াতে পারে, যার পক্ষে কুরআনে কিছু নেই। যেমন, দলের লোক হওয়াই যথেষ্ট। সুনাম বা লম্বা আমলনামা হিসাব মিটিয়ে দেবে। ফেলে রাখা ফরজের দাম শেষে আর দিতে হবে না। এর প্রতিটিই নিজের পরিণতি নিয়ে ছোট্ট এক হুকুম। প্রথম দাবির বেলায় ৬৮:৩৭ আয়াতের যে পরীক্ষা, এখানেও সেটাই খাটে। যে কিতাব আমি পড়ি, এ কথা কি তাতে আছে, নাকি শুধু আমার মনে, যা আমি চাই সেখানে লেখা থাকুক?"
+          },
+          {
+            "en": "The test cuts both ways. It takes away the false comfort of an outcome settled in advance, and it also takes away despair, which is another verdict passed without warrant. What the Book does say stands just before these verses: for the righteous, with their Lord, are the Gardens of Pleasure (68:34). At-Tabari names what awaits whoever obeys Him, al-karama ad-da'ima, lasting honour. That is the hope the verses leave standing, and it rests on Allah's word and on obedience, not on any self-made ruling.",
+            "bn": "এ পরীক্ষা দুই দিকেই কাটে। আগে থেকে ঠিক করে রাখা পরিণতির মিথ্যা সান্ত্বনা সে কেড়ে নেয়। আবার হতাশাকেও কেড়ে নেয়, কারণ হতাশাও দলিল ছাড়া দেওয়া আরেকটা রায়। কিতাব আসলে কী বলে, তা আছে এই দুই আয়াতের ঠিক আগে: মুত্তাকীদের জন্য তাদের রবের কাছে আছে নিয়ামতে ভরা জান্নাত (৬৮:৩৪)। অনুগত বান্দার জন্য কী অপেক্ষা করছে, তাবারী তার নাম দেন: আল কারামাতুদ দাইমা, স্থায়ী সম্মান। আয়াত দুটি এই আশাটুকু অটুট রেখে যায়। আর তা দাঁড়িয়ে আছে আল্লাহর কথা ও আনুগত্যের উপর, নিজের দেওয়া কোনো রায়ের উপর নয়।"
+          }
+        ]
+      }
+    ]
+  },
   "68:39": {
     "sections": [
       {

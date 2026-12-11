@@ -56423,6 +56423,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When a shared plan goes wrong, stop trading blame and name the bound you crossed, both in what you owed Allah and in what you owed the people around you.",
     "lessonBn": "সবাই মিলে করা পরিকল্পনা ভেস্তে গেলে পরস্পরকে দোষ দেওয়া থামান। বরং কোন সীমা পেরিয়েছেন তা নিজের মুখে বলুন: আল্লাহর হকে কী ছিল, আর আশপাশের মানুষের হকে কী ছিল।"
+  },
+  "68:36-37": {
+    "reflectionEn": "Two short questions follow a promise. The surah has just said that the righteous have gardens with their Lord, and the next verses answer a claim that the obedient and the disobedient will fare alike. The answer does not argue at length. What is the matter with you? How do you judge? Then: do you have a book you study that tells you so? A hope about one's own end is a kind of ruling, and a ruling needs a source. The question reaches past its first hearers to anyone who has quietly settled how things will go for them with Allah. Where did I get that verdict? From what He has said, or from what I would like Him to have said?",
+    "reflectionBn": "একটি প্রতিশ্রুতির পরপরই দুটি ছোট প্রশ্ন। সূরা এইমাত্র বলেছে, মুত্তাকীদের জন্য তাদের রবের কাছে আছে বাগান। পরের আয়াতগুলো জবাব দেয় এমন এক দাবির, যার মতে অনুগত আর নাফরমানের পরিণতি একই হবে। জবাবে লম্বা তর্ক নেই। তোমাদের কী হয়েছে? কেমন বিচার করছ? তারপর প্রশ্ন: তোমাদের কাছে কি এমন কোনো কিতাব আছে, যা পড়ে তোমরা এ কথা জেনেছ? নিজের শেষ পরিণতি নিয়ে মনের আশাও এক রকম রায়, আর রায়ের পেছনে দলিল লাগে। প্রশ্নটা প্রথম শ্রোতাদের ছাড়িয়ে পৌঁছে যায় তার কাছেও, যে মনে মনে ঠিক করে রেখেছে আল্লাহর কাছে তার কী হবে। এই রায় আমি পেলাম কোথা থেকে? তিনি যা বলেছেন তা থেকে, নাকি আমি যা শুনতে চাই তা থেকে?",
+    "pointsEn": [
+      "When I picture my own end, what is that picture resting on: something Allah has said, or something I have assumed?",
+      "Have I ever acted as if obedience and disobedience would come to the same thing in the end, because the difference cost me something today?",
+      "Which of my certainties about reward would survive the plain question, 'Where is this written?'",
+      "The Book I own and recite: do I study it to learn what it says about me, or to find what I already want to hear?",
+      "Whose end have I already decided, for better or for worse, when that verdict was never mine to give?"
+    ],
+    "pointsBn": [
+      "নিজের শেষ পরিণতির যে ছবি আমি মনে আঁকি, তা কিসের উপর দাঁড়িয়ে? আল্লাহর কোনো কথার উপর, নাকি আমার নিজের ধারণার উপর?",
+      "আজকের দিনে পার্থক্যটা আমার কাছে কিছু দাবি করে বলে কি কখনো এমনভাবে চলেছি, যেন শেষমেশ আনুগত্য আর নাফরমানি একই জায়গায় গিয়ে দাঁড়াবে?",
+      "সওয়াব নিয়ে আমার যত নিশ্চিত ধারণা, তার কোনটা টিকবে এই সাদামাটা প্রশ্নের সামনে: কোথায় লেখা আছে?",
+      "যে কিতাব আমার ঘরে আছে, যা আমি তিলাওয়াত করি, তা কি পড়ি আমার সম্পর্কে সে কী বলে তা জানতে, নাকি যা শুনতে চাই সেটাই খুঁজে পেতে?",
+      "কার শেষ পরিণতি আমি আগেই ঠিক করে ফেলেছি, ভালো বা মন্দ, অথচ সে রায় দেওয়ার অধিকার কখনো আমার ছিল না?"
+    ],
+    "lessonEn": "Do not settle your own outcome with Allah by assumption; take your hope from what He has revealed, and never count obedience and disobedience as equal when He does not.",
+    "lessonBn": "আল্লাহর কাছে নিজের পরিণতি অনুমানে ঠিক করে নেবেন না। আশা নিন তাঁর নাযিল করা কথা থেকে, আর আনুগত্য ও নাফরমানিকে কখনো সমান ভাববেন না, কারণ তিনি এ দুটিকে সমান ধরেন না।"
   }
 };
 
