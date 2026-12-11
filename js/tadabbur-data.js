@@ -54529,6 +54529,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Worship Allah knowing He needs nothing from you, let its benefit return to your own soul, and leave your provision with the One who provides for all.",
     "lessonBn": "আল্লাহর ইবাদত করুন এ কথা জেনে যে আপনার কাছে তাঁর কোনো প্রয়োজন নেই। এর লাভ ফিরুক আপনার নিজের প্রাণে, আর রিজিকের ভার ছেড়ে দিন তাঁর হাতে, যিনি সবাইকে রিজিক দেন।"
+  },
+  "52:33-34": {
+    "reflectionEn": "Labels had already been pinned on the messenger: soothsayer, madman, poet. Now the charge moves to the message itself: he made it up. The reply does not stop to argue. It names what lies underneath, rather, they do not believe, and then turns the claim into a test: if a man could invent this, let them bring a discourse like it, if they are truthful. They spoke his language and were masters of eloquent speech, yet the test was left unanswered. The question for me is less about them. When I push away something true, is my reason really a reason, or the cover for a decision I made before I looked?",
+    "reflectionBn": "বার্তাবাহকের গায়ে আগেই কয়েকটা তকমা সেঁটে দেওয়া হয়েছিল: গণক, পাগল, কবি। এবার অভিযোগ গিয়ে পড়ল বার্তার উপর: এসব সে নিজেই বানিয়েছে। জবাবে তর্ক জুড়ে দেওয়া হয়নি। প্রথমে ভেতরের আসল কারণটা বলে দেওয়া হয়েছে: আসলে তারা ঈমানই আনেনি। তারপর দাবিটাকেই বানিয়ে দেওয়া হয়েছে পরীক্ষা। মানুষের পক্ষে এমন কথা বানানো সম্ভব হলে তারাও এর মতো একটা বাণী এনে দেখাক, যদি সত্যবাদী হয়। তারা তাঁরই ভাষায় কথা বলত, বাগ্মিতায় ছিল ওস্তাদ। তবু সে পরীক্ষার জবাব কেউ দিতে পারেনি। আমার জন্য প্রশ্নটা অবশ্য তাদের নিয়ে নয়। কোনো সত্যকে যখন আমি ঠেলে সরিয়ে দিই, আমার যুক্তিটা কি সত্যিই যুক্তি? নাকি দেখার আগেই নিয়ে ফেলা সিদ্ধান্তের উপর টানা একটা পর্দা?",
+    "pointsEn": [
+      "When I dismiss a piece of advice, do I weigh what was said, or do I go after the person who said it?",
+      "Is there a truth I keep calling just someone's opinion because accepting it would cost me something?",
+      "If my objection were fully answered tomorrow, would I accept, or would I go looking for the next one?",
+      "Have I called something easy, or second-rate, without ever trying to do it myself?",
+      "When did I last read the Qur'an slowly enough for its words, and not only its reputation, to reach me?"
+    ],
+    "pointsBn": [
+      "কোনো উপদেশ উড়িয়ে দেওয়ার সময় আমি কি কথাটা ওজন করি, নাকি যে বলেছে তার পেছনে লাগি?",
+      "এমন কোনো সত্য কি আছে, যাকে আমি বারবার 'কারও ব্যক্তিগত মত' বলে পাশ কাটাই, কারণ মেনে নিলে আমাকে কিছু ছাড়তে হবে?",
+      "কাল যদি আমার আপত্তির পুরো জবাব মিলে যায়, আমি কি মেনে নেব, নাকি নতুন কোনো আপত্তি খুঁজতে বসব?",
+      "নিজে কখনো চেষ্টা না করেই কোনো কাজকে কি আমি সহজ বা তুচ্ছ বলে দিয়েছি?",
+      "শেষ কবে এত ধীরে কুরআন পড়েছি যে শুধু তার নামডাক নয়, তার কথাগুলোও আমার কাছে পৌঁছেছে?"
+    ],
+    "lessonEn": "Before you push away something true, ask whether your objection is a real reason or only cover for a decision you had already made.",
+    "lessonBn": "কোনো সত্যকে ঠেলে সরানোর আগে নিজেকে জিজ্ঞেস করুন, আপনার আপত্তি কি সত্যিকারের কারণ, নাকি আগেই নিয়ে ফেলা সিদ্ধান্ত ঢাকার পর্দা।"
   }
 };
 

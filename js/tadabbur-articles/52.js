@@ -1771,6 +1771,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "52:33-34": {
+    "sections": [
+      {
+        "h": {
+          "en": "From the Messenger to the Message",
+          "bn": "বার্তাবাহক থেকে বার্তায়"
+        },
+        "p": [
+          {
+            "en": "Surah at-Tur, after describing the Garden, turns to the people in Makkah who rejected the Prophet ﷺ and questions them in a long run of sentences, most of them opening with am, or. Until this point the charges were about the man. 52:29 answers the labels soothsayer and madman, 52:30 reports the claim that he was a poet whose death they could sit and wait for, and 52:32 asks whether their own minds told them to say this, or whether they were simply a people who overstep every bound.",
+            "bn": "সূরা তূর জান্নাতের বর্ণনা শেষ করে ফিরে তাকায় মক্কার সেই লোকদের দিকে, যারা নবী ﷺ-কে প্রত্যাখ্যান করেছিল। তারপর একের পর এক প্রশ্ন, যার বেশির ভাগ শুরু হয় 'আম' দিয়ে, মানে 'নাকি'। এ পর্যন্ত অভিযোগগুলো ছিল মানুষটিকে ঘিরে। ৫২:২৯ গণক আর পাগল তকমার জবাব দেয়। ৫২:৩০ জানায় তাদের দাবি: সে একজন কবি, তার মৃত্যুর অপেক্ষায় বসে থাকলেই চলবে। আর ৫২:৩২ জিজ্ঞেস করে, তাদের বুদ্ধিই কি তাদের এসব বলতে বলে, নাকি তারা আসলে সীমা ছাড়ানো এক জাতি।"
+          },
+          {
+            "en": "With 52:33 the charge moves from the messenger to the message. Am yaquluna taqawwalahu: or do they say, he made it up? Six Arabic words set the claim and the reply side by side, and 52:34 answers in six more with a challenge. The two verses belong together: the first names the accusation and what lies under it, the second asks the accusers to prove it. Right after them, from 52:35, the questions turn to the accusers themselves, first their own creation and then the heavens and the earth.",
+            "bn": "৫২:৩৩-এ এসে অভিযোগ বার্তাবাহককে ছেড়ে বার্তার দিকে মোড় নেয়। আম ইয়াকূলূনা তাকাওয়্যালাহু: নাকি তারা বলে, সে এটা বানিয়ে নিয়েছে? আরবিতে মাত্র ছয়টি শব্দে দাবি আর তার জবাব পাশাপাশি বসানো। ৫২:৩৪ আরও ছয় শব্দে জবাব দেয় একটা চ্যালেঞ্জ ছুড়ে। দুটি আয়াত তাই একসঙ্গে পড়ার মতো। প্রথমটি অভিযোগের নাম বলে আর তার নিচে কী আছে তা দেখিয়ে দেয়। দ্বিতীয়টি অভিযোগকারীদের বলে, প্রমাণ করে দেখাও। এর ঠিক পরে ৫২:৩৫ থেকে প্রশ্ন ঘুরে যায় অভিযোগকারীদের নিজেদের দিকে: আগে তাদের নিজেদের সৃষ্টি, তারপর আসমান ও যমীন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Words Forced Into Being",
+          "bn": "জোর করে গড়া কথা"
+        },
+        "p": [
+          {
+            "en": "Every commentary fetched for this verse reads taqawwalahu the same way: he made the Qur'an up himself. Ibn Kathir glosses it as ikhtalaqahu wa-ftarahu min 'indi nafsihi, he invented and forged it on his own, and adds that they meant the Qur'an. At-Tabari has the idolaters say that Muhammad ﷺ taqawwala this Qur'an and takhallaqahu, made it up. The Muyassar, as-Sa'di and al-Baghawi all use the phrase min tilqa'i nafsihi, from his own self, and al-Qurtubi gives iftaʿalahu wa-ftarahu, contrived and forged it.",
+            "bn": "এ আয়াতের যত তাফসীর আনা হয়েছে, সবগুলো তাকাওয়্যালাহু শব্দটা একইভাবে বোঝে: কুরআন সে নিজেই বানিয়েছে। ইবন কাসীর এর ব্যাখ্যা দেন ইখতালাকাহু ওয়াফতারাহু মিন ইনদি নাফসিহি: নিজের থেকে বানিয়েছে, মনগড়া রচনা করেছে। সঙ্গে বলে দেন, তারা কুরআনের কথাই বলছিল। তাবারীর ভাষায় মুশরিকরা বলত, মুহাম্মাদ ﷺ এ কুরআন তাকাওয়্যালা করেছে, তাখাল্লাকা করেছে, অর্থাৎ বানিয়ে নিয়েছে। মুয়াসসার, সা'দী আর বাগাভী তিনজনই বলেন 'মিন তিলকায়ি নাফসিহি', নিজের ভেতর থেকে। কুরতুবী লেখেন ইফতাআলাহু ওয়াফতারাহু: কৃত্রিমভাবে গড়েছে, মিথ্যা রচনা করেছে।"
+          },
+          {
+            "en": "Two of them stop on the verb form itself. Al-Qurtubi defines at-taqawwul as takalluf al-qawl, forcing speech or putting words on, and says it is used for lying in most cases. Al-Baghawi gives the same definition but is stricter: it is used only for lying. Al-Qurtubi then lists related idioms: qawwaltani ma lam aqul, you made me say what I did not say, which he explains as you claimed it of me; and taqawwala 'alayhi, he lied against him. Read with these idioms, the word carries more than composing: it carries passing words off under someone else's name.",
+            "bn": "দুজন তাফসীরকার ক্রিয়ার গঠনটার কাছে একটু থামেন। কুরতুবী তাকাওউলের সংজ্ঞা দেন তাকাল্লুফুল কাওল: জোর খাটিয়ে কথা বানানো, কষ্ট করে কথা গড়া। তিনি বলেন, শব্দটা বেশির ভাগ সময় মিথ্যার বেলায় আসে। বাগাভী একই সংজ্ঞা দেন, তবে আরও কড়াভাবে: শব্দটা মিথ্যা ছাড়া অন্য কিছুতে ব্যবহারই হয় না। কুরতুবী এরপর কয়েকটি বাগধারা আনেন। কাওয়্যালতানী মা লাম আকুল: আমি যা বলিনি তা তুমি আমার মুখে বসিয়েছ, মানে আমার নামে দাবি করেছ। আর তাকাওয়্যালা আলাইহি: তার নামে মিথ্যা বলেছে। এই বাগধারাগুলো পাশে রাখলে বোঝা যায়, শব্দটায় শুধু রচনার অভিযোগ নেই। আছে নিজের কথা অন্যের নামে চালিয়ে দেওয়ার অভিযোগ।"
+          },
+          {
+            "en": "The Qur'an uses the same verb once more, this time as a supposition about the Prophet ﷺ himself. In 69:44 it says: wa-law taqawwala 'alayna ba'da l-aqawil, and if he had made up about Us some sayings. 69:45 to 69:47 then state what Allah would have done to him, and that no one could have shielded him. Read side by side, the two passages show the weight of the charge in 52:33. It was not that he wrote fine prose; it was that he placed his own words on Allah.",
+            "bn": "একই ক্রিয়া কুরআনে আরেকবার এসেছে, এবার নবী ﷺ-কে নিয়েই এক শর্তবাক্যে। ৬৯:৪৪-এ বলা হয়েছে: ওয়া লাও তাকাওয়্যালা আলাইনা বা'দাল আকাউইল, সে যদি আমার নামে কোনো কথা বানিয়ে চালাত। তারপর ৬৯:৪৫ থেকে ৬৯:৪৭ বলে দেয় আল্লাহ তখন তাঁর সঙ্গে কী করতেন, আর কেউ তাঁকে রক্ষা করতে পারত না। দুই জায়গা পাশাপাশি পড়লে ৫২:৩৩-এর অভিযোগটা কত ভারী তা বোঝা যায়। অভিযোগ এ নয় যে তিনি সুন্দর গদ্য লিখেছেন। অভিযোগ হলো, নিজের কথা তিনি আল্লাহর নামে চালিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not the Way They Tell It",
+          "bn": "তারা যেমন বলে, তেমন নয়"
+        },
+        "p": [
+          {
+            "en": "Before the reply arrives, the form of the question already carries a verdict. Al-Qurtubi says the first am here is for inkar, denial, and glosses it: it is not as they say. Al-Baghawi says the same in his own words, laysa l-amru kama za'amu, the matter is not as they claimed, and at-Tabari opens his note on the reply with kadhabu fima qalu, they lied in what they said. The question is not asking for information; it holds the claim up so that it can be seen for what it is.",
+            "bn": "জবাব আসার আগেই প্রশ্নের ধরনে একটা রায় লুকিয়ে থাকে। কুরতুবী বলেন, এখানে প্রথম 'আম' এসেছে ইনকার বা অস্বীকারের অর্থে। তাঁর ব্যাখ্যা: ব্যাপারটা তারা যেমন বলে তেমন নয়। বাগাভী নিজের ভাষায় একই কথা বলেন, লাইসাল আমরু কামা যাআমূ: তারা যা দাবি করেছে, ব্যাপার সে রকম নয়। তাবারী জবাবের ব্যাখ্যা শুরু করেন এই বলে, কাযাবূ ফীমা কালূ: যা বলেছে তাতে তারা মিথ্যা বলেছে। প্রশ্নটা তাই কোনো তথ্য জানতে চায় না। দাবিটাকে তুলে ধরে, যাতে তার আসল চেহারা চোখে পড়ে।"
+          },
+          {
+            "en": "Then comes bal la yu'minun, rather, they do not believe. Bal shifts attention from what they say to why they say it. Ibn Kathir: their disbelief is what carries them to this statement. The Muyassar and as-Sa'di put it as a condition: had they believed, they would not have said what they said. At-Tabari: rather they do not believe, and so do not accept the truth that came to them from their Lord. Al-Qurtubi names the manner of it, juhudan wa-stikbaran, out of denial and arrogance, and al-Baghawi has they do not believe in the Qur'an, out of arrogance.",
+            "bn": "তারপর আসে বাল লা ইউ'মিনূন: আসলে তারা ঈমানই আনে না। 'বাল' শব্দটা নজর সরিয়ে নেয় তারা কী বলছে সেখান থেকে, কেন বলছে সেদিকে। ইবন কাসীর বলেন, তাদের কুফরই তাদের দিয়ে এ কথা বলায়। মুয়াসসার আর সা'দী কথাটা বলেন শর্তের আকারে: তারা ঈমান আনলে এমন কথা বলত না। তাবারী বলেন, তারা ঈমান আনে না, তাই রবের কাছ থেকে আসা সত্যকে সত্য বলে মেনে নেয় না। কুরতুবী জুড়ে দেন কীভাবে: জুহূদান ওয়াসতিকবারান, অস্বীকার আর অহংকার থেকে। বাগাভীর কথায়, অহংকারের কারণে তারা কুরআনে ঈমান আনে না।"
+          },
+          {
+            "en": "These are different emphases, not a dispute. Ibn Kathir and the two concise commentaries speak of cause, at-Tabari of the truth that is refused, and al-Qurtubi and al-Baghawi of the attitude behind the refusal. All of them read the six words alike: the charge of forgery is not where the rejection began, but what the rejection produced. That order matters. It means the argument about authorship was never the real question, and answering it on its own terms would not have reached what lay beneath it.",
+            "bn": "এখানে মতভেদ নেই, আছে জোরের তফাত। ইবন কাসীর আর সংক্ষিপ্ত দুই তাফসীর কথা বলেন কারণ নিয়ে। তাবারী বলেন সেই সত্যের কথা, যা তারা মানেনি। কুরতুবী আর বাগাভী দেখান প্রত্যাখ্যানের পেছনের মনোভাব। তবে ছয়টি শব্দের অর্থ সবাই একইভাবে পড়েন। জালিয়াতির অভিযোগ থেকে প্রত্যাখ্যান শুরু হয়নি, বরং প্রত্যাখ্যান থেকেই অভিযোগের জন্ম। এই ক্রমটা গুরুত্বপূর্ণ। এর মানে, কে রচনা করেছে সে তর্ক কখনো আসল প্রশ্ন ছিল না। শুধু সে তর্কের জবাব দিলে নিচে চাপা পড়া আসল জায়গায় পৌঁছানো যেত না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reasons Found After the Fact",
+          "bn": "সিদ্ধান্তের পরে খোঁজা যুক্তি"
+        },
+        "p": [
+          {
+            "en": "The pattern is worth holding up to the light, because it is not confined to Makkah. A person decides first, out of attachment, fear of loss or plain pride, and then gathers reasons that make the decision look like a conclusion. The verse just before asks about exactly this: is it their minds that command them, or are they a people who overstep the bounds (52:32)? Bal la yu'minun answers in the same direction. The stated objection sits on the surface; the refusal sits underneath it.",
+            "bn": "এই ধরনটা ভালো করে দেখে রাখার মতো, কারণ এটা শুধু মক্কার ব্যাপার নয়। মানুষ আগে সিদ্ধান্ত নিয়ে ফেলে। কখনো কিছুর মায়ায়, কখনো হারানোর ভয়ে, কখনো নিছক অহংকারে। তারপর যুক্তি জোগাড় করে, যাতে সিদ্ধান্তটাকে চিন্তার ফল বলে মনে হয়। ঠিক আগের আয়াত এ প্রশ্নই তোলে: তাদের বুদ্ধি কি তাদের এ নির্দেশ দেয়, নাকি তারা সীমালঙ্ঘনকারী জাতি (৫২:৩২)? বাল লা ইউ'মিনূন একই দিকে জবাব দেয়। মুখের আপত্তিটা থাকে উপরে, আর প্রত্যাখ্যানটা থাকে তার নিচে।"
+          },
+          {
+            "en": "Al-Baghawi marks the next step with a short bridge: thumma alzamahum al-hujja, then He bound them with the proof. The Qur'an does not leave the matter at naming motives, which the hearers could simply deny. It moves to something that can be checked in public. If the claim is that one man produced this out of his own resources, then the claim makes a prediction, and the prediction can be tested by anyone who speaks the same language as he did.",
+            "bn": "পরের ধাপে যাওয়ার আগে বাগাভী ছোট একটা সেতু বাঁধেন: সুম্মা আলযামাহুমুল হুজ্জাহ, তারপর তিনি প্রমাণ দিয়ে তাদের বেঁধে ফেললেন। মনের উদ্দেশ্য ধরিয়ে দিয়েই কুরআন থেমে থাকে না, কারণ শ্রোতারা সেটা সহজেই অস্বীকার করতে পারত। কুরআন এমন জিনিসের দিকে যায়, যা সবার সামনে যাচাই করা যায়। দাবিটা যদি হয়, একজন মানুষ নিজের সাধ্যে এটা বানিয়েছে, তাহলে দাবির ভেতরেই একটা ভবিষ্যদ্বাণী আছে। আর তাঁর ভাষায় কথা বলে এমন যে কেউ সেটা পরখ করে দেখতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Then Let Them Bring One",
+          "bn": "তাহলে তারাও আনুক"
+        },
+        "p": [
+          {
+            "en": "Fa-l-ya'tu bi-hadithin mithlihi in kanu sadiqin: then let them bring a discourse like it, if they are truthful. At-Tabari explains why the demand is fair. Those who said it, he writes, are people of Muhammad's own tongue ﷺ, and it would not be beyond them to bring the like of what he brought, if they are truthful that he made it up. The challenge takes their own claim as its measure: whatever one man of their language could do, others of that language could do too.",
+            "bn": "ফালইয়া'তূ বিহাদীসিম মিসলিহী ইন কানূ সাদিকীন: তাহলে তারা এর মতো একটা বাণী নিয়ে আসুক, যদি সত্যবাদী হয়। দাবিটা কেন ন্যায্য, তাবারী তা বুঝিয়ে বলেন। যারা এ কথা বলেছে, তারা মুহাম্মাদ ﷺ-এর ভাষারই লোক। তারা যদি সত্যিই মনে করে যে তিনি এটা বানিয়েছেন, তাহলে তিনি যা এনেছেন তার মতো কিছু আনা তাদের সাধ্যের বাইরে হওয়ার কথা নয়। চ্যালেঞ্জটা তাই তাদের নিজেদের দাবিকেই মাপকাঠি বানায়। ওই ভাষার একজন মানুষ যা পারে, সে ভাষার অন্যরাও তা পারার কথা।"
+          },
+          {
+            "en": "The commentators spell out what the likeness would mean. Al-Qurtubi: a Qur'an resembling it, from themselves. The Muyassar: speech like the Qur'an. Al-Baghawi names the measure: like the Qur'an in its nazm, its arrangement, and in the beauty of its expression. The condition at the end goes back to 52:33. They are to be truthful in the very thing they asserted, as the Muyassar puts it, that Muhammad ﷺ made it up; Ibn Kathir words it the same way, truthful in saying taqawwalahu wa-ftarahu.",
+            "bn": "'এর মতো' বলতে কী বোঝায়, তাফসীরকারেরা তা খুলে বলেন। কুরতুবী: নিজেদের থেকে কুরআনের মতো কিছু। মুয়াসসার: কুরআনের মতো কালাম। বাগাভী মাপকাঠিটা নির্দিষ্ট করে দেন: কুরআনের মতো নাযম বা গাঁথুনিতে, আর বক্তব্যের সৌন্দর্যে। আয়াতের শেষের শর্তটা ফিরে যায় ৫২:৩৩-এর দিকে। মুয়াসসারের ভাষায়, তাদের সত্যবাদী হতে হবে ঠিক সেই দাবিতে, যা তারা করেছিল: মুহাম্মাদ ﷺ এটা বানিয়েছেন। ইবন কাসীরও একইভাবে বলেন: 'তাকাওয়্যালাহু ওয়াফতারাহু', এ কথায় তারা যদি সত্যবাদী হয়।"
+          },
+          {
+            "en": "As-Sa'di turns to the challenged audience and addresses them directly. You are the eloquent Arabs, he writes, the masters of fine speech, and he has challenged you to bring its like, so that either your counter-attempt proves you right or you admit that he is truthful; and even if you gathered, you and men and jinn, you could not match it. At that point, he says, you stand between two things: either you believe in it and are guided by its guidance, or you are stubborn, following a falsehood you know to be false.",
+            "bn": "সা'দী চ্যালেঞ্জের শ্রোতাদের দিকে ফিরে সরাসরি কথা বলেন। তোমরা তো বাকপটু আরব, ভাষার ওস্তাদ। তিনি তোমাদের চ্যালেঞ্জ দিয়েছেন এর মতো কিছু আনতে। পাল্টা কিছু আনতে পারলে তোমাদের দাবি সত্য প্রমাণ হবে, নইলে তাঁর সত্যতা মেনে নিতে হবে। আর তোমরা, মানুষ আর জিন সবাই মিলে একজোট হলেও এর মোকাবিলা করতে পারবে না। সা'দী বলেন, তখন তোমাদের সামনে দুটি পথ। হয় এতে ঈমান এনে এর হিদায়াতে চলবে, নয়তো জেনেশুনে বাতিলের পেছনে ছুটে জেদ ধরে থাকবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Book, Ten Surahs, One",
+          "bn": "পুরো কিতাব, দশ সূরা, এক সূরা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir widens the frame. If they are truthful, he writes, let them bring the like of what Muhammad ﷺ brought of this Qur'an; and even if they gathered with all the people of the earth, jinn and men, they would not bring its like, nor ten surahs like it, nor a single surah like it. He gives no verse numbers at this point, but the three steps he lists match challenges that appear elsewhere in the Qur'an, and they are easy to locate.",
+            "bn": "ইবন কাসীর দৃষ্টিটা আরও প্রসারিত করেন। তিনি বলেন, তারা সত্যবাদী হলে মুহাম্মাদ ﷺ এই কুরআনে যা এনেছেন তার মতো কিছু আনুক। দুনিয়ার সব মানুষ আর জিন মিলে একজোট হলেও তারা এর মতো কিছু আনতে পারবে না। এর মতো দশটি সূরাও নয়, একটি সূরাও নয়। এখানে তিনি কোনো আয়াত নম্বর দেননি। তবে তাঁর বলা তিনটি ধাপ কুরআনের অন্য জায়গার চ্যালেঞ্জগুলোর সঙ্গে মিলে যায়, আর সেগুলো খুঁজে পাওয়া কঠিন নয়।"
+          },
+          {
+            "en": "17:88 speaks of mankind and the jinn gathering to produce the like of this Qur'an and failing, even if they helped one another. 11:13 opens with the same words as our verse, am yaquluna, or do they say, followed by iftarahu, he invented it, and asks for ten surahs like it. 10:38 asks for a single surah after the same opening, and 2:23 asks those in doubt for a surah like it. Three of them close, as 52:34 does, on the same condition of being truthful.",
+            "bn": "১৭:৮৮ বলে, মানুষ আর জিন মিলে এ কুরআনের মতো কিছু আনতে একজোট হলেও পারবে না, পরস্পরকে সাহায্য করলেও না। ১১:১৩ শুরু হয় আমাদের আয়াতের মতো একই শব্দে, আম ইয়াকূলূনা, নাকি তারা বলে, তারপর ইফতারাহু, সে এটা বানিয়েছে। সেখানে চাওয়া হয়েছে এর মতো দশটি সূরা। ১০:৩৮ একই শুরুর পর চায় একটি সূরা। আর ২:২৩ যারা সন্দেহে আছে তাদের কাছে চায় এর মতো একটি সূরা। এর তিনটিই ৫২:৩৪-এর মতো শেষ হয় সত্যবাদিতার একই শর্তে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Variant al-Qurtubi Records",
+          "bn": "কুরতুবীর উল্লেখ করা ভিন্ন পাঠ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi notes one more detail. Al-Jahdari, he reports, read the phrase as bi-hadithi mithlihi, joining the two nouns in a possessive construct instead of a noun and its description. On that reading, he explains, the pronoun in mithlihi refers to the Prophet ﷺ, and the discourse, meaning the Qur'an, is attached to him because he is the one sent with it: let them bring the discourse of one like him. On the reading of the jama'a, the main body of readers, the pronoun refers to the Qur'an.",
+            "bn": "কুরতুবী আরও একটি খুঁটিনাটি উল্লেখ করেন। তিনি জানান, জাহদারী শব্দ দুটি পড়েছেন 'বিহাদীসি মিসলিহী', অর্থাৎ বিশেষ্য আর তার বিশেষণ হিসেবে নয়, সম্বন্ধপদে জুড়ে দিয়ে। তাঁর ব্যাখ্যা অনুযায়ী এ পাঠে 'মিসলিহী'-র সর্বনাম ফেরে নবী ﷺ-এর দিকে। আর হাদীস, মানে কুরআন, তাঁর সঙ্গে জোড়া হয়েছে কারণ তিনিই তা নিয়ে প্রেরিত। অর্থ দাঁড়ায়: তারা তাঁর মতো কারও বাণী নিয়ে আসুক। কিন্তু জামাআর পাঠে, অর্থাৎ অধিকাংশ কারীর পাঠে, সর্বনাম ফেরে কুরআনের দিকে।"
+          },
+          {
+            "en": "Al-Qurtubi gives it as al-Jahdari's reading set against that of the majority, and it is not the text recited in the mushaf; this article treats it only as a reported variant. On the reading that is recited, the pronoun goes back to the Qur'an, and the demand is to bring speech like it. Nor do these verses come with a narration: none of the commentaries fetched for 52:33 and 52:34 attaches a hadith or an occasion of revelation to them, so what is said here rests on the verses and their tafsir.",
+            "bn": "কুরতুবী এটাকে উপস্থাপন করেন জাহদারীর পাঠ হিসেবে, অধিকাংশের পাঠের বিপরীতে। মুসহাফে যে পাঠ তিলাওয়াত হয়, এটা সেটা নয়। তাই এ লেখায় একে শুধু বর্ণিত একটি ভিন্ন পাঠ হিসেবেই দেখা হয়েছে। তিলাওয়াতের পাঠে সর্বনাম ফেরে কুরআনের দিকে, আর দাবি হলো এর মতো কালাম আনা। এ দুই আয়াতের সঙ্গে কোনো বর্ণনাও যুক্ত নেই। ৫২:৩৩ ও ৫২:৩৪-এর যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এখানে কোনো হাদীস বা শানে নুযূল জুড়ে দেয়নি। তাই এখানকার আলোচনা দাঁড়িয়ে আছে আয়াত আর তার তাফসীরের উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Testing Before Dismissing",
+          "bn": "নাকচের আগে পরখ"
+        },
+        "p": [
+          {
+            "en": "The verses answer a claim made by particular people about a particular book, and the commentators name them as the idolaters who heard the Prophet ﷺ. They brand no one today. Calling a living person a denier of the Qur'an on the strength of these verses, or reading them as a verdict on any community, takes them where they do not go. What they do offer every reader is a question to put to himself, and it is sharper for being asked of oneself rather than of others.",
+            "bn": "আয়াত দুটি নির্দিষ্ট কিছু মানুষের, নির্দিষ্ট একটি কিতাব নিয়ে করা দাবির জবাব দেয়। তাফসীরকারেরা তাদের পরিচয় দেন সেই মুশরিক হিসেবে, যারা নবী ﷺ-এর কথা শুনেছিল। আজকের কাউকে এ আয়াত কোনো তকমা দেয় না। এর জোরে কোনো জীবিত মানুষকে কুরআন অস্বীকারকারী বলা, বা কোনো সম্প্রদায়ের উপর রায় হিসেবে পড়া, আয়াতকে এমন জায়গায় টেনে নেওয়া যেখানে সে যায় না। আয়াত বরং প্রত্যেক পাঠকের হাতে একটা প্রশ্ন তুলে দেয়। প্রশ্নটা অন্যকে নয়, নিজেকে করলেই তার ধার বেশি।"
+          },
+          {
+            "en": "That question has two parts. The first comes from bal la yu'minun: when I turn down something true, is my stated reason the real one, or a cover for a decision I made earlier? The second comes from the challenge: have I actually tested what I am dismissing? The accusers called the Qur'an one man's invention without setting a single passage beside it. It is easy to call something ordinary from a distance; the claim only means something once a person has tried to match it.",
+            "bn": "প্রশ্নটার দুটি অংশ। প্রথমটা আসে বাল লা ইউ'মিনূন থেকে: কোনো সত্য যখন ফিরিয়ে দিই, মুখে যে কারণ বলি সেটাই কি আসল কারণ? নাকি আগেই নিয়ে ফেলা সিদ্ধান্ত ঢাকার পর্দা? দ্বিতীয়টা আসে চ্যালেঞ্জ থেকে: যা নাকচ করছি, তা কি কখনো সত্যিই পরখ করে দেখেছি? অভিযোগকারীরা কুরআনকে এক মানুষের বানানো বলেছিল, অথচ এর পাশে রাখার মতো একটি অংশও হাজির করেনি। দূর থেকে কোনো কিছুকে সাধারণ বলে দেওয়া সহজ। কথাটার দাম তৈরি হয় তখনই, যখন কেউ সত্যিই তার সমান কিছু গড়তে চেষ্টা করে।"
+          },
+          {
+            "en": "For a believer the verses hold a quieter invitation too. The two paths as-Sa'di describes, belief that is guided and stubbornness that knows better, were set before the people of Makkah, but the same choice returns in small forms whenever the Qur'an is recited: to let a verse correct me, or to find a reason why it does not apply to me. Ibn Kathir reads 52:34 as a challenge that will never be met, and the fitting response to that is not pride, but closer listening.",
+            "bn": "মুমিনের জন্য আয়াত দুটিতে আরও একটা নীরব আহ্বান আছে। সা'দী যে দুই পথের কথা বলেন, হিদায়াতপ্রাপ্ত ঈমান আর জেনেশুনে জেদ, তা রাখা হয়েছিল মক্কার লোকদের সামনে। কিন্তু কুরআন যখনই তিলাওয়াত হয়, একই বাছাই ছোট আকারে ফিরে আসে। কোনো আয়াতকে আমাকে শুধরে দিতে দেব, নাকি খুঁজে বের করব কেন এটা আমার বেলায় খাটে না? ইবন কাসীর ৫২:৩৪-কে এমন চ্যালেঞ্জ হিসেবে পড়েন, যার মোকাবিলা কখনো হবে না। এর উপযুক্ত জবাব অহংকার নয়, আরও মন দিয়ে শোনা।"
+          }
+        ]
+      }
+    ]
+  },
   "52:36": {
     "sections": [
       {
