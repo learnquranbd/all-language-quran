@@ -599,6 +599,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "56:11": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Words After the Race",
+          "bn": "দৌড়ের পর দুটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Surah al-Waqi'ah has sorted people into three kinds (56:7), named the companions of the right and the companions of the left (56:8 and 56:9), and closed the list with the forerunners, the word said twice (56:10). The next verse is two Arabic words, ula'ika al-muqarrabun: those are the ones brought near. A third verse then names the place, fi jannati n-na'im, in the Gardens of Bliss (56:12). Read together, 56:11 and 56:12 are the first thing the surah says about what the forerunners receive.",
+            "bn": "সূরা আল-ওয়াকিয়া মানুষকে তিনটি দলে ভাগ করেছে (৫৬:৭)। ডান দিকের দল আর বাম দিকের দলের নাম এসেছে (৫৬:৮ ও ৫৬:৯), আর তালিকা শেষ হয়েছে অগ্রবর্তীদের দিয়ে, শব্দটা দুবার বলে (৫৬:১০)। এর পরের আয়াত (৫৬:১১) মাত্র দুটি আরবি শব্দ: উলাইকাল মুকাররাবূন, তারাই নৈকট্যপ্রাপ্ত। তার পরের আয়াত জায়গাটার নাম বলে দেয়: ফী জান্নাতিন নাঈম, নিয়ামতে ভরা জান্নাতে (৫৬:১২)। দুটো আয়াত একসঙ্গে পড়লে বোঝা যায়, অগ্রবর্তীরা কী পাবে, সে বিষয়ে সূরাটির প্রথম কথা এখানেই।"
+          },
+          {
+            "en": "The sentence in 56:11 has no verb and no marker of time. A pointing word and a description stand side by side, and the Arabic leaves it there. English translations supply an 'are' because English needs one, and many add a bracket, near [to Allah], because the Arabic does not say near to whom. That bracket is the commentators' contribution, and the sections below show who supplies it and in what words.",
+            "bn": "৫৬:১১ আয়াতের বাক্যে কোনো ক্রিয়া নেই, কালের কোনো চিহ্নও নেই। একটি নির্দেশক শব্দ আর একটি বিশেষণ পাশাপাশি বসেছে, আরবি এর বেশি কিছু বলেনি। ইংরেজিতে ক্রিয়া ছাড়া বাক্য চলে না, তাই অনুবাদে একটা ক্রিয়া জুড়তে হয়। অনেক অনুবাদ বন্ধনীতে লেখে (আল্লাহর) নৈকট্যপ্রাপ্ত, কারণ কার নৈকট্য, আরবিতে তা বলা নেই। বন্ধনীর কথাটুকু এসেছে তাফসীরকারদের কাছ থেকে। কে কোন ভাষায় তা বলেছেন, নিচের অংশগুলোতে সেটাই দেখানো হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Brought, Not Arriving",
+          "bn": "নিজে আসা নয়, আনা হয়েছে"
+        },
+        "p": [
+          {
+            "en": "Al-muqarrabun is a passive participle. It comes from the root q-r-b, nearness, through the verb qarraba, to bring someone near. The form describes people to whom something has been done, so the word does not say that they came near; it says that they were brought near. The participle itself leaves the bringer unnamed, and the reader has to look for him in the context and the commentary.",
+            "bn": "আল-মুকাররাবূন শব্দটি কর্মবাচ্য বিশেষণ। এর ধাতু ক-র-ব, যার মূল অর্থ নৈকট্য। শব্দটা এসেছে কাররাবা ক্রিয়া থেকে, মানে কাউকে কাছে টেনে আনা। এমন শব্দ বোঝায় সেই লোকদের, যাদের উপর কাজটা করা হয়েছে। তাই শব্দটা বলছে না যে তারা নিজেরা কাছে এসেছে। বলছে, তাদের কাছে আনা হয়েছে। কে আনলেন, শব্দের ভেতরে তাঁর নাম নেই। পাঠককে তা খুঁজতে হয় প্রসঙ্গে আর তাফসীরে।"
+          },
+          {
+            "en": "The commentators fill that gap in a few words each. Al-Baghawi glosses the phrase with two words, min Allah: near to Allah. The Muyassar, in one sentence covering 56:10 to 56:12, calls them al-muqarrabun 'inda Allah, near in Allah's sight, and continues that their Lord admits them into the Gardens of Bliss. In both, the nearness is to Him and He is its giver. The forerunners did the racing in 56:10; the bringing near is described as something done for them.",
+            "bn": "তাফসীরকারেরা অল্প কথায় এ ফাঁকটুকু পূরণ করেন। বাগাভী দুই শব্দে ব্যাখ্যা দেন: মিনাল্লাহ, আল্লাহর নিকটবর্তী। মুয়াসসার ৫৬:১০ থেকে ৫৬:১২ পর্যন্ত একটি বাক্যে ব্যাখ্যা করে। সেখানে তাদের বলা হয়েছে আল-মুকাররাবূনা ইনদাল্লাহ, আল্লাহর কাছে নৈকট্যপ্রাপ্ত। তারপর বলা হয়েছে, তাদের রব তাদের নিয়ামতে ভরা জান্নাতে প্রবেশ করাবেন। দুই ব্যাখ্যাতেই নৈকট্য আল্লাহর, আর যিনি তা দান করেন তিনিও আল্লাহ। ৫৬:১০ আয়াতে দৌড়টা ছিল অগ্রবর্তীদের নিজেদের। কাছে টেনে নেওয়ার কাজটা তাদের জন্য করা হয়েছে।"
+          },
+          {
+            "en": "The surah does not set the gift against the effort. A few verses on, after the couches, cups and companions of the Garden, it says all this comes jaza'an bima kanu ya'malun, as a reward for what they used to do (56:24). So the text holds both together: those who were ahead in deed are brought near, and the bringing near is still their Lord's act. Neither half cancels the other, and the verse does not ask the reader to choose between them.",
+            "bn": "সূরাটি দানকে চেষ্টার বিপরীতে দাঁড় করায় না। কয়েক আয়াত পরে, জান্নাতের আসন, পানপাত্র আর সঙ্গীদের কথা বলার পর, সূরা বলে: জাযাআম বিমা কানূ ইয়ামালূন, তারা যা করত তার প্রতিদানস্বরূপ (৫৬:২৪)। তাই আয়াতগুলো দুটো কথাই একসঙ্গে ধরে রাখে। আমলে যারা এগিয়ে ছিল, তাদের কাছে টেনে নেওয়া হয়। আবার কাছে টেনে নেওয়ার কাজটা তাদের রবেরই। একটা কথা অন্যটাকে বাতিল করে না। পাঠককেও দুটোর মধ্যে একটা বেছে নিতে বলা হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Station Above Theirs",
+          "bn": "যার উপরে আর কোনো মর্যাদা নেই"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di's entry for 56:11 in the quran.com edition gives only the verse text. His comment on it is filed under 56:12, which completes the same sentence, and there he reads the two verses as one. Those of whom this is the description, he says, are al-muqarrabun 'inda Allah, the ones brought near with Allah, in the Gardens of Bliss, in the highest of 'Illiyyin, in the lofty stations above which there is no station. His gloss adds height to nearness.",
+            "bn": "কুরআন ডটকমের সংস্করণে ৫৬:১১ আয়াতের ঘরে সাদীর তাফসীরে শুধু আয়াতের পাঠটুকু আছে। তাঁর ব্যাখ্যা রাখা আছে ৫৬:১২ আয়াতের ঘরে, যে আয়াত একই বাক্যকে সম্পূর্ণ করে। সেখানে তিনি দুই আয়াতকে একসঙ্গে পড়েন। তিনি বলেন, যাদের এই বর্ণনা, তারাই আল্লাহর কাছে নৈকট্যপ্রাপ্ত। তারা থাকবে নিয়ামতে ভরা জান্নাতে, ইল্লিয়্যীনের সর্বোচ্চ স্তরে, এমন উঁচু মর্যাদায় যার উপরে আর কোনো মর্যাদা নেই। তাঁর ব্যাখ্যায় নৈকট্যের সঙ্গে যুক্ত হয়েছে উচ্চতাও।"
+          },
+          {
+            "en": "The Muyassar speaks in the same register of rank. Its sentence on these verses makes the forerunners to good deeds in this world the forerunners to the darajat, the degrees or ranks, in the Hereafter, and then names them as the near ones whom their Lord admits to the Gardens. The article on 56:10 sets out that matching; here, both commentaries place the near at the top of an order, not merely inside the Garden.",
+            "bn": "মুয়াসসারের ভাষাতেও মর্যাদার স্তরের কথা আছে। এ আয়াতগুলো নিয়ে তার বাক্যে বলা হয়েছে, দুনিয়ায় যারা ভালো কাজে আগে ছিল, আখিরাতে তারাই দারাজাত, অর্থাৎ উঁচু স্তরগুলোর দিকে আগে থাকবে। তারপর তাদের বলা হয়েছে নৈকট্যপ্রাপ্ত, যাদের রব তাদের জান্নাতে প্রবেশ করাবেন। এই মিলের কথা ৫৬:১০ আয়াতের প্রবন্ধে বিস্তারিত আছে। এখানে লক্ষ করার বিষয় হলো, দুই তাফসীরই নৈকট্যপ্রাপ্তদের রেখেছে একটা ক্রমের একেবারে উপরে, শুধু জান্নাতের ভেতরে নয়।"
+          },
+          {
+            "en": "The surah's own layout agrees. The reward of the forerunners runs from 56:12 to 56:26, and only then does it turn to the companions of the right, repeating its question of wonder about them (56:27). The near are described first and at length, and the people of the right follow. The verse does not say how far apart the two stand. It gives the near their name and moves straight on to their Garden.",
+            "bn": "সূরার নিজের বিন্যাসও একই কথা বলে। অগ্রবর্তীদের প্রতিদানের বর্ণনা চলে ৫৬:১২ থেকে ৫৬:২৬ পর্যন্ত। তারপরই সূরা ফেরে ডান দিকের দলের দিকে, আর তাদের নিয়ে বিস্ময়ের সেই প্রশ্নটা আবার করে (৫৬:২৭)। নৈকট্যপ্রাপ্তদের কথা আগে আসে, বিস্তারিতভাবে। ডান দিকের দল আসে তার পরে। দুই দলের মধ্যে ব্যবধান কতটা, আয়াতটি তা বলে না। শুধু নৈকট্যপ্রাপ্তদের নাম দিয়ে সোজা চলে যায় তাদের জান্নাতের বর্ণনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Those, Meaning the Racers",
+          "bn": "তারাই, অর্থাৎ যারা দৌড়েছিল"
+        },
+        "p": [
+          {
+            "en": "The pointing word ula'ika, those, looks back. Al-Qurtubi comments on the phrase with two words placed after it, min sifatihim: those are the ones brought near, of their description. As-Sa'di opens the same way, those of whom this is the description. Both treat the verse as a further description of the forerunners just named, not as a new group. The near of 56:11 are the racers of 56:10, now given a second name that says what became of them.",
+            "bn": "উলাইকা, তারাই, এই নির্দেশক শব্দটা পেছনের দিকে ইঙ্গিত করে। কুরতুবী বাক্যাংশটির পরে শুধু দুটি শব্দ জোড়েন: মিন সিফাতিহিম। অর্থাৎ নৈকট্যপ্রাপ্ত হওয়া তাদের বৈশিষ্ট্যেরই অংশ। সাদীও একইভাবে শুরু করেন: যাদের এই বর্ণনা। দুজনেই আয়াতটিকে নতুন কোনো দল হিসেবে দেখেননি। দেখেছেন সদ্য উল্লেখ করা অগ্রবর্তীদেরই আরেকটা বর্ণনা হিসেবে। ৫৬:১১ আয়াতের নৈকট্যপ্রাপ্তরা ৫৬:১০ আয়াতের সেই দৌড়বিদরাই। এখন তাদের দ্বিতীয় একটা নাম দেওয়া হলো, যে নাম বলে দেয় শেষে তাদের কী হলো।"
+          },
+          {
+            "en": "Ibn Kathir makes the link explicit. After arguing that the reward is of the same kind as the deed, he writes wa li-hadha qala ta'ala, and for this reason the Exalted said, and quotes 56:11 and 56:12. His argument itself, built on the commands to hasten and to race towards forgiveness (3:133 and 57:21), is set out in the article on 56:10 and is not repeated here. His edition labels the second command al-Hadid 22; in the mushaf it is 57:21, and that is the number given here.",
+            "bn": "ইবন কাসীর সংযোগটা সরাসরি বলে দেন। প্রতিদান আমলের ধরন অনুযায়ীই হয়, এই যুক্তি দেওয়ার পর তিনি লেখেন: ওয়া লিহাযা কালা তাআলা, এ কারণেই মহান আল্লাহ বলেছেন। তারপর তিনি ৫৬:১১ ও ৫৬:১২ আয়াত উদ্ধৃত করেন। তাঁর যুক্তির ভিত্তি মাগফিরাতের দিকে দ্রুত এগোনো আর প্রতিযোগিতা করার দুটি নির্দেশ (৩:১৩৩ ও ৫৭:২১)। সেই যুক্তি ৫৬:১০ আয়াতের প্রবন্ধে বিস্তারিত আছে, এখানে আর বলা হলো না। তাঁর সংস্করণে দ্বিতীয় নির্দেশটিকে সূরা হাদীদের ২২ নম্বর আয়াত বলা হয়েছে। মুসহাফে আয়াতটি ৫৭:২১, এখানে সেই নম্বরই দেওয়া হলো।"
+          },
+          {
+            "en": "Read this way, the verse quietly closes a loop. The forerunners were named only by what they did: they went ahead. Now they are named by what was done for them: they were brought near. The first name is about the road and the second about its end. The commentators consulted here do not add a condition or a qualification between the two; for them, the description of the racers and the name of the near belong to the same people.",
+            "bn": "এভাবে পড়লে আয়াতটি নিঃশব্দে একটা বৃত্ত পূর্ণ করে। অগ্রবর্তীদের প্রথম নাম এসেছিল তাদের কাজ থেকে: তারা আগে গিয়েছিল। এবার নাম আসছে তাদের জন্য যা করা হলো তা থেকে: তাদের কাছে টেনে নেওয়া হয়েছে। প্রথম নামটা পথের কথা বলে, দ্বিতীয়টা পথের শেষের কথা। এখানে যাদের তাফসীর দেখা হয়েছে, তাঁরা দুই নামের মাঝে কোনো শর্ত বা বাড়তি কথা জোড়েননি। তাঁদের কাছে দৌড়বিদদের বর্ণনা আর নৈকট্যপ্রাপ্তদের নাম একই মানুষদের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Light Known From Below",
+          "bn": "নিচ থেকে চেনা আলো"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi adds one more line, and he introduces it with wa-qila, and it is said. When a man of the forerunners who are brought near leaves his dwelling in the Garden, it is said, he has a light by which those below him recognise him. Al-Qurtubi gives no name for whoever said it and no chain of narration, and he neither endorses nor rejects it. The line is his entire comment on the verse beyond the gloss of their description.",
+            "bn": "কুরতুবী আরও একটা কথা যোগ করেন, শুরু করেন ওয়া কীলা দিয়ে, অর্থাৎ বলা হয়। বলা হয়, অগ্রবর্তী নৈকট্যপ্রাপ্তদের কেউ যখন জান্নাতে নিজের ঘর থেকে বের হয়, তখন তার সঙ্গে থাকে এক আলো। তার নিচের স্তরের লোকেরা সেই আলো দেখে তাকে চিনে নেয়। কথাটা কে বলেছেন, কুরতুবী তা জানাননি, কোনো সনদও দেননি। তিনি কথাটাকে সমর্থনও করেননি, নাকচও করেননি। তাদের বৈশিষ্ট্যের ব্যাখ্যার বাইরে এ আয়াতে তাঁর মন্তব্য বলতে এইটুকুই।"
+          },
+          {
+            "en": "A saying of that kind is reported here as al-Qurtubi gives it: an unattributed 'it is said', not a description from the Qur'an and not a narration confirmed from the Prophet ﷺ. It pictures what as-Sa'di's gloss implies, that the Garden has levels and that those below can see those above. The verse itself states neither light nor recognition. It states only that the forerunners are brought near, and any picture of how that nearness looks remains with the one who drew it.",
+            "bn": "এ ধরনের কথা এখানে ঠিক সেভাবেই উল্লেখ করা হলো, যেভাবে কুরতুবী দিয়েছেন: নামহীন একটা 'বলা হয়'। এটা কুরআনের বর্ণনা নয়, নবী ﷺ থেকে প্রমাণিত কোনো বর্ণনাও নয়। সাদীর ব্যাখ্যায় যা ইঙ্গিতে আছে, কথাটা তারই একটা ছবি আঁকে। জান্নাতে স্তর আছে, আর নিচের স্তরের লোকেরা উপরের স্তরের লোকদের দেখতে পায়। আয়াতটি আলোর কথাও বলে না, চিনে নেওয়ার কথাও না। শুধু বলে, অগ্রবর্তীদের কাছে টেনে নেওয়া হয়েছে। সেই নৈকট্য দেখতে কেমন, তার যে ছবিই আঁকা হোক, দায় তার, যে এঁকেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Eight Verses of Nearness",
+          "bn": "নৈকট্যের আট আয়াত"
+        },
+        "p": [
+          {
+            "en": "The plural al-muqarrabun, or al-muqarrabin in the other case, appears in eight verses of the Qur'an, and each throws light on this one. The angels are al-mala'ikatu l-muqarrabun, the angels brought near, who would never disdain to be servants of Allah (4:172). 'Isa (AS) is announced to Maryam as one of al-muqarrabin, distinguished in this world and the Hereafter (3:45). In Surah al-Mutaffifin the near witness the record of the righteous (83:21) and drink from a spring kept for them (83:28).",
+            "bn": "বহুবচন আল-মুকাররাবূন, বা অন্য কারকে আল-মুকাররাবীন, কুরআনের আটটি আয়াতে এসেছে। প্রতিটি আয়াত এ আয়াতের উপর কিছু না কিছু আলো ফেলে। ফেরেশতারা আল-মালাইকাতুল মুকাররাবূন, নৈকট্যপ্রাপ্ত ফেরেশতা। আল্লাহর বান্দা হতে তারা কখনো লজ্জা বোধ করে না (৪:১৭২)। মারইয়ামকে ঈসা (আঃ)-এর সুসংবাদ দেওয়া হয় এই বলে যে তিনি দুনিয়া ও আখিরাতে সম্মানিত, আর নৈকট্যপ্রাপ্তদের একজন (৩:৪৫)। সূরা আল-মুতাফফিফীনে নৈকট্যপ্রাপ্তরা নেককারদের আমলনামা প্রত্যক্ষ করে (৮৩:২১)। আর তারা পান করে তাদের জন্য রাখা এক ঝরনা থেকে (৮৩:২৮)।"
+          },
+          {
+            "en": "Two of the eight use the word in a very different mouth. When Pharaoh's magicians ask for a wage if they defeat Musa (AS), Pharaoh answers yes, and you will be among al-muqarrabin, the ones near to me (7:114, and again in 26:42). It is the same word, offered by a king as payment for serving him. The magicians, once they saw the truth, fell down in prostration and declared their faith in the Lord of the worlds (7:120 and 7:121), leaving that offer behind.",
+            "bn": "আটটির মধ্যে দুটি আয়াতে শব্দটা এসেছে একেবারে ভিন্ন মুখে। ফিরআউনের জাদুকরেরা মূসা (আঃ)-কে হারাতে পারলে পারিশ্রমিক চেয়েছিল। ফিরআউন বলেছিল, হ্যাঁ, আর তোমরা আমার নৈকট্যপ্রাপ্তদের মধ্যে থাকবে (৭:১১৪, আবার ২৬:৪২)। শব্দ একই, কিন্তু এখানে এক রাজা তা দিচ্ছে নিজের সেবার মজুরি হিসেবে। সত্য দেখার পর সেই জাদুকরেরাই সিজদায় লুটিয়ে পড়ে। তারা ঘোষণা দেয়, জগৎসমূহের রবের উপর তারা ঈমান এনেছে (৭:১২০ ও ৭:১২১)। ফিরআউনের সেই প্রস্তাব পেছনে পড়ে থাকে।"
+          },
+          {
+            "en": "The last of the eight is in this surah. At its close, al-Waqi'ah returns to the three kinds at the moment of death: if he was of the near, then for him is rawh and rayhan, rest and bounty, and a Garden of Bliss (56:88 and 56:89). The phrase jannatu na'im there echoes jannati n-na'im in 56:12. What 56:11 names in the scene of the Occurrence, the end of the surah also places at a person's last breath.",
+            "bn": "আটটির শেষটি এই সূরাতেই। সমাপ্তিতে সূরা আল-ওয়াকিয়া মৃত্যুর মুহূর্তে আবার সেই তিনটি দলের কথা তোলে। যদি সে নৈকট্যপ্রাপ্তদের একজন হয়, তবে তার জন্য আছে রাওহ ও রাইহান, আরাম ও উত্তম রিজিক, আর নিয়ামতে ভরা জান্নাত (৫৬:৮৮ ও ৫৬:৮৯)। সেখানকার জান্নাতু নাঈম কথাটা ৫৬:১২ আয়াতের জান্নাতিন নাঈমের প্রতিধ্বনি। মহাঘটনার দৃশ্যে ৫৬:১১ আয়াত যে নাম দেয়, সূরার শেষ অংশ সেই নামকে নিয়ে আসে মানুষের শেষ নিঃশ্বাসের মুহূর্তেও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Reports Around the Near",
+          "bn": "নৈকট্যপ্রাপ্তদের ঘিরে তিন বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir places three reports around these verses, and none is used for meaning here. One, through 'A'ishah, concerns who will be first to the shade on the Day of Resurrection; he relays it only from Ahmad's Musnad, through Ibn Lahi'ah, with no grading. Another, through Mu'adh ibn Jabal, also from Ahmad alone, concerns the people of the right and the left, which belong to 56:8 and 56:9. Neither was confirmed on a hadith page with its collector's grading, so neither is quoted.",
+            "bn": "এ আয়াতগুলোর আশপাশে ইবন কাসীর তিনটি বর্ণনা এনেছেন। অর্থ বোঝাতে এখানে তার কোনোটিই ব্যবহার করা হয়নি। একটি আয়েশা (রাঃ)-এর সূত্রে, কিয়ামতের দিন ছায়ার দিকে কারা আগে যাবে সে বিষয়ে। তিনি এটি এনেছেন শুধু আহমাদের মুসনাদ থেকে, ইবন লাহীআর সূত্রে, কোনো মান উল্লেখ ছাড়া। আরেকটি মুআয ইবন জাবাল (রাঃ)-এর সূত্রে, এটিও শুধু আহমাদ থেকে। এর বিষয় ডান দিকের আর বাম দিকের দল, যাদের কথা ৫৬:৮ ও ৫৬:৯ আয়াতে। কোনোটিই সংকলকের মানসহ কোনো হাদীসের পাতায় যাচাই করা যায়নি, তাই কোনোটির ভাষা উদ্ধৃত হলো না।"
+          },
+          {
+            "en": "The third is a saying of the Companion 'Abdullah ibn 'Amr about the angels and the children of Adam, after which he recited 56:10 to 56:12. Ibn Kathir relays it through Ibn Abi Hatim and notes that ad-Darimi also recorded it in a book of his. It is a Companion's statement, relayed without a grading, and its wording is not given or built on here. No tafsir consulted for this verse attaches a sound hadith to it, and this article does not supply one.",
+            "bn": "তৃতীয়টি সাহাবী আবদুল্লাহ ইবন আমর (রাঃ)-এর একটি কথা, ফেরেশতা আর আদমসন্তানদের নিয়ে। কথাটা বলার পর তিনি ৫৬:১০ থেকে ৫৬:১২ আয়াত তিলাওয়াত করেন। ইবন কাসীর এটি এনেছেন ইবন আবী হাতিমের সূত্রে, আর জানিয়েছেন যে দারিমীও তাঁর এক কিতাবে এটি লিপিবদ্ধ করেছেন। এটা একজন সাহাবীর বক্তব্য, কোনো মান উল্লেখ ছাড়াই বর্ণিত। তাই এর ভাষা এখানে দেওয়া হলো না, এর উপর কিছু দাঁড় করানোও হলো না। এ আয়াতের যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি। এ প্রবন্ধও নিজে থেকে কোনো হাদীস জুড়ে দিচ্ছে না।"
+          },
+          {
+            "en": "A general narration on drawing near, not attached to this verse by any commentator, is in Sahih al-Bukhari (6502), from Abu Hurairah, in which the Prophet ﷺ reports Allah's words. Part of it reads: \"And the most beloved things with which My slave comes nearer to Me, is what I have enjoined upon him; and My slave keeps on coming closer to Me through performing Nawafil (praying or doing extra deeds besides what is obligatory) till I love him.\" The narration continues beyond this. It uses the same root, q-r-b, and puts the obligations first.",
+            "bn": "নৈকট্য নিয়ে একটা সাধারণ বর্ণনা আছে সহীহ বুখারীতে (৬৫০২), আবু হুরায়রা (রাঃ)-এর সূত্রে। কোনো তাফসীরকার একে এ আয়াতের সঙ্গে যুক্ত করেননি। সেখানে নবী ﷺ আল্লাহর বাণী বর্ণনা করেছেন। তার একাংশ এরকম: \"আমি বান্দার উপর যা ফরজ করেছি, তার চেয়ে প্রিয় কোনো কিছু দিয়ে সে আমার নৈকট্য লাভ করে না। আর আমার বান্দা নফল আমলের মাধ্যমে আমার নৈকট্য লাভ করতেই থাকে, শেষে আমি তাকে ভালোবাসি।\" (আমাদের অনুবাদ)। বর্ণনাটি এর পরেও চলেছে। এতেও এসেছে একই ধাতু ক-র-ব, আর ফরজকে রাখা হয়েছে সবার আগে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Name Without a Roll Call",
+          "bn": "নাম আছে, নামের তালিকা নেই"
+        },
+        "p": [
+          {
+            "en": "The verse names a group, not individuals. Who the forerunners are, the Prophets, the first believers of each prophet, those who prayed towards both qiblas, those first to the mosque, is a long list of answers that belongs to 56:10 and is discussed there. Here the verse only says what becomes of them. It gives no one the right to declare that any living person or community is among the near, or outside them; that verdict is the one the verse leaves entirely with the One who brings near.",
+            "bn": "আয়াতটি একটা দলের নাম দেয়, আলাদা কোনো মানুষের নয়। অগ্রবর্তী কারা, এ নিয়ে অনেক উত্তর আছে। কেউ বলেছেন নবীগণ, কেউ প্রত্যেক নবীর প্রথম ঈমানদার, কেউ যারা দুই কিবলার দিকে নামাজ পড়েছে, কেউ যারা সবার আগে মসজিদে যায়। এ তালিকার জায়গা ৫৬:১০ আয়াত, সেখানেই তার আলোচনা। এ আয়াত শুধু বলে, শেষে তাদের কী হয়। কোনো জীবিত মানুষ বা কোনো সম্প্রদায় নৈকট্যপ্রাপ্তদের দলে আছে কি নেই, এমন ঘোষণা দেওয়ার অধিকার আয়াতটি কাউকে দেয় না। সে রায় পুরোপুরি তাঁর হাতে, যিনি কাছে টেনে নেন।"
+          },
+          {
+            "en": "The surah does go on to say something about their number. Its next verse begins thullatun mina l-awwalin, a large company of the earlier peoples (56:13), and the one after speaks of a few of the later peoples (56:14). Those verses carry their own discussion, and this article leaves them to it. What 56:11 settles is smaller and firmer: whoever the forerunners turn out to be, the name waiting for them is al-muqarrabun.",
+            "bn": "তাদের সংখ্যা নিয়েও সূরা পরে কিছু বলে। পরের আয়াত শুরু হয় সুল্লাতুম মিনাল আওয়ালীন দিয়ে, পূর্ববর্তীদের মধ্য থেকে বহু সংখ্যক (৫৬:১৩)। তার পরের আয়াতে আছে পরবর্তীদের মধ্য থেকে অল্প সংখ্যকের কথা (৫৬:১৪)। ওই আয়াতগুলোর আলোচনা তাদের নিজেদের জায়গায়, এ প্রবন্ধ সেখানে যাচ্ছে না। ৫৬:১১ আয়াত যা নিশ্চিত করে, তা ছোট কিন্তু দৃঢ়। অগ্রবর্তী যারাই হোক, তাদের জন্য অপেক্ষা করছে একটাই নাম: আল-মুকাররাবূন।"
+          },
+          {
+            "en": "That leaves the reader where the command in 57:21 leaves him, with a race that is still open. The near are described not by lineage or by any claim made about them, but as those who went ahead and were brought near. The first part is within a person's reach today; the second is in the hands of their Lord. The verse asks for the first and leaves the second to His giving.",
+            "bn": "এতে পাঠক সেখানেই দাঁড়ান, যেখানে ৫৭:২১ আয়াতের নির্দেশ তাকে দাঁড় করায়: প্রতিযোগিতা এখনো চলছে। নৈকট্যপ্রাপ্তদের পরিচয় বংশ বা তাদের নিয়ে করা কোনো দাবি দিয়ে নয়। তাদের পরিচয়, তারা এগিয়ে গিয়েছিল আর তাদের কাছে টেনে নেওয়া হয়েছে। প্রথম অংশ আজই মানুষের নাগালে। দ্বিতীয় অংশ তার রবের হাতে। আয়াতটি প্রথমটা চায়, আর দ্বিতীয়টার ভার রাখে তাঁরই দানের উপর।"
+          }
+        ]
+      }
+    ]
+  },
   "56:13": {
     "sections": [
       {

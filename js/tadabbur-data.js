@@ -55305,6 +55305,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Size and numbers did not keep 'Ad standing; root yourself in obedience to Allah, and read their end as a warning to yourself, not a verdict on others.",
     "lessonBn": "দেহের আকার আর লোকবল ‘আদকে দাঁড় করিয়ে রাখতে পারেনি। আল্লাহর আনুগত্যে নিজের শিকড় গাঁথুন, আর তাদের পরিণতিকে অন্যের উপর রায় নয়, নিজের জন্য সতর্কবাণী হিসেবে পড়ুন।"
+  },
+  "56:11": {
+    "reflectionEn": "Two words answer the forerunners: those are the ones brought near. The form is passive. Nobody in this verse walks up to nearness on their own strength; they are brought, and the One who brings them is their Lord. Yet the verse before says they raced, and a few verses later the surah calls the Garden a reward for what they used to do. Both stand together: the racing was theirs, the nearness His gift. I often want one without the other, credit for my effort or a reward without effort. The verse also names no one, so it gives me no right to place anyone among the near, or outside them. Am I running, or only hoping to be carried?",
+    "reflectionBn": "অগ্রবর্তীদের কথা শেষ হতেই দুই শব্দের জবাব আসে: তারাই নৈকট্যপ্রাপ্ত। শব্দটা কর্মবাচ্য। এ আয়াতে কেউ নিজের জোরে কাছে পৌঁছায় না। তাদের কাছে আনা হয়, আর যিনি আনেন তিনি তাদের রব। অথচ ঠিক আগের আয়াত বলছে, তারা দৌড়ে এগিয়ে গিয়েছিল। কয়েক আয়াত পরে সূরাটি জান্নাতকে বলছে তাদের আমলের প্রতিদান। দুটো কথা পাশাপাশি দাঁড়িয়ে আছে। দৌড়টা ছিল তাদের, নৈকট্য তাঁর দান। আমি প্রায়ই একটা চাই, অন্যটা বাদ দিয়ে। হয় চেষ্টার কৃতিত্ব, নয়তো চেষ্টা ছাড়াই পুরস্কার। আয়াতটি কারও নামও নেয় না। তাই কাউকে নৈকট্যপ্রাপ্তদের দলে বসানো, কিংবা দল থেকে বের করে দেওয়ার অধিকার আমার নেই। আমি কি দৌড়াচ্ছি, নাকি শুধু আশা করে বসে আছি যে কেউ আমাকে বয়ে নিয়ে যাবে?",
+    "pointsEn": [
+      "Which good deed am I already sure of, yet keep leaving for later while others go ahead to it?",
+      "When I do something good, do I think of it as buying a place, or as answering the One who brings near?",
+      "Whose closeness have I worked hardest for this week: people with a say over my career and standing, or my Lord?",
+      "Have I ever, even silently, counted someone as near to Allah or far from Him on evidence I cannot see?",
+      "Which duty do I need to set right first, before I reach for the extra deeds I enjoy more?"
+    ],
+    "pointsBn": [
+      "কোন নেক কাজটা যে করা দরকার তা আমি জানি, তবু পরে করব বলে ফেলে রাখছি, আর অন্যরা আগে চলে যাচ্ছে?",
+      "ভালো কিছু করলে আমি কি ভাবি যে একটা জায়গা কিনে নিচ্ছি, নাকি ভাবি যিনি কাছে টেনে নেন, তাঁর ডাকে সাড়া দিচ্ছি?",
+      "এ সপ্তাহে কার কাছের মানুষ হতে আমি সবচেয়ে বেশি খেটেছি: যাদের হাতে আমার চাকরি আর সম্মান, তাদের, নাকি আমার রবের?",
+      "মনে মনে হলেও, যা দেখার সাধ্য আমার নেই এমন কিছুর ভিত্তিতে কাউকে কি আল্লাহর কাছের বা দূরের বলে ধরে নিয়েছি?",
+      "যে নফল আমল আমার বেশি ভালো লাগে, তাতে হাত দেওয়ার আগে কোন ফরজটা আমার ঠিক করে নেওয়া দরকার?"
+    ],
+    "lessonEn": "Nearness to Allah is His gift to those who hurried towards good; hurry towards what He has asked of you, and leave to Him the verdict on who is near.",
+    "lessonBn": "আল্লাহর নৈকট্য তাঁরই দান, যারা ভালো কাজে দ্রুত এগিয়ে গেছে তাদের জন্য। তিনি যা চেয়েছেন সেদিকে দ্রুত এগিয়ে যান, আর কে তাঁর কাছের, সে রায় তাঁর হাতেই ছেড়ে দিন।"
   }
 };
 
