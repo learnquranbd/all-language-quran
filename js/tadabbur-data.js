@@ -58293,6 +58293,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When your work is done, turn your longing to your Lord alone: bring Him your needs and your hopes before you bring them to anyone else.",
     "lessonBn": "কাজ শেষ হলে আপনার আকাঙ্ক্ষা একমাত্র আপনার রবের দিকে ফেরান। আপনার প্রয়োজন আর আশা অন্য কারও কাছে নেওয়ার আগে তাঁর কাছে নিয়ে যান।"
+  },
+  "101:11": {
+    "reflectionEn": "The surah has just asked what the Abyss is, and now it answers in two words: a fire, intensely hot. Nothing else is described. The commentators say it has been heated by the fuel laid on it, that its heat has reached its limit, that it burns far beyond any fire of this world. I have stood near a cooking fire and stepped back without a thought. My body knows heat well enough to flee it. The verse asks my heart to learn what my skin already knows. It is no verdict on anyone I know; it is a warning set before me while my scales are still being filled. What am I placing in them today, and do I ask Allah to keep me from it?",
+    "reflectionBn": "সূরাটি এইমাত্র জিজ্ঞেস করেছে, হাবিয়া কী? এবার দুই শব্দে জবাব: প্রচণ্ড উত্তপ্ত আগুন। এর বেশি কোনো বর্ণনা নেই। তাফসীরকারেরা বলেন, তার উপর চাপানো জ্বালানিতে তা তেতে উঠেছে, তার উত্তাপ শেষ সীমায় পৌঁছেছে, দুনিয়ার যেকোনো আগুনের চেয়ে তা বহুগুণ বেশি পোড়ায়। রান্নার আগুনের পাশে দাঁড়িয়ে আমি কতবার না ভেবেই পিছিয়ে এসেছি। তাপ কী জিনিস, আমার শরীর ভালোই জানে, তাই নিজে থেকেই সরে যায়। আয়াতটি চায়, চামড়া যা আগে থেকেই জানে, আমার অন্তরও তা শিখুক। এ আয়াত আমার চেনা কারও ব্যাপারে রায় নয়। এ এক সতর্কবাণী, যা আমার সামনে রাখা হয়েছে এমন সময়ে, যখন আমার পাল্লা এখনো ভরছে। আজ আমি তাতে কী রাখছি? আর আমি কি আল্লাহর কাছে সত্যিই চাই, তিনি যেন আমাকে এ আগুন থেকে বাঁচান?",
+    "pointsEn": [
+      "When a summer noon presses on me, do I let the heat remind me of anything beyond the weather?",
+      "My hand pulls back from a flame before I can think. What would it take for my heart to pull back as quickly from what leads to this Fire?",
+      "The surah ends on a warning, not a comfort. Do I let a warning finish its work in me, or hurry to soften it?",
+      "Have I ever used a verse like this to picture someone else's end, when it was set before me for my own?",
+      "When did I last ask Allah, out of real need, to protect me from the Fire?"
+    ],
+    "pointsBn": [
+      "গ্রীষ্মের দুপুরের গরম যখন চেপে ধরে, তখন কি সেই তাপ আমাকে আবহাওয়ার বাইরে আর কিছু মনে করিয়ে দেয়?",
+      "আগুনের ছোঁয়া লাগলে ভাবার আগেই আমার হাত সরে আসে। যা এই আগুনের দিকে নিয়ে যায়, তা থেকে আমার অন্তর এত দ্রুত সরে আসবে কবে?",
+      "সূরাটি শেষ হয়েছে সতর্কবাণীতে, সান্ত্বনায় নয়। সতর্কবাণীকে কি আমি তার কাজ শেষ করতে দিই, নাকি তাড়াতাড়ি তার ধার কমিয়ে ফেলি?",
+      "এমন আয়াত পড়ে কি কখনো অন্য কারও পরিণতির ছবি এঁকেছি, অথচ আয়াতটি রাখা হয়েছিল আমার নিজের জন্য?",
+      "শেষ কবে সত্যিকারের প্রয়োজন নিয়ে আল্লাহর কাছে জাহান্নাম থেকে আশ্রয় চেয়েছি?"
+    ],
+    "lessonEn": "The surah's last two words name a Fire intensely hot; let them pull you back from what leads there as quickly as your hand pulls back from a flame.",
+    "lessonBn": "সূরার শেষ দুটি শব্দ এক প্রচণ্ড উত্তপ্ত আগুনের নাম নেয়। আগুনের ছোঁয়ায় হাত যত দ্রুত সরে আসে, যা সেদিকে নিয়ে যায় তা থেকে নিজেকে তত দ্রুত সরিয়ে আনুন।"
   }
 };
 

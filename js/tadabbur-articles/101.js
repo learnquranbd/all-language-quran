@@ -602,5 +602,165 @@ Object.assign(TADABBUR_ARTICLES, {
         ]
       }
     ]
+  },
+  "101:11": {
+    "sections": [
+      {
+        "h": {
+          "en": "Where al-Qari'a Ends",
+          "bn": "যেখানে আল-কারিআর শেষ"
+        },
+        "p": [
+          {
+            "en": "In Arabic the verse is two words: narun hamiya, a fire, intensely hot. The English translation in this app renders it it is a Fire, intensely hot, and the Bengali translation gives a blazing fire. It is the last verse of Surat al-Qari'a, and Ibn Kathir closes his commentary on it with the words: the end of Surat al-Qari'a. A surah that opened on al-Qari'a, the Striker, ends on a fire, and the last word a listener carries away from it is hamiya.",
+            "bn": "আরবিতে আয়াতটি দুই শব্দের: নারুন হামিয়াহ, প্রচণ্ড উত্তপ্ত আগুন। এই অ্যাপের ইংরেজি অনুবাদ লিখেছে, এ এক আগুন, প্রচণ্ড উত্তপ্ত। বাংলা অনুবাদে আছে: জ্বলন্ত আগুন। সূরা আল-কারিআর এটিই শেষ আয়াত। ইবন কাসীরও এর ব্যাখ্যা শেষ করেছেন এই কথায়: সূরা আল-কারিআ এখানে শেষ। যে সূরা শুরু হয়েছিল আল-কারিআ দিয়ে, অর্থাৎ যা আঘাত হানে, তা শেষ হলো এক আগুনে। শ্রোতার কানে সূরার শেষ যে শব্দটি থেকে যায়, তা হলো হামিয়াহ।"
+          },
+          {
+            "en": "The verse is an answer. In 101:8 the subject is the person whose scales are light, and 101:9 gives his end: his mother will be Hawiya. Then 101:10 asks, wa ma adraka ma hiyah, and what can make you know what it is? Our verse replies. The surah asked a question of the same shape about the Striker itself, at 101:3. This study stays with the two words of the reply; the weighing and the Abyss have their own studies under 101:7 and 101:9.",
+            "bn": "আয়াতটি আসলে একটি জবাব। ১০১:৮ আয়াতে কথা হচ্ছে সেই মানুষকে নিয়ে, যার পাল্লা হালকা। ১০১:৯ তার পরিণতি জানায়: তার মা হবে হাবিয়া। তারপর ১০১:১০ প্রশ্ন তোলে, ওয়া মা আদরাকা মা হিয়াহ, তুমি কি জানো তা কী? আমাদের আয়াত সেই প্রশ্নের উত্তর। একই ধাঁচের প্রশ্ন সূরাটি আগেও করেছে, ১০১:৩ আয়াতে, স্বয়ং আল-কারিআ সম্পর্কে। এই আলোচনা থাকবে জবাবের দুটি শব্দ নিয়েই। ওজনের কথা আর হাবিয়ার কথা আলাদা করে এসেছে ১০১:৭ ও ১০১:৯ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asked, Then Explained",
+          "bn": "প্রশ্নের পরেই ব্যাখ্যা"
+        },
+        "p": [
+          {
+            "en": "Two commentators mark the move from question to answer in a single phrase. At-Tabari writes: then He made clear what it is, and said: narun hamiya. Al-Baghawi writes: then He explained it, and said: narun hamiya. Both treat the verse as Allah's own explanation of what He has just asked. Ibn Kathir, opening his note on 101:10, puts it the same way: for this reason Allah says, explaining al-Hawiya, and what can make you know what it is? A fire, intensely hot.",
+            "bn": "প্রশ্ন থেকে উত্তরে যাওয়ার মুহূর্তটা দুজন তাফসীরকার একটিমাত্র বাক্যাংশে ধরেছেন। তাবারী লেখেন: তারপর তিনি স্পষ্ট করলেন তা কী, আর বললেন, নারুন হামিয়াহ। বাগাভী লেখেন: তারপর তিনি তার ব্যাখ্যা দিলেন, আর বললেন, নারুন হামিয়াহ। দুজনের কাছেই আয়াতটি আল্লাহর নিজের দেওয়া ব্যাখ্যা, যে প্রশ্ন তিনি এইমাত্র করেছেন তার। ইবন কাসীরও ১০১:১০ আয়াতের আলোচনা শুরু করেন একই কথায়: এ কারণেই হাবিয়ার ব্যাখ্যা দিতে গিয়ে আল্লাহ বলছেন, তুমি কি জানো তা কী? প্রচণ্ড উত্তপ্ত আগুন।"
+          },
+          {
+            "en": "At-Tabari reads the question of 101:10 as addressed to the Prophet ﷺ: and what has made you aware, O Muhammad, what al-Hawiya is? The study of 101:9 has already reported that reading, and it is recalled here only because the answer rests on it. This study reads the pairing as a pause before the reply. The listener is first told that the thing lies beyond what he knows, and is then given two words, to which the commentators, as the next sections show, add only a little.",
+            "bn": "তাবারীর মতে ১০১:১০ আয়াতের প্রশ্নটি নবী ﷺ-কে সম্বোধন করে: হে মুহাম্মাদ, হাবিয়া কী, তা তোমাকে কিসে জানাল? ১০১:৯ আয়াতের আলোচনায় এই ব্যাখ্যা আগেই এসেছে। এখানে আবার মনে করানো হলো শুধু এ কারণে যে উত্তরটা এর উপরেই দাঁড়িয়ে। এই আলোচনা প্রশ্ন আর উত্তরের জোড়াটিকে দেখে জবাবের আগের এক বিরতি হিসেবে। শ্রোতাকে আগে জানানো হয়, জিনিসটা তার জানার সীমার বাইরে। তারপর তাকে দেওয়া হয় দুটি শব্দ। পরের অংশগুলোতে দেখা যাবে, তাফসীরকারেরা তার সঙ্গে যোগ করেছেন সামান্যই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heated by What Is Laid On",
+          "bn": "চাপানো জ্বালানিতে তেতে ওঠা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's gloss on hamiya is one clause: by al-hamiya He means the fire that has been heated from the fuel set upon it. The Muyassar says almost word for word the same: it is a fire that has been heated from the fuel set upon it. The study of 101:9 gave at-Tabari's gloss in a single sentence while following the question of 101:10. Here it is the main matter, so it is set beside the Muyassar's and looked at more closely.",
+            "bn": "হামিয়াহ শব্দের ব্যাখ্যায় তাবারীর কথা একটি বাক্যাংশ: হামিয়াহ মানে সেই আগুন, যা তার উপর চাপানো জ্বালানিতে তেতে উঠেছে। মুয়াসসারের কথাও প্রায় হুবহু এক: এ এমন আগুন, যা তার উপর চাপানো জ্বালানিতে তেতে উঠেছে। ১০১:১০ আয়াতের প্রশ্ন অনুসরণ করতে গিয়ে ১০১:৯ আয়াতের আলোচনায় তাবারীর এই ব্যাখ্যা এক বাক্যে এসেছিল। এখানে এটাই মূল বিষয়। তাই মুয়াসসারের পাশে রেখে একে আরেকটু কাছ থেকে দেখা হলো।"
+          },
+          {
+            "en": "Both explain the adjective with its own verb, hamiyat, it has become hot, and both name a cause: al-wuqud, the fuel laid on it. The picture is of a fire that is fed, whose heat has built up from what was put upon it. Neither text says here what that fuel is. Elsewhere the Qur'an itself names the Fire's fuel as people and stones, at 2:24 and 66:6; this study only points to those verses and does not read them into the two glosses.",
+            "bn": "দুজনেই বিশেষণটির ব্যাখ্যা দিয়েছেন তারই ক্রিয়াপদ দিয়ে: হামিয়াত, অর্থাৎ তেতে উঠেছে। আর দুজনেই একটি কারণের নাম নিয়েছেন: আল-উকূদ, তার উপর চাপানো জ্বালানি। ছবিটা এমন আগুনের, যাকে খাবার জোগানো হয়, আর যা দেওয়া হয়েছে তা থেকেই তার তাপ জমে উঠেছে। জ্বালানিটা কী, দুটি লেখার কোনোটিই এখানে বলেনি। কুরআন নিজে অন্য জায়গায় আগুনের ইন্ধনের নাম বলেছে: মানুষ ও পাথর, ২:২৪ ও ৬৬:৬ আয়াতে। এই আলোচনা শুধু আয়াত দুটির দিকে ইঙ্গিত করছে, দুই ব্যাখ্যার ভেতরে সেগুলো ঢুকিয়ে পড়ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heat That Has Reached Its End",
+          "bn": "যে তাপ শেষ সীমায় পৌঁছেছে"
+        },
+        "p": [
+          {
+            "en": "The other commentators describe how hot, rather than why. Ibn Kathir: that is, hot, intense in heat, strong in lahib and sa'ir, flame and blaze. Al-Qurtubi is shorter still: that is, intense in heat. Al-Baghawi gives the idea of a limit: that is, hot, and its heat has come to its end. In his words the heat is not growing towards something further; it has already arrived where heat can go. Each of these keeps to the word itself and goes no further than it.",
+            "bn": "বাকি তাফসীরকারেরা বলেছেন তাপ কতখানি, কেন তা নয়। ইবন কাসীর: অর্থাৎ উত্তপ্ত, তীব্র গরম, লাহীব আর সাঈরে প্রবল, মানে শিখা আর লেলিহান দহনে। কুরতুবী আরও সংক্ষেপে বলেন: অর্থাৎ তীব্র গরম। বাগাভী আনেন সীমার ধারণা: অর্থাৎ উত্তপ্ত, তার তাপ শেষ সীমায় পৌঁছে গেছে। তাঁর কথায় তাপ আর কোথাও বাড়তে বাড়তে যাচ্ছে না। তাপ যতদূর যেতে পারে, সেখানে সে আগেই পৌঁছে গেছে। এঁদের প্রত্যেকে শব্দটির ভেতরেই থেকেছেন, তার বাইরে যাননি।"
+          },
+          {
+            "en": "As-Sa'di gives a measure: intense in heat; its heat has exceeded the heat of the fire of this world seventy times. Then he stops explaining and adds a plea: we seek protection with Allah from it. So the commentators consulted here say four things about one adjective. The fire was heated by what was laid on it; it is fierce in flame; its heat has reached its end; it surpasses the fire people know seventy times over.",
+            "bn": "সা'দী দেন একটি মাপ: তীব্র গরম, দুনিয়ার আগুনের উত্তাপের চেয়ে তার উত্তাপ সত্তর গুণ বেশি। এরপর তিনি ব্যাখ্যা থামিয়ে একটি মিনতি জুড়ে দেন: আমরা এ থেকে আল্লাহর আশ্রয় চাই। এভাবে এখানে দেখা তাফসীরগুলো একটি বিশেষণ নিয়ে চারটি কথা বলে। চাপানো জ্বালানিতে আগুনটি তেতে উঠেছে। তার শিখা প্রবল। তার তাপ শেষ সীমায় পৌঁছেছে। আর মানুষের চেনা আগুনকে তা সত্তর গুণ ছাড়িয়ে যায়।"
+          },
+          {
+            "en": "These are not rival readings. Nothing in the texts sets one against another, and no commentator here corrects a colleague. They describe the same heat from different sides, and this study names the shades and settles none. What they share is that none of them softens the word. Each takes hamiya at full strength and adds, at most, a sentence.",
+            "bn": "এগুলো পরস্পরবিরোধী ব্যাখ্যা নয়। লেখাগুলোর কোথাও একটিকে আরেকটির বিপক্ষে দাঁড় করানো হয়নি, কোনো তাফসীরকার এখানে অন্যজনের ভুল ধরেননি। তাঁরা একই তাপকে দেখেছেন ভিন্ন ভিন্ন দিক থেকে। এই আলোচনা দিকগুলোর নাম বলছে, কোনোটিকে বেছে নিচ্ছে না। তাঁদের মধ্যে মিল একটাই: কেউ শব্দটির ধার কমাননি। প্রত্যেকে হামিয়াহকে পুরো জোরে নিয়েছেন, আর বড়জোর একটি বাক্য যোগ করেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sixty-Nine Parts Beyond",
+          "bn": "আরও উনসত্তর ভাগ"
+        },
+        "p": [
+          {
+            "en": "The main material Ibn Kathir brings under this verse is one report from Abu Hurayra, traced through several chains. He opens with Abu Mus'ab, from Malik, from Abu z-Zinad, from al-A'raj, from Abu Hurayra. He then says al-Bukhari narrated it from Isma'il ibn Abi Uways from Malik, and Muslim from Qutayba from al-Mughira ibn Abd ar-Rahman from Abu z-Zinad, and that some of its wordings end: each of them like its heat. Al-Qurtubi brings the same report straight after his gloss, naming Sahih Muslim and Abu Hurayra.",
+            "bn": "এই আয়াতের নিচে ইবন কাসীরের মূল উপকরণ আবু হুরায়রা (রাঃ)-এর একটি বর্ণনা, যা তিনি কয়েকটি সনদে এনেছেন। শুরু করেন আবু মুসআব থেকে, তিনি মালিক থেকে, তিনি আবুয যিনাদ থেকে, তিনি আল-আ'রাজ থেকে, তিনি আবু হুরায়রা (রাঃ) থেকে। তারপর বলেন, বুখারী এটি এনেছেন ইসমাঈল ইবন আবী উওয়াইস থেকে, তিনি মালিক থেকে। আর মুসলিম এনেছেন কুতাইবা থেকে, তিনি মুগীরা ইবন আবদুর রহমান থেকে, তিনি আবুয যিনাদ থেকে। কোনো কোনো বর্ণনার শেষে আছে: প্রতিটি ভাগই তার উত্তাপের সমান। কুরতুবীও নিজের সংক্ষিপ্ত ব্যাখ্যার ঠিক পরেই এই বর্ণনা আনেন, সহীহ মুসলিম আর আবু হুরায়রা (রাঃ)-এর নাম উল্লেখ করে।"
+          },
+          {
+            "en": "Muslim records it in his Sahih (2843) through the chain Ibn Kathir names, from Qutayba, and al-Bukhari records it through Malik (3265). In sense: the fire the children of Adam kindle is one part of seventy of the Fire of Jahannam; the Companions said this fire would have been enough, and he answered that the Fire exceeds it by sixty-nine parts, each as hot as it. The full wording, in al-Bukhari's version, is quoted under 56:73.",
+            "bn": "মুসলিম তাঁর সহীহ গ্রন্থে (২৮৪৩) এটি এনেছেন কুতাইবার সেই সনদে, যার কথা ইবন কাসীর বলেছেন। বুখারী এনেছেন মালিকের সনদে (৩২৬৫)। এর মর্ম হলো: আদম সন্তানেরা যে আগুন জ্বালায়, তা জাহান্নামের আগুনের সত্তর ভাগের একটি ভাগ। সাহাবীরা বললেন, এই আগুনই তো যথেষ্ট ছিল। তিনি জবাব দিলেন, জাহান্নামের আগুন একে উনসত্তর ভাগ ছাড়িয়ে গেছে, আর প্রতিটি ভাগ এরই মতো উত্তপ্ত। বুখারীর শব্দে পুরো হাদীসটি উদ্ধৃত হয়েছে ৫৬:৭৩ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Ibn Kathir and al-Qurtubi bring the report to explain the heat. Neither presents it as the occasion of the verse's revelation, and its subject is the Fire in general. The exchange inside it carries the weight. The Companions judged the fire they knew to be enough, and the reply did not dispute that judgement; it added sixty-nine parts, each of them like the whole heat of the first. As-Sa'di's gloss uses the same figure, seventy, though he cites no report for it.",
+            "bn": "ইবন কাসীর ও কুরতুবী বর্ণনাটি এনেছেন তাপের ব্যাখ্যা হিসেবে। কেউই একে আয়াত নাযিলের উপলক্ষ বলেননি। এর বিষয় সাধারণভাবে জাহান্নামের আগুন। বর্ণনার ভেতরের কথোপকথনটাই আসল ভার বহন করে। সাহাবীরা ভেবেছিলেন, তাঁদের চেনা আগুনই যথেষ্ট। জবাবে সেই ধারণাকে খণ্ডন করা হয়নি। বরং যোগ করা হয়েছে আরও উনসত্তর ভাগ, যার প্রতিটি প্রথম ভাগের পুরো উত্তাপের সমান। সা'দীর ব্যাখ্যাতেও একই সংখ্যা, সত্তর, যদিও তিনি এর জন্য কোনো বর্ণনার উল্লেখ করেননি।"
+          },
+          {
+            "en": "Ibn Kathir goes on to gather further wordings, and they are named here, not quoted. From Imam Ahmad he gives other routes of the same report, one of which gives a different count. From at-Tabarani he gives a report about the Fire's smoke, adding that Abu Mus'ab relays it from Malik without raising it to the Prophet ﷺ. He also cites a report in at-Tirmidhi and Ibn Majah on how long the Fire was kindled. At-Tirmidhi himself says the version that stops with Abu Hurayra is more correct, and that he knows of no one who raised it except Yahya ibn Abi Bukayr from Sharik.",
+            "bn": "ইবন কাসীর এরপর আরও কয়েকটি বর্ণনা জড়ো করেন। এখানে সেগুলোর শুধু নাম নেওয়া হলো, উদ্ধৃতি দেওয়া হলো না। ইমাম আহমাদ থেকে তিনি একই বর্ণনার আরও কয়েকটি সূত্র আনেন, যার একটিতে সংখ্যাটা ভিন্ন। তাবারানী থেকে আনেন আগুনের ধোঁয়া নিয়ে একটি বর্ণনা, আর জানান যে আবু মুসআব মালিক থেকে এটি বর্ণনা করেছেন নবী ﷺ পর্যন্ত না পৌঁছিয়ে। তিরমিযী ও ইবন মাজাহ থেকে আনেন আগুন কতকাল জ্বালানো হয়েছিল সে বিষয়ে একটি বর্ণনা। তিরমিযী নিজেই বলেছেন, আবু হুরায়রা (রাঃ)-এর নিজের কথা হিসেবে থেমে যাওয়া রূপটিই বেশি সঠিক, আর শারীক থেকে ইয়াহইয়া ইবন আবী বুকাইর ছাড়া আর কেউ একে নবী ﷺ পর্যন্ত পৌঁছিয়েছেন বলে তাঁর জানা নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Heat of a Summer Noon",
+          "bn": "গ্রীষ্মের দুপুরের তাপ"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir ends his note with two more reports. The first, he says, is established in the Sahih: the Fire complained to its Lord that its parts were consuming one another, and it was allowed two breaths, one in winter and one in summer, which account for the severest cold and heat people find. Al-Bukhari's wording (3260) is quoted under 76:12 to 76:22. The second, in the Two Sahihs, is al-Bukhari 533 and Muslim 615, on delaying the Zuhr prayer in intense heat.",
+            "bn": "ইবন কাসীর তাঁর আলোচনা শেষ করেন আরও দুটি বর্ণনা দিয়ে। প্রথমটি সম্পর্কে তিনি বলেন, এটি সহীহ গ্রন্থে প্রমাণিত। জাহান্নামের আগুন তার রবের কাছে অভিযোগ করেছিল যে তার এক অংশ আরেক অংশকে খেয়ে ফেলছে। তখন তাকে দুটি নিঃশ্বাসের অনুমতি দেওয়া হয়, একটি শীতে, একটি গ্রীষ্মে। মানুষ যে তীব্রতম শীত আর গরম অনুভব করে, তা এরই ফল। বুখারীর শব্দে (৩২৬০) হাদীসটি উদ্ধৃত হয়েছে ৭৬:১২ থেকে ৭৬:২২ আয়াতের আলোচনায়। দ্বিতীয়টি দুই সহীহ গ্রন্থেই আছে, বুখারী ৫৩৩ ও মুসলিম ৬১৫: প্রচণ্ড গরমে যোহরের নামায দেরি করে পড়া প্রসঙ্গে।"
+          },
+          {
+            "en": "Neither report is attached to 101:11 as its occasion; both speak of the Fire in general. This study reads the first beside the verse in a simple way. The surah describes the Fire in two words, and the report, in the sense given above, ties the severest heat of a summer day to the Fire's breath. A believer can be reminded of the verse on the hottest afternoon of the year without opening a book.",
+            "bn": "কোনো বর্ণনাই ১০১:১১ আয়াত নাযিলের উপলক্ষ হিসেবে আসেনি। দুটিই জাহান্নাম সম্পর্কে সাধারণ কথা। এই আলোচনা প্রথম বর্ণনাটিকে আয়াতের পাশে পড়ে সহজভাবে। সূরা আগুনের বর্ণনা দিয়েছে দুই শব্দে। আর উপরে দেওয়া মর্ম অনুযায়ী বর্ণনাটি গ্রীষ্মের দিনের তীব্রতম গরমকে জুড়ে দেয় আগুনের নিঃশ্বাসের সঙ্গে। তাই বছরের সবচেয়ে গরম দুপুরে একজন মুমিন কোনো বই না খুলেই আয়াতটির কথা মনে করতে পারেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Truth Placed in the Scale",
+          "bn": "পাল্লায় রাখা সত্য"
+        },
+        "p": [
+          {
+            "en": "After the report, al-Qurtubi turns back to the scales of 101:6 and 101:8. Under the words it is narrated, and with no chain, he records a saying of Abu Bakr on why one person's scale is heavy and another's light: the one holds truth and the other falsehood. It is reported here as al-Qurtubi's narrated note, and nothing further is built on it.",
+            "bn": "বর্ণনাটির পর কুরতুবী আবার ফিরে যান ১০১:৬ ও ১০১:৮ আয়াতের পাল্লার কথায়। 'বর্ণিত আছে' বলে, কোনো সনদ ছাড়াই, তিনি আবু বকর (রাঃ)-এর একটি উক্তি আনেন: কারও পাল্লা কেন ভারী আর কারও পাল্লা কেন হালকা। একটিতে রাখা হয়েছে সত্য, অন্যটিতে মিথ্যা। এখানে কথাটি কুরতুবীর বর্ণিত মন্তব্য হিসেবেই জানানো হলো, এর উপর আর কিছু দাঁড় করানো হয়নি।"
+          },
+          {
+            "en": "He then closes with a report from Abu Hurayra, carried as the Prophet's words ﷺ with no collection named, about the dead asking a newcomer after someone who died before him. The study of 101:9 already names a report of that kind, in its section on al-Ash'ath, so it is not retold here. Al-Qurtubi adds only that he set it out in full in his book at-Tadhkira.",
+            "bn": "এরপর তিনি শেষ করেন আবু হুরায়রা (রাঃ)-এর একটি বর্ণনা দিয়ে, যা নবী ﷺ-এর কথা হিসেবে এসেছে, তবে কোনো হাদীসগ্রন্থের নাম নেই। বিষয়টি হলো, মৃতেরা নতুন আসা একজনের কাছে তার আগে মারা যাওয়া কারও খবর জানতে চায়। ১০১:৯ আয়াতের আলোচনায় আল-আশআসের বর্ণনার অংশে এ ধরনের একটি বর্ণনার কথা এসেছে, তাই এখানে আর বলা হলো না। কুরতুবী শুধু জানান, তাঁর আত-তাযকিরা গ্রন্থে তিনি এটি পুরোপুরি এনেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Words, No Names",
+          "bn": "দুই শব্দ, কোনো নাম নেই"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes the end of the person whose scales are light, as 101:8 sets him out, and it speaks only of what it names. It names nobody. It licenses nothing against any living person or community, and it hands no reader the scales or the knowledge of how anyone's weighing will fall. This study passes no judgement on anyone's fate; it reports what the commentaries consulted here say about two words.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। ১০১:৮ আয়াতে যার পাল্লা হালকা বলা হয়েছে, এই আয়াত তার পরিণতি জানায়, আর যা বলে তার বাইরে কিছু বলে না। আয়াতে কারও নাম নেই। বর্তমানে জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। কোনো পাঠকের হাতে দাঁড়িপাল্লা তুলে দেয় না, কার ওজন কোন দিকে যাবে সেই জ্ঞানও দেয় না। এই আলোচনা কারও পরিণতি নিয়ে রায় দিচ্ছে না। এখানে দেখা তাফসীরগুলো দুটি শব্দ সম্পর্কে যা বলে, শুধু সেটুকুই জানাচ্ছে।"
+          },
+          {
+            "en": "The surah keeps both outcomes in view. In 101:6 and 101:7 the person whose scales are heavy is in a pleasing life; in 101:8 to 101:11 the other is given to the Abyss, and the Abyss is explained as this fire. The right reader of such a verse looks first at his own scale. A warning is meant for whoever still has time to act on it, and every reader of this page does.",
+            "bn": "সূরাটি দুই পরিণতিকেই চোখের সামনে রাখে। ১০১:৬ ও ১০১:৭ আয়াতে যার পাল্লা ভারী, সে থাকবে সন্তোষজনক জীবনে। ১০১:৮ থেকে ১০১:১১ আয়াতে অন্যজনের ঠাঁই হাবিয়া, আর হাবিয়ার ব্যাখ্যা এই আগুন। এমন আয়াতের সঠিক পাঠক আগে তাকায় নিজের পাল্লার দিকে। সতর্কবাণী তো তার জন্যই, যার হাতে এখনো তা মেনে চলার সময় আছে। এই লেখা যিনি পড়ছেন, সেই সময় তাঁর হাতে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Plea Inside the Gloss",
+          "bn": "ব্যাখ্যার ভেতরে মিনতি"
+        },
+        "p": [
+          {
+            "en": "Two of the commentators break off their explaining to ask for protection. As-Sa'di's plea has been noted above: we seek protection with Allah from it. Ibn Kathir, closing his note on 101:10, writes: may Allah protect us from it by His favour and generosity. Neither sentence defines anything. They show these scholars hearing the word as a danger to be asked away from, not only as a term to explain.",
+            "bn": "দুজন তাফসীরকার ব্যাখ্যার মাঝখানে থেমে আশ্রয় চেয়েছেন। সা'দীর মিনতির কথা আগেই এসেছে: আমরা এ থেকে আল্লাহর আশ্রয় চাই। ইবন কাসীর ১০১:১০ আয়াতের আলোচনা শেষ করেন এই দোয়ায়: আল্লাহ তাঁর অনুগ্রহ ও দয়ায় আমাদের এ থেকে রক্ষা করুন। দুটি বাক্যের কোনোটিই কিছুর সংজ্ঞা দেয় না। এগুলো দেখায়, এই আলেমরা শব্দটিকে কীভাবে শুনেছিলেন। তাঁদের কাছে তা শুধু ব্যাখ্যা করার মতো একটি শব্দ ছিল না, ছিল এমন এক বিপদ, যা থেকে বাঁচার জন্য দোয়া করতে হয়।"
+          },
+          {
+            "en": "The Qur'an gives that plea words of its own. In 2:201 it describes those who say: our Lord, give us in this world good and in the Hereafter good, and protect us from the punishment of the Fire. A reader who answers the last two words of al-Qari'a with that prayer, and with a look at his own scales, has heard the verse as its commentators did.",
+            "bn": "এই মিনতির ভাষা কুরআন নিজেই শিখিয়ে দিয়েছে। ২:২০১ আয়াতে আছে তাদের কথা, যারা বলে: হে আমাদের রব, আমাদের দুনিয়াতেও কল্যাণ দিন, আখিরাতেও কল্যাণ দিন, আর আমাদের জাহান্নামের আযাব থেকে রক্ষা করুন। আল-কারিআর শেষ দুটি শব্দ পড়ে যে পাঠক এই দোয়া করেন, আর নিজের পাল্লার দিকে একবার তাকান, তিনি আয়াতটিকে সেভাবেই শুনলেন, যেভাবে তাফসীরকারেরা শুনেছিলেন।"
+          }
+        ]
+      }
+    ]
   }
 });
