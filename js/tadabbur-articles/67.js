@@ -1599,6 +1599,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "67:28": {
+    "sections": [
+      {
+        "h": {
+          "en": "Waiting for the Warner's Death",
+          "bn": "সতর্ককারীর মৃত্যুর অপেক্ষা"
+        },
+        "p": [
+          {
+            "en": "Qul ara'aytum in ahlakaniya Allahu wa man ma'iya aw rahimana, fa-man yujiru al-kafirina min 'adhabin alim: Say, have you considered: whether Allah should cause my death and those with me or have mercy upon us, who can protect the disbelievers from a painful punishment? The verse runs to fifteen Arabic words and opens with the command qul, say. Near its close al-Mulk gives the Prophet ﷺ a run of such commands, and this one answers a wish that his opponents held but that the verse itself never puts into words.",
+            "bn": "কুল আরাআইতুম ইন আহলাকানিয়াল্লাহু ওয়া মান মা'ইয়া আও রাহিমানা, ফামান ইউজীরুল কাফিরীনা মিন 'আযাবিন আলীম: বলো, তোমরা কি ভেবে দেখেছ, আল্লাহ যদি আমাকে আর আমার সঙ্গীদের মৃত্যু দেন, অথবা আমাদের উপর দয়া করেন, তবে কাফিরদের যন্ত্রণাদায়ক শাস্তি থেকে কে রক্ষা করবে? আরবিতে আয়াতটি পনেরো শব্দের, আর শুরু হয়েছে কুল, অর্থাৎ বলো, এই আদেশ দিয়ে। শেষ দিকে এসে সূরা মুলক নবী ﷺ-কে পরপর এমন কয়েকটি আদেশ দেয়। এটি জবাব দিচ্ছে বিরোধীদের মনের একটা কামনার। সেই কামনার কথা অবশ্য আয়াত নিজে মুখে আনেনি।"
+          },
+          {
+            "en": "Whose wish was it, and what was it? Al-Qurtubi says the address is to the polytheists of Makkah, who used to wish for the death of Muhammad ﷺ, and he cites 52:30 beside it: or do they say, a poet for whom we await a misfortune of time? Al-Baghawi likewise names the polytheists of Makkah who wished for his ruin. Al-Muyassar puts the wish inside the paraphrase itself: tell me, if Allah caused me and the believers with me to die, as you wish.",
+            "bn": "কামনাটা কার, আর কী ছিল সেটা? কুরতুবী বলেন, এখানে সম্বোধন মক্কার মুশরিকদের প্রতি, যারা মুহাম্মাদ ﷺ-এর মৃত্যু কামনা করত। পাশে তিনি ৫২:৩০ আয়াত উল্লেখ করেন: তারা কি বলে, সে একজন কবি, আমরা তার জন্য কালের বিপদের অপেক্ষায় আছি? বাগাভীও মক্কার সেই মুশরিকদের কথা বলেন, যারা তাঁর ধ্বংস কামনা করত। মুয়াসসার কামনাটাকে ব্যাখ্যার ভেতরেই বসিয়ে দেন: আমাকে বলো, তোমরা যেমন চাও, আল্লাহ যদি আমাকে আর আমার সঙ্গী মুমিনদের মৃত্যু দেন।"
+          },
+          {
+            "en": "As-Sa'di frames the verse by its cause. Those who belied the Messenger ﷺ and turned back his call were waiting for his ruin, watching for the misfortune of time to overtake him, and so Allah commanded him to answer them. At-Tabari keeps the address broad and plain: say, O Muhammad, to the polytheists of your people, have you considered, O people. The setting, in other words, is not a story told around the verse but a mood in the town that the commentators read through it.",
+            "bn": "সা'দী আয়াতটিকে তার পটভূমি দিয়ে বোঝান। যারা রাসূল ﷺ-কে মিথ্যা বলত আর তাঁর দাওয়াত ফিরিয়ে দিত, তারা তাঁর ধ্বংসের অপেক্ষায় ছিল। তাকিয়ে ছিল, কবে কালের কোনো বিপদ এসে তাঁকে ধরে। তখন আল্লাহ তাঁকে আদেশ দিলেন তাদের এই জবাব দিতে। তাবারী সম্বোধনটা খোলা ও সরল রাখেন: হে মুহাম্মাদ, তোমার কওমের মুশরিকদের বলো, হে লোকসকল, তোমরা কি ভেবে দেখেছ? সোজা কথায়, এখানে আয়াতের চারপাশে বলা কোনো ঘটনা নেই। আছে শহরের একটা মনোভাব, যা তাফসীরকারেরা আয়াতের ভেতর দিয়ে পড়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Granting the Hope, for Argument",
+          "bn": "যুক্তির খাতিরে আশাটা মেনে নেওয়া"
+        },
+        "p": [
+          {
+            "en": "Al-Muyassar renders ara'aytum, have you considered, as akhbiruni, tell me. What follows is a condition with two branches joined by aw, or: in ahlakaniya Allahu wa man ma'iya, if Allah destroys me and those with me, aw rahimana, or has mercy on us. Only then comes the question the verse is really asking, introduced by fa: fa-man yujiru al-kafirina, then who will protect the disbelievers? The first two clauses set up the case; the third is where the listener is meant to stop.",
+            "bn": "মুয়াসসার আরাআইতুম, অর্থাৎ তোমরা কি ভেবে দেখেছ, কথাটির অর্থ করেন আখবিরূনী: আমাকে বলো। এরপর আসে একটা শর্ত, যার দুটি শাখা আও (অথবা) দিয়ে জোড়া। প্রথম শাখা: ইন আহলাকানিয়াল্লাহু ওয়া মান মা'ইয়া, আল্লাহ যদি আমাকে আর আমার সঙ্গীদের ধ্বংস করেন। দ্বিতীয় শাখা: আও রাহিমানা, অথবা আমাদের উপর দয়া করেন। তারপরই ফা দিয়ে আসে আসল প্রশ্নটা: ফামান ইউজীরুল কাফিরীন, তাহলে কাফিরদের রক্ষা করবে কে? প্রথম দুই অংশ মামলাটা সাজায়। শ্রোতার থমকে দাঁড়ানোর জায়গা তৃতীয়টি।"
+          },
+          {
+            "en": "The condition grants the opponents their hope, at least for the sake of argument. As-Sa'di makes this explicit: even if your wishes come true and Allah destroys me and those with me, that will not benefit you in anything. The second branch, mercy, is laid beside the first, so that both outcomes are on the table at once. Whichever of them comes to pass, the question that follows does not change. Ibn Kathir puts it in a single line: whether Allah punishes us or has mercy on us, there is no escape for you from His penalty and His painful punishment.",
+            "bn": "শর্তটা বিরোধীদের আশাকে অন্তত যুক্তির খাতিরে মেনে নেয়। সা'দী কথাটা খুলে বলেন: তোমাদের কামনা যদি পূরণও হয়, আল্লাহ যদি আমাকে আর আমার সঙ্গীদের ধ্বংসও করেন, তাতে তোমাদের কোনো লাভ নেই। দ্বিতীয় শাখা, অর্থাৎ রহমত, রাখা হয়েছে প্রথমটির ঠিক পাশে। ফলে দুটি সম্ভাবনাই একসঙ্গে সামনে থাকে। যেটাই ঘটুক, পরের প্রশ্নটা বদলায় না। ইবন কাসীর এক বাক্যে বলেন: আল্লাহ আমাদের শাস্তি দিন বা রহম করুন, তাঁর দণ্ড আর যন্ত্রণাদায়ক শাস্তি থেকে তোমাদের পালানোর কোনো পথ নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Death Now, or Longer Terms",
+          "bn": "এখনই মৃত্যু, নাকি দীর্ঘ আয়ু"
+        },
+        "p": [
+          {
+            "en": "What do the two verbs mean here? The main reading takes ahlaka in the sense of death. At-Tabari glosses ahlakaniya Allahu as fa-amatani, so He caused me to die, and rahimana as fa-akhkhara fi ajalina, so He delayed our appointed terms. Al-Qurtubi gives the same pair in his own words: if we die, or He has mercy on us and our terms are put back. Al-Baghawi has fa-abqana wa akhkhara ajalana: He kept us alive and delayed our terms.",
+            "bn": "এখানে দুটি ক্রিয়ার অর্থ কী? প্রধান ব্যাখ্যায় আহলাকা মানে মৃত্যু দেওয়া। তাবারী আহলাকানিয়াল্লাহু-র ব্যাখ্যা করেন ফা-আমাতানী, অর্থাৎ তিনি আমাকে মৃত্যু দিলেন। আর রাহিমানা-র ব্যাখ্যা ফা-আখখারা ফী আজালিনা, অর্থাৎ তিনি আমাদের নির্ধারিত মেয়াদ পিছিয়ে দিলেন। কুরতুবী নিজের ভাষায় একই জোড়া দেন: যদি আমরা মারা যাই, অথবা তিনি আমাদের উপর রহম করেন আর আমাদের মেয়াদ পিছিয়ে যায়। বাগাভী লেখেন ফা-আবকানা ওয়া আখখারা আজালানা: তিনি আমাদের বাঁচিয়ে রাখলেন, মেয়াদ বাড়িয়ে দিলেন।"
+          },
+          {
+            "en": "Al-Muyassar keeps the pair and adds a clause: or He has mercy on us, delays our terms and keeps us safe from His punishment. He and al-Baghawi read wa man ma'iya, and those with me, as the believers. On this reading the mercy is the mercy of more life, and the verse sets the death of the believers against their survival. Al-Qurtubi also records that some reciters, Hamza among them, read the ya' of ahlakaniya without a vowel, and that the Kufans other than Hafs did the same in ma'iya.",
+            "bn": "মুয়াসসার জোড়াটা রেখে একটা কথা যোগ করেন: অথবা তিনি আমাদের উপর রহম করেন, মেয়াদ পিছিয়ে দেন আর তাঁর শাস্তি থেকে আমাদের নিরাপদ রাখেন। ওয়া মান মা'ইয়া, অর্থাৎ আমার সঙ্গে যারা আছে, তিনি ও বাগাভী দুজনেই এর অর্থ করেন মুমিনগণ। এই ব্যাখ্যায় রহমত মানে আরও কিছুদিন বেঁচে থাকা। আয়াত তখন মুমিনদের মৃত্যুকে তাদের বেঁচে থাকার মুখোমুখি দাঁড় করায়। কুরতুবী কিরাআতের একটা পার্থক্যও উল্লেখ করেন। হামযাসহ কয়েকজন কারী আহলাকানিয়া-র ইয়া হরকতবিহীন পড়েছেন, আর হাফস ছাড়া কুফার কারীরা মা'ইয়া-তেও তাই করেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Sense Given to Ibn 'Abbas",
+          "bn": "ইবন আব্বাস (রাঃ)-এর দেওয়া অর্থ"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi then records a second reading, introduced with qila, it is said. On it, ahlakaniya Allahu means if He destroys me by punishing me, and those with me, and rahimana means or has mercy on us by forgiving us. He closes the paragraph with the words: this is the meaning of the statement of Ibn 'Abbas. No chain for that attribution appears in the text fetched, so the reading is reported here exactly as al-Baghawi frames it, as a sense he ascribes to Ibn 'Abbas.",
+            "bn": "এরপর বাগাভী আরেকটি ব্যাখ্যা উল্লেখ করেন, কীলা, অর্থাৎ বলা হয়, এই শব্দ দিয়ে। সেই ব্যাখ্যায় আহলাকানিয়াল্লাহু মানে, তিনি যদি আমাকে শাস্তি দিয়ে ধ্বংস করেন, আর আমার সঙ্গীদেরও। আর রাহিমানা মানে, অথবা আমাদের মাফ করে দিয়ে রহম করেন। অনুচ্ছেদটি তিনি শেষ করেন এই কথায়: এটাই ইবন আব্বাস (রাঃ)-এর কথার অর্থ। যে লেখাটি আনা হয়েছে, তাতে এই সম্বন্ধের কোনো সনদ নেই। তাই ব্যাখ্যাটি এখানে ঠিক সেভাবেই রাখা হলো যেভাবে বাগাভী সাজিয়েছেন: ইবন আব্বাস (রাঃ)-এর বলে তিনি যে অর্থ উল্লেখ করেছেন।"
+          },
+          {
+            "en": "Al-Baghawi spells out the reasoning on this reading. We, with our faith, are afraid that He may destroy us for our sins, because His judgement is carried out upon us; so who will protect you and keep His punishment from you, while you disbelieve? On his wording the believers' own fear is the starting point, and the disbelievers' position is measured against it. If those who believe do not treat their own safety as settled, the question asks what protection could be left for those who reject Him.",
+            "bn": "এই ব্যাখ্যার যুক্তিটা বাগাভী খুলে বলেন। ঈমান থাকা সত্ত্বেও আমরা ভয় করি, তিনি আমাদের গুনাহের কারণে আমাদের ধ্বংস করতে পারেন, কারণ তাঁর ফয়সালা আমাদের উপর কার্যকর হয়। তাহলে তোমরা কুফরের উপর থেকে কার আশ্রয় পাবে, কে তোমাদের তাঁর শাস্তি থেকে আটকাবে? বাগাভীর ভাষ্যে শুরুটা হয় মুমিনদের নিজেদের ভয় থেকে, আর কাফিরদের অবস্থা মাপা হয় সেই ভয়ের পাশে রেখে। যারা ঈমান এনেছে তারাই যখন নিজেদের নিরাপত্তাকে নিশ্চিত ধরে নেয় না, তখন যারা তাঁকে অস্বীকার করে, তাদের জন্য আর কোন আশ্রয় বাকি থাকে?"
+          },
+          {
+            "en": "The two readings are kept here side by side. The first, found in at-Tabari, al-Qurtubi, al-Baghawi and al-Muyassar, sets death against longer life. The second, which al-Baghawi ascribes in meaning to Ibn 'Abbas, sets punishment against forgiveness. Al-Baghawi gives the first as his own gloss and the second under qila, and he does not refute it. The second carries a note of humility on al-Baghawi's wording, and this article does not press it beyond what he reports or choose between the two.",
+            "bn": "দুটি ব্যাখ্যাই এখানে পাশাপাশি রাখা হলো। প্রথমটি পাওয়া যায় তাবারী, কুরতুবী, বাগাভী ও মুয়াসসারে। সেখানে মৃত্যুর মুখোমুখি দাঁড়ায় দীর্ঘ জীবন। দ্বিতীয়টি বাগাভী অর্থের দিক থেকে ইবন আব্বাস (রাঃ)-এর সঙ্গে যুক্ত করেছেন। সেখানে শাস্তির মুখোমুখি দাঁড়ায় মাগফিরাত। প্রথমটি বাগাভীর নিজের ব্যাখ্যা, দ্বিতীয়টি তিনি এনেছেন কীলা দিয়ে, তবে খণ্ডন করেননি। বাগাভীর ভাষায় দ্বিতীয়টিতে বিনয়ের একটা সুর আছে। এই লেখা সেটাকে তাঁর বর্ণনার বাইরে টেনে নেয় না, আর দুটির কোনোটিকে বেছেও নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Could Give Them Refuge?",
+          "bn": "তাদের আশ্রয় দেবে কে?"
+        },
+        "p": [
+          {
+            "en": "The commentators gloss yujiru, protects, with verbs of shielding. Al-Muyassar asks: then who is this who will guard you and hold back from you a painful, aching punishment? Al-Baghawi has: who will protect you and keep it from you? At-Tabari explains 'adhabin alim as a punishment that is aching and painful, and then names it: that is the punishment of the Fire. On each of these glosses the verse is not asking about a passing hardship in this world but about the punishment of the Hereafter.",
+            "bn": "ইউজীরু, অর্থাৎ রক্ষা করে, শব্দটির ব্যাখ্যায় তাফসীরকারেরা আড়াল করা আর ঠেকানোর ক্রিয়া ব্যবহার করেন। মুয়াসসারের প্রশ্ন: তাহলে কে সে, যে তোমাদের পাহারা দেবে আর যন্ত্রণাদায়ক, কষ্টদায়ক শাস্তি তোমাদের থেকে আটকে রাখবে? বাগাভী লেখেন: কে তোমাদের রক্ষা করবে, কে তা তোমাদের থেকে ঠেকাবে? তাবারী 'আযাবিন আলীম-এর অর্থ করেন বেদনাদায়ক, কষ্টদায়ক শাস্তি, তারপর নাম ধরে বলেন: সেটা জাহান্নামের আযাব। এই সব ব্যাখ্যাতেই আয়াতের প্রশ্ন দুনিয়ার কোনো ক্ষণিক কষ্ট নিয়ে নয়, আখিরাতের শাস্তি নিয়ে।"
+          },
+          {
+            "en": "Ibn Kathir turns the question into a command: khallisu anfusakum, save yourselves. There is no rescuer for you from Allah, he says, except tawba, inaba and return to His religion, that is, repentance, turning back to Him, and coming home to His way. What you wish on us, punishment and exemplary penalty, will not help you. The verse asks who could protect them, and Ibn Kathir names the only thing that could. It is not a person at all, but a turning of their own.",
+            "bn": "ইবন কাসীর প্রশ্নটাকে একটা আদেশে রূপ দেন: খাল্লিসূ আনফুসাকুম, নিজেদের বাঁচাও। তিনি বলেন, আল্লাহর পাকড়াও থেকে তোমাদের উদ্ধার করার কিছু নেই, তওবা, ইনাবা আর তাঁর দ্বীনে ফিরে আসা ছাড়া। অর্থাৎ গুনাহ থেকে ফেরা, তাঁর দিকে মন ফেরানো আর তাঁর পথে ফিরে আসা। আমাদের জন্য তোমরা যে শাস্তি আর দৃষ্টান্তমূলক দণ্ড কামনা করো, তা তোমাদের কোনো কাজে আসবে না। আয়াত জানতে চায়, কে তাদের রক্ষা করবে। ইবন কাসীর জানিয়ে দেন একমাত্র কী তা পারে। সেটা কোনো মানুষ নয়, তাদের নিজেদের ফিরে আসা।"
+          },
+          {
+            "en": "Al-Baghawi adds of the punishment that it will fall on them without doubt. As-Sa'di gives the reason: because you disbelieved in the signs of Allah and became deserving of the punishment, a punishment whose falling on you has been made certain. The verse names the threatened by a description, al-kafirin, the disbelievers, and as-Sa'di's reason shows why the description matters. The danger lay in the disbelief itself, which no one else's death removes; read with Ibn Kathir, the way out was through that same door.",
+            "bn": "শাস্তি প্রসঙ্গে বাগাভী যোগ করেন, তা তাদের উপর আসবেই, এতে কোনো সন্দেহ নেই। সা'দী কারণটা বলেন: কেননা তোমরা আল্লাহর আয়াতকে অস্বীকার করেছ আর শাস্তির যোগ্য হয়ে গেছ, এমন শাস্তি যার আসা তোমাদের উপর নিশ্চিত হয়ে আছে। আয়াত হুমকির পাত্রদের নাম দেয় একটা গুণ দিয়ে: আল-কাফিরীন, অস্বীকারকারীরা। সা'দীর দেওয়া কারণ বুঝিয়ে দেয়, এই গুণটাই কেন আসল। বিপদ ছিল অস্বীকারের ভেতরেই, আর অন্য কারও মৃত্যু তা মুছে দেয় না। ইবন কাসীরের কথার পাশে রাখলে বোঝা যায়, বেরোনোর পথও ছিল সেই একই দরজা দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Watching the Wrong Life",
+          "bn": "ভুল জীবনের দিকে চোখ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari draws the conclusion for the listeners. Neither our death nor our life saves the disbelievers from Allah's punishment, so you have no need to hasten the coming of the Hour and the descent of the punishment; that will not benefit you, rather it is a great affliction upon you. Al-Qurtubi says almost the same: you have no need to lie in wait for us, nor to hasten the Hour. Both read the verse as cutting the link the opponents had drawn between his end and their safety.",
+            "bn": "তাবারী শ্রোতাদের জন্য উপসংহার টানেন। আমাদের মৃত্যু বা আমাদের জীবন, কোনোটাই কাফিরদের আল্লাহর শাস্তি থেকে বাঁচায় না। তাই কিয়ামত তাড়াতাড়ি ডেকে আনার বা শাস্তি নামিয়ে আনার তাড়া তোমাদের নেই। তাতে তোমাদের কোনো উপকার নেই, বরং তা তোমাদের জন্য বড় এক বিপদ। কুরতুবীর কথাও প্রায় একই: আমাদের নিয়ে ওত পেতে থাকার দরকার তোমাদের নেই, কিয়ামত তাড়াতাড়ি চাওয়ারও নয়। দুজনের পাঠেই আয়াতটি সেই যোগসূত্র কেটে দেয়, যা বিরোধীরা নবী ﷺ-এর মৃত্যু আর নিজেদের নিরাপত্তার মধ্যে টেনেছিল।"
+          },
+          {
+            "en": "That ties the verse to what comes before it. In 67:25 they asked when the promise would come, if the believers were truthful, and in 67:27 the faces of those who disbelieve are distressed when they see it drawing near. As-Sa'di ends his gloss on their effort itself: your toil and your eagerness for my ruin bring you no benefit and avail you nothing. They had fixed their eyes on the life of the man who warned them, while the life in question was their own.",
+            "bn": "এভাবে আয়াতটি আগের আয়াতগুলোর সঙ্গে জুড়ে যায়। ৬৭:২৫ আয়াতে তারা জানতে চেয়েছিল, মুমিনরা সত্যবাদী হলে প্রতিশ্রুতি কবে আসবে। আর ৬৭:২৭ আয়াতে সেটাকে কাছে আসতে দেখে কাফিরদের মুখ মলিন হয়ে যায়। সা'দী তাঁর ব্যাখ্যা শেষ করেন তাদের চেষ্টার কথা দিয়েই: আমার ধ্বংসের জন্য তোমাদের এই খাটুনি আর এই আগ্রহ তোমাদের কোনো উপকারে আসবে না, কিছুই এনে দেবে না। তাদের চোখ আটকে ছিল সতর্ককারীর জীবনের উপর। অথচ প্রশ্নটা ছিল তাদের নিজেদের জীবন নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ar-Rahman in the Next Command",
+          "bn": "পরের আদেশে আর-রহমান"
+        },
+        "p": [
+          {
+            "en": "Two more commands to say close the surah. In 67:29 the Prophet ﷺ is told to say that He is ar-Rahman, the Most Merciful, in whom we believe and on whom we rely, and that they will come to know who is in clear error. Ibn Kathir sets 11:123 beside it: so worship Him and rely upon Him. Then 67:30 asks who could bring flowing water if theirs sank away. Both are only pointed to here; the second has its own article.",
+            "bn": "সূরার শেষে আরও দুটি 'বলো' আদেশ আছে। ৬৭:২৯ আয়াতে নবী ﷺ-কে বলতে বলা হয়েছে, তিনি আর-রহমান, পরম দয়াময়, আমরা তাঁর উপর ঈমান এনেছি আর তাঁর উপরই ভরসা করেছি। আর শীঘ্রই তারা জানবে কে স্পষ্ট গোমরাহিতে আছে। ইবন কাসীর পাশে রাখেন ১১:১২৩ আয়াত: সুতরাং তাঁরই ইবাদত করো আর তাঁর উপরই ভরসা করো। তারপর ৬৭:৩০ আয়াত প্রশ্ন করে, তাদের পানি যদি মাটির গভীরে চলে যায়, কে এনে দেবে প্রবহমান পানি? এখানে দুটির দিকে শুধু ইঙ্গিত করা হলো। দ্বিতীয়টির আলাদা লেখা আছে।"
+          },
+          {
+            "en": "One link is visible on the page. The verb rahimana, He had mercy on us, and the name ar-Rahman in the next verse come from the same root. The believers' fate is left in Allah's hands, to destroy or to have mercy, and in the next breath they name Him the Most Merciful and say they rely on Him. An earlier question in the surah, 67:21, has a similar shape: who is it that could provide for you, if He withheld His provision?",
+            "bn": "পাতার উপরেই একটা যোগসূত্র চোখে পড়ে। রাহিমানা, তিনি আমাদের উপর রহম করলেন, আর পরের আয়াতের নাম আর-রহমান, দুটিই একই ধাতু থেকে এসেছে। মুমিনদের পরিণতি ছেড়ে দেওয়া হয়েছে আল্লাহর হাতে, তিনি ধ্বংস করুন বা রহম করুন। আর পরের নিঃশ্বাসেই তারা তাঁকে ডাকে পরম দয়াময় নামে, জানায় যে তাঁর উপরই তাদের ভরসা। সূরার আগের একটি প্রশ্ন, ৬৭:২১, প্রায় একই গড়নের: তিনি যদি রিযিক বন্ধ করে দেন, তবে কে আছে যে তোমাদের রিযিক দেবে?"
+          },
+          {
+            "en": "On sources: none of the commentaries fetched for this verse attaches a hadith to it, so none is quoted here, and none of them reports an occasion of revelation for it. Ma'arif al-Qur'an files a grouped note under 67:23 to 67:29, but that note says nothing specific about this verse. What is said above rests on the six Arabic commentaries named and on the English abridgement of Ibn Kathir, which matches his Arabic here.",
+            "bn": "উৎস প্রসঙ্গে: এই আয়াতের জন্য যে তাফসীরগুলো আনা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি, তাই এখানে কোনো হাদীস উদ্ধৃত হয়নি। কোনোটি এর শানে নুযূলও বলেনি। মাআরিফুল কুরআন ৬৭:২৩ থেকে ৬৭:২৯ পর্যন্ত একসঙ্গে একটি আলোচনা রেখেছে, তবে তাতে এই আয়াত নিয়ে আলাদা কিছু নেই। উপরের সব কথা দাঁড়িয়ে আছে নাম উল্লেখ করা ছয়টি আরবি তাফসীর আর ইবন কাসীরের ইংরেজি সংক্ষিপ্ত সংস্করণের উপর, যা এখানে তাঁর আরবির সঙ্গে মিলে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mending One's Own Account",
+          "bn": "নিজের হিসাব নিজে মেলানো"
+        },
+        "p": [
+          {
+            "en": "The verse describes what the text describes: people in Makkah who denied the Messenger ﷺ and waited for his death. It licenses nothing against any living person or community. It does not let a reader cast those around him as the disbelievers of this verse, or read today's quarrels into it. Its question was put to people who had heard the warning from the Prophet ﷺ himself, and the commentators answer it for them with a door left open: repentance and return.",
+            "bn": "আয়াতটি ঠিক ততটুকুই বলে, যতটুকু এর ভাষা বলে: মক্কার সেই লোকেরা, যারা রাসূল ﷺ-কে অস্বীকার করেছিল আর তাঁর মৃত্যুর অপেক্ষায় ছিল। আজকের কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। আশপাশের মানুষকে এই আয়াতের কাফির বানানোর অধিকার এটি পাঠককে দেয় না, আজকের ঝগড়া-বিবাদ এর ভেতরে টেনে আনারও না। প্রশ্নটা করা হয়েছিল এমন লোকদের, যারা সতর্কবাণী শুনেছিল নবী ﷺ-এর নিজের মুখে। আর তাফসীরকারেরা তাদের জন্যও জবাব দেন একটা খোলা দরজা রেখে: তওবা আর ফিরে আসা।"
+          },
+          {
+            "en": "What reaches the reader is the shape of the mistake. A person can feel safe because someone else is in trouble, or wait for a critic to fall silent instead of answering what he said. The verse turns the eye back. Whatever happens to others, the question stands: what protects me? Ibn Kathir's answer is the same for anyone who asks it, repentance and return, and on the reading al-Baghawi gives from Ibn 'Abbas, the believers asked it of themselves first.",
+            "bn": "পাঠকের কাছে যা পৌঁছায়, তা হলো ভুলটার চেহারা। অন্য কেউ বিপদে আছে বলে মানুষ নিজেকে নিরাপদ ভাবতে পারে। কিংবা সমালোচকের কথার জবাব না দিয়ে অপেক্ষা করতে পারে, কবে সে চুপ হবে। আয়াতটি চোখ ফিরিয়ে আনে নিজের দিকে। অন্যদের যা-ই হোক, প্রশ্নটা থেকে যায়: আমাকে বাঁচাবে কী? ইবন কাসীরের জবাব যে-ই প্রশ্ন করুক তার জন্য একই: তওবা আর ফিরে আসা। আর বাগাভী ইবন আব্বাস (রাঃ) থেকে যে অর্থ দেন, সেই পাঠে প্রশ্নটা মুমিনরা সবার আগে করেছিল নিজেদেরই।"
+          }
+        ]
+      }
+    ]
+  },
   "67:30": {
     "sections": [
       {

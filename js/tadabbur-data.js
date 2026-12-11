@@ -56303,6 +56303,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When your heart leans away from what is right, turn back to Allah first; and never join with others to weigh on someone Allah has taken under His care.",
     "lessonBn": "অন্তর ঠিক পথ থেকে হেলে গেলে সবার আগে আল্লাহর দিকে ফিরে আসুন। আর আল্লাহ যাকে নিজের আশ্রয়ে নিয়েছেন, অন্যদের সঙ্গে মিলে তার উপর ভার চাপাবেন না।"
+  },
+  "67:28": {
+    "reflectionEn": "They had a plan of sorts: wait for the man who warned them to die, and the warning would die with him. The verse does not argue with the wish. It grants it for a moment. Suppose Allah takes me and those with me. Or suppose He has mercy on us and lets us live. Either way, what has changed for you? Our end was never your shelter. The danger lay in their own denial, not in his life, so his absence could not remove it. Only a turning back to Allah could. The question still finds people who look away from themselves and watch others: who will fall, who will be shown up. Whatever happens to them, what will protect me?",
+    "reflectionBn": "তাদের হিসাবটা ছিল সোজা: যে মানুষটা সতর্ক করছেন, তিনি মারা গেলেই সতর্কবাণীও থেমে যাবে। আয়াতটি এই আশার সঙ্গে তর্কে যায় না, বরং এক মুহূর্তের জন্য মেনে নেয়। ধরো, আল্লাহ আমাকে আর আমার সঙ্গীদের তুলে নিলেন। কিংবা দয়া করে আমাদের বাঁচিয়ে রাখলেন। দুই অবস্থাতেই তোমাদের কী বদলাল? আমাদের মৃত্যু কোনোদিন তোমাদের আশ্রয় ছিল না। বিপদ লুকিয়ে ছিল তাদের নিজেদের অস্বীকারের ভেতরে, নবী ﷺ-এর জীবনে নয়। তাই তিনি চলে গেলেও বিপদ সরত না। সরত কেবল আল্লাহর দিকে ফিরে এলে। প্রশ্নটা আজও এমন মানুষকে খুঁজে নেয়, যে নিজের দিকে না তাকিয়ে অন্যদের দিকে চেয়ে থাকে: কে পড়ে যাবে, কার মুখোশ খুলবে। তাদের যা-ই হোক, আমাকে বাঁচাবে কী?",
+    "pointsEn": [
+      "When I feel uneasy about my own state, do I set about mending it, or do I start watching how others are doing?",
+      "Have I ever hoped that a voice which reminded me of my faults would simply fall silent, instead of answering what it said?",
+      "If every person I measure myself against were gone tomorrow, what in my own record would still need repair?",
+      "When I think of my own end, do I hold both hope in Allah's mercy and fear for my sins, or only one of the two?",
+      "What would turning back to Allah look like for me this week, in one concrete act?"
+    ],
+    "pointsBn": [
+      "নিজের অবস্থা নিয়ে মনে অস্বস্তি জাগলে আমি কি সেটা ঠিক করতে লেগে যাই, নাকি অন্যরা কেমন আছে তা দেখতে বসি?",
+      "যে কণ্ঠ আমার দোষ মনে করিয়ে দেয়, তার কথার জবাব না দিয়ে আমি কি কখনো চেয়েছি সেটা শুধু থেমে যাক?",
+      "যাদের সঙ্গে আমি নিজেকে মাপি, তারা সবাই কাল চলে গেলে আমার নিজের আমলনামায় কী কী তখনো মেরামত করা বাকি থাকবে?",
+      "নিজের শেষ পরিণতির কথা ভাবলে আমার মনে কি আল্লাহর রহমতের আশা আর নিজের গুনাহের ভয় দুটোই থাকে, নাকি কেবল একটা?",
+      "এ সপ্তাহে আল্লাহর দিকে ফিরে আসা আমার জন্য কেমন হবে, একটা নির্দিষ্ট কাজে বললে?"
+    ],
+    "lessonEn": "No one else's fall can shelter you; safety lies only in turning back to Allah yourself, so mend your own state before watching others.",
+    "lessonBn": "অন্য কারও পতন আপনাকে আশ্রয় দিতে পারে না। নিরাপত্তা কেবল নিজে আল্লাহর দিকে ফিরে আসায়, তাই অন্যদের দিকে তাকানোর আগে নিজের অবস্থা ঠিক করুন।"
   }
 };
 
