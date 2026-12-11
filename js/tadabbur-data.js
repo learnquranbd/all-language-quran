@@ -55045,6 +55045,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not take a settled life for granted: what stands upright stands by Allah's leave, so take the warning to heart yourself instead of aiming it at others.",
     "lessonBn": "থিতু জীবনকে নিশ্চিত ধরে নেবেন না। যা সোজা দাঁড়িয়ে আছে, আল্লাহর ইচ্ছাতেই আছে। তাই সতর্কবাণী অন্যের দিকে না ছুড়ে নিজের মনে গেঁথে নিন।"
+  },
+  "53:38": {
+    "reflectionEn": "Five words, and a line already old when the Qur'an quoted it from the scrolls of Musa and Ibrahim: no bearer of burdens bears the burden of another. It shuts two doors at once. No one can carry my wrong for me: not a parent, not a teacher, not a friend who says, leave it to me, I will answer for you. And no one will be made to carry what I did. Each soul's load is its own, and its weight is what it chose. The sentence is hard and merciful together. It removes every place to hide, and it lifts the fear of being seized for a fault that was never mine. So what am I carrying that is truly mine?",
+    "reflectionBn": "মাত্র পাঁচটি শব্দ। কথাটি কুরআনে আসার আগেই পুরোনো, মূসা (আঃ) ও ইবরাহীম (আঃ)-এর সহীফায় লেখা ছিল: কোনো বোঝা বহনকারী অন্যের বোঝা বইবে না। এক কথায় দুটো দরজা বন্ধ হয়ে যায়। আমার গুনাহ কেউ আমার হয়ে বইতে পারবে না। বাবা-মা না, উস্তাদ না, সেই বন্ধুও না, যে বলে, চিন্তা কোরো না, তোমার দায় আমার। আবার আমি যা করেছি, তার দায় অন্য কারও ঘাড়েও চাপবে না। প্রত্যেকের বোঝা তার নিজের, আর তার ওজন ততটুকু, যতটুকু সে নিজে বেছে নিয়েছে। কথাটা কঠিন, আবার রহমতেরও। লুকানোর সব জায়গা এতে শেষ হয়ে যায়। আবার যে দোষ আমার নয়, তার জন্য ধরা পড়ার ভয়ও এতে উঠে যায়। তাহলে আমি যা বয়ে বেড়াচ্ছি, তার কতটুকু সত্যিই আমার?",
+    "pointsEn": [
+      "Whose approval or promise do I lean on, as if that person could answer for me before Allah?",
+      "Which wrong of mine am I quietly leaving for someone else to settle: an apology, a debt, a correction?",
+      "Have I ever held a person to account for what a relative or a group did, rather than for what they did themselves?",
+      "Do I carry guilt for choices that were never mine, while neglecting the ones that were?",
+      "What would I change today if I truly believed that no one will stand beside me holding any part of my load?"
+    ],
+    "pointsBn": [
+      "কার সন্তুষ্টি বা কার দেওয়া কথার উপর আমি ভরসা করে আছি, যেন আল্লাহর সামনে সে-ই আমার হয়ে জবাব দেবে?",
+      "আমার কোন ভুলটা চুপচাপ অন্যের মেটানোর জন্য ফেলে রেখেছি: একটা ক্ষমা চাওয়া, একটা ঋণ, নাকি একটা সংশোধন?",
+      "কখনো কি কাউকে তার আত্মীয় বা তার দলের কাজের জন্য দায়ী করেছি, অথচ সে নিজে তা করেনি?",
+      "যে সিদ্ধান্ত কখনো আমার ছিল না, তার অপরাধবোধ কি আমি বয়ে বেড়াই, আর যেগুলো সত্যিই আমার, সেগুলো অবহেলা করি?",
+      "যদি সত্যিই বিশ্বাস করতাম যে আমার বোঝার কোনো অংশ ধরে রাখতে কেউ পাশে দাঁড়াবে না, তবে আজ কী বদলাতাম?"
+    ],
+    "lessonEn": "Own your deeds: no one can bear your sin for you and no one will be seized for it, so put your own account right instead of leaning on another's promise.",
+    "lessonBn": "নিজের আমলের দায় নিজে নিন। আপনার গুনাহ কেউ আপনার হয়ে বইবে না, আবার তার জন্য অন্য কাউকে ধরাও হবে না। তাই অন্যের দেওয়া কথার উপর ভরসা না করে নিজের হিসাব নিজে ঠিক করুন।"
   }
 };
 

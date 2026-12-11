@@ -2987,6 +2987,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "53:38": {
+    "sections": [
+      {
+        "h": {
+          "en": "Five Words Open the List",
+          "bn": "পাঁচ শব্দে তালিকার শুরু"
+        },
+        "p": [
+          {
+            "en": "Alla taziru waziratun wizra ukhra: that no bearer of burdens will bear the burden of another. These five Arabic words open a list. In 53:36 and 53:37 the surah asked whether the man who turned away had not been told what is in the scrolls of Musa (AS) and of Ibrahim (AS), who fulfilled, and this verse begins the reply. Al-Baghawi marks the turn in one clause: then He made clear what was in their scrolls. What 53:36 has already said about the two prophets and the man is not retold here.",
+            "bn": "আল্লা তাযিরু ওয়াযিরাতুন উইযরা উখরা: কোনো বোঝা বহনকারী অন্যের বোঝা বইবে না। আরবিতে মাত্র পাঁচটি শব্দ, আর এখান থেকেই একটা তালিকা শুরু। ৫৩:৩৬ ও ৫৩:৩৭ আয়াতে প্রশ্ন ছিল, যে লোক মুখ ফিরিয়ে নিল, তাকে কি জানানো হয়নি মূসা (আঃ)-এর সহীফায় কী আছে, আর পূর্ণ দায়িত্ব পালনকারী ইবরাহীম (আঃ)-এর সহীফায় কী আছে? এ আয়াত থেকে সেই প্রশ্নের জবাব শুরু। বাগাভী এক বাক্যে মোড়টা চিনিয়ে দেন: এরপর আল্লাহ জানালেন, তাঁদের সহীফায় কী ছিল। দুই নবী আর ওই লোকটির কথা ৫৩:৩৬ আয়াতের আলোচনায় বলা হয়ে গেছে, এখানে তা আর ফিরিয়ে আনা হচ্ছে না।"
+          },
+          {
+            "en": "The verb and its subject share one root, w-z-r, and one picture: a load on the back. Tazir is to carry such a load, and waziratun is the one carrying it. The word is feminine, and al-Baghawi's gloss shows what it describes, a nafs, a soul: no carrying soul carries the load of another. He then gives the plain sense, that no soul is taken to task for another's sin. The Muyassar says almost the same, and adds that no one carries a soul's burden for it.",
+            "bn": "ক্রিয়া আর তার কর্তা একই ধাতু থেকে এসেছে, ও-য-র, আর দুটোর পেছনে একই ছবি: পিঠের উপর বোঝা। তাযিরু মানে এমন বোঝা বওয়া, আর ওয়াযিরাতুন মানে যে বইছে। শব্দটা স্ত্রীলিঙ্গ। কাকে বোঝাচ্ছে, বাগাভীর ব্যাখ্যায় তা পরিষ্কার: নাফস, অর্থাৎ প্রাণ বা সত্তা। তাঁর ভাষায়, বোঝা বহনকারী কোনো সত্তা অন্য সত্তার বোঝা বইবে না। তারপর সরল অর্থটাও দেন: একজনের গুনাহের জন্য আরেকজনকে ধরা হবে না। মুয়াসসার প্রায় একই কথা বলে, সঙ্গে যোগ করে যে কারও বোঝা তার হয়ে অন্য কেউ বইবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Load Made of Sin",
+          "bn": "যে বোঝা গুনাহের"
+        },
+        "p": [
+          {
+            "en": "What is the load? Ma'arif al-Qur'an begins from the word: wizr originally means a burden, and the verse means that every person will carry his own wrongdoings, whether disbelief or sin, and no one else will carry his burden of sin. Ibn Kathir says nearly the same in his Arabic tafsir: every soul that wronged itself by kufr or by any sin has its burden on itself alone, and no one carries it for it. Both set 35:18 beside the verse, as the entry on 53:39 to 53:42 has already done.",
+            "bn": "বোঝাটা কী? মাআরিফুল কুরআন শুরু করে শব্দ থেকে: উইযর শব্দের আসল অর্থ বোঝা। আয়াতের কথা হলো, প্রত্যেক মানুষ নিজের অন্যায়ের ভার নিজেই বইবে, তা কুফর হোক বা গুনাহ, তার গুনাহের বোঝা আর কেউ বইবে না। ইবন কাসীর তাঁর আরবি তাফসীরে প্রায় একই কথা বলেন: যে সত্তা কুফর করে বা কোনো গুনাহ করে নিজের উপর জুলুম করেছে, তার বোঝা কেবল তার নিজের ঘাড়ে, কেউ তা তার হয়ে বইবে না। দুজনেই আয়াতের পাশে ৩৫:১৮ রাখেন। ৫৩:৩৯ থেকে ৫৩:৪২ আয়াতের আলোচনাতেও সেটা আনা হয়েছে।"
+          },
+          {
+            "en": "Ma'arif then names the burden more exactly: the load of sin and of its punishment. On the Day of Resurrection, it says, the punishment of one will not be given to another, and no one will have the choice of paying for another's sin. At-Tabari puts the rule in his own words, every sinning soul, its sin is upon it alone, and restates the verse as: no sinning soul shall bear the sin of another. As-Sa'di, who reads this verse together with the next, closes on the same note: no one shoulders a sin for anyone.",
+            "bn": "এরপর মাআরিফুল কুরআন বোঝাটাকে আরও নির্দিষ্ট করে: গুনাহ আর তার শাস্তির ভার। কিয়ামতের দিন একজনের শাস্তি আরেকজনকে দেওয়া হবে না, আবার অন্যের গুনাহের দাম চুকিয়ে দেওয়ার সুযোগও কারও থাকবে না। তাবারী নিয়মটা বলেন নিজের ভাষায়: প্রত্যেক গুনাহগার সত্তার গুনাহ শুধু তারই উপর। আয়াতটাকে তিনি আবার এভাবেও বলেন: কোনো গুনাহগার সত্তা অন্যের গুনাহ বইবে না। সা'দী এ আয়াত পরের আয়াতের সঙ্গে মিলিয়ে পড়েন, আর শেষ করেন একই কথায়: কেউ কারও হয়ে কোনো গুনাহের দায় নেবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Case, Which Scroll",
+          "bn": "কোন কারক, কোন সহীফা"
+        },
+        "p": [
+          {
+            "en": "A small point of grammar decides how the verse hangs on what came before. At-Tabari places the an of alla, that not, in the genitive, as a return to ma, what, in 53:36: has he not been told of what is in the scrolls, namely that no bearer bears another's burden. Al-Qurtubi, as the entry on 53:36 noted, allows that reading or a nominative one with an understood huwa, it is. The two readings differ only in the case ending; both make this clause the content of the scrolls.",
+            "bn": "ব্যাকরণের ছোট একটা প্রশ্নে ঠিক হয়, আয়াতটা আগের কথার সঙ্গে কীভাবে জোড়া লাগে। তাবারী আল্লা শব্দের আন অংশকে জের অবস্থায় ধরেন। তাঁর মতে এটি ৫৩:৩৬ আয়াতের মা, অর্থাৎ যা, শব্দের দিকে ফিরে যায়: তাকে কি জানানো হয়নি সহীফায় যা আছে, মানে কোনো বোঝা বহনকারী অন্যের বোঝা বইবে না? কুরতুবী, যেমন ৫৩:৩৬ আয়াতের আলোচনায় এসেছে, এ অর্থ মানেন, আবার উহ্য হুওয়া ধরে পেশ অবস্থাও মানেন। দুই পাঠের তফাত শুধু কারকে। দুটোতেই এ বাক্য সহীফার বিষয়বস্তু।"
+          },
+          {
+            "en": "At-Tabari also reports a different arrangement. Some said the verse is of the kind placed late in the wording though its meaning comes first: has he not been told what is in the scrolls of Musa, that no bearer bears another's burden, and what is in the scrolls of Ibrahim, who fulfilled? On this view the waffa of 53:37 is his obedience in the dream of sacrificing his son. At-Tabari gives it from Ibn 'Abbas through the chain of Muhammad ibn Sa'd, his father and his uncle. He himself reads waffa as general: Ibrahim fulfilled all the laws of Islam.",
+            "bn": "তাবারী আরেকটি বিন্যাসের কথাও জানান। কেউ কেউ বলেছেন, আয়াতটি সেই ধরনের, যা শব্দে পরে এসেছে কিন্তু অর্থে আগে। তখন অর্থ দাঁড়ায়: তাকে কি জানানো হয়নি মূসার সহীফায় কী আছে, যে কোনো বোঝা বহনকারী অন্যের বোঝা বইবে না, আর পূর্ণ দায়িত্ব পালনকারী ইবরাহীমের সহীফায় কী আছে? এ মতে ৫৩:৩৭ আয়াতের ওয়াফফা মানে ছেলেকে কুরবানির স্বপ্নে তাঁর আনুগত্য। তাবারী মতটা আনেন ইবন আব্বাস (রাঃ) থেকে, মুহাম্মাদ ইবন সা'দ, তাঁর পিতা ও চাচার সনদে। তাঁর নিজের পাঠ অবশ্য সাধারণ: ইবরাহীম (আঃ) ইসলামের সব বিধানই পূর্ণ করেছিলেন।"
+          },
+          {
+            "en": "He meets the objection head on. If someone says waffa was narrowed by no bearer bears, he answers that this clause is among what Allah said was in the scrolls of Musa and Ibrahim, not a limit on what Ibrahim fulfilled. The report and at-Tabari's reading are left side by side. As for how far the quotation from the scrolls runs, at-Tabari relays Abu Malik al-Ghifari: from this verse to of the former warners, 53:56, this is in the scrolls of Ibrahim and Musa. Al-Qurtubi carries the same from Abu Malik, but ends it at 53:55.",
+            "bn": "আপত্তির জবাবও তাবারী সরাসরি দেন। কেউ যদি বলে, ওয়াফফা শব্দের অর্থকে এ আয়াতই সীমিত করে দিয়েছে, তিনি বলেন, এ বাক্য তো সেসব কথার একটি, যা আল্লাহ জানিয়েছেন মূসা ও ইবরাহীমের সহীফায় আছে। ইবরাহীম কী পূর্ণ করেছিলেন, তার সীমা এটি নয়। বর্ণনাটি আর তাবারীর নিজের পাঠ, দুটোই পাশাপাশি থাকছে। সহীফার উদ্ধৃতি কতদূর গেছে, সে প্রশ্নে তাবারী আবু মালিক গিফারীর কথা আনেন: এ আয়াত থেকে ৫৩:৫৬ আয়াতের মিনান নুযুরিল উলা পর্যন্ত সবই ইবরাহীম ও মূসার সহীফায় আছে। কুরতুবীও আবু মালিক থেকে একই কথা আনেন, তবে শেষ করেন ৫৩:৫৫ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Guarantor With Empty Hands",
+          "bn": "জামিনের হাত খালি"
+        },
+        "p": [
+          {
+            "en": "Whom does the verse answer? At-Tabari says it was meant for the one who guaranteed al-Walid ibn al-Mughirah that he would carry Allah's punishment for him on the Day of Resurrection, and he paraphrases: has the man who said this, and gave this guarantee, not been told what is written in the scrolls of Musa and Ibrahim? Al-Baghawi says the verse cancels the claim of the one who promised al-Walid to carry the sin for him, and Ma'arif tells the same bargain without names. The bargain itself was told under 53:36.",
+            "bn": "আয়াতটি কার জবাব? তাবারী বলেন, এর লক্ষ্য সেই লোক, যে ওয়ালীদ ইবনুল মুগীরার জামিন হয়েছিল যে কিয়ামতের দিন আল্লাহর শাস্তি সে-ই তার হয়ে বইবে। তাবারী আয়াতের মর্ম এভাবে বলেন: যে এ কথা বলেছে আর এমন জামিন হয়েছে, তাকে কি জানানো হয়নি মূসা ও ইবরাহীমের সহীফায় কী লেখা আছে? বাগাভী বলেন, ওয়ালীদের গুনাহ নিজের ঘাড়ে নেওয়ার যে দাবি লোকটি করেছিল, আয়াত তা বাতিল করে দেয়। মাআরিফুল কুরআন নাম না নিয়ে একই লেনদেনের কথা বলে। লেনদেনের পুরো কাহিনি ৫৩:৩৬ আয়াতের আলোচনায় এসেছে।"
+          },
+          {
+            "en": "Ma'arif draws out the rule: in matters such as these there is no possibility that one person commits the sin and another is held to account for it. The guarantor could promise, but he had nothing to deliver, for the load was never his to take. Al-Baghawi and al-Qurtubi also relay here the older custom of seizing a man's kin for his crime, which the entry on 53:36 has set out. The verse answers one offer, made by one man, and passes no verdict on any person living today.",
+            "bn": "মাআরিফুল কুরআন এখান থেকে নিয়মটা বের করে আনে: এ ধরনের ব্যাপারে এমন হওয়ার কোনো সুযোগ নেই যে গুনাহ করবে একজন আর জবাবদিহি করবে আরেকজন। জামিন কথা দিতে পেরেছিল, কিন্তু দেওয়ার মতো কিছু তার হাতে ছিল না। বোঝাটা নেওয়ার অধিকারই তার ছিল না। অপরাধীর বদলে তার আত্মীয়কে ধরার যে পুরোনো রেওয়াজ, বাগাভী ও কুরতুবী এখানে তারও উল্লেখ করেন। ৫৩:৩৬ আয়াতের আলোচনায় সেটা বলা হয়েছে। আয়াতটি একজন মানুষের একটি প্রস্তাবের জবাব দেয়, আজ বেঁচে থাকা কোনো মানুষের ব্যাপারে কোনো রায় দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Older Scrolls, Binding Still",
+          "bn": "পুরোনো সহীফা, আজও বিধান"
+        },
+        "p": [
+          {
+            "en": "Why should a line from older scrolls concern a Muslim reader? Ma'arif al-Qur'an opens its discussion of the passage with a principle: whenever the Qur'an quotes any command, statement, action or teaching of Allah from the scriptures of former prophets, it is obligatory for this Ummah to act on it, unless an explicit text has abrogated that teaching. A rule cited from Musa (AS) and Ibrahim (AS) is therefore no relic. Quoted here, in the Qur'an's own voice, it binds the people who recite it.",
+            "bn": "পুরোনো সহীফার একটা কথা মুসলিম পাঠকের কেন মাথাব্যথা হবে? মাআরিফুল কুরআন এ অংশের আলোচনা শুরু করে একটা মূলনীতি দিয়ে। আগের নবীদের কিতাব থেকে আল্লাহর কোনো হুকুম, কথা, কাজ বা শিক্ষা কুরআন যখন উদ্ধৃত করে, তখন এ উম্মাহর উপরও তা মানা ফরজ, যদি না কোনো স্পষ্ট দলিল সে শিক্ষাকে রহিত করে থাকে। কাজেই মূসা (আঃ) ও ইবরাহীম (আঃ)-এর নামে আসা এ নিয়ম জাদুঘরের জিনিস নয়। কুরআন নিজের ভাষায় তা শুনিয়েছে, তাই যারা তিলাওয়াত করে, তাদের জন্যও তা বিধান।"
+          },
+          {
+            "en": "Ma'arif then sorts the passage. It counts the eighteen verses that follow as the special teachings of the two scrolls, and finds only two of them concerned with practical life, this verse and the next; the rest advise, warn and draw attention to the signs of Allah. Whether 53:39 was later qualified is a separate dispute, set out in the entry on 53:39 to 53:42. None of the commentaries gathered on this verse says that its own rule was abrogated, and none treats it as a ruling meant only for its own age.",
+            "bn": "এরপর মাআরিফুল কুরআন অংশটাকে ভাগ করে দেখায়। সামনের আঠারোটি আয়াতকে সে দুই সহীফার বিশেষ শিক্ষা বলে গণনা করে। তার মধ্যে বাস্তব জীবনের বিধান মাত্র দুটি: এ আয়াত আর পরেরটি। বাকিগুলো উপদেশ দেয়, সতর্ক করে, আর আল্লাহর নিদর্শনের দিকে মনোযোগ ফেরায়। ৫৩:৩৯ আয়াতের বিধান পরে সীমিত হয়েছিল কি না, সেটা আলাদা বিতর্ক, ৫৩:৩৯ থেকে ৫৩:৪২ আয়াতের আলোচনায় তা আছে। এ আয়াতের উপর যেসব তাফসীর এখানে দেখা হয়েছে, তার কোনোটিই বলে না যে এর নিয়ম রহিত হয়েছে। কোনোটিই একে এক যুগের বিধান বলেও ধরে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Living Wail",
+          "bn": "জীবিতরা যখন বিলাপ করে"
+        },
+        "p": [
+          {
+            "en": "Ma'arif raises a narration that seems to pull against the verse. The narration does not mention this verse; Ma'arif sets it beside it as a question. It is the report of Ibn 'Umar, found, Ma'arif says, in both Sahihs, that the dead are punished because of the weeping of their families. Sahih Muslim (927a) has a short form: \"'Abdullah b. 'Umar reported that Hafsa wept for 'Umar (when he was about to die). He ('Umar) said: Be quiet, my daughter. Don't you know that the Messenger of Allah (ﷺ) had said: 'The deceased is punished because of his family's weeping over the death'?\"",
+            "bn": "মাআরিফুল কুরআন একটি বর্ণনা সামনে আনে, যা আপাতদৃষ্টিতে আয়াতের উল্টো দিকে টানে। বর্ণনাটিতে এ আয়াতের উল্লেখ নেই, মাআরিফুল কুরআন প্রশ্ন হিসেবে সেটি আয়াতের পাশে রাখে। এটি ইবন উমর (রাঃ)-এর বর্ণনা, মাআরিফুল কুরআনের ভাষায় যা দুই সহীহ গ্রন্থেই আছে: পরিবারের কান্নার কারণে মৃতকে শাস্তি দেওয়া হয়। সহীহ মুসলিমে (৯২৭) এর একটি সংক্ষিপ্ত রূপ আছে: \"আবদুল্লাহ ইবন উমর বর্ণনা করেন, হাফসা উমরের জন্য কাঁদলেন। উমর বললেন: থামো, মা আমার। তুমি কি জানো না, আল্লাহর রাসূল ﷺ বলেছেন: মৃত ব্যক্তিকে তার জন্য তার পরিবারের কান্নার কারণে শাস্তি দেওয়া হয়?\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "Al-Bukhari's report of the same saying, spoken at a funeral in Makkah, is told in the entry on 17:15. Ma'arif, following Tafsir Mazhari, explains how saying and verse meet. The narration concerns the person who himself used to weep and wail over the dead and was given to it, or who instructed his heirs to wail over him after his death. In that case, it says, he is punished for his own deed, not on account of what other people did. The verse is untouched: what reaches him is his own load.",
+            "bn": "একই কথার বুখারীর বর্ণনা, যা মক্কার এক জানাযায় বলা হয়েছিল, ১৭:১৫ আয়াতের আলোচনায় এসেছে। মাআরিফুল কুরআন তাফসীরে মাযহারীর অনুসরণে দেখায়, হাদীস আর আয়াত কোথায় মেলে। বর্ণনাটি সেই লোকের ব্যাপারে, যে নিজেই মৃতের জন্য কান্নাকাটি আর বিলাপ করত, এ তার অভ্যাস ছিল। অথবা সেই লোকের ব্যাপারে, যে ওয়ারিসদের বলে গিয়েছিল, তার মৃত্যুর পর যেন তারা বিলাপ করে। এ অবস্থায় তার শাস্তি হয় নিজের কাজের জন্য, অন্যদের কাজের জন্য নয়। আয়াত তাই অক্ষত থাকে। তার কাছে যা পৌঁছায়, তা তারই বোঝা।"
+          },
+          {
+            "en": "A footnote by Muhammad Taqi Usmani, in the same work, guards the reader from the opposite mistake. Weeping at a death that one cannot hold back is not a sin in the Shari'ah. What is forbidden is a particular formal wailing, customary among the Arabs before Islam: crying loudly, often artificially, calling others to weep, slapping the face, tearing clothes and complaining against destiny. 'A'isha's answer in Sahih Muslim, which quotes these words, is kept for 53:43, where laughter and weeping are named. The wider dispute is not settled here.",
+            "bn": "একই গ্রন্থে মুহাম্মাদ তাকী উসমানীর একটি টীকা পাঠককে উল্টো ভুল থেকে বাঁচায়। কারও মৃত্যুতে যে কান্না সামলানো যায় না, শরীয়তে তা গুনাহ নয়। নিষেধ হলো এক বিশেষ ধরনের আনুষ্ঠানিক বিলাপ, ইসলামের আগে আরবদের মধ্যে যার চল ছিল। জোরে চিৎকার করে কাঁদা, প্রায়ই লোক দেখানো সুরে, অন্যদেরও কাঁদতে ডাকা, মুখে চাপড় মারা, কাপড় ছেঁড়া, আর তাকদীরের বিরুদ্ধে অভিযোগ করা। সহীহ মুসলিমে আয়িশা (রাঃ)-এর যে জবাব এ আয়াতের কথা উদ্ধৃত করে, তা রাখা হলো ৫৩:৪৩ আয়াতের জন্য, যেখানে হাসি-কান্নার কথা এসেছে। বড় বিতর্কটির মীমাংসা এখানে করা হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Rule, Other Surahs",
+          "bn": "একই নিয়ম, অন্য সূরায়"
+        },
+        "p": [
+          {
+            "en": "The rule returns elsewhere in the Qur'an, and its first word shifts with the setting. In 6:164, 17:15, 35:18 and 39:7 it comes as wa la taziru waziratun wizra ukhra, a direct statement. Here it is alla, that not: a report of what the older scrolls already held. Al-Qurtubi says he has discussed the clause in full at the end of al-An'am, that is at 6:164, and does not repeat it under this verse. Ibn Kathir and Ma'arif reach instead for 35:18, where even a near kinsman can lift nothing of the load.",
+            "bn": "কুরআনের আরও কয়েক জায়গায় নিয়মটি ফিরে এসেছে, আর প্রসঙ্গ বদলালে বদলেছে তার প্রথম শব্দ। ৬:১৬৪, ১৭:১৫, ৩৫:১৮ ও ৩৯:৭ আয়াতে এসেছে ওয়া লা তাযিরু ওয়াযিরাতুন উইযরা উখরা, সরাসরি ঘোষণা হিসেবে। এখানে শব্দটা আল্লা, অর্থাৎ এই যে না: পুরোনো সহীফায় যা আগেই ছিল, তার খবর। কুরতুবী বলেন, সূরা আনআমের শেষে, মানে ৬:১৬৪ আয়াতে, তিনি এ বাক্য নিয়ে পূর্ণ আলোচনা করেছেন, তাই এখানে আর তা ফিরিয়ে আনেন না। ইবন কাসীর ও মাআরিফুল কুরআন বরং ৩৫:১৮ আয়াতের দিকে যান, যেখানে নিকটাত্মীয়ও সে বোঝার কিছুই তুলে নিতে পারে না।"
+          },
+          {
+            "en": "Read together, the places say one thing in two registers. In the older scrolls it was already the law; in the Qur'an it is said again, plainly, to a new people. The account of the guarantor reaches us as the commentators' explanation; Ma'arif calls it the verse's background, and none of the texts gathered here traces it back to the Prophet ﷺ. What the sources give on this verse is a gloss, a point of grammar, a guarantor answered and one question about mourning, and nothing here rests on more than that.",
+            "bn": "সব জায়গা একসঙ্গে পড়লে বোঝা যায়, একই কথা দুই সুরে বলা হয়েছে। পুরোনো সহীফায় এটা আগেই বিধান ছিল, আর কুরআনে নতুন এক জাতিকে তা আবার পরিষ্কার করে শোনানো হলো। জামিনের ঘটনাটি আমাদের কাছে এসেছে তাফসীরকারদের ব্যাখ্যা হিসেবে। মাআরিফুল কুরআন একে আয়াতের পটভূমি বলে, আর এখানে দেখা কোনো গ্রন্থই একে নবী ﷺ পর্যন্ত পৌঁছায় না। এ আয়াতে সূত্রগুলো যা দেয়, তা হলো শব্দের ব্যাখ্যা, ব্যাকরণের একটা দিক, এক জামিনের জবাব আর শোক নিয়ে একটি প্রশ্ন। এ লেখার কোনো কথা এর বেশি কিছুর উপর দাঁড়িয়ে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Carrying Only What Is Mine",
+          "bn": "শুধু নিজের বোঝাটুকু"
+        },
+        "p": [
+          {
+            "en": "The verse takes away a comfort many people quietly lean on: that someone else will answer for them. A parent's piety, a teacher's standing, a group's good name, a friend's easy promise to cover for me: none of these is a place to set my own load down. The man addressed in 53:33 to 53:35 bought exactly that comfort, and the scrolls had long said it was not for sale. Whatever I have chosen, I will carry, and whatever I put right, I put right for my own account.",
+            "bn": "অনেকে মনে মনে একটা ভরসা আঁকড়ে থাকে: আমার হয়ে অন্য কেউ জবাব দেবে। আয়াতটা সেই ভরসা কেড়ে নেয়। বাবা-মায়ের পরহেজগারি, উস্তাদের মর্যাদা, দলের সুনাম, বন্ধুর সহজ আশ্বাস যে সে সামলে নেবে, এর কোনোটার উপর নিজের বোঝা নামিয়ে রাখা যায় না। ৫৩:৩৩ থেকে ৫৩:৩৫ আয়াতে যে লোকের কথা, সে ঠিক এই ভরসাটাই কিনতে চেয়েছিল। অথচ সহীফাগুলো বহু আগেই বলে দিয়েছিল, এ জিনিস বিক্রি হয় না। আমি যা বেছে নিয়েছি, তা আমাকেই বইতে হবে। আর যা শুধরে নিই, তা শুধরে নিই নিজের হিসাবের জন্যই।"
+          },
+          {
+            "en": "The verse also lifts a weight. In the reckoning Allah keeps, no one is seized for a father's crime or a brother's sin. Tears that come unbidden at a death are not a sin, as Taqi Usmani's note says, and the dead answer only for what they themselves did or asked for. What I will meet is my own account, its kufr or sin, its good or bad, and nothing added from another's. The sentence is hard and merciful together, and both halves ask the same thing of me: look to your own load, today.",
+            "bn": "আবার আয়াতটা একটা ভারও নামিয়ে দেয়। আল্লাহর হিসাবে বাবার অপরাধ বা ভাইয়ের গুনাহের জন্য কাউকে ধরা হবে না। তাকী উসমানীর টীকা যেমন বলে, মৃত্যুর সময় আপনা থেকে যে চোখের পানি আসে, তা গুনাহ নয়। আর মৃত ব্যক্তি জবাব দেবে শুধু সেটুকুর, যা সে নিজে করেছে বা করতে বলে গেছে। আমার সামনে আসবে আমারই হিসাব, তার কুফর বা গুনাহ, তার ভালো বা মন্দ, অন্যের হিসাব থেকে কিছুই তাতে যোগ হবে না। কথাটা কঠিন, আবার রহমতেরও। দুই দিকই একই কথা বলে: নিজের বোঝার দিকে নজর দিন, আজই।"
+          }
+        ]
+      }
+    ]
+  },
   "53:39-42": {
     "sections": [
       {
