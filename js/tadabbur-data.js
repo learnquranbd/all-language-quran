@@ -54029,6 +54029,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Say plainly what only Allah knows, keep to the duty you were given, and never mistake impatience for proof or daring against Allah for courage.",
     "lessonBn": "যা কেবল আল্লাহ জানেন তা খোলাখুলি স্বীকার করুন, নিজের দায়িত্বে অটল থাকুন, আর অধৈর্যকে প্রমাণ কিংবা আল্লাহর বিরুদ্ধে দুঃসাহসকে বীরত্ব ভেবে ভুল করবেন না।"
+  },
+  "43:89": {
+    "reflectionEn": "The Messenger ﷺ has just told his Lord, with grief, that these are a people who will not believe. The reply that closes the surah is short: turn aside from them, say \"Peace,\" and they are going to know. It does not ask him to win the last exchange or to repay insult with insult. It asks him to let the harm pass, to leave with a decent word, and to trust the outcome to the One who sees it. Most of us meet smaller versions of this: a mocking reply, a message written to wound, a quarrel that wants an audience. The pull is to answer in the same tone. Can I say what is true, then leave with peace, and let the result belong to Allah?",
+    "reflectionBn": "রাসূল ﷺ এইমাত্র ব্যথিত মনে রবকে জানিয়েছেন: এরা এমন এক জাতি, যারা ঈমান আনবে না। সূরার শেষ আয়াতে জবাব আসে অল্প কথায়: তাদের থেকে মুখ ফিরিয়ে নাও, বলো সালাম, শিগগিরই তারা জানবে। শেষ কথাটা জিতে নিতে বলা হয়নি, গালির বদলে গালি দিতেও না। বলা হয়েছে কষ্টটা গায়ে না মেখে ছেড়ে দিতে, ভদ্র একটা কথা বলে সরে আসতে, আর পরিণতির ভার তাঁর উপর ছাড়তে, যিনি সব দেখেন। আমাদের জীবনেও এর ছোট ছোট রূপ আসে। খোঁচা দেওয়া কোনো উত্তর, আঘাত করার জন্য লেখা কোনো বার্তা, দর্শক খোঁজা কোনো ঝগড়া। মন চায় একই সুরে জবাব দিতে। আমি কি সত্য কথাটা বলে সালাম দিয়ে সরে আসতে পারি, আর ফলাফল আল্লাহর হাতে ছেড়ে দিতে পারি?",
+    "pointsEn": [
+      "Whose words did I answer this week in the same tone they used, and what would turning aside have looked like?",
+      "Do I know the difference between answering a real question and feeding a quarrel that only wants an audience?",
+      "When I leave a conversation, is my last word decent, or is it the sharp line I saved for the end?",
+      "Have I treated \"they will see\" as a threat of my own, instead of leaving the outcome with Allah?",
+      "Before I answer someone who hurt me, do I first take my grief to my Lord, as the Messenger ﷺ did?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে কার কথার জবাব আমি তার নিজের সুরেই দিয়েছি? সেখানে মুখ ফিরিয়ে নিলে ব্যাপারটা কেমন দাঁড়াত?",
+      "সত্যিকারের প্রশ্নের উত্তর দেওয়া আর শুধু দর্শক চাওয়া ঝগড়ায় ইন্ধন জোগানো, এ দুয়ের তফাত কি আমি বুঝি?",
+      "কোনো আলাপ ছেড়ে ওঠার সময় আমার শেষ কথাটা কি ভদ্র থাকে, নাকি শেষের জন্য জমিয়ে রাখা ধারালো খোঁচাটাই হয়?",
+      "'ওরা দেখে নেবে' কথাটাকে কি আমি নিজের হুমকি বানিয়ে ফেলেছি, পরিণতি আল্লাহর হাতে ছাড়ার বদলে?",
+      "যে আমাকে কষ্ট দিয়েছে, তাকে জবাব দেওয়ার আগে কি আমি রাসূল ﷺ-এর মতো আগে নিজের দুঃখটা রবের কাছে নিয়ে যাই?"
+    ],
+    "lessonEn": "Answer real questions, but when talk turns to abuse, turn aside and leave with a decent word; the harm you let pass, and the outcome, belong to Allah.",
+    "lessonBn": "সত্যিকারের প্রশ্নের জবাব দিন, কিন্তু কথা গালিগালাজে গড়ালে মুখ ফিরিয়ে ভদ্র একটা কথা বলে সরে আসুন। যে কষ্ট ছেড়ে দিলেন আর যে পরিণতি আসবে, দুটোই আল্লাহর হাতে।"
   }
 };
 

@@ -6814,5 +6814,157 @@ Object.assign(TADABBUR_ARTICLES, {
         ]
       }
     ]
+  },
+  "43:89": {
+    "sections": [
+      {
+        "h": {
+          "en": "An Answer to His Plea",
+          "bn": "নবীর ফরিয়াদের জবাব"
+        },
+        "p": [
+          {
+            "en": "Surat az-Zukhruf ends on six Arabic words: fa-sfah 'anhum wa qul salam, fa-sawfa ya'lamun. So turn aside from them and say, Peace; they are going to know. The verse before it, 43:88, carries the Messenger's own words to his Lord: O my Lord, these are a people who do not believe. At-Tabari reads this verse as the reply to that plea. Allah, he says, tells His Prophet Muhammad ﷺ this as an answer to his calling on Him, when he said those words.",
+            "bn": "সূরা যুখরুফ শেষ হয় আরবি ছয়টি শব্দে: ফাসফাহ আনহুম ওয়া কুল সালাম, ফাসাওফা ইয়া'লামূন। কাজেই তাদের থেকে মুখ ফিরিয়ে নাও আর বলো, সালাম; শিগগিরই তারা জানতে পারবে। ঠিক আগের আয়াত, ৪৩:৮৮, রাসূলের নিজের কথা তুলে আনে, রবের কাছে তাঁর ফরিয়াদ: হে আমার রব, এরা এমন জাতি যারা ঈমান আনে না। তাবারী এ আয়াতকে সেই ফরিয়াদেরই জবাব হিসেবে পড়েন। তাঁর ভাষায়, নবী মুহাম্মাদ ﷺ যখন এ কথা বলে রবকে ডেকেছিলেন, আল্লাহ তার উত্তরে তাঁকে এ কথা বলছেন।"
+          },
+          {
+            "en": "The order is worth seeing. The verses just before asked the associators who created them (43:87), and the surah had earlier said to leave them to their idle talk until they meet their Day (43:83); both have their own places in this collection. Here a grieving complaint is followed by two instructions and then a warning. None of the commentaries fetched for this verse attaches a hadith to it or reports an occasion of its revelation, so the article keeps to the wording and to what the commentators say about it.",
+            "bn": "ক্রমটা খেয়াল করার মতো। একটু আগের আয়াতে মুশরিকদের জিজ্ঞেস করা হয়েছিল, কে তাদের সৃষ্টি করেছে (৪৩:৮৭)। তারও আগে সূরা বলেছিল, তাদের অসার কথা আর খেলায় মেতে থাকতে দাও, যতদিন না তারা প্রতিশ্রুত দিনের মুখোমুখি হয় (৪৩:৮৩)। এ দুটি আয়াতের আলোচনা এ সংকলনে আলাদা জায়গায় আছে। এখানে ব্যথিত এক ফরিয়াদের পরে আসে দুটি নির্দেশ, তারপর একটি সতর্কবাণী। এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি, নাযিলের কোনো উপলক্ষও বলেনি। তাই এ লেখা আয়াতের শব্দ আর তাফসীরকারদের ব্যাখ্যার মধ্যেই থাকবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Isfah: Letting the Harm Pass",
+          "bn": "ইসফাহ: কষ্টকে পাশ কাটানো"
+        },
+        "p": [
+          {
+            "en": "Fa-sfah 'anhum: so turn aside from them. At-Tabari glosses it as turn away, O Muhammad, from their harm, a'rid 'an adhahum, and the Muyassar keeps almost the same words, addressed to the Messenger: pardon them, and turn away from their harm. Al-Qurtubi relays from Ibn 'Abbas the short gloss turn away from them, and al-Baghawi gives the same single word, a'rid. In at-Tabari's wording and the Muyassar's, what the Messenger ﷺ turns from is named precisely: the harm they do him.",
+            "bn": "ফাসফাহ আনহুম: কাজেই তাদের থেকে মুখ ফিরিয়ে নাও। তাবারী এর ব্যাখ্যা দেন এভাবে: হে মুহাম্মাদ, তাদের দেওয়া কষ্ট থেকে মুখ ফিরিয়ে নাও, আ'রিদ আন আযাহুম। মুয়াসসারও প্রায় একই শব্দে রাসূলকে সম্বোধন করে বলে: তাদের ক্ষমা করো, তাদের দেওয়া কষ্ট থেকে মুখ ফিরিয়ে নাও। কুরতুবী ইবন আব্বাস (রাঃ) থেকে সংক্ষিপ্ত ব্যাখ্যা আনেন: তাদের থেকে মুখ ফিরিয়ে নাও। বাগাভীও একটি শব্দেই বলেন, আ'রিদ। তাবারী আর মুয়াসসারের ভাষায় রাসূল ﷺ কী থেকে মুখ ফেরাবেন, তা একেবারে নির্দিষ্ট: তাঁকে দেওয়া তাদের কষ্ট।"
+          },
+          {
+            "en": "Ibn Kathir and as-Sa'di give the word a warmer side. Ibn Kathir says the people meant are the associators, and explains: do not answer them with the like of the ugly speech with which they address you; rather win them over, and pardon them in deed and in word. As-Sa'di reads it as pardoning the harm that reaches him from them in speech and in action, and adds wa'fu 'anhum, and forgive them. Some glosses keep the harm at a distance; others meet it with forgiveness.",
+            "bn": "ইবন কাসীর আর সা'দী শব্দটির আরেকটু কোমল দিক দেখান। ইবন কাসীর বলেন, এখানে উদ্দেশ্য মুশরিকরা। তারপর ব্যাখ্যা দেন: তারা যে কুৎসিত ভাষায় তোমার সঙ্গে কথা বলে, তুমি সে ভাষায় জবাব দিয়ো না। বরং তাদের মন জয় করো, কাজে ও কথায় তাদের ক্ষমা করো। সা'দীর মতে, কথায় আর কাজে তাদের কাছ থেকে যে কষ্ট আসে, তা ক্ষমা করে দেওয়াই এর অর্থ। সঙ্গে তিনি যোগ করেন, ওয়া'ফু আনহুম, তাদের মাফ করে দাও। কিছু ব্যাখ্যা কষ্টকে দূরে সরিয়ে রাখে, অন্যগুলো তার জবাব দেয় ক্ষমা দিয়ে।"
+          },
+          {
+            "en": "Ibn Kathir's verb, ta'allafhum, belongs to the language of drawing hearts closer, and the abridged English rendering of his work puts it as try to soften their hearts. He pairs it with deed as well as word. The Muyassar adds from its side that people of understanding do not trade foolishness with the ignorant or repay their bad deeds in kind. What is set aside in all these glosses is answering insult with insult, and the next word of the verse, salam, is read in the same light.",
+            "bn": "ইবন কাসীরের ক্রিয়াপদ তাআল্লাফহুম এসেছে মন কাছে টানার ভাষা থেকে। তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে কথাটা দাঁড়িয়েছে এভাবে: তাদের হৃদয় নরম করার চেষ্টা করো। তিনি কথার সঙ্গে কাজকেও জুড়ে দেন। মুয়াসসার নিজের দিক থেকে যোগ করে, বুঝদার মানুষ অজ্ঞদের সঙ্গে নির্বুদ্ধিতার পাল্লা দেয় না, তাদের মন্দ কাজের বদলা মন্দ দিয়ে দেয় না। এসব ব্যাখ্যায় যা বাদ পড়ছে তা হলো গালির জবাবে গালি। আয়াতের পরের শব্দ, সালাম, এই আলোতেই পড়া হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Salam Spoken at Parting",
+          "bn": "বিদায়বেলার সালাম"
+        },
+        "p": [
+          {
+            "en": "Wa qul salam: and say, Peace. At-Tabari supplies what is understood: say to them salamun 'alaykum, peace be upon you, the word salam being raised by an implied 'alaykum or lakum. Al-Qurtubi gives the same grammar from al-Farra': salam is raised by an implied 'alaykum. So the grammarians hear a full phrase behind the single word. The commentators then ask what kind of phrase it is, a greeting or a leave-taking, and they answer with more than one gloss.",
+            "bn": "ওয়া কুল সালাম: আর বলো, সালাম। তাবারী উহ্য অংশটা পূরণ করে দেন: তাদের বলো, সালামুন আলাইকুম, তোমাদের প্রতি শান্তি। তাঁর মতে, উহ্য আলাইকুম বা লাকুম থাকার কারণেই সালাম শব্দটি পেশযুক্ত। কুরতুবী ফাররার সূত্রে একই ব্যাকরণ দেন: উহ্য আলাইকুমের কারণে সালাম পেশযুক্ত। অর্থাৎ ব্যাকরণবিদেরা এই একটি শব্দের পেছনে পুরো একটি বাক্য শুনতে পান। এরপর তাফসীরকারেরা প্রশ্ন তোলেন, বাক্যটা কোন ধরনের: অভিবাদন, নাকি বিদায় নেওয়া? উত্তরে তাঁরা একাধিক ব্যাখ্যা দেন।"
+          },
+          {
+            "en": "Al-Baghawi says its meaning is al-mutaraka, leaving each other be, and he sets 28:55 beside it. Al-Qurtubi relays from Ibn 'Abbas that salam here means ma'ruf, a decent and acceptable word. He also relays from an-Naqqash that the command is to bid them farewell with salam, and that it was not made a greeting for them. The three glosses sit close together: a word that is decent, that closes the exchange, and that does not pretend to more than it is.",
+            "bn": "বাগাভী বলেন, এর অর্থ আল-মুতারাকা, পরস্পরকে নিজের মতো ছেড়ে দেওয়া। পাশে তিনি ২৮:৫৫ আয়াত উল্লেখ করেন। কুরতুবী ইবন আব্বাস (রাঃ) থেকে আনেন, এখানে সালাম মানে মা'রূফ, অর্থাৎ ভদ্র ও গ্রহণযোগ্য কথা। তিনি নাক্কাশের সূত্রেও আনেন, এখানে আদেশটা হলো সালাম দিয়ে তাদের বিদায় জানানো, একে তাদের জন্য অভিবাদন বানানো হয়নি। তিনটি ব্যাখ্যা কাছাকাছি দাঁড়ায়। কথাটা ভদ্র হবে, আলাপের ইতি টানবে, আর যা নয় তা হওয়ার ভানও করবে না।"
+          },
+          {
+            "en": "The Muyassar and as-Sa'di describe the same salam from the speaker's side. Nothing should come from you, says the Muyassar, except the salam that people of understanding and insight say to the ignorant. As-Sa'di uses nearly the same words and sets 25:63 beside them. Al-Qurtubi ends his comment with a brief line relayed from Shu'ayb ibn al-Habhab and the words and Allah knows best; the line is too slight to build on, and this article does not build on it.",
+            "bn": "মুয়াসসার আর সা'দী একই সালামকে দেখেন বক্তার দিক থেকে। মুয়াসসার বলে, তোমার কাছ থেকে কিছুই আসবে না, শুধু সেই সালাম ছাড়া, যা বুঝদার ও দূরদৃষ্টিসম্পন্ন মানুষ অজ্ঞদের উদ্দেশে বলে। সা'দী প্রায় একই শব্দ ব্যবহার করেন এবং পাশে ২৫:৬৩ আয়াত উল্লেখ করেন। কুরতুবী তাঁর আলোচনা শেষ করেন শুআইব ইবনুল হাবহাবের সূত্রে আসা ছোট্ট একটি কথা আর 'আল্লাহই ভালো জানেন' বলে। কথাটা এত সংক্ষিপ্ত যে তার উপর কিছু দাঁড় করানো যায় না, এ লেখাও তা করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Argument Answered, Abuse Left",
+          "bn": "যুক্তির জবাব, গালির নয়"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an renders the word as Salam, good-bye, and draws a general lesson: the advice given here is the advice always given to every preacher of truth. One may reply to the arguments and doubts of opponents, it says, but when they start talking ignorantly or foolishly, or hurl abuse, one should keep quiet rather than answer in their language. The line it draws runs between an argument, which deserves a reply, and abuse, which is better left without one.",
+            "bn": "মাআরিফুল কুরআন শব্দটির অর্থ করে সালাম, অর্থাৎ বিদায়। সেখান থেকে একটি সাধারণ শিক্ষা টানে: সত্যের প্রত্যেক দাঈকে সব সময় যে উপদেশ দেওয়া হয়, এখানেও সেটাই দেওয়া হয়েছে। বিরোধীদের যুক্তি আর সংশয়ের জবাব দেওয়া যায়। কিন্তু তারা যখন অজ্ঞের মতো, বোকার মতো কথা বলতে শুরু করে বা গালি ছুড়তে থাকে, তখন তাদের ভাষায় উত্তর না দিয়ে চুপ থাকা উচিত। সীমারেখাটা তাই যুক্তি আর গালির মাঝখানে। যুক্তি জবাব পাওয়ার যোগ্য, গালি জবাবহীন থাকাই ভালো।"
+          },
+          {
+            "en": "Ma'arif then takes up a question of practice. It says the instruction to say salam does not mean saying as-salamu 'alaykum to them, a salutation it holds is not permissible for any non-Muslim, and that the phrase is an idiom for parting of ways; it names Ruh al-Ma'ani as its source. It adds that the view of those who infer from this verse a permission to greet non-Muslims that way carries little weight. That is Ma'arif's ruling, reported as his; this article takes the wider question of greetings no further.",
+            "bn": "এরপর মাআরিফুল কুরআন একটি আমলের প্রশ্নে আসে। তার বক্তব্য, সালাম বলার নির্দেশের অর্থ এই নয় যে তাদের 'আসসালামু আলাইকুম' বলতে হবে। তার মতে এই অভিবাদন কোনো অমুসলিমের জন্যই জায়েয নয়। এখানে কথাটি বরং পথ আলাদা হয়ে যাওয়ার একটি বাগধারা। সূত্র হিসেবে সে রূহুল মাআনীর নাম দেয়। সঙ্গে যোগ করে, যারা এ আয়াত থেকে অমুসলিমদের এভাবে সালাম দেওয়ার অনুমতি বের করেন, তাদের মত তেমন ওজন রাখে না। এটি মাআরিফুল কুরআনের নিজস্ব মত, তার নামেই এখানে উল্লেখ করা হলো। অভিবাদনের বৃহত্তর প্রশ্নে এ লেখা আর এগোয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Says They Will Know",
+          "bn": "'জানবে' কথাটা কার মুখে"
+        },
+        "p": [
+          {
+            "en": "The last clause was read two ways, and the difference changes who is speaking. At-Tabari reports that most readers of Madina read fa-sawfa ta'lamun, with ta: you are going to know. On this reading Allah commands His Prophet ﷺ to say it to the associators together with his salam. Most readers of Kufa and some of Makka read ya'lamun, with ya: they are going to know. On that reading, at-Tabari says, the instruction ends at salam, and Allah Himself then begins the threat against them.",
+            "bn": "শেষ অংশটি দুইভাবে পড়া হয়েছে, আর সেই পার্থক্যে বদলে যায় বক্তা কে। তাবারী জানান, মদীনার অধিকাংশ কারী পড়েছেন ফাসাওফা তা'লামূন, তা দিয়ে: শিগগিরই তোমরা জানবে। এ পাঠে আল্লাহ তাঁর নবী ﷺ-কে আদেশ দিচ্ছেন, সালামের সঙ্গে এ কথাও মুশরিকদের বলে দিতে। কূফার অধিকাংশ আর মক্কার কিছু কারী পড়েছেন ইয়া'লামূন, ইয়া দিয়ে: শিগগিরই তারা জানবে। তাবারী বলেন, এ পাঠে নির্দেশ শেষ হয় সালামে। তারপর আল্লাহ নিজেই তাদের বিরুদ্ধে হুঁশিয়ারি শুরু করেন।"
+          },
+          {
+            "en": "Al-Qurtubi names readers: Nafi' and Ibn 'Amir read ta'lamun, as the Prophet's own threat spoken to the associators, while the general reading is ya'lamun, a report from Allah to His Prophet carrying the threat. Al-Baghawi puts it by region: the people of Madina and Sham read with ta, and the rest with ya. The verse as printed here reads ya'lamun. In the text fetched for this verse, neither at-Tabari nor al-Qurtubi sets one reading above the other, and both readings carry the same warning.",
+            "bn": "কুরতুবী কারীদের নাম বলেন: নাফি' আর ইবন আমির পড়েছেন তা'লামূন, অর্থাৎ মুশরিকদের উদ্দেশে নবী ﷺ-এর নিজের মুখের হুঁশিয়ারি। আর সাধারণ পাঠ ইয়া'লামূন, অর্থাৎ হুঁশিয়ারিসহ নবীর প্রতি আল্লাহর সংবাদ। বাগাভী অঞ্চল ধরে বলেন: মদীনা ও শামের লোকেরা পড়েছেন তা দিয়ে, বাকিরা ইয়া দিয়ে। এখানে ছাপা আয়াতে পাঠ ইয়া'লামূন। এ আয়াতের জন্য যে লেখা দেখা হয়েছে, তাতে তাবারী বা কুরতুবী কেউই এক পাঠকে অন্যটির উপর প্রাধান্য দেননি। আর দুই পাঠেই একই সতর্কবাণী।"
+          },
+          {
+            "en": "What they will come to know, the commentators spell out. At-Tabari: the trial, the exemplary punishment and the torment they meet for their disbelief. As-Sa'di: the aftermath of their sins and the outcome of their crime. The Muyassar calls it a severe threat and warning to these stubborn disbelievers and those like them, and Ibn Kathir calls it a threat from Allah to them. In both readings the outcome is His to bring; the Messenger's part, in this verse, is to turn aside and to say peace.",
+            "bn": "কী তারা জানবে, তাফসীরকারেরা তা খুলে বলেন। তাবারীর মতে, কুফরির কারণে যে বিপদ, দৃষ্টান্তমূলক শাস্তি আর আযাব তাদের ঘিরে ধরবে। সা'দীর মতে, তাদের গুনাহর পরিণাম আর অপরাধের শেষ ফল। মুয়াসসার একে বলে এই একগুঁয়ে কাফির আর তাদের মতো লোকদের প্রতি কঠিন হুমকি ও সতর্কবাণী। ইবন কাসীর বলেন, এটি তাদের প্রতি আল্লাহর হুঁশিয়ারি। দুই পাঠেই পরিণতি ঘটানো তাঁর কাজ। এ আয়াতে রাসূলের কাজ শুধু মুখ ফিরিয়ে নেওয়া আর সালাম বলা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Abrogated, or Still Standing",
+          "bn": "রহিত, নাকি আজও কার্যকর"
+        },
+        "p": [
+          {
+            "en": "Did the command to turn aside stand for good? Here the commentators differ, and the difference is reported as it stands. At-Tabari, after the readings, says that Allah later abrogated this verse and commanded His Prophet ﷺ to fight them, and gives Qatada's report: pardon them, then He commanded him to fight them. Al-Qurtubi relays from Qatada that the pardon became abrogated by the sword, and from Ibn 'Abbas something similar, naming 9:5 in Surat Bara'a. Al-Baghawi relays from Muqatil that the sword verse abrogated it.",
+            "bn": "মুখ ফিরিয়ে নেওয়ার এ আদেশ কি চিরকাল বহাল? এখানে তাফসীরকারদের মত ভিন্ন, আর মতভেদটা যেমন আছে তেমনই তুলে ধরা হলো। তাবারী পাঠের আলোচনার পর বলেন, আল্লাহ পরে এ আয়াত রহিত করেছেন এবং নবী ﷺ-কে তাদের সঙ্গে লড়াইয়ের আদেশ দিয়েছেন। প্রমাণ হিসেবে কাতাদার বর্ণনা আনেন: তাদের ক্ষমা করো, পরে তিনি তাঁকে লড়াইয়ের আদেশ দিলেন। কুরতুবী কাতাদা থেকে আনেন, ক্ষমার আদেশ তরবারির মাধ্যমে রহিত হয়ে গেছে। ইবন আব্বাস (রাঃ) থেকেও প্রায় একই কথা আনেন, যেখানে সূরা বারাআর ৯:৫ আয়াতের নাম আছে। বাগাভী মুকাতিল থেকে আনেন, তরবারির আয়াত একে রহিত করেছে।"
+          },
+          {
+            "en": "Al-Qurtubi then gives the other view in a single line, introduced with it is said: the verse is muhkam, standing and not abrogated. He does not weigh the two, and neither does this article. At-Tabari also keeps a second report from Qatada with no word of law in it: Allah, Blessed and Exalted, says these words consoling His Prophet ﷺ. Whatever is decided about the ruling, that report reads the verse first as comfort given to a Messenger who had just brought his grief to his Lord.",
+            "bn": "এরপর কুরতুবী 'বলা হয়' কথাটি দিয়ে এক লাইনে অন্য মতটি আনেন: আয়াতটি মুহকাম, বহাল আছে, রহিত হয়নি। তিনি দুই মতের কোনোটিকে প্রাধান্য দেন না, এ লেখাও দেয় না। তাবারী কাতাদার আরেকটি বর্ণনাও রাখেন, যাতে বিধানের কোনো কথা নেই: বরকতময় মহান আল্লাহ এ কথাগুলো বলে তাঁর নবী ﷺ-কে সান্ত্বনা দিচ্ছেন। বিধানের প্রশ্নে যে সিদ্ধান্তই হোক, এ বর্ণনা আয়াতটিকে প্রথমে সান্ত্বনা হিসেবেই পড়ে। সেই রাসূলের জন্য সান্ত্বনা, যিনি এইমাত্র নিজের দুঃখ রবের কাছে নিবেদন করেছেন।"
+          },
+          {
+            "en": "Ibn Kathir closes his commentary on the surah with history: the threat came true, His might that cannot be turned back fell on them, Allah raised His religion and His word, and jihad was prescribed after that, until people entered Allah's religion in crowds and Islam spread east and west. That is his account of what followed in the Prophet's era. The verse itself describes the Makkan associators who harmed the Messenger ﷺ. It licenses nothing against any living person or community, and it supplies no programme for anyone's politics today.",
+            "bn": "ইবন কাসীর সূরার তাফসীর শেষ করেন ইতিহাস দিয়ে। হুঁশিয়ারি সত্য হয়েছে, তাঁর এমন শাস্তি তাদের উপর নেমেছে যা ফেরানো যায় না। আল্লাহ তাঁর দীন আর তাঁর বাণীকে উঁচু করেছেন। এরপর জিহাদের বিধান এসেছে, শেষে মানুষ দলে দলে আল্লাহর দীনে প্রবেশ করেছে, আর ইসলাম পূর্ব-পশ্চিমে ছড়িয়ে পড়েছে। এ তাঁর বর্ণনা, নবীর যুগে পরে কী ঘটেছিল তার। আয়াতটি নিজে বলছে মক্কার সেই মুশরিকদের কথা, যারা রাসূল ﷺ-কে কষ্ট দিয়েছিল। জীবিত কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। আজকের কারও রাজনীতির জন্যও এতে কোনো কর্মসূচি নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How He Carried the Command",
+          "bn": "আদেশটি তিনি যেভাবে পালন করলেন"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di records what followed the command. The Prophet ﷺ, he writes, obeyed the command of his Lord and met the harm that reached him from his people and from others with pardon and overlooking, answering them with nothing but kindness toward them and fair speech. He then breaks into praise: may Allah's blessings and peace be on him whom Allah singled out for an immense character, by which he surpassed the people of earth and heaven. For as-Sa'di, the verse opens onto the Messenger's character.",
+            "bn": "আদেশের পর কী হলো, সা'দী তা লিখে রাখেন। তাঁর ভাষায়, নবী ﷺ রবের আদেশ মেনে নিলেন। নিজের কওম আর অন্যদের কাছ থেকে যে কষ্ট তাঁর কাছে আসত, তা তিনি গ্রহণ করতেন ক্ষমা আর উপেক্ষা দিয়ে। জবাবে তাদের প্রতি সদাচরণ আর সুন্দর কথা ছাড়া আর কিছুই দিতেন না। তারপর সা'দী প্রশংসায় ভেঙে পড়েন: আল্লাহর রহমত ও শান্তি বর্ষিত হোক তাঁর উপর, যাঁকে আল্লাহ মহান চরিত্র দিয়ে বিশেষ মর্যাদা দিয়েছেন, যে চরিত্রে তিনি আসমান-যমীনের সবাইকে ছাড়িয়ে গেছেন। সা'দীর কাছে আয়াতটি রাসূলের চরিত্রের দিকে খুলে যাওয়া এক দরজা।"
+          },
+          {
+            "en": "As-Sa'di sets beside the verse 25:63, from the description of the servants of the Most Merciful, and explains that the ignorant there address them in a manner their ignorance dictates. The pairing places the command given to the Messenger ﷺ inside a trait the Qur'an praises in believers as well. Al-Baghawi's companion verse, as noted, is 28:55. Two commentators, two neighbouring verses, and one shape: harm comes in words, and the reply is a word of peace that ends the exchange rather than feeding it.",
+            "bn": "সা'দী আয়াতটির পাশে রাখেন ২৫:৬৩, যেখানে রহমানের বান্দাদের গুণের বর্ণনা আছে। তিনি ব্যাখ্যা দেন, সেখানে অজ্ঞরা তাদের সঙ্গে কথা বলে নিজেদের অজ্ঞতার দাবি অনুযায়ী। এ জোড়া মেলানোর ফলে রাসূল ﷺ-কে দেওয়া আদেশটি এমন এক গুণের অংশ হয়ে যায়, যার প্রশংসা কুরআন মুমিনদের মধ্যেও করেছে। বাগাভীর সঙ্গী আয়াত, আগেই বলা হয়েছে, ২৮:৫৫। দুজন তাফসীরকার, দুটি কাছাকাছি আয়াত, আর একই নকশা। কষ্ট আসে কথায়, আর জবাব হয় শান্তির এমন একটি কথা, যা আলাপে ইন্ধন না জুগিয়ে তার ইতি টানে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Saying Peace and Walking On",
+          "bn": "সালাম বলে পথ চলা"
+        },
+        "p": [
+          {
+            "en": "The verse speaks to the Messenger ﷺ about the Makkan associators, and nothing in it hands the reader a verdict over anyone else. What it does hand over is a pattern of conduct. Ma'arif states it plainly: answer the argument, and when the talk turns to foolishness or abuse, do not answer in its language. Most of us meet small versions of this every week: a mocking reply, a message written to wound, a quarrel that wants an audience more than it wants an answer.",
+            "bn": "আয়াতটি রাসূল ﷺ-কে বলছে মক্কার মুশরিকদের ব্যাপারে। অন্য কারও উপর রায় দেওয়ার কোনো অধিকার এটি পাঠকের হাতে তুলে দেয় না। যা তুলে দেয়, তা হলো আচরণের একটি ধারা। মাআরিফুল কুরআন তা সোজা ভাষায় বলে: যুক্তির জবাব দিন, আর কথা যখন বোকামি বা গালিগালাজে গড়ায়, তখন সেই ভাষায় জবাব দেবেন না। আমাদের প্রায় প্রতি সপ্তাহেই এর ছোট ছোট রূপ সামনে আসে। খোঁচা দেওয়া কোনো উত্তর, আঘাত করতে লেখা কোনো বার্তা, এমন ঝগড়া যা উত্তরের চেয়ে দর্শক বেশি চায়।"
+          },
+          {
+            "en": "Three things can be carried out of these six words. Turn aside from the harm, as at-Tabari puts it, without turning against the person; Ibn Kathir even speaks of winning hearts. Leave with a word that is decent, ma'ruf, as Ibn 'Abbas glosses it in al-Qurtubi, rather than with the sharpest line saved for last. And leave the outcome where the verse leaves it: they are going to know is Allah's to fulfil, not a threat for me to carry out on His behalf.",
+            "bn": "এই ছয়টি শব্দ থেকে তিনটি জিনিস সঙ্গে নেওয়া যায়। এক, তাবারীর ভাষায়, কষ্ট থেকে মুখ ফেরানো, মানুষটির বিরুদ্ধে না দাঁড়িয়ে। ইবন কাসীর তো মন জয় করার কথাও বলেন। দুই, বিদায় নেওয়ার সময় ভদ্র একটি কথা বলা, মা'রূফ, যেমন কুরতুবীর বর্ণনায় ইবন আব্বাস (রাঃ) ব্যাখ্যা করেছেন। শেষের জন্য জমিয়ে রাখা সবচেয়ে ধারালো কথাটা নয়। তিন, পরিণতিকে সেখানেই রেখে দেওয়া, যেখানে আয়াত তা রেখেছে। 'তারা জানবে' কথাটা পূর্ণ করবেন আল্লাহ। এটি আমার নিজের হাতে তাঁর হয়ে কার্যকর করার হুমকি নয়।"
+          },
+          {
+            "en": "The order of the passage teaches as well. The Messenger ﷺ brought his grief to his Lord first, in 43:88, and only then received the instruction to turn aside and say peace. Before I answer someone who has hurt me, I can take the same first step: bring the complaint to Allah, say what is true if something needs saying, and then keep the last word decent. Whatever comes after that, the verse has already placed in other hands than mine.",
+            "bn": "অংশটির ক্রমও শিক্ষা দেয়। রাসূল ﷺ আগে নিজের দুঃখ রবের কাছে নিয়ে গেছেন, ৪৩:৮৮ আয়াতে। তার পরেই এসেছে মুখ ফিরিয়ে সালাম বলার নির্দেশ। যে আমাকে কষ্ট দিয়েছে, তাকে জবাব দেওয়ার আগে আমিও সেই প্রথম ধাপটা নিতে পারি। অভিযোগটা আগে আল্লাহর কাছে নিয়ে যাওয়া, কিছু বলার দরকার হলে সত্যটা বলা, আর শেষ কথাটা ভদ্র রাখা। এর পরে যা ঘটবে, আয়াত তা আগেই আমার হাত থেকে সরিয়ে অন্য হাতে রেখে দিয়েছে।"
+          }
+        ]
+      }
+    ]
   }
 });
