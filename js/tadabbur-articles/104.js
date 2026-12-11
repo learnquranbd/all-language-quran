@@ -155,6 +155,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "104:2": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Verbs After a Scorner",
+          "bn": "নিন্দুকের পরে দুটি ক্রিয়া"
+        },
+        "p": [
+          {
+            "en": "Alladhi jama'a malan wa-'addadahu: who gathered wealth and counted it. In Arabic it is four words, and it opens with a relative pronoun, so the verse has no subject of its own. It hangs on the man of 104:1, the humaza lumaza, the scorner and mocker over whom woe has just been pronounced, and adds a second portrait of him. Al-Baghawi marks the join with a short phrase: then He described him. As-Sa'di opens his comment with the same link, calling what follows part of the description of this scorner and mocker.",
+            "bn": "আল্লাযী জামাআ মালাও ওয়া আদ্দাদাহ: যে সম্পদ জমা করেছে আর তা গুনে রেখেছে। আরবিতে চারটি শব্দ। শুরু হয়েছে একটি সম্বন্ধবাচক সর্বনাম দিয়ে, তাই আয়াতটির নিজের আলাদা কর্তা নেই। এটি ঝুলে আছে ১০৪:১ আয়াতের লোকটির সঙ্গে, সেই হুমাযাহ লুমাযাহ, যে মানুষকে খোঁচা দেয় আর বিদ্রূপ করে, আর যার জন্য এইমাত্র দুর্ভোগের ঘোষণা এসেছে। এ আয়াত তার দ্বিতীয় একটি ছবি আঁকে। বাগাভী জোড়টা দেখান ছোট্ট এক কথায়: তারপর তিনি তার বর্ণনা দিলেন। সা'দীও তাঁর ব্যাখ্যা শুরু করেন একই যোগসূত্র ধরে। তাঁর ভাষায়, এরপর যা আসছে তা এই নিন্দুক ও বিদ্রূপকারীরই গুণের বর্ণনা।"
+          },
+          {
+            "en": "Both verbs are perfect-tense forms: he gathered, he counted. The verse names no sum, no trade and no source for the money; how much he had is not its question. It names two acts, and the commentators linger longest over the second. The verse after it, 104:3, gives the belief that sits under both acts, that his wealth has made him everlasting, and 104:4 answers that belief with kalla. This verse supplies the hands; the next supplies the thought behind them.",
+            "bn": "দুটি ক্রিয়াই অতীতকালের রূপে: সে জমিয়েছে, সে গুনেছে। কত টাকা, কোন ব্যবসা, কোথা থেকে এল, আয়াত এর কিছুই বলে না। পরিমাণ এখানে প্রশ্নই নয়। আয়াত শুধু দুটি কাজের নাম নেয়, আর তাফসীরকারেরা বেশি সময় দেন দ্বিতীয়টির পেছনে। পরের আয়াত, ১০৪:৩, দুই কাজের নিচে লুকানো বিশ্বাসটা সামনে আনে: তার ধারণা, সম্পদ তাকে চিরস্থায়ী করে দিয়েছে। ১০৪:৪ আয়াত সেই ধারণার জবাব দেয় কাল্লা বলে। এ আয়াত দেখায় হাতের কাজ, পরেরটা দেখায় সেই কাজের পেছনের চিন্তা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Jama'a, Light or Doubled",
+          "bn": "জামাআ: হালকা না তাশদীদে"
+        },
+        "p": [
+          {
+            "en": "The first verb was read in two ways. At-Tabari reports that Abu Ja'far among the readers of Madinah, and most of the readers of Kufa apart from 'Asim, read jamma'a, with the mim doubled. Most readers of Madinah and the Hijaz other than Abu Ja'far, most of the readers of Basra and, from Kufa, 'Asim read it light, jama'a. He judges both correct: they are two known readings of the cities, close in meaning, and whichever a reciter follows, he is right.",
+            "bn": "প্রথম ক্রিয়াটি দুইভাবে পড়া হয়েছে। তাবারী জানান, মদীনার কারীদের মধ্যে আবু জাফর আর আসিম ছাড়া কুফার অধিকাংশ কারী পড়েছেন জাম্মাআ, মীমে তাশদীদ দিয়ে। অন্যদিকে আবু জাফর ছাড়া মদীনা ও হিজাযের অধিকাংশ কারী, বসরার অধিকাংশ কারী, আর কুফা থেকে আসিম পড়েছেন হালকা করে, জামাআ। তাবারীর রায়: দুটিই সঠিক। দুটিই শহরগুলোর পরিচিত কিরাআত, অর্থেও কাছাকাছি। যে যেটা পড়ুক, ঠিকই পড়েছে।"
+          },
+          {
+            "en": "Al-Qurtubi and al-Baghawi give their own lists. Al-Qurtubi calls the light jama'a the reading of the main body of readers, and names Ibn 'Amir, Hamza and al-Kisa'i for the doubled form, read for multiplying, that is, for doing the thing many times over. He adds that Abu 'Ubayd chose the doubled form because of wa-'addadahu beside it. Al-Baghawi names Abu Ja'far, Ibn 'Amir, Hamza and al-Kisa'i for the doubled reading, also for multiplying, and the others for the light form.",
+            "bn": "কুরতুবী আর বাগাভী নিজেদের তালিকা দেন। কুরতুবীর মতে হালকা জামাআ হলো অধিকাংশ কারীর কিরাআত। তাশদীদওয়ালা রূপের জন্য তিনি নাম নেন ইবন আমির, হামযা ও কিসাঈর। এ রূপের উদ্দেশ্য আধিক্য বোঝানো, মানে কাজটা বারবার, অনেক বেশি করে করা। তিনি আরও জানান, আবু উবাইদ তাশদীদের রূপটাই বেছে নিয়েছিলেন, কারণ পাশেই আছে ওয়া আদ্দাদাহ। বাগাভী তাশদীদের কিরাআতে নাম নেন আবু জাফর, ইবন আমির, হামযা ও কিসাঈর, উদ্দেশ্য সেই আধিক্য। বাকিরা পড়েছেন হালকা করে।"
+          },
+          {
+            "en": "The second verb has no such pair. At-Tabari says all the readers agree on the doubled dal of 'addadahu. Some early figures, he notes, were reported by a chain he calls unestablished to have read wa-'adadahu, light: he gathered wealth and gathered his clan and number. He will not allow it, since it departs from the reading of the cities. Al-Qurtubi names al-Hasan, Nasr ibn 'Asim and Abu l-'Aliya for it, calls it far-fetched because the mushaf writes two dals, and records al-Mahdawi's view that the light form is a noun joined to wealth.",
+            "bn": "দ্বিতীয় ক্রিয়ার এমন জোড়া কিরাআত নেই। তাবারী বলেন, আদ্দাদাহুর দালে তাশদীদের ব্যাপারে সব কারী একমত। তবে কয়েকজন পূর্বসূরি থেকে এমন এক সনদে, যাকে তিনি অপ্রমাণিত বলেন, বর্ণিত আছে যে তাঁরা হালকা করে পড়েছেন ওয়া আদাদাহ। তখন মানে দাঁড়ায়: সে সম্পদ জমিয়েছে, আর জমিয়েছে নিজের গোষ্ঠী ও লোকবল। তাবারী এ পাঠ অনুমোদন করেন না, কারণ তা শহরগুলোর কিরাআতের বিপরীত। কুরতুবী এ পাঠের জন্য হাসান, নাসর ইবন আসিম ও আবুল আলিয়ার নাম নেন। মুসহাফে দুটি দাল লেখা আছে বলে তিনি একে দূরবর্তী বলেন। মাহদাভীর মতও তিনি উল্লেখ করেন: হালকা রূপটি একটি বিশেষ্য, যা সম্পদের সঙ্গে যুক্ত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tallied, Readied or Paraded",
+          "bn": "গোনা, তৈরি রাখা, না জাহির করা"
+        },
+        "p": [
+          {
+            "en": "What, then, does 'addadahu mean? The plainest answer is that he counted it. At-Tabari glosses it as he reckoned up its number, ahsa 'adadahu, and al-Baghawi's first word on it is ahsahu, he tallied it. Al-Qurtubi gives the same sense under as-Suddi's name. On this reading the man is not only a collector but a counter. The sum is something he keeps track of, and the verse places that keeping track right beside the gathering.",
+            "bn": "তাহলে আদ্দাদাহুর মানে কী? সবচেয়ে সোজা উত্তর: সে তা গুনেছে। তাবারী এর ব্যাখ্যা করেন আহসা আদাদাহ বলে, মানে সে এর সংখ্যা হিসাব করে রেখেছে। বাগাভীর প্রথম কথাও আহসাহ, সে এর হিসাব রেখেছে। কুরতুবী একই অর্থ আনেন সুদ্দীর নামে। এ ব্যাখ্যায় লোকটি শুধু জমা করে না, গোনেও। কত আছে, সে খবর সে সব সময় রাখে। আর আয়াত এই হিসাব রাখাকে বসিয়েছে জমা করার ঠিক পাশে।"
+          },
+          {
+            "en": "Al-Qurtubi's first gloss, however, is different. He reads 'addadahu as a'addahu, he prepared it, and inserts the word za'ama, as he claimed: prepared it for the blows of fortune. He compares the pair karrama and akrama, two forms with one meaning. Ad-Dahhak, in al-Qurtubi's report, takes the preparing another way: he readied his wealth for those of his children who would inherit it. And under it was said, al-Qurtubi records a further sense: he boasted of its number and its abundance.",
+            "bn": "তবে কুরতুবীর প্রথম ব্যাখ্যা অন্যরকম। তিনি আদ্দাদাহকে পড়েন আআদ্দাহ অর্থে, অর্থাৎ সে তা তৈরি করে রেখেছে। সঙ্গে জুড়ে দেন যাআমা শব্দটি, মানে তার দাবি অনুযায়ী: যুগের বিপদ-আপদের জন্য সে তা প্রস্তুত রেখেছে। তুলনা দেন কাররামা আর আকরামার সঙ্গে, যেখানে দুই রূপের অর্থ একই। কুরতুবীর বর্ণনায় দাহহাক এই প্রস্তুত রাখার অন্য অর্থ করেন: সে তার সম্পদ রেখে দিয়েছে সন্তানদের মধ্যে যারা ওয়ারিশ হবে তাদের জন্য। আর 'বলা হয়' দিয়ে কুরতুবী আরেকটি অর্থ আনেন: সে এর সংখ্যা আর প্রাচুর্য নিয়ে বড়াই করেছে।"
+          },
+          {
+            "en": "Al-Baghawi brings Muqatil: he set it aside, stored it and made it a provision, 'atad, for himself. He adds a usage, that one says a'dadtu a thing and 'addadtuhu when one holds it back. These are different pictures: a man with his tally, a man laying in against hardship, a father thinking of his heirs, a man parading his numbers. The commentaries set them side by side, and this reflection leaves the choice among them open. Most of them share one thing: wealth kept rather than spent.",
+            "bn": "বাগাভী আনেন মুকাতিলের ব্যাখ্যা: সে তা আলাদা করে রেখেছে, জমিয়ে রেখেছে, নিজের জন্য সম্বল বা আতাদ বানিয়েছে। সঙ্গে একটি ভাষারীতিও জানান: কোনো জিনিস ধরে রাখলে বলা হয় আ'দাদতুহু, আবার আদ্দাদতুহুও বলা হয়। ছবিগুলো আলাদা। কেউ হিসাবের খাতা নিয়ে বসে আছে, কেউ কঠিন দিনের জন্য সঞ্চয় করছে, কেউ ওয়ারিশদের কথা ভাবছে, কেউ নিজের অঙ্ক দেখিয়ে বেড়াচ্ছে। তাফসীরগুলো এগুলো পাশাপাশি রাখে। এ লেখাও কোনো একটিকে বেছে নেয় না। তবে বেশিরভাগ ছবিতে একটা মিল আছে: সম্পদ খরচ হয় না, আটকে থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Blame Lands",
+          "bn": "দোষটা কোথায় গিয়ে পড়ে"
+        },
+        "p": [
+          {
+            "en": "None of these pictures is a crime by itself, and the commentators say where the fault lies. At-Tabari's gloss does not stop at counting. He gathered wealth and reckoned its number, he writes, and did not spend it in the way of Allah, and did not render Allah's due in it, but gathered it, stored it away and kept it. The blame in his reading is a list of things left undone. The fault is not that money arrived, but that none of it left by the doors where it was owed.",
+            "bn": "এই ছবিগুলোর কোনোটাই নিজে নিজে অপরাধ নয়। দোষটা কোথায়, তাফসীরকারেরা তা বলে দেন। তাবারীর ব্যাখ্যা গোনাতে গিয়ে থামে না। তিনি লেখেন: সে সম্পদ জমিয়েছে, তার সংখ্যা হিসাব করেছে, কিন্তু আল্লাহর পথে খরচ করেনি, তাতে আল্লাহর যে হক ছিল তা আদায় করেনি। বরং জমিয়েছে, আগলে রেখেছে, পাহারা দিয়েছে। তাবারীর পাঠে দোষ মানে না-করা কাজের একটা তালিকা। টাকা হাতে এসেছে, সেটা দোষ নয়। দোষ হলো, যেখানে যেখানে পাওনা ছিল, সে পথে এক পয়সাও বের হয়নি।"
+          },
+          {
+            "en": "Al-Qurtubi puts it in one sentence: what is intended is blame for holding wealth back from the path of obedience. He supports it with two other descriptions in the Qur'an, manna'in lil-khayr, a hinderer of good, at 50:25, and wa-jama'a fa-aw'a, and gathered and hoarded, at 70:18. Both join gathering to holding back. The second is also the verse that Ibn Kathir sets beside this one, as the reflection on 104:1 already notes.",
+            "bn": "কুরতুবী কথাটা একটি বাক্যে বলেন: উদ্দেশ্য হলো আনুগত্যের পথ থেকে সম্পদ আটকে রাখার নিন্দা। এর সমর্থনে তিনি কুরআনের আরও দুটি বর্ণনা আনেন। ৫০:২৫ আয়াতে মান্নাইল লিল খাইর, ভালো কাজে বাধাদানকারী। আর ৭০:১৮ আয়াতে ওয়া জামাআ ফাআওআ, জমা করেছে, তারপর আগলে রেখেছে। দুটিতেই জমানোর সঙ্গে জুড়ে আছে আটকে রাখা। দ্বিতীয় আয়াতটি ইবন কাসীরও এ আয়াতের পাশে রেখেছেন, ১০৪:১ আয়াতের আলোচনায় সে কথা আগেই এসেছে।"
+          },
+          {
+            "en": "As-Sa'di and the Muyassar describe the inner side. For as-Sa'di this man has no concern besides gathering wealth, counting it and delighting in it, and no wish to spend it on the ways of good, on ties of kinship and the like. The Muyassar is shorter still: the man whose concern was gathering wealth and counting it. Ma'arif al-Qur'an's caution that owning wealth is not itself the sin is taken up in the reflection on 104:4.",
+            "bn": "সা'দী আর মুয়াসসার দেখান ভেতরের দিকটা। সা'দীর ভাষায়, সম্পদ জমানো, গোনা আর তা নিয়ে খুশি থাকা ছাড়া এ লোকের আর কোনো চিন্তা নেই। ভালো কাজের পথে, আত্মীয়তার বন্ধন রক্ষায় বা এ রকম কোনো খাতে খরচ করার কোনো আগ্রহও তার নেই। মুয়াসসার আরও সংক্ষেপে বলে: যার চিন্তা ছিল সম্পদ জমানো আর গোনা। সম্পদের মালিক হওয়াটাই গুনাহ নয়, মাআরিফুল কুরআনের এই সতর্কবাণী নিয়ে কথা হয়েছে ১০৪:৪ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Concern That Fills the Day",
+          "bn": "যে চিন্তায় দিন ভরে থাকে"
+        },
+        "p": [
+          {
+            "en": "Two of these commentaries reach for the same word, hamm: concern, preoccupation, what a person's mind is set on. That moves the verse from the purse to the heart. A man can hold great wealth with a light grip, and a man can hold very little with a grip that never loosens. On as-Sa'di's reading, what marks this man is that gathering and counting are his whole concern, so that no room is left for any wish to spend.",
+            "bn": "এর মধ্যে দুটি তাফসীর একই শব্দ ব্যবহার করে: হাম্ম। মানে চিন্তা, ধ্যান, মন যেদিকে লেগে থাকে। এতে আয়াতের নজর থলে থেকে সরে আসে অন্তরের দিকে। অনেক সম্পদও হালকা হাতে ধরা যায়। আবার সামান্য জিনিসও এমনভাবে আঁকড়ে রাখা যায় যে মুঠো কখনো আলগা হয় না। সা'দীর ব্যাখ্যায় এ লোকের পরিচয় হলো, জমানো আর গোনাই তার সব চিন্তা। খরচ করার ইচ্ছার জন্য সেখানে আর কোনো জায়গা নেই।"
+          },
+          {
+            "en": "Readers sometimes take the verse to mean counting over and over, but the Arabic itself should be the measure. The doubling that the commentators explain as multiplying belongs to the first verb, jamma'a, in the reading of those who double it. For 'addadahu, the doubled dal is agreed by all the readers, as at-Tabari says, and its sense is what was set out above: counted, readied or held back.",
+            "bn": "আয়াতটিকে অনেকে বারবার গোনার অর্থে বোঝেন। তবে মাপকাঠি হওয়া উচিত আরবি শব্দ নিজেই। তাফসীরকারেরা যে তাশদীদকে আধিক্যের অর্থে ব্যাখ্যা করেছেন, তা প্রথম ক্রিয়ার, যাঁরা জাম্মাআ পড়েন তাঁদের কিরাআতে। আর আদ্দাদাহুর দালে তাশদীদ নিয়ে সব কারী একমত, তাবারী যেমন বলেন। এর অর্থ সেটাই, যা ওপরে এসেছে: গোনা, তৈরি রাখা বা ধরে রাখা।"
+          },
+          {
+            "en": "This makes the verse a mirror more than a ledger. It never asks how much I have. It asks what my attention keeps returning to. A balance checked on a phone, a column of savings, a mental tally of what others owe me: none of these is forbidden. The verse asks what else, besides the sum, has a claim on my concern, and whether Allah's due and my kin are among those claims.",
+            "bn": "ফলে আয়াতটা হিসাবের খাতার চেয়ে বেশি একটা আয়না। আমার কত আছে, সে প্রশ্ন আয়াত কখনো করে না। প্রশ্ন হলো, আমার মন বারবার কোথায় ফিরে যায়। মোবাইলে ব্যালান্স দেখা, সঞ্চয়ের হিসাব রাখা, কার কাছে কত পাওনা তা মনে মনে গুনে রাখা, এর কোনোটাই নিষেধ নয়। আয়াত জানতে চায়, অঙ্কটা ছাড়া আর কী কী আমার চিন্তার ওপর দাবি রাখে। আর সেই দাবিগুলোর মধ্যে আল্লাহর হক আর আত্মীয়ের হক আছে কি না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mocker and Hoarder, One Man",
+          "bn": "নিন্দুক আর কৃপণ একই মানুষ"
+        },
+        "p": [
+          {
+            "en": "The verse is tied to 104:1 by alladhi, and as-Sa'di treats what follows as part of the scorner's own description. The Qur'an does not say here why the two traits belong together, and no commentary fetched for this verse explains the link. What can be said is what the text does: it sets a tongue that belittles people beside hands that gather and count, and puts both under one woe.",
+            "bn": "আল্লাযী শব্দটি এ আয়াতকে ১০৪:১-এর সঙ্গে বেঁধে দিয়েছে, আর সা'দী পরের কথাগুলোকে ওই নিন্দুকেরই বর্ণনা ধরে নেন। দুটি স্বভাব কেন একসঙ্গে এল, কুরআন এখানে তা বলে না। এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, সেগুলোও এই যোগসূত্র ব্যাখ্যা করে না। যা বলা যায় তা শুধু এটুকু: মানুষকে ছোট করা জিহ্বা আর সম্পদ জমানো ও গোনার হাত, আয়াত দুটিকে পাশাপাশি রাখে এবং একই দুর্ভোগের নিচে আনে।"
+          },
+          {
+            "en": "A reader may still notice how easily the two sit together. Contempt measures people and finds them small; counting measures possessions and finds them large. The verse after this one, 104:3, names the hope underneath, that wealth will keep its owner forever. This is a reflection on the order of the verses, not a reading that any commentator cited here gives, and it should be held as such.",
+            "bn": "তবু পাঠকের চোখে পড়তে পারে, দুটি স্বভাব কত সহজে একসঙ্গে থাকে। অবজ্ঞা মানুষকে মাপে আর ছোট দেখে। গোনা সম্পদকে মাপে আর বড় দেখে। পরের আয়াত, ১০৪:৩, নিচের আশাটা খুলে বলে: সম্পদ তার মালিককে চিরকাল টিকিয়ে রাখবে। এটি আয়াতগুলোর বিন্যাস নিয়ে একটা চিন্তা মাত্র। এখানে যে তাফসীরকারদের কথা এসেছে, তাঁদের কেউ এ ব্যাখ্যা দেননি। তাই একে সেভাবেই ধরতে হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reports, Names and Limits",
+          "bn": "বর্ণনা, নাম আর সীমারেখা"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith of the Prophet ﷺ to it, or gives an occasion of revelation for it, and this reflection quotes none. Ibn Kathir's comment on the verse does carry a saying of Muhammad ibn Ka'b about how such wealth fills a man's day, and that saying is set out in the reflection on 104:1. The fire that answers this man is described from 104:4 to 104:8, where it is called the fire of Allah, kindled.",
+            "bn": "এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এর সঙ্গে নবী ﷺ-এর কোনো হাদীস যুক্ত করেনি, নাজিলের কোনো প্রেক্ষাপটও দেয়নি। এ লেখাতেও তাই কোনো হাদীস উদ্ধৃত হয়নি। ইবন কাসীরের ব্যাখ্যায় মুহাম্মাদ ইবন কা'বের একটি উক্তি আছে, এমন সম্পদ কীভাবে মানুষের দিন দখল করে রাখে তা নিয়ে। সে উক্তি এসেছে ১০৪:১ আয়াতের আলোচনায়। এ লোকের জবাবে যে আগুন, তার বর্ণনা ১০৪:৪ থেকে ১০৪:৮ পর্যন্ত। সেখানে একে বলা হয়েছে আল্লাহর প্রজ্বলিত আগুন।"
+          },
+          {
+            "en": "The verse describes the scorner and hoarder of 104:1 to 104:3, a type the Qur'an condemns, and the reports gathered under 104:1 name particular men. It licenses nothing against any living person or community: not against the wealthy as a class, not against a neighbour or relative whose spending you dislike, and not against anyone whose accounts you cannot see. Its question is addressed to the reader, about the reader's own hands.",
+            "bn": "আয়াতটি বর্ণনা করে ১০৪:১ থেকে ১০৪:৩ পর্যন্ত বর্ণিত সেই নিন্দুক ও সম্পদ আগলে রাখা লোকের কথা, যার ধরনকে কুরআন নিন্দা করেছে। ১০৪:১ আয়াতের আলোচনায় যে বর্ণনাগুলো এসেছে, সেগুলোতে কয়েকজন নির্দিষ্ট লোকের নামও আছে। কিন্তু জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। ধনীদের গোটা শ্রেণির বিরুদ্ধে নয়। যে প্রতিবেশী বা আত্মীয়ের খরচের ধরন আপনার পছন্দ নয়, তার বিরুদ্ধেও নয়। যার হিসাব আপনি দেখতে পান না, তার বিরুদ্ধে তো নয়ই। আয়াতের প্রশ্ন পাঠকের কাছে, পাঠকের নিজের হাত নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Counting With an Open Hand",
+          "bn": "খোলা হাতে হিসাব রাখা"
+        },
+        "p": [
+          {
+            "en": "The commentators' own words give the practical turn. At-Tabari names the way of Allah and Allah's due in wealth; as-Sa'di names the ways of good and the ties of kinship. These are the doors the man in this verse kept shut. A reader who counts his money, as most people must, can let each count end with a second question: of this, what is due, and to whom? The tally the verse blames then becomes a reckoning of a different kind.",
+            "bn": "কাজের কথাটা তাফসীরকারদের নিজেদের শব্দেই আছে। তাবারী নাম নেন আল্লাহর পথ আর সম্পদে আল্লাহর হকের। সা'দী নাম নেন ভালো কাজের পথ আর আত্মীয়তার বন্ধনের। এই দরজাগুলোই আয়াতের লোকটি বন্ধ রেখেছিল। হিসাব তো প্রায় সবাইকেই রাখতে হয়। শুধু প্রতিবার গোনার শেষে আরেকটা প্রশ্ন জুড়ে দিন: এর মধ্যে কতটা পাওনা, আর কার পাওনা? তখন যে গোনার নিন্দা আয়াত করছে, সেটাই অন্য রকম এক হিসাবে বদলে যায়।"
+          },
+          {
+            "en": "Al-Qurtubi's gloss of 'addadahu as preparing for the blows of fortune is worth keeping in view, because it is the most sympathetic of the pictures, and even there he writes za'ama, as he claimed. Saving against hardship is a human instinct. The man of this verse let it become his whole concern, and the next verse shows where that leads: to a belief that the sum has made him everlasting. Kalla, in 104:4, answers that belief.",
+            "bn": "কুরতুবী আদ্দাদাহুর যে ব্যাখ্যা দেন, যুগের বিপদ-আপদের জন্য তৈরি রাখা, সেটা মনে রাখার মতো। ছবিগুলোর মধ্যে এটাই সবচেয়ে সহানুভূতির। তবু সেখানেও তিনি লিখেছেন যাআমা, তার দাবি অনুযায়ী। কঠিন দিনের জন্য কিছু রেখে দেওয়া মানুষের স্বভাবেরই অংশ। কিন্তু এ আয়াতের লোকটি সেটাকেই তার সব চিন্তা বানিয়ে ফেলেছিল। পরের আয়াত দেখায় তার পরিণতি: সে বিশ্বাস করে বসে, অঙ্কটাই তাকে চিরস্থায়ী করে দিয়েছে। ১০৪:৪ আয়াতের কাল্লা সেই বিশ্বাসেরই জবাব।"
+          }
+        ]
+      }
+    ]
+  },
   "104:4": {
     "sections": [
       {

@@ -58333,6 +58333,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Denial of the Day of Recompense shows itself in a shove: in how a person treats the fatherless child, who has no one to push back.",
     "lessonBn": "প্রতিদান দিবসের অস্বীকার ধরা পড়ে এক ধাক্কায়: পিতৃহীন যে শিশুর হয়ে পাল্টা ঠেলা দেওয়ার কেউ নেই, তার সঙ্গে মানুষ কেমন আচরণ করে, তাতেই।"
+  },
+  "104:2": {
+    "reflectionEn": "Four Arabic words, two verbs: he gathered wealth, and he counted it. The man of 104:1, who belittles people to their faces and behind their backs, is now described by what he does with money. The verse names no sum and no trade. The weight falls on what the gathering left undone: nothing went out for Allah's due, for kin or for any good. Some read the second verb as plain counting, others as readying the wealth against hard times, storing it for heirs, or boasting of its size. Every reading keeps his attention on the pile. So I ask what I tally most often, and what that tally has kept me from giving.",
+    "reflectionBn": "আরবিতে চারটি শব্দ, তার মধ্যে দুটি ক্রিয়া: সে সম্পদ জমা করেছে, আর তা গুনে গুনে রেখেছে। ১০৪:১ আয়াতের যে লোক মানুষকে সামনে খোঁচা দেয় আর আড়ালে ছোট করে, এবার তাকে চেনানো হচ্ছে টাকার সঙ্গে তার আচরণ দিয়ে। আয়াতে কোনো অঙ্কের কথা নেই, কোনো ব্যবসার কথাও নেই। আসল ভার পড়েছে সেই কাজগুলোর ওপর, যা জমাতে গিয়ে সে করেনি: আল্লাহর হক, আত্মীয়ের হক বা কোনো নেক কাজে কিছুই বের হয়নি। কেউ দ্বিতীয় ক্রিয়াটির মানে করেন সোজা গোনা। কেউ বলেন বিপদের দিনের জন্য তৈরি রাখা, কেউ বলেন ওয়ারিশদের জন্য রেখে দেওয়া, কেউ বলেন পরিমাণ নিয়ে বড়াই। যে অর্থই ধরি, তার নজর আটকে থাকে স্তূপের ওপর। তাই নিজেকে জিজ্ঞেস করি: সবচেয়ে বেশি আমি কী গুনি, আর সেই গোনা আমাকে কী দিতে দেয়নি?",
+    "pointsEn": [
+      "What do I check or total most often in a day, and how often do I check what I owe from it?",
+      "When I picture hard times ahead, does that fear make me hold back what is due today?",
+      "Is there a relative whose tie I have let lapse while my savings grew?",
+      "Has what I own ever made me feel above someone, and has my tongue shown it?",
+      "If someone else counted my wealth tonight, what would they find had gone out for good?"
+    ],
+    "pointsBn": [
+      "দিনে সবচেয়ে বেশিবার আমি কোন হিসাবটা দেখি বা যোগ করি? আর তা থেকে আমার ওপর কী পাওনা, সেটা কতবার দেখি?",
+      "সামনের কঠিন দিনের কথা ভাবলে সেই ভয় কি আমাকে আজকের পাওনা আটকে রাখতে বলে?",
+      "সঞ্চয় বাড়তে বাড়তে কোনো আত্মীয়ের সঙ্গে সম্পর্ক কি আলগা হয়ে গেছে?",
+      "যা আমার আছে, তা কি কখনো আমাকে কারও চেয়ে বড় ভাবিয়েছে, আর আমার মুখের কথায় কি তা ধরা পড়েছে?",
+      "আজ রাতে অন্য কেউ যদি আমার সম্পদ গুনত, ভালো কাজে কতটুকু বের হয়েছে বলে সে দেখত?"
+    ],
+    "lessonEn": "Gathering wealth is not the fault this verse names; gathering and counting it while Allah's due and the good it could do go unpaid is.",
+    "lessonBn": "সম্পদ জমানো নিজে এ আয়াতের দোষ নয়। দোষ হলো জমিয়ে জমিয়ে গোনা, অথচ আল্লাহর হক আর এ সম্পদ দিয়ে যে ভালো হতে পারত, তা আদায় না করা।"
   }
 };
 
