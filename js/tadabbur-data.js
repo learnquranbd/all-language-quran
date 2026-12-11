@@ -58015,6 +58015,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "This ease was promised to the Prophet ﷺ; follow his way by taking the easier lawful path, making the good easy for others, and seeking ease toward good, not away from it.",
     "lessonBn": "এ সহজের প্রতিশ্রুতি ছিল নবী ﷺ-এর জন্য। তাঁর পথ ধরুন: দুটি হালালের মধ্যে সহজটা নিন, অন্যের জন্য ভালো কাজ সহজ করুন, আর এমন সহজ চান যা ভালোর দিকে নেয়, ভালো থেকে দূরে নয়।"
+  },
+  "87:12": {
+    "reflectionEn": "The surah has just told the Prophet ﷺ to remind, and said that some listeners take the reminder while the most wretched step around it. This verse names that listener by one thing only: the place where his stepping around ends, the greatest Fire. No family, wealth or past is given, only a destination. The word greatest implies a lesser fire, and the one I light at home belongs to that smaller order. A reminder rarely comes as thunder. It comes as a verse heard in passing, a friend's honest word, a grave being filled. Stepping around it costs nothing at the time. The verse shows where the stepping leads, so that I listen while listening is still mine to choose.",
+    "reflectionBn": "সূরাটি এইমাত্র নবী ﷺ-কে উপদেশ দিতে বলেছে। বলেছে, কেউ কেউ উপদেশ গ্রহণ করবে, আর চরম হতভাগা তা এড়িয়ে পাশ কাটিয়ে যাবে। এ আয়াত সেই শ্রোতাকে চেনায় একটিমাত্র জিনিস দিয়ে: তার পাশ কাটানো শেষে কোথায় গিয়ে থামে। সেই জায়গা হলো সবচেয়ে বড় আগুন। তার বংশ, সম্পদ বা অতীতের কথা নেই, আছে শুধু শেষ ঠিকানা। সবচেয়ে বড় বললেই বোঝা যায় ছোট আগুনও আছে। ঘরে আমি যে আগুন জ্বালাই, সেটা সেই ছোটদের দলে। উপদেশ সাধারণত বজ্রপাতের মতো আসে না। আসে পথে শোনা একটা আয়াত হয়ে, বন্ধুর একটা সৎ কথা হয়ে, কিংবা কবরে মাটি পড়ার শব্দ হয়ে। পাশ কাটাতে তখন কিছুই খরচ হয় না। আয়াতটি দেখিয়ে দেয় এই পাশ কাটানো কোথায় নিয়ে যায়, যাতে শোনার সুযোগ হাতে থাকতেই আমি শুনি।",
+    "pointsEn": [
+      "When a reminder last reached me, did I take it in, or find a quiet way around it without ever seeming to refuse?",
+      "If this Fire is called the greatest, what should the small fire I cook with say to me each day?",
+      "Which reminder do I step around most often: the Qur'an's, a person close to me, or my own conscience?",
+      "If I were known only by where my present habits lead, what would that name be today?",
+      "When I remind others, do I leave the same reminder unread in myself?"
+    ],
+    "pointsBn": [
+      "শেষবার যখন কোনো উপদেশ আমার কাছে পৌঁছেছিল, আমি কি তা গ্রহণ করেছিলাম? নাকি মুখে না বলেও চুপচাপ পাশ কাটানোর পথ খুঁজে নিয়েছিলাম?",
+      "এই আগুনকে যদি সবচেয়ে বড় বলা হয়, তবে রান্নার যে ছোট আগুন রোজ জ্বালাই, তা আমাকে কী বলে?",
+      "কোন উপদেশ আমি সবচেয়ে বেশি এড়িয়ে যাই: কুরআনের, কাছের মানুষের, নাকি নিজের বিবেকের?",
+      "আমার এখনকার অভ্যাসগুলো যেখানে নিয়ে যাচ্ছে, শুধু সেটা দিয়েই যদি আমাকে চেনা হতো, আজ আমার নাম কী হতো?",
+      "অন্যকে উপদেশ দেওয়ার সময় সেই একই উপদেশ কি আমি নিজের বেলায় না পড়েই রেখে দিই?"
+    ],
+    "lessonEn": "Do not step around a reminder: the one who avoids it is named by the greatest Fire, so take it in while turning back is still yours to choose.",
+    "lessonBn": "উপদেশ এড়িয়ে পাশ কাটাবেন না। যে তা এড়িয়ে যায়, তাকে চেনানো হয়েছে সবচেয়ে বড় আগুন দিয়ে। তাই ফিরে আসার সুযোগ হাতে থাকতেই উপদেশ গ্রহণ করুন।"
   }
 };
 

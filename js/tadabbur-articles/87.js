@@ -923,6 +923,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "87:12": {
+    "sections": [
+      {
+        "h": {
+          "en": "Named by Where He Ends",
+          "bn": "শেষ ঠিকানাই যার পরিচয়"
+        },
+        "p": [
+          {
+            "en": "Alladhi yasla an-nara al-kubra: the one who will burn in the greatest Fire. The verse is four Arabic words, and it does not stand as a sentence on its own. It opens with alladhi, the one who, and so it reaches back to the last word of 87:11, al-ashqa, the most wretched, who steps around the reminder. As-Sa'di reads the two verses as one statement. As for those who do not benefit, he writes, Allah mentioned them with His words, and he quotes 87:11 and 87:12 together without a break.",
+            "bn": "আল্লাযী ইয়াসলান নারাল কুবরা: যে সবচেয়ে বড় আগুনে প্রবেশ করে দগ্ধ হবে। আয়াতটি আরবিতে চারটি শব্দের, আর একা দাঁড়ানো পূর্ণ বাক্য নয়। শুরু হয়েছে আল্লাযী দিয়ে, মানে যে। তাই এটি পেছনে ফিরে ধরে ৮৭:১১ আয়াতের শেষ শব্দটিকে: আল-আশকা, চরম হতভাগা, যে উপদেশ এড়িয়ে পাশ কাটায়। সা'দী দুটি আয়াতকে একটিই বক্তব্য হিসেবে পড়েন। তিনি লেখেন, যারা উপকৃত হয় না, আল্লাহ তাদের কথা বলেছেন এই বাণীতে। তারপর ৮৭:১১ ও ৮৭:১২ তিনি কোনো বিরতি ছাড়াই একসঙ্গে উদ্ধৃত করেন।"
+          },
+          {
+            "en": "The order of the passage shapes how this verse is heard. In 87:9 the Prophet ﷺ is told to remind, and 87:10 says that the one who fears will take the reminder. Then comes the one who avoids it, and this verse gives him no name, no tribe and no history. He is marked by a single thing, the place where his avoiding ends. The surah describes him the way a road is described by its last stop, and leaves the rest of his life unsaid.",
+            "bn": "অনুচ্ছেদটির ক্রমই ঠিক করে দেয় আয়াতটি কীভাবে কানে আসবে। ৮৭:৯ আয়াতে নবী ﷺ-কে উপদেশ দিতে বলা হয়েছে। ৮৭:১০ বলছে, যে ভয় করে সে উপদেশ গ্রহণ করবে। এরপর আসে সেই লোক, যে তা এড়িয়ে চলে। এ আয়াত তার নাম বলে না, গোত্র বলে না, অতীতও বলে না। তাকে চেনানো হয় একটিমাত্র জিনিস দিয়ে: তার এড়িয়ে চলা শেষে কোথায় গিয়ে ঠেকে। পথের পরিচয় যেমন দেওয়া হয় শেষ গন্তব্য দিয়ে, সূরাটি তাকেও তেমনি চেনায়। তার জীবনের বাকি সব কথা না বলাই থেকে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "To Arrive, Enter and Suffer",
+          "bn": "পৌঁছানো, ঢোকা, সয়ে যাওয়া"
+        },
+        "p": [
+          {
+            "en": "The verb is yasla, from the root s-l-y, and the commentators fetched for this verse explain it with different words. At-Tabari glosses it with yarid: the one who comes to the fire of Jahannam, who arrives at it. Al-Muyassar uses two verbs where the Qur'an has one. He will enter, sa-yadkhulu, the immense fire of Jahannam, and he will suffer its heat, yuqasi harraha. The English rendering used in this app keeps both halves by adding a bracket: who will enter and burn.",
+            "bn": "ক্রিয়াটি ইয়াসলা, স-ল-য় ধাতু থেকে। এ আয়াতের জন্য যে তাফসীরগুলো পড়া হয়েছে, সেগুলো একে ব্যাখ্যা করে ভিন্ন ভিন্ন শব্দে। তাবারী এর অর্থ দেন ইয়ারিদ: যে জাহান্নামের আগুনে এসে পৌঁছায়, সেখানে গিয়ে নামে। কুরআনে যেখানে একটি ক্রিয়া, মুয়াসসার সেখানে দুটি ক্রিয়া ব্যবহার করেন। সে জাহান্নামের বিশাল আগুনে ঢুকবে, সায়াদখুলু, আর তার উত্তাপ সয়ে যাবে, ইউকাসী হাররাহা। এই অ্যাপের ইংরেজি অনুবাদ বন্ধনী যোগ করে দুটো দিকই ধরে রেখেছে: যে প্রবেশ করবে এবং দগ্ধ হবে।"
+          },
+          {
+            "en": "The same verb meets the same word in another surah. In 92:15 the Qur'an says la yaslaha illa al-ashqa, none will burn in it except the most wretched, and there too the next verse opens with alladhi. The commentators' notes on that pair, and on who al-ashqa is there, are set out under 92:14. The verb returns in 84:12, wa yasla sa'ira, and he will burn in a blaze, and in 88:4, tasla naran hamiya, they will burn in a fire intensely hot. Each time it names a person and a fire together.",
+            "bn": "একই ক্রিয়া আরেক সূরায় একই শব্দের সঙ্গে দেখা দেয়। ৯২:১৫ আয়াতে কুরআন বলে, লা ইয়াসলাহা ইল্লাল আশকা: চরম হতভাগা ছাড়া কেউ তাতে প্রবেশ করবে না। সেখানেও পরের আয়াত শুরু হয় আল্লাযী দিয়ে। ওই জোড়া নিয়ে, আর সেখানে আল-আশকা কে, তা নিয়ে তাফসীরকারদের আলোচনা আছে ৯২:১৪ আয়াতের লেখায়। ক্রিয়াটি আবার আসে ৮৪:১২ আয়াতে: ওয়া ইয়াসলা সাঈরা, আর সে জ্বলন্ত আগুনে প্রবেশ করবে। আসে ৮৮:৪ আয়াতেও: তাসলা নারান হামিয়া, তারা প্রবেশ করবে প্রচণ্ড উত্তপ্ত আগুনে। প্রতিবারই ক্রিয়াটি একজন মানুষ আর একটি আগুনকে একসঙ্গে উচ্চারণ করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Greater, by Which Measure?",
+          "bn": "বড়, কিন্তু কিসের মাপে?"
+        },
+        "p": [
+          {
+            "en": "Al-kubra is the feminine form of akbar, greater or greatest, agreeing with nar, fire, which is feminine in Arabic. A word of comparison invites a question: greater than what? The verse does not say, and the commentators supply the answer in different ways. At-Tabari answers from the Fire itself. It is the fire of Jahannam, he writes, and it is the greatest fire, and by the greatest he means it for the severity of its heat and pain. On his reading the word measures what the Fire does to the person inside it.",
+            "bn": "আল-কুবরা হলো আকবার শব্দের স্ত্রীলিঙ্গ রূপ, যার অর্থ বড় বা সবচেয়ে বড়। আরবিতে নার, অর্থাৎ আগুন, স্ত্রীলিঙ্গ, তাই বিশেষণও সেই রূপ নিয়েছে। তুলনার শব্দ শুনলেই প্রশ্ন জাগে: কিসের চেয়ে বড়? আয়াত তা বলে না। তাফসীরকারেরা উত্তরটা দেন ভিন্ন ভিন্ন পথে। তাবারী উত্তর খোঁজেন আগুনের ভেতরেই। তিনি লেখেন, এটি জাহান্নামের আগুন, আর এটিই সবচেয়ে বড় আগুন। সবচেয়ে বড় বলতে তিনি বোঝান এর উত্তাপ ও যন্ত্রণার তীব্রতা। তাঁর পাঠে শব্দটি মাপছে, ভেতরে যে আছে তার উপর আগুন কী করে।"
+          },
+          {
+            "en": "Al-Baghawi glosses al-kubra with two adjectives, al-'azima wa-l-fazi'a, the immense and the dreadful, and then gives a reason that names the comparison outright: because it is greater and fiercer in heat than the fire of this world. Al-Muyassar renders the phrase as the immense fire of Jahannam, with no comparison stated. Al-Qurtubi's note opens with a single word, al-'uzma, the immense, in a sentence he closes with al-Farra's name. So far the glosses agree that the word speaks of size and severity. They part ways when they come to name the smaller term.",
+            "bn": "বাগাভী আল-কুবরার অর্থ দেন দুটি বিশেষণে: আল-আযীমা ওয়াল-ফাযীআ, বিশাল ও ভয়ংকর। তারপর একটা কারণ দেন, যাতে তুলনাটা সরাসরি নাম ধরে আসে: কারণ এটি দুনিয়ার আগুনের চেয়ে বড় এবং উত্তাপে বেশি প্রচণ্ড। মুয়াসসার শব্দবন্ধটি লেখেন জাহান্নামের বিশাল আগুন হিসেবে, কোনো তুলনা না টেনে। কুরতুবীর আলোচনা শুরু হয় একটিমাত্র শব্দে: আল-উযমা, বিশাল। যে বাক্যে শব্দটি আছে, তার শেষে তিনি ফাররার নাম দেন। এ পর্যন্ত সবাই একমত যে শব্দটি আকার আর তীব্রতার কথা বলছে। পথ আলাদা হয় তখন, যখন তুলনার ছোট দিকটার নাম বলতে হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Deeper Layer or Lesser Fire",
+          "bn": "গভীর স্তর, নাকি ছোট আগুন"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi then sets two answers side by side. The first is the rest of that sentence, which he credits to al-Farra': the greatest fire is the lowest of the layers of the Fire, as-sufla min atbaq an-nar. On this reading the comparison runs inside the Fire. It has layers, and the layer named here is the lowest of them, so al-kubra ranks a part of the Fire against the other parts. Al-Qurtubi gives this with al-Farra's name on it and adds no argument of his own for or against it.",
+            "bn": "এরপর কুরতুবী দুটি উত্তর পাশাপাশি রাখেন। প্রথমটি ওই বাক্যেরই বাকি অংশ, যা তিনি ফাররার নামে দেন: সবচেয়ে বড় আগুন হলো জাহান্নামের স্তরগুলোর মধ্যে সবচেয়ে নিচেরটি, আস-সুফলা মিন আতবাকিন নার। এই পাঠে তুলনা চলে আগুনের ভেতরেই। আগুনের স্তর আছে, আর এখানে যার কথা বলা হচ্ছে সেটি সবার নিচের স্তর। তাই আল-কুবরা আগুনের এক অংশকে বাকি অংশের সঙ্গে মেপে দেখায়। কুরতুবী কথাটি ফাররার নামেই উল্লেখ করেন। এর পক্ষে বা বিপক্ষে নিজের কোনো যুক্তি যোগ করেন না।"
+          },
+          {
+            "en": "The second answer he relays from al-Hasan, and he notes that Yahya ibn Sallam said it too: the greater fire is the fire of Jahannam, and the lesser, as-sughra, is the fire of this world. Here the comparison runs between two worlds. Every fire a person has ever seen is the small one, and the verse names the other by setting it against what the listener already knows. Al-Baghawi's reason, quoted in the section above, sits close to this second answer, though he does not use the word sughra.",
+            "bn": "দ্বিতীয় উত্তরটি তিনি আনেন হাসান থেকে, আর জানান যে ইয়াহইয়া ইবন সাল্লামও একই কথা বলেছেন: বড় আগুন জাহান্নামের আগুন, আর ছোট আগুন, আস-সুগরা, দুনিয়ার আগুন। এখানে তুলনা চলে দুই জগতের মধ্যে। মানুষ জীবনে যত আগুন দেখেছে, সবই ওই ছোট আগুন। আয়াতটি অন্যটির পরিচয় দেয় শ্রোতার চেনা জিনিসের পাশে রেখে। আগের অংশে উদ্ধৃত বাগাভীর কারণটি এই দ্বিতীয় উত্তরের কাছাকাছি, যদিও তিনি সুগরা শব্দটি ব্যবহার করেননি।"
+          },
+          {
+            "en": "Al-Qurtubi does not choose between the two, and this article does not either. One reading measures the Fire against itself and speaks of depth. The other measures it against the hearth and the lamp and speaks of degree. Both keep the full weight of the word, and the verse can carry either one. What neither reading does is soften the warning. On both of them, the fire named here lies beyond anything the listener has met or can picture.",
+            "bn": "কুরতুবী দুটির কোনোটিকে বেছে নেন না, এ লেখাও নেয় না। একটি পাঠ আগুনকে মাপে আগুনেরই সঙ্গে, তাই কথা বলে গভীরতার। অন্যটি মাপে চুলা আর প্রদীপের আগুনের সঙ্গে, তাই কথা বলে মাত্রার। দুটিই শব্দটির পুরো ভার ধরে রাখে, আর আয়াত দুটোর যেকোনোটি বহন করতে পারে। কোনো পাঠই সতর্কবাণীকে হালকা করে না। দুই পাঠেই এখানে যে আগুনের কথা, শ্রোতা যা দেখেছে বা কল্পনা করতে পারে, তা তার সবকিছুর ঊর্ধ্বে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Hearth as a Reminder",
+          "bn": "চুলার আগুনও স্মারক"
+        },
+        "p": [
+          {
+            "en": "If the lesser fire is the fire of this world, the Qur'an has already said what that fire is for. In Surat al-Waqi'ah the listener is asked about the fire that you kindle (56:71), and then told: We have made it a reminder, tadhkira, and provision for the travellers (56:73). Tadhkira shares its root, dh-k-r, with adh-dhikra, the reminder, in 87:9, the very thing the most wretched steps around in 87:11. The link lies in the words themselves; no commentary fetched for this verse draws it, and it is offered here only as a reading.",
+            "bn": "ছোট আগুন যদি দুনিয়ার আগুন হয়, তবে সেই আগুন কিসের জন্য, কুরআন আগেই বলে রেখেছে। সূরা ওয়াকিআয় শ্রোতাকে জিজ্ঞেস করা হয় সেই আগুনের কথা, যা তোমরা জ্বালাও (৫৬:৭১)। তারপর বলা হয়: আমি তাকে বানিয়েছি তাযকিরা, এক স্মারক, আর মুসাফিরদের জন্য উপকারের জিনিস (৫৬:৭৩)। তাযকিরা শব্দের ধাতু য-ক-র, আর ৮৭:৯ আয়াতের আয-যিকরা, উপদেশ, এসেছে একই ধাতু থেকে। ৮৭:১১ আয়াতে চরম হতভাগা ঠিক এই উপদেশটাই এড়িয়ে যায়। যোগসূত্রটা শব্দের ভেতরেই আছে। এ আয়াতের জন্য পড়া কোনো তাফসীর তা টানেনি, তাই এখানে কেবল একটি পাঠ হিসেবেই রাখা হলো।"
+          },
+          {
+            "en": "A sound narration speaks to the same comparison, though no commentary fetched for this verse attaches it here. In al-Bukhari's Sahih (3265), Abu Hurayra reports the Prophet ﷺ saying that the fire people know is one part of seventy of the fire of Jahannam, and that each of the other parts is as hot as this one. Its full wording is quoted under 56:73. It is a general narration about the Fire, not an occasion of revelation for 87:12.",
+            "bn": "একটি সহীহ হাদীস এই তুলনার কথাই বলে, যদিও এ আয়াতের জন্য পড়া কোনো তাফসীর হাদীসটিকে এখানে যুক্ত করেনি। বুখারী তাঁর সহীহ গ্রন্থে (৩২৬৫) বর্ণনা করেছেন, আবু হুরায়রা (রাঃ) জানান যে নবী ﷺ বলেছেন, মানুষের চেনা আগুন জাহান্নামের আগুনের সত্তর ভাগের এক ভাগ, আর বাকি প্রতিটি ভাগই একই রকম উত্তপ্ত। হাদীসটির পূর্ণ ভাষ্য উদ্ধৃত আছে ৫৬:৭৩ আয়াতের লেখায়। এটি জাহান্নাম সম্পর্কে একটি সাধারণ হাদীস, ৮৭:১২ আয়াত নাযিলের উপলক্ষ নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rising Over the Hearts",
+          "bn": "হৃদয় পর্যন্ত যে আগুন"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di adds a single clause to the verse and nothing more. The greatest Fire, he says, is an-nar al-muqada allati tattali'u 'ala al-af'ida, the kindled fire that mounts up over the hearts. He does not number the verse he is borrowing, but the wording is that of 104:6 and 104:7, where the Fire is called the fire of Allah, kindled, which mounts directed at the hearts. As-Sa'di uses the phrase as a description of al-kubra and draws no further point from it in his note on this verse.",
+            "bn": "সা'দী আয়াতটির সঙ্গে একটিমাত্র বাক্যাংশ যোগ করেন, এর বেশি কিছু নয়। তিনি বলেন, সবচেয়ে বড় আগুন হলো আন-নারুল মূকাদা আল্লাতী তাত্তালিউ আলাল আফইদা: সেই প্রজ্বলিত আগুন, যা হৃদয়ের উপর চড়ে ওঠে। কোন আয়াত থেকে নিচ্ছেন, তিনি তার নম্বর দেন না। তবে শব্দগুলো ১০৪:৬ ও ১০৪:৭ আয়াতের, যেখানে আগুনকে বলা হয়েছে আল্লাহর প্রজ্বলিত আগুন, যা হৃদয় পর্যন্ত পৌঁছে যায়। সা'দী কথাটি আল-কুবরার বর্ণনা হিসেবেই ব্যবহার করেন। এ আয়াতের আলোচনায় এ থেকে আর কোনো সিদ্ধান্ত টানেন না।"
+          },
+          {
+            "en": "A reader may still notice where his chosen words land. The passage began with a reminder that some take in, and 87:10 placed that taking in the one who fears, which is a state of the heart. As-Sa'di describes the end of the other path with a fire that reaches the heart. This is an observation on the passage and not his stated argument, so it should be held lightly. It does suggest why the verse is set beside the command to remind: what is at stake in the hearing is a heart.",
+            "bn": "তবু পাঠক খেয়াল করতে পারেন, তাঁর বেছে নেওয়া শব্দগুলো কোথায় গিয়ে পড়ে। অনুচ্ছেদটি শুরু হয়েছিল এমন এক উপদেশ দিয়ে, যা কেউ কেউ গ্রহণ করে। ৮৭:১০ আয়াত সেই গ্রহণ করাকে রেখেছে ভয়কারীর কাছে, আর ভয় হৃদয়েরই অবস্থা। অন্য পথের শেষটা সা'দী বর্ণনা করেন এমন আগুন দিয়ে, যা হৃদয়ে পৌঁছায়। এটা অনুচ্ছেদ নিয়ে একটা পর্যবেক্ষণ, তাঁর বলা যুক্তি নয়, তাই একে হালকাভাবেই ধরা উচিত। তবু এ থেকে বোঝা যায়, আয়াতটি কেন উপদেশ দেওয়ার আদেশের পাশে বসানো। শোনার সময় যা বাজি থাকে, তা একটি হৃদয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Nearer Before the Greater",
+          "bn": "বড়টির আগে কাছেরটি"
+        },
+        "p": [
+          {
+            "en": "The Qur'an pairs a lesser and a greater in the same way elsewhere. In 32:21 Allah says He will surely make them taste the nearer punishment, al-'adhab al-adna, short of the greater punishment, al-'adhab al-akbar, that perhaps they will return. There the smaller comes first and carries a purpose: it is meant to turn people back before the larger arrives. The next surah, al-Ghashiyah, closes its own warning with the same word as well: Allah will punish him with the greatest punishment, al-'adhab al-akbar (88:24).",
+            "bn": "কুরআন অন্য জায়গাতেও এভাবে ছোট আর বড়কে জোড়া বাঁধে। ৩২:২১ আয়াতে আল্লাহ বলেন, বড় শাস্তি, আল-আযাবুল আকবার, আসার আগে তিনি তাদের অবশ্যই কাছের শাস্তি, আল-আযাবুল আদনা, আস্বাদন করাবেন, যাতে তারা ফিরে আসে। সেখানে ছোটটি আগে আসে, আর তার একটা উদ্দেশ্য আছে। বড়টি আসার আগেই মানুষকে ফিরিয়ে আনা। পরের সূরা গাশিয়াও নিজের সতর্কবাণী শেষ করে একই শব্দে: আল্লাহ তাকে দেবেন সবচেয়ে বড় শাস্তি, আল-আযাবুল আকবার (৮৮:২৪)।"
+          },
+          {
+            "en": "Read beside those verses, al-kubra here does not stand alone. Whatever the smaller fire is taken to be, it belongs to the time in which turning back is still possible, and the reminder of 87:9 is spoken inside that time. The greater fire is named so that the listener weighs the two while the choice is still open. This is drawn from the wording of the verses quoted, not from a commentator on 87:12, and it is offered as reflection rather than as tafsir.",
+            "bn": "ওই আয়াতগুলোর পাশে রেখে পড়লে এখানকার আল-কুবরা আর একা থাকে না। ছোট আগুন বলতে যা-ই বোঝানো হোক, তা সেই সময়ের জিনিস, যখন ফিরে আসা এখনো সম্ভব। ৮৭:৯ আয়াতের উপদেশও শোনানো হচ্ছে ঠিক সেই সময়ের ভেতরে। বড় আগুনের নাম নেওয়া হয়েছে, যাতে সিদ্ধান্তের দরজা খোলা থাকতেই শ্রোতা দুটিকে মেপে দেখে। কথাটা উদ্ধৃত আয়াতগুলোর শব্দ থেকে নেওয়া, ৮৭:১২ আয়াতের কোনো তাফসীরকারের কাছ থেকে নয়। তাই এটি তাফসীর হিসেবে নয়, চিন্তার খোরাক হিসেবে রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Then, Neither Death Nor Life",
+          "bn": "তারপর, না মৃত্যু না জীবন"
+        },
+        "p": [
+          {
+            "en": "The burning is not the end of the description. The next verse opens with thumma, then: he will neither die in it nor live (87:13). The same words, la yamutu fiha wa la yahya, close 20:74, said of whoever comes to his Lord as a criminal. Al-Muyassar explains our verse and the next in one line: he will enter the immense fire of Jahannam and suffer its heat, then not die in it and find rest, nor live a life that benefits him. Ibn Kathir's note, filed under 87:13, says the same in nearly the same words.",
+            "bn": "দগ্ধ হওয়াতেই বর্ণনা শেষ হয় না। পরের আয়াত শুরু হয় সুম্মা দিয়ে, মানে তারপর: সে সেখানে মরবেও না, বাঁচবেও না (৮৭:১৩)। এই একই শব্দ, লা ইয়ামূতু ফীহা ওয়া লা ইয়াহইয়া, ২০:৭৪ আয়াতের শেষেও আছে, যে অপরাধী হয়ে রবের কাছে আসে তার সম্পর্কে। মুয়াসসার আমাদের আয়াত আর পরেরটি এক বাক্যে ব্যাখ্যা করেন: সে জাহান্নামের বিশাল আগুনে ঢুকবে আর তার উত্তাপ সইবে। তারপর সেখানে মরে বিশ্রামও পাবে না, আবার এমন জীবনও পাবে না যা তার উপকারে আসে। ইবন কাসীরের আলোচনা রাখা আছে ৮৭:১৩ আয়াতের নিচে, আর তিনিও প্রায় একই শব্দে একই কথা বলেন।"
+          },
+          {
+            "en": "No commentary fetched for this verse attaches a hadith to 87:12 itself. Ibn Kathir's narrations come under 87:13. From Imam Ahmad, in a wording that Muslim also records (185), Abu Sa'id al-Khudri reports the Prophet ﷺ speaking of the people of the Fire who are its own people, and of others whom it touches for their sins and who are later brought out by intercession. That narration explains the words neither die nor live, so it belongs with the next verse, and this article leaves it there.",
+            "bn": "এ আয়াতের জন্য পড়া কোনো তাফসীর খোদ ৮৭:১২ আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেনি। ইবন কাসীরের বর্ণনাগুলো এসেছে ৮৭:১৩ আয়াতের নিচে। ইমাম আহমাদ থেকে, আর এমন শব্দে যা মুসলিমও বর্ণনা করেছেন (১৮৫), আবু সাঈদ খুদরী (রাঃ) জানান, নবী ﷺ জাহান্নামের সেই অধিবাসীদের কথা বলেছেন যারা সেখানকারই লোক। আর বলেছেন আরেক দলের কথা, গুনাহের কারণে আগুন যাদের স্পর্শ করবে, পরে শাফাআতের মাধ্যমে যাদের বের করে আনা হবে। হাদীসটি না মরা আর না বাঁচার কথার ব্যাখ্যা দেয়। তাই এর জায়গা পরের আয়াতে, আর এ লেখা একে সেখানেই রেখে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Describing a Path, Naming No One",
+          "bn": "পথের বর্ণনা, কারও নাম নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes the one who avoids the reminder by the place where he ends, and it gives no name. It licenses nothing against any living person or community. No reader is given the right to point at a neighbour, a relative or a group and call them al-ashqa, the one who will burn in the greatest Fire. The verse speaks of where a path ends; it does not tell anyone listening who is walking that path to its end, and it names no one.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। যে উপদেশ এড়িয়ে চলে, আয়াতটি তার বর্ণনা দেয় তার শেষ ঠিকানা দিয়ে, কোনো নাম দেয় না। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। প্রতিবেশী, আত্মীয় বা কোনো দলের দিকে আঙুল তুলে তাকে আল-আশকা বলার, সবচেয়ে বড় আগুনে দগ্ধ হবে বলে দেওয়ার অধিকার কোনো পাঠককে দেওয়া হয়নি। আয়াতটি বলে একটা পথ কোথায় গিয়ে শেষ হয়। কে সেই পথ ধরে শেষ পর্যন্ত যাবে, তা কোনো শ্রোতাকে জানায় না, কারও নামও নেয় না।"
+          },
+          {
+            "en": "What the verse does give is a direction for the one listening. It sits inside a passage about how a reminder is received, and the first person a reminder reaches is the one who hears it. So the question it leaves is not who else will burn. It is what I will do with the next reminder that comes to me, whether in a verse, a sermon or a friend's honest word: take it in, or step around it as though nothing had been said.",
+            "bn": "আয়াতটি যা দেয়, তা শ্রোতার জন্য একটা দিকনির্দেশ। উপদেশ কীভাবে গ্রহণ করা হয়, এমন এক অনুচ্ছেদের ভেতরে আয়াতটির জায়গা। আর উপদেশ সবার আগে পৌঁছায় তার কাছে, যে তা শোনে। তাই প্রশ্নটা এই নয় যে আর কে দগ্ধ হবে। প্রশ্ন হলো, পরের উপদেশ যখন আমার কাছে আসবে, কোনো আয়াতে, কোনো খুতবায়, কিংবা বন্ধুর সৎ কথায়, তখন আমি কী করব। তা গ্রহণ করব, নাকি এমনভাবে পাশ কাটিয়ে যাব, যেন কিছুই বলা হয়নি।"
+          }
+        ]
+      }
+    ]
+  },
   "87:14-17": {
     "sections": [
       {
