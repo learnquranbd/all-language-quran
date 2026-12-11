@@ -1519,6 +1519,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "48:20": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Address Turns to You",
+          "bn": "এবার সরাসরি তোমাদের বলা"
+        },
+        "p": [
+          {
+            "en": "Wa'adakumu llahu maghanima kathiratan ta'khudhunaha: Allah has promised you many spoils that you will take. The verses before spoke in the third person of the believers who pledged under the tree, and of spoils they would take. Here the address turns to you. At-Tabari names who is spoken to: the people of the Pledge of Ridwan. The verse has eighteen Arabic words and five movements: a promise, a hastening, a restraint, a sign and a guiding. The first three drew several readings; the last two say why they happened.",
+            "bn": "ওয়া'আদাকুমুল্লাহু মাগানিমা কাসীরাতান তা'খুযূনাহা: আল্লাহ তোমাদের বহু গনীমতের ওয়াদা দিয়েছেন, যা তোমরা লাভ করবে। আগের আয়াতগুলোতে গাছের নিচে বায়'আতকারী মু'মিনদের কথা এসেছিল 'তারা' বলে, আর গনীমতের কথাও: 'যা তারা লাভ করবে'। এখানে কথা ঘুরে সরাসরি 'তোমাদের' দিকে আসে। তাবারী জানিয়ে দেন কাদের বলা হচ্ছে: বায়'আতুর রিদওয়ানের লোকদের। আরবিতে আয়াতটি আঠারো শব্দের, আর তাতে পাঁচটি ধাপ: ওয়াদা, আগেভাগে দেওয়া, হাত থামানো, নিদর্শন আর পথ দেখানো। প্রথম তিনটি নিয়ে নানা ব্যাখ্যা এসেছে। শেষ দুটি বলে দেয়, সেগুলো কেন ঘটল।"
+          },
+          {
+            "en": "Al-Baghawi gives the setting. When the Messenger of Allah ﷺ came back from al-Hudaybiya, he stayed in Madina for the rest of Dhu l-Hijja and part of Muharram, then set out in the remainder of Muharram, in the year seven, for Khaybar. At-Tabari ties what was hastened to the journey itself: it was their reward for the march they made with the Prophet ﷺ towards Makka, and for the sincere intention Allah knew in them when they pledged him not to flee. The verse tells them their march was not wasted.",
+            "bn": "প্রেক্ষাপট দেন বাগাভী। হুদায়বিয়া থেকে ফিরে রাসূলুল্লাহ ﷺ যিলহজ্জের বাকি দিনগুলো আর মুহাররমের কিছু অংশ মদীনায় কাটান। তারপর ৭ হিজরীর মুহাররমের শেষভাগে খায়বারের দিকে রওনা হন। তাবারী আগেভাগে দেওয়া জিনিসটিকে সেই সফরের সঙ্গেই জুড়ে দেন। নবী ﷺ-এর সঙ্গে মক্কার দিকে তাঁরা যে পথ হেঁটেছিলেন, এ ছিল তারই প্রতিদান। আর প্রতিদান ছিল সেই খাঁটি নিয়তের, যা আল্লাহ তাঁদের মধ্যে জানতেন, যখন তাঁরা পালিয়ে না যাওয়ার শর্তে তাঁর হাতে বায়'আত করেছিলেন। আয়াতটি তাঁদের জানিয়ে দেয়, সেই পথচলা বৃথা যায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Many Spoils, but Which?",
+          "bn": "বহু গনীমত, কিন্তু কোনগুলো?"
+        },
+        "p": [
+          {
+            "en": "The commentators read the promised spoils in three ways. The widest comes from Mujahid, through at-Tabari's chain: the many spoils they were promised are those they go on taking to this day. Al-Qurtubi gives it from Ibn 'Abbas and Mujahid together: the spoils that will come until the Day of Resurrection. As-Sa'di says it takes in every spoil the Muslims win until that Day, and al-Baghawi speaks of the conquests to be opened for them until then. Al-Muyassar adds a phrase of patience: spoils you will take in their times, the times Allah has set for you.",
+            "bn": "প্রতিশ্রুত গনীমত নিয়ে তাফসীরকারদের তিনটি পাঠ আছে। সবচেয়ে প্রশস্ত পাঠটি মুজাহিদের, তাবারী নিজের সনদে তা এনেছেন: যে বহু গনীমতের ওয়াদা তাঁদের দেওয়া হয়েছিল, তা হলো আজ পর্যন্ত তাঁরা যা লাভ করে চলেছেন। কুরতুবী একে ইবন আব্বাস ও মুজাহিদ দুজনের কথা হিসেবে আনেন: কিয়ামত পর্যন্ত যত গনীমত আসবে। সা'দী বলেন, কিয়ামত পর্যন্ত মুসলমানরা যত গনীমত পাবে, সবই এর আওতায়। বাগাভী বলেন সেই সব বিজয়ের কথা, যা তখন পর্যন্ত তাঁদের হাতে খুলবে। মুয়াসসার ধৈর্যের একটি কথা যোগ করে: গনীমত তোমরা পাবে নিজ নিজ সময়ে, যে সময় আল্লাহ তোমাদের জন্য ঠিক করে রেখেছেন।"
+          },
+          {
+            "en": "The narrowest reading is Ibn Zayd's, again in at-Tabari: it means the day of Khaybar, and he adds, my father used to say so. At-Tabari then notes what Mujahid's reading does to the link with the verse before. On that view, the spoils here may be the very spoils promised in 48:19. Or they may be different: the first Khaybar's, the second those of all the other idolaters. He leaves both open under Mujahid's view before giving his own.",
+            "bn": "সবচেয়ে সংকীর্ণ পাঠটি ইবন যায়দের, এটিও তাবারীতে: এর মানে খায়বারের দিন। সঙ্গে তিনি বলেন, আমার বাবাও এ কথাই বলতেন। এরপর তাবারী দেখান, মুজাহিদের পাঠে আগের আয়াতের সঙ্গে সম্পর্কটা কেমন দাঁড়ায়। সে মতে এখানকার গনীমত হতে পারে ৪৮:১৯ আয়াতে প্রতিশ্রুত সেই গনীমতই। আবার আলাদাও হতে পারে: প্রথমটি খায়বারের গনীমত, দ্বিতীয়টি বাকি সব মুশরিকের কাছ থেকে পাওয়া গনীমত। মুজাহিদের মতের ভেতরে দুটো সম্ভাবনাই তিনি খোলা রাখেন, তারপর নিজের মত দেন।"
+          },
+          {
+            "en": "His own answer is a third. The many spoils promised are all those Allah gave them after Khaybar, such as the spoils of Hawazin, of Ghatafan, of Persia and of Rome. His reason is plain: Allah says He hastened this one for them, and what was hastened is, beyond doubt, not the same as what was not. Ma'arif al-Qur'an reads it in a similar way, of the conquests that followed Khaybar in Arabia and the neighbouring lands, and calls the verse a prophecy of victories after it, with spoils until the end of the world.",
+            "bn": "তাবারীর নিজের জবাব তৃতীয় একটি। প্রতিশ্রুত বহু গনীমত হলো খায়বারের পরে আল্লাহ তাঁদের যত গনীমত দিয়েছেন, সেগুলো, যেমন হাওয়াযিন, গাতাফান, পারস্য ও রোমের গনীমত। তাঁর যুক্তি সোজা। আল্লাহ বলছেন, এটি তিনি তাঁদের আগেভাগে দিলেন। আর যা আগেভাগে দেওয়া হলো, তা নিঃসন্দেহে সেই জিনিস নয় যা আগেভাগে দেওয়া হয়নি। মাআরিফুল কুরআনের পাঠও কাছাকাছি। খায়বারের পরে আরব ও আশপাশের দেশে যত বিজয় এসেছে, এ তারই কথা। মাআরিফ আয়াতটিকে বলে এক ভবিষ্যদ্বাণী: খায়বারের পর আরও বিজয় আসবে, আর গনীমত আসতে থাকবে দুনিয়ার শেষ পর্যন্ত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hastened: Khaybar or the Truce?",
+          "bn": "আগেভাগে কী এল: খায়বার, না সন্ধি?"
+        },
+        "p": [
+          {
+            "en": "Fa-'ajjala lakum hadhihi: and He hastened this for you. Most of the commentators fetched name Khaybar. At-Tabari brings it from Mujahid, He hastened Khaybar for you, and from Qatada, and that is Khaybar. Ibn Kathir and al-Qurtubi give it from Mujahid, and al-Baghawi, as-Sa'di and al-Muyassar say Khaybar as well. The other reading is Ibn 'Abbas's, through al-'Awfi: it means the truce, the peace made between the Messenger of Allah ﷺ and Quraysh. At-Tabari, Ibn Kathir and al-Qurtubi all record it.",
+            "bn": "ফা'আজ্জালা লাকুম হাযিহী: আর এটি তিনি তোমাদের আগেভাগে দিলেন। যেসব তাফসীর দেখা হয়েছে, তার বেশির ভাগ বলে খায়বার। তাবারী এটি আনেন মুজাহিদ থেকে, 'তিনি তোমাদের খায়বার আগেভাগে দিলেন', আর কাতাদা থেকে, 'আর সেটি খায়বার'। ইবন কাসীর ও কুরতুবী মুজাহিদের সূত্রে একই কথা দেন। বাগাভী, সা'দী ও মুয়াসসারও বলেন খায়বার। অন্য পাঠটি ইবন আব্বাসের, আওফীর সূত্রে: এর মানে সন্ধি, রাসূলুল্লাহ ﷺ ও কুরাইশের মধ্যে যে সন্ধি হয়েছিল। তাবারী, ইবন কাসীর ও কুরতুবী তিনজনই এটি লিপিবদ্ধ করেছেন।"
+          },
+          {
+            "en": "At-Tabari chooses Khaybar, and his reason comes from what happened: the Muslims took no spoil after al-Hudaybiya, and opened no conquest nearer to their pledge than Khaybar and its spoils. As-Sa'di draws a lesson from the word this: do not reckon Khaybar's spoil to be the whole, for much more will follow it. Ma'arif al-Qur'an adds that Allah reserved Khaybar's spoils for those who had been at al-Hudaybiya, while the later conquests' spoils were for all. That reservation, it says, is not stated outright in these verses; the Prophet ﷺ acted on unrecited revelation. 48:15 takes up those who wanted a share.",
+            "bn": "তাবারী খায়বারকেই বেছে নেন, আর তাঁর যুক্তি আসে ঘটে যাওয়া ঘটনা থেকে। হুদায়বিয়ার পর মুসলমানরা আর কোনো গনীমত পাননি, আর তাঁদের বায়'আতের সবচেয়ে কাছের বিজয় ছিল খায়বার ও তার গনীমত। সা'দী 'এটি' শব্দ থেকে একটি শিক্ষা টানেন: খায়বারের গনীমতকেই সবটা ভেবো না, এর পেছনে আরও অনেক আসছে। মাআরিফুল কুরআন যোগ করে, খায়বারের গনীমত আল্লাহ হুদায়বিয়ায় উপস্থিতদের জন্যই নির্দিষ্ট করেছিলেন, আর পরের বিজয়গুলোর গনীমত ছিল সবার জন্য। মাআরিফের ভাষায়, এই নির্দিষ্ট করার হুকুম এই আয়াতগুলোতে সরাসরি নেই। নবী ﷺ তা পালন করেছিলেন তিলাওয়াত হয় না এমন ওহীর ভিত্তিতে। অংশ চাইতে আসা লোকদের কথা আছে ৪৮:১৫ আয়াতে।"
+          },
+          {
+            "en": "Among the Khaybar reports al-Baghawi gathers under this verse is one he brings through al-Bukhari's own chain, and it stands in Sahih al-Bukhari (4242). 'Aisha said: When Khaibar was conquered, we said, \"Now we will eat our fill of dates!\" The report does not mention the verse, and none of the commentaries fetched attaches a hadith to the verse itself. What it shows is how the hastened part of the promise was received inside one household of Madina: as provision on the table.",
+            "bn": "এ আয়াতের অধীনে বাগাভী খায়বারের যেসব বর্ণনা জড়ো করেছেন, তার একটি তিনি এনেছেন বুখারীর নিজের সনদে, আর সেটি সহীহ বুখারীতে আছে (৪২৪২)। আয়েশা (রাঃ) বলেন: \"খায়বার যখন বিজিত হলো, আমরা বললাম, এবার আমরা পেট ভরে খেজুর খাব!\" (আমাদের অনুবাদ) বর্ণনাটিতে আয়াতের উল্লেখ নেই। দেখা তাফসীরগুলোর কোনোটিই আয়াতের সঙ্গে সরাসরি কোনো হাদীস জুড়ে দেয়নি। বর্ণনাটি শুধু দেখায়, ওয়াদার যে অংশ আগেভাগে এসেছিল, মদীনার এক ঘরে তা কীভাবে পৌঁছেছিল: ঘরের খাবার হয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Hands Were Stayed?",
+          "bn": "কাদের হাত থামানো হলো?"
+        },
+        "p": [
+          {
+            "en": "Wa-kaffa aydiya n-nasi 'ankum: and He held back people's hands from you. Which people? At-Tabari heads the first view: the Jews, whose hands Allah kept from the families of those who had gone with the Prophet ﷺ. He brings Qatada through two chains: from their homes and families in Madina, while they went to al-Hudaybiya and to Khaybar. At-Tabari prefers this, for a reason from the surah's own order. Allah's holding back the Makkans' hands is named later, in 48:24, so the restraint named here must be another.",
+            "bn": "ওয়া কাফ্ফা আইদিয়ান নাসি আনকুম: আর তিনি লোকদের হাত তোমাদের থেকে থামিয়ে রাখলেন। কোন লোক? তাবারী প্রথম মতের শিরোনাম দেন এভাবে: তারা ইহুদি, যাদের হাত আল্লাহ থামিয়ে রেখেছিলেন নবী ﷺ-এর সঙ্গে বেরিয়ে যাওয়া লোকদের পরিবার থেকে। কাতাদার কথা তিনি দুই সনদে আনেন: মদীনায় তাঁদের ঘরবাড়ি ও পরিবার থেকে, যখন তাঁরা হুদায়বিয়া ও খায়বারের পথে। তাবারী এ মতকেই অগ্রাধিকার দেন, আর কারণ খোঁজেন সূরার নিজের বিন্যাসে। মক্কাবাসীর হাত থামানোর কথা আল্লাহ পরে আলাদা করে বলেছেন, ৪৮:২৪ আয়াতে। তাই এখানকার হাত থামানো অন্য ঘটনা।"
+          },
+          {
+            "en": "Others read it of Quraysh. At-Tabari records, without names, those who said Allah held Quraysh back so that they could do no harm. Al-Qurtubi puts this first, the people of Makka, held back by the truce, and al-Baghawi gives it under qila, it is said. Al-Baghawi's own account differs again: when the Prophet ﷺ besieged Khaybar, clans of Banu Asad and Ghatafan meant to raid the Muslims' families in Madina, and Allah held back their hands by casting terror into their hearts. Al-Qurtubi has Ibn 'Abbas name 'Uyayna ibn Hisn al-Fazari and 'Awf ibn Malik, who came to help Khaybar and were turned back by the same terror.",
+            "bn": "অন্যরা একে কুরাইশের কথা বলে পড়েছেন। তাবারী নাম ছাড়াই তাঁদের মত লিখে রাখেন: আল্লাহ কুরাইশকে আটকে রেখেছিলেন, ফলে তারা কোনো ক্ষতি করতে পারেনি। কুরতুবী এটিকেই আগে আনেন: মক্কাবাসী, যাদের সন্ধির মাধ্যমে থামানো হয়েছিল। বাগাভী এটি দেন 'বলা হয়' বলে। বাগাভীর নিজের বর্ণনা আবার ভিন্ন। নবী ﷺ যখন খায়বার ঘেরাও করে রেখেছেন, বনূ আসাদ ও গাতাফানের কয়েকটি গোত্র মদীনায় মুসলমানদের পরিবারের উপর হামলা চালানোর মতলব করেছিল। আল্লাহ তাদের মনে ভয় ঢেলে দিয়ে তাদের হাত থামিয়ে দেন। কুরতুবী ইবন আব্বাসের সূত্রে নাম দেন উয়াইনা ইবন হিসন আল-ফাযারী ও আওফ ইবন মালিকের। তারা খায়বারকে সাহায্য করতে আসছিল, আর একই ভয় তাদের ফিরিয়ে দেয়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an applies the phrase to the unbelievers of Khaybar, and relays through Mazhari an account in which Ghatafan, Khaybar's allies, armed to defend them, then lost heart for fear their own homes would be attacked while they were away. Ibn Kathir does not choose a front. No harm your enemies had planned against you, of fighting and war, reached you, he says; and the hands of those you left behind were held back from your families and households. As-Sa'di only describes the enemy: people able to fight you and eager to, so their restraint was a blessing and a lightening, and calls for praise.",
+            "bn": "মাআরিফুল কুরআন কথাটিকে খায়বারের কাফিরদের উপর প্রয়োগ করে। সেই সঙ্গে মাযহারীর সূত্রে একটি বর্ণনা আনে: খায়বারের মিত্র গাতাফান তাদের রক্ষায় অস্ত্রশস্ত্র নিয়ে তৈরি হয়েছিল। পরে ভয় পেয়ে যায়, তারা না থাকলে নিজেদের ঘরবাড়িতেই হামলা হতে পারে, আর তাতেই তাদের সাহস ভেঙে যায়। ইবন কাসীর কোনো একটি দিক বেছে নেন না। তাঁর কথায়, শত্রুরা তোমাদের বিরুদ্ধে যুদ্ধ-লড়াইয়ের যে মতলব মনে পুষে রেখেছিল, তার কোনো অনিষ্ট তোমাদের ছুঁতে পারেনি। আর পেছনে ফেলে আসা লোকদের হাতও তোমাদের পরিবার-পরিজন থেকে থামিয়ে রাখা হয়েছিল। সা'দী শুধু শত্রুর বর্ণনা দেন: তারা লড়তে সক্ষম ছিল, লড়তে উদগ্রীবও। তাই তাদের থামিয়ে রাখা এক নিয়ামত, বোঝা হালকা করা, আর এর জন্য আল্লাহর প্রশংসা করা চাই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kept, Whether Present or Away",
+          "bn": "কাছে থাকুন বা দূরে, হেফাজতে"
+        },
+        "p": [
+          {
+            "en": "Wa-li-takuna ayatan li-l-mu'minin: and so that it may be a sign for the believers. At-Tabari makes the sign the holding back of hands from their families, so that the believers know Allah is the one who takes charge of guarding and keeping them, fi mashhadihim wa-maghibihim, when they are present and when they are away. Al-Baghawi uses almost the same words and adds a second thing the sign shows: the truthfulness of the Prophet ﷺ. Al-Qurtubi notes the 'and' before li-takuna: the Kufans count it as extra, the Basrans join it to an unstated clause, held back so that you give thanks.",
+            "bn": "ওয়া লিতাকূনা আয়াতান লিল মু'মিনীন: আর যাতে তা মু'মিনদের জন্য নিদর্শন হয়। তাবারীর কাছে নিদর্শনটি হলো পরিবারগুলো থেকে হাত থামিয়ে রাখা। এতে মু'মিনরা জানবেন, তাঁদের দেখাশোনা আর হেফাজতের ভার আল্লাহ নিজেই নিয়েছেন, ফী মাশহাদিহিম ওয়া মাগীবিহিম, তাঁরা কাছে থাকুন বা দূরে। বাগাভী প্রায় একই শব্দ ব্যবহার করেন, আর যোগ করেন নিদর্শনটি আরেকটি জিনিসও দেখায়: নবী ﷺ-এর সত্যবাদিতা। লিতাকূনা-র আগের 'ওয়া' নিয়ে কুরতুবী একটি কথা বলেন। কূফার ব্যাকরণবিদদের মতে এটি বাড়তি। বসরার ব্যাকরণবিদেরা একে জুড়ে দেন উহ্য এক বাক্যের সঙ্গে: হাত থামানো হলো যাতে তোমরা শোকর করো, আর যাতে তা নিদর্শন হয়।"
+          },
+          {
+            "en": "Al-Qurtubi lists three candidates for the 'it': the enemy's defeat and your safety; the holding back of their hands; or the spoil hastened to you, a sign of the Prophet's ﷺ truthfulness, since he had promised they would take it. As-Sa'di takes the spoil: proof that Allah's promise is true, and that the One who decreed this will decree more. Ibn Kathir reads a wider lesson. Allah guards and helps the believers against all their enemies though they are few. He knows how matters end, and the good lies in what He chooses for them even when it outwardly looks hateful, as 2:216 says.",
+            "bn": "'তা' বলতে কী, তার তিনটি সম্ভাবনা কুরতুবী সাজিয়ে দেন: শত্রুর পরাজয় আর তোমাদের নিরাপত্তা; তাদের হাত থামিয়ে রাখা; অথবা আগেভাগে পাওয়া গনীমত, যা নবী ﷺ-এর সত্যবাদিতার নিদর্শন, কেননা তিনি বলেছিলেন তাঁরা তা পাবেন। সা'দী গনীমতকেই ধরেন: এ প্রমাণ যে আল্লাহর ওয়াদা সত্য, আর যিনি এটি নির্ধারণ করেছেন, তিনি আরও নির্ধারণ করবেন। ইবন কাসীর আরও বড় একটি শিক্ষা পড়েন। মু'মিনরা সংখ্যায় কম হলেও আল্লাহ সব শত্রুর বিরুদ্ধে তাঁদের হেফাজত করেন, সাহায্য করেন। কোন কাজের পরিণাম কী, তিনিই জানেন। তিনি বান্দার জন্য যা বেছে নেন, কল্যাণ তাতেই, বাহ্যত তা অপছন্দের মনে হলেও। ২:২১৬ আয়াত এ কথাই বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Guided Further Along",
+          "bn": "পথে আরও এক ধাপ"
+        },
+        "p": [
+          {
+            "en": "Wa-yahdiyakum siratan mustaqima: and that He may guide you to a straight path. They were believers already, so what guidance is meant? At-Tabari answers with a clear road that has no bend in it: that you trust your Lord in all your affairs and rely on Him in each, so that He guards you as He guarded your persons, families and wealth on your march to Makka with the Messenger ﷺ. You have seen, he tells them, the effect of what Allah did for you when you trusted Him on this journey.",
+            "bn": "ওয়া ইয়াহদিয়াকুম সিরাতাম মুস্তাকীমা: আর যাতে তিনি তোমাদের সরল পথে চালান। তাঁরা তো আগে থেকেই মু'মিন ছিলেন, তাহলে কোন হেদায়েতের কথা? তাবারীর জবাব এক পরিষ্কার পথ, যাতে কোনো বাঁক নেই। সেটি হলো, তোমরা সব কাজে নিজের রবের উপর আস্থা রাখবে, প্রতিটি বিষয়ে তাঁর উপর ভরসা করবে। তাহলে তিনি তোমাদের হেফাজত করবেন, যেমন রাসূল ﷺ-এর সঙ্গে মক্কার পথে তোমাদের জান, পরিবার আর সম্পদ হেফাজত করেছেন। তাবারী তাঁদের মনে করিয়ে দেন: এই সফরে যখন তোমরা তাঁর উপর আস্থা রেখেছিলে, তখন আল্লাহ তোমাদের জন্য কী করলেন, তার ফল তো নিজের চোখেই দেখেছ।"
+          },
+          {
+            "en": "The others name the same gift in other words. Al-Qurtubi: He increases you in guidance, or keeps you firm on it. Al-Baghawi: He keeps you firm on Islam and adds to your insight and certainty, through the truce of al-Hudaybiya and the conquest of Khaybar. As-Sa'di: through the means He sets in your way, a straight path of knowledge, faith and deeds. Ibn Kathir ties it to obeying His command and following His Messenger ﷺ. Ma'arif al-Qur'an says it is a degree they had not yet reached: full reliance on Allah and stronger faith.",
+            "bn": "অন্যরা একই দানের কথা বলেন অন্য ভাষায়। কুরতুবী: তিনি তোমাদের হেদায়েত বাড়িয়ে দেবেন, অথবা তার উপর অটল রাখবেন। বাগাভী: হুদায়বিয়ার সন্ধি আর খায়বার বিজয়ের মধ্য দিয়ে তিনি তোমাদের ইসলামের উপর অটল রাখবেন, অন্তর্দৃষ্টি আর ইয়াকীন বাড়িয়ে দেবেন। সা'দী: তোমাদের পথে তিনি যেসব উপায় জুগিয়ে দেন, তার মাধ্যমে ইলম, ঈমান ও আমলের সরল পথ। ইবন কাসীর একে জুড়ে দেন তাঁর হুকুম মানা আর তাঁর রাসূল ﷺ-এর অনুসরণের সঙ্গে। মাআরিফুল কুরআন বলে, এ হলো হেদায়েতের এমন এক স্তর, যেখানে তাঁরা তখনো পৌঁছাননি: আল্লাহর উপর পুরো ভরসা, আর ঈমানের আরও শক্তি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Call to Prayer at Dawn",
+          "bn": "ভোরে আযান শোনা গেল না"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi opens his Khaybar narrative with a report from Anas ibn Malik through al-Bukhari's chain, found in Sahih al-Bukhari (610). Whenever the Prophet ﷺ led them against a people, Anas says, he waited for morning: if he heard the call to prayer he held back from them, and if not, he attacked. They reached Khaybar by night, and at dawn no call was heard. Its people came out with their baskets and spades, saw him, and cried out that Muhammad had come with his army; he declared Allah's greatness and said that Khaybar was ruined.",
+            "bn": "বাগাভী খায়বারের বিবরণ শুরু করেন আনাস ইবন মালিক (রাঃ)-এর একটি বর্ণনা দিয়ে, বুখারীর সনদে। এটি সহীহ বুখারীতে আছে (৬১০)। আনাস বলেন, নবী ﷺ তাঁদের নিয়ে কোনো জনপদে অভিযানে গেলে সকাল পর্যন্ত অপেক্ষা করতেন। আযান শুনলে তাদের উপর হামলা থেকে বিরত থাকতেন, না শুনলে হামলা করতেন। তাঁরা রাতে খায়বারে পৌঁছলেন, আর ভোরে কোনো আযান শোনা গেল না। সেখানকার লোকেরা ঝুড়ি আর কোদাল নিয়ে কাজে বেরিয়ে তাঁকে দেখে চিৎকার করে উঠল, মুহাম্মাদ তাঁর বাহিনী নিয়ে এসে গেছেন। তিনি আল্লাহর বড়ত্ব ঘোষণা করলেন আর বললেন, খায়বার ধ্বংস হলো।"
+          },
+          {
+            "en": "The word Anas uses for holding back, kaffa, is the verse's own verb. And this needs saying plainly. The verse describes what its text describes: the people of Khaybar, the clans of Asad and Ghatafan, and Quraysh, as they stood then, in one campaign of the Prophet's ﷺ lifetime. It licenses nothing against any living person or community, Jewish, Arab or any other, and no present-day conflict can be fitted into its words.",
+            "bn": "হামলা থেকে বিরত থাকার জন্য আনাস যে শব্দ ব্যবহার করেছেন, সেই কাফ্ফা-ই আয়াতের ক্রিয়া। আর একটি কথা সোজাসুজি বলা দরকার। আয়াতটি কেবল সেটুকুই বর্ণনা করে, যা তার শব্দে আছে: খায়বারের অধিবাসী, আসাদ ও গাতাফানের গোত্রগুলো, আর কুরাইশ, নবী ﷺ-এর জীবদ্দশার একটি অভিযানে তারা যে অবস্থায় ছিল। আজকের কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে, ইহুদি হোক, আরব হোক বা অন্য কেউ, এ আয়াত কোনো অনুমতি দেয় না। বর্তমানের কোনো সংঘাতও এর শব্দে বসিয়ে দেওয়া যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reading What Came Early",
+          "bn": "আগেভাগে পাওয়াকে চেনা"
+        },
+        "p": [
+          {
+            "en": "Two lessons remain. The first is about time. Allah promised much and gave part at once, and as-Sa'di's warning reaches beyond Khaybar: do not take the first portion for the whole. Al-Muyassar's phrase, in the times Allah has set, asks for patience with the rest, and 48:21 speaks of other gains not yet in their power. Whoever has received part of what he hopes for from Allah can read it as proof that the One who decreed this will decree more.",
+            "bn": "দুটি শিক্ষা বাকি থাকে। প্রথমটি সময় নিয়ে। আল্লাহ অনেক কিছুর ওয়াদা দিলেন, আর তার একটি অংশ সঙ্গে সঙ্গে দিয়ে দিলেন। সা'দীর সতর্কবাণী খায়বার ছাড়িয়েও খাটে: প্রথম অংশকে সবটা ভেবে বসবেন না। মুয়াসসারের কথা, 'আল্লাহর ঠিক করা সময়ে', বাকিটুকুর জন্য ধৈর্য চায়। ৪৮:২১ আয়াত এমন আরও প্রাপ্তির কথা বলে, যা তখনো তাঁদের হাতে আসেনি। আল্লাহর কাছে যা আশা করেন, তার কিছু অংশ যে পেয়েছে, সে একে প্রমাণ হিসেবে পড়তে পারে: যিনি এটি নির্ধারণ করেছেন, তিনি আরও নির্ধারণ করবেন।"
+          },
+          {
+            "en": "The second is about what we cannot watch. The men at Khaybar could not guard the families they had left in Madina, and at-Tabari reads the straight path as learning to trust Allah in every affair, because they had seen Him guard what they could not. A supplication in the verse's spirit, not a narrated one: O Allah, keep what I leave behind, show me what You have already hastened to me, and guide me to trust You in all my affairs.",
+            "bn": "দ্বিতীয়টি সেই সব নিয়ে, যা আমরা চোখে চোখে রাখতে পারি না। খায়বারে যাঁরা ছিলেন, মদীনায় রেখে আসা পরিবারকে তাঁরা পাহারা দিতে পারেননি। তাবারী সরল পথকে পড়েন সব কাজে আল্লাহর উপর আস্থা রাখতে শেখা হিসেবে, কেননা তাঁরা দেখেছিলেন, যা তাঁরা পাহারা দিতে পারেননি, আল্লাহ তা পাহারা দিয়েছেন। আয়াতের ভাব থেকে একটি দু'আ, কোনো বর্ণিত দু'আ নয়: হে আল্লাহ, যা পেছনে রেখে যাই তা আপনি হেফাজত করুন, যা আগেভাগে দিয়েছেন তা আমাকে চিনিয়ে দিন, আর সব কাজে আপনার উপর আস্থা রাখার পথ দেখান।"
+          }
+        ]
+      }
+    ]
+  },
   "48:22": {
     "sections": [
       {

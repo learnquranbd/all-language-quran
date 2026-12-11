@@ -54389,6 +54389,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Hear each warning while it is still only a warning, and never assume you are safer than those who were warned before you and refused.",
     "lessonBn": "সতর্কবাণী যতক্ষণ শুধু সতর্কবাণী, ততক্ষণই তা কানে তুলুন। আর কখনো ভাববেন না, আপনার আগে যারা সাবধানবাণী শুনেও মুখ ফিরিয়েছিল, তাদের চেয়ে আপনি বেশি নিরাপদ।"
+  },
+  "48:20": {
+    "reflectionEn": "They had set out for Makka and came home from al-Hudaybiya without reaching the House. Then the verse spoke to them: Allah has promised you many spoils, and He has hastened this one for you. What came first was a beginning, not the whole of the promise. And there was more than gain. While they were away, hands that could have reached them, or the families they had left behind, were held back, and that protection was meant to be read as a sign. The verse is a mirror for anyone counting what they lost. What has already been hastened to me, and have I noticed it? Do I trust the One who guarded what I could not watch?",
+    "reflectionBn": "তাঁরা বের হয়েছিলেন মক্কার পথে, অথচ কা'বা পর্যন্ত না পৌঁছেই হুদায়বিয়া থেকে ঘরে ফিরতে হলো। তখনই আয়াত তাঁদের বলল: আল্লাহ তোমাদের বহু গনীমতের ওয়াদা দিয়েছেন, আর এটি তিনি আগেভাগেই দিয়ে দিলেন। যা আগে এল, তা ওয়াদার সবটা নয়, শুরু মাত্র। শুধু প্রাপ্তির কথাও নয়। তাঁরা যখন দূরে, তখন যে হাত তাঁদের কিংবা ঘরে রেখে আসা পরিবারকে ছুঁতে পারত, সে হাত থামিয়ে রাখা হয়েছিল। সেই হেফাজতকে নিদর্শন হিসেবেই পড়ার কথা। যে মানুষ কেবল হারানোর হিসাব কষে, তার সামনে আয়াতটি এক আয়না। আমাকে যা আগেভাগে দেওয়া হয়েছে, তা কি আমার চোখে পড়েছে? যা আমি পাহারা দিতে পারিনি, তা যিনি পাহারা দিলেন, তাঁর উপর কি আমি ভরসা রাখি?",
+    "pointsEn": [
+      "What has been given to me early that I have been too busy counting my losses to notice?",
+      "Whom did I leave behind this week, at home or at work, and did I entrust their safety to Allah before I went?",
+      "When a promise of Allah's has so far come true only in part, do I read the part as proof or as a disappointment?",
+      "Which harm was held back from me lately that I never even saw coming?",
+      "Has a past protection deepened my trust, or did I forget it as soon as the danger passed?"
+    ],
+    "pointsBn": [
+      "আমাকে আগেভাগে কী দেওয়া হয়েছে, যা হারানোর হিসাব কষতে গিয়ে আমি খেয়ালই করিনি?",
+      "এ সপ্তাহে ঘরে বা কর্মস্থলে কাকে রেখে বেরিয়েছি? বের হওয়ার আগে তার হেফাজত কি আল্লাহর হাতে সঁপে দিয়েছিলাম?",
+      "আল্লাহর কোনো ওয়াদা এখন পর্যন্ত আংশিক পূরণ হয়েছে দেখলে আমি কি সেই অংশকে প্রমাণ হিসেবে দেখি, নাকি হতাশা হিসেবে?",
+      "সম্প্রতি কোন বিপদ আমার কাছ থেকে ফিরিয়ে রাখা হয়েছে, যা আসছে বলে আমি টেরই পাইনি?",
+      "অতীতের কোনো হেফাজত কি আমার ভরসা আরও গভীর করেছে, নাকি বিপদ কেটে যেতেই আমি তা ভুলে গেছি?"
+    ],
+    "lessonEn": "What Allah hastens is a pledge of what He has promised; read every protection as a sign, and let it teach you to trust Him with what you cannot guard.",
+    "lessonBn": "আল্লাহ যা আগেভাগে দেন, তা তাঁর বাকি ওয়াদার জামিন। প্রতিটি হেফাজতকে নিদর্শন হিসেবে পড়ুন, আর যা আপনি পাহারা দিতে পারেন না, তা তাঁর হাতে সঁপে দিতে শিখুন।"
   }
 };
 
