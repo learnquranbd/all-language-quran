@@ -599,6 +599,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "56:13": {
+    "sections": [
+      {
+        "h": {
+          "en": "Who Fills the Front Rank",
+          "bn": "সামনের সারিতে কারা"
+        },
+        "p": [
+          {
+            "en": "The forerunners have been named and called the ones brought near, in the Gardens of Bliss (56:10 to 56:12). Now the surah turns from where they will be to who they will be. Thullatun mina l-awwalin: a company from the first. The verse is three Arabic words, and it cannot be read alone, because the next one completes it: wa qalilun mina l-akhirin, and a few from the later. Together they say that this highest group is drawn unevenly from two sources.",
+            "bn": "অগ্রবর্তীদের নাম নেওয়া হয়েছে, তাদের বলা হয়েছে নৈকট্যপ্রাপ্ত, আর জানানো হয়েছে তারা থাকবে নি‘মাতে ভরা জান্নাতে (৫৬:১০ থেকে ৫৬:১২)। এবার সূরা বলছে তারা কারা হবে। সুল্লাতুম মিনাল আওয়ালীন: পূর্ববর্তীদের মধ্য থেকে একটি দল। আরবিতে মাত্র তিনটি শব্দ, তবে আয়াতটিকে একা পড়া যায় না। পরের আয়াত এসে কথাটা পূর্ণ করে: ওয়া কালীলুম মিনাল আখিরীন, আর পরবর্তীদের মধ্য থেকে অল্প কজন। দুই আয়াত মিলে জানায়, সবচেয়ে উঁচু এই দলটি দুই উৎস থেকে আসবে, তবে সমান হারে নয়।"
+          },
+          {
+            "en": "The surah uses the same pair of words again. Describing the people of the right, it says a company from the first and a company from the later (56:39 and 56:40), with no few in it. Ma'arif al-Qur'an points to that contrast: among the forerunners the earlier supply many and the later few, while among the people of the right both supply a company. Who the first and the later are is where the commentators part ways.",
+            "bn": "একই শব্দজোড়া সূরায় আবার আসবে। ডান দিকের দলের বর্ণনায় বলা হয়েছে, পূর্ববর্তীদের মধ্য থেকে একটি দল আর পরবর্তীদের মধ্য থেকেও একটি দল (৫৬:৩৯ ও ৫৬:৪০)। সেখানে অল্প কথাটি নেই। মাআরিফুল কুরআন এই পার্থক্যের দিকে দৃষ্টি আকর্ষণ করে। অগ্রবর্তীদের মধ্যে পূর্ববর্তীরা অনেক, পরবর্তীরা অল্প। ডান দিকের দলে দুই পক্ষই একেকটি বড় দল। পূর্ববর্তী কারা আর পরবর্তী কারা, এখানেই তাফসীরকারদের পথ আলাদা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Company Without a Count",
+          "bn": "সংখ্যা বাঁধা নেই যে দলের"
+        },
+        "p": [
+          {
+            "en": "Thulla is a word for a group. Ibn Kathir glosses it simply as jama'a, a band of people. Al-Baghawi adds a precision: a band whose number is not fixed, ghayr mahsurat al-'adad. Ma'arif al-Qur'an gives the basic sense as a party or company, and reports az-Zamakhshari as saying that it means a throng, a large number of people. As-Sa'di and al-Muyassar both make the size plain, glossing it as a band of many.",
+            "bn": "সুল্লা মানে একটি দল। ইবন কাসীর সংক্ষেপে এর অর্থ বলেন জামা‘আ, মানুষের একটি দল। বাগাভী আরেকটু নির্দিষ্ট করে বলেন: এমন দল, যার সংখ্যা বেঁধে দেওয়া নেই। মাআরিফুল কুরআন মূল অর্থ ধরে দল বা জামাত, আর যামাখশারীর বরাতে জানায় যে শব্দটি বোঝায় ভিড়, বিপুল সংখ্যক মানুষ। সা'দী ও মুয়াসসার দুজনই আকারটা খোলাখুলি বলে দেন: অনেক মানুষের একটি দল।"
+          },
+          {
+            "en": "The contrast with the next verse carries the weight. Thulla stands against qalil, few, so whatever the company's exact size, the verse sets it beside a smaller number. Al-Qurtubi explains why the later are called few: only in relation to those before them. The earlier prophets were many, he says, so those who were first to believe among their followers were many, and together they outnumbered those of our umma who were first to believe.",
+            "bn": "আসল ভার বহন করে পরের আয়াতের সঙ্গে তুলনাটা। সুল্লার বিপরীতে দাঁড়িয়ে আছে কালীল, অল্প। ফলে দলটির সঠিক সংখ্যা যা-ই হোক, আয়াত তার পাশে রেখেছে ছোট একটি সংখ্যা। পরবর্তীদের কেন অল্প বলা হলো, কুরতুবী তার ব্যাখ্যা দেন: আগের মানুষদের তুলনায়। আগের নবীরা ছিলেন অনেক, তাই তাঁদের অনুসারীদের মধ্যে আগে ঈমান আনা মানুষও ছিল অনেক। সব মিলিয়ে তারা আমাদের উম্মতের প্রথম ঈমান আনা মানুষদের ছাড়িয়ে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nations That Went Before",
+          "bn": "আগে বিদায় নেওয়া জাতিগুলো"
+        },
+        "p": [
+          {
+            "en": "The first reading takes the first to mean the nations before this one. At-Tabari's gloss of the verse is a single line: a company from the past nations, jama'a min al-umam al-madiya. Al-Baghawi spells out the span: from the past nations, from the time of Adam (AS) to the time of our Prophet ﷺ. Al-Qurtubi opens with the same gloss, and explains the few of the next verse as those who believed in Muhammad ﷺ.",
+            "bn": "প্রথম পাঠে পূর্ববর্তী মানে এই উম্মতের আগের জাতিগুলো। তাবারী আয়াতটির ব্যাখ্যা দেন এক লাইনে: অতীতের জাতিগুলোর মধ্য থেকে একটি দল। বাগাভী সময়ের পরিধিটা খুলে বলেন: আদম (আঃ)-এর সময় থেকে আমাদের নবী ﷺ-এর সময় পর্যন্ত অতীতের জাতিগুলো। কুরতুবীও শুরু করেন এই একই ব্যাখ্যা দিয়ে। আর পরের আয়াতের অল্প কজন বলতে তিনি বোঝান মুহাম্মাদ ﷺ-এর উপর যারা ঈমান এনেছে তাদের।"
+          },
+          {
+            "en": "Al-Qurtubi gives this reading a voice from the early generations. Al-Hasan al-Basri, he reports, said: a company of those who passed before this umma, and a few of the Companions of Muhammad ﷺ; O Allah, make us among them by Your generosity. Al-Qurtubi closes his note with another line from al-Hasan: the forerunners of those who passed are more than our forerunners. Ibn Kathir confirms that this view is reported from Mujahid and al-Hasan, both through Ibn Abi Hatim.",
+            "bn": "কুরতুবী এই পাঠের পক্ষে প্রথম যুগের একটি কণ্ঠ তুলে আনেন। তাঁর বর্ণনায় হাসান বসরী বলেছেন: এই উম্মতের আগে যারা চলে গেছে তাদের মধ্য থেকে একটি দল, আর মুহাম্মাদ ﷺ-এর সাহাবীদের মধ্য থেকে অল্প কজন। হে আল্লাহ, আপনার দয়ায় আমাদেরকে তাদের অন্তর্ভুক্ত করুন। কুরতুবী তাঁর আলোচনা শেষ করেন হাসানের আরেকটি কথা দিয়ে: যারা চলে গেছে তাদের অগ্রবর্তীরা আমাদের অগ্রবর্তীদের চেয়ে সংখ্যায় বেশি। ইবন কাসীরও নিশ্চিত করেন, এই মত মুজাহিদ ও হাসান থেকে বর্ণিত, দুটিই ইবন আবী হাতিমের সূত্রে।"
+          },
+          {
+            "en": "Ibn Kathir adds that this was Ibn Jarir at-Tabari's choice, that at-Tabari related no other view and attributed this one to no one, and that he took support from a saying of the Prophet ﷺ. That saying is in Sahih al-Bukhari (876), from Abu Hurayra: the Muslims came last, yet will be foremost on the Day of Resurrection, though earlier nations received scripture before them. Ibn Kathir also counts the report of the Companions' worry, taken up below, as support for this reading.",
+            "bn": "ইবন কাসীর আরও জানান, এটি ছিল ইবন জারীর তাবারীর বেছে নেওয়া মত। তাবারী অন্য কোনো মত উল্লেখ করেননি, এ মতকেও কারও নামে বলেননি। নবী ﷺ-এর একটি বাণী থেকে তিনি সমর্থন নিয়েছেন। সেই বাণী আছে সহীহ বুখারীতে (৮৭৬), আবু হুরায়রা (রাঃ) থেকে: মুসলিমরা এসেছে সবার শেষে, কিন্তু কিয়ামতের দিন তারাই থাকবে সবার আগে, যদিও আগের জাতিগুলো কিতাব পেয়েছিল তাদের আগে। সাহাবীদের দুশ্চিন্তার যে বর্ণনা সামনে আসছে, ইবন কাসীর সেটাকেও এই পাঠের সমর্থনে গণ্য করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Early Part of This Umma",
+          "bn": "এই উম্মতের প্রথম ভাগ"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir does not accept that choice. He calls it open to question, indeed a weak saying, because by the text of the Qur'an this umma is the best of nations, a text Ma'arif al-Qur'an identifies as 3:110. So, he argues, it is unlikely that the ones brought near should be more numerous in other nations than in this one, unless all those nations together are set against it. His preferred reading keeps both groups inside this umma: a company from its early part, and a few from its later part.",
+            "bn": "ইবন কাসীর এই মত মেনে নেন না। তাঁর ভাষায় মতটি প্রশ্নসাপেক্ষ, বরং দুর্বল। কারণ কুরআনের স্পষ্ট বক্তব্য অনুযায়ী এই উম্মত সব জাতির সেরা, আর মাআরিফুল কুরআন সেই বক্তব্যকে চিহ্নিত করে ৩:১১০ আয়াত হিসেবে। তাই তাঁর যুক্তি, নৈকট্যপ্রাপ্তরা এই উম্মতের চেয়ে অন্য জাতিগুলোতে বেশি হবে, এমনটা দূরের কথা। হ্যাঁ, সব জাতিকে একসঙ্গে ধরে এই এক উম্মতের সামনে দাঁড় করালে আলাদা কথা। তাঁর পছন্দের পাঠে দুই দলই এই উম্মতের ভেতরে: এর প্রথম ভাগ থেকে একটি বড় দল, আর পরের ভাগ থেকে অল্প কজন।"
+          },
+          {
+            "en": "He supports it from the same early voices. Ibn Abi Hatim records that al-Hasan, coming to the verses on the forerunners, said: as for the forerunners, they have gone; but O Allah, make us among the people of the right. In another report al-Hasan read the passage and said of this verse: a company of those who passed of this umma. Muhammad ibn Sirin said of the two verses that they used to say, or to hope, that all of them would be from this umma.",
+            "bn": "এ পাঠের পক্ষেও তিনি প্রথম যুগের সেই কণ্ঠগুলোই আনেন। ইবন আবী হাতিম বর্ণনা করেন, অগ্রবর্তীদের আয়াতে পৌঁছে হাসান বলেছিলেন: অগ্রবর্তীরা তো চলে গেছে। কিন্তু হে আল্লাহ, আমাদেরকে ডান দিকের দলের অন্তর্ভুক্ত করুন। আরেক বর্ণনায় হাসান পুরো অংশটা পড়ে এই আয়াত সম্পর্কে বলেন: এই উম্মতের যারা চলে গেছে তাদের মধ্য থেকে একটি দল। মুহাম্মাদ ইবন সীরীন দুই আয়াত প্রসঙ্গে বলেন, তাঁরা বলতেন, কিংবা আশা করতেন, এরা সবাই হবে এই উম্মত থেকেই।"
+          },
+          {
+            "en": "So al-Hasan appears on both sides in the sources. Al-Qurtubi, and one report in Ibn Kathir, place the first company in earlier nations; another report in Ibn Kathir places it in this umma. This article records both as found and does not choose. Ma'arif al-Qur'an lists Ibn Kathir, Abu Hayyan, al-Qurtubi, Ruh al-Ma'ani and Mazhari for the second reading. The al-Qurtubi text consulted here, though, opens with the earlier nations, so only his own words are reported above.",
+            "bn": "ফলে উৎসগুলোতে হাসান বসরীকে দুই দিকেই পাওয়া যায়। কুরতুবী এবং ইবন কাসীরের একটি বর্ণনা প্রথম দলটিকে রাখে আগের জাতিগুলোর মধ্যে। ইবন কাসীরেরই আরেকটি বর্ণনা রাখে এই উম্মতের মধ্যে। এ লেখা দুটিকেই যেমন পাওয়া গেছে তেমন রাখছে, কোনোটিকে বেছে নিচ্ছে না। মাআরিফুল কুরআন দ্বিতীয় পাঠের পক্ষে নাম নেয় ইবন কাসীর, আবু হাইয়ান, কুরতুবী, রূহুল মাআনী ও মাযহারীর। তবে এখানে দেখা কুরতুবীর মূল লেখা শুরু হয় আগের জাতিগুলোর কথা দিয়ে। তাই ওপরে শুধু তাঁর নিজের কথাই উদ্ধৃত হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Commentaries Keep Both",
+          "bn": "দুই তাফসীরে দুটিরই জায়গা"
+        },
+        "p": [
+          {
+            "en": "Two commentaries keep the question open rather than close it. Al-Muyassar describes the Gardens as entered by a large company from the early part of this umma and others from the other nations, and by a few from the last of this umma. As-Sa'di glosses the verse as a large band of the earlier ones of this umma and others. Both put the first of this umma at the centre, and both keep earlier nations in the company too.",
+            "bn": "দুটি তাফসীর প্রশ্নটা বন্ধ না করে খোলা রাখে। মুয়াসসারের বর্ণনায় জান্নাতে প্রবেশ করবে এই উম্মতের প্রথম ভাগের এক বিরাট দল, সঙ্গে অন্যান্য জাতির মানুষও, আর এই উম্মতের শেষ ভাগের অল্প কজন। সা'দী আয়াতটির ব্যাখ্যা দেন এভাবে: এই উম্মতের প্রথম দিকের মানুষ ও অন্যদের মধ্য থেকে অনেক মানুষের একটি দল। দুজনেই এই উম্মতের প্রথম যুগকে কেন্দ্রে রাখেন, আবার আগের জাতিগুলোকেও দলের বাইরে রাখেন না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an sets out the two views in turn. It records the first, from Mujahid and al-Hasan through Ibn Abi Hatim, as Ibn Jarir's preference and as the view taken in Bayan al-Qur'an; it then records the second, preferred by Ibn Kathir and the others it lists. The disagreement is real, and it is kept here as a disagreement. On either reading the verse honours those who came early and sets a high mark for those who come later.",
+            "bn": "মাআরিফুল কুরআন দুটি মত পরপর তুলে ধরে। প্রথম মতটি, যা ইবন আবী হাতিমের সূত্রে মুজাহিদ ও হাসান থেকে বর্ণিত, সেটিকে বলে ইবন জারীরের পছন্দ, আর জানায় বয়ানুল কুরআনও এ মত নিয়েছে। তারপর আনে দ্বিতীয় মত, যা ইবন কাসীর ও তালিকার অন্যরা অগ্রাধিকার দিয়েছেন। মতভেদটা সত্যিকারের, এ লেখায় তাই এটি মতভেদ হিসেবেই থাকছে। যে পাঠই ধরা হোক, আয়াতটি আগে আসা মানুষদের সম্মান দেয়, আর পরে আসাদের সামনে রাখে উঁচু এক মানদণ্ড।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The First of Every Nation",
+          "bn": "প্রতিটি জাতির শুরুর মানুষেরা"
+        },
+        "p": [
+          {
+            "en": "There is no doubt, Ibn Kathir writes, that the first of every nation is better than its last, so the verse may cover all the nations, each by its own measure. For this he cites a saying established, in his words, in the Sahih collections by more than one route. Sahih Muslim (2533) has it from 'Abdullah ibn Mas'ud: \"The best of my Umma would be those of the generation nearest to mine. Then those nearest to them, then those nearest to them, then people would come whose witness would precede the oath and the oath will precede the witness.\"",
+            "bn": "এরপর ইবন কাসীর লেখেন, প্রতিটি জাতির শুরুর মানুষ যে তার শেষের মানুষের চেয়ে উত্তম, এতে কোনো সন্দেহ নেই। তাই আয়াতটি সব জাতিকে ধরতে পারে, প্রত্যেককে তার নিজের মাপে। এর পক্ষে তিনি এমন একটি বাণী আনেন, যা তাঁর ভাষায় সহীহ গ্রন্থগুলোতে একাধিক সূত্রে প্রমাণিত। সহীহ মুসলিমে (২৫৩৩) আবদুল্লাহ ইবন মাসউদ (রাঃ) থেকে বর্ণিত: \"আমার উম্মতের সেরা মানুষ আমার যুগের, তারপর যারা তাদের পরে আসবে, তারপর যারা তাদের পরে আসবে। তারপর এমন লোকেরা আসবে যাদের সাক্ষ্য কসমের আগে চলে যাবে, আর কসম চলে যাবে সাক্ষ্যের আগে।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "Ibn Kathir also relays from Imam Ahmad a narration from 'Ammar ibn Yasir, raised to the Prophet ﷺ, on whether the first or the last part of the umma is better. It is not confirmed on a collection page here, so its wording is not given. Ibn Kathir does not set it against the hadith above. He reads it as meaning that the religion needs those who uphold it at the end of the umma, as it needed those who carried it at the start, while the merit stays with those who came first.",
+            "bn": "ইবন কাসীর ইমাম আহমাদ থেকে আম্মার ইবন ইয়াসির (রাঃ)-এর একটি বর্ণনাও আনেন, যা নবী ﷺ-এর বাণী হিসেবে এসেছে। এর বিষয় উম্মতের প্রথম ভাগ উত্তম নাকি শেষ ভাগ। কোনো হাদীসগ্রন্থের পাতায় এখানে তা যাচাই করা যায়নি, তাই এর শব্দগুলো উদ্ধৃত করা হচ্ছে না। ইবন কাসীর একে ওপরের হাদীসের বিরোধী ধরেন না। তাঁর ব্যাখ্যায়, শুরুতে যারা দ্বীন বহন করে পৌঁছে দিয়েছে তাদের যেমন দরকার ছিল, তেমনি উম্মতের শেষ দিকে যারা দ্বীন আঁকড়ে থাকবে তাদেরও দরকার আছে। তবে মর্যাদা থাকে আগে আসা মানুষদেরই।"
+          },
+          {
+            "en": "He gives an image for this: a crop needs the first rain and the later rain, but it depends most on the first, without which nothing would have sprouted. He then cites the promise that a group of this umma will stay on the truth until the Hour, which Sahih Muslim (1920) records from Thawban. That is the hope the word few leaves open: the later are fewer in the front rank, not absent from it.",
+            "bn": "এর জন্য তিনি একটি উপমা দেন। ফসলের দরকার প্রথম বৃষ্টিও, পরের বৃষ্টিও। কিন্তু সবচেয়ে বেশি নির্ভর প্রথমটির উপর, কারণ সেটা না হলে মাটিতে কিছুই গজাত না। এরপর তিনি সেই প্রতিশ্রুতির কথা আনেন যে এই উম্মতের একটি দল কিয়ামত পর্যন্ত সত্যের উপর টিকে থাকবে। সহীহ মুসলিম (১৯২০) সাওবান (রাঃ) থেকে তা বর্ণনা করেছে। অল্প শব্দটি এই আশাই খোলা রাখে: সামনের সারিতে পরবর্তীরা সংখ্যায় কম, কিন্তু অনুপস্থিত নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Worry Among the Companions",
+          "bn": "সাহাবীদের মনের ভার"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir and al-Qurtubi both report that these two verses weighed on the Companions. Ibn Kathir relays it from Abu Hurayra through Ibn Abi Hatim and Imam Ahmad, both by way of Sharik: when the verses came down it was hard on the Prophet's ﷺ Companions, and then the verses with a company from the later (56:39 and 56:40) came down. Neither commentator grades it. The words it raises to the Prophet ﷺ are not quoted here; that saying belongs to 56:40.",
+            "bn": "ইবন কাসীর ও কুরতুবী দুজনেই জানান, এই দুই আয়াত সাহাবীদের মনে ভার হয়ে নেমেছিল। ইবন কাসীর বর্ণনাটি আনেন আবু হুরায়রা (রাঃ) থেকে, ইবন আবী হাতিম ও ইমাম আহমাদের সূত্রে, দুটিই শারীকের মাধ্যমে। আয়াত দুটি নাজিল হলে নবী ﷺ-এর সাহাবীদের কাছে কথাটা কঠিন লাগে। তারপর নাজিল হয় সেই আয়াত, যেখানে পরবর্তীদের মধ্য থেকেও একটি দলের কথা আছে (৫৬:৩৯ ও ৫৬:৪০)। দুই তাফসীরকারের কেউই এর মান উল্লেখ করেননি। এতে নবী ﷺ-এর নামে যে কথা এসেছে তা এখানে উদ্ধৃত হচ্ছে না, সে আলোচনার জায়গা ৫৬:৪০।"
+          },
+          {
+            "en": "Al-Qurtubi relays the same report, opening with it is said and citing al-Mawardi and others, and adds that its meaning is established in Sahih Muslim from 'Abdullah ibn Mas'ud. Ibn Kathir also relays a fuller account from Jabir through Ibn 'Asakir, centred on a question from 'Umar about these verses. Ibn Kathir himself says that its chain needs looking into, and Ma'arif al-Qur'an repeats his reservation, so the account is only noted here and nothing is built on it.",
+            "bn": "কুরতুবীও একই বর্ণনা আনেন, শুরু করেন 'বলা হয়' কথাটি দিয়ে, আর বরাত দেন মাওয়ারদী ও অন্যদের। সঙ্গে যোগ করেন, এর মর্ম সহীহ মুসলিমে আবদুল্লাহ ইবন মাসউদ (রাঃ)-এর হাদীসে প্রমাণিত। ইবন কাসীর জাবির (রাঃ) থেকে ইবন আসাকিরের সূত্রে আরও বিস্তারিত একটি বর্ণনাও আনেন, যার কেন্দ্রে আছে এই আয়াত নিয়ে উমর (রাঃ)-এর একটি প্রশ্ন। ইবন কাসীর নিজেই বলেন, এর সনদ খতিয়ে দেখার দরকার আছে। মাআরিফুল কুরআনও তাঁর এই আপত্তি তুলে ধরে। তাই বর্ণনাটির শুধু উল্লেখই থাকছে, এর উপর কিছু দাঁড় করানো হচ্ছে না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an raises a question about the report: 56:40 concerns the people of the right, while this verse concerns the forerunners, so how could one ease a worry about the other? It answers from Ruh al-Ma'ani: the Companions seem to have assumed that the same proportion would hold among the people of the right, and the later verse showed that it does not. Al-Qurtubi adds his own point. The report, he says, seems to imply that this verse was abrogated, but the likelier view is that this verse stands unabrogated, because it is a report, and because the two verses speak of two different groups.",
+            "bn": "মাআরিফুল কুরআন বর্ণনাটি নিয়ে একটি প্রশ্ন তোলে। ৫৬:৪০ আয়াত ডান দিকের দলের কথা বলে, আর এই আয়াত অগ্রবর্তীদের কথা। তাহলে একটি আয়াত অন্যটি নিয়ে দুশ্চিন্তা দূর করে কীভাবে? উত্তর দেয় রূহুল মাআনী থেকে। সাহাবীরা সম্ভবত ধরে নিয়েছিলেন, ডান দিকের দলেও একই অনুপাত থাকবে। পরের আয়াত দেখিয়ে দিল, তা থাকবে না। কুরতুবী নিজের একটি কথা যোগ করেন। তাঁর মতে বর্ণনাটি থেকে যেন মনে হয়, এ আয়াত রহিত হয়ে গেছে। কিন্তু অধিক সঠিক মত হলো, এ আয়াত রহিত নয়। কারণ এটি একটি সংবাদ, আর দুই আয়াত কথা বলছে দুটি আলাদা দল নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Room Left for the Few",
+          "bn": "অল্প কজনের জন্য রাখা জায়গা"
+        },
+        "p": [
+          {
+            "en": "This verse sorts the ones brought near by when they came, and it does so in the words of the One who will judge. It names no nation, family or living community, and it licenses nothing against any person or people: no one may use it to rank nations so as to belittle them, or to place anyone among the many or the few. Every reading above concerns ranks in the Hereafter, which Allah alone assigns.",
+            "bn": "এ আয়াত নৈকট্যপ্রাপ্তদের ভাগ করে তারা কোন সময়ে এসেছে সে হিসেবে, আর সে ভাগ করেন স্বয়ং বিচারক। আয়াতে কোনো জাতি, বংশ বা আজকের কোনো জনগোষ্ঠীর নাম নেই। কোনো মানুষ বা জাতির বিরুদ্ধে এটি কোনো অনুমতিও দেয় না। কাউকে ছোট করতে জাতিগুলোর মধ্যে ক্রম সাজাতে, কিংবা কাউকে অনেকের দলে বা অল্পের দলে বসিয়ে দিতে এ আয়াত ব্যবহার করা যায় না। ওপরের প্রতিটি পাঠ আখিরাতের স্তর নিয়ে, আর সে স্তর নির্ধারণ করেন একমাত্র আল্লাহ।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an cites in this place a hadith that belongs to 3:110, not to this verse. Jami' at-Tirmidhi (3001) has it from Bahz ibn Hakim, from his father, from his grandfather: the Prophet ﷺ, speaking of the verse on the best nation, said: \"You are the completion of seventy nations, you are the best of them, and the most honorable of them to Allah.\" At-Tirmidhi grades it hasan. Ma'arif also relays reports from Abu Bakra and Ibn 'Abbas on 56:39 and 56:40; they are not confirmed on a collection page here and are not quoted.",
+            "bn": "মাআরিফুল কুরআন এখানে একটি হাদীস আনে, যা আসলে ৩:১১০ আয়াতের সঙ্গে যুক্ত, এই আয়াতের সঙ্গে নয়। জামি‘ তিরমিযীতে (৩০০১) বাহয ইবন হাকীম তাঁর পিতা থেকে, তিনি তাঁর দাদা থেকে বর্ণনা করেন: শ্রেষ্ঠ উম্মতের আয়াত প্রসঙ্গে নবী ﷺ বলেন: \"তোমরা সত্তরটি উম্মতকে পূর্ণ করছ। তোমরাই তাদের মধ্যে সেরা, আর আল্লাহর কাছে সবচেয়ে সম্মানিত।\" (আমাদের অনুবাদ) তিরমিযী একে হাসান বলেছেন। মাআরিফুল কুরআন ৫৬:৩৯ ও ৫৬:৪০ প্রসঙ্গে আবু বাকরা (রাঃ) ও ইবন আব্বাস (রাঃ) থেকেও বর্ণনা আনে। কোনো হাদীসগ্রন্থের পাতায় এখানে সেগুলো যাচাই করা যায়নি, তাই উদ্ধৃত হচ্ছে না।"
+          },
+          {
+            "en": "Such praise is a charge to carry, not a rank to boast of. Al-Hasan's words show the right posture. Looking at the forerunners, he did not argue about where they came from; he said they had gone ahead, and asked to be counted among the people of the right. Whichever reading of the first and the later is correct, the verse leaves the reader the same task: to honour those who came early by doing what they did, while the place of the few is still open.",
+            "bn": "এমন প্রশংসা বহন করার দায়িত্ব, গর্ব করার পদ নয়। হাসান বসরীর কথাতেই সঠিক মনোভাবটা ধরা পড়ে। অগ্রবর্তীদের দিকে তাকিয়ে তিনি তর্ক জোড়েননি তারা কোথা থেকে এসেছে। তিনি বলেছেন, তারা এগিয়ে চলে গেছে, আর দোয়া করেছেন যেন তাঁকে অন্তত ডান দিকের দলে গণ্য করা হয়। পূর্ববর্তী ও পরবর্তীর কোন পাঠ সঠিক, সে প্রশ্ন যেভাবেই মীমাংসা হোক, পাঠকের কাজ একই থাকে। আগে আসা মানুষদের সম্মান করুন তাঁদের মতো আমল করে, যতক্ষণ অল্প কজনের সেই জায়গা এখনো খোলা।"
+          }
+        ]
+      }
+    ]
+  },
   "56:15": {
     "sections": [
       {

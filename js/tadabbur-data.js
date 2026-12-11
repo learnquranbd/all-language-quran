@@ -55245,6 +55245,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Nothing that looks green and strong stands against one command of Allah; use your freshness while it lasts, and heed a warning before it becomes your story.",
     "lessonBn": "যা কিছু সবুজ আর মজবুত দেখায়, আল্লাহর এক হুকুমের সামনে তার কিছুই টেকে না। সজীবতা থাকতে থাকতে তা কাজে লাগান, আর সতর্কবাণী নিজের কাহিনি হয়ে ওঠার আগেই তা মেনে নিন।"
+  },
+  "56:13": {
+    "reflectionEn": "The ones brought near have just been named, seated in the Gardens of Bliss. Now the verse says where they come from: a large company from the first. The next verse adds a few from the later. So the front rank was fullest among those who came early, and it thins as time goes on. That is not a closed door. A few still pass through it, and the verse does not say who they will be. It is easy to admire the first believers and stop there, as if their place were a portrait on a wall. Yet the same words that honour them keep room for latecomers who hurry. Is my admiration for those who came first a reason to follow them, or an excuse to stay behind?",
+    "reflectionBn": "নৈকট্যপ্রাপ্তদের কথা এইমাত্র বলা হলো, নি‘মাতে ভরা জান্নাতে তাদের ঠিকানা। এবার আয়াত জানায় তারা কোথা থেকে আসবে: পূর্ববর্তীদের মধ্য থেকে বড় একটি দল। পরের আয়াত যোগ করে, পরবর্তীদের মধ্য থেকে অল্প কয়েকজন। সোজা কথায়, সামনের সারিটা সবচেয়ে ভরা ছিল আগে আসা মানুষদের দিয়ে, সময় যত গড়ায় সারিটা তত পাতলা হয়। তবু দরজা বন্ধ নয়। অল্প কিছু মানুষ এখনো সেখানে পৌঁছায়, আর তারা কারা হবে আয়াত তা বলে না। প্রথম যুগের ঈমানদারদের প্রশংসা করে থেমে যাওয়া খুব সহজ, যেন তাঁরা দেয়ালে টাঙানো কোনো ছবি। অথচ যে কথাগুলো তাঁদের সম্মান দেয়, সেগুলোই পরে আসা দ্রুতগামীদের জন্য জায়গা রেখে দেয়। আগের মানুষদের প্রতি আমার শ্রদ্ধা কি তাঁদের পথে চলার কারণ, নাকি পিছিয়ে থাকার অজুহাত?",
+    "pointsEn": [
+      "When I praise the first generations of believers, which one of their habits have I actually taken up this month?",
+      "If the front rank grows thinner as time passes, what would it take for me to be among the few who still hurry ahead?",
+      "Do I ever use the excellence of earlier believers to look down on people of my own time, or of other places and peoples?",
+      "Whose life from an earlier generation could I study this week, and what is the first thing I would copy from it?",
+      "When I hear that the best came first, do I feel shut out, or do I hear an invitation to catch up?"
+    ],
+    "pointsBn": [
+      "প্রথম যুগের ঈমানদারদের যখন প্রশংসা করি, তাঁদের কোন অভ্যাসটা এ মাসে আমি সত্যিই নিজের জীবনে নিয়েছি?",
+      "সময়ের সঙ্গে সামনের সারি যদি পাতলা হয়ে আসে, তবে যে অল্প কজন এখনো এগিয়ে ছোটে, তাদের একজন হতে আমার কী করতে হবে?",
+      "আগের ঈমানদারদের মর্যাদা টেনে এনে আমি কি কখনো আমার সময়ের মানুষকে, কিংবা অন্য দেশ বা অন্য জাতির মানুষকে ছোট করে দেখি?",
+      "আগের কোন যুগের কোন মানুষের জীবন এ সপ্তাহে আমি পড়ে দেখতে পারি, আর তাঁর কোন কাজটা আগে অনুসরণ করব?",
+      "শ্রেষ্ঠরা আগে এসেছেন, এ কথা শুনে আমার কি মনে হয় দরজা বন্ধ, নাকি শুনি সামনে এগিয়ে ধরার ডাক?"
+    ],
+    "lessonEn": "The front rank was filled most fully by those who came first, yet a few from later times still join it; honour the early believers by copying their haste towards good.",
+    "lessonBn": "সামনের সারি সবচেয়ে বেশি ভরেছিল প্রথম যুগের মানুষদের দিয়ে, তবু পরের যুগের অল্প কজনও সেখানে পৌঁছায়। আগের ঈমানদারদের সম্মান করুন কল্যাণের দিকে তাঁদের মতো দ্রুত ছুটে।"
   }
 };
 
