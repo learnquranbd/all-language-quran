@@ -1947,6 +1947,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "80:29": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Trees Join the List",
+          "bn": "তালিকায় দুটি গাছ"
+        },
+        "p": [
+          {
+            "en": "Wa-zaytunan wa-nakhlan: and olives and palms. In Arabic the verse is again two words, two nouns joined by 'and', each ending in the same accusative -an as the grain of 80:27 and the grapes and qadb of 80:28. They have no verb of their own. Like the nouns before them they stand under fa-anbatna fiha, so We caused to grow in it, and the reader carries that verb forward: We caused olives to grow, and palms.",
+            "bn": "ওয়া যাইতূনাও ওয়া নাখলা: আর যয়তুন ও খেজুরগাছ। আরবিতে এ আয়াতও মাত্র দুই শব্দের, দুটি বিশেষ্য, মাঝে শুধু 'আর'। দুটোর শেষেই সেই একই -আন ধ্বনি, যা আছে ৮০:২৭ আয়াতের শস্যে আর ৮০:২৮ আয়াতের আঙুর ও কাদবে। এদের নিজের কোনো ক্রিয়া নেই। আগের শব্দগুলোর মতো এরাও দাঁড়িয়ে আছে ফাআমবাতনা ফীহা কথাটির অধীনে, অর্থাৎ অতঃপর আমি তাতে উৎপন্ন করলাম। পাঠক ক্রিয়াটি সঙ্গে নিয়েই এগোয়: আমি উৎপন্ন করলাম যয়তুন, আর খেজুরগাছ।"
+          },
+          {
+            "en": "Something changes with these two words. Grain is a crop sown and reaped in a season, grapes grow on a vine, and qadb is cut and grows again; the olive and the palm are trees, standing for years. The Muyassar folds them into its one sentence on 80:25 to 80:32 without comment: We caused to grow in it grain, grapes, fodder for animals, olives and palms. This article keeps to the two trees and what the commentators say about them, without walking back through the list.",
+            "bn": "এ দুটি শব্দে এসে একটা বদল ঘটে। শস্য এক মৌসুমে বোনা হয়, এক মৌসুমেই কাটা হয়। আঙুর জন্মায় লতায়, আর কাদব কাটা হয়, আবার গজায়। কিন্তু যয়তুন আর খেজুর গাছ, বছরের পর বছর দাঁড়িয়ে থাকে। মুয়াসসার ৮০:২৫ থেকে ৮০:৩২ পর্যন্ত অংশটিকে যে এক বাক্যে বলে, তাতে এ দুটিকে কোনো মন্তব্য ছাড়াই জুড়ে দেয়: আমি তাতে উৎপন্ন করলাম শস্য, আঙুর, পশুর খাদ্য, যয়তুন আর খেজুরগাছ। এই লেখা পুরো তালিকায় ফিরে যাবে না। থাকবে এই দুটি গাছ আর তাফসীরকারেরা এদের সম্পর্কে যা বলেছেন, তার কাছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Olive Defined by Oil",
+          "bn": "তেল দিয়েই যয়তুনের পরিচয়"
+        },
+        "p": [
+          {
+            "en": "The commentators gloss the olive in a handful of words, and most of them reach for its oil. At-Tabari writes: wa-huwa az-zaytun alladhi minhu az-zayt, it is the olive from which the oil comes. Al-Baghawi says the same in his own wording: wa-huwa ma yu'saru minhu az-zayt, it is what the oil is pressed from. In Arabic the link is audible, since zaytun and zayt share their letters; the oil carries the tree's name, and the commentators define the tree by what comes out of it.",
+            "bn": "যয়তুনের ব্যাখ্যায় তাফসীরকারেরা অল্প কয়েকটি শব্দ খরচ করেন, আর বেশির ভাগই হাত বাড়ান তার তেলের দিকে। তাবারী লেখেন: ওয়া হুয়ায যাইতূনুল্লাযী মিনহুয যাইত, এটি সেই যয়তুন, যা থেকে তেল আসে। বাগাভী একই কথা বলেন নিজের ভাষায়: ওয়া হুয়া মা ইউ'সারু মিনহুয যাইত, এটি তা, যা থেকে তেল নিংড়ে বের করা হয়। আরবিতে সম্পর্কটা কানেই ধরা পড়ে, কারণ যাইতূন আর যাইত একই অক্ষরে গড়া। তেল বহন করে গাছের নাম, আর তাফসীরকারেরা গাছকে চেনান তা থেকে যা বের হয় তা দিয়ে।"
+          },
+          {
+            "en": "Al-Qurtubi glosses the same word from the other side: wa-hiya shajarat az-zaytun, it is the olive tree. His note fits the verb the verse hangs on, since what Allah causes to grow from split ground is first a tree and only later a fruit and an oil. The two glosses do not compete. One names the plant that rises from the earth, the other names what people take from it, and the single word zaytun holds both, as the English word olive can name the tree or its fruit.",
+            "bn": "কুরতুবী একই শব্দ ব্যাখ্যা করেন অন্য দিক থেকে: ওয়া হিয়া শাজারাতুয যাইতূন, এটি যয়তুন গাছ। তাঁর এই ব্যাখ্যা আয়াতের ক্রিয়াটির সঙ্গে মেলে। ফাটানো মাটি থেকে আল্লাহ যা উৎপন্ন করেন, তা প্রথমে একটি গাছ, ফল আর তেল আসে অনেক পরে। দুটি ব্যাখ্যার মধ্যে কোনো বিরোধ নেই। একটি বলে মাটি থেকে উঠে আসা গাছটির কথা, অন্যটি বলে মানুষ তা থেকে কী নেয়। যাইতূন শব্দটি দুটোকেই ধারণ করে, যেমন বাংলায় যয়তুন বললে গাছও বোঝায়, ফলও বোঝায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nakhl, Many From Nakhla",
+          "bn": "নাখলা থেকে নাখল"
+        },
+        "p": [
+          {
+            "en": "The second word gets even less. Al-Baghawi's whole note on it is jam' nakhlah: nakhl is the plural of nakhlah, a single palm. So the verse does not name one tree standing alone but palms in number, a grove rather than a specimen. Al-Qurtubi glosses it with the other plural Arabic uses for the same tree: ya'ni an-nakhil, it means the palms. Neither stops to describe the tree, its height or its fruit; for these two commentators the word needed only to be placed.",
+            "bn": "দ্বিতীয় শব্দটি পায় আরও কম। এ নিয়ে বাগাভীর পুরো মন্তব্য এটুকুই: জাম'উ নাখলাহ, নাখল হলো নাখলাহর বহুবচন, আর নাখলাহ মানে একটি খেজুরগাছ। তাহলে আয়াত একা দাঁড়ানো একটি গাছের কথা বলছে না, বলছে অনেক খেজুরগাছের কথা, যেন একটা পুরো বাগান। কুরতুবী শব্দটির ব্যাখ্যা দেন একই গাছের জন্য আরবির আরেকটি বহুবচন দিয়ে: ইয়া'নিন নাখীল, অর্থাৎ খেজুরগাছগুলো। দুজনের কেউই গাছের উচ্চতা বা ফলের বর্ণনায় যান না। তাঁদের কাছে শব্দটিকে শুধু চিনিয়ে দেওয়াই যথেষ্ট ছিল।"
+          },
+          {
+            "en": "That form an-nakhil is the one the Qur'an itself uses in 16:11, where olives and palms appear together again in a list of what Allah causes to grow from the rain: az-zar' wa-z-zaytun wa-n-nakhil wa-l-a'nab, the crops, olives, palm trees and grapevines. Al-Qurtubi's gloss thus sets 80:29 beside the wording of another verse with the same subject, though he does not cite it. The reader can hear the two lists answering each other, one naming the palm as nakhl and the other as nakhil.",
+            "bn": "আন-নাখীল রূপটি কুরআন নিজেই ব্যবহার করেছে ১৬:১১ আয়াতে। সেখানেও বৃষ্টির পানিতে আল্লাহ যা উৎপন্ন করেন তার তালিকায় যয়তুন আর খেজুর আবার একসঙ্গে: আয-যার'আ ওয়ায যাইতূনা ওয়ান নাখীলা ওয়াল আ'নাব, শস্য, যয়তুন, খেজুরগাছ আর আঙুর। কুরতুবীর ব্যাখ্যা তাই ৮০:২৯ আয়াতকে একই বিষয়ের আরেকটি আয়াতের শব্দের পাশে বসিয়ে দেয়, যদিও তিনি সে আয়াতের উল্লেখ করেন না। পাঠক শুনতে পান দুটি তালিকা যেন একে অপরকে সাড়া দিচ্ছে। একটিতে খেজুরগাছের নাম নাখল, অন্যটিতে নাখীল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Condiment, Lamp and Ointment",
+          "bn": "ব্যঞ্জন, প্রদীপ আর মালিশ"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir is the one commentator fetched here who lists the olive's uses, and his sentence is short enough to give whole. Wa-zaytunan, wa-huwa ma'ruf: it is well known. Wa-huwa udm: it is a condiment. Wa-'asiruhu udm: its pressed juice is a condiment. Wa-yustasbahu bihi: lamps are lit with it. Wa-yuddahanu bihi: people oil themselves with it. Five short clauses, and in them the olive moves from the table to the lamp to the body, all from one tree that the verse names in a single word.",
+            "bn": "এখানে যাঁদের তাফসীর সংগ্রহ করা হয়েছে, তাঁদের মধ্যে কেবল ইবন কাসীর যয়তুনের ব্যবহারগুলো গুনে দেখান। তাঁর বাক্যটি এত ছোট যে পুরোটাই তুলে দেওয়া যায়। ওয়া যাইতূনান, ওয়া হুয়া মা'রূফ: এটি সবার চেনা। ওয়া হুয়া উদম: এটি ব্যঞ্জন। ওয়া 'আসীরুহু উদম: এর নিংড়ানো রসও ব্যঞ্জন। ওয়া ইউসতাসবাহু বিহী: এ দিয়ে প্রদীপ জ্বালানো হয়। ওয়া ইউদ্দাহানু বিহী: মানুষ এ দিয়ে গায়ে তেল মাখে। পাঁচটি ছোট বাক্যাংশ। এতেই যয়তুন খাবারের থালা থেকে প্রদীপে, প্রদীপ থেকে শরীরে পৌঁছে যায়, আর সবই এমন এক গাছ থেকে, যার নাম আয়াতে মাত্র একটি শব্দ।"
+          },
+          {
+            "en": "The word udm comes twice in his sentence. Ibn Kathir says it of the olive and says it again of the oil pressed from it, so the fruit and its juice each count as a condiment in their own right. He does not explain the word further, he gives no ranking of the uses, and he comments on none of them. He lists them, and the list itself shows how much a household could draw from a single kind of tree.",
+            "bn": "উদম শব্দটি ইবন কাসীরের বাক্যে আসে দুবার। একবার যয়তুনের বেলায়, আরেকবার তা থেকে নিংড়ানো তেলের বেলায়। ফলে ফলটাও আলাদা ব্যঞ্জন, তার রসও আলাদা ব্যঞ্জন। শব্দটির আর কোনো ব্যাখ্যা তিনি দেন না। ব্যবহারগুলোর মধ্যে কোনো ক্রমও বাঁধেন না, কোনোটির ওপর মন্তব্যও করেন না। শুধু গুনে যান। আর সেই গোনা থেকেই বোঝা যায়, একই জাতের একটি গাছ থেকে একটি সংসার কত কিছু নিতে পারত।"
+          },
+          {
+            "en": "The clauses on light and on oiling the body leave the plate entirely. The passage began with man told to look at his food, and the olive answers that command, but Ibn Kathir's gloss shows the tree giving more than food. Light to see by at night and oil to rub on the body are provision too, and a reader who sees the olive only as food has seen part of what this noun was understood to hold.",
+            "bn": "আলো আর গায়ে মাখার কথা দুটি খাবারের থালা পুরোপুরি ছেড়ে যায়। অংশটির শুরু মানুষকে নিজের খাবারের দিকে তাকাতে বলে, আর যয়তুন সেই আদেশের জবাব দেয় ঠিকই। কিন্তু ইবন কাসীরের ব্যাখ্যা দেখায়, গাছটি খাবারের চেয়ে বেশি দেয়। রাতে দেখার আলো, শরীরে মাখার তেল, এগুলোও রিযিক। যয়তুনকে যিনি শুধু খাবার হিসেবে দেখেন, তিনি এই নামের ভেতরে যা ধরা আছে বলে বোঝা হয়েছে, তার একটা অংশই দেখলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Balah, Busr, Rutab, Tamr",
+          "bn": "বালাহ, বুসর, রুতাব, তামর"
+        },
+        "p": [
+          {
+            "en": "On the palm Ibn Kathir does the same, and the list is longer. Wa-nakhlan, yu'kalu balahan busran wa-rutaban wa-tamran: it is eaten as balah, busr, rutab and tamr. These are four names under which the fruit of the one tree is eaten, and Ibn Kathir gives them one after another without stopping to explain any of them. This article leaves them as he does. The run of names is itself the point: a single tree feeds people under four names.",
+            "bn": "খেজুরগাছের বেলায়ও ইবন কাসীর একই কাজ করেন, আর এখানে তালিকা আরও লম্বা। ওয়া নাখলান, ইউ'কালু বালাহান বুসরান ওয়া রুতাবান ওয়া তামরান: এটি খাওয়া হয় বালাহ, বুসর, রুতাব আর তামর হিসেবে। একই গাছের ফল এই চারটি নামে খাওয়া হয়। ইবন কাসীর নামগুলো একটার পর একটা বলে যান, কোনোটার ব্যাখ্যায় থামেন না। এই লেখাও সেগুলো তাঁর মতোই রেখে দিচ্ছে। নামের এই সারিটাই আসল কথা: একটি গাছ মানুষকে খাওয়ায় চারটি নামে।"
+          },
+          {
+            "en": "He goes on: wa-ni'an wa-matbukhan, raw and cooked. Then wa-yu'tasaru minhu rubbun wa-khall: and from it are pressed a syrup and a vinegar. So the palm reaches people straight from the tree, after the fire, and as liquids pressed out of it, a syrup and a vinegar. Where the olive in his account gave food, light and oil for the body, the palm gives food in many shapes: under four names, raw, cooked, and pressed.",
+            "bn": "তিনি আরও বলেন: ওয়া নী'আন ওয়া মাতবূখান, কাঁচা আর রান্না করা। তারপর: ওয়া ইউ'তাসারু মিনহু রুব্বুন ওয়া খাল্ল, আর তা থেকে নিংড়ে বের করা হয় শিরা আর সিরকা। অর্থাৎ খেজুর মানুষের কাছে আসে সরাসরি গাছ থেকে, আগুনে রান্নার পর, আর নিংড়ানো রস হয়ে, শিরা ও সিরকা রূপে। তাঁর বর্ণনায় যয়তুন দিয়েছিল খাবার, আলো আর শরীরে মাখার তেল। খেজুর দেয় নানা রূপের খাবার: চারটি নামে, কাঁচা, রান্না করা আর নিংড়ানো।"
+          },
+          {
+            "en": "Side by side, the two glosses explain how the commentators could say so little about the words and still say something. No one in the first audience needed to be told what an olive or a palm was. They could be reminded how much they took from both every day without counting. Ibn Kathir's lists do that counting, and return two familiar nouns to where the passage sets them: among what Allah caused to grow.",
+            "bn": "দুটি ব্যাখ্যা পাশাপাশি রাখলে বোঝা যায়, শব্দ দুটি নিয়ে এত কম বলেও কেন বলার মতো কিছু থাকে। প্রথম শ্রোতাদের কাউকে বলে দিতে হয়নি যয়তুন কী, খেজুরগাছ কী। মনে করিয়ে দেওয়ার ছিল অন্য কথা: এ দুটি থেকে তারা রোজ কতটা নেয়, না গুনেই। ইবন কাসীরের তালিকা সেই গোনাটা করে দেয়, আর চেনা দুটি নামকে ফিরিয়ে দেয় সেখানে, যেখানে অংশটি এদের রেখেছে: আল্লাহ যা উৎপন্ন করেছেন, তার মধ্যে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four Singled Out, Says as-Sa'di",
+          "bn": "সা'দীর চোখে বাছাই করা চার"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di gives one sentence after quoting the verse: wa-khassa hadhihi al-arba'ah li-kathrat fawa'idiha wa-manafi'iha, and He singled out these four because of their many benefits and uses. His count reaches back past this verse's two nouns into the list before it; his note does not name the four, and this article does not name them for him. What his sentence adds is a reason for the naming. Of all that grows from the split earth, these are picked out because they give so much.",
+            "bn": "আয়াতটি উদ্ধৃত করে সা'দী মাত্র একটি বাক্য বলেন: ওয়া খাসসা হাযিহিল আরবা'আ লিকাসরাতি ফাওয়াইদিহা ওয়া মানাফি'ইহা, আর এই চারটিকে তিনি আলাদা করে উল্লেখ করেছেন এদের উপকার ও কাজে লাগার দিক অনেক বলে। তাঁর গোনা এই আয়াতের দুটি নাম ছাড়িয়ে পেছনের তালিকায় চলে যায়। কোন চারটি, তা তাঁর মন্তব্যে বলা নেই, আর এই লেখাও তাঁর হয়ে নাম বসিয়ে দেবে না। তাঁর বাক্য যা যোগ করে তা হলো নাম নেওয়ার একটি কারণ। ফাটানো মাটি থেকে যা কিছু জন্মায়, তার মধ্যে এগুলো বেছে নেওয়া হয়েছে, কারণ এরা এত কিছু দেয়।"
+          },
+          {
+            "en": "Ibn Kathir's lists and as-Sa'di's reason meet without either citing the other. One commentator spells out the benefits item by item; the other names benefit as the cause of the choice. Ma'arif al-Qur'an, reading 80:23 to 80:32 as one passage, describes the growth in stages: at first a fragile shoot germinates and sprouts, then many different kinds of grain, fruits and gardens come into existence. The olive and the palm belong to that later stage, the slow, long-standing growth that a single season cannot produce.",
+            "bn": "ইবন কাসীরের তালিকা আর সা'দীর কারণ একে অপরের উল্লেখ ছাড়াই এক জায়গায় এসে মেলে। একজন উপকারগুলো এক এক করে গুনে দেখান, অন্যজন বলেন, উপকারই এদের বাছাইয়ের কারণ। মাআরিফুল কুরআন ৮০:২৩ থেকে ৮০:৩২ পর্যন্ত এক অংশ ধরে বৃদ্ধিকে ধাপে ধাপে বর্ণনা করে। প্রথমে একটি নাজুক অঙ্কুর মাথা তোলে, তারপর অস্তিত্বে আসে নানা রকম শস্য, ফল আর বাগান। যয়তুন আর খেজুর সেই পরের ধাপের অংশ, ধীরে ধীরে বেড়ে ওঠা, দীর্ঘদিন টিকে থাকা গাছ, যা এক মৌসুমে তৈরি হয় না।"
+          },
+          {
+            "en": "The sources fetched for this verse stop there. They record no disagreement over either word, none of them attaches a hadith to the verse, and none gives an occasion of revelation, so this article rests on their glosses alone. At-Tabari's text runs straight on into the next verse; only his clause on the olive is used here. The list itself continues in 80:30 and 80:31 with dense gardens, fruit and pasture, and closes in 80:32 with provision for you and for your livestock.",
+            "bn": "এ আয়াতের জন্য সংগ্রহ করা উৎসগুলো এখানেই থামে। কোনো শব্দ নিয়েই তারা কোনো মতভেদ উল্লেখ করেনি। কেউ এ আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেনি, কেউ শানে নুযূলও দেয়নি। তাই এই লেখা কেবল তাঁদের শব্দব্যাখ্যার ওপর দাঁড়িয়ে। তাবারীর লেখা সোজা পরের আয়াতে চলে যায়, এখানে কেবল যয়তুন নিয়ে তাঁর বাক্যাংশটি নেওয়া হয়েছে। তালিকাটি এরপর ৮০:৩০ ও ৮০:৩১ আয়াতে এগিয়ে যায় ঘন বাগান, ফল আর চারণভূমির ঘাস নিয়ে, আর শেষ হয় ৮০:৩২ আয়াতে, তোমাদের ও তোমাদের পশুদের ভোগের জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Else the Pair Appears",
+          "bn": "কুরআনের অন্য পাতায় এই জোড়া"
+        },
+        "p": [
+          {
+            "en": "The commentators fetched here do not send the reader to other verses, but the Qur'an names these two trees together more than once, and a reader may look for himself. In 6:99 rain brings out clusters hanging low from the palm, and gardens of grapevines, olives and pomegranates, with the command to look at each fruit when it yields and at its ripening. In 16:11, met above, crops, olives, palms and grapes grow from the water. The pairing in 80:29 is one instance of a pattern.",
+            "bn": "এখানে যাঁদের তাফসীর সংগ্রহ করা হয়েছে, তাঁরা পাঠককে অন্য আয়াতের দিকে পাঠান না। কিন্তু কুরআন এ দুটি গাছের নাম একসঙ্গে একাধিকবার নিয়েছে, আর পাঠক নিজেই তা খুঁজে দেখতে পারেন। ৬:৯৯ আয়াতে বৃষ্টি খেজুরগাছের মোচা থেকে নিচে ঝুলে থাকা কাঁদি বের করে আনে, সঙ্গে আঙুর, যয়তুন আর ডালিমের বাগান। সেখানে আদেশও আছে: ফল ধরলে আর পাকলে প্রতিটি ফলের দিকে তাকাও। ১৬:১১ আয়াতে, যার কথা আগে এসেছে, পানি থেকে জন্মায় শস্য, যয়তুন, খেজুর আর আঙুর। ৮০:২৯ আয়াতের জোড়াটি তাই একটি ধারার অংশ।"
+          },
+          {
+            "en": "Two other verses touch the very uses Ibn Kathir lists for the olive, though he does not cite them here. In 23:20 a tree issuing from Mount Sinai grows with oil and with sibgh lil-akilin, food for those who eat. In 24:35 the lamp in the parable of Allah's light is lit from a blessed olive tree, whose oil would almost glow even if no fire touched it. Food for those who eat, and oil for a lamp: the reader finds both of his clauses echoed in the Qur'an's own words.",
+            "bn": "আরও দুটি আয়াত ঠিক সেই ব্যবহারগুলো ছুঁয়ে যায়, যা ইবন কাসীর যয়তুনের বেলায় গুনেছেন, যদিও এখানে তিনি সেগুলোর উল্লেখ করেন না। ২৩:২০ আয়াতে সিনাই পর্বত থেকে বেরোনো এক গাছের কথা, যা জন্মায় তেল নিয়ে, আর ছিবগিল লিল-আকিলীন নিয়ে, অর্থাৎ যারা খায় তাদের জন্য খাবার। ২৪:৩৫ আয়াতে আল্লাহর নূরের দৃষ্টান্তে প্রদীপটি জ্বলে এক বরকতময় যয়তুন গাছের তেলে, আগুন না ছুঁলেও যার তেল যেন নিজেই জ্বলে উঠতে চায়। খাওয়ার জিনিস আর প্রদীপের তেল: ইবন কাসীরের দুটি কথাই পাঠক কুরআনের নিজের ভাষায় প্রতিধ্বনিত হতে দেখেন।"
+          },
+          {
+            "en": "These links are the reader's, made by setting texts side by side, and they claim no more. They do not say what 80:29 means; the commentators have said that in a few words. They show only that the olive and the palm are not passing names. They return across the Qur'an as signs, as food, and once as the fuel of a parable about light, and each return is another invitation to look.",
+            "bn": "এই সংযোগগুলো পাঠকের নিজের, আয়াতগুলো পাশাপাশি রেখে দেখা থেকে, এর বেশি কিছু দাবি করে না। ৮০:২৯ আয়াতের অর্থ এগুলো বলে না, সেটা তাফসীরকারেরা অল্প কথায় বলে দিয়েছেন। এগুলো শুধু দেখায়, যয়তুন আর খেজুর এক ঝলক আসা নাম নয়। কুরআনে এরা ফিরে ফিরে আসে নিদর্শন হিসেবে, খাবার হিসেবে, আর এক জায়গায় নূরের দৃষ্টান্তের জ্বালানি হিসেবে। প্রতিবার ফিরে আসা তাকানোর আরেকটি দাওয়াত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Dates and Oil on the Shelf",
+          "bn": "তাকে রাখা খেজুর আর তেল"
+        },
+        "p": [
+          {
+            "en": "Few readers today light a lamp with olive oil, and many have never seen a palm grove. Yet the two trees are rarely far away. A bottle of oil stands in most kitchens, and dates come into many homes, above all in Ramadan. The verse asks nothing complicated of the person holding them. It names them under We caused to grow, and so it moves them, in the reader's mind, from the shelf where they were bought back to the earth that Allah split open for them.",
+            "bn": "আজকের খুব কম পাঠকই যয়তুনের তেলে প্রদীপ জ্বালান, অনেকে খেজুরের বাগানও কখনো দেখেননি। তবু গাছ দুটি খুব দূরে থাকে না। বেশির ভাগ রান্নাঘরে তেলের একটা বোতল থাকে, আর খেজুর আসে অনেক ঘরে, বিশেষ করে রমযানে। যার হাতে এগুলো, তার কাছে আয়াতটি জটিল কিছু চায় না। এদের নাম নেয় 'আমি উৎপন্ন করলাম' কথাটির অধীনে। ফলে পাঠকের মনে এরা দোকানের তাক থেকে ফিরে যায় সেই মাটিতে, যা আল্লাহ এদের জন্য চিরে দিয়েছিলেন।"
+          },
+          {
+            "en": "Ibn Kathir's way of reading suggests a small practice. Take one of these two and count its uses the way he did: the oil in the pan, on the food, on the body; the date raw, cooked, pressed into syrup. The point is not to compile a list but to notice how much one gift is already doing. As-Sa'di's sentence supplies the reason to stop and notice. These trees were singled out because their benefits are many, and the benefits are many whether or not anyone counts them.",
+            "bn": "ইবন কাসীরের পড়ার ধরন থেকে একটি ছোট অভ্যাস পাওয়া যায়। এ দুটির একটি হাতে নিন, আর তিনি যেভাবে গুনেছেন সেভাবে এর ব্যবহারগুলো গুনুন। তেল কড়াইয়ে, খাবারে, শরীরে। খেজুর কাঁচা, রান্না করা, নিংড়ে বানানো শিরায়। উদ্দেশ্য তালিকা বানানো নয়, বরং দেখা যে একটি নিয়ামত আগে থেকেই কত কাজ করে যাচ্ছে। থেমে খেয়াল করার কারণটা দেয় সা'দীর বাক্য। এই গাছগুলো বাছাই হয়েছে, কারণ এদের উপকার অনেক। আর কেউ গুনুক বা না গুনুক, উপকার অনেকই থাকে।"
+          },
+          {
+            "en": "Then let the counting turn into thanks, and the thanks into use that does not waste. In 6:141, where palms and olives again stand in the list, the instruction that follows is to eat of the fruit when it yields, to give its due on the day of harvest, and not to be excessive. A reader who has looked at the olive and the palm as this verse asks can take the same three steps from that verse: eat, give, and keep within the measure, remembering who caused both trees to grow.",
+            "bn": "তারপর গোনাটা গিয়ে শেষ হোক শুকরিয়ায়, আর শুকরিয়া গিয়ে দাঁড়াক অপচয়হীন ব্যবহারে। ৬:১৪১ আয়াতেও তালিকায় খেজুরগাছ আর যয়তুন আছে। তার পরের নির্দেশ হলো: ফল ধরলে তা খাও, ফসল তোলার দিন তার হক আদায় করো, আর সীমা ছাড়িও না। এ আয়াত যেভাবে বলে, সেভাবে যে পাঠক যয়তুন আর খেজুরের দিকে তাকালেন, তিনিও ওই আয়াত থেকে নিতে পারেন সেই তিনটি ধাপ: খাওয়া, দেওয়া, আর পরিমিত থাকা। সঙ্গে মনে রাখা, দুটি গাছই কে উৎপন্ন করেছেন।"
+          }
+        ]
+      }
+    ]
+  },
   "80:33": {
     "sections": [
       {

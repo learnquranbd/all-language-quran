@@ -57641,6 +57641,24 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Transgression is going past the limit Allah set. Look for that line in your own life today and stop at it, rather than measuring anyone else against this verse.",
     "lessonBn": "সীমালঙ্ঘন মানে আল্লাহর বেঁধে দেওয়া সীমা পেরিয়ে যাওয়া। এ আয়াত দিয়ে অন্য কাউকে না মেপে আজ নিজের জীবনে সেই রেখাটা খুঁজুন, আর সেখানেই থামুন।"
+  },
+  "80:29": {
+    "reflectionEn": "After the grain, the grapes and the green fodder, the list names two trees: the olive and the palm. Neither is described, because nobody needed them described. The olive is eaten, its pressed oil is eaten too, and the same oil once lit the lamps and was rubbed on the body. The palm's fruit is eaten under several names, raw or cooked, and pressed into syrup and vinegar. Two trees, and between them food, light and care for the body. Both are counted under the same words: We caused to grow. When I pour the oil or open a box of dates, do I remember who made the tree?",
+    "reflectionBn": "শস্য, আঙুর আর সবুজ পশুখাদ্যের পর তালিকায় আসে দুটি গাছের নাম: যয়তুন আর খেজুর। কোনোটারই বর্ণনা নেই, কারণ বর্ণনার দরকার ছিল না, সবাই চিনত। যয়তুন খাওয়া হয়, তার নিংড়ানো তেলও খাওয়া হয়। সেই তেলেই একসময় প্রদীপ জ্বলত, গায়েও মাখা হতো। খেজুর খাওয়া হয় নানা নামে, কাঁচা বা রান্না করে, আর তা থেকে নিংড়ে বের করা হয় শিরা আর সিরকা। মাত্র দুটি গাছ, অথচ এদের থেকেই আসে খাবার, আলো আর শরীরের যত্ন। দুটোই গোনা হয়েছে একই কথার অধীনে: আমি উৎপন্ন করলাম। তেল ঢালার সময় বা খেজুরের বাক্স খোলার সময় আমার কি মনে পড়ে, গাছটা কে বানিয়েছেন?",
+    "pointsEn": [
+      "Which ordinary thing on my table today have I stopped seeing as a gift, simply because it is always there?",
+      "One tree once gave a household both its food and its light: which single blessing in my life is quietly doing several jobs at once?",
+      "The palm's fruit is eaten raw, cooked and pressed into syrup: how many forms of one gift do I use each week without once asking where it came from?",
+      "When oil or dates come into my house, how much of them do I share with someone who has less?"
+    ],
+    "pointsBn": [
+      "আজ আমার খাবারের টেবিলে কোন সাধারণ জিনিসটাকে আমি আর নিয়ামত হিসেবে দেখি না, শুধু এজন্য যে সেটা সবসময়ই থাকে?",
+      "একটি গাছ একসময় একটি ঘরকে খাবারও দিত, আলোও দিত। আমার জীবনে কোন একটি নিয়ামত চুপচাপ একসঙ্গে কয়েকটা কাজ করে যাচ্ছে?",
+      "খেজুর খাওয়া হয় কাঁচা, রান্না করে, আবার তা থেকে শিরাও বানানো হয়। একই নিয়ামতের কতগুলো রূপ আমি প্রতি সপ্তাহে ব্যবহার করি, অথচ একবারও ভাবি না এগুলো কোথা থেকে এল?",
+      "তেল বা খেজুর যখন আমার ঘরে আসে, তার কতটুকু আমি এমন কাউকে দিই যার কাছে কম আছে?"
+    ],
+    "lessonEn": "Olive and palm feed, give light and serve the body in many forms; let each ordinary use of them remind you who caused them to grow, and thank Him.",
+    "lessonBn": "যয়তুন আর খেজুর নানা রূপে খাবার দেয়, আলো দেয়, শরীরের কাজে লাগে। এদের প্রতিটি সাধারণ ব্যবহার আপনাকে মনে করিয়ে দিক, কে এগুলো উৎপন্ন করেছেন, আর তাঁর শুকরিয়া আদায় করুন।"
   }
 };
 
