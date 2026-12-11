@@ -2807,6 +2807,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "69:45": {
+    "sections": [
+      {
+        "h": {
+          "en": "An Answer Inside an If",
+          "bn": "একটা 'যদি'-র জবাব"
+        },
+        "p": [
+          {
+            "en": "La-akhadhna minhu bil-yamin: We would have seized him by the right hand. In Arabic it is three words, and none of them stands alone. The lam at its head marks it as the answer to the condition opened in 69:44, wa-law taqawwala 'alayna ba'da l-aqawil, had he fabricated some sayings against Us. The answer then runs on into 69:46 and 69:47. Al-Muyassar sets the chain out in a single breath: had Muhammad claimed of Us something We did not say, We would have taken vengeance and seized him by the right, then cut the cord of his heart, and none of you could hold Our punishment back from him.",
+            "bn": "লাআখাযনা মিনহু বিলইয়ামীন: আমি অবশ্যই তাকে ডান হাতে পাকড়াও করতাম। আরবিতে মাত্র তিনটি শব্দ, তবে কোনোটিই একা দাঁড়িয়ে নেই। শুরুর 'লাম' জানিয়ে দেয়, এটি ৬৯:৪৪-এ খোলা শর্তের জবাব: ওয়া লাও তাকাওওয়ালা আলাইনা বা'দাল আকাবীল, সে যদি আমার নামে কিছু কথা বানিয়ে বলত। জবাবটা এরপর গড়িয়ে যায় ৬৯:৪৬ ও ৬৯:৪৭ পর্যন্ত। তাফসীরে মুয়াসসার পুরো শিকলটা এক নিঃশ্বাসে বলে দেয়। মুহাম্মাদ যদি আমার নামে এমন কিছু দাবি করতেন যা আমি বলিনি, আমি প্রতিশোধ নিতাম, ডান দিক থেকে পাকড়াও করতাম, তারপর তাঁর হৃদয়ের রশি কেটে দিতাম। আর তোমাদের কেউ আমার শাস্তি তাঁর থেকে ঠেকাতে পারত না।"
+          },
+          {
+            "en": "So the verse reports no event. It names what would have followed a fabrication, and the fabrication is the very thing the passage denies. The verses just before have said that the Qur'an is not a poet's word or a soothsayer's, but a sending-down from the Lord of the worlds; those verses have their own articles and are not retold here. This verse adds a different kind of proof, one drawn from what did not happen. Before weighing that proof, it is worth staying with the phrase itself, because the commentators fetched for this verse read bil-yamin in at least five ways.",
+            "bn": "অর্থাৎ আয়াতটি কোনো ঘটনার খবর দিচ্ছে না। মিথ্যা রচনা করলে কী হতো, সেটুকু বলছে, অথচ এই অংশটা ঠিক সেই রচনার দাবিকেই নাকচ করছে। আগের আয়াতগুলো বলে এসেছে, কুরআন কোনো কবির কথা নয়, কোনো গণকের কথাও নয়, এটি বিশ্বজগতের রবের পক্ষ থেকে নাযিল হওয়া বাণী। সেসব আয়াতের আলাদা প্রবন্ধ আছে, এখানে আর ফিরে বলা হবে না। এ আয়াত যোগ করে ভিন্ন ধরনের এক প্রমাণ, যা দাঁড়িয়ে আছে না-ঘটা একটা জিনিসের উপর। সে প্রমাণ মাপার আগে শব্দগুচ্ছটার কাছে একটু থামা দরকার। কারণ এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তাতে 'বিলইয়ামীন'-এর অন্তত পাঁচটি ব্যাখ্যা পাওয়া যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seized Without Delay",
+          "bn": "দেরি না করে পাকড়াও"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's own gloss sits in the slot the online edition files under 69:44, where he explains the whole conditional at once. Had Muhammad fabricated some false sayings and lied against Us, he writes, la-akhadhna minhu bil-yamin means: We would have seized him with power from Us and might, then cut the cord of his heart. He then states what that amounts to. Allah would have hastened the punishment on him and not deferred it. On this reading the right hand is not a limb at all. It is the force behind the grip, and the weight of the sentence falls on speed.",
+            "bn": "তাবারীর নিজের ব্যাখ্যা রয়েছে অনলাইন সংস্করণে ৬৯:৪৪-এর ঘরে, যেখানে তিনি পুরো শর্তবাক্যটা একসঙ্গে খুলে বলেন। মুহাম্মাদ যদি কিছু বাতিল কথা বানিয়ে আমার নামে মিথ্যা বলতেন, তবে 'লাআখাযনা মিনহু বিলইয়ামীন'-এর মানে: আমি আমার শক্তি ও ক্ষমতা দিয়ে তাঁকে ধরতাম, তারপর তাঁর হৃদয়ের রশি কেটে দিতাম। এরপর তিনি বলে দেন এর সারকথা। আল্লাহ তাঁকে শাস্তি দিতে দেরি করতেন না, সঙ্গে সঙ্গেই দিতেন। এ পাঠে ডান হাত কোনো অঙ্গ নয়, মুঠোর পেছনের শক্তি। আর বাক্যের জোরটা পড়ে দ্রুততার উপর।"
+          },
+          {
+            "en": "Ibn Kathir, in the abridged English rendering, reads it from the side of time as well. If Muhammad had forged something against Us, as they claim, adding to the Message or removing from it, or saying anything of his own while attributing it to Us, then We would surely be swift in punishing him. He follows at once with a clause this article returns to later: \"And of course, Muhammad ﷺ did not do any of this.\" The swiftness matters. A warning that names punishment without delay makes its absence plain to anyone who watches the years go by.",
+            "bn": "ইবনে কাসীরও, সংক্ষিপ্ত ইংরেজি সংস্করণে, সময়ের দিক থেকেই পড়েন। তাঁর ভাষায় আল্লাহ যেন বলছেন: মুহাম্মাদ যদি আমার নামে কিছু বানিয়ে বলতেন, যেমনটা ওরা দাবি করে, বাণীতে কিছু জুড়তেন বা কিছু বাদ দিতেন, কিংবা নিজের কথা আমার নামে চালাতেন, তবে আমি তাঁকে শাস্তি দিতে মোটেও দেরি করতাম না। সঙ্গে সঙ্গেই তিনি একটি বাক্য যোগ করেন, যাতে এ প্রবন্ধ পরে ফিরবে: আর বলা বাহুল্য, মুহাম্মাদ ﷺ এর কিছুই করেননি। দ্রুততার কথাটা গুরুত্বপূর্ণ। যে সতর্কবাণী বিলম্বহীন শাস্তির কথা বলে, বছরের পর বছর তা না আসাটা যে-কোনো দর্শকের চোখে স্পষ্ট হয়ে ওঠে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where a Thing's Strength Lies",
+          "bn": "শক্তি থাকে ডান দিকে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi opens with the same sense: bil-yamin means by power and might, so the verse says We would have seized him by force. The word min, he notes, is a connective that adds nothing to the meaning. Why name power and might by the right hand? Because, he says, quoting al-Qutabi, the strength of everything lies in its right side, and he adds that this is the meaning of what Ibn 'Abbas and Mujahid said. Al-Baghawi names Ibn 'Abbas for the same reading, We would have seized him by power and might, and repeats the reason: a thing's strength lies in its right.",
+            "bn": "কুরতুবীও শুরু করেন একই অর্থ দিয়ে: বিলইয়ামীন মানে শক্তি ও ক্ষমতা দিয়ে, অর্থাৎ আমি তাকে জোর খাটিয়ে পাকড়াও করতাম। তাঁর মতে এখানে 'মিন' শব্দটি সংযোগের জন্য, অর্থে কিছু যোগ করে না। শক্তি ও ক্ষমতাকে ডান হাত বলা হলো কেন? কুতাবীর কথা উদ্ধৃত করে তিনি বলেন, প্রতিটি জিনিসের শক্তি থাকে তার ডান দিকে। সঙ্গে জানান, ইবনে আব্বাস (রাঃ) ও মুজাহিদের কথার অর্থও এটাই। বাগাবীও এ ব্যাখ্যা ইবনে আব্বাস (রাঃ)-এর নামে দেন: আমি তাকে শক্তি ও ক্ষমতা দিয়ে ধরতাম। কারণটাও তিনি একই বলেন। যে-কোনো জিনিসের জোর থাকে তার ডান দিকে।"
+          },
+          {
+            "en": "Both support it with a line by the poet ash-Shammakh about a man named 'Araba: whenever a banner is raised for glory, 'Araba takes it up bil-yamin, that is, with strength. Al-Qurtubi identifies 'Araba as a man of the Ansar from al-Aws, and adds a line from another poet: when I saw the sun's light shining out, I took what I needed from it with my right hand. Ibn Kathir's Arabic text gives a close form of the same reading as one view: We would have punished him with the right, because the right hand is the harder in its grip.",
+            "bn": "দুজনেই এর পক্ষে কবি শাম্মাখের একটি পঙ্‌ক্তি আনেন, আরাবা নামে এক ব্যক্তিকে নিয়ে লেখা। মর্যাদার কোনো পতাকা উঠলেই আরাবা তা 'বিলইয়ামীন' তুলে নেয়, মানে শক্তি দিয়ে। কুরতুবী জানান, আরাবা ছিলেন আনসারের আওস গোত্রের লোক। তিনি আরেক কবির একটি পঙ্‌ক্তিও যোগ করেন: যখন দেখলাম সূর্যের আলো ঝলমল করছে, ডান হাতে তা থেকে নিজের প্রয়োজনটুকু নিয়ে নিলাম। ইবনে কাসীরের আরবি পাঠে এ ব্যাখ্যারই কাছাকাছি একটি রূপ একটি মত হিসেবে এসেছে: আমি তাকে ডান হাতে শাস্তি দিতাম, কারণ ডান হাতের মুঠোই বেশি কঠিন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Taken by Right",
+          "bn": "হক অনুযায়ী পাকড়াও"
+        },
+        "p": [
+          {
+            "en": "A second reading moves the word from force to justice. Al-Qurtubi reports from as-Suddi and al-Hakam that bil-yamin means bil-haqq, by right. He then quotes the same half-line of ash-Shammakh, 'Araba takes it bil-yamin, and reads it this time as by entitlement, by having earned it. One line of poetry thus serves two readings: in the first, 'Araba takes up the banner because he is strong enough; in the second, because the honour is his due. The verse can carry either sense, and the commentators let the poem carry both.",
+            "bn": "দ্বিতীয় একটি ব্যাখ্যা শব্দটিকে শক্তি থেকে সরিয়ে আনে ন্যায়ের দিকে। কুরতুবী সুদ্দী ও হাকাম থেকে বর্ণনা করেন, বিলইয়ামীন মানে বিলহাক্ক, অর্থাৎ হক অনুযায়ী। এরপর তিনি শাম্মাখের সেই আধা পঙ্‌ক্তিটাই আবার আনেন, আরাবা তা 'বিলইয়ামীন' তুলে নেয়। এবার অর্থ করেন: প্রাপ্য হিসেবে, যোগ্যতা দিয়ে অর্জন করে। একই পঙ্‌ক্তি তাই দুই ব্যাখ্যার কাজে লাগে। প্রথমটিতে আরাবা পতাকা তোলে কারণ তার গায়ে জোর আছে। দ্বিতীয়টিতে কারণ সম্মানটা তার পাওনা। আয়াত দুটো অর্থই বহন করতে পারে, আর মুফাসসিরগণ কবিতাটিকেও দুটোই বহন করতে দেন।"
+          },
+          {
+            "en": "Al-Baghawi in fact puts this reading first. Some say min is a connective, he writes, so the sense is: We would have seized him and taken vengeance on him bil-yamin, that is, by right. He supports it with 37:28, where the misled say to those who misled them, kuntum ta'tunana 'an al-yamin, you used to come at us from the right, which he explains as from the side of truth. On this reading the image is less about how hard the grip would close and more about the grounds for it: the seizing would be deserved.",
+            "bn": "বাগাবী আসলে এ ব্যাখ্যাটাই আগে আনেন। তিনি লেখেন, কারও মতে 'মিন' এখানে সংযোগমাত্র। তাহলে অর্থ দাঁড়ায়: আমি তাকে ধরতাম এবং বিলইয়ামীন, অর্থাৎ হক অনুযায়ী, তার থেকে প্রতিশোধ নিতাম। এর সমর্থনে তিনি আনেন ৩৭:২৮, যেখানে পথভ্রষ্টরা তাদের পথভ্রষ্টকারীদের বলবে: কুনতুম তা'তূনানা আনিল ইয়ামীন, তোমরা আমাদের কাছে আসতে ডান দিক থেকে। বাগাবী এর ব্যাখ্যা করেন: সত্যের দিক থেকে। এ পাঠে ছবিটা মুঠো কত শক্ত হবে তা নিয়ে ততটা নয়। কথা হলো পাকড়াওয়ের ভিত্তি নিয়ে। সে পাকড়াও হতো ন্যায্য, প্রাপ্য শাস্তি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Hand Taken in Disgrace",
+          "bn": "অপমান করে হাত ধরা"
+        },
+        "p": [
+          {
+            "en": "The third reading takes the right hand literally, as an image. At-Tabari relays it after his own gloss, introduced with \"it has been said\": We would have seized him by the right one of his two hands. Those who hold it say this is a likeness, meaning We would have humbled and disgraced him, then cut his watin after that. It is like a man in authority who wants to show contempt for someone standing before him and says to one of his aides: take him by the hand, stand him up, and do such and such with him.",
+            "bn": "তৃতীয় ব্যাখ্যা ডান হাতকে আক্ষরিক অর্থে নেয়, তবে একটি ছবি হিসেবে। তাবারী নিজের ব্যাখ্যার পর এটি উল্লেখ করেন 'বলা হয়েছে' কথাটি দিয়ে: আমি তার দুই হাতের মধ্যে ডান হাতটি ধরে তাকে পাকড়াও করতাম। এ মতের লোকেরা বলেন, কথাটা একটা উপমা। মানে আমি তাকে হেয় ও অপদস্থ করতাম, তারপর তার ওয়াতীন কেটে দিতাম। ব্যাপারটা ক্ষমতাবান কোনো লোকের মতো, যে সামনে দাঁড়ানো কাউকে তুচ্ছ করে দেখাতে চায়। সে তার এক সহকারীকে বলে: ওর হাত ধরো, ওকে দাঁড় করাও, তারপর ওর সঙ্গে এই এই করো।"
+          },
+          {
+            "en": "Al-Qurtubi gives this reading under at-Tabari's name: the speech is framed as humiliation, after people's custom of taking by the hand someone who is to be punished, as a ruler says of a man he means to disgrace, take his hands. Al-Baghawi gives it as one view, unnamed, with the same ruler and aide. Ibn Kathir's Arabic lists its bare form as a second view: We would have seized his right hand. So at-Tabari himself relays the image as what others said, while al-Qurtubi presents it as at-Tabari's own.",
+            "bn": "কুরতুবী এ ব্যাখ্যা দেন তাবারীর নামে। তাঁর বর্ণনায় কথাটা এসেছে অপমানের ভঙ্গিতে, মানুষের সেই রীতি অনুযায়ী, যেখানে শাস্তি পেতে যাচ্ছে এমন লোকের হাত ধরা হয়। যেমন শাসক যাকে হেয় করতে চায়, তার সম্পর্কে বলে: ওর হাত দুটো ধরো। বাগাবী এটি দেন একটি মত হিসেবে, কারও নাম ছাড়া, সেই শাসক আর সহকারীর উপমা সহ। ইবনে কাসীরের আরবি পাঠ এর সাদামাটা রূপটি দ্বিতীয় মত হিসেবে রাখে: আমি তার ডান হাত ধরে ফেলতাম। লক্ষ করার মতো একটা পার্থক্য আছে। তাবারী নিজে ছবিটা অন্যদের কথা হিসেবে উল্লেখ করেন, আর কুরতুবী সেটা তুলে ধরেন তাবারীরই মত হিসেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Severed, Stilled, or Struck",
+          "bn": "কাটা, থামানো, না আঘাত"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records two further views. Al-Hasan said: We would have cut off his right hand. Niftawayh read it as restraint rather than wounding: We would have gripped his right hand and held it back from acting. Both keep the hand literal but give it a different fate, one severed and the other stilled. Ma'arif al-Qur'an offers a picture of its own and marks it with a \"probably\": when a condemned man is executed, the executioner stands facing him, so that his left hand meets the guilty man's right; he holds him with the left and strikes with the right.",
+            "bn": "কুরতুবী আরও দুটি মত উল্লেখ করেন। হাসান বলেছেন: আমি তার ডান হাত কেটে দিতাম। নিফতাওয়াইহ একে আঘাত নয়, আটকে রাখা অর্থে পড়েছেন: আমি তার ডান হাত চেপে ধরে কাজ করা থেকে থামিয়ে দিতাম। দুটি মতেই হাত আক্ষরিক হাত, তবে পরিণতি আলাদা। একটিতে হাত কাটা পড়ে, অন্যটিতে অচল হয়ে যায়। মাআরিফুল কুরআন নিজের একটা ছবি দেয়, আর সঙ্গে 'সম্ভবত' শব্দটি জুড়ে দেয়। মৃত্যুদণ্ড কার্যকরের সময় জল্লাদ দণ্ডিত লোকটির মুখোমুখি দাঁড়ায়। ফলে জল্লাদের বাঁ হাত পড়ে অপরাধীর ডান হাতের সামনে। বাঁ হাতে সে তাকে ধরে রাখে, আর ডান হাতে আঘাত করে।"
+          },
+          {
+            "en": "That makes five readings beside Ma'arif's picture: force and might, from al-Qutabi and given as the sense of Ibn 'Abbas and Mujahid, which is also at-Tabari's own gloss; right and due, from as-Suddi and al-Hakam, and al-Baghawi's first; the hand taken in disgrace, which at-Tabari relays; the hand cut off, from al-Hasan; and the hand held still, from Niftawayh. The sources fetched for this verse set them side by side, and they are left that way here. None of them softens the outcome. On every reading the grip is Allah's, and 69:46 completes it.",
+            "bn": "মাআরিফের ছবি বাদ দিলে ব্যাখ্যা দাঁড়াল পাঁচটি। এক, শক্তি ও ক্ষমতা: কুতাবীর কথা, যাকে ইবনে আব্বাস (রাঃ) ও মুজাহিদের অর্থ বলা হয়েছে, আর তাবারীর নিজের ব্যাখ্যাও এটি। দুই, হক ও প্রাপ্য: সুদ্দী ও হাকামের মত, বাগাবী যা আগে এনেছেন। তিন, অপমান করে হাত ধরা, যা তাবারী উল্লেখ করেছেন। চার, হাত কেটে ফেলা, হাসানের মত। পাঁচ, হাত অচল করে রাখা, নিফতাওয়াইহের মত। এ আয়াতের জন্য দেখা তাফসীরগুলো মতগুলো পাশাপাশি রেখেছে, এখানেও সেভাবেই রইল। তবে কোনো মতই পরিণতিকে নরম করে না। যে পাঠই নিন, মুঠোটা আল্লাহর, আর ৬৯:৪৬ সেটা পূর্ণ করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Proof From a Grip Never Closed",
+          "bn": "যে মুঠো কখনো বন্ধ হয়নি"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di reads the verse together with 69:46 and turns it into an argument. Were it supposed that the Messenger, hasha wa kalla, far be it and never, had fabricated against Allah, He would have hastened the punishment on him and seized him with the seizing of One Mighty and Able. The interjection is placed inside the very sentence of supposition, so that the hypothesis is not voiced for a moment without its denial. He then gives the reason the punishment would have come: Allah is Wise, and has power over all things.",
+            "bn": "সা'দী আয়াতটিকে ৬৯:৪৬-এর সঙ্গে মিলিয়ে পড়েন এবং একে একটি যুক্তিতে পরিণত করেন। ধরা যাক রাসূল, হাশা ওয়া কাল্লা, কখনোই নয়, আল্লাহর নামে কিছু বানিয়ে বলেছেন। তাহলে আল্লাহ তাঁকে শাস্তি দিতে দেরি করতেন না। পরাক্রমশালী, সর্বশক্তিমানের পাকড়াওয়ে তাঁকে ধরতেন। লক্ষ করুন, 'হাশা ওয়া কাল্লা' বসানো হয়েছে ধরে-নেওয়া বাক্যটার ঠিক ভেতরেই। ফলে অনুমানটা এক মুহূর্তের জন্যও অস্বীকৃতি ছাড়া উচ্চারিত হয় না। এরপর তিনি বলেন শাস্তি কেন আসত। কারণ আল্লাহ প্রজ্ঞাময়, আর সব কিছুর উপর ক্ষমতাবান।"
+          },
+          {
+            "en": "His wisdom, as-Sa'di continues, requires that He not give respite to anyone who lies against Him, claiming that Allah has made lawful to him the blood and wealth of those who oppose him, and that he and his followers are saved while whoever opposes him is ruined. Then comes the conclusion. Since Allah supported His Messenger with miracles, proved the truth of what he brought with clear signs, gave him victory over his enemies and power over them, that is the greatest testimony from Allah to his messengership.",
+            "bn": "সা'দী আরও বলেন, তাঁর প্রজ্ঞা চায় না যে তাঁর নামে মিথ্যা রটনাকারীকে তিনি অবকাশ দেবেন। এমন লোক, যে দাবি করে আল্লাহ তার বিরোধীদের রক্ত ও সম্পদ তার জন্য হালাল করেছেন, সে ও তার অনুসারীরা মুক্তি পাবে, আর যে তার বিরোধিতা করবে সে ধ্বংস হবে। এরপর আসে উপসংহার। আল্লাহ তাঁর রাসূলকে মুজিযা দিয়ে শক্তি জুগিয়েছেন, স্পষ্ট নিদর্শন দিয়ে তাঁর আনা বাণীর সত্যতা প্রমাণ করেছেন, শত্রুর বিরুদ্ধে বিজয় দিয়েছেন, তাদের উপর কর্তৃত্ব দিয়েছেন। তাঁর রিসালাতের পক্ষে আল্লাহর এর চেয়ে বড় সাক্ষ্য আর নেই।"
+          },
+          {
+            "en": "Ibn Kathir reaches the same conclusion in fewer words: the meaning of all this is that he is \"truthful, righteous and guided\", because Allah determined what he is to convey and helps him with miracles and definite proofs. Ma'arif al-Qur'an calls it an invincible argument put in strong language, assuming the impossible to make the ignorant realise the worst case. None of the tafsir files fetched for this verse attaches a hadith to it, so none is offered here, and none of them gives a cause of revelation for it.",
+            "bn": "ইবনে কাসীর একই সিদ্ধান্তে পৌঁছান আরও কম কথায়। এ সবের মর্ম হলো, তিনি সত্যবাদী, সৎপথে চলা ও হিদায়াতপ্রাপ্ত। কারণ তিনি কী পৌঁছাবেন তা আল্লাহই নির্ধারণ করেছেন, আর মুজিযা ও অকাট্য প্রমাণ দিয়ে তাঁকে সাহায্য করেছেন। মাআরিফুল কুরআন একে বলে অখণ্ডনীয় যুক্তি, যা কঠিন ভাষায় রাখা হয়েছে। অসম্ভবকে ধরে নিয়ে অজ্ঞদের সবচেয়ে খারাপ পরিণতিটা বুঝিয়ে দেওয়াই এর উদ্দেশ্য। এ আয়াতের জন্য দেখা কোনো তাফসীর ফাইলে এর সঙ্গে যুক্ত কোনো হাদিস নেই, তাই এখানে কোনো হাদিস আনা হলো না। নাযিলের কোনো প্রেক্ষাপটও তারা উল্লেখ করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said of Him, Not a Rule",
+          "bn": "তাঁকে নিয়েই বলা, সাধারণ নিয়ম নয়"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an adds a caution worth keeping. The verse, it says, refers to a theoretical situation relating to the Messenger of Allah in particular: if he were to concoct a word and impute it to Allah, this is how he would have been dealt with. A hypothetical situation is not an actual one, and so, Ma'arif argues, the verse does not set down a universal principle that every impostor who lays claim to prophethood will be destroyed in this way. History, it notes, records such claims with no such punishment following.",
+            "bn": "মাআরিফুল কুরআন একটা সতর্কতা যোগ করে, যা মনে রাখার মতো। তার মতে আয়াতটি বিশেষভাবে আল্লাহর রাসূলকে নিয়ে একটা তাত্ত্বিক অবস্থার কথা বলছে: তিনি যদি কোনো কথা বানিয়ে আল্লাহর নামে চালাতেন, তাঁর সঙ্গে এমন আচরণই করা হতো। ধরে-নেওয়া অবস্থা আর বাস্তবে ঘটা অবস্থা এক নয়। তাই মাআরিফের যুক্তি, আয়াতটি এমন কোনো সাধারণ নিয়ম বেঁধে দেয় না যে নবুওয়াতের দাবিদার প্রত্যেক প্রতারক এভাবেই ধ্বংস হবে। ইতিহাসে এমন দাবি অনেক এসেছে, কিন্তু এ ধরনের শাস্তি নেমে আসেনি, সে কথাও মাআরিফ উল্লেখ করে।"
+          },
+          {
+            "en": "That caution protects the verse from two misuses. It is no measuring rod for judging anyone by whether calamity has struck them, and it licenses nothing against any living person or community; it describes one supposition about one Messenger, as the text describes it. Nor does it present the Messenger ﷺ as one who did or might do what it supposes. It names him because he is the one the charge was aimed at, and it answers the charge by naming what never happened. Everything it narrates stays inside that if.",
+            "bn": "এ সতর্কতা আয়াতটিকে দুই রকম অপব্যবহার থেকে বাঁচায়। কারও উপর বিপদ এসেছে কি না, তা দেখে তাকে বিচার করার মাপকাঠি এ আয়াত নয়। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধেও এটি কিছুর অনুমতি দেয় না। আয়াত শুধু একজন রাসূলকে নিয়ে একটা ধরে-নেওয়া কথা বলে, ঠিক যেভাবে বলে সেভাবেই। আবার রাসূল ﷺ এমন কিছু করেছেন বা করতে পারতেন, এমন ইঙ্গিতও এতে নেই। তাঁর কথা এসেছে কারণ অভিযোগটা তাঁকেই লক্ষ্য করে ছোড়া হয়েছিল। আর আয়াত সে অভিযোগের জবাব দেয় যা কখনো ঘটেনি তার কথা বলে। পুরো বর্ণনাটাই থাকে সেই 'যদি'-র ভেতরে।"
+          },
+          {
+            "en": "For the reader, the verse still carries a lesson that needs no supposition. If the warning set over a mere hypothesis about the most truthful of messengers is this severe, a believer's own words about the religion deserve care. To say \"Allah says\" or \"the Prophet said\" is to attach one's speech to a name that is not one's own. The verse invites us to check a quotation before repeating it, to keep opinion labelled as opinion, and to hear the Qur'an as speech whose Sender stands behind every word. The passage then turns, in 69:48 to 69:50, to who is reminded by it and who will regret it.",
+            "bn": "পাঠকের জন্য আয়াতটিতে এমন এক শিক্ষাও আছে, যার জন্য কিছু ধরে নিতে হয় না। সবচেয়ে সত্যবাদী রাসূলকে নিয়ে নিছক একটা অনুমানের উপর যদি এত কঠিন সতর্কবাণী থাকে, তাহলে দ্বীন নিয়ে একজন মুমিনের নিজের মুখের কথাও সাবধানে বলার দাবি রাখে। 'আল্লাহ বলেছেন' বা 'নবী ﷺ বলেছেন' বলা মানে নিজের কথাকে এমন এক নামের সঙ্গে জুড়ে দেওয়া, যা নিজের নয়। আয়াত আমাদের ডাকে: কোনো উদ্ধৃতি আওড়ানোর আগে যাচাই করুন, নিজের মতকে মত বলেই রাখুন, আর কুরআনকে শুনুন এমন বাণী হিসেবে যার প্রতিটি শব্দের পেছনে এর প্রেরক আছেন। এরপর ৬৯:৪৮ থেকে ৬৯:৫০ জানায়, এ বাণী কাকে উপদেশ দেয় আর কার জন্য আফসোস হয়ে দাঁড়ায়।"
+          }
+        ]
+      }
+    ]
+  },
   "69:48": {
     "sections": [
       {

@@ -56543,6 +56543,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Every authority you hold, over people, work or words, will one day be gone from you; use it now in ways you will be glad to answer for.",
     "lessonBn": "মানুষ, কাজ বা কথার উপর আপনার যত ক্ষমতা আছে, একদিন সবই আপনার কাছ থেকে চলে যাবে। তাই এখনই তা এমনভাবে কাজে লাগান, যার জবাব দিতে সেদিন আপনি খুশি হবেন।"
+  },
+  "69:45": {
+    "reflectionEn": "Three Arabic words, and they stand inside an 'if'. Had the Messenger made up sayings and laid them at Allah's door, Allah would have seized him by the right hand, then cut his life-artery. It never happened, and the passage is built to show that: a supposition spelled out in full, so that its absence can be seen. He conveyed the message for years, was supported and given victory, and that grip never closed on him. The silence is itself a witness. The right hand is read as strength, as right, or as a hand taken in disgrace, and every reading is severe. So the verse turns to me. How carefully do I handle words I claim come from Allah or His Messenger ﷺ?",
+    "reflectionBn": "আরবিতে তিনটি শব্দ, আর তিনটিই একটা 'যদি'-র ভেতরে দাঁড়িয়ে। রাসূল যদি নিজে কথা বানিয়ে আল্লাহর নামে চালিয়ে দিতেন, আল্লাহ তাঁকে ডান হাতে পাকড়াও করতেন, তারপর তাঁর জীবনশিরা কেটে দিতেন। এমন কিছু কখনো ঘটেনি। আয়াতগুলোর গড়নই সেটা দেখায়: পুরো একটা ধরে-নেওয়া কথা সাজিয়ে রাখা হয়েছে, যাতে চোখে পড়ে যে তা ঘটেনি। বছরের পর বছর তিনি বাণী পৌঁছেছেন, আল্লাহর সাহায্য পেয়েছেন, বিজয় পেয়েছেন, অথচ সেই মুঠো কখনো তাঁর উপর বন্ধ হয়নি। এই নীরবতাই এক সাক্ষ্য। ডান হাত বলতে কেউ বোঝেন শক্তি, কেউ হক, কেউ অপমান করে হাত ধরে নিয়ে যাওয়া। যে অর্থই নিন, কঠোরতা কমে না। তাই আয়াতটি এবার আমার দিকে ফেরে। যে কথা আমি আল্লাহ বা তাঁর রাসূল ﷺ-এর বলে চালাই, তা নিয়ে আমি কতটা সাবধান?",
+    "pointsEn": [
+      "When I quote a verse or a hadith, have I checked it, or do I repeat what sounds right because it suits my point?",
+      "Have I ever said 'Islam says' about something that is only my own opinion or my family's habit?",
+      "What does it tell me that the one who brought this Book taught for years and was never seized as this verse describes?",
+      "If a warning this severe is set even over a supposition about the most truthful of people, how lightly do I treat my own words about the religion?",
+      "Do I read this Book as something to be measured against my tastes, or as speech whose Sender stands behind every word?"
+    ],
+    "pointsBn": [
+      "কোনো আয়াত বা হাদিস উদ্ধৃত করার আগে আমি কি যাচাই করি, নাকি নিজের কথার সঙ্গে মিলে যায় বলে শোনা কথাই আওড়াই?",
+      "যা শুধু আমার নিজের মত বা পরিবারের অভ্যাস, তাকে কি কখনো 'ইসলাম বলে' বলে চালিয়ে দিয়েছি?",
+      "যিনি এ কিতাব নিয়ে এসেছেন, বছরের পর বছর শিক্ষা দিয়েছেন, অথচ আয়াতে বলা সেই পাকড়াও তাঁকে কখনো ছোঁয়নি। এ থেকে আমি কী বুঝি?",
+      "সবচেয়ে সত্যবাদী মানুষটিকে নিয়ে একটা ধরে-নেওয়া কথার উপরেও যদি এত কঠিন সতর্কবাণী থাকে, দ্বীন নিয়ে নিজের মুখের কথাকে আমি কত হালকাভাবে নিই?",
+      "এ কিতাবকে আমি কি নিজের রুচির মাপে মেপে পড়ি, নাকি এমন বাণী হিসেবে পড়ি যার প্রতিটি শব্দের পেছনে এর প্রেরক দাঁড়িয়ে আছেন?"
+    ],
+    "lessonEn": "This verse is a supposition that never came true: the Messenger ﷺ conveyed only what he was given. So never put words in the mouth of Allah or His Messenger.",
+    "lessonBn": "আয়াতটি এমন এক ধরে-নেওয়া কথা যা কখনো ঘটেনি: রাসূল ﷺ যা পেয়েছেন, শুধু তা-ই পৌঁছে দিয়েছেন। তাই আল্লাহ বা তাঁর রাসূলের মুখে কখনো নিজের কথা বসাবেন না।"
   }
 };
 
