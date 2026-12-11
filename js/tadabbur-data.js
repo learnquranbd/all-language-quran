@@ -54349,6 +54349,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Every word that leaves your mouth has a ready witness; weigh it before you speak, and do not let any good word go unsaid.",
     "lessonBn": "মুখ থেকে বের হওয়া প্রতিটি কথার একজন প্রস্তুত সাক্ষী আছে। বলার আগে কথাটা মেপে নিন, আর কোনো ভালো কথা না বলে রেখে দেবেন না।"
+  },
+  "50:10": {
+    "reflectionEn": "After the rain and the harvested grain, the verse lifts the eye. Palms stand tall, and near their tops the fruit sits packed in layers, still wrapped in its sheath. Nothing about them is hurried. The cluster forms out of sight, folded close, and is no longer called layered once it opens; then it becomes food that people eat fresh and store away. The passage sets all this before people who doubted that the dead could rise, and the next verse draws the line plainly: the land is brought to life, and so will be the coming forth. When did I last look up at something growing and think of the One who raised it?",
+    "reflectionBn": "বৃষ্টি আর কেটে আনা শস্যের কথার পর আয়াতটি চোখ উপরে তুলে দেয়। খেজুরগাছ দাঁড়িয়ে আছে উঁচু হয়ে, আর তার মাথার কাছে ফল থরে থরে সাজানো, তখনো খোসায় মোড়া। কোনো তাড়াহুড়ো নেই। গুচ্ছটা তৈরি হয় চোখের আড়ালে, গায়ে গা লাগিয়ে, আর খোসা ফেটে বেরিয়ে এলে তাকে আর থরে থরে সাজানো বলা হয় না। তারপর তা হয় খাবার, যা মানুষ টাটকা খায়, তুলেও রাখে। যারা সন্দেহ করত মৃতেরা আবার উঠবে কি না, এই পুরো দৃশ্য তাদের সামনেই রাখা। পরের আয়াত কথাটা খোলাখুলি বলে দেয়: মরা জমিকে জীবন দেওয়া হয়, আর এভাবেই হবে বেরিয়ে আসা। শেষ কবে আমি বেড়ে ওঠা কোনো কিছুর দিকে তাকিয়ে তাঁর কথা ভেবেছি, যিনি তাকে বড় করে তুলেছেন?",
+    "pointsEn": [
+      "The next time I eat a date or any fruit, will I stop once to think of the tree, the rain, and the One who sent both?",
+      "What in my life is growing slowly and out of sight, and am I patient with it until its time comes?",
+      "Do I treat ordinary food as a sign that points beyond itself, or only as something to eat?",
+      "When I meet a verse I do not yet understand, do I keep it with me and return to it, or let it slip away?",
+      "How does the yearly revival of dry land change the way I think about my own return to Allah?"
+    ],
+    "pointsBn": [
+      "এরপর যখন খেজুর বা যেকোনো ফল খাব, একবার থেমে কি গাছটার কথা ভাবব, বৃষ্টির কথা ভাবব, আর তাঁর কথা, যিনি দুটোই পাঠিয়েছেন?",
+      "আমার জীবনে কোন জিনিস ধীরে ধীরে, চোখের আড়ালে বেড়ে উঠছে? তার সময় না আসা পর্যন্ত আমি কি ধৈর্য ধরে আছি?",
+      "রোজকার খাবারকে আমি কি এমন নিদর্শন হিসেবে দেখি, যা নিজের বাইরে কিছুর দিকে ইশারা করে, নাকি শুধু খাওয়ার জিনিস হিসেবে?",
+      "যে আয়াত এখনো বুঝি না, তা কি মনে ধরে রেখে বারবার তার কাছে ফিরে যাই, নাকি হাত থেকে ছুটে যেতে দিই?",
+      "শুকনো জমি প্রতি বছর আবার সবুজ হয়ে ওঠে। এটা দেখে আল্লাহর কাছে নিজের ফিরে যাওয়া নিয়ে আমার ভাবনা কতটা বদলায়?"
+    ],
+    "lessonEn": "Look up at the tall palm and its layered fruit, and let provision you never made remind you of the One who will raise the dead.",
+    "lessonBn": "উঁচু খেজুরগাছ আর তার থরে থরে সাজানো ফলের দিকে তাকান। যে রিযক আপনি নিজে বানাননি, তা আপনাকে মনে করিয়ে দিক তাঁর কথা, যিনি মৃতদের আবার জীবিত করবেন।"
   }
 };
 

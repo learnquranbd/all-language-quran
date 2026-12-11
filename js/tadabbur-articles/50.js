@@ -607,6 +607,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "50:10": {
+    "sections": [
+      {
+        "h": {
+          "en": "Palms Added to the Harvest",
+          "bn": "শস্যের পাশে খেজুরগাছ"
+        },
+        "p": [
+          {
+            "en": "Surah Qaf answers a doubt voiced in 50:3, whether people who have died and turned to dust can return. The reply begins with looking: the sky built without rifts in 50:6, the earth spread out and planted in 50:7, rain sent down in 50:9 to grow gardens and the grain of the harvest. Our verse, five Arabic words, adds one more growing thing: wa n-nakhla basiqatin laha tal'un nadid, and the palms, tall, with tal' layered one upon another. Then 50:11 calls all of it provision for the servants and turns it toward the return.",
+            "bn": "সূরা কাফ ৫০:৩ আয়াতে ওঠা এক সন্দেহের জবাব দেয়: মরে মাটি হয়ে যাওয়া মানুষ কি আবার ফিরে আসবে? জবাবের শুরু তর্ক দিয়ে নয়, তাকানো দিয়ে। ৫০:৬ আয়াতে ফাটলহীন করে বানানো আকাশ। ৫০:৭ আয়াতে বিছিয়ে দেওয়া, গাছপালায় ভরা পৃথিবী। ৫০:৯ আয়াতে নেমে আসা বৃষ্টি, যা দিয়ে জন্মায় বাগান আর কেটে আনার শস্য। আমাদের আয়াতটি আরবিতে মাত্র পাঁচ শব্দ, আর তা এই তালিকায় আরও একটি জিনিস যোগ করে: ওয়ান-নাখলা বাসিকাতিন লাহা তাল'উন নাদীদ, আর উঁচু খেজুরগাছ, যার তাল' থরে থরে সাজানো। এরপর ৫০:১১ আয়াত এসব কিছুকে বলে বান্দাদের রিযক, আর সেখান থেকেই কথাটাকে ঘুরিয়ে দেয় ফিরে যাওয়ার দিকে।"
+          },
+          {
+            "en": "The commentators read the palms as still governed by the verb of the verse before. At-Tabari paraphrases: and We made grow, by the water We sent down from the sky, the palms, tall. Al-Qurtubi gives the grammar behind that reading. An-nakhl is in the accusative, joined back to wa-habba l-hasid, the grain of the harvest, so it is a further object of fa-anbatna, We made grow. Basiqat, he says, is a hal, a word that describes the palms' state. The Muyassar's one line keeps the same frame: We made the palms grow tall, with tal' stacked one above another.",
+            "bn": "তাফসীরকারেরা খেজুরগাছকে আগের আয়াতের ক্রিয়ার অধীনেই পড়েন। তাবারী কথাটা খুলে বলেন এভাবে: আকাশ থেকে যে পানি নামিয়েছি, তা দিয়ে আমি জন্মিয়েছি খেজুরগাছ, উঁচু উঁচু। এই পড়ার পেছনের ব্যাকরণ দেন কুরতুবী। আন-নাখল শব্দটি যবর দিয়ে পড়া হয়, কারণ তা ফিরে গিয়ে জুড়েছে ওয়া হাব্বাল হাসীদ, অর্থাৎ কেটে আনার শস্যের সঙ্গে। ফলে এটিও ফা-আনবাতনা, আমি জন্মিয়েছি, ক্রিয়ার আরেকটি কর্ম। তাঁর মতে বাসিকাত হলো হাল, যা খেজুরগাছের অবস্থা বর্ণনা করে। মুয়াসসারও এক লাইনে একই কাঠামো রাখে: আমি খেজুরগাছকে উঁচু করে জন্মিয়েছি, যার তাল' একটার উপর আরেকটা সাজানো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tall, Upright or Laden",
+          "bn": "দীর্ঘ, সোজা, নাকি ফলভারী"
+        },
+        "p": [
+          {
+            "en": "Basiqat comes from the root b-s-q, and most of the early authorities explain it as tall. Ibn Kathir glosses it tiwalan shahiqat, tall and towering, and names Ibn 'Abbas, Mujahid, 'Ikrima, al-Hasan, Qatada and as-Suddi among those who said al-basiqat are the tall ones. At-Tabari, who takes the same sense, gives the chains: from Ibn 'Abbas by two routes, from 'Ikrima, from Mujahid, from Qatada by two routes, and from Ibn Zayd, who said al-busuq is length. Al-Baghawi reports tall from Mujahid, 'Ikrima and Qatada, and the Muyassar and as-Sa'di both say tiwal.",
+            "bn": "বাসিকাত শব্দের মূল ব-স-ক, আর প্রথম যুগের অধিকাংশ আলেম এর অর্থ করেছেন দীর্ঘ, উঁচু। ইবন কাসীর লেখেন তিওয়ালান শাহিকাত, দীর্ঘ ও আকাশছোঁয়া। যারা বলেছেন আল-বাসিকাত মানে দীর্ঘগুলো, তাদের মধ্যে তিনি নাম নেন ইবন আব্বাস (রাঃ), মুজাহিদ, ইকরিমা, হাসান, কাতাদা ও সুদ্দীর। তাবারীও এই অর্থই নেন এবং সনদগুলো সাজিয়ে দেন: ইবন আব্বাস (রাঃ) থেকে দুই সূত্রে, ইকরিমা থেকে, মুজাহিদ থেকে, কাতাদা থেকে দুই সূত্রে, আর ইবন যায়দ থেকে, যিনি বলেছেন আল-বুসূক মানে দৈর্ঘ্য। বাগাভী মুজাহিদ, ইকরিমা ও কাতাদা থেকে দীর্ঘ অর্থটি বর্ণনা করেন। মুয়াসসার আর সা'দী দুজনেই বলেন তিওয়াল, উঁচু।"
+          },
+          {
+            "en": "A second group puts the weight on how the height stands. At-Tabari reports from 'Abdullah ibn Shaddad: busuquha, its basq, is tuluha fi iqama, its length in standing upright. Al-Qurtubi gives this as the view of Qatada and 'Abdullah ibn Shaddad, in his wording istiqamatuha fi t-tul, its straightness in height. Al-Qurtubi and al-Baghawi both report Sa'id ibn Jubayr: mustawiyat, even and straight. These readers do not set the height aside. They describe its shape: a trunk that rises in one straight line rather than spreading or leaning.",
+            "bn": "দ্বিতীয় একদল জোর দেন উচ্চতাটা কীভাবে দাঁড়িয়ে আছে, তার উপর। তাবারী আবদুল্লাহ ইবন শাদ্দাদ থেকে বর্ণনা করেন: বুসূকুহা, অর্থাৎ তার বাসক, হলো তূলুহা ফী ইকামা, খাড়া হয়ে দাঁড়ানো অবস্থায় তার দৈর্ঘ্য। কুরতুবী এটিকে কাতাদা ও আবদুল্লাহ ইবন শাদ্দাদের মত হিসেবে আনেন, তাঁর ভাষায় ইসতিকামাতুহা ফিত-তূল, উচ্চতায় তার সোজা থাকা। কুরতুবী ও বাগাভী দুজনেই সাঈদ ইবন জুবাইর থেকে আনেন: মুসতাওয়িয়াত, সমান ও সোজা। এঁরা উচ্চতার কথা বাদ দেন না। তাঁরা উচ্চতার গড়নটা বলেন: কাণ্ড উঠে গেছে একটি সোজা রেখায়, ছড়িয়ে পড়েনি, হেলেও পড়েনি।"
+          },
+          {
+            "en": "A third reading moves from the trunk to its load. Al-Qurtubi reports from al-Hasan, from 'Ikrima as well, and from al-Farra' that basiqat means mawaqir hawamil, heavily laden and bearing. He supports it from usage: a ewe is said to have basaqat when she gives birth, and a she-camel absaqat when milk comes into her udder before she delivers. Then he weighs the two: the first sense, tall, is the more frequent and better known in the language. Al-Hasan and 'Ikrima thus appear on both sides, in Ibn Kathir's list and in al-Qurtubi's, and the sources leave both reports standing.",
+            "bn": "তৃতীয় এক পড়া কাণ্ড ছেড়ে চলে যায় তার বোঝার দিকে। কুরতুবী হাসান থেকে, ইকরিমা থেকেও, আর ফাররা থেকে বর্ণনা করেন যে বাসিকাত মানে মাওয়াকির হাওয়ামিল, ফলের ভারে ভারী, বহনকারী। ভাষার ব্যবহার থেকে তিনি এর পক্ষে প্রমাণ আনেন: ভেড়ি বাচ্চা দিলে আরবরা বলে বাসাকাত, আর উটনীর বাচ্চা হওয়ার আগেই ওলানে দুধ এলে বলে আবসাকাত। তারপর তিনি দুই অর্থ মেপে দেখেন: প্রথম অর্থ, অর্থাৎ দীর্ঘ, ভাষায় বেশি চালু ও বেশি পরিচিত। ফলে হাসান আর ইকরিমার নাম দুই দিকেই আসে, ইবন কাসীরের তালিকায়ও, কুরতুবীর তালিকায়ও। সূত্রগুলো দুটি বর্ণনাই রেখে দিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Height That Lengthens Benefit",
+          "bn": "যে উচ্চতা উপকার দীর্ঘ করে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari explains al-basiq simply as the tall one, and notes that a tall mountain is called basiq as well. He cites a line that Abu Nawfal addressed to Ibn Hubayra, praising those by whose merit Qays basaqat, rose above, Fazara (our translation), and al-Qurtubi records the same extension: basaqa fulan 'ala ashabihi, someone rose above his companions. Al-Qurtubi also quotes a poet on palms that 'went up into the sky in height, and their fruit escaped the hands of the pickers' (our translation). The word, then, carries height that is noticed, the kind that stands out above its surroundings.",
+            "bn": "তাবারী আল-বাসিক শব্দের অর্থ করেন সোজা কথায় দীর্ঘ, আর বলেন উঁচু পাহাড়কেও বাসিক বলা হয়। তিনি আবু নাওফালের একটি পঙক্তি আনেন, যা তিনি ইবন হুবাইরাকে উদ্দেশ করে বলেছিলেন। তাতে প্রশংসা আছে তাদের, যাদের মর্যাদার জোরে কায়স বাসাকাত, অর্থাৎ ফাযারার উপরে উঠে গেছে (আমাদের অনুবাদ)। কুরতুবীও শব্দের এই বিস্তার উল্লেখ করেন: বাসাকা ফুলান আলা আসহাবিহি, অমুক তার সঙ্গীদের ছাড়িয়ে উঠেছে। খেজুরগাছ নিয়ে এক কবির কথাও কুরতুবী আনেন: 'উচ্চতায় তারা আকাশে উঠে গেছে, আর তাদের ফল পেড়ে আনা হাতের নাগাল ছাড়িয়ে গেছে' (আমাদের অনুবাদ)। তাহলে শব্দটি এমন উচ্চতার কথা বলে, যা চোখে পড়ে, যা আশপাশের সব কিছুর উপরে মাথা তুলে থাকে।"
+          },
+          {
+            "en": "As-Sa'di's gloss on the palms sits in his comment filed under 50:7, where he gathers the whole passage. Al-basiqat, he says, are the tall ones, allati yatulu naf'uha, whose benefit lasts long, rising toward the sky until they reach a height that many trees never reach. From the layered tal' in their qinwan, their clusters, they bring out provision for the servants: staple food, relish and fruit, which people eat and store, they and their livestock. In his reading the height is not only something to admire. It goes together with how long the tree keeps giving.",
+            "bn": "খেজুরগাছ নিয়ে সা'দীর ব্যাখ্যা পাওয়া যায় ৫০:৭ আয়াতের নিচে রাখা তাঁর আলোচনায়, যেখানে তিনি পুরো অনুচ্ছেদ একসঙ্গে ধরেছেন। তিনি বলেন, আল-বাসিকাত হলো দীর্ঘ গাছগুলো, আল্লাতী ইয়াতূলু নাফ'উহা, যাদের উপকার দীর্ঘদিন টেকে। তারা আকাশের দিকে উঠতে উঠতে এমন উচ্চতায় পৌঁছায়, যেখানে বহু গাছ কখনো পৌঁছায় না। তাদের কিনওয়ান, অর্থাৎ ঝুলন্ত কাঁদির ভেতরের থরে থরে সাজানো তাল' থেকে বের হয় বান্দাদের রিযক: প্রধান খাবার, রুটির সঙ্গে খাওয়ার তরকারি আর ফল। মানুষ ও তাদের পশু তা খায়, জমিয়েও রাখে। তাঁর পড়ায় উচ্চতা শুধু দেখে মুগ্ধ হওয়ার জিনিস নয়। গাছটি কত দীর্ঘ সময় ধরে দিয়ে যায়, উচ্চতা তার সঙ্গে জড়িয়ে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Sheath Before It Splits",
+          "bn": "ফেটে যাওয়ার আগের খোসা"
+        },
+        "p": [
+          {
+            "en": "Laha tal'un: it has tal'. At-Tabari identifies the tal' as al-kufurra, the sheath that holds the palm's fruit. Al-Qurtubi defines it as the first thing to come out of the fruit of the palm; it is said tala'a t-tal'u, the tal' came out, and atla'at an-nakhla, the palm put forth its tal'. A palm's tal', he adds, is its kufurra before it splits open. Al-Baghawi calls it fruit and load, thamar wa haml, and gives the reason for the name: it is called tal' because it yatla'u, it emerges. It is the first thing that appears, before it splits.",
+            "bn": "লাহা তাল'উন: তার আছে তাল'। তাবারী বলেন, তাল' হলো আল-কুফুর্রা, যে খোসার ভেতরে খেজুরের ফল থাকে। কুরতুবী এর সংজ্ঞা দেন: খেজুরগাছের ফলের মধ্যে প্রথম যা বের হয়। বলা হয় তালা'আত-তাল'উ, তাল' বেরিয়ে এল, আর আতলা'আতিন-নাখলা, গাছ তাল' বের করল। তিনি আরও বলেন, গাছের তাল' হলো ফেটে যাওয়ার আগের কুফুর্রা। বাগাভী একে বলেন ফল ও বোঝা, সামার ওয়া হামল। নামের কারণও তিনি দেন: একে তাল' বলা হয়, কারণ তা ইয়াতলা'উ, বেরিয়ে আসে। ফেটে যাওয়ার আগে প্রথম যা দেখা দেয়, সেটাই তাল'।"
+          },
+          {
+            "en": "So the word catches the fruit at its earliest stage, while the cluster is still sealed. The English abridgement of Ibn Kathir renders the phrase as arranged clusters, and as-Sa'di speaks of the tal' hanging in clusters. The Arabic glosses press back to the moment before any of that is visible: a closed case near the crown of a tall trunk, holding what the season will later bring down. None of the commentators adds more botany than this, and nothing more is added here.",
+            "bn": "অর্থাৎ শব্দটি ফলকে ধরে তার একেবারে প্রথম অবস্থায়, যখন কাঁদিটা তখনো বন্ধ। ইবন কাসীরের ইংরেজি সংক্ষেপে বাক্যাংশটির অনুবাদ সাজানো কাঁদি, আর সা'দী বলেন ঝুলন্ত কাঁদির ভেতরের তাল'-এর কথা। আরবি ব্যাখ্যাগুলো আরও পেছনে ফিরে যায়, সেই মুহূর্তে, যখন এসবের কিছুই চোখে পড়ে না। উঁচু কাণ্ডের মাথার কাছে একটি বন্ধ খোসা, যার ভেতরে আছে সেই সব কিছু, যা মৌসুম এলে নিচে নেমে আসবে। উদ্ভিদবিদ্যার কথা তাফসীরকারেরা এর বেশি বলেননি, এখানেও এর বেশি কিছু যোগ করা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Packed Close While Hidden",
+          "bn": "আড়ালে গায়ে গায়ে সাজানো"
+        },
+        "p": [
+          {
+            "en": "Nadid describes how the tal' is set. At-Tabari explains it as mandud ba'duhu 'ala ba'd mutarakib, set one part upon another, stacked. He reports the same from Ibn 'Abbas, ba'duhu 'ala ba'd, some upon some; from Mujahid, al-munaddad, the arranged; and from Qatada by two chains, one part laid on another. Ibn Kathir says simply mandud, arranged in layers. The Muyassar says mutarakib ba'duhu fawqa ba'd, stacked one above another, and al-Qurtubi gives mutarakib, qad nudida ba'duhu 'ala ba'd, layered with one part set on another.",
+            "bn": "নাদীদ শব্দটি বলে তাল' কীভাবে সাজানো। তাবারী এর ব্যাখ্যা দেন মানদূদ বা'দুহু আলা বা'দ মুতারাকিব, একটার উপর আরেকটা রাখা, স্তূপ করে সাজানো। একই কথা তিনি বর্ণনা করেন ইবন আব্বাস (রাঃ) থেকে, বা'দুহু আলা বা'দ, একটার উপর আরেকটা। মুজাহিদ থেকে, আল-মুনাদ্দাদ, সাজানো। আর কাতাদা থেকে দুই সূত্রে, একটা অংশের উপর আরেকটা অংশ রাখা। ইবন কাসীর শুধু বলেন মানদূদ, স্তরে স্তরে সাজানো। মুয়াসসার বলে মুতারাকিব বা'দুহু ফাওকা বা'দ, একটার উপরে আরেকটা চাপানো। কুরতুবী বলেন মুতারাকিব, কাদ নুদিদা বা'দুহু আলা বা'দ, এক অংশের উপর আরেক অংশ বসিয়ে থরে থরে সাজানো।"
+          },
+          {
+            "en": "Two commentators add a limit to the word. Al-Qurtubi cites a gloss from al-Bukhari: an-nadid is the kufurra as long as it stays in its akmam, its sheaths; its meaning is layered one upon another, and once it comes out of its sheaths it is no longer nadid. Al-Baghawi says the same in his own words: stacked, heaped and layered in its sheaths, and when it comes out of them it is not nadid. On this reading the word does not describe the clusters as they hang at harvest. It describes them packed inside, before anyone has seen them.",
+            "bn": "দুজন তাফসীরকার শব্দটির একটি সীমা টেনে দেন। কুরতুবী বুখারী থেকে একটি শব্দব্যাখ্যা আনেন: আন-নাদীদ হলো কুফুর্রা, যতক্ষণ তা তার আকমাম, অর্থাৎ খোসার ভেতরে থাকে। এর অর্থ একটার উপর আরেকটা সাজানো, আর খোসা থেকে বেরিয়ে এলে তা আর নাদীদ থাকে না। বাগাভী নিজের ভাষায় একই কথা বলেন: খোসার ভেতরে স্তূপ করা, জমাট, থরে থরে সাজানো, আর সেখান থেকে বেরিয়ে এলে তা নাদীদ নয়। এই পড়া অনুযায়ী শব্দটি ফসল তোলার সময় ঝুলে থাকা কাঁদির বর্ণনা দেয় না। বর্ণনা দেয় ভেতরে গুছিয়ে রাখা অবস্থার, কেউ দেখার আগের।"
+          },
+          {
+            "en": "There is a quiet point in this. The verse names the fruit at a stage when no one can eat it, see it or count it, and its order is already complete before it is visible. A reader may take from this that Allah's arranging of provision is finished while it is still hidden, and that the wait for it to open belongs to the gift rather than delaying it. That is a reflection drawn from the gloss, not a claim the commentators make.",
+            "bn": "এর মধ্যে একটা নীরব শিক্ষা আছে। আয়াতটি ফলের নাম নিচ্ছে এমন সময়ে, যখন কেউ তা খেতে পারে না, দেখতে পারে না, গুনতেও পারে না। অথচ চোখে পড়ার আগেই তার সাজানো সম্পূর্ণ। পাঠক এখান থেকে ভাবতে পারেন, আল্লাহ রিযক সাজিয়ে রাখেন তা আড়ালে থাকতেই, আর খোলার জন্য অপেক্ষাটাও দানেরই অংশ, দানকে পিছিয়ে দেওয়া নয়। এটি ব্যাখ্যা থেকে টানা একটি চিন্তা, তাফসীরকারদের কোনো দাবি নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verse Heard at Dawn",
+          "bn": "ভোরের নামাযে শোনা আয়াত"
+        },
+        "p": [
+          {
+            "en": "One sound narration brings this verse into the Prophet's prayer ﷺ. Muslim records in his Sahih, at 457, from Qutba ibn Malik: 'I prayed, and the Messenger of Allah ﷺ led us in prayer. He recited Qaf, wa l-Qur'ani l-majid, until he recited wa n-nakhla basiqat. I began repeating it, and I did not know what he had said' (our translation). In a second chain under the same number, Qutba heard him recite in the Fajr prayer the whole verse, wa n-nakhla basiqatin laha tal'un nadid.",
+            "bn": "একটি সহীহ বর্ণনা এই আয়াতকে নবী ﷺ-এর নামাযের ভেতরে নিয়ে যায়। মুসলিম তাঁর সহীহ গ্রন্থে ৪৫৭ নম্বরে কুতবা ইবন মালিক (রাঃ) থেকে বর্ণনা করেন: 'আমি নামায পড়লাম, আর আল্লাহর রাসূল ﷺ আমাদের ইমামতি করলেন। তিনি পড়লেন কাফ, ওয়াল-কুরআনিল মাজীদ, পড়তে পড়তে পৌঁছালেন ওয়ান-নাখলা বাসিকাত পর্যন্ত। আমি সেটা বারবার আওড়াতে লাগলাম, অথচ জানতাম না তিনি কী বললেন' (আমাদের অনুবাদ)। একই নম্বরের দ্বিতীয় সনদে কুতবা (রাঃ) তাঁকে ফজরের নামাযে পুরো আয়াতটি পড়তে শোনেন: ওয়ান-নাখলা বাসিকাতিন লাহা তাল'উন নাদীদ।"
+          },
+          {
+            "en": "A third chain there runs from Ziyad ibn 'Ilaqa from his uncle, who prayed the dawn prayer with the Prophet ﷺ and heard him recite in the first rak'a wa n-nakhla basiqatin laha tal'un nadid; the narrator sometimes said instead that he recited Qaf. These are three wordings under one number, and each is described separately here. Muslim also records, at 458, from Jabir ibn Samura that the Prophet ﷺ used to recite Qaf in the Fajr prayer. That report concerns the whole surah and is not attached to this verse in particular.",
+            "bn": "সেখানে তৃতীয় একটি সনদ এসেছে যিয়াদ ইবন ইলাকা থেকে, তিনি বর্ণনা করেছেন তাঁর চাচা থেকে। চাচা নবী ﷺ-এর সঙ্গে ফজরের নামায পড়েছিলেন এবং প্রথম রাকাতে তাঁকে পড়তে শুনেছিলেন ওয়ান-নাখলা বাসিকাতিন লাহা তাল'উন নাদীদ। বর্ণনাকারী কখনো কখনো এর বদলে বলতেন, তিনি সূরা কাফ পড়েছিলেন। একই নম্বরে এ হলো তিনটি ভাষ্য, আর এখানে প্রতিটি আলাদা করে বলা হলো। মুসলিম ৪৫৮ নম্বরে জাবির ইবন সামুরা (রাঃ) থেকেও বর্ণনা করেন যে নবী ﷺ ফজরের নামাযে সূরা কাফ পড়তেন। সে বর্ণনা পুরো সূরা নিয়ে, বিশেষ করে এই আয়াতের সঙ্গে যুক্ত নয়।"
+          },
+          {
+            "en": "Al-Qurtubi notes that ath-Tha'labi relays a report from Qutba about how the word was pronounced, with no grading given, and sets beside it what Sahih Muslim has from Qutba, the report above; nothing is built on ath-Tha'labi's version here. No tafsir consulted gives an occasion of revelation for the verse. What the sound report keeps is a human moment: a man at prayer catching one phrase about tall palms and holding on to it, repeating it, before he had understood it.",
+            "bn": "কুরতুবী উল্লেখ করেন, সা'লাবী কুতবা (রাঃ) থেকে শব্দটির উচ্চারণ নিয়ে একটি বর্ণনা আনেন, যার কোনো মান উল্লেখ নেই। এর পাশেই কুরতুবী রাখেন সহীহ মুসলিমে কুতবা (রাঃ) থেকে যা আছে, অর্থাৎ উপরের বর্ণনাটি। সা'লাবীর ভাষ্যের উপর এখানে কিছুই দাঁড় করানো হয়নি। যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এ আয়াতের নাযিলের কোনো উপলক্ষ বলে না। সহীহ বর্ণনাটি যা ধরে রাখে, তা এক মানবিক মুহূর্ত: নামাযে দাঁড়ানো এক মানুষ উঁচু খেজুরগাছের একটি বাক্যাংশ শুনে আঁকড়ে ধরেছেন, বারবার আওড়াচ্ছেন, তখনো তার অর্থ বোঝার আগে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Greater Than What They Deny",
+          "bn": "অস্বীকারের চেয়েও বড় নিদর্শন"
+        },
+        "p": [
+          {
+            "en": "Why palms in an argument about the grave? The commentators answer from the passage as a whole. Ibn Kathir, in the English abridgement, says Allah makes known His power by creating what is bigger than what the deniers wondered at and whose possibility they discounted. Of the land revived by rain he says this should provide proof of resurrection after death and disintegration, and he cites 40:57, 46:33 and 41:39 for the same reasoning. Ma'arif al-Qur'an opens the group of verses with the same point.",
+            "bn": "কবরের প্রশ্নের মধ্যে খেজুরগাছ কেন? তাফসীরকারেরা জবাব দেন পুরো অনুচ্ছেদ থেকে। ইবন কাসীরের ইংরেজি সংক্ষেপে আছে, অস্বীকারকারীরা যে বিষয়ে অবাক হয়েছিল আর যার সম্ভাবনাই উড়িয়ে দিয়েছিল, আল্লাহ তার চেয়েও বড় কিছু সৃষ্টি করে নিজের কুদরত জানিয়ে দেন। বৃষ্টিতে জীবিত হয়ে ওঠা জমি সম্পর্কে তিনি বলেন, মৃত্যু ও মিশে যাওয়ার পর পুনরুত্থানের প্রমাণ এখানেই থাকা উচিত। একই যুক্তির জন্য তিনি ৪০:৫৭, ৪৬:৩৩ ও ৪১:৩৯ আয়াত উল্লেখ করেন। মাআরিফুল কুরআনও আয়াতগুলোর আলোচনা শুরু করে একই কথা দিয়ে।"
+          },
+          {
+            "en": "As-Sa'di's summary of the passage, already set out on the page for 50:9, reads its signs as pointing to power, wisdom, mercy and oneness, and ends with the step the passage itself takes: the reviving of the earth after its death is evidence that Allah will revive the dead to recompense them. The palm belongs to that chain. It rises from land the rain revived, and its fruit is part of the provision that 50:11 names before it says: thus is the emergence.",
+            "bn": "সা'দী পুরো অনুচ্ছেদের যে সারকথা বলেছেন, তা ৫০:৯ আয়াতের পাতায় আগেই এসেছে। তাঁর মতে এর নিদর্শনগুলো ইশারা করে আল্লাহর কুদরত, হিকমত, রহমত ও একত্বের দিকে। আর তিনি শেষ করেন সেই ধাপ দিয়ে, যা অনুচ্ছেদ নিজেই নেয়: মরে যাওয়া জমিকে আবার জীবিত করা প্রমাণ করে যে আল্লাহ মৃতদের জীবিত করবেন, তাদের আমলের প্রতিদান দিতে। খেজুরগাছ এই শিকলেরই একটি কড়া। বৃষ্টিতে জেগে ওঠা জমি থেকেই সে মাথা তোলে, আর তার ফল সেই রিযকের অংশ, যার নাম ৫০:১১ আয়াত নেয়, তারপর বলে: এভাবেই হবে বেরিয়ে আসা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lifting the Eyes to a Palm",
+          "bn": "খেজুরগাছের দিকে চোখ তোলা"
+        },
+        "p": [
+          {
+            "en": "Put the verse beside an ordinary hour. The passage has asked the reader to look at the sky, then at the ground, then at the rain. Here the eye goes up again, to the crown of a palm above the field, where fruit forms in closed cases. Verse 50:8 has already said who gains from such looking: every servant who turns to Allah, munib. The signs stand open to everyone, and the insight is for the one who turns.",
+            "bn": "আয়াতটিকে একটি সাধারণ দিনের পাশে রাখুন। অনুচ্ছেদ পাঠককে প্রথমে আকাশের দিকে, তারপর মাটির দিকে, তারপর বৃষ্টির দিকে তাকাতে বলেছে। এখানে চোখ আবার উপরে ওঠে, খেতের উপরে মাথা তোলা খেজুরগাছের চূড়ায়, যেখানে বন্ধ খোসার ভেতরে ফল তৈরি হচ্ছে। এমন তাকানো থেকে কে লাভবান হয়, ৫০:৮ আয়াত তা আগেই বলে দিয়েছে: প্রত্যেক মুনীব বান্দা, যে আল্লাহর দিকে ফেরে। নিদর্শন সবার সামনেই খোলা, কিন্তু অন্তর্দৃষ্টি পায় সে, যে ফেরে।"
+          },
+          {
+            "en": "A date in the hand is the end of a long line: rain sent down, a trunk raised high, a sheath packed out of sight and then split open. None of those steps were ours. The verse asks for gratitude that follows food back to its Giver, and for a calmer trust about what is still unseen. Qutba ibn Malik kept repeating a phrase he had not yet understood. A reader can carry the tall palm into the day in the same way, and let it lift the eyes toward the return.",
+            "bn": "হাতের একটি খেজুর এক দীর্ঘ পথের শেষ মাথা। বৃষ্টি নেমেছে, কাণ্ড উঁচু হয়েছে, চোখের আড়ালে খোসার ভেতরে ফল গুছিয়ে রাখা হয়েছে, তারপর খোসা ফেটেছে। এর কোনো ধাপই আমাদের হাতে ছিল না। আয়াতটি এমন কৃতজ্ঞতা চায়, যা খাবারকে অনুসরণ করে তার দাতা পর্যন্ত পৌঁছে যায়। আর চায়, যা এখনো অদেখা, তা নিয়ে আরেকটু শান্ত ভরসা। কুতবা ইবন মালিক (রাঃ) একটি বাক্যাংশ বারবার আওড়াচ্ছিলেন, যার অর্থ তখনো বোঝেননি। পাঠকও তেমনি উঁচু খেজুরগাছের ছবিটা দিনের মধ্যে বয়ে নিতে পারেন, আর তা যেন চোখ তুলে দেয় ফিরে যাওয়ার দিকে।"
+          }
+        ]
+      }
+    ]
+  },
   "50:12-13": {
     "sections": [
       {
