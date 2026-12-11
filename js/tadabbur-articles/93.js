@@ -451,6 +451,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "93:8": {
+    "sections": [
+      {
+        "h": {
+          "en": "Found in Want, Made Sufficient",
+          "bn": "অভাবে পাওয়া, অভাবমুক্ত করা"
+        },
+        "p": [
+          {
+            "en": "Wa wajadaka 'a'ilan fa-aghna: and He found you 'a'il, and He enriched. Three Arabic words close the list that 93:6 opened, and like the two before them they name an earlier state and then what Allah did with it. The second verb stands without a stated object, as sheltered and guided did; at-Tabari supplies it in his gloss, fa-aghnaka, and He enriched you. This article stays with the third of the three favours and with the two words that carry it, 'a'il and aghna.",
+            "bn": "ওয়া ওয়াজাদাকা আইলান ফা-আগনা: আর তিনি তোমাকে পেয়েছিলেন আইল অবস্থায়, তারপর অভাবমুক্ত করলেন। ৯৩:৬ যে তালিকা শুরু করেছিল, তা শেষ হয় এই তিনটি আরবি শব্দে। আগের দুটির মতো এখানেও আগে একটি পূর্বের অবস্থা, তারপর সে অবস্থায় আল্লাহ কী করলেন। দ্বিতীয় ক্রিয়াটির কর্ম উল্লেখ নেই, যেমন ছিল না আশ্রয় দেওয়া আর পথ দেখানোর বেলায়। তাবারী ব্যাখ্যায় তা জুড়ে দেন: ফা-আগনাকা, তিনি তোমাকে অভাবমুক্ত করলেন। এ প্রবন্ধ শুধু তৃতীয় অনুগ্রহটি নিয়ে, আর যে দুটি শব্দ তা বহন করে, আইল ও আগনা।"
+          },
+          {
+            "en": "The root is '-y-l. At-Tabari gives the usage: 'ala fulan ya'ilu 'aylatan, said of a man when he has become poor, so that 'a'il means faqir, poor. Al-Qurtubi gives the same derivation in nearly the same words, and glosses the word as poor, with no wealth of your own. Ma'arif al-Qur'an derives it from 'ailah, to be in need, and says the verse means that Allah found him impoverished and enriched him. At-Tabari adds that the people of interpretation said as he did, and cites Sufyan's one-word gloss: faqiran.",
+            "bn": "ধাতু আইন-ইয়া-লাম। তাবারী শব্দটির ব্যবহার দেখান: আলা ফুলান ইয়াঈলু আইলাতান, কেউ গরিব হয়ে গেলে এভাবে বলা হয়। তাই আইল মানে ফকীর, অভাবী। কুরতুবী প্রায় একই ভাষায় একই উৎস বলেন, আর শব্দটির অর্থ করেন: গরিব, যার নিজের কোনো সম্পদ নেই। মাআরিফুল কুরআন শব্দটিকে টানে আইলাহ থেকে, যার মানে অভাবে থাকা। তার ভাষায় আয়াতের অর্থ, আল্লাহ তাঁকে পেয়েছিলেন নিঃস্ব অবস্থায়, তারপর সচ্ছল করলেন। তাবারী আরও বলেন, তাফসীরবিদেরা তাঁর মতোই বলেছেন, আর সুফিয়ানের এক শব্দের ব্যাখ্যা উদ্ধৃত করেন: ফকীরান, অভাবী।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Poor, or Carrying a Household",
+          "bn": "শুধু অভাব, নাকি পরিবারের ভার"
+        },
+        "p": [
+          {
+            "en": "At-Tabari supports his gloss with a line of verse: fa-ma yadri l-faqiru mata ghinahu, wa-ma yadri l-ghaniyyu mata ya'ilu. The poor man does not know when his wealth will come, nor the rich man when he will fall into want. He explains ya'ilu as yaftaqir, becomes poor. He gives the line to an unnamed poet; al-Qurtubi quotes the same line and names its author as Uhayha ibn al-Julah. Whoever composed it, the line sets the two states side by side, and neither man in it knows when his state will turn.",
+            "bn": "তাবারী নিজের ব্যাখ্যার পক্ষে একটি কবিতার চরণ আনেন: ফামা ইয়াদরিল ফাকীরু মাতা গিনাহু, ওয়ামা ইয়াদরিল গানিয়্যু মাতা ইয়াঈলু। গরিব জানে না কবে তার সচ্ছলতা আসবে, ধনীও জানে না কবে সে অভাবে পড়বে। ইয়াঈলু শব্দের অর্থ তিনি করেন ইয়াফতাকির, অভাবী হয়ে পড়ে। তাবারী চরণটি কোনো নাম ছাড়াই এক কবির বলে উল্লেখ করেন। কুরতুবী একই চরণ উদ্ধৃত করে কবির নাম বলেন উহাইহা ইবনুল জুলাহ। কবি যে-ই হোন, চরণটি দুই অবস্থাকে পাশাপাশি রাখে, আর এর কোনো মানুষই জানে না তার অবস্থা কবে ঘুরবে।"
+          },
+          {
+            "en": "A second sense comes from al-Akhfash, whom al-Qurtubi relays: wajadaka dha 'iyal, He found you with dependents, a man with a household to feed. Al-Akhfash takes fa-aghna as the evidence for this sense, and cites a line of Jarir: Allah sent down in the Book an ordinance for the wayfarer and for al-faqir al-'a'il. Ibn Kathir joins the two senses in a single phrase: kunta faqiran dha 'iyal, you were poor and had dependents. So at-Tabari and Sufyan say poor, al-Akhfash says burdened with a family, and Ibn Kathir holds both.",
+            "bn": "দ্বিতীয় একটি অর্থ আসে আখফাশের কাছ থেকে, কুরতুবী তা উদ্ধৃত করেন: ওয়াজাদাকা যা ইয়াল, তিনি তোমাকে পেয়েছিলেন পরিবারের ভার কাঁধে নিয়ে, এমন মানুষ যার ঘরে খাওয়ানোর মুখ আছে। আখফাশ এই অর্থের প্রমাণ হিসেবে ধরেন ফা-আগনা শব্দকে, আর জারীরের একটি চরণ আনেন: আল্লাহ কিতাবে মুসাফির আর আল-ফাকীরুল আইলের জন্য একটি বিধান নাযিল করেছেন। ইবন কাসীর দুই অর্থ এক বাক্যে মিলিয়ে দেন: কুনতা ফাকীরান যা ইয়াল, তুমি ছিলে অভাবী, সঙ্গে ছিল পরিবারের দায়। তাহলে তাবারী আর সুফিয়ান বলেন অভাবী, আখফাশ বলেন পরিবারের ভারে ভারাক্রান্ত, আর ইবন কাসীর দুটোই ধরে রাখেন।"
+          },
+          {
+            "en": "Two other readings of the word are recorded beside the reading that is recited. At-Tabari says it was mentioned that the mushaf of 'Abdullah ibn Mas'ud (RA) had 'adiman, destitute, in the place of 'a'ilan. Al-Qurtubi notes that the common reading is 'a'ilan, and that Ibn as-Samayqa' read 'ayyilan, with a doubled ya', on the pattern of tayyib and hayyin. Both are reported as readings and nothing more, and both keep the verse's sense of a man without means. The recited text remains 'a'ilan.",
+            "bn": "যে পাঠ তিলাওয়াত করা হয়, তার পাশে শব্দটির আরও দুটি পাঠ বর্ণিত আছে। তাবারী বলেন, উল্লেখ করা হয়েছে যে আবদুল্লাহ ইবন মাসঊদ (রাঃ)-এর মুসহাফে আইলান-এর জায়গায় ছিল আদীমান, নিঃস্ব। কুরতুবী জানান, সর্বসাধারণের পাঠ আইলান, আর ইবনুস সামাইকা পড়েছেন আইয়িলান, ইয়া-তে তাশদীদ দিয়ে, তাইয়িব আর হাইয়িন শব্দের ধাঁচে। দুটোই শুধু পাঠ হিসেবে বর্ণিত, এর বেশি কিছু নয়। দুটোতেই আয়াতের মূল অর্থ বহাল থাকে: সম্বলহীন এক মানুষ। তিলাওয়াতের পাঠ আইলানই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Partnership, Then a Marriage",
+          "bn": "আগে ব্যবসার অংশীদারি, পরে বিয়ে"
+        },
+        "p": [
+          {
+            "en": "How did the enriching come? The first answer the commentators give is a person. Al-Qurtubi's own gloss is short: fa-aghnaka bi-Khadija, He enriched you through Khadija (RA). Al-Baghawi says the same and adds a second stage: through Khadija's wealth, and then through spoils. Ma'arif al-Qur'an sets out the order of events. It happened in the beginning through a business partnership with Khadija (RA); then, once she became his wife and Mother of the Faithful, her entire wealth was devoted to his service.",
+            "bn": "অভাবমুক্তি এসেছিল কীভাবে? তাফসীরকারদের প্রথম উত্তর একজন মানুষ। কুরতুবীর নিজের ব্যাখ্যা ছোট: ফা-আগনাকা বি-খাদীজা, তিনি খাদীজা (রাঃ)-এর মাধ্যমে তোমাকে সচ্ছল করলেন। বাগাভীও তাই বলেন, তবে একটি দ্বিতীয় ধাপ যোগ করেন: খাদীজার সম্পদ দিয়ে, তারপর গনীমত দিয়ে। মাআরিফুল কুরআন ঘটনার ক্রম সাজিয়ে দেয়। শুরুতে তা এসেছিল খাদীজা (রাঃ)-এর সঙ্গে ব্যবসার অংশীদারির মাধ্যমে। পরে তিনি যখন তাঁর স্ত্রী ও মুমিনদের মা হলেন, তখন তাঁর সমস্ত সম্পদ নবী ﷺ-এর সেবায় উৎসর্গ হলো।"
+          },
+          {
+            "en": "Read this way, the sufficiency reached him through ordinary means: trade first, then a household joined in marriage, and in al-Baghawi's account a later stage beyond that. Yet the verse gives the verb to Allah alone: fa-aghna, He enriched. Al-Qurtubi's sentence keeps that order even while it names the means: fa-aghnaka bi-Khadija, He enriched you, through her. The means are named, and the doer is not changed by naming them. Gratitude to the person who helped and gratitude to the One who sent the help do not compete in that sentence; it holds both.",
+            "bn": "এভাবে পড়লে সচ্ছলতা তাঁর কাছে এসেছিল সাধারণ উপায়ে: প্রথমে ব্যবসা, তারপর বিয়ের মাধ্যমে গড়া সংসার, আর বাগাভীর বর্ণনায় তার পরে আরেকটি ধাপ। তবু আয়াত ক্রিয়াটি দেয় শুধু আল্লাহকে: ফা-আগনা, তিনি অভাবমুক্ত করলেন। কুরতুবীর বাক্যও উপায়ের নাম নিতে গিয়ে এই ক্রম বদলায় না: ফা-আগনাকা বি-খাদীজা, তিনিই তোমাকে সচ্ছল করলেন, খাদীজার মাধ্যমে। উপায়ের নাম নেওয়া হলো, কিন্তু কর্তা বদলাল না। যে মানুষটি সাহায্য করেছেন তাঁর প্রতি কৃতজ্ঞতা, আর যিনি সাহায্য পাঠিয়েছেন তাঁর শুকরিয়া, এই বাক্যে একটা আরেকটার প্রতিদ্বন্দ্বী নয়। দুটোই এখানে একসঙ্গে থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lands Opened, a Makkan Surah",
+          "bn": "বিজিত ভূমি আর মক্কী সূরা"
+        },
+        "p": [
+          {
+            "en": "A second line looks further ahead. As-Sa'di explains fa-aghna as what Allah opened for him of lands, whose wealth and kharaj, the land revenue, were collected for him. Al-Qurtubi records a similar view under the words it was said: He enriched you with the conquests He opened for you, and with what He gave you as fay' from the wealth of the disbelievers. Al-Baghawi's second stage, then through spoils, belongs with these. On this line the verse names a sufficiency that came with the growth of the community.",
+            "bn": "দ্বিতীয় একটি ধারা আরও সামনের দিকে তাকায়। সা'দী ফা-আগনার ব্যাখ্যা করেন: আল্লাহ তাঁর জন্য যেসব ভূমি খুলে দিয়েছিলেন, যার সম্পদ আর খারাজ, মানে ভূমিকর, তাঁর জন্য আদায় করা হতো। কুরতুবী 'বলা হয়' কথাটি দিয়ে একই ধরনের মত আনেন: তিনি তোমাকে সচ্ছল করলেন সেসব বিজয় দিয়ে যা তোমার জন্য খুলে দিয়েছেন, আর কাফিরদের সম্পদ থেকে যা ফাই হিসেবে তোমাকে দিয়েছেন। বাগাভীর দ্বিতীয় ধাপ, তারপর গনীমত দিয়ে, এই দলেই পড়ে। এ ধারায় আয়াতটি এমন সচ্ছলতার কথা বলে, যা এসেছিল উম্মাহ বেড়ে ওঠার সঙ্গে।"
+          },
+          {
+            "en": "Al-Qurtubi then reports an objection from al-Qushayri to the conquests reading: fi hadha nazar, this is open to question, because the surah is Makkan, and jihad was made obligatory only in Madinah. Al-Qurtubi leaves the objection standing and does not answer it. Al-Baghawi and as-Sa'di give their wording without taking it up. The objection is al-Qushayri's, made against the view al-Qurtubi relays; the sources do not settle how far it reaches, and this article leaves both the view and the objection where they stand.",
+            "bn": "এরপর কুরতুবী বিজয়ের ব্যাখ্যাটির বিরুদ্ধে কুশাইরীর একটি আপত্তি উল্লেখ করেন: ফী হাযা নাযার, এ কথা প্রশ্নসাপেক্ষ। কারণ সূরাটি মক্কী, আর জিহাদ ফরয হয়েছে কেবল মদীনায়। কুরতুবী আপত্তিটি রেখে দেন, এর কোনো জবাব দেন না। বাগাভী আর সা'দী নিজেদের কথা বলেন, আপত্তির প্রসঙ্গে যান না। আপত্তিটি কুশাইরীর, আর তা তোলা হয়েছে কুরতুবীর উদ্ধৃত মতের বিরুদ্ধে। এটা কতদূর গড়ায়, সূত্রগুলো তা মীমাংসা করে না। এ প্রবন্ধও মত আর আপত্তি দুটোকেই যেখানে আছে সেখানে রেখে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Content With What Was Given",
+          "bn": "যা দেওয়া হলো তাতেই তুষ্টি"
+        },
+        "p": [
+          {
+            "en": "A third line moves the enriching inward. Muqatil, in both al-Qurtubi and al-Baghawi, explains it as: He made you pleased with the provision He gave you. Al-Baghawi says al-Farra' chose this reading, and gives al-Farra''s reason in his own words: he was not rich from an abundance of wealth, but Allah made him pleased with what He gave him, and that is the reality of richness. On this reading the verse is not counting what came into his hands, but describing how he stood toward it.",
+            "bn": "তৃতীয় একটি ধারা অভাবমুক্তিকে নিয়ে যায় ভেতরের দিকে। কুরতুবী ও বাগাভী দুজনেই মুকাতিলের ব্যাখ্যা আনেন: তিনি তোমাকে যে রিযিক দিয়েছেন, তাতেই তোমাকে সন্তুষ্ট করে দিলেন। বাগাভী জানান, ফাররা এই পাঠটিই বেছে নিয়েছেন, আর ফাররার যুক্তিও তাঁর ভাষায় তুলে দেন: তিনি সম্পদের প্রাচুর্যে ধনী ছিলেন না। আল্লাহ তাঁকে যা দিয়েছিলেন, তাতেই তাঁকে সন্তুষ্ট করেছিলেন, আর সেটাই ধনী হওয়ার আসল রূপ। এ পাঠে আয়াতটি তাঁর হাতে কী এল তার হিসাব দিচ্ছে না, বলছে সে জিনিসের প্রতি তাঁর মনের অবস্থা কেমন ছিল।"
+          },
+          {
+            "en": "Others in al-Qurtubi say the same in fewer words. Al-Kalbi: qanna'aka bi-r-rizq, He made you content with provision. Ibn 'Ata': He found you faqir an-nafs, in need within yourself, and He enriched your heart. The Muyassar holds the outer and the inner together in one sentence: He found you poor, so He drove your provision to you, and enriched your soul with contentment and patience. Al-Qurtubi also records, under it was said, a reading of a different kind: poor in proofs and evidences, and He enriched you with them.",
+            "bn": "কুরতুবীর উদ্ধৃত আরও কয়েকজন একই কথা বলেন আরও কম শব্দে। কালবী: কান্নাআকা বির-রিযক, তিনি তোমাকে রিযিকে তুষ্ট করলেন। ইবন আতা: তিনি তোমাকে পেয়েছিলেন ফাকীরুন নাফস অবস্থায়, ভেতরে অভাব অনুভব করা অবস্থায়, তারপর তোমার হৃদয়কে ভরিয়ে দিলেন। মুয়াসসার বাইরের আর ভেতরের দুটো দিক এক বাক্যে ধরে রাখে: তিনি তোমাকে অভাবী পেয়ে তোমার রিযিক তোমার কাছে পৌঁছে দিলেন, আর অল্পে তুষ্টি ও সবর দিয়ে তোমার মনকে অভাবমুক্ত করলেন। কুরতুবী 'বলা হয়' দিয়ে ভিন্ন ধরনের একটি পাঠও আনেন: যুক্তি-প্রমাণে অভাবী ছিলে, তিনি তা দিয়ে তোমাকে সমৃদ্ধ করলেন।"
+          },
+          {
+            "en": "So the sources divide. One side names means that came to him: Khadija's (RA) wealth, then spoils, or lands opened and their revenues. The other names a heart made content: Muqatil with al-Farra' choosing him, al-Kalbi and Ibn 'Ata'. The Muyassar keeps both in one sentence, and al-Qurtubi opens with Khadija before recording the rest without choosing among them. The difference is real, the sources leave it open, and so does this article. Neither side treats the earlier want as anything but a state.",
+            "bn": "তাহলে সূত্রগুলো দুই ভাগে বিভক্ত। এক পক্ষ বলে তাঁর কাছে আসা উপায়ের কথা: খাদীজা (রাঃ)-এর সম্পদ, তারপর গনীমত, অথবা বিজিত ভূমি আর তার রাজস্ব। অন্য পক্ষ বলে তুষ্ট হৃদয়ের কথা: মুকাতিল, যাঁকে ফাররা বেছে নিয়েছেন, আর কালবী ও ইবন আতা। মুয়াসসার দুটোকেই এক বাক্যে ধরে রাখে। কুরতুবী শুরু করেন খাদীজার কথা দিয়ে, তারপর বাকি মতগুলো উল্লেখ করেন কোনোটা বেছে না নিয়ে। মতভেদটা সত্যিকারের, সূত্রগুলো তা খোলা রেখেছে, এ প্রবন্ধও তাই রাখছে। কোনো পক্ষই আগের অভাবকে একটা অবস্থার বেশি কিছু বলে ধরে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wealth Not Counted in Goods",
+          "bn": "পণ্যের হিসাবে নয় যে সম্পদ"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir and al-Baghawi both bring a narration from Abu Hurayrah (RA) here. Ibn Kathir says it is in the Two Sahihs and gives it through Hammam ibn Munabbih; al-Baghawi gives it with his own chain through the same Hammam. In al-Bukhari's Sahih (6446) it comes through Abu Salih, and the Prophet ﷺ said: \"Wealth is not in having many possessions, but rather (true) wealth is feeling sufficiency in the soul.\" Muslim (1051) has the same Arabic through al-A'raj. Al-Bukhari includes it in his Sahih. It is a general saying, not reported about this verse.",
+            "bn": "ইবন কাসীর ও বাগাভী দুজনেই এখানে আবু হুরায়রা (রাঃ)-এর একটি বর্ণনা আনেন। ইবন কাসীর বলেন, এটি দুই সহীহ গ্রন্থে আছে, আর তিনি তা আনেন হাম্মাম ইবন মুনাব্বিহের সূত্রে। বাগাভী আনেন নিজের সনদে, একই হাম্মামের মাধ্যমে। সহীহ বুখারীতে (৬৪৪৬) এটি এসেছে আবু সালিহের সূত্রে, নবী ﷺ বলেছেন: \"লাইসাল গিনা আন কাসরাতিল আরাদ, ওয়ালাকিন্নাল গিনা গিনান নাফস: অনেক জিনিসপত্র থাকার নাম ধনী হওয়া নয়, আসল ধনী হওয়া হলো মনের অভাবমুক্তি।\" (আমাদের অনুবাদ) মুসলিমেও (১০৫১) আরাজের সূত্রে একই আরবি পাঠ আছে। বুখারী এটি তাঁর সহীহ গ্রন্থে এনেছেন। কথাটি সাধারণ, এ আয়াত প্রসঙ্গে বর্ণিত নয়।"
+          },
+          {
+            "en": "Both commentators add a second narration, from 'Abdullah ibn 'Amr (RA): Ibn Kathir names Sahih Muslim, and al-Baghawi again gives his own chain. Muslim records it (1054), and its wording is quoted in full in the article on 18:45. Its gist is that success belongs to the person who has accepted Islam, has been given provision that suffices, and has been made content by Allah with what He gave him. This too is general and not tied to this verse. Placed here, the two narrations lean toward the reading of a heart made content.",
+            "bn": "দুই তাফসীরকারই আবদুল্লাহ ইবন আমর (রাঃ)-এর আরেকটি বর্ণনা যোগ করেন। ইবন কাসীর সহীহ মুসলিমের নাম বলেন, বাগাভী আবারও নিজের সনদে আনেন। মুসলিম এটি বর্ণনা করেছেন (১০৫৪), আর এর পূর্ণ ভাষ্য উদ্ধৃত আছে ১৮:৪৫ আয়াতের প্রবন্ধে। মূল কথা হলো, সফল সেই ব্যক্তি যে ইসলাম গ্রহণ করেছে, যাকে প্রয়োজন মেটানোর মতো রিযিক দেওয়া হয়েছে, আর আল্লাহ যাকে তাঁর দেওয়া জিনিসে তুষ্ট রেখেছেন। এটিও সাধারণ কথা, এ আয়াতের সঙ্গে বাঁধা নয়। এখানে আনার ফলে বর্ণনা দুটি তুষ্ট হৃদয়ের পাঠের দিকেই ঝোঁকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Patient in Want, Thankful in Plenty",
+          "bn": "অভাবে সবর, প্রাচুর্যে শুকর"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir's gloss has a turn in it worth noticing: you were poor and had dependents, fa-aghnaka Allahu 'amman siwahu, and Allah made you rich, independent of everyone besides Him. The sufficiency he describes is measured by whom one no longer needs. He then draws a conclusion from the verse as a whole: Allah joined for him the two stations, that of the poor man who is patient and that of the rich man who is thankful. Ibn Kathir closes the sentence with a prayer of blessing upon him.",
+            "bn": "ইবন কাসীরের ব্যাখ্যায় একটা মোড় আছে, যা খেয়াল করার মতো: তুমি ছিলে অভাবী, ঘরে ছিল পরিবারের দায়, ফা-আগনাকাল্লাহু আম্মান সিওয়াহু, তারপর আল্লাহ তোমাকে সচ্ছল করলেন, তিনি ছাড়া আর সবার থেকে অমুখাপেক্ষী করে। তাঁর বর্ণিত সচ্ছলতা মাপা হয় এ দিয়ে যে মানুষ আর কার মুখাপেক্ষী নয়। এরপর গোটা আয়াত থেকে তিনি একটি সিদ্ধান্ত টানেন: আল্লাহ তাঁর মধ্যে দুটি মাকাম একত্র করেছিলেন, ধৈর্যশীল দরিদ্রের মাকাম আর শুকরগুজার ধনীর মাকাম। বাক্যের শেষে ইবন কাসীর তাঁর উপর দরূদ পাঠ করেন।"
+          },
+          {
+            "en": "Qatada, whom at-Tabari cites with his chain and Ibn Kathir after him, reads 93:6 to 93:8 together: these were the stations of the Messenger of Allah ﷺ before Allah sent him. Ibn Kathir notes that Ibn Jarir and Ibn Abi Hatim both record it. The remark is Qatada's, and the sources pass it on without comment. In his reading, the orphanhood, the not yet knowing and the want all belong to the years before revelation, and the verses look back on them as places where Allah had already acted.",
+            "bn": "কাতাদা, যাঁর কথা তাবারী নিজের সনদে আনেন আর ইবন কাসীর তাঁর পরে, ৯৩:৬ থেকে ৯৩:৮ পর্যন্ত এক বাক্যে পড়েন: এগুলো ছিল আল্লাহর রাসূল ﷺ-এর অবস্থা, আল্লাহ তাঁকে নবী করে পাঠানোর আগের। ইবন কাসীর জানান, ইবন জারীর ও ইবন আবী হাতিম দুজনেই এটি বর্ণনা করেছেন। মন্তব্যটি কাতাদার, সূত্রগুলো কোনো টীকা ছাড়াই তা পৌঁছে দেয়। তাঁর পাঠে ইয়াতীম হওয়া, তখনো না জানা আর অভাব, সবই ওহীর আগের বছরগুলোর কথা। আয়াতগুলো সেদিকে ফিরে তাকায় এমন জায়গা হিসেবে, যেখানে আল্লাহ আগেই নিজের কাজ করে রেখেছিলেন।"
+          },
+          {
+            "en": "As-Sa'di draws the forward-looking lesson from the same three verses. The One who removed these lacks from you will remove every lack, he says, and the One who brought you to sufficiency, sheltered you, helped you and guided you: meet His favour with thanks. That last clause is where 93:11 takes the surah. For as-Sa'di, then, the past favour is a ground for trust about what is still to come, and the fitting answer to having been enriched is not silence about it, but gratitude.",
+            "bn": "একই তিনটি আয়াত থেকে সা'দী সামনের দিকে তাকানো শিক্ষা টানেন। তিনি বলেন, যিনি তোমার এই ঘাটতিগুলো দূর করেছেন, তিনি তোমার সব ঘাটতিই দূর করবেন। যিনি তোমাকে সচ্ছলতায় পৌঁছে দিয়েছেন, আশ্রয় দিয়েছেন, সাহায্য করেছেন, পথ দেখিয়েছেন, তাঁর অনুগ্রহের জবাব দাও শুকরিয়া দিয়ে। শেষ কথাটিই ৯৩:১১ সূরাকে যেদিকে নিয়ে যায়। সা'দীর কাছে তাই অতীতের অনুগ্রহ সামনের দিনগুলোর জন্য ভরসার ভিত্তি। আর সচ্ছল হওয়ার যথাযথ জবাব তা নিয়ে চুপ থাকা নয়, বরং শুকরিয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Want Was Never a Fault",
+          "bn": "অভাব কখনো দোষ ছিল না"
+        },
+        "p": [
+          {
+            "en": "The verse names the poverty of the Prophet ﷺ as plainly as it named his being an orphan, and none of the commentators read here treats it as a fault. At-Tabari and al-Qurtubi gloss it as a condition, having no wealth; Ibn Kathir makes it the station of the patient poor. Even Ibn 'Ata's in need within yourself is set beside a heart that Allah filled. The verse describes a state he passed through and what his Lord did in it, and it asks the listener to see both.",
+            "bn": "আয়াতটি নবী ﷺ-এর দারিদ্র্যের কথা বলে ঠিক ততটাই সোজাসুজি, যতটা বলেছিল তাঁর ইয়াতীম হওয়ার কথা। এখানে যেসব তাফসীর পড়া হয়েছে, তার কোনোটিই একে দোষ হিসেবে দেখে না। তাবারী আর কুরতুবী একে একটি অবস্থা বলেন, সম্পদ না থাকার অবস্থা। ইবন কাসীর একে বানান ধৈর্যশীল দরিদ্রের মাকাম। ইবন আতা ভেতরের যে অভাবের কথা বলেন, তা-ও তিনি নিজেই রাখেন এমন হৃদয়ের পাশে, যা আল্লাহ ভরিয়ে দিয়েছেন। আয়াত একটি অবস্থার কথা বলে, যা তিনি পার হয়েছেন, আর সেখানে তাঁর রব কী করেছেন তা। দুটোই দেখতে বলে শ্রোতাকে।"
+          },
+          {
+            "en": "For the reader, the verse offers a way of looking at one's own story. Need is a state that turns, as the line at-Tabari quotes says of both the poor man and the rich. Sufficiency, whether it comes as means or as a settled heart, is named here as something given. That shapes how one meets a person in need today: not as someone lesser, but as someone standing where the Prophet ﷺ himself once stood. And it shapes how one holds plenty, as a trust to be thanked for and not a proof of worth.",
+            "bn": "পাঠকের জন্য আয়াতটি নিজের জীবনের দিকে তাকানোর একটা ভঙ্গি দেয়। অভাব এমন অবস্থা যা ঘুরে যায়, তাবারীর উদ্ধৃত চরণটি গরিব আর ধনী দুজনের বেলাতেই সে কথা বলে। সচ্ছলতা উপায়ের রূপে আসুক বা স্থির হৃদয়ের রূপে, এখানে তার নাম দান। এতে বদলে যায় আজকের অভাবী মানুষের সঙ্গে আপনার আচরণ। তিনি ছোট কেউ নন, তিনি দাঁড়িয়ে আছেন সেখানে, যেখানে একদিন নবী ﷺ নিজে দাঁড়িয়েছিলেন। আর বদলে যায় প্রাচুর্য ধরে রাখার ধরনও। তা আমানত, যার জন্য শুকরিয়া চাই, নিজের মূল্যের প্রমাণ নয়।"
+          }
+        ]
+      }
+    ]
+  },
   "93:11": {
     "sections": [
       {

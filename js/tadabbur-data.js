@@ -58193,6 +58193,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Remember that you began as a clinging clot and were raised by your Creator into a thinking human; let that origin keep you humble and grateful, and ready to accept His guidance.",
     "lessonBn": "মনে রাখুন, আপনার শুরু ছিল আটকে থাকা এক রক্তপিণ্ড থেকে, আর আপনার স্রষ্টাই আপনাকে বানিয়েছেন বুদ্ধিমান মানুষ। এই শুরুর কথা আপনাকে বিনয়ী ও শোকরগুজার রাখুক, আর তাঁর হিদায়াত মেনে নিতে প্রস্তুত রাখুক।"
+  },
+  "93:8": {
+    "reflectionEn": "Three Arabic words close the list of favours: He found you in need, and He made you sufficient. The verse does not hide the need, and it does not make it shameful. It names where the Prophet ﷺ once stood, and what his Lord did there. Some readers see the sufficiency in means that reached him, others in a heart made content with what was given, and both send the thanks to the same Giver. Whatever I hold now, I was once without, and it came from Him. Whatever I still lack has not put me outside His care. So the question is quiet: do I measure what I have by what fills my hands, or by what settles my heart?",
+    "reflectionBn": "অনুগ্রহের তালিকা শেষ হয় তিনটি আরবি শব্দে: তিনি তোমাকে পেয়েছিলেন অভাবী, তারপর করে দিলেন অভাবমুক্ত। আয়াতটি অভাবের কথা লুকায় না, আবার সেটাকে লজ্জার বিষয়ও বানায় না। শুধু জানিয়ে দেয়, নবী ﷺ একসময় কোথায় দাঁড়িয়ে ছিলেন, আর সেখানে তাঁর রব কী করলেন। কেউ এই সচ্ছলতা দেখেন তাঁর কাছে আসা উপায়-উপকরণে, কেউ দেখেন এমন এক হৃদয়ে যা পাওয়া জিনিসেই তুষ্ট। দুই পাঠই শুকরিয়াকে পাঠায় একই দাতার কাছে। আজ আমার হাতে যা আছে, একদিন তা ছিল না, এসেছে তাঁরই কাছ থেকে। যা এখনো পাইনি, তার জন্য আমি তাঁর যত্নের বাইরে চলে যাইনি। তাই প্রশ্নটা নিঃশব্দ: আমার যা আছে, তা কি আমি মাপি হাত কতটা ভরা তা দিয়ে, নাকি মন কতটা স্থির তা দিয়ে?",
+    "pointsEn": [
+      "Which thing I now own did I once ask Allah for, and when did I last thank Him for it by name?",
+      "Do I feel poor because of what I lack, or because of the people I keep measuring myself against?",
+      "When I meet someone in need, do I remember that need is a state a person passes through, not a verdict on who they are?",
+      "What would it look like this week to be content with what Allah has already given me?",
+      "Is my sense of having enough resting on Allah, or on a balance that could change tomorrow?"
+    ],
+    "pointsBn": [
+      "আজ যা আমার আছে, তার কোনটা একদিন আল্লাহর কাছে চেয়েছিলাম? শেষ কবে সেটার নাম ধরে তাঁর শুকরিয়া আদায় করেছি?",
+      "আমি কি নিজেকে গরিব ভাবি যা নেই তার জন্য, নাকি যাদের সঙ্গে বারবার নিজেকে মাপি তাদের জন্য?",
+      "কোনো অভাবী মানুষের সামনে পড়লে আমার কি মনে থাকে, অভাব একটা অবস্থা যা মানুষ পার হয়ে যায়, তার পরিচয়ের রায় নয়?",
+      "আল্লাহ যা ইতিমধ্যে দিয়েছেন, এ সপ্তাহে তাতেই সন্তুষ্ট থাকা আমার জীবনে দেখতে কেমন হবে?",
+      "আমার যথেষ্ট থাকার অনুভূতি কি আল্লাহর উপর ভর করে আছে, নাকি এমন এক হিসাবের উপর যা কালই বদলে যেতে পারে?"
+    ],
+    "lessonEn": "Need is no disgrace and sufficiency is a gift: thank the One who enriched you, and seek the wealth that lives in a content heart.",
+    "lessonBn": "অভাব কোনো লজ্জা নয়, আর সচ্ছলতা আল্লাহর দান। যিনি অভাব দূর করেছেন তাঁর শুকরিয়া আদায় করুন, আর সেই সম্পদ খুঁজুন যা থাকে তুষ্ট হৃদয়ে।"
   }
 };
 
