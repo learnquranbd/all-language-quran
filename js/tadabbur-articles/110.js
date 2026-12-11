@@ -11,6 +11,146 @@
 var TADABBUR_ARTICLES = window.TADABBUR_ARTICLES = (window.TADABBUR_ARTICLES || {});
 
 Object.assign(TADABBUR_ARTICLES, {
+  "110:1": {
+    "sections": [
+      {
+        "h": {
+          "en": "Help Named for Its Giver",
+          "bn": "দাতার নামে চিহ্নিত সাহায্য"
+        },
+        "p": [
+          {
+            "en": "Idha ja'a nasru Allahi wal-fath: when the help of Allah has come, and the opening. Five Arabic words open Surat an-Nasr, the surah that takes its name from the word nasr. Two things arrive in the verse. The first is a help that is tied to Allah before anything else is said about it. The second is al-fath, an opening or conquest, given the definite article as something the listener already knows. No army, leader or plan is named. The verse names one Giver and one event, and then leaves its sentence open.",
+            "bn": "ইযা জাআ নাসরুল্লাহি ওয়াল ফাতহ: যখন আসবে আল্লাহর সাহায্য, আর বিজয়। আরবিতে পাঁচটি শব্দ দিয়ে শুরু হয় সূরা আন-নাসর, যার নামই এসেছে নাসর শব্দটি থেকে। আয়াতে দুটি জিনিস আসে। প্রথমটি সাহায্য, যার সম্পর্কে আর কিছু বলার আগেই তাকে আল্লাহর সঙ্গে জুড়ে দেওয়া হয়েছে। দ্বিতীয়টি আল-ফাতহ, মানে খুলে যাওয়া বা বিজয়। শব্দটি এসেছে নির্দিষ্ট রূপে, যেন শ্রোতা আগে থেকেই জানে কোন বিজয়ের কথা। কোনো বাহিনী, নেতা বা পরিকল্পনার নাম নেই। আয়াত নাম নেয় একজন দাতার আর একটি ঘটনার, তারপর বাক্যটা খোলা রেখে দেয়।"
+          },
+          {
+            "en": "The sentence is completed by what follows. 110:2 adds a sight, people entering the religion of Allah in crowds, and 110:3 gives the response: glorify your Lord with His praise and seek His forgiveness. That third verse has its own article, which treats the response at length. This one stays with the opening clause: what nasr means and against whom it came, which fath is meant, whether idha speaks of something already past or still to come, and what one commentator reports about how the event came about.",
+            "bn": "বাক্যটা পূর্ণ হয় পরের আয়াতগুলোতে। ১১০:২ যোগ করে একটি দৃশ্য: মানুষ দলে দলে আল্লাহর দীনে প্রবেশ করছে। আর ১১০:৩ জানায় তখন কী করতে হবে: প্রতিপালকের প্রশংসাসহ তাঁর পবিত্রতা ঘোষণা করো, তাঁর কাছে ক্ষমা চাও। ওই তৃতীয় আয়াত নিয়ে আলাদা প্রবন্ধ আছে, সেখানে এ জবাবের বিস্তারিত আলোচনা হয়েছে। এ লেখা থাকবে শুরুর বাক্যাংশ নিয়েই। নাসর মানে কী, সাহায্য এসেছিল কার বিরুদ্ধে, কোন ফাতহের কথা হচ্ছে, ইযা শব্দটি অতীতের কথা বলছে নাকি ভবিষ্যতের, আর ঘটনাটা কীভাবে ঘটেছিল সে বিষয়ে একজন তাফসীরকার কী বর্ণনা করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rain That Helps the Land",
+          "bn": "যে বৃষ্টি মাটিকে সাহায্য করে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi defines nasr as 'awn, help, and traces it to an Arab expression: nasara al-ghaythu al-ard, the rain has helped the land, said when rain aids the land's growth out of its drought. He quotes a line of poetry that uses the verb of land, then gives the related forms: nasarahu 'ala 'aduwwihi, he helped him against his enemy; istansarahu, he asked him for help; tanasaru, they helped one another. On that picture, help is something that reaches the ground from outside and lets it grow again after a dry spell.",
+            "bn": "কুরতুবী নাসরের অর্থ করেন 'আওন, অর্থাৎ সাহায্য। শব্দটির মূল তিনি খুঁজে পান আরবদের একটি কথায়: নাসারাল গাইসুল আরদ, বৃষ্টি জমিনকে সাহায্য করেছে। খরার পর বৃষ্টি যখন মাটিকে আবার ফসল ফলাতে সাহায্য করে, তখন আরবরা এভাবে বলত। তিনি একটি কবিতার চরণ উদ্ধৃত করেন, যেখানে ক্রিয়াটি জমির বেলায় ব্যবহৃত হয়েছে। তারপর দেন সংশ্লিষ্ট রূপগুলো: নাসারাহু আলা আদুওবিহি, শত্রুর বিরুদ্ধে তাকে সাহায্য করল; ইসতানসারাহু, তার কাছে সাহায্য চাইল; তানাসারূ, তারা একে অপরকে সাহায্য করল। এ ছবিতে সাহায্য এমন জিনিস, যা বাইরে থেকে মাটিতে নামে আর শুকনো দিনের পর তাকে আবার সবুজ করে তোলে।"
+          },
+          {
+            "en": "Help against whom? At-Tabari reads it as Allah's help to Muhammad ﷺ against his own people of Quraysh, and al-Qurtubi names at-Tabari for that view. Al-Baghawi glosses: when the help of Allah comes to you, O Muhammad, against those who opposed you, and they are Quraysh. The Muyassar has: when help against the disbelievers of Quraysh is complete for you, O Messenger. Al-Qurtubi adds a wider view under it is said: help against every disbeliever who fought him, since the final outcome of the help was his.",
+            "bn": "সাহায্য কার বিরুদ্ধে? তাবারী একে পড়েন নিজ জাতি কুরাইশের বিরুদ্ধে মুহাম্মাদ ﷺ-এর প্রতি আল্লাহর সাহায্য হিসেবে, আর কুরতুবী এ মতের জন্য তাবারীর নাম উল্লেখ করেন। বাগাভীর ব্যাখ্যা: হে মুহাম্মাদ, যারা তোমার শত্রুতা করেছে তাদের বিরুদ্ধে যখন আল্লাহর সাহায্য তোমার কাছে আসবে, আর তারা হলো কুরাইশ। মুয়াসসার বলে: হে রাসূল, কুরাইশের কাফিরদের বিরুদ্ধে যখন তোমার সাহায্য পূর্ণ হবে। কুরতুবী 'বলা হয়' বলে আরও বিস্তৃত একটি মত যোগ করেন: যে কাফিরই তাঁর বিরুদ্ধে লড়েছে, তাদের সবার বিরুদ্ধে সাহায্য, কারণ সাহায্যের শেষ ফল তাঁরই পক্ষে গিয়েছিল।"
+          },
+          {
+            "en": "At-Tabari also carries a line from Ibn Zayd that joins the verse's two nouns: the help was when Allah gave him the opening and helped him. In that reading the help is dated by the opening: the two arrive together, the help that was given and the door that it opened. The verse itself keeps them side by side with a single wa, and leaves the reader to hold both.",
+            "bn": "তাবারী ইবন যায়দের একটি কথাও এনেছেন, যা আয়াতের দুটি শব্দকে এক সুতোয় বাঁধে: সাহায্য তখনই, যখন আল্লাহ তাঁর জন্য বিজয়ের দরজা খুলে দিলেন আর তাঁকে সাহায্য করলেন। এ পাঠে সাহায্যের সময় চেনা যায় বিজয় দিয়ে। দুটি আসে একসঙ্গে: যে সাহায্য এল, আর সে সাহায্যে যে দরজা খুলল। আয়াত নিজে দুটিকে পাশাপাশি রেখেছে একটি মাত্র 'ওয়া' দিয়ে, আর দুটিকেই একসঙ্গে ধরে রাখার ভার পাঠকের উপর ছেড়ে দিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Makkah, Cities, or Knowledge",
+          "bn": "মক্কা, নগর, নাকি জ্ঞান"
+        },
+        "p": [
+          {
+            "en": "Most of the commentators fetched for this verse read al-fath as the conquest of Makkah. Al-Qurtubi reports it from al-Hasan, Mujahid and others. At-Tabari gives it as his own gloss and supports it with a chain to Mujahid. Al-Baghawi, as-Sa'di and the Muyassar say the same. Ma'arif al-Qur'an goes further and calls the reference to the promised conquest of Makkah a matter of complete unanimity, and the abridged English Ibn Kathir says there is only one view concerning it.",
+            "bn": "এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার বেশির ভাগ আল-ফাতহ মানে মক্কা বিজয় বলেছে। কুরতুবী এ মত বর্ণনা করেন হাসান, মুজাহিদ ও অন্যদের থেকে। তাবারী নিজের ব্যাখ্যা হিসেবে এ অর্থ দেন, আর মুজাহিদ পর্যন্ত একটি সনদে তার সমর্থন আনেন। বাগাভী, সা'দী ও মুয়াসসারও একই কথা বলেন। মাআরিফুল কুরআন আরও এক ধাপ এগিয়ে বলে, এখানে প্রতিশ্রুত মক্কা বিজয়ের কথা হচ্ছে, আর এ বিষয়ে পূর্ণ ঐকমত্য আছে। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ বলে, এ বিষয়ে মত একটিই।"
+          },
+          {
+            "en": "Al-Qurtubi's own page, though, records more. Ibn 'Abbas and Sa'id ibn Jubayr, he reports, said it is the opening of the cities and the palaces. Under it is said he adds two further views: the opening of all lands, and the knowledge that Allah opened to him. The 110:3 article sets Ibn Kathir's single view against a cities-and-palaces answer in one of at-Tabari's chains. Here the same answer stands under the names of Ibn 'Abbas and Sa'id ibn Jubayr. The claims of a single view and the listed alternatives are left side by side, as the sources give them.",
+            "bn": "তবে কুরতুবীর নিজের পাতায় আরও মত আছে। তিনি জানান, ইবন আব্বাস (রাঃ) ও সাঈদ ইবন জুবাইর বলেছেন, এ হলো নগর ও প্রাসাদসমূহ জয়। 'বলা হয়' বলে তিনি আরও দুটি মত যোগ করেন: সব দেশ জয়, আর আল্লাহ তাঁর জন্য যে জ্ঞানের দরজা খুলে দিয়েছিলেন। ১১০:৩-এর প্রবন্ধে ইবন কাসীরের 'একটিই মত'-এর পাশে তাবারীর এক সনদে আসা নগর-প্রাসাদের উত্তরটি রাখা হয়েছে। এখানে সেই একই উত্তর পাওয়া যাচ্ছে ইবন আব্বাস (রাঃ) ও সাঈদ ইবন জুবাইরের নামে। একটিমাত্র মতের দাবি আর বিকল্প মতগুলো, দুটিই পাশাপাশি রাখা হলো, যেভাবে সূত্রে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Has It Come, or Will It?",
+          "bn": "এসে গেছে, নাকি আসবে?"
+        },
+        "p": [
+          {
+            "en": "The verse begins with idha, which normally means when and looks ahead. Al-Qurtubi offers two readings. In the first, idha here carries the sense of qad: the help of Allah has come, because the surah came down after the conquest. Then he allows a second as possible: its meaning may be when it comes to you. The first hears the verse as news of something done; the second hears a promise still waiting to be kept. He states the first plainly and leaves the second open.",
+            "bn": "আয়াত শুরু হয় ইযা দিয়ে। সাধারণত এর মানে 'যখন', আর চোখ থাকে সামনের দিকে। কুরতুবী দুটি পাঠ দেন। প্রথম পাঠে এখানে ইযা মানে কাদ: আল্লাহর সাহায্য এসে গেছে, কারণ সূরাটি নাজিল হয়েছিল বিজয়ের পরে। তারপর দ্বিতীয়টিকে তিনি সম্ভাব্য বলে মেনে নেন: অর্থ হতে পারে, যখন তা তোমার কাছে আসবে। প্রথম পাঠে আয়াতটি ঘটে যাওয়া বিষয়ের খবর। দ্বিতীয় পাঠে এক প্রতিশ্রুতি, যা পূরণের অপেক্ষায়। প্রথমটি তিনি সরাসরি বলেন, দ্বিতীয়টি খোলা রাখেন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an takes up the same question from the other side. Its English says the scholars disagree whether the surah came down before or after the conquest, and that idha ja'a apparently indicates before. It cites Ruh al-Ma'ani, quoting al-Bahr al-Muhit, for a narration that the surah came down on the return from the Khaybar expedition, which preceded the conquest of Makkah. Reports that place it at the conquest or at the Farewell Pilgrimage, it suggests, may reflect the Prophet ﷺ reciting and proclaiming it on those occasions, so that people took that for its revelation.",
+            "bn": "মাআরিফুল কুরআন একই প্রশ্নে উল্টো দিক থেকে কথা বলে। এর ইংরেজি সংস্করণ জানায়, সূরাটি বিজয়ের আগে নাজিল হয়েছিল না পরে, তা নিয়ে আলেমদের মতভেদ আছে, আর ইযা জাআ বাহ্যত আগের দিকেই ইঙ্গিত করে। রূহুল মাআনী আল-বাহরুল মুহীত থেকে একটি বর্ণনা উদ্ধৃত করেছে, মাআরিফ তা উল্লেখ করে: খায়বার অভিযান থেকে ফেরার পথে সূরাটি নাজিল হয়েছিল। আর খায়বার বিজয় হয়েছিল মক্কা বিজয়ের আগে। যেসব বর্ণনা একে মক্কা বিজয় বা বিদায় হজের সময়ের বলে, মাআরিফের মতে সেগুলোর ব্যাখ্যা এমন হতে পারে: নবী ﷺ ওই উপলক্ষগুলোতে সূরাটি তিলাওয়াত করে ঘোষণা দিয়েছিলেন, তাই লোকে ভেবেছিল তখনই তা নাজিল হয়েছে।"
+          },
+          {
+            "en": "Where it came down is reported differently too. Al-Qurtubi calls the surah Madinan by consensus. Ma'arif al-Qur'an says the same, citing the consensus of scholars, and Ibn Kathir's Arabic calls it Madinan. Al-Baghawi's text opens with a single word, makkiyya, Makkan. The fetched sources do not reconcile the two descriptions, and they are recorded here as they stand. The other dating reports, on how long the Prophet ﷺ lived after the surah, are gathered in the 110:3 article and are not repeated.",
+            "bn": "সূরাটি কোথায় নাজিল হয়েছিল, সে বর্ণনাও এক নয়। কুরতুবী বলেন, সর্বসম্মতিক্রমে এটি মাদানী। মাআরিফুল কুরআনও আলেমদের ঐকমত্যের কথা বলে একই কথা জানায়, আর ইবন কাসীরের আরবি তাফসীরেও একে মাদানী বলা হয়েছে। অথচ বাগাভীর লেখা শুরু হয় একটিমাত্র শব্দে: মাক্কিয়্যা, মক্কী। যেসব সূত্র দেখা হয়েছে, তারা এ দুই বিবরণের মধ্যে মিল ঘটায়নি। তাই দুটিই এখানে যেমন আছে তেমন রাখা হলো। সূরাটির পর নবী ﷺ কতদিন জীবিত ছিলেন, সে সংক্রান্ত অন্যান্য বর্ণনা ১১০:৩-এর প্রবন্ধে একত্র করা আছে, এখানে আর পুনরাবৃত্তি করা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Surah of Leave-Taking",
+          "bn": "বিদায় জানানোর সূরা"
+        },
+        "p": [
+          {
+            "en": "The surah has a second name. Al-Qurtubi notes that it is called Surat at-Tawdi', and Ma'arif al-Qur'an explains the word: tawdi' means bidding farewell, and since the surah indicates the approach of the Prophet's ﷺ death, it bids him farewell. As-Sa'di holds both sides of the opening together. In this noble surah, he writes, there is good news and a command to His Messenger for when it comes about, and an indication and an alert to what follows from it. The good news, he says, is Allah's help to His Messenger and His opening of Makkah.",
+            "bn": "সূরাটির আরেকটি নাম আছে। কুরতুবী জানান, একে সূরা আত-তাওদী'ও বলা হয়। মাআরিফুল কুরআন শব্দটির ব্যাখ্যা দেয়: তাওদী' মানে বিদায় জানানো। সূরাটি যেহেতু নবী ﷺ-এর ইন্তেকাল ঘনিয়ে আসার ইঙ্গিত দেয়, তাই এটি তাঁকে বিদায় জানায়। সা'দী শুরুর আয়াতের দুই দিক একসঙ্গে ধরেন। তিনি লেখেন, এ মহান সূরায় আছে তাঁর রাসূলের জন্য সুসংবাদ, আর তা ঘটলে কী করতে হবে সে আদেশ। আরও আছে এর পরে যা আসবে তার দিকে ইশারা ও সতর্কবার্তা। সুসংবাদটি হলো, তাঁর রাসূলের প্রতি আল্লাহর সাহায্য আর মক্কা বিজয়।"
+          },
+          {
+            "en": "Several reports tie the surah to the news of his death. The sound one attached to it, al-Bukhari's report of Ibn 'Abbas answering 'Umar (RA) among the elders of Badr, is quoted in full in the 110:3 article and is not repeated here. Ibn Kathir's Arabic also relays from al-Bayhaqi a report through Ibn 'Abbas concerning Fatima (RA) at the time the surah came down, and notes that an-Nasa'i carries it without mention of her. No grading for it was confirmed on a page fetched here, so its words are not given.",
+            "bn": "কয়েকটি বর্ণনা সূরাটিকে তাঁর ইন্তেকালের খবরের সঙ্গে যুক্ত করে। এর সঙ্গে যুক্ত সহীহ বর্ণনাটি হলো বুখারীর সেই হাদীস, যেখানে বদরের প্রবীণদের মধ্যে ইবন আব্বাস (রাঃ) উমর (রাঃ)-এর প্রশ্নের উত্তর দেন। ১১০:৩-এর প্রবন্ধে তা পুরোটা উদ্ধৃত আছে, এখানে আর আনা হলো না। ইবন কাসীরের আরবি তাফসীর বায়হাকী থেকে ইবন আব্বাস (রাঃ)-এর সূত্রে আরেকটি বর্ণনা আনে। সেটি সূরা নাজিলের সময় ফাতিমা (রাঃ)-কে নিয়ে। ইবন কাসীর জানান, নাসাঈ একই বর্ণনা এনেছেন ফাতিমা (রাঃ)-এর উল্লেখ ছাড়া। এখানে দেখা কোনো পাতায় এর মান নিশ্চিত হয়নি, তাই এর ভাষ্য দেওয়া হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How the Truce Came Apart",
+          "bn": "যেভাবে সন্ধি ভেঙে গেল"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi gives a long account of how the conquest came about, which he reports from Muhammad ibn Ishaq and the historians. In it, the Hudaybiya truce set aside war for ten years and let each tribe join either side: Banu Bakr joined Quraysh, and Khuza'a joined the Prophet ﷺ. A party of Banu Bakr then attacked Khuza'a at a water called al-Watir, with men of Quraysh aiding them, and 'Amr ibn Salim of Khuza'a rode to Madinah to appeal. Abu Sufyan came to renew the pact and returned without it, and in Ramadan of year eight the Prophet ﷺ set out with ten thousand.",
+            "bn": "মক্কা বিজয় কীভাবে এল, বাগাভী তার দীর্ঘ বিবরণ দেন মুহাম্মাদ ইবন ইসহাক ও ইতিহাসবিদদের বরাতে। সে বিবরণে হুদাইবিয়ার সন্ধি ১০ বছরের জন্য যুদ্ধ বন্ধ রাখে, আর প্রত্যেক গোত্রকে যে কোনো পক্ষে যোগ দেওয়ার সুযোগ দেয়। বনু বকর যোগ দেয় কুরাইশের সঙ্গে, খুযাআ যোগ দেয় নবী ﷺ-এর সঙ্গে। এরপর বনু বকরের একটি দল আল-ওয়াতীর নামের এক জলাশয়ের কাছে খুযাআর উপর হামলা চালায়, আর কুরাইশের কিছু লোক তাদের সাহায্য করে। খুযাআর আমর ইবন সালিম ফরিয়াদ নিয়ে মদীনায় আসেন। আবু সুফিয়ান চুক্তি নবায়ন করতে এসে খালি হাতে ফিরে যান। তারপর হিজরি ৮ সনের রমযানে নবী ﷺ দশ হাজার সঙ্গী নিয়ে রওনা হন।"
+          },
+          {
+            "en": "In al-Baghawi's telling, al-'Abbas (RA) then brings Abu Sufyan to the Prophet ﷺ at Marr az-Zahran, and that part of the account ends with Abu Sufyan bearing witness to the truth and entering Islam. Earlier in the same account his daughter Umm Habiba (RA), a wife of the Prophet ﷺ, folds away the Prophet's bedding before her father can sit on it. Both are Companions and are named here with that respect. The account also has the safety granted to whoever entered Abu Sufyan's house, which Muslim records in his Sahih within a longer report of the conquest (Muslim 1780).",
+            "bn": "বাগাভীর বর্ণনায় এরপর আব্বাস (রাঃ) আবু সুফিয়ানকে মাররুয যাহরানে নবী ﷺ-এর কাছে নিয়ে আসেন। বিবরণের ওই অংশ শেষ হয় আবু সুফিয়ানের সত্যের সাক্ষ্য দিয়ে ইসলাম গ্রহণে। একই বিবরণে আগে আছে, তাঁর কন্যা উম্মে হাবীবা (রাঃ), যিনি নবী ﷺ-এর স্ত্রী, বাবা বসার আগেই নবী ﷺ-এর বিছানা গুটিয়ে নেন। দুজনই সাহাবী, তাই এখানে তাঁদের নাম নেওয়া হলো সেই সম্মানের সঙ্গে। বিবরণে এ কথাও আছে যে আবু সুফিয়ানের ঘরে যে ঢুকবে সে নিরাপদ। মুসলিম তাঁর সহীহ গ্রন্থে মক্কা বিজয়ের এক দীর্ঘ বর্ণনার ভেতরে এ কথা এনেছেন (মুসলিম ১৭৮০)।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Credited to Him Alone",
+          "bn": "কৃতিত্ব কেবল তাঁরই"
+        },
+        "p": [
+          {
+            "en": "Beyond the report quoted in the 110:3 article, no fetched commentary attaches a sound hadith to the wording of this verse. A narration from the day of the conquest itself, though, uses the verse's own verb. Abu Dawud records from 'Abdullah ibn 'Amr (Abu Dawud 4547) that on that day the Prophet ﷺ stood to speak, declared Allah's greatness, and praised Allah alone, who had kept His promise and \"helped His servant\". Abu Dawud gives it no grading, and the narration is not attached to the verse. In those three words, nasara 'abdahu, the help is credited to Allah alone.",
+            "bn": "১১০:৩-এর প্রবন্ধে উদ্ধৃত বর্ণনাটি ছাড়া, যেসব তাফসীর দেখা হয়েছে তার কোনোটি এ আয়াতের শব্দের সঙ্গে আর কোনো সহীহ হাদীস যুক্ত করেনি। তবে মক্কা বিজয়ের দিনেরই একটি বর্ণনায় আয়াতের ক্রিয়াটি এসেছে। আবু দাউদ আবদুল্লাহ ইবন আমর (রাঃ) থেকে বর্ণনা করেন (আবু দাউদ ৪৫৪৭), সেদিন নবী ﷺ ভাষণ দিতে দাঁড়িয়ে আল্লাহর বড়ত্ব ঘোষণা করেন এবং একমাত্র আল্লাহর প্রশংসা করেন, যিনি তাঁর প্রতিশ্রুতি পূরণ করেছেন এবং \"তাঁর বান্দাকে সাহায্য করেছেন\"। আবু দাউদ এর কোনো মান উল্লেখ করেননি, আর বর্ণনাটি এ আয়াতের সঙ্গে যুক্ত নয়। নাসারা আবদাহু, এই তিনটি শব্দে সাহায্যের কৃতিত্ব যায় কেবল আল্লাহর কাছে।"
+          },
+          {
+            "en": "At-Tabari relays through his own chain a report from Ibn 'Abbas connecting the verse with the coming of the people of Yemen. It was not confirmed on a page fetched here and carries no grading, so its words are not quoted. In a separate narration, not tied to this verse, al-Bukhari records from Abu Hurayra (Bukhari 4388) the Prophet's ﷺ praise of the people of Yemen who had come, as gentle and soft of heart, with faith and wisdom called Yemeni. At-Tabari's gloss on the crowds of 110:2 counts the people of Yemen among the tribes who entered; that verse carries the story on.",
+            "bn": "তাবারী নিজের সনদে ইবন আব্বাস (রাঃ) থেকে একটি বর্ণনা আনেন, যা আয়াতটিকে ইয়ামানবাসীর আগমনের সঙ্গে যুক্ত করে। এখানে দেখা কোনো পাতায় তা নিশ্চিত হয়নি, এর কোনো মানও উল্লেখ নেই, তাই এর ভাষ্য উদ্ধৃত করা হলো না। এ আয়াতের সঙ্গে যুক্ত নয় এমন আলাদা এক বর্ণনায় বুখারী আবু হুরায়রা (রাঃ) থেকে এনেছেন (বুখারী ৪৩৮৮), নবী ﷺ আগত ইয়ামানবাসীর প্রশংসা করেছেন। তারা কোমল ও নরম হৃদয়ের মানুষ, আর ঈমান ও হিকমাকে তিনি বলেছেন ইয়ামানী। ১১০:২-এর দলে দলে প্রবেশকারীদের মধ্যে তাবারী ইয়ামানবাসীকেও গণ্য করেন। গল্পটা সেই আয়াতেই এগিয়ে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Victory Bound to Its Day",
+          "bn": "নির্দিষ্ট দিনের এক বিজয়"
+        },
+        "p": [
+          {
+            "en": "The verse speaks of one help and one opening, in one history: in the commentators it is the Prophet's ﷺ help against Quraysh and, for most of them, the opening of Makkah. It describes what the text describes. It licenses nothing against any living person or community, and gives no present-day group the place of the defeated or the right to claim the victor's. Al-Baghawi's own account shows how many of that day's opponents were met: 'Ikrima ibn Abi Jahl, who had fled, was granted safety at his wife's request and accepted Islam, and Abu Sufyan entered Islam before the army reached Makkah.",
+            "bn": "আয়াতটি বলে একটি সাহায্য আর একটি বিজয়ের কথা, একটি নির্দিষ্ট ইতিহাসে। তাফসীরকারদের কাছে তা কুরাইশের বিরুদ্ধে নবী ﷺ-এর প্রতি সাহায্য, আর অধিকাংশের মতে মক্কা বিজয়। আয়াত শুধু তা-ই বর্ণনা করে, যা তাতে আছে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। আজকের কোনো দলকে পরাজিতের জায়গায় বসানো, বা নিজেকে বিজয়ীর আসনে দাবি করার অধিকারও দেয় না। সেদিনের বিরোধীদের সঙ্গে কেমন আচরণ হয়েছিল, বাগাভীর বিবরণেই তা আছে। পালিয়ে যাওয়া ইকরিমা ইবন আবী জাহল স্ত্রীর অনুরোধে নিরাপত্তা পান এবং ইসলাম গ্রহণ করেন। আর আবু সুফিয়ান ইসলাম গ্রহণ করেন বাহিনী মক্কায় পৌঁছানোর আগেই।"
+          },
+          {
+            "en": "What the verse leaves its reader is the order of its words. Help comes first and is named as Allah's; the opening follows; only then, in the verses after it, come the sight of people entering and the command to glorify and seek forgiveness. Anyone who meets a success, large or small, can begin where the verse begins, by naming whose help it was before saying what was won. The rest of the surah shows the response that such naming is meant to lead to.",
+            "bn": "আয়াত তার পাঠকের হাতে রেখে যায় শব্দের ক্রম। আগে আসে সাহায্য, আর তা আল্লাহর বলে চিহ্নিত। তারপর বিজয়। এরপর, পরের আয়াতগুলোতে, মানুষের দলে দলে প্রবেশের দৃশ্য আর তাসবীহ ও ইস্তিগফারের আদেশ। ছোট বা বড় যে কোনো সাফল্যের মুখোমুখি হয়ে যে কেউ শুরু করতে পারেন সেখান থেকে, যেখান থেকে আয়াত শুরু করেছে। কী অর্জিত হলো তা বলার আগে বলুন, সাহায্যটা কার ছিল। সূরার বাকি অংশ দেখায়, এ স্বীকৃতি মানুষকে কোন জবাবের দিকে নিয়ে যাওয়ার কথা।"
+          }
+        ]
+      }
+    ]
+  },
   "110:3": {
     "sections": [
       {

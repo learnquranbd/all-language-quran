@@ -58393,6 +58393,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Small stones of clay brought down an army that came with an elephant; the force was never in the stone or the bird, but in the One who sent them.",
     "lessonBn": "মাটির ছোট ছোট পাথর হাতি নিয়ে আসা এক বাহিনীকে ধ্বংস করে দিল। শক্তি পাথরে বা পাখিতে ছিল না, ছিল তাঁর, যিনি সেগুলো পাঠিয়েছেন।"
+  },
+  "110:1": {
+    "reflectionEn": "Five Arabic words: when the help of Allah has come, and the opening. The help is named for its Giver before anything else is said. Not my help, not the army's, not the plan's: the help of Allah. The opening comes with the definite article, as if the listener already knows which door is meant, and most readers say it was Makkah. And the sentence is left hanging. When it comes, then what? The next two verses give the answer. Before any answer, this verse settles whose victory it is. So when something I have waited for finally opens, after long effort and long prayer, whose name comes to my lips first, His or mine?",
+    "reflectionBn": "আরবিতে পাঁচটি শব্দ: যখন আসবে আল্লাহর সাহায্য, আর বিজয়। কিছু বলার আগেই সাহায্যটাকে তার দাতার নামে চিহ্নিত করা হয়েছে। আমার সাহায্য নয়, বাহিনীর নয়, পরিকল্পনারও নয়। আল্লাহর সাহায্য। 'বিজয়' শব্দটি এসেছে নির্দিষ্ট করে, যেন শ্রোতা আগেই জানে কোন দরজা খোলার কথা হচ্ছে। অধিকাংশ ব্যাখ্যাকার বলেন, সেটা মক্কা। বাক্যটা আবার অসমাপ্ত থেকে যায়। যখন আসবে, তখন কী? উত্তর দেয় পরের দুই আয়াত। উত্তরের আগেই এ আয়াত মীমাংসা করে দেয়, বিজয়টা কার। তাই দীর্ঘ চেষ্টা আর দীর্ঘ দোয়ার পর যখন অপেক্ষার কোনো দরজা অবশেষে খোলে, তখন আমার মুখে প্রথম কার নাম আসে, তাঁর না আমার?",
+    "pointsEn": [
+      "When something I worked hard for finally succeeds, whose name do I say first, Allah's or my own?",
+      "Which help in my life came the way rain comes to dry ground, from outside me and at a time I did not choose?",
+      "If a door I have long prayed for opened tomorrow, would I meet it with thanks, or with the feeling that it was owed to me?",
+      "Do I speak of people who once opposed me as if their story ended there, when Allah may yet open their hearts?",
+      "What small opening this week did I pass over without noticing that it was help?"
+    ],
+    "pointsBn": [
+      "কঠোর পরিশ্রমের কোনো কাজ যখন অবশেষে সফল হয়, আমি প্রথমে কার নাম নিই, আল্লাহর না নিজের?",
+      "আমার জীবনের কোন সাহায্যটা এসেছিল শুকনো মাটিতে বৃষ্টির মতো, বাইরে থেকে, এমন সময়ে যা আমি বেছে নিইনি?",
+      "যে দরজার জন্য বহুদিন দোয়া করছি, কাল যদি তা খুলে যায়, আমি কি শোকর নিয়ে তাকে গ্রহণ করব, নাকি ভাবব এটা তো আমার পাওনাই ছিল?",
+      "একসময় যারা আমার বিরোধিতা করেছে, তাদের কথা কি এমনভাবে বলি যেন তাদের গল্প সেখানেই শেষ? অথচ আল্লাহ হয়তো এখনো তাদের অন্তর খুলে দেবেন।",
+      "এ সপ্তাহে ছোট কোন দরজাটা খুলে গিয়েছিল, যাকে আমি সাহায্য বলে চিনতেই পারিনি?"
+    ],
+    "lessonEn": "When help or an opening finally comes, name Allah as its source before anything else, and receive it as His gift rather than your own achievement.",
+    "lessonBn": "সাহায্য বা কোনো দরজা যখন অবশেষে খোলে, সবার আগে আল্লাহকে তার উৎস বলে স্বীকার করুন, আর তাকে নিজের কৃতিত্ব নয়, তাঁর দান হিসেবে গ্রহণ করুন।"
   }
 };
 
