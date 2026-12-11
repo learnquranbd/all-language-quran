@@ -1018,5 +1018,145 @@ Object.assign(TADABBUR_ARTICLES, {
         ]
       }
     ]
+  },
+  "91:15": {
+    "sections": [
+      {
+        "h": {
+          "en": "Three Words, Then Silence",
+          "bn": "তিন শব্দ, তারপর নীরবতা"
+        },
+        "p": [
+          {
+            "en": "Wa-la yakhafu 'uqbaha: and He does not fear its outcome. The verse has 3 Arabic words, and it is the last verse of the surah; at-Tabari and Ibn Kathir both close their commentary on ash-Shams with it. The verse before it told the end of Thamud in a single breath: they denied him and hamstrung her, so their Lord crushed them for their sin and levelled it over them. This verse adds no new event. It speaks about the deed once it is done, and raises a question the reader may not have thought to ask.",
+            "bn": "ওয়া লা ইয়াখাফু উকবাহা: আর তিনি এর পরিণতির ভয় করেন না। আয়াতটিতে আরবি শব্দ ৩টি, আর এটিই সূরার শেষ আয়াত। তাবারী ও ইবন কাসীর দুজনেই এ আয়াত দিয়ে সূরা আশ-শামসের তাফসীর শেষ করেন। আগের আয়াতটি এক নিঃশ্বাসে সামূদের পরিণতি বলে দিয়েছে: তারা রাসূলকে অস্বীকার করল, উটনির পায়ের রগ কেটে দিল, তারপর তাদের পাপের কারণে তাদের রব তাদের পিষে ফেললেন এবং সবাইকে সমান করে দিলেন। এ আয়াতে নতুন কোনো ঘটনা নেই। কাজটি ঘটে যাওয়ার পর আয়াতটি তার সম্পর্কে কথা বলে, আর এমন এক প্রশ্ন সামনে আনে, যা পাঠকের মনে হয়তো আসেনি।"
+          },
+          {
+            "en": "The question is who does not fear, and the outcome of what. The verb yakhafu carries no named subject, and the -ha in 'uqbaha points back to something the verse does not name either. The commentaries fetched for this verse give three answers to the first part, and a fourth matter, one small letter at the start of the verse, divided the early copies of the mushaf. This article follows each answer to its source and leaves the disagreement standing where the commentators left it.",
+            "bn": "প্রশ্নটা হলো, কে ভয় করে না, আর কীসের পরিণতি? ইয়াখাফু ক্রিয়ার সঙ্গে কর্তার নাম বলা নেই। উকবাহা শব্দের শেষে যে হা, সেটিও এমন কিছুর দিকে ইশারা করে, যার নাম আয়াতে নেই। এ আয়াতের জন্য সংগ্রহ করা তাফসীরগুলোতে প্রথম প্রশ্নের তিনটি জবাব পাওয়া যায়। এর বাইরে চতুর্থ একটি বিষয়ও আছে: আয়াতের শুরুর ছোট্ট একটি অক্ষর নিয়ে প্রথম যুগের মুসহাফগুলো আলাদা হয়েছিল। এ লেখায় প্রতিটি জবাবকে তার উৎস পর্যন্ত অনুসরণ করা হবে। তাফসীরকারেরা মতভেদটা যেখানে রেখে গেছেন, এখানেও তা সেখানেই থাকবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word for What Follows",
+          "bn": "কাজের পিছু পিছু যা আসে"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi glosses 'uqbaha with a single word, 'aqibataha, its outcome, a word from the same root. As-Sa'di glosses it differently, as tabi'ataha, and the early reports on the verse lean on the same word, tabi'a: the consequence that follows a deed and comes back on the doer. The Muyassar puts the two ideas together: He, exalted be His power, does not fear the tabi'a of the severe punishment He sent down on them.",
+            "bn": "বাগাভী উকবাহা শব্দের অর্থ দেন এক শব্দে: আকিবাতাহা, এর পরিণাম। দুটি শব্দ একই ধাতু থেকে। সা'দী অর্থ দেন অন্যভাবে: তাবিআতাহা। আয়াতটি নিয়ে প্রথম যুগের বর্ণনাগুলোও এই তাবিআ শব্দের উপরেই ভর করে। তাবিআ মানে সেই ফল, যা কাজের পেছনে পেছনে আসে এবং কর্তার ঘাড়ে ফিরে পড়ে। মুয়াসসার দুটি ভাবনাকে একসঙ্গে জুড়ে দেয়: তাঁর ক্ষমতা মহিমান্বিত, তাদের উপর যে কঠিন শাস্তি তিনি নামিয়েছেন, তার কোনো তাবিআর ভয় তিনি করেন না।"
+          },
+          {
+            "en": "The two glosses differ, and the difference matters. An outcome is simply what a thing leads to. A tabi'a is what a deed leaves hanging over its doer: someone may come after him for it, demand a price, or take revenge. Qatadah's wording in at-Tabari makes that picture plain: He does not fear being pursued for anything He did to them. The verse, on this reading, says that for Allah there is no such pursuer.",
+            "bn": "দুটি ব্যাখ্যার মধ্যে পার্থক্য আছে, আর পার্থক্যটা গুরুত্বপূর্ণ। পরিণাম মানে শুধু কোনো কিছু শেষ পর্যন্ত যেখানে গিয়ে দাঁড়ায়। তাবিআ তার চেয়ে বেশি কিছু। কাজটা করার পর যে দায় কর্তার মাথার উপর ঝুলে থাকে, সেটাই তাবিআ। কেউ হয়তো এর জন্য তার পিছু নেবে, দাম চাইবে, বা প্রতিশোধ নেবে। তাবারীর উদ্ধৃত কাতাদার ভাষায় ছবিটা পরিষ্কার: তাদের সঙ্গে তিনি যা করেছেন, তার কোনো কিছুর জন্য তাঁর পিছু নেওয়া হবে, এমন ভয় তিনি করেন না। এই পাঠে আয়াতের কথা হলো, আল্লাহর পিছু নেওয়ার মতো কেউ নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Pursuer Against Him",
+          "bn": "তাঁর পিছু নেওয়ার কেউ নেই"
+        },
+        "p": [
+          {
+            "en": "The first reading makes Allah the subject. At-Tabari opens by saying that the people of interpretation differed, and gives this view first: He does not fear the tabi'a of His crushing them. He supports it from Ibn 'Abbas, through 'Ali ibn Abi Talha: Allah does not fear a tabi'a from anyone. Al-Baghawi names the same chain for the same meaning. From al-Hasan, at-Tabari brings several reports: that is our Lord, blessed and exalted, who does not fear a tabi'a for what He did to them; and, in another, He does not fear their tabi'a.",
+            "bn": "প্রথম পাঠে কর্তা আল্লাহ। তাবারী শুরুতেই বলেন, তাফসীরকারেরা এর অর্থে মতভেদ করেছেন। প্রথমে তিনি এই মতটি আনেন: তাদের পিষে ফেলার কোনো তাবিআর ভয় তিনি করেন না। এর পক্ষে তিনি আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ)-এর কথা আনেন: আল্লাহ কারও কাছ থেকে কোনো তাবিআর ভয় করেন না। বাগাভীও একই অর্থের জন্য এই সূত্রের নাম নেন। হাসান বসরী থেকে তাবারী কয়েকটি বর্ণনা আনেন। একটিতে আছে: তিনি আমাদের রব, বরকতময় ও মহান, তাদের সঙ্গে যা করেছেন তার জন্য কোনো তাবিআর ভয় তিনি করেন না। আরেকটিতে: তাদের তাবিআর ভয় তিনি করেন না।"
+          },
+          {
+            "en": "Qatadah's report has already been quoted. Mujahid, in two transmissions, says simply that Allah does not fear its outcome, and Bakr ibn 'Abdullah al-Muzani that Allah does not fear the tabi'a. Ibn Kathir lists Ibn 'Abbas, Mujahid, al-Hasan, Bakr al-Muzani and others on this side. Al-Qurtubi gives the gloss as: Allah did that to them without fearing that a consequence of the crushing would reach Him from anyone, and names Ibn 'Abbas, al-Hasan, Qatadah and Mujahid for it.",
+            "bn": "কাতাদার বর্ণনা আগেই এসেছে। মুজাহিদ থেকে দুটি সূত্রে আসে সোজা কথা: আল্লাহ এর পরিণতির ভয় করেন না। বকর ইবন আব্দুল্লাহ আল-মুযানী বলেন: আল্লাহ তাবিআর ভয় করেন না। ইবন কাসীর এই মতের পক্ষে নাম দেন ইবন আব্বাস (রাঃ), মুজাহিদ, হাসান বসরী, বকর আল-মুযানী এবং আরও কয়েকজনের। কুরতুবী ব্যাখ্যাটা দেন এভাবে: আল্লাহ তাদের সঙ্গে এটা করেছেন, অথচ এই ধ্বংসের কোনো দায় কারও পক্ষ থেকে তাঁর কাছে পৌঁছাবে, এমন ভয় তাঁর ছিল না। এ মতের জন্য তিনি ইবন আব্বাস (রাঃ), হাসান বসরী, কাতাদা ও মুজাহিদের নাম নেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Struck Without Fear",
+          "bn": "ভয়হীন হাতে আঘাত"
+        },
+        "p": [
+          {
+            "en": "The second reading makes the hamstringer the subject. At-Tabari gives it as the view of others: the one who hamstrung her did not fear the outcome of the deed he did. He brings it from ad-Dahhak and from as-Suddi in the same words, and adds a second wording from as-Suddi: the one who did it does not fear the outcome of what he did. Ibn Kathir names ad-Dahhak and as-Suddi for this view. Al-Baghawi lists ad-Dahhak, as-Suddi and al-Kalbi; al-Qurtubi names the same three, and adds that Ibn 'Abbas said it too.",
+            "bn": "দ্বিতীয় পাঠে কর্তা সেই লোক, যে উটনির পায়ের রগ কেটেছিল। তাবারী এটিকে অন্য একদল আলিমের মত হিসেবে আনেন: যে তাকে মেরেছিল, সে নিজের কাজের পরিণতির ভয় করেনি। দাহহাক ও সুদ্দী থেকে তিনি একই ভাষায় এটি বর্ণনা করেন। সুদ্দী থেকে আরেকটি ভাষ্যও আনেন: যে কাজটা করেছে, সে তার করা কাজের পরিণতির ভয় করে না। ইবন কাসীর এ মতের জন্য দাহহাক ও সুদ্দীর নাম নেন। বাগাভী নাম দেন দাহহাক, সুদ্দী ও কালবীর। কুরতুবীও এই তিনজনের নাম নেন, আর যোগ করেন যে ইবন আব্বাস (রাঃ)-ও এ কথা বলেছেন।"
+          },
+          {
+            "en": "Read this way, the sentence needs a small rearrangement, and al-Qurtubi and al-Baghawi both say so: there is taqdim wa ta'khir in it, something brought forward and something held back. The sense runs back to 91:12: when the most wretched of them rose up, and did not fear its outcome. The phrase then belongs to the moment he set out, not to the destruction that followed. On this reading the surah closes on a picture of recklessness: a man going to do a grave thing with no thought of where it would end.",
+            "bn": "এভাবে পড়লে বাক্যটিকে একটু সাজিয়ে নিতে হয়। কুরতুবী ও বাগাভী দুজনেই সেটা বলেন: এখানে তাকদীম ও তা'খীর আছে, কোনো অংশ আগে এসেছে, কোনো অংশ পরে। অর্থটা ফিরে যায় ৯১:১২ আয়াতে: যখন তাদের সবচেয়ে হতভাগা লোকটি উঠে দাঁড়াল, আর সে এর পরিণতির ভয় করল না। তখন কথাটা জুড়ে যায় তার রওনা হওয়ার মুহূর্তের সঙ্গে, পরের ধ্বংসের সঙ্গে নয়। এই পাঠে সূরার শেষ ছবিটা বেপরোয়া এক মানুষের। ভয়ংকর একটা কাজ করতে সে বেরিয়ে পড়েছে, অথচ এর শেষ কোথায়, সে কথা একবারও ভাবেনি।"
+          },
+          {
+            "en": "Verse 91:14 stands between 91:12 and this verse: they denied him, hamstrung her, and their Lord crushed them and levelled it over them. Qatadah's remark there, that the whole tribe pledged itself to the killer before he acted, belongs to that verse. On the second reading, the outcome the hamstringer did not fear is the very crushing that verse has just described. On the first, that same crushing is the act whose consequence Allah does not fear.",
+            "bn": "৯১:১২ আর এ আয়াতের মাঝখানে আছে ৯১:১৪: তারা রাসূলকে অস্বীকার করল, উটনির রগ কাটল, আর তাদের রব তাদের পিষে ফেলে সবাইকে সমান করে দিলেন। পুরো গোত্র হত্যাকারীর হাতে আগেই বাইআত দিয়েছিল, কাতাদার এই মন্তব্য ওই আয়াতেরই আলোচনা। দ্বিতীয় পাঠে হত্যাকারী যে পরিণতির ভয় করেনি, তা ঠিক সেই ধ্বংস, যার বর্ণনা ওই আয়াত এইমাত্র দিল। প্রথম পাঠে সেই একই ধ্বংস হলো আল্লাহর সেই কাজ, যার পরিণতির ভয় তিনি করেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Messenger Already Warned Them",
+          "bn": "সতর্ক করে দায়মুক্ত রাসূল"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records a third reading, introduced with qila, it was said: the subject is the messenger of Allah, Salih (AS). He did not fear the outcome of his people's destruction, nor dread any harm coming back on him from their punishment, because he had already warned them, and Allah saved him when He destroyed them. Of the commentaries fetched for this verse, only al-Qurtubi carries this reading, and he gives no name for whoever held it.",
+            "bn": "কুরতুবী তৃতীয় একটি পাঠও উল্লেখ করেন, 'বলা হয়' কথাটি দিয়ে। এ পাঠে কর্তা আল্লাহর রাসূল সালিহ (আঃ)। নিজের কওমের ধ্বংসের পরিণতির ভয় তিনি করেননি। তাদের শাস্তি থেকে কোনো ক্ষতি ঘুরে তাঁর উপর এসে পড়বে, সে আশঙ্কাও তাঁর ছিল না। কারণ তিনি আগেই তাদের সতর্ক করে দিয়েছিলেন, আর আল্লাহ যখন তাদের ধ্বংস করলেন, তখন তাঁকে বাঁচিয়ে দিলেন। এ আয়াতের জন্য সংগ্রহ করা তাফসীরগুলোর মধ্যে শুধু কুরতুবীই এই পাঠটি এনেছেন। কে এ মত দিয়েছিলেন, তার নাম তিনি বলেননি।"
+          },
+          {
+            "en": "How do the commentators weigh the readings? In the fetched texts, Ibn Kathir alone states a preference on the meaning: the first view is more fitting, he says, because the context points to it, and he ends with wa Allahu a'lam, and Allah knows best. At-Tabari sets out the two main views with their reports and gives no ruling between them; his ruling comes on the reading instead. The Muyassar and as-Sa'di explain the verse on the first view without discussing the others. Al-Qurtubi lists all three.",
+            "bn": "তাফসীরকারেরা পাঠগুলোকে কীভাবে মেপেছেন? সংগ্রহ করা লেখাগুলোর মধ্যে অর্থ নিয়ে স্পষ্ট পছন্দ জানান কেবল ইবন কাসীর। তাঁর মতে প্রথম মতটিই বেশি উপযুক্ত, কারণ প্রসঙ্গ সেদিকেই ইঙ্গিত করে। শেষে তিনি বলেন, ওয়াল্লাহু আ'লাম, আল্লাহই ভালো জানেন। তাবারী দুটি প্রধান মত তাদের বর্ণনাসহ সাজিয়ে দেন, কিন্তু এ দুয়ের মধ্যে কোনো রায় দেন না। তাঁর রায় আসে কিরাআত নিয়ে। মুয়াসসার ও সা'দী আয়াতের ব্যাখ্যা দেন প্রথম মত অনুযায়ী, অন্য মতগুলো নিয়ে আলোচনা করেন না। কুরতুবী তিনটি মতই তুলে ধরেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fa-la or Wa-la",
+          "bn": "ফালা নাকি ওয়ালা"
+        },
+        "p": [
+          {
+            "en": "The fourth matter is the first letter. At-Tabari reports that the general body of readers of the Hijaz and Sham read fa-la yakhafu, with fa, and that it is so in their mushafs, while the general body of readers of Iraq, in its two cities, read wa-la, with waw, as in their mushafs. His ruling: these are two well-known readings that do not differ in meaning, and whichever a reader recites, he is right. Al-Baghawi has fa for the people of Madina and Sham, and waw for the rest, again matching their mushafs.",
+            "bn": "চতুর্থ বিষয়টি প্রথম অক্ষর নিয়ে। তাবারী জানান, হিজায ও শামের অধিকাংশ কারী পড়েছেন ফালা ইয়াখাফু, ফা দিয়ে, আর তাঁদের মুসহাফেও এভাবেই লেখা। ইরাকের দুই শহরের অধিকাংশ কারী পড়েছেন ওয়ালা, ওয়াও দিয়ে, যেমন আছে তাঁদের মুসহাফে। তাবারীর রায়: দুটিই সুপরিচিত কিরাআত, অর্থে কোনো পার্থক্য নেই। কারী যেটাই পড়ুন, ঠিক পড়েছেন। বাগাভীর বর্ণনায় মদীনা ও শামের লোকেরা পড়েন ফা দিয়ে, বাকিরা ওয়াও দিয়ে। এখানেও প্রত্যেকের পাঠ তাদের মুসহাফের সঙ্গে মেলে।"
+          },
+          {
+            "en": "Al-Qurtubi names the readers: Nafi' and Ibn 'Amir read fa-la. He calls it the better reading, because it goes back to the first meaning: so Allah does not fear the outcome of destroying them. The waw of the rest, he says, is closer to the second meaning: and the disbeliever does not fear the outcome of what he did. So where at-Tabari sees no difference in sense, al-Qurtubi hears each letter leaning towards a different reading. Both views are recorded here, and neither is settled.",
+            "bn": "কুরতুবী কারীদের নাম বলেন: নাফি' ও ইবন আমির পড়েছেন ফালা। তাঁর মতে এটিই উত্তম পাঠ, কারণ এটি প্রথম অর্থের দিকে ফেরে: তাই আল্লাহ তাদের ধ্বংস করার পরিণতির ভয় করেন না। বাকিদের ওয়াও দ্বিতীয় অর্থের বেশি কাছাকাছি: আর কাফির লোকটি নিজের কাজের পরিণতির ভয় করেনি। অর্থাৎ তাবারী অর্থে কোনো পার্থক্য দেখেন না। কুরতুবী কিন্তু দেখেন, প্রতিটি অক্ষর একেকটি ব্যাখ্যার দিকে ঝুঁকে আছে। দুটি দৃষ্টিভঙ্গিই এখানে রাখা হলো, কোনোটির পক্ষে রায় দেওয়া হলো না।"
+          },
+          {
+            "en": "Al-Qurtubi adds a report through Ibn Wahb and Ibn al-Qasim: Malik brought out to them a mushaf of his grandfather's, saying it was written in the days of 'Uthman ibn 'Affan, when the mushafs were written, and in it was wa-la, with waw. Al-Qurtubi says it is with waw in the mushafs of Makkah and the Iraqis too, and that Abu 'Ubayd and Abu Hatim chose it, following their mushaf. At-Tabari follows the readings with a long passage on how reciters incline the long vowels at verse ends, which lies beyond this article.",
+            "bn": "কুরতুবী ইবন ওয়াহব ও ইবনুল কাসিমের সূত্রে একটি বর্ণনাও আনেন। ইমাম মালিক তাঁদের সামনে তাঁর দাদার একটি মুসহাফ বের করে আনেন। তাঁর ভাষ্য, উসমান ইবন আফফান (রাঃ)-এর সময়ে যখন মুসহাফগুলো লেখা হচ্ছিল, তখনই এটি লেখা হয়েছিল। তাতে ছিল ওয়ালা, ওয়াও দিয়ে। কুরতুবী বলেন, মক্কা ও ইরাকের মুসহাফেও ওয়াও আছে, আর আবু উবায়দ ও আবু হাতিম নিজেদের মুসহাফ অনুসরণ করে এটিই বেছে নিয়েছেন। কিরাআতের আলোচনার পর তাবারী আয়াতের শেষে দীর্ঘ স্বর হেলিয়ে পড়া নিয়ে লম্বা আলোচনা করেন। সে প্রসঙ্গ এ লেখার বাইরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Like an Earthly Conqueror",
+          "bn": "দুনিয়ার বিজেতার মতো নন"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an draws the contrast that gives the first reading its force. A tyrant king who destroys a people on a large scale fears for his life, lest the survivors or the supporters of those he destroyed take revenge on him or rise against him. Whoever destroys others, it says, is himself in danger of revenge, and those who attack others must bear a counter-attack, except Allah. When a people incur His punishment and are destroyed, Allah has no fear from anyone.",
+            "bn": "মাআরিফুল কুরআন একটি তুলনা টানে, যাতে প্রথম পাঠের জোরটা ধরা পড়ে। দুনিয়ার কোনো জালিম রাজা যখন ব্যাপক হারে কোনো জাতিকে ধ্বংস করে, তখন সে নিজের প্রাণের ভয়ে থাকে। বেঁচে যাওয়া লোকেরা বা নিহতদের সমর্থকেরা হয়তো প্রতিশোধ নেবে, হয়তো তার বিরুদ্ধে বিদ্রোহ করবে। মাআরিফুল কুরআন বলে, যে অন্যকে ধ্বংস করে, সে নিজেও প্রতিশোধের ঝুঁকিতে থাকে। যে আক্রমণ করে, পাল্টা আক্রমণ তাকে সইতেই হয়, একমাত্র আল্লাহ ছাড়া। কোনো জাতি তাঁর শাস্তির উপযুক্ত হয়ে ধ্বংস হলে আল্লাহর কারও কাছ থেকে কোনো ভয় নেই।"
+          },
+          {
+            "en": "As-Sa'di asks the question that closes the matter for him: how would He fear, who is al-Qahir, the Subduer, from whose subduing and disposal no creature goes out, the Wise in everything He has decreed and legislated? He pairs two descriptions. The first speaks of power: no one stands outside His reach to come after Him. The second speaks of wisdom in what He decrees. The verse denies Allah any fear of consequences; it does not describe Him with fear or need of any kind, and neither do the commentators.",
+            "bn": "সা'দী একটি প্রশ্ন তোলেন, আর তাঁর কাছে সেখানেই বিষয়টির মীমাংসা: যিনি কাহির, সবার উপর প্রবল, যাঁর কর্তৃত্ব ও নিয়ন্ত্রণের বাইরে কোনো সৃষ্টি যেতে পারে না, যিনি নিজের প্রতিটি ফয়সালা ও বিধানে প্রজ্ঞাময়, তিনি কীভাবে ভয় করবেন? এখানে তিনি দুটি গুণ পাশাপাশি রাখেন। প্রথমটি ক্ষমতার কথা: তাঁর নাগালের বাইরে দাঁড়িয়ে কেউ তাঁর পিছু নিতে পারে না। দ্বিতীয়টি তাঁর ফয়সালার প্রজ্ঞার কথা। আয়াতটি আল্লাহর জন্য পরিণতির ভয়কে অস্বীকার করে। এতে তাঁকে কোনো রকম ভয় বা প্রয়োজনের সঙ্গে যুক্ত করা হয়নি, তাফসীরকারেরাও তা করেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reading It Back on Ourselves",
+          "bn": "নিজের দিকে ফিরে পড়া"
+        },
+        "p": [
+          {
+            "en": "Thamud were a people destroyed long ago, and this verse describes what the text describes: their denial, the killing of the she-camel, the punishment that levelled them, and Allah's freedom from any consequence for it. It licenses nothing against any living person or community. It gives no one a right to call a people of today Thamud, or anyone the most wretched of them. The act the verse speaks of is Allah's own, and it hands no human being a share in it.",
+            "bn": "সামূদ বহু আগে ধ্বংস হয়ে যাওয়া এক জাতি। আয়াতটি কেবল তা-ই বর্ণনা করে, যা আয়াতে আছে: তাদের অস্বীকার, উটনিকে হত্যা, তাদের মাটির সঙ্গে মিশিয়ে দেওয়া শাস্তি, আর সেই শাস্তির কোনো দায় থেকে আল্লাহর মুক্ত থাকা। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। আজকের কোনো জাতিকে সামূদ বলার, বা কাউকে তাদের সবচেয়ে হতভাগা বলে দাগানোর অধিকারও কাউকে দেয় না। আয়াত যে কাজের কথা বলে, তা আল্লাহর নিজের কাজ। কোনো মানুষকে তাতে ভাগ দেওয়া হয়নি।"
+          },
+          {
+            "en": "Both main readings still speak to whoever recites them. On the first, the verse steadies the believer: He who judged Thamud answers to no one, and nothing can overturn what He decrees. On the second, it warns: the hamstringer went out without a thought for where his deed would end, and the end came all the same. The surah has already said, in 91:9 and 91:10, who succeeds and who fails with the soul. Its last verse asks whether I weigh the outcome of what I do before I do it.",
+            "bn": "তবু দুটি প্রধান পাঠই তিলাওয়াতকারীর সঙ্গে কথা বলে। প্রথম পাঠে আয়াতটি মুমিনকে স্থির করে: যিনি সামূদের বিচার করেছেন, তিনি কারও কাছে জবাবদিহি করেন না, তাঁর ফয়সালা কেউ উল্টাতে পারে না। দ্বিতীয় পাঠে আয়াতটি সতর্ক করে: লোকটি বেরিয়ে পড়েছিল কাজের শেষ কোথায় তা না ভেবেই, তবু শেষটা ঠিকই এসেছিল। আত্মা নিয়ে কে সফল আর কে ব্যর্থ, সূরাটি তা আগেই বলে দিয়েছে ৯১:৯ ও ৯১:১০ আয়াতে। শেষ আয়াতটি আমাকে জিজ্ঞেস করে, কোনো কাজ করার আগে আমি কি তার পরিণাম মেপে দেখি?"
+          }
+        ]
+      }
+    ]
   }
 });

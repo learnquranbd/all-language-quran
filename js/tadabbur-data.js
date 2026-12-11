@@ -58073,6 +58073,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The night that covers the sun keeps its appointed time every evening; let that order remind you of the One who orders it, and worship Him alone.",
     "lessonBn": "যে রাত সূর্যকে ঢেকে নেয়, প্রতি সন্ধ্যায় সে তার নির্ধারিত সময় মেনে চলে। এই নিয়ম আপনাকে মনে করিয়ে দিক তাঁর কথা, যিনি এ নিয়ম বেঁধে দিয়েছেন, আর ইবাদত করুন কেবল তাঁরই।"
+  },
+  "91:15": {
+    "reflectionEn": "The surah of the soul ends on three quiet words: and He does not fear its outcome. A people has just been levelled for what they did. When a man of power crushes others, he keeps looking over his shoulder, wondering who will come after him. Nothing of that kind touches Allah. No one can pursue Him or call Him to account for what He decrees. Some readers hear the words about the killer instead: he went to do it without fearing where it would end. Both meanings turn back on me. Do I act as if my deeds lead nowhere? And do I rest my heart on the One who answers to no one?",
+    "reflectionBn": "আত্মার সূরা শেষ হয় তিনটি শান্ত শব্দে: আর তিনি এর পরিণতির ভয় করেন না। একটু আগেই একটি জাতিকে তাদের কাজের জন্য মাটির সঙ্গে মিশিয়ে দেওয়া হয়েছে। দুনিয়ার কোনো ক্ষমতাবান যখন অন্যদের পিষে ফেলে, সে বারবার পেছনে তাকায়। কে কখন প্রতিশোধ নিতে আসে, সেই দুশ্চিন্তা তার পিছু ছাড়ে না। আল্লাহকে এমন কিছুই স্পর্শ করে না। তাঁর ফয়সালার জন্য কেউ তাঁর পিছু নিতে পারে না, কেউ তাঁর কাছে হিসাবও চাইতে পারে না। কেউ কেউ কথাগুলো পড়েন সেই হত্যাকারীকে নিয়ে: পরিণাম কোথায় গড়াবে, সেই ভয় ছাড়াই সে কাজটা করতে গিয়েছিল। দুটি অর্থই আমার দিকে ফিরে আসে। আমি কি এমনভাবে চলি, যেন আমার আমলের কোনো ফল নেই? আর যিনি কারও কাছে জবাবদিহি করেন না, আমার মন কি তাঁর উপরেই ভরসা রাখে?",
+    "pointsEn": [
+      "What am I doing these days without once asking where it will lead?",
+      "When I fear the reaction of people more than the outcome before Allah, what does that say about whom I really answer to?",
+      "Do I take comfort that Allah's decree cannot be overturned or pursued by anyone, or do I still look elsewhere for safety?",
+      "The man who killed the she-camel did not think of the end. What small step am I taking today whose end I have not thought about?",
+      "How would my choices this week change if I weighed each one by its outcome before I made it?"
+    ],
+    "pointsBn": [
+      "এ কদিন আমি কোন কাজটা করে চলেছি, অথচ একবারও ভাবিনি এর শেষ কোথায়?",
+      "আল্লাহর কাছে পরিণামের চেয়ে মানুষের প্রতিক্রিয়াকে যখন বেশি ভয় পাই, তখন আসলে আমি কার কাছে জবাবদিহি করছি?",
+      "আল্লাহর ফয়সালা কেউ উল্টাতে পারে না, তার জন্য কেউ তাঁর পিছু নিতেও পারে না। এই কথায় কি আমি সান্ত্বনা পাই, নাকি এখনো নিরাপত্তা খুঁজি অন্য কোথাও?",
+      "যে লোকটি উটনিকে মেরেছিল, সে শেষটা ভাবেনি। আজ আমি এমন কোন ছোট্ট পদক্ষেপ নিচ্ছি, যার শেষটা আমি ভেবে দেখিনি?",
+      "প্রতিটি সিদ্ধান্ত নেওয়ার আগে যদি তার পরিণাম মেপে দেখতাম, তাহলে এ সপ্তাহে আমার কোন কোন বাছাই বদলে যেত?"
+    ],
+    "lessonEn": "Allah answers to no one for what He decrees; you will answer for what you do, so weigh the outcome of a deed before you do it.",
+    "lessonBn": "আল্লাহ তাঁর ফয়সালার জন্য কারও কাছে জবাবদিহি করেন না; আপনাকে কিন্তু নিজের কাজের জবাব দিতে হবে। তাই কোনো কাজ করার আগে তার পরিণাম মেপে নিন।"
   }
 };
 
