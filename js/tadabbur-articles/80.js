@@ -2374,5 +2374,153 @@ Object.assign(TADABBUR_ARTICLES, {
         ]
       }
     ]
+  },
+  "80:42": {
+    "sections": [
+      {
+        "h": {
+          "en": "Where 'Abasa Comes to Rest",
+          "bn": "যেখানে এসে আবাসা থামে"
+        },
+        "p": [
+          {
+            "en": "Ula'ika humu al-kafaratu al-fajarah: those are the disbelievers, the wicked. Four Arabic words close Surat 'Abasa. They come straight after the two pictures of faces on that Day: the bright, laughing faces of 80:38 and 80:39, and then the faces of 80:40 with dust upon them. 80:41 adds only that darkness, qatarah, will cover those faces; in the abridged English Ibn Kathir, Ibn 'Abbas (RA) explains that they will be overcome with darkness. Then the surah stops describing, and names.",
+            "bn": "উলাইকা হুমুল কাফারাতুল ফাজারাহ: তারাই কাফির, তারাই পাপাচারী। এই চারটি আরবি শব্দে সূরা আবাসা শেষ হয়। ঠিক আগে এসেছে সেদিনের মুখের দুটি ছবি। ৮০:৩৮ ও ৮০:৩৯-এ উজ্জ্বল, হাসিমুখ। তারপর ৮০:৪০-এ ধুলোমাখা মুখ। ৮০:৪১ শুধু এটুকু যোগ করে যে কাতারাহ, অর্থাৎ কালিমা, সেই মুখগুলোকে ঢেকে ফেলবে। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে ইবন আব্বাস (রাঃ) এর ব্যাখ্যা দেন: মুখগুলো অন্ধকারে ছেয়ে যাবে। এরপর সূরা আর বর্ণনা দেয় না, নাম বলে দেয়।"
+          },
+          {
+            "en": "The commentators stop with it. At-Tabari ends his note on this verse with akhir tafsir surat 'Abasa, the end of the commentary on 'Abasa. Ibn Kathir closes with the same words and adds praise and thanks to Allah. Al-Qurtubi signs off with al-hamdu lillahi wahdah, praise to Allah alone, and as-Sa'di with a prayer that this article keeps for its last section. Their notes on the verse are short, a line or two each, and what follows stays close to what those lines actually say, without filling the gaps between them.",
+            "bn": "তাফসীরকারেরাও এখানেই থামেন। তাবারী এ আয়াতের টীকা শেষ করেন 'আখিরু তাফসীরি সূরাতি আবাসা' লিখে, অর্থাৎ সূরা আবাসার তাফসীর এখানে শেষ। ইবন কাসীরও একই কথায় শেষ করেন, সঙ্গে আল্লাহর প্রশংসা ও কৃতজ্ঞতা জুড়ে দেন। কুরতুবী বিদায় নেন 'আলহামদু লিল্লাহি ওয়াহদাহ' বলে, সব প্রশংসা একমাত্র আল্লাহর। আর সা'দী শেষ করেন একটি দোয়া দিয়ে, যা এ লেখার শেষ অংশের জন্য রাখা থাকল। আয়াতটি নিয়ে তাঁদের প্রত্যেকের কথা এক-দুই লাইনের। তাই সামনের আলোচনা সেই লাইনগুলো যা বলে, তার কাছাকাছিই থাকবে। ফাঁকগুলো নিজের কথায় ভরাট করবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Pointer Back to Faces",
+          "bn": "মুখগুলোর দিকে ফিরে ইশারা"
+        },
+        "p": [
+          {
+            "en": "Ula'ika, those, points back, and each commentator spells out what it points to. Al-Baghawi: alladhina yusna'u bihim hadha, those to whom this is done. As-Sa'di: alladhina bi-hadha al-wasf, those of this description. At-Tabari is the fullest: ha'ula'i alladhina hadhihi sifatuhum yawm al-qiyamah, these whose description on the Day of Resurrection is this. All three tie the name to the picture just drawn. The verse brings in no new people; it tells the reader whose the dusty, darkened faces are.",
+            "bn": "উলাইকা মানে 'তারা', শব্দটি পেছনের দিকে ইশারা করে। কার দিকে, তা প্রত্যেক তাফসীরকার খুলে বলেন। বাগাভী বলেন: আল্লাযীনা ইউসনাউ বিহিম হাযা, যাদের সঙ্গে এমনটা করা হবে। সা'দী বলেন: আল্লাযীনা বিহাযাল ওয়াসফ, যারা এই বর্ণনার মানুষ। তাবারীর কথা সবচেয়ে পূর্ণ: হাউলাইল্লাযীনা হাযিহী সিফাতুহুম ইয়াওমাল কিয়ামাহ, কিয়ামতের দিন যাদের অবস্থা এমন, তারাই এরা। তিনজনই নামটিকে বেঁধে দেন এইমাত্র আঁকা ছবির সঙ্গে। আয়াত নতুন কোনো দলকে আনে না। শুধু জানিয়ে দেয়, ধুলোমাখা কালো মুখগুলো কাদের।"
+          },
+          {
+            "en": "Then comes hum, a pronoun standing between the pointer and the two nouns. None of the tafsir fetched for this verse comments on it. Our own reading, offered as no more than that, is that the build of the sentence, a pointer, then hum, then two nouns carrying the definite article, makes the naming emphatic: these, and no others, are the deniers and the wicked. The two nouns then follow with no 'and' between them, two descriptions laid side by side on the same people, which is how every commentator here treats them.",
+            "bn": "এরপর আসে 'হুম', ইশারাসূচক শব্দ আর দুটি বিশেষ্যের মাঝখানে দাঁড়ানো একটি সর্বনাম। এ আয়াতের জন্য যে তাফসীরগুলো সংগ্রহ করা হয়েছে, তার কোনোটিই এ নিয়ে কিছু বলে না। তাই যা বলছি তা আমাদের নিজেদের পাঠ, এর বেশি কিছু নয়। ইশারা, তারপর 'হুম', তারপর নির্দিষ্টবাচক 'আল' যুক্ত দুটি বিশেষ্য: বাক্যের এই গড়ন নামকরণে জোর আনে। অর্থাৎ এরাই, অন্য কেউ নয়, অস্বীকারকারী ও পাপাচারী। দুটি বিশেষ্যের মাঝে কোনো 'ওয়া' বা 'এবং' নেই। একই মানুষদের গায়ে পাশাপাশি দুটি বর্ণনা বসানো, আর এখানকার সব তাফসীরকার এদের সেভাবেই পড়েন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Disbelief Inside, Wickedness Outside",
+          "bn": "ভেতরে কুফর, বাইরে পাপাচার"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir gives the pairing its shape in one sentence: al-kafaratu qulubuhum, al-fajaratu fi a'malihim, disbelievers in their hearts, wicked in their deeds. The abridged English version renders it the same way: they are disbelievers in their hearts, evildoers in their actions. On this reading the two nouns do not repeat each other. One names what was held inside, a refusal at the level of belief. The other names what showed outside, in what the person actually did with hands, tongue and days.",
+            "bn": "ইবন কাসীর জোড়াটিকে এক বাক্যে আকার দেন: আলকাফারাতু কুলূবুহুম, আলফাজারাতু ফী আ'মালিহিম। অর্থাৎ হৃদয়ে তারা কাফির, আমলে তারা পাপাচারী। সংক্ষিপ্ত ইংরেজি সংস্করণেও কথাটা একইভাবে এসেছে: অন্তরে অবিশ্বাসী, কাজে দুষ্কর্মকারী। এ ব্যাখ্যায় দুটি শব্দ একে অন্যের পুনরাবৃত্তি নয়। একটি বলে ভেতরে কী ধরে রাখা ছিল, বিশ্বাসের স্তরে এক প্রত্যাখ্যান। অন্যটি বলে বাইরে কী দেখা দিয়েছিল: মানুষটি হাত, জিহ্বা আর দিনগুলো দিয়ে আসলে কী করেছে।"
+          },
+          {
+            "en": "He then sets a verse beside it with kama qala ta'ala, as the Exalted said: wa la yalidu illa fajiran kaffara, 71:27, which the English version renders 'and they will beget none but wicked disbelievers'. The same two roots meet there, in the reverse order and in the singular. Ibn Kathir only cites the verse; he does not explain what the comparison is meant to show. This article cites it the same way and draws nothing further from it, since nothing more is in the source.",
+            "bn": "এরপর তিনি 'কামা কালা তাআলা', অর্থাৎ যেমন মহান আল্লাহ বলেছেন, বলে পাশে আরেকটি আয়াত রাখেন: ওয়া লা ইয়ালিদূ ইল্লা ফাজিরান কাফফারা, ৭১:২৭। ইংরেজি সংস্করণে এর অনুবাদ: তারা জন্ম দেবে কেবল পাপাচারী কাফিরদেরই। সেখানে একই দুই ধাতু আবার মিলেছে, তবে উল্টো ক্রমে আর একবচনে। ইবন কাসীর আয়াতটির শুধু উল্লেখ করেন। তুলনা দিয়ে তিনি কী দেখাতে চান, তা ব্যাখ্যা করেন না। এ লেখাও একইভাবে শুধু উল্লেখেই থামছে, কারণ উৎসে এর বেশি কিছু নেই।"
+          },
+          {
+            "en": "Read his way, the verse names people in whom the inner and the outer agreed, both turned the wrong way. The root of the first noun has already sounded once in this surah. 80:17 exclaims ma akfarah, how ungrateful man is, or how he disbelieves, from the same k-f-r. That verse is given its own article. The link between that early exclamation and this closing name is our own observation, not any commentator's, and it is offered only as a pattern a reader can see in the text.",
+            "bn": "তাঁর ব্যাখ্যা ধরে পড়লে আয়াতটি এমন মানুষদের নাম বলে, যাদের ভেতর আর বাইরে এক হয়ে গিয়েছিল, দুটোই ভুল দিকে মুখ করে। প্রথম শব্দটির ধাতু এ সূরায় আগেও একবার বেজেছে। ৮০:১৭ বিস্ময়ে বলে: মা আকফারাহ, মানুষ কত অকৃতজ্ঞ, কিংবা কত বড় অস্বীকারকারী। ধাতু সেই একই, ক-ফ-র। সে আয়াতের আলোচনা তার নিজের লেখায় আছে। শুরুর দিকের সেই বিস্ময় আর শেষের এই নামের মধ্যে যোগসূত্রটা আমাদের নিজেদের লক্ষ করা, কোনো তাফসীরকারের নয়। পাঠক চাইলে কুরআনের পাঠেই এই মিলটা দেখতে পারেন, এর বেশি দাবি এখানে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Careless of What They Did",
+          "bn": "কী করছে, তার পরোয়া নেই"
+        },
+        "p": [
+          {
+            "en": "At-Tabari divides the two nouns along a line of time as well as of kind. These, he says, are al-kafaratu bi-llah, the ones who disbelieved in Allah, and kanu fi al-dunya al-fajarata fi dinihim: in the world they were the wicked in their religion. Their kufr he names in relation to Allah Himself. Their fujur he places in the life before, kanu fi al-dunya, they were, in this world. The verse shows them on the Day; his gloss points back to the road that brought them there.",
+            "bn": "তাবারী দুটি শব্দকে ভাগ করেন ধরন দিয়ে, সঙ্গে সময় দিয়েও। তাঁর ভাষায় এরা আলকাফারাতু বিল্লাহ, যারা আল্লাহকে অস্বীকার করেছে। আর কানূ ফিদ্দুনইয়া আলফাজারাতা ফী দীনিহিম: দুনিয়াতে তারা ছিল নিজেদের দ্বীনের ব্যাপারে পাপাচারী। তাদের কুফরকে তিনি সরাসরি আল্লাহর সঙ্গে জুড়ে নাম দেন। আর তাদের পাপাচারকে রাখেন আগের জীবনে: কানূ ফিদ্দুনইয়া, দুনিয়াতে তারা এমন ছিল। আয়াত তাদের দেখায় সেই দিনে। আর তাবারীর ব্যাখ্যা আঙুল তোলে পেছনের সেই পথের দিকে, যে পথ তাদের সেখানে পৌঁছে দিয়েছে।"
+          },
+          {
+            "en": "He then says what that wickedness looked like: la yubaluna ma atau bihi min ma'asi Allah, wa rakibu min maharimih. They did not care what acts of disobedience to Allah they committed, and they rode into whatever of His prohibitions they took up. Rakiba, to mount or ride, is his verb; on our reading it pictures the forbidden thing taken up and driven on, rather than stumbled into once. The weight of his sentence falls on la yubaluna, not caring. It portrays an indifference more than a single fall.",
+            "bn": "এরপর তিনি বলেন, সেই পাপাচার দেখতে কেমন ছিল: লা ইউবালূনা মা আতাও বিহী মিন মাআসিল্লাহ, ওয়া রাকিবূ মিন মাহারিমিহ। আল্লাহর কোন নাফরমানি তারা করছে, তার কোনো পরোয়া তারা করত না। আর তাঁর নিষিদ্ধ জিনিসের যেটায় ইচ্ছা চড়ে বসত। 'রাকিবা' মানে সওয়ার হওয়া, শব্দটি তাবারীর নিজের। আমাদের পাঠে এতে ছবি ফোটে এমন মানুষের, যে নিষিদ্ধ জিনিসকে বাহন বানিয়ে চালিয়ে নিয়ে যায়, একবার হোঁচট খেয়ে পড়ে না। তাঁর বাক্যের ভার পড়েছে 'লা ইউবালূনা' কথাটায়, পরোয়া না করা। এ এক উদাসীনতার ছবি, একবারের পদস্খলনের নয়।"
+          },
+          {
+            "en": "His last clause names the outcome and its ground: fa-jazahumu Allahu bi-su'i a'malihim ma akhbara bihi 'ibadah. So Allah repaid them, for their evil deeds, with what He has told His servants of, which in context is what the preceding verses have just shown. The recompense is tied to deeds, and the deeds to an attitude of not caring. At-Tabari does not linger beyond this. It is his whole note on the verse, and he ends it where the surah ends.",
+            "bn": "তাঁর শেষ বাক্যাংশে পরিণতি আর তার কারণ, দুটোই আছে: ফাজাযাহুমুল্লাহু বিসূই আ'মালিহিম মা আখবারা বিহী ইবাদাহ। অর্থাৎ তাদের মন্দ আমলের বদলায় আল্লাহ তাদের তা-ই দিলেন, যার খবর তিনি তাঁর বান্দাদের দিয়েছেন। প্রসঙ্গ বলে, সে খবর আগের আয়াতগুলোতেই এইমাত্র দেখানো হয়েছে। প্রতিফল বাঁধা আমলের সঙ্গে, আর আমল বাঁধা পরোয়া না করার মনোভাবের সঙ্গে। তাবারী এর বেশি থামেন না। আয়াতটি নিয়ে তাঁর পুরো টীকা এটুকুই, আর তিনি তা শেষ করেন যেখানে সূরা শেষ হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Liar, or One Who Swerves",
+          "bn": "মিথ্যুক, নাকি পথ থেকে সরা"
+        },
+        "p": [
+          {
+            "en": "What exactly is a fajir? Al-Qurtubi, whose note here is the most lexical, gives two senses. First: al-kadhib al-muftari 'ala Allah ta'ala, the liar who fabricates against Allah the Exalted. Then, introduced with qila, it is said: al-fasiq, the transgressor. He supports both from usage. One says fajara fujuran, meaning fasaqa, he transgressed; and one says fajara, meaning kadhaba, he lied. So the two meanings live inside the same verb, and the dictionary does not make either one disappear.",
+            "bn": "ফাজির আসলে কে? এখানে কুরতুবীর টীকাই সবচেয়ে বেশি শব্দার্থ নিয়ে, আর তিনি দুটি অর্থ দেন। প্রথমটি: আলকাযিবুল মুফতারী আলাল্লাহি তাআলা, যে মিথ্যুক মহান আল্লাহর নামে মিথ্যা রটায়। তারপর 'কীলা', অর্থাৎ 'বলা হয়েছে' বলে আনেন দ্বিতীয়টি: আলফাসিক, সীমালঙ্ঘনকারী। দুটোর পক্ষেই তিনি ভাষার ব্যবহার দেখান। বলা হয় ফাজারা ফুজূরান, মানে ফাসাকা, সে সীমা ছাড়াল। আবার বলা হয় ফাজারা, মানে কাযাবা, সে মিথ্যা বলল। দুটি অর্থই তাই একই ক্রিয়ার ভেতরে থাকে, অভিধান কোনোটাকেই মুছে দেয় না।"
+          },
+          {
+            "en": "He then gives the root: wa asluhu al-mayl, its origin is inclining, wa-l-fajir al-ma'il, and the fajir is the one who inclines. In this sense the word pictures a person who has leaned away from the straight line, not merely one who did a single act. Al-Qurtubi adds wa qad mada bayanuhu, its explanation has already been given, pointing back to an earlier place in his tafsir. That earlier discussion was not fetched for this verse, so nothing in this article is drawn from it.",
+            "bn": "এরপর তিনি মূল ধাতুর কথা বলেন: ওয়া আসলুহুল মাইল, এর মূল অর্থ ঝুঁকে পড়া। ওয়াল ফাজিরুল মাইল, আর ফাজির হলো যে ঝুঁকে যায়। এ অর্থে শব্দটি এমন মানুষের ছবি আঁকে, যে সোজা রেখা থেকে হেলে সরে গেছে। শুধু একটি কাজ একবার করে ফেলা মানুষের ছবি নয়। কুরতুবী আরও বলেন, ওয়া কাদ মাদা বায়ানুহু, এর ব্যাখ্যা আগেই দেওয়া হয়েছে। অর্থাৎ তিনি নিজের তাফসীরের আগের কোনো জায়গার দিকে ইশারা করছেন। সেই আগের আলোচনা এ আয়াতের জন্য সংগ্রহ করা হয়নি। তাই এ লেখায় তা থেকে কিছু নেওয়া হয়নি।"
+          },
+          {
+            "en": "The two senses are kept here side by side, and this article does not choose between them. On the first, the wickedness of these people centres on speech about Allah, on lying against Him. On the second it is wider, a general going beyond the bounds He set. Al-Qurtubi gives the first plainly and the second with qila, and leaves it there. Both he and al-Baghawi add a line of grammar, not a dispute: the two words are plurals, kafarah of kafir and fajarah of fajir.",
+            "bn": "দুটি অর্থই এখানে পাশাপাশি রাখা হলো, এ লেখা কোনোটিকে বেছে নিচ্ছে না। প্রথম অর্থে এদের পাপাচারের কেন্দ্র আল্লাহ সম্পর্কে কথা, তাঁর নামে মিথ্যা বলা। দ্বিতীয় অর্থে তা আরও ব্যাপক: তাঁর বেঁধে দেওয়া সীমা পেরিয়ে যাওয়া। কুরতুবী প্রথমটি সরাসরি বলেন, দ্বিতীয়টি 'কীলা' দিয়ে, তারপর আর কিছু যোগ করেন না। তিনি আর বাগাভী দুজনেই ব্যাকরণের একটি কথা জুড়ে দেন, যা কোনো মতভেদ নয়। শব্দ দুটি বহুবচন: কাফারাহ এসেছে কাফির থেকে, ফাজারাহ এসেছে ফাজির থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Favours Denied, Limits Dared",
+          "bn": "নিয়ামতে অস্বীকার, সীমায় দুঃসাহস"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di reads the first noun from another side. For him al-kafarah are alladhina kafaru bi-ni'mat Allah, those who denied the favour of Allah, wa kadhdhabu bi-ayat Allah, and belied Allah's signs, wa tajarra'u 'ala maharimih, and were bold against what He forbade. At-Tabari says kufr bi-llah, disbelief in Allah; as-Sa'di begins with kufr of His favour. Neither argues against the other, and both glosses are kept here as they stand. The Muyassar's gloss runs along the same three steps as as-Sa'di's.",
+            "bn": "সা'দী প্রথম শব্দটিকে পড়েন আরেক দিক থেকে। তাঁর কাছে আলকাফারাহ হলো আল্লাযীনা কাফারূ বিনি'মাতিল্লাহ, যারা আল্লাহর নিয়ামত অস্বীকার করেছে। ওয়া কাযযাবূ বিআয়াতিল্লাহ, আল্লাহর আয়াতকে মিথ্যা বলেছে। ওয়া তাজাররাউ আলা মাহারিমিহ, আর তাঁর নিষেধের ব্যাপারে দুঃসাহস দেখিয়েছে। তাবারী বলেন আল্লাহর প্রতি কুফর, আর সা'দী শুরু করেন তাঁর নিয়ামতের প্রতি কুফর দিয়ে। কেউ কারও বিরুদ্ধে যুক্তি দেন না, আর দুটি ব্যাখ্যাই এখানে যেমন আছে তেমন রাখা হলো। মুয়াসসারের ব্যাখ্যাও সা'দীর মতো একই তিনটি ধাপে চলে।"
+          },
+          {
+            "en": "The difference matters to a reader. Kufr in the sense of ingratitude starts from something received. In this surah the reader has just been walked through a long table of received things: the verses from 80:24 onward set food, rain poured down, split earth, grain, grapes, fodder, olives, palms, gardens and fruit before him, one after another. The link between as-Sa'di's word 'favour' and that table is our own; he does not draw it. It is offered as a way of hearing the surah's close against its middle.",
+            "bn": "পাঠকের কাছে এই তফাতের মূল্য আছে। অকৃতজ্ঞতা অর্থে কুফর শুরু হয় পাওয়া কোনো জিনিস থেকে। আর এ সূরায় পাঠক এইমাত্র পাওয়া জিনিসের এক লম্বা তালিকা পেরিয়ে এসেছেন। ৮০:২৪ থেকে একের পর এক আয়াত তাঁর সামনে রাখে খাবার, ঢেলে দেওয়া বৃষ্টি, ফেটে যাওয়া মাটি, শস্য, আঙুর, পশুখাদ্য, জলপাই, খেজুরগাছ, বাগান আর ফল। সা'দীর 'নিয়ামত' শব্দ আর এই তালিকার মধ্যে যোগসূত্রটা আমাদের নিজেদের, তিনি নিজে তা টানেননি। সূরার শেষটাকে তার মাঝখানের সঙ্গে মিলিয়ে শোনার একটা উপায় হিসেবেই কথাটা রাখা হলো।"
+          },
+          {
+            "en": "As-Sa'di's third clause, daring the prohibitions, meets at-Tabari's riding into them: both describe the forbidden as something approached with boldness, not by accident. Ma'arif al-Qur'an reads the surah's close as a warning to disbelievers, a point already made on 80:40 and not retold here. No tafsir fetched for this verse attaches a hadith to it or gives an occasion of revelation, so this article quotes no narration on it. The verse is read where it stands, as the last line of the surah.",
+            "bn": "সা'দীর তৃতীয় কথা, নিষেধের ব্যাপারে দুঃসাহস, এসে মেলে তাবারীর 'চড়ে বসা'র সঙ্গে। দুজনেই নিষিদ্ধ জিনিসকে দেখান এমন কিছু হিসেবে, যার দিকে মানুষ এগোয় সাহস দেখিয়ে, ভুল করে নয়। মাআরিফুল কুরআন সূরার শেষ অংশকে পড়ে কাফিরদের প্রতি সতর্কবাণী হিসেবে। কথাটা ৮০:৪০-এর আলোচনায় আগেই এসেছে, এখানে আর বলা হলো না। এ আয়াতের জন্য সংগ্রহ করা কোনো তাফসীর এর সঙ্গে কোনো হাদীস জোড়ে না, নাযিলের কোনো প্রেক্ষাপটও দেয় না। তাই এ লেখা এ আয়াত নিয়ে কোনো বর্ণনা উদ্ধৃত করছে না। আয়াতটি পড়া হচ্ছে তার নিজের জায়গায়, সূরার শেষ লাইন হিসেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Name Kept for That Day",
+          "bn": "সেদিনের জন্য রাখা নাম"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse names a group on the Day of Judgement, as Allah describes them: those whose faces are darkened there. It licenses nothing against any living person or community, and gives no one the right to call a neighbour, a relative or a stranger kafir or fajir on its strength. The naming is Allah's, made on that Day, when every account is settled. The commentators read it as a description of the deniers then, not as a label to be fixed on anyone now.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি কিয়ামতের দিনের একটি দলের নাম বলে, আল্লাহ তাদের যেভাবে বর্ণনা করেছেন সেভাবে: সেদিন যাদের মুখ কালো হয়ে যাবে। এ আয়াত কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি দেয় না। এর জোরে প্রতিবেশী, আত্মীয় কিংবা অচেনা কাউকে কাফির বা ফাজির বলে ডাকার অধিকারও কারও নেই। নাম দেওয়ার কাজ আল্লাহর, আর তা হবে সেদিন, যখন সব হিসাব চুকে যাবে। তাফসীরকারেরা আয়াতটি পড়েন সেদিনের অস্বীকারকারীদের বর্ণনা হিসেবে, আজ কারও গায়ে সাঁটার তকমা হিসেবে নয়।"
+          },
+          {
+            "en": "What the verse does hand a reader is a pair of questions about himself. Ibn Kathir's division, heart and deeds, and at-Tabari's, denial and not caring, both turn inward when read honestly. Is there a favour I take every day without acknowledging its Giver? Is there a limit I cross as if it did not matter, because I stopped caring long ago? The verse names where a road ends. The road itself is walked here, one ordinary choice at a time, and on this side of that Day it can still be left.",
+            "bn": "আয়াতটি পাঠকের হাতে যা দেয়, তা নিজের সম্পর্কে দুটি প্রশ্ন। ইবন কাসীরের ভাগ, হৃদয় আর আমল, আর তাবারীর ভাগ, অস্বীকার আর পরোয়াহীনতা: সৎভাবে পড়লে দুটোই নিজের দিকে ফেরে। এমন কোনো নিয়ামত কি আছে, যা আমি রোজ নিই অথচ দাতাকে স্বীকার করি না? এমন কোনো সীমা কি আছে, যা আমি এমনভাবে পার হই যেন কিছুই যায় আসে না, কারণ অনেক আগেই পরোয়া করা ছেড়েছি? আয়াত বলে দেয় পথটা কোথায় গিয়ে শেষ হয়। কিন্তু পথটা হাঁটা হয় এখানেই, একটির পর একটি সাধারণ সিদ্ধান্তে। আর সেই দিন আসার আগ পর্যন্ত এ পথ ছেড়ে আসা যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pardon and Well-Being Asked",
+          "bn": "ক্ষমা আর নিরাপত্তার প্রার্থনা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di does not end on the name. After his gloss he writes: nas'alu Allaha al-'afwa wa-l-'afiyah, innahu jawadun karim, we ask Allah for pardon and well-being; He is Generous, Noble. A commentator who has just explained the last verse of a warning turns at once to asking. That is itself a way of reading such a verse: not by measuring others against it, but by asking for oneself what only Allah can give, in the very moment the warning is fresh.",
+            "bn": "সা'দী নামটির উপর এসে থামেন না। ব্যাখ্যার পর তিনি লেখেন: নাসআলুল্লাহাল আফওয়া ওয়াল আফিয়াহ, ইন্নাহু জাওয়াদুন কারীম। আমরা আল্লাহর কাছে ক্ষমা ও নিরাপত্তা চাই, তিনি দানশীল, মহানুভব। যিনি এইমাত্র এক সতর্কবাণীর শেষ আয়াতের ব্যাখ্যা করলেন, তিনি সঙ্গে সঙ্গে চাওয়ার দিকে ফেরেন। এমন আয়াত পড়ার এটাও একটা ধরন। অন্যকে এর মাপে মাপা নয়, বরং সতর্কবাণী মনে তাজা থাকতেই নিজের জন্য তা চেয়ে নেওয়া, যা কেবল আল্লাহই দিতে পারেন।"
+          },
+          {
+            "en": "On our reading, the two words of that prayer sit well beside the two nouns of the verse. 'Afw, pardon, answers what has already been done, the ground where fujur is counted. 'Afiyah, well-being, asks to be kept safe in what lies ahead, faith included. As-Sa'di does not draw this match; it is offered only as a way to carry his prayer away from the page. The verse names where a road ends. The prayer is how a reader still on the road asks to be turned.",
+            "bn": "আমাদের পাঠে, এই দোয়ার দুটি শব্দ আয়াতের দুটি বিশেষ্যের পাশে বেশ মানিয়ে যায়। আফও, অর্থাৎ ক্ষমা, জবাব দেয় যা আগেই করা হয়ে গেছে তার, যেখানে পাপাচারের হিসাব হয়। আফিয়াহ, অর্থাৎ নিরাপত্তা, সামনের দিনগুলোতে রক্ষা চায়, ঈমানের রক্ষাও তার মধ্যে। সা'দী নিজে এই মিল টানেন না। কথাটা রাখা হলো শুধু তাঁর দোয়াকে পাতার বাইরে নিজের জীবনে বয়ে নেওয়ার একটা উপায় হিসেবে। আয়াত বলে দেয় পথ কোথায় শেষ। আর দোয়া হলো, পথে থাকা অবস্থাতেই পাঠকের মুখ ফেরানোর আবেদন।"
+          }
+        ]
+      }
+    ]
   }
 });

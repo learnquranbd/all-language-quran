@@ -57461,6 +57461,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The verse speaks to people whose time for changing has ended. Yours has not: stop adding to what you would not want counted, and turn back to Allah while the record is open.",
     "lessonBn": "আয়াতটি তাদের সম্বোধন করে, যাদের বদলানোর সময় শেষ। আপনার সময় শেষ হয়নি। যা গোনা হলে আপনি চাইবেন না, তা বাড়ানো বন্ধ করুন, আর খাতা খোলা থাকতেই আল্লাহর দিকে ফিরে আসুন।"
+  },
+  "80:42": {
+    "reflectionEn": "The surah named for a frown ends with a name. After the bright faces and the faces under dust, four Arabic words say who the darkened ones are: those are the deniers, the wicked. Two nouns stand side by side. One names what was refused inside, a heart that would not acknowledge what it owed. The other names what was done outside, a life that stopped caring which line it crossed. It is easy to hear these as words about other people. But the two nouns ask about two places in me: what my heart admits it has received, and what my hands allow themselves. While the face I will bring to that Day is still being made, which of the two needs my attention first?",
+    "reflectionBn": "যে সূরার নাম এক ভ্রুকুটি থেকে, তার শেষ হয় একটি নামে। উজ্জ্বল মুখ আর ধুলোমাখা মুখের ছবির পর চারটি আরবি শব্দ জানিয়ে দেয়, অন্ধকার মুখগুলো কাদের: তারাই অস্বীকারকারী, তারাই পাপাচারী। পাশাপাশি দুটি বিশেষ্য। একটি বলে ভেতরে কী প্রত্যাখ্যান করা হয়েছিল: এমন হৃদয়, যে নিজের পাওনা স্বীকার করেনি। অন্যটি বলে বাইরে কী করা হয়েছিল: এমন জীবন, যে কোন সীমা পার হচ্ছে তার পরোয়াই করেনি। এগুলোকে অন্যদের কথা ভেবে পড়ে যাওয়া সহজ। কিন্তু শব্দ দুটি আমার ভেতরের দুটি জায়গা নিয়ে প্রশ্ন তোলে। আমার হৃদয় কতটুকু মানে যে সে পেয়েছে, আর আমার হাত নিজেকে কতটুকু ছাড় দেয়? সেদিন যে মুখ নিয়ে দাঁড়াব, তা এখনো গড়া হচ্ছে। এ দুইয়ের কোনটায় আগে মন দেওয়া দরকার?",
+    "pointsEn": [
+      "When a favour reaches me today, will my heart name its Giver, or will I simply take it as mine?",
+      "Is there a limit of Allah I now cross without noticing, because I stopped caring about it long ago?",
+      "Where do my belief and my conduct part ways, and which of the two am I letting lead?",
+      "Do I read verses like this one as a description of others, or as a question put to me?",
+      "What would turning back look like today, while the face I will carry is still mine to prepare?"
+    ],
+    "pointsBn": [
+      "আজ কোনো নিয়ামত হাতে এলে আমার হৃদয় কি তার দাতার নাম নেবে, নাকি আমি সেটাকে শুধু নিজের বলে ধরে নেব?",
+      "আল্লাহর এমন কোনো সীমা কি আছে, যা আমি এখন টেরও না পেয়ে পার হয়ে যাই, কারণ অনেক আগেই পরোয়া করা ছেড়ে দিয়েছি?",
+      "আমার বিশ্বাস আর আমার আচরণ কোথায় আলাদা পথ ধরে, আর এ দুইয়ের কোনটাকে আমি সামনে চলতে দিচ্ছি?",
+      "এমন আয়াত পড়ার সময় আমি কি এগুলোকে অন্যদের বর্ণনা ভাবি, নাকি নিজের কাছে করা প্রশ্ন হিসেবে শুনি?",
+      "যে মুখ নিয়ে সেদিন দাঁড়াব, তা গড়ার সুযোগ যখন এখনো আমার হাতে, আজ ফিরে আসা দেখতে কেমন হবে?"
+    ],
+    "lessonEn": "Denial settles in the heart and wickedness in the deeds; guard both now, acknowledging Allah's favours within and keeping His limits without, and ask Him for pardon and well-being.",
+    "lessonBn": "অস্বীকার বাসা বাঁধে হৃদয়ে, পাপাচার আমলে। এখনই দুটোকেই পাহারা দিন: ভেতরে আল্লাহর নিয়ামত স্বীকার করুন, বাইরে তাঁর সীমা মেনে চলুন, আর তাঁর কাছে ক্ষমা ও নিরাপত্তা চান।"
   }
 };
 
