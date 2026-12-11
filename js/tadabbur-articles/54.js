@@ -3267,6 +3267,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "54:53": {
+    "sections": [
+      {
+        "h": {
+          "en": "Four Words on Every Size",
+          "bn": "চার শব্দে ছোট-বড় সব"
+        },
+        "p": [
+          {
+            "en": "Wa-kullu saghirin wa-kabirin mustatar: and every small and great thing is inscribed. The verse is four Arabic words long, and it is the third verse from the end of Surah al-Qamar. It follows a pair of short statements about peoples who came before. In 54:51 Allah says He has already destroyed their like, and asks whether there is anyone who will take heed. In 54:52 He says that everything they did is in the zubur, the written registers. Then comes this line, wider than the line before it.",
+            "bn": "ওয়া কুল্লু সাগীরিন ওয়া কাবীরিন মুসতাতার: ছোট আর বড় সবই আছে লিপিবদ্ধ। আয়াতটি আরবিতে মাত্র চারটি শব্দের, আর সূরা আল-কামারের শেষ দিক থেকে তৃতীয় আয়াত। এর আগে আগের জাতিগুলো নিয়ে ছোট দুটি কথা এসেছে। ৫৪:৫১ আয়াতে আল্লাহ বলছেন, তাদের মতো লোকদের তিনি আগেই ধ্বংস করেছেন, তারপর জিজ্ঞেস করছেন, উপদেশ নেওয়ার কেউ আছে কি? ৫৪:৫২ আয়াতে বলছেন, তারা যা কিছু করেছে সবই আছে যুবুরে, অর্থাৎ লিখিত খাতায়। তারপর আসে এই লাইন, আগেরটার চেয়ে আরও বিস্তৃত।"
+          },
+          {
+            "en": "The widening is visible in the words themselves. The verse before spoke of everything they did; this verse drops the verb and speaks of every small and great thing, with no subject named. Whether that still means their deeds, or now means everything that exists, is the main question the commentators answer differently, and a later section sets their answers side by side. The word order is also worth noticing: small is named before great. Whatever else the verse covers, it does not leave the small to be assumed.",
+            "bn": "শব্দের দিকে তাকালেই বিস্তারটা চোখে পড়ে। আগের আয়াত বলেছিল তারা যা কিছু করেছে তার কথা। এ আয়াতে ক্রিয়াটা নেই, আছে শুধু ছোট আর বড় সব কিছু, কারও নাম উল্লেখ না করে। এর অর্থ কি এখনো তাদের আমল, নাকি এখন গোটা সৃষ্টিজগৎ, এটাই সেই প্রধান প্রশ্ন যার উত্তর তাফসীরকারেরা ভিন্ন ভিন্নভাবে দিয়েছেন। পরের এক অংশে তাঁদের উত্তরগুলো পাশাপাশি রাখা হয়েছে। শব্দের ক্রমটাও লক্ষ করার মতো: বড়র আগে এসেছে ছোট। আয়াতটি আর যা-ই বোঝাক, ছোট জিনিসকে অনুমানের ভরসায় ছেড়ে দেয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word Built on a Line",
+          "bn": "এক লাইন থেকে গড়া শব্দ"
+        },
+        "p": [
+          {
+            "en": "Mustatar is the verse's last word, and the commentators explain its shape before its meaning. At-Tabari's entry closes with the note that it is an ifta'al form of satartu, said when you have written a line, a satr. Al-Qurtubi gives the root verb, satara yasturu satran, meaning he wrote, and says istatara means the same. Al-Baghawi sets two pairs side by side: one says satartu and istatartu, as one says katabtu and iktatabtu. Both forms of each pair mean writing.",
+            "bn": "আয়াতের শেষ শব্দটি মুসতাতার। তাফসীরকারেরা এর অর্থের আগে এর গড়নটা ব্যাখ্যা করেন। তাবারীর আলোচনা শেষ হয় এই মন্তব্যে: শব্দটি সাতারতু থেকে ইফতিআল রূপ, আর সাতারতু বলা হয় যখন কেউ একটা লাইন, অর্থাৎ সাতর, লেখে। কুরতুবী মূল ক্রিয়াটা দেন, সাতারা ইয়াসতুরু সাতরান, মানে লিখল, আর বলেন ইসতাতারা-ও একই অর্থের। বাগাভী দুই জোড়া শব্দ পাশাপাশি রাখেন: যেমন বলা হয় কাতাবতু ও ইকতাতাবতু, তেমনি বলা হয় সাতারতু ও ইসতাতারতু। প্রতিটি জোড়ার দুটি রূপই লেখা বোঝায়।"
+          },
+          {
+            "en": "The early authorities at-Tabari cites keep the gloss short. Through the chain of Muhammad ibn Sa'd from his father, his uncle and his forebears, Ibn 'Abbas says simply: written. Ad-Dahhak and Ibn Zayd say the same single word. Qatadah, in the report through Ma'mar, says: preserved, written; in the report through Sa'id he says only: preserved. 'Ikrima, through 'Imran ibn Hudayr, gives the most pictorial answer: written in every line. At-Tabari's own gloss is fixed in the Book, written, and he says the people of interpretation said much the same.",
+            "bn": "তাবারী যেসব প্রথম যুগের ব্যক্তির কথা আনেন, তাঁদের ব্যাখ্যা খুব সংক্ষিপ্ত। মুহাম্মাদ ইবন সা'দের সূত্রে, যিনি বর্ণনা করেন তাঁর বাবা, চাচা ও পূর্বপুরুষদের থেকে, ইবন আব্বাস (রাঃ) শুধু বলেন: লেখা। দাহহাক আর ইবন যায়দও একই এক শব্দ বলেন। মা'মারের সূত্রে কাতাদা বলেন: সংরক্ষিত, লেখা। সাঈদের সূত্রে তিনি বলেন কেবল: সংরক্ষিত। ইমরান ইবন হুদাইরের সূত্রে ইকরিমা দেন সবচেয়ে ছবির মতো উত্তর: প্রতিটি লাইনে লেখা। তাবারীর নিজের ব্যাখ্যা হলো, কিতাবে স্থির করে রাখা, লেখা। তিনি বলেন, তাফসীরের আলেমরাও প্রায় একই কথা বলেছেন।"
+          },
+          {
+            "en": "Put together, these glosses describe one picture from two angles. Writing is the act, and preservation is the result: a thing set down in lines is a thing that stays. Qatadah's pairing of preserved and written makes that explicit, and 'Ikrima's every line pictures the page itself, filled line after line. None of them claims more than the word carries. They tell the reader what mustatar means and leave the question of what exactly is written to the words before it.",
+            "bn": "এসব ব্যাখ্যা মিলিয়ে দেখলে একই ছবি দুই দিক থেকে দেখা যায়। লেখা হলো কাজটা, আর সংরক্ষণ তার ফল। লাইনে লাইনে যা লেখা হয়, তা থেকে যায়। কাতাদা সংরক্ষিত আর লেখা শব্দ দুটি একসঙ্গে বলে কথাটা স্পষ্ট করে দেন। ইকরিমার 'প্রতিটি লাইনে' কথাটা যেন পাতাটাই চোখের সামনে এনে দেয়, লাইনের পর লাইন ভরা। শব্দটা যতটুকু বহন করে, এঁদের কেউ তার বেশি দাবি করেন না। মুসতাতার মানে কী, তা তাঁরা পাঠককে বলে দেন। ঠিক কী লেখা হয়েছে, সে প্রশ্নের উত্তর রেখে দেন আগের শব্দগুলোর হাতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Their Deeds, or All Things",
+          "bn": "তাদের আমল, নাকি সব কিছু"
+        },
+        "p": [
+          {
+            "en": "The commentators part ways over what small and great describe. A first group reads the verse as continuing the verse before it, so that the small and great are deeds. Ibn Kathir adds two words to the text, min a'malihim, of their deeds. Al-Muyassar does the same: every small and great deed of theirs. Al-Qurtubi narrows it further still, to wrongdoing: every sin, great and small, is written against its doer. On this reading the verse is a sharpened repeat of 54:52.",
+            "bn": "ছোট আর বড় বলতে কী বোঝানো হয়েছে, এ নিয়ে তাফসীরকারেরা দুই পথে যান। একদল আয়াতটিকে আগের আয়াতেরই ধারাবাহিকতা হিসেবে পড়েন। তাঁদের মতে ছোট-বড় মানে আমল। ইবন কাসীর মূল কথার সঙ্গে দুটি শব্দ যোগ করেন: মিন আ'মালিহিম, তাদের আমলের মধ্য থেকে। মুয়াসসারও তা-ই করে: তাদের আমলের প্রতিটি ছোট আর বড়। কুরতুবী একে আরও সংকীর্ণ করে আনেন গুনাহর মধ্যে: প্রতিটি গুনাহ, বড় হোক বা ছোট, যে করে তার নামে লেখা থাকে। এই পাঠে আয়াতটি ৫৪:৫২-এরই আরও ধারালো পুনরাবৃত্তি।"
+          },
+          {
+            "en": "The other group reads the verse as reaching beyond the deeds of any people. At-Tabari's gloss adds min al-ashya', of things: every small and great thing is fixed in the Book. Al-Baghawi lists three: of the creation, and their deeds, and their terms, the appointed ends of their lives. As-Sa'di is the widest of all. For him the verse speaks of all things whatever, which Allah has known and has written with Him in the Preserved Tablet. On this reading 54:53 opens out from what a people did to everything that happens.",
+            "bn": "অন্য দলের মতে আয়াতটি কোনো জাতির আমলের সীমা ছাড়িয়ে যায়। তাবারী তাঁর ব্যাখ্যায় যোগ করেন মিনাল আশইয়া, অর্থাৎ বস্তুসমূহের মধ্য থেকে: ছোট-বড় প্রতিটি জিনিস কিতাবে স্থির করে রাখা। বাগাভী তিনটি জিনিসের নাম করেন: সৃষ্টি, তাদের আমল আর তাদের আজাল, মানে জীবনের নির্ধারিত শেষ সময়। সবচেয়ে ব্যাপক অর্থ দেন সা'দী। তাঁর মতে আয়াতটি সব কিছুর কথা বলছে, যা আল্লাহ জানেন এবং নিজের কাছে লাওহে মাহফুজে লিখে রেখেছেন। এই পাঠে ৫৪:৫৩ একটি জাতির কাজ থেকে খুলে গিয়ে পৌঁছায় যা কিছু ঘটে তার সবটায়।"
+          },
+          {
+            "en": "This article does not choose between them, and the sources give no reason to. Both readings stand on the same four words. The first leans on what came just before, where the subject was plainly what they did. The second leans on the fact that this verse, unlike the last, names no doer and uses no verb. Al-Baghawi's list shows the two need not exclude each other: it places deeds inside a larger whole. A reader may hold the verse as a word about the record of actions, a word about all that Allah has decreed, or both.",
+            "bn": "এ লেখা কোনো একটি পাঠ বেছে নিচ্ছে না, আর উৎসগুলোও বেছে নেওয়ার কোনো কারণ দেয় না। দুটি পাঠই দাঁড়িয়ে আছে একই চারটি শব্দের উপর। প্রথমটি ভর দেয় ঠিক আগের আয়াতের উপর, যেখানে বিষয় ছিল স্পষ্টতই তাদের কাজ। দ্বিতীয়টি ভর দেয় এই বাস্তবতার উপর যে আগের আয়াতের মতো এখানে কোনো কর্তার নাম নেই, কোনো ক্রিয়াও নেই। বাগাভীর তালিকা দেখায়, দুটি পাঠ একে অপরকে বাদ দেয় না। সেখানে আমল আছে একটা বড় সমগ্রের ভেতরে। পাঠক আয়াতটিকে আমলনামার কথা হিসেবে নিতে পারেন, আল্লাহর সব নির্ধারণের কথা হিসেবে নিতে পারেন, কিংবা দুটোই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Page Holds the Lines",
+          "bn": "লাইনগুলো কোন পাতায়"
+        },
+        "p": [
+          {
+            "en": "A second difference follows from the first: where is the writing kept? Those who read the verse as being about deeds place it in the personal record. Ibn Kathir says the deeds are gathered against them and lined in their suhuf, their scrolls, and that it leaves nothing small or great without counting it, words that echo 18:49. Al-Muyassar says the deeds are lined in their scrolls and that they will be repaid for them. Ibn Kathir's English abridgement, on 54:52, speaks of books of record entrusted to the angels.",
+            "bn": "প্রথম পার্থক্য থেকেই আসে দ্বিতীয়টি: লেখাটা রাখা আছে কোথায়? যাঁরা আয়াতটিকে আমলের কথা হিসেবে পড়েন, তাঁরা লেখাটা রাখেন ব্যক্তির আমলনামায়। ইবন কাসীর বলেন, আমলগুলো তাদের বিরুদ্ধে জমা করা আছে আর তাদের সুহুফে, মানে খাতায়, লাইনে লাইনে লেখা আছে। ছোট-বড় কিছুই তা হিসাব না করে ছাড়ে না। এ কথায় ১৮:৪৯ আয়াতের প্রতিধ্বনি শোনা যায়। মুয়াসসার বলে, আমলগুলো তাদের খাতায় লেখা আছে, আর এর প্রতিদান তারা পাবে। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ ৫৪:৫২ আয়াতের আলোচনায় ফেরেশতাদের হাতে সোপর্দ করা আমলনামার কথা বলে।"
+          },
+          {
+            "en": "Al-Qurtubi speaks of the writing in time rather than place, and he gives it twice. Every sin, he says, is written against the one who does it before he does it, so that he may be repaid for it, and it is written again when he does it. As-Sa'di places the writing at the widest scale: Allah has known all things and has set them down with Him in the Preserved Tablet. The first two give the record of a life. The last gives the record of everything, made before any of it happened.",
+            "bn": "কুরতুবী লেখার কথা বলেন জায়গার দিক থেকে নয়, সময়ের দিক থেকে, আর লেখাটা তাঁর মতে হয় দুবার। প্রতিটি গুনাহ, তিনি বলেন, যে করে তার নামে লেখা থাকে সে করার আগেই, যাতে তাকে এর প্রতিদান দেওয়া যায়। আর সে যখন করে, তখন আবার লেখা হয়। সা'দী লেখাটাকে রাখেন সবচেয়ে বড় পরিসরে: আল্লাহ সব কিছু জানেন এবং নিজের কাছে লাওহে মাহফুজে লিখে রেখেছেন। প্রথম দুটি ব্যাখ্যা দেয় একটি জীবনের হিসাব। শেষটি দেয় সব কিছুর হিসাব, যা লেখা হয়েছে কোনো কিছু ঘটার আগেই।"
+          },
+          {
+            "en": "At-Tabari's first report holds a further detail. Through the chain of Muhammad ibn Sa'd, Ibn 'Abbas says of the verse: written, and when Allah wills to send down a book, the safara copy it. Safara is the word the Qur'an uses at 80:15 for the hands that carry its pages. At-Tabari relays the report without comment and builds nothing on it. What it adds is a sequence: first the writing, then, when a book is to be sent down, a copying by the safara. The report says no more than that, and neither does this article.",
+            "bn": "তাবারীর প্রথম বর্ণনায় আরও একটি খুঁটিনাটি আছে। মুহাম্মাদ ইবন সা'দের সূত্রে ইবন আব্বাস (রাঃ) আয়াতটি সম্পর্কে বলেন: লেখা আছে, আর আল্লাহ যখন কোনো কিতাব নাজিল করতে চান, সাফারা তা থেকে কপি করে নেন। সাফারা সেই শব্দ, যা কুরআন ৮০:১৫ আয়াতে ব্যবহার করেছে তার পাতাগুলো বহনকারী হাতের জন্য। তাবারী বর্ণনাটি কোনো মন্তব্য ছাড়াই উদ্ধৃত করেন, এর উপর কিছু দাঁড় করান না। বর্ণনাটি যা যোগ করে তা একটা ক্রম: আগে লেখা, তারপর কোনো কিতাব নাজিলের সময় সাফারার হাতে কপি। বর্ণনায় এর বেশি কিছু নেই, এ লেখাও এর বেশি কিছু বলছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Struck Could Not Miss",
+          "bn": "যা পৌঁছেছে, তা ফসকানোর ছিল না"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di draws a conclusion from his wide reading. This, he says, is the reality of al-qada' wa-l-qadar, Allah's decree and measuring: what Allah wills comes to be, and what He does not will does not. Then he states it in personal terms: what reaches a person was never going to miss him, and what misses him was never going to reach him. That is his sentence, and it is attributed to him here. The article takes no position of its own in the long debates over decree, and it leaves 54:49 to its own entry.",
+            "bn": "নিজের ব্যাপক পাঠ থেকে সা'দী একটি সিদ্ধান্ত টানেন। তিনি বলেন, এটাই আল-কাযা ওয়াল-কাদার, অর্থাৎ আল্লাহর ফয়সালা ও নির্ধারণের আসল রূপ: আল্লাহ যা চান তা হয়, আর যা চান না তা হয় না। তারপর কথাটা তিনি বলেন মানুষের নিজের জীবনের ভাষায়: মানুষের কাছে যা পৌঁছায়, তা কখনো তাকে ফসকে যাওয়ার ছিল না, আর যা তাকে ফসকে যায়, তা কখনো তার কাছে পৌঁছানোর ছিল না। কথাটা তাঁর, আর এখানে তাঁর নামেই রাখা হলো। তাকদীর নিয়ে দীর্ঘ বিতর্কে এ লেখা নিজের কোনো অবস্থান নিচ্ছে না। ৫৪:৪৯ আয়াতের আলোচনা তার নিজের জায়গার জন্য রেখে দেওয়া হলো।"
+          },
+          {
+            "en": "Ibn Zayd, in at-Tabari, points the reader elsewhere in the Qur'an. After giving his one-word gloss, written, he recited two verses. One is 11:6, on the creatures of the earth whose provision is on Allah, ending that all is in a clear Book. The other is 6:38, on the creatures of earth and sky as communities, with the words that nothing has been neglected in the Book. He adds no comment to either. The parallels are given here as he gave them, as verses to read beside this one.",
+            "bn": "তাবারীর বর্ণনায় ইবন যায়দ পাঠককে কুরআনের অন্য জায়গায় নিয়ে যান। 'লেখা' বলে এক শব্দের ব্যাখ্যা দেওয়ার পর তিনি দুটি আয়াত তিলাওয়াত করেন। একটি ১১:৬, পৃথিবীর জীবজন্তু নিয়ে, যাদের রিজিকের দায় আল্লাহর উপর। আয়াতটি শেষ হয় এই কথায় যে সবই আছে এক সুস্পষ্ট কিতাবে। অন্যটি ৬:৩৮, জমিনের প্রাণী আর আকাশের পাখি নিয়ে, যারা তোমাদের মতোই একেকটি জাতি। সেখানে আছে এই কথা: কিতাবে আমি কিছুই বাদ দিইনি। তিনি কোনোটির সঙ্গেই মন্তব্য জোড়েন না। এখানেও আয়াত দুটি রাখা হলো তিনি যেভাবে রেখেছেন সেভাবে, এ আয়াতের পাশে পড়ার জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Pursuer for Slight Deeds",
+          "bn": "তুচ্ছ আমলেরও খোঁজকারী"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir places one hadith under this verse. He cites it from Imam Ahmad's Musnad through 'A'isha, and says an-Nasa'i and Ibn Majah also collected it. The wording given here is Ibn Majah's (4243), in the quranx English. It was narrated that ‘Aishah said: \"The Messenger of Allah (ﷺ) said to me: ‘O ‘Aishah, beware of (evil) deeds that are regarded as insignificant, for they have a pursuer from Allah. (i.e. accountability).\" Ibn Majah records it without a grading of his own.",
+            "bn": "এ আয়াতের অধীনে ইবন কাসীর একটি হাদীস আনেন। তিনি তা উদ্ধৃত করেন ইমাম আহমাদের মুসনাদ থেকে, আয়েশা (রাঃ)-এর সূত্রে, আর বলেন নাসাঈ ও ইবন মাজাহও এটি সংকলন করেছেন। এখানে দেওয়া হলো ইবন মাজাহর ভাষ্য (৪২৪৩)। আয়েশা (রাঃ) বলেন, রাসূলুল্লাহ ﷺ আমাকে বললেন: \"হে আয়েশা, যেসব আমলকে তুচ্ছ মনে করা হয় সেগুলো থেকে সাবধান থেকো। কারণ আল্লাহর পক্ষ থেকে সেগুলোর একজন খোঁজকারী আছে।\" (আমাদের অনুবাদ) ইবন মাজাহ নিজে এর কোনো মান নির্ণয় করেননি।"
+          },
+          {
+            "en": "Two words in the Arabic carry the warning. Muhaqqarat al-a'mal are deeds that are belittled, held to be of no account by the person who does them or by those who see them. Talib is a seeker or pursuer, and the quranx translator explains it in a bracket as accountability. The hadith does not name this verse; the link is Ibn Kathir's placement. Read beside it, the report says in the Prophet's ﷺ voice what the verse says in its own: small is not a category that escapes.",
+            "bn": "আরবি পাঠে দুটি শব্দ সতর্কবার্তাটা বহন করে। মুহাক্কারাতুল আ'মাল মানে এমন আমল যাকে ছোট করে দেখা হয়, যে করে সে বা যারা দেখে তারা কোনো গুরুত্বই দেয় না। তালিব মানে যে খোঁজে বা পিছু নেয়। quranx-এর অনুবাদক বন্ধনীতে একে হিসাব-নিকাশ বলে ব্যাখ্যা করেছেন। হাদীসে এ আয়াতের নাম নেই, সংযোগটা ইবন কাসীরের স্থাপন। পাশাপাশি পড়লে দেখা যায়, আয়াত নিজের ভাষায় যা বলে, নবী ﷺ-এর কণ্ঠে এ বর্ণনাও তা-ই বলে: ছোট হলেই কোনো কিছু হিসাবের বাইরে চলে যায় না।"
+          },
+          {
+            "en": "Ibn Kathir's Arabic adds one more item, and it needs to be kept in its place. From Ibn 'Asakir he relays an account in which lines of poetry about small sins came to Sulayman ibn al-Mughira in a dream, after a sin he had thought slight. That is a dream and a poem, not a hadith, and nothing in this article rests on it. The reports of a cause of revelation in Ibn Kathir's English abridgement concern 54:47 to 54:49, not this verse, and none of the fetched commentaries gives this verse one of its own.",
+            "bn": "ইবন কাসীরের আরবি তাফসীরে আরও একটি জিনিস আছে, আর সেটাকে তার জায়গাতেই রাখা দরকার। ইবন আসাকিরের সূত্রে তিনি একটি ঘটনা বর্ণনা করেন: সুলায়মান ইবনুল মুগীরা একটি গুনাহকে হালকা মনে করেছিলেন, তারপর স্বপ্নে ছোট গুনাহ নিয়ে কয়েক লাইন কবিতা তাঁর কাছে আসে। এটা স্বপ্ন আর কবিতা, হাদীস নয়, আর এ লেখার কিছুই এর উপর দাঁড়িয়ে নেই। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে নাজিলের প্রেক্ষাপট নিয়ে যেসব বর্ণনা আছে, সেগুলো ৫৪:৪৭ থেকে ৫৪:৪৯ আয়াত সম্পর্কে, এ আয়াত সম্পর্কে নয়। যেসব তাফসীর আনা হয়েছে, তার কোনোটিই এ আয়াতের আলাদা কোনো শানে নুযূল দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Echoes, and Their Limits",
+          "bn": "প্রতিধ্বনি আর তার সীমা"
+        },
+        "p": [
+          {
+            "en": "The thought of this verse is not alone in the Qur'an. In 18:49 the wrongdoers find a book that leaves nothing small or great without counting it, and Ibn Kathir's gloss here borrows that wording. In 99:7 and 99:8, whoever does an atom's weight of good will see it, and whoever does an atom's weight of evil will see it. These are cited only so that the reader can look them up and read them whole. Each has its own setting, and this article does not draw a doctrine from setting them in a row.",
+            "bn": "এ আয়াতের ভাবনা কুরআনে একা নয়। ১৮:৪৯ আয়াতে জালিমরা এমন এক কিতাব পায় যা ছোট-বড় কিছুই হিসাব না করে ছাড়ে না। ইবন কাসীর এখানে তাঁর ব্যাখ্যায় সেই শব্দগুলোই ধার করেছেন। ৯৯:৭ ও ৯৯:৮ আয়াতে আছে, কেউ অণু পরিমাণ ভালো কাজ করলে তা দেখবে, আর অণু পরিমাণ মন্দ কাজ করলে তাও দেখবে। আয়াতগুলোর উল্লেখ এখানে শুধু এজন্য, যাতে পাঠক নিজে খুলে পুরোটা পড়তে পারেন। প্রতিটির নিজস্ব প্রেক্ষাপট আছে। পাশাপাশি সাজিয়ে এ লেখা সেগুলো থেকে কোনো মতবাদ দাঁড় করাচ্ছে না।"
+          },
+          {
+            "en": "One limit needs stating plainly. The they of 54:51 and 54:52 are peoples the surah says were destroyed before, and those addressed as being like them. The verse describes what the text describes, and it licenses nothing against any living person or community. It does not hand any reader another's record to keep. The very next verse, 54:54, turns to the mindful and what awaits them, and its own entry treats that turn; it is not retold here.",
+            "bn": "একটা সীমার কথা সোজাসুজি বলা দরকার। ৫৪:৫১ ও ৫৪:৫২ আয়াতের 'তারা' হলো সেসব জাতি, যাদের ধ্বংস হওয়ার কথা সূরা বলছে, আর যাদের সম্বোধন করা হচ্ছে তাদের মতো বলে। আয়াতটি যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এটি দেয় না। কোনো পাঠকের হাতে অন্যের আমলনামা রাখার দায়িত্বও এটি তুলে দেয় না। ঠিক পরের আয়াত ৫৪:৫৪ মুত্তাকীদের দিকে ফেরে, তাদের জন্য কী অপেক্ষা করছে সেদিকে। সেই মোড়ের আলোচনা আছে সে আয়াতের নিজের লেখায়, এখানে তা আবার বলা হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Keeping Count of the Small",
+          "bn": "ছোটর হিসাবটাও রাখা"
+        },
+        "p": [
+          {
+            "en": "On the readings that take small and great as deeds, the verse speaks to how a person weighs an ordinary day. Large decisions are rare and usually considered. Most of a life is made of small acts done without thought: a word, a look, a delay, a courtesy, a shortcut. Those are exactly the things one is tempted to leave off the account. The verse puts them back on it, and names them first. The hadith Ibn Kathir places here gives the same warning in another form: the belittled deed is still pursued.",
+            "bn": "যে পাঠগুলোতে ছোট-বড় মানে আমল, সেখানে আয়াতটি কথা বলে একটা সাধারণ দিনকে মানুষ কীভাবে মাপে তা নিয়ে। বড় সিদ্ধান্ত কমই আসে, আর সাধারণত ভেবেচিন্তেই নেওয়া হয়। জীবনের বেশির ভাগটা গড়া ছোট ছোট কাজে, যা না ভেবেই হয়ে যায়: একটা কথা, একটা চাহনি, একটু দেরি, একটু ভদ্রতা, একটা শর্টকাট। হিসাব থেকে ঠিক এগুলোই বাদ দিতে মন চায়। আয়াতটি এগুলোকে আবার হিসাবে তুলে দেয়, আর নামও নেয় সবার আগে। ইবন কাসীর এখানে যে হাদীস আনেন, তা একই সতর্কবার্তা দেয় অন্য রূপে: তুচ্ছ করে দেখা আমলেরও খোঁজ নেওয়া হয়।"
+          },
+          {
+            "en": "The same record cuts the other way. Ibn Kathir and al-Muyassar speak of deeds without limiting them to sins, so on their reading a small good is written as surely as a small wrong; al-Qurtubi's gloss speaks of sins. A practical response is modest: notice the small things before the day closes, ask forgiveness for the slights one made light of, and stop waiting for a good deed to be large enough to seem worth doing. If every line is being set down, the next one is still open.",
+            "bn": "একই আমলনামা উল্টো দিকেও কাজ করে। ইবন কাসীর আর মুয়াসসার আমলের কথা বলেন, শুধু গুনাহর মধ্যে সীমিত না করে। তাই তাঁদের পাঠে ছোট একটা নেক কাজও লেখা হয়, ঠিক যেমন লেখা হয় ছোট একটা অন্যায়। কুরতুবীর ব্যাখ্যা অবশ্য গুনাহর কথা বলে। বাস্তবে এর জবাব খুব সাদামাটা। দিন শেষ হওয়ার আগে ছোট জিনিসগুলো খেয়াল করুন। যেসব ছোট অন্যায়কে হালকা ভেবেছেন, তার জন্য ইস্তিগফার করুন। আর কোনো নেক কাজ যথেষ্ট বড় মনে হওয়ার অপেক্ষায় বসে থাকবেন না। প্রতিটি লাইন যদি লেখা হতে থাকে, পরের লাইনটা এখনো খালি।"
+          }
+        ]
+      }
+    ]
+  },
   "54:54": {
     "sections": [
       {

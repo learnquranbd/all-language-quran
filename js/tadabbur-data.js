@@ -55265,6 +55265,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The front rank was filled most fully by those who came first, yet a few from later times still join it; honour the early believers by copying their haste towards good.",
     "lessonBn": "সামনের সারি সবচেয়ে বেশি ভরেছিল প্রথম যুগের মানুষদের দিয়ে, তবু পরের যুগের অল্প কজনও সেখানে পৌঁছায়। আগের ঈমানদারদের সম্মান করুন কল্যাণের দিকে তাঁদের মতো দ্রুত ছুটে।"
+  },
+  "54:53": {
+    "reflectionEn": "Most of what fills a day is too small to remember by evening: a sharp word, a glance at a screen, a promise half kept, a kindness nobody saw. We file such things under nothing. This verse files them under something. Every small and great thing is set down in lines, and the small is named first. That cuts both ways. The careless remark I forgot an hour later has not been forgotten, and neither has the quiet good I did without telling anyone. A record that keeps the small is a warning to the one who shrugs and a comfort to the one who thinks no one noticed. If the line is already being written, what would I like it to say about today?",
+    "reflectionBn": "সারা দিনে যা যা ঘটে, তার বেশির ভাগই এত ছোট যে সন্ধ্যা নাগাদ আর মনে থাকে না। একটা কড়া কথা, স্ক্রিনে একবার চোখ বোলানো, অর্ধেক রাখা একটা কথা, কারও চোখে না পড়া একটু উপকার। এসবকে আমরা কোনো হিসাবেই ধরি না। এ আয়াত এগুলোকে হিসাবে ধরে। ছোট আর বড় সবই লাইনে লাইনে লেখা আছে, আর ছোটর নামটাই আগে এসেছে। কথাটা দুই দিকেই খাটে। যে বেফাঁস কথা এক ঘণ্টা পরেই ভুলে গেছি, তা মুছে যায়নি। আবার কাউকে না জানিয়ে যে নীরব ভালো কাজটা করেছি, সেটাও মুছে যায়নি। যে খাতা ছোট জিনিসও রেখে দেয়, তা কাঁধ ঝাঁকিয়ে উড়িয়ে দেওয়া মানুষের জন্য সতর্কবার্তা, আর যে ভাবে কেউ খেয়াল করেনি তার জন্য সান্ত্বনা। লাইন যদি এখনই লেখা হতে থাকে, আজকের দিন সম্পর্কে আমি সেখানে কী লেখা দেখতে চাই?",
+    "pointsEn": [
+      "Which habit of mine have I excused for years simply because each single instance of it is small?",
+      "What did I say or do today that I have already forgotten, and would I be at ease reading it back?",
+      "Is there a small good deed I keep putting off because it seems too little to matter?",
+      "When I judge my own day, do I count only the large events and let the small ones go unexamined?",
+      "If every line of this week were read aloud, which line would I most want to change before it is finished?"
+    ],
+    "pointsBn": [
+      "আমার কোন অভ্যাসকে বছরের পর বছর ছাড় দিয়ে এসেছি শুধু এই কারণে যে প্রতিবারের কাজটা ছোট?",
+      "আজ এমন কী বলেছি বা করেছি যা এর মধ্যেই ভুলে গেছি? সেটা আবার পড়ে শোনানো হলে কি আমি স্বস্তি পাব?",
+      "কোনো ছোট নেক কাজ কি আমি কেবলই পিছিয়ে দিচ্ছি, কারণ মনে হয় এত সামান্য কাজে কী আসে যায়?",
+      "নিজের দিনের হিসাব নেওয়ার সময় আমি কি শুধু বড় ঘটনাগুলো গুনি, আর ছোটগুলো যাচাই না করেই ছেড়ে দিই?",
+      "এ সপ্তাহের প্রতিটি লাইন যদি জোরে পড়ে শোনানো হয়, শেষ হওয়ার আগে কোন লাইনটা আমি সবচেয়ে বেশি বদলাতে চাইব?"
+    ],
+    "lessonEn": "Nothing you do is too small to be written; guard against the slight wrongs you shrug off, and do not belittle the small good no one sees.",
+    "lessonBn": "আপনার কোনো কাজই এত ছোট নয় যে লেখা হবে না। যে ছোটখাটো অন্যায় কাঁধ ঝাঁকিয়ে উড়িয়ে দেন তা থেকে সাবধান থাকুন, আর কারও চোখে না পড়া ছোট ভালো কাজকেও তুচ্ছ ভাববেন না।"
   }
 };
 
