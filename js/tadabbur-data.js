@@ -56043,6 +56043,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not read a lighter outcome in this world as Allah's acquittal; use every reprieve to turn back to Him before a reckoning that does not pass.",
     "lessonBn": "দুনিয়ায় হালকা পরিণতিকে আল্লাহর কাছ থেকে খালাস ভেবে নেবেন না। প্রতিটি অবকাশকে কাজে লাগিয়ে তাঁর দিকে ফিরে আসুন, সেই হিসাবের আগে যা কখনো এড়ানো যায় না।"
+  },
+  "58:16": {
+    "reflectionEn": "Ten Arabic words, and the first thing they describe is not a lie but a use for one. They took their oaths as a shield. An oath is meant to carry a truth to someone who cannot see inside you; here it is raised so that no one will look. Behind it their lives and goods stayed safe; in front of it others, trusting an empty sworn word, were turned from Allah's way. The verse ends on a punishment that humiliates, a fitting answer to those who made light of His Name. This is no licence to doubt anyone who swears. It is a mirror. When do I say 'by Allah' to end a question rather than to answer it? And who is trusting my word more than it deserves?",
+    "reflectionBn": "আরবিতে দশটি শব্দ। প্রথমে যা ধরা পড়ে তা মিথ্যা নয়, মিথ্যাকে কাজে লাগানোর কৌশল। তারা নিজেদের শপথগুলোকে ঢাল বানিয়ে নিয়েছিল। শপথের কাজ হলো এমন মানুষের কাছে সত্য পৌঁছে দেওয়া, যে আপনার ভেতরটা দেখতে পায় না। এখানে সেই শপথ তোলা হয়েছে যাতে কেউ ভেতরে উঁকি না দেয়। এর আড়ালে তাদের জান-মাল নিরাপদ থাকল, আর সামনে দাঁড়ানো মানুষ ফাঁপা শপথে ভরসা করে আল্লাহর পথ থেকে সরে গেল। আয়াত শেষ হয় অপমানজনক শাস্তিতে। যারা আল্লাহর নামকে হালকা করে দেখেছে, তাদের জন্য এটাই মানানসই জবাব। কেউ শপথ করলেই তাকে সন্দেহ করার অনুমতি এখানে নেই। এ আয়াত এক আয়না। আমি কখন 'আল্লাহর কসম' বলি প্রশ্নের জবাব দিতে নয়, প্রশ্নটা থামিয়ে দিতে? আর কে আমার কথায় তার প্রাপ্যের চেয়ে বেশি ভরসা করে বসে আছে?",
+    "pointsEn": [
+      "When did I last swear by Allah, and was it to make a truth plain or to close a conversation I did not want to have?",
+      "What do I hold up in front of me, a reputation, a title, a pious phrase, so that people will not look more closely?",
+      "Who trusts my word, and where does my example lead them: nearer to Allah's way, or away from it?",
+      "Do I pass on alarming news or discouraging talk that holds others back from good they were about to do?",
+      "How lightly does the Name of Allah sit on my tongue in everyday speech, and what would honouring it look like?"
+    ],
+    "pointsBn": [
+      "শেষ কবে আমি আল্লাহর নামে কসম খেয়েছি? সেটা কি সত্যকে পরিষ্কার করতে, নাকি যে আলাপ আমি চাইনি তা বন্ধ করতে?",
+      "সুনাম, পদবি বা কোনো দ্বীনি বুলি, কোন জিনিসটা আমি সামনে তুলে ধরি যাতে কেউ আরও কাছ থেকে না দেখে?",
+      "কারা আমার কথায় ভরসা করে, আর আমার দেখানো পথ তাদের কোথায় নিয়ে যায়: আল্লাহর পথের কাছে, নাকি দূরে?",
+      "আমি কি এমন ভয়ের খবর বা হতাশার কথা ছড়াই, যা মানুষকে তাদের হাতের কাছের ভালো কাজ থেকে পিছিয়ে দেয়?",
+      "রোজকার কথায় আল্লাহর নাম আমার মুখে কতটা হালকাভাবে আসে, আর সেই নামকে সম্মান করা আসলে কেমন দেখাত?"
+    ],
+    "lessonEn": "Let your oaths carry the truth and never cover a lie; honour the Name of Allah in your speech, and read this warning as addressed to your own heart.",
+    "lessonBn": "আপনার শপথ যেন সত্য বহন করে, কখনো মিথ্যার আড়াল না হয়। কথায় আল্লাহর নামকে সম্মান করুন, আর এ সতর্কবাণী নিজের অন্তরের উদ্দেশেই পড়ুন।"
   }
 };
 

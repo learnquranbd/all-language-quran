@@ -1219,6 +1219,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "58:16": {
+    "sections": [
+      {
+        "h": {
+          "en": "Ten Words After a Warning",
+          "bn": "সতর্কবাণীর পরে দশ শব্দ"
+        },
+        "p": [
+          {
+            "en": "Ittakhadhu aymanahum junnatan fa-saddu 'an sabil Allah fa-lahum 'adhabun muhin: they took their oaths as a shield, and so they barred from Allah's way, and theirs is a humiliating punishment. Ten Arabic words, and they come straight after a portrait. Verse 58:14 describes people who take as allies a people with whom Allah is angry, who are neither of the believers nor of them, and who swear to a lie while they know. Verse 58:15 answers that Allah has prepared for them a severe punishment. This verse says what the oath was for.",
+            "bn": "ইত্তাখাযূ আইমানাহুম জুন্নাতান ফাসাদ্দূ আন সাবীলিল্লাহি ফালাহুম আযাবুম মুহীন: তারা নিজেদের শপথগুলোকে ঢাল বানিয়ে নিয়েছে, এভাবে আল্লাহর পথ থেকে বাধা দিয়েছে, তাই তাদের জন্য আছে অপমানজনক শাস্তি। আরবিতে মোট দশটি শব্দ, আর এগুলো আসে এক চিত্রের ঠিক পরেই। ৫৮:১৪ আয়াতে এমন লোকদের কথা, যারা আল্লাহর ক্রোধে পড়া এক সম্প্রদায়কে বন্ধু বানায়। তারা না মু'মিনদের দলে, না ওদের দলে, আর জেনেশুনে মিথ্যার উপর কসম খায়। ৫৮:১৫ আয়াত জানায়, আল্লাহ তাদের জন্য কঠিন শাস্তি তৈরি রেখেছেন। এ আয়াত বলে দেয়, সেই শপথ আসলে কোন কাজে লাগানো হতো।"
+          },
+          {
+            "en": "The same opening appears in 63:2, and the article on that verse already covers the word junnah, the question of whose turning is meant, and a variant reading. What differs is the close. In al-Munafiqun the sentence ends on a verdict, that evil is what they used to do; here it ends on a punishment that humiliates. The middle clause is read differently too. At-Tabari is the clearest case: under 63:2 he explains fa-saddu as their own turning away from Allah's religion, while here he reads it as something done to the believers.",
+            "bn": "একই শুরু আছে ৬৩:২ আয়াতে। জুন্নাহ শব্দের অর্থ, কে কাকে ফেরাল সেই প্রশ্ন, আর একটি ভিন্ন কিরাআত, এসব সেখানকার প্রবন্ধে আলোচিত হয়েছে। পার্থক্য শেষাংশে। সূরা মুনাফিকূনে বাক্যটি থামে এক রায়ে: তারা যা করত তা কতই না মন্দ। এখানে থামে অপমানজনক শাস্তিতে। মাঝের অংশটিও দুই জায়গায় দুইভাবে পড়া হয়েছে, আর তাবারী এর সবচেয়ে স্পষ্ট উদাহরণ। ৬৩:২ আয়াতে তিনি ফাসাদ্দূ-র অর্থ করেন তারা নিজেরাই আল্লাহর দ্বীন থেকে মুখ ফিরিয়ে নিল। অথচ এখানে তাঁর ব্যাখ্যায় এটা মু'মিনদের সঙ্গে করা এক কাজ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Safe From What, Exactly",
+          "bn": "আসলে কিসের থেকে বাঁচা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari names the danger in plain terms. They made their swearing a cover by which they shielded themselves from being killed and defended their lives, their wealth and their offspring; whenever their hypocrisy came to light, they swore by Allah to the believers that they were of them. Al-Baghawi repeats the line almost word for word and adds one adjective to aymanahum: their lying oaths. Al-Muyassar joins two purposes, protection from being killed because of their disbelief, and keeping the Muslims from fighting them and taking their wealth.",
+            "bn": "তাবারী বিপদটার নাম সরাসরি বলেন। তারা কসমকে আড়াল বানিয়েছিল, যাতে নিহত হওয়া থেকে বাঁচে আর নিজেদের জান, মাল ও সন্তানদের রক্ষা করতে পারে। যখনই তাদের মুনাফিকি ধরা পড়ত, তারা মু'মিনদের সামনে আল্লাহর নামে কসম খেত যে তারা তাদেরই লোক। বাগাভী প্রায় হুবহু একই কথা বলেন, শুধু আইমানাহুম শব্দের সঙ্গে একটি বিশেষণ জুড়ে দেন: তাদের মিথ্যা শপথ। মুয়াসসার দুটি উদ্দেশ্য একসঙ্গে ধরেন। এক, কুফরির কারণে নিহত হওয়া থেকে রক্ষা। দুই, মুসলিমরা যেন তাদের সঙ্গে লড়াই না করে, তাদের সম্পদ না নেয়।"
+          },
+          {
+            "en": "As-Sa'di names a different threat. The shield, he says, was a turs and a protection by which they guarded themselves from the blame of Allah, His Messenger and the believers. Under 63:2 he had named the charge of hypocrisy as what they feared; here it is reproach itself. The difference is small but telling. At-Tabari and al-Baghawi describe an oath raised against the sword, as-Sa'di an oath raised against censure. Either fear can make a person reach for words he does not mean.",
+            "bn": "সা'দী অন্য এক বিপদের কথা বলেন। তাঁর ভাষায় এ ঢাল ছিল তুরস, এক প্রতিরক্ষা, যা দিয়ে তারা আল্লাহ, তাঁর রসূল ও মু'মিনদের তিরস্কার থেকে নিজেদের বাঁচাত। ৬৩:২ আয়াতে তিনি বলেছিলেন, তারা ভয় পেত মুনাফিক বলে চিহ্নিত হওয়াকে। এখানে ভয়টা খোদ তিরস্কারের। তফাতটা ছোট, তবু অর্থবহ। তাবারী ও বাগাভীর বর্ণনায় শপথ ওঠে তলোয়ারের সামনে, আর সা'দীর বর্ণনায় নিন্দার সামনে। দুই ভয়ের যেকোনোটিই মানুষকে এমন কথা বলিয়ে নিতে পারে, যা সে মনে মনে বিশ্বাস করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Ruling Their Oaths Blocked",
+          "bn": "শপথে আটকে যাওয়া বিধান"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's reading of fa-saddu here turns on one word he adds, fihim: Allah's way concerning them. Their oaths barred the believers from applying Allah's way to the hypocrites themselves. His reasoning runs like this. They were in truth among the deniers, and Allah's way had set out how the open deniers of that time were to be treated. By swearing that they were believers and were of them, the hypocrites shielded themselves from that treatment, so the believers could not apply it to them, and they claimed the protection that belongs to the people of faith.",
+            "bn": "এখানে ফাসাদ্দূ-র ব্যাখ্যায় তাবারী একটি শব্দ যোগ করেন, ফীহিম: তাদের ব্যাপারে আল্লাহর পথ। অর্থাৎ শপথ দিয়ে তারা মু'মিনদের ঠেকিয়ে রেখেছিল, যাতে মুনাফিকদের উপর আল্লাহর বিধান প্রয়োগ না হয়। তাঁর যুক্তি এরকম। ভেতরে ভেতরে তারা ছিল অস্বীকারকারীদেরই দলে। সে যুগে যারা প্রকাশ্যে অস্বীকার করত, তাদের সঙ্গে কেমন আচরণ হবে, আল্লাহর পথ তা নির্ধারণ করে দিয়েছিল। মুনাফিকরা কসম খেয়ে বলত তারা মু'মিন, তারা মু'মিনদেরই লোক। এভাবে তারা সেই আচরণ থেকে নিজেদের আড়াল করল, ফলে মু'মিনরা তা তাদের উপর প্রয়োগ করতে পারল না। আর ঈমানদারদের যে নিরাপত্তা প্রাপ্য, তা তারা নিজেদের জন্য আদায় করে নিল।"
+          },
+          {
+            "en": "Al-Baghawi says the same in fewer words: they barred the believers from striving against them by fighting and by taking their wealth. Al-Qurtubi lists it second among his readings, under 'it is said': that they barred the believers from killing them for the disbelief their hypocrisy had shown. On this reading the oath worked on its own terms. It held because, as the abridged Ibn Kathir puts it two verses later, people were obliged to treat them as the Muslims they claimed to be.",
+            "bn": "বাগাভী একই কথা আরও সংক্ষেপে বলেন: তারা মু'মিনদেরকে তাদের বিরুদ্ধে জিহাদ থেকে, অর্থাৎ হত্যা ও সম্পদ নেওয়া থেকে বিরত রেখেছিল। কুরতুবী 'বলা হয়' শব্দে এ মতটিকে তাঁর তালিকার দ্বিতীয় স্থানে রাখেন: মুনাফিকি থেকে যে কুফর প্রকাশ পেয়েছিল, তার জন্য তাদের হত্যা করা থেকে তারা মু'মিনদের ঠেকিয়েছিল। এ ব্যাখ্যায় শপথ নিজের হিসাবে সফলই হয়েছিল। কারণ ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ দুই আয়াত পরে যেমন বলে, তারা নিজেদের যা দাবি করত, মানুষ তাদের সঙ্গে সেই মুসলিম হিসেবেই আচরণ করতে বাধ্য ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Turned Aside by Trust",
+          "bn": "ভরসা করেই পথ হারানো"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir reads the barring outward, onto the people around them. They showed faith and hid disbelief and protected themselves with lying oaths, so that many who did not know the truth of their affair thought them truthful and were deceived by them; through this, some people were barred from Allah's way. On this reading the harm lies in the trust. A sworn word from someone who prays in the same rows carries weight, and when it is false it misleads in a way an open denial could not.",
+            "bn": "ইবন কাসীর বাধাটাকে দেখেন বাইরের দিকে, চারপাশের মানুষের উপর। তারা ঈমান দেখাত, কুফর লুকিয়ে রাখত, আর মিথ্যা কসম দিয়ে নিজেদের আগলে রাখত। ফলে যারা তাদের আসল অবস্থা জানত না, তাদের অনেকে ভাবল এরা সত্যবাদী, আর তাদের ধোঁকায় পড়ল। এভাবেই কিছু মানুষ আল্লাহর পথ থেকে বাধা পেল। এ পাঠে ক্ষতিটা ঘটে ভরসার ভেতর দিয়ে। একই কাতারে নামায পড়া লোকের কসমের ওজন আছে। সে কসম মিথ্যা হলে যে বিভ্রান্তি ছড়ায়, খোলাখুলি অস্বীকার তা পারত না।"
+          },
+          {
+            "en": "Al-Muyassar and as-Sa'di hold both directions at once: they barred themselves and others. Al-Muyassar names the way as Islam. As-Sa'di describes it by where it ends: the path that brings whoever travels it to the Gardens of Bliss, so that whoever is turned from it has nothing left but the path that leads to Hellfire. Al-Qurtubi defines sadd as prevention and gives the way first as Islam, then two readings under 'it is said': the ruling of killing them, already met, and spreading alarming rumours, holding the Muslims back from jihad and frightening them.",
+            "bn": "মুয়াসসার ও সা'দী দুই দিকই একসঙ্গে ধরেন: তারা নিজেরাও পথ থেকে সরেছে, অন্যদেরও সরিয়েছে। মুয়াসসার বলেন, সেই পথ ইসলাম। সা'দী পথটাকে চেনান তার শেষ মাথা দিয়ে। এ সেই পথ, যে তাতে চলে সে পৌঁছে যায় নিয়ামতে ভরা জান্নাতে। যে এ পথ থেকে বাধা পায়, তার সামনে জাহান্নামের পথ ছাড়া আর কিছু থাকে না। কুরতুবী সাদ্দ শব্দের অর্থ করেন বাধা দেওয়া, আর পথ বলতে প্রথমে বোঝান ইসলাম। তারপর 'বলা হয়' দিয়ে আরও দুটি মত আনেন। এক, তাদের হত্যার বিধান, যা আগেই এসেছে। দুই, ভয়ের গুজব ছড়ানো, মুসলিমদের জিহাদ থেকে পিছিয়ে দেওয়া আর তাদের মনে ভয় ঢোকানো।"
+          },
+          {
+            "en": "These readings are not ranked here. One looks at the believers' hands, which the oath tied; another at the believers' hearts, which the oath deceived; a third at the hypocrites themselves, who left the road they claimed to walk. The single verb carries all of them, and each commentator named above chose where to put the weight. The disagreement is real, and it stays open in this article as it stands in the sources.",
+            "bn": "এ মতগুলোর মধ্যে এখানে কোনো ক্রম টানা হচ্ছে না। একটি মত দেখে মু'মিনদের হাত, যা শপথে বাঁধা পড়েছিল। আরেকটি দেখে মু'মিনদের মন, যা শপথে প্রতারিত হয়েছিল। তৃতীয়টি দেখে মুনাফিকদের নিজেদের, যারা যে পথে চলার দাবি করত সে পথই ছেড়ে দিয়েছিল। একটিমাত্র ক্রিয়া এদের সবকটি অর্থ ধারণ করে। ওপরে যাঁদের নাম এসেছে, তাঁরা প্রত্যেকে নিজের মতো করে কোনো একটি দিকে জোর দিয়েছেন। মতভেদটা সত্যিকারের, আর উৎসে যেমন খোলা আছে, এ প্রবন্ধেও তেমনি খোলা থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Faith on the Tongue Alone",
+          "bn": "ঈমান শুধু মুখে মুখে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records a reading of the first noun. Al-Hasan and Abu l-'Aliya, he says, read imanahum, with a kasra under the hamza, here and in al-Munafiqun: their faith, rather than aymanahum, their oaths. On that reading, he explains, it was their profession of faith that they took as a shield; their tongues believed out of fear of being killed, while their hearts disbelieved. The text of the mushaf reads aymanahum, and al-Qurtubi relays the other only as the reading of those two.",
+            "bn": "প্রথম বিশেষ্যটির একটি ভিন্ন পাঠ কুরতুবী উল্লেখ করেন। তাঁর বর্ণনায় হাসান ও আবুল আলিয়া এখানে এবং সূরা মুনাফিকূনে পড়তেন ঈমানাহুম, হামযার নিচে যের দিয়ে। অর্থ দাঁড়ায় তাদের ঈমান, আইমানাহুম অর্থাৎ তাদের শপথ নয়। কুরতুবী ব্যাখ্যা করেন, এ পাঠে তাদের মুখের স্বীকৃতিটাকেই তারা ঢাল বানিয়েছিল। নিহত হওয়ার ভয়ে মুখ ঈমান আনল, অথচ অন্তর রয়ে গেল কাফির। মুসহাফে লেখা আছে আইমানাহুম, আর কুরতুবী অন্য পাঠটি কেবল ওই দুজনের পাঠ হিসেবেই উল্লেখ করেন।"
+          },
+          {
+            "en": "The article on 63:2 gives the same reading to ad-Dahhak, through Ibn Kathir. Set beside the plain reading, it sharpens a point both share. An oath and a profession of faith are both words spoken in order to be believed, and either can be emptied of what it claims. On either reading, what the verse condemns is the gap between them and the heart: a tongue saying one thing so that the heart can go on holding another, and doing it safely.",
+            "bn": "৬৩:২ আয়াতের প্রবন্ধে একই পাঠ এসেছে দাহহাকের নামে, ইবন কাসীরের সূত্রে। প্রচলিত পাঠের পাশে রাখলে এ পাঠ দুটির অভিন্ন কথাটাকে আরও ধারালো করে। শপথ আর ঈমানের ঘোষণা, দুটোই এমন কথা যা বলা হয় বিশ্বাস পাওয়ার জন্য। আর দুটোই ভেতর থেকে ফাঁপা হয়ে যেতে পারে। যে পাঠই ধরা হোক, আয়াত যার নিন্দা করে তা হলো মুখ আর অন্তরের ফারাক। মুখ এক কথা বলে, যাতে অন্তর নির্বিঘ্নে আরেক কথা আঁকড়ে থাকতে পারে।"
+          },
+          {
+            "en": "The abridged English Ibn Kathir, commenting on the oath of 58:14 that this verse takes up, gives that oath a name. The hypocrites, it says, lie when they swear, knowing that they are lying, and this is called the vow of al-ghamus. It adds at once: we seek refuge with Allah from their ways. The term marks a particular kind of oath, one sworn knowingly on a falsehood, and the commentary applies it to exactly the swearing this verse turns into a shield.",
+            "bn": "ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ ৫৮:১৪ আয়াতের যে শপথ এ আয়াত আবার তুলে আনে, তার একটা নাম দেয়। সেখানে বলা হয়েছে, মুনাফিকরা কসম খাওয়ার সময় মিথ্যা বলে, আর জানে যে তারা মিথ্যা বলছে। একে বলা হয় গামূস কসম। সঙ্গে সঙ্গে যোগ করা হয়: তাদের এ চালচলন থেকে আমরা আল্লাহর আশ্রয় চাই। পরিভাষাটি নির্দিষ্ট এক ধরনের কসমকে বোঝায়, যা জেনেশুনে মিথ্যার উপর খাওয়া হয়। আর এ আয়াত যে কসমকে ঢাল বানানোর কথা বলে, তাফসীরটি শব্দটা ঠিক সেই কসমের বেলাতেই ব্যবহার করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Disgraced for Cheapening the Name",
+          "bn": "নামের অবমাননা, বিনিময়ে লাঞ্ছনা"
+        },
+        "p": [
+          {
+            "en": "Fa-lahum 'adhabun muhin: and theirs is a humiliating punishment. Ibn Kathir explains the adjective by matching it to the offence. The punishment humiliates them in return for what they made cheap: swearing by the Mighty Name of Allah in lying, broken oaths. The abridged English renders it as recompense for belittling the significance of swearing by the Mighty Name of Allah. They used His Name as a tool for their own safety, and the answer lowers the very standing that the tool was meant to protect.",
+            "bn": "ফালাহুম আযাবুম মুহীন: আর তাদের জন্য আছে অপমানজনক শাস্তি। ইবন কাসীর বিশেষণটির ব্যাখ্যা দেন অপরাধের সঙ্গে মিলিয়ে। তারা মহান আল্লাহর নামে মিথ্যা ও ভঙ্গ করা কসম খেয়ে সেই নামকে তুচ্ছ বানিয়েছিল, তারই বিনিময়ে এ শাস্তি তাদের লাঞ্ছিত করে। সংক্ষিপ্ত ইংরেজি সংস্করণও একই কথা বলে: আল্লাহর মহান নামে কসম খাওয়ার মর্যাদাকে খাটো করার প্রতিফল। তারা আল্লাহর নামকে নিজেদের নিরাপত্তার হাতিয়ার বানিয়েছিল। জবাবে সেই সম্মানই ধুলোয় মিশে যায়, যা রক্ষা করতে হাতিয়ারটি তোলা হয়েছিল।"
+          },
+          {
+            "en": "The others say where the humiliation falls. At-Tabari: a punishment that abases them, in the Fire. Al-Muyassar says the same and gives a reason: because they were too proud to believe in Allah and His Messenger, and because they barred others from His way. Al-Qurtubi divides it: humiliating in this world by being killed, and in the next by the Fire. As-Sa'di ties it to pride: since they were too proud to believe in Allah and submit to His signs, He humiliated them with an everlasting punishment that does not ease for them for an hour, nor are they given respite.",
+            "bn": "অন্যরা বলেন, লাঞ্ছনাটা কোথায় নামে। তাবারী: এমন শাস্তি, যা জাহান্নামে তাদের হীন করে। মুয়াসসারও তা-ই বলেন, সঙ্গে কারণ জুড়ে দেন। আল্লাহ ও তাঁর রসূলের প্রতি ঈমান আনতে তারা অহংকার করেছিল, আর অন্যদের আল্লাহর পথ থেকে ফিরিয়েছিল। কুরতুবী শাস্তিকে দুই ভাগে দেখেন: দুনিয়াতে হত্যার মাধ্যমে অপমান, আখিরাতে জাহান্নামের মাধ্যমে। সা'দী একে জোড়েন অহংকারের সঙ্গে। আল্লাহর প্রতি ঈমান আনতে আর তাঁর আয়াতের সামনে মাথা নোয়াতে তারা অহংকার করেছিল। তাই আল্লাহ তাদের লাঞ্ছিত করলেন চিরস্থায়ী শাস্তি দিয়ে, যা এক মুহূর্তের জন্যও হালকা হয় না, আর তাদের অবকাশও দেওয়া হয় না।"
+          },
+          {
+            "en": "Two lines of difference stand here without a verdict. Al-Qurtubi places part of the humiliation in this world, where at-Tabari and al-Muyassar speak only of the Fire. And the reasons differ: Ibn Kathir names the misuse of Allah's Name, while al-Muyassar and as-Sa'di name pride toward faith. The verse holds both, and nothing in the sources fetched for it asks the reader to choose between them.",
+            "bn": "এখানে মতভেদের দুটি রেখা রায় ছাড়াই পাশাপাশি থাকে। কুরতুবী লাঞ্ছনার একটা অংশ দুনিয়াতেই রাখেন, অথচ তাবারী ও মুয়াসসার কেবল জাহান্নামের কথা বলেন। কারণের ব্যাপারেও তফাত আছে। ইবন কাসীর বলেন আল্লাহর নামের অপব্যবহারের কথা, আর মুয়াসসার ও সা'দী বলেন ঈমানের প্রতি অহংকারের কথা। আয়াত দুটোকেই ধারণ করে। এ আয়াতের জন্য যেসব উৎস দেখা হয়েছে, তার কোথাও পাঠককে এর একটি বেছে নিতে বলা হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Severe, and Then Degrading",
+          "bn": "কঠিন, তারপর অপমানজনক"
+        },
+        "p": [
+          {
+            "en": "Read in sequence, verses 58:15 and 58:16 describe the punishment twice. First it is shadid, severe, prepared by Allah for those who swear to a lie knowingly; then it is muhin, humiliating, for those who made the lie a shield. The first word speaks of its weight, the second of what it does to the one who bears it. Earlier in the surah, 58:5 ends on the same two words, said of the disbelievers in a verse about those who oppose Allah and His Messenger.",
+            "bn": "৫৮:১৫ আর ৫৮:১৬ পরপর পড়লে দেখা যায়, শাস্তির বর্ণনা এসেছে দুবার। প্রথমবার শাদীদ, কঠিন, যারা জেনেশুনে মিথ্যা কসম খায় তাদের জন্য আল্লাহর তৈরি রাখা। দ্বিতীয়বার মুহীন, অপমানজনক, যারা সেই মিথ্যাকে ঢাল বানিয়েছে তাদের জন্য। প্রথম শব্দটি বলে শাস্তির ভার কতটা, দ্বিতীয়টি বলে যে তা ভোগ করবে তার কী দশা করে। সূরার আগের দিকে ৫৮:৫ আয়াতও ঠিক একই দুই শব্দে শেষ হয়েছে। সেখানে কথাটা কাফিরদের সম্পর্কে, এমন এক আয়াতে যা আল্লাহ ও তাঁর রসূলের বিরোধীদের নিয়ে।"
+          },
+          {
+            "en": "The passage then follows the oath beyond this world. In 58:17 wealth and children avail nothing, and in 58:18 they swear to Allah as they used to swear to the believers; those verses have their own articles. Ibn Kathir, opening this group, sets beside it 4:143: swaying between this and that, belonging neither to these nor to those. Verse 58:19, still ahead, names what lies beneath it all. None of the commentaries fetched for this verse attaches a hadith to it, and this article does not borrow one.",
+            "bn": "এরপর আয়াতগুলো শপথকে দুনিয়ার বাইরেও অনুসরণ করে। ৫৮:১৭ আয়াতে ধন-সম্পদ ও সন্তান কোনো কাজে আসে না, আর ৫৮:১৮ আয়াতে তারা আল্লাহর সামনেও কসম খায়, যেমন মু'মিনদের সামনে খেত। এ দুই আয়াতের আলাদা প্রবন্ধ আছে। এ অংশের শুরুতে ইবন কাসীর পাশে রাখেন ৪:১৪৩ আয়াত: তারা দোদুল্যমান, না এদের দিকে, না ওদের দিকে। সামনের ৫৮:১৯ আয়াত বলবে এর গোড়ায় কী আছে। এ আয়াতের জন্য দেখা কোনো তাফসীর এর সঙ্গে কোনো হাদীস জোড়েনি, আর এ প্রবন্ধও বাইরে থেকে একটি হাদীসও টেনে আনেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before I Swear Again",
+          "bn": "আবার কসম খাওয়ার আগে"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes the hypocrites of the Prophet's ﷺ time as the text describes them, people whose hearts Allah knew and whose state He disclosed. It licenses nothing against any living person or community, names no one today a hypocrite, and gives no reader the right to give a Muslim that name because he swears often or because his loyalty is doubted. What at-Tabari and al-Baghawi say about fighting explains that situation as they read it; it hands no reader a ruling to carry out.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি নবী ﷺ-এর যুগের মুনাফিকদের বর্ণনা দেয়, ঠিক যেমন পাঠে আছে। তাদের অন্তর আল্লাহ জানতেন, আর তাদের অবস্থা তিনিই প্রকাশ করে দিয়েছিলেন। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। আজকের কাউকে এটি মুনাফিক বলে না। কোনো মুসলিম বেশি কসম খায় বলে, কিংবা তার আনুগত্য নিয়ে সন্দেহ আছে বলে, তাকে মুনাফিক বলার অধিকারও কোনো পাঠককে দেয় না। যুদ্ধ নিয়ে তাবারী ও বাগাভী যা বলেছেন, তা তাঁদের বোঝা সেই পরিস্থিতির ব্যাখ্যা। পাঠকের হাতে প্রয়োগ করার মতো কোনো বিধান তা তুলে দেয় না।"
+          },
+          {
+            "en": "Turned inward, the verse is a mirror held to the reader's own speech. When do I say 'by Allah' to make a truth plain, and when to end a question I would rather not answer? As-Sa'di's reading asks what reproach I am hiding from. Al-Qurtubi's last reading asks whether my alarming news or discouraging talk holds anyone back from good. Ibn Kathir's asks how lightly the Name of Allah sits on my tongue. A true word needs no shield, and the safest word is the kind that would stand even if no oath were added.",
+            "bn": "নিজের দিকে ফেরালে আয়াতটি পাঠকের নিজের কথার সামনে ধরা এক আয়না। কখন আমি 'আল্লাহর কসম' বলি সত্যকে স্পষ্ট করতে, আর কখন এমন প্রশ্ন থামাতে, যার জবাব দিতে চাই না? সা'দীর ব্যাখ্যা জানতে চায়, কোন তিরস্কার থেকে আমি লুকাচ্ছি। কুরতুবীর শেষ ব্যাখ্যা জানতে চায়, আমার ছড়ানো ভয়ের খবর বা হতাশার কথা কাউকে ভালো কাজ থেকে পিছিয়ে দিচ্ছে কি না। ইবন কাসীরের ব্যাখ্যা জানতে চায়, আল্লাহর নাম আমার মুখে কতটা হালকাভাবে আসে। সত্য কথার ঢাল লাগে না। সবচেয়ে নিরাপদ কথা সেটাই, যা কসম না জুড়লেও নিজের পায়ে দাঁড়িয়ে থাকে।"
+          }
+        ]
+      }
+    ]
+  },
   "58:17": {
     "sections": [
       {
