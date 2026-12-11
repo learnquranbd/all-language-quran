@@ -11,6 +11,154 @@
 var TADABBUR_ARTICLES = window.TADABBUR_ARTICLES = (window.TADABBUR_ARTICLES || {});
 
 Object.assign(TADABBUR_ARTICLES, {
+  "78:1": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Words Open an-Naba",
+          "bn": "দুই শব্দে সূরা নাবার সূচনা"
+        },
+        "p": [
+          {
+            "en": "Surah an-Naba does not open with an oath or with a call to the listener. It opens with two Arabic words that make a question: 'amma yatasa'alun, about what are they asking one another? Al-Qurtubi notes at the head of the surah that it was revealed in Makkah, that it goes by two names, 'Amma, after this first word, and an-Naba, the News, and that it has 40 or 41 verses. One name is taken from the question, the other from the answer that follows it.",
+            "bn": "সূরা নাবা শপথ দিয়ে শুরু হয় না, শ্রোতাকে ডাক দিয়েও না। শুরু হয় দুটি আরবি শব্দে গড়া একটি প্রশ্নে: আম্মা ইয়াতাসাআলূন, তারা একে অন্যকে কী নিয়ে জিজ্ঞেস করছে? কুরতুবী সূরার শুরুতেই জানান, এটি মক্কায় নাজিল হয়েছে। এর দুটি নাম: প্রথম শব্দ থেকে 'আম্মা', আর 'আন-নাবা', মানে সংবাদ। আয়াতসংখ্যা ৪০ বা ৪১। একটি নাম এসেছে প্রশ্ন থেকে, অন্যটি প্রশ্নের পরে আসা উত্তর থেকে।"
+          },
+          {
+            "en": "That answer does not keep the listener waiting. 78:2 gives it at once, 'an an-naba' al-'azim, about the great news, and 78:3 describes the news by the disagreement around it. Ma'arif al-Qur'an puts it simply: Allah Himself replies to the question. Which news is meant, and how its hearers split, belong to the page on 78:3. This page stays with the question itself: its first word, the people it points to, the asking its verb describes, and what a question does when the Asker already knows.",
+            "bn": "উত্তরের জন্য শ্রোতাকে অপেক্ষা করতে হয় না। ৭৮:২ সঙ্গে সঙ্গেই তা দিয়ে দেয়: আনিন নাবাইল আযীম, সেই মহা সংবাদ নিয়ে। আর ৭৮:৩ সংবাদটার পরিচয় দেয় তাকে ঘিরে থাকা মতভেদ দিয়ে। মাআরিফুল কুরআন সোজা কথায় বলে: প্রশ্নের জবাব আল্লাহ নিজেই দিচ্ছেন। কোন সংবাদের কথা বলা হচ্ছে, শ্রোতারা কীভাবে ভাগ হয়ে গেল, সে আলোচনা ৭৮:৩ আয়াতের পাতায়। এ পাতা থাকবে প্রশ্নটার কাছেই: এর প্রথম শব্দ, যাদের দিকে এটি ইশারা করে, এর ক্রিয়াপদ যে জিজ্ঞাসার ছবি আঁকে, আর যিনি আগে থেকেই জানেন, তাঁর প্রশ্নের কাজটা আসলে কী।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Preposition Meets a Question",
+          "bn": "অব্যয় আর প্রশ্নবোধকের মিলন"
+        },
+        "p": [
+          {
+            "en": "'Amma is two words fused into one. Ma'arif al-Qur'an names them: the preposition 'an, about, and the interrogative ma, what. Al-Baghawi says the same and describes the joining. The original form is 'an ma; the nun was merged into the mim, and the alif of ma was dropped. Al-Qurtubi gives the reason for the merging from az-Zajjaj: the nun was assimilated into the mim because the two letters share ghunna, the nasal sound carried through the nose. Two letters that sound alike in part become one doubled letter.",
+            "bn": "'আম্মা' আসলে দুটি শব্দ জুড়ে একটি। মাআরিফুল কুরআন শব্দ দুটির নাম বলে দেয়: অব্যয় 'আন', অর্থ বিষয়ে, আর প্রশ্নবোধক 'মা', অর্থ কী। বাগাভীও একই কথা বলেন, আর জোড়া লাগার ধরনটা খুলে দেখান। মূল রূপ ছিল 'আন মা'। নূন মিশে গেছে মীমের ভেতরে, আর 'মা'-এর আলিফ পড়ে গেছে। নূন কেন মীমে মিশল, কুরতুবী তার কারণ আনেন যাজ্জাজের কাছ থেকে: দুই হরফেই গুন্নাহ আছে, নাক দিয়ে বেরোনো সেই অনুনাসিক আওয়াজ। আংশিক মিল থাকা দুটি হরফ তাই এক হয়ে দাঁড়ায় একটি দ্বিত্ব হরফে।"
+          },
+          {
+            "en": "The second change is the missing alif. Al-Qurtubi explains it in one clause: 'amma is a word of questioning, and for that reason the alif of ma fell away, so that the statement, khabar, may be told apart from the question, istifham. The same happens, he adds, with fima and mimma when one asks, and al-Baghawi sets fima and bima beside it. Small as it is, the spelling carries part of the meaning: before the listener has weighed the sentence, the shape of its first word has already told him that a question is being asked.",
+            "bn": "দ্বিতীয় পরিবর্তন হলো আলিফ না থাকা। কুরতুবী এক বাক্যে তা বুঝিয়ে দেন: 'আম্মা' প্রশ্নের শব্দ, আর এ কারণেই 'মা'-এর আলিফ বাদ পড়েছে, যাতে বিবৃতি (খবর) আর প্রশ্ন (ইস্তিফহাম) আলাদা করে চেনা যায়। তিনি যোগ করেন, প্রশ্ন করার সময় 'ফীমা' আর 'মিম্মা'-তেও একই ঘটনা ঘটে। বাগাভী পাশে রাখেন 'ফীমা' আর 'বিমা'। ছোট্ট এই বানানের মধ্যেও অর্থের একটা অংশ ধরা আছে। শ্রোতা পুরো বাক্যটা ভেবে দেখার আগেই প্রথম শব্দের গড়ন তাকে জানিয়ে দেয় যে এখানে প্রশ্ন করা হচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Turned Towards the Messenger",
+          "bn": "প্রশ্নের মুখ রাসূলের দিকে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari reads the verse as words said to the Prophet ﷺ. His paraphrase runs: about what thing are these mushrikun from Quraysh asking each other, O Muhammad? And he states plainly that this was said to him ﷺ. On his reading the question is not thrown into the air. It is turned to him who had brought the message, and it concerns the people who were talking the message over among themselves.",
+            "bn": "তাবারী আয়াতটিকে পড়েন নবী ﷺ-কে বলা কথা হিসেবে। তাঁর ব্যাখ্যা এরকম: হে মুহাম্মাদ, কুরাইশের এই মুশরিকরা একে অন্যকে কোন বিষয়ে জিজ্ঞেস করছে? তিনি পরিষ্কার জানিয়ে দেন, কথাটা বলা হয়েছিল তাঁকেই ﷺ। তাবারীর পাঠে প্রশ্নটা শূন্যে ছুড়ে দেওয়া হয়নি। এর মুখ ফেরানো সেই মানুষের দিকে, যিনি বার্তাটা নিয়ে এসেছিলেন। আর প্রশ্নের বিষয় সেই লোকেরা, যারা বার্তাটা নিয়ে নিজেদের মধ্যে আলাপ করছিল।"
+          },
+          {
+            "en": "He then restates the question with a different preposition and a second verb: fima yatasa'alu ha'ula'i al-qawm wa yakhtasimun, over what are these people asking one another and disputing? Fi and 'an, he says, carry one meaning in this place. The restatement shows how he hears the verse: the asking it describes had already become a dispute. That second verb matters, because the commentators do not all give the asking the same weight, and the difference is set out further down this page.",
+            "bn": "এরপর তিনি প্রশ্নটা আবার বলেন, অন্য একটি অব্যয় আর বাড়তি একটি ক্রিয়া দিয়ে: ফীমা ইয়াতাসাআলু হাউলাইল কাওমু ওয়া ইয়াখতাসিমূন, এই লোকেরা কোন বিষয়ে একে অন্যকে জিজ্ঞেস করছে আর বিবাদ করছে? তাঁর কথা, এ জায়গায় 'ফী' আর 'আন' একই অর্থ বহন করে। নতুন করে বলার ধরন থেকেই বোঝা যায় তিনি আয়াতটা কীভাবে শোনেন: যে জিজ্ঞাসার কথা আয়াতে, তা ততদিনে ঝগড়ায় রূপ নিয়েছিল। এই দ্বিতীয় ক্রিয়াটা গুরুত্বপূর্ণ। কারণ জিজ্ঞাসাটাকে সব তাফসীরকার সমান ওজন দেন না। সেই পার্থক্য এ পাতার পরের অংশে আসছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asked by the All-Knowing",
+          "bn": "সর্বজ্ঞের মুখে প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Allah does not ask in order to find something out, and the commentators say what the question does instead. Al-Baghawi reports az-Zajjaj: the wording is the wording of a question, and its meaning is tafkhim, magnifying. It is like saying ayyu shay'in Zayd? what a thing is Zayd!, when the speaker wants to make much of a man and his standing. On this reading the verse does not ask what the subject is. It announces that the subject is too large to be passed over in idle talk.",
+            "bn": "আল্লাহ কিছু জানার জন্য প্রশ্ন করেন না। তাহলে প্রশ্নটা কী কাজ করছে, তাফসীরকারেরা সেটা বলেন। বাগাভী যাজ্জাজের কথা উদ্ধৃত করেন: শব্দ প্রশ্নের, কিন্তু অর্থ তাফখীম, মানে বিষয়টাকে বড় করে দেখানো। যেমন কেউ বলে, আইয়ু শাইয়িন যাইদ? যাইদ কী জিনিস! উদ্দেশ্য থাকে লোকটার মর্যাদা আর অবস্থান ফুটিয়ে তোলা। এই পাঠে আয়াতটি জানতে চাইছে না বিষয়টা কী। বরং ঘোষণা দিচ্ছে, বিষয়টা এত বড় যে আলগা আলাপে তাকে পার করে দেওয়া যায় না।"
+          },
+          {
+            "en": "Ibn Kathir's Arabic gives the question a second edge. Allah says it, he writes, munkiran, disavowing the mushrikun in their asking about the Day of Resurrection, an asking that came from denying it would ever take place. His gloss of the words follows: about what thing are they asking one another, concerning the matter of the Resurrection. The abridged English of his tafsir keeps the same frame and heads the passage as a refutation of the idolaters' denial that the Day of Judgement will occur.",
+            "bn": "ইবন কাসীরের আরবি তাফসীর প্রশ্নটার আরেকটা দিক দেখায়। তিনি লেখেন, আল্লাহ কথাটা বলছেন মুনকিরান, অর্থাৎ প্রত্যাখ্যানের সুরে। মুশরিকরা কিয়ামত দিবস নিয়ে জিজ্ঞাসাবাদ করছিল, আর সেই জিজ্ঞাসার উৎস ছিল কিয়ামত যে ঘটবে, সেটাই অস্বীকার করা। এরপর তিনি শব্দগুলোর অর্থ দেন: কিয়ামতের বিষয়ে তারা কোন জিনিস নিয়ে একে অন্যকে জিজ্ঞেস করছে? তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি সংস্করণও একই কাঠামো রাখে। সেখানে অংশটির শিরোনামই হলো, বিচার দিবস ঘটবে না বলে মুশরিকদের যে অস্বীকার, তার খণ্ডন।"
+          },
+          {
+            "en": "The two readings sit together rather than against each other. Az-Zajjaj looks at the subject of the question and finds it magnified; Ibn Kathir looks at the askers and finds them reproached. A verse of two words can do both at once: it raises the news to its true size and rebukes the way the news was being handled. Neither commentator says the other is wrong, and nothing in the texts consulted for this verse sets the two in opposition. They are two sides of one question.",
+            "bn": "দুটি পাঠ একে অন্যের বিপক্ষে দাঁড়ায় না, পাশাপাশি থাকে। যাজ্জাজের চোখ প্রশ্নের বিষয়ের দিকে, আর তিনি সেখানে দেখেন বিষয়টাকে বড় করে তোলা। ইবন কাসীরের চোখ প্রশ্নকারীদের দিকে, আর তিনি দেখেন তাদের প্রতি তিরস্কার। দুই শব্দের একটি আয়াত দুটো কাজই একসঙ্গে করতে পারে। সংবাদটাকে তার আসল উচ্চতায় তুলে ধরে, আবার সংবাদটা নিয়ে যেভাবে নাড়াচাড়া চলছিল, তাকে ভর্ৎসনাও করে। কেউ অন্যজনকে ভুল বলেননি। এ আয়াতের জন্য দেখা তাফসীরগুলোর কোনোটিতেই দুটিকে মুখোমুখি দাঁড় করানো হয়নি। একই প্রশ্নের এ দুই দিক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A 'They' Without a Name",
+          "bn": "নামহীন এক 'তারা'"
+        },
+        "p": [
+          {
+            "en": "The verse names no one. Its subject sits inside the verb, a 'they' the first listeners in Makkah would have recognised, and the commentators fill it in. At-Tabari: the mushrikun from Quraysh. Al-Qurtubi: the pronoun in yatasa'alun refers to Quraysh. Al-Baghawi: these mushrikun. Al-Muyassar narrows it to some of the disbelievers of Quraysh asking others of them. Ibn Kathir speaks of the mushrikun and their asking about the Resurrection. Five commentators, then, tie the verse to the people who first heard it.",
+            "bn": "আয়াতে কারও নাম নেই। কর্তা লুকিয়ে আছে ক্রিয়ার ভেতরে, এক 'তারা', মক্কার প্রথম শ্রোতারা যাদের চিনে ফেলত সহজেই। তাফসীরকারেরা সেই শূন্যস্থান পূরণ করেন। তাবারী বলেন: কুরাইশের মুশরিকরা। কুরতুবী বলেন: ইয়াতাসাআলূন-এর সর্বনাম কুরাইশকে বোঝায়। বাগাভী বলেন: এই মুশরিকরা। মুয়াসসার আরও সরু করে আনে: কুরাইশের কিছু কাফির অন্য কিছু কাফিরকে জিজ্ঞেস করছে। ইবন কাসীর বলেন মুশরিকদের কথা, কিয়ামত নিয়ে তাদের জিজ্ঞাসার কথা। অর্থাৎ ৫ জন তাফসীরকার আয়াতটিকে বাঁধেন সেই মানুষদের সঙ্গে, যারা প্রথম এটি শুনেছিল।"
+          },
+          {
+            "en": "As-Sa'di fills the gap another way. His whole comment on the verse is a single line: about what thing are those who belie the signs of Allah asking each other? He names no tribe and no city. He describes the askers by their stance towards the signs rather than by their people. The two approaches answer different questions. The others say who was talking in Makkah when the surah came down; as-Sa'di says what kind of talker the verse has in view. Nothing in either contradicts the other.",
+            "bn": "সা'দী শূন্যস্থান পূরণ করেন অন্যভাবে। আয়াতটির উপর তাঁর পুরো মন্তব্য এক লাইনের: যারা আল্লাহর আয়াতগুলোকে মিথ্যা বলে, তারা একে অন্যকে কোন বিষয়ে জিজ্ঞেস করছে? কোনো গোত্রের নাম নেই, কোনো শহরের নামও নেই। প্রশ্নকারীদের তিনি চেনান তাদের বংশ দিয়ে নয়, আয়াতগুলোর প্রতি তাদের অবস্থান দিয়ে। দুই ধারা আসলে দুই ভিন্ন প্রশ্নের জবাব দেয়। অন্যরা বলেন, সূরা নাজিলের সময় মক্কায় কারা কথা বলছিল। সা'দী বলেন, আয়াতের চোখে কোন ধরনের আলাপকারী। কোনোটিই অন্যটিকে খণ্ডন করে না।"
+          },
+          {
+            "en": "One thing must be said plainly. The verse describes what certain listeners in Makkah did with the message in their own time, and the commentators name them for that reason. It licenses nothing against any living person or community. It gives no reader a label to pin on a neighbour, a relative or a whole people today, Arab or otherwise. Its use for a reader runs the other way: a description held up so that he can measure his own asking against it, and see which side of it he stands on.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। আয়াতটি বর্ণনা করছে, মক্কার কিছু শ্রোতা নিজেদের সময়ে বার্তাটা নিয়ে কী করেছিল। তাফসীরকারেরা তাদের নাম বলেন সে কারণেই। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুরই অনুমতি দেয় না। আজকের দিনে প্রতিবেশী, আত্মীয় বা গোটা কোনো জাতির গায়ে, আরব হোক বা অন্য কেউ, লাগিয়ে দেওয়ার মতো কোনো তকমা এ আয়াত পাঠকের হাতে তুলে দেয় না। পাঠকের কাজে এটি আসে উল্টো দিক থেকে। বর্ণনাটা সামনে রাখা হয়েছে, যাতে তিনি নিজের জিজ্ঞাসাকে এর সঙ্গে মেপে দেখেন, আর বোঝেন নিজে কোন দিকে দাঁড়িয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Enquiry Passed Around, or Quarrel?",
+          "bn": "মুখে মুখে জিজ্ঞাসা, নাকি ঝগড়া?"
+        },
+        "p": [
+          {
+            "en": "Yatasa'alun is a reciprocal verb, and al-Qurtubi's gloss spells that out: about what thing are some of them asking others? Al-Muyassar uses the same wording for the disbelievers of Quraysh. Al-Baghawi even supplies the words they said to each other: madha ja'a bihi Muhammad, what has Muhammad brought? On this reading the verse catches a town in conversation, the question passing from one person to the next. The picture is of people turning to each other about the message, each asking his neighbour what the new preaching amounted to.",
+            "bn": "ইয়াতাসাআলূন পারস্পরিক ক্রিয়া, আর কুরতুবীর ব্যাখ্যা সেটা খুলে বলে: তাদের কেউ কেউ অন্যদের কী নিয়ে জিজ্ঞেস করছে? কুরাইশের কাফিরদের বেলায় মুয়াসসারও একই শব্দ ব্যবহার করে। বাগাভী তো তাদের মুখের কথাটাই এনে দেন: মাযা জাআ বিহী মুহাম্মাদ, মুহাম্মাদ কী নিয়ে এসেছে? এই পাঠে আয়াতটি গোটা একটা শহরকে ধরে ফেলে আলাপের মাঝখানে। প্রশ্ন ঘুরছে এক মুখ থেকে আরেক মুখে। ছবিটা এমন: লোকেরা বার্তাটা নিয়ে একে অন্যের দিকে ফিরছে, প্রত্যেকে পাশের জনকে জিজ্ঞেস করছে, এই নতুন দাওয়াতের মানে কী।"
+          },
+          {
+            "en": "Al-Baghawi also gives the occasion for the talk, without a chain. When the Prophet ﷺ called them to tawhid, told them of the raising after death and recited the Qur'an to them, they began asking among themselves. His account names three things the Prophet ﷺ brought, and the asking takes in all of them, not one piece alone. Ibn Kathir, by contrast, keeps the subject of the asking to the Resurrection, which he sees the askers denying. The verse itself leaves the subject unnamed until 78:2.",
+            "bn": "কথাবার্তার প্রেক্ষাপটও বাগাভী জানান, কোনো সনদ ছাড়া। নবী ﷺ যখন তাদের তাওহীদের দিকে ডাকলেন, মৃত্যুর পর আবার জীবিত হওয়ার খবর দিলেন, আর কুরআন পড়ে শোনালেন, তখন তারা নিজেদের মধ্যে জিজ্ঞাসাবাদ শুরু করল। তাঁর বর্ণনায় নবী ﷺ-এর আনা তিনটি বিষয়ের নাম আছে, আর জিজ্ঞাসা ঘিরে ছিল তিনটিকেই, কোনো একটিকে আলাদা করে নয়। ইবন কাসীর অবশ্য জিজ্ঞাসার বিষয় রাখেন কিয়ামতের মধ্যে, যাকে তাঁর মতে প্রশ্নকারীরা অস্বীকার করছিল। আয়াত নিজে বিষয়টার নাম রেখে দেয় ৭৮:২ পর্যন্ত।"
+          },
+          {
+            "en": "At-Tabari reads the verb harder. Quraysh, he says, as is reported of them, took to disputing and arguing, takhtasimu wa tatajadalu, over what the Messenger ﷺ called them to: affirming his prophethood, believing what he brought from Allah, and believing in the raising. Al-Qurtubi records a similar reading under qila, it was said, with no name: 'amma here means, over what do the mushrikun grow harsh and quarrel? So the sides are clear. Al-Qurtubi's own gloss, al-Muyassar and al-Baghawi picture people asking one another; at-Tabari and al-Qurtubi's unnamed view picture people already quarrelling.",
+            "bn": "তাবারী ক্রিয়াটাকে পড়েন আরও কড়া করে। তিনি বলেন, কুরাইশ সম্পর্কে যেমন বর্ণিত আছে, রাসূল ﷺ তাদের যেদিকে ডাকছিলেন তা নিয়ে তারা বিবাদ আর তর্কে মেতে উঠেছিল (তাখতাসিমু ওয়া তাতাজাদালু): তাঁর নবুওয়াত মেনে নেওয়া, আল্লাহর কাছ থেকে তিনি যা এনেছেন তা সত্য বলে মানা, আর পুনরুত্থানে ঈমান আনা। কুরতুবী 'কীলা', অর্থাৎ 'বলা হয়েছে' শব্দে নাম ছাড়াই কাছাকাছি একটি পাঠ উল্লেখ করেন: এখানে 'আম্মা' মানে, মুশরিকরা কোন বিষয়ে কঠোর হচ্ছে আর ঝগড়া করছে? পক্ষ দুটো তাই পরিষ্কার। কুরতুবীর নিজের ব্যাখ্যা, মুয়াসসার আর বাগাভী দেখান পরস্পরকে জিজ্ঞেস করতে থাকা মানুষ। তাবারী আর কুরতুবীর উল্লেখ করা নামহীন মত দেখায় ততদিনে ঝগড়ায় জড়িয়ে পড়া মানুষ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Reports, Left Ungraded",
+          "bn": "দুটি বর্ণনা, মান ছাড়া"
+        },
+        "p": [
+          {
+            "en": "Two reports place the verse in a moment. At-Tabari carries one with its chain, through Waki' and Mis'ar, from al-Hasan: when the Prophet ﷺ was sent, they began asking one another, and Allah sent down 78:1 and 78:2. Al-Qurtubi relays another from Abu Salih from Ibn Abbas (RA): when the Qur'an came down, Quraysh would sit and talk among themselves, some affirming it and some denying it, and the verse was revealed. Neither commentator grades his report, and this page gives no grading either.",
+            "bn": "দুটি বর্ণনা আয়াতটিকে একটা নির্দিষ্ট মুহূর্তে বসায়। একটি তাবারী আনেন সনদসহ, ওয়াকী' আর মিস'আরের মাধ্যমে, হাসান থেকে: নবী ﷺ প্রেরিত হলে তারা একে অন্যকে জিজ্ঞেস করতে শুরু করল, আর আল্লাহ নাজিল করলেন ৭৮:১ ও ৭৮:২। অন্যটি কুরতুবী উল্লেখ করেন আবু সালিহের সূত্রে, ইবন আব্বাস (রাঃ) থেকে: কুরআন নাজিল হলে কুরাইশ বসে নিজেদের মধ্যে আলাপ করত, কেউ সত্য বলে মানত, কেউ মিথ্যা বলত, আর তখন আয়াতটি নাজিল হলো। দুই তাফসীরকারের কেউ নিজের বর্ণনার মান বলেননি। এ পাতাও কোনো মান দিচ্ছে না।"
+          },
+          {
+            "en": "Both are reports about the setting, not words of the Prophet ﷺ, and they are not treated here as an established occasion of revelation; nothing else on this page rests on them. None of the commentaries consulted attaches a sound hadith to 78:1 itself. What the commentators share needs no report: the surah is Makkan, and its first verse speaks into a conversation already under way among Quraysh about what the Messenger ﷺ had brought. Those who describe the setting all say that much, each in his own words.",
+            "bn": "দুটোই প্রেক্ষাপট নিয়ে বর্ণনা, নবী ﷺ-এর বাণী নয়। এখানে এগুলোকে নাজিলের প্রতিষ্ঠিত কারণ হিসেবে ধরা হচ্ছে না, আর এ পাতার আর কোনো কথা এগুলোর উপর দাঁড়িয়ে নেই। যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই ৭৮:১ আয়াতের সঙ্গে কোনো সহীহ হাদীস জুড়ে দেয়নি। তাফসীরকারেরা যে বিষয়ে একমত, তার জন্য কোনো বর্ণনার দরকার পড়ে না। সূরাটি মাক্কী, আর এর প্রথম আয়াত কথা বলে কুরাইশের মধ্যে আগে থেকে চলা এক আলাপের ভেতরে, রাসূল ﷺ যা এনেছিলেন তা নিয়ে। প্রেক্ষাপটের কথা যাঁরা বলেন, তাঁরা সবাই এটুকু নিজের নিজের ভাষায় বলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Your Questions Go",
+          "bn": "আপনার প্রশ্ন কোথায় যায়"
+        },
+        "p": [
+          {
+            "en": "The surah does not leave the asking alone for long. After the answer in 78:2 and 78:3, the next two verses, 78:4 and 78:5, say twice: kalla sa-ya'lamun, no, they are going to know. Talk can go round a town for years, but it ends where knowing takes its place. The opening question and that doubled warning frame the same people from two sides: asked about now, and certain to know later. Between them stands the news itself, which the rest of the surah sets out.",
+            "bn": "জিজ্ঞাসাটাকে সূরা বেশিক্ষণ একা ছেড়ে রাখে না। ৭৮:২ ও ৭৮:৩ আয়াতের উত্তরের পর পরের দুই আয়াত, ৭৮:৪ ও ৭৮:৫, দুবার বলে: কাল্লা সাইয়া'লামূন, কক্ষনো না, তারা শীঘ্রই জানতে পারবে। কথা একটা শহরে বছরের পর বছর ঘুরতে পারে। কিন্তু যেখানে জানা এসে যায়, সেখানে কথা থেমে যায়। শুরুর প্রশ্ন আর দুবারের সতর্কবাণী একই মানুষদের দুই দিক থেকে ঘিরে ধরে: এখন তাদের নিয়ে প্রশ্ন, পরে তারা নিশ্চিত জানবে। মাঝখানে দাঁড়িয়ে আছে সংবাদটা নিজেই, যা বাকি সূরা খুলে বলে।"
+          },
+          {
+            "en": "For a reader today, the verse is a mirror held up to a habit. Questions about the Hereafter are easy to pass around: how the Day will come, when it will come, what will happen to whom. In the commentators' account, the people of Makkah asked one another and argued, rather than taking the matter to the message itself. A sincere question goes to the source and waits for the answer. A question meant to keep things open goes sideways, from one doubter to the next. It helps to know which kind one is asking.",
+            "bn": "আজকের পাঠকের জন্য আয়াতটি একটা অভ্যাসের সামনে ধরা আয়না। আখিরাত নিয়ে প্রশ্ন হাতে হাতে ঘোরানো সহজ: দিনটা কীভাবে আসবে, কবে আসবে, কার কী হবে। তাফসীরকারদের বিবরণে মক্কার লোকেরা বিষয়টা বার্তার কাছে নিয়ে যায়নি, বরং একে অন্যকে জিজ্ঞেস করেছে আর তর্ক করেছে। আন্তরিক প্রশ্ন উৎসের কাছে যায়, তারপর উত্তরের জন্য অপেক্ষা করে। আর যে প্রশ্নের উদ্দেশ্য বিষয়টাকে ঝুলিয়ে রাখা, সেটা পাশের দিকে যায়, এক সন্দেহকারী থেকে আরেকজনের কাছে। নিজের প্রশ্নটা কোন জাতের, সেটা জানা থাকা ভালো।"
+          },
+          {
+            "en": "The test is simple. The next time the subject comes up, notice where the question goes. If it is real, take it to the Qur'an, read the verses that answer it, and ask someone who knows them well. If it is only talk, let it go and read on in the surah, where the evidence begins at 78:6 with the earth spread out as a resting place. And when Allah's own question is recited, about what are they asking each other, hear it as addressed to your own conversations too.",
+            "bn": "পরীক্ষাটা সহজ। এরপর যখন প্রসঙ্গটা উঠবে, খেয়াল করুন প্রশ্নটা কোথায় যাচ্ছে। প্রশ্ন যদি সত্যিকারের হয়, তবে তা কুরআনের কাছে নিয়ে যান, যে আয়াতগুলো এর জবাব দেয় সেগুলো পড়ুন, আর যিনি সেগুলো ভালো বোঝেন তাঁকে জিজ্ঞেস করুন। আর যদি তা শুধুই কথার কথা হয়, তবে ছেড়ে দিন, সূরাটা পড়ে যান। ৭৮:৬ থেকে প্রমাণ শুরু হয়, বিশ্রামের জন্য বিছিয়ে দেওয়া জমিন দিয়ে। আর যখন আল্লাহর নিজের প্রশ্নটা তিলাওয়াত হয়, তারা একে অন্যকে কী নিয়ে জিজ্ঞেস করছে, তখন তা শুনুন নিজের আলাপগুলোর উদ্দেশেও।"
+          }
+        ]
+      }
+    ]
+  },
   "78:3": {
     "sections": [
       {

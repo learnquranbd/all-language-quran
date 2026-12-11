@@ -57263,6 +57263,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "If the Qur'an, clear and backed by its own proofs, does not move us to faith, no other speech will; answer it with belief and act on it now.",
     "lessonBn": "কুরআন স্পষ্ট, তার প্রমাণও তার সঙ্গে। এতেও যদি ঈমান না জাগে, অন্য কোনো কথায় জাগবে না। তাই বিশ্বাস দিয়ে এর জবাব দিন, আর এখনই আমল শুরু করুন।"
+  },
+  "78:1": {
+    "reflectionEn": "The surah opens with a question, asked by the One who already knows the answer. About what are they asking one another? In Makkah the talk was going round. The Messenger ﷺ had called people to the oneness of Allah and told them of a rising after death, and instead of turning to the message they turned to each other, and the asking hardened into argument. The question is not a request for information. It makes the matter look as large as it really is, and it holds the askers up to be seen. It reaches me as well. When the news of the Hereafter comes up, do I ask in order to learn and act, or only to keep the talk going?",
+    "reflectionBn": "সূরাটি শুরু হয় একটি প্রশ্ন দিয়ে, আর প্রশ্নটা করছেন তিনি, যিনি উত্তর আগেই জানেন। তারা একে অন্যকে কী নিয়ে জিজ্ঞেস করছে? মক্কায় তখন কথা ঘুরছিল মুখে মুখে। রাসূল ﷺ মানুষকে আল্লাহর একত্বের দিকে ডেকেছিলেন, মৃত্যুর পর আবার জীবিত হওয়ার খবর দিয়েছিলেন। লোকেরা বার্তাটার দিকে না ফিরে ফিরল একে অন্যের দিকে, আর জিজ্ঞাসা গড়িয়ে গেল ঝগড়ায়। এ প্রশ্ন তথ্য জানতে চাওয়া নয়। বিষয়টা আসলে কত বড়, প্রশ্নটা তা চোখের সামনে তুলে ধরে, আর যারা জিজ্ঞেস করছিল তাদেরকেও সবার সামনে দাঁড় করায়। প্রশ্নটা আমার কাছেও পৌঁছায়। আখিরাতের প্রসঙ্গ উঠলে আমি কি জিজ্ঞেস করি শিখে আমল করার জন্য, নাকি শুধু কথা চালিয়ে যাওয়ার জন্য?",
+    "pointsEn": [
+      "When the Hereafter comes up among my friends, do we ask to learn something, or to have something to argue about?",
+      "Which of my questions about the religion did I already answer for myself, so that asking was only a way of putting off acting?",
+      "Do I take my doubts to the Qur'an and to people who know it, or only to people who share them?",
+      "If this week's conversations were written down, how much of them would be about the news that matters most?",
+      "When I hear a question in the Qur'an, do I let it question me, or only the people it first described?"
+    ],
+    "pointsBn": [
+      "বন্ধুদের মধ্যে আখিরাতের কথা উঠলে আমরা কি কিছু শেখার জন্য জিজ্ঞেস করি, নাকি তর্ক করার একটা বিষয় পাওয়ার জন্য?",
+      "দ্বীন নিয়ে আমার কোন প্রশ্নের উত্তর আমি মনে মনে আগেই ঠিক করে রেখেছিলাম, যাতে জিজ্ঞেস করাটা হয়ে দাঁড়িয়েছিল আমল পিছিয়ে দেওয়ার একটা কৌশল?",
+      "নিজের সন্দেহগুলো আমি কি কুরআনের কাছে আর কুরআন যারা বোঝেন তাঁদের কাছে নিয়ে যাই, নাকি শুধু তাদের কাছে, যাদের মনেও একই সন্দেহ?",
+      "এ সপ্তাহের সব আলাপ যদি লিখে রাখা হতো, তার কতটুকু থাকত সবচেয়ে জরুরি খবরটা নিয়ে?",
+      "কুরআনে কোনো প্রশ্ন শুনলে আমি কি সেটাকে নিজের দিকে ফেরাই, নাকি ভাবি প্রশ্নটা শুধু তাদের জন্য, যাদের কথা প্রথমে বলা হয়েছিল?"
+    ],
+    "lessonEn": "When talk turns to the Hereafter, ask in order to learn and act, not to argue. The verse's question is there to make you weigh the news at its true size.",
+    "lessonBn": "আখিরাতের কথা উঠলে জিজ্ঞেস করুন শিখে আমল করার জন্য, তর্কের জন্য নয়। আয়াতের প্রশ্নটা আছে, যাতে খবরটাকে আপনি তার আসল ওজনে মাপেন।"
   }
 };
 
