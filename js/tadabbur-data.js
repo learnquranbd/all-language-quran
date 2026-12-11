@@ -56183,6 +56183,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Hope fixed on Allah and the Last Day is what makes the prophets' hard example bearable; whoever turns from it harms only himself, for Allah needs no one and is praised.",
     "lessonBn": "আল্লাহ ও শেষ দিবসের উপর আশা বাঁধা থাকলে নবীদের কঠিন আদর্শও বহন করা যায়। যে মুখ ফেরায় সে নিজেরই ক্ষতি করে, কারণ আল্লাহ কারও মুখাপেক্ষী নন, তিনি প্রশংসিত।"
+  },
+  "65:10": {
+    "reflectionEn": "The ruined towns get one more line: Allah has prepared for them a severe punishment. Then the verse turns to face me. So fear Allah, O people of understanding who have believed. The call does not go out to the clever in general. It goes to minds that have believed, as if a mind is measured by what it does with a warning. And the warning does not come alone: Allah has sent down to you a reminder. Those towns had messengers too. What set them apart was not a lack of knowledge but a refusal to answer. So I ask what my mind does with what it already knows, and whether the reminder on my shelf is a voice I heed or only a book I own.",
+    "reflectionBn": "ধ্বংস হয়ে যাওয়া জনপদগুলোর কথা আরেকটি বাক্যে শেষ হয়: আল্লাহ তাদের জন্য কঠিন শাস্তি প্রস্তুত করে রেখেছেন। তারপর আয়াতটি ঘুরে দাঁড়ায় আমার দিকে। অতএব আল্লাহকে ভয় করো, হে বোধসম্পন্ন মানুষেরা, যারা ঈমান এনেছ। ডাকটা সাধারণ বুদ্ধিমানদের জন্য নয়। ডাকা হচ্ছে সেই বুদ্ধিকে, যে ঈমান এনেছে। যেন বুদ্ধির মাপ হয় সতর্কবাণী পেয়ে সে কী করে, তা দিয়ে। আর সতর্কবাণী একা আসেনি: আল্লাহ তোমাদের কাছে উপদেশ নাযিল করেছেন। ওই জনপদগুলোর কাছেও রাসূল এসেছিলেন। তাদের সর্বনাশ জ্ঞানের অভাবে হয়নি, হয়েছে সাড়া না দেওয়ায়। তাই নিজেকে জিজ্ঞেস করি: যা আমি আগে থেকেই জানি, আমার বুদ্ধি তা নিয়ে কী করছে? আর তাকের উপর রাখা উপদেশটি কি এমন এক ডাক, যাতে আমি সাড়া দিই, নাকি শুধু আমার মালিকানার একখানা বই?",
+    "pointsEn": [
+      "Which warning in the Qur'an do I know by heart but have never let change a single habit?",
+      "If understanding is measured by response, what would my last week say about how much I understand?",
+      "Where in my home life am I treating a clear command of Allah as advice I may take or leave?",
+      "When did I last open the Qur'an to be reminded rather than only to recite or to study?",
+      "What would it take for me to learn from those who refused, instead of waiting to learn from my own loss?"
+    ],
+    "pointsBn": [
+      "কুরআনের কোন সতর্কবাণী আমার মুখস্থ, অথচ তা আমার একটি অভ্যাসও বদলাতে পারেনি?",
+      "বুদ্ধির মাপ যদি হয় সাড়া দেওয়া দিয়ে, তবে গত সপ্তাহটা আমার বুদ্ধি সম্পর্কে কী বলবে?",
+      "ঘরের জীবনে কোথায় আমি আল্লাহর স্পষ্ট হুকুমকে এমন পরামর্শ বানিয়ে রেখেছি, যা মানলেও চলে, না মানলেও চলে?",
+      "শেষ কবে কুরআন খুলেছি শুধু তিলাওয়াত বা পড়াশোনার জন্য নয়, নিজেকে মনে করিয়ে দেওয়ার জন্য?",
+      "নিজের ক্ষতি থেকে শেখার অপেক্ষা না করে যারা অমান্য করেছিল তাদের পরিণতি থেকে শিখতে আমার কী লাগবে?"
+    ],
+    "lessonEn": "A mind that believes learns from those who defied Allah before it: keep taqwa, and let the reminder He sent down be a voice you answer.",
+    "lessonBn": "ঈমানদার বুদ্ধি নিজের আগে যারা আল্লাহর অবাধ্য হয়েছে তাদের থেকে শেখে: তাকওয়া ধরে রাখুন, আর তাঁর নাযিল করা উপদেশকে এমন ডাক বানান, যাতে আপনি সাড়া দেন।"
   }
 };
 

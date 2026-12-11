@@ -467,6 +467,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "65:10": {
+    "sections": [
+      {
+        "h": {
+          "en": "From Their Fate to You",
+          "bn": "তাদের পরিণতি থেকে আপনার দিকে"
+        },
+        "p": [
+          {
+            "en": "A'adda Allahu lahum 'adhaban shadida: Allah has prepared for them a severe punishment. In Arabic the verse runs to sixteen words, and it falls into three parts. The first completes the account of the towns in 65:8 and 65:9, which defied the command of their Lord and His messengers, tasted the evil result of their affair and ended in loss. The second turns to the listener with a command: so fear Allah, O people of understanding who have believed. The third gives the ground for obeying: Allah has sent down to you a reminder.",
+            "bn": "আ'আদ্দাল্লাহু লাহুম 'আযাবান শাদীদা: আল্লাহ তাদের জন্য কঠিন শাস্তি প্রস্তুত করে রেখেছেন। আরবিতে আয়াতটি ষোলো শব্দের, আর তার ভেতরে তিনটি ভাগ। প্রথম ভাগে শেষ হয় ৬৫:৮ ও ৬৫:৯ আয়াতের জনপদগুলোর কথা। তারা নিজেদের রব ও তাঁর রাসূলদের হুকুম অমান্য করেছিল, নিজেদের কাজের মন্দ ফল ভোগ করেছিল, আর শেষে ক্ষতিই হয়েছিল তাদের পরিণাম। দ্বিতীয় ভাগে আয়াতটি শ্রোতার দিকে ফিরে হুকুম দেয়: অতএব আল্লাহকে ভয় করো, হে বোধসম্পন্ন মানুষেরা, যারা ঈমান এনেছ। তৃতীয় ভাগে আসে মেনে চলার ভিত্তি: আল্লাহ তোমাদের কাছে উপদেশ নাযিল করেছেন।"
+          },
+          {
+            "en": "The pronouns carry the turn. Lahum, for them, still looks back at the towns; fa-ttaqu, so fear, and ilaykum, to you, speak to those who hear. The small word fa, so, presents the command as the conclusion of what came before. Then the verse closes on dhikran, a reminder, a word whose sense runs straight into the first word of 65:11, rasulan, a messenger. How those two words fit together is the one real disagreement the commentators record here, and this article gives it two sections near its end, leaving the promises of 65:11 to that verse.",
+            "bn": "মোড়টা ঘোরে সর্বনামে। লাহুম, তাদের জন্য, তখনো পেছনের জনপদগুলোর দিকে তাকিয়ে। কিন্তু ফাত্তাকূ, অতএব ভয় করো, আর ইলাইকুম, তোমাদের কাছে, কথা বলে যারা শুনছে তাদের সঙ্গে। ছোট্ট ফা অব্যয়টি হুকুমটাকে আগের কথার উপসংহার বানিয়ে দেয়। তারপর আয়াত শেষ হয় যিকরান শব্দে, যার অর্থ উপদেশ। এ শব্দের অর্থ সোজা গিয়ে মেশে ৬৫:১১ আয়াতের প্রথম শব্দ রাসূলান, অর্থাৎ একজন রাসূল, এর সঙ্গে। দুই শব্দ কীভাবে জোড়া লাগে, এখানে তাফসীরকারদের আসল মতভেদ সেটাই। এ লেখার শেষ দিকের দুটি অংশ তার জন্য রাখা, আর ৬৫:১১-এর প্রতিশ্রুতিগুলো রইল সেই আয়াতের জন্যই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Readied Beyond This World",
+          "bn": "দুনিয়ার ওপারে প্রস্তুত"
+        },
+        "p": [
+          {
+            "en": "Where is this punishment? Ibn Kathir, in his Arabic tafsir, answers: in the abode of the Hereafter, along with what was hastened for them in this world. The English abridgement gives the same line: in the Hereafter, added to the torment that was sent down on them in this life. As-Sa'di puts it the same way round: along with the punishment of this world, Allah has prepared for them in the Hereafter a severe punishment. At-Tabari names it outright: the punishment of the Fire, which Allah prepared for them on the Day of Resurrection.",
+            "bn": "এ শাস্তি কোথায়? ইবন কাসীর তাঁর আরবি তাফসীরে উত্তর দেন: আখিরাতের ঘরে, দুনিয়াতে তাদের যা আগেভাগে দেওয়া হয়েছে তার সঙ্গে। ইংরেজি সংক্ষিপ্ত সংস্করণেও একই কথা: আখিরাতে, এ জীবনে তাদের উপর নেমে আসা শাস্তির উপরে। সা'দীও কথাটা একই ক্রমে বলেন: দুনিয়ার শাস্তির সঙ্গে সঙ্গে আল্লাহ আখিরাতে তাদের জন্য কঠিন শাস্তি প্রস্তুত করে রেখেছেন। তাবারী সরাসরি নাম বলে দেন: এটা আগুনের শাস্তি, যা আল্লাহ কিয়ামতের দিনের জন্য তাদের উদ্দেশে প্রস্তুত করেছেন।"
+          },
+          {
+            "en": "Al-Qurtubi reads the verse as a gloss on the verse before it. Verse 65:9 ended on khusr, loss, and al-Qurtubi says 65:10 makes that loss clear: it is the punishment of Jahannam in the Hereafter. On this reading the loss is not left vague. Al-Muyassar describes the people again before it names the penalty: those who transgressed and went against His command and the command of His messengers. It then calls it a punishment of the utmost severity. At-Tabari, too, opens by naming them as the people who defied the command of their Lord and His messengers.",
+            "bn": "কুরতুবী আয়াতটিকে পড়েন আগের আয়াতের ব্যাখ্যা হিসেবে। ৬৫:৯ আয়াত শেষ হয়েছিল খুসর শব্দে, মানে ক্ষতি। কুরতুবী বলেন, ৬৫:১০ সেই ক্ষতিকে খুলে বলে: তা হলো আখিরাতে জাহান্নামের শাস্তি। এ পাঠে ক্ষতিটা অস্পষ্ট থাকে না। মুয়াসসার শাস্তির নাম নেওয়ার আগে লোকগুলোর পরিচয় আরেকবার দেয়: যারা সীমা ছাড়িয়েছিল, আর তাঁর হুকুম ও তাঁর রাসূলদের হুকুমের বিরোধিতা করেছিল। তারপর শাস্তিটাকে বলে চরম কঠিন। তাবারীও শুরুতেই তাদের চিনিয়ে দেন: যারা নিজেদের রব ও তাঁর রাসূলদের হুকুম অমান্য করেছিল।"
+          },
+          {
+            "en": "Whether the severe account and the terrible punishment of 65:8 fell in this world or the next is argued at that verse, and the article on 65:8 sets the readings out; they are not retold here. On 65:10 the commentators fetched for this verse point one way: what is prepared lies in the Hereafter, whatever the towns met before it. The verb a'adda stands in the past tense, so the verse speaks of the punishment as already made ready. The towns are gone; the reckoning that awaits them is spoken of as settled.",
+            "bn": "৬৫:৮ আয়াতের কঠিন হিসাব আর ভয়ংকর শাস্তি দুনিয়াতে এসেছিল নাকি আখিরাতে আসবে, সে তর্ক সেই আয়াতেরই। ৬৫:৮-এর লেখায় মতগুলো সাজানো আছে, এখানে আবার বলা হলো না। ৬৫:১০ আয়াতে এ আয়াতের জন্য আনা তাফসীরগুলো একই দিকে ইশারা করে: জনপদগুলো আগে যা-ই ভোগ করুক, প্রস্তুত শাস্তিটা আখিরাতে। ক্রিয়া আ'আদ্দা অতীতকালে, তাই আয়াত শাস্তিটার কথা বলে আগেই তৈরি করে রাখা জিনিসের মতো। জনপদগুলো মুছে গেছে, কিন্তু তাদের সামনে যে হিসাব অপেক্ষা করছে, তার কথা বলা হয়েছে মীমাংসিত বিষয়ের মতো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Minds the Verse Summons",
+          "bn": "যে বুদ্ধিকে ডাক দেওয়া হলো"
+        },
+        "p": [
+          {
+            "en": "Ya uli l-albab: O people of understanding. At-Tabari glosses it as O possessors of minds, using the plain word 'uqul, and supports the gloss with a report from as-Suddi giving the same words. Al-Qurtubi gives the same single word, minds. Ibn Kathir's phrase is upright understandings. Al-Muyassar speaks of people of weighty minds. The glosses differ in colour, but none of them makes the phrase mean learning or cleverness in general. Each points to a mind that judges soundly, and the verse is about to show what that judgement should conclude.",
+            "bn": "ইয়া উলিল আলবাব: হে বোধসম্পন্ন মানুষেরা। তাবারী এর ব্যাখ্যা দেন সাধারণ শব্দ 'উকূল দিয়ে, অর্থাৎ হে বুদ্ধির অধিকারীরা। সুদ্দী থেকেও তিনি হুবহু এ কথাই বর্ণনা করেন। কুরতুবীও এক শব্দে বলেন: বুদ্ধি। ইবন কাসীরের ভাষায়, সঠিক বোধ। মুয়াসসার বলে ভারী বুদ্ধির মানুষদের কথা। ব্যাখ্যাগুলোর রং আলাদা, কিন্তু কোনোটিই শব্দটিকে সাধারণ বিদ্যা বা চালাকির অর্থে নেয় না। প্রতিটি ইশারা করে এমন বুদ্ধির দিকে, যা ঠিকঠাক বিচার করে। আর সেই বিচার কোন সিদ্ধান্তে পৌঁছাবে, আয়াত এখনই তা দেখাতে যাচ্ছে।"
+          },
+          {
+            "en": "As-Sa'di says what such minds grasp. They are minds that understand from Allah His signs and His lessons, and understand that those who come after the generations destroyed for their denial are like them, with no difference between the two groups. The mind's work here is comparison: to see oneself in the people who went before. Ibn Kathir draws the same line as a warning: do not be like them, lest what struck them strike you. The article on 65:8 already closes on his words; here they show why understanding is the quality being addressed.",
+            "bn": "এমন বুদ্ধি কী বোঝে, সা'দী তা বলে দেন। এ সেই বুদ্ধি, যা আল্লাহর পক্ষ থেকে তাঁর নিদর্শন আর শিক্ষাগুলো বোঝে। সে আরও বোঝে, অস্বীকারের কারণে যেসব জাতি ধ্বংস হয়েছে, তাদের পরে যারা আসে তারাও তাদেরই মতো, দুই দলের মধ্যে কোনো তফাত নেই। এখানে বুদ্ধির কাজ তুলনা করা: আগের লোকদের মধ্যে নিজেকে দেখতে পাওয়া। ইবন কাসীর একই কথা টানেন সতর্কবাণী হিসেবে: তাদের মতো হয়ো না, নইলে তাদের যা ঘটেছে তোমাদেরও তা ঘটবে। ৬৫:৮-এর লেখা তাঁর এ কথাতেই শেষ হয়েছে। এখানে কথাটা দেখায়, ডাকটা কেন বুদ্ধিকেই করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Wise Are the Believers",
+          "bn": "বুদ্ধিমান মানে ঈমানদার"
+        },
+        "p": [
+          {
+            "en": "Alladhina amanu: who have believed. Al-Qurtubi gives the grammar in one line: the phrase is a substitute for uli l-albab, or a description of them. Either way the people of understanding and those who believe are one group in this address. He then paraphrases the whole: O people of understanding who have believed in Allah, fear Allah, who sent down the Qur'an to you. At-Tabari glosses the phrase as those who affirmed the truth of Allah and His messengers, and Ibn Kathir's Arabic has nearly the same words.",
+            "bn": "আল্লাযীনা আমানূ: যারা ঈমান এনেছে। কুরতুবী ব্যাকরণটা এক বাক্যে বলে দেন: শব্দগুচ্ছটি উলিল আলবাবের বদল, অথবা তাদের বিশেষণ। যেভাবেই ধরা হোক, এ সম্বোধনে বোধসম্পন্ন মানুষ আর ঈমানদাররা একই দল। তারপর তিনি পুরো কথাটা নিজের ভাষায় বলেন: হে বোধসম্পন্ন মানুষেরা, যারা আল্লাহর প্রতি ঈমান এনেছ, সেই আল্লাহকে ভয় করো, যিনি তোমাদের কাছে কুরআন নাযিল করেছেন। তাবারীর ব্যাখ্যায় এরা হলো যারা আল্লাহ ও তাঁর রাসূলদের সত্য বলে মেনেছে। ইবন কাসীরের আরবি তাফসীরেও প্রায় একই শব্দ।"
+          },
+          {
+            "en": "Al-Muyassar adds a clause the others leave implicit: those who affirmed the truth of Allah and His messengers and acted by His law. That addition fits the verse's order. The address names minds, then faith, and only then the command, as though the believing mind is expected to arrive at taqwa on its own once it has looked at the towns. Understanding in this verse is not measured by how much a person knows about the ruined peoples. It shows in whether the knowing ends in fear of Allah.",
+            "bn": "অন্যরা যা উহ্য রেখেছেন, মুয়াসসার তা একটি বাক্যাংশে জুড়ে দেয়: যারা আল্লাহ ও তাঁর রাসূলদের সত্য বলে মেনেছে এবং তাঁর শরীয়ত অনুযায়ী আমল করেছে। এ সংযোজন আয়াতের ক্রমের সঙ্গে মেলে। সম্বোধনে আগে বুদ্ধি, তারপর ঈমান, তারপরই হুকুম। যেন ঈমানদার বুদ্ধি জনপদগুলোর দিকে একবার তাকালেই নিজে থেকে তাকওয়ায় পৌঁছে যাবে, এটাই প্রত্যাশা। এ আয়াতে বোধের মাপ এই নয় যে ধ্বংস হওয়া জাতিগুলো সম্পর্কে কেউ কত কিছু জানে। মাপ হলো, সেই জানা শেষ পর্যন্ত আল্লাহর ভয়ে গিয়ে থামে কি না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fear Shown in Deeds",
+          "bn": "আমলে ফুটে ওঠা ভয়"
+        },
+        "p": [
+          {
+            "en": "Fa-ttaqu Allah: so fear Allah. At-Tabari spells out what the command asks: fear Allah and beware His displeasure by carrying out what He has made obligatory and keeping away from disobeying Him. Al-Qurtubi's version is close: fear Him, act in obedience to Him and desist from disobeying Him. Al-Muyassar keeps the first half: fear Allah and beware His displeasure. None of them leaves taqwa as a feeling only. In the two fuller glosses it is a fear that shows itself in duties done and in wrongs left alone.",
+            "bn": "ফাত্তাকুল্লাহ: অতএব আল্লাহকে ভয় করো। হুকুমটা কী চায়, তাবারী তা খুলে বলেন: আল্লাহকে ভয় করো, আর তাঁর ফরজগুলো পালন করে ও তাঁর নাফরমানি থেকে দূরে থেকে তাঁর অসন্তুষ্টি থেকে বাঁচো। কুরতুবীর কথাও কাছাকাছি: তাঁকে ভয় করো, তাঁর আনুগত্যে আমল করো, আর তাঁর নাফরমানি থেকে বিরত থাকো। মুয়াসসার প্রথম অংশটুকু রাখে: আল্লাহকে ভয় করো, তাঁর অসন্তুষ্টি থেকে সাবধান থাকো। কেউই তাকওয়াকে শুধু মনের অনুভূতি হিসেবে রেখে দেন না। বিস্তারিত দুই ব্যাখ্যায় এ এমন ভয়, যা ধরা পড়ে পালন করা দায়িত্বে আর ছেড়ে দেওয়া অন্যায়ে।"
+          },
+          {
+            "en": "The surah gives that fear a setting. Its root has already appeared four times: fear Allah, your Lord, in 65:1, and whoever fears Allah in 65:2, 65:4 and 65:5, each time beside the rulings on divorce and the waiting period. Verse 65:10 is the fifth. Verse 65:5 also called those rulings the command of Allah which He sent down to you, and 65:10 uses the same verb with the same to you: He has sent down to you a reminder. The towns defied a command; the believers have been handed one.",
+            "bn": "সূরাটি এ ভয়কে একটা প্রেক্ষাপট দেয়। এর মূল ধাতু এর আগেই চারটি আয়াতে এসেছে: ৬৫:১ আয়াতে, তোমাদের রব আল্লাহকে ভয় করো; আর ৬৫:২, ৬৫:৪ ও ৬৫:৫ আয়াতে, যে আল্লাহকে ভয় করে। প্রতিবারই পাশে আছে তালাক আর ইদ্দতের বিধান। ৬৫:১০ এ ধারায় পঞ্চম। ৬৫:৫ আয়াত ওই বিধানগুলোকে বলেছিল আল্লাহর হুকুম, যা তিনি তোমাদের কাছে নাযিল করেছেন। ৬৫:১০ ঠিক সেই ক্রিয়া আর সেই 'তোমাদের কাছে' ব্যবহার করে: তিনি তোমাদের কাছে উপদেশ নাযিল করেছেন। জনপদগুলো হুকুম অমান্য করেছিল, আর ঈমানদারদের হাতে তুলে দেওয়া হয়েছে হুকুম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Was Sent Down?",
+          "bn": "নাযিল হলো কী?"
+        },
+        "p": [
+          {
+            "en": "Qad anzala Allahu ilaykum dhikran: Allah has sent down to you a reminder. The next verse opens with rasulan, a messenger, and at-Tabari takes the two words together. He says plainly that the people of interpretation differed over what is meant here by the reminder and by the messenger. The first view he records comes from as-Suddi: the reminder is the Qur'an, and the messenger is Muhammad ﷺ. On this view the verse names two gifts, a book and the one who brings it, side by side.",
+            "bn": "কাদ আনযালাল্লাহু ইলাইকুম যিকরা: আল্লাহ তোমাদের কাছে উপদেশ নাযিল করেছেন। পরের আয়াত শুরু হয় রাসূলান শব্দে, অর্থাৎ একজন রাসূল। তাবারী দুটি শব্দ একসঙ্গে ধরে আলোচনা করেন। তিনি সোজাসুজি জানান, এখানে উপদেশ আর রাসূল বলতে কী বোঝানো হয়েছে, তা নিয়ে ব্যাখ্যাকারদের মধ্যে মতভেদ আছে। প্রথম যে মত তিনি আনেন, তা সুদ্দীর: উপদেশ হলো কুরআন, আর রাসূল হলেন মুহাম্মাদ ﷺ। এ মতে আয়াতটি পাশাপাশি দুটি দানের নাম নেয়: একটি কিতাব, আর তা যিনি নিয়ে আসেন।"
+          },
+          {
+            "en": "Ibn Zayd, also in at-Tabari, builds the case for the Qur'an from other verses. He said the Qur'an is a ruh, a spirit, from Allah, and recited 42:52. He recited this verse and said: the Qur'an. He recited 41:41, those who disbelieved in the reminder when it came to them, and said: in the Qur'an. He recited 15:9, We sent down the reminder, and said: the Qur'an. Then he summed up: it is the reminder, and it is the spirit. Al-Baghawi and Ibn Kathir's Arabic simply gloss the reminder as the Qur'an.",
+            "bn": "ইবন যায়দ, তিনিও তাবারীর বর্ণনায়, অন্য আয়াত দিয়ে কুরআনের পক্ষে যুক্তি সাজান। তিনি বলেন, কুরআন আল্লাহর পক্ষ থেকে এক রূহ, আর পড়েন ৪২:৫২ আয়াত। তারপর এ আয়াত পড়ে বলেন: কুরআন। পড়েন ৪১:৪১, যারা উপদেশ আসার পর তা অস্বীকার করেছে, আর বলেন: কুরআনকে। পড়েন ১৫:৯, আমরাই উপদেশ নাযিল করেছি, আর বলেন: কুরআন। শেষে সারকথা টানেন: এটাই উপদেশ, এটাই রূহ। বাগাভী আর ইবন কাসীরের আরবি তাফসীর উপদেশের ব্যাখ্যা দেন সরাসরি কুরআন দিয়ে।"
+          },
+          {
+            "en": "Ibn Kathir also cites 15:9 beside his gloss, and the English abridgement renders it as this Qur'an. Then at-Tabari records the second view in a single clause, under the words others said: the reminder is the Messenger himself. The English abridgement of Ibn Kathir, reaching 65:11, reports a related line: some said that the Messenger is the subject of what is being sent as a reminder, because the Messenger is the one that conveys the Dhikr. So one camp reads two things sent, and another reads one thing named twice.",
+            "bn": "ইবন কাসীরও নিজের ব্যাখ্যার পাশে ১৫:৯ আয়াত উল্লেখ করেন, আর ইংরেজি সংক্ষিপ্ত সংস্করণে কথাটা দাঁড়ায়: এই কুরআন। এরপর তাবারী 'অন্যরা বলেছেন' বলে দ্বিতীয় মতটি এক বাক্যে আনেন: উপদেশ হলেন রাসূল নিজেই। ইবন কাসীরের ইংরেজি সংক্ষিপ্ত সংস্করণ ৬৫:১১-এ পৌঁছে কাছাকাছি একটি কথা জানায়: কেউ কেউ বলেছেন, উপদেশ হিসেবে যা পাঠানো হচ্ছে, রাসূলই তার বিষয়, কারণ যিকর তিনিই পৌঁছে দেন। তাহলে এক দল পড়েন দুটি পাঠানো জিনিস, অন্য দল পড়েন একই জিনিস, যার নাম এসেছে দুবার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Gift Named Twice?",
+          "bn": "এক দানের দুই নাম?"
+        },
+        "p": [
+          {
+            "en": "At-Tabari then gives his own choice. The correct view, he says, is that rasulan is a rendering of the reminder, an explanation of it, and that it is in the accusative because it refers back to the reminder by way of explanation. His paraphrase follows: Allah has sent down to you, O people of understanding, a reminder from Allah, by which He reminds you and alerts you to your share of faith in Allah and of acting in obedience to Him, a messenger who recites to you the verses of Allah.",
+            "bn": "এরপর তাবারী নিজের পছন্দের মত জানান। তাঁর মতে সঠিক কথা হলো, রাসূলান শব্দটি উপদেশেরই তরজমা, তার ব্যাখ্যা। ব্যাখ্যা হিসেবে উপদেশের দিকেই ফিরে যায় বলে শব্দটি যবরযুক্ত। তারপর তিনি পুরো অর্থ নিজের ভাষায় বলেন: হে বোধসম্পন্ন মানুষেরা, আল্লাহ তোমাদের কাছে তাঁর পক্ষ থেকে উপদেশ নাযিল করেছেন। এর মাধ্যমে তিনি তোমাদের মনে করিয়ে দেন, আর আল্লাহর প্রতি ঈমান ও তাঁর আনুগত্যে আমলের ভাগ সম্পর্কে তোমাদের সজাগ করেন। সে উপদেশ একজন রাসূল, যিনি তোমাদের কাছে আল্লাহর আয়াত তিলাওয়াত করেন।"
+          },
+          {
+            "en": "Al-Muyassar follows the same path in nearly the same words, and says it outright: this reminder is the Messenger, who recites to you the verses of Allah. The English abridgement of Ibn Kathir reports Ibn Jarir, that is at-Tabari, saying that what is correct is that the Messenger explains the reminder. Ma'arif al-Qur'an takes another road. It understands the verb arsala, sent, before rasulan, and calls this the simplest way to read the two verses: Allah has sent down to you a reminder, the Qur'an, and has also sent you a messenger.",
+            "bn": "মুয়াসসার প্রায় একই শব্দে একই পথ ধরে, আর কথাটা সরাসরি বলে: এই উপদেশই রাসূল, যিনি তোমাদের কাছে আল্লাহর আয়াত পড়ে শোনান। ইবন কাসীরের ইংরেজি সংক্ষিপ্ত সংস্করণ ইবন জারীর, অর্থাৎ তাবারীর মত জানায়: সঠিক কথা হলো, রাসূল উপদেশের ব্যাখ্যা। মাআরিফুল কুরআন যায় অন্য পথে। রাসূলানের আগে সে উহ্য ধরে আরসালা ক্রিয়া, মানে পাঠিয়েছেন। তার মতে দুই আয়াত পড়ার এটাই সবচেয়ে সহজ উপায়: আল্লাহ তোমাদের কাছে উপদেশ, অর্থাৎ কুরআন নাযিল করেছেন, আর তোমাদের কাছে একজন রাসূলও পাঠিয়েছেন।"
+          },
+          {
+            "en": "Ma'arif then reports, from Ruh al-Ma'ani, that some take the reminder to be the Prophet ﷺ himself, with messenger as its explanation, because his abundant remembrance of Allah made him remembrance in person. A footnote by Muhammad Taqi Usmani notes that this rests on dhikr meaning remembrance; read as reminder, messenger explains it easily, since the Prophet is a reminder to all mankind, and he says his translation follows that sense. The commentators leave these readings standing side by side, and this article does not choose between them.",
+            "bn": "এরপর মাআরিফুল কুরআন রূহুল মাআনী থেকে জানায়, কেউ কেউ উপদেশ বলতে নবী ﷺ-কেই বোঝেন, আর রাসূল শব্দটি তার ব্যাখ্যা। কারণ আল্লাহর অজস্র জিকির তাঁকে বানিয়েছিল জিকিরের জীবন্ত রূপ। মুহাম্মাদ তাকী উসমানীর একটি পাদটীকা বলে, এ ব্যাখ্যা দাঁড়িয়ে আছে যিকর মানে আল্লাহর স্মরণ, এ ধারণার উপর। কিন্তু যিকরের আরেক অর্থ উপদেশ। সে অর্থে রাসূল শব্দটি সহজেই তার ব্যাখ্যা হয়, কেননা নবী ﷺ গোটা মানবজাতির জন্য উপদেশ। তিনি জানান, তাঁর অনুবাদ এ অর্থের উপরই দাঁড়ানো। তাফসীরকারেরা মতগুলো পাশাপাশি রেখে দিয়েছেন, এ লেখাও তাদের কোনোটিকে বেছে নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Turned Back on the Hearer",
+          "bn": "ভেতরের দিকে ফেরানো সতর্কবাণী"
+        },
+        "p": [
+          {
+            "en": "The verse speaks of towns that defied the command of their Lord and His messengers, and of what Allah has prepared for them. It names no present-day town, nation or community, and it licenses nothing against any living person or people. Its command points the other way, at the believers themselves: so fear Allah. None of the commentaries fetched for this verse attaches a hadith to it, and this article brings none. The parallels Ibn Kathir draws on bringing people out of darkness into light belong to 65:11, and are left there.",
+            "bn": "আয়াতটি বলে সেই জনপদগুলোর কথা, যারা নিজেদের রব ও তাঁর রাসূলদের হুকুম অমান্য করেছিল, আর আল্লাহ তাদের জন্য যা প্রস্তুত রেখেছেন তার কথা। এ আয়াত বর্তমানের কোনো শহর, জাতি বা সম্প্রদায়ের নাম নেয় না। কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে কিছু করার অনুমতিও দেয় না। এর হুকুম বরং উল্টো দিকে, ঈমানদারদের নিজেদের দিকে ফেরানো: অতএব আল্লাহকে ভয় করো। এ আয়াতের জন্য আনা কোনো তাফসীর এর সঙ্গে কোনো হাদীস যুক্ত করেনি, এ লেখাও কোনো হাদীস আনছে না। অন্ধকার থেকে আলোয় বের করে আনার প্রসঙ্গে ইবন কাসীর যেসব আয়াত টানেন, সেগুলো ৬৫:১১-এর, সেখানেই রইল।"
+          },
+          {
+            "en": "What remains is a question about one's own mind. The towns did not lack messengers; 65:8 says they defied them. The believers addressed here have a reminder sent down to them, whether it is read as the Qur'an, as the Messenger, or as both. The verse calls them people of understanding before it gives the command, as if to say that understanding is proved by its answer. A reader can ask which command of Allah in his own house he knows well, and whether that knowing has yet become fear.",
+            "bn": "বাকি থাকে নিজের বুদ্ধি নিয়ে একটি প্রশ্ন। জনপদগুলোর কাছে রাসূলের অভাব ছিল না। ৬৫:৮ আয়াত বলে, তারা রাসূলদের অমান্য করেছিল। এখানে যাদের ডাকা হচ্ছে, তাদের কাছে উপদেশ নাযিল হয়েছে, তা কুরআন হোক, রাসূল হোন, বা দুটোই। হুকুম দেওয়ার আগে আয়াত তাদের বোধসম্পন্ন বলে ডাকে, যেন বলতে চায়, বোধের প্রমাণ মেলে তার সাড়ায়। পাঠক নিজেকে জিজ্ঞেস করতে পারেন: নিজের ঘরে আল্লাহর কোন হুকুমটি আমি ভালো করেই জানি? আর সেই জানা কি এখনো ভয়ে পরিণত হয়েছে?"
+          }
+        ]
+      }
+    ]
+  },
   "65:12": {
     "sections": [
       {
