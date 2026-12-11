@@ -55623,6 +55623,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "You did not make yourself; the One who began you without effort has said He will bring you back, so affirm the return and live as one who expects it.",
     "lessonBn": "আপনি নিজেকে নিজে বানাননি। যিনি অনায়াসে আপনাকে শুরু করেছেন, তিনিই বলেছেন আবার ফিরিয়ে আনবেন। তাই ফিরে আসাকে সত্য বলে মানুন, আর সেই অপেক্ষা নিয়েই বাঁচুন।"
+  },
+  "56:40": {
+    "reflectionEn": "The surah has just described the people of the right, and now it counts them: a company from the earlier peoples, and a company from the later. Earlier in the surah, the later among the foremost were called few. Here, among the people of the right, the later are a company too. Who the earlier and the later are is read in more than one way: past nations and this umma, or the first and the last of this one umma. Either way, the door did not close behind the first generations. The later peoples are named, and that takes in whoever hears the verse today. The verse invites hope and effort, not a tally of who stands above whom.",
+    "reflectionBn": "ডান দিকের দলের বর্ণনা শেষ হতেই সূরা তাদের গুনে দেখায়: পূর্ববর্তীদের মধ্য থেকে এক বড় দল, আর পরবর্তীদের মধ্য থেকেও এক বড় দল। এই সূরারই শুরুর দিকে অগ্রগামীদের বেলায় পরবর্তীদের বলা হয়েছিল অল্প। কিন্তু ডান দিকের দলে পরবর্তীরাও বড় দল। পূর্ববর্তী আর পরবর্তী কারা, তা নিয়ে একাধিক ব্যাখ্যা আছে। কেউ বলেন, আগের উম্মতগুলো আর এই উম্মত। কেউ বলেন, এই একই উম্মতের প্রথম যুগ আর শেষ যুগ। যেভাবেই পড়া হোক, প্রথম প্রজন্মগুলোর পেছনে দরজা বন্ধ হয়ে যায়নি। পরবর্তীদের নাম এসেছে, আর আজ যে আয়াতটি শুনছে, সে-ও তাদের মধ্যে পড়ে। আয়াতটি আশা আর চেষ্টার ডাক দেয়, কে কার উপরে সেই হিসাব কষার নয়।",
+    "pointsEn": [
+      "When I hear that the later peoples have a company among the people of the right, do I take it as a call to work, or as a promise that lets me rest?",
+      "Do I imagine that the best of this religion lies only behind me, with the first generations, and use that to excuse myself from trying?",
+      "When I talk about who will be saved, do I speak with hope for others, or with a quiet pleasure in counting people out?",
+      "What one deed this week would move me towards the company this verse describes?",
+      "Whom have I written off as too late, too far gone or too ordinary to belong to that company?"
+    ],
+    "pointsBn": [
+      "ডান দিকের দলে পরবর্তীদেরও বড় একটা দল থাকবে, এ কথা শুনে আমি কি একে কাজের ডাক হিসেবে নিই, নাকি এমন আশ্বাস ভাবি যা আমাকে বসিয়ে রাখে?",
+      "দ্বীনের সেরা সবকিছু কি শুধু পেছনে, প্রথম প্রজন্মগুলোর কাছে রয়ে গেছে বলে আমি ধরে নিই, আর সেই অজুহাতে চেষ্টা থেকে নিজেকে রেহাই দিই?",
+      "কারা নাজাত পাবে, এ নিয়ে কথা বলার সময় আমার কথায় কি অন্যের জন্য আশা থাকে, নাকি মানুষকে বাদ দিয়ে গোনার এক চাপা আনন্দ?",
+      "এ সপ্তাহে কোন একটি আমল আমাকে এ আয়াতে বর্ণিত দলটির দিকে একটু এগিয়ে দেবে?",
+      "কাকে আমি মনে মনে বাদ দিয়ে রেখেছি, অনেক দেরি হয়ে গেছে, অনেক দূরে সরে গেছে বা নিতান্ত সাধারণ বলে, যেন সে ওই দলের যোগ্য নয়?"
+    ],
+    "lessonEn": "The later peoples are promised a company among the people of the right; hope for yourself and for others, work towards it, and never rank anyone out of it.",
+    "lessonBn": "পরবর্তীদের জন্যও ডান দিকের দলে বড় একটা দলের প্রতিশ্রুতি আছে। নিজের জন্য ও অন্যের জন্য আশা রাখুন, সে পথে আমল করুন, আর কাউকে হিসাব কষে সেখান থেকে বাদ দেবেন না।"
   }
 };
 

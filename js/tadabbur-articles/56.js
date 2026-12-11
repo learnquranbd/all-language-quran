@@ -2979,6 +2979,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "56:40": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Company From the Later",
+          "bn": "পরবর্তীদের থেকেও এক দল"
+        },
+        "p": [
+          {
+            "en": "Wa-thullatun mina l-akhirin: and a company from the later peoples. Three Arabic words close a count that began in the verse before. The surah has described the people of the right, with their shade, water, fruit and companions, and 56:38 closes that description: for the companions of the right. Then 56:39 and this verse say who they are: a company from the earlier peoples, and a company from the later. Ibn Kathir glosses thulla simply as jama'a, a band of people.",
+            "bn": "ওয়া সুল্লাতুম মিনাল আখিরীন: আর পরবর্তীদের মধ্য থেকেও এক দল। আগের আয়াতে যে গণনা শুরু হয়েছিল, আরবি তিনটি শব্দে এখানে তা শেষ হয়। ডান দিকের লোকদের ছায়া, পানি, ফল আর সঙ্গিনীদের বর্ণনা সূরা আগেই দিয়েছে, আর ৫৬:৩৮ সেই বর্ণনা শেষ করেছে এ কথায়: ডান দিকের লোকদের জন্য। এরপর ৫৬:৩৯ আর এই আয়াত বলে দেয় তারা কারা: পূর্ববর্তীদের মধ্য থেকে এক দল, পরবর্তীদের মধ্য থেকেও এক দল। ইবন কাসীর সুল্লা শব্দের অর্থ করেন সোজাসুজি জামাআ, মানে মানুষের একটি দল।"
+          },
+          {
+            "en": "At-Tabari and al-Qurtubi both explain why thulla carries the nominative ending. At-Tabari gives two ways: it begins a new sentence, or the sense is that the people of the right have two companies, a company from the earlier and a company from the later. Al-Qurtubi gives the same pair in his own terms: it stands as the subject of a fresh clause, or a predicate is understood, so that the people of the right have two companies, one from these and one from those.",
+            "bn": "সুল্লা শব্দে পেশ কেন, তাবারী আর কুরতুবী দুজনেই তা ব্যাখ্যা করেন। তাবারী দুটি পথ দেখান। হয় এখান থেকে নতুন বাক্য শুরু, নয়তো অর্থ দাঁড়ায়: ডান দিকের লোকদের দুটি দল, একটি পূর্ববর্তীদের থেকে, অন্যটি পরবর্তীদের থেকে। কুরতুবীও নিজের ভাষায় একই দুটি সম্ভাবনা দেন। শব্দটি দিয়ে নতুন বাক্য শুরু হতে পারে, আবার বাক্যের একটা অংশ উহ্য ধরেও পড়া যায়। তখন অর্থ হয়, ডান দিকের লোকদের দুটি দল: একটি এদের থেকে, একটি ওদের থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Large on Either Side",
+          "bn": "দুই দিকেই অনেক মানুষ"
+        },
+        "p": [
+          {
+            "en": "Al-Muyassar takes 56:39 and 56:40 together and reads them plainly: they are a large company from the earlier and a large company from the later. As-Sa'di says the same with a word for number: this division of the people of the right is a great number from the earlier and a great number from the later. Neither stops to say who the earlier and the later are. For both, size is the point.",
+            "bn": "মুয়াসসার ৫৬:৩৯ ও ৫৬:৪০ একসঙ্গে ধরে সহজ কথায় বলে: তারা পূর্ববর্তীদের মধ্য থেকে বিরাট এক দল, আর পরবর্তীদের মধ্য থেকেও বিরাট এক দল। সা'দী একই কথা বলেন সংখ্যার শব্দে: ডান দিকের লোকদের এই ভাগটি পূর্ববর্তীদের মধ্য থেকে বহু সংখ্যক, পরবর্তীদের মধ্য থেকেও বহু সংখ্যক। পূর্ববর্তী আর পরবর্তী কারা, এ প্রশ্নে তাঁরা কেউই থামেন না। দুজনের কাছেই আসল কথা সংখ্যা।"
+          },
+          {
+            "en": "The pair reads differently against the surah's opening. There, in 56:13 and 56:14, the foremost are a company from the earlier and a few from the later. Ma'arif al-Qur'an notes that among the people of the right the number is large in the earlier and the later alike. What each commentator makes of the contrast among the foremost belongs to 56:13. Here it is enough to see that the word few does not return: in this rank, the later are a company too.",
+            "bn": "সূরার শুরুর অংশের পাশে রাখলে এই জোড়া আয়াত অন্যরকম শোনায়। সেখানে, ৫৬:১৩ ও ৫৬:১৪ আয়াতে, অগ্রগামীরা পূর্ববর্তীদের মধ্য থেকে এক দল, আর পরবর্তীদের মধ্য থেকে অল্প কয়েকজন। মাআরিফুল কুরআন লক্ষ করে, ডান দিকের লোকদের সংখ্যা পূর্ববর্তী ও পরবর্তী উভয়ের মধ্যেই বেশি। অগ্রগামীদের বেলায় এই পার্থক্য নিয়ে কে কী বলেন, সে আলোচনা ৫৬:১৩ আয়াতের। এখানে এটুকু দেখাই যথেষ্ট যে অল্প শব্দটি আর ফিরে আসেনি। এই স্তরে পরবর্তীরাও এক বড় দল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Past Nations, Then This Umma",
+          "bn": "আগের উম্মতগুলো, তারপর এই উম্মত"
+        },
+        "p": [
+          {
+            "en": "The first way of reading takes the earlier to be the nations that went before and the later to be this umma. Al-Qurtubi records it, saying that on the second view the earlier are the past nations and the later are this umma. He also reports al-Wahidi as saying that the people of the Garden are two halves, half from the past nations and half from this umma. On this reading the verse sets one umma beside all the nations before it, a company against a company.",
+            "bn": "প্রথম ব্যাখ্যায় পূর্ববর্তী মানে আগে চলে যাওয়া উম্মতগুলো, আর পরবর্তী মানে এই উম্মত। কুরতুবী এ মত উল্লেখ করে বলেন, দ্বিতীয় মত অনুযায়ী পূর্ববর্তীরা হলো অতীতের উম্মতসমূহ, আর পরবর্তীরা এই উম্মত। তিনি ওয়াহিদীর একটি কথাও জানান: জান্নাতবাসীরা দুই ভাগ, অর্ধেক অতীতের উম্মতগুলো থেকে, অর্ধেক এই উম্মত থেকে। এ ব্যাখ্যায় আয়াতটি একটিমাত্র উম্মতকে আগের সব উম্মতের পাশে দাঁড় করায়, এক দলের মুখোমুখি আরেক দল।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an spells out what follows. If the earlier run from Adam (AS) to the time just before the Prophet ﷺ, and the later are his umma until the Day of Judgment, then the people of the right will be a large party from all the earlier communities combined and a large party from this umma alone. Ma'arif calls that a great honour, since this umma lived a short span and stands beside communities led by a great many prophets. It adds that many from the later leaves room for the later company to be the larger.",
+            "bn": "এর ফল কী দাঁড়ায়, মাআরিফুল কুরআন তা খুলে বলে। পূর্ববর্তী যদি হয় আদম (আঃ) থেকে নবী ﷺ-এর আগমনের ঠিক আগ পর্যন্ত মানুষ, আর পরবর্তী যদি হয় কিয়ামত পর্যন্ত তাঁর উম্মত, তবে ডান দিকের লোকদের এক বড় দল আসবে আগের সব উম্মত মিলিয়ে, আর আরেক বড় দল আসবে শুধু এই উম্মত থেকে। মাআরিফ একে বড় সম্মান বলে। এই উম্মত দুনিয়ায় অল্প সময় পেয়েছে, অথচ তাকে রাখা হয়েছে অগণিত নবীর নেতৃত্বে চলা উম্মতগুলোর পাশে। মাআরিফ আরও বলে, পরবর্তীদের মধ্য থেকে বহু কথাটিতে পরবর্তী দলটি বড় হওয়ার অবকাশও আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Umma, First and Last",
+          "bn": "এক উম্মতের শুরু আর শেষ"
+        },
+        "p": [
+          {
+            "en": "The second way keeps both companies inside this umma. Al-Qurtubi opens his note on the verse with it: a company from the later, from this umma, from its last part. Al-Baghawi's first line names the later company as the believers of this umma, and gives that as the saying of 'Ata' and Muqatil. Further on he reports that a group held both companies to be from this umma, and names them: Abu l-'Aliya, Mujahid, 'Ata' ibn Abi Rabah and ad-Dahhak.",
+            "bn": "দ্বিতীয় ব্যাখ্যা দুটি দলকেই এই উম্মতের ভেতরে রাখে। কুরতুবী এ আয়াতের আলোচনা শুরুই করেন এ কথা দিয়ে: পরবর্তীদের এক দল মানে এই উম্মতের, তার শেষ অংশের লোক। বাগাভীর প্রথম বাক্যে পরবর্তী দলটি হলো এই উম্মতের মুমিনরা, আর তিনি একে আতা ও মুকাতিলের মত বলে জানান। একটু পরে তিনি বলেন, একদল আলেম দুটি দলকেই এই উম্মতের মনে করতেন। তাঁদের নামও তিনি দেন: আবুল আলিয়া, মুজাহিদ, আতা ইবন আবি রাবাহ ও দাহহাক।"
+          },
+          {
+            "en": "Al-Baghawi gives their gloss in full. A company from the earlier means from the foremost of this umma, and a company from the later means from the last of this umma, at the end of time. Ma'arif al-Qur'an draws the consequence for the surah as a whole. On this view the later generations of the umma are not left without any of the foremost, though there will be fewer of them, while the people of the right are many in its early generations and in its later ones alike.",
+            "bn": "বাগাভী তাঁদের ব্যাখ্যা পুরোটাই দেন। পূর্ববর্তীদের এক দল মানে এই উম্মতের অগ্রগামীরা, আর পরবর্তীদের এক দল মানে শেষ যুগে এই উম্মতের শেষের দিকের লোকেরা। পুরো সূরার জন্য এর কী ফল, মাআরিফুল কুরআন তা দেখায়। এ মতে উম্মতের পরের প্রজন্মগুলো অগ্রগামীদের থেকে একেবারে বঞ্চিত হবে না, যদিও তাদের মধ্যে অগ্রগামীর সংখ্যা কম হবে। আর ডান দিকের লোক উম্মতের প্রথম দিকের প্রজন্মে যেমন অনেক, পরের প্রজন্মেও তেমনি অনেক।"
+          },
+          {
+            "en": "Ma'arif supports this with a hadith it gives from al-Bukhari and Muslim through Mu'awiya, on a group of the umma that stays on the truth until the Hour. That wording is not confirmed on a collection page here, so it is not quoted. This article reports both readings as the commentators give them and settles neither. The two verses on the foremost, 56:13 and 56:14, raise the same question of who the earlier and the later are, and the discussion there runs alongside this one.",
+            "bn": "মাআরিফ এ কথার সমর্থনে মুআবিয়া (রাঃ)-এর সূত্রে বুখারী ও মুসলিমের বরাতে একটি হাদীস আনে। বিষয়, উম্মতের একটি দল কিয়ামত পর্যন্ত সত্যের উপর টিকে থাকবে। সে শব্দাবলি এখানে কোনো হাদীস-সংকলনের পাতায় মিলিয়ে দেখা হয়নি, তাই উদ্ধৃত করা হলো না। দুটি ব্যাখ্যাই এ লেখা তাফসীরকারদের বর্ণনামতো জানায়, কোনোটির পক্ষে রায় দেয় না। অগ্রগামীদের দুই আয়াত, ৫৬:১৩ ও ৫৬:১৪, একই প্রশ্ন তোলে: পূর্ববর্তী কারা, পরবর্তী কারা। সেখানকার আলোচনা এর পাশাপাশি চলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Short Report Held Back",
+          "bn": "ছোট এক বর্ণনা, উদ্ধৃতি ছাড়া"
+        },
+        "p": [
+          {
+            "en": "One report sits under the second reading in four commentaries. At-Tabari, al-Qurtubi, al-Baghawi and Ibn Kathir all relay from Ibn 'Abbas a short saying raised to the Prophet ﷺ about which umma the two companies belong to. The chains in at-Tabari, al-Baghawi and Ibn Kathir all run through Aban ibn Abi 'Ayyash, from Sa'id ibn Jubayr; al-Qurtubi gives no chain, and cites it as evidence for reading the later company as this umma's last part. It is not confirmed on a collection page here, so its words are not quoted and nothing is built on it.",
+            "bn": "দ্বিতীয় ব্যাখ্যার নিচে চারটি তাফসীরে একটি বর্ণনা পাওয়া যায়। তাবারী, কুরতুবী, বাগাভী ও ইবন কাসীর সবাই ইবন আব্বাস (রাঃ)-এর সূত্রে নবী ﷺ-এর নামে একটি ছোট উক্তি আনেন। বিষয়, দুটি দল কোন উম্মতের। তাবারী, বাগাভী ও ইবন কাসীরের দেওয়া সব সনদ আবান ইবন আবি আইয়াশ হয়ে সাঈদ ইবন জুবাইর পর্যন্ত যায়। কুরতুবী কোনো সনদ দেননি, তিনি একে প্রমাণ হিসেবে আনেন যে পরবর্তী দলটি এই উম্মতের শেষ অংশ। কোনো হাদীস-সংকলনের পাতায় এটি এখানে মিলিয়ে দেখা হয়নি, তাই এর শব্দাবলি উদ্ধৃত হলো না, আর এর উপর কিছু দাঁড় করানোও হলো না।"
+          },
+          {
+            "en": "At-Tabari introduces it as a report from the Prophet ﷺ by a route he calls sound, sahih, and that is his own judgement of a chain he gives himself. Al-Qurtubi, Ibn Kathir and al-Baghawi give it no grading here. At-Tabari's word is recorded as his and taken no further. The second reading does not hang on this report: al-Baghawi gives it from early commentators by name.",
+            "bn": "তাবারী একে নবী ﷺ থেকে এমন এক সূত্রে আসা বর্ণনা বলে পরিচয় দেন, যাকে তিনি সহীহ বলেন। এটা তাঁর নিজের দেওয়া সনদ সম্পর্কে তাঁর নিজেরই মূল্যায়ন। কুরতুবী, ইবন কাসীর বা বাগাভী এখানে এর কোনো মান বলেননি। তাবারীর কথাটি তাঁর নামেই জানিয়ে রাখা হলো, এর বেশি কিছু নয়। তবে দ্বিতীয় ব্যাখ্যা এই বর্ণনার উপর নির্ভরশীল নয়। বাগাভী তো প্রথম যুগের তাফসীরকারদের নাম ধরে ধরেই তা জানিয়েছেন।"
+          },
+          {
+            "en": "Al-Baghawi also relays, through ath-Tha'labi, a report from 'Urwa ibn Ruwaym that links this verse to 'Umar's grief over 56:13 and 56:14, with this verse said to have come down after it. Al-Baghawi gives no grading, and the words the report raises to the Prophet ﷺ are not confirmed on a collection page, so they are not quoted. It is not treated here as the occasion of revelation. The article follows the verse's place in the text, completing the count begun in 56:39.",
+            "bn": "বাগাভী সা'লাবীর মাধ্যমে উরওয়া ইবন রুওয়াইমের একটি বর্ণনাও আনেন। তাতে ৫৬:১৩ ও ৫৬:১৪ শুনে উমর (রাঃ)-এর দুঃখের কথা আছে, আর বলা হয়েছে এরপর এ আয়াত নাজিল হয়। বাগাভী এর কোনো মান বলেননি। বর্ণনাটি নবী ﷺ-এর নামে যে কথা আনে, তা কোনো হাদীস-সংকলনের পাতায় মিলিয়ে দেখা হয়নি, তাই উদ্ধৃত হলো না। এ লেখা একে আয়াতের শানে নুযূল হিসেবেও ধরছে না। লেখাটি আয়াতের অবস্থান ধরে চলে: ৫৬:৩৯ আয়াতে যে গণনা শুরু, এ আয়াত তা পূর্ণ করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hoping for Half the Garden",
+          "bn": "জান্নাতের অর্ধেকের আশা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir relays from Ibn Abi Hatim, through Qatada, a longer account from 'Abdullah ibn Mas'ud about the prophets and their followers being shown to the Prophet ﷺ, which he sets under this pair of verses. He notes that Ibn Jarir has it from Qatada by two other routes, gives it no grading, and adds that the hadith has many routes in the Sahih collections and elsewhere. Its added wording is not quoted here. Al-Baghawi instead gives part of the story through al-Bukhari's own chain.",
+            "bn": "ইবন কাসীর ইবন আবি হাতিম থেকে কাতাদার সূত্রে আবদুল্লাহ ইবন মাসউদ (রাঃ)-এর একটি দীর্ঘ বর্ণনা আনেন। বিষয়, নবী ﷺ-এর সামনে নবীগণ ও তাঁদের অনুসারীদের পেশ করা। তিনি একে এই জোড়া আয়াতের নিচে রাখেন। তিনি জানান, ইবন জারীর কাতাদা থেকে আরও দুটি সূত্রে এটি এনেছেন। এর কোনো মান তিনি বলেননি, তবে যোগ করেন যে এ হাদীসের সহীহ গ্রন্থসমূহে ও অন্যত্র বহু সূত্র আছে। এর বাড়তি শব্দাবলি এখানে উদ্ধৃত হলো না। বাগাভী বরং কাহিনির একটি অংশ আনেন বুখারীর নিজের সনদে।"
+          },
+          {
+            "en": "Sahih al-Bukhari (6528) has it in these words. Narrated 'Abdullah: While we were in the company of the Prophet (ﷺ) in a tent he said, \"Would it please you to be one fourth of the people of Paradise?\" We said, \"Yes.\" He said, \"Would It please you to be one-third of the people of Paradise?\" We said, \"Yes.\" He said, \"Would it please you to be half of the people of Paradise?\" We said, \"Yes.\"",
+            "bn": "সহীহ বুখারী (6528)-এ বর্ণনাটি এভাবে আছে। আবদুল্লাহ ইবন মাসউদ (রাঃ) বলেন: আমরা নবী ﷺ-এর সঙ্গে একটি তাঁবুতে ছিলাম। তিনি বললেন, \"তোমরা কি জান্নাতবাসীদের এক-চতুর্থাংশ হতে খুশি?\" আমরা বললাম, \"হ্যাঁ।\" তিনি বললেন, \"তোমরা কি জান্নাতবাসীদের এক-তৃতীয়াংশ হতে খুশি?\" আমরা বললাম, \"হ্যাঁ।\" তিনি বললেন, \"তোমরা কি জান্নাতবাসীদের অর্ধেক হতে খুশি?\" আমরা বললাম, \"হ্যাঁ।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "Thereupon he said, \"I hope that you will be one half of the people of Paradise, for none will enter Paradise but a Muslim soul, and you people, in comparison to the people who associate others in worship with Allah, are like a white hair on the skin of a black ox, or a black hair on the skin of a red ox.\" The hope rises step by step, and the reason given is faith, not lineage: the Garden is entered by a Muslim soul.",
+            "bn": "এরপর তিনি বললেন, \"আমি আশা করি তোমরা জান্নাতবাসীদের অর্ধেক হবে। কারণ মুসলিম প্রাণ ছাড়া কেউ জান্নাতে প্রবেশ করবে না। আর শিরককারীদের তুলনায় তোমরা কালো ষাঁড়ের চামড়ায় একটি সাদা লোমের মতো, কিংবা লাল ষাঁড়ের চামড়ায় একটি কালো লোমের মতো।\" (আমাদের অনুবাদ) আশাটা ধাপে ধাপে বাড়ে। আর কারণ হিসেবে আসে ঈমান, বংশ নয়: জান্নাতে প্রবেশ করে মুসলিম প্রাণ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Eighty Rows of the Garden",
+          "bn": "জান্নাতের আশি সারি"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi answers al-Wahidi's two halves with a hadith from Burayda, which he gives from Ibn Majah and at-Tirmidhi. Jami' at-Tirmidhi (2546) has it from Ibn Burayda, from his father, that the Messenger of Allah ﷺ said: \"The people of Paradise are a hundred and twenty rows, eighty of them are from this nation, and forty are from the rest of the nations.\" At-Tirmidhi grades it hasan, and adds that it was also related from Sulayman ibn Burayda straight from the Prophet ﷺ, without his father.",
+            "bn": "ওয়াহিদীর দুই অর্ধেকের কথার জবাবে কুরতুবী বুরাইদা (রাঃ)-এর একটি হাদীস আনেন, ইবন মাজাহ ও তিরমিযীর বরাতে। জামি' তিরমিযী (2546)-এ ইবন বুরাইদা তাঁর পিতা থেকে বর্ণনা করেন, আল্লাহর রাসূল ﷺ বলেছেন: \"জান্নাতবাসীরা একশো বিশ সারি। তার আশিটি এই উম্মতের, আর চল্লিশটি বাকি সব উম্মতের।\" (আমাদের অনুবাদ) তিরমিযী একে হাসান বলেন। তিনি আরও জানান, হাদীসটি সুলাইমান ইবন বুরাইদা থেকে সরাসরি নবী ﷺ পর্যন্তও বর্ণিত হয়েছে, মাঝে তাঁর পিতার নাম ছাড়া।"
+          },
+          {
+            "en": "Sunan Ibn Majah (4289) has the same report in the same Arabic words, from Sulayman ibn Burayda, from his father, and Ibn Majah gives no grading. On this hadith al-Qurtubi rests his rejection of al-Wahidi's halves. The hope of half in the tent and the count of eighty rows here stand side by side in the sources. No commentary fetched for this verse reconciles the two, so the article leaves them as they stand.",
+            "bn": "সুনান ইবন মাজাহ (4289)-এ হুবহু একই আরবি শব্দে বর্ণনাটি আছে সুলাইমান ইবন বুরাইদা থেকে, তাঁর পিতার সূত্রে। ইবন মাজাহ এর কোনো মান বলেননি। কুরতুবী এই হাদীসের উপর ভর করেই ওয়াহিদীর দুই অর্ধেকের কথা নাকচ করেন। তাঁবুর হাদীসে অর্ধেকের আশা, আর এখানে আশি সারির হিসাব, দুটি উৎসে পাশাপাশি আছে। এ আয়াতের জন্য দেখা কোনো তাফসীর দুটির মধ্যে সমন্বয় করেনি, তাই এ লেখাও সেগুলো যেমন আছে তেমনই রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seventy Thousand, No Reckoning",
+          "bn": "হিসাবহীন সত্তর হাজার"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi also sets under this verse the hadith of the nations shown to the Prophet ﷺ, through al-Bukhari's chain from Ibn 'Abbas, and Sahih al-Bukhari (5752) carries it. Prophets passed with one man, with two, with a small group, or with no one. A great crowd covering the horizon was Musa (AS) and his people. Then the Prophet ﷺ was told to look this way and that, saw crowds covering the horizon, and was told these were his followers, with seventy thousand among them entering Paradise without reckoning.",
+            "bn": "বাগাভী এ আয়াতের নিচে আরেকটি হাদীস রাখেন, বুখারীর সনদে ইবন আব্বাস (রাঃ) থেকে: নবী ﷺ-এর সামনে উম্মতগুলোকে পেশ করার হাদীস। সহীহ বুখারী (5752)-এ তা আছে। কোনো নবী যাচ্ছিলেন একজনকে সঙ্গে নিয়ে, কেউ দুজনকে নিয়ে, কেউ ছোট একটি দল নিয়ে, আর কারও সঙ্গে কেউ নেই। দিগন্ত ঢেকে দেওয়া এক বিশাল জনতা ছিল মূসা (আঃ) ও তাঁর কওম। তারপর নবী ﷺ-কে এদিক-ওদিক তাকাতে বলা হলো। তিনি দিগন্ত-ঢাকা জনতা দেখলেন। বলা হলো, এরা আপনার উম্মত, আর এদের সঙ্গে সত্তর হাজার বিনা হিসাবে জান্নাতে যাবে।"
+          },
+          {
+            "en": "The Companions talked over who those seventy thousand might be, and some guessed their own children, since they themselves had been born in the days of shirk. The Prophet ﷺ described them instead: they do not draw evil omens, are not treated by branding, do not treat with ruqya, and put their trust in their Lord. 'Ukkasha ibn Mihsan asked whether he was one of them and was told yes; when another man asked, the reply was that 'Ukkasha had gone ahead of him. No ruling on ruqya or cautery is drawn from it here.",
+            "bn": "সত্তর হাজার কারা, সাহাবীরা তা নিয়ে আলাপ করলেন। কেউ কেউ বললেন, তাঁরা নিজেরা তো শিরকের যুগে জন্মেছেন, তাই ওরা হয়তো তাঁদের সন্তানেরা। নবী ﷺ বরং তাদের পরিচয় দিলেন: তারা অশুভ লক্ষণ মানে না, দাগ দিয়ে চিকিৎসা নেয় না, ঝাড়ফুঁক করায় না, আর তাদের রবের উপর ভরসা রাখে। উক্কাশা ইবন মিহসান (রাঃ) জিজ্ঞেস করলেন, তিনি কি তাদের একজন। উত্তর এল, হ্যাঁ। আরেকজন একই প্রশ্ন করলে বলা হলো, উক্কাশা তোমার আগে চলে গেছে। ঝাড়ফুঁক বা দাগ দেওয়ার কোনো ফিকহি বিধান এ লেখা হাদীসটি থেকে টানছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hope That Ranks No One",
+          "bn": "যে আশা কাউকে ছোট করে না"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse sorts the people of the right into the earlier and the later, and the hadiths speak of nations and their shares of the Garden. They describe what the text describes, the reward of faith in the next life. They license nothing against any living person or community, and they give no ground for ranking nations or peoples so as to belittle anyone. The tent hadith itself names the measure: none enters but a Muslim soul, so faith decides the place, not birth.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি ডান দিকের লোকদের পূর্ববর্তী ও পরবর্তী দুই দলে ভাগ করে দেখায়, আর হাদীসগুলো বলে জান্নাতে বিভিন্ন উম্মতের অংশের কথা। এগুলো কেবল তা-ই বর্ণনা করে, যা পাঠে আছে: আখিরাতে ঈমানের প্রতিদান। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এগুলো কিছুরই অনুমতি দেয় না। কোনো জাতি বা গোষ্ঠীকে ছোট করে দেখানোর মতো ক্রমতালিকা বানানোরও কোনো ভিত্তি দেয় না। তাঁবুর হাদীস নিজেই মাপকাঠি বলে দেয়: মুসলিম প্রাণ ছাড়া কেউ প্রবেশ করবে না। জায়গা ঠিক করে ঈমান, জন্ম নয়।"
+          },
+          {
+            "en": "What the verse leaves the reader is hope with work attached. The later peoples are named, and on either reading those who hear the verse now are among them. The first generations did not use up the Garden's places, and the door stayed open after them. The fitting answer is what the Companions gave in the tent, a glad yes to a promised share, followed by the trust in their Lord by which the seventy thousand were described.",
+            "bn": "পাঠকের হাতে আয়াতটি রেখে যায় আশা, আর সেই আশার সঙ্গে বাঁধা আমল। পরবর্তীদের নাম এসেছে, আর যেভাবেই পড়া হোক, আজ যারা আয়াতটি শুনছে তারা তাদের মধ্যেই পড়ে। প্রথম প্রজন্মগুলো জান্নাতের সব জায়গা নিয়ে যায়নি, তাদের পরেও দরজা খোলা রয়ে গেছে। মানানসই জবাব সেটাই, যা সাহাবীরা তাঁবুতে দিয়েছিলেন: প্রতিশ্রুত অংশের কথায় খুশি মনে হ্যাঁ বলা। তারপর রবের উপর সেই ভরসা, যা দিয়ে সত্তর হাজারের পরিচয় দেওয়া হয়েছে।"
+          }
+        ]
+      }
+    ]
+  },
   "56:41": {
     "sections": [
       {
