@@ -6091,6 +6091,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "56:81": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Oath, a Question",
+          "bn": "শপথের পরে এক প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "A-fa-bi-hadha al-hadithi antum mudhinun: is it then this discourse that you treat with idhan? The verse arrives at the end of a long build-up. Allah swears by the setting of the stars in 56:75, calls the oath great, and states what it is sworn upon: a noble Qur'an, in a guarded Book, touched only by the purified, a revelation from the Lord of the worlds. Having said what the Qur'an is, the passage now turns to the people who hear it and asks what they are doing with it.",
+            "bn": "আফাবিহাযাল হাদীসি আনতুম মুদহিনূন: তবে কি এই বাণীর ব্যাপারেই তোমরা ইদহান করছ? আয়াতটি আসে দীর্ঘ এক প্রস্তুতির শেষে। ৫৬:৭৫ আয়াতে আল্লাহ তারকার অস্তাচলের শপথ করেন, বলেন এ শপথ বড় শপথ, তারপর জানান কিসের উপর শপথ: সম্মানিত কুরআন, সুরক্ষিত কিতাবে রাখা, পবিত্ররা ছাড়া কেউ তা স্পর্শ করে না, জগৎসমূহের রবের কাছ থেকে নাযিল। কুরআন কী, সেটা বলা শেষ। এবার কথা ঘুরে যায় শ্রোতাদের দিকে। প্রশ্ন ওঠে, এই কুরআন নিয়ে তোমরা করছটা কী?"
+          },
+          {
+            "en": "Al-hadith, the discourse, is the Qur'an itself. Al-Qurtubi and al-Baghawi both gloss it that way in so many words, and the Muyassar simply writes 'this Qur'an' in its place. At-Tabari fills out the pointing word hadha: this Qur'an whose news I have given you, and whose matter I have related to you, O people. In the Arabic, bi-hadha al-hadith comes before antum, you, so the question opens on the thing being treated before it names those who are treating it.",
+            "bn": "আল-হাদীস, অর্থাৎ বাণী, এখানে খোদ কুরআন। কুরতুবী ও বাগাভী দুজনেই সরাসরি এ অর্থ লিখেছেন, আর মুয়াসসার শব্দটির জায়গায় বসিয়ে দিয়েছে 'এই কুরআন'। তাবারী ইঙ্গিতবাচক হাযা শব্দটি খুলে বলেন: হে মানুষ, এই কুরআন, যার খবর আমি তোমাদের দিয়েছি, যার বিষয় তোমাদের কাছে বর্ণনা করেছি। আরবিতে বিহাযাল হাদীস এসেছে আনতুম, অর্থাৎ তোমরা, শব্দের আগে। তাই প্রশ্নটা শুরু হয় কোন জিনিস নিয়ে কথা, সেখান থেকে, কারা করছে সেটা আসে পরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Oil on a Smooth Surface",
+          "bn": "পিছল তেলের ছবি"
+        },
+        "p": [
+          {
+            "en": "Mudhinun is the plural of mudhin, the active participle of idhan. Ma'arif al-Qur'an explains that idhan literally means to apply or rub oil on the body. Oil relaxes the muscles and makes the limbs soft and supple, and by extension the word came to mean showing flexibility and softness on occasions where they do not belong. From there, Ma'arif says, it is used in the sense of hypocrisy. The picture underneath is a surface made easy to slide across, so that nothing catches on it.",
+            "bn": "মুদহিনূন শব্দটি মুদহিনের বহুবচন, আর মুদহিন হলো ইদহান ক্রিয়ার কর্তাবাচক রূপ। মাআরিফুল কুরআন বলে, ইদহানের আক্ষরিক অর্থ শরীরে তেল মাখা বা ঘষা। তেল মাখলে পেশি ঢিলে হয়, অঙ্গপ্রত্যঙ্গ নরম ও নমনীয় হয়ে যায়। সেখান থেকে শব্দটির অর্থ বিস্তৃত হয়েছে এমন জায়গায় নমনীয়তা আর কোমলতা দেখানোয়, যেখানে তা মানায় না। মাআরিফের ভাষায়, এভাবেই শব্দটি মুনাফিকির অর্থে ব্যবহৃত হয়। ভেতরের ছবিটা হলো এমন এক তল, যার উপর দিয়ে সব পিছলে যায়, কিছুই আটকায় না।"
+          },
+          {
+            "en": "Al-Qurtubi defines the mudhin as a man whose outward is contrary to his inward, as though he were likened to oil in the smoothness of his outside. Al-Baghawi puts mudhin and mudahin together and says both mean the liar and the hypocrite. The word, he explains, comes from idhan, which is to run inwardly on a course contrary to the outward. That is its origin, he says; then the denier came to be called mudhin as well, even when he declares his denial and his disbelief openly.",
+            "bn": "কুরতুবীর সংজ্ঞায় মুদহিন সেই ব্যক্তি, যার বাইরেরটা ভেতরের উল্টো। বাইরের মসৃণতার কারণে তাকে যেন তেলের সঙ্গে তুলনা করা হয়েছে। বাগাভী মুদহিন আর মুদাহিন শব্দ দুটি একসঙ্গে এনে বলেন, দুটোরই অর্থ মিথ্যাবাদী ও মুনাফিক। তাঁর ব্যাখ্যায় শব্দটি এসেছে ইদহান থেকে, যার মানে ভেতরে ভেতরে বাইরের উল্টো পথে চলা। এটাই মূল অর্থ, তিনি বলেন। পরে অস্বীকারকারীকেও মুদহিন বলা হতে লাগল, এমনকি সে যদি খোলাখুলি অস্বীকার আর কুফর ঘোষণা করে, তবুও।"
+          },
+          {
+            "en": "Al-Qurtubi adds a note on the verb itself. Adhana, the form behind mudhin, and dahana, the form behind mudahana, are one in meaning, he says. He then reports a group who separate them: dahantu, they said, means I covered something over, while adhantu means I cheated. Either way the word lives near concealment. What is shown is softer and smoother than what is held, and the gap between them is the heart of the image.",
+            "bn": "কুরতুবী ক্রিয়াপদটি নিয়েও একটি কথা যোগ করেন। মুদহিনের মূলে যে আদহানা, আর মুদাহানার মূলে যে দাহানা, দুটোর অর্থ এক, তিনি বলেন। তারপর এক দলের মত আনেন, যারা দুটোকে আলাদা করেছেন। তাদের মতে দাহানতু মানে আমি কোনো কিছু ঢেকে রাখলাম, আর আদহানতু মানে আমি প্রতারণা করলাম। যেভাবেই ধরি, শব্দটির বাস লুকানোর কাছাকাছি। যা দেখানো হয় তা নরম ও মসৃণ, যা ধরে রাখা হয় তা অন্য কিছু। এই দুইয়ের ফাঁকটাই ছবিটির প্রাণ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Deniers Who Withhold Assent",
+          "bn": "মিথ্যা বলা, সত্য না মানা"
+        },
+        "p": [
+          {
+            "en": "The first reading takes mudhinun as plain denial. At-Tabari reports it from Ibn 'Abbas (RA) through a family chain of narrators: mukadhdhibuna ghayru musaddiqin, deniers, not affirming it as true. Ibn Kathir gives the same words as reported by al-'Awfi from Ibn 'Abbas, and adds that ad-Dahhak, Abu Hazra and as-Suddi said the same. At-Tabari also gives ad-Dahhak's own gloss, through a chain to 'Ubayd who heard him, and it is a single word: mukadhdhibun, deniers.",
+            "bn": "প্রথম ব্যাখ্যায় মুদহিনূন মানে সোজাসুজি অস্বীকারকারী। তাবারী এটি ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন একটি পারিবারিক সনদে: মুকাযযিবূনা গাইরু মুসাদ্দিকীন, অর্থাৎ মিথ্যা বলছে, সত্য বলে মানছে না। ইবন কাসীর একই কথা আনেন আউফীর সূত্রে ইবন আব্বাস থেকে, আর যোগ করেন যে দাহহাক, আবু হাযরা ও সুদ্দীও এমনটাই বলেছেন। তাবারী দাহহাকের নিজের ব্যাখ্যাও দেন, উবাইদের সূত্রে, যিনি তাঁর মুখ থেকে শুনেছেন। সেটি একটিমাত্র শব্দ: মুকাযযিবূন, মিথ্যারোপকারী।"
+          },
+          {
+            "en": "Al-Qurtubi gives the same gloss, mukadhdhibun, from Ibn 'Abbas, 'Ata' and others, and al-Baghawi gives it from Ibn 'Abbas. The Muyassar folds this reading into its paraphrase and names the addressees: is it this Qur'an, O mushrikun, that you deny? Heard this way, the question is a reproach to people who have just heard the Qur'an described as noble, guarded and sent down from the Lord of the worlds, and who still call it false.",
+            "bn": "কুরতুবীও একই ব্যাখ্যা দেন, মুকাযযিবূন, ইবন আব্বাস, আতা ও অন্যদের সূত্রে। বাগাভীও এটি আনেন ইবন আব্বাস থেকে। মুয়াসসার এই অর্থটি নিজের ভাষ্যে মিশিয়ে নিয়েছে, সঙ্গে সম্বোধিতদের নামও বলেছে: হে মুশরিকরা, এই কুরআনকেই কি তোমরা মিথ্যা বলছ? এভাবে শুনলে প্রশ্নটা এক তিরস্কার। কুরআন সম্মানিত, সুরক্ষিত, জগৎসমূহের রবের কাছ থেকে নাযিল, এ কথা এইমাত্র শোনার পরও যারা একে মিথ্যা বলে, তিরস্কার তাদের প্রতি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Siding With Those Who Deny",
+          "bn": "অস্বীকারকারীদের দলে ভেড়া"
+        },
+        "p": [
+          {
+            "en": "A second reading comes from Mujahid, reported by at-Tabari through two chains that meet at Ibn Abi Najih: turiduna an tumali'uhum fihi wa-tarkanu ilayhim, you want to make common cause with them over it, and to lean on them. Ibn Kathir's Arabic quotes the same words. The abridged English Ibn Kathir renders this line in a way the Arabic does not support, so the Arabic is followed here. Al-Qurtubi gives Mujahid's sense in a shorter form: mumali'una al-kuffar 'ala al-kufri bihi, siding with the disbelievers in disbelieving in it.",
+            "bn": "দ্বিতীয় ব্যাখ্যা মুজাহিদের। তাবারী এটি আনেন দুটি সনদে, যা গিয়ে মিলেছে ইবন আবী নাজীহের কাছে: তুরীদূনা আন তুমালিঊহুম ফীহি ওয়া তারকানূ ইলাইহিম, অর্থাৎ তোমরা চাও এ ব্যাপারে তাদের সঙ্গে হাত মেলাতে আর তাদের উপর ভরসা করে ঝুঁকে পড়তে। ইবন কাসীরের আরবি পাঠেও হুবহু একই কথা। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ বাক্যটির যে অনুবাদ করেছে, আরবি তা সমর্থন করে না, তাই এখানে আরবিটাই অনুসরণ করা হলো। কুরতুবী মুজাহিদের কথাটা আরও ছোট করে বলেন: কাফিরদের সঙ্গে মিলে কুরআনের প্রতি কুফরে সায় দেওয়া।"
+          },
+          {
+            "en": "At-Tabari makes this sense his own. Before citing anyone, he paraphrases the verse in his own voice: is it this Qur'an, O people, that you soften your speech towards those who deny it, siding with them in denying it and disbelieving in it? Only then does he note that the people of interpretation differed. Some, he says, said as he has said, and he gives Mujahid. Others said the meaning is: is it this discourse that you deny? He lays out the second view with its chains and does not dismiss it; he simply opens with the first.",
+            "bn": "তাবারী এই অর্থটিকেই নিজের করে নেন। কারও উদ্ধৃতি দেওয়ার আগেই তিনি নিজের ভাষায় আয়াতটির ভাষ্য দেন: হে মানুষ, এই কুরআনকে যারা মিথ্যা বলে, তোমরা কি তাদের সঙ্গে কথা নরম করছ, তাদের সঙ্গে মিলে এর প্রতি মিথ্যারোপ আর কুফরে সায় দিচ্ছ? এরপর তিনি জানান যে তাফসীরকারদের মধ্যে মতভেদ আছে। কেউ কেউ তাঁর মতোই বলেছেন, আর সেখানে তিনি মুজাহিদকে আনেন। অন্যরা বলেছেন, অর্থ হলো: এই বাণীকেই কি তোমরা মিথ্যা বলছ? দ্বিতীয় মতটিও তিনি সনদসহ পেশ করেন, বাতিল করেন না। শুধু শুরুটা করেন প্রথমটি দিয়ে।"
+          },
+          {
+            "en": "The two readings place the fault in different people. On the first, the mudhin is the man who calls the Qur'an false. On the second, he may never call it false at all. He softens it, keeps quiet about it, and stays on good terms with those who reject it, leaning on them rather than on what he has heard. At-Tabari's phrase talinuna al-qawl, you make your speech soft, keeps the image of oil close to the surface: the speech is smoothed so that it gives no offence to the people he wishes to please.",
+            "bn": "দুই ব্যাখ্যায় দোষটা পড়ে দুই ধরনের মানুষের উপর। প্রথমটিতে মুদহিন সে, যে কুরআনকে মিথ্যা বলে। দ্বিতীয়টিতে সে হয়তো কখনো মিথ্যা বলেই না। সে কুরআনকে নরম করে আনে, এ নিয়ে চুপ থাকে, আর যারা একে প্রত্যাখ্যান করে তাদের সঙ্গে সম্পর্ক ঠিক রাখে। যা শুনেছে তার উপর নয়, ভরসা রাখে তাদের উপর। তাবারীর বাক্যাংশ তুলীনূনাল কাওল, অর্থাৎ তোমরা কথা নরম করছ, তেলের ছবিটা চোখের সামনেই রাখে। কথা মসৃণ করা হয়, যাতে যাদের সে খুশি রাখতে চায় তাদের গায়ে না লাগে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Disbelief, Evasion and Excuses",
+          "bn": "কুফর, মুখ ফেরানো, অজুহাত"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records a third gloss from Muqatil ibn Sulayman and Qatada: mudhinun means kafirun, disbelievers. Al-Baghawi gives the same word from Muqatil ibn Hayyan. Two different men named Muqatil appear here, one in each book, and each is reported as his book has him. Both commentators also set beside the verse the nearest parallel in wording, 68:9, where the same root appears twice: wadduw law tudhinu fa-yudhinun, they wish that you would compromise, so that they would compromise. They cite it and leave it there.",
+            "bn": "কুরতুবী তৃতীয় একটি ব্যাখ্যা আনেন মুকাতিল ইবন সুলাইমান ও কাতাদা থেকে: মুদহিনূন মানে কাফিরূন, কাফির। বাগাভী একই শব্দ আনেন মুকাতিল ইবন হাইয়ান থেকে। এখানে মুকাতিল নামের দুজন আলাদা মানুষ, দুই কিতাবে দুজন, আর প্রত্যেককে তাঁর কিতাব যেভাবে নাম দিয়েছে সেভাবেই উল্লেখ করা হলো। দুই মুফাসসিরই আয়াতটির পাশে রাখেন শব্দের দিক থেকে সবচেয়ে কাছের নজির, ৬৮:৯, যেখানে একই ধাতু দুবার এসেছে: ওয়াদ্দূ লাও তুদহিনু ফায়ুদহিনূন, তারা চায় আপনি নমনীয় হলে তারাও নমনীয় হবে। তাঁরা আয়াতটি উল্লেখ করেই থেমে যান।"
+          },
+          {
+            "en": "Al-Qurtubi then widens the range. From ad-Dahhak he gives mu'ridun, those who turn away, while at-Tabari and Ibn Kathir carry ad-Dahhak's gloss as deniers; both reports stand, each in its book. Ibn Kaysan defines the mudhin as a man who does not grasp what Allah's right over him is, and pushes it away with excuses. And some linguists, al-Qurtubi says, took mudhinun to mean those who abandon firm resolve in accepting the Qur'an: people who hold back from a decided acceptance, keeping the matter loose.",
+            "bn": "এরপর কুরতুবী পরিসর আরও বাড়ান। দাহহাক থেকে তিনি আনেন মুরিদূন, অর্থাৎ যারা মুখ ফিরিয়ে নেয়। অথচ তাবারী ও ইবন কাসীরে দাহহাকের ব্যাখ্যা এসেছে মিথ্যারোপকারী হিসেবে। দুটো বর্ণনাই যার যার কিতাবে টিকে আছে। ইবন কাইসানের সংজ্ঞায় মুদহিন সে, যে বোঝে না তার উপর আল্লাহর হক কী, আর নানা অজুহাতে তা ঠেলে সরিয়ে দেয়। আর কুরতুবী বলেন, কিছু ভাষাবিদ মুদহিনূনের অর্থ করেছেন কুরআন গ্রহণের ব্যাপারে দৃঢ় সিদ্ধান্ত ছেড়ে দেওয়া লোক। তারা পাকাপাকি মেনে নেওয়া থেকে পিছিয়ে থাকে, ব্যাপারটা ঝুলিয়ে রাখে।"
+          },
+          {
+            "en": "Al-Mu'arrij, also quoted by al-Qurtubi, describes the mudhin as the hypocrite or the disbeliever who softens his side to hide his disbelief. Idhan and mudahana, he says, mean denial, disbelief and hypocrisy; their root is softness, and keeping hidden the opposite of what one shows. He cites the poet Abu Qays ibn al-Aslat: 'Resolve and strength are better than idhan, than faltering and fretful alarm' (our translation).",
+            "bn": "কুরতুবী মুআররিজের কথাও আনেন। তাঁর বর্ণনায় মুদহিন হলো সেই মুনাফিক বা কাফির, যে নিজের কুফর লুকাতে আচরণে নরম ভাব দেখায়। ইদহান ও মুদাহানার অর্থ, তিনি বলেন, মিথ্যারোপ, কুফর আর মুনাফিকি। এর মূল কোমলতা, আর যা দেখানো হয় তার উল্টোটা গোপনে রাখা। তিনি কবি আবু কায়স ইবনুল আসলাতের একটি পঙ্‌ক্তি উদ্ধৃত করেন: 'দৃঢ়তা আর শক্তি ইদহানের চেয়ে উত্তম, তোতলানো আর অস্থির ভয়ের চেয়েও' (আমাদের অনুবাদ)।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Image, Several Edges",
+          "bn": "এক ছবি, কয়েকটি ধার"
+        },
+        "p": [
+          {
+            "en": "These glosses do not sit far apart, and al-Baghawi has already given the reason. The word began with a gap between inside and outside, and was then carried over to the open denier as well. Al-Qurtubi's definition and al-Mu'arrij's description both keep the gap in view: a smooth surface laid over something else. Read together, denial, disbelief, turning away, siding with deniers and failing to decide each take hold of a different edge of the same image, the person who will not let the Qur'an grip him.",
+            "bn": "এই ব্যাখ্যাগুলো একটা থেকে আরেকটা খুব দূরে নয়, আর কারণটা বাগাভী আগেই বলে দিয়েছেন। শব্দটির শুরু ভেতর আর বাইরের ফাঁক থেকে। পরে তা খোলাখুলি অস্বীকারকারীর বেলাতেও চলে এসেছে। কুরতুবীর সংজ্ঞা আর মুআররিজের বর্ণনা, দুটোতেই ফাঁকটা চোখে থাকে: মসৃণ এক আবরণ, যার নিচে অন্য কিছু। পাশাপাশি পড়লে দেখা যায়, অস্বীকার, কুফর, মুখ ফেরানো, অস্বীকারকারীদের দলে ভেড়া, সিদ্ধান্ত নিতে না পারা, প্রত্যেকটি একই ছবির আলাদা আলাদা ধার ধরে আছে। ছবিটা এমন মানুষের, যে কুরআনকে নিজের উপর পেয়ে বসতে দেয় না।"
+          },
+          {
+            "en": "Yet a real difference remains, and the books that report it keep it. Ibn 'Abbas (RA), ad-Dahhak, Abu Hazra and as-Suddi, as Ibn Kathir relays them, read the verse as about denial, and so does the Muyassar. Mujahid reads it as about siding with the deniers and leaning on them, and at-Tabari opens with that sense in his own paraphrase. Neither side is set aside by the commentators who report it, and this article does not choose between them. A reader can hear the verse both ways and ask which describes his own case.",
+            "bn": "তবু একটা সত্যিকারের মতভেদ থেকে যায়, আর যেসব কিতাব তা বর্ণনা করে সেগুলো মতভেদটা রেখে দেয়। ইবন কাসীরের বর্ণনা অনুযায়ী ইবন আব্বাস (রাঃ), দাহহাক, আবু হাযরা ও সুদ্দী আয়াতটিকে অস্বীকারের কথা হিসেবে পড়েছেন, মুয়াসসারও তাই। মুজাহিদ পড়েছেন অস্বীকারকারীদের সঙ্গে হাত মেলানো আর তাদের উপর ঝুঁকে পড়ার কথা হিসেবে, আর তাবারী নিজের ভাষ্য শুরুই করেছেন এই অর্থ দিয়ে। যে তাফসীরকারেরা এসব বর্ণনা করেন, তাঁরা কোনো পক্ষকে বাদ দেননি। এ লেখাও কোনো একটিকে বেছে নিচ্ছে না। পাঠক দুই অর্থেই আয়াতটি শুনতে পারেন, তারপর নিজেকে জিজ্ঞেস করতে পারেন, কোনটা আমার অবস্থার সঙ্গে মেলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Proclaimed, Never Smuggled",
+          "bn": "ঘোষণা করার জিনিস, লুকানোর নয়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di reads the verse from the side of a duty. Among the things required of people, he writes, is that they stand up for the Qur'an, announce it, call to it and proclaim it openly, and this is why Allah says: is it this discourse you treat with idhan? He glosses: is it with this mighty Book and wise Reminder that you dissemble, that you hide and obscure, out of fear of people, of their shame and of their tongues? That, he says, is not fitting and does not befit it.",
+            "bn": "সা'দী আয়াতটি পড়েন একটি দায়িত্বের দিক থেকে। তিনি লেখেন, মানুষের উপর যা করা আবশ্যক তার একটি হলো কুরআনের পক্ষে দাঁড়ানো, তা প্রকাশ করা, তার দিকে ডাকা, খোলাখুলি তা ঘোষণা করা। এ কারণেই আল্লাহ বলেন: এই বাণীর ব্যাপারেই কি তোমরা ইদহান করছ? তাঁর ব্যাখ্যায় প্রশ্নটা দাঁড়ায় এমন: এই মহান কিতাব আর প্রজ্ঞাময় উপদেশের ব্যাপারেই কি তোমরা লুকোচুরি করছ, আড়াল করছ, ঘোলাটে করে রাখছ? মানুষের ভয়ে, তাদের দেওয়া লজ্জার ভয়ে, তাদের জিভের ভয়ে? এটা উচিত নয়, তিনি বলেন, কুরআনের সঙ্গে এটা মানায়ও না।"
+          },
+          {
+            "en": "He then draws a line. Dissembling, he says, may suit a report whose owner is not sure of it. The noble Qur'an is the truth: no one contends by it against an opponent without prevailing, and no one presses forward with it without rising above the rest. It is not something to dissemble with or to hide; it is to be proclaimed and announced. His argument turns on certainty. A person hedges over what he doubts, and has no reason to hedge over what he knows to be true.",
+            "bn": "এরপর তিনি একটা সীমারেখা টানেন। লুকোচুরি হয়তো চলে এমন খবরের বেলায়, যার বাহক নিজেই সেটার উপর আস্থা রাখে না। কিন্তু সম্মানিত কুরআন সত্য। এ দিয়ে কেউ কোনো প্রতিপক্ষের মোকাবিলা করলে জিতেই যায়, এ নিয়ে কেউ এগিয়ে গেলে সবার উপরেই থাকে। তাই এ নিয়ে লুকোচুরি চলে না, একে আড়ালও করা যায় না। একে ঘোষণা করতে হয়, প্রকাশ্যে বলতে হয়। তাঁর যুক্তির ভিত্তি নিশ্চয়তা। যে কথায় মানুষের সন্দেহ আছে, সেখানে সে রেখে-ঢেকে বলে। যা সে সত্য বলে জানে, তা রেখে-ঢেকে বলার কোনো কারণ তার নেই।"
+          },
+          {
+            "en": "Read this way, the verse becomes a question about courage. As-Sa'di names three pressures: fear of people, fear of their shame, fear of their tongues. Each is ordinary, and each can make a believer quiet about the Qur'an where speaking of it would be natural. His answer is to remember what the Qur'an is, which is exactly what the oath before this verse has just set out. The courage he asks for is drawn from knowing what one holds, not from a wish to quarrel.",
+            "bn": "এভাবে পড়লে আয়াতটি হয়ে ওঠে সাহসের প্রশ্ন। সা'দী তিনটি চাপের কথা বলেন: মানুষের ভয়, তাদের দেওয়া লজ্জার ভয়, তাদের জিভের ভয়। প্রত্যেকটিই খুব সাধারণ। আর প্রত্যেকটিই একজন মুমিনকে এমন জায়গায় কুরআন নিয়ে চুপ করিয়ে দিতে পারে, যেখানে এর কথা বলাটাই স্বাভাবিক ছিল। তাঁর জবাব হলো মনে রাখা, কুরআন কী। আয়াতের আগের শপথ ঠিক সেটাই এইমাত্র তুলে ধরেছে। যে সাহস তিনি চান, তা আসে নিজের হাতে কী আছে সেটা জানা থেকে। ঝগড়া বাধানোর ইচ্ছার সঙ্গে এর কোনো সম্পর্ক নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Stance Named, No One Labelled",
+          "bn": "অবস্থানের কথা, কারও গায়ে তকমা নয়"
+        },
+        "p": [
+          {
+            "en": "Who is being asked? Al-Baghawi names the people of Makka; the Muyassar says the mushrikun; at-Tabari says simply, O people. The verse describes a stance towards the Qur'an taken by those it first addressed. It gives no one a licence to label any living person or community mudhin, to read hypocrisy into another's heart, or to treat someone's silence as proof of denial. The commentaries fetched for this verse attach no sound hadith to it, and none is used here.",
+            "bn": "প্রশ্নটা কাকে করা হচ্ছে? বাগাভী বলেন মক্কার লোকদের, মুয়াসসার বলে মুশরিকদের, আর তাবারী বলেন শুধু, হে মানুষ। আয়াতটি বর্ণনা করে কুরআনের প্রতি এক অবস্থান, যা নিয়েছিল এর প্রথম শ্রোতারা। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়কে মুদহিন বলে দাগিয়ে দেওয়ার অনুমতি এ আয়াত কাউকে দেয় না। অন্যের অন্তরে মুনাফিকি খুঁজে বের করার, বা কারও নীরবতাকে অস্বীকারের প্রমাণ ধরে নেওয়ারও অনুমতি দেয় না। এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি, তাই এখানে কোনো হাদীস আনা হয়নি।"
+          },
+          {
+            "en": "The question does not end at the verse's close. The next verse, 56:82, carries it on, speaking of those who make their denial their provision; the narrations the commentators bring there belong to that verse and are left for it. After that the passage returns to the hour of death, from 56:83 to 56:87, asking whether those who deny can bring back a soul that has reached the throat.",
+            "bn": "আয়াত শেষ হলেও প্রশ্নটা শেষ হয় না। পরের আয়াত ৫৬:৮২ একে এগিয়ে নেয়, সেখানে কথা তাদের নিয়ে, যারা মিথ্যারোপকেই নিজেদের রিজিক বানিয়ে নিয়েছে। সেখানে তাফসীরকারেরা যেসব বর্ণনা আনেন, সেগুলো সেই আয়াতের, তাই তা সেখানকার জন্যই রেখে দেওয়া হলো। তারপর ৫৬:৮৩ থেকে ৫৬:৮৭ আয়াতে কথা ফিরে যায় মৃত্যুর মুহূর্তে। জিজ্ঞেস করা হয়, প্রাণ যখন কণ্ঠনালীতে পৌঁছায়, অস্বীকারকারীরা কি তা ফিরিয়ে আনতে পারে?"
+          },
+          {
+            "en": "For a reader today the question turns inward. Where do I make the Qur'an smooth so that it catches on nobody: trimming a verse in conversation, nodding along when it is mocked, keeping my agreement private where it might cost me something? As-Sa'di's remedy is not harshness. It is to hold the Qur'an as the truth it is, and to speak of it plainly, with the same calm with which the verses before it describe the Qur'an as noble, guarded and sent down from the Lord of the worlds.",
+            "bn": "আজকের পাঠকের কাছে প্রশ্নটা ঘুরে আসে নিজের দিকে। কোথায় আমি কুরআনকে এমন মসৃণ করে ফেলি যে তা কারও গায়ে লাগে না? আলাপের মাঝে কোনো আয়াত ছেঁটে ফেলে? কেউ ঠাট্টা করলে মাথা নেড়ে সায় দিয়ে? যেখানে দাম দিতে হতে পারে, সেখানে নিজের বিশ্বাসটা নিজের মধ্যেই রেখে দিয়ে? সা'দীর দেওয়া উপশম রূঢ়তা নয়। উপশম হলো কুরআনকে সত্য বলেই ধরে রাখা, আর সহজ ভাষায় এর কথা বলা। সেই শান্ত ভঙ্গিতে, যে ভঙ্গিতে এর আগের আয়াতগুলো কুরআনকে বলেছে সম্মানিত, সুরক্ষিত, জগৎসমূহের রবের কাছ থেকে নাযিল।"
+          }
+        ]
+      }
+    ]
+  },
   "56:84-85": {
     "sections": [
       {

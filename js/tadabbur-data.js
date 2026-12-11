@@ -55903,6 +55903,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Count the Messenger's recitation, purifying and teaching as Allah's favour to you, and let them keep working on you rather than looking back on your past with pride or despair.",
     "lessonBn": "রাসূলের তিলাওয়াত, পরিশুদ্ধি আর শিক্ষাকে নিজের প্রতি আল্লাহর অনুগ্রহ বলে গণ্য করুন। অতীতের দিকে অহংকার বা হতাশা নিয়ে না তাকিয়ে এগুলোকে আপনার ভেতরে কাজ করে যেতে দিন।"
+  },
+  "56:81": {
+    "reflectionEn": "An oath by the setting of the stars, then a description of the Qur'an: noble, guarded, sent down from the Lord of the worlds. Then one question: is it this discourse you treat with idhan? The word comes from oil, from making a surface soft and smooth, showing one face and keeping another. Some read it as plain denial, others as going soft on those who deny. Either way, the question is how a person holds the Qur'an when others are watching. Do I speak of it openly, or let it slip quietly away where it might cost me? Do I agree with it alone and say nothing when it is mocked? The verse first addressed the people of Makka. The mirror is mine.",
+    "reflectionBn": "তারকার অস্তাচলের শপথ, তারপর কুরআনের পরিচয়: সম্মানিত, সুরক্ষিত, জগৎসমূহের রবের কাছ থেকে নাযিল। এরপর একটিই প্রশ্ন: এই বাণীর ব্যাপারেই কি তোমরা ইদহান করছ? শব্দটা এসেছে তেল থেকে। তেল মাখলে চামড়া নরম আর পিছল হয়। সেখান থেকে অর্থ দাঁড়ায় নরম হয়ে যাওয়া, বাইরে এক চেহারা দেখিয়ে ভেতরে আরেকটা লুকিয়ে রাখা। কেউ এর অর্থ করেছেন সোজাসুজি অস্বীকার, কেউ বলেছেন অস্বীকারকারীদের সামনে নরম হয়ে যাওয়া। যে অর্থই নিই, প্রশ্নটা হলো লোকজনের সামনে মানুষ কুরআনকে কীভাবে ধরে রাখে। আমি কি খোলাখুলি এর কথা বলি, নাকি যেখানে দাম দিতে হতে পারে সেখানে চুপচাপ পাশ কাটিয়ে যাই? একা থাকলে মেনে নিই, আর কেউ ঠাট্টা করলে মুখ বন্ধ রাখি? আয়াতের প্রথম শ্রোতা ছিল মক্কার লোকেরা। আয়নাটা কিন্তু আমার সামনে।",
+    "pointsEn": [
+      "In which company do I soften what I say about the Qur'an so that I do not stand out?",
+      "Is there a verse I accept when I am alone but would not stand by if it were mocked in front of me?",
+      "When I keep quiet about my faith, is it wisdom about the moment, or fear of people's tongues?",
+      "What would it look like this week to speak of the Qur'an plainly and kindly, neither hiding it nor being harsh?",
+      "Do I hold the Qur'an as certain truth, or as one opinion I can trade away when it becomes awkward?"
+    ],
+    "pointsBn": [
+      "কোন মহলে গেলে আমি কুরআন নিয়ে কথা নরম করে ফেলি, যাতে আলাদা হয়ে চোখে না পড়ি?",
+      "এমন কোনো আয়াত কি আছে, যা একা থাকলে মেনে নিই, অথচ আমার সামনে কেউ ঠাট্টা করলে তার পক্ষে দাঁড়াই না?",
+      "ঈমানের ব্যাপারে যখন চুপ থাকি, সেটা কি সময় বুঝে নেওয়া হিকমত, নাকি মানুষের মুখের ভয়?",
+      "এ সপ্তাহে কুরআনের কথা লুকিয়েও নয়, রূঢ় হয়েও নয়, সহজ আর কোমল ভাষায় বলতে গেলে আমাকে কী করতে হবে?",
+      "কুরআনকে কি আমি নিশ্চিত সত্য বলে ধরে রাখি, নাকি এমন এক মত হিসেবে, যা অস্বস্তি হলেই ছেড়ে দেওয়া যায়?"
+    ],
+    "lessonEn": "Hold the Qur'an as the truth it is: do not deny it, and do not soften it away to please those who do; speak of it openly and without fear.",
+    "lessonBn": "কুরআনকে সত্য বলেই ধরে রাখুন। একে অস্বীকার করবেন না, অস্বীকারকারীদের খুশি রাখতে নরমও করে ফেলবেন না; নির্ভয়ে খোলাখুলি এর কথা বলুন।"
   }
 };
 
