@@ -55763,6 +55763,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When the call to Allah reaches you, answer it with an open heart, and never meet it with a lie about Him or an excuse that keeps you where you are.",
     "lessonBn": "আল্লাহর দিকে ডাক যখন আপনার কাছে পৌঁছায়, খোলা মনে তাতে সাড়া দিন। তাঁর নামে মিথ্যা বা এমন অজুহাত দিয়ে তার জবাব দেবেন না, যা আপনাকে যেখানে আছেন সেখানেই আটকে রাখে।"
+  },
+  "63:1": {
+    "reflectionEn": "They came to the Prophet ﷺ and said the truest sentence there is: we bear witness that you are the Messenger of Allah. Allah answers in two parts. First, He knows that His Messenger is His Messenger, so the sentence stands, whoever says it. Then He bears witness that the speakers are liars. The words were true; the people saying them were not, because their hearts did not hold what their tongues offered. So truthfulness is more than saying correct things. It asks whether I mean them. The verse describes people Allah exposed by revelation, and it is no tool for sorting anyone I know. It is a question for me: when I say what is right, is my heart in the room, or only my voice?",
+    "reflectionBn": "তারা নবী ﷺ-এর কাছে এসে সবচেয়ে সত্য কথাটাই বলল: আমরা সাক্ষ্য দিচ্ছি, আপনি আল্লাহর রসূল। আল্লাহ জবাব দিলেন দুই ধাপে। প্রথমে জানালেন, তিনি জানেন যে তাঁর রসূল সত্যিই তাঁর রসূল। কাজেই কথাটা সত্যই থাকে, যে-ই বলুক। তারপর তিনি সাক্ষ্য দিলেন, যারা বলছে তারা মিথ্যাবাদী। কথা ছিল সত্য, বক্তারা নয়। কারণ মুখে তারা যা দিচ্ছিল, অন্তরে তা ছিল না। তাহলে সত্যবাদিতা মানে শুধু ঠিক কথা বলা নয়। প্রশ্ন হলো, আমি কথাটা মনে থেকে বলছি কি না। আয়াতটি তাদের কথা বলে, যাদের মুখোশ আল্লাহ ওহির মাধ্যমে খুলে দিয়েছেন। চেনা কাউকে যাচাই করার যন্ত্র এটা নয়। প্রশ্নটা আমার নিজের জন্য: যখন ঠিক কথাটা বলি, আমার অন্তরও কি সেখানে হাজির থাকে, নাকি শুধু আমার গলা?",
+    "pointsEn": [
+      "Which true words do I say most often, in prayer or in company, without my heart following them?",
+      "In front of people I want to please, do my words change shape to suit the room?",
+      "When I speak, make a promise or hold something in trust, which of the three do I most often let slip?",
+      "When I suspect someone of saying what they do not mean, do I remember that only Allah testified about those hearts, and turn the question back on myself?",
+      "What would it take for my faith in private to match the faith I declare in public?"
+    ],
+    "pointsBn": [
+      "কোন সত্য কথাগুলো আমি সবচেয়ে বেশি বলি, নামাজে হোক বা মানুষের মাঝে, অথচ অন্তর তার পেছনে যায় না?",
+      "যাদের খুশি করতে চাই তাদের সামনে কি আমার কথা জায়গা বুঝে রূপ বদলায়?",
+      "কথা বলা, ওয়াদা করা আর আমানত রাখা, এই তিনটির কোনটিতে আমি সবচেয়ে বেশি ঢিলে দিই?",
+      "কেউ মুখে এক আর মনে আরেক বলছে বলে সন্দেহ হলে, আমার কি মনে পড়ে যে ওই অন্তরগুলোর ব্যাপারে সাক্ষ্য দিয়েছেন কেবল আল্লাহ? আমি কি তখন প্রশ্নটা নিজের দিকে ফেরাই?",
+      "একান্তে আমার ঈমান আর প্রকাশ্যে ঘোষণা করা ঈমান এক হতে আমার কী লাগবে?"
+    ],
+    "lessonEn": "Let your heart agree with what your tongue says, for a true sentence spoken without belief still counts as a lie before Allah.",
+    "lessonBn": "মুখে যা বলেন অন্তর যেন তার সঙ্গে একমত থাকে, কারণ বিশ্বাস ছাড়া বলা সত্য কথাও আল্লাহর কাছে মিথ্যা বলেই গণ্য।"
   }
 };
 

@@ -11,6 +11,150 @@
 var TADABBUR_ARTICLES = window.TADABBUR_ARTICLES = (window.TADABBUR_ARTICLES || {});
 
 Object.assign(TADABBUR_ARTICLES, {
+  "63:1": {
+    "sections": [
+      {
+        "h": {
+          "en": "Coming With One Sentence",
+          "bn": "একটি বাক্য নিয়ে আগমন"
+        },
+        "p": [
+          {
+            "en": "Surat al-Munafiqun opens on a scene. Idha ja'aka al-munafiqun: when the hypocrites come to you. Al-Qurtubi records that the sura is Madani in the view of all, and eleven verses long. The Muyassar pictures the coming as attending the Prophet's ﷺ gathering, and at-Tabari adds two words that set up everything after: they say it bi-alsinatihim, with their tongues. What they say is nashhadu innaka la-rasulu Allah, we bear witness that you are the Messenger of Allah. In seventeen Arabic words the verse holds their sentence, Allah's knowledge, and Allah's testimony against them.",
+            "bn": "সূরা মুনাফিকূন শুরু হয় একটি দৃশ্য দিয়ে। ইযা জাআকাল মুনাফিকূন: মুনাফিকরা যখন আপনার কাছে আসে। কুরতুবী লেখেন, সবার মতেই সূরাটি মাদানী, আর এর আয়াত ১১টি। মুয়াসসারের ছবিতে এই আসা মানে নবী ﷺ-এর মজলিসে হাজির হওয়া। তাবারী দুটি শব্দ যোগ করেন, যার উপর পরের সব কথা দাঁড়িয়ে: তারা এ কথা বলে বি-আলসিনাতিহিম, নিজেদের জিহ্বা দিয়ে। কথাটা হলো নাশহাদু ইন্নাকা লারাসূলুল্লাহ, আমরা সাক্ষ্য দিচ্ছি যে আপনি আল্লাহর রসূল। সতেরোটি আরবি শব্দে আয়াতটি ধরে রাখে তিনটি জিনিস: তাদের বাক্য, আল্লাহর জ্ঞান, আর তাদের বিরুদ্ধে আল্লাহর সাক্ষ্য।"
+          },
+          {
+            "en": "Ibn Kathir frames the verse as Allah informing us about the hypocrites: they utter Islam when they come to the Prophet ﷺ, but in the inner reality of the matter they are not so, and are rather its opposite. His English abridgement says they announce the statement and pretend to believe in it. The rest of the sura builds on this opening. Verse 63:2 turns their words into oaths used as a shield, 63:3 gives the reason, 63:4 describes their striking appearance, and 63:5 their refusal when invited to come and be forgiven.",
+            "bn": "ইবন কাসীর আয়াতটিকে দেখেন মুনাফিকদের সম্পর্কে আল্লাহর দেওয়া খবর হিসেবে। নবী ﷺ-এর কাছে এলে তারা মুখে ইসলামের কথা বলে, অথচ ভেতরের আসল অবস্থায় তারা তেমন নয়, বরং তার উল্টো। তাঁর ইংরেজি সংক্ষিপ্ত সংস্করণে আছে, তারা কথাটা ঘোষণা করে আর বিশ্বাস করার ভান করে। সূরার বাকি অংশ এই শুরুর উপরেই গড়ে ওঠে। ৬৩:২ আয়াতে তাদের কথা হয়ে যায় ঢাল বানানো কসম, ৬৩:৩ দেয় তার কারণ, ৬৩:৪ আঁকে তাদের চোখধাঁধানো চেহারা, আর ৬৩:৫ দেখায় ক্ষমা চাইতে ডাকলে তাদের মুখ ফিরিয়ে নেওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Faith Worn for Safety",
+          "bn": "নিরাপত্তার জন্য ঈমানের পোশাক"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di gives the background. When the Prophet ﷺ came to Madinah, he writes, and the Muslims grew many there and Islam became strong in it, some of its people from the Aws and the Khazraj began to show faith and conceal disbelief, so that their standing would remain, their blood would be spared and their wealth kept safe. Allah then mentioned their traits, by which they are known, so that His servants would beware of them and see them clearly. On his reading the hypocrisy grew out of Islam's strength: there was now something to gain by appearing to belong.",
+            "bn": "পটভূমিটা দেন সা'দী। তিনি লেখেন, নবী ﷺ মদীনায় এলেন, সেখানে মুসলমানের সংখ্যা বাড়ল, ইসলাম শক্তিশালী হলো। তখন আউস ও খাযরাজের কিছু লোক বাইরে ঈমান দেখাতে আর ভেতরে কুফর লুকিয়ে রাখতে লাগল। উদ্দেশ্য ছিল তিনটি: নিজেদের প্রভাব টিকিয়ে রাখা, প্রাণ বাঁচানো আর সম্পদ রক্ষা করা। এরপর আল্লাহ তাদের এমন বৈশিষ্ট্যের কথা বললেন, যা দিয়ে তাদের চেনা যায়, যাতে তাঁর বান্দারা সাবধান থাকে আর তাদের ব্যাপারে সজাগ দৃষ্টি রাখে। তাঁর পাঠে নিফাকের জন্ম ইসলামের শক্তি থেকেই। দলের লোক সাজায় তখন লাভ ছিল।"
+          },
+          {
+            "en": "Al-Baghawi names the men the verse has in view: 'Abd Allah ibn Ubayy ibn Salul and his companions. Al-Qurtubi opens his comment with Zayd ibn Arqam's (RA) report from al-Bukhari, in which Ibn Ubayy and his companions swore they had not said what Zayd had heard, until the sura came down; the articles on 63:2 and 63:7 tell that report in full. Ma'arif al-Qur'an places the occasion in the campaign against Banu al-Mustaliq, at the well of al-Muraysi', in Sha'ban of the year 6 according to Ibn Ishaq, and of the year 5 according to Qatada and 'Urwah.",
+            "bn": "আয়াতটি কাদের কথা বলছে, বাগাভী তাদের নাম বলেন: আবদুল্লাহ ইবন উবাই ইবন সালূল আর তার সঙ্গীরা। কুরতুবী তাঁর আলোচনা শুরু করেন বুখারী থেকে যায়দ ইবন আরকাম (রাঃ)-এর বর্ণনা দিয়ে। যায়দ যা শুনেছিলেন, ইবন উবাই ও তার সঙ্গীরা কসম খেয়ে বলেছিল তারা তা বলেনি, শেষে সূরাটি নাযিল হলো। পুরো বর্ণনাটি আছে ৬৩:২ ও ৬৩:৭ আয়াতের প্রবন্ধে। মাআরিফুল কুরআন ঘটনাটিকে রাখে বনু মুস্তালিকের বিরুদ্ধে অভিযানে, মুরাইসী কূপের কাছে। ইবন ইসহাকের মতে তা ছিল ৬ হিজরির শাবান মাসে, আর কাতাদা ও উরওয়ার মতে ৫ হিজরির শাবানে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Testimony, or a Sworn Oath",
+          "bn": "সাক্ষ্য, নাকি শপথ"
+        },
+        "p": [
+          {
+            "en": "Nashhadu, we bear witness. Al-Qurtubi records two ways of taking the word. Under 'it is said', nashhadu means nahlifu, we swear: the oath is expressed as testimony because each of the two affirms something unseen, and he cites a line of the poet Qays ibn Dharih, who says he bears witness before Allah that he loves her. The second way keeps the word on its face: they bore witness that Muhammad ﷺ is the Messenger of Allah, as a confession of faith and a denial of hypocrisy in themselves. That, al-Qurtubi says, is the more likely reading.",
+            "bn": "নাশহাদু, আমরা সাক্ষ্য দিচ্ছি। কুরতুবী শব্দটি বোঝার দুটি পথ উল্লেখ করেন। 'বলা হয়' কথাটি দিয়ে তিনি আনেন প্রথম মত: নাশহাদু মানে নাহলিফু, আমরা কসম খাচ্ছি। কসমকে এখানে সাক্ষ্যের ভাষায় বলা হয়েছে, কারণ দুটোই অদেখা কোনো বিষয়কে প্রতিষ্ঠা করে। এর পক্ষে তিনি কবি কায়স ইবন যারীহের একটি পঙক্তি আনেন, যেখানে কবি বলেন, আল্লাহর কাছে আমি সাক্ষ্য দিই যে আমি তাকে ভালোবাসি। দ্বিতীয় পথে শব্দটি তার বাহ্যিক অর্থেই থাকে: তারা সাক্ষ্য দিয়েছিল যে মুহাম্মাদ ﷺ আল্লাহর রসূল, যেন নিজেদের ঈমান স্বীকার হয় আর নিফাকের অভিযোগ দূর হয়। কুরতুবীর মতে এটাই বেশি সংগত।"
+          },
+          {
+            "en": "The Muyassar holds both together: they said with their tongues, we bear witness, and swore to it with their tongues, while hiding disbelief. As-Sa'di says they spoke by way of lying, and calls it a testimony given in lying and hypocrisy. Whether ashhadu makes an oath in law belongs to the next verse, which calls their words aymanahum, their oaths; the article on 63:2 sets out the rulings al-Qurtubi gives there. Here it is enough to notice that the hypocrites chose the most solemn form of words open to them.",
+            "bn": "মুয়াসসার দুটোকে একসঙ্গে রাখে: তারা জিহ্বা দিয়ে বলেছিল, আমরা সাক্ষ্য দিচ্ছি, আর জিহ্বা দিয়েই তার উপর কসম খেয়েছিল, অথচ ভেতরে কুফর লুকিয়ে রেখেছিল। সা'দী বলেন, তারা কথাটা বলেছিল মিথ্যার পথ ধরে, আর একে তিনি বলেন মিথ্যা ও নিফাকের সাক্ষ্য। আশহাদু বললে শরীয়তে কসম হয় কি না, সে প্রশ্নের জায়গা পরের আয়াত, যেখানে তাদের কথাকে বলা হয়েছে আইমানাহুম, তাদের কসম। কুরতুবী সেখানে যেসব বিধান দেন, তা আছে ৬৩:২ আয়াতের প্রবন্ধে। এখানে এটুকু লক্ষ করাই যথেষ্ট: মুনাফিকরা বেছে নিয়েছিল তাদের সামনে থাকা সবচেয়ে গুরুগম্ভীর শব্দগুলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Clause Set in Between",
+          "bn": "মাঝখানে বসানো এক বাক্য"
+        },
+        "p": [
+          {
+            "en": "Before Allah gives His verdict on the speakers, the verse places a clause: wa-Allahu ya'lamu innaka la-rasuluh, and Allah knows that you are His Messenger. Ibn Kathir calls this an interposition. Since they are not as they say, Allah set in a sentence stating that he is the Messenger of Allah, and only then said that the hypocrites are liars. The effect of the order is plain. Had the verdict come straight after their words, the word liars might have been heard as falling on what they said, rather than on the ones who said it.",
+            "bn": "বক্তাদের ব্যাপারে রায় দেওয়ার আগে আয়াতটি একটি বাক্য বসিয়ে দেয়: ওয়াল্লাহু ইয়া'লামু ইন্নাকা লারাসূলুহ, আর আল্লাহ জানেন যে আপনি তাঁর রসূল। ইবন কাসীর একে বলেন মাঝখানে গুঁজে দেওয়া বাক্য। তারা যেহেতু যা বলে তা নয়, তাই আল্লাহ প্রথমে একটি বাক্যে জানিয়ে দিলেন যে তিনি আল্লাহর রসূল, তারপরই বললেন যে মুনাফিকরা মিথ্যাবাদী। এই ক্রমের ফল সহজেই বোঝা যায়। তাদের কথার ঠিক পরেই রায় এলে 'মিথ্যাবাদী' শব্দটা মনে হতে পারত তাদের কথার উপর পড়ছে, অথচ তা পড়ছে যারা বলেছে তাদের উপর।"
+          },
+          {
+            "en": "At-Tabari reads the clause as standing apart from them: Allah knows that you are His Messenger, whether the hypocrites said so or did not. As-Sa'di adds that their testimony was never needed to support His Messenger, for Allah knows it and Allah bears witness. Al-Qurtubi reads the clause as confirming the content: Allah knows it, just as they said it with their tongues. On all these readings, the truth of the Prophet's ﷺ message owes nothing to those who professed it, and loses nothing when they are exposed.",
+            "bn": "তাবারীর পাঠে বাক্যটি তাদের থেকে আলাদা হয়ে দাঁড়ায়: আপনি যে তাঁর রসূল, আল্লাহ তা জানেন, মুনাফিকরা বলুক বা না বলুক। সা'দী যোগ করেন, নিজের রসূলের সমর্থনে তাদের সাক্ষ্যের কোনো প্রয়োজনই ছিল না, কারণ আল্লাহ নিজেই জানেন আর নিজেই সাক্ষ্য দেন। কুরতুবীর কাছে বাক্যটি বক্তব্যের সত্যতাকে পাকা করে: তারা জিহ্বা দিয়ে যেমন বলেছে, আল্লাহ তেমনই জানেন। প্রতিটি পাঠেই একই কথা দাঁড়ায়। নবী ﷺ-এর রিসালাতের সত্যতা মুখে স্বীকারকারীদের কাছে কোনো কিছুর জন্য ঋণী নয়। তাদের মুখোশ খুলে গেলেও তার কিছুই কমে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Liars Who Spoke the Truth",
+          "bn": "সত্য বলেও মিথ্যাবাদী"
+        },
+        "p": [
+          {
+            "en": "Then the verdict: wa-Allahu yashhadu inna al-munafiqina la-kadhibun, and Allah bears witness that the hypocrites are liars. The difficulty is plain. What they said was true, so how can true words make liars? The commentators answer in more than one way, and they do not all place the lie in the same spot. Ibn Kathir places it in the speakers' relation to their words: they lied in what they reported, even though it matched the reality outside them, because they did not hold that what they said was sound or true. So He belied them, he says, with respect to their belief.",
+            "bn": "তারপর রায়: ওয়াল্লাহু ইয়াশহাদু ইন্নাল মুনাফিকীনা লাকাযিবূন, আর আল্লাহ সাক্ষ্য দেন যে মুনাফিকরা মিথ্যাবাদী। প্রশ্নটা স্পষ্ট। তারা তো সত্য কথাই বলেছিল। সত্য কথা বলে কেউ মিথ্যাবাদী হয় কীভাবে? তাফসীরকারেরা এর জবাব দেন একাধিকভাবে, আর মিথ্যাটা কোথায়, সে বিষয়ে সবাই একই জায়গায় আঙুল রাখেন না। ইবন কাসীর মিথ্যা খোঁজেন বক্তা আর তার কথার সম্পর্কে। তারা যে খবর দিয়েছিল, তা বাস্তবের সঙ্গে মিললেও তারা মিথ্যা বলেছিল, কারণ নিজেদের কথাকে তারা সঠিক বা সত্য বলে বিশ্বাস করত না। তিনি বলেন, এজন্য আল্লাহ তাদের বিশ্বাসের বিচারে তাদের মিথ্যাবাদী বলেছেন।"
+          },
+          {
+            "en": "At-Tabari places the lie in what they said about themselves. They were lying in reporting that they bear witness, since they neither held it nor believed it; the false part of their sentence was the we, not the you. He then records the view of some scholars of Arabic: Allah belied their damir, their concealed mind, because they hid hypocrisy. Just as their faith was not accepted although they showed it, He made them liars, because they hid other than what they showed. Al-Baghawi gives the same reason in a single line.",
+            "bn": "তাবারী মিথ্যাটা খোঁজেন নিজেদের সম্পর্কে তাদের দেওয়া খবরে। তারা বলেছিল, আমরা সাক্ষ্য দিচ্ছি, আর এ কথাতেই তারা মিথ্যা বলেছিল, কারণ তারা কথাটা বিশ্বাসও করত না, মানতও না। অর্থাৎ তাদের বাক্যে মিথ্যা অংশটা ছিল 'আমরা', 'আপনি' নয়। এরপর তিনি আরবি ভাষাবিদদের কারও কারও মত আনেন: আল্লাহ মিথ্যা সাব্যস্ত করেছেন তাদের যমীরকে, তাদের লুকানো মনকে, কারণ তারা নিফাক গোপন রেখেছিল। প্রকাশ করার পরও যেমন তাদের ঈমান কবুল হয়নি, তেমনি আল্লাহ তাদের মিথ্যাবাদী সাব্যস্ত করলেন, কারণ তারা যা দেখাত তার উল্টোটা লুকিয়ে রাখত। বাগাভী এক লাইনে একই কারণ বলেন।"
+          },
+          {
+            "en": "Al-Qurtubi gathers further views. In his own gloss they lied in what they showed of their testimony and their swearing with their tongues. Al-Farra', whom he quotes, says they were liars in their hearts, so the belying goes back to what they concealed. And under 'it is said', Allah belied them in their oaths, as in His words that they swear by Allah that they are of you, while they are not of you (9:56). The Muyassar and as-Sa'di keep to the plain line: their testimony was not a reality from them.",
+            "bn": "কুরতুবী আরও কয়েকটি মত জড়ো করেন। তাঁর নিজের ব্যাখ্যায় তারা মিথ্যা বলেছিল জিহ্বা দিয়ে দেওয়া সাক্ষ্য আর কসমের প্রকাশ্য দাবিতে। তিনি ফাররার কথা উদ্ধৃত করেন: তারা মিথ্যাবাদী তাদের অন্তরের বিচারে, অর্থাৎ মিথ্যার অভিযোগ গিয়ে পড়ে তাদের লুকানো মনের উপর। আর 'বলা হয়' কথাটি দিয়ে আনেন আরেক মত: আল্লাহ তাদের কসমকে মিথ্যা সাব্যস্ত করেছেন, যেমন তিনি বলেছেন, তারা আল্লাহর নামে কসম খায় যে তারা তোমাদেরই লোক, অথচ তারা তোমাদের লোক নয় (৯:৫৬)। মুয়াসসার আর সা'দী সাদামাটা পথে থাকেন: তাদের সাক্ষ্য তাদের ভেতরের বাস্তবতা ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Real Speech Lives",
+          "bn": "আসল কথার ঠিকানা"
+        },
+        "p": [
+          {
+            "en": "From al-Farra's reading al-Qurtubi draws a conclusion. The verse, he says, shows that faith is the heart's assent, and that real speech is the speech of the heart; whoever says something while believing its opposite is a liar. He notes that he treated this at length at the opening of al-Baqara. On this reasoning the tongue reports and the heart is what it reports on. When tongue and heart part ways, a sentence may still be true of the world while being false of the person who says it.",
+            "bn": "ফাররার পাঠ থেকে কুরতুবী একটি সিদ্ধান্ত টানেন। তাঁর মতে আয়াতটি দেখায়, ঈমান হলো অন্তরের সত্যায়ন, আর আসল কথা হলো অন্তরের কথা। কেউ মুখে এক কথা বলে মনে তার উল্টোটা বিশ্বাস করলে সে মিথ্যাবাদী। তিনি জানান, সূরা বাকারার শুরুতে এ বিষয়ে তিনি বিস্তারিত বলে এসেছেন। এই যুক্তিতে জিহ্বা খবর দেয়, আর খবরের বিষয় হলো অন্তর। জিহ্বা আর অন্তর আলাদা পথে চললে একটি বাক্য দুনিয়ার ব্যাপারে সত্য থেকেও যে বলছে তার ব্যাপারে মিথ্যা হয়ে যেতে পারে।"
+          },
+          {
+            "en": "The verse thus separates two things that ordinary talk runs together: whether a statement is true, and whether the speaker is truthful. Ibn Kathir's English abridgement draws the line in its own words: their claim was true about the Prophet ﷺ, but they did not believe inwardly what they declared outwardly. Correct words can be learned by anyone and repeated in any company. What the verse weighs is whether the person who says them has given them a place inside, so that the sentence describes the speaker as well as the world.",
+            "bn": "এভাবে আয়াতটি এমন দুটি জিনিসকে আলাদা করে, যা সাধারণ আলাপে এক হয়ে থাকে: কথাটা সত্য কি না, আর বক্তা সত্যবাদী কি না। ইবন কাসীরের ইংরেজি সংক্ষিপ্ত সংস্করণ নিজের ভাষায় এই সীমারেখা টানে: নবী ﷺ-এর ব্যাপারে তাদের দাবি সত্য ছিল, কিন্তু বাইরে যা ঘোষণা করত, ভেতরে তা বিশ্বাস করত না। সঠিক শব্দ যে কেউ শিখে নিতে পারে, যেকোনো মজলিসে আওড়াতে পারে। আয়াতটি মাপে অন্য জিনিস: যে বলছে, সে কি কথাগুলোকে নিজের ভেতরে জায়গা দিয়েছে, যাতে বাক্যটা দুনিয়ার পাশাপাশি বক্তার ব্যাপারেও সত্য হয়?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Signs, Then Four",
+          "bn": "তিন আলামত, তারপর চার"
+        },
+        "p": [
+          {
+            "en": "Beside the occasion report, al-Qurtubi brings a general narration on the traits of hypocrisy, which he places in the two Sahihs through Abu Hurayra (RA). It is not tied to this verse or its occasion. Sahih al-Bukhari 33 gives it in these words: \"The signs of a hypocrite are three: 1. Whenever he speaks, he tells a lie. 2. Whenever he promises, he always breaks it (his promise ). 3. If you trust him, he proves to be dishonest. (If you keep something as a trust with him, he will not return it.)\"",
+            "bn": "প্রেক্ষাপটের বর্ণনার পাশাপাশি কুরতুবী নিফাকের বৈশিষ্ট্য নিয়ে একটি সাধারণ হাদীস আনেন। তিনি জানান, আবু হুরায়রা (রাঃ)-এর সূত্রে এটি দুই সহীহ গ্রন্থে আছে। হাদীসটি এই আয়াত বা এর প্রেক্ষাপটের সঙ্গে যুক্ত নয়। সহীহ বুখারী ৩৩-এ এর ভাষা এরকম: \"মুনাফিকের আলামত তিনটি: ১. যখন কথা বলে, মিথ্যা বলে। ২. যখন ওয়াদা করে, সবসময় তা ভঙ্গ করে। ৩. তার কাছে কিছু আমানত রাখলে সে খেয়ানত করে। (তার কাছে কিছু গচ্ছিত রাখলে সে তা ফেরত দেয় না।)\""
+          },
+          {
+            "en": "Al-Qurtubi also brings the report of 'Abdullah ibn 'Amr (RA) on four traits, which al-Bukhari records as 34: whoever has all four is a pure hypocrite, and whoever has one of them has a trait of hypocrisy until he gives it up. The four are betraying a trust, lying in speech, breaking a covenant, and behaving wickedly in a quarrel. Lying when one speaks stands in both lists, and it is the trait this verse exposes. The hypocrites of 63:1 lied in the very act of saying something true.",
+            "bn": "কুরতুবী আবদুল্লাহ ইবন আমর (রাঃ)-এর চার বৈশিষ্ট্যের বর্ণনাও আনেন, যা বুখারী রেখেছেন ৩৪ নম্বরে। যার মধ্যে চারটিই আছে, সে খাঁটি মুনাফিক। আর যার মধ্যে একটি আছে, তা ছেড়ে না দেওয়া পর্যন্ত তার মধ্যে নিফাকের একটি বৈশিষ্ট্য থেকে যায়। চারটি হলো আমানতে খেয়ানত, কথায় মিথ্যা, অঙ্গীকার ভঙ্গ, আর ঝগড়ায় অশ্লীল আচরণ। কথা বলার সময় মিথ্যা দুই তালিকাতেই আছে, আর এ আয়াত ঠিক সেটাই ফাঁস করে। ৬৩:১ আয়াতের মুনাফিকরা মিথ্যা বলেছিল সত্য কথা বলার মুহূর্তেই।"
+          },
+          {
+            "en": "How should a reader hold these lists? Al-Qurtubi reports that when the hadith was mentioned to al-Hasan, he said that the sons of Ya'qub (AS) spoke and lied, promised and broke the promise, were trusted and betrayed. The Prophet's ﷺ words, al-Hasan held, warn Muslims against making these traits a habit, for fear they lead to hypocrisy. They do not mean that anyone from whom such a trait slips out, without choice or habit, is a hypocrite. Ibn Kathir's English abridgement relays a further list of signs from Imam Ahmad, without a grading; it is not used here.",
+            "bn": "পাঠক এই তালিকাগুলো কীভাবে গ্রহণ করবেন? কুরতুবী বর্ণনা করেন, হাসানের সামনে হাদীসটির কথা উঠলে তিনি বলেছিলেন, ইয়াকূব (আঃ)-এর ছেলেরা কথা বলে মিথ্যা বলেছিল, ওয়াদা করে ভঙ্গ করেছিল, আমানত পেয়ে খেয়ানত করেছিল। হাসানের মতে নবী ﷺ-এর এই কথা মুসলমানদের জন্য সতর্কবাণী, যেন তারা এসব স্বভাবকে অভ্যাসে পরিণত না করে, পাছে তা নিফাকের দিকে টেনে নেয়। এর অর্থ এই নয় যে ইচ্ছা বা অভ্যাস ছাড়া যার কাছ থেকে এমন কিছু হঠাৎ ঘটে যায়, সে মুনাফিক। ইবন কাসীরের ইংরেজি সংক্ষিপ্ত সংস্করণ ইমাম আহমাদ থেকে আলামতের আরেকটি তালিকা উদ্ধৃত করে, কোনো মান উল্লেখ ছাড়া। সেটি এখানে নেওয়া হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tongue and Heart in Step",
+          "bn": "মুখ আর অন্তর এক তালে"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what its text describes: people in the Prophet's ﷺ lifetime whose inner state Allah disclosed through revelation, and whom al-Baghawi names as Ibn Ubayy and his companions. It licenses nothing against any living person or community. No reader holds the testimony Allah gave here, and no one may call a Muslim who professes faith a liar on the strength of this verse. Al-Hasan's reading points the same way: the signs warn the one who reads them, and do not sort the people around him.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি কেবল সেটুকুই বর্ণনা করে, যা তার শব্দে আছে: নবী ﷺ-এর জীবদ্দশার কিছু মানুষ, যাদের ভেতরের অবস্থা আল্লাহ ওহির মাধ্যমে প্রকাশ করে দিয়েছেন, আর বাগাভী যাদের নাম বলেন ইবন উবাই ও তার সঙ্গীরা। আজকের কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো অনুমতি দেয় না। এখানে আল্লাহ যে সাক্ষ্য দিয়েছেন, তা কোনো পাঠকের হাতে নেই। ঈমানের কথা মুখে বলে এমন কোনো মুসলিমকে এ আয়াতের জোরে মিথ্যাবাদী বলার অধিকার কারও নেই। হাসানের পাঠও একই দিকে ইশারা করে: আলামতগুলো সতর্ক করে যে পড়ছে তাকেই, আশপাশের মানুষকে বাছাই করে না।"
+          },
+          {
+            "en": "Turned inward, the verse asks about the distance between my tongue and my heart. The words I repeat most, in prayer, in greeting, in the shahada itself, are true whoever says them. Do I say them only as reports about the world, or also as reports about myself? When I promise, do I already mean to keep it? When I am trusted, do I already intend to give it back? On this verse, truthfulness is measured at the point where a sentence leaves the heart, before it ever reaches the tongue.",
+            "bn": "নিজের দিকে ফেরালে আয়াতটি প্রশ্ন করে আমার জিহ্বা আর অন্তরের দূরত্ব নিয়ে। যে কথাগুলো আমি সবচেয়ে বেশি আওড়াই, নামাজে, সালামে, এমনকি কালিমা শাহাদাতে, সেগুলো সত্য, যে-ই বলুক। আমি কি এগুলো বলি শুধু দুনিয়া সম্পর্কে খবর হিসেবে, নাকি নিজের সম্পর্কেও খবর হিসেবে? ওয়াদা করার সময় কি তা রাখার নিয়ত আগেই করে রাখি? আমানত নেওয়ার সময় কি ফেরত দেওয়ার ইচ্ছা আগেই ঠিক থাকে? এ আয়াতের হিসাবে সত্যবাদিতা মাপা হয় সেখানে, যেখানে বাক্যটা অন্তর থেকে বের হয়, জিহ্বায় পৌঁছানোর আগেই।"
+          },
+          {
+            "en": "The comfort lies in the clause set in the middle. Allah knows that His Messenger is His Messenger. The truth does not wait for my testimony, and no one's lie can weaken it. What remains open is only whether my own testimony will be counted as true of me. That question can still be answered, by working on the inside until the outside has nothing left to hide, and by asking Allah for a heart that agrees with every true word the tongue has learned to say.",
+            "bn": "সান্ত্বনাটা লুকিয়ে আছে মাঝখানে বসানো ওই বাক্যে। আল্লাহ জানেন যে তাঁর রসূল সত্যিই তাঁর রসূল। সত্য আমার সাক্ষ্যের অপেক্ষায় বসে থাকে না, কারও মিথ্যাও তাকে দুর্বল করতে পারে না। খোলা থাকে কেবল একটি প্রশ্ন: আমার নিজের সাক্ষ্য আমার ব্যাপারে সত্য বলে গণ্য হবে কি না। এর জবাব এখনো দেওয়া যায়। ভেতরটা নিয়ে এত কাজ করা যায় যে বাইরের আর লুকানোর কিছু না থাকে। আর আল্লাহর কাছে চাওয়া যায় এমন এক অন্তর, যা জিহ্বার শেখা প্রতিটি সত্য কথায় সায় দেয়।"
+          }
+        ]
+      }
+    ]
+  },
   "63:2": {
     "sections": [
       {
