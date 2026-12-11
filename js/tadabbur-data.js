@@ -53809,6 +53809,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Answer the call to Allah, even when it comes from home; each person is counted with the company he chooses, and whoever trades guidance away is the real loser.",
     "lessonBn": "আল্লাহর দিকে ডাক এলে সাড়া দিন, সে ডাক ঘরের ভেতর থেকে এলেও। প্রত্যেককে গোনা হয় তার বেছে নেওয়া দলের সঙ্গে, আর যে হিদায়াত বেচে দেয়, আসল ক্ষতি তারই।"
+  },
+  "46:26": {
+    "reflectionEn": "The wind has done its work, and only empty houses still stand. Then the verse turns to the people listening in Makkah: We had established them in what We have not established you. 'Ad had more strength, more wealth and more years than their hearers. They also had ears, eyes and hearts, with nothing missing. Yet none of it held off anything once rejecting Allah's signs had become their way, and the punishment they mocked closed in around them. The verse does not say their senses failed them. It says what they had was never a shield. So I ask what I am leaning on. My health, my savings, my sharp mind: am I using them to hear, to see and to understand, or only to feel safe?",
+    "reflectionBn": "ঝড় তার কাজ শেষ করেছে, খালি ঘরগুলো ছাড়া আর কিছু দাঁড়িয়ে নেই। এবার আয়াত মুখ ফেরায় মক্কার শ্রোতাদের দিকে: তোমাদের যে প্রতিষ্ঠা দিইনি, তাদের তা দিয়েছিলাম। শক্তি, ধনসম্পদ, আয়ু, সবকিছুতেই 'আদ ছিল এই শ্রোতাদের চেয়ে এগিয়ে। কান, চোখ, হৃদয়ও ছিল তাদের, কোনোটাতেই ঘাটতি ছিল না। তবু আল্লাহর নিদর্শন অস্বীকার করা যখন তাদের স্বভাব হয়ে দাঁড়াল, এর কোনোটাই কিছু ঠেকাতে পারল না। যে শাস্তি নিয়ে তারা ঠাট্টা করত, সেটাই চারদিক থেকে তাদের ঘিরে ধরল। আয়াত বলে না যে তাদের ইন্দ্রিয় বিকল হয়ে গিয়েছিল। বলে, যা তারা পেয়েছিল তা কখনো ঢাল ছিল না। তাই নিজেকে জিজ্ঞেস করি, আমি কিসের উপর ভর দিয়ে আছি? আমার স্বাস্থ্য, আমার সঞ্চয়, আমার তীক্ষ্ণ বুদ্ধি দিয়ে কি আমি শুনছি, দেখছি, বুঝছি? নাকি শুধু নিজেকে নিরাপদ ভাবছি?",
+    "pointsEn": [
+      "Which gift in my life, whether health, money, time or skill, have I quietly started treating as a guarantee that nothing can reach me?",
+      "What did my ears take in this week, and did any of it bring me nearer to my Lord?",
+      "When a sign of Allah's power or a reminder from His Book passes in front of me, do I stop and look, or does my eye slide past it?",
+      "Is there a truth my heart has already understood that I keep arguing against because accepting it would cost me something?",
+      "Which warning have I been treating as a joke, the way 'Ad treated theirs?"
+    ],
+    "pointsBn": [
+      "স্বাস্থ্য, টাকা, সময় বা দক্ষতা, আমার কোন নিয়ামতকে আমি চুপচাপ এমন নিশ্চয়তা ভাবতে শুরু করেছি যে কিছুই আমাকে ছুঁতে পারবে না?",
+      "এ সপ্তাহে আমার কানে কী কী ঢুকেছে? তার কোনোটা কি আমাকে রবের একটু কাছে নিয়ে গেছে?",
+      "আল্লাহর কুদরতের কোনো নিদর্শন বা তাঁর কিতাবের কোনো উপদেশ চোখের সামনে এলে আমি কি থেমে দেখি, নাকি চোখ পিছলে চলে যায়?",
+      "এমন কোনো সত্য কি আছে, যা আমার মন আগেই বুঝে ফেলেছে, অথচ মেনে নিলে কিছু ছাড়তে হবে বলে আমি তার বিরুদ্ধে যুক্তি দিয়েই চলেছি?",
+      "'আদ যেমন তাদের সতর্কবাণী নিয়ে ঠাট্টা করত, তেমন কোন সতর্কবাণীকে আমি হালকা রসিকতা বানিয়ে রেখেছি?"
+    ],
+    "lessonEn": "Strength, wealth and sharp senses protect no one who rejects Allah's signs, so use your hearing, sight and heart for what they were given for, and turn back while there is time.",
+    "lessonBn": "আল্লাহর নিদর্শন যে অস্বীকার করে, শক্তি, সম্পদ বা তীক্ষ্ণ ইন্দ্রিয় তাকে রক্ষা করে না। তাই কান, চোখ আর হৃদয়কে সে কাজেই লাগান যার জন্য তা দেওয়া হয়েছে, আর সময় থাকতেই ফিরে আসুন।"
   }
 };
 

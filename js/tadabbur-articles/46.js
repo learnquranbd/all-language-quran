@@ -1823,6 +1823,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "46:26": {
+    "sections": [
+      {
+        "h": {
+          "en": "From Empty Houses to Makkah",
+          "bn": "খালি ঘর থেকে মক্কার দিকে"
+        },
+        "p": [
+          {
+            "en": "Wa-laqad makkannahum fima in makkannakum fihi: and We had certainly established them in what We have not established you. The verse follows straight on from 46:25, where the wind destroyed everything by its Lord's command and nothing of 'Ad could be seen but their dwellings. Now the speech turns. The them is 'Ad, and the you is a new audience. At-Tabari opens his comment by naming both: Allah is speaking here to the disbelievers of Quraysh, and the them are 'Ad, whom He destroyed for their disbelief.",
+            "bn": "ওয়া লাকাদ মাক্কান্নাহুম ফীমা ইন মাক্কান্নাকুম ফীহি: আর আমি তাদের এমন কিছুতে প্রতিষ্ঠিত করেছিলাম, যাতে তোমাদের প্রতিষ্ঠিত করিনি। আয়াতটি আসে ৪৬:২৫-এর ঠিক পরে। সেখানে ঝড় রবের হুকুমে সবকিছু ধ্বংস করে দিয়েছিল, 'আদের বসতি ছাড়া আর কিছুই চোখে পড়ছিল না। এবার কথার মোড় ঘোরে। 'তাদের' মানে 'আদ, আর 'তোমাদের' মানে নতুন এক শ্রোতাদল। তাবারী ব্যাখ্যার শুরুতেই দুই পক্ষের নাম বলে দেন। আল্লাহ এখানে কথা বলছেন কুরাইশের কাফিরদের সঙ্গে, আর 'তাদের' হলো 'আদ, যাদের তিনি কুফরির কারণে ধ্বংস করেছেন।"
+          },
+          {
+            "en": "Al-Muyassar names the same two parties: 'Ad, and the company of the disbelievers of Quraysh. Ma'arif al-Qur'an reads the passage from 46:21 to 46:28 as one unit, calls its mention of 'Ad a brief reference, and says that in this verse the disbelievers of Makkah are reminded that those nations were far more powerful and better established than they were, and that their power and strength were of no use against Allah's punishment. The story itself is not retold here; this verse is the story turned round to face its listeners.",
+            "bn": "মুয়াসসারও একই দুই পক্ষের নাম নেয়: 'আদ, আর কুরাইশের কাফির সমাজ। মাআরিফুল কুরআন ৪৬:২১ থেকে ৪৬:২৮ পর্যন্ত অংশটিকে একসঙ্গে পড়ে। তার মতে এখানে 'আদের কথা এসেছে সংক্ষিপ্ত ইঙ্গিত হিসেবে। এ আয়াতে মক্কার কাফিরদের মনে করিয়ে দেওয়া হচ্ছে, ওই জাতিগুলো তাদের চেয়ে অনেক বেশি শক্তিশালী আর অনেক মজবুতভাবে প্রতিষ্ঠিত ছিল। তবু আল্লাহর শাস্তির সামনে সেই শক্তি কোনো কাজে আসেনি। কাহিনিটা এখানে নতুন করে বলা হয় না। এ আয়াত বরং সেই কাহিনিকেই ঘুরিয়ে শ্রোতার মুখোমুখি দাঁড় করায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Letters, Three Readings",
+          "bn": "দুই হরফ, তিন রকম পাঠ"
+        },
+        "p": [
+          {
+            "en": "The difficulty sits in two letters: in, inside fima in makkannakum. Al-Qurtubi sets out three ways of reading it. On the first, which both he and al-Baghawi give from al-Mubarrad, the ma in fima means that which and the in means not, so the clause runs: We established them in that in which We did not establish you. This is how the English rendering printed with the verse takes it, and it ranks 'Ad above the Makkans: they had been given more.",
+            "bn": "সমস্যাটা দুই হরফের একটি শব্দে: ফীমা ইন মাক্কান্নাকুম-এর 'ইন'। কুরতুবী একে পড়ার তিনটি পথ সাজিয়ে দেখান। প্রথমটি তিনি আর বাগাভী দুজনেই মুবাররাদের নামে আনেন। এ পাঠে ফীমা-র 'মা' মানে 'যা', আর 'ইন' মানে 'না'। তখন অর্থ দাঁড়ায়: যাতে তোমাদের প্রতিষ্ঠা দিইনি, তাতে তাদের প্রতিষ্ঠা দিয়েছিলাম। আয়াতের সঙ্গে ছাপা ইংরেজি অনুবাদও এভাবেই নিয়েছে, আর এ পাঠে 'আদ মক্কাবাসীর চেয়ে এক ধাপ উপরে। তারা বেশি পেয়েছিল।"
+          },
+          {
+            "en": "A second reading, which al-Qurtubi attributes to al-Qutabi, treats in as an extra particle that adds nothing to the sense, so the clause says: We established them in what We established you in. Al-Qurtubi supports it with a line of verse recited by al-Akhfash, and a second line from another poet, in each of which in follows ma without negating anything. On this reading 'Ad and the Makkans were given the same kind of footing, and the comparison is one of likeness rather than rank.",
+            "bn": "দ্বিতীয় পাঠটি কুরতুবী কুতাবীর নামে আনেন। এখানে 'ইন' বাড়তি শব্দ, অর্থে কিছু যোগ করে না। তখন বাক্যের মানে: তোমাদের যাতে প্রতিষ্ঠা দিয়েছি, তাদেরও তাতেই প্রতিষ্ঠা দিয়েছিলাম। এর সমর্থনে কুরতুবী আখফাশের আবৃত্তি করা একটি কবিতার চরণ আনেন, সঙ্গে আরেক কবির আরেকটি চরণ। দুটোতেই 'মা'-র পরে 'ইন' এসেছে, কিন্তু কোনো কিছু নাকচ করেনি। এ পাঠে 'আদ আর মক্কাবাসী একই ধরনের অবস্থান পেয়েছিল। তুলনাটা তখন কে উপরে কে নিচে তা নিয়ে নয়, দুই পক্ষের মিল নিয়ে।"
+          },
+          {
+            "en": "The third reading, which al-Qurtubi introduces only with it is said, makes in conditional, with its answer left unspoken: We established them in that which, had We established you in it, your transgression would have been greater and your obstinacy harsher. The sentence ends there, and al-Qurtubi says the next clause makes a fresh start. He sets the three readings side by side and does not say which he prefers, so the difference is left here as he leaves it.",
+            "bn": "তৃতীয় পাঠটি কুরতুবী আনেন শুধু 'বলা হয়' বলে, কারও নাম ছাড়া। এতে 'ইন' শর্তবাচক, আর শর্তের জবাব উহ্য। অর্থ দাঁড়ায়: তাদের এমন কিছুতে প্রতিষ্ঠা দিয়েছিলাম, যা তোমাদের দিলে তোমাদের সীমালঙ্ঘন আরও বেড়ে যেত, জেদ আরও কঠিন হতো। বাক্য সেখানেই শেষ। কুরতুবী বলেন, পরের অংশ থেকে নতুন কথা শুরু। তিনটি পাঠ তিনি পাশাপাশি রাখেন, কোনটি তাঁর পছন্দ তা বলেন না। তাই মতভেদটা এখানেও সেভাবেই রইল, যেভাবে তিনি রেখে গেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "More Than Makkah Was Given",
+          "bn": "মক্কার চেয়ে বেশি পাওয়া"
+        },
+        "p": [
+          {
+            "en": "Most of the commentators fetched for this verse take the negative. At-Tabari glosses the clause as in what We did not establish you in, of this world, and supports it with two early reports. From Ibn 'Abbas, in a chain that reaches him through 'Ali, he relays a short gloss: We did not establish you. From Qatada he relays: He informed you that He gave the people what He did not give you. At-Tabari adds that the people of interpretation said much the same as he did.",
+            "bn": "এ আয়াতের যেসব তাফসীর দেখা হয়েছে, তার বেশির ভাগই 'না' অর্থটি নেয়। তাবারী বাক্যটির ব্যাখ্যা দেন এভাবে: দুনিয়ার যেসব জিনিসে তোমাদের প্রতিষ্ঠা দিইনি, তাতে। এর পক্ষে তিনি দুটি প্রাচীন বর্ণনা আনেন। আলীর সূত্রে ইবন আব্বাস (রাঃ) থেকে একটি ছোট ব্যাখ্যা: তোমাদের প্রতিষ্ঠা দিইনি। কাতাদা থেকে: তিনি তোমাদের জানিয়ে দিলেন, ওই জাতিকে তিনি এমন কিছু দিয়েছিলেন যা তোমাদের দেননি। তাবারী যোগ করেন, ব্যাখ্যাকারেরা মোটামুটি তাঁর কথার মতোই বলেছেন।"
+          },
+          {
+            "en": "Ibn Kathir reads it the same way and widens the subject to the past nations: We established them in this world with wealth and children, and gave them of it what We have not given you the like of, nor anything near it. Al-Baghawi and al-Muyassar also read the negative. As-Sa'di's wording runs differently. He glosses the clause as We established 'Ad as We established you, then warns the listeners not to think that what they were given is theirs alone or will ward off anything of Allah's punishment, since others were greater than them in establishment.",
+            "bn": "ইবন কাসীরও একইভাবে পড়েন, তবে বিষয়টা ছড়িয়ে দেন অতীতের সব জাতির উপর: দুনিয়াতে আমি তাদের ধনসম্পদ আর সন্তানসন্ততিতে প্রতিষ্ঠা দিয়েছিলাম, এমন পরিমাণে দিয়েছিলাম যার মতো তো দূরের কথা, তার কাছাকাছিও তোমাদের দিইনি। বাগাভী আর মুয়াসসারও 'না' অর্থ নেন। সা'দীর ভাষা অবশ্য অন্যদিকে যায়। তিনি ব্যাখ্যা করেন: তোমাদের যেমন প্রতিষ্ঠা দিয়েছি, 'আদকেও তেমন দিয়েছিলাম। তারপর শ্রোতাদের সাবধান করেন, তোমরা যা পেয়েছ তা শুধু তোমাদের জন্য, কিংবা তা আল্লাহর শাস্তি থেকে কিছু ঠেকাবে, এমন ভেবো না। কারণ প্রতিষ্ঠায় অন্যরা তোমাদের চেয়ে বড় ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Strength, Wealth and Long Years",
+          "bn": "শক্তি, সম্পদ আর দীর্ঘ আয়ু"
+        },
+        "p": [
+          {
+            "en": "What did the establishment consist of? The verse leaves it unlisted, and the commentators fill it in from different angles. At-Tabari names abundance of wealth, breadth of body and strength of frame. Al-Baghawi names strength of body, length of life and much wealth. Ibn Kathir names wealth and children. Al-Muyassar speaks more generally: Allah made easy for 'Ad the means of establishment in this world. The lists overlap more than they compete, and together they describe the things a people tends to count on as its security.",
+            "bn": "প্রতিষ্ঠাটা আসলে কী ছিল? আয়াত তার তালিকা দেয় না, তাফসীরকারেরা নানা দিক থেকে তা পূরণ করেন। তাবারীর তালিকায় আছে প্রচুর ধনসম্পদ, বিশাল দেহ আর মজবুত গড়ন। বাগাভীর তালিকায় দেহের শক্তি, দীর্ঘ আয়ু আর অঢেল সম্পদ। ইবন কাসীর বলেন ধনসম্পদ আর সন্তানসন্ততির কথা। মুয়াসসার কথাটা আরও সাধারণভাবে বলে: দুনিয়াতে প্রতিষ্ঠার সব উপকরণ আল্লাহ 'আদের জন্য সহজ করে দিয়েছিলেন। তালিকাগুলো একে অন্যের বিরোধী নয়, বরং অনেকটাই মিলে যায়। সব মিলিয়ে এগুলো সেই জিনিস, যাকে একটা জাতি নিজের নিরাপত্তা বলে ধরে নেয়।"
+          },
+          {
+            "en": "As-Sa'di frames it as blessing. Allah, he says, had poured great favours upon them, and they neither thanked Him nor remembered Him. He explains the establishment as being settled in the land, taking of its good things and enjoying its pleasures, and being given a lifespan in which whoever would take heed could take heed and the rightly guided could take admonition. That wording echoes 35:37, where those in the Fire are asked whether they were not given life long enough for this. Their wealth, children and troops, he adds, availed them nothing against Allah.",
+            "bn": "সা'দী বিষয়টিকে দেখেন নিয়ামত হিসেবে। তিনি বলেন, আল্লাহ তাদের উপর বড় বড় নিয়ামত ঢেলে দিয়েছিলেন, অথচ তারা তাঁর শোকরও করেনি, তাঁকে স্মরণও করেনি। তাঁর ব্যাখ্যায় প্রতিষ্ঠা মানে জমিনে থিতু হওয়া, তার ভালো জিনিস ভোগ করা, তার আনন্দ উপভোগ করা। আর এতটা আয়ু পাওয়া, যাতে উপদেশ নিতে চাইলে যে কেউ নিতে পারে, হেদায়াতপ্রাপ্ত ব্যক্তি শিক্ষা নিতে পারে। এ ভাষা ৩৫:৩৭ আয়াতের প্রতিধ্বনি। সেখানে জাহান্নামবাসীদের জিজ্ঞেস করা হয়, এর জন্য যথেষ্ট আয়ু কি তোমাদের দেওয়া হয়নি? সা'দী যোগ করেন, তাদের সম্পদ, সন্তান আর সৈন্যবাহিনী আল্লাহর মোকাবিলায় তাদের কোনো কাজে আসেনি।"
+          },
+          {
+            "en": "His phrase about the land's good things sits close to 46:20, a few verses earlier, where those brought before the Fire are told they used up their good things in their worldly life; that verse has its own reflection. Here the point is narrower. The gifts were real, and on as-Sa'di's reading they came with time enough to reflect. What he says was missing is thanks and remembrance, not the gifts themselves.",
+            "bn": "জমিনের ভালো জিনিস নিয়ে সা'দীর কথাটা কয়েক আয়াত আগের ৪৬:২০-এর খুব কাছাকাছি। সেখানে জাহান্নামের সামনে হাজির করা লোকদের বলা হয়, তোমরা দুনিয়ার জীবনেই নিজেদের ভালো জিনিসগুলো শেষ করে ফেলেছ। সে আয়াতের আলোচনা আলাদা। এখানে কথাটা আরও সরু। নিয়ামতগুলো সত্যিই ছিল, আর সা'দীর পাঠে সেগুলোর সঙ্গে ভেবে দেখার মতো সময়ও দেওয়া হয়েছিল। তাঁর কথায় যা অনুপস্থিত ছিল তা নিয়ামত নয়, শোকর আর আল্লাহর স্মরণ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing Lacking in Their Senses",
+          "bn": "ইন্দ্রিয়ে কোনো কমতি ছিল না"
+        },
+        "p": [
+          {
+            "en": "Wa-ja'alna lahum sam'an wa-absaran wa-af'idatan: and We made for them hearing, sight and hearts. At-Tabari gives each its purpose. Hearing was for listening to the admonitions of their Lord, sight for seeing the proofs of Allah, and hearts for understanding what would gladden and benefit them. Al-Muyassar keeps the same three: hearing with which they hear, sight with which they see, hearts with which they understand. Al-Qurtubi glosses af'ida as hearts with which they comprehend. The three are named as gifts before they are named as failures.",
+            "bn": "ওয়া জাআলনা লাহুম সাম'আন ওয়া আবসারান ওয়া আফইদাহ: আর আমি তাদের দিয়েছিলাম শ্রবণশক্তি, দৃষ্টিশক্তি ও হৃদয়। তাবারী প্রতিটির কাজ বলে দেন। কান ছিল রবের উপদেশ শোনার জন্য, চোখ আল্লাহর প্রমাণগুলো দেখার জন্য, আর হৃদয় বোঝার জন্য, কিসে তাদের খুশি আর কিসে তাদের উপকার। মুয়াসসারও একই তিনটি রাখে: কান, যা দিয়ে তারা শোনে; চোখ, যা দিয়ে দেখে; হৃদয়, যা দিয়ে বোঝে। কুরতুবী আফইদার ব্যাখ্যা দেন: এমন হৃদয়, যা দিয়ে তারা উপলব্ধি করে। ব্যর্থতার কথা আসার আগে তিনটিকেই আগে নিয়ামত হিসেবে গোনা হয়েছে।"
+          },
+          {
+            "en": "As-Sa'di draws the sharpest conclusion from the gift. There was, he says, no shortfall in their hearing, their sight or their minds, such that it could be said they left the truth out of ignorance or because they were unable to know it, and no flaw in their intellects. Then he adds one short line: but success (tawfiq) is in Allah's hand. He sets the two statements side by side and leaves them there. The verse itself goes on to name what they did with what they had: they kept rejecting Allah's signs.",
+            "bn": "এ নিয়ামত থেকে সবচেয়ে ধারালো সিদ্ধান্তটা টানেন সা'দী। তিনি বলেন, তাদের কান, চোখ বা মেধায় কোনো ঘাটতি ছিল না। তাই বলা যায় না যে তারা না জেনে, বা জানার সামর্থ্য না থাকায় সত্য ছেড়েছিল। তাদের বুদ্ধিতেও কোনো ত্রুটি ছিল না। তারপর তিনি ছোট্ট একটি বাক্য জুড়ে দেন: কিন্তু তাওফীক আল্লাহর হাতে। দুটি কথা তিনি পাশাপাশি রেখে দেন, এর বেশি কিছু বলেন না। আর আয়াত নিজেই এরপর জানায়, যা তারা পেয়েছিল তা দিয়ে তারা কী করেছে: আল্লাহর নিদর্শন তারা অস্বীকার করেই চলেছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Gifts Turned Against Their Owners",
+          "bn": "মালিকের বিরুদ্ধেই খাটানো নিয়ামত"
+        },
+        "p": [
+          {
+            "en": "Fa-ma aghna 'anhum: yet their hearing, their sight and their hearts availed them nothing. At-Tabari explains why. What they were given did not benefit them, he says, because they did not use it for the purpose for which it was given, and did not put it to work in what would save them from Allah's punishment; instead they used it in what drew them nearer to His displeasure. Al-Muyassar says the same in fewer words: they used them in what angers Allah against them, so they availed them nothing.",
+            "bn": "ফামা আগনা আনহুম: তবু তাদের কান, চোখ আর হৃদয় তাদের কোনো কাজে আসেনি। কেন আসেনি, তাবারী তা খুলে বলেন। যা দেওয়া হয়েছিল, তা যে কাজের জন্য দেওয়া, সে কাজে তারা লাগায়নি। আল্লাহর শাস্তি থেকে বাঁচাতে পারে এমন কাজেও খাটায়নি। বরং খাটিয়েছে এমন কাজে, যা তাদের আল্লাহর অসন্তুষ্টির আরও কাছে নিয়ে গেছে। তাই এগুলো তাদের কোনো উপকার করেনি। মুয়াসসার একই কথা বলে আরও অল্পে: আল্লাহ যাতে তাদের উপর রুষ্ট হন, এগুলো তারা সে কাজেই ব্যবহার করেছে, ফলে এগুলো তাদের কিছুই রক্ষা করতে পারেনি।"
+          },
+          {
+            "en": "The phrase min shay', of anything, is pressed hard. As-Sa'di reads it as neither little nor much. Al-Qurtubi supplies what the faculties could not avert: anything of Allah's punishment. Then comes the reason, idh kanu yajhaduna bi-ayatillah, since they used to reject the signs of Allah. Kanu with the present-tense verb describes a habit, a settled way rather than a single lapse. At-Tabari reads the signs as Allah's proofs, namely His messengers, and says they denied their prophethood; al-Qurtubi glosses yajhaduna simply as they disbelieve.",
+            "bn": "মিন শাইয়িন, অর্থাৎ কিছুই না, কথাটার উপর জোর পড়েছে। সা'দী এর মানে করেন: অল্পও না, বেশিও না। কুরতুবী বলে দেন, কী থেকে এগুলো রক্ষা করতে পারেনি: আল্লাহর শাস্তির কোনো কিছু থেকেই। তারপর আসে কারণ: ইয কানূ ইয়াজহাদূনা বিআয়াতিল্লাহ, যেহেতু তারা আল্লাহর নিদর্শন অস্বীকার করত। কানূ-র পরে বর্তমানকালের ক্রিয়া এলে তা অভ্যাস বোঝায়। একবারের ভুল নয়, স্থায়ী স্বভাব। তাবারীর ব্যাখ্যায় নিদর্শন মানে আল্লাহর প্রমাণ, অর্থাৎ তাঁর রাসূলগণ, আর তারা তাঁদের নবুওয়াত অস্বীকার করত। কুরতুবী ইয়াজহাদূনা-র সোজা অর্থ দেন: তারা কুফরি করত।"
+          },
+          {
+            "en": "As-Sa'di says the signs they rejected were those that point to Allah's oneness and to His being singled out in worship. The two glosses meet: the messengers came with signs, and the signs pointed to one Lord to be worshipped alone. 46:21 has already given Hud's message to his people in exactly those terms: do not worship except Allah.",
+            "bn": "সা'দী বলেন, যে নিদর্শনগুলো তারা অস্বীকার করেছিল, সেগুলো আল্লাহর একত্ব আর একমাত্র তাঁরই ইবাদতের দিকে ইঙ্গিত করে। দুই ব্যাখ্যা এখানে এসে মেলে। রাসূলগণ নিদর্শন নিয়ে এসেছিলেন, আর সেই নিদর্শন দেখিয়ে দিত এক রবকে, যাঁর ইবাদত হবে একা তাঁরই। হূদ (আঃ) তাঁর সম্প্রদায়কে ঠিক এই কথাই বলেছিলেন, ৪৬:২১ আয়াতে তা আগেই এসেছে: আল্লাহ ছাড়া আর কারও ইবাদত কোরো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Encircled by Their Own Jest",
+          "bn": "নিজেদের ঠাট্টাই হলো বেষ্টনী"
+        },
+        "p": [
+          {
+            "en": "Wa-haqa bihim ma kanu bihi yastahzi'un: and they were surrounded by what they used to mock. Al-Qurtubi glosses haqa as ahata, encompassed. Ibn Kathir names the thing: the punishment and exemplary penalty which they used to deny and whose coming they thought far-fetched. At-Tabari reads the clause as a return: what they mocked came back upon them, and the punishment they ridiculed and hastened came down on them. As-Sa'di adds who was mocked: the punishment fell that they had denied would ever happen, while they mocked the messengers who warned them of it.",
+            "bn": "ওয়া হাকা বিহিম মা কানূ বিহি ইয়াসতাহযিঊন: আর যা নিয়ে তারা ঠাট্টা করত, তা-ই তাদের ঘিরে ফেলল। কুরতুবী হাকা-র অর্থ দেন আহাতা, অর্থাৎ চারদিক থেকে বেষ্টন করল। ইবন কাসীর জিনিসটার নাম বলেন: সেই শাস্তি আর দৃষ্টান্তমূলক সাজা, যা তারা মিথ্যা বলত আর যার আসাকে অসম্ভব মনে করত। তাবারী বাক্যটিকে পড়েন ফিরে আসা হিসেবে। যা নিয়ে তারা বিদ্রূপ করত, তা তাদের উপরই ফিরে এল। যে শাস্তি নিয়ে তারা হাসাহাসি করত আর তাড়াতাড়ি চাইত, তা-ই তাদের উপর নেমে এল। সা'দী যোগ করেন কাকে নিয়ে ঠাট্টা হতো। যে শাস্তি কখনো আসবে না বলে তারা দাবি করত, তা-ই নেমে এল, আর যে রাসূলগণ তাদের সতর্ক করেছিলেন, তাঁদের নিয়েই তারা বিদ্রূপ করত।"
+          },
+          {
+            "en": "The hastening is the dare of 46:22, bring us what you promise us, and the cloud of 46:24 is where that dare was answered; both are told in their own places. This verse adds the shape of the ending. What they had kept at arm's length with jokes did not simply arrive. On al-Qurtubi's gloss it closed in on every side, and nothing named in the first clause of the verse, neither strength nor wealth nor years, stood between them and it.",
+            "bn": "তাড়াতাড়ি চাওয়ার কথাটা ৪৬:২২-এর সেই চ্যালেঞ্জ: তুমি যার ভয় দেখাচ্ছ তা নিয়ে এসো। আর ৪৬:২৪-এর মেঘে সেই চ্যালেঞ্জের জবাব এসেছিল। দুটোই নিজ নিজ জায়গায় বলা হয়েছে। এ আয়াত যোগ করে পরিণতির চেহারা। ঠাট্টা দিয়ে যে জিনিসকে তারা দূরে ঠেলে রেখেছিল, তা কেবল এসে হাজির হয়নি। কুরতুবীর ব্যাখ্যা অনুযায়ী তা চারপাশ থেকে তাদের ঘিরে ফেলেছিল। আয়াতের শুরুতে যা যা ছিল, শক্তি, সম্পদ, আয়ু, তার কোনোটাই তাদের আর শাস্তির মাঝখানে দাঁড়াতে পারেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hasten to Repentance First",
+          "bn": "আগেভাগে তওবার দিকে ছুটুন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari calls the verse a threat from Allah to Quraysh: beware lest there come upon you, for your disbelief in Allah and your denial of His messengers, what came upon 'Ad, and hasten to repentance before the retribution. Ibn Kathir turns it to every listener: beware, you who are addressed, of being like them, lest a punishment like theirs strike you in this world and the Hereafter. Al-Muyassar calls it a threat from Allah and a warning to the disbelievers. The next verse, 46:27, points to the destroyed towns around Makkah, and has its own place.",
+            "bn": "তাবারী আয়াতটিকে বলেন কুরাইশের প্রতি আল্লাহর হুঁশিয়ারি: সাবধান! আল্লাহর সঙ্গে কুফরি আর তাঁর রাসূলদের মিথ্যা বলার কারণে 'আদের উপর যা নেমেছিল, তা যেন তোমাদের উপরও না নামে। শাস্তি আসার আগেই তওবার দিকে ছুটে এসো। ইবন কাসীর কথাটা প্রত্যেক শ্রোতার দিকে ফেরান: হে সম্বোধিত লোকেরা, তাদের মতো হয়ে যেয়ো না, পাছে দুনিয়া ও আখিরাতে তাদের মতো শাস্তি তোমাদেরও পেয়ে বসে। মুয়াসসার একে বলে আল্লাহর হুঁশিয়ারি আর কাফিরদের প্রতি সতর্কবাণী। পরের আয়াত ৪৬:২৭ মক্কার চারপাশের ধ্বংস হওয়া জনপদের দিকে ইঙ্গিত করে, তার আলোচনা সেখানেই।"
+          },
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it, and no occasion of revelation is used here; its setting is its place in the passage on 'Ad. This also needs saying plainly. The verse describes 'Ad, a people the Qur'an says were destroyed, and it addresses the disbelievers of Quraysh who first heard it. It licenses nothing against any living person or community, and it gives no one the right to point at a strong nation's fall and pronounce it a punishment.",
+            "bn": "এ আয়াতের যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি। শানে নুযূলের কোনো বর্ণনাও এখানে নেওয়া হয়নি। আয়াতের প্রেক্ষাপট হলো 'আদ নিয়ে আলোচনার ভেতরে তার অবস্থান। আরেকটি কথা সোজাসুজি বলা দরকার। আয়াতটি বর্ণনা করে 'আদকে, কুরআন যাদের ধ্বংসপ্রাপ্ত জাতি বলেছে। আর সম্বোধন করে কুরাইশের সেই কাফিরদের, যারা প্রথম এটি শুনেছিল। আজ বেঁচে থাকা কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার ছাড়পত্র এ আয়াত দেয় না। কোনো শক্তিশালী জাতির পতনের দিকে আঙুল তুলে সেটাকে শাস্তি বলে ঘোষণা করার অধিকারও কাউকে দেয় না।"
+          },
+          {
+            "en": "What the verse leaves with the reader is a question about use. Hearing, sight and a working mind are the means by which a person meets the truth, and at-Tabari's three purposes, admonition heard, proofs seen, benefit understood, make a fair test for any day. Health, money and years are given too, and as-Sa'di's point stands: none of them is a shield against Allah. The step at-Tabari names is still open to every reader who hears the verse today: hasten to repentance before the retribution.",
+            "bn": "পাঠকের হাতে আয়াতটি রেখে যায় ব্যবহারের প্রশ্ন। কান, চোখ আর সচল বুদ্ধি দিয়েই মানুষ সত্যের মুখোমুখি হয়। তাবারীর বলা তিনটি কাজ, উপদেশ শোনা, প্রমাণ দেখা, উপকার বোঝা, যেকোনো দিনের জন্য ভালো একটা মাপকাঠি। স্বাস্থ্য, টাকা আর আয়ুও দেওয়া হয়েছে, আর সা'দীর কথাটা এখানে খাটে: এর কোনোটাই আল্লাহর বিরুদ্ধে ঢাল নয়। তাবারী যে পদক্ষেপের কথা বলেছেন, আজ যে পাঠক আয়াতটি শুনছেন, তাঁর জন্যও তা খোলা: শাস্তি আসার আগেই তওবার দিকে ছুটে আসুন।"
+          }
+        ]
+      }
+    ]
+  },
   "46:29": {
     "sections": [
       {
