@@ -54369,6 +54369,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Look up at the tall palm and its layered fruit, and let provision you never made remind you of the One who will raise the dead.",
     "lessonBn": "উঁচু খেজুরগাছ আর তার থরে থরে সাজানো ফলের দিকে তাকান। যে রিযক আপনি নিজে বানাননি, তা আপনাকে মনে করিয়ে দিক তাঁর কথা, যিনি মৃতদের আবার জীবিত করবেন।"
+  },
+  "50:14": {
+    "reflectionEn": "Nine Arabic words close a roll call of ruined nations. Two last names are added, the people of the thicket and the people of Tubba', and then one verdict covers every name on the list: each denied the messengers, so My threat fell due. The surah does not stop to tell their stories. It says only that each was sent a messenger, refused him, and met what it had been warned of. The list was first read aloud to people doing the same thing, and they were meant to see themselves in it. A warning heard many times can stop sounding like a warning at all. So I ask which truth I have been hearing for years without ever answering it.",
+    "reflectionBn": "আরবিতে নয়টি শব্দে ধ্বংস হয়ে যাওয়া জাতিগুলোর তালিকা শেষ হয়। শেষে যোগ হয় আরও দুটি নাম, আইকাবাসী আর তুব্বার জাতি। তারপর একটিমাত্র রায় তালিকার সবাইকে ঢেকে দেয়: প্রত্যেকেই রাসূলদের মিথ্যা বলেছিল, ফলে আমার হুমকি তাদের উপর সত্য হয়ে নেমেছিল। কারও কাহিনি বলতে সূরা থামে না। শুধু জানায়, প্রত্যেকের কাছে রাসূল এসেছিলেন, তারা তাঁকে ফিরিয়ে দিয়েছিল, আর যে বিষয়ে সাবধান করা হয়েছিল ঠিক সেটাই তাদের ধরেছিল। তালিকাটা প্রথম শোনানো হয়েছিল এমন লোকদের, যারা নিজেরাও একই কাজ করছিল, যাতে তারা এর ভেতরে নিজেদের চেহারা দেখতে পায়। বারবার শোনা সতর্কবাণী একসময় আর সতর্কবাণী বলে মনে হয় না। তাই নিজেকে জিজ্ঞেস করি, কোন সত্য আমি বছরের পর বছর শুনে আসছি, অথচ একবারও তার জবাব দিইনি?",
+    "pointsEn": [
+      "Which reminder have I heard so often that it no longer feels addressed to me?",
+      "On what grounds do I assume I am safer than those who were warned before me?",
+      "If I set aside one part of what the messengers brought, have I quietly set aside the rest along with it?",
+      "When I read of ruined nations, do I look for my own conduct in the list, or only for other people's?",
+      "What warning is still only a warning for me today, and what would answering it look like this week?"
+    ],
+    "pointsBn": [
+      "কোন উপদেশ আমি এত বেশিবার শুনেছি যে এখন আর মনে হয় না কথাটা আমাকে বলা হচ্ছে?",
+      "আমার আগে যাদের সাবধান করা হয়েছিল, তাদের চেয়ে আমি নিরাপদ, এই ভরসা আমি কিসের জোরে করি?",
+      "রাসূলগণ যা এনেছেন তার একটা অংশ যদি সরিয়ে রাখি, তবে কি চুপচাপ বাকিটাও তার সঙ্গে সরিয়ে রাখছি না?",
+      "ধ্বংসপ্রাপ্ত জাতিদের কথা পড়ার সময় আমি কি তালিকায় নিজের আচরণ খুঁজি, নাকি শুধু অন্যদেরটা?",
+      "কোন সতর্কবাণী আজও আমার জন্য শুধু সতর্কবাণীই রয়ে গেছে? এ সপ্তাহে তার জবাব দিতে হলে আমাকে কী করতে হবে?"
+    ],
+    "lessonEn": "Hear each warning while it is still only a warning, and never assume you are safer than those who were warned before you and refused.",
+    "lessonBn": "সতর্কবাণী যতক্ষণ শুধু সতর্কবাণী, ততক্ষণই তা কানে তুলুন। আর কখনো ভাববেন না, আপনার আগে যারা সাবধানবাণী শুনেও মুখ ফিরিয়েছিল, তাদের চেয়ে আপনি বেশি নিরাপদ।"
   }
 };
 

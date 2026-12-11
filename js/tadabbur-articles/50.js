@@ -903,6 +903,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "50:14": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Roll Reaches Its Verdict",
+          "bn": "তালিকা পৌঁছায় রায়ে"
+        },
+        "p": [
+          {
+            "en": "Wa-ashabu l-aykati wa-qawmu Tubba': and the people of the thicket and the people of Tubba'. Nine Arabic words finish a list that began two verses back with the people of Noah. Six names came before, and these two close the roll. The last five words then give the sentence the whole list was moving towards: kullun kadhdhaba r-rusula fa-haqqa wa'id, each denied the messengers, so My threat fell due. Al-Muyassar reads 50:12 to 50:14 as one continuous statement that ends on this verdict.",
+            "bn": "ওয়া আসহাবুল আইকাতি ওয়া কাওমু তুব্বা: আর আইকাবাসী ও তুব্বার জাতি। দুই আয়াত আগে নূহের জাতিকে দিয়ে যে তালিকা শুরু হয়েছিল, আরবি নয়টি শব্দে তা শেষ হয়। আগে এসেছে ছয়টি নাম, এ দুটি দিয়ে তালিকা বন্ধ হলো। এরপর শেষ পাঁচ শব্দে আসে সেই বাক্য, পুরো তালিকা যার দিকে এগোচ্ছিল: কুল্লুন কাযযাবার রুসুলা ফাহাক্কা ওয়াঈদ, প্রত্যেকেই রাসূলদের মিথ্যা বলেছিল, ফলে আমার হুমকি সত্য হয়ে নেমেছিল। মুয়াসসার ৫০:১২ থেকে ৫০:১৪ পর্যন্ত একটানা একটি বক্তব্য হিসেবে পড়ে, যা এই রায়ে গিয়ে থামে।"
+          },
+          {
+            "en": "Al-Muyassar also says before whom the list is held up: before these polytheists of Quraysh, these peoples had denied. The two names in this verse are the least familiar of the eight, and the surah adds nothing to them here: no story, no prophet's name, no account of how they ended. What the commentators supply about each comes next, kept to what the texts fetched for this verse actually say. The first six names are treated in the article on 50:12 and 50:13.",
+            "bn": "তালিকাটা কাদের সামনে তুলে ধরা হচ্ছে, মুয়াসসার সেটাও বলে দেয়: কুরাইশের এই মুশরিকদের আগে এ জাতিগুলো অস্বীকার করেছিল। আটটি নামের মধ্যে এ আয়াতের দুটিই সবচেয়ে কম পরিচিত। অথচ সূরা এখানে তাদের নিয়ে আর কিছু যোগ করে না। কোনো কাহিনি নেই, কোনো নবীর নাম নেই, কীভাবে তাদের শেষ হলো তারও বর্ণনা নেই। তাফসীরকারেরা প্রত্যেকের সম্পর্কে যা দেন, তা সামনে আসছে, আর তা সীমিত থাকবে এ আয়াতের জন্য সংগ্রহ করা লেখায় যা সত্যিই আছে তার মধ্যে। প্রথম ছয়টি নামের আলোচনা আছে ৫০:১২ ও ৫০:১৩ আয়াতের প্রবন্ধে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A People Named for Trees",
+          "bn": "গাছের নামে পরিচিত এক জাতি"
+        },
+        "p": [
+          {
+            "en": "Ayka is a word for trees. Qatada, in a report that at-Tabari files under 50:13, explains it as trees grown into one another. Ma'arif al-Qur'an renders it a dense bush, a wood or a forest, and says these people lived in such a place. Al-Jalalayn calls it a small forest. The name tells where they lived before it tells anything they did, much as the people of ar-Rass, earlier in the list, are known by a well.",
+            "bn": "আইকা শব্দটা গাছের সঙ্গে জড়িত। তাবারী ৫০:১৩ আয়াতের অধীনে কাতাদার একটি বর্ণনা এনেছেন, সেখানে আইকার ব্যাখ্যা: একটার সঙ্গে আরেকটা জড়িয়ে যাওয়া গাছপালা। মাআরিফুল কুরআন এর অর্থ করে ঘন ঝোপ, বন বা জঙ্গল, আর বলে এরা এমনই এক জায়গায় বাস করত। জালালাইন বলে, ছোট একটি বন। তাদের কাজের কথা বলার আগে নামটা জানিয়ে দেয় তারা কোথায় থাকত। তালিকার আগের দিকে রাস্‌সের লোকেরাও যেমন পরিচিত একটি কূপের নামে।"
+          },
+          {
+            "en": "Whose people they were, the commentaries agree. Ibn Kathir says they are the nation of Shu'ayb (AS), and al-Muyassar says the same. As-Sa'di puts it as a plain sentence: the people of the thicket denied Shu'ayb. Ma'arif al-Qur'an adds that Shu'ayb was sent to them, that they disobeyed him, and that they were destroyed by divine punishment. Qatada's further report, that the thicket and ar-Rass were two nations sent one prophet, is given in the article on 50:12 and 50:13.",
+            "bn": "এরা কার জাতি, এ নিয়ে তাফসীরগুলো একমত। ইবন কাসীর বলেন, এরা শুআইব (আঃ)-এর জাতি, মুয়াসসারও তা-ই বলে। সা'দী সোজা এক বাক্যে বলেন: আইকাবাসী শুআইবকে মিথ্যা বলেছিল। মাআরিফুল কুরআন যোগ করে, শুআইবকে তাদের কাছে পাঠানো হয়েছিল, তারা তাঁর অবাধ্য হয়েছিল, আর আল্লাহর শাস্তিতে ধ্বংস হয়েছিল। কাতাদার আরেকটি বর্ণনা আছে: আইকা আর রাস্‌স ছিল দুটি জাতি, যাদের কাছে একজন নবীই পাঠানো হয়েছিল। সে আলোচনা আছে ৫০:১২ ও ৫০:১৩ আয়াতের প্রবন্ধে।"
+          },
+          {
+            "en": "The Qur'an tells their story elsewhere. In 26:176 the same people are said to have denied the messengers, in the plural, and the verses after it give Shu'ayb's (AS) call and their answer, ending in 26:189 with the punishment of the day of the overshadowing cloud. Sahl at-Tustari, commenting under 50:12, adds an inner reading beside the plain one: the dwellers in the wood are those who chase their desires. He offers it as an inner meaning, not as a replacement for the plain sense.",
+            "bn": "তাদের কাহিনি কুরআন অন্য জায়গায় বলেছে। ২৬:১৭৬ আয়াতে এই লোকদের সম্পর্কেই বলা হয়েছে, তারা রাসূলদের মিথ্যা বলেছিল, সেখানেও বহুবচনে। পরের আয়াতগুলোতে আছে শুআইব (আঃ)-এর দাওয়াত আর তাদের জবাব, যা শেষ হয় ২৬:১৮৯ আয়াতে, মেঘের ছায়ার দিনের শাস্তিতে। সাহল তুসতারী ৫০:১২ আয়াতের আলোচনায় সরল অর্থের পাশে একটি ভেতরের অর্থও দেন: বনের বাসিন্দারা হলো প্রবৃত্তির পেছনে ছোটা লোকেরা। তিনি একে ভেতরের অর্থ হিসেবেই বলেন, সরল অর্থের বদলে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tubba', Name or Title",
+          "bn": "তুব্বা: নাম, না উপাধি"
+        },
+        "p": [
+          {
+            "en": "The second name is a people known through its king. Ibn Kathir says only that Tubba' is the Yemeni, and that he has told his story in Surat ad-Dukhan and need not repeat it. Ma'arif al-Qur'an also sends the reader to 44:37, the one other verse that names the people of Tubba'. Al-Muyassar calls him Tubba' the Himyari, that is, of the people of Himyar, and al-Baghawi says the same and gives his name as As'ad Abu Karib.",
+            "bn": "দ্বিতীয় নামটি এমন এক জাতির, যাদের চেনা যায় তাদের রাজার নামে। ইবন কাসীর শুধু বলেন, তুব্বা হলেন ইয়ামানী, তাঁর কাহিনি তিনি সূরা দুখানে বলে এসেছেন, এখানে আর দোহরানোর দরকার নেই। মাআরিফুল কুরআনও পাঠককে পাঠায় ৪৪:৩৭ আয়াতে। তুব্বার জাতির নাম কুরআনে আর ওই একটি আয়াতেই আছে। মুয়াসসার তাঁকে বলে হিময়ারী তুব্বা, অর্থাৎ হিময়ার গোত্রের। বাগাভীও তা-ই বলেন, আর তাঁর নাম জানান আসআদ আবু কারিব।"
+          },
+          {
+            "en": "Others treat the word as a title. As-Sa'di says a Tubba' was any king who ruled Yemen in the time before Islam, and Ma'arif al-Qur'an calls it the title of the king of Yemen. Tanwir al-Miqbas, a commentary attributed to Ibn 'Abbas, explains the word: he was called Tubba' for the great number of his followers, his atba'. Here the commentators part. Al-Baghawi names one man, while as-Sa'di holds that Allah did not tell us which Tubba' is meant. The difference is left where it stands.",
+            "bn": "কেউ কেউ শব্দটাকে উপাধি হিসেবে দেখেন। সা'দী বলেন, ইসলামের আগের যুগে যে-ই ইয়ামানের রাজা হতেন, তিনিই তুব্বা। মাআরিফুল কুরআনও বলে, এটা ইয়ামানের রাজার উপাধি। ইবন আব্বাসের নামে প্রচলিত তাফসীর তানভীরুল মিকবাস নামটার কারণও বলে: অনুসারী, অর্থাৎ আতবা, অনেক বেশি ছিল বলে তাঁকে তুব্বা বলা হতো। এখানে তাফসীরকারদের পথ আলাদা হয়ে যায়। বাগাভী একজন নির্দিষ্ট মানুষের নাম বলেন। আর সা'দীর মতে, কোন তুব্বা উদ্দেশ্য, আল্লাহ তা আমাদের জানাননি। মতভেদটা যেমন আছে তেমনই রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "His People, Not the King",
+          "bn": "দায় জাতির, রাজার নয়"
+        },
+        "p": [
+          {
+            "en": "One detail in the wording draws comment. The verse does not count Tubba' among the deniers; it names his people. Al-Baghawi carries Qatada's remark on exactly this: Allah blamed the people of Tubba' and did not blame Tubba'. Al-Jalalayn gives the reason. Tubba', it says, had submitted to God and called his people to the same submission, and they denied him. Tanwir al-Miqbas also describes him as one who surrendered to Allah. On these readings the king and his nation stand on opposite sides of the verdict.",
+            "bn": "আয়াতের শব্দচয়নের একটি খুঁটিনাটি তাফসীরকারদের নজর কেড়েছে। আয়াত তুব্বাকে অস্বীকারকারীদের মধ্যে গোনে না, নাম নেয় তাঁর জাতির। বাগাভী ঠিক এ বিষয়ে কাতাদার কথা আনেন: আল্লাহ নিন্দা করেছেন তুব্বার জাতির, তুব্বার নয়। কারণটা জালালাইনে আছে। তুব্বা নিজে আল্লাহর কাছে আত্মসমর্পণ করেছিলেন, জাতিকেও সেদিকে ডেকেছিলেন, আর তারা তাঁকে অস্বীকার করেছিল। তানভীরুল মিকবাসও তাঁকে আল্লাহর কাছে আত্মসমর্পণকারী বলে। এসব ব্যাখ্যায় রাজা আর তাঁর জাতি রায়ের দুই বিপরীত দিকে দাঁড়িয়ে।"
+          },
+          {
+            "en": "At-Tabari, in his text filed under 50:13, adds from Ibn Ishaq that the people of Tubba' worshipped idols. He then relays longer reports, from 'Abdullah ibn Salam and from Ibn Ishaq, of a trial by fire in Yemen over Tubba' and his faith. None of them is traced to the Prophet ﷺ, and they are not retold here. He also relays, through Ibn Lahi'a, a saying attributed to the Prophet ﷺ about Tubba'. It carries no grading in the sources fetched here, so it is only mentioned.",
+            "bn": "তাবারী ৫০:১৩ আয়াতের অধীনে রাখা লেখায় ইবন ইসহাক থেকে যোগ করেন, তুব্বার জাতি মূর্তিপূজা করত। এরপর তিনি আরও দীর্ঘ কিছু বর্ণনা আনেন, আব্দুল্লাহ ইবন সালাম (রাঃ) থেকে এবং ইবন ইসহাক থেকে। সেগুলোর বিষয় ইয়ামানে আগুনের এক পরীক্ষা, তুব্বা আর তাঁর দ্বীনকে ঘিরে। এর কোনোটিই নবী ﷺ পর্যন্ত পৌঁছায় না, তাই এখানে সেগুলো আবার বলা হলো না। ইবন লাহীআর সূত্রে তাবারী তুব্বা সম্পর্কে নবী ﷺ-এর নামে একটি কথাও আনেন। এখানে সংগ্রহ করা উৎসে এর কোনো মান নির্ণয় নেই, তাই শুধু উল্লেখ করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Messenger Left Unnamed",
+          "bn": "যে রাসূলের নাম বলা হয়নি"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di stops on what the verse leaves out. The people of Tubba', he writes, denied the messenger Allah sent to them, and Allah did not tell us who that messenger was, nor which of the Tubba's is meant. His explanation, offered with \"and Allah knows best\", is that the matter was well known to the Arabs. These were among the ancient Arabs, whose affairs did not escape the Arabs, least of all so great an event as this. For the first hearers the name alone called up the story.",
+            "bn": "আয়াত যা বলেনি, সা'দী সেখানে থামেন। তিনি লেখেন, তুব্বার জাতি সেই রাসূলকে অস্বীকার করেছিল, যাঁকে আল্লাহ তাদের কাছে পাঠিয়েছিলেন। কিন্তু সে রাসূল কে ছিলেন, আর তুব্বাদের মধ্যে কোন তুব্বা উদ্দেশ্য, আল্লাহ আমাদের জানাননি। কারণ হিসেবে তিনি বলেন, আর আল্লাহই ভালো জানেন: আরবদের কাছে বিষয়টা সুপরিচিত ছিল। এরা ছিল প্রাচীন খাঁটি আরবদের অন্তর্ভুক্ত, যাদের ঘটনাবলি আরবদের অজানা থাকত না, বিশেষত এত বড় একটি ঘটনা। প্রথম শ্রোতাদের কাছে শুধু নামটুকুই পুরো কাহিনি মনে করিয়ে দিত।"
+          },
+          {
+            "en": "That reserve is worth keeping. The sources fetched here name Tubba' himself in more than one way, but none names the messenger sent to his people, and this article does not supply one. What the verse fixes is enough: a messenger came, the people heard him, they denied him, and the threat fell due. The same holds for every name on the list, whether the Qur'an tells the story at length elsewhere, as with the thicket, or, as with Tubba', leaves nearly all of it to its first hearers.",
+            "bn": "এই সংযম ধরে রাখার মতো। এখানে সংগ্রহ করা উৎসগুলো তুব্বার পরিচয় নানাভাবে দেয়, কিন্তু তাঁর জাতির কাছে পাঠানো রাসূলের নাম কোনোটিই বলে না। এ প্রবন্ধও কোনো নাম জুড়ে দেবে না। আয়াত যা নিশ্চিত করে, তা-ই যথেষ্ট। একজন রাসূল এসেছিলেন, লোকেরা তাঁর কথা শুনেছিল, তাঁকে অস্বীকার করেছিল, আর হুমকি সত্য হয়ে নেমেছিল। তালিকার প্রতিটি নামের বেলায় একই কথা। আইকার মতো কারও কাহিনি কুরআন অন্যত্র বিস্তারিত বলেছে, আবার তুব্বার মতো কারও প্রায় সবটুকুই ছেড়ে দিয়েছে প্রথম শ্রোতাদের জানার উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Each Nation, Every Messenger",
+          "bn": "প্রতিটি জাতি, সব রাসূল"
+        },
+        "p": [
+          {
+            "en": "Kullun kadhdhaba: each one denied. The word kull is singular in form and the verb with it is singular too, so the sentence takes the nations one at a time. Ibn Kathir reads it so: each of these nations and these generations denied its messenger. Al-Qurtubi says each of these denying nations denied the messengers, and al-Baghawi, each of those mentioned. No nation on the list is a bystander to another's denial. Each answers for its own.",
+            "bn": "কুল্লুন কাযযাবা: প্রত্যেকেই অস্বীকার করেছিল। আরবিতে কুল্লুন শব্দটি রূপে একবচন, তার সঙ্গের ক্রিয়াটিও একবচন। ফলে বাক্যটা জাতিগুলোকে একটা একটা করে ধরে। ইবন কাসীরও এভাবে পড়েন: এই জাতিগুলো আর এই প্রজন্মগুলোর প্রত্যেকে নিজ নিজ রাসূলকে মিথ্যা বলেছিল। কুরতুবী বলেন, এই অস্বীকারকারী জাতিগুলোর প্রত্যেকে রাসূলদের মিথ্যা বলেছিল। বাগাভী বলেন, উল্লিখিতদের প্রত্যেকে। তালিকার কোনো জাতি অন্যের অস্বীকারের নিছক দর্শক নয়। প্রত্যেকে জবাবদিহি করবে নিজেরটার।"
+          },
+          {
+            "en": "Yet the object is plural: ar-rusul, the messengers. Ibn Kathir explains that whoever denies one messenger is as if he had denied them all, a point the article on 50:12 and 50:13 sets out with his proof from 26:105. He adds one more step here: had all the messengers come to them, they would have denied every one. The thicket fits the pattern exactly. In 26:176 they too are said to have denied the messengers, and the verses after it name only Shu'ayb (AS) as speaking to them.",
+            "bn": "অথচ কর্মটি বহুবচন: আর-রুসুল, রাসূলগণ। ইবন কাসীর ব্যাখ্যা করেন, যে একজন রাসূলকে অস্বীকার করে, সে যেন সব রাসূলকেই অস্বীকার করল। ২৬:১০৫ আয়াত দিয়ে তাঁর এ যুক্তির আলোচনা আছে ৫০:১২ ও ৫০:১৩ আয়াতের প্রবন্ধে। এখানে তিনি আরও এক ধাপ এগোন: সব রাসূলও যদি তাদের কাছে আসতেন, তারা প্রত্যেককেই অস্বীকার করত। আইকাবাসীরা ঠিক এই ছকেই পড়ে। ২৬:১৭৬ আয়াতে তাদের সম্পর্কেও বলা হয়েছে, তারা রাসূলদের মিথ্যা বলেছিল। অথচ পরের আয়াতগুলোতে তাদের সঙ্গে কথা বলতে দেখা যায় শুধু শুআইব (আঃ)-কে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Threat Fell Due",
+          "bn": "যখন হুমকি সত্য হলো"
+        },
+        "p": [
+          {
+            "en": "Fa-haqqa wa'id: so My threat fell due. At-Tabari explains: the threat We made them for their disbelief in Allah became binding on them, and the punishment and the vengeance came down on them. Al-Baghawi says simply, My punishment became binding on them. Al-Qurtubi spells the word out with its pronoun, wa'idi, My threat, and pairs it with My punishment. Al-Muyassar keeps the same line: the threat Allah had made them for their disbelief fell due.",
+            "bn": "ফাহাক্কা ওয়াঈদ: ফলে আমার হুমকি সত্য হয়ে নেমেছিল। তাবারী ব্যাখ্যা করেন: আল্লাহর প্রতি কুফরির কারণে তাদের যে হুমকি আমি দিয়েছিলাম, তা তাদের উপর অবধারিত হয়ে গেল, আর আযাব ও প্রতিশোধ তাদের উপর নেমে এল। বাগাভী সংক্ষেপে বলেন, আমার শাস্তি তাদের জন্য অবধারিত হলো। কুরতুবী শব্দটাকে তার সর্বনামসহ পুরো লেখেন, ওয়াঈদী, আমার হুমকি, আর পাশে জোড়েন আমার শাস্তি। মুয়াসসারও একই পথে: কুফরির কারণে আল্লাহ তাদের যে হুমকি দিয়েছিলেন, তা তাদের উপর সত্য হলো।"
+          },
+          {
+            "en": "The word wa'id runs through the surah. Here it is a threat already carried out on nations of the past. In 50:20 the Horn is blown, and that is the Day of the threat. In 50:45, the surah's last verse, the Prophet ﷺ is told to remind with the Qur'an whoever fears My threat. The first fell on others in history, the second waits for everyone, and the third names who gains from hearing of both. Mujahid, in at-Tabari, says what they were destroyed by is told to frighten these.",
+            "bn": "ওয়াঈদ শব্দটা পুরো সূরা জুড়ে ফিরে ফিরে আসে। এখানে তা এমন হুমকি, যা অতীতের জাতিগুলোর উপর আগেই কার্যকর হয়ে গেছে। ৫০:২০ আয়াতে শিঙায় ফুঁ দেওয়া হয়, আর সেটাই হুমকির দিন। সূরার শেষ আয়াত ৫০:৪৫-এ নবী ﷺ-কে বলা হয়, যে আমার হুমকিকে ভয় করে, তাকে কুরআন দিয়ে উপদেশ দিন। প্রথমটা ইতিহাসে অন্যদের উপর নেমেছে, দ্বিতীয়টা সবার জন্য অপেক্ষা করছে, আর তৃতীয়টা বলে দেয় দুটোর কথা শুনে কে লাভবান হয়। তাবারীর বর্ণনায় মুজাহিদ বলেন, যা দিয়ে তাদের ধ্বংস করা হয়েছিল, তা বলা হয়েছে এদের ভয় দেখাতে।"
+          },
+          {
+            "en": "At-Tabari states the purpose outright. Allah described His punishment of these deniers to frighten the polytheists of Quraysh, and to let them know that if they did not turn back from denying His Messenger Muhammad ﷺ, He would bring on them the like of what He brought on those. The verb at-Tabari uses for turning back, yunibu, is from the same root as munib in 50:8, the servant who turns to Allah, for whom the signs of the earth were laid out a few verses earlier.",
+            "bn": "উদ্দেশ্যটা তাবারী খোলাখুলি বলেন। এই অস্বীকারকারীদের উপর নিজের শাস্তির বর্ণনা আল্লাহ দিয়েছেন কুরাইশের মুশরিকদের ভয় দেখাতে। তিনি তাদের জানিয়ে দিচ্ছিলেন, তাঁর রাসূল মুহাম্মাদ ﷺ-কে অস্বীকার করা থেকে তারা ফিরে না এলে, ওদের উপর যা নামিয়েছিলেন, এদের উপরও তেমনটাই নামাবেন। ফিরে আসা বোঝাতে তাবারী যে ক্রিয়া ব্যবহার করেন, ইউনীবু, তার ধাতু আর ৫০:৮ আয়াতের মুনীব শব্দের ধাতু একই। মুনীব হলো আল্লাহর দিকে ফেরা বান্দা, যার জন্য কয়েক আয়াত আগে পৃথিবীর নিদর্শনগুলো সাজিয়ে দেখানো হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Better Than Those Before",
+          "bn": "আগের জাতিগুলোর চেয়ে উত্তম নয়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di turns the warning to its hearers directly. You who deny Muhammad ﷺ, he writes, are not better than them, nor are their messengers more honoured with Allah than yours; so beware their crime, lest what struck them strike you. Ibn Kathir reaches the same end: let those addressed beware of meeting what those nations met, for they have denied their messenger as those denied theirs. The question of 44:37, whether these are better or the people of Tubba', asks the same thing.",
+            "bn": "সা'দী সতর্কবাণীটা সরাসরি শ্রোতাদের দিকে ঘুরিয়ে দেন। মুহাম্মাদ ﷺ-কে যারা অস্বীকার করছিল, তাদের উদ্দেশে তিনি লেখেন: তারা ওই জাতিগুলোর চেয়ে ভালো নয়, আর ওদের রাসূলগণও আল্লাহর কাছে তাদের রাসূলের চেয়ে বেশি সম্মানিত নন। কাজেই তারা যেন ওদের অপরাধ থেকে সাবধান হয়, যাতে ওদের উপর যা নেমেছিল তা তাদের উপর না নামে। ইবন কাসীরও একই সিদ্ধান্তে পৌঁছান: সম্বোধিত লোকেরা সাবধান হোক, ওই জাতিগুলোর যা ঘটেছিল তা যেন তাদের না ঘটে, কারণ ওরা যেমন নিজেদের রাসূলকে মিথ্যা বলেছিল, এরাও তেমনি বলেছে। ৪৪:৩৭ আয়াতের প্রশ্নও একই কথা জিজ্ঞেস করে: এরা ভালো, নাকি তুব্বার জাতি?"
+          },
+          {
+            "en": "Al-Jalalayn hears a second note, meant for the Prophet ﷺ himself: those nations denied as your tribe Quraysh have denied you, so do not be grieved by their disbelief. Maududi, commenting on 50:12 to 50:14 together, calls the passage a reasoning from history for the Hereafter. Every nation that denied it, he argues, sank into moral ruin and was removed, and when evil results follow a course of action again and again, that proves the course runs against the truth.",
+            "bn": "জালালাইন এখানে আরেকটি সুরও শোনে, যা নবী ﷺ-এর নিজের জন্য: আপনার গোত্র কুরাইশ যেমন আপনাকে অস্বীকার করেছে, ওই জাতিগুলোও তেমনি অস্বীকার করেছিল, তাই তাদের কুফরিতে দুঃখ পাবেন না। মওদূদী ৫০:১২ থেকে ৫০:১৪ একসঙ্গে আলোচনা করে অংশটাকে বলেন আখিরাতের পক্ষে ইতিহাস থেকে যুক্তি। তাঁর যুক্তি, যে জাতিই আখিরাত অস্বীকার করেছে, সে নৈতিক অধঃপতনে ডুবেছে আর দুনিয়া থেকে মুছে গেছে। কোনো পথে চললে যদি বারবার মন্দ ফলই আসে, তবে সেটাই প্রমাণ যে পথটা সত্যের বিরুদ্ধে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Read Aloud Before the Verdict",
+          "bn": "রায়ের আগেই শোনানো তালিকা"
+        },
+        "p": [
+          {
+            "en": "Two things need saying plainly. The verse describes what it describes: nations long gone that denied their messengers, and a punishment Allah carried out on them. The denial was theirs; the verse records no failing in the messengers. It identifies no people living today, in Yemen or anywhere else, and no community of any faith, with the thicket or with Tubba', and it licenses no one to treat any present people as marked for their fate. And no commentary fetched for this verse attaches a graded hadith to it.",
+            "bn": "দুটি কথা সোজাসুজি বলা দরকার। আয়াত ঠিক ততটুকুই বলে, যতটুকু বলে: বহু আগে বিলুপ্ত কিছু জাতি তাদের রাসূলদের অস্বীকার করেছিল, আর আল্লাহ তাদের উপর শাস্তি কার্যকর করেছিলেন। অস্বীকার ছিল তাদেরই, রাসূলদের কোনো ত্রুটির কথা আয়াতে নেই। আজকের কোনো জাতিকে, ইয়ামানে হোক বা অন্য কোথাও, কিংবা কোনো ধর্মের কোনো সম্প্রদায়কে আয়াত আইকাবাসী বা তুব্বার জাতির সঙ্গে এক করে না। বর্তমানের কোনো জাতিকে তাদের পরিণতির জন্য চিহ্নিত ভাবার অনুমতিও কাউকে দেয় না। আর এ আয়াতের জন্য সংগ্রহ করা কোনো তাফসীর এর সঙ্গে মান নির্ণীত কোনো হাদীস যুক্ত করেনি।"
+          },
+          {
+            "en": "The list was read first to people doing exactly what it describes, and it asked them to find themselves in it before the verdict became theirs as well. A reader today stands where they stood, on the near side of the threat. Most of us have heard such reminders so often that they no longer sound addressed to us. The verse answers that habit with its plainest word, each: each nation, each hearing, each its own account. The warning is still only a warning, and turning back is still open.",
+            "bn": "তালিকাটা প্রথম শোনানো হয়েছিল এমন লোকদের, যারা হুবহু সেই কাজই করছিল যার কথা এতে আছে। তাদের কাছে চাওয়া হয়েছিল, রায় তাদের উপরও নেমে আসার আগেই তারা যেন এর মধ্যে নিজেদের খুঁজে পায়। আজকের পাঠকও দাঁড়িয়ে আছেন সেখানেই, হুমকির এপারে। আমরা অনেকেই এমন উপদেশ এত বেশি শুনেছি যে এখন আর মনে হয় না কথাগুলো আমাদেরকেই বলা হচ্ছে। এ অভ্যাসের জবাব আয়াত দেয় তার সবচেয়ে সাদামাটা শব্দে: প্রত্যেকে। প্রত্যেক জাতি, প্রত্যেক শ্রোতা, প্রত্যেকের নিজের হিসাব। সতর্কবাণী এখনো শুধু সতর্কবাণী, আর ফিরে আসার পথ এখনো খোলা।"
+          }
+        ]
+      }
+    ]
+  },
   "50:16": {
     "sections": [
       {
