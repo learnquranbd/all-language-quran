@@ -4319,6 +4319,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "53:57": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Verb Meeting Its Own Noun",
+          "bn": "একই ধাতুর ক্রিয়া ও নাম"
+        },
+        "p": [
+          {
+            "en": "Azifat al-azifah: the Approaching has approached. The verse is two Arabic words, a verb and its subject, and both are built from the same root, a-z-f. Ma'arif al-Qur'an explains that azifa is used in the sense of qaruba, to draw near, and that azifah is the feminine active participle of that verb, the thing that draws near, referring to the Imminent Event. The noun occurs in only one other verse, 40:18, where the Prophet ﷺ is told: warn them of the Day of the Azifah, when hearts are at the throats.",
+            "bn": "আযিফাতিল আযিফা: আগমনকারী মুহূর্তটি আসন্ন হয়ে গেছে। আয়াতটি আরবিতে মাত্র দুই শব্দ, একটি ক্রিয়া আর তার কর্তা। দুটোই এসেছে একই ধাতু আ-য-ফ থেকে। মাআরিফুল কুরআন জানায়, আযিফা শব্দটি কারুবা অর্থে ব্যবহৃত, মানে কাছে আসা। আর আযিফা সেই ক্রিয়া থেকেই গড়া নাম, স্ত্রীবাচক রূপে: যা কাছে আসে, অর্থাৎ সেই আসন্ন ঘটনা। নামটি কুরআনে আর মাত্র একটি আয়াতে এসেছে, ৪০:১৮। সেখানে নবী ﷺ-কে বলা হয়েছে: তাদেরকে আযিফার দিন সম্পর্কে সতর্ক করো, যখন প্রাণ কণ্ঠাগত হবে।"
+          },
+          {
+            "en": "At-Tabari's paraphrase keeps the doubling: danat ad-daniyah, the near one has come near. Then he opens it out: the Resurrection, which is near to you, people, has drawn near. Ibn Kathir in his Arabic tafsir gives the same shape in other words, iqtarabat al-qaribah, and then names it: wa-hiya al-qiyamah, and it is the Resurrection. The sentence names its subject only by the quality it announces. Nothing else is said of it here: no scene, no description, no date. All that the two words carry is that the thing is close.",
+            "bn": "তাবারীর ব্যাখ্যাতেও শব্দের এই দ্বিত্ব থেকে যায়: দানাতিদ দানিয়া, নিকটবর্তীটি নিকটে এসেছে। তারপর তিনি খুলে বলেন: হে মানুষ, তোমাদের কাছের সেই কিয়ামত ঘনিয়ে এসেছে। ইবন কাসীর তাঁর আরবি তাফসীরে অন্য শব্দে একই গড়ন রাখেন, ইকতারাবাতিল কারীবা, তারপর নামটা বলে দেন: ওয়া হিয়াল কিয়ামা, সেটি কিয়ামত। বাক্যটি তার কর্তাকে চেনায় কেবল সেই গুণ দিয়ে, যার খবর সে দিচ্ছে। এখানে আর কিছু বলা হয়নি। কোনো দৃশ্য নেই, বিবরণ নেই, তারিখ নেই। দুটি শব্দ শুধু এটুকুই বয়ে আনে: জিনিসটা কাছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kneeling Camels and Grey Hair",
+          "bn": "বসে থাকা উট, পাকা চুল"
+        },
+        "p": [
+          {
+            "en": "At-Tabari then shows the verb in use. Arabs say azifa rahilu fulan, so-and-so's departure has drawn near, when it has come close. He quotes an-Nabigha of Banu Dhubyan: departure has drawn near, except that our mounts have not yet moved off with our saddles, and it is as though it already had (our translation). He adds a line of Ka'b ibn Zuhayr: youth has gone and grey hair has drawn near, and for a youth that departs I see no replacement (our translation). Al-Qurtubi quotes the same line of an-Nabigha.",
+            "bn": "তারপর তাবারী দেখান, ক্রিয়াটা মুখের ভাষায় কীভাবে চলে। আরবরা বলে, আযিফা রাহীলু ফুলান, অমুকের যাত্রা কাছে এসে গেছে, যখন সত্যিই তা ঘনিয়ে আসে। তিনি উদ্ধৃত করেন বনু যুবইয়ানের নাবিগার পঙক্তি: যাত্রা কাছে এসে গেছে, শুধু আমাদের বাহনগুলো এখনো আমাদের জিনপত্র নিয়ে সরেনি, তবু যেন সরেই গেছে (আমাদের অনুবাদ)। সঙ্গে আনেন কা'ব ইবন যুহায়রের পঙক্তি: যৌবন বিদায় নিয়েছে, পাকা চুল কাছে এসে গেছে, আর বিদায়ী যৌবনের কোনো বদল আমি দেখি না (আমাদের অনুবাদ)। নাবিগার পঙক্তিটি কুরতুবীও উদ্ধৃত করেছেন।"
+          },
+          {
+            "en": "The two images share something worth noticing. In an-Nabigha's line the camels are still kneeling, yet the departure is spoken of as all but done; in Ka'b's the grey has not taken the whole head, yet youth is already gone. Azifa, in both, is the nearness of something already set in motion that will not be called back. Read beside these lines, the verse says more than that the Resurrection will come someday. It is close the way a departure that has been decided is close.",
+            "bn": "দুটি ছবির মধ্যে একটা মিল চোখে পড়ার মতো। নাবিগার পঙক্তিতে উট এখনো বসে আছে, অথচ যাত্রার কথা বলা হচ্ছে প্রায় ঘটে যাওয়া ব্যাপারের মতো। কা'বের পঙক্তিতে সারা মাথা এখনো সাদা হয়নি, অথচ যৌবন চলে গেছে। দুই জায়গাতেই আযিফা মানে এমন কিছুর নৈকট্য, যা রওনা হয়ে গেছে আর ফেরানো যাবে না। এই পঙক্তিগুলোর পাশে রেখে পড়লে আয়াতটি শুধু এটুকু বলে না যে কিয়ামত কোনো একদিন আসবে। যে যাত্রা স্থির হয়ে গেছে, তা যেমন কাছে, কিয়ামতও তেমনি কাছে।"
+          },
+          {
+            "en": "Al-Qurtubi adds the dictionary's account from as-Sihah: azifa means dana wa-afida, it drew near and was at hand; azifa ar-rajul means the man hurried, so he is azif; and al-muta'azif is the short man, which the dictionary glosses as al-mutadani, the close-drawn. He then relays a small exchange from Abu Zayd, who asked a Bedouin the meaning of one rare word and was given a second, then a third, muta'azif. When he asked about that, he was told he was a fool and left standing. The word's family is closeness and haste.",
+            "bn": "কুরতুবী আস-সিহাহ অভিধান থেকে শব্দটির পরিচয়ও জুড়ে দেন। আযিফা মানে দানা ওয়া আফিদা, কাছে এল, আসন্ন হলো। আযিফার রাজুল মানে লোকটি তাড়াহুড়া করল, তাই সে আযিফ। আর আল-মুতাআযিফ মানে খাটো মানুষ, অভিধান যার ব্যাখ্যা দেয় আল-মুতাদানী, অর্থাৎ গুটিয়ে কাছাকাছি হওয়া। এরপর তিনি আবূ যায়দের ছোট্ট এক ঘটনা আনেন। তিনি এক বেদুইনকে একটা বিরল শব্দের অর্থ জিজ্ঞেস করলেন, উত্তরে পেলেন আরেকটা শব্দ, তারপর তৃতীয় আরেকটা, মুতাআযিফ। সেটার অর্থ জানতে চাইলে বেদুইন বলল, তুমি আহাম্মক, আর তাঁকে দাঁড় করিয়ে রেখে চলে গেল। শব্দটির পরিবারে আছে নৈকট্য আর তাড়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Name the Day Is Given",
+          "bn": "কিয়ামতকে দেওয়া এক নাম"
+        },
+        "p": [
+          {
+            "en": "What is the Azifah? At-Tabari reports from Ibn 'Abbas, through a chain that reaches him from 'Ali: azifat al-azifah is one of the names of the Day of Resurrection; Allah made it great and warned His servants of it. From Mujahid he reports: the Hour has drawn near; and from Ibn Zayd, more briefly still: the Hour. At-Tabari introduces these by saying that the people of interpretation said the like of what he had said, and he names no one who reads the verse otherwise.",
+            "bn": "আযিফা কী? তাবারী আলীর সূত্রে ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন: আযিফাতিল আযিফা কিয়ামত দিবসের নামগুলোর একটি। আল্লাহ একে মহান করেছেন এবং এর ব্যাপারে তাঁর বান্দাদের সতর্ক করেছেন। মুজাহিদ থেকে তিনি আনেন: কিয়ামতের মুহূর্ত কাছে এসেছে। আর ইবন যায়দ থেকে আরও সংক্ষেপে: সেই মুহূর্ত, আস-সাআ। এসব বর্ণনার আগে তাবারী বলে নেন, তিনি যা বলেছেন, তাফসীরবিদরাও তেমনই বলেছেন। আয়াতটিকে ভিন্নভাবে পড়েন, এমন কারও নাম তিনি আনেন না।"
+          },
+          {
+            "en": "The later commentaries agree. Al-Baghawi: the Resurrection has come close and the Hour has drawn near. As-Sa'di and al-Muyassar both open with qarubat al-qiyamah, the Resurrection has neared, and add wa-dana waqtuha, and its time has come close. On what the Azifah is, then, none of the works consulted here differs. Ibn 'Abbas's words also say what the name does: by it Allah made the Day great and warned His servants of it. That is the use 40:18 makes of the same noun, as the content of a warning.",
+            "bn": "পরের যুগের তাফসীরগুলোও একমত। বাগাভী বলেন: কিয়ামত কাছে এসেছে, সেই মুহূর্ত ঘনিয়ে এসেছে। সা'দী আর মুয়াসসার দুজনেই শুরু করেন কারুবাতিল কিয়ামা দিয়ে, কিয়ামত নিকটে এসেছে, তারপর যোগ করেন ওয়া দানা ওয়াকতুহা, তার সময় ঘনিয়েছে। তাহলে আযিফা কী, এ প্রশ্নে এখানে দেখা কোনো তাফসীরে মতভেদ নেই। ইবন আব্বাস (রাঃ)-এর কথা এটাও বলে দেয়, নামটি কী কাজ করে: এর মাধ্যমে আল্লাহ দিনটিকে মহান করেছেন আর বান্দাদের সতর্ক করেছেন। ৪০:১৮ আয়াতও একই নামকে ঠিক এভাবেই ব্যবহার করে, সতর্কবাণীর বিষয় হিসেবে।"
+          },
+          {
+            "en": "Placed side by side, the two verses differ in what they show. In 40:18 the name stands inside a scene: hearts risen to the throats, people choking back their grief, and for the wrongdoers no devoted friend and no intercessor who is obeyed. Here in 53:57 the scene is left out, and only the name and its verb remain. The surah of the Star, near its close, does not stop to describe the Day. It says only that the Day is close, and lets that be enough.",
+            "bn": "দুটি আয়াত পাশাপাশি রাখলে দেখা যায়, তারা ভিন্ন ভিন্ন জিনিস দেখায়। ৪০:১৮ আয়াতে নামটি একটি দৃশ্যের ভেতরে: প্রাণ কণ্ঠাগত, মানুষ দুঃখ চেপে রাখছে, আর যালিমদের জন্য না আছে কোনো অন্তরঙ্গ বন্ধু, না এমন কোনো সুপারিশকারী যার কথা মানা হবে। এখানে, ৫৩:৫৭ আয়াতে, দৃশ্যটা বাদ পড়েছে। থেকে গেছে কেবল নামটি আর তার ক্রিয়া। সূরা নাজম তার শেষ প্রান্তে এসে দিনটির বিবরণ দিতে থামে না। শুধু বলে, দিনটি কাছে, আর এটুকুকেই যথেষ্ট রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Near in Whose Reckoning?",
+          "bn": "কার হিসাবে নিকটে?"
+        },
+        "p": [
+          {
+            "en": "Why call the Day near at all, when generation after generation has lived and died since the verse came down? Al-Qurtubi gives two answers without choosing between them. The first he states in his own voice: it is called azifah because its rising is near in His sight, and he cites 70:6 and 70:7: they see it as far, and We see it as near. On this reading the nearness is measured from where Allah sees it, not from where people stand.",
+            "bn": "আয়াতটি নাজিলের পর প্রজন্মের পর প্রজন্ম জন্মেছে আর বিদায় নিয়েছে। তাহলে দিনটিকে নিকটবর্তী বলা কেন? কুরতুবী দুটি উত্তর দেন, কোনোটিকে বেছে নেন না। প্রথমটি তিনি নিজের কথায় বলেন: একে আযিফা বলা হয়েছে, কারণ তাঁর কাছে এর সংঘটন নিকটে। দলিল হিসেবে আনেন ৭০:৬ ও ৭০:৭: তারা একে দূরে দেখে, আর আমি একে কাছে দেখি। এ ব্যাখ্যায় নৈকট্য মাপা হচ্ছে আল্লাহ যেখান থেকে দেখেন সেখান থেকে, মানুষ যেখানে দাঁড়িয়ে আছে সেখান থেকে নয়।"
+          },
+          {
+            "en": "The second he introduces with wa-qila, it is said: it is called azifah because of its nearness to people, so that they prepare for it, since everything that is coming is near. Here nearness is less a measurement than a summons. What is certain to arrive is treated as already close, because the time to get ready for it is now. Al-Qurtubi leaves both standing, and so does this article. One looks at the Day from Allah's side, the other from the side of those who must meet it.",
+            "bn": "দ্বিতীয়টি তিনি আনেন ওয়া কীলা, অর্থাৎ বলা হয়, এই শব্দে: মানুষের কাছাকাছি বলে একে আযিফা বলা হয়েছে, যাতে তারা এর জন্য প্রস্তুত হয়, কারণ যা কিছু আসবে, তা-ই নিকটে। এখানে নৈকট্য যতটা মাপজোখ, তার চেয়ে বেশি ডাক। যার আসা নিশ্চিত, তাকে কাছের বলে ধরা হয়, কারণ তার জন্য তৈরি হওয়ার সময় এখনই। কুরতুবী দুটি ব্যাখ্যাই রেখে দেন, এ লেখাও তাই করছে। একটি দিনটিকে দেখে আল্লাহর দিক থেকে, অন্যটি তাদের দিক থেকে, যাদের সেই দিনের মুখোমুখি হতে হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Late in the World's Age",
+          "bn": "পৃথিবীর বয়সের শেষ বেলায়"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an, which reads this verse together with the next, frames the nearness in another way. The imminence of Resurrection, it says, is in relation to the age of the entire world, and the Ummah of the Prophet ﷺ is right at the end of it, near the Day of Judgment. Nearness on this account is a position in a sequence rather than a countdown. Measured against the whole span of the world, the community that received this verse stands in its closing part, whatever the length of that part may be.",
+            "bn": "মাআরিফুল কুরআন এ আয়াতকে পরের আয়াতের সঙ্গে মিলিয়ে পড়ে, আর নৈকট্যটা বোঝার আরেকটা পথ দেখায়। তার কথায়, কিয়ামতের আসন্নতা গোটা পৃথিবীর বয়সের তুলনায়। আর নবী ﷺ-এর উম্মত আছে সেই বয়সের একেবারে শেষ প্রান্তে, বিচার দিবসের কাছাকাছি। এ হিসাবে নৈকট্য মানে উল্টো গুনতি নয়, একটা ধারাবাহিকতার মধ্যে অবস্থান। পৃথিবীর পুরো সময়ের মাপে যে উম্মত এ আয়াত পেয়েছে, তারা দাঁড়িয়ে আছে তার শেষ অংশে, সেই অংশ যত দীর্ঘই হোক।"
+          },
+          {
+            "en": "A sound narration makes a similar point, though none of the commentaries fetched for this verse attaches it here. Al-Bukhari records from Sahl that Allah's Messenger ﷺ said, \"I have been sent and the Hour (is at hand) as these two,\" showing his two fingers and sticking (separating) them out (Sahih al-Bukhari 6503). It is quoted as a general narration on the nearness of the Hour, not as an explanation of this verse. Like the verse, it speaks of closeness and gives no date.",
+            "bn": "একটি সহীহ বর্ণনাও কাছাকাছি কথা বলে, যদিও এ আয়াতের জন্য দেখা তাফসীরগুলোর কোনোটি একে এখানে যুক্ত করেনি। বুখারী সাহল (রাঃ) থেকে বর্ণনা করেন, আল্লাহর রাসূল ﷺ বলেছেন: \"আমি আর কিয়ামত এভাবে প্রেরিত হয়েছি\", বলে তিনি দুই আঙুল দিয়ে ইশারা করে সেগুলো প্রসারিত করলেন (আমাদের অনুবাদ) (সহীহ বুখারী ৬৫০৩)। বর্ণনাটি এখানে কিয়ামতের নৈকট্য নিয়ে একটি সাধারণ হাদীস হিসেবে আনা হয়েছে, এ আয়াতের ব্যাখ্যা হিসেবে নয়। আয়াতের মতো এটিও নৈকট্যের কথা বলে, আর কোনো তারিখ দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Time Kept With Allah",
+          "bn": "সময়টি আল্লাহর কাছেই রাখা"
+        },
+        "p": [
+          {
+            "en": "Several commentaries read the verse with the one after it, 53:58: of it, besides Allah, there is no remover. Al-Muyassar joins the two in one sentence: the Resurrection has neared and its time has come close; no one besides Allah will push it back, and no one but Allah knows the time it will happen. The abridged English of Ibn Kathir and Ma'arif al-Qur'an say the same two things: no one besides Allah can prevent it, and no one knows when it will come except Him.",
+            "bn": "কয়েকটি তাফসীর আয়াতটিকে পরেরটির সঙ্গে মিলিয়ে পড়ে, ৫৩:৫৮: আল্লাহ ছাড়া কেউ তা সরাতে পারে না। মুয়াসসার দুটিকে এক বাক্যে জুড়ে দেয়: কিয়ামত কাছে এসেছে, তার সময় ঘনিয়েছে। আল্লাহ ছাড়া কেউ তা ঠেকাতে পারবে না, আর তা কখন ঘটবে, আল্লাহ ছাড়া কেউ জানে না। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ আর মাআরিফুল কুরআনও একই দুটি কথা বলে: আল্লাহ ছাড়া কেউ একে আটকাতে পারে না, আর তিনি ছাড়া কেউ জানে না কবে তা আসবে।"
+          },
+          {
+            "en": "So the announcement of nearness is followed at once by a withholding of the date. As-Sa'di adds one phrase to his gloss, wa-banat 'alamatuha, and its signs have become clear. He lists none of them in this place, and this article lists none either. The Qur'an makes the same pairing in 33:63: knowledge of it is only with Allah, and what will make you perceive? Perhaps the Hour is near. Nearness is something to act on; the time is not something to compute.",
+            "bn": "অর্থাৎ নৈকট্যের ঘোষণার ঠিক পরেই তারিখটা আড়ালে রাখা হয়েছে। সা'দী তাঁর ব্যাখ্যায় একটা বাক্যাংশ যোগ করেন: ওয়া বানাত আলামাতুহা, আর তার আলামতগুলো স্পষ্ট হয়ে গেছে। এখানে তিনি সেসব আলামতের কোনো তালিকা দেননি, এ লেখাও দেবে না। কুরআন ৩৩:৬৩ আয়াতেও একই জোড়া রাখে: এর জ্ঞান কেবল আল্লাহর কাছে, আর কিসে তোমাকে জানাবে? হয়তো কিয়ামত নিকটেই। নৈকট্য আমলের তাগিদ দেয়, আর সময়টা হিসাব কষার বিষয় নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Between Warner and Prostration",
+          "bn": "সতর্ককারী ও সিজদার মাঝখানে"
+        },
+        "p": [
+          {
+            "en": "The verse stands at a hinge. Before it, 53:56 calls the Prophet ﷺ a warner of the warners of old, and that verse has its own article. Ibn Kathir joins the two: a warner is eager to convey what he knows of a calamity's approach, so that it does not fall on those he warns, and he says that the haste of such a warner befits azifat al-azifah. After it come the question of 53:59 about wondering at this discourse and the command of 53:62 to prostrate, each treated in its own place.",
+            "bn": "আয়াতটি দাঁড়িয়ে আছে এক সন্ধিস্থলে। এর আগে ৫৩:৫৬ নবী ﷺ-কে বলেছে পূর্ববর্তী সতর্ককারীদের মতোই এক সতর্ককারী, সে আয়াতের আলাদা আলোচনা আছে। ইবন কাসীর দুটিকে জুড়ে দেন: বিপদ ঘনিয়ে আসছে জানলে সতর্ককারী সে খবর পৌঁছে দিতে ব্যাকুল থাকেন, যাতে যাদের তিনি সতর্ক করছেন তাদের উপর তা না পড়ে। আর তিনি বলেন, এমন সতর্ককারীর তাড়া আযিফাতিল আযিফার অর্থের সঙ্গে মানায়। এরপর আসে ৫৩:৫৯-এর প্রশ্ন, এই বাণী শুনে বিস্মিত হওয়া নিয়ে, আর ৫৩:৬২-এর সিজদার আদেশ। প্রত্যেকটির আলোচনা আছে নিজ নিজ জায়গায়।"
+          },
+          {
+            "en": "Ibn Kathir also notes that the next surah opens on the same announcement, 54:1: the Hour has drawn near. As for narrations, none of the commentaries fetched for this verse attaches a sound hadith to it specifically. In the abridged English, which treats 53:56 to 53:62 as one passage, Ibn Kathir also relays from Imam Ahmad a report from Sahl ibn Sa'd, raised to the Prophet ﷺ, on sins that people think small. It is relayed there from Ahmad alone without a grading, and it is mentioned here only, without its wording.",
+            "bn": "ইবন কাসীর এটাও দেখান যে পরের সূরা শুরুই হয় একই ঘোষণা দিয়ে, ৫৪:১: কিয়ামত নিকটে এসেছে। আর বর্ণনার কথা বললে, এ আয়াতের জন্য দেখা তাফসীরগুলোর কোনোটি বিশেষভাবে এ আয়াতের সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি। সংক্ষিপ্ত ইংরেজি সংস্করণে ইবন কাসীর ৫৩:৫৬ থেকে ৫৩:৬২ পর্যন্ত আয়াতগুলো একসঙ্গে আলোচনা করেন। সেখানে তিনি ইমাম আহমাদ থেকে সাহল ইবন সা'দ (রাঃ)-এর একটি বর্ণনা আনেন, যা নবী ﷺ পর্যন্ত পৌঁছানো, মানুষ যেসব গুনাহকে ছোট মনে করে সে বিষয়ে। সেখানে এটি শুধু আহমাদ থেকে, কোনো মান নির্ধারণ ছাড়া আনা হয়েছে। এখানে কেবল এর উল্লেখ থাকল, ভাষ্য উদ্ধৃত করা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Packing Before the Call",
+          "bn": "ডাক আসার আগেই গোছানো"
+        },
+        "p": [
+          {
+            "en": "What does a two-word announcement ask of whoever hears it? Not calculation: the commentators gloss the nearness and stop, and on the next verse they leave its time with Allah. Al-Qurtubi's second reason names the purpose plainly: near, so that they prepare. The poets' images show what that preparation looks like. A traveller who knows the departure is close settles his debts, says his farewells and packs what he will need. A man who sees grey in his beard stops speaking of his youth as if it still lay ahead of him.",
+            "bn": "দুই শব্দের এক ঘোষণা শ্রোতার কাছে কী চায়? হিসাব নয়। তাফসীরকারেরা নৈকট্যের ব্যাখ্যা দিয়ে থেমে যান, আর পরের আয়াতের ব্যাখ্যায় সময়টা আল্লাহর কাছে রেখে দেন। কুরতুবীর দ্বিতীয় ব্যাখ্যা উদ্দেশ্যটা সরাসরি বলে দেয়: নিকটে, যাতে তারা প্রস্তুত হয়। কবিদের ছবিগুলো দেখায়, সে প্রস্তুতি দেখতে কেমন। যে মুসাফির জানে যাত্রা কাছে, সে দেনা মিটিয়ে নেয়, বিদায় নেয়, দরকারি জিনিস গুছিয়ে নেয়। যে মানুষ দাড়িতে পাক ধরতে দেখে, সে আর যৌবনের কথা এমনভাবে বলে না, যেন তা এখনো সামনে পড়ে আছে।"
+          },
+          {
+            "en": "This needs saying as well. The verse announces the nearness of the Hour. It gives no licence to set a date, to read the events of any year as its arrival, or to pronounce on who will be saved or lost when it comes. Those matters are Allah's, and its time, as the commentators on the next verse say, is known to Him alone. What the verse leaves with a reader is smaller and harder: to live as someone whose departure has been announced, and to let that knowledge shape what is done today.",
+            "bn": "আরেকটা কথাও বলা দরকার। আয়াতটি কিয়ামতের নৈকট্যের ঘোষণা দেয়। তারিখ ঠিক করা, কোনো বছরের ঘটনাকে তার আগমন বলে পড়া, কিংবা সেদিন কে মুক্তি পাবে আর কে হারাবে তা নিয়ে রায় দেওয়া, এর কোনোটির অনুমতি এ আয়াত দেয় না। এসব আল্লাহর এখতিয়ারে। আর পরের আয়াতের ব্যাখ্যায় তাফসীরকারেরা যেমন বলেন, তার সময় কেবল তিনিই জানেন। পাঠকের জন্য আয়াতটি যা রেখে যায়, তা ছোট, কিন্তু কঠিন: এমন মানুষের মতো বাঁচা, যার যাত্রার ঘোষণা হয়ে গেছে। আর সেই জ্ঞান যেন ঠিক করে দেয়, আজ কী করা হবে।"
+          },
+          {
+            "en": "There is a second side to the verse's nearness: the side of whoever has heard it and must now speak of it. Ibn Kathir's remark about the warner points to it. A person who knows that a calamity is close neither keeps the knowledge to himself nor delivers it coldly. Those who have taken this verse in inherit something of that concern. They speak of the Hour as people speak of a danger to those they love, without relish and without threats, and they say it first to themselves.",
+            "bn": "আয়াতের নৈকট্যের আরেকটা দিক আছে: যে শুনেছে আর এখন যাকে অন্যদের কাছে এ কথা বলতে হবে, তার দিক। সতর্ককারী নিয়ে ইবন কাসীরের মন্তব্য সেদিকেই ইশারা করে। বিপদ কাছে, এ কথা যে জানে, সে খবরটা নিজের কাছে চেপে রাখে না, আবার নির্লিপ্ত গলায়ও শোনায় না। যারা এ আয়াত মনে গেঁথে নিয়েছে, তারা সেই দরদের কিছুটা উত্তরাধিকার পায়। প্রিয় মানুষকে বিপদের কথা যেভাবে বলা হয়, তারা কিয়ামতের কথাও সেভাবে বলে, তৃপ্তি নিয়ে নয়, হুমকি দিয়ে নয়। আর সবার আগে বলে নিজেকে।"
+          }
+        ]
+      }
+    ]
+  },
   "53:59": {
     "sections": [
       {

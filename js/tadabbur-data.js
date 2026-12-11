@@ -55465,6 +55465,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Keep the unseen creation where the verse places it, made by Allah and under His command, and turn to Him, not to fear or rumour, when the hidden unsettles you.",
     "lessonBn": "অদৃশ্য সৃষ্টিকে সেখানেই রাখুন যেখানে আয়াতটি রেখেছে: আল্লাহর সৃষ্টি, তাঁরই হুকুমের অধীন। অদৃশ্য কিছু অস্থির করলে ভয় বা গুজবের দিকে নয়, তাঁর দিকে ফিরুন।"
+  },
+  "53:57": {
+    "reflectionEn": "Two Arabic words, and both say one thing: the near one has drawn near. The verse does not describe the Day, list its terrors or name its date. It gives only its nearness. The old poets used the same verb for a departure whose camels were still kneeling, and for grey hair that has already begun to show. What is coming is already on its way. The very next verse leaves the whole matter with Allah alone, so nearness here is not a sum to work out; it is a reason to get ready. If I truly believed the departure were close, what would I stop carrying, and what would I make sure I had packed?",
+    "reflectionBn": "আরবিতে দুটি শব্দ, আর দুটোই একই কথা বলে: যা কাছে আসার, তা কাছে এসে গেছে। আয়াতটি সেই দিনের বর্ণনা দেয় না, তার বিভীষিকার তালিকা দেয় না, তারিখও বলে না। শুধু জানায়, সে কাছে। পুরোনো কবিরা এই ক্রিয়াই ব্যবহার করতেন এমন যাত্রার বেলায়, যার উট তখনো বসে আছে, আর এমন পাকা চুলের বেলায়, যা দেখা দিতে শুরু করেছে। যা আসছে, তা রওনা হয়ে গেছে। ঠিক পরের আয়াতই পুরো ব্যাপারটা একমাত্র আল্লাহর হাতে রেখে দেয়। তাই এখানে নিকটে থাকা মানে হিসাব কষার বিষয় নয়, প্রস্তুত হওয়ার কারণ। যাত্রা সত্যিই কাছে, এ কথা যদি মন থেকে বিশ্বাস করতাম, কোন বোঝা আমি নামিয়ে রাখতাম, আর কোন জিনিসটা সঙ্গে নেওয়া নিশ্চিত করতাম?",
+    "pointsEn": [
+      "If I truly believed the Day were near, which one habit would I change before this week is out?",
+      "Do I treat the Hour as far away only because I cannot see it?",
+      "When talk turns to dates and signs, do I let it take the place of the preparation the verse actually asks of me?",
+      "What have I put off 'for later' that only makes sense if later is guaranteed?",
+      "My youth is passing as surely as the poet's did: what is the first grey hair in my own life telling me?"
+    ],
+    "pointsBn": [
+      "সেই দিন সত্যিই কাছে, এ কথা মন থেকে বিশ্বাস করলে এ সপ্তাহ শেষ হওয়ার আগে আমার কোন অভ্যাসটা বদলাতাম?",
+      "কিয়ামতকে কি আমি শুধু এ কারণেই দূরের ব্যাপার ভাবি যে চোখে দেখতে পাই না?",
+      "আলোচনা যখন তারিখ আর আলামতের দিকে গড়ায়, আমি কি সেটাকেই সেই প্রস্তুতির জায়গা নিতে দিই, যা আয়াতটি আসলে আমার কাছে চায়?",
+      "কোন কাজগুলো আমি 'পরে করব' বলে ফেলে রেখেছি, যা কেবল তখনই যুক্তিসংগত, যদি 'পরে' আসবেই এমন নিশ্চয়তা থাকত?",
+      "কবির যৌবন যেমন চলে গিয়েছিল, আমারটাও তেমনি যাচ্ছে। আমার জীবনের প্রথম পাকা চুলটা আমাকে কী বলছে?"
+    ],
+    "lessonEn": "The Hour is near and its time is known to Allah alone: let its nearness move you to prepare now, not to calculate when it will come.",
+    "lessonBn": "কিয়ামত কাছে, আর তার সময় কেবল আল্লাহই জানেন। তার নৈকট্য যেন আপনাকে কবে আসবে সেই হিসাবে নয়, এখনই প্রস্তুতিতে নামিয়ে দেয়।"
   }
 };
 
