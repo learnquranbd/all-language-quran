@@ -54967,6 +54967,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not argue against a truthful witness over what you never saw, and when you dispute, seek the truth rather than a way to push it aside.",
     "lessonBn": "যা নিজে দেখেননি, তা নিয়ে সত্যবাদী সাক্ষীর সঙ্গে তর্ক করবেন না। আর মতভেদ হলে সত্যকে সরিয়ে দেওয়ার পথ নয়, সত্যটাই খুঁজুন।"
+  },
+  "53:33": {
+    "reflectionEn": "Three words, and the surah turns from a principle to a person: have you seen the one who turned away? The verse does not say what he turned from, and the silence leaves room. From faith, from obedience, from the worship he was called to: each reading fits, and each describes a direction rather than a single moment. Turning away is rarely one loud refusal. More often it is a face that slowly stops looking at what it once faced. The verses after it show where that leads: a little given, then a stop, then a confidence about what no one can see. The question is put first to the Prophet ﷺ, and it reaches me. Where am I already mid-turn?",
+    "reflectionBn": "মাত্র তিনটি শব্দ, আর সূরাটি নীতির কথা থেকে সরে আসে একজন মানুষের দিকে: তুমি কি তাকে দেখেছ, যে মুখ ফিরিয়ে নিল? সে কী থেকে মুখ ফেরাল, আয়াত তা বলে না। এই নীরবতাই জায়গা খুলে দেয়। ঈমান থেকে, আনুগত্য থেকে, যে ইবাদতের দিকে তাকে ডাকা হয়েছিল তা থেকে, প্রতিটি পাঠই খাপ খায়। আর প্রতিটিই একটা দিক বদলের কথা বলে, এক মুহূর্তের ঘটনা নয়। মুখ ফেরানো সাধারণত জোর গলায় দেওয়া একটা ‘না’ নয়। বেশির ভাগ সময় তা এমন এক মুখ, যা একসময় যেদিকে তাকিয়ে ছিল, ধীরে ধীরে সেদিকে তাকানো ছেড়ে দেয়। পরের আয়াতগুলো দেখায় এর শেষ কোথায়: সামান্য দেওয়া, তারপর থেমে যাওয়া, তারপর এমন কিছু নিয়ে নিশ্চিন্ত থাকা যা কেউ দেখতে পায় না। প্রশ্নটা প্রথমে করা হয়েছিল নবী ﷺ-কে, কিন্তু তা আমার কাছেও এসে পৌঁছায়। আমি কোথায় ইতিমধ্যেই মুখ ফেরাতে শুরু করেছি?",
+    "pointsEn": [
+      "What have I been commanded that I now quietly keep my back to, without ever having said no out loud?",
+      "Is there an act of obedience I once gave myself to fully that I now give only a little of, and then stop?",
+      "When I notice myself turning away, do I call it what it is, or do I find a kinder name for it?",
+      "When I hear about the one who turned away, do I think first of someone else, or do I check my own direction?",
+      "What one act of obedience could turn my face back this week?"
+    ],
+    "pointsBn": [
+      "আমাকে কোন কাজের আদেশ দেওয়া হয়েছে, যার দিকে এখন আমি চুপচাপ পিঠ ফিরিয়ে আছি, অথচ মুখে কখনো ‘না’ বলিনি?",
+      "এমন কোনো আনুগত্য কি আছে, যাতে একসময় পুরো মন দিতাম, আর এখন সামান্য একটু দিয়েই থেমে যাই?",
+      "নিজেকে মুখ ফেরাতে দেখলে আমি কি সেটাকে তার আসল নামে ডাকি, নাকি একটা নরম নাম খুঁজে নিই?",
+      "যে মুখ ফিরিয়ে নিল, তার কথা শুনলে আমার মনে কি প্রথমে অন্য কারও মুখ ভাসে, নাকি আগে নিজের দিকটা যাচাই করি?",
+      "এ সপ্তাহে আনুগত্যের কোন একটি কাজ আমার মুখ আবার ঠিক দিকে ফেরাতে পারে?"
+    ],
+    "lessonEn": "Watch the direction of your heart, not only your deeds: turning away from Allah's command usually begins quietly, so notice the first step back and turn your face toward obedience again.",
+    "lessonBn": "শুধু কাজ নয়, মনের দিকটাও খেয়াল রাখুন। আল্লাহর আদেশ থেকে মুখ ফেরানো সাধারণত শুরু হয় নিঃশব্দে। তাই পিছিয়ে যাওয়ার প্রথম পা-টাই চিনে নিন, আর মুখ আবার আনুগত্যের দিকে ফেরান।"
   }
 };
 

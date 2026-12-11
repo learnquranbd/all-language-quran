@@ -2399,6 +2399,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "53:33": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Man Named by His Deed",
+          "bn": "কাজ দিয়ে চেনানো একজন"
+        },
+        "p": [
+          {
+            "en": "Afa-ra'ayta lladhi tawalla: have you seen the one who turned away? The verse is three Arabic words: a question opened by a- and fa, the verb of seeing addressed to one listener, and a relative clause whose verb is left without an object. It comes straight after 53:32, which closes on He knows best who is mindful of Him, and it opens a run of questions about one figure that continues through 53:34, 53:35 and 53:36. This first question asks only that he be looked at.",
+            "bn": "আফারাআইতাল্লাযী তাওয়াল্লা: তুমি কি তাকে দেখেছ, যে মুখ ফিরিয়ে নিল? আরবিতে আয়াতটি মাত্র তিনটি শব্দের। শুরুতে প্রশ্নের আ আর ফা, তারপর একজন শ্রোতাকে উদ্দেশ করে দেখার ক্রিয়া, শেষে একটি সম্বন্ধবাচক বাক্যাংশ, যার ক্রিয়ার কোনো কর্ম নেই। আয়াতটি আসে ৫৩:৩২ আয়াতের ঠিক পরে, যার শেষ কথা: কে তাকওয়া অবলম্বন করে, তিনিই ভালো জানেন। এখান থেকে একই মানুষকে ঘিরে কয়েকটি প্রশ্ন শুরু হয়, যা চলে ৫৩:৩৪, ৫৩:৩৫ ও ৫৩:৩৬ আয়াত পর্যন্ত। প্রথম প্রশ্নটি শুধু চায়, লোকটির দিকে একবার তাকানো হোক।"
+          },
+          {
+            "en": "Al-Qurtubi explains why the surah turns here. Having made plain the ignorance of the polytheists in their worship of idols, he says, Allah then mentions one of them in particular, by his bad deed, bi-su'i fi'lihi. The passage moves from a general error to a single case. At-Tabari makes the addressee explicit in his paraphrase: have you seen, O Muhammad. The Muyassar does the same, inserting ayyuha r-rasul, O Messenger. The question is put first to the Prophet ﷺ, and every later reader overhears it.",
+            "bn": "সূরাটি এখানে কেন বাঁক নেয়, কুরতুবী তা বুঝিয়ে দেন। তাঁর কথায়, মূর্তিপূজায় মুশরিকদের অজ্ঞতা স্পষ্ট করার পর আল্লাহ তাদের মধ্য থেকে নির্দিষ্ট একজনের কথা তোলেন, তার মন্দ কাজ দিয়ে, বিসূয়ি ফি'লিহি। আলোচনা তাই সাধারণ ভ্রান্তি থেকে নেমে আসে একটি নির্দিষ্ট দৃষ্টান্তে। তাবারী তাঁর ব্যাখ্যায় সম্বোধিত ব্যক্তিকে স্পষ্ট করে দেন: হে মুহাম্মাদ, তুমি কি দেখেছ? মুয়াসসারও তাই করে, মাঝখানে জুড়ে দেয় আইয়ুহার রাসূল, হে রাসূল। প্রশ্নটা প্রথমে নবী ﷺ-এর প্রতি। পরের যুগের প্রত্যেক পাঠক তা শোনে পাশে দাঁড়িয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Shown an Ugly State",
+          "bn": "কুৎসিত এক অবস্থার ছবি"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di reads the opening verb in his own way. On his paraphrase, afa-ra'ayta asks the listener to look at qubha halati, the ugliness of the state of one who was commanded to worship his Lord and to affirm His oneness, and who turned away from that and averted himself from it. On this reading the question is not a request for information. It holds a figure up to be seen and weighed, and the verdict sits in the word qubh, ugliness, before the description is complete.",
+            "bn": "শুরুর ক্রিয়াটি সাদী পড়েন নিজের মতো করে। তাঁর ব্যাখ্যায় আফারাআইতা শ্রোতাকে তাকাতে বলে কুবহি হালাতিন দিকে, অর্থাৎ এক কুৎসিত অবস্থার দিকে। লোকটিকে আদেশ করা হয়েছিল তার রবের ইবাদত করতে আর তাঁর একত্ব মানতে। সে তা থেকে মুখ ফিরিয়ে নিল, সরে গেল। এই পাঠে প্রশ্নটা কোনো তথ্য জানতে চাওয়া নয়। একজন মানুষকে তুলে ধরা হচ্ছে, যাতে তাকে দেখা যায় আর মাপা যায়। বর্ণনা শেষ হওয়ার আগেই রায়টা বসে আছে কুবহ শব্দে, যার মানে কদর্যতা।"
+          },
+          {
+            "en": "At-Tabari keeps the verb plain and puts the weight on what follows it: have you seen the one who turned his back on faith in Allah. The difference between the two is small but worth noticing. As-Sa'di supplies a verdict, ugly, and a setting, a command that came and was refused. At-Tabari supplies the content of the turning and lets it stand without comment. Neither, in the text fetched for this verse, stops on what ra'ayta means by itself. Both move at once to the man and what he did.",
+            "bn": "তাবারী ক্রিয়াটিকে সাদামাটা রাখেন, জোর দেন তার পরের অংশে: তুমি কি তাকে দেখেছ, যে আল্লাহর প্রতি ঈমান থেকে পিঠ ফিরিয়ে নিল? দুজনের পার্থক্য সামান্য, তবু খেয়াল করার মতো। সাদী দেন একটা রায়, কুৎসিত, আর একটা পটভূমি: আদেশ এসেছিল, আর তা ফিরিয়ে দেওয়া হয়েছিল। তাবারী দেন মুখ ফেরানোর বিষয়বস্তু, আর কোনো মন্তব্য ছাড়াই তা রেখে দেন। এ আয়াতের জন্য সংগ্রহ করা লেখায় তাঁদের কেউই রাআইতা শব্দের আলাদা অর্থ নিয়ে থামেননি। দুজনেই সোজা চলে যান লোকটি আর তার কাজের দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From Faith or From Obedience",
+          "bn": "ঈমান থেকে, না আনুগত্য থেকে"
+        },
+        "p": [
+          {
+            "en": "Tawalla is the whole of the verse's description, and the verse gives it no object: it does not say what he turned from. The commentators supply one, and they supply different ones. At-Tabari: the one who adbara 'an al-imani billah, turned his back on faith in Allah, wa-a'rada 'anhu wa-'an dinihi, and turned aside from Him and from His religion. Al-Baghawi has the shorter adbara 'an al-iman, he turned his back on faith. On this side, what is turned from is belief itself.",
+            "bn": "আয়াতের পুরো বর্ণনা এই এক শব্দ, তাওয়াল্লা। আর আয়াত এর কোনো কর্ম দেয়নি, সে কী থেকে মুখ ফেরাল তা বলেনি। তাফসীরকারেরা একটা কর্ম বসিয়ে দেন, তবে সবাই একই কর্ম নয়। তাবারী বলেন: যে আদবারা আনিল ঈমানি বিল্লাহ, আল্লাহর প্রতি ঈমান থেকে পিঠ ফিরিয়েছে, ওয়া আ'রাদা আনহু ওয়া আন দীনিহি, আর তাঁর থেকে ও তাঁর দীন থেকে সরে গেছে। বাগাভীর কথা আরও ছোট: আদবারা আনিল ঈমান, সে ঈমান থেকে পিঠ ফিরিয়েছে। এই দিকের পাঠে যা থেকে মুখ ফেরানো, তা খোদ বিশ্বাস।"
+          },
+          {
+            "en": "Ibn Kathir opens his comment differently: Allah says this dhamman, in censure, of whoever tawalla 'an ta'ati llah, turned away from obedience to Allah. The Muyassar names the same object with another verb, a'rada 'an ta'ati llah, he turned aside from obedience to Allah. Ma'arif al-Qur'an, in English, says that in this context the word connotes a person who turns away from Allah's obedience. On this side, what the man refused is named as obedience, the doing of what Allah commands.",
+            "bn": "ইবন কাসীর মন্তব্য শুরু করেন অন্যভাবে: আল্লাহ এ কথা বলছেন যাম্মান, অর্থাৎ নিন্দা করে, তার সম্পর্কে, যে তাওয়াল্লা আন তাআতিল্লাহ, আল্লাহর আনুগত্য থেকে মুখ ফিরিয়েছে। মুয়াসসার একই কর্ম রাখে, শুধু ক্রিয়াটি আলাদা: আ'রাদা আন তাআতিল্লাহ, সে আল্লাহর আনুগত্য থেকে সরে গেছে। মাআরিফুল কুরআনও ইংরেজিতে বলে, এই প্রসঙ্গে শব্দটি বোঝায় এমন ব্যক্তিকে, যে আল্লাহর আনুগত্য থেকে মুখ ফিরিয়ে নেয়। এই দিকের পাঠে লোকটি যা প্রত্যাখ্যান করেছে, তার নাম আনুগত্য, অর্থাৎ আল্লাহর আদেশ পালন করা।"
+          },
+          {
+            "en": "As-Sa'di's object sits between the two. The man was commanded with 'ibadat rabbihi wa-tawhidih, the worship of his Lord and His oneness, and turned away from that. Worship is something done; tawhid is something held; his phrase keeps both. The commentaries consulted here do not argue the point with one another, and this article does not choose between them. Each names a real thing a person can turn from, and the bare verb, left without an object, can carry all of them at once.",
+            "bn": "সাদীর কর্মটি এই দুইয়ের মাঝামাঝি। লোকটিকে আদেশ করা হয়েছিল ইবাদাতি রাব্বিহি ওয়া তাওহীদিহ, অর্থাৎ রবের ইবাদত আর তাঁর একত্বের, আর সে তা থেকে মুখ ফিরিয়ে নিল। ইবাদত হলো যা করা হয়, তাওহীদ হলো যা অন্তরে ধরে রাখা হয়। তাঁর কথায় দুটোই আছে। এখানে দেখা তাফসীরগুলো এ নিয়ে পরস্পরের সঙ্গে তর্ক করে না, আর এ লেখাও কোনো একটিকে বেছে নেয় না। প্রত্যেকে এমন একটা বাস্তব জিনিসের নাম বলেন, যা থেকে মানুষ মুখ ফেরাতে পারে। কর্মহীন খালি ক্রিয়াটি একসঙ্গে সবগুলোকেই ধারণ করতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Turning From Our Reminder",
+          "bn": "আমার যিকর থেকে মুখ ফেরানো"
+        },
+        "p": [
+          {
+            "en": "The verb is not new to the surah. Four verses earlier, 53:29 tells the Prophet ﷺ: fa-a'rid 'an man tawalla 'an dhikrina wa-lam yurid illa l-hayata d-dunya, so turn away from whoever turns his back on Our reminder and wants nothing but the life of this world. There tawalla has its object stated, 'an dhikrina, from Our reminder, and a second clause names the person's aim. Then 53:30 adds: that is the extent of their knowledge, and your Lord knows best who has strayed from His way.",
+            "bn": "ক্রিয়াটি এ সূরায় নতুন নয়। চারটি আয়াত আগে ৫৩:২৯ আয়াতে নবী ﷺ-কে বলা হয়েছে: ফাআ'রিদ আন মান তাওয়াল্লা আন যিকরিনা ওয়া লাম ইউরিদ ইল্লাল হায়াতাদ দুনইয়া। যে আমার যিকর থেকে মুখ ফিরিয়ে নেয় আর দুনিয়ার জীবন ছাড়া কিছুই চায় না, তুমি তাকে এড়িয়ে চলো। সেখানে তাওয়াল্লার কর্ম বলে দেওয়া আছে, আন যিকরিনা, আমার যিকর থেকে। আর দ্বিতীয় একটি বাক্যাংশ লোকটির লক্ষ্যও জানিয়ে দেয়। তারপর ৫৩:৩০ আয়াত যোগ করে: এটুকুই তাদের জ্ঞানের দৌড়, আর কে তাঁর পথ থেকে বিচ্যুত, তোমার রব তা ভালো জানেন।"
+          },
+          {
+            "en": "Read in sequence, the surah first describes a kind of person in general terms and later sets one such person before the listener. That is a reading of the order of the verses, not a claim made by any commentary fetched for 53:33. It sits easily, though, beside al-Qurtubi's remark that the passage moves from the polytheists' ignorance in general to one of them named by his deed. The earlier verse told the Prophet ﷺ to turn away from such a person; this one asks him to look at him.",
+            "bn": "আয়াতগুলো ধারাবাহিকভাবে পড়লে দেখা যায়, সূরাটি আগে সাধারণভাবে এক ধরনের মানুষের বর্ণনা দেয়, পরে তেমন একজনকে শ্রোতার সামনে এনে দাঁড় করায়। এটা আয়াতের বিন্যাস থেকে করা পাঠ। ৫৩:৩৩ আয়াতের জন্য সংগ্রহ করা কোনো তাফসীর এমন দাবি করেনি। তবে কুরতুবীর মন্তব্যের পাশে এটা সহজেই বসে যায়। তাঁর কথায়, আলোচনা মুশরিকদের সাধারণ অজ্ঞতা থেকে সরে আসে তাদের একজনের দিকে, যাকে চেনানো হয় তার কাজ দিয়ে। আগের আয়াত নবী ﷺ-কে বলেছিল এমন লোককে এড়িয়ে চলতে। এ আয়াত তাঁকে বলছে, তার দিকে একবার তাকাও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither Affirmed Nor Prayed",
+          "bn": "না সত্য মানল, না সালাত পড়ল"
+        },
+        "p": [
+          {
+            "en": "Beside his gloss, Ibn Kathir sets another passage in which the same verb closes a description: fa-la saddaqa wa-la salla, wa-lakin kadhdhaba wa-tawalla, 75:31 and 75:32. The English abridgement renders it: so he neither believed nor prayed, but on the contrary he belied and turned away. The parallel is cited here as he cites it, and nothing further is built on it. In both places tawalla is the last word of its verse, and in both it needs nothing after it to be understood.",
+            "bn": "নিজের ব্যাখ্যার পাশে ইবন কাসীর আরেকটি অংশ রাখেন, যেখানে একই ক্রিয়া দিয়ে একটি বর্ণনা শেষ হয়েছে: ফালা সাদ্দাকা ওয়ালা সাল্লা, ওয়ালাকিন কাযযাবা ওয়া তাওয়াল্লা, ৭৫:৩১ ও ৭৫:৩২। ইংরেজি সংক্ষিপ্ত সংস্করণে এর অর্থ: সে বিশ্বাসও করেনি, সালাতও পড়েনি, বরং মিথ্যা বলেছে আর মুখ ফিরিয়ে নিয়েছে। তিনি যেভাবে আয়াতটি উল্লেখ করেছেন, এখানেও শুধু সেভাবেই উল্লেখ করা হলো, এর উপর আর কিছু দাঁড় করানো হলো না। দুই জায়গাতেই তাওয়াল্লা আয়াতের শেষ শব্দ। আর দুই জায়গাতেই বোঝার জন্য এর পরে কিছু লাগে না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an adds the plain sense of the word: tawalla literally means to turn the face away. The image is bodily. A face turned away has not necessarily left; it has stopped looking. That fits the way the verse frames the man. He is not described here as fleeing or attacking, only as turning. Whatever he once faced, he now faces something else, and the verse asks the Prophet ﷺ, and through him every listener, to see that change of direction for what it is.",
+            "bn": "মাআরিফুল কুরআন শব্দটির সরল অর্থ জানিয়ে দেয়: তাওয়াল্লার আক্ষরিক মানে মুখ ফিরিয়ে নেওয়া। ছবিটা শরীরের। যে মুখ ফিরিয়ে নিয়েছে, সে হয়তো চলে যায়নি, শুধু তাকানো বন্ধ করেছে। আয়াত লোকটিকে যেভাবে দেখায়, তার সঙ্গে এটা মিলে যায়। এখানে তাকে পালাতে বা আক্রমণ করতে দেখানো হয়নি, শুধু মুখ ফেরাতে দেখানো হয়েছে। একসময় যেদিকে তাকিয়ে ছিল, এখন সে তাকিয়ে আছে অন্যদিকে। আয়াত নবী ﷺ-কে, আর তাঁর মাধ্যমে প্রত্যেক শ্রোতাকে বলছে, দিকের এই বদলটাকে চিনে নাও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Turning Back From a Beginning",
+          "bn": "শুরু করেও পিছু ফেরা"
+        },
+        "p": [
+          {
+            "en": "Who the man was is a question of the occasion of revelation, and the reports are set out in the article on 53:36 rather than repeated here. What matters for this verse is how those reports shape the verb. At-Tabari and al-Baghawi both give the account in which the man had first followed the Prophet ﷺ in his religion. Their gloss, adbara 'an al-iman, he turned his back on faith, therefore describes a reversal: someone who had begun to face one way and then turned round.",
+            "bn": "লোকটি কে ছিল, সেটা শানে নুযূলের প্রশ্ন। সে বর্ণনাগুলো ৫৩:৩৬ আয়াতের প্রবন্ধে আছে, এখানে আবার বলা হলো না। এ আয়াতের জন্য যা জরুরি, তা হলো বর্ণনাগুলো ক্রিয়াটির অর্থকে কীভাবে গড়ে দেয়। তাবারী ও বাগাভী দুজনেই এমন বিবরণ দেন, যাতে লোকটি প্রথমে নবী ﷺ-এর দীনের অনুসরণ করেছিল। তাই তাঁদের ব্যাখ্যা, আদবারা আনিল ঈমান, সে ঈমান থেকে পিঠ ফিরিয়েছে, একটা উল্টো দিকে ঘোরার ছবি আঁকে। একজন মানুষ একদিকে মুখ করে চলা শুরু করেছিল, তারপর ঘুরে দাঁড়াল।"
+          },
+          {
+            "en": "Al-Qurtubi relays from Muqatil, with no chain, a shorter form of the same idea: the man gave the Messenger of Allah ﷺ 'aqd al-iman, the bond of faith, and then turned away. He also relays from Muqatil that the little given in 53:34 was good spoken with the tongue, praise of the Qur'an that was then held back. Both are unchained reports about one man, and nothing is built on them beyond what they show of how early readers heard tawalla: as a turning from something already begun.",
+            "bn": "কুরতুবী মুকাতিল থেকে, কোনো সনদ ছাড়া, একই কথার একটা সংক্ষিপ্ত রূপ উল্লেখ করেন: লোকটি আল্লাহর রাসূল ﷺ-কে আকদুল ঈমান, অর্থাৎ ঈমানের অঙ্গীকার দিয়েছিল, তারপর মুখ ফিরিয়ে নেয়। মুকাতিল থেকে তিনি আরও আনেন, ৫৩:৩৪ আয়াতের সেই সামান্য দেওয়াটা ছিল মুখের ভালো কথা, কুরআনের প্রশংসা, যা পরে সে থামিয়ে দেয়। দুটিই একজন মানুষকে নিয়ে সনদবিহীন বর্ণনা। এগুলোর উপর কিছু দাঁড় করানো হচ্ছে না। এরা শুধু দেখায়, আগের যুগের পাঠকেরা তাওয়াল্লা শব্দটি কীভাবে শুনতেন: যা শুরু হয়েছিল, তা থেকে মুখ ফেরানো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Digging Until the Rock",
+          "bn": "পাথরে ঠেকা পর্যন্ত খোঁড়া"
+        },
+        "p": [
+          {
+            "en": "The next verse completes the picture, and its last word has a history of its own. For wa-akda, at-Tabari brings Ibn 'Abbas: he gave a little, then broke off. Mujahid: he stopped and gives nothing, as a well is said to have akdat. Qatadah: he was stingy and his giving stopped; and the like from 'Ikrimah and ad-Dahhak. His text adds that the Arabs say a man dug and akda when he reached kudya, hard ground. Al-Qurtubi cites al-Kisa'i and a line of al-Hutay'a, and Ibn Kathir has 'Ikrimah and Sa'id on diggers who strike rock.",
+            "bn": "পরের আয়াত ছবিটা সম্পূর্ণ করে, আর তার শেষ শব্দটির নিজস্ব একটা ইতিহাস আছে। ওয়া আকদা শব্দের ব্যাখ্যায় তাবারী আনেন ইবন আব্বাস (রাঃ)-এর কথা: সে সামান্য দিল, তারপর থেমে গেল। মুজাহিদ বলেন: সে থেমে গেছে, আর কিছুই দেয় না, যেমন কূপের পানি ফুরালে বলা হয় আকদাত। কাতাদা বলেন: সে কৃপণ হয়েছে, তার দান বন্ধ হয়ে গেছে। ইকরিমা ও দাহহাক থেকেও একই রকম কথা আছে। তাবারীর লেখায় আরও আছে, আরবরা বলে, অমুক খুঁড়তে খুঁড়তে আকদা করল, যখন সে কুদয়া, অর্থাৎ শক্ত মাটিতে পৌঁছায়। কুরতুবী আনেন কিসাঈ আর হুতাইআর একটি পঙ্‌ক্তি। ইবন কাসীর আনেন ইকরিমা ও সাঈদের কথা, যাঁরা এমন খননকারীদের কথা বলেন, যারা পাথরে গিয়ে ঠেকে।"
+          },
+          {
+            "en": "Set side by side, the two verbs describe one movement in two stages. Tawalla says the man's face is turned; akda, on these glosses, says that what he had been giving came to a stop, like a digger whose spade meets stone. The surah does not say the giving was large or the turning sudden. The pairing suggests something quieter: a person who had begun, given something, and then stopped short. How the unseen and the scrolls bear on him is taken up at 53:35 and 53:36.",
+            "bn": "দুটি ক্রিয়া পাশাপাশি রাখলে একটাই চলার দুটি ধাপ চোখে পড়ে। তাওয়াল্লা বলে, লোকটির মুখ ফিরে গেছে। আর এই ব্যাখ্যাগুলো অনুযায়ী আকদা বলে, সে যা দিচ্ছিল তা থেমে গেছে, যেমন খননকারীর কোদাল পাথরে ঠেকে থেমে যায়। দানটা বড় ছিল বা মুখ ফেরানোটা হঠাৎ ঘটেছিল, এমন কথা সূরা বলে না। জোড়াটা বরং নিঃশব্দ কিছুর ইঙ্গিত দেয়: একজন মানুষ শুরু করেছিল, কিছু দিয়েছিল, তারপর মাঝপথে থেমে গেল। গায়েব আর সহীফার সঙ্গে তার কী সম্পর্ক, তা আলোচিত হয়েছে ৫৩:৩৫ ও ৫৩:৩৬ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Hadith Here, No Warrant",
+          "bn": "এখানে হাদীস নেই, অধিকারও নেই"
+        },
+        "p": [
+          {
+            "en": "No tafsir fetched for this verse attaches a hadith to it, and none is brought in here from elsewhere. The English abridgement of Ibn Kathir, commenting on the passage as a whole, includes a narration about spending addressed to Bilal (RA), with no collection named and no grading. It bears on 53:35 and is mentioned there, and nothing is built on it here. What this verse supplies is enough to work with: one figure, named by one verb, held up to be seen.",
+            "bn": "এ আয়াতের জন্য সংগ্রহ করা কোনো তাফসীর এর সঙ্গে কোনো হাদীস জুড়ে দেয়নি, আর অন্য কোথাও থেকেও এখানে কিছু আনা হচ্ছে না। ইবন কাসীরের ইংরেজি সংক্ষিপ্ত সংস্করণ পুরো অংশটির আলোচনায় বিলাল (রাঃ)-কে উদ্দেশ করে খরচ নিয়ে একটি বর্ণনা আনে। সেখানে কোনো হাদীসগ্রন্থের নাম নেই, কোনো মানও বলা নেই। বর্ণনাটি ৫৩:৩৫ আয়াতের সঙ্গে সম্পর্কিত, সেখানেই তার উল্লেখ আছে, এখানে তার উপর কিছু দাঁড় করানো হচ্ছে না। এ আয়াত নিজেই যা দেয়, কাজের জন্য তা যথেষ্ট: একজন মানুষ, একটিমাত্র ক্রিয়ায় চেনানো, দেখার জন্য সামনে তুলে ধরা।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes what its text describes: one figure who turned away, set before the Prophet ﷺ to be looked at, whom the commentators read as one of the polytheists of that day. It licenses nothing against any living person or community. It gives no reader a warrant to declare who among the people around him has turned from faith or from obedience, or to attach the verse to anyone's name. Whatever it says to anyone now, it says first as a question to the person reading it.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি কেবল ততটুকুই বর্ণনা করে, যতটুকু তার শব্দে আছে: মুখ ফিরিয়ে নেওয়া একজন মানুষ, যাকে নবী ﷺ-এর সামনে দেখার জন্য তুলে ধরা হয়েছে। তাফসীরকারেরা তাকে সে যুগের মুশরিকদের একজন হিসেবে পড়েছেন। আজকের কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। চারপাশের কে ঈমান বা আনুগত্য থেকে মুখ ফিরিয়েছে, তা ঘোষণা করার অধিকার এ আয়াত কোনো পাঠককে দেয় না। কারও নামের সঙ্গে একে জুড়ে দেওয়ারও না। আজ কাউকে এ আয়াত যা-ই বলুক, প্রথমে তা প্রশ্ন হয়ে আসে পাঠকের নিজের কাছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Catching the First Turn",
+          "bn": "প্রথম মোড়টা ধরে ফেলা"
+        },
+        "p": [
+          {
+            "en": "The verb is small, and so, often, is the thing it describes. As-Sa'di places the turning right after a command: the man was told to worship his Lord and turned away from that. A turning of this kind need not announce itself. It can be a prayer delayed until it is missed, a known duty left for a better season, a reminder heard and set aside. None of these is a declaration. Each is a face moving slightly away from what it was facing.",
+            "bn": "ক্রিয়াটি ছোট, আর অনেক সময় তা যা বর্ণনা করে, সেটাও ছোট। সাদী মুখ ফেরানোকে বসান একটা আদেশের ঠিক পরে: লোকটিকে বলা হয়েছিল তার রবের ইবাদত করতে, আর সে তা থেকে মুখ ফিরিয়ে নিল। এমন মুখ ফেরানো ঢাকঢোল পিটিয়ে আসে না। হতে পারে এমন সালাত, যা পেছাতে পেছাতে কাযা হয়ে যায়। হতে পারে জানা একটা দায়িত্ব, যা ভালো সময়ের অপেক্ষায় ফেলে রাখা। হতে পারে শোনা একটা নসীহত, যা পাশে সরিয়ে রাখা হলো। এর কোনোটাই প্রকাশ্য ঘোষণা নয়। প্রতিটিই এমন এক মুখ, যা যেদিকে তাকিয়ে ছিল, সেখান থেকে একটু একটু করে সরে যাচ্ছে।"
+          },
+          {
+            "en": "The verse offers a way to check. It does not ask whether I have rejected faith; it asks me to look at the one who turned away, and, as as-Sa'di puts it, to see how ugly that state is. Looking honestly, I can ask which way my face is pointed today, and what I have been commanded that I now meet with my back. A face that has turned can turn again. The verses that follow ask what such a man thinks he sees; the practical step here is simpler: face back.",
+            "bn": "আয়াতটি নিজেকে যাচাই করার একটা উপায় দেয়। আমি ঈমান প্রত্যাখ্যান করেছি কি না, সে প্রশ্ন আয়াত করে না। আয়াত বলে, যে মুখ ফিরিয়ে নিল, তার দিকে তাকাও। আর সাদীর ভাষায়, দেখো সে অবস্থা কতটা কুৎসিত। সৎভাবে তাকালে আমি নিজেকে জিজ্ঞেস করতে পারি, আজ আমার মুখ কোন দিকে? আমাকে যে আদেশ দেওয়া হয়েছে, তার কোনটার দিকে এখন আমি পিঠ দিয়ে দাঁড়িয়ে আছি? যে মুখ ফিরে গেছে, তা আবার ফিরতেও পারে। পরের আয়াতগুলো জানতে চায়, এমন লোক নিজেকে কী দেখতে পায় বলে মনে করে। এখানে করণীয় আরও সহজ: আবার মুখ ফেরান ঠিক দিকে।"
+          }
+        ]
+      }
+    ]
+  },
   "53:35": {
     "sections": [
       {
