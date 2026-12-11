@@ -1495,6 +1495,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "54:24": {
+    "sections": [
+      {
+        "h": {
+          "en": "Thamud's First Spoken Line",
+          "bn": "সামূদের মুখে প্রথম কথা"
+        },
+        "p": [
+          {
+            "en": "After the refrain closes the account of 'Ad at 54:22, the surah turns to Thamud in three words: kadhdhabat Thamudu bi-n-nudhur, Thamud denied the warnings. The next verse gives their reason in their own voice: fa-qalu a-basharan minna wahidan nattabi'uhu, inna idhan la-fi dalalin wa su'ur. They said: a human being, one from among us, shall we follow him? Then we would surely be in error and su'ur. Al-Muyassar reads the two verses as one sentence: Thamud, the people of Salih (AS), denied the signs by which they had been warned, and then said this.",
+            "bn": "৫৪:২২ আয়াতে বারবার ফিরে আসা প্রশ্নটি দিয়ে ‘আদ জাতির কাহিনি শেষ হয়। তারপর সূরাটি মাত্র তিনটি শব্দে সামূদের দিকে ফেরে: কায্যাবাত সামূদু বিন-নুযুর, সামূদ সতর্কবাণী মিথ্যা বলেছিল। পরের আয়াতে কারণটা তারা নিজেরাই বলে: ফাকালূ আবাশারাম মিন্না ওয়াহিদান নাত্তাবি‘উহু, ইন্না ইযাল লাফী দালালিন ওয়া সুউর। তারা বলেছিল, আমাদেরই মধ্যেকার একজন মানুষ, একা একজন, তার পেছনে আমরা চলব? তাহলে তো আমরা গোমরাহি আর সুউরে পড়ে যাব। মুয়াসসার দুই আয়াতকে এক বাক্যে পড়ে: সালিহ (আঃ)-এর কওম সামূদ যে নিদর্শনগুলো দিয়ে সতর্ক হয়েছিল, সেগুলো মিথ্যা বলল, তারপর এ কথা বলল।"
+          },
+          {
+            "en": "The objection does not stop here. In 54:25 it runs on: has the reminder been cast on him, out of all of us? Rather, he is an insolent liar. Then 54:26 answers in Allah's voice: they will know tomorrow who the insolent liar is. Ibn Kathir's abridged English commentary treats 54:23 to 54:32 as one passage, the story of Thamud. The article on 54:32 has already traced how the words dhikr and wahid return later in that passage, so this one keeps to the ten Arabic words of 54:24: who the man is, what error means, and what su'ur might mean.",
+            "bn": "আপত্তি এখানেই থামেনি। ৫৪:২৫ আয়াতে তা আরও এগোয়: আমাদের সবার মধ্যে শুধু তার উপরই কি উপদেশবাণী নাযিল হলো? বরং সে বড় মিথ্যুক, দাম্ভিক। তারপর ৫৪:২৬ আয়াতে আল্লাহ জবাব দেন: কাল তারা জানবে, বড় মিথ্যুক দাম্ভিক আসলে কে। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি তাফসীর ৫৪:২৩ থেকে ৫৪:৩২ পর্যন্ত আয়াতগুলোকে সামূদের কাহিনির একটি অংশ হিসেবে পড়ে। যিকর আর ওয়াহিদ শব্দ দুটি ওই অংশে পরে কীভাবে ফিরে আসে, ৫৪:৩২ আয়াতের প্রবন্ধে তা দেখানো হয়েছে। তাই এ প্রবন্ধ থাকবে ৫৪:২৪ আয়াতের দশটি আরবি শব্দের ভেতরে: মানুষটি কে, গোমরাহি মানে কী, আর সুউর বলতে কী বোঝানো হতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Human, Ours, and Alone",
+          "bn": "মানুষ, আমাদের, তাও একা"
+        },
+        "p": [
+          {
+            "en": "Each of the first three words narrows the target. As-Sa'di unpacks them in turn. A-basharan: how can we follow a human being, and not an angel? Minna: one of us, and not someone from outside us who stands higher in people's eyes than we do. Wahidan: and on top of that, he is a single individual. Al-Baghawi glosses bashar as adamiyyan, a son of Adam. Read this way, the complaint is built up word by word: the man is too ordinary in kind, too near in rank, and too alone in number to be followed.",
+            "bn": "প্রথম তিনটি শব্দের প্রতিটি নিশানাকে আরও সরু করে আনে। সা'দী একে একে খুলে বলেন। আবাশারান: ফেরেশতা নয়, একজন মানুষের পেছনে আমরা চলব কী করে? মিন্না: আমাদেরই একজন, বাইরের এমন কেউ নয় যে লোকের চোখে আমাদের চেয়ে বড়। ওয়াহিদান: তার উপর সে একা একজন ব্যক্তি। বাগাভী বাশার শব্দের অর্থ করেন আদমিয়্যান, আদমের সন্তান। এভাবে পড়লে আপত্তিটা শব্দে শব্দে গড়ে ওঠে। মানুষটা জাতে বড় সাধারণ, মর্যাদায় বড় কাছের, আর সংখ্যায় একেবারে একা, তাই তাকে মানা যায় না।"
+          },
+          {
+            "en": "Al-Baghawi and al-Muyassar both hear the last word against a crowd. Al-Baghawi supplies what the speakers left unsaid: while we are a large group and he is one. Al-Muyassar adds the same clause to its paraphrase: we are the large community, and he is one? Al-Qurtubi completes the phrase differently after nattabi'uhu: and leave a whole community. With these glosses, wahid is more than a count. It becomes an argument from numbers, the many set against the one, as though the side with more people must be the side with the truth.",
+            "bn": "বাগাভী আর মুয়াসসার দুজনেই শেষ শব্দটিকে শোনেন ভিড়ের বিপরীতে। বক্তারা যা মুখে আনেনি, বাগাভী তা জুড়ে দেন: অথচ আমরা বিরাট দল, আর সে একা। মুয়াসসারের ব্যাখ্যাতেও একই কথা: আমরা এত বড় জামাত, আর সে মাত্র একজন? কুরতুবী নাত্তাবি‘উহুর পরে অন্যভাবে বাক্যটা পূর্ণ করেন: আর গোটা একটা জামাতকে ছেড়ে দেব? এসব ব্যাখ্যায় ওয়াহিদ শুধু গোনার শব্দ থাকে না। তা হয়ে যায় সংখ্যার যুক্তি, অনেকের বিপরীতে একজন। যেন যে পক্ষে লোক বেশি, সত্যও সেই পক্ষে।"
+          },
+          {
+            "en": "Ibn Kathir's Arabic commentary puts the same objection in terms of leadership. They were saying, in his words, that they would have failed and lost if all of them handed their qiyad to one man from among them; the word is the rope by which an animal is led. As-Sa'di names the attitude behind all of it. They denied Salih (AS) and were arrogant towards him, and they spoke these words kibran wa tihan, out of pride and conceit. The verse records their reasoning, and the commentators record what drove it.",
+            "bn": "ইবন কাসীরের আরবি তাফসীর একই আপত্তিকে নেতৃত্বের ভাষায় বলে। তাঁর ভাষায় তারা বলছিল, আমরা সবাই যদি আমাদেরই একজনের হাতে নিজেদের কিয়াদ তুলে দিই, তাহলে আমরা ব্যর্থ হলাম, ক্ষতিগ্রস্ত হলাম। কিয়াদ হলো সেই রশি, যা ধরে পশুকে টেনে নেওয়া হয়। এ সবের পেছনের মনোভাবটা সা'দী নাম ধরে বলেন। তারা সালিহ (আঃ)-কে মিথ্যা বলেছিল, তাঁর সামনে অহংকার দেখিয়েছিল, আর এ কথাগুলো বলেছিল কিবরান ওয়া তীহান, দম্ভ আর আত্মম্ভরিতা থেকে। আয়াত তাদের যুক্তিটা তুলে ধরে, আর তাফসীরকারেরা দেখান সেই যুক্তির পেছনে কী কাজ করছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One, With No One Behind Him",
+          "bn": "একা, পেছনে কেউ নেই"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records how the opening words were read. The majority have a-basharan and wahidan in the accusative, with the sense: shall we follow a human being from among us, one, and follow him? Abu l-Ashhab, Ibn as-Samayfa' and Abu s-Sammal al-'Adawi read both nouns in the nominative, as a subject with nattabi'uhu for its predicate. From Abu s-Sammal al-Qurtubi also reports a mixed reading, a-basharun minna wahidan, explaining the nominative by a verb implied from a-ulqiya in 54:25: is a human from among us to be given the news? These minority readings are noted here and not built on.",
+            "bn": "শুরুর শব্দগুলো কীভাবে পড়া হয়েছে, কুরতুবী তা লিখে রাখেন। অধিকাংশ কারী আবাশারান ও ওয়াহিদান পড়েন নসবে। তখন অর্থ দাঁড়ায়: আমাদের মধ্যকার একজন মানুষ, একজনই, আমরা কি তার অনুসরণ করব? আবুল আশহাব, ইবনুস সামাইফা‘ আর আবুস সাম্মাল আল-আদাভী দুটি শব্দই পড়েন রফ‘-এ। তখন প্রথমটি উদ্দেশ্য, আর নাত্তাবি‘উহু তার বিধেয়। আবুস সাম্মাল থেকে কুরতুবী একটি মিশ্র পাঠও আনেন, আবাশারুম মিন্না ওয়াহিদান। সেখানে রফ‘-এর কারণ ৫৪:২৫ আয়াতের আউলকিয়া থেকে বোঝা একটি উহ্য ক্রিয়া: আমাদেরই একজন মানুষকে কি খবর দেওয়া হবে? সংখ্যালঘু এই পাঠগুলো এখানে শুধু উল্লেখ করা হলো, এর উপর কিছু দাঁড় করানো হলো না।"
+          },
+          {
+            "en": "The same discussion gives wahidan a further shade. Al-Qurtubi allows it two places as a word describing a state. It may describe the man as he comes from among them: a human from us, set apart on his own. Or it may attach to the pronoun in nattabi'uhu, and then the question is: shall we follow him while he is alone, munfaridan la nasira lahu, by himself with no helper? On that second parsing the sneer is not only that he is one man. It is that no one stands behind him.",
+            "bn": "একই আলোচনায় ওয়াহিদান শব্দে আরেকটা সূক্ষ্ম অর্থ মেলে। কুরতুবী শব্দটিকে অবস্থা বোঝানো শব্দ হিসেবে দুই জায়গায় বসানোর সুযোগ দেন। এক, তা মানুষটির বিবরণ: আমাদের মধ্য থেকে আসা এক মানুষ, যে আলাদা, একা। দুই, তা নাত্তাবি‘উহুর সর্বনামের সঙ্গে যুক্ত। তখন প্রশ্নটা হয়: সে একা, মুনফারিদান লা নাসিরা লাহু, পাশে দাঁড়ানোর কেউ নেই, এ অবস্থায় আমরা তার পেছনে চলব? এই দ্বিতীয় বিশ্লেষণে বিদ্রূপটা শুধু এই নয় যে সে একজন মানুষ। বিদ্রূপটা হলো, তার পেছনে কেউ নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Straying From What Is Right",
+          "bn": "সঠিক থেকে দূরে সরে যাওয়া"
+        },
+        "p": [
+          {
+            "en": "Then comes their verdict: inna idhan, we would then. At-Tabari spells out the condition folded into idhan: if we followed Salih, while he is a human, one of us. As-Sa'di puts it the same way: if we followed him while he is in this condition. So the error they foresee is not located in anything Salih (AS) says. In their reckoning it would come from the bare act of following a man of that description, before any question about what he was calling them to.",
+            "bn": "তারপর আসে তাদের রায়: ইন্না ইযান, তাহলে তো আমরা। ইযান শব্দে যে শর্ত ভাঁজ হয়ে আছে, তাবারী তা খুলে বলেন: আমরা যদি সালিহের অনুসরণ করি, অথচ সে আমাদেরই মতো একজন মানুষ, একা। সা'দীও একই কথা বলেন: সে এই অবস্থায় থাকতে যদি আমরা তার অনুসরণ করি। অর্থাৎ তারা যে গোমরাহির আশঙ্কা করছে, তা সালিহ (আঃ)-এর কোনো কথায় নয়। তাদের হিসাবে গোমরাহি আসবে এমন একজন মানুষের পেছনে চলার কাজটা থেকেই। তিনি কোন দিকে ডাকছেন, সে প্রশ্ন ওঠার আগেই।"
+          },
+          {
+            "en": "Dalal is glossed with one voice. At-Tabari: dhahab 'an as-sawab, going away from what is right, and taking a course that is not straight. Al-Qurtubi: going away from what is right. Al-Baghawi: khata', mistake, and going away from what is right. Al-Muyassar: bu'd 'an as-sawab, being far from what is right. On the first word of their verdict the commentators agree, and the picture they share is of distance, a path left behind. It is on the second word, su'ur, that they part company, and widely.",
+            "bn": "দালাল শব্দের ব্যাখ্যায় সবাই এক সুরে কথা বলেন। তাবারী বলেন, যাহাব ‘আনিস সাওয়াব: সঠিক থেকে সরে যাওয়া, আর বাঁকা পথ ধরা। কুরতুবী বলেন, সঠিক থেকে সরে যাওয়া। বাগাভী বলেন, খাতা’, ভুল, আর সঠিক থেকে সরে যাওয়া। মুয়াসসার বলে, বু‘দ ‘আনিস সাওয়াব, সঠিক থেকে দূরে থাকা। তাদের রায়ের প্রথম শব্দে তাফসীরকারেরা একমত, আর সবার ছবিতেই আছে দূরত্ব, পেছনে ফেলে আসা একটা পথ। পথ আলাদা হয়ে যায় দ্বিতীয় শব্দ সুউরে এসে, আর বেশ অনেকটা দূর পর্যন্ত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Five Readings of Su'ur",
+          "bn": "সুউরের পাঁচ রকম পাঠ"
+        },
+        "p": [
+          {
+            "en": "One group reads su'ur as madness. Al-Muyassar says it plainly: junun. Al-Qurtubi gives the same gloss and its root in usage, naqa mas'ura, a she-camel so intensely lively that she seems mad, and says Ibn 'Abbas mentioned it; he adds a poet's line about a camel you would think had su'ur when the journey shook her into a tiring pace. Al-Baghawi reports al-Farra' for madness, with the same image: a she-camel is called mas'ura when she is light-headed and roams aimlessly. Ma'arif al-Qur'an takes the word here, in Thamud's own mouth, as madness or insanity.",
+            "bn": "একদল সুউরকে পড়েন পাগলামি অর্থে। মুয়াসসার সোজা বলে: জুনূন। কুরতুবী একই অর্থ দেন, আর ভাষায় এর ব্যবহারও দেখান: নাকা মাস‘ঊরা, এমন উটনী যে প্রচণ্ড চঞ্চলতায় পাগল বলে মনে হয়। তিনি বলেন, এ অর্থ ইবন আব্বাস (রাঃ) উল্লেখ করেছেন। সঙ্গে এক কবির পঙক্তিও আনেন, যেখানে সফরের ঝাঁকুনিতে ক্লান্তিকর চালে চলা উটনীকে দেখে মনে হয় তার সুউর হয়েছে। বাগাভী ফাররা থেকে পাগলামি অর্থই আনেন, একই ছবি দিয়ে: উটনী হালকা মাথার হয়ে উদ্দেশ্যহীন ঘুরে বেড়ালে তাকে মাস‘ঊরা বলা হয়। মাআরিফুল কুরআন বলে, এখানে শব্দটি সামূদের নিজেদের মুখের, আর অর্থ পাগলামি বা উন্মাদনা।"
+          },
+          {
+            "en": "A second group reads it as torment or hardship. Al-Qurtubi reports Ibn 'Abbas a second time, now saying al-'adhab, torment, and adds that al-Farra' said the same. Al-Baghawi reports Ibn 'Abbas for torment, al-Hasan for severe torment, and Qatadah for 'ana', toil. At-Tabari gives Qatadah through two chains: in toil and torment, and in the second, error and toil. A third group takes su'ur as the plural of sa'ir, blazing fire. This is at-Tabari's own gloss, and al-Baghawi reports it from Sufyan ibn 'Uyayna; al-Qurtubi gives it from Abu 'Ubayda, who calls sa'ir the flame of fire.",
+            "bn": "দ্বিতীয় দল এর অর্থ করেন আযাব বা কষ্ট। কুরতুবী ইবন আব্বাস (রাঃ) থেকে দ্বিতীয় একটি কথা আনেন, এবার অর্থ আল-‘আযাব, শাস্তি। তিনি যোগ করেন, ফাররাও তাই বলেছেন। বাগাভী ইবন আব্বাস (রাঃ) থেকে আনেন আযাব, হাসান থেকে কঠিন আযাব, আর কাতাদা থেকে ‘আনা’, হয়রানি। তাবারী কাতাদার কথা আনেন দুটি সূত্রে: একটিতে হয়রানি ও আযাব, অন্যটিতে গোমরাহি ও হয়রানি। তৃতীয় দল সুউরকে ধরেন সা‘ঈরের বহুবচন, মানে জ্বলন্ত আগুন। এটি তাবারীর নিজের ব্যাখ্যা। বাগাভী তা আনেন সুফিয়ান ইবন উয়াইনা থেকে, আর কুরতুবী আবু উবাইদা থেকে, যিনি সা‘ঈর বলতে বোঝান আগুনের শিখা।"
+          },
+          {
+            "en": "Two smaller readings remain. As-Suddi, in al-Qurtubi, says: in burning, and al-Qurtubi cites a line on love as a madness that blazes. Mujahid, in al-Qurtubi, and Wahb, in al-Baghawi, say: far from the truth. Ibn 'Abbas stands on two sides of al-Qurtubi's list, and al-Farra' is given for madness by al-Baghawi and for torment by al-Qurtubi; each is reported here as his source reports him. Al-Qurtubi even ties two senses together: a mad camel runs this way and that from the sharpness flaming in it. The texts leave the choice open, and this article does the same.",
+            "bn": "বাকি থাকে আরও দুটি ছোট পাঠ। কুরতুবীর বর্ণনায় সুদ্দী বলেন, জ্বলে-পুড়ে যাওয়া। কুরতুবী এক পঙক্তিও আনেন, যেখানে ভালোবাসাকে বলা হয়েছে দাউ দাউ জ্বলা এক পাগলামি। কুরতুবীর বর্ণনায় মুজাহিদ আর বাগাভীর বর্ণনায় ওয়াহব বলেন: সত্য থেকে দূরে থাকা। লক্ষ করুন, কুরতুবীর তালিকায় ইবন আব্বাস (রাঃ)-এর নাম দুই দিকেই আছে। আর ফাররা বাগাভীর বর্ণনায় পাগলামির পক্ষে, কুরতুবীর বর্ণনায় আযাবের পক্ষে। যার সূত্র যা বলে, এখানে তাঁকে সেভাবেই রাখা হলো। কুরতুবী দুটি অর্থকে জুড়েও দেন: পাগলা উট এদিক-ওদিক ছোটে, কারণ ভেতরে তীব্রতা জ্বলতে থাকে। কোনটি নিতে হবে, মূল লেখাগুলো তা খোলা রেখেছে। এ প্রবন্ধও খোলা রাখল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Obedience Counted as Loss",
+          "bn": "আনুগত্যকেই লোকসান ধরা"
+        },
+        "p": [
+          {
+            "en": "Whatever su'ur means, several commentators read the clause as a forecast of what following would cost. Al-Qurtubi gives the sense of the whole verse: we would then be in shaqa' and 'ana', wretchedness and toil, from what would be laid on us. Al-Baghawi names the burden: toil and torment from the obedience to him that would bind us. As-Sa'di says: we would be misguided and wretched. In their reckoning the risk lay entirely on the side of obeying, and refusal looked like the safe course.",
+            "bn": "সুউরের অর্থ যা-ই হোক, কয়েকজন তাফসীরকার বাক্যটিকে পড়েন অনুসরণের দামের হিসাব হিসেবে। কুরতুবী গোটা আয়াতের অর্থ বলেন এভাবে: তাহলে আমাদের উপর যা চাপবে, তাতে আমরা পড়ব শাকা’ আর ‘আনা’, দুর্দশা আর হয়রানিতে। বাগাভী বোঝাটার নাম বলে দেন: তার আনুগত্য আমাদের উপর যা বাধ্যতামূলক করবে, তা থেকে হয়রানি আর আযাব। সা'দী বলেন: আমরা হব পথভ্রষ্ট আর হতভাগা। তাদের হিসাবে সব ঝুঁকি ছিল মেনে চলার দিকে। না মানাটাই মনে হয়েছিল নিরাপদ পথ।"
+          },
+          {
+            "en": "Ibn Kathir's lead-rope belongs to the same reckoning: by handing it to one of their own they would have failed and lost. What 54:24 captures is the moment before anything else happened, a people certain that the danger lay in following and that keeping their own counsel was the sensible choice. The verses that follow show where the loss really lay, and the articles on 54:27, 54:29 and 54:32 take the story there. This one stays with the calculation itself, because it is the part of the story a reader is most likely to repeat.",
+            "bn": "ইবন কাসীরের সেই রশির কথাও একই হিসাবের অংশ: নিজেদের একজনের হাতে তা তুলে দিলে তারা ব্যর্থ হতো, লোকসানে পড়ত। ৫৪:২৪ আয়াত ধরে রাখে আর সবকিছু ঘটার আগের মুহূর্তটা। একটা জাতি নিশ্চিত যে বিপদ অনুসরণে, আর নিজেদের বুদ্ধিতে চলাই বুদ্ধিমানের কাজ। আসল লোকসান কোথায় ছিল, পরের আয়াতগুলো তা দেখায়, আর ৫৪:২৭, ৫৪:২৯ ও ৫৪:৩২ আয়াতের প্রবন্ধ কাহিনিকে সেখানে নিয়ে যায়। এ প্রবন্ধ থাকে হিসাবটার কাছেই, কারণ কাহিনির এই অংশটাই পাঠকের জীবনে আবার ঘটার সম্ভাবনা সবচেয়ে বেশি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Sentence Turned on Its Speakers",
+          "bn": "বক্তার দিকেই ফেরা বাক্য"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di turns their sentence back on them. This very speech, he says, came from their misguidance and their wretchedness. They scorned to follow a messenger who was human, yet they did not scorn to be worshippers of trees, stones and images. Pride that would not take guidance from a man of flesh bowed readily before things that could neither speak nor guide. On his reading, the error and wretchedness they feared from obedience were already theirs, and the very words they used to describe the danger described their own state.",
+            "bn": "সা'দী তাদের বাক্যটা তাদের দিকেই ফিরিয়ে দেন। তিনি বলেন, এ কথাটাই এসেছে তাদের গোমরাহি আর দুর্ভাগ্য থেকে। মানুষ রাসূলের অনুসরণ করতে তাদের নাক উঁচু হয়েছিল, অথচ গাছ, পাথর আর মূর্তির পূজারি হতে তাদের কোনো আপত্তি হয়নি। রক্তমাংসের একজন মানুষের কাছ থেকে হিদায়াত নিতে যে অহংকার বাধা দিল, সেই অহংকারই মাথা নোয়াল এমন জিনিসের সামনে, যা কথাও বলে না, পথও দেখায় না। তাঁর পাঠে যে গোমরাহি আর দুর্ভাগ্যের ভয় তারা আনুগত্যে দেখছিল, তা আগে থেকেই তাদের ছিল। বিপদ বোঝাতে যে শব্দ তারা বলল, তা আসলে তাদের নিজেদের অবস্থারই বিবরণ।"
+          },
+          {
+            "en": "The surah makes a similar turn in its own wording. In 54:47 the same pair returns, fi dalalin wa su'ur, but now Allah is the speaker and the subject is the criminals. Ma'arif al-Qur'an notes both occurrences: in 54:24 the word is Thamud's own and means madness, while in 54:47 it is Allah's word and may also be taken as the Fire of Hell; the lexicologists, it says, use the word in both senses. Set side by side, the phrase Thamud used for the cost of obeying reappears as the description of where denial ends.",
+            "bn": "সূরাটি নিজের শব্দেও একই রকম মোড় নেয়। ৫৪:৪৭ আয়াতে ঠিক এই জোড়াটি ফিরে আসে, ফী দালালিন ওয়া সুউর। তবে এবার বক্তা আল্লাহ, আর কথা অপরাধীদের নিয়ে। মাআরিফুল কুরআন দুটি জায়গাই লক্ষ করে। ৫৪:২৪ আয়াতে শব্দটি সামূদের নিজেদের, অর্থ পাগলামি। ৫৪:৪৭ আয়াতে তা আল্লাহর বাণী, আর সেখানে জাহান্নামের আগুন অর্থও নেওয়া যায়। মাআরিফুল কুরআন বলে, ভাষাবিদেরা শব্দটি দুই অর্থেই ব্যবহার করেন। পাশাপাশি রাখলে দেখা যায়, আনুগত্যের দাম বোঝাতে সামূদ যে কথা বলেছিল, তা-ই আবার ফিরে আসে অস্বীকারের শেষ ঠিকানার বিবরণ হয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Salih (AS) Untouched by It",
+          "bn": "সালিহ (আঃ)-কে ছোঁয় না অভিযোগ"
+        },
+        "p": [
+          {
+            "en": "Nothing in the verse, or in any commentary fetched for it, lends the charge any weight. Salih (AS) is the one attacked: for being human, for being one of them, for standing alone. The Qur'an reports the words as Thamud's speech and answers them two verses later: they will know tomorrow who the insolent liar is. No commentary fetched for this verse attaches a hadith to it or gives an occasion of revelation, so none is quoted here.",
+            "bn": "আয়াতে, কিংবা এর জন্য সংগ্রহ করা কোনো তাফসীরে, অভিযোগটির পক্ষে এক বিন্দু ভারও নেই। আক্রমণের লক্ষ্য সালিহ (আঃ): তিনি মানুষ, তিনি তাদেরই একজন, তিনি একা, এই তাঁর দোষ। কুরআন কথাগুলোকে সামূদের মুখের কথা হিসেবেই উদ্ধৃত করে, আর দুই আয়াত পরেই জবাব দেয়: কাল তারা জানবে, বড় মিথ্যুক দাম্ভিক আসলে কে। এ আয়াতের জন্য সংগ্রহ করা কোনো তাফসীর এর সঙ্গে কোনো হাদীস যুক্ত করেনি, নাযিলের কোনো উপলক্ষও বলেনি। তাই এখানে কোনো হাদীস উদ্ধৃত হয়নি।"
+          },
+          {
+            "en": "This must also be said plainly. Thamud are a people the Qur'an describes as having denied their messenger and been destroyed. The verse describes only what the text describes: the words one ancient people spoke about their prophet. It licenses nothing against any living person or community. It is no label for anyone who disagrees with a leader, a teacher or a preacher today, and no ground for calling any group Thamud. Its lesson points inward, towards how each reader hears.",
+            "bn": "এ কথাও সোজাসুজি বলা দরকার। কুরআন সামূদকে বর্ণনা করে এমন এক জাতি হিসেবে, যারা নিজেদের রাসূলকে অস্বীকার করেছিল আর ধ্বংস হয়ে গিয়েছিল। আয়াতটি কেবল ততটুকুই বলে, যতটুকু কুরআনের ভাষ্যে আছে: প্রাচীন একটি জাতি তাদের নবীর ব্যাপারে কী বলেছিল। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো অনুমতি দেয় না। আজ কেউ কোনো নেতা, শিক্ষক বা বক্তার সঙ্গে দ্বিমত করলে তার গায়ে লাগানোর লেবেলও এটি নয়, কোনো দলকে সামূদ বলার ভিত্তিও নয়। এর শিক্ষা ভেতরের দিকে, প্রত্যেক পাঠক কীভাবে শোনেন সেদিকে।"
+          },
+          {
+            "en": "That inward lesson is close at hand. Most people meet guidance through someone ordinary: a parent, a colleague, a younger relative, a voice in the minority. It is easy to ask, as Thamud asked, who this person is to tell us, and to feel the size of the crowd as proof. As-Sa'di's remark keeps the reader honest: the same pride that refuses a human messenger can follow a habit or a fashion without asking anything at all. The verse invites a check on both.",
+            "bn": "ভেতরের সেই শিক্ষাটা খুব কাছেই। বেশির ভাগ মানুষের কাছে হিদায়াত আসে কোনো সাধারণ মানুষের মুখে: মা-বাবা, সহকর্মী, বয়সে ছোট কোনো আত্মীয়, কিংবা সংখ্যায় কম কোনো পক্ষের কণ্ঠ। সামূদের মতো প্রশ্ন তোলা সহজ: এ লোক আমাদের বলার কে? আর ভিড়ের আকারকেই প্রমাণ মনে করাও সহজ। সা'দীর কথাটা পাঠককে নিজের কাছে সৎ রাখে। যে অহংকার মানুষ রাসূলকে ফিরিয়ে দেয়, সেই অহংকারই কোনো প্রশ্ন না করে কোনো অভ্যাস বা চলতি হাওয়ার পেছনে চলতে পারে। আয়াতটি দুটোই যাচাই করে দেখতে ডাকে।"
+          }
+        ]
+      }
+    ]
+  },
   "54:27": {
     "sections": [
       {

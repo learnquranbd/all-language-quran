@@ -55205,6 +55205,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When a sign or a reminder reaches you, face it and let it work on you, instead of turning away and calling it something that will soon pass.",
     "lessonBn": "কোনো নিদর্শন বা নসিহত সামনে এলে মুখ ফিরিয়ে 'এ তো কেটে যাবে' বলে দেবেন না; তার মুখোমুখি হোন, তাকে ভেতরে কাজ করতে দিন।"
+  },
+  "54:24": {
+    "reflectionEn": "Thamud answer their messenger in ten words, and every word leans on the man rather than the message. A human being. One of us. One, on his own. Shall we follow him? Then they put a price on following: error, and su'ur, a word read as madness, as torment, as blazing fire. They felt certain the loss lay in obeying him. The verses after show where the loss really lay. And the people too proud to follow a man had felt no shame in bowing to stone. So the question turns to me. When the truth reaches me through someone ordinary, familiar or outnumbered, do I weigh what he says, or only who he is? And what do I fear obedience would cost me?",
+    "reflectionBn": "রাসূলের জবাবে সামূদ জাতি বলেছিল মাত্র দশটি শব্দ, আর প্রতিটি শব্দের ভার পড়েছিল বার্তার উপর নয়, বার্তাবাহকের উপর। একজন মানুষ। আমাদেরই একজন। তাও আবার একা। আমরা কি তার পেছনে চলব? তারপর তারা অনুসরণের একটা দাম ধরে দিল: গোমরাহি আর সুউর। শব্দটির মানে কেউ বলেন পাগলামি, কেউ বলেন আযাব, কেউ বলেন জ্বলন্ত আগুন। তাদের দৃঢ় বিশ্বাস ছিল, তাঁর কথা মানলেই ক্ষতি। পরের আয়াতগুলো দেখিয়ে দেয় ক্ষতিটা আসলে কোথায় ছিল। যারা একজন মানুষের অনুসরণ করতে অহংকারে বাধা পেল, তারাই পাথরের সামনে মাথা নোয়াতে কোনো লজ্জা পায়নি। প্রশ্নটা তাই এবার আমার দিকে ঘোরে। সত্য যখন আমার কাছে আসে কোনো সাধারণ, চেনা বা একা পড়ে যাওয়া মানুষের মুখে, আমি কি তার কথাটা মাপি, নাকি শুধু মানুষটাকে? আর আল্লাহর আনুগত্যে আমার কী হারানোর ভয়?",
+    "pointsEn": [
+      "Whose advice have I set aside this year only because the person giving it was ordinary, younger than me, or too familiar?",
+      "When I am one voice among many, do I let the size of the crowd decide what is true?",
+      "What do I fear that following the truth would cost me, and have I ever checked whether that fear is real?",
+      "Is there something I follow without question, a habit, a fashion, a screen, that I would never accept from a person who asked it of me plainly?",
+      "When someone I dislike says the right thing, can I still take the right thing from him?"
+    ],
+    "pointsBn": [
+      "এ বছর কার পরামর্শ আমি সরিয়ে রেখেছি শুধু এই কারণে যে মানুষটা সাধারণ, বয়সে ছোট, কিংবা বেশি চেনা?",
+      "অনেকের ভিড়ে আমি যখন একজন মাত্র, তখন কি দলের আকার দেখেই ঠিক করি কোনটা সত্য?",
+      "সত্যের পথে চললে কী হারাব বলে আমার ভয়? সেই ভয় আদৌ সত্য কি না, কখনো যাচাই করে দেখেছি?",
+      "কোনো অভ্যাস, কোনো চলতি হাওয়া বা কোনো পর্দার পেছনে কি আমি চোখ বুজে চলি, অথচ কোনো মানুষ সোজাসুজি সেটা চাইলে কখনো মানতাম না?",
+      "যাকে আমি পছন্দ করি না, সে ঠিক কথা বললে সেই ঠিক কথাটা কি আমি নিতে পারি?"
+    ],
+    "lessonEn": "Weigh a call to the truth by what it says, not by how ordinary or alone its bearer is; the loss lies in refusing it, not in following.",
+    "lessonBn": "সত্যের ডাক মাপুন তার কথা দিয়ে, বাহক কতটা সাধারণ বা কতটা একা তা দিয়ে নয়; ক্ষতি তা প্রত্যাখ্যানে, অনুসরণে নয়।"
   }
 };
 
