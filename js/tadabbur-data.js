@@ -56703,6 +56703,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Regret comes when what was within reach is gone; the Qur'an is within your reach now, so take hold of it today rather than grieve over it later.",
     "lessonBn": "আফসোস আসে তখন, যখন হাতের নাগালের জিনিস হাতছাড়া হয়ে যায়। কুরআন এখন আপনার নাগালে আছে, তাই পরে আফসোস না করে আজই তা আঁকড়ে ধরুন।"
+  },
+  "69:33": {
+    "reflectionEn": "The commands of the three verses before have been given, and now the verse gives their reason in six Arabic words: indeed, he did not believe in Allah, the Most Great. The first ground named is not his poverty, his family or his rank. It is what he believed, and what he refused to believe. The verb looks back over a whole life, a way he kept to, not one bad day. The verse describes that Day and names no one living, so it gives me no right to point at anyone. It turns me to myself instead. Is my belief in Allah, the Most Great, only a sentence I agree with, or does it show in my prayer and in how I treat those who depend on me?",
+    "reflectionBn": "আগের তিন আয়াতের নির্দেশগুলো দেওয়া হয়ে গেছে। এবার আরবির ছয়টি শব্দে আসে তার কারণ: নিশ্চয়ই সে মহান আল্লাহর উপর ঈমান আনত না। প্রথম যে কারণটির নাম এল, তা তার দারিদ্র্য নয়, বংশ নয়, পদমর্যাদাও নয়। কারণটা তার বিশ্বাস, আর যা সে বিশ্বাস করতে রাজি হয়নি। ক্রিয়াটি পুরো একটা জীবনের দিকে ফিরে তাকায়। এ তার চলার ধরন ছিল, কোনো এক খারাপ দিনের ঘটনা নয়। আয়াতটি সেই দিনের বর্ণনা দেয়, জীবিত কারও নাম নেয় না। তাই কারও দিকে আঙুল তোলার অধিকার এ আমাকে দেয় না, বরং আমাকে নিজের দিকে ফেরায়। মহান আল্লাহর উপর আমার ঈমান কি শুধু একটা বাক্য, যাতে আমি সায় দিই? নাকি তা দেখা যায় আমার নামাজে, আর যারা আমার উপর নির্ভর করে তাদের সঙ্গে আমার আচরণে?",
+    "pointsEn": [
+      "If my belief were judged only by how I spent last week, what would it show about how great Allah is to me?",
+      "What do I treat as great in my life, money, position or my own opinion, in a way that leaves little room for the Most Great?",
+      "Is my faith a settled way I keep to, or something I reach for only when life turns hard?",
+      "When I read of a man condemned on that Day, do I look first at my own record or at someone else's?",
+      "Which right have I left unpaid lately: Allah's right to be worshipped, or the right of someone who depends on me?"
+    ],
+    "pointsBn": [
+      "শুধু গত সপ্তাহ কীভাবে কাটিয়েছি তা দিয়েই যদি আমার ঈমান মাপা হয়, তাহলে আল্লাহ আমার কাছে কতটা মহান, তার কী ছবি ফুটে উঠবে?",
+      "টাকা, পদ বা নিজের মত, জীবনে কোন জিনিসকে আমি এত বড় করে রেখেছি যে মহান আল্লাহর জন্য জায়গা অল্পই থাকে?",
+      "আমার ঈমান কি এমন এক স্থির পথ, যাতে আমি রোজ চলি? নাকি জীবন কঠিন হলে তবেই সেদিকে হাত বাড়াই?",
+      "সেই দিনে দণ্ডিত এক লোকের কথা পড়ে আমি কি আগে নিজের আমলনামার দিকে তাকাই, নাকি অন্য কারও দিকে?",
+      "সম্প্রতি কোন হক আমি আদায় করিনি: আল্লাহর ইবাদতের হক, নাকি আমার উপর নির্ভর করে এমন কারও হক?"
+    ],
+    "lessonEn": "The verse names disbelief in Allah, the Most Great, as the first ground of that man's ruin; keep your belief a settled way that shows in worship and in care for others.",
+    "lessonBn": "সেই লোকের ধ্বংসের প্রথম কারণ হিসেবে আয়াতটি মহান আল্লাহর উপর অবিশ্বাসের কথা বলে। আপনার ঈমানকে এমন স্থির পথ বানান, যা ফুটে ওঠে ইবাদতে আর মানুষের যত্নে।"
   }
 };
 

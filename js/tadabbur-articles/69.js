@@ -2207,6 +2207,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "69:33": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Reason, in Six Words",
+          "bn": "ছয় শব্দে কারণ"
+        },
+        "p": [
+          {
+            "en": "Three verses of commands, 69:30 to 69:32, have just been given about the man who received his record in his left hand. Its next words are innahu kana la yu'minu bi-llahi al-'azim: indeed, he did not used to believe in Allah, the Most Great. The verse is six Arabic words long. It opens with innahu, indeed he, and what follows is read by the commentators as the ground for everything just commanded.",
+            "bn": "৬৯:৩০ থেকে ৬৯:৩২, পরপর তিনটি আয়াতে নির্দেশ এসেছে সেই লোকটির ব্যাপারে, যার আমলনামা দেওয়া হয়েছে বাঁ হাতে। পরের কথাগুলো হলো ইন্নাহূ কানা লা ইউ'মিনু বিল্লাহিল আযীম: নিশ্চয়ই সে মহান আল্লাহর উপর ঈমান আনত না। আরবিতে আয়াতটি মাত্র ছয়টি শব্দের। শুরু হয় ইন্নাহূ দিয়ে, অর্থাৎ নিশ্চয়ই সে। এরপর যা আসে, তাফসীরকারেরা তাকে পড়েন এইমাত্র দেওয়া সব নির্দেশের কারণ হিসেবে।"
+          },
+          {
+            "en": "At-Tabari makes the link in a single clause. Yaqulu: if'alu dhalika bihi jaza'an lahu 'ala kufrihi bi-llahi fi ad-dunya: He says, do that to him as recompense for his disbelief in Allah in the world. Then he restates the verse: innahu kana la yusaddiqu bi-wahdaniyyati Allahi al-'azim, he did not affirm the oneness of Allah, the Most Great. In his reading, the 'that' is everything ordered in the verses before, and the cause lies in a disbelief that belonged to the world, not to that Day.",
+            "bn": "তাবারী এক বাক্যেই যোগসূত্রটা দেখিয়ে দেন। তিনি বলেন, আল্লাহ বলছেন: দুনিয়ায় আল্লাহকে অস্বীকারের প্রতিফল হিসেবে তার সঙ্গে এমনটাই করো। তারপর আয়াতটি নিজের ভাষায় আবার বলেন: সে মহান আল্লাহর একত্বকে সত্য বলে মানত না। তাঁর পড়ায় 'এমনটা' মানে আগের আয়াতগুলোতে যা যা হুকুম হয়েছে, তার সবকিছু। আর কারণটার শিকড় এমন এক অবিশ্বাসে, যা ছিল দুনিয়ার জীবনের, সেই দিনের নয়।"
+          },
+          {
+            "en": "As-Sa'di frames it the same way, with a different picture: fa-inna as-sabab alladhi awsalahu ila hadha al-mahall, for the cause that brought him to this place is this verse. His word mahall, a place or station, looks at where the man has ended up and traces the road back. The Muyassar, which explains 69:30 to 69:34 as one passage, runs straight from the commands to the keepers of Hell into innahu without a break. All three read the verse as a cause, not as a fresh scene.",
+            "bn": "সা'দীও একই কাঠামোয় পড়েন, তবে অন্য ছবিতে। তাঁর ভাষায়, যে কারণ তাকে এই জায়গায় পৌঁছে দিয়েছে, তা এই আয়াত। মাহাল্ল শব্দের মানে জায়গা বা অবস্থান। লোকটি শেষে কোথায় গিয়ে দাঁড়াল, সা'দী সেখান থেকে তাকিয়ে পথটা পেছন দিকে খুঁজে দেখান। মুয়াসসার ৬৯:৩০ থেকে ৬৯:৩৪ এক টানা অংশ হিসেবে ব্যাখ্যা করে। জাহান্নামের রক্ষীদের প্রতি নির্দেশ থেকে সেখানে কোনো বিরতি ছাড়াই ইন্নাহূ শুরু হয়ে যায়। তিনজনই আয়াতটিকে কারণ হিসেবে পড়েন, নতুন কোনো দৃশ্য হিসেবে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not One Day but a Life",
+          "bn": "এক দিন নয়, গোটা জীবন"
+        },
+        "p": [
+          {
+            "en": "The verb is held inside kana, was. Kana la yu'minu joins a past 'was' to a present-tense verb, so the sense is not that he disbelieved once, but that not believing was his continuing way. The translation used in this app keeps that sense: he did not used to believe. The verse is spoken from the vantage of that Day, looking back over a life that is now closed, and at-Tabari places that life plainly with two words: fi ad-dunya, in the world.",
+            "bn": "ক্রিয়াটি বসানো আছে কানা-র ভেতরে, যার মানে ছিল। কানা লা ইউ'মিনু অতীতের 'ছিল'-কে জুড়ে দেয় বর্তমান কালের একটি ক্রিয়ার সঙ্গে। ফলে অর্থ দাঁড়ায় এমন নয় যে সে একবার অবিশ্বাস করেছিল। অর্থ হলো, ঈমান না আনাটাই ছিল তার চলমান ধারা। এই অ্যাপে ব্যবহৃত ইংরেজি অনুবাদও সে অর্থ ধরে রেখেছে: সে ঈমান আনত না। আয়াতটি বলা হচ্ছে সেই দিনে দাঁড়িয়ে, এমন এক জীবনের দিকে ফিরে তাকিয়ে, যা এখন শেষ। আর তাবারী দুই শব্দে সে জীবনের ঠিকানা বলে দেন: ফিদ দুনইয়া, দুনিয়ায়।"
+          },
+          {
+            "en": "That shapes how the verse should be heard. The ground it names is not a passing thought but a direction held over years; the commentators describe it with words of refusal, obstinacy and rejection. And the past tense marks a door that is closed for him. For anyone reading the verse in this life, the same door is still open, and belief can still be chosen, deepened and lived. The verse reports an ending; it does not announce anyone else's.",
+            "bn": "আয়াতটি কীভাবে শুনতে হবে, এ থেকে তা বোঝা যায়। যে কারণের কথা এখানে বলা হলো, তা ক্ষণিকের কোনো ভাবনা নয়, বছরের পর বছর ধরে রাখা এক দিকনির্দেশ। তাফসীরকারেরা একে বর্ণনা করেন অস্বীকার, জেদ আর প্রত্যাখ্যানের শব্দে। অতীত কাল আরও বলে দেয়, তার জন্য দরজা বন্ধ হয়ে গেছে। কিন্তু এ জীবনে যে আয়াতটি পড়ছে, তার সামনে সেই দরজা এখনো খোলা। ঈমান এখনো বেছে নেওয়া যায়, গভীর করা যায়, জীবনে ধারণ করা যায়। আয়াতটি একটি সমাপ্তির খবর দেয়, অন্য কারও সমাপ্তির ঘোষণা দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four Emphases, No Quarrel",
+          "bn": "চার দিক থেকে একই কথা"
+        },
+        "p": [
+          {
+            "en": "What exactly did he fail to believe? The commentators answer with different emphases. At-Tabari, as quoted above, speaks of oneness: he did not affirm the wahdaniyyah of Allah. The Muyassar widens the sentence: la yusaddiqu bi-anna Allaha huwa al-ilahu al-haqqu wahdahu la sharika lahu, wa-la ya'malu bi-hadyihi, he did not affirm that Allah is the true God, alone, without partner, and he did not act on His guidance. Its second clause carries belief from the heart into conduct.",
+            "bn": "ঠিক কোন জিনিসে সে ঈমান আনেনি? তাফসীরকারেরা জবাব দেন ভিন্ন ভিন্ন জোর দিয়ে। আগেই দেখা গেছে, তাবারী বলেন একত্বের কথা: সে আল্লাহর ওয়াহদানিয়্যাত মেনে নেয়নি। মুয়াসসার বাক্যটা আরেকটু ছড়িয়ে দেয়। সে মানত না যে আল্লাহই একমাত্র সত্য ইলাহ, তাঁর কোনো শরিক নেই। আর তাঁর দেখানো পথে সে আমলও করত না। মুয়াসসারের দ্বিতীয় অংশটি ঈমানকে অন্তর থেকে টেনে আনে কাজের ভেতরে।"
+          },
+          {
+            "en": "As-Sa'di names the messengers. Bi-an kana kafiran bi-rabbihi, mu'anidan li-rusulihi, raddan ma ja'u bihi min al-haqq: in that he was a disbeliever in his Lord, obstinate towards His messengers, rejecting the truth they brought. In his gloss, not believing in Allah is not a private opinion about God kept apart from everything else. It reached the people Allah sent and the message they carried.",
+            "bn": "সা'দী রাসূলদের কথা আনেন। তাঁর ব্যাখ্যায়, সে ছিল তার রবের অস্বীকারকারী, রাসূলদের প্রতি জেদি বিরোধী, আর তাঁরা যে সত্য এনেছিলেন তা প্রত্যাখ্যানকারী। এখানে আল্লাহর উপর ঈমান না আনা আর সবকিছু থেকে আলাদা করে রাখা কোনো ব্যক্তিগত মত নয়। এ অস্বীকার গিয়ে ঠেকেছে আল্লাহর পাঠানো মানুষদের কাছে, আর তাঁদের আনা বাণীর কাছে।"
+          },
+          {
+            "en": "Ibn Kathir puts it in terms of a debt: la yaqumu bi-haqqi Allahi 'alayhi min ta'atihi wa-'ibadatihi, he did not render the right Allah had over him, of obedience to Him and worship of Him. So the four sources stress oneness, oneness acted upon, the messengers and their truth, and obedience and worship. These are emphases, not rival readings; none disputes another, and none needs settling. Al-Baghawi, the remaining commentator consulted, gives only the verse's text here, without comment.",
+            "bn": "ইবন কাসীর বিষয়টাকে দেখেন পাওনা হিসেবে। তাঁর ভাষায়, তার উপর আল্লাহর যে হক ছিল, তাঁর আনুগত্য আর তাঁর ইবাদত, সে তা আদায় করেনি। তাহলে চারটি সূত্রের জোর চার জায়গায়: একত্ব, আমলে পরিণত একত্ব, রাসূল ও তাঁদের আনা সত্য, আর আনুগত্য ও ইবাদত। এগুলো পরস্পরবিরোধী মত নয়, একই কথার ভিন্ন ভিন্ন দিক। কেউ কারও বিরোধিতা করেননি, মীমাংসারও কিছু নেই। বাকি যে তাফসীরটি দেখা হয়েছে, বাগাভীর, তাতে এখানে শুধু আয়াতের পাঠটুকু আছে, কোনো ব্যাখ্যা নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Al-'Azim, Joined to Allah",
+          "bn": "আল্লাহর নামের পাশে আল-আযীম"
+        },
+        "p": [
+          {
+            "en": "The verse does not say only that he did not believe in Allah. It adds al-'azim, the Most Great. In the whole Qur'an, the words Allah al-'azim stand together only here. Elsewhere the attribute follows rabbika, your Lord, as in 56:74, 56:96 and 69:52, or stands beside al-'aliyy, the Most High, at the close of 2:255 and in 42:4. None of the tafsirs consulted for this verse comments on the attribute, so what follows is a reading of the text's own arrangement only.",
+            "bn": "আয়াতটি শুধু এটুকু বলে থামে না যে সে আল্লাহর উপর ঈমান আনত না। সঙ্গে যোগ করে আল-আযীম, মহান। পুরো কুরআনে আল্লাহ আর আল-আযীম শব্দ দুটি পাশাপাশি এসেছে কেবল এখানেই। অন্য জায়গায় এ গুণবাচক নামটি আসে রাব্বিকা, তোমার রব, শব্দের পরে, যেমন ৫৬:৭৪, ৫৬:৯৬ ও ৬৯:৫২ আয়াতে। কোথাও আবার আসে আল-আলিয়্য, সর্বোচ্চ, নামের পাশে, ২:২৫৫ আয়াতের শেষে আর ৪২:৪ আয়াতে। এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এ নাম নিয়ে কিছু বলেনি। তাই পরের কথাগুলো শুধু আয়াতের নিজস্ব বিন্যাস থেকে পড়া।"
+          },
+          {
+            "en": "That arrangement is worth noticing. Al-Haqqah ends at 69:52 with fa-sabbih bi-smi rabbika al-'azim: so exalt the name of your Lord, the Most Great. The surah names this man's failure with al-'azim, and closes by commanding its hearer to exalt the name of the Lord with the same attribute. What he would not believe, the listener is told to glorify. The closing verse has its own place and is not developed here; it is enough to see that the surah's last word answers this one.",
+            "bn": "বিন্যাসটা খেয়াল করার মতো। সূরা আল-হাক্কাহ শেষ হয় ৬৯:৫২ আয়াতে: ফাসাব্বিহ বিসমি রাব্বিকাল আযীম, অতএব তোমার মহান রবের নামের তাসবীহ করো। এই লোকের ব্যর্থতার কথা সূরাটি বলেছে আল-আযীম নাম দিয়ে। আবার শেষ করেছে শ্রোতাকে সেই একই গুণে রবের নামের পবিত্রতা ঘোষণার হুকুম দিয়ে। যাঁর উপর সে ঈমান আনেনি, শ্রোতাকে বলা হচ্ছে তাঁরই মহিমা গাইতে। শেষ আয়াতটির আলোচনা তার নিজের জায়গায়, এখানে নয়। এটুকু দেখাই যথেষ্ট যে সূরার শেষ কথাটি এ আয়াতের জবাব হয়ে আসে।"
+          },
+          {
+            "en": "A second contrast lies nearer. Towards the end of his lament, in 69:28 and 69:29, the man spoke of what had been his: his wealth and his authority. The verse that gives the reason for his end names instead Allah, who is great without needing anything. No commentator consulted draws this contrast; it is only what a reader meets in moving from his words to the stated ground: two possessions he counted on, then the greatness he refused.",
+            "bn": "আরেকটি বৈপরীত্য আছে আরও কাছেই। বিলাপের শেষ দিকে, ৬৯:২৮ ও ৬৯:২৯ আয়াতে, লোকটি বলেছিল তার নিজের জিনিসের কথা: তার ধন-সম্পদ আর তার ক্ষমতা। তার পরিণতির কারণ বলতে গিয়ে আয়াতটি নাম নেয় তাঁর, যিনি কোনো কিছুর মুখাপেক্ষী না হয়েই মহান। যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এ তুলনা টানেনি। পাঠক লোকটির নিজের কথা থেকে বর্ণিত কারণের দিকে এগোলে যা চোখে পড়ে, শুধু সেটুকুই এখানে তুলে ধরা হলো: যে দুটি জিনিসের উপর সে ভরসা করেছিল, আর যে মহত্ত্বকে সে অস্বীকার করেছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Allah's Right, People's Right",
+          "bn": "আল্লাহর হক, মানুষের হক"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir reads 69:33 together with 69:34 as a pair. The man did not render Allah's right of obedience and worship, and he did not benefit Allah's creation or give them their due. Then he states the rule behind the pair: fa-inna li-llahi 'ala al-'ibadi an yuwahhiduhu wa-la yushriku bihi shay'an: Allah has a right over His servants that they affirm His oneness and associate nothing with Him. Servants, in turn, have rights over each other.",
+            "bn": "ইবন কাসীর ৬৯:৩৩ আর ৬৯:৩৪ একসঙ্গে, এক জোড়া হিসেবে পড়েন। লোকটি আনুগত্য ও ইবাদতে আল্লাহর হক আদায় করেনি। আল্লাহর সৃষ্টির কোনো উপকারও করেনি, তাদের পাওনাও দেয়নি। তারপর তিনি এ জোড়ার পেছনের নিয়মটা বলেন। বান্দাদের উপর আল্লাহর হক হলো, তারা তাঁর একত্ব মেনে নেবে আর তাঁর সঙ্গে কোনো কিছুকে শরিক করবে না। আর বান্দাদেরও একে অপরের উপর হক আছে।"
+          },
+          {
+            "en": "He names that second right: haqq al-ihsan wa-al-mu'awanah 'ala al-birri wa-at-taqwa, the right to kindness and to help in righteousness and piety. The last phrase takes up the wording of 5:2, wa-ta'awanu 'ala al-birri wa-at-taqwa, help one another in righteousness and piety. Then comes his reason for the commands of the law: wa-li-hadha amara Allahu bi-iqami as-salati wa-ita'i az-zakah, for this reason Allah commanded the establishing of prayer and the giving of zakah, a pair joined in 2:43 among other verses.",
+            "bn": "দ্বিতীয় হকটির নামও তিনি বলেন: সদাচরণের হক, আর নেকি ও তাকওয়ার কাজে সাহায্যের হক। শেষ কথাটিতে ৫:২ আয়াতের শব্দ ফিরে আসে: ওয়া তাআওয়ানূ আলাল বিররি ওয়াত তাকওয়া, নেকি ও তাকওয়ার কাজে তোমরা একে অপরকে সাহায্য করো। এরপর তিনি শরিয়তের হুকুমের কারণ দেখান। এ জন্যই আল্লাহ নামাজ কায়েম করার আর জাকাত দেওয়ার হুকুম দিয়েছেন। এ দুটি হুকুম একসঙ্গে এসেছে অনেক আয়াতে, ২:৪৩ তার একটি।"
+          },
+          {
+            "en": "In this reading, prayer answers the first right and zakah the second, and 69:33 is the half of the pair that concerns Allah. The half about the poor is the next verse, which has its own entry. Al-Qurtubi, whose comment here turns mostly on the wording of 69:34, makes one point that belongs there: that the man was punished for neglecting the feeding and for bidding others to be miserly, as he was for disbelief. Both commentators name the failure of belief beside a failure towards people.",
+            "bn": "এ পড়ায় নামাজ প্রথম হকের জবাব, জাকাত দ্বিতীয়টির। আর ৬৯:৩৩ সেই জোড়ার অর্ধেক, যা আল্লাহর হক নিয়ে। দরিদ্রদের নিয়ে বাকি অর্ধেক পরের আয়াত, তার আলোচনা আলাদা। কুরতুবীর মন্তব্য এ আয়াতের নিচে রাখা থাকলেও তার প্রায় পুরোটাই ৬৯:৩৪-এর শব্দ নিয়ে। তাঁর একমাত্র মূল কথাটিও সেখানকার: কুফরির জন্য যেমন, তেমনি খাওয়ানো ছেড়ে দেওয়া আর কৃপণতার হুকুম দেওয়ার জন্যও লোকটির শাস্তি হয়েছে। দুই তাফসীরকারই ঈমানের ব্যর্থতার পাশে মানুষের প্রতি ব্যর্থতার কথা রাখেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Last Words on Two Duties",
+          "bn": "শেষ কথায় দুই দায়িত্ব"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir closes his note with the last words of the Prophet ﷺ, without naming a collection: as-salah, wa-ma malakat aymanukum. The wording is in Sunan Ibn Majah (1625): \"It was narrated from Umm Salamah that the Messenger of Allah (ﷺ) used to say, during the illness that would be his last: \"The prayer, and those whom your hands possess.\" And he kept on saying it until his tongue could no longer utter any words.\" Ibn Majah gives it no grading of his own.",
+            "bn": "ইবন কাসীর তাঁর আলোচনা শেষ করেন নবী ﷺ-এর শেষ কথাগুলো দিয়ে, কোনো হাদীসগ্রন্থের নাম না নিয়ে: আস-সালাহ, ওয়া মা মালাকাত আইমানুকুম। শব্দগুলো পাওয়া যায় সুনান ইবন মাজাহতে (১৬২৫)। উম্মে সালামা (রাঃ) থেকে বর্ণিত, যে অসুস্থতায় আল্লাহর রাসূল ﷺ ইন্তেকাল করেন, তাতে তিনি বলতেন: \"নামাজ, আর তোমাদের হাতে যারা আছে তারা।\" আর তিনি এ কথা বলতেই থাকলেন, যতক্ষণ না তাঁর জিহ্বা আর কোনো শব্দ উচ্চারণ করতে পারছিল (আমাদের অনুবাদ)। ইবন মাজাহ নিজে এর কোনো মান উল্লেখ করেননি।"
+          },
+          {
+            "en": "This is a general instruction, not a report about this verse, and Ibn Kathir does not present it as one. He brings it to show the two rights side by side, just after naming prayer and zakah: the prayer, owed to Allah, and those one owns, whom his English abridgement glosses as slaves, owed their due by the people who hold them. Ibn Majah also records the same two words as the Prophet's ﷺ final charge from Anas (2697) and from 'Ali (2698).",
+            "bn": "এটি একটি সাধারণ উপদেশ, এ আয়াত সম্পর্কে কোনো বর্ণনা নয়। ইবন কাসীরও একে সেভাবে আনেননি। নামাজ আর জাকাতের কথা বলার ঠিক পরেই তিনি এটি আনেন দুই হককে পাশাপাশি দেখাতে। নামাজ আল্লাহর পাওনা। আর মা মালাকাত আইমানুকুম, ইবন কাসীরের ইংরেজি সংক্ষেপ যাকে দাস বলে ব্যাখ্যা করেছে, তাদের পাওনা তাদের মালিকদের উপর। ইবন মাজাহ নবী ﷺ-এর শেষ উপদেশ হিসেবে এই দুটি কথাই আনাস (রাঃ) থেকেও বর্ণনা করেছেন (২৬৯৭), আলী (রাঃ) থেকেও (২৬৯৮)।"
+          },
+          {
+            "en": "No hadith in the sources consulted is attached to 69:33 itself, and none of them gives an occasion of revelation for it. Ibn Kathir's abridgement does carry a hadith from Imam Ahmad, which at-Tirmidhi also records and calls hasan, but it concerns the chain of 69:32. This verse's context is its place in the passage: the stated reason for the commands before it, with its second half in 69:34.",
+            "bn": "যে সূত্রগুলো দেখা হয়েছে, তার কোনোটিতেই ৬৯:৩৩-এর সঙ্গে সরাসরি যুক্ত কোনো হাদীস নেই। এ আয়াত নাজিলের কোনো উপলক্ষও কেউ উল্লেখ করেননি। ইবন কাসীরের সংক্ষেপে ইমাম আহমাদের একটি হাদীস আছে, যা তিরমিযীও বর্ণনা করেছেন এবং হাসান বলেছেন। তবে সেটি ৬৯:৩২-এর শিকল নিয়ে। এ আয়াতের প্রেক্ষাপট তাই অনুচ্ছেদের ভেতরে তার নিজের জায়গা: আগের নির্দেশগুলোর ঘোষিত কারণ এটি, আর এর দ্বিতীয় অর্ধেক আসে ৬৯:৩৪ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Ground Named, Nobody Accused",
+          "bn": "কারণ বলা হলো, অভিযুক্ত কেউ নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes a single man's grounds on that Day: the man of 69:25, who received his record in his left hand and whose sentence has already been given. It is not a verdict on anyone living, and it licenses nothing against any person or community. It gives no one the right to say of a neighbour, a relative, a rival or a people that they are the man of this verse, or that theirs is the belief he lacked.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি সেই দিনে একজন মানুষের পরিণতির কারণ বর্ণনা করে। তিনি ৬৯:২৫ আয়াতের সেই লোক, যার আমলনামা বাঁ হাতে দেওয়া হয়েছে আর যার ফয়সালা আগেই হয়ে গেছে। জীবিত কারও ব্যাপারে এটি কোনো রায় নয়। কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতিও এ আয়াত দেয় না। প্রতিবেশী, আত্মীয়, প্রতিদ্বন্দ্বী বা কোনো জাতি সম্পর্কে কেউ বলতে পারে না যে তারাই এ আয়াতের সেই লোক, কিংবা তাদের ঈমানেই সেই ঘাটতি।"
+          },
+          {
+            "en": "The verb itself shows why. Kana looks back over a life that, for him, had already ended. For anyone still alive, the life has not ended, and nobody but Allah knows how it will. As-Sa'di's words, obstinacy towards the messengers and rejection of the truth they brought, describe a refusal held to the end; they are not a test for sorting the people around us. A reader who uses this verse to place someone else in the Fire has turned it the wrong way round.",
+            "bn": "কেন, তা ক্রিয়াটিই বলে দেয়। কানা ফিরে তাকায় এমন এক জীবনের দিকে, যা তার জন্য শেষ হয়ে গেছে। যে এখনো বেঁচে আছে, তার জীবন শেষ হয়নি, আর কীভাবে শেষ হবে তা আল্লাহ ছাড়া কেউ জানে না। রাসূলদের প্রতি জেদ আর তাঁদের আনা সত্য প্রত্যাখ্যান, সা'দীর এই কথাগুলো শেষ পর্যন্ত ধরে রাখা এক অস্বীকারের বর্ণনা। আশপাশের মানুষকে ভাগ করার মাপকাঠি এগুলো নয়। কেউ যদি এ আয়াত দিয়ে অন্য কাউকে জাহান্নামে বসিয়ে দেয়, তবে সে আয়াতটিকে উল্টো দিকে ঘুরিয়ে পড়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Belief Seen in Prayer and Care",
+          "bn": "নামাজে আর যত্নে ঈমানের ছাপ"
+        },
+        "p": [
+          {
+            "en": "What remains for the reader is a question about their own belief in Allah, the Most Great. The commentators gave belief more than one dimension. At-Tabari spoke of affirming His oneness; the Muyassar added acting on His guidance; Ibn Kathir described a right owed and paid in obedience and worship. A belief that stays at agreement and never reaches the prayer or the hand is thinner than any of their definitions.",
+            "bn": "পাঠকের সামনে থাকে নিজের ঈমান নিয়ে একটি প্রশ্ন: মহান আল্লাহর উপর আমার ঈমান আসলে কেমন? তাফসীরকারেরা ঈমানের একাধিক দিক দেখিয়েছেন। তাবারী বলেছেন তাঁর একত্ব মেনে নেওয়ার কথা। মুয়াসসার যোগ করেছে তাঁর পথে আমল করা। ইবন কাসীর বলেছেন এমন এক হকের কথা, যা আদায় হয় আনুগত্য আর ইবাদতে। যে ঈমান শুধু মুখের সায়ে আটকে থাকে, নামাজ বা হাত পর্যন্ত পৌঁছায় না, তা তাঁদের যেকোনো সংজ্ঞার চেয়ে হালকা।"
+          },
+          {
+            "en": "Ibn Kathir's pairing gives it a practical shape. Prayer is the daily form of Allah's right, and the servants' right, in his words, is kindness and help in righteousness. A reader can examine both this week: whether the prayers are kept on time and with attention, and whether the people who depend on them, in their household or their work, receive what is due to them. These are not tests to run on other people. They are the two places where a person's own belief can be seen.",
+            "bn": "ইবন কাসীরের জোড়া একে বাস্তব চেহারা দেয়। নামাজ আল্লাহর হকের প্রতিদিনের রূপ। আর তাঁর ভাষায় বান্দাদের হক হলো সদাচরণ আর নেক কাজে সাহায্য। এ সপ্তাহেই দুটো জিনিস যাচাই করা যায়। নামাজগুলো কি সময়মতো, মন দিয়ে আদায় হচ্ছে? আর ঘরে বা কাজে যারা আমার উপর নির্ভর করে, তারা কি তাদের প্রাপ্য পাচ্ছে? এগুলো অন্যকে মাপার পরীক্ষা নয়। এ দুই জায়গাতেই নিজের ঈমান চোখে পড়ে।"
+          },
+          {
+            "en": "The surah's last verse turns this one into an instruction. The man did not believe in Allah, al-'azim; the hearer is told in 69:52 to exalt the name of the Lord, al-'azim. Between the two verses lies the difference between a record that is closed and one still being written. The time to glorify the Most Great, and to let that glorifying reach the people around us through prayer kept and rights paid, is now.",
+            "bn": "সূরার শেষ আয়াত এ আয়াতকে একটি হুকুমে পরিণত করে। লোকটি আল-আযীম আল্লাহর উপর ঈমান আনেনি। আর ৬৯:৫২ আয়াতে শ্রোতাকে বলা হয় আল-আযীম রবের নামের তাসবীহ করতে। এ দুই আয়াতের মাঝখানে আছে বন্ধ হয়ে যাওয়া এক আমলনামা আর এখনো লেখা হতে থাকা আরেক আমলনামার পার্থক্য। মহান আল্লাহর তাসবীহ করার, আর সেই তাসবীহকে নামাজ আদায় ও হক পূরণের মধ্য দিয়ে আশপাশের মানুষ পর্যন্ত পৌঁছে দেওয়ার সময় এখনই।"
+          }
+        ]
+      }
+    ]
+  },
   "69:35": {
     "sections": [
       {
