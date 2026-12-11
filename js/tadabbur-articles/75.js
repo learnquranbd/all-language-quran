@@ -1487,6 +1487,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "75:27": {
+    "sections": [
+      {
+        "h": {
+          "en": "Three Words, an Unnamed Voice",
+          "bn": "তিন শব্দ, নামহীন এক কণ্ঠ"
+        },
+        "p": [
+          {
+            "en": "Wa-qila man raq: and it is said, who is a raq? Three Arabic words, set inside the long bedside sentence that runs from 75:26 to 75:30, whose scene the articles on 75:29 and 75:31 have already walked through. This article stays with the question itself, because two things in it are open. Its verb is passive, qila, it is said, so the speaker is never named. And raq is a participle that can be built from two different verbs. Al-Qurtubi opens his comment with a single admission: the verse was disputed.",
+            "bn": "ওয়া কীলা মান রাক: আর বলা হয়, কে আছে রাক? আরবিতে মাত্র তিনটি শব্দ। এগুলো বসে আছে ৭৫:২৬ থেকে ৭৫:৩০ পর্যন্ত বিস্তৃত সেই দীর্ঘ বাক্যের ভেতরে, যার শয্যাপাশের দৃশ্য ৭৫:২৯ ও ৭৫:৩১ আয়াতের প্রবন্ধে আগেই বলা হয়েছে। এ প্রবন্ধ থাকবে শুধু প্রশ্নটার কাছে, কারণ এর ভেতরে দুটো জিনিস খোলা রয়ে গেছে। ক্রিয়াটি কর্মবাচ্য, কীলা, বলা হয়। তাই কে বলছে, তার নাম আসে না। আর রাক শব্দটি দুটি আলাদা ক্রিয়া থেকে গড়া যায়। কুরতুবী তাঁর আলোচনা শুরুই করেন এক কথায়: এ আয়াতের অর্থ নিয়ে মতভেদ হয়েছে।"
+          },
+          {
+            "en": "Al-Qurtubi then lays out the two roots. One is raqa, yarqi, to recite a ruqya, a healing recitation, over someone; on this reading the raq is the person who recites over the sick to cure him. The other is raqiya, yarqa, which he glosses as to climb; on that reading the raq is the one who ascends, and the question becomes who will rise with the soul. The unnamed speaker shifts with the root. On the first reading it is people at the bedside. On the second, as the reports below show, it is angels.",
+            "bn": "এরপর কুরতুবী দুটি মূল ধাতু সামনে আনেন। একটি রাকা, ইয়ারকী: কারও উপর রুকইয়া পড়া, অর্থাৎ আরোগ্যের জন্য তিলাওয়াত করে ফুঁ দেওয়া। এ অর্থে রাক সেই মানুষ, যে রোগীর উপর পড়ে তাকে সারিয়ে তোলে। অন্যটি রাকিয়া, ইয়ারকা, যার অর্থ তিনি বলেন উপরে ওঠা। এ অর্থে রাক সে, যে উপরে চড়ে। তখন প্রশ্নটা দাঁড়ায়: রূহ নিয়ে উপরে উঠবে কে? ধাতু বদলালে নামহীন বক্তাও বদলে যায়। প্রথম পাঠে তারা শয্যাপাশের মানুষ। দ্বিতীয় পাঠে, নিচের বর্ণনাগুলো যেমন দেখাবে, তাঁরা ফেরেশতা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Charm, Doctor, Healer",
+          "bn": "ঝাড়ফুঁক, চিকিৎসক, আরোগ্যদাতা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir begins with the healing sense. Through 'Ikrima, Ibn 'Abbas (RA) says: who is a raq who recites? Abu Qilaba says: who is a doctor who cures? Ibn Kathir adds that Qatada, ad-Dahhak and Ibn Zayd said the same. Al-Qurtubi gives this side from Ibn 'Abbas, 'Ikrima and others, with Simak's report from 'Ikrima: a raq who recites, that is, who heals. Through Maymun ibn Mihran he gives Ibn 'Abbas as: is there a doctor to cure him? He adds that Abu Qilaba and Qatada said it too.",
+            "bn": "ইবন কাসীর শুরু করেন আরোগ্যের অর্থ দিয়ে। ইকরিমার সূত্রে ইবন আব্বাস (রাঃ) বলেন: কে আছে এমন রাক, যে পড়ে ফুঁ দেবে? আবু কিলাবা বলেন: কে আছে এমন চিকিৎসক, যে সারিয়ে তুলবে? ইবন কাসীর যোগ করেন, কাতাদা, দাহহাক ও ইবন যায়দও একই কথা বলেছেন। কুরতুবী এ মত আনেন ইবন আব্বাস, ইকরিমা ও আরও কয়েকজনের নামে। সিমাক ইকরিমা থেকে বর্ণনা করেন: এমন রাক, যে পড়ে ফুঁ দেয়, মানে আরোগ্য দেয়। মায়মুন ইবন মিহরানের সূত্রে কুরতুবী ইবন আব্বাসের কথা আনেন এভাবে: তাকে সারাতে পারে এমন কোনো চিকিৎসক আছে কি? তিনি জানান, আবু কিলাবা ও কাতাদাও তা-ই বলেছেন।"
+          },
+          {
+            "en": "At-Tabari's comment on this verse sits in the slot of 75:28 in the edition used here, while the slot of 75:27 carries his words on the verse before. He lists the same reading with its chains. 'Ikrima, through Simak: is there any raq who recites? Abu Qilaba, through Sulayman at-Taymi: is there a doctor who cures? Ad-Dahhak ibn Muzahim, in one chain: it is the physician; and through Juwaybir: is there anyone to treat him? The words move freely between recitation and medicine, and at-Tabari files all of them under a single view.",
+            "bn": "এখানে ব্যবহৃত সংস্করণে এ আয়াতের উপর তাবারীর আলোচনা রাখা আছে ৭৫:২৮ আয়াতের ঘরে, আর ৭৫:২৭-এর ঘরে আছে আগের আয়াত নিয়ে তাঁর কথা। তিনি একই অর্থ সনদসহ তুলে ধরেন। সিমাকের সূত্রে ইকরিমা: পড়ে ফুঁ দেওয়ার মতো কোনো রাক আছে কি? সুলায়মান আত-তায়মীর সূত্রে আবু কিলাবা: সারিয়ে তোলার মতো কোনো চিকিৎসক আছে কি? দাহহাক ইবন মুযাহিম এক সূত্রে বলেন: সে হলো চিকিৎসক। জুওয়াইবিরের সূত্রে তাঁর কথা: তার চিকিৎসা করার কেউ আছে কি? শব্দগুলো অনায়াসে তিলাওয়াত আর ওষুধের মাঝে যাতায়াত করে, আর তাবারী এগুলোর সবই রাখেন একটিমাত্র মতের অধীনে।"
+          },
+          {
+            "en": "For these early readers, then, raq is not narrowed to one practice. 'Ikrima's words name recitation; Abu Qilaba's and ad-Dahhak's name the physician. Al-Baghawi joins the two in one phrase: is there a doctor who recites over him and treats him, and so cures him by his recitation or by his medicine? Al-Muyassar keeps the same pair: anyone to recite over him and cure him of what he is in. On this reading the question gathers every means a household could still think of, spoken words and remedies alike.",
+            "bn": "তাহলে প্রথম যুগের এই ব্যাখ্যাকারদের কাছে রাক কোনো একটি পদ্ধতিতে সীমাবদ্ধ নয়। ইকরিমার কথায় আছে তিলাওয়াত, আবু কিলাবা ও দাহহাকের কথায় চিকিৎসক। বাগাভী দুটি দিককে এক বাক্যে জুড়ে দেন: এমন কোনো চিকিৎসক আছে কি, যে তার উপর পড়বে, তার চিকিৎসা করবে, আর নিজের রুকইয়া বা ওষুধ দিয়ে তাকে সারিয়ে তুলবে? মুয়াসসারও এই জোড়া ধরে রাখে: কেউ আছে কি, যে তার উপর পড়ে ফুঁ দেবে আর এই অবস্থা থেকে তাকে সারিয়ে তুলবে? এ পাঠে প্রশ্নটার ভেতরে এসে জড়ো হয় একটি পরিবারের মাথায় তখনো আসা সব উপায়, মুখের দোয়া থেকে ওষুধ পর্যন্ত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asked Around the Bed",
+          "bn": "শয্যার চারপাশের প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "On this reading, who is asking? Al-Baghawi says it is those present at his dying. Al-Muyassar says some of those present said it to others. At-Tabari, in his own gloss, names the family: his people said, who is there to recite over him and cure him of what has come down on him? They sought physicians and those who treat the sick for him, at-Tabari continues, and these availed him nothing against the command of Allah that had come down on him.",
+            "bn": "এ পাঠে প্রশ্নটা করছে কে? বাগাভী বলেন, মৃত্যুর সময় যারা তার পাশে হাজির ছিল। মুয়াসসার বলে, উপস্থিতদের কেউ কেউ অন্যদের কাছে কথাটা তুলেছিল। তাবারী নিজের ব্যাখ্যায় সরাসরি পরিবারের নাম নেন: তার আপনজনেরা বলল, কে আছে, যে তার উপর পড়ে ফুঁ দেবে আর তার উপর যা নেমে এসেছে তা থেকে তাকে সারিয়ে তুলবে? তাবারী আরও বলেন, তারা তার জন্য চিকিৎসক আর রোগ সারানোর লোক খুঁজল। কিন্তু তার উপর আল্লাহর যে হুকুম নেমে এসেছিল, তার সামনে এরা কোনো কাজে এল না।"
+          },
+          {
+            "en": "Qatada, in both at-Tabari and al-Baghawi, says nearly the same in fewer words: they sought doctors for him, and the doctors availed him nothing against the decree of Allah. At-Tabari also carries a report through Ibn Wahb that gives the room its own voice: where are the doctors, and the reciters, someone to recite over him against death? Nobody in these reports is blamed for asking. What they record is the discovery, made by everyone present at once, that the asking has stopped making a difference.",
+            "bn": "তাবারী ও বাগাভী দুজনের কাছেই কাতাদার কথা প্রায় একই, আরও সংক্ষেপে: তারা তার জন্য চিকিৎসক খুঁজেছিল, কিন্তু আল্লাহর ফয়সালার সামনে চিকিৎসকেরা তার কোনো উপকারে আসেনি। ইবন ওয়াহবের সূত্রে তাবারী আরেকটি বর্ণনা আনেন, যেখানে ঘরটা যেন নিজের ভাষায় কথা বলে: কোথায় চিকিৎসকেরা, কোথায় রুকইয়াকারীরা? কে আছে, যে পড়ে ফুঁ দিয়ে তাকে মৃত্যু থেকে ফেরাবে? এসব বর্ণনায় প্রশ্ন করার জন্য কাউকে দোষ দেওয়া হয়নি। এগুলোতে ধরা আছে একটা উপলব্ধি, যা উপস্থিত সবার মনে একসঙ্গে আসে: এখন আর জিজ্ঞেস করে কিছু বদলাচ্ছে না।"
+          },
+          {
+            "en": "As-Sa'di explains why the question takes this form. Their hopes had been cut off from the ordinary means, he says, so that nothing remained but the divine means. Then he states the limit: when decree and destiny have been fixed and have come, there is no turning them back. The verse does not discuss medicine or ruqya as practices, and this article draws no ruling about either from it. As-Sa'di's point concerns the hour itself, when the means a family can reach have all run their course.",
+            "bn": "প্রশ্নটা কেন এই রূপ নেয়, সা'দী তা বুঝিয়ে বলেন। তাঁর ভাষায়, সাধারণ উপায়গুলো থেকে তাদের আশা ছিন্ন হয়ে গিয়েছিল, বাকি ছিল কেবল আল্লাহর দিক থেকে আসা উপায়। তারপর তিনি সীমাটাও বলে দেন: তাকদীর ও ফয়সালা যখন চূড়ান্ত হয়ে এসে পড়ে, তখন তা আর ফেরানো যায় না। চিকিৎসা বা রুকইয়ার বিধান এ আয়াতের আলোচ্য বিষয় নয়, আর এ প্রবন্ধও আয়াত থেকে এ দুয়ের কোনো বিধান টানছে না। সা'দীর কথা সেই সময়টা নিয়েই, যখন একটি পরিবারের নাগালের সব উপায় শেষ হয়ে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Poet Asks the Same",
+          "bn": "কবির মুখেও একই প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi hears despair in the question, and he brings a line of poetry to show it: hal li-l-fata min banati d-dahri min waqin, am hal lahu min himami l-mawti min raqin. Has a young man any shield against the blows of time, or has he any raq against the fated hour of death? (our translation) The poet ends his line on the verse's own word, raq, and asks the verse's own question. He does not expect an answer, and the shape of his line tells the listener that none is coming.",
+            "bn": "কুরতুবী প্রশ্নটার মধ্যে হতাশার সুর শোনেন, আর তা দেখাতে একটি কবিতার পঙ্‌ক্তি আনেন: হাল লিল-ফাতা মিন বানাতিদ-দাহরি মিন ওয়াকিন, আম হাল লাহু মিন হিমামিল-মাওতি মিন রাকিন। কালের আঘাত থেকে যুবকের কি কোনো রক্ষাকারী আছে, নাকি মৃত্যুর নির্ধারিত ক্ষণের বিরুদ্ধে তার কোনো রাক আছে? (আমাদের অনুবাদ) কবি পঙ্‌ক্তিটা শেষ করেন আয়াতের শব্দ দিয়েই, রাক। প্রশ্নও করেন আয়াতের প্রশ্নটাই। উত্তর তিনি আশা করেন না, আর পঙ্‌ক্তির গড়নই শ্রোতাকে বুঝিয়ে দেয় যে উত্তর আসবে না।"
+          },
+          {
+            "en": "Al-Qurtubi then names the tone of the verse directly. The words, he says, are spoken by way of deeming the thing remote, and out of despair: who is able to recite over a man and keep death away? On his reading the question is not a request for a name or an address. It is what people say when nothing else is left to say. The bedside question and the poet's question are, in this sense, the same question, and both already contain their answer.",
+            "bn": "এরপর কুরতুবী আয়াতের সুরটা সরাসরি চিনিয়ে দেন। তাঁর মতে কথাটা বলা হয় অসম্ভব মনে করে, নিরাশ হয়ে: মৃত্যু ঠেকাতে কার সাধ্য আছে কারও উপর পড়ে ফুঁ দেওয়ার? তাঁর পাঠে প্রশ্নটা কোনো নাম বা ঠিকানা চাওয়া নয়। বলার মতো আর কিছু না থাকলে মানুষ যা বলে, এ সেই কথা। এই অর্থে শয্যাপাশের প্রশ্ন আর কবির প্রশ্ন একই প্রশ্ন। দুটোর ভেতরেই উত্তরটা আগে থেকে লুকিয়ে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Carries the Soul Up",
+          "bn": "রূহ উপরে নেবে কে"
+        },
+        "p": [
+          {
+            "en": "The second reading takes raq from raqiya, to ascend. Ibn Kathir gives it from Ibn 'Abbas (RA) through Abu l-Jawza', in a chain recorded by Ibn Abi Hatim: it is said, who will ascend with his soul, the angels of mercy or the angels of punishment? Ibn Kathir draws the consequence himself: on this reading the words are the speech of the angels. At-Tabari has the same from Ibn 'Abbas through Abu l-Jawza' by another chain: when his soul reaches it and is to be taken up, the angels say, who will ascend with it, the angels of mercy or the angels of punishment?",
+            "bn": "দ্বিতীয় পাঠে রাক এসেছে রাকিয়া থেকে, যার অর্থ উপরে ওঠা। ইবন কাসীর এটি আনেন আবুল জাওযার সূত্রে ইবন আব্বাস (রাঃ) থেকে, ইবন আবী হাতিমের বর্ণিত সনদে: বলা হয়, কে তার রূহ নিয়ে উপরে উঠবে, রহমতের ফেরেশতারা, নাকি আযাবের ফেরেশতারা? এর ফল ইবন কাসীর নিজেই টেনে দেন: এ পাঠ অনুযায়ী কথাটা ফেরেশতাদের। তাবারীও আবুল জাওযার মাধ্যমে ইবন আব্বাস থেকে একই কথা আনেন, ভিন্ন সনদে: যখন তার রূহ সেখানে পৌঁছে এবং তাকে উপরে নেওয়ার সময় হয়, তখন ফেরেশতারা বলেন, কে এটি নিয়ে উপরে উঠবে, রহমতের ফেরেশতারা, নাকি আযাবের ফেরেশতারা?"
+          },
+          {
+            "en": "Al-Baghawi names Sulayman at-Taymi and Muqatil ibn Sulayman for this view: it is the angels' speech, some saying to others, who will ascend with his soul? Then the angels of mercy or the angels of punishment rise with it. At-Tabari has a report in which Sulayman at-Taymi, through his son al-Mu'tamir, says he had heard both readings: from Abu Qilaba, is there a doctor? and from Abu l-Jawza', the angels said to one another, who will ascend, the angels of mercy or the angels of punishment?",
+            "bn": "বাগাভী এ মতের জন্য সুলায়মান আত-তায়মী ও মুকাতিল ইবন সুলায়মানের নাম নেন: কথাটা ফেরেশতাদের, তাঁরা একে অপরকে বলেন, কে তার রূহ নিয়ে উপরে উঠবে? তারপর রহমতের ফেরেশতারা অথবা আযাবের ফেরেশতারা সেটি নিয়ে উপরে ওঠেন। তাবারী একটি বর্ণনা আনেন, যেখানে সুলায়মান আত-তায়মী তাঁর ছেলে মু'তামিরের মাধ্যমে জানান, তিনি দুটো পাঠই শুনেছেন। আবু কিলাবা থেকে: কোনো চিকিৎসক আছে কি? আর আবুল জাওযা থেকে: ফেরেশতারা একে অপরকে বললেন, কে উপরে উঠবে, রহমতের ফেরেশতারা, নাকি আযাবের ফেরেশতারা?"
+          },
+          {
+            "en": "Al-Qurtubi gives the same reading from Ibn 'Abbas and Abu l-Jawza', and then a further view, introduced only as it was said, with no name attached. On it, the angel of death himself asks, who will ascend with this soul? The reason given is that the angels dislike coming near the soul of a disbeliever, so the angel of death says: so-and-so, go up with it. The view is recorded here as al-Qurtubi records it, unattributed, and nothing further is built on it.",
+            "bn": "কুরতুবীও এ পাঠ আনেন ইবন আব্বাস ও আবুল জাওযা থেকে। তারপর আনেন আরেকটি মত, শুধু 'বলা হয়েছে' বলে, কোনো নাম ছাড়া। সে মতে প্রশ্নটা করেন মৃত্যুর ফেরেশতা: কে এই রূহ নিয়ে উপরে উঠবে? কারণ হিসেবে বলা হয়, কাফিরের রূহের কাছে যেতে ফেরেশতারা অপছন্দ করেন। তাই মৃত্যুর ফেরেশতা বলেন: হে অমুক, এটি নিয়ে উপরে যাও। কুরতুবী মতটা যেভাবে নামহীন রেখেছেন, এখানেও সেভাবেই রাখা হলো, আর এর উপর আর কিছু দাঁড় করানো হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Readings, Neither Dropped",
+          "bn": "দুই পাঠ, কোনোটাই বাদ নয়"
+        },
+        "p": [
+          {
+            "en": "Neither side is a stray opinion. Each rests on a report from Ibn 'Abbas (RA), through 'Ikrima and Maymun ibn Mihran for the healing sense and through Abu l-Jawza' for the ascent. Al-Qurtubi opens with the word for a disagreement and lists both without a verdict. Ibn Kathir lists both and only notes what the second implies. At-Tabari's own gloss follows the first reading, and he gives the second under others said. Al-Muyassar, al-Baghawi's own gloss, as-Sa'di and Ma'arif al-Qur'an all explain the verse by the first. This article leaves the question where al-Qurtubi and Ibn Kathir left it.",
+            "bn": "কোনো পক্ষই বিচ্ছিন্ন মত নয়। দুটোরই ভিত্তি ইবন আব্বাস (রাঃ)-এর বর্ণনা। আরোগ্যের অর্থে ইকরিমা ও মায়মুন ইবন মিহরানের সূত্র, আরোহণের অর্থে আবুল জাওযার সূত্র। কুরতুবী শুরু করেন মতভেদের শব্দ দিয়ে, আর কোনো রায় না দিয়ে দুটোই উল্লেখ করেন। ইবন কাসীরও দুটো আনেন, শুধু দ্বিতীয়টি থেকে কী দাঁড়ায় তা বলে দেন। তাবারীর নিজের ব্যাখ্যা প্রথম পাঠের পক্ষে, আর দ্বিতীয়টি তিনি আনেন 'অন্যরা বলেছেন' শিরোনামে। মুয়াসসার, বাগাভীর নিজের ব্যাখ্যা, সা'দী ও মাআরিফুল কুরআন সবাই আয়াতটি বোঝান প্রথম অর্থে। কুরতুবী ও ইবন কাসীর প্রশ্নটা যেখানে রেখে গেছেন, এ প্রবন্ধও সেখানেই রাখছে।"
+          },
+          {
+            "en": "Ibn Kathir sets the passage beside 56:83 to 56:87, where the soul reaches the throat while those present look on and cannot bring it back. No commentary consulted here attaches a hadith of the Prophet ﷺ to this verse; what it carries are reports from Ibn 'Abbas and the Successors. Because the second reading speaks of angels of punishment, and al-Qurtubi's unnamed view of a disbeliever's soul, this must be said plainly: the verse describes the hour as the text describes it, and licenses no judgement on any particular dying person or any community.",
+            "bn": "ইবন কাসীর এ অংশটিকে পাশে রাখেন ৫৬:৮৩ থেকে ৫৬:৮৭ আয়াতের, যেখানে উপস্থিতরা তাকিয়ে থাকে, প্রাণ কণ্ঠনালিতে পৌঁছে যায়, অথচ তারা তা ফিরিয়ে আনতে পারে না। এখানে দেখা কোনো তাফসীর এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস জুড়ে দেয়নি। আয়াতটির ব্যাখ্যায় যা আছে, তা ইবন আব্বাস ও তাবিঈদের বর্ণনা। দ্বিতীয় পাঠে আযাবের ফেরেশতাদের কথা আছে, আর কুরতুবীর নামহীন মতে আছে কাফিরের রূহের কথা। তাই সোজাসুজি বলা দরকার: আয়াতটি সেই সময়ের বর্ণনা দেয়, যেমনটা পাঠ বর্ণনা করে। কোনো নির্দিষ্ট মৃত্যুপথযাত্রী মানুষ বা কোনো সম্প্রদায় সম্পর্কে রায় দেওয়ার অনুমতি এ আয়াত দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Breath Between Man and Raq",
+          "bn": "মান ও রাকের মাঝে এক নিঃশ্বাস"
+        },
+        "p": [
+          {
+            "en": "The verse also raises a question of recitation. In the mushaf text used here a small mark stands between man and raq. Al-Qurtubi reports that 'Asim and a group of reciters pronounced the nun of man distinctly at this point, and likewise the lam of bal in bal rana, in 83:14. Their reason, as he gives it, was to avoid a likeness. Run together, man raq would sound like marraq, a seller of broth, and bal rana like barran, the dual of barr.",
+            "bn": "আয়াতটি তিলাওয়াতের একটি প্রশ্নও তোলে। এখানে ব্যবহৃত মুসহাফের পাঠে মান ও রাকের মাঝখানে একটি ছোট চিহ্ন বসানো আছে। কুরতুবী জানান, আসিম ও একদল কারী এখানে মান শব্দের নূন আলাদা করে স্পষ্ট উচ্চারণ করতেন। ৮৩:১৪ আয়াতের বাল রানা-তেও তাঁরা বাল শব্দের লাম একইভাবে স্পষ্ট পড়তেন। কারণ হিসেবে কুরতুবী বলেন, তাঁরা একটা সাদৃশ্য এড়াতে চেয়েছিলেন। মিলিয়ে পড়লে মান রাক শোনাত মাররাক, অর্থাৎ ঝোল বিক্রেতা। আর বাল রানা শোনাত বাররান, বার্‌র শব্দের দ্বিবচন।"
+          },
+          {
+            "en": "Al-Qurtubi does not settle the matter in their favour. His own view is that the sounder course is to leave the letters unseparated, since the kasra under the qaf of raq and the fatha on the nun of ran are enough to remove any confusion. He then quotes al-Qushayri for a course he calls better than either: to intend a pause on man and on bal, and so to pronounce their final letters distinctly. Three positions, then, which al-Qurtubi sets side by side.",
+            "bn": "কুরতুবী বিষয়টা তাঁদের পক্ষে মীমাংসা করেন না। তাঁর নিজের মতে বেশি সঠিক হলো অক্ষরগুলো আলাদা করে স্পষ্ট না পড়া। কারণ রাক শব্দের কাফের যের আর রান শব্দের নূনের যবরই বিভ্রান্তি দূর করার জন্য যথেষ্ট। এরপর তিনি কুশায়রীর একটি মত আনেন, যাকে তিনি দুটোর চেয়েই উত্তম বলেন: মান ও বাল শব্দে থামার নিয়ত করা, আর এভাবে এদের শেষ অক্ষর স্পষ্ট করে পড়া। তাহলে মত দাঁড়াল তিনটি, আর কুরতুবী তিনটিই পাশাপাশি রেখেছেন।"
+          },
+          {
+            "en": "This is reported only as al-Qurtubi gives it; how any particular reading is recited is learned from a qualified teacher, not from an article. Still, the small break sits well with the meaning. Whoever recites the verse with it holds the question open for the space of a breath before the word on which everything turns, the word that means either a healer or someone who climbs. The pause is short, and the room in the verse waits through a far longer silence.",
+            "bn": "কথাটা এখানে শুধু কুরতুবী যেভাবে বলেছেন সেভাবেই আনা হলো। কোনো নির্দিষ্ট কিরাআত কীভাবে পড়তে হয়, তা শিখতে হয় যোগ্য শিক্ষকের কাছে, প্রবন্ধ পড়ে নয়। তবু ছোট্ট এই বিরতি অর্থের সঙ্গে বেশ মানিয়ে যায়। যে এ বিরতি রেখে আয়াতটি পড়ে, সে এক নিঃশ্বাসের জন্য প্রশ্নটা খোলা রাখে, ঠিক সেই শব্দের আগে, যার উপর সব কিছু নির্ভর করে। সে শব্দের অর্থ হয় আরোগ্যদাতা, নয়তো উপরে আরোহণকারী। বিরতিটা ছোট। আয়াতের ঘরটি অপেক্ষা করে এর চেয়ে অনেক লম্বা সময়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before the Room Must Ask",
+          "bn": "ঘরে প্রশ্ন ওঠার আগেই"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an reads the passage as a call to remember one's own death: the healers fail, people look for someone to recite over him, and a wise person makes amends before that moment arrives. On the first reading, the verse shows a room in which every human means has been tried. On the second, it shows what is under way above the room at the same moment. On either reading, the person at the centre of the verse no longer chooses anything.",
+            "bn": "মাআরিফুল কুরআন এ অংশকে নিজের মৃত্যুর কথা মনে করিয়ে দেওয়ার ডাক হিসেবে পড়ে: চিকিৎসকেরা হার মানে, লোকেরা কাউকে খোঁজে যে তার উপর পড়ে ফুঁ দেবে, আর বুদ্ধিমান মানুষ সেই মুহূর্ত আসার আগেই নিজেকে শুধরে নেয়। প্রথম পাঠে আয়াতটি দেখায় এমন একটি ঘর, যেখানে মানুষের সব উপায় চেষ্টা করা হয়ে গেছে। দ্বিতীয় পাঠে দেখায়, ঠিক সেই মুহূর্তে ঘরের উপরে কী চলছে। যে পাঠই ধরা হোক, আয়াতের কেন্দ্রে থাকা মানুষটির হাতে আর কোনো সিদ্ধান্ত নেই।"
+          },
+          {
+            "en": "The reader still chooses. Medicine, du'a and recitation over the sick belong to the days when means still work, and the verse says nothing against them. What it shows is their limit, the hour as-Sa'di calls a decree that has come and is not turned back. The question who is a raq will at some hour be asked over each of us, in either sense or in both. The time to prepare for it is now, while the soul is still far from the collarbones and the choosing is still ours.",
+            "bn": "পাঠক কিন্তু এখনো বেছে নিতে পারেন। চিকিৎসা, দোয়া আর অসুস্থের উপর পড়ে ফুঁ দেওয়া, এসব সেই দিনগুলোর কাজ, যখন উপায় এখনো কাজ করে। আয়াতটি এগুলোর বিরুদ্ধে কিছু বলে না। আয়াত দেখায় এদের সীমা, সেই সময়, যাকে সা'দী বলেন এসে পড়া ফয়সালা, যা আর ফেরানো যায় না। কে আছে রাক, এই প্রশ্ন একদিন আমাদের প্রত্যেকের শিয়রে উঠবে, এক অর্থে কিংবা উভয় অর্থেই। তার প্রস্তুতির সময় এখনই, যখন প্রাণ কণ্ঠার হাড় থেকে এখনো দূরে, আর বেছে নেওয়ার ক্ষমতা এখনো আমাদের হাতে।"
+          }
+        ]
+      }
+    ]
+  },
   "75:29": {
     "sections": [
       {

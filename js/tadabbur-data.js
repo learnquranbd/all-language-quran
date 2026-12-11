@@ -57023,6 +57023,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Build your safety for the Day that greys children on faith in Allah now, because no deed shelters the one who has denied Him.",
     "lessonBn": "যে দিন শিশুদের চুল পাকিয়ে দেবে, তার জন্য নিরাপত্তা এখনই আল্লাহর প্রতি ঈমানের উপর গড়ে তুলুন, কারণ তাঁকে যে অস্বীকার করে, কোনো আমল তাকে আশ্রয় দেয় না।"
+  },
+  "75:27": {
+    "reflectionEn": "The soul has reached the collarbones, and someone in the room asks it aloud: who can treat him? Who knows the words, who has the remedy? The question is not foolish. People reach for every means they have, and they should. But the verse records it at the moment when every means has already run its course. The same two words can also be heard another way: who will carry this soul up, and which company of angels will it be? One question is asked on earth, the other above it, and both arrive at the same hour. That hour will not wait for me to get ready. What would I want to have done before anyone in my room has to ask it?",
+    "reflectionBn": "প্রাণ কণ্ঠার হাড় পর্যন্ত উঠে এসেছে। ঘরের কেউ জোরে জিজ্ঞেস করে: ওকে সারিয়ে তুলতে পারে কে? কে জানে ঝাড়ফুঁকের দোয়া, কার কাছে আছে ওষুধ? প্রশ্নটা বোকামি নয়। মানুষ হাতের কাছে যত উপায় আছে সবই আঁকড়ে ধরে, আর ধরাই উচিত। কিন্তু আয়াতটি প্রশ্নটা তুলে রেখেছে ঠিক সেই মুহূর্তে, যখন সব উপায় ফুরিয়ে গেছে। একই দুটি শব্দ আরেকভাবেও শোনা যায়: এই রূহ উপরে নিয়ে যাবে কে, কোন দলের ফেরেশতা? একটি প্রশ্ন ওঠে মাটিতে, অন্যটি তার উপরে, আর দুটোই আসে একই সময়ে। সেই সময় আমার প্রস্তুতির জন্য অপেক্ষা করবে না। আমার ঘরে কাউকে এ প্রশ্ন তোলার আগেই আমি কী করে রাখতে চাই?",
+    "pointsEn": [
+      "If someone had to ask who could help me tonight, what would I wish I had already settled with Allah?",
+      "Do I treat medicine and du'a as tools in Allah's hand, or as guarantees that the hour can be pushed back?",
+      "Which company would I hope comes for my soul, and what in my days this week points towards it?",
+      "When I sit beside someone who is dying, what do I say, and what do I ask Allah for them?",
+      "What am I postponing on the quiet assumption that there will be time for it later?"
+    ],
+    "pointsBn": [
+      "আজ রাতে যদি কাউকে জিজ্ঞেস করতে হয়, কে আমাকে বাঁচাতে পারে, তাহলে আল্লাহর সঙ্গে কোন হিসাবটা আগে মিটিয়ে রাখলে ভালো হতো বলে মনে হবে?",
+      "চিকিৎসা আর দোয়াকে আমি কি আল্লাহর হাতের উপায় মনে করি, নাকি ভাবি এগুলো দিয়ে শেষ সময়কে পিছিয়ে দেওয়া যাবে?",
+      "আমার রূহ নিতে কোন দলের ফেরেশতা আসুক, তা আমি চাই? এ সপ্তাহের দিনগুলোর কোন আমল সেদিকে ইশারা করে?",
+      "মৃত্যুপথযাত্রী কারও পাশে বসলে আমি কী বলি, আর তার জন্য আল্লাহর কাছে কী চাই?",
+      "পরে সময় পাওয়া যাবে, মনে মনে এমন ধরে নিয়ে কোন কাজটা আমি ফেলে রাখছি?"
+    ],
+    "lessonEn": "Use every means while you have them, but settle your account with Allah now, before the hour when the room can only ask who might help.",
+    "lessonBn": "যতদিন উপায় হাতে আছে, সব কাজে লাগান। তবে আল্লাহর সঙ্গে হিসাব এখনই মিটিয়ে নিন, সেই সময়ের আগে, যখন ঘরের মানুষ শুধু জিজ্ঞেস করতে পারে, কে বাঁচাবে?"
   }
 };
 
