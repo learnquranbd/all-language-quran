@@ -56823,6 +56823,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Sins bring an end that no one besides Allah can hold back; heed the warning while there is time, and seek help from Him alone.",
     "lessonBn": "গুনাহ এমন পরিণতি ডেকে আনে, যা আল্লাহ ছাড়া কেউ ঠেকাতে পারে না। সময় থাকতে সতর্কবাণী কানে তুলুন, আর সাহায্য চান কেবল তাঁরই কাছে।"
+  },
+  "72:9": {
+    "reflectionEn": "The jinn remember it plainly: we used to sit up there in seats kept for listening. They stole scraps of the unseen and passed them down, wrapped in lies, to people who wanted to know what was coming. Now, they say, whoever listens finds a flame waiting for him. The stolen door shut at the very time the open one was sent down. What Allah wishes people to know He now gives openly, in a Book anyone can recite. Yet the old habit lives on in us: the reading of signs, the whispered prediction, the hope that someone has peeked behind the curtain. Where do I go when I want to know what is hidden? And have I given the Book in my hands the hearing I give a rumour?",
+    "reflectionBn": "জ্বিনেরা সোজা কথায় মনে করে: আমরা ওপরে শোনার জন্য ঘাঁটি গেড়ে বসতাম। গায়েবের টুকরো টুকরো খবর চুরি করত তারা, তারপর মিথ্যায় মুড়ে নিচে পৌঁছে দিত সেই মানুষদের কাছে, যারা আগাম জানতে চাইত কী ঘটবে। তারা বলে, এখন যে কান পাতে, সে দেখে এক জ্বলন্ত শিখা তার জন্য ওত পেতে আছে। চুরির দরজা বন্ধ হলো ঠিক সেই সময়, যখন খোলা দরজা নাজিল হচ্ছিল। আল্লাহ মানুষকে যা জানাতে চান, তা এখন তিনি দেন প্রকাশ্যে, এমন এক কিতাবে যা যে কেউ তিলাওয়াত করতে পারে। তবু পুরোনো অভ্যাস আমাদের ভেতরে বেঁচে থাকে: লক্ষণ মিলিয়ে ভাগ্য পড়া, ফিসফিস করে বলা ভবিষ্যদ্বাণী, এই আশা যে কেউ বুঝি পর্দার ওপারে উঁকি দিয়ে এসেছে। লুকানো কিছু জানতে চাইলে আমি কার কাছে যাই? আর গুজবকে যতটা কান দিই, হাতের কিতাবটাকে কি ততটা দিয়েছি?",
+    "pointsEn": [
+      "When I am anxious about what is coming, where do I first turn for an answer: to Allah, or to a prediction?",
+      "Have I ever passed on a forecast, a dream reading or a rumour about the unseen as though it were certain?",
+      "The listeners mixed one true word with many false ones. How do I check what I hear before I repeat it?",
+      "How much time this week did I give to listening to the Qur'an, compared with listening for news and gossip?",
+      "If a door I once used to reach what I wanted has been shut, have I asked what open door has been placed in front of me?"
+    ],
+    "pointsBn": [
+      "সামনে কী আছে তা নিয়ে দুশ্চিন্তা হলে আমি প্রথমে কার কাছে উত্তর খুঁজি, আল্লাহর কাছে, নাকি কোনো ভবিষ্যদ্বাণীর কাছে?",
+      "গায়েব নিয়ে কোনো পূর্বাভাস, স্বপ্নের ব্যাখ্যা বা গুজব কি আমি কখনো নিশ্চিত কথার মতো করে অন্যকে বলেছি?",
+      "চুরি করে যারা শুনত, তারা একটা সত্যের সঙ্গে অনেক মিথ্যা মেশাত। যা শুনি, তা আবার বলার আগে আমি কীভাবে যাচাই করি?",
+      "এ সপ্তাহে খবর আর গল্পগুজব শোনার তুলনায় কুরআন শোনায় আমি কতটা সময় দিয়েছি?",
+      "যে দরজা দিয়ে আগে চাওয়া জিনিসের কাছে পৌঁছাতাম, তা বন্ধ হয়ে গেলে আমি কি খুঁজে দেখেছি কোন খোলা দরজা আমার সামনে রাখা হয়েছে?"
+    ],
+    "lessonEn": "The unseen is not reached by eavesdropping; what Allah wants known He has sent down openly, so seek it in His Book and not from those who claim to have overheard.",
+    "lessonBn": "আড়ি পেতে গায়েবের নাগাল পাওয়া যায় না। আল্লাহ যা জানাতে চান, তা তিনি প্রকাশ্যে নাজিল করেছেন, তাই তা খুঁজুন তাঁর কিতাবে, আড়ি পেতে শোনার দাবিদারদের কাছে নয়।"
   }
 };
 

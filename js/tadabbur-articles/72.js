@@ -451,6 +451,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "72:9": {
+    "sections": [
+      {
+        "h": {
+          "en": "Seats Kept for Listening",
+          "bn": "শোনার জন্য পাতা আসন"
+        },
+        "p": [
+          {
+            "en": "Wa-anna kunna naq'udu minha maqa'ida lis-sam'i, fa-man yastami'i l-ana yajid lahu shihaban rasada: and we used to sit therein in positions for hearing, but whoever listens now will find a burning flame lying in wait for him. The jinn who open the surah are still giving their report. In 72:8 they said they reached for the sky and found it filled with stern guards and flames. The verse has two halves, an old habit and a present danger, and the word now stands between them.",
+            "bn": "ওয়া আন্না কুন্না নাকউদু মিনহা মাকাইদা লিসসাম'ই, ফামাই ইয়াসতামি'ইল আ-না ইয়াজিদ লাহু শিহাবার রাসাদা: আমরা আগে সেখানে শোনার জন্য ঘাঁটিতে বসতাম, কিন্তু এখন যে কান পাতে, সে দেখে এক জ্বলন্ত শিখা তার জন্য ওত পেতে আছে। সূরার শুরুর সেই জ্বিনেরাই এখনো তাদের বিবরণ দিয়ে চলেছে। ৭২:৮ আয়াতে তারা বলেছিল, আকাশের নাগাল চাইতে গিয়ে তারা দেখল তা কঠোর প্রহরী আর উল্কায় ভরা। আয়াতের দুই ভাগ: এক পুরোনো অভ্যাস, আর এক বর্তমান বিপদ। মাঝখানে দাঁড়িয়ে আছে একটি শব্দ, এখন।"
+          },
+          {
+            "en": "Minha, al-Qurtubi says, means from the sky, and maqa'id are places where a listener sits for the news of the sky. At-Tabari puts the gloss in the jinn's own mouth: we, the company of jinn, used to sit in seats in the sky to hear what happens there and what is to come. The Muyassar says they took places in the sky to listen to its news. As-Sa'di adds what they carried off: we would snatch from the news of the sky whatever Allah willed.",
+            "bn": "কুরতুবী বলেন, মিনহা মানে আকাশ থেকে। আর মাকাইদ হলো এমন জায়গা, যেখানে বসে আকাশের খবর শোনা হয়। তাবারী ব্যাখ্যাটা জ্বিনদের মুখেই বসিয়ে দেন: আমরা জ্বিনেরা আকাশে ঘাঁটি গেড়ে বসতাম, সেখানে কী ঘটছে আর কী ঘটবে তা শোনার জন্য। মুয়াসসার বলে, আকাশের খবর শুনতে তারা সেখানে কিছু জায়গা বেছে নিয়েছিল। সা'দী জানান তারা কী নিয়ে আসত: আল্লাহ যতটুকু চাইতেন, আকাশের খবরের ততটুকু আমরা ছোঁ মেরে নিতাম।"
+          },
+          {
+            "en": "Al-Qurtubi names who sat there and why. The rebellious ones among the jinn did this, he says, to hear the news of the sky from the angels so that they could cast it to the soothsayers. Then Allah guarded the sky with burning flames when He sent His Messenger, and it was at that time that the jinn said: whoever listens now will find a flame lying in wait for him. The shihab, he explains, is the burning star.",
+            "bn": "কারা সেখানে বসত আর কেন, কুরতুবী তা স্পষ্ট করেন। তাঁর ভাষায়, জ্বিনদের মধ্যে যারা উদ্ধত, তারাই এ কাজ করত। ফেরেশতাদের কাছ থেকে আকাশের খবর শুনে তা গণকদের কাছে পৌঁছে দেওয়াই ছিল উদ্দেশ্য। তারপর আল্লাহ যখন তাঁর রাসূলকে পাঠালেন, তখন জ্বলন্ত উল্কা দিয়ে আকাশ পাহারার ব্যবস্থা করলেন। সে সময়ই জ্বিনেরা বলল: এখন যে কান পাতে, সে দেখে এক শিখা তার জন্য ওত পেতে আছে। কুরতুবী বলেন, শিহাব মানে জ্বলন্ত তারা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Sky, or the Cloud",
+          "bn": "আকাশ, নাকি মেঘ"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an, commenting on this verse and the one before it, gives a view of its own: the word sama' is used both for the sky and for the cloud, and here it takes the second sense. On this reading the jinn and devils went up as far as the clouds, took their positions there and listened in on the angels. The view is Ma'arif's. At-Tabari and al-Qurtubi both gloss minha plainly as from the sky.",
+            "bn": "এ আয়াত ও তার আগের আয়াতের আলোচনায় মাআরিফুল কুরআন নিজস্ব একটি মত দেয়। সামা শব্দটি আকাশ অর্থেও আসে, মেঘ অর্থেও। মাআরিফের মতে এখানে দ্বিতীয় অর্থটিই উদ্দেশ্য। এই পাঠে জ্বিন আর শয়তানেরা মেঘ পর্যন্ত উঠত, সেখানে বসে ফেরেশতাদের কথায় কান পাতত। মতটি মাআরিফের নিজের। তাবারী আর কুরতুবী দুজনেই মিনহার সোজা অর্থ করেছেন আকাশ থেকে।"
+          },
+          {
+            "en": "As its proof Ma'arif cites a narration of 'A'isha (RA) in al-Bukhari. It is Sahih al-Bukhari 3210, in the Dar-us-Salam numbering, quoted here whole: “I heard Allah's Messenger (ﷺ) saying, ‘The angels descend, the clouds and mention this or that matter decreed in the Heaven. The devils listen stealthily to such a matter, come down to inspire the soothsayers with it, and the latter would add to it one-hundred lies of their own.’” The Arabic reads fi l-'anan, wa-huwa s-sahab: in the 'anan, which is the cloud.",
+            "bn": "প্রমাণ হিসেবে মাআরিফ বুখারীতে আয়েশা (রাঃ)-এর একটি বর্ণনা উল্লেখ করে। সেটি সহীহ বুখারী ৩২১০, দারুস সালাম নম্বর অনুযায়ী। পুরোটা এখানে দেওয়া হলো: “আমি রাসূলুল্লাহ ﷺ-কে বলতে শুনেছি, ‘ফেরেশতারা আনানে নামেন, আর আনান হলো মেঘ। সেখানে তাঁরা আসমানে ফয়সালা হওয়া কোনো বিষয়ের আলোচনা করেন। শয়তানেরা চুরি করে তা শুনে নেয়, তারপর গণকদের কাছে তা গোপনে পৌঁছে দেয়। গণকেরা তার সঙ্গে নিজেদের পক্ষ থেকে একশো মিথ্যা জুড়ে দেয়।’” (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "Al-Bukhari placed it in his Sahih, and that placement is his grading. He did not attach it to this verse; Ma'arif brings it here. Ma'arif then sets beside it a report in al-Bukhari from Abu Hurayra (RA) and one in Muslim from Ibn 'Abbas (RA), in which the angels discuss Allah's command in the sky, and says there is no conflict: the command may pass down level by level until angels reach the cloud and speak of it there. That reconciling is Ma'arif's, after al-Mazhari. The Abu Hurayra report is discussed at 37:8.",
+            "bn": "বুখারী বর্ণনাটি তাঁর সহীহ গ্রন্থে রেখেছেন, আর সেখানে রাখাই তাঁর পক্ষ থেকে মান নির্ধারণ। তিনি একে এ আয়াতের সঙ্গে জোড়েননি, মাআরিফ এটি এখানে এনেছে। এরপর মাআরিফ পাশে রাখে বুখারীতে আবু হুরায়রা (রাঃ)-এর একটি বর্ণনা আর মুসলিমে ইবন আব্বাস (রাঃ)-এর একটি বর্ণনা। সেগুলোতে ফেরেশতারা আসমানে আল্লাহর হুকুম নিয়ে আলোচনা করেন। মাআরিফ বলে, এতে বিরোধ নেই। হুকুম স্তরে স্তরে নেমে আসতে পারে, শেষে ফেরেশতারা মেঘে নেমে সে নিয়ে কথা বলেন। এই সমন্বয় মাআরিফের, মাযহারীর অনুসরণে। আবু হুরায়রা (রাঃ)-এর বর্ণনাটির আলোচনা আছে ৩৭:৮ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Meteor in the Night",
+          "bn": "রাতের আকাশে ছুটন্ত তারা"
+        },
+        "p": [
+          {
+            "en": "The report Ma'arif names from Muslim is Sahih Muslim 2229, from Ibn 'Abbas (RA), who had it from a man of the Ansar. Al-Qurtubi gives it at this verse without naming a collection. It is quoted whole: “A person from the Ansar who was amongst the Companions of Allah's Messenger (ﷺ) reported to me: As we were sitting during the night with Allah's Messenger (ﷺ), a meteor shot gave a dazzling light. Allah's Messenger (ﷺ) said: What did you say in the pre-Islamic days when there was such a shot (of meteor)?",
+            "bn": "মাআরিফ মুসলিমের যে বর্ণনার কথা বলে, সেটি সহীহ মুসলিম ২২২৯। ইবন আব্বাস (রাঃ) এটি শুনেছেন আনসারদের এক ব্যক্তির কাছ থেকে। কুরতুবী এটি এখানে এনেছেন, কোনো গ্রন্থের নাম না বলে। পুরোটা এখানে দেওয়া হলো: “আনসারদের মধ্য থেকে নবী ﷺ-এর এক সাহাবি আমাকে জানিয়েছেন: এক রাতে তাঁরা রাসূলুল্লাহ ﷺ-এর সঙ্গে বসে ছিলেন। তখন একটি তারা ছুটে গেল, আর চারদিক আলোকিত হয়ে উঠল। রাসূলুল্লাহ ﷺ তাঁদের বললেন, ‘জাহিলিয়াতের যুগে এমন তারা ছুটলে তোমরা কী বলতে?’"
+          },
+          {
+            "en": "“They said: Allah and His Messenger know best (the actual position), but we, however, used to say that that very night a great man had been born and a great man had died, whereupon Allah's Messenger (ﷺ) said: (These meteors) are shot neither at the death of anyone nor on the birth of anyone. Allah, the Exalted and Glorious, issues Command when He decides to do a thing. Then (the Angels) supporting the Throne sing His glory, then sing the dwellers of heaven who are near to them until this glory of God reaches them who are in the heaven of this world.",
+            "bn": "“তাঁরা বললেন, ‘আল্লাহ ও তাঁর রাসূলই ভালো জানেন। আমরা বলতাম, আজ রাতে কোনো মহান ব্যক্তি জন্মেছেন, কোনো মহান ব্যক্তি মারা গেছেন।’ রাসূলুল্লাহ ﷺ বললেন, ‘কারও মৃত্যুর জন্য তা ছোড়া হয় না, কারও জীবনের জন্যও নয়। বরং আমাদের রব, বরকতময় ও সুউচ্চ তাঁর নাম, যখন কোনো বিষয়ের ফয়সালা করেন, তখন আরশ বহনকারীরা তাসবীহ পাঠ করেন। তারপর তাঁদের কাছের আসমানের বাসিন্দারা তাসবীহ পাঠ করেন। এভাবে তাসবীহ পৌঁছে যায় নিকটতম আসমানের বাসিন্দাদের কাছে।"
+          },
+          {
+            "en": "“Then those who are near the supporters of the Throne ask these supporters of the Throne: What your Lord has said? And they accordingly inform them what He says. Then the dwellers of heaven seek information from them until this information reaches the heaven of the world. In this process of transmission (the jinn snatches) what he manages to overhear and he carries it to his friends. And when the Angels see the jinn they attack them with meteors. If they narrate only which they manage to snatch that is correct but they alloy it with lies and make additions to it.”",
+            "bn": "“তারপর আরশ বহনকারীদের কাছের ফেরেশতারা তাঁদের জিজ্ঞেস করেন, তোমাদের রব কী বললেন? তাঁরা জানিয়ে দেন তিনি কী বলেছেন। এরপর আসমানের বাসিন্দারা একে অপরের কাছে খবর জানতে চান, শেষে খবরটি নিকটতম আসমানে পৌঁছায়। তখন জ্বিনেরা শোনা কথা ছোঁ মেরে নিয়ে তাদের বন্ধুদের কাছে ছুড়ে দেয়, আর তাদের দিকে উল্কা ছোড়া হয়। হুবহু যা নিয়ে আসে, তা সত্য। কিন্তু তারা তাতে মিথ্যা মেশায় আর বাড়িয়ে বলে।’” (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "Muslim placed it in his Sahih, and that placement is his grading. Like the report of 'A'isha (RA), it is not tied by its collector to this verse. What it adds to the verse is a picture of the seats. The listening was a chain of glorification and question passing down through the heavens, and the jinn's part in it was theft at the lowest step, followed by a flame.",
+            "bn": "মুসলিম বর্ণনাটি তাঁর সহীহ গ্রন্থে রেখেছেন, আর সেখানে রাখাই তাঁর পক্ষ থেকে মান নির্ধারণ। আয়েশা (রাঃ)-এর বর্ণনার মতো এটিও সংকলক এ আয়াতের সঙ্গে জোড়েননি। তবে আয়াতের সেই ঘাঁটিগুলোর একটা ছবি এখান থেকে পাওয়া যায়। আসমানের পর আসমান বেয়ে তাসবীহ আর প্রশ্নের এক ধারা নিচে নামে। জ্বিনদের ভূমিকা ছিল সবচেয়ে নিচের ধাপে চুরি করা, তারপর তাদের দিকে ধেয়ে আসত উল্কা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Weight of Al-Ana",
+          "bn": "আল-আন শব্দের ভার"
+        },
+        "p": [
+          {
+            "en": "The verse itself rests its weight on one word, al-ana, now. Whether pelting existed before the mission and was made stricter, or began with it, is set out from al-Qurtubi at 72:8 and is not retold here. Ibn Kathir glosses the word as today: whoever seeks to steal a hearing today finds a flame lying in wait for him. The Muyassar sets the two times side by side: before that we took places in the sky; whoever tries now finds the flame.",
+            "bn": "আয়াতের পুরো ভার একটি শব্দের উপর: আল-আন, এখন। নবী ﷺ প্রেরিত হওয়ার আগেও উল্কা ছোড়া হতো আর তখন তা কঠোর হলো, নাকি তখনই শুরু হলো, সে মতভেদ কুরতুবীর বরাতে ৭২:৮ আয়াতে আলোচিত হয়েছে, এখানে তা আর বলা হচ্ছে না। ইবন কাসীর শব্দটির অর্থ করেন আজ: আজ যে চুরি করে শুনতে চায়, সে দেখে এক শিখা তার জন্য ওত পেতে আছে। মুয়াসসার দুই সময় পাশাপাশি রাখে: এর আগে আমরা আকাশে জায়গা নিতাম, আর এখন যে চেষ্টা করে, সে শিখার মুখোমুখি হয়।"
+          },
+          {
+            "en": "Ibn Kathir goes on to describe the flame: it does not pass over him or go beyond him, but wipes him out and destroys him. The Muyassar says it burns and destroys him. Qatada, in at-Tabari, gives the turn in plain terms: the jinn used to hear what was heard in the sky, and when Allah sent His Prophet the sky was guarded, they were barred from it, and they felt the loss among themselves. As-Sa'di pauses on the change itself and calls it a matter of great import and weighty news.",
+            "bn": "ইবন কাসীর শিখাটির বর্ণনাও দেন: তা তাকে পাশ কাটিয়ে যায় না, তাকে ছাড়িয়েও যায় না, বরং তাকে নিশ্চিহ্ন করে ধ্বংস করে দেয়। মুয়াসসার বলে, শিখাটি তাকে পুড়িয়ে ধ্বংস করে। তাবারী কাতাদার যে কথা আনেন, তাতে মোড়টা সোজা ভাষায় ধরা: জ্বিনেরা আসমানের কথা শুনত। আল্লাহ যখন তাঁর নবীকে পাঠালেন, আসমানে পাহারা বসল, তাদের ঠেকিয়ে দেওয়া হলো, আর জ্বিনেরা নিজেদের মধ্যে সেই অভাব টের পেল। সা'দী এই পরিবর্তনের সামনে থেমে বলেন, এ এক বিরাট ব্যাপার, গুরুতর এক খবর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Watchers, or the Flame Itself",
+          "bn": "প্রহরী, নাকি শিখা নিজেই"
+        },
+        "p": [
+          {
+            "en": "Rasad is the verse's last word, and al-Qurtubi records two ways of reading it. On the first, rasad is from among the angels: a flame, and watchers lying in wait. Rasad, he explains, is the guard of a thing, with the plural arsad, and elsewhere the word may itself be a plural, like haras, guards, with the singular rasid. On this reading the flame does not act alone: angels keep watch alongside it.",
+            "bn": "আয়াতের শেষ শব্দ রাসাদ, আর কুরতুবী এর দুই রকম পাঠ উল্লেখ করেন। প্রথম পাঠে রাসাদ ফেরেশতাদের মধ্য থেকে: এক শিখা, আর ওত পেতে থাকা প্রহরী। কুরতুবী বলেন, রাসাদ মানে কোনো কিছুর পাহারাদার, এর বহুবচন আরসাদ। অন্য জায়গায় শব্দটি নিজেই বহুবচন হতে পারে, যেমন হারাস মানে প্রহরীরা, আর তার একবচন রাসিদ। এ পাঠে শিখা একা নয়, তার পাশে ফেরেশতারাও পাহারায় থাকেন।"
+          },
+          {
+            "en": "On the second reading, rasad is the flame itself: a flame made ready for him, to be pelted with. The word then has the pattern fa'al in the sense of maf'ul, like khabat and nafad, he says. Al-Qurtubi introduces both with it is said and does not choose. The others consulted here describe the flame alone. At-Tabari: a flame of fire set in wait for him. Al-Baghawi: set in wait for him, to be thrown at him. As-Sa'di: set in wait for him, readied to destroy and burn him. None of them mentions the angels at this word.",
+            "bn": "দ্বিতীয় পাঠে রাসাদ শিখা নিজেই: এমন শিখা যা তার জন্য প্রস্তুত রাখা, তাকে ছুড়ে মারার জন্য। তখন শব্দটি ফা'আল ওজনে, কিন্তু অর্থ মাফউলের, যেমন খাবাত আর নাফাদ, কুরতুবী বলেন। দুটি পাঠই তিনি 'বলা হয়' দিয়ে আনেন, কোনোটি বেছে নেন না। এখানে দেখা অন্য তাফসীরগুলো শুধু শিখার কথাই বলে। তাবারী: আগুনের শিখা, যা তার জন্য ওত পেতে রাখা। বাগাভী: তার জন্য ওত পেতে রাখা, তার দিকে ছোড়ার জন্য। সা'দী: তার জন্য ওত পেতে রাখা, তাকে ধ্বংস করে পুড়িয়ে দিতে প্রস্তুত। এই শব্দে তাঁদের কেউ ফেরেশতাদের কথা আনেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why They Keep Climbing",
+          "bn": "তবু কেন তারা ওঠে"
+        },
+        "p": [
+          {
+            "en": "The flame leaves a question, and al-Qurtubi raises it through a scholar he calls al-Hafiz. If someone asks how the jinn expose themselves to burning once they know what awaits them, the answer is that Allah makes them forget it, so that the trial becomes greater. So too Iblis is made to forget at every moment what awaits him, though Allah told him: and upon you is the curse until the Day of Recompense (15:35). Were it not so, al-Hafiz says, the test of obligation would not be realised.",
+            "bn": "শিখাটি একটা প্রশ্ন রেখে যায়, আর কুরতুবী তা তোলেন এক আলেমের বরাতে, যাঁকে তিনি আল-হাফিজ বলেন। কেউ যদি জিজ্ঞেস করে, পরিণাম জানার পরও জ্বিনেরা কেন নিজেদের পুড়ে মরার মুখে ঠেলে দেয়? উত্তর হলো, আল্লাহ তাদের তা ভুলিয়ে দেন, যাতে পরীক্ষা আরও বড় হয়। ইবলীসকেও প্রতি মুহূর্তে ভুলিয়ে রাখা হয় তার জন্য কী অপেক্ষা করছে, অথচ আল্লাহ তাকে বলে দিয়েছেন: কিয়ামত দিবস পর্যন্ত তোমার উপর লানত (১৫:৩৫)। আল-হাফিজ বলেন, এমন না হলে দায়িত্বের পরীক্ষা বাস্তবায়িত হতো না।"
+          },
+          {
+            "en": "The explanation is al-Hafiz's, reported by al-Qurtubi; the verse itself states only the flame. People also return to what they have seen burn others, a habit or a hunger whose end they know and somehow forget at the moment of reaching for it. The jinn of this surah did something different. Faced with a shut door, they asked what had changed, and that question led them to the Qur'an.",
+            "bn": "ব্যাখ্যাটি আল-হাফিজের, কুরতুবী তা উদ্ধৃত করেছেন। আয়াত নিজে শুধু শিখার কথা বলে। মানুষও ফিরে যায় এমন জিনিসের কাছে, যা অন্যদের পুড়তে দেখেছে। কোনো অভ্যাস বা লোভ, যার পরিণাম তার জানা, অথচ হাত বাড়ানোর মুহূর্তে কেমন করে যেন ভুলে যায়। এ সূরার জ্বিনেরা অন্য পথ নিয়েছিল। বন্ধ দরজার সামনে তারা খুঁজেছিল কী বদলে গেছে, আর সেই খোঁজ তাদের কুরআনের কাছে নিয়ে গেল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Stolen Word in Revelation",
+          "bn": "ওহিতে চুরির কথা মেশে না"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir answers on this verse: the devils were driven from their seats so that they could not steal anything of the Qur'an and cast it on the tongues of the soothsayers, confusing the matter until no one knew who was truthful. The Muyassar draws a further point from 72:8 and 72:9 together: in these two verses lies the voiding of the claims of sorcerers and charlatans who claim knowledge of the unseen and deceive the weak-minded with their lies and fabrications.",
+            "bn": "ইবন কাসীর এ আয়াতেই উত্তর দেন: শয়তানদের তাদের ঘাঁটি থেকে তাড়িয়ে দেওয়া হয়েছিল, যাতে তারা কুরআনের কিছুই চুরি করে গণকদের মুখে তুলে দিতে না পারে। তাহলে বিষয়টা জট পাকিয়ে যেত, কে সত্যবাদী তা আর বোঝা যেত না। মুয়াসসার ৭২:৮ ও ৭২:৯ মিলিয়ে আরেকটি কথা বলে: এই দুই আয়াতে বাতিল হয়ে যায় সেই জাদুকর আর ভণ্ডদের দাবি, যারা গায়েব জানার দাবি করে, আর মিথ্যা ও বানোয়াট কথা দিয়ে দুর্বল বুদ্ধির মানুষদের ঠকায়।"
+          },
+          {
+            "en": "Two other passages speak of the same guarding. Al-Qurtubi points back to his note on 37:8 and 37:9: they are pelted from every side, driven off, and theirs is a lasting punishment. Ma'arif sends its reader to 15:17 and 15:18. Ma'arif also raises, in its own voice, the question of meteors: they existed from the beginning, it says, and after the Prophet's advent were put to the use of repelling the devils. That remark is Ma'arif's, and this article takes no position on the physics of meteors.",
+            "bn": "একই পাহারার কথা আরও দুই জায়গায় এসেছে। কুরতুবী তাঁর ৩৭:৮ ও ৩৭:৯ আয়াতের আলোচনার দিকে ইঙ্গিত করেন: তাদের সব দিক থেকে ছুড়ে মারা হয়, তাড়িয়ে দেওয়া হয়, আর তাদের জন্য আছে স্থায়ী শাস্তি। মাআরিফ পাঠককে পাঠায় ১৫:১৭ ও ১৫:১৮ আয়াতে। উল্কা প্রসঙ্গেও মাআরিফ নিজের কথা বলে: উল্কা শুরু থেকেই ছিল, আর নবী ﷺ-এর আগমনের পর তা শয়তান তাড়ানোর কাজে লাগানো হয়েছে। মন্তব্যটি মাআরিফের। উল্কার পদার্থবিদ্যা নিয়ে এ লেখা কোনো অবস্থান নেয় না।"
+          },
+          {
+            "en": "Ibn Kathir's English abridgement also relays from as-Suddi two stories of the night the pelting began, one set among the people of Ta'if and one about Iblis and the devils. They are mentioned here only, and nothing in this article is built on them. The sound narrations above already say what matters for the verse: the listening was theft, what was stolen came down mixed with lies, and the flame now waits for the thief.",
+            "bn": "ইবন কাসীরের ইংরেজি সংক্ষেপে সুদ্দীর বরাতে যে রাতে উল্কা ছোড়া শুরু হলো, সে রাতের দুটি কাহিনিও আছে। একটি তায়েফের লোকদের নিয়ে, আরেকটি ইবলীস আর শয়তানদের নিয়ে। এখানে শুধু সেগুলোর উল্লেখ করা হলো, এ লেখার কিছুই তার উপর দাঁড়িয়ে নেই। আয়াতের জন্য যা জরুরি, ওপরের সহীহ বর্ণনাগুলোই তা বলে দেয়: সেই শোনা ছিল চুরি, চুরি করা কথা নিচে নামত মিথ্যার সঙ্গে মিশে, আর এখন চোরের জন্য শিখা অপেক্ষা করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Listening Through the Open Door",
+          "bn": "খোলা দরজায় কান পাতা"
+        },
+        "p": [
+          {
+            "en": "The speakers of this verse lost their seats, and their report does not end there. In 72:10 they admit they do not know whether harm or right guidance was meant by the change. In 72:13 they say that when they heard the guidance they believed. Listening did not stop; its object changed. The old listening reached up for scraps of the unseen to pass down to the soothsayers. The new listening was to what Allah had sent down openly, recited aloud by His Messenger ﷺ.",
+            "bn": "এ আয়াতের বক্তারা তাদের ঘাঁটি হারাল, কিন্তু তাদের বিবরণ এখানেই থামেনি। ৭২:১০ আয়াতে তারা স্বীকার করে, এই পরিবর্তনে অমঙ্গল চাওয়া হয়েছে নাকি সঠিক পথ, তারা জানে না। ৭২:১৩ আয়াতে তারা বলে, হিদায়াতের বাণী শুনে তারা ঈমান এনেছে। শোনা থামেনি, শুধু শোনার বিষয় বদলেছে। আগের শোনা ছিল গায়েবের টুকরো খবর ধরে এনে গণকদের হাতে তুলে দেওয়ার জন্য। নতুন শোনা হলো আল্লাহ প্রকাশ্যে যা নাজিল করেছেন তার দিকে, যা তাঁর রাসূল ﷺ উচ্চস্বরে তিলাওয়াত করছিলেন।"
+          },
+          {
+            "en": "The verse describes jinn in the unseen. It licenses nothing against any living person or community, and gives nobody warrant to accuse a neighbour of dealings with jinn. Its lesson lies in the reader's own habits. The hadith in Muslim denies that a meteor marks anyone's birth or death, and the report of 'A'isha (RA) says the soothsayers add a hundred lies to whatever they catch. Whoever wants to know what lies ahead has been given a Book that is recited openly.",
+            "bn": "আয়াতটি গায়েবের জগতের জ্বিনদের কথা বলে। এতে কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি নেই। প্রতিবেশীকে জ্বিনের সঙ্গে কারবারের অভিযোগে দাগিয়ে দেওয়ার অধিকারও কাউকে দেয় না। শিক্ষাটা পাঠকের নিজের অভ্যাসের জন্য। মুসলিমের হাদীস বলে দেয়, ছুটন্ত তারা কারও জন্ম বা মৃত্যুর চিহ্ন নয়। আয়েশা (রাঃ)-এর বর্ণনা জানায়, গণকেরা যা পায় তার সঙ্গে একশো মিথ্যা জোড়ে। সামনে কী আছে জানতে যে চায়, তার হাতে দেওয়া হয়েছে এমন এক কিতাব, যা প্রকাশ্যে তিলাওয়াত হয়।"
+          }
+        ]
+      }
+    ]
+  },
   "72:12": {
     "sections": [
       {
