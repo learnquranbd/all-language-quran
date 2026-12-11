@@ -3739,6 +3739,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "53:53": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Name Before the Verb",
+          "bn": "ক্রিয়ার আগে নাম"
+        },
+        "p": [
+          {
+            "en": "Wa l-mu'tafikata ahwa: and the overturned place, He let it fall. In Arabic the verse is two words, with the and joined to the first, and the order is the reverse of plain prose. The object comes first, in the accusative, and the verb comes last. The listener hears the name of the place before hearing what happened to it. Then the verb closes the line on the same long vowel as abqa in 53:51 and atgha in 53:52, and ghashsha in 53:54 carries the sound on.",
+            "bn": "ওয়াল মু'তাফিকাতা আহওয়া: আর উল্টে দেওয়া জনপদ, তিনি তা ফেলে দিলেন। আরবিতে আয়াতটি দুটি শব্দ, 'আর' অব্যয়টি প্রথম শব্দের সঙ্গে জোড়া। সাধারণ গদ্যে যে ক্রমে বাক্য সাজে, এখানে তার উল্টো। কর্মটি আসে আগে, যবরযুক্ত অবস্থায়, আর ক্রিয়াটি একেবারে শেষে। শ্রোতা আগে জায়গার নাম শোনে, তারপর জানতে পারে তার কী হয়েছিল। শেষ ক্রিয়াটি লাইন বন্ধ করে সেই দীর্ঘ আ-ধ্বনিতে, যা ৫৩:৫১-এর আবকা আর ৫৩:৫২-এর আতগা শব্দে শোনা গেছে। ৫৩:৫৪-এর গাশশা সেই ধ্বনি সামনে বয়ে নেয়।"
+          },
+          {
+            "en": "The verse stands inside the run of al-Najm that lists what God has done, and its subject is the same God who destroyed 'Ad in 53:50. Yet the verb changes. 53:50 says ahlaka, He destroyed; 53:51 says fa-ma abqa, and He did not spare. Here the verb is ahwa, which the commentators quoted below explain as causing something to fall. For the first time in the list, a verse says how a people's home came to its end, and not only that it ended.",
+            "bn": "সূরা নাজমের যে ধারায় আল্লাহর কাজের তালিকা চলছে, আয়াতটি তারই অংশ। কর্তাও সেই আল্লাহ, যিনি ৫৩:৫০ আয়াতে আদ জাতিকে ধ্বংস করেছেন। কিন্তু ক্রিয়া বদলে গেছে। ৫৩:৫০ বলে আহলাকা, তিনি ধ্বংস করলেন। ৫৩:৫১ বলে ফামা আবকা, তিনি কাউকে বাকি রাখলেন না। এখানে ক্রিয়াটি আহওয়া, নিচে উদ্ধৃত তাফসীরকারেরা যার ব্যাখ্যা দেন কোনো কিছুকে ফেলে দেওয়া। তালিকায় এই প্রথম কোনো আয়াত শুধু ধ্বংসের খবর দিয়ে থামে না, একটি জাতির আবাস কীভাবে শেষ হলো, তাও বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Overturned, or Joined Together",
+          "bn": "উল্টানো, নাকি পরস্পর জোড়া"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi explains al-mu'tafikah through its verb. The cities, he says, i'tafakat bihim, were overturned with their people: inqalabat, they turned over, so that their top became their bottom. Then he gives the root in ordinary speech: you say afaktuhu, meaning qalabtuhu wa saraftuhu, I turned it over and turned it away. On this reading the name describes the event itself. The place is called by the last thing that happened to it, and the noun already holds the overturning before the verb arrives.",
+            "bn": "কুরতুবী আল-মু'তাফিকা শব্দটি ব্যাখ্যা করেন তার ক্রিয়া দিয়ে। তিনি বলেন, নগরগুলো ই'তাফাকাত বিহিম, অধিবাসীসহ উল্টে গিয়েছিল। অর্থাৎ ইনকালাবাত, উল্টে গেল, উপরের অংশ চলে গেল নিচে। তারপর তিনি দেখান ধাতুটি সাধারণ কথায় কীভাবে আসে: আফাকতুহু বললে বোঝায় কালাবতুহু ওয়া সারাফতুহু, আমি তা উল্টে দিলাম, ঘুরিয়ে দিলাম। এ পাঠে নামটিই ঘটনার বর্ণনা। জায়গাটিকে ডাকা হচ্ছে তার শেষ পরিণতির নামে। ক্রিয়া আসার আগেই বিশেষ্যটির ভেতরে উল্টে যাওয়ার কথা বলা হয়ে গেছে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an gives a different account of the word. It says that mu'tafikah literally means mu'talifah, joined together, and explains that these were a few settlements adjacent to the city. On this reading the name describes how the places lay, close beside each other, before anything befell them. Ma'arif goes on to say that their cities were turned upside down, so it does not deny the overturning. It simply does not draw the overturning out of the word itself.",
+            "bn": "মাআরিফুল কুরআন শব্দটির ভিন্ন ব্যাখ্যা দেয়। সেখানে বলা হয়েছে, মু'তাফিকার আক্ষরিক অর্থ মু'তালিফা, অর্থাৎ পরস্পর জোড়া লাগানো। এগুলো ছিল মূল নগরের লাগোয়া কয়েকটি বসতি। এ পাঠে নামটি বলে দেয় জায়গাগুলো কীভাবে অবস্থিত ছিল: কোনো বিপদ আসার আগে, একটার গা ঘেঁষে আরেকটা। পরে মাআরিফ ঠিকই বলে যে তাদের নগরগুলো উল্টে দেওয়া হয়েছিল। কাজেই উল্টে দেওয়ার কথা সে অস্বীকার করে না। শুধু শব্দটি থেকে সে অর্থ বের করে না।"
+          },
+          {
+            "en": "Both glosses are on record, and the sources consulted give no ruling between them, so none is given here. What the Qur'an itself shows is a contrast in number. The singular al-mu'tafikah occurs in this verse alone. The plural al-mu'tafikat appears at 9:70, in a list of earlier peoples whose messengers came to them with clear proofs, and at 69:9, beside Pharaoh and those before him. The commentators quoted below read the singular here sometimes as a single town and sometimes as several.",
+            "bn": "দুটি ব্যাখ্যাই বর্ণিত আছে। যেসব সূত্র দেখা হয়েছে, তার কোনোটিই একটিকে অন্যটির উপর প্রাধান্য দেয়নি, তাই এখানেও দেওয়া হলো না। কুরআন নিজে যা দেখায়, তা সংখ্যার পার্থক্য। একবচনে আল-মু'তাফিকা শুধু এই আয়াতেই এসেছে। বহুবচন আল-মু'তাফিকাত এসেছে ৯:৭০ আয়াতে, পূর্ববর্তী জাতিগুলোর তালিকায়, যাদের কাছে রাসূলেরা স্পষ্ট প্রমাণ নিয়ে এসেছিলেন। আর এসেছে ৬৯:৯ আয়াতে, ফেরাউন ও তার পূর্ববর্তীদের পাশে। নিচের তাফসীরকারেরা এখানকার একবচনকে কখনো পড়েন একটিমাত্র জনপদ হিসেবে, কখনো কয়েকটি হিসেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Town, Cities, or a People",
+          "bn": "জনপদ, নগর, নাকি জাতি"
+        },
+        "p": [
+          {
+            "en": "Who are al-mu'tafikah? Most of the commentators consulted give the same answer in slightly different words. Ibn Kathir and al-Qurtubi say mada'in qawm Lut, the cities of the people of Lut (AS), and al-Muyassar also says cities. Al-Baghawi says qura, towns, again in the plural. At-Tabari names a single place: it is the town of Sadhum, of the people of Lut. Ma'arif al-Qur'an speaks of a few settlements lying adjacent to the city, without naming any of them.",
+            "bn": "আল-মু'তাফিকা কারা? যাঁদের তাফসীর দেখা হয়েছে, তাঁদের বেশিরভাগ সামান্য ভিন্ন শব্দে একই উত্তর দেন। ইবন কাসীর ও কুরতুবী বলেন মাদাইনু কাওমি লূত, লূত (আঃ)-এর জাতির নগরসমূহ। মুয়াসসারও বলে নগরসমূহ। বাগাভী বলেন কুরা, জনপদসমূহ, এখানেও বহুবচন। তাবারী নাম নেন একটিমাত্র জায়গার: সেটি লূতের জাতির জনপদ সাদূম। মাআরিফুল কুরআন বলে মূল নগরের লাগোয়া কয়েকটি বসতির কথা, তবে কোনোটির নাম নেয় না।"
+          },
+          {
+            "en": "At-Tabari then sets out the early reports with their chains, and he introduces them as saying something close to his own reading. Abu 'Isa Yahya ibn Rafi' says: the town of Lut, when He let it fall. Qatada is reported twice. Through Sa'id he says: the town of Lut. Through Ma'mar he says: they are the people of Lut. The first names the place and the second names those who lived in it. Mujahid's report, which comes in a later section, does not name the place at all.",
+            "bn": "এরপর তাবারী সনদসহ পূর্বসূরিদের বর্ণনাগুলো সাজান, আর ভূমিকায় বলেন যে এঁরা তাঁর নিজের ব্যাখ্যার কাছাকাছি কথাই বলেছেন। আবূ ঈসা ইয়াহইয়া ইবন রাফি' বলেন: লূতের জনপদ, যখন তিনি তা ফেলে দিলেন। কাতাদা থেকে বর্ণনা এসেছে দুবার। সাঈদের সূত্রে তিনি বলেন: লূতের জনপদ। মা'মারের সূত্রে বলেন: তারা লূতের জাতি। প্রথমটি নাম দেয় জায়গার, দ্বিতীয়টি সেখানকার বাসিন্দাদের। মুজাহিদের বর্ণনা আসছে পরের একটি অংশে, তাতে জায়গার নামই নেই।"
+          },
+          {
+            "en": "As-Sa'di takes the second line: wa hum qawmu Lut, and they are the people of Lut (AS). Ibn 'Abbas, in a report that at-Tabari carries through Muhammad ibn Sa'd and his family, names neither place nor prophet: al-mukadhdhibin ahlakahum Allah, the deniers, God destroyed them. So the readings run from a single named town, to several cities, to the people living in them, to people described only by their denial. The sources consulted set them side by side and do not weigh them against each other.",
+            "bn": "সা'দী দ্বিতীয় পথটি নেন: ওয়া হুম কাওমু লূত, আর তারা লূত (আঃ)-এর জাতি। ইবন আব্বাস (রাঃ) থেকে একটি বর্ণনা তাবারী এনেছেন মুহাম্মাদ ইবন সা'দ ও তাঁর পরিবারের সূত্রে। সেখানে না জায়গার নাম আছে, না কোনো নবীর: আল-মুকাযযিবীনা আহলাকাহুমুল্লাহ, অস্বীকারকারীরা, আল্লাহ তাদের ধ্বংস করেছেন। ফলে ব্যাখ্যাগুলো ছড়িয়ে আছে একটিমাত্র নামধারী জনপদ থেকে কয়েকটি নগর পর্যন্ত, সেখান থেকে তার বাসিন্দাদের পর্যন্ত, আর শেষে এমন লোকদের পর্যন্ত, যাদের পরিচয় শুধু তাদের অস্বীকার। দেখা সূত্রগুলো এগুলো পাশাপাশি রাখে, একটিকে অন্যটির চেয়ে ভারী করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fell, and Was Made to Fall",
+          "bn": "পড়া আর ফেলে দেওয়া"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi explains the verb most fully. He sets its two forms side by side: hawa, with fatha, yahwi, huwiyyan, means it fell; ahwa means asqata, He caused it to fall. He also cites al-Mubarrad, who says ja'alaha tahwi, He made it fall. Al-Baghawi gives the same short gloss, asqata, He let it drop. Read this way, the verse puts all the motion in God's act. The place did not collapse of its own weight. It was made to fall.",
+            "bn": "ক্রিয়াটির সবচেয়ে পূর্ণ ব্যাখ্যা দেন কুরতুবী। তিনি দুটি রূপ পাশাপাশি রাখেন। হাওয়া, যবর দিয়ে, ইয়াহবী, হুবিয়্যান: অর্থ, তা পড়ে গেল। আর আহওয়া মানে আসকাতা: তিনি তা ফেলে দিলেন। তিনি মুবাররাদের কথাও আনেন, যিনি বলেন জা'আলাহা তাহবী, তিনি তাকে পড়ে যেতে বাধ্য করলেন। বাগাভীও একই সংক্ষিপ্ত অর্থ দেন: আসকাতা, তিনি নিচে ফেললেন। এভাবে পড়লে আয়াতে সব গতি আল্লাহর কাজ। জায়গাটি নিজের ভারে ধসে পড়েনি। তাকে ফেলে দেওয়া হয়েছিল।"
+          },
+          {
+            "en": "Two commentators add a further word to the verb. At-Tabari, opening his own explanation, calls the place al-makhsuf biha, the one the earth swallowed, and al-maqlub a'laha asfalaha, the one whose top was turned to its bottom. Al-Qurtubi likewise says that ahwa means khasafa bihim, He sank them into the earth, and then says when: after it had been raised to the sky. In their reading the single verb gathers three movements, a rising, a turning over and a sinking.",
+            "bn": "দুজন তাফসীরকার ক্রিয়াটির সঙ্গে আরও একটি কথা জুড়ে দেন। তাবারী নিজের ব্যাখ্যার শুরুতেই জায়গাটিকে বলেন আল-মাখসূফু বিহা, যাকে মাটি গিলে ফেলেছে, আর আল-মাকলূবু আ'লাহা আসফালাহা, যার উপরের অংশ নিচে উল্টে দেওয়া হয়েছে। কুরতুবীও বলেন, আহওয়া মানে খাসাফা বিহিম, তিনি তাদের মাটিতে ধসিয়ে দিলেন। আর কখন, তাও বলেন: আকাশের দিকে তুলে নেওয়ার পর। তাঁদের পাঠে একই ক্রিয়ার ভেতরে তিনটি গতি জমা হয়েছে: উপরে ওঠা, উল্টে যাওয়া আর মাটিতে তলিয়ে যাওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Raised to the Sky First",
+          "bn": "আগে আকাশে তোলা"
+        },
+        "p": [
+          {
+            "en": "How the place was lifted is told in the reports of early commentators, not in any saying of the Prophet ﷺ found in the sources consulted. At-Tabari, in his own voice, describes God's letting it fall this way: He commanded Jibril (AS), who lifted it from the seventh earth with his wing and then let it fall, overturned. He supports this with Mujahid, through Ibn Abi Najih, who said: Jibril let it fall; he raised it to the sky and then let it fall.",
+            "bn": "জায়গাটি কীভাবে তোলা হয়েছিল, তা এসেছে প্রথম যুগের তাফসীরকারদের বর্ণনায়। যেসব সূত্র দেখা হয়েছে, তাতে নবী ﷺ-এর কোনো বাণীতে এর বিবরণ নেই। তাবারী নিজের ভাষায় আল্লাহর এই ফেলে দেওয়ার বিবরণ দেন এভাবে: তিনি জিবরীল (আঃ)-কে আদেশ করলেন, জিবরীল নিজের ডানা দিয়ে সপ্তম স্তরের মাটি থেকে তা তুলে নিলেন, তারপর উল্টো করে ফেলে দিলেন। এর সমর্থনে তিনি ইবন আবী নাজীহের সূত্রে মুজাহিদের কথা আনেন: জিবরীল তা ফেলে দিলেন। তিনি তা আকাশের দিকে তুললেন, তারপর ফেলে দিলেন।"
+          },
+          {
+            "en": "Ibn Zayd's report, also in at-Tabari, runs in a different order: the town of Lut, He let it fall from the sky, then followed it with those rocks; it was torn up from the earth, then carried up into the sky, then turned over. Al-Qurtubi and al-Baghawi each say in a short clause that Jibril raised it to the sky and then let it fall. Ma'arif al-Qur'an says only that their cities were turned upside down by Jibra'il (AS).",
+            "bn": "ইবন যায়দের বর্ণনা, এটিও তাবারীতে আছে, চলে ভিন্ন ক্রমে: লূতের জনপদ, তিনি তা আকাশ থেকে ফেলে দিলেন, তারপর তার পেছনে পাঠালেন সেই পাথরগুলো। তাকে মাটি থেকে উপড়ে ফেলা হয়েছিল, তারপর আকাশে তুলে নেওয়া হয়েছিল, তারপর উল্টে দেওয়া হয়েছিল। কুরতুবী ও বাগাভী দুজনেই সংক্ষেপে বলেন, জিবরীল তা আকাশে তুলেছিলেন, তারপর ফেলে দিয়েছিলেন। মাআরিফুল কুরআন শুধু এটুকু বলে যে তাদের নগরগুলো জিবরীল (আঃ) উল্টে দিয়েছিলেন।"
+          },
+          {
+            "en": "These are commentators' reports, carried by at-Tabari with their chains, and they are given here as theirs. None of the commentaries fetched for this verse attaches a hadith of the Prophet ﷺ to it, so none is quoted, and nothing is added to what these reports say. No occasion of revelation is given for the verse either. The verse itself says only ahwa. It names the act and leaves the means with God, and whoever wants more than the early reports give will not find it in these two words.",
+            "bn": "এগুলো তাফসীরকারদের বর্ণনা, তাবারী সনদসহ এনেছেন, আর এখানে সেগুলো তাঁদের কথা হিসেবেই রাখা হলো। এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই নবী ﷺ-এর কোনো হাদীস আয়াতটির সঙ্গে জুড়ে দেয়নি। তাই কোনো হাদীস উদ্ধৃত হয়নি, আর এই বর্ণনাগুলোর বাইরে কিছু যোগও করা হয়নি। আয়াতটির কোনো শানে নুযূলও উল্লেখ নেই। আয়াত নিজে শুধু বলে আহওয়া। কাজটির নাম দেয়, আর কীভাবে হলো তা আল্লাহর হাতে রেখে দেয়। প্রথম যুগের বর্ণনার চেয়ে বেশি খুঁটিনাটি যে খোঁজে, এই দুটি শব্দে সে তা পাবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Top Turned to Bottom",
+          "bn": "উপরটা যখন নিচে গেল"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir reads the verse in the words of the Qur'an's fuller telling. He says God overturned the cities upon them, fa-ja'ala 'aliyaha safilaha, made their highest part their lowest, and rained on them stones of sijjil mandud. That is almost word for word 11:82: We made the highest part of it its lowest and rained upon them stones of layered hard clay. 15:74 says the same without the word for layered. Ibn Kathir does not name either verse; the echo is in his wording.",
+            "bn": "ইবন কাসীর আয়াতটি পড়েন কুরআনের বিস্তারিত বর্ণনার ভাষায়। তিনি বলেন, আল্লাহ নগরগুলোকে তাদের উপর উল্টে দিলেন, ফাজা'আলা আলিয়াহা সাফিলাহা, উপরের অংশকে নিচে করে দিলেন, আর তাদের উপর বর্ষণ করলেন সিজ্জীল মানদূদের পাথর। এ প্রায় হুবহু ১১:৮২ আয়াতের ভাষা: আমি জনপদটির উপরকে নিচ করে দিলাম, আর তাদের উপর স্তরে স্তরে পাকানো মাটির পাথর বর্ষণ করলাম। ১৫:৭৪ আয়াতেও একই কথা আছে, শুধু স্তরে স্তরে শব্দটি নেই। ইবন কাসীর কোনো আয়াতের নাম নেন না, মিলটা তাঁর শব্দচয়নেই।"
+          },
+          {
+            "en": "As-Sa'di turns the same picture round. He says God qalaba asfala diyarihim a'laha, turned the lowest of their dwellings to the top, and rained on them stones of sijjil. Before that he says something none of the others say here. Ahwa, in his gloss, means that God struck them with a punishment ma 'adhdhaba bihi ahadan min al-'alamin, with which He punished no one else in all the worlds. He offers it as his reading of the verb, and it is reported here as his.",
+            "bn": "সা'দী একই ছবি দেখেন উল্টো দিক থেকে। তিনি বলেন, আল্লাহ কালাবা আসফালা দিয়ারিহিম আ'লাহা, তাদের ঘরবাড়ির নিচের অংশ উপরে তুলে দিলেন, আর তাদের উপর সিজ্জীলের পাথর বর্ষণ করলেন। তার আগে তিনি এমন একটি কথা বলেন, যা এখানে অন্য কেউ বলেননি। তাঁর ব্যাখ্যায় আহওয়া মানে, আল্লাহ তাদের এমন শাস্তি দিলেন, মা আযযাবা বিহি আহাদান মিনাল আলামীন, যে শাস্তি জগতের আর কাউকে তিনি দেননি। এটি ক্রিয়াটির ব্যাপারে তাঁর নিজের ব্যাখ্যা, আর এখানে তাঁর নামেই তা উল্লেখ করা হলো।"
+          },
+          {
+            "en": "The next verse carries the scene on: fa-ghashshaha ma ghashsha, and covered them by that which He covered. Al-Muyassar, reading the verses together, says God clothed the cities with what He clothed them of stones, and Ibn Kathir and as-Sa'di have both already spoken of stones of sijjil. But 53:54 has its own question, what it was that covered them, and the answer belongs to that verse. This verse stops at the fall, and the silence after the verb is part of its weight.",
+            "bn": "পরের আয়াত দৃশ্যটা সামনে টেনে নেয়: ফাগাশশাহা মা গাশশা, অতঃপর তাকে আচ্ছন্ন করল যা আচ্ছন্ন করার। মুয়াসসার আয়াতগুলো একসঙ্গে পড়ে বলে, আল্লাহ নগরগুলোকে পাথরের এমন আবরণে ঢেকে দিলেন, যা দিয়ে ঢাকার ছিল। ইবন কাসীর ও সা'দী দুজনেই আগেই সিজ্জীলের পাথরের কথা বলেছেন। তবে কী তাদের ঢেকে দিয়েছিল, সে প্রশ্ন ৫৩:৫৪ আয়াতের নিজস্ব, উত্তরও সেখানেই। এ আয়াত থামে পতনে এসে। ক্রিয়ার পরের নীরবতাটুকুও তার ভারের অংশ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Their End, Not Our Verdict",
+          "bn": "তাদের পরিণতি, আমাদের রায় নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse reports the end of a people of the distant past, and it passes no sentence on anyone living. Ma'arif al-Qur'an gives the cause of that end in its own words: disobedience and the commission of shameful and unspeakable sins. The other commentators consulted name no particular sin on this verse, and the report from Ibn 'Abbas calls them simply the deniers. Those are the sources' words, and they are left as the sources gave them, with nothing added.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি সুদূর অতীতের একটি জাতির পরিণতির খবর দেয়। আজ বেঁচে থাকা কারও উপর এটি কোনো রায় দেয় না। মাআরিফুল কুরআন নিজের ভাষায় সেই পরিণতির কারণ বলে: নাফরমানি আর লজ্জাজনক, মুখে আনার অযোগ্য গুনাহে লিপ্ত হওয়া। দেখা অন্য তাফসীরকারেরা এ আয়াতে নির্দিষ্ট কোনো গুনাহের নাম নেন না। ইবন আব্বাস (রাঃ)-এর বর্ণনা তাদের শুধু অস্বীকারকারী বলে। এগুলো সূত্রের নিজের কথা, আর সূত্র যেভাবে বলেছে সেভাবেই রাখা হলো, কিছু যোগ না করে।"
+          },
+          {
+            "en": "The verse licenses nothing against any person or community today. It gives no one the right to call a present people by the name of Lut's people, to read a modern earthquake or flood as the overturning of al-mu'tafikah, or to treat a neighbour as the target of this warning. A report about the ruin of others, turned outward into an accusation, loses the use it was given. The Qur'an tells this end so that those who hear it look first at themselves.",
+            "bn": "আজকের কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো অনুমতি দেয় না। বর্তমানের কোনো জাতিকে লূতের জাতির নামে ডাকার অধিকার এটি কাউকে দেয় না। আধুনিক কালের কোনো ভূমিকম্প বা বন্যাকে আল-মু'তাফিকার উল্টে যাওয়া বলে পড়ার অধিকারও দেয় না। প্রতিবেশীকে এ সতর্কবাণীর লক্ষ্য বানানোরও না। অন্যদের ধ্বংসের বিবরণকে বাইরের দিকে অভিযোগ বানিয়ে ছুড়ে দিলে তার আসল কাজটাই হারিয়ে যায়। কুরআন এ পরিণতির কথা বলে, যাতে যারা শোনে তারা আগে নিজের দিকে তাকায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ground That Can Turn",
+          "bn": "যে মাটি উল্টে যেতে পারে"
+        },
+        "p": [
+          {
+            "en": "Read slowly, the two words undo what a settled life takes for granted. A town is among the most fixed things people make: walls on foundations, roofs on walls, the same streets each morning. Al-mu'tafikah is named by the moment that order came apart and its top became its bottom. The verse says nothing of the town's buildings or its people's daily affairs. It sets the name first and lets the verb close on it, and that is enough to show that what stands upright stands by God's leave.",
+            "bn": "ধীরে পড়লে এই দুটি শব্দ থিতু জীবনের নিশ্চিন্ত ভাবনাটা ভেঙে দেয়। মানুষের গড়া জিনিসের মধ্যে জনপদ সবচেয়ে স্থির: ভিতের উপর দেয়াল, দেয়ালের উপর ছাদ, রোজ সকালে একই রাস্তা। আল-মু'তাফিকার নাম এসেছে সেই মুহূর্ত থেকে, যখন এই বিন্যাস ভেঙে উপরটা নিচে চলে গেল। জনপদের ঘরবাড়ি বা মানুষের দৈনন্দিন জীবন নিয়ে আয়াত কিছুই বলে না। নামটা আগে রাখে, ক্রিয়াটা দিয়ে শেষ করে। এটুকুই দেখিয়ে দেয়, যা সোজা দাঁড়িয়ে আছে, তা আল্লাহর ইচ্ছাতেই দাঁড়িয়ে আছে।"
+          },
+          {
+            "en": "That is the turn the reader is invited to make, from the ruined towns to their own ground. The very next verse after the covering, 53:55, asks: then which of the favours of your Lord do you doubt? A little further on, 53:56 calls the Prophet ﷺ a warner of the former warners, and 53:57 says that the Approaching has drawn near. The question this verse leaves is not who else deserves to be overturned. It is what in my own life I have built as if it could never be turned over, and whether I have given thanks for the ground still under my feet.",
+            "bn": "পাঠককে এখানেই মোড় নিতে ডাকা হচ্ছে: ধ্বংস হওয়া জনপদ থেকে নিজের পায়ের নিচের মাটির দিকে। আচ্ছন্ন করার কথার ঠিক পরের আয়াত, ৫৩:৫৫, প্রশ্ন করে: অতএব তোমার রবের কোন নি'আমতে তুমি সন্দেহ করবে? আরেকটু এগিয়ে ৫৩:৫৬ নবী ﷺ-কে বলে পূর্ববর্তী সতর্ককারীদের মতোই একজন সতর্ককারী, আর ৫৩:৫৭ বলে, আসন্ন মুহূর্ত কাছে এসে গেছে। এ আয়াত যে প্রশ্ন রেখে যায়, তা এ নয় যে আর কাকে উল্টে দেওয়া উচিত। প্রশ্নটা হলো, নিজের জীবনে কোন জিনিস আমি এমনভাবে গড়েছি যেন তা কখনো উল্টে যেতে পারে না? আর পায়ের নিচে যে মাটি এখনো টিকে আছে, তার জন্য কি আমি শুকরিয়া আদায় করেছি?"
+          }
+        ]
+      }
+    ]
+  },
   "53:56": {
     "sections": [
       {

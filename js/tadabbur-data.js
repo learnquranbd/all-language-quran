@@ -55027,6 +55027,24 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The One who first made you from a drop has taken your raising upon Himself; live today as someone who will certainly stand again before Him.",
     "lessonBn": "যিনি এক ফোঁটা থেকে আপনাকে প্রথম সৃষ্টি করেছেন, আপনাকে আবার ওঠানোর ভার তিনি নিজেই নিয়েছেন। তাই আজকের দিনটা কাটান এমনভাবে, যেন আপনি নিশ্চিত জানেন তাঁর সামনে আবার দাঁড়াতে হবে।"
+  },
+  "53:53": {
+    "reflectionEn": "Two Arabic words: the overturned place, He let it fall. A town where people had set roofs on walls and walls on foundations is named only by what was done to it. The verse gives no count of the dead and no picture of the hour. It puts the name first and the verb last, and the listener is left with the fall. Every settled thing I live inside, a home, a routine, a standing among people, has a top and a bottom that look permanent. This verse reminds me that they stay in place only while Allah keeps them there. It is not a verse for pointing at others. It asks what in my own life I have built as if it could never be turned over.",
+    "reflectionBn": "আরবিতে আয়াতটি মাত্র দুটি শব্দ: উল্টে দেওয়া জনপদ, তিনি তা ফেলে দিলেন। যে জনপদে মানুষ ভিতের উপর দেয়াল তুলেছিল, দেয়ালের উপর ছাদ, তার পরিচয় এখানে শুধু তার সঙ্গে যা ঘটেছে তা দিয়ে। কতজন মরেছিল, সে মুহূর্ত দেখতে কেমন ছিল, আয়াত কিছুই বলে না। নামটা আসে আগে, ক্রিয়াটা শেষে, আর শ্রোতার কানে থেকে যায় শুধু পতনটুকু। আমি যা কিছুর ভেতরে থিতু হয়ে আছি, ঘর, প্রতিদিনের অভ্যাস, মানুষের মাঝে আমার মর্যাদা, সবকিছুরই একটা উপর আর একটা নিচ আছে, যা চিরস্থায়ী মনে হয়। এ আয়াত মনে করিয়ে দেয়, আল্লাহ যতক্ষণ ধরে রাখেন, ততক্ষণই সেগুলো জায়গামতো থাকে। অন্যের দিকে আঙুল তোলার আয়াত এটা নয়। প্রশ্নটা আমার নিজের দিকে: জীবনে কোন জিনিসটা আমি এমনভাবে গড়েছি, যেন তা কখনো উল্টে যেতে পারে না?",
+    "pointsEn": [
+      "What in my life do I treat as so settled that I never imagine it overturned?",
+      "When the Qur'an tells of a people destroyed, do I look for someone today who fits the description, or do I look at myself first?",
+      "Which warnings have I heard so often that they now pass over me like old news?",
+      "How would I use my home, my health and my safety differently if I remembered each day that Allah is the one keeping them in place?"
+    ],
+    "pointsBn": [
+      "জীবনের কোন জিনিসটাকে আমি এত পাকাপোক্ত ভাবি যে তা উল্টে যেতে পারে, এ কথা কখনো মাথায়ই আসে না?",
+      "কুরআন যখন কোনো ধ্বংস হয়ে যাওয়া জাতির কথা বলে, আমি কি আজকের কাউকে খুঁজি যার সঙ্গে বর্ণনাটা মেলে, নাকি আগে নিজের দিকে তাকাই?",
+      "কোন সতর্কবাণী এতবার শুনেছি যে এখন তা পুরনো খবরের মতো আমার পাশ কাটিয়ে চলে যায়?",
+      "আল্লাহই যে আমার ঘর, সুস্থতা আর নিরাপত্তা জায়গামতো ধরে রেখেছেন, এ কথা রোজ মনে রাখলে এগুলো আমি কীভাবে অন্যভাবে ব্যবহার করতাম?"
+    ],
+    "lessonEn": "Do not take a settled life for granted: what stands upright stands by Allah's leave, so take the warning to heart yourself instead of aiming it at others.",
+    "lessonBn": "থিতু জীবনকে নিশ্চিত ধরে নেবেন না। যা সোজা দাঁড়িয়ে আছে, আল্লাহর ইচ্ছাতেই আছে। তাই সতর্কবাণী অন্যের দিকে না ছুড়ে নিজের মনে গেঁথে নিন।"
   }
 };
 
