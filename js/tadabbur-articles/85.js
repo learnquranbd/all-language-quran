@@ -743,6 +743,142 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "85:15": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Run Reaches the Throne",
+          "bn": "নামের ধারা পৌঁছায় আরশে"
+        },
+        "p": [
+          {
+            "en": "Dhu l-'arshi l-majid: Owner of the Throne, the Glorious. The verse is three Arabic words and has no verb. Dhu means possessor or owner, and it carries on the sentence begun in 85:14, wa huwa l-ghafuru l-wadud, and He is the Forgiving, the Loving; the same He is now named by what He owns. The short run that opened with the severity of your Lord's grip in 85:12 thus moves from punishment, to creation, to forgiveness and love, and now to the Throne, before it closes on His doing whatever He wills.",
+            "bn": "যুল আরশিল মাজীদ: আরশের অধিপতি, মহিমাময়। আয়াতটি তিনটি আরবি শব্দের, কোনো ক্রিয়া নেই। যূ মানে যার কাছে কিছু আছে, মালিক। শব্দটা জুড়ে আছে ৮৫:১৪-এর বাক্যের সঙ্গে: ওয়া হুওয়াল গাফূরুল ওয়াদূদ, আর তিনি ক্ষমাশীল, প্রেমময়। যাঁকে সেখানে ক্ষমা আর ভালোবাসার নামে ডাকা হয়েছে, এখানে তাঁকেই চেনানো হচ্ছে তিনি যার মালিক তা দিয়ে। ৮৫:১২-তে যে ছোট ধারা শুরু হয়েছিল রবের কঠিন পাকড়াও দিয়ে, তা এগিয়েছে শাস্তি থেকে সৃষ্টিতে, সৃষ্টি থেকে ক্ষমা ও ভালোবাসায়। এবার তা পৌঁছাল আরশে। এরপর ধারাটা শেষ হবে এই কথায় যে, তিনি যা চান তা-ই করেন।"
+          },
+          {
+            "en": "The Muyassar reads this run as a single unit, as the article on 85:14 sets out, and the run follows a hard story. The surah has told of believers thrown into a burning ditch for nothing but their faith, and of punishment for those who tormented them and then did not repent. 85:11 has promised gardens to those who believe and do good. Then the speech turns from what happens to people to who Allah is. Before the reader hears of Pharaoh and Thamud, he is told whose Throne stands over every earthly seat of rule.",
+            "bn": "মুয়াসসার এই ধারাটিকে একটানা পড়ে, ৮৫:১৪-এর প্রবন্ধে তা বলা হয়েছে। ধারাটা আসে একটা কঠিন কাহিনির পরে। সূরা শুনিয়েছে সেই মুমিনদের কথা, শুধু ঈমানের অপরাধে যাদের জ্বলন্ত গর্তে ফেলা হয়েছিল। শুনিয়েছে নির্যাতনকারীদের শাস্তির কথাও, যদি তারা তওবা না করে। ৮৫:১১ ঈমান ও নেক আমলের মানুষদের জান্নাতের ওয়াদা দিয়েছে। এরপর কথার মোড় ঘোরে। মানুষের সঙ্গে কী ঘটে, সে আলোচনা থেকে আয়াত চলে যায় আল্লাহ কে, সেই পরিচয়ে। ফেরাউন ও সামূদের খবর শোনার আগেই পাঠক জেনে নেয়, দুনিয়ার সব শাসনের আসনের উপরে কার আরশ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Majd in Other Words",
+          "bn": "মাজদ, অন্যের ভাষায়"
+        },
+        "p": [
+          {
+            "en": "What is majd? At-Tabari answers with a gloss that changes a single word: dhu l-'arshi l-karim, Owner of the Throne, the Noble. He adds that the people of interpretation said the like, and he cites a report for it, through his chain from Ibn 'Abbas, who said of al-majid simply: al-karim, the noble. Notice what the gloss settles and what it leaves open. It tells us what the word means. It does not tell us what the word describes, the Throne or its Owner; that question comes in the next sections.",
+            "bn": "মাজদ কী? তাবারী উত্তর দেন এমন ব্যাখ্যায়, যেখানে শুধু একটা শব্দ বদলে যায়: যুল আরশিল কারীম, আরশের অধিপতি, মহানুভব। তিনি যোগ করেন, তাফসীরের আলেমরাও এমনই বলেছেন। প্রমাণ হিসেবে আনেন একটি বর্ণনা, নিজের সনদে ইবন আব্বাস (রাঃ) থেকে। আল-মাজীদ সম্পর্কে তিনি ছোট্ট করে বলেছেন: আল-কারীম, মহানুভব। খেয়াল করুন, এ ব্যাখ্যা কী মীমাংসা করে আর কী খোলা রাখে। শব্দটার মানে কী, তা জানা গেল। কিন্তু শব্দটা কার বিশেষণ, আরশের নাকি আরশের মালিকের, সে প্রশ্নের জবাব এখানে নেই। সে আলোচনা পরের অংশগুলোতে।"
+          },
+          {
+            "en": "Others widen the gloss. The Muyassar describes al-majid as He who has reached the utmost in bounty and generosity, alladhi balagha l-muntaha fi l-fadli wa l-karam. As-Sa'di defines majd as sa'at al-awsafi wa 'azamatuha, the breadth and greatness of the attributes. The first wording leans on giving; the second on the attributes themselves. They are set down here side by side, as their authors give them, and neither author argues against the other. Both definitions, notably, are given for Allah's majd alone, and neither of them names the Throne.",
+            "bn": "অন্যরা ব্যাখ্যাটা আরও প্রশস্ত করেন। মুয়াসসারের ভাষায় আল-মাজীদ তিনি, যিনি দয়া ও দানশীলতায় চূড়ান্ত সীমায় পৌঁছেছেন: আল্লাযী বালাগাল মুনতাহা ফিল ফাদলি ওয়াল কারাম। সা'দী মাজদের সংজ্ঞা দেন এভাবে: সা'আতুল আওসাফি ওয়া আযামাতুহা, গুণাবলির প্রশস্ততা ও বিশালতা। প্রথম কথাটির ঝোঁক দানের দিকে, দ্বিতীয়টির ঝোঁক গুণাবলির দিকে। দুটোই এখানে পাশাপাশি রাখা হলো, যেভাবে লেখকেরা লিখেছেন। কেউ কারও বিরুদ্ধে যুক্তি দেননি। লক্ষ করার মতো ব্যাপার, দুটি সংজ্ঞাই দেওয়া হয়েছে আল্লাহর মাজদের বেলায়, কোনোটিতেই আরশের নাম নেই।"
+          },
+          {
+            "en": "Al-Qurtubi turns to the speech of the Arabs. They say: fi kulli shajarin nar, wa-stamjada l-markhu wa l-'afar, in every tree there is fire, and the markh and the 'afar have the most of it. Istamjada comes from the same root as majd, and he explains it here as the two trees reaching the utmost in it, so that fire is kindled from them. In the proverb, then, the word means having so much of a thing that others take from it. The same idea of the utmost returns below, in the reason al-Qurtubi gives for a reading.",
+            "bn": "কুরতুবী ফিরে যান আরবদের মুখের কথায়। তারা বলে: ফী কুল্লি শাজারিন নার, ওয়াসতামজাদাল মারখু ওয়াল আফার। প্রতিটি গাছেই আগুন আছে, তবে মারখ আর আফার গাছে তা সবচেয়ে বেশি। ইসতামজাদা শব্দটা মাজদের ধাতু থেকেই এসেছে। কুরতুবীর ব্যাখ্যায় এর মানে, গাছ দুটি আগুনে চূড়ান্ত সীমায় পৌঁছেছে, এতটাই যে তাদের থেকে আগুন জ্বালিয়ে নেওয়া যায়। প্রবাদটিতে তাহলে শব্দের অর্থ দাঁড়ায়: কোনো জিনিস এত বেশি থাকা যে অন্যরাও তা থেকে নিতে পারে। চূড়ান্ত সীমার এই ধারণা সামনে আবার আসবে, একটি কিরাআতের পক্ষে কুরতুবী যে কারণ দেখান, সেখানে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ending on Damma or Kasra",
+          "bn": "শেষ হরকত: পেশ না যের"
+        },
+        "p": [
+          {
+            "en": "The last word ends differently in the two readings. With a damma, al-majidu, it is nominative and describes the Owner: Owner of the Throne, the Glorious. With a kasra, al-majidi, it is genitive and describes the Throne: Owner of the glorious Throne. Every commentary consulted here records both and explains each vowel the same way. Where they differ, slightly, is in naming the readers. At-Tabari gives the damma to the general readers of Madina, Makka and Basra and to some of the Kufans, and the kasra to the general readers of Kufa.",
+            "bn": "শেষ শব্দটির শেষ অক্ষরে দুই কিরাআতে দুই রকম হরকত। পেশ দিয়ে পড়লে, আল-মাজীদু, শব্দটা কর্তৃকারকে, তখন তা মালিকের গুণ: আরশের অধিপতি, যিনি মহিমাময়। যের দিয়ে পড়লে, আল-মাজীদি, শব্দটা সম্বন্ধপদে, তখন তা আরশের গুণ: মহিমাময় আরশের অধিপতি। এখানে যত তাফসীর দেখা হয়েছে, সবগুলোতেই দুই কিরাআতের উল্লেখ আছে, আর প্রতিটি হরকতের ব্যাখ্যাও একই। সামান্য পার্থক্য শুধু কারিদের নাম বলায়। তাবারী পেশ দেন মদীনা, মক্কা ও বসরার সাধারণ কারিদের আর কূফার কিছু কারির নামে। যের দেন কূফার সাধারণ কারিদের নামে।"
+          },
+          {
+            "en": "Al-Qurtubi says the Kufans except 'Asim read the kasra, and the rest the damma. Al-Baghawi names the kasra readers as Hamza and al-Kisa'i, and gives the damma to the others. By al-Qurtubi's account, then, 'Asim reads the damma, and the Arabic text shown with this verse carries it. At-Tabari closes the matter for himself: these are two known readings, and whichever of them a reciter follows, he is right. Ibn Kathir's word that both meanings are correct is given in the article on 85:14. None of these authors calls either vowel a mistake.",
+            "bn": "কুরতুবী বলেন, আসিম ছাড়া কূফার কারিরা যের দিয়ে পড়েন, বাকিরা পেশ দিয়ে। বাগাভী যেরের কারি হিসেবে নাম নেন হামযা ও কিসাঈর, আর পেশ দেন অন্যদের নামে। কুরতুবীর হিসাবে তাহলে আসিম পড়েন পেশ দিয়ে, আর এ আয়াতের সঙ্গে যে আরবি পাঠ দেখানো হয়েছে, তাতেও পেশ। তাবারী নিজের দিক থেকে বিষয়টা মিটিয়ে দেন: এ দুটি পরিচিত কিরাআত, কারি যেটাই পড়ুন, তিনি সঠিক। ইবন কাসীর যে বলেছেন দুই অর্থই সঠিক, তা ৮৫:১৪-এর প্রবন্ধে আছে। এই লেখকদের কেউই কোনো হরকতকে ভুল বলেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Glory Is His",
+          "bn": "মহিমা যখন রবের গুণ"
+        },
+        "p": [
+          {
+            "en": "Read with the damma, al-majid is a name of Allah set beside al-ghafur and al-wadud from the verse before. Al-Qurtubi reports that Abu 'Ubayd and Abu Hatim chose this reading, and he gives their reason: li-anna l-majda huwa n-nihayatu fi l-karami wa l-fadl, because majd is the utmost in generosity and grace, and it is Allah, glorified is He, who is described by it. Their reason rests on the meaning of the word, not on grammar. It is the same sense of the utmost that the proverb of the fire-trees showed.",
+            "bn": "পেশ দিয়ে পড়লে আল-মাজীদ আল্লাহর একটি নাম, আগের আয়াতের আল-গাফূর ও আল-ওয়াদূদের পাশেই বসানো। কুরতুবী জানান, আবূ উবাইদ ও আবূ হাতিম এই কিরাআতটি বেছে নিয়েছিলেন। তাঁদের কারণও তিনি বলেন: লি-আন্নাল মাজদা হুওয়ান নিহায়াতু ফিল কারামি ওয়াল ফাদল। অর্থাৎ মাজদ হলো দানশীলতা ও দয়ার চূড়ান্ত সীমা, আর পবিত্র আল্লাহই সেই গুণে গুণান্বিত। তাঁদের যুক্তি দাঁড়িয়ে আছে শব্দের অর্থের উপর, ব্যাকরণের উপর নয়। চূড়ান্ত সীমার এই অর্থই দেখা গিয়েছিল আগুনের গাছের প্রবাদে।"
+          },
+          {
+            "en": "Al-Qurtubi does not leave the reason unqualified. He adds at once, wa in kana, even though Allah has described His Throne as karim, noble, at the end of al-Mu'minun, in 23:116. So a Throne can also bear a word of honour. As-Sa'di, for his part, ties his definition of majd, the breadth and greatness of the attributes, to this reading in particular: on the damma, he says, al-majid is an epithet of Allah. In his commentary, the description of the Throne's vastness is set under the other reading, which the next section takes up.",
+            "bn": "কুরতুবী কারণটাকে শর্তহীন রেখে দেন না। সঙ্গে সঙ্গেই যোগ করেন: ওয়া ইন কানা, যদিও সূরা মুমিনূনের শেষে, ২৩:১১৬ আয়াতে, আল্লাহ তাঁর আরশকে কারীম, সম্মানিত বলেছেন। অর্থাৎ সম্মানের বিশেষণ আরশের উপরও বসতে পারে। সা'দী আবার মাজদের যে সংজ্ঞা দিয়েছেন, গুণাবলির প্রশস্ততা ও বিশালতা, সেটাকে বিশেষ করে এই কিরাআতের সঙ্গেই জুড়েছেন। তিনি বলেন, পেশের কিরাআতে আল-মাজীদ আল্লাহর গুণ। তাঁর তাফসীরে আরশের বিশালতার বর্ণনা রাখা হয়েছে অন্য কিরাআতের অধীনে। পরের অংশ সেই কিরাআত নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Glory Is the Throne's",
+          "bn": "মহিমা যখন আরশের গুণ"
+        },
+        "p": [
+          {
+            "en": "Read with the kasra, al-majid describes the Throne. Al-Baghawi glosses al-'arsh here as as-sarir al-'azim, the mighty raised seat. He then gives, under the words wa qila, it is said, a fuller account: what is meant is the Throne's beauty, which is described with majd just as it is described with karam in 23:116, rabbu l-'arshi l-karim, Lord of the noble Throne. Majd here, on this view, means perfection, for the Throne is the most beautiful and most perfect of things. Because it comes as 'it is said', it is a view al-Baghawi reports, not a verdict he signs.",
+            "bn": "যের দিয়ে পড়লে আল-মাজীদ আরশের বিশেষণ। বাগাভী এখানে আল-আরশের অর্থ বলেন আস-সারীরুল আযীম, বিশাল উঁচু আসন। এরপর 'ওয়া কীলা', অর্থাৎ 'বলা হয়েছে' বলে তিনি আরও খুলে বলেন। এখানে উদ্দেশ্য আরশের সৌন্দর্য। ২৩:১১৬ আয়াতে, রাব্বুল আরশিল কারীম, সম্মানিত আরশের রব, যেমন আরশকে কারাম দিয়ে বিশেষিত করা হয়েছে, এখানেও তেমনি মাজদ দিয়ে। এই মতে মাজদের অর্থ পূর্ণতা, কারণ আরশ সব কিছুর মধ্যে সবচেয়ে সুন্দর ও সবচেয়ে পূর্ণ। কথাটা যেহেতু 'বলা হয়েছে' দিয়ে এসেছে, তাই এটা বাগাভীর উদ্ধৃত একটি মত, তাঁর নিজের রায় নয়।"
+          },
+          {
+            "en": "Al-Qurtubi records a second genitive option, again as wa qila: that al-majid is an epithet not of the Throne but of rabbika, your Lord, back in 85:12, so that the sense runs: the grip of your Lord, the Glorious, is severe. The words standing between them, he notes, were not taken to rule this out. So the kasra alone has already been read in two ways, as describing the Throne and as describing the Lord named three verses earlier, and al-Qurtubi gives the second only under a cautious 'it is said'. As-Sa'di, as noted, places his account of the Throne's greatness under the kasra.",
+            "bn": "কুরতুবী যেরের আরও একটি সম্ভাবনা লিখেছেন, এটিও 'ওয়া কীলা' দিয়ে। আল-মাজীদ আরশের বিশেষণ নয়, বরং ৮৫:১২-এর রাব্বিকা, তোমার রব, শব্দের বিশেষণ। তখন অর্থ দাঁড়ায়: তোমার মহিমাময় রবের পাকড়াও বড় কঠিন। তিনি বলেন, মাঝখানে অন্য শব্দ থাকায় এ অর্থ বাতিল ধরা হয়নি। তাহলে শুধু যেরের কিরাআতেই দুটি পাঠ পাওয়া গেল। একটিতে শব্দটা আরশের বিশেষণ, অন্যটিতে তিনটি আয়াত আগে উল্লেখ করা রবের। দ্বিতীয়টি কুরতুবী আনেন সাবধানী 'বলা হয়েছে' দিয়ে। আর সা'দী, আগেই যেমন বলা হলো, আরশের বিশালতার বর্ণনা রেখেছেন যেরের কিরাআতের অধীনে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "High Above Every Creature",
+          "bn": "সব সৃষ্টির অনেক ঊর্ধ্বে"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir explains dhu l-'arsh in a single phrase: sahibu l-'arshi l-mu'azzam, al-'ali 'ala jami'i l-khala'iq, Owner of the magnified Throne, high above all creatures. The English abridgement of his work puts it as the Owner of the Mighty Throne that is above all of the creation. He does not expand it here. The phrase places the Throne above everything Allah has made, and it names Allah as its Owner, which is the plain sense of dhu. The next verse does not linger on the Throne either; it turns at once to what its Owner does.",
+            "bn": "ইবন কাসীর যুল আরশের ব্যাখ্যা দেন একটিমাত্র বাক্যাংশে: সাহিবুল আরশিল মুআযযাম, আল-আলী আলা জামীইল খালাইক। অর্থাৎ মহিমান্বিত আরশের অধিপতি, যে আরশ সমস্ত সৃষ্টির উপরে। তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি সংস্করণেও কথাটা প্রায় এভাবেই আছে: সমগ্র সৃষ্টির উপরে থাকা মহান আরশের অধিপতি। এখানে তিনি আর বিস্তারে যাননি। বাক্যাংশটি আরশকে রাখে আল্লাহর সৃষ্ট সব কিছুর উপরে, আর আল্লাহকে বলে তার মালিক। যূ শব্দের সোজা অর্থও তাই। পরের আয়াতও আরশ নিয়ে থামে না, সঙ্গে সঙ্গে চলে যায় আরশের মালিক কী করেন সেই কথায়।"
+          },
+          {
+            "en": "As-Sa'di says more. He too calls Allah sahib al-'arsh al-'azim, Owner of the mighty Throne, and part of its might, he writes, is that it takes in the heavens, the earth and the Kursi. Beside it, he says, they are like a ring thrown into open desert compared with the rest of the land. He gives that comparison without a source in this passage, and it is mentioned here only as his image. He then says why the Throne alone is named: for its greatness, and because it is akhassu l-makhluqati bi l-qurbi minhu, the most specially near of created things to Him.",
+            "bn": "সা'দী আরও কিছু বলেন। তিনিও আল্লাহকে বলেন সাহিবুল আরশিল আযীম, বিশাল আরশের অধিপতি। তাঁর ভাষায়, সেই বিশালতার একটা দিক হলো, আসমান, জমিন আর কুরসি সবই আরশের ভেতরে এঁটে যায়। আরশের তুলনায় এগুলো যেন বিশাল মরুপ্রান্তরে ফেলে রাখা একটা আংটি, গোটা ভূখণ্ডের তুলনায়। এ উপমা তিনি এখানে কোনো সূত্র ছাড়াই দিয়েছেন, তাই এখানে তা শুধু তাঁর উপমা হিসেবেই উল্লেখ করা হলো। এরপর তিনি বলেন, সব কিছুর মধ্যে আরশের কথাই কেন আলাদা করে বলা হলো। এর বিশালতার কারণে, আর এ কারণে যে, আরশ আখাসসুল মাখলূকাতি বিল কুরবি মিনহু, সৃষ্টির মধ্যে তাঁর সবচেয়ে বিশেষ নিকটবর্তী।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Dominion and Authority",
+          "bn": "রাজত্ব আর কর্তৃত্ব"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi explains the phrase from another side. Ma'na dhi l-'arsh, he writes, the meaning of Owner of the Throne: dhu l-mulki wa s-sultan, Possessor of dominion and authority, as people say that so-and-so is on the seat of his rule even when he sits on no seat at all. He refers the reader to his fuller treatment under al-A'raf and to his book on the most beautiful names, al-Asna. His second idiom, about a throne brought down, is discussed in the article on 40:15 and is not repeated here.",
+            "bn": "কুরতুবী বাক্যাংশটি ব্যাখ্যা করেন আরেক দিক থেকে। তিনি লেখেন, মা'না যিল আরশ, অর্থাৎ আরশের অধিপতির মানে: যুল মুলকি ওয়াস সুলতান, রাজত্ব ও কর্তৃত্বের অধিকারী। লোকে যেমন বলে, অমুক তার রাজত্বের সিংহাসনে আছে, অথচ সে আসলে কোনো আসনে বসে নেই। বিস্তারিত আলোচনার জন্য তিনি পাঠককে পাঠান সূরা আ'রাফে নিজের ব্যাখ্যার দিকে, আর আল্লাহর সুন্দর নামসমূহের ব্যাখ্যায় লেখা তাঁর বই আল-আসনার দিকে। সিংহাসন ভেঙে পড়া নিয়ে তাঁর দ্বিতীয় যে প্রবাদ, তা ৪০:১৫-এর প্রবন্ধে আলোচিত হয়েছে, এখানে আর বলা হলো না।"
+          },
+          {
+            "en": "These wordings sit side by side in the sources, and this article keeps them that way. Ibn Kathir and as-Sa'di speak of the Throne as a created thing, the greatest and highest of created things. Al-Qurtubi, in this place, explains the phrase Owner of the Throne through sovereignty and authority, and sends the reader elsewhere for more. The verses on istawa, His rising over the Throne, in 7:54 and 20:5, carry their own articles, and that discussion is not reopened here. The reader is given each author's wording as he wrote it, and no side is taken.",
+            "bn": "সূত্রগুলোতে এই ভাষ্যগুলো পাশাপাশি আছে, এ প্রবন্ধও সেভাবেই রাখছে। ইবন কাসীর ও সা'দী আরশের কথা বলেন সৃষ্ট বস্তু হিসেবে, সৃষ্টির মধ্যে সবচেয়ে বড় ও সবচেয়ে উঁচু। কুরতুবী এখানে আরশের অধিপতি কথাটার ব্যাখ্যা দেন রাজত্ব ও কর্তৃত্ব দিয়ে, আর বিস্তারিত জানতে অন্যত্র যেতে বলেন। আরশের উপর তাঁর ইসতিওয়া নিয়ে যে আয়াতগুলো, ৭:৫৪ ও ২০:৫, সেগুলোর আলাদা প্রবন্ধ আছে। সে আলোচনা এখানে নতুন করে তোলা হলো না। প্রত্যেক লেখকের কথা যেমন লিখেছেন তেমনই দেওয়া হলো, কারও পক্ষ নেওয়া হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Above Every Seat on Earth",
+          "bn": "দুনিয়ার সব আসনের উপরে"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries consulted here attaches a hadith to this verse. Its weight comes from where it stands. The surah has just told of people who used their power to burn believers, and al-Qurtubi's idiom is a reminder that among the Arabs a throne meant rule. The persecutors had their seats; the verse names the Owner of the Throne that is above all creatures. It describes what the surah describes, and it licenses nothing against any living person or community. Even the warning of 85:10 is bound to the words then did not repent.",
+            "bn": "এখানে যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস জুড়ে দেয়নি। আয়াতের ভার আসে তার অবস্থান থেকে। সূরা এইমাত্র বলেছে এমন লোকদের কথা, যারা নিজেদের ক্ষমতা খাটিয়ে মুমিনদের পুড়িয়েছিল। কুরতুবীর প্রবাদ মনে করিয়ে দেয়, আরবদের কাছে সিংহাসন মানেই শাসন। নির্যাতনকারীদেরও আসন ছিল। আর আয়াতটি নাম নেয় সেই আরশের অধিপতির, যে আরশ সব সৃষ্টির উপরে। সূরা যা বর্ণনা করে, আয়াতও তাই বর্ণনা করে। আজকের কোনো মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এটা কোনো কিছুর অনুমতি দেয় না। এমনকি ৮৫:১০-এর সতর্কবাণীও বাঁধা আছে এই কথায়: তারপর তারা তওবা করেনি।"
+          },
+          {
+            "en": "For the reader, the verse offers a measure. Whatever power presses on a life, a ruler, an employer, a crowd, belongs to a creature, and every creature, in Ibn Kathir's words, is beneath that Throne. Ibn Kathir, on the next verse, relays that Abu Bakr, asked in his last illness whether a physician had seen him, said yes, and that he had been told: \"I am the Doer of whatever I intend.\" Majd in this verse is generosity at its utmost, named on the same line as forgiveness and love. To fear such a Lord rightly is also to ask of Him without holding back.",
+            "bn": "পাঠকের জন্য আয়াতটি একটা মাপকাঠি দেয়। জীবনের উপর যে ক্ষমতাই চেপে বসুক, শাসক, মালিক কিংবা জনতা, তা কোনো না কোনো সৃষ্টির হাতে। আর ইবন কাসীরের কথায়, সব সৃষ্টি সেই আরশের নিচে। পরের আয়াতের আলোচনায় ইবন কাসীর জানান, আবূ বকর (রাঃ)-কে মৃত্যুশয্যায় জিজ্ঞেস করা হয়েছিল, কোনো চিকিৎসক তাঁকে দেখেছেন কি না। তিনি বলেছিলেন, হ্যাঁ, আর তিনি বলেছেন: আমি যা ইচ্ছা করি তা-ই করি। এ আয়াতে মাজদ মানে দানশীলতার চূড়ান্ত সীমা, ক্ষমা আর ভালোবাসার নামের ঠিক পাশেই উচ্চারিত। এমন রবকে যথাযথ ভয় করা মানে সংকোচ ছাড়া তাঁর কাছে চাওয়াও।"
+          }
+        ]
+      }
+    ]
+  },
   "85:17": {
     "sections": [
       {

@@ -57797,6 +57797,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Stand firm on the truth and leave the timing of every reckoning with Allah; do not hurry it, and never mistake the time you are given for safety.",
     "lessonBn": "হকের উপর অটল থাকুন, আর প্রতিটি হিসাবের সময় আল্লাহর হাতে ছেড়ে দিন। তা তাড়াতাড়ি চাইবেন না, আর নিজেকে দেওয়া অবকাশকে কখনো নিরাপত্তা ভাববেন না।"
+  },
+  "85:15": {
+    "reflectionEn": "Three words close a short run of names that began with the severity of your Lord's grip and passed through His forgiveness and His love: Owner of the Throne, the Glorious. They come just after the story of believers burned in a ditch by people who held power for a while. Glory here, the commentators say, is generosity and nobility at their utmost, and the reciters differ over whether the word falls on the Lord or on His Throne. Either way, the verse lifts the eye above every seat of power on earth. When someone's power over me feels final, do I remember whose Throne this is? And when I hold a little power myself, do I hold it as someone who will answer to its Owner?",
+    "reflectionBn": "তিনটি শব্দে শেষ হয় নামের ছোট্ট একটি ধারা। ধারাটা শুরু হয়েছিল প্রতিপালকের কঠিন পাকড়াওয়ের কথা দিয়ে, তারপর এসেছিল তাঁর ক্ষমা আর ভালোবাসা। এবার বলা হলো: আরশের অধিপতি, মহিমাময়। ঠিক আগেই সূরা শুনিয়েছে সেই মুমিনদের কথা, যাদের গর্তের আগুনে পোড়ানো হয়েছিল। পোড়ানো লোকগুলোর হাতে ক্ষমতা ছিল, তবে কিছুদিনের জন্য। তাফসীরকারেরা বলেন, মাজদ মানে দানশীলতা আর মর্যাদার চূড়ান্ত সীমা। কারিরা ভিন্নমত পোষণ করেন, শব্দটা রবের গুণ, নাকি তাঁর আরশের। যেভাবেই পড়ি, আয়াতটি চোখ তুলে দেয় দুনিয়ার সব ক্ষমতার আসনের উপরে। কারও ক্ষমতা যখন আমার উপর শেষ কথা মনে হয়, আমি কি মনে রাখি আরশটা কার? আর আমার হাতে সামান্য ক্ষমতা এলে, আমি কি তা ধরি এমন মানুষের মতো, যাকে এর আসল মালিকের কাছে জবাব দিতে হবে?",
+    "pointsEn": [
+      "Whose power over my life feels final to me right now, and how does it look beside the Owner of the Throne?",
+      "Where do I hold a small seat of authority, at home or at work, and how would I use it if I kept its true Owner in mind?",
+      "When I ask Allah for something, do I ask Him as the Glorious whose generosity has no ceiling, or as if my need might be too much for Him?",
+      "The verse names His forgiveness and love just before it names the Throne. Does my picture of His greatness leave room for His love?",
+      "What would change in my prayer tonight if I began it by praising Him as the Owner of the Throne, the Glorious?"
+    ],
+    "pointsBn": [
+      "এই মুহূর্তে কার ক্ষমতা আমার জীবনের উপর শেষ কথা বলে মনে হয়? আরশের অধিপতির পাশে রাখলে সেই ক্ষমতা দেখতে কেমন লাগে?",
+      "ঘরে বা কাজের জায়গায় কোথায় আমার হাতে ছোটখাটো কর্তৃত্ব আছে? এর আসল মালিককে মনে রাখলে আমি তা কীভাবে ব্যবহার করতাম?",
+      "আল্লাহর কাছে কিছু চাইলে আমি কি তাঁকে ডাকি সেই মহিমাময় হিসেবে, যাঁর দানের কোনো সীমা নেই? নাকি ভাবি, আমার চাওয়াটা হয়তো তাঁর কাছে বেশি হয়ে যাবে?",
+      "আরশের কথা বলার ঠিক আগে আয়াত তাঁর ক্ষমা আর ভালোবাসার কথা বলেছে। তাঁর মহত্ত্বের যে ছবি আমার মনে আছে, তাতে কি তাঁর ভালোবাসার জায়গা আছে?",
+      "আজ রাতের নামাজ যদি তাঁকে আরশের অধিপতি, মহিমাময় বলে প্রশংসা দিয়ে শুরু করি, তাহলে কী বদলাবে?"
+    ],
+    "lessonEn": "Every earthly seat of power passes; the Throne belongs to Allah, the Glorious. Fear no power over you more than His, and ask Him as the Giver whose generosity has no limit.",
+    "lessonBn": "দুনিয়ার সব ক্ষমতার আসন একদিন চলে যায়, আরশ আল্লাহর, যিনি মহিমাময়। কোনো ক্ষমতাকে তাঁর চেয়ে বেশি ভয় করবেন না, আর তাঁর কাছে চান এমন দাতার কাছে চাওয়ার মতো, যাঁর দানের সীমা নেই।"
   }
 };
 
