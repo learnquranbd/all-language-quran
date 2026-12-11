@@ -315,6 +315,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "95:6": {
+    "sections": [
+      {
+        "h": {
+          "en": "Singular Word, Plural Meaning",
+          "bn": "শব্দে এক, অর্থে অনেক"
+        },
+        "p": [
+          {
+            "en": "Illa-lladhina amanu wa 'amilu s-salihati fa-lahum ajrun ghayru mamnun: except those who believe and do righteous deeds, for they will have a reward uninterrupted. The verse runs to nine Arabic words, and what they except depends on 95:5. The two readings of that verse, the Fire and decrepit old age, with Ibn Kathir's objection, are set out in the article on 95:4; the connected and disconnected exception, with at-Tabari's preference, in the article on 95:8. This page takes up what those leave aside: the reports at-Tabari gathers behind each reading, and the words given for ghayru mamnun.",
+            "bn": "ইল্লাল্লাযীনা আমানূ ওয়া আমিলুস সালিহাতি ফালাহুম আজরুন গাইরু মামনূন: তবে যারা ঈমান আনে ও নেক আমল করে, তাদের জন্য আছে অবিচ্ছিন্ন প্রতিদান। আয়াতটি নয়টি আরবি শব্দের। এই শব্দগুলো কাকে বাদ রাখছে, তা নির্ভর করে ৯৫:৫ আয়াতের অর্থের ওপর। সে আয়াতের দুই ব্যাখ্যা, জাহান্নাম ও চরম বার্ধক্য, আর ইবন কাসীরের আপত্তি ৯৫:৪ আয়াতের প্রবন্ধে আছে। ব্যতিক্রমটি সংযুক্ত না বিচ্ছিন্ন, আর তাবারী কোনটি বেছে নিয়েছেন, তা আছে ৯৫:৮ আয়াতের প্রবন্ধে। এ লেখা ধরছে বাকি দুটি জিনিস: প্রতিটি ব্যাখ্যার পেছনে তাবারী যে বর্ণনাগুলো জড়ো করেছেন, আর গাইরু মামনূন শব্দের নানা অর্থ।"
+          },
+          {
+            "en": "At-Tabari opens with a point of grammar. Those who believe is plural, yet it is excepted from the -hu of radadnahu, We returned him, a singular pronoun standing for al-insan. Those who take the exception as a true one answer that al-insan is singular in form and plural in meaning, because it names the kind, as in 103:2. That, they say, is also why asfala safilin can join a superlative to a plural. Were one particular man meant, it would not be allowed, just as one does not say of a single person hadha afdalu qa'imina, the best of standing ones, but afdalu qa'imin.",
+            "bn": "তাবারী শুরু করেন ব্যাকরণের একটি প্রশ্ন দিয়ে। 'যারা ঈমান আনে' কথাটি বহুবচন। অথচ তাকে বাদ রাখা হচ্ছে রাদাদনাহু, 'আমি তাকে ফিরিয়ে দিলাম', এই ক্রিয়ার একবচন সর্বনাম 'হু' থেকে, যা দাঁড়িয়ে আছে আল-ইনসানের জায়গায়। যাঁরা ব্যতিক্রমটিকে প্রকৃত ব্যতিক্রম ধরেন, তাঁদের জবাব হলো: আল-ইনসান শব্দে একবচন হলেও অর্থে বহুবচন, কারণ তা গোটা মানবজাতির নাম। যেমন ১০৩:২ আয়াতে। তাঁদের মতে এ কারণেই আসফালা সাফিলীন কথায় শ্রেষ্ঠত্বসূচক শব্দটি বহুবচনের সঙ্গে জুড়তে পেরেছে। নির্দিষ্ট একজন মানুষ উদ্দেশ্য হলে তা চলত না। একজনকে নিয়ে কেউ বলে না 'হাযা আফদালু কাইমীনা', দাঁড়ানো লোকদের মধ্যে সেরা। বলে 'আফদালু কাইমিন'।"
+          },
+          {
+            "en": "On this account the verse speaks of humankind, and the exception lifts one part of it out. At-Tabari applies the same grammar to the Fire reading, where the pronoun again stands for a collective. Two of that reading's holders speak briefly. Mujahid's gloss is three words: illa man amana, except whoever believed. Al-Hasan, taking the lowest of the low as the Fire, said the verse is like Surat al-'Asr. Both camps that read the exception as a true one share the grammar; what divides them is where the fall leads.",
+            "bn": "এই হিসেবে আয়াতটি গোটা মানবজাতির কথা বলছে, আর ব্যতিক্রম তার একটি অংশকে আলাদা করে নিচ্ছে। জাহান্নামের ব্যাখ্যাতেও তাবারী একই ব্যাকরণ খাটান, সেখানেও সর্বনামটি একটি সমষ্টির প্রতিনিধি। সে ব্যাখ্যার দুজন ধারক খুব অল্প কথায় বলেছেন। মুজাহিদের ব্যাখ্যা মাত্র তিনটি শব্দের: ইল্লা মান আমানা, তবে যে ঈমান এনেছে। হাসান হীনতম স্তর বলতে জাহান্নাম বুঝেছেন, আর বলেছেন, এ আয়াত সূরা আসরের মতো। ব্যতিক্রমকে প্রকৃত ব্যতিক্রম ধরা দুই দলই এই ব্যাকরণে একমত। তাঁদের তফাত শুধু এখানে যে পতনটা কোথায় গিয়ে ঠেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Work Stops, the Wage Runs",
+          "bn": "কাজ থামে, মজুরি থামে না"
+        },
+        "p": [
+          {
+            "en": "The next group in at-Tabari reads the exception as disconnected: the believers are not spared old age, but something is said about them inside it. Its reports turn on one idea, that the work stops and the wage does not. Ibn 'Abbas, through Dawud and 'Ikrimah, said: any man who used to do a righteous deed while he was strong and young, and then became unable to do it, the reward of that deed runs on for him until he dies. Nothing new is asked of the old man. What he once did is kept going on his behalf.",
+            "bn": "তাবারীর পরের দলটি ব্যতিক্রমকে বিচ্ছিন্ন ধরে। মুমিনরা বার্ধক্য থেকে রেহাই পায় না, তবে সেই বার্ধক্যের ভেতরেই তাদের সম্পর্কে আলাদা একটি কথা বলা হয়। এ দলের বর্ণনাগুলোর মূল কথা একটাই: কাজ থেমে যায়, মজুরি থামে না। দাউদ ও ইকরিমার সূত্রে ইবন আব্বাস (রাঃ) বলেছেন, যে লোক শক্তিমান যুবক থাকতে কোনো নেক আমল করত, তারপর তা করতে অক্ষম হয়ে পড়ল, মৃত্যু পর্যন্ত সেই আমলের সওয়াব তার জন্য চলতে থাকে। বৃদ্ধের কাছে নতুন কিছু চাওয়া হয় না। একসময় সে যা করত, সেটাই তার হয়ে চালু রাখা হয়।"
+          },
+          {
+            "en": "Ibrahim an-Nakha'i said the same, and at-Tabari brings it by four chains, all through Sufyan from Hammad. In one: when the believer reaches the most decrepit age, there is written for him like the best of what he used to do in his youth and health, and that is His saying, a reward uninterrupted. In Waki's chain: when he reaches an old age in which he is unable to work, what he used to do is written for him. Qatadah, through Ma'mar, said: whoever old age overtook while he was doing good has the like of his reward from when he did it.",
+            "bn": "ইবরাহীম নাখঈও একই কথা বলেছেন। তাবারী তা এনেছেন চারটি সনদে, সবগুলোই সুফইয়ান হয়ে হাম্মাদ থেকে। একটিতে আছে: মুমিন যখন চরম বার্ধক্যে পৌঁছে যায়, যৌবন ও সুস্থতায় সে যা করত তার সবচেয়ে ভালোটির মতো আমল তার জন্য লেখা হয়, আর এটাই আল্লাহর বাণী, তাদের জন্য আছে অবিচ্ছিন্ন প্রতিদান। ওয়াকী'র সনদে কথাটি আরও সোজা: বার্ধক্যে যখন সে কাজ করতে অক্ষম হয়ে পড়ে, তখন আগে যা করত তা তার জন্য লেখা হয়। মা'মারের সূত্রে কাতাদা এক বাক্যে বলেছেন: নেক আমল করতে থাকা অবস্থায় যাকে বার্ধক্য পেয়ে বসে, আমল করার দিনগুলোর মতো প্রতিদানই সে পায়।"
+          },
+          {
+            "en": "One word in Ibrahim's first wording deserves a second look: ka-ahsani, like the best. The measure written for the old man is not the weakest of his former work, nor some average of it, but the best of what he did while young and well. At-Tabari's own paraphrase, quoted in the article on 95:8, speaks of a reward like the one they had when strong; Ibrahim's wording names the best of it.",
+            "bn": "ইবরাহীমের প্রথম বর্ণনার একটি শব্দ আরেকবার দেখার মতো: কাআহসানি, সবচেয়ে ভালোটির মতো। বৃদ্ধের জন্য যে মাপে লেখা হয়, তা তার আগের আমলের সবচেয়ে দুর্বল অংশ নয়, কোনো গড় হিসাবও নয়। মাপটা হলো যৌবনে ও সুস্থ অবস্থায় সে যা করত তার সেরাটা। ৯৫:৮ আয়াতের প্রবন্ধে তাবারীর নিজের যে ব্যাখ্যা উদ্ধৃত হয়েছে, তাতে আছে শক্তিমান থাকার দিনের মতো প্রতিদানের কথা। ইবরাহীমের ভাষ্যে সেটার সেরা অংশের নাম এসেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Dotage Is Not Charged",
+          "bn": "অবুঝ বয়সের দায় নেই"
+        },
+        "p": [
+          {
+            "en": "A third group, at-Tabari says, gave the exception a further sense: their good deeds are written for them, and their bad deeds are passed over. Ibn 'Abbas, through Abu Razin, said: they are those whom old age has reached; they are not taken to task for a deed they did in their old age, when they are senile and do not understand. Al-Qurtubi gives the same from Ibn 'Abbas in a shorter form: their good deeds are written for them and their bad deeds wiped away, and these are the ones old age has overtaken.",
+            "bn": "তাবারী বলেন, আরেক দল ব্যতিক্রমের আরও একটি অর্থ করেছেন: তাদের নেকি লেখা হয়, আর গুনাহ মাফ করে দেওয়া হয়। আবু রাযীনের সূত্রে ইবন আব্বাস (রাঃ) বলেছেন, এরা তারাই যাদের বার্ধক্য পেয়ে বসেছে। বুড়ো হয়ে বোধবুদ্ধি হারানোর পর তারা যা করে, তার জন্য তাদের পাকড়াও করা হয় না। কুরতুবী ইবন আব্বাস (রাঃ) থেকে একই কথা আরও সংক্ষেপে এনেছেন: তাদের নেকি লেখা হয়, গুনাহ মুছে দেওয়া হয়, আর এরা হলো তারা যাদের বার্ধক্য ধরে ফেলেছে।"
+          },
+          {
+            "en": "A longer report from Ibn 'Abbas, on Muhammad ibn Sa'd's family chain, joins both. If a man obeyed Allah through all his youth, then grew old until his mind went, there is written for him the like of the righteous deeds of his youth, and he is not taken to task for anything he did in his old age and the loss of his mind, because he is a believer who obeyed Allah when young. Asked by Abu Raja', 'Ikrimah said: Allah pays him his reward, or his work, in full, and does not take him to task when he is returned to the most decrepit age.",
+            "bn": "মুহাম্মাদ ইবন সা'দের পারিবারিক সনদে ইবন আব্বাস (রাঃ) থেকে একটি দীর্ঘ বর্ণনা দুই দিককে একসঙ্গে বেঁধেছে। কেউ যদি গোটা যৌবন আল্লাহর আনুগত্যে কাটায়, তারপর বুড়ো হয়ে তার বুদ্ধি লোপ পায়, তবে যৌবনের নেক আমলের মতো আমল তার জন্য লেখা হয়। বার্ধক্যে ও বুদ্ধি হারানোর পর সে যা করে, তার কোনো কিছুর জন্য তাকে ধরা হয় না, কারণ সে মুমিন, যৌবনে আল্লাহর আনুগত্য করেছে। আবু রাজা ইকরিমাকে আয়াতটির কথা জিজ্ঞেস করলে তিনি বলেন: আল্লাহ তাকে তার প্রতিদান, অথবা তার আমল, পুরোপুরি দিয়ে দেন, আর চরম বার্ধক্যে ফিরিয়ে দেওয়া হলে তাকে পাকড়াও করেন না।"
+          },
+          {
+            "en": "Al-Baghawi relays, without a chain, that Ibn 'Abbas said these were people returned to decrepit old age in the time of the Prophet ﷺ, and that Allah sent down their excuse. No other commentary fetched for this verse gives that occasion, so it is mentioned here and nothing is built on it. What the reports with chains share is plain enough: a believer is not charged with what he did after he could no longer understand it.",
+            "bn": "বাগাভী কোনো সনদ ছাড়া ইবন আব্বাস (রাঃ)-এর এই কথা এনেছেন: নবী ﷺ-এর যুগে কিছু লোক চরম বার্ধক্যে পৌঁছেছিল, আর আল্লাহ তাদের ওজরের কথা নাযিল করেন। এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার আর কোনোটিতে এই প্রেক্ষাপট নেই। তাই এখানে শুধু তার উল্লেখ থাকল, এর ওপর কিছু দাঁড় করানো হলো না। সনদসহ বর্ণনাগুলোর মিলটা অবশ্য স্পষ্ট: বোঝার ক্ষমতা হারানোর পর মুমিন যা করে, তার দায় তার ওপর চাপানো হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sealed on the Best Deed",
+          "bn": "সেরা আমলে শেষ হওয়া"
+        },
+        "p": [
+          {
+            "en": "'Ikrimah, in at-Tabari's chain through al-Hakam, moves the weight from the length of a life to its close: the very old man, his old age did not harm him if Allah sealed it for him with the best of what he used to do. Al-Baghawi gives the same saying from 'Ikrimah. The decline of the last years, on this report, does not undo what came before, so long as the record ends on good.",
+            "bn": "হাকামের সূত্রে তাবারী ইকরিমার যে কথা এনেছেন, তাতে ভার সরে যায় জীবনের দৈর্ঘ্য থেকে তার সমাপ্তির দিকে: অতি বৃদ্ধ লোকটির বার্ধক্য তার কোনো ক্ষতি করেনি, যদি আল্লাহ তার শেষটা করে দেন সে যা করত তার সেরা আমল দিয়ে। বাগাভীও ইকরিমা থেকে একই কথা এনেছেন। এ বর্ণনা অনুযায়ী শেষ বছরগুলোর ক্ষয় আগের অর্জন মুছে দেয় না, যদি আমলনামার শেষটা ভালোর ওপর হয়।"
+          },
+          {
+            "en": "Another report from 'Ikrimah, through 'Asim al-Ahwal, pulls the other way. Whoever reads the Qur'an, he said, is not returned to the most decrepit age; he recited 95:4 to 95:6 and added that it is not reached until a man knows nothing after having known. Al-Qurtubi relays, with it was said, that one who had knowledge and acted on it does not fall into dotage. Reports in the sections above assume believers do reach that age, and Ibn Kathir's objection along the same line is in the article on 95:4. Both are kept, without a verdict.",
+            "bn": "আসিম আহওয়ালের সূত্রে ইকরিমার আরেকটি বর্ণনা অন্য দিকে টানে। তিনি বলেছেন, যে কুরআন পড়ে, তাকে চরম বার্ধক্যে ফিরিয়ে দেওয়া হয় না। তারপর তিনি ৯৫:৪ থেকে ৯৫:৬ পর্যন্ত পড়ে বলেন, সে বয়স আসে তখনই, যখন জানার পর মানুষ আর কিছুই জানে না। কুরতুবী 'বলা হয়েছে' বলে এনেছেন: যে জ্ঞান রাখত ও সে অনুযায়ী আমল করত, সে বুদ্ধিভ্রষ্ট হয় না। ওপরের অংশগুলোর বর্ণনা ধরে নেয় যে মুমিনও সে বয়সে পৌঁছায়। একই সুরে ইবন কাসীরের আপত্তি আছে ৯৫:৪ আয়াতের প্রবন্ধে। দুটি মতই এখানে রাখা হলো, কোনো রায় ছাড়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ill or Travelling, Still Written",
+          "bn": "অসুখে বা সফরে, তবুও লেখা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi sets beside these reports a saying he introduces only with in a hadith: when the servant travels or falls ill, Allah writes for him the like of what he used to do while resident and healthy. Al-Bukhari records it (2996) from Abu Musa, and its wording is quoted in the article on 4:95. In al-Bukhari's report, Abu Burda cites it to Yazid ibn Abi Kabsha, who kept fasting on their journey, saying he had heard it from Abu Musa several times. It is a general narration, not attached to this verse; al-Qurtubi brings it as a parallel.",
+            "bn": "এই বর্ণনাগুলোর পাশে কুরতুবী একটি কথা রাখেন, যার ভূমিকায় তিনি শুধু বলেন 'এক হাদীসে': বান্দা যখন সফর করে বা অসুস্থ হয়, ঘরে থাকা ও সুস্থ অবস্থায় সে যা করত, আল্লাহ তার জন্য তেমনই লেখেন। বুখারী (২৯৯৬) এটি আবু মূসা (রাঃ) থেকে এনেছেন, আর এর শব্দ ৪:৯৫ আয়াতের প্রবন্ধে উদ্ধৃত আছে। বুখারীর বর্ণনায় আবু বুরদা কথাটি শোনান ইয়াযীদ ইবন আবী কাবশাকে, যিনি তাঁদের সফরে রোজা রেখে যাচ্ছিলেন। আবু বুরদা বলেন, আবু মূসা (রাঃ)-কে তিনি বহুবার এ কথা বলতে শুনেছেন। হাদীসটি সাধারণ, এ আয়াতের সঙ্গে যুক্ত নয়। কুরতুবী একে এনেছেন সমান্তরাল উদাহরণ হিসেবে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an draws the same line: in senility, when the believer can no longer do righteous deeds, the good he did in health is recorded for him, and it names al-Bukhari's report on the traveller and the sick. It also relays a version about the recording angels, attributed to Anas and to al-Baghawi's Sharh as-Sunnah, which was not confirmed here and is only mentioned. The commentators reason from the short interruption to the long one: a fever or a journey ends, old age does not, and the record is kept running through both.",
+            "bn": "মাআরিফুল কুরআনও একই রেখা টানে: বার্ধক্যে মুমিন যখন আর নেক আমল করতে পারে না, সুস্থ অবস্থায় করা আমল তার আমলনামায় লেখা হয়। সেখানে মুসাফির ও অসুস্থ ব্যক্তি নিয়ে বুখারীর বর্ণনারও উল্লেখ আছে। আমল লেখক ফেরেশতাদের নিয়ে একটি ভিন্ন বর্ণনাও এতে আছে, যা আনাস (রাঃ) ও বাগাভীর শারহুস সুন্নাহর নামে দেওয়া। তা এখানে যাচাই করা যায়নি, তাই শুধু উল্লেখ করা হলো। তাফসীরকারেরা ছোট বিরতি থেকে বড় বিরতির দিকে যুক্তি টানেন। জ্বর সেরে যায়, সফর শেষ হয়, বার্ধক্য শেষ হয় না। তবু সব ক্ষেত্রেই আমলনামা চালু থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Undiminished, Uncounted, Unbroken",
+          "bn": "কমতি নেই, হিসাব নেই, ছেদ নেই"
+        },
+        "p": [
+          {
+            "en": "Then the closing phrase, ajrun ghayru mamnun, where at-Tabari again records a disagreement. Ibn 'Abbas, through 'Ali ibn Abi Talha, said ghayru manqus: not diminished. Mujahid, by three chains, and Ibrahim said ghayru mahsub: not counted, not reckoned up. A third gloss at-Tabari gives only with it has been said: ghayru maqtu', not cut off. Three words, then, for one: a reward nothing is taken from, a reward no one tallies, and a reward that does not stop.",
+            "bn": "এরপর শেষ অংশ, আজরুন গাইরু মামনূন। এখানেও তাবারী মতভেদ লিখে রেখেছেন। আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) বলেছেন গাইরু মানকূস: যা কমানো হয় না। মুজাহিদ তিনটি সনদে, আর ইবরাহীমও বলেছেন গাইরু মাহসূব: যা গোনা হয় না, হিসাব কষা হয় না। তৃতীয় অর্থটি তাবারী আনেন শুধু 'বলা হয়েছে' বলে: গাইরু মাকতূ', যা ছিন্ন হয় না। তাহলে একটি শব্দের তিনটি ব্যাখ্যা: এমন প্রতিদান, যা থেকে কিছু কাটা হয় না; যার হিসাব কেউ গোনে না; আর যা কখনো থামে না।"
+          },
+          {
+            "en": "The third is the one the other commentators adopt, and Ibn Kathir's and the Muyassar's forms of it are given in the article on 95:4. As-Sa'di says not cut off, and so does al-Baghawi, who gives a reason tied to the old-age reading: because there is written for him the like of the good he used to do. Ad-Dahhak, in both al-Qurtubi and al-Baghawi, adds a sense of his own: ajrun bi-ghayri 'amal, a reward without work. Al-Baghawi places it straight after his account of the old man whose deeds have stopped.",
+            "bn": "অন্য তাফসীরকারেরা তৃতীয় অর্থটিই নিয়েছেন। ইবন কাসীর ও মুয়াসসার কীভাবে বলেছেন, তা ৯৫:৪ আয়াতের প্রবন্ধে আছে। সা'দী বলেন, ছিন্ন হয় না। বাগাভীও তাই বলেন, আর কারণটা দেন বার্ধক্যের ব্যাখ্যার সঙ্গে মিলিয়ে: কেননা আগে সে যে নেক কাজ করত, তার মতোই তার জন্য লেখা হয়। কুরতুবী ও বাগাভী দুজনেই দাহহাকের একটি নিজস্ব ব্যাখ্যা এনেছেন: আজরুন বিগাইরি আমাল, আমল ছাড়াই প্রতিদান। বাগাভী কথাটি রেখেছেন ঠিক সেই বৃদ্ধের আলোচনার পরেই, যার আমল থেমে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Weakened Thing, a Poet's Line",
+          "bn": "দুর্বল জিনিস, কবির পঙক্তি"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's own choice is the first: not diminished, just as it was for him in the days of his health and youth. He argues from the language. Mamnun, he holds, comes from the Arabs' word manin, said of a thing when it has grown weak. He adds a line of poetry praising a tribe's generosity: ma fi 'ata'ihimu mannun wa la saraf, in their giving there is no mann and no saraf. He explains it as no lessening and no fault. A reward ghayru mamnun is then one from which nothing has been docked.",
+            "bn": "তাবারী নিজে প্রথম অর্থটি বেছে নিয়েছেন: কমানো হয় না, সুস্থতা ও যৌবনের দিনে যেমন ছিল, তেমনই থাকে। তাঁর যুক্তি ভাষা থেকে। তাঁর মতে মামনূন এসেছে আরবদের 'মানীন' শব্দ থেকে, যা বলা হয় কোনো কিছু দুর্বল হয়ে পড়লে। এরপর তিনি এক গোত্রের দানশীলতার প্রশংসায় লেখা একটি পঙক্তি আনেন: মা ফী আতাইহিমু মান্নুন ওয়া লা সারাফ, তাদের দানে কোনো মান্ন নেই, কোনো সারাফও নেই। তাঁর ব্যাখ্যায় এর মানে, তাতে কোনো ঘাটতি নেই, কোনো ত্রুটিও নেই। তাহলে গাইরু মামনূন প্রতিদান হলো সেটি, যা থেকে কিছুই কেটে রাখা হয়নি।"
+          },
+          {
+            "en": "As-Sa'di opens his comment with a word from the same root: illa man manna Allahu 'alayhi, except the one on whom Allah has bestowed the favour of faith, righteous deeds and noble character. In his sentence the favour is Allah's and comes first. Then he describes the reward: not cut off, but pleasures abundant, joys in succession and blessings multiplying, in an eternity that does not pass and a bliss that does not change, its fruit lasting, and its shade, the last words taken from 13:35.",
+            "bn": "সা'দী তাঁর ব্যাখ্যা শুরু করেন একই ধাতুর একটি শব্দ দিয়ে: ইল্লা মান মান্নাল্লাহু আলাইহি, তবে সে, যাকে আল্লাহ ঈমান, নেক আমল আর উঁচু চরিত্রের অনুগ্রহ দিয়েছেন। তাঁর বাক্যে অনুগ্রহ আল্লাহর, আর সেটা আসে সবার আগে। এরপর তিনি প্রতিদানের বর্ণনা দেন: তা ছিন্ন হয় না, বরং থাকে অঢেল স্বাদ, একের পর এক আনন্দ আর বেড়েই চলা নিয়ামত। এমন অনন্তকালে, যা ফুরায় না। এমন সুখে, যা বদলায় না। তার ফল চিরস্থায়ী, তার ছায়াও। শেষ কথাগুলো ১৩:৩৫ আয়াত থেকে নেওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Frail but Never Useless",
+          "bn": "দুর্বল, তবু অকেজো নয়"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an draws the conclusion for the living: even after reaching old age, a believer never becomes useless. It notes that the verse speaks of a reward rather than naming Paradise, which could signify that the reward begins in this world. In their old age, it says, Allah gathers around such people sincere companions who benefit from them until the last moment of their lives. The righteous in frailty remain productive, where the old and the sick are generally thought to be of no further use.",
+            "bn": "মাআরিফুল কুরআন জীবিতদের জন্য সিদ্ধান্তটা টানে: বার্ধক্যে পৌঁছানোর পরও মুমিন কখনো অকেজো হয়ে যায় না। সেখানে বলা হয়েছে, আয়াতটি জান্নাতের নাম না নিয়ে প্রতিদানের কথা বলেছে। এর অর্থ হতে পারে, প্রতিদান শুরু হয় এই দুনিয়াতেই। বার্ধক্যে আল্লাহ এমন মানুষদের চারপাশে আন্তরিক সঙ্গী জড়ো করে দেন, যারা জীবনের শেষ মুহূর্ত পর্যন্ত তাঁদের কাছ থেকে উপকার পায়। সাধারণত বৃদ্ধ ও অসুস্থ মানুষকে আর কোনো কাজের মনে করা হয় না। অথচ দুর্বল অবস্থাতেও নেককার মানুষেরা ফল দিয়ে যান।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes two outcomes, those returned to the lowest of the low and those excepted, and names no living person in either. It licenses nothing against any living person or community. The reports gathered here also rule out one misuse in particular: treating an aged or confused believer as finished, or their condition as a sign against them. On the old-age reading, such a person is the very one the exception protects. On the Fire reading, the verse speaks of where a life ends, and that judgement is Allah's, not ours.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি দুটি পরিণতির বর্ণনা দেয়: যাদের হীনতম স্তরে ফিরিয়ে দেওয়া হয়, আর যারা ব্যতিক্রম। কোনো দলেই কোনো জীবিত মানুষের নাম নেই। কোনো জীবিত ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। এখানে জড়ো করা বর্ণনাগুলো বিশেষ করে একটি অপব্যবহার নাকচ করে: কোনো বৃদ্ধ বা দিশেহারা মুমিনকে শেষ হয়ে যাওয়া মানুষ ভাবা, কিংবা তাঁর অবস্থাকে তাঁর বিরুদ্ধে প্রমাণ বানানো। বার্ধক্যের ব্যাখ্যায় এমন মানুষই সেই ব্যতিক্রমের আশ্রয়ে আছেন। জাহান্নামের ব্যাখ্যায় আয়াতটি বলছে জীবনের শেষ গন্তব্যের কথা, আর সে ফয়সালা আল্লাহর, আমাদের নয়।"
+          }
+        ]
+      }
+    ]
+  },
   "95:8": {
     "sections": [
       {

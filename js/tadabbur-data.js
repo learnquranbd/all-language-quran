@@ -58253,6 +58253,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "On the Night of Decree the angels descend by their Lord's leave with what He has decreed; let them find you among those who pray and remember Him.",
     "lessonBn": "কদরের রাতে ফেরেশতারা তাদের রবের অনুমতিতে তাঁর স্থির করা বিষয় নিয়ে নামে। তারা যেন আপনাকে নামাজ ও জিকিরে মগ্নদের মাঝেই পায়।"
+  },
+  "95:6": {
+    "reflectionEn": "The surah has just described a fall: made in the finest shaping, then returned to the lowest of the low. Then one word turns the sentence: except. Except those who believe and do righteous deeds, for theirs is a reward that is not cut off. Some early readers heard the fall as the Fire; others heard it as old age, when strength fails and the mind goes. On that second reading the exception is a kindness. A believer who did good while strong keeps receiving its reward when he no longer can. So the question is not how long my strength will last. It is what I am building with it now that could keep running for me after it has gone.",
+    "reflectionBn": "সূরাটি এইমাত্র এক পতনের কথা বলেছে। মানুষকে গড়া হয়েছিল সবচেয়ে সুন্দর গড়নে, তারপর তাকে ফিরিয়ে দেওয়া হয় হীনদের হীনতম স্তরে। এরপর একটি শব্দ বাক্যের মোড় ঘুরিয়ে দেয়: তবে। তবে যারা ঈমান আনে ও নেক আমল করে, তাদের জন্য আছে এমন প্রতিদান, যা কখনো ছিন্ন হয় না। আগের যুগের কেউ কেউ সেই পতনকে জাহান্নাম বুঝেছেন। অন্যরা বুঝেছেন বার্ধক্য, যখন শক্তি ফুরিয়ে যায় আর বুদ্ধিও চলে যায়। দ্বিতীয় অর্থে এই ব্যতিক্রম এক দয়া। যে মুমিন সক্ষম থাকতে ভালো কাজ করেছে, অক্ষম হয়ে পড়ার পরও তার সওয়াব চলতে থাকে। তাই প্রশ্নটা এ নয় যে আমার শক্তি কতদিন থাকবে। প্রশ্ন হলো, সেই শক্তি দিয়ে এখন আমি কী গড়ছি, যা শক্তি চলে যাওয়ার পরও আমার জন্য চালু থাকবে।",
+    "pointsEn": [
+      "What good do I do now, while I am able, that I would want written for me in the years when I can no longer do it?",
+      "Is there an elderly or ailing person near me whom I have quietly written off as useless, though their record may still be growing?",
+      "Does my faith show itself in deeds, or have I let believing stand in for doing?",
+      "If my life were sealed today, on which of my deeds would it be sealed?",
+      "When I lose a strength I once had, do I despair of it, or remember that the reward of what I used to do need not stop?"
+    ],
+    "pointsBn": [
+      "সক্ষম থাকতে এখন আমি কোন ভালো কাজ করছি, যা আমি চাইব অক্ষম হয়ে পড়ার বছরগুলোতেও আমার আমলনামায় লেখা হতে থাকুক?",
+      "আমার আশপাশে কি কোনো বৃদ্ধ বা অসুস্থ মানুষ আছেন, যাঁকে আমি মনে মনে অকেজো বলে বাদ দিয়ে ফেলেছি, অথচ তাঁর আমলনামা হয়তো এখনো ভরে উঠছে?",
+      "আমার ঈমান কি আমলে ধরা দেয়, নাকি বিশ্বাস করাকেই আমি কাজ করার বদলি বানিয়ে নিয়েছি?",
+      "আজই যদি আমার জীবনের সমাপ্তি হয়, কোন আমলের ওপর তা শেষ হবে?",
+      "একসময় যে শক্তি ছিল তা হারালে আমি কি হতাশ হয়ে পড়ি, নাকি মনে রাখি যে আগে যা করতাম তার সওয়াব থেমে যাওয়ার কথা নয়?"
+    ],
+    "lessonEn": "Spend your strength on righteous deeds while you have it, for the believer's reward is not cut off when that strength fails.",
+    "lessonBn": "শক্তি থাকতে তা নেক আমলে খরচ করুন, কারণ সেই শক্তি ফুরিয়ে গেলেও মুমিনের প্রতিদান ছিন্ন হয় না।"
   }
 };
 
