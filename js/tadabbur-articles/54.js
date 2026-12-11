@@ -1351,6 +1351,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "54:20": {
+    "sections": [
+      {
+        "h": {
+          "en": "What the Wind Did Next",
+          "bn": "বাতাস তারপর যা করল"
+        },
+        "p": [
+          {
+            "en": "Tanzi'u an-nasa ka-annahum a'jazu nakhlin munqa'ir: it plucks people out as though they were the trunks of palm trees torn up by the root. The verse is six Arabic words, and it is the second of the two verses Surah al-Qamar gives to the wind that struck 'Ad. In 54:18 'Ad deny, and the question is asked: how were My punishment and My warnings? In 54:19 the wind is sent, a sarsar wind on a day of lasting ill. This verse shows what that wind did, and 54:21 asks the same question again.",
+            "bn": "তানযিউন নাসা কাআন্নাহুম আ'জাযু নাখলিন মুনকা'ইর: তা মানুষকে উপড়ে নিচ্ছিল, যেন তারা শিকড়সুদ্ধ উপড়ানো খেজুরগাছের কাণ্ড। আয়াতটি আরবিতে ছয়টি শব্দের। ‘আদ জাতিকে যে বাতাস আঘাত করেছিল, সূরা আল-কামার তার জন্য দুটি আয়াত রেখেছে, এটি তার দ্বিতীয়টি। ৫৪:১৮ আয়াতে ‘আদ অস্বীকার করে, আর প্রশ্ন ওঠে: কেমন ছিল আমার শাস্তি আর আমার সতর্কবাণী? ৫৪:১৯ আয়াতে বাতাস পাঠানো হয়, এক অবিরাম অশুভ দিনে সারসার বাতাস। এই আয়াত দেখায় সেই বাতাস কী করল। তারপর ৫৪:২১ আয়াতে একই প্রশ্ন আবার ফিরে আসে।"
+          },
+          {
+            "en": "The article on 54:19 treats the names given to the wind, and the one on 54:22 treats the refrain that closes the account; neither is retold here. This verse turns on one verb and one image. Al-Qurtubi places tanzi'u grammatically as a description of the wind, so the sentence runs straight on from the verse before: a wind, on such a day, plucking people out. The verse never says in so many words that they died. It gives the picture and leaves the listener to see what the picture means.",
+            "bn": "বাতাসের নামগুলো নিয়ে আলোচনা আছে ৫৪:১৯ আয়াতের প্রবন্ধে, আর বিবরণ শেষ করা ধুয়াটি নিয়ে ৫৪:২২ আয়াতের প্রবন্ধে। সেসব কথা এখানে আবার বলা হবে না। এই আয়াতের কেন্দ্রে একটি ক্রিয়া আর একটি ছবি। কুরতুবী ব্যাকরণের দিক থেকে তানযিউ শব্দটিকে বাতাসের বিশেষণ ধরেছেন। ফলে বাক্যটি আগের আয়াত থেকে সোজা চলে আসে: এমন দিনে এক বাতাস, যা মানুষকে উপড়ে নিচ্ছিল। তারা যে মারা গেল, আয়াতটি তা স্পষ্ট ভাষায় বলে না। ছবিটা সামনে রাখে, আর তার অর্থ বুঝে নেওয়ার ভার দেয় শ্রোতার উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Torn From Where They Stood",
+          "bn": "দাঁড়ানোর জায়গা থেকে উপড়ে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari glosses the verb with taqtali'u: it tears the people out, then throws them down on their heads, so that their necks are broken and their heads part from their bodies. Al-Baghawi's gloss is nearly the same: it pulls them up, then throws them on their heads and crushes their necks. Al-Muyassar has the wind tear people from their places on the earth and cast them on their heads. As-Sa'di names the cause: it was the wind's severity that lifted them into the air of the sky and then drove them against the ground.",
+            "bn": "তাবারী ক্রিয়াটির ব্যাখ্যা দেন তাকতালিউ দিয়ে: বাতাস মানুষকে উপড়ে তোলে, তারপর মাথার উপর আছড়ে ফেলে। তাতে তাদের ঘাড় ভেঙে যায়, মাথা দেহ থেকে আলাদা হয়ে পড়ে। বাগাভীর ব্যাখ্যাও প্রায় একই: বাতাস তাদের তুলে নেয়, তারপর মাথার উপর ফেলে ঘাড় চূর্ণ করে দেয়। মুয়াসসার বলে, বাতাস মানুষকে মাটির উপর তাদের জায়গা থেকে উপড়ে মাথার উপর ছুড়ে ফেলেছিল। সা'দী কারণটাও বলে দেন: বাতাসের প্রচণ্ডতাই তাদের আকাশের শূন্যে তুলে নিয়েছিল, তারপর মাটিতে আছড়ে ফেলে ধ্বংস করেছিল।"
+          },
+          {
+            "en": "From where were they pulled? Al-Qurtubi's own gloss is simply from their places, and he then lists other answers, each introduced with it is said. One: the wind tore them from beneath their feet as a palm is torn from its root. Another: it pulled people out of their houses. A third: they had dug pits and gone down into them, and the wind dragged them out and broke them. He adds, again as something narrated, that seven of them dug pits and stood in them to hold back the wind.",
+            "bn": "তাদের কোথা থেকে টেনে তোলা হয়েছিল? কুরতুবীর নিজের ব্যাখ্যা সংক্ষিপ্ত: তাদের জায়গা থেকে। তারপর তিনি 'বলা হয়' কথাটি দিয়ে আরও কয়েকটি উত্তর তুলে ধরেন। একটি মতে, খেজুরগাছ যেভাবে শিকড় থেকে উপড়ে আসে, বাতাস তাদের পায়ের তলা থেকে সেভাবে উপড়ে নিয়েছিল। আরেক মতে, বাতাস মানুষকে ঘরের ভেতর থেকে টেনে বের করেছিল। তৃতীয় মতে, তারা গর্ত খুঁড়ে তার ভেতরে নেমে গিয়েছিল, আর বাতাস তাদের সেখান থেকে টেনে বের করে ভেঙেচুরে ফেলেছিল। বর্ণিত আছে বলে তিনি আরও জানান, তাদের সাতজন গর্ত খুঁড়ে তাতে দাঁড়িয়েছিল বাতাস ঠেকাতে।"
+          },
+          {
+            "en": "Two further lines touch the same question. Al-Baghawi adds one with the words it is narrated and no source. Al-Qurtubi gives a similar line raised to the Prophet ﷺ through Muhammad ibn Ka'b from his father, naming no collection and giving no grading. Both are left as mentions, and nothing here is built on them. What the fetched commentaries share is plainer than any of these details: the wind took hold of people wherever they were, lifted them, and did not leave them standing.",
+            "bn": "একই প্রশ্নে আরও দুটি বর্ণনা আছে। বাগাভী একটি এনেছেন 'বর্ণিত আছে' বলে, কোনো সূত্র ছাড়া। কুরতুবী প্রায় একই রকম একটি কথা এনেছেন, যা মুহাম্মাদ ইবন কা'ব তাঁর পিতার সূত্রে নবী ﷺ পর্যন্ত পৌঁছিয়েছেন। কোনো হাদীসগ্রন্থের নাম নেই, মানও উল্লেখ নেই। দুটিই এখানে শুধু উল্লেখ হিসেবে থাকল, এগুলোর উপর কিছু দাঁড় করানো হয়নি। খুঁটিনাটি যা-ই হোক, তাফসীরগুলো যে কথায় একমত তা আরও সহজ: মানুষ যেখানেই ছিল, বাতাস সেখানেই তাদের ধরে ফেলল, তুলে নিল, আর দাঁড়িয়ে থাকতে দিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bodies Left Without Heads",
+          "bn": "মাথাহীন দেহ, পড়ে থাকা"
+        },
+        "p": [
+          {
+            "en": "The first picture is the most widely given. Al-Qurtubi reports Mujahid: the wind tore them from the ground and threw them on their heads, so that their necks snapped and their heads parted from their bodies. Ibn Kathir describes the same end, a body left without a head, and draws the simile from it; his account is set out in the article on 54:22. Al-Muyassar gives the same sequence and ends with the comparison: the wind left them like palm trees torn out from their root.",
+            "bn": "প্রথম ছবিটিই সবচেয়ে বেশি জনের বর্ণনায় আছে। কুরতুবী মুজাহিদের কথা আনেন: বাতাস তাদের মাটি থেকে উপড়ে মাথার উপর আছড়ে ফেলত, তাতে ঘাড় ভেঙে যেত আর মাথা দেহ থেকে আলাদা হয়ে যেত। ইবন কাসীরও একই পরিণতির কথা বলেন, মাথা ছাড়া একটি দেহ পড়ে থাকে, আর এখান থেকেই তিনি উপমাটি বোঝান। তাঁর বর্ণনা ৫৪:২২ আয়াতের প্রবন্ধে বিস্তারিত আছে। মুয়াসসারও একই ধারায় বলে, আর শেষ করে উপমা দিয়ে: বাতাস তাদের ফেলে রাখল গোড়া থেকে উপড়ানো খেজুরগাছের মতো।"
+          },
+          {
+            "en": "Al-Baghawi explains why the verse chose the word a'jaz. The a'jaz of palms, he says, are their lower trunks whose branches have been cut away, and the verse uses it because the wind severed their heads from their bodies and left the bodies without heads. At-Tabari gives the same reason under it is said, then cites Mujahid through Hilal ibn Khabbab: their heads fell like tents, and their necks were parted. At-Tabari notes that he is unsure which of two near-identical verbs the report used for the necks.",
+            "bn": "আয়াতটি কেন আ'জায শব্দটি বেছে নিল, বাগাভী তা ব্যাখ্যা করেন। তাঁর কথায়, খেজুরগাছের আ'জায হলো নিচের কাণ্ড, যার ডালপালা কেটে ফেলা হয়েছে। আয়াতে এ শব্দ এসেছে কারণ বাতাস তাদের মাথা দেহ থেকে বিচ্ছিন্ন করে দিয়েছিল, দেহগুলো পড়ে ছিল মাথা ছাড়া। তাবারী 'বলা হয়' বলে একই কারণ উল্লেখ করেন, তারপর হিলাল ইবন খাব্বাবের সূত্রে মুজাহিদের কথা আনেন: তাদের মাথাগুলো তাঁবুর মতো খসে পড়েছিল, আর ঘাড়গুলো আলাদা হয়ে গিয়েছিল। ঘাড়ের বেলায় বর্ণনাটি প্রায় একই রকম দুটি ক্রিয়ার কোনটি ব্যবহার করেছিল, তা নিয়ে তাবারী নিজের সংশয়ের কথা লিখে রেখেছেন।"
+          },
+          {
+            "en": "Ibn 'Abbas, in at-Tabari's chain through Muhammad ibn Sa'd and his family, puts it differently: these are 'Ad when the wind threw them down, as though they were fuluq nakhl, split palm trunks. His word dwells on wood broken open rather than on a missing head. At-Tabari sets these reports side by side without choosing between them, and so does this article. Each describes the same felled people, and each leaves the reader looking at a field of trunks where a crowd had stood.",
+            "bn": "তাবারীর বর্ণনায় মুহাম্মাদ ইবন সা'দ ও তাঁর পরিবারের সূত্রে ইবন আব্বাস (রাঃ) কথাটা বলেন অন্যভাবে: এরা ‘আদ, বাতাস যখন তাদের আছড়ে ফেলেছিল, তখন তারা যেন ফুলুক নাখল, চিরে যাওয়া খেজুরকাণ্ড। তাঁর শব্দে জোর পড়েছে ফেটে যাওয়া কাঠের উপর, মাথা না থাকার উপর নয়। তাবারী এই বর্ণনাগুলো পাশাপাশি রেখেছেন, কোনোটিকে বেছে নেননি। এই প্রবন্ধও বেছে নেবে না। প্রতিটিতেই একই ভূপাতিত জাতির ছবি। আর প্রতিটিই পাঠককে দাঁড় করিয়ে দেয় এমন এক মাঠের সামনে, যেখানে একদিন মানুষের ভিড় ছিল, আজ শুধু পড়ে আছে কাণ্ড।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pits, Sockets and Hollow Trunks",
+          "bn": "গর্ত, গোড়া আর ফাঁপা কাণ্ড"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records other ways of reading the likeness, each under it is said. On one, what is compared is not the people at all but the pits they had dug: the wind pulled them out and broke them, and the pits remained like the root-holes of palms whose trees had perished, their places left hollowed out, munqa'ira. He states it directly: the simile, it is said, refers to the pits they were in. On another, the wind tore them from beneath their feet as a palm is uprooted from its base.",
+            "bn": "কুরতুবী উপমাটি পড়ার আরও কয়েকটি ধরন তুলে ধরেন, প্রতিটি 'বলা হয়' দিয়ে। একটি মতে, তুলনা মানুষের সঙ্গে নয়, তাদের খোঁড়া গর্তগুলোর সঙ্গে। বাতাস তাদের টেনে বের করে ভেঙে ফেলেছিল, আর গর্তগুলো পড়ে ছিল সেই খেজুরগাছের গোড়ার গহ্বরের মতো, যার গাছ শেষ হয়ে গেছে। জায়গাগুলো রয়ে গিয়েছিল ফাঁপা হয়ে, মুনকা'ইরা। তিনি স্পষ্ট করেই বলেন: বলা হয়, উপমাটি সেই গর্তগুলোর, যার ভেতরে তারা ছিল। আরেক মতে, খেজুরগাছ যেমন গোড়া থেকে উপড়ে আসে, বাতাস তাদের তেমনি পায়ের তলা থেকে উপড়ে নিয়েছিল।"
+          },
+          {
+            "en": "Al-Qurtubi also notes that 'Ad were described as tall in stature, so they were likened to palms that had toppled onto their faces. As-Sa'di reads the image as their corpses after death: like the trunks of hollow palms that the wind has struck and brought down to the ground. His word for hollow, khawi, matches the adjective that 69:7 uses for the same people. Four pictures, then: headless bodies, split trunks, emptied pits, fallen hollow trees. Most commentaries give one or two of them; this article sets all four side by side and chooses none.",
+            "bn": "কুরতুবী আরও উল্লেখ করেন, ‘আদ জাতির বর্ণনা আছে দীর্ঘদেহী বলে, তাই তাদের তুলনা করা হয়েছে মুখ থুবড়ে পড়া খেজুরগাছের সঙ্গে। সা'দী ছবিটি পড়েন মৃত্যুর পর তাদের লাশ হিসেবে: যেন ফাঁপা খেজুরগাছের কাণ্ড, বাতাসের আঘাতে যা মাটিতে লুটিয়ে পড়েছে। ফাঁপা বোঝাতে তাঁর শব্দ খাভী, আর ৬৯:৭ আয়াত এই জাতিকেই যে বিশেষণে বর্ণনা করে, এটি সেই শব্দ। তাহলে ছবি চারটি: মাথাহীন দেহ, চিরে যাওয়া কাণ্ড, খালি গর্ত, আর ভূপাতিত ফাঁপা গাছ। বেশির ভাগ তাফসীর এর একটি বা দুটি এনেছে। এই প্রবন্ধ চারটিকেই পাশাপাশি রাখল, কোনোটিকে বেছে নিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Roots, Haunches, a Reached Bottom",
+          "bn": "গোড়া, পশ্চাদ্ভাগ, তলদেশ"
+        },
+        "p": [
+          {
+            "en": "A'jaz is a plural; al-Baghawi gives its singular as 'ajuz, on the pattern of 'adud and a'dad. He then records two glosses that do not quite agree. Ibn 'Abbas says the a'jaz of palms are their usul, their roots or bases; ad-Dahhak says they are their awrak, their haunches. Al-Qurtubi defines 'ajuz as the hind part of anything. Taken together, the word names the lower end of the palm, what remains when the crown is gone, and the two glosses differ over which part of that lower end is meant.",
+            "bn": "আ'জায বহুবচন। বাগাভী এর একবচন বলেন 'আজুয, যেমন 'আদুদ থেকে আ'দাদ। তারপর তিনি দুটি ব্যাখ্যা আনেন, যা পুরোপুরি মেলে না। ইবন আব্বাস (রাঃ) বলেন, খেজুরগাছের আ'জায মানে তার উসূল, অর্থাৎ গোড়া বা মূল। দাহহাক বলেন, এর অর্থ আওরাক, গাছের পশ্চাদ্ভাগ। কুরতুবী 'আজুযের সংজ্ঞা দেন যেকোনো জিনিসের পেছনের অংশ। সব মিলিয়ে শব্দটি বোঝায় খেজুরগাছের নিচের দিক, মাথা চলে গেলে যা থেকে যায়। দুই ব্যাখ্যার মতভেদ শুধু এ নিয়ে, সেই নিচের দিকের ঠিক কোন অংশ উদ্দেশ্য।"
+          },
+          {
+            "en": "Munqa'ir, al-Qurtubi says, is what has been torn out from its root: qa'artu ash-shajara, I pulled the tree out from its base, and it came out, inqa'arat. He then quotes al-Kisa'i on the same root: qa'artu al-bi'r means I went down the well until I reached its bottom, and the same is said of a vessel drunk to the bottom. Al-Baghawi glosses munqa'ir as cut off from its place and fallen to the ground. Set side by side, which al-Qurtubi does not comment on, the uses suggest an uprooting that reaches the very bottom.",
+            "bn": "কুরতুবী বলেন, মুনকা'ইর হলো যা গোড়া থেকে উপড়ে এসেছে: কা'আরতুশ শাজারা, আমি গাছটিকে গোড়া থেকে উপড়ে ফেললাম, ফলে তা উপড়ে এল, ইনকা'আরাত। তারপর তিনি একই ধাতু নিয়ে কিসাঈর কথা আনেন: কা'আরতুল বি'র মানে কূপে নামতে নামতে তার তলায় পৌঁছে গেলাম। পাত্রের পানি তলা পর্যন্ত পান করে ফেললেও একই কথা বলা হয়। বাগাভী মুনকা'ইরের অর্থ বলেন, নিজের জায়গা থেকে বিচ্ছিন্ন হয়ে মাটিতে পড়ে থাকা। প্রয়োগগুলো পাশাপাশি রাখলে মনে হয়, এ উপড়ানো একেবারে তলা পর্যন্ত পৌঁছায়। কুরতুবী নিজে অবশ্য এ নিয়ে কোনো মন্তব্য করেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Unspoken Verb, Two Genders",
+          "bn": "উহ্য ক্রিয়া, দুই লিঙ্গ"
+        },
+        "p": [
+          {
+            "en": "The grammar of the likeness is read two ways. At-Tabari says the sentence has a word left out: the meaning is that the wind plucks them and then leaves them as though they were palm trunks, and fa-yatrukuhum, and it leaves them, is dropped because the context makes it plain. Al-Qurtubi relays this and adds that on at-Tabari's reading the particle ka sits in the accusative through the omitted verb. He then gives az-Zajjaj's view: the ka is circumstantial, so the sense is that it plucks people while they resemble palm trunks.",
+            "bn": "উপমাটির ব্যাকরণ দুইভাবে পড়া হয়েছে। তাবারী বলেন, বাক্যে একটি শব্দ উহ্য আছে। অর্থ দাঁড়ায়: বাতাস তাদের উপড়ে নেয়, তারপর তাদের ফেলে রাখে যেন তারা খেজুরকাণ্ড। ফা-ইয়াতরুকুহুম, অর্থাৎ 'আর তাদের ফেলে রাখে', কথাটি বাদ পড়েছে, কারণ প্রসঙ্গ থেকেই তা বোঝা যায়। কুরতুবী এ মত উদ্ধৃত করে যোগ করেন, তাবারীর পাঠে কা অব্যয়টি উহ্য ক্রিয়ার কারণে কর্মকারকে বসেছে। তারপর তিনি যাজ্জাজের মত আনেন: কা এখানে অবস্থা বোঝায়। তখন অর্থ হয়, বাতাস মানুষকে উপড়ে নিচ্ছিল এমন অবস্থায় যে তারা খেজুরকাণ্ডের মতো।"
+          },
+          {
+            "en": "The difference touches when the likeness applies. On at-Tabari's reading it describes what was left lying afterwards; on az-Zajjaj's it describes the people even as they were being pulled up. A second point concerns gender. Here the adjective is munqa'ir, masculine; in 69:7 the same phrase about the same people ends with khawiya, feminine. Al-Qurtubi explains that the masculine follows the word nakhl, which is one of the plurals that may be treated as either masculine or feminine.",
+            "bn": "দুই পাঠের পার্থক্য হলো উপমাটি কোন মুহূর্তের। তাবারীর পাঠে এটি বর্ণনা করে পরে যা মাটিতে পড়ে ছিল। যাজ্জাজের পাঠে এটি বর্ণনা করে মানুষগুলোকে, যখন তাদের উপড়ে তোলা হচ্ছিল তখনই। দ্বিতীয় প্রশ্নটি লিঙ্গ নিয়ে। এখানে বিশেষণটি মুনকা'ইর, পুংলিঙ্গ। অথচ ৬৯:৭ আয়াতে একই জাতি সম্পর্কে একই শব্দবন্ধ শেষ হয়েছে খাভিয়া দিয়ে, যা স্ত্রীলিঙ্গ। কুরতুবী ব্যাখ্যা করেন, পুংলিঙ্গ এসেছে নাখল শব্দের অনুসরণে। এটি সেই বহুবচনগুলোর একটি, যাকে পুংলিঙ্গ বা স্ত্রীলিঙ্গ দুইভাবেই ব্যবহার করা চলে।"
+          },
+          {
+            "en": "He then relays from Abu Bakr ibn al-Anbari that al-Mubarrad was once put a thousand questions in the presence of Isma'il the judge, and this was one of them: why the wind is 'asifa in 21:81 but 'asif in 10:22, and why the palms are khawiya in 69:7 but munqa'ir here. Al-Mubarrad answered that whatever comes to you of this kind, you may refer it to the word and make it masculine, or to the meaning and make it feminine. The two verses picture one people, one by form and one by sense.",
+            "bn": "তারপর তিনি আবু বকর ইবনুল আনবারীর সূত্রে জানান, একবার কাযী ইসমাঈলের উপস্থিতিতে মুবাররাদকে এক হাজার প্রশ্ন করা হয়েছিল, তার একটি ছিল এই: ২১:৮১ আয়াতে বাতাস কেন 'আসিফা, অথচ ১০:২২ আয়াতে 'আসিফ? আর ৬৯:৭ আয়াতে খেজুরগাছ কেন খাভিয়া, অথচ এখানে মুনকা'ইর? মুবাররাদ উত্তর দেন, এ ধরনের যা-ই সামনে আসুক, চাইলে শব্দের দিকে ফিরিয়ে পুংলিঙ্গ করতে পারো, অথবা অর্থের দিকে ফিরিয়ে স্ত্রীলিঙ্গ। দুই আয়াত একই জাতির ছবি আঁকে, একটি শব্দের রূপ ধরে, অন্যটি অর্থ ধরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Narratives Kept at the Margin",
+          "bn": "প্রান্তে রাখা বিবরণ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari, through two chains that end at Ibn Ishaq, carries a narrative about some of the strongest men of 'Ad who tried to stand against the wind at the mouth of a mountain pass, with lines of verse and a conversation with Hud (AS). Al-Qurtubi relays the same account. Its chains stop at Ibn Ishaq and reach neither a Companion nor the Prophet ﷺ. This article mentions it so the reader knows it exists, repeats none of its names, speeches or verses, and builds nothing on it.",
+            "bn": "তাবারী দুটি সনদে, যার দুটিই শেষ হয়েছে ইবন ইসহাকে, একটি বিবরণ এনেছেন। তাতে আছে, ‘আদের কয়েকজন সবচেয়ে শক্তিশালী লোক এক পাহাড়ি গিরিপথের মুখে দাঁড়িয়ে বাতাস ঠেকাতে চেয়েছিল। সেই সঙ্গে আছে কিছু কবিতার চরণ আর হূদ (আঃ)-এর সঙ্গে এক কথোপকথন। কুরতুবীও একই বিবরণ এনেছেন। এর সনদ ইবন ইসহাকে গিয়ে থেমে যায়, কোনো সাহাবী বা নবী ﷺ পর্যন্ত পৌঁছায় না। পাঠক যেন জানেন যে এমন বিবরণ আছে, সেজন্যই এর উল্লেখ। এর কোনো নাম, কথা বা কবিতা এখানে উদ্ধৃত হয়নি, এর উপর কিছু দাঁড় করানোও হয়নি।"
+          },
+          {
+            "en": "At-Tabari also gives, with his own chains, a report from al-Hasan about how 'Ad met the wind, and one from Abu Hurayra, through Shahr ibn Hawshab, about the bodily strength of 'Ad's men. Neither is raised to the Prophet ﷺ, and neither carries a grading in the text. They are mentioned here and go no further. The same applies to the line raised to the Prophet ﷺ in al-Qurtubi that was noted earlier, and to al-Baghawi's unsourced it is narrated beside it.",
+            "bn": "তাবারী নিজের সনদে আরও দুটি বর্ণনা এনেছেন। একটি হাসান থেকে, ‘আদ কীভাবে বাতাসের মুখোমুখি হয়েছিল সে বিষয়ে। অন্যটি শাহর ইবন হাওশাবের সূত্রে আবু হুরায়রা (রাঃ) থেকে, ‘আদের লোকদের দৈহিক শক্তি নিয়ে। কোনোটিই নবী ﷺ পর্যন্ত পৌঁছানো নয়, আর পাঠে কোনোটির মানও উল্লেখ নেই। এখানে এগুলোর শুধু উল্লেখ থাকল, এর বেশি কিছু নয়। কুরতুবীর যে কথাটি নবী ﷺ পর্যন্ত পৌঁছানো বলে আগে উল্লেখ করা হয়েছে, আর তার পাশে বাগাভীর সূত্রহীন 'বর্ণিত আছে', সেগুলোর বেলায়ও একই কথা।"
+          },
+          {
+            "en": "None of the commentaries consulted attaches a sound hadith to this verse, and none gives an occasion of revelation. One general narration, not tied to the verse, names the wind itself. Al-Bukhari (1035) records from Ibn 'Abbas that the Prophet ﷺ said: \"I was granted victory with As-Saba and the nation of 'Ad was destroyed by Ad- Dabur (westerly wind).\" It says which wind destroyed 'Ad, and nothing about the scene this verse paints; it is cited here only for that.",
+            "bn": "কোনো তাফসীরই এই আয়াতের সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি, নাযিলের কোনো উপলক্ষও বলেনি। একটি সাধারণ বর্ণনা আছে, যা এই আয়াতের সঙ্গে যুক্ত নয়, তবে বাতাসটির নাম বলে। বুখারী (১০৩৫) ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, নবী ﷺ বলেছেন: \"পূবালি বাতাস দিয়ে আমাকে সাহায্য করা হয়েছে, আর ‘আদ জাতিকে ধ্বংস করা হয়েছে পশ্চিমা বাতাস দিয়ে।\" (আমাদের অনুবাদ) হাদীসটি জানায় কোন বাতাস ‘আদকে ধ্বংস করেছিল, এই আয়াতের আঁকা দৃশ্য নিয়ে কিছু বলে না। শুধু সেই কারণেই এখানে এর উল্লেখ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Felled Trunks, a Warning Kept",
+          "bn": "ভূপাতিত কাণ্ড, রেখে দেওয়া সতর্কবাণী"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what it describes: a wind sent upon 'Ad, a people who, in 54:18, denied. It licenses nothing against any living person or community. It gives no one standing to call the victims of a storm today a punished people, or to name any present nation, tribe or place as 'Ad. The Qur'an tells the same end elsewhere, in 46:24 and 46:25 and in 69:6 to 69:8, and those passages carry their own words; they are only pointed to here.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে: ‘আদ জাতির উপর পাঠানো এক বাতাস, যে জাতি ৫৪:১৮ আয়াতে অস্বীকার করেছিল। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে আয়াতটি কিছুরই অনুমতি দেয় না। আজ কোনো ঝড়ে যারা মারা যায়, তাদের শাস্তিপ্রাপ্ত জাতি বলার অধিকার এটি কাউকে দেয় না। বর্তমানের কোনো জাতি, গোত্র বা জায়গাকে ‘আদ বলে চিহ্নিত করারও নয়। কুরআন অন্য জায়গায়ও এই পরিণতির কথা বলেছে, ৪৬:২৪ ও ৪৬:২৫ আয়াতে এবং ৬৯:৬ থেকে ৬৯:৮ আয়াতে। সেসব আয়াতের নিজস্ব ভাষা আছে, এখানে শুধু সেদিকে ইঙ্গিত করা হলো।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, on this group of verses, says the nations named in the surah were the strongest and best supplied of their time, and that when the punishment came they were killed like flies and mosquitoes; the later verses then ask the Prophet's own hearers whether they are any stronger. Thamud follows in 54:23, and their objection in 54:24 has its own verse. The image stays with the reader: a trunk lies where a palm once stood, and the verse asks, in effect, what holds us upright.",
+            "bn": "মাআরিফুল কুরআন এই আয়াতগুলোর আলোচনায় বলে, সূরায় যেসব জাতির নাম এসেছে, তারা ছিল নিজেদের যুগের সবচেয়ে শক্তিশালী আর সবচেয়ে সম্পদশালী। তবু শাস্তি যখন এল, তারা মারা পড়ল মাছি আর মশার মতো। পরের আয়াতগুলো নবী ﷺ-এর সময়ের শ্রোতাদের জিজ্ঞেস করে, তারা কি এদের চেয়ে বেশি শক্তিশালী? ৫৪:২৩ আয়াতে আসে সামূদের কথা, আর ৫৪:২৪ আয়াতে তাদের আপত্তি, যার আলোচনা সেই আয়াতেই। ছবিটা পাঠকের মনে থেকে যায়: যেখানে খেজুরগাছ দাঁড়িয়ে ছিল, সেখানে পড়ে আছে একটা কাণ্ড। আয়াতটি যেন জিজ্ঞেস করে, আমাদের সোজা দাঁড় করিয়ে রেখেছে কী?"
+          }
+        ]
+      }
+    ]
+  },
   "54:22": {
     "sections": [
       {

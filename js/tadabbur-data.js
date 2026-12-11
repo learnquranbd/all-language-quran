@@ -55285,6 +55285,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Nothing you do is too small to be written; guard against the slight wrongs you shrug off, and do not belittle the small good no one sees.",
     "lessonBn": "আপনার কোনো কাজই এত ছোট নয় যে লেখা হবে না। যে ছোটখাটো অন্যায় কাঁধ ঝাঁকিয়ে উড়িয়ে দেন তা থেকে সাবধান থাকুন, আর কারও চোখে না পড়া ছোট ভালো কাজকেও তুচ্ছ ভাববেন না।"
+  },
+  "54:20": {
+    "reflectionEn": "The people of 'Ad were remembered for their size and their strength. Then a wind came, and this verse shows what it left: people pulled out from where they stood, lying like the trunks of palms torn up by the root. A palm can stand tall for a lifetime; once its root lets go, it is only weight on the ground. The commentators picture the scene in more than one way, yet every picture ends the same: the strong laid low and the place emptied. The verse does not ask me to fear every wind. It asks what I am rooted in. Size, strength and numbers did not hold 'Ad. What am I leaning on that would let go the moment it is tested?",
+    "reflectionBn": "‘আদ জাতির খ্যাতি ছিল তাদের দেহের আকার আর শক্তির জন্য। তারপর এল এক বাতাস। এই আয়াত দেখায় সেই বাতাস কী রেখে গেল: মানুষকে যেখানে দাঁড়িয়ে ছিল সেখান থেকে উপড়ে ফেলা হয়েছে, তারা পড়ে আছে শিকড়সুদ্ধ উপড়ানো খেজুরগাছের কাণ্ডের মতো। খেজুরগাছ সারা জীবন মাথা উঁচু করে দাঁড়িয়ে থাকতে পারে, কিন্তু শিকড় একবার ছেড়ে দিলে মাটিতে পড়ে থাকা ভার ছাড়া সে আর কিছু নয়। তাফসীরকারেরা দৃশ্যটা একাধিকভাবে এঁকেছেন, তবু প্রতিটি ছবির শেষ একই: শক্তিমানেরা ভূমিতে লুটিয়ে, জনপদ খালি। আয়াতটি আমাকে প্রতিটি ঝড়কে ভয় করতে বলে না। প্রশ্নটা হলো, আমার শিকড় কোথায়? দেহের আকার, শক্তি, লোকবল, কোনোটাই ‘আদকে ধরে রাখতে পারেনি। আমি কিসের উপর ভর দিয়ে আছি, যা পরীক্ষার প্রথম ধাক্কাতেই ছেড়ে দেবে?",
+    "pointsEn": [
+      "What do I really count on to keep me standing: my health, my money, my people, or Allah?",
+      "When I read about a people brought low, do I look for the lesson in myself, or for someone else to point at?",
+      "Which warning have I heard so often that I now treat it as a story about other people?",
+      "A tree can look firmest just before it falls. Where am I most sure of myself, and has that certainty been earned?",
+      "What would it take for me to turn back today, before any wind has to come?"
+    ],
+    "pointsBn": [
+      "আমাকে দাঁড় করিয়ে রাখবে বলে আমি আসলে কিসের উপর ভরসা করি: স্বাস্থ্য, টাকা, আপনজন, নাকি আল্লাহ?",
+      "কোনো জাতির পতনের কথা পড়লে আমি কি নিজের ভেতরে শিক্ষা খুঁজি, নাকি আঙুল তোলার মতো অন্য কাউকে খুঁজি?",
+      "কোন সতর্কবাণী এত বার শুনেছি যে এখন সেটাকে শুধু অন্যদের গল্প বলে ধরে নিই?",
+      "গাছ পড়ে যাওয়ার ঠিক আগেও সবচেয়ে মজবুত দেখাতে পারে। কোন বিষয়ে আমি নিজের উপর সবচেয়ে নিশ্চিত, আর সেই নিশ্চয়তা কি অর্জিত?",
+      "কোনো ঝড় আসার আগেই আজ ফিরে আসতে আমার কী লাগবে?"
+    ],
+    "lessonEn": "Size and numbers did not keep 'Ad standing; root yourself in obedience to Allah, and read their end as a warning to yourself, not a verdict on others.",
+    "lessonBn": "দেহের আকার আর লোকবল ‘আদকে দাঁড় করিয়ে রাখতে পারেনি। আল্লাহর আনুগত্যে নিজের শিকড় গাঁথুন, আর তাদের পরিণতিকে অন্যের উপর রায় নয়, নিজের জন্য সতর্কবাণী হিসেবে পড়ুন।"
   }
 };
 
