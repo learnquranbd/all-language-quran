@@ -1831,6 +1831,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "46:23": {
+    "sections": [
+      {
+        "h": {
+          "en": "Three Clauses Against a Dare",
+          "bn": "এক চ্যালেঞ্জের জবাবে তিন কথা"
+        },
+        "p": [
+          {
+            "en": "The verse before this one ended in a dare. Hud's (AS) people asked in 46:22 whether he had come to turn them away from their gods, and then said: bring us what you promise us, if you are of the truthful. Ma'arif al-Qur'an notes that they themselves demanded Allah's punishment, and Ibn Kathir says they sought to hasten it believing it would never happen. Verse 23 is his whole reply: thirteen Arabic words, opening with a plain qala, he said.",
+            "bn": "আগের আয়াতটি শেষ হয়েছে একটা চ্যালেঞ্জ দিয়ে। ৪৬:২২ আয়াতে হূদ (আঃ)-এর সম্প্রদায় জিজ্ঞেস করেছিল, তিনি কি তাদেরকে তাদের উপাস্যদের থেকে ফিরিয়ে নিতে এসেছেন। তারপর বলেছিল: সত্যবাদী হলে যার ভয় দেখাচ্ছ তা এনে দেখাও। মাআরিফুল কুরআন বলে, আল্লাহর শাস্তি তারা নিজেরাই চেয়ে নিয়েছিল। ইবন কাসীর বলেন, তারা সেটা তাড়াতাড়ি চেয়েছিল এই বিশ্বাসে যে তা কখনো আসবে না। ২৩ নম্বর আয়াত তাঁর পুরো জবাব: আরবিতে তেরোটি শব্দ, শুরু সাদামাটা একটি কালা দিয়ে, অর্থাৎ তিনি বললেন।"
+          },
+          {
+            "en": "The reply has three clauses. Innama al-'ilmu 'inda Allah: the knowledge is only with Allah. Wa-uballighukum ma ursiltu bihi: and I convey to you what I was sent with. Wa-lakinni arakum qawman tajhalun: but I see you a people behaving ignorantly. Set beside the dare, they line up with it. The first meets the demand for the punishment now; the second keeps to his task; the third names what lay behind the challenge. None of them accepts the terms his people had set.",
+            "bn": "জবাবটির তিনটি অংশ। ইন্নামাল ইলমু ইনদাল্লাহ: জ্ঞান কেবল আল্লাহর কাছে। ওয়া উবাল্লিগুকুম মা উরসিলতু বিহী: আর আমাকে যা দিয়ে পাঠানো হয়েছে, তা আমি তোমাদের কাছে পৌঁছে দিই। ওয়া লাকিন্নী আরাকুম কাওমান তাজহালূন: কিন্তু আমি দেখছি তোমরা এমন এক জাতি, যারা মূর্খের মতো আচরণ করছ। চ্যালেঞ্জের পাশে রাখলে তিনটি অংশ তার সঙ্গে মিলে যায়। প্রথমটি এখনই শাস্তি আনার দাবির জবাব। দ্বিতীয়টিতে তিনি নিজের কাজে অটল। তৃতীয়টি চ্যালেঞ্জের পেছনের আসল কারণটা ধরিয়ে দেয়। তারা যে শর্ত বেঁধে দিয়েছিল, কোনো অংশই তা মেনে নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not His Hour to Name",
+          "bn": "দিনক্ষণ বলা তাঁর কাজ নয়"
+        },
+        "p": [
+          {
+            "en": "Knowledge of what? The verse says only al-'ilm, the knowledge, and names no object. Four of the commentaries consulted here supply the same one. At-Tabari has Hud tell 'Ad that the knowledge of the time when Allah's punishment, which he had promised them for their disbelief, would come is with Allah. The Muyassar says the same in nearly the same words. Al-Qurtubi adds a short phrase that sharpens it: with Allah, la 'indi, not with me. Al-Baghawi: He knows when the punishment will come to you.",
+            "bn": "কিসের জ্ঞান? আয়াতে শুধু আল-ইলম, অর্থাৎ জ্ঞান, কিসের জ্ঞান তা বলা নেই। এখানে দেখা চারটি তাফসীর একই জিনিস বসিয়ে দেয়। তাবারীর ব্যাখ্যায় হূদ (আঃ) 'আদকে বলছেন: কুফরির কারণে আল্লাহর যে শাস্তির কথা আমি তোমাদের বলেছি, তা কখন আসবে সে জ্ঞান আল্লাহর কাছে। মুয়াসসারও প্রায় একই ভাষায় একই কথা বলে। কুরতুবী ছোট্ট একটি কথা যোগ করে বিষয়টা আরও ধারালো করেন: আল্লাহর কাছে, লা ইনদী, আমার কাছে নয়। বাগাভী বলেন: শাস্তি কখন তোমাদের উপর আসবে, তিনিই জানেন।"
+          },
+          {
+            "en": "At-Tabari then gives Hud a sentence the verse leaves unspoken: I know of it only what He has taught me. That sentence marks out a prophet's knowledge precisely. Hud knew the punishment was real, because he had been told; he did not know its hour, because he had not been told. The warning and its timing are two separate pieces of knowledge. The dare of 46:22 treated them as one, as though a warner who cannot give the date must be lying about the threat itself.",
+            "bn": "এরপর তাবারী হূদ (আঃ)-এর মুখে এমন একটি বাক্য দেন, যা আয়াতে উহ্য: তিনি আমাকে যতটুকু শিখিয়েছেন, এর বাইরে আমি কিছু জানি না। এই বাক্য নবীর জ্ঞানের সীমানা ঠিকঠাক এঁকে দেয়। শাস্তি যে সত্যি আসবে, হূদ (আঃ) তা জানতেন, কারণ তাঁকে জানানো হয়েছিল। কখন আসবে তা জানতেন না, কারণ সেটা জানানো হয়নি। সতর্কবাণী আর তার সময়, এ দুটি আলাদা জ্ঞান। ৪৬:২২ আয়াতের চ্যালেঞ্জ দুটোকে এক করে ফেলেছিল। যেন যে সতর্ককারী তারিখ বলতে পারে না, তার পুরো সতর্কবাণীটাই মিথ্যা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reins Held by Another Hand",
+          "bn": "লাগাম অন্য হাতে"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir reads the clause differently. His gloss does not mention a time at all: Allah knows best about you; if you deserve to have the punishment hastened, He will do that to you, and as for me, my concern is to convey to you what I was sent with. On this reading the knowledge in question is knowledge of the people themselves, of whether they deserve to have the punishment hastened, rather than of a date on which it is fixed.",
+            "bn": "ইবন কাসীর অংশটি পড়েন অন্যভাবে। তাঁর ব্যাখ্যায় সময়ের কোনো উল্লেখই নেই। তিনি বলেন: তোমাদের ব্যাপারে আল্লাহই ভালো জানেন। তোমরা যদি তাড়াতাড়ি শাস্তি পাওয়ার যোগ্য হও, তিনি তোমাদের সঙ্গে তা-ই করবেন। আর আমার কাজ হলো, আমাকে যা দিয়ে পাঠানো হয়েছে তা তোমাদের কাছে পৌঁছে দেওয়া। এই পাঠে জ্ঞানটা খোদ লোকগুলোকে নিয়ে: তারা তাড়াতাড়ি শাস্তি পাওয়ার যোগ্য কি না। শাস্তির জন্য বাঁধা কোনো তারিখের কথা এখানে নেই।"
+          },
+          {
+            "en": "As-Sa'di moves from knowing to governing. It is He, he writes, in whose hand are the reins of affairs and their keys, and it is He who brings the punishment upon you if He wills. The wording is close to what Nuh (AS) told his people in 11:33, after they too had said bring us what you promise us: Allah will only bring it to you if He wills. Hud's people had addressed their demand to the wrong door.",
+            "bn": "সা'দী জানা থেকে চালানোর দিকে যান। তিনি লেখেন: তিনিই সেই সত্তা, যাঁর হাতে সব বিষয়ের লাগাম আর চাবি। আর তিনিই চাইলে তোমাদের উপর শাস্তি নিয়ে আসবেন। কথাটা ১১:৩৩ আয়াতে নূহ (আঃ)-এর জবাবের খুব কাছাকাছি। তাঁর সম্প্রদায়ও বলেছিল, যার ভয় দেখাচ্ছ তা এনে দেখাও। তিনি বলেছিলেন: আল্লাহই তা তোমাদের কাছে আনবেন, যদি তিনি চান। হূদ (আঃ)-এর সম্প্রদায় দাবিটা ভুল দরজায় পেশ করেছিল।"
+          },
+          {
+            "en": "These readings do not cancel each other. The time of the punishment, whether these people deserved it hastened, and the power to bring it at all are three things that belong to Allah, and the verse's short al-'ilm can hold all three. The commentators each draw out one: at-Tabari, the Muyassar, al-Qurtubi and al-Baghawi the time; Ibn Kathir the deserving; as-Sa'di the command. This article sets them side by side and chooses none. On every reading, the matter was out of the messenger's hands.",
+            "bn": "এই পাঠগুলো একটি অন্যটিকে বাতিল করে না। শাস্তির সময়, এই লোকেরা তাড়াতাড়ি তা পাওয়ার যোগ্য কি না, আর আদৌ তা নিয়ে আসার ক্ষমতা, তিনটিই আল্লাহর হাতে। আয়াতের ছোট্ট আল-ইলম শব্দটি তিনটিকেই ধারণ করতে পারে। তাফসীরকারেরা একেকজন একেকটি দিক সামনে আনেন। তাবারী, মুয়াসসার, কুরতুবী ও বাগাভী আনেন সময়। ইবন কাসীর আনেন যোগ্যতার প্রশ্ন। সা'দী আনেন হুকুমের কথা। এই লেখা পাঠগুলো পাশাপাশি রাখে, কোনোটিকে বেছে নেয় না। যে পাঠই ধরুন, বিষয়টি রাসূলের হাতে ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Edge Honestly Drawn",
+          "bn": "সীমার সৎ স্বীকারোক্তি"
+        },
+        "p": [
+          {
+            "en": "A messenger who says he does not know when could be heard as admitting a weakness. The Qur'an treats it as the opposite. It gives almost the same sentence to the Prophet ﷺ in 67:26: say, the knowledge is only with Allah, and I am only a clear warner. Of the Hour, it tells him to answer that its knowledge is only with his Lord (7:187) and only with Allah (33:63), and in 72:25 to say that he does not know whether what they are promised is near.",
+            "bn": "যে রাসূল বলেন, কখন তা আসবে আমি জানি না, তাঁর কথা দুর্বলতার স্বীকারোক্তি বলে শোনাতে পারে। কুরআন বিষয়টিকে দেখে ঠিক উল্টোভাবে। ৬৭:২৬ আয়াতে প্রায় একই বাক্য নবী ﷺ-কে দেওয়া হয়েছে: বলো, জ্ঞান কেবল আল্লাহর কাছে, আর আমি শুধু একজন স্পষ্ট সতর্ককারী। কিয়ামত নিয়ে প্রশ্নের জবাবে তাঁকে বলতে বলা হয়েছে, তার জ্ঞান কেবল আমার রবের কাছে (৭:১৮৭), কেবল আল্লাহর কাছে (৩৩:৬৩)। আর ৭২:২৫ আয়াতে বলতে বলা হয়েছে, তোমাদের যার প্রতিশ্রুতি দেওয়া হয়েছে, তা কাছে না দূরে, আমি জানি না।"
+          },
+          {
+            "en": "The same surah has already put it in the Prophet's ﷺ mouth. In 46:9 he is told to say that he is no novelty among the messengers, that he does not know what will be done with him or with them, and that he only follows what is revealed to him. Ibn Kathir opens the story of 'Ad by saying that Allah tells it to console His Prophet over those of his people who rejected him. Hud's answer is the answer the Prophet ﷺ himself was given.",
+            "bn": "এই সূরাতেই আগে নবী ﷺ-এর মুখে কথাটা এসেছে। ৪৬:৯ আয়াতে তাঁকে বলতে বলা হয়েছে: আমি রাসূলদের মধ্যে নতুন কেউ নই। আমি জানি না আমার সঙ্গে কী করা হবে, তোমাদের সঙ্গেই বা কী করা হবে। আমার কাছে যে ওহী আসে, আমি শুধু তারই অনুসরণ করি। ইবন কাসীর 'আদের কাহিনি শুরু করেন এই কথা বলে যে, নবী ﷺ-এর সম্প্রদায়ের যারা তাঁকে প্রত্যাখ্যান করেছিল, তাদের ব্যাপারে তাঁকে সান্ত্বনা দিতেই আল্লাহ কাহিনিটি বলছেন। হূদ (আঃ)-এর জবাব আর নবী ﷺ-কে শেখানো জবাব একই।"
+          },
+          {
+            "en": "So the edge Hud (AS) draws is no gap in him. It is the honesty that makes a messenger trustworthy. Nothing in the commentaries treats it as a fault, and at-Tabari's phrase, only what He has taught me, describes the ordinary condition of every messenger. A warner who named a day to win an argument would be claiming what Allah has kept for Himself. Hud would not buy his people's belief with a claim he could not make.",
+            "bn": "কাজেই হূদ (আঃ) যে সীমা টানেন, তা তাঁর কোনো ঘাটতি নয়। এটাই সেই সততা, যা একজন রাসূলকে বিশ্বাসযোগ্য করে। তাফসীরগুলোর কোথাও একে দোষ হিসেবে দেখা হয়নি। তাবারীর কথাটি, তিনি যতটুকু শিখিয়েছেন ততটুকুই, আসলে প্রত্যেক রাসূলের স্বাভাবিক অবস্থার বর্ণনা। তর্কে জিততে যে সতর্ককারী একটা দিন বলে দেয়, সে এমন জিনিসের দাবি করে, যা আল্লাহ নিজের জন্য রেখে দিয়েছেন। যে দাবি তিনি করতে পারেন না, তা দিয়ে হূদ (আঃ) নিজের সম্প্রদায়ের ঈমান কিনতে চাননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Courier Still at Work",
+          "bn": "বার্তাবাহক এখনো কাজে"
+        },
+        "p": [
+          {
+            "en": "Wa-uballighukum: and I convey to you. The verb is in the present tense, so the conveying is not a past errand: he is doing it even now, in the very act of answering their dare. Ma ursiltu bihi: what I was sent with, with the sender left unnamed because no one needs telling. At-Tabari: I am only a messenger to you from Allah, conveying from Him the message He sent me with. Al-Baghawi specifies it as revelation; al-Qurtubi adds, from your Lord.",
+            "bn": "ওয়া উবাল্লিগুকুম: আর আমি তোমাদের কাছে পৌঁছে দিই। ক্রিয়াটি বর্তমান কালের। পৌঁছে দেওয়ার কাজটা তাই অতীতের কোনো দায় নয়। তাদের চ্যালেঞ্জের জবাব দিতে দিতেও তিনি সে কাজই করে যাচ্ছেন। মা উরসিলতু বিহী: যা দিয়ে আমাকে পাঠানো হয়েছে। কে পাঠিয়েছেন তা বলা নেই, কারণ বলার দরকার নেই। তাবারী বলেন: আমি তো তোমাদের কাছে আল্লাহর পক্ষ থেকে একজন রাসূল মাত্র, তিনি আমাকে যে বার্তা দিয়ে পাঠিয়েছেন তা তাঁর পক্ষ থেকে পৌঁছে দিই। বাগাভী স্পষ্ট করেন, সেটা ওহী। কুরতুবী যোগ করেন, তোমাদের রবের পক্ষ থেকে।"
+          },
+          {
+            "en": "As-Sa'di glosses the clause as nothing is upon me except al-balagh al-mubin, the clear conveying. That is the Qur'an's own phrase for the messengers' task, in 36:17, 24:54 and 29:18. Hud says much the same elsewhere: in 7:68, I convey to you the messages of my Lord, and I am to you a trustworthy adviser; in 11:57, if you turn away, I have already conveyed to you what I was sent with. Here the task is still under way; there it stands completed.",
+            "bn": "সা'দী অংশটির ব্যাখ্যা দেন এভাবে: আমার উপর স্পষ্টভাবে পৌঁছে দেওয়া ছাড়া আর কোনো দায় নেই, আল-বালাগুল মুবীন। রাসূলদের দায়িত্ব বোঝাতে কুরআন নিজেই এ কথা বলেছে ৩৬:১৭, ২৪:৫৪ ও ২৯:১৮ আয়াতে। অন্য জায়গায় হূদ (আঃ) প্রায় একই কথা বলেছেন। ৭:৬৮ আয়াতে: আমি তোমাদের কাছে আমার রবের বাণী পৌঁছে দিই, আর আমি তোমাদের বিশ্বস্ত হিতাকাঙ্ক্ষী। ১১:৫৭ আয়াতে: তোমরা মুখ ফিরিয়ে নিলেও, যা দিয়ে আমাকে পাঠানো হয়েছে তা আমি তোমাদের কাছে পৌঁছে দিয়েছি। এখানে কাজটা চলমান, সেখানে সম্পন্ন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Blind to Their Own Good",
+          "bn": "নিজের ভালোই চেনে না"
+        },
+        "p": [
+          {
+            "en": "Wa-lakinni arakum: but I see you. Then qawman tajhalun, a people who are ignorant, where the ignorance is a verb in the present tense: something they are doing, not a fixed label. Ibn Kathir's gloss is brief: you do not reason and you do not understand. The abridged English of his tafsir gives it as you have no comprehension or understanding. On his reading the fault lies in their minds: the warning had reached them, and they would not reason about it or grasp it.",
+            "bn": "ওয়া লাকিন্নী আরাকুম: কিন্তু আমি তোমাদের দেখছি। তারপর কাওমান তাজহালূন, অজ্ঞ আচরণ করা এক জাতি। এখানে অজ্ঞতাটা বর্তমান কালের ক্রিয়া, অর্থাৎ তারা এখন যা করছে। স্থায়ী কোনো তকমা নয়। ইবন কাসীরের ব্যাখ্যা সংক্ষিপ্ত: তোমরা বুদ্ধি খাটাও না, বোঝোও না। তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি সংস্করণেও একই কথা: তোমাদের বোধ নেই, বুঝও নেই। তাঁর পাঠে দোষটা বুদ্ধির জায়গায়: সতর্কবাণী তাদের কাছে পৌঁছেছিল, কিন্তু তারা তা নিয়ে ভাবেনি, বোঝেওনি।"
+          },
+          {
+            "en": "At-Tabari makes it more specific. You are ignorant, he has Hud say, of mawadi' huzuz anfusikum, the places where your own good fortune lies, so you do not recognise the harm that comes upon you from worshipping other than Allah and from hastening His punishment. On this reading the ignorance is not a lack of information, since they had heard the warning in full. It is not seeing their own interest, and wishing for the very thing that would ruin them.",
+            "bn": "তাবারী বিষয়টা আরও নির্দিষ্ট করেন। তাঁর ব্যাখ্যায় হূদ (আঃ) বলছেন: তোমরা জানো না তোমাদের নিজেদের সৌভাগ্য কোথায়, মাওয়াদি'উ হুজূজি আনফুসিকুম। তাই আল্লাহ ছাড়া অন্যের ইবাদত আর তাঁর শাস্তি তাড়াতাড়ি চাওয়ার মধ্যে তোমাদের কী ক্ষতি, তা তোমরা চিনতে পারো না। এই পাঠে অজ্ঞতা মানে তথ্যের অভাব নয়, কারণ সতর্কবাণী তারা পুরোটাই শুনেছিল। অজ্ঞতা মানে নিজের ভালো না চেনা, আর ঠিক সেই জিনিসটাই কামনা করা, যা তাদের সর্বনাশ ডেকে আনবে।"
+          },
+          {
+            "en": "Al-Qurtubi and the Muyassar place the ignorance in the dare itself. Al-Qurtubi: ignorant in your asking that the punishment be hastened. The Muyassar adds a second phrase: in your hastening the punishment, and your daring against Allah. As-Sa'di draws the consequence: that is why this severe boldness came out of you. He then completes the story in one line, that Allah sent upon them the great punishment, the wind that destroyed them. The next verse, 46:24, shows how it first appeared.",
+            "bn": "কুরতুবী ও মুয়াসসার অজ্ঞতাটা খোঁজেন খোদ চ্যালেঞ্জের ভেতরেই। কুরতুবী বলেন: শাস্তি তাড়াতাড়ি চাওয়ার আবদারে তোমরা অজ্ঞ। মুয়াসসার আরেকটি কথা জোড়েন: শাস্তি তাড়াতাড়ি চাওয়ায়, আর আল্লাহর বিরুদ্ধে তোমাদের দুঃসাহসে। সা'দী এর পরিণতি টানেন: এ কারণেই তোমাদের কাছ থেকে এমন কঠিন দুঃসাহস বেরিয়ে এসেছে। তারপর একটিমাত্র বাক্যে কাহিনিটা শেষ করেন: আল্লাহ তাদের উপর মহাশাস্তি পাঠালেন, সেই বাতাস, যা তাদের ধ্বংস করে দিল। প্রথমে তা কী রূপে দেখা দিয়েছিল, তা দেখায় পরের আয়াত, ৪৬:২৪।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Words Nuh and Musa Used",
+          "bn": "নূহ ও মূসার মুখেও এ কথা"
+        },
+        "p": [
+          {
+            "en": "The clause wa-lakinni arakum qawman tajhalun appears word for word in the speech of Nuh (AS) to his people in 11:29, where he refuses to drive away those who believed. Musa (AS) uses the same verb when his people, just brought across the sea, ask him for a god like the idols they had come upon: innakum qawmun tajhalun, you are a people behaving ignorantly (7:138). Lut (AS) says bal antum qawmun tajhalun in 27:55. Each time a prophet says it of his own people.",
+            "bn": "ওয়া লাকিন্নী আরাকুম কাওমান তাজহালূন বাক্যটি হুবহু এসেছে ১১:২৯ আয়াতে, নিজের সম্প্রদায়ের প্রতি নূহ (আঃ)-এর কথায়, যেখানে তিনি ঈমানদারদের তাড়িয়ে দিতে অস্বীকার করেন। মূসা (আঃ)-ও একই ক্রিয়া ব্যবহার করেন, যখন সদ্য সাগর পার হওয়া তাঁর সম্প্রদায় মূর্তিপূজারী এক জাতিকে দেখে তাদের মতো একটা উপাস্য চেয়ে বসে: ইন্নাকুম কাওমুন তাজহালূন, তোমরা মূর্খের মতো আচরণ করা এক জাতি (৭:১৩৮)। ২৭:৫৫ আয়াতে লূত (আঃ) বলেন: বাল আনতুম কাওমুন তাজহালূন। প্রতিবারই একজন নবী কথাটা বলেন নিজের সম্প্রদায়কেই।"
+          },
+          {
+            "en": "In al-A'raf the chiefs of Hud's people had said to him, inna la-naraka fi safahatin, we see you in foolishness (7:66). He answered in 7:67 that there was no foolishness in him, wa-lakinni rasulun, but I am a messenger from the Lord of the worlds. Read beside that exchange, this verse turns their verb of seeing back on them, after the same lakinni. For the fuller story Ibn Kathir points to al-A'raf and Surah Hud, and Ma'arif al-Qur'an to Surah Hud; this article does not retell it.",
+            "bn": "সূরা আ'রাফে হূদ (আঃ)-এর সম্প্রদায়ের নেতারা তাঁকে বলেছিল: ইন্না লানারাকা ফী সাফাহাহ, আমরা তো তোমাকে নির্বুদ্ধিতায় দেখছি (৭:৬৬)। ৭:৬৭ আয়াতে তিনি জবাব দেন: আমার মধ্যে কোনো নির্বুদ্ধিতা নেই, ওয়া লাকিন্নী রাসূলুন, বরং আমি জগৎসমূহের রবের রাসূল। সেই কথোপকথনের পাশে পড়লে দেখা যায়, এই আয়াত একই লাকিন্নীর পর তাদের দেখার ক্রিয়াটাই তাদের দিকে ফিরিয়ে দেয়। পুরো কাহিনির জন্য ইবন কাসীর ইঙ্গিত করেন সূরা আ'রাফ ও সূরা হূদের দিকে, আর মাআরিফুল কুরআন সূরা হূদের দিকে। এই লেখা কাহিনিটা আবার বলছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Answering Without Taking the Bait",
+          "bn": "ফাঁদে পা না দিয়ে জবাব"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. 'Ad, in the Qur'an's telling, are a people of the past who were warned and dared the warning to come. The verse describes what the text describes: a messenger's reply to his own people. It licenses nothing against any living person or community, and it gives no one leave to call others ignorant; that verdict was spoken by a prophet with revelation behind it. None of the commentaries consulted on this verse attaches a hadith to it.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। কুরআনের বর্ণনায় 'আদ অতীতের এক জাতি, যাদের সতর্ক করা হয়েছিল, আর তারা সতর্কবাণীকে সত্য হয়ে দেখাতে চ্যালেঞ্জ দিয়েছিল। আয়াতটি শুধু তা-ই বর্ণনা করে, যা এর পাঠে আছে: নিজের সম্প্রদায়ের প্রতি একজন রাসূলের জবাব। এটি কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছুর অনুমতি দেয় না। অন্যকে অজ্ঞ বলারও অনুমতি দেয় না। সে রায় দিয়েছিলেন একজন নবী, যাঁর পেছনে ছিল ওহী। এই আয়াতের আলোচনায় দেখা তাফসীরগুলোর কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি।"
+          },
+          {
+            "en": "What the verse does give is a way of answering a challenge without accepting its terms. Say that Allah knows when the matter is His to know, and do not invent a date or a detail to win the point. Keep doing the part that is yours. And notice the moment when impatience for proof becomes a dare. Ibn Kathir sets beside the dare 42:18, where those who do not believe in the Hour seek to hasten it, while those who believe are fearful of it.",
+            "bn": "আয়াতটি যা দেয়, তা হলো শর্ত না মেনে চ্যালেঞ্জের জবাব দেওয়ার পথ। বিষয়টা যখন আল্লাহর জানার, তখন বলুন আল্লাহই জানেন। তর্কে জিততে কোনো তারিখ বা খুঁটিনাটি বানিয়ে বলবেন না। নিজের ভাগের কাজটুকু করে যান। আর খেয়াল রাখুন, প্রমাণের জন্য অধৈর্য কখন চ্যালেঞ্জে পরিণত হয়। ইবন কাসীর এই চ্যালেঞ্জের পাশে রাখেন ৪২:১৮ আয়াত: যারা কিয়ামতে বিশ্বাস করে না, তারাই তা তাড়াতাড়ি চায়, আর যারা বিশ্বাস করে, তারা তাকে ভয় পায়।"
+          },
+          {
+            "en": "The two attitudes run through this passage. Hud's people wanted the punishment now because they did not believe it would come. In this verse Hud, who did believe it, neither asks for it sooner nor claims to know its hour. Later in the surah, 46:26 will say that their hearing, sight and hearts availed them nothing. Here, before the cloud appears, the reader is left with a messenger who knew exactly where his knowledge stopped, and kept to the duty he had been given.",
+            "bn": "পুরো অংশ জুড়ে এই দুই মনোভাব পাশাপাশি চলে। হূদ (আঃ)-এর সম্প্রদায় শাস্তি এখনই চেয়েছিল, কারণ তারা বিশ্বাস করত না যে তা আসবে। আর এই আয়াতে হূদ (আঃ), যিনি তা বিশ্বাস করতেন, না তাড়াতাড়ি চান, না সময় জানার দাবি করেন। সূরার সামনে ৪৬:২৬ আয়াত বলবে, তাদের কান, চোখ আর হৃদয় তাদের কোনো কাজে আসেনি। এখানে, মেঘ দেখা দেওয়ার আগে, পাঠকের সামনে থাকেন এমন একজন রাসূল, যিনি জানতেন তাঁর জ্ঞান ঠিক কোথায় থামে, আর যে দায়িত্ব তাঁকে দেওয়া হয়েছিল তাতেই অটল ছিলেন।"
+          }
+        ]
+      }
+    ]
+  },
   "46:24": {
     "sections": [
       {

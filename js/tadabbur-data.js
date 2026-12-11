@@ -54009,6 +54009,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Overlook the harm people do to you and leave the reckoning to Allah, trusting that He repays every people for what they earned.",
     "lessonBn": "মানুষ যে কষ্ট দেয় তা উপেক্ষা করুন, আর হিসাবটা আল্লাহর হাতে ছেড়ে দিন। ভরসা রাখুন, প্রত্যেক সম্প্রদায়কে তাদের কামাইয়ের প্রতিদান তিনিই দেবেন।"
+  },
+  "46:23": {
+    "reflectionEn": "They had dared him: bring us what you promise, if you are truthful. Hud (AS) did not name a day to win the argument, and he did not soften the warning to calm them. He said three things. The knowledge of it is with Allah alone. My work is to convey what I was sent with. And I see you acting like people who do not know where their own good lies. A messenger states the edge of what he knows and stays at his post. Those who demand the proof on their own schedule have mistaken daring for strength. When I am pressed on something only Allah knows, can I say so plainly? And when I ask for a sign on my terms, what am I really asking for?",
+    "reflectionBn": "তারা তাঁকে চ্যালেঞ্জ দিয়েছিল: সত্যবাদী হলে যার ভয় দেখাচ্ছ তা এনে দেখাও। হূদ (আঃ) তর্কে জিততে কোনো দিনক্ষণ বলে দেননি, আবার তাদের ঠান্ডা করতে সতর্কবাণীটাও হালকা করেননি। তিনি তিনটি কথা বললেন। এর জ্ঞান কেবল আল্লাহর কাছে। আমার কাজ, যা নিয়ে আমাকে পাঠানো হয়েছে তা পৌঁছে দেওয়া। আর আমি দেখছি, তোমরা এমন লোকের মতো চলছ যারা নিজের ভালোটাই চেনে না। রাসূল নিজের জানার সীমা খোলাখুলি বলেন, তারপর নিজের দায়িত্বে অটল থাকেন। যারা নিজেদের বেঁধে দেওয়া সময়ে প্রমাণ চায়, তারা দুঃসাহসকে শক্তি ভেবে বসেছে। যে বিষয় কেবল আল্লাহ জানেন, তা নিয়ে চাপে পড়লে আমি কি সোজাসুজি বলতে পারি যে আমি জানি না? আর নিজের শর্তে নিদর্শন চাইলে আসলে আমি কী চাইছি?",
+    "pointsEn": [
+      "When someone presses me for an answer that belongs to Allah alone, do I invent one to save face, or say plainly that I do not know?",
+      "What duty has been given to me that I keep trying to trade for control over results that are not mine?",
+      "Where am I asking Allah for proof on my own timetable before I will change?",
+      "Have I ever called it courage when I was only daring a warning to come true?",
+      "When people mock what I convey, can I answer as calmly as Hud did, without meeting mockery with mockery?"
+    ],
+    "pointsBn": [
+      "যে উত্তর কেবল আল্লাহর কাছে, কেউ তা নিয়ে চাপ দিলে আমি কি মুখ রক্ষার জন্য একটা কিছু বানিয়ে বলি, নাকি সোজাসুজি বলি যে আমি জানি না?",
+      "আমাকে কোন দায়িত্ব দেওয়া হয়েছে, যা ছেড়ে আমি বারবার এমন ফলাফলের নিয়ন্ত্রণ চাই, যা আমার হাতে নেই?",
+      "বদলানোর আগে কোথায় আমি নিজের বেঁধে দেওয়া সময়ে আল্লাহর কাছে প্রমাণ চাইছি?",
+      "কোনো সতর্কবাণীকে সত্য হয়ে দেখানোর চ্যালেঞ্জ দিয়ে আমি কি কখনো সেটাকে সাহস বলে চালিয়েছি?",
+      "আমি যা পৌঁছে দিই, লোকে তা নিয়ে ঠাট্টা করলে আমি কি হূদ (আঃ)-এর মতো শান্ত থেকে, ঠাট্টার জবাবে ঠাট্টা না করে উত্তর দিতে পারি?"
+    ],
+    "lessonEn": "Say plainly what only Allah knows, keep to the duty you were given, and never mistake impatience for proof or daring against Allah for courage.",
+    "lessonBn": "যা কেবল আল্লাহ জানেন তা খোলাখুলি স্বীকার করুন, নিজের দায়িত্বে অটল থাকুন, আর অধৈর্যকে প্রমাণ কিংবা আল্লাহর বিরুদ্ধে দুঃসাহসকে বীরত্ব ভেবে ভুল করবেন না।"
   }
 };
 
