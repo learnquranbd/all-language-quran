@@ -54089,6 +54089,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Come to know the Garden now, through what Allah has described of it and the deeds that lead there, and settle your wrongs with others before you reach its door.",
     "lessonBn": "আল্লাহ জান্নাতের যে বর্ণনা দিয়েছেন আর যে আমল সেখানে নিয়ে যায়, তা দিয়ে এখনই জান্নাতকে চিনে নিন, আর তার দরজায় পৌঁছানোর আগেই অন্যের সঙ্গে নিজের অন্যায়গুলো মিটিয়ে নিন।"
+  },
+  "45:24": {
+    "reflectionEn": "They said: there is only this life of ours; we die and we live, and nothing destroys us but time. It sounds like plain realism, the kind of thing people murmur at a graveside or after a hard year. The verse answers in one line: they have no knowledge of that, they only suppose. Time does nothing by itself. The nights and days are turned by Someone, and the life that ends here is not the only one. I may never say their words aloud, yet I can still live by them, blaming the times for what befalls me and planning as if death were a full stop. What do my complaints and my plans assume about who turns the days, and about what comes after them?",
+    "reflectionBn": "তারা বলত: জীবন বলতে আমাদের এই দুনিয়ার জীবনই, আমরা মরি আর বাঁচি, আর কাল ছাড়া কিছুই আমাদের ধ্বংস করে না। শুনতে নিছক বাস্তব কথা মনে হয়। কবরের পাশে দাঁড়িয়ে বা কঠিন একটা বছর পার করে মানুষ এমন কথা প্রায়ই বিড়বিড় করে। আয়াতটি এক লাইনে জবাব দেয়: এ ব্যাপারে তাদের কোনো জ্ঞান নেই, তারা কেবল ধারণা করে। কাল নিজে কিছুই করে না। রাত আর দিনকে কেউ একজন ঘোরান, আর এখানে যে জীবন শেষ হয় সেটাই একমাত্র জীবন নয়। তাদের কথাগুলো হয়তো আমি কখনো মুখে আনি না। তবু সেই কথা মেনেই চলতে পারি: যা ঘটে তার দায় চাপাই সময়ের ঘাড়ে, আর পরিকল্পনা করি যেন মৃত্যুতেই সব শেষ। আমার অভিযোগ আর আমার পরিকল্পনা আসলে কী ধরে নিচ্ছে, দিনগুলো কে ঘোরান আর তার পরে কী আছে, সে বিষয়ে?",
+    "pointsEn": [
+      "When something goes wrong, what do I blame first: the times, my luck, other people, or do I remember who turns the days?",
+      "Which of my plans would look exactly the same if I truly believed this life were the only one?",
+      "Have I ever spoken about death and what follows it with more confidence than my knowledge allows?",
+      "How do I speak of the passing years: as a thief that takes from me, or as days given and counted by Allah?",
+      "What do I hope will live on after me: only my children and my name, or deeds that will meet their reckoning?"
+    ],
+    "pointsBn": [
+      "কিছু খারাপ হলে প্রথমে কাকে দোষ দিই: সময়কে, ভাগ্যকে, মানুষকে? নাকি মনে পড়ে, দিনগুলো কে ঘোরান?",
+      "এই জীবনই একমাত্র জীবন, এ কথা সত্যিই বিশ্বাস করলে আমার কোন পরিকল্পনাগুলো হুবহু একই রকম থাকত?",
+      "মৃত্যু আর তার পরের ব্যাপারে আমি কি কখনো নিজের জ্ঞানের চেয়ে বেশি জোর দিয়ে কথা বলেছি?",
+      "পেরিয়ে যাওয়া বছরগুলোর কথা আমি কীভাবে বলি: যেন এক চোর আমার জিনিস নিয়ে যাচ্ছে, নাকি আল্লাহর দেওয়া আর গোনা দিন হিসেবে?",
+      "আমার পরে কী বেঁচে থাকুক বলে আশা করি: শুধু সন্তান আর নাম, নাকি এমন আমল যা হিসাবের দিনে হাজির হবে?"
+    ],
+    "lessonEn": "Do not curse the times or treat death as the end: the days are turned by Allah, and this life is not the only one.",
+    "lessonBn": "সময়কে গালি দেবেন না, মৃত্যুকেও শেষ ভাববেন না। দিনগুলো আল্লাহই ঘোরান, আর এই জীবনই একমাত্র জীবন নয়।"
   }
 };
 

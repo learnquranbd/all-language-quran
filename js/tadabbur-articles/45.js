@@ -1955,6 +1955,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "45:24": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Whole Creed in One Breath",
+          "bn": "এক নিঃশ্বাসে গোটা এক বিশ্বাস"
+        },
+        "p": [
+          {
+            "en": "The previous verse pictured the man who takes his own desire as his god. Here the Qur'an lets such people speak for themselves. Wa-qalu ma hiya illa hayatuna ad-dunya: and they said, it is nothing but our life of this world. At-Tabari paraphrases: there is no life except this present life we are in, and no other life beside it. In the same breath he names the motive: they said it in denial of the raising after death.",
+            "bn": "আগের আয়াতে ছবি ছিল সেই মানুষের, যে নিজের খেয়ালখুশিকে ইলাহ বানিয়ে নিয়েছে। এখানে কুরআন এমন লোকদের মুখেই তাদের কথা তুলে দেয়। ওয়া কালূ মা হিয়া ইল্লা হায়াতুনাদ দুনইয়া: আর তারা বলল, এ তো কেবল আমাদের দুনিয়ার জীবন। তাবারী ব্যাখ্যা করেন: আমরা যে জীবনে আছি তা ছাড়া কোনো জীবন নেই, এর বাইরে আর কোনো জীবনও নেই। সঙ্গে সঙ্গে উদ্দেশ্যটাও তিনি বলে দেন: মৃত্যুর পর পুনরুত্থানকে মিথ্যা বলতেই তারা এ কথা বলত।"
+          },
+          {
+            "en": "Who were the speakers? At-Tabari relays Qatada twice. Once Qatada says: by my life, this is the saying of the idolaters of the Arabs. Elsewhere, on the clause about time, he says the idolaters of Quraysh said it. Al-Baghawi and as-Sa'di identify them simply by their position: those who deny the raising. Al-Qurtubi reads the sentence as three refusals at once: a denial of the Hereafter, a belying of the resurrection, and a cancelling of the recompense.",
+            "bn": "কথাগুলো কারা বলত? তাবারী কাতাদার বক্তব্য দুবার আনেন। একবার কাতাদা বলেন: আমার জীবনের কসম, এ আরবের মুশরিকদের কথা। অন্যত্র, কাল নিয়ে অংশটির ব্যাখ্যায় তিনি বলেন, কথাটা কুরাইশের মুশরিকরা বলেছিল। বাগাভী আর সা'দী তাদের চিনিয়েছেন অবস্থান দিয়ে: যারা পুনরুত্থান অস্বীকার করে। কুরতুবীর চোখে বাক্যটিতে একসঙ্গে তিনটি অস্বীকার আছে। আখিরাতকে অস্বীকার, পুনরুত্থানকে মিথ্যা বলা, আর প্রতিদানকে বাতিল করে দেওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not All Deniers Alike",
+          "bn": "সব অস্বীকারকারী এক রকম নয়"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir widens the circle. He says Allah is reporting the words of the Dahriyya among the disbelievers, a name built from the verse's own word dahr, together with the Arab idolaters who agreed with them in denying the return. The Arab idolaters said it, denying the return. Philosophers he calls ilahiyyun said it, denying both the first beginning and the coming back. And philosophers who denied any Maker said it too, holding that every thirty-six thousand years everything returns to what it was.",
+            "bn": "ইবন কাসীর বৃত্তটা আরও বড় করেন। তাঁর মতে আল্লাহ এখানে কাফেরদের মধ্যে দাহরিয়াদের কথা জানাচ্ছেন। নামটা এসেছে আয়াতেরই শব্দ দাহর থেকে। সঙ্গে আছে আরবের সেই মুশরিকরা, যারা আখিরাত অস্বীকারে তাদের সঙ্গে একমত ছিল। আরবের মুশরিকরা এ কথা বলত পুনরুত্থান অস্বীকার করে। যে দার্শনিকদের তিনি ইলাহিয়্যূন বলেন, তারাও বলত, তারা প্রথম সৃষ্টি আর ফিরে আসা দুটোই অস্বীকার করত। আর যে দার্শনিকরা কোনো স্রষ্টাই মানত না, তারাও বলত। তাদের ধারণা, প্রতি ছত্রিশ হাজার বছরে সবকিছু আগের অবস্থায় ফিরে যায়।"
+          },
+          {
+            "en": "They claimed, he adds, that this cycle had repeated without end, and so they defied what reason accepts and belied what revelation transmits; that is why they said nothing destroys us but time. Al-Qurtubi sorts the idolaters a little differently. They were of kinds, he writes: among them those who said this, among them those who affirmed a Maker yet denied the raising, and among them those who doubted the raising without firmly denying it. The two agree on the core, a denial of the return, and draw its borders differently.",
+            "bn": "তিনি আরও বলেন, তাদের দাবি ছিল এ চক্র অসংখ্যবার ঘুরেছে। এভাবে তারা যুক্তির বিরুদ্ধে জেদ ধরেছে, আর ওহীর মাধ্যমে আসা খবরকে মিথ্যা বলেছে। এ কারণেই তারা বলত, কাল ছাড়া কিছুই আমাদের ধ্বংস করে না। কুরতুবী মুশরিকদের ভাগ করেন একটু অন্যভাবে। তাঁর ভাষায় তারা ছিল কয়েক ধরনের। একদল এই কথা বলত। আরেক দল স্রষ্টাকে মানত, কিন্তু পুনরুত্থান অস্বীকার করত। আর এক দল পুনরুত্থান নিয়ে সন্দেহে ছিল, দৃঢ়ভাবে অস্বীকারও করত না। মূল কথায় দুজন একমত, সেটা হলো আখিরাত অস্বীকার। সীমারেখা টানেন দুজন দুভাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Living On Through Sons",
+          "bn": "সন্তানের মধ্যে বেঁচে থাকা"
+        },
+        "p": [
+          {
+            "en": "Namutu wa-nahya: we die and we live. Taken in order the words look reversed, since living comes before dying. At-Tabari's first explanation keeps the order and shifts the subject: we ourselves die, and our sons live after us. They counted their children's life as their own life, he says, because the children are from them and a part of them, so through their children's living it was as if they were alive.",
+            "bn": "নামূতু ওয়া নাহইয়া: আমরা মরি আর বাঁচি। ক্রম ধরে পড়লে কথাটা উল্টো মনে হয়, কারণ বাঁচা আগে, মরা পরে। তাবারীর প্রথম ব্যাখ্যা ক্রম ঠিক রাখে, বদলায় কর্তাকে। আমরা নিজেরা মরি, আর আমাদের পরে আমাদের ছেলেরা বেঁচে থাকে। তিনি বলেন, সন্তানের জীবনকে তারা নিজেদের জীবন বলে গণ্য করত। কারণ সন্তান তাদেরই থেকে, তাদেরই অংশ। তাই সন্তান বেঁচে থাকলে যেন তারাও বেঁচে আছে।"
+          },
+          {
+            "en": "He supports it from ordinary speech: people say, he has not died who left behind a son like so-and-so, because his memory lives on through the son, as though he were alive and not dead. Al-Qurtubi gives the same sense from al-Kalbi: we die and our children live. Al-Baghawi states it as the fathers die and the sons live. On this reading their only continuance was through their descendants, on this earth.",
+            "bn": "মানুষের সাধারণ কথাবার্তা থেকে তিনি এর সমর্থন আনেন। লোকে বলে, অমুকের মতো ছেলে রেখে গেছে যে, সে মরেনি। কারণ ছেলের মধ্যে দিয়ে তার স্মৃতি বেঁচে থাকে, যেন সে মরেনি, জীবিতই আছে। কুরতুবী একই অর্থ আনেন কালবী থেকে: আমরা মরি, আর আমাদের সন্তানরা বাঁচে। বাগাভীর ভাষায়: বাবারা মরে, ছেলেরা বাঁচে। এ পাঠে তাদের টিকে থাকা বলতে শুধু বংশধরদের ভেতর দিয়ে, এই পৃথিবীতেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Death Named Before Life",
+          "bn": "জীবনের আগে মৃত্যুর উল্লেখ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari allows a second sense. The words may mean we live and we die, with life first in meaning though death is named first, just as one says qumtu wa-qa'adtu, I stood and sat, meaning I sat and stood. The Arabs do this with wa in particular, he explains, when they report that two things happened or will happen without meaning to say which came first. The aim is only that they are sometimes alive and sometimes dead.",
+            "bn": "তাবারী দ্বিতীয় একটি অর্থেরও সুযোগ রাখেন। কথাটার মানে হতে পারে, আমরা বাঁচি আর মরি। উল্লেখে মৃত্যু আগে এলেও অর্থে জীবনই আগে। যেমন কেউ বলে কুমতু ওয়া কাআদতু, আমি দাঁড়ালাম ও বসলাম, অথচ বোঝায় আগে বসেছি, পরে দাঁড়িয়েছি। তিনি বলেন, আরবরা বিশেষ করে ওয়া দিয়ে এমনটা করে। দুটি ঘটনা ঘটেছে বা ঘটবে, শুধু এটুকু জানানোই তখন উদ্দেশ্য, কোনটা আগে সেটা নয়। এখানেও লক্ষ্য কেবল এটুকু যে তারা কখনো জীবিত, কখনো মৃত।"
+          },
+          {
+            "en": "Al-Baghawi records the same view from az-Zajjaj: we die and we live, the wa being for joining. Al-Qurtubi lists it as a case of fronting and deferring, so that the sense is we live and we die, and he says this is the reading of Ibn Mas'ud (RA). He also notes a reading nuhya, with the first letter voweled u. Ibn Kathir takes another line: some people die while others live on, and there is no return and no Resurrection.",
+            "bn": "বাগাভী একই মত আনেন যাজ্জাজ থেকে: আমরা মরি ও বাঁচি, আর ওয়া এখানে শুধু দুটোকে একত্র করার জন্য। কুরতুবী একে আগে-পরে করার দৃষ্টান্ত হিসেবে উল্লেখ করেন। তখন অর্থ দাঁড়ায়, আমরা বাঁচি ও মরি। তিনি বলেন, ইবন মাসউদ (রাঃ)-এর কিরাআত এমনই। তিনি নুহইয়া নামে, প্রথম অক্ষরে পেশসহ, আরেকটি কিরাআতের কথাও বলেন। ইবন কাসীর ভিন্ন পথ ধরেন: কিছু মানুষ মরে, কিছু মানুষ বেঁচে থাকে। আখিরাত বলে কিছু নেই, কিয়ামতও নেই।"
+          },
+          {
+            "en": "Al-Qurtubi has that sense too, introduced with qila, it was said: some of us die and some of us live. As-Sa'di frames it as custom and the running course of night and day: people die and people live, and whoever has died does not go back to Allah and is not repaid for his deeds. Al-Qurtubi closes with two more qilas: our traces live on, which would be a life of remembrance; or they were pointing to the transmigration of souls. None is ranked here.",
+            "bn": "কুরতুবীর কাছেও এ অর্থ আছে, 'বলা হয়েছে' কথাটি দিয়ে: আমাদের কেউ মরে, কেউ বাঁচে। সা'দী একে দেখেন অভ্যাস আর রাত-দিনের চলমান নিয়ম হিসেবে। কিছু মানুষ মরে, কিছু মানুষ বাঁচে। আর যে মরে গেল, সে আল্লাহর কাছে ফেরে না, তার আমলের প্রতিদানও পায় না। কুরতুবী শেষে আরও দুটি 'বলা হয়েছে' আনেন। এক, আমাদের রেখে যাওয়া চিহ্ন বেঁচে থাকে, অর্থাৎ স্মৃতির জীবন। দুই, তারা আত্মার দেহান্তরের দিকে ইশারা করছিল। এখানে কোনোটিকে এগিয়ে রাখা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Days, Years and a Lifespan",
+          "bn": "দিন, বছর আর আয়ুষ্কাল"
+        },
+        "p": [
+          {
+            "en": "Wa ma yuhlikuna illa ad-dahr: and nothing destroys us but time. At-Tabari glosses it as nothing destroys us and brings us to nothing except the passing of nights and days and the length of life. They said it, he adds, in denial that they had a Lord who brings them to an end and destroys them. Al-Baghawi joins the alternation of night and day to the passing of time and the length of life.",
+            "bn": "ওয়া মা ইউহলিকুনা ইল্লাদ দাহর: আর কাল ছাড়া কিছুই আমাদের ধ্বংস করে না। তাবারীর ব্যাখ্যা: রাত-দিনের আসা-যাওয়া আর দীর্ঘ আয়ু ছাড়া আর কিছু আমাদের ধ্বংস করে না, নিঃশেষও করে না। তিনি যোগ করেন, তাদের এমন এক রব আছেন যিনি তাদের শেষ করেন ও ধ্বংস করেন, এ কথা অস্বীকার করতেই তারা এমন বলত। বাগাভী সময়ের বয়ে চলা আর দীর্ঘ আয়ুর সঙ্গে রাত-দিনের পালাবদলের কথাও জুড়ে দেন।"
+          },
+          {
+            "en": "The early glosses are short. At-Tabari's chains give Mujahid: az-zaman, time; and Qatada: al-'umr, the lifespan. Al-Qurtubi reports Mujahid as the years and the days, gives Qatada's lifespan, and remarks that the meaning is one. He adds two more voices. Qutrub took ad-dahr here to mean death, citing a line of Abu Dhu'ayb. 'Ikrima glossed it as and nothing destroys us but Allah. At-Tabari and al-Qurtubi also mention a reading illa dahrun yamurru, except a time that passes, which at-Tabari places in Ibn Mas'ud's copy.",
+            "bn": "প্রথম যুগের ব্যাখ্যাগুলো সংক্ষিপ্ত। তাবারীর সনদে মুজাহিদ বলেন: আয-যামান, সময়। কাতাদা বলেন: আল-উমর, আয়ুষ্কাল। কুরতুবী মুজাহিদের কথা আনেন বছর আর দিন হিসেবে, কাতাদার আয়ুষ্কালের কথাও আনেন, আর বলেন অর্থ একই। তিনি আরও দুজনের মত যোগ করেন। কুতরুব এখানে দাহর মানে বুঝেছেন মৃত্যু, আর এর পক্ষে আবু যুআইবের এক পঙক্তি উদ্ধৃত করেছেন। ইকরিমার ব্যাখ্যা: আল্লাহ ছাড়া কেউ আমাদের ধ্বংস করে না। তাবারী ও কুরতুবী ইল্লা দাহরুন ইয়ামুররু, অর্থাৎ বয়ে চলা কাল ছাড়া, এমন এক কিরাআতের কথাও বলেন। তাবারী একে রাখেন ইবন মাসউদ (রাঃ)-এর মুসহাফে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an explains that dahr means time from the beginning of the world to its end, and also a very long stretch of time. On its account, the deniers held that their life and death have nothing to do with Divine will and command. Limbs, organs and abilities wear down with constant use; with the passing of time the body's matter dissolves and is destroyed; and that, they said, is the whole of human existence.",
+            "bn": "মাআরিফুল কুরআন বলে, দাহর মানে পৃথিবীর শুরু থেকে শেষ পর্যন্ত সময়, আবার খুব দীর্ঘ কালকেও দাহর বলে। এর বর্ণনায় অস্বীকারকারীদের মত ছিল, তাদের জীবন-মৃত্যুর সঙ্গে আল্লাহর ইচ্ছা ও হুকুমের কোনো সম্পর্ক নেই। বারবার ব্যবহারে অঙ্গপ্রত্যঙ্গ আর শক্তি ক্ষয়ে যায়। সময়ের সঙ্গে দেহের উপাদান গলে যায়, নষ্ট হয়ে যায়। তাদের কথায়, মানুষের অস্তিত্ব বলতে এটুকুই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reviling the Turning of Days",
+          "bn": "রাত-দিনের পালাকে গালি"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi and Ibn Kathir both bring one hadith of Abu Hurayrah (RA) to this verse. Al-Qurtubi says the words from Allah said to the end are the text and wording of al-Bukhari, and that Muslim and Abu Dawud record it too; Ibn Kathir names the two Sahihs, Abu Dawud and an-Nasa'i. In Sahih al-Bukhari (4826), Allah's Messenger ﷺ said: \"Allah said, 'The son of Adam hurts me for he abuses Time though I am Time: in My Hands are all things, and I cause the revolution of day and night.'\"",
+            "bn": "কুরতুবী ও ইবন কাসীর দুজনেই এ আয়াতের আলোচনায় আবু হুরায়রা (রাঃ)-এর একটি হাদীস আনেন। কুরতুবী বলেন, 'আল্লাহ বলেন' থেকে শেষ পর্যন্ত কথাগুলো বুখারীর মূল পাঠ ও শব্দ। মুসলিম ও আবু দাউদও এটি বর্ণনা করেছেন। ইবন কাসীর নাম নেন দুই সহীহ, আবু দাউদ ও নাসাঈর। সহীহ বুখারীতে (৪৮২৬) আছে, রাসূলুল্লাহ ﷺ বলেছেন: \"আল্লাহ আযযা ওয়া জাল্লা বলেন: আদম সন্তান আমাকে কষ্ট দেয়। সে কালকে গালি দেয়, অথচ আমিই কাল। সব বিষয় আমার হাতে, রাত আর দিনকে আমিই ঘোরাই।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "Muslim records it as well (2246), through several chains and in close wordings, one of which has the son of Adam saying ya khaybat ad-dahr, woe to time. This article quotes al-Bukhari's wording alone. The wording quoted here does not itself mention the verse. What joins the two is that they share a word, ad-dahr, and share a mistake: making time the agent of what happens.",
+            "bn": "মুসলিমও এটি বর্ণনা করেছেন (২২৪৬), কয়েকটি সনদে, কাছাকাছি শব্দে। তার একটিতে আছে, আদম সন্তান বলে ইয়া খাইবাতাদ দাহর, হায় রে পোড়া কাল! এ প্রবন্ধে শুধু বুখারীর শব্দই উদ্ধৃত হলো। এখানে উদ্ধৃত শব্দে আয়াতটির উল্লেখ নেই। দুটিকে জোড়ে একটি অভিন্ন শব্দ, আদ-দাহর। আর মিলে যায় একটি ভুল: যা ঘটে তার কর্তা বানানো হয় সময়কে।"
+          },
+          {
+            "en": "Some reports tie the hadith to the verse more tightly. At-Tabari says it was mentioned that the verse came down over the habit of cursing time, and gives a chain through Ibn 'Uyaynah, raised to the Prophet ﷺ, joining the verse and the divine words in one narration; Ibn Kathir calls that wording very strange. Al-Qurtubi relays a similar occasion from Ibn 'Uyaynah himself, ungraded. At-Tabari also relays through Ibn Ishaq a different divine saying about a loan, and al-Baghawi adds chains of his own. None is used here.",
+            "bn": "কিছু বর্ণনা হাদীসটিকে আয়াতের সঙ্গে আরও শক্ত করে জুড়ে দেয়। তাবারী বলেন, কথিত আছে যে কাল-কে গালি দেওয়ার অভ্যাস নিয়েই আয়াতটি নাযিল হয়েছিল। এর পক্ষে তিনি ইবন উয়াইনার মাধ্যমে নবী ﷺ পর্যন্ত পৌঁছানো একটি সনদ আনেন, যাতে আয়াত আর আল্লাহর বাণী একই বর্ণনায় জোড়া লাগানো। ইবন কাসীর সে শব্দরূপকে বলেন খুবই গরীব, অর্থাৎ বিরল। কুরতুবী ইবন উয়াইনার নিজের মুখে একই ধরনের শানে নুযূল আনেন, কোনো মান উল্লেখ ছাড়া। তাবারী ইবন ইসহাকের মাধ্যমে ঋণ চাওয়া নিয়ে আরেকটি ভিন্ন কুদসী বর্ণনাও আনেন। বাগাভী আনেন নিজের কিছু সনদ। এগুলোর কোনোটিই এখানে ব্যবহার করা হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whether Dahr Is a Name",
+          "bn": "দাহর কি আল্লাহর নাম"
+        },
+        "p": [
+          {
+            "en": "What does I am Time mean? Ibn Kathir reports ash-Shafi'i, Abu 'Ubaydah and other imams on the related wording, do not revile time, for Allah is time. In their days of ignorance, they explain, when hardship, trial or disaster struck the Arabs, they would say ya khaybat ad-dahr. They assigned those acts to time and reviled it, while the one who did them was Allah; so it was as if they reviled Allah, since He is the real doer. Ibn Kathir calls this the best that has been said.",
+            "bn": "আমিই কাল, এ কথার অর্থ কী? ইবন কাসীর শাফিঈ, আবু উবাইদা ও আরও কয়েকজন ইমামের ব্যাখ্যা আনেন, কাছাকাছি একটি শব্দরূপ নিয়ে: কালকে গালি দিয়ো না, কারণ আল্লাহই কাল। তাঁরা বলেন, জাহিলিয়াতের যুগে আরবদের উপর কষ্ট, বিপদ বা দুর্যোগ এলে তারা বলত, ইয়া খাইবাতাদ দাহর। ঘটনাগুলোর দায় তারা চাপাত সময়ের উপর, আর সময়কে গালি দিত। অথচ এসব যিনি ঘটান, তিনি আল্লাহ। ফলে গালিটা যেন আল্লাহকেই দেওয়া হতো, কারণ প্রকৃত কর্তা তিনিই। ইবন কাসীর বলেন, এ ব্যাখ্যাই সবচেয়ে উত্তম।"
+          },
+          {
+            "en": "Al-Baghawi explains it the same way. It was the Arabs' habit to blame and revile time when calamities came, ascribing their misfortunes to it and saying the blows of time had struck them, as Allah reports of them in this verse. When they did so they were reviling the one who did those things, and so their reviling went back to Allah.",
+            "bn": "বাগাভীর ব্যাখ্যাও একই। বিপদ এলে কালকে দোষ দেওয়া আর গালি দেওয়া ছিল আরবদের অভ্যাস। দুর্ভোগের দায় তারা সময়ের উপর চাপাত, বলত কালের আঘাত তাদের উপর পড়েছে। আল্লাহ এ আয়াতে তাদের সে কথাই জানিয়েছেন। এমন করতে গিয়ে তারা আসলে গালি দিত সেই সত্তাকে, যিনি ঘটনাগুলো ঘটান। তাই তাদের গালি গিয়ে পড়ত আল্লাহর উপর।"
+          },
+          {
+            "en": "Whether ad-dahr is therefore one of Allah's names, the sources answer differently. Al-Qurtubi reports both views: some took this hadith as proof that ad-dahr is among the names of Allah, while scholars who did not count it a name said the words came as a rebuttal of the Arabs, who believed time was the doer. Ibn Kathir holds that counting it among the Most Beautiful Names is an error, and Ma'arif says it does not follow, Allah being called so figuratively.",
+            "bn": "তাহলে আদ-দাহর কি আল্লাহর নামগুলোর একটি? সূত্রগুলো এর উত্তর দেয় ভিন্ন ভিন্নভাবে। কুরতুবী দুটো মতই আনেন। কেউ কেউ এ হাদীসকে প্রমাণ ধরেছেন যে আদ-দাহর আল্লাহর নামগুলোর একটি। আর যে আলেমরা একে নাম ধরেননি, তাঁদের মতে কথাটি এসেছে আরবদের জবাবে, যারা সময়কেই কর্তা মনে করত। ইবন কাসীরের মতে একে আসমাউল হুসনার মধ্যে গণ্য করা ভুল। মাআরিফ বলে, এ থেকে নাম হওয়া প্রমাণিত হয় না, আল্লাহকে এখানে রূপক অর্থে দাহর বলা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Claim With No Footing",
+          "bn": "ভিত্তিহীন এক দাবি"
+        },
+        "p": [
+          {
+            "en": "Wa ma lahum bi-dhalika min 'ilm: and they have no knowledge of that. At-Tabari specifies the knowledge they lack as certain knowledge. They say it, he explains, by conjecture, with no news that came to them from Allah and no proof in their hands of its truth. Al-Baghawi says simply that they did not say it from any knowledge they had. Al-Qurtubi remarks that min here is grammatically extra, and that they said what they said while doubting.",
+            "bn": "ওয়া মা লাহুম বিযালিকা মিন ইলম: এ ব্যাপারে তাদের কোনো জ্ঞান নেই। তাবারী স্পষ্ট করেন, তাদের যে জ্ঞান নেই তা হলো নিশ্চিত জ্ঞান। তাঁর ব্যাখ্যায়, তারা কথাটা বলে আন্দাজে। আল্লাহর কাছ থেকে তাদের কাছে কোনো খবর আসেনি, আর কথাটা যে সত্য তার কোনো প্রমাণও তাদের হাতে নেই। বাগাভী সোজা বলেন, তারা জেনেশুনে এ কথা বলেনি। কুরতুবী জানান, এখানে 'মিন' শব্দটি ব্যাকরণের দিক থেকে অতিরিক্ত। আর তারা যা বলেছে, সন্দেহের মধ্যে থেকেই বলেছে।"
+          },
+          {
+            "en": "In hum illa yazunnun: they only suppose. At-Tabari: they are only in supposition and doubt about it, and Allah reports that they were confused about the truth of what their tongues pronounced. Ibn Kathir glosses it as they fancy and imagine; the Muyassar, they speak only from supposition, fancy and imagination. As-Sa'di draws the consequence: they denied the return and belied the truthful messengers with no evidence that led them there and no proof. The same root returns on the Day itself in 45:32, which is left to its own article.",
+            "bn": "ইন হুম ইল্লা ইয়াযুন্নূন: তারা কেবল ধারণা করে। তাবারী বলেন, এ ব্যাপারে তারা কেবল ধারণা আর সন্দেহের মধ্যে আছে। আল্লাহ জানাচ্ছেন, মুখে তারা যা উচ্চারণ করে, তার সত্যতা নিয়ে নিজেরাই দিশাহারা। ইবন কাসীরের ব্যাখ্যা: তারা কল্পনা করে, মনগড়া ধারণা করে। মুয়াসসার বলে, তারা কথা বলে শুধু ধারণা, কল্পনা আর খেয়াল থেকে। সা'দী এর পরিণতি টানেন: কোনো দলিল ছাড়া, কোনো প্রমাণ ছাড়া তারা আখিরাত অস্বীকার করেছে, সত্যবাদী রাসূলদের মিথ্যা বলেছে। একই ধাতু আবার ফিরে আসে খোদ কিয়ামতের দিনে, ৪৫:৩২ আয়াতে। সে আলোচনা সে আয়াতের প্রবন্ধেই থাকুক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Cursing the Times Today",
+          "bn": "আজকের দিনে সময়কে দোষ দেওয়া"
+        },
+        "p": [
+          {
+            "en": "The verse quotes the creed of people who denied the raising, and the commentators identify them as the idolaters of the Arabs and those who shared their view. It describes what it describes, and it licenses nothing against any living person or community. No one is to be labelled, scorned or harmed on its strength, including a neighbour or relative who doubts the Hereafter or denies it. The verse's own reply is a judgement on a claim: there is no knowledge behind it, only supposing.",
+            "bn": "আয়াতটি পুনরুত্থান অস্বীকারকারী একদল মানুষের বিশ্বাস উদ্ধৃত করে। তাফসীরকারেরা তাদের চিনিয়েছেন আরবের মুশরিক আর তাদের সমমনাদের হিসেবে। আয়াত যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। এর জোরে কাউকে তকমা দেওয়া, তুচ্ছ করা বা কষ্ট দেওয়া চলে না, আখিরাত নিয়ে সন্দেহ করেন বা অস্বীকার করেন এমন প্রতিবেশী বা আত্মীয়কেও নয়। আয়াতের নিজের জবাব একটি দাবির উপর রায়: এর পেছনে কোনো জ্ঞান নেই, আছে শুধু ধারণা।"
+          },
+          {
+            "en": "For a believer the verse reaches closer than it first seems. Few Muslims would say there is only this life, yet many say the times are cruel, that the years stole something, that a day was cursed. The hadith quoted above treats such words as reaching past time to the One who turns the night and day. A plain habit follows: when something hurts, remember who the true Doer is, and live as someone who expects to return to Him.",
+            "bn": "একজন মুমিনের জন্য আয়াতটি প্রথম দেখায় যতটা মনে হয়, তার চেয়ে বেশি কাছে এসে দাঁড়ায়। এই জীবনই সব, এমন কথা খুব কম মুসলমানই বলবেন। কিন্তু সময়টা বড় নিষ্ঠুর, বছরগুলো কিছু কেড়ে নিয়ে গেল, দিনটাই অলক্ষুনে, এমন কথা অনেকেই বলি। উপরের হাদীস বলে, এ ধরনের কথা সময়কে পেরিয়ে গিয়ে পৌঁছায় তাঁর কাছে, যিনি রাত আর দিনকে ঘোরান। এখান থেকে একটি সহজ অভ্যাস বেরিয়ে আসে। কষ্ট এলে মনে করুন প্রকৃত কর্তা কে, আর এমনভাবে বাঁচুন যেন তাঁর কাছেই ফিরে যাওয়ার অপেক্ষায় আছেন।"
+          }
+        ]
+      }
+    ]
+  },
   "45:27": {
     "sections": [
       {
