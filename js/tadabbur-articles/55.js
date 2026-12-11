@@ -3951,6 +3951,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "55:64": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Whole Verse in One Word",
+          "bn": "একটি শব্দেই পুরো আয়াত"
+        },
+        "p": [
+          {
+            "en": "Mudhammatan: the two of them, dark green. In Arabic this verse is a single word. It stands in the second description of gardens in Surat ar-Rahman, which opened at 55:62 with wa-min dunihima jannatan, and below those two are two gardens. The refrain at 55:63 falls between that announcement and this one word, and the refrain at 55:65 follows it at once. Then 55:66 adds two gushing springs, and 55:68 fruit, palms and pomegranates.",
+            "bn": "মুদহাম্মাতান: বাগান দুটি ঘন সবুজ। আরবিতে আয়াতটি একটিমাত্র শব্দ। সূরা আর-রাহমানে বাগানের দ্বিতীয় বর্ণনা শুরু হয়েছে ৫৫:৬২ আয়াতে: ওয়া মিন দূনিহিমা জান্নাতান, আর ওই দুটির নিচে আরও দুটি বাগান। ঘোষণা আর এই এক শব্দের মাঝে আসে ৫৫:৬৩ আয়াতের ধুয়া, আর শব্দটির ঠিক পরেই আবার ধুয়া, ৫৫:৬৫ আয়াতে। তারপর ৫৫:৬৬ যোগ করে উথলে ওঠা দুটি ঝরনা, আর ৫৫:৬৮ আনে ফলমূল, খেজুর আর ডালিম।"
+          },
+          {
+            "en": "The word is dual, agreeing with jannatan, the two gardens of 55:62. Its subject is left unspoken, and as-Sa'di supplies it plainly: wa-tilka l-jannatani mudhammatan, and those two gardens are dark green. The surah has done this before, since it opens with a single word too, ar-Rahman, at 55:1. Ma'arif al-Qur'an simply notes that this is a one-word verse. The question this article follows is how much one word can carry: a colour, the cause behind the colour, and, for some commentators, a comparison with the first pair.",
+            "bn": "শব্দটি দ্বিবচন, ৫৫:৬২ আয়াতের জান্নাতান, অর্থাৎ দুই বাগানের সঙ্গে মিল রেখে। কর্তা উহ্য রাখা হয়েছে। সা'দী তা সোজাসুজি বসিয়ে দেন: ওয়া তিলকাল জান্নাতানি মুদহাম্মাতান, আর ওই দুই বাগান ঘন সবুজ। সূরাটি এ কাজ আগেও করেছে। এর শুরুই একটি শব্দে, ৫৫:১ আয়াতে: আর-রাহমান। মাআরিফুল কুরআন শুধু এটুকু বলে যে এটি এক শব্দের আয়াত। এই প্রবন্ধ খুঁজবে, একটি শব্দ কতখানি বইতে পারে। একটি রং, রঙের পেছনের কারণ, আর কোনো কোনো তাফসীরকারের মতে প্রথম জোড়া বাগানের সঙ্গে একটি তুলনা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Green So Deep It Darkens",
+          "bn": "সবুজ যখন কালচে হয়ে আসে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari glosses the word in one phrase: musawaddatani min shiddati khudratihima, turned towards black by the intensity of their green. He then writes that the people of interpretation said something similar to what he had said, and he lists their reports under that single heading. He opens no disagreement here. In his presentation the green and the dark are not rival readings. They are one colour seen at its fullest, a green so strong that it shades into black.",
+            "bn": "তাবারী শব্দটির ব্যাখ্যা দেন এক বাক্যাংশে: মুসওয়াদ্দাতানি মিন শিদ্দাতি খুদরাতিহিমা, সবুজের তীব্রতায় কালোর দিকে চলে যাওয়া দুই বাগান। তারপর লেখেন, তাফসীরের আলেমরাও তাঁর কথার মতোই বলেছেন, আর তাঁদের বর্ণনাগুলো তিনি ওই এক শিরোনামের নিচেই সাজিয়ে দেন। এখানে তিনি কোনো মতভেদের কথা তোলেন না। তাঁর উপস্থাপনায় সবুজ আর কালো দুটি প্রতিদ্বন্দ্বী ব্যাখ্যা নয়। একই রং, পূর্ণতায় পৌঁছে, এত গাঢ় সবুজ যে কালোয় গিয়ে মেশে।"
+          },
+          {
+            "en": "The shorter commentaries draw the same picture. The Muyassar says: these two gardens are green, their green has grown intense until it inclined towards black. As-Sa'di says: black from the intensity of green, which is the trace of watering. The abridged English Ibn Kathir has: dark, because of the intense irrigation. Ma'arif al-Qur'an renders the word dark green with foliage, and explains that it describes a meadow or garden taking on a dark green hue inclining to black through abundant moisture or irrigation.",
+            "bn": "সংক্ষিপ্ত তাফসীরগুলোও একই ছবি আঁকে। মুয়াসসার বলে, এই দুই বাগান সবুজ, সবুজ এতটা গাঢ় হয়েছে যে কালোর দিকে ঝুঁকে পড়েছে। সা'দীর ভাষায়, সবুজের তীব্রতায় কালো, আর এই সবুজ পানি পাওয়ার ছাপ। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে আছে: প্রচুর সেচের কারণে গাঢ়। মাআরিফুল কুরআন শব্দটির অর্থ করে পাতায় ভরা ঘন সবুজ। ব্যাখ্যায় বলে, প্রচুর আর্দ্রতা বা সেচে কোনো মাঠ বা বাগান যখন কালোর দিকে ঝোঁকা গাঢ় সবুজ রং ধরে, তখন এ শব্দ বলা হয়।"
+          },
+          {
+            "en": "So the translators who write dark green and the commentators who write black are describing the same thing from its two ends. The English rendering used in this app, dark green, and the Bengali one, ghana sabuj, deep green, both keep the green and let the darkness live in the adjective. The Arabic word holds both at once, and none of the commentators consulted lets either half go.",
+            "bn": "তাই যে অনুবাদক লেখেন ঘন সবুজ, আর যে তাফসীরকার লেখেন কালো, তাঁরা একই জিনিসের দুই প্রান্ত থেকে বর্ণনা দিচ্ছেন। এই অ্যাপের ইংরেজি অনুবাদে আছে dark green, আর বাংলা অনুবাদে ঘন সবুজ। দুটোতেই সবুজ রয়ে গেছে, আর গাঢ়ত্বটা ধরা আছে বিশেষণে। আরবি শব্দটি দুটোকেই একসঙ্গে ধরে রাখে। যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এর কোনো অর্ধেক ছেড়ে দেয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Question From the Minbar",
+          "bn": "মিম্বার থেকে একটি প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "The earliest glosses at-Tabari records are short. From Ibn Abbas (RA), by way of Ali ibn Abi Talha: khadrawani, two green ones. Through Sa'id ibn Jubayr the same single word comes from Ibn Abbas by more than one route. A third report from him, through Muhammad ibn Sa'd and his fathers and uncles, adds the cause: green from watering. As at-Tabari gives it, that report then continues with wa-yuqalu, and it is said: multaffatani, intertwined, a picture of thick, tangled branches.",
+            "bn": "তাবারী যে প্রাচীনতম ব্যাখ্যাগুলো এনেছেন, সেগুলো খুব ছোট। আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) বলেন: খাদরাওয়ানি, দুটি সবুজ বাগান। সাঈদ ইবন জুবাইরের মাধ্যমে ইবন আব্বাস থেকে একই এক শব্দ এসেছে একাধিক পথে। মুহাম্মাদ ইবন সা'দ ও তাঁর পিতা-চাচাদের সূত্রে তাঁর তৃতীয় এক বর্ণনা কারণটাও জুড়ে দেয়: পানি পেয়ে সবুজ। তাবারীর উদ্ধৃতিতে এই বর্ণনা এরপর বলে, ওয়া ইউকালু, আর বলা হয়: মুলতাফফাতানি, জড়াজড়ি করা। এ আরেক ছবি, ঘন জট-পাকানো ডালপালার।"
+          },
+          {
+            "en": "One scene in at-Tabari's list stands apart. Haritha ibn Sulayman as-Sulami said he heard Ibn az-Zubayr (RA) explaining this verse from the minbar, asking: do you know what mudhammatan is? Then he answered: green from watering. At-Tabari gives the report by three chains, all through Isma'il ibn Abi Khalid from Haritha. The scene is small, but it shows one word of the Qur'an being taught to a gathering: a question first, and then a plain answer.",
+            "bn": "তাবারীর তালিকায় একটি দৃশ্য আলাদা করে চোখে পড়ে। হারিসা ইবন সুলাইমান আস-সুলামী বলেন, তিনি শুনেছেন ইবন যুবাইর (রাঃ) মিম্বারে দাঁড়িয়ে এই আয়াতের তাফসীর করছেন। তিনি জিজ্ঞেস করলেন: তোমরা কি জানো মুদহাম্মাতান কী? তারপর নিজেই উত্তর দিলেন: পানি পেয়ে সবুজ। তাবারী বর্ণনাটি এনেছেন তিনটি সনদে, তিনটিই ইসমাঈল ইবন আবী খালিদ হয়ে হারিসা থেকে। ছোট্ট দৃশ্য, তবু এতে দেখা যায় কুরআনের একটি শব্দ লোকজনকে কীভাবে শেখানো হচ্ছে। আগে প্রশ্ন, তারপর সোজা উত্তর।"
+          },
+          {
+            "en": "Others in at-Tabari's list say the same in nearly the same words: Atiyya, green from watering, and Abu Salih, green from watering. Ibn Kathir, in the Arabic, gives the line from Ibn Abbas through Sa'id ibn Jubayr as Ibn Abi Hatim relays it, and then names those from whom something similar is reported: Abu Ayyub al-Ansari, Abdullah ibn az-Zubayr, Abdullah ibn Abi Awfa, Ikrima, Sa'id ibn Jubayr, Mujahid in one of his narrations, Ata, Atiyya al-Awfi, al-Hasan al-Basri, Yahya ibn Rafi and Sufyan ath-Thawri.",
+            "bn": "তাবারীর তালিকার আরও কয়েকজন প্রায় একই ভাষায় একই কথা বলেন। আতিয়্যা বলেন, পানি পেয়ে সবুজ। আবূ সালিহও বলেন, পানি পেয়ে সবুজ। ইবন কাসীর তাঁর আরবি তাফসীরে ইবন আবী হাতিমের বর্ণনায় সাঈদ ইবন জুবাইরের সূত্রে ইবন আব্বাসের কথাটি আনেন। তারপর তাঁদের নাম দেন, যাঁদের থেকে এ রকম কথা বর্ণিত হয়েছে: আবূ আইয়ূব আনসারী, আবদুল্লাহ ইবন যুবাইর, আবদুল্লাহ ইবন আবী আওফা, ইকরিমা, সাঈদ ইবন জুবাইর, এক বর্ণনায় মুজাহিদ, আতা, আতিয়্যা আল-আওফী, হাসান বাসরী, ইয়াহইয়া ইবন রাফি আর সুফইয়ান সাওরী।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Darkened, Soft and Full",
+          "bn": "কালচে, কোমল, ভরপুর"
+        },
+        "p": [
+          {
+            "en": "Some reports lean to the dark end. Mujahid, through Ibn Abi Najih, says musawaddatani, turned black. Abu Sinan says the same and adds: from watering. Sa'id ibn Jubayr, in a report through Salim al-Aftas, holds both colours in one sentence: the watering has risen over them, of black and of green. Ibn Zayd, in at-Tabari's report, says: from the green, from the intensity of their green, until they were almost black. And Ibn Kathir, as noted above, counts Mujahid in one narration among those who said green.",
+            "bn": "কিছু বর্ণনা কালোর দিকে ঝোঁকে। ইবন আবী নাজীহের সূত্রে মুজাহিদ বলেন: মুসওয়াদ্দাতানি, কালো হয়ে যাওয়া। আবূ সিনানও তা-ই বলেন, সঙ্গে যোগ করেন: পানি পেয়ে। সালিম আল-আফতাসের সূত্রে সাঈদ ইবন জুবাইর এক বাক্যে দুটি রংই ধরেন: পানির প্রাচুর্য তাদের ছেয়ে ফেলেছে, কালো আর সবুজে। তাবারীর বর্ণনায় ইবন যায়দ বলেন: সবুজের কারণে, সবুজের তীব্রতায়, প্রায় কালো হয়ে যাওয়ার উপক্রম। আর আগেই বলা হয়েছে, ইবন কাসীর একটি বর্ণনায় মুজাহিদকেও সবুজ বলা দলের মধ্যে গুনেছেন।"
+          },
+          {
+            "en": "Others describe how the gardens feel more than how they look. Al-Hasan al-Basri said na'imatani, soft and lush. Qatada, in one report, joins the two: green from watering, soft. In another report from him, through Ma'mar, he gives the reason that ties the whole list together: green from watering, and when the green grows intense it strikes towards black. Muhammad ibn Ka'b, quoted by Ibn Kathir, says mumtali'atani mina l-khudra, filled with greenery.",
+            "bn": "কেউ কেউ বাগানের চেহারার চেয়ে তার স্পর্শের কথা বেশি বলেন। হাসান বাসরী বলেছেন: না'ইমাতানি, কোমল আর সতেজ। কাতাদা একটি বর্ণনায় দুটি মিলিয়ে বলেন: পানি পেয়ে সবুজ, কোমল। মা'মারের সূত্রে তাঁর আরেক বর্ণনা এমন কারণ দেখায়, যা পুরো তালিকাকে এক সুতোয় বাঁধে: পানি পেয়ে সবুজ, আর সবুজ যখন গাঢ় হয়, তখন কালোর দিকে যায়। ইবন কাসীরের উদ্ধৃতিতে মুহাম্মাদ ইবন কা'ব বলেন: মুমতালি'আতানি মিনাল খুদরা, সবুজে ভরপুর।"
+          },
+          {
+            "en": "Set side by side, these are not competing claims. Green, darkened, soft, full, intertwined: each speaker picks out one shade of a single sight. At-Tabari counts them under one heading, as noted earlier, and al-Baghawi folds three of them into his own gloss: soft, black from their watering and the intensity of their green. This article keeps each saying with its own name, because the names are what the sources give, and sets none of them against another.",
+            "bn": "পাশাপাশি রাখলে বোঝা যায়, এগুলো পরস্পরবিরোধী দাবি নয়। সবুজ, কালচে, কোমল, ভরপুর, জড়াজড়ি করা: প্রত্যেকে একই দৃশ্যের একেকটি রং তুলে ধরেছেন। আগেই বলা হয়েছে, তাবারী সবগুলোকে এক শিরোনামে রাখেন। বাগাভী নিজের ব্যাখ্যায় তিনটিকে একসঙ্গে গেঁথে দেন: কোমল, পানির প্রাচুর্য আর সবুজের তীব্রতায় কালো। এই প্রবন্ধ প্রতিটি কথা তার বক্তার নামসহ রেখেছে, কারণ উৎসে নামগুলো এভাবেই আছে। কোনোটিকে অন্যটির বিপরীতে দাঁড় করানো হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Arabs Call Green Black",
+          "bn": "আরবরা যখন সবুজকে কালো বলে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi supplies the word study. Ad-duhma in the language is blackness. A horse is called adham, a camel adham, and a she-camel dahma'. If the colour goes further, he says, until the blackness is intense, the word becomes jawn. He gives the verbs as well, for a horse that turns adham and for a thing that turns black, and then returns to the verse: mudhammatan, two black ones, from the intensity of the green that comes from watering.",
+            "bn": "শব্দের আলোচনা পাওয়া যায় কুরতুবীর কাছে। ভাষায় আদ-দুহমা মানে কালো রং। কালো ঘোড়াকে বলে আদহাম, উটকেও আদহাম, আর উটনীকে দাহমা। তিনি বলেন, রং যদি আরও গাঢ় হয়, কালো যদি তীব্র হয়ে ওঠে, তখন শব্দটা হয় জাওন। ঘোড়া আদহাম হয়ে যাওয়া আর কোনো জিনিস কালো হয়ে যাওয়ার ক্রিয়াপদও তিনি দেন। তারপর ফিরে আসেন আয়াতে: মুদহাম্মাতান মানে দুটি কালো বাগান, পানি পেয়ে সবুজ যে তীব্রতা পায়, সেই তীব্রতায়।"
+          },
+          {
+            "en": "Then comes the line that explains how a garden can be called black at all: wa-l-arabu taqulu li-kulli akhdara aswad, the Arabs call every green thing black. Al-Qurtubi gives examples. The villages of Iraq were named as-Sawad, the black land, for the abundance of their greenery. A dark night is called akhdar, green. And of the saying abada Allahu khadra'ahum, may Allah destroy their green, he says it means their sawad, their black. In this usage the two colour words cross over, each able to stand for the other.",
+            "bn": "এরপর আসে সেই কথা, যা বোঝায় বাগানকে কালো বলা যায় কীভাবে: ওয়াল আরাবু তাকূলু লিকুল্লি আখদারা আসওয়াদ, আরবরা প্রতিটি সবুজ জিনিসকে কালো বলে। কুরতুবী উদাহরণ দেন। ইরাকের গ্রামগুলোর নাম হয়েছিল আস-সাওয়াদ, কালো ভূমি, সেখানকার প্রচুর সবুজের কারণে। অন্ধকার রাতকে বলা হয় আখদার, সবুজ। আর আবাদাল্লাহু খাদরা'আহুম, আল্লাহ তাদের সবুজকে ধ্বংস করুন, এই কথার অর্থ তিনি বলেন, তাদের সাওয়াদ, তাদের কালো। এ ব্যবহারে দুটি রঙের নাম জায়গা বদল করে, একটি অন্যটির হয়ে দাঁড়াতে পারে।"
+          },
+          {
+            "en": "He also cites Labid lamenting the slain of Hawazin: they brought him in a howdah, and behind him were battalions green in the weave of sannawr. Sannawr, al-Qurtubi explains, is a garment of rawhide like a coat of mail. Read with that gloss, the battalions called green are troops dark in their armour. Al-Baghawi adds the farmer's word. Idhamma z-zar', the crop has darkened, is said when blackness rises over it from watering, and a crop so described is mudhamm, the same word the verse puts in the dual.",
+            "bn": "কুরতুবী লাবীদের একটি পঙক্তিও আনেন, যেখানে তিনি হাওয়াযিনের নিহতদের জন্য শোক করছেন: তারা তাকে নিয়ে এল হাওদায়, আর তার পেছনে সান্নাওরের বুননে সবুজ বাহিনী। কুরতুবী বুঝিয়ে দেন, সান্নাওর হলো কাঁচা চামড়ার তৈরি বর্মের মতো পোশাক। এই ব্যাখ্যা ধরে পড়লে, যে বাহিনীকে সবুজ বলা হলো, তারা বর্মে ঢাকা কালচে সৈন্যদল। বাগাভী যোগ করেন কৃষকের মুখের শব্দ। পানি পেয়ে ফসলের উপর যখন কালচে ভাব ছড়িয়ে পড়ে, তখন বলা হয় ইদহাম্মাজ যার', ফসল কালচে হয়েছে। এমন ফসলকে বলে মুদহাম্ম। আয়াত এই শব্দটিকেই দ্বিবচনে এনেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Colour as the Mark of Water",
+          "bn": "রঙে পানির চিহ্ন"
+        },
+        "p": [
+          {
+            "en": "Almost every gloss names a cause along with the colour: ar-riyy, being watered to the full. Ibn Abbas and Ibn az-Zubayr say green from watering, and Qatada, Abu Salih and Atiyya say the same. As-Sa'di calls the green athar ar-riyy, the trace of watering. Ma'arif al-Qur'an speaks of abundant moisture or irrigation. In Ibn Kathir's Arabic, the line from Ibn Abbas reads: they have turned black from greenness, from the intensity of being watered with water.",
+            "bn": "প্রায় প্রতিটি ব্যাখ্যাই রঙের সঙ্গে একটি কারণও বলে: আর-রিয়্যি, তৃপ্তি ভরে পানি পাওয়া। ইবন আব্বাস ও ইবন যুবাইর বলেন, পানি পেয়ে সবুজ। কাতাদা, আবূ সালিহ আর আতিয়্যাও একই কথা বলেন। সা'দী এই সবুজকে বলেন আসারুর রিয়্যি, পানি পাওয়ার ছাপ। মাআরিফুল কুরআন বলে প্রচুর আর্দ্রতা বা সেচের কথা। আর ইবন কাসীরের আরবি তাফসীরে ইবন আব্বাসের কথাটি এমন: সবুজের কারণে তারা কালো হয়ে গেছে, পানির প্রাচুর্যের তীব্রতায়।"
+          },
+          {
+            "en": "That makes the word more than a colour. A garden dark with green is a garden that has never gone thirsty. The verses that follow name the source, for 55:66 places two springs in these same gardens, and the article on that verse treats their gushing. Here the reader is shown the result before the cause is named, much as a dark line of trees seen from far off tells a traveller that water is near.",
+            "bn": "তাই শব্দটি শুধু একটি রং নয়। যে বাগান সবুজে কালচে, সে বাগান কখনো তৃষ্ণার্ত হয়নি। পরের আয়াতগুলো উৎসের নামও বলে দেয়। ৫৫:৬৬ আয়াত এই বাগানগুলোতেই দুটি ঝরনা রাখে, আর তাদের উথলে ওঠার আলোচনা আছে ওই আয়াতের প্রবন্ধে। এখানে কারণের নাম আসার আগেই পাঠককে ফলটা দেখানো হয়। দূর থেকে গাছের কালচে সারি দেখে মুসাফির যেমন বোঝে কাছেই পানি আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Afnan Set Beside Mudhammatan",
+          "bn": "আফনান আর মুদহাম্মাতান পাশাপাশি"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir puts this word to work in an argument. He holds that the first two gardens are higher in grade than these, and gives several proofs. One is the description itself. Of the first pair Allah said dhawata afnan at 55:48, having afnan, extending branches or kinds of delight; of these He said mudhammatan, dark because of intense irrigation. There is no doubt, Ibn Kathir writes, that the first two are better, their branches fresh, youthful and intermingling. He then makes the same kind of comparison for the springs and the fruit.",
+            "bn": "ইবন কাসীর এই শব্দটিকে একটি যুক্তিতে কাজে লাগান। তাঁর মতে প্রথম দুই বাগান মর্যাদায় এগুলোর চেয়ে উঁচু, আর এর পক্ষে তিনি কয়েকটি প্রমাণ দেন। একটি প্রমাণ বর্ণনার ভাষা। প্রথম জোড়া সম্পর্কে আল্লাহ ৫৫:৪৮ আয়াতে বলেছেন যাওয়াতা আফনান, আফনানে ভরা, অর্থাৎ ছড়ানো ডালপালা কিংবা নানা রকম আনন্দ। আর এই জোড়া সম্পর্কে বলেছেন মুদহাম্মাতান, প্রচুর সেচে গাঢ়। ইবন কাসীর লেখেন, কোনো সন্দেহ নেই যে প্রথম দুটি উত্তম, তাদের ডালপালা সতেজ, নবীন, একটা আরেকটার সঙ্গে জড়ানো। ঝরনা আর ফলের বেলাতেও তিনি একই রকম তুলনা করেন।"
+          },
+          {
+            "en": "Ibn Zayd, in at-Tabari's report, also places this verse with the lower pair. He read the first gardens as those of the foremost, then said Allah returned to the companions of the right at 55:62, and gave his gloss of mudhammatan there. That report is quoted in the article on 55:46 and 55:47. Whether below in 55:62 means lower in degree or lower in excellence is a disagreement the article on 55:62 sets out, together with the report of gardens of gold and of silver, so it is not retold here.",
+            "bn": "তাবারীর বর্ণনায় ইবন যায়দও এই আয়াতকে নিচের জোড়ার সঙ্গেই রাখেন। তিনি প্রথম বাগানগুলোকে অগ্রগামীদের বাগান বলে পড়েছেন। তারপর বলেছেন, ৫৫:৬২ আয়াতে আল্লাহ ফিরে এলেন ডান দিকের লোকদের কথায়, আর সেখানেই মুদহাম্মাতানের ব্যাখ্যা দিয়েছেন। বর্ণনাটি উদ্ধৃত আছে ৫৫:৪৬ ও ৫৫:৪৭ আয়াতের প্রবন্ধে। ৫৫:৬২ আয়াতের নিচে মানে মর্যাদায় নিচে নাকি শ্রেষ্ঠত্বে নিচে, এ নিয়ে মতভেদ আছে। ৫৫:৬২ আয়াতের প্রবন্ধ সেই মতভেদ আর সোনা ও রুপার বাগানের বর্ণনা তুলে ধরেছে, তাই এখানে আর বলা হলো না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an adds a caution. This description is not assigned to the first two gardens, it says, but that does not necessarily imply that they lack it; the first pair is described as having many branches, and that comprehends the quality of dark green as well. The article on 55:66 carries the same caution over to the springs. Both views are given here as their authors give them: Ibn Kathir reads the difference in wording as a sign of rank, and Ma'arif al-Qur'an warns against reading an absence as a lack.",
+            "bn": "মাআরিফুল কুরআন একটি সতর্কতা যোগ করে। সেখানে বলা হয়েছে, এ গুণ প্রথম দুই বাগানের বেলায় বলা হয়নি, তবে তাতে অবশ্যই বোঝায় না যে তাদের মধ্যে গুণটি নেই। প্রথম জোড়াকে বলা হয়েছে অনেক ডালপালাওয়ালা, আর ঘন সবুজের গুণ তার ভেতরেই ধরা আছে। ৫৫:৬৬ আয়াতের প্রবন্ধ একই সতর্কতা ঝরনার বেলায় টেনে নিয়েছে। দুটি মতই এখানে রাখা হলো যেভাবে লেখকেরা বলেছেন। ইবন কাসীর শব্দের পার্থক্যে মর্যাদার চিহ্ন দেখেন, আর মাআরিফুল কুরআন সতর্ক করে যে কোনো কিছুর উল্লেখ না থাকা মানেই তা না থাকা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Lower Pair, Still Deep Green",
+          "bn": "নিচের জোড়া, তবু গাঢ় সবুজ"
+        },
+        "p": [
+          {
+            "en": "None of the tafsir texts consulted for this verse attaches a hadith to it, and none gives an occasion of revelation. The report of two gardens of gold and two of silver, which Ibn Kathir brings to this passage, belongs to the comparison of the two pairs and is discussed in the article on 55:62. This article builds nothing on it. What remains is the word itself, and what the commentators saw in it.",
+            "bn": "এই আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি, কোনোটিই নাযিলের প্রেক্ষাপটও বলেনি। সোনার দুই বাগান আর রুপার দুই বাগানের যে বর্ণনা ইবন কাসীর এই অংশে আনেন, তা দুই জোড়ার তুলনার সঙ্গে সম্পর্কিত, আর তার আলোচনা আছে ৫৫:৬২ আয়াতের প্রবন্ধে। এই প্রবন্ধ তার উপর কিছু দাঁড় করায়নি। বাকি থাকে শব্দটি নিজে, আর তাফসীরকারেরা তাতে যা দেখেছেন।"
+          },
+          {
+            "en": "Even the second pair, the pair described as below, is so full of water that its green runs dark. If that is the lower gift, the refrain at 55:65 lands with weight: so which of the favours of your Lord would you two deny? In this description the lower gardens are no consolation prize. They are deep, watered and alive.",
+            "bn": "দ্বিতীয় জোড়া, যাদের নিচে বলা হয়েছে, তারাও এত পানিতে ভরা যে তাদের সবুজ কালচে হয়ে এসেছে। নিচের উপহারই যদি এমন হয়, তবে ৫৫:৬৫ আয়াতের ধুয়া ভারী হয়ে নামে: অতএব তোমাদের রবের কোন নিয়ামতকে তোমরা দুজন অস্বীকার করবে? এ বর্ণনায় নিচের বাগান কোনো সান্ত্বনা পুরস্কার নয়। তা গাঢ়, পানিতে ভরা, জীবন্ত।"
+          },
+          {
+            "en": "Two lessons sit in this one word. The first is to aim high, since the surah itself sets one pair above another, and it names the way to the first pair at 55:46: fear of the standing before one's Lord. The second is to thank Allah for gifts so constant that they no longer catch the eye, the way a garden's green stops catching the eye of someone who lives beside it. A heart kept watered with remembrance should grow deeper in thanks with time, not paler.",
+            "bn": "এই একটি শব্দে দুটি শিক্ষা আছে। প্রথমটি হলো উঁচু লক্ষ্য রাখা। সূরা নিজেই এক জোড়াকে আরেক জোড়ার উপরে রেখেছে, আর প্রথম জোড়ায় পৌঁছানোর পথও বলে দিয়েছে ৫৫:৪৬ আয়াতে: রবের সামনে দাঁড়ানোর ভয়। দ্বিতীয়টি হলো এমন নিয়ামতের জন্য আল্লাহর শোকর আদায় করা, যা এত নিয়মিত আসে যে আর চোখে পড়ে না। বাগানের পাশে যে থাকে, বাগানের সবুজ যেমন তার চোখে আর পড়ে না। জিকিরে সতেজ রাখা অন্তরের শোকর সময়ের সঙ্গে ফিকে হওয়ার কথা নয়, আরও গাঢ় হওয়ার কথা।"
+          }
+        ]
+      }
+    ]
+  },
   "55:66": {
     "sections": [
       {

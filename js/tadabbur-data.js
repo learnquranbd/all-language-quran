@@ -55165,6 +55165,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Thank Allah for the variety in your provision, and work for His gardens through fear of standing before Him, trusting that what He has prepared surpasses what you know.",
     "lessonBn": "রিজিকের বৈচিত্র্যের জন্য আল্লাহর শোকর আদায় করুন, আর তাঁর সামনে দাঁড়ানোর ভয় নিয়ে তাঁর বাগানের জন্য আমল করুন। ভরসা রাখুন, তিনি যা প্রস্তুত রেখেছেন তা আপনার জানা সবকিছুর চেয়ে উত্তম।"
+  },
+  "55:64": {
+    "reflectionEn": "One word makes this whole verse: mudhammatan, the two of them dark green. It describes the second pair of gardens, the pair placed below the first. Yet even here the green is so deep, so soaked with water, that it leans towards black. The lower gardens are not pale or thin. Their colour is the mark of water that never runs short. Then the refrain asks once more which of your Lord's favours you would deny. I think of how faint my own thanks can be, and how fast it fades when the rain stops. And I ask what I am really reaching for: the higher gardens, or only a way in, and whether I have thanked Him even for what I have.",
+    "reflectionBn": "পুরো আয়াত একটিমাত্র শব্দ: মুদহাম্মাতান, বাগান দুটি ঘন সবুজ। কথাটা দ্বিতীয় জোড়া বাগানের, যাদের স্থান প্রথম জোড়ার নিচে। তবু এখানেও সবুজ এত গাঢ়, পানিতে এত ভেজা, যে রংটা কালোর দিকে ঝুঁকে পড়েছে। নিচের বাগান মানে ফ্যাকাশে বা পাতলা বাগান নয়। ওই রং আসলে কখনো না ফুরানো পানির ছাপ। তারপর আবার সেই প্রশ্ন: তোমাদের রবের কোন নিয়ামত তোমরা অস্বীকার করবে? আমি ভাবি, আমার শোকর কত ফিকে, বৃষ্টি থামলেই কত তাড়াতাড়ি মিলিয়ে যায়। নিজেকে জিজ্ঞেস করি, আমি আসলে কী চাইছি: উঁচু বাগান, নাকি শুধু কোনোমতে ঢুকে পড়া? আর যা পেয়েছি, তার জন্যও কি তাঁর শোকর আদায় করেছি?",
+    "pointsEn": [
+      "If even the lower gardens are this green, what am I aiming for, and have I settled for less than I could reach?",
+      "Which gift in my life is so constant that I have stopped seeing its colour?",
+      "Does my gratitude stay deep when things are dry, or only while the rain is falling?",
+      "What steady habit of good could keep my heart watered, the way water keeps these gardens dark with green?",
+      "When I picture Paradise, do I let it move me to act now, or does it stay only a picture?"
+    ],
+    "pointsBn": [
+      "নিচের বাগানই যদি এত সবুজ হয়, আমি কিসের দিকে চোখ রেখেছি? যতটা পৌঁছানো যেত, তার চেয়ে কমে কি আমি সন্তুষ্ট হয়ে গেছি?",
+      "জীবনের কোন নিয়ামত এত নিয়মিত পাচ্ছি যে তার রং আর চোখেই পড়ে না?",
+      "শুকনো দিনেও কি আমার শোকর গভীর থাকে, নাকি শুধু বৃষ্টির দিনে?",
+      "পানি যেমন এই বাগানকে ঘন সবুজ রাখে, কোন নিয়মিত নেক আমল আমার অন্তরকে তেমন সতেজ রাখতে পারে?",
+      "জান্নাতের ছবি কি আমাকে এখনই আমলে নামায়, নাকি ছবি হয়েই থেকে যায়?"
+    ],
+    "lessonEn": "Even the lower gardens are deep green with water; aim for the highest, and thank Allah for every gift that keeps reaching you.",
+    "lessonBn": "নিচের বাগানও পানিতে ঘন সবুজ; সবচেয়ে উঁচুটার জন্য চেষ্টা করুন, আর যে নিয়ামত অবিরাম আসছে তার প্রতিটির জন্য আল্লাহর শোকর আদায় করুন।"
   }
 };
 
