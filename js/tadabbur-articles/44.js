@@ -2367,6 +2367,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "44:40": {
+    "sections": [
+      {
+        "h": {
+          "en": "Where the Third Reply Lands",
+          "bn": "তৃতীয় জবাব যেখানে এসে থামে"
+        },
+        "p": [
+          {
+            "en": "Surat ad-Dukhan has just quoted a group who said there is nothing but our first death, we will not be raised, so bring back our forefathers if you are truthful (44:35 and 44:36). The sura answered first with history, asking whether they were better than the people of Tubba' and those before them, whom Allah destroyed (44:37). It answered next with creation: the heavens and the earth were not made in play, only with the truth (44:38 and 44:39). Now comes a third reply, in five Arabic words.",
+            "bn": "সূরা দুখান এইমাত্র একদল লোকের কথা তুলে ধরেছে। তারা বলত, প্রথম মৃত্যুর পর আর কিছু নেই, আমাদের আর ওঠানো হবে না, সত্যবাদী হলে আমাদের বাপ-দাদাদের ফিরিয়ে আনো (৪৪:৩৫ ও ৪৪:৩৬)। সূরাটি প্রথমে জবাব দিয়েছে ইতিহাস দিয়ে: তারা কি তুব্বা সম্প্রদায় আর তাদের আগের লোকদের চেয়ে ভালো, যাদের আল্লাহ ধ্বংস করেছেন (৪৪:৩৭)? এরপর জবাব দিয়েছে সৃষ্টি দিয়ে: আসমান-জমিন খেলাচ্ছলে বানানো হয়নি, বানানো হয়েছে শুধু সত্যসহ (৪৪:৩৮ ও ৪৪:৩৯)। এবার আসছে তৃতীয় জবাব, আরবিতে মাত্র পাঁচটি শব্দে।"
+          },
+          {
+            "en": "Inna yawm al-fasli miqatuhum ajma'in: indeed, the Day of Separation is the appointed time for them all. The reply offers no new argument and no new proof. It names a day and says that everyone will be there. This article stays with those five words: what al-fasl names, what kind of time a miqat is, and who is gathered in ajma'in. The commentaries fetched for the verse are short, most of them a line or two, and on what this Day is they speak with one voice.",
+            "bn": "ইন্না ইয়াওমাল ফাসলি মীকাতুহুম আজমাঈন: নিশ্চয়ই ফয়সালার দিন তাদের সবার নির্ধারিত সময়। এ জবাবে নতুন কোনো যুক্তি নেই, নতুন কোনো প্রমাণও নেই। আছে শুধু একটা দিনের নাম, আর এই ঘোষণা যে সেদিন সবাই হাজির থাকবে। এ লেখা ওই পাঁচ শব্দের কাছেই থাকবে। আল-ফাসল কোন জিনিসের নাম, মীকাত কেমন সময়, আর আজমাঈন বলে কাদের একসঙ্গে জড়ো করা হচ্ছে। এ আয়াতের জন্য যে তাফসীরগুলো আনা হয়েছে, সবই ছোট, বেশিরভাগ এক-দুই লাইনের। তবে দিনটা কী, এ প্রশ্নে সবাই এক কথা বলেন।"
+          },
+          {
+            "en": "The name itself is not new to the Qur'an's listeners. Elsewhere those who denied it are told, this is the Day of Separation which you used to deny (37:21), and another sura asks, and what can make you know what the Day of Separation is (77:14)? The question in 77:14 suggests that the name holds more than a first hearing gives. Here, in ad-Dukhan, the name arrives as an answer to people who doubted that anyone would be raised at all, and it is set out as a time already fixed.",
+            "bn": "নামটা কুরআনের শ্রোতাদের কাছে নতুন নয়। অন্য জায়গায় যারা এ দিনকে অস্বীকার করত, তাদের বলা হচ্ছে: এটাই সেই ফয়সালার দিন, যাকে তোমরা মিথ্যা বলতে (৩৭:২১)। আরেক সূরায় প্রশ্ন করা হয়েছে: ফয়সালার দিন কী, তা তোমাকে কিসে জানাবে (৭৭:১৪)? ৭৭:১৪ আয়াতের প্রশ্নটা ইঙ্গিত দেয়, প্রথম শোনায় যতটা ধরা পড়ে, নামটার ভেতরে তার চেয়ে বেশি আছে। আর এখানে, সূরা দুখানে, নামটা আসছে তাদের জবাব হিসেবে, যারা সন্দেহ করত আদৌ কাউকে আবার ওঠানো হবে কি না। আর একে রাখা হয়েছে আগে থেকে ঠিক করা সময় হিসেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Day Named for Parting",
+          "bn": "আলাদা করার নামে একটি দিন"
+        },
+        "p": [
+          {
+            "en": "Every commentator fetched identifies yawm al-fasl as the Day of Resurrection. Ibn Kathir says it is the day on which Allah separates between the creatures, punishing the disbelievers and rewarding the believers. Al-Qurtubi gives the reason for the name: it is called the Day of Separation because on it Allah separates between His creation. Al-Baghawi words it as the day on which ar-Rahman, the Most Merciful, separates between the servants. The noun fasl means parting a thing from what is next to it, and each of them reads it that way.",
+            "bn": "যে তাফসীরগুলো আনা হয়েছে, সবগুলোতেই ইয়াওমুল ফাসল মানে কিয়ামতের দিন। ইবন কাসীর বলেন, সেদিন আল্লাহ সৃষ্টিকুলের মাঝে পার্থক্য করে দেবেন। কাফিরদের শাস্তি দেবেন, মুমিনদের প্রতিদান দেবেন। কুরতুবী নামটার কারণও বলেন: দিনটাকে ফয়সালার দিন বলা হয়, কারণ সেদিন আল্লাহ তাঁর সৃষ্টির মাঝে পার্থক্য করবেন। বাগাভী বলেন অন্যভাবে: সেদিন আর-রহমান, পরম দয়াময়, বান্দাদের মাঝে ফয়সালা করবেন। ফাসল শব্দের মূল অর্থ কোনো জিনিসকে তার পাশের জিনিস থেকে আলাদা করা, আর তাঁরা প্রত্যেকে শব্দটাকে এ অর্থেই পড়েছেন।"
+          },
+          {
+            "en": "At-Tabari's phrasing adds a second shade. He calls it the day of Allah's fasl al-qada' between His creation, His deciding of the judgement. A separation, then, that is also a verdict: people are not only sorted but judged, and the judgement is final. As-Sa'di widens the reach of the word. On that Day, he says, Allah separates between the first and the last, and between every two who differed. The parting is not only of believer from disbeliever; it reaches every dispute two people ever had.",
+            "bn": "তাবারীর ভাষায় আরেকটা মাত্রা যোগ হয়। তিনি দিনটাকে বলেন আল্লাহর ফাসলুল কাযা-র দিন, অর্থাৎ যেদিন আল্লাহ তাঁর সৃষ্টির মাঝে বিচারের চূড়ান্ত মীমাংসা করবেন। তাহলে এ আলাদা করা একই সঙ্গে রায়ও। মানুষকে শুধু ভাগ করা হবে না, তাদের বিচারও হবে, আর সে বিচার শেষ কথা। সা'দী শব্দটার পরিধি আরও বাড়িয়ে দেন। তিনি বলেন, সেদিন আল্লাহ আগের ও পরের মানুষদের মাঝে ফয়সালা করবেন, আর ফয়সালা করবেন মতভেদে জড়ানো প্রতিটি দুজনের মাঝে। তাই এ ফয়সালা শুধু মুমিন আর কাফিরকে আলাদা করা নয়। দুজন মানুষের মাঝে কখনো যত বিরোধ ছিল, সবই এর আওতায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Parted by What Went Ahead",
+          "bn": "আগে পাঠানো আমলেই ভাগ"
+        },
+        "p": [
+          {
+            "en": "On what the separation turns, at-Tabari is precise. Allah decides between His creation bima aslafu fi dunyahum, by what they sent ahead in their worldly life, of good or of evil, repaying the one who did good with good and the one who did evil with evil. Al-Muyassar keeps almost the same words: the day of judgement between creation by what they put forward in their worldly life, of good or evil. Neither mentions lineage, wealth or standing. The dividing line runs through deeds.",
+            "bn": "ফয়সালা কিসের ভিত্তিতে হবে, তাবারী তা স্পষ্ট করে বলেন। আল্লাহ তাঁর সৃষ্টির মাঝে ফয়সালা করবেন বিমা আসলাফু ফী দুনইয়াহুম দিয়ে, অর্থাৎ দুনিয়ার জীবনে তারা ভালো-মন্দ যা আগে পাঠিয়েছে, তা দিয়ে। ভালো যে করেছে, তাকে ভালোর প্রতিদান দেবেন। মন্দ যে করেছে, তাকে মন্দের প্রতিফল দেবেন। মুয়াসসার প্রায় একই কথা বলে: সেদিন সৃষ্টির মাঝে বিচার হবে দুনিয়ায় তারা ভালো বা মন্দ যা আগে পাঠিয়েছে তা দিয়ে। বংশ, সম্পদ বা মর্যাদার কথা কেউই তোলেননি। ভাগের রেখা টানা হবে আমলের উপর দিয়ে।"
+          },
+          {
+            "en": "At-Tabari then supports his reading with a report from Qatada, given through his own chain from Bishr, from Yazid, from Sa'id. Qatada says of this verse: a day on which people are separated by their deeds, bi-a'malihim. These are Qatada's words of explanation, not words of the Prophet ﷺ, and at-Tabari cites them as a commentator's gloss. They match his own reading closely, and they make the same point in fewer words: on that Day each person stands where their own deeds have placed them.",
+            "bn": "এরপর তাবারী নিজের ব্যাখ্যার সমর্থনে কাতাদার একটি বর্ণনা আনেন, নিজস্ব সনদে: বিশর থেকে, তিনি ইয়াযীদ থেকে, তিনি সাঈদ থেকে। এ আয়াত সম্পর্কে কাতাদা বলেন: এমন দিন, যেদিন মানুষকে তাদের আমল দিয়ে আলাদা করা হবে, বিআমালিহিম। এগুলো কাতাদার ব্যাখ্যার কথা, নবী ﷺ-এর বাণী নয়। তাবারীও এগুলো এনেছেন একজন মুফাসসিরের ব্যাখ্যা হিসেবে। তাঁর নিজের ব্যাখ্যার সঙ্গে কথাগুলো খুব মেলে, আর আরও কম শব্দে একই কথা বলে। সেদিন প্রত্যেকে দাঁড়াবে সেখানে, যেখানে তার নিজের আমল তাকে দাঁড় করিয়েছে।"
+          },
+          {
+            "en": "One small word in at-Tabari's gloss rewards a slow reading. Aslafu is a past tense: what they sent ahead, what they paid in advance. Seen from that Day, the whole of a life is something already dispatched, a consignment that left long before its owner arrived. This is a reader's observation, not at-Tabari's. The very next verse, 44:41, adds that on that Day no relation will avail a relation at all. The separation by deeds is not softened by the ties that meant so much here.",
+            "bn": "তাবারীর ব্যাখ্যার একটা ছোট শব্দ ধীরে পড়ার মতো। আসলাফু অতীত কালের ক্রিয়া: যা তারা আগে পাঠিয়ে দিয়েছে, যার দাম আগাম শোধ করেছে। সেই দিন থেকে তাকালে গোটা জীবনটাই আগে পাঠিয়ে দেওয়া একটা চালান, যা মালিক পৌঁছানোর অনেক আগেই রওনা হয়ে গেছে। এ কথা পাঠকের নিজের ভাবনা, তাবারীর নয়। ঠিক পরের আয়াত, ৪৪:৪১, যোগ করে যে সেদিন কোনো আপনজন কোনো আপনজনের একটুও কাজে আসবে না। এখানে যে সম্পর্কগুলো এত মূল্যবান ছিল, আমল দিয়ে আলাদা করার সেই ফয়সালাকে তারা নরম করতে পারবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Two Who Ever Differed",
+          "bn": "মতভেদে জড়ানো প্রতিটি দুজন"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di's phrase, bayna kulli mukhtalifayn, between every two who differed, is worth sitting with. Much of what people disagree about in this world is never settled. A wrong verdict stands, a quarrel ends only because one side dies, an inheritance divides a family for a generation, an accusation is never answered. The verse, read through his words, promises that none of this is left open forever. There is a day set for it, and on that day the separating is complete and nothing is decided unfairly.",
+            "bn": "সা'দীর একটি কথা, বাইনা কুল্লি মুখতালিফাইন, অর্থাৎ মতভেদে জড়ানো প্রতিটি দুজনের মাঝে, একটু থেমে ভাবার মতো। দুনিয়ায় মানুষের অনেক বিরোধের কোনো মীমাংসাই হয় না। ভুল রায় বহাল থাকে। কোনো ঝগড়া শেষ হয় শুধু এক পক্ষ মারা গেলে। মীরাসের ভাগ নিয়ে একটা পরিবার এক প্রজন্ম ধরে ভাঙা থাকে। কোনো অভিযোগের জবাব আর কখনো দেওয়া হয় না। তাঁর কথার আলোয় পড়লে আয়াতটি নিশ্চয়তা দেয়, এর কিছুই চিরকাল ঝুলে থাকবে না। এর জন্য একটা দিন ঠিক করা আছে। সেদিন ফয়সালা হবে পূর্ণ, আর কোনো কিছুর মীমাংসা অন্যায়ভাবে হবে না।"
+          },
+          {
+            "en": "Al-Qurtubi supports the name with another verse: never will your relatives or your children benefit you; on the Day of Resurrection He will separate between you (60:3). The verb there is yafsilu, from the same root as fasl. He sets beside it, as a parallel, and on the Day the Hour is established, that Day they will become separated (30:14). A reader may notice that 60:3 puts the uselessness of kin and the separating side by side, and 44:40 and 44:41 do the same, in the opposite order.",
+            "bn": "নামটার সমর্থনে কুরতুবী আরেকটি আয়াত আনেন: কিয়ামতের দিন তোমাদের আত্মীয়-স্বজন বা সন্তানরা তোমাদের কোনো উপকারে আসবে না, তিনি তোমাদের মাঝে ফয়সালা করে দেবেন (৬০:৩)। সেখানে ক্রিয়াটি ইয়াফসিলু, ফাসল শব্দেরই মূল থেকে। এর পাশে তিনি সমার্থক আয়াত হিসেবে রাখেন: যেদিন কিয়ামত কায়েম হবে, সেদিন মানুষ আলাদা আলাদা হয়ে যাবে (৩০:১৪)। পাঠক খেয়াল করতে পারেন, ৬০:৩ আয়াতে আত্মীয়দের অকেজো হওয়া আর ফয়সালা পাশাপাশি এসেছে। ৪৪:৪০ ও ৪৪:৪১ আয়াতেও তাই, শুধু ক্রম উল্টো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Miqat, a Meeting Already Fixed",
+          "bn": "মীকাত: আগে থেকে ঠিক করা সাক্ষাৎ"
+        },
+        "p": [
+          {
+            "en": "A miqat is a set time, fixed in advance for something to happen. At-Tabari glosses miqatuhum ajma'in as the appointed time of their gathering, all of them. Al-Qurtubi links the verse to a closely matching one, indeed the Day of Separation is an appointed time (78:17), and explains it as the time made for telling the evil-doer apart from the doer of good and separating the two: a party in the Garden and a party in the Blaze. That last phrase is the wording of 42:7.",
+            "bn": "মীকাত মানে নির্দিষ্ট সময়, কোনো কিছু ঘটার জন্য আগে থেকে ঠিক করে রাখা। তাবারী মীকাতুহুম আজমাঈন-এর ব্যাখ্যা দেন এভাবে: তাদের সবার একত্র হওয়ার নির্ধারিত সময়। কুরতুবী আয়াতটিকে প্রায় একই রকম আরেকটি আয়াতের সঙ্গে যুক্ত করেন: নিশ্চয়ই ফয়সালার দিন এক নির্ধারিত সময় (৭৮:১৭)। এর ব্যাখ্যায় তিনি বলেন, এটা সেই সময়, যা ঠিক করা হয়েছে মন্দকারীকে সৎকর্মশীল থেকে আলাদা করে চিনে নিতে আর দুজনকে পৃথক করতে। একদল জান্নাতে, একদল জ্বলন্ত আগুনে। শেষের এ কথাটি ৪২:৭ আয়াতের ভাষা।"
+          },
+          {
+            "en": "Ajma'in, all of them, carries the rest of the weight. Ibn Kathir says He will gather them all, the first of them and the last. Al-Baghawi puts it from the side of the arrivals: the first and the last will come to the Day of Resurrection. As-Sa'di explains the pronoun in miqatuhum simply as al-khala'iq, the creatures. The Qur'an says something similar in its own words elsewhere: this is the Day of Separation; We have gathered you and the former peoples (77:38).",
+            "bn": "বাকি ভারটা বহন করে আজমাঈন, অর্থাৎ তাদের সবাই। ইবন কাসীর বলেন, তিনি তাদের সবাইকে একত্র করবেন, প্রথম জনকেও, শেষ জনকেও। বাগাভী কথাটা বলেন যারা আসবে তাদের দিক থেকে: আগের আর পরের সব মানুষ কিয়ামতের দিনে এসে হাজির হবে। মীকাতুহুম শব্দে 'তাদের' বলতে কাদের বোঝানো হয়েছে, সা'দী সংক্ষেপে বলেন: আল-খালাইক, সৃষ্টিকুল। কুরআন অন্য জায়গায় নিজের ভাষায় প্রায় একই কথা বলে: এটা ফয়সালার দিন, আমি তোমাদের আর আগের লোকদের একত্র করেছি (৭৭:৩৮)।"
+          },
+          {
+            "en": "An appointment of this kind differs from every other a person keeps. No one can be absent from it, arrive early or late, or send someone in their place. The verse gives the occasion and not the date, and the gap between the two is where a life is lived. Most appointments are prepared for in the days just before them; this one can be prepared for only in the days that are given now, before it arrives, because the meeting itself is where the preparing is weighed.",
+            "bn": "এমন সাক্ষাৎ মানুষের অন্য সব সাক্ষাতের মতো নয়। এতে কেউ অনুপস্থিত থাকতে পারবে না, আগে বা পরে আসতে পারবে না, নিজের বদলে অন্য কাউকে পাঠাতেও পারবে না। আয়াতটি উপলক্ষটা জানায়, তারিখ জানায় না। এ দুইয়ের মাঝখানের সময়টাতেই একটা জীবন কাটে। বেশিরভাগ সাক্ষাতের প্রস্তুতি নেওয়া হয় ঠিক আগের কয়েক দিনে। এর প্রস্তুতি নেওয়া যায় শুধু এখন যে দিনগুলো হাতে আছে, সেগুলোতে, দিনটা আসার আগেই। কারণ সাক্ষাতের দিনে তো প্রস্তুতির হিসাবই নেওয়া হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Reading, and Whose Them",
+          "bn": "একটিই পাঠ, আর 'তারা' কারা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi notes a point of grammar. The reciters do not differ, he says, in reading miqatuhum with the nominative ending, as the predicate of inna, whose subject is yawm al-fasl. Two grammarians, al-Kisa'i and al-Farra', allowed the accusative as a possibility of the language, taking yawm al-fasl as an adverb of time: indeed, their appointed time is on the Day of Separation. That is a grammarians' allowance, not a recited reading, and al-Qurtubi records no difference of meaning built on it.",
+            "bn": "কুরতুবী ব্যাকরণের একটি বিষয় উল্লেখ করেন। তিনি বলেন, মীকাতুহুম শব্দটি পেশ দিয়ে পড়ায় কারীদের মাঝে কোনো মতভেদ নেই। এটি ইন্না-র খবর, আর ইন্না-র ইসম হলো ইয়াওমুল ফাসল। দুজন ব্যাকরণবিদ, কিসাঈ ও ফাররা, ভাষার দিক থেকে যবর দিয়ে পড়াকেও সম্ভব বলেছেন। তখন ইয়াওমুল ফাসল হয় সময়বাচক শব্দ, আর অর্থ দাঁড়ায়: নিশ্চয়ই তাদের নির্ধারিত সময় ফয়সালার দিনে। এটা ব্যাকরণবিদদের দেওয়া অবকাশ মাত্র, তিলাওয়াতের কোনো পাঠ নয়। কুরতুবীও এর উপর ভিত্তি করে অর্থের কোনো পার্থক্য উল্লেখ করেননি।"
+          },
+          {
+            "en": "Who are they in miqatuhum? The pronoun follows the deniers quoted in 44:34 to 44:36, yet the commentators read it wide: at-Tabari speaks of His creation, as-Sa'di of the creatures, Ibn Kathir of the first and the last. Those deniers are a particular group whom the Qur'an condemns. The verse describes what the text describes and licenses nothing against any living person or community. If anything, the wide reading places the one reading these lines inside the same gathering.",
+            "bn": "মীকাতুহুম শব্দে 'তারা' কারা? সর্বনামটি এসেছে ৪৪:৩৪ থেকে ৪৪:৩৬ আয়াতে উদ্ধৃত অস্বীকারকারীদের পরে। তবু তাফসীরকারেরা একে ব্যাপক অর্থে পড়েছেন। তাবারী বলেন তাঁর সৃষ্টির কথা, সা'দী বলেন সৃষ্টিকুলের কথা, ইবন কাসীর বলেন আগের ও পরের সবার কথা। ওই অস্বীকারকারীরা একটি নির্দিষ্ট দল, কুরআন যাদের নিন্দা করেছে। আয়াতটি শুধু তা-ই বর্ণনা করে, যা পাঠে আছে। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। বরং এই ব্যাপক অর্থ যিনি এ লেখা পড়ছেন, তাঁকেও একই সমাবেশের ভেতরে দাঁড় করায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Furthest Reach of Warning",
+          "bn": "সতর্কবাণীর শেষ সীমা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi ends his short comment with a judgement on the verse itself: this is the utmost in warning and threat, ghaya fi at-tahdhir wa al-wa'id. The sura opened with a statement about its own purpose, inna kunna mundhirin, indeed We were ever warning (44:3). A reader may hear the two ends meet here, a reader's observation rather than al-Qurtubi's. The warning announced at the start reaches its sharpest form not in a description of punishment but in a plain notice that the day is fixed and everyone is called.",
+            "bn": "কুরতুবী তাঁর ছোট আলোচনা শেষ করেন আয়াতটি সম্পর্কে একটি মন্তব্য দিয়ে: এটি সতর্ক করা ও শাস্তির হুঁশিয়ারির চূড়ান্ত রূপ, গায়াতুন ফিত-তাহযীরি ওয়াল-ওয়াঈদ। সূরাটি শুরু হয়েছিল নিজের উদ্দেশ্যের ঘোষণা দিয়ে: ইন্না কুন্না মুনযিরীন, নিশ্চয়ই আমি সতর্ককারী (৪৪:৩)। পাঠক এখানে দুই প্রান্তকে মিলতে শুনতে পারেন। এটা পাঠকের ভাবনা, কুরতুবীর কথা নয়। শুরুতে ঘোষিত সতর্কবাণী এখানে সবচেয়ে ধারালো রূপ পায়। শাস্তির কোনো বর্ণনা দিয়ে নয়, সোজা এই খবর দিয়ে যে দিন ঠিক হয়ে আছে, আর ডাক পড়েছে সবার।"
+          },
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it, and none gives an occasion of revelation, so the verse is read in its place in the passage. A further detail is worth keeping. Al-Baghawi gives ar-Rahman as the name of Him who separates, and the passage closes two verses later on His names al-'Aziz ar-Rahim, the Mighty, the Merciful, after excepting those on whom Allah has mercy (44:42). The warning is severe, and it is given by the Merciful, before the day it speaks of.",
+            "bn": "এ আয়াতের জন্য আনা কোনো তাফসীরেই এর সঙ্গে যুক্ত কোনো হাদীস নেই, নাযিলের কোনো প্রেক্ষাপটও নেই। তাই আয়াতটিকে পড়তে হয় অনুচ্ছেদের ভেতরে তার নিজের জায়গায়। আরেকটা ছোট বিষয় মনে রাখার মতো। বাগাভী যিনি ফয়সালা করবেন, তাঁর নাম বলেন আর-রহমান। আর দুই আয়াত পরে অনুচ্ছেদটি শেষ হয় তাঁর দুটি নামে, আল-আযীয আর-রহীম, মহাপরাক্রান্ত, পরম দয়ালু, তার আগে বলা হয়েছে যাদের উপর আল্লাহ রহম করবেন তারা ব্যতিক্রম (৪৪:৪২)। সতর্কবাণী কঠিন, কিন্তু তা আসছে পরম দয়াময়ের কাছ থেকে, যে দিনের কথা বলছে সেই দিন আসার আগেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Living Toward a Fixed Day",
+          "bn": "নির্ধারিত দিনের দিকে জীবন"
+        },
+        "p": [
+          {
+            "en": "What does it mean to live with this verse? Most people carry a quiet sense that the reckoning is far off, vague, perhaps negotiable. The verse removes all three. The day has a name, its time is set, and everyone will be present. What will divide people on it, in at-Tabari's words, is what they sent ahead of good or evil, and in Qatada's, their deeds. Nothing about that is distant. Every hour adds something to what is being sent, whether we notice or not.",
+            "bn": "এ আয়াত নিয়ে বাঁচার মানে কী? বেশিরভাগ মানুষের মনে একটা চাপা ধারণা থাকে যে হিসাবের দিন অনেক দূরে, ঝাপসা, হয়তো দর-কষাকষিও চলবে। আয়াতটি তিনটিই সরিয়ে দেয়। দিনটার নাম আছে, সময় ঠিক করা আছে, আর সবাই হাজির থাকবে। তাবারীর ভাষায় সেদিন মানুষকে ভাগ করবে দুনিয়ায় আগে পাঠানো ভালো-মন্দ, আর কাতাদার ভাষায় তাদের আমল। এর কোনোটাই দূরের ব্যাপার নয়। আমরা খেয়াল করি বা না করি, প্রতিটি ঘণ্টা আগে পাঠানোর তালিকায় কিছু না কিছু যোগ করে।"
+          },
+          {
+            "en": "As-Sa'di's phrase offers a second, gentler use. A person locked in a dispute they cannot win here, or wronged in a way no court will hear, can know that the matter has a day, and need not settle it by doing wrong in return. And the person who has won a dispute unjustly can know the same thing, and set it right while it is still theirs to set right. The Day of Separation is fixed for all; what each of us brings to it is not yet fixed.",
+            "bn": "সা'দীর কথাটির আরেকটি, তুলনামূলক কোমল প্রয়োগও আছে। কেউ হয়তো এমন বিরোধে আটকে আছেন, যা এখানে জেতা সম্ভব নয়। কিংবা তাঁর উপর এমন অন্যায় হয়েছে, যার কথা কোনো আদালত শুনবে না। তিনি জানতে পারেন যে বিষয়টির জন্য একটা দিন আছে, তাই পাল্টা অন্যায় করে মীমাংসা করার দরকার নেই। আর যে অন্যায়ভাবে কোনো বিরোধে জিতেছে, সেও একই কথা জানতে পারে, আর সংশোধনের সুযোগ হাতে থাকতেই তা সংশোধন করতে পারে। ফয়সালার দিন সবার জন্য ঠিক করা আছে। কিন্তু আমরা প্রত্যেকে সেদিন কী নিয়ে যাব, তা এখনো ঠিক হয়ে যায়নি।"
+          }
+        ]
+      }
+    ]
+  },
   "44:43": {
     "sections": [
       {

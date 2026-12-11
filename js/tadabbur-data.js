@@ -54149,6 +54149,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Answer the call to give in Allah's way, for what you withhold you withhold from yourself; He is rich, you are needy, and your place can pass to others.",
     "lessonBn": "আল্লাহর পথে দানের ডাকে সাড়া দিন। যা আটকে রাখবেন, তা নিজের কাছ থেকেই আটকাবেন। তিনি ধনী, আপনি অভাবী, আর আপনার জায়গা অন্যের হাতে চলে যেতে পারে।"
+  },
+  "44:40": {
+    "reflectionEn": "A few verses earlier the deniers said there was nothing after the first death. The reply here is not a debate but a date: the Day of Separation is the appointed time for them all. Everyone who has ever lived will keep this appointment. No one can send apologies, arrive late or ask for it to be moved. On that Day people are parted by what they sent ahead, not by family, rank or the side they argued for, and quarrels that never ended here will end there. So the verse turns towards me. If I knew the meeting was already fixed, what would I stop putting off? And what am I sending ahead today that I would want to find waiting?",
+    "reflectionBn": "কয়েক আয়াত আগে অস্বীকারকারীরা বলেছিল, প্রথম মৃত্যুর পর আর কিছু নেই। এখানে জবাবটা কোনো তর্ক নয়, একটা তারিখ: ফয়সালার দিন তাদের সবার নির্ধারিত সময়। পৃথিবীতে যে কখনো বেঁচে ছিল, সবাইকে এই সাক্ষাতে হাজির হতে হবে। কেউ অজুহাত পাঠাতে পারবে না, দেরিতে আসতে পারবে না, দিনটা পিছিয়ে দিতেও বলতে পারবে না। সেদিন মানুষকে আলাদা করা হবে তার আগে পাঠানো আমল দিয়ে। বংশ, পদমর্যাদা বা তর্কে কোন পক্ষে ছিল, তা দিয়ে নয়। এখানে যে ঝগড়ার মীমাংসা হয়নি, সেখানে তার শেষ হবে। তাই আয়াতটা আমার দিকেই ফেরে। যদি জানতাম সাক্ষাতের সময় আগেই ঠিক হয়ে আছে, কোন কাজটা আর ফেলে রাখতাম না? আর আজ কী আগে পাঠাচ্ছি, যা সেখানে গিয়ে পেতে চাই?",
+    "pointsEn": [
+      "If my appointment with that Day is already set, what am I postponing as though there were no date at all?",
+      "What have I sent ahead this week that I would be glad to meet on the Day of Separation?",
+      "Which disagreement am I trying to win here at any cost, when it will be settled there with full justice?",
+      "Do I quietly count on my family, friends or group to carry me, as if that Day will divide people by such ties?",
+      "When I hear of the Day of Separation, does it stay a belief I hold, or does it change what I do tomorrow?"
+    ],
+    "pointsBn": [
+      "সেই দিনের সঙ্গে আমার সাক্ষাৎ যদি আগেই ঠিক হয়ে থাকে, তাহলে কোন কাজ আমি এমনভাবে ফেলে রাখছি যেন কোনো তারিখই নেই?",
+      "এ সপ্তাহে কী আমল আগে পাঠিয়েছি, যা ফয়সালার দিনে সামনে পেলে খুশি হব?",
+      "কোন মতভেদে আমি যেকোনো মূল্যে এখানেই জিততে চাইছি, অথচ তার পূর্ণ ন্যায়বিচার হবে সেখানে?",
+      "পরিবার, বন্ধু বা নিজের দলের উপর কি মনে মনে ভরসা করে আছি যে তারাই আমাকে পার করে দেবে, যেন সেদিন মানুষ ভাগ হবে এসব সম্পর্ক দিয়ে?",
+      "ফয়সালার দিনের কথা শুনলে সেটা কি শুধু একটা বিশ্বাস হয়ে থাকে, নাকি কাল আমি কী করব তাও বদলে দেয়?"
+    ],
+    "lessonEn": "The Day of Separation is fixed for everyone, and people are parted there by what they sent ahead, so send ahead now what you would want to find.",
+    "lessonBn": "ফয়সালার দিন সবার জন্য নির্ধারিত, আর সেদিন মানুষকে আলাদা করা হবে আগে পাঠানো আমল দিয়ে। তাই যা সেখানে পেতে চান, তা এখনই আগে পাঠান।"
   }
 };
 
