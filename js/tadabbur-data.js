@@ -57223,6 +57223,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Hear every call to purify yourself as an offer, not an insult. It was made even to Fir'awn, and it stays open to you while you can still answer.",
     "lessonBn": "নিজেকে পবিত্র করার প্রতিটি ডাককে অপমান নয়, প্রস্তাব হিসেবে শুনুন। এ প্রস্তাব ফেরাউনকেও দেওয়া হয়েছিল, আর যতক্ষণ জবাব দেওয়ার সুযোগ আছে, আপনার জন্যও তা খোলা।"
+  },
+  "77:36": {
+    "reflectionEn": "Four Arabic words: nor will they be given leave, and so offer excuses. The verse before it has already said they will not speak. Now even the excuse, the last thing a cornered person reaches for, is out of reach. Some commentators say no leave is given because no excuse is left; others say that an excuse offered then would not be accepted. Either way, the time for explaining oneself is here, not there. Today I am still given leave. I can still say sorry to the people I have wronged, and turn back to Allah with an honest admission. The question is whether I spend that leave on repair, or on polishing reasons why it was never really my fault.",
+    "reflectionBn": "আরবিতে চারটি শব্দ: আর তাদের অনুমতিও দেওয়া হবে না যে তারা ওজর পেশ করবে। আগের আয়াত জানিয়ে দিয়েছে, তারা কথা বলবে না। এবার ওজরও নাগালের বাইরে, অথচ কোণঠাসা মানুষ শেষ ভরসা হিসেবে ওজরটাই আঁকড়ে ধরে। কোনো কোনো মুফাসসির বলেন, অনুমতি দেওয়া হবে না কারণ কোনো ওজর আর বাকি নেই। অন্যরা বলেন, সেদিন ওজর পেশ করলেও তা কবুল হবে না। যেভাবেই পড়ি, নিজের কথা বুঝিয়ে বলার সময়টা এখানে, ওখানে নয়। আজ আমার অনুমতি আছে। যাদের উপর অন্যায় করেছি, তাদের কাছে এখনো মাফ চাইতে পারি। খোলা মনে দোষ স্বীকার করে আল্লাহর দিকে ফিরতে পারি। প্রশ্ন হলো, এই সুযোগ আমি কাজে লাগাচ্ছি ভাঙা জিনিস জোড়া দিতে, নাকি ঘষেমেজে এমন যুক্তি সাজাতে যে দোষটা আসলে কখনো আমার ছিলই না?",
+    "pointsEn": [
+      "When I am caught in a fault, how long does it take me to start explaining, and how long to start admitting?",
+      "Which excuse do I repeat to myself so often that I no longer hear it as an excuse?",
+      "Is there someone I have wronged to whom I could still apologise this week, while the leave to speak is mine?",
+      "If my excuses were set aside, what would be left to show for the time I was given?",
+      "Do I treat Allah's patience with me as permission to delay, or as time lent for putting things right?"
+    ],
+    "pointsBn": [
+      "কোনো ভুলে ধরা পড়লে ব্যাখ্যা দিতে আমার কত সময় লাগে, আর স্বীকার করতে কত সময়?",
+      "কোন অজুহাতটা নিজেকে এত বার শুনিয়েছি যে এখন আর সেটাকে অজুহাত বলে চিনতেই পারি না?",
+      "এমন কেউ কি আছে, যার উপর আমি অন্যায় করেছি আর এ সপ্তাহেই তার কাছে মাফ চাইতে পারি, যতক্ষণ কথা বলার সুযোগ আমার হাতে?",
+      "অজুহাতগুলো সরিয়ে রাখলে, আমাকে দেওয়া সময়ের হিসাবে দেখানোর মতো কী থাকে?",
+      "আমার প্রতি আল্লাহর ধৈর্যকে আমি কি দেরি করার অনুমতি ভাবি, নাকি শুধরে নেওয়ার জন্য ধার দেওয়া সময়?"
+    ],
+    "lessonEn": "A Day is coming when no excuse will be heard; use the leave you have now to admit your faults, repair your wrongs and turn back to Allah.",
+    "lessonBn": "এমন এক দিন আসছে যেদিন কোনো ওজর শোনা হবে না। তাই এখনকার সুযোগে নিজের দোষ স্বীকার করুন, অন্যায়ের ক্ষতিপূরণ করুন আর আল্লাহর দিকে ফিরে আসুন।"
   }
 };
 

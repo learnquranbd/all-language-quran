@@ -1775,6 +1775,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "77:36": {
+    "sections": [
+      {
+        "h": {
+          "en": "No Leave for an Excuse",
+          "bn": "ওজরের অনুমতিও নেই"
+        },
+        "p": [
+          {
+            "en": "Wa la yu'dhanu lahum fa-ya'tadhirun: nor will it be permitted for them to make an excuse. The verse is four Arabic words, and it does not stand alone. It finishes a sentence that 77:35 begins: this is a day on which they will not speak. That verse has no page of its own; here it is enough to say that it takes away speech. This verse then takes away the kind of speech a person caught in the wrong wants most, the chance to explain himself.",
+            "bn": "ওয়া লা ইউ'যানু লাহুম ফা-ইয়া'তাযিরূন: তাদের কোনো ওজর পেশ করারও অনুমতি দেওয়া হবে না। আরবিতে চারটি শব্দ, তবে আয়াতটি একা দাঁড়িয়ে নেই। ৭৭:৩৫ যে বাক্য শুরু করেছে, এটি তা শেষ করে: এ এমন দিন, যেদিন তারা কথা বলবে না। সে আয়াতের আলাদা পাতা নেই। এখানে এটুকু বলাই যথেষ্ট যে, সেটি কথা বলার ক্ষমতা কেড়ে নেয়। আর এ আয়াত কেড়ে নেয় সেই কথাটুকু, অন্যায়ে ধরা পড়া মানুষ যা সবচেয়ে বেশি চায়: নিজের পক্ষে কিছু বুঝিয়ে বলার সুযোগ।"
+          },
+          {
+            "en": "Right after it comes 77:37, the refrain heard throughout the surah: woe that day to the deniers. And right after that, 77:38 names the scene: this is the Day of Decision, on which the deniers stand gathered with the peoples before them. This page stays with the four words in between. It asks three questions of the commentators consulted: why no leave is given, what the excuse would have been, and why the last verb of the verse carries the ending it does.",
+            "bn": "ঠিক পরেই আসে ৭৭:৩৭, গোটা সূরায় বারবার ফিরে আসা সেই ধুয়া: সেদিন দুর্ভোগ মিথ্যা প্রতিপন্নকারীদের জন্য। তারপর ৭৭:৩৮ দৃশ্যটির নাম বলে দেয়: এ ফয়সালার দিন, যেদিন মিথ্যা প্রতিপন্নকারীরা আগের জাতিগুলোর সঙ্গে একত্র হয়ে দাঁড়াবে। এ পাতা মাঝখানের ওই চারটি শব্দ নিয়েই থাকবে। যাঁদের তাফসীর দেখা হয়েছে, তাঁদের কাছে এখানে তিনটি প্রশ্ন: অনুমতি কেন দেওয়া হবে না, ওজরটা কী হতে পারত, আর আয়াতের শেষ ক্রিয়াটির শেষে যে রূপ, তা কেন।"
+          },
+          {
+            "en": "The first verb, yu'dhanu, is passive: leave will not be given, and the verse does not name the giver, though the surah leaves no doubt whose Day it is. Ibn Kathir's gloss supplies what the leave is for, with one added word, fihi, in it, meaning in speaking. So the leave in question is leave to speak, and the excuse is the speech it would have allowed. The verse keeps permission and excuse together in four words; the commentators below look at each in turn.",
+            "bn": "প্রথম ক্রিয়া ইউ'যানু কর্মবাচ্যে: অনুমতি দেওয়া হবে না। কে অনুমতি দেবেন, আয়াত তাঁর নাম বলে না, যদিও দিনটি কার, সে বিষয়ে সূরা কোনো সন্দেহ রাখেনি। অনুমতিটা কীসের, ইবন কাসীর তা জানিয়ে দেন একটি বাড়তি শব্দে: ফীহি, অর্থাৎ কথা বলায়। তাহলে এখানে অনুমতি মানে কথা বলার অনুমতি, আর ওজর হলো সেই কথা, যা অনুমতি পেলে বলা যেত। আয়াত চারটি শব্দে অনুমতি আর ওজরকে একসঙ্গে রেখেছে। সামনে মুফাসসিররা দুটিকে আলাদা করে দেখেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Unable First, Then Unpermitted",
+          "bn": "আগে অক্ষম, তারপর অনুমতিহীন"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir's Arabic text on this verse opens with two separate denials. La yaqdiruna 'ala al-kalam: they are not able to speak. Wa la yu'dhanu lahum fihi li-ya'tadhiru: and they are not given leave to speak so that they might excuse themselves. The first denial is about power, the second about permission. Either one alone would be enough to close a mouth. Read with 77:35, as he reads it, the passage closes it twice: the tongue cannot, and the door is not opened.",
+            "bn": "এ আয়াতে ইবন কাসীরের আরবি তাফসীর শুরু হয় দুটি আলাদা 'না' দিয়ে। লা ইয়াকদিরূনা 'আলাল কালাম: তারা কথা বলতে সক্ষম হবে না। ওয়া লা ইউ'যানু লাহুম ফীহি লি-ইয়া'তাযিরূ: আর ওজর পেশ করার জন্য কথা বলার অনুমতিও তাদের দেওয়া হবে না। প্রথম 'না' ক্ষমতার, দ্বিতীয়টি অনুমতির। মুখ বন্ধ করতে এর যেকোনো একটিই যথেষ্ট। কিন্তু তিনি যেভাবে ৭৭:৩৫-এর সঙ্গে মিলিয়ে পড়েন, তাতে মুখ বন্ধ হয় দুবার। জিহ্বা পারে না, আর দরজাও খোলা হয় না।"
+          },
+          {
+            "en": "Then he gives the reason, opening with bal, rather: qad qamat 'alayhim al-hujja, the proof has already been established against them. His next clause is taken from the Qur'an itself: wa waqa'a al-qawlu 'alayhim bima zalamu fa-hum la yantiqun, and the word has fallen upon them for the wrong they did, so they do not speak. That is 27:85, word for word. In his account the silence is not a gag placed over a strong case. The case has been heard, the proof stands on the other side, and nothing is left for an excuse to answer.",
+            "bn": "এরপর তিনি কারণ বলেন, শুরু করেন 'বাল' দিয়ে, অর্থাৎ বরং: কাদ কামাত 'আলাইহিমুল হুজ্জাহ, তাদের বিরুদ্ধে প্রমাণ আগেই প্রতিষ্ঠিত হয়ে গেছে। তাঁর পরের বাক্যাংশটি সরাসরি কুরআন থেকে নেওয়া: ওয়া ওয়াকা'আল কাওলু 'আলাইহিম বিমা যালামূ ফাহুম লা ইয়ানতিকূন, তাদের জুলুমের কারণে তাদের উপর কথা সত্য হয়ে গেল, ফলে তারা কিছুই বলতে পারবে না। হুবহু এ শব্দগুলোই ২৭:৮৫ আয়াতে আছে। তাঁর বর্ণনায় এ নীরবতা এমন নয় যে বলার মতো জোরালো যুক্তি ছিল, অথচ জোর করে মুখ বন্ধ করে দেওয়া হলো। মামলার শুনানি শেষ, প্রমাণ দাঁড়িয়ে আছে বিপক্ষে। ওজর দিয়ে জবাব দেওয়ার মতো কিছুই আর বাকি নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing Left to Plead",
+          "bn": "বলার মতো ওজরই নেই"
+        },
+        "p": [
+          {
+            "en": "The Muyassar explains 77:35 and 77:36 together, and puts the reason at the very end of its sentence. This is the Day of Resurrection, on which the deniers do not speak bi-kalamin yanfa'uhum, with any speech that benefits them, and there is no leave for them to speak and so excuse themselves, li-annahu la 'udhra lahum: because they have no excuse. Two things stand out. The silence is qualified, so that what is missing is useful speech. And the leave is not withheld from an excuse waiting to be heard. There is no excuse to hear.",
+            "bn": "মুয়াসসার ৭৭:৩৫ ও ৭৭:৩৬ একসঙ্গে ব্যাখ্যা করে, আর কারণটা রাখে বাক্যের একেবারে শেষে। এ কিয়ামতের দিন, যেদিন মিথ্যা প্রতিপন্নকারীরা এমন কোনো কথা বলবে না যা তাদের উপকারে আসে। কথা বলার অনুমতিও তাদের থাকবে না যে তারা ওজর পেশ করবে, কারণ লি-আন্নাহূ লা 'উযরা লাহুম: তাদের কোনো ওজরই নেই। দুটি জিনিস চোখে পড়ে। নীরবতার একটা সীমা টানা হয়েছে: যা নেই তা হলো কাজের কথা। আর অনুমতি আটকে রাখা হয়নি এমন কোনো ওজর থেকে, যা শোনার অপেক্ষায় আছে। শোনার মতো ওজরই নেই।"
+          },
+          {
+            "en": "Al-Baghawi brings a short saying of al-Junayd that names the reason in moral terms: la 'udhra li-man a'rada 'an mun'imihi wa kafara bi-ayadihi wa ni'amihi, there is no excuse for one who turned away from his Benefactor and denied His gifts and His favours. The saying does not speak of fire or courts. It speaks of a debt. A person who has lived on someone's generosity and turned his back on the giver has nothing to say when they meet. Al-Junayd's line places the missing excuse in what was done in the world, long before the Day.",
+            "bn": "বাগাভী জুনাইদের একটি ছোট্ট কথা আনেন, যা কারণটাকে বলে চরিত্রের ভাষায়: লা 'উযরা লিমান আ'রাদা 'আন মুন'ইমিহী ওয়া কাফারা বি-আয়াদীহি ওয়া নি'আমিহী। যে তার নিয়ামতদাতা থেকে মুখ ফিরিয়ে নিয়েছে আর তাঁর দান ও অনুগ্রহ অস্বীকার করেছে, তার কোনো ওজর নেই। কথাটায় আগুন বা বিচারের আসরের উল্লেখ নেই। আছে ঋণের কথা। যে মানুষ কারও দয়ায় বেঁচে থেকে দাতার দিকেই পিঠ ফিরিয়েছে, দেখা হলে তার বলার কিছু থাকে না। জুনাইদের কথায় ওজর না থাকার কারণটা খুঁজে পাওয়া যায় দুনিয়ার আমলে, সেই দিন আসার অনেক আগেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Offered, Yet Not Received",
+          "bn": "পেশ হলেও কবুল নয়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di reads the verse from a different side. La tuqbalu ma'dhiratuhum, wa law i'tadharu: their excuse will not be accepted, even if they do make excuses. He then cites 30:57: so on that day their excuse will not benefit those who did wrong, nor will they be asked to make amends. Where the Muyassar says there is no excuse, and Ibn Kathir says they can neither speak nor are given leave, as-Sa'di allows for an excuse being spoken and says it would not be taken.",
+            "bn": "সা'দী আয়াতটি পড়েন অন্য দিক থেকে। লা তুকবালু মা'যিরাতুহুম, ওয়া লাও ই'তাযারূ: তারা ওজর পেশ করলেও তাদের ওজর কবুল করা হবে না। এরপর তিনি ৩০:৫৭ উদ্ধৃত করেন: সেদিন জালিমদের ওজর কোনো কাজে আসবে না, আর তাদের কাছে সন্তুষ্টি অর্জনের সুযোগও চাওয়া হবে না। মুয়াসসার বলে, কোনো ওজরই নেই। ইবন কাসীর বলেন, তারা কথা বলতেও পারবে না, অনুমতিও পাবে না। আর সা'দী ধরে নেন, ওজর হয়তো মুখে আসবে, কিন্তু তা গ্রহণ করা হবে না।"
+          },
+          {
+            "en": "These are three angles on one verse, and the texts do not set them against each other. One looks at the speaker who cannot, one at the excuse that does not exist, one at the hearing that will not accept. Each fits the verse's four words. The Qur'an speaks of the excuse on that Day in other places too: in 40:52, a day on which their excuse will not benefit the wrongdoers, and in 66:7, where those who disbelieved are told, make no excuses today; you are only being repaid for what you used to do.",
+            "bn": "একই আয়াতের দিকে তিনটি ভিন্ন জায়গা থেকে তাকানো, আর তাফসীরগুলো এদের পরস্পরের বিরুদ্ধে দাঁড় করায় না। একজন দেখেন বক্তাকে, যে বলতে পারে না। আরেকটি দেখে ওজরকে, যার অস্তিত্বই নেই। তৃতীয়জন দেখেন শ্রোতার আসনকে, যেখানে ওজর কবুল হবে না। আয়াতের চারটি শব্দে তিনটিই খাটে। সেদিনের ওজরের কথা কুরআন অন্য জায়গাতেও বলেছে। ৪০:৫২ আয়াতে: সেদিন জালিমদের ওজর কোনো উপকারে আসবে না। আর ৬৬:৭ আয়াতে কুফরকারীদের বলা হবে: আজ ওজর পেশ কোরো না, তোমরা যা করতে, শুধু তারই প্রতিফল তোমাদের দেওয়া হচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why the Nun Stays On",
+          "bn": "শেষের নূন কেন রইল"
+        },
+        "p": [
+          {
+            "en": "The last word of the verse is fa-ya'tadhirun, and its final nun shows the verb in the raf'. At-Tabari raises the question himself: why was the raf' chosen over the nasb, wa qablahu jahd, when a negation comes before it? His first answer is grammatical. The verb is in the raf' 'atfan, joined by coordination to wa la yu'dhanu. Al-Baghawi says the same in a phrase: raf', coordinated on yu'dhanu. Two commentators, then, read the fa as joining the second verb to the first, and both keep the negation's verb, yu'dhanu, as the anchor.",
+            "bn": "আয়াতের শেষ শব্দ ফা-ইয়া'তাযিরূন। শেষের নূনটি বলে দেয়, ক্রিয়াটি রাফ অবস্থায় আছে। প্রশ্নটা তাবারী নিজেই তোলেন: আগে একটি নেতিবাচক শব্দ থাকা সত্ত্বেও, ওয়া কাবলাহূ জাহদ, নাসব না নিয়ে রাফ কেন বেছে নেওয়া হলো? তাঁর প্রথম জবাব ব্যাকরণের। ক্রিয়াটি রাফ পেয়েছে 'আতফ হিসেবে, অর্থাৎ ওয়া লা ইউ'যানু-র সঙ্গে সংযুক্ত হয়ে। বাগাভীও সংক্ষেপে একই কথা বলেন: রাফ, ইউ'যানু-র উপর 'আতফ। তাহলে দুজন মুফাসসিরই 'ফা'-কে দেখছেন দ্বিতীয় ক্রিয়াটিকে প্রথমটির সঙ্গে জুড়ে দেওয়ার শব্দ হিসেবে। আর দুজনের কাছেই নোঙর হলো না-বাচক ক্রিয়াটি, ইউ'যানু।"
+          },
+          {
+            "en": "His second answer is about sound. The raf' was preferred, he says, li-annahu ra'su ayatin, because the word is a verse-end, paired with the verse-ends before it. Yet he does not call the nasb wrong. Had it come in the nasb, it would have been allowed, as in 35:36, la yuqda 'alayhim fa-yamutu, death is not decreed for them so that they might die, where the verb after the fa drops its nun. Both are allowed, he says, the raf' and the nasb, as with 2:245, fa-yuda'ifahu lahu, which was read in both cases.",
+            "bn": "তাঁর দ্বিতীয় জবাব ধ্বনির। তিনি বলেন, রাফ বেছে নেওয়া হয়েছে লি-আন্নাহূ রা'সু আয়াহ, কারণ শব্দটি আয়াতের শেষ শব্দ, আর আগের আয়াতগুলোর শেষ শব্দের সঙ্গে তার মিল রাখা হয়েছে। তবু নাসবকে তিনি ভুল বলেন না। নাসব হলেও তা বৈধ হতো, যেমন ৩৫:৩৬ আয়াতে: লা ইউকদা 'আলাইহিম ফা-ইয়ামূতূ, তাদের মৃত্যুর ফয়সালা করা হবে না যে তারা মরে যাবে। সেখানে 'ফা'-এর পরের ক্রিয়াটির নূন ঝরে গেছে। তাবারী বলেন, রাফ ও নাসব দুটোই বৈধ, যেমন ২:২৪৫ আয়াতের ফা-ইউদা'ইফাহূ লাহূ, যা দুইভাবেই পড়া হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Al-Farra' and the Rhyme",
+          "bn": "ফাররা ও আয়াতের অন্ত্যমিল"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi gives the same case from the grammarian al-Farra'. The fa, al-Farra' says, is nasaq, coordination, joined to yu'dhanu, and this was allowed because the ends of the speech here are in nun. Had the verse said fa-ya'tadhiru, without the nun, lam yuwafiq al-ayat: it would not have matched the verses. He too cites 35:36 with the nasb, and 2:245 with both the nasb and the raf', and he closes with three words: wa kulluhu sawab, and all of it is correct. In the text fetched for this verse, al-Qurtubi relays the passage and adds no comment of his own.",
+            "bn": "কুরতুবী একই আলোচনা আনেন ব্যাকরণবিদ ফাররা থেকে। ফাররা বলেন, এখানে 'ফা' হলো নাসাক, অর্থাৎ সংযোজক, ইউ'যানু-র সঙ্গে যুক্ত। এমনটা বৈধ হয়েছে, কারণ এখানে কথার শেষগুলো নূনে। আয়াতে যদি নূন ছাড়া ফা-ইয়া'তাযিরূ বলা হতো, লাম ইউওয়াফিকিল আয়াত: তাহলে আশপাশের আয়াতগুলোর সঙ্গে মিলত না। তিনিও নাসবের উদাহরণ হিসেবে ৩৫:৩৬ আনেন, আর ২:২৪৫ আনেন নাসব ও রাফ দুই পাঠের উদাহরণ হিসেবে। শেষে তিনটি শব্দে কথা শেষ করেন: ওয়া কুল্লুহূ সাওয়াব, সবগুলোই সঠিক। এ আয়াতের জন্য কুরতুবীর যে লেখা আনা হয়েছে, তাতে তিনি কথাগুলো উদ্ধৃত করেই থেমেছেন, নিজের কোনো মন্তব্য যোগ করেননি।"
+          },
+          {
+            "en": "Do the two endings change the sense? The grammarians consulted here do not say so. They argue from coordination and from the verse-ends, and both call either form permissible. The paraphrases do not take the question up either. Ibn Kathir writes li-ya'tadhiru, so that they might excuse themselves, which states a purpose. The Muyassar keeps the verse's own fa-ya'tadhirun and adds its reason, because they have no excuse. This page leaves the point as the sources leave it: the leave is withheld, and the excuse does not come.",
+            "bn": "দুই রূপে কি অর্থ বদলায়? এখানে যে ব্যাকরণবিদদের দেখা হয়েছে, তাঁরা তেমন কিছু বলেন না। তাঁদের যুক্তি সংযোজন আর আয়াতের শেষ নিয়ে, আর দুজনেই দুই রূপকে বৈধ বলেন। তাফসীরের ব্যাখ্যাগুলোও প্রশ্নটা তোলে না। ইবন কাসীর লেখেন লি-ইয়া'তাযিরূ, যাতে তারা ওজর পেশ করতে পারে, যা উদ্দেশ্য বোঝায়। মুয়াসসার আয়াতের নিজের ফা-ইয়া'তাযিরূন-ই রাখে, আর কারণ জুড়ে দেয়: তাদের কোনো ওজর নেই। সূত্রগুলো বিষয়টি যেখানে রেখেছে, এ পাতাও সেখানেই রাখছে: অনুমতি মিলবে না, ওজরও আসবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Scene Among Several",
+          "bn": "অনেক দৃশ্যের একটি"
+        },
+        "p": [
+          {
+            "en": "Elsewhere the Qur'an does let the deniers speak on that Day, and the page on 77:38 sets out how the commentators reconcile the two. Here Ibn Kathir's own frame is enough. The courts of the Resurrection, he says, are states, and the Lord tells of this state at one time and of that state at another, to show how severe that Day's terrors and upheavals are. Then he adds a sentence about the surah's shape: wa li-hadha, for this reason, after every section of this speech He says, woe that day to the deniers.",
+            "bn": "কুরআনের অন্য জায়গায় সেদিন মিথ্যা প্রতিপন্নকারীদের কথা বলতে দেখা যায়। দুই বর্ণনা মুফাসসিররা কীভাবে মেলান, তা ৭৭:৩৮-এর পাতায় আছে। এখানে ইবন কাসীরের নিজের কাঠামোটুকুই যথেষ্ট। তিনি বলেন, কিয়ামতের ময়দানের অবস্থা একেক সময় একেক রকম। রব কখনো এই অবস্থার খবর দেন, কখনো ওই অবস্থার, যাতে বোঝা যায় সেদিনের বিভীষিকা আর কম্পন কত ভয়ংকর। তারপর সূরার গড়ন নিয়ে তিনি একটি বাক্য যোগ করেন: ওয়া লি-হাযা, এ কারণেই এ বক্তব্যের প্রতিটি অংশের পর তিনি বলেন, সেদিন দুর্ভোগ মিথ্যা প্রতিপন্নকারীদের জন্য।"
+          },
+          {
+            "en": "So 77:37 is not a new thought. It is the seal on this scene, as the refrain seals each scene before it. The verse's verb also appears in 16:84: thumma la yu'dhanu lilladhina kafaru wa la hum yusta'tabun, then no leave will be given to those who disbelieved, nor will they be asked to make amends. Its closing words are the same as those of 30:57, the verse as-Sa'di cites. And the root of ya'tadhirun is the root of 'udhr, excuse, which the surah used in 77:6: the reminder was cast as an excuse or a warning. That echo is explained on the page for 77:5.",
+            "bn": "তাই ৭৭:৩৭ কোনো নতুন ভাবনা নয়। এ দৃশ্যের উপর সেটি সিলমোহর, যেমন আগের প্রতিটি দৃশ্যের উপর এই ধুয়া সিলমোহর হয়ে এসেছে। এ আয়াতের ক্রিয়াটি ১৬:৮৪ আয়াতেও আছে: সুম্মা লা ইউ'যানু লিল্লাযীনা কাফারূ ওয়া লা হুম ইউসতা'তাবূন, তারপর কুফরকারীদের অনুমতি দেওয়া হবে না, আর তাদের কাছে সন্তুষ্টি অর্জনের সুযোগও চাওয়া হবে না। এর শেষের শব্দগুলো হুবহু ৩০:৫৭-এর শেষ শব্দ, যে আয়াত সা'দী উদ্ধৃত করেছেন। আর ইয়া'তাযিরূন যে ধাতু থেকে, 'উযর, অর্থাৎ ওজর, শব্দটিও সেই ধাতুর। সূরাটি ৭৭:৬ আয়াতে শব্দটি ব্যবহার করেছে: উপদেশ পৌঁছে দেওয়া হয়েছে ওজর হিসেবে, অথবা সতর্কবাণী হিসেবে। এ প্রতিধ্বনির ব্যাখ্যা ৭৭:৫-এর পাতায় আছে।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes the deniers on the Day of Resurrection as the text describes them, and the judgement there belongs to Allah alone. It licenses nothing against any living person or community, and it makes no reader the judge of whose excuse will be refused. None of the commentators consulted attaches a hadith to this verse, and none gives an occasion of revelation for it. The people the surah has in view throughout are the ones its refrain names, al-mukadhdhibin, those who called the Day a lie.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। কিয়ামতের দিনে মিথ্যা প্রতিপন্নকারীদের যে অবস্থা কুরআন বর্ণনা করেছে, আয়াতটি ঠিক ততটুকুই বলে, আর সেখানে ফয়সালা একমাত্র আল্লাহর। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। কার ওজর কবুল হবে না, তার বিচারক কোনো পাঠককে বানায় না। যেসব তাফসীর দেখা হয়েছে, তার কোনোটি এ আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেনি, আর কোনোটি এর নাযিলের কোনো উপলক্ষও বলেনি। গোটা সূরা যাদের কথা বলছে, তাদের নাম এর ধুয়াতেই আছে: আল-মুকাযযিবীন, যারা সেই দিনকে মিথ্যা বলেছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Spending the Leave We Have",
+          "bn": "হাতে থাকা সুযোগের ব্যবহার"
+        },
+        "p": [
+          {
+            "en": "Every excuse a person makes in this life is made with leave. The listener lets us speak; time lets us explain. The verse describes a place where that leave has ended, and the commentators give its reason from several sides: the proof already stands, no excuse is left, or an excuse offered would not be taken. Al-Junayd's line moves the matter back into the present. The excuse is lost, in his words, by turning away from the Benefactor and denying His gifts, and that turning happens here, day by day.",
+            "bn": "এ জীবনে মানুষ যত ওজর দেয়, সবই দেয় অনুমতি পেয়ে। শ্রোতা আমাদের কথা বলতে দেন, সময় আমাদের বুঝিয়ে বলার সুযোগ দেয়। আয়াতটি এমন এক জায়গার কথা বলে, যেখানে সেই অনুমতি ফুরিয়ে গেছে। মুফাসসিররা এর কারণ বলেন কয়েক দিক থেকে: প্রমাণ আগেই দাঁড়িয়ে গেছে, ওজর আর বাকি নেই, কিংবা পেশ করলেও তা কবুল হবে না। জুনাইদের কথা বিষয়টাকে টেনে আনে বর্তমানে। তাঁর ভাষায় ওজর হারিয়ে যায় নিয়ামতদাতা থেকে মুখ ফিরিয়ে আর তাঁর দান অস্বীকার করে। আর সেই মুখ ফেরানো ঘটে এখানেই, দিনের পর দিন।"
+          },
+          {
+            "en": "That makes the verse a question about how the leave is used now. An excuse can be spent defending a wrong, or an admission can be spent repairing it. The first leaves the wrong where it was; the second still has time to change something. A reader who finds himself quick with reasons and slow with apologies has been shown, by these four words, where that habit ends. The safer course is to say the hard words now, to people and to Allah, while speaking is still allowed and an honest admission is still heard.",
+            "bn": "তাই আয়াতটি আসলে একটা প্রশ্ন: এখনকার সুযোগ আমরা কীভাবে খরচ করছি। ওজর খরচ করা যায় অন্যায়ের পক্ষে সাফাই গাইতে, আবার স্বীকারোক্তি খরচ করা যায় সেই অন্যায় মেরামতে। প্রথমটি অন্যায়কে যেখানে ছিল সেখানেই রেখে দেয়। দ্বিতীয়টির হাতে এখনো কিছু বদলানোর সময় আছে। যে পাঠক দেখেন, যুক্তি দিতে তিনি চটপটে আর মাফ চাইতে ধীর, এ চারটি শব্দ তাঁকে দেখিয়ে দিল সে অভ্যাস কোথায় গিয়ে শেষ হয়। নিরাপদ পথ হলো কঠিন কথাগুলো এখনই বলে ফেলা, মানুষের কাছে আর আল্লাহর কাছে, যতক্ষণ কথা বলার অনুমতি আছে আর সৎ স্বীকারোক্তি শোনা হয়।"
+          }
+        ]
+      }
+    ]
+  },
   "77:38": {
     "sections": [
       {
