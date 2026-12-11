@@ -57935,6 +57935,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When a truth has become clear to you, let it in rather than answer it with denial, for a heart that refuses what it knows shuts out every argument.",
     "lessonBn": "কোনো সত্য আপনার কাছে স্পষ্ট হয়ে গেলে অস্বীকার দিয়ে তার জবাব দেবেন না, তাকে ভেতরে আসতে দিন। যে অন্তর জেনেশুনে সত্য ফিরিয়ে দেয়, সে প্রতিটি যুক্তির দরজাই বন্ধ করে রাখে।"
+  },
+  "88:15": {
+    "reflectionEn": "Two Arabic words: and cushions, set in rows. Just before them, cups already in their places; just after, carpets spread here and there. Nobody in these verses carries anything. The cushions are not waiting in a corner to be fetched and plumped; they stand in a line, one beside the next, before anyone sits down. So much of my own day goes on setting things out and putting them back: a chair for a guest, the glass someone will look for, a pillow for a tired parent. The Garden describes a rest already arranged. That is no reason to look down on arranging things here. It may be the way to do it: make a room ready for others as I hope one is being made ready for me.",
+    "reflectionBn": "আরবিতে মাত্র দুটি শব্দ: আর সারি সারি সাজানো বালিশ। ঠিক আগের আয়াতে পানপাত্র আগে থেকেই নিজ নিজ জায়গায় রাখা, আর ঠিক পরের আয়াতে গালিচা এখানে-সেখানে বিছানো। এই আয়াতগুলোতে কেউ কিছু বয়ে আনছে না। বালিশগুলো কোণে পড়ে নেই যে কাউকে টেনে এনে ঝেড়ে-ঝুড়ে ঠিক করতে হবে। কেউ বসার আগেই একটার পাশে আরেকটা সারি বেঁধে রাখা। আমার নিজের দিনের কত সময় যায় জিনিস সাজাতে আর আবার গুছিয়ে রাখতে: মেহমানের জন্য একটা চেয়ার, যে গ্লাসটা কেউ খুঁজবে, ক্লান্ত বাবা-মায়ের জন্য একটা বালিশ। জান্নাতে যে বিশ্রামের কথা, তা আগে থেকেই সাজানো। তাই বলে এখানকার গোছানোর কাজকে ছোট করে দেখার কিছু নেই। বরং সেটাই হতে পারে পথ: অন্যের জন্য ঘরটা তেমনি তৈরি করে রাখা, যেমন আমি আশা করি আমার জন্য একটা ঘর তৈরি হচ্ছে।",
+    "pointsEn": [
+      "When I think of the Garden, do small promises like a cushion set in its row move me, or only the grand ones?",
+      "Whose comfort did I quietly prepare this week, and whose did I leave for someone else to arrange?",
+      "Is there something in my home that others keep hunting for because I never put it back in its place?",
+      "When guests come, is the room ready before they arrive, or do they stand and wait while I get it ready?",
+      "Do I take the rest I have today as a gift to thank Allah for, or as something I am owed?"
+    ],
+    "pointsBn": [
+      "জান্নাতের কথা ভাবলে সারিতে রাখা একটা বালিশের মতো ছোট প্রতিশ্রুতিও কি আমাকে নাড়া দেয়, নাকি শুধু বড় বড়গুলোই?",
+      "এ সপ্তাহে চুপচাপ কার আরামের ব্যবস্থা আমি করেছি, আর কারটা অন্য কারও ঘাড়ে ফেলে রেখেছি?",
+      "আমার ঘরে কি এমন কিছু আছে যা অন্যরা বারবার খোঁজে, কারণ আমি কখনো সেটা জায়গামতো রাখি না?",
+      "মেহমান এলে ঘরটা কি তাঁদের আসার আগেই তৈরি থাকে, নাকি আমি গোছানো শেষ না করা পর্যন্ত তাঁরা দাঁড়িয়ে অপেক্ষা করেন?",
+      "আজ যে বিশ্রামটুকু পাই, তাকে কি আল্লাহর দান হিসেবে নিয়ে শুকরিয়া আদায় করি, নাকি মনে করি এ আমার পাওনা?"
+    ],
+    "lessonEn": "Let the rest that the Garden promises, already set out, move you to make rest ready for others now, and to put things back where others can find them.",
+    "lessonBn": "জান্নাতে আগে থেকে সাজানো যে বিশ্রামের প্রতিশ্রুতি, তা যেন আপনাকে এখনই অন্যের জন্য আরামের ব্যবস্থা করতে আর জিনিস জায়গামতো গুছিয়ে রাখতে উদ্বুদ্ধ করে, যাতে অন্যরা সহজে খুঁজে পায়।"
   }
 };
 

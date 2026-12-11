@@ -759,6 +759,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "88:15": {
+    "sections": [
+      {
+        "h": {
+          "en": "Cushions Between Cup and Carpet",
+          "bn": "পেয়ালা আর গালিচার মাঝে বালিশ"
+        },
+        "p": [
+          {
+            "en": "Wa-namariqu masfufa: and cushions, set in rows. In Arabic it is two words, the third in a short run of verses that furnish the Garden of Surat al-Ghashiyah. 88:13 has couches raised high, and that verse keeps them for itself. 88:14 has cups set in place, this verse adds cushions, and 88:16 adds carpets. Each item comes with a passive participle: raised, set down, lined up, spread out. Nobody in these verses is shown doing the raising or the setting; the things are simply found in the state someone has already put them in.",
+            "bn": "ওয়া নামারিকু মাসফূফা: আর সারি সারি সাজানো বালিশ। আরবিতে মাত্র দুটি শব্দ। সূরা আল-গাশিয়ার জান্নাতকে যে কয়েকটি ছোট আয়াত আসবাবে সাজিয়ে তোলে, এটি তার তৃতীয়টি। ৮৮:১৩-তে আছে উঁচু করে রাখা আসন, সেগুলো সে আয়াতেরই বিষয়। ৮৮:১৪-তে জায়গামতো রাখা পানপাত্র, এ আয়াতে বালিশ, আর ৮৮:১৬-তে গালিচা। প্রতিটি জিনিসের সঙ্গে এসেছে একটি কর্মবাচ্য বিশেষণ: উঁচু করা, রেখে দেওয়া, সারিতে সাজানো, বিছিয়ে দেওয়া। কে উঁচু করল বা কে সাজাল, আয়াতগুলো তা দেখায় না। জিনিসগুলো শুধু পাওয়া যায় সেই অবস্থায়, যে অবস্থায় আগে থেকেই কেউ রেখে গেছে।"
+          },
+          {
+            "en": "Al-Muyassar runs 88:9 to 88:16 together in a single paragraph, and its wording for this stretch is plain: in the Garden are high couches, cups made ready for those who drink, cushions lined up one beside the other, and many carpets spread out. This article follows that order but leaves the couches at their own verse. What follows is about the other three things: what the cushions were, what lining them up adds, as-Sa'di's picture of them, and what the commentators say of the cups before them and the carpets after.",
+            "bn": "মুয়াসসার ৮৮:৯ থেকে ৮৮:১৬ পর্যন্ত একটানা এক অনুচ্ছেদে ব্যাখ্যা করে। এ অংশের জন্য তার ভাষা সাদামাটা: জান্নাতে আছে উঁচু আসন, পানকারীদের জন্য প্রস্তুত পানপাত্র, একটির পাশে আরেকটি সাজানো বালিশ আর বিছানো অনেক গালিচা। এ লেখা সেই ক্রমই মেনে চলবে, তবে আসনগুলোকে রেখে দেবে তাদের নিজের আয়াতের জন্য। এখানে কথা বাকি তিনটি জিনিস নিয়ে। বালিশগুলো আসলে কী ছিল, সারিতে সাজানো কথাটা কী যোগ করে, সা'দী সেগুলোর কী ছবি আঁকেন, আর আগের পানপাত্র ও পরের গালিচা নিয়ে তাফসীরকারেরা কী বলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pillows, Arm-Rests or Seats?",
+          "bn": "বালিশ, হাতলের গদি, না বসার জায়গা?"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir answers the word in one line. Ibn Abbas (RA) said that an-namariq are al-wasa'id, cushions or pillows, and so said 'Ikrimah, Qatadah, ad-Dahhak, as-Suddi, ath-Thawri and others. Al-Qurtubi and as-Sa'di give the same word, wasa'id, and add no second sense. Al-Baghawi gives a pair: wasa'id and marafiq. Marafiq shares its root with mirfaq, the elbow, and the word is usually rendered arm-rests, so his pair covers both what one leans back against and what takes one's arm at the side.",
+            "bn": "ইবন কাসীর শব্দটির জবাব দেন এক লাইনে। ইবন আব্বাস (রাঃ) বলেছেন, আন-নামারিক মানে আল-ওয়াসাইদ, অর্থাৎ বালিশ বা তাকিয়া। ইকরিমা, কাতাদা, দাহহাক, সুদ্দী, সাওরী ও আরও অনেকে একই কথা বলেছেন। কুরতুবী আর সা'দীও একই শব্দ দেন, ওয়াসাইদ, দ্বিতীয় কোনো অর্থ যোগ করেন না। বাগাভী দেন জোড়া অর্থ: ওয়াসাইদ আর মারাফিক। মারাফিক শব্দের মূল আর মিরফাক, অর্থাৎ কনুই, একই। সাধারণত এর অনুবাদ হয় হাতলের গদি। ফলে তাঁর জোড়ায় দুটোই আছে: পিঠ ঠেকানোর বালিশ, আর পাশে হাত রাখার গদি।"
+          },
+          {
+            "en": "At-Tabari's own gloss is al-Baghawi's pair, cushions and arm-rests, and he says the people of interpretation said something like it. The reports he then lists do not all use the same word. Through a chain of Abu Salih, Mu'awiyah and 'Ali, Ibn Abbas (RA) glosses the phrase as al-marafiq, the arm-rests. Through a family chain that Muhammad ibn Sa'd traces back through his father, his uncle and their forebears, Ibn Abbas (RA) says that the namariq are al-majalis, places to sit. Through Bishr, Yazid and Sa'id, Qatadah says: an-namariq are the cushions.",
+            "bn": "তাবারীর নিজের ব্যাখ্যাও বাগাভীর সেই জোড়া: বালিশ আর হাতলের গদি। তিনি বলেন, তাফসীরের আলেমরাও এমনই বলেছেন। কিন্তু এরপর যে বর্ণনাগুলো তিনি আনেন, সবগুলোতে একই শব্দ নেই। আবু সালিহ, মুআবিয়া ও আলীর সনদে ইবন আব্বাস (রাঃ) অংশটির অর্থ বলেন আল-মারাফিক, হাতলের গদি। মুহাম্মাদ ইবন সা'দ তাঁর বাবা, চাচা ও তাঁদের পূর্বপুরুষদের হয়ে যে পারিবারিক সনদ টানেন, তাতে ইবন আব্বাস (রাঃ) বলেন, নামারিক হলো আল-মাজালিস, বসার জায়গা। আর বিশর, ইয়াযীদ ও সাঈদের সনদে কাতাদা বলেন: আন-নামারিক মানে বালিশ।"
+          },
+          {
+            "en": "So three glosses travel under the one word: cushions, arm-rests and places to sit. At-Tabari does not set them against each other, and nothing in his text calls any of them wrong; he files all three under a reading he holds to be shared. They describe one comfort from different sides: what the back rests on, what takes the elbow, and where one settles. A reader can keep all three, as at-Tabari does, and the verse loses nothing. What they have in common, and what as-Sa'di will say outright, is that these are things to sit on and lean on.",
+            "bn": "তাহলে একটি শব্দের নিচে চলছে তিনটি ব্যাখ্যা: বালিশ, হাতলের গদি আর বসার জায়গা। তাবারী এগুলোকে পরস্পরের বিরুদ্ধে দাঁড় করান না। তাঁর লেখায় কোনোটিকেই ভুল বলা হয়নি। তিনটিকেই তিনি রাখেন এমন এক অর্থের নিচে, যাকে তিনি সবার মিলিত মত বলে ধরেন। আসলে একই আরামের তিনটি দিক: পিঠ যেখানে ঠেকে, কনুই যেখানে থামে, আর মানুষ যেখানে বসে থিতু হয়। পাঠক তাবারীর মতো তিনটিকেই ধরে রাখতে পারেন, আয়াতের কিছুই তাতে হারায় না। তিনটির মিল একটাই, আর সা'দী সেটা খোলাখুলি বলবেন: এগুলো বসার আর হেলান দেওয়ার জিনিস।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Numruqa, Nimriqa and a Saddle",
+          "bn": "নুমরুকা, নিমরিকা আর উটের গদি"
+        },
+        "p": [
+          {
+            "en": "Namariq is a broken plural, and the commentators stop on its singular. At-Tabari gives numruqa, with a damma on the nun, and adds that nimriqa, with a kasra on both the nun and the ra', was heard spoken by some of the tribe of Kalb. Al-Baghawi gives numruqa with the same damma. Al-Qurtubi gives numruqa too, then turns to the dictionary al-Sihah, which lists numruq and numruqa and defines them as wisada saghira, a small cushion. He adds that nimriqa with the kasra is a dialect form reported by Ya'qub.",
+            "bn": "নামারিক ভাঙা বহুবচন, আর তাফসীরকারেরা এর একবচনে এসে থামেন। তাবারী বলেন নুমরুকা, নূন বর্ণে পেশ দিয়ে। সঙ্গে যোগ করেন, কালব গোত্রের কিছু লোকের মুখে নিমরিকা শোনা গেছে, নূন আর রা দুটোতেই যের দিয়ে। বাগাভীও বলেন নুমরুকা, একই পেশ দিয়ে। কুরতুবীও নুমরুকা দিয়ে শুরু করেন, তারপর ফেরেন সিহাহ অভিধানের দিকে। সেখানে নুমরুক আর নুমরুকা দুটো রূপই আছে, অর্থ ওয়িসাদা সাগীরা, অর্থাৎ ছোট বালিশ। কুরতুবী আরও বলেন, যের দিয়ে নিমরিকা একটি আঞ্চলিক রূপ, যা ইয়াকুব বর্ণনা করেছেন।"
+          },
+          {
+            "en": "Then al-Qurtubi brings in Abu 'Ubayd: the Arabs sometimes called the tunfusa laid on top of the rahl, the mat over a camel's saddle, a numruqa as well. The word, then, did not belong only to the place where people sat at their ease. It also named the pad laid between a rider and his saddle. An Arab hearing namariq could think of both: the sitting room and the road. In this verse the word is used of the Garden, where the cushions are not carried on any journey but stand ready in rows.",
+            "bn": "এরপর কুরতুবী আনেন আবু উবায়দের কথা। আরবরা কখনো কখনো রাহলের উপর পাতা তুনফুসাকেও নুমরুকা বলত, অর্থাৎ উটের পিঠের জিনের উপর বিছানো গদি। বোঝা গেল, শব্দটা শুধু আরাম করে বসার জায়গার জিনিস ছিল না। সওয়ার আর জিনের মাঝে পাতা গদির নামও ছিল এটাই। তাই নামারিক শুনে একজন আরবের মনে দুটো ছবিই আসতে পারত: বৈঠকখানা আর পথ। এ আয়াতে শব্দটা জান্নাতের জন্য। সেখানে বালিশ কোনো সফরে বয়ে নিতে হয় না, সারি বেঁধে তৈরি হয়ে থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Laid Side by Side",
+          "bn": "পাশাপাশি রাখা"
+        },
+        "p": [
+          {
+            "en": "On the second word, masfufa, the commentators agree outright. At-Tabari says the cushions are called masfufa because some of them are beside others. Al-Qurtubi says one to the side of the other, al-Baghawi says some beside others, and al-Muyassar says one beside the other. The root s-f-f gives saff, a row, the word the Qur'an uses for a line standing together, as in 37:1 and 61:4. Masfufa is its passive participle: lined up, put in a row by someone, not lying wherever they happened to fall.",
+            "bn": "দ্বিতীয় শব্দ মাসফূফা নিয়ে তাফসীরকারেরা পুরোপুরি একমত। তাবারী বলেন, বালিশগুলোকে মাসফূফা বলা হয়েছে কারণ একটা আরেকটার পাশে। কুরতুবী বলেন, একটি অন্যটির পাশে। বাগাভী বলেন, কিছু কিছুর পাশে। মুয়াসসারও বলে, একটির পাশে আরেকটি। স-ফ-ফ মূল থেকে আসে সাফ্ফ, অর্থাৎ সারি। একসঙ্গে দাঁড়ানো কাতার বোঝাতে কুরআন এ শব্দই ব্যবহার করে, যেমন ৩৭:১ ও ৬১:৪-এ। মাসফূফা তারই কর্মবাচ্য রূপ: সারিতে সাজানো, কেউ যত্ন করে লাইন করে রেখেছে, যেখানে-সেখানে পড়ে থাকা নয়।"
+          },
+          {
+            "en": "The Qur'an uses the same participle once more for the Garden's furniture, at 52:20: reclining on couches lined up, 'ala sururin masfufa. There it describes couches; here it describes cushions. Al-Qurtubi quotes a line of verse that puts the two side by side: kuhulun wa-shubbanun hisanun wujuhuhum, 'ala sururin masfufatin wa-namariq, men of age and youths with handsome faces, on couches lined up, and cushions (our translation). He cites a second line too, about a cup passed round a drinking company above the namariq. He names neither poet, and neither will this article.",
+            "bn": "জান্নাতের আসবাব বোঝাতে কুরআন এই বিশেষণ আরেকবার ব্যবহার করেছে, ৫২:২০-এ: সারিবদ্ধ আসনে হেলান দিয়ে, আলা সুরুরিম মাসফূফা। সেখানে বিশেষণটা আসনের, এখানে বালিশের। কুরতুবী এক লাইন কবিতা উদ্ধৃত করেন, যেখানে দুটি পাশাপাশি এসেছে: কুহূলুন ওয়া শুব্বানুন হিসানুন উজূহুহুম, আলা সুরুরিম মাসফূফাতিন ওয়া নামারিক। অর্থাৎ, প্রবীণ আর তরুণ, সুন্দর তাদের চেহারা, সারিবদ্ধ আসনে আর বালিশে (আমাদের অনুবাদ)। তিনি আরেকটি লাইনও আনেন, যেখানে নামারিকের উপর বসা পানসভায় পেয়ালা ঘোরে। কোনো কবির নাম তিনি বলেননি, এ লেখাও বলবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Spared the Setting Out",
+          "bn": "সাজানোর খাটুনি থেকে রেহাই"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di is the one commentator here who says more about the cushions themselves. They are wasa'id of silk and of istabraq, thick brocade, and of other things besides, which only Allah knows. They have been lined up for sitting and for reclining on. Then comes a clause none of the others has: the people of the Garden have been given rest, urihu, from placing the cushions and lining them up with their own hands. The cushions are in their rows, and the work of putting them there was never theirs.",
+            "bn": "এখানে একমাত্র সা'দীই বালিশগুলো নিয়ে আরও কিছু বলেন। সেগুলো রেশম আর ইসতাবরাক, অর্থাৎ পুরু রেশমি কাপড়ের তৈরি, আর এমন আরও জিনিসের, যা আল্লাহ ছাড়া কেউ জানে না। বসা আর হেলান দেওয়ার জন্য সেগুলো সারি করে রাখা। এরপর তিনি এমন একটি কথা বলেন, যা অন্য কেউ বলেননি: জান্নাতবাসীদের রেহাই দেওয়া হয়েছে, উরীহূ, নিজ হাতে বালিশ রাখা আর সারি করে সাজানোর কাজ থেকে। বালিশ সারিতেই আছে, অথচ সেগুলো সেখানে রাখার খাটুনি কখনো তাদের ছিল না।"
+          },
+          {
+            "en": "His word for brocade is the Qur'an's own. Istabraq is one of the fabrics of the Garden's green garments in 18:31, and the lining of its beds in 55:54. His closing clause also gives the passive participle a face. Masfufa does not say who lined the cushions up, and as-Sa'di does not guess; he says only who did not, namely those who will sit on them. His other phrase, things which only Allah knows, keeps the description modest, in the spirit of 32:17: no soul knows what has been hidden for them of comfort for the eyes.",
+            "bn": "পুরু রেশমের জন্য তাঁর শব্দটি কুরআনেরই। ১৮:৩১-এ জান্নাতের সবুজ পোশাকের এক কাপড় ইসতাবরাক, আর ৫৫:৫৪-এ জান্নাতের শয্যার আস্তরও তাই। তাঁর শেষ কথাটি কর্মবাচ্য বিশেষণটিকেও একটা চেহারা দেয়। বালিশগুলো কে সারি করেছে, মাসফূফা তা বলে না, সা'দীও অনুমান করেন না। তিনি শুধু বলেন কে করেনি: যারা এগুলোতে বসবে তারা। তাঁর আরেকটি কথা, যা আল্লাহ ছাড়া কেউ জানে না, বর্ণনাকে সংযত রাখে। ৩২:১৭-এর সুরও তাই: কেউ জানে না, তাদের জন্য চোখজুড়ানো কী লুকিয়ে রাখা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Cups Already Within Reach",
+          "bn": "হাতের কাছে রাখা পানপাত্র"
+        },
+        "p": [
+          {
+            "en": "The verse just before gives the cups: wa-akwabun mawdu'a, and cups set in place. Ibn Kathir, in the English abridgement, explains them as drinking vessels prepared and presented for whichever of the Garden's people want them. Al-Muyassar says cups made ready for those who drink. Elsewhere the Qur'an has cups carried round among the people of the Garden: plates of gold and cups in 43:71, vessels of silver and cups clear as glass in 76:15. In 88:14 nobody carries them. They are already set down, waiting for whoever reaches out.",
+            "bn": "ঠিক আগের আয়াতে আছে পানপাত্র: ওয়া আকওয়াবুম মাওদূআ, আর জায়গামতো রাখা পানপাত্র। ইবন কাসীরের ইংরেজি সংক্ষেপে এগুলোর ব্যাখ্যা: পান করার পাত্র, জান্নাতবাসীদের যে চাইবে তার জন্য প্রস্তুত করে সামনে রাখা। মুয়াসসার বলে, পানকারীদের জন্য তৈরি পানপাত্র। কুরআনের অন্য জায়গায় পানপাত্র জান্নাতবাসীদের মাঝে ঘুরিয়ে পরিবেশন করা হয়: ৪৩:৭১-এ সোনার থালা আর পানপাত্র, ৭৬:১৫-এ রুপার পাত্র আর কাচের মতো স্বচ্ছ পেয়ালা। ৮৮:১৪-তে কেউ সেগুলো বয়ে আনছে না। আগে থেকেই রাখা আছে, যে হাত বাড়াবে তার অপেক্ষায়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an reads 88:14 to 88:16 as one passage but comments only on 88:14, and it takes the word mawdu'a in a direction of its own. It explains akwab as goblets, glasses or cups, set in their due places close to the water. From this it opens a chapter of manners. Drinking vessels at home should be kept where they belong, near the water, so that others in the house need not hunt for them. Other things in daily use, glasses and towels among them, should be put back in their places after use.",
+            "bn": "মাআরিফুল কুরআন ৮৮:১৪ থেকে ৮৮:১৬ এক অংশ হিসেবে পড়ে, কিন্তু মন্তব্য করে শুধু ৮৮:১৪ নিয়ে। মাওদূআ শব্দটিকে সে নিয়ে যায় নিজস্ব এক দিকে। আকওয়াবের অর্থ বলে গবলেট, গ্লাস বা পেয়ালা, যা পানির কাছে নিজ নিজ জায়গায় রাখা থাকবে। এখান থেকে সে খোলে আদব-কায়দার একটি অধ্যায়। ঘরে পানির পাত্র থাকবে তার নির্দিষ্ট জায়গায়, পানির কাছে, যাতে ঘরের অন্যদের খুঁজে মরতে না হয়। প্রতিদিনের অন্যান্য জিনিস, যেমন গ্লাস আর তোয়ালে, ব্যবহারের পর আবার জায়গামতো রেখে দিতে হবে।"
+          },
+          {
+            "en": "That is Ma'arif's derivation, and it rests on the word mawdu'a in 88:14, not on anything in this verse. Ma'arif itself says so: all of this, it writes, is deducible from mawdu'a, because Allah has arranged the goblets near the water for the comfort of the people of Paradise. It is still worth hearing beside the cushions, since both verses describe things found already in place. A home where things go back to where others will look for them is a small echo, at best, of what the verses describe.",
+            "bn": "এটা মাআরিফের নিজস্ব সিদ্ধান্ত, আর এর ভিত্তি ৮৮:১৪-এর মাওদূআ শব্দ, এ আয়াতের কোনো কথা নয়। মাআরিফ নিজেই তা বলে: এই সবকিছু মাওদূআ শব্দ থেকে বের হয়, কারণ জান্নাতবাসীদের আরামের জন্য আল্লাহ পানপাত্রগুলো পানির কাছে সাজিয়ে রেখেছেন। বালিশের পাশে কথাটা শোনার মতো, কারণ দুটো আয়াতই এমন জিনিসের কথা বলে যা আগে থেকেই জায়গামতো আছে। যে ঘরে জিনিস ফিরে যায় সেখানে, যেখানে অন্যরা খুঁজবে, সে ঘর আয়াতগুলোর বর্ণনার বড়জোর এক ছোট্ট প্রতিধ্বনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rows of Cushions, Scattered Carpets",
+          "bn": "সারিতে বালিশ, ছড়ানো গালিচা"
+        },
+        "p": [
+          {
+            "en": "The verse after names the carpets: wa-zarabiyyu mabthutha. In Ibn Kathir's English abridgement, Ibn Abbas (RA) said that az-zarabi are carpets, and ad-Dahhak and others said the same. Mabthutha, he says, means placed here and there for whoever would like to sit on them. Al-Muyassar gives busut kathira mafrusha, many spreads laid out. A related word, 'abqari, comes in 55:76, reclining on green cushions and fine carpets, and the article on that verse traces its glosses, zarabi among them.",
+            "bn": "পরের আয়াতে আসে গালিচা: ওয়া যারাবিয়্যু মাবসূসা। ইবন কাসীরের ইংরেজি সংক্ষেপে আছে, ইবন আব্বাস (রাঃ) বলেছেন যারাবি মানে গালিচা, দাহহাক ও অন্যরাও তাই বলেছেন। মাবসূসা সম্পর্কে তিনি বলেন: এখানে-সেখানে রাখা, যে বসতে চায় তার জন্য। মুয়াসসার বলে, বুসুত কাসীরা মাফরূশা, অর্থাৎ বিছানো অনেক গালিচা। কাছাকাছি একটি শব্দ, আবকারি, এসেছে ৫৫:৭৬-এ: সবুজ তাকিয়া আর সুন্দর গালিচায় হেলান দিয়ে। সে আয়াতের লেখায় শব্দটির ব্যাখ্যাগুলো খুঁজে দেখানো হয়েছে, যারাবিও তার একটি।"
+          },
+          {
+            "en": "Set side by side, 88:15 and 88:16 describe two kinds of order. The cushions are masfufa, in rows, one beside the next. The carpets are mabthutha, spread about, laid wherever someone might wish to sit. Neither is clutter and neither is stiffness. What the commentators bring out for all three items is that each is there for the one who will use it: Ibn Kathir says it of the cups and the carpets, and as-Sa'di says it of the cushions, set out for sitting and reclining. The arranging is done; the sitting is left to the guest.",
+            "bn": "৮৮:১৫ আর ৮৮:১৬ পাশাপাশি রাখলে দুই রকম শৃঙ্খলা চোখে পড়ে। বালিশ মাসফূফা, সারিতে, একটার পাশে আরেকটা। গালিচা মাবসূসা, ছড়ানো, যেখানে কেউ বসতে চাইতে পারে সেখানেই বিছানো। কোনোটাই এলোমেলো নয়, আবার কোনোটাই আড়ষ্টও নয়। তিনটি জিনিস নিয়েই তাফসীরকারেরা একটা কথা তুলে ধরেন: প্রতিটি আছে যে ব্যবহার করবে তার জন্য। পানপাত্র আর গালিচা নিয়ে এ কথা বলেন ইবন কাসীর, আর বালিশ নিয়ে সা'দী, বসা আর হেলান দেওয়ার জন্য সাজানো। সাজানোর কাজ শেষ, বসাটুকু মেহমানের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Two Words Leave Us",
+          "bn": "দুটি শব্দ যা রেখে যায়"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it, and none gives an occasion of revelation; the verse is explained by its words and by the verses around it. That is enough. Two words tell the listener that rest in the Garden is not improvised. It has been prepared, arranged and set out, and whoever arrives is spared the arranging. The surah does not ask for the cushions to be pictured in detail, and as-Sa'di's phrase, things which only Allah knows, keeps the picture humble.",
+            "bn": "এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি, কোনো শানে নুযূলও দেয়নি। আয়াতের ব্যাখ্যা এসেছে তার শব্দ আর আশপাশের আয়াত থেকে। এটুকুই যথেষ্ট। দুটি শব্দ শ্রোতাকে জানিয়ে দেয়, জান্নাতের বিশ্রাম তাৎক্ষণিক জোড়াতালি নয়। আগে থেকে প্রস্তুত, গোছানো, সাজানো। যে পৌঁছায়, সাজানোর খাটুনি থেকে তাকে রেহাই দেওয়া হয়। সূরাটি বালিশের খুঁটিনাটি ছবি আঁকতে বলে না। সা'দীর কথা, যা আল্লাহ ছাড়া কেউ জানে না, ছবিটাকে বিনয়ী রাখে।"
+          },
+          {
+            "en": "What can be carried home is modest, and should stay so. The verse is a promise, not a plan for a room. But someone who hopes for a rest made ready can practise making rest ready for others: setting out a cushion for a guest before he comes, putting the cup back where the next person will look for it, sparing a tired parent the small work of arranging. Ma'arif drew manners from the cups. The cushions in their rows ask for nothing new, only the same care, offered here while the promised rest is still ahead.",
+            "bn": "এখান থেকে ঘরে নেওয়ার মতো যা আছে, তা ছোট, ছোটই থাকা উচিত। আয়াতটি প্রতিশ্রুতি, ঘর সাজানোর নকশা নয়। তবে যে মানুষ প্রস্তুত করা বিশ্রামের আশা রাখে, সে এখনই অন্যের জন্য বিশ্রাম প্রস্তুত করার অভ্যাস করতে পারে। মেহমান আসার আগে একটা বালিশ পেতে রাখা, পরের জন যেখানে খুঁজবে সেখানে গ্লাসটা ফিরিয়ে রাখা, ক্লান্ত বাবা-মাকে ছোটখাটো গোছানোর কাজ থেকে রেহাই দেওয়া। মাআরিফ পানপাত্র থেকে আদব বের করেছিল। সারিতে সাজানো বালিশ নতুন কিছু চায় না, চায় সেই একই যত্ন, এখানে, যতক্ষণ প্রতিশ্রুত বিশ্রাম সামনে।"
+          }
+        ]
+      }
+    ]
+  },
   "88:17-20": {
     "sections": [
       {
