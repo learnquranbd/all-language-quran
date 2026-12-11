@@ -54309,6 +54309,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah's favour is answered with thanks shown in worship, not with ease; receiving more is a reason to stand longer before Him.",
     "lessonBn": "আল্লাহর নিয়ামতের জবাব আরাম নয়, ইবাদতে প্রকাশ পাওয়া শুকরিয়া; বেশি পাওয়া মানে তাঁর সামনে আরও দীর্ঘ সময় দাঁড়ানোর কারণ।"
+  },
+  "45:1": {
+    "reflectionEn": "Ha Mim: two letters, and the whole of the verse. Many who knew the Qur'an best would not say what they mean, yet people have long used them as a name, saying they read Ha Mim the way one says they read a chapter. A name can be known long before the thing it names. I can name surahs I have never really read, and recite openings whose next lines I have never stopped to weigh. This surah does not leave me at the letters. Within four verses it points to the sky and the earth, to my own making, to the animals, the night, the rain and the wind. What I cannot explain, I leave with Allah. What I can look at, I have no excuse to pass by.",
+    "reflectionBn": "হা-মীম। দুটি হরফ, আর এটুকুই পুরো আয়াত। কুরআন যাঁরা সবচেয়ে ভালো বুঝতেন, তাঁদের অনেকেই এর অর্থ বলতে রাজি হননি। অথচ মানুষ বহু আগে থেকে এ দুটি হরফকে নাম হিসেবে ব্যবহার করে আসছে। কেউ বলে, আমি হা-মীম পড়েছি, যেমন কেউ বলে একটা অধ্যায় পড়েছি। কোনো কিছুর নাম জানা হয়ে যায় তাকে চেনার অনেক আগেই। এমন সূরার নামও আমি বলতে পারি, যা কখনো মন দিয়ে পড়িনি। এমন সূচনাও মুখস্থ বলি, যার পরের লাইনগুলো নিয়ে কখনো থামিনি। এ সূরা আমাকে হরফেই দাঁড় করিয়ে রাখে না। চার আয়াতের মধ্যেই দেখিয়ে দেয় আকাশ আর জমিন, আমার নিজের সৃষ্টি, জীবজন্তু, রাত, বৃষ্টি আর বাতাস। যা ব্যাখ্যা করতে পারি না, তা আল্লাহর কাছে সোপর্দ করি। আর যা চোখ মেলে দেখতে পারি, তা পাশ কাটিয়ে যাওয়ার কোনো অজুহাত আমার নেই।",
+    "pointsEn": [
+      "Which surahs can I name, or even recite, without being able to say what they are about?",
+      "When I meet a word in the Qur'an I do not understand, do I leave it with Allah calmly, or fill the gap with a guess I once heard?",
+      "Of the signs listed straight after these letters, the sky, my own body, the animals, night and day, the rain and the wind, which did I actually look at this week?",
+      "Has the familiar sound of a verse ever stopped me from listening to what it says?",
+      "Which one surah could I move this month from known by name to known by what it contains?"
+    ],
+    "pointsBn": [
+      "কোন কোন সূরার নাম আমি বলতে পারি, এমনকি মুখস্থ তিলাওয়াতও করতে পারি, অথচ সেগুলোতে কী আছে তা বলতে পারি না?",
+      "কুরআনের কোনো শব্দ না বুঝলে আমি কি শান্তভাবে তা আল্লাহর কাছে সোপর্দ করি, নাকি কোথাও শোনা একটা আন্দাজ দিয়ে ফাঁকটা ভরিয়ে ফেলি?",
+      "এ হরফগুলোর ঠিক পরে যে নিদর্শনগুলোর কথা এসেছে, আকাশ, আমার নিজের শরীর, জীবজন্তু, রাত-দিন, বৃষ্টি আর বাতাস, এ সপ্তাহে তার কোনটার দিকে আমি সত্যিই তাকিয়েছি?",
+      "কোনো আয়াতের চেনা সুর কি কখনো আমাকে তার কথাটা শুনতে দেয়নি?",
+      "এ মাসে কোন একটি সূরাকে আমি শুধু নামে চেনা থেকে ভেতরের কথায় চেনা পর্যন্ত নিয়ে যেতে পারি?"
+    ],
+    "lessonEn": "Do not let knowing a surah's name stand in for knowing the surah: leave what is withheld with Allah, and give your attention to the signs He made plain.",
+    "lessonBn": "সূরার নাম জানাকে সূরা চেনা ভেবে বসবেন না। যা গোপন রাখা হয়েছে তা আল্লাহর কাছে সোপর্দ করুন, আর তিনি যে নিদর্শনগুলো স্পষ্ট করেছেন, সেদিকে মনোযোগ দিন।"
   }
 };
 

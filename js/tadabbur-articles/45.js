@@ -11,6 +11,150 @@
 var TADABBUR_ARTICLES = window.TADABBUR_ARTICLES = (window.TADABBUR_ARTICLES || {});
 
 Object.assign(TADABBUR_ARTICLES, {
+  "45:1": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Letters Before al-Jathiya",
+          "bn": "আল-জাসিয়ার আগে দুটি হরফ"
+        },
+        "p": [
+          {
+            "en": "Ha Mim is the whole of 45:1: one written word, read as the names of two letters, ha and mim. It opens Surat al-Jathiya, the sixth of the seven surahs in a row, 40 to 46, that begin this way. The commentaries fetched for this verse say little about the letters themselves. At-Tabari writes one sentence: our explanation of the meaning of Ha Mim has already been given. The Muyassar says the discussion of the separated letters came earlier, at the opening of al-Baqara. Al-Baghawi writes only two words: Makkiyya, Ha Mim.",
+            "bn": "হা-মীম, এটুকুই ৪৫:১ আয়াতের সবটা। লেখায় একটি শব্দ, পড়ার সময় দুটি হরফের নাম: হা আর মীম। এ দুটি হরফ দিয়ে শুরু সূরা আল-জাসিয়া। মুসহাফে পরপর যে সাতটি সূরা এভাবে শুরু হয়, ৪০ থেকে ৪৬, এটি তার ষষ্ঠ। এ আয়াতের জন্য যেসব তাফসীর আনা হয়েছে, সেগুলো হরফ দুটি নিয়ে খুব কম কথা বলে। তাবারী এক বাক্যে সারেন: হা-মীমের অর্থ নিয়ে আমাদের ব্যাখ্যা আগেই দেওয়া হয়েছে। মুয়াসসার জানায়, বিচ্ছিন্ন হরফগুলোর আলোচনা আগেই হয়ে গেছে সূরা বাকারার শুরুতে। বাগাভী লেখেন মাত্র দুটি শব্দ: মাক্কিয়্যা, হা-মীম।"
+          },
+          {
+            "en": "What the letters were taken to mean is already surveyed in the articles on 42:1, 43:1 and 44:1, and the article on 40:1 adds the readings through Allah's names; the senses decreed and drawn near, which al-Qurtubi lists again here, are at 44:1. None of that is retold. This article takes up what those did not: al-Qurtubi's account of where al-Jathiya came down and how many verses it has, Ibn Kathir's reasoning for the view that the letters name surahs, a grammarian's note on such a name, the route of one saying of Ibn 'Abbas, and a thread running from 45:2 to 45:29.",
+            "bn": "হরফ দুটির অর্থ নিয়ে কে কী বলেছেন, তার পর্যালোচনা আছে ৪২:১, ৪৩:১ ও ৪৪:১ আয়াতের প্রবন্ধে। আল্লাহর নামের আদ্যক্ষর হিসেবে হরফ দুটিকে পড়ার মতগুলো এনেছে ৪০:১-এর প্রবন্ধ। আর কুরতুবী এখানে আবার যে দুটি অর্থ তালিকায় রেখেছেন, ফয়সালা হয়ে গেছে আর কাছে এসে গেছে, সেগুলো আছে ৪৪:১-এ। এখানে সেসব আর বলা হবে না। এ প্রবন্ধ নেবে বাকি কথাগুলো: আল-জাসিয়া কোথায় নাজিল হয়েছে আর এর আয়াত কয়টি, সে বিষয়ে কুরতুবীর বিবরণ; হরফগুলো সূরার নাম, এ মতের পক্ষে ইবন কাসীরের যুক্তি; এমন নাম নিয়ে এক ব্যাকরণবিদের মন্তব্য; ইবন আব্বাস (রাঃ)-এর একটি উক্তি কোন পথে এসেছে; আর ৪৫:২ থেকে ৪৫:২৯ পর্যন্ত চলে যাওয়া একটি সুতো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where al-Jathiya Came Down",
+          "bn": "আল-জাসিয়া নাজিলের জায়গা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi opens the surah with where it was revealed. It is Makkan in its entirety, he says, in the view of al-Hasan, Jabir and 'Ikrima. Ibn 'Abbas and Qatada, in a report he credits to al-Mawardi, made an exception of one verse: say to those who believe that they should forgive those who do not hope for the days of Allah, which is 45:14. On that report the verse came down in Madina, and it concerned 'Umar ibn al-Khattab (RA).",
+            "bn": "সূরার শুরুতেই কুরতুবী বলেন এটি কোথায় নাজিল হয়েছে। হাসান, জাবির ও ইকরিমার মতে পুরো সূরাটাই মাক্কী। তবে ইবন আব্বাস (রাঃ) ও কাতাদা একটি আয়াতকে এর বাইরে রেখেছেন। কুরতুবী এ বর্ণনা নিয়েছেন মাওয়ার্দী থেকে। আয়াতটি ৪৫:১৪: মুমিনদের বলুন, যারা আল্লাহর দিনগুলোর আশা রাখে না, তাদের যেন তারা ক্ষমা করে দেয়। এ বর্ণনা অনুযায়ী আয়াতটি নাজিল হয়েছিল মদীনায়, আর তা ছিল উমর ইবনুল খাত্তাব (রাঃ)-কে কেন্দ্র করে।"
+          },
+          {
+            "en": "What happened is not told here; that account belongs with 45:14. What matters at the opening is the size of the disagreement. It concerns one verse and leaves the rest untouched: on every account al-Qurtubi records, the surah as a whole came down in Makka. Ibn Kathir's English abridgement heads it simply as revealed in Makkah, and al-Baghawi's single word, Makkiyya, says the same. The 45:2 article adds Ma'arif al-Qur'an's note on the same exception, so the commentaries consulted for these two verses speak with one voice on the bulk of the surah.",
+            "bn": "সেখানে কী ঘটেছিল, সে ঘটনা এখানে বলা হবে না; তার জায়গা ৪৫:১৪। সূরার শুরুতে দেখার বিষয় হলো মতভেদটা কত বড়। তা মাত্র একটি আয়াত নিয়ে, বাকি সূরা এর বাইরে। কুরতুবী যত বর্ণনা এনেছেন, সবগুলোতেই সূরাটি মোটের উপর মক্কায় নাজিল। ইবন কাসীরের ইংরেজি সংক্ষেপ শিরোনামেই লিখেছে, মক্কায় নাজিল। বাগাভীর একটিমাত্র শব্দ, মাক্কিয়্যা, একই কথা বলে। ৪৫:২-এর প্রবন্ধে একই ব্যতিক্রম নিয়ে মাআরিফুল কুরআনের মন্তব্য আছে। তাই এ দুই আয়াতের জন্য দেখা তাফসীরগুলো সূরার মূল অংশ নিয়ে এক সুরেই কথা বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Verse, Two Settings",
+          "bn": "এক আয়াত, দুই প্রেক্ষাপট"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi then gives a second report about the same verse, again from Ibn 'Abbas, this time through al-Mahdawi and an-Nahhas. It too connects the verse with 'Umar (RA), but places it in Makka, before the Hijra. In that account the verse was afterwards abrogated by 9:5; whether its command still stands is a disagreement taken up with 45:14 itself. Al-Qurtubi then states the consequence for the surah in a single line: on this account, the whole surah is Makkan, without any disagreement.",
+            "bn": "এরপর কুরতুবী একই আয়াত নিয়ে দ্বিতীয় একটি বর্ণনা আনেন। এটিও ইবন আব্বাস (রাঃ) থেকে, তবে এবার মাহদাভী ও নাহহাসের সূত্রে। এ বর্ণনাতেও আয়াতটির সম্পর্ক উমর (রাঃ)-এর সঙ্গে, কিন্তু স্থান মক্কা, সময় হিজরতের আগে। এ বর্ণনামতে আয়াতটি পরে ৯:৫ দিয়ে মানসূখ হয়ে যায়। এর হুকুম এখনো বহাল কি না, সে মতভেদের আলোচনা ৪৫:১৪-এর জায়গায়। তারপর কুরতুবী সূরার জন্য এর ফল এক লাইনে বলে দেন: এ বর্ণনা ধরলে পুরো সূরাটাই মাক্কী, এতে কোনো মতভেদ নেই।"
+          },
+          {
+            "en": "So the one exception hangs on where a single verse came down, and Ibn 'Abbas is cited for both settings, through different transmitters. Al-Qurtubi does not weigh the two reports against each other in the text fetched; he records both and says what follows from the second. Nothing here chooses between them. He then gives the length: thirty-seven verses, and it was said thirty-six. The mushaf used here numbers thirty-seven, ending at 45:37. Al-Qurtubi gives no reason for the shorter count and does not say where it draws its lines, so none is supplied here.",
+            "bn": "তাহলে একমাত্র ব্যতিক্রমটা ঝুলে আছে একটি আয়াত কোথায় নাজিল হয়েছিল তার উপর। আর দুই জায়গার কথাই এসেছে ইবন আব্বাস (রাঃ)-এর নামে, ভিন্ন ভিন্ন বর্ণনাকারীর মাধ্যমে। যে লেখাটি দেখা হয়েছে, তাতে কুরতুবী দুই বর্ণনাকে পাশাপাশি মেপে দেখেননি। দুটিই লিখে রেখেছেন, আর দ্বিতীয়টি থেকে কী দাঁড়ায় তা বলেছেন। এখানেও কোনোটিকে বেছে নেওয়া হচ্ছে না। এরপর তিনি দৈর্ঘ্য জানান: সাঁইত্রিশ আয়াত, আবার ছত্রিশও বলা হয়েছে। এখানে ব্যবহৃত মুসহাফে আয়াত সাঁইত্রিশটি, শেষ আয়াত ৪৫:৩৭। ছোট গণনার কারণ কুরতুবী বলেননি, কোথায় আয়াত ভাগ হয় তাও জানাননি। তাই এখানেও তা যোগ করা হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Surah Called by Letters",
+          "bn": "হরফ দিয়ে সূরার নাম"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir's note at this verse is his general note on the separated letters, and the 43:1 article has already given its first half: those who left the meaning to Allah, and those who explained it, beginning with 'Abd ar-Rahman ibn Zayd ibn Aslam's view that the letters are names of the surahs, which az-Zamakhshari said most scholars held. What that article did not give is a piece of reasoning Ibn Kathir adds further on, after reporting that Mujahid, Qatada and Zayd ibn Aslam called Alif Lam Mim one of the names of the Qur'an.",
+            "bn": "এ আয়াতে ইবন কাসীরের টীকাটি আসলে বিচ্ছিন্ন হরফ নিয়ে তাঁর সাধারণ আলোচনা। এর প্রথম অংশ ৪৩:১-এর প্রবন্ধে এসে গেছে: কেউ অর্থের জ্ঞান আল্লাহর কাছে সোপর্দ করেছেন, কেউ ব্যাখ্যা দিয়েছেন। ব্যাখ্যাকারীদের প্রথম মত আবদুর রহমান ইবন যায়দ ইবন আসলামের: এগুলো সূরার নাম, আর যামাখশারীর ভাষায় অধিকাংশের মত এটাই। সে প্রবন্ধে যা আসেনি, তা হলো আরেকটু পরে ইবন কাসীরের জুড়ে দেওয়া একটি যুক্তি। মুজাহিদ, কাতাদা ও যায়দ ইবন আসলাম বলেছিলেন, আলিফ-লাম-মীম কুরআনের নামগুলোর একটি। যুক্তিটি আসে এ কথা বর্ণনা করার পর।"
+          },
+          {
+            "en": "Perhaps, he says, this comes back to the meaning of 'Abd ar-Rahman's view, that it is the name of a surah, since each surah can be called Qur'an. It is unlikely, he argues, that Alif Lam Mim Sad is a name for the whole Qur'an, because anyone who hears a person say, I read Alif Lam Mim Sad, understands him to mean Surat al-A'raf, not the entire Book. He closes with wallahu a'lam, and Allah knows best. The argument rests on ordinary speech: on what a listener takes the letters to mean when people use them.",
+            "bn": "ইবন কাসীর বলেন, সম্ভবত এ মতটিও আবদুর রহমানের মতের দিকেই ফিরে যায়, অর্থাৎ এটি একটি সূরার নাম, কারণ প্রতিটি সূরাকেই কুরআন বলা যায়। আলিফ-লাম-মীম-সাদ পুরো কুরআনের নাম হবে, এমনটা তাঁর কাছে সম্ভব মনে হয় না। কেউ যদি বলে, আমি আলিফ-লাম-মীম-সাদ পড়েছি, শ্রোতা প্রথমেই বোঝে সূরা আ'রাফের কথা, গোটা কিতাবের নয়। কথাটা তিনি শেষ করেন ওয়াল্লাহু আ'লাম বলে: আল্লাহই ভালো জানেন। যুক্তির ভিত্তি মানুষের রোজকার কথাবার্তা। লোকে হরফগুলো মুখে আনলে শ্রোতা কী বোঝে, সেটাই এখানে প্রমাণ।"
+          },
+          {
+            "en": "The same view, Ibn Kathir notes, draws support from what the two Sahihs report from Abu Hurayra about what the Prophet ﷺ recited in the Fajr prayer on Friday; al-Bukhari's wording (891) is quoted at 43:1 and is not repeated here. The report concerns the Friday prayer, not 45:1. It is brought only because a surah is called there by its opening words, Alif Lam Mim Tanzil, as Ibn Kathir's listener calls al-A'raf by its letters. The point is usage: how a surah was called, not a ruling on what the letters hold.",
+            "bn": "ইবন কাসীর জানান, এ মতের পক্ষে সমর্থন আছে দুই সহীহ গ্রন্থে আবু হুরায়রা (রাঃ)-এর বর্ণনায়, যেখানে জুমার দিন ফজরের নামাজে নবী ﷺ কী তিলাওয়াত করতেন তার কথা আছে। বুখারীর ভাষ্য (৮৯১) ৪৩:১-এ উদ্ধৃত হয়েছে, এখানে আর দেওয়া হলো না। বর্ণনাটি জুমার নামাজ নিয়ে, ৪৫:১ নিয়ে নয়। এটি আনা হয়েছে শুধু এ কারণে যে সেখানে একটি সূরাকে তার শুরুর শব্দ, আলিফ-লাম-মীম তানযীল, দিয়ে ডাকা হয়েছে, ঠিক যেমন ইবন কাসীরের শ্রোতা আ'রাফকে তার হরফ দিয়ে চেনে। কথাটা ব্যবহার নিয়ে: সূরাকে কীভাবে ডাকা হতো, হরফগুলোর ভেতরে কী আছে তার ফয়সালা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Letters Take Endings",
+          "bn": "হরফ যখন বিভক্তি নেয়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records the same usage from a grammarian's side. Al-Jarmi held that the letters are huruf hija', letters of the alphabet, and gave his evidence: they are read with each letter silent, in the manner of spelling. But when a surah is named by one of them, it takes case endings. One says qara'tu Ha Mima, I read Ha Mim, with the accusative ending of an object. Al-Qurtubi adds a poet's line that uses the name the same way: yudhakkiruni Hamima, he reminds me of Ha Mim.",
+            "bn": "একই ব্যবহারের কথা কুরতুবী আনেন একজন ব্যাকরণবিদের দিক থেকে। জারমীর মতে এগুলো হুরূফে হিজা, বর্ণমালার হরফ। প্রমাণ হিসেবে তিনি বলেন, এগুলো পড়া হয় প্রতিটি হরফ সাকিন রেখে, বানান করে পড়ার মতো। কিন্তু এর কোনোটি দিয়ে সূরার নাম রাখা হলে তখন সেটি বিভক্তি নেয়। বলা হয়, কারা'তু হা-মীমা, আমি হা-মীম পড়েছি; কর্ম হিসেবে শেষে যবর আসে। কুরতুবী একজন কবির একটি চরণও আনেন, যেখানে নামটি একইভাবে এসেছে: ইউযাক্কিরুনী হা-মীমা, সে আমাকে হা-মীমের কথা মনে করিয়ে দেয়।"
+          },
+          {
+            "en": "Ibn Kathir and al-Jarmi begin from different questions and arrive at the same usage. One asks what the letters mean and finds a clue in how people speak of a surah; the other asks how the letters are voiced and notes that their form changes once they become a name. Al-Qurtubi also records that 'Isa ibn 'Umar ath-Thaqafi read the mim with a fatha, either in the sense of iqra' Ha Mim, read Ha Mim, or to resolve two silent letters meeting. The other recorded readings of the two letters are listed at 43:1.",
+            "bn": "ইবন কাসীর আর জারমী শুরু করেন দুই ভিন্ন প্রশ্ন থেকে, কিন্তু পৌঁছান একই ব্যবহারে। একজন জানতে চান হরফগুলোর অর্থ কী, আর ইঙ্গিত পান মানুষ সূরার কথা কীভাবে বলে তা থেকে। অন্যজন দেখেন হরফগুলো কীভাবে উচ্চারিত হয়, আর লক্ষ করেন যে নাম হয়ে গেলে এদের রূপ বদলে যায়। কুরতুবী আরও জানান, ঈসা ইবন উমর আস-সাকাফী মীমে যবর দিয়ে পড়েছেন। এর কারণ হয় ইকরা' হা-মীম, অর্থাৎ হা-মীম পড়ো, নয়তো পাশাপাশি দুটি সাকিন আসায় একটিকে হরকত দেওয়া। হরফ দুটির অন্য কিরাআতগুলো ৪৩:১-এ দেওয়া আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Shu'ba Puts the Question",
+          "bn": "শু'বার প্রশ্ন, সুদ্দীর জবাব"
+        },
+        "p": [
+          {
+            "en": "One more view in Ibn Kathir's note brings Ha Mim in by name. Some said these letters are names of Allah, and Ibn Kathir counts Salim ibn 'Abd Allah and Isma'il ibn 'Abd ar-Rahman as-Suddi al-Kabir among them. He then gives a saying of Ibn 'Abbas by two routes, both passing through Shu'ba and as-Suddi. In the first, which Ibn Abi Hatim relates, as-Suddi says: it has reached me that Ibn 'Abbas said, Alif Lam Mim is one of the names of Allah, the greatest.",
+            "bn": "ইবন কাসীরের টীকায় আরেকটি মত আছে, যেখানে হা-মীমের নাম সরাসরি আসে। কেউ কেউ বলেছেন, এ হরফগুলো আল্লাহর নাম। ইবন কাসীর এ দলে গণ্য করেন সালিম ইবন আবদুল্লাহ আর ইসমাঈল ইবন আবদুর রহমান আস-সুদ্দী আল-কাবীরকে। এরপর তিনি ইবন আব্বাস (রাঃ)-এর একটি উক্তি দুই পথে আনেন, দুটোই শু'বা ও সুদ্দীর মাধ্যমে। প্রথমটি ইবন আবী হাতিমের বর্ণনা। সুদ্দী বলেন: আমার কাছে খবর পৌঁছেছে যে ইবন আব্বাস (রাঃ) বলেছেন, আলিফ-লাম-মীম আল্লাহর নামগুলোর একটি, সবচেয়ে মহান নাম।"
+          },
+          {
+            "en": "Ibn Jarir's route is told more fully. Through Bundar and Ibn Mahdi, Shu'ba says: I asked as-Suddi about Ha Mim, Ta Sin and Alif Lam Mim, and he said, Ibn 'Abbas said: it is Allah's greatest name. Here Ha Mim is named in the question itself. It is one of two places in Ibn Kathir's note where Ha Mim appears by name; the other is Mujahid's list of openings. The first route's wording, balaghani, it has reached me, does not say from whom as-Suddi heard it, and Ibn Kathir gives no grading for either route.",
+            "bn": "ইবন জারীরের বর্ণনাটি আরও খোলাসা। বুনদার ও ইবন মাহদীর মাধ্যমে শু'বা বলেন: আমি সুদ্দীকে হা-মীম, ত্বা-সীন আর আলিফ-লাম-মীম সম্পর্কে জিজ্ঞেস করলাম। তিনি বললেন, ইবন আব্বাস (রাঃ) বলেছেন: এটি আল্লাহর সবচেয়ে মহান নাম। এখানে প্রশ্নের মধ্যেই হা-মীমের নাম আছে। ইবন কাসীরের টীকায় হা-মীম নাম ধরে আসে মাত্র দুই জায়গায়, এটি তার একটি; অন্যটি মুজাহিদের সূচনা-হরফের তালিকা। প্রথম পথের ভাষা, বালাগানী, আমার কাছে খবর পৌঁছেছে, বলে না সুদ্দী কার কাছ থেকে শুনেছেন। আর কোনো পথেরই মান ইবন কাসীর উল্লেখ করেননি।"
+          },
+          {
+            "en": "Al-Qurtubi, at this verse, gives the same saying with two more from Ibn 'Abbas: that Alif Lam Ra, Ha Mim and Nun are the letters of ar-Rahman divided, and that Ha Mim is a name by which Allah swore. The 40:1 article sets these side by side, and neither commentator explains how two letters could be the greatest name. Al-Qurtubi also relays two reports that raise a meaning of Ha Mim to the Prophet ﷺ, one through 'Ikrima, a Successor, and one from Anas about a Bedouin's question. He gives no chain or grading for either, so they are only mentioned.",
+            "bn": "কুরতুবী এ আয়াতে একই উক্তির সঙ্গে ইবন আব্বাস (রাঃ)-এর আরও দুটি উক্তি আনেন: আলিফ-লাম-রা, হা-মীম আর নূন হলো আর-রহমান নামের হরফ, ভাগ করে রাখা; আর হা-মীম আল্লাহর এমন এক নাম, যার কসম তিনি খেয়েছেন। ৪০:১-এর প্রবন্ধে এগুলো পাশাপাশি রাখা আছে। দুটি হরফ কীভাবে সবচেয়ে মহান নাম হতে পারে, দুই তাফসীরকারের কেউই তা ব্যাখ্যা করেননি। কুরতুবী আরও দুটি বর্ণনা আনেন, যেখানে হা-মীমের একটি অর্থ নবী ﷺ-এর দিকে সম্পৃক্ত করা হয়েছে। একটি তাবিঈ ইকরিমার সূত্রে, অন্যটি আনাস (রাঃ) থেকে, এক বেদুইনের প্রশ্ন নিয়ে। কোনোটিরই সনদ বা মান তিনি দেননি, তাই এগুলোর শুধু উল্লেখ রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Book at Both Ends",
+          "bn": "শুরুতে কিতাব, শেষেও কিতাব"
+        },
+        "p": [
+          {
+            "en": "What follows the letters is the 45:2 article's subject: the Book's source named in 45:2, the signs in the heavens and the earth, in human creation and the creatures, in night and day, rain and wind (45:3 to 45:5), and then 45:6, these are the verses of Allah which We recite to you in truth. Ibn Kathir's English abridgement takes 45:1 to 45:5 as one passage and heads it as a directive to contemplate Allah's signs. A reader who leaves the letters behind can follow one word of that opening further into the surah.",
+            "bn": "হরফের পরে যা আসে, তা ৪৫:২-এর প্রবন্ধের বিষয়: ৪৫:২-এ কিতাবের উৎসের উল্লেখ; তারপর আকাশ ও জমিনে, মানুষের সৃষ্টি ও জীবজন্তুতে, রাত-দিন, বৃষ্টি আর বাতাসে নিদর্শন (৪৫:৩ থেকে ৪৫:৫); তারপর ৪৫:৬: এগুলো আল্লাহর আয়াত, যা আমি তোমার কাছে সত্যসহ তিলাওয়াত করি। ইবন কাসীরের ইংরেজি সংক্ষেপ ৪৫:১ থেকে ৪৫:৫ পর্যন্ত এক অংশ ধরে তার শিরোনাম দিয়েছে আল্লাহর নিদর্শন নিয়ে ভাবার নির্দেশ। হরফ পেরিয়ে আসা পাঠক এ সূচনার একটি শব্দ ধরে সূরার আরও ভেতরে যেতে পারেন।"
+          },
+          {
+            "en": "That word is kitab. After the Book sent down in 45:2, it returns at 45:16, where the Children of Israel were given the Book, and twice near the end. In 45:28 every community is seen kneeling, jathiya, and each is called to its kitab, its record; the surah's name is that same word, jathiya. Then 45:29: hadha kitabuna yantiqu 'alaykum bil-haqq, this is Our record, which speaks about you with truth. The surah opens with a Book sent down to be recited, and near its close it shows a record that speaks about people.",
+            "bn": "শব্দটি হলো কিতাব। ৪৫:২-এ নাজিল হওয়া কিতাবের পর শব্দটি আবার আসে ৪৫:১৬-এ, যেখানে বনী ইসরাঈলকে কিতাব দেওয়ার কথা। তারপর সূরার শেষ দিকে দুবার। ৪৫:২৮-এ প্রত্যেক সম্প্রদায়কে দেখা যায় নতজানু, জাসিয়া, আর প্রত্যেককে ডাকা হয় তার কিতাবের দিকে, অর্থাৎ তার আমলনামার দিকে। সূরার নামও এই একই শব্দ, জাসিয়া। তারপর ৪৫:২৯: হাযা কিতাবুনা ইয়ানতিকু আলাইকুম বিল-হাক্ক, এ আমার কিতাব, যা তোমাদের ব্যাপারে সত্য কথা বলে। সূরা শুরু হয় তিলাওয়াতের জন্য নাজিল হওয়া কিতাব দিয়ে, আর শেষের কাছে এসে দেখায় এমন এক কিতাব, যা মানুষের ব্যাপারে কথা বলে।"
+          },
+          {
+            "en": "Bil-haqq, with truth, closes a clause in both verses: in 45:6 the verses are recited bil-haqq, and in 45:29 the record speaks bil-haqq. None of the commentaries fetched for 45:1 draws this line, and it is offered only as an observation about wording, not as a meaning of the letters or a reason for the surah's name. Its use is practical. What is recited with truth now and what is read out with truth later are named with the same word, and a reader who meets the first with attention is preparing for the second.",
+            "bn": "বিল-হাক্ক, সত্যসহ, শব্দটি দুই আয়াতেই একটি বাক্যাংশ শেষ করে: ৪৫:৬-এ আয়াত তিলাওয়াত হয় বিল-হাক্ক, আর ৪৫:২৯-এ কিতাব কথা বলে বিল-হাক্ক। ৪৫:১-এর জন্য দেখা কোনো তাফসীর এ যোগসূত্র টানেনি। এটি কেবল শব্দচয়ন নিয়ে একটি পর্যবেক্ষণ, হরফগুলোর অর্থ নয়, সূরার নামের কারণও নয়। তবে এর একটা কাজের দিক আছে। আজ যা সত্যসহ তিলাওয়াত হয়, আর পরে যা সত্যসহ পড়ে শোনানো হবে, দুটির জন্য একই শব্দ এসেছে। প্রথমটিকে যে মন দিয়ে গ্রহণ করে, সে দ্বিতীয়টির জন্য প্রস্তুত হচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Knowing More Than a Name",
+          "bn": "নাম জানার চেয়ে বেশি"
+        },
+        "p": [
+          {
+            "en": "What can a reader take from a verse that is two letters? First, the commentators' restraint. As-Sa'di's sentence at this verse, discussed at 44:1, says the safest course is silence about the letters' meaning where there is no basis in the Shari'a, together with certainty that Allah did not send them down in vain but for a wisdom we do not know. Al-Qurtubi's long list and at-Tabari's single line stand on either side of that sentence. This article leaves the views where the commentators left them, side by side, and takes no side among them.",
+            "bn": "দুটি হরফের একটি আয়াত থেকে পাঠক কী নিতে পারেন? প্রথমে তাফসীরকারদের সংযম। এ আয়াতে সা'দীর বাক্যটি, যার আলোচনা ৪৪:১-এ আছে, বলে: শরীয়তের কোনো ভিত্তি ছাড়া এ হরফগুলোর অর্থ নিয়ে চুপ থাকাই সবচেয়ে নিরাপদ। সঙ্গে দৃঢ় বিশ্বাস যে আল্লাহ এগুলো অনর্থক নাজিল করেননি, বরং এমন হিকমতে করেছেন যা আমরা জানি না। কুরতুবীর লম্বা তালিকা আর তাবারীর এক লাইন এ বাক্যের দুই পাশে দাঁড়িয়ে। এ প্রবন্ধ মতগুলোকে সেভাবেই রেখে দেয়, যেভাবে তাফসীরকারেরা রেখেছেন: পাশাপাশি, কোনো পক্ষ না নিয়ে।"
+          },
+          {
+            "en": "Second, Ibn Kathir's point about ordinary speech, turned on the reader's own reading. It is easy to know a surah as a name: to say I read Ha Mim, or I read al-Jathiya, and mean only that the sounds were said. The surah asks for more. Within four verses of these letters it points to what anyone can inspect: the sky, the earth, the reader's own body, the animals, the turn of night and day, the rain and the wind. No hidden key or count is needed for that, and none is offered here. What is withheld stays with Allah; what is shown is the reader's work.",
+            "bn": "দ্বিতীয়ত, রোজকার কথাবার্তা নিয়ে ইবন কাসীরের যুক্তিটা নিজের পড়ার দিকে ঘুরিয়ে দেখা। সূরাকে শুধু নামে চেনা সহজ। বলা যায়, আমি হা-মীম পড়েছি, আমি আল-জাসিয়া পড়েছি, আর তার মানে দাঁড়ায় কেবল শব্দগুলো মুখে উচ্চারিত হয়েছে। সূরা এর চেয়ে বেশি চায়। এ হরফগুলোর পর চারটি আয়াতের মধ্যেই সে দেখায় এমন সব জিনিস, যা যে কেউ পরখ করে দেখতে পারে: আকাশ, জমিন, নিজের শরীর, জীবজন্তু, রাত-দিনের পালাবদল, বৃষ্টি আর বাতাস। এর জন্য কোনো গোপন চাবি বা সংখ্যার হিসাব লাগে না, এখানে তেমন কিছু দেওয়াও হচ্ছে না। যা গোপন রাখা হয়েছে, তা আল্লাহর কাছেই থাকুক; যা দেখানো হয়েছে, তা পাঠকের কাজ।"
+          }
+        ]
+      }
+    ]
+  },
   "45:2": {
     "sections": [
       {
