@@ -56403,6 +56403,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let your plain word be enough to be believed, keep Allah's name for oaths that truly need it, and never let anyone's ready swearing decide whom you follow.",
     "lessonBn": "আপনার সাদা কথাই যেন বিশ্বাসের জন্য যথেষ্ট হয়। আল্লাহর নাম রাখুন সেই কসমের জন্য, যার সত্যিই দরকার। আর কারও অনায়াস কসম যেন ঠিক না করে দেয়, আপনি কার পেছনে চলবেন।"
+  },
+  "68:31": {
+    "reflectionEn": "The blaming has run its course. The owners of the burnt garden have turned on one another, each with someone else's fault to point at, and then the voices change. Together they say: woe to us, we were transgressors. Not he, not you, but we. The word they reach for this time is not the one they used before. They had admitted wrongdoing; now they name a bound they went past, with what had been given to them and with what was owed to others. Blame spreads a fault so thin that nobody has to carry it. Confession gathers it back up. Where have I been spreading mine? And is there a line I have crossed that I still call by a softer name?",
+    "reflectionBn": "দোষারোপের পালা শেষ। পুড়ে যাওয়া বাগানের মালিকেরা এতক্ষণ একে অপরের দিকে আঙুল তুলছিল, প্রত্যেকের হাতে অন্যের একটা না একটা দোষ। তারপর সুর বদলে যায়। সবাই মিলে বলে: হায় আমাদের দুর্ভোগ, আমরা ছিলাম সীমালঙ্ঘনকারী। সে নয়, তুমি নয়, আমরা। এবার তারা যে শব্দটা বেছে নেয়, সেটা আগের শব্দ নয়। আগে স্বীকার করেছিল জুলুমের কথা। এখন বলছে একটা সীমার কথা, যা তারা পেরিয়ে গেছে। যা তাদের দেওয়া হয়েছিল তা নিয়ে, আর অন্যের যা পাওনা ছিল তা নিয়ে। দোষারোপ একটা দোষকে এত পাতলা করে ছড়িয়ে দেয় যে কাউকেই আর তা বইতে হয় না। স্বীকারোক্তি তা আবার কুড়িয়ে এক জায়গায় আনে। আমি নিজের দোষ কোথায় কোথায় ছড়িয়ে রেখেছি? আর এমন কোনো সীমা কি আছে, যা পেরিয়ে এসেও আমি তাকে নরম কোনো নামে ডাকি?",
+    "pointsEn": [
+      "When something goes wrong in a shared effort, how long do I spend pointing at others before I look at my own part?",
+      "Is there a limit I keep crossing that I still describe to myself with a gentler word than it deserves?",
+      "What in my hands have I treated as wholly mine, forgetting the share in it that belongs to someone else?",
+      "When I own a fault shared with others, do I say 'we' to carry my part of it, or to hide inside the group?",
+      "Which blessing have I enjoyed for years without once stopping to thank the One who gave it?"
+    ],
+    "pointsBn": [
+      "সবাই মিলে করা কোনো কাজ ভেস্তে গেলে নিজের ভাগটা দেখার আগে আমি কতক্ষণ অন্যদের দিকে আঙুল তুলে কাটাই?",
+      "এমন কোনো সীমা কি আছে যা আমি বারবার পেরোই, অথচ নিজের কাছে তাকে যতটা নরম নামে ডাকি ততটা সে নরম নয়?",
+      "আমার হাতে থাকা কোন জিনিসকে আমি পুরোপুরি নিজের ভেবেছি, ভুলে গেছি যে তাতে অন্য কারও হকও আছে?",
+      "অন্যদের সঙ্গে মিলে করা কোনো দোষ স্বীকার করার সময় আমি 'আমরা' বলি নিজের ভাগ কাঁধে নিতে, নাকি দলের ভিড়ে লুকিয়ে থাকতে?",
+      "কোন নিয়ামত আমি বছরের পর বছর ভোগ করে চলেছি, অথচ যিনি দিয়েছেন তাঁর শুকরিয়া আদায় করতে একবারও থামিনি?"
+    ],
+    "lessonEn": "When a shared plan goes wrong, stop trading blame and name the bound you crossed, both in what you owed Allah and in what you owed the people around you.",
+    "lessonBn": "সবাই মিলে করা পরিকল্পনা ভেস্তে গেলে পরস্পরকে দোষ দেওয়া থামান। বরং কোন সীমা পেরিয়েছেন তা নিজের মুখে বলুন: আল্লাহর হকে কী ছিল, আর আশপাশের মানুষের হকে কী ছিল।"
   }
 };
 

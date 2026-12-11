@@ -1775,6 +1775,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "68:31": {
+    "sections": [
+      {
+        "h": {
+          "en": "Voices Joined After the Quarrel",
+          "bn": "ঝগড়ার পর এক সুরে"
+        },
+        "p": [
+          {
+            "en": "Qalu ya waylana inna kunna taghin: they said, woe to us, we were indeed transgressors. Five Arabic words, spoken by the owners of the garden in the story that runs from 68:17. One verse earlier, in 68:30, they had turned on one another, blaming. Here the blaming gives way to a sentence said by all of them together. It has two parts, a cry, ya waylana, and a confession, inna kunna taghin, and the commentators consulted here do not all read the second part the same way.",
+            "bn": "কালূ ইয়া ওয়াইলানা ইন্না কুন্না ত্বাগীন: তারা বলল, হায় আমাদের দুর্ভোগ, আমরা তো ছিলাম সীমালঙ্ঘনকারী। আরবিতে মাত্র পাঁচটি শব্দ। বলছে সেই বাগানের মালিকেরা, যাদের কাহিনি শুরু হয়েছে ৬৮:১৭ থেকে। ঠিক আগের আয়াতে, ৬৮:৩০-এ, তারা একে অপরের দিকে ফিরে দোষারোপ করছিল। এখানে সেই দোষারোপ থেমে যায়, আর সবাই মিলে একটি বাক্য বলে। বাক্যের দুটি অংশ। একটি আর্তনাদ, ইয়া ওয়াইলানা। আরেকটি স্বীকারোক্তি, ইন্না কুন্না ত্বাগীন। এখানে যে তাফসীরগুলো দেখা হয়েছে, দ্বিতীয় অংশটি সেগুলো সবাই একভাবে পড়ে না।"
+          },
+          {
+            "en": "What came before is treated elsewhere in these entries: the whispered ban on the poor at 68:24, which also sets out what the reports say about the father who used to give from the harvest, and the first confession, inna kunna zalimin, at 68:29. This article begins after both. Its questions are three: what the cry does, what changes when the confession's last word moves from zalimin to taghin, and what exactly the owners say they went past. The hope of 68:32 is noted only where a commentator joins the two verses.",
+            "bn": "এর আগের ঘটনা এখানকার অন্য লেখাগুলোতে আছে। ৬৮:২৪-এ আছে গরিবদের ঢুকতে না দেওয়ার সেই ফিসফিস করা সিদ্ধান্ত। সেখানেই বলা আছে বর্ণনাগুলো সেই বাবা সম্পর্কে কী বলে, যিনি ফসল থেকে দান করতেন। আর প্রথম স্বীকারোক্তি, ইন্না কুন্না যালিমীন, আছে ৬৮:২৯-এ। এ লেখা শুরু হচ্ছে দুটোর পর থেকে। প্রশ্ন তিনটি। আর্তনাদটি কী কাজ করে? স্বীকারোক্তির শেষ শব্দ যালিমীন থেকে ত্বাগীন হলে কী বদলায়? আর মালিকেরা ঠিক কোন সীমা পেরোনোর কথা বলছে? ৬৮:৩২-এর আশার কথা আসবে কেবল সেখানে, যেখানে কোনো তাফসীরকার দুটি আয়াতকে জুড়ে পড়েন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Woe Called Down on Themselves",
+          "bn": "নিজেদের ঘাড়েই দুর্ভোগের ডাক"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi opens his comment with a short clause before he quotes the verse: wa nadaw 'ala anfusihim bil-wayl, and they called out woe upon themselves. The cry has no other target. Nobody else is cursed, and nothing outside the owners is blamed; the suffix -na, us, lays the woe on the speakers. Ma'arif al-Qur'an renders the words as Woe to us! and frames the verse with and at last, as the close of the exchange that 68:30 began.",
+            "bn": "আয়াতটি উদ্ধৃত করার আগেই বাগাভী এক বাক্যে বলে নেন: ওয়া নাদাও আলা আনফুসিহিম বিল-ওয়াইল, তারা নিজেদের উপরই দুর্ভোগ ডেকে আনল। এ আর্তনাদের আর কোনো লক্ষ্য নেই। অন্য কাউকে অভিশাপ দেওয়া হয়নি, মালিকদের বাইরের কোনো কিছুকে দোষও দেওয়া হয়নি। শব্দের শেষে যুক্ত -না, অর্থাৎ আমাদের, দুর্ভোগটাকে বক্তাদের ঘাড়েই রাখে। মাআরিফুল কুরআন শব্দগুলোর ইংরেজি করে Woe to us! আর আয়াতের শুরুতে জুড়ে দেয় and at last, অর্থাৎ অবশেষে। মানে ৬৮:৩০-এ যে কথা কাটাকাটি শুরু হয়েছিল, এখানে তার শেষ।"
+          },
+          {
+            "en": "The same cry occurs elsewhere in the Qur'an, once in nearly the same frame. In 21:14 the people of a town overtaken by punishment say qalu ya waylana inna kunna zalimin, woe to us, we were wrongdoers, and 21:15 says that cry of theirs did not cease until they were made like a harvest mown down. 21:46 repeats the words. None of the commentators consulted here on 68:31 draws the comparison, so this article notes only that the wording is shared, and that in 21:15 the cry comes at the end, while here 68:32 follows it.",
+            "bn": "কুরআনে এই আর্তনাদ আরও জায়গায় এসেছে, একবার প্রায় হুবহু একই ছাঁচে। ২১:১৪-এ শাস্তিতে ধরা পড়া এক জনপদের লোকেরা বলে: কালূ ইয়া ওয়াইলানা ইন্না কুন্না যালিমীন, হায় আমাদের দুর্ভোগ, আমরা ছিলাম জালিম। ২১:১৫ বলে, তাদের সেই আর্তনাদ থামেনি, যতক্ষণ না তাদের কেটে ফেলা ফসলের মতো করে দেওয়া হলো। ২১:৪৬-এ একই কথা আবার আছে। ৬৮:৩১ নিয়ে এখানে যে তাফসীরকারদের দেখা হয়েছে, তাঁদের কেউ এই তুলনা টানেননি। তাই এ লেখা শুধু এটুকু বলে রাখে যে শব্দগুলো এক। আর ২১:১৫-তে আর্তনাদটি আসে একেবারে শেষে, অথচ এখানে তার পরে আসে ৬৮:৩২।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Same Frame, Last Word Changed",
+          "bn": "একই ছাঁচ, শেষ শব্দটি ভিন্ন"
+        },
+        "p": [
+          {
+            "en": "Set the two confessions side by side. 68:29 ends inna kunna zalimin; 68:31 ends inna kunna taghin. The frame, qalu and then inna kunna, is the same, and only the final word changes. The commentators gloss the new word in one direction. Ibn Kathir: i'tadayna wa baghayna wa taghayna wa jawazna al-hadd hatta asabana ma asabana, we aggressed, we wronged, we transgressed and went past the bound, until there befell us what befell us. The Muyassar and as-Sa'di both use the same expression, mutajawizin al-hadd, going past the bound.",
+            "bn": "দুটি স্বীকারোক্তি পাশাপাশি রাখুন। ৬৮:২৯ শেষ হয় ইন্না কুন্না যালিমীন দিয়ে, ৬৮:৩১ শেষ হয় ইন্না কুন্না ত্বাগীন দিয়ে। কাঠামো একই: আগে কালূ, তারপর ইন্না কুন্না। বদলেছে কেবল শেষ শব্দটি। তাফসীরকারেরা নতুন শব্দটির ব্যাখ্যা দেন একই দিকে। ইবন কাসীর বলেন: ই'তাদাইনা ওয়া বাগাইনা ওয়া তাগাইনা ওয়া জাওয়াযনাল হাদ্দ, হাত্তা আসাবানা মা আসাবানা। অর্থাৎ আমরা বাড়াবাড়ি করেছি, জুলুম করেছি, সীমালঙ্ঘন করেছি, সীমা পেরিয়ে গেছি, শেষে আমাদের উপর যা আসার তা-ই এসেছে। মুয়াসসার আর সা'দী দুজনেই একই কথা ব্যবহার করেন: মুতাজাউইযীনাল হাদ্দ, সীমা পেরিয়ে যাওয়া লোক।"
+          },
+          {
+            "en": "Now compare how two of the same sources glossed zalimin two verses earlier. Al-Qurtubi there: wrongdoers against ourselves, in withholding from the poor. The Muyassar there: we wronged ourselves, by leaving the exception and by our bad intent. At 68:31 al-Qurtubi's word is 'asin, disobedient, and the Muyassar adds mukhalafat amr Allah, opposing Allah's command. At-Tabari at 68:31 has the same idea, mukhalifin amr Allah. In these glosses the first confession speaks of harm done to themselves; the second speaks of a command opposed and a bound crossed.",
+            "bn": "এবার দেখুন, দুই আয়াত আগে যালিমীন শব্দের ব্যাখ্যা এদেরই দুজন কীভাবে দিয়েছিলেন। কুরতুবী সেখানে বলেন: গরিবদের বঞ্চিত করে আমরা নিজেদের উপর জুলুম করেছি। মুয়াসসার সেখানে বলে: ইনশাআল্লাহ না বলে আর মন্দ নিয়ত করে আমরা নিজেদের উপর জুলুম করেছি। ৬৮:৩১-এ এসে কুরতুবীর শব্দ হয় আসীন, অর্থাৎ নাফরমান। মুয়াসসার যোগ করে মুখালাফাতু আমরিল্লাহ, আল্লাহর হুকুমের বিরোধিতা। ৬৮:৩১-এ তাবারীর ব্যাখ্যাতেও একই ভাব: মুখালিফীনা আমরাল্লাহ। এসব ব্যাখ্যায় প্রথম স্বীকারোক্তি নিজের ক্ষতির কথা বলে। দ্বিতীয়টি বলে অমান্য করা এক হুকুম আর পেরিয়ে যাওয়া এক সীমার কথা।"
+          },
+          {
+            "en": "That is a pattern in the wording of the glosses, not a claim any of them makes. None of the commentators consulted here remarks on the change of word from 68:29 to 68:31, or says that the second confession goes further than the first. Ibn Kathir's gloss on 68:29 dwelt on timing: they brought obedience where it no longer benefited. His gloss on 68:31 dwells on cause, with the word hatta, until, tying the transgression to the loss.",
+            "bn": "এটা ব্যাখ্যাগুলোর শব্দচয়নে চোখে পড়া একটা ধরন, কোনো তাফসীরকারের নিজের দাবি নয়। এখানে যাঁদের দেখা হয়েছে, তাঁদের কেউ ৬৮:২৯ থেকে ৬৮:৩১-এ শব্দ বদলের কথা তোলেননি। দ্বিতীয় স্বীকারোক্তি প্রথমটির চেয়ে বেশি দূর যায়, এমন কথাও কেউ বলেননি। ইবন কাসীর ৬৮:২৯-এর ব্যাখ্যায় জোর দিয়েছিলেন সময়ের উপর: তারা আনুগত্য দেখাল তখন, যখন তাতে আর লাভ নেই। ৬৮:৩১-এর ব্যাখ্যায় তাঁর জোর কারণের উপর। হাত্তা, অর্থাৎ শেষে গিয়ে, শব্দটি সীমালঙ্ঘনকে ক্ষতির সঙ্গে বেঁধে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Past Which Bound, Exactly",
+          "bn": "ঠিক কোন সীমা পেরোল"
+        },
+        "p": [
+          {
+            "en": "Taghin, like zalimin, names no object. The verse does not say what bound was crossed, and the commentators fill the gap in different ways. At-Tabari puts it wholly on the side of Allah's command: mukhalifin amr Allah fi tarkina al-istithna' wa-t-tasbih, opposing Allah's command in our leaving the exception and the glorification. The exception is if Allah wills, missing from their oath in 68:18, and the glorification is what the most balanced of them asked about in 68:28. At-Tabari's gloss on this verse does not mention the poor.",
+            "bn": "যালিমীনের মতো ত্বাগীন শব্দও কোনো কর্ম উল্লেখ করে না। কোন সীমা পেরোনো হয়েছে, আয়াত তা বলে না। ফাঁকটা তাফসীরকারেরা ভরেন ভিন্ন ভিন্নভাবে। তাবারী পুরোটাই রাখেন আল্লাহর হুকুমের দিকে: মুখালিফীনা আমরাল্লাহ ফী তারকিনাল ইসতিসনা ওয়াত-তাসবীহ। অর্থাৎ ইসতিসনা আর তাসবীহ ছেড়ে দিয়ে আমরা আল্লাহর হুকুমের বিরোধিতা করেছি। ইসতিসনা মানে ইনশাআল্লাহ বলা, যা ৬৮:১৮ অনুযায়ী তাদের কসমে ছিল না। আর তাসবীহর কথাই তাদের মধ্যকার সবচেয়ে ভারসাম্যপূর্ণ লোকটি জিজ্ঞেস করেছিলেন ৬৮:২৮-এ। এ আয়াতে তাবারীর ব্যাখ্যায় গরিবদের কথা নেই।"
+          },
+          {
+            "en": "Al-Baghawi sits at the other end. For him they were taghin fi man'ina haqq al-fuqara', in our withholding the right of the poor, and he names nothing else. Between the two, al-Qurtubi joins both faults: 'asin bi-man'i haqq al-fuqara' wa tarki al-istithna', disobedient by withholding the right of the poor and by leaving the exception. The Muyassar also keeps both, in its own order: going past the bound in our withholding from the poor and in opposing Allah's command. Each of these three names the poor in so many words.",
+            "bn": "বাগাভী আছেন উল্টো প্রান্তে। তাঁর মতে তারা ত্বাগীন ফী মানইনা হাক্কাল ফুকারা, গরিবদের হক আটকে রেখে সীমালঙ্ঘনকারী। এর বাইরে তিনি আর কিছু উল্লেখ করেন না। দুজনের মাঝামাঝি কুরতুবী দুটো দোষই একসঙ্গে রাখেন: আসীনা বিমানই হাক্কিল ফুকারা ওয়া তারকিল ইসতিসনা। অর্থাৎ গরিবদের হক আটকে রেখে আর ইনশাআল্লাহ না বলে তারা নাফরমানি করেছে। মুয়াসসারও দুটোই রাখে, নিজের ক্রমে: গরিবদের বঞ্চিত করায় আর আল্লাহর হুকুমের বিরোধিতায় আমরা সীমা পেরিয়ে গেছি। এই তিনজনের প্রত্যেকেই গরিবদের কথা স্পষ্ট ভাষায় বলেন।"
+          },
+          {
+            "en": "Ibn Kathir names no object at all. His four verbs describe the transgression without saying what it was in, and the loss is its result. As-Sa'di names the two sides most broadly: mutajawizin lil-hadd fi haqq Allah wa haqq 'ibadih, past the bound in the right of Allah and the right of His servants. So the sides are clear. At-Tabari names Allah's command only; al-Baghawi names the poor only; al-Qurtubi, the Muyassar and as-Sa'di name both. This article keeps the difference as it stands.",
+            "bn": "ইবন কাসীর কোনো কর্মই উল্লেখ করেন না। তাঁর চারটি ক্রিয়া সীমালঙ্ঘনের বর্ণনা দেয়, কিন্তু কোন বিষয়ে, তা বলে না। আর ক্ষতিটা তার ফল। সা'দী দুটি দিক বলেন সবচেয়ে ব্যাপকভাবে: মুতাজাউইযীনা লিল-হাদ্দি ফী হাক্কিল্লাহ ওয়া হাক্কি ইবাদিহ। অর্থাৎ আল্লাহর হকে আর তাঁর বান্দাদের হকে তারা সীমা পেরিয়েছে। তাহলে পক্ষগুলো পরিষ্কার। তাবারী বলেন শুধু আল্লাহর হুকুমের কথা। বাগাভী বলেন শুধু গরিবদের কথা। কুরতুবী, মুয়াসসার আর সা'দী বলেন দুটোরই কথা। এ লেখা মতভেদটা যেমন আছে তেমনই রাখে, কোনো পক্ষ বেছে নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Rights in One Line",
+          "bn": "এক লাইনে দুই হক"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di's gloss is a single line, but it changes the shape of the confession. A right, haqq, is something owed. To go past the bound in Allah's right and in His servants' right is to admit two debts at once: one to the Lord of the garden, and one to the people who used to come to its gate. As-Sa'di does not say which acts fall under each right. He leaves the pairing to the reader.",
+            "bn": "সা'দীর ব্যাখ্যা মাত্র এক লাইনের, কিন্তু তাতে স্বীকারোক্তির চেহারাটাই বদলে যায়। হক মানে যা কারও পাওনা। আল্লাহর হকে আর তাঁর বান্দাদের হকে সীমা পেরোনোর কথা মানা মানে একসঙ্গে দুটি দেনা স্বীকার করা। একটি বাগানের রবের কাছে। আরেকটি সেই মানুষদের কাছে, যারা বাগানের দরজায় আসত। কোন কাজ কোন হকের মধ্যে পড়ে, সা'দী তা বলেন না। জোড়া মেলানোর কাজটা তিনি পাঠকের হাতে ছেড়ে দেন।"
+          },
+          {
+            "en": "The other commentators supply candidates for each side, and setting them out this way is this article's reading, not as-Sa'di's. On the side of Allah's right stand the exception left out of the oath (at-Tabari, al-Qurtubi) and the command opposed (at-Tabari, the Muyassar). On the side of His servants stands the share of the poor (al-Baghawi, al-Qurtubi, the Muyassar). The plan touched both at once: it was sworn in 68:17 and 68:18 without if Allah wills, and it was made, as 68:24 says, so that no poor person would enter.",
+            "bn": "বাকি তাফসীরকারদের কথায় প্রতিটি দিকের জন্য কিছু নমুনা পাওয়া যায়। তবে এভাবে সাজানোটা এ লেখার নিজের পাঠ, সা'দীর নয়। আল্লাহর হকের দিকে পড়ে কসমে ইনশাআল্লাহ না বলা (তাবারী, কুরতুবী) আর হুকুমের বিরোধিতা (তাবারী, মুয়াসসার)। বান্দাদের হকের দিকে পড়ে গরিবদের ভাগ (বাগাভী, কুরতুবী, মুয়াসসার)। পরিকল্পনাটা দুটো হকেই একসঙ্গে হাত দিয়েছিল। ৬৮:১৭ ও ৬৮:১৮ অনুযায়ী কসম খাওয়া হয়েছিল ইনশাআল্লাহ ছাড়া। আর ৬৮:২৪ বলছে, পরিকল্পনার উদ্দেশ্যই ছিল কোনো মিসকিন যেন ঢুকতে না পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Fathers Had Thanked",
+          "bn": "বাপ-দাদারা যার শুকরিয়া করতেন"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi and al-Baghawi each add one more reading under one name, Ibn Kaysan's. In al-Qurtubi: taghayna ni'am Allah fa-lam nashkurha kama shakaraha aba'una min qabl, we transgressed against Allah's blessings and did not thank them as our fathers thanked them before. Al-Baghawi has nearly the same words: we did not thank them, and we did not do what our fathers did before. On this reading the bound they crossed is gratitude itself. The blessing was answered with its opposite.",
+            "bn": "কুরতুবী আর বাগাভী দুজনেই একজনের নামে আরেকটি ব্যাখ্যা আনেন, তিনি ইবন কাইসান। কুরতুবীর বর্ণনায়: তাগাইনা নিআমাল্লাহি ফালাম নাশকুরহা কামা শাকারাহা আবাউনা মিন কাবল। অর্থাৎ আল্লাহর নিয়ামত নিয়ে আমরা সীমালঙ্ঘন করেছি, আমাদের বাপ-দাদারা আগে যেভাবে শুকরিয়া করতেন, আমরা তেমন শুকরিয়া করিনি। বাগাভীর শব্দ প্রায় একই: আমরা শুকরিয়া করিনি, বাপ-দাদারা আগে যা করতেন তা-ও করিনি। এই পাঠে পেরিয়ে যাওয়া সীমাটা স্বয়ং শুকরিয়া। নিয়ামতের জবাব দেওয়া হয়েছে উল্টোটা দিয়ে।"
+          },
+          {
+            "en": "The fathers here point to the background the reports give the story: a father who gave from his harvest, and heirs who decided to stop. The entry on 68:24 sets out those reports, with where the garden is placed and who tells it, and this article does not repeat them. Ibn Kaysan's words carry what his reading needs on their own: a blessing that earlier generations had thanked, and speakers who chose not to answer it as their fathers had. Both wordings agree on that much: what changed was the people, not the garden.",
+            "bn": "এখানে বাপ-দাদার কথা ইঙ্গিত করে সেই পটভূমির দিকে, যা বর্ণনাগুলো কাহিনিকে দেয়: এক বাবা ফসল থেকে দান করতেন, আর তাঁর উত্তরাধিকারীরা তা বন্ধ করার সিদ্ধান্ত নিল। ৬৮:২৪-এর লেখায় সেই বর্ণনাগুলো আছে, বাগানটা কোথায় ছিল আর কে তা বর্ণনা করেছেন সেসহ। এ লেখা সেগুলো আবার বলছে না। ইবন কাইসানের পাঠের যা দরকার, তাঁর নিজের কথাতেই তা আছে। এক নিয়ামত, যার শুকরিয়া আগের প্রজন্ম করত। আর এমন কিছু মানুষ, যারা বাপ-দাদার মতো করে তার জবাব না দেওয়ার সিদ্ধান্ত নিল। দুটি বর্ণনাই এটুকুতে একমত। বদলেছিল মানুষগুলো, বাগান নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Blame Bending Into Admission",
+          "bn": "দোষারোপ থেকে দায় স্বীকারে"
+        },
+        "p": [
+          {
+            "en": "The verse follows 68:30 without a break, and the sources read the two together. The Muyassar describes the quarrel: each of them blaming the other for leaving out the exception and for their bad intent. Ibn Kathir's abridged English says they blamed each other for what they had resolved to do, preventing the poor from receiving their right of the harvested fruit, and adds: their response to each other was only to confess their error and sin. On his reading, even the blaming was already a confession in another form.",
+            "bn": "আয়াতটি ৬৮:৩০-এর ঠিক পরেই আসে, আর সূত্রগুলো দুটিকে একসঙ্গে পড়ে। মুয়াসসার ঝগড়াটার বর্ণনা দেয়: ইনশাআল্লাহ না বলা আর মন্দ নিয়তের জন্য তারা প্রত্যেকে অন্যকে দোষ দিচ্ছিল। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ বলে, তারা যা করার সংকল্প করেছিল, অর্থাৎ ফসলে গরিবদের হক থেকে তাদের বঞ্চিত করা, তা নিয়েই একে অপরকে দোষ দিচ্ছিল। তারপর যোগ করে: পরস্পরের প্রতি তাদের জবাব ছিল কেবল নিজেদের ভুল আর গুনাহ স্বীকার করা। তাঁর পাঠে দোষারোপটাও আসলে ভিন্ন চেহারার এক স্বীকারোক্তি।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, in a passage grouped over 68:31 and 68:32, tells it as a movement in stages. At the beginning they accused each other of the sin. Then, when they considered the matter carefully, they admitted that they were all in the wrong; they lamented and admitted their guilt, and Ma'arif says this amounted to repentance. It then joins the verse to the verse after it: on the basis of this repentance they hoped for a better garden. That hope belongs to 68:32, and so do the reports about whether it was answered.",
+            "bn": "মাআরিফুল কুরআন ৬৮:৩১ ও ৬৮:৩২ একসঙ্গে আলোচনা করে, আর ঘটনাটাকে বলে ধাপে ধাপে এগোনো এক পরিবর্তন হিসেবে। শুরুতে তারা গুনাহের জন্য একে অপরকে দায়ী করছিল। তারপর বিষয়টা ভালো করে ভেবে দেখে মেনে নিল, ভুল তাদের সবারই। তারা আফসোস করল, নিজেদের অপরাধ স্বীকার করল। মাআরিফের ভাষায়, এই স্বীকারোক্তি তওবার পর্যায়ে পৌঁছেছিল। এরপর মাআরিফ আয়াতটিকে পরের আয়াতের সঙ্গে জোড়ে: এই তওবার ভিত্তিতেই তারা আরও ভালো বাগানের আশা করেছিল। সেই আশার কথা ৬৮:৩২-এর বিষয়। আশা পূরণ হয়েছিল কি না, সে বর্ণনাগুলোও সেখানকার।"
+          },
+          {
+            "en": "The Muyassar reads it the same way at 68:32, where the hope rests bi-sababi tawbatina wa-'tirafina bi-khati'atina, because of our repentance and our admission of our fault. On these readings the cry of 68:31 is where the turning back begins. The verse itself does not say whether it was accepted, and the commentators consulted on 68:29 differ over how much such a confession availed; that difference is set out there. None of the commentators consulted here attaches a hadith to this verse, so none is quoted.",
+            "bn": "৬৮:৩২-এ মুয়াসসারও একইভাবে পড়ে। সেখানে আশার ভিত্তি হলো বিসাবাবি তাওবাতিনা ওয়া'তিরাফিনা বিখাতীআতিনা, অর্থাৎ আমাদের তওবা আর নিজেদের ভুলের স্বীকারোক্তির কারণে। এসব পাঠে ৬৮:৩১-এর আর্তনাদ থেকেই ফিরে আসার শুরু। তওবা কবুল হয়েছিল কি না, আয়াত নিজে তা বলে না। এমন স্বীকারোক্তি কতটা কাজে এসেছিল, তা নিয়ে ৬৮:২৯-এর আলোচনায় দেখা তাফসীরকারদের মধ্যে মতভেদ আছে। সে মতভেদ সেখানেই তুলে ধরা হয়েছে। এখানে দেখা তাফসীরকারদের কেউ এ আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেননি, তাই কোনো হাদীস উদ্ধৃত করা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Confession, Not a Charge",
+          "bn": "স্বীকারোক্তি, কারও বিরুদ্ধে অভিযোগ নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse reports what the owners of one garden said, in a parable that Ibn Kathir's abridged English reads as made for the Quraysh disbelievers who met the Prophet ﷺ with denial. It describes those owners and licenses nothing against any living person or community. It gives no one leave to call a neighbour taghin because a harvest failed or a business collapsed, or to demand that someone in trouble confess a transgression. The confession in it is spoken by the owners, about themselves.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি জানায় একটি বাগানের মালিকেরা কী বলেছিল। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ এ কাহিনিকে পড়ে কুরাইশের সেই কাফিরদের জন্য দেওয়া দৃষ্টান্ত হিসেবে, যারা নবী ﷺ-কে অস্বীকার করেছিল। আয়াত শুধু ওই মালিকদের বর্ণনা দেয়। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। কারও ফসল নষ্ট হলে বা ব্যবসা ডুবে গেলে তাকে ত্বাগী বলার অধিকার এ আয়াত কাউকে দেয় না। বিপদে পড়া কাউকে সীমালঙ্ঘন স্বীকার করতে চাপ দেওয়ার অধিকারও দেয় না। এখানকার স্বীকারোক্তি মালিকদের নিজেদের মুখে, নিজেদের সম্পর্কে।"
+          },
+          {
+            "en": "What the verse does give the reader is a sequence. In 68:30 the fault is passed from hand to hand; in 68:31 it comes back to the only people who can answer for it, the speakers themselves, all of them together. And the word they choose is a precise one. They do not say only that they went wrong. They say they went past a bound, which supposes there was a bound, a known limit that was not theirs to set.",
+            "bn": "পাঠককে আয়াতটি যা দেয়, তা একটা ক্রম। ৬৮:৩০-এ দোষটা এক হাত থেকে আরেক হাতে ঘোরে। ৬৮:৩১-এ তা ফিরে আসে সেই মানুষদের কাছে, যারা এর জবাব দিতে পারে: বক্তারা নিজেরা, সবাই একসঙ্গে। আর তারা যে শব্দটি বেছে নেয়, তা খুব মাপা। তারা শুধু বলে না যে ভুল হয়ে গেছে। বলে, তারা একটা সীমা পেরিয়েছে। তার মানে সীমা একটা ছিল। জানা এক সীমারেখা, যা টানার এখতিয়ার তাদের ছিল না।"
+          },
+          {
+            "en": "Few readers will lose a garden in a single night. Many will know the quieter version: a share held back that was owed to someone, an if Allah wills left out of a confident plan, a blessing used for years without thanks, and then the argument about whose fault it was. The verse supplies the words that end the argument. Say them about yourself first, say we when the fault was shared, and name both debts: what was owed to Allah, and what was owed to the people at the gate.",
+            "bn": "এক রাতে পুরো বাগান হারানোর অভিজ্ঞতা খুব কম পাঠকেরই হবে। তবে এর নিচু স্বরের রূপটা অনেকের চেনা। কারও পাওনা একটা ভাগ চুপচাপ আটকে রাখা, আত্মবিশ্বাসী কোনো পরিকল্পনা থেকে ইনশাআল্লাহ বাদ পড়ে যাওয়া, বছরের পর বছর কোনো নিয়ামত ভোগ করেও শুকরিয়া না করা। তারপর শুরু হয় দোষটা কার, সেই তর্ক। আয়াত সেই তর্ক থামানোর কথাগুলো জুগিয়ে দেয়। কথাগুলো আগে নিজের সম্পর্কে বলুন। দোষ সবার হলে বলুন আমরা। আর দুটি দেনারই নাম নিন: আল্লাহর কাছে যা পাওনা ছিল, আর দরজায় আসা মানুষদের যা পাওনা ছিল।"
+          }
+        ]
+      }
+    ]
+  },
   "68:33": {
     "sections": [
       {
