@@ -1183,6 +1183,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "77:23": {
+    "sections": [
+      {
+        "h": {
+          "en": "Praise at the Sentence's End",
+          "bn": "বাক্যের শেষে প্রশংসা"
+        },
+        "p": [
+          {
+            "en": "Fa-qadarna, fa-ni'ma l-qadirun: so We determined, and how excellent are those who determine. Three Arabic words close the run that began at 77:20 with a weak water, then a secure lodging in 77:21 and a known term in 77:22. The Muyassar paraphrases 77:20 to 77:22 as a single question, then gives this verse as the statement that follows it: so We had power over its creation, its forming and its bringing out, and excellent are We, the ones with power. Its final word, nahnu, We, names outright who is being praised.",
+            "bn": "ফাকাদারনা, ফানি'মাল কাদিরূন: অতঃপর আমি নির্ধারণ করেছি, আর নির্ধারণকারী হিসেবে আমি কতই না উত্তম। এই তিনটি আরবি শব্দে শেষ হয় সেই ধারা, যার শুরু ৭৭:২০ আয়াতের দুর্বল পানিতে। তারপর ৭৭:২১ আয়াতে নিরাপদ আশ্রয়, ৭৭:২২ আয়াতে জানা মেয়াদ। মুয়াসসার ৭৭:২০ থেকে ৭৭:২২ পর্যন্ত আয়াতকে একটিমাত্র প্রশ্ন হিসেবে সাজায়, তারপর এ আয়াতকে আনে তার পরের বক্তব্য হিসেবে: তাকে সৃষ্টি করা, আকৃতি দেওয়া আর বের করে আনার উপর আমাদের ক্ষমতা ছিল, আর ক্ষমতাবান হিসেবে আমরা কতই না উত্তম। শেষ শব্দ নাহনু, অর্থাৎ আমরা, সোজাসুজি বলে দেয় প্রশংসা কার।"
+          },
+          {
+            "en": "In the verse itself the one praised after ni'ma is left unnamed; the context supplies Him. As-Sa'di's text names Him: by this He means His holy Self. He also gives the ground of the praise. It was a measure that followed wisdom and accorded with what deserves praise. So the verse does more than report a measuring; in the same breath it gives the verdict on the One who measured. The refrain of 77:24 follows at once; its article is at 77:16.",
+            "bn": "আয়াতে নি'মা শব্দের পরে যাঁর প্রশংসা, তাঁর নাম উল্লেখ নেই। প্রসঙ্গই তাঁকে চিনিয়ে দেয়। সা'দীর তাফসীরে নামটা স্পষ্ট: এখানে তিনি নিজের পবিত্র সত্তাকেই বোঝাচ্ছেন। প্রশংসার কারণও সা'দী বলে দেন। এ ছিল এমন এক পরিমাপ, যা প্রজ্ঞার অনুগামী আর প্রশংসার যোগ্য। তাই আয়াতটি শুধু পরিমাপের খবর দেয় না, একই নিঃশ্বাসে জানিয়ে দেয়, যিনি মেপেছেন তিনি কেমন। ঠিক পরেই আসে ৭৭:২৪ আয়াতের ধুয়া, যার আলোচনা ৭৭:১৬ আয়াতের প্রবন্ধে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Letter, Doubled or Single",
+          "bn": "একটি হরফ, দ্বিত্ব না একক"
+        },
+        "p": [
+          {
+            "en": "The verse's chief dispute turns on one consonant. At-Tabari reports that the readers of Madina in general read fa-qaddarna, with the dal doubled, while the readers of Kufa and Basra in general read fa-qadarna, light. Al-Qurtubi names the readers of the doubled form as Nafi' and al-Kisa'i, and says the rest read it light. Al-Baghawi agrees, naming the people of Madina and al-Kisa'i. Al-Qurtubi also relays, through Muhammad ibn al-Jahm, that al-Farra' mentioned the doubled reading from 'Ali (RA), and mentioned the light one too.",
+            "bn": "এ আয়াতের মূল মতভেদ একটিমাত্র ব্যঞ্জনবর্ণ নিয়ে। তাবারী জানান, মদীনার কারীরা সাধারণভাবে পড়তেন ফাকাদ্দারনা, দাল হরফে তাশদীদ দিয়ে। আর কূফা ও বসরার কারীরা সাধারণভাবে পড়তেন ফাকাদারনা, তাশদীদ ছাড়া। কুরতুবী তাশদীদওয়ালা পাঠের কারী হিসেবে নাম দেন নাফি' ও কিসাঈর, আর বলেন বাকিরা হালকা পড়েছেন। বাগাভীও একমত, তিনি নাম নেন মদীনাবাসী ও কিসাঈর। কুরতুবী মুহাম্মাদ ইবন জাহমের সূত্রে আরও জানান, ফাররা তাশদীদের পাঠটি আলী (রাঃ) থেকে উল্লেখ করেছেন, হালকা পাঠটিও উল্লেখ করেছেন।"
+          },
+          {
+            "en": "Both forms come from the root q-d-r, the root already heard in qadar, the measure of 77:22, whose article follows that thread across the two verses. What changes between the readings is the verb's pattern, and with it, for some commentators, the sense. So the question is what the verse says Allah did to the drop: did He measure it out, or did He have power over it, or are these one thing said two ways?",
+            "bn": "দুটি রূপই এসেছে ক-দ-র ধাতু থেকে। এই ধাতুই শোনা গেছে ৭৭:২২ আয়াতের কাদার শব্দে, যার অর্থ মাপ। দুই আয়াত জুড়ে এই সুতোটার কথা সেখানকার প্রবন্ধে আছে। দুই পাঠে বদলায় ক্রিয়ার গঠন, আর কোনো কোনো মুফাসসিরের মতে তার সঙ্গে অর্থও। তাই প্রশ্নটা হলো, আয়াত অনুযায়ী আল্লাহ ফোঁটাটার সঙ্গে কী করেছেন? তিনি কি তা মেপে ঠিক করেছেন, নাকি তার উপর তাঁর ক্ষমতা ছিল? নাকি দুটো একই কথা, শুধু দুইভাবে বলা?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Measuring Out, or Being Able",
+          "bn": "মেপে দেওয়া, নাকি ক্ষমতা রাখা"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi gives the cleanest split. The doubled reading, he says, is from taqdir, measuring out and appointing; the light one is from qudra, power, and he gives the reason the light readers had: because of His words fa-ni'ma l-qadirun, which is the participle of power. Then he adds a second view under the words it was said: the two have one meaning, and fa-ni'ma l-qadirun means fa-ni'ma l-muqaddirun, excellent are those who measure. He leaves both views standing and does not choose between them.",
+            "bn": "সবচেয়ে পরিষ্কার ভাগটা করেন বাগাভী। তাঁর ভাষায়, তাশদীদের পাঠ এসেছে তাকদীর থেকে, অর্থাৎ মেপে ঠিক করে দেওয়া। আর হালকা পাঠ এসেছে কুদরাহ থেকে, অর্থাৎ ক্ষমতা। হালকা পাঠকারীদের যুক্তিও তিনি জানান: আয়াতের শেষে আছে ফানি'মাল কাদিরূন, আর কাদিরূন ক্ষমতার কর্তাবাচক রূপ। এরপর 'বলা হয়েছে' কথাটি দিয়ে তিনি দ্বিতীয় মত আনেন। দুই পাঠের অর্থ একই, আর ফানি'মাল কাদিরূন মানে ফানি'মাল মুকাদ্দিরূন, মাপ ঠিককারী হিসেবে কতই না উত্তম। দুটো মতই তিনি রেখে দেন, কোনোটাকে বেছে নেন না।"
+          },
+          {
+            "en": "Al-Qurtubi starts from the second view. The two are two dialects with one meaning, he reports, and names those who said so: al-Kisa'i, al-Farra' and al-Qutabi. Al-Qutabi explains that qadarna, light, carries the sense of qaddarna, doubled, just as one says qadartu kadha and qaddartuhu, I measured such a thing, in either form. On this view the light verb does not mean power at all; it means measuring, as the doubled one does. The difference with al-Baghawi's first account is real, and the two are reported here as each source gives them.",
+            "bn": "কুরতুবী শুরু করেন দ্বিতীয় মত থেকে। তাঁর বর্ণনায়, দুটি আসলে একই অর্থের দুই উপভাষা। যাঁরা এ কথা বলেছেন তাঁদের নামও দেন: কিসাঈ, ফাররা ও কুতাবী। কুতাবী বুঝিয়ে বলেন, হালকা কাদারনা আর তাশদীদওয়ালা কাদ্দারনা একই অর্থ বহন করে। যেমন বলা হয় কাদারতু কাযা, আবার কাদ্দারতুহু, দুই রূপেই অর্থ: আমি জিনিসটা মেপেছি। এ মতে হালকা ক্রিয়ার মানে মোটেই ক্ষমতা নয়, তাশদীদওয়ালাটার মতো তারও মানে মাপা। বাগাভীর প্রথম ব্যাখ্যার সঙ্গে এর পার্থক্যটা বাস্তব। দুটোকেই এখানে রাখা হলো, যার যেমন বক্তব্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Objection From al-Qadirun",
+          "bn": "আল-কাদিরূন থেকে ওঠা আপত্তি"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi, still relaying al-Farra', records the argument of those who read the verb light. If it were doubled, they said, the verse would have closed with fa-ni'ma l-muqaddirun, using the participle of the doubled verb, and not with al-qadirun. The objection rests on a sense of fit: a verb in one pattern should be answered by the participle of the same pattern. Since the verse ends with al-qadirun, they took the verb before it to be the light qadarna as well, and to mean power.",
+            "bn": "কুরতুবী ফাররার সূত্রেই হালকা পাঠকারীদের যুক্তিটা তুলে ধরেন। তাঁরা বলতেন, ক্রিয়াটা তাশদীদওয়ালা হলে আয়াত শেষ হতো ফানি'মাল মুকাদ্দিরূন দিয়ে, তাশদীদওয়ালা ক্রিয়ার কর্তাবাচক রূপে, আল-কাদিরূন দিয়ে নয়। আপত্তির ভিত্তি মিলের বোধ। এক গঠনের ক্রিয়ার জবাবে আসা উচিত একই গঠনের কর্তাবাচক শব্দ। আয়াতের শেষে যেহেতু আল-কাদিরূন, তাই তাঁদের মতে আগের ক্রিয়াটাও হালকা কাদারনা, আর তার অর্থ ক্ষমতা।"
+          },
+          {
+            "en": "Al-Farra' answers that the Arabs join the two forms. His first proof is 86:17, fa-mahhili l-kafirina amhilhum ruwayda: so give the disbelievers respite, grant them respite a while. Mahhil is the doubled pattern and amhil another pattern of the same root, set side by side in one verse with one meaning. His second is a line of al-A'sha: wa-ankaratni wa-ma kana lladhi nakirat / mina l-hawadithi illa sh-shayba wa-s-sala'a. She found me strange, and what she found strange of time's doings was nothing but grey hair and baldness. Ankara and nakira, two forms again, in a single line.",
+            "bn": "ফাররার জবাব: আরবরা দুই রূপ একসঙ্গে ব্যবহার করে। প্রথম প্রমাণ ৮৬:১৭ আয়াত, ফামাহহিলিল কাফিরীনা আমহিলহুম রুওয়াইদা: কাফিরদের অবকাশ দাও, তাদের কিছুকাল অবকাশ দাও। মাহহিল তাশদীদওয়ালা গঠন, আমহিল একই ধাতুর আরেক গঠন। এক আয়াতে পাশাপাশি বসেছে, অর্থ একটাই। দ্বিতীয় প্রমাণ কবি আ'শার একটি পঙক্তি, যার ভাব: সে আমাকে অচেনা ঠেকল, অথচ কালের যে পরিবর্তন তার অচেনা লাগল, তা পাকা চুল আর টাক ছাড়া কিছু নয়। আনকারা আর নাকিরা, আবারও এক ক্রিয়ার দুই রূপ, একই পঙক্তিতে।"
+          },
+          {
+            "en": "At-Tabari uses the same two proofs, 86:17 and al-A'sha's line, in his own voice, without naming al-Farra'. He then adds a usage reported from the Arabs: qudira 'alayhi l-mawt and quddira, death was decreed for him, said both light and doubled. Al-Qurtubi's al-Farra' gives that usage too, with two more examples. One is 56:60, nahnu qaddarna baynakumu l-mawt, We have decreed death among you, which he says was read both light and doubled. The other is the same pair used of a person's provision.",
+            "bn": "তাবারী ফাররার নাম না নিয়ে নিজের কথাতেই এই দুটি প্রমাণ আনেন, ৮৬:১৭ আয়াত আর আ'শার পঙক্তি। এরপর তিনি আরবদের থেকে বর্ণিত একটি প্রয়োগ যোগ করেন: কুদিরা আলাইহিল মাওত, আবার কুদ্দিরা, অর্থাৎ তার জন্য মৃত্যু নির্ধারিত হলো। হালকা আর তাশদীদ, দুইভাবেই বলা হয়। কুরতুবীর বর্ণিত ফাররাও এই প্রয়োগ আনেন, সঙ্গে আরও দুটি উদাহরণ। একটি ৫৬:৬০ আয়াত, নাহনু কাদ্দারনা বাইনাকুমুল মাওত, আমি তোমাদের মধ্যে মৃত্যু নির্ধারণ করেছি। তাঁর কথায় এটি হালকা ও তাশদীদ দুইভাবেই পড়া হয়েছে। অন্যটি মানুষের রিজিকের ক্ষেত্রে একই জোড়ার ব্যবহার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Either Reader Is Right",
+          "bn": "দুই পাঠকই সঠিক"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's ruling is short. They are two known readings, and whichever of them a reader recites, he is right. Yet he states a preference of his own: he favours the light reading, because of fa-ni'ma l-qadirun. In the same passage he allows that the meaning of the doubled and the light may be one. Al-Qurtubi relates the light reading, taken from qudra, from 'Ikrima, and calls it the choice of Abu 'Ubayd, Abu Hatim and al-Kisa'i. He gives al-Kisa'i in that list although he named him among the doubling readers a few lines earlier.",
+            "bn": "তাবারীর রায় সংক্ষিপ্ত। দুটিই পরিচিত পাঠ, যে কারী যেটা পড়েন, তিনি সঠিক। তবু নিজের একটা পছন্দ তিনি জানিয়ে দেন: তিনি হালকা পাঠটা বেশি পছন্দ করেন, ফানি'মাল কাদিরূন শব্দের কারণে। একই আলোচনায় তিনি এটাও মেনে নেন যে তাশদীদ আর হালকা, দুই পাঠের অর্থ এক হতে পারে। কুরতুবী কুদরাহ থেকে নেওয়া হালকা পাঠটি ইকরিমা থেকে বর্ণনা করেন। তিনি বলেন, এটি আবু উবাইদ, আবু হাতিম ও কিসাঈর পছন্দ। কয়েক লাইন আগে তিনি কিসাঈকে তাশদীদের কারীদের মধ্যে গুনেছিলেন, তবু এই তালিকাতেও তাঁর নাম রাখেন।"
+          },
+          {
+            "en": "The positions, then, are three, and the sources keep all three. The readers of Madina, with Nafi' and al-Kisa'i, read the verb doubled, from measuring. The readers of Kufa and Basra read it light, as 'Ikrima did, and some took it from power. And al-Kisa'i, al-Farra' and al-Qutabi held that the two forms mean the same, a view at-Tabari allows and al-Baghawi records. At-Tabari's leaning to the light form is reported here as his own.",
+            "bn": "তাহলে অবস্থান তিনটি, আর সূত্রগুলো তিনটিকেই ধরে রাখে। মদীনার কারীরা, নাফি' ও কিসাঈসহ, ক্রিয়াটা পড়েছেন তাশদীদ দিয়ে, মাপা অর্থে। কূফা ও বসরার কারীরা পড়েছেন হালকা, ইকরিমাও তাই পড়েছেন, আর কেউ কেউ এর অর্থ নিয়েছেন ক্ষমতা। আর কিসাঈ, ফাররা ও কুতাবীর মতে দুই রূপের অর্থ একই। তাবারী এ সম্ভাবনা মেনে নেন, বাগাভীও মতটি উল্লেখ করেন। হালকা রূপের দিকে তাবারীর ঝোঁক এখানে তাঁর নিজের মত হিসেবেই রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "We Owned, Excellent Owners",
+          "bn": "মালিক আমরা, কত উত্তম মালিক"
+        },
+        "p": [
+          {
+            "en": "At-Tabari closes his entry with a single report, through Ibn Humayd, Mihran, Ibn al-Mubarak and Juwaybir, from ad-Dahhak: fa-qadarna fa-ni'ma l-qadirun, he said, so We owned, and excellent are the owners. Al-Qurtubi gives the same gloss from 'Ikrima, who read the verb light: its meaning is so We owned, and excellent are the owners. He adds something similar from Ibn 'Abbas (RA): qadarna, malakna, We determined, that is, We owned. And he quotes al-Mahdawi: this explanation suits the light reading better.",
+            "bn": "তাবারী তাঁর আলোচনা শেষ করেন একটিমাত্র বর্ণনা দিয়ে, ইবন হুমাইদ, মিহরান, ইবন মুবারক ও জুওয়াইবিরের সূত্রে দাহহাক থেকে। দাহহাক বলেন, ফাকাদারনা ফানি'মাল কাদিরূন মানে: আমি মালিক হয়েছি, আর মালিক হিসেবে কতই না উত্তম। কুরতুবী একই ব্যাখ্যা আনেন ইকরিমা থেকে, যিনি ক্রিয়াটা হালকা পড়তেন: এর অর্থ আমরা মালিক হয়েছি, আর কত উত্তম মালিক। ইবন আব্বাস (রাঃ) থেকেও তিনি কাছাকাছি কথা আনেন: কাদারনা মানে মালাকনা, আমরা মালিক হয়েছি। আর মাহদাবীর কথা উদ্ধৃত করেন: এই ব্যাখ্যা হালকা পাঠের সঙ্গেই বেশি মেলে।"
+          },
+          {
+            "en": "Al-Qurtubi then speaks for himself. That is sound, he says, for it was 'Ikrima who read it light and gave owning as its meaning; so the two words yield two different meanings. Owning belongs to the light reading, and measuring, in all its forms, to the doubled one. He then records once more that it was said the two have one meaning. Owning adds a point that measuring alone does not make. The one hidden in the womb was not only shaped and timed by Allah; he was His throughout, before any parent could hold him.",
+            "bn": "এরপর কুরতুবী নিজের কথা বলেন। কথাটা ঠিক, কারণ ইকরিমাই হালকা পড়তেন আর এর অর্থ বলেছেন মালিকানা। তাই দুই শব্দ দুটি আলাদা অর্থ দেয়। মালিকানা হালকা পাঠের, আর মাপা, তার সব রূপসহ, তাশদীদের পাঠের। তারপর তিনি আবারও উল্লেখ করেন, বলা হয়েছে দুটির অর্থ একই। মালিকানার অর্থে এমন একটা কথা যোগ হয়, যা শুধু মাপার অর্থে আসে না। গর্ভে লুকিয়ে থাকা মানুষটিকে আল্লাহ কেবল আকৃতি আর সময় দেননি। মা-বাবা কোলে নেওয়ার আগে থেকেই পুরোটা সময় সে ছিল তাঁরই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Was Measured in the Dark",
+          "bn": "অন্ধকারে যা মাপা হলো"
+        },
+        "p": [
+          {
+            "en": "On the doubled reading, al-Qurtubi lists what was measured. First, the time of birth, and the states of the drop as it was moved from one condition to the next until it became a well-formed human. Second, the wretched and the felicitous. Third, the short and the tall, which he gives with it was said and no name. He sets these out as possibilities, all under the doubled reading, without making any one of them the verse's only sense. The list widens the measure from the body's growth to a person's whole outcome.",
+            "bn": "তাশদীদের পাঠ ধরে কুরতুবী জানান কী কী মাপা হয়েছিল। প্রথমত, জন্মের সময়, আর ফোঁটাটি এক অবস্থা থেকে আরেক অবস্থায় যেতে যেতে পূর্ণাঙ্গ মানুষ হয়ে ওঠা পর্যন্ত তার ধাপগুলো। দ্বিতীয়ত, কে হতভাগা আর কে সৌভাগ্যবান। তৃতীয়ত, কে খাটো আর কে লম্বা। শেষটি তিনি আনেন 'বলা হয়েছে' দিয়ে, কারও নাম ছাড়া। সবগুলোই তিনি রাখেন সম্ভাবনা হিসেবে, তাশদীদের পাঠের অধীনে, কোনোটাকে আয়াতের একমাত্র অর্থ বানান না। তালিকাটি মাপকে শরীরের বেড়ে ওঠা থেকে টেনে নিয়ে যায় মানুষের গোটা পরিণতি পর্যন্ত।"
+          },
+          {
+            "en": "On the second of these, the wretched and the felicitous, al-Qurtubi adds that Ibn Mas'ud (RA) narrated it from the Prophet ﷺ. He names no collection and gives no chain or grading, and none of the other sources fetched for this verse carries the report. This article therefore only notes that al-Qurtubi relays such a narration on that topic, unconfirmed here, and does not quote it or build on it. No fetched tafsir attaches a sound hadith to this verse.",
+            "bn": "দ্বিতীয়টির ব্যাপারে, অর্থাৎ হতভাগা ও সৌভাগ্যবানের বেলায়, কুরতুবী যোগ করেন যে ইবন মাসউদ (রাঃ) এটি নবী ﷺ থেকে বর্ণনা করেছেন। তিনি কোনো হাদিসগ্রন্থের নাম দেন না, সনদ বা মানও জানান না। এ আয়াতের জন্য আনা অন্য কোনো সূত্রেও বর্ণনাটি নেই। তাই এই প্রবন্ধ শুধু এটুকু জানায় যে এ বিষয়ে কুরতুবী এমন একটি বর্ণনা উল্লেখ করেন, যা এখানে যাচাই হয়নি। বর্ণনাটি উদ্ধৃত করা হয়নি, এর উপর কিছু দাঁড় করানোও হয়নি। আনা তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে কোনো সহীহ হাদিস জুড়ে দেয় না।"
+          },
+          {
+            "en": "As-Sa'di keeps to the body. We measured and ordered that foetus, he writes, in those darknesses, and moved it from nutfa to 'alaqa to mudgha, until Allah made it a body and then breathed the soul into it; and among them are some who die before that. That last clause is easy to pass over. The measure includes the pregnancy that never reaches birth. The verse does not make such a loss smaller, but it sets it inside a measure that as-Sa'di calls wise and worthy of praise.",
+            "bn": "সা'দী শরীরের কথাতেই থাকেন। তিনি লেখেন, ওই অন্ধকারগুলোর ভেতরে আমি সেই ভ্রূণকে মেপেছি ও সাজিয়েছি। তাকে নুতফা থেকে আলাকায়, আলাকা থেকে মুদগায় নিয়ে গেছি, শেষে আল্লাহ তাকে দেহ বানিয়েছেন, তারপর তাতে রূহ ফুঁকে দিয়েছেন। আর তাদের কেউ কেউ এর আগেই মারা যায়। শেষ বাক্যটা সহজেই চোখ এড়িয়ে যায়। জন্ম পর্যন্ত না পৌঁছানো গর্ভও এই মাপের ভেতরে। আয়াতটি এমন হারানোর বেদনা ছোট করে না, তবে তাকে রাখে এমন এক মাপের ভেতরে, যাকে সা'দী বলেছেন প্রজ্ঞাপূর্ণ ও প্রশংসার যোগ্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Crescent Behind Clouds",
+          "bn": "মেঘে ঢাকা নতুন চাঁদ"
+        },
+        "p": [
+          {
+            "en": "Al-Qutabi, in al-Qurtubi's entry, supports his view that the light verb can mean measuring with a word of the Prophet ﷺ about the new moon: if it is clouded over for you, fa-qduru lahu. He explains it as: measure for it its course and its stations. The verb there is the light qadara, and on his reading it means to reckon, not to have power. The narration concerns the month, not this verse, and is not attached to 77:23; he cites it only for the word.",
+            "bn": "কুরতুবীর আলোচনায় কুতাবী নিজের মত, অর্থাৎ হালকা ক্রিয়াও মাপার অর্থ দিতে পারে, তার পক্ষে নতুন চাঁদ নিয়ে নবী ﷺ-এর একটি কথা আনেন: যদি মেঘে ঢেকে যায়, ফাকদুরূ লাহু। তিনি এর ব্যাখ্যা দেন: চাঁদের চলার পথ আর তার মনযিলগুলো হিসাব করে নাও। সেখানে ক্রিয়াটি হালকা কাদারা, আর তাঁর ব্যাখ্যায় এর অর্থ হিসাব করা, ক্ষমতা রাখা নয়। বর্ণনাটি মাস নিয়ে, এ আয়াত নিয়ে নয়, ৭৭:২৩ আয়াতের সঙ্গে যুক্তও নয়। কুতাবী এটি এনেছেন শুধু শব্দটির জন্য।"
+          },
+          {
+            "en": "The report is in Sahih al-Bukhari (Dar-us-Salam 1900), from Ibn 'Umar (RA), who heard the Messenger of Allah ﷺ say: \"When you see the crescent (of the month of Ramadan), start fasting, and when you see the crescent (of the month of Shawwal), stop fasting; and if the sky is overcast (and you can't see it) then regard the month of Ramadan as of 30 days.\" The last clause in Arabic is fa-in ghumma 'alaykum fa-qduru lahu. The English renders it as completing 30 days, al-Qutabi as reckoning the moon's course; that is a question for the fiqh of the month.",
+            "bn": "বর্ণনাটি সহীহ বুখারীতে আছে (দারুস সালাম ক্রম ১৯০০), ইবন উমার (রাঃ) থেকে। তিনি রাসূলুল্লাহ ﷺ-কে বলতে শুনেছেন: \"যখন তোমরা তা দেখবে, রোজা রাখবে, আর যখন তা দেখবে, রোজা ছাড়বে। আর যদি তোমাদের উপর মেঘে ঢেকে যায়, তবে তার হিসাব করে নেবে।\" (আমাদের অনুবাদ)। শেষ অংশের আরবি: ফাইন গুম্মা আলাইকুম ফাকদুরূ লাহু। বুখারীর ইংরেজি অনুবাদে এর অর্থ করা হয়েছে রমজান ৩০ দিন পূর্ণ করা, আর কুতাবী এর ব্যাখ্যা দেন চাঁদের গতিপথ হিসাব করা। সেটা মাসের ফিকহের প্রশ্ন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Saying Qadar With Praise",
+          "bn": "প্রশংসার সুরে তাকদীর"
+        },
+        "p": [
+          {
+            "en": "The readings leave two lessons, and they sit together. If He measured, then the length, the timing and the shape of a life were set with care before it began, and as-Sa'di's ground for the praise, a measure that follows wisdom, asks a person to meet those measures with acceptance rather than complaint. If He had power and ownership, then He who formed a person where no other hand could reach is able to bring him back. That is where the passage has been heading since 77:20.",
+            "bn": "দুই পাঠ থেকে দুটি শিক্ষা মেলে, আর দুটো একসঙ্গেই চলে। তিনি যদি মেপে থাকেন, তবে জীবনের দৈর্ঘ্য, সময় আর আকৃতি শুরুর আগেই যত্ন করে ঠিক করা হয়েছে। সা'দী প্রশংসার যে কারণ বলেছেন, প্রজ্ঞার অনুগামী পরিমাপ, তা মানুষকে ডাকে সেই মাপগুলো অভিযোগ নিয়ে নয়, মেনে নিয়ে গ্রহণ করতে। আর তিনি যদি ক্ষমতা ও মালিকানার অধিকারী হন, তবে যেখানে আর কারও হাত পৌঁছায় না, সেখানে যিনি মানুষ গড়েছেন, তিনি তাকে ফিরিয়েও আনতে পারেন। ৭৭:২০ আয়াত থেকে এই অংশটা ঠিক সেদিকেই এগোচ্ছে।"
+          },
+          {
+            "en": "The verse also teaches a way of speaking about decree. It does not say only that We determined; it adds, how excellent are those who determine. A believer's word that this was Allah's decree can be said in the same key: not as a sigh of defeat but as a judgement that the One who measured measured well. The refrain of 77:24 follows. It warns of woe for those who deny, names no one, and licenses nothing against any living person. Its question is for the reader: do I deny the measure, or praise it?",
+            "bn": "আয়াতটি তাকদীর নিয়ে কথা বলার একটা ধরনও শেখায়। শুধু 'আমি নির্ধারণ করেছি' বলে থামে না, সঙ্গে বলে, নির্ধারণকারী হিসেবে কতই না উত্তম। মুমিন যখন বলেন, এ আল্লাহর তাকদীর, তখন সেটাও একই সুরে বলা যায়। হেরে যাওয়ার দীর্ঘশ্বাস হিসেবে নয়, বরং এই সাক্ষ্য হিসেবে যে যিনি মেপেছেন, তিনি ভালোভাবেই মেপেছেন। এরপরই আসে ৭৭:২৪ আয়াতের ধুয়া। তা অস্বীকারকারীদের দুর্ভোগের সতর্কবাণী দেয়, কারও নাম নেয় না, আর কোনো জীবিত মানুষের বিরুদ্ধে কিছুর অনুমতি দেয় না। প্রশ্নটা পাঠকের নিজের জন্য: আমি কি এই মাপ অস্বীকার করি, নাকি এর প্রশংসা করি?"
+          }
+        ]
+      }
+    ]
+  },
   "77:25": {
     "sections": [
       {

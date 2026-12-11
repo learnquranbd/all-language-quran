@@ -57343,6 +57343,24 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Hell is named the place of return for those who overstep Allah's bounds. Notice the limits you have stopped noticing, and set your return towards your Lord today.",
     "lessonBn": "যারা আল্লাহর সীমা ছাড়িয়ে যায়, তাদের ফেরার ঠিকানা বলা হয়েছে জাহান্নামকে। যে সীমাগুলো আর চোখে পড়ে না, সেগুলো আবার খেয়াল করুন, আর আজই রবের দিকে ফেরার পথ ধরুন।"
+  },
+  "77:23": {
+    "reflectionEn": "So We measured, and how excellent are We at measuring. Three words, and they close a sentence that began with a drop of weak water. Everything in between was measured before I knew I existed: when I would be formed, how long I would stay hidden, when I would be brought out, what shape I would take. None of it was left to chance, and none of it was left to me. The verse does not stop at the fact; it praises the One who measured. A measure can be firm and still be good. Do I treat the limits of my life as walls to resent, or as the work of the best of those who measure?",
+    "reflectionBn": "আমি পরিমাপ করেছি, আর পরিমাপে আমি কতই না উত্তম। মাত্র তিনটি শব্দ, অথচ এরা শেষ করে এমন এক বাক্য, যার শুরু হয়েছিল এক ফোঁটা দুর্বল পানি দিয়ে। মাঝখানে যা কিছু ঘটেছে, সবই মাপা হয়েছিল আমি নিজের অস্তিত্ব টের পাওয়ার আগেই। কবে আমার গঠন হবে, কতদিন লুকিয়ে থাকব, কবে বের করে আনা হবে, কেমন আকৃতি পাব। কিছুই ভাগ্যের হাতে ছেড়ে দেওয়া হয়নি, আমার হাতেও না। আয়াতটা শুধু ঘটনাটা জানিয়ে থামে না, যিনি মেপেছেন তাঁর প্রশংসাও করে। মাপ কঠিন হতে পারে, তবু ভালো হতে পারে। আমার জীবনের সীমাগুলোকে আমি কি বিরক্তির দেয়াল ভাবি, নাকি সবচেয়ে উত্তম পরিমাপকারীর কাজ বলে মেনে নিই?",
+    "pointsEn": [
+      "Which measure in my life am I quietly resenting right now: my body, my health, my provision, or my timing?",
+      "When I say that Allah decreed something, do I say it with praise, or only with a sigh?",
+      "What was given to me in the womb that I never asked for, and when did I last thank Him for any of it?",
+      "If my beginning was measured with such care, why do I live as though my end will be left unmeasured and my deeds unweighed?"
+    ],
+    "pointsBn": [
+      "আমার জীবনের কোন মাপটা নিয়ে এখন মনে মনে অসন্তুষ্ট হয়ে আছি: শরীর, স্বাস্থ্য, রিজিক, নাকি সময়?",
+      "আল্লাহ তাকদীরে রেখেছেন, এ কথা যখন বলি, তা কি প্রশংসার সুরে বলি, নাকি শুধু দীর্ঘশ্বাস ফেলে?",
+      "মায়ের গর্ভে না চাইতেই আমাকে কী কী দেওয়া হয়েছিল? এর কোনোটার জন্য শেষ কবে তাঁর শুকরিয়া আদায় করেছি?",
+      "আমার শুরুটা যদি এত যত্নে মাপা হয়ে থাকে, তবে কেন এমনভাবে চলি যেন আমার শেষটা মাপা হবে না, আমার আমলও ওজন হবে না?"
+    ],
+    "lessonEn": "Allah measured your forming in the womb and praised His own measuring; meet the measures of your life with praise rather than resentment, and trust the One who set them.",
+    "lessonBn": "গর্ভে আপনার গঠন আল্লাহ মেপে দিয়েছেন এবং নিজের সেই পরিমাপের প্রশংসা করেছেন। জীবনের মাপগুলোকে বিরক্তি নিয়ে নয়, প্রশংসা নিয়ে গ্রহণ করুন, আর যিনি তা ঠিক করেছেন তাঁর উপর ভরসা রাখুন।"
   }
 };
 
