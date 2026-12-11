@@ -57361,6 +57361,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah measured your forming in the womb and praised His own measuring; meet the measures of your life with praise rather than resentment, and trust the One who set them.",
     "lessonBn": "গর্ভে আপনার গঠন আল্লাহ মেপে দিয়েছেন এবং নিজের সেই পরিমাপের প্রশংসা করেছেন। জীবনের মাপগুলোকে বিরক্তি নিয়ে নয়, প্রশংসা নিয়ে গ্রহণ করুন, আর যিনি তা ঠিক করেছেন তাঁর উপর ভরসা রাখুন।"
+  },
+  "77:3": {
+    "reflectionEn": "Wa-n-nashirati nashra: and by those that spread, a spreading. The verse never says what spreads. Some early explainers heard winds pushing clouds across the horizons; others heard rain spreading life through dead ground; others saw angels unrolling what they carry, the scrolls of deeds laid open, or souls spread out on the Day of rising. In Arabic the same word is used for bringing the dead back to life, and the oath leads straight to a promise: what you are promised will surely occur. Ground that turns green after rain is a small picture of that Day. When I see dry earth revived, do I read it as a sign meant for me? And when my own scroll is spread open, what will it show?",
+    "reflectionBn": "ওয়ান নাশিরাতি নাশরা: শপথ তাদের, যারা ছড়িয়ে দেয়, পুরোপুরি ছড়িয়ে দেয়। কী ছড়ায়, আয়াত তা বলে না। আগের যুগের ব্যাখ্যাকারদের কেউ এতে দেখেছেন বাতাস, যা মেঘকে আকাশের দিগন্তে ঠেলে নিয়ে যায়। কেউ দেখেছেন বৃষ্টি, যা মরা মাটিতে প্রাণ ছড়িয়ে দেয়। কেউ দেখেছেন ফেরেশতা, যাঁরা নিজেদের বহন করা জিনিস খুলে মেলে ধরেন। কারও মতে আমলনামা খুলে রাখা হবে, কারও মতে পুনরুত্থানের দিনে রূহগুলো ছড়িয়ে দেওয়া হবে। আরবিতে মৃতকে জীবিত করার কথাও এই একই শব্দে বলা হয়। আর এ শপথ সোজা গিয়ে পৌঁছায় এক প্রতিশ্রুতিতে: তোমাদের যার ও‘য়াদা দেওয়া হয়েছে, তা ঘটবেই। বৃষ্টির পর শুকনো মাটি সবুজ হয়ে ওঠা সেই দিনেরই ছোট্ট এক ছবি। শুকনো মাটিকে জীবিত হতে দেখলে আমি কি তাকে আমার জন্য পাঠানো নিদর্শন হিসেবে পড়ি? আর যেদিন আমার নিজের আমলনামা খুলে মেলে ধরা হবে, সেখানে কী দেখা যাবে?",
+    "pointsEn": [
+      "When rain brings dry ground back to life, do I stop to see in it the raising Allah has promised, or does it pass as weather?",
+      "If the record of my deeds were spread open today, which page would I most want to have written differently?",
+      "What good have I spread in the last month, and what have I let spread that I should have stopped?",
+      "Some winds come ahead of mercy as good news. Which signs of mercy has Allah sent ahead of me lately that I have not thanked Him for?",
+      "When a verse can hold more than one meaning, do I let its width humble me, or do I rush to close it?"
+    ],
+    "pointsBn": [
+      "বৃষ্টি যখন শুকনো মাটিকে আবার জীবিত করে, আমি কি থেমে তাতে আল্লাহর প্রতিশ্রুত পুনরুত্থানের ছবি দেখি, নাকি একে নিছক আবহাওয়া ভেবে পার হয়ে যাই?",
+      "আজই যদি আমার আমলনামা খুলে মেলে ধরা হয়, কোন পাতাটা আমি সবচেয়ে বেশি অন্যভাবে লিখতে চাইতাম?",
+      "গত এক মাসে আমি কোন ভালো জিনিস ছড়িয়েছি? আর কোন জিনিস ছড়াতে দিয়েছি, যা আমার থামানো উচিত ছিল?",
+      "কিছু বাতাস রহমতের আগে সুসংবাদ হয়ে আসে। ইদানীং আল্লাহ আমার সামনে রহমতের কোন কোন আলামত পাঠিয়েছেন, যার জন্য আমি তাঁর শুকরিয়া আদায় করিনি?",
+      "একটি আয়াতে যখন একাধিক অর্থের জায়গা থাকে, সেই প্রশস্ততা কি আমাকে বিনয়ী করে, নাকি আমি তাড়াহুড়ো করে একটা অর্থে আটকে দিই?"
+    ],
+    "lessonEn": "Allah spreads the clouds, the rain and the record alike. Let ground revived after rain remind you that He will raise you, and live so that what is spread of yours is good.",
+    "lessonBn": "মেঘ, বৃষ্টি আর আমলনামা, সবই আল্লাহ ছড়িয়ে দেন। বৃষ্টির পর জীবিত হয়ে ওঠা মাটি আপনাকে মনে করিয়ে দিক যে তিনি আপনাকেও আবার ওঠাবেন। আর এমনভাবে বাঁচুন, যাতে আপনার যা কিছু খুলে মেলে ধরা হবে তা ভালো হয়।"
   }
 };
 

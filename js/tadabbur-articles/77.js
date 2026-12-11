@@ -159,6 +159,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "77:3": {
+    "sections": [
+      {
+        "h": {
+          "en": "Spreaders Left Unnamed",
+          "bn": "যারা ছড়ায়, তাদের নাম নেই"
+        },
+        "p": [
+          {
+            "en": "Wa-n-nashirati nashra: and by those that spread, a spreading. In Arabic it is two words, the third link in the chain of oaths that opens the surah. The first comes from the root n-sh-r, to spread out or unfold, and is a feminine plural participle: those that spread. As in 77:1, no noun stands beside it. The second word, nashran, is the verbal noun of the same root, so the act is named twice. What is spread, and who spreads it, the verse leaves open.",
+            "bn": "ওয়ান নাশিরাতি নাশরা: শপথ তাদের, যারা ছড়িয়ে দেয়, পুরোপুরি ছড়িয়ে দেয়। আরবিতে মাত্র দুটি শব্দ। সূরার শুরুতে শপথের যে শিকল, এটি তার তৃতীয় কড়া। প্রথম শব্দটি এসেছে ন-শ-র ধাতু থেকে, যার অর্থ ছড়ানো বা মেলে ধরা। রূপটা স্ত্রীলিঙ্গ বহুবচন: যারা ছড়ায়। ৭৭:১ আয়াতের মতো এখানেও পাশে কোনো বিশেষ্য নেই। দ্বিতীয় শব্দ নাশরান একই ধাতুর ক্রিয়াবাচক বিশেষ্য, তাই কাজটার নাম আয়াতে দুবার আসে। কী ছড়ানো হয়, আর কে ছড়ায়, আয়াত তা খোলা রেখে দেয়।"
+          },
+          {
+            "en": "The verse before it, fa-l-'asifati 'asfa, swears by those that blow violently, which the Muyassar reads as winds that blow hard and destroy. After 77:3 come 77:4 and 77:5, then 77:6 gives the purpose of the whole run and 77:7 its answer: what you are promised will surely occur. The pages on 77:1 and 77:5 follow that run from start to finish and are not retold here. This page stays with what nashirat itself adds, beginning with a single letter at its front.",
+            "bn": "এর আগের আয়াত ফাল আসিফাতি আসফা শপথ করে তাদের নামে, যারা প্রচণ্ড বেগে বয়ে যায়। মুয়াসসার একে পড়ে তীব্র, ধ্বংসকারী বাতাস হিসেবে। ৭৭:৩-এর পরে আসে ৭৭:৪ ও ৭৭:৫। তারপর ৭৭:৬ পুরো শপথমালার উদ্দেশ্য জানায়, আর ৭৭:৭ দেয় তার জবাব: তোমাদের যার ও‘য়াদা দেওয়া হয়েছে, তা অবশ্যই ঘটবে। শুরু থেকে শেষ পর্যন্ত এই ধারাটা ৭৭:১ ও ৭৭:৫ আয়াতের পাতায় আলোচিত হয়েছে, এখানে তার পুনরাবৃত্তি নেই। এ পাতা থাকবে শুধু সেই কথায়, যা নাশিরাত শব্দটি নিজে যোগ করে। শুরু করা যাক তার সামনের একটিমাত্র অক্ষর দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Waw That Starts Again",
+          "bn": "নতুন শপথের ওয়াও"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi closes his note on this verse with a remark about that letter. Wa-n-nashirat, he says, comes with waw because it is the start of another oath, isti'naf qasam akhar. Its neighbours open with fa: fa-l-'asifat in 77:2, then fa-l-fariqat and fa-l-mulqiyat in 77:4 and 77:5, links the page on 77:5 discusses. Read with al-Qurtubi's remark, the five descriptions fall into two runs, the first beginning at 77:1 and the second here, each opened by a waw and carried on by fa.",
+            "bn": "এ আয়াতের আলোচনা কুরতুবী শেষ করেন ওই অক্ষরটি নিয়ে একটি মন্তব্য দিয়ে। তিনি বলেন, ওয়ান নাশিরাত এসেছে ওয়াও দিয়ে, কারণ এখান থেকে আরেকটি শপথ নতুন করে শুরু হয়েছে: ইস্তি'নাফু কাসামিন আখার। আশপাশের আয়াতগুলো শুরু হয় ফা দিয়ে। ৭৭:২-এ ফাল আসিফাত, আর ৭৭:৪ ও ৭৭:৫-এ ফাল ফারিকাত ও ফাল মুলকিয়াত। এই ফা-বন্ধনের আলোচনা ৭৭:৫ আয়াতের পাতায় আছে। কুরতুবীর মন্তব্য মাথায় রেখে পড়লে পাঁচটি বর্ণনা দুই ধারায় ভাগ হয়ে যায়। প্রথম ধারা শুরু ৭৭:১ থেকে, দ্বিতীয়টি এখান থেকে। প্রতিটির শুরুতে ওয়াও, তারপর ফা দিয়ে এগিয়ে চলা।"
+          },
+          {
+            "en": "That break does not line up with every division the commentators make. Ibn Kathir, as the page on 77:1 explains, reads the first three as winds and turns to the angels at 77:4, so for him the change of subject falls a verse after the waw. The Muyassar turns at this very verse: after two kinds of wind it names the angels charged with the clouds. Of 77:4, those that separate, it says: angels who come down from Allah with what separates truth from falsehood and the lawful from the forbidden. Al-Qurtubi does not say which reading his remark supports, and this page draws nothing from it.",
+            "bn": "তবে এই ভাগ তাফসীরকারদের সব বিভাজনের সঙ্গে মেলে না। ৭৭:১ আয়াতের পাতায় যেমন আছে, ইবন কাসীর প্রথম তিনটিকে বাতাস ধরেন এবং ৭৭:৪-এ গিয়ে ফেরেশতার দিকে ফেরেন। তাঁর হিসাবে বিষয়বস্তু বদলায় ওয়াওয়ের এক আয়াত পরে। মুয়াসসার মোড় নেয় ঠিক এই আয়াতেই। দুই রকম বাতাসের পর সে নাম নেয় মেঘের দায়িত্বে থাকা ফেরেশতাদের। আর ৭৭:৪ আয়াতের বিচ্ছিন্নকারীদের ব্যাপারে মুয়াসসার বলে: তাঁরা ফেরেশতা, যাঁরা আল্লাহর কাছ থেকে এমন বাণী নিয়ে নামেন, যা হক আর বাতিলকে, হালাল আর হারামকে আলাদা করে দেয়। কুরতুবী বলেননি তাঁর মন্তব্য কোন ব্যাখ্যাকে সমর্থন করে, আর এ পাতাও তা থেকে কোনো সিদ্ধান্ত টানছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Six Answers on Record",
+          "bn": "নথিতে ছয় রকম উত্তর"
+        },
+        "p": [
+          {
+            "en": "At-Tabari opens with the familiar sentence: the people of interpretation differed. He records three answers, each with its chains. Some said the wind. Others said the rain. Others said the angels who spread the books. Al-Qurtubi gathers more. He begins, without naming anyone, with the angels charged with the clouds, who spread them. Then he gives the winds from Ibn Mas'ud (RA) and Mujahid, the rain and the angels with Allah's books from Abu Salih, and three further answers: the books and deeds, the scrolls of deeds, and the Resurrection.",
+            "bn": "তাবারী শুরু করেন সেই পরিচিত বাক্য দিয়ে: ব্যাখ্যাকারেরা এ নিয়ে মতভেদ করেছেন। তিনি তিনটি উত্তর লেখেন, প্রতিটির সঙ্গে সনদসহ। কেউ বলেছেন বাতাস। কেউ বলেছেন বৃষ্টি। আবার কেউ বলেছেন সেই ফেরেশতারা, যাঁরা কিতাব মেলে ধরেন। কুরতুবী আরও বেশি জড়ো করেন। কারও নাম না নিয়ে তিনি শুরু করেন মেঘের দায়িত্বে থাকা ফেরেশতাদের দিয়ে, যাঁরা মেঘ ছড়িয়ে দেন। তারপর ইবন মাসউদ (রাঃ) ও মুজাহিদ থেকে আনেন বাতাসের ব্যাখ্যা, আবু সালিহ থেকে বৃষ্টি আর আল্লাহর কিতাব মেলে ধরা ফেরেশতার ব্যাখ্যা। এরপর আরও তিনটি উত্তর: কিতাব ও আমল, আমলনামার পাতা, আর কিয়ামতের পুনরুত্থান।"
+          },
+          {
+            "en": "Al-Baghawi and as-Sa'di give shorter lists. Al-Baghawi leads with the winds, the gentle ones, adds al-Hasan and an unnamed view on what the winds do, and records the angels who spread the books from Muqatil. As-Sa'di offers two possibilities only: angels spreading what they have been charged to spread, or the clouds by which Allah revives the earth. Taken together the answers fall into three groups: what moves through the sky, what happens to the earth, and what is laid open on the Day of Judgement.",
+            "bn": "বাগাভী ও সা'দীর তালিকা ছোট। বাগাভী শুরু করেন বাতাস দিয়ে, কোমল বাতাস। বাতাস কী করে, সে বিষয়ে হাসানের কথা ও নামহীন আরেকটি মত যোগ করেন, আর মুকাতিল থেকে আনেন কিতাব মেলে ধরা ফেরেশতার ব্যাখ্যা। সা'দী দেন মাত্র দুটি সম্ভাবনা। হয় ফেরেশতা, যাঁরা ছড়ান যা ছড়ানোর দায়িত্ব তাঁদের দেওয়া হয়েছে। নয়তো মেঘ, যা দিয়ে আল্লাহ জমিনকে জীবিত করেন। সব উত্তর একসঙ্গে রাখলে তিনটি দল দাঁড়ায়: আকাশে যা চলাফেরা করে, জমিনে যা ঘটে, আর বিচারের দিনে যা খুলে মেলে ধরা হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Winds Ahead of the Rain",
+          "bn": "বৃষ্টির আগে আগে বাতাস"
+        },
+        "p": [
+          {
+            "en": "The wind reading has the longest run of chains in at-Tabari. Abu al-'Ubaydayn asked 'Abdullah ibn Mas'ud (RA) about an-nashirati nashra, and he answered: the wind. At-Tabari carries this by four chains, all through Salamah ibn Kuhayl. He gives the same answer from Mujahid by two chains, from Abu Salih through Isma'il as-Suddi, and from Qatadah through Ma'mar: the winds. Ibn Kathir's abridged English has Ibn Mas'ud (RA) saying the wind for all of the first three, and adds Ibn 'Abbas (RA), Mujahid and Qatadah.",
+            "bn": "তাবারীর কাছে সবচেয়ে বেশি সনদ এসেছে বাতাসের ব্যাখ্যায়। আবুল উবাইদাইন আবদুল্লাহ ইবন মাসউদ (রাঃ)-কে আন নাশিরাতি নাশরা সম্পর্কে জিজ্ঞেস করেছিলেন। তিনি উত্তর দেন: বাতাস। তাবারী এ বর্ণনা আনেন চারটি সনদে, যার সবগুলোই সালামা ইবন কুহাইলের মাধ্যমে। একই উত্তর তিনি আনেন মুজাহিদ থেকে দুই সনদে, ইসমাঈল আস-সুদ্দীর মাধ্যমে আবু সালিহ থেকে, আর মা'মারের মাধ্যমে কাতাদা থেকে: বাতাস। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি তাফসীর জানায়, ইবন মাসউদ (রাঃ) প্রথম তিনটি বর্ণনাকেই বাতাস বলেছেন। ইবন আব্বাস (রাঃ), মুজাহিদ ও কাতাদাও একই কথা বলেছেন বলে সেখানে যোগ করা হয়েছে।"
+          },
+          {
+            "en": "What the winds spread, the commentators fill in. Ibn Kathir's Arabic text on the verse is a single sentence: they are the winds that spread the clouds across the horizons of the sky, as the Lord, Mighty and Majestic, wills. In the abridged English he calls the winds the most obvious meaning, citing 15:22 and 7:57. Al-Qurtubi glosses the reading of Ibn Mas'ud (RA) and Mujahid as winds Allah sends spreading before His mercy, that is, spreading the clouds for rain. Al-Baghawi calls them the gentle winds, and adds, under it was said, winds that spread the clouds and bring the rain.",
+            "bn": "বাতাস কী ছড়ায়, তাফসীরকারেরা তা খুলে বলেন। এ আয়াতে ইবন কাসীরের আরবি তাফসীর মাত্র এক বাক্যের: এরা সেই বাতাস, যা মহামহিম রবের ইচ্ছামতো আকাশের দিগন্তে দিগন্তে মেঘ ছড়িয়ে দেয়। সংক্ষিপ্ত ইংরেজি পাঠে তিনি বাতাসকেই সবচেয়ে স্পষ্ট অর্থ বলেন, আর প্রমাণ হিসেবে আনেন ১৫:২২ ও ৭:৫৭। ইবন মাসউদ (রাঃ) ও মুজাহিদের ব্যাখ্যাকে কুরতুবী খুলে বলেন এভাবে: সেই বাতাস, যা আল্লাহ তাঁর রহমতের আগে আগে ছড়িয়ে পাঠান, অর্থাৎ বৃষ্টির জন্য মেঘ ছড়িয়ে দেয়। বাগাভী একে বলেন কোমল বাতাস। 'বলা হয়' কথাটি জুড়ে তিনি আরও আনেন: সেই বাতাস, যা মেঘ ছড়ায় আর বৃষ্টি নিয়ে আসে।"
+          },
+          {
+            "en": "Al-Hasan, in al-Baghawi, speaks in the words of 7:57: the winds Allah sends as glad tidings before His mercy. On these readings the spreading comes before the rain, as its herald. Ma'arif al-Qur'an, which adopts Ibn Kathir's division, places it at the other end: nashirat are winds that spread the clouds all over after the rain is over. It gives no source for that timing, and this page does not choose between before and after. Both agree on the main point, which Ibn Kathir's as the Lord wills makes plain: the wind does not spread itself, but is sent.",
+            "bn": "বাগাভীর বর্ণনায় হাসান কথা বলেন ৭:৫৭ আয়াতের ভাষায়: সেই বাতাস, যা আল্লাহ তাঁর রহমতের আগে সুসংবাদ হিসেবে পাঠান। এসব ব্যাখ্যায় ছড়ানোর কাজটা ঘটে বৃষ্টির আগে, যেন বৃষ্টির আগাম খবর। মাআরিফুল কুরআন ইবন কাসীরের বিভাজন গ্রহণ করে, কিন্তু সময়টা রাখে উল্টো দিকে। তার মতে নাশিরাত হলো সেই বাতাস, যা বৃষ্টি থেমে যাওয়ার পর মেঘকে চারদিকে ছড়িয়ে দেয়। এই সময়ের পক্ষে সে কোনো সূত্র দেয় না, আর আগে না পরে, এ পাতা তার কোনোটিকে বেছে নিচ্ছে না। মূল কথায় দুই পক্ষই একমত, ইবন কাসীরের 'রবের ইচ্ছামতো' কথাটা যা পরিষ্কার করে দেয়। বাতাস নিজে নিজে ছড়ায় না, তাকে পাঠানো হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rain That Raises the Ground",
+          "bn": "যে বৃষ্টি মাটিকে জাগায়"
+        },
+        "p": [
+          {
+            "en": "The second answer is the rain. At-Tabari gives it from Abu Salih by three chains, each through a narrator named Isma'il: asked about an-nashirati nashra, he said, the rain. Al-Qurtubi explains how rain can be called a spreader: because it spreads the plants, and nashr here means ihya', bringing to life. He cites the Arabic usage nashara Allahu al-mayyita wa ansharahu, Allah raised the dead, that is, brought him to life. On this reading the verse swears by the rain as what makes dead land live.",
+            "bn": "দ্বিতীয় উত্তর বৃষ্টি। তাবারী এটি আবু সালিহ থেকে আনেন তিনটি সনদে, প্রতিটিতে ইসমাঈল নামের এক বর্ণনাকারী আছেন। আন নাশিরাতি নাশরা সম্পর্কে জিজ্ঞেস করা হলে আবু সালিহ বলেন: বৃষ্টি। বৃষ্টিকে কেন ছড়ানেওয়ালা বলা যায়, কুরতুবী তা ব্যাখ্যা করেন। কারণ বৃষ্টি গাছপালা ছড়িয়ে দেয়। এখানে নাশর মানে ইহইয়া, অর্থাৎ জীবন দান। তিনি আরবি বাগধারা উদ্ধৃত করেন: নাশারাল্লাহুল মাইয়িতা ওয়া আনশারাহু, অর্থাৎ আল্লাহ মৃতকে জীবিত করলেন। এই ব্যাখ্যায় আয়াতটি শপথ করে বৃষ্টির নামে, যা মরা জমিনকে জীবিত করে তোলে।"
+          },
+          {
+            "en": "At-Tabari puts it a little differently in his verdict: the rain spreads the earth, al-matar yanshuru al-ard. Where al-Qurtubi's gloss makes the plants the thing spread, at-Tabari makes it the ground itself. As-Sa'di's second possibility comes close from another side: the clouds by which Allah spreads the earth and revives it after its death. Two subjects, rain or cloud, and in each case the result is the same: land that was dead is made to live.",
+            "bn": "তাবারী তাঁর সিদ্ধান্তে কথাটা একটু অন্যভাবে বলেন: বৃষ্টি জমিনকে ছড়িয়ে দেয়, আল মাতারু ইয়ানশুরুল আরদ। কুরতুবীর ব্যাখ্যায় যা ছড়ানো হয় তা গাছপালা, আর তাবারীর কথায় তা খোদ জমিন। সা'দীর দ্বিতীয় সম্ভাবনা আরেক দিক থেকে কাছাকাছি আসে: সেই মেঘ, যা দিয়ে আল্লাহ জমিনকে ছড়িয়ে দেন এবং মরে যাওয়ার পর তাকে জীবিত করেন। কর্তা দুটি, বৃষ্টি অথবা মেঘ। কিন্তু দুই ক্ষেত্রেই ফল এক: যে মাটি মরে ছিল, তা প্রাণ ফিরে পায়।"
+          },
+          {
+            "en": "77:7 says what you are promised will surely occur, and the Muyassar names the promise: the Day of Resurrection, with its reckoning and recompense, will come upon you without fail. The usage al-Qurtubi cites for reviving is the usage for raising the dead. And 7:57, which Ibn Kathir cites for the winds, ends on the same comparison: kadhalika nukhriju al-mawta, thus We bring forth the dead. Read this way, the oath holds a small picture of the very thing it swears will happen.",
+            "bn": "৭৭:৭ বলে, তোমাদের যার ও‘য়াদা দেওয়া হয়েছে তা অবশ্যই ঘটবে। মুয়াসসার সেই প্রতিশ্রুতির নাম বলে দেয়: হিসাব আর প্রতিদানসহ কিয়ামতের দিন তোমাদের উপর আসবেই, এর কোনো নড়চড় নেই। জীবিত করার অর্থে কুরতুবী যে বাগধারা আনেন, মৃতকে ওঠানোর কথাও বলা হয় সেই বাগধারায়। আর ইবন কাসীর বাতাসের প্রসঙ্গে যে ৭:৫৭ আয়াত আনেন, তার শেষেও একই তুলনা: কাযালিকা নুখরিজুল মাওতা, এভাবেই আমি মৃতদের বের করে আনব। এভাবে পড়লে শপথের ভেতরেই ধরা থাকে সেই ঘটনার ছোট্ট এক ছবি, যা ঘটবে বলে শপথ করা হচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Angels, Books and Scrolls",
+          "bn": "ফেরেশতা, কিতাব ও আমলনামা"
+        },
+        "p": [
+          {
+            "en": "The third answer in at-Tabari is the angels who spread the books, given from Abu Salih through as-Suddi: the angels spread the books. Al-Qurtubi reports the same from Abu Salih by as-Suddi's route and calls them the books of Allah, Mighty and Majestic. Al-Baghawi has it from Muqatil: they are the angels who spread the books. As-Sa'di's first possibility is wider: the angels, spreading whatever they have been charged to spread. He does not say what that is.",
+            "bn": "তাবারীর তৃতীয় উত্তর সেই ফেরেশতারা, যাঁরা কিতাব মেলে ধরেন। তিনি এটি আনেন সুদ্দীর মাধ্যমে আবু সালিহ থেকে: ফেরেশতারা কিতাব মেলে ধরেন। কুরতুবীও সুদ্দীর সূত্রে আবু সালিহ থেকে একই কথা আনেন, আর কিতাবগুলোকে বলেন মহামহিম আল্লাহর কিতাব। বাগাভী এটি আনেন মুকাতিল থেকে: তাঁরা সেই ফেরেশতা, যাঁরা কিতাব মেলে ধরেন। সা'দীর প্রথম সম্ভাবনা আরও প্রশস্ত। ফেরেশতারা তা-ই ছড়ান, যা ছড়ানোর দায়িত্ব তাঁদের দেওয়া হয়েছে। সেটা কী, তিনি বলেন না।"
+          },
+          {
+            "en": "Al-Qurtubi opens his note with a different angelic reading and gives it first, with no name attached: the angels charged with the clouds, who spread them. The Muyassar reads the verse the same way, as the angels charged with the clouds, driving them wherever Allah wills. On this reading the clouds are still spread, as in the wind reading, but the ones spreading them are angels sent to do it. The two readings differ over who does the spreading, not over what is seen in the sky.",
+            "bn": "কুরতুবী তাঁর আলোচনা শুরু করেন ফেরেশতা-সংক্রান্ত ভিন্ন এক ব্যাখ্যা দিয়ে, প্রথমেই, কারও নাম ছাড়া: মেঘের দায়িত্বে থাকা ফেরেশতারা, যাঁরা মেঘ ছড়িয়ে দেন। মুয়াসসারও আয়াতটি এভাবেই পড়ে। তার ভাষায় এঁরা মেঘের দায়িত্বপ্রাপ্ত ফেরেশতা, যাঁরা আল্লাহ যেখানে চান সেখানে মেঘ হাঁকিয়ে নিয়ে যান। এই ব্যাখ্যাতেও মেঘ ছড়ায়, বাতাসের ব্যাখ্যার মতোই। তফাত শুধু এই যে, ছড়ানোর কাজটা করেন সে কাজে পাঠানো ফেরেশতারা। দুই ব্যাখ্যার মতভেদ কাজটা কে করে তা নিয়ে, আকাশে যা চোখে পড়ে তা নিয়ে নয়।"
+          },
+          {
+            "en": "Al-Qurtubi then carries the word to the Day of Judgement. Ad-Dahhak, he reports, said the nashirat are the scrolls spread before Allah with the deeds of the servants, and ad-Dahhak relays from Ibn 'Abbas (RA): what is meant is what is spread of the books and the deeds of the children of Adam. Ar-Rabi' said it is the raising for the Resurrection, in which the souls are spread. No commentator consulted cites it here, but the Qur'an uses the same verb of the scrolls in 81:10: wa idha s-suhufu nushirat, and when the scrolls are spread open.",
+            "bn": "এরপর কুরতুবী শব্দটিকে নিয়ে যান বিচারের দিনে। তিনি জানান, দাহহাক বলেছেন, নাশিরাত হলো সেই পাতাগুলো, যা বান্দাদের আমলসহ আল্লাহর সামনে মেলে ধরা হবে। দাহহাক ইবন আব্বাস (রাঃ) থেকেও বর্ণনা করেন: উদ্দেশ্য হলো কিতাব আর আদম সন্তানের আমলের যা কিছু মেলে ধরা হয়। রাবী বলেন, এ হলো কিয়ামতের পুনরুত্থান, যেদিন রূহগুলো ছড়িয়ে দেওয়া হবে। এখানে আলোচিত কোনো তাফসীরকার আয়াতটি উল্লেখ করেননি, তবে আমলনামার বেলায় কুরআন একই ক্রিয়া ব্যবহার করেছে ৮১:১০ আয়াতে: ওয়া ইযাস সুহুফু নুশিরাত, আর যখন আমলনামাগুলো খুলে মেলে ধরা হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Abu Salih in Four Places",
+          "bn": "চার জায়গায় আবু সালিহ"
+        },
+        "p": [
+          {
+            "en": "One name turns up on almost every side. Abu Salih, whom at-Tabari's first chain to him calls the companion of al-Kalbi, is reported for the wind through Isma'il as-Suddi, for the rain through an Isma'il whom at-Tabari does not further name, and for the angels who spread the books through as-Suddi again. Ibn Kathir's abridged English adds a fourth: Abu Salih said the 'asifat, the nashirat, the fariqat and the mulqiyat all refer to the angels. It also gives his rain reading, and al-Qurtubi repeats three of the four.",
+            "bn": "একটি নাম প্রায় সব পক্ষেই দেখা যায়। আবু সালিহ, তাবারী তাঁর দিকে যাওয়া প্রথম সনদে যাঁকে বলেন আল-কালবীর সঙ্গী। ইসমাঈল আস-সুদ্দীর মাধ্যমে তাঁর নামে আসে বাতাসের ব্যাখ্যা। ইসমাঈল নামের আরেক বর্ণনাকারীর মাধ্যমে আসে বৃষ্টির ব্যাখ্যা, যাঁর পুরো পরিচয় তাবারী দেননি। আবার সুদ্দীর মাধ্যমেই আসে কিতাব মেলে ধরা ফেরেশতার ব্যাখ্যা। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি পাঠ চতুর্থ একটি যোগ করে: আবু সালিহ বলেছেন, আসিফাত, নাশিরাত, ফারিকাত ও মুলকিয়াত সবই ফেরেশতা। সেখানে তাঁর বৃষ্টির ব্যাখ্যাও আছে। আর কুরতুবী এই চারটির তিনটি উল্লেখ করেন।"
+          },
+          {
+            "en": "At-Tabari's verdict follows his three groups. The most correct view, he says, is that Allah swore by an-nashirati nashra and did not single out one of these to the exclusion of the rest: the wind spreads the clouds, the rain spreads the earth, and the angels spread the books, and there is no evidence that must be accepted that some are meant and not others. So the oath covers everything that spreads. The page on 77:1 shows him keeping that verse wide as well; here the width has three named contents.",
+            "bn": "তিন দলের বর্ণনার পর তাবারী নিজের সিদ্ধান্ত দেন। তাঁর মতে সবচেয়ে সঠিক কথা হলো, আল্লাহ আন নাশিরাতি নাশরার শপথ করেছেন, এর কোনো একটিকে বাকিগুলো বাদ দিয়ে আলাদা করেননি। বাতাস মেঘ ছড়ায়, বৃষ্টি জমিন ছড়ায়, ফেরেশতারা কিতাব মেলে ধরেন। এমন কোনো প্রমাণ নেই, যা মানতে হবে এবং যা বলে এর কয়েকটি উদ্দেশ্য আর বাকিগুলো নয়। তাই যা কিছু ছড়ায়, সবই এ শপথের আওতায়। ৭৭:১ আয়াতের পাতা দেখায়, সেখানেও তিনি আয়াতটিকে প্রশস্ত রেখেছেন। এখানে সেই প্রশস্ততার ভেতরে তিনটি জিনিসের নাম আছে।"
+          },
+          {
+            "en": "Ibn Kathir's abridged English reads at-Tabari a little more narrowly: Ibn Jarir, it says, affirmed that the 'asifat are the wind, but did not affirm whether the nashirat are the angels or the wind. That matches at-Tabari's refusal to choose, though his own text goes further and names the rain as well. Ma'arif al-Qur'an notes that no traceable hadith gives the exact meaning of these five descriptions, and no commentator consulted attaches a hadith to this verse. The reports about the surah's revelation and recitation are on the page for 77:1.",
+            "bn": "ইবন কাসীরের সংক্ষিপ্ত ইংরেজি পাঠ তাবারীকে একটু সরু করে পড়ে। সেখানে বলা হয়, ইবন জারীর আসিফাতকে নিশ্চিতভাবে বাতাস বলেছেন, কিন্তু নাশিরাত ফেরেশতা না বাতাস, সে বিষয়ে কিছু নিশ্চিত করেননি। তাবারী যে বেছে নিতে রাজি হননি, তার সঙ্গে কথাটা মেলে। তবে তাবারীর নিজের লেখা আরও এগিয়ে বৃষ্টির নামও নেয়। মাআরিফুল কুরআন জানায়, এই পাঁচটি বর্ণনার সঠিক অর্থ বলে দেয় এমন কোনো সূত্রযুক্ত হাদীস নেই। আর এখানে আলোচিত কোনো তাফসীরকার এ আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেননি। সূরাটি নাযিল হওয়া ও তিলাওয়াতের বর্ণনাগুলো আছে ৭৭:১ আয়াতের পাতায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Looking Up, Then Inward",
+          "bn": "আকাশ দেখে নিজের দিকে"
+        },
+        "p": [
+          {
+            "en": "Whichever reading a reader follows, the verse shows something moving outward under Allah's command. Ibn Kathir's as the Lord wills is said of the wind; the Muyassar's wherever Allah wills, of the angels driving the clouds. In these readings the sky filling with cloud and the rain greening a field are not accidents of weather but things sent and spread. Anyone who has watched dry ground turn green after rain has watched what al-Qurtubi calls ihya', and 77:7 says the same Lord has promised a greater raising.",
+            "bn": "যে ব্যাখ্যাই কেউ অনুসরণ করুন, আয়াতটি দেখায় আল্লাহর হুকুমে কিছু একটা বাইরের দিকে ছড়িয়ে পড়ছে। ইবন কাসীরের 'রবের ইচ্ছামতো' কথাটা বাতাস সম্পর্কে। মুয়াসসারের 'আল্লাহ যেখানে চান' কথাটা মেঘ হাঁকিয়ে নেওয়া ফেরেশতাদের সম্পর্কে। এসব ব্যাখ্যায় মেঘে আকাশ ভরে যাওয়া বা বৃষ্টিতে মাঠ সবুজ হওয়া আবহাওয়ার আকস্মিক ঘটনা নয়। এগুলো পাঠানো হয়, ছড়িয়ে দেওয়া হয়। বৃষ্টির পর শুকনো মাটিকে সবুজ হতে যিনি দেখেছেন, তিনি দেখেছেন কুরতুবী যাকে ইহইয়া বলেন। আর ৭৭:৭ বলে, সেই একই রব এর চেয়ে বড় এক পুনরুত্থানের প্রতিশ্রুতি দিয়েছেন।"
+          },
+          {
+            "en": "The last readings turn the word towards the reader. If ad-Dahhak's reading is followed, there are scrolls that will one day be spread open with every servant's deeds; if ar-Rabi's, souls will be spread out at the Resurrection. The page on 77:8 begins the description of that Day, and the page on 77:13 calls it the Day of Decision. Between the spreading of clouds and the spreading of scrolls lies a life in which each of us writes what will one day be unrolled. The oath asks us to look up at the sky, then down at our own pages.",
+            "bn": "শেষ ব্যাখ্যাগুলো শব্দটিকে পাঠকের দিকেই ঘুরিয়ে দেয়। দাহহাকের ব্যাখ্যা ধরলে এমন পাতা আছে, যা একদিন প্রত্যেক বান্দার আমলসহ খুলে মেলে ধরা হবে। রাবীর ব্যাখ্যা ধরলে কিয়ামতে রূহগুলো ছড়িয়ে দেওয়া হবে। সেই দিনের বর্ণনা শুরু হয় ৭৭:৮ আয়াতের পাতায়, আর ৭৭:১৩ আয়াতের পাতা তাকে বলে ফয়সালার দিন। মেঘ ছড়ানো আর আমলনামা মেলে ধরার মাঝখানে আছে একটা জীবন। সেখানে আমরা প্রত্যেকে লিখে চলেছি, যা একদিন খুলে দেখানো হবে। শপথটি আমাদের বলে, আকাশের দিকে তাকান, তারপর চোখ ফেরান নিজের পাতার দিকে।"
+          }
+        ]
+      }
+    ]
+  },
   "77:5": {
     "sections": [
       {
