@@ -1963,6 +1963,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "48:27": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Dream Declared True",
+          "bn": "সত্য বলে ঘোষিত স্বপ্ন"
+        },
+        "p": [
+          {
+            "en": "Laqad sadaqa Allahu rasulahu ar-ru'ya bil-haqq: Allah has certainly made true to His Messenger the vision, in truth. Ma'arif al-Qur'an explains sidq as a statement that matches reality, the opposite of kidhb; said of an action, as in 33:23, it means the action is carried through. Here the verb takes two objects, His Messenger and the vision. It adds that an event still to come is told in the past tense because it is certain, and the next phrase, la-tadkhulunna, carries the emphatic form: you will most surely enter.",
+            "bn": "লাকাদ সাদাকাল্লাহু রাসূলাহুর রু'ইয়া বিল-হাক্ক: আল্লাহ তাঁর রাসূলকে দেখানো স্বপ্ন সত্যে পরিণত করেছেন, যথাযথভাবেই। মাআরিফুল কুরআন বলে, সিদক মানে বাস্তবের সঙ্গে মিলে যাওয়া কথা, কিযবের উল্টো। কাজের বেলায় শব্দটি এলে বোঝায় কাজটি পুরো করা, যেমন ৩৩:২৩ আয়াতে। এখানে ক্রিয়াটির দুটি কর্ম: তাঁর রাসূল, আর স্বপ্ন। যা এখনো ঘটেনি, তা অতীতকালে বলা হয়েছে, কারণ তা ঘটবেই। পরের শব্দ লাতাদখুলুন্না-তেও জোরালো রূপ: তোমরা অবশ্যই প্রবেশ করবে।"
+          },
+          {
+            "en": "What had he seen? Qatada, in at-Tabari, says the Messenger of Allah ﷺ saw that he was circling the House with his Companions; in another line from Qatada he was shown in sleep that they would enter the Sacred Mosque safe, heads shaved and hair cut short. Ibn Kathir says he saw that he had entered Makka and circled the House, and told his Companions while still in Madina. As-Sa'di also places the dream in Madina, and al-Baghawi says it came there before he set out for al-Hudaybiya.",
+            "bn": "তিনি কী দেখেছিলেন? তাবারীতে কাতাদার বর্ণনা: রাসূলুল্লাহ ﷺ দেখেছিলেন, তিনি সাহাবিদের নিয়ে বাইতুল্লাহর তাওয়াফ করছেন। কাতাদার আরেক বর্ণনায় আছে, ঘুমের মধ্যে তাঁকে দেখানো হয়েছিল যে তাঁরা নিরাপদে মাসজিদুল হারামে ঢুকছেন, কারও মাথা মুণ্ডানো, কারও চুল ছাঁটা। ইবন কাসীর বলেন, তিনি দেখেছিলেন মক্কায় ঢুকে তাওয়াফ করছেন, আর মদীনায় থাকতেই সাহাবিদের তা জানিয়েছিলেন। সা'দীও স্বপ্নটিকে মদীনায় রাখেন। বাগাভী বলেন, হুদাইবিয়ার পথে বের হওয়ার আগে মদীনাতেই তিনি তা দেখেছিলেন।"
+          },
+          {
+            "en": "Mujahid, in at-Tabari, gives another setting: he was shown at al-Hudaybiya that he would enter Makka with his Companions, their heads shaved. Al-Qurtubi also records, under the words it is reported, that the vision was at al-Hudaybiya. So the place is left on record both ways. On what such a dream is, al-Qurtubi says that the visions of prophets are true, and that a vision is one of the ways revelation comes to prophets. Ma'arif al-Qur'an likewise calls the Prophet's ﷺ vision a kind of revelation.",
+            "bn": "তাবারীতে মুজাহিদ অন্য জায়গার কথা বলেন: হুদাইবিয়াতেই তাঁকে দেখানো হয়েছিল যে তিনি সাহাবিদের নিয়ে মাথা মুণ্ডানো অবস্থায় মক্কায় ঢুকবেন। কুরতুবীও 'বর্ণিত আছে' বলে উল্লেখ করেন যে স্বপ্নটি হুদাইবিয়ায় দেখা। ফলে জায়গা নিয়ে দুটি বর্ণনাই রয়ে গেছে। এমন স্বপ্নের মর্যাদা কী, সে বিষয়ে কুরতুবী বলেন, নবীদের স্বপ্ন সত্য, আর স্বপ্ন নবীদের কাছে ওহী আসার একটি পথ। মাআরিফুল কুরআনও নবী ﷺ-এর এই স্বপ্নকে এক ধরনের ওহী বলেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asking Where the Vision Went",
+          "bn": "স্বপ্নটা তাহলে কোথায় গেল?"
+        },
+        "p": [
+          {
+            "en": "The hope had been high. Al-Baghawi says the Companions were glad at the news and reckoned they would enter Makka that same year; when they turned back without entering, it weighed on them, and this verse came down. Ibn Kathir says a group of them did not doubt that the vision would come true that year, and when the truce was made and they went home, on terms of returning the next year, something stirred in the hearts of some. Al-Qurtubi says the delay grieved them and pressed hard on them.",
+            "bn": "আশাটা ছিল অনেক বড়। বাগাভী বলেন, খবর শুনে সাহাবিরা খুশি হয়েছিলেন, ভেবেছিলেন সে বছরই মক্কায় ঢুকবেন। না ঢুকে ফিরতে হলে ব্যাপারটা তাঁদের মনে ভারী হয়ে বসে, তখনই এ আয়াত নাযিল হয়। ইবন কাসীর বলেন, তাঁদের একদল নিশ্চিত ছিলেন যে স্বপ্ন সে বছরই সত্য হবে। সন্ধি হলো, পরের বছর আসার শর্তে তাঁরা ঘরে ফিরলেন, আর কারও কারও মনে কিছু একটা খচখচ করতে লাগল। কুরতুবী বলেন, দেরিটা তাঁদের ব্যথিত করেছিল, বড় কঠিন ঠেকেছিল।"
+          },
+          {
+            "en": "Who asked where the vision was? The reports differ. Mujahid, in at-Tabari, says his Companions asked it when he sacrificed at al-Hudaybiya: where is the vision of Muhammad ﷺ? Ibn Zayd, in at-Tabari, puts the jibe in the mouths of the hypocrites, who attacked the promise once he halted at al-Hudaybiya and did not enter that year. Al-Qurtubi relays from Qatada that the hypocrites were the ones unsettled. For the Companions it was grief and a question, and the verse answered both.",
+            "bn": "প্রশ্নটা কে তুলেছিল? বর্ণনা এক রকম নয়। তাবারীতে মুজাহিদ বলেন, হুদাইবিয়ায় কুরবানির সময় সাহাবিরাই জিজ্ঞেস করেছিলেন: মুহাম্মাদ ﷺ-এর স্বপ্ন কোথায়? তাবারীতে ইবন যায়দের বর্ণনায় খোঁচাটা মুনাফিকদের মুখে। তিনি হুদাইবিয়ায় থামলেন, সে বছর ঢুকলেন না, অমনি তারা ওয়াদা নিয়ে কটাক্ষ শুরু করল। কুরতুবী কাতাদা থেকে আনেন, অস্থির হয়েছিল মুনাফিকরাই। সাহাবিদের বেলায় ছিল কষ্ট আর একটি প্রশ্ন। আয়াত দুটিরই জবাব দিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Was It Ever Said: This Year?",
+          "bn": "এ বছরই, এমন কথা ছিল কি?"
+        },
+        "p": [
+          {
+            "en": "Al-Bukhari records the exchange within the long report of al-Hudaybiya from al-Miswar ibn Makhrama and Marwan (2731). 'Umar ibn al-Khattab (RA) recalls asking the Prophet ﷺ: \"I said, 'Didn't you tell us that we would go to the Ka`ba and perform Tawaf around it?' He said, 'Yes, but did I tell you that we would visit the Ka`ba this year?' I said, 'No.'\" The Prophet ﷺ then told him that he would indeed come to it and circle it. In the same report 'Umar puts the same question to Abu Bakr (RA) and receives the same answer.",
+            "bn": "বুখারী এই কথোপকথন এনেছেন মিসওয়ার ইবন মাখরামা ও মারওয়ানের সূত্রে হুদাইবিয়ার দীর্ঘ বর্ণনার ভেতরে (২৭৩১)। উমার ইবনুল খাত্তাব (রাঃ) নবী ﷺ-কে করা প্রশ্নের কথা বলেন: \"আমি বললাম, আপনি কি আমাদের বলেননি যে আমরা কাবায় যাব আর তার তাওয়াফ করব? তিনি বললেন, হ্যাঁ, তবে আমি কি তোমাকে বলেছিলাম যে এ বছরই আমরা কাবায় যাব? আমি বললাম, না।\" (আমাদের অনুবাদ) তারপর নবী ﷺ তাঁকে জানালেন, তিনি অবশ্যই সেখানে যাবেন, তাওয়াফও করবেন। একই বর্ণনায় উমার (রাঃ) আবু বকর (রাঃ)-কেও একই প্রশ্ন করেন, আর একই জবাব পান।"
+          },
+          {
+            "en": "Ibn Kathir notes that Abu Bakr answered exactly as the Prophet ﷺ had, and as-Sa'di gives the same question and answer. Al-Qurtubi records, under it is said, that Abu Bakr was the one who said the dream had not been tied to a fixed time. The point is small and decisive: the promise was sure, and the year had been the listeners' own assumption. Ma'arif al-Qur'an makes the same reading, saying the date had not been specified in the dream, and that the Companions, eager, had set out that very year.",
+            "bn": "ইবন কাসীর বলেন, আবু বকর (রাঃ) হুবহু নবী ﷺ-এর মতোই জবাব দিয়েছিলেন। সা'দীও একই প্রশ্ন আর একই উত্তর উল্লেখ করেন। কুরতুবী 'বলা হয়' বলে আনেন, আবু বকর (রাঃ)-ই বলেছিলেন যে স্বপ্নটি কোনো নির্দিষ্ট সময়ের সঙ্গে বাঁধা ছিল না। কথাটা ছোট, কিন্তু মীমাংসার। ওয়াদা ছিল নিশ্চিত, বছরটা ছিল শ্রোতাদের নিজেদের ধরে নেওয়া। মাআরিফুল কুরআনও একই কথা বলে: স্বপ্নে তারিখ বলা ছিল না, সাহাবিরা আগ্রহের টানে সে বছরই রওনা হয়েছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why In Sha' Allah Here?",
+          "bn": "নিশ্চিত ওয়াদায় ইনশাআল্লাহ কেন"
+        },
+        "p": [
+          {
+            "en": "Then comes in sha' Allah, if Allah wills, inside a promise Allah Himself makes. Ibn Kathir says it is there to confirm and stress the news, and is no exception at all. Al-Qurtubi answers those who took it as a sign of doubt: Allah does not doubt, and la-tadkhulunna states a certainty. Abu 'Ubayda read in as idh, since Allah willed; al-Qurtubi finds that far-fetched, because idh speaks of the past and this entry lay ahead. Why the phrase, then? The commentators give several answers.",
+            "bn": "এরপর আসে ইনশাআল্লাহ, যদি আল্লাহ চান। অথচ ওয়াদাটা দিচ্ছেন আল্লাহ নিজেই। ইবন কাসীর বলেন, শব্দটি এসেছে খবরকে পাকা ও জোরালো করতে, এখানে শর্ত বলতে কিছুই নেই। কেউ কেউ একে সন্দেহের ইঙ্গিত ধরেছিল। কুরতুবী তাদের জবাবে বলেন, আল্লাহ সন্দেহ করেন না, আর লাতাদখুলুন্না নিশ্চয়তার ঘোষণা। আবু উবাইদা 'ইন'-কে 'ইয' অর্থে নিয়েছেন, অর্থাৎ যেহেতু আল্লাহ চেয়েছেন। কুরতুবী এ ব্যাখ্যাকে দূরের মনে করেন, কারণ 'ইয' অতীতের জন্য, আর এই প্রবেশ ছিল সামনে। তাহলে শব্দটি কেন? মুফাসসিররা কয়েকটি উত্তর দেন।"
+          },
+          {
+            "en": "Ibn Kaysan, cited by al-Qurtubi and al-Baghawi, says the words retell what was said to the Prophet ﷺ in his dream, or what he told his Companions of it, and that the phrase follows the courtesy Allah taught in 18:23 and 18:24: never say of anything, I will do it tomorrow, without adding, if Allah wills. Al-Qurtubi relays Tha'lab's reading: the exception is made over what is known so that people will make it over what they do not know. Ma'arif al-Qur'an likewise sees here a lesson in the phrase for the Messenger ﷺ and for people.",
+            "bn": "কুরতুবী ও বাগাভী ইবন কাইসানের মত আনেন: স্বপ্নে নবী ﷺ-কে যা বলা হয়েছিল, কিংবা তিনি সাহাবিদের যা শুনিয়েছিলেন, আয়াত সেটাই তুলে ধরছে। আর শব্দটি এসেছে সেই আদব মেনে, যা আল্লাহ ১৮:২৩ ও ১৮:২৪ আয়াতে শিখিয়েছেন: কোনো কাজের ব্যাপারে বলো না যে কাল আমি তা করব, ইনশাআল্লাহ না বলে। কুরতুবী সা'লাবের ব্যাখ্যাও আনেন: যা জানা, তাতেই শর্ত জুড়ে দেওয়া হলো, যাতে মানুষ না-জানা বিষয়ে তা জুড়তে শেখে। মাআরিফুল কুরআনও এখানে রাসূল ﷺ ও মানুষের জন্য এই শব্দের শিক্ষা দেখে।"
+          },
+          {
+            "en": "Al-Husayn ibn al-Fadl, cited by both, points to the year between the vision and its fulfilment, in which some died: you will all enter, if Allah wills. Others, in al-Baghawi, attach the exception to the safety rather than the entering, as in the greeting at a graveyard, which Muslim records from Buraida, a narration not about this verse: \"Peace be upon you, the inhabitants of the city, among the believers, and Muslims, and God willing we shall join you. I beg of Allah peace for us and for you.\" There the condition falls on the joining, not on death.",
+            "bn": "কুরতুবী ও বাগাভী দুজনেই হুসাইন ইবনুল ফাদলের কথা আনেন। স্বপ্ন আর তার বাস্তবায়নের মাঝে ছিল এক বছর, সে বছর কেউ কেউ মারা যান। তাই অর্থ দাঁড়ায়: ইনশাআল্লাহ, তোমরা সবাই প্রবেশ করবে। বাগাভীতে আরেক মত আছে: শর্তটি প্রবেশের উপর নয়, নিরাপত্তার উপর। যেমন কবরস্থানের সালাম, যা মুসলিম বুরাইদা থেকে এনেছেন। বর্ণনাটি এ আয়াত নিয়ে নয়: \"তোমাদের উপর সালাম, হে এই নগরীর মুমিন ও মুসলিম বাসিন্দারা। আল্লাহ চাইলে আমরাও তোমাদের সঙ্গে মিলিত হব। আমাদের ও তোমাদের জন্য আল্লাহর কাছে নিরাপত্তা চাই।\" (আমাদের অনুবাদ) সেখানে শর্তটি মিলিত হওয়ার উপর, মৃত্যুর উপর নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heads Shaved, Hearts Unafraid",
+          "bn": "মুণ্ডিত মাথা, ভয়হীন মন"
+        },
+        "p": [
+          {
+            "en": "Aminin, safe; muhalliqina ru'usakum wa-muqassirin, your heads shaved and hair shortened; la takhafun, not fearing. Ibn Kathir reads the shaving as a state that would come later, since in ihram they were neither shaved nor shortened; afterwards some shaved and some shortened. Safe describes the moment of entering, and not fearing, he says, confirms it: no fear of anyone while they stayed in the town. Al-Qurtubi adds that shaving is better, and women only shorten.",
+            "bn": "আমিনীন: নিরাপদে। মুহাল্লিকীনা রুউসাকুম ওয়া মুকাসসিরীন: কারও মাথা মুণ্ডানো, কারও চুল ছাঁটা। লা তাখাফূন: ভয় না করে। ইবন কাসীর বলেন, মাথা মুণ্ডানো অবস্থাটা পরে আসার কথা, কারণ ইহরামের সময় তাঁরা মাথা মুণ্ডাননি, চুলও ছাঁটেননি। পরে কেউ মুণ্ডিয়েছেন, কেউ ছেঁটেছেন। তাঁর মতে, নিরাপদ শব্দটি প্রবেশের মুহূর্তের কথা। আর ভয় না করে কথাটি তাকে আরও পোক্ত করে: শহরে থাকাকালেও কাউকে ভয় নেই। কুরতুবী যোগ করেন, মুণ্ডানো উত্তম, আর নারীদের জন্য কেবল ছাঁটা।"
+          },
+          {
+            "en": "Ibn Kathir cites the Two Sahihs here. Al-Bukhari's wording (1727), from Ibn 'Umar, names no occasion: Allah's Messenger (ﷺ) said, \"O Allah! Be merciful to those who have their head shaved.\" The people said, \"O Allah's Messenger (ﷺ)! And (invoke Allah for) those who get their hair cut short.\" The Prophet (ﷺ) said, \"O Allah! Be merciful to those who have their head shaved.\" The people said, \"O Allah's Messenger (ﷺ)! And those who get their hair cut short.\" The Prophet (ﷺ) said (the third time), \"And to those who get their hair cut short.\"",
+            "bn": "ইবন কাসীর এখানে একটি বর্ণনা আনেন, যা তাঁর ভাষায় দুই সহীহতে আছে। বুখারীর শব্দে (১৭২৭), আবদুল্লাহ ইবন উমার (রাঃ) থেকে, ঘটনার উপলক্ষ বলা নেই: রাসূলুল্লাহ ﷺ বললেন, \"হে আল্লাহ, মাথা মুণ্ডনকারীদের উপর রহম করুন।\" লোকেরা বলল, \"হে আল্লাহর রাসূল, আর যারা চুল ছাঁটে?\" তিনি বললেন, \"হে আল্লাহ, মাথা মুণ্ডনকারীদের উপর রহম করুন।\" লোকেরা বলল, \"হে আল্লাহর রাসূল, আর যারা চুল ছাঁটে?\" তৃতীয়বারে তিনি বললেন, \"আর চুল ছাঁটাইকারীদের উপরও।\" (আমাদের অনুবাদ)"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Walking In the Following Year",
+          "bn": "পরের বছর, নিরাপদ প্রবেশ"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir dates the fulfilment to the 'Umra of Dhu al-Qa'da in the seventh year. Al-Bukhari's report from Ibn 'Umar (4252) gives the terms behind it: barred from the House, the Prophet ﷺ sacrificed and shaved his head at al-Hudaybiya, and agreed to make the 'Umra the next year, carrying no arms against them but swords and staying only as long as they allowed. The following year he entered Makka as agreed, and when, after three days, they told him to leave, he left.",
+            "bn": "ইবন কাসীর এর পূরণকে রাখেন সপ্তম বছরের যিলকদ মাসের উমরায়। এর পেছনের শর্তগুলো পাওয়া যায় ইবন উমার (রাঃ) থেকে বুখারীর বর্ণনায় (৪২৫২)। বাইতুল্লাহয় যেতে বাধা পেয়ে নবী ﷺ হুদাইবিয়াতেই কুরবানি দিলেন, মাথা মুণ্ডালেন। চুক্তি হলো, পরের বছর উমরা করবেন, তলোয়ার ছাড়া কোনো অস্ত্র আনবেন না, আর তারা যতদিন থাকতে দেয় তার বেশি থাকবেন না। পরের বছর চুক্তি মোতাবেক তিনি মক্কায় ঢুকলেন। তিনটি দিন কাটার পর তারা চলে যেতে বলল, তিনি চলে গেলেন।"
+          },
+          {
+            "en": "That entry was watched. In al-Bukhari (4257), Ibn 'Abbas says that in the year of peace the Prophet ﷺ had his Companions do ramal, the brisk walk, so that the idolaters would see their strength, while they looked on from the hill of Qu'ayqi'an. A year earlier the Muslims had been turned back; now they circled the House under the eyes of those who had barred them, safe, as the verse had said.",
+            "bn": "সেই প্রবেশ সবাই চেয়ে চেয়ে দেখছিল। বুখারীতে (৪২৫৭) ইবন আব্বাস (রাঃ) বলেন, সন্ধির বছর নবী ﷺ সাহাবিদের রামল করালেন, মানে জোর কদমে হাঁটা, যাতে মুশরিকরা তাঁদের শক্তি দেখে। মুশরিকরা তখন কুআইকিআন পাহাড় থেকে তাকিয়ে ছিল। এক বছর আগে মুসলমানদের ফিরিয়ে দেওয়া হয়েছিল। এবার যারা পথ আটকেছিল, তাদের চোখের সামনেই তাঁরা বাইতুল্লাহর তাওয়াফ করলেন, নিরাপদে, যেমন আয়াত বলেছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Knowledge Held Back From You",
+          "bn": "যা তোমরা জানতে না"
+        },
+        "p": [
+          {
+            "en": "Fa-'alima ma lam ta'lamu: so He knew what you did not know. At-Tabari says it was His knowledge of believing men and women in Makka, unknown to the Muslims, whom they would have trampled had they entered that year; for that Allah turned them back. Ibn Zayd, in at-Tabari, says the same, and adds that the delay was so that Allah might admit to His mercy whom He wills. Al-Baghawi says the good lay in the truce and the delay, and ties it to 48:25, the verse on those hidden believers.",
+            "bn": "ফা'আলিমা মা লাম তা'লামূ: তিনি জানতেন যা তোমরা জানতে না। তাবারী বলেন, এ হলো মক্কার সেই মুমিন নারী-পুরুষদের কথা, যাদের মুসলমানরা চিনত না। সে বছর ঢুকলে না জেনে তাদের পিষে ফেলত। এজন্যই আল্লাহ তাঁদের ফিরিয়ে দিলেন। তাবারীতে ইবন যায়দও একই কথা বলেন, সঙ্গে যোগ করেন, দেরিটা হয়েছিল যাতে আল্লাহ যাকে চান নিজের রহমতে দাখিল করেন। বাগাভী বলেন, কল্যাণ ছিল সন্ধিতে আর দেরিতে, এবং তিনি একে জুড়ে দেন ৪৮:২৫ আয়াতের সঙ্গে, যেখানে সেই গোপন মুমিনদের কথা।"
+          },
+          {
+            "en": "Al-Qurtubi's first reading is wider: Allah knew the good in delaying the entry. Back from al-Hudaybiya, the Prophet ﷺ went on to Khaybar and took it, returned with its wealth and many times the strength of that year, and then came to Makka far better equipped. Ma'arif al-Qur'an makes the same case: Khaybar had to come first, so the 'Umra could be made in peace. Al-Qurtubi also relays al-Kalbi: He knew the entry would come after a year.",
+            "bn": "কুরতুবীর প্রথম ব্যাখ্যা আরও বিস্তৃত: প্রবেশ পিছিয়ে দেওয়ার মধ্যে কী কল্যাণ, আল্লাহ তা জানতেন। হুদাইবিয়া থেকে ফিরে নবী ﷺ খাইবারে গেলেন, তা জয় করলেন। খাইবারের সম্পদ নিয়ে ফিরলেন, সে বছরের চেয়ে কয়েক গুণ বেশি শক্তি আর সরঞ্জাম নিয়ে। তারপর আরও প্রস্তুত হয়ে মক্কার দিকে এলেন। মাআরিফুল কুরআনও একই কথা বলে: আগে খাইবার হওয়া দরকার ছিল, যাতে উমরা হয় শান্তিতে। কুরতুবী কালবীর কথাও আনেন: তিনি জানতেন, প্রবেশ হবে এক বছর পরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Near Conquest?",
+          "bn": "কোন নিকট বিজয়?"
+        },
+        "p": [
+          {
+            "en": "Fa-ja'ala min duni dhalika fathan qariba: and He placed before that a near conquest. At-Tabari records a disagreement. Some said it was the truce with the idolaters of Quraysh; he lists Mujahid, az-Zuhri and Ibn Ishaq here. Al-Qurtubi gives this view to Mujahid and most commentators, al-Baghawi to most, and Ibn Kathir names the truce alone. Others said Khaybar: Ibn Zayd in at-Tabari, joined by ad-Dahhak in al-Qurtubi. Al-Qurtubi also records, under it is said, the conquest of Makka. Ma'arif al-Qur'an gives Khaybar first and the truce as a second view.",
+            "bn": "ফাজা'আলা মিন দূনি যালিকা ফাতহান কারীবা: আর এর আগে তিনি রাখলেন এক নিকট বিজয়। তাবারী মতভেদটা তুলে ধরেন। একদলের মতে এটি কুরাইশের মুশরিকদের সঙ্গে হওয়া সন্ধি। এ দলে তিনি মুজাহিদ, যুহরী ও ইবন ইসহাককে রাখেন। কুরতুবী এ মত দেন মুজাহিদ ও অধিকাংশ মুফাসসিরের নামে, বাগাভী অধিকাংশের নামে, আর ইবন কাসীর শুধু সন্ধির কথাই বলেন। আরেক দলের মতে খাইবার: তাবারীতে ইবন যায়দ, কুরতুবীতে তাঁর সঙ্গে দাহহাক। কুরতুবী 'বলা হয়' বলে মক্কা বিজয়ের কথাও আনেন। মাআরিফুল কুরআন আগে খাইবার বলে, সন্ধিকে রাখে দ্বিতীয় মত হিসেবে।"
+          },
+          {
+            "en": "At-Tabari's own judgement declines to choose. Allah told of a near conquest before the entry and the fulfilment of the vision; the truce and Khaybar both came before it; and He did not single out one conquest but spoke generally. So, he says, the words should stay as general as Allah made them: before the vision came true, Allah gave them the truce of al-Hudaybiya and the conquest of Khaybar. Al-Muyassar names the same pair.",
+            "bn": "তাবারী নিজে কোনো একটি বেছে নেন না। আল্লাহ জানিয়েছেন, প্রবেশ আর স্বপ্ন সত্য হওয়ার আগে এক নিকট বিজয় দিয়েছেন। সন্ধি আর খাইবার, দুটিই তার আগে এসেছিল। আল্লাহ কোনো একটিকে আলাদা করে বলেননি, কথাটা সাধারণ রেখেছেন। তাই তাবারীর মতে, অর্থটাও তেমনই সাধারণ থাকা উচিত: স্বপ্ন সত্য হওয়ার আগে আল্লাহ তাঁদের দিলেন হুদাইবিয়ার সন্ধি আর খাইবার বিজয়। মুয়াসসারও এই দুটির নাম নেয়।"
+          },
+          {
+            "en": "Az-Zuhri, in at-Tabari, explains why a truce could be counted a conquest: no conquest in Islam was greater. Fighting had happened only where people clashed; once the truce laid war down, people felt safe with one another, met and talked, and no one of sense was spoken to about Islam without entering it. In those two years, he says, as many entered Islam as had been in it before, and more. Al-Qurtubi carries the same words and then the count: 1,400 at al-Hudaybiya in the sixth year, ten thousand in the eighth. Ma'arif al-Qur'an, citing al-Qurtubi, gives 1,500 and about 10,000.",
+            "bn": "যুহরী তাবারীতে ব্যাখ্যা করেন, একটা সন্ধি কেন বিজয় বলে গণ্য হতে পারে: ইসলামে এর চেয়ে বড় বিজয় আর হয়নি। আগে লড়াই হতো যেখানে মানুষ মুখোমুখি হতো। সন্ধি যুদ্ধ থামিয়ে দিল, মানুষ একে অপরের কাছে নিরাপদ হলো, দেখা হলো, কথা হলো। বুদ্ধিমান যার সঙ্গেই ইসলাম নিয়ে কথা হলো, সে-ই তাতে ঢুকে পড়ল। তাঁর ভাষায়, ওই দুই বছরে যত মানুষ ইসলামে এল, তা আগের সব মিলিয়ে যত ছিল তার সমান, বরং বেশি। কুরতুবী একই কথা এনে হিসাব জুড়ে দেন: ষষ্ঠ বছরে হুদাইবিয়ায় ছিলেন ১,৪০০ জন, অষ্টম বছরে দশ হাজার। মাআরিফুল কুরআন কুরতুবীর বরাতে দেয় ১,৫০০ আর প্রায় ১০,০০০।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Date Was Never Given",
+          "bn": "তারিখ তো দেওয়া হয়নি"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di closes on the reason for all this: the episode had unsettled some believers' hearts and its wisdom was hidden from them, so Allah made its wisdom and benefit plain, as with all His rulings, which are guidance and mercy. The verse describes the Quraysh who barred the way that year and the hypocrites who mocked the promise; it licenses nothing against any living person or community. What it leaves is harder: to trust a promise of Allah when the date was only our guess, and to say in sha' Allah of tomorrow. Its sequel, 48:28, names the purpose.",
+            "bn": "সা'দী শেষ করেন এর কারণ দিয়ে: ঘটনাটি কিছু মুমিনের মন অস্থির করেছিল, এর হিকমত তাঁদের কাছে লুকানো ছিল। তাই আল্লাহ তার হিকমত ও উপকার খুলে বললেন, যেমন তাঁর সব বিধানই হিদায়াত আর রহমত। আয়াতটি বর্ণনা করে সে বছর পথ আটকানো কুরাইশ আর ওয়াদা নিয়ে ঠাট্টা করা মুনাফিকদের কথা। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। এর শিক্ষা বরং কঠিনতর: আল্লাহর ওয়াদায় ভরসা রাখা, যখন তারিখটা ছিল আমাদেরই অনুমান, আর আগামীকালের কথায় ইনশাআল্লাহ বলা। পরের আয়াত, ৪৮:২৮, এর উদ্দেশ্যের কথা বলে।"
+          }
+        ]
+      }
+    ]
+  },
   "48:29": {
     "sections": [
       {

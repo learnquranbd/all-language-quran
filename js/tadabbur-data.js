@@ -54429,6 +54429,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Put the guidance you have been given before your own wishes, and count the love of faith in your heart as Allah's gift to guard and to pray to keep.",
     "lessonBn": "নিজের ইচ্ছার আগে যে হিদায়াত পেয়েছেন তাকে রাখুন, আর অন্তরে ঈমানের ভালোবাসাকে আল্লাহর দান মনে করে আগলে রাখুন ও তা টিকে থাকার জন্য দোয়া করুন।"
+  },
+  "48:27": {
+    "reflectionEn": "They set out because of a dream their Prophet ﷺ had told them: they would enter the Sacred Mosque and circle the House. They got as far as al-Hudaybiya, sacrificed and shaved there, and turned for home. Some asked where the vision was. The answer came back as a question: was it ever said that it would be this year? The promise was true; only the date had been their own. A year later they walked in, safe, heads shaved and hair cut short, fearing no one. Between the two journeys came a truce they had taken for a loss, and a conquest they had not foreseen. So I ask what I have called a broken promise that was only a promise without a date.",
+    "reflectionBn": "নবী ﷺ একটি স্বপ্নের কথা শুনিয়েছিলেন: তাঁরা মাসজিদুল হারামে ঢুকবেন, বাইতুল্লাহর তাওয়াফ করবেন। সেই ভরসায় সবাই রওনা হলেন। পৌঁছাতে পারলেন হুদাইবিয়া পর্যন্ত। সেখানেই কুরবানি দিলেন, মাথা মুণ্ডালেন, তারপর ফিরতি পথ ধরলেন। কেউ কেউ জিজ্ঞেস করলেন, তাহলে স্বপ্নটার কী হলো? জবাব এল পাল্টা প্রশ্নে: এ বছরই হবে, এমন কথা কি বলা হয়েছিল? ওয়াদা সত্যই ছিল। তারিখটা ছিল তাঁদের নিজেদের ধরে নেওয়া। এক বছর পর তাঁরা ঢুকলেন নিরাপদে, কারও মাথা মুণ্ডানো, কারও চুল ছাঁটা, মনে কোনো ভয় নেই। দুই সফরের মাঝখানে এল এক সন্ধি, যাকে তাঁরা হার ভেবেছিলেন, আর এল এমন এক বিজয়, যা কেউ আগে দেখেননি। তাই নিজেকে জিজ্ঞেস করি: কোন ওয়াদাকে আমি ভাঙা ভেবে বসে আছি, যা আসলে শুধু তারিখ ছাড়া এক ওয়াদা?",
+    "pointsEn": [
+      "Which promise of Allah have I quietly given a date that He never gave it?",
+      "When a plan I was sure of fell through, did I come with a question, or with an accusation?",
+      "When I say 'in sha' Allah', am I truly handing tomorrow to Him, or just leaving myself a way out?",
+      "What did I once count as a loss that later opened a door I could never have opened myself?",
+      "When someone near me is shaken by a delay, can I steady them without mocking their question?"
+    ],
+    "pointsBn": [
+      "আল্লাহর কোন ওয়াদার গায়ে আমি মনে মনে এমন তারিখ বসিয়ে দিয়েছি, যা তিনি কখনো দেননি?",
+      "যে পরিকল্পনা নিয়ে আমি নিশ্চিত ছিলাম, তা ভেস্তে গেলে আমি কি প্রশ্ন নিয়ে গিয়েছি, নাকি অভিযোগ নিয়ে?",
+      "ইনশাআল্লাহ বলার সময় আমি কি সত্যিই আগামীকালটা তাঁর হাতে সঁপে দিই, নাকি নিজের জন্য একটা ফাঁক রেখে দিই?",
+      "কোন জিনিসকে একসময় ক্ষতি ভেবেছিলাম, যা পরে এমন দরজা খুলে দিয়েছে, যা আমি নিজে কখনো খুলতে পারতাম না?",
+      "কাছের কেউ দেরি দেখে অস্থির হয়ে পড়লে আমি কি তার প্রশ্নকে তুচ্ছ না করে তাকে স্থির করতে পারি?"
+    ],
+    "lessonEn": "Allah's promise is true even when its time is not yours to set: wait for it with trust, say in sha' Allah, and look for the good He may be keeping in a delay.",
+    "lessonBn": "আল্লাহর ওয়াদা সত্য, যদিও তার সময় ঠিক করার ভার আপনার নয়। ভরসা রেখে অপেক্ষা করুন, ইনশাআল্লাহ বলুন, আর দেরির ভেতরে তিনি যে কল্যাণ রেখে দিতে পারেন, তা খুঁজে দেখুন।"
   }
 };
 
