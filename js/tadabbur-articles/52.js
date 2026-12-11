@@ -1331,6 +1331,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "52:18": {
+    "sections": [
+      {
+        "h": {
+          "en": "Eight Words That Finish a Sentence",
+          "bn": "আট শব্দে বাক্যের সমাপ্তি"
+        },
+        "p": [
+          {
+            "en": "Fakihina bima atahum rabbuhum wa-waqahum rabbuhum 'adhaba l-jahim: delighting in what their Lord has given them, and their Lord guarded them from the punishment of the Blaze. In Arabic it is eight words, and it does not start a new sentence. 52:17 has just said that the muttaqin, the mindful, are in gardens and bliss; this verse says how they are there. Fakihin describes their state, and the rest of the line names two things their Lord did for them: a giving and a guarding.",
+            "bn": "ফাকিহীনা বিমা আতাহুম রাব্বুহুম ওয়া ওয়াকাহুম রাব্বুহুম আযাবাল জাহীম: তাদের রব তাদের যা দিয়েছেন তাতে তারা আনন্দিত, আর তাদের রব তাদের জাহান্নামের আযাব থেকে রক্ষা করেছেন। আরবিতে মোট আটটি শব্দ, আর এখানে নতুন কোনো বাক্য শুরু হচ্ছে না। ৫২:১৭ এইমাত্র বলেছে, মুত্তাকীরা থাকবে জান্নাতে আর নিয়ামতের মাঝে। এ আয়াত জানায়, সেখানে তারা কেমন অবস্থায় থাকবে। ফাকিহীন শব্দটি তাদের হাল বোঝায়। বাকি অংশে আছে তাদের রবের দুটি কাজের কথা, একটি দেওয়া, অন্যটি রক্ষা করা।"
+          },
+          {
+            "en": "The page on 52:17 has already covered the kinds of gifts, the rescue as a bounty in its own right, and rabbuhum said twice, so they are not repeated here. This page starts instead from the first word, which the commentators consulted here do not read alike. Some hear in fakihin a people rich in fruit; others hear a people pleased, glad and at ease. Both sides are reported below with their names, and neither is settled.",
+            "bn": "কোন কোন নিয়ামতের কথা আছে, উদ্ধার পাওয়াটা কীভাবে নিজেই এক নিয়ামত, আর রাব্বুহুম শব্দটি কেন দুবার এল, এসব ৫২:১৭-এর লেখায় আলোচনা হয়ে গেছে। এখানে সেগুলো আর ফিরিয়ে আনা হবে না। এই লেখা শুরু হচ্ছে প্রথম শব্দটি থেকে, যার অর্থ নিয়ে এখানে পড়া তাফসীরকারেরা একমত নন। কারও কাছে ফাকিহীন মানে ফলের প্রাচুর্যে থাকা মানুষ। কারও কাছে মানে খুশি, তৃপ্ত, নিশ্চিন্ত মানুষ। নিচে দুই পক্ষের কথাই তাঁদের নামসহ আসবে, কোনোটির পক্ষে রায় দেওয়া হবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Well Supplied, Like Tamir",
+          "bn": "তামির শব্দের মতো সচ্ছল"
+        },
+        "p": [
+          {
+            "en": "At-Tabari reads fakihin as a description of what they have: 'indahum fakiha kathira, with them is fruit in plenty. He explains the form from ordinary Arabic speech. A man who has a great many dates is called tamir, and one who has plenty of milk is called labin. Neither word says that he grows, sells or eats them, only that he is well supplied. On this reading fakih belongs to the same pattern: a person possessed of fakiha, fruit, and possessed of a great deal of it.",
+            "bn": "তাবারীর কাছে ফাকিহীন শব্দটি জানায় তাদের কাছে কী আছে: ইনদাহুম ফাকিহাতুন কাসীরা, তাদের কাছে আছে প্রচুর ফল। শব্দের এই গঠন তিনি বোঝান আরবদের সাধারণ কথাবার্তা থেকে। যার কাছে অনেক খেজুর, আরবরা তাকে বলে তামির। যার কাছে অনেক দুধ, তাকে বলে লাবিন। এ দুই শব্দে বোঝায় না যে সে খেজুর ফলায়, বেচে বা খায়। বোঝায় শুধু এটুকু যে তার ভাণ্ডার ভরা। এই পাঠে ফাকিহও একই ছাঁচের শব্দ: যার কাছে ফাকিহা, অর্থাৎ ফল আছে, আর আছে প্রচুর পরিমাণে।"
+          },
+          {
+            "en": "He supports it with a line by the poet al-Hutay'ah: a-gharartani wa-za'amta annaka labinun fi s-sayfi tamir, you deceived me, and claimed that you were well stocked with milk, and in the summer with dates (our rendering). The line is there for its two words, labin and tamir, which name a man by what he has in abundance. At-Tabari then reads the rest of the clause the same way: they have plentiful fruit bi-i'ta'i llahi iyyahum dhalika, because Allah gave it to them.",
+            "bn": "নিজের কথার পক্ষে তিনি কবি হুতাইআর একটি পঙ্‌ক্তি আনেন: আগারারতানী ওয়া যাআমতা আন্নাকা লাবিনুন ফিস সাইফি তামির। তুমি আমাকে ধোঁকা দিয়েছ, বলেছিলে তোমার কাছে দুধের অভাব নেই, আর গ্রীষ্মে খেজুরেরও অভাব নেই (আমাদের অনুবাদ)। পঙ্‌ক্তিটি আনা হয়েছে লাবিন আর তামির শব্দ দুটির জন্য। দুটিই মানুষকে চেনায় তার কাছে যা প্রচুর আছে তা দিয়ে। এরপর তাবারী আয়াতের বাকি অংশও একইভাবে পড়েন: তাদের কাছে প্রচুর ফল আছে, কারণ আল্লাহ তাদের তা দিয়েছেন।"
+          },
+          {
+            "en": "Al-Qurtubi opens his note with the same sense: dhawi fakiha kathira, possessed of plentiful fruit. One says rajulun fakih, he explains, meaning a man who has fruit, just as one says labin and tamir. He quotes the same line of poetry, without naming its poet. The passage itself speaks of fakiha later, in 52:22: and We supplied them with fruit and meat. Neither commentator links the two in his note on this verse, so that is left as a point to notice.",
+            "bn": "কুরতুবীও তাঁর আলোচনা শুরু করেন একই অর্থে: যাওয়ী ফাকিহাতিন কাসীরা, প্রচুর ফলের অধিকারী। তিনি বলেন, আরবরা বলে রাজুলুন ফাকিহ, অর্থাৎ যার কাছে ফল আছে, যেমন বলে লাবিন আর তামির। একই কবিতার পঙ্‌ক্তি তিনিও উদ্ধৃত করেন, তবে কবির নাম বলেন না। পরে ৫২:২২-এ এই আয়াতগুচ্ছেই ফাকিহা শব্দটি এসেছে: আর আমি তাদের দেব ফলমূল আর গোশত। তবে এ আয়াতের আলোচনায় দুই তাফসীরকারের কেউই দুটিকে মেলাননি। তাই কথাটি শুধু লক্ষ করার মতো একটি বিষয় হিসেবেই রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pleased With What Came",
+          "bn": "যা এল তাতেই খুশি"
+        },
+        "p": [
+          {
+            "en": "The other side reads the word as a state of the heart. Al-Baghawi's whole note on fakihin is three words: mu'jabina bi-dhalika na'imin, pleased with it, living in ease. As-Sa'di says much the same at greater length: mu'jabina bihi, mutamatti'ina 'ala wajhi l-farahi wa-s-surur, pleased with it, enjoying it in the manner of joy and gladness, with what Allah gave them of a bliss that cannot be described. On this side, fakihin is not mainly about what they hold, but about how they feel holding it.",
+            "bn": "অন্য পক্ষ শব্দটিকে পড়েন অন্তরের এক অবস্থা হিসেবে। ফাকিহীন নিয়ে বাগাভীর পুরো আলোচনা মাত্র তিনটি শব্দের: মু'জাবীনা বিযালিকা নাইমীন, তাতে তারা খুশি, স্বচ্ছন্দে আছে। সা'দী প্রায় একই কথা বলেন একটু বিস্তারে: মু'জাবীনা বিহী, মুতামাত্তিঈনা আলা ওয়াজহিল ফারাহি ওয়াস সুরূর। অর্থাৎ আল্লাহ তাদের যে নিয়ামত দিয়েছেন, যার বর্ণনা দেওয়া সম্ভব নয়, তাতে তারা মুগ্ধ, আর আনন্দ ও খুশির সঙ্গে তা উপভোগ করছে। এই পক্ষের কাছে ফাকিহীন শব্দটি মূলত তাদের হাতে কী আছে তা বলে না। বলে, তা হাতে পেয়ে তাদের মনের অবস্থা কেমন।"
+          },
+          {
+            "en": "Ibn Kathir stands on this side too. His gloss is yatafakkahuna bima atahumu llahu mina n-na'im, they take their delight in what Allah has given them of bliss, and the Muyassar uses the same verb. Fruit may well be among those gifts, but the word itself, on their reading, names the gladness with which gifts are received. No text fetched here argues against the other side: at-Tabari never mentions delight, and al-Baghawi and as-Sa'di never mention fruit. Both readings stand.",
+            "bn": "ইবন কাসীরও এই পক্ষে। তাঁর ব্যাখ্যা: ইয়াতাফাক্কাহূনা বিমা আতাহুমুল্লাহু মিনান নাঈম, আল্লাহ তাদের যে নিয়ামত দিয়েছেন তাতে তারা আনন্দ উপভোগ করে। মুয়াসসারও একই ক্রিয়া ব্যবহার করেছে। সেই দানের মধ্যে ফলও থাকতে পারে। কিন্তু তাঁদের পাঠে শব্দটি নিজে বোঝায় সেই খুশি, যা নিয়ে দান গ্রহণ করা হয়। এখানে পড়া কোনো লেখাই অন্য পক্ষের বিরুদ্ধে যুক্তি দেয় না। তাবারী আনন্দের কথা না তুলেই নিজের অর্থ বলেন। বাগাভী আর সা'দীও ফলের কথা না তুলে নিজেদের অর্থ বলেন। তাই এ লেখা দুটিকেই পাশাপাশি রেখে দিচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Reading Without the Alif",
+          "bn": "আলিফ ছাড়া এক কিরাআত"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records a second reading of the word. Al-Hasan and others read fakihīn, without the alif that lengthens the first syllable of fākihīn. Its meaning, he says in the view of Ibn 'Abbas (RA) and others, is mu'jabina na'imin, pleased and at ease. He then explains the form from usage: fakiha r-rajul, with a kasra, so he is fakih, when he is good-humoured and given to joking. He adds: wa-l-fakihu aydan al-ashiru l-batir, fakih also means the arrogant and insolent, and sends the reader to his note on Surat ad-Dukhan.",
+            "bn": "কুরতুবী শব্দটির আরেকটি কিরাআত উল্লেখ করেন। হাসান ও আরও কয়েকজন পড়েছেন ফকিহীন, অর্থাৎ ফাকিহীন-এর প্রথম অক্ষরের পরের আলিফটি ছাড়া। তিনি জানান, ইবন আব্বাস (রাঃ) ও অন্যদের মতে এর অর্থ মু'জাবীনা নাইমীন, খুশি ও স্বচ্ছন্দ। এরপর তিনি ভাষার ব্যবহার থেকে রূপটি বোঝান। ফাকিহার রাজুলু, কাফে যের দিয়ে, তখন সে ফাকিহ, যখন সে হাসিখুশি আর রসিক মেজাজের। সঙ্গে শব্দটি সম্পর্কে একটি সতর্কতাও জুড়ে দেন: ফাকিহ মানে অহংকারী আর উদ্ধতও হতে পারে। এ নিয়ে বিস্তারিত জানতে তিনি পাঠককে পাঠান সূরা দুখানে তাঁর আলোচনার দিকে।"
+          },
+          {
+            "en": "That note sits on 44:27, which describes Pharaoh's people and wa-na'matin kanu fiha fakihin, the comfort they used to delight in. There al-Qurtubi names readers of the shorter form, among them Abu Raja', al-Hasan, al-A'raj, Abu Ja'far and Shayba, and glosses it ashirina batirin, arrogant and insolent, giving al-Jawhari's definition of fakih. The longer fākihīn he glosses na'imin, at ease. Al-Qushayri, quoted there, has lahina mazihin, amused and jesting. Ath-Tha'labi, also quoted, treats the two forms as two dialectal variants, like ḥādhir and ḥadhir.",
+            "bn": "সেই আলোচনা ৪৪:২৭ আয়াতের উপর। আয়াতটি ফিরআউনের জাতির কথা বলে: ওয়া নাআমাতিন কানূ ফীহা ফাকিহীন, আর সেই বিলাস, যাতে তারা মেতে থাকত। সেখানে কুরতুবী সংক্ষিপ্ত রূপটির কয়েকজন কারীর নাম বলেন, তাঁদের মধ্যে আবু রাজা, হাসান, আরাজ, আবু জা'ফর ও শাইবা। এর অর্থ করেন আশিরীনা বাতিরীন, অহংকারী ও উদ্ধত, আর ফাকিহ শব্দের সংজ্ঞা আনেন জাওহারী থেকে। লম্বা রূপ ফাকিহীনের অর্থ করেন নাইমীন, স্বচ্ছন্দ। একই জায়গায় উদ্ধৃত কুশাইরীর ব্যাখ্যা লাহীনা মাযিহীন, খেলায় মত্ত, ঠাট্টায় মশগুল। সা'লাবীও সেখানে উদ্ধৃত। তাঁর মতে দুটি রূপ একই শব্দের দুই আঞ্চলিক উচ্চারণ, যেমন হা-যির আর হাযির।"
+          },
+          {
+            "en": "That note belongs to 44:27, not to this verse. It adds one more sense, introduced with qila, it is said: the fakih is the one who enjoys every kind of pleasure, as an eater enjoys every kind of fruit. And it defines fakiha itself as what is over and above the food a person cannot do without. On that definition fruit already means more than enough, and the two senses of fakihin, plenty and pleasure, sit closer together than they first seemed.",
+            "bn": "এই আলোচনা ৪৪:২৭-এর, এ আয়াতের নয়। সেখানে আরও একটি অর্থ আছে, যা তিনি আনেন কীলা, অর্থাৎ 'বলা হয়' কথাটি দিয়ে: ফাকিহ সেই ব্যক্তি, যে সব রকমের আনন্দ উপভোগ করে, যেমন খাদ্যরসিক নানা রকম ফলের স্বাদ নেয়। সেখানে ফাকিহা শব্দেরও সংজ্ঞা আছে: যে খাবার ছাড়া মানুষের চলে না, তার অতিরিক্ত যা কিছু। এই সংজ্ঞায় ফল মানেই প্রয়োজনের চেয়ে বেশি পাওয়া। তাহলে ফাকিহীনের দুই অর্থ, প্রাচুর্য আর আনন্দ, প্রথমে যতটা দূরের মনে হয়েছিল, আসলে ততটা দূরের নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Delight That Forgets Its Source",
+          "bn": "উৎস ভুলে যাওয়া আনন্দ"
+        },
+        "p": [
+          {
+            "en": "The word is not kept for the Garden alone. In 36:55 the people of the Garden are, that Day, in an occupation, fakihun. In 44:25 to 44:27 Pharaoh's people leave behind gardens, springs, crops, fine places, and the comfort they used to be fakihin in. And in 83:29 to 83:31 those who used to laugh at the believers, winking as they passed them, returned to their own families fakihin, in the shorter form as the text printed in this app spells it.",
+            "bn": "শব্দটি শুধু জান্নাতের জন্য রাখা নয়। ৩৬:৫৫ আয়াতে জান্নাতবাসীরা সেদিন এক ব্যস্ততায় মশগুল, ফাকিহূন। ৪৪:২৫ থেকে ৪৪:২৭ আয়াতে ফিরআউনের জাতি পেছনে ফেলে যায় বাগান, ঝরনা, শস্যক্ষেত, অভিজাত স্থান, আর সেই বিলাস যাতে তারা ফাকিহীন হয়ে থাকত। আর ৮৩:২৯ থেকে ৮৩:৩১ আয়াতে যারা মুমিনদের নিয়ে হাসত, পাশ দিয়ে যাওয়ার সময় চোখ টিপত, তারা নিজেদের লোকজনের কাছে ফিরত ফকিহীন হয়ে। এই অ্যাপে ছাপা পাঠে সেখানে শব্দটি সংক্ষিপ্ত রূপেই লেখা।"
+          },
+          {
+            "en": "Set side by side, the scenes differ in what the delight is attached to. In 44:27 it was a comfort that was taken away and handed to others in 44:28. In 83:31 it was a joke made at other people's expense. Al-Qurtubi's note records that fakih can mean arrogant and insolent. In 52:18 the same word is followed at once by bima atahum rabbuhum, in what their Lord has given them. The contrast is this article's, drawn from the verses; no commentator consulted makes it here.",
+            "bn": "তিনটি দৃশ্য পাশাপাশি রাখলে দেখা যায়, পার্থক্যটা হলো আনন্দ কিসের সঙ্গে বাঁধা। ৪৪:২৭-এ আনন্দ ছিল এমন এক বিলাসে, যা কেড়ে নেওয়া হলো, আর ৪৪:২৮ অনুযায়ী অন্যদের হাতে তুলে দেওয়া হলো। ৮৩:৩১-এ আনন্দ ছিল অন্যকে নিয়ে ঠাট্টায়। কুরতুবীর আলোচনায় আছে, ফাকিহ মানে অহংকারী ও উদ্ধতও হতে পারে। আর ৫২:১৮-এ একই শব্দের ঠিক পরেই আসে বিমা আতাহুম রাব্বুহুম, তাদের রব তাদের যা দিয়েছেন তাতে। এই তুলনাটি এ লেখার নিজের পর্যবেক্ষণ, আয়াতগুলো থেকেই নেওয়া। এখানে পড়া কোনো তাফসীরকার এ আয়াতে তা বলেননি।"
+          },
+          {
+            "en": "One caution belongs here. 44:27 and 83:31 describe Pharaoh's people and the mockers of the believers, and they describe only what the text describes. They license nothing against any living person or community, and they are not a tool for labelling someone else's laughter as the wrong kind. They are set beside 52:18 so that a reader can look at his own delight, ask what it is attached to, and notice whether the Giver is anywhere in the picture.",
+            "bn": "এখানে একটি সতর্কতা জরুরি। ৪৪:২৭ ও ৮৩:৩১ আয়াত ফিরআউনের জাতি আর মুমিনদের ঠাট্টাকারীদের কথা বলে, আর আয়াতে যা বলা আছে কেবল সেটুকুই বলে। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এগুলো কোনো কিছুর অনুমতি দেয় না। অন্যের হাসিকে ভুল ধরনের হাসি বলে দাগিয়ে দেওয়ার হাতিয়ারও এগুলো নয়। ৫২:১৮-এর পাশে এগুলো রাখা হলো, যাতে পাঠক নিজের আনন্দের দিকে তাকান। সে আনন্দ কিসের সঙ্গে বাঁধা, আর তার ছবিতে দাতার কোনো জায়গা আছে কি না, তা যেন নিজেই দেখে নেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Those Who Guarded, Now Guarded",
+          "bn": "যারা বেঁচে চলত, তারা রক্ষিত"
+        },
+        "p": [
+          {
+            "en": "The second half of the verse turns from what they received to what they were spared. At-Tabari explains it as a lifting: rafa'a 'anhum rabbuhum 'iqabahu lladhi 'adhdhaba bihi ahla l-jahim, their Lord lifted from them His penalty, with which He punished the people of the Blaze. The Muyassar says Allah rescued them from the punishment of the Fire. Ibn Kathir's point, traced on the 52:17 page, is that this rescue is a blessing standing on its own, apart from entry to the Garden.",
+            "bn": "আয়াতের দ্বিতীয় অংশ তারা কী পেল তা থেকে সরে যায় তারা কী থেকে বাঁচল সেদিকে। তাবারী এর ব্যাখ্যা দেন সরিয়ে নেওয়া হিসেবে: রাফাআ আনহুম রাব্বুহুম ইকাবাহুল্লাযী আযযাবা বিহী আহলাল জাহীম। তাদের রব তাদের উপর থেকে তাঁর সেই শাস্তি তুলে নিলেন, যা দিয়ে তিনি জাহান্নামবাসীদের শাস্তি দিয়েছেন। মুয়াসসার বলে, আল্লাহ তাদের আগুনের আযাব থেকে উদ্ধার করেছেন। ইবন কাসীরের কথাটি ৫২:১৭-এর লেখায় আলোচনা হয়েছে: জান্নাতে প্রবেশ ছাড়াও এই উদ্ধার নিজেই আলাদা এক নিয়ামত।"
+          },
+          {
+            "en": "The verb carries a link that sits in the words themselves. Waqahum, He guarded them, is from the root w-q-y, and so is muttaqin, the word 52:17 used for these same people: those who take guard. People described a verse earlier as guarding themselves are now described as guarded by their Lord, and the guarding is credited to Him, not to them. No commentator consulted draws this link here; the shared root shows it.",
+            "bn": "ক্রিয়াটির মধ্যে একটি যোগসূত্র আছে, যা শব্দগুলোর ভেতরেই লুকিয়ে। ওয়াকাহুম, তিনি তাদের রক্ষা করলেন, এসেছে ওয়াও-কাফ-ইয়া (و ق ي) ধাতু থেকে। মুত্তাকীন শব্দও এসেছে একই ধাতু থেকে। ৫২:১৭ এই মানুষদের এ নামেই ডেকেছে: যারা নিজেদের বাঁচিয়ে চলে। এক আয়াত আগে যাদের পরিচয় ছিল নিজেদের রক্ষা করে চলা মানুষ হিসেবে, এখন তাদের পরিচয় রবের রক্ষা পাওয়া মানুষ হিসেবে। আর রক্ষার কৃতিত্ব দেওয়া হয়েছে তাঁকে, তাদের নয়। এখানে পড়া কোনো তাফসীরকার এ আয়াতের আলোচনায় এই যোগসূত্রের কথা বলেননি। দুই শব্দের অভিন্ন ধাতুই তা দেখিয়ে দেয়।"
+          },
+          {
+            "en": "As-Sa'di joins the two halves with a reason. Razaqahumu l-mahbub, wa-najjahum mina l-marhub: He provided them with what is loved and rescued them from what is feared, lima fa'alu ma ahabbahu llah, wa-janabu ma yuskhituhu wa-ya'bah, because they did what Allah loves and kept away from what angers Him and what He refuses. On his reading, the gift answers the doing and the rescue answers the leaving. The hope in the verse is not a claim people make for themselves; it follows a life lived in a certain way.",
+            "bn": "সা'দী দুই অংশকে একটি কারণ দিয়ে জুড়ে দেন। রাযাকাহুমুল মাহবূব, ওয়া নাজ্জাহুম মিনাল মারহূব: তিনি তাদের দিলেন প্রিয় জিনিস, আর বাঁচালেন ভয়ের জিনিস থেকে। লিমা ফাআলূ মা আহাব্বাহুল্লাহ, ওয়া জানাবূ মা ইউসখিতুহু ওয়া ইয়া'বাহ: কারণ আল্লাহ যা ভালোবাসেন তারা তা করেছিল, আর যা তাঁকে অসন্তুষ্ট করে ও যা তিনি অপছন্দ করেন, তা থেকে দূরে থেকেছিল। তাঁর পাঠে দান এসেছে করার জবাবে, আর উদ্ধার এসেছে ছেড়ে দেওয়ার জবাবে। আয়াতের আশা তাই নিজের মুখে দাবি করার জিনিস নয়। তা আসে একটি নির্দিষ্ট ধরনের জীবনের পেছনে পেছনে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Past the Reach of Description",
+          "bn": "বর্ণনার সীমা ছাড়িয়ে"
+        },
+        "p": [
+          {
+            "en": "Two of the commentators stop short of describing the delight. As-Sa'di calls it a bliss that cannot be described, and borrows the wording of 32:17: no soul knows what comfort of the eyes has been hidden for them. Ibn Kathir, after the rescue, adds the entry into the Garden, in which is joy that no eye has seen, no ear has heard, and that has never occurred to a human heart. He gives those words in his note without naming a narration or a collection for them.",
+            "bn": "দুজন তাফসীরকার এই আনন্দের বর্ণনা দিতে গিয়ে থেমে যান। সা'দী বলেন, এ এমন নিয়ামত যার বর্ণনা দেওয়া সম্ভব নয়, আর ধার করেন ৩২:১৭-এর ভাষা: চোখ জুড়ানো কী জিনিস তাদের জন্য লুকিয়ে রাখা হয়েছে, কোনো প্রাণই তা জানে না। ইবন কাসীর উদ্ধারের কথার পর যোগ করেন জান্নাতে প্রবেশের কথা, যেখানে আছে এমন আনন্দ যা কোনো চোখ দেখেনি, কোনো কান শোনেনি, কোনো মানুষের মনে যার কল্পনাও আসেনি। কথাগুলো তিনি নিজের আলোচনায় আনেন, তবে কোনো বর্ণনা বা হাদীসগ্রন্থের নাম উল্লেখ করেন না।"
+          },
+          {
+            "en": "The words match a narration in Sahih al-Bukhari, 3244: \"Narrated Abu Huraira: Allah's Messenger (ﷺ) said, \"Allah said, \"I have prepared for My Pious slaves things which have never been seen by an eye, or heard by an ear, or imagined by a human being.\" If you wish, you can recite this Verse from the Holy Qur'an:--\"No soul knows what is kept hidden for them, of joy as a reward for what they used to do.\" (32.17)\" The narration itself points to 32:17, not to this verse. It is a general narration, not attached to 52:18, and is given here only because both commentators lean on its language.",
+            "bn": "কথাগুলো সহীহ বুখারীর ৩২৪৪ নম্বর বর্ণনার সঙ্গে মিলে যায়। আবু হুরাইরা (রাঃ) থেকে বর্ণিত, আল্লাহর রাসূল ﷺ বলেছেন: আল্লাহ বলেন, আমি আমার নেক বান্দাদের জন্য এমন কিছু তৈরি করে রেখেছি, যা কোনো চোখ দেখেনি, কোনো কান শোনেনি, আর কোনো মানুষের মনে যার কল্পনাও আসেনি। চাইলে তোমরা পড়ো: চোখ জুড়ানো কী জিনিস তাদের জন্য লুকিয়ে রাখা হয়েছে, কোনো প্রাণই তা জানে না (৩২.১৭) (আমাদের অনুবাদ)। বর্ণনাটি নিজেই ৩২:১৭-এর দিকে ইশারা করে, এ আয়াতের দিকে নয়। এটি সাধারণ একটি বর্ণনা, ৫২:১৮-এর সঙ্গে যুক্ত নয়। এখানে আনা হলো শুধু এ কারণে যে দুই তাফসীরকারই এর ভাষার উপর ভর করেছেন।"
+          },
+          {
+            "en": "This bears on the dispute over fakihin. If the word means rich in fruit, the fruit is still something given, bima atahum, and the verse does not say more about it here. If the word means pleased and at ease, then on these two commentators' account the pleasure is in gifts no description can hold. Either way the verse stays brief, and its commentators end by saying the rest cannot be told.",
+            "bn": "ফাকিহীন নিয়ে মতভেদের সঙ্গে এর একটি সম্পর্ক আছে। শব্দটির অর্থ যদি হয় প্রচুর ফলের অধিকারী, তবু সেই ফল দেওয়া জিনিস, বিমা আতাহুম, আর আয়াত এখানে তার বেশি কিছু বলে না। অর্থ যদি হয় খুশি ও স্বচ্ছন্দ, তবে এই দুই তাফসীরকারের ভাষ্যে সেই খুশি এমন দানে, যা কোনো বর্ণনায় ধরে না। যে অর্থই নিই, আয়াতটি সংক্ষিপ্তই থাকে। আর যে তাফসীরকারেরা এর ব্যাখ্যা দেন, তাঁরা শেষ করেন এ কথা বলে যে এর ওপারে যা আছে, তা বলে বোঝানো যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Enjoying as a Receiver",
+          "bn": "গ্রহীতার মতো উপভোগ"
+        },
+        "p": [
+          {
+            "en": "What can a reader take from eight words? First, the habit of naming the Giver. Whichever reading of fakihin a reader follows, the verse does not let the delight stand alone; it ties it at once to what their Lord gave. Every comfort of this life can be enjoyed the same way, as something received. The other uses of the word are the warning: a delight that forgets its source, or that laughs at those who remember Him, comes close to the other sense al-Qurtubi records for fakih: arrogant and insolent.",
+            "bn": "আটটি শব্দ থেকে পাঠক কী নিতে পারেন? প্রথমত, দাতার নাম মনে রাখার অভ্যাস। ফাকিহীনের যে অর্থই নিন, আয়াতটি আনন্দকে একা দাঁড়াতে দেয় না। সঙ্গে সঙ্গেই তা বেঁধে দেয় তাদের রবের দানের সঙ্গে। দুনিয়ার প্রতিটি আরামও এভাবে উপভোগ করা যায়, পাওয়া জিনিস হিসেবে। শব্দটির অন্য ব্যবহারগুলো সতর্ক করে দেয়। যে আনন্দ নিজের উৎস ভুলে যায়, কিংবা যারা আল্লাহকে মনে রাখে তাদের নিয়ে হাসে, তা কুরতুবীর উল্লেখ করা ফাকিহ শব্দের অন্য অর্থটির কাছাকাছি চলে যায়: অহংকারী ও উদ্ধত।"
+          },
+          {
+            "en": "Second, count the rescues. The verse places being guarded from the Blaze beside being given, and as-Sa'di ties the rescue to keeping away from what Allah hates. A temptation left alone, a harm that never arrived: each is a small reminder of that guarding. Third, keep the hope in its place. The guarding is promised to people who guarded themselves, and as-Sa'di's reason is what they did. Read that way, 52:18 is not a reward to wait for while doing nothing; it is a reason to keep doing, today.",
+            "bn": "দ্বিতীয়ত, বেঁচে যাওয়ার ঘটনাগুলো গুনে রাখুন। আয়াতটি জাহান্নাম থেকে রক্ষা পাওয়াকে রেখেছে দান পাওয়ার পাশেই। আর সা'দী এই রক্ষাকে বেঁধেছেন আল্লাহ যা অপছন্দ করেন তা থেকে দূরে থাকার সঙ্গে। ছেড়ে দেওয়া একটি প্রলোভন, না আসা একটি বিপদ, প্রতিটিই সেই রক্ষার ছোট্ট এক স্মারক। তৃতীয়ত, আশাকে তার জায়গায় রাখুন। রক্ষার প্রতিশ্রুতি তাদের জন্য, যারা নিজেরা বেঁচে চলত। সা'দীর দেওয়া কারণও তাদের আমল। এভাবে পড়লে ৫২:১৮ হাত গুটিয়ে বসে অপেক্ষা করার পুরস্কার নয়, বরং আজই আমল চালিয়ে যাওয়ার কারণ।"
+          }
+        ]
+      }
+    ]
+  },
   "52:20": {
     "sections": [
       {

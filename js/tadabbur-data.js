@@ -54729,6 +54729,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not argue against a truth you already recognise; stubbornness repeated becomes character, so yield to what is right while yielding still counts.",
     "lessonBn": "যে সত্য আপনি চিনে ফেলেছেন, তার বিরুদ্ধে তর্ক করবেন না। বারবার জেদ করতে করতে জেদই স্বভাব হয়ে যায়। তাই মেনে নেওয়ার যখন এখনো মূল্য আছে, তখনই হকের সামনে মাথা নত করুন।"
+  },
+  "52:18": {
+    "reflectionEn": "One small word holds the whole state of the people of the Garden: fakihin. Some hear in it a people with fruit in plenty, others a people glad and at ease. Either way, the verse ties the delight at once to its source: what their Lord has given them. Then it adds a second gift that is easy to forget, that the same Lord guarded them from the Blaze. Elsewhere the Qur'an uses this word for a people at ease in comforts they then lost, and for those who came home laughing at the believers. So I look at my own ease. When I enjoy something, do I know whose gift it is? And do I count every harm I was spared as a gift too?",
+    "reflectionBn": "জান্নাতবাসীদের পুরো অবস্থাটা ধরা আছে একটি ছোট্ট শব্দে: ফাকিহীন। কেউ এতে শোনেন এমন মানুষের কথা, যাদের কাছে ফলের প্রাচুর্য। কেউ শোনেন খুশি আর নিশ্চিন্ত মানুষের কথা। যেভাবেই পড়ি, আয়াতটি আনন্দকে সঙ্গে সঙ্গে তার উৎসের সঙ্গে বেঁধে দেয়: তাদের রব তাদের যা দিয়েছেন। তারপর যোগ করে আরেকটি দান, যা সহজেই ভুলে যাই। সেই একই রব তাদের জাহান্নামের আগুন থেকে বাঁচিয়েছেন। কুরআনের অন্য জায়গায় এই শব্দই এসেছে এমন এক জাতির বেলায়, যারা আরাম-আয়েশে মেতে ছিল, তারপর সব হারাল। আবার এসেছে তাদের বেলায়, যারা মুমিনদের নিয়ে হাসতে হাসতে ঘরে ফিরত। তাই নিজের স্বস্তির দিকে তাকাই। কোনো কিছু উপভোগ করার সময় আমি কি জানি, এটা কার দান? আর যত ক্ষতি থেকে বেঁচে গেছি, সেগুলোকেও কি দান বলে গুনি?",
+    "pointsEn": [
+      "What am I enjoying this week that I have never once thanked Allah for by name?",
+      "Is my lightness of heart the kind that remembers the Giver, or the kind that forgets Him and laughs at those who remember?",
+      "Which harm was I spared this year, and did I count it as a gift or as luck?",
+      "If the joy of the Garden is tied to what people used to do, what am I doing now that I hope will be found there?",
+      "When I picture Paradise, do I picture only the gifts, or also the Lord who gives them and guards me?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে কোন জিনিস আমি উপভোগ করছি, যার জন্য একবারও নাম ধরে আল্লাহর শুকরিয়া আদায় করিনি?",
+      "আমার মনের এই হালকা খুশি কি দাতাকে মনে রাখে? নাকি তাঁকে ভুলে গিয়ে, যারা তাঁকে মনে রাখে তাদের নিয়েই হাসাহাসি করে?",
+      "এ বছর কোন বিপদ থেকে আমি বেঁচে গেছি? সেটাকে কি আল্লাহর দান ভেবেছি, নাকি নিছক ভাগ্য?",
+      "জান্নাতের আনন্দ যদি মানুষের আমলের সঙ্গে বাঁধা থাকে, তাহলে এখন আমি কী করছি যা সেখানে পাওয়া যাবে বলে আশা করি?",
+      "জান্নাতের কথা ভাবলে আমি কি শুধু নিয়ামতগুলোর ছবি দেখি, নাকি সেই রবকেও মনে করি যিনি দেন আর আমাকে রক্ষা করেন?"
+    ],
+    "lessonEn": "Enjoy what Allah gives as His gift, count every harm you are spared as a gift too, and keep your hope of the Garden tied to what you do now.",
+    "lessonBn": "আল্লাহ যা দেন তা তাঁর দান জেনে উপভোগ করুন, যে ক্ষতি থেকে বেঁচে যান তাকেও দান বলে গুনুন, আর জান্নাতের আশাকে বেঁধে রাখুন আজকের আমলের সঙ্গে।"
   }
 };
 
