@@ -463,6 +463,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "55:7": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Verbs in Four Words",
+          "bn": "চার শব্দে দুটি কাজ"
+        },
+        "p": [
+          {
+            "en": "Surah ar-Rahman has been naming favours one after another: the Qur'an taught, the human being created, clear speech given to him, the sun and the moon running by a reckoning, an-najm and the trees bowing down. Then comes 55:7, four words in Arabic: wa-s-sama'a rafa'aha wa-wada'a l-mizan, and the sky He raised, and He set down the balance. There are two verbs and two acts, one reaching upward and one reaching down. The verse gives no reason of its own; the verses after it carry the purpose.",
+            "bn": "সূরা আর-রহমান একের পর এক নিয়ামতের নাম নিয়ে চলেছে। কুরআন শেখানো হয়েছে, মানুষ সৃষ্টি হয়েছে, তাকে দেওয়া হয়েছে স্পষ্ট করে কথা বলার ক্ষমতা। সূর্য আর চাঁদ চলছে হিসাব মেনে, আন-নাজম আর গাছপালা সিজদায় নত। তারপর আসে ৫৫:৭, আরবিতে মাত্র চারটি শব্দ: ওয়াস-সামাআ রাফাআহা ওয়া ওয়াদাআল মীযান। আর আকাশ, তিনি তাকে উঁচু করেছেন, আর তিনি মানদণ্ড স্থাপন করেছেন। ক্রিয়া দুটি, কাজও দুটি। একটি উপরের দিকে, অন্যটি নিচের দিকে। আয়াতটি নিজে কোনো কারণ বলে না, সে কাজটা করে পরের আয়াতগুলো।"
+          },
+          {
+            "en": "Its neighbours need only a pointer here. 55:8 says why the balance was set down, that you not overstep within it, and 55:9 turns that purpose into a command to keep the weight with justice; the commands and their readings belong to those verses. 55:10 then lays the earth out for the creatures, and after the fruit, the palms and the grain, 55:13 asks which of your Lord's favours you would deny. So the balance arrives inside a list of gifts, standing between a raised sky and a spread earth.",
+            "bn": "প্রতিবেশী আয়াতগুলোর দিকে এখানে শুধু ইশারা করাই যথেষ্ট। ৫৫:৮ বলে মানদণ্ড কেন রাখা হলো: যাতে তোমরা তাতে সীমা না ছাড়াও। ৫৫:৯ সেই উদ্দেশ্যকে বানায় হুকুম, ন্যায়ের সঙ্গে ওজন ঠিক রাখো। হুকুমগুলো আর তাদের কিরাআতের আলোচনা ওই আয়াতগুলোর জায়গা। এরপর ৫৫:১০ সৃষ্টিকুলের জন্য জমিন বিছিয়ে দেয়। ফল, খেজুর গাছ আর শস্যের পরে ৫৫:১৩ প্রশ্ন করে, তোমাদের রবের কোন কোন নিয়ামত তোমরা অস্বীকার করবে? মানদণ্ড তাই এসেছে নিয়ামতের এক তালিকার ভেতরে, উঁচু আকাশ আর বিছানো জমিনের মাঝখানে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Roof for Those Below",
+          "bn": "নিচের বাসিন্দাদের ছাদ"
+        },
+        "p": [
+          {
+            "en": "The first half is short in every commentary consulted here. At-Tabari explains it as: the sky He raised above the earth. Al-Baghawi's gloss is the same two words, above the earth, and the Muyassar says likewise that He raised the sky above the earth. As-Sa'di looks at it from underneath instead: He raised it as a roof for the creatures of the earth. Where the others measure the height against the ground, he looks at those who live beneath it, and the raising becomes a covering over them.",
+            "bn": "এখানে যে তাফসীরগুলো দেখা হয়েছে, সবগুলোতেই আয়াতের প্রথম অংশের ব্যাখ্যা ছোট। তাবারী বলেন, আকাশকে তিনি জমিনের উপরে উঁচু করেছেন। বাগাভীও একই দুটি শব্দে ব্যাখ্যা সারেন: জমিনের উপরে। মুয়াসসারও বলে, তিনি আকাশকে জমিনের উপরে তুলেছেন। সা'দী তাকান নিচ থেকে। তাঁর ভাষায়, তিনি একে উঁচু করেছেন জমিনের সৃষ্টিকুলের জন্য ছাদ হিসেবে। অন্যরা উচ্চতা মাপেন মাটির সঙ্গে তুলনা করে। আর সা'দী দেখেন তার নিচে যারা বাস করে তাদের, ফলে উঁচু করাটাই হয়ে যায় তাদের মাথার উপরের আচ্ছাদন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an notes that the raising can be read in two ways. It may carry its obvious, outer sense, the physical height of the sky, or a metaphorical sense, the high standing of the heaven, which occupies the higher position in relation to the earth. It adds that the earth is normally understood as the heaven's opposite, and that the Qur'an mentions the two throughout as a pair of opposites. The two senses do not cancel each other; the second simply stays with the word a little longer than the first.",
+            "bn": "মাআরিফুল কুরআন জানায়, উঁচু করার কথাটা দুভাবে পড়া যায়। হতে পারে এর বাহ্যিক অর্থ, আকাশের প্রকৃত উচ্চতা। আবার হতে পারে রূপক অর্থ, অর্থাৎ আকাশের উঁচু মর্যাদা, কারণ জমিনের তুলনায় আকাশের অবস্থান উপরে। তাফসীরটি আরও বলে, সাধারণত জমিনকে আকাশের বিপরীত হিসেবেই বোঝা হয়, আর কুরআনও গোটা জুড়ে এ দুটিকে পরস্পরের বিপরীত জোড়া হিসেবে উল্লেখ করে। দুই অর্থ একে অন্যকে বাতিল করে না। দ্বিতীয়টি শুধু শব্দটার কাছে একটু বেশি সময় থামে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Sky in Two Cases",
+          "bn": "আস-সামা: পেশে, নাকি যবরে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records a variant in the verse's first word. Abu as-Sammal read was-sama'u, with the ending -u, as the subject of a fresh sentence. He chose it, al-Qurtubi explains, because the verse is joined to the sentence before it, wa-n-najmu wa-sh-shajaru yasjudan, and the stars and the trees bow down, which is itself built from a subject and a predicate. So he made the joined sentence the same shape as the one it was joined to. On his reading the sky stands as the topic of its own small sentence, like the stars and trees.",
+            "bn": "কুরতুবী আয়াতের প্রথম শব্দে একটি ভিন্ন কিরাআত উল্লেখ করেন। আবুস সাম্মাল পড়েছেন ওয়াস-সামাউ, শেষে পেশ দিয়ে, নতুন একটি বাক্যের উদ্দেশ্য হিসেবে। কুরতুবী কারণ বলেন: আয়াতটি জুড়ে আছে আগের বাক্যের সঙ্গে, ওয়ান-নাজমু ওয়াশ-শাজারু ইয়াসজুদান, তারকা আর গাছপালা সিজদা করে। সেই বাক্যটি নিজেই উদ্দেশ্য আর বিধেয় দিয়ে গড়া। তাই তিনি পরের বাক্যটিকেও আগেরটির ছাঁচে গড়েছেন। এ কিরাআতে আকাশ নিজের ছোট্ট বাক্যের মূল বিষয় হয়ে দাঁড়ায়, ঠিক তারকা আর গাছপালার মতো।"
+          },
+          {
+            "en": "The rest of the readers, al-Qurtubi says, read was-sama'a, with the ending -a, governed by an implied verb that the verb after it points to. The common reading therefore makes the sky something acted upon, while Abu as-Sammal's gives it the same build as the bowing stars and trees. Al-Qurtubi records both; in this passage he does not argue against either. At-Tabari reports a variant in the second half: it was mentioned that the reading of 'Abdullah, as at-Tabari names him, has khafada l-mizan, and khafd and wad', he says, are close in meaning in the speech of the Arabs.",
+            "bn": "কুরতুবী বলেন, বাকি কারীরা পড়েছেন ওয়াস-সামাআ, শেষে যবর দিয়ে। এখানে একটি উহ্য ক্রিয়া শব্দটিকে নিয়ন্ত্রণ করছে, আর পরের ক্রিয়াটিই সেই উহ্য ক্রিয়ার দিকে ইশারা দেয়। প্রচলিত কিরাআতে আকাশ তাই কাজের লক্ষ্য। আর আবুস সাম্মালের কিরাআতে তার গড়ন সিজদারত তারকা ও গাছপালার মতো। কুরতুবী দুটিই উল্লেখ করেন, এ অংশে কোনোটির বিরুদ্ধে যুক্তি দেন না। দ্বিতীয় অংশে তাবারী একটি ভিন্ন কিরাআত জানান। বলা হয়ে থাকে, আবদুল্লাহর কিরাআতে আছে খাফাদাল মীযান। নামটি তাবারী এভাবেই লিখেছেন। তাবারীর মতে, আরবদের ভাষায় খাফদ আর ওয়াদ শব্দ দুটির অর্থ কাছাকাছি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Laid Down Like a Law",
+          "bn": "শরীআতের মতো করে রাখা"
+        },
+        "p": [
+          {
+            "en": "The second verb is wada'a, to set or lay down. At-Tabari glosses the clause: He set down justice among His creation on the earth. The Muyassar is fuller: He placed in the earth the justice that He commanded and legislated for His servants. Al-Qurtubi gives the usage behind the verb. It is said wada'a Allahu sh-shari'a, Allah laid down the Law; and it is said wada'a fulan kadha, someone set a thing down, meaning he cast it there. The verb that puts an object on the ground also lays a law among people.",
+            "bn": "দ্বিতীয় ক্রিয়াটি ওয়াদাআ, অর্থাৎ রাখা বা নামিয়ে স্থাপন করা। তাবারী অংশটির ব্যাখ্যা দেন এভাবে: তিনি জমিনে তাঁর সৃষ্টির মাঝে ন্যায় স্থাপন করেছেন। মুয়াসসার আরেকটু খুলে বলে: তিনি জমিনে সেই ন্যায় রেখেছেন, যার হুকুম তিনি দিয়েছেন এবং বান্দাদের জন্য বিধান করেছেন। কুরতুবী শব্দটির ব্যবহার দেখান। বলা হয়, ওয়াদাআল্লাহুশ শারীআহ, আল্লাহ শরীআত স্থাপন করেছেন। আবার বলা হয়, অমুক এটা রেখেছে, মানে সেখানে ফেলে রেখেছে। যে ক্রিয়া কোনো জিনিস মাটিতে নামিয়ে রাখে, সেই ক্রিয়াই মানুষের মাঝে বিধান স্থাপন করে।"
+          },
+          {
+            "en": "Al-Qurtubi also notes the word's form: the original of mizan is mawzan, and he refers the reader to his fuller discussion in al-A'raf. The word belongs with wazn, weight, the very noun the next verses use. Ma'arif al-Qur'an points out that rafa'a and wada'a are antonyms, the one meaning to raise up and the other to put down. Read side by side, the verse lifts one thing out of every hand's reach and lowers another into the world where people live, buy, sell and speak about one another.",
+            "bn": "কুরতুবী শব্দটির গঠনের কথাও বলেন: মীযানের মূল রূপ মাওযান। এ নিয়ে বিস্তারিত আলোচনার জন্য তিনি পাঠককে সূরা আল-আরাফের দিকে পাঠান। শব্দটি তাই ওযন বা ওজনের পরিবারের, আর পরের আয়াতগুলোতে ঠিক এই শব্দটিই আসে। মাআরিফুল কুরআন দেখায়, রাফাআ আর ওয়াদাআ পরস্পরের বিপরীত শব্দ। একটির অর্থ উপরে তোলা, অন্যটির অর্থ নিচে রাখা। পাশাপাশি পড়লে দেখা যায়, আয়াতটি একটি জিনিসকে সব হাতের নাগালের বাইরে তুলে দেয়। আর আরেকটিকে নামিয়ে আনে মানুষের দুনিয়ায়, যেখানে তারা বাস করে, কেনাবেচা করে, একে অপরকে নিয়ে কথা বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Justice, Pans, Book or Verdict",
+          "bn": "ন্যায়, পাল্লা, কিতাব না ফয়সালা"
+        },
+        "p": [
+          {
+            "en": "What, then, is the mizan here? The widest group says justice. At-Tabari gives Mujahid's one-word answer, al-'adl, through his chain via Ibn Abi Najih, and al-Baghawi reports Mujahid too: by the balance He meant justice. Al-Qurtubi names Mujahid, Qatadah and as-Suddi; Ma'arif al-Qur'an names the same three and others, and gives the reason: justice is what a scale is for. Ibn Kathir reads it as justice and sets 57:25 beside it, where the messengers are sent with the Book and the balance so that people may uphold qist.",
+            "bn": "তাহলে এখানে মীযান কী? সবচেয়ে বড় দলটির জবাব: ন্যায়। তাবারী ইবন আবী নাজীহের মাধ্যমে নিজের সনদে মুজাহিদের এক শব্দের উত্তর আনেন: আল-আদল। বাগাভীও মুজাহিদের কথা বর্ণনা করেন: মীযান বলে তিনি ন্যায় বুঝিয়েছেন। কুরতুবী নাম নেন মুজাহিদ, কাতাদা ও সুদ্দীর। মাআরিফুল কুরআনও এই তিনজনসহ আরও অনেকের নাম নেয় এবং কারণ বলে: দাঁড়িপাল্লার উদ্দেশ্যই তো ন্যায়। ইবন কাসীরও একে ন্যায় অর্থে পড়েন এবং পাশে রাখেন ৫৭:২৫ আয়াত, যেখানে রাসূলদের পাঠানো হয়েছে কিতাব ও মীযানসহ, যাতে মানুষ কিসত প্রতিষ্ঠা করে।"
+          },
+          {
+            "en": "A second group keeps the word's plain sense. Al-Qurtubi reports al-Hasan, Qatadah as well, and ad-Dahhak: it is the scale with a tongue, by which things are weighed so that people obtain their fair share from each other. Ma'arif al-Qur'an describes this view as taking the word as equipment for finding the weight of people or things, whether a bar with a pan at each end or some modern device for measuring and weighing. Either way, it adds, the final sense of this reading is still keeping rights and establishing fair play.",
+            "bn": "আরেক দল শব্দটির সরল অর্থই ধরে রাখেন। কুরতুবী বর্ণনা করেন হাসান, আবারও কাতাদা, এবং দাহহাকের মত: এটা কাঁটাওয়ালা সেই দাঁড়িপাল্লা, যা দিয়ে জিনিস ওজন করা হয়, যাতে মানুষ একে অপরের কাছ থেকে ন্যায্য পাওনা বুঝে পায়। মাআরিফুল কুরআন এ মতের ব্যাখ্যায় বলে, এখানে শব্দটি বোঝায় মানুষ বা জিনিসের ওজন বের করার যন্ত্র। সেটা হতে পারে দুই মাথায় দুই পাল্লা ঝোলানো দণ্ড, অথবা মাপা ও ওজন করার কোনো আধুনিক যন্ত্র। তাফসীরটি যোগ করে, যেভাবেই হোক, এ ব্যাখ্যারও শেষ কথা হক রক্ষা আর ন্যায্য আচরণ প্রতিষ্ঠা।"
+          },
+          {
+            "en": "Al-Qurtubi gives three further readings. Al-Husayn ibn al-Fadl took the balance to be the Qur'an, because it sets out clearly what people need. Under the words it is said, al-Qurtubi adds that it means judgement, hukm, and again under it is said, that the verse means the balance set up in the Hereafter for weighing deeds. He sets them alongside the first two without ranking any of them. They are a genuine difference among the early readers, and this page leaves it so: Qatadah even appears on both of the first two lists, in al-Qurtubi's own report.",
+            "bn": "কুরতুবী আরও তিনটি মত আনেন। হুসাইন ইবনুল ফাদলের মতে মীযান হলো কুরআন, কারণ মানুষের যা কিছু প্রয়োজন, কুরআন তা স্পষ্ট করে বলে দেয়। 'বলা হয়' কথাটি দিয়ে কুরতুবী যোগ করেন, এর অর্থ হুকুম বা ফয়সালা। আবার 'বলা হয়' দিয়েই আনেন আরেকটি মত: আয়াতে বোঝানো হয়েছে আখিরাতের সেই মীযান, যাতে আমল ওজন করা হবে। প্রথম দুটি মতের পাশাপাশি তিনি এগুলো রাখেন, কোনোটিকে উপরে-নিচে না করে। এটা প্রথম যুগের আলিমদের মধ্যে সত্যিকারের মতভেদ, আর এ লেখাও একে মতভেদ হিসেবেই রাখে। কুরতুবীর নিজের বর্ণনায় কাতাদার নাম তো প্রথম দুই তালিকাতেই আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Report Carrying a Command",
+          "bn": "খবরের ভেতরে লুকানো হুকুম"
+        },
+        "p": [
+          {
+            "en": "In form the verse is a report: He raised, He set down. Two commentators hear an instruction inside it. Al-Qurtubi, after giving the scale reading, says that it is a statement with the meaning of a command to justice, and that 55:9 shows this, since it says establish the weight with qist, and qist is justice. Al-Baghawi says plainly that the meaning is that He commanded justice. The Muyassar's gloss leans the same way when it calls the balance the justice that Allah commanded and legislated, so that what was set down is also something asked of people.",
+            "bn": "গঠনের দিক থেকে আয়াতটি একটি খবর: তিনি উঁচু করেছেন, তিনি স্থাপন করেছেন। দুজন মুফাসসির এর ভেতরে একটি নির্দেশ শুনতে পান। কুরতুবী দাঁড়িপাল্লার মতটি উল্লেখ করার পর বলেন, বাক্যটি খবর, কিন্তু এর অর্থ ন্যায়ের হুকুম। প্রমাণ ৫৫:৯ আয়াত, যেখানে বলা হয়েছে কিসতের সঙ্গে ওজন প্রতিষ্ঠা করো, আর কিসত মানে ন্যায়। বাগাভী সোজাসুজি বলেন, এর অর্থ তিনি ন্যায়ের হুকুম দিয়েছেন। মুয়াসসারের ব্যাখ্যাও একই দিকে ঝোঁকে, কারণ সেখানে মীযান হলো সেই ন্যায়, যার হুকুম আল্লাহ দিয়েছেন এবং যার বিধান তিনি করেছেন। যা স্থাপন করা হলো, তা মানুষের কাছে চাওয়াও হলো।"
+          },
+          {
+            "en": "As-Sa'di makes the first reading as broad as he can. The balance, he says, is justice between the servants in their words and their deeds, and it does not mean the familiar scale alone. It takes in that scale, and also the mikyal, the vessel by which goods and quantities are measured; the surveys by which what is unknown is fixed; and the realities by which one created thing is told apart from another and justice is set up among them. His list runs from the market stall to the boundary of a field, and from there to every fact a fair decision depends on.",
+            "bn": "সা'দী প্রথম মতটিকে যতটা সম্ভব প্রশস্ত করেন। তাঁর মতে মীযান হলো বান্দাদের মাঝে কথায় ও কাজে ন্যায়, শুধু পরিচিত দাঁড়িপাল্লা নয়। এর মধ্যে সেই দাঁড়িপাল্লা আছে, আছে মিকয়ালও, অর্থাৎ যে পাত্রে জিনিস আর পরিমাণ মাপা হয়। আছে জমি মাপার সেই পদ্ধতি, যা দিয়ে অজানা পরিমাণ নির্ধারণ করা হয়। আর আছে সেই সব বাস্তবতা, যা দিয়ে এক সৃষ্টিকে আরেক সৃষ্টি থেকে আলাদা করা যায় এবং তাদের মাঝে ন্যায় কায়েম হয়। তাঁর তালিকা বাজারের দোকান থেকে শুরু হয়ে যায় খেতের সীমানা পর্যন্ত, তারপর সেই সব তথ্য পর্যন্ত, যার উপর একটি ন্যায্য সিদ্ধান্ত নির্ভর করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Third Thing Between Opposites",
+          "bn": "দুই বিপরীতের মাঝে তৃতীয়টি"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an asks why the verse sets placing the scale against raising the sky, when by ordinary usage the two do not make a fitting pair. Its answer is that the real counterpart comes three verses later: wa-l-arda wada'aha li-l-anam, and the earth He placed for the creatures, 55:10, with the same verb wada'a. So the pair of opposites is still heaven and earth, and between them, it says, a third thing, the placing of the scale, has been inserted for a wise reason.",
+            "bn": "মাআরিফুল কুরআন প্রশ্ন তোলে: আকাশ উঁচু করার বিপরীতে মানদণ্ড স্থাপনের কথা কেন, যখন ভাষার সাধারণ রীতিতে এ দুটি মানানসই জোড়া হয় না? তার জবাব, আসল জোড়াটি আসে তিনটি আয়াত পরে: ওয়াল-আরদা ওয়াদাআহা লিল-আনাম, আর জমিন, তিনি তাকে সৃষ্টিকুলের জন্য স্থাপন করেছেন, ৫৫:১০, সেই একই ক্রিয়া ওয়াদাআ দিয়ে। বিপরীত জোড়া তাই আকাশ আর জমিনই। তাফসীরটির ভাষায়, এ দুইয়ের মাঝখানে তৃতীয় একটি বিষয়, মানদণ্ড স্থাপন, ঢুকিয়ে দেওয়া হয়েছে এক প্রজ্ঞাপূর্ণ কারণে।"
+          },
+          {
+            "en": "The reason it proposes is that the verses which follow stress justice and fairness and permit no violation of rights. This implies, it says, that the ultimate purpose of creating the heavens and the earth was to establish justice, peace and harmony, which cannot prevail on earth without justice; without it, disorder and corruption hold sway in the land. It introduces the point with seems and closes it with Allah knows best. It is Ma'arif's reflection on the arrangement of the verses, offered as a wisdom it perceives, and it is best read in that spirit.",
+            "bn": "তাফসীরটি যে কারণ প্রস্তাব করে তা এই: পরের আয়াতগুলো ন্যায় ও ইনসাফের উপর জোর দেয়, কারও হক নষ্ট করার সুযোগ দেয় না। এ থেকে বোঝা যায়, তাফসীরটির মতে, আকাশ ও জমিন সৃষ্টির চূড়ান্ত উদ্দেশ্য ছিল ন্যায়, শান্তি ও সম্প্রীতি প্রতিষ্ঠা। আর ন্যায় ছাড়া জমিনে এগুলো টিকতে পারে না। ন্যায় না থাকলে দেশে বিশৃঙ্খলা আর ফাসাদই রাজত্ব করে। কথাটি তাফসীরটি শুরু করে 'মনে হয়' দিয়ে, আর শেষ করে 'আল্লাহই ভালো জানেন' বলে। এটা আয়াতগুলোর বিন্যাস নিয়ে মাআরিফুল কুরআনের নিজস্ব চিন্তা, এক প্রজ্ঞা যা সে দেখতে পায়। একে সেভাবেই পড়া উচিত।"
+          },
+          {
+            "en": "No narration in the files consulted for this verse is attached to it. None of the tafsirs brings a hadith of the Prophet ﷺ on 55:7, and the reports Ibn Kathir places at the head of the surah concern its recitation and the refrain of 55:13, not this verse. The parallels the commentators supply are Qur'anic: 57:25 beside the balance here, and, on the command two verses later, Ibn Kathir's 26:182, weigh with the straight balance. The verse is read from its own words and from the verses around it.",
+            "bn": "এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিতেই এর সঙ্গে কোনো বর্ণনা জুড়ে দেওয়া নেই। ৫৫:৭ আয়াতে কোনো তাফসীর নবী ﷺ-এর কোনো হাদীস আনেনি। সূরার শুরুতে ইবন কাসীর যে বর্ণনাগুলো আনেন, সেগুলো সূরাটির তিলাওয়াত আর ৫৫:১৩ আয়াতের ধুয়া নিয়ে, এ আয়াত নিয়ে নয়। মুফাসসিররা যে সমান্তরাল আয়াত দেখান, সেগুলো কুরআনেরই: এখানে মীযানের পাশে ৫৭:২৫, আর দুই আয়াত পরের হুকুমের আলোচনায় ইবন কাসীরের আনা ২৬:১৮২, সঠিক দাঁড়িপাল্লায় ওজন করো। আয়াতটিকে তাই পড়তে হয় তার নিজের শব্দ আর আশপাশের আয়াতগুলো দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Set Down Within Reach",
+          "bn": "হাতের নাগালে নামিয়ে রাখা"
+        },
+        "p": [
+          {
+            "en": "The sky is the one thing in this verse nobody is asked to touch. It was raised, and it stays raised without any help from us. The balance is different. It was set down, and a thing set down is within reach. On the first reading, justice, it lies among people; on the second it sits in the hand of whoever weighs; for al-Husayn ibn al-Fadl it is a book that can be opened. Each reading the commentators give puts the gift near, where it can be used well or tipped.",
+            "bn": "এ আয়াতে আকাশই একমাত্র জিনিস, যা কাউকে ছুঁতে বলা হয়নি। তাকে উঁচু করা হয়েছে, আর আমাদের কোনো সাহায্য ছাড়াই তা উঁচু হয়ে আছে। মানদণ্ডের ব্যাপারটা আলাদা। তাকে নামিয়ে রাখা হয়েছে, আর যা নামিয়ে রাখা হয়, তা থাকে হাতের নাগালে। প্রথম মতে, অর্থাৎ ন্যায় অর্থে, তা আছে মানুষের মাঝে। দ্বিতীয় মতে তা আছে যে ওজন করে তার হাতে। হুসাইন ইবনুল ফাদলের মতে তা এক কিতাব, যা খুলে পড়া যায়। মুফাসসিররা যে ব্যাখ্যাই দিন, প্রতিটিতে দানটা থাকে কাছেই, যেখানে তা ঠিকভাবে কাজে লাগানো যায়, আবার হেলিয়েও দেওয়া যায়।"
+          },
+          {
+            "en": "And it is counted as a gift. The surah's first refrain comes at 55:13, and by then the balance stands among the things to be thanked for, beside fruit, palms and grain. Fairness is usually spoken of as a weight people carry; here it is listed among favours, set down before anyone was asked to keep it. A reader might look for the places in an ordinary day where such a balance lies within reach: hours owed to an employer, credit shared on joint work, the tone kept with a child, a price quoted to a stranger.",
+            "bn": "আর একে গোনা হয়েছে নিয়ামত হিসেবে। সূরার প্রথম ধুয়া আসে ৫৫:১৩ আয়াতে, আর ততক্ষণে মানদণ্ড দাঁড়িয়ে গেছে শুকরিয়ার তালিকায়, ফল, খেজুর গাছ আর শস্যের পাশে। ন্যায্যতার কথা সাধারণত ওঠে বোঝা হিসেবে, মানুষকে যা বইতে হয়। এখানে তা নিয়ামতের তালিকায়, রক্ষা করার কথা কাউকে বলার আগেই নামিয়ে রাখা। পাঠক নিজের সাধারণ একটা দিনে খুঁজে দেখতে পারেন, কোথায় কোথায় এমন মানদণ্ড হাতের নাগালে পড়ে আছে। মালিকের কাছে পাওনা কাজের সময়, যৌথ কাজের কৃতিত্ব ভাগ করা, সন্তানের সঙ্গে কথার সুর, অচেনা খদ্দেরকে বলা দাম।"
+          },
+          {
+            "en": "None of this is a ruling, and the verse itself names only the sky and the balance. But the order it keeps is worth holding on to. First the sky is raised, far beyond any hand; then the scale is lowered into the hands. The One who did the first did the second as well. Whoever keeps the needle level when no one is checking is handling something Allah set down Himself, and whoever tips it has bent a gift, not merely a rule. That is enough reason to thank Him for it, and to keep it straight.",
+            "bn": "এর কোনোটিই ফতোয়া নয়, আয়াত নিজে শুধু আকাশ আর মানদণ্ডের কথাই বলে। তবু আয়াতটির ক্রমটা মনে রাখার মতো। আগে আকাশকে তোলা হলো, সব হাতের নাগালের অনেক উপরে। তারপর মানদণ্ড নামিয়ে দেওয়া হলো হাতের মধ্যে। যিনি প্রথম কাজটি করেছেন, দ্বিতীয়টিও তিনিই করেছেন। কেউ দেখছে না, তবু যে কাঁটা সোজা রাখে, সে এমন জিনিস সামলাচ্ছে, যা আল্লাহ নিজে স্থাপন করেছেন। আর যে তা হেলিয়ে দেয়, সে শুধু একটা নিয়ম ভাঙেনি, একটা দানকে বাঁকিয়েছে। তাঁর শুকরিয়া আদায়ের জন্য এটুকুই যথেষ্ট কারণ, আর মানদণ্ড সোজা রাখারও।"
+          }
+        ]
+      }
+    ]
+  },
   "55:9": {
     "sections": [
       {

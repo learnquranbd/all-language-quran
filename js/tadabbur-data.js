@@ -55125,6 +55125,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Count your own creation among Allah's mercies, and live for what the Qur'an teaches, since it is named before you as the purpose you were made for.",
     "lessonBn": "নিজের সৃষ্টিকে আল্লাহর রহমতের মধ্যে গণ্য করুন, আর কুরআন যা শেখায় তার জন্য বাঁচুন, কারণ আপনার আগেই তার নাম এসেছে সেই উদ্দেশ্য হিসেবে, যার জন্য আপনাকে বানানো।"
+  },
+  "55:7": {
+    "reflectionEn": "Four words, and two of them are verbs. The sky He raised; the balance He set down. One is far above every hand, and nobody is asked to hold it up. The other is placed low, within reach, where a hand can tip it. The surah has been counting gifts, and here it counts this one too: a measure of what is fair, given before anyone asked for it. I did not raise the sky and cannot lower it. But the balance was set down near me, in what I say about people, in what I take and what I hand back. Which of the two do I treat as His work, and which as mine to bend?",
+    "reflectionBn": "চারটি শব্দ, তার দুটি ক্রিয়া। আকাশকে তিনি উঁচু করেছেন, মানদণ্ড তিনি নামিয়ে রেখেছেন। একটি সব হাতের নাগালের বাইরে, কাউকে তা ধরে রাখতে বলা হয়নি। অন্যটি রাখা হয়েছে নিচে, হাতের কাছে, যেখানে একটু চাপেই তা হেলে যায়। সূরাটি একের পর এক নিয়ামত গুনছে, আর এখানে এটাকেও গুনছে: ন্যায্যতার এক মাপকাঠি, যা কেউ চাওয়ার আগেই দেওয়া হয়েছে। আকাশ আমি তুলিনি, নামাতেও পারি না। কিন্তু মানদণ্ডটা রাখা আছে আমার একেবারে পাশে। মানুষ সম্পর্কে আমি যা বলি, যা নিই আর যা ফেরত দিই, সবখানে। এ দুটির কোনটিকে আমি তাঁর কাজ বলে মানি, আর কোনটিকে ভাবি নিজের ইচ্ছামতো বাঁকানোর জিনিস?",
+    "pointsEn": [
+      "Where in my ordinary week is a balance set within my reach, and who stands on the other side of it?",
+      "Do I count fairness among the gifts I thank Allah for, or only among the duties I would rather not carry?",
+      "When I speak about someone who is not present, do my words weigh him the way I would want to be weighed?",
+      "Which small measure, of time, of credit or of praise, do I let tip toward myself because nobody checks it?",
+      "The next time I look up at the sky, can I remember that the One who raised it also set down the scale in my hand?"
+    ],
+    "pointsBn": [
+      "আমার সাধারণ সপ্তাহের কোথায় কোথায় একটা মানদণ্ড আমার হাতের নাগালে রাখা আছে? আর তার অন্য পাশে কে দাঁড়িয়ে?",
+      "ন্যায্যতাকে কি আমি সেই নিয়ামতগুলোর মধ্যে গুনি যার জন্য আল্লাহর শুকরিয়া আদায় করি, নাকি শুধু এমন দায়িত্বের মধ্যে, যা না বইলেই খুশি হতাম?",
+      "যে মানুষটি সামনে নেই, তার কথা বলার সময় আমার কথাগুলো কি তাকে সেভাবেই মাপে, যেভাবে আমি নিজে মাপা হতে চাই?",
+      "সময়, কৃতিত্ব বা প্রশংসার কোন ছোট মাপটা আমি নিজের দিকে হেলে যেতে দিই, কারণ কেউ তা মিলিয়ে দেখে না?",
+      "এরপর আকাশের দিকে তাকালে কি মনে রাখতে পারব, যিনি একে উঁচু করেছেন, তিনিই আমার হাতের মানদণ্ডটাও নামিয়ে রেখেছেন?"
+    ],
+    "lessonEn": "Receive justice as a gift Allah set down beside the raised sky, and keep every balance within your reach level, in what you say and in what you do.",
+    "lessonBn": "ন্যায়কে গ্রহণ করুন আল্লাহর দান হিসেবে, যা তিনি উঁচু আকাশের পাশেই নামিয়ে রেখেছেন। আর আপনার নাগালের প্রতিটি মানদণ্ড সোজা রাখুন, কথায়ও, কাজেও।"
   }
 };
 
