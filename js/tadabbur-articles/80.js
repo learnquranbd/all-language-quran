@@ -1347,6 +1347,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "80:22": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Step After the Grave",
+          "bn": "কবরের পরের ধাপ"
+        },
+        "p": [
+          {
+            "en": "Thumma idha sha'a ansharah: then, when He wills, He raises him. In Arabic it is four words, and it closes a short list that began with a question in 80:18, from what thing did He create him? The answer came in steps: from a drop He created him and measured him (80:19), then He eased the way for him (80:20), then He caused him to die and gave him a grave (80:21). This verse adds the last step, and 80:23 then turns on the word kalla.",
+            "bn": "সুম্মা ইযা শা-আ আনশারাহ: অতঃপর তিনি যখন চাইবেন, তাকে আবার জীবিত করবেন। আরবিতে চারটি শব্দ। ৮০:১৮ আয়াতে একটা প্রশ্ন দিয়ে যে ছোট তালিকা শুরু হয়েছিল, এ আয়াতে তা শেষ হয়। প্রশ্ন ছিল, কোন জিনিস থেকে তিনি তাকে বানিয়েছেন? উত্তর এসেছে ধাপে ধাপে। এক ফোঁটা থেকে বানিয়েছেন, তারপর মাপমতো গড়েছেন (৮০:১৯)। তারপর তার পথ সহজ করেছেন (৮০:২০)। তারপর মৃত্যু দিয়েছেন, কবরে রেখেছেন (৮০:২১)। এ আয়াত যোগ করে শেষ ধাপটি। এরপর ৮০:২৩ আয়াত ঘুরে দাঁড়ায় 'কাল্লা' শব্দ দিয়ে।"
+          },
+          {
+            "en": "Three of these steps open with the same small word thumma, then, so the verse reads as one more link in a chain rather than a new subject. Al-Baghawi's whole gloss is brief: He brought him to life after his death. Ibn Kathir says the same in other words, He raised him after his death, and adds that from this verb comes the paired name for the Last Day's raising, al-ba'th wa-n-nushur. Both glosses keep the grave of 80:21 in view: the life spoken of here comes after it.",
+            "bn": "এর তিনটি ধাপ শুরু হয়েছে একই ছোট্ট শব্দে, সুম্মা, অর্থাৎ তারপর। তাই আয়াতটিকে নতুন কোনো প্রসঙ্গ মনে হয় না। মনে হয় একই শিকলের আরেকটা কড়া। বাগাভীর পুরো ব্যাখ্যা এক লাইনের: মৃত্যুর পর তিনি তাকে জীবিত করলেন। ইবন কাসীর অন্য শব্দে একই কথা বলেন: মৃত্যুর পর তিনি তাকে উঠালেন। সঙ্গে যোগ করেন, শেষ দিনের পুনরুত্থানের জোড়া নাম 'আল-বা'স ওয়ান-নুশূর' এ ক্রিয়া থেকেই এসেছে। দুটো ব্যাখ্যাই ৮০:২১ আয়াতের কবরকে চোখের সামনে রাখে। এখানে যে জীবনের কথা, তা কবরের পরের জীবন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Raises, or He Rises",
+          "bn": "তিনি ওঠান, নাকি সে ওঠে"
+        },
+        "p": [
+          {
+            "en": "The verb ansharahu comes from the root n-sh-r, in the form that makes someone else do or become something. At-Tabari draws the line between two forms of it. Arabs say anshara Allahu al-mayyit, meaning Allah gave the dead man life. They also say nashara al-mayyit, meaning the dead man came to life, the verb now telling what happened to him with no agent named. The verse uses the first form, with Allah as the doer and man as the object of the act.",
+            "bn": "আনশারাহু ক্রিয়াটি এসেছে ন-শ-র ধাতু থেকে, এমন রূপে যা দিয়ে বোঝায় অন্য কাউকে কিছু করানো বা কিছুতে পরিণত করা। তাবারী এ ধাতুর দুটি রূপের মধ্যে পার্থক্য দেখান। বলা হয় 'আনশারাল্লাহুল মাইয়িত', অর্থাৎ আল্লাহ মৃতকে জীবন দিলেন। আবার বলা হয় 'নাশারাল মাইয়িত', অর্থাৎ মৃত জীবিত হলো। দ্বিতীয় রূপে কেবল মৃতের কী ঘটল তা বলা হয়, কে ঘটাল তা নয়। আয়াতে এসেছে প্রথম রূপটি। কাজ করছেন আল্লাহ, আর মানুষ সেই কাজের লক্ষ্য।"
+          },
+          {
+            "en": "For the second form at-Tabari brings a line by the poet al-A'sha: hatta yaqula n-nasu mimma ra'aw, ya 'ajaban li-l-mayyiti n-nashiri, until people say, at what they have seen, how strange, the dead man come alive (our translation). The line is a witness to usage, and at-Tabari uses it only to fix the sense of nashir: a dead man who has come back to life.",
+            "bn": "দ্বিতীয় রূপের প্রমাণ হিসেবে তাবারী কবি আ'শার একটি পঙ্‌ক্তি আনেন: হাত্তা ইয়াকূলান নাসু মিম্মা রাআও, ইয়া আজাবান লিল-মাইয়িতিন নাশির। মানুষ যা দেখল তাতে বলে উঠল, কী আশ্চর্য, মরা মানুষ জ্যান্ত হয়ে উঠেছে! (আমাদের অনুবাদ)। পঙ্‌ক্তিটি শব্দের ব্যবহারের সাক্ষী। তাবারী একে কাজে লাগান শুধু 'নাশির' শব্দের অর্থ ঠিক করতে: যে মৃত আবার জীবিত হয়েছে।"
+          },
+          {
+            "en": "Read with that distinction, the verse keeps the pattern of the whole list. Man did not bring himself out of the drop, measure his own frame, choose his death or dig his own grave. In the last step too the grammar names Allah as the doer. The dead man is not said to rise by his own strength; he is raised. Only the timing is new, and the next words place that too in Allah's hand.",
+            "bn": "এ পার্থক্য মাথায় রেখে পড়লে দেখা যায়, আয়াতটি পুরো তালিকার ধারা বজায় রেখেছে। ফোঁটা থেকে মানুষ নিজেকে বের করে আনেনি। নিজের দেহের মাপ নিজে ঠিক করেনি। মৃত্যু বেছে নেয়নি, নিজের কবরও নিজে খোঁড়েনি। শেষ ধাপেও ব্যাকরণ বলে দেয়, কাজটা আল্লাহর। মৃত নিজের জোরে উঠে দাঁড়ায়, এমন কথা আয়াতে নেই। তাকে ওঠানো হয়। নতুন কেবল সময়ের প্রশ্নটা, আর পরের শব্দগুলো সেটাও রেখে দেয় আল্লাহর হাতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "With an Alif and Without",
+          "bn": "আলিফসহ, আলিফ ছাড়া"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records how the verse is read. The reading of the generality of reciters is ansharahu, with an alif. Abu Haywa related from Nafi' and Shu'ayb ibn Abi Hamza the reading sha'a nasharahu, without the alif. Al-Qurtubi does not treat this as a change of meaning. He calls the two forms two eloquent dialects with one sense: one says anshara Allahu al-mayyit and nasharahu alike. Then he quotes the same line of al-A'sha, how strange, the dead man come alive, as his witness.",
+            "bn": "আয়াতটি কীভাবে পড়া হয়, কুরতুবী তা লিখে রাখেন। অধিকাংশ কারীর কিরাআত 'আনশারাহু', আলিফসহ। আবু হাইওয়া নাফি' ও শু'আইব ইবন আবী হামযা থেকে বর্ণনা করেছেন 'শা-আ নাশারাহু', আলিফ ছাড়া। কুরতুবী এতে অর্থের কোনো বদল দেখেন না। তাঁর কথায়, এ দুটি একই অর্থের দুটি বিশুদ্ধ আঞ্চলিক রূপ। আরবরা 'আনশারাল্লাহুল মাইয়িত' যেমন বলে, 'নাশারাহু'-ও তেমনি বলে। সাক্ষী হিসেবে তিনিও আ'শার সেই পঙ্‌ক্তিই আনেন: কী আশ্চর্য, মরা মানুষ জ্যান্ত হয়ে উঠেছে!"
+          },
+          {
+            "en": "Here the two commentators part. At-Tabari gives nashara as what the dead man does or undergoes, the dead coming alive. Al-Qurtubi gives nashara as a second way of saying what Allah does, so that nasharahu means He raised him, exactly as ansharahu does. Each cites al-A'sha for his own account, and neither mentions the other. This article reports the two side by side and does not decide between them. The variant reading leaves the sense in place: in both, the pronoun hu, him, is the verb's object and Allah its subject, which is what al-Qurtubi's phrase, the same sense, says.",
+            "bn": "এখানে দুই তাফসীরকারের পথ আলাদা হয়ে যায়। তাবারীর কাছে 'নাশারা' হলো মৃতের নিজের অবস্থা, মৃত জীবিত হলো। কুরতুবীর কাছে 'নাশারা' আল্লাহর কাজেরই আরেক রকম প্রকাশ। ফলে 'নাশারাহু' মানে তিনি তাকে জীবিত করলেন, ঠিক 'আনশারাহু'-এর মতোই। দুজনেই নিজের বক্তব্যের পক্ষে আ'শাকে সাক্ষী মানেন, কেউ অন্যজনের নাম নেন না। এ প্রবন্ধ দুটি বিবরণ পাশাপাশি রাখে, কোনোটিকে বেছে নেয় না। ভিন্ন কিরাআতে আয়াতের অর্থ নড়ে না। দুই পাঠেই 'হু', অর্থাৎ 'তাকে', ক্রিয়ার কর্ম, আর কর্তা আল্লাহ। কুরতুবীর 'একই অর্থ' কথাটি ঠিক এটাই বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Raising Held in His Will",
+          "bn": "তাঁর ইচ্ছায় বাঁধা পুনরুত্থান"
+        },
+        "p": [
+          {
+            "en": "Idha sha'a, when He wills, is the phrase that sets this step apart. At-Tabari paraphrases: then, when Allah wills, He raises him after his death and gives him life. The Muyassar, explaining 80:18 to 80:23 together, puts it: then, when He, glory be to Him, wills, He gives him life and raises him after his death for the reckoning and the recompense. Both tie the raising to the divine will and stop there. Neither names a date or a sign.",
+            "bn": "'ইযা শা-আ', যখন তিনি চাইবেন। এ কথাটুকুই এ ধাপকে আলাদা করে দেয়। তাবারীর ভাষায়: অতঃপর আল্লাহ যখন চাইবেন, মৃত্যুর পর তাকে ওঠাবেন, জীবন দেবেন। মুয়াসসার ৮০:১৮ থেকে ৮০:২৩ পর্যন্ত আয়াতগুলো একসঙ্গে ব্যাখ্যা করেছে। সেখানে বলা হয়েছে: অতঃপর তিনি, পবিত্র তিনি, যখন চাইবেন, তাকে জীবিত করবেন এবং মৃত্যুর পর হিসাব ও প্রতিদানের জন্য ওঠাবেন। দুজনেই পুনরুত্থানকে আল্লাহর ইচ্ছার সঙ্গে বেঁধেছেন, তারপর থেমে গেছেন। কেউ কোনো তারিখ বা আলামতের কথা বলেননি।"
+          },
+          {
+            "en": "The neighbouring verse makes the phrase stand out. In 80:21 death and burial are stated flat: He caused him to die and gave him a grave, with no condition. Only the raising is qualified by when He wills. The commentators fetched for this verse do not remark on the contrast, so this article offers no reason for it. What the wording itself shows is enough: the grave is certain and near, the raising is certain and its hour belongs to Allah alone.",
+            "bn": "পাশের আয়াতের দিকে তাকালে কথাটা আরও চোখে পড়ে। ৮০:২১ আয়াতে মৃত্যু আর দাফন বলা হয়েছে সোজাসুজি, কোনো শর্ত ছাড়া: তিনি তাকে মৃত্যু দিয়েছেন, কবরে রেখেছেন। কেবল পুনরুত্থানের সঙ্গে জুড়ে দেওয়া হয়েছে 'যখন তিনি চাইবেন'। এ আয়াতের যে তাফসীরগুলো আনা হয়েছে, সেগুলো এ পার্থক্য নিয়ে কিছু বলেনি। তাই এ প্রবন্ধও এর কোনো কারণ দাঁড় করায় না। শব্দগুলো নিজে যা দেখায়, তা-ই যথেষ্ট। কবর নিশ্চিত, কাছেও। পুনরুত্থানও নিশ্চিত, তবে তার সময় কেবল আল্লাহর জানা।"
+          },
+          {
+            "en": "The passage is aimed at a particular listener. Ibn Kathir's abridgement opens it as Allah's rebuke of those who deny the Resurrection, and takes the man of 80:17 as the denying kind of man, who denies without support, only because the raising seems far-fetched to him and he has no knowledge of it. The verses describe that stance, not any person living now, and they license nothing against anyone. Their answer is the list itself: He who did every earlier step can do the last.",
+            "bn": "অংশটির লক্ষ্য নির্দিষ্ট এক শ্রোতা। ইবন কাসীরের সংক্ষিপ্ত সংস্করণ একে শুরু করে পুনরুত্থান অস্বীকারকারীদের প্রতি আল্লাহর ভর্ৎসনা হিসেবে। সেখানে ৮০:১৭ আয়াতের মানুষটিকে ধরা হয়েছে অস্বীকারকারী গোছের মানুষ হিসেবে। কোনো দলিল ছাড়াই সে অস্বীকার করে, কেবল এজন্য যে পুনরুত্থান তার কাছে অসম্ভব ঠেকে, আর এ বিষয়ে তার কোনো জ্ঞান নেই। আয়াতগুলো সেই মনোভাবের বর্ণনা দেয়, আজকের কোনো জীবিত মানুষের নয়। কারও বিরুদ্ধে কিছু করার অনুমতিও এগুলো দেয় না। এদের জবাব তালিকাটি নিজেই: আগের প্রতিটি ধাপ যিনি করেছেন, শেষ ধাপটিও তিনি পারেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kalla, Read Two Ways",
+          "bn": "কাল্লা, দুই রকম পাঠ"
+        },
+        "p": [
+          {
+            "en": "The next verse, 80:23, says: no, he has not yet accomplished what He commanded him. How it joins this verse is read in two ways. Ibn Kathir first quotes at-Tabari: no, the matter is not as this disbelieving man says, claiming he has fulfilled Allah's right over himself and his wealth; he has not fulfilled for his Lord what was laid upon him. The Muyassar reads it the same way: he has not performed what Allah commanded him, faith and acting in obedience to Him.",
+            "bn": "পরের আয়াত ৮০:২৩ বলে: না, তাকে যা আদেশ করা হয়েছিল, সে এখনো তা পূর্ণ করেনি। এ আয়াতের সঙ্গে তার যোগ কোথায়, তা দুইভাবে পড়া হয়েছে। ইবন কাসীর প্রথমে তাবারীর কথা আনেন: না, এই অবিশ্বাসী লোকটি যা বলে ব্যাপারটা তেমন নয়। সে দাবি করে, নিজের জান আর মালে আল্লাহর যে হক ছিল তা সে আদায় করে ফেলেছে। অথচ রবের পক্ষ থেকে তার উপর যা চাপানো হয়েছিল, তা সে আদায় করেনি। মুয়াসসারও একইভাবে পড়ে: আল্লাহ তাকে যা আদেশ করেছিলেন, অর্থাৎ ঈমান আর তাঁর আনুগত্যের আমল, তা সে পালন করেনি।"
+          },
+          {
+            "en": "Then Ibn Kathir gives his own view, and he frames it carefully: what seems apparent to me, and Allah knows best. On his reading, then when He wills He raises him means He will raise him, and the next verse means it has not been done yet. It waits until the appointed period has run out and humanity's span in this world is complete, by the lives of all whom Allah has written into existence. When that ends with Allah, He raises the creation and repeats it as He began it.",
+            "bn": "এরপর ইবন কাসীর নিজের মত দেন, খুব সাবধানে: আমার কাছে যা স্পষ্ট মনে হয়, আর আল্লাহই ভালো জানেন। তাঁর পাঠে 'অতঃপর যখন তিনি চাইবেন, তাকে জীবিত করবেন' মানে তিনি তাকে জীবিত করবেন। আর পরের আয়াতের অর্থ, কাজটা এখনো হয়নি। তা অপেক্ষায় আছে নির্ধারিত মেয়াদ ফুরানো পর্যন্ত, দুনিয়ায় মানবজাতির আয়ু পূর্ণ হওয়া পর্যন্ত। আল্লাহ যাদের অস্তিত্বে আসা লিখে রেখেছেন, তাদের সবার জীবন দিয়ে সে আয়ু মাপা। আল্লাহর কাছে তা শেষ হলে তিনি সৃষ্টিকে ওঠাবেন, প্রথমবার যেমন বানিয়েছিলেন, তেমনি আবার বানাবেন।"
+          },
+          {
+            "en": "These are two genuine readings of the same pair of verses, and this article keeps both. On at-Tabari's and the Muyassar's, the verse after this one turns back to man's failure: raised he will be, and he has not done what he was told. On Ibn Kathir's, the two verses belong together: the raising is promised, and it waits on a term Allah has set. The article does not rank one above the other.",
+            "bn": "একই জোড়া আয়াতের এ দুটি সত্যিকারের ভিন্ন পাঠ, আর এ প্রবন্ধ দুটিই রাখে। তাবারী ও মুয়াসসারের পাঠে পরের আয়াতটি ফিরে যায় মানুষের ব্যর্থতার দিকে। তাকে ওঠানো হবেই, অথচ তাকে যা বলা হয়েছিল তা সে করেনি। ইবন কাসীরের পাঠে দুটি আয়াত এক সুতোয় গাঁথা। পুনরুত্থানের প্রতিশ্রুতি দেওয়া হয়েছে, আর তা অপেক্ষা করছে আল্লাহর ঠিক করা এক মেয়াদের জন্য। এ প্রবন্ধ একটিকে অন্যটির উপরে রাখে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Partner in the Turnings",
+          "bn": "পালাবদলে কোনো শরিক নেই"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di names the purpose and then the lesson. He raised him after his death for the recompense, he writes, and Allah is the one who alone manages man and moves him through these changes of state; no partner shares with Him in it. The Muyassar names the same purpose more fully, for the reckoning and the recompense. So the raising is not a return to the old life. It is a summons to an account, and the One who summons is the One who managed every stage before it.",
+            "bn": "সা'দী প্রথমে উদ্দেশ্যটা বলেন, তারপর শিক্ষাটা। তাঁর ভাষায়, মৃত্যুর পর তিনি তাকে ওঠালেন প্রতিদানের জন্য। মানুষের দেখভাল আর এক অবস্থা থেকে আরেক অবস্থায় তাকে ঘুরিয়ে নেওয়া, এ কাজে আল্লাহ একা। এতে তাঁর কোনো শরিক নেই। মুয়াসসার একই উদ্দেশ্য আরেকটু খুলে বলে: হিসাব ও প্রতিদানের জন্য। তাই এ ওঠানো পুরোনো জীবনে ফিরে যাওয়া নয়। এ হলো হিসাব দেওয়ার ডাক। আর যিনি ডাকবেন, তিনিই আগের প্রতিটি ধাপ সামলেছেন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, in a passage grouped with this verse, reads the death and burial of 80:21 among Allah's favours. It treats death itself as part of a wider wisdom, and sees in burial an honour: man is not left lying on the ground like other animals, but is washed, shrouded and laid in a grave with respect. It also cites a saying attributed to the Prophet ﷺ on death, which this article could not confirm on a collection page and leaves unquoted.",
+            "bn": "মাআরিফুল কুরআন এ আয়াতের সঙ্গে একত্রে রাখা আলোচনায় ৮০:২১ আয়াতের মৃত্যু আর দাফনকে আল্লাহর নিয়ামতের মধ্যে গণ্য করে। মৃত্যুকে সে দেখে বৃহত্তর এক হিকমতের অংশ হিসেবে। আর দাফনে দেখে মানুষের সম্মান। অন্য প্রাণীর মতো তাকে মাটির উপর পড়ে থাকতে দেওয়া হয় না। গোসল দেওয়া হয়, কাফন পরানো হয়, সম্মানের সঙ্গে কবরে রাখা হয়। মাআরিফ মৃত্যু নিয়ে নবী ﷺ-এর নামে বর্ণিত একটি কথাও আনে। এ প্রবন্ধ হাদীসগ্রন্থের কোনো পাতায় তা যাচাই করতে পারেনি, তাই উদ্ধৃত করেনি।"
+          },
+          {
+            "en": "Put together, the two readings give the list a shape. Every verb from 80:19 to 80:22 has Allah as its subject: He created, measured, eased, caused to die, gave a grave, and raises. As-Sa'di's phrase, no partner shares in it, applies to the whole line and not only to the last link. A person who accepts that Allah alone brought him into being from a drop and alone will lay him in the earth has little ground left for doubting the step that follows.",
+            "bn": "দুটি পাঠ মিলিয়ে দেখলে তালিকাটি একটা আকার পায়। ৮০:১৯ থেকে ৮০:২২ পর্যন্ত প্রতিটি ক্রিয়ার কর্তা আল্লাহ। তিনি সৃষ্টি করেছেন, মাপ ঠিক করেছেন, সহজ করেছেন, মৃত্যু দিয়েছেন, কবর দিয়েছেন, আর তিনিই ওঠাবেন। সা'দীর কথা, 'এতে কোনো শরিক নেই', শুধু শেষ কড়াটির বেলায় নয়, পুরো শিকলের বেলায় খাটে। যে মানুষ মানে যে আল্লাহ একাই তাকে এক ফোঁটা থেকে অস্তিত্বে এনেছেন আর একাই মাটিতে শোয়াবেন, পরের ধাপ নিয়ে সন্দেহ করার জায়গা তার হাতে খুব একটা থাকে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Dust, Bones and Spreading Out",
+          "bn": "মাটি, হাড় আর ছড়িয়ে পড়া"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir sets two verses beside this one. The first is 30:20: among His signs is that He created you from dust, and then you are human beings spreading out. Its last word, tantashirun, comes from the same root n-sh-r as ansharahu, so the Qur'an uses one root for the first scattering of mankind over the earth and for the raising from the grave. The second is 2:259, where a man is told to look at the bones, how Allah assembles them and then clothes them with flesh.",
+            "bn": "ইবন কাসীর এ আয়াতের পাশে আরও দুটি আয়াত রাখেন। প্রথমটি ৩০:২০: তাঁর নিদর্শনের মধ্যে এও আছে যে তিনি তোমাদের মাটি থেকে সৃষ্টি করেছেন, তারপর তোমরা মানুষ হয়ে ছড়িয়ে পড়ছ। সে আয়াতের শেষ শব্দ 'তানতাশিরূন' এসেছে আনশারাহু-র ধাতু ন-শ-র থেকেই। অর্থাৎ পৃথিবীতে মানুষের প্রথম ছড়িয়ে পড়া আর কবর থেকে ওঠানো, দুটোর জন্যই কুরআন একই ধাতু ব্যবহার করেছে। দ্বিতীয়টি ২:২৫৯, যেখানে একজনকে বলা হয়েছে হাড়গুলোর দিকে তাকাতে, আল্লাহ কীভাবে সেগুলো জোড়া দেন, তারপর গোশত পরিয়ে দেন।"
+          },
+          {
+            "en": "Then Ibn Kathir brings the narration about the tailbone, which he says is established in the Sahih through al-A'mash from Abu Salih from Abu Hurayrah (RA). Its wording, with its grading, is quoted in this module's article on 78:18 and is not repeated here. Before it he relays, from Ibn Abi Hatim, a version from Abu Sa'id (RA) through Darraj Abu as-Samh that carries an extra phrase, and he notes that the Sahih wording does not have this addition. That version is mentioned here only, ungraded, and nothing rests on it.",
+            "bn": "এরপর ইবন কাসীর মেরুদণ্ডের শেষ হাড় নিয়ে বর্ণনাটি আনেন। তিনি বলেন, এটি সহীহে প্রমাণিত, আ'মাশ থেকে, আবু সালিহ থেকে, আবু হুরায়রা (রাঃ) থেকে। এর পূর্ণ ভাষ্য ও মান এ মডিউলের ৭৮:১৮ আয়াতের প্রবন্ধে উদ্ধৃত আছে, এখানে আর পুনরাবৃত্তি করা হলো না। তার আগে তিনি ইবন আবী হাতিম থেকে আবু সাঈদ (রাঃ)-এর একটি বর্ণনা আনেন, যা দাররাজ আবুস সামহের সূত্রে এসেছে এবং তাতে একটি বাড়তি অংশ আছে। ইবন কাসীর নিজেই জানান, সহীহের ভাষ্যে এ বাড়তি অংশ নেই। সে বর্ণনার শুধু উল্লেখ রইল, তার কোনো মান এখানে দেওয়া হয়নি, কিছু তার উপর দাঁড় করানোও হয়নি।"
+          },
+          {
+            "en": "Beyond these, the tafsirs fetched for this verse attach no hadith to it and give no occasion of revelation. Ibn Kathir's abridgement goes on to 80:24, the command to look at his food, and finds there a second proof: plants come to life out of lifeless earth, and so bodies can be brought to life after they have become decayed bones and scattered dust. The surah moves straight from the raising in this verse to a meal, and from the meal back to the raising.",
+            "bn": "এর বাইরে, এ আয়াতের জন্য আনা তাফসীরগুলো এর সঙ্গে আর কোনো হাদীস জুড়ে দেয় না, নাযিলের কোনো প্রেক্ষাপটও বলে না। ইবন কাসীরের সংক্ষিপ্ত সংস্করণ এগিয়ে যায় ৮০:২৪ আয়াতে, যেখানে মানুষকে নিজের খাবারের দিকে তাকাতে বলা হয়েছে। সেখানে তিনি আরেকটা প্রমাণ দেখেন। মরা মাটি থেকে গাছপালা জেগে ওঠে। তেমনি দেহও জীবিত হতে পারে, পচা হাড় আর ছড়ানো ধুলো হয়ে যাওয়ার পরেও। সূরাটি এ আয়াতের পুনরুত্থান থেকে সোজা চলে যায় খাবারের থালায়, আবার থালা থেকে ফিরে আসে পুনরুত্থানে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Stretch Still in My Hands",
+          "bn": "যে সময়টুকু এখনো হাতে"
+        },
+        "p": [
+          {
+            "en": "Of the six steps in this list, a reader has already passed through three. He was created, measured and given his way. Two more, death and the grave, are coming at an hour he does not know, and the last, the raising, waits on Allah's will. The only part of the list in which he acts at all is the stretch he is living now, between the way that was eased and the grave that is waiting. The verses leave that stretch in his hands.",
+            "bn": "এ তালিকার ছয়টি ধাপের তিনটি পাঠক ইতিমধ্যে পেরিয়ে এসেছেন। তাঁকে সৃষ্টি করা হয়েছে, মাপমতো গড়া হয়েছে, পথ দেখানো হয়েছে। আরও দুটি, মৃত্যু আর কবর, আসছে এমন সময়ে যা তিনি জানেন না। আর শেষটি, পুনরুত্থান, অপেক্ষা করছে আল্লাহর ইচ্ছার উপর। পুরো তালিকায় মানুষ নিজে কিছু করে কেবল একটা জায়গায়: এখন যে সময়টা সে কাটাচ্ছে, সহজ করে দেওয়া পথ আর অপেক্ষমাণ কবরের মাঝখানে। আয়াতগুলো এ সময়টুকুই তার হাতে ছেড়ে দিয়েছে।"
+          },
+          {
+            "en": "Both readings of 80:23 point here. On at-Tabari's, what was commanded has not yet been done; on Ibn Kathir's, the raising has not yet come. Either way the time between is still open. So the verse is not only news about the end of the world; it is a reason to look at today. If the raising is certain and its hour is His, the time between is best spent doing what was commanded, while the doing is still possible.",
+            "bn": "৮০:২৩ আয়াতের দুটি পাঠই এ দিকে ইশারা করে। তাবারীর পাঠে, যা আদেশ করা হয়েছিল তা এখনো করা হয়নি। ইবন কাসীরের পাঠে, পুনরুত্থান এখনো আসেনি। যেভাবেই পড়া হোক, মাঝের সময়টা এখনো খোলা। তাই আয়াতটি শুধু দুনিয়ার শেষ নিয়ে খবর নয়, আজকের দিনের দিকে তাকানোর কারণও। পুনরুত্থান যদি নিশ্চিত হয় আর তার সময় যদি তাঁরই হাতে থাকে, তবে মাঝের সময়ের সবচেয়ে ভালো ব্যবহার হলো আদেশ পালন করা, করার সুযোগ থাকতে থাকতেই।"
+          }
+        ]
+      }
+    ]
+  },
   "80:24": {
     "sections": [
       {

@@ -57601,6 +57601,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Only Allah is the Lord most high. Answer to Him above every voice, your own included, and give no one the height that belongs to Him.",
     "lessonBn": "সর্বোচ্চ রব কেবল আল্লাহ। নিজের কণ্ঠসহ সব কণ্ঠের উপরে তাঁর কাছে জবাবদিহি করুন, আর যে উচ্চতা শুধু তাঁর, তা কাউকে দেবেন না।"
+  },
+  "80:22": {
+    "reflectionEn": "Four Arabic words: then, when He wills, He raises him. The verse before has just closed a life: He caused him to die and gave him a grave. Every step in this list has been done to man and not by him. He was created from a drop, measured, given an easy way, made to die and laid in the ground. Now the list does not stop at the grave. The same hand that began him will bring him back, at a time held in His will and not in anyone's guess. Between the grave I have not yet reached and the raising I cannot hasten, I have one stretch of time that is mine to use. What am I filling it with?",
+    "reflectionBn": "আরবিতে চারটি শব্দ: অতঃপর তিনি যখন চাইবেন, তাকে আবার জীবিত করবেন। ঠিক আগের আয়াতে একটা জীবন শেষ হয়েছে। তিনি তাকে মৃত্যু দিয়েছেন, কবরে রেখেছেন। এ তালিকার প্রতিটি ধাপ মানুষের উপর করা হয়েছে, মানুষ নিজে করেনি। এক ফোঁটা পানি থেকে তাকে বানানো হয়েছে, মাপমতো গড়া হয়েছে, পথ সহজ করা হয়েছে, মৃত্যু দেওয়া হয়েছে, মাটিতে শোয়ানো হয়েছে। কিন্তু তালিকা কবরে এসে থামে না। যিনি তাকে শুরু করেছিলেন, তিনিই তাকে ফিরিয়ে আনবেন। কবে, তা তাঁর ইচ্ছার হাতে, কারও অনুমানের হাতে নয়। যে কবরে আমি এখনো পৌঁছাইনি আর যে পুনরুত্থান আমি এগিয়ে আনতে পারি না, এ দুইয়ের মাঝে আমার হাতে একটুখানি সময়। সে সময়টা আমি কী দিয়ে ভরছি?",
+    "pointsEn": [
+      "If every stage from the drop to the grave was done to me, what am I still crediting to myself?",
+      "When I think of being raised, do I picture it as a real appointment or as a distant idea I never examine?",
+      "What would I want to be carrying on the day He brings me back, and have I started carrying it?",
+      "Do I treat the time between now and my grave as mine to waste or as the only time I am given to prepare?",
+      "Whom have I seen laid in the ground this year, and what did that burial ask of me?"
+    ],
+    "pointsBn": [
+      "ফোঁটা থেকে কবর পর্যন্ত প্রতিটি ধাপ যদি আমার উপর করা হয়ে থাকে, তবে এখনো কোন কৃতিত্ব আমি নিজের নামে লিখে রাখছি?",
+      "আবার জীবিত হওয়ার কথা ভাবলে কি সত্যিকারের এক সাক্ষাতের ছবি ভাসে, নাকি দূরের কোনো ধারণা, যা কখনো খতিয়ে দেখিনি?",
+      "যেদিন তিনি আমাকে ফিরিয়ে আনবেন, সেদিন হাতে কী থাকুক বলে আমি চাই? সেটা জোগাড় করা কি শুরু করেছি?",
+      "এখন থেকে কবর পর্যন্ত সময়টাকে আমি কি নষ্ট করার মতো নিজের সম্পদ ভাবি, নাকি প্রস্তুতির একমাত্র সুযোগ?",
+      "এ বছর কাকে কাকে মাটিতে নামাতে দেখেছি, আর সেই দাফন আমার কাছে কী চেয়েছিল?"
+    ],
+    "lessonEn": "The One who brought you from a drop to the grave will raise you when He wills; spend the time before your grave on what you will want that Day.",
+    "lessonBn": "যিনি আপনাকে এক ফোঁটা থেকে কবর পর্যন্ত নিয়ে এসেছেন, তিনি যখন চাইবেন তখনই আপনাকে আবার জীবিত করবেন। তাই কবরের আগের সময়টা খরচ করুন সেদিনের কাজে।"
   }
 };
 
