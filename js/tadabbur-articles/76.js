@@ -1494,5 +1494,157 @@ Object.assign(TADABBUR_ARTICLES, {
         ]
       }
     ]
+  },
+  "76:31": {
+    "sections": [
+      {
+        "h": {
+          "en": "Ten Words to Close al-Insan",
+          "bn": "দশ শব্দে আল-ইনসানের সমাপ্তি"
+        },
+        "p": [
+          {
+            "en": "Yudkhilu man yasha'u fi rahmatihi, wa z-zalimina a'adda lahum 'adhaban aliman: He admits whom He wills into His mercy; and the wrongdoers, He has prepared for them a painful punishment. This is 76:31, ten Arabic words and the last verse of Surat al-Insan. It follows straight on from 76:30, which closed with two of Allah's names, Knowing and Wise. Its first verb carries on the willing of the verses before it, a thread the article on 76:29 follows.",
+            "bn": "ইউদখিলু মান ইয়াশা-উ ফী রাহমাতিহী, ওয়ায যালিমীনা আ'আদ্দা লাহুম 'আযাবান আলীমা: তিনি যাকে চান তাঁর রহমতে দাখিল করেন; আর যালিমরা, তাদের জন্য তিনি প্রস্তুত রেখেছেন যন্ত্রণাদায়ক শাস্তি। এটি ৭৬:৩১, আরবিতে দশটি শব্দ, সূরা আল-ইনসানের শেষ আয়াত। ঠিক আগের আয়াত ৭৬:৩০ শেষ হয়েছিল আল্লাহর দুটি নামে, আলীম ও হাকীম। এ আয়াতের প্রথম ক্রিয়াটি আগের আয়াতগুলোর সেই 'চাওয়া'র ধারাই এগিয়ে নেয়। সে ধারার বিবরণ আছে ৭৬:২৯-এর প্রবন্ধে।"
+          },
+          {
+            "en": "The two halves are not built alike. The first is a verb with Allah as its subject: He admits, and the one admitted is whoever He wills. The second puts the wrongdoers at the front, before any verb, and only then says what has been made ready for them. Mercy is named first and punishment last, so the surah's final word is aliman, painful. The commentators mark the close in their own ways: at-Tabari, the end of the commentary on Surat al-Insan; al-Qurtubi, the surah is concluded; as-Sa'di, with praise to Allah, to whom all favour belongs.",
+            "bn": "আয়াতের দুই ভাগ একই ছাঁচে গড়া নয়। প্রথম ভাগ একটি ক্রিয়া, যার কর্তা আল্লাহ: তিনি দাখিল করেন, আর দাখিল হয় সে-ই, যাকে তিনি চান। দ্বিতীয় ভাগ কোনো ক্রিয়ার আগেই যালিমদের সামনে এনে দাঁড় করায়, তারপর জানায় তাদের জন্য কী তৈরি রাখা হয়েছে। রহমতের নাম আসে আগে, শাস্তির নাম শেষে। ফলে সূরার শেষ শব্দটি দাঁড়ায় আলীম, যন্ত্রণাদায়ক। তাফসীরকারেরা যার যার ভঙ্গিতে সমাপ্তি চিহ্নিত করেন। তাবারী লেখেন, সূরা আল-ইনসানের তাফসীর এখানে শেষ। কুরতুবী লেখেন, সূরা সমাপ্ত। আর সা'দী শেষ করেন আল্লাহর প্রশংসা দিয়ে, সব অনুগ্রহ যাঁর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mercy as a Place Entered",
+          "bn": "রহমত, যার ভেতরে নেওয়া হয়"
+        },
+        "p": [
+          {
+            "en": "Fi rahmatihi, into His mercy. The preposition fi pictures mercy as somewhere a person is brought inside, and the commentators fetched for this verse say where that is. Al-Qurtubi: He admits him into Paradise, rahiman lahu, having mercy on him. In his gloss the mercy is two things at once, the place a person enters and the mercy with which Allah brings him there. He gives no second reading of the word.",
+            "bn": "ফী রাহমাতিহী, তাঁর রহমতে। 'ফী' অব্যয়টি রহমতকে এমন জায়গা হিসেবে দেখায়, যার ভেতরে মানুষকে নিয়ে যাওয়া হয়। সে জায়গা কোনটি, এ আয়াতের জন্য সংগৃহীত তাফসীরগুলো তা বলে দেয়। কুরতুবীর ব্যাখ্যা: তিনি তাকে জান্নাতে দাখিল করেন, রাহিমান লাহু, তার প্রতি দয়া করে। তাঁর ব্যাখ্যায় রহমত একসঙ্গে দুটি জিনিস। একদিকে সেই জায়গা, যেখানে মানুষ প্রবেশ করে। অন্যদিকে সেই দয়া, যা নিয়ে আল্লাহ তাকে সেখানে পৌঁছান। শব্দটির আর কোনো ব্যাখ্যা তিনি দেন না।"
+          },
+          {
+            "en": "At-Tabari also ends at the Garden, but he describes the road to it. Your Lord admits whom He wills of you into His mercy, he says, and then spells out what that admission is made of. He turns to him in repentance, so that he dies repentant of his straying; He forgives him his sins; and He admits him into His Garden. Three acts of Allah come before the entry, and the first reaches the person while he is still alive.",
+            "bn": "তাবারীর ব্যাখ্যাও জান্নাতে গিয়ে থামে, তবে তিনি সেখানে পৌঁছানোর পথটাও দেখান। তিনি বলেন, তোমাদের রব তোমাদের মধ্যে যাকে চান তাঁর রহমতে দাখিল করেন। তারপর খুলে বলেন, এ দাখিল আসলে কী কী নিয়ে গঠিত। আল্লাহ তার তওবা কবুল করে তাকে ফিরিয়ে আনেন, ফলে সে নিজের পথভ্রষ্টতা থেকে তওবা করা অবস্থায় মারা যায়। তারপর তিনি তার গুনাহ মাফ করেন, আর তাকে নিজের জান্নাতে দাখিল করেন। প্রবেশের আগে আল্লাহর তিনটি কাজ, আর প্রথমটি মানুষের কাছে পৌঁছায় সে বেঁচে থাকতেই।"
+          },
+          {
+            "en": "As-Sa'di places the mercy earlier still. He singles him out with His care, 'inayah, he writes; He grants him success in the means of felicity, asbab al-sa'adah; and He guides him to its paths. Where al-Qurtubi names the arrival, as-Sa'di names what Allah does for a person on the way. The three glosses stand at different points on one road: the care and enabling first, then the turning and forgiving, then the Garden.",
+            "bn": "সা'দী রহমতকে রাখেন আরও আগে। তিনি লেখেন, আল্লাহ তাকে নিজের বিশেষ যত্ন, 'ইনায়াহ, দিয়ে আলাদা করে নেন। সৌভাগ্যের উপায়, আসবাবুস সা'আদাহ, অবলম্বনের তাওফীক দেন, আর সেদিকে যাওয়ার পথ দেখান। কুরতুবী নাম নেন গন্তব্যের, আর সা'দী বলেন পথে আল্লাহ মানুষের জন্য কী করেন। তিনটি ব্যাখ্যা যেন একই রাস্তার তিন জায়গায় দাঁড়িয়ে। আগে যত্ন আর তাওফীক, তারপর তওবা কবুল ও মাফ, শেষে জান্নাত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Dying Turned Back to Him",
+          "bn": "তওবার উপর শেষ নিঃশ্বাস"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's gloss has two small features worth slowing down for. The first is a word he adds, minkum, of you. He reads the verse as speaking to its listeners, as 76:30 did: your Lord admits whom He wills of you. The mercy at the surah's close is not described from a distance. It is set in front of the very people who have just been told that a reminder has come to them and that their willing rests on His.",
+            "bn": "তাবারীর ব্যাখ্যায় ছোট দুটি দিক আছে, যেখানে একটু থেমে ভাবা দরকার। প্রথমটি তাঁর যোগ করা একটি শব্দ, মিনকুম, তোমাদের মধ্যে। ৭৬:৩০ যেমন শ্রোতাদের সরাসরি সম্বোধন করেছিল, তিনিও এ আয়াতকে সেভাবেই পড়েন: তোমাদের রব তোমাদের মধ্যে যাকে চান তাঁর রহমতে দাখিল করেন। সূরার শেষে রহমতের কথা তাই দূর থেকে দেওয়া বিবরণ নয়। তা রাখা হয়েছে ঠিক তাদের সামনে, যাদের এইমাত্র বলা হলো, তোমাদের কাছে উপদেশ এসেছে, আর তোমাদের চাওয়া নির্ভর করে তাঁর চাওয়ার উপর।"
+          },
+          {
+            "en": "The second is that both halves of his gloss turn on how a life ends. Whoever is shown mercy dies ta'iban, repentant, of his straying. The wrongdoers, in his next sentence, are those who wronged themselves and died upon their shirk, fa-matu 'ala shirkihim. His gloss names dalalah, straying, in the life of the person shown mercy, and what decides that life, in his wording, is that Allah turned to him and he died repentant. In at-Tabari's reading the verse sorts people by the state in which they die.",
+            "bn": "দ্বিতীয় দিকটি হলো, তাঁর ব্যাখ্যার দুই ভাগই ঘোরে জীবনের শেষটা নিয়ে। রহমত যে পায়, সে মারা যায় তা-ইবান, তওবাকারী হয়ে, নিজের পথভ্রষ্টতা থেকে ফিরে। আর পরের বাক্যে যালিমরা হলো তারা, যারা নিজেদের উপর যুলম করেছে এবং নিজেদের শিরকের উপরই মারা গেছে, ফামাতূ 'আলা শিরকিহিম। লক্ষ করুন, রহমতপ্রাপ্ত মানুষের জীবনেও তিনি দালালাহ, পথভ্রষ্টতার কথা বলেন। তাঁর ভাষায় সে জীবনের ফয়সালা হয় এ দিয়ে যে আল্লাহ তার তওবা কবুল করলেন আর সে তওবাকারী অবস্থায় মারা গেল। তাবারীর পাঠে আয়াতটি মানুষকে ভাগ করে মৃত্যুর সময়ের অবস্থা দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wrongdoers, and Their Wrong",
+          "bn": "যালিম কারা, যুলম কী"
+        },
+        "p": [
+          {
+            "en": "Wa z-zalimina, and the wrongdoers. Al-Baghawi's whole comment on the word is two Arabic words: that is, al-mushrikin, those who associate partners with Allah. Al-Qurtubi's text gives the same gloss inside the paraphrase it relays from the grammarian az-Zajjaj: and He punishes the wrongdoers, that is, the mushrikin. At-Tabari, as above, says those who wronged themselves and died upon their shirk. Three commentators, then, read the word through shirk, and at-Tabari adds whom the wrong was done to: themselves.",
+            "bn": "ওয়ায যালিমীনা, আর যালিমরা। শব্দটির উপর বাগাভীর পুরো মন্তব্য আরবিতে মাত্র দুই শব্দ: অর্থাৎ আল-মুশরিকীন, যারা আল্লাহর সঙ্গে শরীক করে। কুরতুবীর পাঠেও একই ব্যাখ্যা আছে, ব্যাকরণবিদ যাজ্জাজের কাছ থেকে তিনি যে ব্যাখ্যা উদ্ধৃত করেন তার ভেতরে: আর তিনি যালিমদের শাস্তি দেন, অর্থাৎ মুশরিকদের। তাবারী, আগেই দেখা গেছে, বলেন: যারা নিজেদের উপর যুলম করেছে আর শিরকের উপর মারা গেছে। তিনজন তাফসীরকারই শব্দটিকে পড়েন শিরকের আলোয়। তাবারী সঙ্গে যোগ করেন, যুলমটা হয়েছে কার উপর: তাদের নিজেদের উপর।"
+          },
+          {
+            "en": "As-Sa'di describes them by a choice rather than a creed: those who chose wretchedness, al-shaqa', over guidance. He gives the reason for their punishment in two words, bi-zulmihim wa 'udwanihim, for their wrong and their aggression. On the punishment itself, at-Tabari and al-Qurtubi gloss alim alike, mu'lim, muji', painful and hurting, and at-Tabari names it: the punishment of Jahannam, prepared for them in the Hereafter. Al-Qurtubi adds only that the word has been explained before, in Surat al-Baqara and elsewhere.",
+            "bn": "সা'দী তাদের পরিচয় দেন বিশ্বাস দিয়ে নয়, বাছাই দিয়ে: যারা হেদায়াতের বদলে দুর্ভাগ্য, আশ-শাকা, বেছে নিয়েছে। তাদের শাস্তির কারণও তিনি বলেন দুই শব্দে, বিযুলমিহিম ওয়া 'উদওয়ানিহিম, তাদের যুলম আর সীমালঙ্ঘনের দরুন। শাস্তিটা নিয়ে তাবারী ও কুরতুবী আলীম শব্দের একই ব্যাখ্যা দেন: মু'লিম, মূজি', কষ্টদায়ক ও যন্ত্রণাদায়ক। তাবারী শাস্তিটির নামও বলেন: জাহান্নামের শাস্তি, যা আখিরাতে তাদের জন্য প্রস্তুত। কুরতুবী শুধু যোগ করেন, শব্দটির ব্যাখ্যা আগেই সূরা আল-বাকারা ও অন্যান্য জায়গায় দেওয়া হয়েছে।"
+          },
+          {
+            "en": "This verse names a category, the wrongdoers, and states what Allah has prepared for them. It describes what it describes. It licenses nothing against any living person or community, and gives no reader the right to place a particular person in either half of it. Admission to mercy is left with the One who wills it, and at-Tabari's gloss ties the label to how a life ends, which is not yet settled for anyone still alive.",
+            "bn": "এ আয়াত একটি শ্রেণির নাম নেয়, যালিম, আর জানায় আল্লাহ তাদের জন্য কী প্রস্তুত রেখেছেন। আয়াত যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না। নির্দিষ্ট কোনো মানুষকে এর কোনো এক ভাগে বসিয়ে দেওয়ার অধিকারও কোনো পাঠককে দেয় না। রহমতে দাখিল করার ভার তাঁরই হাতে, যিনি তা চান। আর তাবারীর ব্যাখ্যা এ নামটিকে বেঁধেছে জীবনের শেষ অবস্থার সঙ্গে, যা কোনো জীবিত মানুষের বেলায় এখনো চূড়ান্ত হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Guided, or Left Astray",
+          "bn": "পথ দেখানো, পথ হারানো"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir's comment on the verse is a single sentence of creed. That is, he writes, He guides whom He wills and leads astray whom He wills; whoever He guides, none can lead astray, and whoever He leads astray, none can guide. The English abridgment of his commentary gives the same sentence. He does not gloss mercy, wrongdoers or punishment one by one. For him the two halves of the verse are an outcome, and guidance and its absence are Allah's to give.",
+            "bn": "এ আয়াতে ইবন কাসীরের মন্তব্য আকীদার একটিমাত্র বাক্য। তিনি লেখেন, অর্থাৎ তিনি যাকে চান হেদায়াত দেন, যাকে চান পথভ্রষ্ট করেন। যাকে তিনি হেদায়াত দেন, কেউ তাকে পথভ্রষ্ট করতে পারে না; আর যাকে তিনি পথভ্রষ্ট করেন, কেউ তাকে হেদায়াত দিতে পারে না। তাঁর তাফসীরের ইংরেজি সংক্ষিপ্ত রূপেও একই বাক্য। রহমত, যালিম বা শাস্তি, কোনোটির আলাদা ব্যাখ্যা তিনি দেন না। তাঁর কাছে আয়াতের দুই ভাগ একটি পরিণতি, আর হেদায়াত দেওয়া বা না দেওয়া আল্লাহরই এখতিয়ার।"
+          },
+          {
+            "en": "As-Sa'di, as seen above, speaks of the wrongdoers as those who chose wretchedness over guidance, and of their punishment as being for their own wrong. The two commentaries sit side by side, one stressing Allah's will and the other the person's choice and deed, and the verse itself holds both: whom He wills in its first half, a name taken from conduct, the wrongdoers, in its second. This article adds no position of its own to theirs and settles nothing between them.",
+            "bn": "সা'দী, আগেই দেখা গেছে, যালিমদের বলেন তারা, যারা হেদায়াতের বদলে দুর্ভাগ্য বেছে নিয়েছে, আর তাদের শাস্তিকে বলেন তাদের নিজেদের যুলমের ফল। দুই তাফসীর পাশাপাশি দাঁড়িয়ে। একটি জোর দেয় আল্লাহর ইচ্ছার উপর, অন্যটি মানুষের বাছাই আর আমলের উপর। আয়াত নিজেও দুটিকেই ধরে রাখে। প্রথম ভাগে আছে 'যাকে তিনি চান', দ্বিতীয় ভাগে আমল থেকে নেওয়া একটি নাম, যালিম। এ প্রবন্ধ তাঁদের কথার সঙ্গে নিজের কোনো মত যোগ করে না, দুজনের মধ্যে কোনো ফয়সালাও দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verb Left Unspoken",
+          "bn": "না-বলা এক ক্রিয়া"
+        },
+        "p": [
+          {
+            "en": "Grammar gives this verse a question of its own. Wa z-zalimina is accusative, ending in -ina, yet no verb before it takes it as an object, and the verb after it, a'adda, already has its own: for them, a punishment. Why not the nominative, wa z-zalimuna? Al-Qurtubi answers with an implied verb. The sense is wa yu'adhdhibu z-zalimin, and He punishes the wrongdoers, and the word is accusative because that unspoken verb governs it.",
+            "bn": "ব্যাকরণ এ আয়াতে নিজস্ব একটি প্রশ্ন তোলে। ওয়ায যালিমীনা শব্দটি নসব অবস্থায়, শেষে '-ঈনা'। অথচ এর আগের কোনো ক্রিয়া একে কর্ম হিসেবে নেয় না। পরের ক্রিয়া আ'আদ্দার কর্মও আলাদা: তাদের জন্য একটি শাস্তি। তাহলে রফা অবস্থার 'ওয়ায যালিমূনা' নয় কেন? কুরতুবীর উত্তর একটি উহ্য ক্রিয়া। অর্থটা হলো ওয়া ইউ'আযযিবুয যালিমীন, আর তিনি যালিমদের শাস্তি দেন। মুখে না-আসা সেই ক্রিয়াই শব্দটিকে নসবে এনেছে।"
+          },
+          {
+            "en": "He then relays the grammarian az-Zajjaj. The wrongdoers are accusative because what comes before them is accusative: He admits whom He wills, and He punishes the wrongdoers. A'adda lahum, He has prepared for them, then explains the implied verb. The passage supports this with two lines of verse, the second opening, and the wolf, I fear it if I pass by it alone, read as I fear the wolf, I fear it. Az-Zajjaj's verdict: the accusative is the preferred choice, though the nominative would be permissible.",
+            "bn": "তারপর তিনি ব্যাকরণবিদ যাজ্জাজের কথা আনেন। যাজ্জাজের মতে যালিমীনা নসবে, কারণ এর আগের অংশটি নসবে: তিনি যাকে চান দাখিল করেন, আর যালিমদের শাস্তি দেন। আ'আদ্দা লাহুম, তিনি তাদের জন্য প্রস্তুত রেখেছেন, এ কথাটি সেই উহ্য ক্রিয়ার ব্যাখ্যা। এর পক্ষে আলোচনায় দুই চরণ কবিতা আসে। দ্বিতীয় চরণের শুরু: আর নেকড়ে, একা তার পাশ দিয়ে গেলে আমি তাকে ভয় করি। এর অর্থ ধরা হয়, আমি নেকড়েকে ভয় করি, তাকে ভয় করি। যাজ্জাজের রায়: নসবই পছন্দনীয়, যদিও রফাও জায়েয।"
+          },
+          {
+            "en": "Az-Zajjaj adds an everyday sentence to show the same choice: a'taytu Zaydan wa 'Amran a'dadtu lahu birran, I gave Zayd, and 'Amr, I prepared a kindness for him. The accusative 'Amran is preferred, he says, meaning and I was kind to 'Amr. At-Tabari reaches the accusative by a shorter route. He ties wa z-zalimina to a'adda itself and gives the sense plainly: and He prepared for the wrongdoers a painful punishment. The meaning comes out the same in both; the account of the case differs.",
+            "bn": "একই বাছাই বোঝাতে যাজ্জাজ রোজকার ভাষার একটি বাক্যও দেন: আ'তাইতু যাইদান ওয়া 'আমরান আ'দাদতু লাহু বিররান, আমি যায়দকে দিলাম, আর আমর, তার জন্য সদাচার প্রস্তুত রাখলাম। তিনি বলেন, এখানে 'আমরান' নসবে বলাই পছন্দনীয়, অর্থাৎ আর আমি আমরের সঙ্গে সদাচার করলাম। তাবারী নসবে পৌঁছান সংক্ষিপ্ত পথে। তিনি ওয়ায যালিমীনাকে সরাসরি আ'আদ্দার সঙ্গে জোড়েন এবং অর্থটা সোজা করে বলেন: আর তিনি যালিমদের জন্য যন্ত্রণাদায়ক শাস্তি প্রস্তুত রেখেছেন। দুজনের কাছে অর্থ একই দাঁড়ায়, পার্থক্য কেবল শব্দের অবস্থার ব্যাখ্যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why 42:8 Says Zalimun",
+          "bn": "৪২:৮-এ যালিমূন কেন"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi sets beside this a verse that opens the same way. In the surah he calls Ha Mim 'Ayn Sin Qaf, 42:8 reads yudkhilu man yasha'u fi rahmatihi, wa z-zalimuna ma lahum min waliyyin wa la nasir: He admits whom He wills into His mercy, and the wrongdoers have no protector and no helper. There the word is nominative. No verb follows it there that falls on it in meaning, he explains, so it could not be joined to the accusative before it, and it stands as the subject of a new sentence.",
+            "bn": "কুরতুবী এর পাশে রাখেন আরেকটি আয়াত, যার শুরুটা একই। যে সূরাকে তিনি হা-মীম 'আইন-সীন-কাফ বলে উল্লেখ করেন, তার ৪২:৮ আয়াতে আছে: ইউদখিলু মান ইয়াশা-উ ফী রাহমাতিহী, ওয়ায যালিমূনা মা লাহুম মিন ওয়ালিয়্যিন ওয়ালা নাসীর। তিনি যাকে চান তাঁর রহমতে দাখিল করেন, আর যালিমদের কোনো অভিভাবক নেই, কোনো সাহায্যকারীও নেই। সেখানে শব্দটি রফা অবস্থায়। কুরতুবী কারণ বলেন: সেখানে পরে এমন কোনো ক্রিয়া নেই, অর্থের দিক থেকে যার কাজ এ শব্দের উপর পড়ে। ফলে আগের নসব-শব্দের সঙ্গে একে জোড়া যায়নি, তাই এটি নতুন বাক্যের শুরু হয়ে রফায় এসেছে।"
+          },
+          {
+            "en": "Here, by contrast, a'adda lahum 'adhaban, He has prepared for them a punishment, points to and He punishes, so the accusative is allowed. The two verses share their opening words and part at the same word, and in al-Qurtubi's account what decides each case is what comes after it. Two reported readings then keep the question open. Al-Qurtubi records that Aban ibn 'Uthman read wa z-zalimuna, nominative, as a subject, with a'adda lahum as its predicate: and the wrongdoers, He has prepared for them.",
+            "bn": "এখানে কিন্তু আ'আদ্দা লাহুম 'আযাবান, তিনি তাদের জন্য শাস্তি প্রস্তুত রেখেছেন, কথাটি ইঙ্গিত দেয় 'আর তিনি শাস্তি দেন' অর্থের দিকে। তাই নসব বৈধ হয়েছে। দুই আয়াতের শুরুর শব্দগুলো এক, আলাদা হয়েছে ঠিক একই শব্দে। কুরতুবীর বিবরণে দুই জায়গাতেই ফয়সালা করে শব্দটির পরে যা আসে তা। এরপর দুটি বর্ণিত কিরাআত প্রশ্নটিকে খোলা রাখে। কুরতুবী উল্লেখ করেন, আবান ইবন উসমান পড়েছেন 'ওয়ায যালিমূনা', রফা অবস্থায়, বাক্যের উদ্দেশ্য হিসেবে, আর আ'আদ্দা লাহুম তার বিধেয়: আর যালিমরা, তিনি তাদের জন্য প্রস্তুত রেখেছেন।"
+          },
+          {
+            "en": "At-Tabari records, with the words it is mentioned, that in the reading of 'Abd Allah the clause runs wa li-z-zalimina a'adda lahum, with the preposition li, for, repeated: and for the wrongdoers, He has prepared for them. The Arabs do that, he says, and cites two lines of verse; in one, bi is doubled in 'an bima bihi, where plain speech would say 'amma bihi. Neither commentator weighs these readings against the text recited, which reads wa z-zalimina, and this article weighs none of them.",
+            "bn": "তাবারী 'বলা হয়' কথাটি দিয়ে জানান, আবদুল্লাহর কিরাআতে বাক্যটি এমন: ওয়া লিযযালিমীনা আ'আদ্দা লাহুম, 'লি' অব্যয়টি, যার অর্থ 'জন্য', দুবার এসেছে। অর্থাৎ, আর যালিমদের জন্য, তিনি তাদের জন্য প্রস্তুত রেখেছেন। তাবারী বলেন, আরবরা এমনটা করে থাকে, আর প্রমাণ হিসেবে দুটি কবিতার চরণ আনেন। একটিতে 'আন বিমা বিহী' কথায় 'বি' দুবার এসেছে, অথচ সাধারণ কথায় হতো 'আম্মা বিহী'। পঠিত পাঠ হলো ওয়ায যালিমীনা। দুই তাফসীরকারের কেউ এ কিরাআতগুলোকে তার সঙ্গে মেপে দেখেন না, এ প্রবন্ধও কোনোটির পক্ষ নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Last Verse Leaves",
+          "bn": "শেষ আয়াত যা রেখে যায়"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith or an occasion of revelation to it, and none is offered here. Ma'arif al-Qur'an, whose commentary groups this verse with those before it, closes its treatment of the surah at the verse on man's strongly made frame and does not comment on this verse separately. The reader is left with the verse itself and the short glosses above, and they are enough to work with.",
+            "bn": "এ আয়াতের জন্য সংগৃহীত কোনো তাফসীর এর সঙ্গে কোনো হাদীস বা নাযিলের প্রেক্ষাপট যুক্ত করে না, তাই এখানেও কিছু দেওয়া হলো না। মাআরিফুল কুরআন এ আয়াতকে আগের আয়াতগুলোর সঙ্গে এক দলে রেখে আলোচনা করে। মানুষের মজবুত গঠনের আয়াতে এসে সে সূরার আলোচনা শেষ করে, এ আয়াতের উপর আলাদা কিছু বলে না। পাঠকের হাতে তাই থাকে আয়াতটি আর উপরের সংক্ষিপ্ত ব্যাখ্যাগুলো। কাজ করার জন্য এটুকুই যথেষ্ট।"
+          },
+          {
+            "en": "Read as a whole, the verse leaves a reader two things to do, both drawn from the glosses above. The first is to ask for the mercy rather than assume it, since in every gloss it is something Allah does: admitting, turning to a person, granting the means and guiding along them. The other is to take at-Tabari's reading to heart while there is still time. The person he describes as shown mercy had strayed and died repentant; the wrongdoers died on what they were.",
+            "bn": "পুরো আয়াত একসঙ্গে পড়লে পাঠকের সামনে দুটি কাজ থাকে, দুটিই উপরের ব্যাখ্যা থেকে নেওয়া। প্রথমটি হলো রহমত ধরে না নিয়ে তা চাওয়া। কারণ প্রতিটি ব্যাখ্যায় রহমত আল্লাহর কাজ: দাখিল করা, মানুষের তওবা কবুল করে তাকে ফেরানো, উপায় দান করা আর সে পথে চালানো। দ্বিতীয়টি হলো সময় থাকতে তাবারীর ব্যাখ্যাকে মনে গেঁথে নেওয়া। তাঁর বর্ণনায় রহমত যে পেয়েছে, সে-ও একসময় পথ হারিয়েছিল, কিন্তু তওবা করে মারা গেছে। আর যালিমরা মারা গেছে যে অবস্থায় ছিল, সে অবস্থাতেই।"
+          },
+          {
+            "en": "Four verses earlier, 76:27 turned to people who love the immediate and leave a heavy Day behind them; that verse has its own article to come. Here the surah, which opened by asking whether there came on man a stretch of time when he was not yet a thing mentioned, ends by naming where he can be brought: into His mercy. Al-Qurtubi ends his comment with al-hamdu lillah, praise be to Allah, and then a last line: the surah is concluded.",
+            "bn": "চারটি আয়াত আগে ৭৬:২৭ কথা বলেছিল তাদের নিয়ে, যারা নগদ দুনিয়া ভালোবাসে আর এক ভারী দিনকে পেছনে ফেলে রাখে। সে আয়াতের প্রবন্ধ আলাদা করে আসবে। যে সূরা শুরু হয়েছিল এ প্রশ্নে, মানুষের উপর কি এমন এক কাল আসেনি, যখন সে উল্লেখযোগ্য কিছুই ছিল না, সে সূরা শেষ হয় মানুষকে কোথায় নেওয়া যায় তার নাম নিয়ে: তাঁর রহমতে। কুরতুবী তাঁর আলোচনা শেষ করেন আলহামদু লিল্লাহ বলে, সব প্রশংসা আল্লাহর। তারপর শেষ লাইন: সূরা সমাপ্ত।"
+          }
+        ]
+      }
+    ]
   }
 });

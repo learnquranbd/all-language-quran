@@ -57401,6 +57401,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The Garden's gifts, companions included, are promised to those who fear their Lord. Keep your eyes, words and home clean now, and leave the details of the reward to Allah's generosity.",
     "lessonBn": "সঙ্গিনীসহ জান্নাতের সব নিয়ামতের ওয়াদা তাদের জন্য, যারা রবকে ভয় করে। চোখ, কথা আর ঘর এখনই পবিত্র রাখুন, আর পুরস্কারের খুঁটিনাটি ছেড়ে দিন আল্লাহর দানশীলতার উপর।"
+  },
+  "76:31": {
+    "reflectionEn": "Surat al-Insan ends on ten Arabic words in two halves. In the first, Allah admits whom He wills into His mercy. In the second, the wrongdoers find a painful punishment already prepared for them. Mercy comes first, and it comes as His act: He brings a person in. The punishment is tied to a name drawn from conduct, the wrongdoers. Some read the mercy as Allah turning a straying person back, so that he dies repentant and is forgiven. Others read it as His care, opening the means of good and guiding a person along them. Either way, the mercy is His to give and mine to ask for. As my own life moves towards its close, which way is it turning?",
+    "reflectionBn": "সূরা আল-ইনসান শেষ হয় আরবি দশটি শব্দে, দুই ভাগে। প্রথম ভাগে আল্লাহ যাকে চান তাঁর রহমতে দাখিল করেন। দ্বিতীয় ভাগে যালিমদের জন্য যন্ত্রণাদায়ক শাস্তি আগে থেকেই তৈরি। রহমতের কথা আগে, আর তা আসে তাঁর কাজ হয়ে: তিনিই মানুষকে ভেতরে নিয়ে যান। শাস্তি জুড়ে আছে আমল থেকে পাওয়া এক নামের সঙ্গে, যালিম। কেউ রহমতকে বোঝেন এভাবে: পথহারা মানুষকে আল্লাহ ফিরিয়ে আনেন, সে তওবার উপর মারা যায়, তাকে মাফ করা হয়। কেউ বোঝেন তাঁর বিশেষ যত্ন হিসেবে, যা কল্যাণের উপায় খুলে দেয় আর সে পথে চালায়। যেভাবেই পড়ি, রহমত দেওয়া তাঁর কাজ, চাওয়া আমার। আমার জীবন যে শেষের দিকে এগোচ্ছে, তার মুখ কোন দিকে ঘুরছে?",
+    "pointsEn": [
+      "If my life closed this week, would it close turned back to Allah in repentance, or still on a road I keep meaning to leave?",
+      "Mercy here is something Allah brings a person into. Do I ask Him for it, or treat it as already mine?",
+      "Is there a wrong I do to myself that I have quietly stopped calling a wrong?",
+      "When I read of a punishment already prepared, do I think first of other people, or of my own deeds?",
+      "Which means of good has Allah opened in front of me that I have not yet walked through?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহেই যদি আমার জীবন শেষ হয়, তা কি তওবা করে আল্লাহর দিকে ফেরা অবস্থায় শেষ হবে, নাকি এমন পথে, যা ছাড়ব ছাড়ব করেও ছাড়ছি না?",
+      "এখানে রহমত এমন কিছু, যার ভেতরে আল্লাহ মানুষকে নিয়ে যান। আমি কি তাঁর কাছে তা চাই, নাকি ধরে নিই যে ওটা আমার হাতেই আছে?",
+      "নিজের উপর এমন কোনো যুলম কি আমি করে চলেছি, যাকে যুলম বলা চুপচাপ বন্ধ করে দিয়েছি?",
+      "আগে থেকে তৈরি শাস্তির কথা পড়লে আমার মাথায় প্রথমে কারা আসে, অন্য লোকেরা, নাকি আমার নিজের আমল?",
+      "কল্যাণের কোন দরজা আল্লাহ আমার সামনে খুলে রেখেছেন, যা দিয়ে আমি এখনো ঢুকিনি?"
+    ],
+    "lessonEn": "Ask Allah to bring you into His mercy rather than assuming you are inside it, and turn back to Him while your life is still open.",
+    "lessonBn": "আল্লাহর রহমতের ভেতরে আছেন বলে ধরে না নিয়ে তাঁর কাছে সে রহমতে প্রবেশ চান, আর জীবন থাকতে থাকতেই তওবা করে তাঁর দিকে ফিরুন।"
   }
 };
 
