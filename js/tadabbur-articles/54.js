@@ -751,6 +751,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "54:11": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Prayer, Then the Fa'",
+          "bn": "দোয়া, তারপর একটি ফা"
+        },
+        "p": [
+          {
+            "en": "Fa-fatahna abwaba s-sama'i bi-ma'in munhamir: so We opened the gates of the sky with water munhamir, a word taken up below. The verse is five Arabic words, and so is the prayer before it. In 54:9 the people of Nuh (AS) deny Allah's servant, call him mad and drive him back; in 54:10 he calls on his Lord, anni maghlubun fa-ntasir, I am overpowered, so help. Then comes this verse, and the speaker changes from Nuh (AS) to Allah, speaking as We.",
+            "bn": "ফাফাতাহনা আবওয়াবাস সামায়ি বিমায়িম মুনহামির: অতঃপর আমি আকাশের দরজাগুলো খুলে দিলাম মুনহামির পানি দিয়ে। মুনহামির শব্দটি নিয়ে কথা হবে নিচে। আয়াতটি আরবিতে পাঁচ শব্দের, ঠিক আগের আয়াতের দোয়াটিও পাঁচ শব্দের। ৫৪:৯ আয়াতে নূহ (আঃ)-এর কওম আল্লাহর বান্দাকে মিথ্যাবাদী বলে, পাগল বলে, তাড়িয়ে দেয়। ৫৪:১০ আয়াতে তিনি রবকে ডাকেন: আন্নী মাগলূবুন ফানতাসির, আমি পরাস্ত, তুমি প্রতিবিধান করো। তারপরই এই আয়াত। বক্তা বদলে যান। এবার কথা বলছেন আল্লাহ নিজে, 'আমি' বলে।"
+          },
+          {
+            "en": "The verse opens with fa, the particle of consequence, and the commentators spell out what it joins. At-Tabari paraphrases: so We opened, when Nuh called on Us seeking Our rescue against his people. The Muyassar, which explains 54:11 and 54:12 as one unit, begins with fa-ajabna du'a'ahu, so We answered his prayer. As-Sa'di writes that Allah answered his request and took his side against his people. Al-Qurtubi gives the same answer with one step added: We answered his prayer and commanded him to take the ship.",
+            "bn": "আয়াত শুরু হয় ফা দিয়ে, যে হরফ ফলাফল বোঝায়। কোন জিনিসকে কোন জিনিসের সঙ্গে সে জুড়ছে, মুফাসসিররা তা খুলে বলেছেন। তাবারীর ভাষ্যে: নূহ যখন তাঁর কওমের বিরুদ্ধে আমার কাছে উদ্ধার চেয়ে ডাকলেন, তখন আমি খুলে দিলাম। মুয়াসসার ৫৪:১১ ও ৫৪:১২ একসঙ্গে ব্যাখ্যা করে, আর শুরু করে ফাআজাবনা দুআআহু দিয়ে: আমি তাঁর দোয়া কবুল করলাম। সা'দী লেখেন, আল্লাহ তাঁর আবেদনে সাড়া দিলেন এবং তাঁর কওমের বিরুদ্ধে তাঁর পক্ষ নিলেন। কুরতুবীও একই জবাবের কথা বলেন, তবে মাঝে একটি ধাপ যোগ করেন: আমি তাঁর দোয়া কবুল করলাম এবং তাঁকে নৌকা বানিয়ে নিতে আদেশ দিলাম।"
+          },
+          {
+            "en": "That added step matters for reading the verse. The fa ties the opening of the sky to the prayer as its result; in al-Qurtubi's telling it does not erase the work that came between them, and the building of the ark is told elsewhere, from 11:37 on. This article stays with the five words: the plea, the gates, the water, the verb's reading and the reports.",
+            "bn": "এই বাড়তি ধাপটি আয়াত বোঝার জন্য জরুরি। ফা আকাশ খোলাকে দোয়ার ফল হিসেবে জুড়ে দেয়। কিন্তু কুরতুবীর বর্ণনায় এর মানে এই নয় যে মাঝখানের কাজটুকু বাদ পড়ে গেল। নৌকা তৈরির কাহিনি অন্যত্র আছে, ১১:৩৭ থেকে। এই আলোচনা থাকবে আয়াতের পাঁচটি শব্দের সঙ্গেই: আকুতি, আকাশের দরজা, পানি, ক্রিয়াটির কিরাআত আর বর্ণনাগুলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Overpowered, Then Answered",
+          "bn": "পরাস্ত, তারপর সাড়া"
+        },
+        "p": [
+          {
+            "en": "The prayer this verse answers is short, and the commentators read it as a plea. Ibn Kathir, in the abridged English that covers 54:9 to 54:17, glosses the prayer as: I am weak and cannot overcome or resist my people, so help Your religion. In that reading what Nuh (AS) asks for is help for the message he carried. The word maghlub admits the limit of a man's strength, and it is said to Him whose strength has no limit. That is the posture of a servant, and the very next verse is the answer.",
+            "bn": "যে দোয়ার জবাব এই আয়াত, তা খুবই ছোট, আর মুফাসসিররা একে আকুতি হিসেবেই পড়েন। ইবন কাসীর, ৫৪:৯ থেকে ৫৪:১৭ পর্যন্ত একসঙ্গে আলোচনা করা সংক্ষিপ্ত ইংরেজি তাফসীরে, দোয়াটির ব্যাখ্যা দেন এভাবে: আমি দুর্বল, আমার কওমকে আমি পরাস্ত করতে পারি না, ঠেকাতেও পারি না, তাই তোমার দ্বীনকে সাহায্য করো। এই পাঠে নূহ (আঃ) সাহায্য চাইছেন তাঁর বয়ে আনা বার্তার জন্য। মাগলূব শব্দে মানুষের শক্তির সীমা স্বীকার করা হয়, আর তা বলা হয় তাঁকে, যাঁর শক্তির কোনো সীমা নেই। এ এক বান্দার ভঙ্গি, আর ঠিক পরের আয়াতটিই তার জবাব।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, commenting on 54:9 to 54:11 together, places the prayer at the end of long endurance. His people rebuked and threatened him, and on another occasion threatened to stone him, as 26:116 records. Ma'arif also relays, through 'Abd ibn Humayd, a report from Mujahid about how his people treated him and how he prayed for them; the text fetched gives it no grading, and nothing here is built on it. The length of his stay among them is given in 29:14.",
+            "bn": "মাআরিফুল কুরআন ৫৪:৯ থেকে ৫৪:১১ একসঙ্গে আলোচনা করে, আর দোয়াটিকে রাখে দীর্ঘ সবরের শেষ প্রান্তে। তাঁর কওম তাঁকে ধমক দিত, ভয় দেখাত। আরেক জায়গায় তারা তাঁকে পাথর মেরে হত্যার হুমকিও দিয়েছিল, যা ২৬:১১৬ আয়াতে আছে। মাআরিফ আবদ ইবন হুমাইদের সূত্রে মুজাহিদের একটি বর্ণনাও আনে, তাঁর কওম তাঁর সঙ্গে কেমন আচরণ করত আর তিনি তাদের জন্য কী দোয়া করতেন সে বিষয়ে। যে লেখা আনা হয়েছে তাতে এর কোনো মান নির্ণয় নেই, তাই এখানে এর উপর কিছু দাঁড় করানো হচ্ছে না। তাদের মাঝে তিনি কত দিন ছিলেন, তা আছে ২৯:১৪ আয়াতে।"
+          },
+          {
+            "en": "Ma'arif's own summary is that when the situation became intolerable and he could no longer resist his people, he invoked Allah to help him against them, and Allah opened the gates of the sky with torrential rain. The order is worth keeping: patience first, then a plea, then an answer that came from Allah alone. None of it is weakness on the prophet's part. It is a servant telling his Lord the truth of his state, and asking.",
+            "bn": "মাআরিফের নিজের সারকথা হলো: পরিস্থিতি যখন অসহনীয় হয়ে উঠল এবং কওমকে ঠেকানোর সামর্থ্য আর রইল না, তখন তিনি তাদের বিরুদ্ধে আল্লাহর সাহায্য চাইলেন। আল্লাহ তখন প্রবল বর্ষণে আকাশের দরজা খুলে দিলেন। ক্রমটা মনে রাখার মতো। আগে সবর, তারপর আকুতি, তারপর জবাব, যা এসেছে কেবল আল্লাহর কাছ থেকে। এর কোথাও নবীর দুর্বলতা নেই। আছে এক বান্দা, যিনি রবকে নিজের অবস্থার সত্যটা জানাচ্ছেন এবং চাইছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bolts Drawn Back",
+          "bn": "খুলে গেল আকাশের খিল"
+        },
+        "p": [
+          {
+            "en": "Abwab as-sama', the gates of the sky. Al-Qurtubi records two understandings, each introduced with it has been said. In the first, the opening means undoing its ritaj, the fastenings of its doors, and widening its paths, so that the water had passages it had not had before. The second, which al-Qurtubi attributes to 'Ali (RA), connects the gates with al-majarra, the Milky Way. Ibn Kathir relays that view as a report from Ibn Abi Hatim, in which Ibn al-Kawwa' asked 'Ali about al-majarra.",
+            "bn": "আবওয়াবুস সামা, আকাশের দরজাগুলো। কুরতুবী দুটি ব্যাখ্যা উল্লেখ করেন, দুটিই 'বলা হয়' দিয়ে শুরু। প্রথমটিতে খোলা মানে আকাশের রিতাজ, অর্থাৎ দরজার খিল খুলে দেওয়া এবং তার পথগুলো প্রশস্ত করা, যাতে পানি এমন পথ পায় যা আগে ছিল না। দ্বিতীয়টি কুরতুবী আলী (রাঃ)-এর বলে উল্লেখ করেন। তাতে দরজাগুলোকে যুক্ত করা হয় আল-মাজাররা, অর্থাৎ ছায়াপথের সঙ্গে। ইবন কাসীর এই মতটি আনেন ইবন আবী হাতিমের এক বর্ণনা হিসেবে, যেখানে ইবনুল কাওয়া আলী (রাঃ)-কে মাজাররা সম্পর্কে জিজ্ঞেস করেছিলেন।"
+          },
+          {
+            "en": "Neither commentator grades the report from 'Ali (RA), and it is not a saying of the Prophet ﷺ. It is mentioned so the reader knows the view exists, and nothing here is built on it. Al-Qurtubi sets the two side by side without choosing, and they stay side by side here. What the verse itself fixes is the agent and the direction: the opening is Allah's, spoken in the first person, and the water comes from above, through gates He opened.",
+            "bn": "আলী (রাঃ)-এর বর্ণনাটির মান দুই মুফাসসিরের কেউই নির্ণয় করেননি, আর এটি নবী ﷺ-এর বাণীও নয়। পাঠক যাতে জানেন এমন একটি মত আছে, শুধু সেজন্যই উল্লেখ করা হলো, এর উপর কিছু দাঁড় করানো হচ্ছে না। কুরতুবী দুটি মত পাশাপাশি রেখেছেন, কোনোটি বেছে নেননি। এখানেও তা পাশাপাশিই থাকল। আয়াত নিজে যা নিশ্চিত করে তা হলো কর্তা আর দিক। খুলেছেন আল্লাহ, নিজেই 'আমি' বলে। আর পানি এসেছে উপর থেকে, তাঁর খুলে দেওয়া দরজা দিয়ে।"
+          },
+          {
+            "en": "The phrase has company in the Qur'an, and the root f-t-h, to open, runs through each instance. In 7:40 the gates of the sky are not opened for those who deny Allah's signs and turn from them in arrogance. In 15:14 Allah speaks of opening a gate from the sky for deniers who would still not believe. In 78:19 the sky is opened and becomes gates. Here the opening is neither withheld nor supposed. It happens, and what comes through it is water.",
+            "bn": "কুরআনে এই কথার আরও সঙ্গী আছে, আর প্রতিটিতেই আছে ফ-ত-হ ধাতু, যার অর্থ খোলা। ৭:৪০ আয়াতে যারা আল্লাহর আয়াতকে মিথ্যা বলে আর অহংকারে মুখ ফিরিয়ে নেয়, তাদের জন্য আকাশের দরজা খোলা হবে না। ১৫:১৪ আয়াতে আল্লাহ বলেন, অস্বীকারকারীদের জন্য আকাশের একটি দরজা খুলে দিলেও তারা ঈমান আনত না। ৭৮:১৯ আয়াতে আকাশ খুলে দেওয়া হবে, আর তা হয়ে যাবে অনেক দরজা। এখানে খোলাটা অস্বীকৃতিও নয়, অনুমানও নয়। সত্যিই খুলেছে, আর তা দিয়ে নেমেছে পানি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Plenty, or Force of Flow",
+          "bn": "প্রাচুর্য, নাকি প্রবল ধারা"
+        },
+        "p": [
+          {
+            "en": "Munhamir describes the water, and the commentators give two glosses that sit close together. The first is quantity. Ibn Kathir, in Arabic and in the English abridgement, records as-Suddi saying it means abundant, kathir, and al-Qurtubi opens his comment with the same gloss under as-Suddi's name. Ibn Kathir's Arabic gives kathir again in the report he relays from Ibn 'Abbas (RA) through Ibn Jurayj. As-Sa'di goes a step further: kathir jiddan mutatabi', very abundant and following on without a break.",
+            "bn": "মুনহামির পানির বিশেষণ, আর মুফাসসিররা এর দুটি কাছাকাছি ব্যাখ্যা দেন। প্রথমটি পরিমাণের। ইবন কাসীর, আরবি তাফসীরে এবং সংক্ষিপ্ত ইংরেজি তাফসীরে, সুদ্দীর কথা আনেন: এর অর্থ কাসীর, প্রচুর। কুরতুবীও সুদ্দীর নামে একই ব্যাখ্যা দিয়ে তাঁর আলোচনা শুরু করেন। ইবন জুরাইজের সূত্রে ইবন আব্বাস (রাঃ)-এর যে বর্ণনা ইবন কাসীর আনেন, তাঁর আরবি পাঠে সেখানেও আছে কাসীর। সা'দী আরও এক ধাপ এগিয়ে বলেন: কাসীরুন জিদ্দান মুতাতাবি, অতি প্রচুর, একটানা, বিরতিহীন।"
+          },
+          {
+            "en": "The second gloss is force of flow. At-Tabari explains munhamir as al-mundafiq, gushing out, and supports it with a line of Imru' al-Qays describing a rainstorm, in which a burst of rain on the south wind is called munhamir. He then gives, with its chain through Ibn Humayd and Mihran, Sufyan's gloss: yansabbu nsibaban, it pours, a pouring out. Al-Baghawi writes munsabbun nsibaban shadidan, pouring with great force. Al-Qurtubi records this second gloss too, under it has been said, and quotes the same line.",
+            "bn": "দ্বিতীয় ব্যাখ্যাটি ধারার জোরের। তাবারী মুনহামিরের অর্থ করেন আল-মুনদাফিক, উপচে ছুটে আসা। প্রমাণ হিসেবে আনেন ইমরুল কায়সের এক পঙ্‌ক্তি, যেখানে কবি এক ঝড়বৃষ্টির ছবি আঁকেন, আর দক্ষিণা বাতাসে ভর করা বৃষ্টির ঝাপটাকে বলেন মুনহামির। তারপর ইবন হুমাইদ ও মিহরানের সূত্রে আনেন সুফিয়ানের ব্যাখ্যা: ইয়ানসাব্বু ইনসিবাবা, ঢেলে পড়ে, ঢালার মতো ঢেলে পড়ে। বাগাভী লেখেন: মুনসাব্বুন ইনসিবাবান শাদীদা, প্রবল বেগে ঢেলে পড়া। কুরতুবীও 'বলা হয়' দিয়ে এই দ্বিতীয় ব্যাখ্যা আনেন, আর একই পঙ্‌ক্তি উদ্ধৃত করেন।"
+          },
+          {
+            "en": "The two glosses do not compete, and one fetched commentary joins them outright. The Muyassar renders the phrase as ma' kathir mutadaffiq, abundant water, streaming. Abundance answers how much; pouring answers how it came. Read together, the commentators describe water that was both great in amount and hard in its falling, and none of them argues that one gloss shuts out the other.",
+            "bn": "দুই ব্যাখ্যার মধ্যে কোনো লড়াই নেই, আর একটি তাফসীর সরাসরি দুটিকে এক করেছে। মুয়াসসার অংশটির অর্থ করে মাউন কাসীরুন মুতাদাফফিক: প্রচুর পানি, উপচে ছুটে আসা। প্রাচুর্য বলে কতটা, আর ঢেলে পড়া বলে কীভাবে এল। একসঙ্গে পড়লে মুফাসসিররা এমন পানির ছবি দেন, যা পরিমাণেও বিপুল, পড়ার বেগেও প্রবল। তাঁদের কেউ বলেননি যে একটি ব্যাখ্যা অন্যটিকে বাতিল করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tears, Talk and Open Hands",
+          "bn": "অশ্রু, কথা আর খোলা হাত"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi then turns to the root. Al-hamr, he says, is as-sabb, pouring; one says hamara of water and of tears when they pour. The word also reaches beyond liquid. Hamara is said of a man who talks much and fast, and hamara lahu min malihi means he gave to him from his wealth. In each use something comes out in quantity and without holding back: water from the sky, tears from an eye, words from a mouth, wealth from a hand.",
+            "bn": "এরপর কুরতুবী ধাতুর দিকে যান। তিনি বলেন, আল-হামর মানে আস-সাব্ব, ঢালা। পানি আর চোখের জল যখন ঢেলে পড়ে, তখন বলা হয় হামারা। শব্দটা শুধু তরলে আটকে নেই। কেউ বেশি আর দ্রুত কথা বললেও তাকে বলা হয় হামারা। আর হামারা লাহু মিন মালিহি মানে সে তাকে নিজের সম্পদ থেকে দিল। প্রতিটি ব্যবহারে কিছু একটা বেরিয়ে আসে প্রচুর পরিমাণে, আটকে না রেখে। আকাশ থেকে পানি, চোখ থেকে অশ্রু, মুখ থেকে কথা, হাত থেকে সম্পদ।"
+          },
+          {
+            "en": "For the sense of abundance al-Qurtubi quotes an unnamed poet speaking to his own eyes: a-'ayniyya juda bi-d-dumu'i l-hawamiri, my eyes, be generous with pouring tears (our translation), in grief for the best of Ma'add, nomad or settled. The poet uses for weeping the same root the Qur'an uses here for the sky. In ordinary Arabic, then, the root that carries the flood is also the root for tears that will not stop.",
+            "bn": "প্রাচুর্যের অর্থ বোঝাতে কুরতুবী এক অনামা কবির পঙ্‌ক্তি আনেন। কবি নিজের চোখকে বলছেন: আআইনাইয়া জূদা বিদ্দুমূইল হাওয়ামিরি, হে আমার দুই চোখ, ঝরঝর অশ্রু ঢেলে দানশীল হও (আমাদের অনুবাদ)। শোক মাআদ গোত্রের সেরা মানুষটির জন্য, সে মরুবাসী হোক বা জনপদবাসী। কুরআন এখানে আকাশের জন্য যে ধাতু ব্যবহার করেছে, কবি কান্নার জন্য সেই ধাতুই ব্যবহার করেছেন। অর্থাৎ সাধারণ আরবিতে যে ধাতু প্লাবন বহন করে, সেই ধাতুই থামতে না চাওয়া অশ্রুরও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fatahna or Fattahna",
+          "bn": "ফাতাহনা, নাকি ফাত্তাহনা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records a difference in reading the verb. Ibn 'Amir and Ya'qub read fa-fattahna, with the ta' doubled, which he explains with one phrase, 'ala t-taktir, for multiplying the action. The rest read fa-fatahna, with a single ta'. Al-Qurtubi names the readers and gives the reason for the doubled form, and he does not prefer either. The Arabic text shown with this verse has the single form.",
+            "bn": "ক্রিয়াটির পাঠে একটি পার্থক্যের কথা কুরতুবী উল্লেখ করেন। ইবন আমির ও ইয়াকূব পড়েছেন ফাফাত্তাহনা, তা হরফে তাশদীদ দিয়ে। কুরতুবী এর কারণ বলেন এক কথায়: আলাত তাকসীর, অর্থাৎ কাজটিকে বহুগুণ বোঝাতে। বাকিরা পড়েছেন ফাফাতাহনা, তাশদীদ ছাড়া। কুরতুবী কারীদের নাম বলেন, তাশদীদওয়ালা রূপের কারণ বলেন, কিন্তু কোনোটিকে প্রাধান্য দেন না। এই আয়াতের সঙ্গে যে আরবি পাঠ দেখানো হয়েছে, তাতে তাশদীদ নেই।"
+          },
+          {
+            "en": "Al-Qurtubi gives no further reason, but the plural object is at least consistent with a verb of many-ness: the gates are abwab, many, not a single bab. The single form says the same event more plainly. Either way the opening was of more than one gate, and either way it is Allah who speaks, in the first person plural, as the One who opened.",
+            "bn": "কুরতুবী এর বেশি কারণ দেননি। তবে এটুকু বলা যায় যে ক্রিয়ার কর্ম বহুবচন, আবওয়াব, অনেক দরজা, একটিমাত্র বাব নয়। বহুগুণ বোঝানো ক্রিয়ার সঙ্গে তা মানানসই। তাশদীদ ছাড়া রূপটি একই ঘটনা বলে আরও সাদামাটাভাবে। যেভাবেই পড়া হোক, খুলেছে একাধিক দরজা। যেভাবেই পড়া হোক, যিনি খুললেন তিনি আল্লাহ, যিনি নিজেই 'আমি' বলে কথা বলছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Forty Days, by Report",
+          "bn": "চল্লিশ দিন, বর্ণনার সূত্রে"
+        },
+        "p": [
+          {
+            "en": "Some reports add details the verse itself does not give. Ibn Kathir relays through Ibn Jurayj a report from Ibn 'Abbas (RA); in the English abridgement's wording, the water that fell from the sky before that day and ever since came from clouds, but that day the gates were opened and the water did not come from clouds. That report is discussed at 54:12 and is not repeated at length here. Al-Qurtubi gives Ibn 'Abbas's words more briefly: without cloud, and it did not let up for forty days.",
+            "bn": "কিছু বর্ণনা এমন খুঁটিনাটি যোগ করে, যা আয়াতে নেই। ইবন কাসীর ইবন জুরাইজের সূত্রে ইবন আব্বাস (রাঃ)-এর একটি বর্ণনা আনেন। সংক্ষিপ্ত ইংরেজি তাফসীরের ভাষায়: সেদিনের আগে আর পরে আকাশ থেকে যত পানি পড়েছে, সবই মেঘ থেকে। কিন্তু সেদিন আকাশের দরজা খুলে দেওয়া হয়েছিল, পানি মেঘ থেকে আসেনি। ৫৪:১২ আয়াতের আলোচনায় এ বর্ণনা এসেছে, তাই এখানে বিস্তারিত বলা হচ্ছে না। কুরতুবী ইবন আব্বাসের কথা আনেন আরও সংক্ষেপে: মেঘ ছাড়াই, আর চল্লিশ দিন তা থামেনি।"
+          },
+          {
+            "en": "Al-Baghawi has the forty days without naming anyone: it poured with great force and did not stop for forty days. He then records a saying of Yaman: it filled all that lies between the sky and the earth. None of these is a saying of the Prophet ﷺ, and none comes with a grading in the texts fetched. The verse names no number of days and no depth, and this article adds no figure of its own.",
+            "bn": "বাগাভীতেও চল্লিশ দিনের কথা আছে, তবে কারও নাম ছাড়া: প্রবল বেগে ঢেলে পড়েছে, চল্লিশ দিন থামেনি। এরপর তিনি ইয়ামানের একটি কথা আনেন: আসমান আর জমিনের মাঝের সবটুকু তা ভরে দিয়েছিল। এগুলোর কোনোটিই নবী ﷺ-এর বাণী নয়, আর আনা লেখাগুলোতে কোনোটির মান নির্ণয়ও নেই। আয়াত দিনের সংখ্যা বলে না, গভীরতাও বলে না, আর এই আলোচনাও নিজের পক্ষ থেকে কোনো সংখ্যা যোগ করছে না।"
+          },
+          {
+            "en": "Al-Qurtubi's verb for not letting up, lam yuqli', has a Qur'anic echo. When the flood ends in 11:44, the word to the sky is aqli'i, withhold, from the same root q-l-'. The water that pours through opened gates here is stopped by a single word there. The account in Surat Hud, with the oven at 11:40, is not retold here. None of the fetched commentators attaches a hadith of the Prophet ﷺ to this verse, and none gives an occasion of revelation for it.",
+            "bn": "থামেনি বোঝাতে কুরতুবী যে ক্রিয়া ব্যবহার করেছেন, লাম ইউকলি, তার একটি কুরআনি প্রতিধ্বনি আছে। ১১:৪৪ আয়াতে প্লাবন যখন শেষ হয়, আকাশকে বলা হয় আকলিঈ, থামো। শব্দটি একই ক-ল-আ ধাতু থেকে। এখানে খোলা দরজা দিয়ে যে পানি ঢেলে পড়ে, সেখানে একটিমাত্র শব্দে তা থেমে যায়। সূরা হূদের বিবরণ, ১১:৪০ আয়াতের চুলাসহ, এখানে আবার বলা হচ্ছে না। আনা তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস যুক্ত করেনি, নাযিলের কোনো প্রেক্ষাপটও উল্লেখ করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Saying Maghlub Without Shame",
+          "bn": "নির্দ্বিধায় বলা, আমি পরাস্ত"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse tells of the people of Nuh (AS), a past people who rejected their prophet and were drowned, and it licenses nothing against any living person or community. A flood, a storm or a season of heavy rain that falls on others today is not to be read from this verse as a sentence on them, and no group alive is to be called the people of Nuh. The water here fell by Allah's command, on a people whose account He alone closed. The reader takes warning; no reader passes judgement.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি নূহ (আঃ)-এর কওমের কথা বলে, এক অতীত জাতি, যারা তাদের নবীকে প্রত্যাখ্যান করেছিল এবং ডুবে মরেছিল। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। আজ অন্য কারও উপর বন্যা, ঝড় বা টানা বর্ষণ নেমে এলে এ আয়াত দিয়ে তাকে তাদের শাস্তির রায় বলে পড়া যাবে না। জীবিত কোনো দলকে নূহের কওম বলাও যাবে না। এখানকার পানি নেমেছিল আল্লাহর হুকুমে, এমন এক জাতির উপর, যাদের হিসাব তিনি একাই চুকিয়েছেন। পাঠকের কাজ সতর্ক হওয়া, রায় দেওয়া নয়।"
+          },
+          {
+            "en": "What remains for the reader is quieter. A prophet who had been mocked and threatened told his Lord, in five words, that he was overpowered. He did not dress it up, and the commentators do not treat it as defeat; they treat it as the prayer that was answered. Many believers know a smaller version of that moment: a pressure that will not lift, an argument that cannot be won. The verse shows that the truth of one's state may be said to Allah exactly as it is.",
+            "bn": "পাঠকের জন্য যা থাকে, তা আরও নিভৃত। যে নবীকে বিদ্রূপ করা হয়েছে, হুমকি দেওয়া হয়েছে, তিনি পাঁচ শব্দে রবকে জানালেন যে তিনি পরাস্ত। কোনো সাজসজ্জা নেই। মুফাসসিররাও একে পরাজয় হিসেবে দেখেননি, দেখেছেন সেই দোয়া হিসেবে, যা কবুল হয়েছে। অনেক মুমিন এই মুহূর্তের ছোট একটা রূপ চেনেন। এমন চাপ যা সরে না, এমন তর্ক যাতে জেতা যায় না। আয়াত দেখায়, নিজের অবস্থার সত্যটা আল্লাহকে ঠিক যেমন তেমনই বলা যায়।"
+          },
+          {
+            "en": "And the answer is His to measure. The prayer was five words; the reply, as the glosses describe it, was water in abundance, without a break. The root that al-Qurtubi traces also means to give from one's wealth, and the giving here was Allah's alone. Yet the same water that rescued one servant drowned those who mocked him. The verse invites the plea of Nuh (AS) and his patience, and warns against the stubbornness of his people.",
+            "bn": "আর জবাবের মাপ তাঁর হাতে। দোয়া ছিল পাঁচ শব্দের। ব্যাখ্যাগুলো যেমন বলে, জবাব এসেছে প্রচুর পানিতে, বিরতিহীন। কুরতুবী যে ধাতুর খোঁজ দেন, তার আরেক অর্থ নিজের সম্পদ থেকে দেওয়া, আর এখানে দেওয়াটা কেবল আল্লাহর। তবু যে পানি একজন বান্দাকে রক্ষা করল, সেই পানিই ডুবিয়ে দিল তাঁকে যারা বিদ্রূপ করত তাদের। আয়াত ডাকে নূহ (আঃ)-এর আকুতি আর সবরের দিকে, আর সাবধান করে তাঁর কওমের একগুঁয়েমি থেকে।"
+          }
+        ]
+      }
+    ]
+  },
   "54:12": {
     "sections": [
       {

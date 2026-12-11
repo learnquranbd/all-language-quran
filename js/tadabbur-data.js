@@ -55325,6 +55325,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Nearness to Allah is His gift to those who hurried towards good; hurry towards what He has asked of you, and leave to Him the verdict on who is near.",
     "lessonBn": "আল্লাহর নৈকট্য তাঁরই দান, যারা ভালো কাজে দ্রুত এগিয়ে গেছে তাদের জন্য। তিনি যা চেয়েছেন সেদিকে দ্রুত এগিয়ে যান, আর কে তাঁর কাছের, সে রায় তাঁর হাতেই ছেড়ে দিন।"
+  },
+  "54:11": {
+    "reflectionEn": "He had been called mad, threatened and driven back, and at last he said to his Lord only this: I am overpowered, so help. The next verse opens with a single letter, fa, so, and then: We opened the gates of the sky with water pouring down. In the telling, one letter stands between the asking and the answer. The help did not look like winning the argument, and it came from a direction no one in the story was watching. The same water that answered one man's prayer was ruin for those who mocked him. When my own strength runs out, do I say so to Allah as plainly as he did, and leave the shape of the answer to Him?",
+    "reflectionBn": "তাঁকে পাগল বলা হয়েছিল, ভয় দেখানো হয়েছিল, তাড়িয়ে দেওয়া হয়েছিল। শেষে তিনি রবকে শুধু এটুকু বললেন: আমি পরাস্ত, তুমি প্রতিবিধান করো। পরের আয়াত শুরু হয় একটিমাত্র হরফ দিয়ে, ফা, অর্থাৎ ফলে। তারপর: আমি আকাশের দরজাগুলো খুলে দিলাম মুষলধারার পানি দিয়ে। বর্ণনায় চাওয়া আর জবাবের মাঝে শুধু ওই এক হরফের দূরত্ব। সাহায্য এল এমন চেহারায় নয় যে তিনি তর্কে জিতে গেলেন। এল এমন দিক থেকে, যেদিকে কাহিনির কেউ তাকিয়েই ছিল না। যে পানি একজনের দোয়ার জবাব, সেই পানিই সর্বনাশ ডেকে আনল তাদের, যারা তাঁকে নিয়ে বিদ্রূপ করত। নিজের শক্তি ফুরিয়ে গেলে আমি কি তাঁর মতো সোজাসুজি আল্লাহকে তা বলি, আর জবাবের চেহারা কেমন হবে তা তাঁর হাতেই ছেড়ে দিই?",
+    "pointsEn": [
+      "What am I carrying alone right now that I have not yet named to Allah in plain words?",
+      "When I pray for help, do I quietly decide in advance what form the help must take?",
+      "Can I admit to Allah that I am overpowered without feeling that the admission is a failure?",
+      "Do I read accounts of punishment as warnings for my own heart, or as verdicts to hand out on others?",
+      "What would change in my day if I remembered that the One I call holds the sky as well as the ground beneath me?"
+    ],
+    "pointsBn": [
+      "এ মুহূর্তে কোন বোঝা আমি একা বয়ে বেড়াচ্ছি, যার কথা এখনো সহজ ভাষায় আল্লাহকে বলিনি?",
+      "সাহায্য চেয়ে দোয়া করার সময় আমি কি মনে মনে আগেই ঠিক করে রাখি, সাহায্যটা ঠিক কোন চেহারায় আসতে হবে?",
+      "আমি যে পরাস্ত, এ কথা আল্লাহর কাছে স্বীকার করতে কি আমার মনে হয় যে হেরে গেলাম?",
+      "আযাবের কাহিনি পড়ে আমি কি তা নিজের অন্তরের জন্য সতর্কবাণী হিসেবে নিই, নাকি অন্যদের ঘাড়ে রায় চাপানোর উপকরণ বানাই?",
+      "যাঁকে ডাকি তিনি আমার পায়ের নিচের মাটির মতো মাথার উপরের আকাশেরও মালিক, এ কথা মনে থাকলে আমার দিনটা কেমন বদলে যেত?"
+    ],
+    "lessonEn": "When your strength runs out, tell Allah so plainly and ask for His help; the One who opened the sky for Nuh (AS) is not limited to the means you can see.",
+    "lessonBn": "শক্তি ফুরিয়ে গেলে সোজাসুজি আল্লাহকে তা বলুন, তাঁর সাহায্য চান; যিনি নূহ (আঃ)-এর জন্য আকাশ খুলে দিয়েছিলেন, তিনি আপনার চোখে দেখা উপায়-উপকরণে সীমাবদ্ধ নন।"
   }
 };
 
