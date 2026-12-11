@@ -56723,6 +56723,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The verse names disbelief in Allah, the Most Great, as the first ground of that man's ruin; keep your belief a settled way that shows in worship and in care for others.",
     "lessonBn": "সেই লোকের ধ্বংসের প্রথম কারণ হিসেবে আয়াতটি মহান আল্লাহর উপর অবিশ্বাসের কথা বলে। আপনার ঈমানকে এমন স্থির পথ বানান, যা ফুটে ওঠে ইবাদতে আর মানুষের যত্নে।"
+  },
+  "71:5": {
+    "reflectionEn": "Seven Arabic words, and the speaker has turned. In the verses before, Nuh (AS) spoke to his people; now he speaks about them, to his Lord: my Lord, I have called my people night and day. It is the opening of an account given after long years, laid before the One who already knows every word of it. Nothing in it protests the task. It names the work done, without a gap, and leaves the outcome where it belongs. Night and day may mean in private and in public, or simply without a break. Either way, the call did not wait for a better hour. So what would I say to my Lord about the work He has given me?",
+    "reflectionBn": "আরবিতে সাতটি শব্দ, আর এর মধ্যেই বক্তার মুখ ঘুরে গেছে। আগের আয়াতগুলোতে নূহ (আঃ) কথা বলছিলেন নিজের জাতির সঙ্গে। এখন তিনি তাদের কথা বলছেন নিজের রবের কাছে: হে আমার রব, আমি আমার জাতিকে রাত-দিন ডেকেছি। দীর্ঘ বছরের পর দেওয়া এক হিসাবের শুরু এটা, পেশ করা হচ্ছে এমন একজনের কাছে, যিনি এর প্রতিটি কথা আগে থেকেই জানেন। দায়িত্ব নিয়ে কোনো আপত্তি এখানে নেই। আছে শুধু কাজের বিবরণ, কোনো ফাঁক ছাড়া। আর ফলাফল রেখে দেওয়া হয়েছে যাঁর হাতে তা থাকার কথা, তাঁর কাছেই। রাত-দিন মানে হতে পারে গোপনে ও প্রকাশ্যে, কিংবা কেবল বিরামহীনভাবে। যেভাবেই পড়ি, ডাকটা সুবিধামতো সময়ের অপেক্ষায় বসে থাকেনি। তাহলে আমার রব আমাকে যে কাজ দিয়েছেন, তার কী হিসাব আমি তাঁকে দেব?",
+    "pointsEn": [
+      "Is there a duty I carry out only when the hour suits me, and what would it look like to keep it up night and day?",
+      "When an effort of mine meets refusal, do I take the account to Allah first, or to everyone else?",
+      "Can I tell the difference between laying a burden before Allah and resenting what He has asked of me?",
+      "Who is still my people to me, even after they turned away from what I offered them?",
+      "If I had to report this week's work to my Lord in one sentence, what would it honestly say?"
+    ],
+    "pointsBn": [
+      "এমন কোনো দায়িত্ব কি আছে, যা আমি শুধু সুবিধামতো সময়ে পালন করি? রাত-দিন তা চালিয়ে গেলে দেখতে কেমন হতো?",
+      "আমার কোনো চেষ্টা প্রত্যাখ্যাত হলে আমি কি আগে আল্লাহর কাছে হিসাবটা নিয়ে যাই, নাকি আর সবার কাছে?",
+      "আল্লাহর সামনে বোঝা নামিয়ে রাখা আর তাঁর দেওয়া দায়িত্বে বিরক্ত হওয়া, এ দুটোর তফাত কি আমি ধরতে পারি?",
+      "যারা আমার দেওয়া কথা থেকে মুখ ফিরিয়ে নিয়েছে, তাদের মধ্যে কারা এখনো আমার কাছে আমার আপনজন?",
+      "এ সপ্তাহের কাজের হিসাব যদি এক বাক্যে রবের কাছে দিতে হতো, সৎভাবে সেই বাক্যটা কী হতো?"
+    ],
+    "lessonEn": "Keep calling to the good in every hour you are given, and take your account of how it was received to Allah, who already knows it.",
+    "lessonBn": "যত সময় পান, সবটুকুতে কল্যাণের দিকে ডাকতে থাকুন, আর সে ডাক কেমন সাড়া পেল, তার হিসাব নিয়ে যান আল্লাহর কাছে, যিনি তা আগেই জানেন।"
   }
 };
 

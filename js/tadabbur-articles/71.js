@@ -303,6 +303,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "71:5": {
+    "sections": [
+      {
+        "h": {
+          "en": "From Them to Him",
+          "bn": "জাতির দিক থেকে রবের দিকে"
+        },
+        "p": [
+          {
+            "en": "Qala rabbi inni da'awtu qawmi laylan wa naharan: he said, my Lord, I have called my people night and day. Seven Arabic words, and the listener has changed. In 71:2, 71:3 and 71:4 Nuh (AS) spoke to his people: I am a clear warner to you, worship Allah, fear Him and obey me, and He will forgive you your sins. Here the same voice turns from them and speaks to his Lord about them. This verse opens a report that runs on through the verses after it.",
+            "bn": "কালা রব্বি ইন্নী দা'আওতু কাওমী লাইলাও ওয়া নাহারা: সে বলল, হে আমার রব, আমি আমার জাতিকে রাত-দিন ডেকেছি। আরবিতে মাত্র সাতটি শব্দ, অথচ শ্রোতা বদলে গেছে। ৭১:২, ৭১:৩ ও ৭১:৪ আয়াতে নূহ (আঃ) কথা বলছিলেন জাতির লোকদের সঙ্গে: আমি তোমাদের জন্য সুস্পষ্ট সতর্ককারী, আল্লাহর ইবাদত কর, তাঁকে ভয় কর আর আমার কথা মান, তিনি তোমাদের গুনাহ মাফ করবেন। এখানে সেই একই কণ্ঠ তাদের দিক থেকে মুখ ফিরিয়ে তাদেরই কথা বলছে নিজের রবের কাছে। এ আয়াত দিয়ে শুরু হয় এক বিবরণ, যা চলতে থাকে পরের আয়াতগুলো জুড়ে।"
+          },
+          {
+            "en": "At-Tabari fixes the moment of the report. Nuh said this, he explains, when he had conveyed his Lord's message to his people and warned them of what he had been commanded to warn them of, and they disobeyed him and turned back what he had brought them from his Lord. So the verse looks back. The command of 71:1, warn your people before a painful punishment comes to them, has been carried out, and what follows is the account of how it was carried out and how it was met.",
+            "bn": "বিবরণটা কখন দেওয়া, তাবারী তা ঠিক করে দেন। তাঁর ব্যাখ্যায়, নূহ এ কথা বলেছিলেন তখন, যখন তিনি জাতির কাছে রবের বার্তা পৌঁছে দিয়েছেন, যে বিষয়ে সতর্ক করার আদেশ পেয়েছিলেন সে বিষয়ে সতর্কও করেছেন, আর তারা তাঁর অবাধ্য হয়েছে, রবের কাছ থেকে আনা কথা তাঁকেই ফিরিয়ে দিয়েছে। তাই আয়াতটি পেছন ফিরে তাকায়। ৭১:১ আয়াতের আদেশ ছিল, মর্মান্তিক আযাব আসার আগে তোমার জাতিকে সতর্ক কর। সে আদেশ পালন হয়ে গেছে। এরপর যা আসে, তা হলো কীভাবে তা পালন করা হলো আর কীভাবে তার জবাব এল, তারই হিসাব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Night and Day, Read Twice",
+          "bn": "রাত-দিন, দুই পাঠ"
+        },
+        "p": [
+          {
+            "en": "What does laylan wa naharan, night and day, add? Al-Qurtubi gives two readings in a single line. The first: sirran wa jahran, secretly and openly. On this reading night stands for the quiet word, given where few could see, and day for the call made in the open. The second he introduces with wa qila, it has been said: wasaltu al-du'a', I kept the call going without a break. Here night and day are not two settings but the whole span of time, with nothing left out.",
+            "bn": "লাইলাও ওয়া নাহারা, রাত-দিন, কথাটা বাড়তি কী যোগ করে? কুরতুবী এক লাইনেই দুটি পাঠ দেন। প্রথমটি: সিররান ওয়া জাহরান, গোপনে ও প্রকাশ্যে। এ পাঠে রাত মানে নিভৃতের কথা, যা বলা হয়েছে অল্প লোকের চোখের সামনে, আর দিন মানে খোলাখুলি ডাক। দ্বিতীয়টি তিনি আনেন ওয়া কীলা, অর্থাৎ 'বলা হয়েছে', কথাটি দিয়ে: ওয়াসালতুদ দু'আ, আমি বিরামহীনভাবে ডেকে গেছি। এখানে রাত আর দিন দুটি আলাদা পরিবেশ নয়, বরং পুরো সময়টাই, যার কিছুই বাদ পড়েনি।"
+          },
+          {
+            "en": "Al-Qurtubi does not choose between them, and nothing in the commentaries fetched for this verse settles the matter, so this article leaves both standing. Ibn Kathir's paraphrase, taken up in the next section, sits closer to the second reading in its wording, since he speaks of leaving out neither night nor day. That is a likeness of wording, not a ruling against the first reading. Both describe a man who did not pick the comfortable hour, and both fit what the surah goes on to say about his calling.",
+            "bn": "কুরতুবী দুটির কোনোটিকে বেছে নেন না। এ আয়াতের জন্য আনা তাফসীরগুলোর কোনোটিতেও বিষয়টির মীমাংসা নেই। তাই এ লেখাও দুটি পাঠকেই রেখে দিচ্ছে। পরের অংশে ইবন কাসীরের যে ব্যাখ্যা আসছে, শব্দের দিক থেকে তা দ্বিতীয় পাঠের কাছাকাছি, কারণ তিনি বলেন রাত বা দিন কোনোটাই বাদ না দেওয়ার কথা। তবে এ মিল শুধু শব্দের, প্রথম পাঠের বিরুদ্ধে কোনো রায় নয়। দুটি পাঠই এমন একজন মানুষের ছবি আঁকে, যিনি আরামের সময়টা বেছে নেননি। আর সূরা সামনে তাঁর দাওয়াত নিয়ে যা বলে, তার সঙ্গে দুটিই মেলে।"
+          },
+          {
+            "en": "A reader may notice that 71:8 and 71:9 speak in nearly these terms: then I called them openly, then I announced to them in public and confided to them in private. That is our own observation from the verses themselves; no commentary fetched here draws the link back to 71:5. Still, it shows that the first reading brings nothing foreign into the passage. The second reading, the unbroken call, sits just as well beside the long years that Ibn Kathir names when he introduces this verse.",
+            "bn": "পাঠক হয়তো খেয়াল করবেন, ৭১:৮ ও ৭১:৯ আয়াত প্রায় এই ভাষাতেই কথা বলে: তারপর আমি তাদের উচ্চৈঃস্বরে ডেকেছি, তারপর প্রকাশ্যে প্রচার করেছি আর গোপনেও বুঝিয়েছি। এটা আয়াতগুলো থেকে আমাদের নিজেদের পর্যবেক্ষণ। এখানে আনা কোনো তাফসীর ৭১:৫ আয়াতের সঙ্গে এ সংযোগ টানেনি। তবু এতে বোঝা যায়, প্রথম পাঠ অংশটির ভেতরে বাইরের কিছু ঢোকায় না। আর দ্বিতীয় পাঠ, অর্থাৎ বিরামহীন ডাক, ইবন কাসীর এ আয়াতের শুরুতে যে দীর্ঘ বছরের কথা বলেন, তার পাশেও ঠিক ততটাই মানায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither Night Nor Day Left Out",
+          "bn": "না রাত বাদ গেছে, না দিন"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir explains the verse with a negative: lam atruk du'a'ahum fi laylin wa la nahar, I did not leave off calling them, by night or by day. Then he gives the reason in two phrases: imtithalan li-amrika wa ibtigha'an li-ta'atik, in compliance with Your command and seeking obedience to You. The constancy, on his reading, is not stubbornness and not personal ambition. It is obedience, offered to Him who gave the order in 71:1 and who now hears the report of how it was kept.",
+            "bn": "ইবন কাসীর আয়াতটি ব্যাখ্যা করেন না-বাচক বাক্যে: লাম আতরুক দু'আআহুম ফী লাইলিন ওয়া লা নাহার, আমি রাতে বা দিনে কখনো তাদের ডাকা ছাড়িনি। তারপর দুটি কথায় কারণটা বলেন: ইমতিসালান লি-আমরিকা ওয়া ইবতিগাআন লি-তা'আতিক, তোমার আদেশ মেনে আর তোমার আনুগত্যের আশায়। তাঁর ব্যাখ্যায় এই লেগে থাকা জেদ নয়, ব্যক্তিগত উচ্চাশাও নয়। এ হলো আনুগত্য, যা পেশ করা হচ্ছে তাঁর কাছে, যিনি ৭১:১ আয়াতে আদেশটা দিয়েছিলেন আর এখন শুনছেন তা কীভাবে পালন করা হলো।"
+          },
+          {
+            "en": "That reason changes how the sentence sounds. Said to a people, I called you night and day can be a reproach. Said to the Lord, with Ibn Kathir's gloss, it is closer to a servant naming a task done: You commanded, and I did not stop. What Nuh reports is his own part, the calling and its hours. The response belonged to those who heard it, and the very next verse records that the call only added to their flight. The verse does not count the fruit; it counts the faithfulness.",
+            "bn": "এই কারণটা জানলে বাক্যের সুর বদলে যায়। জাতিকে উদ্দেশ করে বললে, আমি তোমাদের রাত-দিন ডেকেছি, কথাটা ভর্ৎসনা হতে পারত। ইবন কাসীরের ব্যাখ্যাসহ রবের কাছে বললে তা বরং এক বান্দার কাজ বুঝিয়ে দেওয়ার মতো শোনায়: তুমি আদেশ করেছ, আমি থামিনি। নূহ যা জানাচ্ছেন, তা তাঁর নিজের অংশ, ডাক আর তার সময়। জবাব দেওয়ার দায় ছিল শ্রোতাদের, আর ঠিক পরের আয়াতই জানায়, ডাক তাদের পালানোর ঝোঁকই কেবল বাড়িয়েছে। আয়াতটি ফল গোনে না, গোনে বিশ্বস্ততা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Called to What, Exactly",
+          "bn": "ডাক ছিল কিসের দিকে"
+        },
+        "p": [
+          {
+            "en": "The verse says da'awtu, I called, and leaves the object of the call unstated. The commentators fill it in. At-Tabari: I called them ila tawhidika wa 'ibadatika, to Your oneness and to worship of You, wa hadhdhartuhum ba'saka wa satwataka, and I warned them of Your might and Your assault. Al-Muyassar: I called my people to faith in You and obedience to You, in the night and in the day. The two say much the same thing, at-Tabari naming the creed and the warning, al-Muyassar the faith and the practice.",
+            "bn": "আয়াতে আছে দা'আওতু, আমি ডেকেছি, কিন্তু কিসের দিকে ডেকেছেন তা বলা নেই। তাফসীরকারেরা সেটা পূরণ করেন। তাবারীর ভাষায়: আমি তাদের ডেকেছি ইলা তাওহীদিকা ওয়া ইবাদাতিকা, তোমার একত্বের দিকে আর তোমার ইবাদতের দিকে, ওয়া হাযযারতুহুম বা'সাকা ওয়া সাতওয়াতাকা, আর তাদের সতর্ক করেছি তোমার শক্তি ও তোমার পাকড়াও সম্পর্কে। মুয়াসসারের ভাষায়: আমি রাতে ও দিনে আমার জাতিকে ডেকেছি তোমার প্রতি ঈমান আর তোমার আনুগত্যের দিকে। দুজনের কথা প্রায় এক। তাবারী সামনে আনেন আকীদা ও সতর্কবাণী, মুয়াসসার ঈমান ও আমল।"
+          },
+          {
+            "en": "Both match what Nuh (AS) had said to his people in 71:3: worship Allah, fear Him and obey me. The call reported here is not a new teaching invented under pressure. It is the same message, repeated over the long years, and at-Tabari's mention of the warning keeps 71:1 in view as well. Hope and warning went together in it, as 71:4 shows with its promise of forgiveness and its term that will not be put back. Night and day, the content stayed the same.",
+            "bn": "দুটি ব্যাখ্যাই মিলে যায় ৭১:৩ আয়াতে জাতির প্রতি নূহ (আঃ)-এর কথার সঙ্গে: আল্লাহর ইবাদত কর, তাঁকে ভয় কর আর আমার কথা মান। এখানে যে ডাকের কথা বলা হচ্ছে, তা চাপে পড়ে বানানো কোনো নতুন শিক্ষা নয়। দীর্ঘ বছর ধরে বারবার বলা সেই একই বার্তা। তাবারী সতর্কবাণীর উল্লেখ করায় ৭১:১ আয়াতও চোখের সামনে থাকে। আশা আর সতর্কতা ছিল একসঙ্গে, যেমন ৭১:৪ আয়াতে আছে ক্ষমার প্রতিশ্রুতি আর এমন এক মেয়াদ, যা এলে আর পেছানো যায় না। রাতে হোক বা দিনে, বার্তার বিষয় বদলায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Report Laid Before Allah",
+          "bn": "আল্লাহর সামনে পেশ করা বিবরণ"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir introduces the verse this way: Allah tells about His servant and messenger Nuh, that he ishtaka ila rabbihi, complained to his Lord, of what he met from his people, and of how he bore with them through that long period, a thousand years less fifty. In the same sentence he adds that Nuh had explained and made matters clear to them and called them to right guidance and the straightest way. As-Sa'di uses the same word: he said, shakiyan li-rabbihi, complaining to his Lord.",
+            "bn": "ইবন কাসীর আয়াতটির পরিচয় দেন এভাবে: আল্লাহ তাঁর বান্দা ও রাসূল নূহের খবর দিচ্ছেন। তিনি ইশতাকা ইলা রব্বিহি, অর্থাৎ নিজের রবের কাছে অভিযোগ জানালেন, জাতির কাছ থেকে যা পেয়েছেন তা নিয়ে, আর সেই দীর্ঘ সময় জুড়ে তাদের উপর যে ধৈর্য ধরেছেন তা নিয়ে। সময়টা ছিল পঞ্চাশ কম এক হাজার বছর। একই বাক্যে তিনি যোগ করেন, নূহ তাদের সামনে সব খুলে বলেছিলেন, স্পষ্ট করেছিলেন, আর ডেকেছিলেন সৎপথ ও সবচেয়ে সোজা রাস্তার দিকে। সা'দীও একই শব্দ ব্যবহার করেন: তিনি বললেন, শাকিয়ান লি-রব্বিহি, নিজের রবের কাছে অভিযোগ করে।"
+          },
+          {
+            "en": "The word complaint needs care in English. In Ibn Kathir's sentence it stands beside patience, ma sabara 'alayhim, and it is addressed upward, to the Lord who sent him. It is not a complaint against the command, and nothing in the verse or the commentaries points to impatience or to any failing in Nuh (AS). A prophet laying his people's response before Allah, after so long a calling, is doing what a servant does with a weight he carries: bringing it to the One who carries what no servant can.",
+            "bn": "অভিযোগ শব্দটা নিয়ে সাবধান থাকা দরকার। ইবন কাসীরের বাক্যে শব্দটা বসে আছে ধৈর্যের পাশে, মা সাবারা আলাইহিম, আর তা যাচ্ছে উপরের দিকে, যে রব তাঁকে পাঠিয়েছেন তাঁর কাছে। এ আদেশের বিরুদ্ধে অভিযোগ নয়। আয়াতে বা তাফসীরে এমন কিছু নেই, যা নূহ (আঃ)-এর অধৈর্য বা কোনো ত্রুটির দিকে ইঙ্গিত করে। এত দীর্ঘ দাওয়াতের পর একজন নবী জাতির জবাব আল্লাহর সামনে রাখছেন। বান্দা নিজের বোঝা নিয়ে যা করে, তিনিও তা-ই করছেন: বোঝাটা নিয়ে যাচ্ছেন তাঁর কাছে, যিনি এমন ভার বইতে পারেন যা কোনো বান্দা পারে না।"
+          },
+          {
+            "en": "The figure Ibn Kathir names, alf sana illa khamsina 'aman, is the Qur'an's own phrase in 29:14, where Nuh is said to have remained among his people a thousand years less fifty before the flood took them. The article on 71:21 sets a later sentence of this same speech, they have disobeyed me, against those centuries. Here the point is narrower. The first words of Nuh's report to his Lord are not about his people's sin at all. They are about his own calling, and the hours he gave it.",
+            "bn": "ইবন কাসীর যে সংখ্যাটি বলেন, আলফা সানাতিন ইল্লা খামসীনা আমা, সেটা কুরআনেরই ভাষা, ২৯:১৪ আয়াতে। সেখানে বলা হয়েছে, নূহ মহাপ্লাবন তাদের গ্রাস করার আগে পঞ্চাশ কম হাজার বছর জাতির মধ্যে ছিলেন। একই বক্তব্যের পরের একটি বাক্য, তারা আমার অবাধ্য হয়েছে, সেটিকে ৭১:২১ আয়াতের লেখা এই শতাব্দীগুলোর পটভূমিতে রেখে পড়েছে। এখানে কথাটা আরও সরু। রবের কাছে নূহের বিবরণের প্রথম কথাগুলো জাতির গুনাহ নিয়ে একেবারেই নয়। সেগুলো তাঁর নিজের দাওয়াত নিয়ে, আর সে দাওয়াতে তিনি যে সময় দিয়েছেন তা নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Small Words Carrying Weight",
+          "bn": "ছোট শব্দের বড় ভার"
+        },
+        "p": [
+          {
+            "en": "The grammar is spare. Rabbi, my Lord, comes with no vocative particle at all; the grammatical analysis of the verse marks it as accusative, with the ya of my dropped from the sound and kept in the meaning. Then inni, truly I, a particle of emphasis carrying the speaker's own pronoun. Da'awtu, I called, is a perfect verb whose final ta is its subject: a thing done. The sentence is shaped as a testimony, said firmly, about work that has already been carried out.",
+            "bn": "ব্যাকরণ এখানে খুব মিতব্যয়ী। রব্বি, হে আমার রব, শব্দটির আগে ডাকার কোনো অব্যয় নেই। আয়াতের ব্যাকরণগত বিশ্লেষণ একে মানসুব হিসেবে দেখায়, আর 'আমার' বোঝানো ইয়া উচ্চারণ থেকে ঝরে গেছে, অর্থে রয়ে গেছে। তারপর ইন্নী, নিশ্চয়ই আমি: জোর দেওয়ার অব্যয়, যার সঙ্গে জুড়ে আছে বক্তার নিজের সর্বনাম। দা'আওতু, আমি ডেকেছি, অতীতকালের ক্রিয়া, শেষের তা অক্ষরটিই এর কর্তা। অর্থাৎ কাজটা হয়ে গেছে। পুরো বাক্যটি গড়া এক সাক্ষ্যের মতো, দৃঢ় স্বরে বলা, এমন কাজ নিয়ে যা আগেই সম্পন্ন।"
+          },
+          {
+            "en": "Qawmi, my people, keeps the possessive ya that rabbi lost, and the article on 71:2 traces how that word outlasts the refusal. The last two words, laylan and naharan, are both marked as accusative adverbs of time, joined by wa, and. No preposition stands before them. They do not say in some nights and some days, only night and day, the time itself. On our reading, that plain pairing is part of why al-Qurtubi's second reading, an unbroken call, sits so easily on the words.",
+            "bn": "কাওমী, আমার জাতি, শব্দে 'আমার' বোঝানো ইয়া টিকে আছে, যা রব্বি শব্দে ঝরে গেছে। প্রত্যাখ্যানের পরও শব্দটা কীভাবে টিকে থাকে, ৭১:২ আয়াতের লেখায় তা দেখানো হয়েছে। শেষ দুটি শব্দ, লাইলান আর নাহারান, দুটিকেই সময়বাচক মানসুব শব্দ হিসেবে দেখানো হয়েছে, মাঝে ওয়া, অর্থাৎ 'আর'। এদের আগে কোনো অব্যয় নেই। কিছু রাতে বা কিছু দিনে, এমন কথা বলা হয়নি, বলা হয়েছে শুধু রাত আর দিন, সময়টাই। আমাদের পাঠে, এই সাদামাটা জোড়ার কারণেই কুরতুবীর দ্বিতীয় পাঠ, অর্থাৎ বিরামহীন ডাক, শব্দগুলোর সঙ্গে এত সহজে মিশে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Calling Met",
+          "bn": "ডাকের বিনিময়ে যা মিলল"
+        },
+        "p": [
+          {
+            "en": "The report goes on at once. In 71:6 Nuh says that his calling only increased them in flight, and al-Muyassar glosses that flight as running from faith and turning away from it. 71:7 records what that looked like, and its own article tells that scene. Then 71:8 and 71:9 describe the ways he called: openly, then aloud in public and quietly in private. Ibn Kathir's abridged English commentary, which treats 71:5 to 71:14 as a single passage, says he tried various ways of calling to be more effective with them.",
+            "bn": "বিবরণ তখনই এগিয়ে যায়। ৭১:৬ আয়াতে নূহ বলেন, তাঁর ডাক তাদের পালানোর ঝোঁকই কেবল বাড়িয়েছে। মুয়াসসার এই পালানোর ব্যাখ্যা দেয় ঈমান থেকে দূরে সরে যাওয়া আর মুখ ফিরিয়ে নেওয়া বলে। ৭১:৭ আয়াত জানায় তা দেখতে কেমন ছিল, আর সে দৃশ্যের কথা ওই আয়াতের নিজের লেখায় আছে। তারপর ৭১:৮ ও ৭১:৯ আয়াতে আছে ডাকার ধরন: উচ্চৈঃস্বরে, তারপর প্রকাশ্যে জোর গলায় আর নিভৃতে চুপিসারে। ইবন কাসীরের ইংরেজি সংক্ষিপ্ত তাফসীর ৭১:৫ থেকে ৭১:১৪ পর্যন্ত এক অংশ হিসেবে ধরে বলে, তাদের উপর আরও কার্যকর হতে তিনি নানা পদ্ধতিতে দাওয়াত দিয়েছিলেন।"
+          },
+          {
+            "en": "Later in the same speech come the promise tied to seeking forgiveness and the reminder of creation in stages, in 71:12 and 71:14. No commentary fetched for this verse attaches a hadith or an occasion of revelation to it, so this article brings none. And the verse describes only what it describes: a prophet's report to his Lord about a people of long ago, taken by the flood, as 29:14 tells. It licenses nothing against any living person or community, and gives no one the right to cast today's opponents as Nuh's people.",
+            "bn": "একই বক্তব্যে পরে আসে ইস্তিগফারের সঙ্গে জোড়া প্রতিশ্রুতি আর ধাপে ধাপে সৃষ্টির কথা, ৭১:১২ ও ৭১:১৪ আয়াতে। এ আয়াতের জন্য আনা কোনো তাফসীর এর সঙ্গে কোনো হাদীস বা নাযিলের প্রেক্ষাপট জোড়েনি, তাই এ লেখাও কোনোটা আনছে না। আর আয়াতটি যা বর্ণনা করে, কেবল তা-ই বর্ণনা করে: বহু আগের এক জাতি সম্পর্কে রবের কাছে এক নবীর বিবরণ, যে জাতিকে মহাপ্লাবন গ্রাস করেছিল, যেমন ২৯:১৪ আয়াত জানায়। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। আজকের বিরোধীদের নূহের জাতি বলে দাগিয়ে দেওয়ার অধিকারও কাউকে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Keeping the Call Going",
+          "bn": "ডাক জারি রাখা"
+        },
+        "p": [
+          {
+            "en": "What the verse offers a reader is a measure. Nuh (AS) does not open his report with the number who believed. He opens with the hours he gave: night and day. Whatever good a person has been asked to carry, a word of counsel to family, a lesson to a class, the call to prayer in one's own house, the first question this verse puts is not how many listened. It is whether the call was kept up, in the quiet and in the open, without waiting for an easier hour.",
+            "bn": "পাঠকের সামনে আয়াতটি একটা মাপকাঠি রাখে। নূহ (আঃ) তাঁর বিবরণ শুরু করেন না কতজন ঈমান এনেছে সেই হিসাব দিয়ে। শুরু করেন তাঁর দেওয়া সময় দিয়ে: রাত আর দিন। পরিবারের কাউকে একটা নসীহত, ক্লাসের ছাত্রদের একটা পাঠ, কিংবা নিজের ঘরে নামাযের দিকে ডাক, যে কল্যাণের দায়িত্বই কারও কাঁধে থাকুক, এ আয়াতের প্রথম প্রশ্ন এটা নয় যে কতজন শুনল। প্রশ্নটা হলো, ডাকটা কি চালু রাখা হয়েছে, নিভৃতে আর প্রকাশ্যে, আরও সহজ সময়ের অপেক্ষায় না থেকে?"
+          },
+          {
+            "en": "And the verse shows where the account goes. When a sincere effort meets refusal, the easy course is to tell everyone except Allah, or to tell no one and let bitterness settle. Nuh's words go first to his Lord, with no wasted phrase, and Ibn Kathir describes the calling behind them as obedience to a command. A believer can do the same: name the work honestly before Allah, leave its fruit with Him, and keep calling for as long as the calling is asked of him.",
+            "bn": "আর আয়াতটি দেখায়, হিসাবটা কোথায় যায়। আন্তরিক চেষ্টা প্রত্যাখ্যাত হলে সহজ পথ হলো আল্লাহ ছাড়া আর সবাইকে বলে বেড়ানো, কিংবা কাউকে কিছু না বলে মনের ভেতর তিক্ততা জমতে দেওয়া। নূহের কথা প্রথমে যায় তাঁর রবের কাছে, একটা বাড়তি শব্দও ছাড়া। আর ইবন কাসীর সে কথার পেছনের দাওয়াতকে বলেন আদেশ পালন। একজন মুমিনও তা-ই করতে পারেন: আল্লাহর সামনে নিজের কাজের সৎ বিবরণ দেওয়া, ফল তাঁর হাতে ছেড়ে দেওয়া, আর যতদিন ডাকার দায়িত্ব থাকে, ততদিন ডেকে যাওয়া।"
+          }
+        ]
+      }
+    ]
+  },
   "71:7": {
     "sections": [
       {
