@@ -55065,6 +55065,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Own your deeds: no one can bear your sin for you and no one will be seized for it, so put your own account right instead of leaning on another's promise.",
     "lessonBn": "নিজের আমলের দায় নিজে নিন। আপনার গুনাহ কেউ আপনার হয়ে বইবে না, আবার তার জন্য অন্য কাউকে ধরাও হবে না। তাই অন্যের দেওয়া কথার উপর ভরসা না করে নিজের হিসাব নিজে ঠিক করুন।"
+  },
+  "53:43": {
+    "reflectionEn": "Nobody decides in the morning what will make them laugh by evening, or what will bring them to tears. A message arrives, a child says something, a door closes, and the face has changed before the mind has caught up. The verse places this among the things that belong to Allah alone: it is He who made people laugh and made them weep. That does not make laughter suspect or tears a failure. Both are His work, and so are their causes. It asks something of me in each state. When I am laughing, do I remember who gave me the gladness? When I am weeping, do I remember who can turn it, and that this hour too has not slipped out of His hands?",
+    "reflectionBn": "সকালে কেউ ঠিক করে রাখে না, সন্ধ্যায় কীসে সে হাসবে বা কীসে তার চোখে পানি আসবে। একটা খবর আসে, শিশু কিছু একটা বলে ফেলে, কোনো দরজা বন্ধ হয়ে যায়। মন কিছু বোঝার আগেই মুখের চেহারা বদলে যায়। আয়াতটি এই ব্যাপারটাকে রেখেছে সেই কাজগুলোর তালিকায়, যা শুধু আল্লাহর: তিনিই মানুষকে হাসিয়েছেন, তিনিই কাঁদিয়েছেন। এতে হাসি সন্দেহের জিনিস হয়ে যায় না, কান্নাও ব্যর্থতা হয়ে যায় না। দুটোই তাঁর কাজ, দুটোর কারণগুলোও তাঁরই বানানো। তবে দুই অবস্থাতেই আয়াতটি আমার কাছে কিছু চায়। হাসির সময় কি মনে রাখি, আনন্দটা কে দিলেন? কান্নার সময় কি মনে রাখি, কে এটা বদলে দিতে পারেন, আর এই মুহূর্তটাও তাঁর হাতের বাইরে চলে যায়নি?",
+    "pointsEn": [
+      "What made me laugh this week, and did I once turn that gladness back to the One who gave it?",
+      "When tears came, did I treat them as a weakness to hide, or as something Allah also sees and holds?",
+      "Is any of my laughter bought at someone else's expense, in a way I would not want counted?",
+      "Whose grief have I walked past because my own day was going well?",
+      "Do I believe the One who brought me to tears can bring me back to laughter, or have I decided the sadness is permanent?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে কীসে আমি হেসেছি? সেই আনন্দের জন্য একবারও কি তাঁর দিকে ফিরেছি, যিনি তা দিয়েছেন?",
+      "চোখে পানি এলে আমি কি তাকে লুকানোর মতো দুর্বলতা ভেবেছি, নাকি মনে রেখেছি যে আল্লাহও তা দেখেন, তিনিই তা সামলান?",
+      "আমার হাসির কোনোটা কি অন্যের ক্ষতির বিনিময়ে কেনা, এমনভাবে যা হিসাবে উঠুক আমি চাই না?",
+      "নিজের দিনটা ভালো যাচ্ছিল বলে কার দুঃখের পাশ কাটিয়ে চলে গেছি?",
+      "যিনি আমাকে কাঁদিয়েছেন, তিনি আবার হাসাতে পারেন, এ কথা কি আমি বিশ্বাস করি? নাকি ধরে নিয়েছি, এই দুঃখ আর যাবে না?"
+    ],
+    "lessonEn": "Laughter and tears both come from Allah: thank Him in joy, turn to Him in grief, and trust that He who brought the one can bring the other.",
+    "lessonBn": "হাসি আর কান্না দুটোই আল্লাহর কাছ থেকে আসে। আনন্দে তাঁর শোকর করুন, দুঃখে তাঁর দিকে ফিরুন, আর ভরসা রাখুন: যিনি একটা এনেছেন, তিনি অন্যটাও আনতে পারেন।"
   }
 };
 

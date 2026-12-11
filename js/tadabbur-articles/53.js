@@ -3287,6 +3287,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "53:43": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Verbs, Two Opposites",
+          "bn": "দুই ক্রিয়া, দুই বিপরীত"
+        },
+        "p": [
+          {
+            "en": "Wa-annahu huwa adhaka wa-abka: and that it is He who made laugh and made weep. The verse is four Arabic words, and it continues the list that began in 53:36 and 53:37 with what is in the scrolls of Musa and of Ibrahim (AS): no one carries another's load, a person has only what he strove for, his striving will be seen and paid in full, and to your Lord is the end. Those verses have their own entries. Here the list turns from a person's deeds to a person's own face.",
+            "bn": "ওয়া আন্নাহু হুয়া আদহাকা ওয়া আবকা: আর এই যে, তিনিই হাসিয়েছেন, তিনিই কাঁদিয়েছেন। আরবিতে মাত্র চারটি শব্দ। ৫৩:৩৬ ও ৫৩:৩৭ আয়াতে মূসা ও ইবরাহীম (আঃ)-এর সহীফায় কী আছে, সে কথা দিয়ে যে তালিকা শুরু হয়েছিল, এ আয়াত তারই ধারাবাহিকতা। কেউ অন্যের বোঝা বইবে না, মানুষ পাবে শুধু তার চেষ্টার ফল, সে চেষ্টা দেখানো হবে, পুরো প্রতিদান দেওয়া হবে, আর শেষ গন্তব্য আপনার রবের কাছে। ওই আয়াতগুলোর আলাদা আলোচনা আছে। এখানে এসে তালিকা মানুষের আমল থেকে সরে আসে তার নিজের মুখের দিকে।"
+          },
+          {
+            "en": "Both verbs are in the past tense and both are causative: adhaka, He made to laugh, and abka, He made to weep. English translations usually render them as a present, which suits a standing fact. Ibn Kathir's Arabic gloss is a single line: He created in His servants laughter and weeping and the cause of each, and the two are different. The English abridgement of his work says the same: He created in His creatures the ability to laugh or weep and the causes for each of these opposites.",
+            "bn": "দুটো ক্রিয়াই অতীত কালের, আর দুটোই কাউকে দিয়ে কিছু করানোর অর্থ বহন করে। আদহাকা মানে তিনি হাসালেন, আবকা মানে তিনি কাঁদালেন। ইংরেজি অনুবাদে সাধারণত ক্রিয়া দুটো বর্তমান কালে আসে, কারণ কথাটা চিরকালের সত্য। ইবন কাসীরের আরবি ব্যাখ্যা এক লাইনের: তিনি তাঁর বান্দাদের মধ্যে হাসি আর কান্না সৃষ্টি করেছেন, প্রত্যেকটির কারণও, আর দুটো পরস্পর ভিন্ন। তাঁর তাফসীরের ইংরেজি সংক্ষেপও একই কথা বলে: তিনি সৃষ্টির মধ্যে হাসা ও কাঁদার সামর্থ্য দিয়েছেন, আর এই দুই বিপরীতের প্রত্যেকটির কারণও সৃষ্টি করেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Laughing Garden, Weeping Fire",
+          "bn": "জান্নাতে হাসি, জাহান্নামে কান্না"
+        },
+        "p": [
+          {
+            "en": "At-Tabari reads the verse first towards the Hereafter. Your Lord, he says, made the people of Paradise laugh in Paradise by their entering it, and made the people of the Fire weep in the Fire by their entering it. Then he widens it at once to this world: He made laugh whom He willed among the people of this world, and made weep whom He wished to make weep among them. He gives no chain for either half. It is his own paraphrase, and it holds both horizons in a single sentence.",
+            "bn": "তাবারী আয়াতটি প্রথমে পড়েন আখিরাতের দিকে তাকিয়ে। তিনি বলেন, আপনার রব জান্নাতবাসীদের জান্নাতে হাসিয়েছেন সেখানে প্রবেশ করিয়ে, আর জাহান্নামীদের জাহান্নামে কাঁদিয়েছেন সেখানে প্রবেশ করিয়ে। তারপর সঙ্গে সঙ্গে কথাটা দুনিয়া পর্যন্ত টেনে আনেন: দুনিয়ার মানুষের মধ্যে যাকে চেয়েছেন হাসিয়েছেন, আর যাকে কাঁদাতে চেয়েছেন কাঁদিয়েছেন। কোনো অংশের জন্যই তিনি সনদ দেন না। এটা তাঁর নিজের ভাষায় ব্যাখ্যা, আর এক বাক্যেই তিনি দুই জগৎকে ধরে রাখেন।"
+          },
+          {
+            "en": "Al-Baghawi gives the Hereafter reading to Mujahid and al-Kalbi in nearly the same words: the people of the Garden laughing in the Garden, the people of the Fire weeping in the Fire. Al-Qurtubi gives the same reading to al-Hasan. Al-Muyassar keeps to this world only: Allah made laugh whom He willed in the world by gladdening him, and made weep whom He willed by grieving him. Al-Qurtubi also records that worldly reading, without a name, under the words it was said, and in almost the same wording as al-Muyassar.",
+            "bn": "বাগাভী আখিরাতের এই ব্যাখ্যা মুজাহিদ ও কালবীর নামে আনেন, প্রায় একই শব্দে: জান্নাতবাসীরা জান্নাতে হাসছে, জাহান্নামীরা জাহান্নামে কাঁদছে। কুরতুবী একই ব্যাখ্যা দেন হাসানের নামে। মুয়াসসার থাকে শুধু দুনিয়ার ভেতরে। তার কথা, আল্লাহ দুনিয়াতে যাকে চেয়েছেন খুশি করে হাসিয়েছেন, আর যাকে চেয়েছেন দুঃখ দিয়ে কাঁদিয়েছেন। কুরতুবীও দুনিয়াকেন্দ্রিক এই ব্যাখ্যাটি এনেছেন, কারও নাম না নিয়ে, 'বলা হয়েছে' শব্দে, আর প্রায় মুয়াসসারের ভাষাতেই।"
+          },
+          {
+            "en": "A third explanation goes behind the face to the heart. 'Ata' ibn Abi Muslim, quoted by both al-Baghawi and al-Qurtubi, says the verse means He gladdened and He saddened, because gladness brings on laughter and sadness brings on weeping. On this reading the two verbs name the visible end of an inner state. None of these commentators chooses between the readings, and the wording forces no choice. The Hereafter, this world and the heart each have their laughing and their weeping.",
+            "bn": "তৃতীয় এক ব্যাখ্যা মুখ পেরিয়ে অন্তরে পৌঁছায়। আতা ইবন আবী মুসলিমের কথা বাগাভী ও কুরতুবী দুজনেই এনেছেন। তাঁর মতে আয়াতের অর্থ, তিনি আনন্দ দিয়েছেন আর দুঃখ দিয়েছেন। কারণ আনন্দ হাসি টেনে আনে, দুঃখ টেনে আনে কান্না। এ পাঠে ক্রিয়া দুটো ভেতরের এক অবস্থার বাইরের প্রকাশের নাম। এই তাফসীরকারদের কেউ ব্যাখ্যাগুলোর মধ্যে কোনোটা বেছে নেন না, শব্দগুলোও বেছে নিতে বাধ্য করে না। আখিরাত, দুনিয়া আর অন্তর, প্রত্যেকটারই নিজস্ব হাসি আছে, নিজস্ব কান্নাও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Earth Laughs",
+          "bn": "মাটি যখন হাসে"
+        },
+        "p": [
+          {
+            "en": "Ad-Dahhak, in both al-Baghawi and al-Qurtubi, takes the verbs beyond people: He made the earth laugh with plants and made the sky weep with rain. Al-Qurtubi adds an unnamed saying in the same vein, that He made the trees laugh with blossom and made the clouds weep with rains. On this reading a bare field breaking into green is laughing, and a sky pouring down is weeping. The verse then speaks of the land's seasons as much as of human moods, and the same Lord brings both.",
+            "bn": "দাহহাকের ব্যাখ্যা বাগাভী ও কুরতুবী দুজনের কাছেই আছে, আর তিনি ক্রিয়া দুটোকে মানুষের বাইরে নিয়ে যান: তিনি মাটিকে হাসিয়েছেন গাছপালা দিয়ে, আকাশকে কাঁদিয়েছেন বৃষ্টি দিয়ে। কুরতুবী একই ধাঁচের আরেকটি কথা আনেন, কারও নাম ছাড়া: তিনি গাছকে হাসিয়েছেন ফুল দিয়ে, মেঘকে কাঁদিয়েছেন বর্ষণ দিয়ে। এ পাঠে ন্যাড়া মাঠ সবুজ হয়ে উঠলে সেটা তার হাসি, আর ঝরঝর করে নামা আকাশ যেন কাঁদছে। আয়াতটি তখন মানুষের মনের পাশাপাশি জমিনের ঋতুবদলের কথাও বলে, আর দুটোই আনেন একই রব।"
+          },
+          {
+            "en": "Al-Qurtubi then gathers sayings that read the pair inwardly, each under its speaker's name and with no chain. Dhu n-Nun: He made the hearts of believers and of those who know Him laugh with the sun of knowing Him, and made the hearts of disbelievers and the disobedient weep in the darkness of not knowing Him and of disobedience. Sahl ibn 'Abdullah: He made the obedient laugh with mercy and the disobedient weep with displeasure. Muhammad ibn 'Ali at-Tirmidhi: He made the believer laugh in the Hereafter and weep in this world.",
+            "bn": "এরপর কুরতুবী কয়েকজনের কথা একসঙ্গে আনেন, যাঁরা জোড়াটিকে পড়েছেন ভেতরের দিক থেকে। প্রত্যেকটি কথা বক্তার নামে, কোনোটারই সনদ নেই। যুন-নূন বলেন, তিনি মুমিন ও তাঁকে চেনা মানুষদের অন্তর হাসিয়েছেন তাঁর পরিচয়ের সূর্য দিয়ে, আর কাফির ও নাফরমানদের অন্তর কাঁদিয়েছেন তাঁকে না চেনার আর নাফরমানির অন্ধকারে। সাহল ইবন আবদুল্লাহ বলেন, তিনি অনুগতদের হাসিয়েছেন রহমত দিয়ে, নাফরমানদের কাঁদিয়েছেন অসন্তোষ দিয়ে। মুহাম্মাদ ইবন আলী তিরমিযীর কথা, তিনি মুমিনকে আখিরাতে হাসান আর দুনিয়ায় কাঁদান।"
+          },
+          {
+            "en": "Bassam ibn 'Abdullah, in the same list, says He made their teeth laugh and their hearts weep, and al-Qurtubi follows it with a couplet: the tooth laughs while the insides burn, and its laughter is false and made up; many a one weeps with an eye that has no tears, and many a one laughs with his teeth while no life is left in him. These sayings sit beside the plain readings and do not replace them. Al-Qurtubi relays them without weighing them, and so does this article.",
+            "bn": "একই তালিকায় বাসসাম ইবন আবদুল্লাহর কথা: তিনি তাদের দাঁত হাসিয়েছেন, অন্তর কাঁদিয়েছেন। কুরতুবী এর পরে দুই লাইনের একটি কবিতা আনেন। দাঁত হাসে, অথচ ভেতরটা পুড়ে যায়, সে হাসি মিথ্যা আর বানানো। কত মানুষ কাঁদে এমন চোখে যাতে পানি নেই, আর কত মানুষ দাঁত বের করে হাসে অথচ তার ভেতরে প্রাণের শেষ চিহ্নটুকুও নেই। এই কথাগুলো আয়াতের সরল ব্যাখ্যার পাশে বসে, তার জায়গা নেয় না। কুরতুবী এগুলো যাচাই না করে এনেছেন, এ লেখাও তাই করছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Causes He Also Made",
+          "bn": "কারণগুলোও তাঁরই গড়া"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di puts the weight on causes. It is He, he says, who brought into being the causes of laughter and weeping, and those causes are good and harm, joy, gladness, worry and grief; and in all of that He has far-reaching wisdom. He does not deny that good news makes a person laugh or that a loss makes a person cry. His point is that the news and the loss are themselves made, and made with a purpose.",
+            "bn": "সা'দী জোর দেন কারণের উপর। তিনি বলেন, হাসি আর কান্নার কারণগুলো তিনিই অস্তিত্বে এনেছেন। সেই কারণ হলো ভালো আর মন্দ, আনন্দ আর খুশি, দুশ্চিন্তা আর দুঃখ। আর এসবের মধ্যে তাঁর রয়েছে পরিপূর্ণ হিকমত। সুখবর শুনে মানুষ হাসে, কিছু হারালে কাঁদে, এ কথা তিনি অস্বীকার করেন না। তাঁর কথা হলো, সুখবরটা আর হারানোটাও সৃষ্টি, আর তা সৃষ্টি হয়েছে উদ্দেশ্য নিয়ে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an spells this out at length. People feel happiness and grief, and so laugh and weep, and they assign it to secondary causes and stop there. Yet, it says, the whole chain of cause and effect ends with Allah, the Primary and Supreme Cause. No secondary cause makes anyone happy or sad; He created the series, and He can at any moment make the laughing person weep and the weeping person laugh. It closes with a Persian couplet asking what was whispered to the flower to make it smile, and to the nightingale to make it lament.",
+            "bn": "মাআরিফুল কুরআন কথাটা খুলে বলে। মানুষ সুখ-দুঃখ অনুভব করে, তাই হাসে আর কাঁদে। তারপর সে এর দায় দেয় বাহ্যিক কারণগুলোকে, আর সেখানেই থেমে যায়। মাআরিফ বলে, অথচ কার্যকারণের গোটা শিকল গিয়ে শেষ হয় আল্লাহর কাছে, যিনি মূল ও সর্বোচ্চ কারণ। কোনো বাহ্যিক কারণ কাউকে সুখী বা দুঃখী করে না। এই শিকল তিনিই বানিয়েছেন, আর যে কোনো মুহূর্তে হাসতে থাকা মানুষকে কাঁদাতে পারেন, কাঁদতে থাকা মানুষকে হাসাতে পারেন। শেষে আছে ফারসি এক কবিতা: ফুলের কানে কী বলা হলো যে সে হাসছে, আর বুলবুলিকে কী বলা হলো যে সে সারাক্ষণ কাঁদছে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Even a Smile Is Decreed",
+          "bn": "এক চিলতে হাসিও তাকদীরে"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi draws the doctrinal point in his first sentence on the verse: it shows that everything a human being does is by Allah's decree and creation, even laughing and weeping. Al-Qurtubi opens his comment more starkly: the intermediaries have fallen away and the realities remain with Allah, so there is no doer but He. Both speak of creation and decree, yet both, on the same pages, go on to report the Companions' laughter and a family's weeping as things people really did.",
+            "bn": "বাগাভী আয়াত নিয়ে তাঁর প্রথম বাক্যেই আকীদার কথাটা বলে দেন: এ আয়াত প্রমাণ করে, মানুষ যা কিছু করে সবই আল্লাহর ফয়সালা ও সৃষ্টিতে হয়, এমনকি হাসা আর কাঁদাও। কুরতুবী শুরু করেন আরও কড়া ভাষায়: মাধ্যমগুলো সরে গেছে, প্রকৃত বিষয়গুলো রয়ে গেছে আল্লাহর জন্য, তাই তিনি ছাড়া আর কোনো কর্তা নেই। দুটোই সৃষ্টি ও তাকদীরের কথা। তবু দুজনেই একই পাতায় সাহাবীদের হাসি আর এক পরিবারের কান্নার বর্ণনা দেন, মানুষ সত্যিই যা করেছিল।"
+          },
+          {
+            "en": "How an act that Allah creates is also truly the person's own is a question some theologians have argued over at length. None of the commentaries fetched for this verse enters that argument here, and this article does not either. The list itself holds both sides together without comment: 53:39 says a human being has only what he strove for, and a few verses later 53:43 says it is He who made laugh and made weep. The reader is left with both statements, as the scrolls of Musa and Ibrahim (AS) left them.",
+            "bn": "আল্লাহ যে কাজ সৃষ্টি করেন, তা আবার কীভাবে মানুষের নিজের কাজ, এ প্রশ্ন নিয়ে কিছু ধর্মতাত্ত্বিক দীর্ঘ তর্ক করেছেন। এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটাই এখানে সেই তর্কে ঢোকে না, এ লেখাও ঢুকবে না। তালিকাটা নিজেই দুটো কথা পাশাপাশি রাখে, কোনো মন্তব্য ছাড়া। ৫৩:৩৯ বলে, মানুষ পাবে শুধু তার চেষ্টার ফল। কয়েক আয়াত পরে ৫৩:৪৩ বলে, তিনিই হাসিয়েছেন, তিনিই কাঁদিয়েছেন। মূসা ও ইবরাহীম (আঃ)-এর সহীফা যেভাবে দুটো কথা রেখে গেছে, পাঠকের সামনেও দুটোই থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "'A'isha Beside a Bier",
+          "bn": "জানাযার পাশে আয়েশা (রাঃ)"
+        },
+        "p": [
+          {
+            "en": "The sound hadith that al-Qurtubi attaches to this verse is in Sahih Muslim, which quotes the verse in its words. 'Abdullah ibn Abi Mulaykah was sitting beside Ibn 'Umar, waiting for the bier of Umm Aban, daughter of 'Uthman, when the sound of weeping came from the house. Ibn 'Umar said he had heard the Prophet ﷺ say that the dead is punished because of his family's lamentation, and Ibn 'Abbas related that 'Umar had said something similar when Suhayb wept over him. Ibn Abi Mulaykah took it to 'A'isha.",
+            "bn": "কুরতুবী এ আয়াতের সঙ্গে যে সহীহ হাদীসটি যুক্ত করেন, তা সহীহ মুসলিমের, আর তার ভাষাতেই আয়াতটি উদ্ধৃত হয়েছে। আবদুল্লাহ ইবন আবী মুলাইকা বসে ছিলেন ইবন উমার (রাঃ)-এর পাশে, উসমান (রাঃ)-এর মেয়ে উম্মু আবানের জানাযার অপেক্ষায়। এমন সময় ঘর থেকে কান্নার আওয়াজ এল। ইবন উমার (রাঃ) বললেন, তিনি নবী ﷺ-কে বলতে শুনেছেন, পরিবারের বিলাপের কারণে মৃত ব্যক্তিকে শাস্তি দেওয়া হয়। ইবন আব্বাস (রাঃ) জানালেন, সুহাইব (রাঃ) যখন উমার (রাঃ)-এর জন্য কাঁদছিলেন, তখন উমার (রাঃ)-ও এরকম কথা বলেছিলেন। ইবন আবী মুলাইকা কথাটা নিয়ে গেলেন আয়েশা (রাঃ)-এর কাছে।"
+          },
+          {
+            "en": "Her answer, in the English quranx gives for Muslim 928: \"I swear by Allah that Allah's Messenger (ﷺ) never said that dead would be punished because of his family's lamenting (for him). What he said was that Allah would increase the punishment of the unbeliever because of his family's lamenting for him. Verily it is Allah Who has caused laughter and weeping. No bearer of a burden will bear another's burden.\" Muslim includes it in his Sahih. The last two sentences are 53:43 and 53:38, set side by side.",
+            "bn": "তাঁর জবাব, সহীহ মুসলিমের ৯২৮ নম্বর বর্ণনায়: \"আল্লাহর কসম, আল্লাহর রাসূল ﷺ কখনো বলেননি যে কারও কান্নার কারণে মৃতকে শাস্তি দেওয়া হয়। বরং তিনি বলেছিলেন, কাফিরের পরিবার তার জন্য কাঁদলে আল্লাহ তার শাস্তি বাড়িয়ে দেন। আর নিশ্চয়ই আল্লাহই হাসান ও কাঁদান। কোনো বোঝা বহনকারী অন্যের বোঝা বইবে না।\" (আমাদের অনুবাদ) মুসলিম বর্ণনাটি তাঁর সহীহ গ্রন্থে এনেছেন। শেষ দুটি বাক্য আসলে ৫৩:৪৩ ও ৫৩:৩৮, পাশাপাশি রাখা।"
+          },
+          {
+            "en": "Two details on the same page keep the picture exact. In a second wording from Ibn Abi Mulaykah, 'A'isha answers with \"The Qur'an is enough for you\" and the verse on burdens, and it is Ibn 'Abbas who then says that Allah is He who has caused laughter and weeping. And al-Qasim ibn Muhammad reports her saying that those who narrated it were neither liars nor suspected of lying, but hearing can mislead. Muslim's text does not explain how she reasoned from 53:43. The burden question belongs to the entry on 53:38, and the Companions' difference over the wording stays as Muslim records it.",
+            "bn": "একই পাতার দুটি খুঁটিনাটি ছবিটাকে নিখুঁত রাখে। ইবন আবী মুলাইকার আরেকটি বর্ণনায় আয়েশা (রাঃ) বলেন, তোমাদের জন্য কুরআনই যথেষ্ট, তারপর বোঝার আয়াতটি পড়েন। আর আল্লাহই হাসান ও কাঁদান, এ কথাটি সেখানে বলেন ইবন আব্বাস (রাঃ)। কাসিম ইবন মুহাম্মাদ আরও জানান, আয়েশা (রাঃ) বলেছিলেন, যাঁরা এটা বর্ণনা করেছেন তাঁরা মিথ্যাবাদী নন, মিথ্যার সন্দেহভাজনও নন, তবে শোনায় ভুল হয়ে যায়। ৫৩:৪৩ থেকে তিনি কীভাবে যুক্তি টেনেছেন, মুসলিমের বর্ণনা তা ব্যাখ্যা করে না। বোঝার প্রশ্নটি ৫৩:৩৮ আয়াতের আলোচনার বিষয়। আর শব্দ নিয়ে সাহাবীদের মতভেদ মুসলিম যেভাবে রেখেছেন, সেভাবেই থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Companions Who Laughed",
+          "bn": "যে সাহাবীরা হাসতেন"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi follows the verse with a report through his own chain from Simak ibn Harb, who asked Jabir ibn Samurah whether he used to sit with the Prophet ﷺ. Yes, Jabir said; his Companions would sit reciting poetry to one another and recalling things from the days of ignorance, and they would laugh, and he would smile with them when they laughed. Al-Baghawi's chain runs through Qays ibn ar-Rabi', and it is reported here as his, with no grading added.",
+            "bn": "আয়াতের পরেই বাগাভী নিজের সনদে সিমাক ইবন হারবের একটি বর্ণনা আনেন। সিমাক জাবির ইবন সামুরা (রাঃ)-কে জিজ্ঞেস করেছিলেন, আপনি কি নবী ﷺ-এর মজলিসে বসতেন? জাবির (রাঃ) বললেন, হ্যাঁ। তাঁর সাহাবীরা বসে একে অন্যকে কবিতা শোনাতেন, জাহিলিয়াতের দিনের নানা কথা মনে করতেন, আর হাসতেন। তাঁরা হাসলে তিনিও তাঁদের সঙ্গে মুচকি হাসতেন। বাগাভীর সনদ গেছে কাইস ইবনুর রাবী'র মধ্য দিয়ে। এখানে বর্ণনাটি তাঁর নামেই থাকল, কোনো মান যোগ না করে।"
+          },
+          {
+            "en": "At-Tirmidhi records a wording close to al-Baghawi's, with no mention of this verse: \"Narrated Jabir bin Samurah: 'I sat with the Prophet (ﷺ) more than one-hundred times. His Companions used to recite poetry and talk about things that occurred during Jahiliyyah, and he would remain silent, and sometimes he would smile along with them.'\" At-Tirmidhi grades it hasan sahih (2850). Muslim (2322) has Jabir describe gatherings after the dawn prayer once the sun had risen: the Companions talked of the days of ignorance and laughed, and the Prophet ﷺ only smiled.",
+            "bn": "তিরমিযী প্রায় বাগাভীর মতো ভাষায় একটি বর্ণনা এনেছেন, যেখানে এ আয়াতের কোনো উল্লেখ নেই: \"জাবির ইবন সামুরা (রাঃ) বলেন, আমি নবী ﷺ-এর সঙ্গে একশোবারেরও বেশি বসেছি। তাঁর সাহাবীরা কবিতা আবৃত্তি করতেন, জাহিলিয়াতের ঘটনাবলি নিয়ে কথা বলতেন। তিনি চুপ থাকতেন, আর কখনো কখনো তাঁদের সঙ্গে মুচকি হাসতেন।\" (আমাদের অনুবাদ) তিরমিযী একে হাসান সহীহ বলেছেন (২৮৫০)। মুসলিমের বর্ণনায় (২৩২২) জাবির (রাঃ) ফজরের পরের মজলিসের কথা বলেন, সূর্য ওঠার পরে: সাহাবীরা জাহিলিয়াতের কথা বলে হাসতেন, আর নবী ﷺ শুধু মুচকি হাসতেন।"
+          },
+          {
+            "en": "Al-Baghawi adds, from Ma'mar from Qatadah, that Ibn 'Umar was asked whether the Companions of the Messenger of Allah ﷺ used to laugh. Yes, he said, and the faith in their hearts was greater than a mountain. Al-Qurtubi gives the same exchange to 'Umar, with faith firmer in their hearts than the anchored mountains. Al-Qurtubi also relays, from 'A'isha and with no collection named, a report tying the verse to a moment when Companions were laughing. He gives no grading for it, so it is only noted here, and nothing is built on it.",
+            "bn": "বাগাভী মা'মারের সূত্রে কাতাদা থেকে আরও আনেন: ইবন উমার (রাঃ)-কে জিজ্ঞেস করা হয়েছিল, রাসূলুল্লাহ ﷺ-এর সাহাবীরা কি হাসতেন? তিনি বললেন, হ্যাঁ, আর তাঁদের অন্তরে ঈমান ছিল পাহাড়ের চেয়েও বড়। কুরতুবী একই প্রশ্নোত্তর আনেন উমার (রাঃ)-এর নামে, যেখানে তাঁদের অন্তরের ঈমান অটল পাহাড়ের চেয়েও দৃঢ়। কুরতুবী আয়েশা (রাঃ) থেকে আরেকটি বর্ণনাও আনেন, কোনো হাদীসগ্রন্থের নাম ছাড়া, যা আয়াতটিকে সাহাবীদের হাসির এক মুহূর্তের সঙ্গে জুড়ে দেয়। তিনি এর কোনো মান উল্লেখ করেননি, তাই এখানে শুধু এর উল্লেখ থাকল, এর উপর কিছু দাঁড় করানো হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither Tears Nor Smiles Self-Made",
+          "bn": "হাসি-কান্না কোনোটাই নিজের গড়া নয়"
+        },
+        "p": [
+          {
+            "en": "The commentators give the verse several horizons, the Garden and the Fire, the joys and griefs of this life, the earth and the sky, and each of them assigns both laughing and weeping to Allah. The Companions' laughter, as Jabir describes it, sat beside the Prophet's ﷺ smile, and in the report al-Baghawi and al-Qurtubi relay, it took nothing from the faith in their hearts. Gladness is not under suspicion in this verse.",
+            "bn": "তাফসীরকারেরা আয়াতটিকে কয়েকটি দিগন্তে পড়েন: জান্নাত ও জাহান্নাম, দুনিয়ার সুখ-দুঃখ, মাটি ও আকাশ। আর প্রত্যেকেই হাসি ও কান্না দুটোকেই আল্লাহর দিকে ফেরান। জাবির (রাঃ)-এর বর্ণনায় সাহাবীদের হাসি ছিল নবী ﷺ-এর মুচকি হাসির পাশেই। আর বাগাভী ও কুরতুবী যে কথা আনেন, তাতে সে হাসি তাঁদের অন্তরের ঈমান থেকে কিছুই কমায়নি। এ আয়াতে আনন্দকে সন্দেহের চোখে দেখা হয়নি।"
+          },
+          {
+            "en": "Tears are not under suspicion either. The verse puts weeping in the same sentence and on the same footing as laughing: both are His doing, both come with causes He made, and as Ma'arif al-Qur'an puts it, He can turn either into the other at any moment. The next verse, 53:44, carries the list from the face to the edges of life itself; 53:47 speaks of the second creation. Between them stands this one: whatever comes over the face today was sent, and the One who sent it has not let go.",
+            "bn": "কান্নাকেও সন্দেহের চোখে দেখা হয়নি। আয়াতটি কান্নাকে রেখেছে হাসির একই বাক্যে, একই মর্যাদায়। দুটোই তাঁর কাজ, দুটোর কারণও তাঁর সৃষ্টি। মাআরিফুল কুরআনের ভাষায়, যে কোনো মুহূর্তে তিনি একটাকে অন্যটায় বদলে দিতে পারেন। পরের আয়াত ৫৩:৪৪ তালিকাটিকে মুখ থেকে নিয়ে যায় জীবনের দুই প্রান্তে। ৫৩:৪৭ বলবে দ্বিতীয় সৃষ্টির কথা। এর মাঝখানে এই আয়াত মনে করিয়ে দেয়: আজ মুখে যা-ই ফুটে উঠুক, তা পাঠানো হয়েছে, আর যিনি পাঠিয়েছেন তিনি হাত ছেড়ে দেননি।"
+          }
+        ]
+      }
+    ]
+  },
   "53:45": {
     "sections": [
       {
