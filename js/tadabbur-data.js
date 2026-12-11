@@ -58113,6 +58113,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Wealth is not measured by the size of what you spent but by where it went; spending for show or against the truth is loss, and Allah sees every portion.",
     "lessonBn": "সম্পদের মাপ খরচের পরিমাণে নয়, খরচ কোথায় গেল তাতে। লোক দেখানো বা সত্যের বিরুদ্ধে খরচ আসলে ক্ষতি, আর প্রতিটি অংশই আল্লাহ দেখেন।"
+  },
+  "89:16": {
+    "reflectionEn": "The verse before it gave a man plenty, and he said his Lord had honoured him. Now the same Lord tests him the other way: his provision is measured out, enough and no more, and he says, \"My Lord has humiliated me.\" Both times the Qur'an calls it a test, yet both times he reads it as a verdict on his worth. The next word is a firm No. A narrowed income is not a sentence passed on a person. It may be the exam itself. So I ask what I say inside myself when money runs short. Do I count only what is missing, and forget the health, the limbs and the days I still have?",
+    "reflectionBn": "আগের আয়াতে রব এক মানুষকে প্রাচুর্য দিলেন, আর সে বলল, আমার রব আমাকে সম্মানিত করেছেন। এবার একই রব তাকে উল্টো দিক থেকে পরীক্ষা করেন। তার রিযক মেপে দেওয়া হয়, যতটুকু না হলে নয়, তার বেশি নয়। তখন সে বলে, আমার রব আমাকে লাঞ্ছিত করেছেন। দুবারই কুরআন একে বলছে পরীক্ষা, আর দুবারই মানুষটা একে ধরে নিচ্ছে নিজের মূল্যের রায় হিসেবে। পরের শব্দটাই এক দৃঢ় 'না'। আয় কমে যাওয়া কারও বিরুদ্ধে জারি করা রায় নয়। হয়তো সেটাই আসল পরীক্ষা। তাই নিজেকে জিজ্ঞেস করি, টাকায় টান পড়লে মনের ভেতরে আমি কী বলি? আমি কি শুধু যা নেই তা-ই গুনি, আর ভুলে যাই সুস্থ শরীর, সচল হাত-পা আর হাতে থাকা দিনগুলোর কথা?",
+    "pointsEn": [
+      "When my income last shrank, what did I conclude about how Allah sees me, and on what evidence?",
+      "Which blessings that cost me nothing, such as health, sight or sound limbs, did I leave out of the count when I complained?",
+      "Do I measure other people's honour by what they own, and would I be ashamed if they knew it?",
+      "If a lean season is a test, what would passing it look like for me this month?",
+      "When I was given more, did I call it a gift and a test, or proof that I deserved it?"
+    ],
+    "pointsBn": [
+      "শেষবার যখন আয় কমেছিল, আল্লাহ আমাকে কোন চোখে দেখেন সে ব্যাপারে কী সিদ্ধান্তে পৌঁছেছিলাম? আর কোন প্রমাণের ভিত্তিতে?",
+      "অভিযোগ করার সময় কোন কোন নিয়ামত হিসাবের বাইরে রেখেছিলাম, যেগুলোর জন্য আমাকে কিছুই দিতে হয়নি, যেমন সুস্থতা, দৃষ্টি বা সচল অঙ্গ?",
+      "আমি কি মানুষের সম্মান মাপি তার সম্পদ দিয়ে? তারা তা জানতে পারলে কি আমি লজ্জা পেতাম?",
+      "অভাবের সময়টা যদি পরীক্ষাই হয়, তবে এ মাসে আমার জন্য সে পরীক্ষায় পাস করা দেখতে কেমন হবে?",
+      "যখন বেশি পেয়েছিলাম, তখন কি একে দান ও পরীক্ষা বলেছিলাম, নাকি নিজের যোগ্যতার প্রমাণ?"
+    ],
+    "lessonEn": "When provision narrows, do not read it as Allah's verdict on your worth; it is a test, so count what you still have and answer with patience.",
+    "lessonBn": "রিযক সংকুচিত হলে তাকে নিজের মূল্য নিয়ে আল্লাহর রায় ভাববেন না। এ এক পরীক্ষা। তাই যা এখনো আছে তা গুনুন, আর ধৈর্য দিয়ে জবাব দিন।"
   }
 };
 

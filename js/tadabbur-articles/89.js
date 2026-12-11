@@ -775,6 +775,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "89:16": {
+    "sections": [
+      {
+        "h": {
+          "en": "Ten Words Answering Plenty",
+          "bn": "প্রাচুর্যের জবাবে দশ শব্দ"
+        },
+        "p": [
+          {
+            "en": "Wa-amma idha ma btalahu fa-qadara 'alayhi rizqahu fa-yaqulu rabbi ahanan: but when He tests him and restricts his provision, he says, \"My Lord has humiliated me.\" Ten Arabic words, and the second half of a pair. 89:15 opened with fa-amma al-insan: as for man, when his Lord tests him and is generous to him and favours him, he says, \"My Lord has honoured me.\" This verse answers it line for line: the same verb of testing, the same \"he says\", the same opening word, rabbi.",
+            "bn": "ওয়া আম্মা ইযা মাবতালাহু ফাকাদারা আলাইহি রিযকাহু ফাইয়াকূলু রাব্বী আহানান: আর যখন তিনি তাকে পরীক্ষা করেন এবং তার রিযক সংকুচিত করেন, তখন সে বলে, 'আমার রব আমাকে লাঞ্ছিত করেছেন।' আরবিতে দশটি শব্দ, আর এটি একটি জোড়ার দ্বিতীয় অর্ধেক। ৮৯:১৫ শুরু হয়েছিল ফাআম্মাল ইনসান দিয়ে: মানুষ এমন যে, তার রব যখন তাকে পরীক্ষা করেন, সম্মান ও অনুগ্রহ দেন, তখন সে বলে, 'আমার রব আমাকে সম্মানিত করেছেন।' এ আয়াত তার জবাব দেয় লাইনে লাইনে মিলিয়ে। সেই একই পরীক্ষার ক্রিয়া, সেই একই 'সে বলে', কথার শুরুতে সেই একই শব্দ, রাব্বী।"
+          },
+          {
+            "en": "What changes is the content of the test and the word at the end. In 89:15 the Lord is named, rabbuhu, his Lord; here the subject of ibtalahu stays in the pronoun, already known from the verse before. Ibn Kathir reads the two as mirror images: likewise on the other side, when He tests him, tries him and narrows his provision, he believes that this is a humiliation for him from Allah.",
+            "bn": "বদলায় দুটি জিনিস: পরীক্ষার বিষয় আর শেষের শব্দটি। ৮৯:১৫ আয়াতে রবের নাম স্পষ্ট, রাব্বুহু, তার রব। এখানে ইবতালাহু ক্রিয়ার কর্তা সর্বনামেই থেকে যান, কারণ আগের আয়াত থেকেই তিনি জানা। ইবন কাসীর দুটিকে পড়েন একে অন্যের প্রতিচ্ছবি হিসেবে। তাঁর ভাষায়, অন্য দিকেও একই কথা: আল্লাহ যখন তাকে পরীক্ষা করেন, যাচাই করেন আর রিযক সংকুচিত করেন, সে বিশ্বাস করে বসে যে এটা আল্লাহর পক্ষ থেকে তার অপমান।"
+          },
+          {
+            "en": "The pairing makes a quiet but firm point. The man of 89:15 and the man of 89:16 are the same man, and both of his sentences are about himself. Plenty, to him, meant honour; scarcity meant contempt. Yet the Qur'an named both conditions with one word, a test, before he opened his mouth. His mistake is not that he speaks. It is that he turns an examination into a verdict.",
+            "bn": "এই জোড়া এক নিঃশব্দ কিন্তু দৃঢ় কথা বলে যায়। ৮৯:১৫-এর মানুষ আর ৮৯:১৬-এর মানুষ একই লোক, আর তার দুটি বাক্যই নিজেকে নিয়ে। তার কাছে প্রাচুর্য মানে সম্মান, অভাব মানে অবজ্ঞা। অথচ সে মুখ খোলার আগেই কুরআন দুটো অবস্থাকেই এক নামে ডেকেছে: পরীক্ষা। তার ভুল কথা বলায় নয়। ভুল হলো, পরীক্ষাকে সে রায় বানিয়ে ফেলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Enough, and Nothing Over",
+          "bn": "যতটুকু লাগে, তার বেশি নয়"
+        },
+        "p": [
+          {
+            "en": "Fa-qadara 'alayhi rizqahu. At-Tabari explains: He narrowed his provision and stinted it, so his wealth did not grow and he was not given room. He then cites Ibn Zayd, who glosses qadara in one word: dayyaqahu, He narrowed it. Al-Baghawi gives the same sense. In this light reading, the verb does not say that the provision was cut off. It says that it was measured.",
+            "bn": "ফাকাদারা আলাইহি রিযকাহু। তাবারী ব্যাখ্যা করেন: তিনি তার রিযক সংকীর্ণ করলেন, কমিয়ে দিলেন। ফলে তার সম্পদ বাড়ল না, তাকে প্রশস্ততাও দেওয়া হলো না। এরপর তিনি ইবন যায়দের কথা আনেন, যিনি কাদারা শব্দের ব্যাখ্যা দেন এক শব্দে: দাইয়াকাহু, তিনি তা সংকীর্ণ করলেন। বাগাভীও একই অর্থ দেন। হালকা উচ্চারণের এ পাঠে ক্রিয়াটি বলে না যে রিযক বন্ধ করে দেওয়া হয়েছে। বলে, রিযক মেপে দেওয়া হয়েছে।"
+          },
+          {
+            "en": "Al-Qurtubi makes the measuring exact: He narrowed his provision to the measure of al-bulgha, bare sufficiency, enough to get by on. As-Sa'di draws the same picture from the man's side: his provision is narrowed, so that he comes to measure out his food, with nothing of it left over. Neither of them describes starvation. They describe a household where every portion is counted and nothing is spare, which is the life many readers actually live.",
+            "bn": "কুরতুবী মাপটা একেবারে নির্দিষ্ট করে দেন: আল্লাহ তার রিযক সংকুচিত করলেন আল-বুলগা পরিমাণে, অর্থাৎ কোনোমতে চলে যাওয়ার মতো যতটুকু লাগে। সা'দী একই ছবি আঁকেন মানুষটির দিক থেকে। তার রিযক এমন সংকীর্ণ হয় যে সে নিজের খাবার মেপে মেপে খায়, কিছুই উদ্বৃত্ত থাকে না। দুজনের কেউই অনাহারের কথা বলছেন না। তাঁরা বলছেন এমন এক সংসারের কথা, যেখানে প্রতিটি লোকমা গোনা, বাড়তি কিছু নেই। অনেক পাঠকের জীবন আসলে এমনই।"
+          },
+          {
+            "en": "That matters for the complaint. The man in this verse has not been left with nothing; he has enough, measured. Al-Baghawi records one further sense under qila, it is said: qadara as qattara, to stint, giving him the measure of what suffices him. Even that reported reading keeps sufficiency inside the verb. What he calls humiliation is, on these readings, a life without margin, not a life without bread.",
+            "bn": "অভিযোগের বেলায় এ কথাটা গুরুত্বপূর্ণ। এ আয়াতের মানুষটিকে শূন্য হাতে ফেলে রাখা হয়নি। তার যা লাগে তা আছে, মেপে দেওয়া। বাগাভী 'কীলা', অর্থাৎ 'বলা হয়' কথাটি দিয়ে আরও একটি অর্থ উল্লেখ করেন: কাদারা মানে কাত্তারা, কম করে দেওয়া, আর তাকে ততটুকু দেওয়া যতটুকুতে তার চলে যায়। এই বর্ণিত অর্থেও ক্রিয়ার ভেতরে যথেষ্টতা থেকে যায়। এসব ব্যাখ্যা অনুযায়ী, যাকে সে লাঞ্ছনা বলছে, তা আসলে টানাটানির জীবন, রুটিহীন জীবন নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Shadda on the Dal",
+          "bn": "দালের উপর তাশদীদ"
+        },
+        "p": [
+          {
+            "en": "Readers differed on the verb. At-Tabari reports that the general readers of the garrison cities read it light, fa-qadara, in the sense of stinting, except Abu Ja'far the reader, who read it with a shadda, fa-qaddara. Al-Qurtubi names Ibn 'Amir as the reader of the shadda and calls the two forms two dialects. Al-Baghawi names both Abu Ja'far and Ibn 'Amir for the shadda, the rest light, and also calls them two dialects.",
+            "bn": "এই ক্রিয়ার পাঠে কারীদের মধ্যে ভিন্নতা আছে। তাবারী জানান, বড় বড় শহরের সাধারণ কারীরা একে হালকা পড়েছেন, ফাকাদারা, কম করে দেওয়ার অর্থে। ব্যতিক্রম কারী আবু জা'ফর, তিনি পড়েছেন তাশদীদসহ, ফাকাদ্দারা। কুরতুবী তাশদীদের কারী হিসেবে ইবন আমিরের নাম বলেন, আর দুই রূপকে বলেন দুই আঞ্চলিক ভাষা। বাগাভী তাশদীদের জন্য আবু জা'ফর ও ইবন আমির দুজনেরই নাম নেন, বাকিরা পড়েছেন হালকা। তিনিও একে দুই আঞ্চলিক ভাষা বলেন।"
+          },
+          {
+            "en": "At-Tabari and al-Qurtubi both relay a remark of Abu 'Amr ibn al-'Ala'. At-Tabari introduces it with \"it was mentioned from\"; al-Qurtubi states it as Abu 'Amr's saying. The doubled qaddara, Abu 'Amr says, means that He gives him what suffices him, and had He done that to him, he would not have said, my Lord has humiliated me. His point concerns the complaint itself: someone given exactly enough has no fair ground for it.",
+            "bn": "তাবারী ও কুরতুবী দুজনেই আবু আমর ইবনুল আলার একটি মন্তব্য উদ্ধৃত করেন। তাবারী সেটি আনেন 'তাঁর থেকে উল্লেখ করা হয়েছে' বলে, আর কুরতুবী সরাসরি আবু আমরের উক্তি হিসেবে। আবু আমর বলেন, তাশদীদসহ কাদ্দারা মানে আল্লাহ তাকে ততটুকু দেন যতটুকু তার জন্য যথেষ্ট। আর তিনি যদি তার সঙ্গে এমন করতেন, তবে সে বলত না যে আমার রব আমাকে লাঞ্ছিত করেছেন। তাঁর কথার লক্ষ্য অভিযোগটাই। যাকে ঠিক যতটুকু দরকার ততটুকু দেওয়া হয়েছে, অভিযোগের ন্যায্য কারণ তার নেই।"
+          },
+          {
+            "en": "Both scholars choose the light reading, for different reasons. At-Tabari says the right reading with us is the light one, because the authoritative readers agree on it. Al-Qurtubi gives a Qur'anic reason: the light form is preferred because of the words wa-man qudira 'alayhi rizquhu in 65:7, where the same light verb appears. He also records how readers treated the final ya' of akramani and ahanani: some keep it, others drop it, and he notes that the practice is not to depart from the written mushaf.",
+            "bn": "দুজনেই হালকা পাঠকে বেছে নেন, তবে কারণ আলাদা। তাবারী বলেন, আমাদের মতে সঠিক পাঠ হালকাটি, কারণ প্রামাণ্য কারীগণ এ পাঠে একমত। কুরতুবী কারণ দেন কুরআন থেকে। হালকা রূপ বেছে নেওয়া হয় ৬৫:৭ আয়াতের ওয়া মান কুদিরা আলাইহি রিযকুহু কথার কারণে, যেখানে একই হালকা ক্রিয়া এসেছে। আকরামানি ও আহানানি শব্দের শেষের ইয়া কারীরা কীভাবে পড়েছেন, কুরতুবী তা-ও লিখে রাখেন। কেউ ইয়াটি রাখেন, কেউ বাদ দেন। আর তিনি মনে করিয়ে দেন, লিখিত মুসহাফের বিরোধিতা না করাই নিয়ম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Disgrace by Whose Scale?",
+          "bn": "লাঞ্ছনা, কার মাপকাঠিতে?"
+        },
+        "p": [
+          {
+            "en": "Rabbi ahanan: my Lord has humiliated me. At-Tabari and al-Baghawi both gloss it as He has abased me with poverty. Al-Qurtubi: He has dealt me contempt. Ibn Kathir says the man believes the narrowing is a humiliation from Allah. The Muyassar adds a verb worth noticing: he supposes that it comes from his own lowliness before Allah, and so he says it. On that reading the sentence rests on a guess.",
+            "bn": "রাব্বী আহানান: আমার রব আমাকে লাঞ্ছিত করেছেন। তাবারী আর বাগাভী দুজনেই এর অর্থ করেন, দারিদ্র্য দিয়ে তিনি আমাকে হেয় করেছেন। কুরতুবীর ভাষায়, তিনি আমাকে অবজ্ঞা দিয়েছেন। ইবন কাসীর বলেন, মানুষটা বিশ্বাস করে যে এই সংকোচন আল্লাহর পক্ষ থেকে তার অপমান। মুয়াসসার একটি ক্রিয়া যোগ করে, যা খেয়াল করার মতো: সে ধারণা করে যে আল্লাহর কাছে তার মূল্যহীনতার কারণেই এমন হয়েছে, তাই সে কথাটা বলে। এ ব্যাখ্যায় বাক্যটির ভিত্তি নিছক অনুমান।"
+          },
+          {
+            "en": "Al-Qurtubi names the scale behind the guess. This, he says, describes the disbeliever who does not believe in the resurrection: for him, honour and disgrace lie in a large or a small share of this world. Al-Baghawi says the same in fewer words, adding wealth to the share. For the believer, al-Qurtubi goes on, honour is Allah's granting him obedience and success towards a share in the Hereafter.",
+            "bn": "এই অনুমানের পেছনে কোন মাপকাঠি কাজ করে, কুরতুবী তা স্পষ্ট বলে দেন। তাঁর মতে এটি সেই কাফিরের বর্ণনা, যে পুনরুত্থানে বিশ্বাস করে না। তার কাছে সম্মান আর লাঞ্ছনা নির্ভর করে দুনিয়ার ভাগ বেশি না কম, তার উপর। বাগাভী একই কথা বলেন আরও সংক্ষেপে, ভাগের সঙ্গে সম্পদের কথাও জুড়ে দিয়ে। কুরতুবী আরও বলেন, মুমিনের কাছে সম্মান হলো আল্লাহ তাকে আনুগত্য ও তাওফীক দেন, যা আখিরাতের ভাগের দিকে নিয়ে যায়।"
+          },
+          {
+            "en": "Seen this way, the complaint is a sum done in the wrong unit. If the only thing that counts is the size of one's share now, a small share must mean small worth. The verse lets the man say it in full, and leaves the reader to notice that he has spoken of his Lord twice, in two moods, and both times only about what was in his hand.",
+            "bn": "এভাবে দেখলে অভিযোগটা যেন ভুল একক দিয়ে কষা একটা অঙ্ক। এখনকার ভাগের আকারই যদি একমাত্র হিসাব হয়, তবে ছোট ভাগ মানেই ছোট মূল্য। আয়াতটি মানুষটিকে তার কথা পুরোটা বলতে দেয়। তারপর পাঠককে খেয়াল করতে দেয় যে সে তার রবের কথা বলেছে দুবার, দুই মেজাজে। আর দুবারই তার কথা শুধু হাতে কী আছে তা নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Man Behind the Sentence",
+          "bn": "বাক্যের পেছনের মানুষ"
+        },
+        "p": [
+          {
+            "en": "Who says this? Al-Qurtubi and al-Baghawi answer first: the disbeliever. Then al-Qurtubi adds a line of his own, marked qultu, I say. Both verses, he writes, describe every disbeliever, and many Muslims think that what Allah gave them is for their honour and merit with Him; in their ignorance some may say, had I not deserved this, Allah would not have given it to me. Likewise, he says, if their provision is stinted, they think it shows their lowliness before Allah.",
+            "bn": "কথাটা কে বলে? কুরতুবী আর বাগাভী প্রথমে জবাব দেন: কাফির। এরপর কুরতুবী 'কুলতু', অর্থাৎ 'আমি বলি' চিহ্ন দিয়ে নিজের একটি কথা যোগ করেন। তিনি লেখেন, দুটি আয়াতই প্রত্যেক কাফিরের বর্ণনা। আর বহু মুসলমানও মনে করে, আল্লাহ তাদের যা দিয়েছেন তা তাঁর কাছে তাদের সম্মান ও মর্যাদার কারণে। অজ্ঞতাবশত কেউ কেউ বলেও বসে, আমি এর যোগ্য না হলে আল্লাহ আমাকে এটা দিতেন না। তিনি বলেন, একইভাবে রিযক কমে গেলে তারা ভাবে, এটা আল্লাহর কাছে তাদের মূল্যহীনতার প্রমাণ।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, on 89:15 and 89:16 together, reaches the same place. The word man, it says, primarily refers to an unbelieving man, but in its general sense may include a Muslim who has the same thought. When provision is curtailed, such people regard it as a curse from Allah and complain that He dishonours them while they deserved honour. It calls it regrettable that many Muslims now fall into similar ideas. Neither source lets a Muslim reader stand outside the verse.",
+            "bn": "মাআরিফুল কুরআন ৮৯:১৫ ও ৮৯:১৬ একসঙ্গে আলোচনা করে একই জায়গায় পৌঁছায়। সেখানে বলা হয়েছে, 'মানুষ' শব্দে মূলত অবিশ্বাসী মানুষ বোঝানো হয়েছে। তবে ব্যাপক অর্থে এমন মুসলমানও এর আওতায় আসতে পারে, যার চিন্তা ঠিক একই রকম। রিযক কমে গেলে এরা একে আল্লাহর অভিশাপ ধরে নেয়, আর অভিযোগ করে যে সম্মানের যোগ্য হয়েও তিনি তাদের অসম্মান করছেন। মাআরিফ দুঃখ প্রকাশ করে বলে, আজকাল বহু মুসলমানও এমন ধারণায় পড়ে যায়। দুটি উৎসের কোনোটিই মুসলিম পাঠককে আয়াতের বাইরে দাঁড়াতে দেয় না।"
+          },
+          {
+            "en": "Al-Baghawi also relays, from al-Kalbi and Muqatil, that the verse came down about Umayya ibn Khalaf al-Jumahi. That is the word of two early exegetes, not a confirmed occasion of revelation, and no other fetched source carries it. The verse itself names only al-insan, man. It licenses no verdict on any living person who is poor or who complains, and no judgement on anyone's faith. Its address is to the reader.",
+            "bn": "বাগাভী কালবী ও মুকাতিল থেকে আরও বর্ণনা করেন যে আয়াতটি নাযিল হয়েছিল উমাইয়া ইবন খালাফ আল-জুমাহী সম্পর্কে। এটা দুজন প্রাচীন মুফাসসিরের কথা, প্রমাণিত শানে নুযূল নয়। আমাদের সংগ্রহ করা অন্য কোনো উৎসে কথাটি নেই। আয়াত নিজে শুধু আল-ইনসান, মানুষের কথা বলে। এ আয়াত কোনো জীবিত দরিদ্র মানুষ বা অভিযোগকারী সম্পর্কে রায় দেওয়ার অনুমতি দেয় না, কারও ঈমান নিয়েও ফয়সালার অনুমতি দেয় না। আয়াত যাকে সম্বোধন করছে, সে পাঠক নিজে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Never Entered the Count",
+          "bn": "যা হিসাবেই ঢোকেনি"
+        },
+        "p": [
+          {
+            "en": "At-Tabari adds a clause that turns the verse into an account book. The man says, He has abased me with poverty, and he did not thank Allah for what He had granted him in the soundness of his limbs, and the well-being He had provided in his body. On at-Tabari's reading the complaint is incomplete rather than merely mistaken. A whole column was left out of the sum: everything that was not money.",
+            "bn": "তাবারী এমন একটি বাক্য যোগ করেন, যাতে আয়াতটি হয়ে ওঠে হিসাবের খাতা। লোকটা বলে, দারিদ্র্য দিয়ে তিনি আমাকে হেয় করেছেন। অথচ আল্লাহ তাকে যে সুস্থ সবল অঙ্গপ্রত্যঙ্গ দিয়েছেন, শরীরে যে সুস্থতা দিয়েছেন, তার জন্য সে আল্লাহর শোকর করেনি। তাবারীর ব্যাখ্যায় অভিযোগটা শুধু ভুল নয়, অসম্পূর্ণ। যোগফল থেকে আস্ত একটা কলাম বাদ পড়ে গেছে: টাকা ছাড়া আর যা কিছু আছে, সবই।"
+          },
+          {
+            "en": "Then at-Tabari cites Qatadah on the whole verse: ma asra'a kufr ibn Adam, how quick is the kufr of the son of Adam! Qatadah does not gloss the word, and it is left here as he said it. Placed directly after at-Tabari's own clause about thanks left unsaid, the saying sits beside an ingratitude that took only one withheld thing to appear.",
+            "bn": "এরপর তাবারী পুরো আয়াত প্রসঙ্গে কাতাদার একটি উক্তি আনেন: মা আসরাআ কুফরা ইবনি আদাম, আদমসন্তানের কুফর কত দ্রুত! কাতাদা শব্দটির ব্যাখ্যা দেননি, তাই এখানেও তাঁর বলা রূপেই রাখা হলো। তবে উক্তিটি বসেছে তাবারীর নিজের সেই বাক্যের ঠিক পরে, যেখানে না-করা শোকরের কথা আছে। ফলে উক্তিটি দাঁড়ায় এমন এক অকৃতজ্ঞতার পাশে, যা প্রকাশ পেতে কেবল একটি জিনিস আটকে যাওয়াই যথেষ্ট ছিল।"
+          },
+          {
+            "en": "This is the verse's most practical edge. A narrowed income is visible, counted and felt every day. Sound hands, sight, sleep and a body that works sit outside the reckoning, because they cost nothing and have always been there. At-Tabari's list is short and physical. It asks whoever complains to count the things he would not sell for the money he lacks.",
+            "bn": "আয়াতের সবচেয়ে বাস্তব শিক্ষাটা এখানেই। কমে যাওয়া আয় চোখে পড়ে, প্রতিদিন গোনা হয়, প্রতিদিন টের পাওয়া যায়। কিন্তু সুস্থ হাত, দৃষ্টিশক্তি, ঘুম আর সচল শরীর থেকে যায় হিসাবের বাইরে। এগুলোর জন্য কোনো দাম দিতে হয়নি, আর এগুলো সবসময়ই ছিল। তাবারীর তালিকা ছোট, আর শরীরের জিনিস দিয়ে গড়া। যে অভিযোগ করে, তালিকাটি তাকে বলে সেই জিনিসগুলো গুনতে, যা সে তার না-থাকা টাকার বিনিময়েও বেচত না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Reports Ma'arif Points To",
+          "bn": "মাআরিফ যে দুটি বর্ণনা দেখায়"
+        },
+        "p": [
+          {
+            "en": "No fetched tafsir attaches a sound hadith to this verse itself. Ma'arif, citing Mazhari, points to two general narrations on wealth and poverty. The first it gives to Muslim from 'Abdullah ibn 'Umar; the page fetched, Sahih Muslim 2979a, has it from 'Abdullah ibn 'Amr ibn al-'As. Three men told him they had nothing. He offered them help, or patience, for he had heard Allah's Messenger ﷺ say: \"The destitute amongst the emigrants would precede the rich emigrants by forty years in getting into Paradise on the Day of Resurrection.\"",
+            "bn": "আমাদের সংগ্রহ করা কোনো তাফসীর এ আয়াতের সঙ্গে সরাসরি কোনো সহীহ হাদীস যুক্ত করেনি। মাআরিফ মাযহারীর বরাতে সম্পদ ও দারিদ্র্য নিয়ে দুটি সাধারণ বর্ণনার দিকে ইঙ্গিত করে। প্রথমটি সে মুসলিমের বরাতে আবদুল্লাহ ইবন উমার (রাঃ)-এর নামে দেয়। কিন্তু আমাদের দেখা পাতায়, সহীহ মুসলিম ২৯৭৯ক-তে, বর্ণনাটি আবদুল্লাহ ইবন আমর ইবনুল আস (রাঃ) থেকে। তিনজন লোক এসে তাঁকে বলল, তাদের কাছে কিছুই নেই। তিনি তাদের সাহায্যের প্রস্তাব দিলেন, নয়তো ধৈর্যের। কারণ তিনি আল্লাহর রাসূল ﷺ-কে বলতে শুনেছেন: \"মুহাজিরদের মধ্যে যারা দরিদ্র, কিয়ামতের দিন তারা ধনীদের চেয়ে চল্লিশ বছর আগে জান্নাতে পৌঁছে যাবে।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The narration ends with the three men's answer: \"We then, show patience and do not ask for anything.\" It is not attached to 89:16, and it speaks of a particular group, the emigrants. Its bearing here is narrow but real: in a sound report, poverty borne with patience is not counted as disgrace. The second narration Ma'arif cites, on how Allah treats a servant He loves in worldly things, is in at-Tirmidhi (2036) from Qatadah ibn an-Nu'man; at-Tirmidhi grades it hasan gharib, so it is only mentioned here.",
+            "bn": "বর্ণনাটি শেষ হয় ওই তিনজনের জবাবে: \"তাহলে আমরা ধৈর্য ধরব, কিছুই চাইব না।\" (আমাদের অনুবাদ) হাদীসটি ৮৯:১৬ আয়াতের সঙ্গে যুক্ত নয়, আর এর কথা একটি নির্দিষ্ট দলকে নিয়ে, মুহাজিরদের। এখানে এর প্রাসঙ্গিকতা সীমিত, তবে বাস্তব: একটি সহীহ বর্ণনায় ধৈর্য নিয়ে সয়ে যাওয়া দারিদ্র্যকে লাঞ্ছনা গণ্য করা হয়নি। মাআরিফের দ্বিতীয় বর্ণনাটি দুনিয়ার বিষয়ে আল্লাহ তাঁর প্রিয় বান্দার সঙ্গে কেমন আচরণ করেন, সে প্রসঙ্গে। এটি তিরমিযীতে (২০৩৬) কাতাদা ইবন নু'মান (রাঃ) থেকে বর্ণিত। তিরমিযী একে হাসান গারীব বলেছেন, তাই এখানে কেবল উল্লেখ করা হলো।"
+          },
+          {
+            "en": "Ma'arif also makes the point with history, in its own words: Pharaoh claimed godhead and never suffered from a headache, while some prophets were sawn in two by their enemies. That is Ma'arif's illustration, not a report this article traces. Ibn Kathir, for his part, sets 23:55 and 23:56 beside these verses, on wealth and sons that people take for good things hastened to them.",
+            "bn": "মাআরিফ ইতিহাস দিয়েও কথাটা বোঝায়, তার নিজের ভাষায়: ফেরাউন নিজেকে ইলাহ দাবি করেছিল, অথচ তার কখনো মাথাব্যথাও হয়নি। আর কোনো কোনো নবীকে (আঃ) শত্রুরা করাত দিয়ে চিরে দুই টুকরো করেছিল। এ দৃষ্টান্ত মাআরিফের, এমন কোনো বর্ণনা নয় যার সূত্র এ লেখায় যাচাই করা হয়েছে। ইবন কাসীর তাঁর দিক থেকে এ আয়াতগুলোর পাশে রাখেন ২৩:৫৫ ও ২৩:৫৬, যেখানে মানুষ নিজের সম্পদ ও সন্তানকে তাড়াতাড়ি পৌঁছে দেওয়া কল্যাণ বলে ভুল করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reading a Lean Season Rightly",
+          "bn": "টানাটানির দিন ঠিকভাবে পড়া"
+        },
+        "p": [
+          {
+            "en": "Put together, the fetched commentators give the reader three things to hold when provision narrows. The verse calls it a test, with the same word it used for plenty. The narrowing they describe is to sufficiency, measured, rather than to nothing. And what the man calls humiliation is his own reading, on a scale al-Qurtubi assigns to those who deny the resurrection: worth measured by one's share of the world.",
+            "bn": "সংগ্রহ করা তাফসীরগুলো একসঙ্গে রাখলে রিযক কমে যাওয়ার সময় ধরে রাখার মতো তিনটি কথা পাওয়া যায়। প্রথমত, আয়াত একে পরীক্ষা বলছে, প্রাচুর্যের বেলায় যে শব্দ ব্যবহার করেছিল সেই একই শব্দে। দ্বিতীয়ত, মুফাসসিররা যে সংকোচনের কথা বলেন তা মেপে দেওয়া যথেষ্টতা, শূন্যতা নয়। তৃতীয়ত, লোকটা যাকে লাঞ্ছনা বলছে তা তার নিজের পড়া। আর সে পড়ার মাপকাঠিকে কুরতুবী বলেন পুনরুত্থান অস্বীকারকারীদের মাপকাঠি, যেখানে মূল্য মাপা হয় দুনিয়ার ভাগ দিয়ে।"
+          },
+          {
+            "en": "None of this makes poverty pleasant or tells anyone to stop working, seeking or asking for help. In the report above, 'Abdullah ibn 'Amr offered the three men a share and a word with the ruler before he mentioned patience. What the verse takes away is one sentence: my Lord has humiliated me. A lean month can be borne, worked through and prayed about without that sentence ever being said.",
+            "bn": "এর কোনো কিছুই দারিদ্র্যকে সুখকর বানায় না। কাউকে কাজ, চেষ্টা বা সাহায্য চাওয়া থামাতেও বলে না। ওপরের বর্ণনায় আবদুল্লাহ ইবন আমর (রাঃ) ধৈর্যের কথা তোলার আগে তিনজনকে নিজের কাছ থেকে কিছু দেওয়ার আর শাসকের কাছে তাদের কথা তোলার প্রস্তাব দিয়েছিলেন। আয়াত কেবল একটি বাক্য কেড়ে নেয়: আমার রব আমাকে লাঞ্ছিত করেছেন। টানাটানির একটা মাস সহ্য করা যায়, পরিশ্রম করে পার করা যায়, দোয়ায় রাখা যায়। এর কোনোটার জন্যই সে বাক্য মুখে আনতে হয় না।"
+          },
+          {
+            "en": "The ayah stops at the man's words, and the next verse begins with kalla. Before reaching it, a reader can try at-Tabari's exercise: name what Allah has given that cost nothing, the limbs, the health, the days still ahead. Then the question changes, from why He gave me so little to what He is asking of me with what He did give.",
+            "bn": "আয়াতটি থামে লোকটার কথাতেই, আর পরের আয়াত শুরু হয় কাল্লা দিয়ে। সেখানে পৌঁছানোর আগে পাঠক তাবারীর অনুশীলনটা করে দেখতে পারেন। আল্লাহ বিনা দামে যা দিয়েছেন, তার নাম নিন: হাত-পা, সুস্থতা, সামনের দিনগুলো। তখন প্রশ্নটাই বদলে যায়। 'তিনি আমাকে এত কম দিলেন কেন' থেকে প্রশ্ন দাঁড়ায়, 'যা দিয়েছেন তা দিয়ে তিনি আমার কাছে কী চান?'"
+          }
+        ]
+      }
+    ]
+  },
   "89:18": {
     "sections": [
       {
