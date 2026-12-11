@@ -2251,6 +2251,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "56:33": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Denials After the Fruit",
+          "bn": "ফলের পরে দুটি 'না'"
+        },
+        "p": [
+          {
+            "en": "La maqtu'atin wa la mamnu'atin: neither cut off nor withheld. The verse has four Arabic words, and none of them names a thing. They describe what the verse before named, 56:32, wa-fakihatin kathiratin, and abundant fruit, which is this verse's head. At-Tabari and as-Sa'di both quote the two verses as one phrase before they explain it. Each of the two words describes something that could be done to fruit, cutting it off or keeping it back, and each is denied with la.",
+            "bn": "লা মাকতূআতিন ওয়া লা মামনূআহ: যা ফুরায় না, যা থেকে আটকানোও হয় না। আয়াতে আরবি শব্দ মাত্র চারটি, তার একটিও কোনো জিনিসের নাম নয়। শব্দগুলো বিশেষণ। আগের আয়াত ৫৬:৩২ যার নাম বলেছে, ওয়া ফাকিহাতিন কাসীরাহ, অর্থাৎ প্রচুর ফল, এ আয়াত তারই বর্ণনা। তাবারী ও সা'দী দুজনেই দুই আয়াতকে এক বাক্য হিসেবে উদ্ধৃত করে তারপর ব্যাখ্যায় যান। ফলের সঙ্গে দুটি কাজ করা যায়: তা ফুরিয়ে যেতে পারে, অথবা তা থেকে কাউকে ঠেকিয়ে রাখা যায়। দুটি শব্দ সেই দুটি কাজেরই নাম, আর প্রতিটির আগে বসেছে লা, অর্থাৎ না।"
+          },
+          {
+            "en": "The verse sits near the end of the list that answers the question of 56:27 about the people of the right. Trees, shade and water have come before it, and raised couches follow in 56:34. The Muyassar explains the whole passage at once, and gives these two words in its own plain paraphrase: abundant fruit that does not run out and is not cut off from them, and no preventer keeps them from it. That is close to the verse's own wording, and it leaves both questions open.",
+            "bn": "৫৬:২৭ আয়াতে প্রশ্ন ছিল, ডান দিকের দল কারা, কেমন তাদের অবস্থা। তার উত্তরে যে তালিকা আসে, এ আয়াত তার শেষের দিকে। আগে এসেছে গাছ, ছায়া আর পানি। পরে ৫৬:৩৪ আয়াতে আসে উঁচু বিছানা। মুয়াসসার পুরো অংশটি একসঙ্গে ব্যাখ্যা করে। এ দুটি শব্দকে সে নিজের সহজ ভাষায় বলে: প্রচুর ফল, যা ফুরায় না, তাদের কাছ থেকে বিচ্ছিন্নও হয় না, আর কোনো বাধা তাদের সেখান থেকে আটকায় না। কথাটা আয়াতের শব্দের খুব কাছাকাছি, আর দুটি প্রশ্নই সে খোলা রেখে দেয়।"
+          },
+          {
+            "en": "Those two questions are what the commentators take up: cut off by what, and withheld by whom? Their answers run in several directions, and they overlap. One reads the first word against the calendar and the second against the obstacles of a tree. Another reads the second word against the walls and keepers of an orchard. A third pairs the two words with time and price, and Ibn 'Abbas (RA) looks at the moment of picking. The sections below give each answer with the names that carry it, and leave them side by side, as the sources do.",
+            "bn": "তাফসীরকারেরা এই দুটি প্রশ্নই হাতে নেন: কীসে ফুরায়, আর কে আটকায়? তাঁদের উত্তর কয়েক দিকে যায়, আর একটি আরেকটির উপর এসে পড়ে। একদল প্রথম শব্দটিকে মেলান ঋতুর সঙ্গে, দ্বিতীয়টিকে গাছের বাধার সঙ্গে। আরেকদল দ্বিতীয় শব্দে দেখেন বাগানের দেয়াল আর পাহারাদার। তৃতীয় এক মত দুটি শব্দকে জোড়া বাঁধে সময় আর দামের সঙ্গে। আর ইবন আব্বাস (রাঃ) তাকান ফল ছেঁড়ার মুহূর্তের দিকে। নিচের অংশগুলোতে প্রতিটি উত্তর তার বক্তাদের নামসহ আসবে। উৎসগুলো যেমন রেখেছে, আমরাও সেগুলো তেমনি পাশাপাশি রাখব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Season Brings an End",
+          "bn": "কোনো মৌসুম শেষ টানে না"
+        },
+        "p": [
+          {
+            "en": "For at-Tabari the first word means that nothing of this fruit is cut off from them, whatever they want of it, at any time at all, as the fruits of summer are cut off in winter in this world. Al-Qurtubi opens with almost the same words: not cut off at any time, like the cutting off of summer fruits in winter. The comparison does the explaining. Everyone who heard the verse knew the empty branch of the off season, and the verse describes a tree that never has one.",
+            "bn": "তাবারীর কাছে প্রথম শব্দের অর্থ: এ ফলের কিছুই তাদের কাছ থেকে বিচ্ছিন্ন হয় না, তারা যা চায়, যখনই চায়। দুনিয়ায় শীত এলে যেমন গ্রীষ্মের ফল ফুরিয়ে যায়, সেখানে তেমন হয় না। কুরতুবীও প্রায় একই কথায় শুরু করেন: কোনো সময়েই তা ফুরায় না, শীতে গ্রীষ্মের ফল যেভাবে ফুরায় সেভাবে নয়। তুলনাটাই এখানে ব্যাখ্যা। যারা আয়াতটি শুনেছিল, মৌসুম শেষের খালি ডাল তাদের সবার চেনা। আয়াত এমন গাছের কথা বলে, যার ডাল কখনো খালি হয় না।"
+          },
+          {
+            "en": "As-Sa'di frames it as a contrast with this world: the Garden's fruit is not like the fruit of this world, which is cut off at one time or another; it is present always. Ibn Kathir names both ends of the year. It is not cut off in winter or in summer, he says; its eating is lasting and continuous, forever, and whatever they seek they find, and nothing is beyond their reach, by the power of Allah. The abridged English of his commentary keeps the same line.",
+            "bn": "সা'দী কথাটা বলেন দুনিয়ার সঙ্গে তুলনা করে। জান্নাতের ফল দুনিয়ার ফলের মতো নয়, যা কোনো না কোনো সময় ফুরিয়ে যায়। তা সব সময় মজুদ থাকে। ইবন কাসীর বছরের দুই প্রান্তেরই নাম নেন। তিনি বলেন, শীতেও ফুরায় না, গ্রীষ্মেও না। তার খাওয়া স্থায়ী, চলতেই থাকে, চিরকাল। তারা যা খোঁজে তা-ই পায়, আল্লাহর কুদরতে কিছুই তাদের নাগালের বাইরে থাকে না। তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি সংস্করণেও একই কথা আছে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an spells the picture out for a reader far from Arabia. In this world, it says, most fruits are seasonal: some bear in summer, some in winter, others in the rainy season, and once the season is over the fruit is no longer to be had. The supply of the fruits of Paradise never runs out in any season. Whenever they are desired, it adds, they will be there and easy to grasp, by Allah's power.",
+            "bn": "মাআরিফুল কুরআন ছবিটা খুলে বলে আরব থেকে দূরের পাঠকের জন্য। দুনিয়ায় বেশিরভাগ ফল মৌসুমি। কোনোটা ধরে গ্রীষ্মে, কোনোটা শীতে, কোনোটা বর্ষায়। মৌসুম পেরোলে সে ফল আর পাওয়া যায় না। জান্নাতের ফলের যোগান কোনো মৌসুমেই ফুরায় না। মাআরিফ আরও বলে, যখনই মন চাইবে, আল্লাহর কুদরতে সে ফল হাজির থাকবে, হাতের নাগালে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Picked, Yet Not Diminished",
+          "bn": "ছেঁড়া হলেও কমে না"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi opens his note with Ibn 'Abbas, who reads both words in a single sentence: it is not cut off when it is picked, and it does not hold back from anyone who wants to take it. Where at-Tabari and al-Qurtubi look at the calendar, this reading looks at the moment a hand closes on the fruit. In this world, picking is itself a kind of cutting off; the branch is poorer afterwards. Ibn 'Abbas is reported to say that in the Garden it is not.",
+            "bn": "বাগাভী তাঁর আলোচনা শুরু করেন ইবন আব্বাস (রাঃ)-কে দিয়ে। তিনি দুটি শব্দই এক বাক্যে পড়েন: ছেঁড়া হলেও তা ফুরায় না, আর যে নিতে চায় তার কাছ থেকে তা সরে থাকে না। তাবারী ও কুরতুবী তাকান ঋতুর দিকে। এ ব্যাখ্যা তাকায় সেই মুহূর্তের দিকে, যখন হাত ফলটা মুঠোয় নেয়। দুনিয়ায় ফল ছেঁড়াটাই এক রকম শেষ করে দেওয়া। ছেঁড়ার পরে ডালটা আগের চেয়ে খালি হয়ে যায়। ইবন আব্বাস (রাঃ)-এর বর্ণিত ব্যাখ্যা বলে, জান্নাতে তা হয় না।"
+          },
+          {
+            "en": "Two of the commentators then allude to a narration about what becomes of a fruit once it has been picked. Ibn Kathir says it was mentioned earlier in his work in a hadith, and al-Baghawi introduces it with the words 'it came in the hadith'. Neither names a collection or gives a grading at this point, and we have not confirmed it on a hadith page. It is mentioned here so that the reader knows it exists, and nothing in this article rests on it.",
+            "bn": "এরপর দুজন তাফসীরকার একটি বর্ণনার দিকে ইঙ্গিত করেন, ছেঁড়ার পরে ফলটির কী হয় তা নিয়ে। ইবন কাসীর বলেন, তাঁর গ্রন্থে আগে এক হাদীসে তা এসেছে। বাগাভী তা আনেন 'হাদীসে এসেছে' কথাটি দিয়ে। এখানে তাঁদের কেউই কোনো হাদীসগ্রন্থের নাম বলেননি, মানও জানাননি। আমরাও কোনো হাদীস পাতায় তা যাচাই করতে পারিনি। পাঠক যেন জানেন যে এমন বর্ণনা আছে, শুধু সে জন্য কথাটা উল্লেখ করা হলো। এ লেখার কোনো কথা তার উপর দাঁড়িয়ে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Thorn, No Reaching Up",
+          "bn": "কাঁটাও নেই, নাগালের দূরত্বও নেই"
+        },
+        "p": [
+          {
+            "en": "The second word, mamnu'a, withheld, is where the readings spread out. Qatada's explanation comes with a full chain. At-Tabari gives it, from Muhammad ibn Bashshar, from Sulayman, from Abu Hilal, from Qatada, who said of these words: no thorn and no distance holds him back. Ibn Kathir relays Qatada with a further item: no branch, no thorn and no distance keeps them from reaching it. The obstacle in view is the tree itself.",
+            "bn": "দ্বিতীয় শব্দ মামনূআহ, অর্থাৎ যা থেকে আটকানো হয়। ব্যাখ্যাগুলো ছড়িয়ে পড়ে এখান থেকেই। এখানে পূর্ণ সনদসহ যে ব্যাখ্যা আসে, তা কাতাদার। তাবারী তা আনেন এভাবে: মুহাম্মাদ ইবন বাশশার, সুলাইমান থেকে, তিনি আবু হিলাল থেকে, তিনি কাতাদা থেকে। কাতাদা এ শব্দ দুটি সম্পর্কে বলেন: কোনো কাঁটা, কোনো দূরত্ব তাকে আটকায় না। ইবন কাসীর কাতাদার কথাটা আনেন আরেকটি জিনিস যোগ করে: কোনো ডাল, কোনো কাঁটা, কোনো দূরত্ব তাদের হাত বাড়াতে বাধা দেয় না। এখানে বাধা বলতে বোঝানো হচ্ছে গাছটাকেই।"
+          },
+          {
+            "en": "At-Tabari's own explanation builds on the same picture and adds an ending. Nothing comes between them and the fruit, he says, no thorn on its trees and no distance, as the fruits of this world are kept from many who want them by their height on the tree or the thorns on its branches. Rather, when one of them desires it, it falls into his mouth, or comes close to him so that he takes it with his hand. He adds that the people of interpretation said much the same.",
+            "bn": "তাবারীর নিজের ব্যাখ্যা একই ছবির উপর দাঁড়ায়, শেষে আরেকটু যোগ করে। তিনি বলেন, তাদের আর ফলের মাঝে কিছুই আড়াল হয় না। গাছে কাঁটা নেই, দূরত্বও নেই। দুনিয়ার ফল তো অনেকের হাতে আসে না, কারণ তা গাছের উঁচুতে ঝোলে, নয়তো ডালে কাঁটা থাকে। কিন্তু সেখানে কারও মনে ফলের ইচ্ছা জাগলেই তা তার মুখে এসে পড়ে, অথবা এত কাছে নেমে আসে যে সে হাত দিয়ে নিয়ে নেয়। তিনি আরও বলেন, তাফসীরের আলেমরাও প্রায় এ কথাই বলেছেন।"
+          },
+          {
+            "en": "As-Sa'di reads mamnu'a as hard to come by for whoever seeks it, and answers that the fruit's harvest is near, so that the servant takes it in whatever posture he happens to be. Al-Qurtubi records a version of this reading under 'it is said': no thorn, distance or wall stops whoever wants it; when the servant desires it, it draws near until he takes it. He cites 76:14 beside it, where the clusters are lowered within easy reach.",
+            "bn": "সা'দী মামনূআহ বোঝেন এভাবে: যে খোঁজে তার জন্য যা পাওয়া কঠিন। তাঁর উত্তর, ফল পাড়ার জায়গা কাছেই, বান্দা যে অবস্থায়ই থাকুক, হাত বাড়িয়ে নিতে পারে। কুরতুবী 'বলা হয়' কথাটি দিয়ে এ ব্যাখ্যার আরেক রূপ আনেন: যে চায় তাকে কোনো কাঁটা, দূরত্ব বা দেয়াল ঠেকায় না। বান্দার মনে ইচ্ছা জাগলে ফল কাছে নেমে আসে, সে তা নিয়ে নেয়। পাশে তিনি উদ্ধৃত করেন ৭৬:১৪ আয়াত, যেখানে ফলের থোকা নামিয়ে দেওয়া হয়েছে একেবারে নাগালের মধ্যে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Orchards Without a Wall",
+          "bn": "দেয়ালহীন বাগান"
+        },
+        "p": [
+          {
+            "en": "A different reading looks past the tree to its owner. Al-Qurtubi gives it first, before the thorn reading: wa la mamnu'atin means it is not fenced off, la yuhzaru 'alayha, as the fruits of this world are. Al-Baghawi relays the same from al-Qutaybi: it is not barred, as the orchards of this world are barred. Here what holds a person back is not a branch out of reach but a wall, a gate or a rule that says this fruit belongs to someone else.",
+            "bn": "আরেকটি ব্যাখ্যা গাছ পেরিয়ে তাকায় তার মালিকের দিকে। কুরতুবী কাঁটার ব্যাখ্যার আগে এটাই প্রথমে আনেন। তাঁর কথায়, ওয়া লা মামনূআহ মানে তা ঘিরে নিষিদ্ধ করে রাখা হয় না, যেমন রাখা হয় দুনিয়ার ফল। বাগাভী একই কথা আনেন কুতাইবী থেকে: দুনিয়ার বাগান যেমন ঘেরা থাকে, সেখানে তেমন ঘেরা নেই। এখানে মানুষকে আটকায় নাগালের বাইরের কোনো ডাল নয়। আটকায় দেয়াল, ফটক, কিংবা এমন নিয়ম, যা বলে দেয় এ ফল অন্য কারও।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an makes the picture concrete. In this world, it says, caretakers are appointed to look after gardens, and they stop people from picking the fruit; in the gardens of Paradise there is no such hindrance, and the people there pick whenever they wish. The second half of what al-Baghawi relays from Ibn 'Abbas sits easily with this reading too: the fruit does not hold back from anyone who wants to take it. None of these sources sets any reading against another.",
+            "bn": "মাআরিফুল কুরআন ছবিটাকে চোখের সামনে এনে দেয়। দুনিয়ায় বাগান দেখাশোনার জন্য পাহারাদার রাখা হয়, তারা লোকজনকে ফল পাড়তে দেয় না। জান্নাতের বাগানে এমন কোনো বাধা নেই, সেখানকার বাসিন্দারা যখন খুশি ফল পাড়বে। বাগাভী ইবন আব্বাস (রাঃ) থেকে যা আনেন, তার দ্বিতীয় অংশও এ ব্যাখ্যার সঙ্গে সহজে মেলে: যে নিতে চায়, ফল তার কাছ থেকে সরে থাকে না। এ উৎসগুলোর কোনোটিই এক ব্যাখ্যাকে আরেকটির বিরুদ্ধে দাঁড় করায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither by Time Nor by Price",
+          "bn": "সময়েও না, দামেও না"
+        },
+        "p": [
+          {
+            "en": "A third reading takes the two words as a pair. Al-Qurtubi records it under 'it is said': laysat maqtu'atan bil-azman, wa la mamnu'atan bil-athman, not cut off by the seasons and not withheld by prices. Al-Baghawi gives the same pairing from 'some of them' and explains it: most of the fruits of this world are cut off when winter comes, and they are reached only with a price. The rhyme in the Arabic, azman and athman, makes the phrase easy to remember.",
+            "bn": "তৃতীয় এক ব্যাখ্যা দুটি শব্দকে জোড়া হিসেবে পড়ে। কুরতুবী 'বলা হয়' দিয়ে তা আনেন: লাইসাত মাকতূআতান বিল আযমান, ওয়া লা মামনূআতান বিল আসমান। অর্থাৎ সময়ের কারণে তা ফুরায় না, দামের কারণে তা আটকে থাকে না। বাগাভী একই জোড়া আনেন 'কেউ কেউ বলেছেন' দিয়ে, আর ব্যাখ্যাও দেন। দুনিয়ার বেশিরভাগ ফল শীত এলে ফুরিয়ে যায়, আর দাম না দিয়ে তার কাছে পৌঁছানো যায় না। আরবিতে আযমান আর আসমান শব্দ দুটির মিল কথাটাকে মনে রাখা সহজ করে দেয়।"
+          },
+          {
+            "en": "Set side by side, the readings do not cancel each other. At-Tabari states his reading and adds that the people of interpretation said the same. Al-Qurtubi gives three explanations, prefers none, and closes with 'and Allah knows best'. Al-Baghawi lists Ibn 'Abbas, 'some of them' and al-Qutaybi one after another without a verdict. The Muyassar's 'no preventer keeps them from it' is wide enough to hold every obstacle named. This article attributes each reading and settles none.",
+            "bn": "পাশাপাশি রাখলে দেখা যায়, ব্যাখ্যাগুলো একটি আরেকটিকে বাতিল করে না। তাবারী নিজের ব্যাখ্যা দিয়ে বলেন, তাফসীরের আলেমরাও এমনই বলেছেন। কুরতুবী তিনটি ব্যাখ্যা আনেন, কোনোটিকে প্রাধান্য দেন না, শেষ করেন 'আল্লাহই ভালো জানেন' বলে। বাগাভী একের পর এক আনেন ইবন আব্বাস (রাঃ), 'কেউ কেউ' আর কুতাইবীর কথা, কোনো রায় দেন না। মুয়াসসারের 'কোনো বাধা তাদের আটকায় না' কথাটা এত বিস্তৃত যে উল্লেখিত সব বাধাই তার ভেতরে এঁটে যায়। এ লেখাও প্রতিটি ব্যাখ্যা তার বক্তার নামে রাখে, কোনোটির পক্ষে রায় দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Cluster Seen at the Eclipse",
+          "bn": "গ্রহণের নামাযে দেখা থোকা"
+        },
+        "p": [
+          {
+            "en": "No sound hadith in the files explains these four words in particular; the narrations attached to them are the unsourced ones mentioned above. Ibn Kathir, in the abridged English of his commentary on this passage, brings reports about the fruit of the Garden in general. One is in Sahih al-Bukhari (Bukhari 1052) from 'Abdullah ibn 'Abbas (RA): during the eclipse prayer the people saw the Prophet ﷺ reach for something and then step back, and asked him about it.",
+            "bn": "এই চারটি শব্দকে আলাদা করে ব্যাখ্যা করে এমন কোনো সহীহ হাদীস সংগৃহীত তাফসীরগুলোতে নেই। এগুলোর সঙ্গে যে বর্ণনা জোড়া হয়েছে, তা উপরে বলা সূত্রহীন বর্ণনাটি। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ এ অংশের আলোচনায় জান্নাতের ফল নিয়ে সাধারণ কিছু বর্ণনা আনে। তার একটি সহীহ বুখারীতে আছে (বুখারী ১০৫২), আবদুল্লাহ ইবন আব্বাস (রাঃ)-এর সূত্রে। সূর্যগ্রহণের নামাযে লোকেরা দেখল, নবী ﷺ কিছু একটা ধরতে হাত বাড়ালেন, তারপর পিছিয়ে এলেন। তারা এ নিয়ে তাঁকে জিজ্ঞেস করল।"
+          },
+          {
+            "en": "Part of his reply, in the quranx English, reads: \"I saw Paradise and stretched my hands towards a bunch (of its fruits) and had I taken it, you would have eaten from it as long as the world remains.\" Al-Bukhari's narration is not commentary on this verse, and Ibn Kathir does not present it as such. It speaks of the Garden's fruit in general. Read beside la maqtu'atin, though, it gives a measure: a single cluster that the world's whole remaining life would not have used up.",
+            "bn": "তাঁর উত্তরের একাংশ এরকম: \"আমি জান্নাত দেখলাম, তারপর একটি থোকা ধরতে হাত বাড়ালাম। আমি যদি তা পেতাম, তবে দুনিয়া যতদিন টিকে থাকত, তোমরা ততদিন তা থেকে খেতে।\" (আমাদের অনুবাদ) বুখারীর এ বর্ণনা এ আয়াতের তাফসীর নয়, ইবন কাসীরও তাকে সেভাবে পেশ করেন না। এটি জান্নাতের ফলের সাধারণ কথা। তবু লা মাকতূআহর পাশে রাখলে একটা মাপ পাওয়া যায়: একটিমাত্র থোকা, দুনিয়ার বাকি গোটা আয়ুও যা শেষ করতে পারত না।"
+          },
+          {
+            "en": "Ibn Kathir also calls the fruits many in kind, such as no eye has seen, no ear has heard of and no heart has imagined. That wording belongs to a narration al-Bukhari records (Bukhari 3244) about what is prepared in the Garden as a whole, not about its fruit in particular. He then cites 2:25, where the people of the Garden, given fruit, say this is what we were given before. His reading of it: the shape looks familiar, but the taste is different.",
+            "bn": "ইবন কাসীর ফলগুলোকে বলেন নানা রকমের, যা কোনো চোখ দেখেনি, কোনো কান শোনেনি, কোনো মন কল্পনাও করেনি। এ কথাগুলো বুখারীর একটি বর্ণনার (বুখারী ৩২৪৪), যা গোটা জান্নাতে কী প্রস্তুত রাখা হয়েছে তা নিয়ে, আলাদা করে ফল নিয়ে নয়। তারপর তিনি উদ্ধৃত করেন ২:২৫ আয়াত। সেখানে জান্নাতবাসীদের ফল দেওয়া হলে তারা বলে, এ তো আগেও আমাদের দেওয়া হয়েছিল। ইবন কাসীরের ব্যাখ্যা: দেখতে চেনা মনে হবে, কিন্তু স্বাদ আলাদা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Provision With Seasons and Gates",
+          "bn": "মৌসুম আর ফটকে বাঁধা রিযিক"
+        },
+        "p": [
+          {
+            "en": "Notice how every commentator explained the Garden's fruit: by pointing at ours. Summer fruit gone in winter, a tree too tall, a thorny branch, an orchard wall, a keeper at the gate, a price. In doing so they also described this world's provision. Here fruit comes in its season, after waiting, behind a fence, for a price. None of that is blameworthy. It is simply the shape of a world in which nothing is kept for ever.",
+            "bn": "খেয়াল করুন, প্রত্যেক তাফসীরকার জান্নাতের ফল বোঝাতে আঙুল তুলেছেন আমাদের ফলের দিকে। শীতে হারিয়ে যাওয়া গ্রীষ্মের ফল, অনেক উঁচু গাছ, কাঁটাওয়ালা ডাল, বাগানের দেয়াল, ফটকে পাহারাদার, আর দাম। এভাবে তাঁরা দুনিয়ার রিযিকেরও একটা ছবি এঁকে ফেলেছেন। এখানে ফল আসে তার মৌসুমে, অপেক্ষার পরে, বেড়ার ওপারে, দামের বিনিময়ে। এর কোনোটাই দোষের নয়। যে দুনিয়ায় কিছুই চিরকাল থাকে না, তার চেহারাই এমন।"
+          },
+          {
+            "en": "Seen that way, each limit becomes a small reminder. The fruit that leaves with its season is a reason to thank Allah while it is here, not to grieve when it goes. The price paid at the market is a reason to remember those who cannot pay it, and to share what we can. The verse itself is a promise about the Garden; it is not a ruling on how anyone today prices, guards or sells what is lawfully theirs.",
+            "bn": "এভাবে দেখলে প্রতিটি সীমাই হয়ে ওঠে ছোট্ট এক স্মরণ। যে ফল মৌসুমের সঙ্গে চলে যায়, তা যতদিন আছে ততদিন আল্লাহর শুকরিয়ার কারণ। চলে গেলে আফসোসের কারণ নয়। বাজারে যে দাম দিতে হয়, তা মনে করিয়ে দেয় তাদের কথা, যারা সে দাম দিতে পারে না। যতটা পারি, তাদের সঙ্গে ভাগ করে নিই। আয়াতটি নিজে জান্নাতের এক প্রতিশ্রুতি। কেউ নিজের হালাল জিনিসের দাম কীভাবে ঠিক করবে, কীভাবে পাহারা দেবে বা বিক্রি করবে, সে নিয়ে এটি কোনো বিধান নয়।"
+          },
+          {
+            "en": "The list in which this verse stands answers a question asked about the people of the right, and it is offered while deeds can still be done. The fruit it promises is not cut off and not withheld. What can be cut off is the time we have to work for it. So the verse turns the reader's longing in a useful direction: eat today's fruit with gratitude, and spend today on what leads to a garden that never closes.",
+            "bn": "এ আয়াত যে তালিকার অংশ, তা ডান দিকের দল সম্পর্কে করা এক প্রশ্নের উত্তর। আর সে উত্তর শোনানো হচ্ছে এমন সময়ে, যখন আমল করার সুযোগ এখনো আছে। যে ফলের প্রতিশ্রুতি দেওয়া হলো, তা ফুরায় না, তা থেকে কাউকে আটকানোও হয় না। ফুরিয়ে যেতে পারে শুধু আমাদের সময়, যে সময়ে তার জন্য আমল করা যায়। তাই আয়াতটি পাঠকের আকাঙ্ক্ষাকে কাজের দিকে ফিরিয়ে দেয়। আজকের ফল খান শুকরিয়ার সঙ্গে, আর আজকের দিনটা খরচ করুন সেই বাগানের পথে, যার দরজা কখনো বন্ধ হয় না।"
+          }
+        ]
+      }
+    ]
+  },
   "56:35": {
     "sections": [
       {

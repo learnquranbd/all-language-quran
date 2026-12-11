@@ -55505,6 +55505,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The Garden's drink is promised without headache or lost reason to those who obey; leave this world's intoxicants, and seek pleasures that leave no ache behind.",
     "lessonBn": "জান্নাতের পানীয় মাথাব্যথা আর বুদ্ধিনাশ ছাড়াই অনুগতদের জন্য প্রতিশ্রুত। দুনিয়ার নেশাদ্রব্য ছেড়ে দিন, আর এমন আনন্দ খুঁজুন যা পেছনে কোনো ব্যথা রেখে যায় না।"
+  },
+  "56:33": {
+    "reflectionEn": "Most of the fruit we love comes and goes with the year. Mangoes arrive in summer and are gone by autumn, and the stall that sold them stands empty. Much of what remains is fenced, guarded, or priced beyond some hands. Here the Qur'an describes the fruit of the people of the right with two short denials: it is not cut off, and it is not withheld. No season ends it, and no thorn, distance or wall keeps it away. The verse does not ask us to despise what we eat today. It asks us to notice how much of it is borrowed time and borrowed access, to thank Allah for the season we are in, and to long for a provision with no end and no gate.",
+    "reflectionBn": "আমাদের প্রিয় ফলের বেশিরভাগই বছরের একটা সময়ে আসে, তারপর চলে যায়। গ্রীষ্মে আম ওঠে, শরৎ আসতেই আমের দোকান ফাঁকা। যা টিকে থাকে, তারও অনেকটা বেড়া দিয়ে ঘেরা, পাহারায় রাখা, নয়তো এমন দামে বাঁধা যে অনেকের হাত সেখানে পৌঁছায় না। এ আয়াতে কুরআন ডান দিকের লোকদের ফলের কথা বলে দুটি ছোট 'না' দিয়ে: সে ফল ফুরায় না, আর তা থেকে কাউকে আটকানোও হয় না। কোনো মৌসুম তাকে শেষ করে না। কাঁটা, দূরত্ব বা দেয়াল তাকে আড়াল করে না। আজ যা খাচ্ছি তাকে তুচ্ছ ভাবতে আয়াতটি বলে না। বলে, একটু খেয়াল করুন, এর কতটা ধার করা সময় আর ধার করা সুযোগ। যে মৌসুমে আছেন তার জন্য আল্লাহর শুকরিয়া আদায় করুন, আর মন দিন সেই রিযিকের দিকে, যার শেষ নেই, যার সামনে কোনো দরজাও নেই।",
+    "pointsEn": [
+      "Which blessing in my life am I enjoying as if its season will never end?",
+      "When a fruit or a comfort goes out of season, do I complain, or do I thank Allah for the months it was mine?",
+      "What good thing have I fenced off from others that I could share without losing anything?",
+      "Do I spend more effort reaching for what is priced and guarded here than on the deeds that lead to a provision without end?",
+      "How would my eating, buying and wanting change if I truly believed the best fruit is still ahead?"
+    ],
+    "pointsBn": [
+      "জীবনের কোন নিয়ামতটা আমি এমনভাবে ভোগ করছি, যেন তার মৌসুম কোনোদিন ফুরাবে না?",
+      "কোনো ফল বা আরাম যখন মৌসুম পেরিয়ে চলে যায়, আমি কি অভিযোগ করি, নাকি যে কয় মাস তা আমার ছিল তার জন্য আল্লাহর শুকরিয়া আদায় করি?",
+      "কোন ভালো জিনিস আমি অন্যদের থেকে ঘিরে রেখেছি, যা ভাগ করলে আমার কিছুই কমত না?",
+      "এখানকার দামি আর পাহারা দেওয়া জিনিসের পেছনে আমি যত খাটি, অফুরন্ত রিযিকের পথে নিয়ে যায় এমন আমলের পেছনে কি তার চেয়ে কম খাটি?",
+      "সেরা ফল এখনো সামনে আছে, এ কথা সত্যিই বিশ্বাস করলে আমার খাওয়া, কেনা আর চাওয়া কীভাবে বদলে যেত?"
+    ],
+    "lessonEn": "This world's fruit is bound by seasons, prices and fences; enjoy it with thanks, share what you can, and work for the Garden's fruit that is never cut off or withheld.",
+    "lessonBn": "দুনিয়ার ফল মৌসুম, দাম আর বেড়ায় বাঁধা। শুকরিয়ার সঙ্গে তা উপভোগ করুন, যতটা পারেন ভাগ করুন, আর জান্নাতের সেই ফলের জন্য আমল করুন, যা কখনো ফুরায় না, যা থেকে কাউকে আটকানো হয় না।"
   }
 };
 
