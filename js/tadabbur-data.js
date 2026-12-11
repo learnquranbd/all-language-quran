@@ -54569,6 +54569,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Watch for the excess in your own heart that makes the truth sound like an insult, and pass on counsel towards truth and patience instead.",
     "lessonBn": "নিজের অন্তরের সেই বাড়াবাড়ির দিকে নজর রাখুন, যা সত্যকে অপমানের মতো শোনায়, আর তার বদলে পরস্পরকে হক ও সবরের উপদেশ দিয়ে যান।"
+  },
+  "52:2": {
+    "reflectionEn": "After a mountain, Allah swears by a book, written out in lines. Which book, the verse does not say, and those who explained it gave several answers: the Tablet in which everything is recorded, the Qur'an read from its copies, the scriptures sent to earlier prophets, or the sheets in which each person's deeds are set down. Every one of these answers is a writing, and none of them is idle. The Qur'an sits within my reach, and the record of what I do is being written today, line by line. When did I last read the first as if it were addressed to me? And what would I want the second to say on the Day it is spread open?",
+    "reflectionBn": "পাহাড়ের শপথের পরেই আল্লাহ শপথ করছেন এমন এক কিতাবের, যা সারি সারি লেখা। কোন কিতাব, আয়াত তা বলে দেয় না। যাঁরা এর ব্যাখ্যা করেছেন, তাঁরা কয়েকটি উত্তর দিয়েছেন: সেই ফলক যাতে সবকিছু লেখা আছে; মুসহাফ থেকে পড়া কুরআন; আগের নবীদের কাছে পাঠানো কিতাবগুলো; কিংবা সেই আমলনামা, যাতে প্রত্যেক মানুষের কাজ লেখা হয়। প্রতিটি উত্তরই কোনো না কোনো লেখা, আর কোনোটাই অর্থহীন নয়। কুরআন আমার হাতের নাগালেই আছে, আর আমার আমলনামা আজও লেখা হচ্ছে, লাইনের পর লাইন। প্রথমটি শেষ কবে এমনভাবে পড়েছি, যেন কথাগুলো আমাকেই বলা হচ্ছে? আর যেদিন দ্বিতীয়টি খুলে মেলে ধরা হবে, সেদিন তাতে কী লেখা দেখতে চাই?",
+    "pointsEn": [
+      "When did I last open the Qur'an to read it slowly, for its meaning, rather than only to finish a portion?",
+      "If today's lines in my own record were read aloud to me, which one would I most want gone, and have I answered it with tawbah?",
+      "Which promise or warning in the Qur'an have I read many times without letting it change a single habit?",
+      "Do I treat what Allah has written as settled and true, or only as something I respect from a distance?",
+      "When the text leaves a question open and the scholars give several answers, can I hold them with patience instead of forcing one?"
+    ],
+    "pointsBn": [
+      "শেষ কবে আমি শুধু এক পারা শেষ করার জন্য নয়, অর্থ বুঝে ধীরে ধীরে পড়ার জন্য কুরআন খুলেছি?",
+      "আজকের দিনে আমার আমলনামায় যা লেখা হলো, তা যদি আমাকে পড়ে শোনানো হয়, কোন লাইনটা সবচেয়ে বেশি মুছে ফেলতে চাইব? সেটার জন্য কি তওবা করেছি?",
+      "কুরআনের কোন প্রতিশ্রুতি বা সতর্কবাণী আমি বহুবার পড়েছি, অথচ তা আমার একটা অভ্যাসও বদলাতে পারেনি?",
+      "আল্লাহ যা লিখে রেখেছেন, তাকে কি আমি স্থির সত্য বলে মানি, নাকি দূর থেকে শুধু সম্মান দেখাই?",
+      "আয়াত যেখানে প্রশ্নটা খোলা রাখে আর আলেমরা কয়েকটি উত্তর দেন, সেখানে কি আমি ধৈর্য নিয়ে সবগুলো বিবেচনায় রাখতে পারি, জোর করে একটাকে চাপিয়ে না দিয়ে?"
+    ],
+    "lessonEn": "Allah swore by a written book; read His written word with attention, and live knowing that your own deeds are being written down too.",
+    "lessonBn": "আল্লাহ একটি লিখিত কিতাবের শপথ করেছেন। তাঁর লেখা বাণী মনোযোগ দিয়ে পড়ুন, আর মনে রেখে চলুন যে আপনার নিজের আমলও লেখা হচ্ছে।"
   }
 };
 

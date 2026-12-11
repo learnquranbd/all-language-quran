@@ -159,6 +159,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "52:2": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Words, a Second Oath",
+          "bn": "দুই শব্দে দ্বিতীয় শপথ"
+        },
+        "p": [
+          {
+            "en": "Wa-kitabin masturin: and by a book written in lines. Two words make up the whole verse, the second of the oaths with which Surat at-Tur opens. The mountain of 52:1 has just been sworn by. The next verse, 52:3, completes the phrase by saying where the writing lies, and the oaths then move on to the House, the raised roof and the sea before the sworn statement arrives in 52:7. This article stays with the two words of 52:2 and leaves the neighbouring oaths to their own pages.",
+            "bn": "ওয়া কিতাবিম মাসতূর: আর শপথ সারি সারি লেখা এক কিতাবের। পুরো আয়াত মাত্র দুই শব্দের। সূরা তূর যে শপথগুলো দিয়ে শুরু হয়েছে, এটি তার দ্বিতীয়টি। ৫২:১ আয়াতে পাহাড়ের শপথ সবে শেষ হয়েছে। পরের আয়াত, ৫২:৩, লেখাটা কোথায় আছে তা বলে এ আয়াতকে পূর্ণ করে। তারপর শপথ এগিয়ে যায় ঘর, উঁচু ছাদ আর সমুদ্রের দিকে, আর যে কথার উপর শপথ, তা আসে ৫২:৭ আয়াতে। এ লেখা ৫২:২ আয়াতের দুটি শব্দেই থাকবে। পাশের শপথগুলোর আলোচনা তাদের নিজ নিজ পাতায়।"
+          },
+          {
+            "en": "Notice first what the verse leaves unsaid. The noun kitab comes without the definite article, so the Arabic says a book rather than the Book, and it names no title, no prophet and no place. The English rendering in this app supplies 'by' in brackets and gives Book a capital letter, which already leans towards one answer. The commentators fetched for this verse did not treat the question as closed. They agree on what the second word means and part ways over the first, and the sections below follow both halves in that order.",
+            "bn": "আগে দেখুন, আয়াত কী বলে না। কিতাব শব্দটি এসেছে নির্দিষ্টবাচক আল ছাড়া। ফলে আরবিতে কথাটা দাঁড়ায় একটি কিতাব, নির্দিষ্ট সেই কিতাব নয়। কোনো নাম নেই, কোনো নবীর উল্লেখ নেই, কোনো জায়গার কথাও নেই। এই অ্যাপের ইংরেজি অনুবাদ বন্ধনীতে 'by' যোগ করেছে আর Book শব্দের প্রথম অক্ষর বড় হাতের রেখেছে, তাতেই একটা উত্তরের দিকে খানিক ঝোঁক এসে যায়। এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, সেগুলো প্রশ্নটাকে মীমাংসিত ধরেনি। দ্বিতীয় শব্দের অর্থে তারা একমত, প্রথম শব্দে এসে পথ আলাদা। নিচের অংশগুলো এই ক্রমেই দুটো দিক দেখবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lines Set Down on a Page",
+          "bn": "পাতায় সাজানো লাইন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's gloss is a single phrase: a book that is maktub, written. He then says that the people of interpretation said the like, and lists them with their chains. Qatada, through two separate routes, says al-mastur is al-maktub, the written, and ad-Dahhak gives the same word. Al-Baghawi's whole note on the verse is that one word, maktub, and al-Qurtubi opens his note with it too. On the meaning of mastur, then, every source fetched here speaks with one voice, and nobody offers a second sense.",
+            "bn": "তাবারীর ব্যাখ্যা এক কথায়: এমন কিতাব যা মাকতূব, অর্থাৎ লেখা। এরপর তিনি জানান, তাফসীরের আলেমরাও এমনটাই বলেছেন, আর সনদসহ তাঁদের নাম আনেন। কাতাদা দুটি আলাদা সূত্রে বলেন, আল-মাসতূর মানে আল-মাকতূব, লেখা জিনিস। দাহহাকও একই শব্দ বলেন। বাগাভীর পুরো ব্যাখ্যা ওই একটি শব্দেই শেষ: মাকতূব। কুরতুবীও তাঁর আলোচনা এ শব্দ দিয়েই শুরু করেন। মাসতূর শব্দের অর্থ নিয়ে তাই এখানে দেখা প্রতিটি সূত্র একই কথা বলে। অন্য কোনো অর্থ কেউ দেননি।"
+          },
+          {
+            "en": "The root s-t-r gives Arabic its word for a line of writing, satr, and at-Tabari illustrates the participle with a line of rajaz verse: inni wa-ayatin sutirna satra. In our rendering it runs, 'I, by verses set down line upon line', and the half-line breaks off there. This article calls it simply a line at-Tabari cites. The verb sutirna is the passive of the same root, so the poet's verses are things laid out in rows. That is the picture mastur carries into the oath: not a book in the abstract but writing ruled across a surface.",
+            "bn": "স-ত-র ধাতু থেকেই আরবিতে লেখার এক লাইনকে বলা হয় সাতর। তাবারী শব্দটি বোঝাতে রাজায ছন্দের একটি চরণ উদ্ধৃত করেন: ইন্নী ওয়া আয়াতিন সুতিরনা সাতরা। আমাদের অনুবাদে: 'আমি, লাইনে লাইনে লেখা আয়াতের শপথ...', চরণটা এখানেই থেমে যায়। এ লেখায় একে শুধু তাবারীর উদ্ধৃত একটি চরণ বলা হচ্ছে। সুতিরনা একই ধাতুর কর্মবাচ্য রূপ। অর্থাৎ কবির আয়াতগুলো সারি বেঁধে সাজানো। মাসতূর শব্দ শপথের ভেতরে এই ছবিটাই নিয়ে আসে। কিতাব এখানে কোনো বিমূর্ত ধারণা নয়, পাতার উপর সারি সারি টানা লেখা।"
+          },
+          {
+            "en": "One early voice gives a noun rather than a participle. Mujahid, in the chain at-Tabari records through Ibn Abi Najih, says of wa-kitabin masturin: suhuf, sheets. He does not say whose sheets. At-Tabari's note on 52:3 adds two pieces that sit beside it: Mujahid again, saying the raqq is the sahifa, the written sheet, and Qatada saying of fi raqqin manshurin, 'it is the book'. At-Tabari also ties the two verses together in grammar. The word fi, in, belongs with mastur, so the sense runs: a book lined and written on leaves spread open.",
+            "bn": "প্রথম যুগের এক ব্যাখ্যাকার বিশেষণের বদলে একটি বিশেষ্য দেন। তাবারী ইবন আবী নাজীহের সূত্রে মুজাহিদের কথা আনেন। ওয়া কিতাবিম মাসতূর সম্পর্কে তিনি বলেন: সুহুফ, অর্থাৎ পাতা বা লিপিপত্র। কার পাতা, তা তিনি বলেননি। ৫২:৩ আয়াতের আলোচনায় তাবারী আরও দুটি কথা আনেন, যা এর পাশে মানিয়ে যায়। মুজাহিদ আবার বলেন, রাক্ক মানে সহীফা, লেখা পাতা। আর কাতাদা ফী রাক্কিম মানশূর সম্পর্কে বলেন: 'এটাই সেই কিতাব।' তাবারী ব্যাকরণ দিয়েও দুই আয়াতকে জুড়ে দেন। ফী, অর্থাৎ 'মধ্যে', শব্দটি মাসতূরের সঙ্গে যুক্ত। ফলে অর্থ দাঁড়ায়: এমন কিতাব, যা খোলা পাতায় সারি সারি লেখা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Copies Below, a Tablet Above",
+          "bn": "নিচে মুসহাফ, উপরে ফলক"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi names the book outright: it is the Qur'an, which the believers read from their copies, the masahif, and which the angels read from the Preserved Tablet. He supports this with 56:77 and 56:78, where the Qur'an is called noble and placed in a book kept hidden. His reading joins two answers that other commentators keep apart. He does not set the copy against the Tablet; in his wording one Qur'an is read in both places, by two kinds of reader. The book sworn by, on this view, is the revelation itself, wherever it is written.",
+            "bn": "কুরতুবী সরাসরি কিতাবের নাম বলেন: এটি কুরআন। মুমিনরা তা পড়েন মুসহাফ থেকে, আর ফেরেশতারা পড়েন লাওহে মাহফূয থেকে। প্রমাণ হিসেবে তিনি আনেন ৫৬:৭৭ ও ৫৬:৭৮ আয়াত, যেখানে কুরআনকে সম্মানিত বলা হয়েছে আর রাখা হয়েছে এক সুরক্ষিত কিতাবে। অন্য তাফসীরকারেরা যে দুটি উত্তর আলাদা রাখেন, কুরতুবী সে দুটিকে এক করে ফেলেন। মুসহাফকে তিনি ফলকের বিপরীতে দাঁড় করান না। তাঁর ভাষায় একই কুরআন দুই জায়গায় পড়া হয়, দুই ধরনের পাঠকের দ্বারা। এ মত অনুযায়ী শপথ করা হয়েছে খোদ ওহির, তা যেখানেই লেখা থাকুক।"
+          },
+          {
+            "en": "The Muyassar, which explains the first six verses of the surah in one paragraph, says that Allah swore by a written book, and that this is the Qur'an, in sheets spread open. As-Sa'di offers the Qur'an as one of two possibilities and describes it in a single line of praise: the best book Allah sent down, containing the news of the first and the last generations and the knowledge of those who came before and those who come after. On this reading the oath is sworn by the very book in which the listener hears it.",
+            "bn": "মুয়াসসার সূরার প্রথম ছয়টি আয়াত এক অনুচ্ছেদে ব্যাখ্যা করে। সেখানে বলা হয়েছে, আল্লাহ একটি লেখা কিতাবের শপথ করেছেন, আর তা হলো কুরআন, খোলা পাতায় লেখা। সা'দী কুরআনকে দুটি সম্ভাবনার একটি হিসেবে আনেন, আর এক বাক্যে তার প্রশংসা করেন: আল্লাহর নাজিল করা শ্রেষ্ঠ কিতাব, যাতে আছে আগের ও পরের প্রজন্মের খবর, আর পূর্ববর্তী ও পরবর্তী সবার জ্ঞান। এ ব্যাখ্যায় শপথটা করা হচ্ছে সেই কিতাবেরই, যার ভেতর থেকে শ্রোতা শপথটা শুনছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Everything Was Written",
+          "bn": "যেখানে সবকিছু লেখা আছে"
+        },
+        "p": [
+          {
+            "en": "The other answer as-Sa'di allows is al-Lawh al-Mahfuz, the Preserved Tablet, which he describes as the Tablet in which Allah wrote everything. He introduces both of his options with yahtamil, it is possible, and he does not choose between them. Ibn Kathir does the same in his own way. His Arabic note gives the Preserved Tablet first, under qila, it is said, and the revealed books second, under a second qila, and he leaves the pair standing side by side. The abridged English of his tafsir keeps the same order and the same reserve.",
+            "bn": "সা'দী যে দ্বিতীয় সম্ভাবনার কথা বলেন, তা হলো লাওহে মাহফূয, সংরক্ষিত ফলক। তাঁর বর্ণনায় এ সেই ফলক, যাতে আল্লাহ সবকিছু লিখে রেখেছেন। দুটি সম্ভাবনাই তিনি শুরু করেন ইয়াহতামিল, অর্থাৎ 'হতে পারে' শব্দ দিয়ে, আর কোনোটিকে বেছে নেন না। ইবন কাসীরও নিজের মতো করে একই কাজ করেন। তাঁর আরবি তাফসীরে প্রথমে আসে লাওহে মাহফূয, কীলা অর্থাৎ 'বলা হয়' দিয়ে। তারপর আরেক কীলা দিয়ে আসে নাজিলকৃত কিতাবসমূহ। দুটোকে তিনি পাশাপাশি রেখে দেন। তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি সংস্করণেও একই ক্রম, একই সংযম।"
+          },
+          {
+            "en": "Al-Qurtubi, in his note on 52:3, records a further view close to it, again under qila: the book is the writing Allah set down for His angels in heaven, in which they read what has been and what will be. Like the Tablet answer, it places the writing above rather than on earth, beyond the reach of any human reader. He lists it as a separate report and does not merge it with the Tablet. Neither answer, in the texts fetched here, comes with a chain or a named early authority; both are given as views and left at that.",
+            "bn": "৫২:৩ আয়াতের আলোচনায় কুরতুবী এর কাছাকাছি আরেকটি মত আনেন, সেটাও কীলা দিয়ে: এ এমন কিতাব, যা আল্লাহ আসমানে তাঁর ফেরেশতাদের জন্য লিখেছেন। তাতে তারা পড়ে যা ঘটে গেছে আর যা ঘটবে। ফলকের উত্তরের মতো এ মতও লেখাটাকে রাখে উপরে, পৃথিবীতে নয়, মানুষের নাগালের বাইরে। কুরতুবী একে আলাদা মত হিসেবেই তালিকায় রাখেন, ফলকের সঙ্গে মিশিয়ে দেন না। এখানে দেখা লেখাগুলোতে এ দুটি উত্তরের কোনোটির সঙ্গে সনদ বা প্রথম যুগের কোনো নির্দিষ্ট ব্যক্তির নাম নেই। দুটোই মত হিসেবে এসেছে, আর সেভাবেই রয়ে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Scripture Sent Down",
+          "bn": "নাজিল হওয়া সব কিতাব"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir's second answer widens the circle: the revealed books, written, that are read to people openly, jaharan. He then gives the reason this answer suits the passage: 'and for this He said, in parchment spread open.' A book recited aloud to people is a book unrolled before them, so the next verse, on this view, describes how such scriptures are used. The abridged English renders the same answer as the divinely revealed inscribed Books that people recite. The plural matters: on this reading the oath honours a whole line of revelation, not one volume.",
+            "bn": "ইবন কাসীরের দ্বিতীয় উত্তর পরিধিটা বড় করে দেয়: নাজিলকৃত লিখিত কিতাবসমূহ, যা মানুষের সামনে জাহারান, অর্থাৎ প্রকাশ্যে পড়া হয়। এ উত্তর কেন প্রসঙ্গের সঙ্গে মেলে, তার কারণও তিনি বলেন: 'এ জন্যই তিনি বলেছেন, খোলা পাতায়।' যে কিতাব মানুষকে উঁচু গলায় পড়ে শোনানো হয়, তা তাদের সামনে খুলে মেলে ধরা থাকে। তাই এ মতে পরের আয়াতটি বলছে, এসব কিতাব কীভাবে ব্যবহৃত হয়। সংক্ষিপ্ত ইংরেজি সংস্করণেও একই উত্তর: আল্লাহর নাজিল করা লিখিত কিতাব, যা মানুষ তিলাওয়াত করে। বহুবচনটা লক্ষ করার মতো। এ ব্যাখ্যায় শপথ কোনো একটি গ্রন্থের নয়, ওহির পুরো ধারার।"
+          },
+          {
+            "en": "Al-Qurtubi gives the same view under qila on this verse: it means all the books revealed to the prophets. In his note on 52:3 he also relays a narrower identification from al-Kalbi: the Torah that Allah wrote for Musa (AS), while Musa heard the scratching of the pen. That answer would bind the second oath closely to the first, since the Muyassar describes the Tur as the mountain on which Allah spoke to Musa (AS). Al-Qurtubi records it as al-Kalbi's statement, among other views, and does not adopt it himself.",
+            "bn": "কুরতুবীও এ আয়াতের আলোচনায় কীলা দিয়ে একই মত আনেন: এর অর্থ নবীদের উপর নাজিল হওয়া সব কিতাব। ৫২:৩ আয়াতের আলোচনায় তিনি কালবী থেকে আরও সংকীর্ণ একটি পরিচয় বর্ণনা করেন: তাওরাত, যা আল্লাহ মূসা (আঃ)-এর জন্য লিখেছিলেন, আর মূসা তখন কলমের খসখস আওয়াজ শুনছিলেন। এ উত্তর মানলে দ্বিতীয় শপথ প্রথম শপথের সঙ্গে খুব ঘনিষ্ঠভাবে জুড়ে যায়। কারণ মুয়াসসার তূরের পরিচয় দেয় সেই পাহাড় হিসেবে, যেখানে আল্লাহ মূসা (আঃ)-এর সঙ্গে কথা বলেছিলেন। কুরতুবী একে কালবীর কথা হিসেবে অন্য মতগুলোর সঙ্গে উল্লেখ করেন, নিজে গ্রহণ করেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sheets Each Person Will Meet",
+          "bn": "যে পাতার মুখোমুখি সবাই"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an, explaining 52:2 and 52:3 together, begins with the word raqq: fine parchment, a thin piece of skin prepared for writing, which is why it is usually translated as paper. It then says the book here could be man's account-book of deeds or, according to some scholars, the Qur'an, and it names al-Qurtubi as its source. That attribution can be checked. Al-Qurtubi's note on this verse names only the Qur'an and, under qila, the revealed books, but his note on 52:3 gives the deeds reading at some length.",
+            "bn": "মাআরিফুল কুরআন ৫২:২ ও ৫২:৩ আয়াত একসঙ্গে ব্যাখ্যা করে, শুরু করে রাক্ক শব্দ দিয়ে। রাক্ক মানে পাতলা চামড়া, লেখার জন্য তৈরি করা মিহি চামড়ার টুকরো। এ কারণেই সাধারণত শব্দটির অনুবাদ করা হয় কাগজ। এরপর বলা হয়েছে, এখানে কিতাব বলতে মানুষের আমলনামা বোঝানো হতে পারে, আবার কোনো কোনো আলেমের মতে কুরআন। সূত্র হিসেবে নাম দেওয়া হয়েছে কুরতুবীর। কথাটা যাচাই করা যায়। এ আয়াতের আলোচনায় কুরতুবী শুধু কুরআন এবং কীলা দিয়ে নাজিলকৃত কিতাবগুলোর কথা বলেন। তবে ৫২:৩ আয়াতের আলোচনায় তিনি আমলনামার মতটি বেশ বিস্তারিত আনেন।"
+          },
+          {
+            "en": "There he quotes al-Farra': it is the sheets of deeds, so that one person takes his book in his right hand and another in his left. He sets beside it 17:13, where each person is brought a book that he will meet spread open, and 81:10, on the sheets being spread. He then adds one more view under qila, that the writing is what Allah inscribed in the hearts of believers, citing 58:22, and remarks that this last view uses words loosely, putting hearts in the place of parchment. The list is long, and he does not leave it without a verdict.",
+            "bn": "সেখানে তিনি ফাররার কথা উদ্ধৃত করেন: এ হলো আমলের পাতা। একজন তার কিতাব নেবে ডান হাতে, আরেকজন বাঁ হাতে। এর পাশে তিনি রাখেন ১৭:১৩ আয়াত, যেখানে প্রত্যেক মানুষের সামনে এমন কিতাব আনা হবে, যা সে খোলা অবস্থায় পাবে। আর রাখেন ৮১:১০ আয়াত, যেখানে আমলের পাতা খুলে দেওয়ার কথা আছে। এরপর কীলা দিয়ে আরেকটি মত যোগ করেন: এ লেখা হলো সেই লেখা, যা আল্লাহ মুমিনদের অন্তরে লিখে দিয়েছেন। প্রমাণ হিসেবে আনেন ৫৮:২২। তবে মন্তব্য করেন, এ শেষ মতে শব্দের ব্যবহার আক্ষরিক নয়, কারণ এখানে চামড়ার জায়গায় অন্তরকে বসানো হয়েছে। তালিকা লম্বা, কিন্তু তিনি রায় না দিয়ে তা ছেড়ে যান না।"
+          },
+          {
+            "en": "After defining raqq from al-Mubarrad and al-Jawhari, as skin thinned so that it can be written on and spread out, al-Qurtubi writes that the meaning intended is what al-Farra' said, and Allah knows best. So the commentator who names the Qur'an in his note on 52:2 prefers the record of deeds in his note on 52:3. He does not explain how the two notes fit together, and this article does not do it for him. Both stand in his tafsir, and a reader who cites al-Qurtubi for either should know the other is there.",
+            "bn": "মুবাররাদ ও জাওহারী থেকে রাক্কের সংজ্ঞা দেওয়ার পর, অর্থাৎ লেখার জন্য পাতলা করা আর মেলে ধরা চামড়া, কুরতুবী লেখেন: উদ্দিষ্ট অর্থ সেটাই, যা ফাররা বলেছেন, আর আল্লাহই ভালো জানেন। অর্থাৎ যে তাফসীরকার ৫২:২ আয়াতের আলোচনায় কুরআনের নাম বলেন, তিনিই ৫২:৩ আয়াতের আলোচনায় আমলনামাকে অগ্রাধিকার দেন। দুই আলোচনা কীভাবে মেলে, তিনি তা ব্যাখ্যা করেননি। এ লেখাও তাঁর হয়ে সে কাজ করবে না। দুটো কথাই তাঁর তাফসীরে আছে। কেউ কুরতুবীর বরাতে এর যেকোনো একটি বললে, তার জানা থাকা দরকার যে অন্যটিও সেখানে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seven Answers, Left Open",
+          "bn": "সাত উত্তর, খোলা প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Set side by side, the answers fetched for this verse number seven: the Preserved Tablet; the Qur'an, read from copies and from the Tablet; the revealed books in general; the Torah written for Musa (AS); a book the angels read; the sheets of each person's deeds; and, from Mujahid, simply sheets. Ibn Kathir and as-Sa'di present their options without choosing. Al-Qurtubi leans differently in two adjacent notes. The Muyassar names the Qur'an and stops. No source here claims a consensus, and this article neither invents a consensus nor ranks the seven.",
+            "bn": "পাশাপাশি রাখলে এ আয়াতের জন্য পাওয়া উত্তর দাঁড়ায় সাতটি: লাওহে মাহফূয; মুসহাফ ও ফলক থেকে পড়া কুরআন; সাধারণভাবে নাজিলকৃত কিতাবসমূহ; মূসা (আঃ)-এর জন্য লেখা তাওরাত; ফেরেশতাদের পড়ার কিতাব; প্রত্যেক মানুষের আমলনামা; আর মুজাহিদের কথায় শুধু পাতা। ইবন কাসীর ও সা'দী তাঁদের মতগুলো রাখেন, বেছে নেন না। কুরতুবী পাশাপাশি দুই আলোচনায় দুই দিকে ঝোঁকেন। মুয়াসসার কুরআনের নাম বলে থেমে যায়। এখানে কোনো সূত্র ঐকমত্যের দাবি করে না। এ লেখাও কোনো ঐকমত্য বানাবে না, সাতটি মতের মধ্যে ক্রমও সাজাবে না।"
+          },
+          {
+            "en": "Two things still hold across all of them. Every answer is a writing, which is why mastur drew no disagreement at all; the difference is only over whose writing, and where it is kept. And the indefinite noun of the verse has room for each of them. No hadith in the tafsirs fetched for this verse is attached to 52:2 itself; the narrations quoted on those pages belong to the surah's recitation and to the House of 52:4, and they are treated there. The sworn statement these oaths lead to, in 52:7 and 52:8, also belongs to its own verses.",
+            "bn": "তবু দুটি কথা সব উত্তরেই খাটে। প্রতিটি উত্তরই কোনো না কোনো লেখা। এ কারণেই মাসতূর শব্দ নিয়ে কোনো মতভেদ হয়নি। মতভেদ শুধু এ নিয়ে যে লেখাটা কার, আর কোথায় রাখা। দ্বিতীয় কথা, আয়াতের অনির্দিষ্ট বিশেষ্যে সবগুলো উত্তরেরই জায়গা আছে। এ আয়াতের জন্য দেখা তাফসীরগুলোতে কোনো হাদীস সরাসরি ৫২:২ আয়াতের সঙ্গে যুক্ত নয়। ওই পাতাগুলোতে যেসব বর্ণনা এসেছে, তা সূরাটির তিলাওয়াত আর ৫২:৪ আয়াতের ঘর নিয়ে, সেগুলোর আলোচনা সেখানেই। শপথগুলো যে কথার দিকে এগোয়, ৫২:৭ ও ৫২:৮ আয়াতে, তাও নিজ নিজ আয়াতের বিষয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reading the Lines We Hold",
+          "bn": "হাতে থাকা লাইনগুলো পড়া"
+        },
+        "p": [
+          {
+            "en": "Whichever answer a reader inclines to, the verse turns attention to writing. If the book is the Qur'an, the oath honours the very pages a believer can open today, and as-Sa'di's praise of it, as the best book Allah sent down, asks for more than owning a copy. Reading it slowly, from a mushaf or from memory, and letting its news of earlier and later peoples sink in, is the believer's share in what al-Qurtubi describes: one Qur'an, read on earth from its copies and above from the Tablet.",
+            "bn": "পাঠক যে উত্তরের দিকেই ঝুঁকুন, আয়াতটি মনোযোগ টেনে নেয় লেখার দিকে। কিতাব যদি কুরআন হয়, তবে শপথ সম্মান দিচ্ছে সেই পাতাগুলোকে, যা একজন মুমিন আজই খুলতে পারেন। সা'দী একে বলেছেন আল্লাহর নাজিল করা শ্রেষ্ঠ কিতাব। এমন কিতাবের হক শুধু একটা কপি ঘরে রাখায় আদায় হয় না। মুসহাফ দেখে হোক বা মুখস্থ থেকে, ধীরে পড়া আর আগের-পরের মানুষের খবরগুলো মনে বসতে দেওয়া, এটাই কুরতুবীর বর্ণিত ছবিতে মুমিনের অংশ: একই কুরআন, পৃথিবীতে পড়া হয় মুসহাফ থেকে, উপরে ফলক থেকে।"
+          },
+          {
+            "en": "If the book is the record of deeds, the oath reaches into every ordinary day. In 17:13 each person is brought a book that he will meet spread open, and in al-Farra's reading some take it in the right hand and some in the left. Lines are being added now. Let that thought move a person to repent and to do good while the page is still being written, not to despair over what is already on it. Either way, a written thing has been sworn by, and what is written is, sooner or later, read.",
+            "bn": "কিতাব যদি আমলনামা হয়, তবে শপথ ঢুকে পড়ে প্রতিটি সাধারণ দিনের ভেতরে। ১৭:১৩ আয়াতে প্রত্যেক মানুষের সামনে এমন কিতাব আনা হবে, যা সে খোলা অবস্থায় পাবে। ফাররার ব্যাখ্যায় কেউ তা নেবে ডান হাতে, কেউ বাঁ হাতে। লাইনগুলো এখনো যোগ হচ্ছে। এ ভাবনা যেন মানুষকে তওবার দিকে আর নেক আমলের দিকে ঠেলে দেয়, যতক্ষণ পাতা লেখা চলছে। যা আগেই লেখা হয়ে গেছে, তা নিয়ে নিরাশ হওয়ার জন্য নয়। যে অর্থই নিন, শপথ করা হয়েছে একটি লেখা জিনিসের। আর যা লেখা হয়, আগে হোক বা পরে, তা পড়া হয়ই।"
+          }
+        ]
+      }
+    ]
+  },
   "52:4": {
     "sections": [
       {
