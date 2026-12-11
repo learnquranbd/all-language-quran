@@ -1751,6 +1751,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "71:25": {
+    "sections": [
+      {
+        "h": {
+          "en": "Twelve Words After the Complaint",
+          "bn": "অভিযোগের পরে বারোটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Mimma khati'atihim ughriqu fa-udkhilu naran falam yajidu lahum min duni Allahi ansara: because of their sins they were drowned and made to enter a Fire, and they found for themselves no helpers besides Allah. The verse has twelve Arabic words, and it stands between two stretches of speech by Nuh (AS). In 71:21 to 71:24 he lays his complaint before his Lord. Then 71:26 opens with wa-qala Nuh, and Nuh said, naming the speaker afresh. In between, the surah tells in one sentence how the story ended.",
+            "bn": "মিম্মা খাতীআতিহিম উগরিকূ ফাউদখিলূ নারান ফালাম ইয়াজিদূ লাহুম মিন দূনিল্লাহি আনসারা: তাদের গুনাহের কারণে তাদের ডুবিয়ে দেওয়া হলো, তারপর আগুনে প্রবেশ করানো হলো, আর আল্লাহ ছাড়া নিজেদের জন্য কোনো সাহায্যকারী তারা পেল না। আরবিতে আয়াতটি বারোটি শব্দের। এর দুই পাশে নূহ (আঃ)-এর কথা। ৭১:২১ থেকে ৭১:২৪ পর্যন্ত তিনি রবের কাছে অভিযোগ জানান। আবার ৭১:২৬ শুরু হয় ওয়া কালা নূহ দিয়ে, অর্থাৎ নূহ বললেন, বক্তার নাম নতুন করে নিয়ে। মাঝখানে সূরাটি একটি বাক্যে জানিয়ে দেয়, কাহিনির শেষটা কেমন হয়েছিল।"
+          },
+          {
+            "en": "At-Tabari takes 71:25 and 71:26 under a single heading, so the report of the end and the prayer that follows are read together. The Muyassar, in one note running from 71:22 to 71:25, carries the account straight on from the chiefs and their plotting: because of their sins and their persistence in disbelief and tyranny, they were drowned by the flood. This article stays with the twelve words. The idols of 71:23 and the closing prayer of 71:28 have their own pages, and 71:26 and 71:27 are only pointed to here.",
+            "bn": "তাবারী ৭১:২৫ ও ৭১:২৬ আয়াতকে একই শিরোনামের নিচে আলোচনা করেন। ফলে শেষ পরিণতির খবর আর তার পরের দোয়া একসঙ্গে পড়া হয়। মুয়াসসার ৭১:২২ থেকে ৭১:২৫ পর্যন্ত এক টীকায় নেতাদের ষড়যন্ত্রের কথা থেকে সরাসরি এ পরিণতিতে চলে আসে: তাদের গুনাহ আর কুফর ও সীমালঙ্ঘনে অটল থাকার কারণে তাদের তুফানে ডুবিয়ে দেওয়া হয়। এ লেখা ওই বারোটি শব্দের মধ্যেই থাকবে। ৭১:২৩ আয়াতের মূর্তিগুলো আর ৭১:২৮ আয়াতের শেষ দোয়ার আলাদা পাতা আছে। ৭১:২৬ ও ৭১:২৭ আয়াতের দিকে এখানে শুধু ইশারা করা হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Cause Named Before the Flood",
+          "bn": "তুফানের আগে কারণের নাম"
+        },
+        "p": [
+          {
+            "en": "The first word is mimma, min joined to ma. Al-Baghawi calls the ma a sila, a connective that adds nothing to the sense, and al-Qurtubi calls it emphatic: the meaning is from their sins. At-Tabari explains that the Arabs add ma in this way where the sense of requital is intended, as in aynama takun akun, wherever you are, I will be. His paraphrase keeps the order of the verse: from their sins they were drowned. The cause is named first, and the drowning only after it.",
+            "bn": "প্রথম শব্দটি মিম্মা, অর্থাৎ মিন আর মা জুড়ে তৈরি। বাগাভী এই মা-কে বলেন সিলা, এমন সংযোগ-শব্দ যা অর্থে নতুন কিছু যোগ করে না। কুরতুবী একে বলেন জোর দেওয়ার সিলা। অর্থ দাঁড়ায়: তাদের গুনাহ থেকেই। তাবারী বুঝিয়ে বলেন, প্রতিফলের অর্থ বোঝাতে আরবরা এভাবে মা যোগ করে, যেমন আইনামা তাকুন আকুন, তুমি যেখানেই থাকো, আমি থাকব। তাঁর ব্যাখ্যায় আয়াতের ক্রমটাই থাকে: তাদের গুনাহ থেকেই তারা ডুবল। আগে কারণের নাম, ডুবে যাওয়ার কথা তার পরে।"
+          },
+          {
+            "en": "Others reach for a different particle. At-Tabari relays from Ibn Zayd: by their sins they were drowned and made to enter a Fire, with bi in place of min. From Sufyan he relays the same: by their sins they were drowned. Al-Qurtubi quotes al-Farra': the meaning is for the sake of their sins, and ma carried that meaning; he adds that ma points to requital. The glosses differ in the word they choose, from, by or for the sake of, but each ties the drowning to the sins.",
+            "bn": "অন্যরা ভিন্ন অব্যয় দিয়ে অর্থ করেন। তাবারী ইবন যায়দ থেকে বর্ণনা করেন: তাদের গুনাহের দ্বারা তাদের ডোবানো হলো এবং আগুনে প্রবেশ করানো হলো। এখানে মিন-এর জায়গায় বি। সুফিয়ান থেকেও তিনি একই কথা আনেন: গুনাহের দ্বারা তাদের ডোবানো হলো। কুরতুবী ফাররার কথা উদ্ধৃত করেন: অর্থ হলো তাদের গুনাহের জন্য, আর মা এই অর্থটিই বহন করেছে। তিনি আরও বলেন, মা প্রতিফলের দিকে ইঙ্গিত করে। শব্দ বাছাইয়ে ব্যাখ্যাগুলো আলাদা, থেকে, দ্বারা কিংবা জন্য। কিন্তু প্রতিটিই ডুবে যাওয়াকে গুনাহের সঙ্গে বেঁধে দেয়।"
+          },
+          {
+            "en": "Which sins? Ibn Kathir lists them: the great number of their wrongs, their insolence, their persistence in disbelief and their opposition to their messenger. The Muyassar names their persistence in disbelief and tyranny. As-Sa'di describes them as the sins their prophet Nuh had come to warn them about, telling them of their ill fortune and where they would end; they rejected what he said until the punishment came down on them. Ma'arif al-Qur'an says the sins meant are the unpardonable ones, disbelief and shirk.",
+            "bn": "কোন গুনাহ? ইবন কাসীর তালিকা দেন: তাদের গুনাহের আধিক্য, ঔদ্ধত্য, কুফরে অটল থাকা আর নিজেদের রাসূলের বিরোধিতা। মুয়াসসার বলে কুফর ও সীমালঙ্ঘনে অটল থাকার কথা। সা'দী বলেন, এ সেই গুনাহ, যা থেকে সতর্ক করতে তাদের নবী নূহ (আঃ) এসেছিলেন। তিনি তাদের জানিয়েছিলেন এর অশুভ ফল আর শেষ পরিণতির কথা। তারা তাঁর কথা প্রত্যাখ্যান করেছিল, শেষে শাস্তি নেমে এল। মাআরিফুল কুরআনের মতে এখানে সেই গুনাহগুলোর কথা বলা হয়েছে যা ক্ষমার অযোগ্য, অর্থাৎ কুফর ও শিরক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Khati'at Beside Khataya",
+          "bn": "খাতীআত আর খাতায়া"
+        },
+        "p": [
+          {
+            "en": "The word for sins is read two ways. At-Tabari reports that the readers of the cities generally, all but Abu 'Amr, read khati'atihim, with hamza and the sound plural, while Abu 'Amr read khatayahum, with alif and no hamza. His judgement is that both are known readings, and whoever recites either is correct. Al-Baghawi notes that both are plurals of khati'a. The Arabic of Ibn Kathir quotes khatayahum first and adds that khati'atihim was also read, and al-Qurtubi traces the sound changes by which the broken plural khataya took its shape.",
+            "bn": "গুনাহ বোঝাতে আয়াতের শব্দটি দুইভাবে পড়া হয়। তাবারী জানান, আবু আমর ছাড়া বিভিন্ন শহরের কারীরা সাধারণভাবে পড়েছেন খাতীআতিহিম, হামযা সহ, সালিম বহুবচনে। আবু আমর পড়েছেন খাতায়াহুম, আলিফ দিয়ে, হামযা ছাড়া। তাবারীর রায়: দুটিই পরিচিত কিরাআত, যেটিতেই কেউ পড়ুক, সে ঠিক পড়ল। বাগাভী বলেন, দুটিই খাতীআ শব্দের বহুবচন। ইবন কাসীরের আরবি পাঠে আগে আসে খাতায়াহুম, তারপর তিনি যোগ করেন, খাতীআতিহিমও পড়া হয়েছে। আর ভাঙা বহুবচন খাতায়া কোন কোন ধ্বনি-পরিবর্তনের পথে বর্তমান রূপ পেল, কুরতুবী তা ধাপে ধাপে দেখান।"
+          },
+          {
+            "en": "Does the choice change the sense? Al-Qurtubi records Abu 'Amr's own reason: a people who disbelieved for a thousand years did not have mere khati'at, meaning that khataya suggests more sins than khati'at. He then gives the view of others, that the two plurals are one and the same, both used for many and for few. They argue from 31:27, where kalimat, the words of Allah that would never be exhausted, is a sound plural, and from a line of poetry. Al-Qurtubi also records a reading in the singular, their sin, from al-Jahdari and others, taken to mean shirk; it is only noted here.",
+            "bn": "বেছে নেওয়ায় কি অর্থ বদলায়? কুরতুবী আবু আমরের নিজের যুক্তি উল্লেখ করেন: যে জাতি হাজার বছর কুফর করেছে, তাদের গুনাহ নিছক খাতীআত হতে পারে না। অর্থাৎ তাঁর মতে খাতায়া শব্দে খাতীআতের চেয়ে বেশি গুনাহ বোঝায়। এরপর কুরতুবী অন্যদের মত আনেন: দুই বহুবচন একই, বেশি ও কম দুই অর্থেই চলে। তাঁদের দলিল ৩১:২৭, যেখানে আল্লাহর অফুরন্ত বাণী বোঝাতে কালিমাত, অর্থাৎ সালিম বহুবচন এসেছে। সঙ্গে একটি কবিতার চরণও। কুরতুবী একবচনে আরেকটি পাঠও উল্লেখ করেন, তাদের গুনাহ, জাহদারী ও আরও কয়েকজন থেকে, যার অর্থ ধরা হয়েছে শিরক। এখানে শুধু তা উল্লেখ করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From the Torrent to the Heat",
+          "bn": "স্রোত থেকে আগুনের তাপে"
+        },
+        "p": [
+          {
+            "en": "Ughriqu, they were drowned. Al-Baghawi and the Muyassar add, by the flood; as-Sa'di says, in the sea that surrounded them. Then fa-udkhilu naran, and they were made to enter a Fire. Both verbs are passive, and the verse does not name who drowned them or who brought them in. Al-Qurtubi reads the joining fa as after their drowning, and the Muyassar says the same, describing what followed the drowning as a fire great in flame and burning.",
+            "bn": "উগরিকূ, তাদের ডোবানো হলো। বাগাভী ও মুয়াসসার যোগ করে, তুফানে। সা'দী বলেন, সেই সাগরে, যা তাদের চারদিক থেকে ঘিরে ফেলেছিল। তারপর ফাউদখিলূ নারান, আর তাদের আগুনে প্রবেশ করানো হলো। দুটি ক্রিয়াই কর্মবাচ্যে। কে তাদের ডোবাল, কে আগুনে নিল, আয়াত তা নাম ধরে বলে না। মাঝের ফা অব্যয়টির অর্থ কুরতুবী করেন, ডুবিয়ে দেওয়ার পরে। মুয়াসসারও তা-ই বলে, আর ডুবে যাওয়ার পরের সে আগুনকে বর্ণনা করে প্রচণ্ড শিখা ও দহনের আগুন বলে।"
+          },
+          {
+            "en": "The commentators dwell on water meeting fire. Ibn Kathir puts it in a single line: they were moved from the torrent of the seas to the heat of the Fire. As-Sa'di divides the two: their bodies went in the drowning, and their souls to the Fire and the burning, all of it because of their sins. Ma'arif al-Qur'an calls it an opposing punishment, drowned in water and emerging in fire, and says it is not impossible for divine power. Al-Qurtubi, through ath-Tha'labi, quotes lines recited by Ibn al-Anbari that close: Allah brings together water and fire.",
+            "bn": "পানি আর আগুনের এই মিলন নিয়ে তাফসীরকারেরা থেমে ভাবেন। ইবন কাসীর ছোট্ট একটি বাক্যে বলেন: তাদের সাগরের স্রোত থেকে সরিয়ে নেওয়া হলো আগুনের তাপে। সা'দী দুটিকে ভাগ করে দেখান। তাদের দেহ গেল ডুবে যাওয়ায়, আর রূহ গেল আগুন ও দহনে, সবই তাদের গুনাহের কারণে। মাআরিফুল কুরআন একে বলে বিপরীতধর্মী শাস্তি: পানিতে ডুবে আগুনে গিয়ে ওঠা। এ কাজ আল্লাহর কুদরতের পক্ষে অসম্ভব নয়। কুরতুবী সা'লাবীর সূত্রে ইবনুল আনবারীর আবৃত্তি করা কয়েকটি চরণ উদ্ধৃত করেন, যার শেষ কথা: আল্লাহ পানি আর আগুনকে একত্র করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Fire, and When?",
+          "bn": "কোন আগুন, কখন?"
+        },
+        "p": [
+          {
+            "en": "Here the commentators part ways, and the difference is kept as it stands. One side reads the Fire as that of the barzakh, the span between death and resurrection. Al-Qurtubi quotes al-Qushayri: this points to the punishment of the grave. Ma'arif al-Qur'an says that the Fire here is not the Fire of Hell but the fire of the barzakh, and that the people of Nuh (AS) will still be punished in Hell after the resurrection and the reckoning. It adds that the reports on reward and punishment in the grave are many and clear.",
+            "bn": "এখানে তাফসীরকারদের পথ আলাদা হয়ে যায়, আর মতভেদটা যেমন আছে তেমনই রাখা হলো। একটি পক্ষ এ আগুনকে বারযাখের আগুন ধরেন, অর্থাৎ মৃত্যু থেকে পুনরুত্থান পর্যন্ত সময়ের। কুরতুবী কুশাইরীর কথা উদ্ধৃত করেন: এ আয়াত কবরের আযাবের প্রমাণ দেয়। মাআরিফুল কুরআন বলে, এখানে জাহান্নামের আগুন নয়, বারযাখের আগুনের কথা বলা হয়েছে। পুনরুত্থান আর হিসাবের পরে নূহ (আঃ)-এর জাতিকে জাহান্নামেও শাস্তি দেওয়া হবে। মাআরিফুল কুরআন আরও বলে, কবরের পুরস্কার ও শাস্তি নিয়ে বর্ণনা অনেক, আর সেগুলো স্পষ্ট।"
+          },
+          {
+            "en": "A second side reads it as the Fire of the Hereafter. Al-Baghawi relays Muqatil: they were made to enter a Fire in the Hereafter. At-Tabari's gloss is a single word, Jahannam. A third side places it in this world, at the very time of the flood. Al-Baghawi and al-Qurtubi both relay ad-Dahhak: it was in one state, in this world; they were drowning on one side and burning on the other. Al-Qurtubi gives the report through Abu Rawq and says that ath-Tha'labi mentioned it.",
+            "bn": "দ্বিতীয় পক্ষ একে আখিরাতের আগুন ধরেন। বাগাভী মুকাতিলের কথা আনেন: তাদের আখিরাতে আগুনে প্রবেশ করানো হয়েছে। তাবারীর ব্যাখ্যা মাত্র এক শব্দের, জাহান্নাম। তৃতীয় পক্ষ ঘটনাটিকে রাখেন দুনিয়াতেই, তুফানের সেই সময়েই। বাগাভী ও কুরতুবী দুজনেই দাহহাকের কথা উল্লেখ করেন: এটি দুনিয়াতে একই অবস্থায় ঘটেছিল। তারা এক দিক থেকে ডুবছিল, আরেক দিক থেকে পুড়ছিল। কুরতুবী বর্ণনাটি আনেন আবু রাওকের সূত্রে, আর জানান যে সা'লাবী এটি উল্লেখ করেছেন।"
+          },
+          {
+            "en": "Al-Qurtubi also gives the answer of those he calls the deniers of the punishment of the grave. They say the people became deserving of entering the Fire, or were shown their places in it, as in 40:46: the Fire, they are exposed to it morning and evening. He adds, under it is said, that some pointed to a report about the sea and fire, which he gives without any grading; it is mentioned here and nothing is built on it. Each reading has its names behind it, and this article settles none of them.",
+            "bn": "কবরের আযাব যারা অস্বীকার করে, কুরতুবী তাদের জবাবও উল্লেখ করেন। তাদের কথা: ওই জাতি আগুনে প্রবেশের যোগ্য হয়ে গিয়েছিল, অথবা আগুনে তাদের ঠিকানা তাদের দেখানো হয়েছিল, যেমন ৪০:৪৬ আয়াতে আছে: আগুন, সকাল-সন্ধ্যা তাদের তার সামনে পেশ করা হয়। কুরতুবী 'বলা হয়' কথাটি দিয়ে আরও জানান, কেউ কেউ সাগর ও আগুন নিয়ে একটি বর্ণনার দিকে ইশারা করেছেন। তিনি সেটির কোনো মান উল্লেখ করেননি। এখানে শুধু তার উল্লেখ রইল, এর উপর কিছু দাঁড় করানো হয়নি। প্রতিটি ব্যাখ্যার পেছনে নাম আছে, এ লেখা কোনোটির পক্ষে রায় দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Shown a Place Till Resurrection",
+          "bn": "পুনরুত্থান পর্যন্ত দেখানো ঠিকানা"
+        },
+        "p": [
+          {
+            "en": "No commentator read here attaches a sound hadith to this verse. A general narration that none of them cites can stand beside it. Al-Bukhari records it in his Sahih (no. 1379): \"Narrated `Abdullah bin `Umar: Allah's Messenger (ﷺ) said, \"When anyone of you dies, he is shown his place both in the morning and in the evening. If he is one of the people of Paradise; he is shown his place in it, and if he is from the people of the Hell-Fire; he is shown his place there-in. Then it is said to him, 'This is your place till Allah resurrect you on the Day of Resurrection.\"\"",
+            "bn": "এ আয়াতের জন্য যেসব তাফসীর পড়া হয়েছে, তার কোনোটিই এর সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি। তবে একটি সাধারণ বর্ণনা আলোচনার পাশে রাখা যায়, যদিও তাঁদের কেউ এখানে তা আনেননি। বুখারী তাঁর সহীহ গ্রন্থে (নং ১৩৭৯) আবদুল্লাহ ইবন উমর (রাঃ) থেকে বর্ণনা করেন, আল্লাহর রাসূল ﷺ বলেছেন: \"তোমাদের কেউ যখন মারা যায়, সকালে ও সন্ধ্যায় তার সামনে তার ঠিকানা পেশ করা হয়। সে জান্নাতবাসী হলে জান্নাতবাসীদের মধ্যে, আর জাহান্নামবাসী হলে জাহান্নামবাসীদের মধ্যে। তারপর বলা হয়, এই তোমার ঠিকানা, যতক্ষণ না আল্লাহ কিয়ামতের দিন তোমাকে পুনরুত্থিত করেন।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The hadith speaks of every person who dies, not of the people of Nuh in particular. Its pair of times, morning and evening, is the same pair named in 40:46, the verse al-Qurtubi cites for the reading that they were shown their places. It does not decide which Fire 71:25 means, and it is not offered here to decide it. What it does make plain, on its own terms, is that the time between a person's death and the Day of Resurrection is not an empty wait.",
+            "bn": "হাদীসটি প্রত্যেক মৃত মানুষের কথা বলে, বিশেষভাবে নূহ (আঃ)-এর জাতির কথা নয়। এতে সময়ের যে জোড়া, সকাল ও সন্ধ্যা, ঠিক সেই জোড়াই এসেছে ৪০:৪৬ আয়াতে। ঠিকানা দেখানোর ব্যাখ্যার পক্ষে কুরতুবী এই আয়াতটিই উল্লেখ করেন। ৭১:২৫ আয়াতে কোন আগুনের কথা, হাদীসটি তার মীমাংসা করে না, আর মীমাংসার জন্য এখানে আনাও হয়নি। নিজের ভাষাতেই এটি যা পরিষ্কার করে দেয় তা হলো: মৃত্যু থেকে কিয়ামতের দিন পর্যন্ত সময়টা শূন্য অপেক্ষা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "None to Stand Between",
+          "bn": "আড়াল হয়ে দাঁড়ানোর কেউ ছিল না"
+        },
+        "p": [
+          {
+            "en": "Falam yajidu lahum min duni Allahi ansara: and they found for themselves no helpers besides Allah. At-Tabari describes the helpers they lacked: none to exact retribution for them from whoever did this to them, and none to come between them and what was done to them. Al-Qurtubi says no one to push the punishment away from them, and al-Baghawi, no one to hold back Allah's punishment from them. As-Sa'di adds that none could help them when the command came down, and that no one is able to oppose the decree.",
+            "bn": "ফালাম ইয়াজিদূ লাহুম মিন দূনিল্লাহি আনসারা: আর আল্লাহ ছাড়া নিজেদের জন্য তারা কোনো সাহায্যকারী পেল না। কেমন সাহায্যকারী তাদের ছিল না, তাবারী তা বলেন। এমন কেউ ছিল না যে, যারা তাদের সঙ্গে এমন করল তাদের কাছ থেকে প্রতিশোধ নেবে। এমনও কেউ ছিল না, যে তাদের আর তাদের উপর নেমে আসা শাস্তির মাঝে আড়াল হয়ে দাঁড়াবে। কুরতুবী বলেন, শাস্তি ঠেকানোর কেউ ছিল না। বাগাভী বলেন, আল্লাহর আযাব থেকে তাদের রক্ষা করার কাউকে তারা পায়নি। সা'দী যোগ করেন, আদেশ যখন নেমে এল, কেউ তাদের সাহায্য করতে পারল না। আল্লাহর ফয়সালা ও তাকদীরের বিরুদ্ধে দাঁড়ানোর ক্ষমতা কারও নেই।"
+          },
+          {
+            "en": "Ibn Kathir names three kinds of help that were missing: no supporter, no one to answer their cry, no protector to save them from Allah's punishment. He sets the clause beside 11:43, where Nuh (AS) tells his son, la 'asima al-yawma min amri Allahi illa man rahim: there is no protector today from the command of Allah, except whoever He has mercy on. The surah has recorded, in 71:23, these people's resolve never to leave their gods. Here, at the end, it records that besides Allah they found no helpers.",
+            "bn": "ইবন কাসীর সাহায্যের তিনটি দিকের অভাবের কথা বলেন: কোনো সহায় ছিল না, ডাকে সাড়া দেওয়ার কেউ ছিল না, আল্লাহর আযাব থেকে বাঁচানোর মতো কোনো আশ্রয়দাতাও ছিল না। এর পাশে তিনি রাখেন ১১:৪৩ আয়াত। সেখানে নূহ (আঃ) ছেলেকে বলেন, লা আসিমাল ইয়াওমা মিন আমরিল্লাহি ইল্লা মান রাহিম: আজ আল্লাহর হুকুম থেকে রক্ষা করার কেউ নেই, তিনি যার প্রতি দয়া করেন সে ছাড়া। এ জাতি দেবদেবীদের কখনো না ছাড়ার যে পণ করেছিল, ৭১:২৩ আয়াতে সূরা তা জানিয়েছে। আর এখানে, শেষে এসে, জানায়: আল্লাহ ছাড়া কোনো সাহায্যকারী তারা পায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Their End, Read Toward Ourselves",
+          "bn": "তাদের পরিণতি, নিজের দিকে পড়া"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: a particular people who refused a particular prophet for a very long time, and the end the Qur'an reports for them. It licenses nothing against any living person or community. It gives no one the standing to name a present-day group as the drowned, to read a flood or a fire that strikes people today as a verdict on their sins, or to speak of anyone's state in the barzakh. Those judgements belong to Allah alone.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি কেবল তা-ই বর্ণনা করে, যা এর ভাষায় আছে: নির্দিষ্ট এক জাতি, যারা বহু দীর্ঘ সময় ধরে নির্দিষ্ট এক নবীকে প্রত্যাখ্যান করেছিল, আর কুরআন তাদের যে পরিণতির খবর দেয়। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। আজকের কোনো দলকে ডুবে যাওয়া জাতি বলে চিহ্নিত করার অধিকার এটি কাউকে দেয় না। আজ কোনো বন্যা বা আগুন মানুষের উপর এলে তাকে তাদের গুনাহের রায় বলে পড়ার অধিকারও দেয় না। বারযাখে কারও অবস্থা নিয়ে কথা বলার অধিকারও নয়। এসব ফয়সালা কেবল আল্লাহর।"
+          },
+          {
+            "en": "What the verse leaves the reader is turned inward. As-Sa'di's note is that these were the very sins their prophet had warned them about, and that they rejected his words until the punishment came. The warning came first, and long before the end. Earlier in the surah, at 71:10 to 71:12, Nuh (AS) had offered them forgiveness and rain sent down from the sky in abundance. The same people met water again, as a flood. The verse's last clause names the only helper there is, and the time to turn to Him is before the water rises.",
+            "bn": "পাঠকের জন্য আয়াতটি যা রেখে যায়, তা নিজের দিকে ফেরানো। সা'দীর কথা হলো, এ সেই গুনাহ, যা নিয়ে তাদের নবী তাদের সাবধান করেছিলেন, আর শাস্তি আসা পর্যন্ত তারা তাঁর কথা প্রত্যাখ্যান করেই গেছে। সতর্কবাণী এসেছিল আগে, শেষ পরিণতির অনেক আগে। সূরার শুরুর দিকে, ৭১:১০ থেকে ৭১:১২ আয়াতে, নূহ (আঃ) তাদের সামনে রেখেছিলেন মাগফিরাত আর আকাশ থেকে প্রচুর বৃষ্টির প্রতিশ্রুতি। সেই জাতিই পরে আবার পানির মুখোমুখি হলো, এবার তুফান হয়ে। আয়াতের শেষ অংশ একমাত্র সাহায্যকারীর নাম বলে দেয়। তাঁর দিকে ফেরার সময় পানি ওঠার আগেই।"
+          }
+        ]
+      }
+    ]
+  },
   "71:28": {
     "sections": [
       {

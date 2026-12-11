@@ -56803,6 +56803,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Bring your needs for this world to Allah through sincere istighfar and leaving sin, and let whatever He gives draw you nearer to Him, never away.",
     "lessonBn": "দুনিয়ার প্রয়োজন আল্লাহর কাছে নিয়ে যান খাঁটি ইস্তিগফার আর গুনাহ ছাড়ার পথে, আর তিনি যা দেন তা যেন আপনাকে তাঁর কাছে টানে, কখনো দূরে না সরায়।"
+  },
+  "71:25": {
+    "reflectionEn": "The verse names the cause before the event: because of their sins. Only then does it say what happened. They were drowned, then made to enter a Fire, and they found no helpers besides Allah. Nuh (AS) had spent long years telling them where those sins led, and every warning was turned away. Then the water came, and nothing they had leaned on could hold it back. The verse tells of them, not of anyone I might point at, so I turn it toward myself. What have I been warned about, gently and more than once, that I keep putting off? And when the reckoning comes, who do I imagine will stand between me and Allah?",
+    "reflectionBn": "আয়াতটি ঘটনার আগে কারণের কথা বলে: তাদের গুনাহের কারণে। এরপর জানায় কী ঘটেছিল। তাদের ডুবিয়ে দেওয়া হলো, তারপর আগুনে প্রবেশ করানো হলো, আর আল্লাহ ছাড়া কোনো সাহায্যকারী তারা পেল না। নূহ (আঃ) বছরের পর বছর তাদের বুঝিয়েছিলেন, এসব গুনাহ মানুষকে কোথায় নিয়ে যায়। প্রতিটি সতর্কবাণী তারা ফিরিয়ে দিয়েছিল। তারপর পানি এল, আর যাদের উপর তারা ভরসা করত, তাদের কেউ সে পানি ঠেকাতে পারল না। আয়াতটি তাদের কথা বলে, আমি যার দিকে আঙুল তুলতে পারি তার কথা নয়। তাই আয়াতটিকে নিজের দিকে ফেরাই। কোন ব্যাপারে আমাকে নরম সুরে, একাধিকবার সাবধান করা হয়েছে, অথচ আমি কেবল পিছিয়েই রাখছি? আর হিসাবের দিন এলে আমার আর আল্লাহর মাঝে কে দাঁড়াবে বলে আমি ভাবি?",
+    "pointsEn": [
+      "Which warning have I heard more than once, from someone who wished me well, and still not acted on?",
+      "When I think of where a habitual sin leads, does it feel as real as rising water, or like something that happens to other people?",
+      "What do I lean on, whether money, people or my own cleverness, as if it could shield me when Allah's decree comes?",
+      "Have I ever read a verse about a destroyed people and thought of someone else before thinking of myself?",
+      "What would it mean today to take my sins to the only One who can help, while there is still time to ask?"
+    ],
+    "pointsBn": [
+      "কোন সতর্কবাণী আমি একাধিকবার শুনেছি, এমন কারও মুখে যে আমার ভালো চায়, অথচ আজও সে অনুযায়ী কিছু করিনি?",
+      "অভ্যাসে পরিণত কোনো গুনাহ কোথায় নিয়ে যায়, তা ভাবলে কি বাড়তে থাকা পানির মতো সত্য মনে হয়? নাকি মনে হয়, এসব অন্যদের বেলায় ঘটে?",
+      "টাকা, মানুষ বা নিজের বুদ্ধি, কোন জিনিসের উপর আমি এমনভাবে ভর দিই, যেন আল্লাহর ফয়সালা এলে সেটাই আমাকে আগলে রাখবে?",
+      "ধ্বংস হয়ে যাওয়া কোনো জাতির আয়াত পড়ে আমি কি কখনো নিজের আগে অন্য কারও কথা ভেবেছি?",
+      "যিনি একাই সাহায্য করতে পারেন, সময় থাকতে থাকতে আজ নিজের গুনাহগুলো নিয়ে তাঁর কাছে যাওয়ার মানে কী দাঁড়ায়?"
+    ],
+    "lessonEn": "Sins bring an end that no one besides Allah can hold back; heed the warning while there is time, and seek help from Him alone.",
+    "lessonBn": "গুনাহ এমন পরিণতি ডেকে আনে, যা আল্লাহ ছাড়া কেউ ঠেকাতে পারে না। সময় থাকতে সতর্কবাণী কানে তুলুন, আর সাহায্য চান কেবল তাঁরই কাছে।"
   }
 };
 
