@@ -3147,6 +3147,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "54:42": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Verses for Fir'awn's People",
+          "bn": "ফেরাউন গোষ্ঠীর জন্য দুই আয়াত"
+        },
+        "p": [
+          {
+            "en": "Kadhdhabu bi-ayatina kulliha fa-akhadhnahum akhdha 'azizin muqtadir: they denied Our signs, all of them, so We seized them with the seizure of the Mighty, the Able. In Arabic it is seven words. It completes a story that began in the verse before, 54:41, where warnings came to the people of Fir'awn. These two verses are the whole of Fir'awn's account in Surat al-Qamar, far shorter than the stories of the people of Nuh (AS), of 'Ad, of Thamud and of the people of Lut (AS) that precede it.",
+            "bn": "কাযযাবূ বিআয়াতিনা কুল্লিহা ফাআখাযনাহুম আখযা আযীযিম মুকতাদির: তারা আমার সব নিদর্শনকে মিথ্যা বলেছিল, তাই আমি তাদের ধরলাম মহাপরাক্রমশালী, সর্বক্ষমতাবানের পাকড়াওয়ে। আরবিতে মাত্র সাতটি শব্দ। কাহিনির শুরু আগের আয়াতে, ৫৪:৪১-এ, যেখানে বলা হয়েছে ফেরাউন গোষ্ঠীর কাছে সতর্কবাণী এসেছিল। সূরা কামারে ফেরাউনের কাহিনি বলতে এই দুই আয়াতই। এর আগে এসেছে নূহ (আঃ)-এর কওম, আদ, সামূদ আর লূত (আঃ)-এর কওমের কাহিনি। সেগুলোর পাশে এ কাহিনি অনেক ছোট।"
+          },
+          {
+            "en": "The verse moves in two steps, joined by the particle fa, so. First comes what they did: kadhdhabu, they declared false. Then comes what was done to them: fa-akhadhnahum, so We seized them. The speaker is Allah, in the plural of majesty: Our signs, We seized. The halves answer each other. The denial reaches all the signs, and the seizure is described by the full might of Him who seized. Nothing in the verse pauses to explain or to soften. It states the sequence and stops.",
+            "bn": "আয়াতটি এগোয় দুই ধাপে, আর ধাপ দুটিকে জুড়ে দিয়েছে ছোট্ট 'ফা', মানে 'তাই'। প্রথমে তারা কী করল: কাযযাবূ, তারা মিথ্যা সাব্যস্ত করল। তারপর তাদের সঙ্গে কী করা হলো: ফাআখাযনাহুম, তাই আমি তাদের ধরলাম। বক্তা আল্লাহ, কথা বলছেন মর্যাদার বহুবচনে: আমার নিদর্শন, আমি ধরলাম। দুই অংশ যেন একে অপরের জবাব। অস্বীকার পৌঁছেছে সব নিদর্শন পর্যন্ত, আর পাকড়াওয়ের পরিচয় এসেছে যিনি ধরেছেন তাঁর পূর্ণ শক্তি দিয়ে। আয়াত কোথাও থেমে ব্যাখ্যা দেয় না, কথাকে নরমও করে না। ঘটনার ক্রমটুকু বলে, তারপর থেমে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nine Signs, or Every Proof",
+          "bn": "নয়টি নিদর্শন, নাকি সব দলিল"
+        },
+        "p": [
+          {
+            "en": "What were 'Our signs, all of them'? Al-Baghawi answers briefly: they are the nine signs. Al-Qurtubi names them, nine items in his list: the staff, the hand, the years, the obliteration, the flood, the locusts, the lice, the frogs and the blood. He calls them Our miracles, which point to Our oneness and to the prophethood of Our prophets. On this reading, 'all' gathers a known list, and every sign on it was set before Fir'awn's people and denied in turn.",
+            "bn": "'আমার সব নিদর্শন' বলতে কী বোঝানো হয়েছে? বাগাভীর উত্তর সংক্ষিপ্ত: এগুলো সেই নয়টি নিদর্শন। কুরতুবী নাম ধরে ধরে নয়টিই গুনিয়ে দেন: লাঠি, হাত, বছরগুলো, মুছে দেওয়া (তামসা), তুফান, পঙ্গপাল, উকুন, ব্যাঙ আর রক্ত। তিনি এগুলোকে বলেন 'আমার মুজিযা', যা আমার একত্ব আর আমার নবীদের নবুওয়াত প্রমাণ করে। এ পাঠে 'সব' মানে জানা এক তালিকার পুরোটা। তালিকার প্রতিটি নিদর্শন ফেরাউন গোষ্ঠীর সামনে রাখা হয়েছিল, আর প্রতিটিকেই তারা একে একে মিথ্যা বলেছিল।"
+          },
+          {
+            "en": "At-Tabari reads the phrase more widely. In his paraphrase the people of Fir'awn denied Our proofs that came to them from Us, and Our arguments that reached them, that there is no god but Allah alone, all of them. The Muyassar's wording stands between the two: they denied all Our proofs that point to Our oneness and to the prophethood of Our prophets. Nothing in these texts sets the readings against each other. The nine are the signs that al-Baghawi and al-Qurtubi count; at-Tabari's proofs and arguments take in every evidence that reached them.",
+            "bn": "তাবারী কথাটা পড়েন আরও বিস্তৃত অর্থে। তাঁর ব্যাখ্যায় ফেরাউন গোষ্ঠী অস্বীকার করেছিল আমার কাছ থেকে তাদের কাছে আসা সব দলিল, আর তাদের কাছে পৌঁছানো সব যুক্তি, যা প্রমাণ করে যে আল্লাহ ছাড়া কোনো ইলাহ নেই, তিনি একা। মুয়াসসারের ভাষা এ দুইয়ের মাঝামাঝি: আমার একত্ব আর আমার নবীদের নবুওয়াতের প্রমাণ বহনকারী সব দলিলই তারা অস্বীকার করেছিল। এ লেখাগুলো পাঠ দুটিকে পরস্পরের বিপক্ষে দাঁড় করায় না। নয়টি হলো সেই নিদর্শন, যা বাগাভী ও কুরতুবী গুনে দেখান। আর তাবারীর দলিল ও যুক্তির মধ্যে ধরা আছে তাদের কাছে পৌঁছানো প্রতিটি প্রমাণ।"
+          },
+          {
+            "en": "Two details in this wording repay attention. Al-Qurtubi and the Muyassar both write 'Our prophets', in the plural, though the story here concerns Musa (AS). Read closely, their phrasing ties these signs to prophethood itself, so that refusing them was more than a quarrel with a single messenger. And the word kulliha, all of them, carries a pronoun that points back to ayat, the signs. Ibn Kathir keeps it in his own paraphrase: they denied them, all of them. Nothing that was given escaped the refusal.",
+            "bn": "এ ভাষ্যে দুটি খুঁটিনাটি খেয়াল করার মতো। কুরতুবী ও মুয়াসসার দুজনেই লেখেন 'আমার নবীগণ', বহুবচনে, অথচ এখানে কাহিনি মূসা (আঃ)-এর। মন দিয়ে পড়লে বোঝা যায়, তাঁদের ভাষায় এ নিদর্শনগুলো নবুওয়াতেরই প্রমাণ। তাই সেগুলো ফিরিয়ে দেওয়া কেবল একজন রাসূলের সঙ্গে বিবাদ ছিল না। আর কুল্লিহা, মানে সবগুলো, শব্দের শেষের 'হা' ফিরে গেছে আয়াত, অর্থাৎ নিদর্শন শব্দের দিকে। ইবন কাসীরও নিজের ব্যাখ্যায় শব্দটা রেখে দেন: তারা সেগুলোর সবকটিকে মিথ্যা বলল। যা দেওয়া হয়েছিল, তার কিছুই এই প্রত্যাখ্যানের বাইরে থাকেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Carried the Warnings",
+          "bn": "সতর্কবাণী বয়ে এনেছিলেন যাঁরা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir tells the story from the messengers' side. A Messenger of Allah came to Fir'awn and his people, Musa (AS) and his brother Harun (AS), with good news if they believed and warning if they disbelieved. Allah supported the two of them with great miracles and many signs, and they denied them all. His English abridgement keeps the same order: good news, warning, support, rejection. Read this way, what Fir'awn's people turned down was an offer as well as a threat, and the offer came first.",
+            "bn": "ইবন কাসীর কাহিনিটা বলেন রাসূলদের দিক থেকে। ফেরাউন ও তার কওমের কাছে আল্লাহর রাসূল এসেছিলেন, মূসা (আঃ) ও তাঁর ভাই হারূন (আঃ)। ঈমান আনলে সুসংবাদ, কুফরি করলে সতর্কবাণী, এই নিয়ে তাঁরা এসেছিলেন। আল্লাহ তাঁদের দুজনকে শক্তি জুগিয়েছিলেন বড় বড় মুজিযা আর বহু নিদর্শন দিয়ে, আর তারা সবই মিথ্যা বলল। তাঁর ইংরেজি সংক্ষিপ্ত সংস্করণেও একই ক্রম: সুসংবাদ, সতর্কবাণী, সমর্থন, প্রত্যাখ্যান। এভাবে পড়লে ফেরাউন গোষ্ঠী কেবল হুমকি নয়, একটা প্রস্তাবও ফিরিয়ে দিয়েছিল। আর প্রস্তাবটাই এসেছিল আগে।"
+          },
+          {
+            "en": "Al-Qurtubi, within his comment on this verse, also explains the word an-nudhur from the verse before, and records two readings, each introduced with 'it is said'. In the first, the warners were messengers: Yusuf (AS) and his sons came to them, until Musa (AS) came. In the second, an-nudhur is the warning itself. Either way, 54:41 reports that warning reached them, and this verse gives their answer. The verse before is not the subject here; its role is to show that the denial followed a delivery.",
+            "bn": "কুরতুবী এ আয়াতের আলোচনার ভেতরেই আগের আয়াতের 'আন-নুযুর' শব্দের ব্যাখ্যা দেন। সেখানে তিনি দুটি মত আনেন, দুটিই 'বলা হয়' দিয়ে শুরু। প্রথম মতে সতর্ককারীরা ছিলেন রাসূল: ইউসুফ (আঃ) ও তাঁর পুত্ররা তাদের কাছে এসেছিলেন, তারপর এলেন মূসা (আঃ)। দ্বিতীয় মতে আন-নুযুর মানে সতর্ক করাটাই। যে মতই ধরা হোক, ৫৪:৪১ জানায় সতর্কবাণী তাদের কাছে পৌঁছেছিল, আর এ আয়াত জানায় তাদের জবাব। আগের আয়াত এখানে আলোচনার বিষয় নয়। তার কাজ শুধু এটুকু দেখানো যে অস্বীকার এসেছিল বার্তা পৌঁছানোর পরে।"
+          },
+          {
+            "en": "As-Sa'di adds a note of scale. Allah, he writes, made them witness lessons that He made no others witness, and they denied the signs of Allah, all of them. On his reading the denial was not for want of evidence. They had been shown more than other peoples were shown. That turns kulliha from a simple count into a measure: the larger the store of signs, the larger the refusal that met it, and the less room was left for any excuse of not having known.",
+            "bn": "সা'দী যোগ করেন পরিমাণের একটা ইঙ্গিত। তিনি লেখেন, আল্লাহ তাদের এমন সব শিক্ষণীয় ঘটনা চোখে দেখিয়েছিলেন, যা আর কাউকে দেখাননি, তবু তারা আল্লাহর সব নিদর্শনকে মিথ্যা বলল। তাঁর পাঠে অস্বীকারের কারণ প্রমাণের অভাব ছিল না। অন্য জাতিদের যা দেখানো হয়েছিল, তাদের দেখানো হয়েছিল তার চেয়েও বেশি। এতে কুল্লিহা শব্দটা নিছক গণনা থাকে না, হয়ে ওঠে মাপকাঠি। নিদর্শনের ভাণ্ডার যত বড়, তাকে ফিরিয়ে দেওয়ার দায়ও তত বড়। আর 'জানতাম না' বলার অজুহাতও তত কম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seized in the Seizer's Name",
+          "bn": "যিনি ধরেন, তাঁর নামেই পাকড়াও"
+        },
+        "p": [
+          {
+            "en": "Fa-akhadhnahum akhdha: so We seized them with a seizing. The verb is followed by its own verbal noun, akhdh, in the accusative. The repetition holds the act in view and then defines it by whose it was: the seizing of 'aziz, mighty, and muqtadir, able. Both words are indefinite in the Arabic, and the translation renders them as descriptions of Allah: Exalted in Might, Perfect in Ability. The verse does not say here how they were seized. It says whose grip it was, and lets that answer every other question.",
+            "bn": "ফাআখাযনাহুম আখযা: আমি তাদের পাকড়াও করলাম, এমন পাকড়াও। ক্রিয়ার ঠিক পরে একই শব্দমূল থেকে আবার এসেছে 'আখয', মানে পাকড়াও। এই পুনরাবৃত্তি কাজটাকে চোখের সামনে ধরে রাখে, তারপর বলে দেয় কাজটা কার: আযীয, পরাক্রমশালী, আর মুকতাদির, ক্ষমতাবান, তাঁর পাকড়াও। আরবিতে দুটি শব্দই অনির্দিষ্ট রূপে এসেছে, আর অনুবাদে এগুলো এসেছে আল্লাহর গুণ হিসেবে: মহাপরাক্রমশালী, ক্ষমতাবান। তাদের কীভাবে ধরা হয়েছিল, আয়াত এখানে তা বলে না। বলে, মুঠিটা কার ছিল। বাকি সব প্রশ্নের জবাব ওই কথাতেই।"
+          },
+          {
+            "en": "On 'aziz the commentators agree in substance. At-Tabari paraphrases: We punished them for their disbelief in Allah with the punishment of the Strong, who is not overcome. He adds that the people of interpretation said the like, and reports through his chain to Qatadah that 'aziz here means mighty in His vengeance when He takes vengeance. Al-Qurtubi and al-Baghawi both gloss it with the same phrase, ghalib fi intiqamihi, prevailing in His retribution. The Muyassar says: the punishment of a Mighty who is not overcome.",
+            "bn": "আযীয শব্দের অর্থে তাফসীরকারদের মূল কথা এক। তাবারীর ব্যাখ্যা: আল্লাহর সঙ্গে কুফরির কারণে আমি তাদের শাস্তি দিলাম, এমন শক্তিমানের শাস্তি, যাঁকে কেউ হারাতে পারে না। তিনি জানান, তাফসীরবিদরাও এমনই বলেছেন। তারপর নিজের সনদে কাতাদা থেকে বর্ণনা করেন: আযীয মানে, তিনি যখন প্রতিশোধ নেন, তখন প্রতিশোধে পরাক্রমশালী। কুরতুবী ও বাগাভী দুজনেই একই কথায় ব্যাখ্যা দেন: গালিবুন ফী ইনতিকামিহী, প্রতিশোধে তিনি বিজয়ী। মুয়াসসারের ভাষায়: এমন পরাক্রমশালীর শাস্তি, যাঁকে পরাস্ত করা যায় না।"
+          },
+          {
+            "en": "Muqtadir comes from the root q-d-r, the same root that gives qadar in 54:49. At-Tabari explains it as able to do whatever He wills, neither incapable nor weak. Al-Qurtubi: able to do what He intended. Al-Baghawi ties it to the event: able to destroy them, and nothing He wills is beyond Him. The Muyassar repeats 'able to do what He wills'. Between them, the two names answer two questions a listener might ask: could anyone resist Him, and could anything slip from His hand?",
+            "bn": "মুকতাদির এসেছে ক-দ-র শব্দমূল থেকে, ৫৪:৪৯ আয়াতের 'কাদার' শব্দও এই মূলেরই। তাবারী এর ব্যাখ্যা দেন: তিনি যা চান তা করতে সক্ষম, অক্ষমও নন, দুর্বলও নন। কুরতুবী: তিনি যা ইচ্ছা করেন তাতে সক্ষম। বাগাভী শব্দটাকে ঘটনার সঙ্গে বেঁধে দেন: তাদের ধ্বংস করতে তিনি সক্ষম, তিনি যা চান তার কিছুই তাঁকে অপারগ করে না। মুয়াসসারও বলে, তিনি যা চান তাতে সক্ষম। দুটি নাম মিলে শ্রোতার মনের দুটি প্রশ্নের জবাব দেয়। কেউ কি তাঁকে ঠেকাতে পারত? কিছু কি তাঁর হাত ফসকে যেতে পারত?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "None Left to Bring Word",
+          "bn": "খবর দেওয়ার কেউ রইল না"
+        },
+        "p": [
+          {
+            "en": "What the seizure was, the verse leaves to the reader's knowledge of the story. As-Sa'di names it: Allah drowned them in the sea, Fir'awn together with his troops. Al-Baghawi says only that He seized them with punishment, and at-Tabari that He punished them for their disbelief. Ibn Kathir describes the result rather than the means: Allah wiped them out and left of them no one to bring word, no eye and no trace. His English abridgement has: \"He destroyed them all leaving none surviving to tell the story of what happened to them.\"",
+            "bn": "পাকড়াওটা আসলে কী ছিল, আয়াত তা ছেড়ে দেয় কাহিনি সম্পর্কে পাঠকের জানাশোনার উপর। সা'দী স্পষ্ট করে বলেন: আল্লাহ তাদের সমুদ্রে ডুবিয়ে দিলেন, ফেরাউনকে আর তার সৈন্যবাহিনীকে। বাগাভী শুধু বলেন, তিনি তাদের শাস্তি দিয়ে ধরলেন, আর তাবারী বলেন, কুফরির কারণে তিনি তাদের শাস্তি দিলেন। ইবন কাসীর উপায়ের চেয়ে পরিণতির কথা বলেন: আল্লাহ তাদের নিশ্চিহ্ন করে দিলেন, খবর দেওয়ার মতো কাউকে রাখলেন না, না কোনো চোখ, না কোনো চিহ্ন। তাঁর ইংরেজি সংক্ষিপ্ত সংস্করণে আছে: তিনি তাদের সবাইকে ধ্বংস করলেন, কী ঘটেছিল তা বলার মতো কেউ বেঁচে রইল না।"
+          },
+          {
+            "en": "At-Tabari's phrase 'for their disbelief' matters for how the verse is read. In his paraphrase the seizure is a consequence, tied to a cause the verse has just named. The fa between the halves carries that link: they denied, so We seized. The verse does not set out the end of Fir'awn's people as a display of power for its own sake. It sets out power answering a refusal that had run through every sign sent, after messengers, warnings and good news had all come first.",
+            "bn": "তাবারীর 'কুফরির কারণে' কথাটা আয়াত বোঝার জন্য জরুরি। তাঁর ব্যাখ্যায় পাকড়াও একটা পরিণাম, আর তার কারণ আয়াত এইমাত্র বলে দিয়েছে। দুই অংশের মাঝের 'ফা' সেই বাঁধনটাই বহন করে: তারা মিথ্যা বলল, তাই আমি ধরলাম। ফেরাউন গোষ্ঠীর পরিণতিকে আয়াত নিছক শক্তি দেখানোর ঘটনা হিসেবে হাজির করে না। দেখায়, শক্তি জবাব দিয়েছে এমন প্রত্যাখ্যানের, যা পাঠানো প্রতিটি নিদর্শন ছুঁয়ে গেছে। আর তার আগে রাসূল এসেছেন, সতর্কবাণী এসেছে, সুসংবাদও এসেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Last in the Line of Stories",
+          "bn": "কাহিনির সারিতে সবার শেষে"
+        },
+        "p": [
+          {
+            "en": "Set beside the earlier stories, this one is shaped differently. The people of Nuh (AS), 'Ad, Thamud and the people of Lut (AS) are each introduced with the verb kadhdhabat, denied, in 54:9, 54:18, 54:23 and 54:33. Each of those stories carries a returning line about Allah's punishment and warnings, and each closes with the line on the Qur'an made easy for remembrance. The story of Fir'awn's people opens instead with the warnings arriving, in 54:41, and the denial comes second. No returning line follows it.",
+            "bn": "আগের কাহিনিগুলোর পাশে রাখলে এটির গড়ন আলাদা। নূহ (আঃ)-এর কওম, আদ, সামূদ আর লূত (আঃ)-এর কওম, প্রত্যেকের কাহিনি শুরু হয়েছে 'কাযযাবাত', অর্থাৎ মিথ্যা বলল, ক্রিয়া দিয়ে: ৫৪:৯, ৫৪:১৮, ৫৪:২৩ ও ৫৪:৩৩ আয়াতে। প্রতিটি কাহিনিতে আল্লাহর শাস্তি ও সতর্কবাণী নিয়ে একটা বারবার ফিরে আসা বাক্য আছে। আর প্রতিটির শেষে আছে উপদেশের জন্য কুরআনকে সহজ করে দেওয়ার কথা। ফেরাউন গোষ্ঠীর কাহিনি শুরু হয় উল্টো দিক থেকে, ৫৪:৪১-এ সতর্কবাণী পৌঁছানো দিয়ে, আর অস্বীকার আসে পরে। এর পরে কোনো ফিরে আসা বাক্য নেই।"
+          },
+          {
+            "en": "What follows instead is a question turned on the listeners: are your disbelievers better than those? That question comes in 54:43. Al-Baghawi marks the turn at the end of his comment on this verse: then He made the people of Mecca afraid, and said. As-Sa'di states the purpose of the whole series: the aim of mentioning these stories is to warn those who denied Muhammad ﷺ. Ibn Kathir's English abridgement heads the next verses 'Advising and Threatening the Quraysh'. This verse is the last link before the address turns to the present.",
+            "bn": "তার বদলে আসে শ্রোতাদের দিকে ঘুরিয়ে দেওয়া এক প্রশ্ন: তোমাদের কাফিররা কি ওদের চেয়ে ভালো? প্রশ্নটা আসে ৫৪:৪৩ আয়াতে। বাগাভী এ আয়াতের আলোচনার শেষে মোড়টা চিহ্নিত করেন: তারপর তিনি মক্কাবাসীদের ভয় দেখালেন এবং বললেন। সা'দী গোটা ধারাবাহিকতার উদ্দেশ্য বলে দেন: এসব কাহিনি বলার উদ্দেশ্য, যারা মুহাম্মাদ ﷺ-কে মিথ্যা বলেছিল তাদের সতর্ক করা। ইবন কাসীরের ইংরেজি সংক্ষিপ্ত সংস্করণে পরের আয়াতগুলোর শিরোনাম 'কুরাইশকে উপদেশ ও হুঁশিয়ারি'। অতীতের কাহিনি থেকে কথা বর্তমানের দিকে ঘোরার আগে এ আয়াতই শেষ ধাপ।"
+          },
+          {
+            "en": "A reader may also notice that muqtadir returns once more, as the last word of the surah, in 54:55, where the God-fearing are placed in a seat of truth near a Sovereign who is muqtadir. The same quality that seized Fir'awn's people there honours those who guarded themselves. That verse has its own place, and it is enough here to note the echo: the ability that ends a refusal is the ability that keeps a promise.",
+            "bn": "পাঠক আরেকটা জিনিস খেয়াল করতে পারেন। মুকতাদির শব্দটি আবার ফিরে আসে সূরার একেবারে শেষ শব্দ হয়ে, ৫৪:৫৫ আয়াতে। সেখানে মুত্তাকীদের জায়গা সত্যের আসনে, এমন অধিপতির কাছে, যিনি মুকতাদির। যে গুণ ফেরাউন গোষ্ঠীকে পাকড়াও করেছিল, সেই গুণই সেখানে তাকওয়াবান বান্দাদের সম্মান দেয়। সে আয়াতের আলোচনা তার নিজের জায়গায়। এখানে প্রতিধ্বনিটুকু খেয়াল করাই যথেষ্ট: যে ক্ষমতা প্রত্যাখ্যানের ইতি টানে, সেই ক্ষমতাই প্রতিশ্রুতি রক্ষা করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Hadith, and a Firm Limit",
+          "bn": "হাদীস নেই, সীমা অটল"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read for this verse attaches a hadith to it, and none reports an occasion of revelation for it. The narrations that Ibn Kathir's English abridgement brings in this passage belong to the verses that follow, on the routed gathering and on the Hour, and not to this verse. So the verse is read here as the commentators read it: from its own words, from the story it completes, and from its place in the surah.",
+            "bn": "এ আয়াতের জন্য যেসব তাফসীর পড়া হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস জুড়ে দেয়নি, আর কোনোটিই এর নাযিলের প্রেক্ষাপট বর্ণনা করেনি। ইবন কাসীরের ইংরেজি সংক্ষিপ্ত সংস্করণে এ অংশে যেসব বর্ণনা এসেছে, সেগুলো পরের আয়াতগুলোর, যেখানে দলের পরাজয় আর কিয়ামতের কথা। এ আয়াতের নয়। তাই আয়াতটিকে এখানে পড়া হয়েছে তাফসীরকারেরা যেভাবে পড়েছেন সেভাবেই: তার নিজের শব্দ থেকে, যে কাহিনি সে শেষ করে তা থেকে, আর সূরায় তার অবস্থান থেকে।"
+          },
+          {
+            "en": "It also needs saying plainly. The verse describes what happened to Fir'awn's people as the text describes it: a denial and a seizure, closed history, judged by Allah. It licenses nothing against any living person or community, whether a people living in Egypt today or anyone a reader happens to dislike. The commentators read it as a warning to those who first heard it, and that is how it reaches each reader now: as a warning to the self before it is anything else.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। ফেরাউন গোষ্ঠীর সঙ্গে যা ঘটেছিল, আয়াত তা বর্ণনা করে ঠিক যেভাবে পাঠে আছে: অস্বীকার আর পাকড়াও, যা শেষ হয়ে যাওয়া ইতিহাস, আর তার বিচার আল্লাহর। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। আজকের মিসরের কোনো জনগোষ্ঠীর বিরুদ্ধেও না, পাঠকের অপছন্দের কারও বিরুদ্ধেও না। তাফসীরকারেরা আয়াতটিকে পড়েছেন প্রথম শ্রোতাদের জন্য সতর্কবাণী হিসেবে। আজও প্রত্যেক পাঠকের কাছে তা সেভাবেই পৌঁছায়: সবার আগে নিজের জন্য সতর্কবাণী হয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before the Last Sign Comes",
+          "bn": "শেষ নিদর্শন আসার আগেই"
+        },
+        "p": [
+          {
+            "en": "For a reader, the verse's most searching word is kulliha. A heart rarely refuses everything at once. It sets aside a reminder because the timing is poor, another because the speaker is disliked, a third because the demand seems too large. Each refusal has its reason. The verse looks only at the total. Al-Qurtubi's list makes that total concrete: nine signs, each a fresh opening, each met the same way. The question for the reader is which of the reminders reaching them today they have learned to explain away.",
+            "bn": "পাঠকের জন্য আয়াতের সবচেয়ে গভীর শব্দ কুল্লিহা। মন সাধারণত সবকিছু একসঙ্গে ফিরিয়ে দেয় না। একটা উপদেশ সরিয়ে রাখে, কারণ সময়টা ভালো নয়। আরেকটা সরায়, কারণ বক্তাকে পছন্দ হয় না। তৃতীয়টা সরায়, কারণ দাবিটা অনেক বড় মনে হয়। প্রতিটি প্রত্যাখ্যানের নিজস্ব কারণ থাকে। আয়াত তাকায় কেবল যোগফলের দিকে। কুরতুবীর তালিকা সেই যোগফলকে চোখের সামনে এনে দেয়: নয়টি নিদর্শন, প্রতিটি নতুন সুযোগ, আর প্রতিটির সঙ্গে একই আচরণ। নিজেকে জিজ্ঞেস করুন: আজ যেসব উপদেশ আপনার কাছে পৌঁছাচ্ছে, তার কোনগুলো আপনি ব্যাখ্যা দিয়ে সরিয়ে রাখতে শিখে গেছেন?"
+          },
+          {
+            "en": "The two names close the thought from the other side. Because Allah is 'aziz, no rank, crowd or army stands between Him and what He decrees; because He is muqtadir, a delay is never inability. Ibn Kathir's opening detail completes the picture: the messengers came first with good news. Between that good news and the seizure lay every sign. The practical answer is to treat the first reminder as if it might be the last, and to let 'all of them' describe the signs a reader has accepted.",
+            "bn": "দুটি নাম কথাটা শেষ করে অন্য দিক থেকে। আল্লাহ আযীয, তাই কোনো পদ, কোনো ভিড়, কোনো বাহিনী তাঁর ফয়সালার পথে দাঁড়াতে পারে না। তিনি মুকতাদির, তাই দেরি মানে কখনো অক্ষমতা নয়। ইবন কাসীরের শুরুর কথাটা ছবিটা পূর্ণ করে: রাসূলরা প্রথমে এসেছিলেন সুসংবাদ নিয়ে। সেই সুসংবাদ আর পাকড়াওয়ের মাঝে ছিল প্রতিটি নিদর্শন। বাস্তব জবাব তাই এই: প্রথম উপদেশটাকেই ধরুন এমনভাবে, যেন এটাই শেষ। আর 'সবগুলো' শব্দটা হোক সেই নিদর্শনগুলোর বর্ণনা, যা আপনি মেনে নিয়েছেন।"
+          }
+        ]
+      }
+    ]
+  },
   "54:45": {
     "sections": [
       {

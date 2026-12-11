@@ -55425,6 +55425,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Even the mountains will be crumbled by their Lord's command, so do not rest your heart on what cannot last; build on deeds that will outlive them.",
     "lessonBn": "রবের হুকুমে পাহাড়ও একদিন চূর্ণ হয়ে যাবে। তাই যা টিকবে না তার উপর মন বেঁধে রাখবেন না, পাহাড়ের পরেও যে আমল টিকে থাকবে তার উপর গড়ুন।"
+  },
+  "54:42": {
+    "reflectionEn": "In this surah the whole story of Fir'awn's people takes two verses. Warnings came to them; they denied Our signs, all of them; so Allah seized them with the seizure of the Mighty, the Able. The word 'all' carries the weight. This was not a single sign doubted on a bad day, but proof after proof turned away until nothing was left to refuse. And the seizure is named by the One who seized: Mighty, so none could resist Him; Able, so nothing lay beyond Him. I am not Fir'awn, yet I know the habit. Which reminder have I explained away this month, and which the month before? How many signs will it take before I stop finding reasons?",
+    "reflectionBn": "এ সূরায় ফেরাউন গোষ্ঠীর গোটা কাহিনি মাত্র দুই আয়াতে শেষ। তাদের কাছে সতর্কবাণী এসেছিল। তারা আমার সব নিদর্শনকে মিথ্যা বলল। তখন আল্লাহ তাদের ধরলেন মহাপরাক্রমশালী, সর্বক্ষমতাবানের পাকড়াওয়ে। পুরো ভারটা বহন করছে 'সব' শব্দটি। খারাপ কোনো দিনে একটা নিদর্শন নিয়ে সন্দেহ জাগা নয়। এ হলো একটার পর একটা প্রমাণ ফিরিয়ে দেওয়া, যতক্ষণ না ফেরানোর মতো আর কিছুই বাকি থাকে। পাকড়াওটার পরিচয়ও দেওয়া হয়েছে যিনি ধরেছেন তাঁর নাম দিয়ে। তিনি পরাক্রমশালী, তাই কেউ তাঁকে ঠেকাতে পারেনি। তিনি ক্ষমতাবান, তাই কিছুই তাঁর নাগালের বাইরে ছিল না। আমি ফেরাউন নই, তবু অভ্যাসটা আমার চেনা। এ মাসে কোন উপদেশটা আমি কোনো একটা ব্যাখ্যা দিয়ে পাশে সরিয়ে রেখেছি? আগের মাসে কোনটা? আর কতগুলো নিদর্শন এলে আমি অজুহাত খোঁজা বন্ধ করব?",
+    "pointsEn": [
+      "Which reminder have I heard more than once and still found a reason to set aside?",
+      "Do I welcome the signs that cost me nothing and refuse the ones that ask me to change?",
+      "When I read that Allah is Mighty and Able, does it shape what I do today, or only what I believe about the past?",
+      "What would it look like to answer the first warning instead of waiting for the last?",
+      "Can I read the end of Fir'awn's people as a warning to my own heart without turning it into a verdict on anyone around me?"
+    ],
+    "pointsBn": [
+      "কোন উপদেশ আমি একাধিকবার শুনেছি, তবু প্রতিবার সেটা পাশে সরিয়ে রাখার একটা না একটা কারণ খুঁজে পেয়েছি?",
+      "যে নিদর্শন আমার কাছে কিছু দাবি করে না, সেটা কি আমি খুশিমনে মেনে নিই, আর যেটা আমাকে বদলাতে বলে সেটা ফিরিয়ে দিই?",
+      "আল্লাহ পরাক্রমশালী ও ক্ষমতাবান, এ কথা পড়ে আমার আজকের আমলে কি কোনো বদল আসে? নাকি তা কেবল অতীতের কাহিনি সম্পর্কে আমার ধারণাতেই আটকে থাকে?",
+      "শেষ সতর্কবাণীর অপেক্ষায় না থেকে প্রথমটাতেই সাড়া দিলে আমার জীবনটা কেমন দেখাত?",
+      "ফেরাউন গোষ্ঠীর পরিণতিকে কি আমি নিজের অন্তরের জন্য সতর্কবাণী হিসেবে পড়তে পারি, আশপাশের কারও উপর রায় না বানিয়ে?"
+    ],
+    "lessonEn": "Do not meet each reminder with a fresh excuse: signs refused one by one add up, and the One who sends them is Mighty and Able.",
+    "lessonBn": "প্রতিটি উপদেশের জবাবে নতুন অজুহাত দাঁড় করাবেন না। একটা একটা করে ফিরিয়ে দেওয়া নিদর্শন জমতে থাকে, আর যিনি সেগুলো পাঠান তিনি মহাপরাক্রমশালী, সর্বক্ষমতাবান।"
   }
 };
 
