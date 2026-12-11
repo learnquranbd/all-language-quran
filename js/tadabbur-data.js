@@ -57123,6 +57123,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Keep the promises you make to Allah, guard the duties He placed on you even more carefully, and let fear of a far-reaching Day steady both.",
     "lessonBn": "আল্লাহকে দেওয়া কথা রক্ষা করুন, তাঁর চাপানো ফরজগুলো আরও যত্নে আগলে রাখুন, আর সুদূরপ্রসারী সেই দিনের ভয় দুটোকেই অটল রাখুক।"
+  },
+  "76:11": {
+    "reflectionEn": "They had said it of themselves: we fear from our Lord a grim, frowning Day. This verse answers with two short verbs that sound almost alike. Allah shielded them from the evil of that Day, and He met them with radiance and joy. The fear they carried was not wasted. It had moved their hands to feed the needy, the orphan and the captive for His sake alone, and now the Day they dreaded becomes the place where they are kept safe. The radiance sits on the face and the joy sits in the heart, and the one shows the other. So I ask what I fear, and whether that fear is moving me to do good. And what would my face show if my heart were truly glad?",
+    "reflectionBn": "তারা নিজেরাই বলেছিল: আমরা আমাদের রবের কাছ থেকে এক কঠিন, ভ্রুকুটি-ভরা দিনকে ভয় করি। এ আয়াত তাদের জবাব দেয় দুটি ছোট ক্রিয়া দিয়ে, যাদের আওয়াজ প্রায় একই রকম। আল্লাহ তাদের সেই দিনের অনিষ্ট থেকে বাঁচিয়েছেন, আর তাদের সামনে এনে দিয়েছেন উজ্জ্বলতা ও আনন্দ। তাদের বয়ে বেড়ানো ভয় বৃথা যায়নি। সেই ভয়ই তাদের হাত দিয়ে শুধু আল্লাহর জন্য মিসকীন, ইয়াতীম আর বন্দিকে খাওয়িয়েছে। আর যে দিনটাকে তারা ডরাত, সেই দিনটাই এখন তাদের নিরাপদ থাকার জায়গা। উজ্জ্বলতা থাকে চেহারায়, আনন্দ থাকে অন্তরে, আর একটা অন্যটাকে প্রকাশ করে। তাই নিজেকে জিজ্ঞেস করি: আমি কী ভয় করি, আর সেই ভয় কি আমাকে ভালো কাজের দিকে ঠেলছে? অন্তর সত্যিই খুশি হলে আমার চেহারায় কী ফুটে উঠত?",
+    "pointsEn": [
+      "What do I fear about the Day of Judgement, and has that fear changed anything I actually did this week?",
+      "Is my fear of that Day making me kinder to people who can never repay me, or only more anxious?",
+      "When my heart is truly glad, does it show on my face, and do the people at home ever see it?",
+      "Which deed done only for Allah do I hope will stand between me and the evil of that Day?",
+      "Do I picture the Hereafter only as danger, or also as the place where Allah meets His servants with joy?"
+    ],
+    "pointsBn": [
+      "কিয়ামতের দিন নিয়ে আমি কী ভয় করি? সেই ভয় কি এ সপ্তাহে আমার কোনো কাজ সত্যিই বদলে দিয়েছে?",
+      "সেই দিনের ভয় কি আমাকে এমন মানুষের প্রতি দয়ালু করছে, যারা কখনো প্রতিদান দিতে পারবে না? নাকি শুধু দুশ্চিন্তাই বাড়াচ্ছে?",
+      "অন্তর সত্যিই খুশি হলে তা কি আমার চেহারায় ফোটে? ঘরের মানুষ কি কখনো তা দেখতে পায়?",
+      "শুধু আল্লাহর জন্য করা কোন আমলটি সেই দিনের অনিষ্ট আর আমার মাঝে আড়াল হয়ে দাঁড়াবে বলে আমি আশা করি?",
+      "আখিরাতকে আমি কি শুধু বিপদের জায়গা হিসেবে দেখি, নাকি সেই জায়গা হিসেবেও, যেখানে আল্লাহ তাঁর বান্দাদের আনন্দ দিয়ে বরণ করেন?"
+    ],
+    "lessonEn": "Let your fear of the Last Day become deeds done for Allah alone; He shields from that Day's evil those who feared it, and meets them with radiance and joy.",
+    "lessonBn": "শেষ দিনের ভয়কে শুধু আল্লাহর জন্য করা আমলে বদলে দিন। যারা সেই দিনকে ভয় করেছে, তিনি তাদের সেই দিনের অনিষ্ট থেকে বাঁচান আর উজ্জ্বলতা ও আনন্দ দিয়ে বরণ করেন।"
   }
 };
 

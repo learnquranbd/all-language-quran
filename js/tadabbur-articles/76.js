@@ -747,6 +747,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "76:11": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Fear Answered in Kind",
+          "bn": "ভয়ের জবাব, ভয়ের ভাষায়"
+        },
+        "p": [
+          {
+            "en": "Fa-waqahumu Allahu sharra dhalika al-yawmi wa-laqqahum nadratan wa-sururan: so Allah shielded them from the evil of that Day, and gave them radiance and joy. The verse is eight Arabic words. Its first letter, the fa, so, ties it to the sentence just before, where the righteous give the reason for their feeding of the needy, the orphan and the captive: we fear from our Lord a grim and frowning Day (76:10). This verse answers that fear directly. What they dreaded is exactly what they are spared.",
+            "bn": "ফা-ওয়াকাহুমুল্লাহু শাররা যালিকাল ইয়াওমি ওয়া লাক্কাহুম নাদরাতাও ওয়া সুরূরা: তাই আল্লাহ তাদের সেই দিনের অনিষ্ট থেকে বাঁচালেন, আর দিলেন উজ্জ্বলতা ও আনন্দ। আরবিতে আয়াতটি আটটি শব্দের। প্রথম অক্ষর 'ফা', মানে তাই। এই অক্ষর আয়াতটিকে বেঁধে দেয় ঠিক আগের বাক্যের সঙ্গে। সেখানে নেককাররা মিসকীন, ইয়াতীম ও বন্দিকে খাওয়ানোর কারণ বলেছে: আমরা আমাদের রবের কাছ থেকে এক কঠিন, ভ্রুকুটি-ভরা দিনকে ভয় করি (৭৬:১০)। এ আয়াত সেই ভয়েরই সরাসরি জবাব। যা নিয়ে তারা ডরাত, ঠিক সেটা থেকেই তারা রেহাই পেল।"
+          },
+          {
+            "en": "At-Tabari reads the link in exactly these terms. Allah, he says, repelled from them what they used to be wary of in the world, the evil of the frowning, grim Day, because of what they used to do in the world that pleased their Lord. His sentence joins three things: a fear held in this life, the deeds that fear produced, and the protection given in the next. The protection is not detached from what they did; he names the deeds as its ground, and describes them as the kind that please their Lord.",
+            "bn": "তাবারী সংযোগটা ঠিক এভাবেই পড়েন। তাঁর কথায়, দুনিয়ায় তারা যে কঠিন, ভ্রুকুটি-ভরা দিনের অনিষ্ট থেকে সাবধান থাকত, আল্লাহ তা তাদের থেকে সরিয়ে দিলেন। কারণ দুনিয়ায় তারা এমন আমল করত, যাতে তাদের রব তাদের উপর সন্তুষ্ট হন। তাঁর বাক্যে তিনটি জিনিস জোড়া লাগে। এ জীবনের ভয়, সেই ভয় থেকে জন্ম নেওয়া আমল, আর পরের জীবনের হেফাজত। হেফাজতটা তাদের কাজ থেকে বিচ্ছিন্ন নয়। তিনি আমলকেই এর ভিত্তি বলেন, আর সেই আমলের পরিচয় দেন এমন কাজ হিসেবে, যাতে রব খুশি হন।"
+          },
+          {
+            "en": "That Day: the demonstrative points back to a Day already named. 76:7 had described the righteous as people who fear a Day whose evil, sharruhu, spreads far, and 76:10 called it grim and frowning. Now the same word sharr returns with the same Day, and this time it is turned away from them. 76:7 is left for its own reflection; here it is enough to see the circle close. The Day is named a third time, and the evil they feared in it does not reach them.",
+            "bn": "'সেই দিন' কথাটা আগে বলা একটি দিনের দিকে ইশারা করে। ৭৬:৭ আয়াতে নেককারদের পরিচয় ছিল: তারা এমন এক দিনকে ভয় করে, যার অনিষ্ট, শাররুহু, বহুদূর ছড়িয়ে পড়ে। ৭৬:১০ আয়াতে সেই দিনকে বলা হলো কঠিন ও ভ্রুকুটি-ভরা। এখন একই দিনের সঙ্গে 'শার' শব্দটা আবার ফিরে আসে, তবে এবার তা তাদের কাছ থেকে সরিয়ে নেওয়া হয়। ৭৬:৭ আয়াতের আলোচনা তার নিজের জায়গায় থাকুক। এখানে শুধু বৃত্তটা পূর্ণ হতে দেখাই যথেষ্ট। দিনটির উল্লেখ আসে তৃতীয়বার, আর যে অনিষ্টের ভয় তারা করত, তা তাদের ছুঁতে পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Waqahum, Then Laqqahum",
+          "bn": "ওয়াকাহুম, তারপর লাক্কাহুম"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir stops on the sound of the verse before its sense. Waqahum and laqqahum, he says, belong to at-tajanus al-baligh, the eloquent pairing of words that sound alike. Their roots, w-q-y and l-q-y, differ only in the first letter, and both verbs close on -ahum, them. The abridged English of his tafsir renders the remark as a way of eloquence in stating similarity. The ear hears one movement in two beats: something kept away from them, and something brought to them.",
+            "bn": "ইবন কাসীর অর্থে যাওয়ার আগে আয়াতের আওয়াজে থামেন। তাঁর মতে ওয়াকাহুম আর লাক্কাহুম আত-তাজানুস আল-বালীগের নমুনা, অর্থাৎ কাছাকাছি আওয়াজের শব্দ পাশাপাশি বসানোর অলংকার। দুটির ধাতু و-ق-ي আর ل-ق-ي, পার্থক্য শুধু প্রথম অক্ষরে। আর দুটি ক্রিয়াই শেষ হয় '-আহুম' দিয়ে, যার মানে তাদের। তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ মন্তব্যটিকে বলে মিল দেখানোর এক অলংকারপূর্ণ ধরন। কানে আসে দুই তালে একটি চলা। একটা জিনিস তাদের থেকে দূরে রাখা হলো, আরেকটা জিনিস তাদের কাছে আনা হলো।"
+          },
+          {
+            "en": "Both verbs are past in form, though the Day they speak of has not yet come. Translations divide on how to carry this into English. The rendering shown with this verse in the app says will protect them and give them, while the abridged English of Ibn Kathir says saved them and gave them. None of the commentators fetched for this verse remarks on the tense, so nothing is built on it here.",
+            "bn": "দুটি ক্রিয়াই গঠনে অতীতকালের, যদিও যে দিনের কথা বলা হচ্ছে তা এখনো আসেনি। ইংরেজিতে এটা কীভাবে আনা হবে, তা নিয়ে অনুবাদগুলো আলাদা পথে যায়। অ্যাপে এ আয়াতের সঙ্গে যে ইংরেজি অনুবাদ দেখানো হয়, সেখানে ভবিষ্যৎকাল: রক্ষা করবেন, দেবেন। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে অতীতকাল: বাঁচালেন, দিলেন। এ আয়াতের জন্য যে তাফসীরগুলো আনা হয়েছে, তার কোনোটিই কালের ব্যাপারে মন্তব্য করেনি। তাই এখানে এর উপর কিছু দাঁড় করানো হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Was Pushed Away",
+          "bn": "যা দূরে ঠেলে দেওয়া হলো"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi defines the shielding as a repelling: He pushed away from them the evil of that Day. Then he names what that evil holds: its might, its severity and its punishment. Al-Baghawi keeps to a relative clause, the evil of that Day which they fear. The Muyassar speaks of the hardships of that Day. Ibn Kathir puts the same thing as a gift of safety: He made them secure from what they had feared of it.",
+            "bn": "কুরতুবী রক্ষা করাকে ব্যাখ্যা করেন ঠেলে সরানো দিয়ে: তিনি তাদের কাছ থেকে সেই দিনের অনিষ্ট সরিয়ে দিলেন। তারপর বলেন সেই অনিষ্টে কী আছে: তার প্রচণ্ডতা, তার কাঠিন্য আর তার আজাব। বাগাভী এক বাক্যাংশেই থামেন: সেই দিনের অনিষ্ট, যাকে তারা ভয় করে। মুয়াসসার বলে সেই দিনের কঠিন বিপদগুলোর কথা। ইবন কাসীর একই কথা বলেন নিরাপত্তার দান হিসেবে: তারা সেই দিনের যা কিছু ভয় করত, তিনি তা থেকে তাদের নিরাপদ করলেন।"
+          },
+          {
+            "en": "As-Sa'di describes the protection from inside the scene. The greatest terror, al-faza' al-akbar, will not grieve them, and the angels will come to meet them. He completes the thought with words from another surah, the angels' greeting in 21:103: this is your Day which you were promised. In his reading the protection reaches past the punishment to the terror itself. It is not only that the blow misses them; the dread of that Day does not grieve them either.",
+            "bn": "সা'দী হেফাজতের কথা বলেন দৃশ্যের ভেতর থেকে। সবচেয়ে বড় আতঙ্ক, আল-ফাযাউল আকবার, তাদের দুঃখ দেবে না, আর ফেরেশতারা এগিয়ে এসে তাদের বরণ করবে। কথাটা তিনি শেষ করেন আরেক সূরার শব্দে, ২১:১০৩ আয়াতে ফেরেশতাদের অভ্যর্থনা দিয়ে: এই তো তোমাদের সেই দিন, যার ওয়াদা তোমাদের দেওয়া হয়েছিল। তাঁর পাঠে হেফাজত শুধু আজাব পর্যন্ত থামে না, আতঙ্ক পর্যন্ত পৌঁছায়। আঘাতটা তাদের এড়িয়ে যায়, এটুকুই নয়। সেই দিনের ভয়ও তাদের দুঃখ দিতে পারে না।"
+          },
+          {
+            "en": "Read together, the commentators move from the outside in. Al-Qurtubi and the Muyassar name what the Day contains; al-Baghawi and Ibn Kathir name what the believers felt about it beforehand; as-Sa'di names what they will feel on it. None of them treats the Day as mild. The verse says only that its evil is kept from these people, and that Allah Himself keeps it away.",
+            "bn": "সবাইকে একসঙ্গে পড়লে দেখা যায়, তাফসীরকারেরা বাইরে থেকে ভেতরের দিকে এগোন। কুরতুবী আর মুয়াসসার বলেন, দিনটিতে কী আছে। বাগাভী আর ইবন কাসীর বলেন, আগে থেকে মুমিনরা দিনটি নিয়ে কী অনুভব করত। সা'দী বলেন, সেদিন তারা কী অনুভব করবে। কেউই দিনটিকে হালকা করে দেখান না। আয়াত শুধু এটুকু বলে যে এই মানুষদের থেকে তার অনিষ্ট দূরে রাখা হয়েছে, আর দূরে রাখছেন আল্লাহ নিজে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Given at the Meeting",
+          "bn": "দেখা হওয়ার মুহূর্তে দান"
+        },
+        "p": [
+          {
+            "en": "Laqqahum comes from the root of meeting, l-q-y. Al-Qurtubi glosses it as brought to them and gave them, and adds a time: when they met, which he explains in turn as when they saw. The object of that meeting is left in a pronoun, and this article does not press it further. What the gloss does make plain is that the gift is tied to a moment of encounter.",
+            "bn": "লাক্কাহুম এসেছে সাক্ষাতের ধাতু ل-ق-ي থেকে। কুরতুবী এর ব্যাখ্যা করেন: তাদের কাছে এনে দিলেন, তাদের দিলেন। সঙ্গে একটা সময়ও জুড়ে দেন: যখন তাদের সাক্ষাৎ হলো। আর সাক্ষাতের ব্যাখ্যা দেন দেখা দিয়ে, যখন তারা দেখল। কার সঙ্গে সাক্ষাৎ, তা একটি সর্বনামে রাখা আছে, এ লেখা তা নিয়ে আর টানাটানি করছে না। তবে তাঁর ব্যাখ্যা থেকে এটুকু পরিষ্কার: দানটা বাঁধা আছে মুখোমুখি হওয়ার এক মুহূর্তের সঙ্গে।"
+          },
+          {
+            "en": "As-Sa'di glosses the same verb as He honoured them and gave them. Where al-Qurtubi's gloss stresses arrival, as-Sa'di's stresses honour: the giving is a mark of regard. The Muyassar is plainer still and says only that He gave them. The three glosses do not contradict one another. Each lights a different side of one word, which in this verse holds meeting, giving and honour together, and each keeps Allah as the One who gives.",
+            "bn": "সা'দী একই ক্রিয়ার ব্যাখ্যা দেন এভাবে: তিনি তাদের সম্মানিত করলেন, তাদের দিলেন। কুরতুবীর ব্যাখ্যায় জোর এসে পৌঁছানোর উপর, সা'দীর ব্যাখ্যায় জোর সম্মানের উপর। দানটা এখানে কদরের চিহ্ন। মুয়াসসার আরও সাদামাটা, শুধু বলে: তিনি তাদের দিলেন। তিনটি ব্যাখ্যা একে অন্যের বিরোধী নয়। প্রত্যেকে একই শব্দের আলাদা দিকে আলো ফেলে। এ আয়াতে শব্দটির ভেতর একসঙ্গে আছে সাক্ষাৎ, দান আর সম্মান। আর তিনটি ব্যাখ্যাতেই দাতা আল্লাহ।"
+          },
+          {
+            "en": "Here the verse turns from removal to gift. Being spared the evil of the Day would already be mercy, yet the verse adds something to it. The following verses, from 76:12 on, go on to name the reward for their patience, and they have their own reflection. This verse stops at two things only, one on the face and one in the heart, and that is where the commentators spend most of their words.",
+            "bn": "এখানে এসে আয়াত সরিয়ে নেওয়া থেকে দেওয়ার দিকে মোড় নেয়। সেই দিনের অনিষ্ট থেকে রেহাই পাওয়াটাই রহমত হতো, তবু আয়াত তার সঙ্গে আরও কিছু যোগ করে। পরের আয়াতগুলো, ৭৬:১২ থেকে, তাদের সবরের প্রতিদানের নাম বলে, আর সেগুলোর আলোচনা আলাদা জায়গায়। এ আয়াত থামে মাত্র দুটি জিনিসে। একটা চেহারায়, একটা অন্তরে। তাফসীরকারদের বেশির ভাগ কথাও খরচ হয়েছে এখানেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Faces Outside, Hearts Within",
+          "bn": "বাইরে চেহারা, ভেতরে অন্তর"
+        },
+        "p": [
+          {
+            "en": "The commentators agree on how the gift divides: nadra belongs to the faces and surur to the hearts. At-Tabari gives it in his own paraphrase, radiance in their faces and joy in their hearts, and then says the people of interpretation said much the same. He gives it from al-Hasan, through Ibn 'Ulayya from Abu Raja': radiance in the faces, and joy in the hearts. He gives it from Qatada, through Sa'id: radiance in their faces, and joy in their hearts.",
+            "bn": "দানটা কীভাবে ভাগ হয়, সে ব্যাপারে তাফসীরকারেরা একমত। নাদরা চেহারার, সুরূর অন্তরের। তাবারী নিজের ভাষায় বলেন: তাদের চেহারায় উজ্জ্বলতা, তাদের অন্তরে আনন্দ। তারপর জানান, তাফসীরের আলেমরাও প্রায় একই কথা বলেছেন। হাসান থেকে তিনি এটি আনেন ইবন উলাইয়া ও আবূ রাজার সূত্রে: চেহারায় উজ্জ্বলতা, অন্তরে আনন্দ। কাতাদা থেকে আনেন সাঈদের সূত্রে, সর্বনাম জুড়ে দিয়ে: তাদের চেহারায় উজ্জ্বলতা, তাদের অন্তরে আনন্দ।"
+          },
+          {
+            "en": "Ibn Kathir names four for the same reading: al-Hasan al-Basri, Qatada, Abu l-'Aliya and ar-Rabi' ibn Anas. Al-Qurtubi names al-Hasan and Mujahid. Al-Baghawi and as-Sa'di give it as the plain sense without naming anyone. The Muyassar widens each half a little: beauty and light in their faces, delight and gladness in their hearts. On this division, every source fetched for the verse speaks with one voice.",
+            "bn": "একই ব্যাখ্যার জন্য ইবন কাসীর চারজনের নাম নেন: হাসান বসরী, কাতাদা, আবুল আলিয়া আর রাবী ইবন আনাস। কুরতুবী নাম নেন হাসান ও মুজাহিদের। বাগাভী আর সা'দী কারও নাম না নিয়ে এটাকেই সোজা অর্থ হিসেবে দেন। মুয়াসসার প্রতিটি ভাগকে একটু প্রশস্ত করে: চেহারায় সৌন্দর্য ও নূর, অন্তরে খুশি ও আনন্দ। এই ভাগের প্রশ্নে এ আয়াতের জন্য আনা প্রতিটি সূত্র একই কথা বলে।"
+          },
+          {
+            "en": "As-Sa'di draws the conclusion in one clause: so He joined for them the bliss of the outward and the inward. The pairing matters. A face can be made to shine with no glad heart behind it, and a heart can rejoice behind a face that shows nothing. Here neither half is missing: the outer sign and the inner state come together.",
+            "bn": "সা'দী এক বাক্যাংশে উপসংহার টানেন: এভাবে তিনি তাদের জন্য বাইরের আর ভেতরের নিয়ামত একসঙ্গে জুড়ে দিলেন। এই জোড়ার একটা অর্থ আছে। ভেতরে খুশি না থাকলেও চেহারা চকচকে করা যায়। আবার অন্তর খুশি থাকলেও চেহারায় তার কিছুই না ফুটতে পারে। এখানে কোনো ভাগই বাদ নেই। বাইরের চিহ্ন আর ভেতরের অবস্থা আসে একসঙ্গে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whiteness, Splendour, or Blessing",
+          "bn": "শুভ্রতা, শোভা, নাকি নিয়ামত"
+        },
+        "p": [
+          {
+            "en": "What exactly is nadra? Al-Qurtubi first glosses it as husn, beauty, and surur as hubur, gladness. Then he lists three senses for nadra, with a name for each. The first is whiteness and purity, from ad-Dahhak. The second is beauty and splendour, from Ibn Jubayr. The third is the trace of blessing, athar an-ni'ma, from Ibn Zayd. He sets them out as three and does not choose among them.",
+            "bn": "নাদরা আসলে কী? কুরতুবী প্রথমে নাদরার অর্থ দেন হুসন, সৌন্দর্য, আর সুরূরের অর্থ দেন হুবূর, খুশি। তারপর নাদরার তিনটি অর্থ গুনে বলেন, প্রতিটির সঙ্গে একজনের নাম। প্রথমটি শুভ্রতা ও পরিচ্ছন্নতা, দাহহাকের কথা। দ্বিতীয়টি সৌন্দর্য ও শোভা, ইবন জুবাইরের কথা। তৃতীয়টি নিয়ামতের ছাপ, আসারুন নি'মা, ইবন যায়দের কথা। তিনি তিনটিকে পাশাপাশি রাখেন, কোনোটিকে বেছে নেন না।"
+          },
+          {
+            "en": "Ibn Zayd's sense also appears in at-Tabari, through Yunus from Ibn Wahb: Ibn Zayd said, ni'ma and surur, blessing and joy. On his reading the first word speaks of the visible mark of being well provided for. Al-Baghawi's beauty in their faces and the Muyassar's beauty and light lean towards the second sense. These are different emphases, and nothing in the texts fetched here ranks them, so all three are left standing.",
+            "bn": "ইবন যায়দের এই অর্থ তাবারীও এনেছেন, ইউনুস ও ইবন ওয়াহবের সূত্রে। ইবন যায়দ বলেন: নি'মা ও সুরূর, অর্থাৎ নিয়ামত ও আনন্দ। তাঁর পাঠে প্রথম শব্দটি বোঝায় ভালোভাবে রিজিক পাওয়ার দৃশ্যমান ছাপ। বাগাভীর 'তাদের চেহারায় সৌন্দর্য' আর মুয়াসসারের 'সৌন্দর্য ও নূর' দ্বিতীয় অর্থের দিকে ঝোঁকে। এগুলো জোরের পার্থক্য। এখানে আনা লেখাগুলোর কোনোটিই এদের মধ্যে ক্রম ঠিক করে না, তাই তিনটি অর্থই রেখে দেওয়া হলো।"
+          },
+          {
+            "en": "The same root appears one surah earlier, in 75:22: faces that Day will be radiant, nadira, and 75:23 continues, looking at their Lord. Those verses have their own reflection, and their questions are not reopened here. It is enough to notice that the Qur'an uses this word for the faces of the people of Paradise in both places.",
+            "bn": "একই ধাতু এক সূরা আগে ৭৫:২২ আয়াতে এসেছে: সেদিন কিছু চেহারা হবে উজ্জ্বল, নাদিরা। ৭৫:২৩ আয়াত বলে, তারা তাকিয়ে থাকবে তাদের রবের দিকে। সেই আয়াতগুলোর আলোচনা আলাদা জায়গায়, তাদের প্রশ্ন এখানে আর খোলা হচ্ছে না। শুধু এটুকু লক্ষ করাই যথেষ্ট যে দুই জায়গাতেই কুরআন শব্দটি ব্যবহার করেছে জান্নাতবাসীদের চেহারার জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Heart Lights the Face",
+          "bn": "অন্তর খুশি হলে চেহারা জ্বলে"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir gives a reason for the pairing: when the heart is glad, the face lights up. He sets the verse beside 80:38 and 80:39, faces that Day bright, laughing, rejoicing at good news. Then he brings two reports about the Prophet ﷺ from this world. He gives them without a collection or a number. Both are in Sahih al-Bukhari, the collection al-Bukhari limited to reports he judged sound.",
+            "bn": "ইবন কাসীর জোড়াটির একটা কারণ দেখান: অন্তর খুশি হলে চেহারা আলোকিত হয়। আয়াতটিকে তিনি রাখেন ৮০:৩৮ ও ৮০:৩৯ আয়াতের পাশে: সেদিন কিছু চেহারা হবে উজ্জ্বল, হাসিমুখ, সুসংবাদে খুশি। তারপর নবী ﷺ সম্পর্কে এ দুনিয়ার দুটি বর্ণনা আনেন। তিনি কোনো সংকলন বা নম্বর উল্লেখ করেন না। দুটি বর্ণনাই সহীহ বুখারীতে আছে। এ গ্রন্থে ইমাম বুখারী শুধু সেসব বর্ণনা এনেছেন, যেগুলো তাঁর বিচারে সহীহ।"
+          },
+          {
+            "en": "The first is from Ka'b ibn Malik (RA). In al-Bukhari's wording (no. 3556): \"Narrated `Abdullah bin Ka`b: I heard Ka`b bin Malik talking after his failure to join (the Ghazwa of) Tabuk. He said, \"When I greeted Allah's Messenger (ﷺ) whose face was glittering with happiness, for whenever Allah's Messenger (ﷺ) was happy, his face used to glitter, as if it was a piece of the moon, and we used to recognize it (i.e. his happiness) from his face.\"\" In the long version of the story (no. 4418), that greeting comes on the day Ka'b's repentance was accepted.",
+            "bn": "প্রথমটি কা'ব ইবন মালিক (রাঃ)-এর। সহীহ বুখারীর (৩৫৫৬) ভাষ্য: আবদুল্লাহ ইবন কা'ব বলেন, আমি কা'ব ইবন মালিককে তাবুক থেকে পিছিয়ে থাকার ঘটনা বলতে শুনেছি। তিনি বলেন, \"আমি যখন আল্লাহর রাসূল ﷺ-কে সালাম দিলাম, তখন খুশিতে তাঁর চেহারা ঝলমল করছিল। আল্লাহর রাসূল ﷺ খুশি হলে তাঁর চেহারা আলোকিত হয়ে উঠত, যেন চাঁদের একটি টুকরো। আর আমরা তা চিনে নিতাম।\" (আমাদের অনুবাদ)। ঘটনার দীর্ঘ বর্ণনায় (বুখারী ৪৪১৮) এই সালাম আসে সেই দিনে, যেদিন কা'বের তওবা কবুল হয়েছিল।"
+          },
+          {
+            "en": "The second is from 'A'isha (RA). Al-Bukhari records (no. 3555) that the Prophet ﷺ came in to her happy, the lines of his face glittering with joy, because of what al-Mudliji had remarked on seeing the feet of Zayd and Usama. Neither report is attached to this verse. They are general narrations, and Ibn Kathir uses them only to show that gladness inside shows outside. No tafsir fetched here attaches a sound hadith to the verse itself.",
+            "bn": "দ্বিতীয়টি আয়েশা (রাঃ)-এর। সহীহ বুখারীতে (৩৫৫৫) আছে, নবী ﷺ খুশি মনে তাঁর কাছে এলেন, চেহারার রেখাগুলো আনন্দে ঝলমল করছিল। কারণ, যায়দ ও উসামার পা দেখে মুদলিজী একটি মন্তব্য করেছিল। দুটি বর্ণনার কোনোটিই এ আয়াতের সঙ্গে বাঁধা নয়। এগুলো সাধারণ বর্ণনা। ইবন কাসীর এগুলো আনেন শুধু এটুকু দেখাতে যে ভেতরের খুশি বাইরে ফুটে ওঠে। এ আয়াতের জন্য আনা কোনো তাফসীর আয়াতটির সঙ্গে সরাসরি কোনো সহীহ হাদীস যুক্ত করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fear That Became Bread",
+          "bn": "যে ভয় রুটি হয়ে গেল"
+        },
+        "p": [
+          {
+            "en": "The verse is a reward, and it is also a portrait of a fear that worked. The people of 76:8 and 76:9 fed others and wanted nothing back, and the reason they gave, in 76:10, was fear of that Day. It became food in other people's hands. The verse then shows the end of that road: the Day they feared does them no harm, and they are given more than safety.",
+            "bn": "আয়াতটি প্রতিদানের কথা, আবার এমন এক ভয়েরও ছবি, যে ভয় কাজে লেগেছে। ৭৬:৮ ও ৭৬:৯ আয়াতের মানুষেরা অন্যদের খাইয়েছে, বিনিময়ে কিছু চায়নি। আর ৭৬:১০ আয়াতে তারা কারণ বলেছে: সেই দিনের ভয়। সে ভয় অন্যের হাতে খাবার হয়ে পৌঁছেছে। তারপর আয়াত দেখায় সেই পথের শেষ মাথা। যে দিনকে তারা ভয় করত, সেদিন তাদের কোনো ক্ষতি হয় না, আর তারা নিরাপত্তার চেয়েও বেশি কিছু পায়।"
+          },
+          {
+            "en": "This speaks to a common confusion about fearing the Hereafter. Fear on its own can sour into anxiety that produces nothing. The fear praised here is the kind that moves the hand, and the verse shows Allah meeting it with safety and joy. At-Tabari's phrasing holds the two ends together: what they did in the world, pleasing to their Lord, is the ground on which the protection rests.",
+            "bn": "আখিরাতের ভয় নিয়ে একটা প্রচলিত বিভ্রান্তির জবাব এখানে আছে। শুধু ভয় অনেক সময় এমন দুশ্চিন্তায় গিয়ে ঠেকে, যা থেকে কিছুই জন্মায় না। এখানে যে ভয়ের প্রশংসা, সে ভয় হাতকে নড়ায়। আর আয়াত দেখায়, আল্লাহ সেই ভয়ের জবাব দেন নিরাপত্তা আর আনন্দ দিয়ে। তাবারীর কথায় দুই মাথা একসঙ্গে বাঁধা: দুনিয়ায় তারা যা করেছে, যাতে রব খুশি হন, তার উপরই হেফাজত দাঁড়িয়ে।"
+          },
+          {
+            "en": "The verse also leaves something for ordinary days. Ibn Kathir's link between heart and face has a small, present form: gladness that is real tends to show. If the promised radiance is the outward sign of an inward joy, a believer may ask what kind of gladness his own heart is growing now, and whether it is the kind that will still be there on that Day.",
+            "bn": "সাধারণ দিনগুলোর জন্যও আয়াত কিছু রেখে যায়। অন্তর আর চেহারার যে সম্পর্ক ইবন কাসীর দেখান, তার একটা ছোট রূপ এখনই আছে। খাঁটি খুশি সাধারণত চেহারায় ফুটে ওঠে। প্রতিশ্রুত উজ্জ্বলতা যদি ভেতরের আনন্দের বাইরের চিহ্ন হয়, তবে একজন মুমিন নিজেকে জিজ্ঞেস করতে পারেন: আমার অন্তরে এখন কোন ধরনের খুশি বেড়ে উঠছে? সেটা কি এমন খুশি, যা সেই দিনেও টিকে থাকবে?"
+          }
+        ]
+      }
+    ]
+  },
   "76:12-22": {
     "sections": [
       {
