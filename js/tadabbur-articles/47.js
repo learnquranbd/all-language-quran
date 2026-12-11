@@ -451,6 +451,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "47:6": {
+    "sections": [
+      {
+        "h": {
+          "en": "Four Words That Close a Promise",
+          "bn": "চার শব্দে প্রতিশ্রুতির সমাপ্তি"
+        },
+        "p": [
+          {
+            "en": "The verse finishes a sentence that began at the end of 47:4. Those killed in Allah's way, it said there, will never have their deeds sent astray. Then 47:5: sayahdihim wa-yuslihu balahum, He will guide them and set right their state. Then four Arabic words: wa-yudkhiluhumu l-jannata 'arrafaha lahum, and He will admit them to the Garden, which He has made known to them. Ma'arif al-Qur'an counts this as the third of the gifts promised to them in the passage, before 47:7 turns to address the believers.",
+            "bn": "আয়াতটি এমন এক বাক্য শেষ করে, যার শুরু ৪৭:৪ আয়াতের শেষ অংশে। সেখানে বলা হয়েছে, যারা আল্লাহর পথে নিহত হয়েছে, তিনি কখনো তাদের আমল বিফলে যেতে দেবেন না। তারপর ৪৭:৫: সাইয়াহদীহিম ওয়া ইউসলিহু বা-লাহুম, তিনি তাদের পথ দেখাবেন আর তাদের অবস্থা ঠিক করে দেবেন। তারপর আরবিতে চারটি শব্দ: ওয়া ইউদখিলুহুমুল জান্নাতা আররাফাহা লাহুম, আর তিনি তাদের জান্নাতে প্রবেশ করাবেন, যা তিনি তাদের চিনিয়ে দিয়েছেন। মাআরিফুল কুরআন এটিকে এ অংশে তাদের জন্য প্রতিশ্রুত তৃতীয় দান হিসেবে গোনে। এর পরেই ৪৭:৭ আয়াত সরাসরি মুমিনদের সম্বোধন করে।"
+          },
+          {
+            "en": "Notice the tenses. Yudkhiluhum, He will admit them, looks ahead; 'arrafaha, He made it known, is a past verb. Whatever the making known is, the verse places it before the entry, or at least speaks of it as already done when the entry comes. As-Sa'di builds his reading on that order: first a knowing given to them, then the entry, then a second knowing inside. The Muyassar does the same. The rest of this article is about which knowing the verb means; the commentators differ.",
+            "bn": "ক্রিয়ার কালগুলো খেয়াল করুন। ইউদখিলুহুম, তিনি প্রবেশ করাবেন, সামনের দিকে তাকায়। আররাফাহা, তিনি চিনিয়েছেন, অতীতকালের ক্রিয়া। চেনানোটা যা-ই হোক, আয়াত তাকে রাখে প্রবেশের আগে, অন্তত প্রবেশের মুহূর্তে তা হয়ে গেছে এভাবেই বলে। সা'দী তাঁর ব্যাখ্যা দাঁড় করান এই ক্রমের উপর: আগে তাদের এক ধরনের চেনা দেওয়া হলো, তারপর প্রবেশ, তারপর ভেতরে গিয়ে আরেক চেনা। মুয়াসসারও একই পথে চলে। এ লেখার বাকি অংশ এ প্রশ্ন নিয়ে যে ক্রিয়াটি কোন চেনার কথা বলছে। তাফসীরকারেরা এতে ভিন্ন মত দেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Guided Where, and When?",
+          "bn": "কোথায়, কখন পথ দেখানো?"
+        },
+        "p": [
+          {
+            "en": "47:5 already raises a question: how are those who have been killed still to be guided? Ibn Kathir, in the abridged English, answers by looking forward. He will guide them means He will guide them to Jannah, and he sets beside it 10:9, where their Lord guides the believers by their faith, with rivers flowing beneath them in the Gardens of Pleasure. Wa-yuslihu balahum, in the same work, means their situation and their affairs. On this reading, 47:6 simply names where the guidance ends.",
+            "bn": "৪৭:৫ আয়াত আগেই একটা প্রশ্ন তোলে: যারা নিহত হয়ে গেছে, তাদের আবার পথ দেখানো হবে কীভাবে? সংক্ষিপ্ত ইংরেজি ইবন কাসীর জবাব দেন সামনের দিকে তাকিয়ে। তিনি তাদের পথ দেখাবেন মানে, জান্নাতের পথ দেখাবেন। পাশে তিনি রাখেন ১০:৯ আয়াত, যেখানে রব মুমিনদের ঈমানের কারণে পথ দেখান, আর নিয়ামতের উদ্যানে তাদের নিচ দিয়ে নদী বয়ে যায়। একই গ্রন্থে ওয়া ইউসলিহু বা-লাহুম মানে তাদের অবস্থা ও কাজকর্ম। এ পাঠে ৪৭:৬ শুধু জানিয়ে দেয় পথ দেখানো শেষ হয় কোথায়।"
+          },
+          {
+            "en": "The Muyassar, explaining 47:5 and 47:6 together, looks back instead. Allah will grant them success, in the days of their life in this world, in obeying Him and doing what pleases Him, and will set right their state, their affairs and their reward in this world and the next. So the guidance is the life that led to their death in His way, and the Garden is where it ends. The two readings do not cancel each other, but they are different, and neither text sets itself beside the other.",
+            "bn": "মুয়াসসার ৪৭:৫ ও ৪৭:৬ একসঙ্গে ব্যাখ্যা করে, আর তাকায় পেছনের দিকে। দুনিয়ার জীবনের দিনগুলোতে আল্লাহ তাদের নিজের আনুগত্য আর সন্তুষ্টির কাজে তাওফীক দেবেন, আর দুনিয়া ও আখিরাতে তাদের অবস্থা, কাজকর্ম ও প্রতিদান ঠিক করে দেবেন। তাহলে পথ দেখানো মানে সেই জীবন, যা শেষ হয়েছে তাঁর পথে মৃত্যুতে, আর জান্নাত সেই পথের শেষ মাথা। দুটি পাঠ একে অপরকে বাতিল করে না, তবে দুটো আলাদা। আর কোনো গ্রন্থই অন্যটির পাঠ পাশে রেখে আলোচনা করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Made Known, or Made Fragrant",
+          "bn": "চেনানো, নাকি সুবাসিত করা"
+        },
+        "p": [
+          {
+            "en": "'Arrafa comes from the root '-r-f, and most of the commentators take it from ma'rifa, knowing: He made it known to them. But al-Baghawi relays, through 'Ata' from Ibn Abbas (RA), a different sense: 'arrafaha lahum, He made it fragrant for them, from al-'arf, a pleasant smell, as in ta'am mu'arraf, food that has been perfumed. Al-Qurtubi gives the same from Ibn Abbas, adding that He made it pleasant with every kind of delight, and that the Arabs say 'arraftu l-qidr when they season a cooking pot with salt and spices.",
+            "bn": "আররাফা এসেছে আইন-রা-ফা ধাতু থেকে। অধিকাংশ তাফসীরকার একে নেন মা'রিফা, অর্থাৎ চেনা বা জানা থেকে: তিনি তাদের তা চিনিয়ে দিয়েছেন। কিন্তু বাগাভী আতার সূত্রে ইবন আব্বাস (রাঃ) থেকে আরেক অর্থ বর্ণনা করেন: আররাফাহা লাহুম মানে তিনি তাদের জন্য জান্নাতকে সুগন্ধময় করেছেন। শব্দটা আল-আরফ থেকে, যার মানে মনোরম ঘ্রাণ। যেমন তাআম মুআররাফ, সুগন্ধি মেশানো খাবার। কুরতুবীও ইবন আব্বাস থেকে একই কথা আনেন। সঙ্গে যোগ করেন, তিনি নানা রকম আনন্দের উপকরণ দিয়ে তা মনোরম করেছেন। আরবরা হাঁড়ির খাবারে লবণ আর মসলা দিলে বলে, আররাফতুল কিদর।"
+          },
+          {
+            "en": "Al-Qurtubi supports the fragrance reading with a line of verse praising a man as scented the way an ibt is scented, and he explains the ibt as a sleeveless shift worn by women. Then, under it is said, he records a third sense: food piled in layers for its abundance, as silk is called mu'arraf when laid one sheet upon another, from 'urf, a thing in succession, like a horse's mane. He lists these beside the reading of knowing and does not choose among them. The dispute over the word stays open.",
+            "bn": "সুগন্ধের অর্থের পক্ষে কুরতুবী একটি কবিতার চরণ আনেন। তাতে এক ব্যক্তির প্রশংসায় বলা হয়েছে, তাকে সুবাসিত করা হয়েছে যেমন সুবাসিত করা হয় 'ইতব'। কুরতুবী ব্যাখ্যা করেন, ইতব হলো হাতাবিহীন এক ধরনের জামা, যা নারীরা পরে। তারপর 'বলা হয়' কথাটি দিয়ে তিনি তৃতীয় এক অর্থ উল্লেখ করেন: প্রাচুর্যের কারণে খাবার স্তরে স্তরে সাজানো। যেমন একটার উপর আরেকটা রাখা রেশমকে বলা হয় মুআররাফ। শব্দটা 'উরফ থেকে, যা একটানা সারি, ঘোড়ার কেশরের মতো। চেনার অর্থের পাশে তিনি এগুলো সাজিয়ে রাখেন, কোনোটিকে বেছে নেন না। শব্দটি নিয়ে মতভেদ খোলাই থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asking No One the Way",
+          "bn": "কাউকে পথ জিজ্ঞেস না করে"
+        },
+        "p": [
+          {
+            "en": "The reading most of the commentators give comes from Mujahid, in words at-Tabari, Ibn Kathir and al-Baghawi all carry. The people of the Garden find their way to their houses and dwellings, and to the place Allah has allotted them there, without a mistake, as though they had lived in it since they were created; they ask no one for directions. Al-Baghawi calls this the view of most commentators, and al-Qurtubi says the meaning is Mujahid's and that of most of the commentators. In this sense the knowing happens at the door, on arrival.",
+            "bn": "অধিকাংশ তাফসীরকার যে ব্যাখ্যা দেন, তা এসেছে মুজাহিদ থেকে। তাবারী, ইবন কাসীর ও বাগাভী তিনজনই তাঁর কথা আনেন। জান্নাতবাসীরা নিজেদের ঘরবাড়ি আর বাসস্থানের পথ খুঁজে পাবে, আল্লাহ সেখানে তাদের জন্য যে জায়গা ভাগ করে রেখেছেন তার পথও। কোনো ভুল হবে না, যেন সৃষ্টির দিন থেকেই তারা সেখানে বাস করছে। কাউকে পথ জিজ্ঞেস করতে হবে না। বাগাভী একে বলেন অধিকাংশ তাফসীরকারের মত। কুরতুবী বলেন, এ অর্থ মুজাহিদের, আর অধিকাংশ তাফসীরকারেরও। এ অর্থে চেনাটা ঘটে দরজায়, পৌঁছানোর মুহূর্তে।"
+          },
+          {
+            "en": "At-Tabari's own gloss is plain: He made it known and clear to them, so that a man comes to his home there on entering as he used to come to his home in this world, and it is not confusing to him. He then gives Qatada, who said only: that is, their homes in it. He gives Ibn Zayd too, who said it had reached him from several people that the people of the Garden enter it knowing their homes better than the homes they went back and forth to throughout their worldly lives; and that, he said, is this verse.",
+            "bn": "তাবারীর নিজের ব্যাখ্যা সরল। তিনি তা তাদের কাছে চেনা ও স্পষ্ট করে দিয়েছেন। ফলে প্রবেশ করে মানুষ নিজের ঘরে যায় ঠিক যেভাবে দুনিয়ায় নিজের ঘরে যেত, কোনো দ্বিধা থাকে না। তারপর তিনি আনেন কাতাদার কথা, যিনি শুধু বলেছেন: অর্থাৎ সেখানে তাদের ঘরগুলো। ইবন যায়দের কথাও আনেন। তিনি বলেন, একাধিক জনের কাছ থেকে তাঁর কাছে পৌঁছেছে: জান্নাতবাসীরা জান্নাতে ঢুকবে আর সেখানকার ঘর তারা চিনবে দুনিয়ার সেই ঘরের চেয়েও ভালো, যেখানে সারা জীবন আসা-যাওয়া করেছে। তাঁর ভাষায়, এটাই এ আয়াতের কথা।"
+          },
+          {
+            "en": "Ibn Kathir adds Muhammad ibn Ka'b: they will know their houses on entering the Garden as you know yours when you go home from the Friday prayer. Al-Qurtubi gives the same picture: on entering they are told, go off to your homes, and they know them better than the people of the Friday prayer know theirs. Al-Baghawi says the believer will find his rank, his wife and his servants more readily than his home and family in this world. Ma'arif al-Qur'an adds that without this, the Garden would feel like a strange world, and settling in would take time.",
+            "bn": "ইবন কাসীর যোগ করেন মুহাম্মাদ ইবন কা'বের কথা: জান্নাতে ঢুকে তারা নিজেদের ঘর চিনবে, যেমন জুমা শেষে বাড়ি ফেরার সময় তোমরা নিজেদের ঘর চেনো। কুরতুবীও একই ছবি আঁকেন। প্রবেশের পর তাদের বলা হবে, নিজ নিজ ঘরে চলে যাও। জুমার লোকেরা যেমন নিজের ঘর চেনে, তারা তার চেয়েও ভালো চিনবে। বাগাভী বলেন, মুমিন দুনিয়ায় নিজের ঘর আর পরিবারকে যতটা সহজে খুঁজে পায়, জান্নাতে নিজের মর্যাদার স্থান, স্ত্রী আর সেবকদের পাবে তার চেয়েও সহজে। মাআরিফুল কুরআন যোগ করে, এমন না হলে জান্নাত মনে হতো এক অচেনা জগৎ, আর সেখানে মানিয়ে নিতে সময় লাগত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Described Before It Was Seen",
+          "bn": "দেখার আগেই যার বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi sets other readings beside Mujahid's. Al-Hasan said that Allah described the Garden to them in this world, so that when they entered it they recognised it by its description. Under it is said, al-Qurtubi gives two more: that He made it so clear to them that they knew it without needing to be shown, and that a word is understood in the verse, so that the meaning is He made known its paths, its dwellings and its houses. On al-Hasan's reading, the knowing begins long before the door, in what the believer heard and believed.",
+            "bn": "মুজাহিদের ব্যাখ্যার পাশে কুরতুবী আরও কয়েকটি ব্যাখ্যা রাখেন। হাসান বলেছেন, আল্লাহ দুনিয়াতেই তাদের কাছে জান্নাতের বর্ণনা দিয়েছেন, তাই ঢুকে তারা সেই বর্ণনা দেখেই তা চিনে নিল। 'বলা হয়' কথাটি দিয়ে কুরতুবী আরও দুটি মত আনেন। একটি হলো, তিনি তা তাদের কাছে এত স্পষ্ট করেছেন যে কেউ দেখিয়ে না দিলেও তারা চিনেছে। আরেকটি হলো, আয়াতে একটি শব্দ উহ্য আছে, অর্থাৎ তিনি চিনিয়েছেন তার পথ, বাসস্থান আর ঘরগুলো। হাসানের পাঠে চেনা শুরু হয় দরজার অনেক আগে, মুমিন যা শুনেছে আর বিশ্বাস করেছে তার মধ্যেই।"
+          },
+          {
+            "en": "As-Sa'di joins the two times. He made it known first, by making them long for it, describing it to them, and telling them of the deeds that lead to it, among them being killed in His way, and by granting them success in doing what He commanded. Then, when they enter, He makes known to them their homes and the lasting bliss and untroubled life those homes hold. The Muyassar has the same two stages: He made it known and described it, enabled them to do what He commanded, martyrdom in His way among it, then made known their homes on entry.",
+            "bn": "সা'দী দুই সময়কে এক করে দেখান। প্রথমে তিনি জান্নাত চিনিয়েছেন: তার প্রতি আগ্রহ জাগিয়ে, তার বর্ণনা দিয়ে, আর সেখানে পৌঁছে দেয় এমন আমলের কথা জানিয়ে। সেসব আমলের একটি হলো তাঁর পথে নিহত হওয়া। আর তিনি যা আদেশ করেছেন তা পালনের তাওফীক দিয়েছেন। তারপর তারা প্রবেশ করলে তিনি তাদের চিনিয়ে দেন তাদের ঘর, আর সেই ঘরে থাকা চিরস্থায়ী নিয়ামত ও নির্বিঘ্ন জীবন। মুয়াসসারেও একই দুই ধাপ। তিনি তা চিনিয়েছেন ও বর্ণনা দিয়েছেন, তাঁর আদেশ পালনের তাওফীক দিয়েছেন, যার মধ্যে তাঁর পথে শাহাদাতও আছে। তারপর প্রবেশের সময় তাদের ঘর চিনিয়ে দিয়েছেন।"
+          },
+          {
+            "en": "Al-Qurtubi closes his list with three further readings, each under it is said. He guided them to obedience until they had earned the Garden. He made known to the inhabitants of heaven that it belongs to them, to show their honour. He made known to the obedient that it is theirs. So the sides stand like this: Mujahid places the knowing at arrival, al-Hasan in this world, Ibn Abbas in a fragrance, and as-Sa'di and the Muyassar join a knowing before with a knowing after. None of the texts rules the others out.",
+            "bn": "কুরতুবী তাঁর তালিকা শেষ করেন আরও তিনটি মত দিয়ে, প্রতিটিই 'বলা হয়' কথাটি দিয়ে শুরু। তিনি তাদের আনুগত্যের পথ দেখিয়েছেন, যতক্ষণ না তারা জান্নাতের যোগ্য হয়েছে। আসমানবাসীদের তিনি জানিয়েছেন যে জান্নাত তাদের, তাদের মর্যাদা প্রকাশ করতে। আনুগত্যকারীদের তিনি জানিয়েছেন যে তা তাদেরই। তাহলে মতগুলো দাঁড়ায় এভাবে। মুজাহিদ চেনাকে রাখেন পৌঁছানোর মুহূর্তে, হাসান দুনিয়ায়, ইবন আব্বাস (রাঃ) এক সুগন্ধে। আর সা'দী ও মুয়াসসার আগের এক চেনাকে পরের এক চেনার সঙ্গে জুড়ে দেন। কোনো তাফসীরই অন্যগুলোকে বাতিল করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Stopped at a Bridge First",
+          "bn": "আগে এক সেতুতে থামানো"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir says a sound hadith came on this as well, which al-Bukhari records through Qatada from Abu al-Mutawakkil an-Naji from Abu Sa'id al-Khudri (RA), and al-Qurtubi says there is in al-Bukhari what shows that Mujahid's reading is sound. Al-Bukhari records it in his Sahih in two places, 2440 and 6535; the wording of 6535 is the one nearest to al-Qurtubi's quotation. At-Tabari gives a related report through Ma'mar from Qatada, but in his chain the words are Abu Sa'id's own, with no mention of the Prophet ﷺ. It is a separate report, and it is not mixed in here.",
+            "bn": "ইবন কাসীর বলেন, এ বিষয়ে একটি সহীহ হাদীসও এসেছে, যা বুখারী বর্ণনা করেছেন কাতাদা থেকে, তিনি আবুল মুতাওয়াক্কিল নাজী থেকে, তিনি আবু সাঈদ খুদরী (রাঃ) থেকে। কুরতুবী বলেন, বুখারীতে এমন বর্ণনা আছে যা মুজাহিদের ব্যাখ্যা সঠিক হওয়ার প্রমাণ দেয়। বুখারী তাঁর সহীহ গ্রন্থে এটি এনেছেন দুই জায়গায়, ২৪৪০ ও ৬৫৩৫ নম্বরে। কুরতুবীর উদ্ধৃতির সবচেয়ে কাছের শব্দ ৬৫৩৫-এর। তাবারী কাতাদা থেকে মা'মারের সূত্রে এর কাছাকাছি একটি বর্ণনা আনেন। তবে তাঁর সনদে কথাগুলো আবু সাঈদ (রাঃ)-এর নিজের, নবী ﷺ-এর নাম সেখানে নেই। সেটি আলাদা বর্ণনা, এখানে তা মেশানো হয়নি।"
+          },
+          {
+            "en": "In the quranx English of Sahih al-Bukhari 6535: Narrated Abu Sa`id Al-Khudri: Allah's Messenger (ﷺ) said, \"The believers, after being saved from the (Hell) Fire, will be stopped at a bridge between Paradise and Hell and mutual retaliation will be established among them regarding wrongs they have committed in the world against one another. After they are cleansed and purified (through the retaliation), they will be admitted into Paradise; and by Him in Whose Hand Muhammad's soul is, everyone of them will know his dwelling in Paradise better than he knew his dwelling in this world.\"",
+            "bn": "সহীহ বুখারী ৬৫৩৫-এর কুরানএক্স ইংরেজির অনুবাদ: আবু সাঈদ খুদরী (রাঃ) বর্ণনা করেন, আল্লাহর রাসূল ﷺ বলেছেন, \"মুমিনরা জাহান্নামের আগুন থেকে রক্ষা পাওয়ার পর জান্নাত ও জাহান্নামের মাঝখানে এক সেতুর উপর তাদের থামানো হবে। দুনিয়ায় তারা একজন আরেকজনের উপর যেসব অন্যায় করেছিল, সেগুলোর পারস্পরিক বদলা তাদের মধ্যে কার্যকর করা হবে। (বদলার মাধ্যমে) তারা পরিচ্ছন্ন ও পবিত্র হয়ে গেলে তাদের জান্নাতে প্রবেশ করানো হবে। আর যাঁর হাতে মুহাম্মাদের প্রাণ, তাঁর কসম, তাদের প্রত্যেকে দুনিয়ায় নিজের বাসস্থান যতটা চিনত, জান্নাতে নিজের বাসস্থান তার চেয়েও ভালো চিনবে।\""
+          },
+          {
+            "en": "The last clause is Mujahid's reading in the Prophet's ﷺ own words. But notice the order before it. The door is not opened at once: wrongs between believers are settled first, on that bridge, and only those who have been cleansed go in. In the Arabic chain of 6535, the narrator Yazid ibn Zuray' sets beside the hadith the words wa-naza'na ma fi sudurihim min ghill, and We removed whatever rancour was in their breasts, which are found in 7:43 and 15:47. The home is known, and the heart that enters it is clean.",
+            "bn": "শেষ বাক্যটি নবী ﷺ-এর নিজের ভাষায় মুজাহিদের ব্যাখ্যাই। তবে তার আগের ক্রমটা খেয়াল করুন। দরজা সঙ্গে সঙ্গে খোলে না। আগে সেই সেতুর উপর মুমিনদের পারস্পরিক অন্যায়ের হিসাব মেটানো হয়, আর পরিচ্ছন্ন হওয়ার পরেই তারা ভেতরে যায়। ৬৫৩৫-এর আরবি সনদে বর্ণনাকারী ইয়াযীদ ইবন যুরাই' হাদীসটির পাশে রাখেন এই শব্দগুলো: ওয়া নাযা'না মা ফী সুদূরিহিম মিন গিল, আর তাদের অন্তরে যে বিদ্বেষ ছিল আমি তা দূর করে দিলাম। কথাগুলো আছে ৭:৪৩ ও ১৫:৪৭ আয়াতে। ঘর চেনা থাকে, আর যে অন্তর নিয়ে মানুষ সেখানে ঢোকে, তা থাকে পরিষ্কার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Angel Walking Ahead?",
+          "bn": "সামনে হেঁটে চলা এক ফেরেশতা?"
+        },
+        "p": [
+          {
+            "en": "One more picture needs care. Ibn Kathir relays a report from Muqatil ibn Hayyan, which Ibn Abi Hatim collected and which Muqatil opens with it reached us, on the topic of an angel who goes ahead of each person in the Garden to bring him to his dwelling. It is a later man's report of what reached him, not a narration from the Prophet ﷺ, and Ibn Kathir gives it no grading. We mention it and build nothing on it.",
+            "bn": "আরেকটি ছবি নিয়ে সাবধান থাকা দরকার। ইবন কাসীর মুকাতিল ইবন হাইয়ানের একটি বর্ণনা উল্লেখ করেন, যা ইবন আবী হাতিম সংকলন করেছেন। মুকাতিল সেটা শুরু করেন 'আমাদের কাছে পৌঁছেছে' বলে। বিষয়টি হলো, জান্নাতে এক ফেরেশতা প্রত্যেক মানুষের আগে আগে চলে তাকে তার বাসস্থানে পৌঁছে দেয়। এটি পরবর্তী এক ব্যক্তির কাছে পৌঁছানো খবর, নবী ﷺ থেকে কোনো বর্ণনা নয়। ইবন কাসীর এর কোনো মান নির্ণয়ও করেননি। আমরা শুধু এর উল্লেখ করছি, এর উপর কিছু দাঁড় করাচ্ছি না।"
+          },
+          {
+            "en": "Al-Qurtubi lists the same idea under it is said, as a knowing that comes through a guide, the angel entrusted with the servant's deeds, and then rejects it, saying the hadith of Abu Sa'id refutes it; in that hadith, each believer knows his own dwelling. Ma'arif al-Qur'an also speaks of some reports of an angel appointed to each person, and relays from Abu Hurayrah (RA) a saying it raises to the Prophet ﷺ about knowing one's home in Paradise, naming no collection and giving no grading. We could not confirm it, so its wording is left aside.",
+            "bn": "কুরতুবী একই ধারণা 'বলা হয়' দিয়ে উল্লেখ করেন: চেনাটা আসে এক পথপ্রদর্শকের মাধ্যমে, বান্দার আমলের দায়িত্বে থাকা ফেরেশতার মাধ্যমে। তারপর তিনি তা নাকচ করেন। তাঁর ভাষায়, আবু সাঈদ (রাঃ)-এর হাদীস এটিকে খণ্ডন করে। সেই হাদীসে প্রত্যেক মুমিন নিজেই নিজের বাসস্থান চেনে। মাআরিফুল কুরআনও কিছু বর্ণনার কথা বলে, যাতে প্রত্যেকের জন্য একজন ফেরেশতা নিযুক্ত থাকার উল্লেখ আছে। সেখানে আবু হুরায়রা (রাঃ) থেকে নবী ﷺ-এর নামে জান্নাতে নিজের ঘর চেনা বিষয়ে একটি কথাও আনা হয়েছে, কিন্তু কোনো হাদীসগ্রন্থের নাম বা মান দেওয়া হয়নি। আমরা তা যাচাই করতে পারিনি, তাই এর শব্দ এখানে রাখা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Knowing the Garden From Here",
+          "bn": "এখান থেকেই জান্নাত চেনা"
+        },
+        "p": [
+          {
+            "en": "The promise in these verses is made to those killed in Allah's way; as-Sa'di and the Muyassar both name being killed in His way among the deeds that lead to this Garden. The verse describes what Allah has promised them, and it licenses nothing in any present-day cause, nor does it hand anyone the right to declare who among the dead belongs to it. Its conditions were set out in 47:4, and the judgement on any person rests with Allah alone. What the reader may take is the shape of the promise, not a verdict.",
+            "bn": "এ আয়াতগুলোর প্রতিশ্রুতি আল্লাহর পথে নিহতদের জন্য। সা'দী ও মুয়াসসার দুজনই এই জান্নাতে পৌঁছে দেয় এমন আমলের মধ্যে তাঁর পথে নিহত হওয়ার কথা উল্লেখ করেন। আল্লাহ তাদের যা প্রতিশ্রুতি দিয়েছেন, আয়াত তা-ই বর্ণনা করে। আজকের কোনো লক্ষ্যের পক্ষে এ আয়াত কিছুরই অনুমতি দেয় না। মৃতদের মধ্যে কে এর অন্তর্ভুক্ত, তা ঘোষণা করার অধিকারও কাউকে দেয় না। এর শর্তগুলো এসেছে ৪৭:৪ আয়াতে, আর কোনো মানুষের ব্যাপারে ফয়সালা কেবল আল্লাহর। পাঠক এখান থেকে নিতে পারেন প্রতিশ্রুতির রূপটি, কারও ব্যাপারে রায় নয়।"
+          },
+          {
+            "en": "And the shape of it reaches every believer. On al-Hasan's reading, the Garden is recognised by a description first heard in this world; on as-Sa'di's, the first knowing is a longing for it, a description of it and the deeds that lead to it. Each of these can begin today, in reading what Allah has described and doing what He has commanded. The bridge in al-Bukhari's hadith adds one more thing to do now: wrongs between believers are settled before the door, so whatever can be put right here is better put right here.",
+            "bn": "আর সেই রূপটা প্রত্যেক মুমিনের কাছে পৌঁছায়। হাসানের পাঠে জান্নাত চেনা যায় এমন এক বর্ণনা দিয়ে, যা প্রথম শোনা হয়েছিল দুনিয়ায়। সা'দীর পাঠে প্রথম চেনা হলো তার প্রতি আগ্রহ, তার বর্ণনা, আর সেখানে নিয়ে যায় এমন আমল। এর প্রতিটিই আজ শুরু করা যায়: আল্লাহ যা বর্ণনা করেছেন তা পড়ে, আর যা আদেশ করেছেন তা পালন করে। বুখারীর হাদীসের সেতু এখনকার জন্য আরও একটা কাজ যোগ করে। মুমিনদের পারস্পরিক অন্যায় মেটানো হয় দরজার আগেই। তাই যা এখানে ঠিক করা যায়, তা এখানেই ঠিক করে নেওয়া ভালো।"
+          }
+        ]
+      }
+    ]
+  },
   "47:7": {
     "sections": [
       {

@@ -54069,6 +54069,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let His greatness humble you: praise Him with love, lower yourself before Him, and leave no corner of your heart claiming a grandeur that belongs to Him alone.",
     "lessonBn": "তাঁর মহিমা যেন আপনাকে বিনয়ী করে: ভালোবাসা নিয়ে তাঁর প্রশংসা করুন, তাঁর সামনে নিজেকে নত করুন, আর হৃদয়ের কোনো কোণে এমন বড়ত্বের দাবি রাখবেন না, যা শুধু তাঁরই।"
+  },
+  "47:6": {
+    "reflectionEn": "Think of the walk home after the Friday prayer: no map, no asking anyone, your feet know the turns. This verse promises those killed in Allah's way a Garden He has made known to them, and the commentators read that knowing in more than one way. One is a home recognised on arrival, as if lived in since the day one was created. Another is a Garden described, and its road taught, while one is still in this world. That second kind of knowing is open to me now. Do I know the Garden's description as well as I know my own street? Do I know the deeds that lead there? And is there a wrong between me and another believer that I should settle before I reach its door?",
+    "reflectionBn": "জুমার নামাজ শেষে বাড়ি ফেরার পথটার কথা ভাবুন। কোনো মানচিত্র লাগে না, কাউকে জিজ্ঞেস করতে হয় না, পা নিজেই বাঁকগুলো চিনে নেয়। এ আয়াত আল্লাহর পথে নিহতদের এমন এক জান্নাতের প্রতিশ্রুতি দেয়, যা তিনি তাদের চিনিয়ে দিয়েছেন। তাফসীরকারেরা এই চেনানোকে একাধিকভাবে বুঝেছেন। একটি হলো পৌঁছেই নিজের ঘর চিনে ফেলা, যেন জন্মের দিন থেকেই সেখানে থেকেছে। আরেকটি হলো দুনিয়াতে থাকতেই জান্নাতের বর্ণনা জানা আর তার পথ শেখা। এই দ্বিতীয় চেনাটা আমার সামনে এখনই খোলা। নিজের পাড়ার রাস্তা যেমন চিনি, জান্নাতের বর্ণনা কি তেমন চিনি? সেখানে পৌঁছে দেয় যে আমল, তা কি জানি? আর অন্য কোনো মুমিনের সঙ্গে আমার এমন কোনো অন্যায় কি ঝুলে আছে, যা তার দরজায় পৌঁছানোর আগেই মিটিয়ে ফেলা দরকার?",
+    "pointsEn": [
+      "If I had to describe the Garden from what Allah has told of it, how much could I say, and how much of that have I read for myself?",
+      "Which deed that leads toward it have I let slip this week, and what would it take to bring it back?",
+      "Is there a wrong between me and another believer that I would rather settle today than carry any further?",
+      "How often do I think about my home in the next life, compared with how often I plan improvements to the one I live in now?",
+      "When I read a promise made to those who gave their lives in Allah's way, does it humble me, or do I hand its title to whoever I choose?"
+    ],
+    "pointsBn": [
+      "আল্লাহ জান্নাতের যে বিবরণ দিয়েছেন, তা থেকে যদি আমাকে জান্নাতের বর্ণনা দিতে বলা হয়, কতটুকু বলতে পারব? আর তার কতটুকু আমি নিজে পড়ে জেনেছি?",
+      "জান্নাতের দিকে নিয়ে যায় এমন কোন আমল এ সপ্তাহে আমার হাত থেকে ফসকে গেছে? সেটা ফিরিয়ে আনতে কী লাগবে?",
+      "অন্য কোনো মুমিনের সঙ্গে আমার এমন কোনো অন্যায় কি আছে, যা আরও বয়ে না বেড়িয়ে আজই মিটিয়ে ফেলা ভালো?",
+      "পরকালের ঘরের কথা আমি কতবার ভাবি, আর এখনকার ঘরটা আরও সাজানোর পরিকল্পনা কতবার করি?",
+      "আল্লাহর পথে যারা প্রাণ দিয়েছেন তাদের প্রতিশ্রুতির কথা পড়ে আমি কি বিনীত হই, নাকি সেই উপাধি নিজের পছন্দমতো কারও গায়ে লাগিয়ে দিই?"
+    ],
+    "lessonEn": "Come to know the Garden now, through what Allah has described of it and the deeds that lead there, and settle your wrongs with others before you reach its door.",
+    "lessonBn": "আল্লাহ জান্নাতের যে বর্ণনা দিয়েছেন আর যে আমল সেখানে নিয়ে যায়, তা দিয়ে এখনই জান্নাতকে চিনে নিন, আর তার দরজায় পৌঁছানোর আগেই অন্যের সঙ্গে নিজের অন্যায়গুলো মিটিয়ে নিন।"
   }
 };
 
