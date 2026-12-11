@@ -155,6 +155,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "74:3": {
+    "sections": [
+      {
+        "h": {
+          "en": "Your Lord, Before the Verb",
+          "bn": "ক্রিয়ার আগে তোমার রব"
+        },
+        "p": [
+          {
+            "en": "Wa-rabbaka fa-kabbir: and your Lord, magnify. Two Arabic words, the command that follows rise and warn in the run that opens Surat al-Muddaththir. Around it stand the others: rise and warn in 74:2, purify your clothing in 74:4, forsake the rujz in 74:5, do not give in order to gain more in 74:6, and be patient for your Lord in 74:7. How the passage came down is told at 74:1.",
+            "bn": "ওয়া রাব্বাকা ফাকাব্বির: আর তোমার রব, তাঁর বড়ত্ব ঘোষণা করো। আরবিতে দুটি শব্দ। সূরা মুদ্দাসসিরের শুরুতে পরপর যে আদেশগুলো এসেছে, ওঠা ও সতর্ক করার ঠিক পরেরটি এই। চারপাশে বাকিগুলো: ৭৪:২-এ ওঠো ও সতর্ক করো, ৭৪:৪-এ পোশাক পবিত্র রাখো, ৭৪:৫-এ রুজয বর্জন করো, ৭৪:৬-এ বেশি পাওয়ার আশায় দান কোরো না, আর ৭৪:৭-এ তোমার রবের জন্য সবর করো। অংশটি কীভাবে নাযিল হয়েছিল, সে কথা ৭৪:১-এ বলা হয়েছে।"
+          },
+          {
+            "en": "Al-Muyassar explains 74:1 to 74:7 as one group, and its gloss reads the commands as a single charge: rise from your bed and warn people of Allah's punishment, single out your Lord alone for exaltation, tawhid and worship, purify your clothes, keep forsaking the idols, do not give a gift to seek more, and for your Lord's pleasure be patient. Ibn Kathir says of the first command that with it the Prophet ﷺ attained messengership, as he had attained prophethood with the first revelation. The very next order concerns Allah Himself.",
+            "bn": "মুয়াসসার ৭৪:১ থেকে ৭৪:৭ পর্যন্ত এক দল হিসেবে ব্যাখ্যা করে, আর তার ব্যাখ্যায় আদেশগুলো মিলে একটাই দায়িত্ব। বিছানা ছেড়ে ওঠো, মানুষকে আল্লাহর আযাব সম্পর্কে সতর্ক করো। তোমার রবকে একাই বড়ত্ব, তাওহীদ ও ইবাদতের জন্য নির্দিষ্ট করো। পোশাক পবিত্র রাখো, মূর্তি বর্জন করে যেতেই থাকো, বেশি ফেরত পাওয়ার আশায় উপহার দিয়ো না, আর রবের সন্তুষ্টির জন্য সবর করো। প্রথম আদেশ সম্পর্কে ইবন কাসীর বলেন, প্রথম ওহির মাধ্যমে নবী ﷺ যেমন নবুওয়াত পেয়েছিলেন, এ আদেশের মাধ্যমে তেমনি রিসালাত পেলেন। আর ঠিক পরের আদেশটিই আল্লাহকে নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Fa With Two Accounts",
+          "bn": "এক ফা, দুই ব্যাখ্যা"
+        },
+        "p": [
+          {
+            "en": "The small letter fa- before kabbir puzzled the grammarians, and al-Qurtubi records two of them. Az-Zajjaj says the fa- enters with the sense of the answer to a condition, just as it does in fa-andhir. His paraphrase spells it out: rise and warn, and rise and magnify your Lord. On this account the qum of 74:2 is understood again in front of this verse, so the magnifying hangs on the same rising as the warning. One standing up carries both tasks.",
+            "bn": "কাব্বিরের আগের ছোট্ট 'ফা' অক্ষরটি নিয়ে ব্যাকরণবিদেরা ভেবেছেন, আর কুরতুবী তাঁদের দুজনের মত লিখে রাখেন। যাজ্জাজ বলেন, এখানে 'ফা' এসেছে শর্তের জবাবের অর্থ নিয়ে, ঠিক যেমন ফাআনযিরে এসেছে। তাঁর ব্যাখ্যায় কথাটা দাঁড়ায় এমন: ওঠো এবং সতর্ক করো, আর ওঠো এবং তোমার রবের বড়ত্ব ঘোষণা করো। এ মতে ৭৪:২-এর 'কুম' (ওঠো) শব্দটি এ আয়াতের আগেও উহ্য ধরা হয়। ফলে বড়ত্ব ঘোষণাও সেই একই ওঠার সঙ্গে বাঁধা, যার সঙ্গে সতর্ক করা বাঁধা। একবার উঠে দাঁড়ানো, আর তাতে দুটো দায়িত্ব।"
+          },
+          {
+            "en": "Ibn Jinni reads it differently. For him it is like saying zaydan fa-drib, which means zaydan idrib, Zayd, strike him: the fa- is za'ida, an extra letter that changes nothing in the sense. On his account nothing needs to be supplied; the sentence is simply the object followed by its command. The two do not differ over what kabbir means. They differ over whether the verse leans back on the word rise. Al-Qurtubi sets both down and chooses neither.",
+            "bn": "ইবন জিন্নী অন্যভাবে পড়েন। তাঁর মতে এটা 'যাইদান ফাদরিব' বলার মতো, যার মানে 'যাইদান ইদরিব', অর্থাৎ যায়েদকে মারো। এখানে 'ফা' যায়েদা, বাড়তি একটি অক্ষর, অর্থে কোনো পরিবর্তন আনে না। এ মতে বাইরে থেকে কিছু ধরে নেওয়ার দরকার নেই। বাক্যটি কেবল কর্ম, তারপর তার আদেশ। কাব্বির মানে কী, তা নিয়ে দুজনের মধ্যে মতভেদ নেই। মতভেদ হলো, আয়াতটি পেছনের 'ওঠো' শব্দের উপর ভর দেয় কি না। কুরতুবী দুটো মতই লিখে রাখেন, কোনোটিকে বেছে নেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Exalted Above What They Said",
+          "bn": "তারা যা বলত তার ঊর্ধ্বে"
+        },
+        "p": [
+          {
+            "en": "Kabbir comes from the root k-b-r, greatness. Ibn Kathir uses one word: 'azzim, exalt; the abridged English version renders it as declaring His greatness. Al-Baghawi adds what the exalting is set against: exalt Him above what the worshippers of idols say. Al-Qurtubi begins with the noun: rabbaka is your master, your owner, the one who sets your affairs right. Then he gives the verb its content: describe Him as greater than having a consort or a child.",
+            "bn": "কাব্বির এসেছে ক-ব-র ধাতু থেকে, যার মূলে আছে বড়ত্ব। ইবন কাসীর একটি শব্দই বলেন: আযযিম, অর্থাৎ মহিমান্বিত করো। তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে আছে: তাঁর বড়ত্ব ঘোষণা করা। বাগাভী জুড়ে দেন, এই বড় করা কিসের বিপরীতে: মূর্তিপূজারীরা যা বলে, তার ঊর্ধ্বে তাঁকে মহিমান্বিত করো। কুরতুবী শুরু করেন বিশেষ্যটি দিয়ে। রাব্বাকা মানে তোমার মনিব, তোমার মালিক, যিনি তোমার সব বিষয় ঠিক করে দেন। তারপর ক্রিয়াটির বিষয়বস্তু বলেন: তাঁকে এমনভাবে বর্ণনা করো যে স্ত্রী বা সন্তান থাকার অনেক ঊর্ধ্বে তিনি।"
+          },
+          {
+            "en": "At-Tabari gives the gloss a practical shape. Allah is saying, in his paraphrase: and your Lord, Muhammad, magnify Him by worshipping Him, and by turning to Him with longing in your needs, rather than to any other of the gods and rivals. Two acts carry the exalting here. One is worship. The other is raghba, the reaching out of desire, directed at Him whenever something is needed. On this reading, exalting is not only a sentence about Allah; it is also where a person carries his needs.",
+            "bn": "তাবারী ব্যাখ্যাটিকে বাস্তব রূপ দেন। তাঁর ভাষায় আল্লাহ বলছেন: হে মুহাম্মাদ, তোমার রবকে বড় করো তাঁর ইবাদত করে, আর নিজের প্রয়োজনে আগ্রহ নিয়ে তাঁরই দিকে ফিরে, অন্য কোনো উপাস্য বা অংশীদারের দিকে নয়। এখানে বড়ত্ব প্রকাশ পায় দুটি কাজে। একটি ইবাদত। অন্যটি রাগবা, অর্থাৎ কিছু দরকার হলে আকাঙ্ক্ষা নিয়ে তাঁর দিকেই হাত বাড়ানো। এ ব্যাখ্যায় বড় করা শুধু আল্লাহ সম্পর্কে একটি বাক্য নয়। মানুষ নিজের প্রয়োজন কার কাছে নিয়ে যায়, সেটাও তার অংশ।"
+          },
+          {
+            "en": "Al-Muyassar puts the weight on exclusiveness: single out your Lord alone for exaltation, tawhid and worship. As-Sa'di is briefest of all: exalt Him by tawhid. These are one meaning with different emphases. Ibn Kathir gives the plain sense of the verb. Al-Baghawi and al-Qurtubi name what Allah is exalted above, the idolaters' claims and the ascription of a consort or a child. At-Tabari, al-Muyassar and as-Sa'di name the acts that make the exalting real: worship, need turned to Him, and tawhid.",
+            "bn": "মুয়াসসার জোর দেয় একক করার উপর: তোমার রবকে একাই বড়ত্ব, তাওহীদ ও ইবাদতের জন্য নির্দিষ্ট করো। সা'দী সবচেয়ে সংক্ষেপে বলেন: তাওহীদের মাধ্যমে তাঁকে বড় করো। অর্থ একটাই, শুধু জোর পড়েছে ভিন্ন ভিন্ন জায়গায়। ইবন কাসীর দেন ক্রিয়াটির সরল অর্থ। বাগাভী ও কুরতুবী বলেন আল্লাহ কিসের ঊর্ধ্বে: মুশরিকদের দাবি, আর স্ত্রী বা সন্তান আরোপের ঊর্ধ্বে। তাবারী, মুয়াসসার ও সা'দী বলেন কোন কাজে এই বড় করা বাস্তব হয়: ইবাদতে, প্রয়োজনে তাঁর দিকে ফেরায়, আর তাওহীদে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Aim Inside the Warning",
+          "bn": "সতর্কবাণীর ভেতরের লক্ষ্য"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di adds a second clause that ties this verse to the verse before it. Exalt Him by tawhid, he says, and make your aim in your warning the face of Allah, and that His servants should exalt Him and take up His worship. Read this way, 74:3 tells the warner what his warning is for. It is not for his own standing among people, and not for winning a quarrel. Its end is that the people he warns should come to magnify the Lord he magnifies.",
+            "bn": "সা'দী আরেকটি অংশ যোগ করেন, যা এ আয়াতকে আগের আয়াতের সঙ্গে বেঁধে দেয়। তিনি বলেন, তাওহীদের মাধ্যমে তাঁকে বড় করো, আর তোমার সতর্ক করার উদ্দেশ্য বানাও ওয়াজহুল্লাহ, আল্লাহর চেহারা। উদ্দেশ্য হোক এই যে বান্দারা তাঁকে বড় বলে জানবে আর তাঁর ইবাদতে দাঁড়াবে। এভাবে পড়লে ৭৪:৩ সতর্ককারীকে জানিয়ে দেয়, তাঁর সতর্কবাণী কিসের জন্য। মানুষের মধ্যে নিজের মর্যাদা বাড়ানোর জন্য নয়, তর্কে জেতার জন্যও নয়। লক্ষ্য হলো, যাদের তিনি সতর্ক করছেন, তারাও যেন সেই সত্তাকে বড় বলে মানে, যাঁকে তিনি নিজে বড় বলে মানেন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an reads the command as twofold: proclaim the greatness of your Lord both orally and practically. It also asks why the verse says your Lord and not another name. The attribute rabb, it says, is itself the effective cause of the injunction, since He is the Sustainer, Cherisher and Nourisher of the entire world, and He alone is worthy of kibriya', greatness. Al-Qurtubi's gloss of rabbaka as master, owner and the one who sets your affairs right points the same way: the name already carries the reason.",
+            "bn": "মাআরিফুল কুরআনের মতে আদেশটি দুই রকম: মুখে এবং কাজে, দুইভাবেই তোমার রবের বড়ত্ব ঘোষণা করো। আয়াতে অন্য কোনো নাম না এসে কেন 'তোমার রব' এল, সে প্রশ্নও তুলেছে। তার উত্তর হলো, রব গুণটি নিজেই এ আদেশের কারণ। কেননা তিনিই সারা জগতের প্রতিপালক, লালনকারী ও রিজিকদাতা, আর কিবরিয়া বা বড়ত্বের যোগ্য একমাত্র তিনিই। কুরতুবী রাব্বাকার যে অর্থ দেন, মনিব, মালিক আর যিনি সব বিষয় ঠিক করে দেন, তাও একই দিকে ইঙ্গিত করে। নামটির মধ্যেই কারণটা বলা হয়ে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four Things Denied to Rivals",
+          "bn": "প্রতিদ্বন্দ্বীদের চার অস্বীকার"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi quotes Ibn al-'Arabi at length on what the verse intends. The command, he says, means takbir, taqdis and tanzih: declaring Allah great, holy and free of every flaw, so as to cast off the rivals and idols set up besides Him. Then he lists what that casting off involves. Take no protector other than Him. Worship none but Him. See no act as coming from anyone except as His. And see no blessing except as coming from Him. The list moves from outward allegiance to the way a person reads events.",
+            "bn": "আয়াতটির উদ্দেশ্য সম্পর্কে কুরতুবী ইবনুল আরাবীর দীর্ঘ বক্তব্য উদ্ধৃত করেন। তিনি বলেন, আদেশটির অর্থ তাকবীর, তাকদীস ও তানযীহ। অর্থাৎ আল্লাহকে বড়, পবিত্র ও সব ত্রুটিমুক্ত বলে ঘোষণা করা, যাতে তাঁর পাশে দাঁড় করানো সব অংশীদার আর মূর্তি ঝেড়ে ফেলা যায়। তারপর তিনি বলেন, এই ঝেড়ে ফেলার মধ্যে কী কী আছে। তাঁকে ছাড়া কাউকে অভিভাবক বানিয়ো না। তাঁকে ছাড়া কারও ইবাদত কোরো না। কোনো কাজ অন্য কারও থেকে আসছে বলে দেখো না, তাঁরই কাজ বলে দেখো। আর কোনো নিয়ামত তাঁর ছাড়া অন্য কারও থেকে আসছে বলে দেখো না। তালিকাটি বাইরের আনুগত্য থেকে শুরু হয়ে পৌঁছে যায় ঘটনাকে দেখার দৃষ্টিভঙ্গিতে।"
+          },
+          {
+            "en": "The first two denials can be seen by anyone: whom a person takes as protector and whom he worships. The last two happen inside, in how he explains what reaches him. A gift arrives and he sees only its bearer; a harm arrives and he fears only its carrier. Ibn al-'Arabi's reading asks that both be traced back further. That is a demanding sense of a two-word verse, and he gives it as what the command intends.",
+            "bn": "প্রথম দুটি অস্বীকার বাইরে থেকে দেখা যায়: মানুষ কাকে অভিভাবক বানায় আর কার ইবাদত করে। শেষ দুটি ঘটে ভেতরে, তার কাছে যা পৌঁছায় তা সে কীভাবে ব্যাখ্যা করে, সেখানে। কোনো উপহার এলে মানুষ শুধু বাহককেই দেখে, কোনো ক্ষতি এলে শুধু যার হাত দিয়ে এল তাকেই ভয় পায়। ইবনুল আরাবীর ব্যাখ্যা চায়, দুটোকেই আরও পেছনে, আসল উৎস পর্যন্ত নিয়ে যাওয়া হোক। দুই শব্দের একটি আয়াতের জন্য এটা অনেক বড় দাবি। তবু তিনি একে আদেশটির উদ্দেশ্য হিসেবেই তুলে ধরেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Opening Takbir, or More",
+          "bn": "শুধু শুরুর তাকবীর, নাকি আরও"
+        },
+        "p": [
+          {
+            "en": "Does the verse mean the takbir that opens the prayer? Al-Qurtubi mentions, under the word hadith, a report that ties the verse's coming down to a question about how prayer is begun. He names no collection and gives no chain, and no grading for it appears in the text, so it is only mentioned here and nothing rests on it. Ibn al-'Arabi, in the passage al-Qurtubi quotes, grants that the verse by its generality covers the takbir of prayer, while holding that its intent is exaltation.",
+            "bn": "আয়াতটি কি নামাজ শুরুর তাকবীর বোঝায়? কুরতুবী 'হাদীস' শব্দ দিয়ে একটি বর্ণনার কথা বলেন, যা আয়াতের নাযিল হওয়াকে নামাজ কীভাবে শুরু করতে হয়, সেই প্রশ্নের সঙ্গে জুড়ে দেয়। তিনি কোনো হাদীসগ্রন্থের নাম বা সনদ দেননি, আর তাঁর লেখায় এর কোনো মান নির্ণয়ও নেই। তাই এখানে শুধু এর উল্লেখ করা হলো, এর উপর কিছু দাঁড় করানো হলো না। কুরতুবী যে অংশ উদ্ধৃত করেন, সেখানে ইবনুল আরাবী মেনে নেন যে ব্যাপক অর্থের কারণে আয়াতটি নামাজের তাকবীরকেও শামিল করে। তবে তাঁর মতে এর উদ্দেশ্য হলো আল্লাহর বড়ত্ব ঘোষণা।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an takes a middle course in its own words. The word takbir, it says, literally means to say Allahu akbar, and this includes the takbir of tahrimah at the beginning of the prayer and the other takbirs too; takbir is said outside the prayer as well, as in the adhan and the iqamah. Then it draws a limit: there is no indication in the Qur'an that this injunction specifically refers to uttering Allahu akbar to begin the prayer. The opening takbir is inside the command, not its whole.",
+            "bn": "মাআরিফুল কুরআন নিজের ভাষায় মাঝামাঝি একটি পথ নেয়। তার মতে তাকবীর শব্দের আক্ষরিক অর্থ আল্লাহু আকবার বলা। নামাজের শুরুর তাকবীরে তাহরীমা এর মধ্যে পড়ে, নামাজের বাকি তাকবীরগুলোও পড়ে। নামাজের বাইরেও তাকবীর বলা হয়, যেমন আযান ও ইকামতে। তারপর সে একটি সীমা টেনে দেয়: এ আদেশ বিশেষভাবে নামাজ শুরুর আল্লাহু আকবারকেই বোঝায়, কুরআনে এমন কোনো ইঙ্গিত নেই। শুরুর তাকবীর আদেশটির ভেতরে আছে, কিন্তু সেটাই পুরো আদেশ নয়।"
+          },
+          {
+            "en": "Al-Qurtubi adds his own note: he had shown at the start of Surat al-Baqara that the wording Allahu akbar is the one used in worship in the prayer, transmitted from the Prophet ﷺ. He also relays from al-Qushayri, with no chain or collection, a report naming Khadija (RA) in connection with this verse's revelation; it is ungraded there and is only mentioned here. So the sides stand: Ibn al-'Arabi, exaltation as the intent with the prayer's takbir covered; Ma'arif, every takbir included, none singled out; the unnamed report, the opening of prayer.",
+            "bn": "কুরতুবী নিজের একটি মন্তব্য যোগ করেন। সূরা বাকারার শুরুতে তিনি দেখিয়েছেন, নামাজে ইবাদত হিসেবে যে শব্দ বলা হয় তা হলো আল্লাহু আকবার, যা নবী ﷺ থেকে বর্ণিত। কুশাইরী থেকে তিনি সনদ বা গ্রন্থের নাম ছাড়া একটি বর্ণনাও আনেন, যাতে এ আয়াত নাযিলের প্রসঙ্গে খাদিজা (রাঃ)-এর নাম আছে। সেখানে এর কোনো মান নির্ণয় নেই, এখানেও শুধু উল্লেখ করা হলো। তাহলে মতগুলো দাঁড়ায় এভাবে। ইবনুল আরাবীর মতে উদ্দেশ্য বড়ত্ব ঘোষণা, নামাজের তাকবীরও তার আওতায়। মাআরিফুল কুরআনের মতে সব তাকবীর এর মধ্যে, আলাদা করে কোনোটি নয়। আর নামহীন বর্ণনাটি ইঙ্গিত করে নামাজের শুরুর দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How the Word Became a Formula",
+          "bn": "আদেশ থেকে নির্দিষ্ট বাক্য"
+        },
+        "p": [
+          {
+            "en": "Ibn al-'Arabi then traces how command became formula. By the usage of the Shari'a, he says, this word became the takbir of every act of worship, in adhan, prayer and dhikr, in the words Allahu akbar. The Prophet's ﷺ sayings that use the word without qualification were read in that light, among them: its tahrim is the takbir and its tahlil is the taslim. The Shari'a, he says, requires by its customary usage what it requires by its general wording, and this includes the moment of sacrifice.",
+            "bn": "আদেশ আর নির্দিষ্ট বাক্যটি কীভাবে এক হলো, ইবনুল আরাবী তারপর তা ব্যাখ্যা করেন। তিনি বলেন, শরীয়তের প্রচলনে এই শব্দটি সব ইবাদতের তাকবীর হয়ে গেছে, আযানে, নামাজে ও জিকিরে, আল্লাহু আকবার বাক্যে। নবী ﷺ-এর যেসব বাণীতে শব্দটি শর্তহীনভাবে এসেছে, সেগুলোকেও এ অর্থেই বোঝা হয়েছে। তার একটি: নামাজের তাহরীম হলো তাকবীর, আর তাহলীল হলো সালাম। তিনি বলেন, শরীয়ত তার ব্যাপক শব্দ দিয়ে যা দাবি করে, তার প্রচলন দিয়েও সেটাই দাবি করে। কুরবানির পশু যবেহের মুহূর্তও এর মধ্যে পড়ে।"
+          },
+          {
+            "en": "On sacrifice he gives three purposes: to make the slaughter purely Allah's, free of shirk, to announce His name in the rite, and to single out what He prescribed of shedding blood as done at His command. Al-Qurtubi names no collection for the tahrim narration. Abu Dawud records it (no. 61) from 'Ali, from the Prophet ﷺ: \"The key to prayer is purification; its beginning is takbir and its end is taslim.\" Abu Dawud's page carries no grading of his own. It is a general narration about prayer, not attached to this verse.",
+            "bn": "যবেহের ব্যাপারে তিনি তিনটি উদ্দেশ্য বলেন: যবেহকে শিরকমুক্ত করে শুধু আল্লাহর জন্য রাখা, ইবাদতের এ আমলে তাঁর নাম প্রকাশ্যে ঘোষণা করা, আর রক্ত প্রবাহিত করার যে বিধান তিনি দিয়েছেন, তা তাঁর আদেশেই করা হচ্ছে বলে আলাদা করে দেওয়া। তাহরীমের বর্ণনাটির জন্য কুরতুবী কোনো হাদীসগ্রন্থের নাম দেননি। আবু দাউদ (৬১) আলী (রাঃ) থেকে নবী ﷺ-এর এ বাণী লিপিবদ্ধ করেছেন: \"নামাজের চাবি হলো পবিত্রতা, এর শুরু তাকবীর আর এর শেষ সালাম।\" এ বর্ণনার ব্যাপারে আবু দাউদের নিজের কোনো মান নির্ণয় সেখানে নেই। এটি নামাজ সম্পর্কে একটি সাধারণ বর্ণনা, এ আয়াতের সঙ্গে যুক্ত নয়।"
+          },
+          {
+            "en": "At-Tirmidhi records the same words from 'Ali (no. 3), and gives his own verdict: \"this hadith is the soundest thing in this chapter and the best\" (our translation). He adds that its narrator 'Abdullah ibn Muhammad ibn 'Aqil is truthful, though some scholars spoke about his memory. What it shows is how the word takbir came to name the opening of every prayer; it does not show that this verse was revealed about that opening.",
+            "bn": "তিরমিযী আলী (রাঃ) থেকে একই কথা লিপিবদ্ধ করেছেন (৩), আর নিজের মতও দিয়েছেন: \"এ বিষয়ে এই হাদীসটিই সবচেয়ে বিশুদ্ধ ও সবচেয়ে উত্তম\" (আমাদের অনুবাদ)। তিনি আরও বলেন, এর বর্ণনাকারী আবদুল্লাহ ইবন মুহাম্মাদ ইবন আকীল সত্যবাদী, তবে স্মরণশক্তি নিয়ে কিছু আলেম আপত্তি তুলেছেন। এ বর্ণনা দেখায়, তাকবীর শব্দটি কীভাবে প্রতিটি নামাজের শুরুর নাম হয়ে উঠল। কিন্তু এ আয়াত যে ঠিক সেই শুরুর তাকবীর নিয়েই নাযিল হয়েছে, তা দেখায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hubal Answered at Uhud",
+          "bn": "উহুদে হুবালের জবাব"
+        },
+        "p": [
+          {
+            "en": "In the same passage al-Qurtubi relays, without naming a collection, that Abu Sufyan called out at Uhud for Hubal to be exalted, and that the Prophet ﷺ told the Muslims what to answer. Al-Bukhari records the scene from al-Bara' ibn 'Azib (no. 3039), in the collection he compiled as sound. Abu Sufyan \"started reciting cheerfully, 'O Hubal, be high!'\" The narration goes on: \"On that the Prophet (ﷺ) said (to his companions), 'Why don't you answer him back?' They said, 'O Allah's Messenger (ﷺ) What shall we say?' He said, 'Say, Allah is Higher and more Sublime.'\"",
+            "bn": "একই অংশে কুরতুবী কোনো হাদীসগ্রন্থের নাম না দিয়ে বর্ণনা করেন, উহুদের দিন আবু সুফিয়ান হুবালের উচ্চতা ঘোষণা করে চিৎকার করেছিলেন, আর নবী ﷺ মুসলমানদের বলে দিয়েছিলেন কী জবাব দিতে হবে। বুখারী এ দৃশ্যটি বারা ইবন আযিব (রাঃ) থেকে লিপিবদ্ধ করেছেন (৩০৩৯), যে সংকলনকে তিনি সহীহ বর্ণনার সংকলন হিসেবে তৈরি করেছেন। আবু সুফিয়ান উল্লাসে আবৃত্তি করতে লাগলেন: \"হে হুবাল, উঁচু হও!\" বর্ণনা চলতে থাকে: \"তখন নবী ﷺ (সাহাবীদের) বললেন, 'তোমরা কি তার জবাব দেবে না?' তাঁরা বললেন, 'হে আল্লাহর রাসূল ﷺ, আমরা কী বলব?' তিনি বললেন, 'বলো, আল্লাহই সর্বোচ্চ ও সর্বমহান।'\""
+          },
+          {
+            "en": "This narration is not attached to the verse; Ibn al-'Arabi brings it as an instance of exalting Allah over a rival who has been exalted aloud. The answer taught there was not the formula Allahu akbar but Allahu a'la wa ajall, so the exalting the verse asks for is wider than one fixed phrase. The scene is a moment in one battle, and it licenses nothing against any living person or community. The verse itself is a command about whom the Prophet ﷺ magnifies, not about whom anyone may harm.",
+            "bn": "এ বর্ণনাটি আয়াতের সঙ্গে যুক্ত নয়। প্রকাশ্যে কোনো প্রতিদ্বন্দ্বীর বড়ত্ব ঘোষণা হলে তার জবাবে আল্লাহর বড়ত্ব ঘোষণার দৃষ্টান্ত হিসেবে ইবনুল আরাবী এটি আনেন। সেখানে শেখানো জবাবটি আল্লাহু আকবার বাক্য ছিল না, ছিল 'আল্লাহু আ'লা ওয়া আজাল্ল'। তাই আয়াত যে বড়ত্ব ঘোষণা চায়, তা একটি নির্দিষ্ট বাক্যের চেয়ে বিস্তৃত। দৃশ্যটি একটি যুদ্ধের এক মুহূর্তের, আর কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না। আয়াতটি নিজেও এক আদেশ: নবী ﷺ কাকে বড় বলে ঘোষণা করবেন। কাকে কষ্ট দেওয়া যাবে, সে বিষয়ে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Greater, Said and Meant",
+          "bn": "মুখে বলা, অন্তরে মানা"
+        },
+        "p": [
+          {
+            "en": "Read together, the commentaries give the two words three layers. There is a belief: Allah is greater than any consort, child or rival, and above what the idolaters said. There is a practice: worship, need carried to Him, the takbir of the prayer, the adhan, the name spoken over a sacrifice. And there is an aim: that a warning end in people exalting Him. The passage then turns toward the sounding of the Horn in 74:8, and 74:9 calls that a difficult day.",
+            "bn": "তাফসীরগুলো একসঙ্গে পড়লে দুই শব্দের এ আয়াতে তিনটি স্তর পাওয়া যায়। একটি বিশ্বাস: আল্লাহ যেকোনো স্ত্রী, সন্তান বা প্রতিদ্বন্দ্বীর চেয়ে বড়, মুশরিকরা যা বলত তার অনেক ঊর্ধ্বে। একটি আমল: ইবাদত, প্রয়োজন তাঁর কাছে নিয়ে যাওয়া, নামাজের তাকবীর, আযান, কুরবানির উপর তাঁর নাম উচ্চারণ। আর একটি লক্ষ্য: সতর্কবাণীর শেষ ফল যেন হয় মানুষের মুখে ও অন্তরে তাঁর বড়ত্ব। এরপর অংশটি ৭৪:৮-এ শিঙ্গায় ফুঁ দেওয়ার দিকে মোড় নেয়, আর ৭৪:৯ সে দিনকে বলে কঠিন দিন।"
+          },
+          {
+            "en": "A believer says Allahu akbar many times a day. At-Tabari's gloss offers a quiet test: to whom do I first carry what I need? As-Sa'di's offers another: when I tell others about Allah, is my aim that He be exalted, or that I be? And Ibn al-'Arabi's last two denials ask how I explain the good and the harm that reach me. Each time the phrase is said, the verse asks that something in the day agree with it.",
+            "bn": "একজন মুমিন দিনে বহুবার আল্লাহু আকবার বলেন। তাবারীর ব্যাখ্যা একটি নীরব পরীক্ষা সামনে আনে: নিজের প্রয়োজন আমি প্রথমে কার কাছে নিয়ে যাই? সা'দীর ব্যাখ্যা আনে আরেকটি: অন্যদের কাছে আল্লাহর কথা বলার সময় আমার লক্ষ্য কি তাঁর বড়ত্ব, নাকি আমার নিজের? আর ইবনুল আরাবীর শেষ দুটি অস্বীকার জিজ্ঞেস করে, আমার কাছে যে ভালো আর মন্দ পৌঁছায়, তা আমি কীভাবে ব্যাখ্যা করি। বাক্যটি যতবার বলা হয়, আয়াত চায় দিনের কিছু একটা যেন তার সঙ্গে মিলে যায়।"
+          }
+        ]
+      }
+    ]
+  },
   "74:5": {
     "sections": [
       {

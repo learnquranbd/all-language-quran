@@ -56963,6 +56963,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The message reached you guarded and whole, and Allah has counted every thing; receive it as it came, pass it on as it came, and live as one counted.",
     "lessonBn": "বাণী আপনার কাছে পৌঁছেছে পাহারায় ঘেরা, অটুট অবস্থায়, আর আল্লাহ প্রতিটি জিনিস গুনে রেখেছেন। যেমন এসেছে তেমনই গ্রহণ করুন, তেমনই অন্যকে পৌঁছে দিন, আর এমনভাবে বাঁচুন যেন আপনিও গোনার মধ্যে আছেন।"
+  },
+  "74:3": {
+    "reflectionEn": "Two Arabic words, and the Lord is named before the command: and your Lord, magnify. The call that began with rising and warning turns here to the one who rises. Before he tells anyone else about Allah, Allah must be greater in his own eyes than everything that asks for a share of his fear, his hope and his needs. We say the same word many times a day, at almost every movement of the prayer. It is easy to say it with the tongue while the heart is busy making something else large: a person's opinion, a loss, a plan. The verse asks for both together. When I say that He is greater, is there anything in my day I am quietly treating as greater still?",
+    "reflectionBn": "আরবিতে দুটি শব্দ, আর আদেশের আগেই রবের নাম: আর তোমার রব, তাঁর বড়ত্ব ঘোষণা করো। যে ডাক শুরু হয়েছিল ওঠা আর সতর্ক করার আদেশ দিয়ে, এখানে তা ফিরে আসে যিনি উঠছেন তাঁর দিকে। অন্যদের কাছে আল্লাহর কথা বলার আগে তাঁর নিজের চোখেই আল্লাহকে সবকিছুর চেয়ে বড় হতে হবে। ভয়, আশা আর প্রয়োজনের ভাগ যারা চায়, তাদের সবার চেয়ে বড়। এই কথাটাই আমরা দিনে বহুবার বলি, নামাজের প্রায় প্রতিটি ওঠাবসায়। মুখে বলা সহজ। অথচ মন তখন হয়তো অন্য কিছুকে বড় করে তুলছে: কারও মতামত, কোনো ক্ষতি, কোনো পরিকল্পনা। আয়াতটি দুটোই একসঙ্গে চায়। যখন বলি তিনিই সবচেয়ে বড়, তখন আমার দিনের এমন কিছু কি আছে, যাকে আমি চুপচাপ তাঁর চেয়েও বড় করে রেখেছি?",
+    "pointsEn": [
+      "When I say Allahu akbar to begin the prayer, what is usually filling my mind at that moment?",
+      "When I need something, whom do I turn to first: Allah, or the person who seems able to give it?",
+      "When I speak to others about faith, is my aim that they think well of me, or that they think greatly of Allah?",
+      "What fear, person or plan have I let grow so large that it crowds out His greatness in my heart?",
+      "How would one ordinary day change if I meant each takbir as a decision and not only as a phrase?"
+    ],
+    "pointsBn": [
+      "নামাজ শুরু করতে যখন আল্লাহু আকবার বলি, সেই মুহূর্তে সাধারণত আমার মন কী নিয়ে ভরে থাকে?",
+      "কিছুর প্রয়োজন হলে আমি প্রথমে কার দিকে ফিরি: আল্লাহর দিকে, নাকি যে মানুষটা দিতে পারবে বলে মনে হয় তার দিকে?",
+      "অন্যদের সঙ্গে দ্বীনের কথা বলার সময় আমার লক্ষ্য কী থাকে: তারা আমাকে ভালো ভাবুক, নাকি আল্লাহকে বড় বলে জানুক?",
+      "কোন ভয়, কোন মানুষ বা কোন পরিকল্পনাকে আমি এত বড় হতে দিয়েছি যে মনের ভেতর তাঁর বড়ত্বের জায়গা সংকুচিত হয়ে গেছে?",
+      "প্রতিটি তাকবীরকে যদি শুধু একটা বাক্য না ভেবে একটা সিদ্ধান্ত হিসেবে বলতাম, তাহলে আমার একটা সাধারণ দিন কীভাবে বদলে যেত?"
+    ],
+    "lessonEn": "Make Allah greater in your heart than every rival, need and fear, and let your words, your worship and your aim in calling others say the same.",
+    "lessonBn": "প্রতিটি প্রতিদ্বন্দ্বী, প্রয়োজন আর ভয়ের চেয়ে আল্লাহকে আপনার মনে বড় করে রাখুন, আর আপনার কথা, ইবাদত ও অন্যকে ডাকার উদ্দেশ্যেও যেন সেটাই প্রকাশ পায়।"
   }
 };
 
