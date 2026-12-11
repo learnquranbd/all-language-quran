@@ -58173,6 +58173,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Pay what is due from what Allah gave you and give beyond it, and never let comfort persuade you that you no longer need your Lord.",
     "lessonBn": "আল্লাহ যা দিয়েছেন তা থেকে পাওনা আদায় করুন, তার বাইরেও দিন, আর স্বচ্ছলতা যেন কখনো আপনাকে বোঝাতে না পারে যে রবকে আর দরকার নেই।"
+  },
+  "96:2": {
+    "reflectionEn": "The first command was to read, and the very next words tell the reader what he is made of: He created man from 'alaq. The word points to a small piece of blood, named for the way it clings to whatever it touches. In four words the learner is shown his beginning before anything else. Two readings sit side by side. The mention honours man, singled out by name from all that was created; and it measures the favour, since the lowly clot became a sound, thinking human. Both are true of me at once. I was not asked whether to begin there, and nothing I hold now was mine when I did. So what do I owe the One who carried me from there to here?",
+    "reflectionBn": "প্রথম হুকুম ছিল পড়ার, আর ঠিক পরের কথাতেই পাঠককে জানিয়ে দেওয়া হলো সে কীসের তৈরি: তিনি মানুষকে সৃষ্টি করেছেন আলাক থেকে। শব্দটি বোঝায় ছোট্ট এক টুকরো রক্ত, যা যেখানে লাগে সেখানেই আটকে থাকে, সেজন্যই এমন নাম। মাত্র চারটি শব্দে, যাকে শেখানো হচ্ছে তাকে আর সবকিছুর আগে দেখানো হলো তার শুরুটা। এখানে দুটি ব্যাখ্যা পাশাপাশি আছে। এক, সব সৃষ্টির মধ্য থেকে নাম ধরে মানুষের উল্লেখ তার সম্মানের জন্য। দুই, এতে অনুগ্রহের মাপ বোঝানো হয়েছে, কারণ তুচ্ছ এক রক্তপিণ্ড থেকেই হয়েছে সুগঠিত, বুদ্ধিমান মানুষ। দুটোই আমার বেলায় একসঙ্গে সত্য। ওখান থেকে শুরু করব কি না, আমাকে কেউ জিজ্ঞেস করেনি। আর আজ যা কিছু আমার হাতে, শুরুর দিন তার কিছুই আমার ছিল না। তাহলে যিনি আমাকে সেখান থেকে এখানে নিয়ে এলেন, তাঁর কাছে আমার ঋণ কতটা?",
+    "pointsEn": [
+      "When I think about who I am, do I start where this verse starts, or with everything I have gathered since?",
+      "Which of my abilities do I treat as my own achievement, forgetting that I began as a small clinging thing?",
+      "Do I hold my honour as a human and my humble beginning together, or does one keep crowding out the other?",
+      "This verse sits between two commands to read: has knowing my origin made me more eager to learn from my Lord, or less?",
+      "If the One who created me also has the right to guide me, which of His commands have I been treating as optional?"
+    ],
+    "pointsBn": [
+      "নিজেকে নিয়ে ভাবতে বসলে আমি কি সেখান থেকে শুরু করি, যেখান থেকে এ আয়াত শুরু করেছে? নাকি পরে যা কিছু জমিয়েছি, সেগুলো দিয়ে?",
+      "আমার কোন যোগ্যতাকে আমি নিজের কৃতিত্ব ভাবি, ভুলে যাই যে আমার শুরু ছিল আটকে থাকা ছোট্ট এক জিনিস থেকে?",
+      "মানুষ হিসেবে আমার মর্যাদা আর আমার সামান্য শুরু, দুটোকে কি আমি একসঙ্গে মনে রাখি? নাকি একটা এসে অন্যটাকে সরিয়ে দেয়?",
+      "এ আয়াতের দুই পাশে পড়ার দুটি হুকুম। নিজের শুরুটা জানার পর রবের কাছ থেকে শেখার আগ্রহ আমার বেড়েছে, না কমেছে?",
+      "যিনি আমাকে সৃষ্টি করেছেন, আমাকে পথ দেখানোর হকও তাঁর। তাঁর কোন হুকুমগুলোকে আমি ইচ্ছাধীন বলে ধরে নিয়েছি?"
+    ],
+    "lessonEn": "Remember that you began as a clinging clot and were raised by your Creator into a thinking human; let that origin keep you humble and grateful, and ready to accept His guidance.",
+    "lessonBn": "মনে রাখুন, আপনার শুরু ছিল আটকে থাকা এক রক্তপিণ্ড থেকে, আর আপনার স্রষ্টাই আপনাকে বানিয়েছেন বুদ্ধিমান মানুষ। এই শুরুর কথা আপনাকে বিনয়ী ও শোকরগুজার রাখুক, আর তাঁর হিদায়াত মেনে নিতে প্রস্তুত রাখুক।"
   }
 };
 

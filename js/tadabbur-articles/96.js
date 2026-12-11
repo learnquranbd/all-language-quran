@@ -155,6 +155,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "96:2": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Verb Given Its Object",
+          "bn": "ক্রিয়া পেল তার কর্ম"
+        },
+        "p": [
+          {
+            "en": "Khalaqa al-insana min 'alaq: He created man from 'alaq. In Arabic the verse is four words, and its first word repeats the last word of the verse before it. 96:1 commanded, read in the name of your Lord who created, and stopped there, with the verb left without an object. This verse takes the verb up again and supplies what was missing: man. It is the second line of the passage that, by the report Ibn Kathir's abridgement opens with, was the first of the Qur'an to come down.",
+            "bn": "খালাকাল ইনসানা মিন আলাক: তিনি মানুষকে সৃষ্টি করেছেন আলাক থেকে। আরবিতে আয়াতটিতে চারটি শব্দ। এর প্রথম শব্দটি আগের আয়াতের শেষ শব্দেরই পুনরাবৃত্তি। ৯৬:১ আয়াতে হুকুম ছিল, পড়ুন আপনার রবের নামে, যিনি সৃষ্টি করেছেন। কথা সেখানেই থেমেছিল, ক্রিয়ার কোনো কর্ম বলা হয়নি। এ আয়াত সেই ক্রিয়াটিই আবার তুলে নিয়ে তার কর্ম জানিয়ে দেয়: মানুষ। ইবন কাসীরের সংক্ষিপ্ত তাফসীর যে বর্ণনা দিয়ে শুরু হয়, সে অনুযায়ী কুরআনের সবার আগে নাযিল হওয়া অংশ এটাই, আর এ আয়াত তার দ্বিতীয় লাইন।"
+          },
+          {
+            "en": "The commentators describe the link in almost the same words. At-Tabari opens with thumma bayyana alladhi khalaq: then He made clear the words who created, and said, created man from 'alaq. Al-Baghawi writes thumma fassarahu, then He explained it. On both readings the verse is an explanation of how 96:1 ended, not a fresh topic. Ibn Kathir's Arabic commentary gives the verse a single line: at-tanbih 'ala khalq al-insan min 'alaqa, drawing attention to man's creation from an 'alaqa.",
+            "bn": "এই যোগসূত্রের কথা তাফসীরকারেরা প্রায় একই ভাষায় বলেন। তাবারী শুরু করেন সুম্মা বাইয়ানাল্লাযী খালাক বলে। অর্থাৎ 'যিনি সৃষ্টি করেছেন' কথাটা আল্লাহ এবার খুলে বললেন: মানুষকে সৃষ্টি করেছেন আলাক থেকে। বাগাভী লেখেন সুম্মা ফাসসারাহু, তারপর তিনি এর ব্যাখ্যা দিলেন। দুজনের মতেই আয়াতটি নতুন কোনো প্রসঙ্গ নয়, ৯৬:১ যেখানে থেমেছিল তারই ব্যাখ্যা। ইবন কাসীরের আরবি তাফসীর এ আয়াতকে দেয় মাত্র এক লাইন: আত-তানবীহু আলা খালকিল ইনসানি মিন আলাকা, মানুষ যে আলাকা থেকে সৃষ্ট, সেদিকে দৃষ্টি আকর্ষণ।"
+          },
+          {
+            "en": "This article stays with those four words. Around them sit 96:1 before and 96:3, 96:4 and 96:5 after: a second command to read, the Lord described as the Most Generous, the teaching by the pen and the teaching of what man did not know. The cave and the pen have their own articles, at 96:1 and 96:4. None of the commentaries fetched for this verse attaches a hadith to it, and none names an occasion of revelation for it beyond the passage's place at the start.",
+            "bn": "এ লেখা ওই চারটি শব্দের ভেতরেই থাকবে। আগে ৯৬:১, আর পরে ৯৬:৩, ৯৬:৪ ও ৯৬:৫ এর প্রেক্ষাপট। সেখানে আছে পড়ার দ্বিতীয় হুকুম, সবচেয়ে মহানুভব রবের কথা, কলম দিয়ে শেখানো আর মানুষ যা জানত না তা শেখানো। হেরা গুহার ঘটনা আর কলমের আলোচনা আলাদা লেখায় আছে, ৯৬:১ ও ৯৬:৪ আয়াতে। এ আয়াতের জন্য যে তাফসীরগুলো সংগ্রহ করা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি। পুরো অংশটি যে ওহির একেবারে শুরুতে এসেছে, এর বাইরে আলাদা কোনো শানে নুযূলের কথাও কেউ বলেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Blood That Has Stopped Flowing",
+          "bn": "যে রক্ত আর বয়ে যায় না"
+        },
+        "p": [
+          {
+            "en": "At-Tabari glosses 'alaq in two words: min ad-dam, from blood. Al-Qurtubi gives the same gloss and then narrows it. The 'alaqa, he says, is ad-dam al-jamid, blood that has set; once blood runs, it is called masfuh, poured out. So the word does not name blood in general but blood that has stopped flowing. The Muyassar, already quoted in the 96:1 article, calls it a piece of thick red blood, and Ma'arif al-Qur'an renders it congealed blood.",
+            "bn": "তাবারী আলাকের অর্থ দেন দুই শব্দে: মিনাদ দাম, রক্ত থেকে। কুরতুবীও একই অর্থ দেন, তারপর তা আরও সরু করে আনেন। তাঁর ভাষায় আলাকা হলো আদ-দামুল জামিদ, জমে যাওয়া রক্ত। রক্ত যখন বয়ে যায়, তখন তার নাম মাসফূহ, প্রবাহিত রক্ত। অর্থাৎ শব্দটি যেকোনো রক্ত বোঝায় না, বোঝায় সেই রক্ত যার প্রবাহ থেমে গেছে। ৯৬:১ আয়াতের লেখায় মুয়াসসারের কথা আগেই এসেছে: গাঢ় লাল রক্তের এক টুকরো। মাআরিফুল কুরআন এর অনুবাদ করে জমাট রক্ত।"
+          },
+          {
+            "en": "Al-Qurtubi then explains the name. The 'alaqa is qit'a min dam ratb, a piece of moist blood, called so because, being moist, it clings, ta'laqu, to whatever it passes over. Once it dries, he adds, it is no longer an 'alaqa. The name therefore carries both a state and a property: still wet, and sticking to what it touches. His definition is a matter of the word's meaning, and he builds no further description on it.",
+            "bn": "এরপর কুরতুবী নামটির ব্যাখ্যা দেন। আলাকা হলো কিত'আতুন মিন দামিন রাতব, ভেজা রক্তের এক টুকরো। ভেজা বলে যার উপর দিয়ে যায় তাতেই সে লেগে থাকে, আরবিতে তা'লাকু। এজন্যই এমন নাম। তিনি এ-ও বলেন, শুকিয়ে গেলে সেটি আর আলাকা থাকে না। তাহলে নামটির মধ্যে একসঙ্গে দুটি কথা আছে: জিনিসটি এখনো ভেজা, আর যা ছোঁয় তাতে আটকে যায়। কুরতুবীর এ সংজ্ঞা শব্দের অর্থ নিয়ে। এর উপর তিনি আর কোনো বিবরণ দাঁড় করাননি।"
+          },
+          {
+            "en": "For the usage he quotes a line of poetry: tarakna-hu yakhirru 'ala yadayhi, yamujju 'alayhima 'alaq al-watini. We left him falling forward on his hands, spitting upon them the 'alaq of al-watin (our translation). The line is his evidence that the Arabs spoke of blood as 'alaq. He does not gloss al-watin, and this article leaves it as he does. What matters for the verse is the plain sense he establishes: 'alaq is blood, set and clinging.",
+            "bn": "শব্দটির ব্যবহার দেখাতে তিনি একটি কবিতার লাইন উদ্ধৃত করেন: তারাকনাহু ইয়াখিররু আলা ইয়াদাইহি, ইয়ামুজ্জু আলাইহিমা আলাকাল ওয়াতীনি। আমরা তাকে রেখে এলাম, সে দুই হাতের উপর উপুড় হয়ে পড়ছে, আর হাত দুটোর উপর থুথুর মতো ফেলছে আল-ওয়াতীনের আলাক (আমাদের অনুবাদ)। আরবরা যে রক্তকে আলাক বলত, এ লাইন তারই প্রমাণ হিসেবে তিনি এনেছেন। আল-ওয়াতীন শব্দের ব্যাখ্যা তিনি দেননি, এ লেখাও তাই দিচ্ছে না। আয়াতের জন্য দরকারি কথা তিনি সোজাসুজি প্রতিষ্ঠা করেছেন: আলাক মানে রক্ত, জমাট আর আটকে থাকা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Plural Clots, Singular Man",
+          "bn": "মানুষ এক বচনে, আলাক বহুবচনে"
+        },
+        "p": [
+          {
+            "en": "A small question of grammar sits inside the verse. Al-insan, man, is singular in form, yet 'alaq is a plural. At-Tabari says the word meant is 'alaqa, a single clot, but the verse goes to the plural, as one says shajara and shajar, a tree and trees, or qasaba and qasab, a reed and reeds; in the same way 'alaqa and 'alaq. Al-Baghawi, al-Qurtubi and Ma'arif al-Qur'an each say the same in a phrase: 'alaq is the plural of 'alaqa.",
+            "bn": "আয়াতের ভেতরে ব্যাকরণের একটা ছোট প্রশ্ন আছে। আল-ইনসান, অর্থাৎ মানুষ, শব্দটি দেখতে একবচন, অথচ আলাক বহুবচন। তাবারী বলেন, উদ্দেশ্য আলাকা, মানে এক টুকরো জমাট রক্ত। তবে আয়াত বহুবচনের দিকে গেছে, যেমন বলা হয় শাজারা ও শাজার, একটি গাছ আর অনেক গাছ, কিংবা কাসাবা ও কাসাব, একটি নল আর অনেক নল। আলাকা ও আলাকও ঠিক তেমন। বাগাভী, কুরতুবী আর মাআরিফুল কুরআন, প্রত্যেকেই সংক্ষেপে একই কথা বলেন: আলাক হলো আলাকার বহুবচন।"
+          },
+          {
+            "en": "Why the plural beside a singular? At-Tabari answers that al-insan, though one word in form, carries the meaning of a plural, and so 'alaq follows the meaning. Al-Qurtubi gives the same reason in his own terms: by al-insan He meant the collective, and kulluhum khuliqu min 'alaq ba'd an-nutfa, all of them were created from 'alaq after the nutfa, the drop. On both readings the singular noun stands for the human kind, and the plural reminds the reader that every member of it passed this way.",
+            "bn": "একবচনের পাশে বহুবচন কেন? তাবারীর জবাব: আল-ইনসান শব্দে এক হলেও অর্থে বহু, তাই আলাক অর্থের অনুসরণ করেছে। কুরতুবী নিজের ভাষায় একই কারণ বলেন। আল-ইনসান বলে আল্লাহ বুঝিয়েছেন সমষ্টিকে, আর কুল্লুহুম খুলিকূ মিন আলাকিন বা'দান নুতফা: তাদের সবাইকে সৃষ্টি করা হয়েছে আলাক থেকে, নুতফা অর্থাৎ বীর্যবিন্দুর পরে। দুই ব্যাখ্যাতেই একবচন শব্দটি গোটা মানবজাতির প্রতিনিধি। আর বহুবচন পাঠককে মনে করিয়ে দেয়, এ জাতির প্রত্যেকেই এই পথ পেরিয়ে এসেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Child of Adam",
+          "bn": "আদমের প্রত্যেক সন্তান"
+        },
+        "p": [
+          {
+            "en": "Who, then, is the man of this verse? Al-Qurtubi and al-Baghawi give the same two words: ya'ni ibn Adam, meaning the son of Adam. The Muyassar widens it to kull insan, every human being, whom the Lord who alone creates has created from a piece of thick blood. The readings fit together. The verse speaks of Adam's descendants, and of each of them in turn, the reader included. Nothing in the fetched commentaries narrows it to one person or one people.",
+            "bn": "তাহলে এ আয়াতের মানুষটি কে? কুরতুবী ও বাগাভী একই দুই শব্দে উত্তর দেন: ইয়া'নী ইবনা আদম, অর্থাৎ আদমের সন্তান। মুয়াসসার পরিধিটা বাড়িয়ে বলে কুল্লু ইনসান, প্রত্যেক মানুষ। সৃষ্টিতে যিনি একক, সেই রব তাদের প্রত্যেককে গাঢ় রক্তের এক টুকরো থেকে সৃষ্টি করেছেন। ব্যাখ্যাগুলো একে অন্যের সঙ্গে মিলে যায়। আয়াত কথা বলছে আদমের বংশধরদের নিয়ে, আর তাদের প্রত্যেকের কথা আলাদা করে, পাঠকও তার বাইরে নন। সংগৃহীত কোনো তাফসীরই একে একজন মানুষ বা একটি গোষ্ঠীর মধ্যে সীমিত করেনি।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an draws a distinction that helps place the verse. Man's primordial creation, it says, is from the four major elements: earth, water, fire and air. His procreation is from an insignificant and humble state, the sperm, which then transforms into congealed blood. The 'alaq of this verse belongs to the second of the two, the one every child of Adam shares. Al-Qurtubi's phrase after the nutfa sets the same order, the drop first and the clot after it.",
+            "bn": "মাআরিফুল কুরআন একটি পার্থক্য দেখায়, যা থেকে আয়াতটির অবস্থান বোঝা সহজ হয়। মাআরিফ বলে, মানুষের আদি সৃষ্টি চারটি মৌলিক উপাদান থেকে: মাটি, পানি, আগুন ও বাতাস। আর বংশধারায় তার জন্ম অতি তুচ্ছ, নগণ্য এক অবস্থা থেকে, অর্থাৎ শুক্রবিন্দু, যা পরে জমাট রক্তে রূপ নেয়। দুইয়ের মধ্যে এ আয়াতের আলাক দ্বিতীয় ধারার অংশ, যা আদমের প্রত্যেক সন্তানের বেলায় এক। কুরতুবীর 'নুতফার পরে' কথাটিও একই ক্রম দেখায়: আগে বিন্দু, তারপর জমাট রক্ত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Naming the Middle Stage",
+          "bn": "মাঝের ধাপের নাম"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an then sets the word within a sequence. The creation of man, it says, has passed and passes through various phases. The sperm transforms into congealed blood, which it calls the primary state of the embryo, coming after conception. Then it takes the shape of a lump of flesh, and then the skeletal structure is created. That is the whole of the description it gives, and this article adds nothing to it. The fetched commentaries cite no parallel verse here.",
+            "bn": "এরপর মাআরিফুল কুরআন শব্দটিকে একটি ধারাবাহিকতার মধ্যে বসায়। তার ভাষায়, মানুষের সৃষ্টি নানা ধাপ পেরিয়ে এসেছে, এখনো পেরোয়। শুক্রবিন্দু রূপ নেয় জমাট রক্তে। মাআরিফ একে বলে গর্ভধারণের পরে ভ্রূণের প্রাথমিক অবস্থা। তারপর তা মাংসপিণ্ডের আকার নেয়, তারপর তৈরি হয় হাড়ের কাঠামো। মাআরিফ এর বেশি বিবরণ দেয়নি, এ লেখাও তার সঙ্গে কিছু যোগ করছে না। সংগৃহীত তাফসীরগুলো এখানে অন্য কোনো আয়াতের উদ্ধৃতিও দেয়নি।"
+          },
+          {
+            "en": "The point Ma'arif draws from the sequence concerns the choice of word. 'Alaqa, it says, is the middle phase in the whole process of creation, and its specific mention covers the initial stage and the final stage. On this reading the verse names one point on the way and lets it stand for all of it: the humble drop behind it and the finished human ahead of it. Al-Qurtubi's ba'd an-nutfa, after the drop, likewise gives the 'alaqa a place second in line.",
+            "bn": "এ ধারাবাহিকতা থেকে মাআরিফ যে কথাটি বের করে, তা শব্দ বাছাই নিয়ে। তার মতে, সৃষ্টির গোটা ধারায় আলাকা হলো মাঝের ধাপ। তাই বিশেষ করে এর উল্লেখ শুরুর ধাপ আর শেষের ধাপ দুটোকেই ধরে রাখে। এ পাঠ অনুযায়ী আয়াত পথের একটি জায়গার নাম নিয়ে গোটা পথটাকেই বুঝিয়ে দেয়। পেছনে থাকে নগণ্য বিন্দু, সামনে থাকে পূর্ণ মানুষ। কুরতুবীর 'বা'দান নুতফা', অর্থাৎ বিন্দুর পরে, কথাটিও আলাকাকে দ্বিতীয় স্থানে রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Honoured, or Shown the Distance",
+          "bn": "সম্মান, নাকি দূরত্বের হিসাব"
+        },
+        "p": [
+          {
+            "en": "96:1 spoke of the One who created, without limit. Why does this verse then single out man? Al-Qurtubi's first answer is his own: wa khassa al-insana bidh-dhikr tashrifan lahu, He singled out man by name to honour him. Of everything created, one creature is named in the first lines of revelation, and the naming is itself a distinction. On this view the verse looks at man from above, as the one chosen to be mentioned.",
+            "bn": "৯৬:১ আয়াতে কথা ছিল সেই সত্তার, যিনি সৃষ্টি করেছেন, কোনো সীমা ছাড়াই। তাহলে এ আয়াত আলাদা করে মানুষের কথা বলল কেন? কুরতুবীর প্রথম উত্তরটি তাঁর নিজের: ওয়া খাসসাল ইনসানা বিয যিকরি তাশরীফান লাহু, মানুষকে আল্লাহ নাম ধরে উল্লেখ করেছেন তাকে সম্মান দিতে। এত সৃষ্টির মধ্যে ওহির প্রথম কয়েকটি লাইনে নাম এসেছে কেবল একটির, আর এই উল্লেখটাই এক মর্যাদা। এ দৃষ্টিতে আয়াত মানুষকে দেখে উঁচু জায়গা থেকে, যাকে উল্লেখের জন্য বেছে নেওয়া হয়েছে।"
+          },
+          {
+            "en": "He then records a second answer, introduced with qila, it was said: arada an yubayyina qadra ni'matihi 'alayhi, He meant to show the measure of His favour upon him, by creating him from an 'alaqa mahina, a lowly clot, until he became basharan sawiyyan, a well-formed human, 'aqilan mumayyizan, reasoning and discerning. Here the stress falls on the distance travelled. The lower the starting point, the larger the gift that carried him from it, and the clot is named so that the gift can be measured.",
+            "bn": "এরপর তিনি আরেকটি উত্তর উল্লেখ করেন, শুরু করেন কীলা, অর্থাৎ 'বলা হয়েছে' দিয়ে: আরাদা আন ইউবাইয়িনা কাদরা নি'মাতিহী আলাইহি। আল্লাহ তার উপর নিজের অনুগ্রহের মাপ দেখাতে চেয়েছেন। তাকে সৃষ্টি করেছেন আলাকাতিন মাহীনা থেকে, তুচ্ছ এক রক্তপিণ্ড থেকে। শেষে সে হয়েছে বাশারান সাওয়িয়্যান, সুগঠিত মানুষ, আর আকিলান মুমাইয়িযান, বুদ্ধিমান ও ভালো-মন্দ চিনতে সক্ষম। এখানে জোর পড়েছে পেরিয়ে আসা দূরত্বে। শুরুটা যত নিচে, সেখান থেকে তুলে আনার দান তত বড়। দানটা মাপা যায় বলেই রক্তপিণ্ডের নাম নেওয়া হয়েছে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an approaches the same question from the scale of the cosmos. The previous verse, it says, referred to the creation of the macrocosm, the universe in general, and this verse to the microcosm, man, whom it calls the best, noblest or most honourable creation. Looked at carefully, it adds, man is the epitome of the large universe, a small-scale representation of it. Al-Qurtubi states the first in his own voice, records the second as something said and does not argue between them. Ma'arif's answer sits nearer the first.",
+            "bn": "মাআরিফুল কুরআন একই প্রশ্নের কাছে যায় মহাবিশ্বের মাপ থেকে। তার ভাষায়, আগের আয়াতে বলা হয়েছে বৃহৎ জগতের সৃষ্টির কথা, অর্থাৎ সাধারণভাবে গোটা মহাবিশ্বের। আর এ আয়াতে ক্ষুদ্র জগতের কথা, মানুষের, যাকে মাআরিফ বলে সেরা, সবচেয়ে মহৎ ও সবচেয়ে সম্মানিত সৃষ্টি। মাআরিফ আরও বলে, ভালো করে দেখলে মানুষ বৃহৎ জগতেরই সারসংক্ষেপ, তার এক ছোট আকারের প্রতিরূপ। কুরতুবী প্রথম উত্তরটি দেন নিজের ভাষায়, দ্বিতীয়টি আনেন অন্যের কথা হিসেবে, আর দুটির মধ্যে কোনো তর্কে যান না। মাআরিফের উত্তরটি প্রথমটির কাছাকাছি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Creator Also Directs",
+          "bn": "যিনি সৃষ্টি করেন, তিনিই পরিচালনা করেন"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di reads the verse as an argument. Allah mentioned the beginning of man's creation, min 'alaq, and fa-lladhi khalaqa al-insana wa'tana bi-tadbirihi, the One who created man and took care to direct his affairs, la budda an yudabbirahu bil-amri wan-nahy: must direct him by command and prohibition as well. That direction comes, he says, by sending the Messenger to people and sending down the Books upon them. The creation that made man obliges the guidance that shapes him.",
+            "bn": "সা'দী আয়াতটিকে পড়েন একটি যুক্তি হিসেবে। আল্লাহ মানুষের সৃষ্টির শুরুর কথা বলেছেন, মিন আলাক। তারপর সা'দী বলেন: ফাল্লাযী খালাকাল ইনসানা ওয়া'তানা বিতাদবীরিহী, যিনি মানুষকে সৃষ্টি করেছেন এবং যত্ন নিয়ে তার সব ব্যাপার সামলেছেন, লা বুদ্দা আন ইউদাব্বিরাহু বিল আমরি ওয়ান নাহি, তিনি আদেশ-নিষেধ দিয়েও তাকে পরিচালনা করবেন, এ ছাড়া উপায় নেই। সা'দীর ভাষায়, সে পরিচালনা আসে মানুষের কাছে রাসূল পাঠিয়ে আর তাদের উপর কিতাব নাযিল করে। যে সৃষ্টি মানুষকে বানিয়েছে, তা-ই দাবি করে সেই হিদায়াত, যা তাকে গড়ে তোলে।"
+          },
+          {
+            "en": "That, as-Sa'di concludes, is why the creation of man is mentioned after the command to read. The order of the surah becomes the order of the argument: read, because the One in whose name you read is the One who made you, and what you read is His direction of what He made. Ma'arif al-Qur'an gives a second reason for naming man that reaches the same place by another road. The purpose of prophethood and revelation, it says, is the implementation of divine law, and that is mankind's essential peculiarity.",
+            "bn": "সা'দীর উপসংহার: এ কারণেই পড়ার হুকুমের পরে মানুষের সৃষ্টির কথা এসেছে। সূরার ক্রমটাই হয়ে যায় যুক্তির ক্রম। পড়ুন, কেননা যাঁর নামে পড়ছেন, তিনিই আপনাকে বানিয়েছেন। আর যা পড়ছেন, তা নিজের সৃষ্টিকে দেওয়া তাঁরই দিকনির্দেশনা। মানুষের নাম আলাদা করে নেওয়ার আরেকটি কারণ দেয় মাআরিফুল কুরআন, যা ভিন্ন পথ ধরে একই জায়গায় পৌঁছায়। তার মতে, নবুওয়াত আর ওহির উদ্দেশ্য আল্লাহর বিধান কার্যকর করা ও সে অনুযায়ী আমল করা, আর এটাই মানবজাতির মূল বৈশিষ্ট্য।"
+          },
+          {
+            "en": "So the man named in this verse is, on these two readings, the person to whom the command is addressed. The surah goes on to show what happens when he forgets it. At 96:6 and 96:7 it says man oversteps when he sees himself as needing no one, and the 96:7 article sets the clot against that self-sufficiency. Then 96:8 answers: to your Lord is the return. The beginning named here and the return named there frame everything in between.",
+            "bn": "তাহলে এ দুই পাঠ অনুযায়ী, এ আয়াতে যে মানুষের নাম এসেছে, হুকুম তাকেই উদ্দেশ করে। সে যখন তা ভুলে যায় তখন কী ঘটে, সূরা সামনে গিয়ে তা দেখায়। ৯৬:৬ ও ৯৬:৭ আয়াতে বলা হয়েছে, মানুষ যখন নিজেকে কারও মুখাপেক্ষী নয় বলে মনে করে, তখন সীমা ছাড়িয়ে যায়। ৯৬:৭ আয়াতের লেখায় জমাট রক্তের কথাটি ওই অমুখাপেক্ষিতার বিপরীতে রাখা হয়েছে। তারপর ৯৬:৮ জবাব দেয়: আপনার রবের দিকেই ফিরে যাওয়া। এখানে বলা শুরু আর সেখানে বলা ফেরা, মাঝখানের সবকিছুকে দুই দিক থেকে ঘিরে রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Keeping the Clot in View",
+          "bn": "শুরুর রক্তপিণ্ড চোখের সামনে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi's two answers need not compete in the reader's own life. The first says the mention honours me; the second says it measures how far I have been carried. Held together, they give a steady picture. Being singled out does not erase the lowliness of the beginning, and the lowliness of the beginning does not cancel the honour. The danger the surah goes on to name at 96:7 grows when only the first half is remembered.",
+            "bn": "কুরতুবীর দুটি উত্তর পাঠকের নিজের জীবনে একে অন্যের প্রতিদ্বন্দ্বী হওয়ার দরকার নেই। প্রথমটি বলে, এই উল্লেখ আমাকে সম্মান দেয়। দ্বিতীয়টি বলে, আমাকে কত দূর বয়ে আনা হয়েছে, এতে তারই মাপ। দুটো একসঙ্গে ধরলে ছবিটা স্থির থাকে। আলাদা করে নাম পাওয়া শুরুর সামান্যতাকে মুছে দেয় না। আবার শুরুর সামান্যতাও সম্মানকে বাতিল করে না। শুধু প্রথম অর্ধেকটা মনে থাকলেই সেই বিপদ বাড়ে, যার কথা সূরা সামনে ৯৬:৭ আয়াতে বলেছে।"
+          },
+          {
+            "en": "As-Sa'di's argument turns the verse into a question about obedience. If He who formed me from a clinging thing has the right to direct me, then His command is not an intrusion into a life I made for myself. It is the next step in a care that began before I could ask for it. Reading His Book, on this view, continues the creation the verse describes: first the making, then the guidance that the Maker sends.",
+            "bn": "সা'দীর যুক্তি আয়াতটিকে আনুগত্যের প্রশ্নে পরিণত করে। আটকে থাকা এক জিনিস থেকে যিনি আমাকে গড়েছেন, তাঁর যদি আমাকে পরিচালনার হক থাকে, তবে তাঁর হুকুম আমার নিজের বানানো জীবনে কোনো অনধিকার প্রবেশ নয়। বরং তা সেই যত্নেরই পরের ধাপ, যা শুরু হয়েছিল আমি চাওয়ার আগেই। এ দৃষ্টিতে তাঁর কিতাব পড়া আয়াতে বলা সৃষ্টিরই ধারাবাহিকতা: আগে গড়া, তারপর স্রষ্টার পাঠানো হিদায়াত।"
+          },
+          {
+            "en": "And the verse sits inside a command to read. Ma'arif al-Qur'an says the mention of the 'alaqa covers the first stage and the last; the reader stands somewhere past both, reasoning and discerning, in al-Qurtubi's words, able to take up a book. Whatever learning one gains after this, the surah has already said where the learner began. Beginning each reading in the name of the Lord who created, as 96:1 commands, is a way of keeping that beginning in view.",
+            "bn": "আর আয়াতটি বসে আছে পড়ার হুকুমের ভেতরে। মাআরিফুল কুরআন বলে, আলাকার উল্লেখ প্রথম আর শেষ দুই ধাপকেই ধরে রাখে। পাঠক আজ দুটোকেই পেরিয়ে এসেছেন। কুরতুবীর ভাষায় তিনি বুদ্ধিমান, ভালো-মন্দ চিনতে সক্ষম, বই হাতে নিতে পারেন। এরপর যত জ্ঞানই অর্জিত হোক, শিক্ষার্থী কোথা থেকে শুরু করেছিল, সূরা তা আগেই বলে দিয়েছে। ৯৬:১ আয়াতের হুকুম মেনে প্রতিটি পড়া সেই রবের নামে শুরু করা, যিনি সৃষ্টি করেছেন, সেই শুরুটাকে চোখের সামনে রাখারই একটি উপায়।"
+          }
+        ]
+      }
+    ]
+  },
   "96:4": {
     "sections": [
       {
