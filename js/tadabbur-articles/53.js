@@ -607,6 +607,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "53:12": {
+    "sections": [
+      {
+        "h": {
+          "en": "Four Words Turned on the Hearers",
+          "bn": "শ্রোতাদের দিকে ঘোরানো প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "A-fa-tumarunahu 'ala ma yara: will you then dispute with him over what he sees? In Arabic it is four words. The first carries several pieces at once: the hamza of the question, the fa that ties it to what came before, a verb in the second person plural, and the pronoun hu, him, at its end. Then come 'ala, over; ma, what; and yara, he sees. The question does not ask for information. It is put to people who had already made up their minds.",
+            "bn": "আফাতুমারূনাহু আলা মা ইয়ারা: সে যা দেখে, তা নিয়ে কি তোমরা তার সঙ্গে বিতর্ক করবে? আরবিতে মাত্র চারটি শব্দ। প্রথম শব্দেই কয়েকটি অংশ একসঙ্গে জোড়া। শুরুতে প্রশ্নের হামযা, তারপর ফা, যা আগের কথার সঙ্গে একে বেঁধে দেয়। এরপর 'তোমরা'-কে সম্বোধন করা ক্রিয়া, আর শেষে হু, অর্থাৎ তাকে। তারপর আলা, বিষয়ে; মা, যা; আর ইয়ারা, সে দেখে। প্রশ্নটা কোনো তথ্য জানতে চায় না। প্রশ্ন করা হচ্ছে এমন লোকদের, যারা আগেই মন স্থির করে বসে আছে।"
+          },
+          {
+            "en": "The fa points back. 53:11 has just said that the heart did not lie about what it saw, and now the speech turns from describing the Prophet ﷺ to addressing those who opposed him. At-Tabari names them in his paraphrase: do you argue, O mushrikun, with Muhammad over what he sees of what Allah showed him of His signs? The Muyassar opens its paraphrase with a second verb beside the first: do you belie Muhammad ﷺ, and argue with him over what he sees and witnesses of his Lord's signs?",
+            "bn": "ফা শব্দটি পেছনের দিকে ইশারা করে। ঠিক আগে ৫৩:১১ বলেছে, অন্তর যা দেখেছে তা নিয়ে মিথ্যা বলেনি। এবার কথা নবী ﷺ-এর বর্ণনা ছেড়ে তাঁর বিরোধীদের সরাসরি সম্বোধন করে। তাবারী নিজের ব্যাখ্যায় তাদের নাম বলে দেন: হে মুশরিকরা, আল্লাহ মুহাম্মাদকে তাঁর যেসব নিদর্শন দেখিয়েছেন, তার যা তিনি দেখেন, সে বিষয়ে কি তোমরা তাঁর সঙ্গে বিতর্ক করবে? মুয়াসসার প্রথম ক্রিয়ার পাশে আরেকটি ক্রিয়া জুড়ে শুরু করে: তোমরা কি মুহাম্মাদ ﷺ-কে মিথ্যাবাদী বলবে, আর তাঁর রবের যেসব নিদর্শন তিনি দেখেন ও প্রত্যক্ষ করেন, তা নিয়ে তাঁর সঙ্গে বিতর্ক করবে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "With an Alif or Without",
+          "bn": "এক আলিফের ব্যবধান"
+        },
+        "p": [
+          {
+            "en": "The verb is read in two main ways, and at-Tabari opens his comment by saying that the reciters differed over it. 'Abdullah ibn Mas'ud (RA) and most of his companions read a-fa-tamrunahu, with the ta opened and no alif, and this, he says, was the reading of most of the people of Kufah; they took it to mean: do you deny him? The reciters of Madinah, Makkah and Basrah, with some Kufans, read a-fa-tumarunahu, with a damma on the ta and an alif, meaning: do you argue with him?",
+            "bn": "ক্রিয়াটি দুইভাবে পড়া হয়েছে। তাবারী তাঁর আলোচনা শুরুই করেন এই বলে যে কারীরা এ শব্দে ভিন্ন ভিন্ন পড়েছেন। আবদুল্লাহ ইবন মাসঊদ (রাঃ) ও তাঁর অধিকাংশ সঙ্গী পড়তেন আফাতামরূনাহু, তা-তে যবর দিয়ে, আলিফ ছাড়া। তাবারী বলেন, কূফার অধিকাংশ মানুষের পাঠও এটাই, আর তাঁরা এর অর্থ নিয়েছেন: তোমরা কি তাকে অস্বীকার করবে? মদীনা, মক্কা ও বসরার কারীরা এবং কূফার কয়েকজন পড়েছেন আফাতুমারূনাহু, তা-তে পেশ আর সঙ্গে আলিফ। এর অর্থ: তোমরা কি তার সঙ্গে বিতর্ক করবে?"
+          },
+          {
+            "en": "At-Tabari gives one chain for the first reading. Through Hushaym and Mughirah he reports that Ibrahim used to read a-fa-tamrunahu, explaining it as: do you deny him? Ibrahim added that whoever reads a-fa-tumarunahu takes it to mean: do you dispute with him? Both forms come from the same root, m-r-y, and on the page they differ only by the vowel on the ta and by an alif. In meaning, one names a quarrel carried on with someone, and the other a refusal to grant him what he says.",
+            "bn": "প্রথম পাঠের পক্ষে তাবারী একটি সনদ উল্লেখ করেন। হুশাইম ও মুগীরার সূত্রে তিনি জানান, বর্ণনাকারী ইবরাহীম পড়তেন আফাতামরূনাহু, আর এর ব্যাখ্যা দিতেন: তোমরা কি তাকে অস্বীকার করবে? ইবরাহীম আরও বলতেন, যে আফাতুমারূনাহু পড়ে, তার কাছে অর্থ দাঁড়ায়: তোমরা কি তার সঙ্গে তর্ক করবে? দুই রূপই এসেছে একই ধাতু ম-র-য থেকে। লেখায় পার্থক্য শুধু তা-এর হরকত আর একটি আলিফে। অর্থে একটি বোঝায় কারও সঙ্গে চলতে থাকা ঝগড়া, অন্যটি বোঝায় তার কথা মেনে নিতে অস্বীকার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Those Who Read It as Denial",
+          "bn": "যাঁরা অস্বীকারের অর্থে পড়েছেন"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi and al-Baghawi name the reciters of the first reading. Both say Hamzah and al-Kisa'i read a-fa-tamrunahu, without the alif, in the sense of denying, and al-Baghawi adds Ya'qub to them. Al-Baghawi explains the usage: the Arabs say maraytu r-rajula haqqahu when you have denied a man his due. Al-Qurtubi gives the same usage, marahu haqqahu, he denied him his right, and supports it with a line of poetry in which the verb carries that sense.",
+            "bn": "প্রথম পাঠের কারীদের নাম বলেন কুরতুবী ও বাগাভী। দুজনেই বলেন, হামযা ও কিসাঈ আলিফ ছাড়া আফাতামরূনাহু পড়েছেন, অস্বীকার অর্থে। বাগাভী তাঁদের সঙ্গে ইয়াকূবের নামও যোগ করেন। শব্দের ব্যবহারও বাগাভী বুঝিয়ে দেন: কারও প্রাপ্য অস্বীকার করলে আরবরা বলে, মারাইতুর রাজুলা হাক্কাহু। কুরতুবীও একই ব্যবহার আনেন, মারাহু হাক্কাহু, অর্থাৎ সে তার হক অস্বীকার করল। প্রমাণ হিসেবে তিনি একটি কবিতার পঙক্তি উদ্ধৃত করেন, যেখানে ক্রিয়াটি এই অর্থেই এসেছে।"
+          },
+          {
+            "en": "Al-Qurtubi also records a preference. Abu 'Ubayd chose the reading without the alif, he says, because in Abu 'Ubayd's words they did not argue with him; they denied him. Al-Qurtubi then quotes al-Mubarrad: one says marahu 'an haqqihi, and also 'ala haqqihi, when a man withholds another's right from him and pushes him away from it. Al-Mubarrad compares this use of 'ala in place of 'an to a phrase of the Banu Ka'b ibn Rabi'ah, radiya Allahu 'alayka, meaning may Allah be pleased with you.",
+            "bn": "কুরতুবী একটি পছন্দের কথাও লিখে রাখেন। তিনি বলেন, আবু উবাইদ আলিফ ছাড়া পাঠটি বেছে নিয়েছিলেন। আবু উবাইদের নিজের কথায় কারণ: তারা তাঁর সঙ্গে তর্ক করেনি, তারা তাঁকে অস্বীকার করেছে। এরপর কুরতুবী মুবাররাদের কথা আনেন। কেউ কারও হক আটকে রাখলে আর তাকে তা থেকে ঠেলে সরিয়ে দিলে বলা হয় মারাহু আন হাক্কিহী, আবার আলা হাক্কিহীও বলা হয়। আন-এর জায়গায় আলা-র এই ব্যবহারের তুলনা মুবাররাদ দেন বনু কা'ব ইবন রবীআর একটি কথার সঙ্গে: রাদিয়াল্লাহু আলাইকা, অর্থাৎ আল্লাহ তোমার প্রতি সন্তুষ্ট হোন।"
+          },
+          {
+            "en": "A third reading appears only in al-Qurtubi. Al-A'raj and Mujahid, he reports, read a-fa-tumrunahu, with a damma on the ta and no alif, from the form amraytu, meaning: do you cast suspicion on him and make him doubt? Al-Qurtubi gives no ruling on it, and the other commentators consulted here do not mention it. It is recorded here as he gives it, without being weighed against the two main readings, which are the ones the commentators discuss.",
+            "bn": "তৃতীয় একটি পাঠ পাওয়া যায় শুধু কুরতুবীর কাছে। তিনি জানান, আ'রাজ ও মুজাহিদ পড়েছেন আফাতুমরূনাহু, তা-তে পেশ দিয়ে আর আলিফ ছাড়া। এটি এসেছে আমরাইতু রূপ থেকে, আর অর্থ: তোমরা কি তাঁর ব্যাপারে সন্দেহ ছড়াবে, তাঁকেই সংশয়ে ফেলতে চাইবে? কুরতুবী এ পাঠ নিয়ে কোনো রায় দেন না। এখানে দেখা অন্য তাফসীরগুলোতে এর উল্লেখও নেই। তাই তিনি যেভাবে দিয়েছেন, এখানেও সেভাবেই রাখা হলো। মূল দুই পাঠের সঙ্গে একে ওজন করা হয়নি, কারণ তাফসীরকারদের আলোচনা ওই দুটিকে ঘিরেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Readings, One Charge",
+          "bn": "দুই পাঠ, একই অভিযোগ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does not choose between the two main readings. His judgement is that both are well-known readings, each sound in meaning, because the mushrikun both denied that the Messenger of Allah ﷺ had seen what Allah showed him on the night he was taken by night, and argued with him over it. Whichever of the two a reciter reads, he says, he is correct. Abu 'Ubayd, as al-Qurtubi reports him, preferred one of them. That is a difference of preference between two scholars, and it is left here as one.",
+            "bn": "মূল দুই পাঠের মধ্যে তাবারী কোনোটিকে বেছে নেন না। তাঁর রায়: দুটিই সুপরিচিত পাঠ, দুটির অর্থই সঠিক। কারণ যে রাতে রাসূলুল্লাহ ﷺ-কে রাতের সফরে নেওয়া হয়েছিল, সে রাতে আল্লাহ তাঁকে যা দেখিয়েছেন, মুশরিকরা তা অস্বীকারও করেছে, আবার তা নিয়ে তর্কও করেছে। তাই তাবারীর মতে কারী দুটির যেটিই পড়ুন, ঠিকই পড়েছেন। অন্যদিকে কুরতুবীর বর্ণনায় আবু উবাইদ একটিকে বেশি পছন্দ করেছেন। এটা দুই আলেমের পছন্দের পার্থক্য, আর এখানে তা পার্থক্য হিসেবেই রইল।"
+          },
+          {
+            "en": "Al-Qurtubi brings the two meanings together from another side: they overlap, he says, because their arguing was itself denial. Al-Baghawi keeps them apart in his gloss but ends with a sentence that holds both: do you argue with him in an argument by which you aim to push him away from what he saw and knew? On that description the argument is not a search. It begins from the refusal and looks for words to defend it, which is why the commentators can say that disputing and denying meet here.",
+            "bn": "কুরতুবী দুই অর্থকে আরেক দিক থেকে মিলিয়ে দেন। তাঁর মতে অর্থ দুটি একটি আরেকটির ভেতরে ঢুকে আছে, কারণ ওদের তর্কটাই ছিল অস্বীকার। বাগাভী নিজের ব্যাখ্যায় দুটিকে আলাদা রাখেন, তবে শেষ বাক্যে দুটিকেই ধরে ফেলেন: তোমরা কি তাঁর সঙ্গে এমন তর্ক করবে, যার উদ্দেশ্য তিনি যা দেখেছেন ও জেনেছেন তা থেকে তাঁকে হটিয়ে দেওয়া? এমন তর্ক কোনো অনুসন্ধান নয়। এর শুরু অস্বীকার থেকে, তারপর সে অস্বীকার বাঁচানোর জন্য কথা খোঁজা। এ কারণেই তাফসীরকারেরা বলতে পারেন, এখানে তর্ক আর অস্বীকার এক বিন্দুতে মিলেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Quarrel Concerned",
+          "bn": "ঝগড়াটা কী নিয়ে"
+        },
+        "p": [
+          {
+            "en": "The commentators do not describe the object of the quarrel in the same words. At-Tabari's paraphrase has what he sees of what Allah showed him of His signs. The Muyassar has what he sees and witnesses of his Lord's signs, and al-Baghawi what he saw and knew. Al-Qurtubi, glossing the reading with the alif, writes: do you argue with him and push against him over his having seen Allah. These are four phrasings of what was disputed, and they do not all say the same thing.",
+            "bn": "ঝগড়ার বিষয়টা তাফসীরকারেরা একই ভাষায় বলেন না। তাবারীর ব্যাখ্যায় আছে: আল্লাহ তাঁকে যেসব নিদর্শন দেখিয়েছেন, তার যা তিনি দেখেন। মুয়াসসারে আছে: তাঁর রবের নিদর্শনের যা তিনি দেখেন ও প্রত্যক্ষ করেন। বাগাভীতে আছে: যা তিনি দেখেছেন ও জেনেছেন। আর আলিফসহ পাঠের ব্যাখ্যায় কুরতুবী লেখেন: তিনি যে আল্লাহকে দেখেছেন, সে বিষয়ে কি তোমরা তাঁর সঙ্গে তর্ক করবে, তাঁকে ঠেলে সরাতে চাইবে? বিতর্কের বিষয় নিয়ে এই চারটি ভাষ্য, আর চারটি একই কথা বলে না।"
+          },
+          {
+            "en": "That last phrase touches a question on which views are reported to differ: whether the Prophet ﷺ saw his Lord on that night. Ma'arif al-Qur'an, at 53:11, reports two views among the Companions and those after them, and Ibn Kathir's abridged English edition sets 53:11 and 53:12 under a heading asking the question, with reports from Muslim on both sides. The reflection on 53:7 sets those reports out and takes no side. This article goes no further: al-Qurtubi's phrase is his own gloss, and the commentators differ.",
+            "bn": "শেষ ভাষ্যটি এমন এক প্রশ্ন ছুঁয়ে যায়, যাতে ভিন্ন ভিন্ন মত বর্ণিত হয়েছে: সে রাতে নবী ﷺ কি তাঁর রবকে দেখেছিলেন? মাআরিফুল কুরআন ৫৩:১১-এর আলোচনায় সাহাবী ও তাঁদের পরবর্তীদের মধ্যে দুটি মতের কথা জানায়। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ ৫৩:১১ ও ৫৩:১২-কে এই প্রশ্নের শিরোনামের নিচে রাখে, আর দুই পক্ষেই মুসলিমের বর্ণনা আনে। ৫৩:৭-এর আলোচনায় সে বর্ণনাগুলো দেওয়া আছে, কোনো পক্ষ না নিয়ে। এ লেখা তার বেশি এগোবে না। কুরতুবীর কথাটা তাঁর নিজের ব্যাখ্যা, আর তাফসীরকারদের মধ্যে মতভেদ আছে।"
+          },
+          {
+            "en": "One detail sits in the wording itself. 53:11 uses the past, ra'a, it saw; our verse uses the present, yara, he sees. At-Tabari and the Muyassar both keep the present in their paraphrases, while al-Baghawi's closing sentence moves back to the past. None of the commentaries consulted here stops to explain the change, so no reason is offered for it here. The reader can simply notice that the question is asked in a form that keeps the seeing in view, as though it were still before them.",
+            "bn": "একটি খুঁটিনাটি আছে শব্দের ভেতরেই। ৫৩:১১ অতীত কাল ব্যবহার করে, রাআ, দেখেছে। আমাদের আয়াতে বর্তমান, ইয়ারা, সে দেখে। তাবারী ও মুয়াসসার দুজনেই নিজেদের ব্যাখ্যায় বর্তমান কালটাই রাখেন। বাগাভীর শেষ বাক্য আবার ফিরে যায় অতীতে। এই বদলের কারণ নিয়ে এখানে দেখা কোনো তাফসীর থামেনি, তাই এখানেও কোনো কারণ দাঁড় করানো হচ্ছে না। পাঠক শুধু লক্ষ করতে পারেন, প্রশ্নটা এমনভাবে করা হয়েছে যেন দেখার ঘটনাটা এখনো চোখের সামনে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tell Us of Our Caravan",
+          "bn": "আমাদের কাফেলার খবর বলো"
+        },
+        "p": [
+          {
+            "en": "Two commentators place the quarrel on a particular occasion. Al-Baghawi says they argued with him when he was taken by night, saying: describe Bayt al-Maqdis to us, and tell us about our caravan on the road, along with other things they disputed with him over. Al-Qurtubi gives the same two demands, naming the road as the road to Sham, and refers back to where he had told it earlier. Neither gives a chain for it at this verse, and it is reported here as their account.",
+            "bn": "দুজন তাফসীরকার ঝগড়াটাকে নির্দিষ্ট এক ঘটনার সঙ্গে যুক্ত করেন। বাগাভী বলেন, তাঁকে যখন রাতের সফরে নেওয়া হয়েছিল, তখন ওরা তাঁর সঙ্গে তর্ক করেছিল। ওরা বলেছিল: আমাদের কাছে বাইতুল মাকদিসের বর্ণনা দাও, আর পথে থাকা আমাদের কাফেলার খবর বলো। এ ছাড়া আরও নানা বিষয়ে ওরা তর্ক তুলেছিল। কুরতুবীও এই দুই দাবির কথা বলেন, আর পথটাকে বলেন শামের পথ। তিনি জানান, ঘটনাটি আগেই বলা হয়েছে। এ আয়াতের আলোচনায় দুজনের কেউ এর সনদ দেননি। তাই এখানে কথাটা তাঁদের বর্ণনা হিসেবেই রইল।"
+          },
+          {
+            "en": "Al-Qurtubi adds a further view under the words it was said: denial had always been their stance, and this was a new argument. On that view the verse does not describe their unbelief in general but a fresh round of dispute that followed the night journey. At-Tabari, as quoted above, also ties both the denial and the argument to the night on which the Prophet ﷺ was taken. The journey itself is named in 17:1, which says it was made so that Allah might show him of His signs.",
+            "bn": "'বলা হয়েছে' কথাটি দিয়ে কুরতুবী আরেকটি মত যোগ করেন: অস্বীকার তো ওদের চিরকালের স্বভাব ছিল, এটা ছিল নতুন এক তর্ক। এই মত অনুযায়ী আয়াতটি ওদের সাধারণ কুফরির বর্ণনা নয়। এটা রাতের সফরের পর শুরু হওয়া নতুন দফার বিতর্কের কথা। ওপরে যেমন এসেছে, তাবারীও অস্বীকার আর তর্ক দুটোকেই সেই রাতের সঙ্গে বাঁধেন, যে রাতে নবী ﷺ-কে নিয়ে যাওয়া হয়েছিল। সফরটির কথা এসেছে ১৭:১ আয়াতে। সেখানে বলা হয়েছে, সফরটি ছিল যাতে আল্লাহ তাঁকে নিজের কিছু নিদর্শন দেখান।"
+          },
+          {
+            "en": "None of the commentaries consulted here attaches a hadith with a chain to this verse. A narration in al-Bukhari's Sahih (3886) describes the Quraysh's response to the night journey, though it does not mention this verse: Narrated Jabir bin `Abdullah: That he heard Allah's Messenger (ﷺ) saying, \"When the people of Quraish did not believe me (i.e. the story of my Night Journey), I stood up in Al-Hijr and Allah displayed Jerusalem in front of me, and I began describing it to them while I was looking at it.\" It is a general narration, not attached to 53:12.",
+            "bn": "এখানে দেখা কোনো তাফসীর এ আয়াতের সঙ্গে সনদসহ কোনো হাদীস যুক্ত করেনি। সহীহ বুখারীর একটি বর্ণনা (৩৮৮৬) রাতের সফরের পর কুরাইশের প্রতিক্রিয়ার কথা বলে, যদিও তাতে এ আয়াতের উল্লেখ নেই। জাবির ইবন আবদুল্লাহ (রাঃ) রাসূলুল্লাহ ﷺ-কে বলতে শুনেছেন: \"কুরাইশ যখন আমাকে মিথ্যাবাদী বলল, আমি হিজরে দাঁড়ালাম। আল্লাহ আমার সামনে বাইতুল মাকদিস উন্মুক্ত করে দিলেন। আর আমি তার দিকে তাকিয়ে তাকিয়ে ওদের কাছে তার নিদর্শনগুলোর বর্ণনা দিতে লাগলাম।\" (আমাদের অনুবাদ) এটি একটি সাধারণ বর্ণনা, ৫৩:১২ আয়াতের সঙ্গে যুক্ত নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The One Who Was There",
+          "bn": "যিনি সেখানে ছিলেন"
+        },
+        "p": [
+          {
+            "en": "The verse sets a witness against those who were absent. He saw, and they did not. The surah has already described its witness: 53:2 says their companion has not strayed or erred, and 53:11 that his heart did not lie about what it saw. Our verse then puts the plain question to those who were not there. At-Tabari and the Muyassar make the object of the seeing the signs Allah showed him, and 53:18 closes the passage by saying that he saw of the greatest signs of his Lord.",
+            "bn": "আয়াতটি একজন সাক্ষীকে দাঁড় করায় অনুপস্থিতদের সামনে। তিনি দেখেছেন, ওরা দেখেনি। সূরাটি তার সাক্ষীর পরিচয় আগেই দিয়েছে। ৫৩:২ বলেছে, তোমাদের সঙ্গী পথ হারাননি, বিপথেও যাননি। ৫৩:১১ বলেছে, তাঁর অন্তর যা দেখেছে, তা নিয়ে মিথ্যা বলেনি। এরপর আমাদের আয়াত সোজা প্রশ্নটা রাখে তাদের সামনে, যারা সেখানে ছিল না। তাবারী ও মুয়াসসারের মতে দেখার বিষয় ছিল আল্লাহর দেখানো নিদর্শন। আর ৫৩:১৮ এই অংশ শেষ করে এই কথায়: তিনি তাঁর রবের বড় বড় নিদর্শন দেখেছেন।"
+          },
+          {
+            "en": "The next verse, 53:13, returns to the seeing with another sighting, and 53:17 says the sight did not swerve or overstep. Each has its own entry, and this one stops at the question. What the commentators give for our verse is the quarrel, its readings and, in al-Baghawi and al-Qurtubi, an occasion. The report of Jibril's wings belongs to 53:10, and the Lote Tree and the Garden beside it to 53:14 and 53:15, where they are already told and are not repeated here.",
+            "bn": "পরের আয়াত ৫৩:১৩ আরেকবার দেখার কথা বলে দেখার প্রসঙ্গে ফিরে যায়। আর ৫৩:১৭ বলে, দৃষ্টি বিচ্যুত হয়নি, সীমাও ছাড়ায়নি। প্রতিটির নিজস্ব আলোচনা আছে, এ লেখা থেমে থাকে প্রশ্নটাতেই। আমাদের আয়াতের জন্য তাফসীরকারেরা যা দেন, তা হলো ঝগড়াটা, এর দুই পাঠ, আর বাগাভী ও কুরতুবীর কাছে একটি উপলক্ষ। জিবরীলের ডানার বর্ণনা আছে ৫৩:১০-এর আলোচনায়। সিদরাতুল মুনতাহা আর তার পাশের জান্নাতের কথা আছে ৫৩:১৪ ও ৫৩:১৫-এ। সেগুলো সেখানে বলা হয়েছে, এখানে আর বলা হলো না।"
+          },
+          {
+            "en": "The people addressed are named by at-Tabari: the mushrikun who argued with the Prophet ﷺ over what he had been shown. The verse describes what the text describes, their denial and their quarrel at that time, and it licenses nothing against any living person or community. It is not a label to hang on whoever disagrees with us today, and it gives no one the right to treat a sincere questioner as one of those addressed here.",
+            "bn": "কাদের সম্বোধন করা হয়েছে, তাবারী তা বলে দেন: সেই মুশরিকরা, যারা নবী ﷺ-কে দেখানো বিষয় নিয়ে তাঁর সঙ্গে তর্ক করেছিল। আয়াতটি শুধু সেটুকুই বর্ণনা করে, যা পাঠে আছে: সেই সময়ের ওদের অস্বীকার আর ওদের ঝগড়া। আজকের কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। আজ যে আমাদের সঙ্গে দ্বিমত করে, তার গায়ে সাঁটার মতো তকমা এটা নয়। আন্তরিকভাবে প্রশ্ন করা কাউকে এখানে সম্বোধিতদের একজন ভাবার অধিকারও এ আয়াত কাউকে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Arguing Is Refusing",
+          "bn": "তর্ক যখন আসলে অস্বীকার"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi's remark that their arguing was itself denial is worth carrying away. An argument can look like inquiry and still be a closed door, and al-Baghawi names the aim of such an argument: to push a person away from what he saw and knew. The commentators describe a quarrel that began in denial; that, and not every honest question, is what the verse confronts. The question for the reader is whether my own questions are meant to understand, or only to dislodge someone from what he knows.",
+            "bn": "কুরতুবীর কথাটি মনে রাখার মতো: ওদের তর্কটাই ছিল অস্বীকার। কোনো তর্ক বাইরে থেকে অনুসন্ধানের মতো দেখাতে পারে, অথচ ভেতরে দরজাটা বন্ধ। এমন তর্কের উদ্দেশ্য বাগাভী স্পষ্ট বলে দেন: কাউকে তার দেখা ও জানা বিষয় থেকে হটিয়ে দেওয়া। তাফসীরকারেরা যে ঝগড়ার কথা বলেন, তার শুরুই অস্বীকার থেকে। আয়াতের প্রশ্ন সেটার দিকেই, প্রতিটি সৎ প্রশ্নের দিকে নয়। পাঠকের সামনে তাই প্রশ্ন একটাই: আমার প্রশ্নগুলো কি বোঝার জন্য, নাকি কাউকে তার জানা কথা থেকে সরিয়ে দেওয়ার জন্য?"
+          },
+          {
+            "en": "There is a second lesson in the witness himself. Disbelieved, the Prophet ﷺ, in the narration from al-Bukhari, answered by describing what Allah displayed to him. In the verse, the reply is not his at all: the question is asked on his behalf. Where we have told the truth and are not believed, we can tell it again plainly and leave the rest. And where something of the unseen is left open, as the commentators here leave this question open, it is enough to leave it open.",
+            "bn": "দ্বিতীয় শিক্ষাটা আছে সাক্ষীর নিজের আচরণে। বুখারীর বর্ণনায় দেখা যায়, অবিশ্বাসের মুখে নবী ﷺ জবাব দিয়েছেন আল্লাহ তাঁর সামনে যা উন্মুক্ত করেছেন, তার বর্ণনা দিয়ে। আর আয়াতে জবাবটা তাঁর মুখেই নেই, প্রশ্নটা করা হয়েছে তাঁর পক্ষ থেকে। আমরা যখন সত্য বলি আর কেউ বিশ্বাস করে না, তখন সেটা আবার সহজ করে বলতে পারি, বাকিটা ছেড়ে দিতে পারি। আর গায়েবের যে বিষয় খোলা রাখা হয়েছে, যেমন এখানকার তাফসীরকারেরা এ প্রশ্নটা খোলা রেখেছেন, তা খোলাই থাকুক, এটুকুই যথেষ্ট।"
+          }
+        ]
+      }
+    ]
+  },
   "53:14": {
     "sections": [
       {

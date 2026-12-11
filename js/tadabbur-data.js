@@ -54947,6 +54947,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Keep your attention on what you have been given to do and to see, neither turning aside from it nor reaching past the limit set for it.",
     "lessonBn": "যা করতে আর যা দেখতে দেওয়া হয়েছে, মনোযোগ সেখানেই ধরে রাখুন। তা থেকে সরে যাবেন না, আর যে সীমা টানা আছে তার ওপারেও হাত বাড়াবেন না।"
+  },
+  "53:12": {
+    "reflectionEn": "Four Arabic words, and the address turns. Until now the surah has spoken about the Prophet ﷺ; now it speaks to those who opposed him: will you then dispute with him over what he sees? He was the one who saw, and they were not there. Yet they argued, and one reading of the verse has them simply denying. The two readings meet, because an argument that refuses to listen is already a denial. The question was put to them, but it reaches further. How often have I argued with someone about what they witnessed and I did not? And when I argue, am I looking for the truth, or only for a way to push it out of the room?",
+    "reflectionBn": "মাত্র চারটি আরবি শব্দ, আর তাতেই সম্বোধনের দিক ঘুরে যায়। এতক্ষণ সূরাটি নবী ﷺ-এর কথা বলছিল। এবার কথা সরাসরি তাঁর বিরোধীদের দিকে: সে যা দেখে, তা নিয়ে কি তোমরা তার সঙ্গে বিতর্ক করবে? দেখেছিলেন তিনি, ওরা সেখানে ছিল না। তবু ওরা তর্ক করেছে। আয়াতের আরেক পাঠে কথাটা আরও সোজা: তোমরা কি তাকে অস্বীকার করবে? দুই পাঠ শেষে এক জায়গায় মেলে, কারণ যে তর্ক শুনতেই চায় না, তা আসলে অস্বীকারই। প্রশ্নটা ওদের করা হয়েছিল, কিন্তু তা আমার দরজায়ও এসে দাঁড়ায়। অন্য কেউ নিজের চোখে যা দেখেছে আর আমি দেখিনি, তা নিয়ে কতবার আমি তর্ক জুড়েছি? আর তর্কের সময় আমি কি সত্য খুঁজি, নাকি শুধু তাকে সরিয়ে দেওয়ার পথ খুঁজি?",
+    "pointsEn": [
+      "When did I last argue against someone's account of something they saw and I did not, and what did I actually know?",
+      "In my disagreements this month, were my questions meant to understand, or to push the other person off what they knew?",
+      "Is there a truth I keep debating only because accepting it would ask something of me?",
+      "When I tell what I witnessed and am doubted, can I answer calmly, simply describing what I saw?",
+      "Where the texts on the unseen leave a matter open, do I keep quarrelling over it, or let it stay open?"
+    ],
+    "pointsBn": [
+      "শেষ কবে আমি এমন কারও বিবরণের বিরুদ্ধে তর্ক করেছি, যা সে নিজে দেখেছে আর আমি দেখিনি? তখন আসলে আমি কতটুকু জানতাম?",
+      "এ মাসের মতভেদগুলোতে আমার প্রশ্ন কি বোঝার জন্য ছিল, নাকি অন্যজনকে তার জানা কথা থেকে সরিয়ে দেওয়ার জন্য?",
+      "এমন কোনো সত্য কি আছে, যা নিয়ে আমি তর্ক চালিয়েই যাচ্ছি শুধু এ কারণে যে মেনে নিলে আমার কাছে কিছু দাবি আসবে?",
+      "নিজের চোখে দেখা কথা বলার পর কেউ সন্দেহ করলে আমি কি শান্তভাবে জবাব দিতে পারি, শুধু যা দেখেছি তা বর্ণনা করে?",
+      "গায়েবের যে বিষয় নস খোলা রেখেছে, তা নিয়ে কি আমি ঝগড়া চালিয়ে যাই, নাকি খোলাই থাকতে দিই?"
+    ],
+    "lessonEn": "Do not argue against a truthful witness over what you never saw, and when you dispute, seek the truth rather than a way to push it aside.",
+    "lessonBn": "যা নিজে দেখেননি, তা নিয়ে সত্যবাদী সাক্ষীর সঙ্গে তর্ক করবেন না। আর মতভেদ হলে সত্যকে সরিয়ে দেওয়ার পথ নয়, সত্যটাই খুঁজুন।"
   }
 };
 
