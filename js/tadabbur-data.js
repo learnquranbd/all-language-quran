@@ -55105,6 +55105,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Count beauty among Allah's favours as well as necessity: thank Him for the adornments He brings out of the waters, and wear them without pride.",
     "lessonBn": "প্রয়োজনের মতো সৌন্দর্যকেও আল্লাহর নিয়ামত বলে গুনুন: পানির ভেতর থেকে তিনি যে অলংকার বের করে আনেন তার জন্য শুকরিয়া আদায় করুন, আর অহংকার ছাড়া তা পরুন।"
+  },
+  "55:3": {
+    "reflectionEn": "Two words sit between one teaching and the next: He created man. The Most Merciful first names the Qur'an He taught, then the creature who would receive it, then the speech He gave that creature. In the order of things we came first, yet the list puts the Book first, as if naming what we were made for before saying that we were made. Some early readers took man here to be Adam, others every human being, and the words bear both. Either way, my own existence stands on a list of mercies, right beside revelation. I did not ask to be made, and I designed neither my body nor my tongue. What am I doing with a gift I never asked for?",
+    "reflectionBn": "এক শিক্ষার কথা আর পরের শিক্ষার কথার মাঝখানে দুটি শব্দ: তিনি মানুষ সৃষ্টি করেছেন। পরম দয়ালু আগে বলেন কুরআনের কথা, যা তিনি শিখিয়েছেন। তারপর বলেন সেই সৃষ্টির কথা, যে তা গ্রহণ করবে। তারপর সেই কথা বলার ক্ষমতার কথা, যা তিনি তাকে দিয়েছেন। ঘটনার ক্রমে আমরা আগে এসেছি, তবু তালিকায় কিতাব আগে। যেন আমাদের বানানোর খবর দেওয়ার আগেই জানিয়ে দেওয়া হলো, কীসের জন্য বানানো। আগের যুগের কেউ কেউ এখানে মানুষ বলতে আদম (আঃ)-কে বুঝেছেন, কেউ বুঝেছেন সব মানুষকে, আর শব্দ দুটোই বহন করে। যেভাবেই পড়ি, আমার অস্তিত্ব রহমতের এক তালিকায় জায়গা পেয়েছে, ওহির ঠিক পাশে। আমি চেয়ে নিইনি যে আমাকে বানানো হোক। আমার শরীর বা জিহ্বার নকশাও আমার করা নয়। না চেয়ে পাওয়া এই দান দিয়ে আমি কী করছি?",
+    "pointsEn": [
+      "When did I last thank Allah simply for having made me, before thanking Him for anything I own?",
+      "If the Qur'an is named before my creation because it is what I was made for, how much of my week does it actually shape?",
+      "Which part of my body or mind do I quietly treat as my own achievement rather than as something given?",
+      "Do I read the word man in this verse as someone long ago, or as me?",
+      "How would I use my tongue today if I remembered that it was given in the same breath as my creation?"
+    ],
+    "pointsBn": [
+      "আমার কী আছে তার জন্য শোকর করার আগে, শুধু আমাকে বানিয়েছেন বলে আল্লাহর শোকর শেষ কবে করেছি?",
+      "কুরআনের কথা যদি আমার সৃষ্টির আগে এসে থাকে এই কারণে যে আমাকে তার জন্যই বানানো, তবে আমার সপ্তাহের কতটুকু আসলে কুরআন দিয়ে গড়া?",
+      "শরীর বা মনের কোন অংশকে আমি মনে মনে নিজের কৃতিত্ব ভাবি, পাওয়া জিনিস ভাবি না?",
+      "এ আয়াতের মানুষ শব্দটা পড়ে আমি কি বহু আগের কাউকে ভাবি, নাকি নিজেকে?",
+      "সৃষ্টির খবরের সঙ্গে সঙ্গেই জিহ্বাটাও দেওয়া হয়েছে, এ কথা মনে থাকলে আজ আমি তা কীভাবে ব্যবহার করতাম?"
+    ],
+    "lessonEn": "Count your own creation among Allah's mercies, and live for what the Qur'an teaches, since it is named before you as the purpose you were made for.",
+    "lessonBn": "নিজের সৃষ্টিকে আল্লাহর রহমতের মধ্যে গণ্য করুন, আর কুরআন যা শেখায় তার জন্য বাঁচুন, কারণ আপনার আগেই তার নাম এসেছে সেই উদ্দেশ্য হিসেবে, যার জন্য আপনাকে বানানো।"
   }
 };
 

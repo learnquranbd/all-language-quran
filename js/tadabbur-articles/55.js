@@ -163,6 +163,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "55:3": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Words, No Joining Letter",
+          "bn": "দুটি শব্দ, মাঝে সংযোজক নেই"
+        },
+        "p": [
+          {
+            "en": "Khalaqa al-insan: He created man. The verse is two Arabic words, a verb and its object, and it stands between two verses built the same way. 'Allama al-Qur'an, He taught the Qur'an, comes before it, and 'allamahu al-bayan, He taught him clear expression, comes after it (55:2 and 55:4). No 'and' joins the three. Each arrives as its own short sentence, and the one who does all three is named only once, at the head of the surah: ar-Rahman, the Most Merciful.",
+            "bn": "খালাকাল ইনসান: তিনি মানুষ সৃষ্টি করেছেন। আরবিতে আয়াতটি মাত্র দুটি শব্দ, একটি ক্রিয়া আর তার কর্ম। এর দুই পাশে আরও দুটি আয়াত, গঠন একই রকম। আগে আছে আল্লামাল কুরআন, তিনি কুরআন শিখিয়েছেন। পরে আছে আল্লামাহুল বায়ান, তিনি তাকে স্পষ্ট করে প্রকাশ করতে শিখিয়েছেন (৫৫:২ ও ৫৫:৪)। তিনটির মাঝে কোনো 'ওয়া', অর্থাৎ 'এবং', নেই। প্রতিটি আসে আলাদা ছোট বাক্য হয়ে। আর তিনটি কাজ যিনি করেছেন, তাঁর নাম এসেছে একবারই, সূরার একেবারে শুরুতে: আর-রাহমান, পরম দয়ালু।"
+          },
+          {
+            "en": "Ibn Kathir opens the passage by saying what it is about. Allah, he writes, is telling of His favour and His mercy towards His creation: that He sent the Qur'an down to His servants and made it easy to memorise and to understand for those on whom He has mercy. Then he quotes the four verses as a single run, from ar-Rahman to al-bayan, before commenting on any of them. Read that way, the creation of man is not a new subject. It is one item in a list of gifts, set between two gifts of teaching.",
+            "bn": "অংশটি কী নিয়ে, ইবন কাসীর শুরুতেই তা বলে দেন। তাঁর ভাষায়, আল্লাহ এখানে নিজের সৃষ্টির প্রতি তাঁর অনুগ্রহ আর রহমতের খবর দিচ্ছেন। তিনি বান্দাদের কাছে কুরআন নাজিল করেছেন, আর যাদের প্রতি তাঁর রহমত, তাদের জন্য তা মুখস্থ করা ও বোঝা সহজ করে দিয়েছেন। এরপর তিনি চারটি আয়াত একটানা উদ্ধৃত করেন, আর-রাহমান থেকে আল-বায়ান পর্যন্ত, তারপর কোনোটির ব্যাখ্যায় যান। এভাবে পড়লে মানুষের সৃষ্টি কোনো নতুন প্রসঙ্গ নয়। এটি দানের এক তালিকার একটি অংশ, যার দুই পাশে শিক্ষার দুটি দান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Named Before He Was Made",
+          "bn": "বানানোর আগেই যার নাম"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an stops at the order of the verses. In the natural order of things, it says, man's creation comes first and foremost, so much so that teaching him the Qur'an can only take place after he has been created. That creation is itself a great boon of Allah. Yet the bounty of Qur'anic knowledge is mentioned first and the creation of man later, and Ma'arif gives the reason: the fundamental object of man's creation is that he be given the knowledge of the Qur'an and follow its guidance.",
+            "bn": "মাআরিফুল কুরআন আয়াতগুলোর ক্রম নিয়ে থামে। তার কথা, স্বাভাবিক নিয়মে মানুষের সৃষ্টিই সবার আগে। এতটাই আগে যে তাকে কুরআন শেখানো সম্ভবই হয় তাকে সৃষ্টি করার পরে। মানুষকে সৃষ্টি করা নিজেই আল্লাহর এক বড় নিয়ামত। তবু কুরআনের জ্ঞানের নিয়ামতটি আগে এসেছে, মানুষের সৃষ্টির কথা পরে। কারণটাও মাআরিফ বলে দেয়: মানুষ সৃষ্টির মূল উদ্দেশ্যই হলো তাকে কুরআনের জ্ঞান দেওয়া, যাতে সে তার হিদায়াত মেনে চলে।"
+          },
+          {
+            "en": "For that purpose Ma'arif points to 51:56, where Allah says He did not create the jinn and mankind except to worship Him. It then completes the argument in two short steps. Worship without divine guidance is not possible, and the source of that guidance is the Qur'an. So the Book is named ahead of the being it was sent to, because the purpose is named ahead of whoever is made for it. On this reading the list does not follow the sequence of events. It follows what each gift is for.",
+            "bn": "এ উদ্দেশ্যের দলিল হিসেবে মাআরিফ ৫১:৫৬ আয়াতের দিকে ইঙ্গিত করে। সেখানে আল্লাহ বলেন, তিনি জিন ও মানুষকে কেবল তাঁর ইবাদতের জন্যই সৃষ্টি করেছেন। এরপর যুক্তিটা দুই ধাপে শেষ হয়। আল্লাহর দেওয়া হিদায়াত ছাড়া ইবাদত সম্ভব নয়। আর সেই হিদায়াতের উৎস কুরআন। তাই যার কাছে কিতাব পাঠানো হয়েছে, তার আগেই কিতাবের নাম এসেছে। কারণ যে উদ্দেশ্যে কাউকে বানানো, সেই উদ্দেশ্যের কথা আগে। এ পাঠে তালিকাটি ঘটনার ধারা মেনে সাজানো নয়, সাজানো প্রতিটি দানের উদ্দেশ্য মেনে।"
+          },
+          {
+            "en": "That gives the verse a weight its two words do not show at first. A reader who meets khalaqa al-insan meets himself, but only after he has met the Qur'an. On Ma'arif's reading he is introduced to his own existence as the second item, after the reason for it. The order quietly corrects anyone who thinks of the Qur'an as something added to a life that was already complete. The verses present it the other way round: the life was made to receive the Book and to follow it.",
+            "bn": "এতে দুই শব্দের আয়াতটির ওজন বেড়ে যায়, যা প্রথম দেখায় চোখে পড়ে না। খালাকাল ইনসান পড়তে গিয়ে পাঠক নিজের দেখা পান, তবে কুরআনের দেখা পাওয়ার পরে। মাআরিফের পাঠে নিজের অস্তিত্বের সঙ্গে তার পরিচয় হয় দ্বিতীয় স্থানে, সেই অস্তিত্বের কারণের পরে। কেউ যদি ভাবেন, জীবন তো আগেই পূর্ণ ছিল, কুরআন তাতে বাড়তি সংযোজন, এই ক্রম চুপচাপ তাঁর ভুল ধরিয়ে দেয়। আয়াতগুলো উল্টো কথা বলে: জীবনটাই বানানো হয়েছে কিতাব গ্রহণ করার আর তা মেনে চলার জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Adam in the Early Glosses",
+          "bn": "প্রথম যুগের ব্যাখ্যায় আদম (আঃ)"
+        },
+        "p": [
+          {
+            "en": "Who is al-insan here? At-Tabari begins with one answer: He created Adam, and Adam is the man meant, in the view of some of them. He supports it with two chains to Qatadah, one through Bishr, Yazid and Sa'id, the other through Ibn Humayd, Mihran and Sa'id. Both end in the same short gloss on the words khalaqa al-insan: al-insan is Adam. At-Tabari presents it as one view among others, under the heading he uses for those who held a saying, and not yet as his own conclusion.",
+            "bn": "এখানে আল-ইনসান কে? তাবারী শুরু করেন একটি উত্তর দিয়ে: তিনি আদমকে সৃষ্টি করেছেন, আর কারও কারও মতে এখানে মানুষ বলতে আদমই উদ্দেশ্য। এর পক্ষে তিনি কাতাদা পর্যন্ত দুটি সনদ আনেন। একটি বিশর, ইয়াযীদ ও সাঈদের মাধ্যমে, অন্যটি ইবন হুমাইদ, মিহরান ও সাঈদের মাধ্যমে। দুটিরই শেষে খালাকাল ইনসান কথাটির একই ছোট ব্যাখ্যা: আল-ইনসান হলেন আদম। তাবারী একে রাখেন অনেক মতের একটি হিসেবে, যাঁরা এ কথা বলেছেন তাঁদের উল্লেখের শিরোনামে। এটি তখনও তাঁর নিজের সিদ্ধান্ত নয়।"
+          },
+          {
+            "en": "The two other classical commentaries fetched for this verse add names to the list. Al-Qurtubi gives the reading in a single line and attributes it to Ibn 'Abbas, Qatadah and al-Hasan: it means Adam (AS). Al-Baghawi has the same gloss, he means Adam (AS), and names Ibn 'Abbas and Qatadah for it. Qatadah is the one name all three carry. On this reading the verse looks back to a single act at the beginning of human history, the creation of the first man, and sets it among the mercies of ar-Rahman.",
+            "bn": "এ আয়াতের জন্য দেখা আরও দুটি ক্লাসিক তাফসীর এ তালিকায় নতুন নাম যোগ করে। কুরতুবী মতটি এক লাইনে বলেন এবং ইবন আব্বাস (রাঃ), কাতাদা ও হাসানের নামে উল্লেখ করেন: এর অর্থ আদম (আঃ)। বাগাভীর ব্যাখ্যাও একই, উদ্দেশ্য আদম (আঃ), আর তিনি এর জন্য ইবন আব্বাস (রাঃ) ও কাতাদার নাম বলেন। তিনজনের কাছেই যে নামটি আছে, তা কাতাদা। এ পাঠে আয়াতটি ফিরে তাকায় মানব ইতিহাসের শুরুর একটিমাত্র ঘটনার দিকে, প্রথম মানুষের সৃষ্টি। আর সেটিকে রাখে আর-রাহমানের রহমতের তালিকায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Singular for Everyone",
+          "bn": "এক বচনে সব মানুষ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari then gives the second view, from those he calls others: rather, Allah meant all people by it. The word is singular, he explains, only because it conveys its kind. A singular noun can stand for a whole species, and at-Tabari shows the usage with another verse: inna al-insana la-fi khusr, indeed mankind is in loss (103:2). There too a single word, al-insan, speaks of human beings at large. On this view the same word in Surat ar-Rahman does the same work.",
+            "bn": "এরপর তাবারী দ্বিতীয় মতটি আনেন, যাঁদের তিনি বলেন 'অন্যরা'। তাঁদের কথা: বরং আল্লাহ এখানে সব মানুষকেই বুঝিয়েছেন। তাবারী ব্যাখ্যা করেন, শব্দটি একবচন শুধু এই কারণে যে তা নিজের গোটা জাতিকে বোঝায়। একবচনের একটি বিশেষ্য পুরো প্রজাতির নাম হতে পারে। এর নমুনা হিসেবে তাবারী আরেকটি আয়াত আনেন: ইন্নাল ইনসানা লাফী খুসর, নিশ্চয়ই মানুষ ক্ষতির মধ্যে আছে (১০৩:২)। সেখানেও আল-ইনসান একটিমাত্র শব্দ, অথচ কথা বলছে সাধারণভাবে সব মানুষ নিয়ে। এ মতে সূরা আর-রাহমানেও শব্দটি একই কাজ করে।"
+          },
+          {
+            "en": "This reading brings the verse closer to the one reading it. On it, khalaqa al-insan is not only an event at the beginning but the fact behind every human life, including the reader's own. The same two words return later in the surah, at 55:14, where the verse goes on to name a material: He created man from clay like pottery. Here at 55:3 nothing is added after them. The verse states the creation by itself, with no account of how, and moves straight on to the gift of speech.",
+            "bn": "এই পাঠ আয়াতটিকে পাঠকের আরও কাছে নিয়ে আসে। এ মতে খালাকাল ইনসান শুধু শুরুর দিনের এক ঘটনা নয়। প্রত্যেক মানুষের জীবনের পেছনে এই সত্যটাই দাঁড়িয়ে আছে, পাঠকের নিজের জীবনের পেছনেও। একই দুটি শব্দ সূরায় আবার আসে ৫৫:১৪ আয়াতে। সেখানে আয়াতটি উপাদানের নামও বলে: তিনি মানুষ সৃষ্টি করেছেন পোড়া মাটির মতো শুকনো ঠনঠনে মাটি থেকে। কিন্তু ৫৫:৩ আয়াতে শব্দ দুটির পরে আর কিছু যোগ হয়নি। কীভাবে, সে বর্ণনা ছাড়াই আয়াতটি শুধু সৃষ্টির কথা বলে, তারপর সোজা চলে যায় কথা বলার দানের দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither Reading Turned Away",
+          "bn": "কোনো পাঠই ফেরানো হয়নি"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does not choose between them. After setting out both views he writes that the two sayings are each not far from being right, because the apparent sense of the words can bear them both. That is a verdict, not a gap in his commentary, and he gives its reason in the same sentence: the wording itself. Two words that can name the first man or every human being have been left able to name either, and at-Tabari declines to close either of them off.",
+            "bn": "তাবারী দুটির মধ্যে একটিকে বেছে নেন না। দুটি মত তুলে ধরার পর তিনি লেখেন, দুটি কথার কোনোটিই সঠিক থেকে দূরে নয়, কারণ শব্দের বাহ্যিক অর্থ দুটোকেই ধারণ করতে পারে। এটা তাঁর তাফসীরের কোনো ফাঁক নয়, বরং একটা রায়। কারণটাও তিনি একই বাক্যে বলে দেন: শব্দের গঠন নিজেই। যে দুটি শব্দ প্রথম মানুষকেও বোঝাতে পারে, সব মানুষকেও, সেগুলোকে দুই অর্থের জন্যই খোলা রাখা হয়েছে। তাবারী এর কোনোটির দরজাই বন্ধ করেন না।"
+          },
+          {
+            "en": "The reader can hold both without ranking them. Read as Adam (AS), the verse looks to the first human being, created and then taught, honoured by being named in a list that opens with the Qur'an. Read as the kind, it speaks to each person directly: you too were created, and your creation is counted beside the Qur'an among the mercies of ar-Rahman. Neither reading cancels the other. At-Tabari's sentence leaves no room for treating either one as a mistake, and this article does not try to settle what he left open.",
+            "bn": "পাঠক দুটি মতই ধরে রাখতে পারেন, একটিকে অন্যটির ওপরে না বসিয়ে। আদম (আঃ) অর্থে পড়লে আয়াতটি তাকায় প্রথম মানুষের দিকে, যাঁকে সৃষ্টি করা হয়েছে, তারপর শেখানো হয়েছে। কুরআন দিয়ে শুরু হওয়া এক তালিকায় তাঁর উল্লেখ নিজেই এক সম্মান। মানবজাতি অর্থে পড়লে আয়াতটি সরাসরি প্রত্যেকের সঙ্গে কথা বলে: আপনাকেও সৃষ্টি করা হয়েছে, আর আপনার সৃষ্টিও আর-রাহমানের রহমতের মধ্যে গোনা হয়েছে, কুরআনের পাশেই। এক পাঠ অন্য পাঠকে বাতিল করে না। তাবারীর বাক্য কোনোটিকে ভুল বলার সুযোগ রাখে না, আর তিনি যা খোলা রেখেছেন, এ লেখাও তার মীমাংসা করতে যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Complete in Every Limb",
+          "bn": "প্রতিটি অঙ্গে পরিপূর্ণ"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di reads the verse for what the creation was like. He created man, he writes, in the best of stature: complete in his limbs, full in all his parts, firm in his build. Then he adds a line that turns description into praise: the Originator, exalted is He, perfected his creation, and what a perfecting it was. Nothing in the gloss takes a side on Adam or the kind. It is about the work itself and how well it was done, which holds on either reading.",
+            "bn": "সা'দী আয়াতটি পড়েন সৃষ্টিটা কেমন হয়েছে সেই দিক থেকে। তিনি লেখেন, আল্লাহ মানুষকে সৃষ্টি করেছেন সর্বোত্তম গঠনে। তার অঙ্গপ্রত্যঙ্গ পূর্ণ, কোনো অংশ বাদ পড়েনি, তার কাঠামো মজবুত করে গাঁথা। তারপর তিনি এমন একটি বাক্য জুড়ে দেন, যা বর্ণনাকে প্রশংসায় বদলে দেয়: মহান স্রষ্টা নিজের এ সৃষ্টিকে নিখুঁত করেছেন, আর সে কী নিখুঁত করা! আদম (আঃ) নাকি গোটা মানবজাতি, সে প্রশ্নে তাঁর ব্যাখ্যা কোনো পক্ষ নেয় না। তাঁর কথা কাজটা নিয়ে, কাজটা কত সুন্দরভাবে হয়েছে তা নিয়ে, আর তা দুই পাঠেই খাটে।"
+          },
+          {
+            "en": "His phrase fi ahsani taqwim, in the best of stature, is the wording of another verse: laqad khalaqna al-insana fi ahsani taqwim, We have certainly created man in the best of stature (95:4). The point for the reader is close to the skin. The hands that hold the mushaf, the eyes that follow its lines, the tongue that recites it and the bones that carry a person to prayer: on this reading each belongs to the creation the verse names, made complete by its Maker.",
+            "bn": "তাঁর ব্যবহৃত কথা ফী আহসানি তাকবীম, অর্থাৎ সর্বোত্তম গঠনে, আরেকটি আয়াতের ভাষা: লাকাদ খালাকনাল ইনসানা ফী আহসানি তাকবীম, আমি মানুষকে সৃষ্টি করেছি সর্বোত্তম গঠনে (৯৫:৪)। পাঠকের জন্য কথাটা নিজের শরীরের মতোই কাছের। যে হাত মুসহাফ ধরে, যে চোখ তার লাইন ধরে এগোয়, যে জিহ্বা তা তিলাওয়াত করে, যে হাড় মানুষকে নামাজে দাঁড় করায়, এ পাঠে সবই আয়াতে বলা সেই সৃষ্টির অংশ। আর সবকিছুকে পূর্ণ করে গড়েছেন এর স্রষ্টা নিজেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Made, Then Given a Voice",
+          "bn": "সৃষ্টি, তারপর মুখে ভাষা"
+        },
+        "p": [
+          {
+            "en": "Al-Muyassar does not pause between this verse and the next. It glosses 55:3 and 55:4 together: He created man, and taught him to make clear what is in himself, as a mark that sets him apart from others. Creation and expression come in one breath, and the second is what distinguishes the first. On this reading the verse leans forward into its neighbour. The creature it names is the one that can say what is inside it, and that ability is given, not earned.",
+            "bn": "মুয়াসসার এ আয়াত আর পরের আয়াতের মাঝে থামে না। ৫৫:৩ ও ৫৫:৪ আয়াতের ব্যাখ্যা সে দেয় একসঙ্গে: তিনি মানুষ সৃষ্টি করেছেন, আর তাকে শিখিয়েছেন নিজের মনের কথা স্পষ্ট করে বলতে, যা তাকে অন্যদের থেকে আলাদা করে চেনায়। সৃষ্টি আর প্রকাশ একই নিঃশ্বাসে আসে। আর দ্বিতীয়টিই প্রথমটিকে আলাদা পরিচয় দেয়। এ পাঠে আয়াতটি সামনের আয়াতের দিকে ঝুঁকে থাকে। যে সৃষ্টির নাম এখানে এসেছে, সে নিজের ভেতরের কথা মুখে আনতে পারে। আর এ ক্ষমতা তার অর্জন নয়, তাকে দেওয়া হয়েছে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an reaches the same pairing by another road. Once man has been created, it says, uncountable bounties are given to him, but most of them, his food and water, his protection from cold and heat, his dwelling, are bounties in which all creatures are equal partners. Among the gifts peculiar to human beings, the knowledge of the Qur'an is mentioned first and the knowledge of expression follows, because benefiting from the Qur'an and passing it on to others both depend on the ability to express.",
+            "bn": "মাআরিফুল কুরআন অন্য পথে একই জোড়ায় পৌঁছায়। তার কথা, মানুষকে সৃষ্টি করার পর তাকে অগণিত নিয়ামত দেওয়া হয়েছে। তবে তার বেশির ভাগ, যেমন খাবার আর পানি, শীত-গরম থেকে বাঁচার ব্যবস্থা, থাকার জায়গা, এমন নিয়ামত যাতে সব প্রাণী সমান অংশীদার। যেসব দান শুধু মানুষের জন্য, তার মধ্যে কুরআনের জ্ঞানের কথা এসেছে প্রথমে, আর প্রকাশের জ্ঞান তার পরে। কারণ কুরআন থেকে উপকার নেওয়া আর অন্যের কাছে তা পৌঁছে দেওয়া, দুটোই নির্ভর করে মনের কথা প্রকাশ করতে পারার ওপর।"
+          },
+          {
+            "en": "Ma'arif takes bayan broadly, as every means of communication Allah created, speech and writing among them, along with the many languages and dialects of the world's nations, which it calls the practical working out of 2:31, where Allah taught Adam (AS) the names, all of them. What exactly al-bayan means is argued at the next verse: al-Hasan says speech, ad-Dahhak and Qatadah say the knowledge of good and evil, and Ibn Kathir weighs the two. That question belongs to 55:4 and is left there.",
+            "bn": "মাআরিফ বায়ান শব্দটিকে নেয় বিস্তৃত অর্থে: আল্লাহর সৃষ্টি করা ভাব বিনিময়ের সব মাধ্যম, যেমন মুখের কথা আর লেখা। সঙ্গে দুনিয়ার নানা জাতির নানা ভাষা আর উপভাষা। মাআরিফের মতে এসব ২:৩১ আয়াতেরই বাস্তব রূপ, যেখানে আল্লাহ আদম (আঃ)-কে সব কিছুর নাম শিখিয়েছিলেন। আল-বায়ান ঠিক কী, সে তর্ক পরের আয়াতের। হাসান বলেন কথা বলা, দাহহাক ও কাতাদা বলেন ভালো-মন্দের জ্ঞান, আর ইবন কাসীর দুটিকে মেপে দেখেন। প্রশ্নটি ৫৫:৪ আয়াতের, সেখানেই তা থাকুক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A List With Your Name",
+          "bn": "তালিকায় আপনার নামও"
+        },
+        "p": [
+          {
+            "en": "No commentary fetched for this verse attaches a hadith to it. The narrations Ibn Kathir brings at the head of the surah concern the surah as a whole and its refrain, and they are taken up with 55:1 and 55:13. What the sources do give is enough to work with: a creation named among mercies, a question over who is meant that at-Tabari leaves open, a body built complete, and an order in which the Book comes before the people it was sent to.",
+            "bn": "এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি। সূরার শুরুতে ইবন কাসীর যেসব বর্ণনা আনেন, সেগুলো গোটা সূরা আর তার বারবার ফিরে আসা প্রশ্নটি নিয়ে, আর সেগুলোর আলোচনা আছে ৫৫:১ ও ৫৫:১৩ আয়াতে। সূত্রগুলো যা দেয়, তা নিয়েই কাজ চলে। রহমতের তালিকায় নাম পাওয়া এক সৃষ্টি। কে উদ্দেশ্য, সে প্রশ্ন, যা তাবারী খোলা রেখেছেন। পূর্ণ করে গড়া এক দেহ। আর এমন এক ক্রম, যেখানে কিতাব আসে তাদের আগে, যাদের কাছে তা পাঠানো হয়েছে।"
+          },
+          {
+            "en": "That order asks something of us. If the Qur'an is named first because it is the purpose of our creation, then a life that keeps the Qur'an at its edges has the list the wrong way round. Ma'arif ends its passage on these verses with the words of 23:14: so blessed is Allah, the best of creators. That is the fitting reply to khalaqa al-insan. Nobody argues with having been made. The right response is to praise the Maker and to ask what we were made for.",
+            "bn": "এই ক্রম আমাদের কাছে কিছু দাবি করে। আমাদের সৃষ্টির উদ্দেশ্য বলেই যদি কুরআনের নাম আগে এসে থাকে, তবে যে জীবনে কুরআন পড়ে থাকে এক কোণে, সে জীবন তালিকাটা উল্টো করে রেখেছে। মাআরিফ এ আয়াতগুলোর আলোচনা শেষ করে ২৩:১৪ আয়াতের কথা দিয়ে: কাজেই সর্বোত্তম স্রষ্টা আল্লাহ কতই না বরকতময়! খালাকাল ইনসান শোনার পর এটাই মানানসই জবাব। আমাদের বানানো হয়েছে, এ নিয়ে তর্ক চলে না। সঠিক জবাব হলো স্রষ্টার প্রশংসা করা, আর নিজেদের জিজ্ঞেস করা, আমাদের কীসের জন্য বানানো হলো।"
+          },
+          {
+            "en": "In practice the verse can be carried in small acts. Thank Allah, by name and limb by limb, for a body you did not design. Give the Qur'an a place in the day before other things fill it, since it stands first in the list. And when you speak, remember that the very next verse sets the gift of clear expression right after your creation. The Most Merciful made you, and made you to receive His Book: two words, read slowly, say no less than that.",
+            "bn": "বাস্তব জীবনে আয়াতটি বহন করা যায় ছোট ছোট আমলে। যে শরীরের নকশা আপনি করেননি, তার জন্য আল্লাহর শোকর করুন, প্রতিটি অঙ্গের নাম ধরে। দিনের অন্য কাজ জায়গা দখল করার আগেই কুরআনকে তার জায়গা দিন, কারণ তালিকায় তার স্থান সবার আগে। আর কথা বলার সময় মনে রাখুন, ঠিক পরের আয়াতটিই আপনার সৃষ্টির পরপর স্পষ্ট করে বলার দানের কথা রেখেছে। পরম দয়ালু আপনাকে বানিয়েছেন, আর বানিয়েছেন তাঁর কিতাব গ্রহণ করার জন্য। দুটি শব্দ ধীরে পড়লে এর চেয়ে কম কিছু বলে না।"
+          }
+        ]
+      }
+    ]
+  },
   "55:5": {
     "sections": [
       {
