@@ -57955,6 +57955,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let the rest that the Garden promises, already set out, move you to make rest ready for others now, and to put things back where others can find them.",
     "lessonBn": "জান্নাতে আগে থেকে সাজানো যে বিশ্রামের প্রতিশ্রুতি, তা যেন আপনাকে এখনই অন্যের জন্য আরামের ব্যবস্থা করতে আর জিনিস জায়গামতো গুছিয়ে রাখতে উদ্বুদ্ধ করে, যাতে অন্যরা সহজে খুঁজে পায়।"
+  },
+  "88:13": {
+    "reflectionEn": "A few verses earlier the surah showed faces that worked hard and came out exhausted. Now it shows a place to sit. In the Garden there are couches, and they are raised high. Who raised them, the verse does not say; the seat is simply there, made ready before anyone arrives. One commentator says the height is so that the one seated can take in, with his own eyes, everything his Lord has given him. I spend much of my life working for a better seat in this world, a higher desk, a softer chair, a place nearer the front. Which seat am I really striving for? And when I sit down to rest today, do I remember who gave me the rest?",
+    "reflectionBn": "কয়েক আয়াত আগে সূরাটি দেখিয়েছে এমন কিছু মুখ, যারা খেটে খেটে ক্লান্ত হয়ে পড়েছে। এবার দেখাচ্ছে বসার জায়গা। জান্নাতে আছে খাট, আর সেগুলো উঁচু করে রাখা। কে উঁচু করেছেন, আয়াত তা বলে না। আসনটা কেবল আছে, কেউ পৌঁছানোর আগেই প্রস্তুত। এক তাফসীরকার বলেন, এই উচ্চতা যাতে সেখানে বসা মানুষটি নিজের চোখে দেখে নিতে পারে, তার রব তাকে কী কী দিয়েছেন। দুনিয়াতে ভালো একটা আসনের জন্য আমি জীবনের কত সময় খাটি। আরও উঁচু চেয়ার, আরও নরম গদি, সামনের সারিতে একটু জায়গা। আসলে কোন আসনের জন্য আমি খাটছি? আর আজ যখন বিশ্রামে বসব, মনে পড়বে কি, এই বিশ্রাম কে দিলেন?",
+    "pointsEn": [
+      "What am I working hardest for this month, and would I be content to meet that effort again on the Day the surah describes?",
+      "Which seat in this world, a position, a title, a place at the front, have I wanted more than the seat this verse promises?",
+      "When I sit down to rest today, will I thank Allah for the chair, the roof and the quiet, or take them as mine by right?",
+      "The verse never says who raised the couches. Do I find it easy to receive a gift without knowing every detail of how it was prepared?",
+      "If the height of those seats is for seeing what was given, what good things around me today have I not yet stopped to see?"
+    ],
+    "pointsBn": [
+      "এ মাসে আমি সবচেয়ে বেশি খাটছি কীসের জন্য? সূরাটি যে দিনের কথা বলছে, সেদিন কি এই খাটুনির সঙ্গে আবার দেখা হলে আমি খুশি থাকব?",
+      "দুনিয়ার কোন আসন, কোনো পদ, কোনো উপাধি, সামনের সারির কোনো জায়গা, আমি এ আয়াতের প্রতিশ্রুত আসনের চেয়ে বেশি চেয়েছি?",
+      "আজ বিশ্রামে বসলে চেয়ার, মাথার উপর ছাদ আর একটু নীরবতার জন্য আমি কি আল্লাহর শুকরিয়া আদায় করব, নাকি এগুলোকে আমার পাওনা ধরে নেব?",
+      "খাটগুলো কে উঁচু করেছেন, আয়াত তা বলে না। কীভাবে প্রস্তুত হলো তার প্রতিটি খুঁটিনাটি না জেনেও কি আমি কৃতজ্ঞ মনে উপহার গ্রহণ করতে পারি?",
+      "সেই আসনের উচ্চতা যদি হয় যা দেওয়া হয়েছে তা দেখার জন্য, তবে আমার চারপাশের কোন কোন নিয়ামত আমি আজও থেমে দেখিনি?"
+    ],
+    "lessonEn": "Strive now for the seat Allah has already raised in the Garden, and thank Him today for every place of rest He gives you here.",
+    "lessonBn": "জান্নাতে আল্লাহ যে আসন আগেই উঁচু করে রেখেছেন, এখন থেকেই তার জন্য চেষ্টা করুন, আর দুনিয়ায় তিনি বিশ্রামের যে জায়গা দেন, আজই তার জন্য শুকরিয়া আদায় করুন।"
   }
 };
 

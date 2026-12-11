@@ -759,6 +759,130 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "88:13": {
+    "sections": [
+      {
+        "h": {
+          "en": "The First of Four Furnishings",
+          "bn": "চার আসবাবের প্রথমটি"
+        },
+        "p": [
+          {
+            "en": "Fiha sururun marfu'ah: in it are couches raised high. With this verse the description of the Garden turns from what is heard and the spring that flows to what is sat on. Four short verses follow one pattern, 88:13 to 88:16: a plural noun, then a passive participle telling what has been done to it. Couches raised, cups set in place, cushions lined up, carpets spread. This page takes only the first of the four, the couches; the cushions and carpets of 88:15 and 88:16 have their own place.",
+            "bn": "ফীহা সুরুরুম মারফূআহ: সেখানে আছে উঁচু করে রাখা খাট। এ আয়াতে এসে জান্নাতের বর্ণনা শোনার কথা আর বয়ে চলা ঝর্ণা ছেড়ে বসার জিনিসের দিকে ফেরে। ৮৮:১৩ থেকে ৮৮:১৬, এই চারটি ছোট আয়াত একই ছাঁচে গড়া। প্রথমে একটি বহুবচন বিশেষ্য, তারপর একটি কর্মবাচ্য বিশেষণ, যা বলে দেয় জিনিসটির সঙ্গে কী করা হয়েছে। খাট উঁচু করা, পানপাত্র সাজিয়ে রাখা, বালিশ সারি করে রাখা, গালিচা বিছিয়ে দেওয়া। এ লেখা চারটির কেবল প্রথমটি নিয়ে, অর্থাৎ খাট। ৮৮:১৫ ও ৮৮:১৬ আয়াতের বালিশ আর গালিচার আলোচনা আলাদা জায়গায়।"
+          },
+          {
+            "en": "Marfu'ah is a passive participle, raised, and the verse does not name who raised the couches or when. The seat is already in place before anyone sits on it. At-Tabari and as-Sa'di both begin with the word itself: surur is the plural of sarir, a couch or raised seat. As-Sa'di calls them majalis, places for sitting. Al-Qurtubi and the Muyassar gloss marfu'ah with a single word, 'aliyah, high. So the plain sense the commentators share is a seat lifted above the ground, and the questions begin after that.",
+            "bn": "মারফূআহ কর্মবাচ্য শব্দ, মানে যা উঁচু করা হয়েছে। কে উঁচু করলেন বা কখন, আয়াত তা বলে না। কেউ বসার আগেই আসন প্রস্তুত হয়ে আছে। তাবারী আর সা'দী দুজনেই শুরু করেন শব্দটা দিয়ে: সুরুর হলো সারীরের বহুবচন, অর্থাৎ খাট বা উঁচু আসন। সা'দী এগুলোকে বলেন মাজালিস, মানে বসার জায়গা। কুরতুবী আর মুয়াসসার মারফূআহর ব্যাখ্যা দেন এক শব্দে: আলিয়াহ, উঁচু। তাহলে তাফসীরকারদের সবার মিলিত সাদামাটা অর্থ হলো মাটি থেকে উপরে তোলা আসন। প্রশ্ন শুরু হয় এর পরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Raised So the Eye Can Reach",
+          "bn": "যতদূর চোখ যায়"
+        },
+        "p": [
+          {
+            "en": "Why raised? At-Tabari answers in one sentence. The couches are raised so that the believer, when he sits on them, sees all the bliss and dominion his Lord has granted him there, and his sight takes all of it in. The verb he uses, khawwalahu, means given and entrusted to him. In this reading the height serves sight: the one seated looks out over what was given to him, and none of it is out of view. The raised seat is a place to see the gift from, and the gift is named as his Lord's.",
+            "bn": "উঁচু কেন? তাবারী উত্তর দেন একটি বাক্যে। খাটগুলো উঁচু, যাতে মুমিন সেখানে বসলে তার রব তাকে জান্নাতে যত নিয়ামত আর রাজত্ব দিয়েছেন, সব দেখতে পায়, আর সবকিছু তার দৃষ্টির ভেতরে চলে আসে। তিনি যে ক্রিয়া ব্যবহার করেন, খাওয়ালাহু, তার মানে দান করা, হাতে তুলে দেওয়া। এই ব্যাখ্যায় উচ্চতার কাজ দেখা। বসা মানুষটি চোখ মেলে দেখে তাকে কী দেওয়া হয়েছে, আর তার কিছুই দৃষ্টির বাইরে থাকে না। উঁচু আসন তাই দান দেখার জায়গা, আর দানটা যে তার রবের, সে কথাও বাক্যে স্পষ্ট।"
+          },
+          {
+            "en": "Al-Qurtubi glosses the word with a single adjective, high, and then adds a report on the measure of that height. He introduces it with ruwiya, 'it is narrated', names no one for it and gives no chain or grading. It is mentioned here only so that the reader knows it exists, and nothing on this page rests on it. At-Tabari's reason, by contrast, is given in his own voice as the sense of the word, and it is the only reason for the height that any commentator read for this verse states in his own words.",
+            "bn": "কুরতুবী শব্দটির অর্থ বলেন এক বিশেষণে, উঁচু। তারপর সেই উচ্চতার মাপ নিয়ে একটি বর্ণনা যোগ করেন। শুরু করেন রুউইয়া, অর্থাৎ 'বর্ণিত আছে' বলে। কার কাছ থেকে, তা বলেন না, সনদ বা মানও দেন না। পাঠক যেন জানেন এমন একটি বর্ণনা আছে, কেবল সে জন্যই এখানে এর উল্লেখ। এ লেখার কোনো কথা এর উপর দাঁড়িয়ে নেই। তাবারীর কারণটি অবশ্য ভিন্ন। সেটা তিনি দেন নিজের কথায়, শব্দের অর্থ হিসেবেই। এ আয়াতের জন্য পড়া তাফসীরকারদের মধ্যে উচ্চতার কারণ নিজের ভাষায় বলেছেন কেবল তিনিই।"
+          },
+          {
+            "en": "Who is the one seated? The verse does not say; the commentators supply it. At-Tabari names him al-mu'min, the believer. The line Ibn Kathir reports calls him wali Allah, the friend of Allah, and the Muyassar, in its paraphrase of the passage, speaks of the faces of the believers. At-Tabari's two nouns for what that person sees are na'im and mulk, bliss and dominion: comforts to enjoy, and a domain held. Yet both sit under the same verb, what his Lord granted him, so the dominion is a gift before it is a possession.",
+            "bn": "বসে কে? আয়াত বলে না, তাফসীরকারেরা বলেন। তাবারী তাকে বলেন আল-মুমিন, ঈমানদার। ইবন কাসীর যে বর্ণনা আনেন, তাতে তিনি ওয়ালিয়্যুল্লাহ, আল্লাহর ওলী। মুয়াসসার পুরো অংশের ব্যাখ্যায় বলে মুমিনদের মুখের কথা। সেই মানুষটি যা দেখে, তাবারী তার জন্য দুটি বিশেষ্য ব্যবহার করেন: নাঈম আর মুলক, নিয়ামত আর রাজত্ব। একদিকে উপভোগের আরাম, অন্যদিকে নিজের অধিকারে থাকা এক রাজ্য। তবু দুটিই বাঁধা একই ক্রিয়ায়: যা তার রব তাকে দান করেছেন। রাজত্বটা তাই মালিকানা হওয়ার আগে দান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Height That Is Also Softness",
+          "bn": "উচ্চতার সঙ্গে কোমলতা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di explains how the couches are raised rather than why. They are elevated in themselves, he says, and also by what is spread on them: soft bedding, easy to sit and lie on. So in his reading part of the height is the height of layered comfort. The seat is lifted by its own frame, and lifted again by the softness laid over it. He adds nothing further, and his two short clauses are all the description he gives of the couches.",
+            "bn": "উঁচু কেন, তার চেয়ে কীভাবে উঁচু, সা'দী সেটা ব্যাখ্যা করেন। তাঁর কথায় খাটগুলো নিজেরাই উঁচু, আবার উঁচু তাদের উপর বিছানো জিনিসের কারণেও। সেই বিছানা নরম, বসতে বা শুতে আরাম। তাঁর ব্যাখ্যায় তাই উচ্চতার একটা অংশ আসে স্তরে স্তরে সাজানো আরাম থেকে। আসন একবার উঁচু হয় নিজের কাঠামোয়, আরেকবার উপরে পাতা কোমলতায়। এর বেশি তিনি কিছু যোগ করেন না। খাটের বর্ণনা বলতে তাঁর কাছে এই দুটি ছোট বাক্যাংশই।"
+          },
+          {
+            "en": "Ibn Kathir's Arabic gathers four descriptions into one line: high, soft and delightful, with many furnishings, and raised in their build. He then adds that the wide-eyed hur are upon them, and says no more about that. His list and as-Sa'di's meet at one point: both bring the bedding into their account of the couches, so that comfort stands beside height, and as-Sa'di goes further by counting the bedding as part of what raises them. Where at-Tabari explains what the height is for, these two describe what it is like.",
+            "bn": "ইবন কাসীরের আরবি তাফসীর একটি লাইনেই চারটি বর্ণনা একসঙ্গে আনে: উঁচু, নরম ও আরামদায়ক, অনেক বিছানাপত্রে সাজানো, আর গড়নে উঁচু। তারপর তিনি যোগ করেন, এগুলোর উপর থাকবে ডাগর চোখের হূর। এ বিষয়ে আর কিছু বলেন না। তাঁর তালিকা আর সা'দীর ব্যাখ্যা এক জায়গায় মেলে। দুজনেই খাটের বর্ণনায় বিছানাপত্রের কথা আনেন, ফলে উচ্চতার পাশে আরামও জায়গা পায়। সা'দী আরেক ধাপ এগিয়ে বিছানাকেও খাট উঁচু হওয়ার কারণের মধ্যে গোনেন। তাবারী বলেন উচ্চতা কীসের জন্য। এই দুজন বলেন, খাটগুলো দেখতে কেমন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "High, or Laid One Upon Another?",
+          "bn": "উঁচু, নাকি একটির উপর আরেকটি?"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does not stop at height. After giving his own explanation, he records a second view, introduced with qila, 'it was said': that marfu'ah here means mawdunah. He carries it from Ibn 'Abbas (RA) through a family chain: Muhammad ibn Sa'd from his father, from his uncle, and so on back through their forebears to Ibn 'Abbas. At-Tabari attaches no grading to it, so it is mentioned here as a report he carries and not quoted or built on.",
+            "bn": "তাবারী উচ্চতায় থেমে থাকেন না। নিজের ব্যাখ্যা দেওয়ার পর তিনি আরেকটি মত উল্লেখ করেন, শুরু করেন কীলা দিয়ে, অর্থাৎ 'বলা হয়েছে'। সেই মতে এখানে মারফূআহর অর্থ মাওদূনাহ। মতটি তিনি আনেন ইবন আব্বাস (রাঃ) থেকে, এক পারিবারিক সূত্রে। মুহাম্মাদ ইবন সা'দ বর্ণনা করেন তাঁর পিতা থেকে, পিতা তাঁর চাচা থেকে, এভাবে পূর্বপুরুষদের হয়ে ইবন আব্বাস (রাঃ) পর্যন্ত। তাবারী এর কোনো মান উল্লেখ করেন না। তাই এখানে কেবল এটুকু বলা হলো যে বর্ণনাটি তিনি এনেছেন। এর ভাষা উদ্ধৃত করা হয়নি, এর উপর কিছু দাঁড় করানোও হয়নি।"
+          },
+          {
+            "en": "What does mawdunah mean? At-Tabari explains it where it occurs in the Qur'an's own wording, at 56:15: couches woven, one part worked into another, as the rings of a coat of mail are laid over one another and doubled. That verse has its own page on the word. Here the point is only the shape of the disagreement. One side reads marfu'ah as raised high; the other reads it as woven, layered one upon another. At-Tabari gives the first in his own voice and the second with qila, and he does not argue between them. This page does not either.",
+            "bn": "মাওদূনাহ মানে কী? শব্দটি কুরআনে সরাসরি এসেছে ৫৬:১৫ আয়াতে। সেখানে তাবারী এর ব্যাখ্যা দেন: বোনা খাট, যার এক অংশ আরেক অংশের ভেতরে গাঁথা, যেমন বর্মের কড়া একটির উপর আরেকটি বসিয়ে দ্বিগুণ করা হয়। শব্দটি নিয়ে সেই আয়াতের আলাদা আলোচনা আছে। এখানে কথা কেবল মতভেদের চেহারা নিয়ে। এক পক্ষ মারফূআহ পড়েন উঁচু অর্থে। অন্য পক্ষ পড়েন বোনা, একটির উপর আরেকটি স্তর অর্থে। প্রথমটি তাবারী বলেন নিজের ভাষায়, দ্বিতীয়টি আনেন কীলা দিয়ে। দুটির মধ্যে তিনি কোনো বিতর্কে যান না। এ লেখাও যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seats That Lower for Their Owner",
+          "bn": "মালিকের জন্য নেমে আসা আসন"
+        },
+        "p": [
+          {
+            "en": "If the couches are so high, how does anyone sit on them? Ibn Kathir answers with a word that marks a report, qalu, 'they said': whenever the friend of Allah wishes to sit on those high couches, they lower themselves for him. He does not say who 'they' are, and gives no chain. Al-Baghawi relays from Ibn 'Abbas (RA), with no chain either, a description of what the couches are made of and how they move when their owner comes. That report is mentioned here only; its details are not repeated.",
+            "bn": "খাট যদি এত উঁচু হয়, কেউ তাতে বসবে কীভাবে? ইবন কাসীর উত্তর দেন একটি শব্দ দিয়ে, যা বর্ণনার চিহ্ন: কালূ, অর্থাৎ 'তাঁরা বলেছেন'। আল্লাহর ওলী যখনই সেই উঁচু খাটে বসতে চাইবেন, খাটগুলো তাঁর জন্য নিচু হয়ে আসবে। 'তাঁরা' কারা, ইবন কাসীর তা বলেন না, কোনো সনদও দেন না। বাগাভী ইবন আব্বাস (রাঃ) থেকে, এটাও সনদ ছাড়া, খাটগুলো কী দিয়ে তৈরি আর মালিক এলে সেগুলো কীভাবে নড়ে, তার একটি বর্ণনা আনেন। সেই বর্ণনার কেবল উল্লেখ রইল এখানে। খুঁটিনাটি পুনরায় বলা হয়নি।"
+          },
+          {
+            "en": "The verb in Ibn Kathir's line, tawada'at, is the verb of humility: the couches make themselves low. It is worth noticing as a word, and no more, because the line is a report whose source is not named. The abridged English edition of Ibn Kathir keeps the same hedge, opening the line with 'They have mentioned'. The verse itself says only that the couches are raised. The page on 88:17 to 88:20 has already set out the link al-Qurtubi gives from Qatada and Muqatil between these couches and the camel that kneels and rises, so it is pointed to here and not told again.",
+            "bn": "ইবন কাসীরের বাক্যের ক্রিয়াটি তাওয়াদাআত, বিনয়ের ক্রিয়া। খাটগুলো নিজেদের নিচু করে। শব্দ হিসেবে এটা লক্ষ করার মতো, এর বেশি কিছু নয়, কারণ বাক্যটি এমন এক বর্ণনা, যার উৎসের নাম নেই। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণেও একই সাবধানতা আছে। সেখানেও বাক্যটি শুরু হয় 'তাঁরা উল্লেখ করেছেন' দিয়ে। আয়াত নিজে শুধু বলে, খাটগুলো উঁচু। কাতাদা আর মুকাতিলের সূত্রে কুরতুবী এই খাট আর হাঁটু গেড়ে বসা ও উঠে দাঁড়ানো উটের মধ্যে যে যোগসূত্র দেখান, তা ৮৮:১৭ থেকে ৮৮:২০ আয়াতের আলোচনায় আগেই এসেছে। তাই এখানে কেবল সেদিকে ইঙ্গিত করা হলো, আবার বলা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Seat After the Weariness",
+          "bn": "ক্লান্তির পরে একটি আসন"
+        },
+        "p": [
+          {
+            "en": "The surah sets its two groups of faces side by side. In 88:2 and 88:3 some faces are humbled, working hard and exhausted. In 88:8 and 88:9 other faces show pleasure and are content with their striving; those verses have their own pages. Only to the second group is a seat given. The Muyassar, paraphrasing 88:9 to 88:16 as one passage, reads that striving as striving in this world through acts of obedience, and then lists what the Garden holds for those faces, high couches among them.",
+            "bn": "সূরাটি দুই দল মুখকে পাশাপাশি দাঁড় করায়। ৮৮:২ ও ৮৮:৩ আয়াতে কিছু মুখ অবনত, খেটে খেটে ক্লান্ত। ৮৮:৮ ও ৮৮:৯ আয়াতে অন্য কিছু মুখ আনন্দে উজ্জ্বল, নিজেদের চেষ্টা-সাধনায় সন্তুষ্ট। সেই আয়াতগুলোর আলোচনা আলাদা জায়গায় আছে। আসন দেওয়া হয় কেবল দ্বিতীয় দলকে। মুয়াসসার ৮৮:৯ থেকে ৮৮:১৬ পর্যন্ত এক অংশ হিসেবে ব্যাখ্যা করে। সেখানে এই চেষ্টা মানে দুনিয়াতে আনুগত্যের আমলে চেষ্টা। তারপর তালিকা দেয়, জান্নাত সেই মুখগুলোর জন্য কী রেখেছে। উঁচু খাট তার একটি।"
+          },
+          {
+            "en": "The height also echoes the place. In 88:10 the Garden itself is called 'aliyah, high, and al-Qurtubi and the Muyassar gloss marfu'ah with that very word, so in their wording the seats repeat on a small scale the height of the Garden that holds them. The page on 88:8 has already discussed what the Garden's height means, in place and in worth, so that discussion is not repeated here; the echo of the word is the only point.",
+            "bn": "উচ্চতা জায়গাটারও প্রতিধ্বনি। ৮৮:১০ আয়াতে জান্নাতকেই বলা হয়েছে আলিয়াহ, উঁচু। আর কুরতুবী ও মুয়াসসার মারফূআহর অর্থ বলেন ঠিক এই শব্দেই। ফলে তাঁদের ভাষায় আসনগুলো ছোট পরিসরে সেই জান্নাতেরই উচ্চতা ফিরিয়ে আনে, যার ভেতরে সেগুলো রাখা। জান্নাতের উচ্চতা জায়গায় ও মর্যাদায় কী বোঝায়, সে আলোচনা ৮৮:৮ আয়াতের লেখায় আগেই হয়েছে। তাই এখানে তা আর বলা হলো না। কথা কেবল শব্দের এই একটি প্রতিধ্বনি নিয়ে।"
+          },
+          {
+            "en": "One more thing about the wording. The root of marfu'ah, r-f-', comes back a few verses later in 88:18, where the listener is asked to look at the sky and how it was raised, rufi'at. The surah uses the same root for a seat in the Garden and for the sky overhead. None of the commentaries read for this verse draws a lesson from that, so it is noted here as a feature of the text and left there. None of them attaches a hadith or an occasion of revelation to this verse either.",
+            "bn": "শব্দ নিয়ে আরেকটি কথা। মারফূআহর ধাতু র-ফ-আ কয়েক আয়াত পরে ৮৮:১৮ আয়াতে আবার আসে। সেখানে শ্রোতাকে আসমানের দিকে তাকাতে বলা হয়, দেখতে বলা হয় কীভাবে তা উঁচু করা হয়েছে, রুফিআত। জান্নাতের আসন আর মাথার উপরের আকাশ, দুটির জন্যই সূরা একই ধাতু ব্যবহার করেছে। এ আয়াতের জন্য পড়া কোনো তাফসীর এ থেকে কোনো শিক্ষা টানে না। তাই এখানে শুধু লেখার একটি বৈশিষ্ট্য হিসেবে কথাটা উল্লেখ করে রাখা হলো। এ আয়াতের সঙ্গে কোনো হাদীস বা নাযিলের প্রেক্ষাপটও ওই তাফসীরগুলোর কোনোটি জুড়ে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Looking Up From Where We Sit",
+          "bn": "যেখানে বসে আছি, সেখান থেকে"
+        },
+        "p": [
+          {
+            "en": "The verse gives three words and the commentators keep their notes short, so the reflection here stays close to what they said. At-Tabari's reason for the height is a reason about seeing: the person seated looks out over what his Lord gave him. That is a habit that can begin now. Most of us sit down many times a day, on a chair, a floor mat or a bus seat, and rarely look up from it at what we have been given. The verse invites that look before the Day it describes.",
+            "bn": "আয়াতে তিনটি মাত্র শব্দ, তাফসীরকারদের ব্যাখ্যাও সংক্ষিপ্ত। তাই এখানকার ভাবনাও তাঁদের কথার কাছাকাছি থাকছে। উচ্চতার যে কারণ তাবারী দেন, সেটা দেখার কারণ: বসা মানুষটি চোখ মেলে দেখে তার রব তাকে কী দিয়েছেন। এই অভ্যাস এখনই শুরু করা যায়। আমরা দিনে বহুবার বসি, চেয়ারে, মাদুরে, বাসের সিটে। কিন্তু সেখান থেকে চোখ তুলে খুব কমই দেখি, আমাদের কী দেওয়া হয়েছে। আয়াতটি যে দিনের কথা বলে, তার আগেই সেই দেখার দিকে ডাকে।"
+          },
+          {
+            "en": "The verse also never says who raised the couches. The seat is ready, and whoever sits on it did not build it. Much effort in this world goes into reaching a higher seat, a better post, a softer chair, a place nearer the front. The surah does not forbid that, but it places its raised seats after the faces content with their striving, not after the faces worn out by it. Which kind of striving fills my days is the question this verse leaves with its reader.",
+            "bn": "খাটগুলো কে উঁচু করেছেন, আয়াত সে কথাও বলে না। আসন প্রস্তুত, আর যে তাতে বসবে, সে নিজে তা বানায়নি। দুনিয়াতে অনেক খাটুনি যায় আরও উঁচু আসনে পৌঁছাতে। ভালো পদ, নরম চেয়ার, সামনের সারিতে একটু জায়গা। সূরা এসব নিষেধ করে না। তবে উঁচু আসনের কথা সে আনে চেষ্টায় সন্তুষ্ট মুখগুলোর পরে, খেটে ক্লান্ত মুখগুলোর পরে নয়। আমার দিনগুলো কোন ধরনের চেষ্টায় ভরা, এ আয়াত পাঠকের কাছে সেই প্রশ্নই রেখে যায়।"
+          }
+        ]
+      }
+    ]
+  },
   "88:15": {
     "sections": [
       {
