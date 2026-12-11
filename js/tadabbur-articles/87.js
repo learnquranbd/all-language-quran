@@ -159,6 +159,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "87:2": {
+    "sections": [
+      {
+        "h": {
+          "en": "Created, Then Made Even",
+          "bn": "সৃষ্টি, তারপর সুষম গড়ন"
+        },
+        "p": [
+          {
+            "en": "Alladhi khalaqa fa-sawwa: who created, and proportioned. Three Arabic words, and the first of the clauses that tell the listener who the Lord of 87:1 is. The command there was to glorify the name of your Lord, the Most High; here the surah begins to describe Him by what He has done. As-Sa'di reads it so. Part of glorifying Him, he says, is to mention His acts, and among those acts is that He created the creatures and proportioned them.",
+            "bn": "আল্লাযী খালাকা ফাসাওয়া: যিনি সৃষ্টি করেছেন, অতঃপর সুঠাম করেছেন। আরবিতে মাত্র তিনটি শব্দ। ৮৭:১ আয়াতে যে রবের কথা এসেছে, তিনি কে, সেই পরিচয় দেওয়া বাক্যগুলোর এটিই প্রথম। সেখানে হুকুম ছিল সুউচ্চ রবের নামের মহিমা ঘোষণার। এখানে সূরা তাঁর পরিচয় দিতে শুরু করে তাঁর কাজ দিয়ে। সা'দী আয়াতগুলো ঠিক এভাবেই পড়েন। তাঁর কথায়, রবের পবিত্রতা ঘোষণার মধ্যেই আছে তাঁর কাজগুলোর উল্লেখ। আর সেসব কাজের মধ্যে আছে এটাও যে তিনি সৃষ্টিকুলকে বানিয়েছেন, তারপর সেগুলোকে সুঠাম করেছেন।"
+          },
+          {
+            "en": "The verb khalaqa has no object in the verse. It does not say whom He created or what He proportioned, and the commentators supply the missing word at different widths. At-Tabari writes: who created things, al-ashya'. Ibn Kathir, in his Arabic tafsir, writes that He created the whole of creation and proportioned every created thing. The Muyassar and as-Sa'di both say the creatures. Az-Zajjaj, as al-Baghawi reports him, narrows it to the human being, and al-Kalbi, in the same place, to every being that has a soul.",
+            "bn": "আয়াতে খালাকা ক্রিয়ার কোনো কর্ম নেই। কাকে সৃষ্টি করলেন, কী সুঠাম করলেন, সে কথা বলা হয়নি। তাফসীরকারেরা ফাঁকটা পূরণ করেন, তবে একেকজন একেক মাপে। তাবারী লেখেন: যিনি বস্তুসমূহ (আল-আশইয়া) সৃষ্টি করেছেন। ইবন কাসীর তাঁর আরবি তাফসীরে বলেন, তিনি গোটা সৃষ্টিজগৎ বানিয়েছেন আর প্রতিটি সৃষ্ট জিনিসকে সুঠাম করেছেন। মুয়াসসার ও সা'দী দুজনেই বলেন সৃষ্টিকুল। বাগাভীর বর্ণনায় যাজ্জাজ পরিসরটা গুটিয়ে আনেন মানুষে। আর সেখানেই কালবী আনেন প্রাণ আছে এমন প্রতিটি সত্তায়।"
+          },
+          {
+            "en": "These glosses do not cancel each other. A verse that names no object can hold all of them: the heavens and the grass, the animal that breathes, the person listening. What the readings share is the shape of the sentence. First comes the bringing into being, then the fashioning of what was brought, with the particle fa tying the second act to the first. The sections that follow take the two verbs in turn, as the fetched commentators explain them.",
+            "bn": "পাশাপাশি রাখলে ব্যাখ্যাগুলো একটা আরেকটাকে বাতিল করে না। যে আয়াতে কর্মের নাম নেই, তাতে সবগুলোরই জায়গা হয়ে যায়: আকাশ আর ঘাস, শ্বাস নেওয়া প্রাণী, আর যে মানুষটি এখন শুনছে, সে-ও। সব ব্যাখ্যায় যা অভিন্ন, তা বাক্যের গড়ন। আগে অস্তিত্বে আনা, তারপর যা আনা হলো তাকে গড়ে তোলা। মাঝখানে 'ফা' অব্যয় দ্বিতীয় কাজটিকে প্রথমটির সঙ্গে বেঁধে দেয়। পরের অংশগুলো দুই ক্রিয়াকে একে একে দেখবে, এ আয়াতের জন্য সংগৃহীত তাফসীরগুলো যেভাবে ব্যাখ্যা করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Out of Nothing at All",
+          "bn": "শূন্য থেকে অস্তিত্বে"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an, which reads 87:2 and 87:3 together, explains khalaqa as more than making. On its account the word does not simply mean to make or to manufacture. It means to bring something out of pure non-existence into the realm of existence, without the help of any pre-existing matter. It then adds a note on usage: if a thing is made with the help of some pre-existing matter, it cannot be called creation in the original sense of the word.",
+            "bn": "মাআরিফুল কুরআন ৮৭:২ ও ৮৭:৩ আয়াত একসঙ্গে পড়ে, আর খালাকা শব্দকে নিছক বানানোর চেয়ে বেশি কিছু বলে ব্যাখ্যা করে। তার মতে শব্দটির মানে কেবল তৈরি করা বা নির্মাণ করা নয়। মানে হলো, আগে থেকে থাকা কোনো উপাদানের সাহায্য ছাড়াই কোনো কিছুকে নিখাদ অনস্তিত্ব থেকে অস্তিত্বের জগতে নিয়ে আসা। এরপর শব্দের ব্যবহার নিয়ে সে একটা কথা যোগ করে। আগে থেকে থাকা উপাদান দিয়ে যদি কিছু বানানো হয়, মূল অর্থে তাকে সৃষ্টি বলা যায় না।"
+          },
+          {
+            "en": "This is Ma'arif's definition, and it is given here as his, not as the only sense the Arabic word can bear. None of the other commentaries fetched for this verse stops to define khalaqa at all; they pass straight to the second verb. Ma'arif draws a conclusion from its reading: this is not within the power of anyone else, for only the perfect power of Allah brings things into existence, whenever He wills, without the help of any pre-existing matter.",
+            "bn": "সংজ্ঞাটি মাআরিফুল কুরআনের, আর এখানে তা তারই বলে উল্লেখ করা হলো। আরবি শব্দটির এটাই একমাত্র সম্ভাব্য অর্থ, এমন দাবি এখানে নেই। এ আয়াতের জন্য সংগৃহীত বাকি তাফসীরগুলোর কোনোটিই খালাকার সংজ্ঞা দিতে থামে না, সোজা চলে যায় দ্বিতীয় ক্রিয়ায়। নিজের ব্যাখ্যা থেকে মাআরিফ একটা সিদ্ধান্ত টানে: এ কাজ আর কারও সাধ্যে নেই। কেবল আল্লাহর পূর্ণ কুদরতই, যখন তিনি চান, পূর্ববর্তী কোনো উপাদান ছাড়া জিনিসকে অস্তিত্বে আনে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Evenness and Excellence",
+          "bn": "সমতা, আবার সৌকর্য"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's comment on the second verb ends in a two-word definition: at-taswiya at-ta'dil, proportioning is making even. He reads the verse as: who created things, then proportioned their creation and made it even. Al-Qurtubi gives the same sense from the other side. He proportioned what He made, he writes, so that there was no tathbij, no disorder, in its making. Where at-Tabari names what the verb puts in, al-Qurtubi names what it keeps out, and the two glosses meet in the idea of balance.",
+            "bn": "দ্বিতীয় ক্রিয়ার ব্যাখ্যা তাবারী শেষ করেন দুই শব্দের একটি সংজ্ঞায়: আত-তাসওয়িয়া আত-তা'দীল, অর্থাৎ সুঠাম করা মানে সমান ও সুষম করা। তাঁর পাঠে আয়াতের অর্থ: যিনি বস্তুসমূহ সৃষ্টি করেছেন, তারপর সেগুলোর গড়ন সুঠাম ও সুষম করেছেন। কুরতুবী একই কথা বলেন উল্টো দিক থেকে। তিনি যা বানিয়েছেন তা সুঠাম করেছেন, ফলে তার গড়নে কোনো তাসবীজ, কোনো এলোমেলো ভাব নেই। তাবারী বলেন ক্রিয়াটি কী যোগ করে, কুরতুবী বলেন কী বাদ রাখে। দুজনের কথা গিয়ে মেলে ভারসাম্যের ধারণায়।"
+          },
+          {
+            "en": "A second group of glosses leans towards excellence. Ibn Kathir, in his Arabic tafsir, says He proportioned every created thing in the best of shapes. As-Sa'di explains the verb as: He perfected them and made their creation beautiful. The Muyassar, reading the passage as a whole, says almost the same: He created the creatures, then perfected their making and made it beautiful. Al-Qurtubi's report from Ibn 'Abbas (RA) runs the same way: He made beautiful what He created.",
+            "bn": "আরেক দল ব্যাখ্যার ঝোঁক সৌকর্যের দিকে। ইবন কাসীর তাঁর আরবি তাফসীরে বলেন, তিনি প্রতিটি সৃষ্ট জিনিসকে সুন্দরতম আকৃতিতে সুঠাম করেছেন। সা'দীর ব্যাখ্যা: তিনি সেগুলোকে নিখুঁত করেছেন আর সুন্দর করে গড়েছেন। মুয়াসসার পুরো অংশটা একসঙ্গে পড়ে প্রায় একই কথা বলে: তিনি সৃষ্টিকুল বানিয়েছেন, তারপর তাদের গড়ন নিখুঁত ও সুন্দর করেছেন। কুরতুবী ইবন আব্বাস (রাঃ) থেকে যে বর্ণনা আনেন, তা-ও একই সুরে: তিনি যা সৃষ্টি করেছেন, তাকে সুন্দর করেছেন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an joins the two strands. It says the word comes from taswiyah, which literally means to make well or equal, and takes the verse to mean that Allah made the constitution of everything symmetrical, consistent in its several parts: the body's structure, its shape and size, its limbs and organs. Evenness and excellence are not rival readings in these texts. Nothing in the fetched commentaries sets them against each other.",
+            "bn": "মাআরিফুল কুরআন দুই ধারাকে এক জায়গায় আনে। তার মতে শব্দটি এসেছে তাসওয়িয়া থেকে, যার আক্ষরিক অর্থ ঠিকঠাক করা বা সমান করা। সে অনুযায়ী আয়াতের মানে: আল্লাহ প্রতিটি জিনিসের গঠনকে সুসমঞ্জস করেছেন, তার নানা অংশে মিল রেখেছেন। দেহের কাঠামো, আকার আর মাপ, অঙ্গ আর প্রত্যঙ্গ, সবখানে। এসব তাফসীরে সমতা আর সৌকর্য পরস্পরবিরোধী দুই পাঠ নয়। সংগৃহীত তাফসীরগুলোর কোথাও একটাকে আরেকটার বিপরীতে দাঁড় করানো হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Six Answers in al-Qurtubi",
+          "bn": "কুরতুবীর ছয়টি জবাব"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi opens by saying that the meaning of taswiya has already been explained at al-Infitar and elsewhere. Then, after his own gloss, he sets out what the proportioning touched, in six reports. From Ibn 'Abbas (RA): He made beautiful what He created. From az-Zajjaj: He made his stature balanced. From ad-Dahhak: He created Adam (AS) and proportioned his making. The first is the widest and speaks of whatever was created. The second brings the verse down to the human being, and the third to the first human.",
+            "bn": "কুরতুবী শুরুতেই বলেন, তাসওয়িয়ার অর্থ সূরা ইনফিতারে ও অন্য জায়গায় আগেই ব্যাখ্যা করা হয়েছে। তারপর নিজের ব্যাখ্যার পর তিনি ছয়টি বর্ণনায় দেখান, সুঠাম করার কাজটা কীসের উপর পড়েছে। ইবন আব্বাস (রাঃ) থেকে: তিনি যা সৃষ্টি করেছেন, তাকে সুন্দর করেছেন। যাজ্জাজ থেকে: তিনি তার দেহের গড়ন সুষম করেছেন। দাহহাক থেকে: তিনি আদম (আঃ)-কে সৃষ্টি করেছেন, তারপর তাঁর গড়ন সুঠাম করেছেন। প্রথমটির পরিসর সবচেয়ে বড়, যা কিছু সৃষ্টি হয়েছে সবই তার আওতায়। দ্বিতীয়টি আয়াতকে নামিয়ে আনে মানুষে, তৃতীয়টি প্রথম মানুষে।"
+          },
+          {
+            "en": "Three further readings come under qila, it is said, with no name attached. In the first, He created in the loins of the fathers and proportioned in the wombs of the mothers. In the second, He created the bodies and proportioned the understandings. In the third, He created the human being and made him ready for taklif, the bearing of religious obligation. Each moves the word to a new place: from the finished body to its forming before birth, from the body to the mind, and from the mind to responsibility.",
+            "bn": "এরপর আরও তিনটি পাঠ আসে কীলা, অর্থাৎ 'বলা হয়' কথাটি দিয়ে, কারও নাম ছাড়া। প্রথমটিতে: তিনি সৃষ্টি করেছেন পিতাদের পৃষ্ঠদেশে, আর সুঠাম করেছেন মায়েদের গর্ভে। দ্বিতীয়টিতে: তিনি দেহ সৃষ্টি করেছেন, আর বোধশক্তিকে সুষম করেছেন। তৃতীয়টিতে: তিনি মানুষ সৃষ্টি করেছেন, আর তাকে তাকলীফের, মানে শরীয়তের দায়িত্ব বহনের উপযুক্ত করে তৈরি করেছেন। প্রতিটি পাঠ শব্দটিকে নতুন জায়গায় নিয়ে যায়। পূর্ণ দেহ থেকে জন্মের আগের গঠনে, দেহ থেকে বুদ্ধিতে, আর বুদ্ধি থেকে দায়িত্বে।"
+          },
+          {
+            "en": "Al-Qurtubi lists the six and chooses none of them, and nothing in the other tafsirs fetched here decides between them. What the list does show is how much the commentators heard inside a single verb. The same word, sawwa, was taken by some as the shaping of limbs, by some as the forming of a child in the womb, by some as the forming of understanding, and by others as preparation for obligation.",
+            "bn": "কুরতুবী ছয়টি পাঠই উল্লেখ করেন, কোনোটিকে বেছে নেন না। এখানে সংগৃহীত অন্য তাফসীরগুলোতেও এমন কিছু নেই যা এগুলোর মধ্যে মীমাংসা করে দেয়। তালিকাটা অন্তত এটুকু দেখায় যে একটিমাত্র ক্রিয়ার মধ্যে তাফসীরকারেরা কত কিছু শুনেছেন। সাওয়া শব্দটিকে কেউ নিয়েছেন অঙ্গের গড়ন হিসেবে, কেউ গর্ভে শিশুর গঠন হিসেবে, কেউ বোধশক্তির গঠন হিসেবে, আবার কেউ দায়িত্ব বহনের প্রস্তুতি হিসেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hands, Feet and Eyes",
+          "bn": "দুই হাত, দুই পা, দুই চোখ"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi gives two names on the verse. Al-Kalbi said: He created every being that has a soul, and proportioned the hands, the feet and the eyes. Az-Zajjaj said: He created the human being even, mustawiyan, and the meaning of sawwa is that He made his stature balanced. Al-Kalbi's reading reaches past humans to every creature with a soul, and then points to particular parts. Each of the three nouns he uses is in the Arabic dual: two hands, two feet, two eyes.",
+            "bn": "বাগাভী এ আয়াতে দুজনের নাম আনেন। কালবী বলেছেন: তিনি প্রাণ আছে এমন প্রতিটি সত্তা সৃষ্টি করেছেন, আর হাত, পা ও চোখকে সুঠাম করেছেন। যাজ্জাজ বলেছেন: তিনি মানুষকে সোজা ও সুষম (মুসতাওয়িয়ান) করে সৃষ্টি করেছেন, আর সাওয়ার মানে, তিনি তার দেহের গড়ন সুষম করেছেন। কালবীর পাঠ মানুষ ছাড়িয়ে প্রাণবিশিষ্ট সব সৃষ্টির কাছে পৌঁছে যায়, তারপর দেখিয়ে দেয় নির্দিষ্ট কিছু অঙ্গ। তিনি যে তিনটি বিশেষ্য ব্যবহার করেন, আরবিতে সবগুলোই দ্বিবচন: দুই হাত, দুই পা, দুই চোখ।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an makes a similar point about the limbs. It says that man and every other animal is adapted to the requirements of wisdom, and that the hands and legs, the tips of the fingers and toes, have joints with different types of springy connective tissue that make it possible to bend and fold in different ways. It goes on to say that if we look at any other limb or organ of the human body, its symmetry and balance baffle the imagination. The description is Ma'arif's own.",
+            "bn": "অঙ্গপ্রত্যঙ্গ নিয়ে মাআরিফুল কুরআনও কাছাকাছি কথা বলে। তার বক্তব্য, মানুষ আর অন্য প্রতিটি প্রাণীকে হিকমতের চাহিদা অনুযায়ী গড়া হয়েছে। হাত আর পা, হাত ও পায়ের আঙুলের ডগা পর্যন্ত, এমন গাঁট দিয়ে জোড়া যার ভেতরে নানা ধরনের স্থিতিস্থাপক সংযোজক কলা আছে। সেগুলোর কারণে অঙ্গগুলো নানাভাবে বাঁকানো ও ভাঁজ করা যায়। এরপর সে বলে, মানবদেহের অন্য যে-কোনো অঙ্গের দিকে তাকালেও তার সামঞ্জস্য আর ভারসাম্য কল্পনাকে হতবাক করে দেয়। বর্ণনাটি মাআরিফুল কুরআনের নিজস্ব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Else Sawwa Appears",
+          "bn": "সাওয়া আর কোথায় এসেছে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi's pointer to al-Infitar is worth following, though he gives no verse number. In that surah the word comes in 82:7, spoken to the human being directly: who created you, proportioned you, and balanced you. The same two verbs open the description, but there each carries the pronoun you, while here they stand with no object at all. Al-Infitar then adds a third verb, fa-'adalaka, and balanced you, which shares its root with ta'dil, the word at-Tabari uses to define taswiya.",
+            "bn": "কুরতুবী সূরা ইনফিতারের দিকে যে ইঙ্গিত দেন, তা অনুসরণ করার মতো, যদিও তিনি আয়াত নম্বর বলেননি। সে সূরায় শব্দটি এসেছে ৮২:৭ আয়াতে, সরাসরি মানুষকে সম্বোধন করে: যিনি তোমাকে সৃষ্টি করেছেন, তোমাকে সুঠাম করেছেন, তোমাকে ভারসাম্যপূর্ণ করেছেন। বর্ণনার শুরুতে সেই দুটি ক্রিয়াই, তবে সেখানে প্রতিটির সঙ্গে 'তোমাকে' জুড়ে আছে, আর এখানে কোনো কর্মই নেই। এরপর ইনফিতার তৃতীয় একটি ক্রিয়া যোগ করে, ফা-আদালাকা, তোমাকে ভারসাম্যপূর্ণ করেছেন। এর ধাতু আর তা'দীলের ধাতু একই, যে শব্দ দিয়ে তাবারী তাসওয়িয়ার সংজ্ঞা দেন।"
+          },
+          {
+            "en": "Elsewhere the verb follows the stages of a person's making. In 75:38 the clinging clot is created and proportioned, fa-khalaqa fa-sawwa, the very pair of 87:2. In 18:37 a believer asks his companion whether he has disbelieved in Him who created him from dust, then from a sperm-drop, then proportioned him as a man. In 32:9, after the proportioning, Allah breathes into the human being from the soul He created and makes for people hearing, sight and hearts, and the verse closes: little are you grateful.",
+            "bn": "অন্য আয়াতে এই ক্রিয়া মানুষ গড়ে ওঠার ধাপগুলো ধরে এগোয়। ৭৫:৩৮ আয়াতে রক্তপিণ্ডকে সৃষ্টি করা হয় ও সুবিন্যস্ত করা হয়: ফাখালাকা ফাসাওয়া, হুবহু ৮৭:২ আয়াতের জোড়া। ১৮:৩৭ আয়াতে এক মুমিন তার সঙ্গীকে জিজ্ঞেস করে, তুমি কি তাঁকে অস্বীকার করছ যিনি তোমাকে মাটি থেকে, তারপর শুক্রবিন্দু থেকে সৃষ্টি করেছেন, তারপর পূর্ণাঙ্গ পুরুষ বানিয়েছেন? ৩২:৯ আয়াতে সুঠাম করার পর আল্লাহ মানুষের ভেতরে তাঁর সৃষ্ট রূহ ফুঁকে দেন, আর মানুষকে দেন শোনার কান, দেখার চোখ আর অন্তর। আয়াতের শেষ কথা: তোমরা খুব কমই শুকরিয়া আদায় কর।"
+          },
+          {
+            "en": "In 91:7 the proportioning reaches the soul itself: by the soul and He who proportioned it. Set beside these verses, the breadth of al-Qurtubi's list has a precedent in the Qur'an's own usage. The word is used of the forming in the womb, of the grown man, and of the soul. None of the commentators fetched here draws these links for 87:2. They are simply the Qur'an's own uses of the word.",
+            "bn": "৯১:৭ আয়াতে সুঠাম করার কথা পৌঁছে যায় নফস পর্যন্ত: শপথ নফসের, আর তাঁর, যিনি তাকে সুঠাম করেছেন। এ আয়াতগুলো পাশাপাশি রাখলে বোঝা যায়, কুরতুবীর তালিকা যত দূর ছড়ানো, কুরআনের নিজের ব্যবহারেও তত দূর ছড়ানোর নজির আছে। শব্দটি এসেছে গর্ভের গঠন নিয়ে, পূর্ণবয়স্ক মানুষ নিয়ে, আর নফস নিয়ে। এখানে সংগৃহীত কোনো তাফসীরকার ৮৭:২ আয়াতের আলোচনায় এই যোগসূত্রগুলো টানেননি। এগুলো শব্দটির কুরআনি ব্যবহার মাত্র।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before Measure and Guidance",
+          "bn": "পরিমাপ ও পথনির্দেশের আগে"
+        },
+        "p": [
+          {
+            "en": "The next verse continues the description: wa-lladhi qaddara fa-hada, and who destined and then guided (87:3). The two verses are built alike, a relative pronoun followed by two verbs joined by fa. Ma'arif al-Qur'an reads them as four attributes in a row. Of the third, qaddara, it says the word is used here in the sense of to decree, and that the verse means nothing in the world was created without purpose: everything has been made for a specific purpose and given natural capacities to fit its function.",
+            "bn": "পরের আয়াত বর্ণনাটি চালিয়ে যায়: ওয়াল্লাযী কাদ্দারা ফাহাদা, যিনি নির্ধারণ করেছেন, তারপর পথ দেখিয়েছেন (৮৭:৩)। দুই আয়াতের গড়ন এক রকম। শুরুতে সম্বন্ধবাচক সর্বনাম, তারপর 'ফা' দিয়ে জোড়া দুটি ক্রিয়া। মাআরিফুল কুরআন এগুলোকে পরপর চারটি গুণ হিসেবে পড়ে। তৃতীয় গুণ কাদ্দারা সম্পর্কে তার বক্তব্য, এখানে শব্দটি ফয়সালা করা অর্থে এসেছে। আয়াতের মানে, দুনিয়ার কোনো কিছুই উদ্দেশ্যহীনভাবে সৃষ্টি হয়নি। প্রতিটি জিনিস বানানো হয়েছে নির্দিষ্ট উদ্দেশ্যে, আর তার কাজের উপযোগী স্বভাবগত সামর্থ্য দিয়ে।"
+          },
+          {
+            "en": "Ibn Kathir, in his English abridgement, sets a hadith under that next verse, not under this one. He cites Sahih Muslim from 'Abdullah ibn 'Amr (RA): Muslim 2653, on the measures of creation written long before the heavens and the earth were made. Its full wording is quoted in the reflection on 11:7 and is not repeated here. The report belongs with the measuring of 87:3, and Ibn Kathir places it there. None of the tafsirs fetched for 87:2 attaches a hadith to this verse itself.",
+            "bn": "ইবন কাসীর তাঁর ইংরেজি সংক্ষিপ্ত সংস্করণে একটি হাদীস এনেছেন পরের আয়াতের নিচে, এ আয়াতের নিচে নয়। তিনি সহীহ মুসলিম থেকে আবদুল্লাহ ইবন আমর (রাঃ)-এর বর্ণনা উল্লেখ করেন: মুসলিম ২৬৫৩, যার বিষয় আসমান ও যমীন সৃষ্টির বহু আগেই সৃষ্টিকুলের পরিমাপ লিখে রাখা। এর পুরো ভাষ্য ১১:৭ আয়াতের আলোচনায় উদ্ধৃত হয়েছে, এখানে আর পুনরাবৃত্তি করা হলো না। বর্ণনাটির জায়গা ৮৭:৩ আয়াতের পরিমাপ নির্ধারণের সঙ্গে, আর ইবন কাসীর সেখানেই এটি রেখেছেন। ৮৭:২ আয়াতের জন্য সংগৃহীত কোনো তাফসীর এ আয়াতের সঙ্গে সরাসরি কোনো হাদীস যুক্ত করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Frame Held in Trust",
+          "bn": "আমানত হিসেবে পাওয়া দেহ"
+        },
+        "p": [
+          {
+            "en": "What the verse asks of a reader begins with noticing. As-Sa'di counts the mention of His acts as part of glorifying Him, and the act named here is close at hand. A finger bends at its joint; the eyes come as a pair; the body stands upright. To look at one's own frame and say, in effect, He made this and then made it even, is to give the command of the previous verse something concrete to rest on.",
+            "bn": "আয়াতটি পাঠকের কাছে যা চায়, তার শুরু খেয়াল করা দিয়ে। সা'দীর হিসাবে রবের কাজগুলোর উল্লেখ তাঁর পবিত্রতা ঘোষণারই অংশ, আর এখানে যে কাজের কথা, তা একেবারে হাতের কাছে। আঙুল ভাঁজ হয় গাঁটে, চোখ আসে জোড়ায়, শরীর দাঁড়িয়ে থাকে সোজা হয়ে। নিজের দেহের দিকে তাকিয়ে মনে মনে বলা, এটা তিনি বানিয়েছেন, তারপর সুষম করেছেন, এতে আগের আয়াতের হুকুম দাঁড়ানোর মতো একটা শক্ত জমি পায়।"
+          },
+          {
+            "en": "Two cautions are worth adding. Nothing in these readings ranks people's bodies against each other. The proportioning they describe is the Creator's work in every creature, not a standard by which people are to be measured, and a body that differs from the common shape is no less His making. And al-Qurtubi's unnamed reading, that the human being was made ready for taklif, turns the gift into a trust. On that reading, limbs and understanding were balanced so that they could carry obligation.",
+            "bn": "এখানে দুটি সতর্কতা যোগ করা দরকার। এসব ব্যাখ্যার কোথাও মানুষের শরীরকে একটা আরেকটার সঙ্গে তুলনা করে উঁচু-নিচু করা হয়নি। যে সুঠাম গড়নের কথা তাফসীরকারেরা বলেন, তা প্রতিটি সৃষ্টিতে স্রষ্টার কাজ। মানুষকে মাপার কোনো মানদণ্ড নয়। যার শরীর সাধারণ গড়ন থেকে আলাদা, সে-ও তাঁর হাতেরই গড়া। আর কুরতুবীর নামহীন পাঠটি, যে মানুষকে তাকলীফের উপযুক্ত করে তৈরি করা হয়েছে, এই দানকে আমানতে পরিণত করে। সে পাঠ অনুযায়ী অঙ্গপ্রত্যঙ্গ আর বোধশক্তিকে সুষম করা হয়েছে, যাতে তারা দায়িত্বের ভার বইতে পারে।"
+          },
+          {
+            "en": "The surah itself does not linger. In three words it names the making of everything, and the description moves on to measure, to guidance and to pasture. A reader may linger where the verse does not. Waking in the morning, washing for prayer, bending in ruku': each moves a body that its Creator also proportioned. The answer the surah has already asked for is glory to the Lord, the Most High, and with it a thanks that shows in what that body is used for.",
+            "bn": "সূরা নিজে এখানে থামে না। তিনটি শব্দে সবকিছুর গড়ে ওঠার কথা বলে বর্ণনা এগিয়ে যায় পরিমাপে, পথনির্দেশে, চারণভূমিতে। আয়াত যেখানে থামে না, পাঠক সেখানে একটু থামতে পারেন। সকালে ঘুম থেকে ওঠা, নামাযের জন্য ওযু করা, রুকুতে ঝুঁকে পড়া, প্রতিটিতে নড়ে ওঠে এমন এক দেহ, যাকে যিনি সৃষ্টি করেছেন তিনিই সুঠাম করেছেন। সূরা আগেই যে জবাব চেয়ে রেখেছে, তা হলো সুউচ্চ রবের মহিমা ঘোষণা। সঙ্গে এমন শুকরিয়া, যা ফুটে ওঠে দেহটিকে কোন কাজে লাগানো হচ্ছে তাতে।"
+          }
+        ]
+      }
+    ]
+  },
   "87:4": {
     "sections": [
       {

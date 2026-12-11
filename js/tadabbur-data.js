@@ -57975,6 +57975,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Strive now for the seat Allah has already raised in the Garden, and thank Him today for every place of rest He gives you here.",
     "lessonBn": "জান্নাতে আল্লাহ যে আসন আগেই উঁচু করে রেখেছেন, এখন থেকেই তার জন্য চেষ্টা করুন, আর দুনিয়ায় তিনি বিশ্রামের যে জায়গা দেন, আজই তার জন্য শুকরিয়া আদায় করুন।"
+  },
+  "87:2": {
+    "reflectionEn": "The surah has just told me to glorify the name of my Lord, and now it says who He is: the One who created, and then proportioned. The verse names no object, so it reaches as wide as everything that exists and as close as my own hand. The joint that lets a finger bend, the frame that holds me upright, the mind that follows this sentence: none of it assembled itself, and none of it was put together carelessly. The verse does not ask me to rank my body against anyone else's. It asks me to see whose work I am, to thank Him for it, and to carry what He made even as something entrusted to me.",
+    "reflectionBn": "সূরাটি এইমাত্র আমাকে বলেছে আমার রবের নামের মহিমা ঘোষণা করতে। এবার বলছে তিনি কে: যিনি সৃষ্টি করেছেন, তারপর সুঠাম করেছেন। কাকে সৃষ্টি করেছেন, আয়াত তা বলে না। ফলে কথাটা যতদূর অস্তিত্ব আছে ততদূর ছড়িয়ে যায়, আবার আমার নিজের হাতের মতো কাছেও চলে আসে। আঙুল যে গাঁটে ভাঁজ হয়, যে কাঠামো আমাকে সোজা দাঁড় করিয়ে রাখে, যে মন এই বাক্যটা বুঝছে, এর কিছুই নিজে নিজে জোড়া লাগেনি, আর কোনোটাই হেলাফেলায় গড়া হয়নি। আয়াতটি আমাকে অন্যের শরীরের সঙ্গে নিজের শরীর মেপে দেখতে বলে না। বলে, আমি যেন চিনে নিই আমি কার হাতের কাজ, তাঁর শুকরিয়া আদায় করি, আর তিনি যা সুষম করে গড়েছেন তা আমানত হিসেবে বহন করি।",
+    "pointsEn": [
+      "When did I last look at my own hands, or notice my own breathing, and think of the One who made them rather than only of what they can do for me?",
+      "Is there something in how I was made that I resent or try to hide, and how would I see it if I remembered whose work it is?",
+      "Have I ever judged another person by their body, as if its shape were their own doing or a measure of their worth?",
+      "If my body and mind were made even and made ready to carry responsibility, what is one way I used them this week that I would not want to answer for?",
+      "Which of my daily words of praise could I tie, today, to one thing I can see in my own frame?"
+    ],
+    "pointsBn": [
+      "শেষ কবে নিজের হাতের দিকে তাকিয়ে, বা নিজের শ্বাস টের পেয়ে, আমি ভেবেছি কে এগুলো বানিয়েছেন? নাকি শুধু ভেবেছি এগুলো দিয়ে আমার কী কাজ হয়?",
+      "আমাকে যেভাবে গড়া হয়েছে, তার কোনো দিক কি আমি অপছন্দ করি বা লুকিয়ে রাখতে চাই? এটা কার হাতের কাজ মনে রাখলে সেটাকে আমি কীভাবে দেখতাম?",
+      "কারও শরীর দেখে কি আমি কখনো তাকে বিচার করেছি, যেন তার গড়ন তার নিজের কামাই, কিংবা তার মূল্যের মাপকাঠি?",
+      "আমার শরীর আর বুদ্ধিকে যদি সুষম করে গড়া হয়ে থাকে, দায়িত্ব বহনের উপযুক্ত করে, তাহলে এ সপ্তাহে কোন কাজে সেগুলো খাটিয়েছি যার জবাব দিতে আমি চাইব না?",
+      "প্রতিদিন যে তাসবীহ আমি পড়ি, তার কোনো একটাকে কি আজ নিজের শরীরের চোখে দেখা কোনো একটা জিনিসের সঙ্গে জুড়ে নিতে পারি?"
+    ],
+    "lessonEn": "See your own frame as the work of the One who created and proportioned it, thank Him for it, and use it as a trust rather than a possession.",
+    "lessonBn": "নিজের দেহকে দেখুন সেই সত্তার হাতের কাজ হিসেবে, যিনি একে সৃষ্টি করেছেন ও সুঠাম করেছেন। এর জন্য তাঁর শুকরিয়া আদায় করুন, আর একে নিজের সম্পত্তি নয়, আমানত হিসেবে ব্যবহার করুন।"
   }
 };
 
