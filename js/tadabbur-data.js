@@ -56783,6 +56783,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "You were made stage by stage, and chose none of the stages; let that move you to hold Allah in awe and worship Him alone.",
     "lessonBn": "আপনাকে গড়া হয়েছে ধাপে ধাপে, আর কোনো ধাপই আপনি বেছে নেননি; এ কথা ভেবে আল্লাহকে যথাযথ ভয় ও সম্মান করুন, আর ইবাদত করুন কেবল তাঁরই।"
+  },
+  "71:12": {
+    "reflectionEn": "After the rain comes the rest of the list: wealth, sons, gardens, rivers. Nuh is still quoting what he told his people, and every gift is spoken to them directly: for you, and for you again. They loved what they owned and the children who carried their name, and he did not mock that love. He showed them where it is answered. Ask your Lord's forgiveness, leave what you are upon, and the One you have been turning from is the One who extends all of this. They refused, and the same surah shows their wealth and children adding only to their loss. So I ask what I am really chasing, and whether I have looked for it at His door.",
+    "reflectionBn": "বৃষ্টির পর তালিকার বাকিটা আসে: ধনসম্পদ, পুত্রসন্তান, বাগান, নদী। নূহ (আঃ) তখনো রবের কাছে শোনাচ্ছেন, কওমকে তিনি কী বলেছিলেন। প্রতিটি দান সরাসরি তাদের উদ্দেশে: তোমাদের জন্য, আবারও তোমাদের জন্য। তারা নিজেদের সম্পদ ভালোবাসত, ভালোবাসত সেই সন্তানদের যারা তাদের নাম বয়ে নেবে। নূহ (আঃ) সে ভালোবাসাকে ঠাট্টা করেননি। তিনি দেখিয়ে দিয়েছেন, এ চাওয়ার জবাব কোথায় মেলে। রবের কাছে ক্ষমা চাও, যে পথে আছ তা ছাড়ো। যাঁর দিক থেকে মুখ ফিরিয়ে আছ, এসব তো তিনিই বাড়িয়ে দেন। তারা ফিরিয়ে দিল। আর একই সূরা দেখায়, তাদের ধন আর সন্তান কেবল তাদের ক্ষতিই বাড়িয়েছে। তাই নিজেকে জিজ্ঞেস করি, আমি আসলে কিসের পেছনে ছুটছি, আর সেটা কি কখনো তাঁর দরজায় খুঁজেছি?",
+    "pointsEn": [
+      "What do I want most from this world right now, and have I ever brought that want to Allah together with asking His forgiveness?",
+      "When I ask forgiveness, do I also leave what I am asking forgiveness for, or do I only say the words?",
+      "If my wealth and my children were weighed by what they add to me, would they add to my nearness to Allah or to my loss?",
+      "Have I ever looked at someone with less and assumed it was their sins, or at someone with more and assumed it was their goodness?",
+      "When I call someone to good, do I start from what they care about, or only from what I care about?"
+    ],
+    "pointsBn": [
+      "এ মুহূর্তে দুনিয়ার কোন জিনিসটা আমি সবচেয়ে বেশি চাই? সে চাওয়া কি কখনো ইস্তিগফারের সঙ্গে আল্লাহর কাছে নিয়ে গেছি?",
+      "ক্ষমা চাওয়ার সময় যে গুনাহর জন্য ক্ষমা চাই, সেটা কি ছেড়েও দিই, নাকি শুধু মুখে কথাটা বলি?",
+      "আমার সম্পদ আর সন্তানকে যদি মাপা হয় তারা আমাকে কী দিচ্ছে তা দিয়ে, তবে তারা কি আমাকে আল্লাহর কাছে নিচ্ছে, নাকি আমার ক্ষতি বাড়াচ্ছে?",
+      "কারও কম দেখে কি কখনো ধরে নিয়েছি এ তার গুনাহর ফল, কিংবা কারও বেশি দেখে ভেবেছি এ তার ভালো মানুষ হওয়ার প্রমাণ?",
+      "কাউকে ভালোর দিকে ডাকার সময় আমি কি তার মনের চাওয়া থেকে শুরু করি, নাকি শুধু নিজের চাওয়া থেকে?"
+    ],
+    "lessonEn": "Bring your needs for this world to Allah through sincere istighfar and leaving sin, and let whatever He gives draw you nearer to Him, never away.",
+    "lessonBn": "দুনিয়ার প্রয়োজন আল্লাহর কাছে নিয়ে যান খাঁটি ইস্তিগফার আর গুনাহ ছাড়ার পথে, আর তিনি যা দেন তা যেন আপনাকে তাঁর কাছে টানে, কখনো দূরে না সরায়।"
   }
 };
 

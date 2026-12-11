@@ -731,6 +731,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "71:12": {
+    "sections": [
+      {
+        "h": {
+          "en": "Four Gifts After the Rain",
+          "bn": "বৃষ্টির পরে আরও চার দান"
+        },
+        "p": [
+          {
+            "en": "Wa-yumdidkum bi-amwalin wa-banina wa-yaj'al lakum jannatin wa-yaj'al lakum anhara: and He will extend you with wealth and sons, and make gardens for you, and make rivers for you. The speaker is Nuh (AS). From 71:5 he has been reporting to his Lord how he called his people, and from 71:10 he quotes his own words to them: ask forgiveness of your Lord, for He has ever been much-forgiving. 71:11 promised rain from the sky in abundance. This verse finishes the list of what that asking would bring.",
+            "bn": "ওয়া ইউমদিদকুম বিআমওয়ালিন ওয়া বানীনা ওয়া ইয়াজআল লাকুম জান্নাতিন ওয়া ইয়াজআল লাকুম আনহারা: আর তিনি তোমাদের ধনসম্পদ ও পুত্রসন্তান দিয়ে বাড়িয়ে দেবেন, তোমাদের জন্য বাগান বানাবেন, তোমাদের জন্য নদী বইয়ে দেবেন। কথাগুলো নূহ (আঃ)-এর। ৭১:৫ থেকে তিনি রবকে জানাচ্ছেন, কওমকে কীভাবে ডেকেছেন। ৭১:১০ থেকে তিনি তাদের উদ্দেশে বলা নিজের কথাই তুলে ধরছেন: তোমাদের রবের কাছে ক্ষমা চাও, তিনি তো সব সময়ই বড় ক্ষমাশীল। ৭১:১১ আয়াতে এসেছে আকাশ থেকে অঝোর বৃষ্টির ওয়াদা। এই ক্ষমা চাওয়ার ফল কী হবে, তার তালিকা এ আয়াতে এসে শেষ হয়।"
+          },
+          {
+            "en": "The four gifts are joined by wa, and, into one sentence that runs straight on from the rain. Wealth and sons share a single verb, yumdid, while each of the other two receives its own, yaj'al lakum, He will make for you, said twice over. Every gift in the passage is addressed to the listeners: upon you in 71:11, you and for you here. As the commentators gloss it, it names fields, herds, orchards and water, the things a people could see from their own doors and most wanted to keep.",
+            "bn": "চারটি দান ওয়া, অর্থাৎ আর, দিয়ে গাঁথা একটি বাক্যে, যা বৃষ্টির কথা থেকে সোজা এগিয়ে চলে। ধনসম্পদ আর পুত্রসন্তান একটি ক্রিয়ার অধীনে, ইউমদিদ। বাকি দুটির প্রত্যেকটি পেয়েছে আলাদা ক্রিয়া, ইয়াজআল লাকুম, তিনি তোমাদের জন্য বানাবেন, কথাটা দুবার। পুরো অংশে প্রতিটি দান শ্রোতাদের দিকে ফেরানো: ৭১:১১ আয়াতে তোমাদের উপর, এখানে তোমাদের আর তোমাদের জন্য। তাফসীরকারদের ব্যাখ্যায় এখানে আছে খেত, গবাদিপশু, ফলের বাগান আর পানি। ঘরের দরজা থেকেই মানুষ যা দেখতে পেত, আর যা সবচেয়ে বেশি আঁকড়ে রাখতে চাইত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Added to What They Had",
+          "bn": "যা আছে, তার উপর আরও"
+        },
+        "p": [
+          {
+            "en": "The first verb is yumdidkum, from the root m-d-d. At-Tabari paraphrases it in a way that keeps its sense of supply: your Lord will give you, along with that, wealth and sons, so that He makes them many among you and adds to what you already have of them. Two things stand out in his gloss. The words along with that tie this gift to the rain of 71:11, as a second favour on top of the first. And the adding is to a stock already held.",
+            "bn": "প্রথম ক্রিয়া ইউমদিদকুম, ধাতু ম-দ-দ। তাবারী এর ব্যাখ্যা দেন এমনভাবে যে জোগান দেওয়ার ভাবটা থেকে যায়: এর সঙ্গে তোমাদের রব তোমাদের ধনসম্পদ ও পুত্রসন্তান দেবেন, তোমাদের কাছে সেগুলো অনেক করে দেবেন, যা আছে তার উপর আরও বাড়াবেন। তাঁর ব্যাখ্যায় দুটি বিষয় চোখে পড়ে। প্রথমত, এর সঙ্গে কথাটি এ দানকে ৭১:১১ আয়াতের বৃষ্টির সঙ্গে জুড়ে দেয়। প্রথম অনুগ্রহের উপর এ যেন দ্বিতীয় অনুগ্রহ। দ্বিতীয়ত, বাড়ানোটা হচ্ছে হাতে যা আছে তার উপর।"
+          },
+          {
+            "en": "The others say it more briefly. Ibn Kathir: He will give you wealth and children. Al-Baghawi reports from 'Ata': He will make your wealth and your children many. As-Sa'di adds a phrase about what the wealth is for: He will multiply your wealth, by which you reach what you seek of this world, and your children. In his reading the wealth is a means, the thing through which other worldly aims are reached.",
+            "bn": "অন্যরা কথাটা আরও সংক্ষেপে বলেন। ইবন কাসীর বলেন: তিনি তোমাদের ধনসম্পদ ও সন্তান দেবেন। বাগাভী আতা থেকে বর্ণনা করেন: তিনি তোমাদের সম্পদ ও সন্তান বাড়িয়ে দেবেন। সা'দী সম্পদের কাজ নিয়ে একটি কথা যোগ করেন: তিনি তোমাদের সম্পদ বাড়াবেন, যা দিয়ে তোমরা দুনিয়ার কাঙ্ক্ষিত জিনিস হাসিল করো, আর বাড়াবেন তোমাদের সন্তান। তাঁর পাঠে সম্পদ এক মাধ্যম, যার ভেতর দিয়ে দুনিয়ার অন্য চাওয়াগুলো পূরণ হয়।"
+          },
+          {
+            "en": "One small difference runs through the glosses. The verse says banin, sons, and at-Tabari keeps that word in his paraphrase. Ibn Kathir, the Muyassar and 'Ata' in al-Baghawi all gloss it with awlad, children. Ibn Kathir's Arabic sets them side by side: He extends you with wealth and banin, that is, He gives you wealth and awlad. The verse's word is the narrower one and the commentators' word the wider. None of them builds an argument on the difference.",
+            "bn": "ব্যাখ্যাগুলোর ভেতর ছোট্ট একটা পার্থক্য আছে। আয়াতের শব্দ বানীন, পুত্রসন্তান, আর তাবারী তাঁর ব্যাখ্যায় এ শব্দটাই রেখেছেন। ইবন কাসীর, মুয়াসসার আর বাগাভীতে আতা, সবাই এর ব্যাখ্যা করেছেন আওলাদ দিয়ে, যার অর্থ সন্তান। ইবন কাসীরের আরবিতে দুটো পাশাপাশি বসে: তিনি তোমাদের ধন ও বানীন দিয়ে বাড়াবেন, অর্থাৎ ধন ও আওলাদ দেবেন। আয়াতের শব্দটা সংকীর্ণ, তাফসীরকারদের শব্দটা প্রশস্ত। এ পার্থক্যের উপর তাঁদের কেউ কোনো যুক্তি দাঁড় করাননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sky, Field, Orchard, Stream",
+          "bn": "আকাশ, খেত, বাগান, স্রোত"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir reads 71:11 and 71:12 together as one chain of plenty. If you turn to Allah in repentance, ask His forgiveness and obey Him, he says, provision will increase for you: He will water you from the blessings of the sky, make the blessings of the earth grow for you, make the crops grow, make the udders flow, extend you with wealth and children, and make gardens for you holding every kind of fruit, with running rivers threaded between them.",
+            "bn": "ইবন কাসীর ৭১:১১ আর ৭১:১২ একসঙ্গে পড়েন, প্রাচুর্যের একটানা শিকলের মতো। তিনি বলেন, তোমরা যদি তওবা করে আল্লাহর দিকে ফেরো, তাঁর কাছে ক্ষমা চাও আর তাঁর আনুগত্য করো, তবে তোমাদের রিজিক বেড়ে যাবে। তিনি আকাশের বরকত থেকে তোমাদের পানি দেবেন, জমিনের বরকত তোমাদের জন্য উদগত করবেন, ফসল ফলাবেন, পশুর ওলান দুধে ভরে দেবেন। ধন আর সন্তান দিয়ে তোমাদের বাড়াবেন। আর তোমাদের জন্য বানাবেন নানা জাতের ফলে ভরা বাগান, যার ফাঁকে ফাঁকে বয়ে যাবে নদী।"
+          },
+          {
+            "en": "At-Tabari and the Muyassar fill in the same picture by saying what the rivers are for. At-Tabari: rivers from which you water your gardens and your fields. The Muyassar: rivers from which you water your crops and your livestock, and gardens whose fruit and beauty you enjoy. At-Tabari glosses jannat simply as basatin, orchards. So the gardens of this verse, in all three readings, are gardens of this world, and the rivers are what keeps them alive.",
+            "bn": "তাবারী আর মুয়াসসার একই ছবি পূর্ণ করেন নদীর কাজটা বলে দিয়ে। তাবারী বলেন: এমন নদী, যা থেকে তোমরা তোমাদের বাগান আর খেতে পানি দেবে। মুয়াসসার বলে: এমন নদী, যা থেকে তোমরা ফসল আর গবাদিপশুকে পানি খাওয়াবে, আর এমন বাগান, যার ফল আর সৌন্দর্য তোমরা উপভোগ করবে। তাবারী জান্নাতের অর্থ করেন সোজা বাসাতীন, অর্থাৎ ফলের বাগান। তাই তিনটি পাঠেই এ আয়াতের বাগান দুনিয়ার বাগান, আর নদী সেগুলোকে বাঁচিয়ে রাখে।"
+          },
+          {
+            "en": "Jannat and anhar are also the words the Qur'an uses for the reward of the next life, as in 2:25: gardens beneath which rivers flow. In Nuh's call they are first of all an earthly promise, and as-Sa'di says so outright. This, he writes, is among the furthest reaches of this world's pleasures and of what people seek in it. The verse speaks to that seeking in its own terms, and Qatada's summary, which comes next, holds the two worlds together.",
+            "bn": "জান্নাত আর আনহার, এ দুটি শব্দ কুরআন আখিরাতের পুরস্কার বোঝাতেও ব্যবহার করে, যেমন ২:২৫ আয়াতে: এমন জান্নাত, যার নিচ দিয়ে নদী বয়ে যায়। নূহ (আঃ)-এর দাওয়াতে কিন্তু এগুলো প্রথমত দুনিয়ার ওয়াদা। সা'দী কথাটা খোলাখুলিই বলেন: দুনিয়ার আনন্দ আর মানুষের চাওয়ার মধ্যে এ হলো সবচেয়ে উঁচু স্তরের জিনিস। আয়াতটি সে চাওয়ার সঙ্গে তার নিজের ভাষাতেই কথা বলে। আর কাতাদার সারকথা, যা সামনে আসছে, দুই জগৎকে একসঙ্গে ধরে রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Speaking to What They Loved",
+          "bn": "যা তারা ভালোবাসত, সেখান থেকেই"
+        },
+        "p": [
+          {
+            "en": "Why did Nuh (AS) speak to his people of wealth and sons at all? At-Tabari answers in one clause: Nuh said that to them because they were, as is mentioned, a people who loved wealth and children. The words as is mentioned, fima dhukir, are his own hedge; he reports the description rather than vouching for it himself. Then he gives a report with its chain, from Bishr, from Yazid, from Sa'id, from Qatada, on the whole passage from 71:8 to this verse.",
+            "bn": "নূহ (আঃ) কওমকে ধনসম্পদ আর পুত্রসন্তানের কথা বললেন কেন? তাবারী এর জবাব দেন এক বাক্যে: নূহ তাদের এ কথা বলেছিলেন, কারণ বর্ণনা অনুযায়ী তারা ছিল এমন এক কওম, যারা ধন আর সন্তান ভালোবাসত। বর্ণনা অনুযায়ী, ফীমা যুকির, কথাটি তাবারীর নিজের সতর্কতা। তিনি বর্ণনাটা পৌঁছে দিচ্ছেন, নিজে তার দায় নিচ্ছেন না। এরপর তিনি সনদসহ একটি বর্ণনা আনেন: বিশর থেকে, ইয়াযীদ থেকে, সাঈদ থেকে, কাতাদা থেকে। বর্ণনাটি ৭১:৮ থেকে এ আয়াত পর্যন্ত পুরো অংশ নিয়ে।"
+          },
+          {
+            "en": "Qatada said: Nuh saw a people whose necks were cut through with greed for this world, so he said to them: come to the obedience of Allah, for in it is the attaining of this world and the next. The phrase for their greed is a harsh one, and it is Qatada's, not the verse's. What Nuh offers in reply is not contempt for the world they wanted. He tells them where the world is actually reached, and he adds the next life to the same road, so that obedience holds both.",
+            "bn": "কাতাদা বলেন: নূহ দেখলেন, দুনিয়ার লোভে মানুষগুলোর ঘাড় যেন কেটে গেছে। তাই তিনি তাদের বললেন: আল্লাহর আনুগত্যের দিকে এসো, কারণ এতেই দুনিয়া আর আখিরাত দুটোই পাওয়া যায়। লোভের এ বর্ণনা কঠোর, আর কথাটা কাতাদার, আয়াতের নয়। জবাবে নূহ (আঃ) তাদের চাওয়া দুনিয়াকে তুচ্ছ বলে উড়িয়ে দেননি। তিনি দেখিয়েছেন, দুনিয়া আসলে কোন পথে মেলে। সেই একই পথে তিনি আখিরাতকেও জুড়ে দিয়েছেন। আনুগত্যের ভেতরেই দুটো ধরা আছে।"
+          },
+          {
+            "en": "Read this way, the verse shows a caller meeting his listeners where they stand. He begins with what they already want, and shows that the road to it runs through the Lord they were refusing. A reader may notice, too, what the verse leaves unsaid: it names no amount and no date. The gifts are His, carried by His verbs, yumdid and yaj'al. They are given, not taken, and no one is told when or how much.",
+            "bn": "এভাবে পড়লে দেখা যায়, দাঈ শ্রোতাকে তার নিজের জায়গায় গিয়ে ধরছেন। শুরু করেন শ্রোতা যা আগে থেকেই চায় সেখান থেকে, তারপর দেখান, সে জিনিসের পথ গেছে তাঁরই কাছ দিয়ে, যাঁকে তারা অস্বীকার করছিল। পাঠক এটাও খেয়াল করতে পারেন, আয়াত কী বলেনি। কোনো পরিমাণ নেই, কোনো তারিখ নেই। দানগুলো আল্লাহর, তাঁরই ক্রিয়া ইউমদিদ আর ইয়াজআল সেগুলো বয়ে আনে। এগুলো দেওয়া হয়, ছিনিয়ে নেওয়া যায় না। কবে বা কতটা, তাও কাউকে বলা হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Promise Rests On",
+          "bn": "ওয়াদার শর্ত কোথায়"
+        },
+        "p": [
+          {
+            "en": "None of the commentators reads the verse as a reward for words alone. Ibn Kathir opens his gloss with three conditions: if you turn to Allah in repentance, seek His forgiveness and obey Him. The Muyassar, which runs the promise of 71:11 and 71:12 together, begins the same way: if you repent and seek forgiveness, Allah will send down heavy rain in succession, make your wealth and children many, and give you gardens and rivers. In both, the istighfar travels with a turning back, and Ibn Kathir adds obedience.",
+            "bn": "কোনো তাফসীরকারই আয়াতটিকে শুধু মুখের কথার পুরস্কার হিসেবে পড়েননি। ইবন কাসীর ব্যাখ্যা শুরু করেন তিনটি শর্ত দিয়ে: যদি তোমরা তওবা করে আল্লাহর দিকে ফেরো, তাঁর কাছে ক্ষমা চাও আর তাঁর আনুগত্য করো। মুয়াসসার ৭১:১১ আর ৭১:১২ আয়াতের ওয়াদা একসঙ্গে বলে, আর শুরুটাও একই রকম: তোমরা যদি তওবা করো আর ক্ষমা চাও, আল্লাহ তোমাদের উপর একটানা মুষলধারে বৃষ্টি দেবেন, তোমাদের ধন আর সন্তান বাড়াবেন, তোমাদের বাগান আর নদী দেবেন। দুই জায়গাতেই ইস্তিগফারের সঙ্গে আছে ফিরে আসা। ইবন কাসীর এর সঙ্গে আনুগত্যও যোগ করেন।"
+          },
+          {
+            "en": "Al-Qurtubi says little under this verse, and what he says is pointed. He sends the reader back to his discussion in Surat Al 'Imran of how istighfar is done, and sums it up: it comes from sincerity and from giving up the sins, and that is the root of being answered. Read with him, the promise of this verse belongs to an asking of that kind: sincere, and already parted from the sin.",
+            "bn": "কুরতুবী এ আয়াতে অল্প কথা বলেন, তবে সে কথা লক্ষ্যভেদী। ইস্তিগফার কীভাবে করতে হয়, সে আলোচনার জন্য তিনি পাঠককে সূরা আলে ইমরানে নিজের ব্যাখ্যার দিকে ফিরিয়ে দেন, আর তার সারকথা বলেন: ইস্তিগফার হয় ইখলাস থেকে, আর গুনাহ ছেড়ে দেওয়া থেকে। আর এটাই দোয়া কবুল হওয়ার মূল। তাঁর কথা মাথায় রেখে পড়লে এ আয়াতের ওয়াদা সেই ধরনের চাওয়ার সঙ্গে বাঁধা: খাঁটি, আর গুনাহ থেকে আগেই আলাদা হয়ে যাওয়া।"
+          },
+          {
+            "en": "The same pattern is spoken by another prophet in the Qur'an's own words. In 11:52 Hud (AS) tells his people: O my people, ask forgiveness of your Lord, then repent to Him; He will send the sky upon you in showers and add strength to your strength. There the turning that the commentators attach to Nuh's call is said outright, thumma tubu ilayhi, then repent to Him. The promise again is rain, and strength added to the strength they already had.",
+            "bn": "একই ধারা কুরআনের নিজের ভাষায় আরেক নবীর মুখেও এসেছে। ১১:৫২ আয়াতে হূদ (আঃ) তাঁর কওমকে বলেন: হে আমার কওম, তোমাদের রবের কাছে ক্ষমা চাও, তারপর তাঁর দিকে তওবা করো, তিনি আকাশ থেকে তোমাদের উপর অঝোর বৃষ্টি পাঠাবেন আর তোমাদের শক্তির উপর আরও শক্তি বাড়াবেন। নূহ (আঃ)-এর দাওয়াতে তাফসীরকারেরা যে ফিরে আসার শর্ত জোড়েন, সেখানে তা খোলাখুলি বলা আছে: সুম্মা তূবূ ইলাইহি, তারপর তাঁর দিকে তওবা করো। ওয়াদা আবারও বৃষ্টি, আর তাদের যে শক্তি ছিল তার উপর আরও শক্তি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Ledger of Rich and Poor",
+          "bn": "ধনী-গরিবের খাতা এটা নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying with care. The verse is Nuh's call to one people, and the commentators frame its promise as he framed it: to a people who loved this world, and conditional on repentance, sincerity and obedience. It is not a formula that turns istighfar into a guaranteed income, and it sets no timetable. Nor does it make wealth a sign of Allah's pleasure. The Qur'an says plainly in 64:15 that your wealth and your children are only a trial, and in 18:46 that they are the adornment of this world's life.",
+            "bn": "কথাটা যত্ন করে বলা দরকার। আয়াতটি একটি নির্দিষ্ট কওমের প্রতি নূহ (আঃ)-এর দাওয়াত। তাফসীরকারেরা ওয়াদাটা সেভাবেই পড়েন, যেভাবে তিনি তা বলেছিলেন: দুনিয়াপ্রেমী এক কওমের উদ্দেশে, তওবা, ইখলাস আর আনুগত্যের শর্তে। ইস্তিগফারকে নিশ্চিত আয়ের সূত্র বানানোর কোনো ফর্মুলা এখানে নেই, কোনো সময়সূচিও নেই। সম্পদকে আল্লাহর সন্তুষ্টির আলামত বানানোর সুযোগও এ আয়াত দেয় না। কুরআন ৬৪:১৫ আয়াতে সোজা বলে দিয়েছে, তোমাদের সম্পদ আর সন্তান পরীক্ষা মাত্র। আর ১৮:৪৬ আয়াতে বলেছে, এগুলো দুনিয়ার জীবনের শোভা।"
+          },
+          {
+            "en": "The surah itself makes the point. In 71:21 Nuh (AS) reports to his Lord that his people disobeyed him and followed a man whose wealth and children added nothing to him but loss: the same pair this verse offered, there adding only to ruin. And 71:25 records that for their sins they were drowned. These verses describe what they describe, an ancient people and their end as the Qur'an reports it. They license nothing against any living person or community, and no one's poverty, childlessness or failed harvest may be read as proof of unforgiven sin.",
+            "bn": "সূরাটি নিজেই এ কথা পরিষ্কার করে। ৭১:২১ আয়াতে নূহ (আঃ) রবকে জানান, তাঁর কওম তাঁর অবাধ্য হয়ে এমন লোকের অনুসরণ করেছে, যার ধন আর সন্তান তার ক্ষতি ছাড়া কিছুই বাড়ায়নি। এ আয়াত যে জোড়ার ওয়াদা দিয়েছিল, সেই ধন আর সন্তান সেখানে কেবল সর্বনাশ বাড়ায়। আর ৭১:২৫ আয়াত জানায়, গুনাহর কারণে তাদের ডুবিয়ে দেওয়া হয়েছিল। এ আয়াতগুলো যা বর্ণনা করে, ঠিক তা-ই বর্ণনা করে: প্রাচীন এক কওম আর তাদের পরিণতি, কুরআন যেমন জানিয়েছে। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এগুলো কিছুরই অনুমতি দেয় না। কারও দারিদ্র্য, নিঃসন্তান থাকা বা ফসল মার খাওয়াকে ক্ষমা না পাওয়া গুনাহর প্রমাণ হিসেবে পড়া যায় না।"
+          },
+          {
+            "en": "The point cuts both ways. A reader who prospers has not thereby been told that his istighfar was accepted, and a reader who struggles has not been told that his was refused. What the verse does say is narrower and surer: that it is Allah who extends wealth and children and makes gardens and rivers, and that Nuh (AS) pointed his people to Him through asking forgiveness.",
+            "bn": "কথাটা দুই দিকেই খাটে। যে পাঠকের সচ্ছলতা এসেছে, তাকে এ আয়াত বলেনি যে তার ইস্তিগফার কবুল হয়ে গেছে। আর যে পাঠকের টানাটানি চলছে, তাকেও বলেনি যে তার ইস্তিগফার ফিরিয়ে দেওয়া হয়েছে। আয়াত যা বলে, তা আরও সীমিত, আর আরও নিশ্চিত: ধন আর সন্তান দিয়ে বাড়ান আল্লাহ, বাগান আর নদী বানান তিনিই, আর নূহ (আঃ) ক্ষমা চাওয়ার পথে কওমকে তাঁরই দিকে ডেকেছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From the Gifts to the Giver",
+          "bn": "দান থেকে দাতার দিকে"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir names what the passage has just done and what it does next. In the English abridgement of his tafsir, after this verse he says: this is the position of the invitation with encouragement; then He made it balanced for them by using intimidation. The balance comes at once in 71:13: what is the matter with you that you do not hope for waqar from Allah? The promise is the first half of an argument, not the whole of it.",
+            "bn": "এ অংশ এইমাত্র কী করল আর এরপর কী করবে, ইবন কাসীর তা নাম ধরে বলে দেন। তাঁর তাফসীরের ইংরেজি সংক্ষেপে এ আয়াতের পরে আছে: এ হলো উৎসাহ দিয়ে দাওয়াতের অবস্থান, তারপর ভয় দেখিয়ে তাতে ভারসাম্য আনা হয়েছে। সে ভারসাম্য সঙ্গে সঙ্গে আসে ৭১:১৩ আয়াতে: তোমাদের কী হলো, তোমরা আল্লাহর ওয়াকারের আশা করো না? ওয়াদাটা তাই এক যুক্তির প্রথম অর্ধেক, পুরোটা নয়।"
+          },
+          {
+            "en": "The Muyassar runs straight on in the same way: why, O people, do you not fear the greatness of Allah and His authority, when He created you in graded stages? From there the argument moves on to 71:14 and 71:15. The order is instructive. The gifts come first, then the question of why the Giver is not held in awe. A promise of gardens that never reaches the One who makes gardens has been heard only halfway.",
+            "bn": "মুয়াসসারও একইভাবে সোজা এগিয়ে যায়: হে কওম, তোমাদের কী হলো, তোমরা আল্লাহর মহত্ত্ব আর ক্ষমতাকে ভয় করো না, অথচ তিনি তোমাদের সৃষ্টি করেছেন ধাপে ধাপে? সেখান থেকে যুক্তি এগিয়ে যায় ৭১:১৪ আর ৭১:১৫ আয়াতের দিকে। ক্রমটা থেকে শেখার আছে। আগে দান, তারপর প্রশ্ন: দাতাকে তোমরা সম্মানের ভয় নিয়ে দেখো না কেন? বাগানের ওয়াদা শুনে যে বাগানের স্রষ্টা পর্যন্ত পৌঁছাল না, সে কথাটা অর্ধেক শুনেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bringing the Want to Him",
+          "bn": "চাওয়াটা তাঁর কাছেই নিন"
+        },
+        "p": [
+          {
+            "en": "Read as a mirror, the verse asks a reader to be honest about wanting. Most of us want something from this world: income, a child, land, water in a dry season. Nuh (AS) did not shame his people for wanting. He told them where to take the want: to their Lord, by asking His forgiveness, leaving what they were upon and obeying Him. That is still the door. A need for this world is no reason to keep away from istighfar; it can be one more reason to come.",
+            "bn": "আয়নার মতো করে পড়লে আয়াতটি পাঠককে নিজের চাওয়া নিয়ে সৎ হতে বলে। আমাদের প্রায় সবারই দুনিয়ার কিছু না কিছু চাওয়া আছে: আয়, একটি সন্তান, একটুকরো জমি, খরার মৌসুমে পানি। নূহ (আঃ) চাওয়ার জন্য কওমকে লজ্জা দেননি। তিনি বলে দিয়েছেন চাওয়াটা কোথায় নিতে হবে: রবের কাছে, তাঁর কাছে ক্ষমা চেয়ে, যে পথে আছ তা ছেড়ে, তাঁর আনুগত্য করে। দরজা আজও সেটাই। দুনিয়ার প্রয়োজন ইস্তিগফার থেকে দূরে থাকার কারণ নয়। বরং কাছে আসার আরেকটা কারণ হতে পারে।"
+          },
+          {
+            "en": "The verse also asks a harder question. When the gifts come, what will they add? The same surah shows wealth and children that added only to loss, and this verse shows them as gifts from the One who extends them; the difference lies in whether they lead their owner nearer to Him. None of the fetched commentaries attaches a hadith or an occasion of revelation to this verse. It stands on its own words: Nuh's words to a people who loved the world, kept for every reader who loves it too.",
+            "bn": "আয়াতটি এর চেয়ে কঠিন একটা প্রশ্নও রাখে। দান যখন আসবে, তা আমাকে কী দেবে? একই সূরা এমন ধন আর সন্তান দেখায়, যা কেবল ক্ষতিই বাড়িয়েছে। আর এ আয়াত সেগুলোকে দেখায় সেই সত্তার দান হিসেবে, যিনি বাড়িয়ে দেন। পার্থক্যটা এখানে: দান মালিককে তাঁর কাছে নিয়ে যায় কি না। যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস বা শানে নুযূল যুক্ত করেনি। আয়াতটি দাঁড়িয়ে আছে নিজের কথার উপর: দুনিয়াপ্রেমী এক কওমকে বলা নূহ (আঃ)-এর কথা, যা রেখে দেওয়া হয়েছে দুনিয়াকে ভালোবাসে এমন প্রত্যেক পাঠকের জন্য।"
+          }
+        ]
+      }
+    ]
+  },
   "71:14": {
     "sections": [
       {
