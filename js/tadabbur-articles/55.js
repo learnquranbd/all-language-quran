@@ -4982,5 +4982,153 @@ Object.assign(TADABBUR_ARTICLES, {
         ]
       }
     ]
+  },
+  "55:78": {
+    "sections": [
+      {
+        "h": {
+          "en": "Six Words to Close Ar-Rahman",
+          "bn": "ছয় শব্দে আর-রাহমানের ইতি"
+        },
+        "p": [
+          {
+            "en": "Tabaraka smu rabbika dhi l-jalali wa l-ikram: blessed is the name of your Lord, Owner of Majesty and Honour. In Arabic it is six words, and it is the last verse of Surat ar-Rahman. It comes straight after the refrain at 55:77, which closes the description of the second pair of gardens, with their residents reclining on green cushions and fine carpets in 55:76. The surah has asked its question, which of the favours of your Lord would you deny, for the last time. What follows is not another question but praise.",
+            "bn": "তাবারাকাসমু রাব্বিকা যিল জালালি ওয়াল ইকরাম: মহিমা ও সম্মানের অধিকারী আপনার রবের নাম বরকতময়। আরবিতে মাত্র ছয়টি শব্দ, আর এটিই সূরা আর-রাহমানের শেষ আয়াত। ঠিক আগে ৫৫:৭৭-এর ধুয়া, যেখানে দ্বিতীয় জোড়া বাগানের বর্ণনা শেষ হয়েছে। ৫৫:৭৬-এ সেখানকার বাসিন্দারা সবুজ তাকিয়া আর সুন্দর গালিচায় হেলান দিয়ে আছে। তোমাদের রবের কোন নিয়ামত অস্বীকার করবে, এই প্রশ্ন সূরাটি শেষবারের মতো করে ফেলেছে। এরপর আর প্রশ্ন আসে না। আসে প্রশংসা।"
+          },
+          {
+            "en": "As-Sa'di marks the turn in a single clause: when He had mentioned the breadth of His bounty and His kindness, He said, blessed is the name of your Lord. He reads the verse as a response to all that came before it. At-Tabari, Ibn Kathir and as-Sa'di each end their comment here by noting that the commentary on the surah is complete, and Ma'arif al-Qur'an calls the verse a synopsis, appended in conclusion to a surah replete with Allah's blessings and His favours upon man.",
+            "bn": "সা'দী মোড়টা ধরিয়ে দেন এক বাক্যে: নিজের অনুগ্রহ আর দয়ার বিশালতার কথা বলার পর তিনি বললেন, আপনার রবের নাম বরকতময়। অর্থাৎ আয়াতটিকে তিনি পড়েন আগের সব বর্ণনার জবাব হিসেবে। তাবারী, ইবন কাসীর আর সা'দী তিনজনই এখানে নিজের আলোচনা শেষ করেন এ কথা বলে যে সূরার তাফসীর সম্পন্ন হলো। মাআরিফুল কুরআন আয়াতটিকে বলে পুরো সূরার সারকথা। গোটা সূরা ভরে আছে মানুষের প্রতি আল্লাহর নিয়ামত আর অনুগ্রহের কথায়, আর শেষে এ আয়াত জুড়ে দেওয়া হয়েছে তার সারাংশ হিসেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tabaraka, Blessing Made Abundant",
+          "bn": "তাবারাকা: উপচে পড়া বরকত"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi gives the form first: tabaraka is the tafa'ul pattern of baraka, blessing. The two shorter commentaries unpack what the form carries. Al-Muyassar: the blessing of your Lord's name has multiplied, and its good has abounded. As-Sa'di uses nearly the same words: it has grown great, and its good has abounded. Both read the verb as a description of the name as it already is, a blessing that is vast and keeps increasing, rather than as a prayer that it be blessed.",
+            "bn": "কুরতুবী আগে শব্দের গড়নটা বলেন: তাবারাকা হলো বারাকা, অর্থাৎ বরকত থেকে তাফাউল ওজনের রূপ। ছোট দুটি তাফসীর খুলে বলে এই গড়নে কী আছে। মুয়াসসার বলে: আপনার রবের নামের বরকত বহুগুণ হয়েছে, তাঁর কল্যাণ প্রচুর হয়েছে। সা'দীর ভাষাও প্রায় এক: তা মহান হয়েছে, আর তাঁর কল্যাণ অঢেল। দুজনের কাছেই ক্রিয়াটি নামের বর্তমান অবস্থার বর্ণনা। বরকত সেখানে আগে থেকেই বিশাল, আর বেড়েই চলেছে। এটা নামের জন্য বরকতের দোয়া নয়।"
+          },
+          {
+            "en": "At-Tabari takes the word ism, name, in a direction of his own. Blessed is the name of your Lord, he paraphrases, means blessed is the dhikr of your Lord, the mention of Him, and he adds a vocative, O Muhammad, to show who is addressed. On that reading the praise reaches the mention of Allah as well as the name itself. Ma'arif al-Qur'an renders the verb in English as glorious and asks what can be said about the Pure Being, when even His Name is glorious.",
+            "bn": "ইসম, অর্থাৎ নাম শব্দটিকে তাবারী নিয়ে যান নিজের পথে। তাঁর ব্যাখ্যায়, আপনার রবের নাম বরকতময় মানে আপনার রবের জিকির বরকতময়, অর্থাৎ তাঁর উল্লেখ। সঙ্গে তিনি সম্বোধন জুড়ে দেন, হে মুহাম্মাদ, যাতে বোঝা যায় কাকে বলা হচ্ছে। এ পাঠে প্রশংসা শুধু নামে থামে না, আল্লাহর উল্লেখ পর্যন্ত পৌঁছে যায়। মাআরিফুল কুরআন ইংরেজিতে ক্রিয়াটির অর্থ করেছে মহিমাময়। তার প্রশ্ন: সেই পবিত্র সত্তার ব্যাপারে আর কী বলা যায়, যাঁর নামটিই এত মহিমাময়?"
+          },
+          {
+            "en": "Ma'arif adds a sentence that ties the verse to the whole surah: all divine boons and bounties subsist by virtue of His Name. The surah has been a long list of those boons, and the last verse names where they come from. The singular rabbika, your Lord, where the refrain says rabbikuma, your Lord addressed to two, was taken up in this collection at 55:26 and 55:27, where the same word appears, and is not retold here.",
+            "bn": "মাআরিফ আরেকটি বাক্য যোগ করে, যা আয়াতটিকে গোটা সূরার সঙ্গে বেঁধে দেয়: আল্লাহর সব নিয়ামত আর দান টিকে আছে তাঁর নামের বরকতেই। সূরাটি এতক্ষণ সেই নিয়ামতেরই দীর্ঘ তালিকা দিয়েছে। শেষ আয়াত বলে দিল সেগুলোর উৎস কোথায়। ধুয়ায় আছে রাব্বিকুমা, দুজনকে সম্বোধন করে তোমাদের রব। এখানে একবচনে রাব্বিকা, আপনার রব। এই শব্দ ৫৫:২৬ ও ৫৫:২৭ আয়াতেও এসেছে, আর সেখানকার প্রবন্ধে বিষয়টি আলোচিত হয়েছে, তাই এখানে আর নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Name That Began It",
+          "bn": "যে নামে সূরার শুরু"
+        },
+        "p": [
+          {
+            "en": "Which name is meant? Al-Qurtubi offers an answer, introduced with ka-annahu, as though: He means the name with which He opened the surah, ar-Rahman. He then retraces the surah in a sentence. Having opened with that name, Allah described the creation of humans and jinn, the creation of the heavens and the earth and His making of them, that every day He is about some matter, and His management of His creatures; then the Day of Resurrection and its terrors, the description of the Fire, and last of all the gardens.",
+            "bn": "কোন নামের কথা বলা হচ্ছে? কুরতুবী একটি উত্তর দেন, তবে শুরু করেন কাআন্নাহু দিয়ে, অর্থাৎ যেন। তাঁর মতে উদ্দেশ্য সেই নাম, যা দিয়ে সূরাটি শুরু হয়েছিল: আর-রাহমান। তারপর এক বাক্যে তিনি গোটা সূরাটা আবার ঘুরে আসেন। এই নাম দিয়ে শুরু করে আল্লাহ বর্ণনা দিলেন মানুষ ও জিনের সৃষ্টির, আসমান-জমিনের সৃষ্টি ও নির্মাণের। বললেন, তিনি প্রতিদিন কোনো না কোনো কাজে আছেন, আর সৃষ্টিকে তিনি কীভাবে পরিচালনা করেন। তারপর কিয়ামত ও তার বিভীষিকা, জাহান্নামের বর্ণনা, আর সবশেষে জান্নাতের বাগান।"
+          },
+          {
+            "en": "Then, al-Qurtubi says, at the end of the surah He said: blessed is the name of your Lord, meaning this name with which He opened it. It is as if He were teaching them that all of this came out for them from His mercy: from My mercy I created you, and created for you the sky and the earth, the creation and the creatures, the Garden and the Fire; all of this is yours from the name ar-Rahman. So He praised His name. What 55:1 opens, on al-Qurtubi's reading, 55:78 seals.",
+            "bn": "তারপর, কুরতুবী বলেন, সূরার শেষে তিনি বললেন: আপনার রবের নাম বরকতময়, অর্থাৎ সেই নাম, যা দিয়ে সূরা শুরু হয়েছিল। যেন তিনি তাদের শেখাচ্ছেন, এসবই তোমাদের জন্য এসেছে আমার রহমত থেকে। আমার রহমত থেকেই তোমাদের সৃষ্টি করেছি। তোমাদের জন্য সৃষ্টি করেছি আসমান ও জমিন, সৃষ্টিজগৎ ও সৃষ্টিকুল, জান্নাত ও জাহান্নাম। এর সবই তোমাদের জন্য, আর-রাহমান নাম থেকে। তাই তিনি নিজের নামের প্রশংসা করলেন। কুরতুবীর এই পাঠে ৫৫:১ যা খুলেছিল, ৫৫:৭৮ তাতে মোহর মেরে দিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Dhu or Dhi: Name or Lord",
+          "bn": "যু না যী: নাম নাকি রব"
+        },
+        "p": [
+          {
+            "en": "One letter changes what the title describes. Al-Qurtubi records that 'Amir, as his text gives the name, read dhu l-jalal with a waw, in the nominative, making it a description of the name itself. The rest of the readers, he says, read dhi l-jalal, in the genitive, and made dhi a description of rabbika: blessed is the name of your Lord, the Owner of Majesty. Al-Baghawi attributes the dhu reading to the people of Sham, and adds that it is written that way in their copies of the mushaf, applied to the name.",
+            "bn": "একটিমাত্র হরফ বদলে দেয় উপাধিটি কার বর্ণনা। কুরতুবী জানান, আমির (তাঁর লেখায় নামটি এভাবেই আছে) পড়েছেন যুল জালাল, ওয়াও দিয়ে, পেশ দিয়ে। তাতে বিশেষণটি গিয়ে বসে নামের উপর। বাকি কারীরা, তিনি বলেন, পড়েছেন যিল জালাল, যের দিয়ে। তাঁরা যী শব্দটিকে রাব্বিকা, অর্থাৎ আপনার রবের বিশেষণ করেছেন: মহিমার অধিকারী আপনার রবের নাম বরকতময়। বাগাভী যু দেওয়া কিরাতটি শামের অধিবাসীদের বলে উল্লেখ করেন। তিনি যোগ করেন, তাদের মুসহাফেও এভাবেই লেখা আছে, নামের বিশেষণ হিসেবে।"
+          },
+          {
+            "en": "Al-Qurtubi draws a creedal point from the nominative reading: it strengthens, he says, the view that the name is the named, that the ism is the musamma. If majesty and honour are said of the name, the name is spoken of as He Himself is spoken of. This is al-Qurtubi's inference, and some theologians have taken other positions on the question of name and named; this article reports his use of the reading and settles nothing. On either reading the praise rests on Allah, whether the title attaches to His name or to Him.",
+            "bn": "পেশ দেওয়া পাঠ থেকে কুরতুবী আকিদার একটি কথা টানেন। তাঁর মতে, এ পাঠ এই মতকে জোরালো করে যে নাম আর নামধারী অভিন্ন, ইসমই মুসাম্মা। মহিমা ও সম্মান যদি নামের বিশেষণ হয়, তবে নামের কথা বলা হচ্ছে ঠিক তাঁর মতো করেই। এটা কুরতুবীর নিজের অনুমান। নাম ও নামধারীর প্রশ্নে কোনো কোনো ধর্মতাত্ত্বিক ভিন্ন অবস্থান নিয়েছেন। এ প্রবন্ধ শুধু জানাচ্ছে তিনি কিরাতটিকে কীভাবে কাজে লাগিয়েছেন, কোনো মীমাংসা করছে না। যে পাঠই ধরা হোক, প্রশংসা গিয়ে পৌঁছায় আল্লাহরই কাছে, উপাধি তাঁর নামের হোক বা তাঁর নিজের।"
+          },
+          {
+            "en": "He then sets this verse beside 55:27, where the title first appears. There, he says, the readers did not differ in giving the description in the nominative to the Face, and that shows the Face of Allah is meant, which the believers will meet when they look upon Him, rejoicing at the goodness of the reward, the beauty of the meeting and the goodness of the gift. The article on 55:26 and 55:27 noted that its commentaries did not remark on the dhi of 55:78. Here al-Qurtubi makes the pairing himself.",
+            "bn": "এরপর তিনি এ আয়াতকে পাশে রাখেন ৫৫:২৭-এর, যেখানে উপাধিটি প্রথম এসেছে। তিনি বলেন, সেখানে বিশেষণটিকে পেশ দিয়ে ওয়াজহ, অর্থাৎ চেহারার সঙ্গে যুক্ত করায় কারীদের মধ্যে কোনো মতভেদ হয়নি। এতে বোঝা যায়, সেখানে উদ্দেশ্য আল্লাহর সেই চেহারা, যার দিকে তাকিয়ে মুমিনরা তাঁর সাক্ষাৎ পাবে। তারা খুশি হবে উত্তম প্রতিদান, সুন্দর সাক্ষাৎ আর উত্তম দানে। ৫৫:২৬ ও ৫৫:২৭ আয়াতের প্রবন্ধে বলা হয়েছিল, সেখানকার তাফসীরগুলো ৫৫:৭৮-এর যী নিয়ে কিছু বলেনি। এখানে কুরতুবী নিজেই দুটিকে মিলিয়ে দেখিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Great in Himself, Generous in Acts",
+          "bn": "সত্তায় মহান, কাজে দানশীল"
+        },
+        "p": [
+          {
+            "en": "The meanings of jalal and ikram were set out at 55:26 and 55:27, and the commentaries here add a few new turns of phrase rather than a new account. Ibn 'Abbas (RA), quoted by both at-Tabari and Ibn Kathir, gives greatness and grandeur, al-'azama wal-kibriya'. Al-Qurtubi compresses the pair into four Arabic words: jalil fi dhatihi, karim fi af'alihi, majestic in His essence and generous in His acts. On that gloss, majesty describes who He is, and honour describes what He does.",
+            "bn": "জালাল আর ইকরামের অর্থ ৫৫:২৬ ও ৫৫:২৭ আয়াতের আলোচনায় এসে গেছে। এখানকার তাফসীরগুলো নতুন ব্যাখ্যা দেয় না, দেয় কয়েকটি নতুন শব্দবন্ধ। তাবারী ও ইবন কাসীর দুজনেই ইবন আব্বাস (রাঃ)-এর কথা উদ্ধৃত করেন: শ্রেষ্ঠত্ব ও গৌরবের অধিকারী, আল-আজামা ওয়াল কিবরিয়া। কুরতুবী পুরো জোড়াটাকে চারটি শব্দে বেঁধে দেন: জালীলুন ফী যাতিহী, কারীমুন ফী আফআলিহী। সত্তায় তিনি মহান, কাজে তিনি দানশীল। এ ব্যাখ্যায় মহিমা বলে তিনি কে, আর সম্মান বলে তিনি কী করেন।"
+          },
+          {
+            "en": "On ikram the commentaries face two directions. At-Tabari reads it as the honour that is His from all His creation: every creature honours Him. Al-Muyassar and as-Sa'di read it the other way, as His honouring of His awliya', set beside a dazzling majesty and a perfect glory. The difference is real. On the first, honour rises from the creatures to Him; on the second, it comes down from Him to those who are close to Him. The commentators state their readings without weighing them, and this article leaves both standing.",
+            "bn": "ইকরাম নিয়ে তাফসীরগুলো দুই দিকে তাকায়। তাবারীর কাছে এর অর্থ সেই সম্মান, যা তাঁর প্রাপ্য গোটা সৃষ্টির কাছ থেকে: প্রতিটি সৃষ্টি তাঁকেই সম্মান করে। মুয়াসসার আর সা'দী পড়েন উল্টো দিক থেকে। তাঁদের কাছে ইকরাম মানে তাঁর আওলিয়াকে তিনি যে সম্মান দেন, আর তার পাশে আছে তাঁর উজ্জ্বল মহিমা ও পূর্ণ গৌরব। পার্থক্যটা সত্যিকারের। এক পাঠে সম্মান সৃষ্টির কাছ থেকে উঠে যায় তাঁর দিকে। অন্য পাঠে তা নেমে আসে তাঁর কাছ থেকে তাঁর প্রিয়জনদের দিকে। তাফসীরকারেরা কোনোটিকে প্রাধান্য দেননি, এ প্রবন্ধও দুটিকেই রেখে দিচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Revered and Never Defied",
+          "bn": "সমীহের যোগ্য, নাফরমানির নয়"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir explains the title as a set of claims on whoever hears it. He is worthy, he says, to be revered and so not disobeyed, to be honoured and so worshipped, to be thanked and not denied, and to be remembered and not forgotten. Each pair turns a word about Allah into something asked of the listener: majesty into obedience, honour into worship, and the blessing of His name into thanks and remembrance. The surah's last verse hands back to its hearers, as a duty, the question its refrain kept asking.",
+            "bn": "ইবন কাসীর উপাধিটিকে ব্যাখ্যা করেন শ্রোতার উপর কয়েকটি দাবি হিসেবে। তিনি বলেন, আল্লাহ এর যোগ্য যে তাঁকে সমীহ করা হবে, তাই তাঁর নাফরমানি হবে না। তাঁকে সম্মান করা হবে, তাই তাঁর ইবাদত হবে। তাঁর শোকর করা হবে, অকৃতজ্ঞতা নয়। তাঁকে স্মরণ করা হবে, ভুলে যাওয়া নয়। প্রতিটি জোড়া আল্লাহ সম্পর্কে একটি কথাকে শ্রোতার কাছে এক দাবিতে পরিণত করে। মহিমা চায় আনুগত্য, সম্মান চায় ইবাদত, আর নামের বরকত চায় শোকর ও জিকির। ধুয়া বারবার যে প্রশ্ন করেছে, শেষ আয়াত সেটাই কর্তব্য হিসেবে শ্রোতার হাতে ফিরিয়ে দেয়।"
+          },
+          {
+            "en": "Ibn Kathir then adds, as another hadith and without naming a collection, words about honouring people as part of revering Allah. The report is in the Sunan of Abu Dawud, number 4843, from Abu Musa al-Ash'ari: \"The Prophet (ﷺ) said: Glorifying Allah involves showing honour to a grey-haired Muslim and to one who can expound the Qur'an, but not to one who acts extravagantly regarding it, or turns away from it, and showing honour to a just ruler.\" Abu Dawud gives no grading on it. Ibn Kathir's wording is close, but has the ruler without the word just. The report is general and is not attached to this verse.",
+            "bn": "এরপর ইবন কাসীর 'আরেক হাদিসে' বলে, কোনো সংকলনের নাম না নিয়ে, এমন কিছু কথা আনেন যেখানে মানুষকে সম্মান করা আল্লাহকে সমীহ করারই অংশ। বর্ণনাটি আছে সুনানে আবু দাউদে, ৪৮৪৩ নম্বরে, আবু মূসা আশআরী (রাঃ) থেকে। রাসূলুল্লাহ ﷺ বলেছেন: \"আল্লাহকে সমীহ করার মধ্যেই আছে পাকা চুলের মুসলিমকে সম্মান করা, আর কুরআনের বাহককে, যে তাতে বাড়াবাড়িও করে না, তা থেকে দূরেও সরে যায় না, আর ন্যায়পরায়ণ শাসককে সম্মান করা।\" আবু দাউদ এর কোনো মান উল্লেখ করেননি। ইবন কাসীরের পাঠ প্রায় একই, শুধু শাসকের সঙ্গে ন্যায়পরায়ণ শব্দটি নেই। বর্ণনাটি সাধারণ, এ আয়াতের সঙ্গে যুক্ত নয়।"
+          },
+          {
+            "en": "Ibn Kathir also relays, through Imam Ahmad, a short saying from Abu d-Darda' raised to the Prophet ﷺ; it comes there with a chain and no grading, and is only mentioned here. He then gives a report about calling on Allah by this title, from Anas through Abu Ya'la and at-Tirmidhi, and from Rabi'a ibn 'Amir through Ahmad and an-Nasa'i. At-Tirmidhi, at 3525, says a narrator erred in the chain through Anas and grades it gharib and not preserved. That report was set out at 55:26 and 55:27; here it is only pointed to, and nothing in this article is built on it.",
+            "bn": "ইবন কাসীর ইমাম আহমাদের সূত্রে আবুদ দারদা (রাঃ) থেকে নবী ﷺ পর্যন্ত পৌঁছানো একটি ছোট বাণীও আনেন। সেখানে তা আছে শুধু সনদসহ, কোনো মান ছাড়া, তাই এখানে কেবল উল্লেখ করা হলো। এরপর তিনি আনেন এই উপাধি ধরে আল্লাহকে ডাকা নিয়ে একটি বর্ণনা, আনাস (রাঃ) থেকে আবু ইয়ালা ও তিরমিযীর সূত্রে, আর রাবীআ ইবন আমির (রাঃ) থেকে আহমাদ ও নাসাঈর সূত্রে। তিরমিযী ৩৫২৫ নম্বরে বলেন, আনাসের সনদে এক বর্ণনাকারী ভুল করেছেন, আর হাদিসটিকে গরীব ও অসংরক্ষিত বলেন। বর্ণনাটি ৫৫:২৬ ও ৫৫:২৭ আয়াতের প্রবন্ধে এসেছে। এখানে শুধু ইঙ্গিত, এ প্রবন্ধের কোনো কথা এর উপর দাঁড়িয়ে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said Before Rising From Prayer",
+          "bn": "নামাজ থেকে ওঠার আগের বাক্য"
+        },
+        "p": [
+          {
+            "en": "The words of this verse return in a supplication the Prophet ﷺ said as his prayer ended. Ibn Kathir notes that it is in Sahih Muslim and the four Sunan through 'Abdullah ibn al-Harith from 'A'isha (RA), and al-Baghawi gives it with his own chain to her. Muslim records it at number 592, from 'A'isha: \"When the Prophet ﷺ gave the salam, he did not remain seated except for as long as it takes to say: O Allah, You are as-Salam and from You is peace; blessed are You, Owner of Majesty and Honour\" (our translation).",
+            "bn": "এ আয়াতের শব্দগুলো ফিরে আসে একটি দোয়ায়, যা নবী ﷺ নামাজ শেষে বলতেন। ইবন কাসীর জানান, এটি সহীহ মুসলিম ও চারটি সুনানে আছে, আবদুল্লাহ ইবনুল হারিসের সূত্রে আয়িশা (রাঃ) থেকে। বাগাভীও নিজের সনদে আয়িশা (রাঃ) পর্যন্ত পৌঁছে বর্ণনাটি আনেন। মুসলিম এটি এনেছেন ৫৯২ নম্বরে, আয়িশা (রাঃ) থেকে: \"নবী ﷺ সালাম ফেরানোর পর শুধু এতটুকু সময় বসতেন, যতক্ষণে বলা যায়: হে আল্লাহ, তুমিই আস-সালাম, তোমার কাছ থেকেই শান্তি; তুমি বরকতময়, হে মহিমা ও সম্মানের অধিকারী।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "Muslim adds that in Ibn Numair's narration the words are ya dha l-jalali wal-ikram, O Owner of Majesty and Honour, with the vocative, and al-Baghawi's chain has the same ya. Muslim also records, at 591, from Thawban, that when the Messenger of Allah ﷺ finished his prayer he sought forgiveness three times and then said these same words. The verse says tabaraka, blessed is the name of your Lord; the supplication turns the same verb into direct address, tabarakta, blessed are You.",
+            "bn": "মুসলিম আরও জানান, ইবন নুমাইরের বর্ণনায় শব্দটি ইয়া যাল জালালি ওয়াল ইকরাম, হে মহিমা ও সম্মানের অধিকারী, সম্বোধনসহ। বাগাভীর সনদেও আছে এই ইয়া। মুসলিম ৫৯১ নম্বরে সাওবান (রাঃ) থেকেও আনেন যে রাসূলুল্লাহ ﷺ নামাজ শেষ করে তিনবার ইস্তিগফার করতেন, তারপর এই কথাগুলোই বলতেন। আয়াত বলে তাবারাকা, আপনার রবের নাম বরকতময়। দোয়ায় একই ক্রিয়া এসেছে সরাসরি সম্বোধনে, তাবারাকতা, তুমি বরকতময়।"
+          },
+          {
+            "en": "Ibn Kathir and al-Baghawi draw the link simply by placing the hadith on this verse; neither reports it as an occasion of revelation, and none of the commentaries fetched for this verse gives an asbab for it. What the pairing shows is a practice. The surah ends on His name, and each prayer ended on it too, in a sentence short enough that, as 'A'isha (RA) describes it, the Prophet ﷺ remained seated only for the time it took to say it.",
+            "bn": "ইবন কাসীর আর বাগাভী এ আয়াতের আলোচনায় হাদিসটি রেখেই সম্পর্কটা দেখিয়েছেন। কেউই একে নাজিলের প্রেক্ষাপট বলেননি, আর এ আয়াতের জন্য আনা কোনো তাফসীরে এর শানে নুজুল নেই। এই জোড়া যা দেখায়, তা একটি অভ্যাস। সূরা শেষ হয় তাঁর নাম দিয়ে, প্রতিটি নামাজও শেষ হতো তাঁর নাম দিয়ে। বাক্যটি এত ছোট যে আয়িশা (রাঃ)-এর বর্ণনামতে নবী ﷺ শুধু সেটুকু বলার সময়ই বসে থাকতেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Closing on the Name of Mercy",
+          "bn": "রহমানের নামে সমাপ্তি"
+        },
+        "p": [
+          {
+            "en": "Read in its place, the verse completes a frame. Al-Qurtubi reads its end as a return to the name the surah began with; as-Sa'di reads it as the response to all that the surah has shown of His bounty; Ibn Kathir reads it as a claim on the listener to revere, worship, thank and remember. On each account the praise is not a new topic added after Paradise. It gathers the whole surah, from its first word to the gardens at its close.",
+            "bn": "নিজের জায়গায় রেখে পড়লে আয়াতটি একটি ফ্রেম পূর্ণ করে। কুরতুবীর কাছে এ সমাপ্তি সেই নামে ফিরে আসা, যা দিয়ে সূরার শুরু। সা'দীর কাছে এটি সূরায় দেখানো তাঁর সব অনুগ্রহের জবাব। ইবন কাসীরের কাছে এটি শ্রোতার উপর দাবি: সমীহ করো, ইবাদত করো, শোকর করো, স্মরণ করো। কোনো ব্যাখ্যাতেই প্রশংসাটা জান্নাতের পরে জুড়ে দেওয়া নতুন প্রসঙ্গ নয়। এটি গোটা সূরাকে এক জায়গায় জড়ো করে, প্রথম শব্দ থেকে শেষের বাগান পর্যন্ত।"
+          },
+          {
+            "en": "For the reader the verse offers a habit. The refrain asked, over and over, which favours we would deny; the last verse gives the answer in a form anyone can say. To bless His name at the end of a prayer, a task or a day, as the Prophet ﷺ did after the salam, is to close as ar-Rahman closes: not with a list of what we have received, but with the One whose name it all came from, the Owner of Majesty and Honour.",
+            "bn": "পাঠকের জন্য আয়াতটি রেখে যায় একটি অভ্যাস। ধুয়া বারবার জিজ্ঞেস করেছে, কোন নিয়ামত আমরা অস্বীকার করব। শেষ আয়াত তার জবাব দেয় এমন ভাষায়, যা যে কেউ মুখে বলতে পারে। নামাজ, কোনো কাজ বা একটা দিনের শেষে তাঁর নামের বরকত ঘোষণা করা, যেমন নবী ﷺ সালামের পর করতেন, মানে আর-রাহমান যেভাবে শেষ হয় সেভাবে শেষ করা। পাওয়া জিনিসের তালিকা দিয়ে নয়। বরং সেই সত্তার নাম দিয়ে, যাঁর নাম থেকে সবকিছু এসেছে: মহিমা ও সম্মানের অধিকারী।"
+          }
+        ]
+      }
+    ]
   }
 });

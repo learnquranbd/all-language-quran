@@ -55365,6 +55365,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Seek goodness of character before beauty of face, in yourself and in those you choose, and never use the promises of Paradise to belittle anyone here.",
     "lessonBn": "নিজের মধ্যে আর যাদের বেছে নেন তাদের মধ্যে চেহারার সৌন্দর্যের আগে চরিত্রের ভালোত্ব খুঁজুন, আর জান্নাতের প্রতিশ্রুতি দিয়ে এখানকার কাউকে কখনো ছোট করবেন না।"
+  },
+  "55:78": {
+    "reflectionEn": "The surah that opened with one name, ar-Rahman, closes by blessing the name of your Lord. In between it has walked through the making of humans and jinn, the sky and its balance, the two seas, the passing of everything on the earth, the terrors of the Day, the Fire, and then gardens described down to their cushions and carpets. Again and again it asked which of His favours we would deny. Now there is no question left, only praise: blessed is the name of your Lord, Owner of Majesty and Honour. Majesty asks to be revered and not defied; honour asks to be thanked and not denied. Do my days end the way this surah ends, with His name, or do they simply stop?",
+    "reflectionBn": "যে সূরা শুরু হয়েছিল একটিমাত্র নাম দিয়ে, আর-রাহমান, তা শেষ হচ্ছে আপনার রবের নামের বরকত ঘোষণা করে। মাঝখানে সূরাটি আমাদের ঘুরিয়ে এনেছে অনেক দূর। মানুষ ও জিনের সৃষ্টি, আকাশ আর তার মানদণ্ড, দুই সাগর, পৃথিবীর বুকে যা আছে সবকিছুর বিলীন হওয়া, কিয়ামতের বিভীষিকা, জাহান্নাম, তারপর জান্নাতের বাগান, তাদের তাকিয়া আর গালিচা পর্যন্ত। বারবার প্রশ্ন এসেছে: তাঁর কোন নিয়ামত তোমরা অস্বীকার করবে? এখন আর কোনো প্রশ্ন নেই, আছে শুধু প্রশংসা: মহিমা ও সম্মানের অধিকারী আপনার রবের নাম বরকতময়। মহিমা চায় তাঁকে সমীহ করা হোক, তাঁর নাফরমানি না হোক। সম্মান চায় তাঁর শোকর করা হোক, অকৃতজ্ঞতা নয়। আমার দিনগুলো কি এই সূরার মতো তাঁর নাম নিয়ে শেষ হয়, নাকি এমনিই থেমে যায়?",
+    "pointsEn": [
+      "When I finish a prayer, do I get up at once, or do I stay long enough to bless His name?",
+      "Which of the gifts named in this surah have I used today without once remembering who gave it?",
+      "Majesty asks to be revered and not defied: where this week did I act as though no one great were watching?",
+      "Honour asks for thanks and not denial: what blessing do I treat as my own achievement rather than His gift?",
+      "How do my tasks and my days usually end: with His name and His praise, or simply by running out?"
+    ],
+    "pointsBn": [
+      "নামাজ শেষ করে আমি কি সঙ্গে সঙ্গে উঠে পড়ি, নাকি তাঁর নামের বরকত ঘোষণা করার মতো সময়টুকু বসে থাকি?",
+      "এ সূরায় যেসব নিয়ামতের নাম এসেছে, তার কোনটা আজ আমি ব্যবহার করেছি অথচ দাতার কথা একবারও মনে পড়েনি?",
+      "মহিমা চায় সমীহ, নাফরমানি নয়। এ সপ্তাহে কোথায় আমি এমনভাবে চলেছি, যেন বড় কেউ দেখছেন না?",
+      "সম্মান চায় শোকর, অস্বীকার নয়। কোন নিয়ামতকে আমি তাঁর দান না ভেবে নিজের কৃতিত্ব বলে ধরে নিয়েছি?",
+      "আমার কাজ আর আমার দিন সাধারণত কীভাবে শেষ হয়: তাঁর নাম আর প্রশংসা দিয়ে, নাকি স্রেফ ফুরিয়ে গিয়ে?"
+    ],
+    "lessonEn": "End what you do the way this surah ends, with His name and praise: revere Him and do not defy Him, thank Him and do not deny Him.",
+    "lessonBn": "এই সূরা যেভাবে শেষ হয়, আপনার কাজও সেভাবে শেষ করুন, তাঁর নাম আর প্রশংসা দিয়ে: তাঁকে সমীহ করুন, নাফরমানি করবেন না; তাঁর শোকর করুন, অস্বীকার করবেন না।"
   }
 };
 
