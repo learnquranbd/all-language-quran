@@ -56003,6 +56003,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "No one can return a soul once it reaches the throat. Let that helplessness turn you to the One who owns it, and live as one who will be reckoned.",
     "lessonBn": "প্রাণ কণ্ঠনালীতে পৌঁছে গেলে কেউ তা ফিরিয়ে আনতে পারে না। এই অসহায়ত্ব আপনাকে তাঁর দিকে ফেরাক, যিনি প্রাণের মালিক, আর এমনভাবে বাঁচুন যেন হিসাব দিতে হবে।"
+  },
+  "57:18": {
+    "reflectionEn": "The men who give and the women who give, and who have lent Allah a goodly loan. Loan is a strange word here. You lend to someone who needs what you have, and you expect it back. Allah needs nothing, yet what is given for His sake He calls a loan made to Him. Then He promises more than repayment: it will be multiplied, and beyond that comes a noble reward. A goodly loan does not wait for the receiver's thanks. It leaves the hand willingly, from what could have been kept. So the question is not only how much I give. It is whether I give like someone who truly believes the loan will be repaid. If I did, would I give so little, or so reluctantly?",
+    "reflectionBn": "দানশীল পুরুষ আর দানশীলা নারী, যারা আল্লাহকে উত্তম ঋণ দিয়েছে। এখানে ঋণ শব্দটা একটু অবাক করে। ঋণ তো দেওয়া হয় তাকে, যার কাছে আপনার জিনিসটা নেই, আর আশা থাকে তা ফেরত আসবে। আল্লাহর তো কিছুরই অভাব নেই। তবু তাঁর জন্য যা দেওয়া হয়, তিনি তাকে বলেন নিজেকে দেওয়া ঋণ। তারপর প্রতিশ্রুতি দেন শুধু ফেরতের নয়, বহুগুণ বাড়িয়ে দেওয়ার। আর তার ওপরে আছে মর্যাদাপূর্ণ প্রতিদান। উত্তম ঋণ গ্রহীতার কাছে শুকরিয়ার অপেক্ষায় থাকে না। রেখে দেওয়া যেত এমন জিনিস থেকেই তা খুশিমনে হাত ছাড়ে। তাই প্রশ্ন শুধু কতটা দিই তা নয়। প্রশ্ন হলো, আমি কি এমন মানুষের মতো দিই, যে সত্যিই বিশ্বাস করে এ ঋণ ফেরত আসবে? সত্যিই বিশ্বাস করলে কি এত কম দিতাম, এত অনিচ্ছায়?",
+    "pointsEn": [
+      "The last time I gave something, did any part of me wait for thanks from the person who received it?",
+      "If I truly believed every gift for Allah's sake is a loan He will repay many times over, what would I give this week that I am now holding back?",
+      "Do I give from what I would gladly keep, or only from what I no longer want?",
+      "The verse names the women who give beside the men who give; whose quiet giving have I overlooked, or judged without knowing?",
+      "What small, steady giving could I begin today, instead of waiting for a better day to be generous?"
+    ],
+    "pointsBn": [
+      "শেষবার যখন কিছু দান করেছি, মনের কোনো কোণে কি গ্রহীতার কাছ থেকে শুকরিয়ার আশা ছিল?",
+      "যদি সত্যিই বিশ্বাস করতাম, আল্লাহর জন্য দেওয়া প্রতিটি দান এমন ঋণ যা তিনি বহুগুণে ফেরত দেবেন, তাহলে এ সপ্তাহে কী দিতাম, যা এখন আটকে রেখেছি?",
+      "আমি কি দিই সেই জিনিস থেকে, যা নিজের কাছে রাখতে ভালো লাগত? নাকি শুধু যা আর দরকার নেই, তা থেকে?",
+      "আয়াতটি দানশীল পুরুষদের পাশে দানশীলা নারীদের নামও নিয়েছে। কার নীরব দান আমি খেয়াল করিনি, কিংবা না জেনেই বিচার করে ফেলেছি?",
+      "ভালো দিনের অপেক্ষায় না থেকে আজ থেকেই ছোট কোন দানটা নিয়মিত শুরু করতে পারি?"
+    ],
+    "lessonEn": "Give for Allah's sake alone, willingly and without seeking thanks, as a loan He will repay many times over and crown with a noble reward.",
+    "lessonBn": "শুধু আল্লাহর সন্তুষ্টির জন্য খুশিমনে দান করুন, কারও শুকরিয়ার আশা না রেখে। এ এমন ঋণ, যা তিনি বহুগুণে ফেরত দেবেন, সঙ্গে দেবেন মর্যাদাপূর্ণ প্রতিদান।"
   }
 };
 

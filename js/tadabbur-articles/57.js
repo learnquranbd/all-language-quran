@@ -1183,6 +1183,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "57:18": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Lender Asked For, Then Found",
+          "bn": "ঋণদাতার খোঁজ, তারপর তার দেখা"
+        },
+        "p": [
+          {
+            "en": "Inna l-mussaddiqina wa l-mussaddiqati wa aqradu llaha qardan hasanan yuda'afu lahum wa lahum ajrun karim: indeed, the men who give in charity and the women who give in charity, and who have lent Allah a goodly loan, it will be multiplied for them, and theirs is a noble reward. Twelve Arabic words. Seven verses earlier, 57:11 asked a question in almost the same words: who is it that will lend Allah a goodly loan, so that He multiplies it for him, and his is a noble reward?",
+            "bn": "ইন্নাল মুসসাদ্দিকীনা ওয়াল মুসসাদ্দিকাতি ওয়া আকরাদুল্লাহা কারদান হাসানান ইউদা'আফু লাহুম ওয়া লাহুম আজরুন কারীম: নিশ্চয়ই দানশীল পুরুষ ও দানশীলা নারী, আর যারা আল্লাহকে উত্তম ঋণ দিয়েছে, তাদের জন্য তা বহুগুণ বাড়িয়ে দেওয়া হবে, আর তাদের জন্য আছে মর্যাদাপূর্ণ প্রতিদান। আরবিতে মাত্র বারোটি শব্দ। সাতটি আয়াত আগে ৫৭:১১ প্রায় এই শব্দগুলো দিয়েই একটা প্রশ্ন রেখেছিল: কে আছে, যে আল্লাহকে উত্তম ঋণ দেবে, তিনি তার জন্য তা বহুগুণ করে দেবেন, আর তার জন্য আছে মর্যাদাপূর্ণ প্রতিদান?"
+          },
+          {
+            "en": "The two verses are twins, and the second reads like an answer to the first. In 57:11 the lender is sought in the singular, as an open question. Here a whole company answers, men and women together, described in the past tense as people who have already lent. In between, the surah has shown the light of the Day and the dividing wall, called believing hearts to humility, and pointed to dead earth brought back to life. Then it returns to giving.",
+            "bn": "দুটি আয়াত যেন যমজ, আর দ্বিতীয়টি পড়লে মনে হয় প্রথমটির জবাব। ৫৭:১১ আয়াতে ঋণদাতাকে খোঁজা হয়েছে একবচনে, খোলা প্রশ্নের মতো। এখানে জবাবে দাঁড়িয়ে আছে পুরো একটা দল, পুরুষ ও নারী একসঙ্গে। অতীতকালের ক্রিয়ায় তাদের বর্ণনা, যেন ঋণ তারা দিয়েই ফেলেছে। প্রশ্ন আর জবাবের মাঝখানে সূরাটি কিয়ামতের দিনের নূর আর সেই দিনের প্রাচীর দেখিয়েছে, মু'মিনদের অন্তরকে বিনয়ের দিকে ডেকেছে, মরা মাটিতে আবার প্রাণ ফেরানোর দিকে ইশারা করেছে। তারপর আবার ফিরে এসেছে দানের কথায়।"
+          },
+          {
+            "en": "This is not the surah's first word on giving. Earlier, 57:7 set two commands side by side, believe and spend, and promised a reward to those who do both. That verse, and the verses on the light and on hardened hearts, have their own articles and are not retold here. What follows stays with the twelve words of 57:18: how they are read, how their grammar holds, and what the commentators say each phrase means.",
+            "bn": "দান নিয়ে এ সূরার এটাই প্রথম কথা নয়। আগেই ৫৭:৭ আয়াতে পাশাপাশি এসেছে দুটি আদেশ, ঈমান আনো আর খরচ করো, আর দুটোই যারা করে তাদের জন্য প্রতিদানের প্রতিশ্রুতি। সে আয়াত, আর নূর ও কঠিন অন্তরের আয়াতগুলো নিয়ে আলাদা প্রবন্ধ আছে, এখানে সেগুলোর পুনরাবৃত্তি হবে না। এ লেখা থাকবে ৫৭:১৮-এর বারোটি শব্দ নিয়েই: সেগুলো কীভাবে পড়া হয়, ব্যাকরণ কীভাবে জোড়া লাগে, আর মুফাসসিররা প্রতিটি অংশের কী অর্থ বলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Letter, Doubled or Light",
+          "bn": "একটি হরফ, তাশদীদ না হালকা"
+        },
+        "p": [
+          {
+            "en": "The first word is read in two ways, and the two carry different meanings. At-Tabari reports that the general body of readers in the cities, apart from Ibn Kathir and 'Asim, read al-mussaddiqin with both the sad and the dal doubled. On this reading the word is al-mutasaddiqin, those who give in charity, with the ta' merged into the sad to make a single doubled sad. He compares ya ayyuha l-muzzammil in 73:1, which means al-mutazammil. This is the text printed on this page, and as-Sa'di comments on it expressly as the doubled reading.",
+            "bn": "প্রথম শব্দটি দুইভাবে পড়া হয়, আর দুই পাঠে অর্থও দুই রকম। তাবারী জানান, ইবন কাসীর ও আসিম ছাড়া বিভিন্ন নগরের অধিকাংশ কারী আল-মুসসাদ্দিকীন পড়েছেন সোয়াদ ও দাল দুটোতেই তাশদীদ দিয়ে। এ পাঠে শব্দটি আসলে আল-মুতাসাদ্দিকীন, অর্থাৎ যারা দান-সদকা করে। তা হরফটি সোয়াদের মধ্যে মিশে গিয়ে একটি তাশদীদযুক্ত সোয়াদ হয়েছে। তাবারী তুলনা টানেন ৭৩:১ আয়াতের ইয়া আইয়ুহাল মুযযাম্মিলের সঙ্গে, যার মূল রূপ আল-মুতাযাম্মিল। এ পাতায় ছাপা আয়াতের পাঠও এটাই, আর সা'দী স্পষ্ট করে তাশদীদের পাঠ ধরেই ব্যাখ্যা করেন।"
+          },
+          {
+            "en": "The other reading keeps the dal doubled but makes the sad light: al-musaddiqin, from tasdiq, affirming something as true. At-Tabari gives it to Ibn Kathir and 'Asim, meaning those who affirmed Allah and His Messenger. Al-Qurtubi and al-Baghawi give it to Ibn Kathir and to Abu Bakr's transmission from 'Asim, a narrower attribution than at-Tabari's. Al-Qurtubi glosses it as those who affirm what Allah sent down; al-Baghawi as the believing men and the believing women. Al-Qurtubi adds that the doubled reading is also how the word stands in the mushaf of Ubayy.",
+            "bn": "অন্য পাঠে দালের তাশদীদ থাকে, কিন্তু সোয়াদ হালকা: আল-মুসাদ্দিকীন, তাসদীক থেকে, অর্থাৎ কোনো কিছুকে সত্য বলে মেনে নেওয়া। তাবারী এ পাঠ ইবন কাসীর ও আসিমের বলে উল্লেখ করেন, অর্থ: যারা আল্লাহ ও তাঁর রাসূলকে সত্য বলে মেনেছে। কুরতুবী ও বাগাভী এ পাঠ দেন ইবন কাসীরকে, আর আসিম থেকে আবু বকরের বর্ণনাকে। তাবারীর চেয়ে এ উল্লেখ সংকীর্ণ। কুরতুবীর ব্যাখ্যায় এর অর্থ: আল্লাহ যা নাযিল করেছেন তা যারা সত্য বলে মানে। বাগাভীর ব্যাখ্যায়: মু'মিন পুরুষ ও মু'মিন নারী। কুরতুবী আরও বলেন, উবাইয়ের মুসহাফে শব্দটি তাশদীদের পাঠের মতোই আছে।"
+          },
+          {
+            "en": "Which reading is right? At-Tabari answers that the soundest view is that both are well-known readings, each correct in meaning, so whoever reads either is right. He then explains the verse on the doubled reading, as people who give charity from their wealth. No commentary here asks the reader to choose, and this article does not choose either: both are carried, because the verse as recited in different transmissions carries both.",
+            "bn": "তাহলে কোন পাঠটি সঠিক? তাবারীর জবাব: সবচেয়ে সঠিক কথা হলো, দুটোই সুপরিচিত পাঠ, দুটোর অর্থই সঠিক, তাই যে কারী যেটা পড়েন, তিনিই ঠিক পড়েন। এরপর তিনি তাশদীদের পাঠ ধরে আয়াতের ব্যাখ্যা দেন: যারা নিজেদের সম্পদ থেকে দান-সদকা করে। এখানকার কোনো তাফসীর পাঠককে দুই পাঠের মধ্যে বেছে নিতে বলেনি, এ লেখাও বেছে নিচ্ছে না। দুটোই এখানে রাখা হলো, কারণ বিভিন্ন বর্ণনাধারায় তিলাওয়াত করা আয়াত দুটোই বহন করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hand and Heart, One Root",
+          "bn": "হাত আর অন্তর, একই মূল"
+        },
+        "p": [
+          {
+            "en": "The two readings share the same three root letters, s-d-q. On one, the word names an act of the hand: giving sadaqah. On the other, it names an act of the heart: affirming as true. As-Sa'di, reading with the doubling, describes these people as those who gave much in the charity the Shariah sets out and in spending that pleases Allah. Al-Qurtubi, on the same reading, calls the verse an urging towards charity, and says that is why the loan follows at once in the next phrase.",
+            "bn": "দুই পাঠের তিনটি মূল হরফ একই: স-দ-ক। এক পাঠে শব্দটি হাতের কাজের নাম, সদকা দেওয়া। অন্য পাঠে অন্তরের কাজের নাম, সত্য বলে মেনে নেওয়া। সা'দী তাশদীদের পাঠ ধরে বলেন, এরা সেই লোক, যারা শরিয়তসম্মত সদকা আর আল্লাহর পছন্দের খরচ বেশি বেশি করেছে। কুরতুবীও একই পাঠ ধরে বলেন, আয়াতটি সদকার প্রতি উৎসাহ। তাঁর মতে এ কারণেই ঠিক পরের অংশে ঋণের কথা এসেছে।"
+          },
+          {
+            "en": "Read side by side, the two readings describe one kind of person from two sides: someone whose giving comes from affirming what Allah sent down, and whose affirming shows in giving. That pairing is a reflection on the readings, not any commentator's ruling, and neither reading needs the other to be complete. Still, the listener who knows both hears the verse twice, and the root that joins them is the root of truthfulness.",
+            "bn": "দুটো পাঠ পাশাপাশি রাখলে একই ধরনের মানুষকে দুই দিক থেকে দেখা যায়। তার দান আসে আল্লাহর নাযিল করা সত্যকে মেনে নেওয়া থেকে, আর তার মেনে নেওয়া প্রকাশ পায় দানে। এ জোড়া মেলানোটা পাঠ দুটি নিয়ে চিন্তার ফল, কোনো মুফাসসিরের রায় নয়। কোনো পাঠই পূর্ণ হতে অন্যটির ওপর নির্ভর করে না। তবু যে শ্রোতা দুটোই জানেন, তিনি আয়াতটি যেন দুবার শোনেন। আর দুটোকে যে মূল হরফগুলো জোড়ে, তা সত্যবাদিতারই মূল।"
+          },
+          {
+            "en": "The verse names women outright: al-mussaddiqat, the women who give, beside the men who give. Ibn Kathir's gloss keeps both: men and women who give from their own wealth to people in need, poverty and destitution. The verse describes a deed and its reward, and that is all it does. It licenses no one to weigh another person's charity, man or woman, to rank anyone's giving, or to judge from outside whether a gift was sincere. That reckoning belongs to the One who receives the loan.",
+            "bn": "আয়াতটি নারীদের নাম স্পষ্ট করেই নিয়েছে: আল-মুসসাদ্দিকাত, দানশীলা নারী, দানশীল পুরুষদের পাশে। ইবন কাসীরের ব্যাখ্যাতেও দুজনই আছে: যে পুরুষ ও নারী নিজের সম্পদ থেকে অভাবী, দরিদ্র ও নিঃস্ব মানুষকে দান করে। আয়াতটি একটি আমল আর তার প্রতিদানের বর্ণনা দেয়, এর বেশি কিছু নয়। কারও দান মেপে দেখার, পুরুষ হোক বা নারী, কারও দানের মর্যাদা ঠিক করে দেওয়ার, কিংবা বাইরে থেকে কারও দানের নিয়ত বিচার করার কোনো অনুমতি এ আয়াত কাউকে দেয় না। সে হিসাব নেবেন তিনিই, যাঁকে ঋণ দেওয়া হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verb Joined to a Noun",
+          "bn": "বিশেষ্যের সঙ্গে জোড়া ক্রিয়া"
+        },
+        "p": [
+          {
+            "en": "The grammar has something unusual. Al-mussaddiqin is a noun, a participle, but the word joined to it by and is a verb in the past tense: wa aqradu, and they lent. Al-Qurtubi explains why this is allowed. The verb is joined to the noun because that noun stands in the place of a verb. Unfolded, the sentence means: inna lladhina tasaddaqu wa aqradu, indeed those who gave charity and lent. The participle carries a hidden those who did, and the verb simply continues it.",
+            "bn": "এখানে ব্যাকরণে একটু ব্যতিক্রম আছে। আল-মুসসাদ্দিকীন একটি বিশেষ্য, কর্তৃবাচক রূপ। অথচ ওয়া দিয়ে তার সঙ্গে জোড়া শব্দটি অতীতকালের ক্রিয়া: ওয়া আকরাদূ, আর তারা ঋণ দিয়েছে। কুরতুবী এর কারণ বুঝিয়ে দেন। ক্রিয়াকে বিশেষ্যের সঙ্গে জোড়া হয়েছে, কারণ বিশেষ্যটি এখানে ক্রিয়ার জায়গায় বসেছে। খুলে বললে বাক্যের অর্থ দাঁড়ায়: ইন্নাল্লাযীনা তাসাদ্দাকূ ওয়া আকরাদূ, নিশ্চয়ই যারা দান করেছে এবং ঋণ দিয়েছে। কর্তৃবাচক শব্দটির ভেতরে লুকিয়ে আছে যারা করেছে কথাটি, আর ক্রিয়াটি শুধু সেটাকে এগিয়ে নিয়ে যায়।"
+          },
+          {
+            "en": "So the givers and the lenders are not two groups. Four of the commentators fetched here describe the loan as the same giving seen from another side. Al-Qurtubi and al-Baghawi say the loan is made by charity and by spending in the way of Allah. At-Tabari says it is made by spending in His way, and in what He commanded spending on or encouraged. As-Sa'di says they sent ahead from their wealth, along the paths of good, what would be stored up for them with their Lord.",
+            "bn": "অর্থাৎ দানকারী আর ঋণদাতা দুটি আলাদা দল নয়। এখানে সংগৃহীত চারটি তাফসীর ঋণকে বর্ণনা করে একই দানের অন্য দিক হিসেবে। কুরতুবী ও বাগাভী বলেন, এ ঋণ দেওয়া হয় সদকা দিয়ে এবং আল্লাহর পথে খরচ করে। তাবারী বলেন, তাঁর পথে খরচ করে, আর যেখানে খরচ করতে তিনি আদেশ দিয়েছেন বা উৎসাহ দিয়েছেন সেখানে খরচ করে। সা'দীর ভাষায়, তারা নিজেদের সম্পদ থেকে কল্যাণের পথে এমন কিছু আগে পাঠিয়ে দিয়েছে, যা তাদের রবের কাছে তাদের জন্য জমা থাকবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Given Without Asking for Thanks",
+          "bn": "শুকরিয়া না চেয়ে দেওয়া"
+        },
+        "p": [
+          {
+            "en": "What makes a loan goodly, hasan? Ibn Kathir answers with intention. They paid it out with a pure intention, seeking the face of Allah, wanting from the people they gave to neither recompense nor thanks. His wording sits close to the words of the givers in 76:9, who say they feed others only for the face of Allah and want from them neither reward nor gratitude. The Muyassar answers with the heart: they spent in the way of Allah with spending their souls were glad of, seeking the face of Allah.",
+            "bn": "কোন ঋণকে উত্তম, হাসান, বলা যায়? ইবন কাসীর জবাব দেন নিয়ত দিয়ে। তারা খাঁটি নিয়তে আল্লাহর সন্তুষ্টির জন্য তা দিয়েছে, যাদের দিয়েছে তাদের কাছ থেকে কোনো বিনিময় বা শুকরিয়া চায়নি। তাঁর এ কথা ৭৬:৯ আয়াতের দাতাদের কথার খুব কাছাকাছি। তারা বলে, আমরা তোমাদের খাওয়াই শুধু আল্লাহর সন্তুষ্টির জন্য, তোমাদের কাছে কোনো প্রতিদান বা কৃতজ্ঞতা চাই না। মুয়াসসার জবাব দেন অন্তর দিয়ে: তারা আল্লাহর পথে এমন খরচ করেছে, যাতে তাদের মন খুশি ছিল, আর চেয়েছে শুধু আল্লাহর সন্তুষ্টি।"
+          },
+          {
+            "en": "The commentators differ on how wide the goodly loan reaches. Al-Qurtubi relays al-Hasan: every goodly loan mentioned in the Qur'an is voluntary giving, beyond what is owed. He then gives a second view, introduced with it is said: it is any righteous deed, charity or otherwise, done sincerely and in hope of the reward. At-Tabari, as quoted above, speaks of spending in what Allah commanded or encouraged, which takes in both the required and the recommended. These are three different widths, and the commentators leave them standing side by side.",
+            "bn": "উত্তম ঋণের পরিধি কতটা, তা নিয়ে মুফাসসিরদের মধ্যে মতভেদ আছে। কুরতুবী হাসানের কথা উল্লেখ করেন: কুরআনে যেখানেই উত্তম ঋণের কথা এসেছে, তা নফল দান, অর্থাৎ যা দেওয়া বাধ্যতামূলক তার অতিরিক্ত। এরপর তিনি 'বলা হয়' দিয়ে আরেকটি মত আনেন: সদকা হোক বা অন্য কিছু, যেকোনো নেক আমল, যা খাঁটি মনে সওয়াবের আশায় করা হয়। আর তাবারী, আগেই যেমন বলা হয়েছে, এমন খরচের কথা বলেন যা আল্লাহ আদেশ করেছেন বা যাতে উৎসাহ দিয়েছেন। এতে ফরজ ও নফল দুটোই আসে। পরিধির তিনটি মাপ পাশাপাশি থেকে যায়, মুফাসসিররা কোনোটাকে বাতিল করেননি।"
+          },
+          {
+            "en": "Whichever width is taken, the word hasan asks something of the giver before it asks anything of the gift. A loan that waits on the receiver for thanks has quietly made the receiver the debtor. Ibn Kathir's gloss closes that door: the gift goes to people in need, but the loan is made to Allah, and nothing is expected back from the hands that took it. The Muyassar adds the other half: the spending is done gladly.",
+            "bn": "পরিধি যেটাই ধরা হোক, হাসান শব্দটি দানের আগে দাতার কাছে কিছু দাবি করে। যে ঋণ গ্রহীতার শুকরিয়ার অপেক্ষায় থাকে, সে নিঃশব্দে গ্রহীতাকেই দেনাদার বানিয়ে ফেলে। ইবন কাসীরের ব্যাখ্যা সে পথ বন্ধ করে দেয়। দানটা যায় অভাবী মানুষের হাতে, কিন্তু ঋণটা দেওয়া হয় আল্লাহকে। যে হাত তা নিল, তার কাছে কিছুই ফেরত চাওয়া হয় না। মুয়াসসার যোগ করেন বাকি অর্ধেক: এ খরচ হয় খুশিমনে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Multiplied, the Doer Unnamed",
+          "bn": "বাড়ানো হবে, কর্তার নাম ছাড়াই"
+        },
+        "p": [
+          {
+            "en": "Yuda'afu lahum: it will be multiplied for them. The twin verse, 57:11, says fa-yuda'ifahu lahu, so He multiplies it for him, naming Him as the doer. Here the verb is passive. Al-Qurtubi says the common reading has a fatha on the 'ayn, as a verb whose doer is not named. He records that Ibn Kathir, Ibn 'Amir and Ya'qub read yu'addafu, with a fatha on the 'ayn and the 'ayn doubled. And he notes that al-A'mash read yuda'ifuhu, with a kasra on the 'ayn and an added ha': He multiplies it.",
+            "bn": "ইউদা'আফু লাহুম: তাদের জন্য তা বহুগুণ বাড়ানো হবে। যমজ আয়াত ৫৭:১১ বলে ফাইউদা'ইফাহু লাহু, তিনি তার জন্য তা বহুগুণ করে দেবেন। সেখানে যিনি বাড়ান, তাঁর উল্লেখ আছে। এখানে ক্রিয়াটি কর্মবাচ্যে। কুরতুবী বলেন, সাধারণ পাঠে আইনে যবর, এমন ক্রিয়া হিসেবে যার কর্তার নাম নেওয়া হয়নি। তিনি জানান, ইবন কাসীর, ইবন আমির ও ইয়াকুব পড়েছেন ইউ'আদ্দাফু, আইনে যবর ও তাশদীদ দিয়ে। আর আ'মাশ পড়েছেন ইউদা'ইফুহু, আইনে যের আর শেষে বাড়তি হা: তিনি তা বহুগুণ করবেন।"
+          },
+          {
+            "en": "How far is it multiplied? The verse gives no number. Ibn Kathir supplies one in his own words: a good deed is met with ten like it, rising to seven hundredfold and beyond. As-Sa'di gives the same span and then many multiples. The ten echoes 6:160; the seven hundred recalls 2:261, the grain that grows seven ears with a hundred grains in each; the many multiples recall 2:245. Those verses are only pointed to here.",
+            "bn": "কতগুণ বাড়ানো হবে? আয়াতে কোনো সংখ্যা নেই। ইবন কাসীর নিজের ভাষায় একটা মাপ দেন: একটি নেকির বদলে তার মতো দশটি, আর বাড়তে বাড়তে সাতশো গুণ, তারও বেশি। সা'দীও একই পরিসর দেন, তারপর বলেন বহু গুণ পর্যন্ত। দশের কথা মনে করায় ৬:১৬০ আয়াত। সাতশো মনে করায় ২:২৬১, যেখানে একটি দানা থেকে সাতটি শীষ, প্রতিটি শীষে একশো দানা। আর বহু গুণের কথা মনে করায় ২:২৪৫। এখানে সে আয়াতগুলোর দিকে শুধু ইশারা করা হলো।"
+          },
+          {
+            "en": "When is it repaid? At-Tabari answers plainly: Allah multiplies for them the loans they lent Him and pays them its reward in full on the Day of Resurrection. Al-Baghawi says it is the loan itself that is multiplied; the Muyassar says it is the reward for it. None of the commentators fetched for this verse speaks of worldly increase in it. In at-Tabari's words the repayment falls on the Day of Resurrection: the loan leaves the hand now, and the account is settled then, in full.",
+            "bn": "ফেরত দেওয়া হবে কবে? তাবারী সোজা কথায় বলেন: আল্লাহ তাদের জন্য সেই ঋণগুলো বহুগুণ করবেন, যা তারা তাঁকে দিয়েছে, আর কিয়ামতের দিন তার পূর্ণ প্রতিদান দেবেন। বাগাভীর কথায় বাড়ানো হবে ঋণটাকেই, মুয়াসসারের কথায় তার সওয়াবকে। এ আয়াতের জন্য সংগৃহীত কোনো তাফসীরে এখানে দুনিয়ার লাভের কথা নেই। তাবারীর কথায় ফেরত আসবে কিয়ামতের দিন। ঋণটা হাত ছাড়ে আজ, আর হিসাব মেটানো হবে সেদিন, পুরোপুরি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Beyond the Multiplying",
+          "bn": "বহুগুণের ওপরেও"
+        },
+        "p": [
+          {
+            "en": "Wa lahum ajrun karim: and theirs is a noble reward. The clause stands on its own after the multiplying, and the Muyassar marks the addition: theirs, beyond that, is an abundant reward, and it is the Garden. At-Tabari, al-Baghawi and al-Qurtubi also name the noble reward as the Garden. At-Tabari phrases it as a reward from Allah for what they gave and for their loans to Him. Al-Baghawi calls it a good reward. Each of them sets one fixed word beside karim: Paradise.",
+            "bn": "ওয়া লাহুম আজরুন কারীম: আর তাদের জন্য আছে মর্যাদাপূর্ণ প্রতিদান। বহুগুণের কথার পর এ অংশটি আলাদা করে দাঁড়িয়েছে, আর মুয়াসসার সেই বাড়তি অংশটা চিহ্নিত করে দেন: এর ওপরে তাদের জন্য আছে বিপুল প্রতিদান, আর তা হলো জান্নাত। তাবারী, বাগাভী ও কুরতুবীও মর্যাদাপূর্ণ প্রতিদান বলতে জান্নাত বোঝান। তাবারীর ভাষায় এটি আল্লাহর পক্ষ থেকে প্রতিদান, তাদের দান আর তাঁকে দেওয়া ঋণের বদলে। বাগাভী একে বলেন উত্তম প্রতিদান। প্রত্যেকেই কারীম শব্দের পাশে একটিই নির্দিষ্ট শব্দ বসান: জান্নাত।"
+          },
+          {
+            "en": "Ibn Kathir unfolds the word karim into three: an abundant, fine reward, a good place of return, and a noble final destination. As-Sa'di goes further inward. The noble reward, he says, is what Allah has prepared for them in the Garden, of the kind that souls do not know. His wording recalls 32:17, no soul knows what has been hidden for them, which is cited here and not developed. The giver hands over something counted and known, and is promised something no one can yet count.",
+            "bn": "ইবন কাসীর কারীম শব্দটিকে তিনটি ভাগে খুলে বলেন: বিপুল ও সুন্দর প্রতিদান, ফিরে যাওয়ার উত্তম ঠিকানা, আর মর্যাদাপূর্ণ শেষ গন্তব্য। সা'দী আরও ভেতরে যান। তাঁর মতে মর্যাদাপূর্ণ প্রতিদান হলো জান্নাতে আল্লাহ তাদের জন্য যা প্রস্তুত রেখেছেন, এমন জিনিস যা কোনো মন জানে না। তাঁর এ কথা মনে করিয়ে দেয় ৩২:১৭ আয়াত, তাদের জন্য কী লুকিয়ে রাখা হয়েছে, কোনো প্রাণ তা জানে না। এখানে সে আয়াতের শুধু উল্লেখ, বিস্তারিত নয়। দাতা হাতে তুলে দেয় গোনা-গুনতি, জানা জিনিস। আর তাকে প্রতিশ্রুতি দেওয়া হয় এমন কিছুর, যা এখনো কেউ গুনতে পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lent Now, Settled in Full",
+          "bn": "ঋণ আজ, পূর্ণ শোধ সেদিন"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it, or gives an occasion of revelation. The multiplying figures above are the commentators' own paraphrase, not a narration quoted under this verse, and no hadith is borrowed here to fill the gap. The next verse, 57:19, turns to those who believe in Allah and His messengers, the truthful and the martyrs; how it links back to the givers belongs to that verse.",
+            "bn": "এ আয়াতের জন্য সংগৃহীত কোনো তাফসীর এর সঙ্গে কোনো হাদীস যুক্ত করেনি, নাযিলের প্রেক্ষাপটও দেয়নি। ওপরে বহুগুণের যে মাপ এসেছে, তা মুফাসসিরদের নিজেদের ভাষায় ব্যাখ্যা, এ আয়াতের অধীনে উদ্ধৃত কোনো বর্ণনা নয়। সে ফাঁক ভরাতে এখানে অন্য কোথাও থেকে হাদীস ধার করা হয়নি। পরের আয়াত ৫৭:১৯ কথা বলে তাদের নিয়ে, যারা আল্লাহ ও তাঁর রাসূলদের প্রতি ঈমান এনেছে, আর সিদ্দীক ও শহীদদের নিয়ে। দাতাদের সঙ্গে তার সম্পর্কের প্রশ্নটি সেই আয়াতেরই।"
+          },
+          {
+            "en": "What remains is the shape of the promise. The lender in this verse lends to Allah, whom the surah, a few verses on at 57:24, calls al-Ghani, free of all need. He does not need the loan, and still He takes it, multiplies it and adds a noble reward on top. A goodly loan is given without asking anyone for thanks, gladly, for His face alone. The giving happens now, in ordinary days and ordinary amounts. The settling happens on a Day when every such loan is repaid in full.",
+            "bn": "বাকি থাকে প্রতিশ্রুতির চেহারাটা। এ আয়াতের ঋণদাতা ঋণ দেয় তাঁকে, যাঁকে সূরাটি কয়েক আয়াত পরে ৫৭:২৪ আয়াতে বলেছে আল-গানী, সব অভাব থেকে মুক্ত। ঋণের কোনো প্রয়োজন তাঁর নেই। তবু তিনি তা গ্রহণ করেন, বহুগুণ বাড়িয়ে দেন, আর ওপরে যোগ করেন মর্যাদাপূর্ণ প্রতিদান। উত্তম ঋণ দেওয়া হয় কারও কাছে শুকরিয়া না চেয়ে, খুশিমনে, শুধু তাঁর সন্তুষ্টির জন্য। দেওয়াটা হয় আজ, সাধারণ দিনে, সাধারণ পরিমাণে। আর শোধ হয় সেই দিনে, যেদিন এমন প্রতিটি ঋণ পুরোপুরি ফেরত দেওয়া হবে।"
+          }
+        ]
+      }
+    ]
+  },
   "57:20": {
     "sections": [
       {
