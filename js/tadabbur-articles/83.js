@@ -1795,6 +1795,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "83:28": {
+    "sections": [
+      {
+        "h": {
+          "en": "Four Words at the Source",
+          "bn": "উৎসের কাছে চার শব্দ"
+        },
+        "p": [
+          {
+            "en": "'Aynan yashrabu biha al-muqarrabun: a spring from which those brought near drink. The verse is four Arabic words, and it completes a sentence begun in the verse before. 83:25 told of the righteous being given a sealed drink, rahiq makhtum; 83:26 said that its khitam is musk and told those who compete to compete for this; 83:27 added that its mixture, mizaj, comes from Tasnim. This verse then says what Tasnim is, a spring, and names those who drink from it.",
+            "bn": "আইনান ইয়াশরাবু বিহাল মুকাররাবূন: একটি ঝরনা, যা থেকে পান করেন নৈকট্যপ্রাপ্তরা। আরবিতে আয়াতটি চারটি শব্দের, আর আগের আয়াতে শুরু হওয়া বাক্যটা এখানে এসে শেষ হয়। ৮৩:২৫ জানিয়েছে, পুণ্যবানদের পান করানো হবে সীল-আঁটা পানীয়, রাহীকুম মাখতূম। ৮৩:২৬ বলেছে, তার খিতাম মিশক, আর প্রতিযোগীদের ডেকে বলেছে এর জন্যই প্রতিযোগিতা করতে। ৮৩:২৭ যোগ করেছে, তার মিশ্রণ, মিযাজ, আসে তাসনীম থেকে। এবার এ আয়াত বলে দেয় তাসনীম আসলে কী: একটি ঝরনা। সঙ্গে জানায়, কারা তা থেকে পান করেন।"
+          },
+          {
+            "en": "So the passage moves in two steps. First come the righteous, al-abrar, named in 83:22, and the drink they are served. Then a second name appears, al-muqarrabun, those brought near, with a spring of their own. The commentators read the two steps as two ranks, and much of what follows is their account of the difference. Before that comes the grammar, because the verse's first word, 'aynan, stands in the accusative case, and the grammarians did not agree on why.",
+            "bn": "অর্থাৎ অংশটি এগোয় দুই ধাপে। প্রথমে পুণ্যবানরা, আল-আবরার, যাদের নাম এসেছে ৮৩:২২-এ, আর তাদের দেওয়া পানীয়। তারপর আসে দ্বিতীয় একটি নাম, আল-মুকাররাবূন, নৈকট্যপ্রাপ্তরা, আর তাঁদের জন্য একটি ঝরনা। তাফসীরকারেরা এই দুই ধাপকে দেখেছেন মর্যাদার দুই স্তর হিসেবে। সামনের আলোচনার বড় অংশ সেই পার্থক্য নিয়েই। তবে তার আগে ব্যাকরণ। কারণ আয়াতের প্রথম শব্দ আইনান যবরযুক্ত, আর কেন যবর, তা নিয়ে ব্যাকরণবিদেরা একমত হননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Case Ending, Many Readings",
+          "bn": "এক যবরের নানা ব্যাখ্যা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari says plainly that the scholars of Arabic differed over what makes 'aynan accusative. Some Basran grammarians, he reports, allowed either of two answers: it is the object of yusqawna in 83:25, so they are given a spring to drink; or it is praise, cut off from the sentence, as if one said a'ni, I mean, a spring. Some Kufan grammarians also gave two. In one, Tasnim acts as a verbal noun governing 'aynan, as it'am governs yatiman in 90:14 and 90:15. In the other, the sense is water raised up as a spring.",
+            "bn": "তাবারী সোজাসুজি বলেন, আইনান কেন যবরযুক্ত, তা নিয়ে আরবি ভাষার পণ্ডিতদের মধ্যে মতভেদ হয়েছে। তাঁর বর্ণনায় বসরার কয়েকজন ব্যাকরণবিদ দুটি উত্তরের যেকোনোটি মেনে নিতেন। এক, শব্দটি ৮৩:২৫-এর ইউসকাওনা ক্রিয়ার কর্ম, অর্থাৎ তাদের পান করানো হবে একটি ঝরনা। দুই, এটি প্রশংসা, বাক্য থেকে আলাদা করে আনা, যেন বলা হচ্ছে আ'নী, আমি বোঝাচ্ছি, একটি ঝরনা। কুফার কয়েকজন ব্যাকরণবিদও দুটি পথ দেখিয়েছেন। একটিতে তাসনীম ক্রিয়াবাচক বিশেষ্য হয়ে আইনানকে কর্ম বানায়, যেমন ৯০:১৪ ও ৯০:১৫ আয়াতে ইত'আম শব্দটি ইয়াতীমানকে কর্ম বানিয়েছে। অন্যটিতে অর্থ দাঁড়ায়: এমন পানি, যা ঝরনা হয়ে উঁচুতে উঠেছে।"
+          },
+          {
+            "en": "Al-Qurtubi gives the same field with names attached. His own first line is that 'aynan is accusative as praise. He then reports az-Zajjaj: it is a hal, a circumstantial word describing Tasnim, and Tasnim is a definite name. If Tasnim is taken instead as a verbal noun, 'aynan becomes its object, like yatiman in 90:15, and al-Qurtubi says this is the view of al-Farra'. For al-Akhfash the governing word is yusqawna: they are given a spring to drink, or from a spring. For al-Mubarrad it is praise, with a'ni understood. Al-Baghawi states only: accusative as hal.",
+            "bn": "কুরতুবী একই মতগুলো এনেছেন, সঙ্গে প্রবক্তাদের নাম। তাঁর নিজের প্রথম কথা: আইনান যবরযুক্ত প্রশংসা হিসেবে। এরপর তিনি যাজ্জাজের মত আনেন: শব্দটি হাল, তাসনীমের অবস্থা বোঝাচ্ছে, আর তাসনীম একটি নির্দিষ্ট নাম। তাসনীমকে যদি ক্রিয়াবাচক বিশেষ্য ধরা হয়, তবে আইনান হবে তার কর্ম, ৯০:১৫ আয়াতের ইয়াতীমানের মতো। কুরতুবী জানান, এটি ফাররার মত। আখফাশের কাছে শাসক শব্দটি ইউসকাওনা: তাদের পান করানো হবে একটি ঝরনা, অথবা ঝরনা থেকে। মুবাররাদের কাছে এটি প্রশংসা, যেখানে আ'নী শব্দটি উহ্য। বাগাভী শুধু এটুকু বলেন: হাল হিসেবে যবর।"
+          },
+          {
+            "en": "At-Tabari then gives his own choice and his reason. Tasnim, he says, is a definite name and 'aynan is indefinite, so 'aynan is accusative because it qualifies Tasnim. He grounds this in the reports he had already cited from the people of interpretation, that Tasnim is the spring itself. The other answers stand as he and al-Qurtubi record them, and this article does not choose between them.",
+            "bn": "এরপর তাবারী নিজের পছন্দ জানান, সঙ্গে কারণও। তাঁর মতে তাসনীম নির্দিষ্ট নাম, আর আইনান অনির্দিষ্ট। তাই আইনান যবর পেয়েছে তাসনীমের গুণ বা বিবরণ হিসেবে। এর ভিত্তি হিসেবে তিনি দেখান তাফসীরবিদদের সেই বর্ণনাগুলো, যা তিনি আগেই এনেছেন: তাসনীম নিজেই সেই ঝরনা। বাকি উত্তরগুলো তাবারী ও কুরতুবী যেভাবে লিখেছেন সেভাবেই থাকল। কোনটি ঠিক, এ লেখা তা বেছে নিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Name Drawn From Height",
+          "bn": "উচ্চতা থেকে আসা নাম"
+        },
+        "p": [
+          {
+            "en": "On the name Tasnim itself, the texts give a derivation and a doubt. At-Tabari, commenting on 83:27, says tasnim is the pattern taf'il from the phrase sannamathum al-'ayn, said when one makes a spring run over people from above them. Here, then, it means water that comes down on them from above and flows down over them. He adds that Mujahid and al-Kalbi said the same. Mujahid, in his chain, says: Tasnim rises high. Al-Kalbi says: it pours down on them from above, and it is the drink of those brought near.",
+            "bn": "তাসনীম নামটি নিয়ে উৎসগুলোতে আছে একটি ব্যুৎপত্তি, আর একটি সংশয়। ৮৩:২৭-এর তাফসীরে তাবারী বলেন, তাসনীম তাফ'ঈল ওজনের শব্দ। এসেছে সান্নামাতহুমুল আইন কথাটি থেকে, যা বলা হয় যখন কেউ ঝরনাকে লোকদের মাথার উপর থেকে তাদের উপর বইয়ে দেয়। তাই এখানে এর অর্থ: এমন পানি, যা উপর থেকে তাদের উপর নেমে আসে, গড়িয়ে পড়ে। তিনি জানান, মুজাহিদ ও কালবীও একই কথা বলেছেন। তাঁর সনদে মুজাহিদ বলেন: তাসনীম উঁচুতে ওঠে। কালবী বলেন: তা উপর থেকে তাদের উপর ঝরে পড়ে, আর তা নৈকট্যপ্রাপ্তদের পানীয়।"
+          },
+          {
+            "en": "Al-Qurtubi, also on 83:27, gives the root sense in the language as elevation, irtifa': a spring of water running from high to low. From it, he says, comes sanam al-ba'ir, the camel's hump, so called for its height on the body, and the word for raising a grave into a mound. Al-Muyassar calls Tasnim a spring in Paradise known by that name for its height. On the other side stands az-Zajjaj, whom al-Qurtubi cites under this verse: Tasnim is definite, and no derivation is known for it. Both positions are kept here.",
+            "bn": "কুরতুবীও ৮৩:২৭-এর আলোচনায় বলেন, ভাষায় শব্দটির মূল অর্থ উচ্চতা, ইরতিফা'। অর্থাৎ এমন পানির ঝরনা, যা উঁচু থেকে নিচে বয়ে যায়। তাঁর মতে এখান থেকেই এসেছে সানামুল বাঈর, উটের কুঁজ, শরীরের উপর উঁচু হয়ে থাকার কারণে। কবরকে উঁচু করে কুঁজের মতো বানানোর শব্দও এখান থেকে। মুয়াসসার তাসনীমকে বলে জান্নাতের এমন এক ঝরনা, যার এ নাম তার উচ্চতার জন্য। অন্য দিকে আছেন যাজ্জাজ, যাঁর কথা কুরতুবী এই আয়াতের নিচে এনেছেন: তাসনীম একটি নির্দিষ্ট নাম, এর কোনো ব্যুৎপত্তি জানা নেই। দুটি মতই এখানে রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From Beneath the Throne",
+          "bn": "আরশের নিচ থেকে বের হওয়া"
+        },
+        "p": [
+          {
+            "en": "Some early figures describe the spring more fully, and each speaks for himself. Ibn Zayd, in at-Tabari's chain, says: we were told that it is a spring that comes out from beneath the Throne, and that it is the mixture of this wine, meaning the rahiq. The words we were told, balaghana, matter: he does not say from whom he heard it. Al-Qurtubi gives Ibn Zayd's report too, with the same balaghana and a spring running from beneath the Throne. Ad-Dahhak, in at-Tabari, says only: a drink named Tasnim, and it is among the noblest of drinks.",
+            "bn": "প্রথম যুগের কয়েকজন ঝরনাটির আরও বিস্তারিত বিবরণ দিয়েছেন। প্রত্যেকের কথা তাঁর নিজের নামেই থাকছে। তাবারীর সনদে ইবন যায়দ বলেন: আমাদের কাছে খবর পৌঁছেছে যে এটি এমন এক ঝরনা, যা আরশের নিচ থেকে বের হয়, আর এটিই এই শরাবের, অর্থাৎ রাহীকের মিশ্রণ। বালাগানা, আমাদের কাছে খবর পৌঁছেছে, কথাটি গুরুত্বপূর্ণ। কার কাছ থেকে শুনেছেন, তা তিনি বলেননি। কুরতুবীও ইবন যায়দের বর্ণনাটি এনেছেন, সেই একই বালাগানা দিয়ে: আরশের নিচ থেকে বয়ে চলা এক ঝরনা। তাবারীতে দাহহাক শুধু এটুকু বলেন: তাসনীম নামের এক পানীয়, যা সবচেয়ে সম্মানিত পানীয়গুলোর একটি।"
+          },
+          {
+            "en": "Al-Qurtubi relays from Qatada a fuller picture: Tasnim is a spring that runs through the air by Allah's power and pours into the vessels of the people of Paradise according to their measure; when they are full the water holds back, not a drop falls to the ground, and they have no need to draw water. Ibn Kathir names Abu Salih and ad-Dahhak for the view that Tasnim is the noblest and highest drink of the people of Paradise. At-Tabari's own paraphrase is a spring made to run over them from above.",
+            "bn": "কুরতুবী কাতাদা থেকে আরও পূর্ণ একটি ছবি এনেছেন। তাসনীম এমন এক ঝরনা, যা আল্লাহর কুদরতে বাতাসের মধ্য দিয়ে বয়ে চলে। জান্নাতবাসীদের পাত্রে তা ঢালা হয় প্রত্যেকের প্রয়োজনমতো। পাত্র ভরে গেলে পানি থেমে যায়, এক ফোঁটাও মাটিতে পড়ে না, আর তাদের পানি তুলে আনারও দরকার হয় না। ইবন কাসীর আবু সালিহ ও দাহহাকের নাম নিয়ে বলেন, তাসনীম জান্নাতবাসীদের সবচেয়ে সম্মানিত ও সবচেয়ে উঁচু পানীয়। আর তাবারীর নিজের ভাষ্যে এটি এমন এক ঝরনা, যা উপর থেকে তাদের উপর বইয়ে দেওয়া হয়।"
+          },
+          {
+            "en": "Two reports hold back from describing it at all. Al-Hasan, in at-Tabari's chain, says of Tasnim: hidden things that Allah has hidden for the people of Paradise. Al-Qurtubi reports Ibn 'Abbas saying that Tasnim is among what Allah meant in 32:17, no soul knows what has been hidden for them of the comfort of eyes. Al-Qurtubi also mentions a mursal report of al-Hasan on the point, which he does not grade, and nothing here rests on it.",
+            "bn": "দুটি বর্ণনা এর বিবরণ দেওয়া থেকেই বিরত থাকে। তাবারীর সনদে হাসান তাসনীম সম্পর্কে বলেন: এগুলো গোপন জিনিস, যা আল্লাহ জান্নাতবাসীদের জন্য গোপন রেখেছেন। কুরতুবী ইবন আব্বাস (রাঃ) থেকে আনেন, তাসনীম সেই জিনিসগুলোর একটি, যার কথা আল্লাহ বলেছেন ৩২:১৭ আয়াতে: কেউ জানে না, তাদের জন্য চোখজুড়ানো কী লুকিয়ে রাখা হয়েছে। কুরতুবী এ বিষয়ে হাসানের একটি মুরসাল বর্ণনার কথাও উল্লেখ করেন। তিনি এর কোনো মান নির্ধারণ করেননি, আর এখানে এর উপর কিছুই দাঁড় করানো হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Drinking By It, or From It",
+          "bn": "তা দিয়ে, নাকি তা থেকে"
+        },
+        "p": [
+          {
+            "en": "The verse says yashrabu biha, literally they drink by it or with it, where one might expect minha, from it. Al-Baghawi addresses this directly: biha means minha. Al-Qurtubi's paraphrase uses minha as well: the people of Jannat 'Adn drink from it. Al-Muyassar says the spring was prepared so that those brought near would drink from it and take delight in it. The plain sense in all three is the same. The spring is not a flavouring added to something else; it is what they drink.",
+            "bn": "আয়াতে আছে ইয়াশরাবু বিহা, শব্দে শব্দে: তারা তা দিয়ে পান করে। অথচ স্বাভাবিকভাবে আশা করা যেত মিনহা, তা থেকে। বাগাভী সরাসরি এ প্রশ্নের উত্তর দেন: বিহা মানে মিনহা। কুরতুবীর ব্যাখ্যাতেও মিনহা: জান্নাতে আদনের অধিবাসীরা তা থেকে পান করেন। মুয়াসসার বলে, ঝরনাটি প্রস্তুত রাখা হয়েছে, যেন নৈকট্যপ্রাপ্তরা তা থেকে পান করেন আর তার স্বাদ উপভোগ করেন। তিনটি ব্যাখ্যার সরল অর্থ একই। এখানে ঝরনাটা অন্য কিছুতে মেশানো স্বাদ নয়, এটাই তাঁদের পানীয়।"
+          },
+          {
+            "en": "Al-Baghawi then adds a second reading under the words it is said, qila: those brought near drink it pure, sirfan. That short line opens the question that takes up most of the commentary on this verse. If Tasnim is the mixture in the drink of the righteous, as 83:27 says, what is it to those brought near? The answer most of the commentators give is that one water reaches two groups in two ways: as a blend for one and unmixed for the other.",
+            "bn": "এরপর বাগাভী কীলা, বলা হয়, কথাটি দিয়ে দ্বিতীয় একটি ব্যাখ্যা যোগ করেন: নৈকট্যপ্রাপ্তরা তা পান করেন খাঁটি অবস্থায়, সিরফান। এই ছোট্ট লাইন থেকেই খোলে সেই প্রশ্ন, যা নিয়ে এ আয়াতের তাফসীরের বেশির ভাগ জায়গা খরচ হয়েছে। ৮৩:২৭ অনুযায়ী তাসনীম যদি পুণ্যবানদের পানীয়ের মিশ্রণ হয়, তবে নৈকট্যপ্রাপ্তদের কাছে তা কী? অধিকাংশ তাফসীরকারের উত্তর: একই পানি দুই দলের কাছে পৌঁছায় দুইভাবে। এক দলের কাছে মিশ্রণ হয়ে, অন্য দলের কাছে মিশ্রণ ছাড়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Unmixed for the Near Ones",
+          "bn": "নৈকট্যপ্রাপ্তদের জন্য অমিশ্র"
+        },
+        "p": [
+          {
+            "en": "At-Tabari, on 83:27, lists those who said so. Through Masruq he reports 'Abdullah ibn Mas'ud: a spring in Paradise that those brought near drink, and it is mixed for the companions of the right, ashab al-yamin. Another of his chains to Ibn Mas'ud adds pure, sirfan, and Masruq says the same in his own name. Malik ibn al-Harith says: in Paradise is a spring from which those brought near drink pure, and it is mixed for the rest of the people of Paradise. Through Sa'id ibn Jubayr, Ibn 'Abbas says it is mixed for those below them.",
+            "bn": "৮৩:২৭-এর তাফসীরে তাবারী এ মতের প্রবক্তাদের তালিকা দেন। মাসরূকের সূত্রে তিনি আবদুল্লাহ ইবন মাসঊদ (রাঃ)-এর কথা আনেন: জান্নাতের একটি ঝরনা, যা থেকে নৈকট্যপ্রাপ্তরা পান করেন, আর আসহাবুল ইয়ামীন, ডান দিকের লোকদের জন্য তা মেশানো হয়। তাঁর আরেক সনদে ইবন মাসঊদ (রাঃ)-এর বর্ণনায় খাঁটি, সিরফান, শব্দটিও আছে। মাসরূক নিজের নামেও একই কথা বলেছেন। মালিক ইবনুল হারিস বলেন: জান্নাতে একটি ঝরনা আছে, যা থেকে নৈকট্যপ্রাপ্তরা খাঁটি পান করেন, আর বাকি জান্নাতবাসীদের জন্য তা মেশানো হয়। সাঈদ ইবন জুবাইরের সূত্রে ইবন আব্বাস (রাঃ) বলেন, তাঁদের চেয়ে নিচের স্তরের লোকদের জন্য তা মেশানো হয়।"
+          },
+          {
+            "en": "Qatada, in at-Tabari, calls it a noble drink, a spring in Paradise that those brought near drink pure, mixed for the rest of the people of Paradise. Abu Salih says it is the noblest drink in Paradise, pure for those brought near and a mixture for the people of Paradise. Ibn Kathir names Ibn Mas'ud, Ibn 'Abbas, Masruq, Qatada and others for the reading under this verse: those brought near drink it pure, and it is mixed for the companions of the right. At-Tabari adopts it in his own gloss, and al-Qurtubi says it too.",
+            "bn": "তাবারীতে কাতাদা একে বলেন সম্মানিত পানীয়: জান্নাতের একটি ঝরনা, যা থেকে নৈকট্যপ্রাপ্তরা খাঁটি পান করেন, আর বাকি জান্নাতবাসীদের জন্য তা মেশানো হয়। আবু সালিহ বলেন, এটি জান্নাতের সবচেয়ে সম্মানিত পানীয়, নৈকট্যপ্রাপ্তদের জন্য খাঁটি, আর জান্নাতবাসীদের জন্য মিশ্রণ। এই আয়াতের নিচে ইবন কাসীর এ ব্যাখ্যার জন্য ইবন মাসঊদ (রাঃ), ইবন আব্বাস (রাঃ), মাসরূক, কাতাদা ও আরও কয়েকজনের নাম নেন: নৈকট্যপ্রাপ্তরা তা খাঁটি পান করেন, আর ডান দিকের লোকদের জন্য তা মেশানো হয়। তাবারী নিজের ব্যাখ্যাতেও এ মতই নিয়েছেন, কুরতুবীও একই কথা বলেন।"
+          },
+          {
+            "en": "As-Sa'di gives a reason. Tasnim, he says, is the highest of the drinks of Paradise without exception, and that is why it is kept pure for those brought near, who are the highest of creation in rank, while for the companions of the right it is mixed, blended with the rahiq and other delicious drinks. One report in at-Tabari stands apart: Ibn 'Abbas, by a second chain, calls it a spring of the water of Paradise with which the wine is mixed, and says nothing of anyone drinking it pure.",
+            "bn": "সা'দী এর একটি কারণ দেখান। তাঁর মতে তাসনীম জান্নাতের সব পানীয়ের মধ্যে নিঃশর্তভাবে সবচেয়ে উঁচু। সেজন্যই তা খাঁটি রাখা হয়েছে নৈকট্যপ্রাপ্তদের জন্য, যাঁরা মর্যাদায় সৃষ্টির সবচেয়ে উঁচু স্তরে। আর ডান দিকের লোকদের জন্য তা মেশানো হয় রাহীক ও অন্যান্য সুস্বাদু পানীয়ের সঙ্গে। তাবারীর একটি বর্ণনা অবশ্য একটু আলাদা। আরেকটি সনদে ইবন আব্বাস (রাঃ) একে বলেন জান্নাতের পানির এমন এক ঝরনা, যা দিয়ে শরাব মেশানো হয়। কেউ তা খাঁটি পান করেন কি না, সে কথা এ বর্ণনায় নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Stands Nearest the Spring",
+          "bn": "ঝরনার সবচেয়ে কাছে কারা"
+        },
+        "p": [
+          {
+            "en": "Who are al-muqarrabun here? Al-Qurtubi says: the people of Jannat 'Adn, and they are the most excellent of the people of Paradise. As-Sa'di, as above, calls them the highest of creation in rank. At-Tabari's gloss calls them those brought near to Allah. The reports give the other group three different names: the companions of the right, the rest of the people of Paradise, or those below them. Each of these wordings places both groups inside Paradise. The difference they describe is a difference of rank.",
+            "bn": "এখানে আল-মুকাররাবূন কারা? কুরতুবী বলেন: জান্নাতে আদনের অধিবাসীরা, যাঁরা জান্নাতবাসীদের মধ্যে শ্রেষ্ঠ। সা'দী, যেমন আগে এসেছে, তাঁদের বলেন মর্যাদায় সৃষ্টির সবচেয়ে উঁচু স্তরের মানুষ। তাবারীর ব্যাখ্যায় তাঁরা আল্লাহর নৈকট্যপ্রাপ্ত। অন্য দলটির পরিচয় বর্ণনাগুলোতে এসেছে তিনটি ভিন্ন নামে: ডান দিকের লোকেরা, বাকি জান্নাতবাসীরা, অথবা তাঁদের চেয়ে নিচের স্তরের লোকেরা। প্রতিটি ভাষ্যেই দুই দলই জান্নাতের ভেতরে। তাঁরা যে পার্থক্যের কথা বলেন, তা মর্যাদার পার্থক্য।"
+          },
+          {
+            "en": "The same word appeared at 83:21, where those brought near witness the record of the righteous; the commentators there read them mostly as angels. Here the near ones drink, and the commentators consulted speak of them as people of Paradise. The wording also echoes another surah. 76:5 and 76:6 say the righteous drink from a cup whose mixture is kafur, then 'aynan yashrabu biha 'ibadu-llah: a spring from which the servants of Allah drink. Al-Qurtubi says he has mentioned this material in Surat al-Insan, but no commentary consulted here sets the two passages side by side.",
+            "bn": "একই শব্দ এসেছিল ৮৩:২১-এ। সেখানে নৈকট্যপ্রাপ্তরা পুণ্যবানদের আমলনামা প্রত্যক্ষ করেন, আর তাফসীরকারেরা তাঁদের বেশির ভাগই ফেরেশতা বলে বুঝেছেন। এখানে নৈকট্যপ্রাপ্তরা পান করেন, আর এখানকার তাফসীরগুলো তাঁদের কথা বলে জান্নাতবাসী হিসেবে। শব্দগুলোর প্রতিধ্বনি আরেকটি সূরাতেও শোনা যায়। ৭৬:৫ ও ৭৬:৬ আয়াতে পুণ্যবানরা পান করেন এমন পেয়ালা থেকে, যার মিশ্রণ কাফূর। তারপর আসে আইনান ইয়াশরাবু বিহা ইবাদুল্লাহ: একটি ঝরনা, যা থেকে আল্লাহর বান্দারা পান করেন। কুরতুবী জানান, এ বিষয়ের কথা তিনি সূরা আল-ইনসানে উল্লেখ করেছেন। তবে এখানে দেখা কোনো তাফসীর দুটি অংশকে পাশাপাশি রেখে আলোচনা করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Blend Now, a Spring Ahead",
+          "bn": "আজ মিশ্রণ, সামনে ঝরনা"
+        },
+        "p": [
+          {
+            "en": "Some things are absent from the texts fetched for this verse. None of them attaches a hadith to it, so none is quoted here. Ma'arif al-Qur'an's entry for these verses spends itself on 83:26 and its call to compete, and says nothing of the spring. None of the texts describes the taste of Tasnim or compares it with any drink of this world. What they give is its name, its height, its place in the drink of the righteous, and the rank of those who drink it unmixed.",
+            "bn": "এ আয়াতের জন্য সংগ্রহ করা লেখাগুলোতে কিছু জিনিস নেই। কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেনি, তাই এখানে কোনো হাদীস উদ্ধৃত হয়নি। মাআরিফুল কুরআন এ আয়াতগুলোর আলোচনা পুরোটাই খরচ করেছে ৮৩:২৬ আর তার প্রতিযোগিতার ডাক নিয়ে, ঝরনার কথা সেখানে নেই। তাসনীমের স্বাদ কেমন, কিংবা দুনিয়ার কোনো পানীয়ের সঙ্গে তার তুলনা, কোনো লেখাতেই আসেনি। যা এসেছে তা হলো: তার নাম, তার উচ্চতা, পুণ্যবানদের পানীয়ে তার জায়গা, আর যাঁরা তা খাঁটি পান করেন তাঁদের মর্যাদা।"
+          },
+          {
+            "en": "The verse comes right after 83:26 tells those who would compete to compete for this. Read with the commentators, it shows that the race has more than one finishing line: what one group receives as a flavouring, another drinks at the source. None of this is a judgement on anyone now living. The verse names a rank in the Hereafter and leaves to Allah who reaches it. It cannot be used to place any believer, oneself included, above or below another.",
+            "bn": "আয়াতটি আসে ঠিক ৮৩:২৬-এর পরে, যেখানে বলা হয়েছে প্রতিযোগীরা যেন এর জন্যই প্রতিযোগিতা করে। তাফসীরকারদের সঙ্গে মিলিয়ে পড়লে বোঝা যায়, এ দৌড়ের শেষ সীমা একটা নয়। এক দল যা পায় স্বাদ বাড়ানোর মিশ্রণ হিসেবে, আরেক দল তা পান করে উৎস থেকেই। তবে এর কোনো কিছুই এখন জীবিত কোনো মানুষের ব্যাপারে রায় নয়। আয়াতটি আখিরাতের একটি মর্যাদার নাম বলে, আর কে সেখানে পৌঁছাবে তা আল্লাহর হাতে ছেড়ে দেয়। নিজেকে বা অন্য কোনো মুমিনকে কারও উপরে বা নিচে বসানোর কাজে এ আয়াত ব্যবহার করা যায় না।"
+          },
+          {
+            "en": "What the verse can do is lift the aim. A reader might ask which rank he or she is working towards, and whether the effort matches the hope. The verse gives no list of deeds, and none is offered here as its meaning. It leaves an image instead: a spring that comes down from above, a drink kept pure for those brought near, and, one verse earlier, the plain invitation to compete for this.",
+            "bn": "আয়াতটি যা করতে পারে তা হলো লক্ষ্যটাকে উঁচু করা। পাঠক নিজেকে জিজ্ঞেস করতে পারেন, আমি কোন স্তরের দিকে কাজ করছি, আর আমার চেষ্টা কি আমার আশার সমান? আয়াতটি কোনো আমলের তালিকা দেয় না, আর এখানেও তার অর্থ হিসেবে কোনো তালিকা দেওয়া হচ্ছে না। বরং আয়াত রেখে যায় একটি ছবি: উপর থেকে নেমে আসা এক ঝরনা, নৈকট্যপ্রাপ্তদের জন্য খাঁটি রাখা এক পানীয়। আর এক আয়াত আগে সেই সরল আহ্বান: এর জন্যই প্রতিযোগিতা করো।"
+          }
+        ]
+      }
+    ]
+  },
   "83:29": {
     "sections": [
       {

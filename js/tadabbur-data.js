@@ -57877,6 +57877,24 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Live as one who will return to his Lord and is seen by Him at every hour, not as one who expects to be left without account.",
     "lessonBn": "এমন মানুষের মতো বাঁচুন, যে রবের কাছে ফিরে যাবে এবং প্রতিটি মুহূর্তে যাকে তিনি দেখছেন। এমনভাবে নয়, যেন কোনো হিসাব ছাড়াই আপনাকে ছেড়ে দেওয়া হবে।"
+  },
+  "83:28": {
+    "reflectionEn": "The righteous are served a sealed drink, and part of what flavours it is a mixture from Tasnim. Then this verse turns to the source itself: a spring from which those brought near drink. In the commentators' reading, what others receive as a blend, they drink unmixed. The same Paradise holds more than one rank, and the verse does not hide it. It names a rank, not a grievance, and it sits right after the call to compete for this. So the question turns back on me. Am I content to scrape into the Garden, or do I want to be among those brought near? And what would nearness to Allah ask of me today that I keep putting off?",
+    "reflectionBn": "পুণ্যবানদের দেওয়া হবে সীল-আঁটা পানীয়, আর তার স্বাদের একটা অংশ আসে তাসনীমের মিশ্রণ থেকে। এবার আয়াতটি চলে যায় সরাসরি উৎসে: একটি ঝরনা, যা থেকে পান করেন নৈকট্যপ্রাপ্তরা। তাফসীরকারদের ব্যাখ্যায়, অন্যরা যা পায় মিশিয়ে, তাঁরা তা পান করেন খাঁটি অবস্থায়। একই জান্নাতে মর্যাদার একাধিক স্তর আছে, আয়াত তা লুকায় না। এখানে একটা মর্যাদার কথা আছে, কোনো অভিযোগের নয়। আর আয়াতটি আসে ঠিক সেই ডাকের পরে, যেখানে বলা হয়েছে প্রতিযোগীরা এর জন্যই প্রতিযোগিতা করুক। তাই প্রশ্নটা ফিরে আসে আমার দিকে। কোনোমতে জান্নাতে ঢুকতে পারলেই কি আমি খুশি, নাকি নৈকট্যপ্রাপ্তদের দলে থাকতে চাই? আল্লাহর নৈকট্য আজ আমার কাছে কী চায়, যা আমি দিনের পর দিন পিছিয়ে রাখছি?",
+    "pointsEn": [
+      "When I picture Paradise, do I picture only getting in, or being near to Allah?",
+      "Which act of worship do I usually do with a mixed and distracted heart, and how could I do it whole this week?",
+      "Whose standing in this world do I envy, and what would it look like to compete only for what lasts?",
+      "What is one good deed I have been postponing that would bring me nearer to Allah?"
+    ],
+    "pointsBn": [
+      "জান্নাতের কথা ভাবলে আমি কি শুধু ঢুকতে পারার ছবিই দেখি, নাকি আল্লাহর কাছাকাছি থাকার ছবিও?",
+      "কোন ইবাদত আমি সাধারণত অন্যমনস্ক, মিশ্র মনে করি? এ সপ্তাহে কীভাবে তা পুরো মন দিয়ে করতে পারি?",
+      "দুনিয়ায় কার অবস্থান দেখে আমার ঈর্ষা হয়? যা টিকে থাকে শুধু তার জন্য প্রতিযোগিতা করলে আমার দিনটা কেমন দেখাত?",
+      "এমন কোন নেক আমল আমি পিছিয়ে রাখছি, যা আমাকে আল্লাহর আরও কাছে নিয়ে যেত?"
+    ],
+    "lessonEn": "Paradise has ranks: some drink at the spring itself what others taste only as a mixture. Aim for nearness to Allah, not only for entry.",
+    "lessonBn": "জান্নাতে মর্যাদার স্তর আছে: অন্যরা যা পায় শুধু মিশ্রণ হিসেবে, কেউ কেউ তা পান করেন সরাসরি ঝরনা থেকে। শুধু প্রবেশ নয়, আল্লাহর নৈকট্যকে লক্ষ্য বানান।"
   }
 };
 
