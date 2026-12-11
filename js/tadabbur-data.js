@@ -54649,6 +54649,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The Garden's gatherings are free of idle talk and of sin; let that be the measure of your gatherings now, and keep your words free of waste, lies and insult.",
     "lessonBn": "জান্নাতের মজলিসে বেহুদা কথা নেই, গুনাহও নেই। আজকের আপনার আসরগুলোও সেই মাপে মাপুন, আর নিজের কথাকে অপচয়, মিথ্যা ও অপমান থেকে মুক্ত রাখুন।"
+  },
+  "52:13": {
+    "reflectionEn": "Six Arabic words, and the movement in them runs only one way: the Day they are shoved towards the fire of Hell, a shove. The verb is followed by its own noun, as if the force were stated twice. Those pushed are the ones named just before, the deniers who passed their days playing in empty talk. In this life nobody drove them anywhere. They drifted from one amusement to the next and argued the truth away. On that Day nobody asks where they wish to go. The same verb appears elsewhere for the man who roughly shoves the orphan away. So I ask myself what I am drifting in now, and whom I push aside while the choice of where I walk is still mine.",
+    "reflectionBn": "আরবিতে মাত্র ছয়টি শব্দ, আর এর ভেতরের গতি একটাই দিকে। যেদিন তাদের ধাক্কা দিয়ে জাহান্নামের আগুনের দিকে ঠেলে নেওয়া হবে, প্রচণ্ড ধাক্কায়। ক্রিয়ার পরেই এসেছে তার নিজের বিশেষ্য, যেন জোরটা দুবার করে বলা হলো। কাদের ঠেলা হবে? ঠিক আগে যাদের কথা এসেছে তাদের, অর্থাৎ সেই মিথ্যা প্রতিপন্নকারীদের, যারা অসার কথার খেলায় মেতে দিন কাটাত। দুনিয়ায় কেউ তাদের কোথাও তাড়িয়ে নেয়নি। এক মজা থেকে আরেক মজায় তারা ভেসে বেড়িয়েছে, আর তর্ক করে সত্যকে সরিয়ে দিয়েছে। সেদিন কেউ তাদের জিজ্ঞেস করবে না, কোথায় যেতে চাও। কুরআনের আরেক জায়গায় এই একই ক্রিয়া এসেছে সেই লোকের বেলায়, যে এতিমকে রূঢ়ভাবে ধাক্কা দিয়ে তাড়ায়। তাই নিজেকে জিজ্ঞেস করি: এখন আমি কিসে ভেসে চলেছি? আর কোন পথে হাঁটব, সে স্বাধীনতা হাতে থাকতে থাকতে কাকে আমি ঠেলে সরিয়ে দিচ্ছি?",
+    "pointsEn": [
+      "Which conversations in my week are only play, the kind that crowds out any thought of where I am heading?",
+      "What truth have I been arguing away that I would stop arguing with today if I took this Day seriously?",
+      "Whom have I pushed aside roughly, in word or in deed, because they could not push back?",
+      "While my steps are still my own to choose, in which direction am I actually walking them?",
+      "Does the thought of that Day move me to change one habit, or only to feel afraid for a moment?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে আমার কোন আলাপগুলো নিছক খেলা, যা আমি কোথায় চলেছি সে চিন্তাকে ঠেলে বের করে দেয়?",
+      "কোন সত্যকে আমি তর্ক করে সরিয়ে রাখছি, এই দিনকে সত্যিই গুরুত্ব দিলে আজই যার সঙ্গে তর্ক থামিয়ে দিতাম?",
+      "কথায় বা কাজে কাকে আমি রূঢ়ভাবে সরিয়ে দিয়েছি, শুধু এই কারণে যে সে পাল্টা ধাক্কা দিতে পারে না?",
+      "পা ফেলার পথ এখনো আমার নিজের হাতে। আসলে কোন দিকে আমি হাঁটছি?",
+      "সেদিনের কথা ভেবে আমি কি কোনো একটা অভ্যাস বদলাই, নাকি শুধু মুহূর্তের জন্য ভয় পাই?"
+    ],
+    "lessonEn": "Choose your direction while the choice is yours: those who spent life playing in denial will be shoved to the Fire, so walk towards Allah willingly now.",
+    "lessonBn": "বেছে নেওয়ার সুযোগ থাকতেই নিজের পথ বেছে নিন: যারা অস্বীকারের খেলায় জীবন কাটিয়েছে, তাদের ধাক্কা দিয়ে আগুনে নেওয়া হবে, তাই এখনই স্বেচ্ছায় আল্লাহর দিকে হাঁটুন।"
   }
 };
 

@@ -903,6 +903,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "52:13": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Day the Woe Falls",
+          "bn": "যেদিন সেই দুর্ভোগ নামে"
+        },
+        "p": [
+          {
+            "en": "Yawma yuda''una ila nari jahannama da''a: the Day they are shoved towards the fire of Hell with a shove. In Arabic it is six words, and it opens with the same word as 52:9, yawma, the Day. The passage has already said in 52:7 and 52:8 that the punishment of your Lord will fall and that nothing can hold it off. Then 52:11 pronounced woe, that Day, on the deniers, and 52:12 described them as people who play in empty talk. This verse now says what that Day will hold for them.",
+            "bn": "ইয়াওমা ইউদা‘‘উনা ইলা নারি জাহান্নামা দা‘‘আ: যেদিন তাদের ধাক্কা দিয়ে জাহান্নামের আগুনের দিকে ঠেলে নেওয়া হবে, প্রচণ্ড ধাক্কায়। আরবিতে ছয়টি শব্দ। শুরু সেই শব্দ দিয়ে, যা দিয়ে ৫২:৯ শুরু হয়েছিল: ইয়াওমা, যেদিন। এর আগে ৫২:৭ ও ৫২:৮ জানিয়ে দিয়েছে, তোমার প্রতিপালকের আযাব ঘটবেই, কেউ তা ঠেকাতে পারবে না। তারপর ৫২:১১ সেদিন মিথ্যা প্রতিপন্নকারীদের জন্য দুর্ভোগ ঘোষণা করেছে, আর ৫২:১২ তাদের পরিচয় দিয়েছে: যারা অসার কথার খেলায় মেতে থাকে। এবার এই আয়াত বলছে, সেই দিন তাদের জন্য কী নিয়ে আসবে।"
+          },
+          {
+            "en": "At-Tabari reads the opening word grammatically. He calls yawma here a rendering of, and a substitute for, yawma'idhin, the 'that Day' of 52:11, and he paraphrases the sense: woe to the deniers on the Day they are shoved. Al-Qurtubi says the same in a single line, that yawma is a substitute (badal) for yawma'idhin. On this reading the verse is not a fresh scene attached to the passage. It names the very Day of the woe, so the threat of 52:11 and the shove of 52:13 run on as a single sentence.",
+            "bn": "তাবারী প্রথম শব্দটিকে ব্যাকরণের দিক থেকে পড়েন। তাঁর মতে এখানে ইয়াওমা শব্দটি ৫২:১১-এর ইয়াওমাইযিন, অর্থাৎ 'সেদিন', তার ব্যাখ্যা এবং তার জায়গায় বসা শব্দ। অর্থটা তিনি খুলে বলেন এভাবে: যেদিন তাদের ধাক্কা দেওয়া হবে, সেদিন মিথ্যা প্রতিপন্নকারীদের জন্য দুর্ভোগ। কুরতুবীও ছোট্ট এক বাক্যে একই কথা বলেন: ইয়াওমা হলো ইয়াওমাইযিনের বদল। এভাবে পড়লে আয়াতটি আলাদা কোনো নতুন দৃশ্য নয়। দুর্ভোগের সেই দিনটিরই নাম এটি বলে দিচ্ছে। ফলে ৫২:১১-এর হুঁশিয়ারি আর ৫২:১৩-এর ধাক্কা মিলে একটাই বাক্য হয়ে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Shove at the Nape",
+          "bn": "ঘাড়ের পেছনে ধাক্কা"
+        },
+        "p": [
+          {
+            "en": "The verb is da'', with its last consonant doubled, and here it stands so that the act falls on them: yuda''una, they are shoved. At-Tabari defines it as being pushed with irhaq and iz'aj, a crushing pressure that harries and unsettles. He anchors the word in everyday speech: a speaker says da'a'tu fi qafahu, I shoved at the back of his neck, when he has pushed someone there. Al-Qurtubi lays out the forms, da'a'tuhu ada''uhu da''an, and explains them as plainly as possible: I pushed him.",
+            "bn": "ক্রিয়ার মূল দা‘‘, যার শেষ অক্ষরটি দুবার উচ্চারিত হয়। আয়াতে তা এসেছে এমনভাবে যে কাজটা তাদের উপর ঘটছে: ইউদা‘‘উনা, তাদের ধাক্কা দেওয়া হবে। তাবারী এর সংজ্ঞা দেন: ইরহাক ও ইয‘আজ সহকারে ধাক্কা, অর্থাৎ এমন চাপ যা দম ফেলতে দেয় না, আর এমন তাড়া যা অস্থির করে তোলে। শব্দটিকে তিনি রোজকার কথার সঙ্গে মিলিয়ে দেখান: কারও ঘাড়ের পেছনে ধাক্কা দিলে বলা হয়, দা‘আ‘তু ফী কাফাহু, আমি তার ঘাড়ের পেছনে ধাক্কা দিলাম। কুরতুবী শব্দের রূপগুলো সাজিয়ে দেন, দা‘আ‘তুহু আদু‘‘উহু দা‘‘আন, আর মানেটা বলেন একেবারে সোজা কথায়: আমি তাকে ধাক্কা দিলাম।"
+          },
+          {
+            "en": "The verse then closes with a noun from the same root: da''an, a shove. The sentence thus begins and ends with the same act, and nothing in its six words softens it. There is no mention of walking, of being led, or of anyone going of his own accord. People who once went wherever their talk and their play carried them are now moved by force, and the only direction the verse knows is towards the fire. The doubled wording presses the act home before the next verse has said a word.",
+            "bn": "আয়াতটি শেষ হয় একই মূলের আরেকটি শব্দে: দা‘‘আন, ধাক্কা। বাক্যের শুরু আর শেষ তাই একই কাজে বাঁধা, আর ছয়টি শব্দের কোথাও কোনো নরম সুর নেই। হেঁটে যাওয়ার কথা নেই, কেউ পথ দেখিয়ে নিয়ে যাচ্ছে এমন কথা নেই, কেউ নিজের ইচ্ছায় যাচ্ছে সে কথাও নেই। একসময় যারা নিজেদের আলাপ আর খেলার টানে যেদিকে খুশি গেছে, এখন তাদের জোর করে সরানো হচ্ছে। আয়াতে দিক একটাই, আগুনের দিক। পরের আয়াত মুখ খোলার আগেই এই দ্বিগুণ শব্দ কাজটাকে মনে গেঁথে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Sense, Many Chains",
+          "bn": "এক অর্থ, বহু সূত্র"
+        },
+        "p": [
+          {
+            "en": "At-Tabari says that the people of interpretation held what he held, and he lists them. From Ibn 'Abbas he carries the gloss by three separate routes. In the first, they are pushed at their necks until they reach the Fire. In the second, simply: they are pushed. In the third: they are pushed into it with a push. 'Ikrima gives the same words with the fire of Hell named, and Mujahid, through Ibn Abi Najih by two chains, says only: they are pushed.",
+            "bn": "তাবারী বলেন, ব্যাখ্যাকারেরাও এ কথাই বলেছেন, তারপর তাঁদের নাম এনে দেন। ইবন আব্বাস (রাঃ) থেকে এ ব্যাখ্যা তিনি আনেন তিনটি আলাদা সূত্রে। প্রথম সূত্রে: তাদের ঘাড়ে ধাক্কা দেওয়া হবে, যতক্ষণ না তারা আগুনে গিয়ে পৌঁছায়। দ্বিতীয় সূত্রে শুধু এটুকু: তাদের ধাক্কা দেওয়া হবে। তৃতীয় সূত্রে: তাদের এতে ধাক্কা দিয়ে ফেলা হবে। ইকরিমার কথাও একই, শুধু সঙ্গে জাহান্নামের আগুনের নামটা আছে। আর মুজাহিদ, ইবন আবী নাজীহের মাধ্যমে দুই সনদে, বলেন কেবল: তাদের ধাক্কা দেওয়া হবে।"
+          },
+          {
+            "en": "Two of the early voices add a shade of their own. Qatada, by two chains, says yuz'ajuna ilayha iz'aja: they are hounded towards it, unsettled and hurried along, with no chance to stand still. Ad-Dahhak defines the noun itself: ad-da'' is pushing and irhaq, a pressure that overwhelms. At-Tabari's own definition, pushing with irhaq and iz'aj, takes a word from each of them. Ibn Zayd says they are pushed with a push, and then recites another verse, which this article returns to below.",
+            "bn": "আদি যুগের দুজন এতে নিজেদের একটু রং যোগ করেন। কাতাদা, দুই সনদে, বলেন: ইউয‘আজূনা ইলাইহা ইয‘আজা, তাদের সেদিকে তাড়িয়ে নেওয়া হবে, অস্থির করে, হুড়মুড় করে, এক মুহূর্ত দাঁড়াতে না দিয়ে। দাহহাক শব্দটিরই সংজ্ঞা দেন: দা‘‘ মানে ধাক্কা আর ইরহাক, এমন চাপ যা মানুষকে কাবু করে ফেলে। তাবারীর নিজের সংজ্ঞা, ইরহাক ও ইয‘আজ সহকারে ধাক্কা, এ দুজনের কাছ থেকে একটি করে শব্দ নিয়েছে। ইবন যায়দ বলেন, তাদের ধাক্কা দিয়ে ঠেলা হবে, তারপর আরেকটি আয়াত পাঠ করেন। সে আয়াতে এই লেখা পরে ফিরে আসবে।"
+          },
+          {
+            "en": "Ibn Kathir, in his Arabic tafsir, opens with a short gloss of his own, they are pushed and driven, and then names six more who said they are pushed into it with a push: Mujahid, ash-Sha'bi, Muhammad ibn Ka'b, ad-Dahhak, as-Suddi and ath-Thawri. He gives no chains for them. Across all these names there is no disagreement over what the word means; the early generation repeated a plain sense rather than arguing over it. None of the tafsirs read for this verse attaches a hadith to it, and none gives an occasion of revelation.",
+            "bn": "ইবন কাসীর তাঁর আরবি তাফসীরে প্রথমে নিজের ছোট ব্যাখ্যা দেন: তাদের ধাক্কা দেওয়া হবে আর হাঁকিয়ে নেওয়া হবে। তারপর আরও ছয়টি নাম আনেন, যাঁরা বলেছেন, তাদের এতে ধাক্কা দিয়ে ফেলা হবে: মুজাহিদ, শা'বী, মুহাম্মাদ ইবন কা'ব, দাহহাক, সুদ্দী ও সাওরী। তাঁদের সনদ তিনি দেননি। এত নামের মধ্যে শব্দের অর্থ নিয়ে কোনো মতভেদ নেই। আদি যুগের আলেমরা তর্কে যাননি, একই সরল অর্থ বারবার বলে গেছেন। এ আয়াতের জন্য যে তাফসীরগুলো পড়া হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস জুড়ে দেয়নি, শানে নুযূলও বলেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Force, Haste and Shame",
+          "bn": "জোর, তাড়া আর লাঞ্ছনা"
+        },
+        "p": [
+          {
+            "en": "The later commentators keep that sense, and each lends it a word of colour. Al-Qurtubi glosses the verse as being pushed to Hell bi-shidda wa-'unf, with severity and violence. Al-Baghawi writes daf'an bi-'unf wa-jafwa, pushing with violence and coarseness, the harshness of hands that show no regard for whom they handle. The Muyassar says these deniers are pushed bi-'unf wa-mahana, with violence and humiliation, so that the shove carries disgrace as well as force.",
+            "bn": "পরের যুগের তাফসীরকারেরা অর্থটা ধরে রাখেন, আর প্রত্যেকে তাতে একটা করে রং যোগ করেন। কুরতুবীর ব্যাখ্যায় তাদের জাহান্নামের দিকে ঠেলা হবে বিশিদ্দাতিন ওয়া উনফ, কঠোরতা আর হিংস্রতার সঙ্গে। বাগাভী লেখেন দাফ‘আন বি-উনফিন ওয়া জাফওয়া: হিংস্রতা আর রূঢ়তার সঙ্গে ধাক্কা, যেন যে হাত ঠেলছে, যাকে ঠেলছে তার প্রতি তার বিন্দুমাত্র মমতা নেই। মুয়াসসার বলে, এই মিথ্যা প্রতিপন্নকারীদের ঠেলা হবে বি-উনফিন ওয়া মাহানা, হিংস্রতা আর অপমানের সঙ্গে। ফলে ধাক্কাটা শুধু জোরের নয়, লাঞ্ছনারও।"
+          },
+          {
+            "en": "As-Sa'di gives the fullest of the short glosses. On that Day, he says, they are pushed to it with a push, driven to it with a violent driving, and dragged on their faces. The last clause moves the picture from the back of the neck to the face against the ground. Ibn Kathir's pairing, pushed and driven, sits between the two: a crowd herded forward, in which nobody is choosing his own step any longer.",
+            "bn": "ছোট ব্যাখ্যাগুলোর মধ্যে সবচেয়ে পূর্ণাঙ্গ সা'দীর। তিনি বলেন, সেদিন তাদের সেদিকে ধাক্কা দিয়ে ঠেলা হবে, নির্দয়ভাবে হাঁকিয়ে নেওয়া হবে, আর উপুড় করে মুখের উপর টেনে নেওয়া হবে। শেষ কথাটায় ছবি বদলে যায়: ঘাড়ের পেছনের ধাক্কা থেকে মাটিতে ঘষটে চলা মুখ। ইবন কাসীরের জোড়া শব্দ, ধাক্কা দেওয়া আর হাঁকিয়ে নেওয়া, এ দুটি ছবির মাঝামাঝি। যেন এক দল মানুষকে সামনে তাড়িয়ে নেওয়া হচ্ছে, যার ভেতরে কেউ আর নিজের পা নিজে ফেলছে না।"
+          },
+          {
+            "en": "Read together, these words describe a single act from several sides: its force, its hurry, its coarseness and its shame. None of them adds a second meaning or sets up a rival reading. That shapes how the verse is best read. It is not a puzzle to be solved but a scene to be taken in, and every commentator here chose to sharpen the scene rather than to soften it or explain it away.",
+            "bn": "সব শব্দ একসঙ্গে পড়লে একটাই কাজ নানা দিক থেকে দেখা যায়: তার জোর, তার তাড়া, তার রূঢ়তা আর তার লাঞ্ছনা। কেউ দ্বিতীয় কোনো অর্থ যোগ করেননি, প্রতিদ্বন্দ্বী কোনো পাঠও দাঁড় করাননি। আয়াতটি কীভাবে পড়া উচিত, তা এখান থেকেই বোঝা যায়। এটি সমাধান করার মতো কোনো ধাঁধা নয়, বরং মন দিয়ে দেখার মতো এক দৃশ্য। এখানে প্রত্যেক তাফসীরকার দৃশ্যটাকে আরও স্পষ্ট করেছেন, নরম করেননি, ব্যাখ্যা দিয়ে উড়িয়েও দেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hands Left Unnamed",
+          "bn": "যাদের হাতের নাম নেই"
+        },
+        "p": [
+          {
+            "en": "The verb leaves the pushers unnamed. The verse says they are shoved, and does not say by whom. Al-Qurtubi, under the words 'in the tafsir', and al-Baghawi, in his own voice, both bring in the keepers of Hell as the ones who do it, with a description of how they bind the deniers and drive them face down until they reach the Fire. Neither names who first said this, and neither gives a chain. It is mentioned here as their unattributed description, and nothing below is built on its details.",
+            "bn": "ক্রিয়াটি ঠেলাদাতাদের নাম বলে না। আয়াত শুধু বলে, তাদের ধাক্কা দেওয়া হবে, কারা দেবে তা বলে না। কুরতুবী 'তাফসীরে আছে' বলে, আর বাগাভী নিজের ভাষায়, দুজনেই এখানে জাহান্নামের রক্ষীদের কথা আনেন, তারাই এ কাজ করবে। সঙ্গে আছে এক বর্ণনা: কীভাবে তারা অস্বীকারকারীদের বেঁধে উপুড় করে ঠেলে নিয়ে যাবে, যতক্ষণ না তারা আগুনে পৌঁছায়। কথাটা প্রথম কে বলেছেন, দুজনের কেউই তা জানাননি, কোনো সনদও দেননি। তাই এখানে তা শুধু তাঁদের সূত্রহীন বর্ণনা হিসেবে উল্লেখ করা হলো। এর খুঁটিনাটির উপর পরে কিছুই দাঁড় করানো হবে না।"
+          },
+          {
+            "en": "The next step is in the Qur'an itself. Al-Baghawi and al-Qurtubi run straight on from the shove: when they draw near the Fire, its keepers say to them, and the words that follow are those of 52:14, this is the Fire which you used to deny. The Muyassar joins the two verses in a single sentence and calls those words a rebuke. So the shove does not end in silence. It ends at the edge of the Fire, with their own denial named to their faces.",
+            "bn": "পরের ধাপটা কুরআনেই আছে। বাগাভী আর কুরতুবী ধাক্কার কথা শেষ করেই বলেন: আগুনের কাছে পৌঁছালে রক্ষীরা তাদের বলবে, আর তারপর আসে ৫২:১৪-এর কথা, এই সেই আগুন, যাকে তোমরা মিথ্যা বলতে। মুয়াসসার দুটি আয়াতকে এক বাক্যে জুড়ে দেয়, আর কথাগুলোকে বলে তিরস্কার। তাই ধাক্কা নীরবে শেষ হয় না। শেষ হয় আগুনের কিনারায়, যেখানে তাদের মুখের উপর তাদেরই অস্বীকারের নাম ধরে বলা হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Called Instead of Shoved",
+          "bn": "ধাক্কার বদলে ডাক"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records something more about the wording. Abu Raja' al-'Utaridi and Ibn as-Samayfa', he reports, read the verb lightly, without the doubled consonant, taking it from du'a', calling, rather than from da'', shoving. On that reading the deniers are called to the fire of Hell. Al-Qurtubi relays it and moves on without weighing it. The text as recited and printed has yuda''una, they are shoved, and that is the wording this article reads throughout.",
+            "bn": "শব্দের পাঠ নিয়ে কুরতুবী আরও একটি তথ্য দেন। তাঁর বর্ণনায়, আবূ রাজা আল-উতারিদী ও ইবনুস সামাইফা' ক্রিয়াটি হালকা করে পড়েছেন, দ্বিত্ব ছাড়া, আর তা নিয়েছেন দু‘আ, অর্থাৎ ডাকা থেকে, দা‘‘ বা ধাক্কা থেকে নয়। সে পাঠে মিথ্যা প্রতিপন্নকারীদের জাহান্নামের আগুনের দিকে ডাকা হবে। কুরতুবী বর্ণনাটুকু দিয়েই এগিয়ে যান, তা যাচাই করে দেখেন না। তিলাওয়াত ও ছাপা মুসহাফে আছে ইউদা‘‘উনা, তাদের ধাক্কা দেওয়া হবে, আর এই লেখা পুরোটা জুড়ে সেটাই পড়ে।"
+          },
+          {
+            "en": "It is worth knowing as a reported variant and nothing more. Al-Qurtubi gives it from two named readers; it is not the recited text, and no meaning in this article rests on it. What it does show is how much a doubled letter carries. Without it the verse would describe a summons, and a summons can at least be heard and answered. With it, nothing is left to answer. The time for answering a call was the life they spent in play, and on that Day what remains is the push.",
+            "bn": "একে জানা দরকার কেবল এক বর্ণিত ভিন্ন পাঠ হিসেবে, তার বেশি কিছু নয়। কুরতুবী তা এনেছেন নাম ধরে উল্লেখ করা দুজন পাঠকের সূত্রে। এটি তিলাওয়াতের পাঠ নয়, আর এ লেখার কোনো অর্থ এর উপর দাঁড়িয়ে নেই। তবে এটুকু বোঝা যায়, দ্বিত্বের একটি অক্ষর কতখানি অর্থ বহন করে। দ্বিত্ব না থাকলে আয়াতে থাকত একটা ডাক, আর ডাক অন্তত শোনা যায়, তার জবাব দেওয়া যায়। দ্বিত্ব থাকায় জবাব দেওয়ার মতো কিছু আর বাকি নেই। ডাকে সাড়া দেওয়ার সময় ছিল খেলায় কাটানো সেই জীবন। সেদিন বাকি থাকে শুধু ধাক্কা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Shoving Away the Orphan",
+          "bn": "এতিমকে ধাক্কা দিয়ে তাড়ানো"
+        },
+        "p": [
+          {
+            "en": "Ibn Zayd, after his gloss, recited 107:2: fa-dhalika lladhi yadu''u l-yatim, that is the one who shoves the orphan away. He explained the word there too: he pushes him and is harsh with him. Al-Qurtubi makes the same link, quoting 107:2 as an instance of the word in use. Both cite it to show what the verb means. Neither says that the one verse is a recompense for the other, and that should not be read into them.",
+            "bn": "ইবন যায়দ নিজের ব্যাখ্যার পর ১০৭:২ পাঠ করেন: ফাযালিকাল্লাযী ইয়াদু‘‘উল ইয়াতীম, সে-ই তো সেই লোক, যে এতিমকে ধাক্কা দিয়ে তাড়ায়। সেখানেও তিনি শব্দটির মানে বলেন: তাকে ধাক্কা দেয় আর তার সঙ্গে রূঢ় আচরণ করে। কুরতুবীও একই যোগসূত্র টানেন, শব্দটির ব্যবহারের নমুনা হিসেবে ১০৭:২ উদ্ধৃত করে। দুজনেই আয়াতটি এনেছেন শুধু ক্রিয়াটির অর্থ দেখাতে। একটি আয়াত অন্যটির প্রতিফল, এমন কথা কেউ বলেননি, আর তাঁদের কথায় তা চাপিয়ে দেওয়াও ঠিক নয়।"
+          },
+          {
+            "en": "Still, a reader may notice what the shared verb sets side by side. In Surat al-Ma'un it describes a man in this world who pushes away the weakest person near him and treats him roughly. Here it describes what is done on the Day to those who denied. The same word names a wrong done to the helpless and the end of those who called the truth a lie. That is reason enough to watch one's own hands now, and to ask to whom one is rough simply because they cannot push back.",
+            "bn": "তবু পাঠক খেয়াল করতে পারেন, একই ক্রিয়া কোন দুটি ছবিকে পাশাপাশি রাখে। সূরা মা‘উনে তা দুনিয়ার এমন এক লোকের বর্ণনা, যে নিজের কাছের সবচেয়ে দুর্বল মানুষটিকে ধাক্কা দিয়ে সরায় আর তার সঙ্গে রূঢ় ব্যবহার করে। আর এখানে তা সেদিন অস্বীকারকারীদের সঙ্গে যা করা হবে, তার বর্ণনা। একই শব্দে নাম পেয়েছে অসহায়ের প্রতি অন্যায় আর সত্যকে মিথ্যা বলা লোকদের পরিণতি। এখন থেকেই নিজের হাত সামলে রাখার জন্য এটুকুই যথেষ্ট। নিজেকে জিজ্ঞেস করা দরকার, কার সঙ্গে আমি রূঢ়, শুধু এই কারণে যে সে পাল্টা ধাক্কা দিতে পারে না?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not a Licence to Shove",
+          "bn": "ধাক্কা দেওয়ার ছাড়পত্র নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: the deniers of 52:11, on the Day of 52:11, shoved towards the Fire. It licenses nothing against any living person or community. No one may push, shove or humiliate another human being in its name, or point at a neighbour and decide that he is among the shoved. Where anyone ends belongs to Allah alone, and the verse came as a warning to be heeded, not as a sentence for anyone to carry out.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি ঠিক ততটুকুই বর্ণনা করে, যতটুকু এর ভাষায় আছে: ৫২:১১-এর অস্বীকারকারীরা, ৫২:১১-এর সেই দিনে, আগুনের দিকে ধাক্কা খাচ্ছে। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুরই অনুমতি দেয় না। এর দোহাই দিয়ে কাউকে ঠেলা, ধাক্কা দেওয়া বা অপমান করা কারও জন্য জায়েজ নয়। প্রতিবেশীর দিকে আঙুল তুলে এ সিদ্ধান্ত নেওয়াও চলে না যে সে ধাক্কা খাওয়াদের একজন। কে কোথায় গিয়ে দাঁড়াবে, তা একমাত্র আল্লাহর হাতে। আয়াতটি এসেছে মেনে চলার মতো সতর্কবাণী হয়ে, কারও হাতে কার্যকর করার মতো রায় হয়ে নয়।"
+          },
+          {
+            "en": "It is also a warning with time still in it. The passage has said in 52:12 that these deniers were people who played in empty talk, and 52:16 will tell them that they are repaid only for what they used to do. Between the play and the shove lies a whole life. The passage then turns at once, in 52:17, to the mindful in gardens and bliss, and 52:18 says their Lord guarded them from the punishment of the Blaze. Beside the road the verse warns of runs another.",
+            "bn": "এ সতর্কবাণীর ভেতরে এখনো সময় রয়ে গেছে। ৫২:১২ জানিয়েছে, এই অস্বীকারকারীরা অসার কথার খেলায় মেতে থাকত, আর ৫২:১৬ তাদের বলবে, তোমরা যা করতে কেবল তারই প্রতিফল পাচ্ছ। খেলা আর ধাক্কার মাঝখানে পড়ে আছে গোটা একটা জীবন। তারপর অনুচ্ছেদটি সঙ্গে সঙ্গে মোড় নেয় ৫২:১৭-এ, মুত্তাকীদের কথায়, যারা থাকবে জান্নাতে ও নিয়ামতের মাঝে। আর ৫২:১৮ বলে, তাদের প্রতিপালক তাদের জাহান্নামের আযাব থেকে রক্ষা করেছেন। আয়াত যে পথের ব্যাপারে সাবধান করে, তার পাশেই চলে গেছে আরেকটা পথ।"
+          },
+          {
+            "en": "So the verse asks something of its reader now. It asks him to walk, while walking is still his own choice, in the direction he will wish he had chosen. It asks him to weigh the talk that fills his days and see how much of it is only play. And through the verb it shares with 107:2 it asks him to be gentle with the weak, so that his hands are never the hands that shove. The shove on that Day is not his to give; the gentleness today is.",
+            "bn": "তাই আয়াতটি আজই আপনার কাছে কিছু চায়। চায়, হাঁটার স্বাধীনতা যতক্ষণ আপনার হাতে, ততক্ষণ আপনি সেই দিকে হাঁটুন, যে দিক বেছে নেওয়ার জন্য পরে আফসোস করতে হবে না। চায়, দিনভর যে আলাপে সময় যায় তা ওজন করে দেখুন, তার কতটা নিছক খেলা। আর ১০৭:২-এর সঙ্গে ভাগ করা ক্রিয়াটির মধ্য দিয়ে চায়, দুর্বলের প্রতি আপনি কোমল হোন, যাতে আপনার হাত কখনো ধাক্কা দেওয়ার হাত না হয়। সেদিনের ধাক্কা দেওয়ার ভার আপনার নয়। আজকের কোমলতা আপনার হাতেই।"
+          }
+        ]
+      }
+    ]
+  },
   "52:15": {
     "sections": [
       {
