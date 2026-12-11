@@ -2650,5 +2650,145 @@ Object.assign(TADABBUR_ARTICLES, {
         ]
       }
     ]
+  },
+  "77:50": {
+    "sections": [
+      {
+        "h": {
+          "en": "Four Words to Close a Surah",
+          "bn": "চার শব্দে সূরার সমাপ্তি"
+        },
+        "p": [
+          {
+            "en": "Fa-bi-ayyi hadithin ba'dahu yu'minun: then in what speech after it will they believe? These four Arabic words are the last of Surat al-Mursalat. The verse comes straight after 77:49, the tenth and final sounding of the refrain, woe that Day to the deniers, and two verses after 77:48, where the deniers are told to bow and do not. The refrain is not explained again here, and 77:48 has its own article. What this verse adds is a change of mode. After a long run of oaths, scenes and warnings, the surah stops describing and asks.",
+            "bn": "ফাবিআইয়ি হাদীসিম বা'দাহূ ইউ'মিনূন: তাহলে এরপর আর কোন কথায় তারা ঈমান আনবে? আরবিতে চারটি শব্দ, আর এগুলোই সূরা মুরসালাতের শেষ শব্দ। আয়াতটি আসে ঠিক ৭৭:৪৯-এর পরে, যেখানে ধুয়াটি দশম ও শেষবারের মতো বাজে: সেদিন দুর্ভোগ অস্বীকারকারীদের জন্য। তার দুই আয়াত আগে ৭৭:৪৮, যেখানে অস্বীকারকারীদের রুকু করতে বলা হয়, আর তারা করে না। ধুয়াটির ব্যাখ্যা এখানে আবার করা হবে না, আর ৭৭:৪৮-এর আলাদা প্রবন্ধ আছে। এ আয়াত নতুন যা আনে তা হলো ধরনের বদল। শপথ, দৃশ্য আর সতর্কবাণীর দীর্ঘ ধারার পর সূরাটি বর্ণনা থামিয়ে প্রশ্ন করে।"
+          },
+          {
+            "en": "Look at the shape of the question before the commentators speak. The fa at its front ties it to everything before: given all that has been said, then. Bi-ayyi hadithin asks which speech, without naming a single candidate, and leaves the listener to look for one. Ba'dahu, after it, carries a pronoun whose noun the verse does not state. Yu'minun, they believe, is an imperfect verb, so the question looks ahead to what they will do, not only back at what they did. No answer follows, because the surah ends here.",
+            "bn": "তাফসীরকারদের কথায় যাওয়ার আগে প্রশ্নটার গড়নটা দেখা যাক। শুরুর ফা অক্ষরটি একে আগের সব কথার সঙ্গে বেঁধে দেয়, যেন বলা হচ্ছে: এত কিছু বলার পর তাহলে? বিআইয়ি হাদীসিন জানতে চায়, কোন কথায়, অথচ কোনো একটি বিকল্পের নামও নেয় না। খোঁজার ভার শ্রোতার উপর ছেড়ে দেয়। বা'দাহূ মানে তার পরে, এতে একটি সর্বনাম আছে, কিন্তু সর্বনামটি কাকে বোঝায় আয়াত তা নিজে বলে না। ইউ'মিনূন ক্রিয়াটি এমন রূপে এসেছে যা এখন আর সামনে দুটোই বোঝায়। তাই প্রশ্নটা শুধু পেছনে তাকায় না, সামনেও তাকায়: এরপর তারা কী করবে। কোনো উত্তর আসে না, কারণ সূরা এখানেই শেষ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Book Behind Ba'dahu",
+          "bn": "বা'দাহূর পেছনের কিতাব"
+        },
+        "p": [
+          {
+            "en": "Every commentary fetched for this verse supplies the missing noun in the same way: the pronoun points to the Qur'an. Al-Baghawi says it in the fewest words: after it, meaning after the Qur'an, they believe, if they did not believe in it. Ibn Kathir puts the same sense as a condition: if they do not believe in this Qur'an, then in what speech will they believe? At-Tabari's paraphrase reads after this Qur'an, and al-Muyassar and Ma'arif al-Qur'an say the same. On what the pronoun refers to, there is no disagreement among them.",
+            "bn": "এ আয়াতের জন্য যত তাফসীর আনা হয়েছে, সবগুলো উহ্য বিশেষ্যটা একইভাবে পূরণ করে: সর্বনামটি কুরআনকে বোঝায়। বাগাভী বলেন সবচেয়ে কম কথায়: তার পরে মানে কুরআনের পরে, যদি তারা কুরআনে ঈমান না আনে। ইবন কাসীর একই অর্থ বলেন শর্তের আকারে: তারা যদি এই কুরআনে ঈমান না আনে, তবে আর কোন কথায় আনবে? তাবারীর ব্যাখ্যায়ও আছে, এই কুরআনের পরে। মুয়াসসার আর মাআরিফুল কুরআনও একই কথা বলে। সর্বনামটি কাকে বোঝায়, এ নিয়ে তাঁদের মধ্যে কোনো মতভেদ নেই।"
+          },
+          {
+            "en": "Where they differ is in what they say about that Book, and each gives a different reason it should have been enough. Al-Qurtubi calls the Qur'an al-mu'jiz, the miracle, and the proof of the Messenger's truthfulness ﷺ: if they will not accept that as true, what will they accept? Al-Muyassar describes it as the Book that makes everything clear, plain in its wisdom, its rulings and its reports, and inimitable in its words and its meanings. Ma'arif calls it the last Book of Allah, lucid in its message and convincing in its arguments, and reads the question as an expression of disappointment in them.",
+            "bn": "পার্থক্য দেখা যায় সেই কিতাবের পরিচয় দেওয়ায়। কেন এটুকুই যথেষ্ট হওয়ার কথা ছিল, প্রত্যেকে তার আলাদা কারণ দেখান। কুরতুবী কুরআনকে বলেন আল-মু'জিয, অর্থাৎ মুজিযা, আর রাসূল ﷺ-এর সত্যবাদিতার প্রমাণ। এটাকেই যদি তারা সত্য বলে না মানে, তবে আর কী মানবে? মুয়াসসারের বর্ণনায় এটি সেই কিতাব, যা সব কিছু খুলে বলে। এর হিকমত, এর বিধান আর এর খবর সবই স্পষ্ট, আর শব্দে ও অর্থে এর মতো কিছু আনা অসম্ভব। মাআরিফুল কুরআন একে বলে আল্লাহর শেষ কিতাব, যার বার্তা প্রাঞ্জল আর যুক্তি অকাট্য। তার মতে প্রশ্নটি তাদের ব্যাপারে হতাশারই প্রকাশ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Hadith Is Taken to Mean",
+          "bn": "হাদীস শব্দের নানা ব্যাখ্যা"
+        },
+        "p": [
+          {
+            "en": "The noun in the question is hadith, speech or a report, and the commentators gloss it in slightly different directions. Ibn Kathir's Arabic turns it into kalam: in what words will they believe? Al-Muyassar doubles it as kitab wa kalam, what book and what speech, which keeps a comparison between scriptures in view. Al-Qurtubi widens it to shay', anything at all: then in what thing will they find the truth? At-Tabari keeps the noun as it is and explains only the verb, glossing yu'minun as tusaddiqun: they believe, in the sense of accepting a thing as true.",
+            "bn": "প্রশ্নের বিশেষ্যটি হাদীস, অর্থাৎ কথা বা খবর। তাফসীরকারেরা একে একটু ভিন্ন ভিন্ন দিকে ব্যাখ্যা করেন। ইবন কাসীর আরবিতে একে বলেন কালাম: কোন বাণীতে তারা ঈমান আনবে? মুয়াসসার একে দুটি শব্দে বলে, কিতাব ওয়া কালাম, কোন কিতাব আর কোন বাণী। এতে আসমানি কিতাবগুলোর তুলনার দিকটা চোখে থাকে। কুরতুবী একে আরও বড় করে বলেন শাই', যে কোনো জিনিস: তাহলে আর কিসে তারা সত্য খুঁজে পাবে? তাবারী বিশেষ্যটি যেমন আছে তেমনই রাখেন, ব্যাখ্যা করেন শুধু ক্রিয়াটি। তাঁর মতে ইউ'মিনূন মানে তুসাদ্দিকূন, অর্থাৎ কোনো কিছুকে সত্য বলে মেনে নেওয়া।"
+          },
+          {
+            "en": "The word has a history inside the Qur'an itself. In 39:23 Allah calls what He sent down ahsan al-hadith, the best speech, and names it a Book. In 52:34 the deniers are challenged to bring a hadith like it, if they are truthful. Read beside those two verses, this question sets the same word on both sides of a comparison: this hadith, which no one has matched, against any other hadith they might choose instead. The verse lists no rivals. It leaves the field empty and lets the listener notice that it is empty.",
+            "bn": "শব্দটির একটা ইতিহাস কুরআনের ভেতরেই আছে। ৩৯:২৩ আয়াতে আল্লাহ তাঁর নাযিল করা বাণীকে বলেছেন আহসানুল হাদীস, সর্বোত্তম কথা, আর একে কিতাব বলে পরিচয় দিয়েছেন। ৫২:৩৪ আয়াতে অস্বীকারকারীদের চ্যালেঞ্জ দেওয়া হয়েছে: সত্যবাদী হলে এর মতো একটি হাদীস নিয়ে আসুক। এই দুই আয়াতের পাশে রেখে পড়লে দেখা যায়, আমাদের আয়াতের প্রশ্নে একই শব্দ তুলনার দুই পাল্লায় বসে আছে। এক পাল্লায় এই হাদীস, যার সমান কেউ আনতে পারেনি। অন্য পাল্লায় তারা এর বদলে যা-ই বেছে নিক। আয়াত কোনো প্রতিদ্বন্দ্বীর নাম নেয় না। মাঠটা ফাঁকা রেখে দেয়, আর শ্রোতা নিজেই টের পায় যে মাঠে কেউ নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "At-Tabari's Argument From the Unseen",
+          "bn": "অদেখা খবর নিয়ে তাবারীর যুক্তি"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's comment is the longest fetched for this verse, and it turns the question into an argument. He paraphrases the verse as an address to the deniers themselves: in what speech after this Qur'an will you believe, O people, you who denied it despite the clarity of its proof and the soundness of its evidences that it is the truth from Allah? Two phrases carry the weight: wuduh burhanihi, the clarity of its proof, and sihhat dala'ilihi, the soundness of its evidences. The fault he names is denial in the face of evidence, not a lack of evidence.",
+            "bn": "এ আয়াতের যত তাফসীর আনা হয়েছে, তার মধ্যে তাবারীর আলোচনাই সবচেয়ে দীর্ঘ। প্রশ্নটাকে যুক্তিতে রূপ দেন তিনিই। আয়াতের ব্যাখ্যা তিনি করেন অস্বীকারকারীদের সরাসরি সম্বোধন করে: হে লোকেরা, এই কুরআনের পরে আর কোন কথায় তোমরা ঈমান আনবে? অথচ এর প্রমাণ স্পষ্ট, এর দলিল নির্ভুল যে এটি আল্লাহর কাছ থেকে আসা সত্য, তবু তোমরা একে মিথ্যা বলেছ। দুটি কথার উপর ভার: উদূহু বুরহানিহী, এর প্রমাণের স্পষ্টতা, আর সিহ্হাতু দালাইলিহী, এর দলিলের বিশুদ্ধতা। তিনি যে দোষ ধরেন তা প্রমাণের অভাব নয়। প্রমাণ সামনে থাকতেও অস্বীকার করা।"
+          },
+          {
+            "en": "Then he explains why the question has no answer. Allah, he says, was telling them that if they did not accept as true the reports He gave them in this Qur'an, despite the soundness of its arguments, they could never acknowledge the truth of any report about something they had not witnessed or seen for themselves. And if they did accept anything hidden from them because a proof stood for it, the same was binding on them in the reports of this Qur'an. He ends the comment with wallahu a'lam, and Allah knows best.",
+            "bn": "এরপর তিনি দেখান, প্রশ্নটার কোনো উত্তর কেন নেই। তাঁর ভাষায়, আল্লাহ তাদের জানিয়ে দিচ্ছিলেন: এই কুরআনে যে খবরগুলো তিনি দিয়েছেন, তার দলিল নির্ভুল হওয়া সত্ত্বেও তারা যদি সেগুলোকে সত্য বলে না মানে, তবে যা তারা নিজের চোখে দেখেনি, প্রত্যক্ষ করেনি, এমন কোনো বিষয়ের কোনো খবরই তারা সত্য বলে স্বীকার করতে পারবে না। আর অদেখা কোনো কিছুকে যদি তারা মেনে নেয়, কারণ তার পক্ষে প্রমাণ দাঁড়িয়েছে, তবে কুরআনের খবরের বেলাতেও একই কথা তাদের উপর বর্তায়। আলোচনাটি তিনি শেষ করেন ওয়াল্লাহু আ'লাম বলে, আল্লাহই ভালো জানেন।"
+          },
+          {
+            "en": "The force of this is that it does not ask the deniers to lower their standard. It asks them to keep one standard. An ordinary illustration, ours and not his: a great deal of what anyone holds true rests on reports of things never seen, places never visited, events before one's birth, people one will never meet. At-Tabari's point is that such acceptance rests on some proof, and the Qur'an's reports come with proofs of their own. To refuse them while accepting the rest is not caution. It is two measures, and the question shows that plainly.",
+            "bn": "এ যুক্তির জোর এখানে যে, এটি অস্বীকারকারীদের মানদণ্ড নামাতে বলে না। বলে একটাই মানদণ্ড রাখতে। একটা সাধারণ উদাহরণ নেওয়া যাক, যা আমাদের, তাঁর নয়। যে কেউ যা সত্য বলে জানে, তার অনেকখানিই না-দেখা জিনিসের খবরের উপর দাঁড়িয়ে: যে দেশে কখনো যাওয়া হয়নি, জন্মের আগের ঘটনা, এমন মানুষ যাদের সঙ্গে কোনো দিন দেখা হবে না। তাবারীর কথা হলো, এভাবে মেনে নেওয়ার পেছনে কোনো না কোনো প্রমাণ থাকে, আর কুরআনের খবরের সঙ্গে তার নিজের প্রমাণ আছে। বাকি সব মেনে কেবল এগুলো ফিরিয়ে দেওয়া সতর্কতা নয়। এ হলো দুই রকম মাপ, আর প্রশ্নটি তা খোলাখুলি দেখিয়ে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Past the Light, Only Darkness",
+          "bn": "আলোর ওপারে শুধু অন্ধকার"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di answers the question by testing the alternatives it leaves open. Will they believe, he asks, in al-batil, falsehood, which is just what its name says, a thing on which not even a doubtful argument can stand, let alone a proof? Or in the speech of every lying polytheist, every fabricator speaking plain falsehood? His answer is that nothing lies beyond the Qur'an but these. After the clear light there is only the depths of darkness, and after the truth whose truthfulness evidence and proofs have established, there is only open lying and plain falsehood.",
+            "bn": "সা'দী প্রশ্নটার জবাব দেন, প্রশ্ন যে বিকল্পগুলো খোলা রাখে সেগুলো যাচাই করে। তিনি জানতে চান, তারা কি ঈমান আনবে বাতিলে, যা নামেই অসার, যার পক্ষে প্রমাণ তো দূরের কথা, একটা সংশয়ও দাঁড়াতে পারে না? নাকি প্রত্যেক মিথ্যাবাদী মুশরিকের কথায়, যে খোলাখুলি বানোয়াট কথা বলে? তাঁর উত্তর, কুরআনের পরে এগুলো ছাড়া আর কিছু নেই। উজ্জ্বল আলোর পরে আছে কেবল ঘন অন্ধকার। যে সত্যের সত্যতা দলিল-প্রমাণে প্রতিষ্ঠিত, তার পরে আছে কেবল নির্জলা মিথ্যা আর স্পষ্ট অপবাদ।"
+          },
+          {
+            "en": "He adds that such falsehood suits only those who match it. Then he speaks in the language of grief: ruin to them, how blind they are; alas for them, how great their loss and their wretchedness. And he closes his commentary on the surah by asking Allah for pardon and wellbeing, al-'afw wa-l-'afiya, in the plural: we ask. That last line matters for how the verse is read. A commentator who has just described the deniers' blindness does not stand above it. He turns at once to ask protection, for himself and his readers alike.",
+            "bn": "তিনি যোগ করেন, এমন মিথ্যা মানায় শুধু তাদেরকেই, যারা এর উপযুক্ত। তারপর তাঁর কথায় আক্ষেপ ঝরে পড়ে: ধ্বংস তাদের জন্য, কী অন্ধ তারা! আফসোস তাদের জন্য, কী বিরাট তাদের ক্ষতি, কী গভীর তাদের দুর্ভাগ্য! সূরার তাফসীর তিনি শেষ করেন আল্লাহর কাছে ক্ষমা ও নিরাপত্তা চেয়ে, আল-আফওয়া ওয়াল-আফিয়া। চাওয়াটা বহুবচনে: আমরা চাই। আয়াতটি কীভাবে পড়া হবে, তার জন্য এই শেষ লাইনটা গুরুত্বপূর্ণ। যে তাফসীরকার এইমাত্র অস্বীকারকারীদের অন্ধত্বের বর্ণনা দিলেন, তিনি নিজেকে তার ঊর্ধ্বে রাখেন না। সঙ্গে সঙ্গে নিজের আর পাঠকের জন্য আশ্রয় চান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ten Woes, Then the Question",
+          "bn": "দশ দুর্ভোগের পরে প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi uses this last verse to look back over the whole surah. The refrain, woe that Day to the deniers, was repeated, he says, to repeat the warning and the threat. Then he records a second view, introduced with it was said: that it is not repetition at all, because each time something different is meant. It is as if one thing were mentioned, then woe to whoever denies this, then another thing, and woe to whoever denies this, and so on to the end. His fuller account, on 77:19, is set out in the article on 77:16.",
+            "bn": "এই শেষ আয়াতে এসে কুরতুবী গোটা সূরার দিকে ফিরে তাকান। তিনি বলেন, ধুয়াটি, সেদিন দুর্ভোগ অস্বীকারকারীদের জন্য, বারবার এসেছে ভয় দেখানো আর হুঁশিয়ারি বারবার দেওয়ার জন্য। তারপর 'বলা হয়েছে' দিয়ে আরেকটি মত আনেন: এটা আসলে পুনরাবৃত্তিই নয়, কারণ প্রতিবার আলাদা জিনিস উদ্দেশ্য। যেন একটা বিষয় উল্লেখ করে বলা হলো, যে এটা অস্বীকার করে তার জন্য দুর্ভোগ। তারপর আরেকটা বিষয়, আবার, যে এটা অস্বীকার করে তার জন্য দুর্ভোগ। এভাবে শেষ পর্যন্ত। ৭৭:১৯ আয়াতে তাঁর বিস্তারিত ব্যাখ্যা ৭৭:১৬-এর প্রবন্ধে আছে।"
+          },
+          {
+            "en": "Read the second way, the ten woes are ten separate charges, each fastened to what had just been described, and this verse follows the last of them with a single question. Ibn Kathir sets 45:6 beside it, and the same closing words also end 7:185; the article on 77:48 already places those verses together, so this one only points to them. Al-Qurtubi and Ibn Kathir both close their commentary on the surah here, with praise of Allah. The last thing al-Mursalat leaves in the ear is not a woe but a question about faith.",
+            "bn": "দ্বিতীয় মতে পড়লে দশটি দুর্ভোগ দশটি আলাদা অভিযোগ, প্রতিটি জুড়ে আছে ঠিক আগে বর্ণিত বিষয়ের সঙ্গে। আর শেষটির পরে এ আয়াত আনে একটিমাত্র প্রশ্ন। ইবন কাসীর এর পাশে রাখেন ৪৫:৬। হুবহু একই শেষ শব্দগুলো দিয়ে শেষ হয় ৭:১৮৫ আয়াতও। এই আয়াতগুলোকে একসঙ্গে রাখার কাজ ৭৭:৪৮-এর প্রবন্ধ আগেই করেছে, তাই এখানে শুধু সেদিকে ইশারা করা হলো। কুরতুবী ও ইবন কাসীর দুজনেই সূরার তাফসীর এখানে শেষ করেন আল্লাহর প্রশংসা দিয়ে। মুরসালাত কানে শেষ যে কথাটি রেখে যায় তা দুর্ভোগের ঘোষণা নয়, ঈমান নিয়ে একটি প্রশ্ন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Reply at the Verse's End",
+          "bn": "আয়াতের শেষে জবাব"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir relays one report on this verse, from Ibn Abi Hatim, about what a reciter should say on reaching it. Its chain runs through Isma'il ibn Umayya, who says he heard a Bedouin, left unnamed, relate it from Abu Hurayra (RA). Ibn Kathir notes that the same report came earlier, under Surat al-Qiyama. He gives it no grading. The words it raises to the Prophet ﷺ are not confirmed in his relay on any page fetched for this article, so they are not quoted or paraphrased here, and nothing in this article rests on them.",
+            "bn": "এ আয়াত প্রসঙ্গে ইবন কাসীর একটি বর্ণনা আনেন ইবন আবী হাতিম থেকে। বিষয়: তিলাওয়াতকারী এ আয়াতে পৌঁছে কী বলবে। এর সনদ গেছে ইসমাঈল ইবন উমাইয়ার মাধ্যমে। তিনি বলেন, এক বেদুইনকে তিনি আবু হুরায়রা (রাঃ) থেকে এটি বর্ণনা করতে শুনেছেন, আর সেই বেদুইনের নাম বলা হয়নি। ইবন কাসীর জানান, একই বর্ণনা আগে সূরা কিয়ামাহর তাফসীরেও এসেছে। তিনি এর কোনো মান উল্লেখ করেন না। নবী ﷺ-এর নামে যে কথা এতে আছে, এ প্রবন্ধের জন্য আনা কোনো পাতায় তাঁর বর্ণনা থেকে তা নিশ্চিত হয়নি। তাই সে কথা এখানে উদ্ধৃত করা বা নিজের ভাষায় বলা হলো না, আর এ প্রবন্ধের কিছুই এর উপর দাঁড়িয়ে নেই।"
+          },
+          {
+            "en": "Abu Dawud carries a report on the same topic, number 887 in the Dar-us-Salam numbering, covering the endings of at-Tin, al-Qiyama and this surah. It comes through the same Isma'il and the same unnamed Bedouin, and Isma'il adds that he went back to the man to check his memory of it. The page consulted shows no grading from Abu Dawud, and the report is mentioned here, not quoted. No commentary fetched for this verse attaches a sound hadith to it, and this article borrows none to fill the gap.",
+            "bn": "একই বিষয়ে আবু দাউদেও একটি বর্ণনা আছে, দারুস সালামের নম্বর অনুযায়ী ৮৮৭। তাতে সূরা তীন, সূরা কিয়ামাহ আর এই সূরার শেষ নিয়ে কথা আছে। এটিও এসেছে সেই ইসমাঈল আর সেই নামহীন বেদুইনের মাধ্যমে। ইসমাঈল জানান, লোকটির মনে ঠিকঠাক আছে কি না যাচাই করতে তিনি আবার তার কাছে গিয়েছিলেন। যে পাতাটি দেখা হয়েছে, তাতে আবু দাউদের দেওয়া কোনো মান নেই। তাই বর্ণনাটির কেবল উল্লেখ করা হলো, উদ্ধৃত করা হলো না। এ আয়াতের জন্য আনা কোনো তাফসীর এর সঙ্গে কোনো সহীহ হাদীস জুড়ে দেয়নি। শূন্যস্থান ভরাতে এ প্রবন্ধও বাইরে থেকে কোনো হাদীস ধার করেনি।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an refers to a narration on this reply without naming its source, and then states a rule: the reply is to be said outside the prayer or in voluntary prayer, and avoided in the obligatory and Sunnah prayers. It adds that the narrations are clear on this point. None of the pages fetched for this article shows that ruling, so it is reported here as Ma'arif's statement and left there. What can be said without any narration is simpler: the verse itself asks a question, and a question is put in order to be answered.",
+            "bn": "মাআরিফুল কুরআন এই জবাব নিয়ে একটি বর্ণনার কথা বলে, তবে উৎসের নাম দেয় না। তারপর একটি বিধান জানায়: জবাবটি বলতে হবে নামাজের বাইরে, অথবা নফল নামাজে। ফরজ ও সুন্নত নামাজে তা থেকে বিরত থাকতে হবে। সঙ্গে বলে, এ বিষয়ে বর্ণনাগুলো স্পষ্ট। এ প্রবন্ধের জন্য আনা কোনো পাতায় এই বিধান পাওয়া যায়নি। তাই একে মাআরিফুল কুরআনের বক্তব্য হিসেবেই জানানো হলো, এর বেশি কিছু নয়। কোনো বর্ণনা ছাড়াই যা বলা যায় তা আরও সহজ: আয়াত নিজেই একটি প্রশ্ন করে, আর প্রশ্ন করা হয় উত্তর পাওয়ার জন্যই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Answering in the Day's Work",
+          "bn": "দিনের কাজে প্রশ্নের উত্তর"
+        },
+        "p": [
+          {
+            "en": "The people asked about in this verse are the deniers of this surah, those who heard the Qur'an, refused it, and would not bow when they were told to. The verse describes them as the text describes them and licenses nothing against any living person or community. It gives no one the right to single out a neighbour, a colleague or a people and declare that nothing will ever reach them. At-Tabari's argument, after all, is addressed to people who can still weigh it; an argument is offered to those who might yet be persuaded.",
+            "bn": "এ আয়াতে যাদের নিয়ে প্রশ্ন, তারা এই সূরার অস্বীকারকারীরা। তারা কুরআন শুনেছে, ফিরিয়ে দিয়েছে, আর রুকু করতে বলা হলে রুকু করেনি। আয়াত তাদের বর্ণনা দেয় ঠিক ততটুকু, যতটুকু পাঠ নিজে দেয়। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে আয়াতটি কোনো অনুমতি দেয় না। কোনো প্রতিবেশী, সহকর্মী বা কোনো জাতিকে আলাদা করে দাগিয়ে দেওয়ার, তাদের কাছে আর কিছুই পৌঁছাবে না বলে রায় দেওয়ার অধিকারও কাউকে দেয় না। তাবারীর যুক্তিও তো তাদের উদ্দেশে, যারা এখনো তা ওজন করে দেখতে পারে। যুক্তি দেওয়া হয় তাকেই, যে হয়তো এখনো মেনে নেবে।"
+          },
+          {
+            "en": "For a reader who already believes, the question still has work to do. Al-Muyassar's description, a Book plain in its rulings and its reports, can be turned into a test: which of its rulings do I follow, and which of its reports shape what I expect of tomorrow? As-Sa'di's line, that past the clear light there is only darkness, also measures the hours: time given to other speech is time not given to this one. The surah ends asking in what speech, after this, they will believe. The honest answer is given in the reader's day.",
+            "bn": "যে পাঠক আগে থেকেই বিশ্বাসী, তার জন্যও প্রশ্নটার কাজ শেষ হয়ে যায়নি। মুয়াসসারের বর্ণনা, এমন কিতাব যার বিধান ও খবর স্পষ্ট, একে একটা পরীক্ষায় বদলে নেওয়া যায়। এর কোন বিধান আমি মেনে চলি? এর কোন খবর আগামী দিন নিয়ে আমার প্রত্যাশা গড়ে দেয়? সা'দীর কথা, উজ্জ্বল আলোর ওপারে শুধু অন্ধকার, দিনের ঘণ্টাগুলোও মেপে দেয়। অন্য কথায় যে সময় দিই, সে সময় এই কথা পায় না। সূরা শেষ হয় এই প্রশ্নে: এরপর আর কোন কথায় তারা ঈমান আনবে? সৎ উত্তরটা দেওয়া হয় পাঠকের নিজের দিনযাপনে।"
+          }
+        ]
+      }
+    ]
   }
 });

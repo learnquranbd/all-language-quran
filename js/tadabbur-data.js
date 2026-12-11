@@ -57243,6 +57243,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "A Day is coming when no excuse will be heard; use the leave you have now to admit your faults, repair your wrongs and turn back to Allah.",
     "lessonBn": "এমন এক দিন আসছে যেদিন কোনো ওজর শোনা হবে না। তাই এখনকার সুযোগে নিজের দোষ স্বীকার করুন, অন্যায়ের ক্ষতিপূরণ করুন আর আল্লাহর দিকে ফিরে আসুন।"
+  },
+  "77:50": {
+    "reflectionEn": "The surah does not end on a threat. Ten times it has said woe to the deniers; its last words are a question. If this speech, plain and carrying its own proofs, does not bring a person to faith, what speech after it ever will? The question is asked about others, yet it falls on whoever reads it. I accept many things I have never seen, because someone I trust reported them: a doctor, a map, the news. Why should the Qur'an's reports have to clear a higher bar than these? And if I already believe it, does that belief reach my day, or does it stay something I agree with and set aside?",
+    "reflectionBn": "সূরাটি কোনো হুমকি দিয়ে শেষ হয় না। দশবার বলা হয়েছে, দুর্ভোগ অস্বীকারকারীদের জন্য। আর শেষ কথাটি একটি প্রশ্ন। এত স্পষ্ট বাণী, যার প্রমাণ তার সঙ্গেই আছে, তাতেও যদি কেউ ঈমান না আনে, তবে এরপর আর কোন কথা তাকে ঈমানে আনবে? প্রশ্নটা অন্যদের নিয়ে, কিন্তু এসে পড়ে যে পড়ছে তার উপরেই। না দেখেই কত কিছু আমি মেনে নিই, কারণ বিশ্বাস করি এমন কেউ খবরটা দিয়েছে: ডাক্তার, মানচিত্র, সংবাদ। তাহলে কুরআনের খবরকে কেন এদের চেয়ে কঠিন পরীক্ষা পার হতে হবে? আর যদি আমি আগে থেকেই বিশ্বাস করি, সে বিশ্বাস কি আমার দিনের কাজে পৌঁছায়, নাকি শুধু মেনে নিয়ে একপাশে রেখে দেওয়া একটা কথা হয়ে থাকে?",
+    "pointsEn": [
+      "Which report do I accept every day without having seen its subject, and why do I trust it more readily than the Qur'an?",
+      "When I finish reading a surah, do I answer it in my heart, or simply turn the page?",
+      "What am I still waiting for before I act on something the Qur'an has already made clear to me?",
+      "Whose words have I listened to more than the Book this week, and what did they give me in its place?",
+      "Do I hear this question as aimed at other people, or do I let it ask me?"
+    ],
+    "pointsBn": [
+      "কোন খবর আমি রোজ মেনে নিই, অথচ তার বিষয়টা কখনো চোখে দেখিনি? কুরআনের চেয়ে সেটাকে কেন সহজে বিশ্বাস করি?",
+      "একটা সূরা পড়া শেষ হলে আমি কি মনে মনে তার জবাব দিই, নাকি শুধু পাতা উল্টে চলে যাই?",
+      "কুরআন যা আমার কাছে আগেই পরিষ্কার করে দিয়েছে, তার উপর আমল শুরু করতে আমি এখনো কিসের অপেক্ষায় আছি?",
+      "এ সপ্তাহে কুরআনের চেয়ে বেশি কার কথা শুনেছি? তার বদলে তারা আমাকে কী দিয়েছে?",
+      "এই প্রশ্নকে আমি কি অন্যদের দিকে তাক করা ভাবি, নাকি প্রশ্নটাকে আমাকেই জিজ্ঞেস করতে দিই?"
+    ],
+    "lessonEn": "If the Qur'an, clear and backed by its own proofs, does not move us to faith, no other speech will; answer it with belief and act on it now.",
+    "lessonBn": "কুরআন স্পষ্ট, তার প্রমাণও তার সঙ্গে। এতেও যদি ঈমান না জাগে, অন্য কোনো কথায় জাগবে না। তাই বিশ্বাস দিয়ে এর জবাব দিন, আর এখনই আমল শুরু করুন।"
   }
 };
 
