@@ -56323,6 +56323,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "No one else's fall can shelter you; safety lies only in turning back to Allah yourself, so mend your own state before watching others.",
     "lessonBn": "অন্য কারও পতন আপনাকে আশ্রয় দিতে পারে না। নিরাপত্তা কেবল নিজে আল্লাহর দিকে ফিরে আসায়, তাই অন্যদের দিকে তাকানোর আগে নিজের অবস্থা ঠিক করুন।"
+  },
+  "67:21": {
+    "reflectionEn": "Every meal I have eaten arrived from somewhere I do not control. The rain that grew the grain, the hands that carried it, the hunger that welcomed it: none of it was mine to switch on. The verse asks one quiet question: who would feed you if He held His provision back? Nobody needs to answer aloud, because the answer is already known. Then the verse stops speaking to its hearers and speaks about them: they have dug in, in defiance and in flight from the truth. The danger it names is not missing evidence. It is a heart that hardens and a mind that bolts. So I ask what I do when a truth I already know comes to my door.",
+    "reflectionBn": "আজ পর্যন্ত যত খাবার মুখে তুলেছি, সবই এসেছে এমন জায়গা থেকে যার নিয়ন্ত্রণ আমার হাতে নেই। যে বৃষ্টিতে ফসল জন্মাল, যে হাত তা বয়ে আনল, যে খিদে তাকে স্বাগত জানাল, এর কোনোটাই আমি চালু করিনি। আয়াত একটা শান্ত প্রশ্ন রাখে: তিনি যদি তাঁর রিযক আটকে দেন, তোমাদের খাওয়াবে কে? উত্তর জোরে বলার দরকার পড়ে না, সবাই তা জানে। এরপর আয়াত শ্রোতাদের সঙ্গে কথা বলা থামিয়ে তাদের সম্পর্কে বলে: তারা গোঁ ধরে বসে আছে, ঔদ্ধত্যে আর সত্য থেকে পালিয়ে বেড়ানোয়। আয়াত যে বিপদের কথা বলে তা প্রমাণের অভাব নয়। বিপদ হলো শক্ত হয়ে যাওয়া মন আর ছুটে পালানো বুদ্ধি। তাই নিজেকে জিজ্ঞেস করি, যে সত্য আমি আগে থেকেই জানি, তা দরজায় এলে আমি কী করি?",
+    "pointsEn": [
+      "What did I eat today that I could have brought into being by myself, from the rain to the harvest?",
+      "Is there a job, a client or a person I lean on for my provision as if they could keep feeding me if Allah held it back?",
+      "When a truth I already accept asks something of me, do I soften towards it or find reasons to look away?",
+      "Where in my life has a stubborn habit outlasted every reminder I have been given?",
+      "How would my thanks for food change if I remembered, at each meal, that it could have been withheld?"
+    ],
+    "pointsBn": [
+      "আজ যা খেয়েছি, বৃষ্টি থেকে ফসল তোলা পর্যন্ত তার কোনটুকু আমি নিজে একা ঘটাতে পারতাম?",
+      "কোনো চাকরি, কোনো খদ্দের বা কোনো মানুষের উপর কি আমি এমনভাবে ভরসা করি, যেন আল্লাহ রিযক আটকে দিলেও তারা আমাকে খাওয়াতে পারবে?",
+      "যে সত্য আমি মেনে নিয়েছি, তা যখন আমার কাছে কিছু দাবি করে, আমি কি নরম হই, নাকি মুখ ফিরিয়ে নেওয়ার অজুহাত খুঁজি?",
+      "আমার জীবনের কোন জেদি অভ্যাস এ পর্যন্ত পাওয়া সব উপদেশকে টপকে টিকে আছে?",
+      "প্রতিবার খেতে বসে যদি মনে রাখতাম যে এ খাবার আটকেও দেওয়া যেত, তাহলে আমার শোকর কেমন বদলে যেত?"
+    ],
+    "lessonEn": "Remember that the One who gives you every provision could withhold it, so worship Him alone, and soften rather than stiffen when the truth reaches you.",
+    "lessonBn": "মনে রাখুন, যিনি আপনাকে সব রিযক দেন, তিনি চাইলে তা আটকেও দিতে পারেন। তাই কেবল তাঁরই ইবাদত করুন, আর সত্য সামনে এলে শক্ত না হয়ে নরম হোন।"
   }
 };
 

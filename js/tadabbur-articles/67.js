@@ -1319,6 +1319,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "67:21": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Questions Side by Side",
+          "bn": "পাশাপাশি দুটি প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Amman hadha alladhi yarzuqukum in amsaka rizqah: or who is this that would provide for you, if He held back His provision? The verse is the second of two questions set side by side. The one before it, 67:20, asked who could be an army for the hearers, helping them apart from ar-Rahman, and it closed by calling the disbelievers' position nothing but delusion. Now the same opening words return, and the subject moves from protection to food.",
+            "bn": "আম্মান হাযাল্লাযী ইয়ারযুকুকুম ইন আমসাকা রিযকাহ: অথবা কে সে, যে তোমাদের রিযক দেবে, যদি তিনি তাঁর রিযক আটকে দেন? পাশাপাশি রাখা দুটি প্রশ্নের এটি দ্বিতীয়। আগের আয়াত ৬৭:২০ জিজ্ঞেস করেছিল, দয়াময়কে বাদ দিয়ে কে শ্রোতাদের বাহিনী হয়ে তাদের সাহায্য করবে। সে আয়াত শেষ হয়েছিল এই কথায় যে কাফিররা কেবল ধোঁকায় পড়ে আছে। এবার একই শব্দে প্রশ্ন শুরু হয়, কিন্তু বিষয় বদলে যায় রক্ষা থেকে খাবারে।"
+          },
+          {
+            "en": "At-Tabari says who is being asked. In his reading of 67:20, Allah is speaking to those of the Quraysh who associated partners with Him, and their delusion was the belief that their gods would bring them near to Allah and could benefit or harm. Ibn Kathir's abridged English reads the pair the same way: Allah addresses idolaters who worship others besides Him, seeking help and sustenance from them, and rebukes them, telling them they will not attain what they hope for. Help in 67:20 and sustenance in 67:21 are the two hopes the questions take apart.",
+            "bn": "প্রশ্নটা কাদের করা হচ্ছে, তাবারী তা বলে দেন। ৬৭:২০-এর ব্যাখ্যায় তিনি লেখেন, আল্লাহ এখানে কুরাইশের সেই লোকদের সম্বোধন করছেন যারা তাঁর সঙ্গে শরীক করত। তাদের ধোঁকা ছিল এই বিশ্বাস যে তাদের দেবতারা তাদের আল্লাহর নিকটবর্তী করে দেবে, আর তারা উপকার বা ক্ষতি করতে পারে। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি তাফসীরও আয়াত দুটিকে এভাবেই পড়ে। আল্লাহ সেই মূর্তিপূজকদের সম্বোধন করছেন যারা তাঁকে ছেড়ে অন্যের ইবাদত করে আর তাদের কাছে সাহায্য ও রিযক চায়। আল্লাহ তাদের ভর্ৎসনা করেন এবং জানিয়ে দেন, যা তারা আশা করে তা তারা পাবে না। ৬৭:২০-এ সাহায্য, ৬৭:২১-এ রিযক: প্রশ্ন দুটি এই দুই আশাকেই ভেঙে দেয়।"
+          },
+          {
+            "en": "The Muyassar, which explains 67:20 and 67:21 as one passage, slips a single word into its paraphrase of this verse that sets the tone: man hadha ar-raziq al-maz'um, who is this alleged provider who would provide for you if Allah withheld His provision and kept it from you? The provider exists only in the hearers' claim. The question does not ask the listener to go and find one; it asks him to notice that there is none.",
+            "bn": "মুয়াসসার ৬৭:২০ ও ৬৭:২১ একসঙ্গে ব্যাখ্যা করে। এ আয়াতের ব্যাখ্যায় সে একটা মাত্র শব্দ জুড়ে দেয়, আর তাতেই সুরটা ধরা পড়ে: মান হাযার রাযিকুল মাযঊম, কে এই কথিত রিযকদাতা, যে তোমাদের রিযক দেবে যদি আল্লাহ তাঁর রিযক আটকে রাখেন আর তোমাদের কাছ থেকে তা ফিরিয়ে নেন? সেই রিযকদাতার অস্তিত্ব কেবল শ্রোতাদের দাবিতে। প্রশ্নটা তাকে খুঁজে আনতে বলে না। বলে, খেয়াল করলেই বোঝা যায়, তেমন কেউ নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Food, Benefit or Rain",
+          "bn": "খাবার, উপকার, নাকি বৃষ্টি"
+        },
+        "p": [
+          {
+            "en": "What is the rizq that could be withheld? The commentators answer at different widths. At-Tabari makes it the daily table: am man hadha alladhi yut'imukum wa-yasqikum wa-ya'ti bi-aqwatikum, or who is this who would feed you, give you drink and bring you your staple foods, if He held back from you the provision He provides. In his paraphrase the verse is about the meal itself, and about who would set it in front of you.",
+            "bn": "কোন রিযক আটকে যেতে পারে? তাফসীরকারেরা উত্তর দেন ভিন্ন ভিন্ন পরিসরে। তাবারী একে রোজকার খাবারের সঙ্গে বাঁধেন: আম মান হাযাল্লাযী ইউত্বইমুকুম ওয়া ইয়াসকীকুম ওয়া ইয়া'তী বিআকওয়াতিকুম। অর্থাৎ কে সে, যে তোমাদের খাওয়াবে, পান করাবে, তোমাদের নিত্যদিনের খাদ্য এনে দেবে, যদি তিনি তাঁর দেওয়া রিযক তোমাদের কাছ থেকে আটকে রাখেন? তাবারীর ব্যাখ্যায় আয়াতের কথা খাবারটা নিয়েই, আর সে খাবার আপনার সামনে কে রাখবে তা নিয়ে।"
+          },
+          {
+            "en": "Al-Qurtubi widens it: yu'tikum manafi' ad-dunya, who gives you the benefits of this world. He then records a second view with qila, it has been said: the rain, from your gods. On that reading the question is pointed: if Allah held back the rain, would the gods you worship send it? Al-Baghawi takes the rain line without the qila: who would provide you the rain if Allah withheld it from you?",
+            "bn": "কুরতুবী পরিসরটা বড় করেন: ইউ'তীকুম মানাফি'আদ দুনিয়া, যে তোমাদের দুনিয়ার উপকারী জিনিসগুলো দেয়। এরপর তিনি 'কীলা', অর্থাৎ 'বলা হয়েছে' দিয়ে আরেকটি মত উল্লেখ করেন: বৃষ্টি, তোমাদের দেবতাদের পক্ষ থেকে। এ পাঠে প্রশ্নটা আরও ধারালো। আল্লাহ যদি বৃষ্টি থামিয়ে দেন, তোমাদের উপাস্যরা কি তা নামাতে পারবে? বাগাভী 'কীলা' ছাড়াই বৃষ্টির ব্যাখ্যা নেন: আল্লাহ যদি তোমাদের থেকে বৃষ্টি আটকে রাখেন, কে তোমাদের বৃষ্টি দেবে?"
+          },
+          {
+            "en": "As-Sa'di goes widest of all: ar-rizqu kulluhu min Allah, provision, all of it, is from Allah. The rain reading is therefore one named gloss among several, held by al-Baghawi and recorded by al-Qurtubi as a view, and not the verse's only sense. Every gloss keeps the same shape: the thing withheld is something the hearers cannot produce, and the One who withholds it is the only One who gives it.",
+            "bn": "সা'দী সবচেয়ে বড় পরিসর নেন: আর-রিযকু কুল্লুহু মিনাল্লাহ, রিযক পুরোটাই আল্লাহর কাছ থেকে। তাই বৃষ্টির ব্যাখ্যা কয়েকটি ব্যাখ্যার একটি মাত্র। বাগাভী তা গ্রহণ করেন, কুরতুবী একটি মত হিসেবে উল্লেখ করেন। আয়াতের একমাত্র অর্থ এটি নয়। তবে সব ব্যাখ্যার কাঠামো একই। যা আটকে যায়, শ্রোতারা নিজেরা তা তৈরি করতে পারে না। আর যিনি আটকান, তিনিই একমাত্র দাতা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If He Holds It Back",
+          "bn": "তিনি যদি থামিয়ে দেন"
+        },
+        "p": [
+          {
+            "en": "In amsaka rizqah: if He held back His provision. Al-Qurtubi pauses on the clause only to name its subject: amsaka, meaning Allah the Exalted. The others fill it with pictures of loss. Ibn Kathir: man hadha alladhi idha qata'a Allahu rizqahu 'ankum yarzuqukum ba'dah, who is this who, if Allah cut off His provision from you, would provide for you after that? The Muyassar pairs two verbs, amsaka and mana'a: if Allah held back His provision and kept it from you.",
+            "bn": "ইন আমসাকা রিযকাহ: যদি তিনি তাঁর রিযক আটকে দেন। কুরতুবী এখানে থামেন শুধু কর্তা চিনিয়ে দিতে: আমসাকা, অর্থাৎ মহান আল্লাহ। বাকিরা অংশটিকে হারানোর ছবি দিয়ে ভরে তোলেন। ইবন কাসীর লেখেন: মান হাযাল্লাযী ইযা কাত্বা'আল্লাহু রিযকাহু আনকুম ইয়ারযুকুকুম বা'দাহ, আল্লাহ যদি তোমাদের রিযক কেটে দেন, তারপর কে তোমাদের রিযক দেবে? মুয়াসসার দুটি ক্রিয়া পাশাপাশি রাখে, আমসাকা ও মানা'আ: আল্লাহ যদি তাঁর রিযক আটকে রাখেন আর তোমাদের তা থেকে বঞ্চিত করেন।"
+          },
+          {
+            "en": "As-Sa'di turns the condition into a question about sending: fa-law amsaka 'ankum rizqahu fa-man alladhi yursiluhu lakum, if He held His provision back from you, who would send it to you? He then gives the reason no one could: al-khalqu la yaqdiruna 'ala rizqi anfusihim, fa-kayfa bi-ghayrihim, creatures have no power to provide for themselves, so how could they provide for others? Whatever people hand on to each other, they first received.",
+            "bn": "সা'দী শর্তটাকে পাঠানোর প্রশ্নে রূপ দেন: ফালাও আমসাকা আনকুম রিযকাহু ফামানিল্লাযী ইউরসিলুহু লাকুম, তিনি যদি তোমাদের থেকে তাঁর রিযক আটকে রাখেন, তবে কে তা তোমাদের কাছে পাঠাবে? কেউ যে পারবে না, তার কারণও তিনি বলেন: আল-খালকু লা ইয়াকদিরূনা আলা রিযকি আনফুসিহিম, ফাকাইফা বিগাইরিহিম। সৃষ্টিজীব নিজেদের রিযক জোগাতেই অক্ষম, অন্যের রিযক জোগাবে কীভাবে? মানুষ একে অন্যের হাতে যা তুলে দেয়, তা আগে নিজে পেয়েছে।"
+          },
+          {
+            "en": "The surah has already shown this provision from the giving side. 67:15 told the hearers to walk among its slopes and eat of His provision, rizqihi, the same word with the same pronoun. 67:21 imagines that provision held back. The surah closes, in 67:30, on a single sharper case of the same condition, the water of a well sinking out of reach; that verse has its own article, and its image is not retold here.",
+            "bn": "এর আগে সূরা এই রিযককে দেখিয়েছে দানের দিক থেকে। ৬৭:১৫ শ্রোতাদের বলেছিল যমীনের বুকে চলাফেরা করতে আর তাঁর রিযক থেকে খেতে। সেখানেও শব্দটা রিযকিহী, একই শব্দ, একই সর্বনাম। ৬৭:২১ কল্পনা করে সেই রিযক আটকে গেছে। সূরার শেষ আয়াত ৬৭:৩০ একই শর্তের আরও তীক্ষ্ণ একটি দৃষ্টান্তে শেষ হয়: কূপের পানি নেমে যায় নাগালের বাইরে। সে আয়াতের নিজস্ব প্রবন্ধ আছে, তার ছবি এখানে আবার বলা হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Answer They Already Had",
+          "bn": "যে উত্তর তাদের জানাই ছিল"
+        },
+        "p": [
+          {
+            "en": "The question works only because the hearers did not dispute the answer, and Ibn Kathir says so. After paraphrasing the verse he draws the conclusion: la ahada yu'ti wa-yamna'u wa-yakhluqu wa-yarzuqu wa-yansuru illa Allah, no one gives, withholds, creates, provides and helps except Allah, alone, with no partner. Then he adds: wa-hum ya'lamuna dhalik, wa-ma'a hadha ya'buduna ghayrah, they know that, and yet they worship others than Him. On his reading the verse tells them nothing new. It holds their own knowledge up against their worship.",
+            "bn": "প্রশ্নটা কাজ করে কারণ শ্রোতারা উত্তর নিয়ে বিতর্ক করত না, আর ইবন কাসীর ঠিক এ কথাই বলেন। আয়াতের ব্যাখ্যার পর তিনি সিদ্ধান্ত টানেন: লা আহাদা ইউ'তী ওয়া ইয়ামনা'উ ওয়া ইয়াখলুকু ওয়া ইয়ারযুকু ওয়া ইয়ানসুরু ইল্লাল্লাহ। দেওয়া, না দেওয়া, সৃষ্টি করা, রিযক দেওয়া আর সাহায্য করা, এর কোনোটাই আল্লাহ ছাড়া কেউ করে না। তিনি একা, তাঁর কোনো শরীক নেই। তারপর যোগ করেন: ওয়া হুম ইয়া'লামূনা যালিক, ওয়া মা'আ হাযা ইয়া'বুদূনা গাইরাহ। তারা এটা জানে, তবু তাঁকে ছেড়ে অন্যের ইবাদত করে। তাঁর পাঠে আয়াত তাদের নতুন কিছু জানায় না। তাদের নিজেদের জ্ঞানকেই তাদের ইবাদতের সামনে দাঁড় করিয়ে দেয়।"
+          },
+          {
+            "en": "As-Sa'di draws the same line through two names. Ar-Razzaq al-Mun'im, the Provider, the Giver of blessings, from whom alone any blessing reaches His servants, is the one who deserves to be singled out in worship: an yufrada bil-'ibada. The argument runs from provision to worship in a single step. Whoever is the only source of what sustains you is the only one to whom worship is owed. Help in 67:20 and provision in 67:21 were both things the hearers had spread among others.",
+            "bn": "সা'দী একই সিদ্ধান্তে পৌঁছান দুটি নামের ভেতর দিয়ে। আর-রাযযাক আল-মুন'ইম, রিযকদাতা, নিয়ামতদাতা, বান্দার কাছে যত নিয়ামত পৌঁছায় সবই একমাত্র যাঁর কাছ থেকে, ইবাদতে এককভাবে তিনিই প্রাপ্য: আন ইউফরাদা বিল ইবাদাহ। যুক্তিটা রিযক থেকে ইবাদতে যায় এক লাফে। যিনি একাই আপনার বেঁচে থাকার উৎস, ইবাদতের হকদারও কেবল তিনি। ৬৭:২০-এর সাহায্য আর ৬৭:২১-এর রিযক, দুটোকেই শ্রোতারা ভাগ করে দিয়েছিল অন্যদের মধ্যে।"
+          },
+          {
+            "en": "Neither commentator treats the question as a request for information. Both read its answer as already in the hearers' hands, which is why the verse does not stop to give it. None of the tafsir files fetched for this verse attaches a hadith to it; the commentators work from its words alone. Here the verse moves straight on to the word bal, rather, and to what the hearers do with an answer they already have.",
+            "bn": "দুই তাফসীরকারের কেউই প্রশ্নটাকে তথ্য জানতে চাওয়া হিসেবে পড়েন না। দুজনের পাঠেই উত্তরটা শ্রোতাদের হাতেই আছে, তাই আয়াত থেমে উত্তর দেয় না। এ আয়াতের জন্য সংগ্রহ করা কোনো তাফসীরে এর সঙ্গে যুক্ত কোনো হাদীস নেই। তাফসীরকারেরা কাজ করেন আয়াতের শব্দ থেকেই। এখানে আয়াত সোজা চলে যায় 'বাল', অর্থাৎ 'বরং' শব্দে, আর জানা উত্তর নিয়ে শ্রোতারা কী করে সেদিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lajju: Pressing On Regardless",
+          "bn": "লাজ্জূ: থামতে না জানা"
+        },
+        "p": [
+          {
+            "en": "Bal lajju fi 'utuwwin wa-nufur: rather, they have persisted in insolence and aversion. The verb lajju carries the weight. At-Tabari glosses it tamadaw, they went on and on. Al-Qurtubi gives two verbs, tamadaw wa-asarru, they went on and they insisted. Ibn Kathir and as-Sa'di both write istamarru, they continued, and Ibn Kathir names what they continued in: tughyanihim wa-ifkihim wa-dalalihim, their transgression, their lying and their misguidance. The Muyassar uses the same verb: the disbelievers continued in their transgression and their misguidance.",
+            "bn": "বাল লাজ্জূ ফী উতুওয়্যিওঁ ওয়া নুফূর: বরং তারা অহমিকা ও অনীহায় গোঁ ধরে আছে। পুরো ভার বহন করে লাজ্জূ ক্রিয়াটি। তাবারী এর অর্থ করেন তামাদাও, তারা চলতেই থাকল। কুরতুবী দুটি ক্রিয়া দেন, তামাদাও ওয়া আসাররূ: তারা চলতেই থাকল, আর জেদ ধরে রইল। ইবন কাসীর ও সা'দী দুজনেই লেখেন ইসতামাররূ, তারা অব্যাহত রাখল। ইবন কাসীর বলেও দেন কীসে: তুগইয়ানিহিম ওয়া ইফকিহিম ওয়া দালালিহিম, তাদের সীমালঙ্ঘন, মিথ্যাচার আর গোমরাহিতে। মুয়াসসারও একই ক্রিয়া ব্যবহার করে: কাফিররা তাদের সীমালঙ্ঘন আর গোমরাহিতে অটল রইল।"
+          },
+          {
+            "en": "None of these glosses describes a single refusal. Each describes a direction kept up over time. Al-Baghawi folds the verb into its object and glosses lajju fi 'utuww as tamadin fi-d-dalal, going on and on in misguidance. The question was asked, the answer was known, and the hearers kept on. The fault the verse names is persistence, not ignorance.",
+            "bn": "এসব ব্যাখ্যার কোনোটাই একবারের প্রত্যাখ্যানের কথা বলে না। প্রতিটি বলে সময় ধরে টিকে থাকা একটা দিকের কথা। বাগাভী ক্রিয়া আর তার পরের শব্দকে এক করে লাজ্জূ ফী উতুওয়্যের অর্থ করেন তামাদিন ফিদ দালাল, গোমরাহিতে চলতেই থাকা। প্রশ্ন করা হয়েছে, উত্তরও জানা, তবু শ্রোতারা থামেনি। আয়াত যে দোষের নাম নেয় তা অজ্ঞতা নয়, অটল থাকা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "'Utuww and Nufur, Unpacked",
+          "bn": "উতুওয়্য আর নুফূরের ভেতরে"
+        },
+        "p": [
+          {
+            "en": "Two nouns describe what they persisted in. At-Tabari keeps them together: tughyan, nufur 'an al-haqq, wa-stikbar, transgression, aversion from the truth, and arrogance. Al-Qurtubi divides them: 'utuww is tughyan, transgression, and nufur is aversion from the truth. Al-Baghawi glosses nufur as taba'ud min al-haqq, keeping far from the truth. Ibn Kathir reads the pair as mu'anada wa-stikbar wa-nufur 'ala adbarihim 'an al-haqq: stubborn opposition, arrogance, and turning tail away from the truth. His closing clause says what that looks like: they do not listen to it and do not follow it.",
+            "bn": "কীসে তারা অটল রইল, তা বলে দুটি বিশেষ্য। তাবারী দুটিকে একসঙ্গে রাখেন: তুগইয়ান, নুফূর আনিল হাক্ক, ওয়াসতিকবার, অর্থাৎ সীমালঙ্ঘন, সত্য থেকে বিমুখতা আর অহংকার। কুরতুবী আলাদা করেন: উতুওয়্য মানে তুগইয়ান, সীমালঙ্ঘন, আর নুফূর মানে সত্য থেকে বিমুখতা। বাগাভী নুফূরের অর্থ করেন তাবাউদ মিনাল হাক্ক, সত্য থেকে দূরে সরে থাকা। ইবন কাসীর জোড়াটিকে পড়েন মু'আনাদা, ইসতিকবার আর নুফূর আলা আদবারিহিম আনিল হাক্ক হিসেবে: জেদি বিরোধিতা, অহংকার আর সত্যের দিকে পিঠ ফিরিয়ে পালানো। তাঁর শেষ বাক্য বলে দেয় বাস্তবে এর চেহারা কেমন: তারা সত্যের কথা শোনে না, তা মানেও না।"
+          },
+          {
+            "en": "As-Sa'di's two glosses are the most bodily. 'Utuww is qaswa wa-'adam lin lil-haqq, hardness and no softening towards the truth. Nufur is shurud 'an al-haqq, bolting away from the truth. One is a hardness that stays where it is and will not yield; the other is a flight that will not stay to listen. Between them they cover two ways of meeting the truth without receiving it: standing stiff against it, and running from it.",
+            "bn": "সা'দীর দুটি ব্যাখ্যা সবচেয়ে বেশি শরীরী। উতুওয়্য হলো কাসওয়া ওয়া আদামু লীনিন লিল হাক্ক, কঠোরতা আর সত্যের প্রতি নরম না হওয়া। নুফূর হলো শুরূদ আনিল হাক্ক, সত্য থেকে ছুটে পালানো। একটা হলো এমন কাঠিন্য যা জায়গা ছাড়ে না, নতিও স্বীকার করে না। অন্যটা এমন পলায়ন যা শোনার জন্য দাঁড়ায় না। দুটো মিলে সত্যের মুখোমুখি হয়েও তা গ্রহণ না করার দুই পথ: শক্ত হয়ে তার বিরুদ্ধে দাঁড়িয়ে থাকা, অথবা তার কাছ থেকে পালিয়ে যাওয়া।"
+          },
+          {
+            "en": "Two early voices compress the phrase into one word each, and at-Tabari reports both with his chains. From Ibn 'Abbas: fi dalal, in misguidance. From Mujahid: kufur, ungrateful denial; al-Baghawi relays the same word from Mujahid. Read beside the question about provision, the two words fit together: one names where the persistence leads, the other what it amounts to, a refusal to acknowledge the Giver. Ma'arif al-Qur'an puts it plainly: they obstinately persist in insolence and deviation from the Truth.",
+            "bn": "প্রথম যুগের দুজন এ অংশকে একটা করে শব্দে গুটিয়ে আনেন, আর তাবারী দুটিই সনদসহ উল্লেখ করেন। ইবন আব্বাস (রাঃ) থেকে: ফী দালাল, গোমরাহিতে। মুজাহিদ থেকে: কুফূর, অকৃতজ্ঞ অস্বীকার। বাগাভীও মুজাহিদ থেকে একই শব্দ বর্ণনা করেন। রিযকের প্রশ্নের পাশে রাখলে শব্দ দুটি একে অন্যের পরিপূরক। একটি বলে এই অটলতা কোথায় নিয়ে যায়, অন্যটি বলে আসলে তা কী: দাতাকে স্বীকার করতে অস্বীকৃতি। মাআরিফুল কুরআন সোজা ভাষায় বলে: তারা জেদ করে ঔদ্ধত্য আর সত্য থেকে বিচ্যুতিতে লেগে থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Addressed, Then Described",
+          "bn": "সম্বোধন থেকে বর্ণনায়"
+        },
+        "p": [
+          {
+            "en": "The verse changes its grammatical person halfway through. The question speaks to the hearers: yarzuqukum, who would provide for you. The close speaks about them: bal lajju, rather they have persisted. Those who were addressed become those described. Ma'arif al-Qur'an reads the last sentence as expressing the unbelievers' sad state of affairs: they neither consider the signs of Allah nor pay heed to other people's good advice.",
+            "bn": "আয়াতের মাঝপথে পুরুষ বদলে যায়। প্রশ্নটা শ্রোতাদের সরাসরি বলে: ইয়ারযুকুকুম, কে তোমাদের রিযক দেবে। শেষ অংশ বলে তাদের সম্পর্কে: বাল লাজ্জূ, বরং তারা গোঁ ধরে আছে। যাদের সম্বোধন করা হচ্ছিল, তারাই এখন বর্ণনার বিষয়। মাআরিফুল কুরআনের মতে শেষ বাক্যটি কাফিরদের দুরবস্থার ছবি। তারা আল্লাহর নিদর্শন নিয়ে ভাবে না, অন্যের ভালো উপদেশেও কান দেয় না।"
+          },
+          {
+            "en": "The next verse, 67:22, sets a picture beside this report: one who walks fallen on his face against one who walks upright on a straight path. That verse has its own commentary and is not explained here. It is enough to see that the surah moves from the hearers' persistence straight to two ways of walking, and that 67:23 then turns back to the gifts of hearing, sight and hearts, and to how little thanks is given for them.",
+            "bn": "পরের আয়াত ৬৭:২২ এই বিবরণের পাশে একটা ছবি রাখে: যে উপুড় হয়ে মুখের ভরে চলে, আর যে সোজা হয়ে সরল পথে চলে। সে আয়াতের নিজস্ব ব্যাখ্যা আছে, এখানে তা খোলা হচ্ছে না। শুধু এটুকু লক্ষ করার মতো যে সূরা শ্রোতাদের অটলতা থেকে সোজা চলে যায় হাঁটার দুই ধরনে। তারপর ৬৭:২৩ আবার ফিরে আসে শোনা, দেখা আর অন্তঃকরণের দানে, আর সেগুলোর জন্য কত সামান্য শোকর আদায় হয় সেই কথায়।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes what at-Tabari and Ibn Kathir say it describes: the Quraysh who associated partners with Allah, and idolaters who sought help and provision from others than Him, persisting against a truth they knew. It licenses nothing against any living person or community. It does not tell a reader which of his neighbours is in 'utuww and nufur, and no one is entitled to turn its words into a verdict on someone else.",
+            "bn": "কথাটা স্পষ্ট করে বলা দরকার। তাবারী ও ইবন কাসীর যাদের কথা বলেন, আয়াত তাদেরই বর্ণনা দেয়: কুরাইশের সেই লোকেরা যারা আল্লাহর সঙ্গে শরীক করত, আর সেই মূর্তিপূজকেরা যারা তাঁকে ছেড়ে অন্যের কাছে সাহায্য ও রিযক চাইত, আর জানা সত্যের বিরুদ্ধে অটল ছিল। জীবিত কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। প্রতিবেশীদের কে উতুওয়্য আর নুফূরে আছে, তা আয়াত পাঠককে বলে দেয় না। এর শব্দকে অন্য কারও বিরুদ্ধে রায় বানানোর অধিকার কারও নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fed Daily, Asked Daily",
+          "bn": "রোজ খাওয়া, রোজ প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "For a believer, the first half of the verse is a matter of attention. Every meal, every cup of water, every one of the benefits of this world, in al-Qurtubi's phrase, comes from a source the eater cannot command. Being reminded that it could be held back is less a threat than a correction of how one eats: as one who is fed, not as one who feeds himself. The question once put to the Quraysh can still be asked quietly at any table: who brought this, and who could have stopped it?",
+            "bn": "একজন মুমিনের কাছে আয়াতের প্রথম অংশ মনোযোগের ব্যাপার। প্রতিটি খাবার, প্রতি গ্লাস পানি, কুরতুবীর ভাষায় দুনিয়ার প্রতিটি উপকার, আসে এমন উৎস থেকে যার উপর খাওয়ার মানুষটির কোনো হুকুম চলে না। তা আটকে যেতে পারে, এই কথা মনে করিয়ে দেওয়া যতটা হুমকি, তার চেয়ে বেশি খাওয়ার ধরন শুধরে দেওয়া। আপনি খান এমন একজন হিসেবে যাকে খাওয়ানো হচ্ছে, নিজেকে নিজে খাওয়াচ্ছেন এমন কেউ হিসেবে নয়। কুরাইশকে যে প্রশ্ন করা হয়েছিল, আজও যেকোনো দস্তরখানে চুপচাপ তা করা যায়: এটা কে এনে দিল, আর কে চাইলে থামিয়ে দিতে পারতেন?"
+          },
+          {
+            "en": "The second half is the harder mirror. As-Sa'di's two glosses describe responses that no single people owns: a heart that will not soften to the truth, and a mind that bolts before the truth has finished speaking. A reader who knows that Allah alone provides may still meet a reminder with hardness, or turn from good advice before hearing it out. The verse invites the opposite: to let a known truth soften the heart, and to stay and listen while it speaks.",
+            "bn": "দ্বিতীয় অংশ আরও কঠিন আয়না। সা'দীর দুটি ব্যাখ্যা এমন আচরণের কথা বলে যা কোনো এক জাতির একার নয়: এমন হৃদয় যা সত্যের সামনে নরম হয় না, আর এমন মন যা সত্যের কথা শেষ হওয়ার আগেই ছুটে পালায়। যে পাঠক জানেন যে কেবল আল্লাহই রিযক দেন, তিনিও উপদেশের জবাব দিতে পারেন কাঠিন্য দিয়ে, কিংবা ভালো পরামর্শ পুরো না শুনেই মুখ ফেরাতে পারেন। আয়াত ডাকে উল্টো পথে: জানা সত্য যেন হৃদয়কে নরম করে, আর সত্য যখন কথা বলে তখন যেন দাঁড়িয়ে শোনা হয়।"
+          }
+        ]
+      }
+    ]
+  },
   "67:24": {
     "sections": [
       {
