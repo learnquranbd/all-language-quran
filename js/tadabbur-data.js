@@ -57303,6 +57303,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "What Allah sets moving obeys Him swiftly and smoothly; answer His commands the same way, without delay and without harshness, and live so that your soul longs to meet Him.",
     "lessonBn": "আল্লাহ যাদের চালান, তারা দ্রুত ও মসৃণভাবে তাঁর হুকুম মানে। আপনিও দেরি না করে, রূঢ়তা ছাড়া তাঁর হুকুম পালন করুন, আর এমনভাবে বাঁচুন যেন আপনার রূহ তাঁর সাক্ষাতের জন্য ব্যাকুল থাকে।"
+  },
+  "76:27": {
+    "reflectionEn": "These people love the immediate, and leave behind them a heavy Day. The verse does not quote them denying anything. It names what they love, and what they let fall out of view. Some read 'behind them' as at their backs, a Hereafter turned away from; others read it as ahead of them, a Day they are walking towards without looking. Either way the Day does not move. Earlier in this surah the righteous fear a Day; here others leave one. What separates them is less what they know than where they look. So I ask myself what fills my plans and my worry, and whether the Day I say I believe in has any place among them.",
+    "reflectionBn": "এ লোকেরা নগদকে ভালোবাসে, আর এক ভারী দিনকে ফেলে রাখে নিজেদের পেছনে। আয়াতে তাদের মুখের কোনো অস্বীকারের কথা নেই। আছে শুধু তারা কী ভালোবাসে, আর কোন জিনিসটা চোখের আড়ালে যেতে দেয়। কেউ 'ওয়ারাআহুম' বোঝেন পিঠের পেছনে, অর্থাৎ আখিরাতকে পেছনে ফেলে মুখ ফিরিয়ে নেওয়া। কেউ বোঝেন সামনে, অর্থাৎ যে দিনের দিকে তারা হেঁটে চলেছে না তাকিয়েই। দুই অর্থেই দিনটা নিজের জায়গায় অটল। এই সূরারই আগের অংশে নেককারেরা একটা দিনকে ভয় করে, আর এখানে অন্যরা সেই দিনকে ফেলে রাখে। তফাতটা জানায় যতটা, তার চেয়ে বেশি নজরে। তাই নিজেকে জিজ্ঞেস করি, আমার পরিকল্পনা আর দুশ্চিন্তা জুড়ে কী আছে? যে দিনে বিশ্বাসের কথা মুখে বলি, তার কোনো জায়গা কি সেখানে আছে?",
+    "pointsEn": [
+      "If someone read my last seven days, my time, my spending and my phone, what would they say I love?",
+      "What is one thing I keep putting off until later that really belongs to that Day and not to today?",
+      "Do I treat the Hereafter as behind me, settled and no longer thought about, or as ahead of me, a place I am walking into?",
+      "The verses just before this one answer love of the immediate with remembrance morning and evening and prayer at night. Which of these is actually in my day?",
+      "Which pleasure of this world that I enjoy could I turn into work that will count on the heavy Day?"
+    ],
+    "pointsBn": [
+      "কেউ যদি আমার গত সাত দিনের সময়, খরচ আর ফোনের হিসাব দেখে, সে কী বলবে, আমি কী ভালোবাসি?",
+      "এমন কোন কাজটা আমি বারবার 'পরে করব' বলে সরিয়ে রাখি, যা আসলে সেই দিনের জন্য, আজকের জন্য নয়?",
+      "আখিরাত কি আমার কাছে পেছনের জিনিস, যার হিসাব মিটে গেছে আর যা নিয়ে আর ভাবি না? নাকি সামনের জিনিস, যার দিকে আমি হেঁটে চলেছি?",
+      "ঠিক আগের আয়াতগুলো নগদের ভালোবাসার জবাব দেয় সকাল-সন্ধ্যার জিকির আর রাতের নামাজ দিয়ে। এর কোনটা সত্যিই আমার দিনে আছে?",
+      "দুনিয়ার যে নিয়ামত আমি উপভোগ করি, তার কোনটাকে এমন আমলে বদলে নিতে পারি, যা ওই ভারী দিনে কাজে আসবে?"
+    ],
+    "lessonEn": "Love of the quick and easy can quietly push the heavy Day out of view; keep that Day in front of you, and let it shape what you work for today.",
+    "lessonBn": "নগদ আর সহজের ভালোবাসা নিঃশব্দে সেই ভারী দিনকে চোখের আড়ালে ঠেলে দিতে পারে। দিনটাকে চোখের সামনে রাখুন, আর আজকের আমল তার হিসাবেই সাজান।"
   }
 };
 

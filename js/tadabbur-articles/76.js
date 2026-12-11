@@ -1199,6 +1199,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "76:27": {
+    "sections": [
+      {
+        "h": {
+          "en": "Eight Words After the Night",
+          "bn": "রাতের নির্দেশের পরে আট শব্দ"
+        },
+        "p": [
+          {
+            "en": "Inna ha'ula'i yuhibbuna al-'ajilata wa-yadharuna wara'ahum yawman thaqila: indeed, these love the immediate, and leave behind them a heavy Day. It is eight words in Arabic, and it comes straight after a run of commands to the Prophet ﷺ. In 76:23 to 76:26 Allah reminds him that He sent the Qur'an down to him, tells him to be patient for his Lord's decision, not to obey a sinner or an ingrate among them, to remember his Lord's name morning and evening, and to prostrate through a long part of the night.",
+            "bn": "ইন্না হাউলাই ইউহিব্বূনাল আজিলাতা ওয়া ইয়াযারূনা ওয়ারাআহুম ইয়াওমান সাকীলা: নিশ্চয় এরা নগদকে ভালোবাসে, আর নিজেদের পেছনে ফেলে রাখে এক ভারী দিন। আরবিতে আয়াতটি আটটি শব্দের। এর ঠিক আগে নবী ﷺ-কে পরপর কয়েকটি নির্দেশ দেওয়া হয়েছে। ৭৬:২৩ থেকে ৭৬:২৬ আয়াতে আল্লাহ তাঁকে মনে করিয়ে দেন, কুরআন তিনিই নাজিল করেছেন। তারপর বলেন, রবের ফয়সালার জন্য সবর করুন, ওদের কোনো পাপী বা অকৃতজ্ঞের কথা মানবেন না, সকাল-সন্ধ্যায় রবের নাম স্মরণ করুন, আর রাতের দীর্ঘ অংশ তাঁর সামনে সিজদায় কাটান।"
+          },
+          {
+            "en": "Ibn Kathir marks the turn with a single word: then He said, rebuking the disbelievers. Ma'arif al-Qur'an reads the whole stretch as one argument. The opponents, it says, would obstinately reject the message and persecute him; the remembrance and the night worship would serve as a remedy for that persecution; and towards the end of the passage this verse shows the reason for the persistence of the obdurate. On that reading the verse explains, once the instructions are given, why the resistance would not soon stop.",
+            "bn": "ইবন কাসীর মোড়টা চিহ্নিত করেন ছোট্ট একটি শব্দে: 'তারপর তিনি বললেন', কাফিরদের ভর্ৎসনা করে। মাআরিফুল কুরআন পুরো অংশটাকে পড়ে একটি যুক্তির ধারা হিসেবে। তার বক্তব্য, বিরোধীরা জেদ ধরে বার্তা প্রত্যাখ্যান করবে আর তাঁকে কষ্ট দেবে। সেই কষ্টের প্রতিষেধক হবে জিকির আর রাতের ইবাদত। আর অংশটির শেষ দিকে এই আয়াত দেখিয়ে দেয়, একগুঁয়েরা কেন অটল হয়ে থাকে। এভাবে পড়লে নির্দেশগুলো দেওয়ার পর আয়াতটি বুঝিয়ে দেয়, বিরোধিতা কেন সহজে থামবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whom Ha'ula'i Points At",
+          "bn": "হাউলাই কাদের দিকে ইশারা"
+        },
+        "p": [
+          {
+            "en": "Ha'ula'i, these, is a pointing word, and the commentators say whom it points at. Al-Qurtubi calls the words rebuke and reproach and says the people of Makkah are meant. Al-Baghawi says the disbelievers of Makkah; the Muyassar, the idolaters; at-Tabari, those who associate partners with Allah. As-Sa'di defines them by their response: those who belied you, O Messenger, after the signs had been made clear to them, after they had been drawn by hope and warned by fear, and still none of it benefited them at all.",
+            "bn": "হাউলাই মানে 'এরা', আঙুল তুলে দেখানোর শব্দ। কাদের দিকে আঙুল, তাফসীরকারেরা তা বলে দেন। কুরতুবীর মতে কথাগুলো ভর্ৎসনা ও তিরস্কার, আর উদ্দেশ্য মক্কার লোকেরা। বাগাভী বলেন মক্কার কাফিরেরা, মুয়াসসার বলে মুশরিকেরা, তাবারী বলেন আল্লাহর সঙ্গে শরিককারীরা। সা'দী তাদের চেনান তাদের সাড়া দিয়ে। হে রাসূল, এরা সেই লোক, যারা আপনাকে মিথ্যা বলেছে, অথচ নিদর্শনগুলো তাদের সামনে স্পষ্ট করা হয়েছিল। আশার কথা শুনিয়ে টানা হয়েছিল, ভয়ের কথা শুনিয়ে সতর্ক করা হয়েছিল। তবু কিছুই তাদের এতটুকু কাজে আসেনি।"
+          },
+          {
+            "en": "Al-Qurtubi then records two other identifications, each introduced only with 'it was said' and with no source named. One: the verse came down about the Jews, over what they concealed of the description of the Messenger ﷺ and of the soundness of his prophethood, and their love of the immediate was the bribes they took for concealing it. Two: it means the hypocrites, because they hid disbelief inside and sought the world. He does not choose between them, and he closes with a sentence of his own: the verse is general.",
+            "bn": "এরপর কুরতুবী আরও দুটি মত উল্লেখ করেন। দুটিই শুধু 'বলা হয়েছে' বলে আনা, কোনো সূত্রের নাম নেই। এক মতে আয়াত নাজিল হয়েছে ইহুদিদের ব্যাপারে। তারা রাসূল ﷺ-এর পরিচয়ের বিবরণ আর তাঁর নবুয়তের সত্যতা গোপন করেছিল, আর নগদের প্রতি তাদের ভালোবাসা ছিল সেই গোপনের বিনিময়ে ঘুষ নেওয়া। অন্য মতে উদ্দেশ্য মুনাফিকেরা, কারণ তারা ভেতরে কুফর লুকিয়ে রাখত আর দুনিয়া খুঁজত। কুরতুবী এর কোনোটিকে বেছে নেন না। শেষে নিজের একটি বাক্য যোগ করেন: আয়াতটি সবার জন্য প্রযোজ্য।"
+          },
+          {
+            "en": "Ibn Kathir reaches the same width another way. He says the rebuke is aimed at the disbelievers and those who resemble them in love of this world, in turning towards it and pouring themselves into it, and in leaving the abode of the Hereafter behind their backs. So the first people named are the deniers in Makkah, while both al-Qurtubi's closing remark and Ibn Kathir's phrase about those who resemble them carry the description past them, to anyone whose loves take the same shape.",
+            "bn": "ইবন কাসীর একই প্রশস্ততায় পৌঁছান অন্য পথে। তাঁর ভাষায় ভর্ৎসনা কাফিরদের প্রতি, আর তাদের প্রতিও যারা দুনিয়ার ভালোবাসায় তাদের মতো। দুনিয়ার দিকে মুখ ফেরানো, তাতে নিজেকে ঢেলে দেওয়া, আর আখিরাতের ঘরকে পিঠের পেছনে ফেলে রাখা, এই তিন ব্যাপারেই তারা এক রকম। তাহলে প্রথমে যাদের নাম আসে, তারা মক্কার অস্বীকারকারীরা। কিন্তু কুরতুবীর শেষ মন্তব্য আর ইবন কাসীরের 'যারা তাদের মতো' কথাটি বর্ণনাটাকে তাদের ছাড়িয়ে নিয়ে যায়। পৌঁছে দেয় এমন যে কারও কাছে, যার ভালোবাসার গড়ন একই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Description, Not a Warrant",
+          "bn": "সেকালের বিবরণ, আজকের রায় নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: a group, in the main reading the Makkan deniers who opposed the Prophet ﷺ, who loved this world and left the Day out of their reckoning. It licenses nothing against any living person or community. The report about the Jews reaches us in al-Qurtubi only as one of several things that were said, with no chain and no source, and it is not an established occasion of revelation. It gives no ground for saying anything about Jews today, or about anyone else.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি ঠিক ততটুকুই বর্ণনা করে, যতটুকু তার শব্দে আছে। একটি দল, প্রধান ব্যাখ্যায় মক্কার সেই অস্বীকারকারীরা, যারা নবী ﷺ-এর বিরোধিতা করেছিল, দুনিয়াকে ভালোবেসেছিল আর সেই দিনকে হিসাব থেকে বাদ দিয়েছিল। আজকের কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। ইহুদিদের ব্যাপারে বর্ণনাটি কুরতুবীর কাছে আছে কয়েকটি 'বলা হয়েছে' কথার একটি হিসেবে মাত্র। এর কোনো সনদ নেই, সূত্র নেই, আর এটি প্রতিষ্ঠিত শানে নুযূলও নয়। আজকের ইহুদিদের বা অন্য কারও সম্পর্কে কিছু বলার ভিত্তি এতে নেই।"
+          },
+          {
+            "en": "What the wide readings do open is self-examination. When al-Qurtubi says the verse is general and Ibn Kathir adds those who resemble them, the first person that reaches is the believer holding the mushaf. Love of the immediate is not a trait owned by a single people; it is a pull everyone feels. The verse names it in others first, where it is easier to see, and then leaves the reader with the harder question of how far it has reached into their own day.",
+            "bn": "প্রশস্ত ব্যাখ্যাগুলো বরং খুলে দেয় নিজের হিসাব নেওয়ার দরজা। কুরতুবী যখন বলেন আয়াতটি সবার জন্য, আর ইবন কাসীর যোগ করেন 'যারা তাদের মতো', তখন কথাটা প্রথমে এসে লাগে মুসহাফ হাতে বসে থাকা মুমিনের গায়েই। নগদের ভালোবাসা কোনো এক জাতির একার বৈশিষ্ট্য নয়। এ টান সবাই অনুভব করে। আয়াত আগে অন্যদের মধ্যে তা দেখায়, যেখানে চোখে পড়া সহজ। তারপর পাঠকের হাতে তুলে দেয় কঠিন প্রশ্নটা: এই টান তার নিজের দিনের কতখানি দখল করে নিয়েছে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Loving What Arrives Quickly",
+          "bn": "যা দ্রুত আসে, তার প্রেমে"
+        },
+        "p": [
+          {
+            "en": "Al-'ajila, the immediate, is an adjective standing in for a noun left unsaid. Al-Baghawi supplies it: ad-dar al-'ajila, the hastening abode, which is this world. Al-Qurtubi and at-Tabari likewise gloss the word simply as ad-dunya. It shares its root with haste, and the description fits what it names: this world arrives at once, pays now, and asks for no waiting. The verse does not say these people own it or use it. It says they love it, and love decides where attention goes.",
+            "bn": "আল-আজিলা শব্দটি একটি বিশেষণ, যার বিশেষ্যটা উহ্য। বাগাভী সেটা পূরণ করে দেন: আদ-দারুল আজিলা, তড়িঘড়ি হাতে আসা ঘর, অর্থাৎ এই দুনিয়া। কুরতুবী আর তাবারীও শব্দটির অর্থ করেন সোজা দুনিয়া। তাড়াহুড়া অর্থের ধাতু থেকেই এর জন্ম, আর নামটা যার, তার সঙ্গে মিলেও যায়। দুনিয়া আসে সঙ্গে সঙ্গে, দাম মেটায় এখনই, অপেক্ষা করতে বলে না। আয়াত বলে না যে এরা দুনিয়ার মালিক বা দুনিয়া ভোগ করে। বলে, এরা দুনিয়াকে ভালোবাসে। আর মনোযোগ কোন দিকে যাবে, তা ঠিক করে দেয় ভালোবাসাই।"
+          },
+          {
+            "en": "Each commentator adds a shade to that love. At-Tabari says they love to remain in it and its adornment delights them. The Muyassar says they love it and are kept busy by it. Ibn Kathir speaks of turning towards it and pouring themselves into it, a word used for something running down in one direction. As-Sa'di uses two verbs: they keep preferring the immediate, and they settle down in it at ease. Put together, the glosses trace a path from liking, to being occupied, to preferring, to resting content.",
+            "bn": "প্রত্যেক তাফসীরকার এই ভালোবাসায় একটু করে রং যোগ করেন। তাবারী বলেন, তারা দুনিয়ায় থেকে যেতে ভালোবাসে, আর এর সাজসজ্জা তাদের মুগ্ধ করে। মুয়াসসার বলে, তারা দুনিয়াকে ভালোবাসে আর তাতেই ব্যস্ত থাকে। ইবন কাসীর বলেন দুনিয়ার দিকে মুখ ফেরানো আর তাতে নিজেকে ঢেলে দেওয়ার কথা। শব্দটা এমন কিছুর জন্য, যা গড়িয়ে এক দিকেই নামে। সা'দী দুটি ক্রিয়া ব্যবহার করেন: তারা নগদকে প্রাধান্য দিয়েই চলে, আর তাতে নিশ্চিন্তে থিতু হয়। সব মিলিয়ে একটা ধাপ দেখা যায়। প্রথমে ভালো লাগা, তারপর ব্যস্ততা, তারপর প্রাধান্য, শেষে তাতেই তৃপ্ত হয়ে থাকা।"
+          },
+          {
+            "en": "As-Sa'di ends his comment with a sentence that sums up the whole state: as if they had been created only for this world and for staying in it. The same pair of verbs, love and leave, appears in 75:20 and 75:21, spoken there to the listeners directly: you love the immediate and leave the Hereafter. In 76:27 the words are spoken to the Prophet ﷺ, and the people are described from outside, as these. The charge is the same; only the direction of speech has changed.",
+            "bn": "সা'দী তাঁর ব্যাখ্যা শেষ করেন এমন এক বাক্যে, যাতে পুরো অবস্থাটা ধরা পড়ে: যেন তাদের সৃষ্টিই করা হয়েছে শুধু দুনিয়ার জন্য, এখানে থেকে যাওয়ার জন্য। ভালোবাসা আর ফেলে রাখা, এই একই ক্রিয়াজোড়া আছে ৭৫:২০ ও ৭৫:২১ আয়াতে। সেখানে শ্রোতাদের সরাসরি বলা হয়েছে: তোমরা নগদকে ভালোবাস আর আখিরাতকে ছেড়ে দাও। ৭৬:২৭ আয়াতে কথা বলা হচ্ছে নবী ﷺ-কে, আর লোকগুলোর বর্ণনা আসছে বাইরে থেকে, 'এরা' বলে। অভিযোগ একই, বদলেছে শুধু কথার দিক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wara'ahum, Ahead or Behind",
+          "bn": "ওয়ারাআহুম: সামনে, না পেছনে"
+        },
+        "p": [
+          {
+            "en": "Wa-yadharuna, and they leave; al-Qurtubi glosses it as yada'una, they leave off. The harder word is wara'ahum. Its plain sense is behind them, but the commentators divide on what it means here. Al-Qurtubi's first explanation is bayna aydihim, before them: they leave a heavy Day that lies ahead, meaning they abandon belief in the Day of Resurrection. Al-Baghawi says the same, ahead of them, and spells out the leaving: they neither believe in it nor work for it. As-Sa'di too glosses wara'ahum as amamahum, in front of them.",
+            "bn": "ওয়া ইয়াযারূনা, আর তারা ফেলে রাখে। কুরতুবী এর অর্থ করেন ইয়াদাঊনা, তারা ছেড়ে দেয়। কঠিন শব্দটা হলো ওয়ারাআহুম। সাধারণ অর্থে এর মানে তাদের পেছনে। কিন্তু এখানে এর অর্থ নিয়ে তাফসীরকারেরা দুই ভাগ। কুরতুবীর প্রথম ব্যাখ্যা বাইনা আইদীহিম, তাদের সামনে। অর্থাৎ সামনে অপেক্ষমাণ এক ভারী দিনকে তারা ফেলে রাখে, কিয়ামতের দিনের প্রতি ঈমান ছেড়ে দেয়। বাগাভীও বলেন সামনে, আর ফেলে রাখাটা খুলে বলেন: তারা সে দিনে ঈমানও আনে না, তার জন্য আমলও করে না। সা'দীও ওয়ারাআহুমের অর্থ করেন আমামাহুম, তাদের সামনে।"
+          },
+          {
+            "en": "The other reading keeps behind in its usual sense. Al-Qurtubi gives it second, under 'it was said': behind them, that is, they leave the Hereafter behind their backs and do not work for it. Ibn Kathir reads it this way, leaving the abode of the Hereafter behind their backs. The Muyassar puts the work for the Hereafter behind their backs, along with what would save them on a Day of great hardships. At-Tabari reads it the same way: they leave behind their backs the work for the Hereafter, and what would rescue them from Allah's punishment on that Day.",
+            "bn": "অন্য ব্যাখ্যায় পেছন মানে পেছনই। কুরতুবী এটি আনেন দ্বিতীয় স্থানে, 'বলা হয়েছে' দিয়ে: তাদের পেছনে, অর্থাৎ তারা আখিরাতকে পিঠের পেছনে ফেলে রাখে আর তার জন্য আমল করে না। ইবন কাসীরও এভাবেই পড়েন: আখিরাতের ঘরকে পিঠের পেছনে ফেলে রাখা। মুয়াসসারের ভাষায় তারা পিঠের পেছনে ফেলে রাখে আখিরাতের আমল, আর সেই জিনিস, যা প্রচণ্ড কষ্টের এক দিনে তাদের বাঁচাত। তাবারীও একই কথা বলেন। তারা পিঠের পেছনে ফেলে রাখে আখিরাতের আমল, আর সেই দিন আল্লাহর আজাব থেকে যা তাদের মুক্তি দিত, তাও।"
+          },
+          {
+            "en": "At-Tabari is the one who weighs the two. He reports that some took the words to mean they leave a heavy Day before them, and says this is not a rejected view, though what he has given is closer to the meaning of the word. The others simply state their gloss. Both readings name the same failure seen from two sides. On one, the Day is ahead and they walk towards it without preparing; on the other, they have turned their backs on it, and it is still there.",
+            "bn": "দুই মতকে পাশাপাশি রেখে ওজন করেন তাবারী। তিনি জানান, কেউ কেউ এর অর্থ করেছেন, তারা সামনে থাকা এক ভারী দিনকে ফেলে রাখে। তাঁর মতে এটি বাতিল কথা নয়, তবে তিনি যা বলেছেন, শব্দের অর্থের সঙ্গে সেটাই বেশি মেলে। বাকিরা শুধু নিজের ব্যাখ্যাটা বলে যান। দুই ব্যাখ্যাই একই ব্যর্থতাকে দুই দিক থেকে দেখায়। এক অর্থে দিনটা সামনে, আর তারা প্রস্তুতি ছাড়াই সেদিকে হেঁটে চলেছে। অন্য অর্থে তারা দিনটার দিকে পিঠ ফিরিয়েছে, অথচ দিনটা ঠিক সেখানেই আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why the Day Weighs",
+          "bn": "দিনটা কেন এত ভারী"
+        },
+        "p": [
+          {
+            "en": "Yawman thaqila, a heavy Day. Every commentator consulted here identifies it as the Day of Resurrection, and at-Tabari relays from Sufyan that it is the Hereafter. Al-Qurtubi glosses heavy as hard and severe, and supports it with 7:187, where the Hour is said to lie heavy, thaqulat, in the heavens and the earth. He then gives two reasons for the name. It is called heavy for its hardships and terrors; and, in a view he introduces with 'it was said', for the judging that takes place in it between His servants.",
+            "bn": "ইয়াওমান সাকীলা, এক ভারী দিন। এখানে যাদের তাফসীর দেখা হয়েছে, সবাই একে কিয়ামতের দিন বলেছেন। তাবারী সুফিয়ান থেকে বর্ণনা করেন, এটা আখিরাত। কুরতুবী 'ভারী' শব্দের অর্থ করেন কঠিন ও প্রচণ্ড। সমর্থনে আনেন ৭:১৮৭ আয়াত, যেখানে বলা হয়েছে কিয়ামত আসমান ও জমিনে ভারী হয়ে আছে, সাকুলাত। তারপর তিনি এই নামের দুটি কারণ বলেন। এক, এর কষ্ট আর বিভীষিকার জন্য একে ভারী বলা হয়েছে। দুই, 'বলা হয়েছে' দিয়ে আনা এক মতে, সেদিন আল্লাহ তাঁর বান্দাদের মধ্যে যে ফয়সালা করবেন, তার জন্য।"
+          },
+          {
+            "en": "Others stress its weight in their own ways. Al-Baghawi says simply severe. The Muyassar calls it a Day of great hardships. As-Sa'di points to its length, a Day whose measure he gives as fifty thousand years of your counting, the figure of 70:4, and to how it will feel to those who denied it, citing 54:8, where the disbelievers say, this is a hard day. Set beside al-'ajila, the contrast sits on the surface of the verse: what they love is light and quick, and what they leave is heavy and long.",
+            "bn": "অন্যরা দিনটার ভার বোঝান নিজের মতো করে। বাগাভী শুধু বলেন, প্রচণ্ড। মুয়াসসার বলে, ভীষণ কষ্টের এক দিন। সা'দী দেখান তার দৈর্ঘ্য। তাঁর ভাষায় সে দিনের পরিমাণ তোমাদের গণনার পঞ্চাশ হাজার বছর, যে সংখ্যাটা আছে ৭০:৪ আয়াতে। আর দেখান, অস্বীকারকারীদের কাছে দিনটা কেমন লাগবে। এর জন্য আনেন ৫৪:৮ আয়াত, যেখানে কাফিরেরা বলে, এ এক কঠিন দিন। আল-আজিলার পাশে রাখলে বৈপরীত্যটা আয়াতের গায়েই চোখে পড়ে। তারা যা ভালোবাসে, তা হালকা আর ক্ষণিকের। আর যা ফেলে রাখে, তা ভারী আর দীর্ঘ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Day, Feared or Left",
+          "bn": "এক দিন: কারও ভয়, কারও অবহেলা"
+        },
+        "p": [
+          {
+            "en": "Within this surah the word yawman, a Day, has come before. In 76:7 the righteous fulfil their vows and fear a Day whose evil spreads far, and in 76:10 they say: we fear from our Lord a Day, grim and distressful. Here, near the surah's end, the same word returns with the opposite verb: these leave a heavy Day. The Day has not changed; the stance towards it has. In 76:11 those who feared it are guarded from its evil, a verse treated in its own place.",
+            "bn": "এই সূরায় ইয়াওমান, এক দিন, শব্দটা আগেও এসেছে। ৭৬:৭ আয়াতে নেককারেরা মানত পূরণ করে আর এমন এক দিনকে ভয় করে, যার অনিষ্ট চারদিকে ছড়িয়ে পড়বে। ৭৬:১০ আয়াতে তারা বলে, আমরা আমাদের রবের কাছ থেকে এক ভ্রূকুটিময়, ভয়ংকর দিনের ভয় করি। আর এখানে, সূরার শেষ দিকে, একই শব্দ ফিরে এসেছে উল্টো ক্রিয়ার সঙ্গে: এরা এক ভারী দিনকে ফেলে রাখে। দিনটা বদলায়নি, বদলেছে তার প্রতি মানুষের অবস্থান। ৭৬:১১ আয়াতে যারা ভয় করেছিল, তাদের সেই দিনের অনিষ্ট থেকে রক্ষা করা হয়। সে আয়াতের আলোচনা তার নিজের জায়গায়।"
+          },
+          {
+            "en": "The next verse turns to the deniers' own bodies: We created them and made their frames strong, and when We will We can replace them with others like them. Ma'arif al-Qur'an joins the two verses. These people, it says, are intoxicated with the fleeting pleasures of this world and have neglected the Hereafter, whereas had they pondered their own being they would have recognised their Creator. And 76:31 closes the surah with mercy for whom He wills and a painful punishment prepared for the wrongdoers.",
+            "bn": "পরের আয়াত তাকায় অস্বীকারকারীদের নিজের শরীরের দিকে: আমিই তাদের সৃষ্টি করেছি, তাদের গঠন মজবুত করেছি, আর যখন চাইব, তাদের জায়গায় তাদের মতো অন্যদের নিয়ে আসব। মাআরিফুল কুরআন দুটি আয়াতকে জুড়ে দেয়। তার ভাষায়, এরা দুনিয়ার ক্ষণস্থায়ী আনন্দে মাতাল হয়ে আখিরাতকে অবহেলা করেছে। অথচ নিজের অস্তিত্ব নিয়ে একটু ভাবলেই তারা নিজেদের স্রষ্টাকে চিনতে পারত। আর ৭৬:৩১ আয়াতে সূরা শেষ হয় এভাবে: তিনি যাকে চান নিজের রহমতে দাখিল করেন, আর জালিমদের জন্য তৈরি করে রেখেছেন যন্ত্রণাদায়ক আজাব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bringing the Day Forward",
+          "bn": "দিনটাকে চোখের সামনে আনা"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it, and none gives an established occasion of revelation; the account about the Jews appears only as one thing that was said. What the surah does give is its own answer, placed just before the verse. The Prophet ﷺ is told to be patient, to refuse the sinner and the ingrate, to remember his Lord's name at both ends of the day, and to prostrate through the night. Ma'arif al-Qur'an calls that preoccupation a remedy for the deniers' persecution.",
+            "bn": "এ আয়াতের জন্য যত তাফসীর দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদিস জোড়েনি, কোনো প্রতিষ্ঠিত শানে নুযূলও দেয়নি। ইহুদিদের ব্যাপারে বর্ণনাটি এসেছে শুধু 'বলা হয়েছে' কথাগুলোর একটি হিসেবে। সূরা নিজেই অবশ্য একটা জবাব দেয়, আয়াতের ঠিক আগে। নবী ﷺ-কে বলা হয় সবর করতে, পাপী আর অকৃতজ্ঞের কথা না মানতে, দিনের দুই প্রান্তে রবের নাম স্মরণ করতে, আর রাতভর সিজদা করতে। মাআরিফুল কুরআন এই ব্যস্ততাকে বলে অস্বীকারকারীদের দেওয়া কষ্টের প্রতিষেধক।"
+          },
+          {
+            "en": "For a reader the verse becomes a test of where things sit. What is in front of me, the things I look at, plan for and worry over? And what is behind me, settled, postponed, left for later? Both readings of wara'ahum ask that question from two sides. The fault named here is not having a share of the world but letting the world crowd out the Day. The practical step is to bring the Day forward: some work each day done for nothing that comes quickly, done only because that Day is heavy.",
+            "bn": "পাঠকের জন্য আয়াতটি হয়ে ওঠে এক পরীক্ষা: কোন জিনিস কোথায় রাখা আছে। আমার সামনে কী, যার দিকে তাকাই, যার পরিকল্পনা করি, যা নিয়ে দুশ্চিন্তা করি? আর পেছনে কী, যার হিসাব মিটে গেছে বলে ধরে নিয়েছি, যা পিছিয়ে রেখেছি, 'পরে দেখা যাবে' বলে? ওয়ারাআহুমের দুই ব্যাখ্যাই এই প্রশ্ন করে দুই দিক থেকে। এখানে দোষ দুনিয়ার ভাগ পাওয়া নয়, দোষ দুনিয়াকে দিয়ে সেই দিনকে ঠেলে সরিয়ে দেওয়া। কাজের কথা হলো দিনটাকে সামনে নিয়ে আসা। প্রতিদিন এমন কিছু আমল, যার বিনিময় নগদে আসে না। করা হয় শুধু এই জন্য যে সেই দিনটা ভারী।"
+          }
+        ]
+      }
+    ]
+  },
   "76:29": {
     "sections": [
       {
