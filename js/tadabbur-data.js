@@ -56583,6 +56583,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Turning away happens in this life, a little at a time; turn back toward obedience and the truth now, while other calls can still reach you.",
     "lessonBn": "মুখ ফিরিয়ে নেওয়া ঘটে এই জীবনেই, একটু একটু করে। অন্য ডাক যখন এখনো আপনার কাছে পৌঁছাতে পারে, এখনই আনুগত্য আর সত্যের দিকে ফিরে আসুন।"
+  },
+  "70:38": {
+    "reflectionEn": "Men hurried towards the Prophet ﷺ and sat in scattered groups at his right and his left, yet would not believe what he brought. Then comes one sharp question: does every one of them hope to be admitted into a garden of bliss? Note the word admitted. Nobody strolls into that garden by right; entry is given. Just before this, the surah listed the people who will be honoured in gardens: those who keep up their prayer, give a known share of their wealth, fear their Lord's punishment, guard their chastity, keep their trusts and stand by their testimony. The question reaches past those first listeners. What am I hoping for, and what have I sent ahead to stand behind that hope?",
+    "reflectionBn": "লোকজন ছুটে আসত নবী ﷺ-এর দিকে, তাঁর ডানে-বাঁয়ে দলে দলে বসত, অথচ তিনি যা এনেছেন তাতে ঈমান আনত না। এরপর একটি ধারালো প্রশ্ন: তাদের প্রত্যেকেই কি আশা করে যে তাকে নিয়ামতে ভরা জান্নাতে প্রবেশ করানো হবে? 'প্রবেশ করানো হবে' কথাটা খেয়াল করুন। ওই বাগানে কেউ নিজের জোরে হেঁটে ঢোকে না, ঢোকার অনুমতি দেওয়া হয়। ঠিক আগেই সূরাটি গুনিয়ে দিয়েছে কারা জান্নাতে সম্মানিত হবে: যারা নামাযে অবিচল ও যত্নবান, সম্পদে নির্দিষ্ট হক রাখে, রবের শাস্তিকে ভয় করে, লজ্জাস্থান হেফাজত করে, আমানত রক্ষা করে আর সাক্ষ্যে সোজা থাকে। প্রশ্নটা শুধু সেই প্রথম শ্রোতাদের জন্য থেমে থাকে না। আমি কীসের আশা করছি, আর সেই আশার পেছনে দাঁড়ানোর মতো কী আগে পাঠিয়েছি?",
+    "pointsEn": [
+      "What do I quietly expect from Allah on the Last Day, and which of my deeds could I honestly point to as the ground of that expectation?",
+      "The surah gives a list of qualities before it speaks of gardens. Which one on that list is weakest in my life right now?",
+      "Have I ever assumed that being born among believers, or sitting near good people, would carry me through without effort of my own?",
+      "When I hear of the garden, does it move me to act today, or only to feel safe?",
+      "Whom do I look down on as further from Paradise than I am, and what gives me that confidence?"
+    ],
+    "pointsBn": [
+      "শেষ দিনে আল্লাহর কাছে আমি মনে মনে কী আশা করে বসে আছি? সেই আশার ভিত্তি হিসেবে আমার কোন আমলটা সত্যি দেখাতে পারি?",
+      "জান্নাতের কথা বলার আগে সূরাটি কতগুলো গুণের তালিকা দিয়েছে। সেই তালিকার কোনটা এই মুহূর্তে আমার জীবনে সবচেয়ে দুর্বল?",
+      "মুসলিম ঘরে জন্মেছি বা ভালো মানুষের পাশে বসি, শুধু এই ভরসায় নিজের চেষ্টা ছাড়াই পার পেয়ে যাব, এমন ধারণা কি কখনো করেছি?",
+      "জান্নাতের কথা শুনলে তা কি আজই আমাকে আমলে নামায়, নাকি শুধু নিশ্চিন্ত করে দেয়?",
+      "কাকে আমি জান্নাত থেকে নিজের চেয়ে দূরে ভাবি, আর সেই আত্মবিশ্বাস আমি পেলাম কোথা থেকে?"
+    ],
+    "lessonEn": "The garden is entered by Allah's admitting, not by assuming. Let your hope for it be joined to prayer, giving and faith kept today.",
+    "lessonBn": "জান্নাতে ঢোকা যায় আল্লাহ প্রবেশ করালে, নিজের ধরে নেওয়ায় নয়। আপনার আশার সঙ্গে আজকের নামায, দান আর ঈমানকে জুড়ে দিন।"
   }
 };
 

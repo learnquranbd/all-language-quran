@@ -2223,6 +2223,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "70:38": {
+    "sections": [
+      {
+        "h": {
+          "en": "Eight Words After the Rush",
+          "bn": "ছুটে আসার পর আট শব্দ"
+        },
+        "p": [
+          {
+            "en": "A-yatma'u kullu mri'in minhum an yudkhala jannata na'im: does every man among them hope to be admitted into a garden of bliss? The verse is eight Arabic words and a single question, opened by the interrogative a-. It does not stand alone. 70:36 has already asked what is the matter with the disbelievers hurrying towards the Prophet ﷺ, and 70:37 has placed them on his right and his left in scattered groups. This verse names what they expect for themselves, and 70:39 answers it.",
+            "bn": "আ-ইয়াতমাউ কুল্লুমরিইম মিনহুম আন ইউদখালা জান্নাতা নাঈম: তাদের প্রত্যেকেই কি আশা করে যে তাকে নিয়ামতে ভরা জান্নাতে প্রবেশ করানো হবে? আরবিতে আটটি শব্দ, আর পুরোটা একটিমাত্র প্রশ্ন। শুরুতেই প্রশ্নবোধক 'আ'। আয়াতটি একা দাঁড়িয়ে নেই। ৭০:৩৬ আগেই জিজ্ঞেস করেছে, নবী ﷺ-এর দিকে ছুটে আসা কাফিরদের হলোটা কী। ৭০:৩৭ তাদের বসিয়েছে তাঁর ডানে আর বাঁয়ে, ছড়ানো ছিটানো দলে। এ আয়াত বলে দেয় তারা নিজেদের জন্য কী আশা করে বসে আছে, আর ৭০:৩৯ তার জবাব দেয়।"
+          },
+          {
+            "en": "The order of the surah sharpens the question. From 70:22 a list has run: those who pray and keep at their prayer, who set aside a known right in their wealth, who affirm the Day of Recompense, who fear their Lord's punishment, guard their chastity, keep their trusts and promises, stand by their testimony and guard their prayer. 70:35 closes it: those will be in gardens, honoured. Only one verse later comes a garden again, and this time as something hoped for by people who have shown none of that list.",
+            "bn": "সূরার সাজানোটাই প্রশ্নটাকে ধারালো করে। ৭০:২২ থেকে একটা তালিকা চলছিল: যারা নামায পড়ে ও তাতে অবিচল থাকে, যাদের সম্পদে নির্দিষ্ট হক আছে, যারা প্রতিদান দিবসকে সত্য বলে মানে, রবের শাস্তিকে ভয় করে, লজ্জাস্থান হেফাজত করে, আমানত আর ওয়াদা রক্ষা করে, সাক্ষ্যে অটল থাকে আর নামাযের হেফাজত করে। ৭০:৩৫ তালিকাটা শেষ করে এই কথায়: তারাই জান্নাতে সম্মানিত। মাঝখানে একটিমাত্র আয়াত, তারপর আবার জান্নাতের কথা। এবার তা এমন লোকদের আশা, যাদের মধ্যে ওই তালিকার কিছুই দেখা যায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Each Man Counted Alone",
+          "bn": "প্রত্যেককে আলাদা করে ধরা"
+        },
+        "p": [
+          {
+            "en": "The subject is not they but kullu mri'in minhum, every man among them, taken one at a time. At-Tabari fixes who is meant by joining this verse to the one before: does every man of those who disbelieved, hastening before you, hope that Allah will admit him into a garden of bliss? Al-Muyassar, which treats 70:36 to 70:39 as one passage, says the same with a plainer word: does every one of these disbelievers hope that Allah will admit him into the garden of lasting bliss?",
+            "bn": "আয়াতের কর্তা 'তারা' নয়, বরং কুল্লুমরিইম মিনহুম, তাদের প্রত্যেক ব্যক্তি, একজন একজন করে। তাবারী আগের আয়াতের সঙ্গে জুড়ে দিয়ে স্পষ্ট করেন কাদের কথা হচ্ছে। তাঁর ভাষায়: তোমার সামনে ছুটে আসা ওই কাফিরদের প্রত্যেকেই কি আশা করে যে আল্লাহ তাকে নিয়ামতের জান্নাতে প্রবেশ করাবেন? মুয়াসসার ৭০:৩৬ থেকে ৭০:৩৯ একসঙ্গে ব্যাখ্যা করে। সেখানেও একই কথা, আরও সহজ শব্দে: এই কাফিরদের প্রত্যেকে কি আশা করে, আল্লাহ তাকে চিরস্থায়ী নিয়ামতের জান্নাতে দাখিল করবেন?"
+          },
+          {
+            "en": "Al-Baghawi brings Ibn 'Abbas (RA) on the meaning, and his paraphrase makes the speaker plain: does every man of them hope to enter My garden as the Muslims enter it, and to enjoy its bliss, when he has denied My Prophet? In that wording the garden is Allah's own, and the comparison is with the Muslims sitting in the same gathering. The hope is not wrong because it reaches for Paradise. It is wrong because it expects the Muslims' reward while rejecting the one who brought them their faith.",
+            "bn": "অর্থ বোঝাতে বাগাভী ইবন আব্বাস (রাঃ)-এর ব্যাখ্যা আনেন, আর তাতে বক্তা কে তা পরিষ্কার হয়ে যায়: মুসলিমরা যেভাবে আমার জান্নাতে ঢুকবে, তাদের প্রত্যেকেও কি সেভাবে ঢুকে সেখানকার নিয়ামত ভোগ করার আশা রাখে, অথচ সে আমার নবীকে মিথ্যা বলেছে? এই ভাষ্যে জান্নাত আল্লাহর নিজের, আর তুলনাটা একই মজলিসে বসা মুসলিমদের সঙ্গে। জান্নাত চাওয়াটা দোষ নয়। দোষ হলো, যে নবী মুসলিমদের ঈমান এনে দিয়েছেন তাঁকে প্রত্যাখ্যান করেও মুসলিমদের প্রতিদান পাওয়ার আশা করা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Orchards Where One Lives at Ease",
+          "bn": "যে বাগানে আরামে থাকা"
+        },
+        "p": [
+          {
+            "en": "Jannata na'im is indefinite in the verse: a garden of bliss. At-Tabari glosses it as basatin na'im yun'amu fiha, orchards of bliss in which a person lives at ease. Al-Muyassar adds one word, ad-da'im, the bliss that lasts. Ibn Kathir, in the Arabic, makes the phrase plural and definite as he paraphrases, jannat an-na'im, the Gardens of Bliss, and the English abridgement renders it the Gardens of Delight. None of them pauses on the word itself; each takes it as the plain name of Paradise.",
+            "bn": "আয়াতে জান্নাতা নাঈম অনির্দিষ্ট: নিয়ামতের এক বাগান। তাবারী ব্যাখ্যা করেন বাসাতীনু নাঈম ইউনআমু ফীহা, অর্থাৎ নিয়ামতের বাগিচা, যেখানে মানুষ সুখে-স্বাচ্ছন্দ্যে থাকে। মুয়াসসার একটি শব্দ যোগ করে, আদ-দাইম: যে নিয়ামত ফুরায় না। ইবন কাসীর আরবি তাফসীরে কথাটা ঘুরিয়ে বলার সময় বহুবচন ও নির্দিষ্ট রূপ ব্যবহার করেন, জান্নাতুন নাঈম। তাঁর সংক্ষিপ্ত ইংরেজি সংস্করণে তা হয়েছে Gardens of Delight। কেউই শব্দটা নিয়ে আলাদা আলোচনায় যান না। সবাই একে জান্নাতেরই সোজা নাম হিসেবে নেন।"
+          },
+          {
+            "en": "Set beside 70:35 the wording is worth a second look. There the people of the list are fi jannatin mukramun, in gardens, honoured: the garden is stated as their place, and honour is added to it. Here the garden is only the object of a hope, held by men who have not earned the list's description. The commentators do not draw this comparison themselves. It is simply what a reader meets on moving from that verse to this, and the question of 70:38 lands with more force because of it.",
+            "bn": "৭০:৩৫-এর পাশে রাখলে শব্দগুলো আরেকবার দেখার মতো। সেখানে তালিকার মানুষেরা ফী জান্নাতিম মুকরামূন, জান্নাতে সম্মানিত। জান্নাত তাদের ঠিকানা হিসেবে বলা হয়েছে, সঙ্গে সম্মানও। আর এখানে জান্নাত কেবল এক আশার বিষয়, এমন লোকদের আশা যারা ওই তালিকার বর্ণনায় পড়ে না। তাফসীরকারেরা নিজেরা এই তুলনা টানেন না। এক আয়াত থেকে পরের আয়াতে যেতে পাঠকের চোখে এটা এমনিতেই পড়ে, আর তাতে ৭০:৩৮-এর প্রশ্ন আরও জোরে এসে লাগে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Admitted Rather Than Walking In",
+          "bn": "নিজে ঢোকা নয়, ঢোকানো"
+        },
+        "p": [
+          {
+            "en": "The verb carries a point of recitation. At-Tabari reports that the readers disagreed over an yudkhala. The generality of the readers of the cities recited it yudkhala, with damma on the ya', in the form whose doer is not named: that he be admitted. Al-Qurtubi says the same of the rest of the readers, in his words the verb in the passive. This is the received reading, the one in the mushaf before the reader, and it is the wording the translations above follow.",
+            "bn": "ক্রিয়াপদটিতে কিরাআতের একটা বিষয় আছে। তাবারী জানান, আন ইউদখালা পড়া নিয়ে কারীদের মধ্যে মতভেদ হয়েছিল। বিভিন্ন শহরের কারীদের বেশির ভাগ পড়েছেন ইউদখালা, ইয়া-তে পেশ দিয়ে, এমন রূপে যেখানে কাজটা কে করছে তার নাম নেই: তাকে প্রবেশ করানো হবে। কুরতুবীও বাকি কারীদের সম্পর্কে একই কথা বলেন, তাঁর ভাষায় কর্মবাচ্যের ক্রিয়া। এটাই প্রচলিত কিরাআত, পাঠকের সামনের মুসহাফে এটাই লেখা, আর ওপরের অনুবাদও এই শব্দ ধরেই করা।"
+          },
+          {
+            "en": "Another reading is reported, an yadkhula, with fatha on the ya': that he enter, the doer named. At-Tabari says it was mentioned of al-Hasan and Talha ibn Musarrif that they recited it so. Al-Qurtubi names al-Hasan, Talha ibn Musarrif and al-A'raj, and adds that al-Mufaddal related it from 'Asim. At-Tabari then states his judgement plainly: the correct reading is that of the readers of the cities, the damma, because the authoritative readers agree on it. The active form is recorded here as a report, not as a second recitation of equal standing.",
+            "bn": "আরেকটি কিরাআতের বর্ণনাও আছে: আন ইয়াদখুলা, ইয়া-তে যবর দিয়ে, অর্থাৎ সে নিজে প্রবেশ করবে, কর্তার উল্লেখসহ। তাবারী বলেন, হাসান আর তালহা ইবন মুসাররিফ সম্পর্কে উল্লেখ আছে যে তাঁরা এভাবে পড়তেন। কুরতুবী নাম নেন হাসান, তালহা ইবন মুসাররিফ ও আ'রাজের, আর যোগ করেন যে মুফাদ্দাল তা আসিম থেকে বর্ণনা করেছেন। এরপর তাবারী তাঁর রায় খোলাখুলি জানান: সঠিক কিরাআত শহরগুলোর কারীদেরটাই, অর্থাৎ পেশ দিয়ে, কারণ নির্ভরযোগ্য কারীরা এতে একমত। তাই কর্তৃবাচ্য রূপটি এখানে কেবল একটি বর্ণনা হিসেবে আসে, সমান মর্যাদার দ্বিতীয় তিলাওয়াত হিসেবে নয়।"
+          },
+          {
+            "en": "The passive leaves a quiet lesson in the grammar. At-Tabari and al-Muyassar both spell out the unnamed doer when they paraphrase: that Allah admits him. In the report al-Qurtubi gives, set out below, the men of the gathering talk as though entry were theirs to claim. The verb they are questioned with says it is something done to a person by Allah, not a door anyone pushes open by right. As-Sa'di's question, which comes below, asks on what such a hope could rest; the form of the verb has already hinted that it cannot rest on the hoper himself.",
+            "bn": "কর্মবাচ্য রূপের ভেতরেই একটা নিঃশব্দ শিক্ষা আছে। তাবারী আর মুয়াসসার দুজনেই ব্যাখ্যা করার সময় অনুল্লেখিত কর্তাকে খুলে বলেন: আল্লাহ তাকে প্রবেশ করাবেন। কুরতুবী যে বর্ণনা আনেন, যা সামনে আসছে, তাতে মজলিসের লোকেরা এমনভাবে কথা বলে যেন জান্নাতে ঢোকা তাদের দাবি করার জিনিস। অথচ যে ক্রিয়াপদ দিয়ে তাদের প্রশ্ন করা হচ্ছে, তা বলছে প্রবেশটা আল্লাহ কাউকে দান করেন। কেউ নিজের অধিকারে ধাক্কা দিয়ে এ দরজা খোলে না। সা'দীর প্রশ্ন সামনে আসছে: এমন আশা দাঁড়াবে কীসের ওপর? ক্রিয়ার রূপটাই আগে ইঙ্গিত দিয়ে রেখেছে যে আশাকারী নিজে সেই ভিত্তি হতে পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Boasts Heard at the Gathering",
+          "bn": "মজলিসে শোনা বড়াই"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi is the only commentator fetched here who gives a setting, and he introduces it with qala al-mufassirun, the exegetes said. The idolaters used to gather around the Prophet ﷺ and listen to his speech, then call him a liar and tell lies about him. They mocked his Companions and said: if these enter Paradise, we will certainly enter it before them, and if they are given anything of it, we will be given more. Then, he says, this verse came down. He adds, under qila, it is said, that the mockers were five arhut, five small bands.",
+            "bn": "এখানে যেসব তাফসীর দেখা হয়েছে, তার মধ্যে কেবল কুরতুবী একটা প্রেক্ষাপট দেন। শুরু করেন কালাল মুফাসসিরূন দিয়ে, অর্থাৎ তাফসীরকারেরা বলেছেন। মুশরিকরা নবী ﷺ-এর চারপাশে জড়ো হয়ে তাঁর কথা শুনত, তারপর তাঁকে মিথ্যাবাদী বলত আর তাঁর নামে মিথ্যা রটাত। তারা তাঁর সাহাবীদের নিয়ে ঠাট্টা করত আর বলত: এরা যদি জান্নাতে ঢোকে, তাহলে আমরা তো এদের আগেই ঢুকব, আর এদের যদি সেখান থেকে কিছু দেওয়া হয়, আমাদের দেওয়া হবে আরও বেশি। কুরতুবী বলেন, তখন এই আয়াত নাযিল হয়। তিনি কীলা, অর্থাৎ 'বলা হয়' শব্দে আরও যোগ করেন, ঠাট্টাকারীরা ছিল পাঁচটি ছোট দল, খামসাতু আরহুত।"
+          },
+          {
+            "en": "Al-Qurtubi gives no chain for this account and names no Companion behind it, so it is best held as the exegetes' explanation of the setting, not as an established occasion of revelation, and nothing in this article is built on its details. What it shows fits the verse closely all the same: a hope that was really a boast, voiced in the hearing of the believers to belittle them. Ibn 'Abbas's paraphrase in al-Baghawi, quoted above, points the same way without the story.",
+            "bn": "কুরতুবী এই বিবরণের কোনো সনদ দেন না, পেছনে কোনো সাহাবীর নামও বলেন না। তাই একে প্রতিষ্ঠিত শানে নুযূল না ধরে তাফসীরকারদের দেওয়া প্রেক্ষাপটের ব্যাখ্যা হিসেবে রাখাই ঠিক। এ লেখার কোনো কথাই এর খুঁটিনাটির ওপর দাঁড় করানো হয়নি। তবু যা দেখায় তা আয়াতের সঙ্গে খুব মেলে: আশার আড়ালে আসলে বড়াই, আর তা বলা হতো মুমিনদের কানের কাছে, তাদের ছোট করার জন্য। ওপরে বাগাভী থেকে আনা ইবন আব্বাস (রাঃ)-এর ব্যাখ্যাও কাহিনি ছাড়াই একই দিকে ইঙ্গিত করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Hope Resting on Nothing",
+          "bn": "ভিত্তিহীন এক আশা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di's whole comment on the verse is one question put back to them: bi-ayyi sababin atma'ahum, by what cause did they come to hope, when they had sent ahead nothing but disbelief and denial of the Lord of the worlds? He does not say that hoping for Paradise is blameworthy. He asks what the hope stands on. A hope needs a ground, something sent ahead, and these men had sent ahead only the very thing that closes the garden. His wording turns the verse's question into a matter of cause and consequence.",
+            "bn": "এ আয়াতে সা'দীর পুরো মন্তব্য একটিমাত্র পাল্টা প্রশ্ন: বিআইয়ি সাবাবিন আতমাআহুম, কোন কারণে তারা এ আশা করতে পারল, অথচ কুফর আর রব্বুল আলামীনকে অস্বীকার করা ছাড়া তারা আর কিছুই আগে পাঠায়নি? জান্নাতের আশা করা দোষের, এমন কথা তিনি বলেন না। তিনি জানতে চান আশাটা দাঁড়িয়ে আছে কীসের ওপর। আশার একটা ভিত্তি লাগে, আগে পাঠানো কিছু। আর এরা আগে পাঠিয়েছে ঠিক সেই জিনিস, যা জান্নাতের দরজা বন্ধ করে দেয়। তাঁর কথায় আয়াতের প্রশ্নটা হয়ে দাঁড়ায় কারণ আর ফলাফলের প্রশ্ন।"
+          },
+          {
+            "en": "Ibn Kathir reads the question against the conduct described just before it. In the Arabic he says: do these men hope, wal-halu hadhihi, while this is their state, fleeing from the Messenger ﷺ and shying away from the truth, to enter the Gardens of Bliss? The English abridgement keeps the same line: is this their wish, yet they flee from the Messenger in aversion to the truth? He then carries on into the first word of 70:39 and completes the thought in four words of his own: kalla, bal ma'wahum al-jahim. No, rather their abode is the Blaze.",
+            "bn": "ইবন কাসীর প্রশ্নটা পড়েন ঠিক আগে বর্ণিত আচরণের আলোয়। আরবিতে তিনি বলেন: এরা কি আশা করে, ওয়াল-হালু হাযিহি, অর্থাৎ তাদের অবস্থা যখন এই যে তারা রাসূল ﷺ থেকে পালাচ্ছে আর সত্য থেকে মুখ ফিরিয়ে নিচ্ছে, তখনও কি তারা নিয়ামতের জান্নাতে ঢোকার আশা রাখে? সংক্ষিপ্ত ইংরেজি সংস্করণেও একই কথা: এটাই কি তাদের কামনা, অথচ সত্যের প্রতি বিতৃষ্ণায় তারা রাসূল থেকে পালায়? তারপর তিনি ৭০:৩৯-এর প্রথম শব্দে গিয়ে নিজের চারটি শব্দে কথাটা শেষ করেন: কাল্লা, বাল মা'ওয়াহুমুল জাহীম। কখনো না, বরং তাদের ঠিকানা জাহীম।"
+          },
+          {
+            "en": "Al-Muyassar answers in the same spirit and leaves no room: the matter is not as they hope, for they will never enter it. It then reaches into 70:39 to say why such a claim to honour is empty, since they were created, like everyone else, from a lowly fluid, and did not believe. That verse, with its kalla and its reminder of what they know, has its own place and is only pointed to here. So is 70:41, where the passage speaks of replacing them with better than them.",
+            "bn": "মুয়াসসারও একই সুরে জবাব দেয়, কোনো ফাঁক রাখে না: ব্যাপারটা তাদের আশার মতো নয়, তারা কখনোই সেখানে ঢুকবে না। তারপর ৭০:৩৯-এ গিয়ে বলে, এমন সম্মানের দাবি কেন ফাঁপা। অন্য সবার মতো তাদেরও তুচ্ছ পানি থেকে সৃষ্টি করা হয়েছে, আর তারা ঈমান আনেনি। কাল্লা আর 'যা তারা জানে' সেই কথা নিয়ে ওই আয়াতের নিজস্ব জায়গা আছে, এখানে শুধু তার দিকে ইশারা করা হলো। ৭০:৪১-এর বেলায়ও তাই, যেখানে তাদের বদলে তাদের চেয়ে উত্তম মানুষ আনার কথা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bounded by Those Described",
+          "bn": "বর্ণিত লোকদের সীমানায়"
+        },
+        "p": [
+          {
+            "en": "The verse describes particular men: the idolaters of Makkah who gathered around the Prophet ﷺ, rejected him and, by al-Qurtubi's account, mocked his Companions. When al-Muyassar says they will never enter the garden, it speaks of those described, in the state the verses describe. The verse licenses nothing against any living person or community. It gives no one the right to name a neighbour, a rival or another group as shut out of Paradise. That judgement belongs to Allah alone, who admits whom He admits.",
+            "bn": "আয়াতটি নির্দিষ্ট কিছু মানুষের বর্ণনা দেয়: মক্কার সেই মুশরিকরা, যারা নবী ﷺ-এর চারপাশে জড়ো হতো, তাঁকে প্রত্যাখ্যান করত, আর কুরতুবীর বর্ণনা অনুযায়ী তাঁর সাহাবীদের নিয়ে ঠাট্টা করত। মুয়াসসার যখন বলে তারা কখনো জান্নাতে ঢুকবে না, তখন সে কথা ওই বর্ণিত লোকদের নিয়েই, আয়াতগুলো যে অবস্থায় তাদের দেখায় সেই অবস্থায়। আয়াতটি কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছুরই অনুমতি দেয় না। প্রতিবেশী, প্রতিদ্বন্দ্বী বা অন্য কোনো দলকে জান্নাত থেকে বাদ পড়া বলে ঘোষণা করার অধিকার এ আয়াত কাউকে দেয় না। সে ফয়সালা শুধু আল্লাহর, যাকে চান তিনিই প্রবেশ করান।"
+          },
+          {
+            "en": "On narrations the record is short. None of the commentaries fetched for this verse attaches a hadith to it. The report of Jabir ibn Samura (RA) that Ibn Kathir brings in this passage belongs to the word 'izin in 70:37, not to this verse. Al-Qurtubi's setting, as noted, comes without a chain. Ma'arif al-Qur'an's comment filed for this group of verses speaks only of testimony in 70:33, so it has nothing to add on the hope this verse questions.",
+            "bn": "বর্ণনার দিক থেকে কথা অল্প। এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করে না। এই অংশে ইবন কাসীর জাবির ইবন সামুরা (রাঃ)-এর যে বর্ণনা আনেন, তা ৭০:৩৭-এর ইযীন শব্দের সঙ্গে সম্পর্কিত, এ আয়াতের সঙ্গে নয়। কুরতুবীর প্রেক্ষাপট, আগেই বলা হয়েছে, সনদ ছাড়া আসে। এই আয়াতগুচ্ছের জন্য মাআরিফুল কুরআনের যে মন্তব্য রাখা আছে, তা শুধু ৭০:৩৩-এর সাক্ষ্য নিয়ে কথা বলে। এ আয়াতের প্রশ্নবিদ্ধ আশা নিয়ে তাতে কিছু নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hope That Travels With Deeds",
+          "bn": "আমলের সঙ্গী যে আশা"
+        },
+        "p": [
+          {
+            "en": "A reader who believes can still hear this question. It is not aimed at hope for Paradise, which the Qur'an invites; it is aimed at hope with nothing behind it. As-Sa'di's words give the test: what has been sent ahead? The surah has just answered that in detail, from 70:22 to 70:34. Prayer kept and guarded, a known right set aside for whoever asks and whoever is deprived, belief in the Day of Recompense, fear of the Lord's punishment, chastity, trusts, promises and honest testimony.",
+            "bn": "যে মানুষ ঈমান এনেছে, সেও এই প্রশ্নটা নিজের কানে শুনতে পারে। প্রশ্নের নিশানা জান্নাতের আশা নয়, কুরআন তো সেদিকেই ডাকে। নিশানা হলো এমন আশা, যার পেছনে কিছুই নেই। সা'দীর কথাতেই যাচাইয়ের মাপকাঠি: আগে কী পাঠানো হয়েছে? সূরাটি তার জবাব একটু আগেই বিস্তারিত দিয়েছে, ৭০:২২ থেকে ৭০:৩৪ পর্যন্ত। নামায, যা নিয়মিত ও যত্নের সঙ্গে আদায় হয়। সম্পদে নির্দিষ্ট হক, যে চায় আর যে বঞ্চিত তাদের জন্য। প্রতিদান দিবসে বিশ্বাস, রবের শাস্তির ভয়, লজ্জাস্থানের হেফাজত, আমানত, ওয়াদা আর সৎ সাক্ষ্য।"
+          },
+          {
+            "en": "None of that list buys the garden; the verb of 70:38 has already said that entry is Allah's admitting. But it is the shape a sound hope takes in a life. The men of the gathering sat close to the Prophet ﷺ and still hoped wrongly, which shows that nearness to the truth is not the same as holding it. The question of the verse is worth putting to oneself quietly and often: what am I hoping for, and what have I sent ahead that agrees with it?",
+            "bn": "ওই তালিকার কোনোটি দিয়েই জান্নাত কেনা যায় না। ৭০:৩৮-এর ক্রিয়াপদ আগেই জানিয়ে দিয়েছে, প্রবেশ ঘটে আল্লাহ প্রবেশ করালে। তবে সঠিক আশা একটা জীবনে কেমন চেহারা নেয়, তালিকাটা তা-ই দেখায়। মজলিসের ওই লোকেরা নবী ﷺ-এর একেবারে কাছে বসেও ভুল আশায় ডুবে ছিল। এতে বোঝা যায়, সত্যের কাছে থাকা আর সত্যকে আঁকড়ে ধরা এক জিনিস নয়। আয়াতের প্রশ্নটা তাই চুপচাপ, বারবার নিজেকে করার মতো: আমি কীসের আশা করছি, আর আগে এমন কী পাঠিয়েছি যা সেই আশার সঙ্গে মেলে?"
+          }
+        ]
+      }
+    ]
+  },
   "70:40": {
     "sections": [
       {
