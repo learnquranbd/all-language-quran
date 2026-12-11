@@ -166,5 +166,153 @@ Object.assign(TADABBUR_ARTICLES, {
         ]
       }
     ]
+  },
+  "108:3": {
+    "sections": [
+      {
+        "h": {
+          "en": "Four Words Turned Back",
+          "bn": "চার শব্দের পাল্টা জবাব"
+        },
+        "p": [
+          {
+            "en": "Inna shani'aka huwa al-abtar: indeed, the one who hates you is the one cut off. The verse closes Surat al-Kawthar in four words, and its subject is not the Prophet ﷺ but his opponent. Ma'arif al-Qur'an derives shani' from sha'n and renders it as one who hates, a traducer, an insulter. At-Tabari glosses it as the one who hates you and your enemy, and in one report he gives, Ibn 'Abbas says simply: your enemy. Al-Baghawi joins the two: your enemy and the one who hates you.",
+            "bn": "ইন্না শানিআকা হুওয়াল আবতার: নিশ্চয়ই তোমার প্রতি বিদ্বেষ পোষণকারীই কাটা পড়া। চারটি শব্দে সূরা কাওসার শেষ হয়, আর এ আয়াতের বিষয় নবী ﷺ নন, তাঁর বিরোধী। মাআরিফুল কুরআন শানি শব্দকে শান থেকে এনেছে, অর্থ করেছে: যে ঘৃণা করে, নিন্দা রটায়, অপমান করে। তাবারীর ব্যাখ্যায় শানি মানে যে তোমাকে ঘৃণা করে, তোমার শত্রু। তাঁর আনা একটি বর্ণনায় ইবন আব্বাস (রাঃ) শুধু বলেন: তোমার শত্রু। বাগাভী দুটিকে এক করেন: তোমার শত্রু আর তোমার প্রতি বিদ্বেষী।"
+          },
+          {
+            "en": "As-Sa'di widens the word into three acts: hating you, blaming you and belittling you. Ibn Kathir and the Muyassar widen it in another direction. For both, the hater is whoever hates you and also what you brought. Ibn Kathir lists the guidance, the truth, the shining proof and the clear light, and the Muyassar names the guidance and the light. On their reading the verse is not about a private grudge between two men. It is about enmity towards the message itself.",
+            "bn": "সা'দী শব্দটিকে তিনটি কাজে ছড়িয়ে দেন: যে তোমাকে ঘৃণা করে, যে তোমার নিন্দা করে, আর যে তোমাকে ছোট করে দেখায়। ইবন কাসীর ও মুয়াসসার শব্দটিকে বাড়ান আরেক দিকে। দুজনের কাছেই বিদ্বেষী সে, যে তোমাকে ঘৃণা করে, সঙ্গে তুমি যা এনেছ তাকেও। ইবন কাসীর গুনে বলেন: হিদায়াত, সত্য, ঝলমলে প্রমাণ আর স্পষ্ট আলো। মুয়াসসার বলে হিদায়াত আর আলোর কথা। তাঁদের পাঠে তাই এটি দুজন মানুষের ব্যক্তিগত রেষারেষির কথা নয়। কথাটা খোদ বার্তার প্রতি শত্রুতার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Docked, Severed, Left Unfinished",
+          "bn": "লেজকাটা, ছিন্ন, অসমাপ্ত"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi gathers the language from al-Jawhari. Among men, the abtar is a man with no son; among beasts, any beast without a tail. Every matter whose trace of good is cut off is abtar. Batr is cutting, and batartu al-shay' means I cut the thing before it was complete; al-batir is the sword that cuts. Al-Qurtubi adds that the Arabs called a man abtar when he had sons and daughters and the sons died, leaving only the daughters. The word, in that use, was aimed at lineage.",
+            "bn": "কুরতুবী ভাষার দিকটা জড়ো করেন জাওহারী থেকে। মানুষের বেলায় আবতার সে, যার ছেলে নেই। পশুর বেলায় যার লেজ নেই। যে কাজের কল্যাণের রেশ কেটে গেছে, তাও আবতার। বাতর মানে কাটা। বাতারতুশ শাই মানে, জিনিসটা পূর্ণ হওয়ার আগেই আমি কেটে ফেলেছি। আল-বাতির হলো ধারালো তলোয়ার। কুরতুবী আরও জানান, আরবরা এমন লোককে আবতার বলত, যার ছেলে-মেয়ে দুই-ই ছিল, পরে ছেলেরা মারা গেছে আর শুধু মেয়েরা রয়ে গেছে। এই ব্যবহারে শব্দটির নিশানা ছিল বংশধারা।"
+          },
+          {
+            "en": "The word reached further than lineage, and al-Qurtubi's examples show how. A sermon Ziyad gave was called al-batra', the docked sermon, because he did not glorify Allah in it or ask blessings on the Prophet ﷺ. Ibn as-Sikkit named two things 'the two abtars', the donkey and the slave, for how little good comes from them. A man who cuts his ties of kinship is called ubatir. 'Ikrima, as Ibn Kathir reports, glosses al-abtar with a single word: al-fard, the man left on his own.",
+            "bn": "তবে শব্দটি বংশধারার চেয়ে দূরে গিয়েছে, কুরতুবীর উদাহরণগুলো তা দেখায়। যিয়াদের এক খুতবার নাম হয়েছিল আল-বাতরা, লেজকাটা খুতবা। কারণ তাতে তিনি আল্লাহর মহিমা বর্ণনা করেননি, নবী ﷺ-এর উপর দরুদও পড়েননি। ইবনুস সিক্কীত দুটি জিনিসকে বলেছেন দুই আবতার: গাধা আর গোলাম। কারণ, তাঁর ভাষায়, দুটির কাছ থেকেই কল্যাণ আসে কম। যে লোক আত্মীয়তার বাঁধন কাটে, তাকে বলা হয় উবাতির। আর ইবন কাসীর জানান, ইকরিমা আল-আবতারের অর্থ করেছেন এক শব্দে: আল-ফারদ, একা পড়ে থাকা লোক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Least, Lowest, Remembered by None",
+          "bn": "তুচ্ছ, হীন, বিস্মৃত"
+        },
+        "p": [
+          {
+            "en": "The commentators then say what the word means in this verse. At-Tabari: the least, the most abased, whose last remnant is cut off, who has no posterity. Al-Baghawi gives the first three without the clause on posterity, and Ibn Kathir has the least, the most abased, whose remembrance is cut off. Qatada, in at-Tabari, calls the abtar paltry, slight and abased. Al-Qurtubi has: he whose remembrance is cut off from the good of this world and the next.",
+            "bn": "এরপর তাফসীরকারেরা বলেন, এই আয়াতে শব্দটির মানে কী। তাবারী: সবচেয়ে তুচ্ছ, সবচেয়ে লাঞ্ছিত, যার শেষ চিহ্নটুকুও কাটা পড়েছে, যার কোনো উত্তরসূরি নেই। বাগাভী প্রথম তিনটিই বলেন, উত্তরসূরির কথাটা বাদ দিয়ে। ইবন কাসীর বলেন: সবচেয়ে তুচ্ছ, সবচেয়ে লাঞ্ছিত, যার স্মরণ মুছে গেছে। তাবারীর বর্ণনায় কাতাদা আবতারকে বলেন নগণ্য, ক্ষুদ্র, হীন। কুরতুবীর ভাষায় আবতার সে, যার নাম দুনিয়া ও আখিরাতের কল্যাণ থেকে কাটা পড়েছে।"
+          },
+          {
+            "en": "The Muyassar and as-Sa'di move the weight from family to good. The Muyassar: he whose trace is cut off, severed from every good. As-Sa'di: cut off from every good, cut off in deed, cut off in remembrance. Ibn Kathir names the shift outright. Those who said it, he writes, imagined in their ignorance that when his sons died his remembrance would be cut off. Far from it: Allah kept his remembrance before every witness and made his law binding on the servants until the Day of Gathering.",
+            "bn": "মুয়াসসার আর সা'দী ভারটা পরিবার থেকে সরিয়ে আনেন কল্যাণের দিকে। মুয়াসসার: যার চিহ্ন মুছে গেছে, যে সব কল্যাণ থেকে বিচ্ছিন্ন। সা'দী: সব কল্যাণ থেকে কাটা, আমলেও কাটা, স্মরণেও কাটা। ইবন কাসীর এই মোড় ঘোরানোটা সরাসরি বলে দেন। তিনি লেখেন, যারা কথাটা বলেছিল, তারা অজ্ঞতায় ভেবেছিল, তাঁর ছেলেরা মারা গেলে তাঁর স্মরণও মুছে যাবে। কখনোই নয়। আল্লাহ তাঁর স্মরণ সবার চোখের সামনে টিকিয়ে রেখেছেন। আর তাঁর শরীয়ত বান্দাদের উপর বাধ্যতামূলক করেছেন হাশরের দিন পর্যন্ত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Hater by His Own Word",
+          "bn": "নিজের মুখেই বিদ্বেষী"
+        },
+        "p": [
+          {
+            "en": "Who did the verse first mean? At-Tabari says the people of interpretation differed, and lists them. His first group name al-'As ibn Wa'il as-Sahmi: Ibn 'Abbas in one chain, Sa'id ibn Jubayr in two, Mujahid, and Qatada. Al-Qurtubi names al-'As at once, and Ma'arif al-Qur'an says most narratives identify him. Ibn Kathir and al-Baghawi add, from Muhammad ibn Ishaq on the authority of Yazid ibn Ruman, that whenever the Messenger ﷺ was mentioned, al-'As would say: leave him, he is a man cut off with no descendant; when he dies, his remembrance ends.",
+            "bn": "আয়াতটি প্রথমে কাকে উদ্দেশ করেছিল? তাবারী বলেন, তাফসীরকারেরা এতে মতভেদ করেছেন, তারপর মতগুলো সাজান। প্রথম দলের বর্ণনায় নাম আসে আস ইবন ওয়াইল সাহমীর: একটি সনদে ইবন আব্বাস (রাঃ), দুটি সনদে সাঈদ ইবন জুবাইর, মুজাহিদ ও কাতাদা। কুরতুবী শুরুতেই আসের নাম বলেন। মাআরিফুল কুরআন বলে, বেশির ভাগ বর্ণনা তাকেই চিহ্নিত করে। ইবন কাসীর ও বাগাভী আরও আনেন মুহাম্মাদ ইবন ইসহাক থেকে, তিনি ইয়াযীদ ইবন রূমান থেকে। রাসূল ﷺ-এর কথা উঠলেই আস বলত: ওকে ছেড়ে দাও, সে তো শিকড়কাটা মানুষ, তার কোনো উত্তরসূরি নেই। মরলেই তার নাম মুছে যাবে।"
+          },
+          {
+            "en": "Mujahid and Qatada keep a detail that gives the verse its edge. In Qatada's report al-'As said: I am a hater of Muhammad, and he is abtar, he has no posterity; and Allah said, indeed your hater is the abtar. Mujahid's report carries the same boast, I am a hater of Muhammad. The word shani' in the verse is the word al-'As used of himself. The man who called himself a hater, and called the Prophet ﷺ cut off, receives both words back in a single sentence.",
+            "bn": "মুজাহিদ আর কাতাদা এমন এক খুঁটিনাটি ধরে রেখেছেন, যাতে আয়াতের ধার বোঝা যায়। কাতাদার বর্ণনায় আস বলেছিল: আমি মুহাম্মাদের বিদ্বেষী, আর সে আবতার, তার কোনো উত্তরসূরি নেই। তখন আল্লাহ বললেন: নিশ্চয়ই তোমার বিদ্বেষীই আবতার। মুজাহিদের বর্ণনাতেও একই দম্ভ: আমি মুহাম্মাদের বিদ্বেষী। অর্থাৎ আয়াতের শানি শব্দটি আস নিজের সম্পর্কেই ব্যবহার করেছিল। যে নিজেকে বিদ্বেষী বলেছিল আর নবী ﷺ-কে বলেছিল শিকড়কাটা, দুটো শব্দই এক বাক্যে তার দিকে ফিরে এল।"
+          },
+          {
+            "en": "Al-Baghawi tells the scene. The Prophet ﷺ was leaving the mosque as al-'As was entering; they met at the gate of Banu Sahm and talked, while leading men of Quraysh sat in the mosque. When al-'As came in, they asked whom he had been talking to, and he said: that abtar. Al-Qurtubi gives a shorter version of the same exchange. Both note that a son of the Prophet ﷺ by Khadija had died before this, and al-Qurtubi names him: 'Abd Allah.",
+            "bn": "বাগাভী দৃশ্যটা বর্ণনা করেন। নবী ﷺ মসজিদ থেকে বের হচ্ছিলেন, আস তখন ঢুকছিল। বনু সাহমের দরজার কাছে দুজনের দেখা হলো, কথা হলো। কুরাইশের কয়েকজন নেতা তখন মসজিদে বসা। আস ভেতরে এলে তারা জানতে চাইল, কার সঙ্গে কথা বলছিলে? সে বলল: ওই আবতারের সঙ্গে। কুরতুবী একই কথোপকথন আরও সংক্ষেপে দেন। দুজনেই উল্লেখ করেন, এর আগে খাদিজা (রাঃ)-এর গর্ভে জন্ম নেওয়া নবী ﷺ-এর এক পুত্র মারা গিয়েছিলেন। কুরতুবী তাঁর নামও বলেন: আবদুল্লাহ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Other Names, Other Sons",
+          "bn": "অন্য নাম, অন্য পুত্র"
+        },
+        "p": [
+          {
+            "en": "Other reports name other men. Shamir ibn 'Atiyya, in at-Tabari, says 'Uqba ibn Abi Mu'ayt used to say that no son would survive the Prophet ﷺ and that he was abtar, and that Allah revealed these verses about him; Ibn Kathir and al-Qurtubi record the same name from Shamir. Ibn Kathir reports from 'Ata' that the verse concerned Abu Lahab: when a son of the Messenger ﷺ died, Abu Lahab went to the idolaters and said, Muhammad has been cut off tonight.",
+            "bn": "অন্য বর্ণনায় আসে অন্য নাম। তাবারীর বর্ণনায় শামির ইবন আতিয়্যা বলেন, উকবা ইবন আবী মুআইত বলত, নবী ﷺ-এর কোনো ছেলে বেঁচে থাকবে না, তিনি আবতার। তখন আল্লাহ তার সম্পর্কে এ আয়াতগুলো নাজিল করেন। ইবন কাসীর ও কুরতুবীও শামির থেকে একই নাম আনেন। ইবন কাসীর আতা থেকে বর্ণনা করেন, আয়াতটি আবু লাহাবকে নিয়ে। রাসূল ﷺ-এর এক পুত্র মারা গেলে আবু লাহাব মুশরিকদের কাছে গিয়ে বলেছিল: আজ রাতে মুহাম্মাদের শিকড় কাটা পড়ল।"
+          },
+          {
+            "en": "Al-Qurtubi gives a report from 'Ikrima from Ibn 'Abbas: in the Jahiliyya, when a man's son died, people said that he had been cut off. When Ibrahim, the Prophet's ﷺ son, died, Abu Jahl went out to his companions and said: Muhammad has been cut off. On this report, al-Qurtubi says, the verse means Abu Jahl. Ibn Kathir also relates from Ibn 'Abbas, briefly and without the story, that it came down about Abu Jahl.",
+            "bn": "কুরতুবী ইকরিমার সূত্রে ইবন আব্বাস (রাঃ) থেকে এক বর্ণনা আনেন। জাহিলিয়াতের যুগে কারও ছেলে মারা গেলে লোকে বলত, অমুকের শিকড় কাটা পড়েছে। নবী ﷺ-এর পুত্র ইবরাহীম মারা গেলে আবু জাহল তার সঙ্গীদের কাছে গিয়ে বলল: মুহাম্মাদের শিকড় কাটা পড়েছে। কুরতুবী বলেন, এ বর্ণনা অনুযায়ী আয়াতের উদ্দেশ্য আবু জাহল। ইবন কাসীরও ইবন আব্বাস (রাঃ) থেকে সংক্ষেপে জানান, ঘটনার বিবরণ ছাড়া, যে আয়াতটি আবু জাহলকে নিয়ে নাজিল হয়েছে।"
+          },
+          {
+            "en": "The reports differ, too, over which son had died. Al-Baghawi and al-Qurtubi speak of a son by Khadija, whom al-Qurtubi calls 'Abd Allah; the Abu Jahl report names Ibrahim. As-Suddi and Ibn Zayd, in al-Qurtubi, speak of al-Qasim dying in Makka and Ibrahim in Madina, after which Quraysh said Muhammad was cut off, with no one to carry on his cause. In at-Tabari, Ibn Zayd names no one and says only that 'the man' said it. These accounts are set side by side here, not reconciled.",
+            "bn": "কোন পুত্রের মৃত্যুর পর কথাটা উঠেছিল, তা নিয়েও বর্ণনা ভিন্ন। বাগাভী ও কুরতুবী বলেন খাদিজা (রাঃ)-এর গর্ভের এক পুত্রের কথা, কুরতুবী যাঁর নাম বলেন আবদুল্লাহ। আবু জাহলের বর্ণনায় নাম ইবরাহীম। কুরতুবীতে সুদ্দী ও ইবন যায়দ বলেন, মক্কায় কাসিম আর মদীনায় ইবরাহীম মারা যাওয়ার পর কুরাইশ বলেছিল, মুহাম্মাদের শিকড় কাটা পড়েছে, তাঁর কাজ এগিয়ে নেওয়ার কেউ রইল না। তাবারীতে ইবন যায়দ কারও নাম নেন না, শুধু বলেন 'লোকটি' কথাটা বলত। বর্ণনাগুলো এখানে পাশাপাশি রাখা হলো, মেলানোর চেষ্টা করা হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Cut Off From His People",
+          "bn": "গোত্র থেকে বিচ্ছিন্ন বলে খোঁটা"
+        },
+        "p": [
+          {
+            "en": "A third line of reports turns from family to tribe. In at-Tabari, 'Ikrima says that when Ka'b ibn al-Ashraf came to Makka, its people asked him: are we better, or this sunbur cut off from his people? We are the people of the pilgrimage, and the place where the camels are sacrificed is with us. He said: you are better. Allah then revealed 4:51 about Ka'b, and about those who had said what they said to the Prophet ﷺ He revealed 108:3.",
+            "bn": "তৃতীয় এক ধারার বর্ণনা পরিবার ছেড়ে গোত্রের দিকে যায়। তাবারীর বর্ণনায় ইকরিমা বলেন, কা'ব ইবনুল আশরাফ মক্কায় এলে সেখানকার লোকেরা তাকে জিজ্ঞেস করল: আমরা ভালো, নাকি নিজের গোত্র থেকে ছিটকে পড়া এই সুনবূর? আমরা তো হজের লোক, উট কুরবানীর জায়গা আমাদের কাছে। সে বলল: তোমরাই ভালো। তখন আল্লাহ কা'বের ব্যাপারে নাজিল করেন ৪:৫১। আর যারা নবী ﷺ-কে ওসব কথা বলেছিল, তাদের ব্যাপারে নাজিল করেন ১০৮:৩।"
+          },
+          {
+            "en": "The same story comes through 'Ikrima from Ibn 'Abbas, in at-Tabari and in al-Bazzar, whom Ibn Kathir quotes; there Quraysh add that the Prophet ﷺ claims to be better than them. Ibn Kathir says of al-Bazzar's report that its chain is sahih, and that judgement is Ibn Kathir's. The sources part on the target. Ibn Kathir, from Ibn 'Abbas and 'Ikrima, says the verse came down about Ka'b and a group of Quraysh; al-Baghawi and al-Qurtubi keep 4:51 for Ka'b and 108:3 for Quraysh.",
+            "bn": "একই কাহিনি ইকরিমার সূত্রে ইবন আব্বাস (রাঃ) থেকেও এসেছে, তাবারীতে, আর বাযযারে, যাঁকে ইবন কাসীর উদ্ধৃত করেন। সেখানে কুরাইশ আরও বলে, লোকটা দাবি করে সে আমাদের চেয়ে ভালো। বাযযারের বর্ণনা সম্পর্কে ইবন কাসীর বলেন, এর সনদ সহীহ। এ রায় ইবন কাসীরের নিজের। আয়াতের নিশানা কে, এখানে সূত্রগুলো আলাদা হয়ে যায়। ইবন কাসীর ইবন আব্বাস (রাঃ) ও ইকরিমা থেকে বলেন, আয়াতটি নাজিল হয়েছে কা'ব আর কুরাইশের একদল লোককে নিয়ে। বাগাভী ও কুরতুবী ৪:৫১ রাখেন কা'বের জন্য, আর ১০৮:৩ কুরাইশের জন্য।"
+          },
+          {
+            "en": "What is a sunbur? Al-Qurtubi, again from al-Jawhari, gives several senses: a palm left standing alone, its base thinning and peeling; a lone man with no son and no brother; the spout of a water basin, which he relays from Abu 'Ubayd. 'Ikrima, in at-Tabari, gives one more occasion: when revelation came to the Prophet ﷺ, Quraysh said, Muhammad is cut off from us. Al-Qurtubi has it from 'Ikrima and Shahr ibn Hawshab: when he called them to faith, they said he had broken away from them. 'Ikrima adds: the one who charged you with being cut off is himself the abtar.",
+            "bn": "সুনবূর কী? কুরতুবী আবারও জাওহারী থেকে কয়েকটি অর্থ দেন। যে খেজুর গাছ একা দাঁড়িয়ে থাকে, যার গোড়া সরু হয়ে ছাল উঠে যায়। এমন একা মানুষ, যার ছেলে নেই, ভাইও নেই। আবু উবাইদ থেকে আরেক অর্থ: হাউজের পানি বেরোনোর নল। তাবারীতে ইকরিমা আরও একটি প্রেক্ষাপট দেন। নবী ﷺ-এর কাছে ওহী আসার পর কুরাইশ বলেছিল, মুহাম্মাদ আমাদের থেকে কাটা পড়েছে। কুরতুবী ইকরিমা ও শাহর ইবন হাওশাব থেকে একই কথা আনেন: তিনি ঈমানের দাওয়াত দিলে তারা বলেছিল, সে আমাদের ছেড়ে আলাদা হয়ে গেছে। ইকরিমা যোগ করেন: যে তোমাকে শিকড়কাটা বলে খোঁটা দিয়েছে, আবতার সে নিজেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Hater, Whoever He Was",
+          "bn": "বিদ্বেষী যে-ই হোক"
+        },
+        "p": [
+          {
+            "en": "At-Tabari then weighs the lists. The most correct thing to say, in his judgement, is that Allah told that whoever hates His Messenger ﷺ is the least, the most abased, whose posterity is cut off; that is the description of every person who hated him, even if the verse came down about one particular man. Ibn Kathir, after his own list, says the same in a sentence: this covers everyone who bears that description, among those named and others. Neither uses this ruling to choose among the names.",
+            "bn": "এরপর তাবারী বর্ণনাগুলো মেপে দেখেন। তাঁর মতে সবচেয়ে সঠিক কথা হলো: আল্লাহ জানিয়েছেন, যে তাঁর রাসূল ﷺ-কে ঘৃণা করে, সে-ই সবচেয়ে তুচ্ছ, সবচেয়ে লাঞ্ছিত, তার উত্তরসূরির ধারা কাটা। যে কেউ তাঁকে ঘৃণা করেছে, তার বেলায় এ-ই বর্ণনা, আয়াতটি কোনো নির্দিষ্ট একজনকে নিয়ে নাজিল হয়ে থাকলেও। ইবন কাসীর নিজের তালিকার শেষে এক বাক্যে একই কথা বলেন: যার মধ্যেই এ বৈশিষ্ট্য আছে, এ আয়াত তাকেই শামিল করে, উল্লিখিতরা হোক বা অন্য কেউ। এ রায় দিয়ে দুজনের কেউই নামগুলোর মধ্যে বাছাই করেন না।"
+          },
+          {
+            "en": "As-Sa'di sets the other half of the picture beside it. As for Muhammad ﷺ, he writes, he is the one truly complete, with the completeness possible for a created being: raised remembrance, many helpers and many followers. Ma'arif al-Qur'an reads the surah's first verse into its last. The kawthar, the abundant good, includes a multitude of children, it says, and a prophet is the spiritual father of his whole Ummah, so the Prophet ﷺ will have more spiritual children than the communities of any earlier prophet.",
+            "bn": "সা'দী ছবির অন্য অর্ধেকটা পাশে বসিয়ে দেন। তিনি লেখেন, আর মুহাম্মাদ ﷺ, তিনিই প্রকৃত পূর্ণ মানুষ। একজন সৃষ্টির পক্ষে যতটা পূর্ণতা সম্ভব, তা তাঁর আছে: উঁচু করা স্মরণ, অসংখ্য সাহায্যকারী, অগণিত অনুসারী। মাআরিফুল কুরআন সূরার প্রথম আয়াতকে শেষ আয়াতের সঙ্গে মিলিয়ে পড়ে। তার কথায়, কাওসার মানে অফুরন্ত কল্যাণ, তার মধ্যে বহু সন্তানও আছে। আর নবী তাঁর গোটা উম্মতের আত্মিক পিতা। তাই আগের নবীদের উম্মতের তুলনায় নবী ﷺ-এর আত্মিক সন্তান হবে সবচেয়ে বেশি।"
+          },
+          {
+            "en": "Ma'arif adds a note on what became of the names. His name, it says, is recited with Allah's name five times a day from the minarets, while those who expected him to be forgotten are remembered only because the verses about them needed explaining. It closes with 59:2: so take warning, O people of insight. No sound hadith on the wording of this verse appears in the commentaries read for it. The occasion reports above are reports from early authorities, not sayings of the Prophet ﷺ, and the narrations on the surah's revelation are given under 108:1.",
+            "bn": "নামগুলোর পরিণতি নিয়ে মাআরিফ আরও একটি কথা যোগ করে। তার ভাষায়, মিনার থেকে দিনে পাঁচবার আল্লাহর নামের সঙ্গে তাঁর নাম উচ্চারিত হয়। আর যারা ভেবেছিল তিনি হারিয়ে যাবেন, তাদের কথা মনে রাখা হয় শুধু এজন্য যে তাদের নিয়ে নাজিল হওয়া আয়াতগুলোর ব্যাখ্যা দরকার ছিল। শেষে মাআরিফ আনে ৫৯:২: অতএব হে চক্ষুষ্মানেরা, শিক্ষা নাও। এ আয়াতের শব্দ নিয়ে কোনো সহীহ হাদীস এখানে পড়া তাফসীরগুলোতে নেই। উপরের প্রেক্ষাপটের বর্ণনাগুলো প্রথম যুগের আলেমদের বর্ণনা, নবী ﷺ-এর বাণী নয়। সূরা নাজিলের বর্ণনাগুলো আছে ১০৮:১ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Named Men, No Living Target",
+          "bn": "নির্দিষ্ট মানুষ, আজকের কেউ নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The reports name particular men who opposed the Prophet ﷺ in his lifetime: leaders of Quraysh, and Ka'b ibn al-Ashraf, whom the reports call the lord of the people of Madina. The verse describes what it describes, Allah's verdict on those who hated His Messenger, and at-Tabari and Ibn Kathir read it as covering whoever shares that hatred. It licenses nothing against any living person or community, and it gives no reader the standing to declare a particular person cut off.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। বর্ণনাগুলো নাম নেয় এমন কিছু নির্দিষ্ট মানুষের, যারা নবী ﷺ-এর জীবদ্দশায় তাঁর বিরোধিতা করেছিল: কুরাইশের নেতারা, আর কা'ব ইবনুল আশরাফ, বর্ণনায় যাকে মদীনাবাসীর সর্দার বলা হয়েছে। আয়াত যা বলে তা-ই বলে: আল্লাহর রাসূলকে যারা ঘৃণা করেছিল, তাদের ব্যাপারে আল্লাহর রায়। তাবারী ও ইবন কাসীর একে পড়েন সেই ঘৃণা যার মধ্যেই থাকুক, তার উপর প্রযোজ্য হিসেবে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে আয়াতটি কোনো কিছুর অনুমতি দেয় না। নির্দিষ্ট কাউকে শিকড়কাটা ঘোষণা করার অধিকারও কোনো পাঠককে দেয় না।"
+          },
+          {
+            "en": "What the verse leaves the reader is a measure. Those who mocked counted continuance in sons, and by that count they thought him finished. The verse counts by another reckoning: whoever hates him and what he brought is the one cut off, from good, from remembrance, from what lasts. Read in order, the surah moves from a gift, to worship, to this verdict. The Prophet ﷺ is told in 108:2 to pray to his Lord and sacrifice, and the reckoning with the one who hates him is spoken by Allah.",
+            "bn": "আয়াতটি পাঠকের হাতে একটা মাপকাঠি রেখে যায়। যারা ঠাট্টা করেছিল, তারা টিকে থাকা মাপত ছেলেসন্তান দিয়ে। সেই হিসাবে তারা ভেবেছিল, তাঁর দিন শেষ। আয়াত হিসাব করে অন্যভাবে: যে তাঁকে আর তাঁর আনা সত্যকে ঘৃণা করে, কাটা পড়েছে সে-ই। কল্যাণ থেকে, স্মরণ থেকে, যা টেকে তা থেকে। সূরাটি পরপর পড়লে দেখা যায়, আগে দান, তারপর ইবাদত, শেষে এই রায়। ১০৮:২ আয়াতে নবী ﷺ-কে বলা হয়েছে রবের জন্য নামাজ পড়তে আর কুরবানী করতে। আর তাঁর বিদ্বেষীর হিসাব নেওয়ার কথা বলেছেন আল্লাহ নিজে।"
+          }
+        ]
+      }
+    ]
   }
 });

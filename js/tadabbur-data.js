@@ -58413,6 +58413,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When help or an opening finally comes, name Allah as its source before anything else, and receive it as His gift rather than your own achievement.",
     "lessonBn": "সাহায্য বা কোনো দরজা যখন অবশেষে খোলে, সবার আগে আল্লাহকে তার উৎস বলে স্বীকার করুন, আর তাকে নিজের কৃতিত্ব নয়, তাঁর দান হিসেবে গ্রহণ করুন।"
+  },
+  "108:3": {
+    "reflectionEn": "Four words, and the last of them, al-abtar, means cut off: a tail docked, a line ended, a thing broken before it was finished. The verse does not argue over who will leave sons, wealth or a lasting name. It simply sets the word where it belongs: the one who hates you, and what you were sent with, is the one cut off. Whatever is severed from the good withers, however full it looks today; whatever is joined to it keeps growing, however thin it looks. So the question turns towards me. What am I holding on to that will be cut off when I am? And is there a truth I resent only because of the person who brought it?",
+    "reflectionBn": "চারটি শব্দ। শেষ শব্দটি আল-আবতার, মানে কাটা পড়া: লেজকাটা পশু, থেমে যাওয়া বংশ, শেষ হওয়ার আগেই ভেঙে পড়া কাজ। কার ছেলে থাকবে, কার সম্পদ বা নাম টিকবে, এ নিয়ে আয়াতটি তর্কে যায় না। শব্দটিকে শুধু তার আসল জায়গায় বসিয়ে দেয়: যে তোমাকে আর তোমার আনা সত্যকে ঘৃণা করে, কাটা পড়েছে সে-ই। কল্যাণ থেকে যা বিচ্ছিন্ন, আজ যত ভরাটই দেখাক, তা শুকিয়ে যায়। কল্যাণের সঙ্গে যা জোড়া, আজ যত হালকাই দেখাক, তা বাড়তেই থাকে। তাই প্রশ্নটা ফেরে আমার দিকে। যা আমি আঁকড়ে আছি, আমার সঙ্গে সঙ্গে তার কতটা কাটা পড়বে? আর এমন কোনো সত্য কি আছে, যা আমার অপছন্দ শুধু এজন্য যে তা এনেছে এমন কেউ, যাকে আমি পছন্দ করি না?",
+    "pointsEn": [
+      "When I picture what will remain of me, do I think first of children, money and a name, or of good that is joined to Allah?",
+      "Is there a truth I keep pushing away only because I dislike the person who brought it to me?",
+      "When someone mocks what I hold for Allah's sake, do I answer with bitterness, or with prayer and sacrifice, as the verse just before this one asks?",
+      "Whom have I written off as a loser or a dead end, and was that ever mine to judge?",
+      "What good have I begun this year that could keep going after I am gone?"
+    ],
+    "pointsBn": [
+      "আমার পরে কী থেকে যাবে, এ কথা ভাবলে আগে কী মনে আসে: সন্তান, টাকা আর নাম, নাকি আল্লাহর সঙ্গে জোড়া কোনো নেক কাজ?",
+      "এমন কোনো সত্য কি আছে, যা আমি বারবার ঠেলে সরাই শুধু এজন্য যে যে মানুষটি তা এনেছে, তাকে আমার পছন্দ নয়?",
+      "আল্লাহর জন্য যা আঁকড়ে ধরেছি, কেউ তা নিয়ে ঠাট্টা করলে আমি কি তিক্ত জবাব দিই, নাকি ঠিক আগের আয়াতের কথামতো নামাজ আর কুরবানীতে ফিরে যাই?",
+      "কাকে আমি মনে মনে ব্যর্থ বা শেষ হয়ে যাওয়া মানুষ বলে বাতিল করে দিয়েছি? সে রায় দেওয়ার অধিকার কি কখনো আমার ছিল?",
+      "এ বছর এমন কোন ভালো কাজ শুরু করেছি, যা আমি চলে যাওয়ার পরেও চলতে থাকবে?"
+    ],
+    "lessonEn": "What lasts is what is joined to the truth the Prophet ﷺ brought, not sons or fame; whoever hates that truth is the one cut off.",
+    "lessonBn": "যা টিকে থাকে, তা নবী ﷺ-এর আনা সত্যের সঙ্গে জোড়া, সন্তান বা খ্যাতি নয়। যে ওই সত্যকে ঘৃণা করে, কাটা পড়েছে সে-ই।"
   }
 };
 
