@@ -887,6 +887,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "79:18": {
+    "sections": [
+      {
+        "h": {
+          "en": "An Errand Put as a Question",
+          "bn": "প্রশ্নের আকারে পাঠানো বার্তা"
+        },
+        "p": [
+          {
+            "en": "Fa-qul hal laka ila an tazakka: then say, is there for you a way to purifying yourself? Six Arabic words carry the first sentence Musa (AS) is told to speak to Fir'awn. The verse before it, 79:17, gave the errand and its reason together: go to Fir'awn, he has transgressed. The fa at the head of our verse ties the speaking to the going. He is given the opening words as well as the errand, and they are a question.",
+            "bn": "ফাকুল হাল লাকা ইলা আন তাযাক্কা: তারপর বলো, পবিত্র হওয়ার দিকে তোমার কি কোনো আগ্রহ আছে? ফেরাউনের সামনে মূসা (আঃ)-কে প্রথম যে বাক্যটি বলতে বলা হলো, তা এই ছয়টি আরবি শব্দে। আগের আয়াত, ৭৯:১৭, কাজ আর তার কারণ দুটোই দিয়েছে: ফেরাউনের কাছে যাও, সে সীমা ছাড়িয়েছে। আমাদের আয়াতের শুরুর ফা অক্ষরটি যাওয়ার সঙ্গে বলাকে জুড়ে দেয়। তাঁকে শুধু কাজটাই দেওয়া হয়নি, প্রথম কথাগুলোও দেওয়া হয়েছে। আর সেই কথা একটা প্রশ্ন।"
+          },
+          {
+            "en": "The question does not stand alone. The next verse, 79:19, carries it on: and that I guide you to your Lord, so that you fear. The articles on 79:16, 79:20 and 79:22 already walk through the passage, from the call in the valley to the sign and the turning away, and this article does not retell it. It stays with the six words of the offer, and above all with the verb tazakka, which the commentators explain, and the readers pronounce, in several ways.",
+            "bn": "প্রশ্নটা একা দাঁড়িয়ে নেই। পরের আয়াত, ৭৯:১৯, কথাটা টেনে নিয়ে যায়: আর আমি তোমাকে তোমার রবের দিকে পথ দেখাব, যাতে তুমি ভয় কর। উপত্যকার ডাক থেকে নিদর্শন দেখানো আর মুখ ফিরিয়ে নেওয়া পর্যন্ত পুরো ঘটনা ৭৯:১৬, ৭৯:২০ ও ৭৯:২২ আয়াতের লেখাগুলোতে আছে। এখানে তার পুনরাবৃত্তি হবে না। এ লেখা থাকবে প্রস্তাবের এই ছয়টি শব্দের কাছে, বিশেষ করে তাযাক্কা ক্রিয়াটির কাছে। তাফসীরকারেরা এর ব্যাখ্যা দেন একাধিকভাবে, কারীরা এর উচ্চারণও করেন একাধিকভাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Question Leaves Unsaid",
+          "bn": "প্রশ্নে যা উহ্য থাকে"
+        },
+        "p": [
+          {
+            "en": "Word by word the opening runs: hal, a particle of question; laka, for you; ila, towards; an tazakka, that you purify yourself. Put stiffly into English, it asks whether there is, for Fir'awn, anything leading towards purification. The sentence names no verb of wanting or of answering, and each commentator, in glossing it, supplies the missing link in his own words. What they supply shows how each of them heard the tone of the question.",
+            "bn": "শব্দ ধরে ধরে দেখলে: হাল, প্রশ্নবোধক অব্যয়; লাকা, তোমার জন্য; ইলা, দিকে; আন তাযাক্কা, যে তুমি নিজেকে পবিত্র করবে। আক্ষরিকভাবে বললে প্রশ্নটা দাঁড়ায়: ফেরাউনের জন্য পবিত্রতার দিকে নিয়ে যাওয়ার মতো কিছু আছে কি? চাওয়া বা সাড়া দেওয়ার কোনো ক্রিয়া বাক্যে নেই। তাফসীরকারেরা ব্যাখ্যা করতে গিয়ে প্রত্যেকে নিজের ভাষায় সেই ফাঁকটা পূরণ করেন। কে কী দিয়ে পূরণ করলেন, তা থেকেই বোঝা যায় প্রশ্নের সুরটা কে কীভাবে শুনেছেন।"
+          },
+          {
+            "en": "Ibn Kathir supplies a verb of answering: will you respond to a path and a way by which you will be purified, and submit, and obey? The abridged English rendering of his work keeps the same shape: will you respond to the path and way that will purify you. Al-Muyassar supplies a verb of wishing: atawaddu, would you like to purify yourself? Both keep the sentence a question, and both leave the decision with the person being asked. Neither turns it into a command.",
+            "bn": "ইবন কাসীর এখানে সাড়া দেওয়ার ক্রিয়া বসান: তুমি কি এমন এক পথ ও পদ্ধতিতে সাড়া দেবে, যাতে তুমি পবিত্র হবে, আত্মসমর্পণ করবে আর আনুগত্য করবে? তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি সংস্করণেও একই গড়ন: যে পথ তোমাকে পবিত্র করবে, তাতে কি তুমি সাড়া দেবে? মুয়াসসার বসায় ইচ্ছার ক্রিয়া: আতাওয়াদ্দু, তুমি কি নিজেকে পবিত্র করতে চাও? দুজনের কাছেই বাক্যটা প্রশ্নই থাকে, আর সিদ্ধান্তটা থাকে যাকে জিজ্ঞেস করা হচ্ছে তার হাতে। কেউই একে আদেশ বানিয়ে ফেলেননি।"
+          },
+          {
+            "en": "As-Sa'di supplies something else again, a prize. Is there for you, he writes, an interest in a praiseworthy trait and a fine merit, which people of understanding compete for, namely that you purify yourself? On his reading the question does more than ask whether Fir'awn is willing. It holds out something valuable and invites him to want it. The verse's words are spare, and the three glosses fill them in different ways: with an answer, with a wish and with a prize.",
+            "bn": "সা'দী আরেক রকম জিনিস বসান, একটা পুরস্কার। তিনি লেখেন: এমন এক প্রশংসনীয় গুণ আর সুন্দর মর্যাদার প্রতি তোমার কি আগ্রহ আছে, যার জন্য বুদ্ধিমানেরা প্রতিযোগিতা করে? আর সেটা হলো নিজেকে পবিত্র করা। তাঁর ব্যাখ্যায় প্রশ্নটা শুধু ফেরাউন রাজি কি না তা জানতে চায় না। একটা মূল্যবান জিনিস সামনে তুলে ধরে, আর সেটা চাইতে তাকে ডাকে। আয়াতের শব্দ অল্প। তিনটি ব্যাখ্যা তা ভরিয়ে তোলে তিনভাবে: সাড়া দিয়ে, ইচ্ছা দিয়ে, আর পুরস্কার দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Washed Clean, Then Adorned",
+          "bn": "ধুয়ে সাফ, তারপর সাজানো"
+        },
+        "p": [
+          {
+            "en": "What, then, is tazakka? At-Tabari gives the plainest gloss: is there for you a way to cleansing yourself of the filth of kufr, and believing in your Lord? His sentence holds two movements, a removal and a belief. Al-Qurtubi puts it as becoming Muslim: tuslim, so that you are cleansed of sins. In his wording the purity follows from the submission, as a result follows its cause. In at-Tabari's, the cleansing comes first and belief stands beside it.",
+            "bn": "তাহলে তাযাক্কা মানে কী? সবচেয়ে সোজা ব্যাখ্যা দেন তাবারী: কুফরের ময়লা থেকে নিজেকে পাক করার আর তোমার রবের প্রতি ঈমান আনার কোনো আগ্রহ কি তোমার আছে? তাঁর বাক্যে দুটি কাজ: একটা ঝেড়ে ফেলা, আরেকটা বিশ্বাস করা। কুরতুবী বলেন মুসলিম হওয়ার কথা: তুসলিম, তুমি ইসলাম গ্রহণ করবে, ফলে গুনাহ থেকে পাক হবে। তাঁর ভাষায় পবিত্রতা আসে আত্মসমর্পণের ফল হয়ে। তাবারীর ভাষায় আগে আসে পাক হওয়া, আর তার পাশে দাঁড়ায় ঈমান।"
+          },
+          {
+            "en": "Al-Baghawi names the filth more exactly: shirk, the joining of partners to Allah. To purify yourself, he writes, is to be cleansed of shirk, that is, to submit and to set things right, tuslim wa tuslih. Ibn Kathir's Arabic pairs submission with obedience instead: tuslim wa tuti'. Both keep submission, and the second word differs, setting right in the first, doing as commanded in the second. Read together, tazakka asks for a change of belief and a change of conduct.",
+            "bn": "বাগাভী ময়লাটার নাম আরও নির্দিষ্ট করে বলেন: শিরক, আল্লাহর সঙ্গে শরিক করা। তাঁর ভাষায় নিজেকে পবিত্র করা মানে শিরক থেকে পাক হওয়া, অর্থাৎ তুসলিম ওয়া তুসলিহ, আত্মসমর্পণ করা আর নিজেকে শুধরে নেওয়া। ইবন কাসীরের আরবি তাফসীরে আত্মসমর্পণের সঙ্গী আনুগত্য: তুসলিম ওয়া তুতী'। আত্মসমর্পণ দুজনের কাছেই আছে, পার্থক্য দ্বিতীয় শব্দে। বাগাভীর শব্দ শুধরে নেওয়ার, ইবন কাসীরের শব্দ হুকুম মেনে চলার। দুটো মিলিয়ে পড়লে তাযাক্কা চায় বিশ্বাসের বদল আর আচরণেরও বদল।"
+          },
+          {
+            "en": "As-Sa'di names two stains, kufr and tughyan, disbelief and overstepping. The second shares its root with the verb used of Fir'awn in 79:17, tagha, he has transgressed. The purification he describes is a passage out of both, towards faith and righteous action. Al-Muyassar adds the other half of the picture: rid yourself of defects and adorn yourself with faith. In his gloss purity is not only a washing away but a dressing, the place cleared of faults and then filled.",
+            "bn": "সা'দী দুটি দাগের নাম বলেন: কুফর আর তুগইয়ান, অবিশ্বাস আর সীমালঙ্ঘন। ৭৯:১৭ আয়াতে ফেরাউন সম্পর্কে যে ক্রিয়া এসেছে, তাগা, সে সীমা ছাড়িয়েছে, দ্বিতীয় শব্দটি সেই একই ধাতু থেকে। তাঁর বর্ণিত পবিত্রতা হলো এ দুটো থেকে বেরিয়ে ঈমান আর নেক আমলের দিকে যাওয়া। মুয়াসসার ছবির বাকি অর্ধেকটা যোগ করে: নিজেকে ত্রুটি থেকে মুক্ত করো আর ঈমান দিয়ে সাজাও। তার ব্যাখ্যায় পবিত্রতা শুধু ধুয়ে ফেলা নয়, সাজানোও। আগে দোষ সরিয়ে জায়গা খালি করা, তারপর তা ভরে তোলা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Islam Wherever the Word Appears",
+          "bn": "যেখানে শব্দটি, সেখানে ইসলাম"
+        },
+        "p": [
+          {
+            "en": "At-Tabari brings a report from Ibn Zayd, through Yunus and Ibn Wahb, that reads the verb by its use across the Book. Hal laka ila an tazakka, Ibn Zayd said, means: to become Muslim. Then he widened it: at-tazakki in the whole of the Qur'an is Islam. He recited three passages to show it. In 20:76, dhalika jaza'u man tazakka, that is the reward of whoever purifies himself, he glossed: whoever became Muslim. In 80:3, la'allahu yazzakka, perhaps he would be purified: he would become Muslim.",
+            "bn": "তাবারী ইবন যায়দের একটি বক্তব্য আনেন, ইউনুস ও ইবন ওয়াহবের সূত্রে। এতে ক্রিয়াটিকে পড়া হয়েছে গোটা কিতাবে তার ব্যবহার দেখে। ইবন যায়দ বলেন, হাল লাকা ইলা আন তাযাক্কা মানে: ইসলাম গ্রহণের দিকে। তারপর কথাটা আরও বড় করেন: পুরো কুরআনে তাযাক্কী মানেই ইসলাম। প্রমাণ হিসেবে তিনি তিনটি আয়াত পড়েন। ২০:৭৬ আয়াতে, যালিকা জাযাউ মান তাযাক্কা, এটা তার প্রতিদান যে পবিত্র হলো; তাঁর ব্যাখ্যা: যে মুসলিম হলো। ৮০:৩ আয়াতে, লা'আল্লাহু ইয্যাক্কা, হয়তো সে পবিত্র হতো; অর্থাৎ সে মুসলিম হতো।"
+          },
+          {
+            "en": "The third was 80:7, wa ma 'alayka alla yazzakka, and it is not on you if he is not purified: if he does not become Muslim. Ibn Zayd's rule is a general claim about the Qur'an's usage, and at-Tabari reports it without objection. Here it fits the scene closely. Fir'awn was not being asked to polish his manners while remaining what he was. The offer at the start of the mission was the offer of Islam itself, put in the language of purity.",
+            "bn": "তৃতীয়টি ৮০:৭, ওয়ামা আলাইকা আল্লা ইয্যাক্কা, সে পবিত্র না হলে তোমার কোনো দায় নেই; অর্থাৎ সে মুসলিম না হলে। ইবন যায়দের নিয়মটা কুরআনের শব্দ-ব্যবহার নিয়ে একটা সাধারণ দাবি, আর তাবারী কোনো আপত্তি ছাড়াই তা উদ্ধৃত করেন। এখানে দৃশ্যের সঙ্গে তা খুব মিলে যায়। ফেরাউনকে বলা হয়নি, যা আছ তা-ই থেকে শুধু আদবকায়দা একটু ঘষেমেজে নাও। মিশনের শুরুতেই যে প্রস্তাব, তা ছিল খোদ ইসলামের প্রস্তাব, পবিত্রতার ভাষায় বলা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bearing Witness to One God",
+          "bn": "এক আল্লাহর সাক্ষ্য"
+        },
+        "p": [
+          {
+            "en": "Two early reports make the purification more concrete still. At-Tabari gives the first with its chain: from Sa'id ibn 'Abd Allah ibn 'Abd al-Hakam, from Hafs ibn 'Umar al-'Adani, from al-Hakam ibn Aban, from 'Ikrima, on the words of Musa (AS) to Fir'awn. 'Ikrima said the question means: is there for you a way to saying la ilaha illa llah, there is no god but Allah? On his reading the whole purification opens with a single sentence.",
+            "bn": "দুটি প্রাচীন বর্ণনা পবিত্রতার কথাটাকে আরও স্পষ্ট করে। প্রথমটি তাবারী আনেন সনদসহ: সাঈদ ইবন আব্দুল্লাহ ইবন আব্দুল হাকাম থেকে, হাফস ইবন উমর আল-আদানী থেকে, আল-হাকাম ইবন আবান থেকে, ইকরিমা থেকে, ফেরাউনের প্রতি মূসা (আঃ)-এর কথা প্রসঙ্গে। ইকরিমা বলেন, প্রশ্নটার মানে: লা ইলাহা ইল্লাল্লাহ, আল্লাহ ছাড়া কোনো ইলাহ নেই, এ কথা বলার দিকে তোমার কি আগ্রহ আছে? তাঁর ব্যাখ্যায় গোটা পবিত্রতার শুরু একটিমাত্র বাক্যে।"
+          },
+          {
+            "en": "Al-Qurtubi relays a close parallel from Ibn 'Abbas, by way of ad-Dahhak: is there for you a way to bearing witness that there is no god but Allah? Al-Baghawi gives the same words under Ibn 'Abbas's name, with no narrator between them shown. 'Ikrima's report has saying, Ibn 'Abbas's has bearing witness. These are reports from early authorities about what the verse means, not words of the Prophet ﷺ, and they are given here as the commentators give them.",
+            "bn": "কুরতুবী প্রায় একই কথা আনেন ইবন আব্বাস (রাঃ) থেকে, দাহহাকের সূত্রে: আল্লাহ ছাড়া কোনো ইলাহ নেই, এ সাক্ষ্য দেওয়ার দিকে তোমার কি আগ্রহ আছে? বাগাভীও একই কথা দেন ইবন আব্বাসের নামে, মাঝখানের কোনো বর্ণনাকারীর নাম ছাড়া। ইকরিমার বর্ণনায় শব্দটা বলা, ইবন আব্বাসের বর্ণনায় সাক্ষ্য দেওয়া। এগুলো আয়াতের অর্থ নিয়ে পূর্বসূরিদের বক্তব্য, নবী ﷺ-এর বাণী নয়। তাফসীরকারেরা যেভাবে দিয়েছেন, এখানে সেভাবেই রাখা হলো।"
+          },
+          {
+            "en": "Set beside the glosses of the last section, these reports do not compete with them. Ibn Zayd says Islam; 'Ikrima and Ibn 'Abbas name the testimony with which Islam begins; at-Tabari speaks of cleansing from kufr and believing; al-Baghawi of cleansing from shirk. The commentators are describing a single change from different sides: the door, the words spoken on its threshold, and the stain left behind on the other side of it.",
+            "bn": "আগের অংশের ব্যাখ্যাগুলোর পাশে রাখলে এ বর্ণনাগুলো তাদের সঙ্গে পাল্লা দেয় না। ইবন যায়দ বলেন ইসলাম। ইকরিমা ও ইবন আব্বাস সেই সাক্ষ্যের কথা বলেন, যা দিয়ে ইসলাম শুরু হয়। তাবারী বলেন কুফর থেকে পাক হয়ে ঈমান আনার কথা, বাগাভী শিরক থেকে পাক হওয়ার কথা। তাফসীরকারেরা আসলে একটিমাত্র বদলের কথাই বলছেন, ভিন্ন ভিন্ন দিক থেকে। কেউ দেখান দরজাটা, কেউ দরজার মুখে উচ্চারিত কথা, কেউ দরজার ওপারে ফেলে আসা দাগ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tazzakka, With the Zay Doubled",
+          "bn": "তাশদীদসহ তায্যাক্কা"
+        },
+        "p": [
+          {
+            "en": "The verb is also read in two ways. At-Tabari reports that the general body of Madinan readers read tazzakka, with the zay doubled, while the general body of readers of Kufa and Basra read tazakka, with a single, light zay. Al-Qurtubi names readers instead of cities: Nafi' and Ibn Kathir read the doubled form, and the rest read it light. The Ibn Kathir in his list is a Qur'an reader of that name, not the commentator quoted elsewhere in this article.",
+            "bn": "ক্রিয়াটির পাঠও দুই রকম। তাবারী জানান, মদীনার অধিকাংশ কারী পড়েছেন তায্যাক্কা, যা হরফে তাশদীদ দিয়ে। আর কূফা ও বসরার অধিকাংশ কারী পড়েছেন তাযাক্কা, যা হরফ হালকা রেখে, তাশদীদ ছাড়া। কুরতুবী শহরের বদলে কারীদের নাম বলেন: নাফে' ও ইবন কাসীর তাশদীদসহ পড়েছেন, বাকিরা হালকা। তাঁর তালিকার এই ইবন কাসীর একই নামের একজন কারী। এ লেখার অন্য জায়গায় যে তাফসীরকারের কথা এসেছে, তিনি নন।"
+          },
+          {
+            "en": "Al-Baghawi lists the people of the Hijaz and Ya'qub for the doubled reading and the others for the light one. He and al-Qurtubi both explain how the two forms come from a single base. The verb is tatazakka, opening with two ta's. In the doubled reading the second ta is merged into the zay, which is why the zay is doubled; in the light reading that ta is simply dropped. For al-Baghawi both readings then carry one meaning: to be cleansed of shirk.",
+            "bn": "বাগাভী তাশদীদের পাঠে রাখেন হিজাযের লোকদের আর ইয়াকুবকে, হালকা পাঠে বাকিদের। দুটি রূপ যে একই মূল থেকে এসেছে, বাগাভী ও কুরতুবী দুজনেই তা বুঝিয়ে দেন। মূল ক্রিয়া তাতাযাক্কা, শুরুতে দুটি তা। তাশদীদের পাঠে দ্বিতীয় তা যা হরফের ভেতরে মিশে যায়, তাই যা দ্বিত্ব পায়। হালকা পাঠে সেই তা সোজা বাদ পড়ে। বাগাভীর কাছে দুটো পাঠের অর্থ একই: শিরক থেকে পাক হওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Abu 'Amr Chooses the Light",
+          "bn": "আবু আমরের বেছে নেওয়া পাঠ"
+        },
+        "p": [
+          {
+            "en": "Not everyone held that the two readings mean the same. At-Tabari reports, as something related from him, that Abu 'Amr took tazzakka with the doubled zay to mean giving alms, the zakah: tatazakka, with the ta then merged. But Musa (AS) did not call Fir'awn to give alms while he was a disbeliever, Abu 'Amr reasoned; he called him to Islam. So the light tazakka is the sense meant here: to be pure, a believer.",
+            "bn": "দুটি পাঠের অর্থ এক, এ কথা সবাই মানেননি। তাবারী জানান, আবু আমর থেকে এমন কথা বর্ণিত আছে: যা হরফে তাশদীদসহ তায্যাক্কা মানে যাকাত দিয়ে সদকা করা, মূল রূপ তাতাযাক্কা, পরে তা মিশে গেছে। আবু আমরের যুক্তি: মূসা (আঃ) কাফির অবস্থায় ফেরাউনকে সদকা দিতে ডাকেননি, ডেকেছিলেন ইসলামের দিকে। তাই এখানে উদ্দেশ্য হালকা তাযাক্কা, অর্থাৎ পবিত্র হওয়া, মুমিন হওয়া।"
+          },
+          {
+            "en": "Al-Qurtubi gives the same argument in Abu 'Amr's own voice and ends with his decision: for this reason we chose the light reading. At-Tabari's paragraph closes with a judgement on language: the light zay is the more eloquent of the two readings in Arabic. Al-Baghawi, as seen above, does not draw Abu 'Amr's line at all, and gives both readings the meaning of cleansing oneself of shirk. Each of these positions is reported here as its holder's own, and none is settled.",
+            "bn": "কুরতুবী একই যুক্তি আবু আমরের নিজের মুখে দেন, আর শেষ করেন তাঁর সিদ্ধান্ত দিয়ে: এ কারণেই আমরা হালকা পাঠ বেছে নিয়েছি। তাবারীর অনুচ্ছেদ শেষ হয় ভাষা নিয়ে এক মন্তব্যে: আরবিতে দুটি পাঠের মধ্যে তাশদীদহীন যা-ই বেশি বিশুদ্ধ। বাগাভী, আগেই দেখা গেছে, আবু আমরের এই পার্থক্য টানেন না, দুটো পাঠকেই শিরক থেকে পাক হওয়ার অর্থে নেন। প্রতিটি মত এখানে তার নিজের ধারকের নামেই রাখা হলো, কোনোটির পক্ষে রায় দেওয়া হলো না।"
+          },
+          {
+            "en": "Whichever way the verb is read, the debate leaves something worth keeping. Abu 'Amr's argument rests on an order: faith comes before almsgiving, and a man who has not yet believed is first asked for the inner change. Al-Baghawi reaches the same inner change by another road, reading both forms as cleansing from shirk. Neither reading has Musa (AS) open with a demand on Fir'awn's wealth. What is asked of him first lies in his heart.",
+            "bn": "ক্রিয়াটি যেভাবেই পড়া হোক, এ বিতর্ক থেকে রাখার মতো একটা কথা পাওয়া যায়। আবু আমরের যুক্তি একটা ক্রমের ওপর দাঁড়ানো: যাকাতের আগে ঈমান। যে এখনো ঈমান আনেনি, তার কাছে আগে চাওয়া হয় ভেতরের বদল। বাগাভী অন্য পথ ধরে একই জায়গায় পৌঁছান, দুটো রূপকেই শিরক থেকে পাক হওয়া বলে পড়ে। কোনো পাঠেই মূসা (আঃ) ফেরাউনের সম্পদের দাবি দিয়ে শুরু করেন না। তার কাছে প্রথম যা চাওয়া হয়, তা তার অন্তরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Narration, One Past Ruler",
+          "bn": "হাদীস নেই, অতীতের এক শাসক"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries consulted for this verse, at-Tabari, al-Qurtubi, al-Baghawi, Ibn Kathir, as-Sa'di and al-Muyassar, attaches a hadith of the Prophet ﷺ to it, and none gives an occasion of revelation, so no hadith is cited here. Al-Qurtubi does record a report from Sakhr ibn Juwayriya about the sending of Musa (AS), with no chain and no source named; this article leaves it aside.",
+            "bn": "এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তাবারী, কুরতুবী, বাগাভী, ইবন কাসীর, সা'দী ও মুয়াসসার, তার কোনোটিই এর সঙ্গে নবী ﷺ-এর কোনো হাদীস জোড়েনি, কোনো শানে নুযূলও দেয়নি। তাই এখানে কোনো হাদীস উদ্ধৃত হলো না। কুরতুবী মূসা (আঃ)-কে পাঠানো প্রসঙ্গে সাখর ইবন জুওয়াইরিয়ার একটি বর্ণনা উল্লেখ করেন, তবে কোনো সনদ বা উৎসের নাম ছাড়া। এ লেখা সেটা পাশে সরিয়ে রেখেছে।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: a message carried to one ruler of the past, named in 79:17 as a man who had transgressed. It licenses nothing against any living person, ruler, state or community, and gives no reader the right to cast anyone today as Fir'awn. If anything, the verse points the other way: the man the Qur'an names as having overstepped every bound was offered purification in the very first words sent to him.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি ঠিক ততটুকুই বলে, যতটুকু তার ভাষায় আছে: অতীতের একজন শাসকের কাছে পাঠানো একটি বার্তা, যাকে ৭৯:১৭ আয়াতে সীমালঙ্ঘনকারী বলা হয়েছে। আজকের কোনো জীবিত মানুষ, শাসক, রাষ্ট্র বা জনগোষ্ঠীর বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। কাউকে আজ ফেরাউন বানিয়ে দেওয়ার অধিকারও কোনো পাঠককে দেয় না। বরং আয়াতটি উল্টো দিকে ইশারা করে। যাকে কুরআন সব সীমা ছাড়ানো লোক বলেছে, তার কাছে পাঠানো একেবারে প্রথম কথাতেই ছিল পবিত্রতার প্রস্তাব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Offer Still Being Made",
+          "bn": "প্রস্তাব এখনো খোলা"
+        },
+        "p": [
+          {
+            "en": "Return to the shape of the sentence. Fir'awn had transgressed, and the first words sent to him were not a list of his crimes but a question about what he might become. As-Sa'di heard in it a trait the wise compete for, Ibn Kathir a path a man may answer, al-Muyassar a wish he may hold. The question leaves its hearer free to say yes. That freedom is part of the offer's mercy and part of its weight, since 79:21 reports how he used it.",
+            "bn": "বাক্যটার গড়নে আবার ফিরে আসি। ফেরাউন সীমা ছাড়িয়েছিল, অথচ তার কাছে পাঠানো প্রথম কথা তার অপরাধের তালিকা নয়। বরং প্রশ্ন, সে কী হয়ে উঠতে পারে তা নিয়ে। সা'দী এতে শুনেছেন এমন গুণের কথা, যার জন্য বুদ্ধিমানেরা পাল্লা দেয়। ইবন কাসীর শুনেছেন এমন পথের কথা, যাতে মানুষ সাড়া দিতে পারে। মুয়াসসার শুনেছে মনের এক চাওয়ার কথা। প্রশ্নটা শ্রোতাকে হ্যাঁ বলার স্বাধীনতা দেয়। এই স্বাধীনতা প্রস্তাবের রহমতও, আবার তার ভারও। সে স্বাধীনতা সে কীভাবে কাজে লাগাল, ৭৯:২১ আয়াত তা জানায়।"
+          },
+          {
+            "en": "For a reader the verse becomes a question about two roles. When I am the one addressed, a reminder or a correction can sound like an accusation, and the self's first wish is to defend. The verse invites hearing it as Musa (AS) was told to frame it: is there for you a way to purity? When I am the one speaking, the same verse asks whether I open with an offer or with a verdict. Ibn Zayd tied the word to Islam itself, and that offer is still being made.",
+            "bn": "পাঠকের কাছে আয়াতটি দুই ভূমিকার প্রশ্ন হয়ে ওঠে। যখন আমাকে উদ্দেশ করে বলা হয়, তখন কোনো উপদেশ বা সংশোধন অভিযোগের মতো শোনাতে পারে, আর নফসের প্রথম ইচ্ছা হয় নিজেকে বাঁচানো। আয়াত ডাকে কথাটা সেভাবে শুনতে, যেভাবে মূসা (আঃ)-কে তা বলতে বলা হয়েছিল: পবিত্রতার দিকে তোমার কি আগ্রহ আছে? আর যখন আমি বলছি, তখন একই আয়াত জিজ্ঞেস করে, আমি কি শুরু করি প্রস্তাব দিয়ে, নাকি রায় দিয়ে। ইবন যায়দ শব্দটিকে খোদ ইসলামের সঙ্গে বেঁধেছেন, আর সেই প্রস্তাব আজও দেওয়া হচ্ছে।"
+          }
+        ]
+      }
+    ]
+  },
   "79:20": {
     "sections": [
       {

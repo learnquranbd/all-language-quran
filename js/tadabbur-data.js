@@ -57203,6 +57203,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Every fruit and every patch of shade comes from the One who sends the rain. Thank Him for them, and let them remind you that He can bring the dead back to life.",
     "lessonBn": "প্রতিটি ফল আর প্রতিটি ছায়া আসে তাঁর কাছ থেকে, যিনি বৃষ্টি পাঠান। এগুলোর জন্য তাঁর শোকর আদায় করুন, আর এগুলো আপনাকে মনে করিয়ে দিক যে তিনি মৃতকে আবার জীবিত করতে পারেন।"
+  },
+  "79:18": {
+    "reflectionEn": "Fir'awn had crossed every limit, and the words Musa is told to carry to him open with a question: would you like to be purified? Not a charge sheet and not a sentence, but an offer that waits for his answer. Purified of what? Of the filth of denial and the pride that had grown past all bounds, so that he could then be guided to his Lord and come to fear Him. If that door was held open to a man like him, it is open to me. What have I let settle on my heart that needs washing off? And when the offer reaches me, in a verse, a reminder or a friend's honest word, do I hear an insult or a gift?",
+    "reflectionBn": "ফেরাউন সব সীমা ছাড়িয়ে গিয়েছিল। অথচ তার কাছে মূসা (আঃ)-কে যে কথা নিয়ে যেতে বলা হলো, তা শুরু হয় একটা প্রশ্ন দিয়ে: তুমি কি পবিত্র হতে চাও? অভিযোগের ফর্দ নয়, রায়ও নয়। এ এক প্রস্তাব, যা তার জবাবের অপেক্ষায় থাকে। কীসের থেকে পবিত্র হওয়া? অস্বীকারের ময়লা থেকে, সীমা ছাড়ানো অহংকার থেকে। তারপর যেন সে তার রবের পথ পায় আর তাঁকে ভয় করতে শেখে। এমন মানুষের জন্যও যদি দরজাটা খোলা রাখা হয়, তবে আমার জন্যও তা খোলা। আমার অন্তরে কী জমে আছে, যা ধুয়ে ফেলা দরকার? আর প্রস্তাবটা যখন আমার কাছে আসে, কোনো আয়াতে, কোনো উপদেশে, কোনো বন্ধুর সোজা কথায়, আমি কি তাকে অপমান ভাবি, নাকি উপহার?",
+    "pointsEn": [
+      "If the offer reached the man who would go on to call himself lord most high, what makes me think my own case is beyond it?",
+      "What do I most need to be cleansed of right now: a denial, a pride, or a habit I keep excusing?",
+      "When someone invites me to something better, do I hear a question I am free to answer, or an accusation I must defend myself against?",
+      "When I speak to others about faith, do I open with an offer they could accept, or with a verdict that shuts the door?",
+      "Purifying comes before guiding in these verses; what would I have to put down before I could be led any further?"
+    ],
+    "pointsBn": [
+      "যে লোক পরে নিজেকে সর্বোচ্চ রব বলে দাবি করবে, প্রস্তাবটা যদি তার কাছেও পৌঁছে থাকে, তাহলে আমার অবস্থা তার নাগালের বাইরে, এমন ধারণা আমি কোথায় পেলাম?",
+      "এই মুহূর্তে কোন জিনিস থেকে আমার সবচেয়ে বেশি পাক হওয়া দরকার: কোনো অস্বীকার, কোনো অহংকার, নাকি এমন কোনো অভ্যাস যার পক্ষে আমি বারবার অজুহাত দিই?",
+      "কেউ যখন আমাকে ভালো কিছুর দিকে ডাকে, আমি কি তাতে এমন প্রশ্ন শুনি যার জবাব দেওয়ার স্বাধীনতা আমার আছে, নাকি এমন অভিযোগ যার বিরুদ্ধে নিজেকে বাঁচাতে হবে?",
+      "অন্যদের সঙ্গে দ্বীনের কথা বলার সময় আমি কি এমন প্রস্তাব দিয়ে শুরু করি যা তারা গ্রহণ করতে পারে, নাকি এমন রায় দিয়ে যা দরজাই বন্ধ করে দেয়?",
+      "এ আয়াতগুলোতে পথ দেখানোর আগে আসে পবিত্র হওয়ার কথা। আরও সামনে এগোনোর আগে আমাকে কোন বোঝাটা নামিয়ে রাখতে হবে?"
+    ],
+    "lessonEn": "Hear every call to purify yourself as an offer, not an insult. It was made even to Fir'awn, and it stays open to you while you can still answer.",
+    "lessonBn": "নিজেকে পবিত্র করার প্রতিটি ডাককে অপমান নয়, প্রস্তাব হিসেবে শুনুন। এ প্রস্তাব ফেরাউনকেও দেওয়া হয়েছিল, আর যতক্ষণ জবাব দেওয়ার সুযোগ আছে, আপনার জন্যও তা খোলা।"
   }
 };
 
