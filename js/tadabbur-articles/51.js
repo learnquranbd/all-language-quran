@@ -2099,6 +2099,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "51:29": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Wife Comes Into View",
+          "bn": "এবার দৃশ্যে স্ত্রী"
+        },
+        "p": [
+          {
+            "en": "The verse before this one ends with good news given to Ibrahim (AS): a knowing boy. This verse turns to the woman who would carry that boy. Fa-aqbalat imra'atuhu fi sarratin fa-sakkat wajhaha wa-qalat 'ajuzun 'aqim: then his wife came forward in a cry, struck her face, and said, a barren old woman. Nine Arabic words hold three actions and a sentence of two words. At-Tabari names her at the outset: his wife here means Sara. The verse records no reply from Ibrahim (AS) at this point; it stays on her.",
+            "bn": "আগের আয়াত শেষ হয়েছে ইবরাহীম (আঃ)-কে দেওয়া এক সুসংবাদে: এক জ্ঞানবান পুত্র। এ আয়াত ফিরে তাকায় সেই নারীর দিকে, যিনি এই সন্তান গর্ভে ধরবেন। ফাআকবালাতিমরাআতুহু ফী সাররাতিন ফাসাক্কাত ওয়াজহাহা ওয়া কালাত আজূযুন আকীম: তখন তাঁর স্ত্রী চিৎকার করে এগিয়ে এলেন, নিজের মুখে আঘাত করলেন আর বললেন, বন্ধ্যা বৃদ্ধা! আরবিতে মাত্র নয়টি শব্দ, তাতে তিনটি কাজ আর দুই শব্দের একটি বাক্য। তাবারী শুরুতেই নামটা বলে দেন: এখানে তাঁর স্ত্রী মানে সারা। এ জায়গায় ইবরাহীম (আঃ)-এর কোনো জবাব আয়াতে নেই। পুরো দৃষ্টি তাঁর স্ত্রীর উপর।"
+          },
+          {
+            "en": "Why she reacts at all is supplied by the commentators. Al-Muyassar opens: when the wife of Ibrahim heard what these angels said by way of glad tidings, she came towards them. As-Sa'di likewise begins with her hearing the tidings. Ma'arif al-Qur'an adds why the news touched her: she understood that it was as good for her as for her husband, since the son would be theirs, so both were receiving good news. Ibn Kathir's abridged English says the same in its comment on the previous verse. The guests' answer comes in 51:30; this article stays with her three acts and her two words.",
+            "bn": "তিনি কেন এভাবে সাড়া দিলেন, তা তাফসীরকারেরা জানিয়ে দেন। মুয়াসসারের শুরু এভাবে: ফেরেশতাদের মুখে সুসংবাদের কথা শুনে ইবরাহীমের স্ত্রী তাঁদের দিকে এগিয়ে এলেন। সা'দীও শুরু করেন তাঁর সুসংবাদ শোনা দিয়ে। খবরটা তাঁকে কেন এতটা ছুঁয়ে গেল, মাআরিফুল কুরআন তার কারণ যোগ করে। তিনি বুঝেছিলেন, খবরটা স্বামীর জন্য যতটা সুখের, তাঁর জন্যও ততটাই। ছেলে তো দুজনেরই হবে, তাই সুসংবাদ দুজনেরই। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণও আগের আয়াতের আলোচনায় একই কথা বলে। অতিথিদের জবাব আসে ৫১:৩০ আয়াতে। এ লেখা থাকছে তাঁর তিনটি কাজ আর দুটি শব্দ নিয়েই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Aqbalat Without Taking a Step",
+          "bn": "পা না বাড়িয়েও আকবালাত"
+        },
+        "p": [
+          {
+            "en": "The first verb, aqbalat, ordinarily means she came forward. At-Tabari denies that sense here. This was not, he says, the coming of someone moving from one place to another, nor a shift from spot to spot; it is like a speaker saying aqbala yashtimuni, meaning he set about cursing me. On this reading aqbalat means she began. Al-Qurtubi reports the same denial after naming 'Ikrima and Qatada, and he gives the grammarian al-Farra' the same example: it is as when you say, he set about cursing me. Al-Baghawi gives it too, though under qila, it is said.",
+            "bn": "প্রথম ক্রিয়া আকবালাত, সাধারণ অর্থে: সে এগিয়ে এল। তাবারী এখানে এ অর্থ মানেন না। তাঁর কথায়, এটা এক জায়গা থেকে আরেক জায়গায় সরে আসা নয়, এক স্থান ছেড়ে অন্য স্থানে যাওয়াও নয়। এটা বরং কারও এই কথার মতো: আকবালা ইয়াশতিমুনী, অর্থাৎ সে আমাকে গালি দিতে শুরু করল। এ পাঠে আকবালাত মানে তিনি শুরু করলেন। কুরতুবী ইকরিমা ও কাতাদার নাম নেওয়ার পর একই কথা বলেন যে এটা স্থান বদলানো ছিল না। সঙ্গে ব্যাকরণবিদ ফাররার মুখে একই উদাহরণ আনেন: যেমন তুমি বলো, সে আমাকে গালি দিতে লাগল। বাগাভীও কথাটা আনেন, তবে 'বলা হয়' শব্দে।"
+          },
+          {
+            "en": "Al-Baghawi then supplies what she began: she set about wailing, akhadhat tuwalwil, as Allah reports of her, qalat ya waylata, she said, woe is me, in Hud 11:72. Two commentators read the verb as plain movement. Al-Muyassar writes that she came towards them, aqbalat nahwahum, in a cry. As-Sa'di glosses aqbalat with two words of his own: glad and rejoicing, farihatan mustabshiratan. So the verb holds two pictures. In one she stays where she is and breaks into a cry; in the other she advances towards the guests. The sources keep both, and so does this article.",
+            "bn": "তিনি কী শুরু করলেন, বাগাভী তা-ও বলে দেন: বিলাপ করতে লাগলেন, আখাযাত তুওয়ালউইল। যেমন সূরা হূদের ১১:৭২ আয়াতে আল্লাহ তাঁর কথা জানিয়েছেন: কালাত ইয়া ওয়াইলাতা, তিনি বললেন, হায় আমার কপাল! অন্য দুজন তাফসীরকার ক্রিয়াটিকে সোজা চলার অর্থেই নেন। মুয়াসসার লেখে, তিনি চিৎকার করতে করতে তাঁদের দিকে এগিয়ে এলেন, আকবালাত নাহওয়াহুম। সা'দী আকবালাতের পাশে নিজের দুটি শব্দ বসান: ফারিহাতান মুসতাবশিরাতান, খুশি হয়ে, আনন্দে উদ্ভাসিত হয়ে। ফলে একটি ক্রিয়ায় দুটি ছবি। একটিতে তিনি যেখানে ছিলেন সেখানেই চিৎকার করে ওঠেন। অন্যটিতে অতিথিদের দিকে এগিয়ে যান। সূত্রগুলো দুটিই রেখেছে, এ লেখাও তা-ই রাখছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Cry, a Moan, a Gathering",
+          "bn": "চিৎকার, আহাজারি, নাকি নারীর দল"
+        },
+        "p": [
+          {
+            "en": "Fi sarratin is the second question. The largest group of early voices reads sarra as a cry. Ibn Kathir glosses it as a great shout and a ranna, and lists those who said so: Ibn 'Abbas, Mujahid, 'Ikrima, Abu Salih, ad-Dahhak, Zayd ibn Aslam, ath-Thawri and as-Suddi. He adds what the cry was: her words ya waylata. At-Tabari's own gloss is a sayha, a shout, and he says the people of interpretation said the like. He gives it with chains from Ibn 'Abbas, twice, and from Mujahid, Ibn Sabit, Ibn Zayd and ad-Dahhak.",
+            "bn": "ফী সাররাতিন হলো দ্বিতীয় প্রশ্ন। প্রথম যুগের সবচেয়ে বড় দলটি সাররা মানে করেন চিৎকার। ইবন কাসীর এর ব্যাখ্যা দেন বিরাট চিৎকার আর রন্নাহ বলে, তারপর যাঁরা এ কথা বলেছেন তাঁদের নাম গোনেন: ইবন আব্বাস, মুজাহিদ, ইকরিমা, আবু সালিহ, দাহহাক, যায়দ ইবন আসলাম, সাওরী ও সুদ্দী। চিৎকারটা কী ছিল, তা-ও তিনি জুড়ে দেন: তাঁর মুখের ইয়া ওয়াইলাতা। তাবারী নিজে এর অর্থ করেন সাইহা, অর্থাৎ চিৎকার। তিনি বলেন, তাফসীরকারেরাও এমনই বলেছেন। ইবন আব্বাস থেকে দুটি সনদে, আর মুজাহিদ, ইবন সাবিত, ইবন যায়দ ও দাহহাক থেকে তিনি কথাটা বর্ণনা করেন।"
+          },
+          {
+            "en": "A second word sits close beside the first. Qatada, in at-Tabari's report, said she came forward in a ranna, and in another chain, aqbalat tarinnu, she came forward moaning. Al-Qurtubi pairs 'Ikrima with Qatada and gives their gloss as ranna and ta'awwuh, a moaning cry and the sound of ah. At-Tabari also records that some said the cry itself was awwah, with a short alif. Al-Qurtubi's own gloss joins sayha with dajja, clamour, from Ibn 'Abbas and others, and from the same root he takes sarir al-bab, the creak of a door.",
+            "bn": "প্রথম শব্দের খুব কাছেই আরেকটি শব্দ। তাবারীর বর্ণনায় কাতাদা বলেছেন, তিনি রন্নাহর মধ্যে এগিয়ে এলেন। আরেক সনদে: আকবালাত তারিন্নু, তিনি আহাজারি করতে করতে এলেন। কুরতুবী ইকরিমা ও কাতাদাকে এক সঙ্গে রেখে তাঁদের ব্যাখ্যা দেন রন্নাহ ও তাআউউহ, অর্থাৎ কাতর ধ্বনি আর আহ-উহ করা। তাবারী আরও জানান, কেউ কেউ বলেছেন, চিৎকারটা ছিল আওয়াহ, আলিফ ছোট করে। কুরতুবী নিজে সাইহার সঙ্গে জুড়ে দেন দাজ্জা, অর্থাৎ হৈচৈ, ইবন আব্বাস ও অন্যদের সূত্রে। একই ধাতু থেকে তিনি আনেন সারীরুল বাব, দরজার ক্যাঁচক্যাঁচ শব্দ।"
+          },
+          {
+            "en": "A third reading leaves sound behind. Al-Qurtubi reports under qila that fi sarratin means in a group of women who were listening to the angels' speech. He then quotes the lexicographer al-Jawhari, who lists three senses: sarra is clamour and shouting, sarra is a group, and sarra is intensity, from distress or the like. A line of Imru' al-Qays, al-Qurtubi notes, can bear all three senses. Ma'arif al-Qur'an keeps to sound: vociferation, clamour, the most vehement clamour of crying. It adds that sarir is the sound of a pen as it writes.",
+            "bn": "তৃতীয় পাঠ শব্দের দিক থেকে সরে যায়। কুরতুবী 'বলা হয়' দিয়ে আনেন যে ফী সাররাতিন মানে একদল নারীর মধ্যে, যারা ফেরেশতাদের কথা শুনছিল। এরপর তিনি অভিধানবিদ জাওহারীর উদ্ধৃতি দেন, যিনি শব্দটির তিনটি অর্থ গুনেছেন। সাররা মানে হৈচৈ ও চিৎকার, সাররা মানে দল, আর সাররা মানে কষ্ট বা এমন কিছু থেকে আসা তীব্রতা। কুরতুবী জানান, ইমরুল কায়সের একটি পঙ্‌ক্তিতে তিনটি অর্থই খাটে। মাআরিফুল কুরআন থাকে শব্দের অর্থেই: উচ্চকণ্ঠ, হৈচৈ, কান্নার সবচেয়ে তীব্র রোল। সঙ্গে যোগ করে, লেখার সময় কলমের যে আওয়াজ, তাকেও সারীর বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Cheek, Forehead or Fingertips",
+          "bn": "গাল, কপাল, নাকি আঙুলের ডগা"
+        },
+        "p": [
+          {
+            "en": "Fa-sakkat wajhaha: and she struck her face. At-Tabari opens this phrase by saying that the people of interpretation differed over what her striking meant and over which part of her face she struck. One side reads it as a slap across the face. At-Tabari reports Ibn 'Abbas saying of it, latamat, she slapped it. Al-Qurtubi and al-Baghawi both carry the same word from Ibn 'Abbas, and Ibn Kathir names him for it as well. On this side the verse's wajh, face, is taken in its ordinary sense, and the act is a slap.",
+            "bn": "ফাসাক্কাত ওয়াজহাহা: আর তিনি নিজের মুখে আঘাত করলেন। তাবারী এ অংশের শুরুতেই বলেন, এই আঘাতের অর্থ কী আর মুখের কোন জায়গায় আঘাত করেছিলেন, তা নিয়ে তাফসীরকারদের মধ্যে মতভেদ আছে। এক দল একে মুখে চড় মারা বলে পড়েন। তাবারী ইবন আব্বাস থেকে বর্ণনা করেন, তিনি এর অর্থ করেছেন লাতামাত, অর্থাৎ চড় মারলেন। কুরতুবী আর বাগাভীও ইবন আব্বাস থেকে এই শব্দটিই আনেন, ইবন কাসীরও এ মতের জন্য তাঁর নাম নেন। এ দলের কাছে আয়াতের ওয়াজহ, মানে মুখ, সাধারণ অর্থেই, আর কাজটি একটি চড়।"
+          },
+          {
+            "en": "Others narrow the face to the forehead. At-Tabari gives as-Suddi's account: when Jibril gave Sara the tidings of Ishaq and, after Ishaq, Ya'qub, she struck her forehead in wonder, and that is the meaning of the phrase. Mujahid said simply: her forehead. Ibn Sabit said, she did like this, and the narrator adds that Sufyan struck his own forehead with his hand to show it. Sufyan himself is reported saying that she put her hand on her forehead in wonder, and that sakk among the Arabs means striking. Ibn Kathir names Mujahid and Ibn Sabit for the forehead reading.",
+            "bn": "অন্যরা মুখ বলতে কপাল বোঝেন। তাবারী সুদ্দীর বর্ণনা আনেন: জিবরীল যখন সারাকে ইসহাকের আর ইসহাকের পরে ইয়াকুবের সুসংবাদ দিলেন, তখন তিনি বিস্ময়ে নিজের কপালে আঘাত করলেন। আয়াতের এই অংশের মানে এটাই। মুজাহিদ ছোট্ট করে বলেছেন: তাঁর কপাল। ইবন সাবিত বলেছেন, তিনি এভাবে করলেন। বর্ণনাকারী জানান, তা দেখাতে সুফিয়ান নিজের হাত নিজের কপালে মারলেন। সুফিয়ানের নিজের কথাও বর্ণিত আছে: তিনি বিস্ময়ে কপালে হাত রাখলেন, আর আরবদের কাছে সাক্ক মানে আঘাত করা। কপালের এই পাঠের জন্য ইবন কাসীর মুজাহিদ ও ইবন সাবিতের নাম নেন।"
+          },
+          {
+            "en": "A detail of the hand is reported too. At-Tabari adds under qad qila, it has been said, that she gathered her fingers and struck her forehead with them, and al-Baghawi credits the same to others, al-akharun, using the word jabin, brow. On the word itself, al-Qurtubi says that the root meaning of sakk is striking, and he quotes a line of rajaz verse to show it. Al-Baghawi is more exact: the root of sakk is striking one thing with something broad. Neither note settles which reading is right; the commentators set them down beside each other.",
+            "bn": "হাতের একটি খুঁটিনাটিও বর্ণিত হয়েছে। তাবারী 'বলা হয়েছে' কথাটি দিয়ে যোগ করেন, তিনি আঙুলগুলো জড়ো করে তা দিয়ে কপালে আঘাত করেছিলেন। বাগাভী একই কথা 'অন্যরা' বলে উল্লেখ করেন, আর কপালের জন্য ব্যবহার করেন জাবীন শব্দটি। শব্দের মূল অর্থ নিয়ে কুরতুবী বলেন, সাক্কের আসল অর্থ আঘাত করা, আর প্রমাণ হিসেবে রাজায ছন্দের একটি পঙ্‌ক্তি আনেন। বাগাভী আরও নির্দিষ্ট: সাক্ক মানে কোনো কিছুকে চওড়া কিছু দিয়ে আঘাত করা। কোন পাঠটি ঠিক, এর কোনোটিই তা মীমাংসা করে না। তাফসীরকারেরা মতগুলো পাশাপাশি রেখে দিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Astonishment, or a Glad Shock",
+          "bn": "বিস্ময়, নাকি খুশির ধাক্কা"
+        },
+        "p": [
+          {
+            "en": "What moved the hand? Most of the sources say wonder. Al-Muyassar: she slapped her face in wonder at this matter. Al-Baghawi: she struck her brow in wonder, ta'ajjuban. Al-Qurtubi: she struck her hand on her face 'ala 'adat an-niswan 'ind at-ta'ajjub, after the custom of women when astonished, and he credits this to Sufyan ath-Thawri and others. Ibn Kathir, after Ibn 'Abbas's slap, adds: in wonder, as women wonder at a strange matter. In at-Tabari, as-Suddi's report and Sufyan's both carry the same word. On this reading the gesture is astonishment at news beyond expectation.",
+            "bn": "হাত কেন উঠল? বেশির ভাগ সূত্রের জবাব: বিস্ময়ে। মুয়াসসার বলে, এ ব্যাপারে বিস্মিত হয়ে তিনি নিজের মুখে চড় মারলেন। বাগাভী বলেন, বিস্ময়ে তিনি কপালে আঘাত করলেন, তাআজ্জুবান। কুরতুবীর ভাষায়, বিস্মিত হলে নারীদের যে রীতি, সেভাবে তিনি নিজের মুখে হাত মারলেন। এ ব্যাখ্যা তিনি সুফিয়ান সাওরী ও অন্যদের নামে দেন। ইবন কাসীর ইবন আব্বাসের চড়ের কথার পর যোগ করেন: বিস্ময়ে, যেভাবে নারীরা কোনো অদ্ভুত ব্যাপারে বিস্মিত হন। তাবারীতে সুদ্দী ও সুফিয়ানের বর্ণনাতেও একই শব্দ। এ পাঠে ভঙ্গিটা প্রত্যাশার বাইরের খবরে বিস্ময়।"
+          },
+          {
+            "en": "As-Sa'di reads the scene differently. He has her come forward glad and rejoicing, and says the striking belongs to the kind of words and acts that occur among women at moments of happiness and the like, departing from what is natural and usual. Ma'arif al-Qur'an holds both strands: she was glad for herself, screamed without meaning to, and struck her forehead as women do when faced with something amazing. These phrases about women are the commentators' descriptions of a custom they knew, and they are reported here as theirs. The verse itself speaks of a single woman in a single moment, and makes no claim about women in general.",
+            "bn": "সা'দী দৃশ্যটা অন্যভাবে পড়েন। তাঁর বর্ণনায় তিনি এগিয়ে আসেন খুশি আর আনন্দ নিয়ে। আর মুখে আঘাত করাটা তাঁর মতে সেই ধরনের কথা ও কাজ, যা আনন্দের মুহূর্তে বা এমন সময়ে নারীদের মধ্যে ঘটে, স্বাভাবিক অভ্যাসের বাইরে গিয়ে। মাআরিফুল কুরআন দুটি সুতোই ধরে রাখে: নিজের জন্যও তিনি খুশি হয়েছিলেন, অজান্তে চিৎকার করে উঠেছিলেন, আর অবাক করা কিছুর সামনে নারীরা যেমন করেন, তেমনি কপালে আঘাত করেছিলেন। নারীদের নিয়ে এই কথাগুলো তাফসীরকারদের জানা এক রীতির বর্ণনা, এখানে তাঁদের কথা হিসেবেই উদ্ধৃত। আয়াত নিজে এক মুহূর্তে এক নারীর কথা বলে। নারীদের নিয়ে সাধারণ কোনো দাবি সেখানে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Question Hidden in Two Words",
+          "bn": "দুই শব্দে লুকোনো প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Her speech is two Arabic words, 'ajuzun 'aqim, an old woman, barren. Read alone they are a description; the commentators hear a question in them. At-Tabari explains that a verb has dropped out: she said, will she bear, atalidu, and the verb was left out because the speech points to it. Al-Baghawi gives the same reconstruction: will a barren old woman bear? Al-Qurtubi reports it in the same words and then adds the grammarian az-Zajjaj's version: she said, I am a barren old woman, so how shall I bear? Az-Zajjaj links it to her words in Hud: woe is me, shall I bear while I am an old woman?",
+            "bn": "তাঁর কথা আরবিতে মাত্র দুটি শব্দ: আজূযুন আকীম, বৃদ্ধা, বন্ধ্যা। আলাদা করে পড়লে এ শুধু এক বিবরণ, কিন্তু তাফসীরকারেরা এর ভেতরে একটি প্রশ্ন শোনেন। তাবারী ব্যাখ্যা করেন, এখানে একটি ক্রিয়া বাদ পড়েছে: তিনি বললেন, আতালিদু, সে কি সন্তান জন্ম দেবে? কথার ধারা নিজেই সেদিকে ইঙ্গিত করে বলে ক্রিয়াটি উহ্য রাখা হয়েছে। বাগাভীও একইভাবে বাক্যটা পূর্ণ করেন: বন্ধ্যা বৃদ্ধা কি সন্তান জন্ম দেবে? কুরতুবী একই শব্দে কথাটা আনেন, তারপর ব্যাকরণবিদ যাজ্জাজের পাঠ যোগ করেন: তিনি বললেন, আমি তো বন্ধ্যা বৃদ্ধা, আমি কীভাবে সন্তান জন্ম দেব? যাজ্জাজ এটাকে সূরা হূদে তাঁর কথার সঙ্গে মেলান: হায় আমার কপাল, আমি বৃদ্ধা হয়ে সন্তান জন্ম দেব?"
+          },
+          {
+            "en": "'Aqim is glossed by ad-Dahhak in two reports that at-Tabari carries: she who does not bear, and she who has no child. The commentators then carry the barrenness back through her life. Al-Baghawi notes that Sara had not borne a child before this. Ibn Kathir's Arabic gives her words as: how shall I bear when I am old, and even in my youth I was barren and did not conceive? Ma'arif al-Qur'an gives the same sense. Al-Muyassar packs it into one line: how shall I bear while I am an old, barren woman who does not bear? Her question is about means, and she names them exactly.",
+            "bn": "আকীম শব্দের ব্যাখ্যায় তাবারী দাহহাক থেকে দুটি বর্ণনা আনেন: যে নারী সন্তান জন্ম দেয় না, আর যে নারীর কোনো সন্তান নেই। তাফসীরকারেরা এরপর বন্ধ্যাত্বকে তাঁর গোটা জীবনের দিকে টেনে নেন। বাগাভী জানান, এর আগে সারার কোনো সন্তান হয়নি। ইবন কাসীরের আরবি তাফসীরে তাঁর কথা এভাবে: আমি বৃদ্ধা, কীভাবে সন্তান জন্ম দেব? যৌবনেও তো আমি বন্ধ্যা ছিলাম, গর্ভধারণ করিনি। মাআরিফুল কুরআনেও একই অর্থ। মুয়াসসার পুরোটা এক লাইনে বলে: আমি বৃদ্ধা, বন্ধ্যা, সন্তান হয় না, আমি কীভাবে জন্ম দেব? তাঁর প্রশ্নটা উপায় নিয়ে, আর উপায়ের ঘাটতিগুলো তিনি ঠিক ঠিক নাম ধরে বলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Barriers, Then a Third",
+          "bn": "দুই বাধা, তারপর তৃতীয়টি"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di counts what her two words contain. She is old, having reached an age at which women do not bear; and beyond that she is barren, her womb never fit for bearing at all. So there are two barriers, he says, each of which on its own would prevent a child. The third she names in Surah Hud, in her words wa-hadha ba'li shaykha, and this my husband is an old man (11:72). The scene is told at greater length in 11:71 to 11:73, and in 15:53 to 15:55 the question comes from Ibrahim (AS) himself; this article only points to them.",
+            "bn": "তাঁর দুটি শব্দে কী আছে, সা'দী তা গুনে দেখান। তিনি বৃদ্ধা, এমন বয়সে পৌঁছেছেন যখন নারীদের সন্তান হয় না। তার উপর তিনি বন্ধ্যা, তাঁর গর্ভ কখনোই সন্তান ধারণের উপযুক্ত ছিল না। তাই সা'দীর ভাষায় এখানে দুটি বাধা, যার প্রতিটি একাই সন্তান হওয়া ঠেকাতে যথেষ্ট। তৃতীয় বাধার কথা তিনি বলেছেন সূরা হূদে: ওয়া হাযা বা'লী শাইখা, আর এই আমার স্বামী, তিনিও বৃদ্ধ (১১:৭২)। দৃশ্যটি আরও বিস্তারে এসেছে ১১:৭১ থেকে ১১:৭৩ আয়াতে। আর ১৫:৫৩ থেকে ১৫:৫৫ আয়াতে প্রশ্নটা করেছেন ইবরাহীম (আঃ) নিজে। এ লেখা শুধু সেদিকে ইঙ্গিত করে রাখছে।"
+          },
+          {
+            "en": "What the verse makes plain is enough: the obstacles are real, and she says so without softening them. She does not argue with the guests or turn away from the news; she states what stands in its way. The guests' reply in 51:30 disputes neither her age nor her barrenness. It says kadhaliki qala rabbuki, thus has your Lord said, and closes on two of His names, the Wise and the Knowing.",
+            "bn": "আয়াত নিজে যা স্পষ্ট করে, সেটুকুই যথেষ্ট: বাধাগুলো সত্যি, আর তিনি তা একটুও নরম না করে মুখে বলেছেন। অতিথিদের সঙ্গে তিনি তর্ক করেননি, খবর থেকে মুখও ফিরিয়ে নেননি। শুধু বলেছেন, পথে কী কী বাধা দাঁড়িয়ে আছে। ৫১:৩০ আয়াতে অতিথিদের জবাব তাঁর বয়স বা বন্ধ্যাত্ব কোনোটাই অস্বীকার করে না। তাঁরা শুধু বলেন, কাযালিকি কালা রাব্বুকি, তোমার রব এমনই বলেছেন, আর শেষ করেন তাঁর দুটি নামে: প্রজ্ঞাময়, সর্বজ্ঞ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Honouring Sara's Astonishment",
+          "bn": "সারার বিস্ময়ের মর্যাদা"
+        },
+        "p": [
+          {
+            "en": "The commentators speak of Sara with respect, and Ma'arif al-Qur'an calls her Sayyidah Sarah. None of the sources mocks her cry or faults her question, and nothing of the kind should be read into them. Hers is the response of a woman hearing news that her own body had ruled out for a lifetime; whether it came from wonder or from joy, the commentators differ, and both are human. The verse describes what it describes, one woman's response at one moment, and it licenses nothing against any living person: no ridicule of anyone's reaction, and no generalisation about women made in the Qur'an's name.",
+            "bn": "তাফসীরকারেরা সারার কথা বলেন সম্মানের সঙ্গে, মাআরিফুল কুরআন তাঁকে ডাকে সাইয়িদা সারা বলে। কোনো সূত্রই তাঁর চিৎকার নিয়ে ঠাট্টা করেনি, তাঁর প্রশ্নে দোষও ধরেনি। তাঁদের কথায় এমন কিছু পড়ে নেওয়াও ঠিক নয়। সারা জীবন যে খবর তাঁর শরীরই অসম্ভব করে রেখেছিল, তা শুনে একজন নারী যেভাবে সাড়া দেন, এ তা-ই। সাড়াটা বিস্ময় থেকে, নাকি আনন্দ থেকে, তাফসীরকারদের মধ্যে মতভেদ আছে, আর দুটোই মানুষের স্বভাব। আয়াত যা বর্ণনা করে তা-ই বর্ণনা করে: এক মুহূর্তে এক নারীর প্রতিক্রিয়া। কোনো জীবিত মানুষের বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না। কারও প্রতিক্রিয়া নিয়ে বিদ্রূপের নয়, কুরআনের নামে নারীদের নিয়ে ঢালাও মন্তব্যেরও নয়।"
+          },
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it, so none is quoted here. What remains is the shape of the scene. Ibrahim (AS) has been told of a son; his wife hears it, cries out, strikes her face and names her two barriers aloud. The reader is asked neither to admire her doubt nor to blame it. The answer that follows is not an argument about age or the body but a reminder of who has spoken. That is the turn the next verse makes, and the turn left for the reader to make in the hopes that seem closed to them.",
+            "bn": "এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস জুড়ে দেয়নি, তাই এখানে কোনো হাদীস উদ্ধৃত হয়নি। যা থাকে, তা দৃশ্যটির গড়ন। ইবরাহীম (আঃ)-কে পুত্রের খবর দেওয়া হয়েছে। তাঁর স্ত্রী তা শুনে চিৎকার করে ওঠেন, মুখে আঘাত করেন, আর নিজের দুটি বাধার কথা জোরে বলে ফেলেন। পাঠককে তাঁর সংশয়ের প্রশংসা করতে বলা হচ্ছে না, দোষ দিতেও না। পরের জবাবটা বয়স বা শরীর নিয়ে কোনো যুক্তি নয়, বরং মনে করিয়ে দেওয়া যে কথাটা কে বলেছেন। পরের আয়াত এই মোড়টাই নেয়। আর যে আশাগুলো বন্ধ মনে হয়, সেখানে এই মোড় নেওয়ার কাজটা পাঠকের।"
+          }
+        ]
+      }
+    ]
+  },
   "51:32": {
     "sections": [
       {

@@ -54849,6 +54849,24 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let the trials of this life refine you while refining is still possible, and answer the warning of the Fire with repentance, not with questions about its date.",
     "lessonBn": "দুনিয়ার পরীক্ষাগুলোকে আপনাকে খাঁটি করতে দিন, যতক্ষণ খাঁটি হওয়ার সুযোগ আছে। আর জাহান্নামের সতর্কবাণীর জবাব দিন তওবা দিয়ে, তার তারিখ নিয়ে প্রশ্ন তুলে নয়।"
+  },
+  "51:29": {
+    "reflectionEn": "An old woman hears that she will have a son. The verse draws her answer in three quick strokes: she comes forward with a cry, she strikes her face, and she says what an honest person would say, an old woman, and barren. She does not pretend the news is easy to believe. She names the two facts that make it impossible by every ordinary measure. The guests' reply, in the next verse, does not deny either fact. It points past them to the One who has said it. When good news reaches me that my circumstances seem to rule out, do I let my list of obstacles have the last word, or do I set that list beside what my Lord has said?",
+    "reflectionBn": "এক বৃদ্ধা শুনলেন, তাঁর ছেলে হবে। আয়াতটি তিনটি দ্রুত রেখায় তাঁর সাড়া এঁকে দেয়: চিৎকার করে এগিয়ে আসা, নিজের মুখে আঘাত করা, আর এমন একটি কথা বলা যা যে-কোনো সৎ মানুষই বলত: বৃদ্ধা, তার উপর বন্ধ্যা। খবরটা সহজে বিশ্বাস করার ভান তিনি করেননি। সাধারণ হিসাবে যে দুটি বাস্তবতা একে অসম্ভব করে দেয়, সোজাসুজি সে দুটির নাম নিয়েছেন। পরের আয়াতে অতিথিদের জবাব এর কোনোটিই অস্বীকার করে না। বরং দুটিকে পেরিয়ে দেখিয়ে দেয় তাঁর দিকে, যিনি কথাটা বলেছেন। আমার অবস্থা যে সুসংবাদকে অসম্ভব বলে মনে হয়, তা যখন আমার কাছে আসে, তখন কি আমি বাধার তালিকাকেই শেষ কথা বলতে দিই? নাকি সেই তালিকা আমার রব যা বলেছেন তার পাশে রেখে দেখি?",
+    "pointsEn": [
+      "Which hope have I quietly shelved because my circumstances seem to rule it out?",
+      "When I list the reasons something cannot happen, do I also remember who decides what happens?",
+      "Can I say my doubts honestly before Allah, as plainly as she named hers, without letting them harden into despair?",
+      "When someone else receives news that seems too good for their situation, do I meet their surprise with respect, or with a smirk?"
+    ],
+    "pointsBn": [
+      "অবস্থা অনুকূল নয় বলে কোন আশাটা আমি চুপচাপ তুলে রেখেছি?",
+      "কোনো কিছু কেন হতে পারে না, তার কারণ গুনতে গিয়ে আমি কি মনে রাখি যে কী হবে তা ঠিক করেন কে?",
+      "তিনি যেমন খোলাখুলি নিজের বাধাগুলোর নাম নিয়েছিলেন, আমিও কি আল্লাহর সামনে আমার সংশয় তেমন সততায় বলতে পারি, তাকে নিরাশায় জমে যেতে না দিয়ে?",
+      "অন্য কারও কাছে তার অবস্থার তুলনায় অবিশ্বাস্য কোনো সুখবর এলে তার বিস্ময়কে আমি কি সম্মানের সঙ্গে নিই, নাকি ঠোঁট বাঁকিয়ে?"
+    ],
+    "lessonEn": "Name your obstacles honestly, but let what Allah has said, not your list of what seems impossible, have the last word.",
+    "lessonBn": "নিজের বাধাগুলোর কথা সৎভাবে বলুন, তবে শেষ কথা যেন হয় আল্লাহ যা বলেছেন তা, অসম্ভবের তালিকা নয়।"
   }
 };
 
