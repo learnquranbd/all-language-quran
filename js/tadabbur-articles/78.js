@@ -299,6 +299,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "78:8": {
+    "sections": [
+      {
+        "h": {
+          "en": "From Mountains to the Listener",
+          "bn": "পাহাড় থেকে শ্রোতার দিকে"
+        },
+        "p": [
+          {
+            "en": "Wa-khalaqnakum azwaja: and We created you in pairs. In Arabic it is two words. The first fuses verb, subject and object into a single word, khalaqna-kum, We created you; the second, azwaja, says how. It is the third of the reminders that follow the double warning of 78:4 and 78:5, and the first that is about people rather than the ground under them. Ibn Kathir's abridged English text names what the whole run is for in a single line: proof of Allah's ability to do whatever He wishes concerning the Hereafter.",
+            "bn": "ওয়া খালাকনাকুম আযওয়াজা: আর আমি তোমাদের সৃষ্টি করেছি জোড়ায় জোড়ায়। আরবিতে মাত্র দুটি শব্দ। প্রথম শব্দে ক্রিয়া, কর্তা আর কর্ম মিলে এক হয়ে গেছে: খালাকনা-কুম, আমি তোমাদের সৃষ্টি করেছি। দ্বিতীয় শব্দ আযওয়াজা বলে দেয়, কীভাবে। ৭৮:৪ ও ৭৮:৫ আয়াতের দুবারের হুঁশিয়ারির পর যে স্মরণগুলো আসে, এটি তার তৃতীয়। আগের দুটি ছিল পায়ের নিচের মাটি নিয়ে, এটিই প্রথম মানুষকে নিয়ে। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি পাঠ গোটা ধারার উদ্দেশ্য এক কথায় বলে দেয়: আখিরাতের ব্যাপারে আল্লাহ যা চান তা-ই করতে পারেন, এ তারই প্রমাণ।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, commenting on 78:4 to 78:8 as a single block, names the aim of the run: the Qur'an points to demonstrations of His power to prove that it is not impossible for Allah to destroy this entire world and re-create it once again. Among them it lists the creation of earth, mountains, human beings, males and females. The hinge between threat and proof is treated in the article on 78:3, and the earth as a resting place has its own at 78:6. The list now reaches the people who are listening to it.",
+            "bn": "মাআরিফুল কুরআন ৭৮:৪ থেকে ৭৮:৮ পর্যন্ত এক সঙ্গে আলোচনা করে এই ধারার উদ্দেশ্যটা বলে দেয়। কুরআন আল্লাহর ক্ষমতার নানা নিদর্শনের দিকে ইশারা করছে, যাতে বোঝা যায়, গোটা দুনিয়া ধ্বংস করে আবার নতুন করে সৃষ্টি করা তাঁর পক্ষে অসম্ভব নয়। সেই নিদর্শনের তালিকায় সে গুনে দেয় যমীন, পাহাড়, মানুষ, নারী ও পুরুষের সৃষ্টি। হুমকি আর প্রমাণের মাঝের সেই মোড় নিয়ে কথা হয়েছে ৭৮:৩ আয়াতের প্রবন্ধে, আর শয্যার মতো যমীনের আলাদা প্রবন্ধ আছে ৭৮:৬ আয়াতে। তালিকা এবার পৌঁছে যায় সেই মানুষদের কাছে, যারা নিজেরাই এ কথা শুনছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Still Inside the Question",
+          "bn": "প্রশ্নটা এখনো চলছে"
+        },
+        "p": [
+          {
+            "en": "The verse has no question word of its own, yet the Muyassar ends its one-line gloss with a question mark: and created you kinds, male and female? The wa joins it to the question that opened at 78:6, have We not made the earth a resting place, so the hearer is still being asked rather than told. A question of this kind presses for an answer that can go in only a single direction. It asks about something no hearer could deny, and builds the argument on exactly what he already grants.",
+            "bn": "আয়াতে আলাদা কোনো প্রশ্নবোধক শব্দ নেই। তবু মুয়াসসার তার এক লাইনের ব্যাখ্যা শেষ করে প্রশ্নচিহ্ন দিয়ে: আর তোমাদের সৃষ্টি করেছি নানা প্রকারে, নারী ও পুরুষ? শুরুর 'ওয়া' শব্দটি আয়াতটিকে জুড়ে দেয় ৭৮:৬ আয়াতে শুরু হওয়া প্রশ্নের সঙ্গে: আমি কি যমীনকে শয্যা বানাইনি? ফলে শ্রোতাকে এখনো কিছু জানানো হচ্ছে না, জিজ্ঞেস করা হচ্ছে। এমন প্রশ্নের জবাব একদিকেই যেতে পারে। যা কোনো শ্রোতা অস্বীকার করতে পারে না, প্রশ্নটা ঠিক সেটা নিয়েই। আর সে নিজে যা মেনে নেয়, যুক্তিটা দাঁড়িয়ে থাকে সেই ভিতের উপর।"
+          },
+          {
+            "en": "The verb changes as well. The earth was 'made', naj'al from ja'ala, and the sleep, night and day that follow in 78:9 to 78:11 are each 'made' with the same verb. Here alone in this stretch the word is khalaqna, We created, and its object is the hearers themselves. Things set in place give way for a moment to persons brought into being. The direct 'you' runs on through the passage and is noted again at 78:12, where the heavens are built above you. Here it lands closest of all, on the listener's own birth.",
+            "bn": "ক্রিয়াও বদলে যায়। যমীনের বেলায় শব্দ ছিল 'নাজআল', জাআলা থেকে, মানে বানানো। পরে ৭৮:৯ থেকে ৭৮:১১ আয়াতে ঘুম, রাত আর দিনের বেলাতেও প্রতিবার সেই একই ক্রিয়া। এই অংশে শুধু এখানেই শব্দটা 'খালাকনা', আমি সৃষ্টি করেছি, আর তার কর্ম শ্রোতারা নিজেরাই। জায়গামতো বসানো জিনিসের কথা এক মুহূর্তের জন্য থেমে যায়, সামনে আসে অস্তিত্বে আনা মানুষ। সরাসরি 'তোমরা' সম্বোধন গোটা অংশ জুড়ে চলতে থাকে। ৭৮:১২ আয়াতে আবার তা চোখে পড়ে, যেখানে আকাশ বানানো হয়েছে তোমাদের উপরে। এখানে সম্বোধনটা এসে পড়ে সবচেয়ে কাছে, শ্রোতার নিজের জন্মের উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Male and Female, One Kind",
+          "bn": "নারী ও পুরুষ, একই জাত"
+        },
+        "p": [
+          {
+            "en": "What does azwaj mean here? The shortest answers share a core. Ibn Kathir's Arabic text glosses it in two words, dhakaran wa untha, male and female. Al-Baghawi writes asnafan dhukuran wa inathan, kinds, males and females. The Muyassar has kinds, male and female, and al-Qurtubi opens with the same pair: asnafan, kinds, meaning male and female. Four commentators, four short clauses, and each of them puts the two sexes at the centre of the word. For all four the plain sense of the verse is the human pair.",
+            "bn": "এখানে আযওয়াজ মানে কী? সবচেয়ে ছোট জবাবগুলো একই কেন্দ্রে মেলে। ইবন কাসীরের আরবি পাঠ দুই শব্দে অর্থ বলে দেয়: যাকারান ওয়া উনসা, পুরুষ ও নারী। বাগাভী লেখেন: আসনাফান যুকূরান ওয়া ইনাসান, নানা প্রকার, পুরুষ ও নারী। মুয়াসসারেও আছে নানা প্রকার, পুরুষ ও নারী। কুরতুবীও শুরু করেন একই জোড় দিয়ে: আসনাফ, প্রকারভেদ, অর্থাৎ পুরুষ ও নারী। চারজন মুফাসসির, চারটি ছোট বাক্য, আর প্রত্যেকে শব্দটির কেন্দ্রে রাখেন দুই লিঙ্গকে। চারজনের কাছেই আয়াতের সরল অর্থ মানুষের জোড়।"
+          },
+          {
+            "en": "As-Sa'di adds a phrase the others leave unsaid: dhukuran wa inathan min jinsin wahid, males and females of one kind. The pair is not two different creatures yoked together but two forms of a single nature. In his commentary the next words follow directly from that phrase: so that each may find rest in the other. Ibn Kathir points to a related verse, 30:21, on mates created for you from yourselves. 'From yourselves' there and 'of one kind' here lean the same way, towards a likeness that makes nearness possible.",
+            "bn": "সা'দী এমন একটি কথা যোগ করেন, যা অন্যরা বলেননি: যুকূরান ওয়া ইনাসান মিন জিনসিন ওয়াহিদ, একই জাতের পুরুষ ও নারী। জোড়টা তাহলে দুই আলাদা প্রাণীকে এক জোয়ালে বাঁধা নয়। এক স্বভাবেরই দুই রূপ। তাঁর ব্যাখ্যায় পরের কথাটা আসে এই বাক্য থেকে সোজা: যাতে একজন অন্যজনের কাছে প্রশান্তি পায়। ইবন কাসীর এর সঙ্গে মিলিয়ে দেখান ৩০:২১ আয়াত, যেখানে তোমাদের মধ্য থেকেই তোমাদের সঙ্গী সৃষ্টির কথা আছে। সেখানে 'তোমাদের মধ্য থেকে', এখানে 'একই জাতের'। দুটোই ঝোঁকে একই দিকে: এমন মিল, যা কাছে আসা সম্ভব করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tall and Short, Plain and Fair",
+          "bn": "লম্বা-খাটো, সাদামাটা-সুশ্রী"
+        },
+        "p": [
+          {
+            "en": "At-Tabari keeps male and female but does not stop there. His gloss reads: dhukranan wa inathan, wa tiwalan wa qisaran, aw dhawi damamatin wa jamal, males and females, tall and short, or people of plainness and of beauty. On this reading azwaj means sorts that come in contrasting pairs, and the sexes are the first such pair among several. He then sets the verse beside 37:22, 'those who did wrong and their azwaj', as a like use of the word; the English translation in this app renders azwajahum there as 'their kinds'.",
+            "bn": "তাবারী পুরুষ ও নারীর কথা রাখেন, কিন্তু সেখানে থামেন না। তাঁর ব্যাখ্যা: যুকরানান ওয়া ইনাসান, ওয়া তিওয়ালান ওয়া কিসারান, আও যাওয়ী দামামাতিন ওয়া জামাল। অর্থাৎ পুরুষ ও নারী, লম্বা ও খাটো, কিংবা সাদামাটা চেহারার ও সুন্দর চেহারার মানুষ। এ ব্যাখ্যায় আযওয়াজ মানে এমন সব প্রকার, যারা বিপরীত জোড়ায় আসে। নারী-পুরুষ সেসব জোড়ার প্রথমটি মাত্র। এরপর তিনি আয়াতটিকে রাখেন ৩৭:২২ আয়াতের পাশে, 'যারা জুলুম করেছে আর তাদের আযওয়াজ', শব্দটির একই রকম ব্যবহার হিসেবে। এই অ্যাপের ইংরেজি অনুবাদ সেখানে আযওয়াজাহুম শব্দকে লিখেছে 'তাদের সমগোত্রীয়রা'।"
+          },
+          {
+            "en": "Al-Qurtubi records wider readings after his own, each under qila, it was said. One says alwanan, colours. Another says that every pair enters the verse, ugly and fair, tall and short, and gives a reason: so that conditions differ and reflection takes place, and the one who is favoured gives thanks while the one less favoured is patient. In the text fetched for this verse he adopts neither 'it was said' reading. He reports them after giving kinds, male and female, as the meaning.",
+            "bn": "কুরতুবী নিজের ব্যাখ্যার পর আরও বিস্তৃত কিছু মত উল্লেখ করেন, প্রতিটি 'কীলা', বলা হয়েছে, দিয়ে। একটি মত বলে: আলওয়ান, নানা রং। আরেকটি মত বলে, সব রকম জোড়াই এ আয়াতের আওতায় পড়ে, অসুন্দর ও সুন্দর, লম্বা ও খাটো। কারণও সে মত দেয়: যাতে অবস্থা ভিন্ন হয়, আর মানুষ তা থেকে শিক্ষা নেয়। যাকে বেশি দেওয়া হয়েছে সে শোকর করে, যাকে কম দেওয়া হয়েছে সে সবর করে। এ আয়াতের যে পাঠ আনা হয়েছে, তাতে কুরতুবী 'বলা হয়েছে' দিয়ে আনা কোনো মতই নিজের বলে গ্রহণ করেননি। তিনি অর্থ হিসেবে আগে দিয়েছেন প্রকারভেদ, পুরুষ ও নারী, তারপর এগুলো উল্লেখ করেছেন।"
+          },
+          {
+            "en": "So the commentators stand at two widths. Ibn Kathir, al-Baghawi, the Muyassar and as-Sa'di keep azwaj to the male and female pair. At-Tabari widens it in his own voice to height and looks, and al-Qurtubi reports a still wider reading, colours and every contrast, without making it his. The verse is two words long and carries both. This article does not choose between them, and what follows draws on each reading only in the form its holder gave it.",
+            "bn": "মুফাসসিরেরা তাহলে দুই রকম পরিসরে দাঁড়িয়ে। ইবন কাসীর, বাগাভী, মুয়াসসার আর সা'দী আযওয়াজকে পুরুষ-নারীর জোড়ের মধ্যে রাখেন। তাবারী নিজের কথায় একে টেনে নেন উচ্চতা আর চেহারা পর্যন্ত। কুরতুবী আরও বিস্তৃত একটি মত উল্লেখ করেন, নানা রং আর সব রকম বৈপরীত্য, তবে নিজের মত বানান না। আয়াতটি দুই শব্দের, দুটো অর্থই তাতে ধরে। এ প্রবন্ধ কোনো একটিকে বেছে নেয় না। সামনে যা আসবে, তাতে প্রতিটি ব্যাখ্যা নেওয়া হবে ঠিক সেভাবে, যেভাবে তার প্রবক্তা দিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Pairing Is For",
+          "bn": "জোড় কেন, কীসের জন্য"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir explains the purpose in the same breath as the meaning: male and female, each of them enjoying the other, and by this means procreation comes about. Then he cites 30:21, the verse on mates created from yourselves with affection and mercy placed between them, as a parallel. His order runs from the pair, to the enjoyment each has of the other, to the children who follow. The rest and affection of ar-Rum are not spelled out in his own words here; he lets the cited verse carry them.",
+            "bn": "ইবন কাসীর অর্থ বলার সঙ্গে সঙ্গেই উদ্দেশ্যও বলে দেন: পুরুষ ও নারী, একজন অন্যজনের কাছ থেকে আনন্দ পায়, আর এর মাধ্যমেই বংশধারা চলে। তারপর মিল হিসেবে তিনি উল্লেখ করেন ৩০:২১ আয়াত, যেখানে তোমাদের মধ্য থেকেই সঙ্গী সৃষ্টি আর তোমাদের মাঝে ভালোবাসা ও দয়া রেখে দেওয়ার কথা আছে। তাঁর ক্রম এমন: প্রথমে জোড়, তারপর একে অন্যের কাছে পাওয়া আনন্দ, তারপর সন্তান। সূরা রূমের প্রশান্তি আর ভালোবাসার কথা তিনি এখানে নিজের ভাষায় খুলে বলেননি। উদ্ধৃত আয়াতটিই সে কথা বহন করে।"
+          },
+          {
+            "en": "As-Sa'di gives the same goods in a different order. First rest: li-yaskuna kullun minhuma ila al-akhar, so that each may find rest in the other. Then fa-takuna al-mawaddatu wa-r-rahma, and so there come affection and mercy. Then wa-tansha'u 'anhuma adh-dhurriyya, and offspring arise from the two of them. Last, he notes that within this lies a favour Allah reminds them of, the pleasure of marriage. He names that pleasure plainly and briefly, as a gift, and moves on, and so does this article.",
+            "bn": "সা'দী একই নিয়ামতগুলো বলেন ভিন্ন ক্রমে। প্রথমে প্রশান্তি: লি ইয়াসকুনা কুল্লুন মিনহুমা ইলাল আখার, যাতে একজন অন্যজনের কাছে প্রশান্তি পায়। তারপর ফাতাকূনাল মাওয়াদ্দাতু ওয়ার রাহমা, ফলে আসে ভালোবাসা আর দয়া। তারপর ওয়া তানশাউ আনহুমায যুররিয়্যা, আর দুজন থেকে জন্ম নেয় সন্তান। শেষে তিনি বলেন, এর ভেতরেই আছে এক অনুগ্রহ, যা আল্লাহ মনে করিয়ে দিচ্ছেন: দাম্পত্যের আনন্দ। সে আনন্দের কথা তিনি বলেন সোজাসুজি, অল্প কথায়, দান হিসেবে, তারপর এগিয়ে যান। এ প্রবন্ধও তা-ই করে।"
+          },
+          {
+            "en": "The two differ in emphasis, not in substance. Ibn Kathir leads with the shared enjoyment and the continuance of the race, and reaches rest through the verse he cites. As-Sa'di leads with rest, and lets rest give rise to affection, mercy and children. Neither treats the pairing as a mere means to numbers, and neither treats it as a private pleasure that bears no fruit. Both tie it to a sign, and in this surah it stands in a run of proofs.",
+            "bn": "দুজনের পার্থক্য জোরের জায়গায়, মূল কথায় নয়। ইবন কাসীর শুরু করেন পারস্পরিক আনন্দ আর বংশধারা দিয়ে, প্রশান্তিতে পৌঁছান উদ্ধৃত আয়াতের মাধ্যমে। সা'দী শুরু করেন প্রশান্তি দিয়ে, আর সেই প্রশান্তি থেকেই আসে ভালোবাসা, দয়া আর সন্তান। কেউই এই জোড়কে শুধু সংখ্যা বাড়ানোর উপায় মনে করেন না। আবার ফলহীন একান্ত ভোগ হিসেবেও দেখেন না। দুজনেই একে বাঁধেন নিদর্শনের সঙ্গে। আর এ সূরায় আয়াতটির জায়গা প্রমাণের এক সারির ভেতরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Thanks and Patience, Not Rank",
+          "bn": "শোকর আর সবর, মর্যাদার মাপ নয়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi's reported line, that differences exist so the favoured may give thanks and the less favoured be patient, is easy to misuse. It is a reading he relays under 'it was said', not a view he states as his own, and it speaks of conditions given by Allah, not of worth earned by anyone. Height and looks are not deeds. Nothing in it ranks men above women or women above men, and nothing in it licenses judging a person's standing with Allah by the face or frame they were born with.",
+            "bn": "কুরতুবীর উল্লেখ করা কথাটি, যে ভিন্নতা আছে যাতে বেশি-পাওয়া মানুষ শোকর করে আর কম-পাওয়া মানুষ সবর করে, সহজেই ভুলভাবে ব্যবহার হতে পারে। কথাটি তিনি এনেছেন 'বলা হয়েছে' দিয়ে, নিজের মত হিসেবে বলেননি। আর কথাটি আল্লাহর দেওয়া অবস্থা নিয়ে, কারও অর্জিত মর্যাদা নিয়ে নয়। উচ্চতা বা চেহারা কারও আমল নয়। এখানে পুরুষকে নারীর উপরে বা নারীকে পুরুষের উপরে রাখার কিছু নেই। জন্মসূত্রে পাওয়া মুখ বা দেহের গড়ন দেখে আল্লাহর কাছে কারও অবস্থান বিচার করার অনুমতিও এতে নেই।"
+          },
+          {
+            "en": "Read on its own terms, the line asks something of both sides. Whoever has more of what people admire is asked for thanks, and thanks leaves no room for pride, since it admits the thing was given. Whoever has less is asked for patience, not resentment. Each is tested by the side of the pair he did not choose. The verse describes how people were created; it licenses no mockery or contempt for anyone, living or dead, on account of how they were made.",
+            "bn": "কথাটিকে তার নিজের জায়গায় রেখে পড়লে দেখা যায়, দুই পক্ষের কাছেই তার দাবি আছে। মানুষ যা পছন্দ করে, তার বেশি যে পেয়েছে, তার কাছে চাওয়া হয় শোকর। আর শোকরে অহংকারের জায়গা থাকে না, কারণ শোকর মানেই স্বীকার করা যে জিনিসটা দেওয়া হয়েছে। যে কম পেয়েছে, তার কাছে চাওয়া হয় সবর, ক্ষোভ নয়। জোড়ের যে পাশ কেউ নিজে বেছে নেয়নি, সেটা দিয়েই তার পরীক্ষা। আয়াতটি বর্ণনা করে মানুষকে কীভাবে সৃষ্টি করা হয়েছে। গড়নের কারণে জীবিত বা মৃত কাউকে ঠাট্টা বা তুচ্ছ করার অনুমতি এতে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Argument Built From Gifts",
+          "bn": "দান দিয়ে গড়া যুক্তি"
+        },
+        "p": [
+          {
+            "en": "The commentaries fetched for this verse describe its work in two registers. Ibn Kathir's English text and Ma'arif al-Qur'an read the whole run as proof: He who made the earth, the mountains and the human pair can bring the dead back. As-Sa'di's word, when he reaches the pleasure of marriage, is imtinan, a reminder of favour. The two do not compete. An argument made out of gifts asks the hearer to accept the Giver's power and His kindness in the same moment, and to answer both.",
+            "bn": "এ আয়াতের জন্য যেসব তাফসীর আনা হয়েছে, সেগুলো আয়াতটির কাজকে দেখে দুই সুরে। ইবন কাসীরের ইংরেজি পাঠ আর মাআরিফুল কুরআন গোটা ধারাটিকে পড়ে প্রমাণ হিসেবে: যিনি যমীন, পাহাড় আর মানুষের জোড় বানিয়েছেন, তিনি মৃতকে ফিরিয়ে আনতে পারেন। সা'দী দাম্পত্যের আনন্দের কথায় এসে যে শব্দ ব্যবহার করেন, তা 'ইমতিনান', অনুগ্রহের কথা মনে করিয়ে দেওয়া। দুটোর মধ্যে কোনো টানাপোড়েন নেই। দান দিয়ে গড়া যুক্তি শ্রোতার কাছে একসঙ্গে দুটো জিনিস চায়: দাতার ক্ষমতা মেনে নেওয়া আর তাঁর দয়া মেনে নেওয়া, আর দুটোরই জবাব দেওয়া।"
+          },
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it or reports an occasion of revelation, so this article quotes no narration. The commentators' cross-references stay inside the Qur'an: 30:21 from Ibn Kathir and 37:22 from at-Tabari. That suits a verse whose evidence is meant to be seen without a report. Every hearer of 78:8 had a father and a mother. He could test the claim against his own family, and against the faces of his own children.",
+            "bn": "এ আয়াতের জন্য আনা কোনো তাফসীরেই আয়াতটির সঙ্গে কোনো হাদীস যুক্ত করা হয়নি, নাযিলের কোনো প্রেক্ষাপটও বলা হয়নি। তাই এ প্রবন্ধ কোনো বর্ণনা উদ্ধৃত করে না। মুফাসসিরদের দেওয়া সূত্রগুলো কুরআনের ভেতরেই থাকে: ইবন কাসীরের ৩০:২১, তাবারীর ৩৭:২২। যে আয়াতের প্রমাণ কোনো বর্ণনা ছাড়াই চোখে দেখার কথা, তার জন্য এটাই মানানসই। ৭৮:৮ আয়াতের প্রত্যেক শ্রোতার একজন বাবা ছিলেন, একজন মা ছিলেন। দাবিটা সে মিলিয়ে দেখতে পারত নিজের পরিবারের সঙ্গে, নিজের সন্তানদের মুখের সঙ্গে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Counting Yourself Among the Signs",
+          "bn": "নিজেকেও নিদর্শনের তালিকায় ধরা"
+        },
+        "p": [
+          {
+            "en": "The earth lies under you and the mountains stand at a distance; this verse comes closer than either. It asks you to look at the plain fact that you exist as one of a pair, were born of a pair, and may be joined to another. The deniers in 78:3 disputed whether the dead would rise. The verse answers by pointing at their own beginnings: two people, who did not design a child's face or height, and from whom that child came all the same.",
+            "bn": "যমীন আপনার পায়ের নিচে, পাহাড় দূরে দাঁড়িয়ে। এ আয়াত দুটোর চেয়েই কাছে আসে। এটি আপনাকে তাকাতে বলে একটি সরল সত্যের দিকে: আপনি নিজে এক জোড়ের একজন, জন্মেছেন এক জোড় থেকে, হয়তো আরেকজনের সঙ্গে জোড় বেঁধেছেন। ৭৮:৩ আয়াতের অস্বীকারকারীরা তর্ক করত, মৃতরা আবার উঠবে কি না। আয়াতটি জবাব দেয় তাদের নিজেদের শুরুর দিকে আঙুল তুলে। দুজন মানুষ, যারা সন্তানের মুখ বা উচ্চতা নিজেরা নকশা করেনি, তবু সেই সন্তান তাদের থেকেই এসেছে।"
+          },
+          {
+            "en": "There is a practical turn here. If rest, affection and mercy between spouses are counted among the gifts, then they are to be thanked for and guarded, not treated as debts. If height, looks or being a man or a woman is the side of the pair one was given, then the reading al-Qurtubi relays asks for thanks or patience, never contempt for another's side. And if the One who did all this is the One the Day is disputed about, the only sound answer to His question is yes.",
+            "bn": "এখান থেকে একটা বাস্তব শিক্ষা বেরিয়ে আসে। স্বামী-স্ত্রীর মাঝের প্রশান্তি, ভালোবাসা আর দয়া যদি দানের তালিকায় পড়ে, তাহলে এগুলোর জন্য শোকর করতে হবে, আগলে রাখতে হবে, পাওনা ভেবে দাবি করা চলবে না। উচ্চতা, চেহারা, পুরুষ বা নারী হওয়া যদি জোড়ের সেই পাশ হয়, যা আপনাকে দেওয়া হয়েছে, তাহলে কুরতুবীর উল্লেখ করা মতটি চায় শোকর অথবা সবর, অন্যের পাশকে তুচ্ছ করা কখনো নয়। আর যিনি এ সব করেছেন, তিনিই যদি সেই দিনের মালিক, যা নিয়ে তর্ক চলছে, তাহলে তাঁর প্রশ্নের একমাত্র সঠিক জবাব: হ্যাঁ।"
+          }
+        ]
+      }
+    ]
+  },
   "78:9": {
     "sections": [
       {

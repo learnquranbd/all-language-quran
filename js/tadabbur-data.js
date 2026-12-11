@@ -57163,6 +57163,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let a reminder change how you walk home: carry it into your house with humility, instead of strutting back to ordinary life as though nothing had been said.",
     "lessonBn": "উপদেশ যেন ঘরে ফেরার চলনটাই বদলে দেয়। যেন কিছুই বলা হয়নি, এমন দম্ভের চালে রোজকার জীবনে না ফিরে বিনয়ের সঙ্গে কথাটা ঘরে নিয়ে আসুন।"
+  },
+  "78:8": {
+    "reflectionEn": "Two Arabic words: and We created you in pairs. They sit in a run of questions. Have We not made the earth a resting place, and the mountains stakes? Then the list turns from ground and rock to the listener himself. Male and female, and in a wider reading tall and short, plain and fair: everyone stands on one side of such a pair, unchosen. From the pairing come rest, affection, mercy and children, and none of it was bought. The argument is quiet. The One who brought a whole people out of two can bring them out again on the Day they dispute. So what do I do with the side I was given? Do I thank Him for it, or measure it against someone else's?",
+    "reflectionBn": "আরবিতে মাত্র দুটি শব্দ: আর আমি তোমাদের সৃষ্টি করেছি জোড়ায় জোড়ায়। কথাটা আসে একসারি প্রশ্নের ভেতরে। আমি কি যমীনকে শয্যা বানাইনি, পাহাড়কে কীলক? তারপর তালিকা মাটি আর পাথর ছেড়ে ফেরে শ্রোতার নিজের দিকে। নারী ও পুরুষ। আরেক ব্যাখ্যায় লম্বা ও খাটো, সাদামাটা ও সুশ্রী। প্রত্যেক মানুষ এমন কোনো জোড়ার এক পাশে দাঁড়িয়ে আছে, নিজে বেছে নেয়নি। এই জোড় থেকেই আসে প্রশান্তি, ভালোবাসা, দয়া আর সন্তান। এর কিছুই কেউ কিনে আনেনি। যুক্তিটা আসে শান্ত স্বরে। যিনি দুজন থেকে গোটা এক জাতি বের করে এনেছেন, যে দিন নিয়ে তারা তর্ক করে, সেদিন তিনি তাদের আবার বের করে আনতে পারেন। তাহলে যে পাশটা আমাকে দেওয়া হয়েছে, তা নিয়ে আমি কী করি? এর জন্য তাঁর শোকর করি, নাকি অন্যের পাশের সঙ্গে মেপে দেখি?",
+    "pointsEn": [
+      "When did I last thank Allah for the person who brings me rest, instead of only noticing what that person lacks?",
+      "Which part of how I was made, my height, my looks, my being a man or a woman, do I still quarrel with in my heart?",
+      "Where I have been given more of what people admire, does it make me grateful, or does it make me look down on others?",
+      "The Rising is argued here from my own birth out of two parents. Do I believe in it as firmly as I believe I was born?",
+      "How would my home change if I guarded its affection and mercy as gifts, rather than demanding them as debts owed to me?"
+    ],
+    "pointsBn": [
+      "যে মানুষটির কাছে আমি প্রশান্তি পাই, শেষ কবে তার জন্য আল্লাহর শোকর করেছি? নাকি শুধু তার কমতিগুলোই চোখে পড়ে?",
+      "আমাকে যেভাবে গড়া হয়েছে, আমার উচ্চতা, চেহারা, আমার পুরুষ বা নারী হওয়া, এর কোন অংশ নিয়ে মনে মনে এখনো আমার আপত্তি রয়ে গেছে?",
+      "মানুষ যা পছন্দ করে, তার কিছু যেখানে আমাকে বেশি দেওয়া হয়েছে, সেটা কি আমাকে কৃতজ্ঞ করে, নাকি অন্যদের ছোট করে দেখতে শেখায়?",
+      "এখানে কিয়ামতের প্রমাণ টানা হয়েছে দুজন মা-বাবা থেকে আমার জন্ম দিয়ে। আমি যে জন্মেছি, এ কথা যতটা নিশ্চিত জানি, পুনরুত্থানে কি ততটাই নিশ্চিত বিশ্বাস রাখি?",
+      "ঘরের ভালোবাসা আর দয়াকে যদি পাওনা হিসেবে দাবি না করে দান হিসেবে আগলে রাখি, তাহলে আমার সংসার কতটা বদলে যাবে?"
+    ],
+    "lessonEn": "You were made one of a pair, by gift and not by choice. Thank Allah for the side you were given, and let your own beginning remind you He can raise you again.",
+    "lessonBn": "আপনাকে জোড়ার একজন করে সৃষ্টি করা হয়েছে, নিজের পছন্দে নয়, তাঁর দানে। যে পাশটা পেয়েছেন তার জন্য আল্লাহর শোকর করুন, আর নিজের শুরুটাই আপনাকে মনে করিয়ে দিক, তিনি আবার উঠাতে পারেন।"
   }
 };
 
