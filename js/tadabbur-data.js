@@ -55863,6 +55863,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "All creation is already glorifying Allah. Join it knowingly: treat what you hold as His dominion, thank Him as the source of every good, and trust His power over all things.",
     "lessonBn": "গোটা সৃষ্টি এখনই আল্লাহর পবিত্রতা ঘোষণা করছে। জেনে-বুঝে তাতে শামিল হোন: হাতে যা আছে তা তাঁর রাজত্ব বলে মানুন, প্রতিটি ভালোর উৎস হিসেবে তাঁর শুকরিয়া করুন, আর সব কিছুর উপর তাঁর ক্ষমতায় ভরসা রাখুন।"
+  },
+  "56:75": {
+    "reflectionEn": "On a clear night the stars look fixed, yet each one slips below the horizon in its turn. Allah swears by the places where they set, and the oath is not about the stars. It is sworn for what comes next: the Book that guides, an honoured Qur'an. Lights so steady that travellers once steered by them still go down, and the One who sets them never does. The verse before this one said, glorify the name of your Lord, the Most Great, and this oath gives that call its weight. If the whole night sky answers to Him, how much attention does His word deserve from me? When did I last open the Qur'an expecting it to matter more than anything I can see?",
+    "reflectionBn": "পরিষ্কার রাতে তারাগুলোকে মনে হয় এক জায়গায় স্থির। অথচ একে একে সবাই দিগন্তের নিচে নেমে যায়। আল্লাহ শপথ করছেন তারাদের অস্ত যাওয়ার জায়গার, কিন্তু শপথের আসল কথা তারা নয়। শপথটা পরের কথার জন্য: হিদায়াতের কিতাব, সম্মানিত কুরআন। যে আলো দেখে একসময় পথিকেরা পথ চিনত, সেটাও ডুবে যায়। আর যিনি তাকে ডোবান, তিনি কখনো ডোবেন না। ঠিক আগের আয়াতে বলা হয়েছে, তোমার মহান রবের নামের তাসবীহ পড়ো। এই শপথ সেই ডাকের ওজন বাড়িয়ে দেয়। গোটা রাতের আকাশ যদি তাঁর হুকুম মানে, তাঁর বাণী আমার কাছে কতটা মনোযোগ দাবি করে? শেষ কবে আমি কুরআন খুলেছি এই আশা নিয়ে যে, চোখে দেখা যেকোনো কিছুর চেয়ে এর গুরুত্ব বেশি?",
+    "pointsEn": [
+      "When something steady fades from my sight, a star, a season or a person, do I remember the One who never fades?",
+      "Do I open the Qur'an as a word its Speaker swore by, or as one more text to get through?",
+      "The next verse calls this a mighty oath, if only you knew. What part of that greatness have I never stopped to learn?",
+      "Which of my habits treats the Qur'an as ordinary speech, and what would it take to change that habit this week?",
+      "Tonight, could I look at the sky for one quiet minute and then read a few verses with the same attention?"
+    ],
+    "pointsBn": [
+      "চোখের সামনে থেকে স্থির কিছু হারিয়ে গেলে, হোক তা তারা, ঋতু বা কোনো মানুষ, আমি কি তাঁকে মনে করি যিনি কখনো হারান না?",
+      "কুরআন খুলি কি এমন বাণী হিসেবে, যার পক্ষে তার বক্তা নিজে শপথ করেছেন? নাকি আরেকটা লেখা হিসেবে, যা কোনোমতে শেষ করতে হবে?",
+      "পরের আয়াত একে বলছে বিরাট শপথ, যদি তোমরা জানতে। সেই বিরাটত্বের কোন দিকটা জানতে আমি কখনো থামিনি?",
+      "আমার কোন অভ্যাস কুরআনকে সাধারণ কথার মতো দেখে? এ সপ্তাহে সেই অভ্যাস বদলাতে কী লাগবে?",
+      "আজ রাতে কি এক মিনিট চুপচাপ আকাশের দিকে তাকিয়ে, তারপর সেই একই মনোযোগে কয়েকটা আয়াত পড়তে পারি?"
+    ],
+    "lessonEn": "Allah swears by the setting stars to affirm His Book; let what sets remind you of the One who never does, and read the Qur'an with the weight of that oath.",
+    "lessonBn": "আল্লাহ অস্তগামী তারাদের শপথ করে তাঁর কিতাবের সত্যতা ঘোষণা করেছেন। যা ডুবে যায় তা দেখে তাঁকে মনে করুন যিনি কখনো ডোবেন না, আর সেই শপথের ওজন মনে রেখে কুরআন পড়ুন।"
   }
 };
 

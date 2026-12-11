@@ -5647,6 +5647,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "56:75": {
+    "sections": [
+      {
+        "h": {
+          "en": "From Glorifying to Swearing",
+          "bn": "তাসবীহর হুকুম থেকে শপথে"
+        },
+        "p": [
+          {
+            "en": "Fa-la uqsimu bi-mawaqi'i an-nujum: then I swear by the places where the stars set. Four Arabic words open a new movement in the surah. The verse just before closed the run of questions about the drop of fluid, the crops, the water and the fire with a command: so exalt the name of your Lord, the Most Great. Ma'arif al-Qur'an marks the turn. The preceding verses argued for life after death by pointing to Allah's power; these verses make the same case by an authoritative reference, the Qur'an itself.",
+            "bn": "ফালা উকসিমু বিমাওয়াকিইন নুজুম: অতএব আমি শপথ করছি তারাদের অস্ত যাওয়ার জায়গাগুলোর। আরবিতে চারটি শব্দ, আর এখান থেকেই সূরার নতুন পর্ব শুরু। ঠিক আগের আয়াতে শুক্রবিন্দু, ফসল, পানি আর আগুন নিয়ে প্রশ্নের সারি শেষ হয়েছে একটি হুকুমে: কাজেই তোমার মহান রবের নামের তাসবীহ পড়ো। মাআরিফুল কুরআন এই মোড়টা চিহ্নিত করে। আগের আয়াতগুলো আল্লাহর কুদরতের দিকে দৃষ্টি ফিরিয়ে আখিরাতের পক্ষে যুক্তি দিয়েছে। এই আয়াতগুলো একই কথা প্রমাণ করছে এক নির্ভরযোগ্য সূত্র দিয়ে, আর সেই সূত্র কুরআন নিজেই।"
+          },
+          {
+            "en": "The oath does not end in this verse. 56:76 carries it on: and indeed it is a mighty oath, if only you knew. Al-Muyassar reads the two verses as a single statement: Allah swore by the falling places of the stars where they set in the sky, and it is a mighty oath, if you knew its worth. What the oath is sworn to establish comes in 56:77, that this is a noble Qur'an, and the verses after it describe the guarded Book. Those have their own pages; this article stays with the oath's opening words.",
+            "bn": "শপথ এই আয়াতে শেষ হয় না। ৫৬:৭৬ আয়াত তাকে টেনে নিয়ে যায়: আর নিশ্চয়ই এ এক মহা শপথ, যদি তোমরা জানতে। মুয়াসসার দুই আয়াতকে এক বক্তব্য হিসেবে পড়ে। আল্লাহ শপথ করেছেন আকাশে তারারা যেখানে অস্ত যায়, সেই পতনের জায়গাগুলোর। আর তোমরা যদি এর মর্যাদা জানতে, তবে বুঝতে এ এক মহা শপথ। শপথ যে কথা প্রতিষ্ঠা করতে চায়, তা আসে ৫৬:৭৭ আয়াতে: এ সম্মানিত কুরআন। তার পরের আয়াতগুলো সুরক্ষিত কিতাবের বর্ণনা দেয়। সেগুলোর আলোচনা নিজ নিজ জায়গায়। এ লেখা থাকবে শপথের শুরুর শব্দগুলো নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Particle That Looks Negative",
+          "bn": "দেখতে না-বাচক এক অব্যয়"
+        },
+        "p": [
+          {
+            "en": "The first difficulty is the small word la. Read literally, fa-la uqsimu would say, then I do not swear, and yet 56:76 calls what was said a mighty oath. The commentators answer in several ways, and this article sets the answers side by side without choosing among them. Al-Qurtubi gives the first as the view of most commentators: the la is sila, a connective with no negating force, so the sense is simply, I swear. His proof is the next verse, wa-innahu la-qasam: and it is an oath.",
+            "bn": "প্রথম জটিলতা ছোট্ট শব্দ লা নিয়ে। আক্ষরিক অর্থে ফালা উকসিমু মানে দাঁড়ায়: অতএব আমি শপথ করছি না। অথচ ৫৬:৭৬ আয়াত এই কথাকেই বলছে মহা শপথ। তাফসীরকারেরা এর জবাব দিয়েছেন নানাভাবে। এ লেখা সেই জবাবগুলো পাশাপাশি রাখবে, কোনোটিকে বেছে নেবে না। কুরতুবী প্রথম জবাবটিকে বলেন অধিকাংশ মুফাসসিরের মত: এখানে লা হলো সিলা, সংযোগের শব্দ, তাতে না-বোধক কোনো জোর নেই। অর্থ তাই সরল: আমি শপথ করছি। তাঁর দলিল পরের আয়াত, ওয়া ইন্নাহু লা-কাসাম: আর এ তো শপথ।"
+          },
+          {
+            "en": "Al-Baghawi says the same in nearly the same words: most commentators hold that the meaning is I swear, and that the la is sila. At-Tabari records it as the first side of a dispute among the interpreters, and gives it with a chain to Sa'id ibn Jubayr, who said of fa-la uqsimu: aqsimu, I swear. Ibn Kathir lists it as well, in the words of some commentators who call the la za'ida, an added word, and he too traces it to Sa'id ibn Jubayr through at-Tabari.",
+            "bn": "বাগাভী প্রায় একই ভাষায় একই কথা বলেন: অধিকাংশ মুফাসসিরের মতে অর্থ হলো আমি শপথ করছি, আর লা এখানে সিলা। তাবারী একে ব্যাখ্যাকারদের মতভেদের প্রথম পক্ষ হিসেবে উল্লেখ করেন। সনদসহ তিনি এনেছেন সাঈদ ইবন জুবাইরের কথা, যিনি ফালা উকসিমু সম্পর্কে বলেছেন: আকসিমু, আমি শপথ করছি। ইবন কাসীরও এই মত উল্লেখ করেন কিছু মুফাসসিরের ভাষায়, যাঁরা লা-কে বলেন যায়িদা, অর্থাৎ বাড়তি শব্দ। তিনিও তাবারীর সূত্রে এটিকে সাঈদ ইবন জুবাইর পর্যন্ত পৌঁছান।"
+          },
+          {
+            "en": "The second answer keeps the la as a real denial, but of something said before the oath. Al-Qurtubi gives it from al-Farra': the la negates, meaning it is not as you say, and then I swear begins afresh. He adds an example from ordinary speech: a man says la wallahi, it was not so, and does not mean to deny his own oath but a statement made before it. At-Tabari gives the same reading from some of the scholars of Arabic, and al-Baghawi as a qila: fa-la answers what the disbelievers said of the Qur'an, that it was magic, poetry and soothsaying.",
+            "bn": "দ্বিতীয় জবাবে লা সত্যিকারের অস্বীকারই, তবে শপথের আগে বলা কোনো কথার অস্বীকার। কুরতুবী এটি এনেছেন ফাররা থেকে: লা এখানে নাকচ করছে, অর্থাৎ তোমরা যা বলছ ব্যাপারটা তেমন নয়। তারপর নতুন করে শুরু হয়, আমি শপথ করছি। তিনি সাধারণ কথাবার্তা থেকে একটি উদাহরণও দেন। কেউ বলে, লা ওয়াল্লাহি, এমন হয়নি। এতে সে নিজের শপথ অস্বীকার করছে না, আগে বলা কোনো কথাকে নাকচ করছে। তাবারী একই ব্যাখ্যা এনেছেন কিছু আরবি ভাষাবিদের বরাতে। বাগাভী এনেছেন 'বলা হয়' দিয়ে: ফালা হলো কাফিরদের কথার জবাব, যারা কুরআনকে বলত জাদু, কবিতা আর গণকের কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not an Idle Letter",
+          "bn": "লা অর্থহীন নয়"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir sets out the second answer more fully. His Arabic gives it as what others said; the abridged English puts it in his own voice. The la is not za'ida, an extra letter without meaning. It comes at the start of an oath when what is sworn to is a denial, and a Companion's oath that opens the same way is cited, quoted in the article on 56:77. Here the sense becomes: No, I swear by the positions of the stars, the matter is not as you claimed about the Qur'an, that it is magic or soothsaying; rather it is a noble Qur'an.",
+            "bn": "ইবন কাসীর দ্বিতীয় জবাবটি আরও বিস্তারে বলেন। তাঁর আরবি মূল পাঠে এটি অন্যদের কথা হিসেবে এসেছে, আর সংক্ষিপ্ত ইংরেজি সংস্করণে এসেছে তাঁর নিজের কণ্ঠে। কথাটা এই: লা যায়িদা নয়, অর্থাৎ অর্থহীন বাড়তি অক্ষর নয়। যখন শপথ করা হয় কোনো কিছু অস্বীকার করার জন্য, তখন শপথের শুরুতে লা আসে। প্রমাণ হিসেবে একজন সাহাবীর শপথ আনা হয়েছে, যা একইভাবে শুরু হয়েছে। সেটি ৫৬:৭৭ আয়াতের লেখায় উদ্ধৃত আছে। এখানে অর্থ দাঁড়ায়: না, আমি শপথ করছি তারাদের অবস্থানের, কুরআন সম্পর্কে তোমরা যা দাবি করো, যে তা জাদু বা গণকের কথা, ব্যাপারটা তেমন নয়। বরং তা সম্মানিত কুরআন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an explains the idiom for readers who meet it in translation. The particle la, it says, is prefixed to an oath as a matter of usage, as in la wallah, no, by Allah, and in the pre-Islamic oath la wa-abik, no, by your father. It then reports both positions without deciding. Some lexicologists say the la is added only as an idiom and carries no sense; others say it is used when the speaker means to refute what the listener supposes, so that the supposition is wrong and the truth is what follows.",
+            "bn": "অনুবাদে যাঁরা এ বাগধারার মুখোমুখি হন, তাঁদের জন্য মাআরিফুল কুরআন বিষয়টা খুলে বলে। তার ভাষ্যে, শপথের আগে লা বসানো আরবি ভাষার রীতি। যেমন লা ওয়াল্লাহ, না, আল্লাহর কসম। জাহিলি যুগের শপথেও পাওয়া যায় লা ওয়া আবীক, না, তোমার বাবার কসম। এরপর সে দুই মতই উল্লেখ করে, কোনোটির পক্ষে রায় দেয় না। কিছু ভাষাবিদ বলেন, লা শুধু বাগধারা হিসেবে যুক্ত, এর আলাদা কোনো অর্থ নেই। অন্যরা বলেন, শ্রোতার ধারণা খণ্ডন করতে চাইলে লা আনা হয়। তখন বোঝায়, তোমার ধারণা ঠিক নয়, সঠিক কথা হলো যা পরে আসছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Summons to Pay Attention",
+          "bn": "কান পেতে শোনার ডাক"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records a third answer under qila, it is said: la here stands for ala, the particle that calls a listener to attention. He supports it with a line of old Arabic poetry that opens with ala, a greeting to a worn-out campsite. Then he adds that by this Allah draws attention to the excellence of the Qur'an, li-yatadabbaruhu, so that they would reflect on it, and would know that it is not poetry, magic or soothsaying as they claimed. His verb for that reflecting comes from the same root as tadabbur.",
+            "bn": "কুরতুবী তৃতীয় একটি জবাব এনেছেন 'বলা হয়' দিয়ে: লা এখানে আলা-র অর্থে, যে অব্যয় দিয়ে শ্রোতার মনোযোগ ডাকা হয়। এর সমর্থনে তিনি প্রাচীন আরবি কবিতার একটি পঙক্তি আনেন। পঙক্তিটি আলা দিয়ে শুরু, আর তাতে জীর্ণ এক পরিত্যক্ত বসতিকে সম্ভাষণ জানানো হয়েছে। এরপর তিনি যোগ করেন, এর মাধ্যমে আল্লাহ কুরআনের মর্যাদার দিকে দৃষ্টি আকর্ষণ করছেন, লিয়াতাদাব্বারূহু, যাতে তারা এ নিয়ে চিন্তা করে। আর যাতে জানে, তাদের দাবিমতো এ কবিতা, জাদু বা গণকের কথা নয়। চিন্তা করার যে ক্রিয়া তিনি ব্যবহার করেছেন, তা তাদাব্বুর শব্দের ধাতু থেকেই।"
+          },
+          {
+            "en": "Two remarks complete al-Qurtubi's list. Al-Mawardi, whom he quotes, allows that fa-la uqsimu may be used in its literal sense, an actual denial of swearing. And al-Qurtubi reports a reading from al-Hasan, Humayd and 'Isa ibn 'Umar, fa-la-uqsimu with no alif after the lam, an emphatic I do swear in the present tense; al-Baghawi gives it from 'Isa ibn 'Umar alone. It is reported as their reading, not the text of the mushaf, which keeps the alif. The sources leave these answers side by side, and so does this article.",
+            "bn": "কুরতুবীর তালিকা শেষ হয় আরও দুটি কথায়। তিনি মাওয়ার্দীর বক্তব্য উদ্ধৃত করেন: ফালা উকসিমু তার আক্ষরিক অর্থেও ব্যবহৃত হতে পারে, অর্থাৎ সত্যিই শপথ না করার কথা। আর কুরতুবী হাসান, হুমাইদ ও ঈসা ইবন উমার থেকে একটি কিরাআত বর্ণনা করেন: ফালা-উকসিমু, লামের পরে আলিফ ছাড়া। তখন অর্থ হয় বর্তমান কালে জোর দিয়ে, আমি অবশ্যই শপথ করছি। বাগাভী এটি এনেছেন শুধু ঈসা ইবন উমার থেকে। এটি তাঁদের কিরাআত হিসেবে বর্ণিত, মুসহাফের পাঠ নয়। মুসহাফে আলিফ আছে। উৎসগুলো এই জবাবগুলো পাশাপাশি রেখে দিয়েছে, এ লেখাও তাই করছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Swearing by What He Made",
+          "bn": "সৃষ্টির নামে আল্লাহর শপথ"
+        },
+        "p": [
+          {
+            "en": "Beneath the question of la lies another: whether Allah swears by created things at all. Ibn Kathir reports from Juwaybir, from ad-Dahhak, that Allah does not swear by anything of His creation, and that this is only an opening with which He begins His speech. Ibn Kathir calls that view weak. The view of the majority, he says, is that it is an oath from Allah, Mighty and Majestic, who swears by whatever He wills of His creation, and that the oath is a sign of His greatness.",
+            "bn": "লা-এর প্রশ্নের নিচে আরেকটি প্রশ্ন আছে: আল্লাহ কি আদৌ সৃষ্ট বস্তুর নামে শপথ করেন? ইবন কাসীর জুওয়াইবিরের সূত্রে দাহহাক থেকে বর্ণনা করেন, আল্লাহ তাঁর কোনো সৃষ্টির নামে শপথ করেন না। এটি কেবল এক সূচনা, যা দিয়ে তিনি কথা শুরু করেন। ইবন কাসীর এই মতকে দুর্বল বলেছেন। তাঁর ভাষায়, অধিকাংশ আলিমের মত হলো, এটি মহান আল্লাহর শপথ। তিনি তাঁর সৃষ্টির মধ্যে যার নামে ইচ্ছা শপথ করেন, আর এই শপথ তাঁর মহত্ত্বেরই প্রমাণ।"
+          },
+          {
+            "en": "Al-Qurtubi turns the matter toward the reader through al-Qushayri: it is an oath, and Allah may swear by whatever He wishes, but we may not swear by anything other than Allah and His eternal attributes. Al-Qurtubi then adds his own word. What shows it to be an oath, he says, is al-Hasan's reading fa-la-uqsimu, and the many places in His Book where He swears by things He created. The ruling stops where al-Qushayri states it, and this article adds nothing to it.",
+            "bn": "কুরতুবী কুশাইরীর বরাতে বিষয়টাকে পাঠকের দিকে ফেরান। এটি শপথ, আর আল্লাহ যার নামে চান শপথ করতে পারেন। কিন্তু আল্লাহ ও তাঁর চিরন্তন সিফাত ছাড়া অন্য কিছুর নামে শপথ করার অধিকার আমাদের নেই। এরপর কুরতুবী নিজের কথা যোগ করেন। তাঁর মতে, এটি যে শপথ তার প্রমাণ হাসানের কিরাআত ফালা-উকসিমু। আরও প্রমাণ তাঁর কিতাবের বহু জায়গা, যেখানে তিনি নিজের সৃষ্টির নামে শপথ করেছেন। বিধানটা কুশাইরী যেখানে থেমেছেন সেখানেই থামে। এ লেখা তার সঙ্গে কিছু যোগ করছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Stars of a Book Sent Down",
+          "bn": "কিস্তিতে নামা কিতাবের তারা"
+        },
+        "p": [
+          {
+            "en": "The second half of the verse, bi-mawaqi'i an-nujum, divided the commentators as much as the first. At-Tabari lists the sides. The first takes the nujum as the portions of the Qur'an, which came down to the Messenger of Allah ﷺ nujuman, in separate instalments. Among those he cites is Ibn 'Abbas, through Hakim ibn Jubayr from Sa'id ibn Jubayr: the Qur'an came down whole on the Night of Decree from the highest heaven to the lowest, then was divided across the years, and he recited this verse.",
+            "bn": "আয়াতের দ্বিতীয় অংশ, বিমাওয়াকিইন নুজুম, নিয়েও প্রথম অংশের মতোই মতভেদ হয়েছে। তাবারী পক্ষগুলো একে একে উল্লেখ করেন। প্রথম পক্ষ নুজুম বলতে বোঝে কুরআনের অংশগুলো, কারণ কুরআন রাসূলুল্লাহ ﷺ-এর উপর নেমেছে নুজুমান, অর্থাৎ আলাদা আলাদা কিস্তিতে। তিনি যাঁদের কথা আনেন, তাঁদের একজন ইবন আব্বাস (রাঃ)। বর্ণনাটি হাকীম ইবন জুবাইরের মাধ্যমে সাঈদ ইবন জুবাইর থেকে। তাতে আছে, কুরআন কদরের রাতে সর্বোচ্চ আসমান থেকে দুনিয়ার আসমানে একসঙ্গে নেমেছে, তারপর বছরের পর বছর ভাগে ভাগে এসেছে। এরপর তিনি এই আয়াত তিলাওয়াত করেন।"
+          },
+          {
+            "en": "Other reports in this line vary the detail. 'Ikrima, in at-Tabari, says Allah sent the Qur'an down in nujum of three, four and five verses; Mujahid, through another chain, says the phrase means the muhkam of the Qur'an. Ibn Kathir relays from ad-Dahhak, from Ibn 'Abbas, that the scribe-angels passed it to Jibril over twenty nights and Jibril brought it to Muhammad ﷺ over twenty years. Al-Qurtubi gives a chain of Abu Bakr al-Anbari through al-Kalbi: five verses at a time, fewer and more. These are reports with their chains, recorded as reports, and nothing here is built on their details.",
+            "bn": "এই ধারার অন্য বর্ণনাগুলোতে খুঁটিনাটি আলাদা। তাবারীর বর্ণনায় ইকরিমা বলেন, আল্লাহ কুরআন নাযিল করেছেন তিনটি, চারটি বা পাঁচটি আয়াতের কিস্তিতে। অন্য এক সনদে মুজাহিদ বলেন, এর অর্থ কুরআনের মুহকাম অংশ। ইবন কাসীর দাহহাকের মাধ্যমে ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, লেখক ফেরেশতারা বিশ রাতে তা জিবরীল (আঃ)-কে পৌঁছে দেন, আর জিবরীল (আঃ) বিশ বছরে তা মুহাম্মাদ ﷺ-এর কাছে নিয়ে আসেন। কুরতুবী আবু বকর আনবারীর একটি সনদ আনেন কালবীর মাধ্যমে: পাঁচ আয়াত করে, কখনো কম, কখনো বেশি। এগুলো সনদসহ বর্ণনা, বর্ণনা হিসেবেই উল্লেখ করা হলো। এদের খুঁটিনাটির উপর এখানে কিছু দাঁড় করানো হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Stars Drop From Sight",
+          "bn": "যেখানে তারা চোখের আড়ালে যায়"
+        },
+        "p": [
+          {
+            "en": "The next side reads the words as the stars of the sky. Mujahid, in at-Tabari, says: in the sky, and it is said, their rising and falling places; Qatada says, their masaqit, the places where they fall. At-Tabari judges this the soundest view, from the word itself: mawaqi' is the plural of mawqi', a form from waqa'a, to fall, so its most evident sense is the places where the stars drop and vanish. Ibn Kathir notes that al-Hasan and Qatada said the same, and that at-Tabari chose it.",
+            "bn": "পরের পক্ষ শব্দগুলোকে পড়ে আকাশের তারা হিসেবে। তাবারীর বর্ণনায় মুজাহিদ বলেন: আকাশে, আর বলা হয়, তাদের উদয় ও পতনের জায়গা। কাতাদা বলেন, মাসাকিত, অর্থাৎ যেখানে তারা পড়ে যায়। তাবারী এই মতকেই সবচেয়ে সঠিক মনে করেন, আর যুক্তি নেন শব্দ থেকেই। মাওয়াকি হলো মাওকি-এর বহুবচন, যা এসেছে ওয়াকাআ থেকে, যার অর্থ পড়া। তাই এর সবচেয়ে স্পষ্ট অর্থ, যেখানে তারারা নেমে গিয়ে অদৃশ্য হয়। ইবন কাসীর জানান, হাসান ও কাতাদাও তা-ই বলেছেন, আর তাবারী এটিই বেছে নিয়েছেন।"
+          },
+          {
+            "en": "As-Sa'di takes this line: Allah swore by the stars and their falling places where they set, and by the events He brings about at those times that point to His greatness, His grandeur and His oneness. Ma'arif al-Qur'an sets the verse beside 53:1, by the star when it goes down, where the oath is also tied to a star's descent. When the stars set, it says, their work seems cut off from the horizon and we watch them vanish; that is a proof of their perishability and their dependence on divine power.",
+            "bn": "সা'দী এই ধারাই নেন। আল্লাহ শপথ করেছেন তারাদের আর তাদের অস্ত যাওয়ার জায়গাগুলোর। সেই সঙ্গে সেই সময়গুলোতে তিনি যেসব ঘটনা ঘটান, যা তাঁর মহত্ত্ব, গৌরব আর একত্বের প্রমাণ দেয়, সেগুলোরও। মাআরিফুল কুরআন আয়াতটিকে রাখে ৫৩:১ আয়াতের পাশে: শপথ তারার, যখন তা অস্ত যায়। সেখানেও শপথ বাঁধা তারার নেমে যাওয়ার সঙ্গে। তার ব্যাখ্যায়, তারা যখন অস্ত যায়, দিগন্ত থেকে তাদের কাজ যেন বন্ধ হয়ে যায়, আর আমরা তাদের হারিয়ে যেতে দেখি। এটিই প্রমাণ যে তারা নশ্বর, আর আল্লাহর কুদরতের মুখাপেক্ষী।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Stations, Scattering and Rain",
+          "bn": "মনযিল, বিক্ষিপ্ত হওয়া আর বৃষ্টি"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's list goes on. A further side, from Qatada through Ma'mar, reads the words as manazil an-nujum, the stations of the stars; al-Qurtubi and al-Baghawi give the same from 'Ata' ibn Abi Rabah. Another, from al-Hasan through Qatada, takes them as the stars' inkidar and intithar on the Day of Resurrection, their dimming and scattering when the Hour comes. Al-Qurtubi and al-Baghawi report al-Hasan's view in the same two words.",
+            "bn": "তাবারীর তালিকা এখানেই শেষ নয়। আরেক পক্ষ, মা'মারের মাধ্যমে কাতাদা থেকে, শব্দগুলোকে পড়ে মানাযিলুন নুজুম হিসেবে, অর্থাৎ তারাদের মনযিল। কুরতুবী ও বাগাভী একই কথা এনেছেন আতা ইবন আবী রাবাহ থেকে। আরেক পক্ষ, কাতাদার মাধ্যমে হাসান থেকে, এর অর্থ নেয় কিয়ামতের দিন তারাদের ইনকিদার ও ইনতিসার, অর্থাৎ নিষ্প্রভ হয়ে যাওয়া আর ছড়িয়ে পড়া। কুরতুবী ও বাগাভীও হাসানের মত একই দুই শব্দে উল্লেখ করেন।"
+          },
+          {
+            "en": "Ad-Dahhak, in Ibn Kathir and al-Qurtubi, reads the words as the anwa', the star-settings to which people before Islam credited the rain, saying when it fell: we were rained on by the naw' of such and such. Ibn Kathir returns to that habit of speech when he reaches 56:82, which has its own place. And 56:81, which asks whether it is this discourse that people take lightly, is likewise left for its own article.",
+            "bn": "ইবন কাসীর ও কুরতুবীর বর্ণনায় দাহহাক শব্দগুলোকে পড়েন আনওয়া হিসেবে। ইসলামের আগে মানুষ তারাদের অস্ত যাওয়াকে বৃষ্টির কারণ মনে করত। বৃষ্টি হলে বলত: অমুক নাওয়ের কারণে আমাদের উপর বৃষ্টি হয়েছে। ৫৬:৮২ আয়াতে পৌঁছে ইবন কাসীর এই কথার ধরনে আবার ফেরেন, আর সে আয়াতের আলোচনা তার নিজের জায়গায়। ৫৬:৮১ আয়াত প্রশ্ন করে, তোমরা কি এই বাণীকেই তুচ্ছ জ্ঞান করছ? সেটির জন্যও আলাদা লেখা থাকবে।"
+          },
+          {
+            "en": "The word itself was read in two ways. Al-Baghawi reports that Hamza and al-Kisa'i read bi-mawqi'i, in the singular, and the others bi-mawaqi'i, in the plural. At-Tabari gives the singular to most of the readers of Kufa and the plural to most of Medina and Basra and some Kufans. He then rules that both are well-known readings with the same meaning, so that whoever recites either is correct. The dispute over the sense does not hang on the reading.",
+            "bn": "শব্দটি নিজেও দুইভাবে পড়া হয়েছে। বাগাভী জানান, হামযা ও কিসাঈ পড়েছেন বিমাওকিই, একবচনে, আর বাকিরা বিমাওয়াকিই, বহুবচনে। তাবারী একবচনের পাঠ দেন কুফার অধিকাংশ কারীকে, আর বহুবচনের পাঠ মদীনা, বসরা ও কুফার কিছু কারীকে। এরপর তিনি রায় দেন, দুটোই পরিচিত কিরাআত, অর্থ একই। যিনি যেটাই পড়ুন, ঠিক পড়েছেন। অর্থ নিয়ে যে মতভেদ, তা এই পাঠভেদের উপর নির্ভর করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Looking Up, Then Reading",
+          "bn": "আকাশ দেখে, তারপর তিলাওয়াত"
+        },
+        "p": [
+          {
+            "en": "No hadith in the fetched commentaries is attached to this verse, and the sources give no occasion of revelation for it. What they hand the reader is a set of readings, held by named scholars, that differ on what la does and on which stars are meant; most read the verse as opening an oath whose answer is the Qur'an. The charges they mention, magic, poetry and soothsaying, were made by those who rejected the Book when it came down; the verse licenses nothing against any living person or community.",
+            "bn": "যেসব তাফসীর দেখা হয়েছে, তাতে এই আয়াতের সঙ্গে কোনো হাদীস যুক্ত নেই, আর নাযিলের কোনো উপলক্ষও উৎসগুলো উল্লেখ করেনি। উৎসগুলো পাঠকের হাতে দেয় কিছু ব্যাখ্যা, যার প্রতিটি নির্দিষ্ট আলিমের নামে। লা কী কাজ করছে আর কোন তারার কথা বলা হচ্ছে, তা নিয়ে তাঁরা ভিন্নমত। তবে অধিকাংশের মতে আয়াতটি এমন শপথ শুরু করছে, যার জবাব কুরআন। জাদু, কবিতা আর গণকের কথা, এই অভিযোগগুলো তুলেছিল তারা, যারা নাযিলের সময় কিতাবকে প্রত্যাখ্যান করেছিল। আয়াতটি কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছুরই অনুমতি দেয় না।"
+          },
+          {
+            "en": "What remains is a practice within reach. The command just before, glorify the name of your Lord, is followed by an oath by what goes down, and as most read it, the oath is sworn for a Book. Al-Qurtubi's phrase gives its purpose: so that they would reflect on it. A reader can keep that order. Look at a sky in which each light sets in its time, glorify the One who keeps it, then open the Qur'an expecting a word its Speaker thought worthy of an oath.",
+            "bn": "যা থাকে, তা হাতের নাগালের একটি অভ্যাস। ঠিক আগের হুকুম, তোমার রবের নামের তাসবীহ পড়ো, তার পরেই আসে যা নেমে যায় তার নামে শপথ। আর অধিকাংশের ব্যাখ্যায় শপথটা করা হয়েছে এক কিতাবের জন্য। কুরতুবীর কথায় তার উদ্দেশ্য স্পষ্ট: যাতে তারা এ নিয়ে চিন্তা করে। পাঠক এই ক্রমটা ধরে রাখতে পারেন। এমন আকাশের দিকে তাকান, যেখানে প্রতিটি আলো নিজের সময়ে অস্ত যায়। যিনি তা ধরে রেখেছেন তাঁর তাসবীহ পড়ুন। তারপর কুরআন খুলুন এই প্রত্যাশা নিয়ে যে, এ এমন বাণী যার জন্য তার বক্তা শপথ করেছেন।"
+          }
+        ]
+      }
+    ]
+  },
   "56:77": {
     "sections": [
       {
