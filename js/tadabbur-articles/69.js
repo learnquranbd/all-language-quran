@@ -435,6 +435,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "69:7": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Wind Put Under Command",
+          "bn": "হুকুমের অধীন বাতাস"
+        },
+        "p": [
+          {
+            "en": "The verse picks up where 69:6 stopped. 'Ad were destroyed by a wind, cold, howling and past every limit, and now we are told what was done with it: sakhkharaha 'alayhim, He imposed it upon them. At-Tabari paraphrases plainly: He subjected those winds to 'Ad for seven nights and eight days. Al-Qurtubi glosses the verb as He sent it and gave it mastery over them, and defines taskhir as putting a thing to work through power over it. Ibn Kathir has sallataha, He set it over them.",
+            "bn": "৬৯:৬ যেখানে থেমেছিল, এ আয়াত সেখান থেকেই শুরু। 'আদ ধ্বংস হয়েছিল এক হিমশীতল, গর্জনশীল, সব সীমা ছাড়ানো বাতাসে। এবার জানানো হচ্ছে সেই বাতাস দিয়ে কী করা হলো: সাখখারাহা 'আলাইহিম, তিনি তা তাদের উপর চাপিয়ে দিলেন। তাবারী সোজা ভাষায় বলেন, তিনি সেই বাতাসকে সাতটি রাত ও আটটি দিন 'আদের উপর নিয়োজিত রাখলেন। কুরতুবীর ব্যাখ্যায় ক্রিয়াটির মানে, তিনি তা পাঠালেন এবং তাদের উপর ক্ষমতা দিলেন। তাসখীরের সংজ্ঞাও তিনি দেন: কোনো কিছুর উপর ক্ষমতা খাটিয়ে তাকে কাজে লাগানো। ইবন কাসীর লেখেন সাল্লাতাহা, তিনি তা তাদের উপর চড়াও করে দিলেন।"
+          },
+          {
+            "en": "Al-Baghawi gives arsalaha, He sent it, and reports from Muqatil the same word Ibn Kathir uses, and al-Muyassar names the agent outright: Allah set it over them. The pairing with the verse before is worth noticing. The article on 69:5 and 69:6 set out how most commentators read 'atiya there, as a wind that defied its keepers and passed its known measure. Here the same wind is the object of a verb whose subject is Allah. Whatever it defied, it did not defy Him: the force no keeper could hold was still sent, timed and aimed.",
+            "bn": "বাগাভী লেখেন আরসালাহা, তিনি তা পাঠালেন। মুকাতিল থেকে তিনি সেই শব্দটিই আনেন, যা ইবন কাসীর ব্যবহার করেছেন। মুয়াসসার কর্তার নামটা সরাসরি বলে দেয়: আল্লাহ তা তাদের উপর চড়াও করে দিলেন। আগের আয়াতের সঙ্গে মিলিয়ে পড়লে একটা জিনিস চোখে পড়ে। ৬৯:৫ ও ৬৯:৬ নিয়ে লেখা প্রবন্ধে দেখানো হয়েছে, বেশির ভাগ তাফসীরকার সেখানে 'আতিয়া শব্দকে পড়েছেন এমন বাতাস হিসেবে, যা তার রক্ষকদের অমান্য করে চেনা মাত্রা ছাড়িয়ে গিয়েছিল। এখানে সেই বাতাসই এমন এক ক্রিয়ার কর্ম, যার কর্তা আল্লাহ। রক্ষকেরা যাকে সামলাতে পারেনি, সে-ও তাঁর হুকুমের বাইরে যায়নি। তাকে পাঠানো হয়েছিল, সময় বেঁধে, লক্ষ্য ঠিক করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seven Nights, Eight Days",
+          "bn": "সাত রাত আর আট দিন"
+        },
+        "p": [
+          {
+            "en": "The count is uneven, one night short of the days, and the commentators explain how that came about. Ma'arif al-Qur'an says that, according to some narratives, the windstorm began on a Wednesday morning and lasted until the evening of the following Wednesday, which makes eight days and seven nights. Al-Qurtubi relays a second report from Ibn Zayd that reads husum itself in this light: the wind took in the nights and the days entirely, because it began at sunrise on the first day and stopped at sunset on the last.",
+            "bn": "হিসাবটা অসমান, দিনের চেয়ে রাত একটা কম। কীভাবে এমন হলো, তাফসীরকারেরা তা বুঝিয়ে দেন। মাআরিফুল কুরআন বলে, কিছু বর্ণনা অনুযায়ী ঝড় শুরু হয়েছিল এক বুধবার সকালে, চলেছিল পরের বুধবার সন্ধ্যা পর্যন্ত। এভাবে আটটি দিন আর সাতটি রাত পূর্ণ হয়। কুরতুবী ইবন যায়দ থেকে আরেকটি বর্ণনা আনেন, যেখানে হুসূম শব্দটিকেই এ আলোয় পড়া হয়েছে। বাতাস রাত আর দিনগুলোকে পুরোপুরি ঘিরে নিয়েছিল। কারণ তা শুরু হয়েছিল প্রথম দিনের সূর্যোদয়ে, আর থেমেছিল শেষ দিনের সূর্যাস্তে।"
+          },
+          {
+            "en": "Which day it began is disputed, and the verse does not say. Al-Qurtubi lists three answers: the morning of a Sunday, from as-Suddi; of a Friday, from ar-Rabi' ibn Anas; of a Wednesday, from Yahya ibn Sallam and Wahb ibn Munabbih. Ibn Kathir gives ar-Rabi''s Friday and, from others, Wednesday. The Wednesday reports were weighed in the article on 54:19 and are not retold. Wahb, in al-Baghawi and al-Qurtubi, also says these are the days the Arabs call the days of the old woman; Ibn Kathir records the name too, citing al-Baghawi, and ends with Allah knows best.",
+            "bn": "কোন দিন শুরু হয়েছিল, তা নিয়ে মতভেদ আছে, আর আয়াত নিজে তা বলে না। কুরতুবী তিনটি উত্তর তুলে ধরেন। সুদ্দীর মতে এক রবিবার সকালে, রবী' ইবন আনাসের মতে এক শুক্রবার সকালে, আর ইয়াহইয়া ইবন সাল্লাম ও ওয়াহব ইবন মুনাব্বিহের মতে এক বুধবার সকালে। ইবন কাসীর রবী'র শুক্রবারের কথা আনেন, আর অন্যদের সূত্রে বুধবারের কথা। বুধবারের বর্ণনাগুলো ৫৪:১৯-এর প্রবন্ধে যাচাই করা হয়েছে, এখানে আর বলা হলো না। বাগাভী ও কুরতুবীতে ওয়াহব আরও বলেন, এ দিনগুলোকেই আরবরা বুড়ির দিন বলে ডাকে। ইবন কাসীরও নামটা উল্লেখ করেন বাগাভীর বরাতে, আর শেষে বলেন, আল্লাহই ভালো জানেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Husum as Unbroken Succession",
+          "bn": "হুসূম: একটানা ধারা"
+        },
+        "p": [
+          {
+            "en": "The time phrase closes on one word, husuman, and the commentators read it three ways. The first, and the best attested, is in succession. At-Tabari gives it with his chains: Ibn 'Abbas, through Mu'awiya and 'Ali, says tiba'an, one after another; Ibn Mas'ud, through Abu Ma'mar, and Mujahid say mutatabi'a, successive; 'Ikrima says the same in two chains. Qatada sharpens it: successive, with no pause in it, and in another chain, with no slackening. In a third chain from him the word is da'imat, lasting.",
+            "bn": "সময়ের বর্ণনা শেষ হয় একটি শব্দে: হুসূমান। তাফসীরকারেরা শব্দটিকে তিনটি ভিন্ন অর্থে পড়েছেন। প্রথম পাঠ, যার পক্ষে বর্ণনা সবচেয়ে বেশি: একটানা, একের পর এক। তাবারী সনদসহ তা আনেন। মু'আবিয়া ও 'আলীর সূত্রে ইবন আব্বাস (রাঃ) বলেন তিবা'আন, একটার পর একটা। আবূ মা'মারের সূত্রে ইবন মাসউদ (রাঃ), আর মুজাহিদ বলেন মুতাতাবি'আ, ধারাবাহিক। ইকরিমাও দুই সনদে একই কথা বলেন। কাতাদা আরও স্পষ্ট করেন: ধারাবাহিক, মাঝে কোনো বিরতি নেই। আরেক সনদে তাঁর কথা, কোনো ঢিলেমি নেই। তৃতীয় এক সনদে তাঁর শব্দ দা'ইমাত, স্থায়ী।"
+          },
+          {
+            "en": "Al-Baghawi carries Mujahid and Qatada, successive with no pause, and from al-Kalbi and Muqatil, lasting. Ibn Kathir names Ibn Mas'ud, Ibn 'Abbas, Mujahid, 'Ikrima and ath-Thawri for successive, and al-Muyassar writes successive, neither slackening nor ceasing. At-Tabari, after setting out a second view, gives his own judgement in so many words: the more correct of the two sayings, in his view, is that husum means successive, because the authorities of interpretation agree on it. He does not weigh the third reading, though one line of his chains, from Sufyan, glosses the nahisat of 41:16 as ill-omened.",
+            "bn": "বাগাভী মুজাহিদ ও কাতাদার কথা আনেন, ধারাবাহিক, মাঝে বিরতি নেই। কালবী ও মুকাতিল থেকে আনেন, স্থায়ী। ইবন কাসীর 'ধারাবাহিক' অর্থের পক্ষে নাম নেন ইবন মাসউদ, ইবন আব্বাস, মুজাহিদ, ইকরিমা ও সাওরীর। মুয়াসসার লেখে, একটানা, কখনো ঢিলে হয়নি, কখনো থামেনি। দ্বিতীয় মতটি তুলে ধরার পর তাবারী নিজের রায় স্পষ্ট ভাষায় দেন। তাঁর মতে দুই কথার মধ্যে বেশি সঠিক হলো, হুসূম মানে ধারাবাহিক। কারণ তাফসীরের বিশেষজ্ঞরা এ বিষয়ে একমত। তৃতীয় পাঠটি তিনি আলাদা করে বিচার করেন না। তবে তাঁর এক সনদে সুফিয়ান ৪১:১৬-এর নাহিসাত শব্দের অর্থ বলেন, অশুভ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Cautery Iron and Sword",
+          "bn": "দাগ দেওয়ার লোহা, ধারালো তলোয়ার"
+        },
+        "p": [
+          {
+            "en": "Where does a word for succession come from? At-Tabari reports one of the scholars of Arabic, whom al-Qurtubi names as al-Farra': husum is following on, said of anything whose first part is not cut off from its last. It was taken, Allah knows best, from hasm ad-da', treating a disease by cautery, when the flesh is burned with the iron and then burned again. Al-Baghawi spells it out: the iron is applied to the diseased spot again and again until it heals; then anything kept up was called hasim, plural husum, like shahid and shuhud.",
+            "bn": "ধারাবাহিকতার অর্থ এ শব্দে এল কোথা থেকে? তাবারী আরবি ভাষার একজন পণ্ডিতের কথা আনেন, কুরতুবী যাঁর নাম বলেন ফাররা। তাঁর মতে হুসূম মানে পরপর আসা। যে জিনিসের শুরু থেকে শেষ পর্যন্ত কোথাও ছেদ পড়ে না, তাকে এ নামে ডাকা হয়। আল্লাহই ভালো জানেন, তবে শব্দটি এসেছে হাসমুদ দা' থেকে, মানে রোগের জায়গায় লোহা পুড়িয়ে দাগ দেওয়া। গোশত একবার পোড়ানো হয়, তারপর আবার। বাগাভী বিষয়টা খুলে বলেন: সেরে না ওঠা পর্যন্ত রোগের জায়গায় বারবার লোহা লাগানো হয়। পরে যা কিছু টানা চলতে থাকে, তাকেই বলা হলো হাসিম, বহুবচনে হুসূম, যেমন শাহিদ থেকে শুহূদ।"
+          },
+          {
+            "en": "Al-Qurtubi adds a line of poetry by 'Abd al-'Aziz ibn Zurara al-Kilabi about years that followed one another, husum, to show the usage. Then he gives the other picture the root holds. Al-Mubarrad says the word comes from hasamtu ash-shay', I cut a thing off and separated it from what was around it. It is also said, al-Qurtubi goes on, that hasm is uprooting, and that a sword is called husam because it cuts the enemy off from reaching what his hostility aims at. One root has given two images: the iron returned to the wound, and the blade that severs.",
+            "bn": "ব্যবহারটা দেখাতে কুরতুবী 'আবদুল 'আযীয ইবন যুরারা কিলাবীর একটি কবিতার চরণ আনেন। সেখানে বলা হয়েছে এমন বছরের কথা, যা একের পর এক এসেছিল, হুসূম। এরপর তিনি একই ধাতুর ভেতরের দ্বিতীয় ছবিটা দেখান। মুবাররাদ বলেন, শব্দটা এসেছে হাসামতুশ শাই' থেকে, মানে আমি জিনিসটা কেটে আলাদা করে ফেললাম। কুরতুবী আরও বলেন, কারও মতে হাসম মানে মূলসহ উপড়ে ফেলা। তলোয়ারকে হুসাম বলা হয়, কারণ শত্রু তার শত্রুতা দিয়ে যা পেতে চায়, তলোয়ার তাকে সেখান থেকে কেটে দেয়। একই ধাতু থেকে তাই দুটি ছবি: ক্ষতে বারবার ফিরে আসা লোহা, আর কেটে ফেলা ফলা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Cut Off to the Last",
+          "bn": "শেষজন পর্যন্ত নির্মূল"
+        },
+        "p": [
+          {
+            "en": "The second reading follows the blade. At-Tabari reports it from others: husum describes the wind, which cut off everything and left none of 'Ad. His source is Ibn Zayd: it cut them off and left not one of them, as when someone says, cut this matter off. Al-Qurtubi gives the sense as it severed them and took them away, the wind that cuts off with a punishment of uprooting. Al-Baghawi reports an-Nadr ibn Shumayl, it cut them off and destroyed them, and az-Zajjaj, it annihilates them. Ma'arif al-Qur'an takes this side: cutting them off entirely, causing them to perish completely.",
+            "bn": "দ্বিতীয় পাঠ চলে ফলার পথ ধরে। তাবারী এটি আনেন অন্য একদল থেকে: হুসূম বাতাসেরই বিশেষণ, যে বাতাস সবকিছু কেটে দিয়েছিল আর 'আদের কাউকে রেখে যায়নি। তাঁর সূত্র ইবন যায়দ। তিনি বলেন, বাতাস তাদের কেটে শেষ করে দিয়েছিল, একজনকেও বাকি রাখেনি। যেমন কেউ বলে, ব্যাপারটা কেটে শেষ করে দাও। কুরতুবীর ভাষায় অর্থ দাঁড়ায়, বাতাস তাদের কেটে নিয়ে গেল। এটি সেই বাতাস, যা মূলোৎপাটনের শাস্তি দিয়ে কেটে দেয়। বাগাভী নাদর ইবন শুমাইল থেকে আনেন, বাতাস তাদের কেটে ধ্বংস করে দিল। যাজ্জাজ থেকে আনেন, তা তাদের নিশ্চিহ্ন করে দেয়। মাআরিফুল কুরআন এ পক্ষই নেয়: তাদের পুরোপুরি কেটে দেওয়া, সম্পূর্ণ ধ্বংস করে দেওয়া।"
+          },
+          {
+            "en": "The grammar follows the reading, and al-Qurtubi lists the options without choosing. Husuman may be circumstantial; or a verbal noun with its verb understood, az-Zajjaj's view; or a word of purpose, imposed on them to cut them off; or a plural of hasim, the analysis al-Baghawi and Ma'arif also give. He adds that as-Suddi read hasuman, with an a-vowel, describing the wind. These are recorded here only. The two main readings stand side by side in the sources: at-Tabari names both and prefers succession, while Ma'arif, in its note on the word, gives cutting off.",
+            "bn": "ব্যাকরণ চলে পাঠ অনুযায়ী, আর কুরতুবী কোনোটা বেছে না নিয়ে সম্ভাবনাগুলো গুনে দেন। হুসূমান হতে পারে অবস্থাবাচক। হতে পারে ক্রিয়ামূল, যার ক্রিয়াটি উহ্য, এটি যাজ্জাজের মত। হতে পারে উদ্দেশ্যবাচক, অর্থাৎ তাদের কেটে দেওয়ার জন্যই বাতাস চাপানো হয়েছিল। আবার হতে পারে হাসিমের বহুবচন, বাগাভী ও মাআরিফুল কুরআনও যেভাবে বিশ্লেষণ করেছে। তিনি আরও জানান, সুদ্দী পড়েছেন হাসূমান, প্রথম অক্ষরে যবর দিয়ে, বাতাসের বিশেষণ হিসেবে। এসব এখানে শুধু উল্লেখ করা হলো। মূল দুই পাঠ উৎসগুলোতে পাশাপাশি আছে। তাবারী দুটিরই নাম নেন আর ধারাবাহিকতার অর্থ বেছে নেন। মাআরিফুল কুরআন শব্দটির ব্যাখ্যায় দেয় কেটে দেওয়ার অর্থ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Days That Severed Good",
+          "bn": "কল্যাণ কেটে দেওয়া দিনগুলো"
+        },
+        "p": [
+          {
+            "en": "The third reading hears ill omen in the word. Al-Qurtubi reports al-Layth: husum is shu'm, ill fortune, and one says these are the nights of husum, meaning they cut good off from their people; the dictionary as-Sihah, he notes, says the same. 'Ikrima and ar-Rabi' ibn Anas say masha'im, ill-omened, and point to 41:16, fi ayyamin nahisat, in days of misfortune. 'Atiyya al-'Awfi, in al-Qurtubi and al-Baghawi, says the days cut good off from their people. As-Sa'di reads husuman as nahs, a terrible evil upon them, which wrecked and destroyed them.",
+            "bn": "তৃতীয় পাঠ শব্দটির মধ্যে অশুভের সুর শোনে। কুরতুবী লাইস থেকে আনেন: হুসূম মানে শু'ম, দুর্ভাগ্য। বলা হয়, এগুলো হুসূমের রাত, অর্থাৎ এমন রাত, যা তার লোকদের থেকে কল্যাণ কেটে দেয়। কুরতুবী জানান, আস-সিহাহ অভিধানেও একই কথা আছে। ইকরিমা ও রবী' ইবন আনাস বলেন মাশাইম, অশুভ। প্রমাণ হিসেবে তাঁরা ৪১:১৬ আনেন, ফী আইয়ামিন নাহিসাত, দুর্ভাগ্যের দিনগুলোতে। কুরতুবী ও বাগাভীতে 'আতিয়্যা 'আওফী বলেন, দিনগুলো তার লোকদের থেকে কল্যাণ কেটে দিয়েছিল। সা'দী হুসূমানের অর্থ করেন নাহস, তাদের উপর ভয়াবহ অনিষ্ট, যা তাদের বিধ্বস্ত ও ধ্বংস করে দিল।"
+          },
+          {
+            "en": "Ibn Kathir folds all three into one gloss, kawamil mutatabi'at masha'im, complete, successive, ill-omened. He then gives successive to the majority and ill-omened to 'Ikrima and ar-Rabi', adding the word 'alayhim, upon them. That qualifier carries the point. Whatever these readings say of the days, they say it of what the days were to 'Ad, with the wind loosed on them. The article on 41:16 gives Ma'arif al-Qur'an's statement that no day is unlucky in itself, and this verse marks no weekday or season as one to dread.",
+            "bn": "ইবন কাসীর তিনটি পাঠকে এক ব্যাখ্যায় গেঁথে দেন: কাওয়ামিল, মুতাতাবি'আত, মাশাইম। অর্থাৎ পূর্ণ, ধারাবাহিক, অশুভ। এরপর তিনি 'ধারাবাহিক' অর্থ দেন অধিকাংশের নামে, আর 'অশুভ' অর্থ ইকরিমা ও রবী'র নামে, সঙ্গে জুড়ে দেন একটি শব্দ: 'আলাইহিম, তাদের উপর। আসল কথা এই শব্দেই। দিনগুলো সম্পর্কে এ পাঠগুলো যা-ই বলুক, বলে 'আদের জন্য সে দিনগুলো কী ছিল তা নিয়ে, যখন বাতাস তাদের উপর ছেড়ে দেওয়া হয়েছিল। ৪১:১৬-এর প্রবন্ধে মাআরিফুল কুরআনের কথাটি আছে যে কোনো দিন নিজে থেকে অশুভ নয়। এ আয়াতও কোনো বার বা মৌসুমকে ভয়ের দিন বলে চিহ্নিত করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lying Where They Fell",
+          "bn": "যেখানে পড়ল, সেখানেই"
+        },
+        "p": [
+          {
+            "en": "Then the scene: fa-tara al-qawma fiha sar'a, so you would see the people therein fallen. At-Tabari makes the one addressed explicit: you would see, O Muhammad, the people of 'Ad in those seven nights and eight days, lying felled, already perished. Al-Qurtubi takes fiha the same way, in those nights and days, and records that it is also said to mean in the wind. Sar'a is the plural of sari', one thrown to the ground; al-Qurtubi glosses it as dead, al-Baghawi as perished, and as-Sa'di joins the two words.",
+            "bn": "তারপর দৃশ্যটি: ফাতারাল কাওমা ফীহা সার'আ, তুমি দেখতে পেতে লোকগুলো সেখানে লুটিয়ে পড়ে আছে। কাকে বলা হচ্ছে, তাবারী তা খুলে বলেন: হে মুহাম্মাদ, তুমি দেখতে পেতে, সেই সাতটি রাত আর আটটি দিনে 'আদ জাতি মাটিতে পড়ে আছে, ধ্বংস হয়ে গেছে। কুরতুবীও ফীহা শব্দকে একইভাবে পড়েন, সেই রাত ও দিনগুলোতে। তবে তিনি জানান, কারও মতে এর মানে বাতাসের মধ্যে। সার'আ শব্দটি সারী'-এর বহুবচন, যাকে আছড়ে মাটিতে ফেলা হয়েছে। কুরতুবী এর অর্থ করেন মৃত, বাগাভী করেন ধ্বংসপ্রাপ্ত, আর সা'দী দুটি শব্দই একসঙ্গে বলেন।"
+          },
+          {
+            "en": "Ibn Kathir describes how they fell: the wind would strike one of them against the ground, and he dropped dead on the crown of his head; his head was smashed, and his body lay still, like the standing trunk of a palm when it falls with no branches. At-Tabari, through Qatada, says the a'jaz are usul an-nakhl, the bases of palms, and al-Qurtubi agrees. The fuller set of glosses on a'jaz, and the pictures drawn from the same phrase, are in the article on 54:20. As-Sa'di adds one detail: the trunks lie fallen one upon another.",
+            "bn": "কীভাবে তারা পড়েছিল, ইবন কাসীর তার বর্ণনা দেন। বাতাস তাদের একেকজনকে মাটিতে আছড়ে ফেলত। সে মাথার তালুর উপর পড়ে মারা যেত, মাথা থেঁতলে যেত। দেহটা পড়ে থাকত নিথর, ডালপালা ছাড়া মাটিতে পড়ে যাওয়া খেজুর গাছের খাড়া কাণ্ডের মতো। কাতাদার সূত্রে তাবারী বলেন, আ'জায মানে উসূলুন নাখল, খেজুর গাছের গোড়া। কুরতুবীও তা-ই বলেন। আ'জায শব্দের বাকি ব্যাখ্যা আর একই বাক্যাংশ থেকে আঁকা ছবিগুলো পাবেন ৫৪:২০-এর প্রবন্ধে। সা'দী এখানে একটি খুঁটিনাটি যোগ করেন: কাণ্ডগুলো পড়ে আছে একটার উপর আরেকটা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hollow, Ruined, or Emptied",
+          "bn": "ফাঁপা, জীর্ণ, না শূন্য"
+        },
+        "p": [
+          {
+            "en": "Khawiya, the last word, gathers several glosses. Ibn Kathir reports Ibn 'Abbas, khariba, ruined, and from others, baliya, decayed. Al-Qurtubi has decayed from Abu t-Tufayl, and then, under it is said, empty inside, with nothing in them, which al-Baghawi also gives beside saqita, fallen. Al-Muyassar joins two of these: ruined, eaten away within. Al-Qurtubi ties the sense of decay to that of hollowness: when a trunk decays, its inside empties. He also suggests that the palm likeness may tell of the great size of their bodies.",
+            "bn": "শেষ শব্দ খাওয়িয়া, আর এর অনেকগুলো ব্যাখ্যা আছে। ইবন কাসীর ইবন আব্বাস (রাঃ) থেকে আনেন খারিবা, বিধ্বস্ত। অন্যদের থেকে আনেন বালিয়া, জীর্ণ। কুরতুবীতে আবুত তুফাইল থেকে আছে জীর্ণ। তারপর 'বলা হয়' বলে তিনি আনেন, ভেতরটা ফাঁকা, তাতে কিছু নেই। বাগাভীও এ অর্থ দেন, সঙ্গে আরেকটি অর্থ সাকিতা, পড়ে যাওয়া। মুয়াসসার দুটো মিলিয়ে বলে: বিধ্বস্ত, ভেতর থেকে ক্ষয়ে যাওয়া। কুরতুবী জীর্ণ আর ফাঁপা, এ দুই অর্থকে জুড়ে দেন। কাণ্ড জীর্ণ হলে তার ভেতরটা খালি হয়ে যায়। তাঁর মতে খেজুর গাছের এ উপমায় তাদের দেহের বিশালতার ইঙ্গিতও থাকতে পারে।"
+          },
+          {
+            "en": "Three readings explain how the people came to be hollow. Ibn Shajara, in al-Qurtubi, says the wind entered their mouths and drove out what was inside them, so they became like hollow palms. Yahya ibn Sallam says khawiya was said because their bodies had been emptied of their souls. Al-Qurtubi offers a third possibility himself: trunks emptied of their roots in the ground, torn from the places where they stood, as in 27:52, fa-tilka buyutuhum khawiya, those are their houses, fallen in ruin with no one living in them. Why the adjective is feminine here and masculine in 54:20 is explained in that article.",
+            "bn": "লোকগুলো কীভাবে ফাঁপা হলো, তার তিনটি ব্যাখ্যা আছে। কুরতুবীতে ইবন শাজারা বলেন, বাতাস তাদের মুখ দিয়ে ঢুকে ভেতরে যা ছিল তা বের করে দিয়েছিল, ফলে তারা ফাঁপা খেজুর গাছের মতো হয়ে গেল। ইয়াহইয়া ইবন সাল্লাম বলেন, খাওয়িয়া বলা হয়েছে কারণ তাদের দেহ থেকে প্রাণ বেরিয়ে গিয়ে দেহগুলো শূন্য হয়ে গিয়েছিল। কুরতুবী নিজে তৃতীয় এক সম্ভাবনার কথা বলেন: কাণ্ডগুলো মাটির ভেতরের শিকড় থেকে খালি, যেখানে দাঁড়িয়ে ছিল সেখান থেকে উপড়ে গেছে। যেমন ২৭:৫২-তে আছে, ফাতিলকা বুয়ূতুহুম খাওয়িয়া, ওই তো তাদের ঘরবাড়ি, বিরান, কেউ সেখানে থাকে না। এখানে বিশেষণটি স্ত্রীলিঙ্গ আর ৫৪:২০-এ পুংলিঙ্গ কেন, তার ব্যাখ্যা সেই প্রবন্ধে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Scene, Not a Forecast",
+          "bn": "দৃশ্য, ভবিষ্যদ্বাণী নয়"
+        },
+        "p": [
+          {
+            "en": "Some reports gather around this verse, recorded here only as reports. The saying of the Prophet ﷺ that he was helped by the east wind and 'Ad destroyed by the west wind, which Ibn Kathir cites from the Two Sahihs, is given in full under 69:5 and 69:6 and under 41:16. Ibn Kathir also relays from Ibn Abi Hatim a report of Ibn 'Umar, raised to the Prophet ﷺ, on how much of the wind was loosed on 'Ad; it carries no grading here and is not quoted. Mujahid's description of the wind, and Ibn Zayd's account of strong men of 'Ad, stay at the margin.",
+            "bn": "এ আয়াতকে ঘিরে কিছু বর্ণনা আছে, যেগুলো এখানে শুধু বর্ণনা হিসেবেই উল্লেখ করা হলো। নবী ﷺ-এর বাণী যে পুবালি বাতাস দিয়ে তাঁকে সাহায্য করা হয়েছে আর পশ্চিমা বাতাসে 'আদ ধ্বংস হয়েছে, ইবন কাসীর তা দুই সহীহ থেকে আনেন। পুরো হাদীসটি ৬৯:৫ ও ৬৯:৬ এবং ৪১:১৬-এর প্রবন্ধে আছে। ইবন কাসীর ইবন আবী হাতিমের সূত্রে ইবন উমার (রাঃ) থেকে নবী ﷺ পর্যন্ত পৌঁছানো একটি বর্ণনাও আনেন, 'আদের উপর বাতাস কতটুকু খুলে দেওয়া হয়েছিল সে বিষয়ে। লেখায় এর কোনো মান উল্লেখ নেই, তাই তা উদ্ধৃত করা হলো না। বাতাসের আকৃতি নিয়ে মুজাহিদের বর্ণনা, আর 'আদের কয়েকজন শক্তিশালী লোক নিয়ে ইবন যায়দের কাহিনি, এগুলোও প্রান্তেই রইল।"
+          },
+          {
+            "en": "This verse describes what happened to 'Ad, a people the Qur'an names, who denied the Striking Calamity in 69:4. It licenses nothing against any living person or community, and it gives no one the right to read a storm, a flood or any disaster of our own time as a punishment on the people it strikes. What it offers instead is the view it sets up itself: you would see them. The listener is placed in that land, looking at a field of hollow trunks where a confident people had stood, and is left to ask what he himself is leaning on.",
+            "bn": "এ আয়াত বর্ণনা করছে 'আদ জাতির পরিণতি, যাদের নাম কুরআন নিজেই বলেছে, আর যারা ৬৯:৪ আয়াতে সেই মহাবিপদকে মিথ্যা বলেছিল। কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। আমাদের সময়ের কোনো ঝড়, বন্যা বা বিপর্যয়কে যাদের উপর তা আঘাত হানে তাদের শাস্তি বলে পড়ার অধিকারও কাউকে দেয় না। এর বদলে আয়াত নিজেই একটা দৃষ্টিকোণ তৈরি করে দেয়: তুমি তাদের দেখতে পেতে। শ্রোতাকে দাঁড় করানো হয় সেই জনপদে। যেখানে এক আত্মবিশ্বাসী জাতি দাঁড়িয়ে ছিল, সেখানে এখন ফাঁপা কাণ্ডের সারি। আর তাকে ভাবতে দেওয়া হয়, সে নিজে কিসের উপর ভর দিয়ে আছে।"
+          }
+        ]
+      }
+    ]
+  },
   "69:9": {
     "sections": [
       {

@@ -56463,6 +56463,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When the Qur'an is recited to you, listen to what it says before deciding what it is, and never let familiarity or plenty turn revelation into old stories in your ears.",
     "lessonBn": "আপনার সামনে কুরআন পড়া হলে আগে শুনুন সে কী বলছে, তারপর ভাবুন। চেনা হয়ে যাওয়া বা প্রাচুর্য যেন কখনো ওহিকে আপনার কানে পুরোনো গল্প বানিয়ে না দেয়।"
+  },
+  "69:7": {
+    "reflectionEn": "For seven nights and eight days the wind did not let up. A people proud of their strength lay across their own land like palm trunks with the crowns gone, hollow, fallen one upon another. Then the verse turns to the listener: you would see them. It does not ask us to watch the sky for signs against others, or to call any storm a verdict on the people it strikes. It asks us to look at what strength becomes when it stands against its Lord, and then to look at ourselves. What am I leaning on that a single wind could empty? And which warnings have I let blow past me, one after another, without stopping once to listen?",
+    "reflectionBn": "সাত রাত আট দিন বাতাস একটুও থামেনি। নিজেদের শক্তি নিয়ে যারা গর্ব করত, তারা নিজেদের মাটিতেই পড়ে রইল মাথা-কাটা খেজুর গাছের কাণ্ডের মতো, ভেতরটা ফাঁপা, একটার উপর আরেকটা। তারপর আয়াত শ্রোতার দিকে ফেরে: তুমি তাদের দেখতে পেতে। অন্যের বিরুদ্ধে আলামত খুঁজতে আকাশের দিকে তাকিয়ে থাকতে এ আয়াত বলে না। কোনো ঝড়কে যাদের উপর আঘাত হানে তাদের শাস্তির রায় বানাতেও বলে না। বলে শুধু দেখতে, রবের বিরুদ্ধে দাঁড়ালে শক্তি কী হয়ে যায়। তারপর নিজের দিকে তাকাতে। আমি এমন কিসের উপর ভর দিয়ে আছি, যা একটা বাতাসেই ফাঁপা হয়ে যেতে পারে? আর কোন কোন সতর্কবাণী একের পর এক আমার পাশ দিয়ে বয়ে গেছে, অথচ একবারও থেমে শুনিনি?",
+    "pointsEn": [
+      "What strength of mine, in body, wealth or standing, do I quietly count on as if nothing could ever bring it down?",
+      "Reminders often come one after another without a break; which of them have I let pass, sure that another would follow?",
+      "When I hear of a disaster striking others, is my first thought a verdict on them, or a question to myself?",
+      "Where am I upright on the outside but hollow within, keeping the shape of faith while what should fill it has gone?",
+      "Which habit of mine has stood for years only because nothing has yet tested it?"
+    ],
+    "pointsBn": [
+      "শরীর, সম্পদ বা সম্মান, আমার কোন শক্তির উপর আমি চুপচাপ এমন ভরসা করি, যেন কিছুই তাকে কোনোদিন ফেলে দিতে পারবে না?",
+      "সতর্কবাণী প্রায়ই একটার পর একটা বিরতিহীনভাবে আসে। কোনগুলো আমি এই ভেবে পার হতে দিয়েছি যে পরে তো আরও আসবে?",
+      "অন্য কোথাও বিপর্যয়ের খবর শুনলে আমার প্রথম ভাবনা কি তাদের নিয়ে রায় দেওয়া, নাকি নিজেকে প্রশ্ন করা?",
+      "কোথায় আমি বাইরে থেকে সোজা দাঁড়িয়ে আছি অথচ ভেতরটা ফাঁপা, ঈমানের কাঠামো আছে কিন্তু যা দিয়ে তা ভরা থাকার কথা, তা নেই?",
+      "আমার কোন অভ্যাস বছরের পর বছর টিকে আছে শুধু এই কারণে যে এখনো কোনো পরীক্ষা তাকে ছুঁয়ে দেখেনি?"
+    ],
+    "lessonEn": "A people who trusted their strength fell like hollow trunks. Lean on your Lord rather than on your strength, and read this scene as a warning to yourself, not a verdict on anyone.",
+    "lessonBn": "যারা নিজেদের শক্তির উপর ভরসা করেছিল, তারা ফাঁপা কাণ্ডের মতো লুটিয়ে পড়েছিল। শক্তির উপর নয়, রবের উপর ভরসা রাখুন, আর এ দৃশ্যকে কারও বিরুদ্ধে রায় নয়, নিজের জন্য সতর্কবাণী হিসেবে পড়ুন।"
   }
 };
 
