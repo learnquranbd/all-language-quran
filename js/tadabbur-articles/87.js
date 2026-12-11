@@ -619,6 +619,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "87:8": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Words From One Root",
+          "bn": "এক ধাতু থেকে দুটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Wa-nuyassiruka li-l-yusra: and We will ease you toward ease. The verse is two Arabic words long, and both come from one root, y-s-r, the root of ease. The first is a verb whose object is the Prophet ﷺ, the you fixed to its end. The second is the noun the verb leans toward, joined to it by the preposition li, toward or for. Ease is promised, and ease is where the promise leads. The verse says no more than this, and the commentators set out to name what that second ease is.",
+            "bn": "ওয়া নুয়াসসিরুকা লিল ইউসরা: আর আমি তোমাকে সহজের দিকে সহজ করে দেব। আয়াতটি আরবিতে মাত্র দুটি শব্দ, আর দুটিরই মূল একই ধাতু, ই-স-র, যার অর্থ সহজতা। প্রথমটি ক্রিয়া। তার শেষে লাগানো 'কা' মানে তুমি, অর্থাৎ যাঁকে সহজ করা হবে তিনি নবী ﷺ নিজেই। দ্বিতীয়টি বিশেষ্য, ক্রিয়াটি যার দিকে ঝুঁকে আছে, আর দুটির মাঝে 'লি', যার অর্থ দিকে বা জন্য। প্রতিশ্রুতি সহজ করার, আর প্রতিশ্রুতির গন্তব্যও সহজ। আয়াত এর বেশি কিছু বলে না। দ্বিতীয় সহজটা আসলে কী, তাফসীরকারেরা সেটারই নাম দিতে চেয়েছেন।"
+          },
+          {
+            "en": "At-Tabari gives the plain sense first: We will make you easy, O Muhammad, for doing good, and that is al-yusra. Then he adds a note on the word's form: al-yusra, he says, is the fu'la form from yusr, ease. Al-Qurtubi supplies the noun that the word describes. Li-l-yusra, he writes, means li-t-tariqa al-yusra, toward the easy way, and that way is doing good. Read through these two glosses, the verse promises that the doing of good will come easily to the one it addresses.",
+            "bn": "তাবারী আগে সাদামাটা অর্থটা দেন: হে মুহাম্মাদ, আমি তোমাকে ভালো কাজের জন্য সহজ করে দেব, আর সেটাই আল-ইউসরা। তারপর শব্দের গড়ন নিয়ে ছোট্ট একটা টীকা জোড়েন: আল-ইউসরা হলো ইউসর, অর্থাৎ সহজতা থেকে বানানো ফু'লা রূপ। কুরতুবী শব্দটির সঙ্গে উহ্য বিশেষ্যটি জুড়ে দেন। তাঁর মতে লিল ইউসরা মানে লিত তারীকাতিল ইউসরা, সহজ পথের দিকে, আর সে পথ হলো ভালো কাজ। এ দুই ব্যাখ্যা মিলিয়ে পড়লে প্রতিশ্রুতিটা দাঁড়ায় এই: যাঁকে সম্বোধন করা হয়েছে, ভালো কাজ তাঁর কাছে সহজে আসবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fitted to the Way Itself",
+          "bn": "পথের জন্য তাঁকেই উপযোগী করা"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an pauses on the shape of the sentence. It takes the easiest way to mean the sacred laws of Islam, and then observes that the context might have led a reader to expect other words: We will make the Shari'ah easy for you. The Qur'an did not say that. It said: We will facilitate for you to reach the easiest way. In the grammar of the verse, the person being eased is the Prophet ﷺ himself, and the way is where he is being eased to.",
+            "bn": "মাআরিফুল কুরআন বাক্যের গড়নে এসে থামে। সহজতম পথ বলতে সে বোঝে ইসলামের পবিত্র বিধান। তারপর লক্ষ করে, প্রসঙ্গ দেখে অন্য রকম কথা আশা করা যেত: আমি শরিয়তকে তোমার জন্য সহজ করে দেব। কুরআন তা বলেনি। বলেছে: সহজতম পথে পৌঁছার জন্য আমি তোমাকে সহজ করে দেব। আয়াতের ব্যাকরণে যাঁকে সহজ করা হচ্ছে তিনি নবী ﷺ নিজে, আর পথটা হলো যেদিকে তাঁকে এগিয়ে দেওয়া হচ্ছে।"
+          },
+          {
+            "en": "Ma'arif offers a reason, and offers it with care, introducing it with the word probably. The wording, it suggests, shows that Allah will predispose him to the sacred laws, so that they become part of his nature and he becomes an embodiment of the Shari'ah. On this reading the promise is less about lightening a load than about fitting the one who carries it. Ma'arif claims no more certainty for the explanation than that probably allows, and this article claims no more either.",
+            "bn": "এর একটা কারণও মাআরিফ দেখায়, তবে সাবধানে, 'সম্ভবত' শব্দটি দিয়ে শুরু করে। তার ধারণা, এ শব্দচয়ন বোঝায় যে আল্লাহ তাঁর স্বভাবকেই শরিয়তের অনুকূল করে গড়বেন। বিধানগুলো হয়ে যাবে তাঁর প্রকৃতির অংশ, আর তিনি নিজেই হয়ে উঠবেন শরিয়তের জীবন্ত রূপ। এ পাঠে প্রতিশ্রুতিটা বোঝা হালকা করার চেয়ে বেশি বোঝা বহনকারীকে উপযোগী করে তোলার। 'সম্ভবত' যতটুকু নিশ্চয়তা দেয়, মাআরিফ তার বেশি দাবি করে না, এ লেখাও করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Good Deeds, or the Garden",
+          "bn": "নেক আমল, নাকি জান্নাত"
+        },
+        "p": [
+          {
+            "en": "The commentators do not agree on what al-yusra names, and their readings are worth taking one at a time. Al-Qurtubi reports Ibn 'Abbas (RA): We will make it easy for you to do good. Al-Baghawi reports Muqatil: We will make the deeds of the people of Paradise light for you. He adds that this is the meaning of what Ibn 'Abbas (RA) said, and follows it with the phrase al-Qurtubi gives from Ibn 'Abbas (RA): We will ease you to do good. On these readings, al-yusra is the good deed itself, and the ease lies in reaching it.",
+            "bn": "আল-ইউসরা আসলে কীসের নাম, এ নিয়ে তাফসীরকারেরা একমত নন, তাই মতগুলো একটা একটা করে দেখা ভালো। কুরতুবী আনেন ইবন আব্বাস (রাঃ)-এর কথা: আমি তোমার জন্য ভালো কাজ করা সহজ করে দেব। বাগাভী আনেন মুকাতিলের কথা: জান্নাতবাসীদের আমল আমি তোমার জন্য হালকা করে দেব। সঙ্গে জানান, ইবন আব্বাস (রাঃ)-এর কথারও এই অর্থ। তারপর সেই বাক্যটিই আনেন, যা কুরতুবী ইবন আব্বাস (রাঃ) থেকে উদ্ধৃত করেছেন: আমি তোমাকে ভালো কাজ করার জন্য সহজ করে দেব। এসব পাঠে আল-ইউসরা হলো নেক আমল নিজেই, আর সহজতা সেখানে পৌঁছানোয়।"
+          },
+          {
+            "en": "Al-Qurtubi then records a different answer from Ibn Mas'ud (RA): li-l-yusra, that is, toward Paradise. Here the ease is not the path but its end, and the verse promises an arrival. Muqatil's wording sits between the two, since it speaks of deeds, but of the deeds that belong to the people of Paradise. Al-Qurtubi sets the reading of Ibn 'Abbas (RA) beside that of Ibn Mas'ud (RA) without choosing between them. Neither commentator settles which is right, and this article does not settle it either.",
+            "bn": "কুরতুবী এরপর ইবন মাসউদ (রাঃ) থেকে ভিন্ন এক জবাব উল্লেখ করেন: লিল ইউসরা, মানে জান্নাতের দিকে। এখানে সহজটা পথ নয়, পথের শেষ, আর আয়াতের প্রতিশ্রুতি পৌঁছে যাওয়ার। মুকাতিলের ভাষা দুইয়ের মাঝামাঝি। তিনি আমলের কথাই বলেন, তবে সেই আমল যা জান্নাতবাসীদের। কুরতুবী ইবন আব্বাস (রাঃ) আর ইবন মাসউদ (রাঃ)-এর মত পাশাপাশি রাখেন, কোনোটা বেছে নেন না। কোনটা ঠিক, দুই তাফসীরকারের কেউই তার মীমাংসা করেন না, এ লেখাও করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Law Without Hardship",
+          "bn": "যে শরিয়তে কাঠিন্য নেই"
+        },
+        "p": [
+          {
+            "en": "A third reading moves the ease from the deed to the law. Al-Qurtubi introduces it with it is said, then names its author: We will grant you success with the easy Shari'a, which is al-hanifiyya as-samha as-sahla, the tolerant and easy upright way; ad-Dahhak, he says, gave this meaning. Al-Baghawi records the same reading, also under it is said and in nearly the same words, the easy Shari'a, which is the tolerant hanifiyya, but he does not say whose reading it is.",
+            "bn": "তৃতীয় এক পাঠ সহজতাকে আমল থেকে সরিয়ে নিয়ে যায় বিধানে। কুরতুবী এটি শুরু করেন 'বলা হয়' দিয়ে, তবে বক্তার নামও দেন: আমি তোমাকে সহজ শরিয়তের তাওফীক দেব, আর তা হলো আল-হানীফিয়্যা আস-সামহা আস-সাহলা, উদার ও সহজ একনিষ্ঠ দ্বীন। তাঁর ভাষায়, এ অর্থ বলেছেন দাহহাক। বাগাভীও একই পাঠ আনেন, তিনিও 'বলা হয়' দিয়ে, প্রায় একই শব্দে: সহজ শরিয়ত, অর্থাৎ উদার হানীফিয়্যা। তবে মতটা কার, সে নাম তিনি দেন না।"
+          },
+          {
+            "en": "Several commentators fold this sense into their own gloss rather than setting it against the first. The Muyassar ends its comment with it: and making your religion an ease in which there is no hardship. As-Sa'di closes the same way, saying that Allah makes His law and His religion easy. Ibn Kathir joins both readings in a single gloss, good deeds and words made easy and a law that is easy and just. The entry on 87:7 has already given that gloss, so it is not retold here.",
+            "bn": "কয়েকজন তাফসীরকার এ অর্থকে প্রথম অর্থের বিপরীতে দাঁড় না করিয়ে নিজেদের ব্যাখ্যার ভেতরেই মিশিয়ে নেন। মুয়াসসার তার মন্তব্য শেষ করে এ কথায়: আর তোমার দ্বীনকে এমন সহজ করে দেওয়া, যাতে কোনো কাঠিন্য নেই। সা'দীও শেষ করেন একইভাবে: আল্লাহ তাঁর শরিয়ত ও দ্বীনকে সহজ করে দেন। ইবন কাসীর এক ব্যাখ্যাতেই দুটি পাঠ জুড়ে দেন, সহজ করে দেওয়া নেক কথা ও কাজ, আর সহজ ও ন্যায়নিষ্ঠ শরিয়ত। ৮৭:৭-এর লেখায় সে ব্যাখ্যা আগেই এসেছে, তাই এখানে আর বলা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Revelation Made Light",
+          "bn": "ওহির ভার হালকা হবে"
+        },
+        "p": [
+          {
+            "en": "One more reading ties the verse to the promise about memory just before it. Al-Qurtubi gives it last, under it is said: We will make the revelation light upon you, until you keep it and act on it. Al-Baghawi gives it too, with one word different: until you keep it and know it. The difference is small but real. In one wording the ease ends in practice, in the other in knowledge, and in both it begins with holding the revelation in memory.",
+            "bn": "আরেকটি পাঠ আয়াতটিকে ঠিক আগের, স্মৃতি নিয়ে দেওয়া প্রতিশ্রুতির সঙ্গে বেঁধে দেয়। কুরতুবী এটি আনেন সবশেষে, 'বলা হয়' দিয়ে: আমি তোমার উপর ওহি হালকা করে দেব, যাতে তুমি তা মুখস্থ রাখো আর সে অনুযায়ী আমল করো। বাগাভীও এটি আনেন, শুধু একটি শব্দ আলাদা: যাতে তুমি তা মুখস্থ রাখো আর জানো। পার্থক্য ছোট, কিন্তু আছে। এক ভাষ্যে সহজতার শেষ আমলে, অন্যটিতে জানায়। আর দুটোরই শুরু ওহিকে স্মৃতিতে ধরে রাখা দিয়ে।"
+          },
+          {
+            "en": "This reading hears al-yusra against its setting. The surah has just said sanuqri'uka fa-la tansa, We will make you recite and you will not forget, and on this reading the ease of 87:8 is the ease of carrying what was recited. Neither al-Qurtubi nor al-Baghawi presents it as the main sense. Both bring it in after the reading about doing good, as a further view, and this article keeps it at that rank: a reading the texts record, set beside the others rather than above them.",
+            "bn": "এ পাঠ আল-ইউসরাকে বোঝে তার আশপাশের আয়াতের আলোয়। সূরা এইমাত্র বলেছে সানুকরিউকা ফালা তানসা, আমি তোমাকে পড়িয়ে দেব, ফলে তুমি ভুলবে না। এ পাঠে ৮৭:৮-এর সহজতা হলো পড়ানো জিনিসটা বহন করার সহজতা। তবে কুরতুবী বা বাগাভী কেউই একে মূল অর্থ হিসেবে পেশ করেন না। দুজনেই এটি আনেন ভালো কাজের পাঠের পরে, বাড়তি একটি মত হিসেবে। এ লেখাও একে সেই জায়গাতেই রাখে: গ্রন্থে লেখা একটি পাঠ, বাকিগুলোর পাশে, উপরে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Sentence Joins",
+          "bn": "বাক্যটি কোথায় গিয়ে জোড়ে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi opens his comment with grammar. Wa-nuyassiruka, he says, is ma'tuf, joined by its and to sanuqri'uka in 87:6, and the words innahu ya'lamu al-jahra wa ma yakhfa, He knows the declared and the hidden, are an i'tirad, a parenthesis set inside the sentence. On this analysis the main line runs: We will make you recite and you will not forget, and We will ease you toward ease. The clause about Allah's knowledge stands in between without breaking the chain of promises.",
+            "bn": "কুরতুবী তাঁর মন্তব্য শুরু করেন ব্যাকরণ দিয়ে। তাঁর মতে ওয়া নুয়াসসিরুকা মা'তূফ, অর্থাৎ 'ওয়া' দিয়ে ৮৭:৬-এর সানুকরিউকা-র সঙ্গে জোড়া। আর ইন্নাহু ইয়া'লামুল জাহরা ওয়া মা ইয়াখফা, তিনি প্রকাশ্য ও গোপন জানেন, এ অংশটা ই'তিরাদ, বাক্যের ভেতরে বসানো একটি বন্ধনী। এ বিশ্লেষণে মূল বাক্য দাঁড়ায়: আমি তোমাকে পড়িয়ে দেব, তুমি ভুলবে না, আর আমি তোমাকে সহজের দিকে সহজ করে দেব। আল্লাহর জ্ঞানের কথাটা মাঝখানে বসে থাকে, প্রতিশ্রুতির ধারা ভাঙে না।"
+          },
+          {
+            "en": "Al-Baghawi records a reading, again under it is said, that links the verse to what precedes it in another way. On it, the declared is what the Prophet ﷺ recited to Jibril (AS) when the recitation was done, and the hidden is what he recited within himself for fear of forgetting. Then, al-Baghawi says, Allah gave him a promise: We will ease you toward ease, meaning We will make the revelation light on you until you keep it and know it. The fear is answered with an ease.",
+            "bn": "বাগাভী আরেকটি পাঠ আনেন, এবারও 'বলা হয়' দিয়ে, যা আয়াতকে আগের কথার সঙ্গে ভিন্নভাবে জোড়ে। এ পাঠে প্রকাশ্য হলো, তিলাওয়াত শেষ হলে নবী ﷺ জিবরীল (আঃ)-কে যা পড়ে শোনাতেন। আর গোপন হলো, ভুলে যাওয়ার ভয়ে তিনি মনে মনে যা পড়তেন। বাগাভী বলেন, এরপর আল্লাহ তাঁকে প্রতিশ্রুতি দিলেন: আমি তোমাকে সহজের দিকে সহজ করে দেব, অর্থাৎ ওহি তোমার উপর হালকা করে দেব, যাতে তুমি তা মুখস্থ রাখো আর জানো। ভয়ের জবাব এল সহজতা দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ease in All His Affairs",
+          "bn": "তাঁর সব কাজে সহজতা"
+        },
+        "p": [
+          {
+            "en": "Two commentators widen the promise beyond any single reading. The Muyassar glosses: We will ease you toward ease in all your affairs, and among that is making easy for you the receiving of the burdens of the message. Its word for burdens, a'ba', means heavy loads to be carried. Read with it, the verse does not deny that the message was heavy. It promises that the one who received it would be made able to bear it, and then the Muyassar adds the easy religion as one more part of that ease.",
+            "bn": "দুজন তাফসীরকার প্রতিশ্রুতিটাকে কোনো একটি পাঠের চেয়ে বড় পরিসরে দেখেন। মুয়াসসার বলে: আমি তোমাকে তোমার সব কাজে সহজের দিকে সহজ করে দেব, আর তার মধ্যে আছে রিসালাতের বোঝা গ্রহণ করা তোমার জন্য সহজ করে দেওয়া। এখানে শব্দটা আ'বা, মানে বয়ে নেওয়ার মতো ভারী বোঝা। এ ব্যাখ্যায় আয়াত অস্বীকার করে না যে বার্তাটা ভারী ছিল। প্রতিশ্রুতি দেয়, যিনি তা গ্রহণ করবেন তাঁকে বহনের সামর্থ্য দেওয়া হবে। তারপর মুয়াসসার সহজ দ্বীনকে সে সহজতারই আরেকটি অংশ হিসেবে যোগ করে।"
+          },
+          {
+            "en": "As-Sa'di calls the verse also a great glad tiding, bishara kabira, and the word also sets it beside the promise before it. Allah, he says, eases His Messenger ﷺ toward ease in all his affairs, and makes His law and His religion easy. As-Sa'di speaks of the Messenger ﷺ by title, while the Muyassar speaks to him directly. In both glosses the person eased is the Prophet ﷺ, and the good news is first of all his. The ease of the law comes after, as part of what he was given.",
+            "bn": "সা'দী আয়াতটিকে বলেন 'এটাও এক বড় সুসংবাদ', বিশারা কাবীরা। 'এটাও' কথাটি একে আগের প্রতিশ্রুতির পাশে বসিয়ে দেয়। তিনি বলেন, আল্লাহ তাঁর রাসূল ﷺ-কে সব কাজে সহজের দিকে সহজ করে দেন, আর তাঁর শরিয়ত ও দ্বীনকে সহজ বানান। সা'দী রাসূল ﷺ-এর কথা বলেন তাঁর পদবি ধরে, আর মুয়াসসার কথা বলে সরাসরি তাঁকে সম্বোধন করে। দুই ব্যাখ্যাতেই যাঁকে সহজ করা হচ্ছে তিনি নবী ﷺ, আর সুসংবাদটা সবার আগে তাঁরই। শরিয়তের সহজতা আসে এর পরে, তাঁকে যা দেওয়া হয়েছে তারই অংশ হয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Easier of Two Matters",
+          "bn": "দুটি বিষয়ের সহজতরটি"
+        },
+        "p": [
+          {
+            "en": "None of the tafsirs consulted for this verse attaches a hadith to it, and none gives an occasion of revelation for it, so the verse is read here from its words and its setting. Two narrations in Sahih al-Bukhari speak of ease in the Prophet's ﷺ own conduct and teaching. They are general, and none of these commentators attaches them to this verse. They are given here only because they show what the ease looked like when he lived it.",
+            "bn": "এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই আয়াতটির সঙ্গে কোনো হাদীস জোড়ে না, কোনো শানে নুযূলও দেয় না। তাই আয়াতটিকে এখানে পড়া হচ্ছে তার শব্দ আর অবস্থান থেকে। সহীহ বুখারীর দুটি বর্ণনা নবী ﷺ-এর নিজের আচরণ ও শিক্ষায় সহজতার কথা বলে। বর্ণনা দুটি সাধারণ, এই তাফসীরকারদের কেউই এগুলোকে এ আয়াতের সঙ্গে যুক্ত করেননি। এখানে আনা হলো শুধু এটুকু দেখাতে যে, তিনি নিজের জীবনে যে সহজতা যাপন করেছেন, তা দেখতে কেমন ছিল।"
+          },
+          {
+            "en": "'Aisha (RA) reports, in Sahih al-Bukhari 3560, that whenever the Prophet ﷺ was given a choice between two matters he took the easier of them, unless it was sinful, and then he kept further from it than anyone. The narration is quoted in full in the entry on 42:36 to 42:38. Like the one that follows, it describes his conduct in general, and none of the commentators consulted here attaches it to 87:8.",
+            "bn": "সহীহ বুখারী ৩৫৬০-এ আয়েশা (রাঃ) জানান, দুটি বিষয়ের মধ্যে একটি বেছে নেওয়ার সুযোগ পেলে নবী ﷺ সব সময় সহজতরটি নিতেন, যদি তা গুনাহ না হতো। গুনাহ হলে তিনি তা থেকে থাকতেন সবার চেয়ে দূরে। পুরো বর্ণনাটি উদ্ধৃত আছে ৪২:৩৬ ও ৪২:৩৮-এর লেখায়। পরের বর্ণনাটির মতো এটিও তাঁর সাধারণ আচরণের কথা, আর এখানে দেখা কোনো তাফসীরকারই একে ৮৭:৮-এর সঙ্গে যুক্ত করেননি।"
+          },
+          {
+            "en": "Anas ibn Malik (RA) reports, in Sahih al-Bukhari 69, the Prophet's ﷺ instruction to make things easy for people and not hard, and to give them good news and not drive them away. Its full wording is quoted in the entry on 16:125, and it too is not attached to 87:8. The first narration shows how he chose for himself; the second, how he told others to deal with people. The first also carries its own limit: the easier of two matters, as long as it is not sinful.",
+            "bn": "সহীহ বুখারী ৬৯-এ আনাস ইবন মালিক (রাঃ) নবী ﷺ-এর এক নির্দেশ বর্ণনা করেন: মানুষের জন্য সহজ করতে, কঠিন না করতে, সুসংবাদ দিতে আর তাদের দূরে সরিয়ে না দিতে। পুরো ভাষ্য উদ্ধৃত আছে ১৬:১২৫-এর লেখায়, আর এটিও ৮৭:৮-এর সঙ্গে যুক্ত নয়। প্রথম বর্ণনা দেখায়, নিজের বেলায় তিনি কীভাবে বেছে নিতেন। দ্বিতীয়টি দেখায়, মানুষের সঙ্গে আচরণে অন্যদের তিনি কী করতে বলতেন। প্রথমটির সঙ্গে তার সীমাও বাঁধা আছে: দুটির মধ্যে সহজতরটি, যতক্ষণ তা গুনাহ নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Walking His Easy Way",
+          "bn": "তাঁর সহজ পথে হাঁটা"
+        },
+        "p": [
+          {
+            "en": "The promise in this verse was made to the Prophet ﷺ, and every gloss above keeps it his: at-Tabari names him, O Muhammad, the Muyassar addresses him, and as-Sa'di speaks of His Messenger. No reader can claim it as a promise made to himself, that whatever he sets out to do will be made easy. What a reader can do is follow the way that was made easy for him ﷺ, and the readings above describe its shape: good deeds, a law without hardship, a revelation kept and acted on.",
+            "bn": "এ আয়াতের প্রতিশ্রুতি দেওয়া হয়েছিল নবী ﷺ-কে, আর উপরের প্রতিটি ব্যাখ্যা তা তাঁরই রাখে। তাবারী নাম ধরে বলেন, হে মুহাম্মাদ। মুয়াসসার তাঁকে সরাসরি সম্বোধন করে, আর সা'দী বলেন তাঁর রাসূলের কথা। কোনো পাঠক একে নিজের প্রতি দেওয়া প্রতিশ্রুতি বলে দাবি করতে পারেন না, যেন তিনি যা-ই করতে চান সহজ হয়ে যাবে। পাঠক যা পারেন তা হলো, নবী ﷺ-এর জন্য যে পথ সহজ করা হয়েছিল সে পথ অনুসরণ করা। উপরের পাঠগুলো সে পথের চেহারাও দেখায়: নেক আমল, কাঠিন্যহীন শরিয়ত, মুখস্থ রাখা ও আমলে আনা ওহি।"
+          },
+          {
+            "en": "Read that way, the verse raises practical questions. When two lawful choices are open, do I reach for the harder one to feel devout, when the one I follow chose the easier? When I teach or advise, do I make the religion heavier than its law, when he told people to make things easy? And when I ask Allah for ease, is it ease toward good, the sense most of these glosses give al-yusra, or only ease away from effort? Ease, in this verse, has a direction.",
+            "bn": "এভাবে পড়লে আয়াতটি কিছু বাস্তব প্রশ্ন তোলে। দুটি হালাল পথ খোলা থাকলে আমি কি বেশি ধার্মিক বোধ করার জন্য কঠিনটার দিকে হাত বাড়াই, অথচ যাঁকে অনুসরণ করি তিনি সহজটা নিতেন? কাউকে শেখানো বা পরামর্শ দেওয়ার সময় আমি কি দ্বীনকে তার বিধানের চেয়ে ভারী করে তুলি, অথচ তিনি বলেছেন সহজ করো? আর আল্লাহর কাছে যখন সহজ চাই, তা কি ভালোর দিকে সহজ, যে অর্থ এখানকার বেশিরভাগ ব্যাখ্যা আল-ইউসরাকে দেয়, নাকি শুধু খাটুনি থেকে রেহাই? এ আয়াতে সহজতার একটা অভিমুখ আছে।"
+          },
+          {
+            "en": "Nor is this ease a lowering of the law. The reading al-Qurtubi gives from ad-Dahhak calls it hanifiyya, the upright way, and the report of 'Aisha (RA) draws its limit: the easier of two matters, as long as it is not sinful. Whoever uses this verse to excuse what the law forbids has turned an ease toward good into an ease away from it. The Prophet ﷺ was promised the first, and following him means looking for the same.",
+            "bn": "এ সহজতা মানে শরিয়তকে নিচে নামিয়ে আনাও নয়। কুরতুবী দাহহাকের যে পাঠ আনেন, তা একে বলে হানীফিয়্যা, একনিষ্ঠ সরল দ্বীন। আর আয়েশা (রাঃ)-এর বর্ণনা তার সীমা টেনে দেয়: দুটির মধ্যে সহজতরটি, যতক্ষণ তা গুনাহ নয়। শরিয়ত যা নিষেধ করেছে, তার অজুহাত হিসেবে যে এ আয়াত ব্যবহার করে, সে ভালোর দিকের সহজতাকে বানিয়ে ফেলে ভালো থেকে দূরে সরার সহজতা। নবী ﷺ-কে প্রতিশ্রুতি দেওয়া হয়েছিল প্রথমটির, আর তাঁকে অনুসরণ করা মানে সেটাই খোঁজা।"
+          }
+        ]
+      }
+    ]
+  },
   "87:10": {
     "sections": [
       {

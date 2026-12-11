@@ -57995,6 +57995,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "See your own frame as the work of the One who created and proportioned it, thank Him for it, and use it as a trust rather than a possession.",
     "lessonBn": "নিজের দেহকে দেখুন সেই সত্তার হাতের কাজ হিসেবে, যিনি একে সৃষ্টি করেছেন ও সুঠাম করেছেন। এর জন্য তাঁর শুকরিয়া আদায় করুন, আর একে নিজের সম্পত্তি নয়, আমানত হিসেবে ব্যবহার করুন।"
+  },
+  "87:8": {
+    "reflectionEn": "Two Arabic words close a run of promises to the Prophet ﷺ: and We will ease you toward ease. The verb does not say the road will be made easy for him. It says he will be made easy for the road: the ease is shaped in the man, and then the man walks. The promise was his, not mine, and I cannot claim it as my own. What I can do is look at how he walked. Given two lawful choices, he took the easier, and he told people to make things easy and not hard. So I ask where I make the good heavier than it is, for myself or for others, and whether the ease I want leads toward good or only away from effort.",
+    "reflectionBn": "আরবিতে মাত্র দুটি শব্দ, আর তাতেই নবী ﷺ-কে দেওয়া একগুচ্ছ প্রতিশ্রুতি শেষ হয়: আমি তোমাকে সহজের দিকে সহজ করে দেব। ক্রিয়াটি বলে না যে পথটাকে তাঁর জন্য সহজ করা হবে। বলে, তাঁকেই পথের উপযোগী করে দেওয়া হবে। সহজটা আগে তৈরি হয় মানুষটার ভেতরে, তারপর মানুষটা হাঁটে। প্রতিশ্রুতিটা ছিল তাঁর, আমার নয়, তাই নিজের বলে দাবি করার সুযোগ আমার নেই। আমি যা পারি তা হলো, তিনি কীভাবে হেঁটেছেন সেটা দেখা। দুটি হালাল পথের মধ্যে তিনি সহজটা বেছে নিতেন, আর মানুষকে বলতেন সহজ করো, কঠিন কোরো না। তাই নিজেকে জিজ্ঞেস করি: নিজের বেলায় বা অন্যের বেলায় ভালো কাজকে আমি কোথায় আসলের চেয়ে ভারী বানিয়ে ফেলি? আর যে সহজ আমি চাই, তা কি ভালোর দিকে নিয়ে যায়, নাকি শুধু খাটুনি থেকে পালাতে চায়?",
+    "pointsEn": [
+      "Which good deed do I make harder than it needs to be, by putting it off, fussing over it, or waiting for a perfect moment?",
+      "When two lawful choices are in front of me, do I take the heavier one to feel more devout, or the easier one I can keep up?",
+      "Do the people who learn the religion from me find it easy enough to come back to, or hard enough to leave?",
+      "Is the ease I ask Allah for an ease toward good, or only an ease away from effort?",
+      "What good thing has already become easy for me that was once hard, and have I thanked Allah for it?"
+    ],
+    "pointsBn": [
+      "কোন ভালো কাজটা আমি দরকারের চেয়ে কঠিন বানিয়ে ফেলি? ফেলে রেখে, অযথা খুঁতখুঁত করে, নাকি নিখুঁত মুহূর্তের অপেক্ষায় থেকে?",
+      "সামনে দুটি হালাল পথ থাকলে আমি কি বেশি ধার্মিক বোধ করতে ভারীটা বেছে নিই, নাকি সহজটা, যা আমি ধরে রাখতে পারব?",
+      "আমার কাছ থেকে যারা দ্বীন শেখে, তারা কি একে এত সহজ পায় যে বারবার ফিরে আসে, নাকি এত কঠিন যে ছেড়ে চলে যায়?",
+      "আল্লাহর কাছে যে সহজ চাই, তা কি ভালোর দিকে সহজ, নাকি কেবল খাটুনি এড়ানোর সহজ?",
+      "একসময় কঠিন ছিল, এখন সহজ হয়ে গেছে, এমন কোন ভালো কাজ আছে? তার জন্য আল্লাহর শোকর কি আদায় করেছি?"
+    ],
+    "lessonEn": "This ease was promised to the Prophet ﷺ; follow his way by taking the easier lawful path, making the good easy for others, and seeking ease toward good, not away from it.",
+    "lessonBn": "এ সহজের প্রতিশ্রুতি ছিল নবী ﷺ-এর জন্য। তাঁর পথ ধরুন: দুটি হালালের মধ্যে সহজটা নিন, অন্যের জন্য ভালো কাজ সহজ করুন, আর এমন সহজ চান যা ভালোর দিকে নেয়, ভালো থেকে দূরে নয়।"
   }
 };
 
