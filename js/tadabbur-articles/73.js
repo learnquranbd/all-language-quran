@@ -767,6 +767,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "73:17": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Story Becomes a Question",
+          "bn": "কাহিনি থেকে প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Fa-kayfa tattaquna in kafartum yawman yaj'alu al-wildana shiba: then how will you guard yourselves, if you disbelieve, against a Day that makes children grey-haired? Eight Arabic words follow straight on from 73:15 and 73:16. The people of Makka have just been told that a messenger was sent to them as another was sent to Pharaoh, and that Pharaoh's refusal ended in a seizure. That story is not told again here. The fa, then, draws the conclusion from it, and the conclusion arrives as a question.",
+            "bn": "ফাকাইফা তাত্তাকূনা ইন কাফারতুম ইয়াওমান ইয়াজআলুল উইলদানা শীবা: অতএব তোমরা যদি কুফরি কর, তবে সেই দিন থেকে নিজেদের বাঁচাবে কীভাবে, যে দিন শিশুদের চুল পাকিয়ে দেবে? আরবিতে আটটি শব্দ, আর এগুলো এসেছে ৭৩:১৫ ও ৭৩:১৬ আয়াতের ঠিক পরেই। মক্কার লোকদের এইমাত্র শোনানো হয়েছে, ফেরাউনের কাছে যেমন রসূল গিয়েছিলেন, তাদের কাছেও তেমনি রসূল এসেছেন। আর ফেরাউনের অমান্যের শেষ হয়েছিল পাকড়াওয়ে। সে কাহিনি এখানে আর বলা হয়নি। শুরুর ফা অক্ষরটি সেখান থেকে উপসংহার টানে, আর সেই উপসংহার আসে প্রশ্নের আকারে।"
+          },
+          {
+            "en": "Al-Qurtubi names the tone at once: tawbikh wa taqri', rebuke and reproach. Nothing is being asked for information; the sense is, how will you guard against the punishment if you disbelieve? At-Tabari says Allah is addressing those who associate partners with Him. As-Sa'di's paraphrase asks how release and rescue could come to them from the Day of Resurrection. Ma'arif al-Qur'an, reading 73:14 to 73:19 together, adds that even if no torment overtakes the deniers in this world, no one can escape the terrors and the length of this Day.",
+            "bn": "কুরতুবী শুরুতেই সুরটা চিনিয়ে দেন: তাওবীখ ও তাকরী', অর্থাৎ ভর্ৎসনা আর তিরস্কার। কেউ কিছু জানতে চাইছে না। কথাটা আসলে এই: কুফরি করলে আজাব থেকে তোমরা বাঁচবে কীভাবে? তাবারী বলেন, আল্লাহ এখানে কথা বলছেন তাঁর সঙ্গে শরিককারীদের উদ্দেশে। সা'দী প্রশ্নটা এভাবে সাজান: কিয়ামতের দিন থেকে তোমাদের মুক্তি আর নিস্তার মিলবে কোথা থেকে? মাআরিফুল কুরআন ৭৩:১৪ থেকে ৭৩:১৯ পর্যন্ত একসঙ্গে পড়ে আরেকটু যোগ করে। দুনিয়ায় অস্বীকারকারীদের উপর কোনো আজাব না এলেও এই দিনের বিভীষিকা আর দৈর্ঘ্য থেকে কেউ পালাতে পারবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Guarding Against a Day",
+          "bn": "দিনটা কিসের কর্ম?"
+        },
+        "p": [
+          {
+            "en": "The grammar holds a genuine question: what is yawman, a Day, the object of? Ibn Kathir sets out two possibilities. It may be governed by tattaquna, so that the Day itself is what they would need to guard against. For this he cites the wording that at-Tabari reports for the reading of 'Abdullah ibn Mas'ud: how will you fear, O people, a Day that makes children grey-haired, if you disbelieve in Allah and do not believe in Him? At-Tabari's own paraphrase of the verse uses the same words.",
+            "bn": "ব্যাকরণের ভেতরে এখানে সত্যিকারের একটা প্রশ্ন আছে: ইয়াওমান, অর্থাৎ একটি দিন, শব্দটা কোন ক্রিয়ার কর্ম? ইবন কাসীর দুটি সম্ভাবনা দেখান। প্রথমটিতে শব্দটি তাত্তাকূনার অধীন। তখন দিনটাই সেই জিনিস, যা থেকে তাদের বাঁচতে হবে। এর পক্ষে তিনি আবদুল্লাহ ইবন মাসউদ (রাঃ)-এর কিরাআতের সেই শব্দগুলো আনেন, যা তাবারী উল্লেখ করেছেন: হে লোকসকল, তোমরা যদি আল্লাহকে অস্বীকার কর আর তাঁকে বিশ্বাস না কর, তবে সেই দিনকে কীভাবে ভয় করবে, যে দিন শিশুদের চুল পাকিয়ে দেয়? তাবারী নিজেও আয়াতের ব্যাখ্যা দিয়েছেন হুবহু এই কথায়।"
+          },
+          {
+            "en": "Or yawman may be governed by kafartum, you disbelieve. Then, in Ibn Kathir's words, the sense is: how will you attain taqwa if you disbelieve in the Day of Resurrection and deny it? His verdict is measured. Both meanings are good, he says, but the first is more fitting, and Allah knows best. Al-Qurtubi says that on the first reading the words are moved out of their natural order, and gives that reordered wording as the reading of 'Abdullah and of 'Atiyya. On it, he adds, yawman is an object and not an adverb of time.",
+            "bn": "দ্বিতীয় সম্ভাবনায় ইয়াওমান শব্দটি কাফারতুম, অর্থাৎ তোমরা অস্বীকার কর, ক্রিয়ার অধীন। ইবন কাসীরের ভাষায় তখন অর্থ দাঁড়ায়: কিয়ামতের দিনকে অস্বীকার আর প্রত্যাখ্যান করলে তোমরা তাকওয়া অর্জন করবে কীভাবে? তাঁর রায় মাপা। তিনি বলেন, দুটি অর্থই সুন্দর, তবে প্রথমটি বেশি উপযুক্ত, আর আল্লাহই ভালো জানেন। কুরতুবী প্রথম পাঠটিকে বলেন শব্দের আগপিছ হওয়া, অর্থাৎ শব্দগুলো নিজের স্বাভাবিক জায়গা থেকে সরে বসেছে। সাজিয়ে নেওয়া সেই রূপটিকে তিনি আবদুল্লাহ (রাঃ) ও আতিয়্যার কিরাআত বলে উল্লেখ করেন। তিনি আরও বলেন, এ পাঠে ইয়াওমান কর্ম, সময়বাচক শব্দ নয়।"
+          },
+          {
+            "en": "Al-Qurtubi also allows the second reading: if kufr is taken in the sense of juhud, outright denial, then the Day is the object of kafartum. Al-Baghawi gives two glosses. In his first, the question is how you could have taqwa on the Day of Resurrection when you disbelieved in this world, meaning there is no way to it once you arrive there. In the second, introduced with it has been said, the question is how you will guard against the punishment on that Day, and with what you will fortify yourselves against it, if you disbelieve.",
+            "bn": "দ্বিতীয় পাঠটিকেও কুরতুবী জায়গা দেন। কুফরকে যদি জুহূদ, অর্থাৎ সরাসরি অস্বীকার অর্থে নেওয়া হয়, তবে দিনটি কাফারতুমের কর্ম। বাগাভী দুটি ব্যাখ্যা দেন। প্রথমটিতে প্রশ্নটা এই: দুনিয়ায় কুফরি করার পর কিয়ামতের দিন তোমরা তাকওয়া পাবে কীভাবে? মানে, সেখানে পৌঁছে গেলে তাকওয়ার আর কোনো রাস্তা থাকবে না। দ্বিতীয়টি তিনি আনেন 'বলা হয়েছে' দিয়ে। সেখানে প্রশ্নটা হলো, কুফরি করলে সেদিনের আজাব থেকে তোমরা বাঁচবে কীভাবে, আর কী দিয়ে নিজেদের রক্ষা করবে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Reading That Came as Gloss",
+          "bn": "কিরাআত, না ব্যাখ্যা?"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records an argument over the second reading. Ibn al-Anbari called it qabih, poor Arabic. Tied to kafartum, he said, the Day would need a preposition, kafartum bi-yawm, you disbelieved in a Day. If someone replied that a preposition may drop and the noun after it still take the accusative, Ibn al-Anbari would answer with the reading of 'Abdullah, fa-kayfa tattaquna yawman, which places the Day straight after tattaquna and so settles which verb it belongs to.",
+            "bn": "দ্বিতীয় পাঠটি নিয়ে একটি বিতর্কও কুরতুবী লিখে রেখেছেন। ইবনুল আনবারী একে বলেছেন কাবীহ, অর্থাৎ দুর্বল আরবি। তাঁর যুক্তি, কাফারতুমের সঙ্গে জুড়লে দিনটির আগে একটি অব্যয় লাগবে: কাফারতুম বি-ইয়াওম, তোমরা একটি দিনকে অস্বীকার করলে। কেউ যদি বলে, অব্যয় বাদ পড়তে পারে আর তার পরের শব্দ তবু কর্মের রূপ নিতে পারে, তাহলে ইবনুল আনবারী জবাব দেবেন আবদুল্লাহ (রাঃ)-এর কিরাআত দিয়ে: ফাকাইফা তাত্তাকূনা ইয়াওমান। সেখানে দিনটি বসেছে সরাসরি তাত্তাকূনার পরে, ফলে কোন ক্রিয়ার সঙ্গে তার সম্পর্ক, তা আর অস্পষ্ট থাকে না।"
+          },
+          {
+            "en": "Al-Qurtubi answers in his own voice. That reading, he says, is not mutawatir, transmitted by the many; it came by way of explanation. And if kufr means juhud, then yawman is a direct object needing neither a preposition nor anything understood: how will you have taqwa of Allah and fear Him if you deny the Day of Resurrection and the recompense? So the positions stand side by side. Ibn al-Anbari rejects the second reading, al-Qurtubi defends it, and Ibn Kathir calls both good while preferring the first.",
+            "bn": "কুরতুবী নিজের কণ্ঠে এর জবাব দেন। তিনি বলেন, ওই কিরাআত মুতাওয়াতির নয়, অর্থাৎ বহু সূত্রে বহু মানুষের মাধ্যমে আসেনি। এসেছে ব্যাখ্যা হিসেবে। আর কুফর যদি জুহূদ অর্থে হয়, তাহলে ইয়াওমান সরাসরি কর্ম। কোনো অব্যয় লাগে না, কিছু উহ্যও ধরতে হয় না। অর্থ দাঁড়ায়: কিয়ামতের দিন আর প্রতিদানকে অস্বীকার করলে তোমরা কীভাবে আল্লাহকে ভয় করবে আর তাঁর তাকওয়া অবলম্বন করবে? তাই মতগুলো পাশাপাশি দাঁড়িয়ে থাকে। ইবনুল আনবারী দ্বিতীয় পাঠ নাকচ করেন, কুরতুবী তার পক্ষে দাঁড়ান, আর ইবন কাসীর দুটোকেই সুন্দর বলে প্রথমটিকে অগ্রাধিকার দেন।"
+          },
+          {
+            "en": "A third proposal did not survive. Some commentators, al-Qurtubi reports, put the full stop at kafartum and began again with yawman, as the object of yaj'alu with Allah as the doer: Allah will make the children grey on a Day. Ibn al-Anbari said this does not work, because it is the Day itself that does this, by the severity of its terror. Al-Mahdawi, also cited there, let the pronoun in yaj'alu refer to Allah or to the Day; only when it refers to the Day does the clause describe the Day directly.",
+            "bn": "তৃতীয় একটি প্রস্তাব টেকেনি। কুরতুবী জানান, কিছু মুফাসসির কাফারতুমে এসে পূর্ণ বিরতি দিয়েছেন। তারপর নতুন করে শুরু করেছেন ইয়াওমান থেকে, ইয়াজআলু ক্রিয়ার কর্ম ধরে আর আল্লাহকে কর্তা ধরে: আল্লাহ এক দিনে শিশুদের চুল পাকিয়ে দেবেন। ইবনুল আনবারী বলেন, এ চলে না। কারণ এ কাজটা করে দিনটি নিজেই, তার ভয়াবহতার তীব্রতায়। মাহদাবীর মতও সেখানে আছে। তাঁর মতে ইয়াজআলু ক্রিয়ার সর্বনাম আল্লাহর দিকেও যেতে পারে, দিনের দিকেও। তবে কেবল দিনের দিকে গেলেই বাক্যাংশটি সরাসরি দিনটির বর্ণনা হয়ে দাঁড়ায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Prayer, Which Fast?",
+          "bn": "কোন নামাজ, কোন রোজা?"
+        },
+        "p": [
+          {
+            "en": "Whatever the grammar, the commentators agree on the force of the question. Al-Qurtubi gives al-Hasan's gloss as a run of questions: with which prayer will you guard against the punishment? With which fast? Prayer and fasting are what a believer brings as protection, and the questions imply that someone who has rejected the faith they stand on has nothing of the kind to bring. Al-Qurtubi notes that a word is understood in the verse: how will you guard against the punishment of a Day.",
+            "bn": "ব্যাকরণ যেভাবেই ধরা হোক, প্রশ্নটার জোর কোথায়, তা নিয়ে মুফাসসিরদের মধ্যে মিল আছে। কুরতুবী হাসানের ব্যাখ্যা দেন কয়েকটি প্রশ্নের আকারে: কোন নামাজ দিয়ে তোমরা আজাব থেকে বাঁচবে? কোন রোজা দিয়ে? নামাজ আর রোজাই তো মুমিনের ঢাল। প্রশ্নগুলোর ইঙ্গিত, যে ঈমানের উপর এগুলো দাঁড়িয়ে থাকে, সেই ঈমানই যে ফিরিয়ে দিয়েছে, তার হাতে এমন কিছুই নেই। কুরতুবী আরও জানান, আয়াতে একটি শব্দ উহ্য আছে। পুরো অর্থ: একটি দিনের আজাব থেকে তোমরা কীভাবে বাঁচবে?"
+          },
+          {
+            "en": "Qatada speaks just as plainly in two chains that at-Tabari records. In the first: how will you guard against a Day when you have already disbelieved in it and do not believe in it? In the second he swears: by Allah, whoever has disbelieved in Allah will not be guarded from that Day. Al-Qurtubi's version of the second adds bi-shay', by anything. At-Tabari introduces these reports by saying that the people of interpretation said what he said, so his paraphrase and Qatada's oath belong together.",
+            "bn": "কাতাদাও একই রকম সোজা কথা বলেন। তাবারী তাঁর বক্তব্য এনেছেন দুটি সনদে। প্রথমটিতে: যে দিনকে তোমরা আগেই অস্বীকার করেছ আর বিশ্বাস কর না, সেই দিন থেকে বাঁচবে কীভাবে? দ্বিতীয়টিতে তিনি কসম খেয়ে বলেন: আল্লাহর কসম, যে আল্লাহকে অস্বীকার করেছে, সে ওই দিন থেকে রক্ষা পাবে না। কুরতুবীর বর্ণনায় এর সঙ্গে একটি শব্দ বেশি আছে: বিশাইয়িন, অর্থাৎ কোনো কিছু দিয়েই নয়। এই বর্ণনাগুলো আনার আগে তাবারী বলেন, তাফসীরের আলেমরাও তাঁর মতোই বলেছেন। তাই তাঁর ব্যাখ্যা আর কাতাদার কসম এক সুরে বাঁধা।"
+          },
+          {
+            "en": "The verb itself carries the point. Ibn Kathir and al-Baghawi both explain tattaquna through taqwa, and the Muyassar paraphrases it as shielding: how will you shield yourselves from the punishment of the Day of Resurrection? A shield has to be made of something. The verse asks what that something could be for a person who has turned away from the One who alone protects.",
+            "bn": "ক্রিয়াটির ভেতরেই কথাটা লুকিয়ে আছে। ইবন কাসীর আর বাগাভী দুজনেই তাত্তাকূনার ব্যাখ্যা দেন তাকওয়া দিয়ে। আর মুয়াসসার একে বোঝায় নিজেকে আড়াল করা অর্থে: কিয়ামতের দিনের আজাব থেকে তোমরা নিজেদের বাঁচাবে কীভাবে? ঢাল বানাতে কিছু না কিছু লাগে। যিনি একমাত্র রক্ষাকারী, তাঁর দিক থেকেই যে মুখ ফিরিয়ে নিয়েছে, তার ঢাল বানানোর সেই উপকরণটা কী হবে, আয়াত সেটাই জানতে চায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Small Heads Turned White",
+          "bn": "ছোট মাথায় পাকা চুল"
+        },
+        "p": [
+          {
+            "en": "Then the Day is described. Al-Qurtubi glosses al-wildan as as-sibyan, young children. Al-Baghawi glosses shiba as shumtan, hair streaked with grey, and gives the cause as the Day's terror and severity. At-Tabari says the Day is the Day of Resurrection, and that the children turn grey only from the severity of its terror and its anguish. He adds Ibn Zayd's words: the little ones turn grey from the anguish of that Day. The Muyassar speaks of al-wildan as-sighar, the young children, in the same way.",
+            "bn": "এরপর দিনটির বর্ণনা। কুরতুবী আল-উইলদানের অর্থ বলেন আস-সিবইয়ান, অর্থাৎ ছোট শিশু। বাগাভী শীবার অর্থ দেন শুমতান, কালো চুলে সাদার ছোপ। আর কারণ হিসেবে বলেন দিনটির বিভীষিকা ও কাঠিন্য। তাবারী বলেন, এ দিন কিয়ামতের দিন, আর শিশুদের চুল পাকে কেবল তার ভয়াবহতা আর যন্ত্রণার তীব্রতায়। সঙ্গে তিনি ইবন যায়দের কথা আনেন: সেদিনের কষ্টে ছোটদের চুল পেকে যাবে। মুয়াসসারও একইভাবে বলে আল-উইলদানুস সিগার, মানে কচি শিশুদের কথা।"
+          },
+          {
+            "en": "Al-Qurtubi records two narrower views. As-Suddi said the children meant are those born of zina, and another unnamed view says they are the children of the polytheists. Al-Qurtubi sets both aside in two words: al-'umum asahh, the general sense is sounder. On his explanation, the young turn grey there without having grown old. Ibn Kathir's paraphrase names the cause as the severity of the Day's terrors, its quakes and its turmoil.",
+            "bn": "কুরতুবী আরও দুটি সংকীর্ণ মত উল্লেখ করেন। সুদ্দী বলেছেন, এখানে শিশু মানে ব্যভিচারের মাধ্যমে জন্ম নেওয়া সন্তান। নাম না বলা আরেকটি মতে তারা মুশরিকদের সন্তান। কুরতুবী দুটোকেই এক কথায় সরিয়ে রাখেন: আল-উমূমু আসাহহ, অর্থাৎ সাধারণ অর্থই বেশি সঠিক। তাঁর ব্যাখ্যায়, সেখানে বয়স না বাড়লেও ছোটদের চুল পেকে যাবে। ইবন কাসীর কারণ হিসেবে বলেন দিনটির বিভীষিকা, তার কম্পন আর অস্থিরতার তীব্রতা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Image of Terror, or Length?",
+          "bn": "উপমা, নাকি দীর্ঘতা?"
+        },
+        "p": [
+          {
+            "en": "Will children really be there, growing grey? Al-Qurtubi gives a reading, introduced with it has been said, that treats the phrase as a parable for the severity of that Day, and so as figurative, majaz, because on the Day of Resurrection there will be no children. Its meaning, on that view, is that the awe of the Day is such that if a child were present, his head would turn white from it. The image measures the terror, not the age of anyone standing there.",
+            "bn": "সেদিন কি সত্যিই শিশুরা থাকবে, আর তাদের চুল পাকবে? কুরতুবী 'বলা হয়েছে' দিয়ে একটি ব্যাখ্যা আনেন, যেখানে কথাটিকে ধরা হয়েছে দিনটির কাঠিন্যের উপমা হিসেবে, অর্থাৎ রূপক বা মাজায হিসেবে। কারণ কিয়ামতের দিন কোনো শিশু থাকবে না। এ মতে অর্থ হলো, দিনটির ভীতি এমন যে সেখানে কোনো শিশু থাকলে ভয়ে তার মাথার চুল সাদা হয়ে যেত। ছবিটা মাপছে ভয়ের মাত্রা, সেখানে দাঁড়ানো কারও বয়স নয়।"
+          },
+          {
+            "en": "Al-Qurtubi then quotes az-Zamakhshari for a different possibility: the Day may be described by its length, so that children reach in it the age of old age and grey hair. Ma'arif al-Qur'an sets the two side by side, citing al-Qurtubi and Ruh al-Ma'ani. It may be a metaphor for the most calamitous happenings, it says, but some scholars say it describes reality, the Day being so long that a little child grows old. Neither source settles the matter, and this article does not either.",
+            "bn": "এরপর কুরতুবী যামাখশারীর একটি ভিন্ন সম্ভাবনা উদ্ধৃত করেন: দিনটিকে বর্ণনা করা হতে পারে তার দৈর্ঘ্য দিয়ে, এত দীর্ঘ যে শিশুরা তার মধ্যেই বার্ধক্য আর পাকা চুলের বয়সে পৌঁছে যাবে। মাআরিফুল কুরআন কুরতুবী ও রূহুল মাআনীর বরাত দিয়ে দুটি মতই পাশাপাশি রাখে। কথাটি চরম বিপর্যয়ের রূপক হতে পারে। তবে কিছু আলেম বলেন, এ বাস্তবেরই বর্ণনা, কিয়ামতের দিন এত দীর্ঘ যে ছোট শিশুও বুড়ো হয়ে যাবে। কোনো উৎসই বিষয়টির মীমাংসা করেনি, এ লেখাও করছে না।"
+          },
+          {
+            "en": "Two smaller notes sit in al-Qurtubi's passage. He relays al-Qushayri: afterwards Allah changes the states and descriptions of the people of Paradise as He wills, so, on his note, the greying is not their lasting condition. And he quotes az-Zamakhshari's anecdote, found in some book, of a man whose dark hair turned white in a single night after a dream of the Resurrection. It is a story, not a proof, and nothing here rests on it.",
+            "bn": "কুরতুবীর আলোচনায় ছোট আরও দুটি কথা আছে। তিনি কুশাইরীর বক্তব্য আনেন: পরে আল্লাহ জান্নাতবাসীদের অবস্থা আর বৈশিষ্ট্য নিজের ইচ্ছামতো বদলে দেবেন। তাঁর এ কথা অনুযায়ী চুল পাকা তাদের স্থায়ী অবস্থা নয়। আর তিনি উদ্ধৃত করেন যামাখশারীর একটি ঘটনা, যা তিনি কোনো এক বইয়ে পেয়েছিলেন: কিয়ামতের স্বপ্ন দেখে এক লোকের কালো চুল এক রাতেই সাদা হয়ে যায়। এটা গল্প, প্রমাণ নয়, আর এখানে কোনো কথা এর উপর দাঁড়িয়ে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Out of Every Thousand",
+          "bn": "প্রতি হাজার থেকে"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir, al-Qurtubi and al-Baghawi all place the greying at a single moment: when Adam (AS) is told to send forth the party of the Fire. The fullest account is a hadith of al-Bukhari from Abu Sa'id al-Khudri, quoted at length in this collection under 22:2, in which Allah commands Adam to bring out 999 of every thousand. In that narration the moment is also when, in the narration's words, \"a child will have grey hair\" (Sahih al-Bukhari 4741). Al-Qurtubi and Ibn Kathir both refer back to the opening of al-Hajj.",
+            "bn": "ইবন কাসীর, কুরতুবী আর বাগাভী তিনজনই চুল পাকার ঘটনাকে রাখেন একটি মুহূর্তে: যখন আদম (আঃ)-কে বলা হবে জাহান্নামের দলকে বের করে পাঠাতে। এর সবচেয়ে পূর্ণাঙ্গ বিবরণ আবূ সাঈদ খুদরী (রাঃ) থেকে বুখারীর একটি হাদীসে, যার বড় অংশ এ সংকলনে ২২:২ আয়াতের আলোচনায় উদ্ধৃত আছে। সেখানে আল্লাহ আদম (আঃ)-কে প্রতি হাজার থেকে ৯৯৯ জনকে বের করার আদেশ দেন। ওই বর্ণনায় সে মুহূর্তটিই সেই সময়, যখন \"ইয়াশীবুল ওয়ালীদ\", শিশুর চুল পেকে যাবে (আমাদের অনুবাদ) (সহীহ বুখারী ৪৭৪১)। কুরতুবী ও ইবন কাসীর দুজনেই সূরা হাজ্জের শুরুর আলোচনার দিকে ইঙ্গিত করেন।"
+          },
+          {
+            "en": "At-Tabari brings the scene through 'Abdullah ibn Mas'ud, as words the Companion used to say, not as words of the Prophet ﷺ. The chain runs through ad-Dahhak, and at-Tabari opens it with I was told, without naming who told him. Ibn Mas'ud described Adam (AS) being called, the thousand counted out, and the party driven towards the Fire, and he closed with a line of his own: fa-yashibu hunalika kullu walid, \"and there every child turns grey\" (our translation).",
+            "bn": "তাবারী দৃশ্যটি আনেন আবদুল্লাহ ইবন মাসউদ (রাঃ)-এর সূত্রে, সাহাবীর নিজের বলা কথা হিসেবে, নবী ﷺ-এর বাণী হিসেবে নয়। সনদটি দাহহাকের মাধ্যমে এসেছে, আর তাবারী তা শুরু করেছেন 'আমাকে বলা হয়েছে' দিয়ে, কে বলেছেন তার নাম না নিয়ে। ইবন মাসউদ (রাঃ) বর্ণনা করেছেন আদম (আঃ)-কে ডাকা, হাজার থেকে গুনে আলাদা করা আর দলটিকে জাহান্নামের দিকে হাঁকিয়ে নেওয়ার কথা। শেষ করেছেন নিজের একটি বাক্যে: ফাইয়াশীবু হুনালিকা কুল্লু ওয়ালীদ, \"আর সেখানে প্রতিটি শিশুর চুল পেকে যায়\" (আমাদের অনুবাদ)।"
+          },
+          {
+            "en": "Ibn Kathir also relays, from at-Tabarani, a report through Ibn 'Abbas that the Prophet ﷺ recited this very verse and spoke of the same moment. Ibn Kathir himself calls it gharib, strange in its transmission, so it is mentioned here only and not quoted. Apart from al-Bukhari's hadith, which belongs to 22:2 and which the commentators point to rather than quote, none of the commentaries fetched for this verse attaches a sound hadith to 73:17 itself.",
+            "bn": "ইবন কাসীর তাবারানী থেকে ইবন আব্বাস (রাঃ)-এর সূত্রে একটি বর্ণনাও আনেন, যেখানে বলা হয়েছে নবী ﷺ এই আয়াতটিই তিলাওয়াত করেছিলেন এবং ওই একই মুহূর্তের কথা বলেছিলেন। ইবন কাসীর নিজেই একে গরীব বলেছেন, অর্থাৎ বর্ণনাসূত্রের দিক থেকে বিরল ও অপরিচিত। তাই এখানে কেবল এর উল্লেখ, উদ্ধৃতি নয়। বুখারীর হাদীসটি ২২:২ আয়াতের সঙ্গে সম্পর্কিত, আর মুফাসসিররা সেদিকে কেবল ইঙ্গিত করেন। এটি বাদ দিলে এ আয়াতের জন্য আনা কোনো তাফসীরই ৭৩:১৭ আয়াতের সঙ্গে সরাসরি কোনো সহীহ হাদীস যুক্ত করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said to Deniers, Heard by All",
+          "bn": "অস্বীকারকারীদের উদ্দেশে, সবার কানে"
+        },
+        "p": [
+          {
+            "en": "The verse describes what the text describes: a question put to the Makkans who were denying the Messenger ﷺ, after the example of Pharaoh, about a Day still to come. It names no one living and licenses nothing against any person or community today. Nor does the count of 999 give anyone the right to say who among the living belongs to it. That judgement is Allah's alone. At-Tabari and Ma'arif al-Qur'an both read the verse as addressed to the deniers of Makka. It is a question for whoever hears it, not a verdict to press against others.",
+            "bn": "আয়াতটি ঠিক ততটুকুই বর্ণনা করে, যতটুকু এর শব্দে আছে: ফেরাউনের দৃষ্টান্তের পর রসূল ﷺ-কে অস্বীকারকারী মক্কাবাসীদের সামনে রাখা একটি প্রশ্ন, এখনো আসেনি এমন এক দিন সম্পর্কে। এ আয়াত কোনো জীবিত মানুষের নাম নেয় না। আজকের কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতিও দেয় না। ৯৯৯-এর হিসাবও কাউকে এ অধিকার দেয় না যে জীবিতদের মধ্যে কে সেই দলে, তা সে বলে দেবে। সে ফয়সালা কেবল আল্লাহর। তাবারী আর মাআরিফুল কুরআন দুজনেই আয়াতটিকে পড়েন মক্কার অস্বীকারকারীদের উদ্দেশে বলা কথা হিসেবে। যে শুনছে, প্রশ্নটা তার নিজের জন্য। অন্যের বিরুদ্ধে খাড়া করার রায় এটা নয়।"
+          },
+          {
+            "en": "Around the verse, the surah builds the Day in stages. In 73:14 the earth and the mountains convulse and the mountains become loose sand; in 73:18 the sky is split apart by it. As-Sa'di gathers the picture: a Day whose matter is fearful and whose measure is great, which greys children and melts the great solid things. And 73:11 has already said, leave Me with the deniers. The question of 73:17 sits between, asking each listener what his own safety for that Day is built on, while there is still time to answer it.",
+            "bn": "আয়াতের চারপাশে সূরাটি ধাপে ধাপে দিনটির ছবি আঁকে। ৭৩:১৪ আয়াতে জমিন আর পাহাড় কেঁপে ওঠে, পাহাড় হয়ে যায় ঝুরঝুরে বালুর স্তূপ। ৭৩:১৮ আয়াতে সেদিনের কারণে আকাশ ফেটে যায়। সা'দী পুরো ছবিটা এক জায়গায় আনেন: যে দিনের ব্যাপার ভয়ংকর, যার মর্যাদা বিশাল, যা শিশুদের চুল পাকিয়ে দেয় আর বড় বড় কঠিন বস্তুকে গলিয়ে দেয়। আর ৭৩:১১ আয়াত আগেই বলে দিয়েছে, অস্বীকারকারীদের ব্যাপার আমার উপর ছেড়ে দাও। ৭৩:১৭ আয়াতের প্রশ্ন বসে আছে এর মাঝখানে। প্রত্যেক শ্রোতাকে জিজ্ঞেস করছে, সেদিনের জন্য তার নিজের নিরাপত্তা কীসের উপর দাঁড়িয়ে, যতক্ষণ উত্তর দেওয়ার সময় আছে।"
+          }
+        ]
+      }
+    ]
+  },
   "73:20": {
     "sections": [
       {

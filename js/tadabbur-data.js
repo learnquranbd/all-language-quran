@@ -57003,6 +57003,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah told of nineteen keepers and left the rest to His knowledge. Accept what He tells of the unseen as true, and let the warning shape your deeds rather than your arithmetic.",
     "lessonBn": "আল্লাহ ঊনিশ প্রহরীর কথা জানিয়েছেন, বাকিটা রেখেছেন নিজের জ্ঞানে। অদৃশ্য জগৎ সম্পর্কে তিনি যা জানান তা সত্য বলে মেনে নিন, আর সতর্কবাণী যেন আপনার হিসাব নয়, আপনার আমলকে গড়ে তোলে।"
+  },
+  "73:17": {
+    "reflectionEn": "The surah has just told of a ruler who refused his messenger and was seized. Now it turns to the listener with a question rather than a threat: if you deny, how will you guard yourselves against a Day that turns children grey? Grey hair is what long years and heavy worries leave behind. Here a single Day does it to those who have barely begun to live. The question is not asking for a plan. It shows that no shelter is left for someone who has refused the only One who can shelter him. So the real question moves to today: what am I building my safety on, and will it still stand when everything else has given way?",
+    "reflectionBn": "সূরাটি এইমাত্র এক শাসকের কথা বলেছে, যে তার রসূলকে অমান্য করেছিল আর পাকড়াও হয়েছিল। এবার কথা ঘুরে আসে শ্রোতার দিকে, হুমকি হয়ে নয়, প্রশ্ন হয়ে: অস্বীকার করলে তোমরা সেই দিন থেকে নিজেদের বাঁচাবে কীভাবে, যেদিন শিশুদের চুল পেকে যাবে? চুল পাকে বহু বছরের ভার আর দুশ্চিন্তায়। অথচ এখানে একটিমাত্র দিন সেই কাজ করে ফেলে তাদের বেলায়, যাদের জীবন সবে শুরু। প্রশ্নটা কোনো পরিকল্পনা জানতে চাইছে না। বরং দেখিয়ে দিচ্ছে, যিনি একমাত্র আশ্রয় দিতে পারেন, তাঁকেই যে ফিরিয়ে দিয়েছে, তার জন্য আর কোনো আশ্রয় বাকি থাকে না। তাই আসল প্রশ্নটা চলে আসে আজকের দিনে: আমি আমার নিরাপত্তা কীসের উপর দাঁড় করাচ্ছি, আর সবকিছু যখন ভেঙে পড়বে, সেটা কি তখনো টিকে থাকবে?",
+    "pointsEn": [
+      "If I am honest, what am I quietly counting on to keep me safe on the Day of Resurrection?",
+      "Do my prayers and fasts rest on real faith in the meeting with Allah, or have they become habits that would continue without it?",
+      "When I hear of the terror of that Day, does it change anything I do this week, or does it pass like a story?",
+      "Which worry has aged me most in this world, and how small does it look beside a Day that greys the young?",
+      "Have I ever treated a warning as meant for other people, when its question was put to me?"
+    ],
+    "pointsBn": [
+      "সত্যি করে বললে, কিয়ামতের দিন নিরাপদ থাকতে আমি মনে মনে কীসের উপর ভরসা করে আছি?",
+      "আমার নামাজ আর রোজা কি আল্লাহর সঙ্গে সাক্ষাতের উপর সত্যিকারের ঈমানের উপর দাঁড়িয়ে আছে, নাকি অভ্যাস হয়ে গেছে, ঈমান না থাকলেও যা চলতেই থাকত?",
+      "সেদিনের ভয়াবহতার কথা শুনলে এ সপ্তাহের কোনো আমলে কি তার ছাপ পড়ে, নাকি গল্পের মতো কানের পাশ দিয়ে চলে যায়?",
+      "এ দুনিয়ার কোন দুশ্চিন্তা আমাকে সবচেয়ে বেশি বুড়িয়ে দিয়েছে? যে দিন শিশুর চুল পাকিয়ে দেয়, তার পাশে সেটা কত ছোট?",
+      "যে সতর্কবাণীর প্রশ্নটা আমাকেই করা হয়েছিল, তাকে কি কখনো অন্যদের জন্য বলা কথা ভেবে পাশ কাটিয়ে গেছি?"
+    ],
+    "lessonEn": "Build your safety for the Day that greys children on faith in Allah now, because no deed shelters the one who has denied Him.",
+    "lessonBn": "যে দিন শিশুদের চুল পাকিয়ে দেবে, তার জন্য নিরাপত্তা এখনই আল্লাহর প্রতি ঈমানের উপর গড়ে তুলুন, কারণ তাঁকে যে অস্বীকার করে, কোনো আমল তাকে আশ্রয় দেয় না।"
   }
 };
 
