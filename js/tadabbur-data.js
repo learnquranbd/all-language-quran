@@ -54789,6 +54789,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Look up at the well-made sky and let its order steady your speech about the truth, so that what you say of the Hereafter holds together.",
     "lessonBn": "নিখুঁতভাবে গড়া আকাশের দিকে তাকান, আর তার শৃঙ্খলা দিয়ে সত্য নিয়ে নিজের কথাকে স্থির করুন, যাতে আখিরাত নিয়ে আপনার কথা এলোমেলো না হয়।"
+  },
+  "51:3": {
+    "reflectionEn": "Two words: and by those that run with ease. Most who explained them saw ships sliding across the water; others saw clouds drifting to the land they are sent to, or stars keeping their courses through the night. Whichever is meant, what is sworn by here moves without strain, and the ease is not its own. A ship runs because a wind is given to it. A cloud goes where it is driven. A star keeps a path it never chose. My days are full of such ease: journeys that arrive, rain that falls, nights that still have their lights. Do I notice it while it lasts, or only when it stops? And what does all this easy running swear to?",
+    "reflectionBn": "মাত্র দুটি শব্দ: আর শপথ তাদের, যারা অনায়াসে বয়ে চলে। ব্যাখ্যাকারীদের বেশিরভাগ এখানে দেখেছেন পানির বুক চিরে চলা জাহাজ। কেউ দেখেছেন মেঘ, যা ভেসে যায় সেই দেশের দিকে, যেখানে তাকে পাঠানো হয়। কেউ দেখেছেন তারা, যা রাতভর নিজের পথ ধরে চলে। যেটাই উদ্দেশ্য হোক, শপথের জিনিসটি চলে কোনো কষ্ট ছাড়া, অথচ সেই সহজতা তার নিজের নয়। জাহাজ চলে, কারণ তাকে বাতাস দেওয়া হয়েছে। মেঘ যায় সেদিকে, যেদিকে তাকে হাঁকিয়ে নেওয়া হয়। তারা এমন পথে চলে, যা সে নিজে বেছে নেয়নি। আমার দিনগুলোও এমন সহজতায় ভরা: সফর ঠিকঠাক শেষ হয়, বৃষ্টি নামে, রাতের আকাশে আলো জ্বলে থাকে। চলতে থাকার সময়ই কি আমি এসব খেয়াল করি, নাকি থেমে গেলে তবেই টের পাই? আর এত সহজ চলাচলের শপথ কোন কথাকে পাকা করছে?",
+    "pointsEn": [
+      "Which ease in my life have I stopped seeing, only because it has never yet failed me?",
+      "When a journey goes smoothly, do I credit my own planning alone, or remember who sent the wind?",
+      "If things that run with ease are sworn by to make a promise sure, how sure is that promise in the way I actually live?",
+      "When a verse is read in more than one way, can I hold the readings side by side without forcing one of them to win?",
+      "What would change in my day if I looked up at the sky tonight and asked what it is pointing to?"
+    ],
+    "pointsBn": [
+      "আমার জীবনের কোন সহজতা আমি আর চোখেই দেখি না, শুধু এই কারণে যে তা এখনো কখনো আমাকে ফেলে যায়নি?",
+      "কোনো সফর নির্বিঘ্নে শেষ হলে আমি কি শুধু নিজের পরিকল্পনাকে কৃতিত্ব দিই, নাকি মনে রাখি বাতাসটা কে পাঠিয়েছেন?",
+      "অনায়াসে চলা জিনিসের শপথ যদি একটি প্রতিশ্রুতিকে পাকা করার জন্য হয়, তবে আমার বাস্তব জীবনযাপনে সেই প্রতিশ্রুতি কতটা পাকা?",
+      "একটি আয়াত যখন একাধিকভাবে পড়া হয়, আমি কি জোর করে কোনো একটিকে জিতিয়ে না দিয়ে সবগুলো পাশাপাশি রাখতে পারি?",
+      "আজ রাতে আকাশের দিকে একবার তাকিয়ে যদি জিজ্ঞেস করি এটা কীসের দিকে ইশারা করছে, তাহলে আমার দিনটা কীভাবে বদলাবে?"
+    ],
+    "lessonEn": "See the ease that carries things, ships, clouds and stars, as given by Allah, and let it make His promise of the Day of Recompense more certain to you.",
+    "lessonBn": "যে সহজতায় জাহাজ, মেঘ আর তারা বয়ে চলে, তাকে আল্লাহর দান হিসেবে দেখুন, আর তা দিয়ে প্রতিফল দিবসের প্রতিশ্রুতিকে নিজের কাছে আরও নিশ্চিত করে তুলুন।"
   }
 };
 

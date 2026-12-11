@@ -171,6 +171,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "51:3": {
+    "sections": [
+      {
+        "h": {
+          "en": "Runners Named by Their Running",
+          "bn": "চলা দিয়েই যাদের পরিচয়"
+        },
+        "p": [
+          {
+            "en": "Fa-l-jariyati yusra: then by those that run with ease. The verse is two words long in Arabic, the third of the four oaths that open Surat adh-Dhariyat. It follows the scatterers of 51:1 and the load-bearers of 51:2, and comes before the distributors of command in 51:4, after which the thing sworn to is stated in 51:5. Like the oaths around it, it does not name what runs. Al-jariyat is a participle, those that run, and the reader supplies the runner from the act.",
+            "bn": "ফাল-জারিয়াতি ইউসরা: তারপর শপথ তাদের, যারা অনায়াসে চলে। আরবিতে আয়াতটি মাত্র দুটি শব্দের। সূরা আয-যারিয়াত যে চারটি শপথ দিয়ে শুরু হয়েছে, এটি তার তৃতীয়টি। এর আগে আছে ৫১:১ আয়াতের বিক্ষিপ্তকারীরা আর ৫১:২ আয়াতের ভারবাহীরা, পরে ৫১:৪ আয়াতের কাজ বণ্টনকারীরা। তারপর ৫১:৫ আয়াতে আসে সেই কথা, যার উপর শপথ করা হয়েছে। আশপাশের শপথগুলোর মতো এখানেও কে চলছে, তার নাম নেই। আল-জারিয়াত মানে যারা চলে। চলমানটি কে, পাঠককে তা কাজ দেখেই বুঝে নিতে হয়।"
+          },
+          {
+            "en": "The second word, yusran, is where the commentators agree. At-Tabari glosses it sahlan yasiran, easily and lightly. Al-Baghawi has jaryan sahlan, an easy running. The Muyassar spells it out as a running that has ease and smoothness, jaryan dha yusrin wa suhula, and as-Sa'di uses almost the same pair, 'ala wajh al-yusr wa-s-suhula. Ma'arif al-Qur'an renders it as sailing smoothly and with ease. On how the runners run, there is no dispute. The question this verse raises is the other one: who or what is running.",
+            "bn": "দ্বিতীয় শব্দ ইউসরান নিয়ে তাফসীরকারেরা একমত। তাবারী এর ব্যাখ্যা দেন সাহলান ইয়াসীরান, সহজে ও হালকাভাবে। বাগাভী বলেন জারইয়ান সাহলান, সহজ চলা। মুয়াসসার খুলে বলে: এমন চলা, যাতে আছে সহজতা ও স্বাচ্ছন্দ্য, জারইয়ান যা ইউসরিন ওয়া সুহূলা। সা'দী প্রায় একই জোড়া শব্দ ব্যবহার করেন: আলা ওয়াজহিল ইউসরি ওয়াস-সুহূলা। মাআরিফুল কুরআন এর অর্থ করে মসৃণভাবে ও স্বচ্ছন্দে চলা। কীভাবে চলে, তা নিয়ে তাই কোনো মতভেদ নেই। এ আয়াতের আসল প্রশ্ন অন্যটি: চলছে কে, বা কী?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Ships of 'Ali's Answer",
+          "bn": "আলী (রাঃ)-এর জবাবে জাহাজ"
+        },
+        "p": [
+          {
+            "en": "The reading most of the sources give is the ships. Ibn Kathir's Arabic carries it as part of the exchange at Kufa: the questioner asks about fa-l-jariyati yusra, and 'Ali (RA) says: as-sufun, the ships. His English abridgement gives the same answer within the same exchange. That scene, with its setting and its rebuke, is told in full with 51:1 and is not retold here. What matters for this verse is the single word of the answer, and how widely the commentators take it up.",
+            "bn": "বেশিরভাগ সূত্র যে অর্থ দেয়, তা হলো জাহাজ। ইবন কাসীরের আরবি তাফসীরে কথাটি এসেছে কূফার সেই প্রশ্নোত্তরের অংশ হিসেবে: প্রশ্নকারী ফাল-জারিয়াতি ইউসরা সম্পর্কে জানতে চান, আর আলী (রাঃ) বলেন: আস-সুফুন, জাহাজসমূহ। তাঁর ইংরেজি সংক্ষিপ্ত সংস্করণেও একই প্রশ্নোত্তরের ভেতরে একই জবাব। সেই ঘটনার পরিবেশ আর তিরস্কারসহ পুরো কাহিনি ৫১:১ আয়াতের আলোচনায় বলা হয়েছে, এখানে তা আর বলা হচ্ছে না। এ আয়াতের জন্য দরকারি হলো জবাবের একটিমাত্র শব্দ, আর তাফসীরকারেরা সেটি কতটা ব্যাপকভাবে গ্রহণ করেছেন।"
+          },
+          {
+            "en": "At-Tabari makes it his own gloss: the ships that run in the seas, easily. Al-Baghawi says they are the ships that run in the water with an easy running. The Muyassar, paraphrasing the whole oath, has the ships that run in the seas with a running of ease and smoothness, and Ma'arif al-Qur'an explains the phrase as the ships that sail smoothly and with ease in the water. Al-Qurtubi too puts the ships before any other view. On this reading stand at-Tabari, al-Baghawi, the Muyassar, Ma'arif and al-Qurtubi's first view, besides the report from 'Ali (RA) in Ibn Kathir.",
+            "bn": "তাবারী এটিকেই নিজের ব্যাখ্যা বানান: যে জাহাজগুলো সমুদ্রে সহজে চলে। বাগাভী বলেন, এগুলো সেই জাহাজ, যা পানিতে সহজ গতিতে চলে। মুয়াসসার পুরো শপথের ভাবার্থ দিতে গিয়ে বলে: যে জাহাজ সমুদ্রে চলে সহজ ও স্বচ্ছন্দ গতিতে। মাআরিফুল কুরআনও ব্যাখ্যা করে, এরা সেই জাহাজ, যা পানিতে মসৃণভাবে ও অনায়াসে ভেসে চলে। কুরতুবীও অন্য যেকোনো মতের আগে জাহাজের কথাই বলেন। এ অর্থের পক্ষে তাই আছেন তাবারী, বাগাভী, মুয়াসসার, মাআরিফ আর কুরতুবীর প্রথম মত, সঙ্গে ইবন কাসীরে আলী (রাঃ)-এর বর্ণনা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Carried by the Wind",
+          "bn": "বাতাসে ভর করে চলা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi's gloss adds a detail: as-sufun tajri bi-r-riyah yusran ila haythu suyyirat, the ships run by the winds, with ease, to wherever they are sent on their way. Two things stand in that line. The ship's ease comes from the wind, not from the ship, and its course is set for it: suyyirat is passive, they were made to travel. So the wind of 51:1, which the commentators read as raising dust, returns in al-Qurtubi's gloss on the third oath as the force that carries the boats. He does not draw that connection himself; it lies in his wording.",
+            "bn": "কুরতুবীর ব্যাখ্যায় একটি বাড়তি খুঁটিনাটি আছে: আস-সুফুনু তাজরী বির-রিয়াহি ইউসরান ইলা হাইসু সুইয়িরাত। জাহাজগুলো বাতাসের জোরে অনায়াসে চলে, যেদিকে তাদের চালিয়ে নেওয়া হয় সেদিকে। এ বাক্যে দুটি জিনিস লক্ষ করার মতো। জাহাজের সহজতা আসে বাতাস থেকে, জাহাজ থেকে নয়। আর তার পথও অন্য কেউ ঠিক করে দেয়: সুইয়িরাত শব্দের অর্থই হলো, তাদের চালানো হয়েছে। ফলে ৫১:১ আয়াতে যে বাতাস ধুলো ওড়ায় বলে তাফসীরকারেরা বলেন, কুরতুবীর এই ব্যাখ্যায় তৃতীয় শপথে সেই বাতাসই নৌকা বয়ে নিয়ে যায়। সংযোগটা তিনি নিজে টানেননি, তবে তাঁর শব্দের মধ্যেই তা আছে।"
+          },
+          {
+            "en": "The Qur'an's own vocabulary sits close to this reading. In 42:32 the ships are called al-jawar, the runners, a word from the same root, and they are in the sea like mountains; 42:33 adds that if He willed He would still the wind, and they would stay motionless on the sea's surface. In 69:11, when the water overflowed, the vessel in which people were carried is al-jariya, the running one. None of the commentaries consulted for this verse cites these passages here. They are set beside it only to show how the Qur'an itself uses the word.",
+            "bn": "কুরআনের নিজের শব্দভান্ডারও এ অর্থের কাছাকাছি। ৪২:৩২ আয়াতে জাহাজকে বলা হয়েছে আল-জাওয়ার, অর্থাৎ চলমানেরা। শব্দটি একই ধাতু থেকে, আর সেগুলো সমুদ্রে পাহাড়ের মতো। ৪২:৩৩ আয়াত যোগ করে, তিনি চাইলে বাতাস থামিয়ে দিতেন, আর জাহাজগুলো সমুদ্রের পিঠে নিশ্চল পড়ে থাকত। ৬৯:১১ আয়াতে পানি যখন সীমা ছাড়িয়ে গেল, তখন মানুষকে যে নৌযানে বহন করা হলো, তার নাম আল-জারিয়া, চলমান। এ আয়াতের জন্য দেখা কোনো তাফসীর এখানে এসব আয়াতের উল্লেখ করেনি। কুরআন নিজে শব্দটি কীভাবে ব্যবহার করে, শুধু তা দেখাতেই এগুলো পাশে রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Runners Are Clouds",
+          "bn": "চলমান যখন মেঘ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi then records a second view, introduced with wa qila, it was said: the runners are the clouds. He gives two ways of reading the ease on that view. In the first, yusran concerns their direction: they run to whatever lands and places Allah drives them. In the second, it concerns their manner: the ease of their moving along, which he says was well known among the Arabs. He names no one who held the view, and he gives it after the ships, which he states without any such qualifier.",
+            "bn": "এরপর কুরতুবী 'ওয়া কীলা', অর্থাৎ বলা হয়েছে, কথাটি দিয়ে দ্বিতীয় একটি মত আনেন: চলমানেরা হলো মেঘ। এ মতে ইউসরান শব্দের দুটি দিক তিনি দেখান। প্রথমটি গন্তব্যের কথা: আল্লাহ যে দেশে, যে ভূখণ্ডে মেঘকে হাঁকিয়ে নেন, সেদিকেই তা চলে। দ্বিতীয়টি চলার ধরনের কথা: মেঘ যে সহজভাবে ভেসে যায়, সেটাই, আর তাঁর ভাষায় আরবদের কাছে এটা সুপরিচিত। এ মত কার, তা তিনি বলেন না। জাহাজের কথা তিনি কোনো 'বলা হয়েছে' ছাড়াই আগে বলেছেন, মেঘের মত এসেছে তার পরে।"
+          },
+          {
+            "en": "For the second way he quotes a line of al-A'sha on a woman's walk: her going from her neighbour's house is like the going of a cloud, neither lingering nor hurried (our translation). The line is cited for a single sense, the unhurried glide of a cloud, and it is the only poetry in the sources on this verse. Al-Qurtubi does not say how this view stands with 51:2, which the sources here read as the clouds bearing their load of water. On his account it simply sits as a second opinion after the first.",
+            "bn": "দ্বিতীয় দিকের পক্ষে তিনি কবি আ'শার একটি পঙক্তি আনেন, এক নারীর হাঁটার বর্ণনা: প্রতিবেশিনীর ঘর থেকে তার চলে আসা যেন মেঘের ভেসে চলা, না ঢিলেমি, না তাড়াহুড়া (আমাদের অনুবাদ)। পঙক্তিটি আনা হয়েছে শুধু মেঘের ধীর, মসৃণ চলাটুকু বোঝাতে, আর এ আয়াতের সূত্রগুলোর মধ্যে এটিই একমাত্র কবিতা। ৫১:২ আয়াতকে এখানকার সূত্রগুলো পড়েছে পানির বোঝা বয়ে চলা মেঘ হিসেবে। এ মতের সঙ্গে সেই আয়াতের সম্পর্ক কী, কুরতুবী তা বলেন না। তাঁর বর্ণনায় এটি প্রথম মতের পরে রাখা দ্বিতীয় একটি অভিমত মাত্র।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Stars Along Their Courses",
+          "bn": "কক্ষপথে চলা তারা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di reads the verse a third way. Fa-l-jariyati yusra, he writes, are the stars, which run with ease and smoothness. He then names what they give. By them the heavens are adorned; by them people find their way in the darknesses of land and sea; and benefit is drawn from reflecting on them. He offers no other identification and does not mention the ships. In his note the third oath is lifted off the sea entirely and set in the sky, among the lights a traveller steers by.",
+            "bn": "সা'দী আয়াতটি পড়েন তৃতীয় এক ভাবে। তাঁর মতে ফাল-জারিয়াতি ইউসরা হলো তারকারাজি, যা সহজে ও স্বচ্ছন্দে চলে। তারপর তিনি গুনে দেন তারা কী দেয়। তাদের দিয়ে আকাশমণ্ডলী সাজানো হয়। তাদের দেখে মানুষ স্থল ও সমুদ্রের অন্ধকারে পথ খুঁজে পায়। আর তাদের নিয়ে চিন্তা করে শিক্ষা নেওয়া যায়। অন্য কোনো অর্থ তিনি দেন না, জাহাজের কথাও তোলেন না। তাঁর ব্যাখ্যায় তৃতীয় শপথ সমুদ্র ছেড়ে পুরোপুরি উঠে যায় আকাশে, সেই আলোগুলোর মাঝে, যা দেখে মুসাফির পথ চলে।"
+          },
+          {
+            "en": "His words echo the Qur'an elsewhere, though he does not cite those verses in this note. In 37:6 Allah adorns the nearest heaven with an adornment of stars, and in 6:97 He placed the stars for people to be guided by them through the darknesses of land and sea, the very phrase as-Sa'di uses. The root of al-jariyat is also used of stars: 81:15 and 81:16 swear by al-khunnas, al-jawar al-kunnas, those that retreat, run their courses and set. As with the ships, the Qur'an's own usage leaves the word open.",
+            "bn": "তাঁর কথায় কুরআনের অন্য আয়াতের প্রতিধ্বনি আছে, যদিও এ ব্যাখ্যায় তিনি সেগুলো উল্লেখ করেননি। ৩৭:৬ আয়াতে আল্লাহ নিকটতম আকাশকে তারকারাজির সৌন্দর্যে সাজিয়েছেন। ৬:৯৭ আয়াতে তিনি তারকা বানিয়েছেন, যাতে মানুষ স্থল ও সমুদ্রের অন্ধকারে সেগুলো দেখে পথ পায়। সা'দী হুবহু এই শব্দগুলোই ব্যবহার করেছেন। তারকার বেলাতেও আল-জারিয়াতের ধাতু ব্যবহৃত হয়েছে: ৮১:১৫ ও ৮১:১৬ আয়াতে শপথ করা হয়েছে আল-খুন্নাস, আল-জাওয়ার আল-কুন্নাসের, যারা পিছিয়ে যায়, নিজ পথে চলে আর অস্ত যায়। জাহাজের মতো এখানেও কুরআনের নিজের ব্যবহার শব্দটিকে খোলা রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Ladder From Earth to Sky",
+          "bn": "নিচ থেকে ধাপে ধাপে উপরে"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir's English abridgement records the stars reading too, right after the answer from 'Ali (RA): some scholars said that al-jariyat yusra refers to the stars that float in their orbits with ease. It does not name those scholars. It does draw out what the reading would mean for the oaths. They would rise in order, beginning with the lower and going up: the winds bring the clouds, the stars are above them, and the angels who distribute by Allah's command are above that, descending with His legislative orders and the decrees He determines.",
+            "bn": "ইবন কাসীরের ইংরেজি সংক্ষিপ্ত সংস্করণেও তারার অর্থটি আছে, আলী (রাঃ)-এর জবাবের ঠিক পরে: কিছু আলেম বলেছেন, আল-জারিয়াত ইউসরা মানে সেই তারা, যা নিজ কক্ষপথে অনায়াসে ভেসে চলে। সেই আলেমদের নাম সেখানে নেই। তবে এ অর্থ মানলে শপথগুলোর ক্রম কেমন দাঁড়ায়, তা বলা আছে। শপথগুলো তখন নিচ থেকে ধাপে ধাপে উপরে ওঠে। বাতাস মেঘ নিয়ে আসে, তার উপরে তারা, আর তারও উপরে সেই ফেরেশতারা, যারা আল্লাহর আদেশে বণ্টন করেন এবং তাঁর শরয়ী বিধান ও নির্ধারিত ফয়সালা নিয়ে নেমে আসেন।"
+          },
+          {
+            "en": "On the ships reading the sequence runs differently, and the Muyassar shows it plainly. Its paraphrase keeps the fa of each verse: Allah swore by the winds that stir up the dust, then the clouds carrying a great weight of water, then the ships that run in the seas, then the angels who apportion Allah's command among His creation. Ma'arif al-Qur'an lists the same four. Here the line passes from wind to cloud, down to the sea, and then to the unseen. Neither source says its order rules out the other.",
+            "bn": "জাহাজের অর্থ ধরলে ক্রমটা অন্যরকম, আর মুয়াসসার তা পরিষ্কার দেখায়। তার ভাবার্থে প্রতিটি আয়াতের 'ফা', অর্থাৎ তারপর, রয়ে গেছে: আল্লাহ শপথ করেছেন ধুলো ওড়ানো বাতাসের, তারপর পানির বিরাট বোঝা বয়ে চলা মেঘের, তারপর সমুদ্রে চলা জাহাজের, তারপর সেই ফেরেশতাদের, যারা সৃষ্টির মাঝে আল্লাহর আদেশ বণ্টন করেন। মাআরিফুল কুরআনও এই চারটিই গোনায়। এখানে ধারা চলে বাতাস থেকে মেঘে, সেখান থেকে নেমে সমুদ্রে, তারপর অদৃশ্য জগতে। কোনো সূত্রই বলে না যে তার ক্রম অন্যটিকে বাতিল করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Answers Kept Side by Side",
+          "bn": "তিন উত্তর, পাশাপাশি রাখা"
+        },
+        "p": [
+          {
+            "en": "Put together, the sources give three identifications of the runners. The ships: 'Ali (RA) in Ibn Kathir, at-Tabari, al-Baghawi, the Muyassar, Ma'arif, and al-Qurtubi's first view. The clouds: al-Qurtubi's second, under it was said. The stars: as-Sa'di, and the unnamed scholars in Ibn Kathir's English. The count leans to the ships, but none of these works argues against the others; al-Qurtubi and Ibn Kathir set the other views down without refuting them. This article does the same and settles nothing.",
+            "bn": "সব সূত্র একসঙ্গে রাখলে চলমানদের তিনটি পরিচয় পাওয়া যায়। জাহাজ: ইবন কাসীরে আলী (রাঃ), তাবারী, বাগাভী, মুয়াসসার, মাআরিফ, আর কুরতুবীর প্রথম মত। মেঘ: 'বলা হয়েছে' দিয়ে আনা কুরতুবীর দ্বিতীয় মত। তারা: সা'দী, আর ইবন কাসীরের ইংরেজি সংস্করণের নামহীন আলেমরা। সংখ্যায় জাহাজের পাল্লা ভারী। তবে এর কোনো গ্রন্থই অন্য মতের বিরুদ্ধে যুক্তি দেয় না। কুরতুবী ও ইবন কাসীর অন্য মতগুলো খণ্ডন না করেই লিখে রাখেন। এ লেখাও তা-ই করছে, কোনো মীমাংসা টানছে না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an adds a note on where the ships reading comes from. It says there is a hadith explaining the four oaths this way whose ascription to the Prophet ﷺ Ibn Kathir held weak, and that it is also reported as a saying of 'Umar and 'Ali (RA). So the identification of the runners as ships is carried as the word of those Companions, not as the Prophet's ﷺ own words, and it is attributed to them here. No tafsir consulted for this verse attaches a sound hadith to it.",
+            "bn": "জাহাজের অর্থটি কোথা থেকে এসেছে, সে বিষয়ে মাআরিফুল কুরআন একটি টীকা যোগ করে। সেখানে বলা হয়েছে, চারটি শপথের এমন ব্যাখ্যা নিয়ে একটি হাদীস আছে, যাকে নবী ﷺ-এর বাণী হিসেবে চালানোকে ইবন কাসীর দুর্বল বলেছেন। আবার এটি উমর (রাঃ) ও আলী (রাঃ)-এর বক্তব্য হিসেবেও বর্ণিত। তাই চলমানদের জাহাজ বলে চেনানো এসেছে ওই সাহাবীদের কথা হিসেবে, নবী ﷺ-এর নিজের বাণী হিসেবে নয়, আর এখানে তা তাঁদের নামেই বলা হলো। এ আয়াতের জন্য দেখা কোনো তাফসীর আয়াতটির সঙ্গে কোনো সহীহ হাদীস জোড়েনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sea Travellers With a Question",
+          "bn": "সমুদ্রযাত্রীদের এক প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "One narration, which no commentator here attaches to this verse, shows that ships on the sea were part of the lives of the first Muslims. At-Tirmidhi (69) records: Abu Hurairah narrated: \"A man asked Allah's Messenger 'O Messenger of Allah! We sail the seas, and we only carry a little water with us. If we use it for Wudu then we will go thirsty. So shall we perform Wudu from the (water of the) sea?' Allah's Messenger said: 'Its water is pure, and its dead are lawful.'\" At-Tirmidhi grades it hasan sahih.",
+            "bn": "একটি বর্ণনা আছে, যা এখানকার কোনো তাফসীরকার এ আয়াতের সঙ্গে জোড়েননি, তবে তা দেখায় যে সমুদ্রে জাহাজে চলা প্রথম যুগের মুসলমানদের জীবনেরই অংশ ছিল। তিরমিযী (৬৯) বর্ণনা করেন, আবূ হুরায়রা (রাঃ) বলেন: এক ব্যক্তি রাসূলুল্লাহ ﷺ-কে জিজ্ঞেস করল, হে আল্লাহর রাসূল! আমরা সমুদ্রে সফর করি, আর সঙ্গে সামান্য পানি নিয়ে যাই। সেটা দিয়ে ওযু করলে আমরা তৃষ্ণার্ত থাকব। তাহলে কি আমরা সমুদ্রের পানি দিয়ে ওযু করব? রাসূলুল্লাহ ﷺ বললেন: তার পানি পবিত্র, আর তার মৃত প্রাণী হালাল। তিরমিযী হাদীসটিকে হাসান সহীহ বলেছেন।"
+          },
+          {
+            "en": "The question came from people for whom the sea was a road, and the answer lightened their worship on it: they need not go thirsty to save their water for wudu. That is the only use made of the narration here. It is not an explanation of 51:3, and no commentator consulted links the two. It stands beside a verse that swears by ships running with ease as a reminder that those who first heard the surah knew such voyages, with their ease and their hardship alike.",
+            "bn": "প্রশ্নটি এসেছিল এমন মানুষদের কাছ থেকে, সমুদ্র যাদের চলার পথ। আর জবাবটি সেই পথে তাদের ইবাদত হালকা করে দিল: ওযুর জন্য পানি বাঁচাতে তাদের তৃষ্ণার্ত থাকতে হবে না। বর্ণনাটি এখানে শুধু এটুকুর জন্যই আনা। এটি ৫১:৩ আয়াতের ব্যাখ্যা নয়, আর এখানে দেখা কোনো তাফসীরকার এ দুটিকে যুক্ত করেননি। অনায়াসে চলা জাহাজের শপথের পাশে এটি শুধু মনে করিয়ে দেয়, যারা প্রথম এ সূরা শুনেছিলেন, তাঁরা এমন সফর চিনতেন, তার সহজতা আর কষ্ট দুই-ই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ease That Is Lent",
+          "bn": "ধার করা সহজতা"
+        },
+        "p": [
+          {
+            "en": "Across the three readings, one thing holds: what runs, runs easily, and it runs for others. In al-Qurtubi's wording the ships run by the winds to where they are sent, and the clouds go where Allah drives them; as-Sa'di's stars adorn the sky and guide those lost in the dark. The ease is not presented as the runner's own achievement. The oath picks out not the strain of a voyage but its smoothness, and asks the hearer to look again at what usually passes without remark.",
+            "bn": "তিনটি অর্থের মধ্যেই একটি কথা স্থির: যা চলে, তা চলে সহজে, আর চলে অন্যের কাজে। কুরতুবীর ভাষায় জাহাজ বাতাসের জোরে চলে, যেদিকে পাঠানো হয় সেদিকে, আর মেঘ যায় সেখানে, যেখানে আল্লাহ তাকে হাঁকিয়ে নেন। সা'দীর তারা আকাশ সাজায়, অন্ধকারে পথহারাকে পথ দেখায়। কোনো ব্যাখ্যাতেই এই সহজতাকে চলমানের নিজের কৃতিত্ব বলা হয়নি। শপথ এখানে সফরের কষ্টকে নয়, তার মসৃণতাকে তুলে ধরে। যা সাধারণত চোখ এড়িয়ে যায়, শ্রোতাকে তা আবার দেখতে বলে।"
+          },
+          {
+            "en": "The oaths then reach their answer: what you are promised is true, says 51:5, and 51:6 adds that the recompense will occur. Those verses are taken up in their own place. For this verse it is enough that a smooth crossing, a passing cloud or a clear night of stars is the kind of thing the surah swears by. Whoever arrives safely after a journey has been carried by ease of this sort. The verse asks that it be noticed, and that the promise sworn to by such things be held as surely as the ease itself is relied on.",
+            "bn": "এরপর শপথগুলো তাদের জবাবে পৌঁছায়: ৫১:৫ আয়াত বলে, তোমাদের যে প্রতিশ্রুতি দেওয়া হয়েছে তা সত্য, আর ৫১:৬ আয়াত যোগ করে, প্রতিফল অবশ্যই ঘটবে। সে আয়াতগুলোর আলোচনা তাদের নিজের জায়গায়। এ আয়াতের জন্য এটুকুই যথেষ্ট যে নির্বিঘ্ন সমুদ্রপাড়ি, ভেসে যাওয়া মেঘ বা তারাভরা পরিষ্কার রাত, এমন জিনিসেরই শপথ করে এ সূরা। সফর শেষে যিনি নিরাপদে ঘরে ফেরেন, তিনিও এমন সহজতাতেই বাহিত হয়েছেন। আয়াতটি চায় আপনি তা খেয়াল করুন। আর যে সহজতার উপর আপনি রোজ ভরসা করেন, তার শপথে বাঁধা প্রতিশ্রুতির উপরও যেন ততটাই ভরসা থাকে।"
+          }
+        ]
+      }
+    ]
+  },
   "51:6": {
     "sections": [
       {
