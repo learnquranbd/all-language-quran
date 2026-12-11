@@ -54049,6 +54049,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Answer real questions, but when talk turns to abuse, turn aside and leave with a decent word; the harm you let pass, and the outcome, belong to Allah.",
     "lessonBn": "সত্যিকারের প্রশ্নের জবাব দিন, কিন্তু কথা গালিগালাজে গড়ালে মুখ ফিরিয়ে ভদ্র একটা কথা বলে সরে আসুন। যে কষ্ট ছেড়ে দিলেন আর যে পরিণতি আসবে, দুটোই আল্লাহর হাতে।"
+  },
+  "45:37": {
+    "reflectionEn": "Surat al-Jathiyah ends on eight words. Praise has just been given to the Lord of the heavens, the earth and the worlds; now greatness is put where it belongs. His is the kibriya', the grandeur and sovereignty, in the heavens and the earth, and He is the Mighty, the Wise. A few verses earlier, people are told that the verses were recited to them and they carried themselves as great. A creature's grandeur is borrowed and brief; His is His own. The verse asks two things of the heart that hears it: love for the One just praised, and lowliness before the One whose greatness fills everything. Where in me is a greatness still being claimed?",
+    "reflectionBn": "সূরা জাসিয়া শেষ হয় আটটি শব্দে। এইমাত্র প্রশংসা জানানো হলো আসমান, যমীন আর সমগ্র জগতের রবকে। এবার শ্রেষ্ঠত্বকে রাখা হলো তার আসল জায়গায়। আসমান ও যমীনে কিবরিয়া, অর্থাৎ মহিমা ও কর্তৃত্ব, তাঁরই। আর তিনিই মহাপরাক্রমশালী, প্রজ্ঞাময়। কয়েক আয়াত আগেই কিছু লোককে বলা হয়েছে: তোমাদের সামনে আয়াত পড়া হয়েছিল, অথচ তোমরা নিজেদের বড় ভেবেছিলে। সৃষ্টির বড়ত্ব ধার করা, ক্ষণিকের। তাঁর বড়ত্ব তাঁর নিজের। যে হৃদয় আয়াতটি শোনে, তার কাছে আয়াতটি দুটি জিনিস চায়। যাঁর প্রশংসা এইমাত্র হলো, তাঁর প্রতি ভালোবাসা। আর যাঁর মহিমা সবকিছু ছেয়ে আছে, তাঁর সামনে নিজেকে নত করা। আমার ভেতরে কোথায় এখনো বড়ত্বের দাবি টিকে আছে?",
+    "pointsEn": [
+      "When I praise Allah, does my heart also lower itself before Him, or do I stop at the words?",
+      "Where do I still carry myself as great: in an argument, a title, a skill, or the way I take correction?",
+      "When a verse is recited to me, do I hear it as one under His authority, or weigh it as one standing above it?",
+      "Which of His decrees in my life do I find hard to accept, and can I trust that He puts each thing where it belongs?",
+      "Whose greatness have I feared or courted more than His this week?"
+    ],
+    "pointsBn": [
+      "আল্লাহর প্রশংসা করার সময় আমার হৃদয়ও কি তাঁর সামনে নত হয়, নাকি মুখের কথাতেই থেমে যাই?",
+      "কোথায় আমি এখনো নিজেকে বড় করে দেখাই: তর্কে, পদবিতে, কোনো দক্ষতায়, নাকি কেউ ভুল ধরিয়ে দিলে তা নেওয়ার ধরনে?",
+      "আমার সামনে কোনো আয়াত পড়া হলে আমি কি তা শুনি তাঁর কর্তৃত্বের অধীন একজন হিসেবে, নাকি ওপরে দাঁড়িয়ে তা মাপি?",
+      "আমার জীবনে তাঁর কোন ফয়সালা মেনে নিতে কষ্ট হয়? আমি কি ভরসা রাখতে পারি যে তিনি প্রতিটি জিনিস ঠিক জায়গাতেই রাখেন?",
+      "এ সপ্তাহে কার বড়ত্বকে আমি তাঁর চেয়ে বেশি ভয় পেয়েছি, বা কার বড়ত্বের পেছনে বেশি ছুটেছি?"
+    ],
+    "lessonEn": "Let His greatness humble you: praise Him with love, lower yourself before Him, and leave no corner of your heart claiming a grandeur that belongs to Him alone.",
+    "lessonBn": "তাঁর মহিমা যেন আপনাকে বিনয়ী করে: ভালোবাসা নিয়ে তাঁর প্রশংসা করুন, তাঁর সামনে নিজেকে নত করুন, আর হৃদয়ের কোনো কোণে এমন বড়ত্বের দাবি রাখবেন না, যা শুধু তাঁরই।"
   }
 };
 

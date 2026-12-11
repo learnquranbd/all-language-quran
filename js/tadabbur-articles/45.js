@@ -2694,5 +2694,153 @@ Object.assign(TADABBUR_ARTICLES, {
         ]
       }
     ]
+  },
+  "45:37": {
+    "sections": [
+      {
+        "h": {
+          "en": "Eight Words to Close a Surah",
+          "bn": "আট শব্দে সূরার সমাপ্তি"
+        },
+        "p": [
+          {
+            "en": "The surah ends here. Wa-lahu al-kibriya'u fi s-samawati wa-l-ard, wa-huwa l-'azizu l-hakim: and His is the grandeur in the heavens and the earth, and He is the Mighty, the Wise. Eight words follow the eight of 45:36, fa-lillahi l-hamdu rabbi s-samawati wa-rabbi l-ardi rabbi l-'alamin: so to Allah belongs all praise, Lord of the heavens, Lord of the earth, Lord of the worlds. Ibn Kathir's English abridgement gives the order: after Allah mentioned His judgement for the believers and the disbelievers, He said the praise, and next He said this.",
+            "bn": "সূরা এখানেই শেষ। ওয়া লাহুল কিবরিয়াউ ফিস সামাওয়াতি ওয়াল আরদ, ওয়া হুয়াল আযীযুল হাকীম: আসমান ও যমীনে মহিমা তাঁরই, আর তিনিই মহাপরাক্রমশালী, প্রজ্ঞাময়। ঠিক আগের আয়াত ৪৫:৩৬-এও আটটি শব্দ: ফালিল্লাহিল হামদু রাব্বিস সামাওয়াতি ওয়া রাব্বিল আরদি রাব্বিল আলামীন। অর্থাৎ সব প্রশংসা আল্লাহর, যিনি আসমানের রব, যমীনের রব, সমগ্র জগতের রব। ইবন কাসীরের ইংরেজি সংক্ষিপ্ত সংস্করণ এই ক্রমটা বুঝিয়ে দেয়। মুমিন ও কাফিরদের ব্যাপারে নিজের ফয়সালার কথা বলার পর আল্লাহ প্রশংসার কথা বললেন, তারপর বললেন এই আয়াতটি।"
+          },
+          {
+            "en": "The two verses are built alike. In each, the one to whom something belongs comes first, lillahi and then lahu, and what is owned comes after: praise in the one, grandeur in the other. The commentators read the second as His alone. At-Tabari says the greatness and sovereignty in the heavens and the earth are His dun ma siwahu min al-alihati wa-l-andad, to the exclusion of every other god and rival set beside Him. The Muyassar opens with wa-lahu wahdahu, and His alone. Neither comments on the word order; both say it of the meaning.",
+            "bn": "দুটি আয়াতের গড়ন একই রকম। দুটিতেই যাঁর জিনিস, তাঁর উল্লেখ আগে এসেছে: প্রথমটিতে লিল্লাহি, দ্বিতীয়টিতে লাহু। যে জিনিস তাঁর, তা এসেছে পরে: একটিতে প্রশংসা, অন্যটিতে মহিমা। তাফসীরকারেরা দ্বিতীয় আয়াতটিকে পড়েন একান্ত তাঁরই বলে। তাবারী বলেন, আসমান ও যমীনে মহত্ত্ব ও কর্তৃত্ব তাঁরই, দূনা মা সিওয়াহু মিনাল আলিহাতি ওয়াল আনদাদ। অর্থাৎ তাঁর পাশে দাঁড় করানো অন্য কোনো উপাস্য বা প্রতিদ্বন্দ্বীর তাতে কোনো ভাগ নেই। মুয়াসসার শুরুই করে ওয়া লাহু ওয়াহদাহু দিয়ে: আর তা কেবল তাঁরই। শব্দের ক্রম নিয়ে কেউ কিছু বলেননি। দুজনেই কথাটা বলেছেন অর্থের দিক থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Kibriya' Gathers",
+          "bn": "কিবরিয়া শব্দে যা জমা"
+        },
+        "p": [
+          {
+            "en": "Kibriya' is a noun from the root k-b-r, the root of kabir, great. The commentators gloss it by gathering words around it rather than by one equivalent. Ibn Kathir begins with Mujahid, who said it means as-sultan, sovereign authority, and then adds his own sentence: He is al-'azim al-mumajjad, the Great, the Glorified, before whom everything is humbled and on whom everything depends. At-Tabari pairs two words, al-'azama wa-s-sultan, greatness and sovereignty. Al-Baghawi gives a single word, al-'azama, greatness, and moves straight on to a hadith.",
+            "bn": "কিবরিয়া শব্দটি এসেছে ক-ব-র ধাতু থেকে, কাবীর বা 'বড়' শব্দও এই ধাতুর। তাফসীরকারেরা এর একটিমাত্র প্রতিশব্দ দেননি, বরং চারপাশে কয়েকটি শব্দ জড়ো করে অর্থটা ধরিয়েছেন। ইবন কাসীর শুরু করেন মুজাহিদের কথা দিয়ে। মুজাহিদ বলেছেন, এর মানে আস-সুলতান, অর্থাৎ সার্বভৌম কর্তৃত্ব। তারপর ইবন কাসীর নিজের কথা যোগ করেন: তিনি আল-আযীম আল-মুমাজ্জাদ, মহান ও মহিমান্বিত। সবকিছু তাঁর সামনে নত, সবকিছু তাঁর মুখাপেক্ষী। তাবারী দুটি শব্দ জোড়া দেন: আল-আযামা ওয়াস সুলতান, মহত্ত্ব ও কর্তৃত্ব। বাগাভী একটি শব্দই দেন, আল-আযামা, মহত্ত্ব। তারপর সোজা চলে যান একটি হাদীসে।"
+          },
+          {
+            "en": "Al-Qurtubi lists six: al-'azama, al-jalal, al-baqa', as-sultan, al-qudra and al-kamal, greatness, majesty, permanence, sovereignty, power and perfection. The Muyassar's list is close to his, with kibriya' itself in place of permanence: greatness, majesty, grandeur, sovereignty, power and perfection, all belonging to Him alone. As-Sa'di gives three, al-jalal wa-l-'azama wa-l-majd, majesty, greatness and glory. No commentator sets his gloss against another's, and none needs to. Each takes a share of a word that holds more than any single gloss.",
+            "bn": "কুরতুবী ছয়টি শব্দ গুনে দেন: আল-আযামা, আল-জালাল, আল-বাকা, আস-সুলতান, আল-কুদরা ও আল-কামাল। অর্থাৎ মহত্ত্ব, প্রতাপ, চিরস্থায়িত্ব, কর্তৃত্ব, ক্ষমতা ও পূর্ণতা। মুয়াসসারের তালিকা প্রায় একই, শুধু চিরস্থায়িত্বের জায়গায় আছে কিবরিয়া শব্দটি নিজেই। আর সবগুলোই সেখানে একমাত্র তাঁর। সা'দী দেন তিনটি শব্দ: আল-জালাল ওয়াল আযামা ওয়াল মাজদ, প্রতাপ, মহত্ত্ব ও গৌরব। কেউ অন্যের ব্যাখ্যার বিরুদ্ধে নিজেরটা দাঁড় করাননি, তার দরকারও নেই। শব্দটি এত কিছু ধরে রাখে যে কোনো একটি প্রতিশব্দে তা ফুরোয় না। প্রত্যেকে তার একেকটা অংশ তুলে এনেছেন।"
+          },
+          {
+            "en": "The differences are of emphasis, not of meaning. Mujahid's sultan and at-Tabari's pairing lean towards authority, the right to command and to be obeyed. Al-Qurtubi's baqa' adds that this greatness lasts. As-Sa'di's majd leans towards glory, greatness that is praised. The English renderings show the same spread: the translation printed with this verse says grandeur, and Ibn Kathir's English abridgement says majesty, with Mujahid's word given as kingship. A reader loses nothing by holding all of them at once, and gains a fuller sense of the word.",
+            "bn": "পার্থক্যগুলো তাই অর্থের নয়, জোরের। মুজাহিদের সুলতান আর তাবারীর জোড়া শব্দ ঝুঁকে আছে কর্তৃত্বের দিকে, মানে হুকুম দেওয়ার আর মান্য হওয়ার অধিকার। কুরতুবীর বাকা শব্দটি জানিয়ে দেয়, এই মহত্ত্ব চিরকাল থাকে। সা'দীর মাজদ ঝুঁকে আছে গৌরবের দিকে, এমন মহত্ত্ব যার প্রশংসা করা হয়। ইংরেজি অনুবাদেও একই বিস্তার দেখা যায়। এই আয়াতের সঙ্গে ছাপা অনুবাদ বলে grandeur, ইবন কাসীরের ইংরেজি সংক্ষিপ্ত সংস্করণ বলে majesty, আর মুজাহিদের শব্দটিকে লেখে kingship। পাঠক সবগুলো একসঙ্গে ধরে রাখলে কিছু হারান না, বরং শব্দটির পূর্ণতর ধারণা পান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Throughout the Heavens and Earth",
+          "bn": "আসমান ও যমীন জুড়ে"
+        },
+        "p": [
+          {
+            "en": "The verse places the grandeur fi s-samawati wa-l-ard, in the heavens and the earth. It does not say over them, as though from a distance, but in them, where the creatures are. Ibn Kathir's sentence draws the consequence: kullu shay'in khadi'un ladayhi faqirun ilayhi, everything is humbled before Him and in need of Him. Nothing in either place stands outside that greatness to look at it from beside. The star, the mountain, the ruler and the ant are alike inside it, and alike in need.",
+            "bn": "আয়াতটি মহিমার জায়গা বলে দেয়: ফিস সামাওয়াতি ওয়াল আরদ, আসমান ও যমীনে। দূর থেকে ওপরে নয়, বরং ভেতরে, যেখানে সৃষ্টিজগৎ বাস করে। এর ফল কী, ইবন কাসীরের বাক্যে তা স্পষ্ট: কুল্লু শাইয়িন খাদিউন লাদাইহি ফাকীরুন ইলাইহি। সবকিছু তাঁর সামনে নত, সবকিছু তাঁর মুখাপেক্ষী। আসমান বা যমীনের কোনো কিছুই এই মহিমার বাইরে দাঁড়িয়ে পাশ থেকে তা দেখছে না। তারা, পাহাড়, শাসক আর পিঁপড়া, সবাই সমানভাবে এর ভেতরে, আর সবাই সমানভাবে মুখাপেক্ষী।"
+          },
+          {
+            "en": "At-Tabari reads the same phrase against the gods people set up. The greatness and sovereignty in the heavens and the earth are His, he says, to the exclusion of other gods and rivals. That ties the verse to the whole surah, which has argued from signs in the heavens and the earth since 45:3. Whatever is worshipped beside Him exists in those same heavens and that same earth, and so falls inside the greatness the verse names. The last verse answers every rival claim in one sentence.",
+            "bn": "তাবারী একই অংশটি পড়েন মানুষের বানানো উপাস্যদের মুখোমুখি রেখে। তাঁর কথায়, আসমান ও যমীনে মহত্ত্ব ও কর্তৃত্ব তাঁরই, অন্য উপাস্য বা প্রতিদ্বন্দ্বীদের তাতে কোনো অংশ নেই। এতে আয়াতটি গোটা সূরার সঙ্গে জুড়ে যায়। ৪৫:৩ থেকেই সূরাটি যুক্তি দিয়ে আসছে আসমান ও যমীনের নিদর্শন দেখিয়ে। আল্লাহর পাশাপাশি যার ইবাদত করা হয়, সেও তো এই আসমান আর এই যমীনেরই বাসিন্দা। কাজেই সেও আয়াতে বলা মহিমার ভেতরেই পড়ে। প্রতিদ্বন্দ্বিতার সব দাবির জবাব শেষ আয়াতটি দেয় একটিমাত্র বাক্যে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Love and Lowliness",
+          "bn": "ভালোবাসা আর বিনয়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di reads 45:36 and 45:37 as a pair, and draws from them the fullest lesson in the commentaries fetched for this verse. The praise of the previous verse, he says, contains ath-thana' 'ala Allah bi-sifat al-kamal, extolling Allah by His attributes of perfection, together with loving Him and honouring Him. The kibriya' of this verse contains His greatness and His majesty. In his reading the surah closes on both, one verse each, and he does not stop at defining them.",
+            "bn": "সা'দী ৪৫:৩৬ ও ৪৫:৩৭ আয়াতকে একসঙ্গে পড়েন। এই আয়াতের জন্য আনা তাফসীরগুলোর মধ্যে সবচেয়ে পূর্ণ শিক্ষাটা তিনিই বের করেন। তাঁর কথায়, আগের আয়াতের হামদ বা প্রশংসার ভেতরে আছে আস-সানাউ আলাল্লাহি বিসিফাতিল কামাল, অর্থাৎ পূর্ণতার গুণাবলি দিয়ে আল্লাহর গুণগান। তার সঙ্গে আছে তাঁকে ভালোবাসা ও সম্মান করা। আর এই আয়াতের কিবরিয়ার ভেতরে আছে তাঁর মহত্ত্ব ও প্রতাপ। তাঁর পাঠে সূরাটি শেষ হয় এই দুটি দিয়েই, প্রতিটির জন্য একটি করে আয়াত। তবে সংজ্ঞা দিয়েই তিনি থামেন না।"
+          },
+          {
+            "en": "He states a principle: al-'ibadatu mabniyyatun 'ala ruknayn, worship is built on two pillars, mahabbatu Allah wa-dh-dhullu lahu, love of Allah and lowliness before Him. Both, he adds, grow out of knowing His praiseworthy qualities, His majesty and His kibriya'. Read that way, the last two verses of the surah are more than a closing formula. They lay the two foundations of worship side by side: what the heart loves in Him, named in the praise, and what it bows before, named in the grandeur.",
+            "bn": "তিনি একটি মূলনীতি বলেন: আল-ইবাদাতু মাবনিয়্যাতুন আলা রুকনাইন, ইবাদত দাঁড়িয়ে আছে দুটি খুঁটির ওপর। মাহাব্বাতুল্লাহি ওয়ায যুল্লু লাহু: আল্লাহর প্রতি ভালোবাসা, আর তাঁর সামনে নিজেকে নত করা। তিনি আরও বলেন, এ দুটির জন্ম হয় আল্লাহর প্রশংসনীয় গুণ, তাঁর প্রতাপ আর তাঁর কিবরিয়া সম্পর্কে জানা থেকে। এভাবে পড়লে সূরার শেষ দুই আয়াত শুধু সমাপ্তির কোনো রীতি নয়। ইবাদতের দুই ভিত্তি এখানে পাশাপাশি রাখা। প্রশংসায় আছে হৃদয় তাঁর যা ভালোবাসে, আর মহিমায় আছে হৃদয় যার সামনে মাথা নোয়ায়।"
+          },
+          {
+            "en": "A reader may see why the pairing matters. Love without lowliness can slide into a familiarity that takes Him lightly, and lowliness without love into a fear that runs from Him. As-Sa'di does not say this; he names only the two pillars and their source in knowledge. But that source gives the reader a task. Whoever wants more of both should learn more of who Allah is, and the two verses offer a beginning: Lord of everything, praised, and great beyond any rival.",
+            "bn": "জোড়াটা কেন জরুরি, পাঠক নিজেই তা বুঝতে পারেন। বিনয় ছাড়া ভালোবাসা ধীরে ধীরে এমন ঘনিষ্ঠতায় গড়াতে পারে, যা তাঁকে হালকাভাবে নেয়। আর ভালোবাসা ছাড়া বিনয় হয়ে যেতে পারে এমন ভয়, যা তাঁর কাছ থেকে পালায়। এ কথা সা'দী বলেননি। তিনি শুধু দুটি খুঁটি আর তাদের উৎস, অর্থাৎ জানার কথা বলেছেন। তবে এই উৎসই পাঠকের হাতে একটা কাজ তুলে দেয়। যে দুটোই আরও বেশি চায়, তাকে আল্লাহকে আরও বেশি জানতে হবে। শুরুটা এই দুই আয়াতেই: সবকিছুর রব, প্রশংসিত, আর সব প্রতিদ্বন্দ্বীর ঊর্ধ্বে মহান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Cloak and the Lower Garment",
+          "bn": "চাদর আর ইযার"
+        },
+        "p": [
+          {
+            "en": "Two of the fetched commentators bring the same narration to this verse, one in which the Prophet ﷺ relays words of Allah, and it is the only hadith attached to the verse here. Ibn Kathir introduces it with wa-qad warada fi l-hadithi s-sahih, it has come in the sound hadith, gives a wording, and says Muslim narrated it bi-nahwihi, in similar words, through al-A'mash, from Abu Ishaq, from al-Agharr Abu Muslim, from Abu Hurayra and Abu Sa'id (RA). That is the chain of Sahih Muslim 2620, checked for this article.",
+            "bn": "এই আয়াতের আলোচনায় দুজন তাফসীরকার একই বর্ণনা এনেছেন। তাতে নবী ﷺ আল্লাহর কথা পৌঁছে দিচ্ছেন। এখানে আয়াতটির সঙ্গে যুক্ত হাদীস এটিই, আর কোনোটি নয়। ইবন কাসীর এটি শুরু করেন এই কথায়: ওয়া কাদ ওয়ারাদা ফিল হাদীসিস সহীহ, অর্থাৎ সহীহ হাদীসে এসেছে। তারপর একটি পাঠ দিয়ে বলেন, মুসলিম এটি বর্ণনা করেছেন বিনাহবিহী, মানে কাছাকাছি শব্দে। সনদ হলো আ'মাশ থেকে আবু ইসহাক, তাঁর থেকে আগার আবু মুসলিম, তাঁর থেকে আবু হুরায়রা ও আবু সাঈদ (রাঃ)। এই প্রবন্ধের জন্য মিলিয়ে দেখা হয়েছে, সহীহ মুসলিমের ২৬২০ নম্বর হাদীসের সনদ এটিই।"
+          },
+          {
+            "en": "Muslim's wording, in the English of the edition used here, reads: Abu Sa'id Khudri and Abu Huraira reported Allah's Messenger (ﷺ) as saying: Allah, the Exalted and Glorious, said: Glory is His lower garment and Majesty is His cloak and (Allah says, ) He who contends with Me in regard to them I shall torment him. In the Arabic the first half speaks of Him, al-'izzu izaruhu wa-l-kibriya'u rida'uhu, and the second turns to His own voice: fa-man yunazi'uni 'adhdhabtuh.",
+            "bn": "মুসলিমের পাঠ এরকম: আবু সাঈদ খুদরী ও আবু হুরায়রা (রাঃ) বলেন, রাসূলুল্লাহ ﷺ বলেছেন: \"ইযয তাঁর ইযার, আর কিবরিয়া তাঁর চাদর। যে আমার সঙ্গে এ নিয়ে টানাটানি করবে, আমি তাকে শাস্তি দেব।\" (আমাদের অনুবাদ) আরবিতে লক্ষ করার মতো একটা জিনিস আছে। প্রথম অংশে কথা বলা হচ্ছে তাঁর সম্পর্কে: আল-ইযযু ইযারুহু ওয়াল কিবরিয়াউ রিদাউহু। দ্বিতীয় অংশে কথা চলে যায় তাঁর নিজের মুখে: ফামান ইউনাযিউনী আযযাবতুহু।"
+          },
+          {
+            "en": "The wordings differ, and they should not be blended. In the one Ibn Kathir quotes, and in the one al-Baghawi gives with his own chain, through 'Ata' ibn as-Sa'ib from al-Agharr from Abu Hurayra and without a grading, the lower garment is al-'azama, greatness, not al-'izz, and the end is the Fire rather than torment. Abu Dawud records a wording of that kind (4090) through the same 'Ata'. Muslim's al-'izz shares its root with al-'Aziz, the Name this verse goes on to say; the commentators do not remark on it.",
+            "bn": "পাঠগুলো আলাদা, আর এগুলো মিশিয়ে এক করা ঠিক নয়। ইবন কাসীর যে পাঠ উদ্ধৃত করেছেন, আর বাগাভী নিজের সনদে যে পাঠ দিয়েছেন, তাতে ইযারের জায়গায় আছে আল-আযামা বা মহত্ত্ব, আল-ইযয নয়। আর শেষে শাস্তির জায়গায় আছে জাহান্নাম। বাগাভীর সনদ চলে আতা ইবনুস সাইব থেকে আগার হয়ে আবু হুরায়রা (রাঃ) পর্যন্ত, আর তিনি কোনো মান উল্লেখ করেননি। আবু দাউদও এই ধরনের একটি পাঠ বর্ণনা করেছেন (৪০৯০), সেই একই আতার সূত্রে। মুসলিমের আল-ইযয শব্দটি আর আয়াতের পরের নাম আল-আযীয একই ধাতুর। তাফসীরকারেরা অবশ্য এ নিয়ে কিছু বলেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Istakbartum, Then Kibriya'",
+          "bn": "ইস্তাকবারতুম, তারপর কিবরিয়া"
+        },
+        "p": [
+          {
+            "en": "A reader of the Arabic will notice a word six verses back. In 45:31 those who disbelieved are asked: were not My verses recited to you, fa-stakbartum, and you were arrogant? Ibn Kathir's English abridgement explains it: you did not follow them out of pride and turned away on hearing them. Istakbara comes from the same root k-b-r as kibriya'. The fetched commentaries do not draw a line between the two verses, so it is offered here as an observation about the text, not as anyone's tafsir.",
+            "bn": "আরবি পড়েন এমন পাঠকের চোখে ছয়টি আয়াত আগের একটি শব্দ পড়বে। ৪৫:৩১ আয়াতে কাফিরদের জিজ্ঞেস করা হয়: তোমাদের কাছে কি আমার আয়াত পড়া হয়নি? ফাসতাকবারতুম, তখন তোমরা অহংকার করেছিলে। ইবন কাসীরের ইংরেজি সংক্ষিপ্ত সংস্করণ এর ব্যাখ্যা দেয়: অহংকারের কারণে তোমরা সেগুলো মানোনি, আর শুনেই মুখ ফিরিয়ে নিয়েছিলে। ইস্তাকবারা আর কিবরিয়া একই ক-ব-র ধাতু থেকে। আনা তাফসীরগুলো এই দুই আয়াতের মধ্যে কোনো যোগসূত্র টানেনি। তাই এটি এখানে রাখা হলো পাঠ্যের ওপর একটি পর্যবেক্ষণ হিসেবে, কারও তাফসীর হিসেবে নয়।"
+          },
+          {
+            "en": "What the observation shows is simple. The people of 45:31 claimed greatness for themselves at the very moment the verses were recited to them, and the surah's last sentence says where greatness actually belongs: to Him, in the heavens and the earth. Muslim's narration names the same thing from the other side, as contending with Him over what is His. Read together, the verse and the narration present pride not as too much confidence but as a claim on something that belongs to Allah.",
+            "bn": "পর্যবেক্ষণটা যা দেখায়, তা সরল। ৪৫:৩১-এর লোকেরা ঠিক যখন আয়াত শুনছিল, তখনই নিজেদের জন্য বড়ত্ব দাবি করেছিল। আর সূরার শেষ বাক্য জানিয়ে দেয়, বড়ত্ব আসলে কার: তাঁর, আসমান ও যমীনে। মুসলিমের বর্ণনা একই জিনিসকে দেখায় উল্টো দিক থেকে, তাঁর যা, তা নিয়ে তাঁর সঙ্গে টানাটানি হিসেবে। আয়াত আর বর্ণনা পাশাপাশি পড়লে অহংকারকে আর নিছক বাড়তি আত্মবিশ্বাস মনে হয় না। মনে হয় এমন কিছুর ওপর দাবি, যা আল্লাহর।"
+          },
+          {
+            "en": "That makes this a verse for the reader's own heart. It describes Allah, and 45:31 describes what will be said to a people on the Day of Judgement. Neither licenses anything against any living person or community, and neither lets a reader name someone else as the proud one. The narration warns whoever contends, and the only person a reader can examine for that is himself: in how he hears correction, how he speaks of others, and how he sits when a verse is recited.",
+            "bn": "তাই এ আয়াত পাঠকের নিজের হৃদয়ের জন্য। আয়াতটি আল্লাহর বর্ণনা দেয়, আর ৪৫:৩১ বলে বিচার দিবসে একদল লোককে কী বলা হবে। কোনোটিই কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি দেয় না। অন্য কাউকে অহংকারী বলে চিহ্নিত করারও সুযোগ দেয় না। বর্ণনাটি সতর্ক করে যে টানাটানি করে তাকে। আর পাঠক এ ব্যাপারে কেবল একজনকেই যাচাই করতে পারেন, নিজেকে। কেউ ভুল ধরিয়ে দিলে কীভাবে শোনেন, অন্যদের কথা কীভাবে বলেন, আর আয়াত পড়া হলে কীভাবে বসে থাকেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mighty and Wise, Once More",
+          "bn": "আবারও আযীয ও হাকীম"
+        },
+        "p": [
+          {
+            "en": "The surah opened in 45:2 by saying the Book is sent down from Allah, al-'Aziz al-Hakim, and it closes on the same two Names. The article on 45:2 sets out the commentators' glosses on both, so only what is new here needs adding. On this verse at-Tabari makes al-'Aziz the Subduer of all below Him, whom nothing subdues, and repeats his phrase about vengeance on His enemies, which describes Allah and labels no one. Ibn Kathir and the Muyassar say He is never overcome; as-Sa'di says the Subduer of everything.",
+            "bn": "সূরাটি শুরু হয়েছিল ৪৫:২ আয়াতে এই কথা দিয়ে যে কিতাব নাযিল হয়েছে আল্লাহর কাছ থেকে, যিনি আল-আযীয, আল-হাকীম। শেষও হলো সেই দুই নামে। ৪৫:২-এর প্রবন্ধে দুটি নামের ওপর তাফসীরকারদের ব্যাখ্যা দেওয়া আছে, তাই এখানে শুধু নতুনটুকু যোগ করা দরকার। এই আয়াতে তাবারী বলেন, আল-আযীয তিনি, যিনি নিচের সবকিছুকে দমন করেন আর কিছুই তাঁকে দমন করতে পারে না। শত্রুদের ওপর প্রতিশোধের কথাটাও তিনি আবার বলেন। এটি আল্লাহর গুণের বর্ণনা, কারও গায়ে লাগানোর তকমা নয়। ইবন কাসীর ও মুয়াসসার বলেন, তাঁকে কখনো পরাস্ত করা যায় না। সা'দী বলেন, তিনি সবকিছুর ওপর পরাক্রান্ত।"
+          },
+          {
+            "en": "Al-Hakim on this verse draws as-Sa'di's fullest gloss: alladhi yada'u l-ashya'a mawadi'aha, He who puts things in their places. He legislates nothing except for a wisdom and a benefit, and creates nothing except for a purpose and a use. Ibn Kathir and the Muyassar place His wisdom in His sayings and deeds, His law and His decree; at-Tabari places it in His management of creation, turning it as He wills. After kibriya', the two Names say that this greatness is never blind force: nothing overcomes it, and it is wise.",
+            "bn": "এই আয়াতে আল-হাকীম নামের সবচেয়ে বিস্তারিত ব্যাখ্যা দেন সা'দী: আল্লাযী ইয়াদাউল আশইয়াআ মাওয়াদিআহা, যিনি প্রতিটি জিনিস তার ঠিক জায়গায় রাখেন। তিনি কোনো বিধান দেন না হিকমত ও কল্যাণ ছাড়া, আর কিছু সৃষ্টি করেন না উপকার ও উদ্দেশ্য ছাড়া। ইবন কাসীর ও মুয়াসসার তাঁর প্রজ্ঞা দেখেন তাঁর কথা ও কাজে, তাঁর শরীয়ত ও তাকদীরে। তাবারী দেখেন সৃষ্টির ব্যবস্থাপনায়, যাকে তিনি নিজের ইচ্ছামতো পরিচালনা করেন। কিবরিয়ার পরে এই দুই নাম জানিয়ে দেয়, এই মহিমা অন্ধ শক্তি নয়। কিছুই একে হারাতে পারে না, আর এর পুরোটা প্রজ্ঞায় ভরা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Commentaries Close",
+          "bn": "যেখানে তাফসীরগুলো থামে"
+        },
+        "p": [
+          {
+            "en": "The commentaries end their work on the surah here, and most end it in the surah's own words. Al-Qurtubi closes with wa-l-hamdu lillah, and praise belongs to Allah. As-Sa'di ends with wa-lillahi l-hamdu wa-n-ni'matu wa-l-fadl, to Allah belong praise, favour and grace. Ibn Kathir and the Muyassar finish their gloss with ta'ala wa-taqaddas, la ilaha illa huwa: exalted and holy is He, there is no god but He. At-Tabari and al-Qurtubi both add wa-Allahu a'lam, Allah knows best. Having explained the praise, each says it.",
+            "bn": "সূরার তাফসীর এখানেই শেষ হয়, আর বেশির ভাগ তাফসীরকার শেষ করেন সূরারই ভাষায়। কুরতুবী থামেন ওয়াল হামদু লিল্লাহ বলে, সব প্রশংসা আল্লাহর। সা'দী শেষ করেন ওয়া লিল্লাহিল হামদু ওয়ান নি'মাতু ওয়াল ফাদল বলে: প্রশংসা, নিয়ামত ও অনুগ্রহ সবই আল্লাহর। ইবন কাসীর ও মুয়াসসার ব্যাখ্যা শেষ করেন তাআলা ওয়া তাকাদ্দাস, লা ইলাহা ইল্লা হুয়া বলে: তিনি মহান ও পবিত্র, তিনি ছাড়া কোনো ইলাহ নেই। তাবারী ও কুরতুবী দুজনেই যোগ করেন ওয়াল্লাহু আ'লাম, আল্লাহই ভালো জানেন। প্রশংসার ব্যাখ্যা দেওয়ার পর প্রত্যেকে নিজেও সেই প্রশংসা উচ্চারণ করেন।"
+          },
+          {
+            "en": "The verse leaves the reader a measure to carry out of the surah. On as-Sa'di's account, praise needs lowliness beside it, and lowliness needs love. Grandeur in the heavens and the earth belongs to One; whatever greatness a person is given, rank, knowledge, strength or a following, is held inside His and answers to Him. Saying la ilaha illa huwa at the end of a reading, as the commentators did at the end of theirs, is a small way of handing back what was never ours to keep.",
+            "bn": "আয়াতটি পাঠকের হাতে একটা মাপকাঠি দিয়ে যায়, যা নিয়ে তিনি সূরা থেকে বেরোবেন। সা'দীর কথা অনুযায়ী প্রশংসার পাশে বিনয় দরকার, আর বিনয়ের পাশে ভালোবাসা। আসমান ও যমীনে মহিমা একজনেরই। মানুষকে যত বড়ত্বই দেওয়া হোক, পদ, জ্ঞান, শক্তি কিংবা অনুসারী, সবই তাঁর মহিমার ভেতরে থাকে, আর সবকিছুর হিসাব তাঁর কাছে দিতে হয়। তাফসীরকারেরা যেমন নিজেদের লেখা শেষ করেছেন লা ইলাহা ইল্লা হুয়া বলে, পাঠকও তিলাওয়াত শেষে তা বলতে পারেন। যা কখনো আমাদের ছিল না, তা ফিরিয়ে দেওয়ার এ এক ছোট উপায়।"
+          }
+        ]
+      }
+    ]
   }
 });
