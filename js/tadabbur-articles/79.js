@@ -1507,6 +1507,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "79:24": {
+    "sections": [
+      {
+        "h": {
+          "en": "Four Words Before a Crowd",
+          "bn": "জনতার সামনে চার শব্দ"
+        },
+        "p": [
+          {
+            "en": "The account that opened at 79:15 reaches its peak in four Arabic words: fa-qala ana rabbukumu al-a'la, and he said, I am your lord most high. The verses before it move quickly. Musa (AS) asked Pharaoh whether he would purify himself and let him guide him to his Lord (79:18 and 79:19), then showed him the great sign (79:20). Pharaoh denied and disobeyed (79:21), turned his back, striving (79:22), and in 79:23 gathered and called out. This verse gives what he called out.",
+            "bn": "৭৯:১৫ আয়াতে যে কাহিনির শুরু, এখানে এসে তা চূড়ায় ওঠে চারটি আরবি শব্দে: ফাকালা আনা রাব্বুকুমুল আ'লা, আর সে বলল, আমিই তোমাদের সর্বশ্রেষ্ঠ রব। আগের আয়াতগুলো দ্রুত এগিয়েছে। মূসা (আঃ) ফেরাউনকে জিজ্ঞেস করেছিলেন, সে কি পবিত্র হতে চায়, তিনি কি তাকে তার রবের পথ দেখাবেন (৭৯:১৮ ও ৭৯:১৯)। তারপর তাকে মহানিদর্শন দেখালেন (৭৯:২০)। ফেরাউন অস্বীকার করল, অমান্য করল (৭৯:২১)। পিঠ ফিরিয়ে তৎপর হলো (৭৯:২২)। তারপর ৭৯:২৩ আয়াতে লোক জড়ো করে ডাক দিল। সেই ডাকে সে কী বলেছিল, এ আয়াত তা-ই জানায়।"
+          },
+          {
+            "en": "Those earlier steps have their own reflections, on 79:18, 79:20 and 79:22, and so does the verse that answers it, 79:25. That reflection already sets out the reports placing this saying forty years after an earlier saying in 28:38, and says plainly what the story does and does not license. None of that is repeated here. This reflection keeps to what is left in the four words: what al-a'la was taken to mean, how the call and the gathering were ordered, and how the crowd received the claim.",
+            "bn": "আগের ধাপগুলো নিয়ে আলাদা আলোচনা আছে, ৭৯:১৮, ৭৯:২০ ও ৭৯:২২ আয়াতে। এ আয়াতের জবাব যে আয়াতে, সেই ৭৯:২৫ নিয়েও আছে। সেখানে সেই বর্ণনাগুলো এসেছে, যেগুলো বলে এ কথাটি ২৮:৩৮ আয়াতের আগের কথার চল্লিশ বছর পরে বলা। কাহিনিটি কীসের অনুমতি দেয় আর কীসের দেয় না, তাও সেখানে স্পষ্ট বলা আছে। এখানে সেসবের পুনরাবৃত্তি নেই। এ আলোচনা থাকবে চারটি শব্দের বাকি অংশ নিয়ে: আল-আ'লা বলতে কী বোঝা হয়েছে, ডাক আর জমায়েতের ক্রম কী ছিল, আর জনতা দাবিটা কীভাবে নিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rabbika Offered, Rabbukum Claimed",
+          "bn": "রাব্বিকার জবাবে রাব্বুকুম"
+        },
+        "p": [
+          {
+            "en": "The wording of the two verses sets the claim against the offer. In 79:19 Musa (AS) says wa-ahdiyaka ila rabbika, and let me guide you to your Lord, with a singular pronoun, spoken to Pharaoh alone. Ibn Kathir, in the abridged English passage covering 79:15 to 79:24, explains it as guidance to the worship of his Lord. Here Pharaoh says rabbukum, your lord, with a plural pronoun, spoken to the crowd. The man offered a Lord above him answered by announcing himself lord over everyone else. The contrast is read from the two verses' wording, not taken from a commentator.",
+            "bn": "দুই আয়াতের শব্দই প্রস্তাব আর দাবিকে মুখোমুখি দাঁড় করায়। ৭৯:১৯ আয়াতে মূসা (আঃ) বলেন, ওয়া আহদিয়াকা ইলা রাব্বিকা, আমি তোমাকে তোমার রবের পথ দেখাই। সর্বনামটা একবচন, কথাটা শুধু ফেরাউনকে বলা। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি পাঠে ৭৯:১৫ থেকে ৭৯:২৪ একসঙ্গে আলোচিত। সেখানে তিনি একে বোঝান রবের ইবাদতের দিকে পথ দেখানো হিসেবে। আর এখানে ফেরাউন বলে রাব্বুকুম, তোমাদের রব। সর্বনাম বহুবচন, কথাটা জনতার উদ্দেশে। যাকে তার উপরের এক রবের দিকে ডাকা হলো, সে জবাবে নিজেকেই সবার রব ঘোষণা করল। এ তুলনা দুই আয়াতের শব্দ থেকে টানা, কোনো তাফসীরকারের কথা নয়।"
+          },
+          {
+            "en": "Al-a'la is an adjective with the definite article, from the root 'ayn-lam-waw, the root of height; with the article the form means highest. The Qur'an pairs the same two words, rabb and al-a'la, for Allah: in 87:1, glorify the name of your Lord most high, and in 92:20, seeking only the face of his Lord most high. The word appears once more in the longer telling of this encounter, at 20:68, where Musa (AS) is told not to fear, for he is the uppermost. This reflection notes where the word stands and draws no commentator's conclusion from it.",
+            "bn": "আল-আ'লা বিশেষণ, সঙ্গে নির্দিষ্টবাচক আল। ধাতু আইন-লাম-ওয়াও, যার মূল অর্থ উচ্চতা। আল যুক্ত হলে এ রূপের অর্থ দাঁড়ায় সবচেয়ে উঁচু। কুরআন এই দুটি শব্দ, রব আর আল-আ'লা, একসঙ্গে ব্যবহার করেছে আল্লাহর জন্য। ৮৭:১ আয়াতে: তোমার সর্বোচ্চ রবের নামের তাসবীহ করো। আর ৯২:২০ আয়াতে: কেবল তার সর্বোচ্চ রবের সন্তুষ্টি চেয়ে। এই কাহিনির দীর্ঘতর বর্ণনায় শব্দটা আরেকবার আসে, ২০:৬৮ আয়াতে। সেখানে মূসা (আঃ)-কে বলা হয়, ভয় পেয়ো না, তুমিই সবার উপরে। শব্দটা কোথায় কোথায় এসেছে, এখানে শুধু সেটুকুই দেখানো হলো। এ থেকে কোনো তাফসীরকারের সিদ্ধান্ত টানা হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Lord Standing Over Him",
+          "bn": "তার মাথার উপরে রব নেই"
+        },
+        "p": [
+          {
+            "en": "Most of the commentaries fetched for this verse gloss al-a'la in one direction. Al-Qurtubi: la rabba lakum fawqi, you have no lord above me. Al-Baghawi: fa-la rabba fawqi, so there is no lord above me. The Muyassar, which covers 79:23 to 79:26 in one passage, has him gather the people of his kingdom, call out to them and say: I am your lord, the one above whom there is no lord. In all three the word is read by what it denies. On this reading, al-a'la means the speaker answers to nobody.",
+            "bn": "এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার বেশিরভাগ আল-আ'লাকে একই দিকে ব্যাখ্যা করে। কুরতুবী: লা রাব্বা লাকুম ফাওকী, আমার উপরে তোমাদের কোনো রব নেই। বাগাভী: ফালা রাব্বা ফাওকী, তাই আমার উপরে কোনো রব নেই। মুয়াসসার ৭৯:২৩ থেকে ৭৯:২৬ এক টানে ব্যাখ্যা করে। সেখানে ফেরাউন তার রাজ্যের লোকদের জড়ো করে, তাদের ডেকে বলে: আমি তোমাদের সেই রব, যার উপরে কোনো রব নেই। তিনটি ব্যাখ্যাতেই শব্দটার অর্থ ধরা হয়েছে সে কী অস্বীকার করছে তা দিয়ে। এই পাঠে আল-আ'লা মানে, বক্তা কারও কাছে জবাবদিহি করে না।"
+          },
+          {
+            "en": "At-Tabari turns the gloss the other way. He has Pharaoh say to them: I am your lord most high, alladhi kullu rabbin duni, he beneath whom every lord stands. The first wording says nobody is above him. At-Tabari's speaks of others called lord and ranks them all beneath the speaker, which leads toward the readings in the next section. He does not pause on the point. He follows the gloss with three words of his own, wa-kadhaba al-ahmaq: and the fool lied.",
+            "bn": "তাবারী ব্যাখ্যাটা ঘুরিয়ে দেন উল্টো দিক থেকে। তাঁর ভাষায় ফেরাউন তাদের বলে: আমি তোমাদের সর্বোচ্চ রব, আল্লাযী কুল্লু রাব্বিন দূনী, অন্য সব রব যার নিচে। প্রথম ব্যাখ্যা বলে, তার উপরে কেউ নেই। তাবারীর ভাষা আরও কিছু রবের কথা বলে, আর তাদের সবাইকে বক্তার নিচে বসায়। এই কথাই পরের অংশের ব্যাখ্যাগুলোর দিকে নিয়ে যায়। তাবারী এ নিয়ে আলাদা কিছু বলেন না। ব্যাখ্যার পরেই নিজের তিনটি শব্দ জুড়ে দেন, ওয়া কাযাবাল আহমাক: আর মূর্খটা মিথ্যা বলেছে।"
+          },
+          {
+            "en": "He then says that the people of interpretation said the like of what he has said, and under the heading of who said so he gives one report, from Ibn Zayd through Ibn Wahb and Yunus. That report, quoted in a later section, describes the scene, the gathering and the saying, rather than glossing the word al-a'la itself. At-Tabari's gloss of the word rests in his own sentence.",
+            "bn": "এরপর তাবারী বলেন, তাফসীরবিদেরাও তাঁর মতোই বলেছেন। কারা বলেছেন, সেই শিরোনামে তিনি একটি বর্ণনা আনেন: ইউনুস, ইবন ওয়াহব হয়ে ইবন যায়দ থেকে। সেই বর্ণনা পরের এক অংশে উদ্ধৃত হবে। তাতে আল-আ'লা শব্দের ব্যাখ্যা নেই, আছে ঘটনার ছবি: জমায়েত আর ঘোষণা। শব্দটার ব্যাখ্যা তাই তাবারীর নিজের বাক্যেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lord of Idols, Lord of Chiefs",
+          "bn": "মূর্তির রব, সর্দারদের রব"
+        },
+        "p": [
+          {
+            "en": "A second group of readings takes al-a'la as the top of a ladder. Al-Qurtubi gives one from 'Ata': Pharaoh had made small idols for them and commanded them to worship them, and so he said, I am the lord of your idols. Al-Baghawi records a close reading with the words it was said, and without a name: he meant that the idols are lords, and I am your lord and their lord. On both, the people's other objects of worship stay in place, and Pharaoh sets himself one step above them.",
+            "bn": "আরেক দল ব্যাখ্যা আল-আ'লাকে দেখে সিঁড়ির সবচেয়ে উঁচু ধাপ হিসেবে। কুরতুবী আতার একটি ব্যাখ্যা আনেন: ফেরাউন তাদের জন্য ছোট ছোট মূর্তি বানিয়ে সেগুলোর ইবাদতের হুকুম দিয়েছিল। তাই সে বলল, আমি তোমাদের মূর্তিগুলোর রব। বাগাভী কাছাকাছি একটি ব্যাখ্যা আনেন 'বলা হয়' কথাটি দিয়ে, কারও নাম ছাড়া: তার কথার অর্থ, মূর্তিগুলো রব, আর আমি তোমাদেরও রব, ওদেরও রব। দুই ব্যাখ্যাতেই লোকদের অন্য উপাস্যগুলো নিজ জায়গায় থেকে যায়। ফেরাউন শুধু নিজেকে বসায় তাদের এক ধাপ উপরে।"
+          },
+          {
+            "en": "Al-Qurtubi adds a different ladder, also under it was said. Pharaoh meant the leaders and the chiefs: he is their lord, and they in turn are the lords of the lowly. Here the lesser lords are not statues but men, the ranks of his realm, each master of those below him, with one man lord over them all. On this reading the word describes a whole order of rank and places the speaker at its summit.",
+            "bn": "কুরতুবী আরেকটি সিঁড়ির কথা আনেন, এটিও 'বলা হয়' দিয়ে। ফেরাউনের উদ্দেশ্য ছিল নেতা আর সর্দারেরা: সে তাদের রব, আর তারা আবার নিচুস্তরের লোকদের রব। এখানে ছোট রবেরা মূর্তি নয়, মানুষ। রাজ্যের নানা স্তরের লোক, প্রত্যেকে নিজের নিচের লোকদের মালিক। আর সবার উপরে একজন, যে সবার রব। এ পাঠে শব্দটা গোটা এক মর্যাদার সিঁড়ি তুলে ধরে, আর তার চূড়ায় বসায় বক্তাকে।"
+          },
+          {
+            "en": "These readings are not ranked here. Al-Qurtubi and al-Baghawi each lead with no lord above me and record the other views after it, without a verdict, and none of the commentaries fetched argues a reading down. Each is reported under the name it carries, and the unnamed views as unnamed. What the readings share is the claim of height: whether the lords beneath him were idols, chiefs or none at all, the speaker puts no one above himself.",
+            "bn": "এ ব্যাখ্যাগুলোর মধ্যে এখানে কোনোটিকে এগিয়ে রাখা হচ্ছে না। কুরতুবী আর বাগাভী দুজনেই শুরু করেন 'আমার উপরে কোনো রব নেই' দিয়ে, বাকি মতগুলো আনেন পরে, কোনো রায় ছাড়া। যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটি কোনো ব্যাখ্যাকে খণ্ডন করে না। প্রতিটি মত এখানে এসেছে যার নামে আছে তার নামে। নামহীন মত নামহীনই থেকেছে। সব ব্যাখ্যার মিল এক জায়গায়, উচ্চতার দাবিতে। তার নিচের রবেরা মূর্তি হোক, সর্দার হোক বা কেউ না হোক, বক্তা নিজের উপরে কাউকে রাখে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Summons First, or Crowd First",
+          "bn": "ডাক আগে, না জমায়েত আগে"
+        },
+        "p": [
+          {
+            "en": "The verse before has two verbs, fa-hashara fa-nada: he gathered, and he called out. The commentators picture the scene in different orders. Ibn Zayd, in at-Tabari, tells it this way: he cried out and gathered his people, then called out among them, and when they had assembled he said, I am your lord most high. The Muyassar's sequence is close to the verse's own: he gathered the people of his kingdom, called out to them, and said it. Ibn Kathir's abridged English has him call out among his people.",
+            "bn": "আগের আয়াতে দুটি ক্রিয়া, ফাহাশারা ফানাদা: সে জড়ো করল, আর ডাক দিল। ঘটনার ক্রম তাফসীরকারেরা ভিন্ন ভিন্নভাবে সাজান। তাবারীর বর্ণনায় ইবন যায়দ বলেন: সে চিৎকার করে নিজের লোকদের জড়ো করল, তারপর তাদের মধ্যে ঘোষণা দিল। সবাই জড়ো হলে বলল, আমিই তোমাদের সর্বোচ্চ রব। মুয়াসসারের ক্রম আয়াতের নিজের ক্রমের কাছাকাছি: সে রাজ্যের লোকদের জড়ো করল, তাদের ডাকল, তারপর কথাটা বলল। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি পাঠে আছে, সে নিজের লোকদের মধ্যে ঘোষণা দিল।"
+          },
+          {
+            "en": "Al-Qurtubi glosses fa-nada as he said to them in a loud voice, and runs it straight into the words of this verse, so that the calling out and the claim are one act. He then records, with it was said, a different view: the wording has a fronting and a delay, and the sense is he called out, then gathered, because a call comes before a gathering. On that view the call of 79:23 is the summons that brought the crowd together, and the claim came once it had arrived.",
+            "bn": "কুরতুবী ফানাদার ব্যাখ্যা দেন: সে তাদের উঁচু গলায় বলল। তারপর সরাসরি জুড়ে দেন এ আয়াতের কথা। ফলে ডাক দেওয়া আর দাবি করা এখানে একই কাজ। এরপর তিনি 'বলা হয়' দিয়ে ভিন্ন এক মত আনেন। এ বাক্যে আগের শব্দ পরে আর পরের শব্দ আগে এসেছে। অর্থ দাঁড়ায়, সে ডাকল, তারপর জড়ো করল, কারণ ডাক আসে জমায়েতের আগে। এই মতে ৭৯:২৩ আয়াতের ডাকটা ছিল লোক জড়ো করার আহ্বান। জনতা এসে পৌঁছানোর পর এল দাবিটা।"
+          },
+          {
+            "en": "So two pictures are recorded. In one, the proclamation was made to a crowd already assembled, and the call is the claim itself. In the other, the call was the summons, and the gathering followed it. Ibn Zayd's telling holds a cry before the gathering and a call among the people after it. Neither commentator argues against the other, and this reflection leaves both pictures side by side.",
+            "bn": "তাহলে দুটি ছবি পাওয়া যায়। একটিতে ঘোষণা হয়েছিল আগে থেকে জড়ো হওয়া জনতার সামনে, আর ডাকটাই ছিল দাবি। অন্যটিতে ডাক ছিল লোক ডাকার আহ্বান, জমায়েত হয়েছে তার পরে। ইবন যায়দের বর্ণনায় দুটোই আছে: জমায়েতের আগে এক চিৎকার, আর পরে লোকদের মধ্যে ঘোষণা। কোনো তাফসীরকার অন্যজনের মত খণ্ডন করেননি। এ আলোচনাও দুটি ছবি পাশাপাশি রেখে দিচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When He Made Light of Them",
+          "bn": "লোকদের হালকা ভাবার ফল"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di adds what the other commentaries on this verse leave out: the crowd's answer. After the words I am your lord most high, he writes: fa-adh'anu lahu wa-aqarru bi-batilihi hina istakhaffahum. They yielded to him and acknowledged his falsehood when he made light of them. The verb istakhaffa comes from the root of lightness; to make light of people is to treat them as of little weight, easy to move. In as-Sa'di's sentence the yielding is timed by that verb: it came when he made light of them.",
+            "bn": "অন্য তাফসীরগুলো এ আয়াতে যা বলে না, সা'দী তা যোগ করেন: জনতার জবাব। 'আমিই তোমাদের সর্বোচ্চ রব' কথার পরে তিনি লেখেন: ফাআয'আনূ লাহূ ওয়া আকাররূ বিবাতিলিহী হীনাসতাখাফফাহুম। তারা তার কাছে মাথা নোয়াল, তার মিথ্যাকে মেনে নিল, যখন সে তাদের হালকা করে দেখল। ইসতাখাফফা ক্রিয়াটি এসেছে হালকা হওয়ার ধাতু থেকে। কাউকে হালকা করে দেখা মানে তাকে ওজনহীন ভাবা, যাকে সহজেই নাড়ানো যায়। সা'দীর বাক্যে মাথা নোয়ানোর সময়টা বাঁধা এই ক্রিয়ার সঙ্গে: সে যখন তাদের হালকা করে দেখল, তখনই।"
+          },
+          {
+            "en": "The sentence puts part of the story's weight on the listeners. Such a claim needs people willing to accept it, and as-Sa'di records that they did. He does not say they were forced, nor that they believed it in their hearts; he says they submitted and acknowledged a falsehood. It is enough to see that the four words were spoken to a crowd, and that in this commentary the crowd's yielding is part of what happened.",
+            "bn": "এ বাক্য কাহিনির ভারের একটা অংশ রাখে শ্রোতাদের কাঁধে। এমন দাবি টিকতে হলে তা মেনে নেওয়ার লোক লাগে। সা'দী জানান, লোকেরা মেনে নিয়েছিল। তিনি বলেন না যে তাদের বাধ্য করা হয়েছিল। এও বলেন না যে তারা মনে মনে বিশ্বাস করেছিল। তিনি শুধু বলেন, তারা মাথা নোয়াল আর এক মিথ্যাকে স্বীকার করে নিল। এটুকু দেখাই যথেষ্ট যে চারটি শব্দের কথাটা বলা হয়েছিল এক জনতার সামনে। আর এই তাফসীরে জনতার মাথা নোয়ানোও ঘটনার অংশ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Tale, and No Hadith",
+          "bn": "এক গল্প, হাদীস নেই"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi also relays, introduced with yurwa, it is narrated, a story in which Iblis appears to Pharaoh, and he names its source as ath-Tha'labi's book al-'Ara'is. No chain is given for it in the text, it is not a hadith of the Prophet ﷺ, and al-Qurtubi passes it on without comment. This reflection builds nothing on it and does not retell it.",
+            "bn": "কুরতুবী 'বর্ণিত আছে' বলে একটি গল্পও আনেন, যেখানে ইবলীস ফেরাউনের সামনে হাজির হয়। উৎস হিসেবে তিনি উল্লেখ করেন সা'লাবীর আল-আরাইস গ্রন্থ। লেখায় এর কোনো সনদ নেই। এটি নবী ﷺ-এর হাদীসও নয়। কুরতুবী কোনো মন্তব্য ছাড়াই গল্পটা উল্লেখ করে যান। এ আলোচনা এর উপর কিছু দাঁড় করায় না, গল্পটা আবার বলেও না।"
+          },
+          {
+            "en": "On narration, the answer is short. None of the commentaries fetched for this verse attaches a hadith of the Prophet ﷺ to it, so this reflection quotes none. No circumstance of revelation is given for it either; its place is the story of Musa (AS) told in 79:15 to 79:26. The reports from Ibn Abbas and Mujahid that date this saying forty years after Pharaoh's words in 28:38 appear in Ibn Kathir here, and they are taken up in the reflection on 79:25.",
+            "bn": "হাদীসের প্রশ্নে উত্তর ছোট। এ আয়াতের জন্য দেখা কোনো তাফসীর এর সঙ্গে নবী ﷺ-এর কোনো হাদীস যুক্ত করেনি। তাই এখানে কোনো হাদীস উদ্ধৃত হচ্ছে না। আয়াতটি নাযিলের কোনো প্রেক্ষাপটও কেউ উল্লেখ করেননি। এর জায়গা ৭৯:১৫ থেকে ৭৯:২৬ পর্যন্ত মূসা (আঃ)-এর কাহিনির ভেতরে। ইবন আব্বাস (রাঃ) ও মুজাহিদের যে বর্ণনা বলে, ২৮:৩৮ আয়াতে ফেরাউনের কথার চল্লিশ বছর পরে সে এ কথা বলেছিল, তা এখানে ইবন কাসীরে আছে। সে আলোচনা হয়েছে ৭৯:২৫ আয়াতের প্রসঙ্গে।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: one ruler, Pharaoh, standing before his people and claiming to be their lord most high. It licenses nothing against any living person or community, and gives no reader the right to name anyone today Pharaoh or treat them as already judged. The commentators' words, the fool lied and the crowd that yielded, are about him and his people in that story. What the verse offers a reader now is a question about himself.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি বর্ণনা করে কেবল সেটুকুই, যা এর ভাষায় আছে: একজন শাসক, ফেরাউন, নিজের লোকদের সামনে দাঁড়িয়ে নিজেকে তাদের সর্বোচ্চ রব দাবি করছে। এটি কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছুরই অনুমতি দেয় না। আজকের কাউকে ফেরাউন নাম দিয়ে আগেভাগেই দণ্ডিত ধরে নেওয়ার অধিকারও কোনো পাঠককে দেয় না। 'মূর্খটা মিথ্যা বলেছে' কিংবা মাথা নোয়ানো জনতা, তাফসীরকারদের এসব কথা ওই কাহিনির সেই লোক আর তার জনতাকে নিয়ে। আজকের পাঠকের জন্য আয়াতটি রাখে নিজের দিকে তাকানোর একটি প্রশ্ন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The One Above Every Claim",
+          "bn": "সব দাবির উপরে যিনি"
+        },
+        "p": [
+          {
+            "en": "The reflection the verse invites starts with what every reading shared. Whatever al-a'la meant in Pharaoh's mouth, it meant that no one stood over him. In 87:1 and 92:20 the same pairing, Lord most high, names Allah. The claim was not only false; it put a man where only his Maker stands. A believer is unlikely to say such words aloud. The quieter question is whether some part of one's life runs as if there were no one above it: no one to answer to, no command to stop at.",
+            "bn": "আয়াতটি যে ভাবনার দিকে ডাকে, তার শুরু সব ব্যাখ্যার মিলের জায়গা থেকে। ফেরাউনের মুখে আল-আ'লার অর্থ যা-ই হোক, তার মানে ছিল, তার উপরে কেউ নেই। অথচ ৮৭:১ ও ৯২:২০ আয়াতে এই একই জোড়া, সর্বোচ্চ রব, আল্লাহর পরিচয়। দাবিটা শুধু মিথ্যা ছিল না। এক মানুষকে সে বসিয়েছিল সেই জায়গায়, যা কেবল তার স্রষ্টার। কোনো মুমিন হয়তো এমন কথা মুখে আনবেন না। আসল প্রশ্নটা নীরব: জীবনের কোনো অংশ কি এমনভাবে চলে, যেন তার উপরে কেউ নেই? জবাব চাওয়ার কেউ নেই, থামার মতো কোনো হুকুম নেই?"
+          },
+          {
+            "en": "Before any of this, Musa (AS) came with an offer: let me guide you to your Lord, so that you may fear Him. The answer to the offer was a claim to be lord. The reverse is open to anyone who hears the story: to accept the guidance, and to let fear of the One above settle every rank beneath Him, one's own included. Authority over others, at home or at work, then becomes a trust held under Someone, not a height of one's own.",
+            "bn": "এ সবের আগে মূসা (আঃ) এসেছিলেন একটি প্রস্তাব নিয়ে: আমি তোমাকে তোমার রবের পথ দেখাই, যাতে তুমি তাঁকে ভয় করো। প্রস্তাবের জবাব এল নিজেকে রব দাবি করে। কাহিনিটি যে শোনে, তার সামনে উল্টো পথটাও খোলা। হিদায়াত গ্রহণ করা, আর উপরের সেই একজনের ভয়কে তাঁর নিচের সব পদমর্যাদার মীমাংসা করতে দেওয়া, নিজের পদসহ। তখন ঘরে হোক বা কাজে, অন্যদের উপর কর্তৃত্ব আর নিজের উচ্চতা থাকে না। তা হয়ে যায় একজনের অধীনে রাখা আমানত।"
+          },
+          {
+            "en": "As-Sa'di's sentence asks something of listeners too. A crowd yielded to a falsehood when it was made light of. Being taken lightly is not only something done to people; it can also be accepted, by not thinking, by preferring ease to weighing a claim. The verse does not ask the reader to hunt for a Pharaoh. It asks whether he gives anyone, himself included, the height that belongs to the Lord most high, and whether he lets himself be moved by voices that claim it.",
+            "bn": "সা'দীর বাক্য শ্রোতাদের কাছেও কিছু চায়। এক জনতা মিথ্যার কাছে মাথা নুইয়েছিল, যখন তাদের হালকা করে দেখা হয়েছিল। হালকা করে দেখাটা শুধু মানুষের উপর চাপিয়ে দেওয়া হয় না। মানুষ নিজেও তা মেনে নিতে পারে, না ভেবে, দাবি যাচাইয়ের চেয়ে আরামকে বেছে নিয়ে। আয়াতটি পাঠককে ফেরাউন খুঁজে বেড়াতে বলে না। জিজ্ঞেস করে, সর্বোচ্চ রবের যে উচ্চতা, তা কি তিনি কাউকে দিচ্ছেন, নিজেকেও? আর সেই উচ্চতা দাবি করা গলার টানে কি তিনি নিজেকে নড়তে দিচ্ছেন?"
+          }
+        ]
+      }
+    ]
+  },
   "79:25": {
     "sections": [
       {

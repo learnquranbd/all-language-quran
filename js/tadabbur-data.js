@@ -57581,6 +57581,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The Qur'an reached you through noble, trusted hands; receive it with honour, read it with care, and pass it on as faithfully as it was carried to you.",
     "lessonBn": "কুরআন আপনার কাছে এসেছে সম্মানিত ও বিশ্বস্ত হাত ঘুরে। সম্মানের সঙ্গে তা গ্রহণ করুন, যত্ন নিয়ে পড়ুন, আর যেভাবে বিশ্বস্ততার সঙ্গে তা বয়ে আনা হয়েছে, সেভাবেই অন্যের কাছে পৌঁছে দিন।"
+  },
+  "79:24": {
+    "reflectionEn": "Four words, spoken to a crowd he had gathered: I am your lord most high. A few verses earlier, Musa (AS) had offered to guide him to his Lord. He answered by setting himself in that place. The commentators read al-a'la in more than one way: a lord with no lord above him, or the lord over every other lord his people served. On every reading, the claim is that nobody stood over him. One reading adds that the people gave in to him when he made light of them. So the verse looks two ways. Is there a corner of my life where I act as if no one is above me? And whose loud claims have I accepted because I let myself be taken lightly?",
+    "reflectionBn": "জড়ো করা জনতার সামনে চারটি শব্দ: আমিই তোমাদের সর্বশ্রেষ্ঠ রব। কয়েক আয়াত আগেই মূসা (আঃ) তাকে তার রবের পথ দেখানোর প্রস্তাব দিয়েছিলেন। জবাবে সে নিজেকেই বসিয়ে দিল সেই আসনে। আল-আ'লা শব্দটা তাফসীরকারেরা একাধিকভাবে পড়েছেন। কারও মতে এমন রব যার উপরে আর কোনো রব নেই। কারও মতে তার লোকেরা যাদের রব মানত, তাদের সবার উপরের রব। যেভাবেই পড়া হোক, দাবিটা একটাই: তার উপরে কেউ নেই। এক ব্যাখ্যায় আরও আছে, সে যখন লোকদের হালকা করে দেখল, তারা তার কাছে মাথা নোয়াল। তাই আয়াতটা দুই দিকে তাকায়। আমার জীবনের কোনো কোণে কি আমি এমনভাবে চলি, যেন আমার উপরে কেউ নেই? আর নিজেকে হালকা হতে দিয়েছি বলে কার গলাবাজি আমি মেনে নিয়েছি?",
+    "pointsEn": [
+      "Where in my life do I behave as though there is no one above me to answer to?",
+      "When someone invited me to something better, did I answer by defending my own standing instead?",
+      "Whose claims have I accepted only because it was easier than weighing them for myself?",
+      "Do I hold whatever authority I have over others as a trust from the One above me, or as a rank of my own?",
+      "When I say my Lord, do I let it mean that He stands above every other claim on me, my own included?"
+    ],
+    "pointsBn": [
+      "জীবনের কোন জায়গায় আমি এমনভাবে চলি, যেন আমার উপরে জবাব চাওয়ার কেউ নেই?",
+      "কেউ যখন আমাকে ভালো কিছুর দিকে ডেকেছে, আমি কি উল্টো নিজের অবস্থান বাঁচাতে জবাব দিয়েছি?",
+      "নিজে যাচাই করার চেয়ে মেনে নেওয়া সহজ ছিল বলে কার কার দাবি আমি মেনে নিয়েছি?",
+      "অন্যদের উপর আমার যতটুকু কর্তৃত্ব আছে, তা কি উপরের সেই একজনের দেওয়া আমানত হিসেবে রাখি, নাকি নিজের পদমর্যাদা ভাবি?",
+      "যখন বলি 'আমার রব', তখন কি মানি যে আমার উপর আর যত দাবি আছে, আমার নিজের দাবিসহ, সবার উপরে তিনি?"
+    ],
+    "lessonEn": "Only Allah is the Lord most high. Answer to Him above every voice, your own included, and give no one the height that belongs to Him.",
+    "lessonBn": "সর্বোচ্চ রব কেবল আল্লাহ। নিজের কণ্ঠসহ সব কণ্ঠের উপরে তাঁর কাছে জবাবদিহি করুন, আর যে উচ্চতা শুধু তাঁর, তা কাউকে দেবেন না।"
   }
 };
 
