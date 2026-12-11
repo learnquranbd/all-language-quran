@@ -54269,6 +54269,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Stand firm when the work is hard, not only when the gains arrive; and when a door shuts on you, look at your own conduct before blaming another's envy.",
     "lessonBn": "শুধু লাভের সময় নয়, কাজ কঠিন হলেও দৃঢ় থাকুন। আর কোনো দরজা বন্ধ হলে অন্যের হিংসাকে দোষ দেওয়ার আগে নিজের আচরণের দিকে তাকান।"
+  },
+  "44:56": {
+    "reflectionEn": "Everyone who reads this verse still has a death ahead, the one it calls the first. The people of the Garden have theirs behind them. They tasted it once, in this world, like everyone else, and nothing of the kind waits for them there: no last meal, no last meeting, no evening that might be the final one. Alongside that lasting life they were shielded from the Fire, and the next verse calls it a bounty from your Lord, not a wage. The verse does not ask me to forget my death. It asks what lies on the far side of it. If the first death is the only one I will ever taste, how am I spending the life that comes before it?",
+    "reflectionBn": "এ আয়াত যে-ই পড়ুক, তার সামনে এখনো একটা মৃত্যু অপেক্ষা করছে। আয়াত তাকে বলে প্রথম মৃত্যু। জান্নাতবাসীরা সেটা পেছনে ফেলে এসেছে। দুনিয়াতে সবার মতো তারাও একবার তার স্বাদ নিয়েছে। ওখানে ওরকম আর কিছু তাদের জন্য অপেক্ষা করে না। শেষ খাবার নেই, শেষ দেখা নেই, এমন কোনো সন্ধ্যা নেই যা শেষ সন্ধ্যা হতে পারে। সেই স্থায়ী জীবনের সাথে তাদের আগুন থেকেও বাঁচানো হয়েছে। পরের আয়াত একে বলে রবের অনুগ্রহ, পারিশ্রমিক নয়। আয়াতটি আমাকে নিজের মৃত্যু ভুলে যেতে বলে না। জানতে চায়, তার ওপারে আমার জন্য কী আছে। প্রথম মৃত্যুই যদি আমার চেখে দেখা একমাত্র মৃত্যু হয়, তবে তার আগের জীবনটা আমি কীভাবে কাটাচ্ছি?",
+    "pointsEn": [
+      "When the thought of my own death comes, does it move me to prepare, or only to look away?",
+      "Which of my fears are about losing things that will end anyway, and which are about the one loss that lasts?",
+      "How would I treat the people around me today if I kept in mind that each of us will taste death once?",
+      "Do I count being kept safe from the Fire as Allah's gift, or as something I imagine I have earned?",
+      "What is one deed I would want to have sent ahead before the first death reaches me?"
+    ],
+    "pointsBn": [
+      "নিজের মৃত্যুর কথা মনে এলে সেটা কি আমাকে প্রস্তুতির দিকে ঠেলে দেয়, নাকি আমি শুধু চোখ ফিরিয়ে নিই?",
+      "আমার কোন ভয়গুলো এমন জিনিস হারানো নিয়ে, যা এমনিতেই শেষ হয়ে যাবে? আর কোন ভয়টা সেই ক্ষতি নিয়ে, যা চিরকাল থাকে?",
+      "আমরা প্রত্যেকে একবার মৃত্যুর স্বাদ নেব, এ কথা মনে রাখলে আজ আশপাশের মানুষের সাথে আমার আচরণ কেমন হতো?",
+      "আগুন থেকে বেঁচে যাওয়াকে আমি কি আল্লাহর দান মনে করি, নাকি ভাবি এটা আমার নিজের উপার্জন?",
+      "প্রথম মৃত্যু আমার কাছে পৌঁছানোর আগে কোন একটি আমল আমি আগেভাগে পাঠিয়ে রাখতে চাই?"
+    ],
+    "lessonEn": "Every soul tastes the first death once; live so that after it you are among those who taste no other and whom Allah has shielded from the Fire.",
+    "lessonBn": "প্রত্যেক প্রাণ একবার প্রথম মৃত্যুর স্বাদ নেবে। এমনভাবে বাঁচুন, যেন তার পরে আপনি তাদের দলে থাকেন যারা আর কোনো মৃত্যু চাখবে না, আর যাদের আল্লাহ আগুন থেকে রক্ষা করেছেন।"
   }
 };
 

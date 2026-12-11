@@ -3855,6 +3855,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "44:56": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Gift the Others Rest On",
+          "bn": "যে দানের উপর বাকি সব"
+        },
+        "p": [
+          {
+            "en": "La yadhuquna fiha al-mawta illa al-mawtata al-ula, wa-waqahum 'adhaba al-jahim: they will not taste death therein except the first death, and He has shielded them from the punishment of the Blaze. Ten Arabic words, in two clauses. The passage began at 44:51 with the God-conscious in a secure station. It set them among gardens and springs, clothed them, seated them face to face, gave them spouses, and in 44:55 had them call for every fruit in safety. Here the list reaches what every other gift depends on.",
+            "bn": "লা ইয়াযূকূনা ফীহাল মাওতা ইল্লাল মাওতাতাল ঊলা, ওয়া ওয়াকাহুম আযাবাল জাহীম: সেখানে তারা মৃত্যুর স্বাদ নেবে না, প্রথম মৃত্যু ছাড়া, আর তিনি তাদের জ্বলন্ত আগুনের শাস্তি থেকে রক্ষা করেছেন। আরবিতে দশটি শব্দ, দুই ভাগে। অংশটির শুরু ৪৪:৫১ আয়াতে, যেখানে মুত্তাকীরা আছে নিরাপদ স্থানে। তারপর এসেছে বাগান আর ঝরনা, রেশমি পোশাক, মুখোমুখি বসা, জীবনসঙ্গিনী। ৪৪:৫৫ আয়াতে তারা নিশ্চিন্তে যে ফল চায় তা-ই পায়। এখানে এসে তালিকাটি পৌঁছায় সেই জিনিসে, যা না থাকলে বাকি কোনো দানই টেকে না।"
+          },
+          {
+            "en": "The words al-mawta al-ula have been heard in this surah before, from other mouths. In 44:35 the deniers say there is nothing but our first death, and we will not be raised. For them the first death was the last word. Here the same words stand for something already left behind on the way in. The next verse, 44:57, names what all of this is: a bounty from your Lord, the great attainment. This article stays with the exception in the middle and the shield at the end.",
+            "bn": "প্রথম মৃত্যু, আল-মাওতাতুল ঊলা, কথাটি এ সূরায় আগেও এসেছে, তবে অন্যদের মুখে। ৪৪:৩৫ আয়াতে অস্বীকারকারীরা বলে, আমাদের প্রথম মৃত্যুই সব, আমাদের আর ওঠানো হবে না। তাদের কাছে প্রথম মৃত্যুই ছিল শেষ কথা। এখানে সেই একই শব্দ বোঝায় এমন কিছু, যা জান্নাতে ঢোকার পথেই পেছনে পড়ে গেছে। পরের আয়াত, ৪৪:৫৭, এর নাম দেয়: তোমার রবের অনুগ্রহ, আর এটাই মহাসাফল্য। এ লেখা থাকবে মাঝখানের ব্যতিক্রম আর শেষের রক্ষার কথাটি নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verb Taken From Food",
+          "bn": "খাবারের ভাষায় মৃত্যু"
+        },
+        "p": [
+          {
+            "en": "The verb is yadhuquna, they taste, and al-Qurtubi stops on it. Death, he says, is an accident, an 'arad, and is not something that can be tasted. It has been treated like food whose taste is disliked, and so the word taste was borrowed for it. The Qur'an uses the same borrowing for every soul: kullu nafsin dha'iqatu al-mawt, every soul will taste death (3:185, 21:35, 29:57). The verse before us keeps that word and sets a limit on it. The tasting happens once.",
+            "bn": "ক্রিয়াটি হলো ইয়াযূকূন, তারা স্বাদ নেবে। কুরতুবী এখানে থামেন। তাঁর কথা, মৃত্যু একটি আরায, অর্থাৎ নিছক এক অবস্থা, আর তা জিভে চেখে দেখার জিনিস নয়। মৃত্যুকে ধরা হয়েছে এমন খাবারের মতো, যার স্বাদ মানুষের অপছন্দ। সেজন্যই এর বেলায় স্বাদ নেওয়ার শব্দটি ধার করা হয়েছে। কুরআন প্রত্যেক প্রাণের জন্য এই একই শব্দ ব্যবহার করে: কুল্লু নাফসিন যাইকাতুল মাওত, প্রত্যেক প্রাণ মৃত্যুর স্বাদ নেবে (৩:১৮৫, ২১:৩৫, ২৯:৫৭)। এ আয়াত শব্দটি রেখে দেয়, তবে সীমা টেনে দেয়। স্বাদ নেওয়া হবে একবারই।"
+          },
+          {
+            "en": "Where was the first death tasted? At-Tabari answers without hedging: these God-conscious ones will not taste death in the Garden after the first death, which they tasted in this world. Al-Muyassar repeats his sentence almost word for word. Ma'arif al-Qur'an says the same in its own words: they suffer no death other than the first, which they met at the end of their lives in this world. So the first death in this verse is not a death inside the Garden. It is the ordinary death that closes every human life.",
+            "bn": "প্রথম মৃত্যুর স্বাদ তারা নিয়েছিল কোথায়? তাবারী সরাসরি জবাব দেন: এই মুত্তাকীরা জান্নাতে আর মৃত্যুর স্বাদ নেবে না, সেই প্রথম মৃত্যুর পরে, যার স্বাদ তারা দুনিয়ায় নিয়েছে। মুয়াসসার প্রায় হুবহু তাঁর বাক্যটিই বলে। মাআরিফুল কুরআন নিজের ভাষায় একই কথা বলে: দুনিয়ার জীবনের শেষে যে মৃত্যুর মুখোমুখি তারা হয়েছিল, তা ছাড়া আর কোনো মৃত্যু তাদের হবে না। কাজেই এ আয়াতের প্রথম মৃত্যু জান্নাতের ভেতরের কোনো মৃত্যু নয়। এ সেই সাধারণ মৃত্যু, যা প্রতিটি মানুষের জীবনের ইতি টানে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Excepting What Was Never Inside",
+          "bn": "দলের বাইরের ব্যতিক্রম"
+        },
+        "p": [
+          {
+            "en": "That raises a question of grammar. An exception normally takes something out of the group just named: nobody came except Zayd. Here the group is death in the Garden, and the first death did not happen in the Garden. Al-Qurtubi therefore calls it istithna' munqati', a disjoined exception, where illa works like lakin, but. They taste no death there at all, because they abide there forever; but the first death they already tasted in this world. He supports it with lines that Sibawayh recited, in which a poet excepts something that was never part of the first group.",
+            "bn": "এখান থেকে ব্যাকরণের একটি প্রশ্ন ওঠে। সাধারণত ব্যতিক্রম বলতে বোঝায়, এইমাত্র যে দলের কথা হলো, তার ভেতর থেকে কাউকে আলাদা করা। যেমন, যায়েদ ছাড়া কেউ আসেনি। এখানে দলটি হলো জান্নাতের মৃত্যু, অথচ প্রথম মৃত্যু জান্নাতে ঘটেনি। তাই কুরতুবী একে বলেন ইসতিসনা মুনকাতি, বিচ্ছিন্ন ব্যতিক্রম। এতে ইল্লা কাজ করে লাকিন, অর্থাৎ 'তবে' শব্দের মতো। মানে দাঁড়ায়, সেখানে তারা কোনো মৃত্যুর স্বাদই নেবে না, কারণ তারা সেখানে চিরকাল থাকবে। তবে প্রথম মৃত্যুর স্বাদ তারা দুনিয়াতেই নিয়ে এসেছে। নিজের কথার পক্ষে তিনি সিবাওয়াইহের আবৃত্তি করা কয়েকটি চরণ আনেন। সেখানে কবি এমন কিছুকে ব্যতিক্রম করেন, যা প্রথম দলের অংশই ছিল না।"
+          },
+          {
+            "en": "Ibn Kathir takes the same line and names its effect. This is an exception that reinforces the negation, yu'akkid an-nafy, and its meaning is that they will never taste death there. As-Sa'di argues it from the other end. There is no death in the Garden whatsoever, he says; had there been any death there to except, the first death, the death of this world, is not the one that would have been excepted. On this reading the exception points away from the Garden on purpose, so that the only death in view is one already behind them.",
+            "bn": "ইবনু কাসীরও একই পথ ধরেন, আর এর ফলটা নাম দিয়ে বলেন। এটি এমন ব্যতিক্রম, যা না-বাচক কথাটিকে আরও জোরালো করে, ইউআক্কিদুন নাফয়। অর্থাৎ সেখানে তারা কখনোই মৃত্যুর স্বাদ নেবে না। সা'দী যুক্তিটা দেন উল্টো দিক থেকে। তাঁর কথা, জান্নাতে মৃত্যু বলতে কিছুই নেই। সেখানে ব্যতিক্রম করার মতো কোনো মৃত্যু থাকলে দুনিয়ার মৃত্যু, অর্থাৎ প্রথম মৃত্যুকে ব্যতিক্রম করা হতো না। এই পাঠে ব্যতিক্রমটি ইচ্ছা করেই জান্নাতের বাইরে আঙুল তোলে। ফলে চোখের সামনে থাকে কেবল একটি মৃত্যু, যা আগেই পেরিয়ে আসা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "At-Tabari Hears 'After'",
+          "bn": "তাবারীর পাঠে 'পরে'"
+        },
+        "p": [
+          {
+            "en": "At-Tabari reads it another way, and argues for it. He first reports some scholars of Arabic who took illa here to mean siwa, besides: they will taste no death there besides the first death. They compared 4:22, do not marry the women your fathers married, illa ma qad salaf, except what has already passed. At-Tabari says plainly that he finds no intelligible sense in this. His reason is how such a sentence is heard. Someone who says I will taste no food today except the food I tasted before today is usually understood to have some food of that kind today.",
+            "bn": "তাবারী পড়েন অন্যভাবে, আর নিজের পাঠের পক্ষে যুক্তিও দেন। প্রথমে তিনি জানান, আরবি ভাষার কিছু আলেম এখানে ইল্লা-কে সিওয়া, অর্থাৎ 'ছাড়া' অর্থে নিয়েছেন: প্রথম মৃত্যু ছাড়া সেখানে তারা আর কোনো মৃত্যুর স্বাদ নেবে না। তাঁরা তুলনা টেনেছেন ৪:২২ আয়াতের সাথে: তোমাদের পিতারা যে নারীদের বিয়ে করেছে, তাদের বিয়ে করো না, ইল্লা মা কাদ সালাফ, যা আগে হয়ে গেছে তা ছাড়া। তাবারী স্পষ্ট বলেন, এ ব্যাখ্যার কোনো বোধগম্য দিক তিনি দেখেন না। কারণ, এমন বাক্য মানুষ যেভাবে বোঝে। কেউ যদি বলে, আগে যে খাবার চেখেছি তা ছাড়া আজ কোনো খাবার চাখব না, সাধারণত বোঝা যায় আজও তার কাছে ওই জাতের কিছু খাবার আছে।"
+          },
+          {
+            "en": "By that measure, besides the first death would affirm a death of the same kind that they go on to taste, and that cannot be, since Allah has made the people of the Garden safe from death once they enter it. His own reading puts illa in the place of ba'd, after: they will not taste death there after the first death. In this sentence, he argues, the two words come close. He shows it with a sentence about speaking to no man that day except after the man at 'Amr's house, which binds the speaker just as the same sentence with after would.",
+            "bn": "এই মাপকাঠিতে 'প্রথম মৃত্যু ছাড়া' বললে মনে হবে, প্রথমটির মতো আরেকটি মৃত্যুর স্বাদ তারা পরে নেবে। তা হতে পারে না। জান্নাতবাসীরা জান্নাতে ঢুকলে আল্লাহ তাদের মৃত্যু থেকে নিরাপদ করে দিয়েছেন। তাই তাবারীর নিজের পাঠে ইল্লা বসেছে বা'দ, অর্থাৎ 'পরে' শব্দের জায়গায়: প্রথম মৃত্যুর পরে সেখানে তারা আর মৃত্যুর স্বাদ নেবে না। তাঁর যুক্তি, এই বাক্যে শব্দ দুটির অর্থ কাছাকাছি চলে আসে। নমুনা হিসেবে তিনি এমন একটি বাক্য আনেন, যেখানে কেউ আমরের বাড়ির লোকটির পরে সেদিন আর কারও সাথে কথা না বলার কথা দেয়। ইল্লা দিয়ে বলুক বা বা'দ দিয়ে, কথাটা তাকে একইভাবে বেঁধে ফেলে।"
+          },
+          {
+            "en": "Arabs, he says, set one word in another's place when their meanings come close, and he gives two cases from poetry. Hope can stand for fear, because hope is not certainty and, like fear, can prove true or false: Abu Dhu'ayb says of a man stung by bees that he did not hope for their sting, meaning he did not fear it. Supposing can stand for knowing: another poet tells his hearers to suppose two thousand fully armed men, meaning be certain of them. So too 4:22 means after what passed in the Jahiliyya. Rendering illa as besides, he ends, only makes the meaning harder to grasp.",
+            "bn": "তাঁর কথা, দুটি শব্দের অর্থ কাছাকাছি হলে আরবরা একটিকে অন্যটির জায়গায় বসায়। কবিতা থেকে তিনি দুটি নমুনা দেন। আশা বসতে পারে ভয়ের জায়গায়, কারণ আশা নিশ্চিত জ্ঞান নয়, আর ভয়ের মতো তা-ও কখনো সত্য হয়, কখনো মিথ্যা। আবূ যুআইব এমন একজনের কথা বলেন, মৌমাছির হুল খেয়েও যে হুলের 'আশা' করেনি, মানে ভয় করেনি। ধারণা বসতে পারে জানার জায়গায়। আরেক কবি শ্রোতাদের বলেন, দুই হাজার সশস্ত্র যোদ্ধার কথা ধারণা করো, মানে নিশ্চিত জেনে রাখো। ৪:২২ আয়াতের অর্থও তাই: জাহিলিয়াতে যা হয়ে গেছে তার পরে। শেষে তিনি বলেন, ইল্লা-কে 'ছাড়া' অর্থে নিলে অর্থটা ধরা আরও কঠিন হয়ে পড়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Besides, After, or Both",
+          "bn": "ছাড়া, পরে, নাকি দুটোই"
+        },
+        "p": [
+          {
+            "en": "Others keep siwa. Al-Baghawi glosses the clause as besides the death they tasted in this world, and after it, and says illa was put in the place of both siwa and ba'd. He cites the same 4:22 and reads it both ways: besides what has passed, and after what has passed. Al-Qurtubi, after his own disjoined reading, lists the other two as views introduced with qila, it is said. One takes illa as after, as in I spoke to no man today except a man with you; the other as besides, as in I tasted no food today besides what I ate yesterday.",
+            "bn": "অন্যরা সিওয়া অর্থটি রেখে দেন। বাগাভী বাক্যটির ব্যাখ্যা দেন এভাবে: দুনিয়ায় যে মৃত্যুর স্বাদ তারা নিয়েছে তা ছাড়া, এবং তার পরে। তাঁর মতে ইল্লা এখানে বসেছে সিওয়া ও বা'দ দুটোরই জায়গায়। তিনিও ৪:২২ আয়াত আনেন এবং দুইভাবেই পড়েন: যা আগে হয়ে গেছে তা ছাড়া, আর যা আগে হয়ে গেছে তার পরে। কুরতুবী নিজের বিচ্ছিন্ন ব্যতিক্রমের পাঠ বলার পর বাকি দুটি অর্থ আনেন 'কীলা', অর্থাৎ 'বলা হয়' দিয়ে। একটিতে ইল্লা মানে 'পরে': আজ তোমার কাছের লোকটির পরে আর কারও সাথে কথা বলিনি। অন্যটিতে মানে 'ছাড়া': গতকাল যা খেয়েছি তা ছাড়া আজ কোনো খাবার চাখিনি।"
+          },
+          {
+            "en": "So three readings sit side by side. For al-Qurtubi and Ibn Kathir the exception is disjoined and only strengthens the denial, and as-Sa'di reaches the same end. For at-Tabari illa means after, and besides is rejected at length. Al-Baghawi lets besides and after stand together, and al-Qurtubi records both as views. The disagreement is over grammar and over how a sentence is heard. On the outcome, none of the commentaries fetched differs: once they are in the Garden, no death reaches them.",
+            "bn": "তাহলে পাশাপাশি দাঁড়িয়ে আছে তিনটি পাঠ। কুরতুবী ও ইবনু কাসীরের কাছে ব্যতিক্রমটি বিচ্ছিন্ন, আর তা কেবল না-বাচক কথাকে মজবুত করে। সা'দীও একই জায়গায় পৌঁছান। তাবারীর কাছে ইল্লা মানে 'পরে', আর 'ছাড়া' অর্থটি তিনি বিস্তারিত যুক্তি দিয়ে নাকচ করেন। বাগাভী 'ছাড়া' আর 'পরে' দুটোকেই একসাথে রাখেন, আর কুরতুবী দুটোকেই মত হিসেবে উল্লেখ করেন। মতভেদটা ব্যাকরণ নিয়ে, আর একটি বাক্য মানুষ কীভাবে বোঝে তা নিয়ে। ফল নিয়ে দেখা তাফসীরগুলোর কোনোটিই ভিন্ন কথা বলে না: জান্নাতে ঢোকার পর কোনো মৃত্যু আর তাদের ছোঁবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Mercy Meets the Dying",
+          "bn": "মৃত্যুর মুখে রহমতের ফেরেশতা"
+        },
+        "p": [
+          {
+            "en": "A fourth reading tries to make the exception a real one. Al-Qurtubi records it from al-Qutabi: when the believer comes near death, the angels of mercy meet him and he receives ar-rawh wa-r-rayhan, rest and fragrance. His death was then in the Garden, because he bore its causes, and so, al-Qutabi says, the exception is a sound one. Al-Baghawi gives a similar view under qila: the blessed, as they die, are carried gently towards the means of the Garden, meet rest and fragrance, and see their dwellings in it.",
+            "bn": "চতুর্থ একটি পাঠ ব্যতিক্রমটিকে সত্যিকারের ব্যতিক্রম হিসেবে দাঁড় করাতে চায়। কুরতুবী তা আনেন কুতাবী থেকে: মুমিন যখন মৃত্যুর কাছে পৌঁছে, রহমতের ফেরেশতারা এগিয়ে এসে তাকে বরণ করে, আর সে পায় রাওহ ও রাইহান, প্রশান্তি ও সুবাস। জান্নাতে যাওয়ার উপকরণ তার মধ্যে ছিল, তাই তার মৃত্যুটা যেন জান্নাতেই ঘটল। কুতাবীর কথায়, সেজন্যই ব্যতিক্রমটি সঠিক ব্যতিক্রম। বাগাভী 'বলা হয়' দিয়ে কাছাকাছি একটি মত আনেন: সৌভাগ্যবানেরা মারা যাওয়ার সময় কোমলভাবে জান্নাতের উপকরণের দিকে চলে যায়, প্রশান্তি ও সুবাস পায়, আর জান্নাতে নিজেদের ঠিকানা দেখতে পায়।"
+          },
+          {
+            "en": "On that view their death in this world was, in al-Baghawi's words, as though they were already in the Garden, through their link to its means and their sight of it. The readers in the last two sections treat the first death as outside the Garden; al-Qutabi and the view al-Baghawi relays tie it to the Garden's means. This article sets the two sides next to each other and does not decide between them.",
+            "bn": "এই মত অনুযায়ী, বাগাভীর ভাষায়, দুনিয়ায় তাদের মৃত্যুটা যেন জান্নাতেই হলো। কারণ তারা তখন জান্নাতের উপকরণের সাথে যুক্ত, আর জান্নাত তাদের চোখের সামনে। আগের দুই অংশের তাফসীরকারেরা প্রথম মৃত্যুকে জান্নাতের বাইরে রাখেন। কুতাবী আর বাগাভীর উদ্ধৃত মতটি তাকে বেঁধে দেয় জান্নাতের উপকরণের সাথে। এ লেখা দুই পক্ষকে পাশাপাশি রাখে, কোনোটির পক্ষে রায় দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What a Caller Will Announce",
+          "bn": "এক ঘোষকের ঘোষণা"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries fetched gives an occasion of revelation for this verse, and no narration they bring explains the exception itself. Ibn Kathir first points to the report of death brought in the form of a ram and slaughtered between the Garden and the Fire. He says it is in the two Sahihs and that he already quoted it in his commentary on Surat Maryam. It is told in full in the article here on 43:74, so this article only points to it and moves on.",
+            "bn": "দেখা তাফসীরগুলোর কোনোটিই এ আয়াতের শানে নুযূল বলে না। তারা যেসব বর্ণনা আনে, তার কোনোটিও ব্যতিক্রমটির ব্যাখ্যা দেয় না। ইবনু কাসীর প্রথমে সেই বর্ণনার দিকে ইঙ্গিত করেন, যেখানে মৃত্যুকে মেষের রূপে এনে জান্নাত ও জাহান্নামের মাঝখানে জবাই করা হবে। তিনি বলেন, এটি দুই সহীহ গ্রন্থে আছে, আর সূরা মারইয়ামের তাফসীরে তিনি তা আগেই এনেছেন। এখানে ৪৩:৭৪ আয়াতের লেখায় বর্ণনাটি পুরোটা বলা হয়েছে। তাই এ লেখা শুধু সেদিকে ইঙ্গিত করে সামনে এগোয়।"
+          },
+          {
+            "en": "Next comes a report from Abu Sa'id al-Khudri and Abu Hurayra (RA), which he says Muslim recorded. In Sahih Muslim 2837, the Prophet ﷺ says: \"A caller will call out: it is yours to be healthy and never fall ill, it is yours to live and never die, it is yours to be young and never grow old, and it is yours to live in ease and never fall into misery. And that is His word, Mighty and Majestic: 'And they will be called: that is the Garden; you have been made to inherit it for what you used to do'\" (7:43) (our translation).",
+            "bn": "এরপর আসে আবূ সাঈদ খুদরী ও আবূ হুরাইরা (রাঃ)-এর একটি বর্ণনা, যা তাঁর কথায় মুসলিম বর্ণনা করেছেন। সহীহ মুসলিমের ২৮৩৭ নম্বরে নবী ﷺ বলেন: \"একজন ঘোষক ঘোষণা দেবে: তোমাদের জন্য রইল সুস্থ থাকা, আর কখনো অসুস্থ হবে না। তোমাদের জন্য রইল বেঁচে থাকা, আর কখনো মরবে না। তোমাদের জন্য রইল যৌবন, আর কখনো বুড়ো হবে না। তোমাদের জন্য রইল সুখে থাকা, আর কখনো দুর্দশায় পড়বে না। এটাই মহান আল্লাহর বাণী: 'তাদের ডেকে বলা হবে, এই সেই জান্নাত, তোমরা যা করতে তার বিনিময়ে যার উত্তরাধিকারী তোমাদের করা হয়েছে'\" (৭:৪৩) (আমাদের অনুবাদ)।"
+          },
+          {
+            "en": "Ibn Kathir's own text, through 'Abd ar-Razzaq, words it slightly differently: it will be said to the people of the Garden, where Muslim's page has a caller will call out, with small differences in two verbs and the last two promises in the other order. The quotation above follows Muslim's page. Ibn Kathir then relays two more reports. One, from Abu Hurayra through Abu Bakr ibn Abi Dawud, concerns what the one who fears Allah finds in the Garden. The other, from Jabir through at-Tabarani, Ibn Marduya and al-Bazzar, concerns whether the people of the Garden sleep. Ibn Kathir grades neither, so both are mentioned here and not quoted.",
+            "bn": "আবদুর রাযযাকের সূত্রে আনা ইবনু কাসীরের নিজের পাঠে শব্দ সামান্য আলাদা। মুসলিমের পাতায় যেখানে আছে 'একজন ঘোষক ঘোষণা দেবে', সেখানে তাঁর পাঠে 'জান্নাতবাসীদের বলা হবে'। দুটি ক্রিয়ার রূপেও সামান্য তফাত, আর শেষ দুটি প্রতিশ্রুতির ক্রম উল্টো। ওপরের উদ্ধৃতি মুসলিমের পাতা অনুসারে। এরপর ইবনু কাসীর আরও দুটি বর্ণনা আনেন। একটি আবূ হুরাইরা (রাঃ) থেকে, আবূ বকর ইবনু আবী দাউদের সূত্রে। বিষয়: আল্লাহকে যে ভয় করে, জান্নাতে সে কী পাবে। অন্যটি জাবির (রাঃ) থেকে, তাবারানী, ইবনু মারদুওয়াই ও বাযযারের সূত্রে। বিষয়: জান্নাতবাসীরা ঘুমাবে কি না। ইবনু কাসীর এ দুটির কোনোটির মান বলেননি, তাই এখানে কেবল উল্লেখ রইল, উদ্ধৃতি নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Drawn Away From the Blaze",
+          "bn": "জাহীম থেকে সরিয়ে আনা"
+        },
+        "p": [
+          {
+            "en": "Wa-waqahum 'adhab al-jahim: and He has shielded them from the punishment of the Blaze. The verb waqa, to guard or ward off, comes from the same root, w-q-y, as al-muttaqin, the God-conscious of 44:51. Ibn Kathir reads the clause as an addition: along with this great, lasting bliss He shielded them, kept them safe, rescued them and drew them away from the painful punishment in the depths of the Blaze. So, he says, they gained what they sought and were saved from what they feared.",
+            "bn": "ওয়া ওয়াকাহুম আযাবাল জাহীম: আর তিনি তাদের জ্বলন্ত আগুনের শাস্তি থেকে রক্ষা করেছেন। ওয়াকা ক্রিয়ার অর্থ বাঁচানো, আগলে রাখা। ৪৪:৫১ আয়াতের আল-মুত্তাকীন, অর্থাৎ মুত্তাকীরা, যে ধাতু থেকে এসেছে, এ ক্রিয়াও সেই ওয়াও-কাফ-ইয়া ধাতু থেকে। ইবনু কাসীর অংশটিকে পড়েন বাড়তি দান হিসেবে। এই বিশাল ও স্থায়ী নিয়ামতের সাথে তিনি তাদের রক্ষা করেছেন, নিরাপদ রেখেছেন, উদ্ধার করেছেন, আর জাহীমের গভীর স্তরের কষ্টদায়ক শাস্তি থেকে দূরে সরিয়ে নিয়েছেন। তাঁর কথায়, এভাবে তারা যা চেয়েছিল তা পেল, আর যার ভয় ছিল তা থেকে বেঁচে গেল।"
+          },
+          {
+            "en": "Al-Muyassar gives the reason in two words: He shielded these God-conscious ones from the Blaze tafaddulan wa-ihsanan, as a favour and a kindness from Him. That runs straight into 44:57, a bounty from your Lord; that is the great attainment. Ma'arif al-Qur'an adds something the verse leaves unsaid. The people of the Fire, it says, also die only the first death. For them, knowing that they will live on in punishment makes it worse, while for the people of the Garden, knowing that it is forever deepens a joy that never lessens.",
+            "bn": "মুয়াসসার কারণটা বলে দুই শব্দে: এই মুত্তাকীদের তিনি জাহীম থেকে রক্ষা করেছেন তাফাদ্দুলান ওয়া ইহসানান, নিজের অনুগ্রহ ও দয়া থেকে। কথাটি সোজা গিয়ে মেলে ৪৪:৫৭ আয়াতে: তোমার রবের অনুগ্রহ, এটাই মহাসাফল্য। মাআরিফুল কুরআন এমন একটি কথা যোগ করে, যা আয়াতে খোলাখুলি বলা নেই। তার কথা, জাহান্নামবাসীরাও কেবল প্রথম মৃত্যুই ভোগ করবে। তবে শাস্তির মধ্যেই বেঁচে থাকতে হবে, এই জানাটা তাদের কষ্ট আরও বাড়াবে। আর জান্নাতবাসীদের বেলায়, সবকিছু চিরকালের, এই জানাটা তাদের আনন্দ আরও গভীর করবে, যে আনন্দ কখনো কমবে না।"
+          },
+          {
+            "en": "The verse describes two outcomes in the Hereafter, and names the second only as something the God-conscious are spared. It names no living person or community as bound for either, and licenses no one to assign anyone to the Fire. What it leaves with the reader is a death still ahead: the first, and for the people of the Garden the last. The commentators differ over a particle, not over what lies past it. The time to prepare for that first death is the life still being lived before it.",
+            "bn": "আয়াতটি আখিরাতের দুটি পরিণতির কথা বলে। দ্বিতীয়টির নাম আসে কেবল এমন জিনিস হিসেবে, যা থেকে মুত্তাকীদের বাঁচানো হয়েছে। জীবিত কোনো মানুষ বা সম্প্রদায়কে আয়াতটি কোনো পরিণতির জন্য চিহ্নিত করে না। কাউকে জাহান্নামি ঘোষণা করার অনুমতিও কাউকে দেয় না। পাঠকের হাতে আয়াতটি রেখে যায় সামনে অপেক্ষমাণ একটি মৃত্যু: প্রথম মৃত্যু, আর জান্নাতবাসীদের জন্য শেষ মৃত্যুও। তাফসীরকারদের মতভেদ একটি ছোট শব্দ নিয়ে, তার ওপারে যা আছে তা নিয়ে নয়। সেই প্রথম মৃত্যুর প্রস্তুতির সময় হলো তার আগের এই জীবন, যা এখনো চলছে।"
+          }
+        ]
+      }
+    ]
+  },
   "44:58": {
     "sections": [
       {
