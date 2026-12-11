@@ -56243,6 +56243,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Look at the night sky as the beauty, guard and guide that Allah set there, and seek from the stars nothing He did not place in them.",
     "lessonBn": "রাতের আকাশকে দেখুন আল্লাহর রাখা সৌন্দর্য, পাহারা আর পথনির্দেশ হিসেবে, আর তারার কাছে এমন কিছু খুঁজবেন না যা তিনি সেখানে রাখেননি।"
+  },
+  "66:10": {
+    "reflectionEn": "Two women lived inside two prophets' homes. They ate and slept beside Nuh and Lut, day and night. The Qur'an calls their husbands two of Our righteous servants, and still it says of the wives: they betrayed them. Not in the marriage bed, but in faith. One told people her husband was mad; the other pointed his guests out to the men of the town. When the reckoning came, the rank of those two husbands could not shield them, and they were told to enter the Fire with all who enter. Nearness to good people is a gift, never a substitute. So I ask what I lean on that is not my own faith: a family name, a teacher, a pious friend, the mosque I sit in.",
+    "reflectionBn": "দুজন নারী থাকত দুই নবীর ঘরে। দিনরাত নূহ ও লূতের পাশে খেত, ঘুমাত। কুরআন তাদের স্বামীদের বলছে আমার দুই নেককার বান্দা, তবু স্ত্রীদের সম্পর্কে বলছে: তারা খিয়ানত করেছিল। দাম্পত্যের বিছানায় নয়, ঈমানে। একজন লোকজনকে বলত, তার স্বামী পাগল। অন্যজন স্বামীর মেহমানদের খবর পৌঁছে দিত শহরের লোকদের কাছে। হিসাবের দিন ওই দুই স্বামীর মর্যাদা তাদের বাঁচাতে পারেনি। তাদের বলা হলো, প্রবেশকারীদের সঙ্গে আগুনে প্রবেশ করো। ভালো মানুষের কাছাকাছি থাকা এক নিয়ামত, কিন্তু নিজের ঈমানের বদলি নয়। তাই নিজেকে জিজ্ঞেস করি, নিজের ঈমান ছাড়া আর কীসের উপর আমি ভরসা করে বসে আছি? বংশের নাম, কোনো উস্তাদ, কোনো দ্বীনদার বন্ধু, নাকি যে মসজিদে বসি সেটা?",
+    "pointsEn": [
+      "Whose goodness am I quietly counting on to carry me: a parent, a spouse, a teacher, a community?",
+      "These two women lived closest to the message and still refused it. Where has being used to religion made me deaf to it?",
+      "Do I keep the trust of the people I live with, their private matters and the guests who come to them, or do I carry it out of the house?",
+      "When someone I love does not share my faith, do I take it as my own failure, or remember that two righteous prophets could not answer for their own wives?",
+      "If no one I am attached to could vouch for me, what would my faith look like on its own?"
+    ],
+    "pointsBn": [
+      "কার নেকির উপর ভর করে আমি চুপচাপ পার হয়ে যাওয়ার আশা করছি? মা-বাবা, জীবনসঙ্গী, উস্তাদ, নাকি কোনো জামাত?",
+      "এই দুই নারী বার্তার সবচেয়ে কাছে থেকেও তা ফিরিয়ে দিয়েছিল। দ্বীনের সঙ্গে অভ্যস্ত হয়ে যাওয়া কোথায় আমাকে দ্বীনের কথা শুনতে বধির করে দিয়েছে?",
+      "যাদের সঙ্গে এক ঘরে থাকি, তাদের গোপন কথা আর তাদের কাছে আসা মেহমানদের আমানত কি আমি রক্ষা করি, নাকি ঘরের কথা বাইরে নিয়ে যাই?",
+      "প্রিয় কেউ আমার ঈমানের সঙ্গী না হলে আমি কি একে নিজের ব্যর্থতা ধরে নিই, নাকি মনে রাখি, দুই নেককার নবীও নিজেদের স্ত্রীর দায় নিতে পারেননি?",
+      "যাদের সঙ্গে আমি জড়িয়ে আছি, তাদের কেউ যদি আমার পক্ষে সাক্ষ্য দিতে না পারে, তবে একা আমার ঈমান দেখতে কেমন হবে?"
+    ],
+    "lessonEn": "Closeness to righteous people cannot stand in for your own faith; keep the trust of your home and answer for your own belief.",
+    "lessonBn": "নেককার মানুষের সান্নিধ্য নিজের ঈমানের জায়গা নিতে পারে না; ঘরের আমানত রক্ষা করুন, আর নিজের ঈমানের জবাব নিজেই দেওয়ার জন্য তৈরি থাকুন।"
   }
 };
 

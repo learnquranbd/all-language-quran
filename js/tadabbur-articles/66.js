@@ -451,6 +451,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "66:10": {
+    "sections": [
+      {
+        "h": {
+          "en": "An Example Struck for Disbelievers",
+          "bn": "কাফিরদের জন্য পেশ করা দৃষ্টান্ত"
+        },
+        "p": [
+          {
+            "en": "Daraba Allahu mathalan lil-ladhina kafaru: Allah has struck an example for those who disbelieved. The verse comes straight after 66:9, where the Prophet ﷺ is told to strive against the disbelievers and the hypocrites, and straight before 66:11, which sets Pharaoh's wife as an example for those who believed. At-Tabari reads the example broadly: it is struck for those who disbelieved among people and the rest of creation. The example itself is two women, the wife of Nuh (AS) and the wife of Lut (AS).",
+            "bn": "দারাবাল্লাহু মাসালান লিল্লাযীনা কাফারু: যারা কুফরি করেছে, তাদের জন্য আল্লাহ একটি দৃষ্টান্ত পেশ করেছেন। এর ঠিক আগে ৬৬:৯ আয়াতে নবী ﷺ-কে কাফির ও মুনাফিকদের বিরুদ্ধে জিহাদ করতে বলা হয়েছে। ঠিক পরে ৬৬:১১ আয়াতে ঈমানদারদের জন্য দৃষ্টান্ত হিসেবে আসছে ফেরাউনের স্ত্রীর কথা। তাবারী দৃষ্টান্তটিকে বিস্তৃত অর্থে নেন: মানুষ ও বাকি সৃষ্টির মধ্যে যারাই কুফরি করেছে, সবার জন্য এটি। আর দৃষ্টান্ত হলো দুজন নারী, নূহ (আঃ)-এর স্ত্রী আর লূত (আঃ)-এর স্ত্রী।"
+          },
+          {
+            "en": "What exactly is the example meant to show? Ibn Kathir answers at the very start of his comment. It concerns the disbelievers in their mixing with the Muslims and living among them, and it shows that none of this will profit them or avail them with Allah if faith is not present in their hearts. The Muyassar frames it the same way, naming the disbelievers' mixing with the Muslims, their nearness to them and their living alongside them, none of which benefits them because they disbelieved in Allah.",
+            "bn": "দৃষ্টান্তটি ঠিক কী দেখাতে চায়? ইবন কাসীর তাঁর আলোচনার শুরুতেই জবাব দেন। কথাটা সেই কাফিরদের নিয়ে, যারা মুসলিমদের সঙ্গে মেলামেশা করে, তাদের মধ্যে বসবাস করে। অন্তরে ঈমান না থাকলে এসবের কিছুই আল্লাহর কাছে তাদের কাজে আসবে না, কোনো উপকারও করবে না। মুয়াসসারও একই কাঠামোয় বলে। মুসলিমদের সঙ্গে মেলামেশা, তাদের কাছাকাছি থাকা, তাদের সঙ্গে জীবন কাটানো, এর কোনোটাই তাদের উপকারে আসে না, কারণ তারা আল্লাহর সঙ্গে কুফরি করেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wives of Two Righteous Servants",
+          "bn": "দুই নেককার বান্দার স্ত্রী"
+        },
+        "p": [
+          {
+            "en": "Kanata tahta 'abdayni min 'ibadina salihayn: the two were under two of Our servants, righteous ones. At-Tabari and as-Sa'di both name the two servants plainly as Nuh and Lut. Ibn Kathir fills in what 'under' meant: two prophets and messengers, with whom the women kept company night and day, who ate with them, slept beside them and lived with them in the closest companionship there is. The Muyassar says they were in the 'isma, the marriage bond, of two righteous servants.",
+            "bn": "কানাতা তাহতা আবদাইনি মিন ইবাদিনা সালিহাইন: তারা দুজন ছিল আমার বান্দাদের মধ্য থেকে দুই নেককার বান্দার অধীনে। তাবারী ও সা'দী দুজনেই স্পষ্ট বলেন, এই দুই বান্দা হলেন নূহ ও লূত। 'অধীনে' বলতে কী বোঝায়, ইবন কাসীর তা খুলে বলেন। তাঁরা ছিলেন দুজন নবী ও রাসূল। দিনরাত এই নারীরা তাঁদের সঙ্গে থাকত, তাঁরা একসঙ্গে খেতেন, এক বিছানায় শুতেন, যত ঘনিষ্ঠভাবে একসঙ্গে থাকা যায় তেমনভাবেই থাকতেন। মুয়াসসারের ভাষায়, তারা ছিল দুই নেককার বান্দার ইসমাতে, অর্থাৎ বিবাহবন্ধনে।"
+          },
+          {
+            "en": "Notice how the verse speaks of the husbands. Allah calls them two of Our servants and adds salihayn, righteous. Al-Qurtubi, on the next clause, says Nuh and Lut did not avail their wives anything despite their honour with Allah. Nothing in this verse, or in any commentary read for it, lays the women's choice at the prophets' door. The parable needs the husbands to be the best of men; that is its whole force. If even they could not shield a wife, no lesser tie will shield anyone.",
+            "bn": "স্বামীদের কথা আয়াত কীভাবে বলছে, খেয়াল করুন। আল্লাহ তাঁদের বলছেন 'আমার বান্দাদের মধ্যে দুজন', সঙ্গে জুড়ে দিচ্ছেন সালিহাইন, নেককার। পরের অংশের ব্যাখ্যায় কুরতুবী বলেন, আল্লাহর কাছে এত সম্মানিত হয়েও নূহ ও লূত স্ত্রীদের কোনো কাজে আসেননি। এ আয়াতে বা এর জন্য পড়া কোনো তাফসীরে স্ত্রীদের বেছে নেওয়া পথের দায় নবীদের উপর চাপানো হয়নি। দৃষ্টান্তটির শক্তিই এখানে যে স্বামীরা ছিলেন শ্রেষ্ঠ মানুষ। তাঁরাই যখন স্ত্রীকে রক্ষা করতে পারেননি, তখন এর চেয়ে দুর্বল কোনো সম্পর্ক কাউকে রক্ষা করবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Betrayal Not of the Bed",
+          "bn": "দাম্পত্যের খিয়ানত নয়"
+        },
+        "p": [
+          {
+            "en": "Then comes fa-khanatahuma: and they betrayed them. Before anything else, the commentators settle what this betrayal was not. Ibn Kathir says plainly that it does not mean indecency but religion, since the wives of the prophets are protected from falling into indecency out of the sanctity of the prophets, as he had set out in his commentary on Surat an-Nur. He then quotes Ibn 'Abbas (RA) on this very word: they did not commit zina. At-Tabari records ad-Dahhak saying that no wife of a prophet ever committed unchastity.",
+            "bn": "তারপর আসে ফাখানাতাহুমা: আর তারা দুজন তাঁদের সঙ্গে খিয়ানত করল। অন্য কিছুর আগে তাফসীরকারেরা পরিষ্কার করে দেন, এই খিয়ানত কী ছিল না। ইবন কাসীর সোজা বলেন, এখানে অশ্লীলতা উদ্দেশ্য নয়, উদ্দেশ্য দ্বীন। কারণ নবীদের মর্যাদার খাতিরে তাঁদের স্ত্রীরা অশ্লীলতায় জড়িয়ে পড়া থেকে সুরক্ষিত, যা তিনি সূরা নূরের তাফসীরে আগেই আলোচনা করেছেন। এরপর তিনি ঠিক এই শব্দের ব্যাখ্যায় ইবন আব্বাস (রাঃ)-এর কথা আনেন: তারা দুজন যিনা করেনি। তাবারী দাহহাকের উক্তি বর্ণনা করেন: কোনো নবীর স্ত্রী কখনো ব্যভিচার করেনি।"
+          },
+          {
+            "en": "As-Sa'di spells it out. The betrayal was in religion, in that they followed a religion other than their husbands', and that is what is meant, not a betrayal of lineage or of the marriage bed. No wife of a prophet ever fell into unchastity, he says, and Allah would never make the wife of any of His prophets unchaste. Al-Baghawi opens his comment with the same words from Ibn 'Abbas (RA). Al-Qurtubi, after giving them, adds that al-Qushayri reported this as the consensus of the commentators.",
+            "bn": "সা'দী কথাটা খোলাখুলি বলেন। খিয়ানত ছিল দ্বীনের ব্যাপারে: তারা স্বামীদের দ্বীন ছেড়ে অন্য দ্বীনের উপর ছিল। খিয়ানত বলতে এটাই বোঝানো হয়েছে, বংশ বা দাম্পত্য শয্যার খিয়ানত নয়। তাঁর ভাষায়, কোনো নবীর স্ত্রী কখনো ব্যভিচারে লিপ্ত হয়নি, আর আল্লাহ তাঁর কোনো নবীর স্ত্রীকে ব্যভিচারিণী বানাবেন, এমন হওয়ার নয়। বাগাভীও তাঁর ব্যাখ্যা শুরু করেন ইবন আব্বাস (রাঃ)-এর এই একই কথা দিয়ে। কুরতুবী কথাটি উল্লেখ করে যোগ করেন, কুশাইরীর বর্ণনামতে এ বিষয়ে মুফাসসিরদের ইজমা রয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Guests Exposed, a Prophet Mocked",
+          "bn": "মেহমানের খবর, নবীকে বিদ্রূপ"
+        },
+        "p": [
+          {
+            "en": "So what did the betrayal look like? The answer most of these commentaries carry is from Ibn 'Abbas (RA), which at-Tabari gives through two chains reaching Sulayman ibn Qays: Nuh's wife used to tell people that he was mad, and Lut's wife used to point out his guests. At-Tabari's own summary before the reports says the same: Nuh's wife was a disbeliever who told people her husband was mad, and Lut kept his guests hidden while she gave them away. Ibn Kathir and al-Qurtubi both carry this report too.",
+            "bn": "তাহলে খিয়ানতের চেহারাটা কেমন ছিল? এই তাফসীরগুলোর বেশিরভাগ যে জবাব এনেছে, তা ইবন আব্বাস (রাঃ)-এর। তাবারী সুলাইমান ইবন কাইস পর্যন্ত দুটি সনদে তা বর্ণনা করেন: নূহের স্ত্রী লোকদের বলত, তিনি পাগল। আর লূতের স্ত্রী তাঁর মেহমানদের খবর দিয়ে দিত। বর্ণনাগুলোর আগে তাবারী নিজের সারকথাতেও এটাই বলেন। নূহের স্ত্রী ছিল কাফির, লোকদের বলত তার স্বামী পাগল। আর লূত মেহমানদের গোপন রাখতেন, স্ত্রী তাদের ধরিয়ে দিত। ইবন কাসীর ও কুরতুবীও এই বর্ণনা এনেছেন।"
+          },
+          {
+            "en": "A second report from Ibn 'Abbas (RA), through al-'Awfi, which at-Tabari and Ibn Kathir both give, adds detail. Nuh's wife would watch for her husband's secret, and when anyone came to believe with Nuh she would inform the tyrants among his people. Lut's wife, whenever someone stayed with Lut as a guest, would tell the people of the city who did evil. Al-Baghawi adds how the signal was given: if a guest arrived by night she lit a fire, and if by day she made smoke. Al-Qurtubi gives the smoke as one view, introduced with 'it is said'.",
+            "bn": "আওফীর সূত্রে ইবন আব্বাস (রাঃ)-এর আরেকটি বর্ণনা তাবারী ও ইবন কাসীর দুজনেই এনেছেন, তাতে আরও খুঁটিনাটি আছে। নূহের স্ত্রী স্বামীর গোপন কথার খোঁজ রাখত। কেউ নূহের সঙ্গে ঈমান আনলেই সে তাঁর কওমের জালিম নেতাদের জানিয়ে দিত। আর লূতের কাছে কেউ মেহমান হয়ে এলেই তাঁর স্ত্রী শহরের সেই লোকদের খবর দিত, যারা মন্দ কাজে লিপ্ত ছিল। সংকেত কীভাবে দেওয়া হতো, বাগাভী তা যোগ করেন: রাতে মেহমান এলে সে আগুন জ্বালাত, দিনে এলে ধোঁয়া দিত। কুরতুবী ধোঁয়ার কথাটি আনেন 'বলা হয়' দিয়ে, একটি মত হিসেবে।"
+          },
+          {
+            "en": "One answer deserves to be kept for its honesty. At-Tabari records that Abu Mu'awiya al-Bajali asked Sa'id ibn Jubayr what the betrayal of Lut's wife and Nuh's wife had been. Sa'id said that Lut's wife used to point out the guests; as for Nuh's wife, he had no knowledge of her. Ibn Kathir, by contrast, lists Sa'id among those who said the same as al-'Awfi's report, which covers both women. The two sources do not line up here, and the plain admission in at-Tabari is worth keeping beside the fuller account.",
+            "bn": "একটি জবাব তার সততার জন্য মনে রাখার মতো। তাবারী বর্ণনা করেন, আবু মুআবিয়া আল-বাজালী সাঈদ ইবন জুবাইরকে জিজ্ঞেস করেছিলেন, লূতের স্ত্রী আর নূহের স্ত্রীর খিয়ানত কী ছিল। সাঈদ বললেন, লূতের স্ত্রী মেহমানদের খবর দিয়ে দিত। আর নূহের স্ত্রীর ব্যাপারে তাঁর কিছু জানা নেই। অন্যদিকে ইবন কাসীর সাঈদকে সেই আলেমদের মধ্যে গণ্য করেন, যারা আওফীর বর্ণনার মতোই বলেছেন, আর সে বর্ণনায় দুই নারীর কথাই আছে। দুই সূত্র এখানে মেলে না। তাবারীর বর্ণনায় এই খোলামেলা স্বীকারোক্তি বিস্তারিত বিবরণের পাশে রেখে দেওয়ার মতো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Open Disbelief or Hidden Hypocrisy",
+          "bn": "প্রকাশ্য কুফর, না গোপন নিফাক"
+        },
+        "p": [
+          {
+            "en": "Behind those acts, what was the betrayal itself? Here the reports divide. 'Ikrima, in at-Tabari, says simply that it was in religion, and in a second report that the two were mushrikatayn, associating partners with Allah. Ad-Dahhak, also in at-Tabari, says they opposed the religion of the Prophet and disbelieved in Allah. Al-'Awfi's report from Ibn 'Abbas (RA) says they were not on their husbands' religion. The Muyassar agrees: the betrayal was in religion, for the two were disbelievers.",
+            "bn": "এসব কাজের পেছনে আসল খিয়ানতটা কী ছিল? এখানে বর্ণনাগুলো দুই ভাগ হয়ে যায়। তাবারীর বর্ণনায় ইকরিমা শুধু বলেন, খিয়ানত ছিল দ্বীনে। আরেক বর্ণনায় তিনি বলেন, তারা দুজন ছিল মুশরিক, আল্লাহর সঙ্গে শরিক করত। তাবারীতেই দাহহাক বলেন, তারা নবীর দ্বীনের বিরোধী ছিল, আল্লাহর সঙ্গে কুফরি করত। আওফীর সূত্রে ইবন আব্বাস (রাঃ)-এর বর্ণনা বলে, তারা স্বামীদের দ্বীনের উপর ছিল না। মুয়াসসারও একমত: খিয়ানত ছিল দ্বীনে, কারণ তারা দুজন ছিল কাফির।"
+          },
+          {
+            "en": "A second view makes the betrayal hidden. Al-Baghawi gives al-Kalbi: the two concealed hypocrisy and showed faith. Al-Qurtubi lists the same as a view introduced with 'it is said': they were hypocrites. He also gives ad-Dahhak's view that the betrayal was tale-bearing: when Allah revealed something to the two prophets, the wives leaked it to the polytheists. Ma'arif al-Qur'an joins the two, saying they opposed their husbands in religion and secretly sided with the unbelievers. The commentators agree that the betrayal lay in religion and differ on its shape.",
+            "bn": "দ্বিতীয় মত অনুযায়ী খিয়ানতটা ছিল লুকানো। বাগাভী কালবীর কথা আনেন: তারা দুজন মনে নিফাক গোপন রাখত আর বাইরে ঈমান দেখাত। কুরতুবীও 'বলা হয়' দিয়ে একই মত উল্লেখ করেন: তারা ছিল মুনাফিক। তিনি দাহহাকের আরেকটি মতও আনেন, খিয়ানত ছিল চোগলখুরি। আল্লাহ দুই নবীর কাছে কিছু ওহি পাঠালে স্ত্রীরা তা মুশরিকদের কাছে ফাঁস করে দিত। মাআরিফুল কুরআন দুটোকে মিলিয়ে বলে, দ্বীনের ব্যাপারে তারা স্বামীদের বিরোধিতা করত আর গোপনে কাফির-মুশরিকদের পক্ষ নিত। খিয়ানত যে দ্বীনে ছিল, তাতে তাফসীরকারেরা একমত। মতভেদ তার ধরন নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nearness That Could Not Save",
+          "bn": "যে নৈকট্য বাঁচাতে পারেনি"
+        },
+        "p": [
+          {
+            "en": "Fa-lam yughniya 'anhuma mina Allahi shay'a: so the two availed them nothing against Allah. At-Tabari explains that Nuh and Lut did not avail their wives anything against Allah when He punished them for betraying their husbands, and it did not profit the women that their husbands were prophets. He adds that the people of interpretation said the same, and gives Qatada: these are the wives of two of Allah's prophets; when they disobeyed their Lord, their husbands could avail them nothing against Allah.",
+            "bn": "ফালাম ইউগনিয়া আনহুমা মিনাল্লাহি শাইআ: আল্লাহর মোকাবিলায় তাঁরা দুজন তাদের কোনো কাজে এলেন না। তাবারী ব্যাখ্যা করেন, স্বামীদের সঙ্গে খিয়ানতের কারণে আল্লাহ যখন তাদের শাস্তি দিলেন, নূহ ও লূত তখন স্ত্রীদের কোনো কাজেই আসেননি। স্বামীরা নবী ছিলেন, এতে তাদের কোনো লাভ হয়নি। তিনি যোগ করেন, তাফসীরের আলেমরাও এমনই বলেছেন, আর কাতাদার কথা আনেন: এরা আল্লাহর দুই নবীর স্ত্রী। যখন তারা রবের নাফরমানি করল, তাদের স্বামীরা আল্লাহর মোকাবিলায় তাদের কোনো কাজে আসতে পারলেন না।"
+          },
+          {
+            "en": "Al-Qurtubi draws out the principle. Allah struck this example, he says, to alert people that in the Hereafter none avails another, whether a near relative or an in-law, once religion has divided them; and that punishment is averted by obedience, not by wasila, a connection people lean on. Al-Baghawi puts it as a door closed: by this verse Allah cut off the hope of everyone who commits sins that someone else's righteousness will benefit him. The Muyassar says it of the righteous in general: nearness to prophets and the righteous profits nothing alongside bad deeds.",
+            "bn": "কুরতুবী এখান থেকে মূলনীতিটা বের করে আনেন। তাঁর মতে আল্লাহ এ দৃষ্টান্ত দিয়েছেন সতর্ক করার জন্য। দ্বীন যখন দুজনকে আলাদা করে দেয়, তখন আখিরাতে কেউ কারও কাজে আসে না, সে রক্তের আত্মীয় হোক বা বিয়ের সূত্রে আত্মীয়। শাস্তি ঠেকে আনুগত্য দিয়ে, ওসিলা দিয়ে নয়, অর্থাৎ এমন সম্পর্ক দিয়ে নয় যার উপর মানুষ ভরসা করে। বাগাভী কথাটা বলেন দরজা বন্ধ করার ভঙ্গিতে: এ আয়াত দিয়ে আল্লাহ গুনাহে লিপ্ত প্রত্যেকের সেই আশা কেটে দিয়েছেন যে অন্যের নেকি তার উপকারে আসবে। মুয়াসসার কথাটা সব নেককারের বেলায় বলে: মন্দ আমলের সঙ্গে নবী ও নেককারদের নৈকট্য কোনো কাজে আসে না।"
+          },
+          {
+            "en": "Qatada, in a second report in at-Tabari, sets the two halves of the passage side by side: the righteousness of these two men did not avail these two women at all, and Pharaoh's wife was not harmed by Pharaoh's disbelief. As-Sa'di reads the pair of examples the same way. A disbeliever's tie to a believer, and his nearness to him, profits him nothing; and a believer's tie to a disbeliever harms him nothing so long as he does what is required of him. The second half belongs to 66:11. This verse carries the first.",
+            "bn": "তাবারীতে কাতাদার আরেকটি বর্ণনা এই অংশের দুই দিক পাশাপাশি রাখে। এই দুই পুরুষের নেককারি এই দুই নারীর কোনো কাজে আসেনি, আর ফেরাউনের কুফরি তার স্ত্রীর কোনো ক্ষতি করেনি। সা'দীও দুই দৃষ্টান্তকে এভাবেই পড়েন। মুমিনের সঙ্গে কাফিরের সম্পর্ক আর নৈকট্য কাফিরের কোনো উপকার করে না। আবার কাফিরের সঙ্গে সম্পর্ক মুমিনের কোনো ক্ষতি করে না, যতক্ষণ সে নিজের উপর যা ফরজ তা পালন করে। দ্বিতীয় দিকটি ৬৬:১১ আয়াতের। এ আয়াত বহন করে প্রথমটি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Hint Closer to Home",
+          "bn": "ঘরের কাছের ইঙ্গিত"
+        },
+        "p": [
+          {
+            "en": "Whom was the warning for? Ibn Kathir and the Muyassar point it at disbelievers who live among Muslims. As-Sa'di adds, with care, that it is as though there were in it a hint and a warning to the wives of the Prophet ﷺ against disobedience: that their tie to him would not profit them alongside wrongdoing. The verse sits in a surah where 66:4 addresses two of his wives directly. As-Sa'di frames this only as a hint, with 'as though', and it is best read with the same restraint.",
+            "bn": "সতর্কবার্তাটি কাদের জন্য? ইবন কাসীর ও মুয়াসসার এর লক্ষ্য বলেন সেই কাফিরদের, যারা মুসলিমদের মধ্যে বসবাস করে। সা'দী সাবধানে যোগ করেন, এতে যেন নবী ﷺ-এর স্ত্রীদের জন্যও নাফরমানির ব্যাপারে একটি ইঙ্গিত ও সতর্কতা আছে: অন্যায় করলে তাঁর সঙ্গে তাঁদের সম্পর্ক কোনো কাজে আসবে না। আয়াতটি এমন এক সূরায়, যেখানে ৬৬:৪ আয়াতে তাঁর দুই স্ত্রীকে সরাসরি সম্বোধন করা হয়েছে। সা'দী একে শুধু ইঙ্গিত হিসেবে বলেছেন, 'যেন' শব্দ দিয়ে। পাঠকেরও উচিত একই সংযম নিয়ে তা পড়া।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an widens the point to every household. The wives of the saints and the prophets, it says, should not carelessly take it for granted that they will be saved on account of their husbands, nor should the wife of a disbeliever think that his disbelief will harm her; every person, man or woman, should be concerned with their own faith and deeds. Al-Qurtubi also mentions, introduced only with 'it is said' and given no source, a report about the disbelievers of Makka and the Prophet's ﷺ intercession. It is left aside here.",
+            "bn": "মাআরিফুল কুরআন কথাটা প্রতিটি পরিবারের দিকে ছড়িয়ে দেয়। আওলিয়া ও নবীদের স্ত্রীরা যেন নিশ্চিন্তে ধরে না নেন যে স্বামীদের কারণে তাঁরা নাজাত পেয়ে যাবেন। আবার কাফিরের স্ত্রীও যেন না ভাবেন, স্বামীর কুফরি তাঁর ক্ষতি করবে। নারী হোক বা পুরুষ, প্রত্যেককে নিজের ঈমান ও আমল নিয়ে চিন্তিত থাকতে হবে। কুরতুবী শুধু 'বলা হয়' দিয়ে, কোনো সূত্র ছাড়া, মক্কার কাফিরদের আর নবী ﷺ-এর শাফাআত নিয়ে একটি বর্ণনার উল্লেখ করেন। সেটি এখানে বাদ রাখা হলো।"
+          },
+          {
+            "en": "This needs saying plainly. The two women are condemned in the verse for disbelief and for betraying their husbands' mission, not for being women or wives. The verse describes what it describes about two people of the past, and it licenses nothing against any living person or community: no suspicion of wives, no contempt for families divided by faith, and no verdict on anyone whose spouse does not share their belief. The judgement on these two was Allah's, given in His Book; it does not pass into the hands of readers.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতে এই দুই নারীর নিন্দা হয়েছে কুফরির জন্য, স্বামীদের দাওয়াতের সঙ্গে খিয়ানতের জন্য। নারী বা স্ত্রী হওয়ার কারণে নয়। আয়াত অতীতের দুজন মানুষ সম্পর্কে যা বলেছে, শুধু সেটুকুই বলেছে। কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে কিছু করার অনুমতি এতে নেই। স্ত্রীদের সন্দেহ করার অনুমতি নেই, ঈমানের প্রশ্নে বিভক্ত পরিবারকে তুচ্ছ করার অনুমতি নেই। যার জীবনসঙ্গী তার ঈমানের অংশীদার নয়, তার উপর রায় দেওয়ারও অনুমতি নেই। এই দুজনের বিচার আল্লাহর, তাঁর কিতাবে ঘোষিত। সে বিচার পাঠকের হাতে আসে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Entering With All Who Enter",
+          "bn": "সব প্রবেশকারীর সঙ্গে প্রবেশ"
+        },
+        "p": [
+          {
+            "en": "Wa qila udkhula an-nara ma'a ad-dakhilin: and it was said, enter the Fire, the two of you, with those who enter. At-Tabari explains that Allah will say this to them on the Day of Resurrection: enter, you two women, the fire of Jahannam with those who enter it. Al-Qurtubi also places it in the Hereafter, adding that it is just as will be said to the disbelievers of Makka and others. Ibn Kathir notes only that the words are said to the two women.",
+            "bn": "ওয়া কীলাদখুলান্নারা মাআদ দাখিলীন: আর বলা হলো, তোমরা দুজন প্রবেশকারীদের সঙ্গে আগুনে প্রবেশ করো। তাবারী ব্যাখ্যা করেন, কিয়ামতের দিন আল্লাহ তাদের এ কথা বলবেন: হে দুই নারী, জাহান্নামের আগুনে প্রবেশ করো, যারা তাতে প্রবেশ করছে তাদের সঙ্গে। কুরতুবীও একে আখিরাতের ঘটনা বলেন, আর যোগ করেন, মক্কার কাফির ও অন্যদেরও ঠিক এভাবেই বলা হবে। ইবন কাসীর শুধু উল্লেখ করেন, কথাটি বলা হয়েছে ওই দুই নারীকে।"
+          },
+          {
+            "en": "The last words carry the weight of the parable. A prophet's wife, who had lived at the centre of his mission, is given no separate door and no special place; she enters with the dakhilin, the crowd of all who enter. The marriage that defined her in this world is not mentioned in the sentence that decides her end. None of the commentaries read for this verse attaches a sound hadith to it, and none is quoted here.",
+            "bn": "দৃষ্টান্তের পুরো ভার শেষ কথাগুলোতে। যে নারী একজন নবীর দাওয়াতের একেবারে কেন্দ্রে বাস করেছে, তার জন্য আলাদা কোনো দরজা নেই, বিশেষ কোনো জায়গা নেই। সে প্রবেশ করে দাখিলীনের সঙ্গে, প্রবেশকারী সেই গোটা ভিড়ের সঙ্গে। দুনিয়াতে যে বিয়ে ছিল তার পরিচয়, তার পরিণতি স্থির করা বাক্যে সে বিয়ের কোনো উল্লেখই নেই। এ আয়াতের জন্য পড়া কোনো তাফসীর এর সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি, তাই এখানে কোনো হাদীস উদ্ধৃত হয়নি।"
+          },
+          {
+            "en": "So the verse leaves its reader with a plain question rather than a comfortable one. Not whose household am I in, or whose company do I keep, but what do I believe, and what do I do with it. The best company on earth is a mercy, and the believers around a person can teach, remind and pray for them. They cannot believe on that person's behalf. Two righteous prophets could not do it for the women closest to them.",
+            "bn": "তাই আয়াত পাঠকের হাতে আরামদায়ক নয়, সোজা একটি প্রশ্ন তুলে দেয়। আমি কার ঘরের মানুষ, কার সঙ্গে চলাফেরা করি, প্রশ্ন সেটা নয়। প্রশ্ন হলো, আমি কী বিশ্বাস করি আর সে বিশ্বাস নিয়ে কী করি। দুনিয়ার সেরা সঙ্গও আল্লাহর রহমত। আশপাশের মুমিনরা শেখাতে পারেন, মনে করিয়ে দিতে পারেন, দোয়া করতে পারেন। কিন্তু কারও হয়ে তাঁরা ঈমান আনতে পারেন না। দুই নেককার নবীও তাঁদের সবচেয়ে কাছের নারীদের জন্য তা পারেননি।"
+          }
+        ]
+      }
+    ]
+  },
   "66:12": {
     "sections": [
       {
