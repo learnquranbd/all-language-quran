@@ -54809,6 +54809,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "See the ease that carries things, ships, clouds and stars, as given by Allah, and let it make His promise of the Day of Recompense more certain to you.",
     "lessonBn": "যে সহজতায় জাহাজ, মেঘ আর তারা বয়ে চলে, তাকে আল্লাহর দান হিসেবে দেখুন, আর তা দিয়ে প্রতিফল দিবসের প্রতিশ্রুতিকে নিজের কাছে আরও নিশ্চিত করে তুলুন।"
+  },
+  "51:24-25": {
+    "reflectionEn": "Strangers come to a door and say peace. The man of the house answers with a peace of his own, fuller than theirs, and in the same breath says he does not know who they are. In the next verse he goes to fetch the best he has. He does not wait to learn their names before he honours them. The Qur'an calls them honoured guests, and the commentators differ over who did the honouring, Allah or Ibrahim. Perhaps the two readings meet. I think of the strangers in my own week: the new neighbour, the face at the mosque, the visitor I did not expect. Do I return their greeting in full, and do I treat them as honoured before I know who they are?",
+    "reflectionBn": "অচেনা কয়েকজন দরজায় এসে সালাম দিল। ঘরের মানুষটি সালামের জবাব দিলেন, তাদের সালামের চেয়েও পূর্ণ করে। আর একই নিঃশ্বাসে বললেন, এদের তো চিনি না। পরের আয়াতেই তিনি উঠে যান ঘরের সেরা খাবার আনতে। নাম-পরিচয় জানার অপেক্ষা না করেই তিনি তাদের সম্মান দেখান। কুরআন তাদের বলেছে সম্মানিত মেহমান। কে তাদের সম্মানিত করেছিলেন, আল্লাহ নাকি ইবরাহীম (আঃ), এ নিয়ে তাফসীরকারদের মত ভিন্ন। হয়তো দুই অর্থ এক জায়গায় এসে মেলে। আমি ভাবি আমার নিজের সপ্তাহের অচেনা মানুষদের কথা। নতুন প্রতিবেশী, মসজিদে দেখা নতুন মুখ, অপ্রত্যাশিত অতিথি। আমি কি তাদের সালামের পুরো জবাব দিই? পরিচয় জানার আগেই কি তাদের সম্মানিত মানুষের মতো আপ্যায়ন করি?",
+    "pointsEn": [
+      "When someone greets me, do I return the greeting fully and warmly, or with the smallest reply that will pass?",
+      "Who came to my door, my table or my messages this month whom I treated as a stranger rather than a guest?",
+      "Do I wait to learn whether a person matters before deciding how much honour to show them?",
+      "When I am unsure about a newcomer, can I admit it honestly and still keep my courtesy whole?",
+      "What would it look like this week to serve a guest with my own hands instead of passing the task to someone else?"
+    ],
+    "pointsBn": [
+      "কেউ সালাম দিলে আমি কি আন্তরিকভাবে পুরো জবাব দিই, নাকি কোনোমতে দায় সারার মতো ছোট্ট একটা উত্তর দিই?",
+      "এ মাসে আমার দরজায়, দস্তরখানে বা মেসেজে কে এসেছিল, যাকে আমি মেহমান না ভেবে শুধু অচেনা লোক ভেবেছি?",
+      "কাউকে কতটা সম্মান দেখাব, তা ঠিক করার আগে কি আমি দেখে নিই মানুষটি কতটা গুরুত্বপূর্ণ?",
+      "নতুন কাউকে চিনতে না পারলে কি সে কথা সৎভাবে মেনে নিয়েও আমার ভদ্রতা পুরোপুরি বজায় রাখতে পারি?",
+      "এ সপ্তাহে অন্যের হাতে দায়িত্ব না দিয়ে নিজের হাতে কোনো মেহমানের খেদমত করলে সেটা দেখতে কেমন হবে?"
+    ],
+    "lessonEn": "Return every greeting with one as good or better, and honour the guest at your door before you know who they are.",
+    "lessonBn": "প্রতিটি সালামের জবাব দিন সমান বা আরও উত্তম করে, আর দরজায় আসা মেহমানকে সম্মান করুন তার পরিচয় জানার আগেই।"
   }
 };
 

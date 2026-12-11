@@ -1511,6 +1511,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "51:24-25": {
+    "sections": [
+      {
+        "h": {
+          "en": "From an Oath to a Visit",
+          "bn": "শপথের পরে এক আগমন"
+        },
+        "p": [
+          {
+            "en": "The surah has just sworn by the Lord of the heaven and the earth that what it promises is as true as the fact that you speak (51:23). Then it turns, without a pause, to a story: hal ataka hadithu dayfi Ibrahima al-mukramin, has the story of Ibrahim's honoured guests reached you? Two verses carry the opening of that visit. The guests enter and say salaman, peace, and Ibrahim (AS) answers salamun, peace, adding qawmun munkarun, a people unknown. That is six Arabic words in 51:24 and nine in 51:25.",
+            "bn": "সূরাটি এইমাত্র আকাশ ও পৃথিবীর রবের নামে শপথ করে বলেছে, যার প্রতিশ্রুতি দেওয়া হয়েছে তা ঠিক ততটাই সত্য, যতটা সত্য তোমাদের কথা বলা (৫১:২৩)। তারপর কোনো বিরতি ছাড়াই আসে একটি কাহিনি: হাল আতাকা হাদীসু দাইফি ইবরাহীমাল মুকরামীন, ইবরাহীমের সম্মানিত মেহমানদের খবর কি তোমার কাছে পৌঁছেছে? সেই আগমনের শুরুটুকু ধরা আছে দুই আয়াতে। মেহমানেরা ভেতরে এসে বলে সালামান, শান্তি। ইবরাহীম (আঃ) জবাবে বলেন সালামুন, শান্তি, আর সঙ্গে যোগ করেন কাওমুম মুনকারূন, অচেনা লোক। ৫১:২৪-এ আরবি শব্দ ছয়টি, ৫১:২৫-এ নয়টি।"
+          },
+          {
+            "en": "Why a story at this point? At-Tabari reads the verse as Allah speaking to the Prophet ﷺ and telling him that He will bring on those of his people who persist in error and in disbelief, and do not repent, what He brought on the nations before them. It also reminds Quraysh, he says, by telling them those nations' stories and what was done to them. Al-Qurtubi states the aim briefly: the story of Ibrahim (AS) is told to show that Allah destroys whoever denies His signs, as He did the people of Lut.",
+            "bn": "এখানে হঠাৎ কাহিনি কেন? তাবারীর ব্যাখ্যায় আল্লাহ এখানে নবী ﷺ-কে জানাচ্ছেন: তাঁর কওমের যারা গোমরাহিতে লেগে থাকবে, কুফরে অটল থাকবে আর তওবা করবে না, তাদের উপর তিনি তা-ই নামাবেন যা আগের জাতিগুলোর উপর নামিয়েছিলেন। তাবারী বলেন, এর মাধ্যমে কুরাইশকেও স্মরণ করানো হচ্ছে, সেই জাতিগুলোর কাহিনি আর তাদের পরিণতি শুনিয়ে। কুরতুবী উদ্দেশ্যটা বলেন সংক্ষেপে: ইবরাহীম (আঃ)-এর কাহিনি আনা হয়েছে এটা দেখাতে যে, যে আল্লাহর আয়াতকে মিথ্যা বলে, আল্লাহ তাকে ধ্বংস করেন, যেমন করেছিলেন লূতের কওমকে।"
+          },
+          {
+            "en": "The guests, as-Sa'di explains, were the angels whom Allah sent to destroy the people of Lut, with orders to pass by Ibrahim on the way, so they came to him in the form of guests. Ibn Kathir and al-Qurtubi both note that the story was told before, in Surah Hud and in al-Hijr; the parallel passages are 11:69 to 11:73 and 15:51 to 15:60. Ma'arif al-Qur'an heads its comment on 51:25 'Comforting the Messenger of Allah', so the same scene that warns the deniers also reaches the Prophet ﷺ as consolation.",
+            "bn": "সা'দী জানান, এই মেহমানেরা ছিলেন সেই ফেরেশতা, যাঁদের আল্লাহ পাঠিয়েছিলেন লূতের কওমকে ধ্বংস করতে। পথে ইবরাহীম (আঃ)-এর কাছে হয়ে যাওয়ার নির্দেশ ছিল তাঁদের প্রতি, তাই তাঁরা এলেন মেহমানের বেশে। ইবন কাসীর ও কুরতুবী দুজনেই মনে করিয়ে দেন, কাহিনিটি আগে সূরা হূদ ও সূরা হিজরে এসেছে। সমান্তরাল অংশগুলো হলো ১১:৬৯ থেকে ১১:৭৩ আর ১৫:৫১ থেকে ১৫:৬০। মাআরিফুল কুরআন ৫১:২৫-এর আলোচনার শিরোনাম দিয়েছে 'রাসূলুল্লাহর সান্ত্বনা'। অর্থাৎ যে দৃশ্য অস্বীকারকারীদের সতর্ক করে, সেই দৃশ্যই নবী ﷺ-এর কাছে পৌঁছায় সান্ত্বনা হয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hal Ataka, Asked or Told",
+          "bn": "হাল আতাকা: প্রশ্ন, নাকি খবর"
+        },
+        "p": [
+          {
+            "en": "The verse opens with a question, hal ataka, and the commentators differ over what kind of question it is. Al-Qurtubi's first gloss is a-lam ya'tika, has it not come to you? It is a question whose answer is taken for granted, meant to draw the listener in. As-Sa'di reads it the same way, a-ma ja'aka, has it not reached you, and says what the story holds: their strange and wondrous news, naba'uhum al-gharib al-'ajib. A story introduced like this asks for attention before it has said anything at all.",
+            "bn": "আয়াতটি শুরু হয় প্রশ্ন দিয়ে, হাল আতাকা। প্রশ্নটা কেমন, তা নিয়ে তাফসীরকারদের মত এক নয়। কুরতুবীর প্রথম ব্যাখ্যা: আলাম ইয়া'তিকা, তোমার কাছে কি আসেনি? উত্তর এখানে আগে থেকেই জানা, প্রশ্নের কাজ শুধু শ্রোতাকে কাছে টেনে আনা। সা'দীও একইভাবে পড়েন: আমা জাআকা, তোমার কাছে কি পৌঁছায়নি? আর তিনি বলে দেন কাহিনিতে কী আছে: তাঁদের অদ্ভুত, বিস্ময়কর খবর, নাবাউহুমুল গারীবুল আজীব। এভাবে যে কাহিনি শুরু হয়, তা কিছু বলার আগেই শ্রোতার মনোযোগ চেয়ে নেয়।"
+          },
+          {
+            "en": "Al-Qurtubi then records a second view under qila, it is said: hal here carries the sense of qad, indeed, so the verse informs rather than asks. The story of Ibrahim's guests has indeed reached you. He cites as a parallel 76:1, hal ata 'ala al-insani hinun min ad-dahr. At-Tabari spells out the address, has it reached you, O Muhammad, and al-Muyassar inserts ayyuha ar-rasul, O Messenger, after the opening words. On either reading the one first addressed is the Prophet ﷺ, and through him every later listener.",
+            "bn": "এরপর কুরতুবী 'বলা হয়' কথাটি দিয়ে দ্বিতীয় একটি মত আনেন: এখানে হাল শব্দটি কাদ অর্থে, অর্থাৎ নিশ্চয়ই। তাহলে আয়াতটি প্রশ্ন করছে না, খবর দিচ্ছে: ইবরাহীমের মেহমানদের কাহিনি নিশ্চয়ই তোমার কাছে পৌঁছেছে। নজির হিসেবে তিনি আনেন ৭৬:১, হাল আতা আলাল ইনসানি হীনুম মিনাদ দাহর। তাবারী সম্বোধনটা খুলে বলেন: হে মুহাম্মাদ, তোমার কাছে কি পৌঁছেছে? মুয়াসসার শুরুর শব্দের পরেই জুড়ে দেয় আইয়্যুহার রাসূল, হে রাসূল। যে অর্থই নেওয়া হোক, প্রথম সম্বোধিত নবী ﷺ, আর তাঁর মাধ্যমে পরের প্রত্যেক শ্রোতা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Honoured in Whose Eyes?",
+          "bn": "কার কাছে সম্মানিত?"
+        },
+        "p": [
+          {
+            "en": "The word that draws the most comment is al-mukramin, the honoured ones. Honoured by whom? One answer is Allah. Al-Qurtubi glosses it 'inda Allah, with Allah, and gives as proof 21:26, bal 'ibadun mukramun, rather, they are honoured servants, a verse about the angels. Al-Baghawi records the same view under qila: they were angels noble with Allah, and he quotes the same verse. Al-Muyassar holds both sides in one phrase: the guests whom he honoured, and they were among the noble angels, min al-mala'ika al-kiram.",
+            "bn": "সবচেয়ে বেশি আলোচনা হয়েছে আল-মুকরামীন শব্দটি নিয়ে, অর্থাৎ সম্মানিতরা। কার কাছে সম্মানিত? এক উত্তর: আল্লাহর কাছে। কুরতুবী এর ব্যাখ্যা দেন ইনদাল্লাহ, আল্লাহর কাছে। প্রমাণ হিসেবে আনেন ২১:২৬, বাল ইবাদুম মুকরামূন, বরং তাঁরা সম্মানিত বান্দা। আয়াতটি ফেরেশতাদের নিয়ে। বাগাভীও 'বলা হয়' দিয়ে একই মত উল্লেখ করেন: তাঁরা ছিলেন আল্লাহর কাছে সম্মানিত ফেরেশতা, আর তিনিও একই আয়াত উদ্ধৃত করেন। মুয়াসসার এক বাক্যে দুই দিকই ধরে রাখে: যে মেহমানদের তিনি সম্মান করেছিলেন, আর তাঁরা ছিলেন সম্মানিত ফেরেশতাদের অন্তর্ভুক্ত, মিনাল মালাইকাতিল কিরাম।"
+          },
+          {
+            "en": "The other answer is Ibrahim (AS). At-Tabari's own explanation is that Ibrahim and Sara served them in person, khadamahum bi-anfusihima. He then cites Mujahid, through Ibn Abi Najih: Ibrahim honoured them and told his household to bring them the calf. Al-Qurtubi gives Mujahid's reason as Ibrahim serving them himself, and al-Baghawi has the same from Mujahid. Al-Baghawi adds a view under qila: Ibrahim honoured them by hastening their meal and attending to them himself with a cheerful face, bi-talaqat al-wajh.",
+            "bn": "অন্য উত্তর: ইবরাহীম (আঃ)-এর কাছে। তাবারীর নিজের ব্যাখ্যা হলো, ইবরাহীম ও সারা নিজেরাই তাঁদের খেদমত করেছিলেন, খাদামাহুম বিআনফুসিহিমা। এরপর তিনি ইবন আবী নাজীহের সূত্রে মুজাহিদের কথা আনেন: ইবরাহীম তাঁদের সম্মান করলেন এবং ঘরের লোকদের বললেন তাঁদের জন্য বাছুর আনতে। কুরতুবী মুজাহিদের কারণটা দেন এভাবে: ইবরাহীম নিজ হাতে তাঁদের খেদমত করেছিলেন। বাগাভীও মুজাহিদ থেকে একই কথা আনেন। তিনি 'বলা হয়' দিয়ে আরেকটি মতও যোগ করেন: ইবরাহীম তাঁদের সম্মান করেছিলেন দ্রুত খাবার এনে, আর হাসিমুখে নিজে তাঁদের পাশে থেকে, বিতালাকাতিল ওয়াজহ।"
+          },
+          {
+            "en": "Two more views sit between these. Al-Baghawi records under qila that they were the guests of Ibrahim, the most generous of creation, and the guests of the generous are honoured. Ibn Kathir's gloss is brief: those for whom honour had been prepared, alladhina arsada lahum al-karama. Then there is Ibn 'Abbas, and here the two books differ. Al-Qurtubi has him say they were called honoured because they were ghayr madh'urin, not alarmed. Al-Baghawi, introducing it with ruwiya, it is narrated, has ghayr mad'uwwin: they came uninvited. Each is given here as its own book has it.",
+            "bn": "এ দুইয়ের মাঝামাঝি আরও দুটি মত আছে। বাগাভী 'বলা হয়' দিয়ে উল্লেখ করেন: তাঁরা ছিলেন ইবরাহীমের মেহমান, আর ইবরাহীম ছিলেন সৃষ্টির মধ্যে সবচেয়ে উদার। উদার মানুষের মেহমান তো সম্মানিতই হয়। ইবন কাসীরের ব্যাখ্যা ছোট: যাঁদের জন্য সম্মান আগে থেকেই প্রস্তুত রাখা হয়েছিল, আল্লাযীনা আরসাদা লাহুমুল কারামা। তারপর আছে ইবন আব্বাস (রাঃ)-এর কথা, আর এখানে দুই কিতাবের বর্ণনা আলাদা। কুরতুবীর বর্ণনায় তিনি বলেন, তাঁদের সম্মানিত বলা হয়েছে কারণ তাঁরা ছিলেন গাইরু মাযউরীন, ভীতসন্ত্রস্ত নন। বাগাভী 'বর্ণিত আছে' বলে আনেন গাইরু মাদউওয়ীন: তাঁরা এসেছিলেন দাওয়াত ছাড়াই। এখানে প্রত্যেকটি দেওয়া হলো তার নিজের কিতাবে যেমন আছে তেমনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Jug, the Basin, the Guest",
+          "bn": "জগ, গামলা আর মেহমান"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi follows Mujahid's view with a story. 'Abd al-Wahhab relates that 'Ali ibn 'Iyad told him he had harisa at home and asked what he thought of it. He said he thought very well of it, and 'Ali took him home. 'Ali called for his servant, who was out, and the next thing 'Abd al-Wahhab saw was 'Ali himself carrying the jug and the basin, a napkin over his shoulder. Dismayed, he protested. 'Ali answered: you are honoured with us, and the honoured one is served in person; look at hal ataka hadithu dayfi Ibrahima al-mukramin.",
+            "bn": "মুজাহিদের মতের পরে কুরতুবী একটি ঘটনা আনেন। আবদুল ওয়াহহাব বলেন, আলী ইবন ইয়াদ তাঁকে বললেন, ঘরে হারীসা আছে, কেমন মনে হয়? তিনি বললেন, খুব ভালো মনে হয়। আলী তাঁকে বাড়িতে নিয়ে গেলেন। ভেতরে গিয়ে খাদেমকে ডাকলেন, কিন্তু সে বাইরে ছিল। আবদুল ওয়াহহাব হঠাৎ দেখেন, আলী নিজেই জগ আর গামলা নিয়ে আসছেন, কাঁধে রুমাল। তিনি বিব্রত হয়ে আপত্তি করলেন। আলী বললেন, আপনি আমাদের কাছে সম্মানিত, আর সম্মানিত মেহমানের খেদমত করতে হয় নিজের হাতে। দেখুন আল্লাহর বাণী: হাল আতাকা হাদীসু দাইফি ইবরাহীমাল মুকরামীন।"
+          },
+          {
+            "en": "Ibn Kathir draws a legal note from the verse in one sentence. Imam Ahmad and a group of scholars, he writes, held that hosting the one who stops with you is obligatory, wujub ad-diyafa li-n-nazil, and the Sunna came with that, as the apparent sense of the revelation also shows. That is his report of their position, and this article adds no ruling of its own. Al-Baghawi closes his comment on 51:24 with a hadith he introduces with rawayna, we have narrated, without naming a collection.",
+            "bn": "ইবন কাসীর এ আয়াত থেকে এক বাক্যে একটি ফিকহি কথা টানেন। তিনি লেখেন, ইমাম আহমাদ ও আলেমদের একটি দল মনে করেছেন, যে মেহমান আপনার কাছে এসে ওঠে তার আপ্যায়ন করা ওয়াজিব, উজূবুদ দিয়াফাতি লিন নাযীল। সুন্নাহও এ কথাই এনেছে, যেমন কুরআনের বাহ্যিক অর্থেও তা স্পষ্ট। এটা তাঁদের মত সম্পর্কে ইবন কাসীরের বিবরণ। এ লেখা নিজের পক্ষ থেকে কোনো ফিকহি রায় দিচ্ছে না। বাগাভী ৫১:২৪-এর আলোচনা শেষ করেন একটি হাদীস দিয়ে। তিনি শুরু করেন রাওয়াইনা, আমরা বর্ণনা করেছি বলে, কোনো হাদীসগ্রন্থের নাম না নিয়ে।"
+          },
+          {
+            "en": "The wording he gives is found in Sahih al-Bukhari (6018), in these words. Narrated Abu Huraira: Allah's Messenger (ﷺ) said, \"Anybody who believes in Allah and the Last Day should not harm his neighbor, and anybody who believes in Allah and the Last Day should entertain his guest generously and anybody who believes in Allah and the Last Day should talk what is good or keep quiet. (i.e. abstain from all kinds of evil and dirty talk).\" It is a general teaching on guests, not a report about these verses' revelation; al-Baghawi joins it to the verse by its theme.",
+            "bn": "তিনি যে শব্দগুলো দেন, তা সহীহ বুখারীতে (৬০১৮) আছে। আবু হুরাইরা (রাঃ) বর্ণনা করেন, রাসূলুল্লাহ ﷺ বলেছেন: \"যে আল্লাহ ও শেষ দিবসে ঈমান রাখে, সে যেন প্রতিবেশীকে কষ্ট না দেয়। যে আল্লাহ ও শেষ দিবসে ঈমান রাখে, সে যেন তার মেহমানের সম্মান করে। আর যে আল্লাহ ও শেষ দিবসে ঈমান রাখে, সে যেন ভালো কথা বলে, নয়তো চুপ থাকে।\" (আমাদের অনুবাদ)। এটি মেহমান সম্পর্কে একটি সাধারণ শিক্ষা, এ আয়াতগুলো নাজিল হওয়ার প্রেক্ষাপট নয়। বাগাভী বিষয়ের মিলের কারণে একে আয়াতের সঙ্গে জুড়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Salaman Answered by Salamun",
+          "bn": "সালামান-এর জবাবে সালামুন"
+        },
+        "p": [
+          {
+            "en": "The guests' greeting comes in the accusative, salaman; Ibrahim's reply comes in the nominative, salamun. Ibn Kathir makes a point of the change: the nominative is stronger and firmer than the accusative, ar-raf'u aqwa wa-athbat, so his reply was better than the greeting. He cites 4:86, the command to answer a greeting with something better or return it, and concludes that al-Khalil, the Friend of Allah, chose the better. Ma'arif al-Qur'an explains why: the nominative makes a nominal sentence, which carries greater strength, continuity and persistence.",
+            "bn": "মেহমানদের সালাম এসেছে নসব অবস্থায়, সালামান। ইবরাহীম (আঃ)-এর জবাব এসেছে রফা অবস্থায়, সালামুন। ইবন কাসীর এই পরিবর্তনকে গুরুত্ব দেন। তাঁর কথা, রফা নসবের চেয়ে বেশি শক্তিশালী ও দৃঢ়, আর-রাফউ আকওয়া ওয়া আসবাত। তাই তাঁর জবাব ছিল সালামের চেয়েও উত্তম। তিনি ৪:৮৬ উল্লেখ করেন, যেখানে আদেশ আছে সালামের জবাব আরও উত্তমভাবে দিতে, অথবা অন্তত সেটাই ফিরিয়ে দিতে। তাঁর উপসংহার: খলীলুল্লাহ উত্তমটাই বেছে নিয়েছিলেন। মাআরিফুল কুরআন কারণটা বুঝিয়ে বলে: রফা দিয়ে বাক্যটি হয় নামবাচক বাক্য, যাতে থাকে বেশি দৃঢ়তা, ধারাবাহিকতা ও স্থায়িত্বের ভাব।"
+          },
+          {
+            "en": "What does salamun mean as a reply? Al-Qurtubi and as-Sa'di supply 'alaykum: upon you be peace, and al-Muyassar has him return the greeting with salamun 'alaykum. Al-Qurtubi adds that it may also mean amri salam, my affair is peace, or raddi lakum salam, my reply to you is peace. On the reading itself, at-Tabari reports that most readers of Madina and Basra read salamun, meaning peace be upon you, while most readers of Kufa read silmun, meaning antum silm, you are peace. Al-Qurtubi says the Kufans read silm, except 'Asim.",
+            "bn": "জবাব হিসেবে সালামুন-এর অর্থ কী? কুরতুবী ও সা'দী এর সঙ্গে যোগ করেন আলাইকুম: আপনাদের উপর শান্তি। মুয়াসসারও লেখে, তিনি সালামুন আলাইকুম বলে সালামের জবাব দিলেন। কুরতুবী আরও বলেন, এর অর্থ হতে পারে আমরী সালাম, আমার ব্যাপার শান্তি, অথবা রাদ্দী লাকুম সালাম, তোমাদের প্রতি আমার জবাব শান্তি। কিরাআত প্রসঙ্গে তাবারী জানান, মদীনা ও বসরার অধিকাংশ কারী পড়েছেন সালামুন, অর্থাৎ আপনাদের উপর শান্তি। আর কুফার অধিকাংশ কারী পড়েছেন সিলমুন, অর্থাৎ আনতুম সিলম, তোমরা শান্তি। কুরতুবী বলেন, আসিম ছাড়া কুফার কারীরা সিলম পড়েছেন।"
+          },
+          {
+            "en": "The difference of a vowel at the end of one word carries a lesson that needs no commentary to state. The guests offered peace; Ibrahim (AS) did not merely echo it but returned it in the firmer form, before he knew who they were and before any food had been brought. Ibn Kathir reads this as obedience to the instruction of 4:86. Whoever is greeted, by a friend or a stranger, has the same choice in front of them: the bare minimum, or the fuller reply.",
+            "bn": "একটি শব্দের শেষে এক স্বরচিহ্নের পার্থক্য, অথচ তাতে এমন এক শিক্ষা আছে যা বলে দিতে ব্যাখ্যার দরকার পড়ে না। মেহমানেরা শান্তির সালাম দিলেন। ইবরাহীম (আঃ) শুধু সেটাই ফিরিয়ে দেননি, দিয়েছেন আরও দৃঢ় রূপে। তখনো তিনি জানেন না তাঁরা কারা, তখনো খাবারও আসেনি। ইবন কাসীর একে দেখেন ৪:৮৬-এর নির্দেশ পালন হিসেবে। বন্ধু হোক বা অচেনা, যাকেই সালাম দেওয়া হয়, তার সামনে একই বাছাই: কোনোমতে দায় সারা জবাব, নাকি পূর্ণ জবাব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A People He Could Not Place",
+          "bn": "যাঁদের তিনি চিনতে পারেননি"
+        },
+        "p": [
+          {
+            "en": "Then come the last two words, qawmun munkarun. At-Tabari explains: a people we do not know, and notes that qawmun is in the nominative because antum, you are, is understood before it. Al-Muyassar and al-Baghawi give the same sense: strangers, ghuraba', whom we do not know. Ibn Kathir says why they seemed strange: the angels, whom he names as Jibril, Israfil and Mika'il, came to him in the form of handsome youths with great awe upon them, and that is why he said qawmun munkarun.",
+            "bn": "এরপর শেষ দুটি শব্দ, কাওমুম মুনকারূন। তাবারীর ব্যাখ্যা: এমন লোক যাদের আমরা চিনি না। তিনি জানান, কাওমুন শব্দটি রফা অবস্থায় আছে, কারণ এর আগে আনতুম, তোমরা, শব্দটি উহ্য। মুয়াসসার ও বাগাভীর অর্থও একই: অপরিচিত লোক, গুরাবা, যাদের আমরা চিনি না। কেন তাঁদের অচেনা লাগল, ইবন কাসীর তা বলেন। ফেরেশতারা, যাঁদের তিনি জিবরীল, ইসরাফীল ও মীকাঈল বলে উল্লেখ করেন, এসেছিলেন সুদর্শন যুবকের রূপে, তাঁদের চেহারায় ছিল গভীর গাম্ভীর্য। সে কারণেই তিনি বললেন কাওমুম মুনকারূন।"
+          },
+          {
+            "en": "Was it said aloud? Al-Baghawi reports Ibn 'Abbas: he said within himself, these are a people we do not know. Ma'arif al-Qur'an gives both possibilities: he thought it to himself, or he put it to the guests as a question, to find out who they were. As-Sa'di reads it as an opening for introductions: you are a people unknown, so I would like you to make yourselves known to me. He adds that Ibrahim did not recognise them until afterwards, which is where 51:28 takes the story.",
+            "bn": "কথাটা কি তিনি মুখে বলেছিলেন? বাগাভী ইবন আব্বাস (রাঃ)-এর কথা আনেন: তিনি মনে মনে বললেন, এরা এমন লোক যাদের আমরা চিনি না। মাআরিফুল কুরআন দুটি সম্ভাবনাই রাখে: তিনি হয়তো মনে মনে ভেবেছিলেন, অথবা মেহমানদের কাছে প্রশ্নের আকারে বলেছিলেন, তাঁরা কারা তা জানার জন্য। সা'দী একে দেখেন পরিচয় জানতে চাওয়ার সূচনা হিসেবে: আপনারা অপরিচিত লোক, তাই আমি চাই আপনারা নিজেদের পরিচয় দিন। তিনি আরও বলেন, ইবরাহীম (আঃ) তাঁদের চিনেছিলেন পরে। সেই পরের অংশেই কাহিনিকে নিয়ে যায় ৫১:২৮।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Further Reasons, and a Headcount",
+          "bn": "আরও কারণ, আর কতজন এলেন"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi and al-Baghawi record further reasons. Al-Qurtubi gives one under qila: he saw them in a form neither of humans nor of the angels he knew. Both books record under qila that they entered without asking leave, and both cite Abu l-'Aliya: their greeting of peace was unfamiliar in that time and land. Al-Qurtubi adds, under qila, that ankarahum can mean he feared them, citing a line of poetry; that fear belongs to 51:28. None of these is a judgement on Ibrahim (AS); each tries to say what made the visitors unfamiliar.",
+            "bn": "কুরতুবী ও বাগাভী আরও কিছু কারণ উল্লেখ করেন। কুরতুবী 'বলা হয়' দিয়ে একটি আনেন: তিনি তাঁদের এমন রূপে দেখেছিলেন, যা মানুষেরও নয়, আবার তাঁর চেনা ফেরেশতাদেরও নয়। দুজনেই 'বলা হয়' দিয়ে উল্লেখ করেন, তাঁরা অনুমতি না নিয়ে ভেতরে ঢুকেছিলেন। দুজনেই আবুল আলিয়ার কথাও আনেন: সেই যুগে, সেই দেশে তাঁদের সালামটাই ছিল অপরিচিত। কুরতুবী 'বলা হয়' দিয়ে আরও বলেন, আনকারাহুম মানে হতে পারে তিনি তাঁদের ভয় পেলেন, আর এর পক্ষে একটি কবিতার চরণ আনেন। সেই ভয়ের কথা ৫১:২৮-এর। এর কোনোটিই ইবরাহীম (আঃ)-এর বিচার নয়। প্রতিটি কেবল বোঝাতে চায়, মেহমানদের কোন দিকটা অচেনা ঠেকেছিল।"
+          },
+          {
+            "en": "Who were they, and how many? The verse does not say. Al-Qurtubi gathers the reports: Ibn 'Abbas names Jibril, Mika'il and Israfil, and 'Uthman ibn Hisn adds Rafa'il; Muhammad ibn Ka'b says Jibril came with nine others; 'Ata' and a group say there were three, Jibril and Mika'il with another angel. Al-Baghawi refers the reader to Surah Hud, where he gave their number. Ibn Kathir's three names were noted above. The reports differ, and the verse itself keeps its attention on the greeting.",
+            "bn": "তাঁরা কারা, কতজন? আয়াত তা বলে না। কুরতুবী বর্ণনাগুলো একত্র করেন। ইবন আব্বাস (রাঃ) নাম বলেন জিবরীল, মীকাঈল ও ইসরাফীলের, আর উসমান ইবন হিসন যোগ করেন রাফাঈলের নাম। মুহাম্মাদ ইবন কা'ব বলেন, জিবরীলের সঙ্গে ছিলেন আরও নয়জন। আতা ও একদল বলেন, তাঁরা ছিলেন তিনজন: জিবরীল, মীকাঈল আর তাঁদের সঙ্গে আরেক ফেরেশতা। বাগাভী পাঠককে পাঠান সূরা হূদের আলোচনায়, যেখানে তিনি তাঁদের সংখ্যা বলেছেন। ইবন কাসীরের দেওয়া তিন নাম ওপরে এসেছে। বর্ণনাগুলো ভিন্ন ভিন্ন, আর আয়াত নিজে মনোযোগ রাখে সালামের উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Peace Before the Meal",
+          "bn": "খাবারের আগে সালাম"
+        },
+        "p": [
+          {
+            "en": "The scene stops at the threshold. In 51:26 Ibrahim (AS) goes to his household and returns with a fat calf; the meal, the untouched plate and the fear belong to the verses after. These two give the arrival: a greeting returned in fuller form, an honest word about not knowing the visitors, and a description, al-mukramin, that the commentators read as the guests' rank with Allah, as the treatment they met at his door, or as both.",
+            "bn": "দৃশ্যটি থেমে যায় দরজার কাছেই। ৫১:২৬-এ ইবরাহীম (আঃ) ঘরের লোকদের কাছে যান আর ফিরে আসেন একটি মোটাতাজা বাছুর নিয়ে। খাবার, অছোঁয়া থালা আর ভয়ের কথা পরের আয়াতগুলোর। এই দুই আয়াত দেখায় শুধু আগমন: আরও পূর্ণ করে ফেরানো সালাম, অতিথিদের না চেনার সৎ স্বীকারোক্তি, আর আল-মুকরামীন বিশেষণটি। তাফসীরকারেরা একে পড়েছেন আল্লাহর কাছে মেহমানদের মর্যাদা হিসেবে, তাঁর দরজায় তাঁরা যে আপ্যায়ন পেয়েছিলেন তা হিসেবে, অথবা দুটোই।"
+          },
+          {
+            "en": "The frame matters as well. At-Tabari and al-Qurtubi read the story as a warning to those who deny, and the guests were on their way to the people of Lut. The verses describe what the text describes, a people of the past and the judgement it records; they license nothing against any living person or community. For the reader the lesson sits closer to home: answer a greeting in kind or better, and honour a guest before learning who the guest is.",
+            "bn": "কাহিনির কাঠামোটাও মনে রাখা দরকার। তাবারী ও কুরতুবী একে পড়েন অস্বীকারকারীদের প্রতি সতর্কবার্তা হিসেবে, আর মেহমানেরা যাচ্ছিলেন লূতের কওমের দিকে। আয়াতগুলো কেবল তা-ই বর্ণনা করে, যা পাঠে আছে: অতীতের এক জাতি আর তাদের উপর নেমে আসা ফয়সালা। আজকের কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। পাঠকের শিক্ষা বরং ঘরের কাছেই: সালামের জবাব দিন সমান বা আরও উত্তম করে, আর মেহমানের পরিচয় জানার আগেই তাকে সম্মান করুন।"
+          }
+        ]
+      }
+    ]
+  },
   "51:27": {
     "sections": [
       {
