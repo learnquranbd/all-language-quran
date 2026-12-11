@@ -53789,6 +53789,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Listen to the Qur'an until you can say what it does, then carry it home, and let it set your beliefs right and straighten your deeds.",
     "lessonBn": "কুরআন এমনভাবে শুনুন যেন বলতে পারেন সে কী করে, তারপর তা ঘরে নিয়ে যান, আর তাকে দিয়ে নিজের বিশ্বাস ঠিক করুন, আমল সোজা করুন।"
+  },
+  "46:18": {
+    "reflectionEn": "Two verses in this passage open with the same word, those. The first gathers a son who thanked Allah for the favour on him and his parents, and turned to Him. His best deeds are accepted, his faults passed over, and he is placed among the people of the Garden. The second gathers the son who met his parents' call with contempt and laughed at the raising. Whole generations went before me, he argued, and none came back. The verse takes up his own words: yes, nations went before, of jinn and of men, and he is counted among them. Both verses set a person inside a company. By the way I answer when I am called to Allah, which company am I joining now?",
+    "reflectionBn": "এই অংশের দুটি আয়াত শুরু হয়েছে একই শব্দে: উলাইকা, ওরাই। প্রথমটি এমন এক সন্তানকে জড়ো করে, যে নিজের ও বাবা-মায়ের উপর আল্লাহর নিয়ামতের শুকরিয়া আদায় করেছে আর তাঁর দিকে ফিরে এসেছে। তার সেরা আমল কবুল হয়, ভুলত্রুটি মাফ হয়, আর জান্নাতবাসীদের মধ্যে তার জায়গা হয়। দ্বিতীয়টি সেই সন্তানের কথা, বাবা-মা যাকে আল্লাহর দিকে ডেকেছিলেন, আর সে তাচ্ছিল্য করে জবাব দিয়ে পুনরুত্থানকে উড়িয়ে দিয়েছিল। তার যুক্তি ছিল, আমার আগে কত প্রজন্ম চলে গেছে, কেউ তো ফিরে আসেনি। আয়াতটি তার নিজের কথাটাই তুলে নেয়। হ্যাঁ, আগে বহু জাতি চলে গেছে, জিনের ও মানুষের, আর তাকে গোনা হয় তাদেরই মধ্যে। দুটি আয়াতই মানুষকে কোনো এক দলের ভেতরে জায়গা দেয়। আল্লাহর দিকে ডাক এলে আমি যেভাবে সাড়া দিই, তাতে আজ আমি কোন দলে ভিড়ছি?",
+    "pointsEn": [
+      "When someone close to me calls me back to Allah, is my first reply nearer to thanks or to irritation?",
+      "What argument do I lean on to put off what I already know is true, and could it be turned back on me as this son's was?",
+      "The losers here traded guidance for error and bliss for punishment. What lasting thing am I paying away, a little each day, for something that will not last?",
+      "Whose company am I keeping now, and is it the company I want to be counted with on the Day?",
+      "Do I keep the warning of this verse for myself, and leave every verdict on other people to Allah?"
+    ],
+    "pointsBn": [
+      "কাছের কেউ যখন আমাকে আল্লাহর দিকে ফিরে ডাকে, আমার প্রথম জবাবটা কি কৃতজ্ঞতার কাছাকাছি, নাকি বিরক্তির?",
+      "যে সত্য আমি আগেই জানি, তা পিছিয়ে রাখতে আমি কোন যুক্তির আশ্রয় নিই? এই ছেলের যুক্তির মতো সেটাও কি একদিন আমার দিকেই ফিরে আসতে পারে?",
+      "এখানে ক্ষতিগ্রস্তরা হিদায়াতের বদলে গোমরাহি কিনেছিল, নিয়ামতের বদলে শাস্তি। যা টিকবে না তার জন্য আমি রোজ একটু একটু করে কোন স্থায়ী জিনিস খরচ করে ফেলছি?",
+      "এখন আমি কাদের সঙ্গে চলি? কিয়ামতের দিন কি আমি তাদের সঙ্গেই গণ্য হতে চাই?",
+      "এ আয়াতের সতর্কবাণী কি আমি নিজের জন্য রাখি, আর অন্য মানুষের ব্যাপারে সব রায় আল্লাহর হাতে ছেড়ে দিই?"
+    ],
+    "lessonEn": "Answer the call to Allah, even when it comes from home; each person is counted with the company he chooses, and whoever trades guidance away is the real loser.",
+    "lessonBn": "আল্লাহর দিকে ডাক এলে সাড়া দিন, সে ডাক ঘরের ভেতর থেকে এলেও। প্রত্যেককে গোনা হয় তার বেছে নেওয়া দলের সঙ্গে, আর যে হিদায়াত বেচে দেয়, আসল ক্ষতি তারই।"
   }
 };
 

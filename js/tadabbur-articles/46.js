@@ -1219,6 +1219,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "46:18": {
+    "sections": [
+      {
+        "h": {
+          "en": "Those, Spoken Twice Over",
+          "bn": "দুবার উচ্চারিত উলাইকা"
+        },
+        "p": [
+          {
+            "en": "Two verses apart, the same pointing word opens two verdicts. In 46:16, after the son who reached forty and asked for the strength to be grateful, comes ula'ika alladhina nataqabbalu 'anhum: those are the ones from whom We accept the best of what they did and pass over their misdeeds, fi ashabi l-jannah, among the companions of the Garden. In 46:18, after the son who said uff to his parents, comes ula'ika alladhina haqqa 'alayhimu l-qawl: those are the ones upon whom the word has come due, fi umamin, among nations gone before.",
+            "bn": "দুই আয়াতের ব্যবধানে একই ইঙ্গিতবাচক শব্দ দিয়ে শুরু হয়েছে দুটি রায়। ৪৬:১৬ আয়াত আসে সেই সন্তানের পরে, যে চল্লিশে পৌঁছে শুকরিয়া আদায়ের তাওফীক চেয়েছিল। সেখানে বলা হয়েছে, উলাইকাল্লাযীনা নাতাকাব্বালু আনহুম: ওরাই তারা, যাদের সেরা আমলগুলো আমি কবুল করি আর যাদের মন্দ কাজ ক্ষমা করে দিই, ফী আসহাবিল জান্নাহ, জান্নাতবাসীদের মধ্যে। আর ৪৬:১৮ আয়াত আসে সেই ছেলের পরে, যে বাবা-মাকে উফ বলেছিল। এখানে বলা হয়েছে, উলাইকাল্লাযীনা হাক্কা আলাইহিমুল কাওল: ওরাই তারা, যাদের উপর কথাটি অবধারিত হয়ে গেছে, ফী উমামিন, আগে চলে যাওয়া জাতিগুলোর মধ্যে।"
+          },
+          {
+            "en": "The two sentences are built to be read together. Each begins with those and a relative clause, and each ends by placing its people inside a larger company with the preposition fi. One company is the people of the Garden; the other is nations of jinn and men who passed away before. Ibn Kathir, in the English abridgement that treats 46:17 to 46:20 together, describes the turn: after the dutiful offspring and the success prepared for them, Allah connects to that discussion the case of the wretched offspring who are undutiful to their parents.",
+            "bn": "বাক্য দুটি পাশাপাশি পড়ার মতো করেই গড়া। দুটোরই শুরু উলাইকা আর একটি সম্বন্ধবাচক বাক্যাংশে, আর দুটোই শেষ হয় ফী অব্যয় দিয়ে মানুষগুলোকে একটা বড় দলের ভেতরে বসিয়ে। একটি দল জান্নাতবাসী। অন্যটি জিন ও মানুষের সেই জাতিগুলো, যারা আগে বিদায় নিয়েছে। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ ৪৬:১৭ থেকে ৪৬:২০ আয়াত একসঙ্গে আলোচনা করে, আর সেখানে এই মোড়টা ধরা আছে। কর্তব্যপরায়ণ সন্তান আর তাদের জন্য প্রস্তুত সাফল্যের কথা বলার পর আল্লাহ সেই আলোচনার সঙ্গে জুড়ে দেন হতভাগা সন্তানদের অবস্থা, যারা বাবা-মায়ের অবাধ্য।"
+          },
+          {
+            "en": "So 46:18 answers 46:17, as 46:16 answered 46:15. The son in 46:17 did three things: he met his parents with uff, he asked whether he would really be brought out when generations had gone before him, and he called the promise of Allah legends of the ancients. This verse offers him no counter-argument. It gives a placement and an outcome, and then, in its closing clause, a single word for what such a life amounts to in the end.",
+            "bn": "তাই ৪৬:১৮ হলো ৪৬:১৭-এর জবাব, যেমন ৪৬:১৬ ছিল ৪৬:১৫-এর জবাব। ৪৬:১৭ আয়াতের ছেলেটি তিনটি কাজ করেছিল। বাবা-মাকে সে উফ বলেছিল। প্রশ্ন তুলেছিল, এত প্রজন্ম চলে যাওয়ার পর সত্যিই কি তাকে বের করে আনা হবে? আর আল্লাহর ওয়াদাকে বলেছিল আগের লোকদের উপকথা। এ আয়াত তার সঙ্গে তর্কে নামে না। সে দেয় একটা জায়গা আর একটা পরিণতি, তারপর শেষ বাক্যাংশে একটিমাত্র শব্দে বলে দেয়, এমন জীবনের হিসাব শেষ পর্যন্ত কোথায় দাঁড়ায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Man, Then a Type",
+          "bn": "ইঙ্গিত যাদের জড়ো করে"
+        },
+        "p": [
+          {
+            "en": "Who are those? The commentators on this verse answer in one direction. At-Tabari opens with: these, whose description is this description. Al-Muyassar repeats the phrase. As-Sa'di reads ula'ika as those in this blameworthy state. Ibn Kathir, in the Arabic, argues from grammar: those, coming after and the one who said, is evidence for what he had already stated, that the one who said is a genus covering everyone who is like that. A singular has been followed by a plural, and the plural points past one man to a type.",
+            "bn": "ওরা কারা? এ আয়াতের তাফসীরকারেরা একই দিকে উত্তর দেন। তাবারী শুরু করেন এভাবে: এরা তারা, যাদের পরিচয় এই। মুয়াসসারও একই কথা বলে। সা'দী উলাইকা পড়েন এই নিন্দনীয় অবস্থার লোক হিসেবে। ইবন কাসীর আরবী মূলে ব্যাকরণ থেকে যুক্তি দেন। ওয়াল্লাযী কালা, অর্থাৎ যে বলল, তার পরে উলাইকা আসায় প্রমাণ মেলে তাঁর আগের কথার: যে বলল বলতে একটা শ্রেণি বোঝানো হয়েছে, এমন সবাই যার মধ্যে পড়ে। একবচনের পরে এসেছে বহুবচন, আর বহুবচন একজন মানুষকে ছাড়িয়ে একটা ধরনের দিকে ইশারা করে।"
+          },
+          {
+            "en": "Ibn Kathir then relays al-Hasan and Qatada: it is the disbeliever, the sinner, undutiful to his parents, who denies the raising. The English abridgement adds his summary of the verse: all such people will be among their likes and their peers among the disbelievers, who will lose themselves and their families on the Day of Resurrection. The article on 46:17 sets out the names that some early reports attached to that verse, and the arguments over them. This article leaves them where they are.",
+            "bn": "এরপর ইবন কাসীর হাসান ও কাতাদার কথা আনেন: এ হলো সেই কাফির, পাপাচারী, বাবা-মায়ের অবাধ্য লোক, যে পুনরুত্থান অস্বীকার করে। তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে আয়াতটির সারকথাও আছে। এমন সব মানুষ কাফিরদের মধ্যে নিজেদের মতো লোক আর সমগোত্রীয়দের সঙ্গে থাকবে, যারা কিয়ামতের দিন নিজেদের আর নিজেদের পরিবারকে হারাবে। কিছু প্রাচীন বর্ণনা ৪৬:১৭ আয়াতের সঙ্গে যে নামগুলো জুড়েছিল, আর সেগুলো নিয়ে যে বিতর্ক, তা ওই আয়াতের প্রবন্ধে আলোচিত হয়েছে। এ প্রবন্ধ সেগুলো সেখানেই রেখে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Elders the Doubter Pointed To",
+          "bn": "সংশয়ী যে মুরুব্বিদের দেখিয়েছিল"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi gives those a narrower first reference. In his reading the verse means the people the son pointed to in words reported from him: revive for me the elders of Quraysh. They, he says, are the ones intended by the son's own phrase, generations have passed before me. On this reading the plural is first of all the dead elders themselves, the men the doubter held up as proof that nobody comes back, now named as people upon whom the word has come due.",
+            "bn": "কুরতুবী উলাইকা শব্দের প্রথম লক্ষ্যকে আরও সরু করে দেখেন। তাঁর পাঠে আয়াতটি বোঝায় তাদের, ছেলেটির নামে বর্ণিত এক কথায় সে যাদের দিকে ইশারা করেছিল: কুরাইশের মুরুব্বিদের আমার জন্য জীবিত করে আনো। তিনি বলেন, ছেলেটির নিজের কথা, আমার আগে বহু প্রজন্ম চলে গেছে, এর লক্ষ্যও এরাই। এ পাঠে বহুবচনটি সবার আগে সেই মৃত মুরুব্বিরা। কেউ যে ফিরে আসে না, তার প্রমাণ হিসেবে সংশয়ী ছেলেটি এদেরই সামনে এনেছিল। এখন আয়াত এদেরই বলছে সেই লোক, যাদের উপর কথাটি অবধারিত হয়ে গেছে।"
+          },
+          {
+            "en": "Al-Qurtubi adds a line about the son named in those reports: his father's prayer in 46:15, make righteous for me my offspring, was answered in him. Al-Baghawi argues to the same end from this verse. Allah has told us that the word of punishment is due upon these, and the man whose name some attached to 46:17 was a believer among the best of the Muslims, so he cannot be one of those upon whom it is due. Each in his own way keeps the verse from falling on a believer.",
+            "bn": "ওই বর্ণনাগুলোতে যে ছেলের নাম এসেছে, তার সম্পর্কে কুরতুবী একটি কথা যোগ করেন। ৪৬:১৫ আয়াতে বাবার দোয়া ছিল, আমার সন্তানদের নেককার বানিয়ে দাও। আল্লাহ সে দোয়া তার ব্যাপারে কবুল করেছেন। বাগাভীও এ আয়াত থেকেই একই সিদ্ধান্তে পৌঁছান। আল্লাহ জানিয়ে দিয়েছেন, এদের উপর শাস্তির কথা অবধারিত। আর কেউ কেউ ৪৬:১৭-এর সঙ্গে যাঁর নাম জুড়েছিল, তিনি ছিলেন মুমিন, শ্রেষ্ঠ মুসলিমদের একজন। কাজেই যাদের উপর শাস্তির কথা অবধারিত, তিনি তাদের একজন হতে পারেন না। দুজনেই নিজের নিজের পথে আয়াতটিকে কোনো মুমিনের উপর পড়তে দেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word That Came Due",
+          "bn": "যে কথা অবধারিত হলো"
+        },
+        "p": [
+          {
+            "en": "Haqqa 'alayhimu l-qawl. The verb haqqa means to become due, binding, fixed in place. At-Tabari glosses: those on whom the punishment of Allah became binding, and on whom His penalty and His displeasure descended. Al-Muyassar keeps his wording almost exactly. Al-Baghawi and al-Qurtubi give the plain equation, wajaba 'alayhimu l-'adhab: punishment became binding on them. Al-Baghawi and as-Sa'di both name the word itself as kalimat al-'adhab, the word of punishment.",
+            "bn": "হাক্কা আলাইহিমুল কাওল। হাক্কা ক্রিয়ার অর্থ পাওনা হয়ে যাওয়া, বাধ্যতামূলক হয়ে পড়া, স্থির হয়ে যাওয়া। তাবারী ব্যাখ্যা করেন: এরা তারা, যাদের উপর আল্লাহর শাস্তি অবধারিত হয়েছে, আর যাদের উপর নেমেছে তাঁর শাস্তি ও অসন্তোষ। মুয়াসসার প্রায় হুবহু তাঁর কথাই রাখে। বাগাভী ও কুরতুবী সরল সমীকরণ দেন, ওয়াজাবা আলাইহিমুল আযাব: তাদের উপর শাস্তি অবধারিত হয়েছে। আর বাগাভী ও সা'দী দুজনেই কথাটির নাম বলে দেন, কালিমাতুল আযাব, শাস্তির কথা।"
+          },
+          {
+            "en": "That phrase is the Qur'an's own. In 39:71, when those who disbelieved are driven to Hell in groups and its keepers ask whether messengers from among them did not come reciting their Lord's verses and warning them of this Day, they answer: yes, but the word of punishment, kalimatu l-'adhab, has come due upon the disbelievers. In that scene the warning comes first and the admission afterwards, as the son in 46:17 was warned first, by his own father and mother.",
+            "bn": "শব্দবন্ধটি কুরআনেরই। ৩৯:৭১ আয়াতে কাফিরদের দলে দলে জাহান্নামের দিকে হাঁকিয়ে নেওয়া হয়। তার রক্ষীরা জিজ্ঞেস করে, তোমাদের মধ্য থেকে কি রাসূলেরা আসেননি, যাঁরা তোমাদের রবের আয়াত পড়ে শোনাতেন আর এই দিনের সাক্ষাৎ সম্পর্কে সতর্ক করতেন? তারা বলে, হ্যাঁ, কিন্তু কাফিরদের উপর শাস্তির কথা, কালিমাতুল আযাব, অবধারিত হয়ে গেছে। সে দৃশ্যে সতর্কবাণী আগে, স্বীকারোক্তি পরে। ৪৬:১৭ আয়াতের ছেলেটিকেও আগে সতর্ক করা হয়েছিল, তার নিজের বাবা আর মা।"
+          },
+          {
+            "en": "Al-Qurtubi links the word to a statement that he cites as Allah's own, about the people of the Garden and the people of the Fire. He gives it no source or chain, so it is only mentioned here and not quoted. The questions of decree that such a statement can raise are not this verse's subject, and the other commentators fetched on it do not take them up. What they explain is the outcome: a punishment become due, and the company it falls among.",
+            "bn": "কুরতুবী এই কথাকে জুড়ে দেন এমন এক বাণীর সঙ্গে, যা তিনি আল্লাহর বাণী হিসেবে উল্লেখ করেন, জান্নাতবাসী ও জাহান্নামবাসী সম্পর্কে। তিনি এর কোনো উৎস বা সনদ দেন না। তাই এখানে কেবল উল্লেখ করা হলো, উদ্ধৃত করা হলো না। এমন বাণী তাকদীর নিয়ে যেসব প্রশ্ন তুলতে পারে, সেগুলো এ আয়াতের বিষয় নয়। এ আয়াতের জন্য সংগৃহীত অন্য তাফসীরকারেরাও সে প্রসঙ্গে যান না। তাঁরা ব্যাখ্যা করেন পরিণতিটা: শাস্তি অবধারিত হয়েছে, আর তা কোন দলের মধ্যে পড়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "His Own Argument, Returned",
+          "bn": "তার যুক্তি তার দিকেই ফিরল"
+        },
+        "p": [
+          {
+            "en": "Fi umamin qad khalat min qablihim: among nations that had passed on before them. Al-Baghawi and al-Qurtubi gloss fi as ma'a, with: they are with nations gone before. At-Tabari reads it as among those on whom the punishment of Allah fell as it fell on these, nations that passed before them of jinn and men, who denied the messengers of Allah and were insolent towards their Lord's command. Al-Muyassar says in the company of nations that passed before them on disbelief and denial.",
+            "bn": "ফী উমামিন কাদ খালাত মিন কাবলিহিম: তাদের আগে চলে যাওয়া জাতিগুলোর মধ্যে। বাগাভী ও কুরতুবী ফী-এর অর্থ করেন মাআ, সঙ্গে: তারা আগে বিদায় নেওয়া জাতিগুলোর সঙ্গে। তাবারী পড়েন এভাবে: যাদের উপর আল্লাহর শাস্তি নেমেছিল, যেমন নেমেছে এদের উপর, তাদের মধ্যে। তারা এদের আগে গত হওয়া জিন ও মানুষের জাতি, যারা আল্লাহর রাসূলদের মিথ্যা বলেছিল আর রবের আদেশের বিরুদ্ধে ঔদ্ধত্য দেখিয়েছিল। মুয়াসসার বলে, কুফর আর মিথ্যারোপের উপর যারা আগে গত হয়েছে, সেই জাতিগুলোর দলে।"
+          },
+          {
+            "en": "As-Sa'di turns the clause into a picture: these will enter into the mass of those nations and drown in their current. Then listen to the verb. The son of 46:17 had said wa qad khalati l-qurunu min qabli, when generations have passed before me. The verse answers with umamin qad khalat min qablihim, nations that have passed before them: the same verb, khalat, the same min qabl. He cited the departed as proof that no one returns. The reply grants that they departed, and adds where he will stand with them.",
+            "bn": "সা'দী বাক্যাংশটিকে একটা ছবিতে রূপ দেন: এরা ওই জাতিগুলোর ভিড়ে ঢুকে পড়বে, আর তাদের স্রোতে ডুবে যাবে। এবার ক্রিয়াপদটা খেয়াল করুন। ৪৬:১৭ আয়াতের ছেলেটি বলেছিল, ওয়া কাদ খালাতিল কুরূনু মিন কাবলী, অথচ আমার আগে বহু প্রজন্ম চলে গেছে। আয়াতের জবাব, উমামিন কাদ খালাত মিন কাবলিহিম, তাদের আগে চলে যাওয়া জাতিগুলো। একই ক্রিয়া খালাত, একই মিন কাবল। কেউ যে ফেরে না, তার প্রমাণ হিসেবে সে বিদায় নেওয়া মানুষদের দেখিয়েছিল। জবাবটা মেনে নেয় যে তারা চলে গেছে, তারপর জানিয়ে দেয় তাদের সঙ্গে তার জায়গা কোথায়।"
+          },
+          {
+            "en": "The same closing words occur once more in the Qur'an. In 41:25, of people given companions who made attractive to them what was before them and what was behind them, comes wa haqqa 'alayhimu l-qawlu fi umamin qad khalat min qablihim mina l-jinni wa l-ins, innahum kanu khasirin, word for word the end of this verse. Two different roads, a son who scorned his parents and people who trusted flattering companions, arrive at a single sentence.",
+            "bn": "এই শেষাংশটি কুরআনে আরও একবার এসেছে। ৪১:২৫ আয়াতে এমন লোকদের কথা, যাদের জন্য সঙ্গী নিযুক্ত করা হয়েছিল, আর সেই সঙ্গীরা তাদের সামনের ও পেছনের সব কিছু তাদের চোখে সুন্দর করে দেখিয়েছিল। তারপরই আসে, ওয়া হাক্কা আলাইহিমুল কাওলু ফী উমামিন কাদ খালাত মিন কাবলিহিম মিনাল জিন্নি ওয়াল ইনস, ইন্নাহুম কানূ খাসিরীন। এ আয়াতের শেষাংশের সঙ্গে হুবহু এক। পথ দুটো আলাদা: একদিকে বাবা-মাকে তুচ্ছ করা এক ছেলে, অন্যদিকে তোষামুদে সঙ্গীদের উপর ভরসা করা লোকজন। কিন্তু দুই পথই এসে থামে একই বাক্যে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Of Jinn and of Men",
+          "bn": "জিনের দল, মানুষের দল"
+        },
+        "p": [
+          {
+            "en": "The nations in the verse are of two kinds, mina l-jinni wa l-ins. The Qur'an speaks of the jinn as beings who hear the message and answer it or refuse it. Later in this same surah, from 46:29, a band of jinn listen to the Qur'an, tell each other to be silent, and go back to their people as warners, calling them in 46:31 to answer the caller of Allah. In 7:38 the people of the Fire are told: enter among nations that passed before you, of jinn and men, into the Fire.",
+            "bn": "আয়াতে জাতিগুলো দুই রকম, মিনাল জিন্নি ওয়াল ইনস, জিন আর মানুষ। কুরআন জিনদের কথা বলে এমন সৃষ্টি হিসেবে, যারা বার্তা শোনে, তারপর তাতে সাড়া দেয় কিংবা ফিরিয়ে দেয়। এই সূরারই পরের দিকে, ৪৬:২৯ আয়াত থেকে, একদল জিন কুরআন শোনে, একে অন্যকে চুপ থাকতে বলে, তারপর সতর্ককারী হয়ে নিজেদের লোকের কাছে ফিরে যায়। ৪৬:৩১ আয়াতে তারা নিজেদের লোককে ডাকে আল্লাহর দিকে আহ্বানকারীর ডাকে সাড়া দিতে। আর ৭:৩৮ আয়াতে জাহান্নামীদের বলা হয়: তোমাদের আগে গত হওয়া জিন ও মানুষের জাতিগুলোর সঙ্গে আগুনে প্রবেশ করো।"
+          },
+          {
+            "en": "At-Tabari relays a short exchange through Qatada. Al-Hasan said that the jinn do not die, and Qatada answered him by reciting this verse, which speaks of nations of jinn that have passed on. At-Tabari records it without a word of judgement, and nothing further is drawn from it here. What the verse itself makes plain is enough: the line of those who refused runs back through both kinds of creation, and the son of 46:17 takes his place in it.",
+            "bn": "তাবারী কাতাদার সূত্রে ছোট্ট একটি কথোপকথন বর্ণনা করেন। হাসান বলেছিলেন, জিনেরা মরে না। জবাবে কাতাদা তাঁকে এই আয়াতটি পড়ে শোনান, যেখানে গত হয়ে যাওয়া জিন জাতিগুলোর কথা আছে। তাবারী কোনো মন্তব্য ছাড়াই ঘটনাটি লিখে রাখেন, আর এখানেও এ থেকে আর কিছু টানা হচ্ছে না। আয়াত নিজে যা পরিষ্কার করে, সেটুকুই যথেষ্ট। যারা প্রত্যাখ্যান করেছে, তাদের সারি পেছনের দিকে চলে গেছে দুই সৃষ্টির ভেতর দিয়েই। ৪৬:১৭ আয়াতের ছেলেটি সেই সারিতেই নিজের জায়গা নেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Capital Lost, Profit Too",
+          "bn": "মূলধন গেল, লাভও গেল"
+        },
+        "p": [
+          {
+            "en": "Innahum kanu khasirin: indeed, they were losers. At-Tabari explains the loss as a bad bargain. They were maghbunin, cheated in a sale, because they sold guidance for error and bliss for punishment. Al-Muyassar uses the same picture in the same words. The trade fits the son of 46:17 closely. Guidance was offered to him at home, by the two people who loved him most, and he gave it up for the comfort of a doubt about the raising.",
+            "bn": "ইন্নাহুম কানূ খাসিরীন: নিশ্চয়ই তারা ছিল ক্ষতিগ্রস্ত। তাবারী এ ক্ষতিকে বোঝান এক খারাপ সওদা দিয়ে। তারা ছিল মাগবূন, বেচাকেনায় ঠকে যাওয়া লোক, কারণ তারা হিদায়াত বেচে কিনেছে গোমরাহি, আর নিয়ামত বেচে কিনেছে শাস্তি। মুয়াসসারও একই ছবি আঁকে, একই শব্দে। এ সওদার ছবি ৪৬:১৭ আয়াতের ছেলেটির সঙ্গে খুব মেলে। হিদায়াত তার কাছে এসেছিল ঘরের ভেতরেই, তাকে সবচেয়ে ভালোবাসে এমন দুজন মানুষের হাত দিয়ে। আর সে তা ছেড়ে দিয়েছিল পুনরুত্থান নিয়ে একটা সংশয়ের আরামে।"
+          },
+          {
+            "en": "As-Sa'di defines the word itself. Khusran is the loss of a person's capital, and when the capital is gone, the profits are gone all the more. Faith has escaped them, he says; they gained nothing of the bliss and were not kept safe from the punishment of Hell. The picture is of a trader who staked his whole stock and came away not merely without a gain, but without the stock itself.",
+            "bn": "সা'দী শব্দটিরই সংজ্ঞা দেন। খুসরান মানে মানুষের মূলধন হাতছাড়া হওয়া। আর মূলধনই যখন গেল, লাভ যে যাবে তা তো আরও স্বাভাবিক। তিনি বলেন, ঈমান তাদের হাতছাড়া হয়েছে। নিয়ামতের কিছুই তারা পায়নি, আবার জাহান্নামের শাস্তি থেকেও রেহাই পায়নি। ছবিটা এমন এক ব্যবসায়ীর, যে তার সব পুঁজি বাজি ধরেছিল। দিন শেষে সে শুধু লাভই হারায়নি, পুঁজিটাও খুইয়ে বসেছে।"
+          },
+          {
+            "en": "Al-Qurtubi takes innahum as those disbelieving nations, losers of their deeds: their striving was wasted and they lost the Garden. Ibn Kathir, in the English abridgement, speaks of such people losing themselves and their families on the Day of Resurrection. The verb kanu, they were, sets the verdict in the past, as a sum already totalled. Whether innahum looks only to the nations, as al-Qurtubi takes it, or to the son's type with them, the word names the end of a road chosen while the call was still being made.",
+            "bn": "কুরতুবী ইন্নাহুম বলতে বোঝেন সেই কাফির জাতিগুলোকে, যারা নিজেদের আমল হারিয়েছে: তাদের চেষ্টা বৃথা গেছে, আর জান্নাত তারা হারিয়েছে। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ বলে, এমন লোকেরা কিয়ামতের দিন নিজেদের আর পরিবারকে হারাবে। কানূ, অর্থাৎ ছিল, ক্রিয়াটি রায়টাকে অতীত কালে বসিয়ে দেয়, যেন হিসাবের যোগফল আগেই কষা হয়ে গেছে। ইন্নাহুম কেবল ওই জাতিগুলোকে বোঝাক, যেমন কুরতুবী ধরেন, কিংবা তাদের সঙ্গে ছেলেটির শ্রেণিকেও, শব্দটি নাম দেয় এমন এক পথের শেষের, যে পথ বেছে নেওয়া হয়েছিল ডাক চলতে থাকা অবস্থাতেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verdict Kept With Allah",
+          "bn": "রায় আল্লাহর হাতেই"
+        },
+        "p": [
+          {
+            "en": "No sound hadith is attached to this verse in the commentaries fetched for it. Ibn Kathir relays, from Ibn 'Asakir's biographical history, a report through Abu Umama raised to the Prophet ﷺ about people under a curse, one of them a child harsh to his parents, and he himself calls it very strange, gharib jiddan. It is mentioned here only so that it is not mistaken for support. Nothing in this article rests on it.",
+            "bn": "এ আয়াতের জন্য সংগৃহীত তাফসীরগুলোতে আয়াতটির সঙ্গে কোনো সহীহ হাদীস যুক্ত নেই। ইবন কাসীর ইবন আসাকিরের জীবনীগ্রন্থ থেকে আবু উমামা (রাঃ)-এর সূত্রে নবী ﷺ পর্যন্ত পৌঁছানো একটি বর্ণনা আনেন। বিষয় অভিশপ্ত কিছু মানুষ, যাদের একজন বাবা-মায়ের প্রতি নিষ্ঠুর সন্তান। ইবন কাসীর নিজেই একে বলেন খুবই গরীব, গারীবুন জিদ্দান। এটি এখানে উল্লেখ করা হলো শুধু এ জন্য, যাতে কেউ একে আয়াতের সমর্থন মনে না করে। এ প্রবন্ধের কোনো কথা এর উপর দাঁড়িয়ে নেই।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes a type, the one who answers his parents' call to faith with contempt and denies the raising, and it places that type among past nations of jinn and men who refused. It licenses nothing against any living person or community. It gives no one the right to name a particular child, family or people as those upon whom the word has come due, and least of all a Companion of the Prophet ﷺ whose name was once attached to the verse before it. That verdict is Allah's to give.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি একটা ধরনের মানুষের বর্ণনা দেয়: যে বাবা-মায়ের ঈমানের ডাকে তাচ্ছিল্য দিয়ে জবাব দেয় আর পুনরুত্থান অস্বীকার করে। আর সেই ধরনটিকে বসায় প্রত্যাখ্যানকারী অতীত জিন ও মানুষের জাতিগুলোর মধ্যে। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। নির্দিষ্ট কোনো সন্তান, পরিবার বা জাতির নাম ধরে বলার অধিকার এটি কাউকে দেয় না যে, এদের উপরই কথাটি অবধারিত হয়েছে। সবচেয়ে বেশি নিষেধ নবী ﷺ-এর সেই সাহাবীর বেলায়, যাঁর নাম একসময় আগের আয়াতের সঙ্গে জুড়ে দেওয়া হয়েছিল। এ রায় দেওয়ার মালিক আল্লাহ।"
+          },
+          {
+            "en": "What the verse leaves the reader is a mirror held beside 46:16. Two sons, two answers to the same call, two companies at the end. While a person lives, the call of 46:17, woe to you, believe, is still being made, by parents and by the Book itself. The question this verse puts is not who else is among the losers, but which company my own answers are leading me towards.",
+            "bn": "আয়াতটি পাঠকের হাতে দেয় একটা আয়না, যা রাখা আছে ৪৬:১৬ আয়াতের পাশে। দুই সন্তান, একই ডাকে দুই রকম জবাব, আর শেষে দুটি দল। মানুষ যতদিন বেঁচে থাকে, ৪৬:১৭ আয়াতের সেই ডাক, দুর্ভোগ তোমার, ঈমান আনো, ততদিন চলতেই থাকে: বাবা-মায়ের মুখে, কিতাবের পাতায়। এ আয়াতের প্রশ্ন তাই এটা নয় যে আর কারা ক্ষতিগ্রস্তদের দলে। প্রশ্ন হলো, আমার নিজের জবাবগুলো আমাকে কোন দলের দিকে নিয়ে যাচ্ছে।"
+          }
+        ]
+      }
+    ]
+  },
   "46:20": {
     "sections": [
       {
