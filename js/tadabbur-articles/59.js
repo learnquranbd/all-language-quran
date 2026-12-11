@@ -1083,6 +1083,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "59:16": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Likeness Without an 'And'",
+          "bn": "‘এবং’ ছাড়াই আরেক উপমা"
+        },
+        "p": [
+          {
+            "en": "Ka-mathali ash-shaytan: like the likeness of Shaytan. The verse opens exactly as 59:15 opened, with ka-mathali, and it follows it with no joining word. Al-Qurtubi notices the gap. He calls the verse a likeness struck for the hypocrites and the Jews in their letting each other down and their failure to keep faith in giving help. Then he explains why it does not say wa-ka-mathali, and like the likeness: dropping the conjunction is common, as when you say, you are wise, you are generous, you are learned.",
+            "bn": "কামাসালিশ শাইতান: শয়তানের দৃষ্টান্তের মতো। আয়াতটি শুরু হয়েছে ঠিক ৫৯:১৫ আয়াতের মতো করেই, কামাসালি দিয়ে। দুটির মাঝে কোনো সংযোজক শব্দ নেই। কুরতুবী এই ফাঁকটা লক্ষ করেন। তাঁর মতে এ উপমা মুনাফিক ও ইয়াহুদিদের জন্য, তারা যে একে অপরকে বিপদে ফেলে সরে গেছে আর সাহায্যের কথা রাখেনি, সেই আচরণের ছবি। তারপর তিনি বুঝিয়ে দেন, কেন ‘ওয়া কামাসালি’ অর্থাৎ ‘এবং যেমন দৃষ্টান্ত’ বলা হলো না। আরবিতে সংযোজক বাদ দেওয়া খুবই চলে, যেমন বলা হয়: তুমি বুদ্ধিমান, তুমি উদার, তুমি জ্ঞানী।"
+          },
+          {
+            "en": "So the passage now holds two pictures side by side. 59:15 looked back at a people shortly before, who tasted the evil outcome of their affair; Ibn Kathir names them as Banu Qaynuqa', citing Ibn 'Abbas, Qatada and Muhammad ibn Ishaq. 59:16 reaches past any one tribe to a pattern as old as man: the one who calls a human being to disbelief and then walks away from him. Seventeen Arabic words carry the scene, and 59:17 completes it with the end of both parties. The siege and the hypocrites' promise belong to their own verses.",
+            "bn": "ফলে এখানে পাশাপাশি দুটি ছবি দাঁড়াল। ৫৯:১৫ আয়াত তাকিয়েছিল অল্প কিছুদিন আগের এক গোষ্ঠীর দিকে, যারা নিজেদের কাজের মন্দ পরিণাম ভোগ করেছে। ইবন কাসীর ইবন আব্বাস (রাঃ), কাতাদা ও মুহাম্মাদ ইবন ইসহাকের বরাতে তাদের বনু কাইনুকা বলে চিহ্নিত করেন। ৫৯:১৬ আয়াত কোনো এক গোত্র ছাড়িয়ে চলে যায় মানুষের মতোই পুরোনো এক ধারায়। একজন মানুষকে কুফরির দিকে ডাকে, তারপর তাকে ফেলে চলে যায়। সতেরোটি আরবি শব্দে পুরো দৃশ্যটা ধরা, আর ৫৯:১৭ আয়াত দুই পক্ষের পরিণাম বলে ছবিটা সম্পূর্ণ করে। অবরোধ আর মুনাফিকদের প্রতিশ্রুতির কথা নিজ নিজ আয়াতের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Likeness, Exactly?",
+          "bn": "উপমাটা আসলে কাদের?"
+        },
+        "p": [
+          {
+            "en": "The commentators agree on the setting and differ on whom the likeness pictures. Al-Muyassar takes it as the hypocrites: their likeness, in egging the Jews on to fight and promising them victory over the Messenger of Allah ﷺ, is that of Shaytan making disbelief attractive to man. As-Sa'di likewise names the hypocrites who deceived their brothers among the People of the Book. Ma'arif al-Qur'an calls it another example of the hypocrites who made false promises to the Banu Nadir, and notes that when the siege came not one of them came forward to help.",
+            "bn": "প্রেক্ষাপট নিয়ে তাফসীরকারেরা একমত, কিন্তু উপমাটা কাদের ছবি, সেখানে তাদের মত ভিন্ন। মুয়াসসার একে মুনাফিকদের উপমা ধরেন। তারা ইয়াহুদিদের যুদ্ধে উসকে দিয়েছিল আর রাসূলুল্লাহ ﷺ-এর বিরুদ্ধে জয়ের আশ্বাস দিয়েছিল। তাদের এ আচরণ শয়তানের মতো, যে মানুষের চোখে কুফরকে আকর্ষণীয় করে তোলে। সা'দীও বলেন সেই মুনাফিকদের কথা, যারা আহলে কিতাবের মধ্যে নিজেদের ভাইদের ধোঁকা দিয়েছিল। মাআরিফুল কুরআন বলে, এটি মুনাফিকদেরই আরেক দৃষ্টান্ত, যারা বনু নাযীরকে মিথ্যা প্রতিশ্রুতি দিয়েছিল। অবরোধ যখন এল, সাহায্যে তাদের একজনও এগিয়ে আসেনি।"
+          },
+          {
+            "en": "Ibn Kathir turns the picture round. For him it is the likeness of the Jews in being taken in by the hypocrites who promised them help; when the realities came due and siege and fighting pressed on them, the hypocrites abandoned them and handed them over to ruin. At-Tabari holds both ends at once: it is the likeness of the hypocrites who promised an-Nadir help if attacked or company if expelled, and of an-Nadir in being deceived by them through a broken promise and handed over at the moment they most needed them.",
+            "bn": "ইবন কাসীর ছবিটা উল্টো দিক থেকে দেখেন। তাঁর কাছে এ উপমা ইয়াহুদিদের, যারা মুনাফিকদের সাহায্যের প্রতিশ্রুতিতে ভুলেছিল। যখন সত্যিকারের পরীক্ষা এল, অবরোধ আর লড়াই চেপে বসল, মুনাফিকরা তাদের ছেড়ে সরে গেল, ধ্বংসের মুখে তুলে দিল। তাবারী দুই প্রান্তই একসঙ্গে ধরেন। তাঁর মতে এটি সেই মুনাফিকদের উপমা, যারা নাযীরকে কথা দিয়েছিল, আক্রান্ত হলে সাহায্য করবে, বহিষ্কৃত হলে সঙ্গে যাবে। আবার এটি নাযীরেরও উপমা, যারা ভাঙা প্রতিশ্রুতিতে প্রতারিত হলো এবং সবচেয়ে প্রয়োজনের মুহূর্তে পরিত্যক্ত হলো।"
+          },
+          {
+            "en": "Al-Qurtubi and al-Baghawi both open with a likeness for the hypocrites and the Jews together, in their abandoning one another; al-Baghawi then narrows it to the hypocrites deceiving an-Nadir and deserting them. The readings need not cancel each other. A picture of Shaytan and a human needs both figures: one who tempts with a promise and one who believes it. The promise itself, word for word, is in 59:11; this verse supplies the shape it takes. Here the article leaves the history and stays with that shape.",
+            "bn": "কুরতুবী ও বাগাভী দুজনেই শুরু করেন মুনাফিক আর ইয়াহুদিদের একসঙ্গে ধরে, একে অপরকে বিপদে ফেলে সরে যাওয়ার উপমা হিসেবে। এরপর বাগাভী কথাটা সরু করে আনেন: মুনাফিকরা নাযীরকে ধোঁকা দিয়েছে আর শেষে ফেলে গেছে। এই পাঠগুলো একটি আরেকটিকে বাতিল করে না। শয়তান আর মানুষের ছবিতে দুটি চরিত্রই লাগে। একজন প্রতিশ্রুতি দিয়ে প্রলুব্ধ করে, অন্যজন তা বিশ্বাস করে। প্রতিশ্রুতির হুবহু ভাষা আছে ৫৯:১১ আয়াতে। এ আয়াত দেখায় তার চেহারাটা কেমন। এখান থেকে প্রবন্ধটি ইতিহাস ছেড়ে সেই চেহারার দিকেই মন দেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Disbelief, Dressed Up First",
+          "bn": "আগে সাজানো হয় কুফরকে"
+        },
+        "p": [
+          {
+            "en": "Idh qala lil-insani ukfur: when he said to man, disbelieve. The verse gives the command one bare word, and several commentators read that word as the end of a longer persuasion. Al-Muyassar renders it as Shaytan making disbelief attractive to man and calling him to it. As-Sa'di adds that he adorned it, made it seem good and invited him to it. Ibn Kathir uses sawwala, to make a thing look appealing, and pauses for a plea for refuge with Allah. Al-Qurtubi glosses it as leading him astray until he says, I am a disbeliever.",
+            "bn": "ইয কালা লিল-ইনসানিকফুর: যখন সে মানুষকে বলে, কুফরি করো। আয়াতে আদেশটা মাত্র একটি শব্দ। কয়েকজন তাফসীরকার এ শব্দকে দেখেন দীর্ঘ এক ফুসলানির শেষ ধাপ হিসেবে। মুয়াসসারের ভাষায়, শয়তান মানুষের চোখে কুফরকে আকর্ষণীয় করে তোলে আর তার দিকে ডাকে। সা'দী যোগ করেন, সে কুফরকে সাজায়, ভালো দেখায়, তারপর দাওয়াত দেয়। ইবন কাসীর ব্যবহার করেন ‘সাওওয়ালা’ শব্দ, অর্থাৎ কোনো কিছুকে লোভনীয় করে দেখানো, আর মাঝখানে থেমে আল্লাহর কাছে আশ্রয় চান। কুরতুবীর ব্যাখ্যায়, শয়তান তাকে পথভ্রষ্ট করতে থাকে, শেষে সে নিজেই বলে: আমি কাফির।"
+          },
+          {
+            "en": "At-Tabari supplies the piece that makes this a likeness of the hypocrites. Shaytan, he says, deceived a man and promised him help when he needed it, in return for following him and disbelieving in Allah. The man disbelieved, followed and obeyed; and when he came to need that help, Shaytan handed him over and disowned him. The promise is the bait, and the abandonment was in the plan from the start. A push towards wrong seldom arrives alone. It usually comes with a guarantee that someone will be there afterwards.",
+            "bn": "উপমাটা কেন মুনাফিকদের সঙ্গে মেলে, তাবারী সেই অংশটা পূরণ করে দেন। তিনি বলেন, শয়তান এক মানুষকে ধোঁকা দিল। কথা দিল, তার অনুসরণ করলে আর আল্লাহর সঙ্গে কুফরি করলে প্রয়োজনের সময় সে সাহায্য করবে। লোকটি কুফরি করল, তার পেছনে চলল, তার কথা মানল। তারপর যখন সত্যিই সাহায্যের দরকার পড়ল, শয়তান তাকে হাতছাড়া করে দিল আর সম্পর্ক অস্বীকার করল। প্রতিশ্রুতিটা টোপ, আর ফেলে যাওয়াটা শুরু থেকেই পরিকল্পনার অংশ। অন্যায়ের দিকে ঠেলা সাধারণত একা আসে না। সঙ্গে আসে আশ্বাস: পরে কেউ পাশে থাকবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Man, or Every Man?",
+          "bn": "একজন মানুষ, নাকি সব মানুষ?"
+        },
+        "p": [
+          {
+            "en": "At-Tabari names the dispute in so many words: is al-insan, the man, one particular human being, or is the likeness meant for anyone to whom Shaytan does this? Those who say one man are represented in his reports from 'Ali through 'Abd Allah ibn Nahik, from Ibn Mas'ud, from Ibn 'Abbas through Muhammad ibn Sa'd's family chain, and from Tawus. All of them speak of a devout man of the Children of Israel. Tawus goes furthest: \"I know of this verse only as revealed about him\" (our translation).",
+            "bn": "তাবারী মতভেদটা স্পষ্ট ভাষায় তুলে ধরেন: আল-ইনসান, অর্থাৎ ‘মানুষ’ বলতে কি নির্দিষ্ট একজনকে বোঝানো হয়েছে, নাকি শয়তান যার সঙ্গেই এমন করে, এ উপমা তার সবার জন্য? যারা বলেন নির্দিষ্ট একজন, তাদের কথা আছে তাবারীর বর্ণনায়: আবদুল্লাহ ইবন নাহীকের সূত্রে আলী (রাঃ) থেকে, ইবন মাসঊদ (রাঃ) থেকে, মুহাম্মাদ ইবন সা'দের পারিবারিক সূত্রে ইবন আব্বাস (রাঃ) থেকে, আর তাউস থেকে। সবাই বনী ইসরাঈলের এক ইবাদতগুজার মানুষের কথা বলেন। তাউস সবচেয়ে দৃঢ়: ‘আমি জানি, এ আয়াত তার ব্যাপারেই নাযিল হয়েছে, অন্য কিছুতে নয়’ (আমাদের অনুবাদ)।"
+          },
+          {
+            "en": "The other side is Mujahid, in at-Tabari's chains: the man here means people in general, and the verse is a likeness struck for an-Nadir in the hypocrites' deceiving them. Al-Qurtubi gives Mujahid's view as well, all people in Shaytan's deceiving them, and then adds a third under the words \"it is said\": the hypocrites' betrayal of an-Nadir is like Iblis telling the Quraysh disbelievers that no one would overcome them that day and that he was their protector, the scene of 8:48. Ma'arif al-Qur'an quotes 8:48 in full and leans on the same parallel.",
+            "bn": "অন্য পক্ষে আছেন মুজাহিদ, তাবারীর সনদে। তাঁর মতে এখানে ‘মানুষ’ মানে সাধারণ মানুষ, আর আয়াতটি নাযীরের জন্য দেওয়া উপমা, মুনাফিকরা যেভাবে তাদের ধোঁকা দিয়েছিল। কুরতুবীও মুজাহিদের মত আনেন: শয়তান যেভাবে সব মানুষকে ধোঁকা দেয়। তারপর ‘বলা হয়’ বলে তিনি তৃতীয় একটি মত যোগ করেন। নাযীরের সঙ্গে মুনাফিকদের বিশ্বাসঘাতকতা ইবলিসের মতো, যে কুরাইশের কাফিরদের বলেছিল, আজ তোমাদের উপর কেউ জয়ী হবে না, আমি তোমাদের রক্ষাকারী। এটি ৮:৪৮ আয়াতের দৃশ্য। মাআরিফুল কুরআন ৮:৪৮ আয়াত পুরোটা উদ্ধৃত করে একই মিলের উপর ভর দেয়।"
+          },
+          {
+            "en": "Ma'arif even raises the obvious objection: the Quraysh were already disbelievers, so Shaytan did not need to tell them to disbelieve. Its answer is that urging them to stand firm against the Messenger ﷺ and fight him comes to the same thing. Ibn Kathir offers a way of holding the sides together without choosing between them. The story of the Israelite worshipper, he says, is like an instance of this likeness, not the only thing meant by it; it is one case among other events of the same kind. The article leaves the dispute where the commentators leave it.",
+            "bn": "মাআরিফুল কুরআন একটি স্বাভাবিক আপত্তিও তোলে: কুরাইশ তো আগে থেকেই কাফির ছিল, তাদের কুফরি করতে বলার দরকার কী? জবাবে বলে, রাসূল ﷺ-এর বিরুদ্ধে অটল থাকতে আর লড়তে উসকানো একই কথা। ইবন কাসীর এমন একটি পথ দেখান, যাতে কোনো পক্ষ বেছে না নিয়েও দুটোকে একসঙ্গে রাখা যায়। তিনি বলেন, বনী ইসরাঈলের সেই আবিদের কাহিনি এ উপমার একটি নমুনার মতো, উপমার একমাত্র উদ্দেশ্য নয়। এমন আরও ঘটনার মধ্যে এটি একটি। তাফসীরকারেরা মতভেদটা যেখানে রেখেছেন, এ প্রবন্ধও তা সেখানেই রাখছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Worshipper Led Step by Step",
+          "bn": "ধাপে ধাপে নামানো এক আবিদ"
+        },
+        "p": [
+          {
+            "en": "In outline, the reports at-Tabari gives run alike. A woman comes into the keeping of a devout man of the Children of Israel, or shelters near his cell. He falls into zina with her and then, in most versions at Shaytan's prompting, kills her to hide it. Her family learn the truth, often through dreams, and he is seized. Shaytan offers rescue for a single prostration, or in Tawus's version for disbelief; he complies, and Shaytan disowns him. These are reports from Companions and Successors, with their chains, not the Prophet's words. Ibn Kathir adds that many people know this worshipper as Barsisa, and says, Allah knows best.",
+            "bn": "তাবারীর দেওয়া বর্ণনাগুলোর মূল কাঠামো মোটামুটি এক। বনী ইসরাঈলের এক ইবাদতগুজার মানুষের তত্ত্বাবধানে এক নারী আসে, কোনো বর্ণনায় সে তার উপাসনালয়ের কাছে আশ্রয় নেয়। লোকটি তার সঙ্গে যিনায় লিপ্ত হয়, তারপর গোপন করতে তাকে হত্যা করে, বেশিরভাগ বর্ণনায় শয়তানের প্ররোচনায়। নারীর পরিবার সত্যটা জেনে যায়, প্রায়ই স্বপ্নের মাধ্যমে, আর লোকটি ধরা পড়ে। তখন শয়তান প্রস্তাব দেয়, মাত্র একটি সিজদা করলে, তাউসের বর্ণনায় কুফরি করলে, সে তাকে বাঁচাবে। লোকটি তা-ই করে, আর শয়তান সম্পর্ক অস্বীকার করে। এগুলো সাহাবি ও তাবিঈদের বর্ণনা, সনদসহ, নবী ﷺ-এর কথা নয়। ইবন কাসীর বলেন, অনেকের কাছে এই আবিদ বারসীসা নামে পরিচিত, আর আল্লাহই ভালো জানেন।"
+          },
+          {
+            "en": "Al-Qurtubi also relays a report said to be from the Prophet ﷺ about such a monk, through 'Ubayd ibn Rifa'a az-Zuraqi, citing al-Qadi Isma'il and 'Ali ibn al-Madini; he gives it no grading, and it is not quoted here. Al-Qurtubi and al-Baghawi carry a much longer narrative from Ibn 'Abbas and Wahb ibn Munabbih, which Ma'arif retells. Its extra details add nothing the likeness needs. What every version shares is the shape: small steps, each sin calling for the next, and a final offer of rescue priced at faith itself, made by one who never meant to rescue.",
+            "bn": "কুরতুবী এমন এক রাহিবের ব্যাপারে নবী ﷺ থেকে বর্ণিত বলে একটি বর্ণনাও উল্লেখ করেন, উবাইদ ইবন রিফাআ আয-যুরাকীর সূত্রে, কাযী ইসমাঈল ও আলী ইবনুল মাদীনীর বরাতে। তিনি এর কোনো মান উল্লেখ করেননি, তাই এখানে তা উদ্ধৃত করা হলো না। কুরতুবী ও বাগাভী ইবন আব্বাস (রাঃ) ও ওয়াহব ইবন মুনাব্বিহ থেকে আরও দীর্ঘ এক কাহিনি এনেছেন, মাআরিফুল কুরআনও তা বলেছে। তার বাড়তি খুঁটিনাটি উপমার জন্য দরকারি নয়। সব বর্ণনায় যা এক, তা হলো ধাঁচটা: ছোট ছোট ধাপ, একেকটা গুনাহ পরেরটাকে টেনে আনে। শেষে আসে উদ্ধারের প্রস্তাব, যার দাম ঈমান নিজেই। আর প্রস্তাব দেয় এমন একজন, যে কখনো উদ্ধার করতে চায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Juraij Was Another Matter",
+          "bn": "জুরাইজের ঘটনা আলাদা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir is careful to separate this story from Juraij's. Juraij, he says, was accused by a woman of ill repute of fathering her child; he was brought down from his cell and his cell was wrecked; then he asked the infant who its father was, and it named a shepherd. Al-Bukhari (2482), from Abu Hurayra, records that account as the Prophet's ﷺ own words: the people, once he was cleared, offered to rebuild his hermitage of gold, and Juraij asked for mud. That hadith is general; it is not attached to this verse.",
+            "bn": "ইবন কাসীর সতর্কভাবে এ কাহিনিকে জুরাইজের ঘটনা থেকে আলাদা করেন। তিনি বলেন, এক দুশ্চরিত্রা নারী জুরাইজের বিরুদ্ধে অভিযোগ এনেছিল যে তার সন্তানের বাবা তিনি। তাঁকে উপাসনালয় থেকে নামিয়ে আনা হলো, উপাসনালয়টি ভেঙে ফেলা হলো। তখন তিনি শিশুটিকে জিজ্ঞেস করলেন, তোমার বাবা কে? শিশুটি এক রাখালের নাম বলল। বুখারী (২৪৮২) আবু হুরাইরা (রাঃ) থেকে এ ঘটনা নবী ﷺ-এর নিজের কথা হিসেবে বর্ণনা করেছেন। নির্দোষ প্রমাণিত হওয়ার পর লোকেরা সোনা দিয়ে তাঁর উপাসনালয় গড়ে দিতে চাইল, জুরাইজ চাইলেন মাটি দিয়ে। এ হাদীসটি সাধারণ, এ আয়াতের সঙ্গে যুক্ত নয়।"
+          },
+          {
+            "en": "Set side by side, the two stories share a hermitage, a woman, a charge and a crowd, and part completely: one man fell, the other was framed and cleared. That contrast matters here. The reports about the fallen worshipper describe one man and a pattern of Shaytan's; they license nothing against monks, rabbis or any community of worshippers today, nor against the Jews or any people now living. None of the fetched commentaries attaches a sound hadith to this verse itself. The danger it names lives in every heart, the reader's first.",
+            "bn": "দুটি কাহিনি পাশাপাশি রাখলে দেখা যায়, দুটিতেই আছে উপাসনালয়, এক নারী, একটি অভিযোগ আর উত্তেজিত জনতা। কিন্তু পরিণতি সম্পূর্ণ আলাদা: একজন সত্যিই পড়ে গেছে, অন্যজনকে ফাঁসানো হয়েছিল আর তিনি নির্দোষ প্রমাণিত হয়েছেন। এ পার্থক্য এখানে জরুরি। পতিত আবিদের বর্ণনাগুলো একজন মানুষের কথা আর শয়তানের একটি কৌশলের কথা বলে। আজকের কোনো রাহিব, রাব্বি বা কোনো উপাসক সম্প্রদায়ের বিরুদ্ধে এগুলো কিছুই অনুমোদন করে না, ইয়াহুদি বা আজ বেঁচে থাকা কোনো জাতির বিরুদ্ধেও নয়। যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি। আয়াতটি যে বিপদের কথা বলে, তা প্রতিটি অন্তরে থাকে, পাঠকের অন্তরে সবার আগে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fear Named Only as an Exit",
+          "bn": "ভয়ের নাম, শুধু সরে পড়তে"
+        },
+        "p": [
+          {
+            "en": "Inni bari'un minka: I am free of you. Then, inni akhafu Allaha rabba l-'alamin: I fear Allah, Lord of the worlds. Is this real fear? Al-Qurtubi says no. Shaytan's words here are not meant in earnest; they are a way of disowning the man, and they simply reinforce \"I am free of you.\" At-Tabari reads the sentence more narrowly: I fear Allah in helping you. On his reading the fear is the excuse Shaytan gives for not delivering the very help he promised when he asked the man to disbelieve.",
+            "bn": "ইন্নী বারীউম মিনকা: তোমার সঙ্গে আমার কোনো সম্পর্ক নেই। তারপর, ইন্নী আখাফুল্লাহা রাব্বাল আলামীন: আমি বিশ্বজগতের রব আল্লাহকে ভয় করি। এ কি সত্যিকারের ভয়? কুরতুবী বলেন, না। এখানে শয়তানের কথা আন্তরিক নয়। এটি লোকটির সঙ্গে সম্পর্ক ছিন্ন করার একটা ভঙ্গি, ‘তোমার সঙ্গে আমার সম্পর্ক নেই’ কথাটাকেই আরও জোরালো করে। তাবারী বাক্যটি আরও সীমিত অর্থে পড়েন: তোমাকে সাহায্য করার ব্যাপারে আমি আল্লাহকে ভয় করি। তাঁর পাঠে এই ভয় শয়তানের অজুহাত। কুফরি করতে বলার সময় যে সাহায্যের কথা সে দিয়েছিল, সেটা না দেওয়ার অজুহাত।"
+          },
+          {
+            "en": "As-Sa'di reads the scene from the man's side. Once he was taken in, disbelieved and fell into misery, the Shaytan he had taken as patron did him no good and disowned him, as if saying: I have no power to turn the punishment away from you, and I cannot avail you an atom's weight of good. Ibn Kathir uses two verbs for the exit: tabarra'a, he declared himself free of him, and tanassala, he slipped out of all responsibility. The promise that opened the verse is gone before the verse ends.",
+            "bn": "সা'দী দৃশ্যটা দেখেন মানুষটির দিক থেকে। লোকটি যখন ধোঁকায় পড়ল, কুফরি করল, দুর্দশায় পড়ল, তখন যে শয়তানকে সে অভিভাবক বানিয়েছিল, সে তার কোনো উপকারে এল না। উল্টো সম্পর্ক অস্বীকার করল, যেন বলছে: তোমার উপর থেকে আযাব সরানোর কোনো ক্ষমতা আমার নেই, অণু পরিমাণ কল্যাণও আমি তোমাকে দিতে পারব না। ইবন কাসীর এই সরে পড়ার জন্য দুটি ক্রিয়া ব্যবহার করেন। তাবাররাআ, নিজেকে তার থেকে মুক্ত ঘোষণা করল। আর তানাসসালা, সব দায় থেকে পিছলে বেরিয়ে গেল। আয়াতের শুরুর প্রতিশ্রুতি আয়াত শেষ হওয়ার আগেই উধাও।"
+          },
+          {
+            "en": "Al-Qurtubi adds a small point of recitation: Nafi', Ibn Kathir (the reciter, not the commentator) and Abu 'Amr read inniya akhafu with the ya voiced, and the others keep it silent; the meaning is unchanged. The weight lies elsewhere. The one who urged disbelief now names Allah, Lord of the worlds, at the very moment his follower has lost Him. Fear of Allah that comes in at the end, only to close a door on someone else, is no fear that saves. The verse sets it before the reader as a warning, not a model.",
+            "bn": "কুরতুবী কিরাআতের একটি ছোট বিষয়ও উল্লেখ করেন। নাফি, ইবন কাসীর (কারী, তাফসীরকার নন) ও আবু আমর ‘ইন্নিয়া আখাফু’ পড়েন, ইয়া-তে যবর দিয়ে, বাকিরা ইয়া সাকিন রাখেন। অর্থে কোনো পরিবর্তন নেই। আসল ভার অন্য জায়গায়। যে কুফরির দিকে ডেকেছিল, সে-ই এখন বিশ্বজগতের রব আল্লাহর নাম নিচ্ছে, ঠিক যখন তার অনুসারী আল্লাহকে হারিয়ে ফেলেছে। শেষ মুহূর্তে এসে আল্লাহর ভয়ের কথা বলা, শুধু আরেকজনের মুখের উপর দরজা বন্ধ করার জন্য, এমন ভয় কাউকে বাঁচায় না। আয়াতটি একে পাঠকের সামনে রাখে সতর্কবাণী হিসেবে, অনুসরণের নমুনা হিসেবে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Tempter and the Tempted",
+          "bn": "প্ররোচক আর প্ররোচিত"
+        },
+        "p": [
+          {
+            "en": "The likeness is not finished until 59:17: the end of both of them is that they are in the Fire, abiding there, and that is the recompense of the wrongdoers. Ibn Kathir spells out the two: Shaytan, who commanded the disbelief, and those who answered his call. Disowning did not save the one who disowned, and following did not excuse the one who followed. The same shape recurs in 8:48 and 14:22, where Shaytan again walks away from those who trusted him. Each time, the bond he offers lasts exactly as long as he needs it.",
+            "bn": "উপমাটি পূর্ণ হয় ৫৯:১৭ আয়াতে এসে: দুজনেরই পরিণাম, তারা চিরকাল জাহান্নামে থাকবে, আর এটাই যালিমদের প্রতিফল। ইবন কাসীর দুই পক্ষকে স্পষ্ট করে বলেন: শয়তান, যে কুফরির হুকুম দিয়েছিল, আর যারা তার ডাকে সাড়া দিয়েছিল। সম্পর্ক অস্বীকার করে অস্বীকারকারী বাঁচেনি, আর অনুসরণ করেছি বলে অনুসারীও রেহাই পায়নি। একই ছবি আবার দেখা যায় ৮:৪৮ ও ১৪:২২ আয়াতে, যেখানে শয়তান তার উপর ভরসা করা লোকদের ছেড়ে চলে যায়। প্রতিবারই তার দেওয়া সম্পর্ক টেকে ঠিক ততক্ষণ, যতক্ষণ তার নিজের প্রয়োজন।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes what the hypocrites of Madinah did to a besieged tribe and what one tempted worshipper did; it licenses nothing against any living person or community, Jewish, Christian or Muslim, monk or layman. Its lesson turns inward. Any voice that urges disobedience to Allah, whether a friend, a crowd, a screen or one's own wishes, usually comes with a promise to stand by us. The verse asks us to test that promise now, by asking where the voice will be when the deed is answered for.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি বর্ণনা করে, মদীনার মুনাফিকরা অবরুদ্ধ এক গোত্রের সঙ্গে কী করেছিল, আর একজন প্ররোচিত আবিদ কী করেছিল। আজ বেঁচে থাকা কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে, ইয়াহুদি, খ্রিস্টান বা মুসলিম, রাহিব বা সাধারণ মানুষ, কারও বিরুদ্ধেই এটি কিছু অনুমোদন করে না। এর শিক্ষা ভেতরের দিকে। আল্লাহর নাফরমানির দিকে যে কণ্ঠই ডাকুক, বন্ধু হোক, ভিড় হোক, পর্দা হোক বা নিজের খেয়ালখুশি, সাধারণত সঙ্গে থাকে পাশে থাকার প্রতিশ্রুতি। আয়াতটি বলে, সেই প্রতিশ্রুতি এখনই যাচাই করুন। জিজ্ঞেস করুন, কাজের জবাব দেওয়ার দিন সেই কণ্ঠ কোথায় থাকবে।"
+          }
+        ]
+      }
+    ]
+  },
   "59:18-19": {
     "sections": [
       {

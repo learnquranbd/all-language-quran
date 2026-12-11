@@ -56103,6 +56103,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not treat your faith as finished: keep renewing your mindfulness and your following of the Messenger, and look for light and forgiveness as mercy, not as wages.",
     "lessonBn": "ঈমানকে শেষ হয়ে যাওয়া বিষয় ভাববেন না। তাকওয়া আর রসূলের অনুসরণ বারবার নতুন করুন, আর আলো ও মাগফিরাতকে মজুরি নয়, রহমত হিসেবে চান।"
+  },
+  "59:16": {
+    "reflectionEn": "A voice says: go on, disbelieve, do it, I will be with you. The deed is done, and the same voice says: I have nothing to do with you; I fear Allah, Lord of the worlds. The surah has just shown men who promised a besieged people help and never came. Here it draws the same shape larger, in the one who first whispers to man. The promise exists only to get the step taken. Once it is taken, the promiser is gone, and the one who stepped stands alone with what he did. So I ask whose voices I am listening to, which of them urge me towards what Allah forbids, and what they will be worth to me on the day the deed must be answered for.",
+    "reflectionBn": "একটা কণ্ঠ বলে: করে ফেলো, কুফরি করো, আমি তোমার পাশে আছি। কাজটা হয়ে যায়। তখন সেই কণ্ঠই বলে: তোমার সঙ্গে আমার কোনো সম্পর্ক নেই, আমি বিশ্বজগতের রব আল্লাহকে ভয় করি। সূরাটি একটু আগেই দেখিয়েছে, অবরুদ্ধ এক গোষ্ঠীকে কিছু লোক সাহায্যের কথা দিয়েছিল, কিন্তু কেউ আসেনি। এখানে সেই একই ছবি আরও বড় করে আঁকা হলো, মানুষের কানে প্রথম যে কুমন্ত্রণা দেয়, তাকে দিয়ে। প্রতিশ্রুতিটা দেওয়া হয় শুধু পা-টা ফেলানোর জন্য। পা পড়ে গেলে প্রতিশ্রুতিদাতা উধাও। যে পা ফেলেছে, সে একা দাঁড়িয়ে থাকে নিজের কাজের সামনে। তাই নিজেকে জিজ্ঞেস করি: আমি কার কার কথা শুনছি? তাদের কে আমাকে আল্লাহর নিষেধের দিকে ঠেলছে? আর যেদিন প্রতিটি কাজের জবাব দিতে হবে, সেদিন তাদের কারও কথার কী দাম থাকবে আমার কাছে?",
+    "pointsEn": [
+      "Which voice in my life urges me towards something Allah has forbidden while promising that it will all be fine?",
+      "When someone says 'I will stand by you' over a wrong, have I asked where they will be when it has to be paid for?",
+      "Have I ever been that voice for someone else, pushing them towards a step I would never answer for myself?",
+      "What small step am I being talked into this week that is really meant to lead to a larger one?",
+      "Whose word, in the end, will avail me anything before Allah, and am I leaning on it now?"
+    ],
+    "pointsBn": [
+      "আমার জীবনে কোন কণ্ঠটা আল্লাহর নিষেধ করা কোনো কাজের দিকে ঠেলে দেয়, আর আশ্বাস দেয় যে সব ঠিক থাকবে?",
+      "কোনো অন্যায়ের বেলায় কেউ যখন বলে 'আমি তোমার পাশে আছি', আমি কি ভেবেছি দাম চুকানোর দিন সে কোথায় থাকবে?",
+      "আমি নিজে কি কখনো অন্যের কানে সেই কণ্ঠ হয়েছি? এমন পদক্ষেপের দিকে ঠেলেছি, যার দায় আমি কখনো নিতাম না?",
+      "এ সপ্তাহে কোন ছোট পদক্ষেপের জন্য আমাকে রাজি করানো হচ্ছে, যার আসল লক্ষ্য তার চেয়ে বড় কিছু?",
+      "শেষ পর্যন্ত আল্লাহর সামনে কার কথা আমার কোনো কাজে আসবে? আর এখন কি আমি সেই কথার উপরই ভর দিচ্ছি?"
+    ],
+    "lessonEn": "Weigh every voice that urges you to disobey Allah by asking where it will be when the deed must be answered for, and refuse it now.",
+    "lessonBn": "আল্লাহর নাফরমানির দিকে যে কণ্ঠই ডাকুক, জিজ্ঞেস করুন জবাবদিহির দিন সে কোথায় থাকবে, আর এখনই তাকে না বলে দিন।"
   }
 };
 
