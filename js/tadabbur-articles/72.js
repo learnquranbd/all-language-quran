@@ -1331,6 +1331,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "72:19": {
+    "sections": [
+      {
+        "h": {
+          "en": "Who Is Telling This?",
+          "bn": "কথাটা কে বলছে?"
+        },
+        "p": [
+          {
+            "en": "Wa-annahu lamma qama 'abdu llahi yad'uhu kadu yakununa 'alayhi libada: and that when the servant of Allah stood calling on Him, they almost became a dense mass upon him. The verse comes straight after 72:18, the masajid belong to Allah, and the next verse turns to the command say. Al-Qurtubi and al-Baghawi both identify the servant of Allah here as Muhammad ﷺ, and both place the moment when he was praying at Batn Nakhla and reciting the Qur'an; al-Qurtubi refers back to the account at the start of the surah.",
+            "bn": "ওয়া আন্নাহু লাম্মা কামা আবদুল্লাহি ইয়াদঊহু কাদূ ইয়াকূনূনা আলাইহি লিবাদা: আর এই যে, আল্লাহর বান্দা যখন তাঁকে ডাকতে দাঁড়াল, তারা প্রায় তার উপর জমাট ভিড় হয়ে গেল। আয়াতটি এসেছে ৭২:১৮-এর ঠিক পরে, যেখানে বলা হয়েছে মাসজিদগুলো আল্লাহর। পরের আয়াতেই আসে 'বলুন' আদেশ। কুরতুবী ও বাগাভী দুজনেই বলেন, এখানে আল্লাহর বান্দা মানে মুহাম্মাদ ﷺ। সময়টাও দুজনে একই দেন: তিনি তখন বাতনে নাখলায় নামাজ পড়ছিলেন, কুরআন তিলাওয়াত করছিলেন। কুরতুবী এ জন্য সূরার শুরুর বর্ণনার দিকে ফিরে যেতে বলেন।"
+          },
+          {
+            "en": "Who is speaking depends partly on how the first word is voiced. Al-Baghawi reports that Nafi' and Abu Bakr read wa-innahu, with kasra, and the rest wa-annahu, with fatha. Al-Qurtubi allows both: with fatha the sense is that Allah revealed to him that, and with kasra the sentence is a fresh start. The particle's wider story through the surah is told at 72:3. Here the harder question is the pronoun in kadu, they almost. The verse names no one, and the commentators give three answers, which the sections below take in turn.",
+            "bn": "কে বলছে, তা কিছুটা নির্ভর করে প্রথম শব্দের হরকতের উপর। বাগাভী জানান, নাফে' ও আবু বকর যের দিয়ে ওয়া ইন্নাহু পড়েন, বাকিরা যবর দিয়ে ওয়া আন্নাহু। কুরতুবী দুটোকেই বৈধ বলেন। যবর হলে অর্থ দাঁড়ায়, আল্লাহ তাঁর কাছে ওহি পাঠালেন যে। যের হলে বাক্যটি নতুন করে শুরু। গোটা সূরাজুড়ে এই অব্যয়ের আলোচনা আছে ৭২:৩ আয়াতে। এখানে কঠিন প্রশ্নটা অন্য জায়গায়: কাদূ, 'তারা প্রায়', এই 'তারা' কারা? আয়াত কারও নাম নেয় না। তাফসীরকারেরা তিনটি উত্তর দেন, পরের অংশগুলোতে একে একে সেগুলো আসছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Named Only as Servant",
+          "bn": "শুধু বান্দা নামে"
+        },
+        "p": [
+          {
+            "en": "The verse does not say the Prophet or the Messenger here. It says 'abd Allah, the servant of Allah, and it says it at the moment he stands to call on his Lord. At-Tabari glosses the phrase as Muhammad, the Messenger of Allah ﷺ, and the Muyassar simply writes Muhammad ﷺ, so no commentator doubts who is meant. What the wording chooses is the title: a name every worshipper can share with him, given to him in the act of worship.",
+            "bn": "আয়াত এখানে 'নবী' বা 'রাসূল' বলে না। বলে আবদুল্লাহ, আল্লাহর বান্দা। আর বলে ঠিক সেই মুহূর্তে, যখন তিনি নিজের রবকে ডাকতে দাঁড়িয়েছেন। তাবারী শব্দটির ব্যাখ্যা দেন মুহাম্মাদ রাসূলুল্লাহ ﷺ বলে, মুয়াসসার সোজা লেখে মুহাম্মাদ ﷺ। কাকে বোঝানো হয়েছে, তা নিয়ে তাই কোনো তাফসীরকারের সংশয় নেই। শব্দচয়নে যা চোখে পড়ে তা হলো উপাধিটা। এ এমন এক নাম, যা প্রত্যেক ইবাদতকারী তাঁর সঙ্গে ভাগ করে নিতে পারে, আর তাঁকে তা দেওয়া হয়েছে ইবাদতরত অবস্থায়।"
+          },
+          {
+            "en": "Yad'uhu, calling on Him, is read in several ways. At-Tabari: calling on Allah, saying there is no god but Allah. Al-Qurtubi: worshipping Him. Al-Baghawi: worshipping Him and reciting the Qur'an. As-Sa'di gathers three: asking Him, worshipping Him and reciting the Qur'an. Al-Qurtubi also relays from Ibn Jurayj another direction: he stood up to them, calling them to Allah Most High. On the first glosses the crowd is drawn by worship; on Ibn Jurayj's, by preaching. Al-Hasan, in at-Tabari, joins the two: saying there is no god but Allah and calling people to their Lord.",
+            "bn": "ইয়াদঊহু, 'তাঁকে ডাকছে', এর পাঠ কয়েক রকম। তাবারীর মতে, আল্লাহকে ডাকছেন, বলছেন লা ইলাহা ইল্লাল্লাহ। কুরতুবীর মতে, তাঁর ইবাদত করছেন। বাগাভীর মতে, তাঁর ইবাদত করছেন আর কুরআন পড়ছেন। সা'দী তিনটিকে এক করেন: তাঁর কাছে চাইছেন, তাঁর ইবাদত করছেন, কুরআন পড়ছেন। কুরতুবী ইবন জুরাইজ থেকে আরেক দিক আনেন: তিনি তাদের সামনে দাঁড়ালেন আল্লাহর দিকে দাওয়াত দিতে। প্রথম ব্যাখ্যাগুলোয় ভিড় টানে ইবাদত, ইবন জুরাইজের ব্যাখ্যায় দাওয়াত। তাবারীতে হাসান দুটিকে মিলিয়ে দেন: তিনি লা ইলাহা ইল্লাল্লাহ বলছিলেন আর মানুষকে তাদের রবের দিকে ডাকছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Libad: Packed in Layers",
+          "bn": "লিবাদ: স্তরে স্তরে ঠাসা"
+        },
+        "p": [
+          {
+            "en": "Libad is a plural. At-Tabari explains it as groups one on top of another, its singular libda, and says the Arabs call a great swarm of locusts that has climbed upon itself lubda. Al-Baghawi gives the root sense the same way: felt spread on the floor is called libd for its packed layers, and hair talabbada when it mats together. The short glosses at-Tabari gathers keep to this picture. Sa'id b. Jubayr: they piled up upon him, and in another chain, one upon another. Mujahid and Ibn Zayd: all together. Ibn 'Abbas, by yet another chain in at-Tabari: a'wanan, helpers.",
+            "bn": "লিবাদ বহুবচন। তাবারী এর ব্যাখ্যা দেন: একের উপর আরেক দল, একবচনে লিবদা। তিনি বলেন, পঙ্গপালের বিশাল ঝাঁক যখন একটার উপর আরেকটা চড়ে বসে, আরবরা তাকে বলে লুবদা। বাগাভী মূল অর্থ দেন একইভাবে। মেঝেতে বিছানো পশমি গালিচাকে লিবদ বলা হয় তার ঠাসা স্তরের জন্য, আর চুল জট পাকিয়ে গেলে বলা হয় তালাব্বাদা। তাবারীর সংগ্রহ করা ছোট ছোট ব্যাখ্যাও এই ছবিতেই থাকে। সাঈদ ইবন জুবাইর বলেন, তারা তাঁর উপর গাদাগাদি করে চাপল, অন্য সনদে, একে অন্যের উপর। মুজাহিদ ও ইবন যায়দ বলেন, সবাই একসঙ্গে। তাবারীর আরেক সনদে ইবন আব্বাস (রাঃ) বলেন, আ'ওয়ানা, সাহায্যকারী।"
+          },
+          {
+            "en": "The readers differ over the vowels. Libad, with kasra on the lam, is the reading of the many, al-Qurtubi says, and at-Tabari calls it the reading of the readers of the great cities. Lubad, with damma, al-Baghawi gives to Hisham from Ibn 'Amir; al-Qurtubi gives it to Mujahid, Ibn Muhaysin and Hisham; at-Tabari names only Ibn Muhaysin among the readers. Al-Qurtubi also lists lubud and lubbad from other readers. At-Tabari holds that libad and lubad mean the same, and says the reading of the cities is dearer to him.",
+            "bn": "কারীরা হরকত নিয়ে ভিন্ন পড়েন। কুরতুবী বলেন, লাম-এ যের দিয়ে লিবাদ সাধারণ কারীদের পাঠ। তাবারী একে বলেন বড় বড় শহরের কারীদের পাঠ। পেশ দিয়ে লুবাদ পাঠটি বাগাভী দেন ইবন আমির থেকে হিশামের নামে। কুরতুবী দেন মুজাহিদ, ইবন মুহাইসিন ও হিশামের নামে। তাবারী কারীদের মধ্যে কেবল ইবন মুহাইসিনের নাম নেন। কুরতুবী অন্য কারীদের থেকে লুবুদ ও লুব্বাদ পাঠও উল্লেখ করেন। তাবারীর মতে লিবাদ ও লুবাদের অর্থ এক, তবে শহরের কারীদের পাঠই তাঁর কাছে বেশি প্রিয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Jinn Pressing Close to Listen",
+          "bn": "শুনতে কাছে ঘেঁষে আসা জিন"
+        },
+        "p": [
+          {
+            "en": "The first answer makes the crowd the jinn. At-Tabari and Ibn Kathir relate from Ibn 'Abbas (RA), by the route Ibn Kathir names as al-'Awfi's, that when they heard the Prophet ﷺ reciting the Qur'an they drew near to him, and in Ibn Kathir's wording almost mounted him out of eagerness. He did not know of them until the messenger came to him and began to make him recite: say, it has been revealed to me that a group of jinn listened. Ibn Kathir adds that this view is narrated from az-Zubayr b. al-'Awwam (RA).",
+            "bn": "প্রথম উত্তরে ভিড়টা জিনদের। তাবারী ও ইবন কাসীর ইবন আব্বাস (রাঃ) থেকে বর্ণনা আনেন, যার সূত্রকে ইবন কাসীর বলেন আওফীর সূত্র। জিনেরা যখন নবী ﷺ-কে কুরআন তিলাওয়াত করতে শুনল, তাঁর কাছে ঘেঁষে এল। ইবন কাসীরের ভাষায়, আগ্রহের আতিশয্যে প্রায় তাঁর উপর চড়ে বসছিল। তিনি তাদের কথা জানতেন না। পরে বার্তাবাহক এসে তাঁকে পড়াতে শুরু করলেন: বলুন, আমার কাছে ওহি এসেছে যে জিনদের একটি দল মনোযোগ দিয়ে শুনেছে। ইবন কাসীর যোগ করেন, এই মত যুবাইর ইবনুল আওয়াম (রাঃ) থেকেও বর্ণিত।"
+          },
+          {
+            "en": "Ad-Dahhak, in at-Tabari, puts it in a line: they almost mounted him out of eagerness for the Qur'an they heard from him. Al-Baghawi gives the reading to ad-Dahhak and to 'Atiyya's report from Ibn 'Abbas, and pictures them climbing on one another and jostling. Al-Qurtubi relays az-Zubayr: these are the jinn when they listened to the Qur'an from the Prophet ﷺ, almost climbing on one another and falling, in their eagerness to hear. The Muyassar and as-Sa'di both read the verse this way: jinn heaped one upon another, crowding to hear the Qur'an from him, out of eagerness, as-Sa'di adds, for the guidance he brought.",
+            "bn": "তাবারীতে দাহহাক একটা বাক্যেই বলেন: তাঁর কাছে যে কুরআন শুনল, তার প্রতি আগ্রহে তারা প্রায় তাঁর উপর চড়ে বসছিল। বাগাভী এই ব্যাখ্যা দেন দাহহাকের নামে আর ইবন আব্বাস থেকে আতিয়্যার বর্ণনায়। তাঁর ছবিতে তারা একে অন্যের উপর চড়ছে, ঠেলাঠেলি করছে। কুরতুবী যুবাইর থেকে আনেন: এরা সেই জিন, যারা নবী ﷺ-এর কাছ থেকে কুরআন শুনেছিল। শোনার আগ্রহে তারা একে অন্যের উপর চড়ে প্রায় পড়ে যাচ্ছিল। মুয়াসসার ও সা'দী দুজনেই আয়াতটি এভাবে পড়েন: তাঁর কাছ থেকে কুরআন শুনতে জিনেরা একের উপর এক ভিড় করছিল। সা'দী যোগ করেন, তাঁর আনা হিদায়াত শোনার আগ্রহে।"
+          },
+          {
+            "en": "At-Tabari draws out what this answer does to the sentence. Whoever holds it, he says, makes and that when the servant of Allah stood part of what was revealed to the Prophet ﷺ: say, it has been revealed to me that a group of jinn listened, and that when the servant of Allah stood calling on Him. The verse then tells him, as revelation, of a crowd he had not known was there. Al-Qurtubi also relays from Makhul a report about a pledge the jinn made that night; it comes with no grading, and nothing here rests on it.",
+            "bn": "এই উত্তর বাক্যটির কী রূপ দেয়, তাবারী তা খুলে বলেন। তাঁর কথায়, যাঁরা এ মত রাখেন, তাঁরা 'আর এই যে, আল্লাহর বান্দা যখন দাঁড়াল' অংশটিকে নবী ﷺ-এর কাছে আসা ওহির অংশ ধরেন। অর্থ দাঁড়ায়: বলুন, আমার কাছে ওহি এসেছে যে জিনদের একটি দল শুনেছে, আর এই যে, আল্লাহর বান্দা যখন তাঁকে ডাকতে দাঁড়াল। তাহলে আয়াতটি ওহির মাধ্যমে তাঁকে এমন এক ভিড়ের খবর দিচ্ছে, যার উপস্থিতি তিনি জানতেন না। কুরতুবী মাকহূল থেকে সেই রাতে জিনদের বাইয়াত নিয়ে একটি বর্ণনাও আনেন। এর কোনো মান নির্ণয় নেই, তাই এখানে এর উপর কিছু দাঁড় করানো হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bowing With His Bowing",
+          "bn": "তাঁর রুকুর সঙ্গে রুকু"
+        },
+        "p": [
+          {
+            "en": "The second answer keeps the jinn as speakers but changes the crowd. At-Tabari relates from Sa'id b. Jubayr, from Ibn 'Abbas, that these are the jinn's words to their people. When they saw him praying, with his Companions bowing as he bowed and prostrating as he prostrated, they marvelled at how his Companions obeyed him, and told their people: when the servant of Allah stood calling on Him, they almost became a mass upon him. At-Tabari has the same from Sa'id himself by another chain, and Ibn Kathir, al-Baghawi and al-Qurtubi report it too.",
+            "bn": "দ্বিতীয় উত্তরে বক্তা এখনো জিনেরা, তবে ভিড়টা বদলে যায়। তাবারী সাঈদ ইবন জুবাইরের সূত্রে ইবন আব্বাস থেকে আনেন: এ হলো জিনদের কথা, তাদের জাতির কাছে। তারা দেখল, তিনি নামাজ পড়ছেন, আর তাঁর সাহাবীরা তাঁর রুকুর সঙ্গে রুকু করছেন, তাঁর সিজদার সঙ্গে সিজদা। সাহাবীদের এমন আনুগত্য দেখে তারা অবাক হলো। ফিরে গিয়ে জাতিকে বলল: আল্লাহর বান্দা যখন তাঁকে ডাকতে দাঁড়াল, তারা প্রায় তার উপর জমাট ভিড় হয়ে গেল। তাবারী অন্য সনদে সাঈদের নিজের কথাতেও এটি আনেন। ইবন কাসীর, বাগাভী ও কুরতুবীও এটি বর্ণনা করেন।"
+          },
+          {
+            "en": "Jami' at-Tirmidhi 3323 carries it through Sa'id b. Jubayr from Ibn 'Abbas: \"The jinns said to their people: When the worshipper stood up invoking Him in prayer, they just made round him a dense crowd as if sticking one over the other.\" He said: \"When they saw him performing Salat, and his Companions were performing Salãt, and they were prostrating along with his prostrations.\" He said: \"They were amazed at how his Companions obeyed him so they said to their people: When the worshipper stood up invoking Him in prayer, they just made round Him a dense crowd as if sticking one over the other.\"",
+            "bn": "জামি' তিরমিযী ৩৩২৩ নম্বরে সাঈদ ইবন জুবাইরের সূত্রে ইবন আব্বাস থেকে এটি আছে: জিনেরা তাদের জাতিকে বলেছিল, \"আল্লাহর বান্দা যখন তাঁকে ডাকতে দাঁড়াল, তারা তাকে ঘিরে প্রায় একজনের উপর আরেকজন চেপে জমাট ভিড় করে ফেলল।\" তিনি বলেন: \"তারা দেখল, তিনি নামাজ পড়ছেন, আর তাঁর সাহাবীরা তাঁর নামাজের সঙ্গে নামাজ পড়ছেন, তাঁর সিজদার সঙ্গে সিজদা করছেন।\" তিনি বলেন: \"সাহাবীদের আনুগত্য দেখে তারা অবাক হলো, তাই নিজেদের জাতিকে বলল, আল্লাহর বান্দা যখন তাঁকে ডাকতে দাঁড়াল, তারা প্রায় তার উপর জমাট ভিড় হয়ে গেল।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "At-Tirmidhi grades it himself: this hadith is hasan sahih. It is the closing part of a longer narration about the night at Nakhla, which belongs to 72:1. His wording has the Companions praying with his prayer and prostrating with his prostration, where at-Tabari's has bowing and prostrating. Those who hold this answer, at-Tabari says, read wa-annahu with fatha, joining it to the and that of exalted is the majesty of our Lord in 72:3, though the kasra is open to them as a fresh start.",
+            "bn": "তিরমিযী নিজেই এর মান বলেন: হাদীসটি হাসান সহীহ। এটি নাখলার রাত নিয়ে একটি দীর্ঘ বর্ণনার শেষ অংশ, যার জায়গা ৭২:১ আয়াতে। তিরমিযীর ভাষায় সাহাবীরা তাঁর নামাজের সঙ্গে নামাজ পড়ছেন, সিজদার সঙ্গে সিজদা করছেন। তাবারীর ভাষায় আছে রুকু আর সিজদা। তাবারী বলেন, যাঁরা এই উত্তর গ্রহণ করেন, তাঁরা যবর দিয়ে ওয়া আন্নাহু পড়েন। তাঁরা একে যুক্ত করেন ৭২:৩-এর 'আর এই যে, আমাদের রবের মর্যাদা সমুচ্চ' কথার সঙ্গে। তবে নতুন বাক্য ধরে যের পড়ার পথও তাঁদের জন্য খোলা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Banding Together Against the Light",
+          "bn": "আলো নেভাতে একজোট"
+        },
+        "p": [
+          {
+            "en": "The third answer turns the crowd hostile. Al-Hasan, in at-Tabari and Ibn Kathir: when the Messenger of Allah ﷺ stood saying there is no god but Allah and calling people to their Lord, the Arabs almost came upon him all together. Qatada: humans and jinn banded together over this matter to put it out, but Allah refused anything but to help it, carry it through and make it prevail over whoever opposed it. In a second chain in at-Tabari, Qatada says they were eager to put out this light that Allah had sent down.",
+            "bn": "তৃতীয় উত্তরে ভিড়টা শত্রুর। তাবারী ও ইবন কাসীরে হাসান বলেন: রাসূলুল্লাহ ﷺ যখন লা ইলাহা ইল্লাল্লাহ বলে দাঁড়ালেন, মানুষকে তাদের রবের দিকে ডাকলেন, আরবরা প্রায় সবাই একসঙ্গে তাঁর উপর চড়াও হলো। কাতাদা বলেন: মানুষ আর জিন এই দাওয়াত নিভিয়ে দিতে একজোট হয়েছিল। কিন্তু আল্লাহ তা হতে দেননি। তিনি একে সাহায্য করেছেন, এগিয়ে নিয়েছেন, আর যারা এর বিরোধিতা করেছে তাদের উপর একে বিজয়ী করেছেন। তাবারীর আরেক সনদে কাতাদা বলেন, আল্লাহর নাযিল করা এই আলো নিভিয়ে দিতে তারা উঠেপড়ে লেগেছিল।"
+          },
+          {
+            "en": "Ibn Zayd: they backed one another against him, against the Messenger of Allah ﷺ. Al-Baghawi joins al-Hasan, Qatada and Ibn Zayd in one line: humans and jinn massed against him to cancel the truth he brought and put out the light of Allah, and Allah refused anything but to complete His light. Al-Qurtubi adds, under it is said, that the idolaters almost climbed on one another in rage against the Prophet ﷺ. Those who hold this answer, at-Tabari notes, read wa-annahu with fatha.",
+            "bn": "ইবন যায়দ বলেন: তারা তাঁর বিরুদ্ধে, রাসূলুল্লাহ ﷺ-এর বিরুদ্ধে, একে অন্যকে মদদ দিয়েছিল। বাগাভী হাসান, কাতাদা ও ইবন যায়দকে একটা বাক্যেই মিলিয়ে দেন: তাঁর আনা সত্যকে বাতিল করতে আর আল্লাহর নূর নিভিয়ে দিতে মানুষ ও জিন তাঁর বিরুদ্ধে জোট বাঁধল। কিন্তু আল্লাহ তাঁর নূর পূর্ণ না করে ছাড়লেন না। কুরতুবী 'বলা হয়' বলে যোগ করেন, মুশরিকরা নবী ﷺ-এর প্রতি ক্রোধে প্রায় একে অন্যের উপর চড়ে বসছিল। তাবারী জানান, এই উত্তরের অনুসারীরাও যবর দিয়ে ওয়া আন্নাহু পড়েন।"
+          },
+          {
+            "en": "This answer describes a coalition, in his own time, against one man calling on his Lord, and Qatada's words already say how the call fared. It names no later people and licenses nothing against any living person or community: no reader may cast a neighbour, a rival group or another nation as those who banded against him. What it asks of a reader is a look inward, at any time one has joined a crowd against something true.",
+            "bn": "এই উত্তর বর্ণনা করে তাঁর নিজের যুগের এক জোটের কথা, যা দাঁড়িয়েছিল রবকে ডাকা একজন মানুষের বিরুদ্ধে। সেই দাওয়াতের পরিণতি কী হলো, কাতাদার কথাতেই তা আছে। পরের কোনো জাতির নাম এখানে নেই। আজকের কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে আয়াতটি কোনো কিছুর অনুমতি দেয় না। কোনো পাঠক তার প্রতিবেশী, প্রতিপক্ষ দল বা অন্য কোনো জাতিকে 'তাঁর বিরুদ্ধে জোট বাঁধা লোক' বানাতে পারে না। আয়াতটি পাঠকের কাছে চায় নিজের দিকে তাকানো: কখনো কি আমি কোনো সত্যের বিরুদ্ধে ভিড়ে মিশেছি?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Arguments for the Third",
+          "bn": "তৃতীয় মতের পক্ষে দুই যুক্তি"
+        },
+        "p": [
+          {
+            "en": "At-Tabari judges the third answer the most correct: it is Allah's report that when His Messenger ﷺ stood calling on Him, the Arabs almost came upon him all together to put out the light of Allah. He gives two reasons. The sentence follows and that the masajid belong to Allah, which is Allah's own report, so this sentence is His report as well. And since that verse ends so do not call on anyone with Allah, what follows naturally tells what the Messenger ﷺ, so commanded, met, not how many answered him or how quickly.",
+            "bn": "তাবারী তৃতীয় উত্তরকেই সবচেয়ে সঠিক মনে করেন। তাঁর মতে এটি আল্লাহর দেওয়া খবর: তাঁর রাসূল ﷺ যখন তাঁকে ডাকতে দাঁড়ালেন, আল্লাহর নূর নেভাতে আরবরা প্রায় সবাই একসঙ্গে তাঁর উপর চড়াও হলো। তিনি দুটি কারণ দেন। এক, বাক্যটি এসেছে 'আর এই যে, মাসজিদগুলো আল্লাহর' কথার পরে, যা আল্লাহর নিজের খবর। তাই এটিও তাঁরই খবর। দুই, সেই আয়াত শেষ হয়েছে 'কাজেই আল্লাহর সঙ্গে কাউকে ডেকো না' দিয়ে। তাহলে পরের কথা স্বাভাবিকভাবেই জানায়, এই আদেশ পাওয়া রাসূল ﷺ কিসের মুখোমুখি হলেন। কতজন কত তাড়াতাড়ি সাড়া দিল, সে খবর নয়।"
+          },
+          {
+            "en": "Ibn Kathir, in the English abridgment of his tafsir, records the third view also from Ibn 'Abbas, Mujahid, Sa'id b. Jubayr and Ibn Zayd, notes at-Tabari's preference, and calls it the most apparent meaning because of 72:20: say, I only call on my Lord. Yet the other two keep their weight. The first is the reading of the Muyassar and as-Sa'di; the second rests on a chain at-Tirmidhi grades hasan sahih. Al-Qurtubi lists all three and reports at-Tabari's choice without adding his own. The disagreement stands, and this article leaves it standing.",
+            "bn": "ইবন কাসীরের তাফসীরের ইংরেজি সংক্ষেপে তৃতীয় মতটি ইবন আব্বাস, মুজাহিদ, সাঈদ ইবন জুবাইর ও ইবন যায়দ থেকেও বর্ণিত বলে উল্লেখ আছে। সেখানে তাবারীর পছন্দের কথাও আছে, আর ৭২:২০ আয়াতের কারণে একে বলা হয়েছে সবচেয়ে স্পষ্ট অর্থ: বলুন, আমি শুধু আমার রবকেই ডাকি। তবু বাকি দুটি মতের ওজন কমে না। প্রথমটি মুয়াসসার ও সা'দীর পাঠ। দ্বিতীয়টির ভিত্তি এমন এক সনদ, যাকে তিরমিযী হাসান সহীহ বলেছেন। কুরতুবী তিনটিই তুলে ধরেন, তাবারীর পছন্দও জানান, নিজের কোনো রায় যোগ করেন না। মতভেদটা তাই মতভেদ হিসেবেই থাকছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Servant, Three Crowds",
+          "bn": "এক বান্দা, তিন ভিড়"
+        },
+        "p": [
+          {
+            "en": "Set the three answers side by side and one thing holds in all of them: a single servant stands to call on his Lord, and others gather thickly around him. In one, they come to listen; in another, they move in rows behind him; in the third, they press against him. His standing is the same in all three. The verses after it, from 72:20, give him the words to speak in reply, and 72:21 and 72:23 have their own articles here.",
+            "bn": "তিনটি উত্তর পাশাপাশি রাখলে একটা জিনিস সবখানে একই থাকে। একজন বান্দা তাঁর রবকে ডাকতে দাঁড়িয়েছেন, আর অন্যরা তাঁর চারপাশে ঘন হয়ে জমছে। এক উত্তরে তারা আসে শুনতে। আরেকটিতে তাঁর পেছনে সারি বেঁধে চলে। তৃতীয়টিতে তাঁর বিরুদ্ধে চাপ দেয়। তিনটিতেই তাঁর দাঁড়ানো একই রকম। পরের আয়াতগুলো, ৭২:২০ থেকে, তাঁকে জবাবের ভাষা শিখিয়ে দেয়। ৭২:২১ ও ৭২:২৩ নিয়ে এখানে আলাদা লেখা আছে।"
+          },
+          {
+            "en": "For a reader, the verse invites self-examination rather than a verdict on others. When the Qur'an is recited, do I draw near like those who listened? When I pray in a row, do I move with the imam, as the jinn watched the Companions do? When the call to Allah unsettles something I hold, do I join, even quietly, those who press against it? And the title stays with us: the verse calls him 'abd Allah at the moment of his standing, and every believer who stands to pray is offered that same name.",
+            "bn": "পাঠকের জন্য আয়াতটি অন্যের উপর রায় দেওয়ার জায়গা নয়, নিজেকে যাচাইয়ের জায়গা। কুরআন তিলাওয়াত হলে আমি কি তাদের মতো কাছে যাই, যারা শুনতে এসেছিল? জামাতে দাঁড়ালে আমি কি ইমামের সঙ্গে সঙ্গে চলি, যেমনটা জিনেরা সাহাবীদের করতে দেখেছিল? আল্লাহর ডাক যখন আমার কোনো প্রিয় অভ্যাসে নাড়া দেয়, আমি কি চুপিচুপি হলেও তাদের দলে ভিড়ি, যারা এর বিরুদ্ধে চাপ দেয়? আর উপাধিটাও আমাদের সঙ্গে থেকে যায়। দাঁড়ানোর মুহূর্তে আয়াত তাঁকে ডাকে আবদুল্লাহ বলে। নামাজে দাঁড়ানো প্রত্যেক মুমিনের জন্য সেই নামটি খোলা।"
+          }
+        ]
+      }
+    ]
+  },
   "72:21": {
     "sections": [
       {

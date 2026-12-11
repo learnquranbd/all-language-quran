@@ -56903,6 +56903,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not bolt from the reminder the way a frightened herd bolts from danger: stand still, hear the Qur'an out, and do not let other people's flight carry you along.",
     "lessonBn": "ভয় পাওয়া পাল যেভাবে বিপদ দেখে ছুটে পালায়, উপদেশ থেকে সেভাবে পালাবেন না। স্থির হয়ে কুরআনের কথা শেষ পর্যন্ত শুনুন, আর অন্যদের পালানো যেন আপনাকেও টেনে না নেয়।"
+  },
+  "72:19": {
+    "reflectionEn": "One man stands to call on his Lord, and a crowd gathers so thick that it almost piles upon him. The verse does not say who they were, and the commentators see three crowds in it: jinn pressing close to hear the recitation, Companions moving in rows behind his bowing and prostration, and opponents banding together to put out the light he carried. Notice what the verse calls him at that moment: no rank, only 'Abd Allah, the servant of Allah. One standing drew eagerness, following and hostility, and the standing itself did not change. Which of those crowds am I in when the call to Allah reaches me? And when I stand to call on Him, do I stand as His servant, whatever gathers around me?",
+    "reflectionBn": "একজন মানুষ দাঁড়িয়েছেন তাঁর রবকে ডাকতে। আর চারপাশে এমন ভিড় জমে যে প্রায় তাঁর উপর গাদাগাদি হয়ে পড়ে। ভিড়টা কাদের, আয়াত তা বলে না। তাফসীরকারেরা এতে তিন রকম ভিড় দেখেন। তিলাওয়াত শুনতে জিনদের ঠেলাঠেলি। তাঁর রুকু-সিজদার পেছনে সারি বেঁধে চলা সাহাবীরা। আর তাঁর আনা আলো নিভিয়ে দিতে একজোট হওয়া বিরোধীরা। খেয়াল করুন, সেই মুহূর্তে আয়াত তাঁকে কী নামে ডাকে। কোনো পদবি নয়, শুধু আবদুল্লাহ, আল্লাহর বান্দা। একই দাঁড়ানো কারও মনে জাগিয়েছে আগ্রহ, কারও মধ্যে অনুসরণ, কারও মধ্যে শত্রুতা। অথচ দাঁড়ানোটা একটুও বদলায়নি। আল্লাহর ডাক যখন আমার কাছে পৌঁছায়, আমি কোন ভিড়ে থাকি? আর আমি যখন তাঁকে ডাকতে দাঁড়াই, চারপাশে যা-ই জমুক, আমি কি তাঁর বান্দা হয়েই দাঁড়াই?",
+    "pointsEn": [
+      "When I hear the Qur'an recited, do I draw closer to listen, or let it play in the background of my day?",
+      "In congregational prayer, do I move with the imam, or sometimes race ahead and sometimes lag behind?",
+      "Have I ever joined a crowd against something true simply because the crowd was large?",
+      "If 'servant of Allah' came before every other title I hold, what would change in my day?",
+      "When pressure gathers around something I know is right, do I keep standing, or wait for the crowd to thin?"
+    ],
+    "pointsBn": [
+      "কুরআন তিলাওয়াত কানে এলে আমি কি শুনতে আরও কাছে যাই, নাকি দিনের পেছনের আওয়াজ হিসেবে বাজতে দিই?",
+      "জামাতের নামাজে আমি কি ইমামের সঙ্গে সঙ্গে চলি, নাকি কখনো আগে বেড়ে যাই, কখনো পিছিয়ে পড়ি?",
+      "দল ভারী বলেই কি কখনো কোনো সত্যের বিরুদ্ধে ভিড়ে শামিল হয়েছি?",
+      "আমার সব পরিচয়ের আগে যদি 'আল্লাহর বান্দা' পরিচয়টা থাকত, আমার দিনে কী বদলাত?",
+      "যে কাজকে সঠিক বলে জানি, তার চারপাশে চাপ জমলে আমি কি দাঁড়িয়ে থাকি, নাকি ভিড় পাতলা হওয়ার অপেক্ষা করি?"
+    ],
+    "lessonEn": "Stand before Allah as His servant whatever crowd gathers around you, and when His call reaches you, be among those who draw near to hear and follow.",
+    "lessonBn": "চারপাশে যে ভিড়ই জমুক, আল্লাহর সামনে তাঁর বান্দা হয়েই দাঁড়ান। আর তাঁর ডাক যখন আপনার কাছে পৌঁছায়, সেই দলে থাকুন যারা শুনতে ও মানতে কাছে আসে।"
   }
 };
 
