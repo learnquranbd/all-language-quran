@@ -155,6 +155,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "66:4": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Door Before the Verdict",
+          "bn": "রায়ের আগে খোলা দরজা"
+        },
+        "p": [
+          {
+            "en": "In tatuba ila-llahi fa-qad saghat qulubukuma: if you two turn in repentance to Allah, for your hearts have leaned. The verb is dual, and the commentators agree on whom it addresses. Al-Qurtubi and al-Baghawi name 'A'ishah and Hafsah (RA); the Muyassar writes the two names into its paraphrase; as-Sa'di calls them the two noble wives of the Prophet ﷺ. At-Tabari, on the next clause, identifies them as the wife to whom the Prophet ﷺ confided his word and the wife to whom she disclosed it.",
+            "bn": "ইন তাতূবা ইলাল্লাহি ফাকাদ সাগাত কুলূবুকুমা: তোমরা দুজন যদি আল্লাহর কাছে তওবা কর, কেননা তোমাদের অন্তর ঝুঁকে পড়েছে। ক্রিয়াটি দ্বিবচন। কাদের ডাকা হচ্ছে, তা নিয়ে মুফাসসিরদের মধ্যে কোনো দ্বিমত নেই। কুরতুবী ও বাগাভী আয়েশা ও হাফসা (রাঃ)-এর নাম বলেন। মুয়াসসার তার সরল ব্যাখ্যার ভেতরেই নাম দুটি বসিয়ে দেয়। সা'দী তাঁদের বলেন নবী ﷺ-এর দুই সম্মানিত স্ত্রী। তাবারী পরের অংশের আলোচনায় পরিচয়টা দেন এভাবে: একজন সেই স্ত্রী, যাঁকে নবী ﷺ গোপনে একটা কথা বলেছিলেন, আর অন্যজন সেই স্ত্রী, যাঁকে প্রথমজন কথাটা জানিয়ে দিয়েছিলেন।"
+          },
+          {
+            "en": "Al-Qurtubi points out a feature of the grammar that shapes the reading. Fa-qad saghat qulubukuma is not the answer to the condition, because the leaning had already taken place; the answer is left unsaid since it is understood: if you turn, it will be better for you, for your hearts have leaned. He also explains the plural qulub, hearts, for two people: when Arabs mention one thing belonging to each of two owners, they put it in the plural, since nothing is confused by it. As-Sa'di states the order plainly: Allah offered them repentance, and reproached them.",
+            "bn": "কুরতুবী এখানে ব্যাকরণের একটা দিক দেখান, যা অর্থ বোঝার পথ ঠিক করে দেয়। ফাকাদ সাগাত কুলূবুকুমা শর্তের জবাব নয়, কারণ অন্তরের ঝুঁকে পড়া আগেই ঘটে গিয়েছিল। জবাবটা উহ্য রাখা হয়েছে, কেননা তা বোঝাই যায়: তোমরা ফিরে এলে সেটাই তোমাদের জন্য ভালো, অন্তর তো ঝুঁকেই পড়েছে। দুজনের জন্য বহুবচন কুলূব কেন এল, সেটাও তিনি বুঝিয়ে দেন। দুজন মানুষের প্রত্যেকের একটি করে জিনিসের কথা বলতে গেলে আরবরা বহুবচন আনে, কারণ তাতে কোনো গোলমাল হয় না। সা'দী ক্রমটা সোজা কথায় বলেন: আল্লাহ তাঁদের সামনে তওবার সুযোগ রাখলেন, আর সেই সঙ্গে তাঁদের তিরস্কার করলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Question Held for a Year",
+          "bn": "এক বছর আটকে রাখা প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "How the two came to be named is itself a lesson in seeking knowledge. In Muslim's Sahih (1479b), Ibn 'Abbas (RA) says he wanted to ask 'Umar (RA) about a verse and waited a whole year, held back by awe of him, until 'Umar went out for Hajj. On the way back 'Umar stepped aside to an arak tree; Ibn 'Abbas waited for him, then walked with him and asked. In the version at-Tabari and al-Baghawi carry through az-Zuhri, he poured water over 'Umar's hands for his wudu' and asked at that moment.",
+            "bn": "দুজনের নাম কীভাবে জানা গেল, সে ঘটনাটাই ইলম শেখার এক শিক্ষা। মুসলিম তাঁর সহীহ গ্রন্থে (1479b) ইবন আব্বাস (রাঃ)-এর কথা এনেছেন। একটা আয়াত নিয়ে তিনি উমর (রাঃ)-কে জিজ্ঞেস করতে চাইছিলেন, কিন্তু তাঁর প্রতি সমীহের কারণে পুরো এক বছর পারেননি। শেষে উমর হজে বের হলেন, তিনিও সঙ্গী হলেন। ফেরার পথে উমর প্রয়োজন সারতে একটা আরাক গাছের দিকে সরে গেলেন। ইবন আব্বাস অপেক্ষা করলেন, তারপর পাশাপাশি হাঁটতে হাঁটতে প্রশ্নটা করলেন। যুহরীর সূত্রে তাবারী ও বাগাভী যে বর্ণনা আনেন, তাতে তিনি উমরের হাতে অজুর পানি ঢালছিলেন, আর ঠিক তখনই জিজ্ঞেস করেন।"
+          },
+          {
+            "en": "A short wording in al-Bukhari (4914) reads: \"Narrated Ibn `Abbas: I intended to ask `Umar so I said, \"Who were those two ladies who tried to back each other against the Prophet?\" I hardly finished my speech when he said, They were `Aisha and Hafsa.\"\" Al-Bukhari placed it in his Sahih, which is his own judgement of it, and adds no other grading. Ibn Kathir says the long account was recorded by al-Bukhari, Muslim, at-Tirmidhi and an-Nasa'i through az-Zuhri, and al-Baghawi brings it through al-Bukhari's own chain.",
+            "bn": "বুখারীর একটি সংক্ষিপ্ত বর্ণনা (৪৯১৪) এরকম: \"ইবন আব্বাস বলেন: আমি উমরকে জিজ্ঞেস করতে চাইলাম। বললাম, নবীর বিরুদ্ধে যে দুই নারী একে অপরকে সহযোগিতা করেছিলেন, তাঁরা কারা? আমার কথা শেষ হতে না হতেই তিনি বললেন: আয়েশা ও হাফসা।\" বুখারী এটি তাঁর সহীহ গ্রন্থে রেখেছেন, সেটাই তাঁর নিজের বিচার। আলাদা কোনো মান তিনি উল্লেখ করেননি। ইবন কাসীর জানান, দীর্ঘ বর্ণনাটি যুহরীর সূত্রে বুখারী, মুসলিম, তিরমিযী ও নাসাঈ সংকলন করেছেন। বাগাভী এটি এনেছেন বুখারীর নিজস্ব সনদে।"
+          },
+          {
+            "en": "At-Tabari keeps az-Zuhri's aside: 'Umar disliked the question, by Allah, yet he did not conceal the answer. In Muslim's wording, when Ibn 'Abbas confessed his year of hesitation, 'Umar told him not to do that: if you think I have any knowledge, ask me, and if I know it I will tell you. Two kinds of conduct meet here. A student held back out of respect, and a teacher answered, without hiding anything, a hard question that touched his own daughter Hafsah.",
+            "bn": "তাবারী যুহরীর একটা মন্তব্য রেখে দিয়েছেন: আল্লাহর কসম, প্রশ্নটা উমরের ভালো লাগেনি, তবু তিনি উত্তর গোপন করেননি। মুসলিমের বর্ণনায় ইবন আব্বাস যখন স্বীকার করলেন যে এক বছর ধরে সাহস পাননি, উমর বললেন: এমন কোরো না। আমার কাছে কোনো জ্ঞান আছে মনে হলে জিজ্ঞেস করবে, জানা থাকলে বলে দেব। এখানে দুই রকম আদব পাশাপাশি দেখা যায়। ছাত্র সম্মান করে চুপ ছিলেন। আর শিক্ষক এমন এক কঠিন প্রশ্নের জবাব কিছু না লুকিয়ে দিলেন, যা তাঁর নিজের মেয়ে হাফসাকে ঘিরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Leaned, Swerved, Sinned",
+          "bn": "হেলে পড়া, সরে যাওয়া, গুনাহ"
+        },
+        "p": [
+          {
+            "en": "Saghat is a verb of leaning or tilting. Qatada, in at-Tabari, glosses it as your hearts have inclined; ad-Dahhak and Sufyan say they have swerved, zaghat. A report at-Tabari carries from Ibn 'Abbas goes further: your hearts have sinned. Al-Qurtubi joins two senses, swerved and inclined away from what is right, and al-Baghawi adds that the two had thereby made repentance due upon themselves. Ma'arif al-Qur'an says the same in its own words: their hearts had deviated, and this was a sin for which repentance was necessary.",
+            "bn": "সাগাত মানে হেলে পড়া, এক দিকে ঝুঁকে যাওয়া। তাবারীর বর্ণনায় কাতাদা এর অর্থ করেন: তোমাদের অন্তর ঝুঁকে গেছে। দাহহাক ও সুফিয়ান বলেন, যাগাত, অর্থাৎ সরে গেছে। ইবন আব্বাস থেকে তাবারী যে বর্ণনা আনেন, তা আরও এক ধাপ এগিয়ে বলে: তোমাদের অন্তর গুনাহ করেছে। কুরতুবী দুটি অর্থ একসঙ্গে রাখেন: হক থেকে সরে গেছে, অন্য দিকে হেলে পড়েছে। বাগাভী যোগ করেন, এর ফলে তাঁদের উপর তওবা জরুরি হয়ে গিয়েছিল। মাআরিফুল কুরআনও নিজের ভাষায় একই কথা বলে: তাঁদের অন্তর বিচ্যুত হয়েছিল, আর এটা এমন গুনাহ, যার জন্য তওবা দরকার ছিল।"
+          },
+          {
+            "en": "Mujahid, in a report at-Tabari carries, admits how lightly he had first taken the phrase. We used to think fa-qad saghat qulubukuma a small matter, he says, until I heard the reading of Ibn Mas'ud: in tatuba ila-llahi fa-qad zaghat qulubukuma. The harder verb in that reading made him see the weight of the softer one. Al-Qurtubi records one more view under the words it is said: that the hearts had leaned towards repentance.",
+            "bn": "তাবারীর আনা এক বর্ণনায় মুজাহিদ স্বীকার করেন, শুরুতে তিনি কথাটাকে হালকাভাবে নিয়েছিলেন। তিনি বলেন, আমরা ফাকাদ সাগাত কুলূবুকুমাকে সামান্য ব্যাপার ভাবতাম। তারপর ইবন মাসউদের কিরাআত শুনলাম: ইন তাতূবা ইলাল্লাহি ফাকাদ যাগাত কুলূবুকুমা। সেই কিরাআতের কড়া শব্দটা শুনে তিনি নরম শব্দটার ভার বুঝতে পারলেন। কুরতুবী 'বলা হয়' বলে আরও একটি মত রাখেন: অন্তর হেলে পড়েছিল তওবার দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Towards What the Hearts Tilted",
+          "bn": "অন্তর কোন দিকে হেলেছিল"
+        },
+        "p": [
+          {
+            "en": "The commentators differ on what the hearts leaned towards, and each answer follows the account of the surah's opening that he favours, which the reflection on 66:1 already sets out. At-Tabari says they came to love what the Prophet ﷺ disliked: his keeping away from his slave-woman and forbidding her to himself, or his forbidding himself some lawful thing on Hafsah's account. Ibn Zayd, in at-Tabari, puts it as their being pleased that he would keep away from her. Al-Qurtubi names both the slave-woman and the honey.",
+            "bn": "অন্তর ঠিক কোন দিকে ঝুঁকেছিল, তা নিয়ে মুফাসসিরদের মত আলাদা। সূরার শুরুর ঘটনা নিয়ে যিনি যে বর্ণনাকে অগ্রাধিকার দেন, তাঁর উত্তরও সেদিকেই যায়। ৬৬:১ আয়াতের আলোচনায় সে কাহিনি আগেই বলা হয়েছে। তাবারী বলেন, নবী ﷺ যা অপছন্দ করতেন, তাঁরা তা পছন্দ করে ফেলেছিলেন: তাঁর দাসীর কাছ থেকে দূরে থাকা আর তাকে নিজের জন্য হারাম করা, অথবা হাফসার কারণে কোনো হালাল জিনিস নিজের উপর হারাম করা। তাবারীর বর্ণনায় ইবন যাইদ বলেন, তিনি দাসীর কাছ থেকে দূরে থাকবেন, এতে তাঁরা খুশি হয়েছিলেন। কুরতুবী দাসী ও মধু দুটোরই উল্লেখ করেন।"
+          },
+          {
+            "en": "The Muyassar names a different object: the disclosing of his secret, which 66:3 relates. As-Sa'di reads it as a matter of conduct. Their hearts had leaned away from what befitted them: scrupulousness and courtesy towards the Messenger ﷺ, respect for him, and not making things hard for him. Ma'arif al-Qur'an adds that what they did stemmed from their love for him, but that in consulting each other they took a way that hurt him. The verse itself names no object at all. It names only the leaning, and leaves the door of return open.",
+            "bn": "মুয়াসসার অন্য একটা বিষয়ের কথা বলে: নবী ﷺ-এর গোপন কথা ফাঁস করে দেওয়া, যার বিবরণ আছে ৬৬:৩ আয়াতে। সা'দী বিষয়টাকে দেখেন আচরণের দিক থেকে। তাঁদের যা শোভা পায়, অন্তর সেখান থেকে সরে গিয়েছিল: রাসূল ﷺ-এর ব্যাপারে সাবধানতা ও আদব, তাঁর প্রতি সম্মান, আর তাঁকে কষ্টে না ফেলা। মাআরিফুল কুরআন যোগ করে, তাঁরা যা করেছিলেন তার মূলে ছিল নবী ﷺ-এর প্রতি ভালোবাসা। কিন্তু দুজনে পরামর্শ করে এমন পথ নিয়েছিলেন, যা তাঁকে কষ্ট দিয়েছিল। আয়াত নিজে কোনো বিষয়ের নাম নেয় না। শুধু ঝোঁকের কথা বলে, আর ফেরার দরজা খোলা রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If the Two Join Against Him",
+          "bn": "দুজনে যদি জোট বাঁধেন"
+        },
+        "p": [
+          {
+            "en": "Wa-in tazahara 'alayhi: and if you two back each other against him. Al-Baghawi records two readings: the people of Kufa read the za' light, and the others read it doubled. Ad-Dahhak, in at-Tabari, explains the backing as cooperating in disobeying the Prophet ﷺ and hurting him, and al-Qurtubi gives the same pair, disobedience and hurt. As-Sa'di reads it as helping each other in what weighs on him, with the matter continuing from them. The Muyassar puts it as cooperating against him in what grieves him.",
+            "bn": "ওয়া ইন তাযাহারা আলাইহি: আর তোমরা দুজন যদি তাঁর বিরুদ্ধে একে অপরকে সাহায্য কর। বাগাভী দুটি কিরাআতের কথা লেখেন: কুফার কারীরা ظ হরফটি তাশদীদ ছাড়া হালকা করে পড়েন, অন্যরা পড়েন তাশদীদসহ। তাবারীর বর্ণনায় দাহহাক এই সহযোগিতার ব্যাখ্যা দেন নবী ﷺ-এর নাফরমানি আর তাঁকে কষ্ট দেওয়ায় একজোট হওয়া হিসেবে। কুরতুবীও একই জোড়া কথা বলেন: নাফরমানি ও কষ্ট দেওয়া। সা'দী পড়েন এভাবে: যা তাঁর কাছে ভারী লাগে তাতে পরস্পরকে সাহায্য করা, আর সেটা চলতে থাকা। মুয়াসসারের ভাষায়, যা তাঁকে কষ্ট দেয় তাতে তাঁর বিরুদ্ধে সহযোগিতা।"
+          },
+          {
+            "en": "Fa-inna-llaha huwa mawlahu: then Allah, He is his protector. At-Tabari glosses mawla as his ally and helper, and al-Qurtubi draws the consequence: their backing each other would not harm him. Muslim records in his Sahih (1479a), from Ibn 'Abbas, a long account from 'Umar (RA). During the days the Prophet ﷺ kept apart from his wives, 'Umar went up to him and saw anger in his face. He said to him that if he had divorced them, Allah was with him, and His angels, Jibril and Mika'il, and 'Umar, Abu Bakr and the believers.",
+            "bn": "ফাইন্নাল্লাহা হুওয়া মাওলাহু: তবে আল্লাহ, তিনিই তাঁর অভিভাবক। তাবারী মাওলার অর্থ করেন বন্ধু ও সাহায্যকারী। কুরতুবী এর ফলটা বলে দেন: তাঁদের একজোট হওয়া তাঁর কোনো ক্ষতি করতে পারত না। মুসলিম তাঁর সহীহ গ্রন্থে (1479a) ইবন আব্বাসের সূত্রে উমর (রাঃ)-এর একটি দীর্ঘ বর্ণনা এনেছেন। নবী ﷺ যখন কিছুদিন স্ত্রীদের থেকে আলাদা ছিলেন, উমর তাঁর কাছে গিয়ে চেহারায় রাগের ছাপ দেখলেন। তিনি বললেন, আপনি যদি তাঁদের তালাক দিয়ে থাকেন, তবে আল্লাহ আপনার সঙ্গে আছেন, তাঁর ফেরেশতারা, জিবরীল ও মীকাঈল আছেন, আর আমি, আবু বকর ও মু'মিনরা আপনার সঙ্গে আছি।"
+          },
+          {
+            "en": "'Umar adds that seldom did he say anything, praising Allah, without hoping that Allah would confirm his words; and the verse of choice came down, 66:5, and with it this verse. Muslim placed the account in his Sahih and adds no grading of his own. Al-Qurtubi also records a view that the backing concerned pressing the Prophet ﷺ for maintenance, with a report from Jabir in Muslim; that report belongs to the verses of choice in al-Ahzab and is only pointed to here.",
+            "bn": "উমর আরও বলেন, আল্লাহর প্রশংসা করে বলছি, আমি খুব কমই এমন কোনো কথা বলেছি, যার বেলায় আশা করিনি যে আল্লাহ আমার কথার সত্যতা জানিয়ে দেবেন। তখনই ইখতিয়ারের আয়াত, ৬৬:৫, নাযিল হলো, আর তার সঙ্গে এই আয়াত। মুসলিম বর্ণনাটি তাঁর সহীহ গ্রন্থে রেখেছেন, আলাদা কোনো মান উল্লেখ করেননি। কুরতুবী আরও একটি মত উল্লেখ করেন: এই জোট ছিল নবী ﷺ-এর কাছে খোরপোশ বাড়ানোর দাবিতে। সঙ্গে মুসলিম থেকে জাবিরের একটি বর্ণনা দেন। সে বর্ণনা সূরা আহযাবের ইখতিয়ারের আয়াতগুলোর সঙ্গে যুক্ত, এখানে শুধু ইঙ্গিত করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who the Righteous Believers Are",
+          "bn": "নেককার মু'মিন কারা"
+        },
+        "p": [
+          {
+            "en": "Wa-jibrilu wa-salihu-l-mu'minin: and Jibril, and the righteous of the believers. Who the righteous are is the verse's widest disagreement. Many named Abu Bakr and 'Umar (RA): Mujahid and ad-Dahhak in at-Tabari, and 'Ikrimah and Sa'id ibn Jubayr in al-Qurtubi, who gives the reason that they were the fathers of 'A'ishah and Hafsah and had been a help to him in the matter. Al-Baghawi relays the same from Ibn Mas'ud and Ubayy ibn Ka'b. Ibn Kathir gives it too, adding that al-Hasan al-Basri included 'Uthman, and Layth ibn Abi Sulaym reported from Mujahid that 'Ali ibn Abi Talib is included.",
+            "bn": "ওয়া জিবরীলু ওয়া সালিহুল মু'মিনীন: আর জিবরীল ও নেককার মু'মিনরা। নেককার মু'মিন কারা, এ নিয়েই আয়াতটির সবচেয়ে বড় মতভেদ। অনেকে বলেছেন আবু বকর ও উমর (রাঃ)। তাবারীতে মুজাহিদ ও দাহহাক, কুরতুবীতে ইকরিমা ও সাঈদ ইবন জুবাইর এই মত দেন। কুরতুবী কারণও বলেন: তাঁরা দুজন ছিলেন আয়েশা ও হাফসার পিতা, আর এ ব্যাপারে নবী ﷺ-এর সাহায্যকারী ছিলেন। বাগাভী একই কথা ইবন মাসউদ ও উবাই ইবন কা'ব থেকে বর্ণনা করেন। ইবন কাসীরও এ মত আনেন, সঙ্গে জানান যে হাসান বসরী এর সঙ্গে উসমানকে যোগ করেছেন, আর লাইস ইবন আবী সুলাইম মুজাহিদ থেকে বর্ণনা করেছেন যে আলী ইবন আবী তালিবও এর অন্তর্ভুক্ত।"
+          },
+          {
+            "en": "Others narrowed or widened the phrase. Al-Qurtubi has Abu Bakr alone from al-Musayyab ibn Sharik, and 'Umar alone from Sa'id ibn Jubayr, so two answers reach us from Sa'id. He also gives 'Ali (RA) alone, under the words it is said. For Qatada and Sufyan in at-Tabari, joined in al-Qurtubi by al-'Ala' ibn Ziyad, they are the prophets. Ibn Zayd, in al-Qurtubi, says they are the angels; as-Suddi says the Companions of Muhammad ﷺ; and al-Kalbi, in al-Baghawi, says the sincere believers who are not hypocrites.",
+            "bn": "কেউ পরিধি ছোট করেছেন, কেউ বড়। কুরতুবী মুসাইয়্যাব ইবন শারীক থেকে শুধু আবু বকরের নাম আনেন, আর সাঈদ ইবন জুবাইর থেকে শুধু উমরের নাম। ফলে সাঈদ থেকে দুই রকম উত্তর পাওয়া যায়। 'বলা হয়' বলে তিনি শুধু আলী (রাঃ)-এর মতটিও উল্লেখ করেন। তাবারীতে কাতাদা ও সুফিয়ানের মতে, আর কুরতুবীতে তাঁদের সঙ্গে আলা ইবন যিয়াদের মতে, এরা হলেন নবীগণ। কুরতুবীর বর্ণনায় ইবন যাইদ বলেন, এরা ফেরেশতা। সুদ্দীর মতে মুহাম্মাদ ﷺ-এর সাহাবীগণ। আর বাগাভীর বর্ণনায় কালবী বলেন, এরা সেই খাঁটি মু'মিন, যারা মুনাফিক নয়।"
+          },
+          {
+            "en": "At-Tabari weighs these and gives his own choice. Salih al-mu'minin is singular in form and plural in sense, like al-insan in 103:2, or like a man saying, let none recite to you except the reciter of the Qur'an, which permits every reciter. So it means the best of the believers as a whole. Al-Qurtubi also relays two reports traced to the Prophet ﷺ on who is meant, one through Shaqiq from 'Abdullah and one from Asma' bint 'Umays; he gives no collection or grading for either, so nothing here rests on them. The disagreement stands as the commentators left it.",
+            "bn": "তাবারী এসব মত যাচাই করে নিজের পছন্দের কথা বলেন। সালিহুল মু'মিনীন শব্দে একবচন, অর্থে বহুবচন। যেমন ১০৩:২ আয়াতে আল-ইনসান। কিংবা কেউ যদি বলে, কুরআনের কারী ছাড়া আর কেউ যেন তোমাকে না পড়ায়, তাহলে প্রত্যেক কারীরই অনুমতি থাকে। তাই এর অর্থ মু'মিনদের মধ্যে যাঁরা উত্তম, তাঁরা সবাই। কুরতুবী আরও দুটি বর্ণনা আনেন, যা নবী ﷺ পর্যন্ত পৌঁছানো এবং কে উদ্দেশ্য সে বিষয়ে: একটি শাকীকের সূত্রে আবদুল্লাহ থেকে, অন্যটি আসমা বিনতে উমাইস থেকে। কোনোটির সংকলন বা মান তিনি জানান না, তাই এখানে কোনো কথা সেগুলোর উপর দাঁড় করানো হয়নি। মতভেদটা মুফাসসিররা যেভাবে রেখে গেছেন, সেভাবেই থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "And the Angels Thereafter",
+          "bn": "এরপর ফেরেশতারাও সহায়"
+        },
+        "p": [
+          {
+            "en": "Wa-l-mala'ikatu ba'da dhalika zahir: and the angels, after that, are his support. Zahir is singular, and at-Tabari says it carries a plural sense here; had it come in plural form it would have been zuhara'. Al-Baghawi calls it a singular that stands for the plural, like rafiqa in 4:69, and al-Qurtubi gives the same parallel, quoting Abu 'Ali that this pattern can come for many. After that, says Muqatil in al-Baghawi, means after Allah, Jibril and the righteous believers.",
+            "bn": "ওয়াল মালাইকাতু বা'দা যালিকা যাহীর: আর এরপর ফেরেশতারাও তাঁর সহায়। যাহীর শব্দটি একবচন। তাবারী বলেন, এখানে এর অর্থ বহুবচনের। বহুবচনের রূপে এলে বলা হতো যুহারা। বাগাভী একে এমন একবচন বলেন, যা বহুবচনের কাজ করে, যেমন ৪:৬৯ আয়াতে রাফীকা। কুরতুবীও একই উদাহরণ দেন এবং আবু আলীর কথা উদ্ধৃত করেন যে এই ওজন অনেকের অর্থেও আসে। বাগাভীর বর্ণনায় মুকাতিল বলেন, 'এরপর' মানে আল্লাহ, জিবরীল ও নেককার মু'মিনদের পরে।"
+          },
+          {
+            "en": "Al-Qurtubi also sets out where a reciter may pause, since the sentence can be parsed in three ways. Jibril may be joined to mawlahu, so the pause falls after Jibril, and the righteous and the angels together are the support. Or Jibril may begin a new sentence, the pause falling after mawlahu, with zahir as the predicate of all that follows. Or Jibril and the righteous may both be joined to mawlahu, the pause falling after al-mu'minin, and the angels then form a sentence of their own.",
+            "bn": "কুরতুবী এটাও দেখান, পাঠক কোথায় থামতে পারেন, কারণ বাক্যটিকে বিশ্লেষণ করার তিনটি পথ আছে। এক, জিবরীলকে মাওলাহুর সঙ্গে যুক্ত ধরা যায়। তখন থামতে হবে জিবরীলের পরে, আর নেককার মু'মিন ও ফেরেশতারা মিলে সহায়। দুই, জিবরীল থেকে নতুন বাক্য শুরু ধরা যায়। তখন থামা হবে মাওলাহুর পরে, আর পরের সবার বিধেয় হবে যাহীর। তিন, জিবরীল ও নেককার মু'মিন দুটোই মাওলাহুর সঙ্গে যুক্ত। তখন থামা হবে আল-মু'মিনীনের পরে, আর ফেরেশতাদের নিয়ে আলাদা বাক্য।"
+          },
+          {
+            "en": "At-Tabari keeps a remark of Ibn Zayd on the order: here the righteous believers are named before the angels. As-Sa'di draws the meaning together. All of these are the Messenger's helpers, and whoever has such helpers is the one granted victory, while anyone who sets himself against him is forsaken. He calls this the greatest merit and honour for the master of the messengers ﷺ: that the Creator made Himself, and the choicest of His creation, helpers of this noble Messenger.",
+            "bn": "তাবারী ক্রম নিয়ে ইবন যাইদের একটা মন্তব্য রেখেছেন: এখানে ফেরেশতাদের আগে নেককার মু'মিনদের নাম এসেছে। সা'দী পুরো অর্থটা গুছিয়ে বলেন। এঁরা সবাই রাসূলের সাহায্যকারী। যার সাহায্যকারী এঁরা, বিজয় তারই, আর যে তার বিরোধিতা করে, সে পরাজিত ও সাহায্যহীন। তিনি বলেন, এটি সাইয়্যিদুল মুরসালীন ﷺ-এর সবচেয়ে বড় মর্যাদা ও সম্মান: স্রষ্টা নিজেকে এবং তাঁর সৃষ্টির বাছাই করা বান্দাদের এই মহান রাসূলের সাহায্যকারী বানিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rebuke Spoken With Honour",
+          "bn": "সম্মান রেখেই তিরস্কার"
+        },
+        "p": [
+          {
+            "en": "One thing needs saying plainly. The two addressed are Mothers of the Believers, and the reproach is Allah's own, in His Book. The verse describes what the text describes: it calls two of the Prophet's ﷺ wives to repentance and tells them where his support lies. It licenses no contempt for either of them or for any of his wives, no gossip about his home, and no use of the verse as a charge against wives or women in general, or against any living person. As-Sa'di, even while explaining the rebuke, calls them the two noble wives.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। যাঁদের সম্বোধন করা হয়েছে, তাঁরা উম্মুল মু'মিনীন, মু'মিনদের মা। আর তিরস্কারটা আল্লাহর নিজের, তাঁর কিতাবে। আয়াত যা বর্ণনা করে, তা-ই বর্ণনা করে: নবী ﷺ-এর দুই স্ত্রীকে তওবার ডাক দেয়, আর জানিয়ে দেয় তাঁর সহায় কারা। তাঁদের কারও প্রতি বা নবী ﷺ-এর কোনো স্ত্রীর প্রতি অবজ্ঞা, তাঁর ঘর নিয়ে কানাকানি, কিংবা সাধারণভাবে স্ত্রী বা নারীদের বিরুদ্ধে অভিযোগ হিসেবে আয়াতটি ব্যবহার, এর কোনোটিরই অনুমতি নেই। জীবিত কোনো মানুষের বিরুদ্ধেও নয়। তিরস্কার ব্যাখ্যা করতে গিয়েও সা'দী তাঁদের বলেন দুই সম্মানিত স্ত্রী।"
+          },
+          {
+            "en": "The verse teaches by its order as well. The offer of return comes first, and only then the reminder of who stands with him. The address goes on in 66:5 to all his wives, and 66:8 opens the same door to every believer: turn to Allah with sincere repentance. A reader whose heart has leaned, towards a preference, a grievance, or a quiet alliance against someone owed better, can hear the first words of this verse as spoken to that leaning.",
+            "bn": "আয়াতটি তার ক্রম দিয়েও শেখায়। প্রথমে ফিরে আসার প্রস্তাব, তারপর মনে করিয়ে দেওয়া যে নবী ﷺ-এর পাশে কারা আছেন। ৬৬:৫ আয়াতে সম্বোধন যায় তাঁর সব স্ত্রীর দিকে। আর ৬৬:৮ আয়াত একই দরজা খুলে দেয় প্রত্যেক মু'মিনের জন্য: আল্লাহর কাছে খাঁটি তওবা কর। কারও অন্তর যদি হেলে থাকে, কোনো পছন্দের দিকে, কোনো ক্ষোভের দিকে, কিংবা যার প্রাপ্য আরও ভালো আচরণ, তার বিরুদ্ধে চুপচাপ কোনো জোটের দিকে, তবে আয়াতের প্রথম কথাগুলো সে নিজের সেই ঝোঁকের প্রতি বলা হিসেবে শুনতে পারে।"
+          }
+        ]
+      }
+    ]
+  },
   "66:6": {
     "sections": [
       {

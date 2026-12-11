@@ -56283,6 +56283,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Love your family without obeying them against Allah. Beware of the pull, not the people, and meet their failings with pardon, overlooking and forgiveness.",
     "lessonBn": "পরিবারকে ভালোবাসুন, কিন্তু আল্লাহর বিরুদ্ধে তাদের কথা মানবেন না। সাবধান থাকুন টানটা থেকে, মানুষগুলো থেকে নয়। আর তাদের ভুলের জবাব দিন মাফ, উপেক্ষা ও ক্ষমা দিয়ে।"
+  },
+  "66:4": {
+    "reflectionEn": "The verse opens a door before it names the fault: if you two turn to Allah. Only then does it say what happened: your hearts have leaned. The two addressed were wives of the Prophet ﷺ, among the most honoured women of this community, and still a heart could lean. Mine certainly can. Then the verse turns to the one they had pressed. Allah is his protector, and Jibril, and the righteous believers, and the angels behind them. No pressure put on him could leave him alone. I will never stand where they stood, but I do lean, towards what pleases me over what I owe to those who have a right on me. When my heart tilts, do I hear the door first, or only the warning?",
+    "reflectionBn": "দোষের কথা বলার আগেই আয়াতটি একটা দরজা খুলে দেয়: তোমরা দুজন যদি আল্লাহর দিকে ফিরে আস। তারপরই বলে কী ঘটেছে: তোমাদের অন্তর ঝুঁকে পড়েছে। যাঁদের সম্বোধন করা হচ্ছে, তাঁরা নবী ﷺ-এর স্ত্রী, এই উম্মাহর সবচেয়ে সম্মানিত নারীদের অন্যতম। তবু অন্তর ঝুঁকতে পারে। তাহলে আমার অন্তর তো আরও সহজেই ঝোঁকে। এরপর আয়াত ফিরে তাকায় তাঁর দিকে, যাঁর উপর চাপ তৈরি হয়েছিল। আল্লাহ তাঁর অভিভাবক, সঙ্গে জিবরীল, নেককার মু'মিনরা, আর তাদের পেছনে ফেরেশতারা। কোনো চাপই তাঁকে একা করে দিতে পারত না। তাঁদের জায়গায় আমি কোনোদিন দাঁড়াব না, কিন্তু আমিও ঝুঁকি। যাদের হক আমার উপর আছে, তাদের প্রাপ্যের চেয়ে নিজের পছন্দের দিকে। অন্তর যখন হেলে যায়, আমি কি আগে দরজাটা শুনি, নাকি শুধু সতর্কবাণীটা?",
+    "pointsEn": [
+      "When my heart has leaned towards something I know is wrong, how long do I wait before I turn back?",
+      "Is there someone close to me whom I have pressed, with another person at my side, in a way that weighs on them?",
+      "When Allah's word corrects me, do I hear the open door in it, or only the threat?",
+      "Which righteous people would I want standing beside me, and whose side am I standing beside?",
+      "When I speak of the Prophet's ﷺ household, do I keep the honour the Qur'an keeps even while it corrects?"
+    ],
+    "pointsBn": [
+      "জানি ভুল, তবু যখন অন্তর সেদিকে ঝুঁকে পড়ে, ফিরে আসতে আমি কতদিন দেরি করি?",
+      "কাছের এমন কেউ কি আছে, যার উপর আমি আরেকজনকে সঙ্গে নিয়ে এমনভাবে চাপ দিয়েছি যে তা তার কাছে ভারী হয়ে গেছে?",
+      "আল্লাহর কালাম যখন আমার ভুল ধরিয়ে দেয়, আমি কি তাতে খোলা দরজাটা দেখি, নাকি শুধু হুমকিটুকু শুনি?",
+      "কোন নেককার মানুষদের আমি পাশে চাই? আর আমি নিজে কার পাশে দাঁড়িয়ে আছি?",
+      "নবী ﷺ-এর পরিবারের কথা বলার সময় আমি কি সেই সম্মান বজায় রাখি, যা কুরআন সংশোধনের মুহূর্তেও বজায় রেখেছে?"
+    ],
+    "lessonEn": "When your heart leans away from what is right, turn back to Allah first; and never join with others to weigh on someone Allah has taken under His care.",
+    "lessonBn": "অন্তর ঠিক পথ থেকে হেলে গেলে সবার আগে আল্লাহর দিকে ফিরে আসুন। আর আল্লাহ যাকে নিজের আশ্রয়ে নিয়েছেন, অন্যদের সঙ্গে মিলে তার উপর ভার চাপাবেন না।"
   }
 };
 
