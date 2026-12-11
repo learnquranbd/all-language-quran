@@ -1043,6 +1043,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "55:15": {
+    "sections": [
+      {
+        "h": {
+          "en": "Six Words Beside the Clay",
+          "bn": "মাটির পাশে ছয় শব্দ"
+        },
+        "p": [
+          {
+            "en": "Wa-khalaqa al-jann min marijin min nar: and He created al-jann from marij of fire. Its opening wa, and, ties it to 55:14, where man is created from dry clay like pottery, and the refrain of 55:16 then asks both listeners again which of their Lord's favours they deny. The Muyassar explains the pair in one sentence: He created the father of mankind, Adam, from dry clay like pottery, and created Iblis, who is of the jinn, from the flame of fire mixed one part with another.",
+            "bn": "ওয়া খালাকাল জান্না মিন মারিজিম মিন নার: আর তিনি আল-জান্নকে সৃষ্টি করেছেন আগুনের মারিজ থেকে। শুরুর 'ওয়া', মানে 'আর', আয়াতটিকে জুড়ে দেয় ৫৫:১৪-এর সঙ্গে, যেখানে মানুষকে সৃষ্টি করা হয়েছে পোড়া মাটির মতো শুকনো কাদা থেকে। তারপর ৫৫:১৬-এর ধুয়া দুই শ্রোতাকে আবার জিজ্ঞেস করে, রবের কোন অনুগ্রহ তোমরা অস্বীকার করবে? মুয়াসসার জোড়াটিকে এক বাক্যে ব্যাখ্যা করে: তিনি মানুষের পিতা আদমকে সৃষ্টি করেছেন পোড়া মাটির মতো শুকনো কাদা থেকে, আর জিনদের একজন ইবলীসকে সৃষ্টি করেছেন আগুনের এমন শিখা থেকে, যার এক অংশ অন্য অংশে মিশে গেছে।"
+          },
+          {
+            "en": "The refrain's dual, your Lord, of you two, is read as speaking to mankind and the jinn, and these two verses name both kinds together with their origins. So this verse is not a stray piece of information about an unseen people. It completes a statement about the two addressed kinds just before the question is put to them again. What follows looks at its two key words, al-jann and marij, and at the one sound hadith that repeats its wording.",
+            "bn": "ধুয়ার দ্বিবচন, 'তোমাদের দুজনের রব', মানুষ ও জিন দুই জাতিকে সম্বোধন বলে পড়া হয়। আর এই দুটি আয়াতেই দুই জাতির নাম একসঙ্গে এসেছে, সঙ্গে তাদের উৎসও। তাই এ আয়াত অদৃশ্য এক জাতি সম্পর্কে বিচ্ছিন্ন কোনো তথ্য নয়। যাদের ডাকা হচ্ছে, প্রশ্নটা আবার তাদের সামনে রাখার ঠিক আগে এখানে সেই দুই জাতির পরিচয় পূর্ণ হয়। নিচে দেখা হবে আয়াতের দুটি মূল শব্দ, আল-জান্ন ও মারিজ, আর সেই একটি সহীহ হাদীস, যা আয়াতের শব্দগুলোই হুবহু উচ্চারণ করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Father, or the Kind",
+          "bn": "এক পিতা, নাকি গোটা জাতি"
+        },
+        "p": [
+          {
+            "en": "Who is al-jann? The commentators fetched for this verse give three answers and do not settle between them. The first names one being. Al-Qurtubi reports al-Hasan: al-jann is Iblis, and he is the father of the jinn. Al-Baghawi reports ad-Dahhak: he is Iblis. As-Sa'di writes: that is, the father of the jinn, and he is Iblis the accursed. The Muyassar, quoted above, says Iblis, who is of the jinn, naming the same individual while placing him among them rather than over them.",
+            "bn": "আল-জান্ন কে? এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, সেগুলো তিনটি উত্তর দেয়, আর কোনোটিকে চূড়ান্ত করে না। প্রথম উত্তরে একজন নির্দিষ্ট সত্তার নাম আসে। কুরতুবী হাসানের কথা উদ্ধৃত করেন: আল-জান্ন হলো ইবলীস, সে-ই জিনদের পিতা। বাগাভী দাহহাকের কথা আনেন: সে ইবলীস। সা'দী লেখেন: অর্থাৎ জিনদের পিতা, আর সে অভিশপ্ত ইবলীস। মুয়াসসারের কথা আগেই এসেছে: জিনদের একজন ইবলীস। এখানেও সেই একই সত্তার নাম, তবে তাকে জিনদের মাথার উপরে নয়, তাদেরই একজন হিসেবে রাখা হয়েছে।"
+          },
+          {
+            "en": "The second answer keeps the fatherhood and leaves the name aside. Al-Baghawi opens with it, before he cites ad-Dahhak: al-jann is the father of the jinn. Ma'arif al-Qur'an, in its rendering of the verse, puts the same gloss in brackets: Jann, father of the Jinns. Read this way, the verse speaks of a first ancestor, as 55:14 does of man, and al-Qurtubi, in the same entry, says the people of interpretation agree that man there means Adam. The pairing is the Muyassar's too: Adam, father of mankind, beside one of the jinn.",
+            "bn": "দ্বিতীয় উত্তর পিতৃত্বের কথা রাখে, কিন্তু নাম বলে না। বাগাভী দাহহাকের কথা আনার আগে এটি দিয়েই শুরু করেন: আল-জান্ন হলো জিনদের পিতা। মাআরিফুল কুরআন আয়াতের অনুবাদে বন্ধনীর ভেতরে একই ব্যাখ্যা বসিয়েছে: জান্ন, অর্থাৎ জিনদের পিতা। এভাবে পড়লে আয়াতটি এক আদি পূর্বপুরুষের কথা বলে, যেমন ৫৫:১৪ বলে মানুষের কথা। কুরতুবী একই আলোচনায় জানান, সেখানে মানুষ বলতে আদমকে বোঝানো হয়েছে, এ ব্যাপারে তাফসীরকারেরা একমত। মুয়াসসারও জোড়াটা এভাবেই সাজায়: মানুষের পিতা আদম, আর তাঁর পাশে জিনদের একজন।"
+          },
+          {
+            "en": "The third answer takes the word as the kind itself. Al-Qurtubi gives it with qila, it is said: al-jann is the singular of jinn. Ma'arif al-Qur'an's commentary, despite its bracket, explains that the word refers to the class of beings called jinn, so one source holds two of the answers at once. None of the fetched commentators weighs the three against each other on this verse, and this article leaves them as they stand: a father named Iblis, a father left unnamed, or the whole kind.",
+            "bn": "তৃতীয় উত্তরে শব্দটি পুরো জাতিকেই বোঝায়। কুরতুবী একে 'কীলা', মানে 'বলা হয়', দিয়ে আনেন: আল-জান্ন হলো জিন শব্দের একবচন। মাআরিফুল কুরআন বন্ধনীতে পিতার কথা বসালেও ব্যাখ্যায় বলেছে, শব্দটি জিন নামের সৃষ্টিশ্রেণিকে বোঝায়। ফলে একই উৎসে দুটি উত্তর একসঙ্গে পাওয়া যায়। দেখা তাফসীরগুলোর কেউ এ আয়াতে তিনটি মতকে পাল্লায় তুলে মাপেননি। এই লেখাও সেগুলোকে যেমন আছে তেমন রেখে দিচ্ছে: ইবলীস নামের এক পিতা, নাম না-বলা এক পিতা, অথবা গোটা জাতি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mixed, Sent or Unrestrained",
+          "bn": "মিশ্রিত, প্রেরিত, নাকি লাগামহীন"
+        },
+        "p": [
+          {
+            "en": "Marij comes from the root m-r-j. At-Tabari defines it first, in his own voice: what is mixed one part with another, between red, yellow and green. He takes the sense from a phrase of Arabic speech, maraja amr al-qawm, the people's affair became mixed, said when it falls into disorder. Al-Baghawi gives the same phrase as part of Mujahid's explanation. Al-Qurtubi has Abu 'Ubayda and al-Hasan say that al-marij is the mixture of fire, its origin being maraja, said of a thing when it is agitated and mixed.",
+            "bn": "মারিজ শব্দটি এসেছে ম-র-জ ধাতু থেকে। তাবারী নিজের ভাষায় আগে এর সংজ্ঞা দেন: যার এক অংশ অন্য অংশে মিশে গেছে, লাল, হলুদ আর সবুজের মাঝামাঝি। অর্থটা তিনি নেন আরবদের একটি কথা থেকে, 'মারাজা আমরুল কাওম', অর্থাৎ লোকদের ব্যাপারটা মিশে গেল। কারও বিষয় এলোমেলো হয়ে পড়লে এ কথা বলা হয়। বাগাভীও এই কথাটি আনেন, মুজাহিদের ব্যাখ্যার অংশ হিসেবে। কুরতুবী আবু উবায়দা ও হাসানের মত দেন: আল-মারিজ হলো আগুনের মিশ্রণ। এর মূল 'মারাজা', কোনো কিছু অস্থির হয়ে মিশে গেলে যা বলা হয়।"
+          },
+          {
+            "en": "At-Tabari adds a second witness for the word: a saying he attributes to the Prophet ﷺ, addressed to 'Abdullah ibn 'Amr, in which the same verb is used of people in a later time. He gives no chain and names no collection, so it is noted only as his evidence for the word's usage. Al-Qurtubi also records, under yurwa, it is narrated, a report about the fire from which Iblis was made, with no source or chain. Neither is relied on here.",
+            "bn": "শব্দটির পক্ষে তাবারী আরেকটি সাক্ষ্য আনেন: আবদুল্লাহ ইবন আমর (রাঃ)-কে উদ্দেশ করে নবী ﷺ-এর নামে বলা একটি কথা, যেখানে পরবর্তী এক যুগের মানুষের প্রসঙ্গে একই ক্রিয়া এসেছে। তিনি কোনো সনদ দেননি, কোনো হাদীসগ্রন্থের নামও বলেননি। তাই এটি কেবল শব্দের ব্যবহার নিয়ে তাঁর প্রমাণ হিসেবে উল্লেখ করা হলো। কুরতুবীও 'ইউরওয়া', মানে 'বর্ণিত আছে', বলে ইবলীস যে আগুন থেকে তৈরি সে বিষয়ে একটি বর্ণনা আনেন, কোনো উৎস বা সনদ ছাড়াই। এখানে এ দুটির কোনোটির উপর ভর দেওয়া হচ্ছে না।"
+          },
+          {
+            "en": "A different line takes marij as something sent out. Al-Qurtubi gives it with qila: al-marij is any matter let loose and not held back, and he cites al-Mubarrad: the fire sent forth that is not restrained. He then reports al-Qushayri: in the language, marij means sent or mixed, an active form with a passive sense, like ma' dafiq, gushing water, and 'isha radiya, a pleasing life; the meaning is possessed of marj. The same root returns in 55:19, where He maraja the two seas.",
+            "bn": "আরেকটি ধারা মারিজকে দেখে ছেড়ে দেওয়া কিছু হিসেবে। কুরতুবী 'কীলা' দিয়ে আনেন: আল-মারিজ হলো এমন যেকোনো কিছু, যা ছেড়ে দেওয়া হয়েছে, আটকে রাখা হয়নি। মুবাররাদের কথাও তিনি উদ্ধৃত করেন: ছেড়ে দেওয়া আগুন, যাকে থামানো হয় না। তারপর কুশাইরীর মত দেন: ভাষায় মারিজ মানে প্রেরিত অথবা মিশ্রিত। শব্দটি কর্তৃবাচক রূপে, কিন্তু অর্থ কর্মবাচক, যেমন 'মা-উন দাফিক', উছলে পড়া পানি, আর 'ঈশাতুন রাদিয়া', সন্তোষের জীবন। অর্থাৎ মারজ-যুক্ত। একই ধাতু আবার আসে ৫৫:১৯-এ, যেখানে তিনি দুই সাগরকে 'মারাজা' করেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Edge, Centre or Pure Fire",
+          "bn": "কিনারা, মাঝখান, নাকি খাঁটি আগুন"
+        },
+        "p": [
+          {
+            "en": "Most of the glosses come back to flame. Ibn Kathir opens with ad-Dahhak's report from Ibn 'Abbas: marij is the edge of the fire's flame, and he says 'Ikrima, Mujahid, al-Hasan and Ibn Zayd hold the same. At-Tabari gives that report in fuller form: the jinn mentioned in the Qur'an were created from marij of fire, which is the tongue of fire at its edge when it is kindled. Al-Qurtubi has Ibn 'Abbas in similar words: from its tongue, which is at its tip when it blazes.",
+            "bn": "বেশিরভাগ ব্যাখ্যা শেষ পর্যন্ত শিখাতেই ফিরে আসে। ইবন কাসীর শুরু করেন ইবন আব্বাস (রাঃ) থেকে দাহহাকের বর্ণনা দিয়ে: মারিজ হলো আগুনের শিখার কিনারা। তিনি জানান, ইকরিমা, মুজাহিদ, হাসান ও ইবন যায়দও এ কথাই বলেন। তাবারী বর্ণনাটি আরও পূর্ণ আকারে দেন: কুরআনে যে জিনদের কথা এসেছে, তাদের সৃষ্টি আগুনের মারিজ থেকে। আর মারিজ হলো আগুনের সেই জিভ, আগুন জ্বালালে যা তার কিনারায় দেখা দেয়। কুরতুবীও ইবন আব্বাস (রাঃ)-এর কাছাকাছি কথা আনেন: আগুনের জিভ থেকে, জ্বলে উঠলে যা তার ডগায় থাকে।"
+          },
+          {
+            "en": "Other chains from Ibn 'Abbas point elsewhere. Through Mujahid, at-Tabari has him say: from its middle and its best part. Through al-'Awfi, in Ibn Kathir, with matching words in at-Tabari: from the flame of fire, from its best. Through 'Ali ibn Abi Talha: pure fire, khalis an-nar, which al-Qurtubi also carries from him, and which Ibn Kathir says 'Ikrima, Mujahid and ad-Dahhak said as well. So the same Companion is reported to place the origin of the jinn at the flame's edge, at its centre, and in fire with nothing else in it.",
+            "bn": "ইবন আব্বাস (রাঃ) থেকে অন্য সনদগুলো ভিন্ন দিকে ইঙ্গিত করে। মুজাহিদের সূত্রে তাবারী তাঁর কথা আনেন: আগুনের মাঝখান আর তার সবচেয়ে ভালো অংশ থেকে। আওফীর সূত্রে, ইবন কাসীরের বর্ণনায়, আর তাবারীতেও একই শব্দে: আগুনের শিখা থেকে, তার সেরা অংশ থেকে। আলী ইবন আবী তালহার সূত্রে: খাঁটি আগুন, 'খালিসুন নার'। কুরতুবীও তাঁর থেকে এ কথা আনেন, আর ইবন কাসীর বলেন, ইকরিমা, মুজাহিদ ও দাহহাকও তাই বলেছেন। তাহলে একই সাহাবী থেকে জিনদের উৎস নিয়ে তিন রকম কথা পাওয়া যায়: শিখার কিনারা, তার মাঝখান, আর এমন আগুন যাতে অন্য কিছু মেশেনি।"
+          },
+          {
+            "en": "The abridged English of Ibn Kathir renders two of these reports with the word smokeless: the tip of the flame of a smokeless fire, and the best part of the fire, from its smokeless flame. The Arabic of Ibn Kathir fetched for this verse has neither: tarf lahabiha, the edge of its flame, and min lahab an-nar min ahsaniha, from the fire's flame, from its best. The difference looks small, but it bears on whether marij is a flame free of smoke.",
+            "bn": "ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ এর দুটি বর্ণনায় 'ধোঁয়াহীন' শব্দ জুড়ে দিয়েছে: ধোঁয়াহীন আগুনের শিখার ডগা, আর আগুনের সেরা অংশ, তার ধোঁয়াহীন শিখা থেকে। কিন্তু এ আয়াতের জন্য দেখা ইবন কাসীরের আরবি পাঠে এর কোনোটিই নেই। সেখানে আছে 'তারফু লাহাবিহা', তার শিখার কিনারা, আর 'মিন লাহাবিন নারি মিন আহসানিহা', আগুনের শিখা থেকে, তার সেরা অংশ থেকে। পার্থক্যটা ছোট মনে হয়, তবু মারিজ ধোঁয়ামুক্ত শিখা কি না, সে প্রশ্নে এর গুরুত্ব আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Colours Rising Over Kindling",
+          "bn": "জ্বলন্ত আগুনের উপরে রঙ"
+        },
+        "p": [
+          {
+            "en": "Among the Successors, Mujahid gives the most vivid picture. In at-Tabari's chains he says: the yellow and green flame that rises above the fire when it is lit; in another chain the same, with red added; and in another, the red flame that breaks off. 'Ikrima and ad-Dahhak, in at-Tabari, say the best of the fire; ad-Dahhak elsewhere, Qatada and al-Hasan say its flame, and Ibn Zayd defines al-marij simply as al-lahab, the flame.",
+            "bn": "তাবিঈদের মধ্যে সবচেয়ে জীবন্ত ছবি আঁকেন মুজাহিদ। তাবারীর সনদগুলোতে তিনি বলেন: আগুন জ্বালালে তার উপরে যে হলুদ আর সবুজ শিখা উঠে আসে। আরেক সনদে একই কথা, সঙ্গে লাল রঙও। আরেকটিতে: সেই লাল শিখা, যা আগুন থেকে বিচ্ছিন্ন হয়ে যায়। তাবারীর বর্ণনায় ইকরিমা ও দাহহাক বলেন, আগুনের সেরা অংশ। অন্য সনদে দাহহাক, আর কাতাদা ও হাসান বলেন, আগুনের শিখা। ইবন যায়দ সোজাসুজি সংজ্ঞা দেন: আল-মারিজ মানে আল-লাহাব, শিখা।"
+          },
+          {
+            "en": "Al-Qurtubi gathers the colour report under Ibn 'Abbas as well: the flame that rises over the fire, its parts mingling, red, yellow and green, with similar words from Mujahid. He adds al-Layth: al-marij is the bright blaze with fierce flame. Then he gives his verdict on the whole set: kulluhu mutaqarib al-ma'na, all of it close in meaning. On his reading, the edge, the centre, the best part, the mingled colours and the loose blaze are not rival things. They describe one visible thing, the leaping part of a fire, from different sides.",
+            "bn": "রঙের বর্ণনাটি কুরতুবী ইবন আব্বাস (রাঃ)-এর নামেও আনেন: আগুনের উপরে ওঠা শিখা, যার অংশগুলো মিশে যায়, লাল, হলুদ আর সবুজ। মুজাহিদ থেকেও কাছাকাছি কথা আনেন। লাইসের মতও যোগ করেন: আল-মারিজ হলো তীব্র শিখাওয়ালা উজ্জ্বল লেলিহান আগুন। তারপর পুরো তালিকার উপর তাঁর রায়: 'কুল্লুহু মুতাকারিবুল মা'না', সবগুলোর অর্থ কাছাকাছি। তাঁর পাঠে কিনারা, মাঝখান, সেরা অংশ, মেশানো রঙ আর লাগামহীন শিখা পরস্পরের প্রতিদ্বন্দ্বী নয়। সবাই একই দৃশ্যমান জিনিসের কথা বলছে, আগুনের লাফিয়ে ওঠা অংশ, শুধু ভিন্ন ভিন্ন দিক থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Was There Smoke in It?",
+          "bn": "তাতে কি ধোঁয়া ছিল?"
+        },
+        "p": [
+          {
+            "en": "One question divides the glosses more sharply than the rest. Al-Baghawi defines marij as the pure part of the fire's flame, which has no smoke in it. Al-Qurtubi closes his entry with al-Jawhari's dictionary, as-Sihah: marij of fire is fire that has no smoke, from which the jann were created. Ma'arif al-Qur'an likewise renders marij as a smokeless flame of fire, and the English and Bengali translations printed with the verse follow the same line. This is the reading most readers meet first, and it has good company.",
+            "bn": "একটি প্রশ্নে ব্যাখ্যাগুলো বাকিগুলোর চেয়ে স্পষ্টভাবে ভাগ হয়ে যায়। বাগাভী মারিজের সংজ্ঞা দেন: আগুনের শিখার খাঁটি অংশ, যাতে কোনো ধোঁয়া নেই। কুরতুবী তাঁর আলোচনা শেষ করেন জাওহারীর অভিধান 'আস-সিহাহ' দিয়ে: আগুনের মারিজ হলো এমন আগুন, যার ধোঁয়া নেই, আর তা থেকেই জান্নকে সৃষ্টি করা হয়েছে। মাআরিফুল কুরআনও মারিজের অর্থ করেছে ধোঁয়াহীন অগ্নিশিখা। আয়াতের সঙ্গে ছাপা ইংরেজি অনুবাদও একই পথে গেছে, বাংলা অনুবাদও বলছে ধোঁয়াবিহীন আগুন। বেশিরভাগ পাঠক প্রথমে এ অর্থটাই পান, আর এর পক্ষে ভালো সমর্থনও আছে।"
+          },
+          {
+            "en": "As-Sa'di keeps both possibilities open in one clause: from the pure flame of fire, or the one that smoke has mixed with. At-Tabari's own gloss, mixed red, yellow and green, says nothing about smoke, and neither do the reports of Ibn 'Abbas in the Arabic fetched here. Shuwaz in 55:35 has its own entry, and its glosses are not carried over. On this verse, smokeless flame is one reading among several, not the agreed meaning.",
+            "bn": "সা'দী এক বাক্যেই দুটি সম্ভাবনা খোলা রাখেন: আগুনের খাঁটি শিখা থেকে, অথবা সেই শিখা থেকে যাতে ধোঁয়া মিশেছে। তাবারীর নিজের ব্যাখ্যা, লাল, হলুদ আর সবুজের মিশ্রণ, ধোঁয়া নিয়ে কিছুই বলে না। এখানে দেখা আরবি পাঠে ইবন আব্বাস (রাঃ)-এর বর্ণনাগুলোও এ ব্যাপারে চুপ। ৫৫:৩৫-এর 'শুওয়ায' শব্দের আলোচনা তার নিজের জায়গায় হয়েছে, সেখানকার ব্যাখ্যা এখানে টানা হচ্ছে না। এ আয়াতের বেলায় ধোঁয়াহীন শিখা কয়েকটি পাঠের একটি, সবার স্বীকৃত অর্থ নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Light, Flame and Clay",
+          "bn": "নূর, শিখা আর মাটি"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir brings one hadith on the verse. He gives it from Imam Ahmad, by 'Abd ar-Razzaq from Ma'mar from az-Zuhri from 'Urwa from 'A'isha (RA), and says Muslim recorded it from Muhammad ibn Rafi' and 'Abd ibn Humayd, both from 'Abd ar-Razzaq. In Sahih Muslim (2996), 'A'isha reported that Allah's Messenger (ﷺ) said: The Angels were born out of light and the Jinns were born out of the spark of fire and Adam was born as he has been defined (in the Qur'an) for you (i. e. he is fashioned out of clay).",
+            "bn": "এ আয়াতে ইবন কাসীর একটি হাদীস আনেন। তিনি এটি দেন ইমাম আহমাদ থেকে, আবদুর রাযযাক, মা'মার, যুহরী ও উরওয়ার সূত্রে আয়েশা (রাঃ) থেকে। আর জানান, মুসলিম এটি বর্ণনা করেছেন মুহাম্মাদ ইবন রাফি' ও আবদ ইবন হুমায়দ থেকে, দুজনেই আবদুর রাযযাকের সূত্রে। সহীহ মুসলিমে (২৯৯৬) আয়েশা (রাঃ) বর্ণনা করেন, আল্লাহর রাসূল ﷺ বলেছেন: ফেরেশতাদের সৃষ্টি করা হয়েছে নূর থেকে, জিনকে সৃষ্টি করা হয়েছে আগুনের মারিজ থেকে, আর আদমকে সৃষ্টি করা হয়েছে সেই জিনিস থেকে, যার বর্ণনা তোমাদের দেওয়া হয়েছে (আমাদের অনুবাদ)।"
+          },
+          {
+            "en": "The Arabic of the middle clause is the verse's own wording: wa-khuliqa al-jannu min marijin min nar. The English translator renders marij as spark, another choice beside those above; the Arabic adds no gloss of its own. The hadith sets angels, jinn and Adam side by side, and for Adam it sends the hearer back to what has already been described, which in this surah is the dry clay like pottery of 55:14.",
+            "bn": "মাঝের অংশের আরবি হুবহু আয়াতেরই শব্দ: 'ওয়া খুলিকাল জান্নু মিন মারিজিম মিন নার'। ইংরেজি অনুবাদক মারিজের অর্থ করেছেন স্ফুলিঙ্গ, উপরের অর্থগুলোর পাশে আরেকটি পছন্দ। আরবি পাঠ নিজে থেকে কোনো ব্যাখ্যা জোড়ে না। হাদীসটি ফেরেশতা, জিন আর আদমকে পাশাপাশি রাখে। আদমের বেলায় শ্রোতাকে ফিরিয়ে দেয় আগে যা বর্ণনা করা হয়েছে তার দিকে, আর এ সূরায় সেই বর্ণনা ৫৫:১৪-এর পোড়া মাটির মতো শুকনো কাদা।"
+          },
+          {
+            "en": "The hadith does not explain marij, and it adds nothing about the jinn beyond their origin. It answers the verse with the verse, adding the angels' light to complete the picture. That restraint is worth keeping. Whatever else is said about the jinn in homes and markets, the sound narration attached to this verse says where they came from, and stops there.",
+            "bn": "হাদীসটি মারিজের ব্যাখ্যা দেয় না, জিনদের উৎসের বাইরে নতুন কিছুও জানায় না। আয়াতের জবাব দেয় আয়াত দিয়েই, আর ছবিটা পূর্ণ করতে যোগ করে ফেরেশতাদের নূর। এই সংযমটুকু ধরে রাখার মতো। ঘরে-বাজারে জিন নিয়ে আর যত কথাই চলুক, এ আয়াতের সঙ্গে জোড়া সহীহ বর্ণনাটি শুধু বলে তারা কোথা থেকে এসেছে, তারপর থেমে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Weight of Clay, Lightness of Fire",
+          "bn": "মাটির ভার, আগুনের হালকামি"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di draws one lesson from the pair. The verse, he says, points to the nobility of the human element, created from clay and earth, which is the seat of composure, weight and benefit, unlike the element of the jann, fire, which is the seat of lightness, rashness, evil and corruption. He makes this comparison right after identifying the jann as the father of the jinn, Iblis. Ma'arif al-Qur'an speaks of each creation's major element, flame for the jinn and dry sounding clay for man, and draws no ranking from it.",
+            "bn": "জোড়া আয়াত থেকে সা'দী একটি শিক্ষা বের করেন। তাঁর মতে আয়াতটি মানুষের উপাদানের মর্যাদার দিকে ইঙ্গিত করে। মানুষ সৃষ্ট কাদা আর মাটি থেকে, যা স্থিরতা, ভারিক্কি আর উপকারের জায়গা। জান্নের উপাদান আগুন তেমন নয়। আগুন হালকামি, হঠকারিতা, অনিষ্ট আর বিপর্যয়ের জায়গা। এ তুলনা তিনি করেন জান্নকে জিনদের পিতা ইবলীস বলে চিহ্নিত করার ঠিক পরেই। মাআরিফুল কুরআন প্রতিটি সৃষ্টির প্রধান উপাদানের কথা বলে, জিনের জন্য শিখা আর মানুষের জন্য ঠনঠনে শুকনো মাটি, কিন্তু তা থেকে কোনো উঁচু-নিচু টানে না।"
+          },
+          {
+            "en": "This is as-Sa'di's comparison, and it should not be pushed further than he takes it. The verse names an origin. It says nothing about the worth, faith or fate of any individual jinn, and the surah addresses both kinds with the same refrain. Where Iblis is named in these readings, the text describes him and what it describes. It licenses nothing against any living person or community, and gives no one grounds to call others his party.",
+            "bn": "তুলনাটি সা'দীর, আর তিনি যতদূর নিয়েছেন, তার বেশি টানা ঠিক হবে না। আয়াতটি শুধু উৎসের নাম বলে। কোনো নির্দিষ্ট জিনের মূল্য, ঈমান বা পরিণতি নিয়ে কিছু বলে না, আর সূরাটিও দুই জাতিকে একই ধুয়ায় ডাকে। এসব ব্যাখ্যায় যেখানে ইবলীসের নাম এসেছে, পাঠ তার সম্পর্কে যা বলে, শুধু সেটুকুই বলে। আজকের কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো অনুমতি দেয় না, কাউকে তার দলের লোক বলে দাগানোর ভিত্তিও দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Thanks for the Steady Ground",
+          "bn": "স্থির মাটির জন্য শুকরিয়া"
+        },
+        "p": [
+          {
+            "en": "The refrain of 55:16 follows at once: so which of the favours of your Lord will you two deny? For a human reader the answer begins close to home. We were made from the ground we walk on, and we were not left to guess at what we cannot see: its origin is named by the One who made both, and it stands under His command. That knowledge is meant to steady the heart, not to feed its fears. The verse gives no story for the night and no ritual to practise, only a source, a pairing, a question, and room for thanks.",
+            "bn": "সঙ্গে সঙ্গে আসে ৫৫:১৬-এর ধুয়া: তবে তোমরা দুজন তোমাদের রবের কোন অনুগ্রহ অস্বীকার করবে? মানুষ পাঠকের জন্য উত্তরের শুরু খুব কাছ থেকে। আমরা গড়া হয়েছি সেই মাটি দিয়ে, যার উপর হাঁটি। আর যা দেখতে পাই না, তা নিয়ে আমাদের আন্দাজ করতে ছেড়ে দেওয়া হয়নি। যিনি দুটিকেই বানিয়েছেন, তিনিই তার উৎস জানিয়ে দিয়েছেন, আর তা তাঁরই হুকুমের অধীন। এ জ্ঞান অন্তরকে স্থির করার জন্য, ভয় বাড়ানোর জন্য নয়। আয়াতটি রাতে শোনানোর মতো কোনো গল্প দেয় না, পালন করার মতো কোনো আচারও না। দেয় শুধু একটি উৎস, একটি জোড়া, একটি প্রশ্ন, আর শুকরিয়ার জায়গা।"
+          }
+        ]
+      }
+    ]
+  },
   "55:17": {
     "sections": [
       {

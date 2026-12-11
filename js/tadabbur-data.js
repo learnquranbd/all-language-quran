@@ -55445,6 +55445,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not meet each reminder with a fresh excuse: signs refused one by one add up, and the One who sends them is Mighty and Able.",
     "lessonBn": "প্রতিটি উপদেশের জবাবে নতুন অজুহাত দাঁড় করাবেন না। একটা একটা করে ফিরিয়ে দেওয়া নিদর্শন জমতে থাকে, আর যিনি সেগুলো পাঠান তিনি মহাপরাক্রমশালী, সর্বক্ষমতাবান।"
+  },
+  "55:15": {
+    "reflectionEn": "Two makings stand side by side here: one from clay, the next from a flame. The second is a creation we do not see, and the verse neither invites us to fear it nor to chase after it. It names where it came from and leaves it in the same hand that shaped us. Fire leaps, flickers and will not hold still; clay settles, holds water and lets things grow. Neither chose its element, and neither made itself. Every being around me, seen or unseen, was brought out by one Maker and stays under His command. So when the hidden unsettles me, where do I turn first: to rumours and charms, or to the One who made it?",
+    "reflectionBn": "এখানে দুটি সৃষ্টি পাশাপাশি দাঁড়িয়ে। একটি মাটি থেকে, পরেরটি আগুনের শিখা থেকে। দ্বিতীয়টিকে আমরা দেখি না। আয়াতটি তাকে ভয় করতেও ডাকে না, তার পেছনে ছুটতেও বলে না। শুধু জানিয়ে দেয় সে কোথা থেকে এসেছে, তারপর তাকে রেখে দেয় সেই হাতেই, যে হাত আমাদেরও গড়েছে। আগুন লাফায়, কাঁপে, স্থির থাকে না। মাটি থিতিয়ে বসে, পানি ধরে রাখে, তাতে ফসল জন্মায়। কেউ নিজের উপাদান বেছে নেয়নি, কেউ নিজেকে বানায়নি। আমার চারপাশের প্রতিটি সৃষ্টি, দেখা হোক বা না-দেখা, একই স্রষ্টার হাতে বেরিয়ে এসেছে, আর তাঁরই হুকুমের অধীন। তাহলে অদৃশ্য কিছু যখন আমাকে অস্থির করে, আমি প্রথমে কোথায় যাই: গুজব আর তাবিজের কাছে, নাকি যিনি তাকে বানিয়েছেন তাঁর কাছে?",
+    "pointsEn": [
+      "Which part of the unseen do I think about more than I think about the One who created it?",
+      "When I hear talk of jinn, does my mind run to fear and rumour, or to what the Qur'an itself says about them?",
+      "The restlessness in me that flares quickly and settles slowly: do I excuse it as my nature, or work to bring it under control?",
+      "Have I ever looked down on someone for their family, colour or origin, when none of us chose the clay we were made from?",
+      "Which part of my own making have I never once thanked Allah for?"
+    ],
+    "pointsBn": [
+      "অদৃশ্যের কোন অংশ নিয়ে আমি এত ভাবি যে তার স্রষ্টাকে নিয়ে ততটা ভাবি না?",
+      "জিনের কথা শুনলে আমার মন কোন দিকে ছোটে: ভয় আর গুজবের দিকে, নাকি কুরআন তাদের সম্পর্কে আসলে কী বলে সেদিকে?",
+      "আমার ভেতরের যে অস্থিরতা চট করে জ্বলে ওঠে আর সহজে থামে না, তাকে কি আমি স্বভাব বলে মেনে নিই, নাকি লাগাম টানার চেষ্টা করি?",
+      "কারও বংশ, গায়ের রং বা জন্মস্থান দেখে কি কখনো তাকে ছোট ভেবেছি? অথচ আমরা কেউই নিজের মাটি নিজে বেছে নিইনি।",
+      "আমার নিজের গড়নের কোন দিকটার জন্য আমি আজও একবারও আল্লাহর শুকরিয়া আদায় করিনি?"
+    ],
+    "lessonEn": "Keep the unseen creation where the verse places it, made by Allah and under His command, and turn to Him, not to fear or rumour, when the hidden unsettles you.",
+    "lessonBn": "অদৃশ্য সৃষ্টিকে সেখানেই রাখুন যেখানে আয়াতটি রেখেছে: আল্লাহর সৃষ্টি, তাঁরই হুকুমের অধীন। অদৃশ্য কিছু অস্থির করলে ভয় বা গুজবের দিকে নয়, তাঁর দিকে ফিরুন।"
   }
 };
 
