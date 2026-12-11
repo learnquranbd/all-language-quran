@@ -54589,6 +54589,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah swore by a written book; read His written word with attention, and live knowing that your own deeds are being written down too.",
     "lessonBn": "আল্লাহ একটি লিখিত কিতাবের শপথ করেছেন। তাঁর লেখা বাণী মনোযোগ দিয়ে পড়ুন, আর মনে রেখে চলুন যে আপনার নিজের আমলও লেখা হচ্ছে।"
+  },
+  "50:31": {
+    "reflectionEn": "Five Arabic words, and the scene turns. A moment ago Hell was asked whether it was full, and it answered by asking for more. Now Paradise is brought near to the mindful, not far. Those who spent their lives walking towards it do not face a long road at the end; it is drawn towards them. Some read the nearness as place: they see it and its joy before they step in. Others read it as time: the Day itself is not far, because whatever is coming will come. Either way, the distance I keep imagining between myself and that Day is shorter than it feels. If I truly believed it was near, what would I stop putting off?",
+    "reflectionBn": "আরবিতে মাত্র পাঁচটি শব্দ, আর তাতেই দৃশ্য ঘুরে যায়। একটু আগে জাহান্নামকে জিজ্ঞেস করা হয়েছে, সে কি ভরে গেছে। জবাবে সে আরও চেয়েছে। এবার মুত্তাকীদের জন্য জান্নাতকে কাছে আনা হচ্ছে, একেবারে কাছে। যারা সারা জীবন তার দিকে হেঁটেছে, শেষ মুহূর্তে তাদের দীর্ঘ পথ পাড়ি দিতে হয় না। জান্নাত নিজেই তাদের দিকে এগিয়ে আসে। কেউ এই নৈকট্য বোঝেন জায়গার অর্থে: ঢোকার আগেই তারা জান্নাত আর তার আনন্দ চোখে দেখবে। কেউ বোঝেন সময়ের অর্থে: সেই দিনটাই দূরে নয়, কারণ যা আসার তা আসবেই। যেভাবেই পড়ি, আমার আর সেই দিনের মাঝে যে দূরত্ব আমি কল্পনা করি, তা আসলে অনেক কম। সত্যিই যদি বিশ্বাস করতাম দিনটা কাছে, কোন কাজটা আর ফেলে রাখতাম না?",
+    "pointsEn": [
+      "When I think of Paradise, does it feel near enough to shape what I do today, or so far off that it shapes nothing?",
+      "Which wrong do I keep only because the Day of reckoning feels distant?",
+      "The verse names the mindful; what would mindfulness of Allah ask of me in the next hour, in one duty kept and one sin left?",
+      "These verses set Hell and Paradise side by side; do I let both the warning and the promise reach me, or only the one I find comfortable?",
+      "What am I sending ahead now that I would be glad to find waiting when that garden is brought near?"
+    ],
+    "pointsBn": [
+      "জান্নাতের কথা ভাবলে কি তা এতটা কাছে মনে হয় যে আজকের কাজকর্ম বদলে যায়? নাকি এত দূরে যে কিছুই বদলায় না?",
+      "হিসাবের দিনটা দূরে মনে হয় বলেই কোন গুনাহটা আমি এখনো ধরে রেখেছি?",
+      "আয়াতটি মুত্তাকীদের কথা বলে। সামনের এক ঘণ্টায় তাকওয়া আমার কাছে কী চায়, একটা ফরজ পালন আর একটা গুনাহ বর্জনের বেলায়?",
+      "এই আয়াতগুলো জাহান্নাম আর জান্নাতকে পাশাপাশি রেখেছে। আমি কি সতর্কবাণী আর সুসংবাদ দুটোকেই মনে জায়গা দিই, নাকি শুধু যেটা আরামদায়ক সেটাকে?",
+      "এখন আমি কী আগে পাঠাচ্ছি, যা ওই বাগান কাছে আনার দিন অপেক্ষায় পেলে খুশি হব?"
+    ],
+    "lessonEn": "Live as though Paradise is already near, because the Day is certain to come; keep the duties and leave the sins that mindfulness of Allah asks of you today.",
+    "lessonBn": "জান্নাত যেন কাছেই, এভাবে জীবন কাটান, কারণ দিনটা আসবেই। তাকওয়া আজ আপনার কাছে যে ফরজগুলো পালন আর যে গুনাহগুলো বর্জন চায়, তা করে ফেলুন।"
   }
 };
 

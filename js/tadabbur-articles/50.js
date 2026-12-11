@@ -2099,6 +2099,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "50:31": {
+    "sections": [
+      {
+        "h": {
+          "en": "After Hell Asks for More",
+          "bn": "জাহান্নাম আরও চাওয়ার পর"
+        },
+        "p": [
+          {
+            "en": "Wa-uzlifati al-jannatu lil-muttaqina ghayra ba'id: and Paradise will be brought near to the mindful, not far. In Arabic it is five words. The verses before it have followed the denier from the blast of the Horn to the judgement: the driver and the witness, the companion who disowns him, the quarrel that Allah cuts short in 50:28 and 50:29. Then 50:30 turns to Hell, asked whether it is full and answering with a question of its own. This verse is the turn to the other side.",
+            "bn": "ওয়া উযলিফাতিল জান্নাতু লিল মুত্তাকীনা গাইরা বাঈদ: আর মুত্তাকীদের জন্য জান্নাতকে কাছে আনা হবে, দূরে নয়। আরবিতে মাত্র পাঁচটি শব্দ। আগের আয়াতগুলো অস্বীকারকারীকে অনুসরণ করেছে শিঙ্গার ফুঁ থেকে বিচার পর্যন্ত। সঙ্গে আছে চালক আর সাক্ষী, আছে সেই সঙ্গী যে তার দায় অস্বীকার করে। ৫০:২৮ ও ৫০:২৯ আয়াতে আল্লাহ বাদানুবাদ থামিয়ে দেন। তারপর ৫০:৩০ আয়াত জাহান্নামের দিকে ফেরে। তাকে জিজ্ঞেস করা হয় সে ভরেছে কি না, আর সে উল্টো প্রশ্ন করে। এই আয়াতে এসে দৃশ্য ঘোরে অন্য দিকে।"
+          },
+          {
+            "en": "The same four opening words stand in 26:90, in Surat ash-Shu'ara, and there the next verse, 26:91, lays the Fire open for those who strayed. Here the order is reversed: the Fire has already spoken, and the garden comes after it, with two words added, ghayra ba'id, not far. The verb is passive and its doer is not named, and its form is past although the scene belongs to the Day still to come. Ibn Kathir places it plainly on the Day of Resurrection.",
+            "bn": "প্রথম চারটি শব্দ হুবহু আছে সূরা শুআরার ২৬:৯০ আয়াতে। সেখানে পরের আয়াত, ২৬:৯১, পথভ্রষ্টদের সামনে জাহান্নাম উন্মুক্ত করে দেয়। এখানে ক্রম উল্টো। জাহান্নাম আগেই কথা বলেছে, বাগান আসছে তার পরে, আর সঙ্গে যোগ হয়েছে দুটি শব্দ: গাইরা বাঈদ, দূরে নয়। ক্রিয়াটি কর্মবাচ্যে, কে কাছে আনছে তার নাম নেই। রূপটিও অতীতকালের, যদিও দৃশ্যটা আগামী দিনের। ইবন কাসীর স্পষ্ট করে একে কিয়ামতের দিনের ঘটনা বলেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Uzlifat, Drawn Close",
+          "bn": "উযলিফাত: কাছে টেনে আনা"
+        },
+        "p": [
+          {
+            "en": "Uzlifat comes from the root z-l-f, nearness. The Qur'an uses its noun in 38:25, where Allah says of Dawud (AS) that he has with Us zulfa, nearness, and a good place of return. The commentators gloss the verb with plain words for closeness. At-Tabari writes udniyat wa qurribat, it was brought close and made near, for those who were mindful of their Lord. Al-Baghawi gives the same two verbs in the other order, al-Qurtubi gives qurribat minhum, brought near to them, and al-Muyassar simply qurribat.",
+            "bn": "উযলিফাত এসেছে য-ল-ফ ধাতু থেকে, যার মূল অর্থ নৈকট্য। এই ধাতুর বিশেষ্যটি কুরআনে আছে ৩৮:২৫ আয়াতে। সেখানে আল্লাহ দাউদ (আঃ) সম্পর্কে বলেন, আমার কাছে তাঁর জন্য আছে যুলফা, অর্থাৎ নৈকট্য, আর উত্তম প্রত্যাবর্তনস্থল। তাফসীরকারেরা ক্রিয়াটির ব্যাখ্যা দেন কাছে আনার সাদামাটা শব্দে। তাবারী লেখেন উদনিয়াত ওয়া কুররিবাত: কাছে আনা হলো, নিকটবর্তী করা হলো, তাদের জন্য যারা নিজেদের রবকে ভয় করে চলেছে। বাগাভী একই দুটি ক্রিয়া দেন উল্টো ক্রমে। কুরতুবী বলেন কুররিবাত মিনহুম, তাদের কাছে আনা হলো। আর মুয়াসসার শুধু বলে কুররিবাত।"
+          },
+          {
+            "en": "At-Tabari adds that the people of interpretation said much the same, and he gives one report with its chain, from Qatada through Sa'id, Yazid and Bishr: uzlifat means udniyat, it was brought close. Ibn Kathir names three early authorities for the gloss, Qatada, Abu Malik and as-Suddi: it was brought close and made near to the mindful. On the meaning of the word itself there is no dispute. Every source fetched for this verse reads it as nearness. The question they answer differently is what kind of nearness.",
+            "bn": "তাবারী যোগ করেন, তাফসীরের আলেমরা প্রায় একই কথা বলেছেন। প্রমাণ হিসেবে তিনি সনদসহ একটি বর্ণনা দেন, কাতাদা থেকে সাঈদ, ইয়াযীদ ও বিশরের সূত্রে: উযলিফাত মানে উদনিয়াত, কাছে আনা হলো। ইবন কাসীর এই ব্যাখ্যার জন্য প্রথম যুগের তিনজনের নাম নেন: কাতাদা, আবু মালিক ও সুদ্দী। তাঁদের ভাষায়, মুত্তাকীদের কাছে জান্নাতকে এগিয়ে আনা হলো, নিকটে আনা হলো। শব্দটির অর্থ নিয়ে কোনো মতভেদ নেই। এ আয়াতের জন্য সংগৃহীত প্রতিটি তাফসীর একে নৈকট্যই বলে। মতভেদ অন্য জায়গায়: নৈকট্যটা কোন ধরনের।"
+          },
+          {
+            "en": "The verb returns in the same form in 81:13, among the events of the Day in Surat at-Takwir: and when Paradise is brought near. There the line stands alone in a list of upheavals. Here it is tied to a group, lil-muttaqin, for the mindful, and to a measure, ghayra ba'id. That pairing is what the commentators work on. Is the nearness one of place, so that the garden can be seen, or one of time, so that the Day is close? The next sections take the readings in turn.",
+            "bn": "একই রূপে ক্রিয়াটি আবার এসেছে ৮১:১৩ আয়াতে, সূরা তাকবীরে কিয়ামতের ঘটনাগুলোর তালিকায়: আর যখন জান্নাতকে কাছে আনা হবে। সেখানে বাক্যটি একা দাঁড়িয়ে, নানা উলটপালটের ভিড়ে একটি ঘটনা হিসেবে। এখানে তার সঙ্গে যুক্ত হয়েছে একটি দল, লিল মুত্তাকীন, মুত্তাকীদের জন্য। যুক্ত হয়েছে একটি মাপও: গাইরা বাঈদ। তাফসীরকারেরা কাজ করেছেন এই জোড়টি নিয়েই। নৈকট্যটা কি জায়গার, যাতে বাগানটা চোখে দেখা যায়? নাকি সময়ের, যাতে দিনটাই কাছে? পরের অংশগুলো একে একে মতগুলো দেখবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Near Enough to Be Seen",
+          "bn": "চোখে দেখার মতো কাছে"
+        },
+        "p": [
+          {
+            "en": "Al-Muyassar reads it as place. Paradise is brought near to the mindful, makanan ghayra ba'id, a place not far from them, so that they watch it, ziyadatan fil-masarra, as an increase in their joy. As-Sa'di says the same with more colour: it is brought near so that it is seen and what is in it is looked upon, an-na'im al-muqim, the lasting bliss, together with al-habra and as-surur, delight and gladness. He adds that it was brought near li-ajl al-muttaqin, for the sake of the mindful.",
+            "bn": "মুয়াসসার একে জায়গার নৈকট্য হিসেবে পড়ে। মুত্তাকীদের জন্য জান্নাতকে কাছে আনা হয়, মাকানান গাইরা বাঈদ, এমন জায়গায় যা তাদের থেকে দূরে নয়। তারা তা দেখতে থাকে, আর এই দেখা তাদের আনন্দ আরও বাড়িয়ে দেয়। সা'দী একই কথা বলেন আরও রং মিশিয়ে। জান্নাতকে কাছে আনা হয় যাতে তা দেখা যায়, আর তার ভেতরের সবকিছু চোখে পড়ে: স্থায়ী নিয়ামত, আনন্দ আর খুশি। তিনি আরও বলেন, এই কাছে আনা মুত্তাকীদেরই খাতিরে।"
+          },
+          {
+            "en": "Al-Baghawi puts the same reading in a short clause: ghayra ba'id, yanzuruna ilayha qabla an yadkhuluha, they look at it before they enter it. On this reading the joy of the garden begins at its edge. The mindful are not left to wonder what waits for them; they see it, and the seeing is itself part of the reward. The next verses then address them: this is what you were promised, in 50:32, and enter it in peace, in 50:34. Those words reach people already in sight of the garden.",
+            "bn": "বাগাভী একই মত বলেন ছোট্ট এক বাক্যে: গাইরা বাঈদ, ইয়ানযুরূনা ইলাইহা কাবলা আন ইয়াদখুলূহা। ঢোকার আগেই তারা জান্নাতের দিকে তাকিয়ে দেখবে। এই পাঠে বাগানের আনন্দ শুরু হয় তার কিনারা থেকেই। ভেতরে কী অপেক্ষা করছে, তা নিয়ে মুত্তাকীদের অনুমান করতে হয় না। তারা নিজ চোখে দেখে, আর দেখাটাই পুরস্কারের অংশ। পরের আয়াতগুলো তখন তাদের উদ্দেশে কথা বলে: ৫০:৩২ আয়াতে, এটাই তোমাদের প্রতিশ্রুতি দেওয়া হয়েছিল, আর ৫০:৩৪ আয়াতে, শান্তির সঙ্গে প্রবেশ কর। কথাগুলো পৌঁছায় এমন মানুষের কাছে, যাদের চোখের সামনেই বাগান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Far, Because It Comes",
+          "bn": "আসবেই, তাই দূরে নয়"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir reads ghayra ba'id another way. After the gloss from Qatada, Abu Malik and as-Suddi, he writes: wa dhalika yawm al-qiyama, wa laysa bi-ba'id, and that is the Day of Resurrection, and it is not far. His reason follows at once: li-annahu waqi'un la mahala, because it will happen without fail, wa kullu ma huwa atin atin, and everything that is coming is coming. In this reading what is not far is the Day itself, and the nearness is measured in time.",
+            "bn": "ইবন কাসীর গাইরা বাঈদ পড়েন অন্যভাবে। কাতাদা, আবু মালিক ও সুদ্দীর ব্যাখ্যা উল্লেখের পর তিনি লেখেন: ওয়া যালিকা ইয়াওমুল কিয়ামাহ, ওয়া লাইসা বিবাঈদ। অর্থাৎ সেটা কিয়ামতের দিন, আর তা দূরে নয়। কারণও তিনি সঙ্গে সঙ্গে বলে দেন: লিআন্নাহু ওয়াকিউন লা মাহালা, কেননা তা ঘটবেই, কোনো সন্দেহ নেই। ওয়া কুল্লু মা হুয়া আতিন আতিন, আর যা কিছু আসছে, তা আসবেই। এই পাঠে দূরে নয় খোদ দিনটাই, আর নৈকট্য মাপা হয় সময় দিয়ে।"
+          },
+          {
+            "en": "The two readings measure from different places. The first stands at the Day, beside the mindful, and measures the steps to the gate. The second stands here, in the listener's life, and measures the time left before the Day. Ibn Kathir's closing phrase carries the second: what is certain to arrive is near, however long the wait seems. Nothing in the fetched texts sets the two against each other, and this article does not choose between them. Each asks something of a reader who is still on this side.",
+            "bn": "দুটি পাঠ দূরত্ব মাপে দুই জায়গা থেকে। প্রথমটি দাঁড়িয়ে আছে কিয়ামতের দিনে, মুত্তাকীদের পাশে, আর মাপছে দরজা পর্যন্ত কয় কদম। দ্বিতীয়টি দাঁড়িয়ে আছে এখানে, শ্রোতার জীবনের ভেতরে, আর মাপছে সেই দিন আসতে কত সময় বাকি। ইবন কাসীরের শেষ বাক্যটিই দ্বিতীয় পাঠের ভার বহন করে: যা নিশ্চিত আসবে, তা কাছেই, অপেক্ষা যত লম্বাই মনে হোক। সংগৃহীত কোনো তাফসীর দুটিকে পরস্পরের বিরুদ্ধে দাঁড় করায় না। এই লেখাও কোনো একটিকে বেছে নেয় না। দুটিই এপারে থাকা পাঠকের কাছে কিছু না কিছু চায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Al-Qurtubi's Before and After",
+          "bn": "কুরতুবীর আগে ও পরে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi first gives the plain gloss, qurribat minhum, it was brought near to them. Then he records two further sayings, each introduced with qila, it is said, and names no one for either. In the first, this nearness comes before entering, in this world: Paradise was brought near to their hearts when they were told to avoid sins. In the second, it comes after entering: their places in it are brought close to them, so that none is far off. He gives no preference between the two.",
+            "bn": "কুরতুবী প্রথমে সাদামাটা ব্যাখ্যাটি দেন: কুররিবাত মিনহুম, তাদের কাছে আনা হলো। তারপর তিনি আরও দুটি মত উল্লেখ করেন। দুটিই শুরু হয় কীলা দিয়ে, অর্থাৎ বলা হয়, আর কোনোটির সঙ্গেই কারও নাম নেই। প্রথম মতে এই নৈকট্য প্রবেশের আগে, দুনিয়াতেই। যখন তাদের বলা হলো গুনাহ থেকে দূরে থাকো, তখন জান্নাতকে তাদের অন্তরের কাছে আনা হলো। দ্বিতীয় মতে তা প্রবেশের পরে। জান্নাতে তাদের থাকার জায়গাগুলো তাদের কাছে এনে দেওয়া হয়, যাতে কোনোটাই দূরে না থাকে। দুটির কোনোটিকে তিনি অগ্রাধিকার দেন না।"
+          },
+          {
+            "en": "He ends with the two added words: ghayra ba'id, ay minhum, not far, that is, from them, wa hadha ta'kid, and this is emphasis. For him the phrase repeats the nearness to press it home rather than adding a new claim. Set side by side, the fetched sources hold four readings: near in place on the Day, near in time, near to the heart in this life, and near in its dwellings after entry. The commentators leave them standing together, and so does this article. None of them is set against another.",
+            "bn": "শেষে তিনি যোগ হওয়া দুটি শব্দের কথা বলেন: গাইরা বাঈদ, আই মিনহুম, অর্থাৎ তাদের থেকে দূরে নয়। ওয়া হাযা তা'কীদ, আর এটি জোর দেওয়ার জন্য। তাঁর মতে শব্দ দুটি নতুন কোনো দাবি যোগ করে না, বরং নৈকট্যের কথাটাই আরেকবার বলে তা মজবুত করে। পাশাপাশি রাখলে সংগৃহীত তাফসীরগুলোতে চারটি পাঠ পাওয়া যায়। কিয়ামতের দিনে জায়গার নৈকট্য, সময়ের নৈকট্য, দুনিয়ার জীবনে অন্তরের নৈকট্য, আর প্রবেশের পর বাসস্থানের নৈকট্য। তাফসীরকারেরা চারটিকেই পাশাপাশি রেখে দিয়েছেন, এই লেখাও তাই করে। কোনোটিকে অন্যটির বিরুদ্ধে দাঁড় করানো হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mindful of What, Exactly",
+          "bn": "মুত্তাকী বলতে কাদের বোঝায়"
+        },
+        "p": [
+          {
+            "en": "The garden is brought near lil-muttaqin, and the commentators describe these people in different terms. At-Tabari: alladhina ittaqaw rabbahum, those who were mindful of their Lord, fa-khafu 'uqubatahu, and so feared His punishment, bi-ada'i fara'idihi wa-ijtinabi ma'asihi, by carrying out what He made obligatory and keeping away from disobeying Him. Al-Baghawi reads it more narrowly, as those who guarded against shirk. As-Sa'di joins the two: they left shirk, small and great, followed their Lord's commands and submitted to Him.",
+            "bn": "বাগানটি কাছে আনা হয় লিল মুত্তাকীন, মুত্তাকীদের জন্য। তারা কারা, তাফসীরকারেরা তা বলেন ভিন্ন ভিন্ন ভাষায়। তাবারীর ভাষায়, যারা নিজেদের রবকে ভয় করে চলেছে, ফলে তাঁর শাস্তিকে ভয় করেছে। সে ভয়ের প্রকাশ ঘটেছে তাঁর ফরজগুলো আদায়ে আর তাঁর নাফরমানি থেকে দূরে থাকায়। বাগাভী অর্থটা আরও সীমিত করে পড়েন: যারা শিরক থেকে বেঁচে থেকেছে। সা'দী দুটিকে একসঙ্গে বলেন। তারা ছোট-বড় সব শিরক ছেড়েছে, রবের আদেশ মেনেছে, তাঁর কাছে নিজেদের সঁপে দিয়েছে।"
+          },
+          {
+            "en": "The verse names a quality, not a list. Who is among the muttaqin is known to Allah, and the verse gives no one licence to pronounce on any living person, for or against. The surah describes them further in the verses that follow: every awwab hafiz in 50:32, one who keeps turning back and keeps faith, and in 50:33 whoever feared the Most Merciful unseen and came with a heart that turns to Him. Those verses are treated on their own. Here they only complete the sentence that this verse begins.",
+            "bn": "আয়াতটি একটি গুণের নাম বলে, কোনো তালিকা দেয় না। কে মুত্তাকীদের দলে, তা আল্লাহই জানেন। জীবিত কোনো মানুষ সম্পর্কে পক্ষে বা বিপক্ষে রায় দেওয়ার অধিকার এ আয়াত কাউকে দেয় না। পরের আয়াতগুলোতে সূরাটি তাদের আরও পরিচয় দেয়। ৫০:৩২ আয়াতে আছে আওয়াব হাফীয, যে বারবার আল্লাহর দিকে ফেরে আর তাঁর সঙ্গে করা অঙ্গীকার রক্ষা করে। ৫০:৩৩ আয়াতে আছে সেই ব্যক্তি, যে না দেখেই দয়াময়কে ভয় করেছে আর আল্লাহমুখী অন্তর নিয়ে হাজির হয়েছে। সেসব আয়াতের আলোচনা আলাদা জায়গায়। এখানে তারা শুধু এই আয়াতের শুরু করা বাক্যটি পূর্ণ করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Room Left in Paradise",
+          "bn": "জান্নাতে ফাঁকা থাকা জায়গা"
+        },
+        "p": [
+          {
+            "en": "No tafsir fetched for this verse attaches a narration to it. Ibn Kathir's abridged English commentary treats 50:30 to 50:35 as one passage, and under 50:30, Hell's question, he cites hadith about the Fire and Paradise. One of them is in Sahih al-Bukhari (4850), narrated by Abu Hurayra (RA). It belongs to 50:30, not to this verse, and much of it speaks of the Fire, which belongs with that verse. Only its words about Paradise are quoted here.",
+            "bn": "এ আয়াতের জন্য সংগৃহীত কোনো তাফসীর এর সঙ্গে কোনো হাদীস যুক্ত করেনি। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি তাফসীর ৫০:৩০ থেকে ৫০:৩৫ আয়াতকে এক অংশ হিসেবে আলোচনা করে। সেখানে ৫০:৩০ আয়াত, অর্থাৎ জাহান্নামের প্রশ্নের প্রসঙ্গে, তিনি জাহান্নাম ও জান্নাত বিষয়ে কয়েকটি হাদীস আনেন। তার একটি সহীহ বুখারীতে আছে (৪৮৫০), আবু হুরায়রা (রাঃ)-এর বর্ণনায়। হাদীসটি ৫০:৩০ আয়াতের সঙ্গে সম্পর্কিত, এ আয়াতের সঙ্গে নয়। তার বড় অংশ জাহান্নাম নিয়ে, যার আলোচনা আলাদা জায়গায়। এখানে শুধু জান্নাত সম্পর্কিত অংশটুকু উদ্ধৃত হলো।"
+          },
+          {
+            "en": "In it the Prophet ﷺ said that Paradise and the Fire argued, and the narration continues: \"Paradise said, 'What is the matter with me? Why do only the weak and the humble among the people enter me?' On that, Allah said to Paradise. 'You are My Mercy which I bestow on whoever I wish of my servants.'\" Near its close it says: \"As regards Paradise, Allah will create a new creation to fill it with.\" Al-Bukhari includes it in his Sahih, so its grading is his.",
+            "bn": "এতে নবী ﷺ বলেছেন, জান্নাত ও জাহান্নাম বিতর্ক করল। বর্ণনাটি এগিয়ে যায়: \"জান্নাত বলল, আমার কী হলো? মানুষের মধ্যে কেবল দুর্বল আর নিচু অবস্থার লোকেরাই কেন আমার ভেতরে প্রবেশ করে? তখন আল্লাহ জান্নাতকে বললেন, তুমি আমার রহমত, আমার বান্দাদের মধ্যে যাকে চাই তাকে আমি তোমার মাধ্যমে রহমত দান করি।\" (আমাদের অনুবাদ) শেষের দিকে আছে: \"আর জান্নাতের বেলায়, আল্লাহ তা পূর্ণ করার জন্য নতুন সৃষ্টি তৈরি করবেন।\" (আমাদের অনুবাদ) বুখারী এটি তাঁর সহীহ গ্রন্থে এনেছেন, তাই এর মান তাঁরই নির্ধারিত।"
+          },
+          {
+            "en": "The narration does not explain the word uzlifat, and it should not be read into this verse as if it did. What it shares with the passage is the pairing the surah itself makes, Hell and Paradise one after the other. In it Paradise is named Allah's mercy, and it is not short of room. Ibn Kathir also relays, through Ahmad, a narration from Anas on the same pairing and says that Muslim recorded it; its wording was not confirmed on a page fetched for this verse, so it is left as a mention.",
+            "bn": "হাদীসটি উযলিফাত শব্দের ব্যাখ্যা দেয় না, তাই এটাকে এ আয়াতের ব্যাখ্যা বলে পড়া ঠিক হবে না। সূরাটির সঙ্গে এর মিল একটি জোড়ে: জাহান্নাম আর জান্নাত, একটার পর আরেকটা। হাদীসে জান্নাতকে বলা হয়েছে আল্লাহর রহমত, আর সেখানে জায়গার কোনো অভাব নেই। ইবন কাসীর আহমাদের সূত্রে আনাস (রাঃ) থেকে একই জোড় নিয়ে আরেকটি বর্ণনা আনেন, আর বলেন মুসলিমও তা সংকলন করেছেন। এ আয়াতের জন্য সংগৃহীত কোনো পাতায় সেই বর্ণনার শব্দ যাচাই করা যায়নি, তাই এখানে শুধু তার উল্লেখই রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Living Toward a Near Garden",
+          "bn": "কাছের বাগানের দিকে জীবন"
+        },
+        "p": [
+          {
+            "en": "The passage closes on a word that echoes 50:30. Hell asked hal min mazid, is there more; of the people of the garden Allah says in 50:35 wa ladayna mazid, and with Us is more. Between the two words for more stands this verse, with Paradise drawn near. Whichever reading one follows, the verse closes a distance. The mindful do not travel far at the end, and the Day they were told about does not lie far ahead. The surah keeps both in view.",
+            "bn": "অংশটি শেষ হয় এমন এক শব্দে, যা ৫০:৩০ আয়াতের প্রতিধ্বনি। জাহান্নাম জিজ্ঞেস করেছিল, হাল মিন মাযীদ, আরও আছে কি? আর জান্নাতবাসীদের সম্পর্কে ৫০:৩৫ আয়াতে আল্লাহ বলেন, ওয়া লাদাইনা মাযীদ, আমার কাছে আছে আরও বেশি। আরও শব্দের এই দুই ব্যবহারের মাঝখানে দাঁড়িয়ে এ আয়াত, যেখানে জান্নাতকে কাছে আনা হয়েছে। যে পাঠই নিই, আয়াতটি একটা দূরত্ব ঘুচিয়ে দেয়। শেষ মুহূর্তে মুত্তাকীদের দীর্ঘ পথ হাঁটতে হয় না। আর যে দিনের কথা তাদের বলা হয়েছিল, তা খুব দূরেও নয়। সূরাটি দুটোকেই চোখের সামনে রাখে।"
+          },
+          {
+            "en": "For a reader on this side of the Day, at-Tabari's definition is the practical part: the mindful feared His punishment, so they did what He made obligatory and kept away from disobeying Him. That is done today, not on the Day. If the Day is near, as Ibn Kathir reads it, the time for it is short. If the garden is near enough to be seen, as al-Muyassar and as-Sa'di read it, the reward stands close behind the effort. Either way, the distance worth closing is between knowing this and acting on it.",
+            "bn": "কিয়ামতের এপারে থাকা পাঠকের জন্য কাজের কথাটা আছে তাবারীর সংজ্ঞায়। মুত্তাকীরা আল্লাহর শাস্তিকে ভয় করেছে, তাই তাঁর ফরজ আদায় করেছে আর তাঁর নাফরমানি থেকে দূরে থেকেছে। এ কাজ আজকের, কিয়ামতের দিনের নয়। ইবন কাসীরের পাঠ অনুযায়ী দিনটা যদি কাছে হয়, তবে হাতে সময় কম। মুয়াসসার আর সা'দীর পাঠ অনুযায়ী বাগানটা যদি চোখে দেখার মতো কাছে থাকে, তবে চেষ্টার ঠিক পেছনেই পুরস্কার দাঁড়িয়ে। যেভাবেই দেখি, আসল দূরত্বটা ঘোচানোর মতো: জানা আর সে অনুযায়ী আমল করার মাঝের দূরত্ব।"
+          }
+        ]
+      }
+    ]
+  },
   "50:33": {
     "sections": [
       {
