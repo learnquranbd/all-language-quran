@@ -447,6 +447,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "73:11": {
+    "sections": [
+      {
+        "h": {
+          "en": "Six Words After the Patience",
+          "bn": "ধৈর্যের পরে ছয় শব্দ"
+        },
+        "p": [
+          {
+            "en": "Wa dharni wa l-mukadhdhibina uli n-na'mati wa mahhilhum qalila: and leave Me with the deniers, the people of ease, and give them respite a little. The verse has six Arabic words, and it follows straight on from 73:10, where the Prophet ﷺ is told to be patient over what they say and to leave them with a gracious leaving. That command has its own place. Here it works as a hinge: he has been told what to do with their words, and now he is told what to do with the men themselves.",
+            "bn": "ওয়া যারনী ওয়াল মুকাযযিবীনা উলিন না'মাতি ওয়া মাহহিলহুম কালীলা: আর মিথ্যা প্রতিপন্নকারী ওই সচ্ছল লোকদের ব্যাপারটা আমার হাতে ছেড়ে দাও, আর ওদের অল্প কিছুদিন অবকাশ দাও। আরবিতে আয়াতটি মাত্র ছয়টি শব্দের। ঠিক আগের আয়াত ৭৩:১০-এ নবী ﷺ-কে বলা হয়েছে, ওরা যা বলে তাতে ধৈর্য ধরুন আর সুন্দরভাবে ওদের এড়িয়ে চলুন। সে নির্দেশের আলোচনা তার নিজের জায়গায়। এখানে সেটা দুই অংশের মাঝে যোগসূত্র। ওদের কথার সঙ্গে কী করতে হবে, তা বলা হয়ে গেছে। এবার বলা হচ্ছে খোদ মানুষগুলোর ব্যাপারে কী করতে হবে।"
+          },
+          {
+            "en": "The six words make three moves. First a handing over: leave Me with them. Then a naming: the deniers, described first by their denial and then by their ease. Then a measure of time: respite them a little. The two verses that follow, 73:12 and 73:13, say what is with Allah for such people: shackles, a blazing fire, food that chokes and a painful punishment. This article stays with the six words and lets those verses speak in their own place.",
+            "bn": "ছয়টি শব্দে তিনটি ধাপ। প্রথমে সঁপে দেওয়া: ওদের আমার হাতে ছেড়ে দাও। তারপর পরিচয়: ওরা মিথ্যা প্রতিপন্নকারী, আর ওদের দ্বিতীয় পরিচয় ওদের স্বাচ্ছন্দ্য। শেষে সময়ের মাপ: ওদের অল্প কিছুদিন অবকাশ দাও। পরের দুই আয়াত, ৭৩:১২ ও ৭৩:১৩, জানায় এমন লোকদের জন্য আল্লাহর কাছে কী আছে: শেকল, দাউ দাউ আগুন, গলায় আটকে যাওয়া খাবার আর যন্ত্রণাদায়ক শাস্তি। এ লেখা ছয়টি শব্দের কাছেই থাকবে। ওই আয়াতগুলোর কথা থাকুক তাদের নিজের জায়গায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Matter Taken Into His Hand",
+          "bn": "বিষয়টা তিনি নিজের হাতে নেন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari gives the plain sense: leave Me, O Muhammad, with those who belie My signs. The Muyassar says the same, addressed to the Messenger: leave Me and these deniers of My signs. Al-Qurtubi puts it another way, irda bi li-'iqabihim: be content with Me for their punishment. Al-Jalalayn gives the meaning as I will suffice you against them. Ibn Kathir, in the abridged English, calls the words a threat and a warning to the Prophet's ﷺ people, and Tanwir al-Miqbas, a commentary attributed to Ibn 'Abbas, likewise calls them a threat.",
+            "bn": "তাবারী সরল অর্থটা দেন: হে মুহাম্মাদ, যারা আমার আয়াতকে মিথ্যা বলে, তাদের ব্যাপারটা আমার উপর ছেড়ে দাও। মুয়াসসারও রাসূলকে সম্বোধন করে একই কথা বলে: আমাকে আর আমার আয়াত অস্বীকারকারী এই লোকদের ছেড়ে দাও। কুরতুবী বলেন অন্যভাবে, ইরদা বী লি-ইকাবিহিম: ওদের শাস্তির জন্য আমাকেই যথেষ্ট মেনে নাও। জালালাইনের ব্যাখ্যায় অর্থ দাঁড়ায়, ওদের মোকাবিলায় আমিই তোমার জন্য যথেষ্ট। সংক্ষিপ্ত ইংরেজি ইবন কাসীর একে বলেন নবী ﷺ-এর কওমের প্রতি হুমকি ও সতর্কবাণী। ইবন আব্বাসের নামে প্রচলিত তাফসীর তানবীরুল মিকবাসও একে হুমকিই বলে।"
+          },
+          {
+            "en": "The grammar keeps the two parties in one clause. The standard word-by-word i'rab tags the wa before al-mukadhdhibina as a conjunction, joining the deniers to the pronoun Me as objects of the one verb leave. Al-Jalalayn allows that reading or a second one, in which the deniers are an object of accompaniment: leave Me together with them. On either reading, the speaker and the deniers stand inside the sentence, and the Prophet ﷺ is asked to step out of it. He is not told to fight the matter, only to let it go to its Owner.",
+            "bn": "ব্যাকরণ দুই পক্ষকে একই বাক্যে রাখে। প্রচলিত শব্দভিত্তিক ই'রাবে আল-মুকাযযিবীনার আগের ওয়াওকে ধরা হয়েছে সংযোজক অব্যয়। তাতে 'আমাকে' সর্বনাম আর মিথ্যা প্রতিপন্নকারীরা দুটোই হয় 'ছেড়ে দাও' ক্রিয়ার কর্ম। জালালাইন এ পাঠ মেনেও আরেকটি পাঠের সুযোগ রাখে, যেখানে ওয়াও সঙ্গ বোঝায়: আমাকে ওদের সঙ্গে ছেড়ে দাও। যে পাঠই নিন, বক্তা আর অস্বীকারকারীরা বাক্যের ভেতরে। নবী ﷺ-কে বলা হচ্ছে সেখান থেকে সরে দাঁড়াতে। লড়াই করে মীমাংসা করতে বলা হয়নি, বিষয়টা তার আসল মালিকের হাতে যেতে দিতে বলা হয়েছে।"
+          },
+          {
+            "en": "The same opening returns twice nearby. In 68:44 it is fa-dharni wa man yukadhdhibu bi-hadha l-hadith, so leave Me with whoever denies this speech, and in 74:11 it is dharni wa man khalaqtu wahida, leave Me with the one I created alone. The second has its own article. Set side by side, the three verses show a pattern in the wording itself: each time the Prophet ﷺ faces denial, the verb is spoken in Allah's voice, and the one who is told to leave is the Prophet ﷺ himself.",
+            "bn": "একই শুরু কাছাকাছি আরও দুবার এসেছে। ৬৮:৪৪-এ আছে ফাযারনী ওয়া মান ইউকাযযিবু বিহাযাল হাদীস: যে এই বাণীকে মিথ্যা বলে, তাকে আমার হাতে ছেড়ে দাও। আর ৭৪:১১-এ আছে যারনী ওয়া মান খালাকতু ওয়াহীদা: যাকে আমি একা সৃষ্টি করেছি, তাকে আমার হাতে ছেড়ে দাও। শেষেরটির আলাদা লেখা আছে। তিনটি আয়াত পাশাপাশি রাখলে শব্দেই একটা ধারা চোখে পড়ে। প্রতিবারই নবী ﷺ অস্বীকারের মুখোমুখি, ক্রিয়াটি উচ্চারিত আল্লাহর জবানে, আর ছেড়ে দিতে বলা হচ্ছে নবী ﷺ-কেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Respite Is Not Neglect",
+          "bn": "অবকাশ মানে অবহেলা নয়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di reads dharni as leave Me and them, and adds two clauses that carry the weight of the verse: I will take vengeance on them, and if I give them respite, I do not neglect them. In his Arabic the second clause is wa in amhaltuhum fa-la uhmiluhum. The two verbs share the same three letters in a different order, m-h-l and h-m-l, so that one word for delay sits beside its near twin for neglect, and the sentence denies that the first ever turns into the second.",
+            "bn": "সা'দী যারনী-র ব্যাখ্যা করেন: আমাকে আর ওদের ছেড়ে দাও। তারপর দুটি বাক্য জোড়েন, আয়াতের ভার যেন সেখানেই। আমি ওদের থেকে প্রতিশোধ নেব। আর ওদের অবকাশ দিলেও ওদের অবহেলায় ফেলে রাখি না। দ্বিতীয় বাক্যটি তাঁর আরবিতে ওয়া ইন আমহালতুহুম ফালা উহমিলুহুম। আরবি দুই ক্রিয়ায় একই তিনটি অক্ষর, শুধু ক্রম আলাদা: ম-হ-ল আর হ-ম-ল। একটার মানে সময় দেওয়া, অন্যটার মানে ফেলে রাখা। পাশাপাশি বসিয়ে বাক্যটা বলে দেয়, প্রথমটা কখনো দ্বিতীয়টায় গড়ায় না।"
+          },
+          {
+            "en": "At-Tabari relays, through his chain from Sa'id from Qatada, a comment that makes the same point from the other side: inna lillahi fihim talibatan wa hajatan. In plain terms, Allah has a claim to exact from them and a matter still to settle with them. Qatada does not explain the delay; he says the file is open. Read with as-Sa'di, the two remarks frame the word mahhil: the respite is real, and so is the reckoning that waits at its end.",
+            "bn": "তাবারী তাঁর সনদে সাঈদের সূত্রে কাতাদার একটি মন্তব্য উদ্ধৃত করেন, যা একই কথা বলে উল্টো দিক থেকে: ইন্না লিল্লাহি ফীহিম তালিবাতান ওয়া হাজাতান। সহজ কথায়, ওদের কাছে আল্লাহর পাওনা আছে, ওদের সঙ্গে তাঁর একটা হিসাব এখনো মেটানো বাকি। দেরির কারণ কাতাদা ব্যাখ্যা করেন না। তিনি শুধু জানান, খাতাটা এখনো খোলা। সা'দীর কথার পাশে রাখলে দুটি মন্তব্য মাহহিল শব্দটিকে দুই দিক থেকে ঘিরে ফেলে। অবকাশ সত্যি, আর তার শেষে অপেক্ষমাণ হিসাবও সত্যি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ease Spelled With a Fatha",
+          "bn": "যবরযুক্ত নূনের স্বাচ্ছন্দ্য"
+        },
+        "p": [
+          {
+            "en": "Uli n-na'ma: the people of ease. Ma'arif al-Qur'an points out that the first letter, nun, carries a fatha, and gives the word's sense as ease and plenty, an abundance of wealth and children. The Arabic commentators agree on the core. At-Tabari: ahl at-tana''um fi d-dunya, the people of luxury in this world. The Muyassar: the people of comfort and soft living in this world. Al-Qurtubi: people of wealth, indulgence and pleasure in this world. Tanwir al-Miqbas: those who have wealth and riches.",
+            "bn": "উলিন না'মা: স্বাচ্ছন্দ্যের লোকেরা। মাআরিফুল কুরআন খেয়াল করিয়ে দেয়, প্রথম অক্ষর নূনে যবর। শব্দটির অর্থ সেখানে দেওয়া হয়েছে আরাম আর প্রাচুর্য, ধনসম্পদ ও সন্তানসন্ততির আধিক্য। আরবি তাফসীরগুলো মূল কথায় একমত। তাবারী বলেন: আহলুত তানাউম ফিদ দুনইয়া, দুনিয়ায় ভোগবিলাসে থাকা লোকেরা। মুয়াসসার বলে: দুনিয়ায় আরাম-আয়েশ আর বিলাসিতায় মগ্ন লোকেরা। কুরতুবী বলেন: দুনিয়ায় সম্পদ, ভোগ আর মজায় ডুবে থাকা লোকেরা। তানবীরুল মিকবাস বলে: যাদের অর্থবিত্ত আর প্রাচুর্য আছে।"
+          },
+          {
+            "en": "As-Sa'di adds the turn that explains why ease and denial are named together. The people of na'ma, he says, are those of blessing and wealth who transgressed when Allah widened His provision for them and supplied them from His bounty, and he cites 96:6 and 96:7: no indeed, man transgresses when he sees himself as self-sufficient. Ibn Kathir explains the phrase as the rich deniers who own great wealth; his remark on what such wealth asks of its owners is taken up in the article on 73:14.",
+            "bn": "স্বাচ্ছন্দ্য আর অস্বীকার কেন একসঙ্গে উল্লেখ হলো, সা'দী তার সূত্র ধরিয়ে দেন। তাঁর মতে না'মার লোকেরা হলো সেই নিয়ামত ও প্রাচুর্যের মালিকেরা, আল্লাহ যখন তাদের রিযিক প্রশস্ত করেছেন আর নিজ অনুগ্রহে তাদের ভরিয়ে দিয়েছেন, তখন তারা সীমা ছাড়িয়েছে। প্রমাণ হিসেবে তিনি আনেন ৯৬:৬ ও ৯৬:৭: কখনো না, মানুষ সীমালঙ্ঘন করে, যখন সে নিজেকে অভাবমুক্ত দেখে। ইবন কাসীর শব্দবন্ধের ব্যাখ্যা দেন বিপুল সম্পদের মালিক ধনী অস্বীকারকারীরা। এমন সম্পদ মালিকের কাছে কী দাবি করে, সে বিষয়ে তাঁর মন্তব্য ৭৩:১৪-এর লেখায় আলোচিত হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Chiefs, Feeders, or One Clan",
+          "bn": "সর্দার, রসদদাতা, নাকি এক গোত্র"
+        },
+        "p": [
+          {
+            "en": "Who were these people of ease? Al-Qurtubi and al-Baghawi both open with the same answer: the verse came down about the chiefs of Quraysh who mocked, and al-Qurtubi adds the leaders of Makkah. Al-Jalalayn also names the leaders of Quraysh. Then the reports narrow. Muqatil, as al-Qurtubi gives it, said it came down about the men who fed the army on the day of Badr, and they were ten; al-Qurtubi says he named them earlier, under Surat al-Anfal. Al-Baghawi gives the same report from Muqatil ibn Hayyan, and Tanwir al-Miqbas also names those who fed the army.",
+            "bn": "স্বাচ্ছন্দ্যের এই লোকেরা কারা? কুরতুবী আর বাগাভী দুজনই শুরু করেন একই জবাবে: আয়াতটি নেমেছে বিদ্রূপকারী কুরাইশ সর্দারদের ব্যাপারে। কুরতুবী সঙ্গে যোগ করেন মক্কার নেতাদের কথা। জালালাইনও কুরাইশের নেতাদের নাম নেয়। এরপর বর্ণনাগুলো পরিসর ছোট করে আনে। কুরতুবীর বর্ণনায় মুকাতিল বলেছেন, আয়াতটি নেমেছে বদরের দিন যারা বাহিনীকে খাবার জুগিয়েছিল তাদের ব্যাপারে, আর তারা ছিল দশজন। কুরতুবী জানান, সূরা আনফালে তিনি আগেই তাদের নাম উল্লেখ করেছেন। বাগাভী একই বর্ণনা আনেন মুকাতিল ইবন হাইয়ানের নামে। তানবীরুল মিকবাসও খাবার জোগানদারদের কথাই বলে।"
+          },
+          {
+            "en": "Two more names come through al-Qurtubi. Yahya ibn Sallam said they were Banu l-Mughira, one clan. Sa'id ibn Jubayr said: I was told that they were twelve men. The commentators list these without ruling between them, and none of the reports reaches back with a chain the reader can weigh here. This article leaves them as they stand: a general reading, the chiefs who mocked, and three narrower ones, ten feeders of the army, one clan, or twelve men.",
+            "bn": "কুরতুবীর মাধ্যমে আরও দুটি মত পাওয়া যায়। ইয়াহইয়া ইবন সাল্লামের মতে তারা বনূ মুগীরা, একটি গোত্র। সাঈদ ইবন জুবাইর বলেছেন: আমাকে জানানো হয়েছে, তারা ছিল ১২ জন। তাফসীরকারেরা মতগুলো উল্লেখ করেন, কিন্তু এগুলোর মধ্যে কোনো রায় দেন না। কোনো বর্ণনাই এমন সনদসহ আসেনি যা পাঠক এখানে যাচাই করে দেখতে পারেন। এ লেখাও মতগুলো যেমন আছে তেমন রাখছে। একটি সাধারণ মত: বিদ্রূপকারী সর্দারেরা। আর তিনটি সংকীর্ণ মত: বাহিনীর রসদ জোগানো দশজন, একটি গোত্র, অথবা ১২ জন লোক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Little While Ends",
+          "bn": "অল্প কিছুদিন মানে কতদিন"
+        },
+        "p": [
+          {
+            "en": "Mahhilhum qalila: give them respite a little. At-Tabari explains it as delay them, in the punishment I have laid out for them, a little, until the decree reaches its term. The Muyassar says the same: a short time, by holding back the punishment, until the decree reaches its term with their punishment. Ibn Kathir glosses it with one word, ruwaydan, gently, for a little while, and cites 31:24: We let them enjoy a little, then We shall drive them to a harsh punishment.",
+            "bn": "মাহহিলহুম কালীলা: ওদের অল্প কিছুদিন অবকাশ দাও। তাবারীর ব্যাখ্যা: ওদের জন্য যে শাস্তি আমি প্রস্তুত রেখেছি, তা অল্প কিছুকাল পিছিয়ে রাখো, যতক্ষণ না লিখিত মেয়াদ পূর্ণ হয়। মুয়াসসারও একই কথা বলে: শাস্তি পিছিয়ে রেখে অল্প সময় দাও, যতক্ষণ না তাদের শাস্তির নির্ধারিত মেয়াদ এসে পৌঁছায়। ইবন কাসীর এক শব্দে ব্যাখ্যা করেন, রুওয়াইদান, ধীরে, কিছু সময়ের জন্য। সঙ্গে আনেন ৩১:২৪: আমি তাদের অল্প কিছুদিন ভোগ করতে দিই, তারপর তাদের ঠেলে নিয়ে যাব কঠিন শাস্তির দিকে।"
+          },
+          {
+            "en": "Where the little while ends, the sources differ. Al-Qurtubi gives two answers: to the end of their lifespans, and, introduced with it is said, to the end of this world. Al-Jalalayn and Tanwir al-Miqbas tie it to Badr, where, al-Jalalayn says, they were killed soon afterwards, and al-Baghawi's report from Muqatil ibn Hayyan ends the same way. At-Tabari notes that it is mentioned that the time between this verse and Badr was short, and relays a report from 'A'isha (RA) on that, with a chain through Ibn Ishaq; al-Qurtubi gives it without a chain. Neither grades it, and nothing here is built on it.",
+            "bn": "অল্প সময়টা কোথায় গিয়ে শেষ, তা নিয়ে সূত্রগুলো আলাদা কথা বলে। কুরতুবী দুটি জবাব দেন: তাদের আয়ুর মেয়াদ পর্যন্ত, আর 'বলা হয়' কথাটি জুড়ে, এই দুনিয়ার মেয়াদ পর্যন্ত। জালালাইন আর তানবীরুল মিকবাস একে বদরের সঙ্গে যুক্ত করে। জালালাইনের ভাষায়, এর অল্প পরেই বদরে তারা নিহত হয়। মুকাতিল ইবন হাইয়ান থেকে বাগাভীর বর্ণনাও একই কথায় শেষ হয়। তাবারী জানান, উল্লেখ আছে যে এ আয়াত নাযিল হওয়া আর বদরের মাঝের সময় ছিল সামান্য। এ বিষয়ে তিনি ইবন ইসহাকের মাধ্যমে আসা সনদে আয়েশা (রাঃ)-এর একটি বর্ণনাও আনেন। কুরতুবী সেটি আনেন সনদ ছাড়া। দুজনের কেউই বর্ণনাটির মান উল্লেখ করেননি, আর এ লেখা এর উপর কিছু দাঁড় করায় না।"
+          },
+          {
+            "en": "No tafsir fetched for this verse attaches a hadith of the Prophet ﷺ to it. Two things in the wording itself are worth noticing. The word qalil has already measured the night in this surah: stand the night except a little, in 73:2, and reduce from it a little, in 73:3. The same word now measures the deniers' respite. And Ibn Kathir's gloss ruwaydan is the very word of 86:17, fa-mahhili l-kafirina amhilhum ruwayda, so give the disbelievers respite, give them respite a while.",
+            "bn": "এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এর সঙ্গে নবী ﷺ-এর কোনো হাদীস যুক্ত করেনি। তবে আয়াতের শব্দেই দুটি জিনিস লক্ষ করার মতো। কালীল শব্দটি এই সূরায় আগেই রাতের মাপ দিয়েছে। ৭৩:২-এ: অল্প কিছু অংশ ছাড়া রাত জেগে দাঁড়াও। ৭৩:৩-এ: অথবা তা থেকে কিছু কমাও। সেই একই শব্দ এবার মাপছে অস্বীকারকারীদের অবকাশ। আর ইবন কাসীরের ব্যাখ্যার শব্দ রুওয়াইদান হুবহু ৮৬:১৭-এর শব্দ: ফামাহহিলিল কাফিরীনা আমহিলহুম রুওয়াইদা, অতএব কাফিরদের অবকাশ দাও, ওদের কিছুকাল অবকাশ দাও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ease Joined to Denial",
+          "bn": "অস্বীকারের সঙ্গে জোড়া স্বাচ্ছন্দ্য"
+        },
+        "p": [
+          {
+            "en": "Why name the deniers by their ease at all? Maududi, a later commentator, reads it historically: those who led the denial in Makkah and stirred others against the Prophet ﷺ were the well-to-do, because his message of reform struck at their interests. He points to other verses where the affluent of a town resist its warner, among them 34:34 and 43:23. In both, whenever a warner came to a town, its affluent ones answered him: in the first with outright disbelief, in the second by holding to their fathers' way.",
+            "bn": "অস্বীকারকারীদের স্বাচ্ছন্দ্যের পরিচয়ে চেনানো হলো কেন? পরবর্তী যুগের তাফসীরকার মওদূদী একে ইতিহাসের দিক থেকে পড়েন। তাঁর মতে মক্কায় যারা অস্বীকারের নেতৃত্ব দিত আর অন্যদের নবী ﷺ-এর বিরুদ্ধে খেপিয়ে তুলত, তারা ছিল বিত্তশালী শ্রেণি। কারণ তাঁর সংস্কারের দাওয়াত তাদের স্বার্থে আঘাত করছিল। মওদূদী আরও কিছু আয়াতের দিকে ইঙ্গিত করেন, যেখানে জনপদের সচ্ছল লোকেরা সতর্ককারীর বিরোধিতা করে। এর মধ্যে আছে ৩৪:৩৪ ও ৪৩:২৩। দুই আয়াতেই যে জনপদে সতর্ককারী এসেছেন, সেখানকার বিত্তবানরা তাঁকে জবাব দিয়েছে। প্রথমটিতে সরাসরি অবিশ্বাসের ঘোষণায়, দ্বিতীয়টিতে বাপদাদার পথ আঁকড়ে থাকার কথায়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an adds the balance that keeps the phrase from becoming a judgement on money. Ease and plenty, it says, often fall to believers too, but they do not intoxicate them; even in a life of comfort their hearts are never empty of the Hereafter. Only the deniers live in a luxury that forgets it. Read that way, the verse joins ease to denial. As-Sa'di's word for the fault was transgression when provision was widened, not the provision itself.",
+            "bn": "শব্দবন্ধটা যেন অর্থসম্পদের বিরুদ্ধে রায় না হয়ে যায়, মাআরিফুল কুরআন সেই ভারসাম্য যোগ করে। আরাম আর প্রাচুর্য প্রায়ই মুমিনদের ভাগ্যেও জোটে, কিন্তু তা তাদের মাতাল করে না। আরামের জীবনেও তাদের অন্তর কখনো আখিরাতের চিন্তা থেকে খালি হয় না। আখিরাত ভুলে থাকা বিলাস কেবল অস্বীকারকারীদের। এভাবে পড়লে আয়াত স্বাচ্ছন্দ্যকে জুড়ে দিচ্ছে অস্বীকারের সঙ্গে। সা'দীও দোষ দেখেছেন রিযিক প্রশস্ত হওয়ার পর সীমালঙ্ঘনে, রিযিকে নয়।"
+          },
+          {
+            "en": "So a plain limit belongs here, in both languages. The verse speaks of the deniers in Makkah who mocked the Prophet ﷺ, as the commentators name them, and it describes what the text describes about them. It licenses nothing against any living person or community. It gives no rule that the wealthy of today are deniers or that the poor are in the right, and it hands no reader the task that Allah, in these very words, keeps for Himself.",
+            "bn": "তাই এখানে একটা সোজা সীমারেখা টানা দরকার, দুই ভাষাতেই। তাফসীরকারদের বর্ণনা অনুযায়ী আয়াত কথা বলছে মক্কার সেই অস্বীকারকারীদের নিয়ে, যারা নবী ﷺ-কে বিদ্রূপ করত। তাদের ব্যাপারে আয়াত যা বলে, শুধু সেটুকুই বলে। জীবিত কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি এ আয়াত দেয় না। আজকের ধনীরা অস্বীকারকারী আর গরিবরাই ঠিক পথে, এমন কোনো নিয়মও এখানে নেই। আর যে কাজ আল্লাহ এই শব্দগুলোতেই নিজের হাতে রেখেছেন, তার ভার কোনো পাঠকের উপর এ আয়াত দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Handed Over, Not Given Up",
+          "bn": "সঁপে দেওয়া, হাল ছেড়ে দেওয়া নয়"
+        },
+        "p": [
+          {
+            "en": "Taken with 73:10, the verse gives the Prophet ﷺ a full conduct toward men who had money, standing and an audience: bear what they say, keep a gracious distance, hand the matter over, and let the time run. Two verses earlier, 73:9 told him to take his Lord as the one entrusted with his affairs. Here that trust is given a concrete object. The men who mocked him are not his to deal with; they are left with the One who said leave Me with them.",
+            "bn": "৭৩:১০-এর সঙ্গে মিলিয়ে পড়লে আয়াতটি নবী ﷺ-কে এমন লোকদের সঙ্গে আচরণের পুরো রীতি দেয়, যাদের ছিল টাকা, প্রভাব আর শ্রোতা। ওদের কথা সয়ে নিন, সুন্দরভাবে দূরত্ব রাখুন, বিষয়টা সঁপে দিন, আর সময়কে বয়ে যেতে দিন। দুই আয়াত আগে ৭৩:৯ তাঁকে বলেছিল রবকেই কার্যনির্বাহক হিসেবে গ্রহণ করতে। এখানে সেই ভরসা পেল একটি নির্দিষ্ট বিষয়। যারা তাঁকে বিদ্রূপ করত, তাদের মোকাবিলার দায় তাঁর নয়। তাদের ছেড়ে রাখা হলো তাঁর কাছে, যিনি বলেছেন, ওদের আমার হাতে ছেড়ে দাও।"
+          },
+          {
+            "en": "For a later reader the verse can be held from two sides. When someone with more power wrongs you and seems untouched by it, the verse teaches the Prophet's ﷺ way: patience, distance without bitterness, and a reckoning left with Allah, who gives respite and does not neglect. And when the ease is yours, the same word qalil applies. Every comfort is held for a little while, and as-Sa'di's warning about transgression when provision widens is a mirror before it is anyone else's charge.",
+            "bn": "পরবর্তী কালের পাঠক আয়াতটিকে দুই দিক থেকে ধরতে পারেন। আপনার চেয়ে ক্ষমতাবান কেউ যখন আপনার উপর অন্যায় করে আর মনে হয় তার কিছুই হচ্ছে না, আয়াত তখন নবী ﷺ-এর পথ দেখায়। ধৈর্য, তিক্ততাহীন দূরত্ব, আর হিসাবটা আল্লাহর কাছে রেখে দেওয়া, যিনি অবকাশ দেন কিন্তু অবহেলা করেন না। আর স্বাচ্ছন্দ্য যখন আপনার ভাগে, তখন কালীল শব্দটি আপনার বেলাতেও খাটে। প্রতিটি আরাম হাতে থাকে অল্প কিছুদিনের জন্য। রিযিক প্রশস্ত হলে সীমালঙ্ঘন নিয়ে সা'দীর সতর্কবাণী অন্যের বিরুদ্ধে অভিযোগ হওয়ার আগে নিজের জন্য আয়না।"
+          },
+          {
+            "en": "The passage does not keep the warning about other people for long. After the shackles and the fire of 73:12 and 73:13, the Day of 73:14 and the seizure of Pharaoh in 73:16, it turns in 73:17 to the hearers themselves with a question of its own, which belongs to that verse. This verse prepares the ground for it. It shows the hearers that the respite they enjoy is counted, even when it does not feel short, and that He who counts it has said He will not neglect it.",
+            "bn": "সতর্কবাণী বেশিক্ষণ অন্যদের নিয়ে বলা কথা হয়ে থাকে না। ৭৩:১২ ও ৭৩:১৩-এর শেকল আর আগুন, ৭৩:১৪-এর সেই দিন, ৭৩:১৬-এ ফেরাউনকে পাকড়াও, এরপর ৭৩:১৭ সরাসরি শ্রোতাদের দিকে ফেরে নিজস্ব এক প্রশ্ন নিয়ে। সে প্রশ্নের আলোচনা সেই আয়াতের জায়গায়। এ আয়াত তার জন্য জমি তৈরি করে। শ্রোতাদের দেখিয়ে দেয়, যে অবকাশ তারা ভোগ করছে তা গোনা আছে, ছোট মনে না হলেও। আর যিনি গুনে রাখছেন, তিনি বলে দিয়েছেন, তিনি তা অবহেলায় ফেলে রাখবেন না।"
+          }
+        ]
+      }
+    ]
+  },
   "73:14": {
     "sections": [
       {

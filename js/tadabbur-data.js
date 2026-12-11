@@ -57083,6 +57083,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Don't let a wish to keep sinning dress itself up as doubt. Turn back now, instead of promising a repentance that keeps moving to tomorrow.",
     "lessonBn": "গুনাহ চালিয়ে যাওয়ার ইচ্ছাকে সন্দেহের পোশাক পরতে দেবেন না। যে তওবা বারবার আগামীকালে সরে যায়, তার ওয়াদা না করে এখনই ফিরে আসুন।"
+  },
+  "73:11": {
+    "reflectionEn": "The Prophet ﷺ has just been told to bear what they say and to step away from them gracefully. Then comes: leave Me with the deniers, the people of ease, and give them a little respite. The men who mocked him had wealth and standing, and the verse names them by their comfort. He is not told to answer them or watch for their fall. He is told to hand the matter over. A little: the same word the surah used to measure the night's prayer. A delay is not neglect, and ease is not proof of being right. When someone stronger wrongs me, can I bear it and leave the reckoning with Allah? And when I am the one at ease, do I remember my own little while?",
+    "reflectionBn": "এর আগের আয়াতেই নবী ﷺ-কে বলা হয়েছে, ওরা যা বলে তাতে ধৈর্য ধরুন আর ভদ্রভাবে ওদের থেকে সরে থাকুন। তারপর আসে এই কথা: মিথ্যা প্রতিপন্নকারী ওই সচ্ছল লোকদের আমার হাতে ছেড়ে দাও, আর ওদের একটু অবকাশ দাও। যারা তাঁকে বিদ্রূপ করত, তাদের হাতে ছিল সম্পদ আর সমাজে প্রভাব। আয়াত তাদের চিনিয়ে দেয় তাদের আরাম-আয়েশ দিয়েই। নবী ﷺ-কে জবাব দিতে বলা হয়নি, ওদের পতনের অপেক্ষায় থাকতেও বলা হয়নি। বলা হয়েছে বিষয়টা আল্লাহর হাতে সঁপে দিতে। অল্প কিছুদিন: রাতের নামাযের মাপও এই সূরা একই শব্দে দিয়েছিল। ঢিল দেওয়া মানে ভুলে যাওয়া নয়, আর সচ্ছলতা সঠিক পথে থাকার প্রমাণ নয়। আমার চেয়ে ক্ষমতাবান কেউ আমার উপর অন্যায় করলে আমি কি সয়ে নিয়ে হিসাবটা আল্লাহর কাছে রেখে দিতে পারি? আর আরামে থাকার পালা যখন আমার, তখন কি মনে রাখি যে আমার অবকাশও অল্প কিছুদিনের?",
+    "pointsEn": [
+      "Whose words against me am I still answering in my head, when I could leave the matter with Allah?",
+      "Do I take someone's wealth or standing as a sign that they are in the right?",
+      "When Allah delays a consequence, do I read the delay as neglect, or as a little while that will end?",
+      "What ease do I have right now, and is it bringing me nearer to Allah or making me forget the Hereafter?",
+      "Can I keep my distance from those who mock without bitterness, as the Prophet ﷺ was told to?"
+    ],
+    "pointsBn": [
+      "আমার বিরুদ্ধে কার কথার জবাব আমি এখনো মনে মনে দিয়ে যাচ্ছি, অথচ বিষয়টা আল্লাহর হাতে ছেড়ে দিতে পারতাম?",
+      "কারও সম্পদ বা প্রভাব দেখে কি আমি ধরে নিই যে সে-ই ঠিক পথে আছে?",
+      "আল্লাহ কোনো পরিণাম পিছিয়ে দিলে আমি কি সেটাকে উপেক্ষা ভাবি, নাকি বুঝি যে এই অল্প সময় একদিন ফুরাবে?",
+      "এই মুহূর্তে আমার জীবনে কোন কোন স্বাচ্ছন্দ্য আছে? সেগুলো কি আমাকে আল্লাহর কাছে টানছে, নাকি আখিরাত ভুলিয়ে দিচ্ছে?",
+      "নবী ﷺ-কে যেমন বলা হয়েছিল, তেমনি তিক্ততা ছাড়া কি আমি বিদ্রূপকারীদের থেকে দূরে থাকতে পারি?"
+    ],
+    "lessonEn": "When the powerful mock or wrong you, bear it with grace and leave the reckoning to Allah, and remember that your own ease is only a short respite.",
+    "lessonBn": "ক্ষমতাবানরা বিদ্রূপ বা অন্যায় করলে সৌজন্যের সঙ্গে সয়ে নিন, হিসাবটা আল্লাহর কাছে ছেড়ে দিন, আর মনে রাখুন আপনার নিজের স্বাচ্ছন্দ্যও অল্প দিনের অবকাশ মাত্র।"
   }
 };
 
