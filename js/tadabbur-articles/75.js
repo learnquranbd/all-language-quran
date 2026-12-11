@@ -2063,6 +2063,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "75:33": {
+    "sections": [
+      {
+        "h": {
+          "en": "Five Words Close a Portrait",
+          "bn": "পাঁচ শব্দে ছবির শেষ টান"
+        },
+        "p": [
+          {
+            "en": "Thumma dhahaba ila ahlihi yatamatta: then he went off to his family, swaggering. Five Arabic words close a portrait that began two verses earlier. The passage before had stood at a deathbed, with the soul at the collarbone and, in 75:30, the drive on that Day to your Lord. Then the subject turns to the man himself. He did not affirm and did not pray (75:31), he denied and turned away (75:32), and then he went home. At-Tabari, on 75:32, says he denied the Book of Allah and turned away from obeying Him.",
+            "bn": "সুম্মা যাহাবা ইলা আহলিহী ইয়াতামাত্তা: তারপর সে দম্ভের চালে হেঁটে চলে গেল তার পরিবারের কাছে। আরবিতে পাঁচটি শব্দ, আর এগুলো দিয়েই শেষ হয় দুই আয়াত আগে শুরু হওয়া একটা ছবি। তার আগের অংশ দাঁড়িয়ে ছিল এক মৃত্যুশয্যার পাশে। প্রাণ উঠে এসেছে কণ্ঠার কাছে, আর ৭৫:৩০ আয়াত বলেছে, সেদিন যাত্রা তোমার রবের দিকে। এরপর কথা ঘুরে যায় লোকটির নিজের দিকে। সে সত্য মানেনি, নামাজও পড়েনি (৭৫:৩১)। বরং অস্বীকার করেছে, মুখ ফিরিয়ে নিয়েছে (৭৫:৩২)। তারপর ঘরে ফিরে গেছে। তাবারী ৭৫:৩২ আয়াতের ব্যাখ্যায় বলেন, সে আল্লাহর কিতাবকে মিথ্যা বলেছে আর তাঁর আনুগত্য থেকে মুখ ফিরিয়েছে।"
+          },
+          {
+            "en": "The Muyassar reads 75:31 to 75:35 as one paragraph. The disbeliever did not believe in the Messenger and the Qur'an, did not perform the prayers Allah made obligatory, denied the Qur'an and turned from faith, then went off to his family strutting, proud in his walk; and after that comes ruin upon ruin. As-Sa'di joins the verse to what precedes with a single word, bal, rather: rather, he goes to his family. Read in that order, the walk home is where the refusal becomes visible.",
+            "bn": "মুয়াসসার ৭৫:৩১ থেকে ৭৫:৩৫ পর্যন্ত আয়াতগুলোকে এক অনুচ্ছেদে পড়ে। কাফির রাসূল ও কুরআনের উপর ঈমান আনেনি, আল্লাহর ফরজ করা নামাজ আদায় করেনি। বরং কুরআনকে মিথ্যা বলেছে, ঈমান থেকে মুখ ফিরিয়েছে। তারপর গর্বিত চালে, দম্ভভরে পরিবারের কাছে চলে গেছে। এরপর আসে ধ্বংসের উপর ধ্বংস। সা'দী আগের কথার সঙ্গে আয়াতটিকে জোড়েন একটিমাত্র শব্দে, বাল, অর্থাৎ বরং: বরং সে চলে যায় তার পরিবারের কাছে। এই ক্রমে পড়লে দেখা যায়, অস্বীকারটা চোখে পড়ে ঘরে ফেরার চলনে এসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Gone Back to His Own",
+          "bn": "ফিরে গেল আপনজনের কাছে"
+        },
+        "p": [
+          {
+            "en": "Dhahaba is the ordinary verb of going, and the commentators keep it ordinary. At-Tabari glosses the clause as mada ila ahlihi munsarifan ilayhim: he went off to his family, heading back to them. Al-Baghawi needs one word, raja'a ilayhim, he returned to them. The Muyassar's verb is mada, he went off. Nobody in the fetched commentaries turns the going itself into a sign of anything. What makes it heavy is where it sits, straight after a denial and before a double woe.",
+            "bn": "যাহাবা যাওয়ার সাধারণ ক্রিয়া, আর তাফসীরকারেরাও একে সাধারণ রাখেন। তাবারী বাক্যটির ব্যাখ্যা দেন এভাবে: মাদা ইলা আহলিহী মুনসারিফান ইলাইহিম, অর্থাৎ সে ফিরতি পথে তার পরিবারের কাছে চলে গেল। বাগাভীর লাগে একটিমাত্র শব্দ, রাজাআ ইলাইহিম, সে তাদের কাছে ফিরে গেল। মুয়াসসারের ক্রিয়াও মাদা, চলে গেল। যাওয়াটাকে আলাদা কোনো ইঙ্গিত বানাননি এখানে পড়া কোনো তাফসীরকার। ভারটা আসে অবস্থান থেকে। অস্বীকারের ঠিক পরে, আর দ্বিগুণ দুর্ভোগের ঠিক আগে এ যাওয়া।"
+          },
+          {
+            "en": "The surah's own wording sets two journeys side by side. In 75:30 the drive, al-masaq, is to your Lord, a going that no one chooses and no one delays. Three verses later the going is to his family, chosen freely, at his own pace and in his own manner. The verses do not say how long lay between the walk home and the deathbed; they place one after the other in the reading, and let the listener hear the distance between the two destinations.",
+            "bn": "সূরার নিজের শব্দই দুটো যাত্রাকে পাশাপাশি রাখে। ৭৫:৩০ আয়াতে আল-মাসাক, যাত্রা, তোমার রবের দিকে। সে যাত্রা কেউ বেছে নেয় না, কেউ পিছিয়েও দিতে পারে না। তিনটি আয়াত পরে যাওয়াটা পরিবারের দিকে। এটা সে নিজেই বেছে নিয়েছে, নিজের গতিতে, নিজের ঢঙে। ঘরে ফেরার হাঁটা আর মৃত্যুশয্যার মাঝে কত সময় ছিল, আয়াত তা বলে না। তেলাওয়াতে শুধু একটির পরে আরেকটি বসিয়ে দেয়। দুই গন্তব্যের মাঝের দূরত্বটা শ্রোতা নিজেই টের পান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Strut, Sway and Swagger",
+          "bn": "অহংকারের দুলুনি"
+        },
+        "p": [
+          {
+            "en": "Yatamatta is the verse's last word and its only picture. Ibn Kathir records two early glosses. Ad-Dahhak reports from Ibn 'Abbas: yakhtal, he walks in conceit. Qatadah and Zayd ibn Aslam both say: yatabakhtar, he struts. At-Tabari gives the same two Successors with their chains, Qatadah through Bishr, Yazid and Sa'id, and Zayd ibn Aslam through Baqiyyah and Maysarah. His own gloss is that the man went off to his family strutting in his gait, and he adds that the people of interpretation said the same.",
+            "bn": "ইয়াতামাত্তা আয়াতের শেষ শব্দ, আর গোটা আয়াতে ছবি বলতে এটুকুই। ইবন কাসীর দুটো প্রাচীন ব্যাখ্যা উদ্ধৃত করেন। দাহহাক ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন: ইয়াখতাল, সে অহংকারে হাঁটে। কাতাদা আর যায়দ ইবন আসলাম দুজনেই বলেন: ইয়াতাবাখতার, সে দম্ভের চালে হাঁটে। তাবারী এই দুই তাবিঈর কথা সনদসহ আনেন। কাতাদার কথা বিশর, ইয়াযীদ ও সাঈদের সূত্রে, আর যায়দ ইবন আসলামের কথা বাকিয়্যা ও মাইসারার সূত্রে। তাঁর নিজের ব্যাখ্যা: লোকটি চলনে দম্ভ নিয়ে পরিবারের কাছে চলে গেল। সঙ্গে যোগ করেন, তাফসীরের আলেমরাও এমনটাই বলেছেন।"
+          },
+          {
+            "en": "The later commentators stay on the same word. Al-Qurtubi glosses yatamatta as yatabakhtar and adds iftikharan bi-dhalik, boasting of it, attributing this to Mujahid and others. Al-Baghawi joins the two verbs: he struts and walks in conceit in his gait. The Muyassar does the same with a participle, strutting, proud in his walk. Tabakhtur and ikhtiyal both describe a manner of walking, and every fetched commentator reads the word first as a walk that announces pride.",
+            "bn": "পরের তাফসীরকারেরাও একই শব্দে থাকেন। কুরতুবী ইয়াতামাত্তার অর্থ বলেন ইয়াতাবাখতার, সঙ্গে যোগ করেন ইফতিখারান বিযালিক, অর্থাৎ তা নিয়ে গর্ব করে। কথাটা তিনি মুজাহিদ ও অন্যদের বলে উল্লেখ করেন। বাগাভী দুটি ক্রিয়া একসঙ্গে জোড়েন: চলনে সে দম্ভ দেখায়, অহংকারে হাঁটে। মুয়াসসারও তাই করে, একটা বিশেষণ জুড়ে: দম্ভভরে, গর্বিত চালে। তাবাখতুর আর ইখতিয়াল দুটোই হাঁটার এক ধরন বোঝায়। এখানে পড়া প্রত্যেক তাফসীরকার শব্দটিকে প্রথমে পড়েন এমন এক হাঁটা হিসেবে, যা অহংকারের ঘোষণা দেয়।"
+          },
+          {
+            "en": "It is worth noticing what the verse does not say. It names no words spoken on the way, no mockery and no threat. It describes a body. The commentators supply the inner state only by reading the walk: pride over what he had done, in al-Qurtubi's phrase, and for others, as the next sections show, a lack of any concern. The Qur'an lets a gait carry the verdict, and the reader is left to recognise the gait.",
+            "bn": "আয়াত কী বলে না, সেটাও খেয়াল করার মতো। পথে সে কী বলেছে, কাউকে বিদ্রূপ করেছে কি না, হুমকি দিয়েছে কি না, কিছুই নেই। আছে শুধু একটা শরীরের বর্ণনা। ভেতরের অবস্থার কথা তাফসীরকারেরা আনেন হাঁটা দেখেই। কুরতুবীর ভাষায়, যা করেছে তা নিয়ে গর্ব। অন্যদের কাছে, পরের অংশগুলোতে যেমন আসবে, কোনো ভাবনাই না থাকা। কুরআন একটা চলনের উপরই রায়ের ভার রাখে, আর চলনটা চিনে নেওয়ার কাজ পাঠকের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Twisted Back, a Lazy Stretch",
+          "bn": "বাঁকানো পিঠ, আলসে আড়মোড়া"
+        },
+        "p": [
+          {
+            "en": "Where does the word come from? At-Tabari answers in his own voice: what is meant by yatamatta is that he twists his mata in a swagger, and al-mata is the back. On this account the verb pictures the spine itself, swung from side to side as a proud man walks. Al-Qurtubi gives the same derivation, introduced with qila, it has been said: yatamatta from al-mata, the back, meaning he twists his back. It matches the glosses of the previous section closely, since a strut is largely a matter of how the back is carried.",
+            "bn": "শব্দটি এসেছে কোথা থেকে? তাবারী নিজের ভাষায় উত্তর দেন: ইয়াতামাত্তা দিয়ে বোঝানো হয়েছে, সে দম্ভে তার মাতা বাঁকায়। আল-মাতা মানে পিঠ। এ ব্যাখ্যায় ক্রিয়াটি মেরুদণ্ডেরই ছবি আঁকে, অহংকারী মানুষ হাঁটার সময় যা এদিক-ওদিক দোলায়। কুরতুবীও একই উৎসের কথা বলেন, তবে 'বলা হয়েছে' দিয়ে শুরু করে: ইয়াতামাত্তা এসেছে আল-মাতা থেকে, অর্থাৎ পিঠ, মানে সে পিঠ বাঁকায়। আগের অংশের ব্যাখ্যাগুলোর সঙ্গে এটা বেশ মিলে যায়। দম্ভের হাঁটা তো অনেকটাই পিঠ কীভাবে বয়ে নেওয়া হয়, তারই ব্যাপার।"
+          },
+          {
+            "en": "Al-Qurtubi then gives a second derivation, again with qila. The root form was yatamattat, which is tamaddud, stretching out, the stretch that comes from laziness and heaviness. So the man is heavy and slow towards the one calling him to the truth. One ta was changed to ya, al-Qurtubi explains, because Arabic dislikes the doubling. Al-Baghawi records the same view with qila: its root is yatamattat, meaning he stretches, and al-matt is al-madd, stretching.",
+            "bn": "এরপর কুরতুবী আরেকটি উৎসের কথা বলেন, এবারও 'বলা হয়েছে' দিয়ে। শব্দটির মূল রূপ ছিল ইয়াতামাত্তাত, যার অর্থ তামাদ্দুদ, শরীর টানটান করা। আলস্য আর ভারী লাগা থেকে মানুষ যেভাবে আড়মোড়া ভাঙে, সেই টান। মানে, সত্যের দিকে যে ডাকছে, তার ডাকে সাড়া দিতে লোকটির গা ভারী, পা চলে না। কুরতুবী বলেন, আরবি ভাষা একই বর্ণ পরপর দুবার আসা অপছন্দ করে, তাই একটা 'তা' বদলে 'ইয়া' হয়েছে। বাগাভীও 'বলা হয়েছে' দিয়ে মতটি আনেন: এর মূল ইয়াতামাত্তাত, মানে সে টানটান হয়। আল-মাত্ত মানেই আল-মাদ্দ, টেনে লম্বা করা।"
+          },
+          {
+            "en": "Al-Qurtubi does not choose between them; he lets the two pictures meet. Tamatti, he says, indicates little concern, and it is a stretching out, as though the man stretches his back and twists it in a swagger. He adds that al-matitah is thick water at the bottom of a basin, because it spreads out. At-Tabari states the back as the meaning; al-Qurtubi and al-Baghawi keep the stretch beside it with qila. The article leaves both standing: a back swung in pride, and a body too idle to answer.",
+            "bn": "কুরতুবী দুটোর একটিকে বেছে নেন না, বরং দুই ছবিকে মিলিয়ে দেন। তিনি বলেন, তামাত্তি বোঝায় পরোয়া না করা। এটা এক ধরনের টানটান হওয়া, যেন লোকটি দম্ভে পিঠ টানটান করে আবার বাঁকায়। সঙ্গে যোগ করেন, আল-মাতীতা হলো হাউজের তলায় জমে থাকা ঘন পানি, কারণ তা ছড়িয়ে পড়ে। তাবারী পিঠের অর্থটাকেই উদ্দেশ্য বলে জানান। কুরতুবী আর বাগাভী 'বলা হয়েছে' দিয়ে পাশে আড়মোড়ার অর্থটাও রাখেন। এ লেখাও দুটোকেই রেখে দিচ্ছে। অহংকারে দোলানো পিঠ, আর সাড়া দিতে অলস এক শরীর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Report Left Unquoted",
+          "bn": "দম্ভের চলন নিয়ে অনুদ্ধৃত বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "Both at-Tabari and al-Qurtubi, while explaining the word, mention a report raised to the Prophet ﷺ about a proud way of walking that uses a related form, al-mutayta'. At-Tabari introduces it as al-khabar, the report, from the Messenger of Allah, and al-Qurtubi as fi al-khabar, in the report; neither gives a chain or a collection. At-Tirmidhi records a narration with this word from Ibn 'Umar (Jami' at-Tirmidhi 2261) and grades it gharib. Its content is not quoted here, and nothing in this article rests on it.",
+            "bn": "শব্দটির ব্যাখ্যা দিতে গিয়ে তাবারী ও কুরতুবী দুজনেই নবী ﷺ-এর দিকে সম্পৃক্ত একটি বর্ণনার উল্লেখ করেন। বিষয় অহংকারী চলন, আর তাতে শব্দটির একটি সমগোত্রীয় রূপ আছে, আল-মুতাইতা। তাবারী একে আনেন আল-খাবার, অর্থাৎ রাসূলুল্লাহর বর্ণনা বলে, আর কুরতুবী আনেন 'বর্ণনায় আছে' বলে। দুজনের কেউই সনদ বা কোনো সংকলনের নাম দেননি। তিরমিযী ইবন উমর (রাঃ) থেকে এই শব্দসহ একটি বর্ণনা এনেছেন (জামি আত-তিরমিযী ২২৬১), এবং একে গরীব বলেছেন। এর বক্তব্য এখানে উদ্ধৃত করা হচ্ছে না, আর এ লেখার কোনো কথা এর উপর দাঁড়িয়ে নেই।"
+          },
+          {
+            "en": "What the two commentators add is lexical, and it is theirs. At-Tabari explains al-mutayta' as a man throwing out his arms and swaying from side to side; al-Qurtubi as strutting and stretching the arms while walking. Both explanations fit the pictures of the previous section. Beyond this, none of the fetched commentaries attaches a sound hadith to 75:33. As for an occasion of revelation, at-Tabari introduces one with qila, it has been said: that the verse came down about Abu Jahl. He supports it with sayings of Successors, discussed next, not with an established report.",
+            "bn": "দুই তাফসীরকার যা যোগ করেন, তা শব্দের ব্যাখ্যা, আর সেটা তাঁদের নিজেদের কথা। তাবারীর ব্যাখ্যায় আল-মুতাইতা মানে হাত ছুড়ে এদিক-ওদিক দুলে হাঁটা। কুরতুবীর ব্যাখ্যায়, দম্ভভরে হাত মেলে দিয়ে হাঁটা। দুটো ব্যাখ্যাই আগের অংশের ছবির সঙ্গে মেলে। এর বাইরে এখানে পড়া কোনো তাফসীর ৭৫:৩৩ আয়াতের সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি। আর শানে নুযূলের প্রশ্নে তাবারী 'বলা হয়েছে' দিয়ে একটি কথা আনেন: আয়াতটি আবু জাহলের ব্যাপারে নাজিল হয়েছে। এর সমর্থনে তিনি আনেন তাবিঈদের কথা, যা পরের অংশে আসছে, কোনো প্রতিষ্ঠিত বর্ণনা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Walk Mecca Recognised",
+          "bn": "যে চলন মক্কার চেনা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari gathers several Successors who put a name to the walker. From Qatadah, through Ma'mar: he struts, and he is Abu Jahl ibn Hisham; it was his gait. From Mujahid, through Ibn Abi Najih: yatamatta, Abu Jahl. From Ibn Zayd, on 75:31 to 75:33 together: this is about Abu Jahl, strutting. Al-Qurtubi repeats Mujahid's identification. These are reported views of the generation after the Companions, carried with chains in at-Tabari, and at-Tabari himself frames the occasion with it has been said.",
+            "bn": "তাবারী কয়েকজন তাবিঈর কথা একত্র করেন, যাঁরা হাঁটা লোকটির নাম বলেছেন। মা'মারের সূত্রে কাতাদা: সে দম্ভে হাঁটে, আর সে আবু জাহল ইবন হিশাম, এটা ছিল তার চলন। ইবন আবী নাজীহের সূত্রে মুজাহিদ: ইয়াতামাত্তা মানে আবু জাহল। ইবন যায়দ ৭৫:৩১ থেকে ৭৫:৩৩ একসঙ্গে ধরে বলেন: এটা আবু জাহলের ব্যাপারে, দম্ভের চালে হাঁটা। কুরতুবীও মুজাহিদের এই শনাক্তকরণ উল্লেখ করেন। এগুলো সাহাবিদের পরের প্রজন্মের বর্ণিত মত, তাবারীতে সনদসহ এসেছে। আর তাবারী নিজেই শানে নুযূলের কথাটা এনেছেন 'বলা হয়েছে' দিয়ে।"
+          },
+          {
+            "en": "A further report in at-Tabari treats the gait as something people knew by sight. Mujahid saw a man of Quraysh walking and said: this is how he used to walk, as this one walks; he used to strut. The other commentators keep the subject unnamed: Ibn Kathir and the Muyassar call him the disbeliever, and as-Sa'di names no one. Whether the verses mean Abu Jahl or every insan is weighed on 75:31, with Ibn Kathir's report on 75:34 and 75:35, and is not retold here.",
+            "bn": "তাবারীতে আরেকটি বর্ণনা আছে, যাতে বোঝা যায় এ চলন লোকে দেখেই চিনত। মুজাহিদ কুরাইশের একজন লোককে হাঁটতে দেখে বললেন: সে ঠিক এর মতোই হাঁটত, দম্ভের চালে। অন্য তাফসীরকারেরা লোকটির নাম নেন না। ইবন কাসীর ও মুয়াসসার তাকে বলেন কাফির, আর সা'দী কারও নাম বলেন না। আয়াতগুলো আবু জাহলকে বোঝায় নাকি যে-কোনো মানুষকে, সে আলোচনা হয়েছে ৭৫:৩১ আয়াতে, ৭৫:৩৪ ও ৭৫:৩৫ নিয়ে ইবন কাসীরের বর্ণনাসহ। এখানে তা আর দোহরানো হচ্ছে না।"
+          },
+          {
+            "en": "This should be said plainly. The verse describes what the text describes: a man who denied, turned away and walked home proud of it. The Successors' remarks name a man of history and recall how he walked. None of this licenses any judgement on a living person, a family or a tribe, or on anyone because of the way they walk. Only Allah knows how anyone's life ends, and the verse's question is put to the reader's own walk.",
+            "bn": "কথাটা পরিষ্কার করে বলা দরকার। আয়াত কেবল ততটুকুই বর্ণনা করে, যতটুকু তাতে আছে: এক লোক অস্বীকার করল, মুখ ফিরিয়ে নিল, তারপর তা নিয়েই গর্ব করতে করতে ঘরে ফিরল। তাবিঈদের কথায় এসেছে ইতিহাসের একজন মানুষের নাম, আর সে কীভাবে হাঁটত তার স্মৃতি। এর কোনোটিই কোনো জীবিত মানুষ, কোনো পরিবার, কোনো গোত্র, কিংবা কারও হাঁটার ধরন দেখে তার সম্পর্কে রায় দেওয়ার অনুমতি দেয় না। কার শেষ কেমন হবে, তা আল্লাহই জানেন। আয়াতের প্রশ্নটা রাখা আছে পাঠকের নিজের চলনের সামনে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Elated, and Nothing on His Mind",
+          "bn": "উল্লাস আছে, ভাবনা নেই"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir reads the walk as a whole condition and lists it in a run of words: jadhilan ashiran batiran kaslanan, elated, insolent, swollen with ease, lazy, with no concern and no deed. The English abridgement of his tafsir renders the run differently but ends the same way, having no concern and doing no deeds. As-Sa'di is shorter still: laysa 'ala balihi shay', there is nothing on his mind. Both carry the word inward. The swing of the back becomes a heart with no worry in it.",
+            "bn": "ইবন কাসীর হাঁটাটাকে পড়েন পুরো একটা অবস্থা হিসেবে, আর তা গুনে দেন পরপর কয়েকটি শব্দে: জাযিলান আশিরান বাতিরান কাসলানান। উল্লসিত, উদ্ধত, সুখে মত্ত, অলস। কোনো ভাবনা নেই, কোনো আমলও নেই। তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ শব্দগুলোর অনুবাদ করেছে অন্যভাবে, কিন্তু শেষটা একই: কোনো চিন্তা নেই, কোনো আমল নেই। সা'দী আরও সংক্ষেপে বলেন: লাইসা আলা বালিহী শাইউন, তার মনে কিছুই নেই। দুজনেই শব্দটিকে ভেতরের দিকে নিয়ে যান। পিঠের দুলুনি হয়ে ওঠে এমন এক অন্তর, যাতে কোনো দুশ্চিন্তা নেই।"
+          },
+          {
+            "en": "Ibn Kathir then sets the verse beside two others. In 83:31 the deniers, when they returned to their own people, returned jesting. In 84:13 to 84:15 a man was joyful among his people and thought he would never come back; yes, his Lord was ever watching him. The three scenes share a setting: home, family, ease, and no thought of return. Ibn Kathir cites them as parallels without further comment, and they are given here the same way.",
+            "bn": "এরপর ইবন কাসীর আয়াতটিকে আরও দুটি আয়াতের পাশে রাখেন। ৮৩:৩১ আয়াতে অস্বীকারকারীরা যখন আপনজনের কাছে ফিরত, ফিরত হাসিঠাট্টা করতে করতে। ৮৪:১৩ থেকে ৮৪:১৫ আয়াতে এক লোক তার পরিবারের মাঝে আনন্দে ছিল, ভেবেছিল সে কখনো ফিরে যাবে না। অবশ্যই ফিরবে, তার রব তাকে সবসময় দেখছিলেন। তিনটি দৃশ্যের পটভূমি একই: ঘর, পরিবার, আরাম, আর ফেরার কোনো ভাবনা নেই। ইবন কাসীর বাড়তি মন্তব্য ছাড়াই আয়াতগুলো সমান্তরাল হিসেবে উল্লেখ করেন, এখানেও সেভাবেই রাখা হলো।"
+          },
+          {
+            "en": "What follows the walk is a double woe, awla laka fa-awla, in 75:34 and 75:35, which at-Tabari, in the same passage, calls a threat from Allah upon a threat; the reports around it are on 75:31. Then 75:36 asks whether man thinks he will be left sudan, neglected. The man who went home with nothing on his mind meets that question next. The reckoning he never thought about is the one the surah has been describing since its first verse, and it was never neglected.",
+            "bn": "হাঁটার পরেই আসে দ্বিগুণ দুর্ভোগ, আওলা লাকা ফাআওলা, ৭৫:৩৪ ও ৭৫:৩৫ আয়াতে। তাবারী একই আলোচনায় একে বলেন আল্লাহর পক্ষ থেকে হুমকির উপর হুমকি। এর আশপাশের বর্ণনাগুলো আছে ৭৫:৩১ আয়াতের আলোচনায়। তারপর ৭৫:৩৬ আয়াত প্রশ্ন করে, মানুষ কি ভাবে তাকে সুদা, অর্থহীন অবস্থায় ছেড়ে দেওয়া হবে? মনে কোনো ভাবনা ছাড়াই যে লোক ঘরে ফিরেছিল, এরপর তার সামনে আসে এই প্রশ্ন। যে হিসাবের কথা সে কখনো ভাবেনি, সূরাটি তো প্রথম আয়াত থেকে সেই হিসাবেরই বর্ণনা দিয়ে আসছে। সে হিসাব কখনো অবহেলায় পড়ে থাকেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Road Home After a Reminder",
+          "bn": "উপদেশ শোনার পর ঘরের পথ"
+        },
+        "p": [
+          {
+            "en": "The verse is easy to read as someone else's story, and the commentators give it a name that makes that easier. But its picture is common. A reminder is heard, a verse, a funeral, a warning, and then the listener stands up and goes home. What the verse watches is the walk that follows. The man in it did not argue on the way; he simply carried nothing home. His pride and his carelessness, in the two derivations above, end in the same place: a door that closes on an unchanged house.",
+            "bn": "আয়াতটিকে অন্য কারও কাহিনি ভেবে পড়া সহজ, আর তাফসীরকারেরা যে নাম দিয়েছেন, তাতে কাজটা আরও সহজ হয়ে যায়। কিন্তু ছবিটা খুব চেনা। একটা উপদেশ কানে আসে, হোক তা কোনো আয়াত, কোনো জানাজা বা কোনো সতর্কবাণী। তারপর শ্রোতা উঠে ঘরে চলে যান। আয়াতের নজর ঠিক সেই পরের হাঁটাটার উপর। লোকটি পথে কোনো তর্ক করেনি, শুধু ঘরে কিছুই নিয়ে যায়নি। উপরের দুই ব্যাখ্যায় তার অহংকার আর তার উদাসীনতা, দুটোই গিয়ে থামে একই জায়গায়। দরজা বন্ধ হয়, আর ঘরটা থেকে যায় আগের মতোই।"
+          },
+          {
+            "en": "So the questions turn back on the reader. After the last reminder, did anything change in how I came home: a prayer kept, a debt settled, a word taken back? Is there a command I answer with a stretch and a delay, not because I think it wrong but because it feels heavy? The verses just before stilled a man's legs at his deathbed. While mine still walk, the verse asks only that the walk home after hearing the truth look different from the walk before it.",
+            "bn": "তাই প্রশ্নগুলো ফিরে আসে পাঠকের দিকেই। শেষ উপদেশটা শোনার পর আমার ঘরে ফেরায় কি কিছু বদলেছিল? কোনো নামাজ ঠিক সময়ে পড়া, কোনো দেনা শোধ করা, কোনো কথা ফিরিয়ে নেওয়া? এমন কোনো হুকুম কি আছে, যা ভুল মনে হয় বলে নয়, ভারী লাগে বলে আড়মোড়া ভেঙে পিছিয়ে দিই? ঠিক আগের আয়াতগুলো মৃত্যুশয্যায় এক মানুষের পা থামিয়ে দিয়েছে। আমার পা যতদিন চলছে, আয়াতটি শুধু এটুকুই চায়: সত্য শোনার পর ঘরে ফেরার হাঁটা যেন আগের হাঁটার মতো না থাকে।"
+          }
+        ]
+      }
+    ]
+  },
   "75:36": {
     "sections": [
       {

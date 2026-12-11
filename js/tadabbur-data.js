@@ -57143,6 +57143,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let your fear of the Last Day become deeds done for Allah alone; He shields from that Day's evil those who feared it, and meets them with radiance and joy.",
     "lessonBn": "শেষ দিনের ভয়কে শুধু আল্লাহর জন্য করা আমলে বদলে দিন। যারা সেই দিনকে ভয় করেছে, তিনি তাদের সেই দিনের অনিষ্ট থেকে বাঁচান আর উজ্জ্বলতা ও আনন্দ দিয়ে বরণ করেন।"
+  },
+  "75:33": {
+    "reflectionEn": "The verses have just shown a deathbed: the soul at the collarbone, no one able to cure, legs wound together, the drive to the Lord. Then they step back into the man's life. He did not affirm, did not pray, denied and turned away, and then went off to his family, swaggering. Five Arabic words, and the last of them is a way of walking: a back swung in pride, or the lazy stretch of someone who feels no weight at all. He has just heard the call, and he goes home as if nothing was said. I have walked out of reminders too. What did my walk look like afterwards? Did anything I heard come home with me?",
+    "reflectionBn": "আয়াতগুলো এইমাত্র একটা মৃত্যুশয্যা দেখিয়েছে। প্রাণ কণ্ঠার কাছে, সারিয়ে তোলার কেউ নেই, পায়ে পা জড়িয়ে গেছে, যাত্রা এখন রবের দিকে। তারপর আয়াত পিছিয়ে যায় লোকটির জীবনে। সে সত্য মানেনি, নামাজ পড়েনি, অস্বীকার করেছে, মুখ ফিরিয়েছে। তারপর দম্ভের চালে হেঁটে চলে গেছে পরিবারের কাছে। আরবিতে মাত্র পাঁচটি শব্দ, আর শেষ শব্দটি হাঁটার একটা ভঙ্গি। অহংকারে দোলানো পিঠ, কিংবা এমন মানুষের আলসে আড়মোড়া, যার মনে কোনো ভার নেই। ডাক সে এইমাত্র শুনেছে, অথচ ঘরে ফিরছে যেন কিছুই বলা হয়নি। উপদেশ শুনে আমিও তো কতবার উঠে চলে এসেছি। তখন আমার হাঁটাটা কেমন ছিল? যা শুনেছিলাম, তার কিছু কি আমার সঙ্গে ঘর পর্যন্ত এসেছিল?",
+    "pointsEn": [
+      "After the last reminder I heard, what did I carry home, and what did I leave at the door?",
+      "Where do I walk with a satisfaction that has stopped asking whether I am on the right road at all?",
+      "Is there a command I keep answering with a stretch and a delay, because it feels heavy rather than because I think it wrong?",
+      "What do the people at home learn about the Hereafter from the way I walk in after hearing about it?",
+      "The verses before this one still a man's legs; where did mine carry me today, and would I want to be met with that?"
+    ],
+    "pointsBn": [
+      "শেষ যে উপদেশটা শুনেছি, তার কী আমি ঘরে নিয়ে এসেছি, আর কী দরজার বাইরেই ফেলে এসেছি?",
+      "কোন পথে আমি এমন আত্মতৃপ্তি নিয়ে হাঁটি যে পথটা আদৌ ঠিক কি না, সে প্রশ্ন করাই ছেড়ে দিয়েছি?",
+      "এমন কোনো হুকুম কি আছে, যা ভুল মনে হয় বলে নয়, ভারী লাগে বলে আমি বারবার আড়মোড়া ভেঙে পিছিয়ে দিই?",
+      "আখিরাতের কথা শুনে ঘরে ঢোকার সময় আমার চলন দেখে পরিবারের লোকেরা আখিরাত সম্পর্কে কী শেখে?",
+      "আগের আয়াতগুলো এক মানুষের পা থামিয়ে দিয়েছে। আজ আমার পা আমাকে কোথায় নিয়ে গেছে, আর সেটা নিয়েই কি রবের সামনে দাঁড়াতে চাইব?"
+    ],
+    "lessonEn": "Let a reminder change how you walk home: carry it into your house with humility, instead of strutting back to ordinary life as though nothing had been said.",
+    "lessonBn": "উপদেশ যেন ঘরে ফেরার চলনটাই বদলে দেয়। যেন কিছুই বলা হয়নি, এমন দম্ভের চালে রোজকার জীবনে না ফিরে বিনয়ের সঙ্গে কথাটা ঘরে নিয়ে আসুন।"
   }
 };
 
