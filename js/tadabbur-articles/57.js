@@ -887,6 +887,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "57:15": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Reply Across the Wall",
+          "bn": "দেয়ালের ওপার থেকে জবাব"
+        },
+        "p": [
+          {
+            "en": "Fa-l-yawma la yu'khadhu minkum fidyatun wa la mina alladhina kafaru: so today no ransom will be taken from you, nor from those who disbelieved. The verse is the last part of a conversation. In 57:13 and 57:14 a wall is set between the hypocrites and the believers, the hypocrites call across it, were we not with you, and hear the answer: yes, but you tempted yourselves, waited, doubted and were deceived. This verse completes that answer, and it is the hardest part of it to hear.",
+            "bn": "ফাল-ইয়াওমা লা ইউ'খাযু মিনকুম ফিদইয়াতুন ওয়া লা মিনাল্লাযীনা কাফারু: আজ তোমাদের কাছ থেকে কোনো মুক্তিপণ নেওয়া হবে না, যারা কুফরি করেছে তাদের কাছ থেকেও না। আয়াতটি একটি কথোপকথনের শেষ অংশ। ৫৭:১৩ ও ৫৭:১৪ আয়াতে মুনাফিক আর মু'মিনদের মাঝে একটি দেয়াল দাঁড় করানো হয়। মুনাফিকরা ওপার থেকে ডেকে বলে, আমরা কি তোমাদের সঙ্গে ছিলাম না? জবাব আসে: ছিলে, কিন্তু তোমরা নিজেদের ফিতনায় ফেলেছ, অপেক্ষা করেছ, সন্দেহ করেছ, প্রতারিত হয়েছ। এ আয়াতে সেই জবাব শেষ হয়, আর শুনতে সবচেয়ে কঠিন অংশটা এখানেই।"
+          },
+          {
+            "en": "At-Tabari names the speaker and the moment. Allah, he says, is relating what the believers say to the people of hypocrisy after He has separated the two groups at the Resurrection. In his gloss he places a vocative straight after the opening word: today, O hypocrites, no ransom will be taken from you. The word today carries the weight. The hypocrites had pleaded the days in which they had walked with the believers; the reply answers with this day, on which that company no longer counts for anything.",
+            "bn": "কে বলছে আর কখন বলছে, তাবারী তা স্পষ্ট করে দেন। তাঁর ব্যাখ্যায় আল্লাহ এখানে সেই কথা জানাচ্ছেন যা মু'মিনরা মুনাফিকদের বলবে, কিয়ামতের দিন দুই দলকে আলাদা করে দেওয়ার পর। প্রথম শব্দের ঠিক পরেই তিনি একটি সম্বোধন বসিয়ে দেন: আজ, হে মুনাফিকরা, তোমাদের কাছ থেকে কোনো মুক্তিপণ নেওয়া হবে না। ভার পড়েছে 'আজ' শব্দটির উপর। মুনাফিকরা দোহাই দিয়েছিল সেই দিনগুলোর, যখন তারা মু'মিনদের পাশে পাশে চলেছে। জবাব আসে এই দিনটি দিয়ে, যেদিন সেই সঙ্গের আর কোনো দাম নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hypocrites First, Then Disbelievers",
+          "bn": "আগে মুনাফিক, তারপর কাফির"
+        },
+        "p": [
+          {
+            "en": "The verse names two groups, and the commentators agree on who they are. At-Tabari relays from Qatada that minkum, from you, means the hypocrites, and then: nor from those who disbelieved. He relays from Ibn Zayd a gloss of the two phrases: from you, that is, from the hypocrites; and nor from those who disbelieved, with you. Al-Qurtubi inserts the address O hypocrites after from you. Al-Muyassar addresses the hypocrites by name and explains the second group as those who disbelieved in Allah and His Messenger.",
+            "bn": "আয়াতে দুটি দলের নাম আছে, আর তারা কারা তা নিয়ে তাফসীরকারেরা একমত। তাবারী কাতাদা থেকে আনেন: মিনকুম, অর্থাৎ তোমাদের কাছ থেকে, মানে মুনাফিকদের কাছ থেকে; আর যারা কুফরি করেছে তাদের কাছ থেকেও না। ইবন যায়দ থেকে তিনি দুই অংশের ব্যাখ্যা আনেন এভাবে: তোমাদের কাছ থেকে, মানে মুনাফিকদের কাছ থেকে; আর কাফিরদের কাছ থেকেও না, যারা তোমাদের সঙ্গে আছে। কুরতুবী 'তোমাদের কাছ থেকে' কথাটির পরে জুড়ে দেন 'হে মুনাফিকরা'। মুয়াসসার মুনাফিকদের নাম ধরেই সম্বোধন করে, আর দ্বিতীয় দলটিকে বলে আল্লাহ ও তাঁর রাসূলকে অস্বীকারকারী।"
+          },
+          {
+            "en": "Al-Baghawi is the most specific about the second group: those who disbelieved, he says, means the mushrikun, the people who joined partners to Allah. At-Tabari puts the link between the two groups in a single word. After explaining that no ransom will be taken from the hypocrites, he adds that the ransom will not be taken from those who disbelieved either. The two groups lived differently. One sat inside the community and the other stood openly against it, yet the verse closes the same door on both.",
+            "bn": "দ্বিতীয় দলটির ব্যাপারে বাগাভী সবচেয়ে নির্দিষ্ট। তাঁর মতে কাফির বলতে এখানে মুশরিকদের বোঝানো হয়েছে, যারা আল্লাহর সঙ্গে শরিক করত। দুই দলের সম্পর্কটা তাবারী একটি শব্দেই ধরিয়ে দেন। মুনাফিকদের কাছ থেকে মুক্তিপণ নেওয়া হবে না, এ কথা বলার পর তিনি যোগ করেন: কাফিরদের কাছ থেকেও মুক্তিপণ নেওয়া হবে না। দুই দলের জীবন ছিল দুই রকম। একদল থেকেছে উম্মাহর ভেতরে, আরেক দল দাঁড়িয়েছে প্রকাশ্যে তার বিরুদ্ধে। তবু আয়াতটি দুই দলের সামনেই একই দরজা বন্ধ করে দেয়।"
+          },
+          {
+            "en": "Al-Qurtubi gives the purpose of the sentence in two Arabic words: ay'asahum min an-najat, He made them despair of rescue. The hypocrites had asked to be waited for and had called across the wall in hope. This verse ends the hope. Ma'arif al-Qur'an, writing on the passage that leads into it, observes that the disbelievers are not mentioned anywhere in the matter of the light, because in their case there is no question of such a light. Here, at the point of judgement, they are named again beside the hypocrites.",
+            "bn": "বাক্যটির উদ্দেশ্য কুরতুবী বলেন দুটি আরবি শব্দে: আয়আসাহুম মিনান নাজাত, অর্থাৎ তাদের মুক্তির আশা শেষ করে দিলেন। মুনাফিকরা অনুরোধ করেছিল তাদের জন্য অপেক্ষা করতে, আশা নিয়ে দেয়ালের ওপার থেকে ডেকেছিল। এ আয়াত সেই আশার ইতি টানে। আগের আয়াতগুলোর আলোচনায় মাআরিফুল কুরআন লক্ষ করে, নূরের প্রসঙ্গে কাফিরদের কথা কোথাও আসেনি, কারণ তাদের বেলায় এমন নূর পাওয়ার প্রশ্নই ওঠে না। আর এখানে, ফয়সালার মুহূর্তে, মুনাফিকদের পাশে তাদের নাম আবার উচ্চারিত হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing Taken in Their Place",
+          "bn": "বদলে কিছুই নেওয়া হবে না"
+        },
+        "p": [
+          {
+            "en": "What is a fidya? At-Tabari defines it with two words, 'iwad and badal, a compensation and a substitute, and then spells out the transaction: it will not be taken from you in place of your punishment and torment, so that it frees you from Allah's punishment. Al-Baghawi uses the same pair in the other order, badal and 'iwad, and adds the purpose: by which you would ransom yourselves from the punishment. Al-Muyassar keeps the plain line: no compensation will be accepted from any one of you to ransom himself from Allah's punishment.",
+            "bn": "ফিদইয়া জিনিসটা কী? তাবারী দুটি শব্দে এর সংজ্ঞা দেন: ইওয়াদ আর বাদাল, অর্থাৎ ক্ষতিপূরণ আর বদলি। তারপর লেনদেনটা খুলে বলেন: তোমাদের শাস্তি আর আযাবের বদলে তোমাদের কাছ থেকে এমন কিছু নেওয়া হবে না, যা তোমাদের আল্লাহর আযাব থেকে ছাড়িয়ে আনবে। বাগাভী একই দুটি শব্দ উল্টো ক্রমে আনেন, বাদাল আর ইওয়াদ, আর উদ্দেশ্যটাও জুড়ে দেন: যা দিয়ে তোমরা নিজেদের আযাব থেকে ছাড়িয়ে নিতে। মুয়াসসার সোজা কথায় বলে: আল্লাহর আযাব থেকে নিজেকে ছাড়াতে তোমাদের কারও কাছ থেকে কোনো বিনিময় কবুল করা হবে না।"
+          },
+          {
+            "en": "Al-Qurtubi widens the list by one item: no substitute will be accepted from you, no compensation, and no other soul. A person might offer wealth, or might offer someone else to stand in his place, and the gloss closes both. The verb in the verse is yu'khadhu, will be taken. Every ransom needs someone willing to take it. In this world a creditor can accept a payment and let a debtor go; on that day the verse says plainly that nothing will be taken from these two groups at all.",
+            "bn": "কুরতুবী তালিকায় আরও একটি জিনিস যোগ করেন: তোমাদের কাছ থেকে কোনো বদলি কবুল হবে না, কোনো ক্ষতিপূরণ না, অন্য কোনো প্রাণও না। মানুষ সম্পদ দিতে চাইতে পারে, আবার নিজের জায়গায় অন্য কাউকে দাঁড় করিয়ে দিতেও চাইতে পারে। কুরতুবীর ব্যাখ্যা দুটো পথই বন্ধ করে দেয়। আয়াতের ক্রিয়াটি ইউ'খাযু, নেওয়া হবে। মুক্তিপণ তখনই কাজে আসে, যখন কেউ তা নিতে রাজি থাকে। দুনিয়ায় পাওনাদার টাকা নিয়ে দেনাদারকে ছেড়ে দিতে পারে। সেদিনের কথা আয়াত সাফ জানিয়ে দেয়: এই দুই দলের কাছ থেকে কিছুই নেওয়া হবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Earth of Gold, and Again",
+          "bn": "পৃথিবী ভরা সোনা, তারও দ্বিগুণ"
+        },
+        "p": [
+          {
+            "en": "Two commentators put a price on the refusal. Ibn Kathir explains the clause this way: if one of you came today with the earth's fill of gold, and as much again with it, to ransom himself from Allah's punishment, it would not be accepted from him. As-Sa'di says almost the same: had you offered as ransom the like of the earth in gold, and as much again, it would not have been accepted from you. The Qur'an uses this picture elsewhere, of the earth's fill of gold in 3:91 and of all that is on earth and as much again in 39:47.",
+            "bn": "দুজন তাফসীরকার প্রত্যাখ্যানটার একটা দাম বসিয়ে দেখান। ইবন কাসীর এ অংশের ব্যাখ্যা করেন এভাবে: আজ তোমাদের কেউ যদি পৃথিবী ভরা সোনা নিয়ে আসে, সঙ্গে আনে তারও সমপরিমাণ, আল্লাহর আযাব থেকে নিজেকে ছাড়াতে, তবু তার কাছ থেকে তা কবুল করা হবে না। সা'দীও প্রায় একই কথা বলেন: পৃথিবীর সমান সোনা আর তার সঙ্গে আরও ততটা দিয়েও যদি তোমরা মুক্তিপণ দিতে চাইতে, তোমাদের কাছ থেকে তা নেওয়া হতো না। কুরআনের অন্য জায়গাতেও এই ছবি আছে: ৩:৯১ আয়াতে পৃথিবী ভরা সোনা, আর ৩৯:৪৭ আয়াতে পৃথিবীর সব কিছু, সঙ্গে তার সমপরিমাণ আরও।"
+          },
+          {
+            "en": "No one owns the earth, let alone twice over. The commentators raise the price past anything a person could ever hold, and the answer stays the same. That says something about the present as well. The surah has just asked, in 57:11, who will lend Allah a goodly loan, and it returns to spending in 57:18. What is given now, in small amounts, is accepted and multiplied. What would be offered then, in impossible amounts, is refused. The difference between the two is not the size of the gift but the day on which it is given.",
+            "bn": "পৃথিবীর মালিক কেউ নয়, তার দ্বিগুণের তো প্রশ্নই ওঠে না। তাফসীরকারেরা দামটা এমন উচ্চতায় তোলেন, যা কোনো মানুষের হাতে কখনো আসতে পারে না, তবু উত্তর বদলায় না। এ কথা বর্তমান সম্পর্কেও কিছু বলে। এই সূরাই একটু আগে ৫৭:১১ আয়াতে জিজ্ঞেস করেছে, কে আছে যে আল্লাহকে উত্তম ঋণ দেবে, আর ৫৭:১৮ আয়াতে সূরা আবার দানের কথায় ফিরবে। আজ অল্প অল্প করে যা দেওয়া হয়, তা কবুল হয়, বহুগুণ বাড়ে। সেদিন অসম্ভব পরিমাণে যা দিতে চাওয়া হবে, তা ফিরিয়ে দেওয়া হবে। এই দুইয়ের তফাতটা দানের পরিমাণে নয়, কোন দিনে দেওয়া হচ্ছে তাতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ya' or Ta' on One Verb",
+          "bn": "এক ক্রিয়ায় ইয়া না তা"
+        },
+        "p": [
+          {
+            "en": "The verb was read in two ways, and each commentator gives his own list of readers. At-Tabari says the generality of the readers read yu'khadhu, with ya', and that Abu Ja'far al-Qari read it with ta', tu'khadhu. He judges the ya' reading the more correct of the two, while allowing that the other is also permissible. Al-Baghawi gives a longer list for the ta' reading: Abu Ja'far, Ibn 'Amir and Ya'qub read tu'khadhu, and the others read it with ya'.",
+            "bn": "ক্রিয়াটি দুইভাবে পড়া হয়েছে, আর প্রত্যেক তাফসীরকার নিজের মতো করে ক্বারীদের নাম দেন। তাবারী বলেন, অধিকাংশ ক্বারী পড়েছেন ইউ'খাযু, ইয়া দিয়ে, আর আবু জা'ফর আল-কারী পড়েছেন তা দিয়ে, তু'খাযু। তাঁর বিচারে ইয়া-র পাঠটিই বেশি সঠিক, তবে অন্য পাঠটিকেও তিনি জায়েয বলে মেনে নেন। তা-র পাঠের জন্য বাগাভী আরও বড় তালিকা দেন: আবু জা'ফর, ইবন আমির আর ইয়াকুব পড়েছেন তু'খাযু, বাকিরা পড়েছেন ইয়া দিয়ে।"
+          },
+          {
+            "en": "Al-Qurtubi names Ibn 'Amir and Ya'qub for the ta' reading and explains both sides. The common reading takes ya' because fidya is not a true feminine and because other words stand between the noun and its verb. Abu Hatim chose ta' because fidya is grammatically feminine; Abu 'Ubayd chose ya'. The three lists differ, so each is given here under its own author. The meaning does not change with the letter: on either reading, nothing is taken.",
+            "bn": "কুরতুবী তা-র পাঠে নাম নেন ইবন আমির আর ইয়াকুবের, আর দুই পক্ষের কারণই ব্যাখ্যা করেন। সাধারণ পাঠে ইয়া এসেছে, কারণ ফিদইয়া শব্দটির স্ত্রীলিঙ্গ আসল নয়, আর বিশেষ্য ও ক্রিয়ার মাঝে অন্য শব্দ এসে ব্যবধান তৈরি করেছে। আবু হাতিম তা বেছে নিয়েছেন, কারণ ব্যাকরণে ফিদইয়া স্ত্রীলিঙ্গ। আবু উবাইদের পছন্দ ইয়া। তিনটি তালিকা এক নয়, তাই এখানে প্রত্যেকটি তার নিজের লেখকের নামে রাখা হলো। অক্ষর বদলালেও অর্থ বদলায় না: যে পাঠেই পড়া হোক, কিছুই নেওয়া হবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where They Will Stay",
+          "bn": "যেখানে তাদের থাকতে হবে"
+        },
+        "p": [
+          {
+            "en": "Ma'wakumu an-nar: your refuge is the Fire. The commentators gloss ma'wa with words of staying. At-Tabari: your lodging and your dwelling, the place you will live in on the Day of Resurrection, is the Fire. Al-Qurtubi: your place of stay and your abode. As-Sa'di: your settling place. Ibn Kathir: it is your destination, and to it you turn back. The abridged English Ibn Kathir puts it as the Fire being their final destination, to which they will return for residence. None of these words suggests a passing stop.",
+            "bn": "মা'ওয়াকুমুন নার: তোমাদের আশ্রয়স্থল আগুন। মা'ওয়া শব্দের ব্যাখ্যায় তাফসীরকারেরা থাকার অর্থের শব্দই আনেন। তাবারী: তোমাদের বাসস্থান, তোমাদের ঘর, কিয়ামতের দিন যেখানে তোমরা থাকবে, তা আগুন। কুরতুবী: তোমাদের অবস্থানের জায়গা, তোমাদের ঠিকানা। সা'দী: তোমাদের স্থিতির জায়গা। ইবন কাসীর: এটাই তোমাদের গন্তব্য, এর দিকেই তোমাদের ফিরে যাওয়া। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে আছে: আগুনই তাদের শেষ গন্তব্য, থাকার জন্য সেখানেই তারা ফিরবে। এর কোনো শব্দই সাময়িক বিরতির ইঙ্গিত দেয় না।"
+          },
+          {
+            "en": "The verse ends with wa bi'sa al-masir, and wretched is the destination. At-Tabari: evil is the destination of whoever comes to the Fire. Al-Qurtubi: evil it is as a place of return and a destination. Al-Muyassar and as-Sa'di both make the Fire the subject of that word evil. Read together, the verse moves through three words of place and relation: ma'wa, the place of shelter; mawla, whoever takes charge of a person; and masir, the place a person ends up. The Fire fills all three.",
+            "bn": "আয়াতের শেষ কথা ওয়া বি'সাল মাসীর: কত নিকৃষ্ট সেই গন্তব্য। তাবারী: যে আগুনে গিয়ে পৌঁছায়, তার গন্তব্য কতই না মন্দ। কুরতুবী: ফিরে যাওয়ার জায়গা আর গন্তব্য হিসেবে তা কতই না খারাপ। মুয়াসসার আর সা'দী দুজনেই 'নিকৃষ্ট' কথাটির কর্তা বানান আগুনকে। পুরো আয়াত একসঙ্গে পড়লে দেখা যায়, এতে আছে জায়গা আর সম্পর্কের তিনটি শব্দ। মা'ওয়া, যেখানে মানুষ আশ্রয় নেয়। মাওলা, যে মানুষের দায়িত্ব নেয়। আর মাসীর, শেষ পর্যন্ত যেখানে গিয়ে ঠেকে। তিনটির জায়গাই নিয়েছে আগুন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Guardian Named Fire",
+          "bn": "আগুন যখন অভিভাবক"
+        },
+        "p": [
+          {
+            "en": "Hiya mawlakum: it is your mawla. Most of the commentators read the word as awla bikum, more fitting for you. At-Tabari: the Fire is more fitting for you. Al-Muyassar: more fitting for you than any other abode. Ibn Kathir adds a reason: more fitting for you than any other abode, because of your disbelief and your doubt. Al-Baghawi joins two senses, your companion and more fitting for you, and gives his own reason: because of the sins you sent ahead. The cause is named differently in each, as doubt by Ibn Kathir and as sins by al-Baghawi.",
+            "bn": "হিয়া মাওলাকুম: এটাই তোমাদের মাওলা। বেশির ভাগ তাফসীরকার শব্দটি পড়েন আওলা বিকুম অর্থে, অর্থাৎ তোমাদের জন্য বেশি উপযুক্ত। তাবারী: আগুনই তোমাদের জন্য বেশি উপযুক্ত। মুয়াসসার: অন্য যেকোনো ঠিকানার চেয়ে তোমাদের জন্য বেশি উপযুক্ত। ইবন কাসীর এর সঙ্গে কারণ জুড়ে দেন: অন্য যেকোনো ঠিকানার চেয়ে বেশি উপযুক্ত, তোমাদের কুফরি আর সন্দেহের কারণে। বাগাভী দুটি অর্থ একসঙ্গে আনেন, তোমাদের সঙ্গী আর তোমাদের জন্য বেশি উপযুক্ত, আর নিজের মতো কারণ দেন: তোমরা আগে যে গুনাহ পাঠিয়েছ, তার জন্য। কারণের নাম একেকজনের কাছে একেক রকম, ইবন কাসীরের কাছে সন্দেহ, বাগাভীর কাছে গুনাহ।"
+          },
+          {
+            "en": "Two other readings stand beside this reading. As-Sa'di takes mawla as that which takes you in charge and gathers you to itself, so the Fire is pictured as claiming its people. Al-Qurtubi first defines the word: a mawla is whoever takes charge of a person's interests, and the word was then used for whatever stays close to a thing. He then reports, introduced with it is said, that the Fire owns their affair: Allah places life and understanding in it, so that it bursts with rage at the disbelievers, and for that reason it is addressed and answers in 50:30.",
+            "bn": "এর পাশে আরও দুটি ব্যাখ্যা আছে। সা'দী মাওলা বলতে বোঝেন এমন কিছু, যে তোমাদের দায়িত্ব নিয়ে নেয় আর নিজের দিকে টেনে জড়িয়ে নেয়। এখানে আগুনের ছবি দাঁড়ায় এমন এক সত্তা হিসেবে, যে নিজের লোকদের দাবি করে। কুরতুবী আগে শব্দটির সংজ্ঞা দেন: মাওলা সে, যে মানুষের ভালোমন্দের দায়িত্ব নেয়। পরে শব্দটি ব্যবহার হয়েছে এমন কিছুর জন্যও, যা কোনো জিনিসের সঙ্গে লেগে থাকে। তারপর 'বলা হয়' কথাটি দিয়ে তিনি আরেকটি মত আনেন: আগুন তাদের বিষয়ের মালিক হবে। আল্লাহ তাতে জীবন আর বোধ দেবেন, ফলে কাফিরদের উপর রাগে তা ফেটে পড়বে। এ কারণেই ৫০:৩০ আয়াতে তাকে সম্বোধন করা হয়েছে, আর সে জবাবও দিয়েছে।"
+          },
+          {
+            "en": "These are three senses of one word: the more fitting place, the one that takes charge and gathers in, and the one that owns their affair. The commentators do not settle among them, and neither does this article. One thing they share is worth noticing. By al-Qurtubi's own definition, a mawla is the one who looks after a person's interests, a patron and protector. The verse gives that title to the Fire. Whatever guardians these people had relied on before that day, the only one left to claim them is the place of punishment.",
+            "bn": "তাহলে একই শব্দের তিনটি অর্থ দাঁড়াল: সবচেয়ে উপযুক্ত জায়গা; যে দায়িত্ব নেয় আর নিজের দিকে টেনে নেয়; আর যে তাদের বিষয়ের মালিক। তাফসীরকারেরা এগুলোর কোনো একটিকে চূড়ান্ত করেননি, এই লেখাও করবে না। তবে একটি জিনিস লক্ষ করার মতো। কুরতুবীর নিজের সংজ্ঞায় মাওলা সে, যে মানুষের ভালোমন্দ দেখে, তার অভিভাবক আর রক্ষাকারী। আয়াতটি সেই উপাধি দিয়েছে আগুনকে। সেদিনের আগে এরা যত অভিভাবকের উপর ভরসা করেছিল, শেষে তাদের দাবি করার মতো বাকি থাকল কেবল শাস্তির জায়গাটি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heard Now, Spoken Then",
+          "bn": "বলা হবে তখন, শোনা এখন"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries fetched for this verse attaches a hadith to it, and none is borrowed from elsewhere. As-Sa'di closes his comment with another passage of the Qur'an, 101:8 to 101:11: as for him whose scales are light, his abode is Hawiya, and what will make you know what that is? A fire, intensely hot. The ma'wa of this verse and the umm, the mother or abode, of that passage stand side by side in his note, and the Qur'an is allowed to explain itself without any added story.",
+            "bn": "এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস যুক্ত করেনি, আর অন্য জায়গা থেকেও কোনো হাদীস ধার করে আনা হয়নি। সা'দী তাঁর ব্যাখ্যা শেষ করেন কুরআনেরই আরেকটি অংশ দিয়ে, ১০১:৮ থেকে ১০১:১১: আর যার পাল্লা হালকা হবে, তার ঠিকানা হাবিয়া। তুমি কি জানো সেটা কী? জ্বলন্ত আগুন। তাঁর টীকায় এ আয়াতের মা'ওয়া আর ওই অংশের উম্ম, অর্থাৎ মা বা আশ্রয়, পাশাপাশি দাঁড়িয়ে যায়। বাইরের কোনো কাহিনি না জুড়ে কুরআনকে দিয়েই কুরআনের ব্যাখ্যা হয়।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes a scene on the Day of Resurrection: words spoken to hypocrites after they have been separated from the believers, and the fate of those who disbelieved. It names no living person and licenses nothing against anyone. It gives no one the right to call a fellow Muslim a munafiq, to read another person's heart, or to treat a neighbour, relative or community as one of the groups in this verse. Judgement on that day belongs to Allah, and the verse is addressed to each listener about himself.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি কিয়ামতের দিনের একটি দৃশ্যের বর্ণনা দেয়: মু'মিনদের থেকে আলাদা করে দেওয়ার পর মুনাফিকদের যা বলা হবে, আর কুফরিকারীদের পরিণতি কী হবে। এতে কোনো জীবিত মানুষের নাম নেই, কারও বিরুদ্ধে কোনো কিছুর অনুমতিও নেই। এ আয়াত দেখিয়ে কোনো মুসলিম ভাইকে মুনাফিক বলার, অন্যের মনের খবর পড়ে ফেলার, বা কোনো প্রতিবেশী, আত্মীয় কিংবা জনগোষ্ঠীকে এই দুই দলের কাতারে ফেলার অধিকার কারও নেই। সেদিনের ফয়সালা আল্লাহর হাতে। আর আয়াতটি প্রত্যেক শ্রোতাকে কথা বলে তার নিজের ব্যাপারে।"
+          },
+          {
+            "en": "The reply will be spoken on that day, but it is recited now, while every door it closes is still open. Faith is still accepted, giving is still multiplied, and turning back is still received. The next verse, 57:16, turns at once to the believers and asks whether the time has not come for their hearts to be humbled. The order is a mercy. First the reader hears what cannot be bought on that day; then the reader is asked what is being done with this day.",
+            "bn": "জবাবটা উচ্চারিত হবে সেদিন, কিন্তু তিলাওয়াত হচ্ছে এখন, যখন এর বন্ধ করা প্রতিটি দরজা এখনো খোলা। ঈমান এখনো কবুল হয়, দান এখনো বহুগুণ বাড়ে, ফিরে এলে এখনো গ্রহণ করা হয়। পরের আয়াত, ৫৭:১৬, সঙ্গে সঙ্গে মু'মিনদের দিকে ফিরে জিজ্ঞেস করে, তাদের হৃদয় বিনীত হওয়ার সময় কি এখনো আসেনি? এই ক্রমটাই এক রহমত। পাঠক আগে শোনেন, সেদিন কী কেনা যাবে না। তারপর তাঁকে জিজ্ঞেস করা হয়, আজকের দিনটা নিয়ে তিনি কী করছেন।"
+          }
+        ]
+      }
+    ]
+  },
   "57:16": {
     "sections": [
       {

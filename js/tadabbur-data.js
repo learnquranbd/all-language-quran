@@ -55963,6 +55963,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let what you come to know of the truth end in glorifying Allah: declare your Lord, the Most Great, free of every flaw, in prayer and outside it.",
     "lessonBn": "সত্য যা জানলেন, তা যেন আল্লাহর তাসবীহতে গিয়ে শেষ হয়। নামাজে ও নামাজের বাইরে ঘোষণা করুন, আপনার মহান রব সব দোষ থেকে পবিত্র।"
+  },
+  "57:15": {
+    "reflectionEn": "In this world almost everything can be paid off. A fine settles a fault, an apology mends a quarrel, money buys time. The verse describes a day on which that whole trade has closed. Nothing will be taken in exchange: not from those who stood in the believers' rows while doubting, and not from those who refused openly. The place they reach is named their dwelling, and then their mawla, a word that usually means a guardian, as if the Fire were the only thing left that still claims them. On that day I cannot buy my way out. What I can do is believe, spend and turn back now, while turning back is still accepted.",
+    "reflectionBn": "এই দুনিয়ায় প্রায় সব কিছুরই দাম মিটিয়ে দেওয়া যায়। জরিমানা দিলে দোষ চুকে যায়, মাফ চাইলে ঝগড়া মেটে, টাকা দিলে সময় কেনা যায়। আয়াতটি এমন এক দিনের কথা বলছে, যেদিন এই লেনদেনের দরজা পুরোপুরি বন্ধ। কারও কাছ থেকে কোনো বিনিময় নেওয়া হবে না। যারা মু'মিনদের কাতারে দাঁড়িয়েও মনে মনে সন্দেহ পুষেছে, তাদের কাছ থেকেও না, আর যারা খোলাখুলি অস্বীকার করেছে, তাদের কাছ থেকেও না। তারা যেখানে গিয়ে পৌঁছাবে, তাকে বলা হয়েছে তাদের ঠিকানা, তারপর তাদের মাওলা। শব্দটা সাধারণত অভিভাবক বোঝায়। যেন তাদের দাবিদার হিসেবে আর কেউ বাকি নেই, আছে শুধু আগুন। সেদিন আমি টাকা দিয়ে ছাড়া পাব না। আমি যা পারি তা হলো এখনই ঈমান আনা, এখনই খরচ করা, এখনই ফিরে আসা, যতক্ষণ ফিরে আসা কবুল হয়।",
+    "pointsEn": [
+      "What am I quietly counting on to settle my faults later, that will not be accepted on that day?",
+      "Do I stand among the believers outwardly while my heart keeps postponing, doubting or waiting to see?",
+      "What do I own today that I would gladly hand over on that day, and why not spend part of it for Allah now?",
+      "Which wishful thought has been telling me that there is still plenty of time?",
+      "If my final dwelling were named today, what in this week of mine would point towards it?"
+    ],
+    "pointsBn": [
+      "পরে আমার দোষগুলোর দাম চুকিয়ে দেবে ভেবে আমি চুপচাপ কিসের ভরসা করে আছি, যা সেদিন কবুল হবে না?",
+      "বাইরে থেকে আমি কি মু'মিনদের কাতারে দাঁড়িয়ে আছি, অথচ মন কেবল দেরি করছে, সন্দেহ করছে, দেখি কী হয় ভেবে বসে আছে?",
+      "আজ আমার কাছে এমন কী আছে যা সেদিন খুশিমনে দিয়ে দিতে চাইতাম? তাহলে তার কিছুটা এখনই আল্লাহর পথে খরচ করছি না কেন?",
+      "কোন মিথ্যে আশা আমাকে বুঝিয়ে চলেছে যে হাতে এখনো অনেক সময়?",
+      "আজই যদি আমার শেষ ঠিকানার নাম বলে দেওয়া হতো, এ সপ্তাহের কোন কাজগুলো সেদিকে ইশারা করত?"
+    ],
+    "lessonEn": "Turn to Allah while faith, spending and repentance are still accepted, because on that Day no ransom, however large, will be taken from anyone.",
+    "lessonBn": "ঈমান, দান আর তওবা যতক্ষণ কবুল হয়, ততক্ষণেই আল্লাহর দিকে ফিরে আসুন, কারণ সেদিন কারও কাছ থেকে কোনো মুক্তিপণ নেওয়া হবে না, তা যত বড়ই হোক।"
   }
 };
 
