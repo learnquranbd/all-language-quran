@@ -58573,6 +58573,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Welcome the truth you already recognise, be first towards it and never first away from it, and let no gain, however large it looks, become the price of Allah's signs.",
     "lessonBn": "যে সত্য আপনি চেনেন তাকে বরণ করে নিন। তার দিকে এগোতে প্রথম হোন, সরে যেতে নয়। লাভ যত বড়ই দেখাক, তার বিনিময়ে আল্লাহর আয়াত ছেড়ে দেবেন না।"
+  },
+  "2:44": {
+    "reflectionEn": "Four things stand inside one short question. People are being told to do good. The ones telling them have forgotten themselves. The Book is open in their hands. And then: will you not reason? Nothing here blames them for calling others to good; the good was real. What is missing is one listener, the nearest one, who heard every word because he was the one saying it. It is easy to know exactly what a brother, a child or a colleague should change, and to feel, while saying it, almost as if I had done it myself. The verse does not ask me to fall silent. It asks me to turn the sentence around before it leaves my mouth, and see whether it finds me at home.",
+    "reflectionBn": "ছোট একটা প্রশ্ন, ভেতরে চারটি কথা। মানুষকে ভালো কাজ করতে বলা হচ্ছে। যারা বলছে, তারা নিজেদের কথা ভুলে বসে আছে। কিতাব তাদের হাতেই খোলা। তারপর প্রশ্ন: তবে কি তোমরা বোঝো না? অন্যকে ভালোর দিকে ডাকার জন্য এখানে কাউকে দোষ দেওয়া হচ্ছে না, সেই ভালোটা সত্যিই ভালো ছিল। বাদ পড়েছে শুধু একজন শ্রোতা, সবচেয়ে কাছের জন। প্রতিটি কথা সে শুনেছে, কারণ কথাগুলো তারই মুখের। ভাইয়ের কী বদলানো দরকার, সন্তানের কী, সহকর্মীর কী, তা আমরা খুব ভালো জানি। বলতে বলতে মনে হয়, কাজটা যেন আমারও করা হয়ে গেছে। আয়াত আমাকে চুপ করতে বলে না। বলে, মুখ থেকে বেরোনোর আগে কথাটা একবার নিজের দিকে ঘুরিয়ে দেখো, সেখানে তোমাকে পাওয়া যায় কি না।",
+    "pointsEn": [
+      "What advice have I given this month that I have not yet tried on myself?",
+      "When I correct someone at home, can they already see from my conduct that I mean it?",
+      "Which line do I recite often, yet no longer hear as something said to me?",
+      "Have I ever used my own shortcomings as a reason to stay silent about something good?",
+      "If the people I advise could see my private hours, what would I hurry to put right first?"
+    ],
+    "pointsBn": [
+      "এ মাসে অন্যকে এমন কোন উপদেশ দিয়েছি, যা এখনো নিজের ওপর খাটিয়ে দেখিনি?",
+      "ঘরের কাউকে যখন শুধরে দিই, আমার চলাফেরা দেখে সে কি আগেই বুঝতে পারে যে কথাটা আমি মন থেকে বলছি?",
+      "কোন আয়াত আমি বারবার পড়ি, অথচ সেটা যে আমাকেও বলা, তা আর কানে বাজে না?",
+      "নিজের ত্রুটির অজুহাতে আমি কি কখনো কোনো ভালো কথা বলা থেকে চুপ থেকেছি?",
+      "যাদের উপদেশ দিই, তারা যদি আমার একান্ত সময়গুলো দেখতে পেত, আমি সবার আগে কোনটা ঠিক করতে ছুটতাম?"
+    ],
+    "lessonEn": "Keep calling people to good, and be the first person you call: let every piece of advice pass through your own life before it reaches someone else's.",
+    "lessonBn": "মানুষকে ভালোর দিকে ডাকা ছাড়বেন না, তবে সবার আগে ডাকুন নিজেকে; যে উপদেশ অন্যকে দেবেন, তা আগে নিজের জীবন ঘুরে আসুক।"
   }
 };
 

@@ -2595,6 +2595,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:44": {
+    "sections": [
+      {
+        "h": {
+          "en": "Commands Stop, a Question Starts",
+          "bn": "আদেশ থেমে এল এক প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "A-ta'muruna an-nasa bi-l-birri wa tansawna anfusakum wa antum tatluna al-kitab, a-fa-la ta'qilun: do you order people to righteousness and forget yourselves, while you recite the Book? Will you not reason? The address still runs from 2:40. Until now the passage has told the Children of Israel what to do and leave: remember, fulfil, believe, do not mix truth with falsehood, establish the prayer. Here the commands stop, and a question takes their place.",
+            "bn": "আতা'মুরূনান নাসা বিল বিররি ওয়া তানসাওনা আনফুসাকুম ওয়া আনতুম তাতলূনাল কিতাব, আফালা তা'কিলূন: তোমরা কি মানুষকে সৎকাজের আদেশ দাও আর নিজেদের ভুলে যাও, অথচ কিতাব তিলাওয়াত করো? তবে কি বোঝো না? ২:৪০ আয়াতে শুরু হওয়া সম্বোধন এখানেও চলছে। এতক্ষণ বনী ইসরাঈলকে বলা হচ্ছিল কী করতে হবে আর কী ছাড়তে হবে: স্মরণ করো, অঙ্গীকার পূর্ণ করো, ঈমান আনো, সত্যে মিথ্যা মিশিয়ো না, নামায কায়েম করো। এখানে এসে আদেশ থেমে যায়, তার জায়গা নেয় একটা প্রশ্ন।"
+          },
+          {
+            "en": "Al-Qurtubi names its form: istifham at-tawbikh, a question asked to rebuke, not to learn. Ibn Kathir unfolds it in the same tone. How does it suit you, People of the Book, to order people to birr and forget yourselves, not following what you order, when you recite the Book and know what it holds against those who fall short in Allah's commands? Will you not see what you are doing to yourselves, and wake from your sleep?",
+            "bn": "কুরতুবী প্রশ্নটার ধরন বলে দেন: ইসতিফহামুত তাওবীখ, অর্থাৎ জানার জন্য নয়, ভর্ৎসনার জন্য করা প্রশ্ন। ইবন কাসীরের ব্যাখ্যাতেও সেই একই সুর। হে আহলে কিতাব, তোমাদের কি মানায়, মানুষকে সৎকাজের আদেশ দেবে, আর নিজেদের ভুলে গিয়ে সে আদেশ নিজেরাই মানবে না? অথচ তোমরা কিতাব পড়ো, আল্লাহর হুকুম পালনে যে ত্রুটি করে তার সম্পর্কে কিতাবে কী আছে তাও জানো। নিজেদের সঙ্গে কী করছ তা কি দেখবে না, ঘুম থেকে কি জাগবে না?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Birr Were They Urging?",
+          "bn": "কোন সৎকাজের কথা বলত তারা"
+        },
+        "p": [
+          {
+            "en": "The word is birr. At-Tabari says the interpreters all agree that every act of obedience to Allah is called birr, and Ibn Kathir calls it the gathering of all good. Al-Baghawi says obedience; as-Sa'di says faith and good. Al-Qurtubi glosses it here as obedience and righteous deeds, then notes that the word has other senses, truthfulness among them. With a fatha it speaks of honouring, he says, and from that comes the child called barr, who reveres his parents.",
+            "bn": "শব্দটা বিরর। তাবারী বলেন, আল্লাহর প্রতিটি আনুগত্যকেই বিরর বলা হয়, এ নিয়ে ব্যাখ্যাকারদের মধ্যে কোনো দ্বিমত নেই। ইবন কাসীর একে বলেন সব কল্যাণের সমষ্টি। বাগাভী বলেন আনুগত্য, আর সা'দী বলেন ঈমান ও কল্যাণ। কুরতুবীর কাছে এখানে এর অর্থ আনুগত্য ও নেক আমল। তিনি মনে করিয়ে দেন, শব্দটির আরও অর্থ আছে, তার একটি সত্যবাদিতা। আর ফাতহা দিয়ে পড়লে আসে সম্মান করার অর্থ। যে সন্তান মা-বাবাকে শ্রদ্ধা করে, তাকে সেখান থেকেই বলা হয় বারর।"
+          },
+          {
+            "en": "What they differed over, at-Tabari continues, is which birr these people were ordering. He carries two answers from Ibn 'Abbas (RA). Through Ibn Ishaq: they forbade people to deny the prophethood and the covenant in the Torah they had, while they themselves denied its covenant to confirm Allah's Messenger. Through ad-Dahhak: they told people to enter the religion of Muhammad ﷺ and to establish the prayer. As-Suddi and Qatada keep it wide: obedience to Allah and taqwa, which they themselves went against.",
+            "bn": "তাবারী এরপর বলেন, মতভেদ হয়েছে অন্য জায়গায়: এরা ঠিক কোন সৎকাজের আদেশ দিত? ইবন আব্বাস (রাঃ) থেকে তিনি দুটি উত্তর আনেন। ইবন ইসহাকের সূত্রে: তাদের কাছে থাকা তাওরাতের নবুওয়ত ও অঙ্গীকার অস্বীকার করতে তারা মানুষকে নিষেধ করত, অথচ আল্লাহর রাসূলকে সত্য বলে মানার যে অঙ্গীকার তাতে ছিল, তা নিজেরাই অস্বীকার করত। দাহহাকের সূত্রে: তারা মানুষকে মুহাম্মাদ ﷺ-এর দ্বীনে প্রবেশ করতে আর নামায কায়েম করতে বলত। সুদ্দী ও কাতাদা অর্থটা ব্যাপক রাখেন: আল্লাহর আনুগত্য ও তাকওয়া, নিজেরা চলত যার উল্টো পথে।"
+          },
+          {
+            "en": "Ibn Jurayj names fasting and prayer, and counts the hypocrites among the speakers beside the People of the Book. Al-Qurtubi adds a group who said they urged charity and were miserly. Ibn Zayd's picture is told in the article on 2:75. At-Tabari then gathers them: they describe the birr differently, yet agree that these people told others to do what pleases Allah and opposed it by their own deeds. Al-Qurtubi too says the meanings are close.",
+            "bn": "ইবন জুরাইজ রোযা ও নামাযের কথা বলেন, আর আহলে কিতাবের পাশে মুনাফিকদেরও বক্তাদের মধ্যে গোনেন। কুরতুবী আরেক দলের মত যোগ করেন: তারা দান করতে বলত, নিজেরা ছিল কৃপণ। ইবন যায়দের আঁকা ছবিটা আছে ২:৭৫ আয়াতের লেখায়। এরপর তাবারী সবগুলো মত এক জায়গায় আনেন। সৎকাজটার বিবরণ একেকজনের কাছে একেক রকম, তবু মূল কথায় তাঁরা একমত। এরা মানুষকে এমন কিছুর আদেশ দিত যাতে আল্লাহ খুশি হন, আর নিজেদের কাজে তার বিরুদ্ধে চলত। কুরতুবীও বলেন, অর্থগুলো কাছাকাছি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Stand Firm, One Told His Kinsman",
+          "bn": "আত্মীয়কে বলা: অটল থাকো"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi says the verse came down about the Jewish scholars: one of them would tell a Muslim relative or ally, who asked about Muhammad ﷺ, to stand firm on his religion, for his affair is true. Al-Qurtubi gives this from Ibn 'Abbas (RA) without a chain, of the Jews of Medina and their in-laws, relatives and those tied to them by nursing. Al-Wahidi gives it through al-Kalbi from Abu Salih. It stands here as a report they relay, not as a settled occasion.",
+            "bn": "বাগাভী বলেন, আয়াতটি নাযিল হয়েছে ইহুদি আলেমদের সম্পর্কে। তাদের কারও মুসলিম আত্মীয় বা মিত্র মুহাম্মাদ ﷺ সম্পর্কে জানতে চাইলে সে বলত, তাঁর দ্বীনে অটল থাকো, কারণ তাঁর বিষয়টা সত্য। কুরতুবী কথাটা ইবন আব্বাস (রাঃ) থেকে আনেন সনদ ছাড়া। সেখানে আছে মদীনার ইহুদিদের কথা, আর তাদের শ্বশুরবাড়ির লোক, আত্মীয় ও দুধ-সম্পর্কের লোকদের কথা। ওয়াহিদী এটি আনেন আবু সালিহ থেকে কালবীর সূত্রে। এখানে তা তাঁদের আনা একটি বর্ণনা হিসেবেই থাকল, নিশ্চিত শানে নুযূল হিসেবে নয়।"
+          },
+          {
+            "en": "A second account, in al-Baghawi and al-Qurtubi, has the rabbis telling their followers to hold to the Torah and then going against it by denying the description of Muhammad ﷺ. This needs saying plainly: both accounts concern what certain scholars said and did in one time and place. The verse describes what the text describes, and it licenses nothing against any living Jewish person or community, nor against anyone on account of faith or descent.",
+            "bn": "বাগাভী ও কুরতুবীর কাছে দ্বিতীয় একটি বর্ণনাও আছে। আলেমরা অনুসারীদের বলত তাওরাত আঁকড়ে ধরতে, আর নিজেরা মুহাম্মাদ ﷺ-এর বিবরণ অস্বীকার করে সেই তাওরাতেরই বিরুদ্ধে যেত। কথাটা সোজাসুজি বলা দরকার: দুই বর্ণনাই একটা নির্দিষ্ট সময় ও জায়গার কিছু আলেমের কথা আর কাজ নিয়ে। আয়াত যা বর্ণনা করার, তা-ই বর্ণনা করে। আজকের কোনো ইহুদি মানুষ বা ইহুদি সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। ধর্ম বা বংশের কারণে অন্য কারও বিরুদ্ধেও নয়।"
+          },
+          {
+            "en": "The commentators themselves turn the question outward. As-Sa'di says that although the verse came down because of the Children of Israel, it is general, for everyone, and he cites 61:2 and 61:3. Al-Qurtubi says whoever does as they did is like them. Ma'arif al-Qur'an hears it, in a larger sense, condemning all who preach good deeds and do not act on them. Ibn Jurayj had already drawn the rule: whoever orders a good, let him be the quickest of people to it.",
+            "bn": "তাফসীরকারেরা নিজেরাই প্রশ্নটাকে সবার দিকে ঘুরিয়ে দেন। সা'দী বলেন, আয়াতটি বনী ইসরাঈলের কারণে নাযিল হলেও এর কথা সবার জন্য, আর দলিল হিসেবে আনেন ৬১:২ ও ৬১:৩। কুরতুবী বলেন, তাদের মতো কাজ যে করবে, সেও তাদেরই মতো। মাআরিফুল কুরআনের মতে, ব্যাপক অর্থে এ তিরস্কার তাদের সবার জন্য, যারা ভালো কাজের কথা প্রচার করে অথচ নিজেরা করে না। ইবন জুরাইজ নিয়মটা আগেই বলে গেছেন: যে কোনো ভালো কাজের আদেশ দেয়, সে যেন সবার আগে সেদিকে ছোটে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The One Listener Left Out",
+          "bn": "যে শ্রোতা বাদ পড়ে গেল"
+        },
+        "p": [
+          {
+            "en": "Wa tansawna anfusakum, and you forget yourselves. The commentators do not read this as a lapse of memory. At-Tabari compares 9:67, they forgot Allah so He forgot them: they left obeying Allah, and Allah left them without His reward. Al-Qurtubi says nisyan can be the opposite of remembering and can also mean leaving, which is the sense here, as in 2:237, do not forget graciousness between you. The article on 9:67 follows that meaning further.",
+            "bn": "ওয়া তানসাওনা আনফুসাকুম, আর তোমরা নিজেদের ভুলে যাও। তাফসীরকারেরা একে স্মৃতির ভুল হিসেবে পড়েন না। তাবারী তুলনা করেন ৯:৬৭ আয়াতের সঙ্গে, তারা আল্লাহকে ভুলেছে, তাই তিনিও তাদের ভুলেছেন: তারা আল্লাহর আনুগত্য ছেড়েছিল, আল্লাহও তাদের তাঁর সওয়াব থেকে ছেড়ে দিলেন। কুরতুবী বলেন, নিসইয়ান মনে রাখার উল্টোও হতে পারে, আবার ছেড়ে দেওয়াও হতে পারে। এখানে দ্বিতীয়টিই উদ্দেশ্য, যেমন ২:২৩৭ আয়াতে: নিজেদের মধ্যে সৌজন্যের কথা ভুলে যেয়ো না। অর্থটি আরও বিস্তারিত আছে ৯:৬৭ আয়াতের লেখায়।"
+          },
+          {
+            "en": "As-Sa'di places the leaving exactly: you leave yourselves out of the ordering. The advice reached everyone in hearing except one. At-Tabari puts it as a question of his own: why do you not order yourselves to the obedience of your Lord that you order people to? He and Ibn Kathir then bring a saying of Abu ad-Darda' (RA), through Abu Qilaba: a man does not understand with full understanding until he strongly dislikes people for Allah's sake, then returns to himself and dislikes it more.",
+            "bn": "ছেড়ে দেওয়াটা ঠিক কোথায়, সা'দী তা দেখিয়ে দেন: আদেশ দেওয়ার সময় তোমরা নিজেদের বাদ রাখো। উপদেশ সবার কানে পৌঁছাল, পৌঁছাল না শুধু একজনের কাছে। তাবারী কথাটা নিজের ভাষায় প্রশ্ন করে বলেন: রবের যে আনুগত্যের আদেশ মানুষকে দাও, তা নিজেদের দাও না কেন? এরপর তিনি ও ইবন কাসীর আবু কিলাবার সূত্রে আবুদ দারদা (রাঃ)-এর একটি কথা আনেন। মানুষ ততক্ষণ দ্বীনের পূর্ণ বুঝ পায় না, যতক্ষণ না সে আল্লাহর খাতিরে মানুষের ওপর ভীষণ অসন্তুষ্ট হয়, তারপর নিজের দিকে ফিরে নিজের ওপর হয় আরও বেশি অসন্তুষ্ট।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reciting Means Following",
+          "bn": "তিলাওয়াতের গোড়ার অর্থ অনুসরণ"
+        },
+        "p": [
+          {
+            "en": "Wa antum tatluna al-kitab, while you recite the Book. At-Tabari explains tatluna as you study and read, and the Book as the Torah. Al-Qurtubi calls the clause a mighty rebuke for anyone who understands. He traces tilawa to following: talawtuhu is said when you follow someone, and the word was used for reading because the reader makes each part of the speech follow the last, in its letters, until it comes out in order.",
+            "bn": "ওয়া আনতুম তাতলূনাল কিতাব, অথচ তোমরা কিতাব তিলাওয়াত করো। তাবারীর কাছে তাতলূনা মানে তোমরা অধ্যয়ন করো ও পড়ো, আর কিতাব মানে তাওরাত। কুরতুবী বলেন, যে বোঝে তার জন্য এই অংশটা বিরাট এক ভর্ৎসনা। তিলাওয়াতের গোড়ার অর্থ হিসেবে তিনি দেখান অনুসরণ। কারও পেছনে পেছনে চললে আরবিতে বলা হয় তালাওতুহূ। পড়ার বেলায় শব্দটা এসেছে, কারণ পাঠক হরফ ধরে ধরে কথার প্রতিটি অংশকে আগেরটার পেছনে আনে, যতক্ষণ না পুরোটা ঠিক বিন্যাসে দাঁড়ায়।"
+          },
+          {
+            "en": "One thought grows from that root, and it is this page's reflection, not a commentator's claim: a reader can follow every letter and leave the meaning unfollowed. The Muyassar says what their Book held was the description of Muhammad ﷺ and the duty to believe in him. Ma'arif al-Qur'an asks why the preacher is singled out when everyone must do good, and answers that he commits the wrong knowing it to be wrong, and cannot plead ignorance.",
+            "bn": "এই মূল থেকে একটা ভাবনা আসে। ভাবনাটা এ লেখার নিজের, কোনো তাফসীরকারের কথা নয়: প্রতিটি হরফের পেছনে চলেও পাঠক অর্থের পেছনে না-ও চলতে পারে। মুয়াসসার জানায়, তাদের কিতাবে ছিল মুহাম্মাদ ﷺ-এর বিবরণ আর তাঁর প্রতি ঈমান আনার কর্তব্য। মাআরিফুল কুরআন প্রশ্ন তোলে, ভালো কাজ তো সবারই কর্তব্য, তাহলে আলাদা করে বক্তাকে ধরা হলো কেন? উত্তরও দেয়: সে অন্যায়কে অন্যায় জেনেই করে, তার পক্ষে না জানার অজুহাত চলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Cord on a Camel's Knee",
+          "bn": "উটের হাঁটুতে বাঁধা দড়ি"
+        },
+        "p": [
+          {
+            "en": "A-fa-la ta'qilun: will you not reason? Two commentators reach for the camel. 'Aql, says al-Baghawi, is taken from 'iqal, the cord that ties the animal's knee and keeps it from straying; so reason keeps its owner from disbelief and denial. Al-Qurtubi says 'aql is holding back, and hears the question as: will you not hold yourselves back from falling into this state that ruins you? A fortress, he adds, is ma'qil from the same root.",
+            "bn": "আফালা তা'কিলূন: তবে কি তোমরা বোঝো না? দুজন তাফসীরকার এখানে উটের কথা আনেন। বাগাভী বলেন, আকল শব্দটা এসেছে ইকাল থেকে। ইকাল হলো সেই দড়ি, যা দিয়ে পশুর হাঁটু বাঁধা হয়, যাতে সে পালিয়ে না যায়। আকলও তেমনি মানুষকে কুফর ও অস্বীকার থেকে আটকে রাখে। কুরতুবীর মতে আকল মানেই আটকানো। প্রশ্নটা তিনি শোনেন এভাবে: যে অবস্থা তোমাদের ধ্বংস করছে, তাতে পড়া থেকে নিজেদের কি আটকাবে না? একই মূল থেকে দুর্গকে বলা হয় মা'কিল, যোগ করেন তিনি।"
+          },
+          {
+            "en": "As-Sa'di joins gain to restraint: by reason a person grasps the good that benefits him and is held back from what harms him. It urges its owner, he says, to be the first to do what he orders and the first to leave what he forbids. Al-Qurtubi quotes az-Zajjaj to the same end: the one with reason is he who acts on what Allah made binding on him. At-Tabari hears: do you not grasp how ugly this disobedience is, when you forbid it to others?",
+            "bn": "সা'দী আটকানোর সঙ্গে পাওয়াটাও জুড়ে দেন। আকল দিয়ে মানুষ নিজের উপকারের জিনিস ধরে, আর ক্ষতির জিনিস থেকে আটকে থাকে। তিনি বলেন, আকল তার মালিককে তাগিদ দেয়: যে কাজের আদেশ দাও, তা সবার আগে নিজে করো; যা থেকে নিষেধ করো, তা সবার আগে নিজে ছাড়ো। একই কথার পক্ষে কুরতুবী যাজ্জাজের উক্তি আনেন: আকলওয়ালা সে-ই, যে আল্লাহর ফরয করা বিষয়ের ওপর আমল করে। তাবারীর কানে প্রশ্নটা এমন: যে নাফরমানি থেকে অন্যকে ফেরাও, তা নিজে করা কত কুৎসিত, তা কি বোঝো না?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Known Voice at the Millstone",
+          "bn": "জাঁতার পাশে চেনা এক কণ্ঠ"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi, al-Qurtubi and Ibn Kathir all place beside this verse the report of Usama ibn Zayd (RA), found in al-Bukhari (3267 and 7098) and in Muslim (2989). Nothing in it says the verse came down about it; they bring it for where the gap between word and deed can end. Usama told it to people pressing him to speak to the ruler of the day. That exchange is left out here, and what he heard the Prophet ﷺ say is given whole.",
+            "bn": "বাগাভী, কুরতুবী ও ইবন কাসীর সবাই এ আয়াতের পাশে উসামা ইবন যায়দ (রাঃ)-এর বর্ণনা করা হাদীস রাখেন। হাদীসটি আছে বুখারী (৩২৬৭ ও ৭০৯৮) ও মুসলিমে (২৯৮৯)। আয়াতটি এ ঘটনায় নাযিল হয়েছে, এমন কথা হাদীসে নেই। কথা আর কাজের ফাঁক মানুষকে কোথায় নিয়ে যেতে পারে, তা দেখাতেই তাঁরা এটি আনেন। লোকেরা উসামাকে সে সময়ের শাসকের সঙ্গে কথা বলতে চাপ দিচ্ছিল, তখন তিনি এটি শোনান। সে কথাবার্তা এখানে বাদ রইল, নবী ﷺ-এর মুখে তিনি যা শুনেছেন তা পুরোটাই দেওয়া হলো।"
+          },
+          {
+            "en": "Al-Bukhari (3267) records: \"A man will be brought on the Day of Resurrection and thrown in the (Hell) Fire, so that his intestines will come out, and he will go around like a donkey goes around a millstone. The people of (Hell) Fire will gather around him and say: O so-and-so! What is wrong with you? Didn't you use to order us to do good deeds and forbid us to do bad deeds? He will reply: Yes, I used to order you to do good deeds, but I did not do them myself, and I used to forbid you to do bad deeds, yet I used to do them myself.\"",
+            "bn": "বুখারী (৩২৬৭) বর্ণনা করেন: 'কিয়ামতের দিন এক লোককে আনা হবে, তারপর আগুনে ফেলা হবে। আগুনে তার নাড়িভুঁড়ি বেরিয়ে পড়বে, আর সে ঘুরতে থাকবে, গাধা যেমন তার জাঁতা নিয়ে ঘোরে। জাহান্নামের লোকেরা তার চারপাশে জড়ো হয়ে বলবে, ওহে অমুক, তোমার কী হলো? তুমি কি আমাদের সৎকাজের আদেশ দিতে না, আর মন্দ কাজ থেকে নিষেধ করতে না? সে বলবে, আমি তোমাদের সৎকাজের আদেশ দিতাম, কিন্তু নিজে তা করতাম না। আর তোমাদের মন্দ কাজ থেকে নিষেধ করতাম, অথচ নিজে তা করতাম।' (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "Al-Bukhari adds no separate grading. Nobody in the scene calls the man's advice false; the people around him remember it well. Al-Qurtubi concludes from the hadith and the verse that whoever knows the good, the wrong and his duty towards each is punished more severely than someone who did not know. These commentaries also relay a report from Anas (RA) about preachers seen on the Night Journey. It was not confirmed in a hadith collection for this page, so it is only mentioned.",
+            "bn": "বুখারী আলাদা কোনো মান উল্লেখ করেননি। দৃশ্যটিতে কেউ বলে না যে লোকটির উপদেশ মিথ্যা ছিল। চারপাশের লোকেরা বরং সে উপদেশ ভালোই মনে রেখেছে। হাদীস আর আয়াত মিলিয়ে কুরতুবীর সিদ্ধান্ত: যে ভালো জানে, মন্দ জানে, দুটোর ব্যাপারে নিজের দায়িত্বও জানে, তার শাস্তি না জানা লোকের চেয়ে কঠিন। মিরাজের রাতে দেখা কিছু বক্তা সম্পর্কে আনাস (রাঃ)-এর বর্ণনাও এ তাফসীরগুলোতে আছে। এ লেখার জন্য কোনো হাদীসগ্রন্থে তা মিলিয়ে দেখা যায়নি। তাই এখানে শুধু উল্লেখ করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Must the Adviser Be Faultless?",
+          "bn": "উপদেশ দিতে কি নির্দোষ হতে হয়"
+        },
+        "p": [
+          {
+            "en": "Does the verse tell a person with faults to stop advising? Al-Qurtubi answers that the rebuke is for leaving the birr, not for ordering it. Ordering good and doing it, Ibn Kathir writes, are both obligatory, and neither falls away because the other is left, on the more correct of the scholars' two views. He records the other view, that someone who commits sins should not forbid them to others, judges it weak, and says its holders find no proof in this verse.",
+            "bn": "যার নিজের দোষ আছে, আয়াত কি তাকে উপদেশ দিতে মানা করে? কুরতুবীর উত্তর: ভর্ৎসনাটা সৎকাজ ছেড়ে দেওয়ার জন্য, সৎকাজের আদেশ দেওয়ার জন্য নয়। ইবন কাসীর লেখেন, ভালো কাজের আদেশ দেওয়া আর তা নিজে করা, দুটোই ওয়াজিব। আলেমদের দুই মতের মধ্যে বেশি সঠিকটি অনুযায়ী একটা ছেড়ে দিলে অন্যটা মাফ হয়ে যায় না। অন্য মতটিও তিনি উল্লেখ করেন: যে গুনাহ করে, সে অন্যকে তা থেকে নিষেধ করবে না। তাঁর বিচারে মতটি দুর্বল, আর যাঁরা এটি ধরেন তাঁদের জন্য এ আয়াতে কোনো দলিল নেই।"
+          },
+          {
+            "en": "As-Sa'di counts two duties: to order and forbid others, and to order and forbid oneself. Leaving one gives no leave to drop the other. To carry both is completeness, to leave both is complete deficiency, and to do only one stands between them. Ma'arif al-Qur'an reasons alike: a man who does not pray is not thereby told to give up fasting too. Its line between a preacher's call and a man's claim about himself is set out in the article on 61:2.",
+            "bn": "সা'দী দুটি দায়িত্ব গোনেন: অন্যকে আদেশ-নিষেধ করা, আর নিজেকে আদেশ-নিষেধ করা। একটা ছেড়ে দিলে অন্যটা ছাড়ার ছাড়পত্র মেলে না। দুটোই পালন করা পূর্ণতা, দুটোই ছেড়ে দেওয়া পুরোপুরি ঘাটতি, আর শুধু একটা পালন করলে অবস্থান মাঝখানে। মাআরিফুল কুরআনের যুক্তিও একই রকম: কেউ নামায পড়ে না বলে তাকে রোযাও ছেড়ে দিতে হবে, এমন নয়। বক্তার দাওয়াত আর নিজের সম্পর্কে মানুষের দাবি, এ দুইয়ের মাঝে মাআরিফ যে রেখা টানে, তা আছে ৬১:২ আয়াতের লেখায়।"
+          },
+          {
+            "en": "The early voices lean in different directions. Ibrahim an-Nakha'i disliked preaching by stories because of three verses: this verse, 61:2, and Shu'ayb's (AS) words in 11:88. Malik, though, relates through Rabi'a that Sa'id ibn Jubayr said: if people enjoined good only once nothing was found in them, nobody would enjoin it at all. He spoke the truth, Malik said; who has nothing in him? When Mutarrif feared to say what he did not do, al-Hasan replied: which of us does what he says?",
+            "bn": "আগের যুগের মনীষীদের কথাও একদিকে ঝোঁকে না। তিনটি আয়াতের কারণে ইবরাহীম নাখাঈ কাহিনি শুনিয়ে ওয়াজ করা অপছন্দ করতেন: এই আয়াত, ৬১:২, আর ১১:৮৮ আয়াতে শুআইব (আঃ)-এর কথা। অন্যদিকে মালিক রবীআর সূত্রে সাঈদ ইবন জুবাইরের কথা আনেন: নিজের মধ্যে কোনো দোষ না থাকা পর্যন্ত কেউ যদি সৎকাজের আদেশ না দিত, তবে কেউই আদেশ দিত না। মালিক বলেন, তিনি সত্য বলেছেন, কার মধ্যে কোনো দোষ নেই? মুতাররিফ যা করেন না তা বলতে ভয় পাচ্ছিলেন, তখন হাসান তাঁকে বলেন, আমাদের মধ্যে কে আছে যে যা বলে তার সবই করে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Preacher Fell Silent",
+          "bn": "বক্তা যেদিন চুপ করে রইলেন"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi carries a scene from Abu 'Amr ibn Matar. The ascetic Abu 'Uthman al-Hiri came out, sat where he used to remind people, and stayed silent for a long while. A man called out: will you say something in your silence? He answered with a line of verse: a man without taqwa orders people to taqwa, a physician who treats others while the physician is sick. Voices rose in weeping. Ibn Kathir tells it too, more briefly.",
+            "bn": "কুরতুবী আবু আমর ইবন মাতার থেকে একটি দৃশ্য তুলে আনেন। দুনিয়াবিমুখ আবু উসমান হীরী বেরিয়ে এসে সেই জায়গায় বসলেন, যেখানে বসে তিনি মানুষকে নসীহত করতেন। তারপর চুপ করে রইলেন, নীরবতা দীর্ঘ হতে থাকল। একজন ডেকে বলল, এই নীরবতার মধ্যে কিছু বলবেন কি? তিনি জবাব দিলেন কবিতার এক চরণে: তাকওয়াহীন লোক মানুষকে তাকওয়ার আদেশ দেয়, যেন এক চিকিৎসক, অন্যের চিকিৎসা করে অথচ নিজেই রোগী। চারদিকে কান্নার রোল উঠল। ইবন কাসীরও ঘটনাটি আনেন, আরও সংক্ষেপে।"
+          },
+          {
+            "en": "As-Sa'di explains why such a line lands. Souls are made not to follow someone whose deeds go against his words, and people learn from deeds more than from bare words. A child knows this about a parent, and a class about its teacher. So the verse leaves the advice standing and moves its starting point: say the good thing, and let the nearest listener hear it first. For the weight of that, the next verse, 2:45, names two helps, patience and prayer.",
+            "bn": "এমন কথা মনে কেন লাগে, সা'দী তা বুঝিয়ে দেন। যার কাজ তার কথার উল্টো, মানুষের মন স্বভাবতই তাকে মানতে চায় না। শুকনো কথার চেয়ে কাজ দেখেই মানুষ বেশি শেখে। মা-বাবার বেলায় সন্তান এটা জানে, শিক্ষকের বেলায় জানে ছাত্ররা। তাই আয়াত উপদেশকে জায়গা থেকে সরায় না, সরায় তার শুরুর বিন্দুটা। ভালো কথাটা বলুন, তবে সবচেয়ে কাছের শ্রোতা যেন আগে শোনে। এ ভার বইতে পরের আয়াত ২:৪৫ দুটি সাহায্যের নাম বলে: সবর ও নামায।"
+          }
+        ]
+      }
+    ]
+  },
   "2:45-46": {
     "sections": [
       {
