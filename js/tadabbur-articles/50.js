@@ -1523,6 +1523,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "50:19": {
+    "sections": [
+      {
+        "h": {
+          "en": "Between the Pen and the Horn",
+          "bn": "কলম আর শিঙ্গার মাঝখানে"
+        },
+        "p": [
+          {
+            "en": "Wa-ja'at sakratu l-mawti bi-l-haqq, dhalika ma kunta minhu tahid: and the stupor of death comes with the truth; that is what you used to turn away from. In Arabic the verse is nine words. Just before it, in 50:18, no word leaves a person's mouth without a watcher ready beside him. Just after it, in 50:20, the Horn is blown. Al-Qurtubi ties the verse to what came before: as long as a person is alive, his words and deeds are written down so that he may answer for them, and then death comes to him.",
+            "bn": "ওয়া জাআত সাকরাতুল মাওতি বিল হাক্ক, যালিকা মা কুনতা মিনহু তাহীদ: মৃত্যুর ঘোর সত্য নিয়ে আসে, এটাই তো সেই জিনিস, যা থেকে তুমি সরে থাকতে। আরবিতে আয়াতটি নয়টি শব্দের। এর ঠিক আগে, ৫০:১৮ আয়াতে, মানুষের মুখ থেকে এমন কোনো কথা বেরোয় না, যার জন্য পাশে এক প্রহরী তৈরি নেই। ঠিক পরে, ৫০:২০ আয়াতে, শিঙ্গায় ফুঁ দেওয়া হয়। আগের কথার সঙ্গে আয়াতটিকে কুরতুবী এভাবে জোড়েন: মানুষ যতদিন বেঁচে থাকে, তার কথা আর কাজ লেখা হতে থাকে, যাতে সে এর হিসাব দেয়। তারপর তার কাছে মৃত্যু আসে।"
+          },
+          {
+            "en": "Something else shifts here, and this is our own observation, not a commentator's. 50:16 speaks about a person from the outside: We created man, We know what his soul whispers to him, We are nearer to him than his jugular vein. 50:18 still says with him. Then 50:19 turns and says you. The person who was being described is now being spoken to. What he is told is brief, and it paints no scene: no room, no face, no hour. There is only the stupor, the truth that comes with it, and a turning away that is now over.",
+            "bn": "এখানে আরেকটা জিনিস বদলে যায়। এ কথা কোনো তাফসীরকারের নয়, আমাদের নিজেদের লক্ষ করা। ৫০:১৬ আয়াতে মানুষের কথা বলা হচ্ছে বাইরে থেকে: আমি মানুষকে সৃষ্টি করেছি, তার মন তাকে ফিসফিস করে কী বলে তা জানি, আমি তার ঘাড়ের শিরার চেয়েও কাছে। ৫০:১৮ আয়াতেও বলা হচ্ছে 'তার কাছে'। তারপর ৫০:১৯ আয়াত ঘুরে দাঁড়িয়ে বলে 'তুমি'। এতক্ষণ যার কথা বলা হচ্ছিল, এবার কথা হচ্ছে তারই সঙ্গে। কথাটা ছোট, আর তাতে কোনো দৃশ্য আঁকা নেই। ঘর নেই, মুখ নেই, সময়ের উল্লেখও নেই। আছে শুধু সেই ঘোর, তার সঙ্গে আসা সত্য, আর এতদিনের সরে থাকার শেষ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Word Sakra Holds",
+          "bn": "সাকরা শব্দের ভেতরে কী"
+        },
+        "p": [
+          {
+            "en": "At-Tabari explains sakrat al-mawt as the severity of death and its overpowering of a person's understanding, like the sakra that comes from sleep or from drink. The comparison is about the mind: something comes over a person and covers clear thought. Al-Baghawi is close to him: it is the engulfing and the severity of death, which covers a person and overcomes his reason. Al-Qurtubi and the Muyassar use the same two words, engulfing and severity. Al-Qurtubi adds that sakra is the singular of sakarat, the form found in the hadith told further on.",
+            "bn": "তাবারীর ব্যাখ্যায় সাকরাতুল মাওত হলো মৃত্যুর তীব্রতা, যা মানুষের বোধশক্তিকে কাবু করে ফেলে। ঘুম বা নেশার পানীয় থেকে যে সাকরা আসে, এ তারই মতো। তুলনাটা মনের অবস্থা নিয়ে: মানুষের উপর কিছু একটা নেমে আসে, আর পরিষ্কার চিন্তাকে ঢেকে দেয়। বাগাভীর কথাও এর কাছাকাছি: এ হলো মৃত্যুর আচ্ছন্নতা ও তীব্রতা, যা মানুষকে ঢেকে ফেলে, তার বুদ্ধির উপর প্রবল হয়ে ওঠে। কুরতুবী ও মুয়াসসারও ওই দুটি শব্দই ব্যবহার করেন, আচ্ছন্নতা আর তীব্রতা। কুরতুবী আরও জানান, সাকরা একবচন, বহুবচনে সাকারাত। সামনে যে হাদীস আসছে, সেখানে আছে এই বহুবচনটিই।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an says the phrase denotes both the agony and the daze that a dying person experiences. So one word carries hardship and a clouding of awareness together. The commentaries explain the word; none of those read here says how it will be for any particular person, how long it lasts, or what someone sitting nearby should conclude from it. In our own reading, that silence matters to anyone who has lost someone. The verse names the stupor, but it does not hand us a measure for another person's last hour, and this article does not offer one.",
+            "bn": "মাআরিফুল কুরআন বলে, কথাটি দিয়ে মুমূর্ষু মানুষের কষ্ট আর ঘোর, দুটিই বোঝায়। একটি শব্দে তাই যন্ত্রণা আর চেতনার ঝাপসা হয়ে আসা একসঙ্গে ধরা আছে। তাফসীরগুলো শব্দটির অর্থ বলে। কিন্তু নির্দিষ্ট কোনো মানুষের বেলায় এটি কেমন হবে, কতক্ষণ থাকবে, কিংবা পাশে বসা মানুষ তা থেকে কী বুঝবে, এখানে পড়া কোনো তাফসীর সে কথা বলে না। আমাদের নিজেদের পাঠে, যিনি প্রিয়জন হারিয়েছেন, তাঁর জন্য এই নীরবতার দাম আছে। আয়াতটি ঘোরের নাম নেয়, কিন্তু আরেকজনের শেষ সময় মাপার কোনো মাপকাঠি আমাদের হাতে দেয় না। এ লেখাও দিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Truth That Comes With It",
+          "bn": "ঘোরের সঙ্গে আসা সত্য"
+        },
+        "p": [
+          {
+            "en": "Bi-l-haqq, with the truth: which truth? At-Tabari gives two ways of taking it and does not choose between them here. On the first, the stupor comes with the truth about the Hereafter, so that it becomes clear to a person, and he is sure of it and knows it. On the second, it comes with the reality of death itself. Al-Baghawi puts these in the other order: the reality of death first, and then, introduced with it is said, the truth of the Hereafter, which the person comes to see with his own eyes.",
+            "bn": "বিল হাক্ক, সত্য নিয়ে। কোন সত্য? তাবারী এর দুটি ব্যাখ্যা দেন, আর এখানে কোনোটিকে বেছে নেন না। প্রথম ব্যাখ্যায় ঘোরটা আসে আখিরাতের সত্য নিয়ে। মানুষের কাছে তা তখন স্পষ্ট হয়ে যায়, সে নিশ্চিত হয়, চিনে নেয়। দ্বিতীয় ব্যাখ্যায় তা আসে স্বয়ং মৃত্যুর বাস্তবতা নিয়ে। বাগাভী ক্রমটা উল্টে দেন। তাঁর কাছে আগে মৃত্যুর বাস্তবতা। তারপর 'বলা হয়' বলে তিনি আনেন আখিরাতের সত্যের কথা, যা মানুষ তখন নিজের চোখে দেখতে পায়।"
+          },
+          {
+            "en": "Al-Baghawi adds a third, again with it is said: it comes with what a person's affair ends in, happiness or misery. Al-Qurtubi's own explanation is that the person then sees the truth becoming manifest in what Allah had promised him and what He had warned him of. Both are there, the promise as well as the warning. He also relays a view that the truth here is death itself, so named either because it is due or because of the passing over to dar al-haqq, the abode of truth. In that last phrase, as we read it, death is a crossing, and not only an ending.",
+            "bn": "বাগাভী তৃতীয় একটি মতও যোগ করেন, এবারও 'বলা হয়' বলে: তা আসে মানুষের শেষ পরিণতি নিয়ে, সৌভাগ্য হোক বা দুর্ভাগ্য। কুরতুবীর নিজের ব্যাখ্যা হলো, আল্লাহ যে ওয়াদা দিয়েছিলেন আর যে বিষয়ে সতর্ক করেছিলেন, মানুষ তখন তার সত্য প্রকাশ পেতে দেখে। দুটিই সেখানে আছে, সতর্কবাণীর সঙ্গে ওয়াদাও। তিনি আরেকটি মতও আনেন: এখানে সত্য মানে মৃত্যু নিজেই। এ নাম হয় এই কারণে যে মৃত্যু অবধারিত, নয়তো এই কারণে যে এর মধ্য দিয়ে দারুল হাক্ক, অর্থাৎ সত্যের ঘরে পাড়ি দেওয়া হয়। আমাদের পাঠে, শেষ কথাটিতে মৃত্যু শুধু সমাপ্তি নয়, পারাপারও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Certainty Where Doubt Had Been",
+          "bn": "সন্দেহের জায়গায় নিশ্চিত জ্ঞান"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir explains the phrase by what the stupor does: it uncovers for you, he says to the human being, the certainty that you used to doubt. As-Sa'di and the Muyassar look at another side of the same truth: it cannot be turned back, and there is no escape from it. Ma'arif al-Qur'an, citing the commentary Mazhari, comes near to joining the two: the pangs of death bring forth things that are true and real, which none can avoid.",
+            "bn": "ইবন কাসীর কথাটির ব্যাখ্যা দেন ঘোরটা কী করে তা দিয়ে। মানুষকে সম্বোধন করে তিনি বলেন, যে নিশ্চিত বিষয়ে তুমি সন্দেহ করতে, এটি তোমার সামনে তা উন্মোচন করে দেয়। সা'দী ও মুয়াসসার দেখেন ওই সত্যের আরেকটি দিক: তাকে ফেরানো যায় না, তা থেকে পালানোরও পথ নেই। মাযহারী তাফসীরের বরাতে মাআরিফুল কুরআন দুটিকে প্রায় মিলিয়ে দেয়: মৃত্যুর যন্ত্রণা এমন সত্য ও বাস্তব জিনিস সামনে আনে, যা কেউ এড়াতে পারে না।"
+          },
+          {
+            "en": "What comes, then, is not new. This is our own reflection, though the surah supports it. In 50:5 the truth had already come to people and they denied it; in 50:19 it comes again, and this time it is not up for argument. The reflection on 50:42 follows the phrase through the whole of Qaf, and the lifting of the cover belongs to 50:22. Al-Qurtubi's mention of a promise leaves a gentle thought here. For someone who trusted what Allah promised without seeing it, what arrives at the end is the truth he had been waiting for.",
+            "bn": "যা আসে, তা তাহলে নতুন কিছু নয়। এ আমাদের নিজেদের ভাবনা, তবে সূরার ভেতরেই এর ভিত্তি আছে। ৫০:৫ আয়াতে সত্য আগেই মানুষের কাছে এসেছিল, তারা তা অস্বীকার করেছিল। ৫০:১৯ আয়াতে সত্য আবার আসে, এবার আর তর্কের সুযোগ থাকে না। গোটা সূরা কাফে এই শব্দটি কোথায় কোথায় এসেছে, ৫০:৪২ আয়াতের আলোচনায় তা দেখানো হয়েছে। আর পর্দা সরে যাওয়ার কথা ৫০:২২ আয়াতের। কুরতুবী যে ওয়াদার কথা তুলেছেন, তা এখানে কোমল এক ভাবনা রেখে যায়। যে মানুষ না দেখেই আল্লাহর ওয়াদায় ভরসা করেছিল, শেষে যে সত্য আসে, সে তো তারই অপেক্ষায় ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who the Verse Calls You",
+          "bn": "আয়াতে 'তুমি' বলা হলো কাকে"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir reports that the commentators differed over the person addressed. The sound view, in his judgement, is that it is the human being as such; it is also said to be the disbeliever, and other things are said besides. At-Tabari and the Muyassar both gloss the clause with O human being. Al-Baghawi and al-Qurtubi say it is spoken to whoever the stupor of death has come to, and Ma'arif al-Qur'an says the verse apparently addresses all mankind. As-Sa'di reads it more narrowly: the stupor comes to this heedless person who denies the signs of Allah.",
+            "bn": "ইবন কাসীর জানান, কাকে সম্বোধন করা হচ্ছে তা নিয়ে তাফসীরকারদের মতভেদ আছে। তাঁর বিচারে সঠিক মত হলো, সম্বোধন মানুষকে, মানুষ হিসেবেই। কাফিরের কথাও বলা হয়েছে, আরও কিছু মতও আছে। তাবারী ও মুয়াসসার দুজনেই ব্যাখ্যায় বলেন, হে মানুষ। বাগাভী ও কুরতুবীর মতে কথাটা বলা হয় তাকে, যার কাছে মৃত্যুর ঘোর এসেছে। মাআরিফুল কুরআন বলে, বাহ্যত আয়াতটি গোটা মানবজাতিকে সম্বোধন করছে। সা'দীর পাঠ আরও নির্দিষ্ট: ঘোরটা আসে এই গাফেল মানুষটির কাছে, যে আল্লাহর আয়াতগুলো অস্বীকার করে।"
+          },
+          {
+            "en": "The difference is left here as they left it. One thing should still be said plainly. The verse describes what the text describes, a stupor that comes and a truth that comes with it, and it licenses nothing against any living person or community. Nor is it a report about anyone we have buried. On the reading Ibn Kathir calls sound, a reader who looks for the you in this verse finds himself.",
+            "bn": "মতভেদটা তাঁরা যেভাবে রেখেছেন, এখানেও সেভাবেই থাকল। তবু একটা কথা সোজাসুজি বলা দরকার। আয়াতটি তা-ই বর্ণনা করে যা এর কথায় আছে: এক ঘোর আসে, তার সঙ্গে আসে সত্য। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। যাঁদের আমরা কবরে রেখে এসেছি, তাঁদের কারও সম্পর্কে এটি কোনো খবরও নয়। ইবন কাসীর যে মতকে সঠিক বলেন, তাতে আয়াতের 'তুমি'-কে খুঁজতে গিয়ে পাঠক নিজেকেই পায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Daughter Beside Her Father",
+          "bn": "বাবার পাশে মেয়ে"
+        },
+        "p": [
+          {
+            "en": "Several of the commentaries tell here of the last illness of Abu Bakr (RA). At-Tabari has it through Abu Wa'il, al-Qurtubi and Ma'arif al-Qur'an through Ibn al-Anbari from Masruq, and Ibn Kathir from Ibn Abi ad-Dunya by two routes. None of them gives a grading, so only the gist is told. His daughter 'A'isha (RA) was with him, and a line of poetry came to her. In most of these reports it is a line about the chest growing tight at the end of life; in the first of Ibn Kathir's it is another, about tears. Her father answered with this verse.",
+            "bn": "কয়েকটি তাফসীর এখানে আবু বকর (রাঃ)-এর শেষ অসুস্থতার কথা বলে। তাবারী তা এনেছেন আবু ওয়াইলের সূত্রে। কুরতুবী ও মাআরিফুল কুরআন এনেছে ইবনুল আনবারীর মাধ্যমে, মাসরূক থেকে। ইবন কাসীর এনেছেন ইবন আবিদ দুনিয়া থেকে, দুটি সূত্রে। কেউ এর মান উল্লেখ করেননি, তাই এখানে শুধু সারকথাটুকু থাকল। মেয়ে আয়িশা (রাঃ) তাঁর কাছে ছিলেন, আর তাঁর মুখে এল কবিতার একটি পঙ্‌ক্তি। বেশির ভাগ বর্ণনায় পঙ্‌ক্তিটি জীবনের শেষে বুক সংকীর্ণ হয়ে আসা নিয়ে। ইবন কাসীরের প্রথম সূত্রে সেটি অন্য এক পঙ্‌ক্তি, চোখের পানি নিয়ে। বাবা জবাব দিলেন এই আয়াত দিয়ে।"
+          },
+          {
+            "en": "The details vary. In one report she is sitting by his head, and he raises it and calls her my little daughter; in another he uncovers his face before he speaks. What stays the same is a daughter reaching for words and a father answering with the Qur'an. On one reading the you of this verse is a denier, yet here a man of deep faith takes it up at his own death, as something simply true. That remark is ours. Ibn Kathir only places the story after his view that the verse speaks to the human being as such.",
+            "bn": "খুঁটিনাটিতে বর্ণনাগুলো আলাদা। এক বর্ণনায় মেয়ে তাঁর মাথার কাছে বসে আছেন, তিনি মাথা তুলে তাঁকে ডাকেন 'আমার ছোট্ট মেয়ে' বলে। আরেক বর্ণনায় কথা বলার আগে তিনি মুখ থেকে কাপড় সরান। যা বদলায় না তা হলো, মেয়ে কথা খুঁজছেন, আর বাবা জবাব দিচ্ছেন কুরআন দিয়ে। একটি ব্যাখ্যায় এ আয়াতের 'তুমি' একজন অস্বীকারকারী। অথচ এখানে গভীর ঈমানের একজন মানুষ নিজের মৃত্যুর সময় আয়াতটি মুখে নেন, সহজ এক সত্য হিসেবে। এ মন্তব্য আমাদের। ইবন কাসীর শুধু ঘটনাটি রেখেছেন তাঁর এই মতের পরে যে, আয়াতটি মানুষকে মানুষ হিসেবেই সম্বোধন করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What He Said Over the Water",
+          "bn": "পানির পাত্রের পাশে তাঁর কথা"
+        },
+        "p": [
+          {
+            "en": "Al-Bukhari records in his Sahih (6510), here in the published English: Narrated `Aisha: There was a leather or wood container full of water in front of Allah's Messenger (ﷺ) (at the time of his death). He would put his hand into the water and rub his face with it, saying, \"None has the right to be worshipped but Allah! No doubt, death has its stupors.\" Then he raised his hand and started saying, \"(O Allah!) with the highest companions.\" (See Qur'an 4:69) (and kept on saying it) till he expired and his hand dropped.",
+            "bn": "বুখারী তাঁর সহীহ গ্রন্থে (৬৫১০) বর্ণনা করেছেন, আয়িশা (রাঃ) বলেন: আল্লাহর রাসূল ﷺ-এর সামনে (তাঁর ইন্তেকালের সময়) চামড়া বা কাঠের পানিভর্তি একটি পাত্র ছিল। তিনি পানিতে হাত ডুবিয়ে তা দিয়ে মুখমণ্ডল মুছতেন আর বলতেন, \"আল্লাহ ছাড়া কোনো ইলাহ নেই! নিঃসন্দেহে মৃত্যুর আছে নানা ঘোর।\" তারপর তিনি হাত তুলে বলতে লাগলেন, \"(হে আল্লাহ!) সর্বোচ্চ সঙ্গীদের সাথে।\" (দেখুন কুরআন ৪:৬৯) (তিনি তা বলতেই থাকলেন,) যতক্ষণ না তাঁর ইন্তেকাল হলো আর তাঁর হাত নেমে এল।"
+          },
+          {
+            "en": "The words in brackets are the translator's. Al-Qurtubi quotes this hadith under the verse and names al-Bukhari for it, and Ma'arif al-Qur'an brings its first part without naming a collection. The word rendered stupors is sakarat, the plural of the verse's own word. So what the verse names came to the Messenger of Allah ﷺ as well, and he spoke of it aloud, after la ilaha illa Allah. His last request, for the highest company, is taken up in the reflections on 12:101 and on 26:83 to 26:85.",
+            "bn": "বন্ধনীর কথাগুলো অনুবাদকের। কুরতুবী এ আয়াতের আলোচনায় হাদীসটি উদ্ধৃত করেন, বুখারীর নামও নেন। মাআরিফুল কুরআন এর প্রথম অংশটুকু আনে, কোনো গ্রন্থের নাম ছাড়া। যে শব্দের অর্থ করা হলো ঘোর, আরবিতে তা সাকারাত, আয়াতের শব্দটিরই বহুবচন। আয়াত যার নাম নেয়, তা তাহলে আল্লাহর রাসূল ﷺ-এর কাছেও এসেছিল। তিনি মুখ ফুটে সে কথা বলেছেন, লা ইলাহা ইল্লাল্লাহ বলার পর। তাঁর শেষ চাওয়া ছিল সর্বোচ্চ সঙ্গ। সে আলোচনা আছে ১২:১০১ আয়াতে, আর ২৬:৮৩ থেকে ২৬:৮৫ আয়াতে।"
+          },
+          {
+            "en": "Two things here may steady a grieving reader, and they are our own reading. That hour was not light even for the Messenger of Allah ﷺ, so its hardness is, by itself, no sign against anyone. And 'A'isha (RA), who tells us this, had lost him, and she did not leave the difficulty out. The report describes what he did and said. It does not say that a person who could not speak, or was too tired for words, has missed something, and no family should be left carrying that thought.",
+            "bn": "এখানে দুটি জিনিস শোকাহত পাঠককে একটু স্থির করতে পারে। এ আমাদের নিজেদের পাঠ। সেই সময়টা আল্লাহর রাসূল ﷺ-এর জন্যও হালকা ছিল না। কষ্টটুকু তাই নিজে থেকে কারও বিরুদ্ধে কোনো আলামত নয়। আর আমাদের যিনি এ কথা জানাচ্ছেন, সেই আয়িশা (রাঃ) তাঁকে হারিয়েছেন, তবু কষ্টের কথাটা বাদ দেননি। বর্ণনাটি বলে তিনি কী করেছিলেন, কী বলেছিলেন। যে মানুষ কথা বলতে পারেননি, কিংবা কথা বলার শক্তি যাঁর ছিল না, তিনি কিছু হারালেন, এমন কথা এতে নেই। কোনো পরিবারকে যেন সেই ভাবনা বয়ে বেড়াতে না হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Shying From Slippery Ground",
+          "bn": "পিছল মাটি দেখে সরে যাওয়া"
+        },
+        "p": [
+          {
+            "en": "Tahid comes from hayd, and al-Baghawi says its root sense is leaning: a person says hidtu of a thing when he has leaned away from it. He relays two glosses, al-Hasan's, you flee, and Ibn 'Abbas's (RA), you dislike. At-Tabari has fleeing from it and slipping aside from it; as-Sa'di has hanging back and drawing away. Al-Qurtubi ends with a line of the poet Tarafa, about shying as a camel shies from slippery ground. The words run from a quiet dislike to open flight, and most of us know the steps between.",
+            "bn": "তাহীদ এসেছে হাইদ থেকে। বাগাভী বলেন, এর মূল অর্থ হেলে যাওয়া। কোনো কিছু থেকে কেউ হেলে সরে গেলে সে বলে, হিদতু। তিনি দুটি ব্যাখ্যা উদ্ধৃত করেন। হাসান বলেন, তুমি পালাও। ইবন আব্বাস (রাঃ) বলেন, তুমি অপছন্দ করো। তাবারীর ভাষায় তা থেকে পালানো, পাশ কাটিয়ে যাওয়া। সা'দীর ভাষায় পিছিয়ে থাকা, গুটিয়ে যাওয়া। কুরতুবী শেষ করেন কবি তারাফার একটি পঙ্‌ক্তি দিয়ে, উট যেভাবে পিছল মাটি দেখে সরে যায় সেভাবে সরে যাওয়ার কথা। শব্দগুলো নীরব অপছন্দ থেকে খোলাখুলি পালানো পর্যন্ত ছড়ানো। মাঝের ধাপগুলো আমাদের অনেকেরই চেনা।"
+          },
+          {
+            "en": "The small word ma can be read in two ways, and Ibn Kathir records both. It may mean that which: what you used to turn from, keep far from and flee has come down on you and settled in your courtyard. Or it may be a negation: that is something you had no power to flee or turn aside from. His own first gloss on the clause follows the first reading, and at-Tabari words it that way too: this stupor is the thing you used to flee from.",
+            "bn": "ছোট্ট 'মা' শব্দটি দুভাবে পড়া যায়, ইবন কাসীর দুটিই উল্লেখ করেন। এর অর্থ হতে পারে 'যা': যা থেকে তুমি সরে থাকতে, দূরে থাকতে, পালাতে, তা তোমার উপর নেমে এসেছে, তোমার উঠানে এসে থেমেছে। আবার এটি না-বোধকও হতে পারে: এ এমন জিনিস, যা থেকে পালানোর বা সরে যাওয়ার সাধ্য তোমার ছিল না। বাক্যটির যে ব্যাখ্যা তিনি নিজে শুরুতে দিয়েছেন, তা প্রথম পাঠ অনুযায়ী। তাবারীর কথাও সেরকম: এই ঘোরই সেই জিনিস, যা থেকে তুমি পালাতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Fear That Is No Sin",
+          "bn": "যে ভয় গুনাহ নয়"
+        },
+        "p": [
+          {
+            "en": "Is the verse, then, a rebuke for being afraid? Ma'arif al-Qur'an answers gently. Every person, it says, is naturally afraid of the thought of death; life is dear to him, and so he makes plans to get away from it. From the point of view of the Shari'ah this is not wrong, nor a sin. But death is inevitable, and the purport of the verse is that this wish will not be completely fulfilled. What Ma'arif says about stepping away from ordinary dangers is told in the reflection on 62:8.",
+            "bn": "তাহলে ভয় পাওয়ার জন্যই কি এ আয়াতের তিরস্কার? মাআরিফুল কুরআনের জবাব কোমল। তার কথায়, মৃত্যুর চিন্তায় ভয় পাওয়া প্রত্যেক মানুষের স্বভাব। জীবন তার কাছে প্রিয়, তাই মৃত্যু থেকে দূরে থাকার নানা উপায় সে খোঁজে। শরিয়তের দৃষ্টিতে এটা অন্যায় নয়, গুনাহও নয়। কিন্তু মৃত্যু অনিবার্য। আয়াতের বক্তব্য এটুকুই যে, মানুষের এই ইচ্ছা পুরোপুরি পূরণ হবে না। সাধারণ বিপদ থেকে সরে দাঁড়ানো নিয়ে মাআরিফুল কুরআন যা বলে, তা আছে ৬২:৮ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The rest is our own reflection. On this reading a frightened heart is not being scolded, and neither is anyone who wanted one more year with someone they loved. What the verse takes away is only the idea that looking elsewhere will keep the hour from coming. To hear this while there is time is a kindness: a debt can be returned, a quarrel ended, a prayer taken up again. And for those who went before us in faith, the Qur'an gives words we can still say, in 59:10: our Lord, forgive us and our brothers who preceded us in faith.",
+            "bn": "বাকি কথাটুকু আমাদের নিজেদের ভাবনা। এ ব্যাখ্যায় ভয় পাওয়া মনকে বকা হচ্ছে না। প্রিয় মানুষটির সঙ্গে যিনি আর একটি বছর চেয়েছিলেন, তাঁকেও নয়। আয়াতটি শুধু একটা ধারণা সরিয়ে দেয়: অন্যদিকে তাকিয়ে থাকলে সেই সময় আর আসবে না। হাতে সময় থাকতে এ কথা শুনতে পাওয়াও এক দয়া। ঋণ ফেরত দেওয়া যায়, ঝগড়া মিটিয়ে ফেলা যায়, ছেড়ে দেওয়া নামাজ আবার ধরা যায়। আর ঈমান নিয়ে যাঁরা আমাদের আগে চলে গেছেন, তাঁদের জন্য কুরআন এমন কথা শিখিয়েছে, যা আমরা আজও বলতে পারি, ৫৯:১০ আয়াতে: হে আমাদের রব, আমাদের ক্ষমা করুন, আর আমাদের সেই ভাইদেরও, যাঁরা ঈমানে আমাদের আগে গেছেন।"
+          }
+        ]
+      }
+    ]
+  },
   "50:20": {
     "sections": [
       {

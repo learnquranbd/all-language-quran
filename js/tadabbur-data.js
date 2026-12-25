@@ -65229,6 +65229,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "What is hidden belongs to Allah: the reason, the hour and the outcome. Say so honestly when you do not know, and keep following what He has already made clear while you wait.",
     "lessonBn": "যা আড়ালে তা আল্লাহর: কারণ, সময়, পরিণাম সবই। না জানলে সোজাসুজি বলুন জানি না, আর অপেক্ষার সময়টাতে মেনে চলুন যা তিনি আগেই পরিষ্কার করে দিয়েছেন।"
+  },
+  "50:19": {
+    "reflectionEn": "I know how to turn away. I change the subject when someone mentions a will. I walk a little faster past the graveyard. I do not hear this verse scolding me for being afraid. It tells me that the thing I keep stepping around will one day be in front of me, and that the truth will come with it, all that I was promised and all that I was warned of. If I have sat beside someone I love in their last hours, these words are not a judgement on them. They are spoken to me, while I can still listen. What would I put right today if I let this truth come a little nearer now, before it comes in full?",
+    "reflectionBn": "মুখ ফিরিয়ে নিতে আমি ভালোই জানি। কেউ অসিয়তের কথা তুললে প্রসঙ্গ বদলাই। কবরস্থানের পাশ দিয়ে যাওয়ার সময় পা একটু জোরে চলে। ভয় পাই বলে এ আয়াত আমাকে বকছে, এমনটা আমি শুনি না। সে শুধু বলে, যে জিনিসটার পাশ কাটিয়ে চলছি, একদিন তা আমার সামনে এসে দাঁড়াবে। সঙ্গে আসবে সত্য, আমাকে যার ওয়াদা দেওয়া হয়েছিল, যার ব্যাপারে সতর্ক করা হয়েছিল, সবটুকু। প্রিয় কারও শেষ সময়ে আমি যদি পাশে বসে থেকে থাকি, এ কথা তাঁর উপর কোনো রায় নয়। কথাটা আমাকে বলা, এখনো যখন শোনার সময় আছে। পুরোপুরি আসার আগেই এই সত্যকে যদি আজ একটু কাছে আসতে দিই, তাহলে কোন জিনিসটা আমি আজই ঠিক করে নিতাম?",
+    "pointsEn": [
+      "What do I do, almost without noticing, to keep the thought of death out of the room?",
+      "Which promise of Allah do I most hope to see come true when the truth arrives?",
+      "Is there a debt, a will or an apology I keep putting off because it reminds me that my time will end?",
+      "When I remember someone I have lost, can I leave their last hours with Allah and give them my du'a instead of my questions?",
+      "Who near me is ill or grieving, and what kind word or quiet visit can I offer this week?"
+    ],
+    "pointsBn": [
+      "মৃত্যুর চিন্তা দূরে রাখতে আমি প্রায় অজান্তেই কী কী করি?",
+      "সত্য যেদিন সামনে আসবে, আল্লাহর কোন ওয়াদাটি পূর্ণ হতে দেখার আশা আমার সবচেয়ে বেশি?",
+      "কোনো ঋণ, অসিয়ত বা ক্ষমা চাওয়া কি আমি ফেলে রেখেছি, শুধু এ কারণে যে তা মনে করিয়ে দেয় আমার সময় একদিন ফুরাবে?",
+      "হারানো প্রিয়জনের কথা মনে পড়লে আমি কি তাঁর শেষ সময়টুকু আল্লাহর হাতে ছেড়ে দিতে পারি, আর প্রশ্নের বদলে তাঁকে দিতে পারি আমার দোয়া?",
+      "আমার কাছের কে অসুস্থ বা শোকে আছেন? এ সপ্তাহে তাঁকে কোন নরম কথাটি বলতে পারি, কিংবা কখন চুপচাপ পাশে গিয়ে বসতে পারি?"
+    ],
+    "lessonEn": "Death will come however long we look away from it; let its truth draw near gently now, and turn back to Allah while there is still time.",
+    "lessonBn": "যতই মুখ ফিরিয়ে রাখি, মৃত্যু আসবেই। তাই এখনই এই সত্যকে শান্ত মনে কাছে আসতে দিন, আর সময় থাকতে আল্লাহর দিকে ফিরে আসুন।"
   }
 };
 
