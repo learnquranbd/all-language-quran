@@ -19075,6 +19075,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:199": {
+    "sections": [
+      {
+        "h": {
+          "en": "Seven Words, Three Commands",
+          "bn": "সাত শব্দে তিন আদেশ"
+        },
+        "p": [
+          {
+            "en": "Khudhi al-'afwa wa'mur bi-l-'urfi wa a'rid 'ani al-jahilin: take what is given freely, enjoin what is good, and turn away from the ignorant. Seven Arabic words hold three commands. They follow a long argument with people who call on others besides Allah, and that argument ends in 7:198 with those who, when invited to guidance, do not hear. Al-Qurtubi says these three phrases contain the foundations of the Law in what is commanded and what is forbidden.",
+            "bn": "খুযিল আফওয়া ওয়ামুর বিল উরফি ওয়া আ'রিদ আনিল জাহিলীন: সহজে যা মেলে তা নাও, ভালো কাজের আদেশ দাও, আর মূর্খদের এড়িয়ে চলো। আরবিতে সাতটি শব্দ, তার ভেতরে তিনটি আদেশ। এর আগে লম্বা যুক্তিতর্ক চলেছে তাদের সঙ্গে, যারা আল্লাহ ছাড়া অন্যদের ডাকে। সেই আলোচনা ৭:১৯৮ আয়াতে থেমেছে তাদের কথায়, হেদায়েতের দিকে ডাকলেও যারা শোনে না। কুরতুবী বলেন, আদেশ আর নিষেধের ব্যাপারে শরীয়তের মূলনীতিগুলো এই তিনটি কথার মধ্যেই আছে।"
+          },
+          {
+            "en": "The command is singular, spoken to the Prophet ﷺ, but the commentators do not leave it with him alone. The Muyassar paraphrases: accept, O Prophet, you and your community. Qatada, in at-Tabari, calls these traits of character which Allah ordered for His Prophet ﷺ and guided him to. As-Sa'di says the verse gathers good conduct towards people. Al-Baghawi and al-Qurtubi both quote Ja'far as-Sadiq: no verse in the Qur'an gathers noble character more fully than this.",
+            "bn": "আদেশগুলো একবচনে, নবী ﷺ-কে বলা। কিন্তু তাফসীরকারেরা একে শুধু তাঁর মধ্যে আটকে রাখেন না। মুয়াসসারের ভাষায়: হে নবী, আপনি ও আপনার উম্মত গ্রহণ করুন। তাবারীতে কাতাদা বলেন, এগুলো এমন চরিত্র, আল্লাহ তাঁর নবী ﷺ-কে যার আদেশ দিয়েছেন এবং যার পথ দেখিয়েছেন। সা'দীর মতে, মানুষের সঙ্গে সুন্দর আচরণের কথা এ আয়াতে এক জায়গায় জমা হয়েছে। বাগাভী ও কুরতুবী দুজনেই জাফর আস-সাদিকের কথা আনেন: উন্নত চরিত্রের কথা এর চেয়ে পূর্ণভাবে এক জায়গায় এনেছে, কুরআনে এমন আর কোনো আয়াত নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Comes Without Strain",
+          "bn": "অনায়াসে যতটুকু মেলে"
+        },
+        "p": [
+          {
+            "en": "What is al-'afw here? The reading Ibn Kathir calls the best known takes it as the easy part of people's character. In Sahih al-Bukhari (4643) 'Abdullah ibn az-Zubayr (RA) says of the opening words: \"Allah sent it down only about people's character\" (our translation). These are a Companion's words, not the Prophet's ﷺ. At-Tabari has the same reading from his brother 'Urwa, and has Ibn az-Zubayr swear to take it from people for as long as he keeps their company.",
+            "bn": "এখানে আল-আফউ কী? ইবন কাসীর যে মতকে সবচেয়ে প্রসিদ্ধ বলেন, তাতে এর মানে মানুষের চরিত্রের সহজ দিকটুকু। সহীহ বুখারীতে (৪৬৪৩) আবদুল্লাহ ইবনুয যুবাইর (রাঃ) আয়াতের প্রথম অংশ সম্পর্কে বলেন: \"আল্লাহ এটি নাযিল করেছেন শুধু মানুষের চরিত্রের ব্যাপারেই\" (আমাদের অনুবাদ)। কথাটি একজন সাহাবীর, নবী ﷺ-এর নয়। তাবারী তাঁর ভাই উরওয়া থেকেও একই ব্যাখ্যা আনেন। ইবনুয যুবাইরের একটি কসমও আনেন: যত দিন মানুষের সঙ্গে থাকবেন, তাদের কাছ থেকে তিনি এটুকুই নেবেন।"
+          },
+          {
+            "en": "Mujahid adds a condition: from people's character and their deeds, without prying. Al-Baghawi unfolds that into ordinary acts, such as accepting an apology, pardoning, being easy with people and leaving off searching into things. Al-Qurtubi hears everyday Arabic behind the word: I took my due 'afwan safwan, that is, easily. The Muyassar gives the reason for stopping there: do not ask of people what is hard on them, so that they are not driven away.",
+            "bn": "মুজাহিদ একটা শর্ত জুড়ে দেন: মানুষের চরিত্র ও কাজ থেকে নিতে হবে, তবে খোঁজাখুঁজি না করে। বাগাভী কথাটাকে রোজকার কাজে নামিয়ে আনেন। যেমন কেউ ওজর দেখালে মেনে নেওয়া, ক্ষমা করা, মানুষের সঙ্গে সহজ হওয়া, সব বিষয় খুঁড়ে দেখা ছেড়ে দেওয়া। কুরতুবী শব্দটার পেছনে আরবদের মুখের ভাষা শোনেন: আমার পাওনা পেয়েছি আফওয়ান সাফওয়ান, মানে অনায়াসে। এটুকুতে থামার কারণ বলে দেয় মুয়াসসার: মানুষের কাছে এমন কিছু চাইবেন না যা তাদের জন্য কঠিন, নইলে তারা দূরে সরে যাবে।"
+          },
+          {
+            "en": "As-Sa'di works it out person by person. Do not burden people with what their natures will not allow. Thank each person for the good word or deed he meets you with, or for what falls short of that, and pass over their shortcomings. Do not look down on the young for his youth, the weak of mind for his weakness or the poor for his poverty. Ma'arif al-Qur'an applies it to worship: full humility in prayer is reached by few, so it is not to be demanded of everyone.",
+            "bn": "সা'দী একেকজন মানুষ ধরে কথাটা বুঝিয়ে দেন। যা মানুষের স্বভাবে কুলায় না, তার বোঝা তাদের উপর চাপাবেন না। যে যেটুকু ভালো কথা বা ভালো কাজ নিয়ে আপনার সামনে আসে, এমনকি তার চেয়ে কম কিছু হলেও, তার শুকরিয়া জানান, আর ত্রুটিগুলো ছেড়ে দিন। ছোটকে ছোট বলে, কম বুদ্ধির মানুষকে বুদ্ধির জন্য, গরিবকে অভাবের জন্য নিচু চোখে দেখবেন না। মাআরিফুল কুরআন কথাটা ইবাদতেও খাটায়: নামাযে পূর্ণ বিনয় অল্প মানুষেরই জোটে, তাই সবার কাছে তা দাবি করা যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Surplus Wealth, or Pardon",
+          "bn": "বাড়তি সম্পদ, নাকি ক্ষমা"
+        },
+        "p": [
+          {
+            "en": "A second group reads al-'afw as property. Through 'Ali ibn Abi Talha, Ibn 'Abbas (RA) explains: take what is spare for you of their wealth, and whatever they bring you, take it; this was before the duties of charity came down in Surah Bara'ah. As-Suddi says it is surplus wealth and that zakah abrogated it, and ad-Dahhak also dates it before the obligatory charity. Al-Baghawi describes it as what remains beyond a person's dependants and ties it to 2:219, where the answer about spending is this same word.",
+            "bn": "আরেক দল আল-আফউকে পড়েন সম্পদ অর্থে। আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) এর ব্যাখ্যা দেন: তাদের সম্পদের যা তোমার জন্য বাড়তি থাকে তা নাও, আর তারা যা-ই নিয়ে আসে, গ্রহণ করো। এটি সূরা বারাআহতে সদকার বিধান নাযিলের আগের কথা। সুদ্দী বলেন, এ হলো বাড়তি সম্পদ, আর যাকাত একে রহিত করেছে। দাহহাকও একে ফরয সদকার আগের সময়ে রাখেন। বাগাভীর বর্ণনায়, পরিবারের খরচের পর যা বেঁচে থাকে তা-ই এটি। তিনি একে ২:২১৯ আয়াতের সঙ্গে জোড়েন, যেখানে খরচের প্রশ্নের জবাবে এই শব্দটিই এসেছে।"
+          },
+          {
+            "en": "Others bring forward the word's other sense, pardon. Ma'arif al-Qur'an says some exegetes take the phrase as an order to pardon people's errors, and it finds one essence in both meanings: not demanding the highest standard from people, and not taking revenge for their wrongs. Al-Qurtubi mentions one more reading, without a name: that al-'afw is zakah itself, a little out of much. He calls it far-fetched and says the occasion of the verse rules it out.",
+            "bn": "অন্যরা শব্দটির আরেক অর্থ সামনে আনেন: ক্ষমা। মাআরিফুল কুরআন জানায়, কোনো কোনো মুফাসসির একে মানুষের ভুলত্রুটি মাফ করার আদেশ হিসেবে নিয়েছেন। দুই অর্থের সারকথা সেখানে একই: মানুষের কাছে সবচেয়ে উঁচু মান দাবি না করা, আর তাদের অন্যায়ের বদলা না নেওয়া। কুরতুবী কারও নাম না নিয়ে আরেকটি মত উল্লেখ করেন: আল-আফউ মানে খোদ যাকাত, কারণ তা অনেকের মধ্য থেকে সামান্য। মতটিকে তিনি কষ্টকল্পনা বলেন। তাঁর কথায়, আয়াতের উপলক্ষই একে নাকচ করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Read With Its Neighbours",
+          "bn": "আগে-পরের আয়াতের আলোয়"
+        },
+        "p": [
+          {
+            "en": "The setting decides the matter for at-Tabari too. He prefers the first reading, take what is easy from people's character and leave harshness towards them, and says the Prophet ﷺ was ordered this concerning the idolaters. Before the verse Allah taught him how to argue with them (7:195), and after it the talk returns to them (7:202 and 7:203). What stands between, he reasons, is better taken as teaching him how to live among them than as an order to collect charity from Muslims. Al-Qurtubi adds that noble character is what draws them to faith.",
+            "bn": "তাবারীর কাছেও ফয়সালা করে দেয় এই প্রেক্ষাপট। তিনি প্রথম মতটিই বেছে নেন: মানুষের চরিত্রের যা সহজ তা নাও, তাদের প্রতি কঠোরতা ছাড়ো। তাঁর মতে, নবী ﷺ-কে এ আদেশ দেওয়া হয়েছিল মুশরিকদের ব্যাপারে। আয়াতটির আগে আল্লাহ তাঁকে শিখিয়েছেন তাদের সঙ্গে কীভাবে যুক্তি দিতে হবে (৭:১৯৫), আর পরে কথা আবার তাদের দিকেই ফিরেছে (৭:২০২ ও ৭:২০৩)। তাই মাঝের কথাটিকে মুসলিমদের কাছ থেকে সদকা তোলার আদেশ ধরার চেয়ে তাদের সঙ্গে চলার আদব ধরাই তাঁর কাছে বেশি মানানসই। কুরতুবী যোগ করেন, উন্নত চরিত্রই তাদের ঈমানের দিকে টেনে আনে।"
+          },
+          {
+            "en": "Was the command later lifted? The commentators answer differently, and the answers stay theirs. Ibn Zayd, in at-Tabari, has the Prophet ﷺ turn away from the idolaters for ten years in Makkah, until the order of firmness abrogated the pardon. Al-Qurtubi names Ibn Zayd and 'Ata' for abrogation by the verse of the sword, which al-Baghawi reports too, and Mujahid and Qatada for a verse still in force. He calls the second view sound, citing 'Umar's story, told below. At-Tabari finds no proof of abrogation: the verse may also teach all Muslims how to live with people, where sternness has not become a duty.",
+            "bn": "আদেশটি কি পরে উঠে গেছে? তাফসীরকারেরা ভিন্ন ভিন্ন উত্তর দেন, আর উত্তরগুলো তাঁদেরই। তাবারীতে ইবন যায়দ বলেন, নবী ﷺ মক্কায় দশটি বছর মুশরিকদের এড়িয়ে চলেছেন, তারপর কঠোরতার আদেশ এসে সেই ক্ষমাকে রহিত করেছে। কুরতুবী জানান, ইবন যায়দ ও আতার মতে আয়াতটি তরবারির আয়াত দিয়ে রহিত, বাগাভীও এ কথা উল্লেখ করেন; আর মুজাহিদ ও কাতাদার মতে আয়াতটি বহাল। কুরতুবী দ্বিতীয় মতকেই সঠিক বলেন, দলিল উমর (রাঃ)-এর ঘটনা, যা সামনে আসছে। তাবারী রহিত হওয়ার কোনো প্রমাণ পান না। তাঁর কথায়, যেখানে কঠোরতা ওয়াজিব হয়নি, সেখানে মানুষের সঙ্গে কীভাবে চলতে হয়, আয়াতটি সব মুসলিমকেও তা শেখাতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Good Everyone Recognises",
+          "bn": "যে ভালো সবার চেনা"
+        },
+        "p": [
+          {
+            "en": "Wa'mur bi-l-'urf: and enjoin what is good. 'Urwa, as-Suddi and Qatada gloss al-'urf as al-ma'ruf, the recognised good, and Ibn Kathir notes that al-Bukhari does the same. Al-Qurtubi describes it as every good trait that minds approve and souls find rest in. 'Ata' names one thing: there is no god but Allah. At-Tabari will not narrow it. Whatever Allah commanded or encouraged belongs to it, he says, and since Allah singled out no part, the Prophet ﷺ was ordered to enjoin the whole.",
+            "bn": "ওয়ামুর বিল উরফ: আর ভালো কাজের আদেশ দাও। উরওয়া, সুদ্দী ও কাতাদা উরফের ব্যাখ্যা দেন মারুফ দিয়ে, মানে যে ভালো সবার চেনা। ইবন কাসীর জানান, বুখারীও তা-ই বলেছেন। কুরতুবীর বর্ণনায় এ হলো প্রতিটি সুন্দর গুণ, বুদ্ধি যাতে সায় দেয় আর মন যাতে শান্তি পায়। আতা একটি জিনিসের নাম নেন: লা ইলাহা ইল্লাল্লাহ। তাবারী অর্থটাকে ছোট করতে রাজি নন। আল্লাহ যা কিছুর আদেশ দিয়েছেন বা উৎসাহ দিয়েছেন, সবই এর মধ্যে পড়ে। আল্লাহ কোনো অংশ আলাদা করেননি, তাই নবী ﷺ-কে পুরোটারই আদেশ দিতে বলা হয়েছে।"
+          },
+          {
+            "en": "As-Sa'di lists what could reach people from you under this command: teaching something, encouraging a good deed, making peace between people, useful advice, a sound opinion, a warning against something ugly, or pointing someone to a benefit in religion or in worldly life. So taking people gently comes first in the verse, but it does not end in silence.",
+            "bn": "এই আদেশ মেনে আপনার কাছ থেকে মানুষের কাছে কী পৌঁছাতে পারে, সা'দী তার তালিকা দেন: কিছু শেখানো, ভালো কাজে উৎসাহ, মানুষের মধ্যে মিলমিশ করানো, কাজে লাগার মতো নসিহত, সঠিক মতামত, মন্দ কাজ থেকে বারণ, কিংবা দ্বীন বা দুনিয়ার কোনো উপকারের পথ দেখানো। আয়াতে মানুষকে সহজভাবে নেওয়ার কথা আগে এসেছে ঠিকই, কিন্তু আয়াত চুপ থাকায় গিয়ে শেষ হয়নি।"
+          },
+          {
+            "en": "Under al-'urf at-Tabari also relays a report in which the Prophet ﷺ asks Jibril (AS) what this verse means, and al-Baghawi, al-Qurtubi and Ibn Kathir carry it too. Ibn Kathir calls it mursal, that is, with a gap in its chain, and mentions other routes in Ibn Marduyah, so it is only named here. Al-Baghawi also brings 'A'isha's (RA) description of the Prophet ﷺ, who did not answer wrong with wrong; at-Tirmidhi graded it hasan sahih, and its wording is at 68:4.",
+            "bn": "উরফের ব্যাখ্যায় তাবারী একটি বর্ণনাও আনেন, যাতে নবী ﷺ জিবরীল (আঃ)-কে এ আয়াতের অর্থ জিজ্ঞেস করেন। বাগাভী, কুরতুবী ও ইবন কাসীরও সেটি এনেছেন। ইবন কাসীর একে মুরসাল বলেন, মানে সনদে ফাঁক আছে, আর জানান যে ইবন মারদুয়াহর কাছে এর অন্য সূত্রও আছে। তাই এখানে শুধু উল্লেখটুকু রইল। বাগাভী আয়িশা (রাঃ)-এর দেওয়া নবী ﷺ-এর বর্ণনাও আনেন, যিনি মন্দের জবাব মন্দ দিয়ে দিতেন না। তিরমিযী একে হাসান সহীহ বলেছেন। এর পুরো কথা আছে ৬৮:৪ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ignorance Shown in Behaviour",
+          "bn": "মূর্খতা যখন আচরণে"
+        },
+        "p": [
+          {
+            "en": "Wa a'rid 'ani al-jahilin: and turn away from the ignorant. Al-Baghawi first names Abu Jahl and his companions, then gives another explanation: when an ignorant person acts foolishly towards you, do not meet him with folly, as in 25:63, where the word of peace is a way of taking leave. The Muyassar says to turn away from quarrelling with the foolish. Al-Qurtubi places the moment: you have made the case to them and told them to do good, and they answer you with folly.",
+            "bn": "ওয়া আ'রিদ আনিল জাহিলীন: আর মূর্খদের এড়িয়ে চলো। বাগাভী প্রথমে আবু জাহল ও তার সঙ্গীদের নাম নেন, তারপর আরেকটি ব্যাখ্যা দেন: মূর্খ কেউ আপনার সঙ্গে অভদ্রতা করলে তার জবাব অভদ্রতা দিয়ে দেবেন না। যেমন ২৫:৬৩ আয়াতে, যেখানে সালাম কথাটা আসলে বিদায় নেওয়ার সালাম। মুয়াসসার বলে, নির্বোধদের সঙ্গে ঝগড়ায় জড়াবেন না। কুরতুবী সময়টা চিনিয়ে দেন: আপনি তাদের সামনে দলিল তুলে ধরেছেন, ভালো কাজের আদেশ দিয়েছেন, আর তারা জবাবে মূর্খতা করেছে। তখনই সরে আসা।"
+          },
+          {
+            "en": "At-Tabari says the order, though given to the Prophet ﷺ, trains all people to bear with whoever wrongs them or oversteps against them. He also sets a limit, and part of it is this: it does not mean turning away from someone who is ignorant of what he owes Allah. As-Sa'di is concrete. Harm from the ignorant cannot be avoided, so whoever hurts you in word or deed, do not hurt him, and whoever wrongs you, be just to him. Ma'arif al-Qur'an adds that ignoring such people does not mean ceasing to advise them.",
+            "bn": "তাবারী বলেন, আদেশটি নবী ﷺ-কে দেওয়া হলেও এতে সব মানুষের জন্য শিক্ষা আছে: যে জুলুম করে বা বাড়াবাড়ি করে, তাকে সয়ে নেওয়া। একটা সীমাও তিনি টানেন, যার একটি অংশ হলো: আল্লাহর প্রতি নিজের কর্তব্য যে জানে না, তার দিক থেকে মুখ ফিরিয়ে নেওয়া এর মানে নয়। সা'দীর কথা খুব বাস্তব। মূর্খের কাছ থেকে কষ্ট আসবেই, তাই কথায় বা কাজে যে আপনাকে কষ্ট দেয় তাকে কষ্ট দেবেন না, আর যে আপনার উপর জুলুম করে তার বেলায়ও ইনসাফ করুন। মাআরিফুল কুরআন যোগ করে, এড়িয়ে চলা মানে নসিহত বন্ধ করে দেওয়া নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Verse That Stopped 'Umar",
+          "bn": "যে আয়াতে উমর থেমে গেলেন"
+        },
+        "p": [
+          {
+            "en": "Sahih al-Bukhari shows the verse at work. Ibn 'Abbas (RA) narrated: \"'Uyaina bin Hisn bin Hudhaifa came and stayed with his nephew Al-Hurr bin Qais who was one of those whom 'Umar used to keep near him, as the Qurra' (learned men knowing Qur'an by heart) were the people of 'Umar's meetings and his advisors whether they were old or young. 'Uyaina said to his nephew, 'O son of my brother! You have an approach to this chief, so get for me the permission to see him.' Al-Hurr said, 'I will get the permission for you to see him.' So Al-Hurr asked the permission for 'Uyaina and 'Umar admitted him.\"",
+            "bn": "আয়াতটি বাস্তবে কীভাবে কাজ করে, সহীহ বুখারী তা দেখায়। ইবন আব্বাস (রাঃ) বর্ণনা করেন: \"উয়ায়না ইবন হিসন ইবন হুযায়ফা এসে তাঁর ভাতিজা হুর ইবন কায়সের কাছে উঠলেন। উমর যাঁদের নিজের কাছে রাখতেন, হুর ছিলেন তাঁদের একজন। কারণ কারীগণ (কুরআন মুখস্থ জানা আলিমগণ) ছিলেন উমরের মজলিসের লোক ও তাঁর পরামর্শদাতা, তাঁরা বয়স্ক হোন বা তরুণ। উয়ায়না ভাতিজাকে বললেন, 'ভাতিজা, এই আমিরের কাছে তোমার যাতায়াত আছে, আমার জন্য তাঁর সঙ্গে দেখা করার অনুমতি এনে দাও।' হুর বললেন, 'আপনার জন্য তাঁর সঙ্গে দেখা করার অনুমতি আমি এনে দেব।' এরপর হুর উয়ায়নার জন্য অনুমতি চাইলেন, আর উমর তাঁকে আসতে দিলেন।\""
+          },
+          {
+            "en": "The narration goes straight on: \"When 'Uyaina entered upon him, he said, 'Beware! O the son of Al-Khattab! By Allah, you neither give us sufficient provision nor judge among us with justice.' Thereupon 'Umar became so furious that he intended to harm him, but Al-Hurr said, 'O chief of the Believers! Allah said to His Prophet: \"Hold to forgiveness; command what is right; and leave (don't punish) the foolish.\" (7.199) and this (i.e. 'Uyaina) is one of the foolish.' By Allah, 'Umar did not overlook that Verse when Al-Hurr recited it before him; he observed (the orders of) Allah's Book strictly.\" (al-Bukhari 4642)",
+            "bn": "বর্ণনাটি এখান থেকেই এগিয়ে যায়: \"উয়ায়না তাঁর কাছে ঢুকে বললেন, 'সাবধান, হে খাত্তাবের ছেলে! আল্লাহর কসম, আপনি আমাদের যথেষ্ট দেন না, আমাদের মধ্যে ইনসাফের সঙ্গে বিচারও করেন না।' এতে উমর এত রেগে গেলেন যে তাঁকে আঘাত করতে চাইলেন। কিন্তু হুর বললেন, 'হে আমিরুল মুমিনীন! আল্লাহ তাঁর নবীকে বলেছেন: \"ক্ষমার পথ ধরো, ভালো কাজের আদেশ দাও, আর মূর্খদের ছেড়ে দাও (শাস্তি দিয়ো না)।\" (৭.১৯৯) আর ইনি (অর্থাৎ উয়ায়না) সেই মূর্খদের একজন।' আল্লাহর কসম, হুর যখন তাঁর সামনে আয়াতটি তিলাওয়াত করলেন, উমর তা উপেক্ষা করেননি; তিনি আল্লাহর কিতাব (কিতাবের নির্দেশ) কঠোরভাবে মেনে চলতেন।\" (বুখারী ৪৬৪২)"
+          },
+          {
+            "en": "The Arabic of the last lines is about stopping. Ma jawazaha: 'Umar (RA) did not go past the verse once it was recited to him, and he was waqqaf, a man who comes to a halt, at the Book of Allah. The narration does not weigh the complaint. It ends on the verse, and on the man who halted at it. That is all this reflection takes from the story: anger had already come, seven words were recited, and they were enough to stop at.",
+            "bn": "শেষ কথাগুলোর আরবি থেমে যাওয়ার ছবি আঁকে। মা জাওয়াযাহা: আয়াতটি শোনার পর উমর (রাঃ) তা পেরিয়ে আর এগোননি। আর তিনি ছিলেন ওয়াক্কাফ, আল্লাহর কিতাবের সামনে এসে যিনি থেমে যান। বর্ণনাটি অভিযোগের কোনো বিচার করে না। শেষ হয় আয়াতটি দিয়ে, আর তার সামনে থেমে যাওয়া মানুষটিকে দিয়ে। ঘটনাটি থেকে এখানে শুধু এটুকুই নেওয়া হলো: রাগ এসে গিয়েছিল, সাতটি শব্দ তিলাওয়াত করা হলো, আর থামার জন্য সেটুকুই যথেষ্ট ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Salim and the Small Bell",
+          "bn": "সালিম আর ছোট ঘণ্টা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir gives a quieter scene from Ibn Abi Hatim. Salim, the son of 'Abdullah ibn 'Umar (RA), passed a caravan with a bell on it and said that this was forbidden. We know better than you about this, the travellers answered; only the big bell is disliked, and there is no harm in one like this. Salim fell silent, and said: and turn away from the ignorant. The report comes without a grading. In it he says his word once and does not stay to win.",
+            "bn": "ইবন কাসীর ইবন আবী হাতিম থেকে আরও শান্ত একটি দৃশ্য আনেন। আবদুল্লাহ ইবন উমর (রাঃ)-এর ছেলে সালিম এক কাফেলার পাশ দিয়ে যাচ্ছিলেন, তাতে একটা ঘণ্টা বাঁধা ছিল। তিনি বললেন, এটা নিষেধ। কাফেলার লোকেরা বলল, এ ব্যাপারে আমরা আপনার চেয়ে ভালো জানি। অপছন্দ করা হয় শুধু বড় ঘণ্টা, এমন ছোটটিতে দোষ নেই। সালিম চুপ হয়ে গেলেন, আর পড়লেন: আর মূর্খদের এড়িয়ে চলো। বর্ণনাটির মান সম্পর্কে কিছু বলা নেই। এতে তিনি নিজের কথা একবার বলেন, জেতার জন্য দাঁড়িয়ে থাকেন না।"
+          },
+          {
+            "en": "Ibn Kathir also relays how some scholars divided people into two. From whoever does good, take what comes easily, and do not load him beyond his strength. Whoever does wrong, tell him what is right; if he persists, turn away, for that may turn back his scheming. The passage goes on to 23:96 and 41:34, and the reflection on 7:200 tells how the three belong together.",
+            "bn": "কোনো কোনো আলিম মানুষকে দুই ভাগ করেছেন, সে কথাও ইবন কাসীর আনেন। যে ভালো করে, তার কাছ থেকে সহজে যা আসে তা নিন, সাধ্যের বেশি চাপাবেন না। যে মন্দ করে, তাকে ভালোটা বলুন। তবু সে না থামলে সরে আসুন, হয়তো তাতেই তার চক্রান্ত ফিরে যাবে। এরপর সেখানে ২৩:৯৬ ও ৪১:৩৪ আয়াতের কথা আসে। এই তিনটি জায়গা কীভাবে একসঙ্গে মেলে, তা আছে ৭:২০০ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Name for Conduct, Not People",
+          "bn": "মানুষের নয়, আচরণের নাম"
+        },
+        "p": [
+          {
+            "en": "In al-Baghawi's second explanation and in the Muyassar the word points to conduct: folly in an answer, a quarrel. It describes what someone does in a moment. It is not a label to fix on a person or a people, and the verse, with everything reported about whom it first concerned, licenses nothing against any living person or community. Nor is bearing with rudeness a duty to stay silent about abuse or injustice. The verse itself puts enjoining what is good before turning away, and whoever is being harmed may speak and seek help.",
+            "bn": "বাগাভীর দ্বিতীয় ব্যাখ্যায় আর মুয়াসসারে শব্দটি আচরণের দিকে ইশারা করে: অভদ্র জবাব, ঝগড়া। মানুষ কোনো এক মুহূর্তে যা করে, শব্দটি তারই কথা বলে। এ কোনো মানুষ বা জাতির গায়ে সেঁটে দেওয়ার তকমা নয়। আয়াতটি, আর প্রথমে কাদের ব্যাপারে এসেছিল বলে যা কিছু বর্ণিত, তা জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছুরই অনুমতি দেয় না। অভদ্রতা সয়ে নেওয়া মানে নির্যাতন বা অন্যায় দেখে চুপ থাকার দায়ও নয়। আয়াত নিজেই এড়িয়ে চলার আগে ভালো কাজের আদেশ রেখেছে। যার উপর অন্যায় হচ্ছে, সে মুখ খুলতে পারে, সাহায্যও চাইতে পারে।"
+          },
+          {
+            "en": "The three commands can be tried in a single day. Accept the small apology someone manages, without searching behind it for what was left out. Say the good thing plainly, without needing to be thanked. When the answer is an insult, ask whether your reply would enjoin anything good or only keep the quarrel alive. Turning away is hardest while the anger is still warm, and the next verse, 7:200, says where to turn then.",
+            "bn": "তিনটি আদেশ এক দিনেই পরখ করে দেখা যায়। কেউ কষ্টেসৃষ্টে ছোট্ট করে মাফ চাইলে মেনে নিন, কী বাদ পড়ল তা খুঁজতে যাবেন না। ভালো কথাটা সোজাসুজি বলুন, ধন্যবাদের আশা না রেখে। জবাবে গালি এলে নিজেকে জিজ্ঞেস করুন, আমার উত্তরে কি কোনো ভালোর আদেশ থাকবে, নাকি শুধু ঝগড়াটাই বেঁচে থাকবে? রাগ গরম থাকতে সরে আসাই সবচেয়ে কঠিন। তখন কোন দিকে ফিরতে হবে, সে কথা বলে ঠিক পরের আয়াত, ৭:২০০।"
+          }
+        ]
+      }
+    ]
+  },
   "7:200": {
     "sections": [
       {

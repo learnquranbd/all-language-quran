@@ -61813,6 +61813,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Wish for the easier way if you need it, and tell Allah so; then hold on to His promise and leave the shape it takes to Him.",
     "lessonBn": "প্রয়োজন হলে সহজ পথটাই চান, আল্লাহকে সে কথা বলুনও। তারপর তাঁর প্রতিশ্রুতি আঁকড়ে ধরুন, আর তা কোন চেহারায় আসবে, সেটা তাঁর হাতে ছেড়ে দিন।"
+  },
+  "7:199": {
+    "reflectionEn": "Three short commands cover most of a day spent among people. Take what they can give without strain: the half-made apology, the help that came late, the kindness that was smaller than you hoped. Do not search behind it for what is missing. Then say what is good, plainly, because taking people gently is not the same as having nothing to tell them. And when someone answers with rudeness, let the quarrel go past you. The ignorance meant here is a way of behaving, so on a bad afternoon the word can fit me as easily as anyone else. None of this asks anyone to stay silent about abuse or injustice. It asks what I do with an insult once the good word has been said.",
+    "reflectionBn": "মানুষের সঙ্গে কাটানো একটা দিনের প্রায় সবটাই ধরা আছে ছোট তিনটি আদেশে। তারা অনায়াসে যেটুকু দিতে পারে, সেটুকু নিন: আধখানা করে চাওয়া মাফ, দেরিতে আসা সাহায্য, আশার চেয়ে ছোট কোনো ভালো ব্যবহার। তার পেছনে কী কম পড়ল, তা খুঁজতে যাবেন না। এরপর ভালো কথাটা সোজাসুজি বলুন, কারণ মানুষকে সহজভাবে নেওয়া মানে বলার কিছু না থাকা নয়। আর কেউ অভদ্রতা দিয়ে জবাব দিলে ঝগড়াটাকে পাশ দিয়ে চলে যেতে দিন। এখানে মূর্খতা মানে এক ধরনের আচরণ, তাই কোনো খারাপ বিকেলে শব্দটা আর দশজনের মতো আমার গায়েও লেগে যেতে পারে। নির্যাতন বা অন্যায় দেখে চুপ থাকতে কাউকে বলা হচ্ছে না। প্রশ্নটা হলো, ভালো কথাটা বলা হয়ে গেলে অপমানটা নিয়ে আমি কী করি।",
+    "pointsEn": [
+      "Whom am I still measuring by what they did not give, without having thanked them for what they did?",
+      "Whose excuse have I been examining lately, when I could simply have accepted it?",
+      "What good thing have I stopped saying because I was tired of not being heard?",
+      "The last time someone was rude to me, what did my reply add besides more noise?",
+      "When was I the one behaving ignorantly in a conversation, and who quietly let it pass?"
+    ],
+    "pointsBn": [
+      "কার বেলায় আমি এখনো মেপে চলেছি সে কী দেয়নি, অথচ যা দিয়েছে তার জন্য ধন্যবাদটুকু বলিনি?",
+      "ইদানীং কার অজুহাত আমি খুঁটিয়ে দেখছি, যা সহজেই মেনে নেওয়া যেত?",
+      "কেউ শোনে না বলে ক্লান্ত হয়ে কোন ভালো কথাটা বলা আমি ছেড়ে দিয়েছি?",
+      "শেষবার কেউ আমার সঙ্গে খারাপ ব্যবহার করার পর আমার জবাবে আওয়াজ বাড়ানো ছাড়া আর কী ছিল?",
+      "কোন আলাপে মূর্খের মতো আচরণটা আমিই করেছিলাম, আর কে চুপচাপ তা ছেড়ে দিয়েছিল?"
+    ],
+    "lessonEn": "Take from people what comes to them easily, keep saying what is good, and when someone answers with rudeness, leave the quarrel without repaying it.",
+    "lessonBn": "মানুষের কাছ থেকে সহজে যা আসে তা নিন, ভালো কথা বলা ছাড়বেন না, আর কেউ অভদ্রতা করলে বদলা না নিয়ে ঝগড়া থেকে সরে আসুন।"
   }
 };
 
