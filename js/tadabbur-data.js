@@ -59133,6 +59133,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When someone tells you to fear Allah, let the words reach you before your pride does: stop, look at what you are doing, and thank the one who spoke.",
     "lessonBn": "কেউ আল্লাহকে ভয় করতে বললে অহংকার জেগে ওঠার আগেই কথাটা মনে পৌঁছাতে দিন। থামুন, কী করছেন ভেবে দেখুন, আর যে বলল তাকে ধন্যবাদ দিন।"
+  },
+  "2:210": {
+    "reflectionEn": "The proofs have come, the call to enter has been made, and some people still hold back. The verse asks what they are waiting for: nothing is left but that Allah should come to them in canopies of cloud, and the angels, and the matter be decided. To accept the truth then, when no choice remains, is too late. I know a smaller form of that waiting. I call it being careful, or not being ready yet, and another year goes by. The closing words warn the one who delays and steady the one who was wronged: all matters are returned to Allah. No case is lost on the way to Him, and no one there is too strong to be judged.",
+    "reflectionBn": "প্রমাণ এসে গেছে, ভেতরে আসার ডাকও দেওয়া হয়েছে, তবু কেউ কেউ পিছিয়ে আছে। আয়াত জানতে চায়, তারা কীসের অপেক্ষায়? বাকি আছে শুধু এই: আল্লাহ তাদের কাছে আসবেন মেঘের ছাউনিতে, আসবেন ফেরেশতারাও, আর সবকিছুর ফয়সালা হয়ে যাবে। তখন আর বেছে নেওয়ার কিছু থাকবে না, তাই সে সময় সত্য মেনে নিতে গেলে বড্ড দেরি হয়ে যাবে। এমন অপেক্ষার ছোট একটা চেহারা আমি নিজের মধ্যেও চিনি। নাম দিই সাবধানতা, কিংবা বলি এখনো তৈরি হইনি। এভাবে আরও একটা বছর পার হয়ে যায়। আয়াতের শেষ কথাটা গড়িমসি করা মানুষকে সতর্ক করে, আর মজলুমের মনে জোর দেয়: সব বিষয় ফিরে যায় আল্লাহর কাছে। তাঁর কাছে পৌঁছানোর পথে কোনো মামলা হারায় না, আর সেখানে এমন শক্তিমান কেউ নেই যার বিচার হবে না।",
+    "pointsEn": [
+      "What am I still waiting for before I do what I already know Allah has asked of me?",
+      "Which of my delays do I describe as caution, when the proof reached me long ago?",
+      "If the matter were decided tonight, what would I wish I had settled this week, and with whom?",
+      "When a judgement here goes against me unfairly, do I remember where every matter is finally returned?",
+      "Where am I the strong one, whose position keeps others from asking me for their right?"
+    ],
+    "pointsBn": [
+      "আল্লাহ আমার কাছে কী চান তা জানা হয়ে গেছে, তবু সেটা করতে আমি আর কীসের অপেক্ষা করছি?",
+      "প্রমাণ বহু আগেই পৌঁছে গেছে, অথচ কোন গড়িমসিকে আমি এখনো সাবধানতা বলে চালাই?",
+      "আজ রাতেই যদি ফয়সালা হয়ে যেত, এ সপ্তাহে কার সঙ্গে কোন বিষয়টা মিটিয়ে ফেলিনি বলে আফসোস করতাম?",
+      "দুনিয়ার কোনো রায় অন্যায়ভাবে আমার বিপক্ষে গেলে আমি কি মনে রাখি, শেষ পর্যন্ত সব বিষয় কার কাছে ফেরে?",
+      "কোথায় আমিই সেই শক্তিমান, যার অবস্থানের কারণে অন্যরা নিজের হক চাইতে সাহস পায় না?"
+    ],
+    "lessonEn": "Do not wait for a proof that leaves you no choice; answer Allah while answering still counts, and remember that every matter, yours and theirs, goes back to Him.",
+    "lessonBn": "এমন প্রমাণের অপেক্ষায় থাকবেন না, যা এলে আর বেছে নেওয়ার কিছু থাকবে না। সাড়া দেওয়ার দাম থাকতেই আল্লাহর ডাকে সাড়া দিন, আর মনে রাখুন, আপনার হোক বা অন্যের, সব বিষয় ফেরে তাঁর কাছেই।"
   }
 };
 

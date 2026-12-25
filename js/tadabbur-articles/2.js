@@ -17607,6 +17607,178 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:210": {
+    "sections": [
+      {
+        "h": {
+          "en": "Asked Once Proof Has Come",
+          "bn": "প্রমাণের পরও যে অপেক্ষা"
+        },
+        "p": [
+          {
+            "en": "Hal yanzuruna: are they waiting? The verse opens with a question, but not one that asks for information. Al-Qurtubi says hal here carries denial: they are waiting for nothing except what comes next. At-Tabari glosses it the same way, ma yanzuruna, they do not wait. The verb comes from nazar, and both al-Qurtubi and al-Baghawi note that here it means intizar, waiting. So the question carries its own answer, and the answer is a warning.",
+            "bn": "হাল ইয়ানযুরূন: তারা কি অপেক্ষা করছে? আয়াত শুরু হয় প্রশ্ন দিয়ে, তবে কিছু জানতে চাওয়ার জন্য নয়। কুরতুবী বলেন, এখানকার হাল শব্দে অস্বীকারের অর্থ: এরপর যা আসছে, তা ছাড়া তারা আর কিছুরই অপেক্ষায় নেই। তাবারীও একইভাবে খুলে বলেন, মা ইয়ানযুরূন, তারা অপেক্ষা করছে না। ক্রিয়াটি এসেছে নাযার থেকে। কুরতুবী আর বাগাভী দুজনেই জানান, এখানে তার মানে ইনতিযার, অর্থাৎ অপেক্ষা। তাই প্রশ্নের ভেতরেই জবাবটা দেওয়া আছে, আর সেই জবাব এক সতর্কবাণী।"
+          },
+          {
+            "en": "It follows directly on two verses that have their own article. 2:208 calls the believers to enter silm wholly, and 2:209 warns those who slip after the clear proofs have come. Ma'arif al-Qur'an, treating 2:208 to 2:210 together, hears this verse question what it is worth to accept the truth at a time when accepting it no longer counts. Ibn Kathir calls it a threat, and as-Sa'di hears a threat that tears hearts from their places.",
+            "bn": "এর ঠিক আগে আছে দুটি আয়াত, যাদের আলোচনা আলাদা লেখায় হয়েছে। ২:২০৮ মুমিনদের ডাকে পুরোপুরি সিলমে প্রবেশ করতে, আর ২:২০৯ সাবধান করে তাদের, যারা স্পষ্ট প্রমাণ আসার পরও পা হড়কায়। মাআরিফুল কুরআন ২:২০৮ থেকে ২:২১০ একসঙ্গে আলোচনা করে। সেখানে এ আয়াতের প্রশ্নটা এমন: সত্য মেনে নেওয়ার যখন আর কোনো দাম থাকবে না, তখন মেনে কী লাভ? ইবন কাসীর একে হুমকি বলেন। সা'দী এতে শোনেন এমন কঠিন হুঁশিয়ারি, যাতে অন্তর নিজের জায়গা থেকে উপড়ে আসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Ones Holding Back",
+          "bn": "যারা পিছিয়ে থাকে"
+        },
+        "p": [
+          {
+            "en": "Who are they? At-Tabari opens with those who denied Muhammad ﷺ and what he brought. Summing up, he names those who refuse to enter silm wholly and follow the footsteps of Shaytan, and al-Baghawi says the same; al-Qurtubi keeps only the refusal to enter. Ibn Kathir names those who disbelieve in Muhammad ﷺ, and al-Muyassar the stubborn deniers after the clear proofs were established. As-Sa'di names those who strive to corrupt the land and cast Allah's command aside, which recalls the man in 2:205.",
+            "bn": "এরা কারা? তাবারী শুরু করেন তাদের দিয়ে, যারা মুহাম্মাদ ﷺ-কে আর তিনি যা এনেছেন তা অস্বীকার করেছে। শেষে সারকথায় তিনি বলেন তাদের কথা, যারা পুরোপুরি সিলমে ঢুকতে চায় না আর শয়তানের পায়ে পা মিলিয়ে চলে। বাগাভীর কথাও তাই। কুরতুবী রাখেন শুধু না ঢোকার অংশটুকু। ইবন কাসীরের মতে এরা মুহাম্মাদ ﷺ-কে অস্বীকারকারী। মুয়াসসারের ভাষায়, স্পষ্ট দলিল কায়েম হওয়ার পরও যারা জেদ ধরে কুফরি করে। সা'দী বলেন তাদের কথা, যারা জমিনে ফাসাদ ছড়াতে ছোটে আর আল্লাহর হুকুম ছুড়ে ফেলে। এতে মনে পড়ে ২:২০৫ আয়াতের লোকটিকে।"
+          },
+          {
+            "en": "What these descriptions share is a stance, not a name. The verse describes people who hold back after the proofs have reached them, and what lies ahead of them. It licenses nothing against any living person or community, and it gives no reader the right to decide who is among them. What it does hand every reader is the question itself. Proof reached me too. What am I waiting for?",
+            "bn": "বর্ণনাগুলোর মধ্যে যা মিল, তা এক ধরনের অবস্থান, কারও নাম নয়। প্রমাণ পৌঁছে যাওয়ার পরও যারা পিছিয়ে থাকে, আয়াত তাদের কথা বলে, আর বলে তাদের সামনে কী আছে। জীবিত কোনো মানুষ বা জনগোষ্ঠীর বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। কে এই দলে পড়ে, সে রায় দেওয়ার অধিকারও কোনো পাঠককে দেয় না। তবে প্রশ্নটা সে সবার হাতেই তুলে দেয়। প্রমাণ তো আমার কাছেও পৌঁছেছে। আমি তাহলে কীসের অপেক্ষায়?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Canopies of White Cloud",
+          "bn": "সাদা মেঘের ছাউনি"
+        },
+        "p": [
+          {
+            "en": "Fi zulalin mina al-ghamam: in canopies of cloud. Zulal, the commentators say, is the plural of zulla. Ghamam is, for both al-Qurtubi and al-Baghawi, thin white cloud, and they explain the name the same way: it is called ghamam because it yaghummu, it covers. Al-Baghawi adds Muqatil's comparison, something like a white mist. The words picture pale, fine coverings, in the plural, and stop there.",
+            "bn": "ফী যুলালিম মিনাল গামাম: মেঘের ছাউনিতে। তাফসীরকারেরা বলেন, যুলাল শব্দটি যুল্লার বহুবচন। কুরতুবী আর বাগাভী দুজনের কাছেই গামাম মানে পাতলা সাদা মেঘ। নামের কারণও দুজনে একভাবে বলেন: ইয়াগুম্মু মানে ঢেকে রাখে, আর এ মেঘ ঢেকে রাখে বলেই এর নাম গামাম। বাগাভী মুকাতিলের একটা তুলনাও আনেন: সাদা কুয়াশার মতো। আয়াতের শব্দ এটুকুই আঁকে, হালকা সাদা অনেকগুলো আবরণ, তারপর থেমে যায়।"
+          },
+          {
+            "en": "Mujahid, relayed by at-Tabari, al-Baghawi and Ibn Kathir, says this is not ordinary cloud: it was only ever given to the Children of Israel, when they wandered. The article on 25:25 follows that link further. Ibn Kathir also relays reports about veils and precious stones. They are only mentioned here, with no grading confirmed, and nothing is built on them.",
+            "bn": "মুজাহিদের একটি কথা তাবারী, বাগাভী ও ইবন কাসীর তিনজনই আনেন: এ সাধারণ মেঘ নয়। এমন মেঘ কেবল বনী ইসরাঈলই পেয়েছিল, যখন তারা পথ হারিয়ে ঘুরছিল। এই যোগসূত্রের বাকি কথা আছে ২৫:২৫ আয়াতের লেখায়। ইবন কাসীর পর্দা আর দামি পাথর নিয়ে কিছু বর্ণনাও আনেন। সেগুলোর মান এখানে নিশ্চিত করা যায়নি, তাই শুধু উল্লেখ করা হলো, এর উপর কিছু দাঁড় করানো হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Word, Two Endings",
+          "bn": "এক শব্দ, দুই রকম শেষ"
+        },
+        "p": [
+          {
+            "en": "Then the angels. All the reciters but Abu Ja'far, al-Baghawi says, read wal-mala'ikatu, joined to the Name of Allah: Allah comes, and the angels. Abu Ja'far read wal-mala'ikati, joined to the cloud, and al-Baghawi and al-Qurtubi explain it as with the angels, as the Arabs say the commander came in the army, meaning with it. Al-Akhfash, in al-Qurtubi, calls the first better, and at-Tabari prefers it because the Qur'an speaks elsewhere of the angels' own coming, in 89:22 and 6:158.",
+            "bn": "এরপর ফেরেশতাদের কথা। বাগাভী জানান, আবু জাফর ছাড়া সব কারী পড়েন ওয়াল মালাইকাতু, আল্লাহর নামের সঙ্গে জুড়ে: আল্লাহ আসবেন, আসবেন ফেরেশতারাও। আবু জাফর পড়েছেন ওয়াল মালাইকাতি, মেঘের সঙ্গে জুড়ে। বাগাভী ও কুরতুবী এর অর্থ করেন ফেরেশতাদের সঙ্গে। আরবরা যেমন বলে, সেনাপতি বাহিনীতে এলেন, মানে বাহিনী নিয়ে এলেন। কুরতুবীর উদ্ধৃতিতে আখফাশ প্রথম পাঠকে বেশি ভালো বলেন। তাবারীও সেটিই বেছে নেন, কারণ কুরআন ৮৯:২২ ও ৬:১৫৮ আয়াতেও ফেরেশতাদের নিজেদের আসার কথা বলেছে।"
+          },
+          {
+            "en": "Whose coming do the canopies belong to? At-Tabari reports two answers. Some joined the phrase to Allah's coming, with the angels coming too. Others, among them Abu al-'Aliyah and ar-Rabi', said the angels come in the canopies of cloud, while Allah comes as He wills. Ibn Kathir relays that answer and compares 25:25. At-Tabari prefers the first, leaning on a report raised to the Prophet ﷺ that is only mentioned here, its grading unconfirmed.",
+            "bn": "মেঘের ছাউনি তাহলে কার আসার সঙ্গে যুক্ত? তাবারী দুটি উত্তর জানান। কেউ কেউ কথাটি জুড়েছেন আল্লাহর আসার সঙ্গে, আর ফেরেশতারাও আসবেন। আবুল আলিয়া ও রাবীসহ অন্যরা বলেছেন, মেঘের ছাউনিতে আসবেন ফেরেশতারা, আর আল্লাহ আসবেন যেভাবে তিনি চান। ইবন কাসীর এই দ্বিতীয় কথাটি আনেন, সঙ্গে মিলিয়ে দেখান ২৫:২৫। তাবারী বেছে নেন প্রথমটি। এর জন্য তিনি ভর দেন নবী ﷺ-এর নামে আসা এক বর্ণনার উপর। তার মান নিশ্চিত করা যায়নি, তাই এখানে শুধু উল্লেখ করা হলো।"
+          },
+          {
+            "en": "And when? Qatadah, in at-Tabari, places the angels' coming at death, and al-Qurtubi relays it, then gives the other view, the Day of Resurrection, which he calls more evident. At-Tabari judges Qatadah's view mistaken. Ibn Kathir, al-Muyassar and Ma'arif al-Qur'an place the whole scene on that Day. Both times share one thing: neither waits for the person to feel ready.",
+            "bn": "কখন আসবেন? তাবারীতে কাতাদার কথা, ফেরেশতারা আসবেন মৃত্যুর সময়। কুরতুবীও কথাটি আনেন। তারপর তিনি অন্য মতটি জানান, কিয়ামতের দিন, আর একেই বেশি স্পষ্ট বলেন। তাবারী কাতাদার মতকে ভুল গণ্য করেন। ইবন কাসীর, মুয়াসসার ও মাআরিফুল কুরআন পুরো দৃশ্যটি রাখে কিয়ামতের দিনে। দুই সময়ের মধ্যে একটা মিল আছে। মানুষ কবে তৈরি হবে, তার জন্য কোনোটাই বসে থাকে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Let It Pass as It Came",
+          "bn": "যেমন এসেছে, তেমনই থাকুক"
+        },
+        "p": [
+          {
+            "en": "On the words that Allah should come to them, the commentators do not all say the same thing. What each says is reported here in his own name, and none is chosen. Al-Baghawi says the best course with this verse and others like it is to believe in its apparent wording, leave the knowledge of it to Allah, and hold that He is free of the marks of created things. The imams of the early generations, he says, went by this.",
+            "bn": "আল্লাহ তাদের কাছে আসবেন, এ কথা নিয়ে সব তাফসীরকার এক কথা বলেন না। এখানে যাঁর যা বক্তব্য, তাঁর নামেই রাখা হলো, কোনোটি বেছে নেওয়া হলো না। বাগাভীর মতে, এ আয়াত আর এমন অন্য আয়াতের বেলায় সবচেয়ে ভালো পথ হলো এর প্রকাশ্য কথায় ঈমান আনা, এর জ্ঞান আল্লাহর উপর ছেড়ে দেওয়া, আর বিশ্বাস রাখা যে সৃষ্টির সব চিহ্ন থেকে তিনি পবিত্র। তাঁর ভাষায়, সালাফের ইমামরা এ পথেই চলেছেন।"
+          },
+          {
+            "en": "He names Makhul, az-Zuhri, al-Awza'i, Malik, Ibn al-Mubarak, Sufyan ath-Thawri, al-Layth ibn Sa'd, Ahmad and Ishaq. Of this verse and those like it, he reports, they would say: let them pass as they came, without how. He adds a saying of Sufyan ibn 'Uyaynah: whatever Allah has described Himself with in His Book, its explanation is reciting it and staying silent over it, and no one may explain it but Allah and His Messenger.",
+            "bn": "তিনি নাম বলেন মাকহুল, যুহরী, আওযাঈ, মালিক, ইবনুল মুবারক, সুফিয়ান সাওরী, লাইস ইবন সা'দ, আহমাদ ও ইসহাকের। তিনি জানান, এ আয়াত আর এমন অন্য আয়াত নিয়ে তাঁরা বলতেন: যেমন এসেছে তেমনই চলতে দাও, কেমন করে সে প্রশ্ন ছাড়া। সুফিয়ান ইবন উয়ায়নার একটি কথাও বাগাভী আনেন। আল্লাহ তাঁর কিতাবে নিজের যে বর্ণনা দিয়েছেন, তার তাফসীর হলো তা পড়া আর তা নিয়ে চুপ থাকা। আল্লাহ ও তাঁর রাসূল ছাড়া আর কারও তা ব্যাখ্যা করার অধিকার নেই।"
+          },
+          {
+            "en": "At-Tabari reports a view close to this first among several: there is no description of it beyond what Allah gave of Himself, and no one may take on speaking about it except by a report from Him or from a messenger He sent. Al-Qurtubi relays from Ibn Abbas (RA), through Abu Salih, that this belongs to what is concealed and is not explained. Al-Baghawi has the same words from al-Kalbi.",
+            "bn": "তাবারী কয়েকটি মতের মধ্যে প্রথমেই আনেন এর কাছাকাছি একটি মত: আল্লাহ নিজের যে বর্ণনা দিয়েছেন, তার বাইরে এর আর কোনো বর্ণনা নেই। তাঁর কাছ থেকে বা তাঁর পাঠানো কোনো রাসূলের কাছ থেকে খবর ছাড়া এ নিয়ে কথা বলা কারও জন্য জায়েয নয়। কুরতুবী আবু সালিহের সূত্রে ইবন আব্বাস (রাঃ) থেকে আনেন: এটি সেই গোপন বিষয়ের একটি, যার ব্যাখ্যা করা হয় না। একই কথা বাগাভী আনেন কালবীর নামে।"
+          },
+          {
+            "en": "Others put it in their own words. Al-Muyassar says Allah comes in the manner that befits Him. As-Sa'di says such attributes are affirmed in a manner that befits His majesty and greatness, without likening and without distortion. Ma'arif al-Qur'an counts this among the mutashabihat, statements of hidden meaning: a person believes it is true and does not trouble over how, because the reality of His Being and attributes lies beyond human reason.",
+            "bn": "অন্যরা কথাটি নিজেদের ভাষায় বলেন। মুয়াসসার বলে, আল্লাহ আসবেন তাঁর শানের উপযুক্তভাবে। সা'দীর মতে, এমন সিফাত মেনে নিতে হয় আল্লাহর মহিমা ও বড়ত্বের উপযুক্তভাবে, কোনো তুলনা ছাড়া, কোনো বিকৃতি ছাড়া। মাআরিফুল কুরআন একে মুতাশাবিহাতের মধ্যে ধরে, অর্থাৎ যেসব কথার মর্ম গোপন। মানুষ বিশ্বাস করবে যে এটা সত্য, কীভাবে হবে তা নিয়ে মাথা ঘামাবে না। কারণ আল্লাহর সত্তা ও সিফাতের হাকীকত মানুষের বুদ্ধির নাগালের বাইরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Other Glosses, Left Side by Side",
+          "bn": "অন্য ব্যাখ্যা, পাশাপাশি রাখা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari goes on to further views without naming who held them; two are given here. Some said the meaning is that Allah's command comes, as people say of a ruling house, we fear they will come to us, meaning their rule. Others said His reward, reckoning and punishment come, and compared the plotting of night and day in 34:33. He does not say here which he prefers. His summary keeps the verse's own words: Allah comes to them in canopies of cloud and decides in their affair what He will decide.",
+            "bn": "তাবারী এরপর আরও কিছু মত আনেন, কারা বলেছেন তা না জানিয়ে। এখানে তার দুটি দেওয়া হলো। কেউ বলেছেন, অর্থ হলো আল্লাহর হুকুম আসবে। মানুষ যেমন কোনো শাসক বংশের কথা বলে, ভয় হয় ওরা আমাদের উপর এসে পড়বে, মানে তাদের শাসন। অন্যরা বলেছেন, আসবে তাঁর সওয়াব, হিসাব আর আযাব। এর নজির হিসেবে তাঁরা আনেন ৩৪:৩৩ আয়াতের রাত-দিনের চক্রান্ত। কোনটি তাঁর পছন্দ, তাবারী এখানে তা বলেন না। তাঁর সারকথায় থাকে আয়াতের নিজের শব্দ: আল্লাহ তাদের কাছে আসবেন মেঘের ছাউনিতে, আর তাদের ব্যাপারে যা ফয়সালা করার তা করবেন।"
+          },
+          {
+            "en": "Al-Qurtubi gives names. Al-Akhfash Sa'id read it as the coming of Allah's command and judgement, and az-Zajjaj as the coming of the reckoning and punishment He promised them, as in 59:2. Al-Qurtubi adds that the coming may refer to recompense, comparing 16:26, where Allah came at a people's building from its foundations. He also records that some kept silent about its interpretation while others interpreted it.",
+            "bn": "কুরতুবী নাম ধরে বলেন। আখফাশ সাঈদ একে পড়েছেন আল্লাহর হুকুম ও ফয়সালার আসা হিসেবে। যাজ্জাজ পড়েছেন সেই হিসাব ও আযাবের আসা হিসেবে, যার ওয়াদা আল্লাহ তাদের দিয়েছেন, ৫৯:২ আয়াতের মতো। কুরতুবী যোগ করেন, আসা বলতে প্রতিদানও বোঝাতে পারে। তুলনা করেন ১৬:২৬-এর সঙ্গে, যেখানে আল্লাহ এক দলের দালানে এসেছেন তার ভিত্তির দিক থেকে। তিনি এও লেখেন যে কেউ কেউ এর ব্যাখ্যায় চুপ থেকেছেন, আর কেউ কেউ ব্যাখ্যা করেছেন।"
+          },
+          {
+            "en": "These positions are not identical, and each stays here with the one who holds it. Yet al-Baghawi, al-Qurtubi and as-Sa'di, who say different things about the coming, are alike in one insistence: Allah is not like anything He created. Whichever gloss a reader has been taught, the verse tells the one who delays that a judgement is coming, and that it will not be put off for anyone's sake.",
+            "bn": "এ মতগুলো এক নয়, আর যাঁর যে মত, তাঁর কাছেই রেখে দেওয়া হলো। তবু আসার প্রসঙ্গে আলাদা কথা বলা বাগাভী, কুরতুবী ও সা'দী একটা জায়গায় একই রকম জোর দেন: আল্লাহ তাঁর কোনো সৃষ্টির মতো নন। পাঠক যে ব্যাখ্যাই শিখে থাকুন, যে দেরি করছে, আয়াত তাকে জানিয়ে দেয়: ফয়সালা আসছে, আর কারও খাতিরে তা পিছিয়ে যাবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Matter, Already Decided",
+          "bn": "ফয়সালা যখন হয়ে যায়"
+        },
+        "p": [
+          {
+            "en": "Wa-qudiya al-amr: and the matter is decided. At-Tabari explains it as judgement passed with justice among all creation. Al-Baghawi: the punishment has fallen due and the reckoning is over. Al-Qurtubi: the recompense has come to pass. Ibn Kathir describes a judgement between the first and the last, in which each is repaid for his deed, good for good and evil for evil. As-Sa'di fills the scene with scales set up, records opened and faces turned bright or dark.",
+            "bn": "ওয়া কুদিয়াল আমর: আর বিষয়টির ফয়সালা হয়ে যাবে। তাবারীর ব্যাখ্যা, সব সৃষ্টির মধ্যে ইনসাফের সঙ্গে রায় হয়ে যাবে। বাগাভী বলেন, আযাব অবধারিত হবে আর হিসাব শেষ হবে। কুরতুবীর কথায়, প্রতিদান ঘটে যাবে। ইবন কাসীর বলেন আগের ও পরের সবার মাঝে বিচারের কথা, যেখানে প্রত্যেকে তার আমলের বদলা পাবে, ভালোর বদলে ভালো, মন্দের বদলে মন্দ। সা'দী দৃশ্যটা ভরে দেন: দাঁড়িপাল্লা বসানো হবে, আমলনামা খোলা হবে, কারও মুখ উজ্জ্বল হবে, কারও মুখ কালো।"
+          },
+          {
+            "en": "Ibn Kathir sets two passages beside it. In 89:21 to 89:23 a person remembers on that Day, and the Qur'an asks how remembering will help him then. 6:158 puts the same question, and goes on to say that on the day some of His signs come, faith will not benefit a soul that had not believed before. As-Sa'di shows the wrongdoer biting his hands once he knows the truth of what he was upon. The waiting is over, and it has bought nothing.",
+            "bn": "ইবন কাসীর এর পাশে দুটি জায়গা রাখেন। ৮৯:২১ থেকে ৮৯:২৩ আয়াতে মানুষ সেদিন স্মরণ করবে, আর কুরআন জিজ্ঞেস করে, তখন স্মরণ করে তার কী লাভ হবে? ৬:১৫৮ আয়াতেও একই প্রশ্ন। সে আয়াত এরপর জানায়, তাঁর কিছু নিদর্শন যেদিন এসে যাবে, সেদিন আগে ঈমান না আনা মানুষের ঈমান আর কাজে আসবে না। সা'দী দেখান, জালিম নিজের আসল অবস্থা জেনে হাত কামড়াচ্ছে। অপেক্ষা ফুরিয়েছে, আর তাতে কিছুই মেলেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Strong and Weak, Same Court",
+          "bn": "একই আদালতে দুর্বল আর শক্তিমান"
+        },
+        "p": [
+          {
+            "en": "Wa-ila Allahi turja'u al-umur: and to Allah all matters are returned. Ibn 'Amir, Hamzah and al-Kisa'i, and Ya'qub in al-Baghawi's list, read tarji'u, matters return; the rest read turja'u, they are returned. Al-Qurtubi calls both good, with one meaning. At-Tabari dwells on the small word al-: it takes in all matters, not some and not others. Wherever a case was heard, it ends here.",
+            "bn": "ওয়া ইলাল্লাহি তুরজাউল উমূর: আর সব বিষয় আল্লাহর কাছেই ফেরানো হয়। ইবন আমির, হামযা ও কিসাঈ, আর বাগাভীর তালিকায় ইয়াকুবও, পড়েন তারজিউ, বিষয়গুলো ফিরে যায়। বাকিরা পড়েন তুরজাউ, ফিরিয়ে নেওয়া হয়। কুরতুবী দুটোকেই ভালো বলেন, অর্থ একই। তাবারী থামেন ছোট্ট আল শব্দটির কাছে। এতে সব বিষয়ই ঢুকে যায়, কিছু আছে আর কিছু নেই, এমন নয়। যে মামলার শুনানি যেখানেই হোক, শেষে তা ফেরে এখানে।"
+          },
+          {
+            "en": "Everything already begins with Him and returns to Him, at-Tabari says. The reason he gives for the verse saying so here lies in the courts of this world. People wrong each other, and some of His servants judge between them. One judge is unjust and another just; one is right and another mistaken. A ruling is carried out on one person and fails against another, because he is protected and strong.",
+            "bn": "তাবারী বলেন, সব বিষয়ের শুরু তো তাঁর কাছ থেকেই, শেষও তাঁর কাছে। তবু আয়াত এখানে আলাদা করে কথাটি বলে, আর তার কারণ তিনি দেখান দুনিয়ার বিচারের হালে। মানুষ একে অন্যের উপর জুলুম করে, আর তাদের মাঝে বিচার করে আল্লাহরই কিছু বান্দা। কোনো বিচারক জুলুম করে, কেউ ইনসাফ করে। কেউ ঠিক রায় দেয়, কেউ ভুল করে। একজনের উপর রায় কার্যকর হয়, আরেকজনের বেলায় আটকে যায়, কারণ তার জোর আছে, আড়াল আছে।"
+          },
+          {
+            "en": "So Allah told His servants that all of it comes back to Him. There, at-Tabari writes, each is given justice against each, no one can hold off His ruling, the weak and the strong, the poor and the rich stand equal, and wrong fades away. Al-Qurtubi adds that naming this with the Day of Resurrection points to the end of what kings held of these matters in the world. If your right was lost because the other side was stronger, your case is still open.",
+            "bn": "তাই আল্লাহ বান্দাদের জানিয়ে দিলেন, এসবের সবই ফিরে আসবে তাঁর কাছে। তাবারী লেখেন, সেখানে প্রত্যেকের হক প্রত্যেকের কাছ থেকে আদায় হবে, তাঁর রায় কেউ ঠেকাতে পারবে না, দুর্বল আর শক্তিমান, গরিব আর ধনী সমান হয়ে দাঁড়াবে, জুলুম মিলিয়ে যাবে। কুরতুবী যোগ করেন, কিয়ামতের সঙ্গে এ কথা বলার মধ্যে ইশারা আছে: দুনিয়ায় এসব বিষয়ের যতটুকু রাজাদের হাতে ছিল, তা শেষ। অন্য পক্ষের জোর বেশি বলে আপনার হক যদি মারা গিয়ে থাকে, আপনার মামলা এখনো খোলা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Six Things to Outrun",
+          "bn": "ছয়টি জিনিস আসার আগেই"
+        },
+        "p": [
+          {
+            "en": "None of the tafsirs consulted gives an occasion for this verse, and none names a hadith from the well-known collections as speaking about it. At-Tabari and Ibn Kathir bring a long narration about the standing on that Day, and Ibn Kathir brings others besides. They are only mentioned here, with no grading confirmed, and nothing is built on them.",
+            "bn": "যেসব তাফসীর দেখা হয়েছে, তার কোনোটিতেই এ আয়াত নাযিলের আলাদা প্রেক্ষাপট নেই। পরিচিত হাদীসগ্রন্থের কোনো হাদীস এ আয়াত নিয়ে এসেছে, এমন কথাও কেউ বলেন না। তাবারী ও ইবন কাসীর সেদিনের দাঁড়িয়ে থাকা নিয়ে দীর্ঘ এক বর্ণনা আনেন, ইবন কাসীর আরও কিছু আনেন। সেগুলোর মান নিশ্চিত করা যায়নি, তাই এখানে শুধু উল্লেখ করা হলো, এর উপর কিছু দাঁড় করানো হয়নি।"
+          },
+          {
+            "en": "A general narration, which none of them ties to this verse, meets its question from the other side. In Sahih Muslim (2947), Abu Huraira reported Allah's Messenger ﷺ having said: \"Hasten to do good deeds before six things happen: the rising of the sun from the west, the smoke, the Dajjal, the beast and (the death) of one of you or the general turmoil.\" Five of the six concern everyone. One concerns a single person, and it can come on any ordinary afternoon.",
+            "bn": "একটি সাধারণ হাদীস আছে, যা তাঁদের কেউ এ আয়াতের সঙ্গে জোড়েন না, কিন্তু আয়াতের প্রশ্নের জবাব দেয় অন্য দিক থেকে। সহীহ মুসলিমে (২৯৪৭) আবু হুরাইরা (রাঃ) বর্ণনা করেন, রাসূলুল্লাহ ﷺ বলেছেন: \"ছয়টি জিনিস ঘটার আগেই নেক আমলে দ্রুত এগিয়ে যাও: পশ্চিম দিক থেকে সূর্য ওঠা, ধোঁয়া, দাজ্জাল, সেই জন্তু, তোমাদের কারও একান্ত নিজের ব্যাপার (মৃত্যু), কিংবা সবাইকে জড়ানো বিপর্যয়।\" (আমাদের অনুবাদ) ছয়টির পাঁচটি সবার। একটি শুধু একজনের, আর তা আসতে পারে যেকোনো সাধারণ বিকেলে।"
+          },
+          {
+            "en": "Delay seldom calls itself refusal. It says I will start when things settle down, or when I feel surer. The prayer I keep meaning to guard, the debt I could pay this month, the apology I owe: in most of these the proof came long ago, and I am waiting only for an easier mood. The matter will be decided either way. What is still mine is to answer before it is, while an answer is still my own to give.",
+            "bn": "গড়িমসি সচরাচর নিজেকে অস্বীকার বলে পরিচয় দেয় না। বলে, একটু গুছিয়ে নিই, তারপর শুরু করব। কিংবা বলে, আরেকটু নিশ্চিত হয়ে নিই। যে নামাজ ঠিকমতো ধরব বলে ভাবছি, যে ঋণ এ মাসেই শোধ করা যেত, যার কাছে আমার মাফ চাওয়া বাকি, এর বেশির ভাগ ক্ষেত্রে প্রমাণ এসে গেছে বহু আগেই। আমি শুধু মনটা ঠিক হওয়ার অপেক্ষায় আছি। কিন্তু ফয়সালা হবেই। আমার হাতে আছে শুধু এটুকু, ফয়সালার আগে জবাব দেওয়া, যতক্ষণ জবাবটা আমার নিজের।"
+          }
+        ]
+      }
+    ]
+  },
   "2:212": {
     "sections": [
       {
