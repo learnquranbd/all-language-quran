@@ -19611,6 +19611,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:227": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Door Named Second",
+          "bn": "দ্বিতীয় দরজার নাম"
+        },
+        "p": [
+          {
+            "en": "Wa-in 'azamu t-talaqa fa-inna llaha sami'un 'alim: and if they resolve on divorce, then Allah is Hearing, Knowing. Its seven Arabic words cannot stand alone. The people it speaks of are the husbands of 2:226, who swore to keep away from their wives and were given four months. That verse held out the first door, if they return. This verse names the second. The oath's history and the main dispute, whether the husband is stopped at the term and made to choose or the term's passing is itself a divorce, are in the article on 2:226.",
+            "bn": "ওয়া ইন আযামুত তালাকা ফা-ইন্নাল্লাহা সামীউন আলীম: আর তারা যদি তালাকের সংকল্প করে, তবে আল্লাহ সর্বশ্রোতা, সর্বজ্ঞ। আরবিতে আয়াতটি সাতটি শব্দের, আর একে আলাদা করে পড়া যায় না। কথা হচ্ছে ২:২২৬ আয়াতের সেই স্বামীদের নিয়ে, যারা স্ত্রীর কাছে না যাওয়ার কসম খেয়েছিল আর যাদের ৪ মাস সময় দেওয়া হয়েছিল। ওই আয়াত প্রথম দরজাটা খুলে রেখেছে: যদি তারা ফিরে আসে। এ আয়াত বলছে দ্বিতীয় দরজার কথা। কসমের ইতিহাস আর মূল মতভেদ ২:২২৬-এর লেখায় আছে: মেয়াদ শেষে স্বামীকে থামিয়ে বেছে নিতে বলা হবে, নাকি মেয়াদ পার হওয়াটাই তালাক।"
+          },
+          {
+            "en": "The verse closes on two names, Hearing and Knowing, and several commentators build an argument on the pair. What is it that Allah hears at this point, and what does He know? For them the answer decides a point of law: a divorce verse that ends on hearing seems to expect that something was said. So the two words at its centre, resolve and divorce, come first below, and the argument over its ending comes after them.",
+            "bn": "আয়াতটি শেষ হয় দুটি নামে, সর্বশ্রোতা ও সর্বজ্ঞ। কয়েকজন তাফসীরকার এই জোড়ার উপর যুক্তি দাঁড় করান। এ জায়গায় আল্লাহ কী শোনেন, আর কী জানেন? তাঁদের কাছে এর উত্তরেই একটা বিধান ঠিক হয়। কারণ তালাকের আয়াত যখন শোনার কথায় শেষ হয়, তখন মনে হয় মুখে কিছু একটা বলা হয়েছে। তাই নিচে আগে আসবে আয়াতের মাঝের দুটি শব্দ, সংকল্প আর তালাক। শেষের নাম দুটি নিয়ে যুক্তি আসবে তার পরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Resolve Is a Knot",
+          "bn": "সংকল্প মানে মনের গিঁট"
+        },
+        "p": [
+          {
+            "en": "The verb is 'azamu. Al-Qurtubi explains 'azima as completing the binding of oneself to a thing, and quotes the linguist Shamir: resolve is what you have tied yourself to, of a matter you are going to do. He adds the phrase 'azamtu 'alayka, I bind you to do this, which he glosses as an oath. So the word sits close to the oath with which the passage began. These men tied themselves once, to stay away. Now the verse speaks of a second knot, and asks what it is tied to.",
+            "bn": "ক্রিয়াটি আযামূ। কুরতুবীর ব্যাখ্যায় আযীমা মানে কোনো বিষয়ে নিজেকে পুরোপুরি বেঁধে ফেলা। তিনি ভাষাবিদ শামিরের কথা আনেন: যে কাজ আপনি করবেনই, তার সঙ্গে মনকে যে গিঁটে বেঁধেছেন, সেটাই আযম। আযামতু আলাইকা কথাটাও তিনি আনেন, মানে তোমাকে এটা করতেই হবে। তাঁর ব্যাখ্যায় এ-ও এক ধরনের কসম। শব্দটা তাই সেই কসমেরই কাছাকাছি, যা দিয়ে এ প্রসঙ্গের শুরু। এই স্বামীরা একবার নিজেদের বেঁধেছিল দূরে থাকার কথায়। এবার আয়াত বলছে দ্বিতীয় এক গিঁটের কথা, আর প্রশ্ন হলো, সেটা কিসের সঙ্গে বাঁধা।"
+          },
+          {
+            "en": "When does such a resolve become real? Al-Baghawi answers that they make it real by carrying the divorce out, and at-Tabari glosses it as briefly: they resolved, and so divorced them. As-Sa'di looks at conduct. They refused to return, which showed that they no longer wanted their wives, and this, he says, can only be a resolve on divorce. On his account, if the husband gives the divorce himself the duty is met; if not, the judge compels him or acts in his place. The Muyassar likewise finds the resolve in persisting with the oath and staying away.",
+            "bn": "এমন সংকল্প কখন সত্যি হয়ে ওঠে? বাগাভীর উত্তর: যখন তারা তালাক দিয়ে সেটাকে বাস্তব করে। তাবারীর নিজের ব্যাখ্যাও এমনই ছোট: তারা তালাকের সংকল্প করল, তাই তালাক দিল। সা'দী দেখেন আচরণ। তারা ফিরে আসতে রাজি হলো না, আর তাতেই বোঝা গেল স্ত্রীদের তারা আর চায় না। তাঁর কথায়, এটা তালাকের সংকল্প ছাড়া আর কিছু হতে পারে না। তাঁর মতে, এরপর স্বামী নিজে তালাক দিলে দায়িত্ব পূরণ হলো। না দিলে বিচারক তাকে বাধ্য করবেন, নয়তো তার হয়ে কাজটা করবেন। মুয়াসসারও সংকল্পটা দেখে কসমে অটল থাকা আর দূরে থাকার মধ্যে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word for Letting Go",
+          "bn": "ছেড়ে দেওয়ার শব্দ"
+        },
+        "p": [
+          {
+            "en": "The second word is at-talaq. Al-Qurtubi calls it the untying of the knot of marriage and traces it to intilaq, going free. He collects the older uses. A ewe or she-camel is taliq when she is left in the pasture with no tether on her and no herdsman. A man may be held in prison talqan, without chains. He also records, as something said, a link with the talaq of a horse, the stretch it runs with nothing holding it back. In every picture, what was held is held no longer.",
+            "bn": "দ্বিতীয় শব্দ আত-তালাক। কুরতুবী একে বলেন বিয়ের গিঁট খুলে দেওয়া, আর এর মূল দেখান ইনতিলাক, অর্থাৎ ছাড়া পেয়ে চলা। তিনি শব্দটির পুরোনো ব্যবহারগুলো জড়ো করেন। যে ভেড়ী বা উটনীকে চারণভূমিতে ছেড়ে দেওয়া হয়েছে, গায়ে দড়ি নেই, সঙ্গে রাখালও নেই, তাকে বলে তালিক। কাউকে শিকল ছাড়া জেলে রাখা হলে বলা হয় তালকান। 'বলা হয়' কথাটি দিয়ে তিনি ঘোড়ার তালাকের সঙ্গেও মিল দেখান, মানে ঘোড়ার সেই দৌড়, যা কেউ আটকায় না। সব ছবিতেই যা বাঁধা ছিল, তা আর বাঁধা নেই।"
+          },
+          {
+            "en": "On that last link, the word came to be used of a wife because she is no longer kept from disposing of herself, after having been kept. He is explaining where a word came from, not measuring a woman against an animal; the point is the loosened rope. Put the verse's two words together and they pull in opposite directions: 'azm ties, talaq unties. What the husband binds himself to is a release. After an oath that held a woman in place, a divorce really given at least lets her go.",
+            "bn": "শেষের এই মিল ধরলে স্ত্রীর বেলায় শব্দটা এসেছে এ কারণে: এত দিন নিজের ব্যাপারে সিদ্ধান্ত নিতে তার বাধা ছিল, এখন আর নেই। তিনি একটা শব্দের উৎস বোঝাচ্ছেন, নারীকে পশুর সঙ্গে মাপছেন না। ছবিটার আসল কথা ঢিলে হয়ে যাওয়া দড়ি। আয়াতের দুটি শব্দ পাশাপাশি রাখলে দেখা যায়, তারা দুই দিকে টানে: আযম বাঁধে, তালাক খোলে। স্বামী এখানে নিজেকে যে কাজে বাঁধছে, তা হলো ছেড়ে দেওয়া। যে কসম একজন নারীকে আটকে রেখেছিল, তার পরে সত্যিকারের তালাক অন্তত তাকে মুক্তি দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Months Pass Without a Sound",
+          "bn": "মাস পেরোয় নিঃশব্দে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari lists the views at length, then says which is nearest to the plain sense of the Book: that of 'Umar, 'Uthman and 'Ali, that the return or the divorce comes after the four months, once the husband has been made to choose. His proof is the ending. \"It is known that the passing of the four months is not something heard; it is only something known\" (our translation). Had the resolve been only the end of the term, he argues, the verse would not have been sealed with Hearing, Knowing. Hearing goes with speech, so a divorce must have been spoken.",
+            "bn": "তাবারী মতগুলো বিস্তারিত সাজিয়ে তারপর বলেন, কিতাবের বাহ্যিক অর্থের সবচেয়ে কাছে কোনটা: উমার, উসমান ও আলী (রাঃ)-এর মত। ৪ মাস শেষে স্বামীকে থামিয়ে বেছে নিতে বলা হবে, ফেরা বা তালাক আসবে তার পরে। তাঁর দলিল আয়াতের শেষ অংশ। \"জানা কথা, চার মাস পার হওয়া শোনার জিনিস নয়, তা কেবল জানার জিনিস\" (আমাদের অনুবাদ)। তাঁর যুক্তি: সংকল্প যদি শুধু মেয়াদ ফুরোনোই হতো, তবে আয়াত 'সর্বশ্রোতা, সর্বজ্ঞ' দিয়ে শেষ হতো না। শোনার সম্পর্ক কথার সঙ্গে। কাজেই তালাকের কথা মুখে উচ্চারিত হতে হবে।"
+          },
+          {
+            "en": "Al-Baghawi gets there in two steps. The verse makes resolve a condition, so the end of the term alone does not divorce her. And it says Hearing, which calls for something heard, and speech is what is heard. Al-Qurtubi sets out the same reasoning on the side of Malik: no divorce falls unless one is pronounced after the term. Beside it he places the report of Abu Salih, who asked twelve Companions about a man who swears off his wife. All said that nothing falls on him until four months pass; then he is stopped, and returns or else divorces.",
+            "bn": "বাগাভী একই জায়গায় পৌঁছান দুই ধাপে। আয়াতে সংকল্পের শর্ত আছে, তাই শুধু মেয়াদ শেষ হলেই তালাক হয় না। আর আয়াত বলছে সর্বশ্রোতা, যার দাবি শোনার মতো কিছু থাকা, আর যা শোনা যায় তা তো কথাই। মালিকের পক্ষে কুরতুবী এই যুক্তিই তুলে ধরেন: মেয়াদের পরে নতুন করে তালাক না দিলে তালাক হয় না। পাশে তিনি রাখেন আবু সালিহের বর্ণনা। আবু সালিহ বারোজন সাহাবীকে ঈলাকারী স্বামীর কথা জিজ্ঞেস করেছিলেন। ১২ জনেরই এক কথা: ৪ মাস না যাওয়া পর্যন্ত তার উপর কিছু বর্তায় না। তারপর তাকে থামানো হবে, সে ফিরবে, নয়তো তালাক দেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Else Was Heard?",
+          "bn": "তাহলে শোনা হলো কী?"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi gives the other side's answer in Abu Hanifa's name: Hearing of the man's oath, and Knowing of his resolve, which the passing of four months has shown. There was speech to hear, on this reading, but it came at the start. At-Tabari reports the same idea from Ibn 'Abbas: the resolve on divorce is the passing of the four months. Yet by another chain he reports from Ibn 'Abbas that the ruler makes the man choose, either to return or to resolve and divorce. One name stands behind both readings.",
+            "bn": "অন্য পক্ষের উত্তর কুরতুবী আনেন আবু হানীফার নামে: আল্লাহ শুনেছেন লোকটির কসম, আর জানেন তার সংকল্প, ৪ মাস পার হওয়াতেই যা প্রকাশ পেয়েছে। এ পাঠে শোনার মতো কথা ছিল ঠিকই, তবে তা বলা হয়েছিল একেবারে শুরুতে। তাবারী ইবন আব্বাস (রাঃ) থেকে একই ভাবের কথা বর্ণনা করেন: তালাকের সংকল্প মানে চার মাস পার হওয়া। আবার আরেক সনদে তাঁর থেকেই আনেন, শাসক লোকটিকে বাধ্য করবেন, হয় ফিরবে, নয় সংকল্প করে তালাক দেবে। দুই পাঠের পেছনেই একজন মানুষের নাম।"
+          },
+          {
+            "en": "Ibn al-'Arabi, quoted by al-Qurtubi, traces the split to a phrase left unspoken in 2:226. If they return: after the four months end, or within them? Each school supplies its own words. He calls the two evenly balanced, and says the Companions held back over it for that reason. If the balance is even, al-Qurtubi answers, the Kufan view is stronger by analogy with a divorced woman's waiting: that too is a term Allah set, and when it runs out the tie is cut and the husband has no way to her except by her leave. And Allah knows best, he ends.",
+            "bn": "কুরতুবীর উদ্ধৃতিতে ইবনুল আরাবী মতভেদের গোড়া খুঁজে পান ২:২২৬ আয়াতের একটা না-বলা কথায়। যদি তারা ফিরে আসে: ৪ মাস শেষ হওয়ার পরে, নাকি তার ভেতরে? প্রত্যেক পক্ষ নিজের মতো করে ফাঁকটা পূরণ করে। তাঁর মতে দুই সম্ভাবনা সমান সমান, আর এ কারণেই সাহাবীরা এতে থমকে গেছেন। কুরতুবীর জবাব: পাল্লা সমান হলে কুফার আলেমদের মত কিয়াসে বেশি শক্তিশালী, কারণ তালাকের ইদ্দতও আল্লাহর বেঁধে দেওয়া মেয়াদ। সেটা ফুরোলে বন্ধন কেটে যায়, স্ত্রীর অনুমতি ছাড়া স্বামীর আর কোনো পথ থাকে না। শেষে তিনি বলেন, আল্লাহই ভালো জানেন।"
+          },
+          {
+            "en": "This article does not choose between them; which ruling governs a real marriage is for a qualified scholar who has heard the case. But look at what the two sides share. On the first reading a man decides by speaking. On the second he decides by letting the months run out. Neither reading leaves him free to say that he never decided anything. Silence, held long enough, is either brought before a judge and made to speak, or it is taken as the answer.",
+            "bn": "এ লেখা দুই মতের কোনোটা বেছে নেয় না। কোনো বাস্তব সংসারে কোন বিধান খাটবে, তা ঠিক করবেন যোগ্য আলেম, যিনি ঘটনাটা শুনেছেন। তবে দুই পক্ষের মিলটা খেয়াল করুন। প্রথম পাঠে মানুষ সিদ্ধান্ত নেয় মুখে বলে। দ্বিতীয় পাঠে সিদ্ধান্ত নেয় মাসগুলো পার হতে দিয়ে। 'আমি তো কিছুই ঠিক করিনি' বলার সুযোগ কোনো পাঠেই নেই। যথেষ্ট লম্বা নীরবতাকে হয় বিচারকের সামনে এনে কথা বলানো হবে, নয়তো নীরবতাটাই উত্তর বলে ধরা হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Names Chosen to Fit",
+          "bn": "যেখানে যে নাম মানায়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's argument reaches past the law to the way verses end. The verse of return, he notes, was not sealed with 'severe in punishment', since it was no place for a threat, but with Forgiving, Merciful, because it held a promise to the one who turns back to obeying Him. In the same way the verse that mentions something said ends on Him who hears speech and knows deeds: Hearing of their divorce if they divorce, Knowing of how they dealt with their wives, in what was lawful and what was forbidden.",
+            "bn": "তাবারীর যুক্তি বিধান ছাড়িয়ে পৌঁছে যায় আয়াত শেষ হওয়ার রীতিতে। তিনি দেখান, ফিরে আসার আয়াতটি 'আল্লাহ কঠিন শাস্তিদাতা' বলে শেষ হয়নি, কারণ সেটা ধমকের জায়গা ছিল না। শেষ হয়েছে ক্ষমাশীল, দয়ালু বলে, কারণ যে আনুগত্যে ফিরে আসে, তার জন্য সেখানে ছিল ওয়াদা। একইভাবে যে আয়াতে মুখের কথার প্রসঙ্গ আছে, তার শেষে এলেন তিনি, যিনি কথা শোনেন আর কাজ জানেন। তারা তালাক দিলে সে তালাক তিনি শোনেন। আর স্ত্রীদের সঙ্গে তারা কী আচরণ করেছে, কোনটা তাদের জন্য হালাল ছিল আর কোনটা হারাম, তা-ও তিনি জানেন।"
+          },
+          {
+            "en": "As-Sa'di hears a sharper note: in these names is a warning and a threat for whoever swears this oath meaning to harm his wife and make life hard for her. The Muyassar ends in the same key: Allah hears what they say, knows what they intend, and will repay them for it. The warning is tied to the wish to hurt, not to every marriage that ends. For the one who was hurt, the same two names can be read as comfort. What was said behind a closed door was heard, and what was never admitted is known.",
+            "bn": "সা'দীর কানে সুরটা আরও কড়া। তাঁর কথায়, এ দুই নামে সতর্কবাণী আর ধমক আছে তার জন্য, যে এমন কসম খায় স্ত্রীর ক্ষতি করতে আর তার জীবন কঠিন করে তুলতে। মুয়াসসারও একই সুরে শেষ করে: আল্লাহ তাদের কথা শোনেন, তাদের উদ্দেশ্য জানেন, আর এর প্রতিফল তিনি দেবেন। ধমকটা কষ্ট দেওয়ার ইচ্ছার সঙ্গে বাঁধা। যে সংসারই ভাঙে, তার সবার জন্য এটা নয়। যে কষ্ট পেয়েছে, সে এ দুই নামেই সান্ত্বনা খুঁজে পেতে পারে। বন্ধ দরজার আড়ালে যা বলা হয়েছিল, তা শোনা হয়েছে। যা কেউ কখনো স্বীকার করেনি, তা-ও জানা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Those Who Came Asking",
+          "bn": "যাঁরা প্রশ্ন নিয়ে এসেছিলেন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari hands down, with chains but no grading, scenes of people living under this ruling. In one, through ash-Sha'bi, a man told the judge Shurayh that four months had passed before he returned to his wife. Shurayh recited this verse and would add nothing. Masruq, when he heard, prayed for mercy on Shurayh, but said that if everyone answered like that, nobody would bring the man the relief he had come for. His own view was that it was an irrevocable divorce, and the man might propose to her again.",
+            "bn": "এ বিধানের মধ্যে জীবন কাটানো মানুষের কয়েকটি দৃশ্য তাবারী সনদসহ এনেছেন, তবে মান বলেননি। একটির সূত্র শা'বী। এক লোক কাযী শুরাইহকে জানাল, স্ত্রীর কাছে ফেরার আগেই ৪ মাস পেরিয়ে গেছে। শুরাইহ এ আয়াত পড়ে শোনালেন, আর একটি কথাও যোগ করলেন না। খবরটা মাসরূকের কানে গেলে তিনি শুরাইহের জন্য রহমতের দোয়া করলেন। তবে বললেন, সবাই এভাবে জবাব দিলে লোকটির সংকট কেউ দূর করত না, অথচ সে এসেছিল সেজন্যই। এরপর মাসরূক নিজের মত দিলেন: এটা বায়েন তালাক, লোকটি আবার বিয়ের প্রস্তাব দিতে পারে।"
+          },
+          {
+            "en": "In another, through 'Alqama, 'Abdullah ibn Unays had sworn off his wife and six months went by. Ibn Mas'ud told him to let her know that she now had charge of her own affair. He went and told her, and gave her a measure of silver as dower. On that view she had to be told, and asked. On the other side Sa'id ibn al-Musayyib tells a visitor from Iraq that four months do not separate the wife, nor even four years, though at-Tabari also reports from him that the term's end is a revocable divorce.",
+            "bn": "আরেকটির সূত্র আলকামা। আবদুল্লাহ ইবন উনাইস স্ত্রীর কাছে না যাওয়ার কসম খেয়েছিলেন, তারপর ৬ মাস কেটে যায়। ইবন মাসউদ (রাঃ) তাঁকে বললেন, স্ত্রীকে জানিয়ে দাও, তার ব্যাপার এখন তার নিজের হাতে। তিনি গিয়ে জানালেন, আর মোহর হিসেবে কিছু রুপা দিলেন। এ মতে স্ত্রীকে জানাতে হয়েছে, তার মত চাইতে হয়েছে। অন্য দিকে আছেন সাঈদ ইবনুল মুসাইয়িব। ইরাক থেকে আসা একজনকে তিনি বলেন, ৪ মাসে স্ত্রী আলাদা হয় না, ৪ বছরেও না। তবে তাবারী তাঁর থেকে এ-ও বর্ণনা করেন যে মেয়াদ ফুরোলে রাজঈ তালাক হয়।"
+          },
+          {
+            "en": "The sharpest voice is 'A'isha's. Al-Qasim ibn Muhammad heard her rebuke a husband who kept swearing off his wife for long stretches: would he not fear Allah, and did he not read this verse in al-Baqara? Al-Qasim understood that she held him sinful, though not parted from his wife. Abu d-Darda' is reported to have called it disobedience, in which the man remains until he returns or divorces. The people in these reports disagreed about what the end of the term does. But neither 'A'isha nor Abu d-Darda' treated keeping a wife waiting as a small thing.",
+            "bn": "সবচেয়ে তীক্ষ্ণ কণ্ঠ আয়েশা (রাঃ)-এর। এক স্বামী বারবার কসম খেত, লম্বা সময় স্ত্রীর কাছে যাবে না। কাসিম ইবন মুহাম্মাদ শুনেছেন, আয়েশা (রাঃ) তাকে ধমক দিচ্ছেন: সে কি আল্লাহকে ভয় করবে না, সূরা বাকারার এ আয়াতটা কি সে পড়ে না? কাসিম বুঝেছিলেন, তিনি লোকটিকে গুনাহগার মনে করছেন, তবে স্ত্রী থেকে বিচ্ছিন্ন মনে করছেন না। আবুদ দারদা (রাঃ) থেকে বর্ণিত, তিনি একে নাফরমানি বলেছেন, আর ফিরে আসা বা তালাক দেওয়া পর্যন্ত লোকটি সেই নাফরমানিতেই থাকে। মেয়াদ ফুরোলে কী হয়, তা নিয়ে এসব বর্ণনার মানুষদের মধ্যে মতভেদ আছে। কিন্তু স্ত্রীকে ঝুলিয়ে রাখাকে আয়েশা (রাঃ) বা আবুদ দারদা (রাঃ) কেউই ছোট ব্যাপার ভাবেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An End Without a Trap",
+          "bn": "ফাঁদহীন সমাপ্তি"
+        },
+        "p": [
+          {
+            "en": "Whose right is at stake? As-Sa'di reasons that the husband is compelled only because he has left undone something he owes. Ibn Zayd, in at-Tabari, sees it from the wife's side: the term is set when she brings her case to the ruler, and if she does not bring it, that is a right of hers which she has let be. On his reading, the claim is hers to make or to leave. What follows a divorce, the waiting and the taking back, belongs to 2:228.",
+            "bn": "এখানে হকটা কার? সা'দীর যুক্তি: স্বামীকে দুই পথের কোনো একটা নিতে বাধ্য করা হয় কেবল এ কারণে যে, যা তার উপর ওয়াজিব ছিল তা সে করেনি। তাবারীতে ইবন যায়দ দেখেন স্ত্রীর দিক থেকে। স্ত্রী শাসকের কাছে বিষয়টা তুললে মেয়াদ বেঁধে দেওয়া হয়। না তুললে, সেটা তারই হক, যা সে ছেড়ে দিয়েছে। তাঁর পাঠে দাবি তোলা বা না তোলা স্ত্রীর হাতে। তালাকের পরে কী হয়, ইদ্দত আর স্ত্রীকে ফিরিয়ে নেওয়ার সুযোগ, সেটা ২:২২৮ আয়াতের বিষয়।"
+          },
+          {
+            "en": "This should be said plainly. The verse describes how one deadlock ends, a husband's oath against his wife. It gives no husband leave to hold the word divorce over a marriage as a threat, gives no wife or relative a weapon to use against him, and gives no onlooker a verdict on anyone's home. Anyone caught in such a case needs a trustworthy scholar and, where there is harm, people who can protect them. The commentaries read here attach no saying of the Prophet ﷺ to this verse beyond the report of his month's oath, which the article on 2:226 quotes.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। একটি বিশেষ অচলাবস্থা কীভাবে শেষ হয়, আয়াত তা-ই বলছে: স্ত্রীর বিরুদ্ধে স্বামীর কসম। সংসারের মাথায় তালাক শব্দটা হুমকি হিসেবে ঝুলিয়ে রাখার অনুমতি এ আয়াত কোনো স্বামীকে দেয় না। কোনো স্ত্রী বা আত্মীয়ের হাতে স্বামীর বিরুদ্ধে অস্ত্রও তুলে দেয় না। বাইরের কাউকে অন্যের ঘর নিয়ে রায় দেওয়ার অধিকারও দেয় না। এমন অবস্থায় যিনি পড়েছেন, তাঁর দরকার বিশ্বস্ত আলেম, আর ক্ষতির আশঙ্কা থাকলে এমন মানুষ, যাঁরা তাঁকে রক্ষা করতে পারেন। এখানে পড়া তাফসীরগুলো এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস জুড়ে দেয়নি, তাঁর এক মাসের কসমের বর্ণনাটি ছাড়া। সেটি ২:২২৬-এর লেখায় উদ্ধৃত আছে।"
+          },
+          {
+            "en": "What stays with an ordinary reader is the pair of names. Before a heavy word is spoken, remember that it will be heard, and not by the other person alone. Before a silence stretches another week, remember that the reason for it is known. Some bonds are mended, and the verse before put that door first. Some do end. Whoever ends a bond before the Hearing, the Knowing has to be honest about it and leave no trap behind.",
+            "bn": "সাধারণ পাঠকের সঙ্গে থেকে যায় এই দুটি নাম। ভারী কোনো কথা মুখে আনার আগে মনে রাখা ভালো, কথাটা শোনা হবে, আর শুধু সামনের মানুষটিই তা শুনবেন না। নীরবতাকে আরও এক সপ্তাহ টেনে নেওয়ার আগে মনে রাখা ভালো, এর কারণটাও জানা আছে। কিছু সম্পর্ক জোড়া লাগে, আর আগের আয়াত সেই দরজাটাই আগে রেখেছে। কিছু সম্পর্ক সত্যিই শেষ হয়। যিনি সর্বশ্রোতা, সর্বজ্ঞ, তাঁর সামনে যে সম্পর্কের ইতি টানে, তাকে নিজের কাজের ব্যাপারে সৎ থাকতে হয়, আর পেছনে কোনো ফাঁদ রেখে যাওয়া চলে না।"
+          }
+        ]
+      }
+    ]
+  },
   "2:228": {
     "sections": [
       {

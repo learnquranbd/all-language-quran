@@ -59313,6 +59313,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Give something lawful today, gladly and for Allah, as a loan to the One who always repays, and remember that keeping it back will not widen your provision.",
     "lessonBn": "আজ হালাল সম্পদ থেকে কিছু দিন, খুশি মনে, শুধু আল্লাহর জন্য। এ ঋণ তাঁকে দেওয়া, যিনি অবশ্যই ফিরিয়ে দেন। আর মনে রাখুন, আটকে রাখলে রিজিক বাড়ে না।"
+  },
+  "2:227": {
+    "reflectionEn": "The verse before this one held open the door of return. This one names the other door in seven Arabic words: if they resolve on divorce, Allah is Hearing, Knowing. It neither praises the choice nor curses it. It sets a witness over it. A husband who swore to stay away has come to the end of his term, and the matter must be settled, by what he says or by what he keeps refusing to do. Hearing: words spoken in a closed room are heard. Knowing: the reason nobody voiced is known. Many hard things in a family are decided by no one saying anything at all. Do I let a silence do my deciding for me, and then tell myself I never chose?",
+    "reflectionBn": "আগের আয়াত ফিরে আসার দরজা খুলে রেখেছিল। এ আয়াত সাতটি আরবি শব্দে অন্য দরজাটির কথা বলে: তারা যদি তালাকের সংকল্প করে, তবে আল্লাহ সর্বশ্রোতা, সর্বজ্ঞ। এ সিদ্ধান্তের প্রশংসা এখানে নেই, অভিশাপও নেই। আছে একজন সাক্ষীর কথা। যে স্বামী দূরে থাকার কসম খেয়েছিল, তার মেয়াদ ফুরিয়েছে। এবার ফয়সালা হতে হবে, হয় তার মুখের কথায়, নয় যা সে করতে বারবার অস্বীকার করছে তা দিয়ে। তিনি শোনেন: বন্ধ ঘরে বলা কথাও শোনা হয়। তিনি জানেন: যে কারণটা কেউ মুখে আনেনি, তা-ও জানা আছে। সংসারের অনেক কঠিন ব্যাপার ঠিক হয়ে যায় কেউ কিছু না বলাতেই। আমিও কি নীরবতার হাতে সিদ্ধান্ত ছেড়ে দিই, আর পরে নিজেকে বোঝাই যে আমি তো কিছুই বেছে নিইনি?",
+    "pointsEn": [
+      "Is there a decision about someone close to me that I am making by silence, while telling myself I have not decided?",
+      "When I last said something final in anger, had I really settled it in my heart, or was I only reaching for the heaviest word?",
+      "Allah hears the words and knows the motive. In my last quarrel, which of the two would I least like to have examined?",
+      "Who is waiting on me for an answer, and what is my delay costing them?",
+      "If something has to end, how can I tell the other person plainly where they stand, and let them go with their dignity whole?"
+    ],
+    "pointsBn": [
+      "কাছের কারও ব্যাপারে আমি কি চুপ থেকেই একটা সিদ্ধান্ত নিয়ে ফেলছি, অথচ নিজেকে বলছি এখনো কিছু ঠিক করিনি?",
+      "শেষবার রাগের মাথায় যখন চূড়ান্ত কিছু বলে ফেলেছি, মনে মনে কি সত্যিই তা স্থির করেছিলাম, নাকি শুধু সবচেয়ে ভারী কথাটা খুঁজছিলাম?",
+      "আল্লাহ কথা শোনেন, উদ্দেশ্যও জানেন। আমার শেষ ঝগড়ায় এ দুটির কোনটা যাচাই হোক, তা আমি সবচেয়ে কম চাইব?",
+      "আমার একটা জবাবের অপেক্ষায় কে বসে আছে, আর আমার দেরির দাম তাকে কীভাবে দিতে হচ্ছে?",
+      "কোনো কিছু যদি শেষ করতেই হয়, মানুষটিকে কীভাবে পরিষ্কার জানাব সে কোথায় দাঁড়িয়ে আছে, আর কীভাবে তার সম্মান অটুট রেখে বিদায় দেব?"
+    ],
+    "lessonEn": "When a bond reaches its deciding point, decide honestly and without harm: every word you say is heard, and every reason you hide is known.",
+    "lessonBn": "কোনো সম্পর্ক সিদ্ধান্তের মুখে এসে দাঁড়ালে সৎভাবে, কারও ক্ষতি না করে সিদ্ধান্ত নিন। আপনার প্রতিটি কথা শোনা হয়, আর যে কারণ লুকিয়ে রাখেন, তা-ও জানা থাকে।"
   }
 };
 
