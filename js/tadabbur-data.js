@@ -61333,6 +61333,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When a wait grows longer than you expected, hold to what you were taught; and when people are left in your care, set things right and give corruption no help.",
     "lessonBn": "অপেক্ষা যখন ভাবনার চেয়ে লম্বা হয়, যা শিখেছেন তা আঁকড়ে থাকুন। আর মানুষ যখন আপনার দায়িত্বে থাকে, তাদের অবস্থা ঠিক করুন, ফাসাদে কোনো সাহায্য করবেন না।"
+  },
+  "7:127": {
+    "reflectionEn": "The magicians have fallen silent, and now the chiefs speak. Will you leave Musa (AS) and his people to spread corruption in the land, and to leave you and your gods? He had called people to the Lord of the worlds, and the court had a name ready for that: corruption. Pharaoh answers that the sons will be killed and the women kept, and that we are above them, subduing. He says nothing about Musa himself. When the truth cannot be reached, the blow falls on those who can be. Elsewhere the Qur'an uses those two words, above and subduing, for Allah over His servants. So what do I call the voice that disturbs my comfort? And whom do I stand over as if no one stood over me?",
+    "reflectionBn": "যাদুকরেরা চুপ হয়েছে, এবার মুখ খুলেছে সর্দারেরা। আপনি কি মূসা (আঃ) আর তাঁর কওমকে ছেড়ে দেবেন, যেন তারা যমীনে ফাসাদ করে, আর আপনাকে ও আপনার উপাস্যদের ছেড়ে দেয়? তিনি মানুষকে ডেকেছিলেন সারা জাহানের রবের দিকে। দরবার তার একটা নাম আগেই ঠিক করে রেখেছে: ফাসাদ। ফেরাউন জবাব দেয়, ছেলেদের মেরে ফেলা হবে, নারীদের রেখে দেওয়া হবে, আর আমরা তাদের উপরে, তাদের দাবিয়ে রেখেছি। খোদ মূসাকে নিয়ে সে কিছুই বলে না। সত্যের নাগাল না পেলে আঘাতটা পড়ে তাদের উপর, যাদের নাগাল পাওয়া যায়। এই দুটি শব্দ, উপরে থাকা আর দাবিয়ে রাখা, কুরআন অন্য জায়গায় বলে আল্লাহকে নিয়ে, যিনি তাঁর বান্দাদের উপরে। যে কথা আমার আরাম নষ্ট করে, আমি তাকে কী নামে ডাকি? আর কার উপর আমি এমনভাবে চেপে আছি, যেন আমার উপরে কেউ নেই?",
+    "pointsEn": [
+      "When a truth unsettles my comfort, what name do I give it so that I need not listen?",
+      "Have I ever stirred up someone with power against a person who was only doing good?",
+      "The last time I could not answer someone, did my anger land on somebody weaker?",
+      "Who lives or works under me, and do they feel my place over them as care or as weight?",
+      "What do I quietly serve in private that I would never admit to out loud?"
+    ],
+    "pointsBn": [
+      "কোনো সত্য আমার আরাম নষ্ট করলে আমি তার কী নাম দিই, যাতে আর শুনতে না হয়?",
+      "যে মানুষ শুধু ভালো কাজই করছিল, তার বিরুদ্ধে ক্ষমতাবান কাউকে কি আমি কখনো উসকে দিয়েছি?",
+      "শেষবার যখন কারও কথার জবাব দিতে পারিনি, আমার রাগ কি গিয়ে পড়েছিল দুর্বল কারও উপর?",
+      "ঘরে বা কাজে কে আমার অধীনে আছে? আমার জায়গাটা তারা যত্ন হিসেবে টের পায়, নাকি বোঝা হিসেবে?",
+      "আড়ালে আমি চুপচাপ কীসের গোলামি করি, যা মুখ ফুটে কখনো স্বীকার করব না?"
+    ],
+    "lessonEn": "Do not call good corruption because it unsettles you, and do not stand over anyone as if no one stood over you: above all His servants is Allah.",
+    "lessonBn": "ভালো কথা আপনাকে অস্থির করে বলে তাকে ফাসাদ নাম দেবেন না। আর কারও উপর এমনভাবে চেপে বসবেন না, যেন আপনার উপরে কেউ নেই: সব বান্দার উপরে আছেন আল্লাহ।"
   }
 };
 

@@ -11231,6 +11231,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:127": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Chiefs Break In",
+          "bn": "সর্দারেরা মুখ খোলে"
+        },
+        "p": [
+          {
+            "en": "The magicians' last words were a prayer, in 7:126. Then the court speaks. Wa-qala l-mala'u min qawmi Fir'awn: and the chiefs of Pharaoh's people said. The Muyassar calls them the leaders and great ones of his people. Of the verse's 21 Arabic words, eight are their question and seven are Pharaoh's answer, the last words this surah quotes from Pharaoh himself.",
+            "bn": "যাদুকরদের শেষ কথা ছিল দোয়া, ৭:১২৬ আয়াতে। এবার কথা বলে দরবার। ওয়া কালাল মালাউ মিন কাওমি ফিরআউন: আর ফেরাউনের কওমের সর্দারেরা বলল। মুয়াসসার বলে, এরা তার কওমের নেতা ও বড় বড় লোক। আয়াতটিতে আরবি শব্দ ২১টি। তার মধ্যে ৮টি সর্দারদের প্রশ্ন, ৭টি ফেরাউনের জবাব। এ সূরায় খোদ ফেরাউনের মুখের কথা হিসেবে এটিই শেষ।"
+          },
+          {
+            "en": "What moved them to speak? Ma'arif al-Qur'an says they had noticed something strange: all of Pharaoh's rage had fallen on the magicians, while against Musa and Harun (AS), his real opponents, he had not dared a word. As-Sa'di gives their tone: muhayyijina lahu, stirring him up to strike at Musa, claiming that what he had brought was falsehood and corruption. So the pressure runs upward, from court to throne. Their earlier counsel is in the reflection on 7:111.",
+            "bn": "তারা মুখ খুলল কেন? মাআরিফুল কুরআন বলে, একটা অদ্ভুত ব্যাপার তাদের চোখে পড়েছিল। ফেরাউনের সব রাগ গিয়ে পড়েছে যাদুকরদের উপর, অথচ আসল প্রতিপক্ষ মূসা ও হারূন (আঃ)-এর বিরুদ্ধে একটা কথা বলার সাহসও তার হয়নি। সা'দী ধরিয়ে দেন তাদের কথার সুর। তারা কথাটা বলছিল মুহাইয়িজীনা লাহু, মানে ফেরাউনকে উসকে দিয়ে, যেন সে মূসাকে আঘাত করে। তাদের দাবি, তিনি যা এনেছেন তা বাতিল ও ফাসাদ। চাপটা এখানে যাচ্ছে নিচ থেকে উপরে, দরবার থেকে সিংহাসনের দিকে। তাদের আগের পরামর্শের কথা আছে ৭:১১১ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Verb, Two Leavings",
+          "bn": "এক ক্রিয়ায় দুই ছাড়া"
+        },
+        "p": [
+          {
+            "en": "The question uses one verb twice. A-tadharu Musa: will you leave Musa? Wa-yadharaka: and he leaves you. Two leavings stand side by side, a king letting a man go his way and that man abandoning the king; this is a remark on the wording, not a commentator's. At-Tabari spells out the second: Musa gives up serving you, and worshipping you and your gods. As-Sa'di adds that he turns people away from following you.",
+            "bn": "প্রশ্নটার ভেতরে একই ক্রিয়া দুবার এসেছে। আতাযারু মূসা: আপনি কি মূসাকে ছেড়ে দেবেন? ওয়া ইয়াযারাকা: আর সে আপনাকে ছেড়ে দেবে। দুটি ছাড়া এখানে পাশাপাশি দাঁড়ানো। রাজা একজনকে নিজের মতো চলতে ছেড়ে দিচ্ছেন, আর সেই মানুষটি ছেড়ে যাচ্ছে খোদ রাজাকে। এটুকু শব্দ দেখে বলা, কোনো তাফসীরকারের কথা নয়। তাবারী দ্বিতীয়টি খুলে বলেন: মূসা আপনার খেদমত ছেড়ে দেবে, আপনার আর আপনার উপাস্যদের ইবাদতও ছেড়ে দেবে। সা'দী যোগ করেন, সে মানুষকে আপনার অনুসরণ থেকে ফিরিয়ে রাখে।"
+          },
+          {
+            "en": "What is the small word and doing here? At-Tabari gives two ways. In one it describes a state: will you leave them to corrupt, when he has already left you and your worship? In the other it is joined to the corrupting: will you leave them, so that they corrupt and he leaves you? At-Tabari prefers the first; Ibn Kathir reports both without choosing. Either way the complaint is the same: a king is losing his worshippers.",
+            "bn": "মাঝের ছোট্ট 'আর' শব্দটি এখানে কী কাজ করছে? তাবারী দুটি পথ দেখান। এক পথে এটি একটি অবস্থার কথা বলে: আপনি কি তাদের ফাসাদ করতে ছেড়ে দেবেন, অথচ সে আপনাকে আর আপনার ইবাদত আগেই ছেড়ে দিয়েছে? অন্য পথে এটি ফাসাদের সঙ্গে জোড়া: আপনি কি তাদের ছেড়ে দেবেন, যাতে তারা ফাসাদ করে আর সে আপনাকে ছেড়ে দেয়? তাবারীর পছন্দ প্রথমটি। ইবন কাসীর দুটিই উল্লেখ করেন, কোনোটি বেছে নেন না। যেভাবেই পড়া হোক, নালিশ একটাই: রাজার ইবাদত করার লোক কমে যাচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Worship Is Named Corruption",
+          "bn": "ইবাদতের নাম যখন ফাসাদ"
+        },
+        "p": [
+          {
+            "en": "Li-yufsidu fi l-ard: to cause corruption in the land. What did they accuse Musa (AS) of spoiling? At-Tabari: they would turn your servants and slaves against you, in your land of Egypt. Al-Baghawi: they meant calling people to oppose Pharaoh over his being worshipped. The Muyassar: changing people's religion, by worshipping Allah alone and leaving the worship of you and your gods. Al-Qurtubi: causing division and breaking up their unity. None of them mentions a theft or a killing. The charge is about worship and loyalty.",
+            "bn": "লিইউফসিদূ ফিল আরদ: যেন তারা যমীনে ফাসাদ করে। মূসা (আঃ)-এর বিরুদ্ধে নষ্ট করার অভিযোগটা তাহলে কী নিয়ে? তাবারীর ব্যাখ্যা: আপনার মিসরের যমীনে তারা আপনার খাদেম আর গোলামদের আপনার বিরুদ্ধে বিগড়ে দেবে। বাগাভীর মতে ফাসাদ বলতে তারা বুঝিয়েছিল মানুষকে ফেরাউনের ইবাদতের বিরুদ্ধে ডাকা। মুয়াসসার বলে, এক আল্লাহর ইবাদত দিয়ে মানুষের ধর্ম বদলে দেওয়া, আর আপনার ও আপনার উপাস্যদের ইবাদত ছেড়ে দেওয়া। কুরতুবীর কথায়, বিভেদ ঘটানো আর ঐক্য ভেঙে দেওয়া। এসব ব্যাখ্যার কোথাও চুরি নেই, খুন নেই। অভিযোগটা ইবাদত আর আনুগত্য নিয়ে।"
+          },
+          {
+            "en": "Ibn Kathir stops to exclaim: how strange! These people have come to fear corruption from Musa and his people! Truly Pharaoh and his people are the corrupters, but they do not perceive it. His sentence has the shape of 2:12, though he does not name it. In 2:11 people told not to cause corruption call themselves reformers, and 2:12 answers that they are the corrupters, but they do not perceive.",
+            "bn": "এখানে এসে ইবন কাসীর বিস্ময় চেপে রাখেননি। তিনি বলে ওঠেন, কী আশ্চর্য! এরাই কিনা এখন মূসা আর তাঁর কওমের ফাসাদের ভয় করছে! শোনো, ফেরাউন আর তার কওমই ফাসাদকারী, কিন্তু তারা টের পায় না। বাক্যটার গড়ন ২:১২ আয়াতের মতো, যদিও আয়াতটির নাম তিনি নেন না। ২:১১ আয়াতে যাদের ফাসাদ করতে মানা করা হয়, তারা বলে আমরা তো সংশোধনকারী। ২:১২ আয়াত জবাব দেয়, তারাই ফাসাদকারী, কিন্তু টের পায় না।"
+          },
+          {
+            "en": "As-Sa'di says what the chiefs were really complaining of: the call to Allah, to noble character and to good deeds. That is what sets a land right, he says, and what they themselves were upon was the corruption; but wrongdoers do not care what they say. In 7:103 the story of Musa (AS) opens with a call to see how the corrupters ended. 28:4 uses the word of Pharaoh himself, and in 10:91 it is said to him as he drowns. The name the court handed out came back to it.",
+            "bn": "সর্দারদের আসল আপত্তি কীসে ছিল, সা'দী তা বলেন। আপত্তি ছিল আল্লাহর দিকে ডাকায়, উন্নত চরিত্র আর ভালো আমলের দিকে ডাকায়। তাঁর কথায়, যমীনের সংশোধন তো এটাই, আর ফাসাদ হলো তারা নিজেরা যার উপর ছিল। তবে জালিমেরা কী বলছে তার পরোয়া করে না। ৭:১০৩ আয়াতে মূসা (আঃ)-এর কাহিনি শুরুই হয় এই ডাক দিয়ে: দেখো, ফাসাদকারীদের পরিণাম কেমন হয়েছিল। ২৮:৪ আয়াত শব্দটি বলে খোদ ফেরাউনকে নিয়ে, আর ১০:৯১ আয়াতে ডুবন্ত ফেরাউনকেই তা শোনানো হয়। দরবার যে নাম অন্যকে দিয়েছিল, তা ফিরে এল দরবারেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Worshipped, and Worshipping Too?",
+          "bn": "উপাস্য, নাকি উপাসকও?"
+        },
+        "p": [
+          {
+            "en": "Wa-alihataka: and your gods. Pharaoh told people he was their lord most high (79:24) and that he knew of no god for them but himself (28:38). So whose gods are these? One group says he was worshipped, and also worshipped something himself. Al-Hasan al-Basri said he had a god he worshipped in secret; in another report from him, a bead hung at his neck, and he bowed down to it. Sulayman at-Taymi, in al-Qurtubi, had heard that he worshipped cattle. As-Suddi relates from Ibn 'Abbas (RA) that the gods were cows: when they saw a beautiful one, Pharaoh ordered them to worship it.",
+            "bn": "ওয়া আলিহাতাকা: আর আপনার উপাস্যদের। ফেরাউন লোকদের বলেছিল, সে-ই তাদের সর্বোচ্চ রব (৭৯:২৪)। আরও বলেছিল, সে ছাড়া তাদের আর কোনো ইলাহ আছে বলে তার জানা নেই (২৮:৩৮)। তাহলে এই উপাস্যরা কার? একদল বলেন, তার ইবাদত করা হতো, আবার সে নিজেও ইবাদত করত। হাসান বসরী বলেন, তার এক উপাস্য ছিল, গোপনে সে তার ইবাদত করত। তাঁর আরেক বর্ণনায়, গলায় ঝোলানো একটি পুঁতিকে সে সিজদা করত। কুরতুবীর তাফসীরে সুলাইমান তাইমী বলেন, তিনি শুনেছেন ফেরাউন গরুর পূজা করত। সুদ্দী ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, উপাস্যগুলো ছিল গরু: সুন্দর কোনো গরু দেখলে ফেরাউন লোকদের তার ইবাদতের হুকুম দিত।"
+          },
+          {
+            "en": "Others place the gods with the people. As-Suddi, in al-Baghawi, says Pharaoh had taken idols for his people and ordered them to worship them, telling them: these are your gods, and I am their lord and yours. Az-Zajjaj, in al-Qurtubi, says he had small idols which his people worshipped to draw near to him, and so they were called his. The reflection on 79:24 has readings of this kind. A third view, in at-Tabari, also goes back to Ibn 'Abbas (RA): Pharaoh was worshipped and did not worship.",
+            "bn": "অন্যেরা বলেন, উপাস্যগুলো ছিল প্রজাদের। বাগাভীর তাফসীরে সুদ্দী বলেন, ফেরাউন তার কওমের জন্য মূর্তি ঠিক করে সেগুলোর ইবাদতের হুকুম দিয়েছিল। সে বলেছিল, এরা তোমাদের উপাস্য, আর আমি এদেরও রব, তোমাদেরও রব। কুরতুবীর তাফসীরে যাজ্জাজ বলেন, তার ছোট ছোট মূর্তি ছিল। ফেরাউনের নৈকট্য পেতে লোকেরা সেগুলোর পূজা করত, তাই সেগুলোকে তার বলা হয়েছে। ৭৯:২৪ আয়াতের আলোচনাতেও এ ধরনের ব্যাখ্যা আছে। তৃতীয় মতটি আছে তাবারীতে, সেটিও ইবন আব্বাস (রাঃ) পর্যন্ত পৌঁছায়: ফেরাউনের ইবাদত করা হতো, সে নিজে কারও ইবাদত করত না।"
+          },
+          {
+            "en": "Al-Qurtubi looks behind the claim. The phrase your gods, he says, rests on this: Pharaoh claimed lordship outwardly while knowing that he himself had a Lord. His evidence is what Pharaoh said when death came to him, in 10:90. Ma'arif al-Qur'an understands from the chiefs' words that he worshipped other gods even while claiming to be his people's god. These reports do not agree, and no one here brings a word of the Prophet ﷺ to decide between them, so they are left side by side.",
+            "bn": "কুরতুবী দাবিটার আড়ালে তাকান। তাঁর কথায়, 'আপনার উপাস্যদের' কথাটার ভিত্তি এই: ফেরাউন বাইরে রব হওয়ার দাবি করত, কিন্তু জানত যে তার নিজেরও একজন রব আছেন। প্রমাণ হিসেবে তিনি আনেন মৃত্যুর মুখে ফেরাউনের বলা কথা, যা আছে ১০:৯০ আয়াতে। মাআরিফুল কুরআন সর্দারদের কথা থেকে বোঝে, প্রজাদের ইলাহ হওয়ার দাবি করেও সে নিজে অন্য উপাস্যের পূজা করত। এসব বর্ণনা একটি আরেকটির সঙ্গে মেলে না। ফয়সালা করার মতো নবী ﷺ-এর কোনো কথা এখানে কেউ আনেননি। তাই মতগুলো পাশাপাশিই রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Old Order, Given Again",
+          "bn": "পুরোনো হুকুম, আবার"
+        },
+        "p": [
+          {
+            "en": "Qala sa-nuqattilu abna'ahum: he said, we will kill their sons. Al-Baghawi and al-Qurtubi note two readings. The people of the Hijaz read the lighter sa-naqtulu; al-Qurtubi names Nafi' and Ibn Kathir, the reader and not the commentator. The others double the middle letter, sa-nuqattilu, to show that the killing is many times over. Wa-nastahyi nisa'ahum: and we will keep their women alive. For service, the Muyassar explains; as-Sa'di says those left would be put to work for them. The reflection on 28:4 shows that this sparing was no mercy.",
+            "bn": "কালা সানুকাত্তিলু আবনাআহুম: সে বলল, আমরা তাদের ছেলেদের হত্যা করব। বাগাভী ও কুরতুবী এখানে দুটি কিরাআতের কথা জানান। হিজাযের কারিরা পড়েন হালকা করে, সানাকতুলু। কুরতুবী নাম নেন নাফি ও ইবন কাসীরের; ইনি কারি ইবন কাসীর, তাফসীরকার নন। বাকিরা মাঝের হরফে জোর দিয়ে পড়েন সানুকাত্তিলু, হত্যা যে বারবার তা বোঝাতে। ওয়া নাসতাহয়ী নিসাআহুম: আর তাদের নারীদের বাঁচিয়ে রাখব। মুয়াসসারের ব্যাখ্যায়, খেদমতের জন্য। সা'দী বলেন, বাকি যারা থাকবে তাদের কাজে খাটানো হবে। এই বাঁচিয়ে রাখা যে দয়া ছিল না, ২৮:৪ আয়াতের আলোচনায় তা দেখানো হয়েছে।"
+          },
+          {
+            "en": "Al-Baghawi reports from Ibn 'Abbas (RA) that Pharaoh had killed the sons of the Children of Israel in the year it was said that a child would be born who would take away his kingdom, and he kept on until Musa (AS) came with the message. Now he said: bring the killing back upon them; and they did. Ma'arif al-Qur'an remarks that the failure of the first order stood before his eyes, in the great crowd of Israelites present. For Ibn Kathir, both times the outcome was the opposite of what he wanted: Allah helped them against him, humbled him, and drowned him with his soldiers.",
+            "bn": "বাগাভী ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, এক বছর বলা হয়েছিল, এমন এক শিশু জন্মাবে যে ফেরাউনের রাজত্ব কেড়ে নেবে। সে বছর ফেরাউন বনী ইসরাঈলের ছেলেদের হত্যা করে, আর তা চালিয়ে যায় যতদিন না মূসা (আঃ) রিসালাত নিয়ে এলেন। এবার সে বলল, ওদের উপর হত্যা আবার ফিরিয়ে আনো। তারা তা-ই করল। মাআরিফুল কুরআন বলে, প্রথম হুকুমের ব্যর্থতা তার চোখের সামনেই ছিল: সেখানে হাজির বনী ইসরাঈলের বিশাল ভিড়। আর ইবন কাসীরের কথায়, দুবারই ফল হলো সে যা চেয়েছিল তার উল্টো: আল্লাহ তার বিরুদ্ধে তাদের সাহায্য করলেন, তাকে লাঞ্ছিত করলেন, আর সৈন্যদলসহ ডুবিয়ে দিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Name He Left Out",
+          "bn": "যে নাম সে নিল না"
+        },
+        "p": [
+          {
+            "en": "The chiefs had asked about Musa and his people. The answer covers the sons and the women, and leaves Musa out. Al-Qurtubi notices it: he did not say, we will kill Musa, because he knew he had no power over him. Ma'arif al-Qur'an puts it down to fear. The miracle had so frightened him that even while threatening the men of the Israelites, he could not utter a single word of threat against Musa and Harun (AS). In 40:26 he does speak of killing Musa (AS), but that belongs to that verse.",
+            "bn": "সর্দারেরা জিজ্ঞেস করেছিল মূসা আর তাঁর কওমকে নিয়ে। জবাবে আছে ছেলেদের কথা, নারীদের কথা, মূসার কথা নেই। কুরতুবীর চোখে তা ধরা পড়ে: সে বলেনি আমরা মূসাকে হত্যা করব, কারণ সে জানত মূসার উপর তার ক্ষমতা চলবে না। মাআরিফুল কুরআন এর পেছনে দেখে ভয়। মুজিযা তাকে এতটাই ভয় পাইয়ে দিয়েছিল যে বনী ইসরাঈলের পুরুষদের হুমকি দেওয়ার সময়েও মূসা ও হারূন (আঃ)-এর বিরুদ্ধে হুমকির একটা শব্দও সে মুখে আনতে পারেনি। ৪০:২৬ আয়াতে সে মূসা (আঃ)-কে হত্যার কথা তোলে ঠিকই, তবে সে আলোচনা ওই আয়াতের।"
+          },
+          {
+            "en": "As-Sa'di explains what the order was meant to do. The Children of Israel would be left, with Musa, in a state in which they could not grow, and Pharaoh's people would be safe from them, or so he claimed. Put together, these comments show someone who cannot reach the man who troubles him and turns on those he can reach. The boys had brought no sign and thrown no staff. Injustice often looks like this: the blow lands where it is easy, not where the quarrel is.",
+            "bn": "এ হুকুম দিয়ে কী চাওয়া হয়েছিল, সা'দী তা বলেন। মূসার সঙ্গে বনী ইসরাঈলকে এমন অবস্থায় রাখা হবে যে তারা আর বাড়তে পারবে না। ফেরাউনের দাবি, এতে তার লোকেরা তাদের ক্ষতি থেকে নিরাপদ থাকবে। কথাগুলো মিলিয়ে দেখলে মানুষটাকে চেনা যায়। যিনি তাকে অস্থির করেছেন তাঁর নাগাল সে পায় না, তাই ঝাঁপিয়ে পড়ে তাদের উপর, যাদের নাগাল পায়। ছেলেগুলো তো কোনো নিদর্শন আনেনি, কোনো লাঠিও ছোড়েনি। জুলুমের চেহারা প্রায়ই এমন: আঘাত পড়ে যেখানে মারা সহজ, ঝগড়া যেখানে সেখানে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Borrowed Words From a Throne",
+          "bn": "সিংহাসনের মুখে ধার করা শব্দ"
+        },
+        "p": [
+          {
+            "en": "Wa-inna fawqahum qahirun: and we are above them, subduing. Al-Baghawi glosses it with one word, prevailing. At-Tabari and the Muyassar explain it as being high over them by the force of kingship and power. Al-Qurtubi hears the purpose: Pharaoh was reassuring his people. As-Sa'di hears what the words contain: they have no way out of our rule. This, he says, is the utmost of Pharaoh's tyranny, insolence and cruelty. The surah's own reply comes in 7:128, and Musa (AS) speaks it to the oppressed, not to the throne: the earth belongs to Allah.",
+            "bn": "ওয়া ইন্না ফাওকাহুম কাহিরূন: আর আমরা তাদের উপরে, তাদের দাবিয়ে রেখেছি। বাগাভী একটি শব্দেই অর্থ করেন, বিজয়ী। তাবারী ও মুয়াসসারের ব্যাখ্যা: রাজত্ব আর ক্ষমতার জোরে আমরা তাদের উপরে। কুরতুবী শোনেন কথার উদ্দেশ্য: এ কথা বলে ফেরাউন নিজের লোকদের আশ্বস্ত করছিল। সা'দী শোনেন কথার ভেতরটা: আমাদের হুকুম থেকে তাদের বেরোনোর পথ নেই। তাঁর মতে ফেরাউনের জবরদস্তি, ঔদ্ধত্য আর নিষ্ঠুরতার চূড়ান্ত এটাই। সূরার নিজের জবাব আসে ৭:১২৮ আয়াতে। মূসা (আঃ) তা সিংহাসনকে নয়, মজলুমদের শোনান: যমীন আল্লাহর।"
+          },
+          {
+            "en": "The Qur'an sets the words above and subduer together in two other verses, and both speak of Allah. In 6:18 and 6:61 He is al-qahiru fawqa 'ibadihi, the subjugator over His servants. The word qahir, for one or for many, comes only in these three verses. The comparison is drawn here from the wording, not from the commentaries. 6:18 goes on: and He is the Wise, the Aware. Pharaoh's sentence ends on force alone. And where that verse says His servants, he can only say them. They were never his. The reflection on 6:18 explains the name.",
+            "bn": "উপরে থাকা আর দাবিয়ে রাখা, এ দুই শব্দ কুরআনে পাশাপাশি আছে আরও দুটি আয়াতে, আর দুটিই আল্লাহকে নিয়ে। ৬:১৮ ও ৬:৬১ আয়াতে তিনি আল-কাহিরু ফাওকা ইবাদিহী, নিজ বান্দাদের উপরে পরাক্রমশালী। কাহির শব্দটি একজনের জন্য হোক বা অনেকের জন্য, কুরআনে আসে শুধু এই তিনটি আয়াতে। তুলনাটা এখানে শব্দ দেখে করা, কোনো তাফসীর থেকে নেওয়া নয়। ৬:১৮ আয়াতে এরপর আছে: তিনি প্রজ্ঞাময়, সব খবর রাখেন। ফেরাউনের কথা ফুরিয়ে যায় জোরেই। ওই আয়াত বলে 'তাঁর বান্দাদের', আর ফেরাউন বলতে পারে শুধু 'তাদের'। তারা কোনোদিনই তার বান্দা ছিল না। নামটির অর্থ আছে ৬:১৮ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Court That Is Gone",
+          "bn": "যে দরবার আর নেই"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith of the Prophet ﷺ to this verse, and none gives an occasion for its revelation; its place is inside the story. The reports above are given as reports, each under its own name. What Pharaoh worshipped can be left open and nothing is lost, because the point of the verse does not rest on it.",
+            "bn": "এখানে দেখা তাফসীরগুলোর কোনোটি এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস যুক্ত করেনি, নাযিলের কোনো প্রেক্ষাপটও বলেনি। আয়াতটির জায়গা কাহিনির ভেতরেই। উপরের বর্ণনাগুলো এসেছে বর্ণনা হিসেবেই, যার যার নামে। ফেরাউন কীসের ইবাদত করত, প্রশ্নটা খোলা রাখলেও কিছু হারায় না, কারণ আয়াতের মূল কথা তার উপর দাঁড়িয়ে নেই।"
+          },
+          {
+            "en": "One thing needs saying plainly. The verse describes what the text describes: the chiefs of a court in the past, the king who answered them, and a cruel order against a people. It licenses nothing against any living person or community. No nation and no ruler of today is its subject, and it gives nobody the right to call another person Pharaoh. Real corruption exists, and 7:56 forbids it; what this verse shows is that the word can also be misused.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। আয়াতটি বর্ণনা করে কেবল সেটুকুই, যা এর ভাষায় আছে: অতীতের এক দরবারের সর্দারেরা, তাদের জবাব দেওয়া রাজা, আর একটি কওমের বিরুদ্ধে নিষ্ঠুর এক হুকুম। কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না। আজকের কোনো জাতি বা শাসক এর বিষয় নয়, আর কাউকে ফেরাউন ডাকার অধিকারও এটি কাউকে দেয় না। সত্যিকারের ফাসাদ আছে, ৭:৫৬ আয়াত তা নিষেধ করে। আয়াতটি শুধু দেখায়, শব্দটার অপব্যবহারও হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Do I Call It?",
+          "bn": "আমি একে কী নাম দিই?"
+        },
+        "p": [
+          {
+            "en": "The chiefs did not say, we do not want to worship Allah. They said, this man is ruining the land. Most of us do something smaller of the same kind. A friend reminds us of the prayer, and we call him extreme. A daughter says a deal is not honest, and we say she is making trouble. Before giving such a name, two things are worth asking: what was actually said, and was it true?",
+            "bn": "সর্দারেরা বলেনি, আমরা আল্লাহর ইবাদত করতে চাই না। তারা বলেছে, লোকটা দেশ নষ্ট করছে। আমরাও ছোট আকারে এমন করি। বন্ধু নামাজের কথা মনে করিয়ে দিলে বলি, সে বাড়াবাড়ি করছে। মেয়ে বলে এ লেনদেনে সততা নেই, আমরা বলি সে ঝামেলা পাকাচ্ছে। এমন নাম দেওয়ার আগে দুটি প্রশ্ন করা যায়: আসলে কী বলা হয়েছিল, আর কথাটা কি সত্য ছিল?"
+          },
+          {
+            "en": "The answer from the throne is a mirror too. Everyone stands over someone: a child, a worker, a person who owes them money. When we cannot win against one person, the anger often goes looking for another who cannot answer back. The verse can teach us to notice that moment. What stops the hand is remembering that Someone is above me too, and that the weaker person is His servant, not mine.",
+            "bn": "সিংহাসনের জবাবটাও এক আয়না। প্রত্যেকেই কারও না কারও উপরে: সন্তান, কর্মচারী, কিংবা যে আমার কাছে ঋণী। একজনের সঙ্গে না পারলে রাগটা প্রায়ই খুঁজে নেয় আরেকজনকে, যে পাল্টা জবাব দিতে পারে না। এ আয়াত সেই মুহূর্তটা চিনতে শেখায়। তখন হাত থামে, যদি মনে পড়ে আমার উপরেও একজন আছেন। আর দুর্বল মানুষটি তাঁরই বান্দা, আমার নয়।"
+          },
+          {
+            "en": "A short prayer can be made on the verse's theme; it is composed here and is not a transmitted du'a. O Allah, You are above all Your servants. Do not let me call Your guidance trouble because it unsettles me. Do not let me stir up anyone against a person who is doing good. Hold back my hand and my tongue from those weaker than I am. And a question to carry away: who has stopped telling me the truth, because of the name I gave it last time?",
+            "bn": "এ আয়াতের ভাব নিয়ে ছোট একটি দোয়া করা যায়। দোয়াটি এখানেই সাজানো, হাদীসে বর্ণিত নয়। হে আল্লাহ, আপনি আপনার সব বান্দার উপরে। আপনার হিদায়াত আমাকে অস্থির করে বলে যেন আমি তাকে ঝামেলা না ডাকি। যে ভালো কাজ করছে, তার বিরুদ্ধে যেন কাউকে উসকে না দিই। আমার চেয়ে দুর্বল মানুষদের বেলায় আমার হাত আর জিহ্বাকে সংযত রাখুন। আর সঙ্গে নেওয়ার প্রশ্ন: গতবার সত্য কথাকে যে নাম দিয়েছিলাম, তার কারণে কে আমাকে সত্য বলা ছেড়ে দিয়েছে?"
+          }
+        ]
+      }
+    ]
+  },
   "7:128": {
     "sections": [
       {
