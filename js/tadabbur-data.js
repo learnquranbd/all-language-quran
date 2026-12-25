@@ -66327,6 +66327,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "A sharp mind is not enough while the heart leaves its oldest habits unquestioned; look honestly at what you have always done, and let nothing stand between you and Allah.",
     "lessonBn": "মন যত ধারালোই হোক, পুরোনো অভ্যাসকে প্রশ্ন না করলে তা যথেষ্ট নয়; বরাবর যা করে আসছেন তা সৎভাবে যাচাই করুন, আর আপনার ও আল্লাহর মাঝখানে কিছুকে দাঁড়াতে দেবেন না।"
+  },
+  "75:18": {
+    "reflectionEn": "Allah has just promised the Prophet ﷺ that gathering the Qur'an in his heart, and its reciting, are His to carry. Then comes one thing for him to do: when We have recited it, follow its recitation. Jibril (AS) recites, and the words are heard to their end. What does following mean? For some it is to listen, and then to recite just as one was taught. For others it is to live by what was heard, keeping to what it allows and leaving what it forbids. A voice can be followed with the ear, with the tongue, and with a day's choices. When the Qur'an is recited near me, how far do I follow it? Does it stop at my ears, or does it reach what I do next?",
+    "reflectionBn": "আল্লাহ একটু আগেই নবী ﷺ-কে কথা দিয়েছেন, তাঁর অন্তরে কুরআন জমা করা আর তা পড়ানোর ভার আল্লাহর নিজের। এরপর তাঁর জন্য রইল একটি কাজ: আমি যখন তা পাঠ করি, তখন সে পাঠের অনুসরণ করুন। জিবরীল (আঃ) পড়েন, আর কথাগুলো শোনা হয় শেষ পর্যন্ত। কিন্তু অনুসরণ মানে কী? কারও কাছে এর মানে মন দিয়ে শোনা, তারপর যেমন শেখানো হয়েছে ঠিক তেমন করে পড়া। কারও কাছে এর মানে যা শোনা হলো তা মেনে চলা: যা হালাল তা ধরে রাখা, যা হারাম তা ছেড়ে দেওয়া। তিলাওয়াতের অনুসরণ তাই কান দিয়ে হয়, মুখ দিয়ে হয়, আবার সারা দিনের ছোট-বড় সিদ্ধান্ত দিয়েও হয়। আমার পাশে যখন কুরআন পড়া হয়, আমি কত দূর পর্যন্ত তার পেছনে যাই? তা কি কানেই থেমে যায়, নাকি আমার পরের কাজটা পর্যন্ত পৌঁছায়?",
+    "pointsEn": [
+      "When I listen to a recitation, at what point does my attention leave, and what does it leave for?",
+      "Do I recite as I was taught, or has a habit of my own crept in without my noticing?",
+      "Which command have I heard most often in the Qur'an and followed least?",
+      "When someone begins to speak, do I decide whether I agree before I have heard the end?",
+      "What did I hear recited this week that could change a choice I make today?"
+    ],
+    "pointsBn": [
+      "তিলাওয়াত শোনার সময় ঠিক কোথায় এসে আমার মন সরে যায়, আর সরে যায় কিসের দিকে?",
+      "যেমন শিখেছি, আমি কি তেমন করেই পড়ি, নাকি অজান্তে নিজের কোনো অভ্যাস ঢুকে পড়েছে?",
+      "কুরআনের কোন আদেশ সবচেয়ে বেশি শুনেছি, অথচ সবচেয়ে কম মেনেছি?",
+      "কেউ কথা শুরু করলে শেষটা শোনার আগেই কি আমি ঠিক করে ফেলি, একমত হব কি না?",
+      "এ সপ্তাহে শোনা কোন আয়াত আজকের একটা সিদ্ধান্ত বদলে দিতে পারে?"
+    ],
+    "lessonEn": "Hear the Qur'an through to the end, recite it as you were taught, and then let what you heard decide what you do next.",
+    "lessonBn": "কুরআন শেষ পর্যন্ত মন দিয়ে শুনুন, যেমন শিখেছেন তেমন করে পড়ুন, তারপর যা শুনলেন তা-ই ঠিক করুক আপনার পরের কাজ।"
   }
 };
 

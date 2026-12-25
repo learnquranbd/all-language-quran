@@ -1187,6 +1187,142 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "75:18": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Task Between Two Promises",
+          "bn": "দুই প্রতিশ্রুতির মাঝে একটি কাজ"
+        },
+        "p": [
+          {
+            "en": "Fa-idha qara'nahu fattabi' qur'anahu: so when We have recited it, then follow its recitation. The verse stands between two promises. In 75:17 Allah takes upon Himself the gathering of the Qur'an in the Prophet's heart and its reciting, and in 75:19 He takes upon Himself its clarification. This verse, set between them, asks something of the Prophet ﷺ himself. The reflection on 75:17 tells of the moving lips and of the two accounts of the hurry that these verses answer, so that story is not told again here.",
+            "bn": "ফাইযা কারা'নাহু ফাত্তাবি' কুরআনাহ: আমি যখন তা পাঠ করি, তখন সে পাঠের অনুসরণ করুন। আয়াতটির দুই পাশে দুটি প্রতিশ্রুতি। ৭৫:১৭ আয়াতে আল্লাহ নবী ﷺ-এর অন্তরে কুরআন জমা করা আর তা পড়ানোর দায়িত্ব নিজে নিয়েছেন। ৭৫:১৯ আয়াতে নিয়েছেন তা স্পষ্ট করে দেওয়ার দায়িত্ব। মাঝখানের এ আয়াতে একটি কাজ চাওয়া হয়েছে নবী ﷺ-এর নিজের কাছে। ঠোঁট নাড়ানোর ঘটনা, আর যে তাড়াহুড়োর জবাবে এ আয়াতগুলো তার দুই ব্যাখ্যা, আছে ৭৫:১৭ আয়াতের আলোচনায়। এখানে তা আবার বলা হলো না।"
+          },
+          {
+            "en": "What remains is the verse's own pair of verbs. Who is reciting, when Allah says We have recited it? And what does it mean to follow a recitation: to listen to it, to repeat it, or to live by it? The early commentators did not all answer the second question alike. At-Tabari, who gathered their reports, begins by saying that the people of interpretation differed over it. The difference is worth following slowly, because each answer asks for something that a reader can also give.",
+            "bn": "এখানে থাকবে আয়াতের নিজের দুটি ক্রিয়ার কথা। আল্লাহ বলছেন, আমি যখন তা পাঠ করি। তাহলে পড়ে শোনাচ্ছেন কে? আর কোনো পাঠের অনুসরণ করা মানে কী? তা শোনা, তা মুখে ফিরিয়ে বলা, নাকি সে অনুযায়ী চলা? দ্বিতীয় প্রশ্নটির জবাব প্রথম যুগের তাফসীরকারেরা সবাই একভাবে দেননি। তাবারী তাঁদের বর্ণনা জড়ো করেছেন, আর শুরুতেই বলে নিয়েছেন যে এর ব্যাখ্যায় তাঁদের মতভেদ আছে। মতভেদটা ধীরেসুস্থে দেখার মতো, কারণ প্রতিটি জবাব এমন কিছু চায় যা একজন পাঠকও দিতে পারেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Was Heard Reciting",
+          "bn": "কার কণ্ঠে শোনা গেল"
+        },
+        "p": [
+          {
+            "en": "The verb is qara'nahu, We have recited it, yet the voice the Prophet ﷺ heard was that of Jibril (AS). Ibn Kathir explains the words as: when the angel has recited it to you from Allah. The Muyassar writes: when Our messenger Jibril recites it to you. As-Sa'di says: when Jibril has completed the recitation of what Allah revealed to you. Ma'arif al-Qur'an explains it the same way, when Jibril recites the Qur'an. In all four, the one who recites aloud is the messenger, and the words he brings are from Allah.",
+            "bn": "ক্রিয়াটি কারা'নাহু, আমি তা পাঠ করেছি। অথচ নবী ﷺ যে কণ্ঠ শুনতেন, তা ছিল জিবরীল (আঃ)-এর। ইবন কাসীর কথাটা খুলে বলেন: ফেরেশতা যখন আল্লাহর পক্ষ থেকে আপনাকে তা পড়ে শোনান। মুয়াসসার লেখে: আমার দূত জিবরীল যখন আপনাকে তা পড়ে শোনান। সা'দী বলেন: আল্লাহ আপনার কাছে যা ওহী করেছেন, জিবরীল যখন তা পড়া শেষ করেন। মাআরিফুল কুরআনও একইভাবে বোঝায়, জিবরীল যখন কুরআন পড়েন। চারটি ব্যাখ্যাতেই মুখে পড়ে শোনান আল্লাহর দূত, আর তিনি যে কথা নিয়ে আসেন তা আল্লাহর কাছ থেকে।"
+          },
+          {
+            "en": "Others explain the verb by the coming down of the words. Ibn 'Abbas (RA), through Sa'id ibn Jubayr in at-Tabari, says it means: when We have sent it down to you. Al-Baghawi has the same gloss. When at-Tabari sets out the three views he found, he words the opening differently for each: when We have sent it down to you, then listen; when it is recited to you, then follow the laws in it; when We have made it clear, then act by it. How the first half is heard goes together with how the second half is understood.",
+            "bn": "অন্যরা ক্রিয়াটিকে বোঝান নাজিল হওয়া দিয়ে। তাবারীর গ্রন্থে সাঈদ ইবন জুবাইরের সূত্রে ইবন আব্বাস (রাঃ) বলেন: আমি যখন তা আপনার কাছে নাজিল করি। বাগাভীর ব্যাখ্যাও তা-ই। তাবারী যে তিনটি মত পেয়েছেন, সেগুলো সাজানোর সময় আয়াতের শুরুটা তিনি প্রতিবার আলাদা শব্দে বলেন। যখন আপনার কাছে তা নাজিল করি, তখন শুনুন। যখন আপনাকে তা পড়ে শোনানো হয়, তখন এর বিধানগুলো মেনে চলুন। যখন আমি তা স্পষ্ট করে দিই, তখন সে অনুযায়ী আমল করুন। আয়াতের প্রথম অংশ যেভাবে বোঝা হয়, দ্বিতীয় অংশের অর্থও চলে তার সঙ্গে মিলিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Following With the Ear",
+          "bn": "কান দিয়ে অনুসরণ"
+        },
+        "p": [
+          {
+            "en": "The first view is that to follow means to listen. At-Tabari gives it from Ibn 'Abbas (RA) by two routes through Sa'id ibn Jubayr: listen to its recitation, in one, and listen to it, in the other. Al-Baghawi says only: then listen. The report in al-Bukhari (5), quoted in full in the reflection on 75:17, adds silence to the listening. Qur'an here is the act of reciting. Ma'arif says so, and al-Qurtubi relays from al-Farra' that qira'a and qur'an are both verbal nouns. What is followed, on this view, is a voice while it is still speaking.",
+            "bn": "প্রথম মত, অনুসরণ মানে শোনা। তাবারী এটি এনেছেন ইবন আব্বাস (রাঃ) থেকে, সাঈদ ইবন জুবাইর হয়ে দুটি সূত্রে। একটিতে আছে, এর পাঠ মন দিয়ে শুনুন। অন্যটিতে, তা মন দিয়ে শুনুন। বাগাভী বলেন শুধু এটুকু: তখন শুনুন। বুখারীর বর্ণনায় (৫) শোনার সঙ্গে চুপ থাকার কথাও আছে, আর বর্ণনাটি পুরো আছে ৭৫:১৭ আয়াতের আলোচনায়। এখানে কুরআন শব্দের অর্থ পড়ার কাজটি। মাআরিফ তা-ই বলে, আর কুরতুবী ফাররা থেকে আনেন যে কিরাআত ও কুরআন দুটিই মাসদার, অর্থাৎ পড়ার কাজটির নাম। এ মতে অনুসরণ করা হয় একটি কণ্ঠের, যখন তা পড়ে চলেছে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an puts the order plainly: when Jibril recites, do not recite along with him but listen attentively, and when the recitation is complete, follow it. Ibn Kathir opens the passage in the same way: Allah commanded the Prophet ﷺ, when the angel came to him with the revelation, to listen to it. This is the first answer to what following means, and not the only one. At-Tabari's reports show more variety than this among the early commentators, as will be seen below.",
+            "bn": "মাআরিফ ক্রমটা সোজা করে বলে: জিবরীল যখন পড়েন, তাঁর সঙ্গে পড়বেন না, মন দিয়ে শুনবেন। পড়া শেষ হলে তার অনুসরণ করবেন। ইবন কাসীরও এ অংশের শুরুতে একই কথা বলেন: ফেরেশতা যখন ওহী নিয়ে আসেন, তখন তা মন দিয়ে শুনতে আল্লাহ নবী ﷺ-কে আদেশ দিয়েছেন। অনুসরণ মানে কী, এটি তার প্রথম জবাব, একমাত্র জবাব নয়। তাবারীর আনা বর্ণনায় প্রথম যুগের মতগুলো এর চেয়ে বেশি বিচিত্র, একটু পরেই তা আসছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Silence First, Then His Voice",
+          "bn": "আগে নীরবতা, পরে তাঁর কণ্ঠ"
+        },
+        "p": [
+          {
+            "en": "Several commentators hear two acts in this command, the second waiting for the first. Ibn Kathir: listen to it, then recite it as he taught you to recite it. The Muyassar: listen to his recitation and be silent, then recite it as he taught you. As-Sa'di fixes the moment: when Jibril has completed the recitation, at that point follow what he recited and taught. On this reading silence is the first half of following. The second half is the Prophet's own voice, giving back the words as he had received them.",
+            "bn": "কয়েকজন তাফসীরকার এ আদেশের ভেতরে পরপর দুটি কাজ শোনেন। ইবন কাসীর বলেন: তা মন দিয়ে শুনুন, তারপর তিনি যেমন পড়িয়েছেন তেমন করে পড়ুন। মুয়াসসার বলে: তাঁর পড়া মন দিয়ে শুনুন, চুপ থাকুন, তারপর তিনি যেমন পড়িয়েছেন তেমন করে পড়ুন। সা'দী মুহূর্তটা ঠিক করে দেন: জিবরীল যখন পড়া শেষ করেন, ঠিক তখন তিনি যা পড়েছেন ও পড়িয়েছেন তার অনুসরণ করুন। এই ব্যাখ্যায় চুপ থাকা হলো অনুসরণের প্রথম অর্ধেক। বাকি অর্ধেক নবী ﷺ-এর নিজের কণ্ঠ, যা শব্দগুলোকে যেমন পেয়েছে তেমনই ফিরিয়ে দেয়।"
+          },
+          {
+            "en": "The narration of Ibn 'Abbas (RA) ends on this picture. In the wording al-Qurtubi cites, the Prophet ﷺ would listen when Jibril (AS) came to him, and when Jibril left he would recite it as he had been taught. As-Sa'di, writing on 75:19, sees here the Prophet ﷺ taking up the manner his Lord had taught him: he was silent while Jibril recited, and recited once Jibril had finished. He had nothing to lose by waiting, since the previous verse had already promised that the words would be kept for him.",
+            "bn": "ইবন আব্বাস (রাঃ)-এর বর্ণনা শেষ হয় এই ছবিতেই। কুরতুবী যে ভাষ্য আনেন, তাতে জিবরীল (আঃ) এলে নবী ﷺ মন দিয়ে শুনতেন, আর তিনি চলে গেলে যেমন পড়ানো হয়েছে তেমন করে পড়তেন। ৭৫:১৯ আয়াতের আলোচনায় সা'দী একে দেখেন রবের শেখানো আদব গ্রহণ করা হিসেবে: জিবরীল যখন পড়তেন, নবী ﷺ চুপ থাকতেন, আর পড়া শেষ হলে নিজে পড়তেন। অপেক্ষায় তাঁর কিছু হারানোর ছিল না। কথাগুলো তাঁর জন্য ধরে রাখার প্রতিশ্রুতি আগের আয়াতেই দেওয়া হয়ে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Follow What It Contains",
+          "bn": "ভেতরের কথা মেনে চলা"
+        },
+        "p": [
+          {
+            "en": "The second view in at-Tabari moves from the voice to the contents: when it is recited to you, follow the laws and rulings in it. Ibn 'Abbas (RA), through al-'Awfi, says: when it is recited to you, follow what is in it. Ad-Dahhak says the same, follow what is in it. Qatada, by two routes, makes the point concrete: follow what it makes lawful, and keep away from what it makes unlawful. Al-Qurtubi gives Qatada's view in his own passage as: follow its laws and its rulings.",
+            "bn": "তাবারীর গ্রন্থে দ্বিতীয় মতটি কণ্ঠ থেকে চলে যায় কথার ভেতরে: আপনাকে যখন তা পড়ে শোনানো হয়, তখন এর বিধান ও হুকুমগুলো মেনে চলুন। আওফীর সূত্রে ইবন আব্বাস (রাঃ) বলেন: যখন আপনাকে তা পড়ে শোনানো হয়, তখন এর ভেতরে যা আছে তা মেনে চলুন। দাহহাকের কথাও এ-ই, এর ভেতরে যা আছে তা মেনে চলুন। কাতাদা কথাটাকে একেবারে হাতের কাছে এনে দেন, দুটি সূত্রে: এর হালাল মেনে চলুন, আর এর হারাম থেকে দূরে থাকুন। কুরতুবীর আলোচনায় কাতাদার মতটি আছে এই ভাষায়: এর বিধান ও হুকুমগুলো মেনে চলুন।"
+          },
+          {
+            "en": "The third view is the shortest. Ibn 'Abbas (RA), through 'Ali ibn Abi Talha, says: act by it. So three answers reach us under the name of one Companion, each by its own route: listen to it, follow what is in it, act by it. Al-Qurtubi, for his part, sets the listening and Qatada's laws and rulings within the same passage, and does not say which he prefers. The difference is real, and it changes what the verse asks for. Yet none of these reports argues against another.",
+            "bn": "তৃতীয় মতটি সবচেয়ে ছোট। আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) বলেন: সে অনুযায়ী আমল করুন। তাহলে একই সাহাবীর নামে তিনটি জবাব আমাদের কাছে পৌঁছায়, প্রতিটি তার নিজের সূত্রে: মন দিয়ে শুনুন, এর ভেতরে যা আছে তা মেনে চলুন, সে অনুযায়ী আমল করুন। কুরতুবী শোনার কথা আর কাতাদার বিধান মানার কথা একই আলোচনায় রাখেন, কোনটি তাঁর পছন্দ তা বলেন না। মতভেদটা সত্যিকারের, আর আয়াতটি কী চাইছে তা এতে বদলে যায়। তবু এই বর্ণনাগুলোর কোনোটি আরেকটিকে খণ্ডন করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The View at-Tabari Preferred",
+          "bn": "তাবারী যে মত বেছে নিলেন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari then gives his own judgement. The view closest to being right, he says, is this: when it is recited to you, act by the commands and prohibitions in it, and follow what you have been commanded in it. His reason comes from the verse before. The Prophet ﷺ had already been told that gathering it in his chest was upon Allah, and so was its qur'an, a word at-Tabari had shown to mean its reciting. That, he says, has made clear the meaning of this verse.",
+            "bn": "এরপর তাবারী নিজের সিদ্ধান্ত জানান। তাঁর মতে সঠিকের সবচেয়ে কাছে এই কথা: আপনাকে যখন তা পড়ে শোনানো হয়, তখন এর আদেশ ও নিষেধ অনুযায়ী আমল করুন, আর এতে আপনাকে যা করতে বলা হয়েছে তা মেনে চলুন। কারণটা তিনি নেন ঠিক আগের আয়াত থেকে। নবী ﷺ-কে তো বলাই হয়েছে, তাঁর বুকে তা জমা করার দায়িত্ব আল্লাহর, এর কুরআনও আল্লাহর দায়িত্বে, আর তাবারী আগেই দেখিয়েছেন যে সেখানে কুরআন মানে পাঠ। তাঁর কথায়, এ আয়াতের অর্থ তাতেই পরিষ্কার হয়ে গেছে।"
+          },
+          {
+            "en": "His wording carries the verbs of the last two views together: act by it, and follow what is in it. He does not spell out how the reason leads to the verdict, and this article does not fill that in for him. The judgement is at-Tabari's, and not everyone shares it. Ibn Kathir, al-Baghawi, as-Sa'di and the Muyassar explain the verse by listening, by reciting afterwards, or by both. This article keeps the two sides next to each other and does not choose.",
+            "bn": "তাঁর ভাষায় শেষ দুই মতের ক্রিয়া একসঙ্গে আছে: সে অনুযায়ী আমল করা, আর এতে যা আছে তা মেনে চলা। কারণটি থেকে সিদ্ধান্তে কীভাবে পৌঁছানো গেল, তা তিনি খুলে বলেন না, আর এ লেখাও তাঁর হয়ে তা পূরণ করছে না। সিদ্ধান্তটি তাবারীর, সবাই তাতে একমত নন। ইবন কাসীর, বাগাভী, সা'দী ও মুয়াসসার আয়াতটি বোঝান শোনা দিয়ে, পরে পড়া দিয়ে, অথবা দুটি দিয়েই। এ লেখা দুই দিক পাশাপাশি রাখছে, কোনোটি বেছে নিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Each Part Tied to Another",
+          "bn": "এক অংশ আরেক অংশে বাঁধা"
+        },
+        "p": [
+          {
+            "en": "Why wait for the end at all? Al-Qurtubi passes on an answer from 'Amir ash-Sha'bi. The Prophet ﷺ hurried to speak what came down to him only because he loved it and it was sweet on his tongue, and he was told to hold back until it was gathered, since its parts are tied to one another. That last clause gives the reason for the wait. A sentence cut off in the middle has not yet said what it came to say. Its meaning is complete only when its end arrives.",
+            "bn": "শেষ পর্যন্ত অপেক্ষা কেন? কুরতুবী আমির শা'বীর একটি জবাব আনেন। যা নাজিল হতো, নবী ﷺ তা তাড়াতাড়ি মুখে আনতেন কেবল এ জন্য যে তিনি তা ভালোবাসতেন, আর তাঁর জিভে তা মিষ্টি লাগত। তাঁকে বলা হলো সবটা জমা হওয়া পর্যন্ত থামতে, কারণ এর অংশগুলো একে অন্যের সঙ্গে বাঁধা। অপেক্ষার কারণ আছে এই শেষ কথাটিতে। মাঝপথে কাটা বাক্য যা বলতে এসেছে, তা তখনো বলা হয়নি। শেষটা এলে তবেই অর্থ পূর্ণ হয়।"
+          },
+          {
+            "en": "Nothing in this is a fault in the Prophet ﷺ. Ash-Sha'bi names love and sweetness, and the reflection on 75:17 shows the same care being met with a guarantee. Ibn Kathir calls the passage Allah's teaching of His Messenger, how to receive the revelation from the angel. What was lifted from him was a strain, and what he was given was room to hear each passage through to its end. Al-Qurtubi calls 20:114 the counterpart of these verses, and the reflection there sets out how its haste was read.",
+            "bn": "এর কোনোটাই নবী ﷺ-এর দোষের কথা নয়। শা'বী বলেন ভালোবাসা আর মিষ্টতার কথা, আর ৭৫:১৭ আয়াতের আলোচনায় দেখা যায়, সেই যত্নের জবাব এসেছে জামিন হয়ে। ইবন কাসীর এ অংশকে বলেন আল্লাহর শিক্ষা: ফেরেশতার কাছ থেকে ওহী কীভাবে গ্রহণ করতে হয়, তা তিনি তাঁর রসূলকে শেখাচ্ছেন। তাঁর উপর থেকে সরে গেল একটা কষ্ট, আর তিনি পেলেন প্রতিটি অংশ শেষ পর্যন্ত শোনার অবকাশ। কুরতুবী ২০:১১৪ আয়াতকে এ আয়াতগুলোর সমতুল্য বলেন। সেখানকার তাড়াহুড়ো কে কীভাবে বুঝেছেন, তা ওই আয়াতের আলোচনায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hear the End Before Judging",
+          "bn": "রায় দেওয়ার আগে শেষটা শোনা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di, writing on 75:19, draws a manner of learning from this listening. One half of it, not breaking in before a teacher has finished, is told in the reflection on 20:114. The other half concerns judgement. When the opening of someone's words seems to call for rejection or approval, he says, one should not hurry to reject or accept until the words are finished. Then what is true or false in them becomes clear, and one understands them well enough to speak about them. The caution covers approval as much as rejection.",
+            "bn": "৭৫:১৯ আয়াতের আলোচনায় সা'দী এই শোনা থেকে ইলম নেওয়ার একটি আদব তুলে আনেন। তার এক অর্ধেক, শিক্ষক শেষ করার আগে কথার মাঝে না ঢোকা, আছে ২০:১১৪ আয়াতের আলোচনায়। বাকি অর্ধেক রায় দেওয়া নিয়ে। কারও কথার শুরুতেই যদি এমন কিছু থাকে যা শুনে নাকচ করতে বা বাহবা দিতে ইচ্ছা হয়, তবে কথা শেষ হওয়ার আগে তাড়াহুড়ো করে নাকচও করা যাবে না, কবুলও না। শেষ হলে তবেই স্পষ্ট হয় এর কোনটা হক, কোনটা বাতিল, আর কথাটা এতটা বোঝা যায় যে তা নিয়ে কিছু বলা চলে। সতর্কতাটা নাকচের বেলায় যেমন, কবুলের বেলায়ও তেমন।"
+          },
+          {
+            "en": "The verse was spoken to the Prophet ﷺ about receiving revelation, and no reader receives that. Still, its two verbs describe a way of being with the Qur'an. First let it be recited, all of it, without talking over it, aloud or inwardly. Then recite it as it was taught. Then look for what it asks, the lawful to keep to and the unlawful to leave. The commentators differ over which of these the word follow means here, but a reader's day has room for all of them.",
+            "bn": "আয়াতটি বলা হয়েছিল নবী ﷺ-কে, ওহী গ্রহণ নিয়ে। কোনো পাঠকের কাছে ওহী আসে না। তবু আয়াতের দুটি ক্রিয়া কুরআনের সঙ্গে থাকার একটা পথ দেখায়। আগে তা পড়া হোক, পুরোটা, তার উপর দিয়ে মুখে বা মনে মনে কথা না বলে। তারপর যেমন শেখানো হয়েছে, তেমন করে পড়া। তারপর খোঁজা, এটি আমার কাছে কী চায়: কোন হালাল ধরে রাখতে হবে, কোন হারাম ছাড়তে হবে। অনুসরণ শব্দটি এখানে এর কোনটি বোঝায়, তা নিয়ে তাফসীরকারদের মত এক নয়। তবে একজন পাঠকের দিনে সবগুলোরই জায়গা আছে।"
+          },
+          {
+            "en": "Some questions are worth carrying away. When I last heard a passage recited, did I hear its end, or had my mind already moved on? When I recite, do I give back what I was taught, or what comes easiest to my tongue? What have I done about the last command I heard in the Qur'an? And if someone's opening sentence annoyed me this week, did I wait to find out where they meant to take it?",
+            "bn": "কয়েকটি প্রশ্ন সঙ্গে নেওয়া যায়। শেষবার কোনো তিলাওয়াত শোনার সময় আমি কি শেষটা শুনেছি, নাকি মন তার আগেই অন্য কোথাও চলে গিয়েছিল? যখন পড়ি, যেমন শিখেছি তেমন পড়ি, নাকি জিভে যা সহজে আসে তা-ই? কুরআনে শেষ যে আদেশটি শুনেছি, তা নিয়ে এ পর্যন্ত কী করেছি? আর এ সপ্তাহে কারও প্রথম বাক্যটা যদি খারাপ লেগে থাকে, তিনি কথাটা কোথায় নিয়ে যেতে চেয়েছিলেন তা জানা পর্যন্ত কি অপেক্ষা করেছি?"
+          }
+        ]
+      }
+    ]
+  },
   "75:20": {
     "sections": [
       {
