@@ -4975,6 +4975,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "21:68": {
+    "sections": [
+      {
+        "h": {
+          "en": "An Order Where an Answer Belonged",
+          "bn": "জবাবের জায়গায় একটা হুকুম"
+        },
+        "p": [
+          {
+            "en": "Qalu harriquhu wa-nsuru alihatakum in kuntum fa'ilin: they said, burn him and support your gods, if you are to act. Seven Arabic words hold two orders and a condition. Just before this Ibrahim (AS) had asked his people whether they worship what can neither benefit nor harm them (21:66), and whether they will not use reason (21:67). The reply takes up neither question. How the argument ran out is told on the pages for 21:67 and 21:69; this page stays with what took its place.",
+            "bn": "কালূ হাররিকূহু ওয়ানসুরূ আলিহাতাকুম ইন কুনতুম ফা-ইলীন: তারা বলল, তাকে পুড়িয়ে দাও, আর তোমাদের উপাস্যদের সাহায্য করো, যদি কিছু করতেই চাও। আরবিতে সাতটি শব্দ, তার ভেতরে দুটি হুকুম আর একটি শর্ত। ঠিক আগেই ইবরাহীম (আঃ) তাঁর জাতিকে জিজ্ঞেস করেছিলেন, তারা কি এমন কিছুর ইবাদত করে যা তাদের উপকারও করতে পারে না, ক্ষতিও না (২১:৬৬)? তারা কি বুদ্ধি খাটাবে না (২১:৬৭)? জবাবে কোনো প্রশ্নই ছোঁয়া হলো না। যুক্তি কীভাবে ফুরিয়ে গেল, সে কথা আছে ২১:৬৭ ও ২১:৬৯ আয়াতের পাতায়। যুক্তির জায়গায় তারা যা বলল, এই পাতা থাকছে সেটুকু নিয়ে।"
+          },
+          {
+            "en": "The commentators describe a turning aside: to the weight of royal power, says Ibn Kathir; to their own authority, says al-Muyassar. As-Sa'di writes that once he had silenced them, and they could show no proof, they used their strength to punish him. Al-Qurtubi is the sharpest: when their argument was cut off, pride in sin seized them, and they went off to the road of injustice and overpowering. His words for that pride echo 2:206, which has its own page.",
+            "bn": "তাফসীরকারেরা একটা মোড় ফেরার কথা বলেন। ইবন কাসীরের কথায় তারা ফিরল তাদের রাজশক্তির প্রতিপত্তির দিকে, মুয়াসসারের কথায় নিজেদের ক্ষমতার দিকে। সা'দী লেখেন, তিনি যখন তাদের নিরুত্তর করে দিলেন আর তারা কোনো প্রমাণ দেখাতে পারল না, তখন তাঁকে শাস্তি দিতে তারা গায়ের জোর খাটাল। সবচেয়ে কড়া কথা কুরতুবীর: যুক্তিতে আটকে যাওয়ার পর গুনাহের অহংকার তাদের পেয়ে বসল, আর তারা চলে গেল জুলুম ও জবরদস্তির পথে। অহংকারের এই শব্দগুলোতে ২:২০৬ আয়াতের প্রতিধ্বনি আছে, যার নিজের পাতা আছে।"
+          },
+          {
+            "en": "One small thing in the wording is this page's own observation. When the people first looked for the culprit, they spoke of a young man called Ibrahim (21:60), and in 21:62 they said the name to his face. Here the name has dropped out of their speech. He is only him: burn him. In the next verse the name returns, and the speaker there is Allah: be coolness and safety upon Ibrahim (21:69).",
+            "bn": "শব্দের একটা ছোট ব্যাপার চোখে পড়ে, পর্যবেক্ষণটা এই পাতার নিজের। লোকেরা যখন প্রথম দোষীকে খুঁজছিল, তখন বলেছিল ইবরাহীম নামের এক তরুণের কথা (২১:৬০)। ২১:৬২ আয়াতে তারা মুখের উপর তাঁর নাম ধরেই ডেকেছে। এখানে এসে তাদের কথা থেকে নামটা ঝরে গেছে। তিনি এখন শুধুই 'তাকে': তাকে পুড়িয়ে দাও। পরের আয়াতে নামটা ফিরে আসে, আর সেখানে বক্তা আল্লাহ: ইবরাহীমের জন্য শীতল ও নিরাপদ হয়ে যাও (২১:৬৯)।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Crowd, a Man, a King",
+          "bn": "ভিড়, একজন লোক, নাকি রাজা"
+        },
+        "p": [
+          {
+            "en": "They said: the verb is plural, and the verse names no speaker. At-Tabari first reads it so: some of Ibrahim's people said to others, burn Ibrahim with fire. He then records a second view, that one man said it, and gives reports for it from Mujahid and from Ibn 'Umar (RA). Al-Baghawi gives Ibn 'Umar's report first, and al-Qurtubi too passes on that it was one man. Some reports name him, and the commentaries do not all spell the name alike.",
+            "bn": "তারা বলল: ক্রিয়াটি বহুবচন, আর আয়াতে কোনো বক্তার নাম নেই। তাবারী প্রথমে সেভাবেই পড়েন: ইবরাহীমের জাতির কিছু লোক অন্যদের বলল, ইবরাহীমকে আগুনে পুড়িয়ে দাও। তারপর তিনি দ্বিতীয় একটি মত আনেন যে কথাটা বলেছিল একজন লোক, আর এর পক্ষে মুজাহিদ ও ইবন উমর (রাঃ)-এর বর্ণনা দেন। বাগাভী আগে দেন ইবন উমরের বর্ণনা, আর কুরতুবীও জানান যে বক্তা ছিল একজন। কোনো কোনো বর্ণনা লোকটির নামও দেয়, তবে সব তাফসীরে নামের বানান এক নয়।"
+          },
+          {
+            "en": "A third view gives the words to the king. Al-Qurtubi and al-Baghawi both carry it as something that was said: Nimrod said it. A report from Ibn Ishaq, in at-Tabari, puts ruler and people together. Nimrod and his people were agreed about Ibrahim, and they said, burn him. So three answers stand side by side. At-Tabari's own wording is the first, but none of the commentators read here argues the case, and this page does not settle it.",
+            "bn": "তৃতীয় মতে কথাটা রাজার। কুরতুবী ও বাগাভী দুজনেই এটি আনেন 'বলা হয়' বলে: বলেছিল নমরূদ। তাবারীতে ইবন ইসহাকের এক বর্ণনা রাজা আর প্রজাকে এক জায়গায় রাখে। ইবরাহীমের ব্যাপারে নমরূদ ও তার জাতি একমত হলো, আর তারা বলল, তাকে পুড়িয়ে দাও। তাহলে তিনটি জবাব পাশাপাশি রইল। তাবারীর নিজের ভাষা প্রথমটির পক্ষে, তবে এখানে পড়া তাফসীরকারদের কেউ এ নিয়ে যুক্তিতর্কে যান না। এই পাতাও কোনো মীমাংসা করছে না।"
+          },
+          {
+            "en": "In at-Tabari's report from Ibn 'Umar (RA), the question he puts to Mujahid is who it was that suggested burning Ibrahim. Suggesting is not yet doing. If one man did bring up the fire, a crowd still had to take it up, and the verse gives the words to them all. Whatever the reports tell of him stays with that one man.",
+            "bn": "তাবারীর আনা বর্ণনায় ইবন উমর (রাঃ) মুজাহিদকে জিজ্ঞেস করেন, ইবরাহীমকে পোড়ানোর পরামর্শটা কে দিয়েছিল। পরামর্শ দেওয়া আর কাজটা করে ফেলা এক কথা নয়। আগুনের কথা যদি একজন লোকই তুলে থাকে, তবু একটা ভিড়কে তা লুফে নিতে হয়েছে, আর আয়াত কথাটা রেখেছে তাদের সবার মুখে। লোকটি সম্পর্কে বর্ণনাগুলো যা-ই বলুক, তা শুধু সেই একজনেরই কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fire as the Chosen Penalty",
+          "bn": "শাস্তি হিসেবে আগুন বেছে নেওয়া"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di unfolds harriquhu in one line: kill him by the most hideous of killings, by burning, in anger for your gods and in support of them. Al-Muyassar gives the same motive, burn Ibrahim with fire in anger for your gods. Elsewhere the Qur'an reports the people's reply with a choice still in it, kill him or burn him (29:24). In this verse only the fire is left.",
+            "bn": "হাররিকূহু শব্দটিকে সা'দী এক লাইনে খুলে দেন: তাকে সবচেয়ে বীভৎসভাবে হত্যা করো, পুড়িয়ে, তোমাদের উপাস্যদের হয়ে রাগে আর তাদের সাহায্যে। মুয়াসসারও একই কারণ দেখায়: উপাস্যদের হয়ে রাগে ইবরাহীমকে আগুনে পোড়াও। কুরআন অন্য জায়গায় জাতির জবাবটা জানায় এমনভাবে, যেখানে তখনো একটা বিকল্প আছে: তাকে হত্যা করো অথবা পুড়িয়ে দাও (২৯:২৪)। এ আয়াতে বাকি আছে শুধু আগুন।"
+          },
+          {
+            "en": "What had he done, in their eyes, to earn it? Al-Qurtubi fills in their side: support your gods by burning Ibrahim, because he reviles them and finds fault with them. That is the charge as the crowd saw it, not a verdict on a prophet. It has also moved. In 21:59 the complaint was over what someone had done to the idols. In al-Qurtubi's gloss it is over what he says about them. Statues could be carved again. A question asked in front of everyone could not be taken back.",
+            "bn": "তাদের চোখে তিনি এমন কী করেছিলেন যে এই শাস্তি? তাদের দিকের কথাটা কুরতুবী জুড়ে দেন: ইবরাহীমকে পুড়িয়ে তোমাদের উপাস্যদের সাহায্য করো, কারণ সে তাদের গালি দেয়, তাদের দোষ ধরে। এ হলো ভিড়ের চোখে দেখা অভিযোগ, একজন নবীর ব্যাপারে কোনো রায় নয়। অভিযোগটা জায়গাও বদলেছে। ২১:৫৯ আয়াতে নালিশ ছিল, মূর্তিগুলোর সঙ্গে কেউ কী করেছে তা নিয়ে। কুরতুবীর ব্যাখ্যায় নালিশ তিনি সেগুলো সম্পর্কে কী বলেন তা নিয়ে। মূর্তি আবার খোদাই করা যেত। কিন্তু সবার সামনে করা প্রশ্ন আর ফিরিয়ে নেওয়া যেত না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Worshippers Called to the Rescue",
+          "bn": "উপাস্য বাঁচাতে পূজারিদের ডাক"
+        },
+        "p": [
+          {
+            "en": "Wa-nsuru alihatakum, and support your gods. Here as-Sa'di stops to exclaim. Wretchedness to them, he writes, for they worshipped what they themselves admitted needs their help, and took it as a god. He brings no proof from outside, because the admission is in their own sentence. Nobody is called out to rescue what can do the rescuing. The words that were meant to defend the idols say the weakest thing that can be said of a god.",
+            "bn": "ওয়ানসুরূ আলিহাতাকুম, আর তোমাদের উপাস্যদের সাহায্য করো। এখানে এসে সা'দী থেমে বিস্ময় প্রকাশ করেন। তিনি লেখেন, ধিক তাদের, তারা এমন কিছুর ইবাদত করল যার সম্পর্কে নিজেরাই মেনে নিল যে তাদের সাহায্য তার লাগবে, আর তাকেই উপাস্য বানাল। বাইরে থেকে কোনো প্রমাণ তিনি আনেন না, কারণ স্বীকারোক্তিটা তাদের নিজেদের বাক্যেই আছে। যে নিজে উদ্ধার করতে পারে, তাকে উদ্ধার করতে কেউ লোক ডাকে না। যে কথা মূর্তিগুলোর পক্ষে দাঁড়ানোর জন্য বলা, সেটাই বলে দিল কোনো উপাস্য সম্পর্কে বলা যায় এমন সবচেয়ে দুর্বল কথা।"
+          },
+          {
+            "en": "Set this beside the question it was meant to silence. Ibrahim (AS) had asked whether what they worship can benefit them or harm them (21:66). He was asking what the idols do for their people. The reply speaks only of what the people must do for their idols, and so, without meaning to, it answers him. Ibn Kathir reads 21:64 as the people blaming themselves for leaving their gods unguarded. Now the guards are called back, too late for the statues.",
+            "bn": "যে প্রশ্নকে চুপ করাতে এ কথা বলা, তার পাশে এটাকে রাখুন। ইবরাহীম (আঃ) জিজ্ঞেস করেছিলেন, তারা যাদের ইবাদত করে, তারা কি তাদের উপকার বা ক্ষতি করতে পারে (২১:৬৬)? অর্থাৎ মূর্তিগুলো মানুষের জন্য কী করে। জবাবে এল শুধু মানুষকে মূর্তির জন্য কী করতে হবে সে কথা। না চাইতেই তারা তাঁর প্রশ্নের উত্তর দিয়ে ফেলল। ইবন কাসীর ২১:৬৪ আয়াতকে পড়েন এভাবে যে, উপাস্যদের পাহারাহীন রেখে যাওয়ার জন্য লোকেরা নিজেদের দোষ দিচ্ছিল। এখন পাহারাদারদের আবার ডাকা হচ্ছে, মূর্তিগুলোর জন্য তখন বড় দেরি হয়ে গেছে।"
+          },
+          {
+            "en": "The Qur'an says openly elsewhere what slips out here: such gods cannot help their worshippers, nor even themselves (7:192). A reader may then ask about 47:7, where believers are told that if they help Allah, He will help them. The page for that verse takes up the question, and the same surah answers it: Allah is free of need, and you are the needy (47:38). There the gain is the helper's. In 21:68 help runs only from the worshipper to the stone.",
+            "bn": "এখানে যা মুখ ফসকে বেরিয়ে এল, কুরআন অন্য জায়গায় তা খোলাখুলি বলে: এমন উপাস্য পূজারিদের সাহায্য করতে পারে না, নিজেদেরও না (৭:১৯২)। পাঠক তখন ৪৭:৭ আয়াতের কথা তুলতে পারেন। সেখানে মুমিনদের বলা হয়েছে, তারা আল্লাহকে সাহায্য করলে তিনিও তাদের সাহায্য করবেন। সে আয়াতের পাতায় প্রশ্নটা আলোচিত হয়েছে, আর জবাব আছে ওই সূরাতেই: আল্লাহ অভাবমুক্ত, আর অভাবী তোমরা (৪৭:৩৮)। সেখানে যে সাহায্য করে, লাভ তারই। ২১:৬৮ আয়াতে সাহায্য যায় শুধু পূজারির কাছ থেকে পাথরের দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Condition That Presses",
+          "bn": "যে শর্ত চাপ দেয়"
+        },
+        "p": [
+          {
+            "en": "In kuntum fa'ilin, if you are doers, leaves the deed open, and the commentators fill it from the words before. Al-Baghawi and al-Muyassar read, if you are to help them. At-Tabari says more: if you are their helpers and did not want to give up worshipping them. Ibn Ishaq, in at-Tabari, narrows it: you will not help them against him except by burning him, if you are to help them. The same clause closes 12:10 and 15:71, and the page for 15:71 compares all three.",
+            "bn": "ইন কুনতুম ফা-ইলীন, যদি কিছু করতেই চাও। কী করা, সেটা খোলা থাকে, তাফসীরকারেরা তা পূরণ করেন আগের কথা থেকে। বাগাভী ও মুয়াসসারের পাঠ: যদি তাদের সাহায্য করতে চাও। তাবারী আরেকটু বলেন: যদি তোমরা তাদের সাহায্যকারী হও আর তাদের ইবাদত ছাড়তে না চাও। তাবারীর আনা ইবন ইসহাকের বর্ণনায় শর্তটা পথ সরু করে আনে: তাদের যদি সাহায্য করতেই হয়, তবে তার বিরুদ্ধে সে সাহায্য পোড়ানো ছাড়া আর কিছুতে হবে না। একই শর্ত দিয়ে শেষ হয়েছে ১২:১০ ও ১৫:৭১ আয়াতও। ১৫:৭১ আয়াতের পাতায় তিনটির তুলনা আছে।"
+          },
+          {
+            "en": "At-Tabari's addition deserves a pause. As he unfolds the call, there are two courses, to help the gods or to leave their worship, and the second is just what Ibrahim (AS) had been asking for. The way out is still there, inside the call for the fire, if only as the thing no one is supposed to want. Ibn Ishaq's wording, as this page hears it, closes even that. It no longer asks whether Ibrahim is right. It asks whose side you are on, and accepts one proof.",
+            "bn": "তাবারীর কথার দ্বিতীয় অংশে একটু থামা দরকার। তিনি ডাকটাকে যেভাবে খুলে দেন, তাতে পথ দুটি: উপাস্যদের সাহায্য করা, অথবা তাদের ইবাদত ছেড়ে দেওয়া। আর ইবরাহীম (আঃ) তো এই দ্বিতীয়টাই চেয়ে আসছিলেন। আগুনের ডাকের ভেতরেই তাহলে বেরোনোর পথটা রয়ে গেছে, যদিও এমন এক পথ হিসেবে, যা কারও চাওয়ার কথা নয়। ইবন ইসহাকের ভাষা, এই পাতা যেভাবে শোনে, সেটুকুও বন্ধ করে দেয়। ইবরাহীম ঠিক বলছেন কি না, সে প্রশ্ন আর নেই। প্রশ্ন এখন, তোমরা কার পক্ষে? আর তার প্রমাণ হিসেবে মানা হবে একটি কাজই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wood Brought as Devotion",
+          "bn": "ইবাদত ভেবে আনা কাঠ"
+        },
+        "p": [
+          {
+            "en": "How the wood was gathered is told only in reports, none of them traced to the Prophet ﷺ. As-Suddi, in Ibn Kathir, says a woman who fell ill would vow, if she recovered, to carry wood for the burning of Ibrahim. Al-Baghawi has a sick man say, if Allah heals me I will gather wood for Ibrahim. Women vowed it for something they hoped to get, and men left word in their wills that wood be bought and thrown on.",
+            "bn": "কাঠ কীভাবে জোগাড় হয়েছিল, তা জানা যায় শুধু কিছু বর্ণনা থেকে, যার কোনোটিই নবী ﷺ পর্যন্ত পৌঁছায় না। ইবন কাসীরে সুদ্দীর কথা আছে: কোনো মহিলা অসুস্থ হলে মানত করত, সেরে উঠলে ইবরাহীমকে পোড়ানোর কাঠ বয়ে আনবে। বাগাভীর বর্ণনায় অসুস্থ এক লোক বলে, আল্লাহ আমাকে সুস্থ করলে আমি ইবরাহীমের জন্য কাঠ জোগাড় করব। মহিলারা কোনো কিছু পাওয়ার আশায় এই মানত করত। আর পুরুষেরা অসিয়ত করে যেত, যেন কাঠ কিনে আগুনে দেওয়া হয়।"
+          },
+          {
+            "en": "One picture in al-Baghawi is hard to forget. A woman would spin, buy wood with what she had spun, and throw it on the pile, ihtisaban fi diniha, counting on reward in her religion. The report does not paint her as cruel. She gives the work of her own hands to something she believes will be counted in her favour. And the sick man looks to Allah, by name, for his health, and offers in return wood for a fire meant for Allah's prophet.",
+            "bn": "বাগাভীর একটা ছবি সহজে ভোলা যায় না। এক মহিলা সুতা কাটত, সেই সুতার বদলে কাঠ কিনত, তারপর তা স্তূপে ছুড়ে দিত ইহতিসাবান ফী দীনিহা, নিজের ধর্মে সওয়াবের আশায়। বর্ণনাটি তাকে নিষ্ঠুর করে আঁকে না। নিজের হাতের খাটুনি সে দিয়ে দিচ্ছে এমন কাজে, যা তার বিশ্বাসে তার নেকির খাতায় উঠবে। আর অসুস্থ লোকটি সুস্থতা চায় আল্লাহরই নাম ধরে, বিনিময়ে দিতে চায় এমন আগুনের কাঠ, যে আগুন আল্লাহরই নবীর জন্য।"
+          },
+          {
+            "en": "If these reports are true, they show sincerity, effort and expense all spent on a wrong, and none of it made the wrong right. Strong feeling tells me how much a thing matters to me. It does not tell me whether the thing is true. That was the work of the question in 21:67, will you not use reason, and the wood was piled up over it.",
+            "bn": "এসব বর্ণনা যদি ঠিক হয়, তবে তাতে দেখা যায় আন্তরিকতা, খাটুনি আর খরচ, সবই ঢালা হয়েছে অন্যায়ের পেছনে। আর এর কোনোটিই অন্যায়কে ঠিক বানাতে পারেনি। আবেগের জোর আমাকে জানায়, জিনিসটা আমার কাছে কত বড়। জিনিসটা সত্য কি না, তা জানায় না। সে কাজ ছিল ২১:৬৭ আয়াতের প্রশ্নের, তোমরা কি বুদ্ধি খাটাবে না? কাঠের স্তূপ জমেছে সেই প্রশ্নেরই উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Allah Enough, and Still Asked",
+          "bn": "আল্লাহ যথেষ্ট, তবু চাওয়া থামেনি"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir sets a narration of al-Bukhari beside this verse. In it Ibn 'Abbas (RA) tells what Ibrahim (AS) said when he was thrown into the fire: that Allah is enough, and the best to be trusted with one's affairs. The page for 21:69 gives it whole. Here two sentences face each other. The crowd says, come and help your gods. The man they mean to burn says that his Lord is enough. One side has gods to save, the other a Lord who saves.",
+            "bn": "এ আয়াতের পাশে ইবন কাসীর বুখারীর একটি বর্ণনা রাখেন। ইবরাহীম (আঃ)-কে যখন আগুনে ফেলা হলো, তখন তিনি কী বলেছিলেন, ইবন আব্বাস (রাঃ) সেখানে তা জানান: আল্লাহই যথেষ্ট, সব ভার তাঁর হাতেই সবচেয়ে নিরাপদ। পুরো বর্ণনা আছে ২১:৬৯ আয়াতের পাতায়। এখানে দুটি বাক্য মুখোমুখি দাঁড়ায়। ভিড় বলছে, এসো, তোমাদের উপাস্যদের সাহায্য করো। আর যাঁকে তারা পোড়াতে চায়, তিনি বলছেন তাঁর রবই তাঁর জন্য যথেষ্ট। এক পক্ষের আছে এমন উপাস্য যাদের বাঁচাতে হয়, অন্য পক্ষের আছেন এমন রব যিনি বাঁচান।"
+          },
+          {
+            "en": "In the verse itself Ibrahim (AS) has no line. This page notices, as its own observation, that after his question in 21:67 the crowd speaks, and the next to speak is Allah (21:69). No plea to the crowd is reported, and no taking back of the question. Whom he relies on, he tells his father and his people in other verses: the Lord who created him and guides him (26:78), who feeds him and gives him drink (26:79), and who heals him when he is ill (26:80). The sick man of the reports hoped for that same healing, and vowed wood for the fire.",
+            "bn": "এ আয়াতে ইবরাহীম (আঃ)-এর নিজের কোনো কথা নেই। পর্যবেক্ষণটা এই পাতার নিজের: ২১:৬৭ আয়াতে তাঁর প্রশ্নের পর কথা বলে ভিড়, আর তারপর যিনি বলেন তিনি আল্লাহ (২১:৬৯)। ভিড়ের কাছে কোনো অনুনয়ের কথা জানানো হয়নি, প্রশ্নটা ফিরিয়ে নেওয়ার কথাও না। তাঁর ভরসা কার উপর, তা তিনি অন্য আয়াতে নিজের পিতা ও জাতিকে বলেন: সেই রব, যিনি তাঁকে সৃষ্টি করেছেন ও পথ দেখান (২৬:৭৮), যিনি তাঁকে খাওয়ান ও পান করান (২৬:৭৯), আর অসুস্থ হলে যিনি তাঁকে সুস্থ করেন (২৬:৮০)। বর্ণনার সেই অসুস্থ লোকটিও এই সুস্থতাই চেয়েছিল, আর মানত করেছিল আগুনের কাঠ।"
+          },
+          {
+            "en": "Other reports are only mentioned here. Al-Qurtubi and al-Baghawi tell of angels of water and wind, and of an exchange with Jibril about asking. Al-Qurtubi traces that exchange to the Prophet ﷺ through Ubayy ibn Ka'b (RA), al-Baghawi to Ubayy alone, and neither names a collection or gives a grading. Ibn Kathir cites Abu Ya'la, through Abu Hurayra (RA), for other words of Ibrahim at the fire, again ungraded. Their wording is left out and nothing rests on them. Al-Baghawi also brings Sahih al-Bukhari 3359, from Umm Sharik (RA), about the wazagh, a gecko, and this fire, which is a side matter here.",
+            "bn": "আরও কিছু বর্ণনার শুধু উল্লেখ করা হচ্ছে। কুরতুবী ও বাগাভী পানি ও বাতাসের ফেরেশতাদের কথা বলেন, আর বলেন আল্লাহর কাছে চাওয়া নিয়ে জিবরীলের সঙ্গে এক কথোপকথনের কথা। কুরতুবী সেই কথোপকথনকে উবাই ইবন কা'ব (রাঃ)-এর সূত্রে নবী ﷺ পর্যন্ত নেন, বাগাভী নেন শুধু উবাই পর্যন্ত। দুজনের কেউ কোনো হাদীসগ্রন্থের নাম বলেন না, মানও জানান না। আগুনে ইবরাহীম (আঃ)-এর অন্য কিছু কথার জন্য ইবন কাসীর আবূ হুরায়রা (রাঃ)-এর সূত্রে আবূ ইয়া'লার উদ্ধৃতি দেন, সেখানেও মান বলা নেই। তাই কথাগুলো এখানে তুলে দেওয়া হলো না, এগুলোর উপর কিছু দাঁড় করানোও হলো না। বাগাভী সহীহ বুখারী ৩৩৫৯-ও আনেন, উম্মু শারীক (রাঃ) থেকে, টিকটিকি-জাতীয় প্রাণী ওয়াযাগ আর এই আগুন নিয়ে, যা এখানে পার্শ্বকথা।"
+          },
+          {
+            "en": "No one should gather from such stories that a person who trusts Allah has no need to ask Him. The Qur'an shows Ibrahim (AS) asking. In Surat as-Saffat the plot of the fire ends at 37:98, and two verses later he is already praying, my Lord, grant me one of the righteous (37:100). In 26:83 he asks for judgement and for the company of the righteous, and in 14:40 he asks that his prayer itself be accepted.",
+            "bn": "এমন কাহিনি থেকে কেউ যেন না ভাবেন যে আল্লাহর উপর যার ভরসা আছে, তার আর চাওয়ার দরকার নেই। কুরআন ইবরাহীম (আঃ)-কে চাইতেই দেখায়। সূরা আস-সাফফাতে আগুনের চক্রান্তের কথা শেষ হয় ৩৭:৯৮ আয়াতে। তার দুই আয়াত পরেই তিনি দোয়া করছেন: হে আমার রব, আমাকে নেককারদের একজন দান করুন (৩৭:১০০)। ২৬:৮৩ আয়াতে তিনি চান প্রজ্ঞা আর নেককারদের সঙ্গ। আর ১৪:৪০ আয়াতে চান, তাঁর দোয়াটাই যেন কবুল হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No One Is Handed a Torch",
+          "bn": "মশাল কারও হাতে নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what one people, worshippers of idols, said about one prophet, as the Qur'an tells it. It licenses nothing against any living person or community. It gives no one leave to call others that crowd or to wish their end on anyone. In this verse Ibrahim (AS) is the one being wronged, and what he had brought to his people was a question.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি জানায় মূর্তিপূজারি এক জাতি একজন নবী সম্পর্কে কী বলেছিল, কুরআন যেভাবে তা বলেছে সেভাবেই। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো অনুমতি দেয় না। কাউকে সেই ভিড় বলে ডাকার, কিংবা কারও জন্য তাদের পরিণতি চাওয়ার অধিকারও কাউকে দেয় না। এ আয়াতে জুলুম হচ্ছে ইবরাহীম (আঃ)-এর উপর, আর জাতির সামনে তিনি এনেছিলেন একটি প্রশ্ন।"
+          },
+          {
+            "en": "What is left is for me. There are moments when I have no answer and a command comes more easily than an admission. I can know them by a sign: I stop talking about the question and start on the person. Then I can look at what I am so busy defending, and ask whether it ever defended me. And before I carry my own wood to anything, however sincerely, the verse before this one is still waiting to hear whether I have used my reason.",
+            "bn": "বাকিটুকু আমার নিজের জন্য। এমন মুহূর্ত আসে যখন আমার কাছে জবাব নেই, আর ভুল মেনে নেওয়ার চেয়ে হুকুম দেওয়া সহজ লাগে। মুহূর্তটা চেনার একটা লক্ষণ আছে: আমি প্রশ্ন নিয়ে কথা বলা ছেড়ে মানুষটাকে নিয়ে কথা বলতে শুরু করি। তখন একবার তাকানো ভালো, এত ব্যস্ত হয়ে আমি কাকে বাঁচাচ্ছি, আর সে কি কোনোদিন আমাকে বাঁচিয়েছে? আর যত আন্তরিকভাবেই হোক, নিজের কাঠ কোথাও বয়ে নেওয়ার আগে মনে রাখা দরকার, আগের আয়াতটি এখনো জানতে চাইছে আমি বুদ্ধি খাটিয়েছি কি না।"
+          }
+        ]
+      }
+    ]
+  },
   "21:69": {
     "sections": [
       {

@@ -63873,6 +63873,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When leaving a wrong costs you your footing, keep hold of your worship of Allah, take the lawful way still open, and expect His mercy where it leads.",
     "lessonBn": "অন্যায় ছাড়তে গিয়ে পায়ের নিচের মাটি সরে গেলেও আল্লাহর ইবাদত আঁকড়ে থাকুন, যে হালাল পথ খোলা আছে তা ধরুন, আর সেখানেই তাঁর রহমতের আশা রাখুন।"
+  },
+  "21:68": {
+    "reflectionEn": "He had asked them a plain question: can what you worship do you any good, or any harm? No one answers it. Instead a call goes through the crowd: burn him, and support your gods, if you are going to act. Listen to what the call admits. The gods were supposed to look after the people, and now the people are summoned to look after the gods. All that anger, and the question still stands where he left it. The verse tells of one people in one story and gives nobody leave to hate anyone. It asks me something nearer home. When I have no answer, do I say so, or do I go after the one who asked? And what am I guarding that was meant to guard me?",
+    "reflectionBn": "তিনি সোজা একটা প্রশ্ন করেছিলেন: তোমরা যাদের ইবাদত করো, তারা কি তোমাদের কোনো উপকার বা ক্ষতি করতে পারে? কেউ জবাব দেয় না। তার বদলে ভিড়ের ভেতর ডাক ওঠে: তাকে পুড়িয়ে দাও, তোমাদের উপাস্যদের সাহায্য করো, যদি কিছু করতেই চাও। ডাকটা কী স্বীকার করে বসল, কান পেতে শুনুন। উপাস্যদের কথা ছিল মানুষকে দেখে রাখার, আর এখন মানুষকে ডাকা হচ্ছে উপাস্যদের দেখে রাখতে। এত রাগের পরেও প্রশ্নটা দাঁড়িয়ে আছে ঠিক সেখানেই, যেখানে তিনি রেখে গিয়েছিলেন। আয়াতটি এক কাহিনির এক জাতির কথা বলে, কাউকে ঘৃণা করার অনুমতি কাউকে দেয় না। আমাকে সে জিজ্ঞেস করে আরও কাছের কথা। আমার কাছে যখন জবাব থাকে না, আমি কি তা মেনে নিই, নাকি প্রশ্নকারীর পেছনে লাগি? আর আমি এমন কী পাহারা দিয়ে চলেছি, যার কথা ছিল আমাকে পাহারা দেওয়ার?",
+    "pointsEn": [
+      "The last time I had no answer, did I admit it, or did I turn on the person who asked?",
+      "What do I spend my strength protecting that I once expected to protect me?",
+      "Has anyone ever pressed me with 'if you are really with us', and what did I do then that I would not have done alone?",
+      "Where have I taken the strength of my feeling, or the price I paid, as proof that I was right?",
+      "When I feel cornered, do I turn to Allah first, and do I still ask Him in words?"
+    ],
+    "pointsBn": [
+      "শেষবার যখন আমার কাছে জবাব ছিল না, আমি কি তা মেনে নিয়েছিলাম, নাকি যে জিজ্ঞেস করেছিল তার উপরেই চড়াও হয়েছিলাম?",
+      "কোন জিনিসকে বাঁচাতে আমি আমার শক্তি ঢেলে চলেছি, অথচ একদিন ভেবেছিলাম সে-ই আমাকে বাঁচাবে?",
+      "'সত্যিই যদি আমাদের সঙ্গে থাকো', এ কথা বলে কেউ কি কখনো আমাকে চাপ দিয়েছে? তখন আমি এমন কী করেছি, যা একা থাকলে করতাম না?",
+      "নিজের আবেগের জোর, কিংবা যে দাম দিয়েছি তার হিসাব, কোথায় আমি এসবকেই সঠিক হওয়ার প্রমাণ বলে ধরে নিয়েছি?",
+      "কোণঠাসা লাগলে আমি কি সবার আগে আল্লাহর দিকে ফিরি? আর মুখ ফুটে তাঁর কাছে চাই কি এখনো?"
+    ],
+    "lessonEn": "When you have no answer, admit it instead of reaching for force, and give your worship only to the One who never needs you to protect Him.",
+    "lessonBn": "জবাব না থাকলে জোর খাটাতে যাবেন না, সোজাসুজি মেনে নিন। আর ইবাদত রাখুন শুধু তাঁর জন্য, যাঁকে রক্ষা করতে আপনাকে কোনোদিন লাগে না।"
   }
 };
 
