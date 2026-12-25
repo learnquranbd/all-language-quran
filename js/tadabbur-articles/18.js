@@ -1639,6 +1639,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "18:22": {
+    "sections": [
+      {
+        "h": {
+          "en": "Announced Before They Spoke",
+          "bn": "বলার আগেই জানিয়ে দেওয়া"
+        },
+        "p": [
+          {
+            "en": "Sa-yaquluna: they will say. The verse tells the Prophet ﷺ what people are going to say about the young men of the cave, and it gives the sayings in order. Three, the fourth of them their dog. Five, the sixth of them their dog. Seven, and the eighth of them their dog. At-Tabari introduces the speakers only as some of those who wade into the affair of the youths, and he gives them no name at that point. The verse gives none either.",
+            "bn": "সাইয়াকূলূনা: তারা বলবে। গুহার যুবকদের নিয়ে মানুষ কী বলতে যাচ্ছে, আয়াত তা নবী ﷺ-কে আগেই জানিয়ে দিচ্ছে। কথাগুলো আসে একের পর এক। তারা তিনজন, চতুর্থটি তাদের কুকুর। তারা পাঁচজন, ষষ্ঠটি তাদের কুকুর। তারা সাতজন, আর অষ্টমটি তাদের কুকুর। কারা এসব বলছে? তাবারী এখানে শুধু বলেন, যুবকদের বিষয় নিয়ে যারা কথায় মেতে আছে, তাদের কেউ কেউ। এ জায়গায় কারও নাম তিনি দেন না। আয়াতেও কোনো নাম নেই।"
+          },
+          {
+            "en": "The commentators fill in the pronoun differently. As-Sa'di reads the verse as a report of how the People of the Book differed, and al-Muyassar speaks of some of them who wade into the story. Al-Qurtubi first names the people of the Torah and the Prophet's ﷺ contemporaries. Then, each under 'it is said', he gives the Christians who came from Najran, and the Jews who had told the idolaters to ask about the cave. Ma'arif al-Qur'an, from al-Bahr al-Muhit, adds another possibility: people of the sleepers' own age, already at odds over them in 18:21.",
+            "bn": "এই 'তারা' কারা, তাফসীরকারেরা তার উত্তর দেন নানাভাবে। সা'দীর পাঠে আয়াতটি আহলে কিতাবের মতভেদের খবর। মুয়াসসার বলে, তাদের মধ্যে যারা এ কাহিনি নিয়ে কথায় মেতে আছে তাদের কেউ কেউ। কুরতুবী প্রথমে নেন তাওরাতের অনুসারীদের আর নবী ﷺ-এর সমকালীনদের নাম। তারপর 'বলা হয়' বলে আনেন নাজরান থেকে আসা খ্রিস্টানদের কথা। আবার 'বলা হয়' বলে আনেন সেই ইহুদিদের কথা, যারা গুহাবাসীদের ব্যাপারে প্রশ্ন করতে মুশরিকদের শিখিয়ে দিয়েছিল। মাআরিফুল কুরআন আল-বাহরুল মুহীত থেকে আরেকটি সম্ভাবনা জানায়: এরা ঘুমন্ত যুবকদের নিজেদের যুগের মানুষ, ১৮:২১ আয়াতেই যারা তাদের নিয়ে বিবাদে জড়িয়েছিল।"
+          },
+          {
+            "en": "The third saying has a further answer. In the Najran report, which al-Baghawi and al-Qurtubi give without a chain, the visitors said three and five, and it was the Muslims who said seven. As-Sa'di keeps all three sayings among the People of the Book. Whoever the speakers were, the verse describes what some people said about a number, in a dispute long past. It licenses nothing against Jews or Christians, or against any other living person or community.",
+            "bn": "তৃতীয় কথাটির বেলায় আরও একটি উত্তর আছে। নাজরানের বর্ণনাটি বাগাভী ও কুরতুবী আনেন কোনো সূত্র ছাড়া। তাতে অতিথিরা বলেছিল তিনজন আর পাঁচজন, আর সাতজন বলেছিল মুসলিমরা। সা'দী কিন্তু তিনটি কথাই রাখেন আহলে কিতাবের মধ্যে। বক্তা যারাই হোক, আয়াত শুধু জানায় বহু আগের এক বিতর্কে কিছু মানুষ একটা সংখ্যা নিয়ে কী বলেছিল। ইহুদি, খ্রিস্টান বা আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Stone Thrown at the Unseen",
+          "bn": "অদৃশ্যের দিকে ছোড়া ঢিল"
+        },
+        "p": [
+          {
+            "en": "After the first two figures comes a phrase: rajman bil-ghayb. At-Tabari explains it as hurling with conjecture, without the certainty of knowledge, and carries the same sense from Qatada. Al-Qurtubi gives the usage: rajm is speaking on a guess, and whatever people guess at may be called murajjam. He quotes an old line of poetry in which war is only what you have known and tasted, and talk of it is no murajjam tale. The poet's hearers had been there. Those who count the sleepers had not.",
+            "bn": "প্রথম দুই সংখ্যার পরেই আসে একটি কথা: রাজমাম বিল-গাইব। তাবারী এর অর্থ করেন, নিশ্চিত জ্ঞান ছাড়া আন্দাজে ছুড়ে দেওয়া। কাতাদা থেকেও তিনি একই অর্থ আনেন। কুরতুবী শব্দটির ব্যবহার বুঝিয়ে দেন: রাজম মানে অনুমানে কথা বলা, আর মানুষ যা নিয়ে অনুমান করে তাকে বলা যায় মুরাজ্জাম। তিনি পুরোনো এক কবিতার চরণ আনেন। তাতে বলা হয়েছে, যুদ্ধ তো সেটাই, যা তোমরা জেনেছ আর চেখে দেখেছ, এর কথা কোনো মুরাজ্জাম গল্প নয়। কবির শ্রোতারা যুদ্ধে ছিল। ঘুমন্ত যুবকদের যারা গুনছে, তারা সেখানে ছিল না।"
+          },
+          {
+            "en": "Ibn Kathir makes a picture of it. Such a speaker is like someone throwing at a place he does not know: he will hardly hit it, and if he does, it was without aiming. A guess can land on the truth and still be a guess, because the thrower never knew where the mark stood. As-Sa'di puts the fault in the same place: they were saying what they did not know. He also takes the phrase as showing that both figures are wrong.",
+            "bn": "ইবন কাসীর এর একটা ছবি আঁকেন। এমন বক্তা সেই লোকের মতো, যে অচেনা এক জায়গার দিকে ঢিল ছোড়ে। লাগার কথা নয়, আর লেগে গেলেও তা নিশানা করে লাগেনি। আন্দাজ সত্যের গায়ে গিয়ে পড়তে পারে, তবু তা আন্দাজই থাকে, কারণ যে ছুড়েছে সে জানতই না নিশানা কোথায়। সা'দীও দোষটা ধরেন একই জায়গায়: তারা এমন কথা বলছিল, যা তারা জানত না। এ কথা থেকে তিনি আরও বুঝেছেন যে সংখ্যা দুটি ভুল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Remark Falls Silent",
+          "bn": "মন্তব্য যেখানে থেমে গেছে"
+        },
+        "p": [
+          {
+            "en": "The third saying, seven, has no such remark after it, and Ibn Kathir builds on that. Allah related three sayings, which shows that no one held a fourth. He weakened the first two with the words 'guessing at the unseen'. Then He related the third and was silent over it, or affirmed it, and that points to its being correct. As-Sa'di reasons the same way: Allah declared the first two void and did not do so with this one. He calls it the right answer, and sets 'and Allah knows best' inside that very sentence.",
+            "bn": "তৃতীয় কথা, অর্থাৎ সাতজন, এর পরে তেমন কোনো মন্তব্য নেই। ইবন কাসীর এখান থেকেই যুক্তি টানেন। আল্লাহ তিনটি মত উল্লেখ করেছেন, তাতে বোঝা যায় চতুর্থ কোনো মত ছিল না। প্রথম দুটি তিনি দুর্বল করে দিয়েছেন 'অদৃশ্যের দিকে আন্দাজ' বলে। তারপর তৃতীয়টি বলে চুপ থেকেছেন, কিংবা তাকে সমর্থন করেছেন। ইবন কাসীরের মতে, এতেই বোঝা যায় সেটি সঠিক। সা'দীর যুক্তিও একই: আল্লাহ প্রথম দুটিকে বাতিল করেছেন, এটিকে করেননি। তিনি একেই সঠিক বলেন, আর সেই বাক্যের ভেতরেই বসিয়ে দেন 'আল্লাহই ভালো জানেন'।"
+          },
+          {
+            "en": "Al-Baghawi says that Allah confirmed the Muslims' saying after relating what the Christians had said. Behind the number stands Ibn 'Abbas (RA), whose words at-Tabari carries by several routes. In Qatada's version he used to say: 'I am one of those few whom Allah excepted; they were seven, and the eighth of them was their dog' (our translation). These reports stop at the Companion and are not raised to the Prophet ﷺ. They tell us how he understood 'a few' and what he held.",
+            "bn": "বাগাভী বলেন, খ্রিস্টানদের কথা উল্লেখ করার পর আল্লাহ মুসলিমদের কথাটিকেই সত্য বলে সাব্যস্ত করেছেন। সংখ্যাটির পেছনে আছেন ইবন আব্বাস (রাঃ)। তাবারী তাঁর কথা এনেছেন কয়েকটি সূত্রে। কাতাদার বর্ণনায় তিনি বলতেন: 'আল্লাহ যে অল্প কয়জনকে আলাদা করেছেন, আমি তাদেরই একজন। তারা ছিল সাতজন, আর অষ্টমটি তাদের কুকুর' (আমাদের অনুবাদ)। বর্ণনাগুলো সাহাবী পর্যন্ত এসে থামে, নবী ﷺ পর্যন্ত পৌঁছায় না। 'অল্প কয়জন' কথাটি তিনি কীভাবে বুঝেছেন আর তাঁর মত কী ছিল, এগুলো সেটাই জানায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Those Who Counted Eight",
+          "bn": "যাঁরা আটজন বলেছেন"
+        },
+        "p": [
+          {
+            "en": "Another count is on record. Al-Qurtubi, citing al-Mawardi and al-Ghaznawi, says that Ibn Jurayj and Muhammad ibn Ishaq held they were eight, taking 'the eighth of them their dog' to mean the dog's owner. Al-Baghawi also relays eight from Ibn Ishaq, with the word explained as their guardian, and adds that seven is the sound view. Ibn Kathir meets the figure eight in an account that runs through Ibn Ishaq, and thinks it may be the wording of Ibn Ishaq or of someone between him and Ibn 'Abbas (RA).",
+            "bn": "আরেকটি হিসাবও লেখা আছে। কুরতুবী মাওয়ারদী ও গাযনাবীর সূত্রে জানান, ইবন জুরাইজ ও মুহাম্মাদ ইবন ইসহাকের মতে তারা ছিল আটজন। 'অষ্টমটি তাদের কুকুর' কথাটির অর্থ তাঁরা করেছেন, কুকুরটির মালিক। বাগাভীও ইবন ইসহাক থেকে আটজনের কথা আনেন, সেখানে শব্দটির ব্যাখ্যা তাদের পাহারাদার। সঙ্গে তিনি বলে দেন, সাতজনের মতটিই সঠিক। ইবন কাসীর আটের সংখ্যাটি পান ইবন ইসহাকের সূত্রে আসা এক বর্ণনায়। তাঁর ধারণা, কথাটা হয়তো ইবন ইসহাকের, কিংবা তাঁর আর ইবন আব্বাস (রাঃ)-এর মাঝখানের কারও।"
+          },
+          {
+            "en": "Al-Qurtubi draws something else from the verse. On its words about arguing, he writes that here is evidence that Allah did not make their number clear to anyone. That stands beside Ibn Kathir and as-Sa'di, who hear an answer in the silence after seven. This article does not choose for them. In its own words the verse gives figures only as things people will say, three times over. When it gives the Prophet ﷺ something to say, no figure comes with it: my Lord knows best their number.",
+            "bn": "কুরতুবী আয়াত থেকে আরেকটি কথা বের করেন। তর্কের অংশটির আলোচনায় তিনি লেখেন, এখানে প্রমাণ আছে যে আল্লাহ তাদের সংখ্যা কারও কাছেই স্পষ্ট করেননি। ইবন কাসীর ও সা'দী কিন্তু 'সাতজন' কথাটির পরের নীরবতায় একটা জবাব শুনতে পান। দুই কথাই পাশাপাশি রইল, এ লেখা কোনোটি বেছে নেয় না। আয়াতের নিজের ভাষায় সংখ্যা এসেছে শুধু মানুষের মুখের কথা হিসেবে, তিনবার। আর নবী ﷺ-কে যখন কিছু বলতে শেখানো হয়, তখন তার সঙ্গে কোনো সংখ্যা থাকে না: তাদের সংখ্যা আমার রবই ভালো জানেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Small Wa, Many Readings",
+          "bn": "ছোট্ট এক ওয়া, অনেক ব্যাখ্যা"
+        },
+        "p": [
+          {
+            "en": "Only the last of the three sayings has a wa, 'and': seven, and the eighth of them their dog. The grammarians' way, al-Qurtubi says, is that it is a plain connective, brought in at the end of the report on their number to set their affair out and to show that this is the furthest anyone went. Had it been dropped, the sentence would still be sound.",
+            "bn": "তিনটি কথার মধ্যে শুধু শেষেরটিতে একটি ওয়া আছে, অর্থাৎ 'আর': সাতজন, আর অষ্টমটি তাদের কুকুর। কুরতুবী বলেন, ব্যাকরণবিদদের মতে এটি সাধারণ সংযোজক। তাদের সংখ্যার খবর যেখানে শেষ, সেখানে এটি এসেছে বিষয়টা খুলে বলতে, আর জানাতে যে এর বেশি কেউ বলেনি। এটি বাদ দিলেও বাক্য ঠিক থাকত।"
+          },
+          {
+            "en": "Others hear more in it. Al-Baghawi relays a view that makes it a wa of judgement and confirmation: the quarrel is related as far as 'they say seven', and the clause after it confirms the count, since an eighth comes only after a seventh. Al-Qurtubi reports the like from some who held they were seven: the wa alerts the reader that this is the true number. A further view ties the wa to a habit of counting; the reflection on 39:73 tells it, with Ibn Kathir's rejection of an argument built on it.",
+            "bn": "অন্যেরা এতে আরও কিছু শোনেন। বাগাভীর আনা এক মতে এটি ফয়সালা ও নিশ্চয়তার ওয়া। বিতর্কের বর্ণনা চলে 'তারা বলে সাতজন' পর্যন্ত, আর পরের অংশ সেই সংখ্যাকে নিশ্চিত করে, কারণ সপ্তমের পরেই তো অষ্টম আসে। যাঁরা সাতজন বলেছেন, তাঁদের কারও কারও কাছ থেকে কুরতুবীও এমন কথা আনেন: ওয়াটি পাঠককে সজাগ করে দেয় যে এই সংখ্যাটিই সত্য। আরেকটি মত ওয়াটিকে জোড়ে গোনার এক অভ্যাসের সঙ্গে। সে কথা আছে ৩৯:৭৩ আয়াতের আলোচনায়। এর উপর দাঁড় করানো এক যুক্তি ইবন কাসীর কীভাবে নাকচ করেছেন, তাও সেখানে আছে।"
+          },
+          {
+            "en": "Al-Qushayri, as al-Qurtubi quotes him, objects to the counting habit. From where, he asks, was seven ever their limit? He answers with the names of Allah in 59:23: al-Malik, al-Quddus, as-Salam, al-Mu'min, al-Muhaymin, al-'Aziz, al-Jabbar, al-Mutakabbir. The eighth arrives with no wa. He adds that the wa could have stood in the earlier phrases and been absent here, so hunting for a hidden reason in it is far-fetched. He compares 15:4, where a like clause has the wa, with 26:208, where it has none.",
+            "bn": "কুরতুবীর উদ্ধৃতিতে কুশাইরী গোনার অভ্যাসের যুক্তিতে আপত্তি তোলেন। তাঁর প্রশ্ন, তাদের গোনা যে সাতটিতে গিয়েই শেষ হতো, এ কথা এল কোথা থেকে? জবাবে তিনি আনেন ৫৯:২৩ আয়াতে আল্লাহর নামগুলো: আল-মালিক, আল-কুদ্দুস, আস-সালাম, আল-মুমিন, আল-মুহাইমিন, আল-আযীয, আল-জাব্বার, আল-মুতাকাব্বির। অষ্টম নামটি এসেছে ওয়া ছাড়াই। তিনি আরও বলেন, আগের দুই কথায় ওয়া থেকে এখানে না থাকলেও চলত। তাই এর পেছনে গোপন কারণ খোঁজা কষ্টকল্পনা। তুলনা হিসেবে তিনি দেখান, ১৫:৪ আয়াতে একই ধরনের বাক্যে ওয়া আছে, আর ২৬:২০৮ আয়াতে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Answer Without a Figure",
+          "bn": "যে জবাবে সংখ্যা নেই"
+        },
+        "p": [
+          {
+            "en": "Qul rabbi a'lamu bi-'iddatihim: say, my Lord knows best their number. At-Tabari has the words addressed to the very people who hold these opinions. Ibn Kathir takes from it a manner for every such place. The best course is to hand the knowledge back to Allah, since there is no need to wade into such things without it. When He lets us know something, we say it; otherwise we stop where we were stopped.",
+            "bn": "কুল রাব্বী আ'লামু বি-ইদ্দাতিহিম: বলো, তাদের সংখ্যা আমার রবই ভালো জানেন। তাবারীর মতে কথাটা তাদেরই উদ্দেশে, যারা এসব মত আঁকড়ে আছে। ইবন কাসীর এ থেকে এমন সব জায়গার জন্য একটা আদব বের করেন। সবচেয়ে ভালো হলো জ্ঞানটা আল্লাহর হাতে ছেড়ে দেওয়া, কারণ না জেনে এসব নিয়ে কথায় মাতার কোনো দরকার নেই। তিনি কিছু জানালে আমরা তা বলি, না জানালে যেখানে থামানো হয়েছে সেখানেই থামি।"
+          },
+          {
+            "en": "Ma ya'lamuhum illa qalil: none knows them but a few. Qatada says a few of the people, and al-Muyassar a few of His creation. A report in at-Tabari, through 'Ata' al-Khurasani, has Ibn 'Abbas (RA) explain them as the People of the Book, and al-Qurtubi gives that as 'Ata's view. As-Sa'di describes them by what they had: they reached the right answer, and they knew that they had reached it. That second half separates them from the thrower whose stone happens to land.",
+            "bn": "মা ইয়া'লামুহুম ইল্লা কালীল: অল্প কয়জন ছাড়া তাদের কথা কেউ জানে না। এই অল্প কয়জন কারা? কাতাদা বলেন মানুষের মধ্যে অল্প কয়জন, মুয়াসসার বলে তাঁর সৃষ্টির মধ্যে অল্প কয়জন। তাবারীর এক বর্ণনায়, আতা আল-খুরাসানীর সূত্রে, ইবন আব্বাস (রাঃ) এদের বলেছেন আহলে কিতাব। কুরতুবী একে আতার মত হিসেবেই আনেন। সা'দী তাদের চেনান তাদের গুণ দিয়ে: তারা সঠিক জবাবে পৌঁছেছিল, আর জানত যে পৌঁছেছে। দ্বিতীয় অংশটাই আসল। যার ঢিল হঠাৎ নিশানায় লেগে যায়, তার সঙ্গে এদের তফাত এখানেই।"
+          },
+          {
+            "en": "The same answer, that the Lord knows best, sounds in 18:19, 18:21 and 18:26, and the reflections on those verses tell each one. Some commentaries go further here and list the young men by name. This article does not repeat the lists. Ibn Kathir says their soundness is open to question, since most of this was received from the People of the Book. Ma'arif al-Qur'an says no sound hadith establishes the names. The verse itself names no one, and asks no one to find out.",
+            "bn": "রবই ভালো জানেন, এই একই জবাব শোনা যায় ১৮:১৯, ১৮:২১ ও ১৮:২৬ আয়াতে। প্রতিটির কথা আছে সেই আয়াতের আলোচনায়। কিছু তাফসীর এখানে আরও এগিয়ে যুবকদের নামের তালিকাও দেয়। সেই তালিকা এ লেখায় তোলা হলো না। ইবন কাসীর বলেন, নামগুলো ঠিক কি না তা নিয়ে প্রশ্ন আছে, কারণ এসবের বেশির ভাগই আহলে কিতাবের কাছ থেকে পাওয়া। মাআরিফুল কুরআন জানায়, কোনো সহীহ হাদীসে নামগুলো প্রমাণিত নয়। আয়াত নিজে কারও নাম বলে না, খুঁজে বের করতেও বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Arguing Only on the Surface",
+          "bn": "তর্ক শুধু উপর উপর"
+        },
+        "p": [
+          {
+            "en": "Fa-la tumari fihim illa mira'an zahira: so do not dispute about them except in an outward dispute. At-Tabari records two explanations. On the first, the Prophet ﷺ may recite to them what Allah has told him and dispute no further; so Ibn 'Abbas (RA), Mujahid, Qatada and ad-Dahhak, and in Qatada's words, what We have told you of their affair is enough for you. On the second, from Ibn Zayd, he may tell them: it is not as you say, you do not know their number.",
+            "bn": "ফালা তুমারি ফীহিম ইল্লা মিরাআন যাহিরা: তাই তাদের নিয়ে তর্ক কোরো না, উপর উপর তর্ক ছাড়া। তাবারী এর দুটি ব্যাখ্যা আনেন। প্রথমটি হলো, আল্লাহ যা জানিয়েছেন নবী ﷺ তা তাদের পড়ে শোনাবেন, এর বেশি তর্কে যাবেন না। এ মত ইবন আব্বাস (রাঃ), মুজাহিদ, কাতাদা ও দাহহাকের। কাতাদার ভাষায়, তাদের ব্যাপারে আমি আপনাকে যা জানিয়েছি তা-ই আপনার জন্য যথেষ্ট। দ্বিতীয়টি ইবন যায়দের: তিনি তাদের বলতে পারেন, তোমরা যা বলছ তা নয়, তোমরা তাদের সংখ্যা জানো না।"
+          },
+          {
+            "en": "Others describe its manner. Ibn Kathir says easy and gentle, since little is gained from knowing this. As-Sa'di says built on knowledge and certainty, and of some use. Al-Qurtubi adds that the verse does not permit the Prophet ﷺ to wrangle at all. His replies are called mira' by way of borrowing, because the People of the Book were wrangling with him, and the word zahir then sets them apart from the wrangling that is blamed.",
+            "bn": "অন্যেরা বলেন তর্কের ধরন নিয়ে। ইবন কাসীরের কথায় তা হবে সহজ ও নরম, কারণ এসব জেনে বড় কোনো লাভ নেই। সা'দীর কথায় তা দাঁড়াবে জ্ঞান ও নিশ্চয়তার উপর, আর তাতে কিছু উপকারও থাকবে। কুরতুবী যোগ করেন, এ আয়াত নবী ﷺ-কে ঝগড়ার অনুমতিই দেয়নি। আহলে কিতাব তাঁর সঙ্গে তর্ক করছিল বলে তাঁর জবাবকেও ধার করা অর্থে মিরা বলা হয়েছে। তারপর যাহির শব্দটি সেই জবাবকে নিন্দিত ঝগড়া থেকে আলাদা করে দিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whom to Ask, About What",
+          "bn": "কাকে জিজ্ঞেস, কোন বিষয়ে"
+        },
+        "p": [
+          {
+            "en": "Wa la tastafti fihim minhum ahada: and do not ask any of them about them. At-Tabari explains 'any of them' as the People of the Book, Mujahid as the Jews, and at-Tabari gives the reason: they do not know the count and speak by guesswork. Al-Baghawi says, do not go back to their word after We have informed you. Ma'arif al-Qur'an closes a second door as well, the question asked only to expose someone's ignorance or disgrace him, which would not suit the high character of prophets.",
+            "bn": "ওয়ালা তাস্তাফতি ফীহিম মিনহুম আহাদা: আর তাদের ব্যাপারে এদের কাউকে জিজ্ঞেস কোরো না। 'এদের' বলতে তাবারী বোঝেন আহলে কিতাব, মুজাহিদ বোঝেন ইহুদি। কারণটাও তাবারী বলে দেন: তারা সংখ্যা জানে না, আন্দাজে কথা বলে। বাগাভীর ব্যাখ্যা, আমি আপনাকে জানিয়ে দেওয়ার পর তাদের কথায় ফিরে যাবেন না। মাআরিফুল কুরআন আরও এক রকম প্রশ্নের দরজা বন্ধ করে: যে প্রশ্ন করা হয় শুধু কারও অজ্ঞতা ফাঁস করতে বা তাকে অপমান করতে। নবীদের উঁচু চরিত্রের সঙ্গে তা মানায় না।"
+          },
+          {
+            "en": "As-Sa'di draws a rule and then its limit. No ruling is sought from someone unfit to give it, because he falls short in the matter, or does not care what he says. Yet a person may be unfit to be asked about one thing and fit for another, for Allah did not forbid asking them altogether, only about the cave and what resembles it. Al-Muyassar keeps it as narrow: do not ask them about the young men's number and circumstances, for they do not know that. The limit is drawn around one story, not around a people, and this article gives no ruling.",
+            "bn": "সা'দী এখান থেকে একটা নিয়ম বের করেন, তারপর তার সীমাও টেনে দেন। যে ফতোয়া দেওয়ার যোগ্য নয়, তার কাছে ফতোয়া চাওয়া যাবে না। হয়তো বিষয়টায় তার জ্ঞান কম, কিংবা কী বলছে তা নিয়ে তার কোনো পরোয়া নেই। তবে একজন মানুষ এক বিষয়ে অযোগ্য হয়েও অন্য বিষয়ে যোগ্য হতে পারে। কারণ আল্লাহ তাদের জিজ্ঞেস করতে একেবারে নিষেধ করেননি, নিষেধ করেছেন গুহাবাসীদের কাহিনি আর এ ধরনের বিষয়ে। মুয়াসসারও কথাটা এমন ছোট সীমাতেই রাখে: যুবকদের সংখ্যা ও অবস্থা নিয়ে তাদের জিজ্ঞেস করবেন না, কারণ তারা তা জানে না। সীমাটা টানা একটি কাহিনিকে ঘিরে, কোনো জনগোষ্ঠীকে ঘিরে নয়। আর এ লেখা কোনো ফতোয়া দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Long Disputes Cost",
+          "bn": "লম্বা তর্কের দাম"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a graded hadith to this verse. A general one, not tied to it, speaks of mira', the verse's own word. Abu Dawud (4800) records it from Abu Umamah (RA) and gives no grading. In it the Prophet ﷺ guarantees a house in the outskirts of Paradise to whoever leaves quarrelling, even when he is right. The reflection on 3:105 has the full wording. Here, as-Sa'di says, even the right number would bring people no benefit, in religion or in this world.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে মান উল্লেখ করা কোনো হাদীস জোড়েনি। তবে একটি সাধারণ হাদীসে, যা এ আয়াতের সঙ্গে সম্পৃক্ত নয়, আয়াতের মিরা শব্দটিই আছে। আবু দাউদ (৪৮০০) সেটি আবু উমামা (রাঃ) থেকে বর্ণনা করেন, কোনো মান উল্লেখ করেননি। তাতে নবী ﷺ জান্নাতের প্রান্তে একটি ঘরের জিম্মা নেন তার জন্য, যে ঠিক কথার উপর থেকেও ঝগড়া ছেড়ে দেয়। পুরো কথাটি আছে ৩:১০৫ আয়াতের আলোচনায়। আর এ বিষয়ে সা'দী বলেন, সঠিক সংখ্যাটি জানলেও মানুষের কোনো লাভ হতো না, দ্বীনেও না, দুনিয়াতেও না।"
+          },
+          {
+            "en": "What such talk takes away, he does count: time is wasted, and the affection between hearts is touched, for nothing. Ma'arif al-Qur'an makes it a working rule. Say clearly what needs saying; if the other side presses on, answer briefly from what was already said, and end it. The verse gives its reader a sentence to say and a place to stop. The next, 18:23, turns from what people guess about the past to what they promise about tomorrow.",
+            "bn": "এমন তর্ক কী কেড়ে নেয়, সে হিসাব অবশ্য সা'দী দেন: সময় নষ্ট হয়, আর মনের ভালোবাসায় আঁচ লাগে, অথচ হাতে আসে না কিছুই। মাআরিফুল কুরআন একে কাজের নিয়ম বানিয়ে দেয়। যা বলা দরকার তা স্পষ্ট করে বলুন। অন্য পক্ষ তবু তর্ক টানলে আগের কথার সূত্রেই অল্প কথায় জবাব দিন, তারপর ইতি টানুন। আয়াত পাঠকের হাতে দেয় বলার মতো একটি বাক্য, আর থামার একটি জায়গা। পরের আয়াত ১৮:২৩ অতীত নিয়ে মানুষের আন্দাজ ছেড়ে চলে যায় আগামীকাল নিয়ে তাদের ওয়াদার দিকে।"
+          }
+        ]
+      }
+    ]
+  },
   "18:23-24": {
     "sections": [
       {

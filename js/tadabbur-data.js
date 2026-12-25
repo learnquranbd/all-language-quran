@@ -62813,6 +62813,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah gave Yusuf judgement and knowledge before the day he needed them. Keep doing good in your quiet years, and act on what you already know.",
     "lessonBn": "যেদিন দরকার পড়বে, তার আগেই আল্লাহ ইউসুফ (আঃ)-কে বিচারবোধ ও জ্ঞান দিয়েছিলেন। নিরিবিলি বছরগুলোতেও ভালো কাজ করে যান, আর যা জানেন তা কাজে লাগান।"
+  },
+  "18:22": {
+    "reflectionEn": "Three, says one voice, and their dog the fourth. Five, says another, and their dog the sixth. Seven, says a third, and the eighth of them their dog. A handful of young men left everything for their Lord, and people are left counting heads. The first two answers are called what they are: guesses at something unseen. Then the Prophet ﷺ is given his sentence: my Lord knows best their number. No figure follows it. Argue only lightly, the verse adds, and do not go asking about them. I know such arguments: a small point, none of us was there, and the evening is gone. How often do I throw a guess and call it an answer? When did I last let a small question go, and lose nothing?",
+    "reflectionBn": "একজন বলে, তারা তিনজন, চতুর্থটি তাদের কুকুর। আরেকজন বলে, পাঁচজন, ষষ্ঠটি তাদের কুকুর। তৃতীয় কেউ বলে, সাতজন, আর অষ্টমটি তাদের কুকুর। কয়েকজন যুবক রবের জন্য সব ছেড়ে গেল, আর মানুষ পড়ে রইল মাথা গোনা নিয়ে। প্রথম দুই জবাবের আসল পরিচয় আয়াতই দিয়ে দেয়: না দেখা জিনিসের দিকে ছুড়ে দেওয়া আন্দাজ। তারপর নবী ﷺ-এর মুখে তুলে দেওয়া হয় একটি বাক্য: তাদের সংখ্যা আমার রবই ভালো জানেন। এর পরে কোনো সংখ্যা আসে না। আয়াত আরও বলে, তর্ক করলে হালকাভাবে করো, আর তাদের ব্যাপারে কাউকে জিজ্ঞেস করে বেড়িয়ো না। এমন তর্ক আমার চেনা। বিষয়টা ছোট, আমরা কেউ সেখানে ছিলাম না, অথচ গোটা সন্ধ্যা চলে গেল। কতবার আমি আন্দাজ ছুড়ে দিয়ে তাকে জবাব বলে চালাই? শেষ কবে একটা ছোট প্রশ্ন ছেড়ে দিয়েছি, আর তাতে আমার কিছুই হারায়নি?",
+    "pointsEn": [
+      "What have I passed on this month that I never saw, never checked, and never learned from anyone who knew?",
+      "Which small dispute has cost me an evening, or some of the warmth in a friendship, and what would I have lost by leaving it?",
+      "When I take a question to someone, do I ask whether they know the subject, or only whether they will agree with me?",
+      "Have I ever asked a question just to show up what another person does not know?",
+      "Once I have said what is clear, can I stop there, even if the other person keeps the last word?"
+    ],
+    "pointsBn": [
+      "এ মাসে এমন কোন কথা আমি অন্যকে বলেছি, যা নিজে দেখিনি, যাচাই করিনি, জানে এমন কারও কাছ থেকেও শিখিনি?",
+      "কোন ছোট তর্ক আমার একটা সন্ধ্যা কেড়ে নিয়েছে, কিংবা বন্ধুত্বের উষ্ণতা কমিয়ে দিয়েছে? সেটা ছেড়ে দিলে আমার কী এমন ক্ষতি হতো?",
+      "কারও কাছে প্রশ্ন নিয়ে গেলে আমি কি দেখি তিনি বিষয়টা জানেন কি না, নাকি শুধু দেখি তিনি আমার সঙ্গে একমত হবেন কি না?",
+      "অন্যের না জানাটা সবার সামনে আনতেই কি আমি কখনো প্রশ্ন করেছি?",
+      "যা স্পষ্ট তা বলে দেওয়ার পর আমি কি থামতে পারি, শেষ কথাটা অন্যজনের হলেও?"
+    ],
+    "lessonEn": "Do not throw guesses at what you cannot see. Say 'my Lord knows best', keep any argument short and gentle, and take your questions to those who know.",
+    "lessonBn": "যা দেখেননি তার দিকে আন্দাজ ছুড়বেন না। বলুন, 'আমার রবই ভালো জানেন'। তর্ক করতে হলে অল্প কথায়, নরমভাবে করুন, আর প্রশ্ন নিয়ে যান তাদের কাছে, যারা জানে।"
   }
 };
 
