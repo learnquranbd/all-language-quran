@@ -60373,6 +60373,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let your yes mean the same alone as it does in company, and when others go back on theirs, leave it to Allah and carry on with what is right.",
     "lessonBn": "সবার সামনে দেওয়া কথা একা থাকলেও রাখুন, আর অন্যরা কথা ভাঙলে তা আল্লাহর হাতে ছেড়ে ঠিক কাজে লেগে থাকুন।"
+  },
+  "4:151": {
+    "reflectionEn": "One can say 'I believe in some of them' and think of it as a kind of faith. This verse answers with one word, truly, and the comfortable place in the middle is gone. A messenger is believed because of the One who sent him, so a belief that stops at the messenger I prefer was resting on my preference. The verdict here is Allah's, about those He described; it is not mine to pass on anyone. What is mine is the question behind it. Why do I believe what I believe? Because it came from my Lord, or because it came with my home and suits my life? If it is the first, I will want to know all of it, even the part that costs me.",
+    "reflectionBn": "'কতককে মানি' বলে কেউ ভাবতে পারে, এটাও তো এক রকম ঈমান। আয়াতটি জবাব দেয় এক শব্দে, 'প্রকৃতই', আর মাঝখানের আরামের জায়গাটা আর থাকে না। রসূলকে মানা হয় যিনি পাঠিয়েছেন তাঁর কারণে। তাই যে ঈমান আমার পছন্দের রসূলে এসেই থেমে যায়, তা দাঁড়িয়ে ছিল আমার পছন্দের উপর। এ রায় আল্লাহর, তাঁর নিজের বর্ণনা করা লোকদের সম্পর্কে। কারও উপর তা বসিয়ে দেওয়া আমার কাজ নয়। আমার কাজ এর পেছনের প্রশ্নটা নিয়ে বসা। আমি যা মানি, তা কেন মানি? রবের কাছ থেকে এসেছে বলে, নাকি নিজের ঘরে পেয়েছি আর জীবনের সঙ্গে মিলে যায় বলে? প্রথমটা হলে আমি এর সবটুকুই জানতে চাইব, যেটুকু মানতে কষ্ট হয় সেটুকুও।",
+    "pointsEn": [
+      "If someone asked why I believe in the Messenger ﷺ, would my answer be about Allah who sent him, or about the home I was born into?",
+      "Which part of what he brought have I quietly avoided looking into, and what am I afraid I would find there?",
+      "When I weigh two claims, do I ask as much proof of the one I like as of the one I dislike?",
+      "What has been taking the hours in which I could have learned my religion better, and did I really need it?",
+      "Have I ever turned words like these on a living person, when they were given to me to examine myself?"
+    ],
+    "pointsBn": [
+      "কেউ যদি জিজ্ঞেস করে আমি রসূল ﷺ-কে কেন মানি, আমার উত্তরে কি থাকবে আল্লাহর কথা, যিনি তাঁকে পাঠিয়েছেন, নাকি যে ঘরে জন্মেছি তার কথা?",
+      "তিনি যা এনেছেন, তার কোন অংশটা আমি চুপচাপ এড়িয়ে গেছি? সেখানে কী পেয়ে যাব বলে আমার ভয়?",
+      "দুটি দাবি যাচাই করার সময় অপছন্দেরটার কাছে যত প্রমাণ চাই, পছন্দেরটার কাছেও কি তত চাই?",
+      "যে সময়ে দ্বীনটা আরও ভালো করে শিখতে পারতাম, তা কোথায় চলে যাচ্ছে? জিনিসটা কি সত্যিই আমার দরকার ছিল?",
+      "এমন কথা আমাকে দেওয়া হয়েছে নিজেকে যাচাই করতে। আমি কি কখনো তা জীবিত কোনো মানুষের দিকে ছুড়ে দিয়েছি?"
+    ],
+    "lessonEn": "Believe in every messenger because Allah sent him, and hold to all that came from Him; leave the verdict on people to Allah, and examine your own reasons first.",
+    "lessonBn": "আল্লাহ পাঠিয়েছেন বলেই প্রত্যেক রসূলকে মানুন, আর তাঁর কাছ থেকে যা এসেছে তার সবটুকু ধরে রাখুন। মানুষের রায় আল্লাহর হাতে ছেড়ে দিন, আগে যাচাই করুন নিজের কারণগুলো।"
   }
 };
 

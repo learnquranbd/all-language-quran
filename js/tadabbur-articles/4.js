@@ -12379,6 +12379,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:151": {
+    "sections": [
+      {
+        "h": {
+          "en": "Described First, Then Named",
+          "bn": "আগে বর্ণনা, তারপর নাম"
+        },
+        "p": [
+          {
+            "en": "The verse before this one is a description still waiting for its verdict. 4:150 speaks of those who disbelieve in Allah and His messengers, who wish to divide between Allah and His messengers, who say 'we believe in some and disbelieve in others', and who want to take a way in between. Then 4:151 gives the verdict in eight Arabic words: ula'ika humu al-kafiruna haqqan, wa-a'tadna lil-kafirina 'adhaban muhina. Those are the disbelievers, truly, and We have prepared for the disbelievers a humiliating punishment.",
+            "bn": "আগের আয়াতটা এমন এক বর্ণনা, যার রায় শোনানো তখনো বাকি। ৪:১৫০ বলছে তাদের কথা, যারা আল্লাহ ও তাঁর রসূলদের অস্বীকার করে, আল্লাহ আর তাঁর রসূলদের মধ্যে পার্থক্য করতে চায়, বলে 'কতককে মানি আর কতককে মানি না', আর মাঝামাঝি একটা রাস্তা ধরতে চায়। তারপর ৪:১৫১ আরবিতে মাত্র আটটি শব্দে রায়টা জানিয়ে দেয়: উলাইকা হুমুল কাফিরূনা হাক্কা, ওয়া আ'তাদনা লিলকাফিরীনা আযাবাম মুহীনা। তারাই প্রকৃত কাফির, আর কাফিরদের জন্য আমি অপমানজনক শাস্তি তৈরি করে রেখেছি।"
+          },
+          {
+            "en": "At-Tabari hears the verse as Allah alerting His servants: O people, these whose description I have given you are the people of disbelief in Me. Be certain of it, he paraphrases, and do not let their claim to affirm certain Books and messengers make you doubt. So the question the verse settles is narrow. It is not whether these people say they believe; 4:150 has already reported that they do. It is what such a belief amounts to. The opposite answer, belief in every messenger, comes next, and it is told on the page for 4:152 and 4:153.",
+            "bn": "তাবারী এ আয়াতকে শোনেন বান্দাদের উদ্দেশে আল্লাহর সতর্কবাণী হিসেবে: হে মানুষ, যাদের পরিচয় তোমাদের দিলাম, তারাই আমাকে অস্বীকারকারী। তাঁর ব্যাখ্যায় আল্লাহ বলছেন, এ ব্যাপারে নিশ্চিত থাকো। কিছু কিতাব আর রসূলকে মানার যে দাবি তারা করে, তা যেন তোমাদের সন্দেহে না ফেলে। তাহলে আয়াতটি যে প্রশ্নের মীমাংসা করে, তার পরিসর ছোট। তারা ঈমানের দাবি করে কি না, প্রশ্ন সেটা নয়; সে দাবির কথা ৪:১৫০ আগেই জানিয়েছে। প্রশ্ন হলো, এমন ঈমানের দাম কতটুকু। এর উল্টো জবাব, সব রসূলের উপর ঈমান, আসছে ঠিক পরেই। তার কথা আছে ৪:১৫২ ও ৪:১৫৩ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Rank in the Middle",
+          "bn": "মাঝখানে কোনো স্তর নেই"
+        },
+        "p": [
+          {
+            "en": "Why add haqqan, truly, when 'those are the disbelievers' was already plain? As-Sa'di answers: so that no one imagines their rank to be midway between faith and disbelief. 4:150 ended on that very wish, a way in between, and this one word refuses it. The Muyassar paraphrases to the same effect: they are the people of a confirmed disbelief, about which there is no doubt. Surah al-Anfal uses the same word on the other side, 'those are the believers, truly' (8:4), and that verse's own page looks at it.",
+            "bn": "'তারাই কাফির' বললেই তো কথাটা পরিষ্কার ছিল। তাহলে হাক্কান, অর্থাৎ 'প্রকৃতই', যোগ করা কেন? সা'দী উত্তর দেন: কেউ যেন মনে না করে যে তাদের অবস্থান ঈমান আর কুফরের মাঝামাঝি কোথাও। ৪:১৫০ শেষ হয়েছিল ঠিক এ ইচ্ছার কথা দিয়েই, মাঝখান দিয়ে একটা রাস্তা। এই এক শব্দ সে রাস্তা বন্ধ করে দেয়। মুয়াসসারের ভাষ্যও তাই বলে: এদের কুফর প্রমাণিত, তাতে কোনো সন্দেহ নেই। সূরা আনফালে একই শব্দ এসেছে উল্টো দিকে, 'তারাই প্রকৃত মুমিন' (৮:৪)। তার আলোচনা আছে ওই আয়াতের নিজের লেখায়।"
+          },
+          {
+            "en": "Al-Qurtubi calls the phrase an emphasis that removes a false impression about their faith. They had just been described as saying 'we believe in some', and a listener might suppose that this some does them good. It does not benefit them, he says, once they disbelieve in His Messenger. Then he follows the denial outward: whoever disbelieves in His Messenger has disbelieved in Allah, and in every messenger who gave good news of that Messenger. Al-Baghawi has a single line: their disbelief is confirmed so that it may be known that disbelief in some of them is like disbelief in all.",
+            "bn": "কুরতুবী বলেন, কথাটা এসেছে জোর দিতে, তাদের ঈমান নিয়ে ভুল ধারণা দূর করতে। একটু আগেই তাদের মুখের কথা এসেছে, 'কতককে মানি'। শ্রোতা ভাবতে পারত, এই কতকটুকু হয়তো তাদের কাজে আসবে। তিনি বলেন, আল্লাহর রসূলকে অস্বীকার করলে তা তাদের কোনো কাজে আসে না। এরপর তিনি দেখান অস্বীকারটা কত দূর গড়ায়: তাঁর রসূলকে যে অস্বীকার করল, সে আল্লাহকেই অস্বীকার করল, আর অস্বীকার করল সেই রসূলের সুসংবাদ দেওয়া প্রত্যেক রসূলকে। বাগাভীর কথা এক লাইনের: তাদের কুফর নিশ্চিত করে বলা হয়েছে, যাতে জানা যায় যে রসূলদের কতককে অস্বীকার করা সবাইকে অস্বীকার করার মতোই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Measured by the Book They Hold",
+          "bn": "নিজের মানা কিতাবের মাপে"
+        },
+        "p": [
+          {
+            "en": "That denying one messenger is denying them all is told at 15:80 and 25:37. This verse presses further: even the faith these people do claim does not stand. Three commentators argue for that, each from a different side. At-Tabari begins with a definition. The believer in the Books and the messengers is the one who affirms everything in the Book he claims to believe, and everything brought by the messenger he claims to believe. Faith in a Book, on this definition, is never a selection made from it.",
+            "bn": "একজন রসূলকে অস্বীকার করা মানে সবাইকে অস্বীকার করা, এ কথা ১৫:৮০ ও ২৫:৩৭ আয়াতের লেখায় বলা আছে। এ আয়াত আরও এগিয়ে যায়: যেটুকু ঈমানের দাবি তারা করে, সেটুকুও টেকে না। তিনজন তাফসীরকার তিন দিক থেকে এর পক্ষে যুক্তি দেন। তাবারী শুরু করেন সংজ্ঞা দিয়ে। কিতাব ও রসূলদের উপর ঈমানদার সে-ই, যে নিজের মানা কিতাবের সবটুকু সত্য বলে মানে, আর নিজের মানা রসূল যা এনেছেন তার সবটুকুও। এ সংজ্ঞায় কিতাবের উপর ঈমান কখনো কিতাব থেকে বাছাই করে নেওয়া নয়।"
+          },
+          {
+            "en": "Then he applies it. Whoever affirms part of that and denies part is denying the prophethood of the messenger whose message he denied in part, and whoever denies a prophet's prophethood is calling him a liar. So those who rejected some prophets and claimed to affirm others were belying the very ones they claimed, because they belied some of what those had brought them from their Lord. Al-Qurtubi's clause about the good news fits here. The link is ours, not drawn by either commentator: to turn away the messenger who was announced is to turn away the announcement.",
+            "bn": "এরপর তিনি সংজ্ঞাটা কাজে লাগান। কেউ এর কিছু সত্য বলে মানল, আর কিছু মিথ্যা বলল। যাঁর আনা কথার কিছু অংশ সে মিথ্যা বলল, তাঁর নবুওয়াতই সে অস্বীকার করল। আর যে কোনো নবীর নবুওয়াত অস্বীকার করে, সে তাঁকে মিথ্যাবাদী বলে। তাই যারা কিছু নবীকে অস্বীকার করে অন্যদের মানার দাবি করল, তারা আসলে সেই অন্যদেরই মিথ্যাবাদী বলল। কারণ রবের কাছ থেকে তাঁদের আনা কথারই কিছু অংশ তারা মিথ্যা বলেছে। কুরতুবীর সুসংবাদের কথাটা এখানে মিলে যায়। যোগসূত্রটা আমাদের টানা, দুই তাফসীরকারের কারও নয়: যাঁর আসার খবর দেওয়া হয়েছিল, তাঁকে ফিরিয়ে দিলে খবরটাকেও ফিরিয়ে দেওয়া হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Proof, the Same Doubt",
+          "bn": "একই প্রমাণ, একই সংশয়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di argues from evidence. Why are they disbelievers even in what they claimed to believe? Because, he says, every proof that led them to believe in the one they accepted is there for the prophet they rejected: that same proof, or its like, or something above it. And every doubt by which they claim to discredit the prophet they rejected has its like, or a greater one, in the case of the one they accepted. By their own measure, then, the two cases stand level, and the evidence gives them no ground for choosing.",
+            "bn": "সা'দী যুক্তি দেন প্রমাণের দিক থেকে। যাঁকে মানার দাবি, তাঁর বেলায়ও কেন তারা অস্বীকারকারী? তিনি বলেন, যে নবীকে তারা মেনেছে, তাঁকে মানার পেছনে যত দলিল ছিল, তার সবই আছে সেই নবীর পক্ষেও, যাঁকে তারা অস্বীকার করেছে: হয় সেই একই দলিল, নয় তার মতো, নয়তো তার চেয়ে বড় দলিল। আর অস্বীকার করা নবীকে খাটো করতে যত সংশয় তারা তোলে, তার মতো কিংবা তার চেয়ে বড় সংশয় থেকে যায় তাদের মানা নবীর বেলায়ও। তাদের নিজেদের মাপেই তাহলে দুজনের ব্যাপার সমান। প্রমাণের দিক থেকে বাছাই করার কোনো ভিত্তি তাদের হাতে থাকে না।"
+          },
+          {
+            "en": "What, then, decided between the two? Nothing is left after that, he writes, except craving and whim, and a bare claim that anyone could answer with its like. What follows is our reading of his argument, not his words. The argument takes nothing from the honour of the messenger they accepted. It only picks up their reasons for accepting him and asks why those reasons stopped working at the next name. If the proof was enough for the first, it was enough for the second, and the only answer left is that they did not want him.",
+            "bn": "তাহলে দুজনের মধ্যে বাছাইটা করল কীসে? এরপর আর বাকি থাকে, তাঁর কথায়, শুধু মনের ঝোঁক আর খেয়ালখুশি, আর এমন এক খালি দাবি যার পাল্টা দাবি যে কেউ তুলতে পারে। এরপরের কথাগুলো তাঁর নয়, তাঁর যুক্তি থেকে আমাদের বোঝা। যে রসূলকে তারা মেনেছিল, তাঁর সম্মান এতে একটুও কমে না। এ যুক্তি শুধু তাঁকে মানার কারণগুলো হাতে নিয়ে জিজ্ঞেস করে, পরের নামে এসে সেগুলো অচল হলো কেন? প্রমাণ প্রথমজনের জন্য যথেষ্ট হলে দ্বিতীয়জনের জন্যও যথেষ্ট। তখন তাদের কাছে একটাই জবাব থাকে: তাঁকে তারা চায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Believed for What Reason?",
+          "bn": "মেনেছিল কোন কারণে?"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir argues from the reason for believing. Their disbelief is established beyond escape, he says, even in the messenger they claimed to believe in, because that is not faith as the Shari'a means it. Had they believed in him because he is Allah's messenger, they would have believed in his equal, and in another whose evidence is clearer and whose proof is stronger, if they had looked into his prophethood as it deserves. The abridged English edition adds: or at least they would have striven to learn the truth about the other messenger.",
+            "bn": "ইবন কাসীর যুক্তি দেন ঈমানের কারণ ধরে। তিনি বলেন, যাঁকে মানার দাবি তারা করে, তাঁর বেলায়ও তাদের কুফর নিঃসন্দেহে সাব্যস্ত, কারণ শরিয়ত যাকে ঈমান বলে, এ তা নয়। তিনি আল্লাহর রসূল, এ কারণেই যদি তারা তাঁকে মানত, তবে তাঁর মতো আরেকজনকেও মানত। মানত তাঁকেও, যাঁর দলিল আরও স্পষ্ট, প্রমাণ আরও শক্ত, যদি তাঁর নবুওয়াতের দিকে তারা ঠিকমতো তাকিয়ে দেখত। সংক্ষিপ্ত ইংরেজি সংস্করণে আরেকটু আছে: অন্তত সেই অন্য রসূলের সত্যতা জানতে তারা প্রাণপণ চেষ্টা করত।"
+          },
+          {
+            "en": "So three arguments arrive from three sides. At-Tabari looks at what is in the Book they hold, as-Sa'di at the evidence they accepted, Ibn Kathir at why they believed at all. Ma'arif al-Qur'an, which treats 4:150 and 4:151 together, puts the principle in a sentence: belief in Allah, to be valid, has to come with belief in the Prophet ﷺ. Drawing them together is our own step, not theirs: a messenger is believed because of who sent him. When that is the reason, it reaches every messenger from the same Sender. When it stops at one, some other reason was at work.",
+            "bn": "তাহলে তিনটি যুক্তি এল তিন দিক থেকে। তাবারী দেখেন তাদের হাতের কিতাবে কী আছে, সা'দী দেখেন কোন প্রমাণ তারা মেনেছিল, ইবন কাসীর দেখেন আদৌ কেন মেনেছিল। মাআরিফুল কুরআন ৪:১৫০ ও ৪:১৫১ আয়াতের আলোচনা একসাথে করে, আর মূলনীতিটা বলে এক বাক্যে: আল্লাহর উপর ঈমান গ্রহণযোগ্য হতে হলে সঙ্গে থাকতে হবে নবী ﷺ-এর উপর ঈমান। কথাগুলো একসঙ্গে মেলানো আমাদের নিজেদের কাজ, তাঁদের নয়: রসূলকে মানা হয় যিনি পাঠিয়েছেন তাঁর কারণে। কারণটা এমন হলে তা একই প্রেরকের পাঠানো প্রত্যেক রসূল পর্যন্ত পৌঁছায়। একজনে এসে থেমে গেলে বুঝতে হবে, ভেতরে কাজ করছিল অন্য কোনো কারণ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Names From the Early Reports",
+          "bn": "পুরোনো বর্ণনায় যাদের নাম"
+        },
+        "p": [
+          {
+            "en": "Who were they? At-Tabari closes with three early reports on the passage, and each names followers of the earlier Books. In Qatada's, the Jews believed in the Torah and Musa (AS) and disbelieved in the Gospel and Isa (AS), while the Christians believed in the Gospel and Isa (AS) and disbelieved in the Qur'an and Muhammad ﷺ. In as-Suddi's, they say that Muhammad ﷺ is not a messenger of Allah, and the Jews say the same of Isa (AS); in this, he says, they divided between Allah and His messengers. The names stand here only as the reports give them, for the people the passage was describing.",
+            "bn": "এরা কারা ছিল? তাবারী শেষে এ আয়াতগুলো নিয়ে তিনটি পুরোনো বর্ণনা আনেন, আর তিনটিতেই আগের কিতাবের অনুসারীদের নাম আছে। কাতাদার বর্ণনায় ইহুদিরা তাওরাত ও মূসা (আঃ)-এর উপর ঈমান এনেছিল, কিন্তু ইনজিল ও ঈসা (আঃ)-কে অস্বীকার করেছিল। খ্রিস্টানরা ইনজিল ও ঈসা (আঃ)-এর উপর ঈমান এনেছিল, কিন্তু কুরআন ও মুহাম্মাদ ﷺ-কে অস্বীকার করেছিল। সুদ্দীর বর্ণনায় তারা বলে, মুহাম্মাদ ﷺ আল্লাহর রসূল নন, আর ঈসা (আঃ) সম্পর্কে ইহুদিরা একই কথা বলে। তাঁর মতে, এভাবেই তারা আল্লাহ আর তাঁর রসূলদের মধ্যে পার্থক্য করল। বর্ণনাগুলো যেভাবে দিয়েছে, নামগুলো এখানে শুধু সেভাবেই এল, আয়াতগুলো যাদের কথা বলছিল তাদের বেলায়।"
+          },
+          {
+            "en": "Ibn Jurayj also names the Jews and the Christians, and sums the matter up: they would believe in one prophet and disbelieve in another. The way in between, in his report, is a religion by which they would serve Allah. Yet the second half of the verse does not stay with them alone. At-Tabari reads 'the disbelievers' there as these and every other kind besides them, al-Qurtubi as all their kinds, and as-Sa'di calls it a punishment that takes in them and every disbeliever. The description began with particular people; the warning is worded for a stance.",
+            "bn": "ইবন জুরাইজও ইহুদি ও খ্রিস্টানদের নাম নেন, আর সারকথাটা বলেন এভাবে: তারা এক নবীকে মানত, আরেকজনকে অস্বীকার করত। তাঁর বর্ণনায় মাঝামাঝি রাস্তা মানে এমন এক দ্বীন, যা দিয়ে তারা আল্লাহর আনুগত্য করবে। তবে আয়াতের দ্বিতীয় অংশ শুধু তাদের মধ্যে আটকে থাকে না। সেখানে 'কাফিরদের' বলতে তাবারী বোঝেন এদের, আর এদের বাইরে অন্য সব ধরনের কাফিরকেও। কুরতুবী বোঝেন তাদের সব শ্রেণিকে। সা'দী বলেন, এ শাস্তি এদের এবং প্রত্যেক কাফিরের জন্য। বর্ণনা শুরু হয়েছিল নির্দিষ্ট কিছু মানুষকে দিয়ে, কিন্তু সতর্কবাণীর ভাষা একটা অবস্থানকে নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Punishment That Answers Pride",
+          "bn": "অহংকারের জবাবে অপমান"
+        },
+        "p": [
+          {
+            "en": "The punishment carries one adjective, muhin, humiliating. At-Tabari places it in the Hereafter and explains that it humbles the one punished by it through his staying in it for ever. Al-Qurtubi glosses the word as mudhill, that which abases, and the Muyassar says it will disgrace them and humiliate them. But why this quality in particular? Two commentators set the punishment beside the offence, and both begin their sentence with the same small word, kama, 'just as'. They differ over which offence it answers.",
+            "bn": "শাস্তির বিশেষণ একটাই: মুহীন, অপমানজনক। তাবারী একে রাখেন আখিরাতে, আর ব্যাখ্যা করেন: এ শাস্তি যে পায়, তাতে চিরকাল থেকে যাওয়াটাই তাকে অপমানিত করে। কুরতুবী শব্দটির অর্থ করেন মুযিল্ল, যা লাঞ্ছিত করে। মুয়াসসার বলে, এ শাস্তি তাদের অপদস্থ ও অপমানিত করবে। কিন্তু ঠিক এ গুণটাই কেন? দুজন তাফসীরকার শাস্তিকে অপরাধের পাশে রেখে দেখেন, আর দুজনের বাক্যই শুরু হয় একই ছোট্ট শব্দে, কামা, 'যেমন'। তবে কোন অপরাধের জবাব এটা, তা নিয়ে তাঁদের কথা আলাদা।"
+          },
+          {
+            "en": "As-Sa'di says: just as they were too proud to believe in Allah, He humbled them with the painful, disgracing punishment. Ibn Kathir says: just as they made light of the messenger they disbelieved in. He gives two ways it happened. Either they never looked into what he had brought them from Allah, and turned from it to gathering the scraps of this world, which they had no need of; or they disbelieved in him after knowing that he was a prophet. His example of the second is learned men of the Prophet's ﷺ own day who envied him, and it speaks of them.",
+            "bn": "সা'দী বলেন, তারা যেমন অহংকার করে আল্লাহর উপর ঈমান আনেনি, তেমনি তিনি তাদের অপমানিত করলেন যন্ত্রণাদায়ক, লাঞ্ছনাকর শাস্তি দিয়ে। ইবন কাসীর বলেন, যেমন তারা তুচ্ছ করেছিল তাঁকে, যাঁকে তারা অস্বীকার করেছে। তুচ্ছ করার দুটি পথ তিনি দেখান। হয় আল্লাহর কাছ থেকে তিনি কী এনেছেন তারা তাকিয়েও দেখেনি, মুখ ফিরিয়ে লেগে গেছে দুনিয়ার তুচ্ছ সম্পদ জমাতে, যার দরকারও তাদের ছিল না। নয়তো তিনি নবী, এ কথা জেনেও অস্বীকার করেছে। দ্বিতীয়টির উদাহরণ তিনি দেন নবী ﷺ-এর যুগের এমন আলেমদের দিয়ে, যারা তাঁকে হিংসা করত, আর সে কথা তাদের সম্পর্কেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Ours to Hand Out",
+          "bn": "এ রায় আমাদের হাতে নয়"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse, and none reports an occasion of revelation; its setting is the description in 4:150. One thing has to be said plainly. The verse describes what the text describes, and it licenses nothing against any living person or community: no insult, no ill treatment, no suspicion. The 'truly' in it is Allah's word about those He described. No reader may lift it out and pass it as a verdict on a living person, whether a neighbour of another faith or someone in his own mosque.",
+            "bn": "এ আয়াতের জন্য দেখা তাফসীরগুলোর কোনোটিই এর সঙ্গে কোনো হাদীস জুড়ে দেয়নি, নাজিলের কোনো উপলক্ষও জানায়নি। ৪:১৫০ আয়াতের বর্ণনাটাই এর প্রেক্ষাপট। একটা কথা সোজাসুজি বলা দরকার। আয়াতটি তাদের কথাই বলে, যাদের বর্ণনা এতে আছে। বেঁচে থাকা কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না: অপমানের নয়, খারাপ ব্যবহারের নয়, সন্দেহেরও নয়। 'প্রকৃতই' কথাটা আল্লাহর, তাঁর নিজের বর্ণনা করা লোকদের সম্পর্কে। সেটা তুলে নিয়ে জীবিত কোনো মানুষের উপর রায় হিসেবে বসিয়ে দেওয়ার অধিকার কোনো পাঠকের নেই, সে অন্য ধর্মের প্রতিবেশী হোক বা নিজের মসজিদের কেউ।"
+          },
+          {
+            "en": "What at-Tabari does ask of the listener, in his paraphrase, is certainty: be sure of this, and beware of being taken in. Nothing more is asked there, and no action against anyone is mentioned. The rest is our reflection, not his: the work this leaves is inward. The verse makes plain what faith in a messenger is, so that a reader does not loosen his own until it means only the parts he likes. To be clear about what one believes, and to be fair to people who do not share it, are two duties, and neither cancels the other.",
+            "bn": "শ্রোতার কাছে তাবারী তাঁর ব্যাখ্যায় যা চান, তা হলো নিশ্চয়তা: এ ব্যাপারে নিশ্চিত থাকো, আর ধোঁকায় পড়া থেকে সাবধান থাকো। সেখানে এর বেশি কিছু চাওয়া হয়নি, কারও বিরুদ্ধে কিছু করার কথাও আসেনি। বাকিটুকু তাঁর কথা নয়, আমাদের ভাবনা: এ থেকে যে কাজ থাকে, তা নিজের ভেতরের। রসূলের উপর ঈমান কাকে বলে, আয়াতটি তা পরিষ্কার করে দেয়, যাতে পাঠকের নিজের ঈমান ঢিলে হতে হতে শুধু পছন্দের অংশটুকুতে এসে না ঠেকে। নিজের বিশ্বাস নিয়ে স্পষ্ট থাকা, আর যারা তা মানে না তাদের সঙ্গে ইনসাফ করা, দুটি আলাদা দায়িত্ব। একটি অন্যটিকে বাতিল করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Checking My Own Reasons",
+          "bn": "নিজের কারণটা যাচাই করি"
+        },
+        "p": [
+          {
+            "en": "What remains for a reader is the commentators' questions, turned inward. This part is the article's own reflection and not a ruling: the verse speaks of refusing a messenger, not of a believer who falls short. Ibn Kathir's question goes deepest. Do I hold what I hold because it came from Allah, or because it came to me with my family, my town and my circle? A faith that knows its reason will go wherever that reason leads. Answers that were only inherited tend to stall when the truth arrives from an unfamiliar side.",
+            "bn": "পাঠকের জন্য থেকে যায় তাফসীরকারদের প্রশ্নগুলো, এবার নিজের দিকে ঘোরানো। এ অংশটুকু এই লেখার নিজের ভাবনা, কোনো ফতোয়া নয়। আয়াতটি রসূলকে প্রত্যাখ্যান করার কথা বলে, আমলে ঘাটতি আছে এমন মুমিনের কথা নয়। সবচেয়ে গভীরে যায় ইবন কাসীরের প্রশ্নটা। আমি যা মানি, তা কি আল্লাহর কাছ থেকে এসেছে বলে মানি, নাকি পরিবার, এলাকা আর চেনা মানুষের সঙ্গে পেয়েছি বলে? যে ঈমান নিজের কারণ জানে, সে ওই কারণ ধরেই এগোয়, যেদিকেই নিয়ে যাক। আর শুধু উত্তরাধিকারে পাওয়া উত্তর অচেনা দিক থেকে সত্য এলে থমকে দাঁড়ায়।"
+          },
+          {
+            "en": "The first of his two ways is the quieter one. It needs no argument against the messenger, only the habit of not looking, while the day goes to collecting things. A Book can sit honoured on a shelf and still be unread. So choose one teaching of the Prophet ﷺ that you have been avoiding, and this week learn it properly before deciding how you feel about it. Take as-Sa'di's test along: if this same reasoning had led where I already wanted to go, would I have accepted it?",
+            "bn": "তাঁর দেখানো দুটি পথের প্রথমটি বেশি নিঃশব্দ। তাতে রসূলের বিরুদ্ধে কোনো যুক্তি লাগে না, লাগে শুধু না তাকানোর অভ্যাস, আর দিনটা চলে যায় জিনিসপত্র জমাতে। কিতাব তাকের উপর যত্নে রাখা থাকে, তবু না পড়াই থেকে যেতে পারে। তাই নবী ﷺ-এর এমন একটি শিক্ষা বেছে নিন, যেটা আপনি এড়িয়ে চলছেন। সেটা নিয়ে কেমন লাগছে তা ঠিক করার আগে এ সপ্তাহেই ভালো করে জেনে নিন। সঙ্গে রাখুন সা'দীর কষ্টিপাথর: এই একই যুক্তি যদি আমাকে আমার পছন্দের জায়গায় নিয়ে যেত, আমি কি তা মেনে নিতাম?"
+          }
+        ]
+      }
+    ]
+  },
   "4:152-153": {
     "sections": [
       {
