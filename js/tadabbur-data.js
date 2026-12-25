@@ -64793,6 +64793,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Bring Allah the good you can, however small, turn back from what you did wrong, and trust His true promise to accept the best and pass over the misdeeds.",
     "lessonBn": "যতটুকু ভালো কাজ পারেন, ছোট হলেও আল্লাহর কাছে নিয়ে আসুন, ভুল থেকে ফিরে আসুন, আর ভরসা রাখুন তাঁর সত্য ওয়াদায়: তিনি সেরাটা কবুল করেন, মন্দ কাজ ক্ষমা করে দেন।"
+  },
+  "39:7": {
+    "reflectionEn": "It is easy to pray as if I were doing Allah a favour, and to drift away as if He would miss what I took with me. This verse removes both thoughts. If you disbelieve, He is free of need of you. Yet the next words are not cold: He is not pleased with disbelief for His servants, and if you are grateful, He is pleased with it for you. The thanks rises from me, and the good of it comes back to me. Then the verse narrows to one person. No one else will carry my load, and I will return and be told what I did, by the One who knows what my chest hides. So whom did I think my worship was for?",
+    "reflectionBn": "নামাজে দাঁড়িয়ে কখনো মনে হয়, আমি যেন আল্লাহর একটা উপকার করছি। আবার দূরে সরে গেলে মনে হয়, আমাকে ছাড়া তাঁর বুঝি কিছু কমে যাবে। আয়াতটি দুটো ধারণাই সরিয়ে দেয়। তোমরা কুফরি করলে তিনি তোমাদের মুখাপেক্ষী নন। কিন্তু পরের কথাগুলো মোটেও শীতল নয়। বান্দার জন্য কুফরি তিনি পছন্দ করেন না, আর শোকর করলে তোমাদেরই জন্য তিনি তাতে খুশি হন। শোকর যায় আমার কাছ থেকে, তার কল্যাণ ফিরে আসে আমারই কাছে। এরপর আয়াত এসে দাঁড়ায় একা একজন মানুষের সামনে। আমার বোঝা আর কেউ বইবে না। আমাকে ফিরে যেতে হবে, আর কী করেছি তা জানিয়ে দেবেন তিনি, যিনি আমার বুকের ভেতরের কথাও জানেন। তাহলে এত দিন আমি ভেবেছি, আমার ইবাদত কার উপকারে আসছে?",
+    "pointsEn": [
+      "When I pray or give, do I ever catch myself feeling that Allah owes me something for it?",
+      "What has He given me this week that I have used without once thanking Him?",
+      "If thanking Him means obeying Him, which one act could be my thanks today?",
+      "Which fault of mine do I keep explaining by what someone else did, though I will answer for it alone?",
+      "What is in my chest right now that no one else knows, and am I at ease that He knows it?"
+    ],
+    "pointsBn": [
+      "নামাজ পড়ে বা দান করে আমার কি কখনো মনে হয়, এর জন্য আল্লাহর কাছে আমার কিছু পাওনা হয়ে গেল?",
+      "এ সপ্তাহে তাঁর দেওয়া কোন নিয়ামত আমি ব্যবহার করেছি, অথচ একবারও শোকর করিনি?",
+      "শোকর মানে যদি তাঁর আনুগত্য হয়, তবে আজ কোন কাজটি হতে পারে আমার শোকর?",
+      "নিজের কোন দোষের কথা উঠলেই আমি অন্যের আচরণের অজুহাত দিই, যদিও তার জবাব আমাকে একাই দিতে হবে?",
+      "এই মুহূর্তে আমার বুকে এমন কী আছে, যা আর কেউ জানে না? তিনি জানেন, এ কথা ভেবে আমি কি স্বস্তি পাই?"
+    ],
+    "lessonEn": "Allah needs nothing from you, and your thanks pleases Him for your own good: thank Him by obeying Him, and put right today what you will be told of tomorrow.",
+    "lessonBn": "আল্লাহর আপনার কাছে কোনো প্রয়োজন নেই, আপনার শোকরে তিনি খুশি হন আপনারই কল্যাণে। তাই আনুগত্য দিয়ে তাঁর শোকর করুন, আর কাল যে কাজের কথা শুনতে হবে, আজই তা শুধরে নিন।"
   }
 };
 

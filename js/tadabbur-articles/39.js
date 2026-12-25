@@ -635,6 +635,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "39:7": {
+    "sections": [
+      {
+        "h": {
+          "en": "What Follows the Question",
+          "bn": "প্রশ্নটার পর যা এল"
+        },
+        "p": [
+          {
+            "en": "The previous verse ends on a question: there is no god but He, so how are you turned away? (39:6). This verse takes up both answers a listener can give. Its thirty-one words begin with two conditions. In takfuru: if you disbelieve. Wa in tashkuru: and if you are grateful. After them come statements that hold for every listener: no one bears another's burden, the return is to your Lord, and He will tell you what you used to do. The closing words give the ground for that telling: He knows well what the breasts hold.",
+            "bn": "আগের আয়াত শেষ হয়েছে এক প্রশ্নে: তিনি ছাড়া কোনো ইলাহ নেই, তাহলে তোমাদের কোথায় ফিরিয়ে নেওয়া হচ্ছে? (৩৯:৬)। শ্রোতা এর যে দুই রকম জবাব দিতে পারে, এ আয়াত দুটোই হাতে নেয়। ৩১ শব্দের আয়াতটির শুরুতে দুটি শর্ত। ইন তাকফুরূ: যদি তোমরা কুফরি করো। ওয়া ইন তাশকুরূ: আর যদি শোকর করো। এরপর এমন কিছু কথা, যা প্রত্যেক শ্রোতার বেলায় খাটে। কেউ অন্যের বোঝা বইবে না, ফিরতে হবে রবের কাছেই, আর তোমরা কী করতে তা তিনি জানিয়ে দেবেন। কীভাবে জানাবেন, শেষ কথাটিতে তার ভিত্তি আছে: বুকের ভেতরে যা আছে তিনি তা ভালো করেই জানেন।"
+          },
+          {
+            "en": "Who is being spoken to? At-Tabari hears the opening as addressed to those who reject Him: if you disbelieve in Allah, O you who disbelieve in Him. The Muyassar hears it more widely, as a word to people at large who might disbelieve in their Lord and not follow His messengers. Notice, too, what stands opposite disbelief. The verse does not say, and if you believe; it says, and if you are grateful. The choice is between refusing the Giver and thanking Him, and at-Tabari and al-Baghawi both read that thanks as faith and obedience.",
+            "bn": "কথাটা কাকে বলা হচ্ছে? তাবারীর মতে শুরুর কথাটি তাদের উদ্দেশে, যারা তাঁকে অস্বীকার করে: আল্লাহকে অস্বীকারকারীরা, তোমরা যদি তাঁর প্রতি কুফরি করো। মুয়াসসার আরও প্রশস্ত করে শোনে। সেখানে ডাকা হচ্ছে সাধারণভাবে মানুষকে, যারা হয়তো রবকে অস্বীকার করবে, তাঁর রাসূলদের অনুসরণ করবে না। কুফরির বিপরীতে কোন শব্দ বসেছে, সেটাও খেয়াল করার মতো। আয়াত বলেনি, আর যদি ঈমান আনো। বলেছে, আর যদি শোকর করো। বাছাইটা তাহলে এমন: যিনি দিয়েছেন তাঁকে ফিরিয়ে দেওয়া, নাকি তাঁর শোকর করা। আর তাবারী ও বাগাভী দুজনেই এই শোকরকে পড়েছেন ঈমান আর আনুগত্য হিসেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing Taken, Nothing Added",
+          "bn": "কমেও না, বাড়েও না"
+        },
+        "p": [
+          {
+            "en": "Fa-inna llaha ghaniyyun 'ankum: then Allah is free of need of you. At-Tabari names what it is that He does not need: your faith and your worship of Him. Ibn Kathir makes it general, free of need of everything besides Him among created things, and sets beside it the words of Musa (AS) in 14:8: if you disbelieve, you and all who are on the earth together, Allah is free of need, worthy of praise. The Muyassar turns the sentence over to show its other side. He has no need of you, and you are the ones in need of Him.",
+            "bn": "ফাইন্নাল্লাহা গানিয়্যুন আনকুম: তবে আল্লাহ তোমাদের মুখাপেক্ষী নন। ঠিক কোন জিনিসের প্রয়োজন তাঁর নেই, তাবারী তা বলে দেন: তোমাদের ঈমান, তোমাদের ইবাদত। ইবন কাসীর কথাটিকে সাধারণ করেন। তিনি ছাড়া যত সৃষ্টি আছে, কারও কাছেই তাঁর কোনো প্রয়োজন নেই। পাশে তিনি রাখেন মূসা (আঃ)-এর কথা, ১৪:৮ আয়াত থেকে: তোমরা আর পৃথিবীর সবাই মিলেও যদি কুফরি করো, তবু আল্লাহ অমুখাপেক্ষী, প্রশংসিত। মুয়াসসার বাক্যটির উল্টো পিঠও দেখিয়ে দেয়। তোমাদের কাছে তাঁর কোনো প্রয়োজন নেই, বরং তোমরাই তাঁর মুখাপেক্ষী।"
+          },
+          {
+            "en": "As-Sa'di puts it in two short halves: your disbelief does not harm Him, just as He gains no benefit from your obedience. Then he writes 'but', and the sentence changes its sound. His commanding and forbidding you, he says, is purely His favour and His kindness to you. So being free of need is not being indifferent. If obedience adds nothing to Him, then what He asked of people was asked for their own good. Two small words that follow say the same: li-'ibadihi, for His servants, and lakum, for you.",
+            "bn": "সা'দী কথাটা বলেন ছোট দুই টুকরোয়: তোমাদের কুফরি তাঁর কোনো ক্ষতি করে না, তোমাদের আনুগত্যেও তাঁর কোনো লাভ হয় না। এরপর তিনি লেখেন 'কিন্তু', আর বাক্যের সুর বদলে যায়। তিনি যে তোমাদের আদেশ দেন, নিষেধ করেন, তা তোমাদের প্রতি তাঁর নিছক অনুগ্রহ আর দয়া। কাজেই অমুখাপেক্ষী হওয়া মানে উদাসীন হওয়া নয়। আনুগত্যে যখন তাঁর কিছুই বাড়ে না, তখন মানুষের কাছে তিনি যা চেয়েছেন, চেয়েছেন মানুষেরই ভালোর জন্য। পরের ছোট দুটি শব্দে আয়াত এ কথাই বলে চলে: লি-ইবাদিহি, তাঁর বান্দাদের জন্য, আর লাকুম, তোমাদের জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If Every Heart Were the Worst",
+          "bn": "সব হৃদয় সবচেয়ে মন্দ হলেও"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir and Ma'arif al-Qur'an both bring a hadith from Sahih Muslim here. It is number 2577, from Abu Dharr (RA), from the Prophet ﷺ, relating from his Lord. The narration is long; the sentence brought here reads, in Muslim's wording: \"O My servants, were the first of you and the last of you, the human of you and the jinn of you to be as wicked as the most wicked heart of any one man of you, that would not decrease My dominion in anything.\"",
+            "bn": "ইবন কাসীর আর মাআরিফুল কুরআন দুই জায়গাতেই এখানে সহীহ মুসলিমের একটি হাদীস এসেছে। নম্বর ২৫৭৭, আবু যর (রাঃ) থেকে, নবী ﷺ তা বর্ণনা করেছেন তাঁর রবের পক্ষ থেকে। বর্ণনাটি দীর্ঘ। এখানে তার যে বাক্যটি আনা হয়েছে, মুসলিমের ভাষায় তা এই: \"হে আমার বান্দারা, তোমাদের প্রথম ও শেষ, তোমাদের মানুষ ও জিন সবাই যদি তোমাদের মধ্যকার সবচেয়ে পাপাচারী একজন মানুষের হৃদয়ের মতো হয়ে যায়, তাতে আমার রাজত্বের কিছুই কমবে না।\""
+          },
+          {
+            "en": "The sentence before it in the same hadith, about the most pious heart, is quoted in the reflection on 27:40; there the whole creation's piety adds nothing. Ibn Kathir brings the other half to a verse that opens with disbelief. The picture takes in the first and the last, human and jinn, all with the worst heart found among them. Even then nothing is missing from what He owns. If refusing Him causes a loss, it is not there; as-Sa'di, below, says where.",
+            "bn": "একই হাদীসের ঠিক আগের বাক্যটি সবচেয়ে মুত্তাকী হৃদয় নিয়ে। সেটি উদ্ধৃত আছে ২৭:৪০ আয়াতের আলোচনায়, যেখানে গোটা সৃষ্টির তাকওয়াও তাঁর রাজত্বে কিছু বাড়ায় না। যে আয়াত কুফরির কথা দিয়ে শুরু, তার পাশে ইবন কাসীর রাখেন অন্য অর্ধেকটা। ছবিটায় আছে প্রথম থেকে শেষ, মানুষ ও জিন সবাই। সবার বুকে তাদের ভেতরের সবচেয়ে মন্দ হৃদয়টি। তবু তাঁর মালিকানা থেকে কিছুই কমে না। তাঁকে অস্বীকার করলে ক্ষতি যদি কোথাও হয়, তা খুঁজতে হবে অন্য কোথাও। কোথায়, একটু পরে সা'দী তা বলবেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Servants: Some, or All?",
+          "bn": "বান্দা বলতে কারা"
+        },
+        "p": [
+          {
+            "en": "Wa la yarda li-'ibadihi l-kufr: and He is not pleased with disbelief for His servants. At-Tabari reports that the commentators differed over who is meant. Some said particular people. In the report from Ibn 'Abbas (RA), they are His sincere servants, of whom He said in 15:42, over My servants you have no authority; He made them hold to the testimony that there is no god but Allah, and made it dear to them. As-Suddi says it in a line: He is not pleased that His believing servants should disbelieve.",
+            "bn": "ওয়ালা ইয়ারদা লি-ইবাদিহিল কুফর: আর তাঁর বান্দাদের জন্য কুফরি তিনি পছন্দ করেন না। তাবারী জানান, এখানে বান্দা বলতে কাদের বোঝানো হয়েছে, তা নিয়ে তাফসীরকারদের মতভেদ আছে। কারও কারও মতে বিশেষ কিছু মানুষ। ইবন আব্বাস (রাঃ)-এর বর্ণনায় তাঁরা আল্লাহর একনিষ্ঠ বান্দা, যাঁদের কথা ১৫:৪২ আয়াতে আছে: আমার বান্দাদের উপর তোমার কোনো কর্তৃত্ব নেই। আল্লাহ ছাড়া কোনো ইলাহ নেই, এ সাক্ষ্যে তিনি তাঁদের অটল রেখেছেন, আর তা তাঁদের কাছে প্রিয় করে দিয়েছেন। সুদ্দী এক কথায় বলেন: তাঁর মুমিন বান্দারা কুফরি করুক, তা তিনি পছন্দ করেন না।"
+          },
+          {
+            "en": "Al-Baghawi explains how the words can carry that sense: general in expression, particular in meaning, like 76:6, a spring from which the servants of Allah drink, where some of the servants are intended. Others kept the words general, and he reports this from Qatada and calls it the view of the Salaf: He is not pleased with disbelief for any of His servants. At-Tabari, having set out both, holds that the right course is to say what Allah said: He is not pleased that His servants should disbelieve in Him.",
+            "bn": "শব্দগুলো এমন অর্থ কীভাবে নিতে পারে, বাগাভী তা বুঝিয়ে দেন। কথাটা বলার ধরনে সাধারণ, অর্থে বিশেষ। যেমন ৭৬:৬ আয়াতে আছে এক ঝরনার কথা, যা থেকে আল্লাহর বান্দারা পান করবে, আর সেখানে উদ্দেশ্য কিছু বান্দা। অন্যরা কথাটাকে সাধারণই রেখেছেন। বাগাভী এ মত আনেন কাতাদা থেকে, আর একে বলেন সালাফের মত: কোনো বান্দার জন্যই তিনি কুফরি পছন্দ করেন না। তাবারী দুই মত তুলে ধরার পর বলেন, সঠিক কথা সেটাই যা আল্লাহ বলেছেন: তাঁর বান্দারা তাঁর প্রতি কুফরি করুক, তা তিনি পছন্দ করেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What 'Not Pleased' Says",
+          "bn": "অপছন্দ কথাটার মানে"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir explains the phrase with two verbs: He does not love it and does not command it. The Muyassar agrees that He does not command them to it, and adds that what He is pleased with for them is thanks for His favours. Ma'arif al-Qur'an works on the word rida itself: love and liking, or intending something without objecting to it. Its opposite, it says, is sakhat, to detest a thing or to find it objectionable.",
+            "bn": "ইবন কাসীর কথাটা বোঝান দুটি ক্রিয়া দিয়ে: তিনি তা ভালোবাসেন না, তার আদেশও দেন না। মুয়াসসারও বলে, তিনি বান্দাদের এর আদেশ দেন না। সঙ্গে যোগ করে, তাদের জন্য তিনি পছন্দ করেন তাঁর নিয়ামতের শোকর। মাআরিফুল কুরআন রিদা শব্দটি খুলে দেখায়। এর মানে ভালোবাসা, পছন্দ করা, অথবা কোনো আপত্তি না রেখে কোনো কিছুর ইচ্ছা করা। এর বিপরীত শব্দ সাখাত: কোনো কিছুকে ঘৃণা করা বা আপত্তিকর মনে করা।"
+          },
+          {
+            "en": "Al-Baghawi, al-Qurtubi and Ma'arif al-Qur'an add a point here: disbelief happens by Allah's will, and yet He is not pleased with it. In al-Qurtubi's words, willing is other than being pleased. That is as far as this reflection takes the matter; 10:99, 11:118 and 16:36 have reflections of their own on it. What this verse sets before its reader is what his Lord likes for him, disbelief or thanks, and it answers in plain words.",
+            "bn": "বাগাভী, কুরতুবী আর মাআরিফুল কুরআন এখানে আরেকটি কথা বলেন: কুফরি ঘটে আল্লাহর ইচ্ছাতেই, তবু তিনি তাতে সন্তুষ্ট নন। কুরতুবীর ভাষায়, ইচ্ছা আর সন্তুষ্টি আলাদা। এ আলোচনা প্রসঙ্গটিকে এর বেশি এগিয়ে নেয় না। ১০:৯৯, ১১:১১৮ ও ১৬:৩৬ আয়াতের নিজস্ব আলোচনায় তা আছে। এ আয়াত পাঠকের সামনে রাখে অন্য কথা: কুফরি আর শোকর, এ দুয়ের মধ্যে তার রব তার জন্য কোনটা পছন্দ করেন। আর জবাবটাও দেয় সোজা ভাষায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Displeased for Your Sake",
+          "bn": "অপছন্দ, তবে আপনারই জন্য"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di gives the reasons, and none of them is a loss to Allah. He is not pleased with disbelief, first, because His kindness to His servants is complete. Second, because He knows that disbelief makes them wretched, with a wretchedness after which they will not be happy. Third, because He created them to worship Him. That is the end for which creation was made, as-Sa'di says, and He is not pleased that they should leave what He created them for.",
+            "bn": "কারণগুলো বলেন সা'দী, আর তার কোনোটিই আল্লাহর কোনো ক্ষতির কথা নয়। কুফরি তিনি অপছন্দ করেন, প্রথমত, কারণ বান্দাদের প্রতি তাঁর দয়া পরিপূর্ণ। দ্বিতীয়ত, তিনি জানেন কুফরি তাদের এমন দুর্ভাগা করে, যার পরে তারা আর সুখী হবে না। তৃতীয়ত, তিনি তাদের সৃষ্টি করেছেন তাঁর ইবাদতের জন্য। সা'দী বলেন, এ উদ্দেশ্যেই গোটা সৃষ্টি। যে জন্য তিনি তাদের সৃষ্টি করেছেন, তা তারা ছেড়ে দিক, এটা তিনি পছন্দ করেন না।"
+          },
+          {
+            "en": "So this is where the loss falls. It does not reach Him who is free of need; it stays with the person who refuses. Someone who has no need of us may see us going wrong and not mind. In as-Sa'di's reading, He who needs nobody is displeased at it, and out of kindness. A command I find heavy brings Him no gain. By this reading it guards me from a misery that He knows and I may not yet see.",
+            "bn": "ক্ষতিটা তাহলে এখানেই। যিনি অমুখাপেক্ষী, তাঁর কাছে তা পৌঁছায় না। তা থেকে যায় যে অস্বীকার করে, তারই কাছে। আমাদের যার দরকার নেই, আমাদের ভুল পথে যেতে দেখেও সে হয়তো কিছু মনে করে না। সা'দীর ব্যাখ্যায় যাঁর কাউকেই দরকার নেই, তিনি তা অপছন্দ করেন, আর করেন দয়া থেকেই। যে আদেশ আমার কাছে ভারী লাগে, তাতে তাঁর কোনো লাভ নেই। এ ব্যাখ্যায় তা আমাকেই আগলে রাখে এমন এক দুর্ভাগ্য থেকে, যা তিনি জানেন, আমি হয়তো এখনো দেখছি না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Thanks That Returns to the Thankful",
+          "bn": "শোকরের কল্যাণ ফেরে শোকরকারীর কাছে"
+        },
+        "p": [
+          {
+            "en": "Wa in tashkuru yardahu lakum: and if you are grateful, He is pleased with it for you. At-Tabari explains thanks here as believing in your Lord and obeying Him; that faith and obedience are the thanks. As-Suddi says simply, if you obey. Al-Baghawi has the same pair, and as-Sa'di says it is thanking Allah by affirming His oneness and keeping religion purely for Him. The Muyassar stays nearest to the everyday sense: thanks for His favours to them.",
+            "bn": "ওয়া ইন তাশকুরূ ইয়ারদাহু লাকুম: আর যদি শোকর করো, তোমাদের জন্য তিনি তাতে খুশি হন। তাবারী এখানে শোকরের ব্যাখ্যা করেন রবের প্রতি ঈমান আনা আর তাঁর আনুগত্য করা দিয়ে। সেই ঈমান আর আনুগত্যই শোকর। সুদ্দী সোজা বলেন, যদি তোমরা আনুগত্য করো। বাগাভীও বলেন ওই ঈমান আর আনুগত্যের কথা। সা'দীর কাছে এর মানে আল্লাহকে এক বলে মেনে, দ্বীনকে শুধু তাঁর জন্য খাঁটি রেখে তাঁর শোকর করা। রোজকার অর্থের সবচেয়ে কাছে থাকে মুয়াসসার: তাদের প্রতি তাঁর নিয়ামতের শোকর।"
+          },
+          {
+            "en": "The little hu in yardahu, 'it', points to something not named. At-Tabari says it is the thanks: only the verb that leads to it has been spoken. He compares 3:173, where people said, 'the people have gathered against you, so fear them', and it increased them in faith, meaning that this saying increased them. Al-Qurtubi explains it the same way. Reciters read its last vowel in three ways, stopped, shortened or drawn out, and al-Baghawi and al-Qurtubi do not list the same readers for each.",
+            "bn": "ইয়ারদাহু শব্দের শেষের ছোট্ট 'হু', মানে 'তা', এমন কিছুর দিকে ইশারা করে যার নাম আয়াতে আসেনি। তাবারী বলেন, তা হলো শোকর। উচ্চারিত হয়েছে শুধু সেই ক্রিয়াটি, যা শোকরের দিকে নিয়ে যায়। তিনি তুলনা করেন ৩:১৭৩ আয়াতের সঙ্গে। সেখানে লোকেরা বলেছিল, 'তোমাদের বিরুদ্ধে মানুষ জড়ো হয়েছে, তাদের ভয় করো', আর তা তাদের ঈমান বাড়িয়ে দিল। অর্থাৎ ওই কথাটাই বাড়িয়ে দিল। কুরতুবীর ব্যাখ্যাও একই। কারীদের পাঠে এর শেষ স্বরের তিনটি রূপ আছে: থামানো, ছোট করা আর টানা। কে কোনটি পড়েছেন, বাগাভী আর কুরতুবীর তালিকায় তা এক নয়।"
+          },
+          {
+            "en": "What comes of His being pleased? Al-Baghawi: He rewards you for it. Ibn Kathir: He loves it from you and gives you more of His favour. Al-Qurtubi says that being pleased here carries the sense of rewarding and praising, and quotes 14:7, if you give thanks, I will surely give you more. As-Sa'di again gives the reason, and it matches what he said of the displeasure: His mercy to you, His love of doing good to you, and your doing what He created you for. In both halves of the verse, the good is ours.",
+            "bn": "তিনি খুশি হলে কী হয়? বাগাভী বলেন, এর জন্য তিনি তোমাদের সওয়াব দেন। ইবন কাসীর বলেন, তোমাদের কাছ থেকে তিনি এটা ভালোবাসেন, আর নিজের অনুগ্রহ থেকে তোমাদের আরও বাড়িয়ে দেন। কুরতুবী বলেন, এখানে খুশি হওয়ার মধ্যে আছে প্রতিদান দেওয়া আর প্রশংসা করার অর্থ। তিনি ১৪:৭ আনেন: তোমরা শোকর করলে আমি অবশ্যই তোমাদের বাড়িয়ে দেব। সা'দী আবার কারণ খোঁজেন, আর তা মিলে যায় অপছন্দের কারণের সঙ্গে: তোমাদের প্রতি তাঁর রহমত, তোমাদের ভালো করতে তাঁর ভালোবাসা, আর যে জন্য তিনি তোমাদের সৃষ্টি করেছেন তা তোমরা করছ বলে। আয়াতের দুই অর্ধেকেই কল্যাণটা আমাদের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Each With Their Own Work",
+          "bn": "যার আমল তারই"
+        },
+        "p": [
+          {
+            "en": "Wa la taziru waziratun wizra ukhra: no bearer bears the burden of another. The reflections on 6:164, 17:15, 35:18 and 53:38 work through this sentence. Here as-Sa'di ties it to what came before: just as He is not harmed by your shirk and gains nothing from your deeds, so each of you has his own work, good and bad. At-Tabari says a soul is held to account only for its own sin, and Ibn Kathir that each is asked about his own affair.",
+            "bn": "ওয়ালা তাযিরু ওয়াযিরাতুন উইযরা উখরা: কোনো বহনকারী অন্যের বোঝা বইবে না। এ বাক্যটি নিয়ে বিস্তারিত আছে ৬:১৬৪, ১৭:১৫, ৩৫:১৮ ও ৫৩:৩৮ আয়াতের আলোচনায়। এখানে সা'দী একে জুড়ে দেন আগের কথার সঙ্গে। তোমাদের শিরকে যেমন তাঁর ক্ষতি হয় না, তোমাদের আমলে যেমন তাঁর লাভ হয় না, তেমনি তোমাদের প্রত্যেকের জন্য আছে তার নিজের আমল, ভালো হোক বা মন্দ। তাবারী বলেন, কোনো মানুষকে ধরা হয় শুধু তার নিজের গুনাহের জন্য। ইবন কাসীর বলেন, প্রত্যেককে জিজ্ঞেস করা হবে তার নিজের ব্যাপারে।"
+          },
+          {
+            "en": "Then to your Lord is your return, and He will tell you what you used to do. For at-Tabari the telling leads to repayment: He informs you of the good and evil you did in this world and repays you for all of it. At-Tabari then hears in it an address from Allah to His servants: beware of meeting your Lord having done in this world what does not please Him from you. The verse's own verb, to be pleased, comes back in his closing advice.",
+            "bn": "এরপর তোমাদের রবের কাছেই তোমাদের ফেরা, আর তোমরা কী করতে তিনি তা তোমাদের জানিয়ে দেবেন। তাবারীর কাছে এই জানানো গিয়ে থামে প্রতিদানে। দুনিয়ায় তোমরা ভালো-মন্দ যা করেছ, তিনি তা জানাবেন, তারপর সবকিছুর প্রতিদান দেবেন। এতে তাবারী বান্দাদের প্রতি আল্লাহর এক সতর্কবাণীও শোনেন: দুনিয়ায় এমন কাজ করে রবের সামনে দাঁড়ানো থেকে সাবধান থাকো, যাতে তিনি তোমাদের উপর সন্তুষ্ট নন। আয়াতের সেই সন্তুষ্টির শব্দটিই ফিরে আসে তাঁর উপদেশে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Knows What the Chest Hides",
+          "bn": "বুকের গোপন কথাও তাঁর জানা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di lists what stands behind that telling: His knowledge has encompassed it, His pen has run over it, the noble recording angels have written it down, and the limbs have borne witness to it. Then innahu 'alimun bi-dhati s-sudur, He knows well what is in the breasts, whatever goodness or wickedness is there. At-Tabari reasons from the hidden to the plain. What your breasts conceal and your eyes cannot reach is not hidden from Him, so how about what eyes have seen? He says this is told so that people will be mindful of Him in secret and in the open.",
+            "bn": "এই জানানোর পেছনে কী কী আছে, সা'দী তা গুনে দেখান। তাঁর জ্ঞান তা ঘিরে রেখেছে, তাঁর কলম তা লিখেছে, সম্মানিত লেখক ফেরেশতারা তা লিখে রেখেছেন, আর অঙ্গপ্রত্যঙ্গ তার সাক্ষ্য দিয়েছে। এরপর ইন্নাহু আলীমুন বিযাতিস সুদূর: বুকের ভেতরে যা আছে তিনি তা ভালো করেই জানেন, সেখানে নেকি থাক বা পাপাচার। তাবারী যুক্তি টানেন গোপন থেকে প্রকাশ্যের দিকে। তোমাদের বুক যা লুকিয়ে রাখে, চোখ যার নাগাল পায় না, তা-ও তাঁর কাছে গোপন নয়। তাহলে চোখ যা দেখে ফেলেছে, তার কী হবে? তাঁর মতে এ কথা জানানো হয়েছে, যাতে মানুষ গোপনে ও প্রকাশ্যে তাঁকে ভয় করে চলে।"
+          },
+          {
+            "en": "That knowledge is His, and the verse hands no share of it to anyone else. It licenses no one to announce which living person or community pleases Allah and which does not, and it licenses nothing against any of them. None of the commentaries read here gives an occasion for its revelation. The next verse, 39:8, turns to a man who calls on his Lord in hardship and forgets Him in ease, and 39:9 sets beside him someone who stands before Allah through the night.",
+            "bn": "এ জ্ঞান শুধু তাঁর। আয়াত এর কোনো ভাগ আর কারও হাতে দেয় না। আজকের কোন মানুষ বা কোন সম্প্রদায়ের উপর আল্লাহ সন্তুষ্ট, কার উপর নন, সে ঘোষণা দেওয়ার অনুমতি এ আয়াত কাউকে দেয় না। কারও বিরুদ্ধে কোনো কিছুর অনুমতিও দেয় না। এখানে পড়া কোনো তাফসীর এ আয়াত নাযিলের কোনো উপলক্ষ জানায় না। পরের আয়াত ৩৯:৮ বলে এমন মানুষের কথা, যে কষ্টে পড়ে রবকে ডাকে, আর স্বস্তি পেলে তাঁকে ভুলে যায়। ৩৯:৯ তার পাশে দাঁড় করায় এমন একজনকে, যে রাতের প্রহরে প্রহরে আল্লাহর সামনে দাঁড়িয়ে থাকে।"
+          },
+          {
+            "en": "Read for oneself, the verse corrects two feelings. When I pray and feel I have given Allah something, it tells me He is free of need of it. When I am slow to thank Him and suppose that nothing much has been lost, it tells me what I have kept away from myself, for the thanks would have pleased Him for me. And since at-Tabari and al-Baghawi read thanks as faith and obedience, it can begin today: a favour I name, and an act of obedience I do because of it, known to Him even if nobody else sees.",
+            "bn": "নিজের জন্য পড়লে আয়াতটি মনের দুটি ভুল শুধরে দেয়। নামাজ পড়ে যখন মনে হয় আল্লাহকে কিছু দিলাম, আয়াত বলে, এর কোনো প্রয়োজন তাঁর নেই। শোকরে গড়িমসি করে যখন ভাবি তেমন কিছু তো হারাইনি, আয়াত বলে দেয় নিজেকে আমি কী থেকে বঞ্চিত করলাম। কারণ সে শোকরে তিনি খুশি হতেন আমারই জন্য। আর তাবারী ও বাগাভী যেহেতু শোকরকে ঈমান ও আনুগত্য বলে পড়েছেন, আজই তা শুরু হতে পারে একটি কাজ দিয়ে। একটি নিয়ামতের নাম নিই, আর তার জন্য আনুগত্যের একটি কাজ করি। কেউ না দেখলেও তিনি তা জানেন।"
+          }
+        ]
+      }
+    ]
+  },
   "39:9": {
     "sections": [
       {
