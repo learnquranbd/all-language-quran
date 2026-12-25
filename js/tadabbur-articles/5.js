@@ -2559,6 +2559,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "5:34": {
+    "sections": [
+      {
+        "h": {
+          "en": "Except, After the Heaviest Words",
+          "bn": "সবচেয়ে ভারী কথার পর 'তবে'"
+        },
+        "p": [
+          {
+            "en": "Illa alladhina tabu min qabli an taqdiru 'alayhim: except those who repent before you have power over them. A verse that begins with except leans on what came before it, and what came before is 5:33, with its four penalties, its disgrace in this world and its great punishment in the next. The Muyassar carries the turn with the word lakin, but: whoever of those who waged war comes before you have power over him, willing and remorseful.",
+            "bn": "ইল্লাল্লাযীনা তাবূ মিন কাবলি আন তাকদিরূ আলাইহিম: তবে তোমাদের আয়ত্তে আসার আগেই যারা তওবা করে, তারা ছাড়া। যে আয়াত 'তবে' দিয়ে শুরু হয়, তা আগের কথার উপর ভর করে দাঁড়ায়। আগের কথা হলো ৫:৩৩ আয়াত: চারটি শাস্তি, দুনিয়ার লাঞ্ছনা, আখেরাতের মহাশাস্তি। মুয়াসসার এই মোড়টা ধরেছে 'লাকিন' বা 'কিন্তু' শব্দে: যুদ্ধে নামা লোকদের মধ্যে যে আয়ত্তে আসার আগেই নিজের ইচ্ছায়, অনুতপ্ত হয়ে চলে আসে।"
+          },
+          {
+            "en": "Two expressions hold the condition. The first is the turning. The Muyassar describes it as coming obediently and in regret, and at-Tabari, setting out a view discussed below, speaks of a man who comes in surrender, having given up the war. The second is the time. Al-Baghawi explains before you have power over him as before the imam gets hold of him. Ma'arif al-Qur'an pictures the band not yet surrounded, its strength still intact, deciding on its own to abandon the robbery.",
+            "bn": "শর্তটা দাঁড়িয়ে আছে দুটি কথার উপর। প্রথমটা ফিরে আসা। মুয়াসসারের ভাষায়, অনুগত ও অনুতপ্ত হয়ে আসা। তাবারী নিচে আলোচিত একটি মত তুলে ধরতে গিয়ে বলেন এমন লোকের কথা, যে লড়াই ছেড়ে আত্মসমর্পণ করে আসে। দ্বিতীয়টা সময়। বাগাভী 'আয়ত্তে আসার আগে' কথাটার ব্যাখ্যা করেন: ইমাম তাকে ধরে ফেলার আগে। মাআরিফুল কুরআন এমন এক দলের ছবি আঁকে, যাদের এখনো ঘেরাও করা হয়নি, শক্তিও অটুট, অথচ নিজেরাই ঠিক করেছে ডাকাতি ছেড়ে দেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Idolaters Alone, or Muslims Too",
+          "bn": "শুধু মুশরিক, নাকি মুসলিমও"
+        },
+        "p": [
+          {
+            "en": "At-Tabari begins by saying the interpreters differed over whom the exception covers. A first group took it to mean idolaters who leave their shirk and their war by entering Islam before the believers have power over them; nothing they did in that state is then pursued. He reports this from 'Ikrima and al-Hasan al-Basri, Mujahid, Qatada and 'Ata' al-Khurasani. In the wording of 'Ikrima and al-Hasan, the verse does not shield a Muslim who kills or spreads corruption: the hadd he incurred is still carried out.",
+            "bn": "তাবারী শুরুতেই জানান, এই ব্যতিক্রম কাদের জন্য, তা নিয়ে তাফসীরকারেরা একমত হননি। প্রথম দলের মতে, এরা সেই মুশরিক, যারা মুমিনদের আয়ত্তে আসার আগেই শিরক ও যুদ্ধ ছেড়ে ইসলামে প্রবেশ করে। ওই অবস্থায় যা করেছে, তা নিয়ে তাদের আর ধরা হয় না। এ মত তিনি এনেছেন ইকরিমা ও হাসান বাসরী, মুজাহিদ, কাতাদা ও আতা আল-খুরাসানী থেকে। ইকরিমা ও হাসানের বক্তব্যে আছে, কোনো মুসলিম খুন করলে বা ফাসাদ ছড়ালে এ আয়াত তাকে আড়াল করে না। যে হদ্দ তার উপর এসেছে, তা কার্যকর হবেই।"
+          },
+          {
+            "en": "Al-Qurtubi calls that reading weak. An idolater who believes after capture is not killed either, he says, by consensus, so the word before would make no difference for him. At-Tabari argues along the same line and concludes that the ruling concerns fighters from within the community and those under its protection, not idolaters at open war. Ibn Kathir finds the verse plain on the idolater reading, then goes on to Muslims who wage such war and repent in time, and counts them within it.",
+            "bn": "কুরতুবী এই পাঠকে দুর্বল বলেন। তাঁর যুক্তি, মুশরিক ধরা পড়ার পরে ঈমান আনলেও ইজমা অনুযায়ী তাকে হত্যা করা হয় না। তাহলে তার বেলায় 'আগে' শব্দটার আর কোনো তফাত থাকে না। তাবারীও একই পথে যুক্তি দেন। তাঁর সিদ্ধান্ত, বিধানটি মুসলিম সমাজের ভেতরের আর তাদের আশ্রিতদের মধ্যকার যোদ্ধাদের নিয়ে, প্রকাশ্য যুদ্ধে থাকা মুশরিকদের নিয়ে নয়। ইবন কাসীরের কাছে মুশরিকদের মত ধরলে আয়াতের অর্থ স্পষ্ট। এরপর তিনি আসেন সেই মুসলিমদের কথায়, যারা এমন যুদ্ধে নেমে সময় থাকতে তওবা করে, আর তাদেরও এর মধ্যে গোনেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Letter, a Border, a Band",
+          "bn": "চিঠি, সীমান্ত, না দলবল"
+        },
+        "p": [
+          {
+            "en": "Among those who apply the verse to Muslims, at-Tabari records several conditions. For as-Suddi and Makhul the key is a safe-conduct. As-Suddi has the offender write to the imam, asking safety over what he killed and ruined; once it is given, no one may pursue him. Under this view at-Tabari places Haritha ibn Badr, whose guarantee from 'Ali (RA) is mentioned at 5:33. Others asked for no letter. Whoever comes in repenting before capture is covered, whether he sought safety or not; here at-Tabari cites ash-Sha'bi's report of Abu Musa (RA), Malik and al-Layth ibn Sa'd.",
+            "bn": "যাঁরা আয়াতটি মুসলিমদের বেলায়ও খাটান, তাবারী তাঁদের কাছ থেকে কয়েক রকম শর্ত তুলে ধরেন। সুদ্দী ও মাকহুলের কাছে আসল কথা নিরাপত্তার অঙ্গীকার। সুদ্দীর কথায়, অপরাধী যা খুন ও নষ্ট করেছে, তার জন্য ইমামের কাছে লিখে নিরাপত্তা চাইবে। তা পেয়ে গেলে আর কেউ তার পিছু নিতে পারবে না। তাবারী হারিসা ইবন বদরের ঘটনা এই মতের নিচেই রাখেন, যাঁকে আলী (রাঃ) অঙ্গীকার লিখে দিয়েছিলেন। সে কথা ৫:৩৩ আয়াতের আলোচনায় আছে। অন্যরা কোনো চিঠির শর্ত দেননি। ধরা পড়ার আগে যে তওবা করে আসে, নিরাপত্তা চেয়ে থাকুক বা না থাকুক, সে-ই এর মধ্যে পড়ে। এখানে তাবারী আনেন আবু মূসা (রাঃ)-কে নিয়ে শা'বীর বর্ণনা, আর মালিক ও লাইস ইবন সা'দের কথা।"
+          },
+          {
+            "en": "'Urwa drew the line at the border. Asked about a robber who then came repenting, he said it is not accepted, or people would grow bold and great corruption would follow; but if he had fled to the enemy and then returned repentant, he saw no punishment on him. At-Tabari also has the opposite from 'Urwa, through a man left unnamed. A jurist he calls Abu 'Amr looked instead at force: the robber with no band or stronghold behind him gains nothing by coming in, while the offender whom a force protected is accepted.",
+            "bn": "উরওয়া সীমা টেনেছেন সীমান্তে। যে ডাকাতি করে পরে তওবা করে আসে, তার কথা জিজ্ঞেস করা হলে তিনি বলেন, তা কবুল হবে না। কবুল হলে মানুষের সাহস বেড়ে যাবে, বড় ফাসাদ দেখা দেবে। তবে সে যদি শত্রুপক্ষের কাছে পালিয়ে গিয়ে পরে তওবা করে ফেরে, তার উপর তিনি কোনো শাস্তি দেখেন না। নাম না-বলা এক লোকের সূত্রে তাবারী উরওয়া থেকে উল্টো কথাও এনেছেন। আবু আমর নামে এক ফকীহ আবার দেখেছেন শক্তির দিকটা। যে ডাকাতের পেছনে কোনো দল বা আশ্রয় নেই, এসে তার কোনো লাভ হয় না। আর যাকে কোনো বাহিনী আগলে রেখেছিল, তার তওবা কবুল হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Allah's Right, People's Rights",
+          "bn": "আল্লাহর পাওনা, মানুষের পাওনা"
+        },
+        "p": [
+          {
+            "en": "What does the repentance remove? The first answer: only what was owed to Allah. Al-Qurtubi says His right falls, while retaliation and the rights of people do not. At-Tabari and al-Baghawi give this from ash-Shafi'i, and the Muyassar too speaks only of what was due to Allah. Ma'arif al-Qur'an calls it the position of Abu Hanifa and the majority: goods still in hand are returned, other losses made good or forgiven, and a killing or wound answered for under qisas unless those who hold that right forgive.",
+            "bn": "তওবা কোন জিনিসটা সরিয়ে দেয়? প্রথম উত্তর: কেবল আল্লাহর পাওনাটুকু। কুরতুবী বলেন, আল্লাহর হক রহিত হয়, কিন্তু কিসাস ও মানুষের হক রহিত হয় না। তাবারী ও বাগাভী এ মত শাফেঈর বলে জানান, মুয়াসসারও কেবল আল্লাহর পাওনাটুকুর কথাই বলে। মাআরিফুল কুরআন একে আবু হানীফা ও অধিকাংশের মত বলে। হাতে থাকা মাল ফেরত যাবে। অন্য ক্ষতি পূরণ করতে হবে, নয়তো মাফ করিয়ে নিতে হবে। খুন বা জখমের জবাব দিতে হবে কিসাসের বিধানে, যদি না সেই হকের মালিকেরা মাফ করে দেন।"
+          },
+          {
+            "en": "The second answer goes further. At-Tabari's own choice is that an offender able to resist, alone or with a band, who repents before capture is freed of all that attached to him in those days, the penalties, the debts and the retaliation, except property still in his hand, which goes back to its owner. For the man who robs by stealth or in a lonely place and cannot resist, he says the ruling stands. Malik, whom at-Tabari quotes, adds to the exception: an heir who claims blood proved by evidence or confession.",
+            "bn": "দ্বিতীয় উত্তর আরও দূর যায়। তাবারীর নিজের পছন্দ এমন: একা হোক বা দলসহ, যে অপরাধী বাধা দিতে সক্ষম ছিল আর ধরা পড়ার আগেই তওবা করেছে, ওই দিনগুলোর সব দায় থেকে সে মুক্ত। দণ্ড, দেনা, কিসাস, সবই। বাকি থাকে শুধু হাতে থাকা মাল, তা মালিকের কাছে ফিরবে। আর যে চুপিসারে বা নির্জন জায়গায় লুট করে, বাধা দেওয়ার শক্তি রাখে না, তার উপর বিধান বহাল থাকবে বলে তাবারীর মত। তাবারী মালিকের যে কথা এনেছেন, তাতে এই ব্যতিক্রমের সঙ্গে আরও একটা কথা যোগ হয়: নিহতের কোনো ওয়ারিশ যদি এমন খুনের দাবি তোলে, যা সাক্ষ্যে বা স্বীকারোক্তিতে প্রমাণিত।"
+          },
+          {
+            "en": "A third voice rests on the outward wording. Ibn Kathir says the binding sentence of killing, crucifixion and the cutting of the foot falls away; on the cutting of the hand he notes two opinions among the scholars. Then he adds that the apparent sense of the verse requires all of it to fall, and that the Companions acted on this. As-Sa'di separates two offenders: for a disbeliever who then enters Islam people's claims fall as well, for a Muslim they do not. These answers differ, and no side is taken here.",
+            "bn": "তৃতীয় কথাটা আয়াতের বাহ্যিক শব্দের উপর দাঁড়ানো। ইবন কাসীর বলেন, হত্যা, শূল ও পা কাটার অবধারিত দণ্ড রহিত হয়ে যায়। হাত কাটা নিয়ে তিনি আলেমদের দুটি মতের কথা জানান। তারপর যোগ করেন, আয়াতের বাহ্যিক অর্থে সবটাই রহিত হওয়ার কথা, আর সাহাবীরা এর উপরই আমল করেছেন। সা'দী দুজন অপরাধীকে আলাদা করেন। কাফির পরে ইসলাম গ্রহণ করলে তার বেলায় মানুষের দাবিও রহিত হয়, মুসলিমের বেলায় হয় না। উত্তরগুলো ভিন্ন, আর এখানে কোনো পক্ষ নেওয়া হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Capture Is the Line",
+          "bn": "ধরা পড়াটাই কেন সীমা"
+        },
+        "p": [
+          {
+            "en": "Why should the same words count today and not tomorrow? Al-Qurtubi relays two reasons. Once the imam's hand has reached them, they are suspected of lying about their repentance and putting it on. Or, being now exposed to punishment, they resemble the earlier nations who turned only when the torment was upon them, and the person who repents at the last rattle of death. When repentance comes before capture, he says, there is no such suspicion, and it benefits. As-Sa'di calls the wisdom of this limit plain.",
+            "bn": "একই কথা আজ বললে গোনা হবে, কাল বললে হবে না, এমন কেন? কুরতুবী দুটি কারণ আনেন। ইমামের হাত একবার তাদের নাগাল পেয়ে গেলে সন্দেহ জাগে, তারা তওবা নিয়ে মিথ্যা বলছে, ভান করছে। কিংবা শাস্তির মুখে পড়ে তারা হয়ে যায় আগের সেই জাতিগুলোর মতো, যারা আযাব এসে পড়ার পরেই ফিরেছিল। অথবা সেই মানুষের মতো, যে মৃত্যুর গরগরার সময় তওবা করে। ধরা পড়ার আগের তওবায় এই সন্দেহ থাকে না, তিনি বলেন, আর তা কাজে আসে। সা'দীর কাছে এই সীমার হিকমত স্পষ্ট।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an looks from the other side and asks why there is an exception at all. The penalty is severe and can fall on a whole band, so a softness is set beside it. A strong group is not easily overpowered, so the way of persuasion is left open to them. And killing is an extreme punishment, which the law wants to happen as rarely as possible.",
+            "bn": "মাআরিফুল কুরআন দেখে উল্টো দিক থেকে: ব্যতিক্রমটা রাখাই বা হলো কেন? শাস্তি কঠিন, গোটা দলের উপরও তা নামতে পারে, তাই পাশে একটু নরম দিক রাখা হয়েছে। শক্তিশালী দলকে সহজে কাবু করা যায় না, তাই বুঝিয়ে ফেরানোর পথটা খোলা থাকে। আর প্রাণ নেওয়া চরম শাস্তি, শরীয়ত চায় তা যত কম সম্ভব ঘটুক।"
+          },
+          {
+            "en": "Does repentance before arrest lift other fixed penalties too? As-Sa'di reasons that if it does so here, then all the more in the rest. Al-Baghawi mentions a wider opinion still, that repentance lifts every such penalty owed to Allah in any case, and says most scholars hold that it does not. Ma'arif al-Qur'an treats this exception as particular to armed robbery. The argument over theft is set out at 5:38 and 5:39, where the wording carries no such clause.",
+            "bn": "ধরা পড়ার আগে তওবা করলে কি অন্য হদ্দও উঠে যায়? সা'দীর যুক্তি, এখানেই যদি তা হয়, তবে বাকিগুলোতে তো আরও বেশি হওয়ার কথা। বাগাভী আরও ব্যাপক একটি মতের কথা বলেন: আল্লাহর হক হিসেবে যে দণ্ড আসে, তওবায় তা সব অবস্থাতেই উঠে যায়। তারপর জানান, অধিকাংশ আলেমের মতে ওঠে না। মাআরিফুল কুরআন এই ব্যতিক্রমকে সশস্ত্র ডাকাতির জন্যই খাস ধরে। চুরির বেলায় বিতর্কটা ৫:৩৮ ও ৫:৩৯ আয়াতের আলোচনায় আছে, যেখানে আয়াতের শব্দে এমন কোনো শর্ত নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Servant of Allah, Recite It Again",
+          "bn": "আল্লাহর বান্দা, আবার পড়ুন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari relates, through al-Layth from Musa ibn Ishaq al-Madani, a report Ibn Kathir takes from him and Ma'arif al-Qur'an shortens. A man named 'Ali al-Asadi fought, made the road fearful and took life and property. Rulers and people hunted him and could not reach him. Then he heard someone reciting 39:53, O My servants who have transgressed against themselves, do not despair of the mercy of Allah. He stopped over him and said: servant of Allah, recite it again. The man did, and he sheathed his sword.",
+            "bn": "তাবারী লাইসের সূত্রে মূসা ইবন ইসহাক আল-মাদানী থেকে একটি ঘটনা বর্ণনা করেন। ইবন কাসীর সেটা তাঁর কাছ থেকেই নেন, আর মাআরিফুল কুরআন বলে আরও সংক্ষেপে। আলী আল-আসাদী নামে এক লোক লড়াইয়ে নেমেছিল, পথে ভয় ছড়িয়েছিল, প্রাণ ও মাল নিয়েছিল। শাসকেরা আর সাধারণ মানুষ তাকে খুঁজেছে, নাগাল পায়নি। একদিন সে শুনল, কেউ পড়ছে ৩৯:৫৩ আয়াত: হে আমার বান্দারা, যারা নিজেদের উপর বাড়াবাড়ি করেছ, আল্লাহর রহমত থেকে নিরাশ হয়ো না। সে লোকটির কাছে থেমে বলল, আল্লাহর বান্দা, আবার পড়ুন। লোকটি আবার পড়ল। সে তলোয়ার খাপে ভরে ফেলল।"
+          },
+          {
+            "en": "He reached Madinah before dawn, washed, prayed the morning prayer in the Prophet's ﷺ mosque and sat down by Abu Hurayra (RA). When it grew light, people recognised him and rose toward him. He said: you have no way against me, I came repenting before you had power over me. Abu Hurayra said, he has told the truth, took him by the hand to Marwan ibn al-Hakam, governor of Madinah in the time of Mu'awiya (RA), and said the same. He was left alone.",
+            "bn": "ভোরের আগে সে মদীনায় পৌঁছাল, গোসল করল, নবী ﷺ-এর মসজিদে ফজর পড়ল, তারপর আবু হুরায়রা (রাঃ)-এর পাশে গিয়ে বসল। আলো ফুটলে লোকেরা তাকে চিনে ফেলল, উঠে এল তার দিকে। সে বলল, আমার উপর তোমাদের কোনো পথ নেই, তোমাদের আয়ত্তে আসার আগেই আমি তওবা করে এসেছি। আবু হুরায়রা বললেন, সে সত্য বলেছে। তিনি তার হাত ধরে নিয়ে গেলেন মারওয়ান ইবনুল হাকামের কাছে, মুআবিয়া (রাঃ)-এর আমলে যিনি মদীনার গভর্নর ছিলেন, আর সেখানেও একই কথা বললেন। তাকে ছেড়ে দেওয়া হলো।"
+          },
+          {
+            "en": "The report adds that he later went out on a sea campaign against the Romans and drowned. The commentaries read here do not grade it, so it stands as a report. Its order is worth noticing. The verse on mercy reached him first, the sword went away next, and only then did he use this verse as his plea. The Companion who believed him did not settle the matter alone either. He walked him to the governor.",
+            "bn": "বর্ণনায় আরও আছে, পরে সে রোমানদের বিরুদ্ধে সমুদ্র অভিযানে গিয়ে ডুবে মারা যায়। এখানে দেখা তাফসীরগুলোতে এর মান নিয়ে কিছু বলা নেই, তাই এটি বর্ণনা হিসেবেই থাকল। চোখে পড়ে ঘটনার ক্রমটা। রহমতের আয়াত আগে তার কানে পৌঁছেছে, তারপর তলোয়ার খাপে গেছে, আর তারও পরে সে এই আয়াতকে নিজের পক্ষে দাঁড় করিয়েছে। যে সাহাবী তাকে বিশ্বাস করলেন, তিনিও একা ফয়সালা করেননি। হেঁটে তাকে গভর্নরের কাছে নিয়ে গেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If He Is Truthful",
+          "bn": "সে যদি সত্যবাদী হয়"
+        },
+        "p": [
+          {
+            "en": "Ash-Sha'bi's report, in at-Tabari and Ibn Kathir, is set in Kufa in the time of 'Uthman (RA). After the prescribed prayer a man of Murad stood before the governor, Abu Musa (RA), and asked for refuge: he had waged war against Allah and His Messenger, and had repented before he was overpowered. Abu Musa rose and announced it, saying that whoever met him should approach him only with good. In Ibn Kathir's wording he added: if he is truthful, that is the way of the truthful, and if he is lying, his sins will overtake him.",
+            "bn": "শা'বীর এই বর্ণনা তাবারী ও ইবন কাসীরে আছে, ঘটনাস্থল উসমান (রাঃ)-এর আমলের কূফা। ফরয নামাযের পর মুরাদ গোত্রের এক লোক গভর্নর আবু মূসা (রাঃ)-এর সামনে দাঁড়িয়ে আশ্রয় চাইল। সে আল্লাহ ও তাঁর রাসূলের বিরুদ্ধে যুদ্ধে নেমেছিল, আর ধরা পড়ার আগেই তওবা করেছে। আবু মূসা উঠে সবাইকে তা জানিয়ে দিলেন। বললেন, যার সঙ্গে তার দেখা হবে, সে যেন ভালো ছাড়া অন্য কিছু নিয়ে তার কাছে না যায়। ইবন কাসীরের বর্ণনায় তিনি আরও বলেন: সে সত্যবাদী হলে সত্যবাদীদের পথই তার পথ, আর মিথ্যাবাদী হলে তার গুনাহই তাকে ধরে ফেলবে।"
+          },
+          {
+            "en": "The man stayed as long as Allah willed, then went out again, and the report says Allah overtook him for his sins and he was killed. The plea was the same as the robber's above, the ending different. Abu Musa had not claimed to see inside him. As-Suddi says something close in at-Tabari: the repentance settles matters between the man and the imam and the people, and when he returns to Allah, it is Allah who takes him to account.",
+            "bn": "আল্লাহ যত দিন চাইলেন, লোকটি থাকল। তারপর আবার বেরিয়ে পড়ল। বর্ণনায় আছে, আল্লাহ তার গুনাহের কারণে তাকে ধরলেন, আর সে নিহত হলো। আগের ডাকাতটির মতো একই দাবি, অথচ শেষটা হলো আলাদা। আবু মূসা তার ভেতরটা দেখে ফেলার দাবি করেননি। তাবারীতে সুদ্দীও কাছাকাছি কথা বলেন: এই তওবা মীমাংসা করে তার সঙ্গে ইমাম ও মানুষের ব্যাপারটা। যখন সে আল্লাহর কাছে ফিরবে, হিসাব নেবেন আল্লাহ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Told to Those Holding Power",
+          "bn": "ক্ষমতা যাদের হাতে, তাদের বলা"
+        },
+        "p": [
+          {
+            "en": "The verse closes with an order: know that Allah is Forgiving, Merciful. At-Tabari and the Muyassar hear it addressed to the believers. Al-Qurtubi hears in it the news that Allah's own claim has fallen. At-Tabari explains the two names: Allah does not hold the one who repents to his sins but pardons and covers them, and does not expose him by punishment in this world or the next. So the hand that could have seized him is told what Allah is like.",
+            "bn": "আয়াত শেষ হয় একটি আদেশে: জেনে রাখো, আল্লাহ ক্ষমাশীল, পরম দয়ালু। তাবারী ও মুয়াসসারের মতে কথাটা মুমিনদের উদ্দেশে। কুরতুবী এতে শোনেন আল্লাহর নিজের হক রহিত হওয়ার খবর। তাবারী নাম দুটির ব্যাখ্যা দেন এভাবে: যে তওবা করে, আল্লাহ তাকে গুনাহের জন্য ধরেন না, মাফ করেন, ঢেকে দেন, দুনিয়া বা আখেরাতে শাস্তি দিয়ে তাকে অপদস্থ করেন না। যে হাত তাকে ধরতে পারত, সেই হাতকেই জানিয়ে দেওয়া হচ্ছে আল্লাহ কেমন।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a saying of the Prophet ﷺ to this verse, so none is quoted. And this needs saying plainly. The verse concerns armed robbers and a lawful ruler. It gives no person or group a licence to judge, hunt, punish or pardon anyone, or to announce whose repentance is real, and it licenses nothing against any living person or community. The rulings above are the scholars' own, given in their names, and are applied here to no case of today.",
+            "bn": "এখানে দেখা কোনো তাফসীর এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস জুড়ে দেয়নি, তাই কোনো হাদীস উদ্ধৃতও করা হলো না। আরেকটা কথা সোজাসুজি বলা দরকার। আয়াতটি সশস্ত্র ডাকাত আর বৈধ শাসকের কথা বলছে। কোনো ব্যক্তি বা দলকে এটি কারও বিচার করার, পিছু নেওয়ার, শাস্তি বা মাফ দেওয়ার অনুমতি দেয় না। কার তওবা খাঁটি, তা ঘোষণা করার অনুমতিও দেয় না। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। উপরের বিধানগুলো আলেমদের নিজেদের কথা, তাঁদের নামেই বলা হয়েছে, আজকের কোনো ঘটনার উপর খাটানো হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "While It Is Still Hidden",
+          "bn": "যখন কেউ এখনো জানে না"
+        },
+        "p": [
+          {
+            "en": "Few readers will ever block a road, but most of us know a nearer version of its before: a wrong is done and nobody has found out. Money taken quietly, a false line in a report, a friend's secret passed on. Owning it then is a different act from admitting it when the proof is on the table. Ma'arif al-Qur'an adds the test: repentance stays incomplete until people's rights are paid, or forgiven by those who hold them.",
+            "bn": "খুব কম পাঠকই কখনো কারও পথ আটকাবেন। তবে আয়াতের এই 'আগে'র কাছাকাছি একটা সময় আমাদের প্রায় সবার চেনা: অন্যায় হয়ে গেছে, এখনো কেউ টের পায়নি। চুপচাপ সরানো টাকা, রিপোর্টে একটা মিথ্যা লাইন, অন্যকে বলে দেওয়া বন্ধুর গোপন কথা। তখন নিজে থেকে স্বীকার করা আর প্রমাণ সামনে আসার পর মেনে নেওয়া এক জিনিস নয়। মাআরিফুল কুরআন পরখটাও বলে দেয়: মানুষের হক শোধ না হওয়া পর্যন্ত, কিংবা হকদার মাফ না করা পর্যন্ত, তওবা অসম্পূর্ণ থাকে।"
+          },
+          {
+            "en": "The other half is for the day someone else comes back unforced. It is easy to keep his old name alive, to say people like that never change. Abu Musa's instruction was shorter: only good. His sincerity can be left with the One who sees it. Then the verse's last words are for both, the one returning and the one watching. Allah is Forgiving, Merciful.",
+            "bn": "বাকি অর্ধেকটা সেই দিনের জন্য, যেদিন অন্য কেউ নিজে থেকে ফিরে আসবে। তখন তার পুরোনো পরিচয়টা জিইয়ে রাখা সহজ, বলে ফেলা সহজ যে এমন লোক কখনো বদলায় না। আবু মূসার নির্দেশ ছিল এর চেয়ে ছোট: শুধু ভালো আচরণ। তার মন কতটা খাঁটি, তা ছেড়ে দেওয়া যায় তাঁর উপর, যিনি একমাত্র তা দেখেন। আয়াতের শেষ কথাটা তখন দুজনের জন্যই, যে ফিরছে আর যে তাকে ফিরতে দেখছে। আল্লাহ ক্ষমাশীল, পরম দয়ালু।"
+          }
+        ]
+      }
+    ]
+  },
   "5:35": {
     "sections": [
       {

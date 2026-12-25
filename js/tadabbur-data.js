@@ -60193,6 +60193,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Might and honour belong wholly to Allah: ask Him for them, keep your loyalty honest, and let this verse question your own heart instead of your neighbour's.",
     "lessonBn": "শক্তি ও সম্মান পুরোটাই আল্লাহর। তাঁর কাছেই তা চান, নিজের আনুগত্য খাঁটি রাখুন, আর এ আয়াত দিয়ে প্রতিবেশীর নয়, নিজের মনকে প্রশ্ন করুন।"
+  },
+  "5:34": {
+    "reflectionEn": "Right after the heaviest penalties in this passage comes a small word: except. Except those who turn back before you have power over them. The condition is about time. He could still run, still hide, still deny, and he came anyway. That is different from being sorry once the door is locked. And the turning is not cheap: many scholars say that what he owes to people stays owed, even when what he owed to Allah is forgiven. I have never blocked a road, but I know the comfort of thinking that nobody has found out yet. That comfort is also a chance. What would I put right today if I stopped waiting to be caught? And when someone else comes back unforced, do I meet him with good?",
+    "reflectionBn": "এই আলোচনার সবচেয়ে কঠিন শাস্তিগুলোর ঠিক পরেই আসে ছোট্ট একটা শব্দ: তবে। তবে তোমাদের আয়ত্তে আসার আগেই যারা ফিরে আসে, তারা এর বাইরে। শর্তটা সময়ের। লোকটা তখনো পালাতে পারত, লুকাতে পারত, অস্বীকার করতে পারত। তবু সে নিজেই এসেছে। দরজায় তালা পড়ার পর আফসোস করা আর এভাবে আসা এক কথা নয়। এই ফেরা সস্তাও নয়। অনেক আলেম বলেন, আল্লাহর হক মাফ হলেও মানুষের যে পাওনা তার কাঁধে আছে, তা থেকেই যায়। আমি কখনো কারও পথ আটকাইনি। কিন্তু 'এখনো কেউ টের পায়নি' ভেবে যে স্বস্তি, সেটা আমার চেনা। ওই স্বস্তিটুকুই আসলে সুযোগ। ধরা পড়ার অপেক্ষা ছেড়ে দিলে আজ আমি কোন জিনিসটা ঠিক করতাম? আর অন্য কেউ যখন নিজে থেকে ফিরে আসে, আমি কি তার সঙ্গে ভালো আচরণ করি?",
+    "pointsEn": [
+      "What am I hiding right now that I could still come forward about before anyone finds out?",
+      "When I last said sorry, had I turned back, or had I only been caught?",
+      "Whom do I owe money, an apology or a good name, and have I treated my private regret as if it had paid them?",
+      "When someone returns from a bad past, do I keep bringing up what he used to be?",
+      "Do I leave the judging of crimes and of hearts where it belongs, or do I pronounce on both?"
+    ],
+    "pointsBn": [
+      "এই মুহূর্তে আমি কী লুকিয়ে রেখেছি, যা কেউ জানার আগেই নিজে থেকে বলে ফেলা যায়?",
+      "শেষবার যখন মাফ চেয়েছি, তখন কি সত্যিই ফিরে এসেছিলাম, নাকি শুধু ধরা পড়েছিলাম?",
+      "কার টাকা, কার কাছে ক্ষমা চাওয়া, কার সুনাম আমার কাছে পাওনা আছে? মনে মনে আফসোস করেই কি ধরে নিয়েছি সব শোধ হয়ে গেছে?",
+      "কেউ খারাপ অতীত ছেড়ে ফিরে এলে আমি কি বারবার তার আগের পরিচয়টাই টেনে আনি?",
+      "অপরাধের বিচার আর মনের খবর, দুটোই কি আমি যার কাজ তার হাতে ছেড়ে দিই, নাকি দুটো নিয়েই রায় দিয়ে বসি?"
+    ],
+    "lessonEn": "Turn back while you are still free to hide, give people what you owe them, and meet whoever returns with good, leaving hearts to Allah.",
+    "lessonBn": "লুকিয়ে থাকার সুযোগ থাকতেই ফিরে আসুন, মানুষের পাওনা মিটিয়ে দিন। আর যে ফিরে আসে তার সঙ্গে ভালো আচরণ করুন, মনের খবর আল্লাহর উপর ছেড়ে দিন।"
   }
 };
 
