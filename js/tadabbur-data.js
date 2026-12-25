@@ -63193,6 +63193,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Give your worship and your final hope to Allah alone. What is served beside Him shelters no one; keep this warning for your own heart, never as a verdict on someone else.",
     "lessonBn": "ইবাদত আর শেষ ভরসা শুধু আল্লাহর জন্য রাখুন। তাঁর পাশে যাকেই বসানো হোক, সে কাউকে আশ্রয় দিতে পারে না। এ সতর্কবাণী নিজের মনের জন্য রাখুন, অন্যের উপর রায় হিসেবে নয়।"
+  },
+  "16:91": {
+    "reflectionEn": "Sooner or later I say it to someone: by Allah, I will. The other person relaxes. They may hardly know me, but I have put the greatest of names between us, and they accept my word because of it. This verse stands at that moment. Keep Allah's covenant once you have made it, and do not break oaths after making them firm, when you have made Allah a guarantor over you. So a broken promise is no longer a matter between two people. I asked to be trusted in His name, and then let that trust fall. The verse ends quietly: Allah knows what you do. Before I swear again, can I carry this? And which word of mine is still waiting to be kept?",
+    "reflectionBn": "কখনো না কখনো কাউকে বলে ফেলি, আল্লাহর কসম, আমি করব। শুনে মানুষটা নিশ্চিন্ত হয়। সে হয়তো আমাকে ভালো করে চেনেও না। তবু দুজনের মাঝখানে আমি সবচেয়ে বড় নামটা এনে রেখেছি, তাই সে আমার কথা মেনে নেয়। আয়াতটি ঠিক এই মুহূর্তে এসে দাঁড়ায়। বলে, আল্লাহর অঙ্গীকার করলে তা পূর্ণ করো, পাকা করা কসম ভেঙো না, তোমরা তো আল্লাহকেই নিজেদের উপর জামিন বানিয়েছ। তাই ভাঙা ওয়াদা আর শুধু দুজন মানুষের ব্যাপার থাকে না। আমি তাঁর নামে ভরসা চেয়েছি, তারপর সেই ভরসা নষ্ট করেছি। শেষ কথাটা শান্ত: তোমরা যা করো, আল্লাহ তা জানেন। আবার কসম খাওয়ার আগে ভাবি, এ ভার কি বইতে পারব? আর আমার দেওয়া কোন কথাটা এখনো পূরণের অপেক্ষায়?",
+    "pointsEn": [
+      "Which promise of mine, made with Allah's name, is still waiting to be kept, and what step can I take towards it today?",
+      "When I say \"by Allah\" in ordinary talk, do I mean it as a weight on myself, or as a quick way to be believed?",
+      "Who is at ease right now because of my word, and would they stay at ease if they could see what I am doing?",
+      "What did I promise Allah Himself in a hard hour, and then quietly let slip?",
+      "Before I agree to something, do I ask whether it is right and whether I can really do it?"
+    ],
+    "pointsBn": [
+      "আল্লাহর নাম নিয়ে দেওয়া আমার কোন কথাটা এখনো রাখা বাকি? আজ তার দিকে কোন পা-টা ফেলতে পারি?",
+      "কথায় কথায় যখন 'আল্লাহর কসম' বলি, তা কি নিজের উপর ভার হিসেবে নিই, নাকি তাড়াতাড়ি বিশ্বাস পাওয়ার উপায় হিসেবে?",
+      "আমার কথার ভরসায় এখন কে নিশ্চিন্ত আছে? আমি কী করছি তা দেখতে পেলে সে কি নিশ্চিন্ত থাকত?",
+      "কঠিন সময়ে স্বয়ং আল্লাহকে কী কথা দিয়েছিলাম, যা পরে চুপচাপ ভুলে গেছি?",
+      "কোনো কিছুতে রাজি হওয়ার আগে কি ভাবি, কাজটা ঠিক কি না, আর আমি সত্যিই তা পারব কি না?"
+    ],
+    "lessonEn": "Promise only what is right and what you mean to keep. Once you give your word in Allah's name, honour it, because the other person trusted you on account of that name.",
+    "lessonBn": "যা ঠিক আর যা রাখার ইচ্ছা আছে, শুধু সেই কথাই দিন। আল্লাহর নামে কথা দিলে তা রাখুন, কারণ সেই নামের ভরসাতেই মানুষটা আপনাকে বিশ্বাস করেছে।"
   }
 };
 

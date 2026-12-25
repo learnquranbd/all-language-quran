@@ -7495,6 +7495,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "16:91": {
+    "sections": [
+      {
+        "h": {
+          "en": "After Justice, Your Own Word",
+          "bn": "ইনসাফের পরেই নিজের কথা"
+        },
+        "p": [
+          {
+            "en": "The previous verse commands justice, good conduct and giving to relatives, and forbids indecency, wrong and oppression; the article on 16:90 takes those words in turn. 16:91 opens with \"and\", and al-Qurtubi explains what that \"and\" is joined to. The sense of the earlier verse is: do this, and leave that. The command to fulfil Allah's covenant is joined to that sense. Ma'arif al-Qur'an calls these verses the explanation and conclusion of the ones before, since the justice commanded there includes the keeping of pledges.",
+            "bn": "আগের আয়াত আদেশ করে ইনসাফ, সদাচরণ আর আত্মীয়কে দেওয়ার, নিষেধ করে অশ্লীলতা, অন্যায় আর জুলুম। ১৬:৯০-এর আলোচনায় শব্দগুলো একে একে এসেছে। ১৬:৯১ শুরু হয় 'আর' দিয়ে। এই 'আর' কিসের সঙ্গে জুড়ছে, কুরতুবী তা বলে দেন। আগের আয়াতের মর্ম হলো: এটা করো, ওটা ছাড়ো। আল্লাহর অঙ্গীকার পূর্ণ করার আদেশ সেই মর্মের সঙ্গেই যুক্ত। মাআরিফুল কুরআন বলে, এ আয়াতগুলো আগের কথারই ব্যাখ্যা ও সমাপ্তি, কারণ সেখানে যে ইনসাফের আদেশ, অঙ্গীকার রক্ষা করাও তার ভেতরে পড়ে।"
+          },
+          {
+            "en": "At-Tabari puts the opening command in his own words: keep Allah's pact when you have entered it, and His contract when you have contracted it, for by it you made binding on yourselves a right for the one you contracted with. The word that carries the weight there is haqq, a right. Before the promise, the other person had no claim on you in this matter. Now he has, and you gave it to him. The rest of the verse says why that claim is so heavy.",
+            "bn": "শুরুর আদেশটি তাবারী নিজের ভাষায় বলেন এভাবে: আল্লাহর প্রতিশ্রুতিতে আবদ্ধ হলে তা রক্ষা করো, তাঁর চুক্তি করলে তা পূর্ণ করো। কারণ যার সঙ্গে চুক্তি করেছ, তার জন্য একটা হক তোমরা নিজেদের উপর ওয়াজিব করে নিয়েছ। এখানে আসল ভার 'হক' শব্দটির। কথা দেওয়ার আগে এ ব্যাপারে আপনার কাছে তার কোনো পাওনা ছিল না। কথা দেওয়ার পরে আছে, আর সে পাওনা তাকে দিয়েছেন আপনি নিজেই। এ পাওনা এত ভারী কেন, আয়াতের বাকি অংশ তা-ই বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "All That the Tongue Binds",
+          "bn": "জিভ যা কিছু নিজের উপর নেয়"
+        },
+        "p": [
+          {
+            "en": "What counts as 'ahd, a covenant? Al-Qurtubi calls the phrase a general wording for everything that is contracted by the tongue and that a person takes on himself in justice and good conduct. Ma'arif al-Qur'an draws the line just as wide: every transaction, pact and pledge whose responsibility was assumed verbally, with or without an oath, whether to do something or not to do it. Al-Baghawi reads more narrowly. The covenant here, he says, is the oath.",
+            "bn": "'আহদ' বা অঙ্গীকার বলতে কী বোঝায়? কুরতুবীর মতে কথাটি ব্যাপক। মুখে যা কিছুর চুক্তি হয়, আর মানুষ ইনসাফ ও সদাচরণের সঙ্গে যা নিজের উপর নেয়, সবই এর মধ্যে। মাআরিফুল কুরআনও সীমাটা ততটাই চওড়া টানে। মুখের কথায় দায় নেওয়া সব লেনদেন, চুক্তি আর ওয়াদা এতে আসে, তাতে কসম থাকুক বা না থাকুক, কাজটা করার হোক বা না করার। বাগাভীর ব্যাখ্যা এর চেয়ে সরু। তিনি বলেন, এখানে অঙ্গীকার মানে কসম।"
+          },
+          {
+            "en": "As-Sa'di sees two directions in it. One runs from the servant to his Lord: acts of worship, vows, and the oaths he has contracted, when keeping them is a good deed. The other runs between people: covenants between contracting parties, and also the promise a person makes to someone else and confirms on himself. In all of it, he says, the undertaking must be kept and completed, as far as one is able. By that measure a vow made to Allah on a night of illness and a delivery date given to a customer stand under the same command.",
+            "bn": "সা'দী এতে দুটি দিক দেখেন। একটি বান্দা থেকে তার রবের দিকে: ইবাদত, মানত, আর এমন কসম, যা পূর্ণ করা নেক কাজ। অন্যটি মানুষে মানুষে: দুই পক্ষের চুক্তি, এমনকি কাউকে দেওয়া সেই ওয়াদাও, যা মানুষ নিজের উপর পাকা করে নেয়। তিনি বলেন, এর সবকিছুতেই সামর্থ্য অনুযায়ী কথা রাখা আর তা পুরো করা জরুরি। এই মাপে অসুখের রাতে আল্লাহর কাছে করা মানত আর ক্রেতাকে দেওয়া ডেলিভারির তারিখ একই আদেশের নিচে দাঁড়ায়।"
+          },
+          {
+            "en": "The width has a boundary. The Muyassar holds people to every covenant they made binding on themselves, with Allah or with other people, in what does not go against the Book of Allah and the Sunnah of His Prophet. At-Tabari speaks of contracts made rightfully, in what Allah does not dislike. On these terms a promise to do wrong gains nothing from the Name spoken over it, and a verse about keeping your word cannot serve as an excuse for joining in a wrong.",
+            "bn": "তবে এই প্রশস্ততারও সীমা আছে। মুয়াসসারের ভাষায়, আল্লাহর সঙ্গে হোক বা মানুষের সঙ্গে, নিজের উপর নেওয়া প্রতিটি অঙ্গীকার রক্ষা করতে হবে, যেখানে তা আল্লাহর কিতাব আর তাঁর নবীর সুন্নাহর বিরুদ্ধে যায় না। তাবারী বলেন হকের ভিত্তিতে করা চুক্তির কথা, যা আল্লাহ অপছন্দ করেন না। এই শর্তে অন্যায় কাজের ওয়াদা আল্লাহর নাম নিলেই বৈধ হয়ে যায় না। কথা রাখার আয়াত কারও জন্য অন্যায়ে হাত মেলানোর অজুহাতও হতে পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pledge of Islam, or Older Pacts",
+          "bn": "ইসলামের বাই'আত, নাকি পুরোনো মৈত্রী"
+        },
+        "p": [
+          {
+            "en": "Who was addressed first? At-Tabari reports two answers, and al-Qurtubi and al-Baghawi mention the same two. In one, which he gives from Burayda, the verse came down about the pledge that those who entered Islam gave to the Prophet ﷺ. In the other, it concerns alliances sworn before Islam, which people were told to keep; al-Qurtubi names Qatada, Mujahid and Ibn Zayd for it. Both readings, and the preference at-Tabari states there, are set out at 16:94. Ibn Zayd's account of allies who changed sides is at 16:92.",
+            "bn": "প্রথমে কাদের বলা হয়েছিল? তাবারী দুটি জবাব আনেন, কুরতুবী আর বাগাভীও সেই দুটিই উল্লেখ করেন। একটি তিনি বর্ণনা করেন বুরাইদা থেকে: যাঁরা ইসলামে আসতেন, নবী ﷺ-এর হাতে তাঁদের দেওয়া বাই'আত নিয়ে আয়াতটি নাযিল হয়েছে। অন্যটিতে বিষয় হলো ইসলামের আগে শপথ করা মৈত্রীচুক্তি, যা রক্ষা করতে বলা হয়েছিল। কুরতুবী এ মতের পক্ষে কাতাদা, মুজাহিদ ও ইবন যায়দের নাম নেন। ১৬:৯৪-এর আলোচনায় দুই ব্যাখ্যা আর সেখানে তাবারীর নিজের পছন্দ বলা আছে। পক্ষ বদলানো মিত্রদের নিয়ে ইবন যায়দের বর্ণনা আছে ১৬:৯২-এ।"
+          },
+          {
+            "en": "On this verse at-Tabari leaves the occasion open. It may be the first, he says, or the second, or something else; there is no report that establishes proof for one against another, and neither the Book nor reason shows which was meant. What he does hold is that even if the verse came down for some cause, its ruling is general and covers everything of the same kind. Al-Baghawi too calls the ruling general, though they differed over the occasion, and al-Qurtubi says the wording takes in all of it.",
+            "bn": "এই আয়াতে এসে তাবারী প্রশ্নটা খোলা রাখেন। তিনি বলেন, প্রথমটি হতে পারে, দ্বিতীয়টি হতে পারে, অন্য কিছুও হতে পারে। একটির বদলে অন্যটিকে প্রমাণ করে, এমন কোনো বর্ণনা নেই। কোনটি উদ্দেশ্য, আল্লাহর কিতাব বা যুক্তি থেকেও তা জানা যায় না। তবে একটা কথা তিনি স্পষ্ট বলেন: কোনো কারণ ধরে নাযিল হলেও এর হুকুম ব্যাপক, একই ধরনের সবকিছুই এতে পড়ে। বাগাভীও এক কথায় জানান, নাযিলের কারণ নিয়ে মতভেদ থাকলেও এর হুকুম ব্যাপক। কুরতুবীর কথায়, শব্দের ব্যাপকতা এর সবটাই ধরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Makes an Oath Firm",
+          "bn": "কসম পাকা হয় কীসে"
+        },
+        "p": [
+          {
+            "en": "Ba'da tawkidiha: after their confirming. At-Tabari explains tawkid as tightening. Once you have tightened the oaths upon yourselves, do not break them, prove false in them, or undo them after making them firm. He notes that wakkada is the speech of the people of the Hijaz, while the people of Najd say akkada; al-Qurtubi too calls these two dialect forms. Mujahid glosses the phrase as making the oath heavy when swearing it, and Qatada as making it tight and heavy.",
+            "bn": "বা'দা তাওকীদিহা: পাকা করার পরে। তাবারী তাওকীদ বোঝান শক্ত করে বাঁধা দিয়ে। নিজেদের উপর কসম শক্ত করার পর তা ভেঙো না, তাতে মিথ্যাবাদী হয়ো না, মজবুত করে গড়া জিনিস খুলে ফেলো না। তিনি জানান, ওয়াক্কাদা হলো হিজাযের মানুষের ভাষা, নজদের মানুষ বলে আক্কাদা। কুরতুবীও এ দুটিকে দুই আঞ্চলিক রূপ বলেন। মুজাহিদের ব্যাখ্যা: কসম খাওয়ার সময় তাকে ভারী করে তোলা। কাতাদার ব্যাখ্যা: তাকে শক্ত ও ভারী করা।"
+          },
+          {
+            "en": "What does the tightening, though? The answers differ. Al-Qurtubi says the words separate an oath confirmed by resolve from laghw, the idle oath that 2:225 speaks of. As-Sa'di says it is contracting them on the name of Allah, the Exalted. Al-Qurtubi also relays views from Ibn 'Umar (RA) and from Malik that tie it to repeating the oath. These are reported views of the men named, given to show how the word was understood, not as a ruling on anyone's case.",
+            "bn": "কিন্তু কসম শক্ত হয় কীসে? এখানে জবাব নানা রকম। কুরতুবী বলেন, কথাটি মনের দৃঢ় ইচ্ছায় পাকা করা কসমকে আলাদা করে লাগউ বা অনর্থক কসম থেকে, যার কথা ২:২২৫ আয়াতে আছে। সা'দীর মতে কসম পাকা হয় মহান আল্লাহর নামে বাঁধার মধ্য দিয়ে। কুরতুবী আরও আনেন ইবন উমর (রাঃ) ও মালিকের মত, যেখানে তাওকীদকে জোড়া হয় কসম বারবার খাওয়ার সঙ্গে। এগুলো যাঁর যাঁর বর্ণিত মত। শব্দটি কীভাবে বোঝা হয়েছে তা দেখাতেই এখানে আনা, কারও মাসআলার ফতোয়া হিসেবে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Oaths That Enter a Covenant",
+          "bn": "যে কসম চুক্তির ভেতরে ঢোকে"
+        },
+        "p": [
+          {
+            "en": "How does this verse stand beside the others on oaths? Ibn Kathir sets it next to 2:224, which forbids using oaths by Allah as a bar to doing good, and next to 5:89, which gives the expiation of oaths and says to guard them. He adds a hadith from both Sahihs on what the Prophet ﷺ himself did when he had sworn an oath and then saw something better; the reflection on 2:224 has it with its references. None of these, Ibn Kathir says, conflicts with our verse.",
+            "bn": "কসম নিয়ে অন্য আয়াতগুলোর পাশে এই আয়াত কীভাবে দাঁড়ায়? ইবন কাসীর একে রাখেন ২:২২৪-এর পাশে, যেখানে আল্লাহর নামে কসমকে ভালো কাজের বাধা বানাতে নিষেধ করা হয়েছে। রাখেন ৫:৮৯-এর পাশে, যেখানে কসমের কাফফারা বলা আছে, আর কসম হেফাজত করতে বলা হয়েছে। সঙ্গে আনেন দুই সহীহের একটি হাদীস: কসম খাওয়ার পর তার চেয়ে ভালো কিছু দেখলে নবী ﷺ নিজে কী করতেন। ২:২২৪-এর আলোচনায় সূত্রসহ তা আছে। ইবন কাসীর বলেন, এসবের কোনোটির সঙ্গেই আমাদের আয়াতের বিরোধ নেই।"
+          },
+          {
+            "en": "His reason is a line between kinds of oath. The oaths meant here, he writes, are those that enter into covenants and pacts, not those sworn to push oneself to an act or hold oneself back from it. Picture someone who swears to a business partner that the goods will arrive on time. Another person is standing at the far end of that oath, and it is words of this kind that the verse has in view. A second buyer with a higher price is the sort of pull that 16:92 goes on to describe.",
+            "bn": "কারণ হিসেবে তিনি কসমের ধরন আলাদা করেন। এখানে সেই কসম উদ্দেশ্য, যা অঙ্গীকার ও চুক্তির ভেতরে ঢোকে। নিজেকে কোনো কাজে ঠেলতে বা কোনো কাজ থেকে আটকাতে খাওয়া কসম উদ্দেশ্য নয়। ধরুন, কেউ ব্যবসার সঙ্গীকে কসম করে বলল, মাল ঠিক সময়ে পৌঁছাবে। সেই কসমের ওপারে আরেকজন মানুষ দাঁড়িয়ে আছে, আর আয়াতের নজর এমন কথার দিকেই। বেশি দাম নিয়ে আসা আরেক ক্রেতা হলো সেই ধরনের টান, যার কথা এরপর ১৬:৯২ বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What a Broken Covenant Brings",
+          "bn": "অঙ্গীকার ভাঙার পরিণতি"
+        },
+        "p": [
+          {
+            "en": "What are the oaths in this clause? In at-Tabari's report, Nafi' ibn Yazid asked Yahya ibn Sa'id about the words that forbid breaking oaths after confirming them, and he answered in one word: the covenants. Al-Qurtubi relays the same from him. Does a broken covenant, then, have an expiation, as 5:89 gives one for oaths? The commentaries read here do not agree on that. It is a question of ruling, and this page does not settle it.",
+            "bn": "এ অংশে কসম বলতে কী বোঝানো হয়েছে? তাবারীর বর্ণনায় নাফি' ইবন ইয়াযীদ পাকা করার পর কসম ভাঙার নিষেধ নিয়ে ইয়াহইয়া ইবন সাঈদকে জিজ্ঞেস করেন। তিনি জবাব দেন এক শব্দে: অঙ্গীকারগুলো। কুরতুবীও তাঁর থেকে একই কথা আনেন। তাহলে ৫:৮৯-এ কসমের যেমন কাফফারা আছে, অঙ্গীকার ভাঙলেও কি তেমন কাফফারা আছে? এখানে দেখা তাফসীরগুলো এ প্রশ্নে একমত নয়। এটি হুকুমের প্রশ্ন, এই পাতা তার ফয়সালা করে না।"
+          },
+          {
+            "en": "On how heavy the breach is, Ma'arif al-Qur'an speaks plainly. Breaking a pledge once it has been given is a major sin, and it brings the punishment of the Hereafter; going against what one has sworn is a major sin too. Both Ma'arif and al-Qurtubi mention here the hadith of the flag set up on the Day of Resurrection for the betrayer. Its gist is that his betrayal is announced as his; the wording is quoted at 16:27 and 6:124. Someone who has in fact broken an oath or an agreement should take the case to a scholar, not settle it from this page.",
+            "bn": "অঙ্গীকার ভাঙা কত ভারী, মাআরিফুল কুরআন তা সোজা ভাষায় বলে। অঙ্গীকার দিয়ে তা ভাঙা কবীরা গুনাহ, এর পরিণাম আখিরাতের শাস্তি। কসম খেয়ে তার উল্টো চলাও কবীরা গুনাহ। মাআরিফ ও কুরতুবী দুজনেই এখানে আনেন কিয়ামতের দিন বিশ্বাসঘাতকের জন্য তোলা পতাকার হাদীস। সারকথা হলো, সেদিন ঘোষণা দিয়ে জানানো হবে, এ বিশ্বাসঘাতকতা তারই। হাদীসের ভাষা উদ্ধৃত আছে ১৬:২৭ আর ৬:১২৪-এর আলোচনায়। যিনি সত্যিই কোনো কসম বা চুক্তি ভেঙে ফেলেছেন, তিনি এই পাতা দেখে ফয়সালা না করে একজন আলিমের কাছে যান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Allah Named as Your Kafil",
+          "bn": "কাফীল হিসেবে আল্লাহর নাম"
+        },
+        "p": [
+          {
+            "en": "Wa qad ja'altumu Allaha 'alaykum kafila: when you have made Allah a kafil over you. Al-Qurtubi explains kafil as witness, and adds that keeper and guarantor are also said. Al-Baghawi has witness to the keeping of it; the Muyassar pairs kafil with guarantor. Mujahid, in at-Tabari, says wakil, a trustee. At-Tabari himself says ra'i, a watcher over them: He watches whoever among you keeps Allah's covenant and whoever breaks it.",
+            "bn": "ওয়া কাদ জাআলতুমুল্লাহা আলাইকুম কাফীলা: অথচ তোমরা আল্লাহকে নিজেদের উপর কাফীল বানিয়েছ। কুরতুবী কাফীলের অর্থ করেন সাক্ষী, আর জানান, রক্ষণাবেক্ষণকারী ও জামিনদারও বলা হয়। বাগাভী বলেন, কথা রাখার সাক্ষী। মুয়াসসার কাফীলের পাশে বলে জামিনদার। তাবারীর বর্ণনায় মুজাহিদের শব্দ ওয়াকীল, যাঁর হাতে কাজ সঁপে দেওয়া হয়। তাবারী নিজে বলেন, আল্লাহ এখানে তত্ত্বাবধায়ক। তোমাদের মধ্যে যে আল্লাহর অঙ্গীকার রাখে আর যে ভাঙে, সবার উপরই তাঁর নজর।"
+          },
+          {
+            "en": "As-Sa'di turns the clause toward the person on the other side. It is not lawful for you, he says, to leave undone what you made Allah a kafil for; that would be to abandon honouring Allah and to make light of Him. And the other party accepted from you the oath and the confirming in which you made Allah a kafil. He trusted you and thought well of you, so keep for him what you said and confirmed.",
+            "bn": "সা'দী কথাটির মুখ ঘুরিয়ে দেন ওপাশের মানুষটির দিকে। তিনি বলেন, যে বিষয়ে আল্লাহকে কাফীল বানিয়েছ, তা অপূর্ণ রাখা তোমাদের জন্য হালাল নয়। রাখলে তা হবে আল্লাহর সম্মান ছেড়ে দেওয়া, তাঁকে হালকা করে দেখা। আর অন্য পক্ষ তো তোমার কসমে, আল্লাহকে কাফীল বানিয়ে করা সেই পাকা কথায় রাজি হয়েছে। সে তোমার উপর ভরসা করেছে, তোমার সম্পর্কে ভালো ধারণা রেখেছে। তাই যা বলেছ আর পাকা করেছ, তার জন্য তা পূর্ণ করো।"
+          },
+          {
+            "en": "A hadith retold at 2:282 shows that trust honoured. A lender asked for a guarantor, was told that Allah is enough, and accepted. When the borrower found no ship to bring him back in time, he did all he could to send the money. No commentary read here ties that hadith to this verse, yet it pictures what the verse asks. The borrower had named Allah, so an absent lender was not the only one he had to answer.",
+            "bn": "২:২৮২-এর আলোচনায় বলা একটি হাদীসে দেখা যায়, এমন ভরসার মান কীভাবে রাখা হয়। ঋণদাতা জামিন চাইলেন, জবাব এল আল্লাহই যথেষ্ট, তিনি তা মেনে নিলেন। পরে সময়মতো ফেরার জাহাজ না পেয়ে ঋণগ্রহীতা টাকা পাঠাতে সাধ্যের সবটুকু করল। এখানে দেখা কোনো তাফসীর হাদীসটিকে এই আয়াতের সঙ্গে জোড়েনি। তবু আয়াত যা চায়, তার ছবি এতে মেলে। লোকটি আল্লাহর নাম নিয়েছিল। তাই তার জবাবদিহি শুধু দূরের এক ঋণদাতার কাছে ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No New Alliance in Islam",
+          "bn": "ইসলামে নতুন মৈত্রীচুক্তি নেই"
+        },
+        "p": [
+          {
+            "en": "Mujahid's reading, that these oaths are the alliances of the Jahiliyya, has a support that Ibn Kathir brings from Muslim: a hadith of Jubayr ibn Mut'im (RA) saying that Islam has no such alliance, while it made the older ones firmer. The reflection on 5:1 gives that gist with its number. The hadith does not mention this verse. Ibn Kathir explains that with Islam such alliances are not needed: holding to Islam is enough in their place.",
+            "bn": "মুজাহিদের ব্যাখ্যায় এই কসমগুলো জাহিলিয়াতের মৈত্রী। এর সমর্থনে ইবন কাসীর মুসলিম থেকে জুবাইর ইবন মুতইম (রাঃ)-এর একটি হাদীস আনেন: ইসলামে তেমন মৈত্রীচুক্তি নেই, তবে আগেরগুলোকে ইসলাম আরও মজবুত করেছে। এই সারকথা নম্বরসহ আছে ৫:১-এর আলোচনায়। হাদীসটিতে এই আয়াতের কথা নেই। ইবন কাসীর অর্থও বুঝিয়ে দেন: ইসলাম থাকলে তেমন মৈত্রীর আর দরকার হয় না। ইসলামকে আঁকড়ে ধরাই তার জায়গায় যথেষ্ট।"
+          },
+          {
+            "en": "Yet al-Bukhari records (2294) that 'Asim asked Anas (RA) whether it had reached him that the Prophet ﷺ said there is no alliance in Islam. Anas answered that the Prophet ﷺ had made an alliance between Quraysh and the Ansar in Anas's own house. Ibn Kathir explains it as brotherhood: they used to inherit from each other by it, until Allah abrogated that. Al-Qurtubi takes the firmness to mean supporting the truth, standing up for it and mutual help; his example, Hilf al-Fudul, is told at 5:1.",
+            "bn": "অথচ বুখারীর বর্ণনায় (২২৯৪) আসিম আনাস (রাঃ)-কে জিজ্ঞেস করলেন, ইসলামে মৈত্রীচুক্তি নেই, নবী ﷺ-এর এ কথা কি তাঁর কাছে পৌঁছেছে? আনাস জবাব দিলেন, নবী ﷺ তাঁরই ঘরে কুরাইশ আর আনসারের মধ্যে মৈত্রী করিয়েছিলেন। ইবন কাসীর একে ব্যাখ্যা করেন ভ্রাতৃত্ব দিয়ে। সেই সূত্রে তাঁরা একে অন্যের ওয়ারিশ হতেন, পরে আল্লাহ তা রহিত করেন। আর কুরতুবীর মতে দৃঢ়তা মানে হকের সাহায্য করা, হকের পক্ষে দাঁড়ানো, একে অন্যের পাশে থাকা। তাঁর দেওয়া উদাহরণ হিলফুল ফুযূলের কথা ৫:১-এ আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Known, Counted, and Asked About",
+          "bn": "জানা আছে, গোনা আছে, জিজ্ঞাসাও হবে"
+        },
+        "p": [
+          {
+            "en": "Inna Allaha ya'lamu ma taf'alun: Allah knows what you do. Ibn Kathir hears a threat and a warning to whoever breaks oaths after confirming them. At-Tabari spells it out: Allah knows whether you keep or break the covenants, alliances and oaths you make; He counts it all and will ask you about it, so beware of meeting Him having gone against His command. As-Sa'di adds that He repays each doer according to his intention and aim.",
+            "bn": "ইন্নাল্লাহা ইয়া'লামু মা তাফআলূন: তোমরা যা করো, আল্লাহ তা জানেন। ইবন কাসীরের মতে যে কসম পাকা করে ভাঙে, এ তার জন্য হুমকি ও সতর্কবাণী। তাবারী কথাটা খুলে বলেন। অঙ্গীকার, মৈত্রী আর কসম তোমরা রাখছ না ভাঙছ, আল্লাহ জানেন। সবই তিনি গুনে রাখছেন, এ নিয়ে জিজ্ঞাসাও করবেন। তাই তাঁর আদেশ অমান্য করে তাঁর সামনে গিয়ে দাঁড়ানোকে ভয় করো। সা'দী যোগ করেন, প্রত্যেককে তিনি প্রতিদান দেবেন তার নিয়ত আর উদ্দেশ্য অনুযায়ী।"
+          },
+          {
+            "en": "This needs saying plainly. The verse forbids a conduct, breaking a word given in Allah's name, and names no people. It describes what the text describes and licenses nothing against any living person or community. It is no charge sheet against a state, party or group today, and the reports of old pledges and alliances are no measure of anyone's loyalty now.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াত নিষেধ করে একটা আচরণ: আল্লাহর নামে দেওয়া কথা ভাঙা। কোনো জাতির নাম সে নেয় না। আয়াত যা বর্ণনা করে, তা-ই বর্ণনা করে, জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছুরই অনুমতি দেয় না। আজকের কোনো রাষ্ট্র, দল বা গোষ্ঠীর বিরুদ্ধে এ কোনো অভিযোগপত্র নয়। পুরোনো বাই'আত আর মৈত্রীর বর্ণনাগুলোও আজ কারও আনুগত্য মাপার দাঁড়িপাল্লা নয়।"
+          },
+          {
+            "en": "So begin with yourself. Say \"by Allah\" less often, and mean it when you do. Before agreeing, ask whether the thing is right and whether you can carry it. If a promise has grown heavy, go to the person who trusted you and speak while there is time, instead of letting silence break it. And when the other side could never prove what was said, remember whom you named.",
+            "bn": "শুরুটা তাই নিজেকে দিয়ে। কথায় কথায় 'আল্লাহর কসম' বলা কমান, আর যখন বলবেন, মন থেকে বলুন। রাজি হওয়ার আগে ভাবুন, কাজটা ঠিক কি না, আর আপনি তা পারবেন কি না। কোনো ওয়াদা ভারী হয়ে উঠলে চুপ থেকে তা ভাঙতে দেবেন না। যিনি ভরসা করেছিলেন, সময় থাকতেই তাঁর কাছে গিয়ে কথা বলুন। আর কী কথা হয়েছিল, অন্য পক্ষ যখন কোনোভাবেই তা প্রমাণ করতে পারবে না, তখন মনে রাখুন কার নাম নিয়েছিলেন।"
+          }
+        ]
+      }
+    ]
+  },
   "16:92": {
     "sections": [
       {
