@@ -67187,6 +67187,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah's promise of the Garden is certain, and He lets you ask Him for it. Ask in words, and let the way you live ask for it too.",
     "lessonBn": "জান্নাতের ব্যাপারে আল্লাহর ওয়াদা নিশ্চিত, তবু তিনি আপনাকে তা চাইতে দেন। মুখে চান, আর আপনার চলাফেরাও যেন সেটাই চায়।"
+  },
+  "68:1": {
+    "reflectionEn": "The surah opens with a letter whose meaning Allah knows best, and then Allah swears by a pen. Not by a mountain or the sun this time, but by something small enough to lie in a hand, and by the lines it leaves. Some hear in it the pen that wrote the decree, some the pens of the angels, some every pen people have ever used. Whichever is meant, writing has been given weight. I write all day without noticing: a message sent in anger, a promise, a comment, a signature. Each goes on speaking for me after I have gone to sleep. What would I change if I remembered that another record is being written at the same time, and that my lines are in it?",
+    "reflectionBn": "সূরার শুরুতে একটি হরফ, যার অর্থ আল্লাহই ভালো জানেন। তারপর আল্লাহ শপথ করেন কলমের। পাহাড় নয়, সূর্য নয়, হাতের মুঠোয় ধরা যায় এমন ছোট্ট একটা জিনিস, আর তার রেখে যাওয়া লাইনগুলো। কেউ এতে শোনেন তাকদীর লেখা কলমের কথা, কেউ ফেরেশতাদের কলম, কেউ মানুষের হাতের সব কলম। যেটাই হোক, লেখা জিনিসটার ওজন এখানে বেড়ে গেল। আমি তো সারাদিন না ভেবেই লিখি: রাগের মাথায় পাঠানো মেসেজ, কাউকে দেওয়া কথা, একটা মন্তব্য, একটা সই। আমি ঘুমিয়ে পড়ার পরও সেগুলো আমার হয়ে কথা বলে। যদি মনে থাকত যে একই সময়ে আরেকটা খাতাও লেখা হচ্ছে, আর সেখানে আমার লাইনগুলোও উঠছে, তাহলে আমি কোনটা বদলাতাম?",
+    "pointsEn": [
+      "Which thing I wrote this week would I be glad to find in my record, and which would I want to take back?",
+      "Who taught me to read and write, and have I ever thanked them, or thanked Allah for them?",
+      "Before I send a hard message, do I ask whether it is true, whether it helps, and whether I would say it to the person's face?",
+      "What useful thing do I know that will be lost unless I write it down for someone?",
+      "If so much was written before I was born, which worry could I hold more loosely today while still doing my part?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে যা যা লিখেছি, তার কোনটা আমলের খাতায় দেখলে খুশি হব, আর কোনটা ফিরিয়ে নিতে চাইব?",
+      "আমাকে লিখতে-পড়তে কে শিখিয়েছিলেন? তাঁকে কি কখনো ধন্যবাদ দিয়েছি, তাঁর জন্য আল্লাহর শুকরিয়া আদায় করেছি?",
+      "কড়া কোনো মেসেজ পাঠানোর আগে কি ভেবে দেখি, কথাটা সত্য কি না, কারও উপকারে আসবে কি না, আর মানুষটার সামনে দাঁড়িয়ে বলতে পারতাম কি না?",
+      "কাজে লাগার মতো কোন জিনিসটা আমি জানি, যা কারও জন্য লিখে না রাখলে হারিয়ে যাবে?",
+      "আমার জন্মের আগেই যদি এত কিছু লেখা হয়ে থাকে, তাহলে নিজের কাজটুকু করে গিয়ে আজ কোন দুশ্চিন্তার মুঠি একটু আলগা করতে পারি?"
+    ],
+    "lessonEn": "Treat every line you write as something that will be read back to you, and use the gift of writing for what is true and useful.",
+    "lessonBn": "যা-ই লিখুন, মনে রাখুন একদিন তা আপনাকেই পড়ে শোনানো হতে পারে। লেখার নিয়ামত খরচ করুন সত্য আর উপকারী কথায়।"
   }
 };
 

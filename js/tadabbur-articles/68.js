@@ -11,6 +11,162 @@
 var TADABBUR_ARTICLES = window.TADABBUR_ARTICLES = (window.TADABBUR_ARTICLES || {});
 
 Object.assign(TADABBUR_ARTICLES, {
+  "68:1": {
+    "sections": [
+      {
+        "h": {
+          "en": "Four Words Before the Answer",
+          "bn": "জবাবের আগে চারটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Nun, wa-l-qalami wa ma yasturun: Nun, by the pen and what they inscribe. The verse is four words in Arabic, and it is not yet a statement. Ma'arif al-Qur'an notes that the waw before the pen is the particle of oath, so two things are sworn by here, an instrument and what comes out of it. What the oath is sworn for arrives only in 68:2, which has its own page. This page asks which pen it is, and who is writing.",
+            "bn": "নূন, ওয়াল কালামি ওয়া মা ইয়াসতুরূন: নূন, কলমের শপথ, আর তারা যা লেখে তার শপথ। আরবিতে শব্দ চারটি, কিন্তু কথা এখনো শেষ হয়নি। মাআরিফুল কুরআন মনে করিয়ে দেয়, কলমের আগের ওয়াও অক্ষরটি শপথের অব্যয়। অর্থাৎ এখানে শপথ হচ্ছে দুটি জিনিসের: একটা যন্ত্র, আর সেই যন্ত্র থেকে যা বেরোয়। কিসের জন্য এই শপথ, তা জানা যায় ৬৮:২ আয়াতে গিয়ে, আর তার আলাদা আলোচনা আছে। এখানে প্রশ্ন দুটি: কোন কলম, আর কারা লিখছে?"
+          },
+          {
+            "en": "The verse opens with a single letter, one of the separate letters that stand at the head of some surahs: Ibn Kathir sets it beside Sad and Qaf, and at-Tabari holds both ways of reciting it sound, its last n voiced clearly or merged into the next word. What Allah means by it He knows best, as Ma'arif says of all these letters, and the pages on 2:1 and 50:1 take the subject up. Al-Qurtubi cites some who call the whole surah Makkan and others who divide it; both groups place this opening in Makkah.",
+            "bn": "আয়াতের শুরু একটিমাত্র হরফ দিয়ে, কিছু সূরার মাথায় যেমন বিচ্ছিন্ন হরফ থাকে: ইবন কাসীর একে সোয়াদ ও কাফের পাশে রাখেন, আর তাবারীর মতে এর শেষ নূন স্পষ্ট করে পড়া বা পরের শব্দে মিলিয়ে পড়া, দুটোই সঠিক। এ হরফে আল্লাহ কী বুঝিয়েছেন তা তিনিই ভালো জানেন, এমন সব হরফ নিয়ে মাআরিফুল কুরআনের কথাও তা-ই, আর বিষয়টির আলোচনা আছে ২:১ ও ৫০:১ আয়াতে। নাযিলের জায়গা নিয়ে কুরতুবী কারও কারও মত আনেন যে পুরো সূরাই মক্কী, আবার কেউ কেউ সূরাটিকে ভাগ করেন। তবে এই শুরুটুকুকে দুই দলই মক্কায় রাখেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Pen That Ever Wrote",
+          "bn": "যত কলমে যত লেখা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir gives first what he calls the apparent sense: the pen as a kind, whatever is used for writing. He sets beside it 96:3 to 96:5, where the Lord who is Most Generous taught by the pen, taught man what he did not know. As-Sa'di reads it the same way in his single line on this verse. Pen, he says, is a generic noun that takes in all pens, those with which knowledge is written and by which prose and verse are set down in lines.",
+            "bn": "ইবন কাসীর আগে বলেন বাহ্যত যে অর্থ বোঝা যায়: কলম এখানে জাতিবাচক, যা দিয়েই লেখা হয় তা-ই। পাশে তিনি রাখেন ৯৬:৩ থেকে ৯৬:৫ আয়াত। সেখানে পরম দানশীল রব কলম দিয়ে শিখিয়েছেন, মানুষকে শিখিয়েছেন যা সে জানত না। এ আয়াতে সাদীর তাফসীর মাত্র এক লাইনের, আর তাতেও একই কথা। তিনি বলেন, কলম শব্দটি জাতিবাচক, সব কলমই এর ভেতরে পড়ে: যে কলমে জ্ঞানের কথা লেখা হয়, যে কলমে গদ্য আর পদ্য সাজানো হয় লাইনে লাইনে।"
+          },
+          {
+            "en": "Al-Qurtubi stretches the word further. The oath, he says, falls on every pen used for writing by those in heaven and those on earth. The Muyassar names the two groups: it is the pen with which the angels and people write. Read this way, the verse is not pointing at one exalted object beyond human reach. It takes in the recording angel's pen and the schoolchild's too. Al-Qurtubi's division of pens into three is set out at 96:4.",
+            "bn": "কুরতুবী শব্দটিকে আরও ছড়িয়ে দেন। তাঁর কথায়, আসমানে যারা আছে আর জমিনে যারা আছে, তারা যত কলমে লেখে, শপথ তার সবগুলোর উপর পড়ে। মুয়াসসার দুই দলের নাম ধরে বলে: যে কলমে ফেরেশতারা লেখেন আর মানুষ লেখে। এভাবে পড়লে আয়াতটি মানুষের নাগালের বাইরের কোনো একটি মহান বস্তুর কথা বলছে না। আমল লেখা ফেরেশতার কলম এর ভেতরে আছে, স্কুলের বাচ্চার কলমও আছে। কলমকে কুরতুবী যে তিনটি ভাগে সাজান, তা আছে ৯৬:৪ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Pen That Wrote First",
+          "bn": "সবার আগে লিখেছিল যে কলম"
+        },
+        "p": [
+          {
+            "en": "Others hold that one particular pen is sworn by. Al-Qurtubi relays it from Ibn 'Abbas (RA): this is an oath by the pen that Allah created and commanded, so that it ran, writing all that will be until the Day of Resurrection. At-Tabari takes this side. The pen, he says, is the familiar pen, except that the one our Lord swore by is the pen He created and ordered to write everything that is to be. Ibn Kathir reports the view from others, who give it a time: fifty thousand years before the heavens and the earth were created.",
+            "bn": "অন্যদের মতে শপথটা বিশেষ একটি কলমের। কুরতুবী ইবন আব্বাস (রাঃ) থেকে আনেন: এ শপথ সেই কলমের, যা আল্লাহ সৃষ্টি করে আদেশ দিলেন, আর তা চলতে শুরু করল, কিয়ামত পর্যন্ত যা কিছু হবে সব লিখে গেল। তাবারীও এ পক্ষে। তিনি বলেন, কলম বলতে চেনা কলমই বোঝায়। তবে আমাদের রব যে কলমের শপথ করেছেন তা সেই কলম, যাকে তিনি সৃষ্টি করে যা কিছু হবে সব লেখার আদেশ দিয়েছিলেন। ইবন কাসীর মতটি আনেন অন্যদের বরাতে। তাঁরা সময়টাও বলেন: আসমান ও জমিন সৃষ্টির পঞ্চাশ হাজার বছর আগে।"
+          },
+          {
+            "en": "Two narrations stand behind this view. One is in Sahih Muslim (2653), from 'Abdullah ibn 'Amr (RA): Allah wrote the measures of the creatures fifty thousand years before He created the heavens and the earth. It speaks of the writing without naming a pen, and its wording is quoted at 7:179. The other says that the pen was the first thing Allah created and that He told it to write. Abu Dawud records it (4700) from 'Ubada ibn as-Samit (RA) without a grading, and it is quoted at 96:4. At-Tirmidhi has a shorter wording from 'Ubada (3319), which he calls hasan sahih gharib.",
+            "bn": "এ মতের পেছনে দুটি বর্ণনা আছে। একটি সহীহ মুসলিমে (২৬৫৩), আবদুল্লাহ ইবন আমর (রাঃ) থেকে: আসমান ও জমিন সৃষ্টির পঞ্চাশ হাজার বছর আগে আল্লাহ সৃষ্টিকুলের তাকদীর লিখে রেখেছেন। সেখানে লেখার কথা আছে, কলমের নাম নেই। এর পুরো ভাষ্য আছে ৭:১৭৯ আয়াতের আলোচনায়। অন্যটি বলে, আল্লাহ সবার আগে কলম সৃষ্টি করে তাকে লিখতে বলেছিলেন। আবু দাউদ (৪৭০০) তা এনেছেন উবাদা ইবনুস সামিত (রাঃ) থেকে, কোনো মান উল্লেখ করেননি। এর ভাষ্য আছে ৯৬:৪ আয়াতের আলোচনায়। তিরমিযীর কাছে উবাদা (রাঃ) থেকেই আরেকটু ছোট একটি ভাষ্য আছে (৩৩১৯), তিনি একে বলেছেন হাসান সহীহ গরীব।"
+          },
+          {
+            "en": "The moment behind the second narration is worth keeping. At-Tabari and al-Qurtubi both tell that 'Ubada (RA) was dying, and that this was his counsel to his son al-Walid: fear Allah, and know that you will not truly fear Him, nor reach knowledge, until you believe in Allah alone and in the decree, its good and its ill. Then he told him about the pen. On this reading the oath is by a pen whose writing was finished long before any listener was born.",
+            "bn": "দ্বিতীয় বর্ণনাটি কোন মুহূর্তের, তা মনে রাখার মতো। তাবারী ও কুরতুবী দুজনেই জানান, উবাদা (রাঃ) তখন মৃত্যুশয্যায়, আর এ ছিল ছেলে ওয়ালীদের জন্য তাঁর অসিয়ত: আল্লাহকে ভয় করো, আর জেনে রেখো, এক আল্লাহর উপর আর তাকদীরের ভালো-মন্দের উপর ঈমান না আনা পর্যন্ত তুমি সত্যিকারের তাকওয়ায় পৌঁছাবে না, ইলমেও না। তারপরই তিনি কলমের কথা বললেন। এ মত অনুযায়ী শপথ হচ্ছে এমন এক কলমের, যার লেখা কোনো শ্রোতার জন্মের বহু আগেই শেষ হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mujahid and the Reminder's Pen",
+          "bn": "মুজাহিদের কথায় যিকিরের কলম"
+        },
+        "p": [
+          {
+            "en": "A third answer comes from Mujahid. At-Tabari records from him, by two chains, that this is the pen with which the Reminder, adh-dhikr, was written, and al-Qurtubi and Ibn Kathir carry the same words. Al-Baghawi gives it as his own explanation: it is the pen with which Allah wrote the Reminder. None of the four stops at this verse to say what the Reminder is, so this page leaves the word as Mujahid left it.",
+            "bn": "তৃতীয় উত্তরটি মুজাহিদের। তাবারী দুই সনদে তাঁর কথা আনেন: এ সেই কলম, যা দিয়ে যিকির লেখা হয়েছে। কুরতুবী আর ইবন কাসীরও একই কথা উদ্ধৃত করেন। বাগাভী একে নিজের ব্যাখ্যা হিসেবেই দেন: এ সেই কলম, যা দিয়ে আল্লাহ যিকির লিখেছেন। যিকির বলতে এখানে ঠিক কী বোঝানো হচ্ছে, এ আয়াতে এসে চারজনের কেউ তা খুলে বলেননি। তাই মুজাহিদ শব্দটি যেভাবে রেখে গেছেন, এ আলোচনাও সেভাবেই রাখে।"
+          },
+          {
+            "en": "Al-Qurtubi closes with a saying he leaves unnamed: Allah created the first pen and it wrote in the Reminder what would come to be, and He placed it with Him above His Throne; then He created a second pen, for writing on the earth. Ma'arif al-Qur'an relays a similar saying about two pens and leaves the question open: the pen of destinies, the angels', people's, any or all of them. A little further on it calls it immaterial whether the pen of destinies or pens in general are meant, and turns to the second thing sworn by, what they write.",
+            "bn": "কলমের আলোচনা কুরতুবী শেষ করেন কারও নাম না নিয়ে একটি কথা এনে: আল্লাহ প্রথম কলম সৃষ্টি করলেন, আর যা কিছু হবে তা সে যিকিরে লিখল। তা তিনি নিজের কাছে আরশের উপরে রাখলেন। তারপর সৃষ্টি করলেন দ্বিতীয় কলম, জমিনে লেখার জন্য। মাআরিফুল কুরআনও দুই কলমের কাছাকাছি একটি কথা আনে, তবে প্রশ্নটা খোলাই রাখে: তাকদীরের কলম, ফেরেশতাদের কলম, মানুষের কলম, এর যেকোনোটি বা সবগুলোই হতে পারে। একটু পরে সেখানে এও বলা হয়, তাকদীরের কলম বোঝানো হোক বা সাধারণভাবে সব কলম, তাতে কিছু যায় আসে না। এরপর আলোচনা যায় শপথের দ্বিতীয় জিনিসে: তারা যা লেখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What They Write, or Do",
+          "bn": "যা লেখে, নাকি যা করে"
+        },
+        "p": [
+          {
+            "en": "Then comes the second half of the oath, wa ma yasturun. Ibn 'Abbas (RA), Mujahid and Qatada all gloss it in the plainest way, what they write. At-Tabari records all three, and his text adds that satara is said of someone who writes a book out. Ibn Kathir also carries a second gloss from Ibn 'Abbas (RA), through Abu ad-Duha: what they do. He sets the two side by side and draws no conclusion.",
+            "bn": "এবার শপথের দ্বিতীয় অংশ: ওয়া মা ইয়াসতুরূন। ইবন আব্বাস (রাঃ), মুজাহিদ ও কাতাদা একেবারে সরল অর্থ দেন: তারা যা লেখে। তাবারী তিনজনের কথাই এনেছেন, আর তাঁর তাফসীরে এও আছে যে কেউ কিতাব লিখলে আরবিতে বলা হয় সাতারা। ইবন কাসীর ইবন আব্বাস (রাঃ) থেকে আরেকটি ব্যাখ্যাও আনেন, আবুদ দুহার সূত্রে: তারা যা করে। দুটি কথা তিনি পাশাপাশি রাখেন, কোনো সিদ্ধান্ত টানেন না।"
+          },
+          {
+            "en": "At-Tabari then turns to the small word ma. His first explanation takes it as that which: by the pen, and by that which they trace and write. On this, he says, the oath is by the creatures and their deeds. He allows a second sense, in which ma turns the verb into their writing, and then the oath is by the written word, as though it said: Nun, by the pen and the book. His first reading keeps the eye on those who write, his second on the page. Al-Qurtubi notes the same two constructions and glosses them as their written lines, or their act of writing.",
+            "bn": "তাবারী এরপর ছোট্ট মা শব্দটির দিকে ফেরেন। তাঁর প্রথম ব্যাখ্যায় এর মানে যা: কলমের শপথ, আর তারা যা আঁকে ও লেখে তার শপথ। তখন শপথটা দাঁড়ায় সৃষ্টিকুল আর তাদের কাজের নামে। তিনি বলেন, দ্বিতীয় একটি অর্থও হতে পারে: তাদের লেখা, অর্থাৎ লেখার কাজটাই। তখন শপথ হয় লিখিত কথার নামে, যেন বলা হলো: নূন, কলম ও কিতাবের শপথ। তাঁর প্রথম অর্থে চোখ থাকে যারা লিখছে তাদের দিকে, দ্বিতীয়টিতে পাতার দিকে। কুরতুবীও একই দুই গঠনের কথা বলেন, আর অর্থ করেন: তাদের লেখা লাইনগুলো, অথবা তাদের লেখার কাজ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Is Holding It",
+          "bn": "কলমটা কার হাতে"
+        },
+        "p": [
+          {
+            "en": "The verb is plural, they inscribe, and the verse names no writers. As-Suddi answers that it means the angels and what they record of the servants' deeds. Al-Qurtubi gives this as the answer of Ibn 'Abbas (RA) too, and al-Baghawi offers no other: what the recording angels write of the deeds of the children of Adam. On this reading, lines are being added to the thing sworn by even while the verse is recited. The scribes themselves are described in 82:11, and 45:29 tells of a record that speaks.",
+            "bn": "ক্রিয়াটি বহুবচনে: তারা লেখে। কারা, আয়াত তা বলে না। সুদ্দীর উত্তর: ফেরেশতারা, আর বান্দাদের যে আমল তাঁরা লিখে রাখেন। কুরতুবী এ উত্তর ইবন আব্বাস (রাঃ)-এর নামেও আনেন। বাগাভী শুধু এটাই বলেন: আমল লেখার দায়িত্বে থাকা ফেরেশতারা আদম সন্তানের যেসব কাজ লিখে রাখেন। এভাবে পড়লে, আয়াতটি তিলাওয়াত করার মুহূর্তেও সেই লেখায় নতুন লাইন যোগ হচ্ছে, যার শপথ করা হয়েছে। এই লেখক ফেরেশতাদের পরিচয় আছে ৮২:১১ আয়াতে, আর ৪৫:২৯ আয়াত এমন এক কিতাবের কথা বলে, যা নিজেই কথা বলে।"
+          },
+          {
+            "en": "The second answer al-Qurtubi gives under the words it is said: they are people, who write and by writing understand each other. That small addition says what writing is for: a mind reaching another that is not in the room. At the end of his note al-Qurtubi leaves space for both views. The word may cover everyone who writes, or the recording angels, according to the disagreement. The Muyassar joins the two, angels and people, and describes what they write in three words: good, benefit and knowledge.",
+            "bn": "দ্বিতীয় উত্তরটি কুরতুবী আনেন 'বলা হয়' বলে: তারা মানুষ, যারা লেখে আর লেখা দিয়ে একে অন্যকে বোঝে। লেখা কেন দরকার, এই ছোট্ট কথাটুকুতে তা ধরা পড়ে। সামনে নেই এমন মানুষের কাছেও মনের কথা পৌঁছে যায়। শেষে কুরতুবী দুই মতের জন্যই জায়গা রাখেন: শব্দটি যারা লেখে তাদের সবাইকে বোঝাতে পারে, অথবা আমল লেখা ফেরেশতাদের, মতভেদ যেমন আছে তেমন। মুয়াসসার দুই দলকে এক করে, ফেরেশতা ও মানুষ, আর তারা যা লেখে তার পরিচয় দেয় তিনটি শব্দে: কল্যাণ, উপকার আর জ্ঞান।"
+          },
+          {
+            "en": "Those three words deserve a second look. Not everything written is good, beneficial or learned, and the Muyassar does not claim that it is; it describes the writing that is sworn by. The angels' record, in al-Baghawi's words, has no such limit: it holds the deeds of the children of Adam. Set side by side, the two let a reader hear the oath in two ways, as an honour paid to writing that does people some good, and as a reminder that an account is being kept.",
+            "bn": "এই তিনটি শব্দে একটু থামা যায়। যা কিছু লেখা হয় তার সবই কল্যাণ, উপকার বা জ্ঞান নয়, আর মুয়াসসার সে দাবিও করে না। যে লেখার শপথ হচ্ছে, সে শুধু তার পরিচয় দিচ্ছে। বাগাভীর কথায় ফেরেশতাদের খাতায় এমন কোনো সীমা নেই, সেখানে আছে আদম সন্তানের আমল। দুটো পাশাপাশি রাখলে শপথটি দুটি অর্থে শোনা যায়। যে লেখা মানুষের কাজে আসে, এ তার সম্মান। আবার এ মনে করিয়ে দেয়, একটা হিসাব লেখা চলছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Swords, Tongues and Pens",
+          "bn": "তলোয়ার, জিহ্বা আর কলম"
+        },
+        "p": [
+          {
+            "en": "Why swear by a pen at all? Ibn Kathir answers from the side of the gift: with this oath Allah draws His creatures' attention to His favour in teaching them to write, by which the sciences are reached. Al-Qurtubi answers from the pen itself. Allah swore by it, he says, because of the bayan in it, the power to make things clear, like the tongue. Carry his comparison a step further and the pen becomes a second tongue, which goes on speaking when its owner has left the room. Qatada's saying that the pen is a favour is told at 96:4.",
+            "bn": "কলমের শপথ কেন? ইবন কাসীর উত্তর দেন নিয়ামতের দিক থেকে। এ শপথে আল্লাহ সৃষ্টিকে মনে করিয়ে দেন তাঁর এক অনুগ্রহের কথা: তিনি তাদের লিখতে শিখিয়েছেন, আর লেখা দিয়েই নানা জ্ঞান অর্জন হয়। কুরতুবী উত্তর খোঁজেন কলমের ভেতরেই। তিনি বলেন, আল্লাহ কলমের শপথ করেছেন তার বায়ানের কারণে, কথা স্পষ্ট করে বলার যে ক্ষমতা জিহ্বারও আছে। তুলনাটা একটু টেনে নিলে বলা যায়, কলম মানুষের দ্বিতীয় জিহ্বা, মালিক ঘর ছেড়ে গেলেও যে কথা বলে যায়। কলম যে নিয়ামত, কাতাদার সে কথা আছে ৯৬:৪ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Al-Qurtubi then quotes two lines by al-Busti, whom he calls Abu al-Fath and Ma'arif calls Abu Hatim. Heroes, the poet says, may some day swear by their sword and count it among the things that win glory; for the writers' pen it is honour enough, for all time, that Allah swore by the pen. Poets have many verses ranking the pen above the sword, al-Qurtubi remarks, and these are the highest of them. Ma'arif adds that great tasks are accomplished by the pen, which plays a mighty role even in conquests.",
+            "bn": "এরপর কুরতুবী বুস্তীর দুটি পঙক্তি আনেন। কবির নাম তিনি লেখেন আবুল ফাতহ, মাআরিফুল কুরআন লেখে আবূ হাতিম। কবি বলেন, বীরেরা একদিন তলোয়ারের কসম করুক, তাকে গৌরবের জিনিস বলে গুনুক। লেখকদের কলমের জন্য চিরকাল এ সম্মানই যথেষ্ট যে আল্লাহ কলমের শপথ করেছেন। কুরতুবীর মন্তব্য, তলোয়ারের উপরে কলমকে স্থান দিয়ে কবিদের অনেক পঙক্তি আছে, তার মধ্যে এগুলোই সবার উপরে। মাআরিফুল কুরআন যোগ করে, বড় বড় কাজ কলমেই হয়, দেশ জয়েও তার বিরাট ভূমিকা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fixed Writing, Loose Talk",
+          "bn": "লেখা থাকে, মুখের কথা ওড়ে"
+        },
+        "p": [
+          {
+            "en": "An oath looks ahead to what it supports, and this one looks ahead to 68:2, the reply to those who called the Messenger ﷺ a madman. How the commentators join the two verses is told there. One contrast can be seen from this verse alone; it is a reader's observation, not anyone's tafsir. The accusation was something said, and talk of that kind shifts with the speaker. What the oath calls on is something written. Against a word thrown in scorn, the surah sets the pen and its lines.",
+            "bn": "শপথ তাকিয়ে থাকে তার পরের কথার দিকে। এখানে পরের কথা ৬৮:২, রাসূল ﷺ-কে যারা পাগল বলেছিল তাদের জবাব। তাফসীরকারেরা দুই আয়াতকে কীভাবে মেলান, তা ওই আয়াতের আলোচনাতেই আছে। তবে একটা বৈপরীত্য শুধু এ আয়াত থেকেই চোখে পড়ে। এটি পাঠকের পর্যবেক্ষণ, কারও তাফসীর নয়। অপবাদটা ছিল মুখের কথা, আর তেমন কথা বক্তা বদলালে বদলে যায়। শপথে ডাকা হলো লেখা জিনিসকে। তাচ্ছিল্য করে ছুঁড়ে দেওয়া একটা শব্দের সামনে সূরাটি রাখল কলম আর তার লাইনগুলো।"
+          },
+          {
+            "en": "One limit has to be stated plainly. The charge this oath answers was made by the idolaters of Makkah against the Prophet ﷺ, and the verse describes what Allah swore by in answering it. It licenses nothing against any living person or community, and it gives nobody a label to use today. Nor does the honour given to the pen lower those who cannot write. The one this oath defends did not himself write, a point the page on 96:4 takes up.",
+            "bn": "একটা সীমা স্পষ্ট করে বলা দরকার। যে অপবাদের জবাবে এ শপথ, তা মক্কার মুশরিকরা দিয়েছিল নবী ﷺ-কে। জবাবে আল্লাহ কিসের শপথ করেছেন, আয়াতটি সে কথাই বলে। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না, কারও গায়ে সাঁটার মতো কোনো তকমাও হাতে তুলে দেয় না। কলমের এ সম্মান লিখতে না জানা মানুষকে ছোটও করে না। এ শপথ যাঁর পক্ষে, তিনি নিজে লিখতেন না, সে কথা আছে ৯৬:৪ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "My Line on the Page",
+          "bn": "পাতায় আমার লাইনটি"
+        },
+        "p": [
+          {
+            "en": "Between these readings a reader stands among three kinds of writing. One was finished before the heavens and the earth, and it is not mine to read. One is being written now, about me. The third I write myself: messages, notes, signatures, a comment under a stranger's post. If the Muyassar's description is taken as a measure, the question for that third kind is simple. Is there any good, benefit or knowledge in it? If there is none, it may still find its place among my recorded deeds.",
+            "bn": "এই মতগুলোর মাঝখানে দাঁড়িয়ে পাঠক নিজের চারপাশে তিনটি লেখা দেখতে পান। একটি শেষ হয়েছে আসমান ও জমিনেরও আগে, তা পড়া আমার কাজ নয়। একটি এখন লেখা হচ্ছে, আমাকে নিয়ে। আর তৃতীয়টি আমি নিজে লিখি: মেসেজ, নোট, সই, অচেনা কারও পোস্টের নিচে মন্তব্য। মুয়াসসারের দেওয়া পরিচয়কে মাপকাঠি ধরলে এই তৃতীয় লেখার জন্য প্রশ্নটা সহজ। এতে কি কল্যাণ, উপকার বা জ্ঞানের কিছু আছে? যদি কিছুই না থাকে, তবু আমার আমলের খাতায় সেটা উঠতে পারে।"
+          },
+          {
+            "en": "The verse also changes how learning to write looks. Ibn Kathir counts writing as a favour through which knowledge is reached, so a child's first crooked letters, a teacher's corrections in the margin and a grandmother learning to sign her name all belong to the gift this oath points at. Anyone who can read this sentence has received it. Thanks for it can be small: one true thing written today, a debt recorded fairly, a verse copied out slowly enough to be understood.",
+            "bn": "লিখতে শেখাকেও আয়াতটি অন্য চোখে দেখতে শেখায়। ইবন কাসীরের কথায় লেখা এমন এক নিয়ামত, যা দিয়ে জ্ঞানের নাগাল মেলে। তাহলে বাচ্চার প্রথম আঁকাবাঁকা অক্ষর, খাতার পাশে শিক্ষকের শুধরে দেওয়া দাগ, নাম সই করতে শেখা কোনো দাদি, সবই সেই নিয়ামতের অংশ, যার দিকে এ শপথ চোখ ফেরায়। এই বাক্যটি যিনি পড়তে পারছেন, তিনিও তা পেয়েছেন। এর শুকরিয়া খুব ছোট কিছু দিয়েও হতে পারে: আজ লেখা একটা সত্য কথা, ঠিকঠাক লিখে রাখা একটা দেনা, বুঝে বুঝে ধীরে নকল করা একটা আয়াত।"
+          }
+        ]
+      }
+    ]
+  },
   "68:2": {
     "sections": [
       {
