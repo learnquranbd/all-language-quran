@@ -63393,6 +63393,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Help those around you who wish to marry, and never look down on anyone for having little; Allah's bounty is vast, and He knows their state.",
     "lessonBn": "আশপাশে যারা বিয়ে করতে চায়, তাদের পাশে দাঁড়ান। হাতে কম আছে বলে কাউকে ছোট করে দেখবেন না। আল্লাহর অনুগ্রহ প্রশস্ত, আর তিনি সবার অবস্থা জানেন।"
+  },
+  "22:39": {
+    "reflectionEn": "They had been hurt for their faith and told to be patient. For years no leave came, and they did not write one for themselves. Then came ten words. Leave was given to people who were already being fought, and the verse says why: they were wronged. It does not close on their strength. It closes on His: Allah is able to help them. That leave was theirs, in their own hour; it gives no one today leave against anyone. What stays with me is the waiting. When I am hurt, do I trust that Allah has seen it? Can I keep within His limits while no answer has come? And whom do I ask for help first, Him, or everyone else?",
+    "reflectionBn": "ঈমানের কারণে তারা কষ্ট পেয়েছেন, আর তাদের বলা হয়েছে সবর করতে। বছরের পর বছর কোনো অনুমতি আসেনি, তবু নিজেরা নিজেদের অনুমতি লিখে নেননি। তারপর এল দশটি শব্দ। যাদের বিরুদ্ধে আগে থেকেই যুদ্ধ চলছে, তাদের অনুমতি দেওয়া হলো। কারণটাও আয়াত বলে দেয়: তাদের উপর জুলুম হয়েছে। আয়াতের শেষ কথা তাদের শক্তি নিয়ে নয়, আল্লাহর ক্ষমতা নিয়ে: তিনি তাদের সাহায্য করতে সক্ষম। সেই অনুমতি ছিল তাদের, তাদেরই সময়ে। আজ কারও বিরুদ্ধে কাউকে তা কোনো অনুমতি দেয় না। আমার জন্য থাকে তাদের অপেক্ষাটা। আঘাত পেলে আমি কি বিশ্বাস করি, আল্লাহ তা দেখেছেন? জবাব না আসা পর্যন্ত আমি কি তাঁর সীমার ভেতরে থাকতে পারি? আর সাহায্যের জন্য আমি সবার আগে কার কাছে যাই, তাঁর কাছে, নাকি অন্য সবার কাছে?",
+    "pointsEn": [
+      "What hurt am I carrying that I have told many people about, but have not yet brought to Allah?",
+      "When an answer is slow, do I stay within what Allah allows, or do I begin to write my own permissions?",
+      "Have I ever called myself wronged to excuse something I should not have done?",
+      "Do I really believe that Allah is able to help me when I can see no way for it to happen?",
+      "Who near me is being hurt for doing right, and have I asked Allah to help them?"
+    ],
+    "pointsBn": [
+      "কোন কষ্টের কথা আমি অনেককে বলেছি, অথচ আল্লাহর কাছে এখনো তুলে ধরিনি?",
+      "জবাব আসতে দেরি হলে আমি কি আল্লাহর দেওয়া সীমার ভেতরে থাকি, নাকি নিজের জন্য নিজেই অনুমতি বানাতে শুরু করি?",
+      "যা করা উচিত হয়নি, তার অজুহাত দিতে গিয়ে আমি কি কখনো নিজেকে মজলুম বলেছি?",
+      "কোনো পথ যখন চোখে পড়ে না, তখনও কি আমি সত্যিই বিশ্বাস করি যে আল্লাহ আমাকে সাহায্য করতে সক্ষম?",
+      "ভালো কাজ করতে গিয়ে আমার আশপাশে কে কষ্ট পাচ্ছে? আমি কি তার জন্য আল্লাহর কাছে সাহায্য চেয়েছি?"
+    ],
+    "lessonEn": "Allah sees every wrong and is able to help. Stay within His limits while you wait, ask Him first, and never write yourself a permission He has not given.",
+    "lessonBn": "আল্লাহ প্রতিটি জুলুম দেখেন, আর তিনি সাহায্য করতে সক্ষম। অপেক্ষার সময় তাঁর সীমার ভেতরে থাকুন, সবার আগে তাঁর কাছেই চান, আর যে অনুমতি তিনি দেননি তা নিজেকে নিজে দেবেন না।"
   }
 };
 

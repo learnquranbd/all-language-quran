@@ -3459,6 +3459,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "22:39": {
+    "sections": [
+      {
+        "h": {
+          "en": "Leave Given, Its Object Unsaid",
+          "bn": "অনুমতি এল, কীসের তা উহ্য"
+        },
+        "p": [
+          {
+            "en": "Udhina lilladhina yuqataluna bi-annahum zulimu, wa-inna Allaha 'ala nasrihim la-qadir: permission is given to those who are being fought, because they were wronged, and indeed Allah is able to help them. In Arabic the verse is ten words. The verse before it has just said that Allah defends those who believe (22:38), and al-Qurtubi reports a view that joins the two: this verse explains that defence. Allah turned the harm of the disbelievers away from those believers by allowing them to fight and by helping them.",
+            "bn": "উযিনা লিল্লাযীনা ইউকাতালূনা বিআন্নাহুম যুলিমূ, ওয়া ইন্নাল্লাহা আলা নাসরিহিম লাকাদীর: যাদের বিরুদ্ধে যুদ্ধ করা হচ্ছে তাদের অনুমতি দেওয়া হলো, কারণ তাদের উপর জুলুম হয়েছে; আর আল্লাহ তাদের সাহায্য করতে অবশ্যই সক্ষম। আরবিতে আয়াতটি মাত্র দশটি শব্দের। ঠিক আগের আয়াত বলেছে, আল্লাহ মুমিনদের রক্ষা করেন (২২:৩৮)। কুরতুবী একটি মত এনেছেন, যা দুই আয়াতকে জুড়ে দেয়: সেই রক্ষা কেমন, এ আয়াত তারই ব্যাখ্যা। আল্লাহ সেই মুমিনদের লড়াইয়ের অনুমতি দিয়েছিলেন, তাদের সাহায্য করেছিলেন, আর এভাবেই কাফিরদের অনিষ্ট তাদের থেকে সরিয়ে দিয়েছিলেন।"
+          },
+          {
+            "en": "The verse does not say what the permission is for. Al-Qurtubi notices the gap and fills it: leave was given to those fit for fighting, to fight, and the words were dropped because the rest of the sentence points to them. He then explains the verb. Udhina means that a thing has been made allowable, and in the language the word is used for allowing whatever had been barred. As-Sa'di hears the same thing in it: we understand from this verse that until then they had been forbidden.",
+            "bn": "কীসের অনুমতি, আয়াত তা মুখে বলে না। কুরতুবীর চোখে এই ফাঁকটা পড়ে, আর তিনি তা পূরণ করে দেন: যারা যুদ্ধের উপযুক্ত, তাদের যুদ্ধের অনুমতি দেওয়া হলো। বাকি বাক্য থেকেই কথাটা বোঝা যায়, তাই শব্দগুলো উহ্য রয়ে গেছে। এরপর তিনি ক্রিয়াটির অর্থ খোলেন। উযিনা মানে বৈধ করা হলো। যা কিছু আগে নিষিদ্ধ ছিল, তা বৈধ করার জন্যই ভাষায় এ শব্দের ব্যবহার। সা'দীও এখানে একই কথা শোনেন: আয়াতটি থেকে বোঝা যায়, এর আগে তাদের জন্য লড়াই নিষেধ ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Same Letters, Different Vowels",
+          "bn": "একই হরফ, আলাদা হরকত"
+        },
+        "p": [
+          {
+            "en": "Both verbs of the opening are recited in two ways, and al-Baghawi lists who reads what. The people of Madinah, the people of Basra and 'Asim read udhina, permission is given; the rest read adhina, He has permitted, meaning Allah. The people of Madinah, Ibn 'Amir and Hafs read yuqataluna, those who are being fought, meaning the believers whom the idolaters were fighting. The others read yuqatiluna, those who fight, meaning the ones who were given leave and who were fighting the idolaters.",
+            "bn": "শুরুর দুটি ক্রিয়াই দুভাবে পড়া হয়, আর কে কীভাবে পড়েন বাগাভী তার তালিকা দিয়েছেন। মদীনাবাসী, বসরাবাসী ও আসিম পড়েন উযিনা, অনুমতি দেওয়া হলো। বাকিরা পড়েন আযিনা, তিনি অনুমতি দিলেন, অর্থাৎ আল্লাহ। মদীনাবাসী, ইবন আমির ও হাফস পড়েন ইউকাতালূনা, যাদের বিরুদ্ধে যুদ্ধ করা হচ্ছে, মানে সেই মুমিনরা যাদের সঙ্গে মুশরিকরা লড়ছিল। অন্যরা পড়েন ইউকাতিলূনা, যারা যুদ্ধ করে, মানে যারা অনুমতি পেয়েছিলেন এবং মুশরিকদের সঙ্গে লড়ছিলেন।"
+          },
+          {
+            "en": "At-Tabari finds three combinations of these in use, and says their meanings lie close together. Where the one who gives permission is left unnamed, the sense still comes back to the reading that names Him. And when one person fights another, the other is fighting him as well, so each of them is a fighter. Whichever of these a reciter reads, he concludes, he has met what is right.",
+            "bn": "তাবারী এগুলোর তিনটি বিন্যাস চালু দেখতে পান, আর বলেন যে অর্থে তারা কাছাকাছি। অনুমতিদাতার নাম যেখানে বলা হয়নি, সেখানেও অর্থ ফিরে যায় সেই পাঠের দিকে যেখানে তাঁর নাম আছে। আবার একজন যখন আরেকজনের সঙ্গে লড়ে, তখন অন্যজনও তার সঙ্গে লড়ছে, তাই দুজনেই যোদ্ধা। তাঁর সিদ্ধান্ত, এর যেটিই কেউ পড়ুক, সে ঠিক পড়েছে।"
+          },
+          {
+            "en": "He still has a favourite, adhina with yuqatiluna, and his reason is the verse before. 22:38 ends by saying that Allah does not love anyone treacherous and ungrateful. On this reading the next words carry straight on: Allah does not love them, and He gave leave to those who were fighting them. Who the two sides were he has said at the start: the believers, and the idolaters who had wronged them by fighting them. The words as written above, udhina and yuqataluna, leave the doer of both verbs unnamed.",
+            "bn": "তবু তাঁর একটা পছন্দ আছে: আযিনা, সঙ্গে ইউকাতিলূনা। কারণ আগের আয়াতটি। ২২:৩৮ শেষ হয় এ কথা বলে যে কোনো বিশ্বাসঘাতক অকৃতজ্ঞকে আল্লাহ ভালোবাসেন না। এভাবে পড়লে পরের কথাটা সেখান থেকেই এগোয়: আল্লাহ তাদের ভালোবাসেন না, আর তাদের সঙ্গে যারা লড়ছিলেন তাদের তিনি অনুমতি দিলেন। দুই পক্ষ কারা, তাবারী তা শুরুতেই বলে রেখেছেন: এক দিকে মুমিনরা, অন্য দিকে সেই মুশরিকরা, যারা যুদ্ধ করে তাদের উপর জুলুম করেছিল। উপরে যে উযিনা আর ইউকাতালূনা লেখা আছে, তাতে দুটি কাজের কোনোটিরই কর্তার নাম বলা নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "All the Emigrants, or Some",
+          "bn": "সব মুহাজির, নাকি কয়েকজন"
+        },
+        "p": [
+          {
+            "en": "Who were they? At-Tabari records two answers. The first is the Prophet ﷺ and his Companions. Al-'Awfi relays it from Ibn 'Abbas: Muhammad ﷺ and his Companions, when they were driven out of Makkah to Madinah. A report that stops at Sa'id ibn Jubayr says the same, running this verse into the opening of the next one, about those driven from their homes. Ibn Zayd also read that next opening here, and said of the people in it: these are the believers.",
+            "bn": "তারা কারা ছিলেন? তাবারী দুটি উত্তর এনেছেন। প্রথমটি হলো নবী ﷺ ও তাঁর সাহাবীরা। আওফী ইবন আব্বাস থেকে কথাটি বর্ণনা করেন: মুহাম্মাদ ﷺ ও তাঁর সাহাবীরা, যখন মক্কা থেকে তাঁদের মদীনার দিকে বের করে দেওয়া হলো। সাঈদ ইবন জুবাইর পর্যন্ত পৌঁছানো এক বর্ণনাও একই কথা বলে। সেখানে এ আয়াতের সঙ্গে জুড়ে দেওয়া হয়েছে পরের আয়াতের শুরুটা, যেখানে ঘর থেকে বের করে দেওয়া মানুষদের কথা আছে। ইবন যায়দও এখানে সেই শুরুটা পড়েছেন, আর তাদের সম্পর্কে বলেছেন: এরা মুমিনরা।"
+          },
+          {
+            "en": "The second answer is narrower. Mujahid says they were believing people who set out from Makkah as emigrants to Madinah and were being held back, so Allah gave the believers leave to fight the disbelievers, in al-Baghawi's wording those who were keeping them from emigrating. Another chain from Mujahid adds that the disbelievers had caught up with them. At-Tabari introduces this as the view that particular people were meant, and al-Baghawi keeps it as well, after the wider account. In the text read here, neither author states a choice between the two.",
+            "bn": "দ্বিতীয় উত্তরের পরিধি ছোট। মুজাহিদ বলেন, তারা ছিলেন কিছু মুমিন, যারা মক্কা থেকে মদীনার পথে হিজরতে বেরিয়েছিলেন, আর তাদের বাধা দেওয়া হচ্ছিল। তাই আল্লাহ মুমিনদের কাফিরদের সঙ্গে লড়ার অনুমতি দেন। বাগাভীর ভাষায়, তারা সেই কাফির, যারা তাদের হিজরতে বাধা দিচ্ছিল। মুজাহিদ থেকে আসা আরেক সনদে বাড়তি আছে, কাফিররা তাদের ধরে ফেলেছিল। তাবারী মতটি আনেন এভাবে যে এখানে নির্দিষ্ট কিছু মানুষ উদ্দেশ্য। বাগাভীও ব্যাপক বর্ণনাটির পরে এটি রেখেছেন। এখানে পড়া পাঠে দুজনের কেউই দুই মতের মধ্যে কোনোটি বেছে নেওয়ার কথা বলেননি।"
+          },
+          {
+            "en": "Set side by side, and the comparison is ours, the two answers describe two shapes of one wrong. In the first, people are forced to leave the city that was their home. In the second, people who have decided to leave are not allowed to go. Either way the road between Makkah and Madinah is the scene, and either way the people on it are believers who suffered for their faith.",
+            "bn": "পাশাপাশি রাখলে দুই উত্তরে একই জুলুমের দুই চেহারা দেখা যায়; তুলনাটা আমাদের নিজেদের। প্রথমটিতে মানুষকে নিজের শহর ছাড়তে বাধ্য করা হচ্ছে। দ্বিতীয়টিতে যারা চলে যাবেন বলে ঠিক করেছেন, তাদের যেতেই দেওয়া হচ্ছে না। দুই বেলাতেই দৃশ্যপট মক্কা আর মদীনার মাঝের পথ। দুই বেলাতেই সে পথের মানুষেরা মুমিন, আর ঈমানের কারণেই তারা কষ্ট সয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Wrong Consisted Of",
+          "bn": "জুলুমটা আসলে কী ছিল"
+        },
+        "p": [
+          {
+            "en": "Bi-annahum zulimu: because they were wronged. Al-Baghawi spells out the link as a cause: by reason of the wrong done to them, and the hurt by which others had transgressed against them. When the commentators say what the wrong was, they do not all name the same thing. For at-Tabari the idolaters wronged them by fighting them. For al-Qurtubi it means that they were driven out of their homes.",
+            "bn": "বিআন্নাহুম যুলিমূ: কারণ তাদের উপর জুলুম হয়েছে। সম্পর্কটা যে কারণের, বাগাভী তা খুলে বলেন: তাদের উপর জুলুম হয়েছে বলে, কষ্ট দিয়ে তাদের উপর সীমালঙ্ঘন করা হয়েছে বলে। জুলুমটা কী ছিল, তা বলতে গিয়ে তাফসীরকারেরা সবাই এক জিনিসের নাম নেন না। তাবারীর কাছে মুশরিকদের জুলুম হলো তাদের সঙ্গে যুদ্ধ করা। কুরতুবীর কাছে এর মানে, তাদের ঘরবাড়ি থেকে বের করে দেওয়া হয়েছিল।"
+          },
+          {
+            "en": "As-Sa'di counts three things: they were kept from their religion, hurt because of it, and driven from their homes. Al-Baghawi passes on the commentators' picture of Makkah, where the Companions kept coming to the Prophet ﷺ in grief, some beaten, some with wounds to the head, and complained to him of it. Ma'arif al-Qur'an says that day after day people arrived with the marks of ill-treatment on them. The eviction itself is told in the reflection on 22:40.",
+            "bn": "সা'দী তিনটি জিনিস গোনেন: তাদের দীন পালনে বাধা দেওয়া হয়েছে, দীনের কারণে কষ্ট দেওয়া হয়েছে, আর ঘর থেকে বের করে দেওয়া হয়েছে। বাগাভী তাফসীরকারদের বর্ণনায় মক্কার ছবিটা তুলে ধরেন। সাহাবীরা ভারাক্রান্ত মনে নবী ﷺ-এর কাছে আসতেন, কেউ মার খেয়ে, কেউ মাথায় জখম নিয়ে, আর তাঁর কাছে সে কষ্টের কথা বলতেন। মাআরিফুল কুরআন বলে, দিনের পর দিন মানুষ নির্যাতনের দাগ গায়ে নিয়ে এসে পৌঁছাত। ঘর থেকে উচ্ছেদের কথাটা বলা হয়েছে ২২:৪০ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why It Came When It Did",
+          "bn": "অনুমতি তখনই কেন এল"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di sets the verse in time. At the start of Islam the Muslims were barred from fighting the disbelievers and commanded to be patient with them, for a wisdom that was Allah's. Then they emigrated to Madinah, they were hurt, and they came to have protection and strength; and leave was given to them. Al-Muyassar tells it in nearly the same order, with the harm reaching its limit before the Prophet ﷺ left Makkah for Madinah.",
+            "bn": "সা'দী আয়াতটিকে তার সময়ে বসান। ইসলামের শুরুর দিকে কাফিরদের সঙ্গে লড়াই মুসলিমদের জন্য নিষেধ ছিল, হুকুম ছিল সবর করার। এর পেছনে ছিল আল্লাহর হিকমত। তারপর তারা মদীনায় হিজরত করলেন, কষ্ট পেলেন, নিরাপত্তা ও শক্তিও পেলেন। তখন তাদের অনুমতি দেওয়া হলো। মুয়াসসারের বর্ণনাও প্রায় এই ক্রমেই চলে। সেখানে কষ্ট চূড়ান্ত সীমায় পৌঁছানোর পর নবী ﷺ মক্কা ছেড়ে মদীনায় যান।"
+          },
+          {
+            "en": "Ibn Kathir says Allah laid this down at the time that suited it best. In Makkah the idolaters were more in number and the Muslims fewer than a tenth; a command to fight the rest would have been hard on them. Then the idolaters overstepped, drove the Prophet ﷺ out from among them and meant to kill him, and scattered his Companions, some to Abyssinia and others to Madinah. Once they had settled in Madinah, and he had joined them and they stood by him, they had a home and a stronghold to turn to.",
+            "bn": "ইবন কাসীর বলেন, আল্লাহ এ বিধান দিয়েছেন সবচেয়ে উপযুক্ত সময়ে। মক্কায় মুশরিকরা ছিল সংখ্যায় বেশি, মুসলিমরা দশ ভাগের এক ভাগেরও কম। তখন বাকি সবার সঙ্গে লড়ার হুকুম এলে তা তাদের জন্য কঠিন হতো। এরপর মুশরিকরা সীমা ছাড়াল। নবী ﷺ-কে নিজেদের মাঝ থেকে বের করে দিল, তাঁকে হত্যা করতে চাইল, সাহাবীদের ছত্রভঙ্গ করল। কেউ গেলেন হাবশায়, কেউ মদীনায়। শেষে তারা মদীনায় থিতু হলেন, নবী ﷺ তাদের সঙ্গে মিলিত হলেন, তারা তাঁর পাশে দাঁড়ালেন। তখন তাদের একটা ঘর হলো, আশ্রয় নেওয়ার মতো একটা দুর্গ হলো।"
+          },
+          {
+            "en": "How long was the wait? Ibn Zayd, in at-Tabari, says leave to fight them came after ten years of pardoning them. Ma'arif al-Qur'an also gives about ten years, and says that more than seventy earlier verses had forbidden armed resistance. One caution, and it is our own: the commentators are telling why leave came to those people at that hour, not giving a measure of years, numbers or strength by which anyone later could decide that an hour of his own has come.",
+            "bn": "অপেক্ষাটা কত দিনের ছিল? তাবারীর কিতাবে ইবন যায়দ বলেন, তাদের দশটি বছর ক্ষমা করে যাওয়ার পর লড়াইয়ের অনুমতি এসেছে। মাআরিফুল কুরআনও প্রায় দশ বছরের কথা বলে, আর জানায় যে এর আগের সত্তরটিরও বেশি আয়াতে সশস্ত্র প্রতিরোধ নিষেধ ছিল। একটা সতর্কতা, আর তা আমাদের নিজেদের: ওই মানুষগুলোর কাছে ওই সময়ে অনুমতি কেন এল, তাফসীরকারেরা এখানে সেটাই বলছেন। বছর, সংখ্যা বা শক্তির এমন কোনো মাপ তাঁরা দিচ্ছেন না, যা দেখে পরের কেউ ধরে নেবে যে তার নিজের সময়ও এসে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Abu Bakr Understood",
+          "bn": "আবু বকর (রাঃ) যা বুঝেছিলেন"
+        },
+        "p": [
+          {
+            "en": "At-Tirmidhi (3171) and an-Nasa'i (3085) both record from Ibn 'Abbas that this verse came down when the Prophet ﷺ had been driven out of Makkah, and at-Tirmidhi's text has Abu Bakr (RA) say that he then knew fighting would come. The reflection on 22:40 already tells the report, so only its standing is added here. At-Tirmidhi calls it hasan, and notes that others narrated it from Sufyan with a chain that stops at Sa'id ibn Jubayr and does not mention Ibn 'Abbas. An-Nasa'i gives no grading.",
+            "bn": "তিরমিযী (৩১৭১) ও নাসাঈ (৩০৮৫) দুজনেই ইবন আব্বাস থেকে বর্ণনা করেন যে নবী ﷺ-কে মক্কা থেকে বের করে দেওয়ার পর এ আয়াত নাযিল হয়। তিরমিযীর বর্ণনায় আবু বকর (রাঃ) বলেন, তখনই তিনি বুঝেছিলেন যে সামনে যুদ্ধ আসছে। ২২:৪০ আয়াতের আলোচনায় বর্ণনাটি আগেই এসেছে, তাই এখানে শুধু এর মানটুকু যোগ করা হলো। তিরমিযী একে হাসান বলেছেন। তিনি এ-ও জানান যে অন্যরা সুফিয়ান থেকে এটি এমন সনদে বর্ণনা করেছেন যা সাঈদ ইবন জুবাইরে এসে থেমে যায়, তাতে ইবন আব্বাসের নাম নেই। নাসাঈ কোনো মান উল্লেখ করেননি।"
+          },
+          {
+            "en": "At-Tabari keeps both forms. In the form that goes back to Ibn 'Abbas, the person who grieves aloud at the departure is Abu Bakr (RA). In the form that stops at Sa'id ibn Jubayr, the speaker is only a man, without a name. An-Nasa'i's version closes with Ibn 'Abbas saying that this was the first verse revealed about fighting. Qatadah says the same in at-Tabari, Ibn Jurayj calls it the first fighting that Allah permitted to the believers, and Ibn Kathir reports the view from a number of the early authorities.",
+            "bn": "তাবারী দুটি রূপই রেখেছেন। যেটি ইবন আব্বাস পর্যন্ত যায়, তাতে বিদায়ের সময় মুখ ফুটে দুঃখ করেন আবু বকর (রাঃ)। যেটি সাঈদ ইবন জুবাইরে থেমে যায়, তাতে কথাটা বলেন শুধু এক ব্যক্তি, নাম নেই। নাসাঈর বর্ণনার শেষে ইবন আব্বাস বলেন, যুদ্ধ নিয়ে নাযিল হওয়া প্রথম আয়াত এটিই। তাবারীর কিতাবে কাতাদাও তা-ই বলেন। ইবন জুরাইজ বলেন, আল্লাহ মুমিনদের যে লড়াইয়ের অনুমতি দিয়েছিলেন, এটিই তার প্রথম। আর ইবন কাসীর সালাফের একাধিক জন থেকে এই মত বর্ণনা করেন।"
+          },
+          {
+            "en": "Al-Baghawi concludes that it was sent down in Madinah. Al-Qurtubi relays from Ibn 'Abbas and Ibn Jubayr that it came at the Prophet's ﷺ emigration to Madinah. Ibn Kathir mentions that some argued from this verse that the surah itself is Madinan. What this verse gives is leave, and it gives it to them. What was written upon those believers later belongs to 2:216, and the reflection there takes it up.",
+            "bn": "বাগাভীর সিদ্ধান্ত, আয়াতটি মদীনায় নাযিল হয়েছে। কুরতুবী ইবন আব্বাস ও ইবন জুবাইর থেকে বর্ণনা করেন যে নবী ﷺ মদীনায় হিজরত করার সময় এটি নাযিল হয়। ইবন কাসীর জানান, কেউ কেউ এ আয়াত দিয়েই দলিল দিয়েছেন যে গোটা সূরাটি মাদানী। এ আয়াত যা দেয় তা অনুমতি, আর দেয় তাদেরকেই। সেই মুমিনদের উপর পরে যা লিখে দেওয়া হয়, তা ২:২১৬ আয়াতের কথা, আর তার আলোচনা সেখানেই হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Able to Help Without a Battle",
+          "bn": "যুদ্ধ ছাড়াও তিনি সক্ষম"
+        },
+        "p": [
+          {
+            "en": "Wa-inna Allaha 'ala nasrihim la-qadir: and indeed Allah is able to help them. Ibn Kathir reads this first as a truth about Allah. He is able to help His believing servants with no fighting at all, but He wants them to spend their utmost in obeying Him. For this Ibn Kathir points to other verses about striving and being tested, among them 3:142 and 47:31. On his reading, then, the leave was not given because Allah needed anyone's arm.",
+            "bn": "ওয়া ইন্নাল্লাহা আলা নাসরিহিম লাকাদীর: আর আল্লাহ তাদের সাহায্য করতে অবশ্যই সক্ষম। ইবন কাসীর একে আগে পড়েন আল্লাহ সম্পর্কে এক সত্য হিসেবে। কোনো যুদ্ধ ছাড়াই তিনি মুমিন বান্দাদের সাহায্য করতে পারেন। তবে তিনি চান, বান্দারা তাঁর আনুগত্যে সাধ্যের সবটুকু ঢেলে দিক। এর জন্য ইবন কাসীর চেষ্টা ও পরীক্ষার কথা বলা আরও কিছু আয়াতের দিকে নিয়ে যান, যেমন ৩:১৪২ ও ৪৭:৩১। তাঁর এ ব্যাখ্যা ধরলে, কারও বাহুর দরকার ছিল বলে আল্লাহ এ অনুমতি দেননি।"
+          },
+          {
+            "en": "Ibn 'Abbas adds a brief comment to these words: and He has done so. At-Tabari says likewise that Allah did help them, gave them honour and raised them. For the people the verse was spoken about, then, its closing words were not left hanging. Both comments speak of the help as something that had already come, to those people, from the One who had said He was able.",
+            "bn": "এ কথার সঙ্গে ইবন আব্বাস ছোট্ট একটি মন্তব্য জুড়ে দেন: আর তিনি তা করেছেন। তাবারীও বলেন, আল্লাহ তাদের সাহায্য করেছেন, সম্মান দিয়েছেন, উঁচুতে তুলেছেন। যাদের নিয়ে আয়াতটি বলা, তাদের বেলায় শেষ কথাটা তাই ঝুলে থাকেনি। দুটি মন্তব্যেই এ সাহায্য এমন কিছু, যা ততদিনে এসে গেছে। এসেছে সেই মানুষদের কাছেই, আর দিয়েছেন তিনিই, যিনি বলেছিলেন যে তিনি সক্ষম।"
+          },
+          {
+            "en": "As-Sa'di turns the sentence into something for them to do: so let them seek His help, and let them ask Him for aid. The ability is His, so the asking goes to Him. Al-Muyassar keeps the plain sense, that Allah is able to help them and to humble their enemy. Later the surah comes back to help for the wronged, in 22:60, and there it closes on pardon; the reflection on that verse follows the thread from here.",
+            "bn": "সা'দী বাক্যটিকে তাদের জন্য এক কাজে বদলে দেন: তাহলে তারা তাঁরই কাছে সাহায্য চাক, তাঁরই কাছে সহায়তা প্রার্থনা করুক। সক্ষম যখন তিনিই, চাওয়াটাও যাবে তাঁর কাছে। মুয়াসসার সোজা অর্থটুকু রাখেন: আল্লাহ তাদের সাহায্য করতে এবং তাদের শত্রুকে অপদস্থ করতে সক্ষম। মজলুমের সাহায্যের কথায় সূরাটি পরে আবার ফেরে, ২২:৬০ আয়াতে, আর সেখানে কথা শেষ হয় ক্ষমায়। এখান থেকে শুরু হওয়া সুতোটা সেই আয়াতের আলোচনায় ধরা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bound to Its Own People",
+          "bn": "সেই মানুষদের সঙ্গেই বাঁধা"
+        },
+        "p": [
+          {
+            "en": "One thing has to be said without softening. The verse describes the believers around the Prophet ﷺ, who were hurt for their faith, held back and driven out, and a leave that Allah gave to them. That leave stays in its own time and with its own people. The verse gives no permission to any person, group or fight of today, and it licenses nothing against any living person or community. Nobody may declare himself wronged and then take this verse as his warrant.",
+            "bn": "একটা কথা কোনো রাখঢাক ছাড়াই বলা দরকার। আয়াতটি বলছে নবী ﷺ-এর চারপাশের মুমিনদের কথা, ঈমানের কারণে যাদের কষ্ট দেওয়া হয়েছে, পথে আটকানো হয়েছে, ঘর থেকে বের করে দেওয়া হয়েছে। আর বলছে সেই অনুমতির কথা, যা আল্লাহ তাদের দিয়েছিলেন। সে অনুমতি তার নিজের সময়ে, নিজের মানুষদের সঙ্গেই থাকে। আজকের কোনো ব্যক্তি, দল বা লড়াইকে এ আয়াত কোনো অনুমতি দেয় না। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধেও এ আয়াত কোনো কিছুর অনুমতি দেয় না। নিজেকে মজলুম ঘোষণা করে এ আয়াতকে নিজের সনদ বানানোর সুযোগ কারও নেই।"
+          },
+          {
+            "en": "Its own words hold it in place; reading them this way is our own step. The leave was given, not taken: people with wounds on their heads waited until Allah spoke, and did not write a permission for themselves. It was given to those already being fought, and for a cause that is stated. And the commentaries read here tie it to one road, out of Makkah and into Madinah. Take away the giver, the cause or the people, and what is left is no longer this verse.",
+            "bn": "আয়াতের নিজের শব্দই তাকে জায়গায় ধরে রাখে; শব্দগুলোকে এভাবে পড়াটা আমাদের নিজেদের। অনুমতি তখন দেওয়া হয়েছিল, কেউ নিজে নিয়ে নেয়নি। মাথায় জখম নিয়েও মানুষগুলো আল্লাহর কথা আসা পর্যন্ত অপেক্ষা করেছেন, নিজেরা নিজেদের অনুমতি লিখে নেননি। অনুমতি পেয়েছিলেন তারাই, যাদের বিরুদ্ধে আগে থেকেই যুদ্ধ চলছিল, আর তার কারণও বলে দেওয়া আছে। এখানে পড়া তাফসীরগুলো একে বাঁধে একটিই পথের সঙ্গে, মক্কা থেকে বেরিয়ে মদীনার দিকে। অনুমতিদাতা, কারণ কিংবা সেই মানুষগুলোকে সরিয়ে নিলে যা পড়ে থাকে, তা আর এই আয়াত নয়।"
+          },
+          {
+            "en": "What a reader can carry away is not the leave, which was theirs. It is the trust beneath these ten words: Allah knew of the wrong, they waited on Him, and help was His to give. The next verse says more of who they were, and 22:41 says what they would do if given a place in the land: keep up the prayer, give zakah, enjoin what is right and forbid what is wrong. As-Sa'di's counsel stays the simplest: ask Him for help.",
+            "bn": "পাঠক যা সঙ্গে নিতে পারেন তা অনুমতিটা নয়, সেটা ছিল তাদেরই। নিতে পারেন এই দশটি শব্দের ভেতরের ভরসাটুকু: জুলুমের কথা আল্লাহ জানতেন, তারা তাঁর অপেক্ষায় ছিলেন, আর সাহায্য দেওয়ার মালিক তিনিই। তারা কারা ছিলেন, পরের আয়াত তা আরও খুলে বলে। আর যমীনে প্রতিষ্ঠা পেলে তারা কী করবেন, তা বলে ২২:৪১: নামায কায়েম করবেন, যাকাত দেবেন, ভালো কাজের আদেশ দেবেন, মন্দ কাজে নিষেধ করবেন। সা'দীর উপদেশটাই সবচেয়ে সহজ: তাঁর কাছেই সাহায্য চান।"
+          }
+        ]
+      }
+    ]
+  },
   "22:40": {
     "sections": [
       {
