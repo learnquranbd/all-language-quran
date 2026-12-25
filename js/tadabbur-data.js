@@ -63833,6 +63833,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not guess about Allah: take your questions about Him to what He has revealed and to those who truly know, and ask with the intention of following the answer.",
     "lessonBn": "আল্লাহ সম্পর্কে আন্দাজে কিছু ধরে নেবেন না। প্রশ্ন নিয়ে যান তাঁর নাযিল করা কথার কাছে আর যাঁরা সত্যিই জানেন তাঁদের কাছে, এবং উত্তর মেনে চলার নিয়তেই জিজ্ঞেস করুন।"
+  },
+  "60:11": {
+    "reflectionEn": "A home has come apart across a border, and a man is left without his wife and without the dower he once gave. The verse does not send him off alone to recover it. It turns to everyone else: when something comes into your hands, give him the like of what he spent. Not more, to feed his hurt, and not less, because the loss was not yours. Of the wife it says only that she has gone; there is no name, and nothing is told about her. Then the talk of money stops and a command begins: fear Allah, the One you believe in. When a person beside me is left short by something I did not do, is any part of it mine to put right?",
+    "reflectionBn": "সীমানার দুই পাশে একটা সংসার ভেঙে গেছে। মানুষটির স্ত্রী নেই, একদিন যে মোহর দিয়েছিলেন তা-ও নেই। আয়াত তাঁকে একা একা সেই পাওনা উদ্ধার করতে পাঠায় না। কথা বলে বাকি সবার সঙ্গে: তোমাদের হাতে যখন কিছু আসবে, তিনি যা খরচ করেছিলেন তার সমান তাঁকে দিয়ে দাও। তাঁর কষ্টের ঝাল মেটাতে বেশি নয়, আবার ক্ষতিটা তোমাদের নয় বলে কমও নয়। স্ত্রীর ব্যাপারে শুধু এটুকু বলা হয়েছে যে তিনি চলে গেছেন। কোনো নাম নেই, তাঁকে নিয়ে কোনো গল্পও নেই। তারপর টাকার কথা থামে, শুরু হয় একটি আদেশ: আল্লাহকে ভয় করো, যাঁর উপর তোমরা ঈমান এনেছ। যে ক্ষতি আমি করিনি, তাতে পাশের মানুষটি যখন খালি হাতে দাঁড়িয়ে থাকে, তখন তা পূরণ করার কোনো দায় কি আমি নিজের বলে দেখি?",
+    "pointsEn": [
+      "Who near me is carrying a loss alone that several of us could carry together?",
+      "When something I am owed goes unpaid, do I keep my claim to the amount, or do I let anger add to it?",
+      "Have I ever held back what I owe one person because someone else had not paid me?",
+      "When I hear of another person's private sorrow, do I pass the story on, or do I ask only what is needed?",
+      "Which of my money matters would I settle differently if I remembered, at that very moment, that I believe in Allah?"
+    ],
+    "pointsBn": [
+      "আমার কাছের কে এমন একটা ক্ষতি একা বয়ে বেড়াচ্ছেন, যা আমরা কয়েকজন মিলে ভাগ করে নিতে পারতাম?",
+      "পাওনা টাকা না পেলে আমার দাবি কি যতটুকু পাই ততটুকুতেই থাকে, নাকি রাগ তাতে আরও কিছু জুড়ে দেয়?",
+      "একজন আমাকে টাকা দেয়নি বলে আমি কি কখনো আরেকজনের পাওনা আটকে রেখেছি?",
+      "কারও ঘরের দুঃখের কথা কানে এলে আমি কি গল্পটা ছড়িয়ে দিই, নাকি শুধু জানতে চাই তাঁর কী দরকার?",
+      "আমি যে আল্লাহর উপর ঈমান এনেছি, ঠিক লেনদেনের মুহূর্তে এ কথা মনে থাকলে কোন হিসাবটা আমি অন্যভাবে মেটাতাম?"
+    ],
+    "lessonEn": "Help make good a loss that no one should have to carry alone, give exactly what is due, and let the fear of Allah guard you in every matter of money.",
+    "lessonBn": "যে ক্ষতি কারও একার বয়ে বেড়ানোর কথা নয়, তা পূরণে হাত লাগান, যার যতটুকু পাওনা ঠিক ততটুকুই দিন, আর টাকাপয়সার প্রতিটি ব্যাপারে আল্লাহর ভয়কে পাহারায় রাখুন।"
   }
 };
 

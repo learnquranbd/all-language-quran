@@ -911,6 +911,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "60:11": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Side Paid, One Refused",
+          "bn": "একপক্ষ দিল, অন্যপক্ষ দিল না"
+        },
+        "p": [
+          {
+            "en": "Wa-in fatakum shay'un min azwajikum ila l-kuffar: and if any of your wives have passed from you to the disbelievers. At-Tabari takes 'you' as the believers among the Companions of the Messenger of Allah ﷺ, and the passing as joining the other side. The ruling before it, that each side repay the dowers of wives who had crossed over, and the polytheists' refusal of it, are told in the reflection on 60:10. This verse begins where that refusal left matters: the believers had paid what they owed, and the husbands among them had received nothing in return.",
+            "bn": "ওয়া ইন ফাতাকুম শাইউম মিন আযওয়াজিকুম ইলাল কুফফার: তোমাদের স্ত্রীদের কেউ যদি তোমাদের হাতছাড়া হয়ে কাফিরদের কাছে চলে যায়। তাবারীর মতে 'তোমরা' বলতে এখানে রাসূলুল্লাহ ﷺ-এর সাহাবী মুমিনদের বোঝানো হয়েছে, আর হাতছাড়া হওয়া মানে ওপক্ষের সঙ্গে গিয়ে মেলা। আগের আয়াতের বিধান ছিল, যে স্ত্রীরা এক পক্ষ ছেড়ে অন্য পক্ষে গেছেন, দুই পক্ষই তাঁদের মোহর ফিরিয়ে দেবে। সে বিধান আর মুশরিকদের অস্বীকারের কথা ৬০:১০ আয়াতের আলোচনায় বলা হয়েছে। এ আয়াত শুরু হয় ঠিক তার পর থেকে। মুমিনরা নিজেদের দেনা মিটিয়েছেন, অথচ তাঁদের মধ্যে যাঁরা স্ত্রী হারিয়েছেন, তাঁরা বদলে কিছুই পাননি।"
+          },
+          {
+            "en": "Al-Qurtubi relays, through az-Zuhri from 'Urwah, 'A'ishah's (RA) account of the letters. The Muslims wrote that Allah had judged between the two sides: if a woman of ours comes to you, send us her dower, and if a woman of yours comes to us, we send you hers. The reply said that they knew of nothing with them that belonged to the Muslims, but if the Muslims were holding anything of theirs, they should send it. Then Allah sent this verse down. Al-Qurtubi gives no grading for the report.",
+            "bn": "চিঠি চালাচালির বিবরণটি কুরতুবী এনেছেন আয়িশা (রাঃ) থেকে, উরওয়ার সূত্রে যুহরীর বর্ণনায়। মুসলিমরা লিখলেন, আল্লাহ দুই পক্ষের মধ্যে ফয়সালা করে দিয়েছেন। আমাদের কোনো নারী তোমাদের কাছে গেলে তাঁর মোহর আমাদের পাঠাবে, আর তোমাদের কোনো নারী আমাদের কাছে এলে আমরা তাঁর মোহর তোমাদের পাঠাব। জবাব এল: তোমাদের কোনো পাওনা আমাদের কাছে আছে বলে আমাদের জানা নেই, তবে আমাদের কিছু তোমাদের কাছে থাকলে পাঠিয়ে দাও। তখন আল্লাহ এ আয়াত নাযিল করলেন। বর্ণনাটির কোনো মান কুরতুবী উল্লেখ করেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Az-Zuhri's Account in the Sahih",
+          "bn": "সহীহ বুখারীতে যুহরীর বিবরণ"
+        },
+        "p": [
+          {
+            "en": "Al-Bukhari records the occasion in his Sahih, number 2733, inside a longer report from az-Zuhri: the pagans refused to pay, and Allah revealed this verse. The report then continues, and this is an excerpt from it: 'So, Allah ordered that the Muslim whose wife has gone, should be given, as a compensation of the Mahr he had given to his wife, from the Mahr of the wives of the pagans who had emigrated deserting their husbands. We do not know any of the women emigrants who deserted Islam after embracing it.'",
+            "bn": "ঘটনাটি বুখারী তাঁর সহীহ গ্রন্থে এনেছেন, ২৭৩৩ নম্বরে, যুহরীর একটি দীর্ঘ বর্ণনার ভেতরে: মুশরিকরা অর্থ দিতে অস্বীকার করল, আর আল্লাহ এ আয়াত নাযিল করলেন। বর্ণনাটি এরপর এগিয়ে যায়, তার একটি অংশ এ রকম: 'তাই আল্লাহ আদেশ দিলেন, যে মুসলিমের স্ত্রী চলে গেছেন, স্ত্রীকে দেওয়া মোহরের ক্ষতিপূরণ তাঁকে দেওয়া হবে মুশরিকদের সেই স্ত্রীদের মোহর থেকে, যাঁরা স্বামী ছেড়ে হিজরত করে এসেছেন। হিজরত করে আসা নারীদের কেউ ঈমান আনার পর ইসলাম ছেড়ে গেছেন, এমন কারও কথা আমাদের জানা নেই।' (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "These sentences are az-Zuhri's own telling, not a saying of the Prophet ﷺ. In the Arabic he names the money al-'aqib and explains it: what the Muslims pay to a man whose wife had emigrated from among the disbelievers. The verse's verb, fa-'aqabtum, is thus already being explained inside the report. His last sentence honours the women of 60:10, for he knew of none among those emigrants who had left Islam after believing. This verse speaks of wives who went the other way, and nothing in it should be laid on the women who came.",
+            "bn": "কথাগুলো যুহরীর নিজের বিবরণ, নবী ﷺ-এর বাণী নয়। আরবি পাঠে তিনি এ অর্থের নাম দেন আল-আকিব, আর তার ব্যাখ্যাও দেন: কাফিরদের মধ্য থেকে যার স্ত্রী হিজরত করে চলে এসেছেন, মুসলিমরা তাকে যা দেয়। আয়াতের ক্রিয়া ফাআকাবতুমের ব্যাখ্যা তাই এ বর্ণনার ভেতরেই শুরু হয়ে গেছে। তাঁর শেষ বাক্যটি ৬০:১০ আয়াতের নারীদের সম্মান জানায়। হিজরত করে আসা সেই নারীদের কেউ ঈমান আনার পর ইসলাম ছেড়েছেন বলে তাঁর জানা ছিল না। এ আয়াত বলছে উল্টো দিকে চলে যাওয়া স্ত্রীদের কথা। যাঁরা এসেছিলেন, এর কোনো কিছু তাঁদের উপর চাপানো ঠিক নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Disbelievers Are Meant?",
+          "bn": "কোন কাফিরদের কথা এখানে?"
+        },
+        "p": [
+          {
+            "en": "At-Tabari records two answers. Mujahid and Qatadah say these are disbelievers who had no treaty with the Messenger of Allah ﷺ. Az-Zuhri says they are the disbelievers of Quraysh, who were people of a truce. On the first answer the husband has no agreement to appeal to; on the second there is an agreement, and it was not honoured. Ibn Kathir sums up the first: when a wife went over and they paid her husband nothing, then for a wife who came from them nothing was paid either, until the first husband had received what he spent.",
+            "bn": "তাবারী দুটি উত্তর লিখে রেখেছেন। মুজাহিদ ও কাতাদা বলেন, এরা সেই কাফির, রাসূলুল্লাহ ﷺ-এর সঙ্গে যাদের কোনো চুক্তি ছিল না। যুহরী বলেন, এরা কুরাইশের কাফির, যাদের সঙ্গে সন্ধি চলছিল। প্রথম উত্তর ধরলে স্বামীর হাতে দেখানোর মতো কোনো চুক্তিই নেই। দ্বিতীয় উত্তর ধরলে চুক্তি আছে, কিন্তু তা মানা হয়নি। প্রথম মতটির সারকথা ইবন কাসীর এভাবে বলেন: কারও স্ত্রী ওদের কাছে চলে গেলেন, আর ওরা স্বামীকে কিছুই দিল না। তাহলে ওদের কোনো স্ত্রী এদিকে এলে তাঁর স্বামীকেও কিছু দেওয়া হবে না, যতক্ষণ না প্রথম স্বামী নিজের খরচের সমান পেয়ে যান।"
+          },
+          {
+            "en": "Al-Qurtubi's record of the same two men is wider. There Qatadah and Mujahid say the verse covers those with whom there is a treaty and those with whom there is none, and a separate report has Qatadah speak only of those with a treaty. From Ibn 'Abbas (RA) al-Qurtubi relays the case of a wife who joins the disbelievers of Makkah when no treaty stands. At-Tabari sets out his two views and, at this point, prefers neither; it is left open here as well.",
+            "bn": "একই দুজনের কথা কুরতুবীর কাছে আরও ব্যাপক। সেখানে কাতাদা ও মুজাহিদ বলেন, যাদের সঙ্গে চুক্তি আছে আর যাদের সঙ্গে নেই, আয়াতটি দুই দলকেই ধরে। আলাদা আরেকটি বর্ণনায় কাতাদা শুধু চুক্তিবদ্ধদের কথা বলেন। ইবন আব্বাস (রাঃ) থেকে কুরতুবী যে অবস্থার কথা আনেন, তাতে স্ত্রী গিয়ে মেলেন মক্কার কাফিরদের সঙ্গে, আর তখন কোনো চুক্তি নেই। তাবারী তাঁর দুটি মত পাশাপাশি রাখেন, এ জায়গায় কোনোটিকে এগিয়ে দেন না। এখানেও প্রশ্নটা খোলা রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Spoils, Requital or a Turn",
+          "bn": "গনীমত, সমান বদলা, নাকি পালা"
+        },
+        "p": [
+          {
+            "en": "Everything then hangs on one verb, fa-'aqabtum. At-Tabari glosses it broadly: you came to have an outcome over them. Masruq explains it as you took spoils, and Mujahid as you gained spoils from Quraysh or from others. Al-Baghawi says this is how the commentators understood it: you went out on campaign and gained from the disbelievers an 'uqba, a final return, which is the spoils. He adds another gloss, introduced with 'it is said': you prevailed, and the outcome was yours.",
+            "bn": "এরপর সব নির্ভর করে একটি ক্রিয়ার উপর, ফাআকাবতুম। তাবারী এর ব্যাপক একটা অর্থ দেন: তাদের বিপরীতে তোমাদের হাতে একটা ফল এল। মাসরূক এর মানে করেন, তোমরা গনীমত পেলে। মুজাহিদ বলেন, কুরাইশ বা অন্য কারও কাছ থেকে তোমরা গনীমত পেলে। বাগাভী জানান, তাফসীরকারেরা কথাটা এভাবেই বুঝেছেন: তোমরা অভিযানে গেলে আর কাফিরদের কাছ থেকে পেলে উকবা, শেষ ফল, আর সেটাই গনীমত। 'বলা হয়' কথাটি দিয়ে তিনি আরেকটি অর্থও যোগ করেন: তোমরা জয়ী হলে, শেষ ফল তোমাদেরই হলো।"
+          },
+          {
+            "en": "A second sense is requital. Al-Qurtubi relays it from Qatadah and Mujahid: you took like for like. Ma'arif al-Qur'an works it out as withholding an amount equal to what the other side owed and had not paid. A third sense is given in a note to the English edition of Ma'arif: the verb comes from taking turns, as riders do with one mount, so it means that your turn to pay has come. The dower due to the other side then goes to your own unpaid men instead. The note names al-Alusi and Ashraf Thanawi for this view.",
+            "bn": "দ্বিতীয় অর্থ সমান বদলা। কাতাদা ও মুজাহিদ থেকে কুরতুবী তা বর্ণনা করেন: তোমরা সমানে সমান আদায় করলে। মাআরিফুল কুরআন এর হিসাবটা খুলে বলে। ওপক্ষের যতটুকু দেনা বাকি ছিল আর তারা দেয়নি, ঠিক ততটুকু আটকে রাখা। তৃতীয় অর্থটি আছে মাআরিফের ইংরেজি সংস্করণের একটি টীকায়। সেখানে ক্রিয়াটি এসেছে পালা করা থেকে, একই বাহনে যেমন পালা করে চড়া হয়। অর্থ দাঁড়ায়, এবার তোমাদের দেওয়ার পালা এসেছে। তখন ওপক্ষকে যে মোহর দেওয়ার কথা, তা যাবে নিজেদের সেই পুরুষদের হাতে, যাঁরা কিছু পাননি। টীকায় এ মতের জন্য আলূসী ও আশরাফ থানবীর নাম আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Out of Which Purse?",
+          "bn": "টাকাটা আসবে কোন তহবিল থেকে?"
+        },
+        "p": [
+          {
+            "en": "Where does the money come from? Az-Zuhri, in at-Tabari, says from the al-'aqib: the dowers of the emigrant women, still in the believers' hands and due to be sent to the polytheists. If a believer's wife went over after this verse, the believers would repay him out of that, and then send the polytheists whatever was left, if anything remained. The other side had refused to pay, and still, on az-Zuhri's account, nothing beyond the unpaid man's due was to be kept from them.",
+            "bn": "টাকাটা আসবে কোথা থেকে? তাবারীর বর্ণনায় যুহরী বলেন, আল-আকিব থেকে: হিজরত করে আসা নারীদের যে মোহর মুশরিকদের পাঠানোর কথা, অথচ তখনও মুমিনদের হাতে আছে। এ আয়াতের পর কোনো মুমিনের স্ত্রী ওপক্ষে চলে গেলে মুমিনরা সেখান থেকে তাঁর খরচ মিটিয়ে দেবেন। তারপর কিছু বেঁচে থাকলে তা মুশরিকদের পাঠিয়ে দেবেন। ওপক্ষ টাকা দিতে অস্বীকার করেছে। তবু যুহরীর বিবরণে, যিনি পাননি তাঁর পাওনাটুকুর বাইরে ওদের কিছুই আটকে রাখার কথা নয়।"
+          },
+          {
+            "en": "Others say it comes from spoils. At-Tabari relays this from Ibn 'Abbas, through al-'Awfi's chain, and from Mujahid. Qatadah gives the order of things: the husband receives what he had conveyed to her out of the whole of the spoils, and only afterwards do the fighters divide them. Az-Zuhri is on this side too. Asked about the verse by Ibn Ishaq, he said: if no woman has come to you for whom you take the like of what they take from you, compensate him from fay', the gain at-Tabari names beside spoils, if you obtain any.",
+            "bn": "অন্যরা বলেন, তা আসবে গনীমত থেকে। তাবারী এ কথা এনেছেন ইবন আব্বাস (রাঃ) থেকে, আওফীর সূত্রে, আর মুজাহিদ থেকেও। কোনটা আগে, কোনটা পরে, তা কাতাদা বলে দেন। স্ত্রীকে যা দিয়েছিলেন, স্বামী তা পাবেন পুরো গনীমত থেকে, তারপর যোদ্ধারা বাকিটা ভাগ করবেন। যুহরীর নাম এদিকেও আছে। ইবন ইসহাক তাঁকে আয়াতটি নিয়ে জিজ্ঞেস করেছিলেন। তিনি বললেন, ওরা তোমাদের কাছ থেকে যা নেয়, তার সমান নেওয়ার মতো কোনো নারী যদি ওদের দিক থেকে না এসে থাকেন, তাহলে ফাই পেলে তা থেকে স্বামীকে ক্ষতিপূরণ দাও। গনীমতের পাশে তাবারী এই ফাইয়ের নামও নেন।"
+          },
+          {
+            "en": "At-Tabari ends by refusing to narrow it. Allah commanded that these men be paid when the believers had an outcome over the other side, whether through spoils or through women of theirs coming over, and He did not single out one kind of property; so any of them will serve. Ibn Kathir finds no contradiction between the views: if the first way is possible it comes first, and if not, then the spoils. He calls this wider, and says it is at-Tabari's choice. Al-Muyassar likewise says: from the spoils or from something else.",
+            "bn": "তাবারী শেষে কোনো একটিতে আটকে থাকতে রাজি হন না। ওপক্ষের বিপরীতে মুমিনদের হাতে কিছু এলে এই স্বামীদের দিতে হবে, আল্লাহর আদেশ এটাই। তা গনীমত থেকে আসুক, কিংবা ওদের নারীরা চলে আসার কারণে আসুক। আল্লাহ কোনো একটি সম্পদ নির্দিষ্ট করে দেননি, তাই যেকোনোটি থেকেই দেওয়া চলে। ইবন কাসীর মতগুলোর মধ্যে কোনো বিরোধ দেখেন না। প্রথম পথটি সম্ভব হলে সেটিই আগে, না হলে গনীমত। তাঁর ভাষায় এটি বেশি প্রশস্ত, আর তাবারীও এটিই বেছে নিয়েছেন। মুয়াসসারও বলে, গনীমত থেকে কিংবা অন্য কিছু থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Exactly What He Had Given",
+          "bn": "যতটুকু দিয়েছিলেন, ঠিক ততটুকু"
+        },
+        "p": [
+          {
+            "en": "Whatever the purse, the amount is fixed: mithla ma anfaqu, the like of what they spent. At-Tabari explains it as the dower they had spent on their wives, and al-Muyassar as the like of the dowers they had given before. Mujahid puts it as the dower of her like, paid to her husband. In 60:10 ma anfaqu named what the disbelieving husbands had spent and were to be given; here it measures what a believing husband receives. The two verses use one word for both sides.",
+            "bn": "তহবিল যেটাই হোক, পরিমাণটা বাঁধা: মিসলা মা আনফাকূ, তারা যা খরচ করেছে তার সমান। তাবারীর ব্যাখ্যায় এটি সেই মোহর, যা তাঁরা স্ত্রীদের জন্য খরচ করেছিলেন। মুয়াসসার বলে, আগে তাঁরা যে মোহর দিয়েছিলেন তার সমান। মুজাহিদের কথায়, সে নারীর মতো নারীর যে মোহর, তা-ই স্বামীকে দেওয়া হবে। ৬০:১০ আয়াতে মা আনফাকূ ছিল কাফির স্বামীদের খরচ, যা তাদের দিয়ে দিতে বলা হয়েছিল। এখানে একই শব্দ দিয়ে মাপা হচ্ছে মুমিন স্বামীর পাওনা। দুই আয়াতে দুই পক্ষের জন্য শব্দ একটাই।"
+          },
+          {
+            "en": "And who pays? The command fa-atu, then give, is plural and is spoken to the believers together. As-Sa'di draws the duty out: when a Muslim's wife has gone to the disbelievers and is lost to him, it falls on the Muslims to give him, out of the spoils, a replacement for what he spent. Here the husband is not told to pursue the money himself, and nothing is asked of the wife. A private loss, suffered under an arrangement the whole community had accepted, is carried by the whole community.",
+            "bn": "আর দেবে কে? ফাআতূ, তাহলে দিয়ে দাও, এ আদেশ বহুবচনে, মুমিনদের সবাইকে একসঙ্গে বলা। দায়িত্বটা সা'দী স্পষ্ট করে দেন। কোনো মুসলিমের স্ত্রী কাফিরদের কাছে চলে গেলে আর স্বামী তাঁকে হারালে, তিনি যা খরচ করেছিলেন গনীমত থেকে তার বদলা দেওয়া মুসলিমদের উপর বর্তায়। এখানে টাকার পেছনে নিজে ছুটতে স্বামীকে বলা হয়নি, স্ত্রীর কাছেও কিছু চাওয়া হয়নি। যে ব্যবস্থা গোটা সমাজ মেনে নিয়েছিল, তার ভেতরে একজনের যে ব্যক্তিগত ক্ষতি হলো, তার ভারও নেয় গোটা সমাজ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Even Terms, and a Silence",
+          "bn": "সমান শর্ত, আর একটি নীরবতা"
+        },
+        "p": [
+          {
+            "en": "What these terms protect is an even measure between two sides. As-Sa'di reasons from exactly that: if the disbelievers receive a replacement for wives of theirs who pass to the Muslims, then a Muslim whose wife passes to them must receive one too. Ma'arif al-Qur'an rests the same balance on the treaty, which bound the other side to repay dowers just as the Muslims repaid the dowers of wives who had come to them. When the other side did not, the verse's answer is still measured: the wronged husband receives just what he had spent, and on az-Zuhri's account whatever is left still goes to the side that refused.",
+            "bn": "এ শর্তগুলো আসলে আগলে রাখে দুই পক্ষের মাঝে সমান মাপ। সা'দী ঠিক এ জায়গা থেকেই যুক্তি টানেন। কাফিরদের যে স্ত্রীরা মুসলিমদের কাছে চলে আসেন, তাঁদের বদলে কাফিররা যদি অর্থ পায়, তাহলে যে মুসলিমের স্ত্রী ওদের কাছে চলে গেছেন, তাঁকেও তা দিতে হবে। মাআরিফুল কুরআন একই ভারসাম্যকে দাঁড় করায় সন্ধির উপর। নিজেদের কাছে আসা স্ত্রীদের মোহর মুসলিমরা যেমন ফিরিয়ে দিয়েছিলেন, সন্ধির শর্তে ওপক্ষও তেমনি ফিরিয়ে দিতে বাধ্য ছিল। তারা তা করেনি। তবু আয়াতের জবাব মাপা। বঞ্চিত স্বামী পাবেন ততটুকুই, যতটুকু তিনি খরচ করেছিলেন। আর যুহরীর বিবরণে, এরপর যা বাঁচে তা সেই পক্ষকেই পাঠানো হবে, যারা দিতে অস্বীকার করেছিল।"
+          },
+          {
+            "en": "About the wives themselves the verse says little. Al-Baghawi, as-Sa'di and al-Muyassar explain the going as leaving Islam. The verse's own verbs are quieter: fatakum, they passed from you, and dhahabat, they have gone. It gives no name, no story and, in its own words, no reason. Some commentators go on to say who they were. That is left out here, because the verse is settling a debt, and the only thing it asks the believers to look into is what a man had spent.",
+            "bn": "স্ত্রীদের নিয়ে আয়াত নিজে খুব কম বলে। বাগাভী, সা'দী ও মুয়াসসার এ চলে যাওয়াকে ব্যাখ্যা করেন ইসলাম ছেড়ে যাওয়া বলে। আয়াতের নিজের ক্রিয়াগুলো এর চেয়ে শান্ত। ফাতাকুম, তোমাদের হাতছাড়া হলো। যাহাবাত, চলে গেল। আয়াত কোনো নাম দেয় না, কোনো গল্প বলে না, নিজের শব্দে কোনো কারণও জানায় না। কোনো কোনো তাফসীরকার তাঁদের পরিচয়ও দিয়েছেন। এখানে তা বাদ রাখা হলো, কারণ আয়াতটি একটা দেনা মেটাচ্ছে। মুমিনদের সে খোঁজ নিতে বলছে একটা জিনিসেরই, মানুষটি কত খরচ করেছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Did It Outlast the Truce?",
+          "bn": "সন্ধির পরও কি বিধানটি রইল?"
+        },
+        "p": [
+          {
+            "en": "The early authorities differ on how long this lasted. In al-Qurtubi, Qatadah says it was abrogated in Surat at-Tawbah, az-Zuhri that it came to an end in the year of the Conquest, Sufyan ath-Thawri that it is not acted on today, and al-A'mash that it is abrogated; others, as al-Qushayri relays, held that it still stands. 'Ata' is reported on both sides: al-Qurtubi quotes him saying its ruling stands, while al-Baghawi, who asks whether money must still be returned when a treaty stipulates it, lists him with Mujahid and Qatadah for abrogation. The disagreement is reported here as theirs, and no ruling is drawn from it.",
+            "bn": "বিধানটি কতদিন চলেছিল, তা নিয়ে আগের যুগের আলেমদের মধ্যে মতভেদ আছে। কুরতুবীর বর্ণনায় কাতাদা বলেন, সূরা তাওবায় এটি রহিত হয়েছে। যুহরী বলেন, মক্কা বিজয়ের বছর এর সমাপ্তি ঘটেছে। সুফিয়ান সাওরী বলেন, আজ এর উপর আমল করা হয় না। আ'মাশও একে রহিত বলেন। আবার কুশাইরীর বর্ণনায় অন্য একদলের মতে এটি এখনো বহাল। আতার নাম দুই দিকেই পাওয়া যায়। কুরতুবী তাঁর কথা আনেন যে এর বিধান বহাল আছে, আর বাগাভী তাঁকে মুজাহিদ ও কাতাদার সঙ্গে রহিত হওয়ার পক্ষে রাখেন। তবে বাগাভীর প্রশ্নটি হলো, চুক্তিতে শর্ত থাকলে এখনো অর্থ ফেরত দিতে হবে কি না। মতভেদটি তাঁদের নামেই তুলে ধরা হলো, এখান থেকে কোনো ফতোয়া টানা হয়নি।"
+          },
+          {
+            "en": "What the verse describes should be kept to its own setting. It is a settlement of dowers between two communities, in the days of one truce. It licenses no claim on any woman and no pressure over her, it gives nobody leave to judge why a person left a home or a faith, and it is no warrant against any living person or community. Of the wives who went, the verse counts only the dowers once given for them; why they went, it does not say.",
+            "bn": "আয়াতটি যা বলছে, তাকে তার নিজের প্রেক্ষাপটেই রাখা দরকার। এটি একটি সন্ধির দিনে দুই সমাজের মধ্যে মোহরের হিসাব মেটানো। এটি কোনো নারীর উপর কোনো দাবি বা চাপের অনুমতি দেয় না। কেউ কেন ঘর বা ধর্ম ছেড়ে গেলেন, তার বিচার করার অধিকারও কাউকে দেয় না। কোনো জীবিত মানুষ বা সমাজের বিরুদ্ধে এটি কোনো দলিল নয়। যে স্ত্রীরা চলে গেছেন, তাঁদের বেলায় আয়াত শুধু একদিন দেওয়া মোহরের হিসাবটুকু ধরে। কেন গেছেন, তা বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Account Ends in Taqwa",
+          "bn": "হিসাব শেষ হয় তাকওয়ায়"
+        },
+        "p": [
+          {
+            "en": "Wa-ttaqu llaha lladhi antum bihi mu'minun: and fear Allah, in whom you are believers. At-Tabari explains: fear Allah, whom you affirm as true, by carrying out what He has made obligatory and keeping away from disobedience to Him. Al-Qurtubi ties it to the matter in hand: beware of going beyond what you have been commanded. As-Sa'di turns to the last word: your faith in Allah requires that you hold to taqwa always. The reflection on 5:88 looks at the one other verse that closes in these words.",
+            "bn": "ওয়াত্তাকুল্লাহাল্লাযী আনতুম বিহী মু'মিনূন: আর আল্লাহকে ভয় করো, যাঁর উপর তোমরা ঈমান এনেছ। তাবারীর ব্যাখ্যা: যে আল্লাহকে তোমরা সত্য বলে মানো তাঁকে ভয় করো, তাঁর ফরয আদায় করে আর তাঁর নাফরমানি থেকে দূরে থেকে। কুরতুবী কথাটা জুড়ে দেন হাতের বিষয়টির সঙ্গে: যা আদেশ করা হয়েছে, তার সীমা পেরিয়ে যাওয়া থেকে সাবধান থাকো। সা'দীর নজর শেষ শব্দটির দিকে: আল্লাহর উপর তোমাদের ঈমান দাবি করে যে তোমরা সব সময় তাকওয়া আঁকড়ে থাকবে। আর অন্য যে একটি আয়াত ঠিক এ কথায় শেষ হয়, ৫:৮৮, তার আলোচনায় এ সমাপ্তির কথা বিস্তারিত আছে।"
+          },
+          {
+            "en": "Read with al-Qurtubi's gloss, the ending guards a particular moment. The believers have gone unpaid, and money meant for the other side may be in their hands. It would be easy to keep it all and call that justice. The verse lets them make their own man whole and stops them at what he spent. What remains with the reader is a community that will not leave one of its people to absorb a loss alone, that counts a dower as a debt even across enemy lines, and that is told to close the account in the fear of Allah.",
+            "bn": "কুরতুবীর ব্যাখ্যা মাথায় রেখে পড়লে বোঝা যায়, আয়াতের শেষটা একটা বিশেষ মুহূর্তকে পাহারা দিচ্ছে। মুমিনরা তাঁদের পাওনা পাননি, আর ওপক্ষকে দেওয়ার টাকা হয়তো তাঁদেরই হাতে। পুরোটা রেখে দিয়ে সেটাকে ইনসাফ বলা তখন খুব সহজ। আয়াত তাঁদের নিজেদের মানুষটির ক্ষতি পূরণ করতে দেয়, তারপর তাঁর খরচের সীমাতেই থামিয়ে দেয়। পাঠকের মনে থেকে যায় একটি সমাজের ছবি। তারা নিজেদের কাউকে একা ক্ষতি বইতে দেয় না। শত্রুপক্ষের সঙ্গেও মোহরকে দেনা বলেই গোনে। আর তাদের বলা হয়, এ হিসাব শেষ করো আল্লাহর ভয় নিয়ে।"
+          }
+        ]
+      }
+    ]
+  },
   "60:12": {
     "sections": [
       {
