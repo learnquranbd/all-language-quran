@@ -2519,6 +2519,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "34:33": {
+    "sections": [
+      {
+        "h": {
+          "en": "No, Answered With No",
+          "bn": "'বরং'-এর জবাবে 'বরং'"
+        },
+        "p": [
+          {
+            "en": "In 34:32 the arrogant threw the charge back at those who had followed them: bal kuntum mujrimin, no, you were criminals. Here the weak answer with the same small word. Bal makru l-layli wa n-nahar: no, it was the plotting of night and day. At-Tabari, and Qatada as al-Qurtubi relays him, complete the sentence with the leaders' own verb. They had asked, did we turn you away? The answer comes, your plotting turned us away. The reflection on 34:31 follows the quarrel to this point; this one stays with the reply.",
+            "bn": "৩৪:৩২ আয়াতে দাম্ভিকরা অভিযোগটা ফিরিয়ে দিয়েছিল তাদেরই অনুসারীদের দিকে: বাল কুনতুম মুজরিমীন, বরং তোমরাই ছিলে অপরাধী। এখানে দুর্বলরা জবাব দেয় সেই একই ছোট্ট শব্দ দিয়ে। বাল মাকরুল লাইলি ওয়ান নাহার: বরং এ ছিল রাত-দিনের চক্রান্ত। বাক্যটা পুরো করতে গিয়ে তাবারী নেতাদের মুখের ক্রিয়াটাই ফিরিয়ে আনেন। কুরতুবীর উদ্ধৃতিতে কাতাদাও তা-ই করেন। নেতারা জানতে চেয়েছিল, আমরা কি তোমাদের ফিরিয়ে রেখেছিলাম? জবাব আসে, তোমাদের চক্রান্তই আমাদের ফিরিয়ে রেখেছিল। ৩৪:৩১ আয়াতের আলোচনা ঝগড়াটাকে এ পর্যন্ত নিয়ে এসেছে। এখানে আমরা থামব এই জবাবটার কাছে।"
+          },
+          {
+            "en": "At-Tabari is careful about who is speaking. The weak here are themselves among those who disbelieved in Allah; in the world they were followers of their chiefs in misguidance, and the arrogant were chiefs over them in it. So nobody in this exchange denies the disbelief. They dispute only where it came from. The reply also leaves the leaders' strongest point untouched, that guidance had already come to them. The verse does not remark on that silence. A reader may.",
+            "bn": "কথা বলছে কারা, তাবারী তা পরিষ্কার করে দেন। এই দুর্বলরাও আল্লাহকে অস্বীকার করা লোকদেরই অংশ। দুনিয়াতে তারা গোমরাহির পথে সর্দারদের পেছনে চলত, আর দাম্ভিকরা ছিল সেই পথে তাদের সর্দার। তাই এ কথোপকথনে কুফরের কথা কেউ অস্বীকার করছে না। ঝগড়া শুধু এ নিয়ে যে তা এল কোথা থেকে। নেতাদের সবচেয়ে জোরালো কথাটারও কোনো জবাব এখানে নেই: হিদায়াত তো তাদের কাছে আগেই এসেছিল। আয়াত এই নীরবতা নিয়ে কিছু বলে না। তবে পাঠকের চোখে তা পড়তেই পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why the Night Is Accused",
+          "bn": "দোষ কেন রাতের নামে"
+        },
+        "p": [
+          {
+            "en": "Makr, al-Qurtubi says, is at root trickery and deceit in the speech of the Arabs. Yet nights and days trick no one, and the phrase names no trickster. Most of the commentators supply him. Ibn Zayd, in at-Tabari, has the followers say: your plotting against us in the night and the day, you great ones and chiefs, until you moved us away from the worship of Allah. Qatada reads it the same way. An-Nahhas, in al-Qurtubi, gives the sense as: your calling us to disbelief is what brought us to this.",
+            "bn": "কুরতুবী বলেন, আরবদের ভাষায় মাকর শব্দের মূলে আছে ছলচাতুরী আর ধোঁকা। কিন্তু রাত বা দিন তো কাউকে ধোঁকা দেয় না, আর ধোঁকাবাজ কে, বাক্যে তার নামও নেই। বেশির ভাগ তাফসীরকার সেই নামটা বসিয়ে দেন। তাবারীর আনা বর্ণনায় ইবন যায়দ অনুসারীদের কথাটা বলেন এভাবে: হে বড় বড় লোক, হে সর্দারেরা, রাতে-দিনে তোমরা আমাদের সঙ্গে চক্রান্ত করেছ, শেষে আল্লাহর ইবাদত থেকেই আমাদের সরিয়ে দিয়েছ। কাতাদাও একইভাবে বোঝেন। কুরতুবীর কিতাবে নাহহাস অর্থটা দেন এই: তোমরা আমাদের কুফরের দিকে ডেকেছ, সেটাই আমাদের এ পর্যন্ত এনেছে।"
+          },
+          {
+            "en": "At-Tabari explains the wording as a freedom the Arabs allow themselves when the meaning is known: a quality is moved from its owner to something else. They tell a man, your day fasts and your night stands in prayer, though it is he who fasts and stands. He supports it with half a line of verse, which al-Qurtubi quotes in full and names as Jarir's. The poet tells Umm Ghaylan that she blamed them for travelling by night while she slept, and that the night of the riding beasts is no sleeper. The riders are awake, so the night is called awake.",
+            "bn": "এমন বলার ধরনটা তাবারী বুঝিয়ে দেন। অর্থ জানা থাকলে আরবরা কথায় এটুকু স্বাধীনতা নেয়, একজনের গুণ সরিয়ে অন্য কিছুর গায়ে বসায়। কাউকে তারা বলে, তোমার দিন রোজা রাখে, তোমার রাত নামাজে দাঁড়ায়। অথচ রোজা রাখে মানুষটাই, দাঁড়ায়ও সে। প্রমাণ হিসেবে তিনি আনেন কবিতার আধখানা চরণ। কুরতুবী পুরো চরণটা দেন, আর জানান, কবি জারীর। কবি উম্মু গাইলানকে বলছেন: রাতের সফরের জন্য তুমি আমাদের দোষ দিলে, অথচ নিজে ঘুমিয়ে রইলে। সওয়ারি উটের রাত তো ঘুমায় না। জেগে থাকে আরোহীরা, তাই রাতকেই বলা হলো জাগ্রত।"
+          },
+          {
+            "en": "Al-Qurtubi's text adds a parallel from the Qur'an. In 71:4 the term is called Allah's term; elsewhere, as in 7:34, it is their term, because it is theirs to meet. A thing can be named after more than its maker. So the plotting belongs to the people who did it, and it is named after the night and the day because those are where it happened. What the figure adds, on our reading, is extent. The followers point to no single order on no single day. They say it filled all the time they had.",
+            "bn": "কুরতুবীর কিতাবে কুরআন থেকেই এর একটা নজির আছে। ৭১:৪ আয়াতে নির্ধারিত সময়টাকে বলা হয়েছে আল্লাহর সময়। আবার অন্যখানে, যেমন ৭:৩৪ আয়াতে, সেটাই তাদের সময়, কারণ মেয়াদটা তাদেরই। কোনো জিনিসের নাম তাই শুধু তার কর্তার সঙ্গেই জুড়তে হবে, এমন নয়। চক্রান্ত করেছে মানুষ, কিন্তু ঘটেছে রাতে আর দিনে, তাই নাম হয়েছে রাত-দিনের চক্রান্ত। আমাদের পাঠে, এভাবে বলায় ব্যাপ্তিটা ধরা পড়ে। অনুসারীরা কোনো বিশেষ দিনের বিশেষ হুকুমের দিকে আঙুল তুলছে না। তারা বলছে, তাদের গোটা সময়টাই এতে ভরা ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Days Simply Pass",
+          "bn": "দিন যখন শুধু কেটে যায়"
+        },
+        "p": [
+          {
+            "en": "A second account looks at the night and the day themselves. After giving his own view, at-Tabari relays with his chain from Sa'id ibn Jubayr that the phrase means the passing of night and day. Al-Qurtubi records it from him with a few words more: the passing of night and day over them, so they grew heedless. No plotter appears in this version. The days go by and attention wears thin.",
+            "bn": "আরেকটি ব্যাখ্যা তাকায় খোদ রাত আর দিনের দিকে। তাবারী নিজের মত দেওয়ার পর সনদসহ সাঈদ ইবন জুবাইরের কথা আনেন: এর অর্থ রাত-দিনের বয়ে যাওয়া। কুরতুবী তাঁর থেকেই আরেকটু বেশি শোনান: রাত আর দিন তাদের উপর দিয়ে বয়ে গেছে, আর তারা গাফেল হয়ে পড়েছে। এ ব্যাখ্যায় কোনো চক্রান্তকারী নেই। দিন কেটে যায়, আর মনোযোগ একটু একটু করে ক্ষয়ে আসে।"
+          },
+          {
+            "en": "Al-Baghawi and al-Qurtubi add a related wording under it is said, without naming who held it. Al-Baghawi has long safety and long hope in the night and the day; al-Qurtubi has long safety alone. Both set beside it the words of 57:16 about earlier people over whom a long span passed, and al-Baghawi carries the quotation on to its result, that their hearts hardened. That verse has its own reflection. The thought we take from it here is that safety, when it lasts, can be mistaken for approval.",
+            "bn": "বাগাভী আর কুরতুবী কাছাকাছি আরেকটা কথা আনেন 'বলা হয়' বলে, কার মত তা জানান না। বাগাভীর ভাষায়, রাত-দিনের চক্রান্ত মানে তাতে দীর্ঘ নিরাপত্তা আর দীর্ঘ আশা। কুরতুবী বলেন শুধু দীর্ঘ নিরাপত্তার কথা। দুজনেই পাশে রাখেন ৫৭:১৬ আয়াতের কথা, যেখানে আগের যুগের লোকদের উপর দিয়ে লম্বা সময় পেরিয়ে গিয়েছিল। বাগাভী উদ্ধৃতিটা টেনে নেন ফল পর্যন্ত: তাদের অন্তর শক্ত হয়ে গেল। সে আয়াতের আলাদা আলোচনা আছে। এখানে আমরা তা থেকে এটুকু নিচ্ছি: নিরাপত্তা অনেক দিন টিকলে মানুষ সেটাকেই সম্মতি ভেবে বসতে পারে।"
+          },
+          {
+            "en": "The texts read here do not force these into one meaning. At-Tabari argues for the first, and al-Baghawi opens with it. Set side by side, though, they describe two ways a person is carried off without noticing: by voices that do not stop, and by time that does not seem to run out. The first leaves someone to blame. The second leaves no one, which may be why it is harder to see in oneself.",
+            "bn": "এখানে পড়া তাফসীরগুলো দুই ব্যাখ্যাকে জোর করে একটি অর্থে মেলায় না। তাবারী যুক্তি দেন প্রথমটির পক্ষে, বাগাভীও শুরু করেন সেটি দিয়েই। তবে পাশাপাশি রাখলে দেখা যায়, টের না পেয়ে মানুষ ভেসে যায় দুই ভাবে। কখনো এমন কণ্ঠে, যা থামে না। কখনো এমন সময়ে, যা ফুরাবে বলে মনে হয় না। প্রথমটায় দোষ দেওয়ার মতো কেউ থাকে। দ্বিতীয়টায় কেউ থাকে না। হয়তো এ কারণেই নিজের ভেতরে সেটা ধরা বেশি কঠিন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wrong Praised, Truth Run Down",
+          "bn": "মন্দের প্রশংসা, সত্যের নিন্দা"
+        },
+        "p": [
+          {
+            "en": "What did the plotting consist of? As-Sa'di answers in the followers' voice, and the answer has two halves. You made disbelief look good to us, called us to it, and said it was the truth. And you attacked the truth, made it look ugly, and claimed it was falsehood. Your scheming did not let up, he has them say, until you had led us astray. Neither half is a blow or a chain. Praise for one thing and contempt for another, kept up long enough, did the work.",
+            "bn": "সেই চক্রান্তে ছিলটা কী? সা'দী উত্তর দেন অনুসারীদের জবানিতে, আর উত্তরের দুটি ভাগ। একদিকে তোমরা কুফরকে আমাদের চোখে সুন্দর করে তুলতে, তার দিকে ডাকতে, বলতে এটাই হক। অন্যদিকে হককে আক্রমণ করতে, কুৎসিত করে দেখাতে, দাবি করতে সেটাই বাতিল। তাঁর ভাষায় তারা বলছে, আমাদের পথ থেকে সরিয়ে না দেওয়া পর্যন্ত তোমাদের ফন্দি থামেনি। এর কোনো ভাগেই মারধর নেই, শিকলও নেই। একটা জিনিসের প্রশংসা আর আরেকটার নিন্দা, অনেক দিন ধরে চলতে থাকায় কাজটা হয়ে গেছে।"
+          },
+          {
+            "en": "In Ibn Kathir's wording, the followers remember assurances. You deceived us and raised our hopes, they say, and told us that we were on guidance and had hold of something, and now all of it proves false. That detail deserves a pause, since someone told he has already arrived does not ask the way. Sufyan ath-Thawri, in al-Qurtubi, glosses the plotting with the plainest word of all: your work in the night and the day. The verse itself ends on that root, with what they used to do. The link is ours, not his.",
+            "bn": "ইবন কাসীরের বর্ণনায় অনুসারীদের মনে পড়ে আশ্বাসের কথা। তোমরা আমাদের ধোঁকা দিয়েছ, আশা দেখিয়েছ, তারা বলে। বলেছ আমরা হিদায়াতের উপরেই আছি, আমাদের হাতে শক্ত কিছু আছে। এখন দেখা যাচ্ছে সবই মিথ্যা। কথাটার সামনে একটু থামা দরকার, কারণ যাকে বলা হয় তুমি পৌঁছে গেছ, সে আর পথ জিজ্ঞেস করে না। কুরতুবীর কিতাবে সুফিয়ান সাওরী চক্রান্তের অর্থ দেন সবচেয়ে সাদামাটা শব্দে: রাতে আর দিনে তোমাদের আমল। আয়াতও শেষ হয় সেই একই মূলের শব্দে, তারা যা করত। এ যোগসূত্র আমাদের, তাঁর নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ordered by You, Done by Us",
+          "bn": "হুকুম তোমাদের, কাজ আমাদের"
+        },
+        "p": [
+          {
+            "en": "Idh ta'murunana an nakfura bi-llahi wa naj'ala lahu andada: when you ordered us to disbelieve in Allah and set up equals to Him. At-Tabari explains andad as likes and counterparts in worship and divinity, and relays from Qatada the word partners. Al-Qurtubi quotes Muhammad ibn Yazid: so-and-so is the nidd of so-and-so means that he is his like. The word is studied under 2:22, and the grammar of the ordering under 26:98.",
+            "bn": "ইয তা'মুরূনানা আন নাকফুরা বিল্লাহি ওয়া নাজ'আলা লাহূ আন্দাদা: যখন তোমরা আমাদের হুকুম দিতে আল্লাহকে অস্বীকার করতে আর তাঁর সমকক্ষ দাঁড় করাতে। তাবারী আন্দাদের অর্থ করেন ইবাদতে ও ইলাহ হওয়ায় তাঁর মতো আর তাঁর সদৃশ, আর কাতাদা থেকে আনেন 'শরীক' শব্দটি। কুরতুবী মুহাম্মাদ ইবন ইয়াযীদের কথা উদ্ধৃত করেন: অমুক অমুকের নিদ্দ, মানে সে তারই মতো। শব্দটির আলোচনা আছে ২:২২ আয়াতে, আর হুকুম দেওয়ার ক্রিয়াটির ব্যাকরণ ২৬:৯৮ আয়াতে।"
+          },
+          {
+            "en": "Ordering is a strong verb, and some commentators choose gentler ones when they explain it. As-Sa'di writes that you call us to it; the Muyassar, that you used to ask it of us. None of them says why. Look also at who acts in the rest of the clause: that we disbelieve, that we set up. The order may have come from the chiefs, but in the followers' own sentence the disbelieving is done by us. On our reading, the plea carries its answer inside it.",
+            "bn": "হুকুম দেওয়া কথাটা বেশ জোরালো। ব্যাখ্যা করতে গিয়ে কোনো কোনো তাফসীরকার তাই নরম শব্দ বেছে নেন। সা'দী লেখেন, তোমরা আমাদের সেদিকে ডাকতে। মুয়াসসার লেখে, তোমরা আমাদের কাছে তা চাইতে। কেন এই শব্দ, তা কেউ বলেননি। এবার দেখুন, বাক্যের বাকি অংশে কাজটা করছে কে: আমরা যেন অস্বীকার করি, আমরা যেন সমকক্ষ দাঁড় করাই। হুকুম হয়তো সর্দারদের, কিন্তু অনুসারীদের নিজেদের বাক্যেই কুফরটা করছে 'আমরা'। আমাদের পাঠে, এ অজুহাতের জবাব লুকিয়ে আছে তার নিজের ভেতরেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Regret Both Sides Share",
+          "bn": "যে অনুতাপে দুই দলই এক"
+        },
+        "p": [
+          {
+            "en": "Wa asarru n-nadamata lamma ra'awu l-'adhab: and they kept their regret within, or let it show, when they saw the punishment. The same clause stands in 10:54, and the reflection there sets out the dispute over the verb. There at-Tabari spoke of chiefs hiding regret from their followers. Here Ibn Kathir gives it to all of them, masters and followers, each sorry for what he had done, and the Muyassar gives it to each of the two groups.",
+            "bn": "ওয়া আসাররুন নাদামাতা লাম্মা রাআউল 'আযাব: শাস্তি দেখে তারা অনুতাপ মনে চেপে রাখল, অথবা প্রকাশ করে ফেলল। হুবহু এ কথাটাই আছে ১০:৫৪ আয়াতে, আর ক্রিয়াটি নিয়ে মতভেদ সেখানকার আলোচনায় এসেছে। সেখানে তাবারী বলেছিলেন, সর্দাররা অনুসারীদের কাছ থেকে অনুতাপ লুকাবে। এখানে ইবন কাসীর অনুতাপ দেন সবাইকেই, কর্তা আর অনুসারী, প্রত্যেকে নিজের করা কাজের জন্য অনুতপ্ত। মুয়াসসারও বলে, দুই দলের প্রত্যেকেই।"
+          },
+          {
+            "en": "Al-Qurtubi's list for this verse has two entries that suit a quarrel. In one, they spoke of their regret among themselves and did not say it aloud, as 20:62 and 21:3 speak of private talk; Qatada, in at-Tabari, says much the same with a single word, baynahum, between them. In the other, for those who take the verb as showing, what they showed was the cry of 26:102: if only we had another turn, and could be among the believers.",
+            "bn": "এ আয়াতে কুরতুবী যে মতগুলো জড়ো করেন, তার দুটি ঝগড়ার দৃশ্যের সঙ্গে বেশ মেলে। একটি মতে, অনুতাপের কথা তারা বলাবলি করবে নিজেদের মধ্যে, জোর গলায় নয়, যেমন গোপন পরামর্শের কথা আছে ২০:৬২ ও ২১:৩ আয়াতে। তাবারীর আনা কাতাদার ব্যাখ্যাও একটি শব্দে প্রায় একই কথা বলে: বাইনাহুম, নিজেদের মধ্যে। অন্য মতটি তাদের, যারা ক্রিয়াটির অর্থ করেন প্রকাশ করা। তাদের কাছে সেই প্রকাশ হলো ২৬:১০২ আয়াতের আর্তি: আরেকবার যদি ফিরতে পারতাম, তাহলে মু'মিনদের দলে থাকতাম।"
+          },
+          {
+            "en": "As-Sa'di arranges it as a sequence. First the arguing falls away, for each now knows that he did wrong and has earned this. The regret is complete, but it stays secret, because to speak would be to confess against himself and be disgraced. Then, at some of the standings of that Day and on entering the Fire, they say it openly. He cites the wrongdoer of 25:27 and 25:28, who wishes he had never taken so-and-so for a friend, and the admission in 67:10 and 67:11.",
+            "bn": "সা'দী একে সাজান ধাপে ধাপে। প্রথমে তর্ক থেমে যায়, কারণ প্রত্যেকে এখন জানে, যুলম সে নিজেই করেছে, এ শাস্তি তার পাওনা। অনুতাপে মন ভরে ওঠে, তবু সে চেপে রাখে। মুখ খুললেই তো নিজের বিরুদ্ধে স্বীকারোক্তি, আর তাতে অপমান। এরপর কিয়ামতের কোনো কোনো পর্যায়ে, আর জাহান্নামে ঢোকার সময়, তারা সেটা প্রকাশ্যেই বলে। তিনি আনেন ২৫:২৭ ও ২৫:২৮ আয়াতের সেই যালিমের কথা, যে আফসোস করে, অমুককে যদি বন্ধু না বানাতাম। আর আনেন ৬৭:১০ ও ৬৭:১১ আয়াতের স্বীকারোক্তি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Repaid for Their Own Work",
+          "bn": "প্রতিফল যার যার কাজের"
+        },
+        "p": [
+          {
+            "en": "Then Allah says that He puts collars on the necks of those who disbelieved. Aghlal is the plural of ghull; at-Tabari and Ibn Kathir describe hands bound up to the neck. Whose necks? Al-Baghawi answers, followers and followed together, and al-Qurtubi gives this first. He also relays, as something said, that the sentence on regret is complete and a new one begins about the rest of the disbelievers. Both stand. When a saying about these chains was repeated to Abu Sulayman ad-Darani, Ibn Kathir relates, he wept.",
+            "bn": "এরপর আল্লাহ বলেন, যারা কুফরি করেছে তিনি তাদের গলায় বেড়ি পরাবেন। আগলাল হলো গুল্ল শব্দের বহুবচন। তাবারী ও ইবন কাসীরের বর্ণনায়, হাত বাঁধা থাকবে গলার সঙ্গে। কাদের গলা? বাগাভীর উত্তর, অনুসারী আর যাদের অনুসরণ করা হয়েছে, সবার। কুরতুবীও প্রথমে এটাই বলেন। তিনি 'বলা হয়' বলে আরেকটা মতও আনেন: অনুতাপের কথা আগের বাক্যেই শেষ, এখান থেকে বাকি কাফিরদের নিয়ে নতুন বাক্য শুরু। দুটি মতই থাকল। ইবন কাসীর জানান, এসব শিকল নিয়ে একটি উক্তি আবু সুলাইমান দারানীকে শোনানো হলে তিনি কেঁদে ফেলেন।"
+          },
+          {
+            "en": "The last words are a question: are they repaid except for what they used to do? At-Tabari says that Allah does this to them only as the return for the evil deeds they did in the world. Ibn Kathir divides the return, to the leaders according to them and to the followers according to them. Notice what the verse leaves alone. It never says the plotting did not happen. The leaders' part is counted to the leaders, the followers' part to the followers, and the plea moves nothing from one side to the other.",
+            "bn": "আয়াতের শেষ কথাটি এক প্রশ্ন: তারা যা করত, তার বাইরে কি তাদের কোনো প্রতিফল দেওয়া হবে? তাবারী বলেন, দুনিয়াতে তারা যেসব মন্দ কাজ করত, আল্লাহ শুধু তারই বদলা দেন। ইবন কাসীর এই বদলা ভাগ করে দেখান: নেতাদের জন্য নেতাদের হিসাবে, অনুসারীদের জন্য অনুসারীদের হিসাবে। একটা জিনিস খেয়াল করুন। চক্রান্ত হয়নি, এমন কথা আয়াত কোথাও বলে না। নেতাদের অংশ লেখা হয় নেতাদের নামে, অনুসারীদের অংশ অনুসারীদের নামে। অজুহাত দিয়ে এক পাশের কিছুই অন্য পাশে সরানো যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Ours to Assign",
+          "bn": "ভূমিকা বণ্টন আমাদের কাজ নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes leaders, followers and disbelievers as the text describes them, on a Day when Allah alone judges. It licenses nothing against any living person or community. It gives no one the right to point at somebody today and call him the plotter, or to tell a person who was misled that these collars are his. The Muyassar draws from it a stern warning against following those who call to misguidance, and a warning belongs first to whoever is hearing it.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি নেতা, অনুসারী আর কাফিরদের কথা বলে ঠিক যেভাবে পাঠে আছে, এমন এক দিনের দৃশ্যে, যেদিন বিচার শুধু আল্লাহর। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। আজ কারও দিকে আঙুল তুলে তাকে চক্রান্তকারী বলার অধিকার কেউ এখান থেকে পায় না। যে মানুষ কারও কথায় ভুল পথে গেছে, তাকে এ কথা বলার অধিকারও নয় যে এই বেড়ি তারই। গোমরাহির দিকে যারা ডাকে তাদের পেছনে চলা নিয়ে মুয়াসসার এ আয়াত থেকে কঠিন সতর্কবার্তা নেয়। আর সতর্কবার্তা সবার আগে তারই জন্য, যে তা শুনছে।"
+          },
+          {
+            "en": "As-Sa'di weighs what the quarrel gained them: nothing, except that each side disowned the other, and a great regret. That is reason enough not to carry it on here, on either side's behalf. The commentaries read here attach no sound hadith to this verse and give no occasion for its revelation. What can be said here comes from the verse's own words and from what the commentators make of them.",
+            "bn": "সা'দী দেখান, এ ঝগড়ায় তাদের লাভ হলো কী: কিছুই না, শুধু একে অন্যের সঙ্গে সম্পর্ক অস্বীকার করা, আর বিরাট এক অনুতাপ। কোনো এক পক্ষের হয়ে সে ঝগড়া এখানে টেনে না চলার জন্য এটুকু কারণই যথেষ্ট। এখানে পড়া তাফসীরগুলো এ আয়াতের সঙ্গে কোনো সহীহ হাদীস জোড়ে না, নাযিলের কোনো প্রেক্ষাপটও দেয় না। এ আলোচনার ভিত্তি তাই আয়াতের নিজের শব্দ, আর তাফসীরকারেরা তা থেকে যা বুঝেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Hours, Used Well",
+          "bn": "সেই রাত-দিনই, ভালো কাজে"
+        },
+        "p": [
+          {
+            "en": "The Qur'an uses this pair of words for better things too. In 71:5 Nuh (AS) tells his Lord that he called his people night and day. In 25:62 Allah made the night and the day follow one another for whoever wishes to remember or to give thanks. The commentators read here do not bring these beside our verse; we do. The hours are the same. What fills them, again and again, can wear a heart down or wake it.",
+            "bn": "রাত আর দিনের এই জোড়া কুরআনে ভালো কাজের কথাতেও এসেছে। ৭১:৫ আয়াতে নূহ (আঃ) তাঁর রবকে বলেন, তিনি তাঁর জাতিকে রাত-দিন ডেকেছেন। ২৫:৬২ আয়াতে আল্লাহ রাত আর দিনকে একের পর এক আসতে দিয়েছেন তার জন্য, যে স্মরণ করতে চায় বা শোকর করতে চায়। এখানে পড়া তাফসীরকারেরা আয়াতগুলোকে পাশাপাশি আনেননি, আনছি আমরা। সময় সেই একই। বারবার যা দিয়ে তা ভরা হয়, তাতেই অন্তর ক্ষয়ে যেতে পারে, আবার জেগেও উঠতে পারে।"
+          },
+          {
+            "en": "So the useful question is what is being repeated to me. Which words reach me last at night and first in the morning, and do they make a wrong look pretty or a duty look foolish? Has a long quiet stretch persuaded me that nothing is being asked? And if others listen to me, a child, a student, a friend, what do my own repeated words make easy for them? A verse recited at night and thought about by day is repetition too, and it can begin tonight.",
+            "bn": "কাজের প্রশ্নটা তাই এই: আমার কানে বারবার কী আসছে? রাতে সবার শেষে আর সকালে সবার আগে কোন কথাগুলো আমার কাছে পৌঁছায়? সেগুলো কি অন্যায়কে সুন্দর করে তোলে, নাকি কোনো ফরজ কাজকে হাস্যকর করে দেখায়? অনেক দিনের নিশ্চিন্ত জীবন কি আমাকে বুঝিয়ে ফেলেছে যে আমার কাছে কিছুই চাওয়া হচ্ছে না? সন্তান, ছাত্র বা বন্ধু, আমার কথা যারা শোনে, আমার বারবার বলা কথা তাদের জন্য কোন পথ সহজ করে দিচ্ছে? রাতে তিলাওয়াত করা একটি আয়াত নিয়ে দিনে ভাবা, সেটাও তো বারবার ফিরে আসা কথা। তার শুরু আজ রাতেই হতে পারে।"
+          }
+        ]
+      }
+    ]
+  },
   "34:34": {
     "sections": [
       {

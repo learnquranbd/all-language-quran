@@ -64093,6 +64093,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Weigh a sentence for truth before you use it to hurt; angry words cannot change who someone is, and Allah pardons the one who owns the wrong and turns back.",
     "lessonBn": "কাউকে আঘাত করার আগে কথাটা সত্য কি না যাচাই করুন। রাগের কথায় কারও পরিচয় বদলায় না, আর যে নিজের অন্যায় মেনে নিয়ে ফিরে আসে, আল্লাহ তাকে মাফ করেন।"
+  },
+  "34:33": {
+    "reflectionEn": "Two groups who walked the same road now stand and trade blame. You were the criminals, say the ones who led. No, say the ones who followed, it was the scheming of night and day. They are not describing a single terrible order. They describe something that went on, morning and evening, until wrong sounded like sense and truth sounded like a mistake. That is how most of us are moved, by what keeps being repeated. Yet the plea does not close their account. The verse ends by asking whether anyone is repaid except for what he used to do. So I ask what my own nights and days are quietly teaching me, and whose voice I let speak through them.",
+    "reflectionBn": "একই পথে হেঁটেছিল দুই দল, এখন দাঁড়িয়ে একে অন্যকে দোষ দিচ্ছে। যারা নেতৃত্ব দিয়েছিল তারা বলে, অপরাধী তো তোমরাই। যারা পেছনে চলেছিল তারা বলে, না, এ ছিল রাত-দিনের চক্রান্ত। কোনো একদিনের ভয়ংকর হুকুমের কথা তারা বলছে না। বলছে এমন কিছুর কথা, যা সকাল-সন্ধ্যা চলতেই থেকেছে, যতক্ষণ না অন্যায়টাই যুক্তির কথা মনে হয়েছে আর সত্যকে মনে হয়েছে ভুল। আমরা বেশির ভাগ মানুষ এভাবেই বদলাই, বারবার শোনা কথায়। তবু এ অজুহাতে তাদের হিসাব চুকে যায় না। আয়াত শেষ হয় এক প্রশ্নে: মানুষ যা করত, তার বাইরে কি কিছুর প্রতিফল পায়? তাই নিজেকে জিজ্ঞেস করি, আমার রাত আর দিনগুলো চুপচাপ আমাকে কী শেখাচ্ছে? তার ভেতর দিয়ে কার কণ্ঠকে আমি কথা বলতে দিচ্ছি?",
+    "pointsEn": [
+      "What do I hear so often that I have stopped asking whether it is true?",
+      "Which wrong looks smaller to me now than it did a few years ago, and what made it shrink?",
+      "Has a long stretch of ease begun to feel like proof that all is well between me and my Lord?",
+      "When I explain my mistakes, how quickly do I reach the name of the person who talked me into them?",
+      "What do the people who listen to me hear from me again and again, and where is it leading them?"
+    ],
+    "pointsBn": [
+      "কোন কথাটা এত বেশি শুনি যে সেটা সত্য কি না, সে প্রশ্ন করাই ছেড়ে দিয়েছি?",
+      "কোন অন্যায়টা কয়েক বছর আগের চেয়ে এখন আমার চোখে ছোট লাগে? কীসে সেটা ছোট হয়ে গেল?",
+      "অনেক দিনের আরাম দেখে কি আমি ধরে নিচ্ছি, রবের সঙ্গে আমার সম্পর্ক ঠিকঠাকই আছে?",
+      "নিজের ভুলের ব্যাখ্যা দিতে গিয়ে কত তাড়াতাড়ি আমি সেই মানুষটার নামে পৌঁছে যাই, যে আমাকে বুঝিয়েছিল?",
+      "যারা আমার কথা শোনে, তারা বারবার আমার মুখে কী শুনছে? সে কথা তাদের কোথায় নিয়ে যাচ্ছে?"
+    ],
+    "lessonEn": "What is repeated to you night and day shapes you, so choose what you keep listening to; on that Day, saying others persuaded you will not carry your deeds for you.",
+    "lessonBn": "রাত-দিন যা শোনেন, তা-ই আপনাকে গড়ে তোলে, তাই কোন কথা শুনতে থাকবেন তা বেছে নিন। সেদিন অন্যের প্ররোচনার কথা বললেও নিজের আমলের ভার নিজেকেই বইতে হবে।"
   }
 };
 
