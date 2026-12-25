@@ -67227,6 +67227,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Those who planned to win by noise admitted how strong the Qur'an is once it is heard; give it a full, quiet hearing before anything else in your day speaks over it.",
     "lessonBn": "শোরগোল করে যারা জিততে চেয়েছিল, তারা মেনেই নিয়েছিল যে কুরআন শোনা হলে তার জোর কত। তাই দিনের অন্য আওয়াজ এসে চাপা দেওয়ার আগে চুপ করে, পুরো মন দিয়ে কুরআন শুনুন।"
+  },
+  "49:4": {
+    "reflectionEn": "He is at home. Some people are standing outside his rooms, and they cannot wait, so they call out to him, loudly, over the wall. Allah says that most of them do not understand. Not all: most. And what was missing was not cleverness. It was the good manners that come from knowing whom you are calling. Perhaps their need was real. Needs usually are. I know that hurry: ringing again because the first call went unanswered, standing at a door full of my own trouble, forgetting that the person inside may be tired too. The next verse says that waiting would have been better for them, and then that Allah forgives. When I need someone, what does my waiting look like?",
+    "reflectionBn": "তিনি ঘরে। তাঁর কামরার বাইরে কিছু মানুষ দাঁড়িয়ে। তাদের তর সইছে না, তাই দেয়ালের ওপাশ থেকে উঁচু গলায় তাঁকে ডাকছে। আল্লাহ বলেন, তাদের বেশির ভাগই বোঝে না। সবাই নয়, বেশির ভাগ। যা ছিল না, তা বুদ্ধির ধার নয়। ছিল না সেই আদব, যা আসে কাকে ডাকছি তা জানা থেকে। দরকারটা হয়তো সত্যিই ছিল। দরকার তো সত্যিই হয়। এই তাড়া আমারও চেনা: একবার কল ধরেনি বলে আবার কল দেওয়া, নিজের কষ্ট নিয়ে কারও দরজায় দাঁড়িয়ে ভুলে যাওয়া যে ভেতরের মানুষটিও ক্লান্ত হতে পারেন। পরের আয়াত বলে, অপেক্ষা করলে তাদের জন্য ভালো হতো। তারপর বলে, আল্লাহ ক্ষমা করেন। কাউকে যখন আমার দরকার হয়, আমার অপেক্ষাটা তখন কেমন দেখায়?",
+    "pointsEn": [
+      "When someone does not answer me straight away, what do I do in the next five minutes?",
+      "Whose rest do I interrupt most easily, and have I ever asked whether the hour suits them?",
+      "How do I speak of the Prophet ﷺ when I am in a hurry: with care, or as if his name were any other name?",
+      "Is there someone I have written off as rough or ignorant who was simply never taught, and could I teach kindly?",
+      "What need am I carrying to Allah now, and am I waiting for the answer with good manners?"
+    ],
+    "pointsBn": [
+      "কেউ সঙ্গে সঙ্গে সাড়া না দিলে পরের পাঁচ মিনিটে আমি কী করি?",
+      "কার বিশ্রামে আমি সবচেয়ে সহজে ব্যাঘাত ঘটাই? সময়টা তাঁর জন্য সুবিধার কি না, কখনো কি জিজ্ঞেস করেছি?",
+      "তাড়াহুড়োর মধ্যে নবী ﷺ-এর কথা আমি কীভাবে বলি? যত্ন নিয়ে, নাকি আর দশটা নামের মতো করে?",
+      "এমন কেউ কি আছে যাকে আমি রুক্ষ বা মূর্খ ভেবে বাদ দিয়েছি, অথচ তাকে কেউ কখনো শেখায়ইনি? আমি কি নরমভাবে শেখাতে পারি?",
+      "এই মুহূর্তে কোন দরকার নিয়ে আমি আল্লাহর কাছে দাঁড়িয়ে আছি? উত্তরের অপেক্ষাটা কি আদবের সঙ্গে করছি?"
+    ],
+    "lessonEn": "Let good manners be the sign of your understanding: honour the Messenger ﷺ, and when you need someone, wait with patience instead of calling them out.",
+    "lessonBn": "আপনার আদবই হোক আপনার বুঝের চিহ্ন: রাসূল ﷺ-কে সম্মান করুন, আর কাউকে দরকার হলে ডাকাডাকি না করে সবরের সঙ্গে অপেক্ষা করুন।"
   }
 };
 

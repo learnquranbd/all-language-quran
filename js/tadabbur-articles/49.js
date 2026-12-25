@@ -443,6 +443,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "49:4": {
+    "sections": [
+      {
+        "h": {
+          "en": "Outside the Wall, Calling",
+          "bn": "দেয়ালের বাইরে থেকে ডাক"
+        },
+        "p": [
+          {
+            "en": "The two verses before this one were about people in the company of the Messenger ﷺ: the voice kept below his in 49:2, the lowered voice praised in 49:3. This verse goes outside. He is at home, in one of his private rooms, and some people are standing beyond the wall, calling to him. Ma'arif al-Qur'an, taking 49:4 and 49:5 together, counts it as a third etiquette towards him: when he is in his house, he is not to be called from outside it.",
+            "bn": "আগের দুই আয়াত, ৪৯:২ আর ৪৯:৩, ছিল তাঁদের কথা, যাঁরা রাসূলুল্লাহ ﷺ-এর সামনে থাকতেন। একটিতে তাঁর আওয়াজের উপর আওয়াজ তুলতে মানা, অন্যটিতে নিচু গলার প্রশংসা। এ আয়াত ঘরের বাইরে চলে আসে। তিনি আছেন নিজের ঘরে, একান্ত কামরায়। দেয়ালের ওপাশে দাঁড়িয়ে কিছু মানুষ তাঁকে ডাকছে। মাআরিফুল কুরআন ৪৯:৪ আর ৪৯:৫ একসঙ্গে আলোচনা করে, আর একে তাঁর প্রতি আদবের তৃতীয় শিক্ষা হিসেবে গোনে: তিনি ঘরে থাকলে বাইরে থেকে তাঁকে ডাকা যাবে না।"
+          },
+          {
+            "en": "Inna lladhina yunadunaka min wara'i l-hujurati aktharuhum la ya'qilun: those who call you from behind the rooms, most of them do not understand. The Arabic is nine words, and none of them is a name. In 49:2 the believers were addressed directly, O you who have believed. Here Allah speaks to His Messenger ﷺ about the callers; they are spoken of, not spoken to. The verse tells us only what they did, and what most of them lacked.",
+            "bn": "ইন্নাল্লাযীনা ইউনাদূনাকা মিন ওয়ারাইল হুজুরাতি আকসারুহুম লা ইয়া'কিলূন: যারা কামরাগুলোর পেছন থেকে আপনাকে ডাকে, তাদের বেশির ভাগই বোঝে না। আরবিতে নয়টি শব্দ, তার মধ্যে কারও নাম নেই। ৪৯:২-এ ডাক ছিল সরাসরি মুমিনদের প্রতি: হে ঈমানদারগণ। এখানে আল্লাহ তাঁর রাসূল ﷺ-কে বলছেন ওই মানুষগুলোর কথা। কথাটা তাদের নিয়ে, তাদের উদ্দেশে নয়। আয়াত জানায় শুধু তারা কী করেছিল, আর বেশির ভাগের মধ্যে কীসের অভাব ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Come Out to Us",
+          "bn": "আমাদের কাছে বেরিয়ে আসুন"
+        },
+        "p": [
+          {
+            "en": "Yunadunaka: they call you. The Muyassar adds how, bi-sawtin murtafi', with a raised voice, and that ties this verse to the raised voices of 49:2. As-Sa'di fills in the scene. They had come as a delegation to the Messenger of Allah ﷺ and found him in his house, in the rooms of his wives. They did not wait with patience and good manners until he came out. They called him by his name, twice over, and what they meant by it was: come out to us.",
+            "bn": "ইউনাদূনাকা: তারা আপনাকে ডাকে। কীভাবে ডাকে, মুয়াসসার তা যোগ করে: বিসাওতিন মুরতাফি', উঁচু গলায়। এতে আয়াতটি ৪৯:২-এর উঁচু আওয়াজের সঙ্গে জুড়ে যায়। সা'দী দৃশ্যটা পুরো করেন। তারা প্রতিনিধি হয়ে আল্লাহর রাসূল ﷺ-এর কাছে এসেছিল। এসে দেখল, তিনি ঘরে, স্ত্রীদের কামরায়। তিনি বেরিয়ে আসা পর্যন্ত তারা সবর করল না, আদবও রাখল না। পরপর দুবার তাঁর নাম ধরে ডাকল। বলতে চাইছিল: আমাদের কাছে বেরিয়ে আসুন।"
+          },
+          {
+            "en": "Two things were out of place. The first was calling him from outside at all. The second was the bare name, which Ma'arif al-Qur'an singles out as unmannerly; how he is to be addressed is taken up at 49:2 and 24:63. Al-Qurtubi and Ma'arif add the hour: he was resting, and al-Qurtubi says it was his midday sleep. In the report al-Baghawi carries, the calling went on until it woke him.",
+            "bn": "বেমানান ছিল দুটি জিনিস। প্রথমটি বাইরে থেকে ডাকাটাই। দ্বিতীয়টি শুধু নাম ধরে ডাকা, মাআরিফুল কুরআন যাকে আলাদা করে অশোভন বলে। তাঁকে কীভাবে সম্বোধন করতে হয়, সে আলোচনা আছে ৪৯:২ ও ২৪:৬৩ আয়াতে। সময়টার কথা বলেন কুরতুবী, মাআরিফুল কুরআনও: তিনি তখন বিশ্রামে ছিলেন। কুরতুবীর ভাষায় সেটা দুপুরের ঘুম। বাগাভীর আনা বর্ণনায় ডাকাডাকি চলেছিল তাঁর ঘুম ভাঙা পর্যন্ত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ground With a Wall Around It",
+          "bn": "দেয়াল ঘেরা এক টুকরো জমি"
+        },
+        "p": [
+          {
+            "en": "Al-hujurat, the rooms, is the word that gives the surah its name, and this is the only verse of the Qur'an in which it appears. Al-Qurtubi defines hujra as a piece of ground closed off by a wall that goes around it, and notes that a camel pen is called hujra too. Ma'arif al-Qur'an describes it as a builder would: a dwelling with four walls, made up of a courtyard and a roofed part.",
+            "bn": "আল-হুজুরাত, কামরাগুলো: এ শব্দ থেকেই সূরার নাম, আর গোটা কুরআনে শব্দটি আছে শুধু এই আয়াতে। কুরতুবীর সংজ্ঞায় হুজরা হলো এক টুকরো জমি, যাকে চারপাশ থেকে দেয়াল ঘিরে রেখেছে। তিনি জানান, উটের খোঁয়াড়কেও হুজরা বলা হয়। মাআরিফুল কুরআন জিনিসটা বোঝায় ঘর বানানোর ভাষায়: চারটি দেয়ালের বাসস্থান, যার এক ভাগ উঠান, আরেক ভাগ ছাদ দেওয়া ঘর।"
+          },
+          {
+            "en": "How the plural is built is explained in two ways. Al-Qurtubi first makes hujurat the plural of hujra; then, under the words it is said, he gives it as a plural of a plural, by way of hujar. At-Tabari and al-Baghawi take that second route. The recitation varies as well. Most readers have u on the second letter, hujurat, and Abu Ja'far has a, hujarat. Al-Baghawi calls them two forms of the language; at-Tabari prefers the first.",
+            "bn": "বহুবচনটা কীভাবে হলো, তার ব্যাখ্যা আসে দুভাবে। কুরতুবী আগে বলেন, হুজুরাত সোজা হুজরার বহুবচন। তারপর 'বলা হয়' বলে আনেন দ্বিতীয় মত: আগে হুজার, তা থেকে হুজুরাত, অর্থাৎ বহুবচনেরও বহুবচন। তাবারী আর বাগাভী এই দুটি পথের দ্বিতীয়টিতেই যান। কিরাআতেও ভিন্নতা আছে। বেশির ভাগ কারী পড়েন জীমে পেশ দিয়ে, হুজুরাত। আবু জা'ফর পড়েন যবর দিয়ে, হুজারাত। বাগাভীর কথায় দুটিই আরবদের ভাষারূপ, আর তাবারী প্রথমটিকে প্রাধান্য দেন।"
+          },
+          {
+            "en": "The root is the part that speaks to the verse. Asl al-kalima al-man', al-Qurtubi writes: the basis of the word is holding back, and whatever you have kept from being reached, you have put a bar around. So the very name of these rooms says something about them. They are ground set apart. A caller who sends his voice over the wall has gone past what the wall is for; that last step is our reflection, not al-Qurtubi's words.",
+            "bn": "আয়াতের সঙ্গে সবচেয়ে বেশি কথা বলে শব্দটার মূল। কুরতুবী লেখেন, আসলুল কালিমাতিল মান': এ শব্দের গোড়ার অর্থ আটকে রাখা। যে জিনিসের কাছে পৌঁছানো আপনি ঠেকিয়ে দিয়েছেন, তার চারপাশে আপনি বেড়া তুলে দিয়েছেন। তাই কামরাগুলোর নামই কিছু একটা জানিয়ে দেয়। এ জায়গা আলাদা করে রাখা। যে দেয়ালের উপর দিয়ে আওয়াজ পাঠায়, দেয়ালটা যে জন্য ছিল, সে তা পার হয়ে যায়। এই শেষ কথাটা আমাদের ভাবনা, কুরতুবীর নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rooms of Branch and Wool",
+          "bn": "ডাল আর পশমের কামরা"
+        },
+        "p": [
+          {
+            "en": "Whose rooms were they? Ibn Kathir says they were the houses of the Prophet's wives, and Ma'arif al-Qur'an explains that each of the nine had her own, where he stayed on different days in turn. It then gives a picture, from Ibn Sa'd on the authority of 'Ata' al-Khurasani: the rooms were built of palm branches, and their doors were covered with thick black curtains of wool. Little more than branches and wool, then, stood between him and the people calling.",
+            "bn": "এগুলো কাদের কামরা? ইবন কাসীর বলেন, নবী ﷺ-এর স্ত্রীদের ঘর। মাআরিফুল কুরআন জানায়, নয়জন স্ত্রীর প্রত্যেকের আলাদা কামরা ছিল, আর তিনি পালা করে একেক দিন একেক কামরায় থাকতেন। তারপর সে একটা ছবি দেয়, ইবন সা'দের কিতাব থেকে, আতা আল-খুরাসানীর বর্ণনায়: কামরাগুলো খেজুরের ডাল দিয়ে বানানো, দরজায় ঝোলানো মোটা কালো পশমের পর্দা। তাঁর আর ডাকতে আসা মানুষগুলোর মাঝখানে ছিল ডাল আর পশমের সামান্য আড়াল।"
+          },
+          {
+            "en": "Ma'arif adds a visitor's memory, citing al-Bukhari's al-Adab al-Mufrad and al-Bayhaqi. Dawud ibn Qays had seen the rooms, and he guessed about seven cubits from the door to the roofed part, about ten for the room, and about eight for the height of the roof; a cubit is about eighteen inches. Later, in the reign of al-Walid ibn 'Abd al-Malik and by his order, they were taken into the mosque. That day, it says, the people of Madinah wept and lamented. The rooms were small, and they were loved.",
+            "bn": "মাআরিফুল কুরআন একজন দর্শনার্থীর স্মৃতিও আনে, বুখারীর আল-আদাবুল মুফরাদ আর বায়হাকীর বরাতে। দাউদ ইবন কায়স কামরাগুলো দেখেছিলেন। তাঁর আন্দাজে দরজা থেকে ছাদ দেওয়া অংশ পর্যন্ত প্রায় ৭ হাত, ঘরটা প্রায় ১০ হাত, আর ছাদের উচ্চতা প্রায় ৮ হাত। এক হাত প্রায় ১৮ ইঞ্চি। পরে ওয়ালীদ ইবন আবদুল মালিকের শাসনকালে, তাঁরই আদেশে, কামরাগুলো মসজিদের ভেতরে নিয়ে নেওয়া হয়। সেদিন মদীনার মানুষ কেঁদেছিল, আহাজারি করেছিল। কামরাগুলো ছিল ছোট, আর মানুষের বড় ভালোবাসার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reports About the Callers",
+          "bn": "যারা ডেকেছিল, তাদের বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "Who were they? At-Tabari says it was mentioned that the verse came down about some bedouins who came calling the Messenger of Allah ﷺ to come out to them, and Ibn Kathir and as-Sa'di also speak of desert people. Mujahid and Qatadah narrow it to the bedouins of one tribe, and some reports go further and name a man. The Qur'an gives no name, and this article follows it: they were some men of a visiting delegation. It settles nothing between the reports.",
+            "bn": "তারা কারা ছিল? তাবারী বলেন, উল্লেখ করা হয়েছে যে আয়াতটি নাযিল হয় কিছু বেদুইনকে নিয়ে, যারা এসে আল্লাহর রাসূল ﷺ-কে বেরিয়ে আসতে ডাকছিল। ইবন কাসীর আর সা'দীও মরুবাসীদের কথা বলেন। মুজাহিদ আর কাতাদা একে একটি গোত্রের বেদুইনদের মধ্যে সীমিত করেন, আর কিছু বর্ণনা আরও এগিয়ে একজনের নামও বলে। কুরআন কোনো নাম নেয়নি, এ লেখাও নিচ্ছে না: তারা ছিল সফরে আসা এক প্রতিনিধিদলের কিছু মানুষ। কোন বর্ণনা ঠিক, সে ফয়সালাও এখানে করা হচ্ছে না।"
+          },
+          {
+            "en": "The fullest account under this verse is al-Baghawi's, from Ibn 'Abbas (RA), with no chain and no grading. Men whose families had been taken captive came at midday to ransom them; the children saw their fathers and burst into tears, and the men went on calling for the Prophet ﷺ until he woke from his rest and came out. Al-Qurtubi too says the delegation had come to ransom its children. If it happened so, the voices at the wall belonged to fathers in distress, and their hurry had a cause anyone can understand.",
+            "bn": "এ আয়াতের অধীনে সবচেয়ে বিস্তারিত বর্ণনাটি বাগাভী আনেন ইবন আব্বাস (রাঃ) থেকে, কোনো সনদ বা মান উল্লেখ না করে। যাদের পরিবার বন্দি হয়েছিল, তারা দুপুরে এল মুক্তিপণ দিয়ে তাদের ছাড়িয়ে নিতে। বাবাদের দেখে বাচ্চারা কান্নায় ভেঙে পড়ল, আর লোকগুলো নবী ﷺ-কে ডেকেই চলল, যতক্ষণ না তিনি বিশ্রাম থেকে জেগে বেরিয়ে এলেন। কুরতুবীও বলেন, দলটি এসেছিল নিজেদের সন্তানদের মুক্তিপণ নিয়ে। ঘটনা যদি এমনই হয়, তবে দেয়ালের ওপাশের আওয়াজগুলো ছিল কিছু অসহায় বাবার। তাদের তাড়ার কারণ যে কেউ বুঝতে পারে।"
+          },
+          {
+            "en": "Two further reports are only named here. At-Tabari has one through Zayd ibn Arqam (RA), about some Arabs who set out to see the Prophet ﷺ, and it comes without a grading. At-Tirmidhi (3267) has one from al-Bara' ibn 'Azib (RA) under this verse, on the subject of praise and blame, and he grades it hasan gharib. None of the commentaries read here attaches to the verse a report that its collector calls sound.",
+            "bn": "আরও দুটি বর্ণনার কথা এখানে শুধু উল্লেখ করা হলো। তাবারী যায়দ ইবন আরকাম (রাঃ) থেকে একটি আনেন, কিছু আরবকে নিয়ে, যারা নবী ﷺ-কে দেখতে রওনা হয়েছিল। তার কোনো মান বলা হয়নি। তিরমিযী (৩২৬৭) এ আয়াতের অধীনে বারা ইবন আযিব (রাঃ) থেকে একটি আনেন, প্রশংসা আর নিন্দার প্রসঙ্গে, আর একে হাসান গারীব বলেন। এখানে পড়া তাফসীরগুলোর কোনোটিই আয়াতের সঙ্গে এমন বর্ণনা জুড়ে দেয়নি, যাকে তার সংকলক সহীহ বলেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Word Most Leaves Room",
+          "bn": "সবাই নয়, বেশির ভাগ"
+        },
+        "p": [
+          {
+            "en": "Aktharuhum: most of them. Why most, and not simply they? Al-Qurtubi offers a reason. Those calling may have been only a part of the whole group, so that the sense is: the ones who call you come from a people among whom ignorance prevails. On his reading the word describes the surroundings the callers came out of, and what most people there had not learned. He puts this as a possibility, yahtamil.",
+            "bn": "আকসারুহুম: তাদের বেশির ভাগ। শুধু 'তারা' বলা হলো না কেন? কুরতুবী এর একটা কারণ ভাবেন। যারা ডাকছিল, তারা হয়তো গোটা দলের একটা অংশ মাত্র। তখন অর্থ দাঁড়ায়: যারা আপনাকে ডাকে, তারা এমন এক জনসমষ্টির মানুষ, যাদের মধ্যে অজ্ঞতাই বেশি। এভাবে পড়লে শব্দটা জানায়, তারা কোন পরিবেশ থেকে উঠে এসেছিল, সেখানকার বেশির ভাগ মানুষের কী শেখা হয়নি। কুরতুবী একে রাখেন সম্ভাবনা হিসেবে, ইয়াহতামিলু বলে।"
+          },
+          {
+            "en": "Whatever the reason, the word leaves room. A group stood outside, and the rebuke stops short of every person in it. The Qur'an measures its words about desert people in the same way elsewhere. In 9:97 are those more likely not to know the limits of what Allah sent down, a verse as-Sa'di recalls here; in 9:99 are those among them who believe and seek nearness to Allah. Blame is measured, not spread over everyone who shares a tent or a name.",
+            "bn": "কারণ যা-ই হোক, শব্দটা জায়গা ছেড়ে রাখে। বাইরে দাঁড়িয়ে ছিল গোটা একটা দল, আর তিরস্কারটা তাদের প্রত্যেকের উপর গিয়ে পড়েনি। মরুবাসীদের বেলায় কুরআন অন্যত্রও এমন মেপে কথা বলে। ৯:৯৭-এ আছে তাদের কথা, যাদের আল্লাহর নাযিল করা সীমাগুলো না জানারই সম্ভাবনা বেশি। সা'দী এখানে সে আয়াতের কথাই মনে করিয়ে দেন। আর ৯:৯৯-এ আছে তাদেরই ভেতরের সেই মানুষেরা, যারা ঈমান আনে আর আল্লাহর নৈকট্য খোঁজে। দোষ দেওয়া হয় মেপে। এক তাঁবু বা এক নামের সবার উপর তা ছড়িয়ে দেওয়া হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What They Had Not Learned",
+          "bn": "যে বুঝটা তখনো হয়নি"
+        },
+        "p": [
+          {
+            "en": "La ya'qilun: they do not understand. It would be easy to hear an insult to their intelligence, so it matters what the commentators say was missing. At-Tabari explains it as knowledge: most of them are ignorant of Allah's religion, and of the right and the reverence they owe you. Al-Baghawi says Allah described them with ignorance and little understanding. The Muyassar ties it to conduct: they do not have the understanding that would carry them to good manners with the Messenger of Allah ﷺ and to reverence for him.",
+            "bn": "লা ইয়া'কিলূন: তারা বোঝে না। শুনলে মনে হতে পারে, এ বুঝি তাদের মেধাকে খাটো করা। তাই দেখা দরকার, তাফসীরকারেরা কোন জিনিসটার অভাবের কথা বলছেন। তাবারীর কাছে সেটা জ্ঞান: তাদের বেশির ভাগ আল্লাহর দীন সম্পর্কে অজ্ঞ, আর আপনার যে হক ও সম্মান তাদের উপর বর্তায়, তা-ও জানে না। বাগাভী বলেন, আল্লাহ তাদের অজ্ঞতা আর কম বুঝের কথা বলেছেন। মুয়াসসার একে আচরণের সঙ্গে বাঁধে: তাদের এমন বুঝ নেই, যা আল্লাহর রাসূল ﷺ-এর সঙ্গে সুন্দর আদব আর তাঁর সম্মানের দিকে নিয়ে যায়।"
+          },
+          {
+            "en": "As-Sa'di stays closest to the word itself. They were blamed for a lack of 'aql, he writes, because they had not grasped from Allah the manners and respect owed to His Messenger; and it is part of 'aql, and a sign of it, to practise good manners. Under the next verse he completes the thought: a servant's manners are the title page of his understanding, and a sign that Allah wants good for him.",
+            "bn": "শব্দটার সবচেয়ে কাছে থাকেন সা'দী। তিনি লেখেন, আকল না থাকার জন্য তাদের নিন্দা করা হয়েছে, কারণ আল্লাহর রাসূলের সঙ্গে যে আদব ও সম্মান রাখতে হয়, আল্লাহর কাছ থেকে তারা তা বুঝে নেয়নি। আর আদব মেনে চলা আকলেরই অংশ, আকলের চিহ্নও। পরের আয়াতে গিয়ে তিনি কথাটা শেষ করেন: বান্দার আদব তার আকলের শিরোনাম, আর আল্লাহ যে তার ভালো চান, তার আলামত।"
+          },
+          {
+            "en": "Read together, these glosses speak mostly of something not yet learned: what was owed to him, and the manners that come from knowing it. None of them rules on the callers' faith, and neither does this article. Ma'arif al-Qur'an puts it in everyday terms: these men were not acquainted with the social manners of a civil society. What has not been taught can be taught, and the passage begins teaching at once. 49:5 says that waiting until he came out to them would have been better for them, and it ends on two names of Allah, Forgiving and Merciful.",
+            "bn": "সব মিলিয়ে এ ব্যাখ্যাগুলো মূলত এমন কিছুর কথা বলে, যা তখনো শেখা হয়নি: তাঁর প্রাপ্য সম্মান কী, আর তা জানলে যে আদব আসে। তাদের ঈমান নিয়ে কোনো রায় এগুলোতে নেই, এ লেখাতেও নেই। মাআরিফুল কুরআন কথাটা বলে সহজ করে: সভ্য সমাজের মেলামেশার আদবকায়দা এই মানুষগুলোর জানা ছিল না। যা শেখানো হয়নি, তা শেখানো যায়। শেখানোও শুরু হয় সঙ্গে সঙ্গে। ৪৯:৫ বলে, তিনি তাদের কাছে বেরিয়ে আসা পর্যন্ত অপেক্ষা করলে তাদের জন্য ভালো হতো। সে আয়াত শেষ হয় আল্লাহর দুটি নামে: ক্ষমাশীল, দয়ালু।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Respect Without a Word",
+          "bn": "মুখে না বলা সম্মান"
+        },
+        "p": [
+          {
+            "en": "No one can stand outside those rooms today, so what does a reader do with the verse? Under the next one, at-Tabari explains why waiting would have been better for the callers with Allah: He had commanded them to honour and revere His Messenger ﷺ. Read that way, waiting is not empty time. It is respect shown without a word. Ma'arif al-Qur'an adds that the Companions and those who followed them showed the same respect and courtesy to their own scholars.",
+            "bn": "আজ আর কেউ সেই কামরাগুলোর বাইরে দাঁড়াতে পারে না। তাহলে পাঠক এ আয়াত নিয়ে কী করবে? অপেক্ষা করলে আল্লাহর কাছে তাদের জন্য কেন ভালো হতো, পরের আয়াতে তাবারী তার কারণ বলেন: আল্লাহ তাদের আদেশ করেছিলেন তাঁর রাসূল ﷺ-কে সম্মান ও শ্রদ্ধা করতে। এভাবে পড়লে অপেক্ষা ফাঁকা সময় নয়। তা মুখে কিছু না বলেই সম্মান দেখানো। মাআরিফুল কুরআন যোগ করে, সাহাবীগণ ও তাঁদের অনুসারীরা নিজেদের আলেমদেরও একই সম্মান ও সৌজন্য দেখাতেন।"
+          },
+          {
+            "en": "For doors and visits the Qur'an has separate teaching: asking leave and greeting at 24:27, and the manners of guests in the Prophet's houses at 33:53. This verse stands a step earlier. No one has been let in yet. There is a person outside who needs something, a person inside who has not come out, and the choice of what to do with one's voice in between.",
+            "bn": "দরজা আর দেখা করতে যাওয়ার শিক্ষা কুরআনে আলাদা করে আছে: অনুমতি চাওয়া আর সালাম দেওয়া ২৪:২৭ আয়াতে, আর নবী ﷺ-এর ঘরে মেহমানের আদব ৩৩:৫৩ আয়াতে। এ আয়াত দাঁড়িয়ে আছে তার এক ধাপ আগে। এখনো কাউকে ভেতরে ডাকা হয়নি। বাইরে একজন মানুষ, যার কিছু দরকার। ভেতরে একজন, যিনি এখনো বেরিয়ে আসেননি। মাঝখানের সময়টায় নিজের গলা নিয়ে কী করবে, সেটাই তার বেছে নেওয়ার বিষয়।"
+          },
+          {
+            "en": "Most of us meet this at smaller doors. A phone is rung again and again because the first call was not answered. A teacher, a doctor or a tired parent is called out of the only rest the day allowed. The need may be real, as the need outside those rooms may have been. What we can learn from the callers is small: before putting our need into words, to remember that the person behind the wall has a life there too.",
+            "bn": "আমাদের বেশির ভাগের দেখা হয় আরও ছোট ছোট দরজার সঙ্গে। একবার কল ধরেনি বলে বারবার কল দেওয়া। সারা দিনে একটুখানি বিশ্রাম পাওয়া কোনো শিক্ষক, ডাক্তার বা ক্লান্ত মা-বাবাকে ডেকে তোলা। দরকারটা সত্যি হতে পারে, সেই কামরার বাইরের মানুষগুলোর দরকারও হয়তো সত্যি ছিল। তাদের কাছ থেকে শেখার বিষয়টা ছোট। নিজের দরকার মুখে আনার আগে একবার মনে করা, দেয়ালের ওপাশে যিনি আছেন, তাঁরও একটা জীবন আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Tribe on Trial",
+          "bn": "কোনো গোত্রের বিচার নয়"
+        },
+        "p": [
+          {
+            "en": "One thing needs saying plainly. The verse describes what some visitors did outside some rooms in Madinah, long ago. It licenses nothing against any living person or community: not desert people, not a tribe named in the reports or anyone descended from it, not those who never had schooling, and not those whose manners differ from ours. The reports differ over who the callers were, the verse itself names no one, and no one today should be taunted with it.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। বহু আগে মদীনার কয়েকটি কামরার বাইরে কিছু মেহমান কী করেছিল, আয়াত সে কথাই বলে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার বা বলার অনুমতি এতে নেই। মরুভূমির মানুষের বিরুদ্ধে নয়, বর্ণনায় নাম আসা কোনো গোত্র বা তার বংশধরদের বিরুদ্ধে নয়, লেখাপড়ার সুযোগ না পাওয়া মানুষের বিরুদ্ধে নয়, যাঁদের চলন আমাদের মতো নয় তাঁদের বিরুদ্ধেও নয়। কারা ডেকেছিল, তা নিয়ে বর্ণনাগুলো এক নয়, আর আয়াত নিজে কারও নাম নেয়নি। তাই আজ কাউকে এ আয়াত দিয়ে খোঁটা দেওয়া চলে না।"
+          },
+          {
+            "en": "As-Sa'di made manners the sign of understanding, so the test is not only how much a person knows about the Messenger ﷺ. It is also how that person behaves when something is wanted and is slow to come. The next verse does not send those men away. It tells them what would have been better, and then that Allah forgives. Whoever has called too loudly, at any door, can begin again from there.",
+            "bn": "সা'দী আদবকে আকলের চিহ্ন বলেছেন। তাহলে পরীক্ষাটা শুধু এ নয় যে মানুষ রাসূল ﷺ সম্পর্কে কতটুকু জানে। কিছু চাইতে গিয়ে দেরি হলে সে কেমন আচরণ করে, পরীক্ষা সেটাও। পরের আয়াত ওই মানুষগুলোকে তাড়িয়ে দেয় না। কোনটা ভালো হতো তা জানায়, তারপর জানায় আল্লাহ ক্ষমা করেন। যে মানুষ কোনো দরজায় বেশি জোরে ডেকে ফেলেছে, সে এখান থেকেই আবার শুরু করতে পারে।"
+          }
+        ]
+      }
+    ]
+  },
   "49:6": {
     "sections": [
       {
