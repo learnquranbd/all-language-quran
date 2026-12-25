@@ -743,6 +743,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "32:10": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Gifts, a Doubt",
+          "bn": "নিয়ামতের পরেই সন্দেহ"
+        },
+        "p": [
+          {
+            "en": "Wa-qalu a-idha dalalna fi l-ardi a-inna la-fi khalqin jadid, bal hum bi-liqa'i rabbihim kafirun: and they say, when we are lost in the earth, shall we really be in a new creation? Rather, they are disbelievers in the meeting with their Lord. The verse is 14 Arabic words. One introduces the speech, eight are the question, and the last five are what Allah says of those who asked it. Those five do not take up the puzzle. They show us the people behind it.",
+            "bn": "ওয়া ক্বালূ আ-ইযা দ্বালালনা ফিল আরদ্বি আ-ইন্না লাফী খালক্বিন জাদীদ, বাল হুম বিলিক্বা-ই রাব্বিহিম কাফিরূন: তারা বলে, আমরা মাটিতে হারিয়ে গেলে কি সত্যিই আমাদের নতুন করে সৃষ্টি করা হবে? বরং তারা তাদের রবের সাক্ষাৎকেই অস্বীকার করে। আরবিতে আয়াতটি ১৪ শব্দের। একটি শব্দে কথার শুরু, আটটি শব্দে প্রশ্ন, আর শেষ পাঁচটি শব্দে প্রশ্নকারীদের সম্পর্কে আল্লাহর কথা। ওই পাঁচ শব্দ ধাঁধার জট খুলতে বসে না। ধাঁধার পেছনের মানুষগুলোকে দেখিয়ে দেয়।"
+          },
+          {
+            "en": "At-Tabari names the speakers: those who associate partners with Allah and deny the raising. Al-Baghawi says simply, the deniers of the raising. The verse before, 32:9, spoke to people directly, reminding them of the hearing, sight and hearts they were given, and ended on how little they give thanks. Now the address turns to they. Read in order, the gifts are named, the thanks is found small, and the next thing reported is a doubt about ever standing before the Giver. That link is our own reading of the order.",
+            "bn": "বক্তাদের পরিচয় দেন তাবারী: এরা আল্লাহর সঙ্গে শরিক করে, পুনরুত্থানকে মিথ্যা বলে। বাগাভী শুধু বলেন, পুনরুত্থানের অস্বীকারকারীরা। আগের আয়াত ৩২:৯ মানুষের সঙ্গে সরাসরি কথা বলেছিল। মনে করিয়ে দিয়েছিল তাদের দেওয়া কান, চোখ আর অন্তরের কথা, আর শেষে বলেছিল, তারা শোকর করে কত কম। এবার কথা ঘুরে যায় 'তারা'র দিকে। পরপর পড়লে দেখা যায়, নিয়ামতের কথা এল, শোকরের ঘাটতি ধরা পড়ল, আর তারপরই শোনা গেল নিয়ামতদাতার সামনে আদৌ দাঁড়াতে হবে কি না, তা নিয়ে সন্দেহ। এই যোগসূত্রটি আয়াতের ক্রম দেখে আমাদের নিজেদের পড়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Water Gone Into Milk",
+          "bn": "দুধে মিলিয়ে যাওয়া পানি"
+        },
+        "p": [
+          {
+            "en": "The question rests on one verb, dalalna. Its root is well known for losing the right way, but here it is said of bodies. At-Tabari explains it by a rule: whatever is overcome by something else, until it is hidden in the thing that overcame it, has been lost in it. The Arabs say qad dalla l-ma'u fi l-laban, the water is lost in the milk, when the milk has so prevailed that the water can no longer be made out. Al-Baghawi and al-Qurtubi explain the word by the same saying.",
+            "bn": "প্রশ্নটা দাঁড়িয়ে আছে একটি ক্রিয়ার উপর: দ্বালালনা। এর ধাতুটি পথ হারানোর অর্থেই বেশি পরিচিত, কিন্তু এখানে কথাটা বলা হচ্ছে শরীর নিয়ে। তাবারী একটা নিয়ম দিয়ে বোঝান: কোনো জিনিসের উপর অন্য কিছু যখন এমনভাবে ছেয়ে যায় যে সেটা তার ভেতরে ঢাকা পড়ে, তখন বলা হয় জিনিসটা ওর মধ্যে হারিয়ে গেছে। আরবরা বলে, ক্বাদ দ্বাল্লাল মা-উ ফিল লাবান, পানি দুধে হারিয়ে গেছে। দুধ এতটাই ছেয়ে গেছে যে পানিকে আর আলাদা করে চেনা যায় না। বাগাভী আর কুরতুবীও এই কথাটি দিয়েই শব্দটি বোঝান।"
+          },
+          {
+            "en": "At-Tabari and al-Qurtubi add a line of al-Akhtal: you were the speck in a murky, foaming wave that the flood cast up, and it was utterly lost (our translation). In both pictures something small goes into something larger and cannot be picked out again. That is how the deniers see a body in the ground, so mingled with the soil that no one could tell the two apart. The same idiom is one of the readings gathered under 93:7, and the verb's two vowellings are set out under 6:56.",
+            "bn": "তাবারী আর কুরতুবী আখতালের একটি পঙ্‌ক্তিও আনেন: তুমি ছিলে ঘোলা, ফেনিল ঢেউয়ের সেই কুটো, বান যাকে ছুড়ে ফেলল, আর সে একেবারে হারিয়ে গেল (আমাদের অনুবাদ)। দুটি ছবিতেই ছোট একটা জিনিস বড় কিছুর ভেতরে চলে যায়, তারপর তাকে আর বেছে তোলা যায় না। মাটির নিচের শরীরকে অস্বীকারকারীরা এভাবেই দেখে: মাটির সঙ্গে এমন মিশে গেছে যে কেউ আর আলাদা করতে পারবে না। এই বাগধারাটি ৯৩:৭ আয়াতে জড়ো করা অর্থগুলোরও একটি। আর ক্রিয়াটির দুই রকম স্বরচিহ্নের কথা আছে ৬:৫৬ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Perished, Scattered, Out of Sight",
+          "bn": "ধ্বংস, ছড়িয়ে যাওয়া, চোখের আড়াল"
+        },
+        "p": [
+          {
+            "en": "What does being lost amount to? Mujahid, by two chains in at-Tabari, says: when we have perished. At-Tabari also words it as our flesh and bones becoming dust in the earth, and al-Muyassar says the same. For Ibn Kathir, our bodies were torn apart, scattered among the parts of the earth, and gone. For as-Sa'di, we decayed, were torn apart, and were scattered in places that are not known. Al-Qurtubi carries another sense from Qutrub: ghibna, we have gone out of sight in the earth.",
+            "bn": "হারিয়ে যাওয়া মানে ঠিক কী? তাবারীর আনা দুই সনদে মুজাহিদ বলেন: যখন আমরা ধ্বংস হয়ে যাব। তাবারী কথাটা এভাবেও বলেন, আমাদের গোশত আর হাড় মাটিতে মিশে মাটি হয়ে গেছে। মুয়াসসারও তা-ই বলে। ইবন কাসীরের কথায়, আমাদের শরীর ছিন্নভিন্ন হয়ে জমিনের নানা অংশে ছড়িয়ে গেছে, শেষ হয়ে গেছে। সা'দীর কথায়, আমরা জীর্ণ হয়ে গেছি, ছিন্নভিন্ন হয়েছি, ছড়িয়ে পড়েছি এমন সব জায়গায় যা কারও জানা নেই। কুরতুবী কুতরুব থেকে আরেকটি অর্থ আনেন: গিবনা, আমরা মাটির ভেতরে চোখের আড়াল হয়ে গেছি।"
+          },
+          {
+            "en": "Two early voices in at-Tabari explain this saying by another. Ad-Dahhak puts it as: when we are bones and crumbled fragments, shall we be raised as a new creation? Qatada simply recites the matching words of 17:49, where the stages of bone and crumb have their own article. Set side by side, the two sayings differ in one thing, as we read them. There the deniers describe what the body has turned into. Here they describe it as missing. The glosses above, from perishing to vanishing, are set down as each commentator gave them, and none of them argues against another.",
+            "bn": "তাবারীর বর্ণনায় প্রথম যুগের দুজন এই কথাকে আরেকটি কথা দিয়ে বোঝান। দাহহাক বলেন: যখন আমরা হাড় আর চূর্ণবিচূর্ণ হয়ে যাব, তখন কি নতুন সৃষ্টি হয়ে আবার উঠব? কাতাদা সোজা ১৭:৪৯ আয়াতের মিলে যাওয়া কথাগুলোই পড়ে শোনান। হাড় থেকে গুঁড়ো হওয়ার ধাপগুলোর আলোচনা সেখানেই আছে। পাশাপাশি রাখলে আমাদের চোখে দুই কথায় একটা তফাত ধরা পড়ে। সেখানে তারা বলে শরীরটা কী হয়ে গেছে। এখানে বলে শরীরটাই নিখোঁজ। ধ্বংস হওয়া থেকে আড়াল হওয়া পর্যন্ত উপরের অর্থগুলো যাঁর যাঁর কথা হিসেবেই রাখা হলো। কেউ কারও কথা খণ্ডন করেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lost, but to Whom?",
+          "bn": "হারাল, কিন্তু কার কাছে?"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi follows the word into everyday speech. From Ibn as-Sikkit he has: adlaltu ba'iri, I lost my camel, when it has gone from you; and dalaltu l-masjida wa-d-dar, I lost the mosque or the house, when you do not know where it is. So too with anything that stays in its place while you cannot find the way to it. And of the dead people say udilla l-mayyit, he has been lost, when he has been buried, for which he cites a line of an-Nabigha.",
+            "bn": "কুরতুবী শব্দটার পিছু নিয়ে চলে যান রোজকার কথাবার্তায়। ইবনুস সিক্কীত থেকে তিনি আনেন: আদ্বলালতু বা'ঈরী, আমার উট হারিয়েছি, যখন উটটা আপনার কাছ থেকে চলে গেছে। আর দ্বালালতুল মাসজিদা ওয়াদ দার, মসজিদ বা বাড়িটা হারিয়ে ফেলেছি, যখন আপনি জানেন না সেটা কোথায়। নিজের জায়গায় স্থির থাকা যে কোনো জিনিসের পথ খুঁজে না পেলে এভাবেই বলা হয়। আর মানুষকে দাফন করা হলে বলা হয় উদ্বিল্লাল মাইয়িত, মৃত মানুষটি হারিয়ে গেছে। এর পক্ষে তিনি নাবিগার একটি পঙ্‌ক্তি আনেন।"
+          },
+          {
+            "en": "Look at these uses together. The mosque has not moved. The buried man lies where he was laid. In each case a thing is lost to someone, and the loss measures how far the searcher can reach. This is our reflection and not a saying of the commentators, but it opens the deniers' sentence. They say, when we are lost in the earth, and never say to whom. To their families, perhaps, and to those who come after. Whether such a loss could ever reach as far as their Lord is the step the sentence passes over in silence.",
+            "bn": "ব্যবহারগুলো একসঙ্গে দেখুন। মসজিদ তো জায়গা ছেড়ে নড়েনি। দাফন করা মানুষটিও সেখানেই আছে, যেখানে তাকে শোয়ানো হয়েছিল। প্রতিবার একটা জিনিস হারাচ্ছে কারও না কারও কাছে। যে খুঁজছে তার নাগাল কতদূর, হারানো কথাটা সেটাই মেপে দেয়। এটা আমাদের নিজেদের ভাবনা, তাফসীরকারদের কথা নয়। তবু অস্বীকারকারীদের বাক্যটা এতে খুলে যায়। তারা বলে, মাটিতে হারিয়ে গেলে। কার কাছে হারাবে, তা আর বলে না। হয়তো পরিবারের কাছে, পরে যারা আসবে তাদের কাছে। সেই হারানো রবের কাছ পর্যন্তও পৌঁছাতে পারে কি না, বাক্যটা সে কথায় চুপ থেকে যায়।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse as its explanation. Al-Qurtubi only mentions a phrase from one, with no collection named, to show the verb used in the sense of being hidden. A report in al-Bukhari's Sahih, number 3481, which none of them brings here, tells of a scattered body. A man who feared his Lord had his sons burn him and scatter what was left; the earth was commanded to collect it, and he stood again and was forgiven. Its wording is given under 79:10.",
+            "bn": "এখানে দেখা তাফসীরগুলোর কোনোটিই এ আয়াতের ব্যাখ্যা হিসেবে কোনো হাদীস আনে না। কুরতুবী কেবল একটি হাদীসের এক টুকরো কথা উল্লেখ করেন, কোন কিতাবের তা বলেন না। উদ্দেশ্য এটুকু দেখানো যে ক্রিয়াটি আড়াল হওয়ার অর্থেও আসে। ছড়িয়ে দেওয়া শরীর নিয়ে একটি বর্ণনা আছে সহীহ বুখারীর ৩৪৮১ নম্বরে, তবে তাঁদের কেউ সেটা এখানে আনেননি। এক ব্যক্তি রবের ভয়ে ছেলেদের দিয়ে নিজের দেহ পুড়িয়ে ছড়িয়ে দেওয়ার ব্যবস্থা করেছিল। জমিনকে হুকুম দেওয়া হলো সব জড়ো করতে। সে আবার উঠে দাঁড়াল, আর তাকে মাফ করা হলো। হাদীসটির ভাষ্য আছে ৭৯:১০ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Soil They Began From",
+          "bn": "যে মাটি থেকে শুরু"
+        },
+        "p": [
+          {
+            "en": "The second half of the question is a-inna la-fi khalqin jadid: shall we really be in a new creation? Al-Baghawi calls it istifham inkar, a question that means denial, and Ibn Kathir fills it out as: shall we come back after that state? Yet the surah spoke of that soil three verses earlier. In 32:7 Allah began the creation of man from clay. They point to the soil as the place where a human being ends, and the surah has just called it the place where the first human being began.",
+            "bn": "প্রশ্নের দ্বিতীয় অংশ আ-ইন্না লাফী খালক্বিন জাদীদ: আমাদের কি সত্যিই নতুন করে সৃষ্টি করা হবে? বাগাভী একে বলেন ইসতিফহামু ইনকার, মানে যে প্রশ্ন আসলে অস্বীকার। ইবন কাসীর কথাটা পুরো করে দেন: ওই অবস্থার পরও কি আমরা ফিরে আসব? অথচ যে মাটির কথা তারা বলছে, তিনটি আয়াত আগেই তার কথা এসেছে। ৩২:৭ আয়াতে আল্লাহ মানুষের সৃষ্টি শুরু করেছেন কাদামাটি থেকে। তারা মাটিকে দেখায় মানুষের শেষ ঠিকানা হিসেবে। আর সূরাটি একটু আগেই বলে এসেছে, প্রথম মানুষের শুরুটাই সেখান থেকে।"
+          },
+          {
+            "en": "The commentaries do not spell out that echo, but Ibn Kathir answers from the same direction. The return is far-fetched, he says, only in relation to their own feeble ability, not in relation to the power of the One who began them and created them from nothing, whose command, when He wills a thing, is to say to it, Be, and it is. As-Sa'di finds the same slip: they measured the Creator's power by their own. That false measure is worked through under 13:5 and 17:49. This verse adds the word that comes next.",
+            "bn": "এই মিলটার কথা তাফসীরগুলো খুলে বলে না, তবে ইবন কাসীরের জবাব আসে একই দিক থেকে। তিনি বলেন, ফিরে আসাটা বহু দূরের ব্যাপার ঠেকে শুধু তাদের নিজেদের দুর্বল ক্ষমতার হিসাবে। যিনি তাদের শুরু করেছেন, শূন্য থেকে সৃষ্টি করেছেন, তাঁর ক্ষমতার হিসাবে নয়। তিনি কিছু চাইলে শুধু বলেন, হও, আর তা হয়ে যায়। সা'দীও একই ভুল ধরেন: তারা স্রষ্টার ক্ষমতা মেপেছে নিজেদের ক্ষমতা দিয়ে। এই ভুল মাপের আলোচনা আছে ১৩:৫ ও ১৭:৪৯ আয়াতে। এ আয়াতের নিজের কথাটা আসে ঠিক পরের শব্দে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rather: Fear Behind the Argument",
+          "bn": "বরং: যুক্তির আড়ালে ভয়"
+        },
+        "p": [
+          {
+            "en": "Bal, rather. Allah does not say here how the raising will be done. He says that they are disbelievers in the meeting with their Lord. Al-Baghawi explains the meeting as the raising after death, and al-Muyassar places it on the Day of Resurrection. They had asked about bodies; the reply speaks of Someone to be met, and calls Him their Lord. The word returns in 32:14, said to those who forgot the meeting of that Day, and a closely matching phrase is studied under 30:8.",
+            "bn": "বাল, অর্থাৎ বরং। মৃতদের কীভাবে ওঠানো হবে, আল্লাহ এখানে তা বলেন না। বলেন, এরা নিজেদের রবের সাক্ষাৎকেই অস্বীকার করে। বাগাভীর ব্যাখ্যায় এই সাক্ষাৎ মানে মৃত্যুর পর আবার ওঠা। মুয়াসসার একে রাখে ক্বিয়ামাতের দিনে। তারা প্রশ্ন করেছিল শরীর নিয়ে। জবাবে এল এমন একজনের কথা, যাঁর সামনে হাজির হতে হবে, আর তাঁকে বলা হলো তাদেরই রব। সাক্ষাৎ শব্দটি আবার আসে ৩২:১৪ আয়াতে, সেই দিনের সাক্ষাৎ যারা ভুলে ছিল তাদের উদ্দেশে। এর খুব কাছাকাছি একটি বাক্যের আলোচনা আছে ৩০:৮ আয়াতে।"
+          },
+          {
+            "en": "What, then, does rather set aside? At-Tabari's answer is about motive. These people, he says, are not denying Allah's power to do what He wills. Rather, they disbelieve in the meeting with their Lord hadharan li-'iqabihi, wary of His punishment and afraid of being repaid for disobeying Him, and that is why they deny it. On this reading the talk of lost bodies stands in front of something else. The objection sounds like a matter of dust; the weight behind it is a life that does not want to be examined.",
+            "bn": "তাহলে 'বরং' বলে সরিয়ে দেওয়া হলো কোন কথাটা? তাবারীর জবাব মনের কারণ নিয়ে। তিনি বলেন, আল্লাহ যা চান তা করতে পারেন, এই ক্ষমতা এরা অস্বীকার করছে না। এরা রবের সাক্ষাৎ অস্বীকার করে হাযারান লি-ইক্বাবিহী, তাঁর শাস্তির ভয়ে। নাফরমানির বদলা পেতে হবে, এই আশঙ্কাতেই তাদের অস্বীকার। এভাবে পড়লে হারানো শরীরের কথাটা দাঁড়িয়ে আছে অন্য একটা কিছুকে আড়াল করে। আপত্তিটা শুনতে মাটি নিয়ে। তার পেছনের আসল ভার এমন এক জীবন, যে জীবন হিসাবের মুখোমুখি হতে চায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Power Granted, Reckoning Refused",
+          "bn": "ক্ষমতা মানে, হিসাব মানে না"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi agrees that power is not the issue, but explains the refusal differently. They do not deny that Allah is able to bring back, he writes, because they acknowledge His power; but they came to believe that there is no reckoning against them and that they will not meet Allah. At-Tabari describes people who dread the account. Al-Qurtubi describes people who have settled it in their minds that no account will be opened. The one is a fear, the other a conviction, and the same words could come out of either.",
+            "bn": "প্রশ্নটা যে ক্ষমতা নিয়ে নয়, কুরতুবীও তা মানেন। তবে অস্বীকারের কারণ তিনি বলেন অন্যভাবে। তাঁর কথায়, আল্লাহ যে আবার ফিরিয়ে আনতে পারেন, এটা তারা অস্বীকার করে না, কারণ তাঁর ক্ষমতা তারা স্বীকার করে। কিন্তু তারা ধরে নিয়েছে, তাদের কোনো হিসাব হবে না, আল্লাহর সঙ্গে দেখাও হবে না। তাবারী এঁকেছেন এমন লোকের ছবি, যারা হিসাবকে ভয় পায়। কুরতুবীর ছবিতে লোকগুলো মনে মনে ঠিক করে ফেলেছে, হিসাবের খাতা খোলাই হবে না। একটা ভয়, অন্যটা বদ্ধমূল ধারণা। মুখের কথাটা কিন্তু দুই জায়গা থেকেই আসতে পারে।"
+          },
+          {
+            "en": "Ibn Kathir and as-Sa'di take the question closer to how it was asked. For both, the deniers really did hold the return to be remote, and the cause was a mistake about power. Ibn Kathir then brings in the closing clause with wa li-hadha qala, and for this reason He said, so that the misjudged power and the denied meeting belong together. Three accounts stand here, then: they feared the meeting, they had ruled out the reckoning, they had measured Allah's power by their own. This article leaves them side by side.",
+            "bn": "ইবন কাসীর আর সা'দী প্রশ্নটাকে নেন অনেকটা যেভাবে করা হয়েছিল সেভাবেই। দুজনের কাছেই অস্বীকারকারীরা সত্যি সত্যি ফিরে আসাকে বহু দূরের ব্যাপার ভাবত, আর তার গোড়ায় ছিল ক্ষমতা নিয়ে ভুল ধারণা। এরপর আয়াতের শেষ অংশ আনতে গিয়ে ইবন কাসীর বলেন ওয়া লিহাযা ক্বালা, এ কারণেই তিনি বলেছেন। ফলে ক্ষমতা নিয়ে ভুল আর সাক্ষাৎ অস্বীকার এক সুতোয় গাঁথা পড়ে। তাহলে ব্যাখ্যা দাঁড়াল তিনটি: তারা সাক্ষাৎকে ভয় পেত, তারা হিসাবের কথা বাদ দিয়ে রেখেছিল, তারা আল্লাহর ক্ষমতা মেপেছিল নিজেদের ক্ষমতা দিয়ে। এ লেখা তিনটিকেই পাশাপাশি রাখছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Answer They Never Wanted",
+          "bn": "যে জবাব তারা চায়নি"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di draws a conclusion about the question itself. These words of theirs, he says, are not a search for the truth; they are wrongdoing, stubbornness and disbelief in the meeting with their Lord. Al-Muyassar says nearly the same: they hold it remote without seeking to arrive at the truth. Had their aim been to have the truth made clear, as-Sa'di adds, He would have made clear to them decisive proofs that set it before the mind's insight as plainly as the sun stands before the eye.",
+            "bn": "সা'দী সিদ্ধান্ত টানেন খোদ প্রশ্নটা নিয়ে। তিনি বলেন, তাদের এই কথা সত্য খোঁজার জন্য নয়। এটা জুলুম, জেদ আর রবের সাক্ষাৎ অস্বীকার। মুয়াসসারও প্রায় একই কথা বলে: তারা একে বহু দূরের ব্যাপার ভাবে, অথচ সত্যে পৌঁছানোর কোনো চেষ্টা তাদের নেই। সা'দী আরও বলেন, সত্যটা স্পষ্ট হোক, এটাই যদি তাদের উদ্দেশ্য হতো, তাহলে তিনি তাদের এমন অকাট্য দলিল দেখিয়ে দিতেন, যাতে অন্তরের চোখে সত্যটা ধরা পড়ত ঠিক যেমন চোখের সামনে সূর্য।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes particular deniers and what Allah, who knows hearts, says of them. It licenses nothing against any living person or community, and nobody may hear another's doubt and announce that fear or stubbornness is speaking. An honest question about the raising is not what is blamed here. What these two commentaries fault is asking with no wish for an answer. A child who asks how the dead can live again, a grieving friend, a student who is unsure: each deserves patience and the evidence the Qur'an itself offers.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি নির্দিষ্ট কিছু অস্বীকারকারীর কথা বলে, আর তাদের সম্পর্কে বলছেন আল্লাহ, যিনি অন্তরের খবর রাখেন। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। কারও সংশয় শুনে কেউ বলে দিতে পারে না, এ তো ভয়ের কথা, এ তো জেদের কথা। পুনরুত্থান নিয়ে সৎ প্রশ্নকে এখানে দোষ দেওয়া হয়নি। এই দুই তাফসীর দোষ ধরে সেই প্রশ্নের, যার জবাব পাওয়ার ইচ্ছাই নেই। যে শিশু জানতে চায় মৃতরা কীভাবে আবার বাঁচবে, যে বন্ধু শোকে ভেঙে পড়েছে, যে ছাত্র নিশ্চিত হতে পারছে না, তাদের পাওনা ধৈর্য, আর কুরআনের নিজের দেওয়া দলিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Scattered Seeds After Rain",
+          "bn": "বৃষ্টির পরে ছড়ানো বীজ"
+        },
+        "p": [
+          {
+            "en": "That evidence, for as-Sa'di, starts with what the deniers already know: they were begun from nothing, and repeating is easier than beginning, a word whose sense is discussed under 30:27. Then he turns to dead earth. Allah sends rain down on it, it lives after its death, and its scattered seeds sprout. He had explained lost in the earth as tafarraqna, we were scattered, in places not known; now he speaks of mutafarriq budhuriha, its scattered seeds. The two words share one root, and, as we read it, the same ground holds both.",
+            "bn": "সা'দীর কাছে সেই দলিলের শুরু এমন কথা দিয়ে, যা অস্বীকারকারীরা নিজেরাই জানে: তাদের শুরু হয়েছিল শূন্য থেকে, আর আবার করা প্রথমবার করার চেয়ে সহজ। এই 'সহজ' কথাটার মানে কী, সে আলোচনা আছে ৩০:২৭ আয়াতে। এরপর তিনি যান মরা জমিনের দিকে। আল্লাহ তাতে বৃষ্টি নামান, মরার পর জমিন বেঁচে ওঠে, তার ছড়ানো বীজগুলো গজায়। মাটিতে হারিয়ে যাওয়ার অর্থ তিনি করেছিলেন তাফাররাক্বনা, অজানা সব জায়গায় আমরা ছড়িয়ে গেছি। এবার বলছেন মুতাফাররিক্ব বুযূরিহা, জমিনের ছড়ানো বীজ। দুটি শব্দ একই ধাতুর। আমরা এভাবে পড়ি: দুটোকেই ধরে রেখেছে একই মাটি।"
+          },
+          {
+            "en": "He offers it as proof of power, not as a description of how the raising takes place, and 32:27 returns to the dead field. The spoken reply to the deniers comes in 32:11, which has its own article. What stays from this verse is a change of subject. They wanted to talk about what becomes of a body, and Allah named a meeting. Many of us love someone whose grave we cannot visit, or cannot even place. They are lost to us, and nothing here says they are lost to Him. Our own meeting is still ahead, and there is time to prepare.",
+            "bn": "এটা তিনি আনেন ক্ষমতার প্রমাণ হিসেবে, মৃতদের ঠিক কীভাবে ওঠানো হবে তার বর্ণনা হিসেবে নয়। মরা জমিনের কথা আবার আসে ৩২:২৭ আয়াতে। অস্বীকারকারীদের যে জবাব দিতে বলা হয়েছে, তা আসে ৩২:১১ আয়াতে, তার আলোচনা সেখানেই। এ আয়াত থেকে মনে থেকে যায় প্রসঙ্গ বদলের ব্যাপারটা। তারা কথা বলতে চেয়েছিল শরীরের কী দশা হয় তা নিয়ে, আর আল্লাহ বললেন এক সাক্ষাতের কথা। আমাদের অনেকেরই এমন প্রিয়জন আছে, যার কবরে যাওয়া হয় না, কবরটা কোথায় তা-ও হয়তো জানা নেই। আমাদের কাছে তারা হারিয়ে গেছে। তাঁর কাছেও হারিয়ে গেছে, এমন কথা এখানে কোথাও নেই। আর আমাদের নিজেদের সাক্ষাৎ এখনো সামনে, প্রস্তুতির সময় এখনো আছে।"
+          }
+        ]
+      }
+    ]
+  },
   "32:11": {
     "sections": [
       {

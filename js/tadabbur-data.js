@@ -63533,6 +63533,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Learn your work and use every means well, but do not stop at what the eye can see: look to the One who makes the means work, and prepare to meet Him.",
     "lessonBn": "নিজের কাজ ভালো করে শিখুন, সব উপায় ঠিকমতো কাজে লাগান, তবে চোখের দেখায় থেমে যাবেন না। উপায়কে যিনি কার্যকর করেন, তাঁর দিকে তাকান, আর তাঁর সামনে দাঁড়ানোর প্রস্তুতি নিন।"
+  },
+  "32:10": {
+    "reflectionEn": "They speak of the ground as a place where people get lost. Once we have vanished into the soil, they say, shall we really be made anew? It sounds like a puzzle about dust. The verse answers by naming what lies underneath: it is the meeting with their Lord that they will not accept. I know something of that habit. I can argue over details when what troubles me is having to answer for myself. I know the other side too, standing at a grave and feeling that someone has gone where nobody can find them. But lost to me is not lost to the One who began us from that same earth. What am I doing today that I would be glad to bring to that meeting?",
+    "reflectionBn": "ওদের কথায় মাটি যেন এমন এক জায়গা, যেখানে মানুষ হারিয়ে যায়। ওরা বলে, মাটিতে মিলিয়ে যাওয়ার পর আমাদের কি সত্যিই আবার নতুন করে বানানো হবে? শুনতে মনে হয়, ধুলোমাটি নিয়ে একটা ধাঁধা। আয়াতটি জবাবে ভেতরের কথাটা বলে দেয়: আসলে রবের সঙ্গে সাক্ষাৎটাই ওরা মানতে চায় না। এই অভ্যাস আমারও কিছুটা চেনা। নিজের কাজের জবাব দিতে হবে, এটাই যখন অস্বস্তির কারণ, তখন আমি খুঁটিনাটি নিয়ে তর্ক জুড়ে দিই। উল্টো দিকটাও চিনি। কবরের পাশে দাঁড়িয়ে মনে হয়, মানুষটা এমন কোথাও চলে গেছে যেখানে কেউ তাকে খুঁজে পাবে না। কিন্তু আমার কাছে হারানো মানে তাঁর কাছে হারানো নয়, যিনি এই মাটি থেকেই আমাদের শুরু করেছিলেন। আজ আমি এমন কী করছি, যা নিয়ে সেই সাক্ষাতে খুশিমনে হাজির হতে পারব?",
+    "pointsEn": [
+      "Which truth do I keep calling complicated because accepting it would ask me to change?",
+      "When I raise a question about my faith, am I looking for an answer, or for a way around one?",
+      "Whose absence makes me feel that a person can be lost for good, and what changes when I remember they are not lost to Allah?",
+      "If the meeting with my Lord were the next thing ahead of me, what would I put right first?",
+      "When someone trusts me with a sincere doubt, do I meet it with patience or with suspicion?"
+    ],
+    "pointsBn": [
+      "কোন সত্যটাকে আমি বারবার জটিল বলে সরিয়ে রাখি, কারণ মেনে নিলে নিজেকে বদলাতে হবে?",
+      "দীনের কোনো বিষয়ে প্রশ্ন তোলার সময় আমি কি জবাব খুঁজি, নাকি জবাব এড়ানোর রাস্তা খুঁজি?",
+      "কার না-থাকা আমাকে ভাবায় যে মানুষ চিরতরে হারিয়ে যেতে পারে? সে আল্লাহর কাছে হারায়নি, এ কথা মনে পড়লে কী বদলায়?",
+      "রবের সঙ্গে সাক্ষাৎই যদি আমার সামনের প্রথম কাজ হতো, সবার আগে কোন জিনিসটা ঠিক করে নিতাম?",
+      "কেউ ভরসা করে মনের খাঁটি সংশয়টুকু আমাকে জানালে আমি কি ধৈর্য ধরে শুনি, নাকি সন্দেহের চোখে দেখি?"
+    ],
+    "lessonEn": "What the earth hides is lost only to us, never to Allah; so stop arguing with the return and get ready for the meeting with your Lord.",
+    "lessonBn": "মাটি যা লুকিয়ে ফেলে তা শুধু আমাদের কাছেই হারায়, আল্লাহর কাছে কখনো নয়। তাই ফিরে যাওয়া নিয়ে তর্ক ছেড়ে রবের সঙ্গে সাক্ষাতের প্রস্তুতি নিন।"
   }
 };
 
