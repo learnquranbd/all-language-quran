@@ -59493,6 +59493,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not judge wealth by its size: Allah can empty a gain He has forbidden, and He can make a small gift from clean earnings grow beyond anything you kept.",
     "lessonBn": "সম্পদকে অঙ্ক দিয়ে মাপবেন না। যে লাভ আল্লাহ হারাম করেছেন, তিনি তা শূন্য করে দিতে পারেন, আর পবিত্র উপার্জনের ছোট্ট দানকে বাড়িয়ে তুলতে পারেন আপনার জমানো সবকিছুর চেয়ে বেশি।"
+  },
+  "3:25": {
+    "reflectionEn": "Some people had told themselves that the Fire would only touch them for a few counted days. The verse does not argue about the number. It asks one thing: how will it be, when We gather them for a Day that is certain to come? No answer follows. Then it says what will happen on that Day. Every soul is paid in full what it earned, and no one is wronged. That is fair to the people being warned, and it is true for me as well. I also keep small exemptions of my own: my family, my good name, the circle I belong to, a kindness I did years ago. The verse mentions none of them. It mentions what I earned.",
+    "reflectionBn": "কিছু লোক নিজেদের বুঝিয়ে রেখেছিল, আগুন তাদের ছুঁলেও তা মাত্র গোনা কয়েক দিনের জন্য। আয়াতটি দিনের সংখ্যা নিয়ে তর্কে যায় না। শুধু একটা কথা জিজ্ঞেস করে: যেদিন আসবেই, সেই দিনের জন্য যখন আমি তাদের জড়ো করব, তখন কেমন হবে? কোনো উত্তর আসে না। তারপর জানিয়ে দেয় সেদিন কী হবে। প্রত্যেকে নিজের কামাই পুরোপুরি বুঝে পাবে, কারও উপর জুলুম হবে না। যাদের সাবধান করা হচ্ছে, তাদের বেলায় এটা ইনসাফ। আমার বেলায়ও কথাটা একই রকম সত্যি। আমিও তো মনে মনে কিছু ছাড় জমিয়ে রাখি: আমার পরিবার, আমার সুনাম, যে মহলে আমার ওঠাবসা, বহু বছর আগের কোনো একটা ভালো কাজ। আয়াতে এগুলোর একটার কথাও নেই। আছে শুধু আমি যা কামাই করেছি তার কথা।",
+    "pointsEn": [
+      "What am I quietly counting on to carry me through that Day, and who ever promised it to me?",
+      "If the question \"how will it be?\" were put to me tonight, what would I honestly say?",
+      "Which deed of this week would I be glad to be paid for in full, and which one would I not?",
+      "When the Qur'an warns someone else, do I stop to ask whether I say the same thing in other words?",
+      "No one will be wronged that Day. Does that comfort me or trouble me, and what does my answer tell me?"
+    ],
+    "pointsBn": [
+      "সেদিন পার পাওয়ার জন্য মনে মনে আমি কীসের উপর ভরসা করে আছি? সেই ভরসা আমাকে দিয়েছে কে?",
+      "\"তখন কেমন হবে?\" প্রশ্নটা আজ রাতেই আমাকে করা হলে সত্যি করে কী বলতাম?",
+      "এ সপ্তাহের কোন কাজের পুরো পাওনা পেলে আমি খুশি হব, আর কোনটার পাওনা পেতে চাইব না?",
+      "কুরআন যখন অন্য কাউকে সাবধান করে, আমি কি থেমে ভাবি যে একই কথা আমিও অন্য ভাষায় বলছি কি না?",
+      "সেদিন কারও উপর জুলুম হবে না। কথাটা শুনে আমি স্বস্তি পাই, নাকি অস্বস্তি? আমার উত্তর আমাকে কী জানায়?"
+    ],
+    "lessonEn": "Do not lean on a safety you promised yourself; live today as someone who will be paid in full, and fairly, for what they earned.",
+    "lessonBn": "নিজেকে নিজের দেওয়া অভয়ের উপর হেলান দেবেন না। আজকের দিনটা এমনভাবে কাটান, যেন নিজের কামাই একদিন পুরোপুরি আর ইনসাফের সঙ্গে বুঝে পাবেন।"
   }
 };
 

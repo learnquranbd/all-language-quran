@@ -1667,6 +1667,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:25": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Question Left Hanging",
+          "bn": "প্রশ্ন আছে, উত্তর নেই"
+        },
+        "p": [
+          {
+            "en": "Fa-kayfa idha jama'nahum: so how will it be, when We gather them? The so looks back. In 3:23 a party of those given a share of the Book turned away when it was to judge between them, and 3:24 gives the reason: they said the Fire would touch them only for numbered days. At-Tabari gathers all of this into his paraphrase. What state will these people be in, he asks, who said this and did what they did: turning away from Allah's Book, being deluded about their Lord, and inventing lies?",
+            "bn": "ফাকাইফা ইযা জামা'নাহুম: তাহলে কেমন হবে, যখন আমি তাদের জড়ো করব? 'তাহলে' কথাটা আমাদের পেছনে ফেরায়। ৩:২৩ আয়াতে কিতাবের একটা অংশ যাদের দেওয়া হয়েছিল, তাদের একদল মুখ ফিরিয়ে নিল, যখন কিতাবেরই তাদের মধ্যে ফয়সালা করার কথা। ৩:২৪ আয়াত কারণটা জানায়: তারা বলত, আগুন তাদের ছোঁবে মাত্র গোনা কয়েক দিন। তাবারী তাঁর ব্যাখ্যায় সবটা এক জায়গায় আনেন। তিনি বলেন, এ কথা যারা বলেছে আর এসব যারা করেছে, তাদের অবস্থা তখন কী হবে? তারা আল্লাহর কিতাব থেকে মুখ ফিরিয়েছে, নিজেদের রবের ব্যাপারে ধোঁকায় থেকেছে, মিথ্যা বানিয়েছে।"
+          },
+          {
+            "en": "The verse itself never says what that state will be. At-Tabari calls the question a severe threat and a harsh warning from Allah, and he gives its force as an exclamation: how great is what they will meet of Allah's punishment, when He gathers them. Ibn Kathir also hears Allah threatening and warning them here. As-Sa'di says it is a state that cannot be described, and its ugliness cannot be imagined, because that Day is the Day when souls are paid in full what they earned and repaid with justice, not with wrong.",
+            "bn": "সেই অবস্থাটা কী, আয়াত নিজে তা বলে না। তাবারীর মতে এ প্রশ্ন আল্লাহর পক্ষ থেকে কঠিন হুমকি আর কড়া সতর্কবাণী। এর জোরটা তিনি বোঝান বিস্ময়ের সুরে: আল্লাহ যখন তাদের জড়ো করবেন, তখন কত বড় শাস্তিরই না মুখোমুখি হবে তারা! ইবন কাসীরও এখানে আল্লাহর হুমকি আর সতর্কবাণী শুনতে পান। সা'দী বলেন, এ এমন এক অবস্থা যার বর্ণনা দেওয়া যায় না, যার ভয়াবহতা কল্পনাও করা যায় না। কারণ সেদিন প্রত্যেকে নিজের কামাই পুরোপুরি পাবে, আর প্রতিদান হবে ইনসাফ দিয়ে, জুলুম দিয়ে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Put to the Listener",
+          "bn": "প্রশ্নটা যাকে করা"
+        },
+        "p": [
+          {
+            "en": "Who is being asked? The people concerned are spoken of as them, so the question is put to someone else. Al-Qurtubi says it is addressed to the Prophet ﷺ and his community, to make them stop and wonder. He and al-Baghawi unfold the question in the same two ways: what will their state be, or what will they do, when they are gathered? The first asks what will come over them. The second asks what will be left for them to do. Neither commentator chooses between the two.",
+            "bn": "প্রশ্নটা করা হচ্ছে কাকে? যাদের নিয়ে কথা, তাদের বলা হচ্ছে 'তাদের'। তাই প্রশ্নটা শুনছে অন্য কেউ। কুরতুবীর মতে কথাটা বলা হচ্ছে নবী ﷺ ও তাঁর উম্মতকে, যেন তারা থমকে দাঁড়ায় আর অবাক হয়। তিনি ও বাগাভী দুজনেই প্রশ্নটা দুভাবে খুলে দেখান: জড়ো করার সময় তাদের অবস্থা কেমন হবে, অথবা তারা তখন করবেটা কী? প্রথমটা জানতে চায়, তাদের উপর কী নেমে আসবে। দ্বিতীয়টা জানতে চায়, তাদের করার মতো কী বাকি থাকবে। দুজনের কেউই একটাকে বেছে নেন না।"
+          },
+          {
+            "en": "The same opening, fa-kayfa idha, comes three more times in the Qur'an, and each has its place in this collection. In 4:41 it asks about the moment a witness is brought from every community. In 4:62 it asks about people struck by a disaster because of what their own hands sent ahead. In 47:27 it asks about the angels taking people in death. In 3:25 the moment is the gathering itself, and it is set against a belief these people held about how their own story would end.",
+            "bn": "ফাকাইফা ইযা, এই একই শুরু কুরআনে আরও তিনবার আসে। তিনটি আয়াত নিয়েই এ সংকলনে আলাদা লেখা আছে। ৪:৪১ আয়াতে প্রশ্নটা সেই মুহূর্ত নিয়ে, যখন প্রত্যেক উম্মত থেকে একজন সাক্ষী আনা হবে। ৪:৬২ আয়াতে প্রশ্নটা তাদের নিয়ে, নিজেদের হাতের কামাইয়ের কারণে যাদের উপর বিপদ এসে পড়ে। ৪৭:২৭ আয়াতে প্রশ্নটা ফেরেশতাদের হাতে মানুষের মৃত্যুর সময় নিয়ে। আর ৩:২৫ আয়াতে মুহূর্তটা জড়ো করারই মুহূর্ত। তার মুখোমুখি রাখা হয়েছে নিজেদের পরিণাম নিয়ে এই লোকদের পুষে রাখা এক বিশ্বাস।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What They Had Leaned On",
+          "bn": "যার ভরসায় তারা ছিল"
+        },
+        "p": [
+          {
+            "en": "How many days they meant is set out in the article on 2:80, and 2:81 gives the claim its answer. What at-Tabari adds on 3:24 is where the confidence came from. They claimed to be the sons of Allah and His beloved, words the Qur'an reports in 5:18, and they claimed Allah had promised their father Ya'qub (AS) that He would bring none of his offspring into the Fire except to release an oath. At-Tabari reports these claims only to say that Allah declared all of them false.",
+            "bn": "তারা ঠিক কত দিনের কথা বলত, সে আলোচনা আছে ২:৮০ আয়াতের লেখায়। আর দাবিটার জবাব আসে ২:৮১ আয়াতে। ৩:২৪ আয়াতের ব্যাখ্যায় তাবারী দেখান, এই নিশ্চিন্ততা এল কোথা থেকে। তারা দাবি করত, তারা আল্লাহর পুত্র ও তাঁর প্রিয়জন। কুরআন ৫:১৮ আয়াতে তাদের এ কথা উদ্ধৃত করে। তারা আরও দাবি করত, আল্লাহ তাদের পিতা ইয়াকুব (আঃ)-কে কথা দিয়েছেন যে তাঁর বংশের কাউকে আগুনে ঢোকাবেন না, শুধু কসম পুরো করার জন্য যতটুকু লাগে ততটুকু ছাড়া। তাবারী দাবিগুলো আনেন শুধু এটুকু জানাতে যে আল্লাহ এর সবটাই মিথ্যা বলে দিয়েছেন।"
+          },
+          {
+            "en": "Al-Baghawi, also on 3:24, defines the two words that carry its ending. Ghurur, delusion, is being made to hope for something from which nothing will come. Iftira', inventing, is making up a lie. Together they describe a hope with nothing behind it, held by the people who made it up. Al-Qurtubi carries the picture into 3:25: how will it be with them when they are gathered on the Day of Resurrection, and those embellishments they claimed in the world have melted away from them, and they are repaid for what they earned?",
+            "bn": "৩:২৪ আয়াতের শেষটা দাঁড়িয়ে আছে দুটি শব্দের উপর, আর বাগাভী দুটিরই অর্থ দেন। গুরূর মানে এমন কিছুর লোভ দেখানো, যা থেকে কিছুই পাওয়া যাবে না। ইফতিরা মানে মিথ্যা বানানো। দুটো মেলালে পাওয়া যায় এমন এক আশা, যার পেছনে কিছু নেই, আর সেটা বানিয়েছে তারাই যারা তা আঁকড়ে আছে। কুরতুবী ছবিটা টেনে আনেন ৩:২৫ আয়াতে: তাদের কী দশা হবে, যখন কিয়ামতের দিন তাদের জড়ো করা হবে, দুনিয়ায় দাবি করা সেই চাকচিক্য তাদের কাছ থেকে মিলিয়ে যাবে, আর নিজেদের কামাইয়ের বদলা তারা পাবে?"
+          },
+          {
+            "en": "The Qur'an describes that melting away elsewhere. In 10:30, in a passage about those who joined partners with Allah, every soul faces what it sent ahead, and lost from them is whatever they used to invent: wa dalla 'anhum ma kanu yaftarun. Its last three words are the same three words that close 3:24. No commentary read for this article makes the link; it is offered here only because the wording is shared. In 3:24 the thing they invented is still deceiving them. In 10:30 it is gone.",
+            "bn": "এই মিলিয়ে যাওয়ার কথা কুরআন আরেক জায়গায়ও বলে। ১০:৩০ আয়াতের প্রসঙ্গ তাদের নিয়ে, যারা আল্লাহর সঙ্গে শরিক করত। সেখানে প্রত্যেকে নিজের আগে পাঠানো কাজের মুখোমুখি হয়, আর তারা যা বানিয়ে বলত তা তাদের কাছ থেকে হারিয়ে যায়: ওয়া দাল্লা আনহুম মা কানূ ইয়াফতারূন। এর শেষ তিনটি শব্দ আর ৩:২৪ আয়াতের শেষ তিনটি শব্দ হুবহু এক। এ লেখার জন্য পড়া কোনো তাফসীরে এই যোগসূত্র নেই। শব্দের মিলটুকু আছে বলেই কথাটা এখানে তোলা। ৩:২৪ আয়াতে বানানো কথাটা তখনো তাদের ধোঁকা দিচ্ছে। ১০:৩০ আয়াতে সেটা আর নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "For a Day, Not In It",
+          "bn": "সেই দিনে, নাকি দিনের জন্য"
+        },
+        "p": [
+          {
+            "en": "Li-yawmin: for a Day. At-Tabari stops at this one letter. Suppose someone asks, he writes, why the verse did not say in a Day. His answer is that for does not mean the same as in here. With in, the question would be: when We gather them in the Day of Resurrection, what punishment will they have? With for, it becomes: when We gather them for what will happen on a Day about which there is no doubt, and for Allah's deciding of judgement between His creation on it, what will they have then?",
+            "bn": "লিইয়াওমিন: এক দিনের জন্য। এই একটা হরফের কাছে এসে তাবারী থামেন। তিনি লেখেন, কেউ জিজ্ঞেস করতে পারে, আয়াতে 'এক দিনে' বলা হলো না কেন? তাঁর উত্তর, এখানে 'জন্য' আর 'তে' এক কথা নয়। 'দিনে' বললে প্রশ্নটা হতো: কিয়ামতের দিনে যখন আমি তাদের জড়ো করব, তাদের কী শাস্তি হবে? 'দিনের জন্য' বললে প্রশ্নটা দাঁড়ায়: যে দিনে কোনো সন্দেহ নেই, সেদিন যা ঘটবে তার জন্য, আর সেদিন আল্লাহ তাঁর সৃষ্টির মধ্যে যে ফয়সালা করবেন তার জন্য যখন তাদের জড়ো করব, তখন তাদের কী হবে?"
+          },
+          {
+            "en": "With for, he goes on, an act is intended, and there is something the listener needs to be told that has been left unmentioned, because the letter lam on the word Day already points to it. With in, that would not be so, and this is why lam was chosen. On his reading, then, two things in this short question are left for the listener to fill in. One is the state of the people who are gathered. The other is the business of the Day they are gathered for.",
+            "bn": "তিনি আরও বলেন, 'জন্য' থাকলে একটা কাজের কথা ধরা থাকে। শ্রোতার জানার মতো একটা খবরও থাকে, যা মুখে বলা হয়নি, কারণ 'দিন' শব্দের আগে বসা লাম হরফটাই সেদিকে ইশারা করে। 'দিনে' বললে তা হতো না, তাই লাম বেছে নেওয়া হয়েছে। তাঁর এই ব্যাখ্যায় ছোট্ট প্রশ্নটার দুটো জায়গা শ্রোতাকেই ভরে নিতে হয়। এক, যাদের জড়ো করা হলো তাদের অবস্থা। দুই, যে দিনের জন্য জড়ো করা হলো, সেদিনের কাজ।"
+          },
+          {
+            "en": "Al-Qurtubi sets three explanations side by side. Al-Kisa'i said the lam means in. The Basrans said the meaning is for the reckoning of a Day. At-Tabari has for what happens on a Day. Al-Qurtubi lists them without choosing. Al-Muyassar's paraphrase keeps a purpose and a time together: when Allah gathers them to be reckoned with, on a Day whose coming is not in doubt. On the last two of al-Qurtubi's three, the verse also says that people are brought together for something.",
+            "bn": "কুরতুবী তিনটি ব্যাখ্যা পাশাপাশি রাখেন। কিসাঈ বলেছেন, এই লামের অর্থ 'তে', মানে সেই দিনে। বসরার আলেমদের মতে অর্থ হলো এক দিনের হিসাবের জন্য। তাবারীর মতে, এক দিনে যা ঘটবে তার জন্য। কুরতুবী তিনটিই লিখে যান, কোনোটা বেছে নেন না। মুয়াসসারের ব্যাখ্যায় উদ্দেশ্য আর সময় দুটোই একসঙ্গে আছে: আল্লাহ যখন তাদের হিসাব নেওয়ার জন্য জড়ো করবেন এমন এক দিনে, যার আসা নিয়ে সন্দেহ নেই। কুরতুবীর তালিকার শেষ দুই মতে আয়াত এটাও বলে যে মানুষকে জড়ো করা হবে একটা কিছুর জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Words, Prayed",
+          "bn": "একই কথা, দোয়ার সুরে"
+        },
+        "p": [
+          {
+            "en": "Li-yawmin la rayba fihi, in exactly this form, comes only twice in the Qur'an, and both times in this surah. The other place is 3:9, in the prayer of those firm in knowledge: our Lord, You will gather the people for a Day about which there is no doubt. On that verse at-Tabari glosses the phrase simply as in a Day; the distinction he draws on 3:25 is, in his own words, for this place. Al-Baghawi, on 3:9, gives for the judgement of a Day, and then the view that the lam means in.",
+            "bn": "লিইয়াওমিল লা রাইবা ফীহ, ঠিক এই রূপে কথাটা কুরআনে আসে মাত্র দুবার, আর দুবারই এ সূরায়। অন্য জায়গাটা ৩:৯, জ্ঞানে যারা পাকা তাদের দোয়ায়: হে আমাদের রব, তুমি মানুষকে জড়ো করবে এমন এক দিনের জন্য, যাতে কোনো সন্দেহ নেই। সে আয়াতে তাবারী কথাটার অর্থ সোজাসুজি লেখেন 'এক দিনে'। ৩:২৫ আয়াতে তিনি যে তফাত করেন, তাঁর নিজের ভাষায় তা 'এই জায়গায়'। ৩:৯ আয়াতে বাগাভী অর্থ দেন এক দিনের ফয়সালার জন্য, তারপর আনেন সেই মতও, যেখানে লামের অর্থ 'তে'।"
+          },
+          {
+            "en": "So one phrase is spoken in two settings. The line in 3:9 has the form of a statement, at-Tabari says there, but its meaning is a request: forgive us on that Day, and pardon us. As-Sa'di, on the same verse, counts among the praised qualities of these people their certainty about the Day and their fear of it, which moves a person to act and holds him back from slipping. In 3:25 the phrase meets people who, by his account of 3:24, believed their own invention and were not held back.",
+            "bn": "একই কথা তাহলে উচ্চারিত হলো দুই পরিবেশে। ৩:৯ আয়াতের কথাটা শুনতে একটা খবরের মতো। তবে তাবারী সেখানে বলেন, এর আসল অর্থ চাওয়া: সেদিন আমাদের ক্ষমা করো, আমাদের মাফ করে দিয়ো। একই আয়াতে সা'দী এদের প্রশংসার গুণগুলোর মধ্যে গোনেন সেই দিনের প্রতি তাদের দৃঢ় বিশ্বাস আর সেদিনের ভয়। এ-ই মানুষকে আমলে নামায়, আর পা পিছলানো থেকে ফেরায়। ৩:২৫ আয়াতে কথাটা এসে পড়ে এমন লোকদের সামনে, যারা ৩:২৪ আয়াতে তাঁর বর্ণনামতে নিজেদের বানানো কথাই বিশ্বাস করেছিল, তাই কিছুই তাদের ফেরায়নি।"
+          },
+          {
+            "en": "La rayba fihi: at-Tabari explains it as no doubt in its coming, and Ibn Kathir as no doubt that it will take place and be. The claim in 3:24 had its own tone of certainty: never will the Fire touch us, except for numbered days. Side by side, the two verses hold two certainties. The Qur'an confirms one of them, the Day. For the exemption nothing is offered; 3:24 has already called it a thing they used to invent.",
+            "bn": "লা রাইবা ফীহ: তাবারী এর অর্থ করেন, দিনটির আসা নিয়ে কোনো সন্দেহ নেই। ইবন কাসীর বলেন, তা যে ঘটবে আর বাস্তব হবে, তাতে সন্দেহ নেই। ৩:২৪ আয়াতের দাবিতেও ছিল নিশ্চয়তার সুর: আগুন আমাদের কখনোই ছোঁবে না, গোনা কয়েক দিন ছাড়া। আয়াত দুটি পাশাপাশি রাখলে দুটো নিশ্চয়তা চোখে পড়ে। কুরআন তার একটিকে সত্য বলে, আর সেটা ওই দিন। ছাড় পাওয়ার কথাটার পক্ষে কিছুই আসে না। ৩:২৪ আয়াত তো আগেই তার নাম দিয়ে রেখেছে: তাদের বানানো কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Paid Out, Good and Evil",
+          "bn": "ভালো-মন্দ দুয়েরই পাওনা"
+        },
+        "p": [
+          {
+            "en": "Wa wuffiyat kullu nafsin ma kasabat: and every soul is paid in full what it earned. The question began with them; here the sentence opens to every soul. At-Tabari explains what it earned as the good and evil it did, and al-Baghawi as the recompense for the good or evil it earned. On that Day, at-Tabari writes, everyone who did a deed is paid its recompense according to what he deserves, the doer of good for his good and the doer of evil for his evil.",
+            "bn": "ওয়া উফফিয়াত কুল্লু নাফসিম মা কাসাবাত: আর প্রত্যেককে পুরোপুরি দেওয়া হবে সে যা কামাই করেছে। প্রশ্নটা শুরু হয়েছিল 'তাদের' নিয়ে। এখানে এসে বাক্যটা প্রত্যেকের জন্য খুলে যায়। তাবারীর মতে কামাই মানে ভালো আর মন্দ যা কিছু সে করেছে। বাগাভীর মতে, যে ভালো বা মন্দ সে কামাই করেছে তার বদলা। তাবারী লেখেন, সেদিন যে যা আমল করেছে, নিজের প্রাপ্য অনুযায়ী তার পুরো প্রতিদান পাবে। ভালো যে করেছে সে ভালোর, আর মন্দ যে করেছে সে মন্দের।"
+          },
+          {
+            "en": "Wa hum la yuzlamun: and they are not wronged. The commentators spell this out on both sides of the account. Al-Baghawi says nothing is taken from their good deeds and nothing is added to their bad ones. At-Tabari says whoever did good is not given short measure of his reward, and whoever did evil is not punished without an offence. None of His creation, he adds, need fear wrong or loss from Allah that Day, a pair of words that also stands in 20:112.",
+            "bn": "ওয়া হুম লা ইউযলামূন: আর তাদের উপর জুলুম হবে না। তাফসীরকারেরা হিসাবের দুই দিকেই কথাটা খুলে দেখান। বাগাভী বলেন, তাদের নেকি থেকে কিছু কমানো হবে না, গুনাহের উপর কিছু বাড়ানোও হবে না। তাবারী বলেন, যে ভালো করেছে তার প্রতিদানে কমতি হবে না, আর যে মন্দ করেছে সে বিনা অপরাধে শাস্তি পাবে না। তিনি আরও বলেন, সেদিন আল্লাহর পক্ষ থেকে জুলুম বা ক্ষতির ভয় তাঁর সৃষ্টির কারও থাকবে না। জুলুম আর ক্ষতি, এই জোড়া শব্দ ২০:১১২ আয়াতেও আছে।"
+          },
+          {
+            "en": "Almost the same clause closes 2:281 and 3:161, where it opens with then: then every soul will be paid. The article on 2:281 works through its wording, and the one on 3:185 takes up payment in full. What belongs to 3:25 is the place where the promise stands. It ends a threat. The people being warned are told in the same breath that they will be held only to what they did. No tafsir read for this verse attaches a hadith to it.",
+            "bn": "প্রায় একই বাক্য দিয়ে শেষ হয় ২:২৮১ ও ৩:১৬১ আয়াত। সেখানে শুরুতে আছে 'তারপর': তারপর প্রত্যেককে পুরোপুরি দেওয়া হবে। ২:২৮১ আয়াতের লেখায় এর শব্দগুলো নিয়ে আলোচনা আছে, আর ৩:১৮৫ আয়াতের লেখায় আছে পুরো পাওনার কথা। ৩:২৫ আয়াতের নিজের জিনিস হলো ওয়াদাটা কোথায় দাঁড়িয়ে আছে। এটা এসেছে এক হুমকির শেষে। যাদের সাবধান করা হচ্ছে, একই নিশ্বাসে তাদের জানানো হচ্ছে, শুধু নিজেদের কাজের জন্যই তাদের ধরা হবে। এ আয়াতের জন্য পড়া কোনো তাফসীর এর সঙ্গে কোনো হাদীস জুড়ে দেয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Living Community on Trial",
+          "bn": "জীবিত কেউ এখানে আসামি নয়"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir names what these people will be asked about. They invented lies against Allah, denied His messengers, and killed His prophets and the scholars among their own people who called to what is right and forbade what is wrong. Allah will ask them about all of it, call them to account for it and repay them for it. Everything on that list is something done. The killings are the subject of 3:21 and 3:22, and the article on those verses says whom the commentators took them to describe.",
+            "bn": "এদের কী কী নিয়ে জিজ্ঞেস করা হবে, ইবন কাসীর তা বলে দেন। তারা আল্লাহর নামে মিথ্যা বানিয়েছে, তাঁর রাসূলদের অস্বীকার করেছে, আর হত্যা করেছে তাঁর নবীদের ও নিজেদেরই কওমের সেই আলেমদের, যারা ভালো কাজের আদেশ দিতেন আর মন্দ কাজে বাধা দিতেন। আল্লাহ এর সবকিছু নিয়ে তাদের জিজ্ঞেস করবেন, হিসাব নেবেন, প্রতিদান দেবেন। তালিকার প্রতিটি জিনিসই কারও করা কাজ। হত্যার প্রসঙ্গটা ৩:২১ ও ৩:২২ আয়াতের। তাফসীরকারেরা সেখানে কাদের কথা বুঝেছেন, তা আছে ওই দুই আয়াতের লেখায়।"
+          },
+          {
+            "en": "Who they are needs care. On this passage the abridged English Ibn Kathir speaks of Jews and Christians, and Ma'arif al-Qur'an speaks of Jews. The passage itself says a party of them (3:23), and 3:25 names no one. The verse describes what the text describes: a claim some people made, and the Day that will test it. It licenses nothing against any living person or community, and it lets no one pass sentence on another's end. Safety by descent is what fails here, and it fails for everyone, because each soul is paid for what it earned.",
+            "bn": "এরা কারা, সে কথা বলতে সাবধান হওয়া দরকার। এই অংশে ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ বলে ইহুদি ও খ্রিষ্টানদের কথা, মাআরিফুল কুরআন বলে ইহুদিদের কথা। আয়াতগুলো নিজে বলে তাদের একদলের কথা (৩:২৩), আর ৩:২৫ আয়াত কারও নামই নেয় না। আয়াতে যা আছে, আয়াত তা-ই বলে: কিছু লোকের একটা দাবি, আর সেই দিন, যেদিন দাবিটার পরীক্ষা হবে। আজকের কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। কারও পরিণাম নিয়ে রায় দেওয়ার অধিকারও কাউকে দেয় না। এখানে যা টেকে না তা হলো বংশের জোরে পার পাওয়ার আশা। কারও বেলাতেই তা টেকে না, কারণ প্রত্যেকে পাবে নিজের কামাই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Voice Is Mine?",
+          "bn": "আমার গলা কোনটার সঙ্গে মেলে"
+        },
+        "p": [
+          {
+            "en": "If the question is addressed to the Prophet's ﷺ community, as al-Qurtubi says, then a Muslim reader is not watching from outside. We are the ones being made to stop. A Muslim too can live on an exemption nobody gave: a pious family, a teacher's name, a mosque known since childhood, one good deed from long ago. Each of these may be a real blessing. None of them is a promise about that Day. When the verse says what is paid out, it mentions only what a soul has earned.",
+            "bn": "কুরতুবী যেমন বলেন, প্রশ্নটা যদি নবী ﷺ-এর উম্মতকেই করা হয়, তাহলে মুসলিম পাঠক বাইরে দাঁড়িয়ে দেখছেন না। থমকে দাঁড়ানোর কথা আমাদেরই। একজন মুসলিমও এমন ছাড়ের ভরসায় জীবন কাটাতে পারেন, যা তাঁকে কেউ দেয়নি। দ্বীনদার পরিবার, কোনো উস্তাদের নাম, ছোটবেলা থেকে চেনা মসজিদ, বহু আগের একটা ভালো কাজ। এর প্রতিটিই সত্যিকারের নেয়ামত হতে পারে। কিন্তু কোনোটাই সেই দিনের ব্যাপারে কোনো ওয়াদা নয়। কী বুঝিয়ে দেওয়া হবে, সে কথা বলতে গিয়ে আয়াত শুধু মানুষের নিজের কামাইয়ের কথাই বলে।"
+          },
+          {
+            "en": "None of this shuts the door of hope. The people of 3:9 know that the same Day is coming, and by at-Tabari's reading they answer it by asking to be forgiven on it. The others had already told themselves how it would end. Both speak about their own future, and only one of the two is speaking to Allah. So the line can be tried on my own tongue: our Lord, You will gather the people for a Day about which there is no doubt. Then comes the second form of the question: what will I do?",
+            "bn": "এর কোনোটাই আশার দরজা বন্ধ করে না। ৩:৯ আয়াতের মানুষগুলোও জানেন, সেই একই দিন আসছে। তাবারীর ব্যাখ্যায় তাঁদের জবাব হলো সেদিনের জন্য ক্ষমা চাওয়া। আর অন্যরা শেষটা কেমন হবে, তা আগেই নিজেদের বলে রেখেছিল। দুই দলই নিজেদের ভবিষ্যৎ নিয়ে কথা বলছে, কিন্তু আল্লাহর সঙ্গে কথা বলছে শুধু একদল। কথাটা তাই নিজের মুখে একবার বলে দেখা যায়: হে আমাদের রব, তুমি মানুষকে জড়ো করবে এমন এক দিনের জন্য, যাতে কোনো সন্দেহ নেই। এরপর আসে প্রশ্নটার দ্বিতীয় রূপ: আমি তখন কী করব?"
+          }
+        ]
+      }
+    ]
+  },
   "3:26-27": {
     "sections": [
       {
