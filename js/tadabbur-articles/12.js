@@ -8311,6 +8311,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "12:96": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Shirt Reaches Home",
+          "bn": "জামা পৌঁছাল ঘরে"
+        },
+        "p": [
+          {
+            "en": "In 12:93 Yusuf (AS) told his brothers to lay his shirt on his father's face, and said he would see again. In 12:94 the caravan set out and Ya'qub (AS) spoke of the scent of Yusuf. In 12:95 those around him answered that he was still in his old error. Now, in twenty Arabic words, the wait ends: the bearer of good news arrives, the shirt is cast, the sight returns, and the father speaks.",
+            "bn": "১২:৯৩ আয়াতে ইউসুফ (আঃ) ভাইদের বললেন তাঁর জামাটা বাবার মুখের উপর রাখতে, বাবা আবার দেখতে পাবেন। ১২:৯৪ আয়াতে কাফেলা রওনা হলো, আর ইয়াকুব (আঃ) বললেন ইউসুফের ঘ্রাণের কথা। ১২:৯৫ আয়াতে পাশের লোকেরা বলল, তিনি সেই পুরোনো ভুলেই পড়ে আছেন। এবার বিশটি আরবি শব্দে অপেক্ষা ফুরায়: সুসংবাদদাতা আসে, জামা রাখা হয়, দৃষ্টি ফেরে, পিতা কথা বলেন।"
+          },
+          {
+            "en": "The man who arrives is called al-bashir, the bringer of glad news. The Muyassar says what the news was: Yusuf was alive. As-Sa'di looks ahead to what it meant, that Yusuf, his brothers and their father would soon be together. The verse opens fa-lamma an ja'a, so when he came, and the small an adds no meaning of its own. At-Tabari reports from some Kufan scholars of Arabic that after lamma the Arabs sometimes put it in and sometimes leave it out, as the Qur'an has it in 29:33 and not in 11:77. Al-Qurtubi simply calls it extra.",
+            "bn": "যে মানুষটি এল, কুরআন তাকে বলছে আল-বাশীর, অর্থাৎ যে খুশির খবর নিয়ে আসে। খবরটা কী ছিল, মুয়াসসার তা বলে দেয়: ইউসুফ বেঁচে আছেন। সা'দী তাকান সামনের দিকে: ইউসুফ, তাঁর ভাইয়েরা আর তাঁদের পিতা শিগগিরই এক জায়গায় হবেন। আয়াত শুরু হয় ফালাম্মা আন জাআ দিয়ে, অর্থাৎ অতঃপর যখন সে এল। ছোট 'আন' শব্দটি এখানে আলাদা কোনো অর্থ যোগ করে না। কুফার কয়েকজন ভাষাবিদের কথা তাবারী আনেন: লাম্মার পরে আরবরা কখনো এটি বসায়, কখনো বাদ দেয়। ২৯:৩৩ আয়াতে তা আছে, ১১:৭৭ আয়াতে নেই। কুরতুবী সোজা বলেন, এটি অতিরিক্ত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Was the Bearer?",
+          "bn": "কে এনেছিল খবরটা?"
+        },
+        "p": [
+          {
+            "en": "The verse gives him a title and no name, and the early authorities differed over who he was. The name heard most is Yahudha, a son of Ya'qub (AS). At-Tabari reports it from Mujahid through several chains, and from Ibn Jurayj and as-Suddi. Al-Baghawi gives it from Ibn 'Abbas (RA), and Ma'arif al-Qur'an states it without raising any other view. If so, the man who comes in with the good news is one of the brothers themselves.",
+            "bn": "আয়াত তার পরিচয় দেয়, নাম দেয় না। সে কে ছিল, তা নিয়ে প্রথম যুগের আলেমদের মত আলাদা। সবচেয়ে বেশি শোনা যায় ইয়াহূদার নাম, ইয়াকুব (আঃ)-এর এক ছেলে। তাবারী এ মত আনেন মুজাহিদ থেকে কয়েকটি সূত্রে, আর ইবন জুরাইজ ও সুদ্দী থেকেও। বাগাভী আনেন ইবন আব্বাস (রাঃ) থেকে। মাআরিফুল কুরআন অন্য কোনো মতের কথা না তুলে এ নামটাই বলে। তা-ই যদি হয়, তবে খুশির খবর নিয়ে ঘরে ঢুকল সেই ভাইদেরই একজন।"
+          },
+          {
+            "en": "Others described his task and not his family. At-Tabari carries from Ibn 'Abbas (RA), by another route, and from ad-Dahhak that al-bashir means al-barid, the courier, and Ibn Kathir reports the same from both. At-Tabari joins the two answers: he was, as is mentioned, a courier sent by Yusuf (AS), and that courier was Yahudha. A report from ad-Dahhak says exactly this. With the words it is said, al-Qurtubi also records the name Sham'un, and al-Baghawi Malik ibn Dhu'r. None of this is raised to the Prophet ﷺ, and the question stays open.",
+            "bn": "অন্যরা বলেছেন তার কাজের কথা, বংশের কথা নয়। তাবারী ভিন্ন সূত্রে ইবন আব্বাস (রাঃ) থেকে, আর দাহহাক থেকেও আনেন, আল-বাশীর মানে আল-বারীদ, অর্থাৎ বার্তাবাহক দূত। ইবন কাসীরও এ দুজন থেকে একই কথা জানান। তাবারী দুটি উত্তরকে মেলান: যেমন বলা হয়, সে ছিল ইউসুফ (আঃ)-এর পাঠানো দূত, আর সেই দূতই ইয়াহূদা। দাহহাকের এক বর্ণনায় ঠিক এ কথাই আছে। 'বলা হয়' বলে কুরতুবী শামঊনের নামও আনেন, আর বাগাভী আনেন মালিক ইবন যু'রের নাম। এসবের কোনোটিই নবী ﷺ পর্যন্ত পৌঁছানো বর্ণনা নয়, তাই প্রশ্নটা খোলাই থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From Tarha to Farha",
+          "bn": "দুঃখের জামা, আনন্দের জামা"
+        },
+        "p": [
+          {
+            "en": "As-Suddi explains why Yahudha would want this errand. In at-Tabari's report, when Yusuf (AS) told them to take his shirt, Yahudha said that it was he who had gone to Ya'qub with the shirt stained with blood and told him the wolf had eaten Yusuf. Today he would take the shirt, tell him Yusuf was alive, and gladden him as he had grieved him. Al-Qurtubi gives similar words from Ibn 'Abbas (RA), and has as-Suddi's version rhyme: once the shirt of tarha, sorrow, now the shirt of farha, joy. In Ibn Kathir's version, as-Suddi says he wanted to wash that with this.",
+            "bn": "ইয়াহূদা কেন এ কাজটা চাইবে, সুদ্দী তার ব্যাখ্যা দেন। তাবারীর বর্ণনায়, ইউসুফ (আঃ) যখন জামা নিয়ে যেতে বললেন, ইয়াহূদা বলল: রক্তমাখা জামা নিয়ে ইয়াকুবের কাছে আমিই গিয়েছিলাম, আমিই বলেছিলাম নেকড়ে ইউসুফকে খেয়ে ফেলেছে। আজ জামা নিয়ে আমিই যাব, জানাব তিনি বেঁচে আছেন। যেমন তাঁকে শোকে ডুবিয়েছিলাম, তেমনি তাঁকে খুশি করব। কুরতুবী ইবন আব্বাস (রাঃ) থেকেও কাছাকাছি কথা আনেন। সুদ্দীর কথাটা তাঁর কাছে আসে শব্দের মিল নিয়ে: একদিন তারহার জামা, মানে দুঃখের, আজ ফারহার জামা, মানে আনন্দের। ইবন কাসীরের তাফসীরে সুদ্দীর কথাটা এমন: সে এটা দিয়ে ওটা ধুয়ে ফেলতে চেয়েছিল।"
+          },
+          {
+            "en": "This comes from the early commentators, not from the verse, and should be held as a report. How many shirts the surah speaks of is discussed in the reflection on 12:18. Yahudha, as as-Suddi tells it, does not ask for someone else to face their father. He asks to go himself, to the same man, with the same kind of thing in his hands, and this time with the truth. That does not give back the years of grief. But the one who carried the wound into the house now carries the relief.",
+            "bn": "কথাটা প্রথম যুগের মুফাসসিরদের, আয়াতের নয়। তাই একে বর্ণনা হিসেবেই নিতে হবে। সূরায় কয়টা জামার কথা আছে, সে আলোচনা আছে ১২:১৮ আয়াতের লেখায়। সুদ্দীর বর্ণনায় ইয়াহূদা চায় না বাবার সামনে তার হয়ে অন্য কেউ দাঁড়াক। সে নিজে যেতে চায়, সেই একই মানুষের কাছে, হাতে একই রকম জিনিস নিয়ে, তবে এবার সত্য নিয়ে। তাতে শোকের বছরগুলো ফেরত আসে না। কিন্তু যে একদিন এ ঘরে আঘাত বয়ে এনেছিল, আজ সে-ই বয়ে আনছে স্বস্তি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seeing as Before",
+          "bn": "আবার আগের মতো দেখা"
+        },
+        "p": [
+          {
+            "en": "Alqahu 'ala wajhihi: he cast it over his face. At-Tabari and al-Baghawi spell out the pronouns: the bearer cast Yusuf's shirt on Ya'qub's face. Al-Qurtubi explains the face here as his eyes. Then a single verb carries the whole change, fa-rtadda basira, and he returned to seeing. At-Tabari glosses it: he went back to seeing with his eyes after he had lost his sight. As-Sa'di says he returned to his first state, seeing, after his eyes had turned white from grief.",
+            "bn": "আলকাহু আলা ওয়াজহিহি: সে জামাটা তাঁর মুখের উপর রাখল। কে কার মুখে কী রাখল, তাবারী ও বাগাভী তা খুলে বলেন: সুসংবাদদাতা ইউসুফের জামা রাখল ইয়াকুবের মুখের উপর। কুরতুবীর ব্যাখ্যায় মুখ মানে এখানে তাঁর চোখ। তারপর গোটা বদলটা ধরে একটিমাত্র ক্রিয়া: ফারতাদ্দা বাসীরা, তিনি আবার দেখতে পেলেন। তাবারী বলেন, দৃষ্টি হারানোর পর তিনি আবার নিজের চোখে দেখতে লাগলেন। সা'দী বলেন, শোকে চোখ সাদা হয়ে যাওয়ার পর তিনি ফিরে গেলেন তাঁর আগের অবস্থায়, দৃষ্টি নিয়ে।"
+          },
+          {
+            "en": "Al-Baghawi hears more than eyesight in this return. Strength, he says, came back to him after weakness, and joy after sorrow; the Muyassar adds that gladness filled him. How much sight he had lost is a question the reflection on 12:84 leaves open, since some commentators there allow that a little may have remained. This verse does not measure the loss either; it says that the eyes that had whitened see again.",
+            "bn": "বাগাভী এ ফেরার মধ্যে শুধু চোখের কথা শোনেন না। তিনি বলেন, দুর্বলতার পর তাঁর শক্তিও ফিরল, দুঃখের পর আনন্দও। মুয়াসসার যোগ করে, আনন্দ তাঁকে ছেয়ে ফেলেছিল। তিনি ঠিক কতটা দৃষ্টি হারিয়েছিলেন, ১২:৮৪ আয়াতের আলোচনায় সে প্রশ্ন খোলা রাখা হয়েছে, কারণ সেখানে কোনো কোনো মুফাসসিরের মতে কিছুটা দৃষ্টি থেকে গিয়ে থাকতে পারে। এ আয়াতও হারানোর পরিমাণ মাপে না। শুধু শেষটা জানায়: কেঁদে কেঁদে সাদা হয়ে যাওয়া সেই চোখ আবার দেখছে।"
+          },
+          {
+            "en": "What brought it back? A shirt laid on a face does not ordinarily restore sight, and the first words of Ya'qub (AS) show where the credit goes. He says nothing about the shirt; he speaks of what he knew from Allah. The shirt was the means Allah chose that day, and the healing was His gift.",
+            "bn": "দৃষ্টি ফিরল কীসে? মুখে জামা রাখলে স্বাভাবিকভাবে কারও চোখ ফেরে না। প্রশংসা কার, ইয়াকুব (আঃ)-এর প্রথম কথাতেই তা পরিষ্কার। জামার কথা তিনি তোলেনই না, বলেন আল্লাহর কাছ থেকে যা জেনেছিলেন তার কথা। সেদিন জামাটা ছিল আল্লাহর বেছে নেওয়া উপায়, আর আরোগ্য ছিল তাঁরই দান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What He Had Told Them",
+          "bn": "যা তিনি আগেই বলেছিলেন"
+        },
+        "p": [
+          {
+            "en": "Alam aqul lakum: did I not tell you? Al-Qurtubi says he was reminding them of his words in 12:86, that he complained of his grief and sorrow only to Allah, and knew from Allah what they did not know. Ibn Kathir connects it as well to what he had said of the scent in 12:94. Both sayings have their own reflections. What is new here is the timing. A sentence once spoken with nothing to show for it is repeated with the proof in the room.",
+            "bn": "আলাম আকুল লাকুম: আমি কি তোমাদের বলিনি? কুরতুবী বলেন, তিনি তাদের মনে করিয়ে দিচ্ছিলেন ১২:৮৬ আয়াতের কথা। সেখানে তিনি বলেছিলেন, নিজের দুঃখ ও শোকের কথা তিনি শুধু আল্লাহকেই জানান, আর আল্লাহর কাছ থেকে তিনি যা জানেন, তারা তা জানে না। ইবন কাসীর এর সঙ্গে জুড়ে দেন ১২:৯৪ আয়াতে ঘ্রাণ পাওয়ার কথাটাও। দুটি কথারই আলাদা আলোচনা আছে। এখানে নতুন হলো সময়টা। যে কথা একদিন বলা হয়েছিল হাতে কোনো প্রমাণ ছাড়া, সেটাই আবার বলা হচ্ছে, আর প্রমাণ এবার ঘরের ভেতরেই।"
+          },
+          {
+            "en": "What exactly did he know? At-Tabari words it for him: that Allah would return Yusuf to me and bring us together, while you did not know of it what I knew, because Yusuf's dream was true and Allah had decreed that I and you would fall in prostration to him, so I was certain of His decree. Al-Baghawi and Ma'arif al-Qur'an say he knew that Yusuf was alive and that they would be together again. For the Muyassar it is Allah's favour and mercy; for as-Sa'di, the hope he had held of meeting Yusuf and seeing the grief end.",
+            "bn": "তিনি ঠিক কী জানতেন? তাবারী কথাটা সাজান তাঁরই জবানে: আল্লাহ ইউসুফকে আমার কাছে ফিরিয়ে দেবেন, আমাদের একত্র করবেন। এ ব্যাপারে আমি যা জানতাম, তোমরা তা জানতে না। কারণ ইউসুফের স্বপ্ন ছিল সত্য, আর আল্লাহ ফয়সালা করে রেখেছিলেন যে আমি ও তোমরা তার সামনে সাজদায় পড়ব। তাই তাঁর ফয়সালায় আমার ইয়াকীন ছিল। বাগাভী ও মাআরিফুল কুরআন বলে, তিনি জানতেন ইউসুফ বেঁচে আছেন আর তাঁরা আবার এক হবেন। মুয়াসসারের কাছে সেই জানা হলো আল্লাহর অনুগ্রহ ও রহমত। সা'দীর কাছে তা ইউসুফের দেখা পাওয়ার আর শোক ফুরানোর সেই আশা, যা তিনি ধরে রেখেছিলেন।"
+          },
+          {
+            "en": "The answers differ in detail, yet the verse itself names the source before the content: min Allah, from Allah, comes before what you do not know. None of these commentators calls it a father's instinct or a lucky guess. On at-Tabari's reading, his certainty still rested on the dream the boy Yusuf told him in 12:4, because he knew Whose decree stood behind it.",
+            "bn": "খুঁটিনাটিতে উত্তরগুলো আলাদা। তবে তিনি কী জানতেন, তার আগেই আয়াত বলে দেয় কোথা থেকে জানতেন: মিনাল্লাহ, আল্লাহর কাছ থেকে। এই তাফসীরকারদের কেউই একে পিতৃহৃদয়ের টান বা মিলে যাওয়া আন্দাজ বলেননি। তাবারীর ব্যাখ্যা ধরলে, তাঁর ইয়াকীনের ভিত তখনো ছিল ১২:৪ আয়াতে বালক ইউসুফের বলা সেই স্বপ্ন। কারণ তিনি জানতেন, এর পেছনে কার ফয়সালা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Joy in the Favour",
+          "bn": "আনন্দ আল্লাহর নিয়ামতে"
+        },
+        "p": [
+          {
+            "en": "Who was listening? At-Tabari says those of his children who were with him then, the Muyassar whoever was with him, and as-Sa'di those of his children and household who had thought his judgement weak and wondered at him. As-Sa'di also says how he spoke: vindicated before them, and rejoicing in Allah's favour upon him. The joy is in the favour. He does not repeat their words from 12:95 or ask anyone to take them back. In the next verses his sons ask him to seek forgiveness for them, and he promises that he will; the reflection on 12:97 takes up their request.",
+            "bn": "তখন কারা শুনছিল? তাবারী বলেন, তাঁর যে সন্তানেরা তখন কাছে ছিল। মুয়াসসার বলে, যারা তাঁর পাশে ছিল। সা'দী বলেন, সন্তান ও পরিবারের সেই লোকেরা, যারা তাঁর বিচারবুদ্ধিকে দুর্বল ভাবত আর তাঁর কথায় অবাক হতো। তিনি কীভাবে কথাটা বলেছিলেন, সা'দী তা-ও জানান: তাদের সামনে সত্য প্রমাণিত হয়ে, নিজের উপর আল্লাহর নিয়ামতে আনন্দিত হয়ে। আনন্দটা নিয়ামত নিয়ে। ১২:৯৫ আয়াতে তারা যা বলেছিল, তা তিনি ফিরিয়ে শোনান না, কাউকে কথা ফেরত নিতেও বলেন না। পরের আয়াতগুলোতে ছেলেরা তাঁকে তাদের জন্য মাফ চাইতে বলে, আর তিনি কথা দেন চাইবেন। সেই আবেদনের আলোচনা আছে ১২:৯৭ আয়াতের লেখায়।"
+          },
+          {
+            "en": "The words of 12:95 belong to one household, and the brothers in this story confessed and asked for pardon. These verses describe what their text describes and license nothing against any living person or community. Nor do they hand anyone a line to use on relatives who doubted them. Ya'qub (AS) was a prophet speaking of what he knew from Allah. The rest of us can hope in Allah and speak of His favour, but we have no such knowledge to claim.",
+            "bn": "১২:৯৫ আয়াতের কথাগুলো একটি পরিবারের ভেতরের কথা। আর এ কাহিনির ভাইয়েরা দোষ স্বীকার করেছে, মাফও চেয়েছে। আয়াতগুলো যা বলে তারই বর্ণনা দেয়, আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু বলার বা করার অনুমতি দেয় না। যে আত্মীয় একদিন আমাদের কথায় সন্দেহ করেছিল, তাকে শোনানোর জন্য তৈরি বাক্যও এটি নয়। ইয়াকুব (আঃ) ছিলেন নবী, তিনি বলছিলেন আল্লাহর কাছ থেকে যা জেনেছেন তার কথা। আমরা আল্লাহর উপর আশা রাখতে পারি, তাঁর নিয়ামতের কথা বলতে পারি, কিন্তু এমন জ্ঞানের দাবি করতে পারি না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asking After His Faith",
+          "bn": "ছেলের দ্বীনের খোঁজ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi relays a short exchange from Sufyan. When the bearer of good news came, Ya'qub (AS) asked him: on what religion did you leave Yusuf? On Islam, he said. Now the favour is complete, Ya'qub (AS) replied. Al-Baghawi has a longer form, introduced only with it is related. In it he first asks how Yusuf is, and is told that he is king of Egypt. What would I do with the kingship, he answers; on what religion did you leave him? The ending is the same.",
+            "bn": "কুরতুবী সুফিয়ান থেকে ছোট একটা কথোপকথন আনেন। সুসংবাদদাতা এলে ইয়াকুব (আঃ) তাকে জিজ্ঞেস করলেন: ইউসুফকে কোন দ্বীনের উপর রেখে এসেছ? সে বলল, ইসলামের উপর। তিনি বললেন, এবার নিয়ামত পূর্ণ হলো। বাগাভীর বর্ণনা আরেকটু লম্বা, শুরু শুধু 'বর্ণিত আছে' দিয়ে। সেখানে তিনি আগে জানতে চান ইউসুফ কেমন আছেন। জবাব আসে, তিনি মিসরের রাজা। ইয়াকুব (আঃ) বলেন, রাজত্ব দিয়ে আমি কী করব? তাকে কোন দ্বীনের উপর রেখে এসেছ? শেষটা একই।"
+          },
+          {
+            "en": "Neither commentator raises this to the Prophet ﷺ, so it stands as a report about the scene. Its last words recall 12:6, where Ya'qub (AS) told the boy that Allah would complete His favour upon him; the reflection on 12:5 and 12:6 sets out what the commentators took that favour to be. The report draws a father who hears that his lost son is alive and ruling, and for whom the gift is complete when he hears that his son's faith is safe too.",
+            "bn": "দুজনের কেউই কথাটা নবী ﷺ পর্যন্ত পৌঁছান না। তাই এটি দৃশ্যটি নিয়ে একটি বর্ণনা, তার বেশি নয়। শেষ কথাটা ১২:৬ আয়াত মনে করিয়ে দেয়। সেখানে ইয়াকুব (আঃ) বালক ইউসুফকে বলেছিলেন, আল্লাহ তাঁর উপর নিজের নিয়ামত পূর্ণ করবেন। সেই নিয়ামত বলতে মুফাসসিররা কী বুঝেছেন, তা আছে ১২:৫ ও ১২:৬ আয়াতের আলোচনায়। এ বর্ণনায় আমরা এমন এক পিতাকে দেখি, যিনি শুনলেন হারানো ছেলে বেঁচে আছেন, রাজত্বও করছেন। আর তাঁর কাছে উপহারটা পূর্ণ হলো তখন, যখন জানলেন ছেলের ঈমানও অটুট আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Gift for Good News",
+          "bn": "খুশির খবরের উপহার"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi also carries a report from al-Hasan. When the bearer arrived, Ya'qub (AS) found nothing with which to reward him. He said so with an oath, and prayed instead that Allah make the throes of death easy for him. In his own voice al-Qurtubi adds that this prayer is among the greatest of prizes and the best of gifts. His hands were empty, yet he gave something for a day when wealth is no help.",
+            "bn": "কুরতুবী হাসানের একটি বর্ণনাও আনেন। সুসংবাদদাতা এসে পৌঁছালে ইয়াকুব (আঃ) তাকে পুরস্কার দেওয়ার মতো কিছু খুঁজে পেলেন না। কসম করে সে কথা জানালেন, আর তার বদলে দুআ করলেন: আল্লাহ যেন তার জন্য মৃত্যুর যন্ত্রণা সহজ করে দেন। এরপর কুরতুবী নিজের কথায় বলেন, এ দুআ সবচেয়ে বড় পুরস্কার আর সেরা উপহারগুলোর মধ্যে পড়ে। হাত খালি ছিল, তবু তিনি এমন কিছু দিলেন, যা কাজে লাগবে সেই দিনে, যেদিন সম্পদ কাজে আসে না।"
+          },
+          {
+            "en": "From the verse he draws a ruling: it is allowed to give gifts when good news comes. Beside it he sets the long hadith of Ka'b ibn Malik (RA), who had stayed behind from the Tabuk expedition and waited fifty nights until his repentance was accepted. The reflections on 9:118 and 9:119 tell that story. What belongs here is the dawn when a man on a mountain called out to him to rejoice.",
+            "bn": "আয়াতটি থেকে তিনি একটি বিধান বের করেন: খুশির খবর এলে উপহার দেওয়া যায়। এর পাশে তিনি রাখেন কা'ব ইবন মালিক (রাঃ)-এর দীর্ঘ হাদিস। তিনি তাবুকের অভিযানে না গিয়ে পেছনে রয়ে গিয়েছিলেন, আর তওবা কবুল হওয়ার আগে পঞ্চাশ রাত অপেক্ষা করেছিলেন। সেই কাহিনি আছে ৯:১১৮ ও ৯:১১৯ আয়াতের আলোচনায়। এখানে দরকার তার একটি মুহূর্ত: ভোরবেলা পাহাড়ের উপর থেকে একজন লোক ডেকে কা'বকে খুশির খবর দিল।"
+          },
+          {
+            "en": "What Ka'b (RA) did then is in Sahih al-Bukhari (4418): \"When he (i.e. the man) whose voice I had heard, came to me conveying the good tidings, I took off my garments and dressed him with them; and by Allah, I owned no other garments than them on that day.\" This is one passage of a long hadith about Ka'b's own day; it is al-Qurtubi who sets it beside the verse. He takes the gift, from a man with no other clothes, as proof that such giving is allowed when one hopes for the good announced, and that joy may be shown once worry and sorrow have lifted.",
+            "bn": "এরপর কা'ব (রাঃ) যা করলেন, তা আছে সহীহ বুখারীতে (৪৪১৮): \"যার কণ্ঠ শুনেছিলাম, সে যখন সুসংবাদ দিতে দিতে আমার কাছে এল, আমি আমার কাপড় দুটি খুলে তার সুসংবাদের বিনিময়ে তাকে পরিয়ে দিলাম। আল্লাহর কসম, সেদিন ও দুটি ছাড়া আমার আর কোনো কাপড় ছিল না।\" (আমাদের অনুবাদ) এটি দীর্ঘ হাদিসের একটি অংশ, কা'বের নিজের জীবনের এক দিনের কথা। আয়াতের পাশে একে এনে বসিয়েছেন কুরতুবী। যাঁর আর কোনো কাপড় ছিল না, তাঁর এ উপহার থেকে তিনি দুটি কথা বের করেন: যে ভালোর খবর এল তা পাওয়ার আশা থাকলে এমন দান করা যায়, আর দুশ্চিন্তা ও দুঃখ কেটে গেলে আনন্দ প্রকাশও করা যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What We Carry Through Doors",
+          "bn": "কার দরজায় কী নিয়ে যাই"
+        },
+        "p": [
+          {
+            "en": "Few of us will ever carry news like this, but all of us carry something when we walk in. The verse keeps the bearer nameless and remembers him by what he brought. That is a fair measure for the rest of us: relief or alarm, the truth or a version of it. And where we once brought someone hurt, as-Suddi's report points to a way back. Go to the same person, yourself, with something good and true in your hands.",
+            "bn": "এমন খবর বয়ে নেওয়ার সুযোগ আমাদের খুব কম জনেরই হবে। তবু কারও ঘরে ঢোকার সময় আমরা সবাই কিছু না কিছু নিয়ে ঢুকি। আয়াত সেই মানুষটির নাম বলে না, মনে রাখে সে কী এনেছিল। আমাদেরও এভাবে মাপা যায়: স্বস্তি আনি, নাকি আতঙ্ক? সত্য আনি, নাকি নিজের মতো সাজানো কথা? আর যাকে একদিন কষ্ট দিয়েছি, তার কাছে ফেরার একটা পথ সুদ্দীর বর্ণনায় আছে। সেই মানুষটির কাছেই যান, নিজে যান, হাতে ভালো আর সত্য কিছু নিয়ে।"
+          },
+          {
+            "en": "The other lesson is in the father's first sentence. Ya'qub (AS) had kept his hope through years when those around him thought it a mistake, and when it came true he named neither his patience nor his pain. He spoke of Allah. When a long prayer is answered, the tongue can run to our own effort or to the people who doubted us, or it can go where his went. So whom could I gladden this week? And when Allah gives me what I asked for, what will my first sentence be about?",
+            "bn": "আরেকটা শিক্ষা আছে পিতার প্রথম বাক্যে। আশপাশের মানুষ যে আশাকে ভুল ভাবত, ইয়াকুব (আঃ) বছরের পর বছর তা ধরে রেখেছিলেন। যেদিন তা সত্য হলো, সেদিন তিনি নিজের ধৈর্যের কথা তোলেননি, নিজের কষ্টের কথাও না। বলেছেন আল্লাহর কথা। বহুদিনের দুআ কবুল হলে আমাদের মুখ ছুটে যেতে পারে নিজের চেষ্টা কিংবা সন্দেহ করা মানুষগুলোর দিকে। আবার তা যেতে পারে সেদিকেও, যেদিকে তাঁর কথা গিয়েছিল। তাহলে এ সপ্তাহে আমি কাকে খুশি করতে পারি? আর আল্লাহ যখন আমার চাওয়া পূরণ করবেন, আমার প্রথম কথাটা কী নিয়ে হবে?"
+          }
+        ]
+      }
+    ]
+  },
   "12:97": {
     "sections": [
       {

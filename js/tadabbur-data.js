@@ -62393,6 +62393,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Keep alive the memory of what Allah has done, His kindnesses and His warnings, and let it lead you, and those you care for, towards the light with patience and thanks.",
     "lessonBn": "আল্লাহ যা করেছেন, তাঁর দয়া আর তাঁর সতর্কবাণী, দুটোরই স্মৃতি জাগিয়ে রাখুন। সবর আর শোকর নিয়ে সেই স্মৃতিই আপনাকে ও আপনার প্রিয়জনদের আলোর দিকে এগিয়ে নিক।"
+  },
+  "12:96": {
+    "reflectionEn": "A messenger reaches the house, a shirt is laid on a father's face, and the eyes that wept themselves white can see. He could have turned to everyone who called his hope an old mistake and given them their words back. What he says instead points past himself: did I not tell you that I know from Allah what you do not know? The credit goes where the healing came from. The one who brought the news is given no name, only what he carried: something glad, to a house that had known long grief. What do I usually carry through people's doors? And when something I waited years for finally comes, whose name is on my tongue first?",
+    "reflectionBn": "এক সংবাদবাহক ঘরে এসে পৌঁছায়। পিতার মুখের উপর একটা জামা রাখা হয়, আর কাঁদতে কাঁদতে সাদা হয়ে যাওয়া চোখ আবার দেখতে পায়। যারা তাঁর আশাকে পুরোনো ভুল বলেছিল, তাদের কথা তিনি তখন তাদেরই ফিরিয়ে দিতে পারতেন। তা না করে তিনি এমন কথা বলেন, যা নিজের দিকে নয়, আল্লাহর দিকে তাকাতে শেখায়: আমি কি তোমাদের বলিনি, আমি আল্লাহর কাছ থেকে যা জানি তোমরা তা জানো না? আরোগ্য যাঁর কাছ থেকে এসেছে, প্রশংসাও তাঁরই। খবরটা যে এনেছিল, আয়াতে তার নাম নেই। আছে শুধু সে কী এনেছিল: বহু দিনের শোকের ঘরে একটা খুশির খবর। মানুষের দরজায় আমি সাধারণত কী নিয়ে যাই? আর বছরের পর বছর যার অপেক্ষায় ছিলাম, তা যেদিন আসে, সেদিন আমার মুখে সবার আগে কার নাম আসে?",
+    "pointsEn": [
+      "Who is still hurting because of something I said or did, and what good and true thing could I bring them myself?",
+      "When a long wait ended well for me, did I speak first of Allah's favour or of having been right?",
+      "When someone brings me good news, how do I thank them, even if a prayer is all I have to give?",
+      "Which hope in Allah have I let go of because the people around me thought it foolish?",
+      "If people described me only by the news I bring, what would they call me?"
+    ],
+    "pointsBn": [
+      "আমার কোনো কথা বা কাজে কে এখনো কষ্ট পাচ্ছে? ভালো আর সত্য কোন জিনিসটা আমি নিজে তার কাছে নিয়ে যেতে পারি?",
+      "দীর্ঘ অপেক্ষা যখন ভালোভাবে শেষ হয়েছিল, আমি কি আগে আল্লাহর নিয়ামতের কথা বলেছিলাম, নাকি বলেছিলাম আমার কথাই ঠিক ছিল?",
+      "কেউ আমাকে খুশির খবর দিলে আমি তাকে কীভাবে শুকরিয়া জানাই, দেওয়ার মতো শুধু একটা দুআ থাকলেও?",
+      "আশপাশের মানুষ বোকামি ভেবেছে বলে আল্লাহর উপর কোন আশাটা আমি ছেড়ে দিয়েছি?",
+      "আমি কেমন খবর নিয়ে আসি, শুধু তা দিয়ে মানুষ আমাকে চিনলে তারা আমাকে কী নামে ডাকত?"
+    ],
+    "lessonEn": "Be the one who brings relief, above all where you once brought hurt, and when what you waited for arrives, speak of Allah's favour before anything else.",
+    "lessonBn": "মানুষের কাছে স্বস্তি নিয়ে যান, বিশেষ করে যেখানে একদিন কষ্ট দিয়েছিলেন। আর যার অপেক্ষায় ছিলেন তা এসে গেলে সবার আগে আল্লাহর নিয়ামতের কথা বলুন।"
   }
 };
 
