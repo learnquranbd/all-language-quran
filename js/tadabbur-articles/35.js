@@ -2691,6 +2691,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "35:40": {
+    "sections": [
+      {
+        "h": {
+          "en": "Tell Me About These Partners",
+          "bn": "এই শরীকদের কথা বলো তো"
+        },
+        "p": [
+          {
+            "en": "Qul ara'aytum shuraka'akum alladhina tad'una min duni llah: say, have you considered your partners, whom you call on besides Allah? At-Tabari names the speaker and the hearers: Allah tells His Prophet Muhammad ﷺ to say this to the idolaters of his own people. Al-Qurtubi and as-Sa'di both explain ara'aytum as akhbiruni, tell me. As-Sa'di then states the question that lies under the whole verse. Do they deserve to be called on and worshipped?",
+            "bn": "কুল আরাআইতুম শুরাকাআকুমুল্লাযীনা তাদঊনা মিন দূনিল্লাহ: বলো, আল্লাহকে ছেড়ে যে শরীকদের তোমরা ডাকো, তাদের কথা ভেবে দেখেছ কি? কে বলছেন আর কাদের বলা হচ্ছে, তাবারী তা জানিয়ে দেন। আল্লাহ তাঁর নবী মুহাম্মাদ ﷺ-কে বলছেন, নিজের কওমের মুশরিকদের কথাটা বলতে। আরাআইতুম শব্দের অর্থ কুরতুবী ও সা'দী দুজনেই করেন আখবিরূনী, আমাকে জানাও। গোটা আয়াতের তলায় যে প্রশ্নটা আছে, সা'দী এরপর সেটাই খুলে বলেন। তারা কি আদৌ ডাক আর ইবাদত পাওয়ার যোগ্য?"
+          },
+          {
+            "en": "Al-Qurtubi hears the clauses that follow as asking for a reason. Did you worship them, he paraphrases, because they have a share in creating the heavens, or did they create something of the earth, or is there a book? Al-Baghawi pauses at the words your partners: you made them My partners, by your own claim, and he means the idols. Ibn Kathir says the idols and the rivals set up beside Allah. The verse before it, 35:39, spoke of what disbelief adds to its people. The present verse asks what their worship was standing on.",
+            "bn": "এরপরের কথাগুলোকে কুরতুবী পড়েন কারণ জানতে চাওয়া হিসেবে। তাঁর ভাষায়: তোমরা কি তাদের ইবাদত করেছ এই কারণে যে আসমান সৃষ্টিতে তাদের অংশ আছে, নাকি তারা পৃথিবীর কিছু সৃষ্টি করেছে, নাকি কোনো কিতাব আছে? 'তোমাদের শরীক' কথাটায় বাগাভী একটু থামেন: নিজেদের দাবিতে তোমরাই তাদের আমার শরীক বানিয়েছ। শরীক বলতে তিনি বোঝান মূর্তি। ইবন কাসীর বলেন মূর্তি আর আল্লাহর পাশে দাঁড় করানো সমকক্ষদের কথা। আগের আয়াত ৩৫:৩৯ বলেছিল, কুফরি তার অনুসারীদের জন্য কী বাড়ায়। এ আয়াত জানতে চায়, তাদের ইবাদত দাঁড়িয়ে ছিল কিসের উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Piece of the Earth",
+          "bn": "পৃথিবীর কোন টুকরোটা"
+        },
+        "p": [
+          {
+            "en": "Aruni madha khalaqu mina l-ard: show me what they have created of the earth. At-Tabari keeps his gloss plain, show me which thing they created of it, and brings Qatada's answer through Bishr, Yazid and Sa'id: la shay'a wa-llahi, nothing, by Allah, did they create of it. As-Sa'di makes the question concrete. Did they create an animal, or some lifeless thing? Then he gives the reply the idolaters themselves would make: they will admit that the Creator of all things is Allah, exalted is He.",
+            "bn": "আরূনী মাযা খালাকূ মিনাল আরদ: আমাকে দেখাও, পৃথিবীর কী তারা সৃষ্টি করেছে। তাবারীর ব্যাখ্যা সাদামাটা: দেখাও, এর কোন জিনিসটা তাদের সৃষ্টি। তারপর বিশর, ইয়াযীদ ও সাঈদের সূত্রে তিনি কাতাদার জবাব আনেন: লা শাইআ ওয়াল্লাহি, আল্লাহর কসম, পৃথিবীর কিছুই তারা সৃষ্টি করেনি। সা'দী প্রশ্নটাকে হাতের কাছে নিয়ে আসেন। তারা কি কোনো প্রাণী সৃষ্টি করেছে, কিংবা কোনো জড় বস্তু? মুশরিকরা নিজেরা কী বলবে, সেটাও তিনি বলে দেন: তারা মেনে নেবে যে সবকিছুর স্রষ্টা আল্লাহ তাআলা।"
+          },
+          {
+            "en": "That admission carries the argument. On as-Sa'di's account the question is not put to people who thought their idols had made the world. It is put to people who knew they had not, and who went on calling on them. Ibn Kathir measures the emptiness by a very small thing: they have none of that, and do not own even a qitmir, in his abridged English 'the membrane covering the stone of a date'. The word also stands in this surah, in 35:13. What would count as showing is on the page for 34:27.",
+            "bn": "এই স্বীকারোক্তির উপরেই যুক্তিটা দাঁড়িয়ে। সা'দীর বর্ণনায় প্রশ্নটা এমন লোকদের করা হয়নি, যারা ভাবত দুনিয়াটা মূর্তিরা বানিয়েছে। করা হয়েছে তাদের, যারা জানত মূর্তিরা কিছুই বানায়নি, তবু তাদেরই ডেকে যেত। এই শূন্যতা ইবন কাসীর মাপেন খুব ছোট একটা জিনিস দিয়ে: এসবের কিছুই তাদের নেই, এমনকি একটা কিতমীরের মালিকও তারা নয়। কিতমীর হলো খেজুরের আঁটির গায়ের পাতলা পর্দা। শব্দটি এ সূরাতেই আছে, ৩৫:১৩ আয়াতে। কী দেখালে সেটা দেখানো বলে গণ্য হতো, সে আলোচনা আছে ৩৪:২৭ আয়াতের পাতায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If Not Earth, Then the Heavens",
+          "bn": "মাটিতে না হলে আসমানে?"
+        },
+        "p": [
+          {
+            "en": "Am lahum shirkun fi s-samawat: or have they a share in the heavens? At-Tabari lets the second question grow out of the first: or do your partners have a share with Allah in the heavens, if they created nothing of the earth? Qatada answers this question with an oath as well: no, by Allah, they have no share in them. Al-Muyassar takes the share to be in creating the heavens. As-Sa'di makes it wider, in creating them and in running them, and again lets the hearers reply: they will say, they have no share.",
+            "bn": "আম লাহুম শিরকুন ফিস সামাওয়াত: নাকি আসমানে তাদের কোনো অংশ আছে? তাবারীর পাঠে দ্বিতীয় প্রশ্নটা বেরিয়ে আসে প্রথমটা থেকেই: পৃথিবীর কিছু যদি তারা সৃষ্টি না-ই করে থাকে, তবে কি আসমানে আল্লাহর সঙ্গে তোমাদের শরীকদের কোনো অংশ আছে? কাতাদা এবারও কসম করে জবাব দেন: না, আল্লাহর কসম, সেখানে তাদের কোনো অংশ নেই। মুয়াসসার অংশ বলতে বোঝে আসমান সৃষ্টির অংশ। সা'দী আরও প্রশস্ত করে ধরেন, সৃষ্টিতেও, পরিচালনাতেও। জবাবটা তিনি আবার শ্রোতাদের মুখেই তুলে দেন: তারা বলবে, তাদের কোনো অংশ নেই।"
+          },
+          {
+            "en": "Then as-Sa'di gathers the answers into a question of his own. If they created nothing, and had no part with the Creator in His creation, why did you worship them and call on them, while you yourselves admit that they are powerless? With that, he says, the proof from reason for worshipping them is gone, and reason shows instead that it is false. In 34:22 the denial of any share is stated outright, and its page works through what owning and sharing would mean. Here it stays a question, and the hearer has to supply the no.",
+            "bn": "এরপর জবাবগুলো এক করে সা'দী নিজেই একটা প্রশ্ন তোলেন। তারা যদি কিছুই সৃষ্টি না করে থাকে, স্রষ্টার সৃষ্টিতে তাদের যদি কোনো অংশও না থাকে, তবে তোমরা কেন তাদের ইবাদত করলে, কেন ডাকলে, যখন তারা যে অক্ষম তা তোমরা নিজেরাই মানো? তিনি বলেন, এখানেই তাদের ইবাদতের পক্ষে বুদ্ধির প্রমাণ শেষ হয়ে যায়, বুদ্ধি বরং দেখিয়ে দেয় যে তা বাতিল। ৩৪:২২ আয়াতে অংশ না থাকার কথাটা সরাসরি বলা, মালিকানা আর অংশীদারির মানে সেই পাতায় খুলে বলা আছে। এখানে তা প্রশ্ন হয়েই থাকে, 'না' কথাটা শ্রোতাকেই বলতে হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Scripture Ever Asked This",
+          "bn": "কোনো কিতাব এ কথা বলেনি"
+        },
+        "p": [
+          {
+            "en": "Am ataynahum kitaban fa-hum 'ala bayyinatin minh: or have We given them a book, so that they stand on clear evidence from it? As-Sa'di marks the turn. After the proof from reason comes the proof from revelation, and it is missing too. Qatada says what such a book would have to do: it would be commanding them to associate partners with Allah. At-Tabari describes it as sent down from heaven to these idolaters, giving them a proof for what it commanded. Al-Baghawi cites Muqatil, who names them: have We given the disbelievers of Makkah a book?",
+            "bn": "আম আতাইনাহুম কিতাবান ফাহুম আলা বাইয়িনাতিম মিনহু: নাকি আমি তাদের কোনো কিতাব দিয়েছি, যার সুস্পষ্ট প্রমাণের উপর তারা দাঁড়িয়ে আছে? সা'দী এখানে মোড়টা ধরিয়ে দেন। বুদ্ধির প্রমাণের পর এবার ওহির প্রমাণের পালা, আর সেটাও নেই। এমন কিতাবকে কী করতে হতো, কাতাদা তা বলেন: সেটি তাদের শিরক করার আদেশ দিত। তাবারীর বর্ণনায় কিতাবটি হতো আসমান থেকে এই মুশরিকদের উপর নাযিল হওয়া, যাতে তার আদেশের পক্ষে তাদের হাতে দলিল থাকে। বাগাভী মুকাতিলের কথা আনেন, যিনি তাদের পরিচয় দেন: আমি কি মক্কার কাফিরদের কোনো কিতাব দিয়েছি?"
+          },
+          {
+            "en": "As-Sa'di's answer comes in stages. First, history: no book had come down to them before the Qur'an, and no warner had come to them before Muhammad ﷺ. The surah also says that no nation was left without a warner, and the page for 35:24 looks at how that was understood of the Arabs. Then he supposes the opposite. Even if a book and a messenger had been sent to them, and they claimed that he had commanded their idolatry, we would be certain that the claim was false.",
+            "bn": "সা'দী জবাব দেন ধাপে ধাপে। আগে ইতিহাস: কুরআনের আগে তাদের উপর কোনো কিতাব নাযিল হয়নি, মুহাম্মাদ ﷺ-এর আগে তাদের কাছে কোনো সতর্ককারীও আসেননি। এ সূরাই আবার বলে, কোনো জাতি সতর্ককারী ছাড়া থাকেনি। আরবদের বেলায় কথাটা কীভাবে বোঝা হয়েছে, তা আছে ৩৫:২৪ আয়াতের পাতায়। তারপর তিনি উল্টোটা ধরে নেন। তাদের কাছে যদি কোনো কিতাব আর কোনো রাসূল আসতেনও, আর তারা দাবি করত যে তিনিই তাদের শিরকের আদেশ দিয়েছেন, তবু আমরা নিশ্চিত থাকতাম যে দাবিটা মিথ্যা।"
+          },
+          {
+            "en": "His reason is that the messengers and the books all agree on commanding that religion be kept sincerely for Allah, and he quotes 21:25 and words from 98:5 for it. Al-Qurtubi reaches the same place from the side of the books. The clause, he says, is a reply to those who worship other than Allah, because they do not find in any of the books that Allah commanded the worship of anyone besides Him. Ibn Zayd's use of this clause, in at-Tabari, is on the page for 68:36 and 68:37.",
+            "bn": "কারণ, রাসূলগণ ও কিতাবগুলো সবাই এক কথায় দ্বীনকে শুধু আল্লাহর জন্য খাঁটি রাখার আদেশ দেয়। এর পক্ষে তিনি ২১:২৫ আয়াত আর ৯৮:৫ আয়াতের কিছু কথা উদ্ধৃত করেন। কুরতুবী একই জায়গায় পৌঁছান কিতাবের দিক থেকে। তাঁর মতে, যারা আল্লাহ ছাড়া অন্যের ইবাদত করে, কথাটা তাদেরই জবাব। কারণ আল্লাহ অন্য কারো ইবাদতের আদেশ দিয়েছেন, এমন কথা তারা কোনো কিতাবেই পায় না। তাবারীর বর্ণনায় ইবন যায়দ এই অংশটুকু অন্যত্র কীভাবে এনেছিলেন, তা আছে ৬৮:৩৬ ও ৬৮:৩৭ আয়াতের পাতায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bayyina Read Two Ways",
+          "bn": "বাইয়িনার দুই কিরাআত"
+        },
+        "p": [
+          {
+            "en": "The reciters differ on a word here. Ibn Kathir, Abu 'Amr, Hamza and Hafs from 'Asim read bayyina, in the singular, a clear evidence; the others read bayyinat, in the plural, clear evidences. This Ibn Kathir is the reciter, not the commentator quoted elsewhere on this page. The Arabic text given with this page has the singular. Al-Baghawi, after listing the readers, explains the word as clear indications from that book, out of the kinds of explanation it contains.",
+            "bn": "এখানে একটি শব্দে কারীদের কিরাআত আলাদা। ইবন কাসীর, আবু আমর, হামযা আর আসিম থেকে হাফস পড়েন একবচনে বাইয়িনা, সুস্পষ্ট প্রমাণ। বাকিরা পড়েন বহুবচনে বাইয়িনাত, সুস্পষ্ট প্রমাণসমূহ। এই ইবন কাসীর হলেন কারী, এ পাতার অন্যত্র যে তাফসীরকারের কথা আসছে তিনি নন। এ পাতার সঙ্গে দেওয়া আরবি পাঠে একবচনই আছে। কারীদের নাম বলার পর বাগাভী শব্দটির ব্যাখ্যা করেন এভাবে: ওই কিতাবের ভেতরে যত রকমের বর্ণনা থাকে, তা থেকে পাওয়া পরিষ্কার দলিল।"
+          },
+          {
+            "en": "Al-Qurtubi says the two meanings are close. He also passes on that an-Nahhas, Abu Hatim and Abu 'Ubayd preferred the plural. The preference is theirs, and it is no fault in the singular: both are established readings, both are recited, and this page places neither above the other. The difference leaves the question of the verse as it was. A single clear evidence from Allah would have been enough, and on either reading there is none to bring.",
+            "bn": "কুরতুবী বলেন, দুই পাঠের অর্থ কাছাকাছি। তিনি এ-ও জানান, নাহহাস, আবু হাতিম আর আবু উবাইদ বহুবচনের পাঠটি বেশি পছন্দ করতেন। এই পছন্দ তাঁদের নিজেদের, একবচনের পাঠে এতে কোনো ত্রুটি বোঝায় না। দুটিই প্রতিষ্ঠিত কিরাআত, দুটিতেই তিলাওয়াত হয়, আর এ পাতা কোনোটিকে অন্যটির উপরে রাখছে না। এ পার্থক্যে আয়াতের প্রশ্নটাও বদলায় না। আল্লাহর কাছ থেকে আসা একটা সুস্পষ্ট প্রমাণই যথেষ্ট ছিল, অথচ যেভাবেই পড়া হোক, আনার মতো একটাও নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Was Promising Whom",
+          "bn": "কে কাকে আশ্বাস দিচ্ছিল"
+        },
+        "p": [
+          {
+            "en": "Bal in ya'idu z-zalimuna ba'duhum ba'dan illa ghurura: rather, the wrongdoers promise each other nothing but delusion. Who promises, and what? Al-Qurtubi first gives the reading that it is what the chiefs say to those beneath them: these gods benefit you and bring you near. At-Tabari reads it as something they say to each other, and finds the words in 39:3, we worship them only so that they bring us nearer to Allah. The page for 39:3 takes up that sentence.",
+            "bn": "বাল ইঁ ইয়াইদুয যালিমূনা বা'দুহুম বা'দান ইল্লা গুরূরা: বরং যালিমরা একে অন্যকে ধোঁকা ছাড়া আর কোনো ওয়াদা দেয় না। ওয়াদা দেয় কে, আর কিসের? কুরতুবী আগে যে পাঠটা আনেন, তাতে এ হলো অধীনদের উদ্দেশে নেতাদের কথা: এই উপাস্যরা তোমাদের উপকার করবে, তোমাদের নৈকট্য এনে দেবে। তাবারীর পাঠে কথাটা তারা একে অন্যকে বলে, আর সে কথার ভাষা তিনি পান ৩৯:৩ আয়াতে: আমরা তাদের ইবাদত করি শুধু এজন্য যে তারা আমাদের আল্লাহর কাছাকাছি পৌঁছে দেবে। সে বাক্যের আলোচনা আছে ৩৯:৩ আয়াতের পাতায়।"
+          },
+          {
+            "en": "Al-Qurtubi adds two more readings, each under the words it is said: Satan makes the idolaters that promise, or the promise was that they would be given victory. Al-Baghawi brings a reading about Satan from Muqatil: his promise to the disbelievers, that their gods will intercede for them in the Hereafter, is delusion and falsehood. In 4:120 and 17:64 the Qur'an closes on the same word, ghurur, when it speaks of what Satan promises; that comparison is ours. None of those quoted here argues for one of these readings against another, nor does this page.",
+            "bn": "কুরতুবী 'বলা হয়' বলে আরও দুটি পাঠ যোগ করেন। একটিতে মুশরিকদের এ আশ্বাস দেয় শয়তান। অন্যটিতে ওয়াদাটা ছিল, তাদের বিজয় দেওয়া হবে। শয়তানের কথা বাগাভীও আনেন, মুকাতিলের বরাতে: শয়তান কাফিরদের ওয়াদা দেয় যে আখিরাতে তাদের উপাস্যরা সুপারিশ করবে, আর সে ওয়াদা ধোঁকা ও বাতিল। শয়তানের ওয়াদার কথা বলতে গিয়ে ৪:১২০ ও ১৭:৬৪ আয়াতও শেষ হয় একই শব্দে, গুরূর। এই মিলটুকু আমাদের চোখে পড়া। এখানে পড়া তাফসীরগুলোর কোনোটিই এক পাঠের পক্ষে দাঁড়িয়ে অন্যটিকে নাকচ করে না, এ পাতাও করে না।"
+          },
+          {
+            "en": "What is ghurur? Al-Baghawi defines it as whatever deceives a person and has no root. Al-Qurtubi says falsehoods that deceive, and al-Muyassar puts delusion and trickery together. At-Tabari, speaking of the idolaters the verse addresses, sets the promise beside its outcome: they were told their gods would bring them near to Allah, and what those gods bring them near to is the Fire, far from Allah and His mercy. None of these commentaries attaches a hadith or an occasion of revelation to the verse, so this page gives none.",
+            "bn": "গুরূর কী? বাগাভীর সংজ্ঞায়, যা মানুষকে ধোঁকা দেয় অথচ যার কোনো শিকড় নেই। কুরতুবী বলেন, এমন সব মিথ্যা যা ধোঁকায় ফেলে। মুয়াসসার ধোঁকা আর প্রতারণা পাশাপাশি রাখে। আয়াত যে মুশরিকদের সম্বোধন করছে, তাদের প্রসঙ্গে তাবারী ওয়াদাটাকে তার পরিণামের পাশে বসান: তাদের বলা হয়েছিল উপাস্যরা আল্লাহর কাছে পৌঁছে দেবে, অথচ সেই উপাস্যরা কাছে নিয়ে যায় আগুনের, আর দূরে সরিয়ে দেয় আল্লাহ ও তাঁর রহমত থেকে। এ তাফসীরগুলোর কোনোটিই আয়াতটির সঙ্গে কোনো হাদীস বা নাযিলের উপলক্ষ জুড়ে দেয়নি, তাই এ পাতাতেও তা নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Intelligent People Did It",
+          "bn": "বুদ্ধিমান মানুষ কেন এমন করল"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di now asks what a careful reader may be wondering. If reason and revelation have both shown idolatry to be false, what brought the idolaters to it, when there were among them people of reason, intelligence and insight? It is a fair question. He does not say that they were stupid. He grants them good minds and looks elsewhere for the cause, and he finds it in this last clause. For the road they walked they had no proof; they had only what they passed to each other.",
+            "bn": "মন দিয়ে পড়া পাঠকের মনে যে প্রশ্নটা জাগতে পারে, সা'দী এবার সেটাই তোলেন। বুদ্ধি আর ওহি দুটোই যখন শিরককে বাতিল প্রমাণ করেছে, তখন মুশরিকরা কিসের টানে সেদিকে গেল, অথচ তাদের মধ্যে তো বুদ্ধিমান, মেধাবী আর বিচক্ষণ লোকও ছিল? প্রশ্নটা ইনসাফের। তিনি বলেন না যে তারা বোকা ছিল। তাদের মেধা তিনি মেনে নেন, কারণ খোঁজেন অন্য জায়গায়, আর পেয়ে যান আয়াতের এই শেষ অংশে। যে পথে তারা চলত, তার পক্ষে কোনো দলিল তাদের ছিল না। ছিল শুধু একে অন্যের কাছ থেকে পাওয়া কথা।"
+          },
+          {
+            "en": "He names the links in turn. They urged it on each other. They made it look attractive to each other. The later among them followed the earlier, who had gone astray. And there were hopes that Satan gave them, while he made their deeds look fair to them. None of these is an argument. Each is a way for a belief to travel without an argument: by advice, by praise, by example, by wish. A person can meet all four among people he loves and never once be asked for a proof.",
+            "bn": "কড়াগুলোর নাম তিনি একে একে বলেন। তারা একে অন্যকে এ কাজের তাগিদ দিত। একে অন্যের চোখে একে সুন্দর করে তুলত। পরের লোকেরা চলত আগের পথহারা লোকদের পিছু পিছু। আর ছিল নানা আশা, যা শয়তান তাদের মনে জাগিয়ে দিত, তাদের কাজগুলোকেও তাদের চোখে সাজিয়ে দেখাত। এর কোনোটাই যুক্তি নয়। প্রতিটিই যুক্তি ছাড়া বিশ্বাস ছড়ানোর একেকটা পথ: পরামর্শ, প্রশংসা, দৃষ্টান্ত আর ইচ্ছা। ভালোবাসার মানুষদের মাঝেই কারো সঙ্গে এই চারটি জিনিসের দেখা হয়ে যেতে পারে, অথচ একবারও কেউ তার কাছে প্রমাণ চাইবে না।"
+          },
+          {
+            "en": "Then he follows the hopes inward. They grew up in the hearts and became a quality of those hearts, so that removing them was hard and parting from them was difficult, and the result was that people stayed in disbelief and idolatry. Ibn Kathir, more briefly, points to the same place: they only followed their whims, their opinions and the wishes they had wished for themselves. On both accounts what held the worship in place was wish and hope, not a proof.",
+            "bn": "এরপর তিনি আশাগুলোর পিছু নিয়ে ভেতরে যান। এসব আশা অন্তরে বেড়ে উঠল, একসময় অন্তরেরই স্বভাব হয়ে গেল। তখন তা সরানো কঠিন, তা থেকে আলাদা হওয়াও কষ্টকর। ফল হলো, মানুষ কুফর আর শিরকের উপরেই থেকে গেল। ইবন কাসীর আরও অল্প কথায় একই জায়গায় আঙুল রাখেন: তারা চলেছিল শুধু নিজেদের খেয়ালখুশি, নিজেদের মতামত আর নিজেদের জন্য গড়া আশার পেছনে। দুজনের কথাতেই দেখা যায়, ওই ইবাদতকে ধরে রেখেছিল ইচ্ছা আর আশা, কোনো প্রমাণ নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hopes With Something Under Them",
+          "bn": "যে আশার নিচে মাটি আছে"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse speaks to the idolaters of Makkah in the Prophet's ﷺ own time, and it describes what the text describes: a worship without a proof, kept up by promises. It licenses nothing against any living person or community, no insult and no harm, and it gives no reader the right to decide that some neighbour or some group today is meant by it. Its own manner is to ask. It puts its questions first, and names the cause only after them.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি কথা বলছে নবী ﷺ-এর নিজের যুগের মক্কার মুশরিকদের সঙ্গে, আর পাঠে যা আছে তারই বর্ণনা দিচ্ছে: প্রমাণহীন এক ইবাদত, যা টিকে ছিল মুখের আশ্বাসে। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না, অপমানেরও না, ক্ষতিরও না। কোনো প্রতিবেশী বা কোনো দলকে দেখিয়ে 'এ আয়াত এদের কথাই বলছে' বলার অধিকারও কোনো পাঠককে দেয় না। আয়াতের নিজের ধরন হলো জিজ্ঞেস করা। আগে সে প্রশ্ন রাখে, কারণের নাম নেয় তার পরে।"
+          },
+          {
+            "en": "The cause it names is not peculiar to Makkah. Beliefs and hopes still reach us along the roads as-Sa'di lists: someone we respect recommends a thing, others make it look good, and repetition turns it into a conviction that nobody remembers testing. So the order of the verse makes a usable habit. Is there a reason for this? Has Allah said it? If the only answer is that we have always told one another so, it is time to look again, however dear the hope has become.",
+            "bn": "যে কারণের কথা আয়াত বলে, তা শুধু মক্কার নয়। সা'দী যে পথগুলোর কথা বলেছেন, আমাদের বিশ্বাস আর আশাও আজ সেসব পথেই আসে। শ্রদ্ধার কেউ একটা জিনিসের কথা বলেন, অন্যরা সেটাকে সুন্দর করে তোলে, আর বারবার শুনতে শুনতে তা এমন দৃঢ় ধারণা হয়ে যায় যে কবে যাচাই করেছিলাম, কারো মনে থাকে না। আয়াতের প্রশ্নের ক্রমটা তাই কাজে লাগানোর মতো অভ্যাস। এর পক্ষে কি কোনো যুক্তি আছে? আল্লাহ কি এ কথা বলেছেন? জবাব যদি শুধু এই হয় যে আমরা বরাবর একে অন্যকে এমনই বলে এসেছি, তবে আশাটা যত প্রিয়ই হোক, আবার ভেবে দেখার সময় হয়েছে।"
+          },
+          {
+            "en": "Nor does the surah leave a person without hope. Near its opening, in 35:5, it says that the promise of Allah is true, and warns in the same breath against being deluded. Read together, the two verses sort promises by who makes them and what stands under them. And the passage goes straight on, in 35:41, to the One who holds the heavens and the earth. What people promise one another may have no root. What Allah has promised rests on Him, and it can be believed, worked for and waited for.",
+            "bn": "সূরাটি মানুষকে আশাহীন করেও ছেড়ে দেয় না। শুরুর দিকেই, ৩৫:৫ আয়াতে, সে বলে আল্লাহর ওয়াদা সত্য, আর একই নিঃশ্বাসে ধোঁকায় পড়া থেকে সাবধান করে। আয়াত দুটি পাশাপাশি পড়লে ওয়াদা চেনার একটা উপায় মেলে: কে দিচ্ছে, আর তার নিচে কী আছে। আর আমাদের এই আয়াতের ঠিক পরে, ৩৫:৪১ আয়াতে আসে তাঁর কথা, যিনি আসমান ও যমীনকে ধরে রাখেন। মানুষ একে অন্যকে যে আশ্বাস দেয়, তার শিকড় না-ও থাকতে পারে। আল্লাহর ওয়াদার ভিত্তি তিনি নিজে। সে ওয়াদায় বিশ্বাস রাখা যায়, তার জন্য কাজ করা যায়, অপেক্ষাও করা যায়।"
+          }
+        ]
+      }
+    ]
+  },
   "35:41": {
     "sections": [
       {

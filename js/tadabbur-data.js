@@ -66567,6 +66567,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When children grow up, asking leave becomes their own to keep, at any hour and even at a parent's door; teach it early, explain why, and let them see you do it first.",
     "lessonBn": "সন্তান বড় হলে অনুমতি নেওয়ার আদব তার নিজের হয়ে যায়, যেকোনো সময়ে, মা-বাবার দরজাতেও। আগেভাগে শেখান, কারণটা বুঝিয়ে বলুন, আর আগে নিজে করে দেখান।"
+  },
+  "35:40": {
+    "reflectionEn": "Three questions are asked here, and none of them gets an answer. What part of the earth did these partners make? Do they own a share of the heavens? Is there a book from Allah that told people to call on them? When all three fall silent, the verse shows what was really holding the belief up: people promising one another things that had no root. It speaks of the idolaters of Makkah, and it passes no verdict on anyone living. Still, I know that road. Someone I trusted said a thing, others nodded, I repeated it, and after a while it felt like my own conviction. Which of my hopes did Allah promise me, and which did we only promise each other?",
+    "reflectionBn": "এখানে তিনটি প্রশ্ন আছে, একটিরও জবাব মেলে না। এই শরীকেরা পৃথিবীর কোন অংশটা বানিয়েছে? আসমানে কি তাদের কোনো ভাগ আছে? আল্লাহর কাছ থেকে কি এমন কোনো কিতাব এসেছে, যাতে তাদের ডাকতে বলা হয়েছে? তিন জায়গাতেই যখন নীরবতা, আয়াত তখন দেখিয়ে দেয় বিশ্বাসটা আসলে কিসের জোরে টিকে ছিল: মানুষ একে অন্যকে এমন সব আশ্বাস দিয়ে গেছে, যার কোনো শিকড় নেই। কথাটা মক্কার মুশরিকদের নিয়ে, আজকের কোনো মানুষের উপর এ কোনো রায় নয়। তবু পথটা আমার চেনা। ভরসার কেউ একটা কথা বলল, অন্যরা মাথা নাড়ল, আমিও বলতে লাগলাম, আর একসময় মনে হলো এ তো আমারই দৃঢ় বিশ্বাস। আমার কোন আশাটা আল্লাহর দেওয়া ওয়াদা, আর কোনটা শুধু আমরাই একে অন্যকে দিয়ে রেখেছি?",
+    "pointsEn": [
+      "What do I believe firmly today mainly because the people around me have always said it?",
+      "If someone asked me kindly to show what one of my hopes rests on, what would I be able to show?",
+      "Have I ever passed on a comforting promise in Allah's name without checking whether He made it?",
+      "Which wish has lived in me so long that I now treat it as a fact?",
+      "Which promise of Allah do I know for certain, and how often do I lean on that one instead?"
+    ],
+    "pointsBn": [
+      "আজ আমি কোন কথাটা শক্তভাবে বিশ্বাস করি মূলত এই কারণে যে আশপাশের সবাই বরাবর তা-ই বলে এসেছে?",
+      "কেউ যদি নরম গলায় জানতে চায় আমার কোনো একটা আশার ভিত্তি কী, আমি তাকে কী দেখাতে পারব?",
+      "আল্লাহ সত্যিই এমন ওয়াদা করেছেন কি না, তা যাচাই না করেই কি কখনো তাঁর নামে কাউকে সান্ত্বনার আশ্বাস দিয়েছি?",
+      "কোন ইচ্ছাটা এত দিন ধরে মনে বাসা বেঁধে আছে যে এখন সেটাকেই সত্য বলে ধরে নিই?",
+      "আল্লাহর কোন ওয়াদাটা আমি নিশ্চিতভাবে জানি, আর সেটার উপর কতবার ভর দিই?"
+    ],
+    "lessonEn": "Ask what each hope you lean on rests on: a proof, a word from Allah, or only what people keep telling one another. Then lean on what He has promised.",
+    "lessonBn": "যে আশায় ভর দিয়ে আছেন, তার নিচে কী আছে জিজ্ঞেস করুন: কোনো প্রমাণ, আল্লাহর কোনো কথা, নাকি শুধু মানুষের মুখে মুখে ফেরা আশ্বাস। তারপর ভর দিন তাঁর ওয়াদার উপর।"
   }
 };
 
