@@ -64893,6 +64893,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "How you treat Allah's verses is never hidden from Him, so meet them now with belief and obedience, and hope to come before Him secure on the Day of Resurrection.",
     "lessonBn": "আল্লাহর আয়াতের সঙ্গে আপনি কেমন আচরণ করেন, তা তাঁর কাছে কখনো গোপন থাকে না। তাই এখনই ঈমান ও আনুগত্য নিয়ে আয়াতের সামনে দাঁড়ান, আর আশা রাখুন কিয়ামতের দিন নিরাপদ হয়ে তাঁর কাছে আসার।"
+  },
+  "38:5": {
+    "reflectionEn": "Has he made the gods one God? they asked, and called it a very strange thing. They were used to many. That One could hear every voice and know every worshipper seemed too much to believe. I read their question and realise that I live inside its answer. Tonight someone will whisper a need in a language I do not know, a child will cry without any words, and I will murmur something half finished into my pillow, and none of us will crowd out the others. What sounded impossible to them is what I lean on whenever I raise my hands. So do I ask as though it is true? Or do I keep a second door in mind, in case asking Him is not enough?",
+    "reflectionBn": "সে কি সব উপাস্যকে এক উপাস্য বানিয়ে ফেলল? প্রশ্নটা করেই তারা বলে দিল, এ তো বড় আজব ব্যাপার। তারা অভ্যস্ত ছিল অনেক উপাস্যে। একজনই সবার ডাক শোনেন, প্রত্যেক ইবাদতকারীকে চেনেন, এ কথা তাদের বিশ্বাসই হলো না। তাদের প্রশ্নটা পড়তে গিয়ে টের পাই, আমি তো এর জবাবের ভেতরেই বেঁচে আছি। আজ রাতেও কেউ একজন এমন ভাষায় ফিসফিস করে কিছু চাইবে, যে ভাষা আমি জানি না। কোনো শিশু কাঁদবে, মুখে একটা শব্দও থাকবে না। আমি বালিশে মুখ রেখে আধখানা একটা দোয়া বিড়বিড় করব। কারও ডাক কারও ডাককে ঠেলে সরিয়ে দেবে না। তাদের কাছে যা অসম্ভব ঠেকেছিল, হাত তুললেই আমি তার উপর ভর দিই। তাহলে আমি কি চাই এমনভাবে, যেন কথাটা সত্যি? নাকি মনে মনে আরেকটা দরজাও খোলা রাখি, শুধু তাঁর কাছে চাওয়া যদি যথেষ্ট না হয়?",
+    "pointsEn": [
+      "When I make du'a, do I ask like someone certain of being heard, or like someone leaving a message and hoping?",
+      "Which need have I kept from Allah because it seemed too small, or because I felt others must need Him more?",
+      "I say that Allah is One. What do I still treat as though my life would fall apart without its favour?",
+      "When something true sounds strange to me, do I stop at the strangeness, or do I go on to ask whether it is so?",
+      "Have I ever promised to accept whatever I would be told, and then drawn back when I heard what it was?"
+    ],
+    "pointsBn": [
+      "দোয়া করার সময় আমি কি নিশ্চিত থাকি যে শোনা হচ্ছে, নাকি শুধু একটা খবর রেখে এসে আশায় বসে থাকি?",
+      "কোন প্রয়োজনটা আল্লাহকে জানাইনি, কারণ সেটা খুব ছোট মনে হয়েছে, কিংবা মনে হয়েছে অন্যদের দরকার আমার চেয়ে বেশি?",
+      "মুখে বলি আল্লাহ এক। তবু কোন জিনিসকে আমি এমন গুরুত্ব দিই, যেন তার অনুগ্রহ না পেলে আমার জীবন ভেঙে পড়বে?",
+      "সত্য কোনো কথা অদ্ভুত শোনালে আমি কি সেই অদ্ভুত লাগাতেই থেমে যাই, নাকি এগিয়ে গিয়ে যাচাই করি কথাটা ঠিক কি না?",
+      "যা বলা হবে তা-ই মেনে নেব, এমন কথা দিয়ে শোনার পরে কি কখনো পিছিয়ে গেছি?"
+    ],
+    "lessonEn": "The One God hears every need at once, so bring Him all of yours, and never take a truth for a falsehood only because it sounds strange to you.",
+    "lessonBn": "এক আল্লাহ সবার সব প্রয়োজন একসঙ্গে শোনেন, তাই নিজের সবটুকু তাঁর কাছেই নিয়ে যান। আর কোনো সত্য অচেনা শোনায় বলেই তাকে মিথ্যা ভেবে বসবেন না।"
   }
 };
 

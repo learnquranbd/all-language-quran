@@ -303,6 +303,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "38:5": {
+    "sections": [
+      {
+        "h": {
+          "en": "Four Words, Then Four More",
+          "bn": "চার শব্দ, তারপর আরও চার"
+        },
+        "p": [
+          {
+            "en": "A-ja'ala al-alihata ilahan wahida: has he made the gods one God? Inna hadha la-shay'un 'ujab: this is indeed a strange thing. The verse has eight Arabic words, four for the question and four for the verdict on it. At-Tabari says who is talking: the same disbelievers who had just said that Muhammad ﷺ was a magician and a liar. So the speech that opened in 38:4 runs on here, and all of this verse, question and verdict alike, is their speech, which the Qur'an is quoting.",
+            "bn": "আজাআলাল আলিহাতা ইলাহাও ওয়াহিদা: সে কি সব উপাস্যকে একটিমাত্র উপাস্য বানিয়ে ফেলল? ইন্না হাযা লাশাইউন উজাব: এ তো বড় আজব ব্যাপার। আরবিতে শব্দ আটটি, চারটিতে প্রশ্ন আর চারটিতে সেই প্রশ্নের উপর রায়। কথাটা কারা বলছে, তাবারী তা জানিয়ে দেন: একটু আগে যে কাফিরেরা মুহাম্মাদ ﷺ-কে যাদুকর ও মিথ্যুক বলেছিল, তারাই। ৩৮:৪-এ শুরু হওয়া কথাটা তাই এখানেও চলছে। এ আয়াতের প্রশ্ন আর রায় দুটোই তাদের মুখের কথা, কুরআন তা উদ্ধৃত করছে।"
+          },
+          {
+            "en": "In 38:4 they wondered at the man, that a warner should come from among themselves. Here the wonder moves to what he said. As-Sa'di introduces the question as the offence they held against him: how can he forbid taking partners and rivals, and command that worship be kept purely for Allah alone? What counted as the crime, in their eyes, was the call itself. That leaves the question this reflection stays with: what exactly, in that call, did they find so hard to believe?",
+            "bn": "৩৮:৪-এ তাদের বিস্ময় ছিল মানুষটিকে নিয়ে: সতর্ককারী কেন তাদেরই একজন? এখানে বিস্ময় সরে আসে তাঁর কথার দিকে। সা'দী প্রশ্নটিকে তুলে ধরেন এভাবে যে তাদের কাছে এটাই ছিল তাঁর অপরাধ: শরিক আর সমকক্ষ বানাতে তিনি নিষেধ করেন কীভাবে, আর কীভাবে আদেশ দেন যে ইবাদত হবে খাঁটি, শুধু এক আল্লাহর জন্য? যে ডাক তিনি দিলেন, তাদের চোখে সেই ডাকটাই দোষ। তাহলে প্রশ্ন দাঁড়ায়, সে ডাকের ঠিক কোন কথাটা তাদের এত অবিশ্বাস্য লাগল? এ লেখা সেই প্রশ্ন ধরেই এগোবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verb With Two Objects",
+          "bn": "এক ক্রিয়া, দুই কর্ম"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi notes that ja'ala takes two objects here, and he gives the sense with another verb, sayyara: has he turned the gods into one God? The Muyassar words it the same way: how does he turn the many gods into one? The grammar carries an assumption with it. Before many things can be turned into one, the many have to be there. Their question takes it for granted that the gods are real, and that he has somehow pressed them together.",
+            "bn": "কুরতুবী দেখিয়ে দেন, জাআলা ক্রিয়াটি এখানে দুটি কর্ম নিয়েছে। অর্থটা তিনি বলেন আরেকটি ক্রিয়া দিয়ে, সাইয়ারা: সে কি উপাস্যগুলোকে এক উপাস্যে পরিণত করল? মুয়াসসারের ভাষাও তা-ই: এত উপাস্যকে সে কীভাবে এক উপাস্য বানায়? বাক্যের এই গড়নের ভেতরে একটা ধারণা লুকিয়ে আছে। অনেককে এক বানাতে হলে আগে অনেক থাকতে হয়। তাদের প্রশ্ন ধরেই নিয়েছে যে উপাস্যগুলো সত্যি, আর তিনি কোনোভাবে সেগুলোকে চেপে এক করে ফেলেছেন।"
+          },
+          {
+            "en": "That picture is theirs, and it was never his ﷺ. The call was that there is no god but Allah. It does not gather the idols into one; it denies that they were gods at all. When Ibn Kathir restates the question he puts it in those terms: does he claim that the One who is worshipped is only One, with no god but Him? The Qur'an states it plainly elsewhere: your God is one God (16:22), and there is no god except Allah, the One (38:65). This verse quotes their wording without adopting it.",
+            "bn": "ছবিটা তাদের বানানো, নবী ﷺ কখনো এমন বলেননি। তাঁর ডাক ছিল: আল্লাহ ছাড়া কোনো ইলাহ নেই। এ কথা মূর্তিগুলোকে জুড়ে এক করে না। বরং বলে, ওগুলো কোনোকালেই ইলাহ ছিল না। ইবন কাসীর প্রশ্নটা নতুন করে বলার সময় এভাবেই বলেন: সে কি দাবি করছে যে মাবুদ কেবল একজন, তিনি ছাড়া কোনো ইলাহ নেই? কুরআন অন্য জায়গায় কথাটা সোজাসুজি বলে: তোমাদের ইলাহ এক ইলাহ (১৬:২২), আর এক আল্লাহ ছাড়া কোনো ইলাহ নেই (৩৮:৬৫)। এ আয়াত তাদের কথা শুধু উদ্ধৃত করে, মেনে নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "So Many Voices, One Hearer",
+          "bn": "এত কণ্ঠ, শ্রোতা একজন"
+        },
+        "p": [
+          {
+            "en": "One account of the strangeness comes from Qatada, through at-Tabari's chain. The idolaters, he says, wondered at being called to Allah alone, and said: one God hears the needs of us all! We have not heard of this in the last religion. The second half is what they go on to say in the surah itself, at 38:7. The first half is Qatada's explanation of what lay under the word strange. On his reading the difficulty was one of hearing: so many people with so many needs, and only One to hear them.",
+            "bn": "তাদের কাছে কথাটা এত অদ্ভুত লাগল কেন, তার একটা ব্যাখ্যা আসে কাতাদা থেকে, তাবারীর সনদে। তিনি বলেন, মুশরিকদের এক আল্লাহর দিকে ডাকা হলো, এতেই তারা অবাক হলো। তারা বলল: আমাদের সবার প্রয়োজনের কথা শুনবেন একজন ইলাহ! শেষ ধর্মে তো এমন কথা শুনিনি। কথাটার দ্বিতীয় অংশ সূরাতেই আছে, একটু পরে, ৩৮:৭-এ। প্রথম অংশটা কাতাদার ব্যাখ্যা, 'আজব' শব্দের তলায় কী ছিল তার খোঁজ। তাঁর ব্যাখ্যায় সমস্যাটা শোনা নিয়ে: এত মানুষ, এত প্রয়োজন, আর শুনবেন মাত্র একজন।"
+          },
+          {
+            "en": "At-Tabari's own paraphrase has the same shape and adds a second thing. Has Muhammad made all the objects of worship into one, he has them say, who hears the call of all of us together, and knows the worship of every worshipper among us who worships him? Hearing is joined by knowing. The doubt reaches past whether a voice arrives, to whether the One it reaches can tell each worshipper from the rest. Taken together, the two glosses suggest people who pictured any god as limited in reach. That inference is ours, not the commentators'.",
+            "bn": "তাবারীর নিজের ভাষ্যও একই ধাঁচের, তবে তাতে আরেকটা কথা যোগ হয়। তিনি তাদের মুখে বসান: মুহাম্মাদ কি সব উপাস্যকে এমন একজন বানিয়ে ফেললেন, যিনি আমাদের সবার ডাক একসঙ্গে শোনেন, আর আমাদের মধ্যে যে-ই তাঁর ইবাদত করে তার ইবাদতের খবর রাখেন? শোনার সঙ্গে এখানে জুড়ে গেল জানা। সন্দেহটা শুধু ডাক পৌঁছায় কি না তা নিয়ে নয়। যাঁর কাছে পৌঁছায়, তিনি কি একজন ইবাদতকারীকে আরেকজন থেকে আলাদা করে চেনেন? দুটি ব্যাখ্যা মিলিয়ে পড়লে মনে হয়, যেকোনো উপাস্যের নাগাল তাদের কল্পনায় ছিল সীমিত। এ সিদ্ধান্ত অবশ্য এ লেখার, তাফসীরকারদের নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Room Enough for All Creation",
+          "bn": "সব সৃষ্টির জন্য কি একজনই যথেষ্ট"
+        },
+        "p": [
+          {
+            "en": "A second account is about sufficiency. Al-Baghawi has them ask: how can one God suffice all of creation? Al-Qurtubi has nearly the same words, inside a report he introduces only with it is said. The verb in both is yasa', to be wide enough for something, to have room for it. The doubt here is broader than hearing. It asks whether One could be enough for so many, whatever they needed from Him, or whether some of them would be left outside.",
+            "bn": "দ্বিতীয় ব্যাখ্যাটা যথেষ্ট হওয়া নিয়ে। বাগাভীর বর্ণনায় তারা প্রশ্ন করে: একজন ইলাহ গোটা সৃষ্টির জন্য কুলাবেন কীভাবে? কুরতুবীর কাছেও প্রায় একই কথা আছে, তবে এমন এক বর্ণনার ভেতরে, যার শুরুতে তিনি শুধু 'বলা হয়' লেখেন। দুই জায়গাতেই ক্রিয়াটি ইয়াসাউ, অর্থাৎ কোনো কিছুর জন্য যথেষ্ট প্রশস্ত হওয়া, তাকে জায়গা দিতে পারা। সন্দেহটা এখানে শোনার চেয়েও বড়। এত সৃষ্টির যার যা দরকার, একজন কি সবার জন্য যথেষ্ট হবেন? নাকি কেউ কেউ বাইরে পড়ে থাকবে?"
+          },
+          {
+            "en": "Other commentators place the strangeness elsewhere. For as-Sa'di it lies in the command: partners forbidden, and worship kept for Allah alone. For Ibn Kathir it lies in the claim that the One worshipped is only One, and in being asked to give up what they had received from their fathers, which the reflection on 38:4 sets out. So one question has several answers: His hearing, His sufficiency, the demand for undivided worship, the break with the fathers. The commentators read here do not argue with one another over these, and this reflection does not choose between them.",
+            "bn": "অন্য তাফসীরকারেরা অদ্ভুত লাগার কারণটা দেখেন অন্য জায়গায়। সা'দীর কাছে সেটা আদেশের ভেতরে: শরিক বানানো নিষেধ, ইবাদত শুধু আল্লাহর জন্য। ইবন কাসীরের কাছে সেটা এই দাবিতে যে মাবুদ কেবল একজন, আর বাপ-দাদার কাছ থেকে পাওয়া জিনিস ছেড়ে দেওয়ার ডাকে। সে কথা ৩৮:৪-এর আলোচনায় বিস্তারিত আছে। তাই এক প্রশ্নের জবাব দাঁড়াল কয়েকটি: তাঁর শোনা, তাঁর যথেষ্ট হওয়া, অবিভক্ত ইবাদতের দাবি, বাপ-দাদার পথ থেকে সরে আসা। এখানে পড়া তাফসীরগুলো এ নিয়ে একে অন্যের সঙ্গে তর্কে যায় না। এ লেখাও কোনো একটিকে বেছে নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Past the Limit of Wonder",
+          "bn": "বিস্ময়ের সীমা পেরিয়ে"
+        },
+        "p": [
+          {
+            "en": "The verdict rests on its last word, 'ujab, a form that appears nowhere else in the Qur'an. Is it stronger than the ordinary 'ajib? At-Tabari and the Muyassar simply explain it as 'ajib, strange. Al-Baghawi says 'ajab and 'ujab are one, as people say karim and kuram for generous, kabir and kubar for great, tawil and tuwal for tall, 'arid and 'urad for wide. Al-Jawhari, quoted by al-Qurtubi, treats them alike as well: 'ajib is a matter people wonder at, and so is 'ujab.",
+            "bn": "রায়টা দাঁড়িয়ে আছে শেষ শব্দের উপর: উজাব। এই রূপে শব্দটি কুরআনে আর কোথাও নেই। সাধারণ 'আজীব'-এর চেয়ে এর জোর কি বেশি? তাবারী আর মুয়াসসার সোজাসুজি এর অর্থ করেন আজীব, অদ্ভুত। বাগাভীর মতে আজাব আর উজাব একই। যেমন লোকে উদার বোঝাতে বলে কারীম ও কুরাম, বড় বোঝাতে কাবীর ও কুবার, লম্বা বোঝাতে তাবীল ও তুওয়াল, চওড়া বোঝাতে আরীদ ও উরাদ। কুরতুবী জাওহারীর কথাও আনেন, তিনিও দুটোকে এক করে দেখেন: যে ব্যাপারে মানুষ অবাক হয় তা আজীব, উজাবও তা-ই।"
+          },
+          {
+            "en": "Al-Khalil, also in al-Qurtubi, draws a line between them. 'Ajib is wonder; 'ujab is what has gone past the limit of wonder. His comparison is with height: tawil is something with length in it, tuwal something that has passed the limit of length. On his reading they were not just surprised by the message; they put it beyond anything surprise could cover. Al-Qurtubi himself counts the forms as equal, then reports this distinction, and adds from Muqatil that 'ujab belongs to the speech of Azd Shanu'a. The deniers' plainer word, 'ajib, is treated at 50:2.",
+            "bn": "কুরতুবীর কাছেই আছে খলীলের কথা, যিনি দুটোর মধ্যে রেখা টানেন। আজীব মানে বিস্ময়ের ব্যাপার, আর উজাব হলো যা বিস্ময়ের সীমা ছাড়িয়ে গেছে। তাঁর তুলনাটা উচ্চতা দিয়ে: তাবীল যার মধ্যে দৈর্ঘ্য আছে, তুওয়াল যা দৈর্ঘ্যের সীমা পার হয়ে গেছে। এই ব্যাখ্যায় বার্তাটা শুনে তারা শুধু অবাক হয়নি, একে রেখেছে সব বিস্ময়ের ওপারে। কুরতুবী নিজে রূপগুলোকে সমান ধরেন, তারপর এই পার্থক্যের কথা জানান। মুকাতিল থেকে তিনি আরও আনেন, উজাব আযদ শানূআ গোত্রের ভাষার শব্দ। কাফিরদের মুখের সাদামাটা 'আজীব' শব্দটির আলোচনা আছে ৫০:২-এ।"
+          },
+          {
+            "en": "As-Sa'di fills in what they meant: the message was to be wondered at because, to them, it was false and unsound. He is explaining their judgement, and it is not his own. Look at what that judgement leaves out. Nowhere in the verse do they say why One could not hear everyone, or why One would not be enough. They ask a question, and before anyone can reply they have ruled on it. Strangeness is a report about the listener, about what he is used to. It settles nothing about whether the thing is true.",
+            "bn": "তারা কী বোঝাতে চেয়েছিল, সা'দী তা খুলে বলেন: তাদের কাছে বার্তাটা মিথ্যা আর অসার, তাই এত আজব। এখানে তিনি তাদের রায় ব্যাখ্যা করছেন, এ তাঁর নিজের রায় নয়। সে রায়ে কোন কথাটা নেই, সেটা খেয়াল করার মতো। একজন কেন সবার কথা শুনতে পারবেন না, কেন তিনি যথেষ্ট হবেন না, আয়াতের কোথাও তারা তা বলে না। প্রশ্ন তোলে, আর কেউ জবাব দেওয়ার আগেই রায় দিয়ে বসে। কোনো কথা অদ্ভুত লাগলে তা থেকে জানা যায় শ্রোতা কিসে অভ্যস্ত। কথাটা সত্য কি না, তার ফয়সালা তাতে হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ten Promised, One Refused",
+          "bn": "দশটির কথা দিয়ে একটিতেই আপত্তি"
+        },
+        "p": [
+          {
+            "en": "Two settings are reported for these words. The first is the sickbed of Abu Talib, told at 38:4 in the wording at-Tirmidhi preserves. At-Tabari's version, from Ibn 'Abbas (RA) through Sa'id ibn Jubayr, has a detail which that wording lacks. Hearing that one word is wanted of them, the chiefs answer that they will give it, and ten. Then they ask what it is. When they hear it they rise in alarm, shaking out their clothes, with the words of this verse on their lips. At-Tabari gives the chain and no grading.",
+            "bn": "এ কথাগুলোর দুটি প্রেক্ষাপট বর্ণিত হয়েছে। প্রথমটি আবু তালিবের রোগশয্যা, ৩৮:৪-এ তা তিরমিযীর ভাষায় বলা আছে। তাবারীর বর্ণনাটি আসে সাঈদ ইবন জুবাইরের সূত্রে ইবন আব্বাস (রাঃ) থেকে। তাতে এমন একটা খুঁটিনাটি আছে, যা তিরমিযীর ভাষায় নেই। তাদের কাছে একটি কথা চাওয়া হচ্ছে শুনে সরদারেরা বলে, একটি কেন, দশটি দেব। তারপর জানতে চায় কথাটা কী। শোনার পর ঘাবড়ে গিয়ে কাপড় ঝাড়তে ঝাড়তে তারা উঠে দাঁড়ায়, মুখে এই আয়াতের কথা। তাবারী সনদ দেন, কোনো মান উল্লেখ করেন না।"
+          },
+          {
+            "en": "The second setting comes after 'Umar ibn al-Khattab (RA) accepted Islam, which weighed heavily on Quraysh. Al-Baghawi opens his comment with it: al-Walid ibn al-Mughirah, the eldest of twenty-five chiefs, sends them to Abu Talib to judge between them and his nephew. Al-Qurtubi has a shorter form, under it is said. Neither gives a chain or a grading, so the words this report places on the Prophet's ﷺ lips are not repeated here. In both tellings Abu Jahl promises the one word, and ten more like it, before he knows what it is.",
+            "bn": "দ্বিতীয় প্রেক্ষাপট উমর ইবন খাত্তাব (রাঃ)-এর ইসলাম গ্রহণের পরের, যা কুরাইশের কাছে খুব ভারী ঠেকেছিল। বাগাভী এ ঘটনা দিয়েই তাঁর আলোচনা শুরু করেন। পঁচিশজন সরদারের মধ্যে সবচেয়ে বয়স্ক ওয়ালীদ ইবন মুগীরা তাদের আবু তালিবের কাছে যেতে বলে, যেন তিনি তাদের আর তাঁর ভাতিজার মধ্যে ফয়সালা করে দেন। কুরতুবী আরও সংক্ষেপে কথাটা আনেন, 'বলা হয়' দিয়ে। দুজনের কেউই সনদ বা মান দেন না। তাই এ বর্ণনায় নবী ﷺ-এর মুখে যে কথা এসেছে, তা এখানে তোলা হলো না। দুই বর্ণনাতেই আবু জাহল না জেনেই কথা দিয়ে বসে: সেই একটি কথা তো দেবেই, সঙ্গে দেবে অমন আরও দশটি।"
+          },
+          {
+            "en": "What the chiefs ask for in that second report is worth noticing. Stop mentioning our gods, they say, and we will leave you with your God. Ma'arif al-Qur'an, telling of the sickbed, has them make a similar offer: he may worship any god he likes, so long as he says nothing against theirs. On these accounts they were ready to let him keep his God. The Qur'an says that such people, asked who created the heavens and the earth, would answer Allah (31:25). The word they could not accept was one, and 17:46 follows that same refusal.",
+            "bn": "দ্বিতীয় বর্ণনায় সরদারেরা নিজেরা কী চাইছে, তা খেয়াল করার মতো। তারা বলে, আমাদের উপাস্যদের কথা তোলা বন্ধ করুন, আমরাও আপনাকে আপনার ইলাহ নিয়ে থাকতে দেব। রোগশয্যার ঘটনা বলতে গিয়ে মাআরিফুল কুরআনও তাদের এমন এক প্রস্তাবের কথা জানায়: তিনি যাঁর ইচ্ছা ইবাদত করুন, শুধু তাদের উপাস্যদের বিরুদ্ধে কিছু না বললেই হলো। এসব বিবরণে তাঁর ইলাহকে মেনে নিতে তাদের বাধেনি। কুরআন বলছে, আসমান-জমিন কে সৃষ্টি করেছেন জিজ্ঞেস করলে এমন লোকেরাও বলবে, আল্লাহ (৩১:২৫)। তাদের বাধল একটা শব্দে: এক। ১৭:৪৬-এর আলোচনায় সেই একই আপত্তির কথা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If Everyone Asked at Once",
+          "bn": "সবাই যদি একসঙ্গে চায়"
+        },
+        "p": [
+          {
+            "en": "None of the commentators read here answers the chiefs' doubt with a hadith. One sound narration, not attached to this verse, can be set beside it. In Sahih Muslim (2577), within a longer narration from Abu Dharr (RA), the Prophet ﷺ relates from Allah that if all His servants, from the first to the last, human and jinn, stood in one place and asked of Him, and He gave each of them what was asked, it would take no more from what He has than a needle takes from the sea it is dipped in. At-Tirmidhi's wording of Abu Dharr's narration, which has a similar line, is given at 36:82.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটি সরদারদের সন্দেহের জবাবে হাদীস আনে না। তবে একটি সহীহ বর্ণনা পাশে রাখা যায়, যদিও তা এ আয়াতের সঙ্গে যুক্ত নয়। সহীহ মুসলিমে (২৫৭৭) আবু যর (রাঃ)-এর এক দীর্ঘ বর্ণনার ভেতরে নবী ﷺ আল্লাহর পক্ষ থেকে জানান, প্রথম থেকে শেষ পর্যন্ত তাঁর সব বান্দা, মানুষ ও জিন, যদি এক জায়গায় দাঁড়িয়ে তাঁর কাছে চায়, আর তিনি প্রত্যেককে তার চাওয়া জিনিস দিয়ে দেন, তবু তাঁর কাছে যা আছে তা থেকে কমবে ততটুকুই, সুঁই ডোবালে সাগর থেকে যতটুকু কমে। আবু যরের বর্ণনাটি তিরমিযীর ভাষায় আছে ৩৬:৮২-এ, সেখানেও এমন একটি কথা আছে।"
+          },
+          {
+            "en": "The scene is close to what the commentators say the chiefs found so strange: everyone asking at once, and One who hears them all and is enough for them all. No request is lost among the others, and what He has does not run short. The Qur'an brings the same truth close as well. One woman's complaint was heard by Allah (58:1), and when His servants ask about Him, He is near and answers the caller's call (2:186).",
+            "bn": "তাফসীরকারদের কথা অনুযায়ী সরদারদের যা এত আজব লেগেছিল, দৃশ্যটা তার খুব কাছাকাছি। সবাই একসঙ্গে চাইছে, আর একজনই সবার কথা শুনছেন, একজনই সবার জন্য যথেষ্ট। ভিড়ের মধ্যে কারও চাওয়া হারায় না, আল্লাহর কাছে যা আছে তাতেও টান পড়ে না। কুরআন একই সত্যকে খুব কাছেও নিয়ে আসে। একজন নারীর অভিযোগ আল্লাহ শুনেছেন (৫৮:১)। আর বান্দারা যখন তাঁর কথা জিজ্ঞেস করে, তিনি তো কাছেই, যে ডাকে তার ডাকে সাড়া দেন (২:১৮৬)।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Leaning on What They Doubted",
+          "bn": "তাদের সন্দেহ, আমাদের ভরসা"
+        },
+        "p": [
+          {
+            "en": "The speakers in this verse are the chiefs of Quraysh in the Prophet's ﷺ own time. It reports what they said, and it licenses nothing against any living person or community. It is no label for someone who finds belief difficult, or who asks an honest question about it. Ibn Kathir's words of censure against those men are left out here, as they were at 38:4. What a reader can carry away is a check on the way we ask.",
+            "bn": "এ আয়াতে কথা বলছে নবী ﷺ-এর সময়কার কুরাইশ সরদারেরা। আয়াতটি তাদের কথা জানায়, জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি দেয় না। ঈমান আনতে যার কষ্ট হচ্ছে, কিংবা যে মন থেকে জানতে চেয়ে প্রশ্ন করছে, তার গায়ে সেঁটে দেওয়ার তকমাও এ আয়াত নয়। সেই লোকদের সম্পর্কে ইবন কাসীরের কড়া কথাগুলো ৩৮:৪-এর মতো এখানেও বাদ রাখা হলো। পাঠক এখান থেকে যা নিয়ে যেতে পারেন, তা হলো নিজের চাওয়াটা একবার যাচাই করে দেখা।"
+          },
+          {
+            "en": "The tongue can say there is no god but Allah while old habits of asking stay as they were. One person holds back a small need, as if He had greater matters to attend to. Another makes du'a feeling like a single voice lost among millions. A third keeps some person or possession in reserve, in case asking Him should not be enough. These are not the chiefs' disbelief, and nobody should call them that. They are places where the heart has yet to catch up with what it already affirms.",
+            "bn": "মুখে লা ইলাহা ইল্লাল্লাহ বলেও চাওয়ার পুরোনো অভ্যাসগুলো রয়ে যেতে পারে। কেউ ছোট একটা প্রয়োজনের কথা চেপে যান, যেন আল্লাহর সামনে আরও বড় বড় কাজ পড়ে আছে। কেউ দোয়া করেন, আর মনে হয় লাখো কণ্ঠের ভিড়ে তাঁর গলাটা হারিয়ে যাচ্ছে। কেউ আবার কোনো মানুষ বা সম্পদকে হাতে রেখে দেন, শুধু তাঁর কাছে চাওয়া যদি যথেষ্ট না হয়। এগুলো সরদারদের কুফর নয়, কারও তা বলাও উচিত নয়। মুখ যা মেনে নিয়েছে, মন এখনো সেখানে পুরোপুরি পৌঁছায়নি, এটুকুই।"
+          },
+          {
+            "en": "What seemed to them too much for one God is what a believer leans on every day. He hears us all, so no one has to wait for another to finish. He knows each worshipper, so no one needs an introduction. He is enough for all creation, so an answer given to one takes nothing from the next. The chiefs promised ten words before they knew the one. The reader already knows it, and can say it tonight, there is no god but Allah, and then bring Him the need itself, however small it looks.",
+            "bn": "একজন ইলাহের পক্ষে যা তাদের কাছে অসম্ভব মনে হয়েছিল, মুমিন প্রতিদিন তার উপরই ভর দেয়। তিনি সবার কথা শোনেন, তাই কারও শেষ হওয়ার অপেক্ষায় কাউকে বসে থাকতে হয় না। প্রত্যেক ইবাদতকারীকে তিনি চেনেন, তাই কারও পরিচয় দেওয়ার দরকার পড়ে না। গোটা সৃষ্টির জন্য তিনি যথেষ্ট, তাই একজনকে দিলে আরেকজনের ভাগে কম পড়ে না। সরদারেরা একটি কথা কী তা না জেনেই দশটির কথা দিয়েছিল। পাঠক সেই একটি কথা আগে থেকেই জানেন। আজ রাতেই তিনি বলতে পারেন, আল্লাহ ছাড়া কোনো ইলাহ নেই। তারপর নিজের প্রয়োজনটা তাঁর সামনে রাখতে পারেন, যত ছোটই মনে হোক।"
+          }
+        ]
+      }
+    ]
+  },
   "38:6": {
     "sections": [
       {
