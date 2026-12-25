@@ -4171,6 +4171,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "53:50": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Word Added to 'Ad",
+          "bn": "‘আদ নামের পাশে বাড়তি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Wa-annahu ahlaka 'Adan al-ula: and that He destroyed the first 'Ad. These are four Arabic words, and another clause in the run that the reflection on 53:45 traces. Just before it the run has spoken of laughter and tears, death and life, the pair, the next creation, wealth, and the Lord of a star. With ahlaka, He destroyed, it turns to history. The verb will serve for others too: the reflection on 53:52 shows how it reaches the people of Nuh (AS) without being repeated.",
+            "bn": "ওয়া আন্নাহু আহলাকা ‘আদানিল ঊলা: আর এই যে, তিনিই প্রথম ‘আদকে ধ্বংস করেছেন। আরবিতে চারটি শব্দ। একের পর এক বাক্যের যে সারি চলছে, এটি তারই আরেকটি, আর সারিটার কথা আছে ৫৩:৪৫-এর আলোচনায়। ঠিক আগে সেখানে এসেছে হাসি আর কান্না, মৃত্যু আর জীবন, নারী-পুরুষের জোড়া, আবার সৃষ্টি করা, সম্পদ, আর এক তারার রব। ‘আহলাকা’, তিনি ধ্বংস করেছেন, শব্দটি এসে কথা ঘুরিয়ে দেয় ইতিহাসের দিকে। ক্রিয়াটি সামনে অন্যদের বেলাতেও কাজে লাগবে। দ্বিতীয়বার উচ্চারিত না হয়েও সেটা কীভাবে নূহ (আঃ)-এর জাতি পর্যন্ত পৌঁছায়, ৫৩:৫২-এর আলোচনায় তা দেখানো হয়েছে।"
+          },
+          {
+            "en": "The verse says who acted and upon whom. It does not say how, or for what wrong. The one thing it adds about 'Ad is al-ula, the first. The Qur'an names 'Ad in more than twenty places, and only here does the name carry this word. Mostly it is plain 'Ad; 11:60 adds the people of Hud, and 89:7 adds Iram. So the question is short: first in relation to whom? The commentators consulted here do not give one answer.",
+            "bn": "কে করেছেন আর কাদের উপর, আয়াতটি সেটুকু বলে। কীভাবে, কোন অপরাধে, তা বলে না। ‘আদ সম্পর্কে বাড়তি জানায় শুধু একটা কথা: আল-ঊলা, প্রথম। কুরআনে ‘আদের নাম এসেছে বিশটিরও বেশি জায়গায়, অথচ নামের সঙ্গে এই শব্দ আছে কেবল এখানে। বেশির ভাগ জায়গায় শুধুই ‘আদ। ১১:৬০ যোগ করে হূদের জাতি, ৮৯:৭ যোগ করে ইরাম। প্রশ্নটা তাই ছোট: কার তুলনায় প্রথম? এখানে যে তাফসীরগুলো দেখা হয়েছে, সেগুলো এক উত্তর দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Branch Living in Makkah",
+          "bn": "মক্কায় যে শাখাটি ছিল"
+        },
+        "p": [
+          {
+            "en": "At-Tabari first says who is meant: 'Ad son of Iram, the people Allah destroyed with a furious, roaring wind. Their line is set out in the reflection on 89:6 and 89:7. Then he explains the word first. The children of Luqaym ibn Hazzal, who also descended from 'Ad the Elder, were living in Makkah in the days when Allah sent His punishment on 'Ad the Elder. They were there with their brothers the Amalekites, whom he traces back to Sam by another line.",
+            "bn": "তাবারী আগে বলে নেন এরা কারা: ইরামের পুত্র ‘আদ, যাদের আল্লাহ ধ্বংস করেছিলেন প্রচণ্ড গর্জনকারী ঝড়ো বাতাসে। তাদের বংশধারার কথা আছে ৮৯:৬ ও ৮৯:৭-এর আলোচনায়। তারপর তিনি প্রথম শব্দটার ব্যাখ্যা দেন। লুকাইম ইবন হাযযালের সন্তানেরাও ছিল বড় ‘আদের বংশধর। আল্লাহ যখন বড় ‘আদের উপর আযাব পাঠান, তখন তারা থাকত মক্কায়, তাদের ভাই আমালেকাদের সঙ্গে। আমালেকাদের বংশও তিনি সাম পর্যন্ত নিয়ে যান, তবে অন্য ধারায়।"
+          },
+          {
+            "en": "They were not with their people in 'Ad's own land, he says, and so the punishment that struck their people did not strike them. These are the later 'Ad, 'Ad al-akhira, and they perished afterwards. On this account the word first tells two related groups apart. Those whom the wind took are called the first 'Ad because they were destroyed before the later ones. The word is measured inside one family, and it marks only who fell earlier.",
+            "bn": "তিনি বলেন, নিজেদের জাতির সঙ্গে ‘আদের এলাকায় তারা ছিল না, তাই জাতির উপর যে আযাব পড়েছিল তা তাদের উপর পড়েনি। এরাই পরবর্তী ‘আদ, ‘আদ আল-আখিরা। তারাও পরে ধ্বংস হয়। এ বিবরণে প্রথম শব্দটা একই বংশের দুই দলকে আলাদা করে চেনায়। ঝড় যাদের নিয়ে গেছে তারা প্রথম ‘আদ, কারণ পরবর্তীদের আগেই তারা ধ্বংস হয়েছে। হিসাবটা এক পরিবারের ভেতরের, আর শব্দটা জানায় শুধু কে আগে শেষ হয়েছে।"
+          },
+          {
+            "en": "At-Tabari tells this in his own voice, and when he reaches the end of the later 'Ad he gives a chain: Ibn Humayd, from Salama, from Ibn Ishaq. So the account is a commentator's report, not a hadith of the Prophet ﷺ. The verse itself mentions no Makkah, no branch and no second 'Ad. The story is brought in to explain a word, and it should be held with the weight of an explanation.",
+            "bn": "তাবারী এটা বলেন নিজের ভাষায়। পরবর্তী ‘আদের শেষ পরিণতির জায়গায় এসে তিনি সনদ দেন: ইবন হুমাইদ, তিনি সালামা থেকে, তিনি ইবন ইসহাক থেকে। কাজেই এটা তাফসীরকারের আনা বর্ণনা, নবী ﷺ-এর হাদিস নয়। আয়াতে মক্কার কথা নেই, কোনো শাখার কথা নেই, দ্বিতীয় কোনো ‘আদের কথাও নেই। একটা শব্দ বোঝাতে কাহিনিটা আনা হয়েছে, আর ব্যাখ্যার যতটুকু ওজন, একে ততটুকুই দেওয়া উচিত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "First Among the Ruined Nations",
+          "bn": "ধ্বংস হওয়া জাতির মধ্যে প্রথম"
+        },
+        "p": [
+          {
+            "en": "At-Tabari sets a second answer beside it. Ibn Zayd used to say that they were called the first 'Ad only because they were the first of the nations to be destroyed. The report at-Tabari then gives, through Yunus from Ibn Wahb, is worded more loosely: it is said that they are among the first of the nations. On this view nothing depends on a second 'Ad. The word measures this people against the nations that fell after them.",
+            "bn": "এর পাশে তাবারী আরেকটা উত্তর রাখেন। ইবন যায়দ বলতেন, তাদের প্রথম ‘আদ বলা হয় কেবল এ কারণে যে জাতিগুলোর মধ্যে তারাই প্রথম ধ্বংস হয়েছে। এরপর ইউনুসের মাধ্যমে ইবন ওয়াহব থেকে তাবারী যে বর্ণনা দেন, তার ভাষা একটু ঢিলেঢালা: বলা হয়, তারা প্রথম দিকের জাতিগুলোর একটি। এ মতে দ্বিতীয় ‘আদ বলে কেউ না থাকলেও চলে। শব্দটা তাদের মাপে পরে ধ্বংস হওয়া জাতিগুলোর পাশে রেখে।"
+          },
+          {
+            "en": "That raises a question, because 53:52 says that the people of Nuh (AS) were before. Al-Qurtubi's wording of Ibn Zayd's view answers it: they were the first nation destroyed after Nuh (AS). Ma'arif al-Qur'an, citing Mazhari, says the same. The reflection on 53:52 takes up that order. Here it is enough to see that the word first can hold for 'Ad without denying that another people fell earlier.",
+            "bn": "এখানে একটা প্রশ্ন ওঠে, কারণ ৫৩:৫২ বলছে নূহ (আঃ)-এর জাতি ছিল আরও আগে। ইবন যায়দের মতটি কুরতুবী যে ভাষায় এনেছেন, তাতেই উত্তর আছে: নূহ (আঃ)-এর পরে ধ্বংস হওয়া প্রথম জাতি এরাই। মাযহারীর বরাতে মাআরিফুল কুরআনও একই কথা বলে। সেই আগে-পরের আলোচনা ৫৩:৫২-এর লেখায় আছে। এখানে এটুকু বোঝাই যথেষ্ট যে ‘আদকে প্রথম বললে তাদের আগে আর কেউ ধ্বংস হয়নি, এমন দাবি করা হয় না।"
+          },
+          {
+            "en": "Al-Qurtubi's own opening explanation is nearer: they were called the first because they were before Thamud, whom the very next verse names. Then he adds, with it is said, that Thamud were before 'Ad. He argues for neither. A reader may recall 7:74, where Salih (AS) reminds Thamud that they were made successors after 'Ad. Al-Qurtubi does not bring that verse in here, so it is offered as something to read alongside him, not as his proof.",
+            "bn": "কুরতুবী নিজে শুরুতে যে ব্যাখ্যা দেন, তা আরও কাছের: তারা সামূদের আগে ছিল, তাই তাদের প্রথম বলা হয়েছে। ঠিক পরের আয়াতেই সামূদের নাম আসে। তারপর ‘বলা হয়’ বলে তিনি উল্টো কথাটাও আনেন, সামূদ ছিল ‘আদের আগে। কোনোটির পক্ষেই তিনি যুক্তি দেন না। পাঠকের মনে পড়তে পারে ৭:৭৪, যেখানে সালিহ (আঃ) সামূদকে মনে করিয়ে দেন যে ‘আদের পরে তাদেরই স্থলাভিষিক্ত করা হয়েছে। কুরতুবী এখানে আয়াতটি আনেননি। তাই এটি তাঁর কথার পাশে রেখে পড়ার জন্য দেওয়া হলো, তাঁর দলিল হিসেবে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who, Then, Came Second?",
+          "bn": "তাহলে দ্বিতীয় কারা?"
+        },
+        "p": [
+          {
+            "en": "Where there is a first, readers look for a second, and the commentaries offer more than one. For at-Tabari it is the kin who were away in Makkah. Al-Baghawi says that the people of Hud (AS) were destroyed by the wind and had descendants, and these were the later 'Ad. Al-Qurtubi reports a view like it: the first is 'Ad son of Iram, and the second are from the children of the first. The meaning, he remarks, is close.",
+            "bn": "প্রথম থাকলে পাঠক দ্বিতীয়কেও খোঁজেন, আর তাফসীরগুলোতে তার একাধিক উত্তর মেলে। তাবারীর কাছে তারা সেই আত্মীয়রা, যারা তখন মক্কায় ছিল। বাগাভী বলেন, হূদ (আঃ)-এর জাতি ঝড়ে ধ্বংস হয়, তবে তাদের বংশধর ছিল, আর তারাই পরবর্তী ‘আদ। কুরতুবীও এর কাছাকাছি একটা মত আনেন: প্রথম হলো ইরামের পুত্র ‘আদ, আর দ্বিতীয় ‘আদ সেই প্রথমেরই সন্তানদের থেকে। তাঁর মন্তব্য, অর্থ কাছাকাছিই।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an speaks of two branches of this people, known as the first and the latter, and it calls Thamud the second 'Ad. So the second may be absent kin, surviving descendants, or a nation with a prophet of its own. These differences are real, and this article does not choose between them. None of these commentators draws a ruling or a point of belief from the answer.",
+            "bn": "মাআরিফুল কুরআন এ জাতির দুই শাখার কথা বলে, একটি প্রথম, অন্যটি পরবর্তী নামে পরিচিত। আর সামূদকে বলে দ্বিতীয় ‘আদ। কাজেই দ্বিতীয় বলতে দূরে থাকা আত্মীয়ও হতে পারে, বেঁচে থাকা বংশধরও হতে পারে, আবার নিজস্ব নবী পাওয়া আলাদা এক জাতিও হতে পারে। এই মতভেদ সত্যিকারের, আর এ লেখা কোনো একটি বেছে নেয় না। এই তাফসীরকারদের কেউ উত্তরটা থেকে কোনো বিধান বা আকিদার বিষয় বের করেননি।"
+          },
+          {
+            "en": "Which of them were the people of Hud (AS)? Ibn Kathir, al-Baghawi, as-Sa'di and al-Muyassar all answer: the first 'Ad. Al-Qurtubi closes his list with a view, again under it is said, that turns this round. On it the later 'Ad were al-jabbarun, the mighty and overbearing, and they were the people of Hud (AS). He names no one who held it and adds nothing in its support, so it stands here simply as a view he passed on.",
+            "bn": "হূদ (আঃ)-এর জাতি তবে কোনটি? ইবন কাসীর, বাগাভী, সা'দী ও মুয়াসসার, সবার উত্তর এক: প্রথম ‘আদ। কুরতুবী তাঁর তালিকা শেষ করেন এমন এক মত দিয়ে, যা কথাটা উল্টে দেয়। এটিও এসেছে ‘বলা হয়’ বলে। সে মতে পরবর্তী ‘আদ ছিল আল-জাব্বারূন, প্রবল ও দাপুটে এক দল, আর তারাই হূদ (আঃ)-এর জাতি। মতটা কার, তিনি তা বলেননি, পক্ষে কিছু যোগও করেননি। তাই এখানে এটি কেবল তাঁর পৌঁছে দেওয়া একটি মত হিসেবেই রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Endings Under One Name",
+          "bn": "এক নামে দুই পরিণতি"
+        },
+        "p": [
+          {
+            "en": "The later 'Ad perished too, and here one name stands behind two accounts. In at-Tabari, the report from Ibn Ishaq says their end came through baghy, the wrong some of them did to others, until they wiped one another out by killing. Al-Qurtubi also cites Ibn Ishaq, without a chain: the first 'Ad was destroyed by the roaring wind, and then the other was destroyed by the shout, as-sayha. None of the commentaries consulted here reconciles the two.",
+            "bn": "পরবর্তী ‘আদও ধ্বংস হয়, আর এখানে একই নামের পেছনে দুই রকম বিবরণ। তাবারীতে ইবন ইসহাকের বর্ণনা বলে, তাদের শেষ হয়েছে ‘বাগই’, অর্থাৎ একে অন্যের উপর জুলুমের কারণে। খুনোখুনি করে তারা পরস্পরকে নিঃশেষ করে ফেলে। কুরতুবীও ইবন ইসহাকের নাম নেন, তবে সনদ ছাড়া: প্রথম ‘আদ ধ্বংস হয় গর্জনকারী ঝড়ে, তারপর অন্যটি ধ্বংস হয় সাইহায়, এক বিকট আওয়াজে। এখানে দেখা কোনো তাফসীরই দুই বিবরণকে মেলানোর চেষ্টা করেনি।"
+          },
+          {
+            "en": "The verse is silent about this second ending. Still, at-Tabari's account gives something to think about, if it is taken as what it is, a report. The people in it were out of the wind's path. What finished them came from among themselves. Escaping a calamity had not made them safe for each other. That last thought is this article's own, not at-Tabari's.",
+            "bn": "এই দ্বিতীয় পরিণতি নিয়ে আয়াতটি চুপ। তবু তাবারীর বিবরণে ভাবার খোরাক আছে, যদি একে বর্ণনা হিসেবেই নেওয়া হয়। এ বিবরণের মানুষগুলো ঝড়ের পথে ছিল না। তাদের শেষ করেছে যা, তা এসেছে নিজেদের ভেতর থেকেই। এক বিপদ থেকে বেঁচে গিয়েও তারা একে অন্যের জন্য নিরাপদ হয়ে ওঠেনি। শেষ কথাটা এই লেখার নিজের, তাবারীর নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How the Arabs Said 'Now'",
+          "bn": "আরবদের মুখে ‘এখন’ শব্দটি"
+        },
+        "p": [
+          {
+            "en": "The words 'Adan al-ula are recited in two ways, and at-Tabari explains both. Most reciters of Kufa and some of the Makkans sound the nun at the end of 'Adan with a kasra and keep the hamza: 'Adani l-ula. Al-Qurtubi calls sounding the tanwin and the hamza the reading of the majority. Most reciters of Madinah and some of Basra drop the hamza and run the nun into the lam, which then sounds doubled: 'Adal-lula. Al-Qurtubi names Nafi' and Abu 'Amr among them.",
+            "bn": "‘আদান আল-ঊলা’ কথাটি দুইভাবে পড়া হয়, তাবারী দুটোই বুঝিয়ে দেন। কুফার অধিকাংশ কারী আর মক্কার কেউ কেউ ‘আদানের শেষের নূন যের দিয়ে স্পষ্ট পড়েন, হামযাও রাখেন: ‘আদানিল ঊলা। তানবীন ও হামযা স্পষ্ট রাখার এই পাঠকে কুরতুবী বলেন অধিকাংশের পাঠ। মদীনার অধিকাংশ আর বসরার কোনো কোনো কারী হামযা বাদ দিয়ে নূনকে লামের সঙ্গে মিলিয়ে দেন, তখন লামটি দ্বিগুণ শোনায়: ‘আদাল লূলা। এঁদের মধ্যে কুরতুবী নাফি' ও আবু আমরের নাম নেন।"
+          },
+          {
+            "en": "At-Tabari shows that the second is something the Arabs did in ordinary speech. He passes on a phrase heard from them: qum lan 'anna, for qum al-ana 'anna, get up now and leave us. The hamza of al-an, now, has gone, and the lam has taken its vowel. Al-Baghawi and al-Qurtubi give the same phrase. Al-Baghawi adds one detail for this verse: Qalun, reciting from Nafi', puts a hamza in the place of the waw.",
+            "bn": "দ্বিতীয় পাঠটি যে আরবদের রোজকার কথারই ধরন, তাবারী তা দেখিয়ে দেন। তাদের মুখে শোনা একটা কথা তিনি শোনান: ‘কুম লানা আন্না’, আসলে ‘কুমিল আনা আন্না’, মানে এখন ওঠো, আমাদের ছেড়ে যাও। ‘আল-আন’, অর্থাৎ এখন, শব্দটির হামযা চলে গেছে, তার হরকত বসেছে লামের উপর। বাগাভী ও কুরতুবীও একই কথাটি আনেন। এ আয়াত নিয়ে বাগাভী আরেকটু যোগ করেন: নাফি' থেকে কালূন ওয়াওয়ের জায়গায় হামযা পড়েন।"
+          },
+          {
+            "en": "At-Tabari has a preference. He holds the Kufan reading to be the right one in his view, because it is the purest speech of the Arabs, and he leaves the merging to the people of the desert for whom it comes by nature. Yet he ends by calling the other allowed and not rejected, ja'iza ghayr marduda. None of the commentators who mention the two readings gives them different meanings: on both, the verse says the same thing about the same people.",
+            "bn": "তাবারীর একটা পছন্দ আছে। কুফার পাঠকেই তিনি নিজের মতে সঠিক ধরেন, কারণ আরবদের ভাষায় সেটাই সবচেয়ে বিশুদ্ধ। মিলিয়ে পড়াটা তিনি ছেড়ে দেন মরুভূমির সেই লোকদের জন্য, যাদের মুখে ওটা স্বভাবতই আসে। তবু শেষে অন্য পাঠটি সম্পর্কে বলেন, জাইযা গাইরু মারদূদা: তা জায়েজ, প্রত্যাখ্যাত নয়। যাঁরা দুই পাঠের কথা এনেছেন, তাঁদের কেউ দুটির আলাদা অর্থ দেননি। দুই পাঠেই আয়াতটি একই জাতি সম্পর্কে একই কথা বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Four Words Could Recall",
+          "bn": "চার শব্দে যা মনে পড়ে"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir fills in what the verse leaves out, and he does it by quoting the Qur'an. For who they were he cites 89:6 to 89:8, and for how they ended 69:6 and 69:7, the wind set over them for seven nights and eight days. Between the two he puts a sentence of his own: they were among the strongest and mightiest of people, and the most insolent towards Allah and His messenger. As-Sa'di gives the cause in a clause: this was when they denied Hud (AS).",
+            "bn": "আয়াতে যা বলা নেই, ইবন কাসীর তা পূরণ করেন কুরআন দিয়েই। তারা কারা, সে জন্য আনেন ৮৯:৬ থেকে ৮৯:৮। কীভাবে শেষ হলো, সে জন্য আনেন ৬৯:৬ ও ৬৯:৭, যেখানে সাতটি রাত আর আটটি দিন তাদের উপর ঝড় চাপিয়ে রাখার কথা আছে। দুইয়ের মাঝখানে তাঁর নিজের একটা বাক্য: তারা ছিল সবচেয়ে শক্তিশালী ও প্রবল মানুষদের দলে, আর আল্লাহ ও তাঁর রাসূলের সামনে সবচেয়ে উদ্ধত। কারণটা সা'দী বলেন এক কথায়: এটা ঘটেছিল যখন তারা হূদ (আঃ)-কে মিথ্যাবাদী বলেছিল।"
+          },
+          {
+            "en": "The full story is told elsewhere and is not repeated here: the call of Hud (AS) from 7:65, the boast about strength in 41:15, the cloud they took for rain in 46:24. The reflection on 89:6 and 89:7 notes that the story of 'Ad was well known to the first hearers. One name in a list, we may suppose, was enough to bring it back: a people proud that no one was stronger, and a single verb that closed their account.",
+            "bn": "পুরো কাহিনি অন্য জায়গায় আছে, এখানে তা আবার বলা হচ্ছে না। ৭:৬৫ থেকে হূদ (আঃ)-এর ডাক, ৪১:১৫-তে শক্তির বড়াই, ৪৬:২৪-এ সেই মেঘ, যাকে তারা বৃষ্টির মেঘ ভেবেছিল। ৮৯:৬ ও ৮৯:৭-এর আলোচনায় বলা হয়েছে, ‘আদের কাহিনি প্রথম শ্রোতাদের ভালো করেই জানা ছিল। তালিকায় একটা নাম শুনলেই সবটা মনে পড়ে যাওয়ার কথা: এক জাতি, যাদের গর্ব ছিল তাদের চেয়ে শক্তিশালী কেউ নেই, আর একটিমাত্র ক্রিয়া, যা তাদের হিসাব চুকিয়ে দিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Third 'Ad to Name",
+          "bn": "তৃতীয় কোনো ‘আদ নেই"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse speaks of one people of the distant past and of what Allah did with them. It licenses nothing against any living person or community. No nation today is 'Ad, and nobody has the right to call one the heirs of 'Ad. Nor may a storm that strikes people now be read as a sentence passed on them. The commentators did not agree even on who the second 'Ad were, so no one should claim to recognise a third.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি বলছে বহু আগের একটি জাতির কথা, আর আল্লাহ তাদের সঙ্গে কী করেছেন সেই কথা। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। আজকের কোনো জাতি ‘আদ নয়, আর কাউকে ‘আদের উত্তরসূরি বলে ডাকার অধিকারও কারও নেই। এখন কোথাও ঝড় আঘাত করলে তাকে আক্রান্ত মানুষদের উপর শাস্তির রায় বলে পড়া যাবে না। দ্বিতীয় ‘আদ কারা, তা নিয়েই তাফসীরকারেরা একমত হননি। তৃতীয় কাউকে চিনে ফেলার দাবি তাই কারও করা উচিত নয়।"
+          },
+          {
+            "en": "None of the commentaries consulted here attaches a hadith of the Prophet ﷺ to this verse, so none is quoted, and none gives an occasion of revelation. Where they name a source for the word first, it is Ibn Ishaq, Ibn Zayd or Mazhari; the rest is their own explanation, or a view whose holder they leave unnamed. All of this helps with a word. It does not stand level with the verse, which itself tells us this much: there was a first 'Ad, and it was Allah who destroyed them.",
+            "bn": "এখানে দেখা কোনো তাফসীর এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদিস জুড়ে দেয়নি, তাই কোনো হাদিস উদ্ধৃত হলো না। কোনো শানে নুযূলও সেগুলোতে নেই। প্রথম শব্দটার ব্যাখ্যায় তারা যখন কোনো সূত্রের নাম নেয়, তা ইবন ইসহাক, ইবন যায়দ বা মাযহারী। বাকিটা তাদের নিজেদের ব্যাখ্যা, নয়তো এমন মত, যার প্রবক্তার নাম তারা বলে না। একটা শব্দ বুঝতে এগুলো কাজে লাগে। কিন্তু আয়াতের সমান মর্যাদা এগুলোর নয়। আয়াত নিজে জানায় এটুকু: প্রথম ‘আদ বলে এক জাতি ছিল, আর তাদের ধ্বংস করেছেন আল্লাহই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Spared Once, Answerable Still",
+          "bn": "একবার রেহাই, তবু জবাবদিহি"
+        },
+        "p": [
+          {
+            "en": "First is a small word with a quiet consequence. Whichever answer one leans towards, someone came after 'Ad and could look back at them: a branch, their descendants, Thamud, or the nations that followed. Whoever comes later has the earlier ending in view. That is the reader's place too. We meet 'Ad from a long way off, with the outcome already told, and the only part still open is what we do with having been told.",
+            "bn": "প্রথম শব্দটা ছোট, কিন্তু তার একটা নীরব ফল আছে। যে উত্তরই কারও মনে ধরুক, ‘আদের পরে কেউ না কেউ এসেছে, যারা পেছনে তাকিয়ে তাদের দেখতে পারত: কোনো শাখা, তাদের বংশধর, সামূদ, কিংবা পরের জাতিগুলো। যে পরে আসে, আগের জনের পরিণতি তার চোখের সামনেই থাকে। পাঠকের জায়গাও সেখানে। ‘আদের কথা আমরা শুনছি বহু দূর থেকে, শেষটা জেনেই। এখন বাকি শুধু এটুকু, জেনে আমরা কী করি।"
+          },
+          {
+            "en": "At-Tabari's report leaves a more private question. Most of us can name something that passed us by and struck someone else: an illness, a flood, an accident on a road we had just left. It is easy to take such an escape as approval. A better use of it is to thank Allah, to ask what the spared years are for, and to begin close to home: whom am I wronging among my own people, and what would it take to stop today?",
+            "bn": "তাবারীর বর্ণনা থেকে আরও ব্যক্তিগত একটা প্রশ্ন উঠে আসে। আমাদের প্রায় সবারই মনে পড়বে এমন কিছু, যা আমাদের পাশ কাটিয়ে অন্যের উপর পড়েছে: অসুখ, বন্যা, এইমাত্র পেরিয়ে আসা রাস্তায় কোনো দুর্ঘটনা। এমন রেহাইকে নিজের ভালো হওয়ার প্রমাণ ভেবে নেওয়া সহজ। তার চেয়ে ভালো হয় আল্লাহর শোকর করা, আর ভাবা, এই বাড়তি বছরগুলো কিসের জন্য। শুরুটা হোক ঘর থেকেই: আপন মানুষদের মধ্যে কার উপর আমি জুলুম করছি, আর আজই তা থামাতে হলে কী করতে হবে?"
+          }
+        ]
+      }
+    ]
+  },
   "53:52": {
     "sections": [
       {

@@ -66727,6 +66727,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Give your tongue, hands and feet good work now, for on that Day they testify; and if you were slandered, the truth about you is not lost with Allah.",
     "lessonBn": "জিহ্বা, হাত আর পা-কে এখনই ভালো কাজে লাগান, সেদিন তারা সাক্ষ্য দেবে। আর আপনার নামে মিথ্যা রটে থাকলে জেনে রাখুন, আল্লাহর কাছে সত্যটা হারায়নি।"
+  },
+  "53:50": {
+    "reflectionEn": "One word makes me stop: first. Not simply 'Ad, but the first 'Ad. A first suggests that something came after. One early account says a branch of that people was living away in Makkah when the wind came, so it missed them. They lived on, and later they wronged one another until they had wiped each other out. I cannot check every detail, but the question reaches me. I too have been missed by things that struck others: an illness, an accident, a loss. What did I do with the years that followed? Being spared is no certificate that I was better. It is time placed in my hands, and I spend it on the people nearest to me, well or badly.",
+    "reflectionBn": "একটা শব্দে এসে থেমে যাই: প্রথম। শুধু ‘আদ নয়, প্রথম ‘আদ। প্রথম বললেই মনে হয়, পরেও কেউ ছিল। পুরোনো এক বর্ণনায় আছে, ঝড় যখন আসে তখন ওই জাতির একটা শাখা দূরে মক্কায় থাকত, তাই ঝড় তাদের গায়ে লাগেনি। তারা বেঁচে গেল। পরে নিজেরাই একে অন্যের উপর জুলুম করতে করতে পরস্পরকে শেষ করে দিল। খুঁটিনাটি সব যাচাই করার সাধ্য আমার নেই, তবে প্রশ্নটা আমার কাছেও আসে। কত কিছু অন্যের উপর দিয়ে গেছে, আমাকে ছোঁয়নি: অসুখ, দুর্ঘটনা, প্রিয় কাউকে হারানো। তারপরের বছরগুলো দিয়ে আমি কী করলাম? বেঁচে যাওয়া মানে এই নয় যে আমি অন্যদের চেয়ে ভালো ছিলাম। ওটা হাতে পাওয়া সময়। ভালোভাবে হোক বা মন্দভাবে, সেই সময় আমি খরচ করি সবচেয়ে কাছের মানুষগুলোর উপরই।",
+    "pointsEn": [
+      "What has passed me by in recent years that struck someone else, and have I ever thanked Allah for that particular escape?",
+      "When I am spared something, do I quietly assume that I deserved it more than those who were not?",
+      "Is there someone in my own family or circle whom I wrong little by little, while I keep watch only for dangers from outside?",
+      "If my life up to today were called the first part, what would I want the second part to be known for?",
+      "When people of knowledge answer a question differently, can I leave it open, or do I need one side to lose?"
+    ],
+    "pointsBn": [
+      "গত কয়েক বছরে কোন বিপদ আমার পাশ কাটিয়ে অন্য কারও উপর পড়েছে? সেই রেহাইটুকুর জন্য আলাদা করে কখনো আল্লাহর শোকর করেছি কি?",
+      "কোনো কিছু থেকে বেঁচে গেলে আমি কি মনে মনে ধরে নিই, যারা বাঁচেনি তাদের চেয়ে আমি এর বেশি যোগ্য ছিলাম?",
+      "বাইরের বিপদের দিকে চোখ রাখতে রাখতে নিজের পরিবারে বা কাছের কারও উপর আমি কি একটু একটু করে জুলুম করে যাচ্ছি?",
+      "আজ পর্যন্ত আমার জীবনটাকে যদি প্রথম ভাগ বলা হয়, দ্বিতীয় ভাগটা লোকে কী দিয়ে মনে রাখুক বলে আমি চাই?",
+      "আলেমরা কোনো প্রশ্নের ভিন্ন ভিন্ন উত্তর দিলে আমি কি সেটা খোলা রেখে দিতে পারি, নাকি এক পক্ষকে হারতেই হবে?"
+    ],
+    "lessonEn": "Being spared is time, not proof that you were better: thank Allah for what has passed you by, and use the years after it to deal justly with your own people.",
+    "lessonBn": "বেঁচে যাওয়া মানে হাতে সময় পাওয়া, ভালো হওয়ার সনদ পাওয়া নয়। যা আপনার পাশ কাটিয়ে গেছে তার জন্য আল্লাহর শোকর করুন, আর তারপরের বছরগুলোতে আপন মানুষদের সঙ্গে ইনসাফ করুন।"
   }
 };
 
