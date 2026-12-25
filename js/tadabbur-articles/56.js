@@ -2231,6 +2231,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "56:28": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Answer Begins With a Tree",
+          "bn": "উত্তর শুরু একটি গাছ দিয়ে"
+        },
+        "p": [
+          {
+            "en": "Fi sidrin makhdud: among lote trees stripped of their thorns. The verse is three Arabic words long, and it opens the reply to the question of 56:27, what are the companions of the right? At-Tabari marks the join. Allah then began, he says, to tell what He has prepared for them in the Garden, and how they will be once they enter it. The verse names no people, only a place among trees, so at-Tabari supplies the missing word: they are among lote trees.",
+            "bn": "ফী সিদরিম মাখদূদ: কাঁটা ছাড়ানো বরই গাছের মাঝে। আরবিতে মাত্র তিনটি শব্দ। ৫৬:২৭ আয়াতের প্রশ্ন ছিল, কেমন সেই ডান দিকের দল? তার উত্তর শুরু হয় এখান থেকে। জোড়াটা তাবারী ধরিয়ে দেন। তিনি বলেন, এরপর আল্লাহ বলতে শুরু করলেন জান্নাতে তাদের জন্য কী তৈরি রেখেছেন, আর সেখানে ঢোকার পর তাদের অবস্থা কেমন হবে। আয়াতে মানুষগুলোর উল্লেখ নেই, আছে শুধু গাছের মাঝে একটা জায়গা। না-বলা শব্দটা তাবারী জুড়ে দেন: তারা থাকবে বরই গাছের মাঝে।"
+          },
+          {
+            "en": "He supplies something else as well. The verse says sidr, the lote tree, and at-Tabari explains it by its fruit: in the fruit of lote trees, loaded, their thorns gone. Al-Qurtubi does the same with one word, nabq, the lote's own fruit, whose name is discussed on 53:14. The Muyassar stays with the tree itself, and as-Sa'di ends on its shade. So before makhdud is explained, the commentaries already have two gifts in view: what hangs from a lote tree, and what it is to rest beneath one.",
+            "bn": "তিনি আরও একটা জিনিস যোগ করেন। আয়াতে আছে সিদর, অর্থাৎ বরই গাছ। তাবারী তা বোঝান ফল দিয়ে: ফলে বোঝাই, কাঁটা চলে যাওয়া বরই গাছের ফলের মাঝে। কুরতুবী একই কাজ করেন এক শব্দে, নাবক, মানে বরই ফল। শব্দটি নিয়ে আলোচনা আছে ৫৩:১৪-এ। মুয়াসসার গাছেই থাকে, আর সা'দী শেষ করেন তার ছায়ায়। অর্থাৎ মাখদূদ শব্দের ব্যাখ্যায় যাওয়ার আগেই তাফসীরগুলোর চোখে দুটি উপহার ধরা পড়ে: বরই গাছের ডালে যা ঝোলে, আর তার নিচে বসলে যে আরাম মেলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word for Cutting Away",
+          "bn": "ছেঁটে ফেলার এক শব্দ"
+        },
+        "p": [
+          {
+            "en": "Makhdud is where the commentators stop. Its root, kh-d-d, occurs nowhere else in the Qur'an, so no second verse helps to fix the sense. Al-Qurtubi explains the word through its verb: the thorns have been khudida, that is, cut. Al-Baghawi uses two verbs, cut from it and pulled out, and puts a small phrase in front of them: there are no thorns on it, as though its thorns had been cut. On that wording nobody has to imagine the trees being pruned. They are simply as free of thorns as if every one had been taken off.",
+            "bn": "তাফসীরকারেরা এসে থামেন মাখদূদ শব্দটিতে। এর মূল খ-দ-দ কুরআনে আর কোথাও আসেনি, তাই অর্থ ঠিক করতে অন্য কোনো আয়াতের সাহায্য মেলে না। কুরতুবী ক্রিয়াটি ধরে বোঝান: এর কাঁটা খুদিদা হয়েছে, মানে কেটে ফেলা হয়েছে। বাগাভী আনেন দুটি ক্রিয়া, কেটে ফেলা আর উপড়ে নেওয়া। তার আগে ছোট্ট একটা কথা বসান: এতে কাঁটা নেই, যেন এর কাঁটা কেটে ফেলা হয়েছে। এভাবে বললে কাউকে ভাবতে হয় না যে সেখানে বসে গাছ ছাঁটা হচ্ছে। সব কাঁটা তুলে নিলে গাছ যেমন হয়, এ গাছ তেমনই কাঁটামুক্ত।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an sets two senses side by side: a tree with its thorns removed, and a tree whose branches are bent by the abundance of its fruit. That pair is the whole dispute in small. At-Tabari announces it openly, saying that the people of interpretation differed over the word, and sorts their reports under two heads. Al-Qurtubi also cites a line in which the poet Umayya ibn Abi al-Salt describes the Garden and calls its lote trees makhdud. The line shows the word at home in such a description, but does not say which sense the poet had in mind.",
+            "bn": "মাআরিফুল কুরআন দুটি অর্থ পাশাপাশি রাখে: যে গাছের কাঁটা সরিয়ে ফেলা হয়েছে, আর যে গাছের ডাল ফলের প্রাচুর্যে নুয়ে পড়েছে। গোটা মতভেদটা এই জোড়ার মধ্যেই ধরা আছে। তাবারী তা খোলাখুলি জানান। তিনি বলেন, শব্দটির ব্যাখ্যায় তাফসীরের আলেমরা একমত হননি, তারপর তাঁদের বর্ণনা দুই ভাগে সাজান। কুরতুবী কবি উমাইয়া ইবন আবিস সালতের একটি পঙ্‌ক্তিও আনেন। সেখানে কবি জান্নাতের বর্ণনায় তার বরই গাছকে মাখদূদ বলেছেন। এমন বর্ণনায় শব্দটি যে মানানসই, পঙ্‌ক্তিটি তা দেখায়। তবে কবির মনে কোন অর্থটি ছিল, তা বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing Sharp on the Bough",
+          "bn": "ডালে ধারালো কিছু নেই"
+        },
+        "p": [
+          {
+            "en": "The first answer is the plainer one: makhdud means that the thorns are gone. At-Tabari carries it through chains to Qasama ibn Zuhayr and as-Safr ibn Nusayr, who both say that the tree was stripped of its thorns and so has none, and to Abu al-Ahwas, who says only that it has no thorns. 'Ikrima and Qatada are reported saying the same. Ibn Kathir's list is longer. On it stand Ibn 'Abbas (RA), 'Ikrima, Mujahid, al-Hasan, Qatada, as-Suddi and others, all with one gloss: it is the tree without thorns.",
+            "bn": "প্রথম উত্তরটি সহজ: মাখদূদ মানে কাঁটা আর নেই। তাবারী সনদসহ এ কথা আনেন কাসামা ইবন যুহাইর ও সাফর ইবন নুসাইর থেকে। দুজনেই বলেন, গাছটির কাঁটা ছাড়িয়ে ফেলা হয়েছে, তাই এতে কোনো কাঁটা নেই। আবুল আহওয়াসের কথা আরও ছোট: এর কাঁটা নেই। ইকরিমা ও কাতাদা থেকেও একই কথা বর্ণিত। ইবন কাসীরের তালিকা আরও লম্বা। সেখানে আছেন ইবন আব্বাস (রাঃ), ইকরিমা, মুজাহিদ, হাসান, কাতাদা, সুদ্দী ও অন্যরা। সবার ব্যাখ্যা একটাই: এ সেই গাছ, যাতে কাঁটা নেই।"
+          },
+          {
+            "en": "Al-Baghawi opens his note with this reading and gives it to Ibn 'Abbas and 'Ikrima; al-Qurtubi gives it to Ibn 'Abbas and others. The Muyassar's paraphrase mentions no other: lote trees with no thorns in them. Heard this way, the promise works by taking away. The listener already knows the tree, pictures a hand going in among the leaves, and waits for the prick that does not come. Nothing new has to be imagined. One old pain has only to be removed from something already known.",
+            "bn": "বাগাভী তাঁর আলোচনা শুরুই করেন এ অর্থ দিয়ে, আর তা দেন ইবন আব্বাস ও ইকরিমার নামে। কুরতুবী দেন ইবন আব্বাস ও অন্যদের নামে। মুয়াসসারের ভাষ্যে অন্য কোনো অর্থের কথাই নেই: এমন বরই গাছ, যাতে কাঁটা নেই। এভাবে শুনলে প্রতিশ্রুতিটা কাজ করে কিছু একটা সরিয়ে নিয়ে। শ্রোতা গাছটা আগে থেকেই চেনে। মনে মনে সে পাতার ভেতর হাত বাড়ায়, খোঁচার অপেক্ষায় থাকে, অথচ খোঁচা আসে না। নতুন কিছু কল্পনা করতে হয় না। চেনা জিনিস থেকে পুরোনো একটা কষ্ট তুলে নিলেই হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Loaded Until It Bends",
+          "bn": "ফলের ভারে নুয়ে পড়া"
+        },
+        "p": [
+          {
+            "en": "The second answer says that makhdud means loaded with fruit. At-Tabari brings it from Mujahid in three reports, all through Ibn Abi Najih. In the fullest of them Mujahid passes the gloss on as something people say: they say that this is the one loaded with fruit. At-Tabari then adds ad-Dahhak, whose whole answer is the word loaded. Al-Baghawi names the same two men for this reading, and al-Qurtubi sets a third beside them, Muqatil ibn Hayyan.",
+            "bn": "দ্বিতীয় উত্তর বলে, মাখদূদ মানে ফলে বোঝাই। তাবারী মুজাহিদ থেকে এর তিনটি বর্ণনা আনেন, তিনটিই ইবন আবী নাজীহের সূত্রে। সবচেয়ে পূর্ণ বর্ণনাটিতে মুজাহিদ ব্যাখ্যাটা তুলে ধরেন লোকের মুখের কথা হিসেবে: তারা বলে, এ হলো ফলে বোঝাই গাছ। এরপর তাবারী আনেন দাহহাককে, যাঁর পুরো উত্তর একটিমাত্র শব্দ, বোঝাই। বাগাভী এ অর্থের পক্ষে এই দুজনেরই নাম নেন। কুরতুবী তাঁদের পাশে আরেকজনকে বসান, মুকাতিল ইবন হাইয়ান।"
+          },
+          {
+            "en": "Here the picture is one of weight. Ma'arif al-Qur'an speaks of branches bent by the amount of fruit on them, and Ibn Kathir of fruit so plentiful that it weighs down the trunk that bears it. In the first reading the tree has lost something; in this one it has been given something. The second tree of the passage is described by its fullness too, as the reflection on 56:29 shows. On this reading the two trees stand side by side as a pair, each carrying all that it can hold.",
+            "bn": "এখানে ছবিটা ভারের। মাআরিফুল কুরআন বলে ফলের পরিমাণে নুয়ে পড়া ডালের কথা। ইবন কাসীর বলেন এত ফলের কথা, যা নিজের কাণ্ডকেই ভারী করে তোলে। প্রথম অর্থে গাছ থেকে কিছু একটা সরে গেছে। এ অর্থে গাছকে কিছু একটা দেওয়া হয়েছে। এ অংশের দ্বিতীয় গাছটির বর্ণনাও তার ভরাট রূপ দিয়ে, ৫৬:২৯-এর আলোচনায় তা দেখা যায়। এ অর্থ ধরলে দুটি গাছ জোড়া হয়ে পাশাপাশি দাঁড়ায়, প্রতিটিই যতটা ধরে ততটা ফল নিয়ে।"
+          },
+          {
+            "en": "At-Tabari closes his note with a report about size. Sa'id ibn Jubayr says that the fruit of this tree is larger than qilal, great jars, and al-Qurtubi and al-Baghawi carry the same saying. Al-Qurtubi then points to another lote tree, Sidrat al-Muntaha, whose fruit is likened to jars in a hadith from Anas (RA). Muslim records it (162), and its gist is given at 53:14. That narration describes the tree of 53:14, not the trees promised here. The commentaries read here attach no hadith with a collector's grading to 56:28 itself.",
+            "bn": "তাবারী তাঁর আলোচনা শেষ করেন ফলের আকার নিয়ে একটি বর্ণনা দিয়ে। সাঈদ ইবন জুবাইর বলেন, এ গাছের ফল কিলালের চেয়েও বড়, মানে বড় বড় মটকার চেয়েও। কুরতুবী ও বাগাভীও কথাটা এনেছেন। কুরতুবী এরপর আরেকটি বরই গাছের দিকে ইশারা করেন, সিদরাতুল মুনতাহা। আনাস (রাঃ)-এর এক হাদীসে তার ফলকে মটকার সঙ্গে তুলনা করা হয়েছে। মুসলিম তা সংকলন করেছেন (১৬২), মূল কথাটা আছে ৫৩:১৪-এ। সে বর্ণনা ৫৩:১৪-এর গাছটির, এখানে প্রতিশ্রুত গাছগুলোর নয়। এখানে দেখা তাফসীরগুলো খোদ ৫৬:২৮-এর সঙ্গে এমন কোনো হাদীস যুক্ত করেনি, যার মান সংকলক জানিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Voices on Both Lists",
+          "bn": "দুই তালিকাতেই যাঁদের নাম"
+        },
+        "p": [
+          {
+            "en": "The two lists do not stay apart. At-Tabari files a report from Ibn 'Abbas (RA) under the thornless reading, yet its first words belong to the other one: its khadd is its load of fruit. Only then does it go on: and it is said, it was stripped until its thorns were gone, so there are none on it. 'Ikrima says in one chain that it has no thorns, and in another he adds, and it is the loaded one. Ibn Kathir, too, notes the loaded reading from Ibn 'Abbas, 'Ikrima and Mujahid, after naming all three for the thornless one.",
+            "bn": "তালিকা দুটি আলাদা থাকে না। তাবারী ইবন আব্বাস (রাঃ)-এর একটি বর্ণনা রেখেছেন কাঁটাহীন অর্থের ভাগে। অথচ তার প্রথম কথাটাই অন্য অর্থের: এর খাদ্দ হলো এর ফলের বোঝা। তারপর আসে: আর বলা হয়, একে ছাঁটা হয়েছে যতক্ষণ না কাঁটা চলে গেছে, তাই এতে কাঁটা নেই। ইকরিমা এক সনদে বলেন, এর কাঁটা নেই। আরেক সনদে যোগ করেন, আর এটিই ফলে বোঝাই গাছ। ইবন কাসীরও ইবন আব্বাস, ইকরিমা ও মুজাহিদ, এই তিনজনের নাম প্রথমে নেন কাঁটাহীন অর্থের পক্ষে, তারপর তাঁদের থেকেই জানান ফলে বোঝাই হওয়ার অর্থ।"
+          },
+          {
+            "en": "Qatada joins the two outright: we used to be told, he says, that it is the loaded tree which has no thorns. At-Tabari's own gloss, given before he mentions any dispute, had already put them together, loaded with fruit and its thorns gone. Ibn Kathir says that the evident meaning is both, and gives a reason. The lote of this world has many thorns and little fruit, and in the Hereafter it is the other way round.",
+            "bn": "কাতাদা দুটিকে সরাসরি এক করে দেন। তিনি বলেন, আমাদের বলা হতো, এ হলো সেই ফলে বোঝাই গাছ, যাতে কাঁটা নেই। তাবারীর নিজের ব্যাখ্যাও মতভেদের কথা তোলার আগেই দুটিকে মিলিয়ে দিয়েছিল: ফলে বোঝাই, আর কাঁটা চলে গেছে। ইবন কাসীর বলেন, স্পষ্ট অর্থ দুটোই, আর এর কারণও দেন। দুনিয়ার বরই গাছে কাঁটা বেশি, ফল কম। আখিরাতে ব্যাপারটা ঠিক উল্টো।"
+          },
+          {
+            "en": "The reflection on 56:27 mentions that reason in passing, and it deserves a second look. Ibn Kathir is not arguing from a dictionary here. He is arguing from the tree. In our own words: whoever has picked from a lote has two complaints about it, that it scratches and that it gives little for the trouble. A tree without thorns and without much fruit would answer the first complaint alone. A rich tree that still drew blood would answer only the second. Held together, the two early readings answer both.",
+            "bn": "৫৬:২৭-এর আলোচনায় এ কারণটা এসেছে শুধু ছুঁয়ে যাওয়ার মতো করে, তাই আরেকবার তাকানো দরকার। ইবন কাসীর এখানে অভিধান থেকে যুক্তি দিচ্ছেন না, দিচ্ছেন গাছ থেকে। আমাদের ভাষায় বললে, যে বরই পেড়েছে, তার নালিশ দুটি: গাছটা আঁচড় দেয়, আর খাটুনির তুলনায় ফল দেয় কম। কাঁটা নেই, ফলও তেমন নেই, এমন গাছে মেটে শুধু প্রথম নালিশ। ফলে ভরা, অথচ হাত রক্তাক্ত করে, এমন গাছে মেটে শুধু দ্বিতীয়টি। আগের যুগের দুই অর্থ একসঙ্গে ধরলে দুটি নালিশই মিটে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What No Longer Hurts",
+          "bn": "যা আর কষ্ট দেয় না"
+        },
+        "p": [
+          {
+            "en": "Some of the early glosses look past the thorn to the hand. Al-Hasan, in al-Baghawi, says that this lote does not wound the hands. Ibn Kaysan makes it wider: it is the tree in which there is no harm. He then adds that none of the fruit of the Garden comes in a husk, as beans and other things do in this world; all of it is there to be eaten, drunk, smelled and looked at. On his account the missing thorn is one case of something larger. What is given there comes without a wrapping to fight through.",
+            "bn": "আগের যুগের কোনো কোনো ব্যাখ্যা কাঁটা পেরিয়ে তাকায় হাতের দিকে। বাগাভীর বর্ণনায় হাসান বলেন, এ বরই গাছ হাত জখম করে না। ইবন কাইসান কথাটা আরও বড় করেন: এ সেই গাছ, যাতে কষ্টের কিছু নেই। তারপর তিনি যোগ করেন, জান্নাতের কোনো ফলই খোসার ভেতরে আসে না, দুনিয়ায় শিম বা অন্য জিনিস যেমন আসে। তার সবটাই খাওয়ার, পান করার, ঘ্রাণ নেওয়ার আর চেয়ে দেখার। তাঁর কথায় কাঁটা না থাকাটা আরও বড় একটা ব্যাপারের একটিমাত্র নমুনা। সেখানে যা দেওয়া হয়, তা পেতে কোনো মোড়ক ছাড়ানোর কষ্ট করতে হয় না।"
+          },
+          {
+            "en": "As-Sa'di takes the cutting a step further. What has been cut away, he writes, is the thorns and the poor, harmful branches as well, and good fruit has been put in their place. Then he adds the lote's own special qualities: deep shade, and rest for the body in it. His one line holds three things, the harm removed, the fruit given, and the shade the tree always had. At 76:5 he uses this verse as an example of a general rule, that the flaws such things have in this world are absent from them in the next.",
+            "bn": "সা'দী ছাঁটার কথাটা আরও এক ধাপ এগিয়ে নেন। তিনি লেখেন, কেটে ফেলা হয়েছে কাঁটা, সেই সঙ্গে খারাপ আর ক্ষতিকর ডালপালাও, আর তার জায়গায় দেওয়া হয়েছে ভালো ফল। এরপর তিনি বলেন বরই গাছের নিজের বিশেষ গুণের কথা: ঘন ছায়া, আর সেই ছায়ায় শরীরের আরাম। তাঁর এক লাইনে তিনটি জিনিস ধরা আছে: কষ্ট সরে যাওয়া, ফল পাওয়া, আর গাছটার চিরকালের ছায়া। ৭৬:৫-এ তিনি এ আয়াতকে আনেন একটা সাধারণ নিয়মের উদাহরণ হিসেবে: এসব জিনিসের যে ত্রুটি দুনিয়ায় আছে, আখিরাতে তা থাকে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Valley and a Question",
+          "bn": "একটি উপত্যকা, একটি প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Two of the commentaries tell of an occasion, and only its topic is given here: the Muslims' admiration for the lote trees of Wajj, a fertile valley at at-Ta'if. Al-Qurtubi and al-Baghawi take it from Abu al-'Aliya and ad-Dahhak. Neither commentary gives a chain or a grading, and at-Tabari, Ibn Kathir and as-Sa'di do not mention it in their notes on this verse, so it stands here as a report and not as an established occasion. Mujahid's words about the shade of the same valley are told at 56:29.",
+            "bn": "দুটি তাফসীরে আয়াতটি নাযিলের একটা উপলক্ষের কথা আছে। এখানে শুধু তার বিষয়টুকু বলা হলো: তায়েফের উর্বর উপত্যকা ওয়াজ্জের বরই গাছ মুসলিমদের ভালো লেগেছিল। কুরতুবী ও বাগাভী কথাটা আনেন আবুল আলিয়া ও দাহহাক থেকে। দুটি তাফসীরের কোনোটিই সনদ বা মান দেয়নি। তাবারী, ইবন কাসীর ও সা'দী এ আয়াতের আলোচনায় এর উল্লেখই করেননি। তাই এখানে এটি রইল একটি বর্ণনা হিসেবে, প্রমাণিত শানে নুযূল হিসেবে নয়। একই উপত্যকার ছায়া নিয়ে মুজাহিদের কথা আছে ৫৬:২৯-এ।"
+          },
+          {
+            "en": "A second story concerns a question. Ibn Kathir and al-Qurtubi relate, through Ibn al-Mubarak, from Sulaym ibn 'Amir, that a Bedouin asked the Prophet ﷺ about the lote tree of the Garden and its thorns. Ibn Kathir adds a second version, from 'Utba ibn 'Abd as-Sulami, in which the tree is the talh. Neither commentary grades what it relates, so only the topic is named here. The answer they report is not repeated, and nothing in this article rests on it.",
+            "bn": "দ্বিতীয় কাহিনিটি একটি প্রশ্ন নিয়ে। ইবন কাসীর ও কুরতুবী ইবনুল মুবারকের সূত্রে সুলাইম ইবন আমির থেকে বর্ণনা করেন, এক বেদুইন নবী ﷺ-কে জান্নাতের বরই গাছ আর তার কাঁটা নিয়ে প্রশ্ন করেছিলেন। ইবন কাসীর উতবা ইবন আবদ আস-সুলামী থেকে আরেকটি বর্ণনা যোগ করেন, সেখানে গাছটি তালহ। দুই তাফসীরের কেউই বর্ণনার মান জানাননি। তাই এখানে শুধু বিষয়টুকু বলা হলো। তাঁদের আনা জবাবটি তুলে ধরা হলো না, আর এ লেখার কোনো কথা তার উপর দাঁড়িয়েও নেই।"
+          },
+          {
+            "en": "The remark with which Sulaym ibn 'Amir introduces the story can be kept as his report about the Companions, not as a saying of the Prophet ﷺ. They used to say, he relates, that Allah benefited them through the Bedouins and their questions. It is a generous thing to say of anyone who asks: a question put aloud can teach the whole room. And a reader today may well wonder about those thorns without having heard the story: why promise anyone a thorn tree? The last word of the verse is there before the question can be finished.",
+            "bn": "কাহিনির শুরুতে সুলাইম ইবন আমির যে কথাটি বলেন, তা সাহাবীদের সম্পর্কে তাঁর বর্ণনা হিসেবে রাখা যায়, নবী ﷺ-এর বাণী হিসেবে নয়। তিনি জানান, তাঁরা বলতেন, বেদুইনদের আর তাদের প্রশ্নের মাধ্যমে আল্লাহ আমাদের উপকার করেন। প্রশ্নকারীকে নিয়ে এ বড় উদার কথা: একজনের মুখ ফুটে করা প্রশ্নে সবাই শেখে। আর কাহিনিটা না শুনেও আজকের পাঠকের মনে ওই কাঁটা নিয়ে প্রশ্ন জাগতে পারে: কাঁটাগাছ আবার কেমন উপহার? প্রশ্নটা শেষ হওয়ার আগেই আয়াতের শেষ শব্দ হাজির।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Thorns We Still Reach Through",
+          "bn": "যে কাঁটা এখনো আছে"
+        },
+        "p": [
+          {
+            "en": "The lote is named in three other verses. Two of them, 53:14 and 53:16, speak of Sidrat al-Muntaha. The third, 34:16, leaves the people of Saba a few lote trees after their gardens were gone. So the same tree can be the remnant of a loss or the first gift of a reward, and the tree does not decide which. Nor does this verse say who will sit beneath it. Who is of the right is for Allah to say. No one can claim the place for himself as settled, or close it to anyone else.",
+            "bn": "বরই গাছের নাম আরও তিনটি আয়াতে আছে। তার দুটি, ৫৩:১৪ ও ৫৩:১৬, সিদরাতুল মুনতাহার কথা বলে। তৃতীয়টি ৩৪:১৬। সেখানে বাগান হারানোর পর সাবার লোকদের জন্য থাকে অল্প কিছু বরই গাছ। একই গাছ তাই কোথাও হারানোর পর যেটুকু বাকি থাকে, কোথাও প্রতিদানের প্রথম উপহার। কোনটা হবে, গাছ তা ঠিক করে না। তার নিচে কে বসবে, সে কথাও এ আয়াত বলে না। কে ডান দিকের দলের, তা বলার অধিকার আল্লাহর। কেউ নিজের জন্য জায়গাটা পাকা বলে দাবি করতে পারে না, অন্য কারও জন্য বন্ধও করতে পারে না।"
+          },
+          {
+            "en": "What follows is this article's own reflection. Most of the good we reach for now is picked through thorns. A prayer costs sleep, an apology costs pride, caring for a parent or a child leaves its scratches. The verse does not call those scratches imaginary. It names a place where the tree remains and the hurt does not. Until then the fruit is still worth the reach, and there is a small way to copy the gift: find one thing that hurts someone near you, and take it out of their path.",
+            "bn": "এর পরের কথাগুলো এ লেখার নিজস্ব ভাবনা। এখন আমরা যে ভালোর দিকে হাত বাড়াই, তার বেশির ভাগই তুলতে হয় কাঁটার ভেতর দিয়ে। নামাযের জন্য ঘুম ছাড়তে হয়, মাফ চাইতে গেলে অহংকার ভাঙে, মা-বাবা বা সন্তানের যত্নেও আঁচড় লাগে। আয়াত বলে না যে এসব আঁচড় মিথ্যা। সে এমন এক জায়গার কথা বলে, যেখানে গাছ থাকে, কষ্ট থাকে না। তত দিন পর্যন্ত ফলটার জন্য হাত বাড়ানো সার্থক। আর এ উপহারের ছোট্ট একটা অনুকরণও করা যায়: কাছের কারও কষ্টের একটা কারণ খুঁজে বের করুন, তারপর সেটা তার পথ থেকে সরিয়ে দিন।"
+          }
+        ]
+      }
+    ]
+  },
   "56:29": {
     "sections": [
       {

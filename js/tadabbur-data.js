@@ -65133,6 +65133,24 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Honour a sacred place by how you live in it and by how safe people are from you, and never claim for yourself a permission Allah gave to His Messenger ﷺ alone.",
     "lessonBn": "পবিত্র জায়গাকে সম্মান করুন সেখানে আপনার চলাফেরা দিয়ে, আর মানুষকে আপনার হাত থেকে নিরাপদ রেখে। আল্লাহ যে অনুমতি শুধু তাঁর রাসূল ﷺ-কে দিয়েছিলেন, তা কখনো নিজের জন্য দাবি করবেন না।"
+  },
+  "56:28": {
+    "reflectionEn": "The question was asked a moment ago: what are the companions of the right? The answer opens with a tree, and not the one I would have guessed. The lote gives fruit, but it guards that fruit with thorns, and anyone who has reached into one remembers the scratch. The verse keeps the tree and takes away the thorn. Some early voices heard more in the word: a tree so loaded that its branches bend. Either way, something familiar is given back without the part that hurt. I think of the good things in my life that come with a sting. Can I be thankful for the fruit while the thorns are still there? And can I work for the place where they are gone?",
+    "reflectionBn": "একটু আগেই প্রশ্ন এসেছে: কেমন সেই ডান দিকের দল? উত্তরের শুরুতেই একটা গাছের নাম, আর সেটা এমন গাছ যা আমি আন্দাজ করতাম না। বরই গাছ ফল দেয় ঠিকই, কিন্তু সেই ফল আগলে রাখে কাঁটা দিয়ে। যে কখনো ডালের ভেতর হাত ঢুকিয়েছে, আঁচড়টা তার মনে আছে। আয়াত গাছটা রেখে দেয়, সরিয়ে নেয় কাঁটা। আগের যুগের কেউ কেউ শব্দটিতে আরও কিছু শুনেছেন: ফলের ভারে ডাল নুয়ে পড়া এক গাছ। যেভাবেই পড়ি, চেনা একটা জিনিস ফিরে আসছে, শুধু কষ্টের অংশটুকু বাদ দিয়ে। আমার জীবনের সেই ভালো জিনিসগুলোর কথা ভাবি, যেগুলোর সঙ্গে একটু জ্বালাও আসে। কাঁটা থাকতেই কি আমি ফলের জন্য শুকরিয়া করতে পারি? আর যেখানে কাঁটা নেই, সেই ঠিকানার জন্য কি আমি আমল করছি?",
+    "pointsEn": [
+      "Which blessing of mine comes with thorns, and do I thank Allah for its fruit or speak only of the scratch?",
+      "What good deed have I been putting off because it would cost me a little pain?",
+      "Am I the thorn in someone's day, at home or at work, and what could I take away this week?",
+      "When Paradise is described through a tree I know, do I let that picture make me want it more, or do I read past it?"
+    ],
+    "pointsBn": [
+      "আমার কোন নিয়ামতের সঙ্গে কাঁটাও আছে? আমি কি তার ফলের জন্য আল্লাহর শুকরিয়া করি, নাকি শুধু আঁচড়ের কথাই বলি?",
+      "একটু কষ্ট হবে ভেবে কোন নেক কাজটা আমি দিনের পর দিন পিছিয়ে দিচ্ছি?",
+      "ঘরে বা কাজের জায়গায় আমি কি কারও দিনের কাঁটা হয়ে আছি? এ সপ্তাহে কোন কাঁটাটা আমি সরিয়ে নিতে পারি?",
+      "চেনা একটা গাছের ছবি দিয়ে যখন জান্নাতের কথা বলা হয়, সেই ছবি কি আমার টান বাড়ায়, নাকি আমি না থেমেই পড়ে চলে যাই?"
+    ],
+    "lessonEn": "The Garden's lote tree keeps its fruit and loses its thorns; be patient with what scratches now, give thanks for what it yields, and work for the place where nothing hurts.",
+    "lessonBn": "জান্নাতের বরই গাছে ফল থাকবে, কাঁটা থাকবে না। তাই এখনকার আঁচড়ে সবর করুন, পাওয়া ফলের জন্য শুকরিয়া করুন, আর সেই জায়গার জন্য আমল করুন যেখানে কোনো কষ্ট নেই।"
   }
 };
 
