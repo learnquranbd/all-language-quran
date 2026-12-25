@@ -2707,6 +2707,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "33:32": {
+    "sections": [
+      {
+        "h": {
+          "en": "Honour Named Before the Instruction",
+          "bn": "নির্দেশের আগে মর্যাদার ডাক"
+        },
+        "p": [
+          {
+            "en": "Ya nisa'a n-nabiyyi lastunna ka-ahadin mina n-nisa': O wives of the Prophet, you are not like anyone among women. The verse has an instruction to give, and it does not begin with it. It begins with rank. As-Sa'di notes that the address is to all of them. Ibn 'Abbas (RA), in al-Baghawi, explains the sense: their standing with Allah is not that of other righteous women; they are more honoured with Him, and their reward with Him is greater. Ibn Kathir says that when they have taqwa as Allah commanded, no woman resembles them or reaches them in virtue and station.",
+            "bn": "ইয়া নিসাআন নাবিয়্যি লাসতুন্না কাআহাদিম মিনান নিসা: হে নবীর স্ত্রীগণ, তোমরা অন্য কোনো নারীর মতো নও। আয়াতে একটা নির্দেশ আছে, কিন্তু শুরুটা নির্দেশ দিয়ে নয়, মর্যাদা দিয়ে। সা'দী খেয়াল করিয়ে দেন, ডাকটা তাঁদের সবার প্রতি। বাগভীর তাফসীরে ইবন আব্বাস (রাঃ) অর্থটা খুলে বলেন: আল্লাহর কাছে তাঁদের কদর অন্য নেককার নারীদের মতো নয়। তাঁর কাছে তাঁরা বেশি সম্মানিত, তাঁদের সওয়াবও বেশি। ইবন কাসীর বলেন, আল্লাহর আদেশমতো তাকওয়া রাখলে ফজিলতে ও মর্যাদায় কোনো নারী তাঁদের মতো নন, তাঁদের নাগালও পান না।"
+          },
+          {
+            "en": "What follows is an instruction in manners, so one thing must be said plainly at the start. To be told not to do a thing does not mean it was done. None of the commentaries read here reports, on this verse, that any of the Prophet's ﷺ wives had spoken in the way it forbids, and none gives an incident behind it. Ma'arif al-Qur'an places it after the choice they had made: once they chose to stay with him their rank was raised, and from this verse on they are taught the conduct that befits wives living with him. The choice itself is told at 33:28 and 33:29.",
+            "bn": "এরপর আসছে আদবের নির্দেশ, তাই শুরুতেই একটা কথা সোজাসুজি বলা দরকার। কোনো কাজ থেকে বারণ করা মানে এই নয় যে কাজটা করা হয়েছে। আয়াতে যেভাবে কথা বলতে মানা করা হচ্ছে, নবী ﷺ-এর কোনো স্ত্রী সেভাবে কথা বলেছিলেন, এমন কোনো বর্ণনা এখানে পড়া তাফসীরগুলো এ আয়াতে আনে না। এর পেছনে কোনো ঘটনার কথাও বলে না। মাআরিফুল কুরআন আয়াতটিকে রাখে তাঁদের বেছে নেওয়ার পরে। তাঁরা তাঁর সঙ্গে থাকাই বেছে নিলেন, তাঁদের মর্যাদা উঁচু হলো। আর এ আয়াত থেকে তাঁদের শেখানো হচ্ছে সেই আচরণ, যা তাঁর ঘরের স্ত্রীদের মানায়। বেছে নেওয়ার কাহিনি আছে ৩৩:২৮ ও ৩৩:২৯ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Ahad and Not Wahida",
+          "bn": "ওয়াহিদা নয়, আহাদ কেন"
+        },
+        "p": [
+          {
+            "en": "A small choice of word carries part of the meaning. The verse says ka-ahadin, like anyone, and not ka-wahidatin, like one woman. Al-Baghawi explains that ahad is general: it serves for one, two and many, for masculine and feminine. He cites 2:285, where no distinction is made between any, ahad, of His messengers, and 69:47, where not one, ahad, of you could have held it back. Al-Qurtubi gives the same reason and adds that the word is used even of what is not human: there is not one in it, neither sheep nor camel. The comparison, then, is not with this woman or that one, but with any.",
+            "bn": "ছোট্ট একটা শব্দ বাছাইয়ের মধ্যেও অর্থ আছে। আয়াত বলেছে কাআহাদিন, 'কারও মতো'। বলেনি কাওয়াহিদাতিন, 'একজন নারীর মতো'। বাগভী বোঝান, আহাদ শব্দটা ব্যাপক। একজন, দুজন, অনেকজন, পুরুষ, নারী সবার বেলায় তা খাটে। তিনি দুটি আয়াত আনেন। ২:২৮৫ আয়াতে আছে রাসূলদের কারও (আহাদ) মধ্যে পার্থক্য না করার কথা। ৬৯:৪৭ আয়াতে আছে, তোমাদের কেউই (আহাদ) তা ঠেকাতে পারতে না। কুরতুবীও একই কারণ দেন। তিনি যোগ করেন, মানুষ নয় এমন কিছুর বেলায়ও শব্দটা চলে: সেখানে একটাও নেই, না ভেড়া, না উট। অর্থাৎ তুলনাটা এই নারী বা ওই নারীর সঙ্গে নয়, যে কারও সঙ্গে।"
+          },
+          {
+            "en": "How far does the word women reach? At-Tabari answers: the women of this community, and he brings the same from Qatada. Al-Qurtubi says women were singled out for mention because among those who came before were Asiya and Maryam (AS). He says that Qatada pointed to this, and for the disagreement over who is preferred among them he sends the reader back to what he wrote on Al 'Imran.",
+            "bn": "'নারী' বলতে এখানে কতদূর বোঝায়? তাবারীর জবাব: এই উম্মতের নারীরা। কাতাদা থেকেও তিনি একই কথা আনেন। কুরতুবী বলেন, আলাদা করে নারীদের কথা বলা হয়েছে, কারণ আগের যুগের মানুষদের মধ্যে আসিয়া ও মারইয়াম (আঃ) ছিলেন। তাঁর মতে কাতাদাও এদিকে ইশারা করেছেন। তাঁদের মধ্যে কার ফজিলত বেশি, সে মতভেদের জন্য তিনি পাঠককে ফেরত পাঠান সূরা আলে ইমরানে তাঁর আলোচনার কাছে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an asks the question outright. The wording seems to place them above the women of the whole world, yet 3:42 says Allah chose Maryam (AS) over the women of the worlds. It also cites the narration in at-Tirmidhi (3878) that names Maryam, Khadijah, Fatimah and Asiya; the reflection on 66:12 gives its wording. The answer it gives is that the precedence here belongs to one standing, that of being the Prophet's ﷺ wives. In that they are above all women, but the verse does not prove an absolute ranking. Nothing in this reflection ranks one honoured woman over another.",
+            "bn": "মাআরিফুল কুরআন প্রশ্নটা সরাসরি তোলে। আয়াতের শব্দ থেকে মনে হয়, তাঁরা সারা দুনিয়ার নারীদের উপরে। অথচ ৩:৪২ আয়াত বলছে, আল্লাহ মারইয়াম (আঃ)-কে বিশ্বের নারীদের উপর বেছে নিয়েছেন। মাআরিফ তিরমিযীর (৩৮৭৮) একটি বর্ণনাও আনে, তাতে মারইয়াম, খাদীজা, ফাতিমা ও আসিয়ার নাম আছে। বর্ণনাটির শব্দ পাবেন ৬৬:১২ আয়াতের আলোচনায়। তার জবাব: এখানকার শ্রেষ্ঠত্ব একটা বিশেষ পরিচয়ে, নবী ﷺ-এর স্ত্রী হওয়ার পরিচয়ে। সেখানে তাঁরা সব নারীর উপরে, তবে আয়াতটি সব দিক থেকে শ্রেষ্ঠত্বের প্রমাণ নয়। সম্মানিত এই নারীদের কাউকে কারও উপরে তোলা এ আলোচনার কাজ নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Condition That Completes It",
+          "bn": "যে শর্তে মর্যাদা পূর্ণ হয়"
+        },
+        "p": [
+          {
+            "en": "Ini ttaqaytunna: if you have taqwa, if you are mindful of Allah. At-Tabari spells it out: mindful of Allah, and so obeying Him in what He commanded you and forbade you. Al-Qurtubi says Allah made clear that this merit is completed for them only on the condition of taqwa, and he names what they had been granted: the companionship of the Messenger ﷺ, a great place with him, and the Qur'an coming down concerning them. Gifts as great as these, and still the verse asks for taqwa beside them.",
+            "bn": "ইনিত্তাকাইতুন্না: যদি তোমরা তাকওয়া রাখো, আল্লাহকে মনে রেখে চলো। তাবারী কথাটা খুলে দেন: আল্লাহকে ভয় করে তাঁর আদেশ আর নিষেধ মেনে চলো। কুরতুবী বলেন, আল্লাহ স্পষ্ট করে দিয়েছেন যে তাকওয়ার শর্তেই তাঁদের এই ফজিলত পূর্ণ হয়। তাঁরা কী কী পেয়েছিলেন, তাও তিনি বলেন: রাসূল ﷺ-এর সাহচর্য, তাঁর কাছে বড় মর্যাদা, আর তাঁদের ব্যাপারে কুরআন নাযিল হওয়া। এত বড় বড় নিয়ামত, তবু আয়াত তার পাশে তাকওয়া চায়।"
+          },
+          {
+            "en": "Ma'arif reads the condition as a caution against relying on the tie to the Prophet ﷺ alone, without taqwa and obedience. As-Sa'di hears encouragement in it: with taqwa you surpass other women and none of them reaches you, so complete your taqwa, by all its means and in all its aims. And on the verse before, 33:31, he says what came of it: they obeyed Allah and His Messenger and did good. The doubled reward promised them is treated there. For everyone else the measure is plain: no tie of family, however noble, stands in for being mindful of Allah.",
+            "bn": "মাআরিফ এ শর্তকে পড়ে এক সতর্কতা হিসেবে: তাকওয়া আর আনুগত্য ছাড়া শুধু নবী ﷺ-এর সঙ্গে সম্পর্কের উপর যেন ভরসা না করা হয়। সা'দী এর মধ্যে শোনেন উৎসাহ: তাকওয়া দিয়ে তোমরা অন্য নারীদের ছাড়িয়ে যাও, কেউ তোমাদের নাগাল পায় না। তাই সব উপায়ে, সব লক্ষ্যে তাকওয়াকে পূর্ণ করো। আর এর ফল কী হয়েছিল, তিনি তা বলেন আগের আয়াত ৩৩:৩১-এ: তাঁরা আল্লাহ ও তাঁর রাসূলের আনুগত্য করেছেন, নেক আমল করেছেন। তাঁদের দ্বিগুণ প্রতিদানের আলোচনাও সেখানেই। বাকি সবার জন্য মাপটা সোজা: বংশ বা আত্মীয়তা যত সম্মানেরই হোক, তা তাকওয়ার জায়গা নিতে পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Yielding Is Not Gentleness",
+          "bn": "নতি আর নম্রতা এক নয়"
+        },
+        "p": [
+          {
+            "en": "Fa-la takhda'na bi-l-qawl: so do not be yielding in speech. Ibn 'Abbas, in at-Tabari, puts it as not being lax in speech and not yielding in talk. As-Suddi and others, in Ibn Kathir, take it as making speech delicate when addressing men. Ibn Zayd says it is what is disliked in women's speech to men, of the kind that enters men's hearts. At-Tabari's own gloss marks the limit: do not soften speech to men in what the people of indecency seek from you. He and Ibn Zayd both explain the word with the listener in view.",
+            "bn": "ফালা তাখদা'না বিলকাওল: তাই কথায় নত হয়ো না। তাবারীর বর্ণনায় ইবন আব্বাস (রাঃ) বলেন, কথায় ঢিলেমি কোরো না, কথায় নতি এনো না। ইবন কাসীরে সুদ্দী ও অন্যরা বলেন, পুরুষের সঙ্গে কথা বলার সময় স্বর মোলায়েম করা। ইবন যায়দের মতে, এ হলো পুরুষের সঙ্গে নারীর কথায় সেই অপছন্দের দিক, যা পুরুষের মনে গিয়ে বসে। তাবারীর নিজের ব্যাখ্যায় সীমাটা বোঝা যায়: অশ্লীলতার লোকেরা তোমাদের কাছে যা চায়, সে ব্যাপারে পুরুষের সঙ্গে কথা নরম কোরো না। তিনি আর ইবন যায়দ দুজনেই শব্দটা বোঝান শ্রোতাকে সামনে রেখে।"
+          },
+          {
+            "en": "As-Sa'di stops at the choice of verb. Consider, he says, how Allah said do not yield in speech, and did not say do not be gentle in speech. What is forbidden is soft speech with submission in it, a kind of brokenness before the man addressed, because it is a yielding person that others set their hopes on. Gentle speech with no yielding in it, he says, may even carry loftiness and overpower an opponent, and an opponent finds nothing in it to hope for.",
+            "bn": "সা'দী থেমে যান ক্রিয়াপদটির কাছে। তিনি বলেন, ভেবে দেখুন, আল্লাহ বলেছেন কথায় নত হয়ো না। বলেননি, কথায় নরম হয়ো না। মানা করা হয়েছে সেই নরম কথা, যার মধ্যে আছে নতি, যে পুরুষের সঙ্গে কথা তার সামনে একরকম ভেঙে পড়া। কারণ যে নত হয়, লোকে তার কাছেই আশা করে বসে। কিন্তু কেউ যদি নরম করে কথা বলে আর তাতে নতি না থাকে, সেটা আলাদা ব্যাপার। তাঁর মতে এমন কথায় কখনো কখনো উঁচু মর্যাদা ফুটে ওঠে, প্রতিপক্ষও হার মানে। প্রতিপক্ষ সেখানে আশা করার মতো কিছু পায় না।"
+          },
+          {
+            "en": "His proof is the Qur'an's own praise of gentleness. Of the Messenger ﷺ it says that by a mercy from Allah he was gentle with them (3:159), and Musa and Harun (AS) are told to speak a gentle word even to Pharaoh (20:44); each verse has its own reflection. So gentleness is not what is being taken away here. As-Sa'di adds that softness in speech is, in origin, permitted, and that it was held back because it is a road to something forbidden. The concern, as he explains it, is where yielding may lead, and not speech itself.",
+            "bn": "তাঁর দলিল কুরআনে নম্রতার প্রশংসা। রাসূল ﷺ সম্পর্কে বলা হয়েছে, আল্লাহর রহমতেই তিনি তাদের প্রতি কোমল হয়েছিলেন (৩:১৫৯)। আর মূসা ও হারূন (আঃ)-কে বলা হয়েছে ফেরাউনের সঙ্গেও নরম কথা বলতে (২০:৪৪)। দুটি আয়াতেরই আলাদা আলোচনা আছে। তাই এখানে নম্রতা কেড়ে নেওয়া হচ্ছে না। সা'দী আরও বলেন, কথার কোমলতা মূলে জায়েজ। হারামের দিকে যাওয়ার একটা রাস্তা বলেই তা মানা করা হয়েছে। তাঁর ব্যাখ্যায় চিন্তাটা এই যে নতি কোথায় নিয়ে যেতে পারে, কথা বলা নিয়ে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither Rough nor Yielding",
+          "bn": "রূঢ়ও নয়, নতও নয়"
+        },
+        "p": [
+          {
+            "en": "Wa-qulna qawlan ma'rufa: and speak a fitting word. As-Sa'di explains why the verse does not stop at the prohibition. Having been told not to yield in speech, they might have supposed they were being told to be harsh. These words remove that thought: speech that is neither coarse nor rough, just as it is not soft and yielding. Notice too that this is a command to speak. The sentence does not end by asking the Prophet's ﷺ wives for silence. It ends by asking them for words, and by saying of what kind.",
+            "bn": "ওয়া কুলনা কাওলাম মা'রূফা: আর তোমরা সংগত কথা বলো। আয়াত শুধু মানা করেই থামে না কেন, সা'দী তা বোঝান। কথায় নত হতে মানা শুনে মনে হতে পারত, তাঁদের বুঝি কড়া কথা বলতে বলা হচ্ছে। এই শব্দগুলো সে ধারণা সরিয়ে দেয়। কথা কর্কশ হবে না, রূঢ় হবে না, আবার নরম হয়ে নুয়েও পড়বে না। আরেকটা জিনিস খেয়াল করুন, এটা কথা বলার আদেশ। বাক্যটা নবী ﷺ-এর স্ত্রীদের কাছে নীরবতা চেয়ে শেষ হয় না। শেষ হয় তাঁদের কাছে কথা চেয়ে, আর কেমন কথা, তা বলে দিয়ে।"
+          },
+          {
+            "en": "What makes a word ma'ruf? Ibn Zayd: good and beautiful speech, known for good. At-Tabari: speech that Allah has permitted. Ibn 'Abbas, in al-Qurtubi: they were commanded to enjoin what is right and forbid what is wrong. Al-Qurtubi sums it up as the right word, which neither the Law nor people's souls reject, and earlier he describes the speech asked of them as firm and clear-cut. Al-Baghawi: spoken for the sake of religion and Islam, openly and clearly, without yielding. Al-Muyassar: far from anything doubtful.",
+            "bn": "কোন কথা মা'রূফ? ইবন যায়দ বলেন, সুন্দর ও ভালো কথা, কল্যাণের কথা বলেই যার পরিচয়। তাবারী বলেন, যে কথার অনুমতি আল্লাহ দিয়েছেন। কুরতুবীর তাফসীরে ইবন আব্বাস (রাঃ) বলেন, তাঁদের আদেশ করা হয়েছে সৎকাজের আদেশ দিতে আর মন্দ কাজে মানা করতে। কুরতুবীর সারকথা: ঠিক কথা, যা শরিয়তও ফেরায় না, মানুষের মনও না। তার আগে তিনি বলেন, তাঁদের কথা হবে জোরালো ও পরিষ্কার। বাগভী বলেন, দ্বীন ও ইসলামের খাতিরে খোলাখুলি, স্পষ্ট কথা, যাতে নতি নেই। মুয়াসসার বলে, সন্দেহ জাগায় না এমন কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Heart Has the Disease",
+          "bn": "রোগটা আসলে কার অন্তরে"
+        },
+        "p": [
+          {
+            "en": "Fa-yatma'a lladhi fi qalbihi marad: lest he in whose heart is a disease should hope. The verse places the sickness exactly. It is in his heart, not in hers, and the hoping is his. What is the disease? Qatada, in at-Tabari and al-Qurtubi, says hypocrisy, and al-Qurtubi gives as-Suddi for the same. 'Ikrima, in at-Tabari, says the desire for zina, and as-Sa'di reads it so. Al-Muyassar speaks of immorality and a sickness of forbidden desire. Al-Baghawi puts immorality and desire first, then adds hypocrisy under the words it is said.",
+            "bn": "ফাইয়াতমাআল্লাযী ফী কালবিহী মারাদ: তাহলে যার অন্তরে রোগ আছে, সে আশা করে বসবে। রোগটা কোথায়, আয়াত তা ঠিক ঠিক বলে দেয়। রোগ সেই পুরুষের অন্তরে, নারীর অন্তরে নয়, আর আশাটাও তারই। কী সেই রোগ? তাবারী ও কুরতুবীর বর্ণনায় কাতাদা বলেন, মুনাফিকি। কুরতুবী সুদ্দী থেকেও একই কথা আনেন। তাবারীর বর্ণনায় ইকরিমা বলেন, যিনার কামনা। সা'দীও তা-ই বলেন। মুয়াসসার বলে, পাপাচার আর হারাম কামনার রোগ। বাগভী আগে রাখেন পাপাচার ও কামনা, তারপর 'বলা হয়' কথাটি দিয়ে যোগ করেন মুনাফিকি।"
+          },
+          {
+            "en": "Al-Qurtubi takes a side: 'Ikrima's reading is more correct, and hypocrisy has no part in this verse. At-Tabari makes room for both: the man's faith is weak, so he is either a doubter and hypocrite who takes Allah's limits lightly, or someone careless about indecency. Ma'arif joins them differently. A sincere believer who leans towards the unlawful may be no hypocrite, but his faith is weak, and that weakness is an offshoot of hypocrisy. On 33:60, in at-Tabari, Ibn Zayd recites this very verse about those with disease in their hearts. The disagreement stands, and on none of these readings does the disease pass to the woman who spoke.",
+            "bn": "কুরতুবী একটা পক্ষ নেন: ইকরিমার কথাই বেশি সঠিক, এ আয়াতে মুনাফিকির কোনো জায়গা নেই। তাবারী দুটোকেই জায়গা দেন। লোকটার ঈমান দুর্বল। হয় সে সন্দেহে ভোগা মুনাফিক, আল্লাহর সীমাকে হালকা করে দেখে, নয়তো অশ্লীলতার ব্যাপারে বেপরোয়া। মাআরিফ দুটোকে মেলায় অন্যভাবে। খাঁটি মুমিনও হারামের দিকে ঝুঁকলে সে হয়তো মুনাফিক নয়, তবে তার ঈমান দুর্বল, আর এই দুর্বলতা মুনাফিকিরই একটা শাখা। ৩৩:৬০ আয়াতে অন্তরে রোগ থাকা লোকদের প্রসঙ্গে তাবারীর বর্ণনায় ইবন যায়দ এ আয়াতটিই পড়েন। মতভেদ থেকে যায়। তবে কোনো মতেই রোগটা সেই নারীর ঘাড়ে যায় না, যিনি কথা বলেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If the Sickness Is Mine",
+          "bn": "রোগটা যদি আমার হয়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di dwells longest on this part of the verse. The sick heart, he says, stands ready, watching for the least thing that might move it, because it is not sound. A sound heart holds no desire for what Allah has forbidden; such causes hardly bend it or stir it, because it is healthy and free of the disease. The sick heart cannot bear what the healthy one bears, and when the smallest cause calls it to the forbidden, it answers. Two men may hear the same courteous sentence. What becomes of it depends on the heart it falls into.",
+            "bn": "আয়াতের এ অংশে সা'দী সবচেয়ে বেশি সময় দেন। তিনি বলেন, অসুস্থ অন্তর তৈরি হয়েই থাকে, সামান্য কী এসে তাকে নাড়া দেবে সেই অপেক্ষায়, কারণ সে সুস্থ নয়। সুস্থ অন্তরে আল্লাহর হারাম করা জিনিসের কামনা থাকে না। এসব কারণ তাকে সহজে টলাতে বা নাড়াতে পারে না, কারণ সে সুস্থ, রোগমুক্ত। সুস্থ অন্তর যা সইতে পারে, অসুস্থ অন্তর তা পারে না। ছোট্ট একটা কারণ হারামের দিকে ডাকলেই সে সাড়া দিয়ে বসে। দুজন মানুষ একই ভদ্র কথা শুনতে পারে। কথাটার পরিণতি কী হবে, তা নির্ভর করে কেমন অন্তরে গিয়ে সেটা পড়ল তার উপর।"
+          },
+          {
+            "en": "Then he turns to counsel, and he speaks of the servant of Allah in general. Whoever sees in himself that he brightens at a forbidden act when he sees or hears someone he desires, and finds his longing turned towards the unlawful, let him know that this is a sickness. Let him strive to weaken it, cut off the bad thoughts, struggle with himself to be safe from it, and ask Allah for protection and help. That, as-Sa'di says, is part of the guarding of chastity that was commanded. At 24:30, too, the command to lower the gaze is given to the men first.",
+            "bn": "এরপর তিনি পরামর্শ দেন, আর সেটা আল্লাহর যেকোনো বান্দার জন্য। কেউ যদি নিজের মধ্যে দেখে, যাকে সে কামনা করে তাকে দেখলে বা তার কথা শুনলে হারাম কাজের জন্য তার মন নেচে ওঠে, আর টের পায় তার টানটা হারামের দিকে ঘুরে গেছে, তবে সে জেনে নিক, এটা রোগ। সে এ রোগকে দুর্বল করতে চেষ্টা করুক, খারাপ চিন্তা কেটে ফেলুক, বাঁচার জন্য নিজের সঙ্গে লড়ুক, আর আল্লাহর কাছে হেফাজত ও তাওফীক চাক। সা'দী বলেন, লজ্জাস্থান হেফাজতের যে আদেশ, এ তারই অংশ। ২৪:৩০ আয়াতেও দৃষ্টি নামানোর আদেশ আগে এসেছে পুরুষদের প্রতি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Weapon Against Any Woman",
+          "bn": "কোনো নারীর বিরুদ্ধে হাতিয়ার নয়"
+        },
+        "p": [
+          {
+            "en": "Do these manners reach beyond the Prophet's ﷺ household? The commentators carry them to other women: Ibn Kathir says the women of the community follow them in this, al-Muyassar calls it a binding courtesy for every believing woman, and Ma'arif says the instructions are not confined to the wives. How far that goes, and in what form, is for qualified scholars, and this reflection gives no ruling on it. What can be said plainly is that the verse licenses no one to shame, silence or suspect any woman, or to judge her by how her voice sounds. Nor does it excuse any man for what he hoped, said or did.",
+            "bn": "এই আদব কি নবী ﷺ-এর ঘরের বাইরেও পৌঁছায়? তাফসীরকারেরা অন্য নারীদের পর্যন্ত তা নিয়ে যান। ইবন কাসীর বলেন, উম্মতের নারীরা এ ব্যাপারে তাঁদের অনুসারী। মুয়াসসার একে বলে প্রত্যেক মুমিন নারীর জন্য জরুরি আদব। মাআরিফ বলে, নির্দেশগুলো শুধু নবীপত্নীদের জন্য নয়। তা কতদূর যায়, কীভাবে যায়, সেটা যোগ্য আলেমদের বিষয়। এ আলোচনা সে ব্যাপারে কোনো ফতোয়া দেয় না। তবে একটা কথা সোজাসুজি বলা যায়। কোনো নারীকে লজ্জা দেওয়ার, চুপ করানোর বা সন্দেহ করার অনুমতি এ আয়াত কাউকে দেয় না। গলার স্বর শুনে তাঁকে বিচার করার অনুমতিও দেয় না। আর কোনো পুরুষ যা আশা করেছে, বলেছে বা করেছে, তার অজুহাতও এখানে নেই।"
+          },
+          {
+            "en": "Read the verse with the respect it shows the Mothers of the Believers. They were given a rank, asked to complete it with taqwa, and asked for good words. Two habits are there for a reader today, man or woman. Let what you say be clear and good, without roughness. And when someone's ordinary kindness stirs a hope in you that you know is wrong, do not go looking for the fault in their voice. Look at the heart that heard it, call the sickness by its name, and ask Allah to heal it.",
+            "bn": "আয়াতটি মুমিনদের মায়েদের যে সম্মান দেখায়, সেই সম্মান নিয়েই তা পড়ুন। তাঁদের মর্যাদা দেওয়া হয়েছে, তাকওয়া দিয়ে তা পূর্ণ করতে বলা হয়েছে, আর চাওয়া হয়েছে ভালো কথা। আজকের পাঠক, পুরুষ হোন বা নারী, এখান থেকে দুটি অভ্যাস নিয়ে যেতে পারেন। আপনার কথা হোক স্পষ্ট আর সুন্দর, তাতে রূঢ়তা না থাকুক। আর কারও সাধারণ ভদ্রতায় যদি মনে এমন আশা জাগে যা ভুল বলে আপনি জানেন, তবে তাঁর গলার স্বরে দোষ খুঁজতে যাবেন না। যে অন্তর কথাটা শুনেছে, সেটার দিকে তাকান। রোগকে রোগ বলেই মানুন, আর আল্লাহর কাছে শিফা চান।"
+          }
+        ]
+      }
+    ]
+  },
   "33:33": {
     "sections": [
       {

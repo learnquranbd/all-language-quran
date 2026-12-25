@@ -65449,6 +65449,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Numbers and strength settle nothing before Allah. Know how small you are, stand by the truth even with few beside you, and never claim to know the reason behind anyone's ruin today.",
     "lessonBn": "আল্লাহর সামনে সংখ্যা আর শক্তি কিছুই ঠিক করে দেয় না। নিজে কত ছোট তা জানুন, পাশে অল্প মানুষ থাকলেও সত্যের সঙ্গে থাকুন, আর আজকের কারও ধ্বংসের কারণ জানেন বলে কখনো দাবি করবেন না।"
+  },
+  "33:32": {
+    "reflectionEn": "The verse honours before it instructs. O wives of the Prophet, you are not like any other women: the rank is named first, and it is held by being mindful of Allah. Then comes a manner of speaking, neither yielding nor harsh, and a good word. To be told to avoid a thing is not to be told you have done it, so no fault may be read here into the Mothers of the Believers. The sickness the verse names lies in a listener who begins to hope for what is not his. So I turn it on myself. Are my words clear and kind at once? And when someone is simply courteous to me, does my heart stay clean, or does it start building something out of it?",
+    "reflectionBn": "আয়াতটি নির্দেশ দেওয়ার আগে সম্মান দেয়। হে নবীর স্ত্রীগণ, তোমরা অন্য কোনো নারীর মতো নও। আগে মর্যাদার কথা, আর সে মর্যাদা টিকে থাকে তাকওয়ায়। এরপর আসে কথা বলার আদব: কথায় নতি থাকবে না, রূঢ়তাও না, থাকবে ভালো কথা। কোনো কাজ থেকে বারণ করা মানে এই নয় যে কাজটা করা হয়েছে। তাই মুমিনদের মায়েদের উপর এখানে কোনো দোষ চাপানো চলে না। আয়াত যে রোগের কথা বলে, তা আছে এমন শ্রোতার অন্তরে, যে নিজের নয় এমন কিছুর আশা করতে শুরু করে। তাই আয়াতটি আমি নিজের দিকে ফেরাই। আমার কথা কি একই সঙ্গে স্পষ্ট আর সদয়? কেউ যখন শুধু ভদ্রতা করে, আমার মন কি পরিষ্কার থাকে, নাকি তা থেকে কিছু একটা গড়তে শুরু করে?",
+    "pointsEn": [
+      "When I am given some honour or closeness, does it make me more careful, or do I lean on it as if it were enough?",
+      "Is my everyday speech both clear and kind, or do I swing between roughness and saying whatever will please?",
+      "When someone speaks to me politely, do I let it be politeness, or do I read into it what I want?",
+      "What do I watch or listen to that feeds a longing I know is wrong, and which part of it can I cut off this week?",
+      "Do I speak of the Mothers of the Believers with the respect this verse shows them?"
+    ],
+    "pointsBn": [
+      "কোনো সম্মান বা নৈকট্য পেলে আমি কি আরও সাবধান হই, নাকি সেটাকেই যথেষ্ট ভেবে তার উপর হেলান দিই?",
+      "আমার রোজকার কথাবার্তা কি একই সঙ্গে স্পষ্ট ও সদয়? নাকি কখনো রূঢ় হই, আবার কখনো মন জোগানো কথা বলি?",
+      "কেউ ভদ্রভাবে কথা বললে আমি কি সেটাকে ভদ্রতা হিসেবেই নিই, নাকি নিজে যা চাই তা-ই তার মধ্যে খুঁজে নিই?",
+      "আমি কী দেখি বা শুনি, যা এমন এক টানকে খাবার জোগায় যেটা ভুল বলে আমি জানি? এ সপ্তাহে তার কোন অংশটা বন্ধ করতে পারি?",
+      "এ আয়াত মুমিনদের মায়েদের যে সম্মান দেখায়, তাঁদের কথা বলার সময় আমার মুখে কি সেই সম্মান থাকে?"
+    ],
+    "lessonEn": "Let your words be clear and good, never harsh; and if someone's courtesy stirs a wrong hope in you, know that the sickness is in your own heart and ask Allah to heal it.",
+    "lessonBn": "আপনার কথা হোক স্পষ্ট ও সুন্দর, কখনো রূঢ় নয়। আর কারও ভদ্রতায় মনে ভুল আশা জাগলে জানুন, রোগটা আপনার নিজের অন্তরে, আল্লাহর কাছে তার শিফা চান।"
   }
 };
 
