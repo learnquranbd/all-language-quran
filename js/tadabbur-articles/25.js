@@ -4331,6 +4331,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "25:55": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Favours Are Counted",
+          "bn": "নিয়ামত গোনা শেষ হলে"
+        },
+        "p": [
+          {
+            "en": "Wa ya'buduna min duni llahi ma la yanfa'uhum wa la yadurruhum: and they worship, besides Allah, what neither benefits them nor harms them. At-Tabari ties these words to what comes before them. The idolaters worship gods of that kind, he says, and leave the worship of Him who gave them favours of which even the least has no equal. He marks where the count of those favours runs: from the Lord who extended the shade, in 25:45, to the words ever able, which close 25:54.",
+            "bn": "ওয়া ইয়া'বুদূনা মিন দূনিল্লাহি মা লা ইয়ানফাউহুম ওয়ালা ইয়াদুররুহুম: আর তারা আল্লাহকে ছেড়ে এমন কিছুর ইবাদত করে, যা তাদের উপকারও করে না, ক্ষতিও করে না। তাবারী কথাটিকে আগের আয়াতগুলোর সঙ্গে জুড়ে দেন। মুশরিকরা এমন উপাস্যের ইবাদত করে, আর ছেড়ে দেয় তাঁর ইবাদত, যাঁর সবচেয়ে ছোট নিয়ামতেরও কোনো তুলনা নেই। নিয়ামতের গণনাটা কোথা থেকে কোথায়, তা-ও তিনি দেখিয়ে দেন। শুরু ২৫:৪৫ আয়াতে, যেখানে রব ছায়া মেলে দেন। শেষ ২৫:৫৪ আয়াতের সমাপ্তিতে, যেখানে তাঁকে বলা হয়েছে কাদীর, সর্বশক্তিমান।"
+          },
+          {
+            "en": "Al-Qurtubi hears wonder in the turn: once Allah had counted the favours and made clear the perfection of His power, He called for amazement at idolaters who join to Him what can neither benefit nor harm. At-Tabari sets that power beside the favours. When He wills to punish some who disobey Him, He brings on them what He brought on 'Ad, Thamud and the others described earlier in the surah, and whoever He was angry with had no helper against Him. Keep that word, for the second half of the verse is about help.",
+            "bn": "কথার এই মোড়ে কুরতুবী বিস্ময় শুনতে পান। আল্লাহ নিয়ামত গুনে দেখালেন, নিজের কুদরতের পূর্ণতা স্পষ্ট করলেন। তারপর অবাক হতে বললেন মুশরিকদের দেখে, যারা তাঁর সঙ্গে শরিক করে এমন কিছুকে, যার উপকার বা ক্ষতি করার সাধ্য নেই। তাবারী নিয়ামতের পাশে সেই কুদরতকেও রাখেন। নাফরমানদের কাউকে শাস্তি দিতে চাইলে তিনি তার উপর তা-ই নামান, যা নামিয়েছিলেন আদ, সামূদ আর এ সূরায় আগে বর্ণিত অন্যদের উপর। তিনি যার উপর রাগ করেছেন, তাঁর বিরুদ্ধে তার কোনো সাহায্যকারী ছিল না। সাহায্যকারী শব্দটা মনে রাখুন, আয়াতের দ্বিতীয় অংশ সাহায্য নিয়েই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Serve It or Leave It",
+          "bn": "পূজা করলেও যা, ছাড়লেও তা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari turns the two denials into two tests. The gods bring them no good if they worship them, and do them no harm if they give the worship up. Al-Baghawi and al-Muyassar read the pair with the same two conditions. So the worshipper gains nothing by staying and risks nothing by leaving. The pair comes to the Prophet ﷺ as a command in 10:106, and Ibrahim (AS) puts a like question to his father in 19:42; the reflections there weigh it at length.",
+            "bn": "তাবারী আয়াতের দুই অস্বীকারকে দুটি পরীক্ষা বানিয়ে দেন। পূজা করলে এসব উপাস্য তাদের কোনো কল্যাণ এনে দেয় না। পূজা ছেড়ে দিলে কোনো ক্ষতিও করে না। বাগাভী ও মুয়াসসার একই দুই শর্তে কথাটা পড়েন। তার মানে পূজারি থেকে গিয়ে কিছু পায় না, চলে গেলেও কিছু হারায় না। এই জোড়া কথাটাই ১০:১০৬ আয়াতে নবী ﷺ-এর কাছে আসে হুকুম হয়ে। আর ১৯:৪২ আয়াতে ইবরাহীম (আঃ) তাঁর বাবাকে প্রায় একই প্রশ্ন করেন। বিস্তারিত আলোচনা ওই দুই আয়াতের লেখায় আছে।"
+          },
+          {
+            "en": "What, then, holds them there? Ibn Kathir says that no proof led them to it and no argument brought them to it, only opinions, appetite and whims. He then follows the whim into action: they give these idols their loyalty, fight for their sake, and for their sake oppose Allah and His Messenger. What was due from them, as-Sa'di says, was to follow their Lord's guidance and defend His religion, but they turned the matter upside down. How a man's liking becomes his god is told at 25:43.",
+            "bn": "তাহলে কীসে তারা আটকে থাকে? ইবন কাসীর বলেন, কোনো দলিল তাদের সেখানে নিয়ে যায়নি, কোনো যুক্তিও পৌঁছে দেয়নি। নিয়ে গেছে শুধু মনগড়া মত, লোভ আর খেয়াল। সেই খেয়াল কত দূর যায়, তা-ও তিনি দেখান: তারা এসব মূর্তিকে আপন করে নেয়, এদের জন্য লড়াই করে, এদের খাতিরেই আল্লাহ ও তাঁর রাসূলের বিরোধিতা করে। সা'দী বলেন, তাদের কর্তব্য ছিল রবের দেখানো পথে চলা আর তাঁর দ্বীনের পক্ষে দাঁড়ানো। তারা ব্যাপারটাকে উল্টে দিয়েছে। মনের পছন্দ কীভাবে মানুষের উপাস্য হয়ে বসে, সে কথা আছে ২৫:৪৩ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Word for a Backer",
+          "bn": "যাহীর মানে যে পাশে দাঁড়ায়"
+        },
+        "p": [
+          {
+            "en": "Wa kana l-kafiru 'ala rabbihi zahira: and the disbeliever is, against his Lord, a zahir. Ibn Zayd, in at-Tabari, explains the word simply: the zahir is the 'awin, the helper. Then he recites two other verses to show it. In 28:86 the Prophet ﷺ is told not to be a zahir for the disbelievers, that is, says Ibn Zayd, a helper to them. In 33:26 the verb zaharuhum means, he says, that they helped them. The same word closes 17:88, even if mankind and jinn were to back each other.",
+            "bn": "ওয়া কানাল কাফিরু আলা রাব্বিহী যাহীরা: আর কাফির তার রবের বিরুদ্ধে যাহীর। তাবারীর তাফসীরে ইবন যায়দ শব্দটা সহজ করে দেন: যাহীর মানে আওয়ীন, অর্থাৎ সাহায্যকারী। প্রমাণ হিসেবে তিনি আরও দুটি আয়াত পড়েন। ২৮:৮৬ আয়াতে নবী ﷺ-কে বলা হয়েছে কাফিরদের যাহীর না হতে, ইবন যায়দের কথায়, তাদের সাহায্যকারী না হতে। আর ৩৩:২৬ আয়াতের যাহারূহুম ক্রিয়াটির মানে তিনি করেন, তারা তাদের সাহায্য করেছিল। ১৭:৮৮ আয়াতও শেষ হয়েছে এ শব্দেই: মানুষ আর জিন একে অপরের যাহীর হলেও।"
+          },
+          {
+            "en": "A helper of whom? Several early voices answer: Satan. Mujahid says that he backs Satan in disobedience to Allah. Al-Hasan says: an aid to Satan against his Lord, in sins. Sa'id ibn Jubayr, in Ibn Kathir, names the means as enmity and shirk. At-Tabari takes this as his own reading, a helper of Satan against his Lord who backs him in disobeying Him, and al-Baghawi and al-Muyassar gloss the verse the same way.",
+            "bn": "কার সাহায্যকারী? প্রথম যুগের কয়েকজনের উত্তর: শয়তানের। মুজাহিদ বলেন, সে আল্লাহর নাফরমানিতে শয়তানের পাশে দাঁড়ায়। হাসান বলেন, গুনাহের কাজে সে তার রবের বিরুদ্ধে শয়তানের সহায়। ইবন কাসীরের উদ্ধৃতিতে সাঈদ ইবন জুবাইর জানান, সাহায্যটা হয় শত্রুতা আর শিরক দিয়ে। তাবারী নিজেও এ অর্থই নেন: রবের বিরুদ্ধে সে শয়তানের সাহায্যকারী, তাঁর নাফরমানিতে শয়তানের পৃষ্ঠপোষক। বাগাভী ও মুয়াসসারও আয়াতটির একই ব্যাখ্যা দেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Satan's Side, or the Idols'",
+          "bn": "শয়তানের পক্ষে, নাকি মূর্তির"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di sends the help somewhere else. Falsehood, which is the idols and the rivals set up beside Allah, is an enemy to Allah, he writes. The disbeliever has helped it and backed it against its Lord, and so has become an enemy to his own Lord, coming out against Him in enmity and war. Satan is not named in this reading. The things being backed are the same ones the first half of the verse described, and as-Sa'di's wording gives even them a Lord.",
+            "bn": "সা'দীর ব্যাখ্যায় সাহায্যটা যায় অন্য দিকে। তিনি লেখেন, বাতিল মানে মূর্তি আর আল্লাহর সঙ্গে দাঁড় করানো শরিকেরা, আর এই বাতিল আল্লাহর শত্রু। কাফির সেই বাতিলকে তার রবের বিরুদ্ধে সাহায্য করেছে, তার পৃষ্ঠপোষক হয়েছে। এভাবে সে নিজের রবের শত্রু হয়ে গেছে, শত্রুতা আর যুদ্ধ নিয়ে তাঁর সামনে নেমেছে। এ ব্যাখ্যায় শয়তানের নাম নেই। যাদের পক্ষ নেওয়া হচ্ছে, আয়াতের প্রথম অংশে তাদেরই কথা ছিল। আর সা'দীর বাক্যে সেই মূর্তিগুলোরও একজন রব আছেন।"
+          },
+          {
+            "en": "Az-Zajjaj, quoted by al-Baghawi, has a sentence in which the two answers come close: the disbeliever aids Satan in disobedience to Allah, because their worship of the idols is itself aid to Satan. Ibn Kathir draws it as two sides, an aid in the path of Satan against the party of Allah, who are the ones who prevail. He brings 36:74 and 36:75, where the gods cannot help their people and the people stand as troops for the gods; the reflection on 36:74 takes up the first verse. Worship usually asks for help. Here the worshippers supply it. This article does not choose between the two answers.",
+            "bn": "বাগাভীর উদ্ধৃত যাজ্জাজের এক বাক্যে দুই উত্তর কাছাকাছি চলে আসে: কাফির আল্লাহর নাফরমানিতে শয়তানকে সাহায্য করে, কারণ তাদের মূর্তিপূজাই শয়তানকে সাহায্য করা। ইবন কাসীর ছবিটা আঁকেন দুই পক্ষ দিয়ে। সে শয়তানের পথে আল্লাহর দলের বিরুদ্ধে সহায়, অথচ আল্লাহর দলই বিজয়ী। তিনি আনেন ৩৬:৭৪ ও ৩৬:৭৫ আয়াত, যেখানে উপাস্যরা তাদের লোকদের সাহায্য করতে পারে না, উল্টো লোকেরাই উপাস্যদের বাহিনী হয়ে দাঁড়িয়ে থাকে। এ দুটির প্রথমটি নিয়ে কথা আছে ৩৬:৭৪ আয়াতের আলোচনায়। মানুষ সাধারণত ইবাদত করে সাহায্য চায়। এখানে পূজারিরাই সাহায্য জোগায়। দুই উত্তরের কোনোটি এ লেখা বেছে নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Or Left Behind the Back",
+          "bn": "নাকি পিঠের পেছনে ফেলে রাখা"
+        },
+        "p": [
+          {
+            "en": "A second reading takes the word from zahr, the back. At-Tabari reports that some explained it this way: the disbeliever is of little account with his Lord, from the Arabs' saying zahartu bihi, used when a man puts a thing behind his back and does not turn to it. On this view zahir stands for a passive, as if the verse had said mazhur bihi, a thing put at the back. Al-Baghawi passes on the same reading under the words it is said.",
+            "bn": "দ্বিতীয় একটা ব্যাখ্যা শব্দটিকে ধরে যাহর থেকে, যার মানে পিঠ। তাবারী জানান, কেউ কেউ অর্থ করেছেন এভাবে: কাফির তার রবের কাছে তুচ্ছ। আরবরা বলত যাহারতু বিহী, যখন কেউ কোনো জিনিস পিঠের পেছনে ফেলে রাখে আর তার দিকে ফিরে তাকায় না। এ মতে যাহীর এসেছে মাযহূর বিহী অর্থে, অর্থাৎ যাকে পেছনে ফেলে রাখা হয়েছে। বাগাভীও এ ব্যাখ্যা তুলে ধরেন 'বলা হয়েছে' কথাটি দিয়ে।"
+          },
+          {
+            "en": "Al-Qurtubi, who says this is the sense of what Abu 'Ubayda held, spells out the picture: lowly, with no worth and no weight before Him. He sets beside it 11:92, where Shu'ayb (AS) tells his people what they have cast behind their backs, and a line of al-Farazdaq asking that his need not be left there. The reflection on 11:92 opens up the idiom. In that verse people do the casting; on this reading of our verse, they are themselves what is left behind.",
+            "bn": "কুরতুবীর মতে আবু উবাইদার বক্তব্যের মর্ম এটাই। ছবিটা তিনি খুলে বলেন: লাঞ্ছিত, আল্লাহর কাছে যার কোনো কদর নেই, কোনো ওজন নেই। পাশে রাখেন ১১:৯২ আয়াত, যেখানে শুআইব (আঃ) তাঁর জাতিকে বলেন, তারা কী পিঠের পেছনে ছুঁড়ে ফেলেছে। রাখেন ফারাযদাকের একটি চরণও, যেখানে কবির অনুরোধ, তাঁর প্রয়োজনটা যেন পেছনে পড়ে না থাকে। বাগধারাটির কথা ১১:৯২ আয়াতের আলোচনায় বিস্তারিত আছে। সেখানে পেছনে ছুঁড়ে ফেলে মানুষ। আমাদের আয়াতের এ ব্যাখ্যায় পেছনে পড়ে থাকে তারা নিজেরাই।"
+          },
+          {
+            "en": "At-Tabari does not accept it, and he argues from the run of the verse. Allah has just told how these disbelievers worship others besides Him. What should follow, he says, is blame of them and of their deed, not word of how low they stand with their Lord. Nor has their arrogance towards Him been mentioned, for news of their lowliness to follow it. So he calls the first reading the sound meaning. Al-Qurtubi and al-Baghawi relay the second without arguing against it.",
+            "bn": "তাবারী এ মত মানেন না। তাঁর যুক্তি আয়াতের ধারাবাহিকতা। আল্লাহ এইমাত্র জানালেন, এই কাফিররা তাঁকে ছেড়ে অন্যের ইবাদত করে। তাঁর মতে এর পরে মানায় তাদের আর তাদের কাজের নিন্দা, রবের কাছে তারা কত তুচ্ছ সেই খবর নয়। আল্লাহর সামনে তাদের অহংকারের কথাও এখানে ওঠেনি যে তার জবাবে তাদের তুচ্ছতার কথা আসবে। তাই প্রথম ব্যাখ্যাটিকেই তিনি সঠিক অর্থ বলেন। কুরতুবী ও বাগাভী দ্বিতীয়টি উল্লেখ করেন, তবে তার বিরুদ্ধে কোনো যুক্তি দেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Disbeliever Is Meant",
+          "bn": "কোন কাফিরের কথা বলা হচ্ছে"
+        },
+        "p": [
+          {
+            "en": "The verse says al-kafir, the disbeliever, in the singular, and some early voices hear one person in it. At-Tabari and al-Qurtubi both relay from Ibn 'Abbas (RA) that it is Abu Jahl. Ibn Jurayj, in at-Tabari, says the same: Abu Jahl, a helper, who backed Satan against his Lord. Al-Qurtubi explains how that fits: by worshipping the idols he sought strength against those close to Allah.",
+            "bn": "আয়াতে আছে আল-কাফির, একবচনে। প্রথম যুগের কেউ কেউ এতে নির্দিষ্ট একজনকে দেখেছেন। তাবারী ও কুরতুবী দুজনেই ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, সে আবু জাহল। তাবারীর তাফসীরে ইবন জুরাইজও তা-ই বলেন: আবু জাহল, সাহায্যকারী, যে তার রবের বিরুদ্ধে শয়তানের পাশে দাঁড়িয়েছিল। কথাটা কীভাবে খাটে, কুরতুবী তা বুঝিয়ে দেন: আল্লাহর প্রিয় বান্দাদের বিরুদ্ধে সে শক্তি খুঁজত মূর্তিপূজায়।"
+          },
+          {
+            "en": "Two more names in al-Qurtubi go further back. 'Ikrima says the disbeliever here is Iblis, who backed enmity to his Lord, and Mutarrif says it is Satan. On those readings the word describes Satan's own stand, not a man's help to him. Al-Muyassar, as-Sa'di and al-Baghawi name no one, and Ibn Kathir lets the line follow from what the idolaters do, and in their words it reads as the disbeliever in general. The names are given here as reported, and none is chosen.",
+            "bn": "কুরতুবীতে আরও দুটি মত আছে, যা আরও পেছনে যায়। ইকরিমা বলেন, এখানে কাফির হলো ইবলিস, যে তার রবের শত্রুতার পক্ষ নিয়েছে। মুতাররিফ বলেন, সে শয়তান। এ দুই মতে শব্দটি শয়তানের নিজের অবস্থানের কথা বলে, তাকে করা মানুষের সাহায্যের কথা নয়। মুয়াসসার, সা'দী ও বাগাভী কারও নাম নেন না। ইবন কাসীর বাক্যটিকে আনেন মুশরিকদের কাজের সূত্র ধরে। তাই তাঁদের ব্যাখ্যায় শব্দটি সাধারণভাবে কাফিরকেই বোঝায়। নামগুলো এখানে এল যেভাবে বর্ণিত হয়েছে সেভাবেই, কোনোটি বেছে নেওয়া হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Against Him, Never Harming Him",
+          "bn": "বিরুদ্ধে দাঁড়িয়েও তাঁর ক্ষতি নেই"
+        },
+        "p": [
+          {
+            "en": "Against his Lord could be misheard, as though the One opposed were somehow exposed. Al-Qurtubi closes that door while explaining the second reading: the disbelief of the disbelievers is a slight thing to Allah, because it does Him no harm. As-Sa'di says it of the enmity itself. The man comes out to fight his Lord, and yet he never leaves His dominion, His authority and His grasp. The whole time he stands on ground that belongs to the One he defies.",
+            "bn": "রবের বিরুদ্ধে কথাটা ভুল শোনাতে পারে, যেন যাঁর বিরোধিতা হচ্ছে তাঁর কোনো ক্ষতির ভয় আছে। দ্বিতীয় ব্যাখ্যাটি বোঝাতে গিয়ে কুরতুবী সে ভুলের পথ বন্ধ করে দেন: কাফিরদের কুফরি আল্লাহর কাছে তুচ্ছ, কারণ তা তাঁর কোনো ক্ষতি করে না। সা'দী একই কথা বলেন শত্রুতাটা নিয়েই। লোকটা রবের সঙ্গে লড়তে নামে, অথচ তাঁর রাজত্ব, তাঁর কর্তৃত্ব আর তাঁর মুঠো থেকে কখনো বের হয় না। যাঁকে সে অমান্য করে, পুরোটা সময় সে দাঁড়িয়ে থাকে তাঁরই জমিনে।"
+          },
+          {
+            "en": "Al-Qurtubi ends with a further reading, again under the words it is said, and it changes who the lord is. His lord here is the thing he worships, the idol, and the disbeliever is strong over it and has the upper hand, doing with it whatever he wants, because a lifeless thing has no power to ward off harm or bring benefit. It stands alone among the commentaries read here, but the picture is sharp: a man bows to something that is entirely in his own hands, and calls it lord.",
+            "bn": "কুরতুবী শেষ করেন আরেকটি মত দিয়ে, এটিও 'বলা হয়েছে' বলে। এখানে রব কথাটির মানেই বদলে যায়। তার রব বলতে সে যার পূজা করে, সেই মূর্তি। কাফির তার উপর প্রবল, হাতটা তারই উপরে, তাকে নিয়ে যা ইচ্ছা তা-ই করে। কারণ জড় বস্তুর ক্ষতি ঠেকানোর বা উপকার করার কোনো শক্তি নেই। এখানে পড়া তাফসীরগুলোর মধ্যে আর কেউ এ মত আনেননি। তবু ছবিটা ধারালো: মানুষ মাথা নোয়ায় এমন কিছুর সামনে, যা পুরোপুরি তার নিজের হাতে, আর তাকেই ডাকে রব বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kindness He Has Not Cut Off",
+          "bn": "যে অনুগ্রহ তিনি বন্ধ করেননি"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di then turns to the man himself. All this enmity, he writes, while it is He who created him, provided for him, and favoured him with blessings open and hidden. Then comes a point the other commentaries read here do not make: Allah has not cut off from him His kindness and His goodness, and he, in his ignorance, goes on with this enmity and this challenge. The verse shows us a helper against his Lord. As-Sa'di makes us look at what the Lord is doing meanwhile, and He is still giving.",
+            "bn": "এরপর সা'দী মানুষটার দিকেই তাকান। তিনি লেখেন, এত শত্রুতা, অথচ আল্লাহই তাকে সৃষ্টি করেছেন, রিজিক দিয়েছেন, প্রকাশ্য আর গোপন নিয়ামতে ভরে দিয়েছেন। পরের কথাটা এখানে পড়া অন্য তাফসীরগুলোতে নেই: আল্লাহ তার উপর থেকে নিজের দয়া আর অনুগ্রহ বন্ধ করেননি। আর সে নিজের অজ্ঞতায় এই শত্রুতা আর এই মোকাবিলা চালিয়েই যাচ্ছে। আয়াত আমাদের দেখায় রবের বিরুদ্ধে দাঁড়ানো এক সাহায্যকারীকে। সা'দী চোখ ফেরান রবের দিকে, তিনি এই সময়টায় কী করছেন। তিনি তখনও দিয়ে যাচ্ছেন।"
+          },
+          {
+            "en": "What follows is this article's reading. Set his words beside the verses just before. The night still covers this man and the morning still wakes him (25:47). Rain still reaches the land and the herds (25:49). He still has his kin by birth and by marriage (25:54). None of it was withdrawn when he gave his loyalty elsewhere. That is no sign of approval, for the same surah has told what came upon earlier peoples. It is time given to him, and the next verses say what the time is for.",
+            "bn": "এর পরের কথাগুলো এ লেখার নিজের পাঠ। সা'দীর কথাটা ঠিক আগের আয়াতগুলোর পাশে রাখুন। রাত এখনও এই মানুষটাকে ঢেকে দেয়, সকাল এখনও তাকে জাগায় (২৫:৪৭)। বৃষ্টি এখনও জমিনে আর পশুপালের কাছে পৌঁছায় (২৫:৪৯)। রক্তের আর বিয়ের আত্মীয়রা এখনও তার আছে (২৫:৫৪)। সে অন্যের পক্ষ নিয়েছে বলে এর কিছুই ফিরিয়ে নেওয়া হয়নি। এটা সম্মতির চিহ্ন নয়, আগের জাতিগুলোর উপর কী নেমে এসেছিল তা এ সূরাতেই বলা আছে। এটা তাকে দেওয়া সময়। সময়টা কীসের জন্য, পরের আয়াতগুলো তা বলে।"
+          },
+          {
+            "en": "The next pairing is this article's own reading too. Here the disbeliever stands 'ala rabbihi, against his Lord. In 25:57 the Prophet ﷺ is told to ask no wage, only that whoever wills may take ila rabbihi, to his Lord, a path. The same Lord is named, and one small word has changed. Between those verses stands 25:56: he was sent only as a bringer of good tidings and a warner. So the surah has not finished with the one it has just described. Whoever wills, it says, and it does not shut him out.",
+            "bn": "এর পরের মিলটাও এ লেখার নিজের পাঠ। এ আয়াতে কাফির দাঁড়িয়ে আছে আলা রাব্বিহী, তার রবের বিরুদ্ধে। ২৫:৫৭ আয়াতে নবী ﷺ-কে বলতে বলা হয়, তিনি কোনো পারিশ্রমিক চান না, শুধু যে চায় সে পথ ধরুক ইলা রাব্বিহী, তার রবের দিকে। রব সেই একজনই, বদলেছে কেবল ছোট একটা শব্দ। মাঝখানে আছে ২৫:৫৬: তাঁকে পাঠানো হয়েছে কেবল সুসংবাদদাতা আর সতর্ককারী হিসেবে। তাই এইমাত্র যার কথা বলা হলো, তার সঙ্গে সূরার কথা ফুরায়নি। সূরা বলছে, যে চায়। তাকে বাদ দিয়ে বলছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where My Own Help Goes",
+          "bn": "আমার সাহায্য যায় কার কাছে"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes the idolaters it speaks of, and it licenses nothing against any living person or community. No one may take it up to call a neighbour, or a people, Satan's helpers. None of the commentaries read here attaches a hadith to this verse or tells an occasion on which it came down, so none is offered. What they do leave us is a word, helper, and the safest place to point it is at oneself.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি যে মুশরিকদের কথা বলছে, তাদেরই বর্ণনা দিচ্ছে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। এ আয়াত হাতে নিয়ে কোনো প্রতিবেশীকে বা কোনো জনগোষ্ঠীকে শয়তানের সাহায্যকারী বলার অধিকার কারও নেই। এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে হাদীস যুক্ত করেনি, নাযিলের কোনো উপলক্ষও বলেনি, তাই এখানেও তেমন কিছু আনা হলো না। তাঁরা যা রেখে গেছেন তা একটা শব্দ, সাহায্যকারী। শব্দটা নিজের দিকে ফেরানোই সবচেয়ে নিরাপদ।"
+          },
+          {
+            "en": "A believer's sin is not the shirk this verse condemns. Yet al-Hasan names the help with a word that reaches everyone: al-ma'asi, acts of disobedience. So the question can be asked quietly. When I pass on a lie, whom has my voice helped? When I spend on what Allah has forbidden, which side has my money joined? I would never say that I stand with Satan. But help is given with hands and tongues, and mine were His gifts to begin with.",
+            "bn": "এ আয়াত যে শিরকের নিন্দা করে, মুমিনের গুনাহ তা নয়। তবু হাসান সাহায্যটা বোঝাতে এমন এক শব্দ বলেছেন, যা সবার গায়ে লাগে: আল-মাআসী, নাফরমানির কাজ। তাই প্রশ্নটা নিচু গলায় করা যায়। আমি যখন একটা মিথ্যা ছড়াই, আমার কণ্ঠ কার কাজে লাগে? আল্লাহ যা হারাম করেছেন তাতে খরচ করলে আমার টাকা কোন পক্ষে যায়? আমি শয়তানের পাশে আছি, এমন কথা মুখে কখনো বলব না। কিন্তু সাহায্য তো করা হয় হাত আর জিহ্বা দিয়ে। আর আমার হাত, আমার জিহ্বা গোড়া থেকেই তাঁর দেওয়া।"
+          },
+          {
+            "en": "Musa (AS) says it the other way round in 28:17. For the favour You have bestowed on me, he tells his Lord, I will never be a zahir for the wrongdoers. It is the same word as in our verse, and the favour comes first. That order can be borrowed: count the favour, then decide whom to help. O Allah, You have not cut off Your kindness from us. Keep us from spending it against You, and make us helpers of what You love.",
+            "bn": "২৮:১৭ আয়াতে মূসা (আঃ) কথাটা বলেন উল্টো দিক থেকে। তিনি তাঁর রবকে বলেন, আপনি আমার উপর যে অনুগ্রহ করেছেন, তার কারণে আমি কখনো অপরাধীদের যাহীর হব না। শব্দটা আমাদের আয়াতেরই, তবে অনুগ্রহের কথা এসেছে আগে। এই ক্রমটা আমরাও নিতে পারি: আগে অনুগ্রহ গুনি, তারপর ঠিক করি কাকে সাহায্য করব। হে আল্লাহ, আপনি আমাদের উপর থেকে আপনার অনুগ্রহ বন্ধ করেননি। তা আপনার বিরুদ্ধে খরচ করা থেকে আমাদের বাঁচান, আর আপনি যা ভালোবাসেন আমাদের তার সাহায্যকারী বানান।"
+          }
+        ]
+      }
+    ]
+  },
   "25:57": {
     "sections": [
       {

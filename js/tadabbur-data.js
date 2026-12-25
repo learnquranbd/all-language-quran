@@ -65927,6 +65927,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Take the next right step with what you already know; Allah adds guidance to those who walk by it, and only the good deeds that last will come back to you.",
     "lessonBn": "যতটুকু জানেন, তা নিয়েই পরের সঠিক পা-টা ফেলুন। যারা হিদায়াতের পথে চলে, আল্লাহ তাদের হিদায়াত বাড়িয়ে দেন, আর আপনার কাছে ফিরে আসবে কেবল স্থায়ী নেক আমল।"
+  },
+  "25:55": {
+    "reflectionEn": "Shade that moves, sleep, wind and rain, sweet water beside salt, a person made from a drop: verse after verse counts what their Lord has given. Then people turn from Him to serve things that do nothing for them when worshipped and nothing to them when left. The verse adds a harder word. Whoever denies his Lord becomes a backer, lending his strength against Him. He cannot harm the One he opposes. His food, his sleep and his next breath still come from Him, and that kindness has not been cut off. It does not mean all is well. It means there is still time to turn round. I too was given much this morning. Whose side did I spend it on?",
+    "reflectionBn": "সরে যাওয়া ছায়া, ঘুম, বাতাস আর বৃষ্টি, নোনা পানির পাশে মিঠা পানি, এক ফোঁটা থেকে গড়া মানুষ: আয়াতের পর আয়াত গুনে যায় রবের দেওয়া নিয়ামত। তারপর মানুষ তাঁর দিক থেকে মুখ ফিরিয়ে এমন কিছুর পূজা করে, যা পূজা করলে কিছু দেয় না, ছেড়ে দিলেও কিছু করে না। এরপর আরও কঠিন কথা। যে তার রবকে অস্বীকার করে, সে তাঁর বিরুদ্ধে সাহায্যকারী হয়ে যায়, নিজের শক্তি ধার দেয় উল্টো পক্ষকে। যাঁর বিরোধিতা সে করে, তাঁর কোনো ক্ষতি সে করতে পারে না। তার খাবার, তার ঘুম, তার পরের নিঃশ্বাসটাও আসে তাঁরই কাছ থেকে। সেই অনুগ্রহ বন্ধ হয়নি। এর মানে সব ঠিক আছে, তা নয়। এর মানে ফিরে আসার সময় এখনও আছে। আজ সকালে আমিও তো কম পাইনি। তা খরচ করলাম কার পক্ষে?",
+    "pointsEn": [
+      "What did I receive from my Lord today before I had done anything for Him?",
+      "What do I keep serving, though it gives me nothing when I serve it and could do nothing to me if I stopped?",
+      "Which of my habits lends its strength to a wrong I would never say I support?",
+      "When nothing goes wrong after I disobey, do I take it as approval, or as more time from a Lord who is still kind to me?",
+      "Which gift of mine, my voice, my money or my time, could I put to work this week for something Allah loves?"
+    ],
+    "pointsBn": [
+      "আজ রবের জন্য কিছু করার আগেই তাঁর কাছ থেকে আমি কী কী পেয়ে গেছি?",
+      "কোন জিনিসের পেছনে আমি খেটেই যাচ্ছি, যা খাটলেও কিছু দেয় না, আর থামলেও আমার কিছু করতে পারত না?",
+      "আমার কোন অভ্যাস এমন এক অন্যায়কে শক্তি জোগায়, যার পক্ষে আছি বলে আমি কখনো স্বীকার করব না?",
+      "নাফরমানির পরও যখন কোনো বিপদ আসে না, আমি কি সেটাকে সম্মতি ভেবে নিই, নাকি এমন এক রবের দেওয়া বাড়তি সময়, যিনি এখনও আমার উপর দয়া করছেন?",
+      "আমার কণ্ঠ, আমার টাকা বা আমার সময়, এর কোনটাকে এ সপ্তাহে আল্লাহর পছন্দের কোনো কাজে লাগাতে পারি?"
+    ],
+    "lessonEn": "Every gift you have comes from your Lord, so spend none of it against Him. Let the kindness He has not cut off bring you back, and lend your help to what He loves.",
+    "lessonBn": "আপনার প্রতিটি নিয়ামত আপনার রবের দেওয়া, তাই তার কিছুই তাঁর বিরুদ্ধে খরচ করবেন না। যে অনুগ্রহ তিনি বন্ধ করেননি, তা আপনাকে ফিরিয়ে আনুক। আর আপনার সাহায্য যাক তাঁর ভালোবাসার কাজে।"
   }
 };
 
