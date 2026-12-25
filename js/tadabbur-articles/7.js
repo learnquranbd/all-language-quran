@@ -17095,6 +17095,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:182": {
+    "sections": [
+      {
+        "h": {
+          "en": "Back to Those Who Denied",
+          "bn": "আবার অস্বীকারকারীদের কথায়"
+        },
+        "p": [
+          {
+            "en": "Wa-lladhina kadhdhabu bi-ayatina: and those who denied Our signs. The verse before, 7:181, praised a community that guides by the truth and does justice by it. Now the surah swings back to the other side, with words it used twice only a few lines earlier, in 7:176 and 7:177. At-Tabari explains the signs as Allah's proofs and markers: these people rejected them and took no reminder from them. As-Sa'di says what the signs pointed to, the truth of the guidance Muhammad ﷺ brought, which they pushed back and did not accept.",
+            "bn": "ওয়াল্লাযীনা কাযযাবূ বিআয়াতিনা: আর যারা আমার নিদর্শন অস্বীকার করেছে। আগের আয়াত ৭:১৮১ প্রশংসা করেছিল এমন এক দলের, যারা সত্য দিয়ে পথ দেখায় আর সত্য দিয়েই ইনসাফ করে। এবার সূরা ফিরে যাচ্ছে অন্য পক্ষের কথায়। শব্দগুলো নতুন নয়, একটু আগে ৭:১৭৬ আর ৭:১৭৭ আয়াতেও এসেছে। তাবারীর ব্যাখ্যায় নিদর্শন মানে আল্লাহর দলিল আর চিহ্ন। এরা তা প্রত্যাখ্যান করেছে, তা থেকে কোনো উপদেশ নেয়নি। সা'দী বলে দেন নিদর্শনগুলো কীসের দলিল ছিল: মুহাম্মাদ ﷺ যে হিদায়াত নিয়ে এসেছেন, তার সত্যতার। তারা তা ফিরিয়ে দিয়েছে, কবুল করেনি।"
+          },
+          {
+            "en": "Who are they? Al-Qurtubi relays the answer of Ibn 'Abbas (RA): the people of Makkah. The other commentaries read here name no town and leave the phrase as wide as its words, whoever denies the signs. On both readings the verse begins from an act, the denying, and then says what follows it. Al-Muyassar puts this in its last line: this is a punishment from Allah for denying His proofs and signs. So the gifts described below come after a refusal. About the blessings of someone who has refused nothing, the verse is silent.",
+            "bn": "এরা কারা? কুরতুবী ইবন আব্বাস (রাঃ)-এর উত্তর আনেন: মক্কার মানুষ। এখানে পড়া অন্য তাফসীরগুলো কোনো শহরের নাম নেয় না। সেখানে কথাটা ততটাই ব্যাপক, যতটা এর শব্দ: যে-ই নিদর্শন অস্বীকার করে। দুই পাঠেই আয়াতের শুরু একটা কাজ দিয়ে, অস্বীকার। তারপর আসে তার ফল। মুয়াসসার শেষ বাক্যে সেটাই বলে: আল্লাহর দলিল ও নিদর্শন অস্বীকার করার জন্য এ তাঁর পক্ষ থেকে শাস্তি। তাই নিচে যেসব নিয়ামতের কথা আসছে, সেগুলো এসেছে প্রত্যাখ্যানের পরে। যে কিছুই প্রত্যাখ্যান করেনি, তার নিয়ামত নিয়ে আয়াতটি চুপ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Folded, Stepped, Rolled Up",
+          "bn": "ভাঁজ, ধাপ আর গোটানো কাগজ"
+        },
+        "p": [
+          {
+            "en": "Everything turns on one verb, sanastadrijuhum, We will draw them on. Al-Qurtubi defines istidraj as taking hold by stages, one station after another, and then gives the word two origins. The first is darj, the folding of a thing; from it comes the Arabic phrase for wrapping a dead man in his shrouds. The second, introduced with \"it is said\", is daraja, a step. On that origin istidraj means bringing someone down one step after another until the intended point is reached.",
+            "bn": "সবকিছু ঘুরছে একটি শব্দকে ঘিরে: সানাসতাদরিজুহুম, আমি তাদের ধাপে ধাপে টেনে নেব। এ থেকেই ইসতিদরাজ। কুরতুবীর ভাষায় তা হলো পর্যায়ক্রমে ধরা, এক মনযিলের পর আরেক মনযিল। তারপর তিনি শব্দটির দুটি উৎস দেখান। প্রথমটি দারজ, মানে কোনো জিনিস ভাঁজ করা বা পেঁচানো। মৃতকে কাফনে জড়ানোর আরবি কথাটাও এখান থেকেই এসেছে। দ্বিতীয়টি তিনি আনেন 'বলা হয়েছে' বলে: দারাজা, মানে সিঁড়ির ধাপ। তখন ইসতিদরাজের অর্থ দাঁড়ায়, এক ধাপের পর আরেক ধাপ নামিয়ে কাউকে নির্ধারিত জায়গায় পৌঁছে দেওয়া।"
+          },
+          {
+            "en": "Al-Baghawi passes on the explanation of the scholars of meanings, ahl al-ma'ani: istidraj is to move towards a thing in secret, little by little, neither springing on it nor coming at it openly. He gives two pictures from the same root. A child is said to do this when his steps fall close together as he walks, and a written sheet when it is folded up one part after another. In both, no single movement is large enough to notice, yet the child ends up across the room and the sheet ends up closed.",
+            "bn": "বাগাভী আনেন শব্দের অর্থ নিয়ে যাঁরা কাজ করেছেন, সেই আহলুল মাআনীর ব্যাখ্যা। ইসতিদরাজ হলো গোপনে, অল্প অল্প করে কোনো কিছুর দিকে এগোনো; হঠাৎ ঝাঁপিয়ে পড়াও নয়, প্রকাশ্যে আসাও নয়। একই মূল থেকে তিনি দুটি ছবি দেন। ছোট শিশু যখন কাছাকাছি পা ফেলে হাঁটে, আরবিতে তার জন্য এই শব্দ। লেখা কাগজ একটু একটু করে গুটিয়ে নিলেও এই শব্দ। দুই ক্ষেত্রেই আলাদা কোনো নড়াচড়া চোখে পড়ার মতো বড় নয়। অথচ একসময় দেখা যায় শিশুটি ঘরের ওপারে, আর কাগজটা পুরো গোটানো।"
+          },
+          {
+            "en": "Everywhere else in the Qur'an this root gives the noun daraja, a degree or rank, and its plural. In 58:11, a verse this article adds for comparison, Allah raises those who believe, and those who were given knowledge, by degrees. Only here and in 68:44 does the root become this verb, and on al-Qurtubi's second origin the steps in it lead down. One staircase carries both kinds of traffic. Someone standing on a single stair may not feel which way he is going; he has to look at where he was before.",
+            "bn": "কুরআনের অন্য সব জায়গায় এই মূল থেকে আসে দারাজা, অর্থাৎ মর্যাদা বা স্তর, আর তার বহুবচন। তুলনার জন্য এ আলোচনা নিজে থেকে আনছে ৫৮:১১ আয়াত: সেখানে আল্লাহ মুমিনদের, আর যাদের জ্ঞান দেওয়া হয়েছে তাদের, বহু স্তরে উঁচু করেন। কেবল এখানে আর ৬৮:৪৪ আয়াতে মূলটি এই ক্রিয়ার রূপ নেয়। আর কুরতুবীর দ্বিতীয় উৎস ধরলে এখানকার ধাপ নামে নিচের দিকে। একই সিঁড়ি দিয়ে মানুষ ওঠে, আবার নামেও। একটা ধাপে দাঁড়িয়ে কেউ হয়তো টের পায় না সে কোন দিকে যাচ্ছে। আগে কোথায় ছিল, সেটা মিলিয়ে দেখতে হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sure He Is Doing Well",
+          "bn": "ভালোই করছি, এই ভুল বিশ্বাস"
+        },
+        "p": [
+          {
+            "en": "At-Tabari describes the process from the inside. Allah gives the denier respite in his heedlessness and makes his evil deed look fair to him, until he reckons that in denying Allah's signs he is doing good to himself, and until he reaches the limit of the respite written for him. Then He seizes him for his evil deeds and repays him with the punishment prepared for him. That, at-Tabari says, is Allah's istidraj of him. Al-Baghawi relays the same thought from al-Kalbi in a few words: He makes their deeds look fair to them, and destroys them.",
+            "bn": "তাবারী ব্যাপারটা দেখান ভেতর থেকে। আল্লাহ অস্বীকারকারীকে তার গাফিলতির মধ্যেই অবকাশ দেন, আর তার মন্দ কাজ তার চোখে সুন্দর করে দেন। শেষে সে ভাবে, আল্লাহর নিদর্শন অস্বীকার করে সে নিজের উপকারই করছে। এভাবে তার জন্য লেখা অবকাশের শেষ সীমায় সে পৌঁছে যায়। তখন আল্লাহ মন্দ আমলের জন্য তাকে পাকড়াও করেন, আর তার জন্য যে শাস্তি তৈরি রেখেছেন তা দিয়ে প্রতিফল দেন। তাবারী বলেন, এটাই তার প্রতি আল্লাহর ইসতিদরাজ। বাগাভী কালবী থেকে একই ভাবনা আনেন অল্প কথায়: তিনি তাদের কাজ তাদের চোখে সুন্দর করে দেন, আর তাদের ধ্বংস করেন।"
+          },
+          {
+            "en": "At-Tabari then explains the word at its root, in general terms. A person being drawn on is taken in by gentleness: he sees whoever draws him as doing him good, until he is landed in something he hates. How this is to be understood of Allah's dealing with those who disbelieve in Him, he adds, he has already explained earlier in his book, and he does not repeat it. The article on 7:98 sets out how the commentators gloss a neighbouring word, makr, when it is said of Allah.",
+            "bn": "এরপর তাবারী শব্দটির গোড়ার অর্থ বলেন, সাধারণভাবে। যাকে টেনে নেওয়া হচ্ছে, সে কোমলতা দেখে ধোঁকা খায়। যে তাকে টেনে নিচ্ছে, তাকে সে উপকারী মনে করে, শেষে গিয়ে পড়ে এমন কিছুর মধ্যে যা তার অপছন্দ। তাবারী আরও বলেন, যারা আল্লাহকে অস্বীকার করে তাদের সঙ্গে আল্লাহর এই আচরণ কোন অর্থে, তা তিনি নিজের কিতাবে আগেই খুলে বলেছেন, তাই এখানে আর বলছেন না। কাছাকাছি আরেকটি শব্দ মাকর। আল্লাহর ক্ষেত্রে এলে তাফসীরকারেরা তার কী ব্যাখ্যা দেন, তা আছে ৭:৯৮ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Each Step Is Made Of",
+          "bn": "প্রতিটি ধাপ কী দিয়ে গড়া"
+        },
+        "p": [
+          {
+            "en": "What, then, are the steps made of? The commentators answer: of good things. Ad-Dahhak, whom both al-Qurtubi and al-Baghawi cite, puts it as a rhythm: whenever they renew an act of disobedience, We renew a blessing for them. As-Sa'di is plainer: He makes provision flow to them. Ibn Kathir says the doors of provision and the ways of earning a living in this world are opened for them, until they are deluded by the state they are in and believe that they are on something sound.",
+            "bn": "ধাপগুলো তাহলে কী দিয়ে গড়া? তাফসীরকারদের উত্তর: ভালো ভালো জিনিস দিয়ে। কুরতুবী ও বাগাভী দুজনেই দাহহাকের কথা আনেন, শুনতে যেন একটা তাল: তারা যখনই নতুন করে নাফরমানি করে, আমি তাদের নতুন নিয়ামত দিই। সা'দী বলেন আরও সোজা করে: তিনি তাদের দিকে রিযিকের ধারা বইয়ে দেন। ইবন কাসীরের ব্যাখ্যা, দুনিয়ায় তাদের জন্য রিযিকের দরজা আর জীবিকার নানা পথ খুলে দেওয়া হয়। শেষে নিজেদের অবস্থা দেখে তারা ধোঁকায় পড়ে, আর ভাবে তারা সঠিক কিছুর উপরই আছে।"
+          },
+          {
+            "en": "Ad-Dahhak's sentence deserves a pause. People expect a wrong to be followed by a cost. When a gift comes instead, it seems to close the matter, and the second wrong is easier than the first. Ma'arif al-Qur'an describes this as the core of istidraj: the punishment does not come at once, the evil deeds and the prosperity grow together, and the prosperity keeps the person from feeling guilt or taking warning, so that he is deprived of turning to Allah in repentance. In its image, illness is taken for health and poison for remedy.",
+            "bn": "দাহহাকের কথাটায় একটু থামা দরকার। মানুষ ধরে নেয়, অন্যায় করলে তার মাশুল আসবে। মাশুলের বদলে উপহার এলে মনে হয় হিসাব বুঝি মিটে গেল। দ্বিতীয় অন্যায়টা তখন প্রথমটার চেয়ে সহজ। মাআরিফুল কুরআন একেই ইসতিদরাজের আসল কথা বলে। শাস্তি সঙ্গে সঙ্গে আসে না, মন্দ কাজ আর সচ্ছলতা পাশাপাশি বাড়ে। সেই সচ্ছলতাই তাকে অপরাধবোধ আর সতর্কতা থেকে দূরে রাখে, ফলে আল্লাহর কাছে তওবা করা থেকে সে বঞ্চিত হয়। মাআরিফের ছবিতে, এমন মন অসুখকে ভাবে সুস্থতা, আর বিষকে ওষুধ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Half About Thanks",
+          "bn": "শোকর ভুলে যাওয়ার অংশটুকু"
+        },
+        "p": [
+          {
+            "en": "Sufyan ath-Thawri's explanation, in al-Baghawi, has a second half that ad-Dahhak's leaves unsaid: We pour blessings on them and make them forget to give thanks. Al-Qurtubi carries the same words without naming their speaker. On this reading the gift alone is not the whole of it; the gift and the missing thanks go together. That hands the reader something to examine which the size of a gift can never show. Two people may hold the same thing in their hands, and only one of them remembers who gave it.",
+            "bn": "বাগাভীর আনা সুফিয়ান সাওরীর ব্যাখ্যায় আরও একটা অংশ আছে, যা দাহহাকের কথায় নেই: আমি তাদের উপর নিয়ামত ঢেলে দিই, আর শোকর করার কথা ভুলিয়ে দিই। কুরতুবীও একই কথা এনেছেন, তবে কার কথা তা বলেননি। এই পাঠে নিয়ামতটাই পুরো কথা নয়; নিয়ামত আর হারিয়ে যাওয়া শোকর চলে পাশাপাশি। এতে পাঠক নিজেকে যাচাই করার এমন একটা জিনিস হাতে পান, যা নিয়ামতের পরিমাণ দেখে কখনো বোঝা যায় না। দুজন মানুষের হাতে একই জিনিস থাকতে পারে, অথচ কে দিয়েছেন তা মনে রাখে একজনই।"
+          },
+          {
+            "en": "Increase can also come by the opposite road. In 14:7, which this article adds, the Lord proclaims, \"If you are grateful, I will surely increase you.\" So having more settles nothing by itself; the question is whether thanks stands beside it. Al-Qurtubi closes his comment with two lines from a poet he does not name, spoken to someone who thought well of his days because they were good to him, and had no fear of the harm the decree might bring. The nights left him in peace and he was taken in by them; and it is when the nights are clear, the poet ends, that the murk appears.",
+            "bn": "বেশি পাওয়া উল্টো পথেও আসতে পারে। ১৪:৭ আয়াতটি এ আলোচনার নিজের যোগ করা; সেখানে রবের ঘোষণা: তোমরা শোকর করলে আমি অবশ্যই তোমাদের আরও বাড়িয়ে দেব। কাজেই বেশি থাকাটা একা কিছু প্রমাণ করে না। দেখার বিষয়, পাশে শোকর আছে কি না। কুরতুবী আলোচনা শেষ করেন এক কবির দুটি চরণ দিয়ে, কবির নাম তিনি বলেননি। কথাটা এমন একজনকে বলা, যে দিন ভালো যাচ্ছে দেখে দিনের উপর ভরসা করে বসেছিল, তাকদীর কী বিপদ আনতে পারে সে ভয় তার ছিল না। রাতগুলো তাকে শান্তিতে থাকতে দিয়েছিল, তাতেই সে ধোঁকায় পড়ে। আর কবির শেষ কথা, রাত যখন পরিষ্কার, ঘোলাটে ভাব দেখা দেয় তখনই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Place Where They Felt Safe",
+          "bn": "যেখানে নিজেদের নিরাপদ ভেবেছিল"
+        },
+        "p": [
+          {
+            "en": "Min haythu la ya'lamun: from where they do not know. Al-Baghawi first gives 'Ata', who explains: We will plan against them from where they do not know. Then, under \"it is said\", comes another reading: We come to them from the place where they felt safe. Beside it he sets a clause from 59:2, where Allah came upon a people who trusted in their fortresses from where they had not expected; that verse has its own article. Al-Muyassar describes the end in a similar way: then We punish them while they are off guard, from where they do not know.",
+            "bn": "মিন হাইসু লা ইয়া'লামূন: এমন দিক থেকে, যা তারা জানে না। বাগাভী প্রথমে আতার ব্যাখ্যা আনেন: আমি তাদের বিরুদ্ধে এমন দিক থেকে কৌশল করব, যা তারা জানে না। তারপর 'বলা হয়েছে' বলে আসে আরেকটি পাঠ: যে জায়গায় তারা নিজেদের নিরাপদ ভেবেছিল, আমি সেখান থেকেই তাদের কাছে আসি। এর পাশে তিনি রাখেন ৫৯:২ আয়াতের একটি অংশ। দুর্গের ভরসায় থাকা এক দলের কাছে আল্লাহ সেখানে এসেছিলেন এমন দিক থেকে, যা তারা ভাবেনি। সে আয়াতের আলাদা আলোচনা আছে। মুয়াসসারও শেষটা প্রায় এভাবেই বলে: তারপর আমি তাদের অসতর্ক অবস্থায় শাস্তি দিই, এমন দিক থেকে যা তারা জানে না।"
+          },
+          {
+            "en": "On either reading the danger lies where nobody is looking. A person keeps an eye on his debts, his health and his rivals, and here the thing to watch is the very comfort that told him to stop watching. Ma'arif al-Qur'an stresses the pace: they are drawn so gradually that they do not know they are being led to their end. This article adds a happier use of nearly the same words: in 65:2 and 65:3, whoever fears Allah is given a way out, and provision from where he does not expect. Both people are surprised; what differs is how each was living before it came.",
+            "bn": "দুই পাঠেই বিপদ সেই দিকে, যেদিকে কারও চোখ নেই। মানুষ নজর রাখে তার দেনা, স্বাস্থ্য আর প্রতিদ্বন্দ্বীর উপর। এখানে নজর রাখার কথা ছিল সেই আরামের উপরই, যে আরাম তাকে বলেছিল নজর রাখার আর দরকার নেই। মাআরিফুল কুরআন জোর দেয় গতির উপর: টেনে নেওয়া এত ধীরে হয় যে তারা জানেই না কোন শেষের দিকে যাচ্ছে। প্রায় একই শব্দ কুরআনে সুখবর হয়েও এসেছে; এই মিলটি এ আলোচনার নিজের দেখানো। ৬৫:২ আর ৬৫:৩ আয়াতে, যে আল্লাহকে ভয় করে সে পায় বেরোনোর পথ, আর এমন দিক থেকে রিযিক যা সে ভাবেওনি। চমকে যায় দুজনেই। তফাত হলো, তার আগে কে কীভাবে চলেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Doors Opened, Then Taken Suddenly",
+          "bn": "খোলা দরজা, তারপর হঠাৎ পাকড়াও"
+        },
+        "p": [
+          {
+            "en": "To explain the verse Ibn Kathir turns to 6:44 and 6:45, and Ma'arif al-Qur'an cites the first of them too. There a people forgot what they had been reminded of, and the doors of everything were opened to them; while they were rejoicing in what they had been given they were seized suddenly, and the root of the wrongdoers was cut off. On Ibn Kathir's reading, the order is the order of our verse: the reminder refused, the doors opened, then an end they had not seen coming.",
+            "bn": "আয়াতটি বোঝাতে ইবন কাসীর যান ৬:৪৪ আর ৬:৪৫ আয়াতে। মাআরিফুল কুরআনও প্রথমটি আনে। সেখানে এক জাতিকে যে উপদেশ দেওয়া হয়েছিল, তারা তা ভুলে গেল। তখন তাদের জন্য সবকিছুর দরজা খুলে দেওয়া হলো। যা পেয়েছে তা নিয়ে যখন তারা আনন্দে মেতে আছে, তখনই হঠাৎ পাকড়াও, আর জালিমদের শিকড় কেটে দেওয়া হলো। ইবন কাসীরের ব্যাখ্যায় আমাদের আয়াতের ক্রমও এটাই: আগে উপদেশ ফিরিয়ে দেওয়া, তারপর দরজা খোলা, তারপর এমন শেষ, যা তারা আসতে দেখেনি।"
+          },
+          {
+            "en": "The next verse finishes the thought: \"And I will give them time. Indeed, My plan is firm\" (7:183). Ibn Kathir, in the edition that takes the two verses together, explains the giving of time as prolonging the state they are in, and the plan as strong. The two clauses return together, in the same words, in 68:44 and 68:45. None of the commentaries read here attaches a hadith to this verse. What the Prophet ﷺ said about the respite given to an oppressor, which al-Bukhari records (4686), is quoted in the article on 22:44, and the article on 3:178 takes up the respite itself.",
+            "bn": "পরের আয়াত কথাটা শেষ করে: আর আমি তাদের সময় দিই, নিশ্চয়ই আমার কৌশল মজবুত (৭:১৮৩)। ইবন কাসীরের যে সংস্করণে দুই আয়াতের আলোচনা একসঙ্গে, সেখানে সময় দেওয়া মানে তারা যে অবস্থায় আছে তা লম্বা করা, আর কৌশল মজবুত মানে তা শক্তিশালী। দুটি অংশ একসঙ্গে, একই শব্দে, ফিরে আসে ৬৮:৪৪ আর ৬৮:৪৫ আয়াতে। এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেনি। জালিমকে দেওয়া অবকাশ নিয়ে নবী ﷺ-এর একটি কথা বুখারী বর্ণনা করেছেন (৪৬৮৬), সেটি উদ্ধৃত আছে ২২:৪৪ আয়াতের আলোচনায়। আর অবকাশ নিয়ে আলোচনা আছে ৩:১৭৮ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Fear the Elders Kept",
+          "bn": "আগের বুজুর্গদের যে ভয় ছিল"
+        },
+        "p": [
+          {
+            "en": "The verse names those who denied the signs, and its warning is theirs first. Ma'arif al-Qur'an adds that istidraj is not limited to disbelievers; wrongdoers among the Muslims, it says, are dealt with in this way too. That is why, it goes on, the elders used to fear Allah when He favoured them with prosperity and comfort: they were afraid it might be a sign of istidraj. Notice where that fear pointed. The comfort that troubled them, as Ma'arif tells it, was their own.",
+            "bn": "আয়াত বলছে তাদের কথা, যারা নিদর্শন অস্বীকার করেছে। সতর্কবাণীটা আগে তাদেরই জন্য। মাআরিফুল কুরআন যোগ করে, ইসতিদরাজ শুধু কাফিরদের বেলায় সীমাবদ্ধ নয়; মুসলমানদের মধ্যে যারা অন্যায়কারী, তাদের সঙ্গেও এমন আচরণ হয়। মাআরিফ বলে, এ কারণেই আল্লাহ সচ্ছলতা আর আরাম দিলে আগের বুজুর্গরা তাঁকে ভয় করতেন। তাঁদের আশঙ্কা ছিল, এ আবার ইসতিদরাজের লক্ষণ নয় তো! খেয়াল করুন, ভয়টা কোন দিকে মুখ করা। মাআরিফের বর্ণনায়, যে আরাম নিয়ে তাঁরা চিন্তায় পড়তেন, তা ছিল তাঁদের নিজেদেরই।"
+          },
+          {
+            "en": "That gives a believer a few plain questions for a good season. Did I thank Allah for this, or only enjoy it? Is there a wrong I keep renewing, made easier because nothing has gone badly? Has the ease brought me nearer to prayer, or made prayer easier to put off? Whoever gives thanks and turns back from the wrong has stepped out of the rhythm ad-Dahhak described, since the disobedience is no longer being renewed. The verse asks no one to refuse a blessing, or to enjoy it while waiting for a blow. It asks for open eyes.",
+            "bn": "ভালো সময়ে একজন মুমিন তাই নিজেকে কয়েকটা সোজা প্রশ্ন করতে পারেন। এর জন্য আমি কি আল্লাহর শোকর করেছি, নাকি শুধু ভোগ করেছি? এমন কোনো গুনাহ কি বারবার করছি, যা সহজ হয়ে গেছে শুধু এ জন্য যে কোনো ক্ষতি হয়নি? এই আরাম কি আমাকে নামাজের কাছে এনেছে, নাকি নামাজ পিছিয়ে দেওয়া সহজ করেছে? যে শোকর করে আর গুনাহ থেকে ফিরে আসে, সে দাহহাকের বলা সেই তাল থেকে বেরিয়ে যায়, কারণ নাফরমানি আর নতুন করে হচ্ছে না। আয়াতটি কাউকে নিয়ামত ফিরিয়ে দিতে বলে না, আঘাতের অপেক্ষায় ভয়ে ভয়ে ভোগ করতেও বলে না। চায় শুধু চোখ দুটো খোলা থাকুক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Never a Name for Others",
+          "bn": "অন্যের গায়ে বসানোর নাম নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what Allah does with those who denied His signs, and it licenses nothing against any living person or community. Ease in someone's life is no proof against them, and nobody may call another person's blessing istidraj. The verse's own wording stands in the way: the drawing-on comes from where they do not know. If it is hidden from the very person it happens to, an onlooker has even less to go on. What a gift means in another person's life is known to Allah. Our part is to be glad for them.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। যারা আল্লাহর নিদর্শন অস্বীকার করেছে, আল্লাহ তাদের সঙ্গে কী করেন, আয়াতটি তারই বর্ণনা। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। কারও জীবনে স্বাচ্ছন্দ্য থাকা তার বিরুদ্ধে প্রমাণ নয়, আর অন্যের নিয়ামতকে ইসতিদরাজ বলার অধিকার কারও নেই। আয়াতের শব্দই সে পথ আটকে দেয়: টেনে নেওয়াটা আসে এমন দিক থেকে, যা তারা জানে না। যার সঙ্গে ঘটছে সে-ই যদি টের না পায়, বাইরে থেকে দেখা মানুষ আর কী জানবে? অন্যের জীবনে কোনো নিয়ামতের মানে কী, তা আল্লাহই জানেন। আমাদের কাজ তার খুশিতে খুশি হওয়া।"
+          },
+          {
+            "en": "Nor does the passage stop at the drawing-on. Two verses later comes a question about the same people, which the article on 7:184 takes up: \"Then do they not give thought?\" They are still being asked to think. The practical end of this verse lies there too. Steps taken without noticing can be noticed, and someone who sees which way he is walking can turn round. A short pause at each new blessing is enough to begin with: who gave this, have I thanked Him, and what am I still doing that I would not want to be found doing?",
+            "bn": "কথা কিন্তু টেনে নেওয়াতেই শেষ হয় না। দুই আয়াত পরে সেই একই মানুষদের নিয়ে প্রশ্ন আসে, ৭:১৮৪ আয়াতের আলোচনায় যা আছে: তারা কি তবে চিন্তা করে না? অর্থাৎ ভাবার ডাক এখনো আছে। এ আয়াত থেকে আমাদের কাজের কথাও সেখানেই। যে ধাপগুলো খেয়াল না করে ফেলা হয়েছে, সেগুলো খেয়াল করা যায়। আর কোন দিকে হাঁটছে তা যে দেখে ফেলে, সে ঘুরে দাঁড়াতে পারে। শুরুর জন্য প্রতিটি নতুন নিয়ামতের সামনে একটু থামাই যথেষ্ট: কে দিলেন, তাঁর শোকর কি করেছি, আর এখনো এমন কী করছি, যা করতে করতে ধরা পড়তে চাই না?"
+          }
+        ]
+      }
+    ]
+  },
   "7:184": {
     "sections": [
       {

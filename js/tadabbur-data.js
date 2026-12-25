@@ -61533,6 +61533,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Ask forgiveness as someone who is sorry: regret the wrong, put it down and mean not to go back. Do not turn Allah's mercy into permission for the next one.",
     "lessonBn": "মাফ চান অনুতপ্ত মানুষের মতো: ভুলের জন্য অনুতাপ করুন, তা ছেড়ে দিন, আর না ফেরার সংকল্প করুন। আল্লাহর রহমতকে পরের গুনাহের অনুমতি বানাবেন না।"
+  },
+  "7:182": {
+    "reflectionEn": "A letter is rolled up a little at a time, and no single turn looks like the last one. One old explanation of the verb in this verse is exactly that movement. Those who denied Allah's signs will be drawn on, step by step, from where they do not know. What carries them along is not pain. It is ease: one more gift after one more wrong, until the wrong stops feeling like anything. The verse gives me no window into anyone else's life; another person's comfort is not mine to explain. It asks me to look at my own steps. What came to me this year that I enjoyed without thanking Him? And which wrong do I keep repeating only because nothing bad has followed it yet?",
+    "reflectionBn": "চিঠি গোটানো হয় একটু একটু করে। কোনো একটা ভাঁজ দেখে মনে হয় না, এটাই শেষ ভাঁজ। এ আয়াতের ক্রিয়াটির একটি পুরোনো ব্যাখ্যা ঠিক এই নড়াচড়াই। যারা আল্লাহর নিদর্শন অস্বীকার করেছে, তাদের ধাপে ধাপে টেনে নেওয়া হবে এমন দিক থেকে, যা তারা জানে না। তাদের এগিয়ে নেয় কোনো কষ্ট নয়, এগিয়ে নেয় আরাম। আরেকটা অন্যায়, তারপর আরেকটা নিয়ামত। শেষে অন্যায়টাকে আর অন্যায় বলে মনেই হয় না। অন্যের জীবনে উঁকি দেওয়ার জানালা এ আয়াত আমাকে দেয় না। কারও আরামের ব্যাখ্যা দেওয়া আমার কাজ নয়। আয়াতটি আমাকে তাকাতে বলে নিজের পায়ের দিকে। এ বছর এমন কী পেয়েছি, যা ভোগ করেছি অথচ তাঁর শোকর করিনি? আর কোন অন্যায়টা বারবার করে যাচ্ছি শুধু এ জন্য যে এখনো খারাপ কিছু ঘটেনি?",
+    "pointsEn": [
+      "What good thing reached me this month, and what did I do in the hour after it came: give thanks, or simply move on?",
+      "Is there a wrong I have repeated so often, with no trouble following, that I have stopped calling it a wrong?",
+      "Where do I feel so safe that I no longer check myself: in money, in health, in my good name, in my worship?",
+      "When life is easy, does my prayer grow fuller or shorter?",
+      "Have I ever explained someone else's comfort as a bad sign, and what would help me to be glad for them instead?"
+    ],
+    "pointsBn": [
+      "এ মাসে ভালো কী আমার কাছে এসেছে? আসার পরের এক ঘণ্টায় আমি কী করেছি: শোকর, নাকি এমনিই অন্য কাজে চলে গেছি?",
+      "এমন কোনো অন্যায় কি আছে, যা এতবার করেছি আর কোনো ঝামেলা হয়নি যে তাকে অন্যায় বলাই ছেড়ে দিয়েছি?",
+      "কোন জায়গায় আমি নিজেকে এত নিরাপদ ভাবি যে আর নিজের খোঁজ নিই না: টাকায়, স্বাস্থ্যে, সুনামে, নাকি ইবাদতে?",
+      "জীবন সহজ হলে আমার নামাজ কি আরও ভরাট হয়, নাকি আরও ছোট হয়ে আসে?",
+      "কারও আরামকে আমি কি কখনো খারাপ লক্ষণ বলে ব্যাখ্যা করেছি? তার বদলে তার জন্য খুশি হতে আমার কী দরকার?"
+    ],
+    "lessonEn": "Let every new blessing bring out thanks and one wrong given up; fear for yourself the ease that passes without either, and never use it to judge someone else.",
+    "lessonBn": "প্রতিটি নতুন নিয়ামত যেন আপনার মুখে শোকর আনে আর একটা অন্যায় ছাড়ায়। এর কোনোটাই না আনলে সেই আরাম নিয়ে নিজের জন্য ভয় করুন, আর তা দিয়ে কখনো অন্যের বিচার করবেন না।"
   }
 };
 
