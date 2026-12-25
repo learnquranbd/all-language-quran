@@ -4475,6 +4475,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:49": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Question, Then a Command",
+          "bn": "এক প্রশ্ন, তারপর এক আদেশ"
+        },
+        "p": [
+          {
+            "en": "A-ha'ula'i lladhina aqsamtum la yanaluhumu llahu bi-rahma, udkhulu l-jannata la khawfun 'alaykum wa la antum tahzanun: are these the ones about whom you swore that Allah would not reach them with mercy? Enter the Garden; no fear will be on you, nor will you grieve. Fifteen words in Arabic, and two audiences. The commentaries take the question as put to people in the Fire, who had sworn an oath. The command is for others, who are told to go in. Nothing in the wording marks the point where the speech turns.",
+            "bn": "আহাউলাইল্লাযীনা আকসামতুম লা ইয়ানালুহুমুল্লাহু বিরাহমাহ, উদখুলুল জান্নাতা লা খাওফুন আলাইকুম ওয়ালা আনতুম তাহযানূন: এরাই কি তারা, যাদের ব্যাপারে তোমরা কসম খেয়েছিলে যে আল্লাহর রহমত তাদের কাছে পৌঁছাবে না? জান্নাতে প্রবেশ করো। তোমাদের কোনো ভয় নেই, তোমরা দুঃখও পাবে না। আরবিতে মোট পনেরোটি শব্দ, অথচ শ্রোতা দুই দল। তাফসীরকারদের পাঠে প্রশ্নটা আগুনের ভেতরের কিছু লোককে, যারা কসম খেয়েছিল। আদেশটা অন্যদের জন্য, তাদের ভেতরে যেতে বলা হচ্ছে। কথা ঠিক কোথায় এক দল থেকে অন্য দলের দিকে ঘুরল, শব্দে তার কোনো চিহ্ন নেই।"
+          },
+          {
+            "en": "The verse does not say who is speaking, nor who these are. At-Tabari opens his comment there: the interpreters differed over who is meant by this speech. He sets out the views with their reporters and, in this passage, does not choose between them. The article on 7:48 followed the rebuke as far as your gathering availed you nothing, nor your arrogance, and left the question of these for this place. Three whole readings have come down, and each hangs together.",
+            "bn": "কে কথা বলছে, আয়াত তা বলে না। 'এরা' কারা, তা-ও না। তাবারী আলোচনা শুরু করেন ঠিক এখান থেকে: এ কথায় কাদের বোঝানো হয়েছে, তা নিয়ে তাফসীরকারদের মধ্যে মতভেদ আছে। তিনি বর্ণনাকারীদের নামসহ মতগুলো সাজিয়ে দেন, তবে এ জায়গায় কোনোটি বেছে নেন না। ৭:৪৮ আয়াতের লেখা তিরস্কারের প্রথম অংশ পর্যন্ত এসেছিল: তোমাদের দলবল কোনো কাজে আসেনি, তোমাদের অহংকারও নয়। 'এরা' কারা, সে প্রশ্ন তোলা ছিল এখানকার জন্য। তিনটি পূর্ণ পাঠ পাওয়া যায়, প্রতিটিই নিজের ভেতরে সুসংগত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If the Voice Is Allah's",
+          "bn": "কথাটা যদি আল্লাহর হয়"
+        },
+        "p": [
+          {
+            "en": "On the first reading the whole verse is Allah's own speech. Ibn Abbas, in a report at-Tabari carries and Ibn Kathir repeats, places it after the people of the Heights have said to both sides what Allah decreed they should say. Then Allah says to the people of pride and wealth: are these the ones you swore about, meaning the people of the Heights. Ma'arif al-Qur'an retells the same order from Ibn Abbas: the exchanges end, the Lord of all the worlds addresses the people of Hell, and His mercy is declared at once.",
+            "bn": "প্রথম পাঠে পুরো আয়াতটাই আল্লাহর নিজের কথা। ইবন আব্বাসের একটি বর্ণনা তাবারী আনেন, ইবন কাসীরও তা তুলে দেন। আ'রাফের লোকেরা দুই পক্ষকে যা বলবে বলে আল্লাহ ঠিক করে রেখেছেন, তা বলা শেষ হয়। তখন আল্লাহ অহংকারী আর সম্পদশালীদের বলেন: এরাই কি তারা, যাদের নিয়ে তোমরা কসম খেয়েছিলে? 'এরা' মানে আ'রাফের লোকেরা। মাআরিফুল কুরআন ইবন আব্বাস থেকে একই ক্রম শোনায়। কথাবার্তার পালা শেষ হয়, রাব্বুল আলামীন জাহান্নামবাসীদের সম্বোধন করেন, আর সঙ্গে সঙ্গেই তাঁর রহমতের ঘোষণা আসে।"
+          },
+          {
+            "en": "Ad-Dahhak says that Allah brought the people of the Heights in after the people of the Garden, and hears that entry in the words enter the Garden. At-Tabari turns the reading into a paraphrase: I have forgiven them and had mercy on them by My grace and My mercy; enter, people of the Heights. Al-Qurtubi notes what this does to the verse before. For those who take the people of the Heights to be sinners, their own words end at nor your arrogance, and everything after is Allah's rebuke to the people of the Fire.",
+            "bn": "দাহহাক বলেন, জান্নাতবাসীদের পর আল্লাহ আ'রাফের লোকদের ভেতরে নেন, আর 'জান্নাতে প্রবেশ করো' কথাটিতে তিনি সেই প্রবেশই শোনেন। তাবারী এ পাঠকে নিজের ভাষায় এভাবে খুলে বলেন: আমি আমার অনুগ্রহ আর রহমতে তাদের মাফ করেছি, তাদের দয়া করেছি। হে আ'রাফের লোকেরা, প্রবেশ করো। এতে আগের আয়াতের পাঠে কী বদলায়, কুরতুবী তা দেখিয়ে দেন। যারা আ'রাফের লোকদের গুনাহগার মানুষ বলে ধরেন, তাদের কাছে ওদের নিজেদের কথা শেষ হয়েছে 'তোমাদের অহংকারও নয়' পর্যন্ত। তারপর সবটাই আগুনের বাসিন্দাদের প্রতি আল্লাহর ভর্ৎসনা।"
+          },
+          {
+            "en": "At-Tabari and Ibn Kathir also carry here a long report from Hudhayfa, which at-Tabari has through as-Suddi, on how the people of the Heights seek intercession and come to be admitted. Neither of them grades it in this place, so it is only mentioned, and nothing in this article rests on it. As-Suddi's own gloss on the word these is short: the weak. At-Tabari uses the same word in his paraphrase, so here the weak and the people of the Heights can be the same people.",
+            "bn": "তাবারী আর ইবন কাসীর এখানে হুযাইফার একটি দীর্ঘ বর্ণনাও আনেন, তাবারীর কাছে তা সুদ্দীর সূত্রে। বিষয়: আ'রাফের লোকেরা কীভাবে সুপারিশ খোঁজে আর শেষে জান্নাতে ঢোকার অনুমতি পায়। এ জায়গায় দুজনের কেউই এর মান বলেননি। তাই শুধু উল্লেখ করা হলো, এ লেখার কোনো কথা এর উপর দাঁড়িয়ে নেই। 'এরা' শব্দের ব্যাখ্যায় সুদ্দীর নিজের কথা ছোট্ট: দুর্বলেরা। তাবারীও তাঁর ব্যাখ্যায় একই শব্দ ব্যবহার করেন। তাই এ পাঠে দুর্বল মানুষ আর আ'রাফের লোক একই দল হতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Angels, or the Men Above",
+          "bn": "ফেরেশতা, নাকি উপরের মানুষেরা"
+        },
+        "p": [
+          {
+            "en": "Abu Mijlaz reads it otherwise. As at-Tabari sums up his view, these are the words of the angels to the people of the Fire once they are inside it, reproaching them for what they used to say in the world about the believers whom Allah has now admitted to His Garden. Abu Mijlaz gives the time as well: this is when the people of the Garden enter the Garden. Enter the Garden is then Allah's command to the people of the Garden, not to the people of the Heights.",
+            "bn": "আবু মিজলাযের পাঠ আলাদা। তাবারী তাঁর মতের সারকথা দেন এভাবে: এ হলো আগুনে ঢুকে যাওয়া লোকদের প্রতি ফেরেশতাদের কথা। যে মুমিনদের আল্লাহ এখন তাঁর জান্নাতে নিয়েছেন, দুনিয়ায় তাদের নিয়ে ওরা যা বলত, ফেরেশতারা তারই খোঁটা দিচ্ছে। সময়টাও আবু মিজলায বলে দেন: জান্নাতবাসীরা যখন জান্নাতে ঢুকছে, তখন। তাহলে 'জান্নাতে প্রবেশ করো' কথাটি জান্নাতবাসীদের প্রতি আল্লাহর আদেশ, আ'রাফের লোকদের প্রতি নয়।"
+          },
+          {
+            "en": "On the third reading the people of the Heights are still speaking. As-Sa'di describes them pointing out, to the men in the Fire, some people of the Garden who had been poor and weak in the world and whom the people of the Fire used to mock. Al-Qurtubi begins with the same picture, poor believers such as Bilal, Salman and Khabbab, and traces it to al-Hasan. He adds that the verse then shows the people of the Heights to be angels or prophets, since their words convey news from Allah. That question belongs to 7:46.",
+            "bn": "তৃতীয় পাঠে আ'রাফের লোকেরাই এখনো কথা বলছে। সা'দীর বর্ণনায় তারা আগুনের লোকদের জান্নাতের কিছু মানুষ দেখিয়ে দেয়। দুনিয়ায় সেই মানুষগুলো ছিল গরিব আর দুর্বল, আগুনের লোকেরা তাদের নিয়ে ঠাট্টা করত। কুরতুবীও শুরু করেন একই ছবি দিয়ে, বিলাল, সালমান আর খাব্বাবের মতো গরিব মুমিনদের কথা বলে, আর একে হাসানের দিকে সম্বন্ধ করেন। তিনি যোগ করেন, তাহলে আয়াত থেকে বোঝা যায় আ'রাফের লোকেরা ফেরেশতা বা নবী, কারণ তাদের কথা আল্লাহর পক্ষ থেকে খবর দেওয়া। সে প্রশ্নের আলোচনা ৭:৪৬ আয়াতে।"
+          },
+          {
+            "en": "Al-Muyassar joins parts of two readings. Its these are the weak and the poor among the people of the Garden, yet those told to enter are the people of the Heights, because they have been forgiven. As-Sa'di keeps to a single group: the weak are pointed out, and the weak are told, in honour and respect, to enter. This article does not rank the readings. What they share is plain enough: in every version, an oath about Allah's mercy has turned out to be false.",
+            "bn": "মুয়াসসার দুটি পাঠের অংশ একসঙ্গে জোড়ে। তার কাছে 'এরা' হলো জান্নাতের দুর্বল আর গরিব মানুষেরা, অথচ যাদের ঢুকতে বলা হচ্ছে তারা আ'রাফের লোক, কারণ তাদের মাফ করা হয়েছে। সা'দী থাকেন একটি দলের সঙ্গেই। দুর্বলদের দেখানো হয়, আর সেই দুর্বলদেরই সম্মান আর মর্যাদা দিয়ে ঢুকতে বলা হয়। কোন পাঠ এগিয়ে, এ লেখা সে রায় দেয় না। তবে সবগুলোর মিল এক জায়গায়: প্রতিটি পাঠেই আল্লাহর রহমত নিয়ে খাওয়া একটি কসম মিথ্যা প্রমাণিত হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Was It Sworn",
+          "bn": "কসমটা খাওয়া হলো কখন"
+        },
+        "p": [
+          {
+            "en": "Aqsamtum: you swore. Al-Baghawi glosses it with another verb of swearing, halaftum, and states what was sworn: that these people would not enter the Garden. Al-Muyassar gives both halves, that Allah would not include them in mercy on the Day of Resurrection and that He would not admit them to the Garden. At-Tabari, al-Qurtubi and al-Muyassar all place the oath in the world. As-Sa'di names what drove it in the swearers: scorn for these people, belittling of them, and admiration for themselves.",
+            "bn": "আকসামতুম: তোমরা কসম খেয়েছিলে। বাগাভী এর জায়গায় কসমেরই আরেকটি ক্রিয়া বসান, হালাফতুম, আর কসমের কথাটাও বলে দেন: এরা জান্নাতে ঢুকবে না। মুয়াসসার দুই অংশই দেয়: কিয়ামতের দিন আল্লাহ তাদের রহমতে শামিল করবেন না, আর তাদের জান্নাতেও ঢোকাবেন না। তাবারী, কুরতুবী আর মুয়াসসার, সবাই কসমটাকে রাখেন দুনিয়ায়। এর পেছনে কী কাজ করছিল, সা'দী তা বলে দেন: এই মানুষগুলোকে তুচ্ছ করা, হেয় করা, আর নিজেদের নিয়ে মুগ্ধ থাকা।"
+          },
+          {
+            "en": "A second view moves the oath to the Day itself. Al-Baghawi relates it: when the people of the Heights have spoken, the people of the Fire answer: those others have entered the Garden, and you have not. They taunt them with this and swear that the people of the Heights will enter the Fire. Then the angels who held the people of the Heights at the Sirat turn to the people of the Fire: are these the ones you swore Allah would not reach with mercy? And to the people of the Heights they say, enter the Garden, and they enter.",
+            "bn": "দ্বিতীয় মত কসমটাকে নিয়ে আসে সেই দিনেই। বাগাভী তা বর্ণনা করেন। আ'রাফের লোকেরা কথা শেষ করলে আগুনের লোকেরা জবাব দেয়: ওরা তো জান্নাতে ঢুকেছে, তোমরা তো ঢোকোনি। এ নিয়ে তারা খোঁটা দেয়, আর কসম খেয়ে বলে, এরা আগুনেই ঢুকবে। যে ফেরেশতারা আ'রাফের লোকদের সিরাতে আটকে রেখেছিল, তারা তখন আগুনের লোকদের বলে: এরাই কি তারা, যাদের ব্যাপারে তোমরা কসম খেয়েছিলে যে আল্লাহর রহমত তাদের কাছে পৌঁছাবে না? আর আ'রাফের লোকদের বলে, জান্নাতে প্রবেশ করো। তারা প্রবেশ করে।"
+          },
+          {
+            "en": "Al-Qurtubi has a shorter form of this, introduced with it is said, in which the angels in charge of the people of the Heights speak to them. The two views differ over the date of the oath, not over its worth. Sworn in the world, it was carried all the way to that Day. Sworn on the Day, it came from people already in the Fire, who were still announcing where others would go.",
+            "bn": "কুরতুবীর কাছে এর ছোট একটি রূপ আছে, শুরু 'বলা হয়' দিয়ে। সেখানে আ'রাফের লোকদের দায়িত্বে থাকা ফেরেশতারা তাদের সঙ্গে কথা বলে। দুই মতের তফাত কসমের সময় নিয়ে, কসমের মূল্য নিয়ে নয়। দুনিয়ায় খাওয়া হলে সে কসম তারা সেদিন পর্যন্ত বয়ে এনেছে। আর সেদিনই খাওয়া হলে তা এমন লোকদের মুখের কথা, যারা নিজেরা আগুনে থেকেও ঘোষণা করছে অন্যেরা কোথায় যাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mercy Was Not Theirs to Withhold",
+          "bn": "রহমত আটকে রাখার মালিক তারা নয়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di hears the answer inside the question: you have broken your oaths, and there has appeared to you from Allah what you had never counted on. His second clause recalls 39:47, said of those who did wrong. An oath stakes a person's word on being right, and these people staked theirs on something only Allah decides. They did not swear about what they would do. They swore about what He would do, and to whom.",
+            "bn": "সা'দী প্রশ্নের ভেতরেই উত্তরটা শোনেন: তোমাদের কসম ভেঙে গেছে, আর আল্লাহর পক্ষ থেকে তোমাদের সামনে এমন কিছু এসেছে, যা তোমরা হিসাবেই ধরোনি। তাঁর দ্বিতীয় কথাটি ৩৯:৪৭ আয়াত মনে করিয়ে দেয়, যা জালিমদের সম্পর্কে বলা। কসম মানে কোনো কথার সত্যতার সঙ্গে নিজেকে বেঁধে ফেলা। আর এরা নিজেদের বেঁধেছিল এমন বিষয়ে, যার ফয়সালা শুধু আল্লাহর। নিজেরা কী করবে, সে কসম তারা খায়নি। খেয়েছিল আল্লাহ কী করবেন আর কার সঙ্গে করবেন, তা নিয়ে।"
+          },
+          {
+            "en": "The Qur'an meets this habit elsewhere. Some said the revelation should have come to a great man of the two cities, and the reply was a question: do they distribute the mercy of your Lord (43:31 and 43:32)? In 6:53 people look at the believers and say, is it these whom Allah has favoured among us? That sentence opens with the same word as 7:49, a-ha'ula'i, and the answer comes: is not Allah most knowing of the grateful? Both times, people measure His favour by their own ranking.",
+            "bn": "এই অভ্যাসের জবাব কুরআন অন্য জায়গাতেও দেয়। কেউ কেউ বলেছিল, ওহি আসা উচিত ছিল দুই জনপদের কোনো বড় মানুষের কাছে। জবাব এল প্রশ্ন হয়ে: আপনার রবের রহমত কি তারাই ভাগ করে (৪৩:৩১ ও ৪৩:৩২)? ৬:৫৩ আয়াতে লোকেরা মুমিনদের দিকে তাকিয়ে বলে, আমাদের মধ্য থেকে আল্লাহ কি এদেরই অনুগ্রহ করলেন? সে বাক্যও শুরু হয় ৭:৪৯ আয়াতের একই শব্দ দিয়ে, আহাউলাই। উত্তর আসে: কৃতজ্ঞদের কি আল্লাহই সবচেয়ে ভালো জানেন না? দুই জায়গাতেই মানুষ নিজেদের বানানো মর্যাদার মাপে তাঁর অনুগ্রহ মাপতে বসেছে।"
+          },
+          {
+            "en": "Nuh (AS) shows the opposite manner. He told his people: nor do I say of those whom your eyes look down on that Allah will never give them any good; Allah knows best what is in their souls (11:31). The sentence he refuses to say is close to the oath of 7:49. Another oath is brought back in 14:44 with the same verb, aqsamtum: had you not sworn before that there would be no passing away for you? Both oaths spoke for a future that was in Allah's hands.",
+            "bn": "নূহ (আঃ)-এর আচরণ এর ঠিক উল্টো। তিনি তাঁর কওমকে বলেছিলেন: তোমাদের চোখ যাদের ছোট করে দেখে, তাদের ব্যাপারে আমি এ কথাও বলি না যে আল্লাহ তাদের কখনো কোনো কল্যাণ দেবেন না। তাদের অন্তরে কী আছে, আল্লাহই ভালো জানেন (১১:৩১)। যে কথা তিনি মুখে আনতে রাজি নন, তা ৭:৪৯ আয়াতের কসমের খুব কাছাকাছি। ১৪:৪৪ আয়াতে একই ক্রিয়া দিয়ে, আকসামতুম, আরেকটি কসম ফিরিয়ে আনা হয়: তোমরা কি আগে কসম খেয়ে বলোনি যে তোমাদের কোনো অবসান নেই? দুটি কসমই এমন এক আগামীর কথা বলেছিল, যা ছিল আল্লাহর হাতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "So-and-So, Already Forgiven",
+          "bn": "অমুককে তো মাফ করা হয়ে গেছে"
+        },
+        "p": [
+          {
+            "en": "Apart from the report of Hudhayfa, none of the commentaries read here attaches a hadith to this verse. A narration in Sahih Muslim (2621) stands close to its theme and is given only as a general narration, not tied to the verse. Jundub reports that the Messenger of Allah ﷺ related that \"a man said: By Allah, Allah will not forgive so-and-so. And Allah the Exalted said: Who is it that swears over Me that I will not forgive so-and-so? For I have forgiven so-and-so, and I have brought your deeds to nothing\" (our translation). The narrator adds: or as he said.",
+            "bn": "হুযাইফার বর্ণনাটি ছাড়া এখানে দেখা কোনো তাফসীর এ আয়াতের সঙ্গে হাদীস জুড়ে দেয়নি। সহীহ মুসলিমের (২৬২১) একটি বর্ণনা এর বিষয়ের খুব কাছাকাছি। তা এখানে আনা হলো সাধারণ বর্ণনা হিসেবে, এ আয়াতের সঙ্গে যুক্ত নয়। জুনদুব (রাঃ) জানান, রাসূলুল্লাহ ﷺ বলেছেন, \"এক ব্যক্তি বলল: আল্লাহর কসম, আল্লাহ অমুককে মাফ করবেন না। আর আল্লাহ তাআলা বললেন: কে সে, যে আমার উপর কসম খেয়ে বলে যে আমি অমুককে মাফ করব না? আমি তো অমুককে মাফ করে দিয়েছি, আর তোমার আমল নিষ্ফল করে দিয়েছি\" (আমাদের অনুবাদ)। শেষে বর্ণনাকারী যোগ করেন: অথবা তিনি যেমন বলেছেন।"
+          },
+          {
+            "en": "The man swears by Allah, and about Allah. The reply goes straight to that claim: who is it that swears over Me? Then the person he had shut out is forgiven, and the last words turn to the swearer himself: your deeds. The narration names neither of them. It is not a commentary on 7:49, where the people questioned are in the Fire. But both warn against the same sentence, whether it is said out of scorn, as as-Sa'di has it, or out of zeal.",
+            "bn": "লোকটি কসম খায় আল্লাহর নামে, আর কসমের বিষয়ও আল্লাহ। জবাব যায় সোজা সেই দাবির দিকে: কে সে, যে আমার উপর কসম খায়? তারপর যাকে সে বাইরে রেখেছিল, তাকেই মাফ করা হয়, আর শেষ কথাটা ঘুরে আসে সরাসরি কসমকারীর দিকে: তোমার আমল। বর্ণনায় দুজনের কারও নাম নেই। এটি ৭:৪৯ আয়াতের ব্যাখ্যা নয়, সেখানে যাদের প্রশ্ন করা হচ্ছে তারা আগুনের ভেতরে। তবে দুটিই সাবধান করে একই বাক্য থেকে, তা তাচ্ছিল্য থেকেই বলা হোক, যেমনটা সা'দী বলেন, কিংবা দ্বীনের জোশ থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "By Grace, or by Deeds",
+          "bn": "অনুগ্রহে, নাকি আমলে"
+        },
+        "p": [
+          {
+            "en": "What opens the Garden to them? At-Tabari's paraphrase, on the reading from Ibn Abbas, has Allah say that He forgave them and had mercy on them by His grace and mercy. As-Sa'di, whose these are the poor believers, writes: enter the Garden by your good deeds. They have different people in view, and neither denies what the other says. As-Sa'di himself closes by saying that Allah admits the people of the Heights by His mercy, for His mercy outstrips and overcomes His anger, and it encompasses everything, as 7:156 also says.",
+            "bn": "জান্নাতের দরজা তাদের জন্য খোলে কীসে? ইবন আব্বাসের পাঠ ধরে তাবারীর ব্যাখ্যায় আল্লাহ বলেন, তিনি নিজের অনুগ্রহ আর রহমতে তাদের মাফ করেছেন, দয়া করেছেন। সা'দীর কাছে 'এরা' হলো গরিব মুমিনেরা। তিনি লেখেন: তোমাদের নেক আমলের কারণে জান্নাতে প্রবেশ করো। দুজনের চোখ আলাদা আলাদা মানুষের দিকে, আর একজন অন্যজনের কথা অস্বীকার করেন না। সা'দী নিজেও শেষে বলেন, আ'রাফের লোকদের আল্লাহ জান্নাতে নেন তাঁর রহমতে। কারণ তাঁর রহমত তাঁর রাগের আগে চলে, তার উপর জয়ী হয়, আর সবকিছুকে ঘিরে রাখে, যেমনটা ৭:১৫৬ আয়াতেও আছে।"
+          },
+          {
+            "en": "Then the promise. At-Tabari: no fear after this of punishment for the sins that went before in the world, and no grief over anything you missed there. Al-Muyassar agrees, and names what was missed: the shares of the world. As-Sa'di divides it by time, what lies ahead and what has gone, and adds: safe, at rest, glad with every good. Ma'arif al-Qur'an turns the directions round: no fear of what happened in the past, no anxiety about the future. The formula itself is studied at 43:68.",
+            "bn": "তারপর প্রতিশ্রুতি। তাবারী বলেন: দুনিয়ায় আগে যে গুনাহ হয়ে গেছে, এর পর তার জন্য শাস্তির ভয় নেই, আর সেখানে যা হাতছাড়া হয়েছে তার জন্য দুঃখও নেই। মুয়াসসারও তা-ই বলে, আর যা হাতছাড়া হয়েছে তার নাম দেয়: দুনিয়ার প্রাপ্য ভাগ। সা'দী ভাগ করেন সময় ধরে, যা সামনে আর যা পেছনে। সঙ্গে বলেন: তারা নিরাপদ, নিশ্চিন্ত, সব কল্যাণে খুশি। মাআরিফুল কুরআন দিক দুটি উল্টে দেয়: অতীতে যা হয়েছে তার ভয় নেই, আগামী নিয়ে দুশ্চিন্তা নেই। মূল বাক্যটির আলোচনা আছে ৪৩:৬৮ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Leaving the Verdict With Him",
+          "bn": "ফয়সালা তাঁর হাতেই থাক"
+        },
+        "p": [
+          {
+            "en": "The limits need stating plainly. The verse describes what its text describes: an oath, the people who swore it, and others told to enter the Garden. It names no one on either side, and it licenses nothing against any living person or community. No reader may point at a person or a group today and say that these are the people rebuked in 7:49. And no one may swear that Allah's mercy will not reach a particular living person. Whoever uses this verse to do so has taken up the very oath it rebukes.",
+            "bn": "সীমারেখাটা সোজাসুজি বলা দরকার। আয়াত ততটুকুই বলে, যতটুকু তার শব্দে আছে: একটি কসম, যারা তা খেয়েছিল, আর অন্যেরা, যাদের জান্নাতে ঢুকতে বলা হলো। কোনো পক্ষেরই কারও নাম আয়াতে নেই। কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। আজকের কোনো মানুষ বা দলকে দেখিয়ে কোনো পাঠক বলতে পারেন না যে ৭:৪৯ আয়াতে এদেরই তিরস্কার করা হয়েছে। আর জীবিত কোনো মানুষের কাছে আল্লাহর রহমত পৌঁছাবে না, এমন কসম খাওয়ার অধিকারও কারও নেই। এ আয়াত দিয়ে যে তা করে, সে ঠিক সেই কসমটাই তুলে নেয়, আয়াত যাকে তিরস্কার করছে।"
+          },
+          {
+            "en": "That oath is often taken without the words by Allah. It is there when I say that he will never change, or that mercy is not for people like her, or like me. I can call a wrong a wrong, and I should. What I cannot do is pass from the deed to Allah's final decision about the person who did it. In 6:54 the believers who come are met with peace, and with news of a mercy their Lord has written upon Himself. Tonight, ask for that mercy, by name, for someone you had given up on.",
+            "bn": "এ কসম অনেক সময় 'আল্লাহর কসম' কথাটা ছাড়াই খাওয়া হয়ে যায়। যখন বলি ও আর বদলাবে না, কিংবা রহমত ওর মতো মানুষের জন্য নয়, আমার মতো মানুষের জন্যও নয়, তখন কসমটা সেখানেই আছে। অন্যায়কে অন্যায় বলতে পারি, বলা উচিতও। কিন্তু কাজটা থেকে এক লাফে সেই মানুষটার ব্যাপারে আল্লাহর শেষ ফয়সালায় চলে যেতে পারি না। ৬:৫৪ আয়াতে মুমিনেরা এলে তাদের স্বাগত জানানো হয় সালাম দিয়ে, আর এমন এক রহমতের খবর দিয়ে, যা তাদের রব নিজের উপর লিখে নিয়েছেন। আজ রাতে সেই রহমত চান, নাম ধরে, এমন কারও জন্য যার আশা আপনি ছেড়ে দিয়েছিলেন।"
+          }
+        ]
+      }
+    ]
+  },
   "7:50": {
     "sections": [
       {

@@ -61213,6 +61213,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Before you call something forbidden, look for it in what Allah sent down and His Messenger ﷺ taught; leave what you find there, and do not fence off the rest yourself.",
     "lessonBn": "কোনো কিছুকে হারাম বলার আগে খুঁজে দেখুন আল্লাহ যা নাযিল করেছেন আর তাঁর রাসূল ﷺ যা শিখিয়েছেন তাতে। সেখানে যা পান তা ছেড়ে দিন, বাকিটার চারপাশে নিজে বেড়া তুলবেন না।"
+  },
+  "7:49": {
+    "reflectionEn": "People in the Fire are asked a question: are these the ones you swore Allah would never reach with mercy? They had looked at others, weighed them, and felt so sure of the answer that they took an oath on it. Then comes a command of welcome: enter the Garden, no fear on you, and no grief. Their oath was about something that was never theirs to give or to hold back. I rarely swear such things aloud. But I have thought them: he will never change, she is too far gone. And on some nights I have thought them about myself. This verse takes the verdict out of my hands and leaves me something lighter to do: ask Him for mercy, for them and for me.",
+    "reflectionBn": "আগুনের ভেতরের কিছু লোককে জিজ্ঞেস করা হচ্ছে: এরাই কি তারা, যাদের ব্যাপারে তোমরা কসম খেয়েছিলে যে আল্লাহর রহমত তাদের কাছে পৌঁছাবে না? তারা অন্যদের দেখেছিল, মেপেছিল, আর নিজেদের হিসাব নিয়ে এতই নিশ্চিত ছিল যে তার উপর কসম খেয়ে বসেছিল। তারপর আসে স্বাগত জানানো এক আদেশ: জান্নাতে প্রবেশ করো, তোমাদের ভয় নেই, দুঃখও নেই। যা নিয়ে তাদের কসম, তা দেওয়ার বা আটকে রাখার মালিক তারা কোনোদিনই ছিল না। আমি মুখে এমন কসম খুব কমই খাই। কিন্তু মনে মনে ভেবেছি: ও আর বদলাবে না, ওর আর ফেরার পথ নেই। কোনো কোনো রাতে নিজের সম্পর্কেও তা-ই ভেবেছি। এ আয়াত ফয়সালাটা আমার হাত থেকে নিয়ে নেয়, আর আমাকে দেয় হালকা একটা কাজ: তাঁর কাছে রহমত চাওয়া, ওদের জন্য, আমার জন্যও।",
+    "pointsEn": [
+      "Whom have I quietly decided Allah will not forgive, and who gave me that decision to make?",
+      "When I say that someone will never change, am I describing what I saw, or announcing what Allah will do?",
+      "Whose poverty, past or manners make me doubt that Allah could honour them above me?",
+      "Can I name a wrong clearly and still ask for mercy on the person who did it?",
+      "If someone once told me that mercy is not for people like me, whose word have I been believing since?"
+    ],
+    "pointsBn": [
+      "কার ব্যাপারে আমি চুপচাপ ধরে নিয়েছি যে আল্লাহ তাকে মাফ করবেন না? এ ফয়সালা করার ভার আমাকে কে দিল?",
+      "যখন বলি অমুক আর বদলাবে না, তখন কি নিজের দেখা কথা বলছি, নাকি আল্লাহ কী করবেন তা ঘোষণা করছি?",
+      "কার অভাব, অতীত বা চালচলন দেখে আমার বিশ্বাস হতে চায় না যে আল্লাহ তাকে আমার উপরে সম্মান দিতে পারেন?",
+      "অন্যায়কে সোজাসুজি অন্যায় বলেও কি আমি অন্যায়কারীর জন্য রহমত চাইতে পারি?",
+      "কেউ যদি কখনো বলে থাকে যে আমার মতো মানুষের জন্য রহমত নেই, তবে সেই থেকে আমি কার কথা বিশ্বাস করে আসছি?"
+    ],
+    "lessonEn": "Never swear, or quietly decide, that Allah's mercy will not reach someone; that verdict is His, so correct the wrong, leave the person to Him, and ask mercy for you both.",
+    "lessonBn": "কারও কাছে আল্লাহর রহমত পৌঁছাবে না, এমন কসম খাবেন না, মনে মনে ধরেও নেবেন না। সে ফয়সালা তাঁর। অন্যায়টা শুধরে দিন, মানুষটাকে তাঁর হাতে ছেড়ে দিন, আর দুজনের জন্যই রহমত চান।"
   }
 };
 
