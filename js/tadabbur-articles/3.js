@@ -10311,6 +10311,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:151": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Best of Helpers",
+          "bn": "সেরা সাহায্যকারীর নামের পরে"
+        },
+        "p": [
+          {
+            "en": "Sanulqi fi qulubi lladhina kafaru r-ru'ba bi-ma ashraku bi-Llahi ma lam yunazzil bihi sultana, wa ma'wahumu n-nar, wa bi'sa mathwa z-zalimin: We will cast terror into the hearts of those who disbelieve, because they associated with Allah that for which He sent down no authority; their refuge is the Fire, and wretched is the abode of the wrongdoers. These nineteen Arabic words come straight after 3:150, which named Allah the believers' Protector and the best of helpers.",
+            "bn": "সানুলকী ফী কুলূবিল্লাযীনা কাফারুর রু'বা বিমা আশরাকূ বিল্লাহি মা লাম ইউনাযযিল বিহী সুলতানা, ওয়া মা'ওয়াহুমুন নার, ওয়া বি'সা মাসওয়ায যালিমীন: যারা কুফরী করেছে, আমি তাদের অন্তরে ভয় ঢেলে দেব। কারণ তারা আল্লাহর সঙ্গে এমন কিছুকে শরীক করেছে, যার পক্ষে তিনি কোনো দলিল নাযিল করেননি। তাদের ঠিকানা আগুন, আর জালিমদের সেই আবাস কত নিকৃষ্ট! উনিশটি আরবি শব্দের এই আয়াত এসেছে ঠিক ৩:১৫০-এর পরে। সেখানে আল্লাহকে বলা হয়েছে মুমিনদের অভিভাবক আর সর্বোত্তম সাহায্যকারী।"
+          },
+          {
+            "en": "As-Sa'di draws the link. The passage urges the believers to take Allah alone as protector and helper, and part of that protection and help is His promise to cast terror into the hearts of their enemies. Ibn Kathir calls the verse good news: Allah will put into those hearts fear of the believers and lowliness before them. Ma'arif al-Qur'an sees the passage moving from the title to instances, recounting some incidents of Allah's help once He has been named the best of helpers.",
+            "bn": "যোগসূত্রটা ধরিয়ে দেন সা'দী। এই অংশ মুমিনদের উৎসাহ দেয় একমাত্র আল্লাহকে অভিভাবক ও সাহায্যকারী হিসেবে নিতে। আর শত্রুদের অন্তরে ভয় ঢেলে দেওয়ার যে ওয়াদা, তা তাঁর সেই অভিভাবকত্ব আর সাহায্যেরই অংশ। ইবন কাসীর আয়াতটিকে বলেন সুসংবাদ: আল্লাহ ওদের অন্তরে মুমিনদের ভয় আর তাদের সামনে হীনতা ঢেলে দেবেন। মাআরিফুল কুরআনের চোখে কথা এখানে নাম থেকে ঘটনায় নামে। আল্লাহকে সেরা সাহায্যকারী বলার পর এবার আসে তাঁর সাহায্যের কিছু ঘটনা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Second Thoughts on the Road",
+          "bn": "মাঝপথে ফেরার মতলব"
+        },
+        "p": [
+          {
+            "en": "When was the fear cast? At-Tabari records an account from as-Suddi, and al-Qurtubi gives it from as-Suddi and others. Abu Sufyan and the idolaters set out from Uhud towards Makkah, and part of the way along they regretted it: they had killed until only scattered fugitives remained, and then had left them. Go back, they said, and finish them. Then Allah cast terror into their hearts. Al-Qurtubi's version adds that they gave up their plan. Al-Baghawi tells the same story without naming a source.",
+            "bn": "ভয়টা ঢালা হলো কখন? তাবারী সুদ্দী থেকে একটি বিবরণ আনেন, কুরতুবী আনেন সুদ্দী ও অন্যদের থেকে। আবু সুফিয়ান আর মুশরিকরা উহুদ থেকে মক্কার পথ ধরে। কিছু দূর গিয়ে তাদের আফসোস হয়: মারতে মারতে যখন কেবল ছত্রভঙ্গ কিছু লোক বাকি, তখনই কিনা ওদের ছেড়ে এলাম! তারা বলে, ফিরে চলো, ওদের শেষ করে দাও। তখন আল্লাহ তাদের অন্তরে ভয় ঢেলে দেন। কুরতুবীর বর্ণনায় বাড়তি আছে, তারা সেই মতলব ছেড়ে দেয়। বাগাভীও একই কাহিনি বলেন, তবে কার কাছ থেকে পাওয়া তা জানান না।"
+          },
+          {
+            "en": "As-Sa'di tells it as a consultation: how can we leave, they asked, when we have not rooted them out? They meant to act on it, terror was cast into their hearts, and they went away disappointed. Ibn Kathir carries a shorter report, through al-'Awfi from Ibn 'Abbas (RA): Allah cast terror into Abu Sufyan's heart, and he returned to Makkah. It mentions no plan to turn back. A saying of the Prophet ﷺ joined to it, from Ibn Abi Hatim, comes with no grading, so its words are left out.",
+            "bn": "সা'দীর বর্ণনায় এটা ছিল নিজেদের মধ্যে পরামর্শ: ওদের নির্মূল না করেই আমরা চলে যাই কী করে? তারা সেটা করতেও চেয়েছিল। তখন আল্লাহ তাদের অন্তরে ভয় ঢেলে দেন, আর তারা ব্যর্থ হয়ে ফিরে যায়। ইবন কাসীর আওফীর সূত্রে ইবন আব্বাস (রাঃ) থেকে ছোট একটি বর্ণনা আনেন: আল্লাহ আবু সুফিয়ানের অন্তরে ভয় ঢেলে দিলেন, আর তিনি মক্কায় ফিরে গেলেন। আবার হামলার মতলবের কথা এতে নেই। এর সঙ্গে ইবন আবী হাতিমের বরাতে নবী ﷺ-এর একটি কথাও জুড়ে আছে। তার মান বলা নেই, তাই কথাটা এখানে তুলে দেওয়া হলো না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, citing al-Baydawi, begins a step earlier: the Makkans marched home with no obvious reason, although defeat had overtaken the Muslims. It then tells the story of the road as well, and calls this the background in which the verse was revealed. The accounts agree on the fear and the retreat, and differ in how much they tell. The Muslims' own march out to Hamra' al-Asad belongs to 3:172 and 3:173, and the 3:173 article covers it.",
+            "bn": "মাআরিফুল কুরআন বায়যাবীর বরাতে শুরু করে আরও এক ধাপ আগে থেকে। মুসলিমরা তখন পরাজয়ের মুখে, অথচ মক্কার বাহিনী চোখে পড়ার মতো কোনো কারণ ছাড়াই বাড়ির পথ ধরে। এরপর পথের কাহিনিটাও সেখানে আছে, আর এটাকেই বলা হয়েছে আয়াত নাযিলের পটভূমি। ভয় আর ফিরে যাওয়া নিয়ে সব বর্ণনা একমত, তফাত কেবল কে কতটুকু বলেছে তাতে। মুসলিমদের হামরাউল আসাদ পর্যন্ত বের হওয়ার কথা ৩:১৭২ ও ৩:১৭৩ আয়াতের বিষয়। ৩:১৭৩-এর প্রবন্ধে তা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Torrent That Fills the Valley",
+          "bn": "উপত্যকা ভরিয়ে তোলা ঢল"
+        },
+        "p": [
+          {
+            "en": "Ar-ru'b is fear, say al-Baghawi and al-Qurtubi. At-Tabari uses two stronger words, jaza' and hala', distress and panic. As-Sa'di measures it by what it does: the great fear that holds them back from many of their aims. The word is recited in two ways, ar-ru'b and ar-ru'ub. Al-Baghawi names Abu Ja'far, Ibn 'Amir, al-Kisa'i and Ya'qub for the second, and the other reciters for the first. Al-Qurtubi calls the two simply two dialect forms.",
+            "bn": "বাগাভী ও কুরতুবী বলেন, রু'ব মানে ভয়। তাবারীর শব্দ দুটি আরও কড়া: জাযা' ও হালা', অর্থাৎ অস্থিরতা আর আতঙ্ক। সা'দী একে মাপেন এর কাজ দিয়ে: এমন প্রবল ভয়, যা তাদের অনেক উদ্দেশ্য থেকেই আটকে দেয়। শব্দটি দুইভাবে পড়া হয়, আর-রু'ব আর আর-রু'উব। বাগাভী দ্বিতীয়টির জন্য নাম নেন আবু জাফর, ইবন আমির, কিসাঈ ও ইয়াকুবের, আর প্রথমটি বাকি কারীদের। কুরতুবীর কথায় দুটো আসলে দুই অঞ্চলের উচ্চারণ।"
+          },
+          {
+            "en": "Al-Qurtubi then goes to the root, and finds filling there. A sayl ra'ib is a torrent that fills the valley, and ra'abtu l-hawd means I filled the basin. So he reads the promise as: We will fill the hearts of the idolaters with fear and dread. On that picture the fear is no passing thought. It takes up all the room, and plans made a moment earlier find no space left to stand in.",
+            "bn": "এরপর কুরতুবী যান শব্দের গোড়ায়, আর সেখানে পান ভরে যাওয়ার অর্থ। সাইলুন রা'ইব মানে এমন ঢল, যা গোটা উপত্যকা ভরিয়ে ফেলে। রা'আবতুল হাওদ মানে আমি হাউজ ভরে দিলাম। তাই ওয়াদাটি তিনি পড়েন এভাবে: আমি মুশরিকদের অন্তর ভয় আর আতঙ্কে ভরে দেব। ছবিটা মাথায় রাখলে বোঝা যায়, এ ভয় মনের কোণে উঁকি দেওয়া কোনো ভাবনা নয়। পুরো জায়গাটাই সে দখল করে নেয়। একটু আগে আঁটা মতলবগুলোর দাঁড়ানোর জায়গা আর থাকে না।"
+          },
+          {
+            "en": "The verb is sanulqi, We will cast. Al-Qurtubi notes that casting is used literally of solid things, as when Musa (AS) cast down the Tablets (7:150) and the magicians cast their ropes and staffs (26:44). Here, he says, it is figurative, as it is in 20:39: and I cast upon you love from Me. One verb carries love to one and dread to others, and both are sent by Allah.",
+            "bn": "ক্রিয়াটি সানুলকী, আমি ঢেলে দেব, নিক্ষেপ করব। কুরতুবী বলেন, নিক্ষেপ কথাটা আসল অর্থে চলে শক্ত জিনিসের বেলায়। যেমন মূসা (আঃ)-এর ফলকগুলো ফেলে দেওয়া (৭:১৫০), কিংবা জাদুকরদের দড়ি ও লাঠি ছুড়ে ফেলা (২৬:৪৪)। এখানে শব্দটা রূপক, যেমন রূপক ২০:৩৯ আয়াতে: আর আমি তোমার উপর আমার পক্ষ থেকে ভালোবাসা ঢেলে দিয়েছি। একই ক্রিয়া কারও জন্য আনে ভালোবাসা, কারও জন্য আতঙ্ক। দুটোই আল্লাহর পাঠানো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "So Long as They Obey",
+          "bn": "যতক্ষণ আনুগত্য অটুট"
+        },
+        "p": [
+          {
+            "en": "The verb looks ahead. At-Tabari reads the sentence as a promise from Allah to the Companions of His Messenger ﷺ that they would be helped against their enemies and prevail over them, and he attaches a condition: so long as they kept straight upon His covenant and held fast to obeying Him. He also says whose hearts are meant: those who disbelieved in their Lord and denied the prophethood of Muhammad ﷺ, from among those who fought you at Uhud.",
+            "bn": "ক্রিয়াটা সামনের দিকে তাকিয়ে আছে। তাবারীর কাছে বাক্যটি রাসূল ﷺ-এর সাহাবীদের প্রতি আল্লাহর ওয়াদা: শত্রুর বিরুদ্ধে তাঁরা সাহায্য পাবেন, তাদের উপর জয়ী হবেন। তবে সঙ্গে তিনি একটি শর্তও জুড়ে দেন: যতক্ষণ তাঁরা আল্লাহর অঙ্গীকারে সোজা থাকবেন, আর তাঁর আনুগত্য আঁকড়ে ধরবেন। কাদের অন্তরের কথা হচ্ছে, তাও তিনি বলে দেন: যারা নিজেদের রবকে অস্বীকার করেছে, মুহাম্মাদ ﷺ-এর নবুওয়াত মানেনি, আর উহুদে তোমাদের বিরুদ্ধে লড়েছে।"
+          },
+          {
+            "en": "He then cites Ibn Ishaq, whose paraphrase holds the same condition. Do not suppose that the final victory will be theirs, or that they will prevail over you, so long as you hold fast and follow My command. The blow at Uhud is no reason to think otherwise, he explains, for it came through their own going against that command. What happened there, and the pardon that followed it, is told in 3:152 and in its article.",
+            "bn": "এরপর তিনি ইবন ইসহাকের কথা আনেন, যাঁর ব্যাখ্যার ভেতরেই একই শর্ত বসানো। ভেবো না যে শেষ বিজয় ওদের হবে, কিংবা ওরা তোমাদের উপর প্রবল হবে, যতক্ষণ তোমরা আঁকড়ে থাকো আর আমার হুকুম মেনে চলো। উহুদের আঘাত দেখে উল্টোটা ভাবার কারণ নেই। তাঁর ব্যাখ্যায়, সে আঘাত এসেছিল তাঁদের নিজেদের হুকুম অমান্যের পথ ধরে। সেখানে কী ঘটেছিল, আর তারপর যে ক্ষমা এল, তা আছে ৩:১৫২ আয়াতে ও তার প্রবন্ধে।"
+          },
+          {
+            "en": "As-Sa'di looks back on the promise as something kept: and He, Exalted, did it. He counts it among the greatest of victories, because Allah's help to the believers comes in one of two ways. Either a part of the disbelievers is cut off, or they are turned back disappointed, and this, he says, is the second kind. The 3:127 article lays that division out. On his reading, an army going home without what it wanted is already a victory given.",
+            "bn": "সা'দী ওয়াদাটিকে দেখেন পূর্ণ হয়ে যাওয়া কথা হিসেবে: আল্লাহ তাআলা তা করেছেনও। তাঁর কাছে এটা সবচেয়ে বড় সাহায্যগুলোর একটি। কারণ মুমিনদের কাছে আল্লাহর সাহায্য আসে দুই পথের কোনো একটিতে। হয় কাফিরদের একটা অংশ কাটা পড়ে, নয়তো তারা ব্যর্থ হয়ে ফিরে যায়। এটা দ্বিতীয় ধরনের। এই ভাগটার বিবরণ আছে ৩:১২৭-এর প্রবন্ধে। তাঁর হিসাবে, যা চেয়েছিল তা না পেয়ে শত্রুর বাড়ি ফেরাটাও আল্লাহর দেওয়া বিজয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Dread Came From",
+          "bn": "আতঙ্কের উৎস কোথায়"
+        },
+        "p": [
+          {
+            "en": "Bi-ma ashraku bi-Llah: because they associated others with Allah. Al-Qurtubi calls the phrase a statement of cause: what brought the terror into their hearts was their associating. He explains the verb too: to associate is to put another on a level with Him, so as to make that other a partner. Ibn Kathir and al-Muyassar also give it as the reason. At-Tabari spells out what it covered: their associating others with Allah, their worship of idols, and their obedience to Satan.",
+            "bn": "বিমা আশরাকূ বিল্লাহ: কারণ তারা আল্লাহর সঙ্গে শরীক করেছে। কুরতুবী বলেন, কথাটা এখানে কারণ জানায়। তাদের অন্তরে ভয় ঢোকার কারণ তাদের শিরক। শব্দটার মানেও তিনি খুলে বলেন: কাউকে আল্লাহর সমান কাতারে বসিয়ে তাঁর অংশীদার বানানো। ইবন কাসীর আর মুয়াসসারও একেই কারণ বলেন। এর মধ্যে কী কী পড়ে, তাবারী তা ভেঙে দেখান: আল্লাহর সঙ্গে তাদের শরীক করা, মূর্তির ইবাদত, আর শয়তানের আনুগত্য।"
+          },
+          {
+            "en": "Why should that produce fear? As-Sa'di gives an answer. They had taken rivals and idols besides Allah, chosen by their own desires and with no proof, and had cut themselves off from the protection of the One, the Most Merciful. Someone in that position, he says, does not lean on any firm support and has no refuge in hardship and distress. So the dread is more than a blow from outside; it is also what a heart finds when it reaches for its supports and they are not there.",
+            "bn": "কিন্তু শিরক থেকে ভয় জন্মাবে কেন? জবাব দেন সা'দী। তারা আল্লাহকে ছেড়ে সমকক্ষ আর মূর্তি বানিয়েছিল নিজেদের খেয়ালখুশি মতো, কোনো দলিল ছাড়াই। এভাবে তারা এক ও একমাত্র দয়াময় আল্লাহর অভিভাবকত্ব থেকে নিজেদের কেটে ফেলেছিল। এমন মানুষ, তাঁর ভাষায়, কোনো মজবুত খুঁটিতে ভর দেয় না। বিপদে আর সংকটে তার কোনো আশ্রয়ও থাকে না। এ ব্যাখ্যায় আতঙ্কটা শুধু বাইরে থেকে আসা আঘাত নয়। ভরসার জিনিসগুলোর দিকে হাত বাড়িয়ে অন্তর যখন দেখে কিছুই নেই, তখনকার অবস্থাও এটাই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Claim Without a Lamp",
+          "bn": "যে দাবির হাতে প্রদীপ নেই"
+        },
+        "p": [
+          {
+            "en": "Ma lam yunazzil bihi sultana: that for which He sent down no authority. The commentators who gloss sultan here read it as proof. At-Tabari says hujja, al-Baghawi hujja and burhan, and al-Qurtubi lists argument, clarity, excuse and demonstration. Ma'arif al-Qur'an says the word takes in every basis, revealed or rational, on which such a position might rest. The articles on 22:71, where the phrase returns, and on 14:11 say more about it.",
+            "bn": "মা লাম ইউনাযযিল বিহী সুলতানা: যার পক্ষে তিনি কোনো সনদ নাযিল করেননি। যে তাফসীরকারেরা এখানে সুলতান শব্দের অর্থ বলেছেন, তাঁরা একে দলিল অর্থেই নেন। তাবারী বলেন হুজ্জাত। বাগাভী বলেন হুজ্জাত ও বুরহান। কুরতুবী একসঙ্গে আনেন যুক্তি, স্পষ্টতা, ওজর আর প্রমাণ। মাআরিফুল কুরআন বলে, এমন অবস্থানের পক্ষে ওহি বা যুক্তির যত ভিত্তি থাকতে পারে, সবই এ শব্দে পড়ে। কথাটা আবার এসেছে ২২:৭১ আয়াতে। এ নিয়ে আরও আলোচনা আছে সে আয়াতের আর ১৪:১১-এর প্রবন্ধে।"
+          },
+          {
+            "en": "Does the wording hint that a proof exists and was merely left unsent? Al-Qurtubi closes that gap. The meaning, he says, is that the worship of idols was never established in any religion, and no reasoning ever showed it to be permissible. He also relays a derivation of sultan from salit, the oil that feeds a lamp, because by it truth is shown and falsehood put down; others tied it to force. Keep the lamp in mind: a belief with no sultan is held in the dark.",
+            "bn": "কথাটায় কি এমন ইশারা আছে যে দলিল একটা ছিল, শুধু পাঠানো হয়নি? কুরতুবী সে ফাঁক বন্ধ করে দেন। তাঁর মতে অর্থ হলো, কোনো ধর্মেই মূর্তিপূজা কখনো সাব্যস্ত হয়নি, আর কোনো যুক্তিও একে বৈধ দেখায়নি। সুলতান শব্দের একটি উৎসও তিনি শোনান: সালীত, মানে প্রদীপের তেল। কারণ সুলতান দিয়ে সত্য আলোয় আসে, বাতিল দমে যায়। অন্যরা শব্দটাকে জুড়েছেন শক্তি বা জোরের সঙ্গে। প্রদীপের ছবিটা মনে রাখার মতো। যে বিশ্বাসের সুলতান নেই, তা অন্ধকারে আঁকড়ে থাকা বিশ্বাস।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ma'wa, and Then Mathwa",
+          "bn": "ফেরার ঠিকানা, থাকার ঠিকানা"
+        },
+        "p": [
+          {
+            "en": "Wa ma'wahumu n-nar, wa bi'sa mathwa z-zalimin. At-Tabari marks the turn: after the terror, Allah tells the believers what He will do with their enemies once they have returned to Him. Two nouns for a dwelling stand close together, and al-Qurtubi separates them. A ma'wa is any place to which a thing returns, by night or by day. A mathwa is a place of staying on. The first word speaks of arriving, and the second of remaining.",
+            "bn": "ওয়া মা'ওয়াহুমুন নার, ওয়া বি'সা মাসওয়ায যালিমীন। কথা কোথায় মোড় নেয়, তাবারী তা দেখিয়ে দেন। ভয়ের কথা শেষ করে আল্লাহ এবার মুমিনদের জানান, শত্রুরা তাঁর কাছে ফিরে গেলে তিনি তাদের সঙ্গে কী করবেন। আবাস বোঝাতে কাছাকাছি দুটি শব্দ এসেছে, কুরতুবী সে দুটিকে আলাদা করেন। মা'ওয়া হলো এমন যেকোনো জায়গা, যেখানে রাতে বা দিনে কিছু ফিরে আসে। আর মাসওয়া হলো যেখানে থেকে যাওয়া হয়। প্রথম শব্দে পৌঁছানোর কথা, দ্বিতীয়টিতে রয়ে যাওয়ার।"
+          },
+          {
+            "en": "As-Sa'di says they have no way out of that lodging, and calls the state of the Hereafter harsher and greater than the fear of this world. The verse closes on the word wrongdoers. At-Tabari explains it as those who wronged themselves by earning what made Allah's punishment due, and as-Sa'di says it was through their wrongdoing and aggression that the Fire became their abode. Al-Baghawi says simply: the abode of the disbelievers. That last word names a deed, not a tribe or a city.",
+            "bn": "সা'দী বলেন, সে ঠিকানা থেকে তাদের বের হওয়ার পথ নেই, আর দুনিয়ার এই ভয়ের চেয়ে আখেরাতের অবস্থা আরও কঠিন, আরও বড়। আয়াত শেষ হয় জালিম শব্দে। তাবারীর ব্যাখ্যায় এরা সেই লোক, যারা আল্লাহর শাস্তি অবধারিত করার মতো কাজ কামাই করে নিজেদের উপরই জুলুম করেছে। সা'দী বলেন, তাদের জুলুম আর সীমালঙ্ঘনের কারণেই আগুন তাদের আবাস হলো। বাগাভী সোজা কথায় বলেন: কাফিরদের আবাস। শেষ শব্দটা মানুষের কাজের নাম দেয়, কোনো গোত্র বা শহরের নাম জোড়ে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Given Across a Month's Journey",
+          "bn": "এক মাসের পথজোড়া সাহায্য"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir sets hadiths about help through fear beside this verse. The first, from Jabir ibn 'Abdullah (RA) in the Two Sahihs, lists five things given to the Prophet ﷺ and to no prophet before him; the first of them is help through fear at a month's distance. The 12:2 article quotes it whole from Sahih al-Bukhari (335). The second, from Abu Hurayra (RA), speaks of help through fear against the enemy. Ibn Kathir notes that Muslim relates it, and the 9:26 article quotes a version from Sahih Muslim (523).",
+            "bn": "এ আয়াতের পাশে ইবন কাসীর ভয়ের মাধ্যমে সাহায্যের কয়েকটি হাদীস রাখেন। প্রথমটি দুই সহীহ গ্রন্থ থেকে, জাবির ইবন আব্দুল্লাহ (রাঃ)-এর বর্ণনা। তাতে এমন পাঁচটি জিনিসের কথা আছে, যা নবী ﷺ-এর আগে কোনো নবীকে দেওয়া হয়নি। তার প্রথমটি এক মাসের পথের দূরত্ব পর্যন্ত ভয়ের মাধ্যমে সাহায্য। সহীহ বুখারী (৩৩৫) থেকে পুরো হাদীসটি আছে ১২:২-এর প্রবন্ধে। দ্বিতীয়টি আবু হুরায়রা (রাঃ)-এর, শত্রুর বিরুদ্ধে ভয়ের মাধ্যমে সাহায্য নিয়ে। ইবন কাসীর জানান, মুসলিম এটি বর্ণনা করেছেন। সহীহ মুসলিমের (৫২৩) একটি ভাষ্য আছে ৯:২৬-এর প্রবন্ধে।"
+          },
+          {
+            "en": "Neither hadith names this verse; they state as a general gift what the verse promises to one community after one battle. The versions Ibn Kathir relays through Imam Ahmad, from Abu Umama and Abu Musa (RA), are only mentioned here, so this article adds no new quotation. One thing in Jabir's report is worth noticing: the Prophet ﷺ speaks of what he was given, and counts this help among those gifts.",
+            "bn": "দুটি হাদীসের কোনোটিতেই এ আয়াতের নাম নেই। এক যুদ্ধের পর এক দল মানুষকে আয়াত যে ওয়াদা দিয়েছে, হাদীসে তা আসে সাধারণ এক দান হিসেবে। ইমাম আহমাদের সূত্রে আবু উমামা ও আবু মূসা (রাঃ)-এর বর্ণনাও ইবন কাসীর আনেন। সেগুলোর কথা এখানে শুধু উল্লেখ করা হলো, তাই নতুন কোনো উদ্ধৃতি যোগ হলো না। জাবির (রাঃ)-এর বর্ণনায় একটা জিনিস খেয়াল করার মতো। নবী ﷺ বলছেন তাঁকে যা দেওয়া হয়েছে তার কথা, আর এই সাহায্যকে তিনি সেই দানের মধ্যেই গুনেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "His Act, Not Our Permission",
+          "bn": "কাজটি তাঁর, অনুমতি আমাদের নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what Allah promised concerning an army that had fought the Prophet ﷺ at Uhud, and at-Tabari ties it to those very people. It licenses nothing against any living person or community. It is Allah who casts, in His own verb, and the verse tells nobody to frighten anyone. It is no warrant for terrorising people or threatening a neighbour of another faith, and it serves no present-day political cause. None of the commentaries consulted draws such a rule from it.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। যে বাহিনী উহুদে নবী ﷺ-এর বিরুদ্ধে লড়েছিল, আয়াতটি তাদের নিয়ে আল্লাহর ওয়াদার বর্ণনা। তাবারীও একে সেই লোকদের সঙ্গেই বাঁধেন। আজকের কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। ভয় ঢালেন আল্লাহ, ক্রিয়াটা তাঁর নিজের। কাউকে ভয় দেখাতে আয়াতটি কাউকে বলেনি। মানুষকে আতঙ্কিত করা বা ভিন্ন ধর্মের প্রতিবেশীকে হুমকি দেওয়ার কোনো সনদ এতে নেই, আজকের কোনো রাজনীতির হাতিয়ারও এ নয়। যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এখান থেকে এমন বিধান বের করেনি।"
+          },
+          {
+            "en": "What it leaves a believer with is quieter. The people it first comforted had just been wounded, and could not see into the hearts of those marching away. The verse told them what they had no means of knowing, and that scene stays where it happened. What carries over is at-Tabari's condition, which shows where our own share of the work lies: in keeping His covenant and obeying Him. What is inside other people is left to Him.",
+            "bn": "মুমিনের জন্য যা থাকে, তা অনেক শান্ত একটা কথা। আয়াতটি প্রথম যাঁদের সান্ত্বনা দিয়েছিল, তাঁরা সদ্য আহত। যারা চলে যাচ্ছে, তাদের বুকের ভেতর কী চলছে তা দেখার উপায় তাঁদের ছিল না। যা জানার কোনো পথ ছিল না, আয়াত সেটাই তাঁদের জানিয়ে দিল। সে দৃশ্য সেখানেই থেমে আছে। আমাদের কাছে যা এসে পৌঁছায়, তা হলো তাবারীর বলা শর্তটি। আমাদের ভাগের কাজ কোনটা, সেটি তা দেখিয়ে দেয়: আল্লাহর অঙ্গীকার রাখা আর তাঁর আনুগত্য করা। অন্যের ভেতরের ব্যাপার থাক তাঁর হাতে।"
+          },
+          {
+            "en": "As-Sa'di's phrase, a firm support, can go with us into an ordinary week. What do I rest my weight on: an income, an approval, a person who always answers? Such things may be good and lawful, and still not hold a heart that is falling. And what have I believed about Allah, or about life, with no proof behind it, because it suited me? The verse before this one has already named the support that holds: Allah is your Protector.",
+            "bn": "সা'দীর 'মজবুত খুঁটি' কথাটা আমাদের সাধারণ দিনগুলোতেও সঙ্গে রাখা যায়। আমি ভর দিয়ে আছি কিসের উপর? আয়-রোজগার, মানুষের বাহবা, নাকি এমন কেউ যে ডাকলেই সাড়া দেয়? এসব ভালো আর হালাল হতে পারে, তবু পড়ে যেতে থাকা একটা অন্তরকে ধরে রাখার সাধ্য এদের নেই। আর আল্লাহ বা জীবন নিয়ে কোন ধারণাটা আমি দলিল ছাড়াই মেনে নিয়েছি, শুধু আমার সুবিধা হয় বলে? যে খুঁটি সত্যিই ধরে রাখে, আগের আয়াতই তার নাম বলে দিয়েছে: আল্লাহই তোমাদের অভিভাবক।"
+          }
+        ]
+      }
+    ]
+  },
   "3:152": {
     "sections": [
       {

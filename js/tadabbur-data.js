@@ -59673,6 +59673,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah owns everything and needs to wrong no one; when need tempts you to wrong someone, ask Him instead, and leave the final account to the One to whom all matters return.",
     "lessonBn": "আল্লাহ সবকিছুর মালিক, কারও উপর জুলুম করার প্রয়োজন তাঁর নেই। অভাব যখন আপনাকে জুলুমের দিকে টানে, তখন তাঁর কাছেই চান, আর শেষ হিসাব ছেড়ে দিন তাঁর হাতে, যাঁর কাছে সব বিষয় ফেরে।"
+  },
+  "3:151": {
+    "reflectionEn": "The battle is over, and it went badly. Which hearts would you expect to be afraid now? This verse looks across to the other side: We will cast terror into the hearts of those who disbelieve. The wounded did not produce that fear. Allah sends it, and He names the cause: they had set beside Him partners for whom He sent down no proof. A heart that leans on what cannot carry it has nowhere to stand when the ground moves. The verse hands nobody permission to frighten others. It turns me towards my own heart. What am I resting my weight on? Did Allah ever tell me it could hold me? And when fear comes, where do I run first?",
+    "reflectionBn": "যুদ্ধ শেষ, আর ফল ভালো হয়নি। এখন কাদের অন্তরে ভয় থাকার কথা? আয়াতটি তাকায় উল্টো দিকে: যারা কুফরী করেছে, আমি তাদের অন্তরে ভয় ঢেলে দেব। আহত মানুষগুলো এই ভয় তৈরি করেননি। ভয় পাঠান আল্লাহ, আর কারণটাও তিনি বলে দেন: তারা তাঁর পাশে এমন কিছুকে শরীক বসিয়েছিল, যার পক্ষে তিনি কোনো দলিল পাঠাননি। যে জিনিস ভার নিতে পারে না, তাতে ভর দেওয়া অন্তর মাটি কেঁপে উঠলে দাঁড়ানোর জায়গা পায় না। অন্যকে ভয় দেখানোর অনুমতি এ আয়াত কাউকে দেয় না। সে আমাকে ফেরায় আমার নিজের অন্তরের দিকে। আমি ভর দিয়ে আছি কিসের উপর? আল্লাহ কি কখনো বলেছেন যে ওটা আমাকে ধরে রাখতে পারবে? আর ভয় এলে আমি সবার আগে কোথায় ছুটি?",
+    "pointsEn": [
+      "What am I leaning on this week that Allah never told me could hold me?",
+      "When I feel at my weakest, do I remember that every heart, mine and other people's, is in Allah's hand?",
+      "Which of my beliefs or habits have I never asked the proof for, only because it suits me?",
+      "Have I used fear to get my way with someone weaker than me, at home or at work?",
+      "Which command of Allah have I let slip while still expecting His help?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে আমি এমন কিসে ভর দিয়ে আছি, যা আমাকে ধরে রাখতে পারবে বলে আল্লাহ কখনো বলেননি?",
+      "নিজেকে যখন সবচেয়ে দুর্বল লাগে, তখন কি মনে থাকে যে আমার আর অন্য সবার অন্তর আল্লাহরই হাতে?",
+      "আমার কোন বিশ্বাস বা অভ্যাসের দলিল আমি কখনো খুঁজিনি, শুধু আমার সুবিধা হয় বলে?",
+      "ঘরে বা কাজের জায়গায়, আমার চেয়ে দুর্বল কাউকে ভয় দেখিয়ে কি আমি নিজের কথা আদায় করেছি?",
+      "আল্লাহর কোন হুকুমে আমি ঢিল দিয়েছি, অথচ তাঁর সাহায্যের আশা ঠিকই করছি?"
+    ],
+    "lessonEn": "Rest your weight on Allah alone and hold to His command; what He gave no proof for cannot carry you when fear comes, and other hearts are His to turn.",
+    "lessonBn": "ভর দিন একমাত্র আল্লাহর উপর, আর আঁকড়ে থাকুন তাঁর হুকুম। যার পক্ষে তিনি দলিল দেননি, ভয়ের দিনে তা আপনাকে ধরে রাখবে না। আর অন্যের অন্তর ফেরানোর মালিক তিনিই।"
   }
 };
 
