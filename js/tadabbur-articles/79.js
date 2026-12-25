@@ -1951,6 +1951,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "79:30": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Gaze Comes Down to Earth",
+          "bn": "আকাশ থেকে চোখ জমিনে"
+        },
+        "p": [
+          {
+            "en": "Wa-l-arda ba'da dhalika dahaha: and the earth, after that, He spread it. The verse is four Arabic words. It names the earth first, sets a time, and only then gives the act, one verb with a pronoun that points back to the earth. The three verses before it looked up: the heaven built, its ceiling raised, its night darkened and its forenoon brought out. Here the passage comes down to the ground, and for the next two verses it stays there, with water, pasture and mountains.",
+            "bn": "ওয়াল আরদা বা'দা যালিকা দাহাহা: আর জমিন, তারপর তিনি তা বিছিয়ে দিয়েছেন। আয়াতটিতে চারটি আরবি শব্দ। প্রথমে আসে জমিনের নাম, তারপর সময়ের কথা, সবশেষে কাজটা। কাজ বোঝাতে একটি ক্রিয়া, আর তার সঙ্গের সর্বনাম ফিরে যায় জমিনের দিকেই। আগের তিনটি আয়াতের চোখ ছিল উপরে: আকাশ নির্মাণ, তার ছাদ উঁচু করা, তার রাত আঁধার করা, তার সকাল বের করে আনা। এবার কথা নেমে আসে মাটিতে। পরের দুই আয়াতও সেখানেই থাকে, পানি, চারণভূমি আর পাহাড় নিয়ে।"
+          },
+          {
+            "en": "Some of what surrounds this verse is told in other reflections. 79:29 follows the passage as an answer to those who denied the raising, 79:33 asks whom the water and pasture were for, and 41:12 sets out how the creation of earth and heaven is ordered. This reflection keeps to two small words. The first is ba'd, after, which the early authorities did not all read the same way. The second is daha, and what was done to the earth when it was spread.",
+            "bn": "এ আয়াতের আশপাশের কিছু কথা অন্য লেখায় বলা আছে। পুনরুত্থান যারা অস্বীকার করত, এ অংশ কীভাবে তাদের জবাব, তা আছে ৭৯:২৯-এর লেখায়। পানি আর চারণভূমি কাদের জন্য, সে কথা ৭৯:৩৩-এর লেখায়। জমিন ও আকাশ সৃষ্টির ক্রম আলোচিত হয়েছে ৪১:১২-এর লেখায়। এ লেখা থাকবে দুটি ছোট শব্দ নিয়ে। প্রথমটি বা'দ, মানে পরে। প্রথম যুগের আলিমরা সবাই একে এক অর্থে পড়েননি। দ্বিতীয়টি দাহা। বিছানোর সময় জমিনের সঙ্গে আসলে কী করা হলো, প্রশ্ন সেটাই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verb for Laying Things Open",
+          "bn": "মেলে ধরার এক ক্রিয়া"
+        },
+        "p": [
+          {
+            "en": "At-Tabari defines the verb in a single line: in the speech of the Arabs, dahw is only bast, spreading out, and madd, extending. He records two dialect forms of it: daha, yadhu, dahwan, and dahaytu, adha, dahyan. Al-Qurtubi notes the same pair and sets it beside other verbs that are said in two ways, such as tagha with yatgha or yatghu, and maha with yamhu or yamha. Al-Baghawi is the shortest of all: He spread it, and dahw is spreading.",
+            "bn": "তাবারী এক লাইনেই ক্রিয়াটির সংজ্ঞা দেন: আরবদের ভাষায় দাহউ মানে কেবল বাস্ত, বিছানো, আর মাদ্দ, টেনে প্রসারিত করা। এর দুটি রূপ তিনি উল্লেখ করেন, দুই উপভাষার: দাহা, ইয়াদহূ, দাহওয়ান; আর দাহাইতু, আদহা, দাহইয়ান। কুরতুবীও এই জোড়ার কথা বলেন। পাশে রাখেন আরও কিছু ক্রিয়া, যেগুলো দুইভাবে বলা চলে, যেমন তাগা থেকে ইয়াতগা বা ইয়াতগূ, আর মাহা থেকে ইয়ামহূ বা ইয়ামহা। সবচেয়ে সংক্ষেপে বলেন বাগাভী: তিনি তা বিছিয়েছেন, আর দাহউ মানেই বিছানো।"
+          },
+          {
+            "en": "At-Tabari and al-Qurtubi also call the poet Umayya ibn Abi as-Salt as a witness, each with a different line. In the line al-Qurtubi quotes, He scattered the creatures over the earth when He spread it, and they are its dwellers until at-tanadi, the calling out. They bring it as evidence for the verb. This reflection's own observation is about what stands beside the verb: the spreading comes with those who were to live on what was spread, which is where 79:33 takes this passage too.",
+            "bn": "তাবারী ও কুরতুবী কবি উমাইয়া ইবন আবিস সালতকেও সাক্ষী মানেন, তবে দুজনের আনা চরণ আলাদা। কুরতুবীর উদ্ধৃত চরণের কথাটা এ রকম: জমিন বিছানোর সময় তিনি তাতে সৃষ্টিকে ছড়িয়ে দিলেন, তারাই এর বাসিন্দা আত-তানাদী পর্যন্ত, মানে সেই ডাকাডাকি পর্যন্ত। চরণটি আনা হয়েছে ক্রিয়ার অর্থের প্রমাণ হিসেবে। ক্রিয়াটির পাশে কী আছে, সেদিকে তাকানোটা এ লেখার নিজের পর্যবেক্ষণ। বিছানোর সঙ্গে এসেছে তাদের কথা, যারা সেই বিছানো জমিনে থাকবে। ৭৯:৩৩-ও এ অংশকে সেদিকেই নিয়ে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "After the Heaven Was Made",
+          "bn": "আকাশ গড়া হওয়ার পরে"
+        },
+        "p": [
+          {
+            "en": "On the words ba'da dhalika, after that, at-Tabari says plainly that the interpreters differed. The first group took them as they sound: the earth was spread after the heaven was created. He gives this from Ibn 'Abbas (RA), in an account already told in the reflections on 2:29 and 41:12. The earth was created first but not yet spread, then the heavens were made seven, then the earth was spread. Al-Baghawi repeats it, and as-Sa'di and the Muyassar gloss the words as after the creation of the heaven.",
+            "bn": "বা'দা যালিকা, মানে তারপর, এ কথাটির অর্থ নিয়ে তাফসীরকারেরা যে একমত হননি, তাবারী তা সোজাসুজি বলেন। প্রথম দলটি শব্দ দুটি যেমন শোনায় তেমনই নিয়েছে: আকাশ সৃষ্টির পরে জমিন বিছানো হয়েছে। ইবন আব্বাস (রাঃ) থেকে তিনি এ মত আনেন। বর্ণনাটি ২:২৯ আর ৪১:১২-এর লেখায় আগেই বলা হয়েছে। জমিন আগে সৃষ্টি হয়েছে, তবে তখনো বিছানো হয়নি। তারপর সাতটি আকাশ গড়া হলো, তারপর জমিন বিছানো হলো। বাগাভীও এটি উল্লেখ করেন। সা'দী আর মুয়াসসার শব্দ দুটির অর্থ লেখেন, আকাশ সৃষ্টির পরে।"
+          },
+          {
+            "en": "A second report from Ibn 'Abbas (RA), by a different chain, adds a reason for the waiting. The provisions of the earth and its plants, it says, could not be sound except with night and day, so they were set out once the heavens were finished. Then it turns to the listener: have you not heard Him say, He brought out from it its water and its pasture? The link to the verse before is this reflection's own, not the report's: 79:29 speaks of the night and the forenoon, and then this verse turns to the earth.",
+            "bn": "ইবন আব্বাস (রাঃ) থেকে অন্য সূত্রে আসা দ্বিতীয় বর্ণনায় এই অপেক্ষার কারণও মেলে। জমিনের জীবিকা আর গাছপালা রাত ও দিন ছাড়া ঠিকমতো হতে পারত না। তাই আকাশের কাজ শেষ হওয়ার পরেই সেগুলোর ব্যবস্থা হলো। তারপর শ্রোতাকে প্রশ্ন করা হয়: আপনি কি শোনেননি, তিনি বলেছেন, তিনি তা থেকে বের করেছেন তার পানি ও চারণভূমি? আগের আয়াতের সঙ্গে যোগটা এ লেখার নিজের, বর্ণনার নয়: ৭৯:২৯-এ আছে রাত আর সকালের কথা, তারপর এ আয়াত ফেরে জমিনের দিকে।"
+          },
+          {
+            "en": "Set side by side, and the comparison is this reflection's own, the two reports do not match in every detail. In the first the earth is created with its provisions, bi-aqwatiha, before the heaven; in the second the provisions are made after it. At-Tabari sets both under the same view and does not remark on the difference. In his own summary Allah created the earth and measured its provisions in it, and brought out its water and pasture when He spread it. What the reports share is the order: the spreading came later.",
+            "bn": "পাশাপাশি রাখলে, আর এ তুলনা এ লেখার নিজের, দুটি বর্ণনা সব খুঁটিনাটিতে মেলে না। প্রথমটিতে আকাশের আগেই জমিন সৃষ্টি হয়েছে তার জীবিকাসহ, বিআকওয়াতিহা। দ্বিতীয়টিতে জীবিকার ব্যবস্থা হয়েছে আকাশের পরে। তাবারী দুটিকেই এক মতের নিচে রাখেন, অমিলটা নিয়ে কিছু বলেন না। তাঁর নিজের সারকথায় আল্লাহ জমিন সৃষ্টি করে তাতে জীবিকা মেপে দিয়েছেন, আর বিছানোর সময় বের করে এনেছেন তার পানি ও চারণভূমি। দুটি বর্ণনার মিল ক্রমে: বিছানো হয়েছে পরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "And With That, He Spread It",
+          "bn": "'তারপর' মানে 'সেই সঙ্গে'"
+        },
+        "p": [
+          {
+            "en": "Others read ba'da here as ma'a, with: and the earth, with that, He spread it. At-Tabari gives this from Mujahid and from as-Suddi, with the reasoning of those who held it. In 2:29 Allah says that He created for you all that is on the earth, and then turned to the heaven and made it seven heavens. If everything on the earth was there before that, they said, the earth had been both created and spread by then, and this verse can only mean: along with that.",
+            "bn": "অন্যেরা এখানে বা'দা পড়েছেন মাআ অর্থে, মানে সঙ্গে: আর জমিন, সেই সঙ্গে তিনি তা বিছিয়েছেন। তাবারী এ মত আনেন মুজাহিদ ও সুদ্দী থেকে। এ মতের লোকদের যুক্তিটাও তিনি খুলে বলেন। ২:২৯ আয়াতে আল্লাহ বলছেন, জমিনে যা কিছু আছে সব তিনি তোমাদের জন্য সৃষ্টি করেছেন, তারপর আকাশের দিকে মনোনিবেশ করে তাকে সাতটি আকাশ করেছেন। তাঁদের কথা হলো, জমিনের সবকিছু যদি তার আগেই থেকে থাকে, তবে জমিন তখনই সৃষ্টি আর বিছানো দুই-ই হয়ে গেছে। তাই এ আয়াতের অর্থ একটাই হতে পারে: সেই সঙ্গে তিনি তা বিছিয়েছেন।"
+          },
+          {
+            "en": "They had usage on their side too. In 68:13 a man's faults are being listed, and then comes ba'da dhalika zanim, which they read as with all that. The Arabs, they added, say to a man: you are a fool, and after this you are of mean stock, meaning along with this. Al-Qurtubi relays the same verse and a similar saying from some of the people of knowledge, with a line of poetry in which ba'da dhaka is taken as with that. Al-Baghawi mentions the view under the words it is said, with 68:13 alone.",
+            "bn": "ভাষার ব্যবহারও তাঁদের পক্ষে ছিল। ৬৮:১৩ আয়াতে একজনের দোষ গোনা হচ্ছে, তারপর আসে বা'দা যালিকা যানীম। তাঁরা একে পড়েন, এত কিছুর সঙ্গে। আরবরা কাউকে বলে, তুমি বোকা, আর এর পরে তুমি নীচ বংশের। এখানেও 'এর পরে' মানে এর সঙ্গে। কুরতুবী কয়েকজন আলিমের বরাতে একই আয়াত আর প্রায় একই কথা আনেন। সঙ্গে দেন কবিতার একটি চরণ, যেখানে বা'দা যাকা-র অর্থ ধরা হয়েছে সেই সঙ্গে। বাগাভী মতটি উল্লেখ করেন 'বলা হয়' কথাটির নিচে, দলিল শুধু ৬৮:১৩।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When After Can Mean Before",
+          "bn": "'পরে' যখন 'আগে' বোঝায়"
+        },
+        "p": [
+          {
+            "en": "A third reading goes further and takes ba'd as qabl, before. Al-Qurtubi reports it under the words it is said, with 21:105 as its proof: We wrote in the Zabur min ba'di dh-dhikr, after the Reminder, which on this view means before the Furqan. At-Tabari has the same verse, in the sense of before the Reminder, among the arguments of those who differed from the first group. What the Zabur and the Reminder are is a question of its own, and the reflection on 21:105 takes it up.",
+            "bn": "তৃতীয় মত আরও এক ধাপ এগিয়ে বা'দ শব্দকে ধরে কাবল অর্থে, মানে আগে। কুরতুবী 'বলা হয়' বলে এটি উল্লেখ করেন, দলিল ২১:১০৫: আমি যাবূরে লিখেছি মিন বা'দিয যিকর, যিকরের পরে। এ মতে তার অর্থ ফুরকানের আগে। প্রথম দলের সঙ্গে যাঁরা একমত হননি, তাঁদের যুক্তির মধ্যে তাবারীও আয়াতটি আনেন, যিকরের আগে অর্থে। যাবূর আর যিকর বলতে কী বোঝায়, সে আলাদা প্রশ্ন। ২১:১০৫-এর লেখায় তার আলোচনা আছে।"
+          },
+          {
+            "en": "Both then quote a poet of Hudhayl, whom al-Qurtubi names as Abu Khirash. He praised his God after 'Urwa, when Khirash escaped, since some evils are lighter than others. The argument rests on who came first: they claimed, both commentators write, that Khirash escaped before 'Urwa, so the poet's after would really be a before. That verb, za'amu, they claimed, is worth hearing. To this reflection it sounds like distance: neither man vouches for the story in his own voice, and both pass on the evidence as its owners gave it.",
+            "bn": "এরপর দুজনেই হুযাইল গোত্রের এক কবির চরণ আনেন। কুরতুবী তাঁর নাম বলেন আবূ খিরাশ। কবি বলছেন, উরওয়ার পরে তিনি তাঁর ইলাহের প্রশংসা করেছেন, যখন খিরাশ রক্ষা পেল, কারণ কোনো কোনো অনিষ্ট অন্য অনিষ্টের চেয়ে হালকা। পুরো যুক্তিটা দাঁড়িয়ে আছে কে আগে, তার উপর। দুই তাফসীরকারই লেখেন, তারা দাবি করেছে খিরাশ রক্ষা পেয়েছিল উরওয়ার আগে। তাহলে কবির 'পরে' আসলে 'আগে'। যাআমূ, তারা দাবি করেছে, শব্দটা খেয়াল করার মতো। এ লেখার কাছে এতে একটু দূরত্বের সুর লাগে: কাহিনির সত্যতার দায় দুজনের কেউ নিজের মুখে নেন না, প্রমাণটা যাদের, তাদের মতো করেই পৌঁছে দেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "At-Tabari Decides on Ba'd",
+          "bn": "তাবারী যেভাবে বেছে নিলেন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari then chooses. The saying of Ibn 'Abbas (RA), he writes, is closer to what the apparent sense of the revelation points to, because Allah said ba'da dhalika, and the known meaning of ba'd is the opposite of qabl. He does not say that the other usages are impossible. He says which meaning the word is known by. Someone who hears after, and understands after, has heard the verse as he reads it.",
+            "bn": "এবার তাবারী বেছে নেন। তিনি লেখেন, ইবন আব্বাস (রাঃ)-এর কথাটিই ওহীর প্রকাশ্য অর্থের বেশি কাছাকাছি। কারণ আল্লাহ বলেছেন বা'দা যালিকা, আর বা'দ শব্দের জানা অর্থ কাবল-এর উল্টো। অন্য ব্যবহারগুলো অসম্ভব, এমন কথা তিনি বলেন না। শব্দটা কোন অর্থে পরিচিত, তিনি সেটুকুই বলেন। যে 'পরে' শুনে 'পরে'ই বোঝে, সে আয়াতটা তাবারীর মতো করেই শুনেছে।"
+          },
+          {
+            "en": "But the second group had raised a difficulty, and he answers it. If after keeps its meaning, must the earth have been created after the heavens? No, he replies. Nothing in Allah's spreading the earth after making the seven heavens, darkening the night and bringing out the forenoon requires that the earth was created after them, because dahw is only spreading. Creating is one act and spreading is another, and the verse names the second. Put in this reflection's words, the puzzle on his account comes from hearing created where the text says spread.",
+            "bn": "তবে দ্বিতীয় দল একটা জটিলতা তুলেছিল, তাবারী তার জবাব দেন। 'পরে' যদি নিজের অর্থেই থাকে, তবে কি জমিন আকাশের পরে সৃষ্টি হয়েছে বলতে হবে? তাঁর উত্তর, না। সাতটি আকাশ সুবিন্যস্ত করা, রাত আঁধার করা আর সকাল বের করে আনার পরে আল্লাহ জমিন বিছিয়েছেন। তাতে এ কথা জরুরি হয় না যে জমিনের সৃষ্টিও আকাশের পরে। কারণ দাহউ মানে কেবল বিছানো। সৃষ্টি করা এক কাজ, বিছানো আরেক কাজ, আয়াত বলেছে দ্বিতীয়টির কথা। এ লেখার ভাষায় বললে, তাঁর কথা ধরলে যেখানে লেখা 'বিছিয়েছেন', সেখানে 'সৃষ্টি করেছেন' শুনলেই ধাঁধা তৈরি হয়।"
+          },
+          {
+            "en": "In his reading, as this reflection sees it, the two words protect each other. Ba'd can stay after because daha stays spread. Ibn Kathir holds that the earth was created before the heaven and spread after it, and notes that Ibn Jarir, who is at-Tabari, chose this. Al-Qurtubi says the wording points to an earth after the heaven, and sends the reader back to his full discussion at 2:29. Al-Baghawi glosses the words as after the creation of the heaven, then gives with that under the words it is said, and does not argue for either. No position is added here.",
+            "bn": "এ লেখার চোখে, তাঁর পাঠে শব্দ দুটি একে অন্যকে আগলে রাখে। দাহা 'বিছানো' অর্থে থাকে বলেই বা'দ 'পরে' অর্থে থাকতে পারে। ইবন কাসীরের মতেও জমিন সৃষ্টি হয়েছে আকাশের আগে, বিছানো হয়েছে পরে। তিনি জানান, ইবন জারীর, মানে তাবারী, এ মতই বেছে নিয়েছেন। কুরতুবী বলেন, আয়াতের কথা ইঙ্গিত করে জমিন আকাশের পরে, আর পুরো আলোচনার জন্য পাঠককে ফেরত পাঠান ২:২৯-এ। বাগাভী শব্দ দুটির অর্থ লেখেন আকাশ সৃষ্টির পরে, তারপর 'বলা হয়' বলে আনেন সেই সঙ্গে অর্থটি। কোনোটার পক্ষে যুক্তি দেন না। এখানে নতুন কোনো মত যোগ করা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ploughed, Readied, Filled With Good",
+          "bn": "চষা, প্রস্তুত করা, ভরে দেওয়া"
+        },
+        "p": [
+          {
+            "en": "What did the spreading consist of? Qatada, as-Suddi and Sufyan, in at-Tabari, stay with a single word: He spread it. Ibn Zayd hears something more physical: He ploughed it and split it. He recites the next verse, on water and pasture, and then the passage at 80:26, where the earth is split and brings forth crops, as far as fruit and fodder, and says that when He split it, He made this grow from it. Last he recites 86:12, the earth that splits.",
+            "bn": "এই বিছানোর ভেতরে কী কী ছিল? তাবারীর বর্ণনায় কাতাদা, সুদ্দী ও সুফিয়ান এক কথাতেই থামেন: তিনি তা বিছিয়েছেন। ইবন যায়দ শোনেন আরও হাতে-কলমে কিছু: তিনি তা চষেছেন, চিরেছেন। তিনি পরের আয়াতটি পড়েন, পানি আর চারণভূমির কথা। তারপর পড়েন ৮০:২৬ থেকে, যেখানে জমিন চিরে ফসল ফলানো হয়, ফল আর পশুখাদ্যের কথা পর্যন্ত। বলেন, জমিন চিরে তিনি এসবই তা থেকে ফলিয়েছেন। সবশেষে পড়েন ৮৬:১২, বিদীর্ণ হয় যে জমিন।"
+          },
+          {
+            "en": "Al-Qurtubi relays Ibn Zayd's view and adds two more under the words it is said. The first is sawwaha, He proportioned it, the verb 79:28 uses of the heaven. The second is mahhadaha li-l-aqwat, He made it ready for provisions, after which he remarks that the meaning is close. As-Sa'di explains the verb by its result: He placed in the earth its benefits. The Muyassar joins the two sides: He spread it, placed its benefits in it, and made springs of water burst out in it.",
+            "bn": "কুরতুবী ইবন যায়দের মতটি আনেন, সঙ্গে 'বলা হয়' বলে যোগ করেন আরও দুটি। এক, সাওওয়াহা, তিনি তা সুবিন্যস্ত করেছেন। ৭৯:২৮ আয়াতে আকাশের বেলায় এ ক্রিয়াই এসেছে। দুই, মাহহাদাহা লিল-আকওয়াত, তিনি তা জীবিকার জন্য প্রস্তুত করেছেন। এর পরেই তাঁর মন্তব্য, অর্থগুলো কাছাকাছি। সা'দী ক্রিয়াটি বোঝান তার ফল দিয়ে: জমিনের ভেতরে তিনি তার উপকারী জিনিসগুলো রেখে দিয়েছেন। মুয়াসসার দুই দিক মিলিয়ে নেয়: তিনি তা বিছিয়েছেন, তাতে তার উপকার রেখেছেন, আর পানির ঝরনা বইয়ে দিয়েছেন।"
+          },
+          {
+            "en": "Ibn Kathir lets the next verse do the explaining: He brought out from it its water and its pasture, 79:31, is for him the commentary on daha. Spreading the earth, he says, means that Allah brought what was in it from potential into act. He cites Ibn Abi Hatim for a report from Ibn 'Abbas (RA), through Sa'id ibn Jubayr, that lists what the spreading included: water and pasture brought out, rivers opened, and mountains, sands, paths and hills set in it. One short verb, on this account, covers a whole landscape.",
+            "bn": "ইবন কাসীর ব্যাখ্যার ভার ছেড়ে দেন পরের আয়াতের উপর। তাঁর কাছে দাহা-র তাফসীর হলো ৭৯:৩১, তিনি তা থেকে বের করেছেন তার পানি ও চারণভূমি। তিনি বলেন, জমিন বিছানোর মানে, তার ভেতরে যা সম্ভাবনা হয়ে ছিল আল্লাহ তা বাস্তবে এনে দিয়েছেন। ইবন আবী হাতিমের বরাতে, সাঈদ ইবন জুবাইরের সূত্রে তিনি ইবন আব্বাস (রাঃ)-এর একটি কথাও আনেন। বিছানোর মধ্যে কী কী ছিল, তার তালিকা সেখানে আছে: পানি ও চারণভূমি বের করা, নদী চিরে দেওয়া, আর পাহাড়, বালি, পথ ও টিলা বসানো। এ বর্ণনায় ছোট একটি ক্রিয়ার ভেতরে গোটা এক ভূদৃশ্য ধরা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The House, and Reports Unquoted",
+          "bn": "কাবাঘরের কথা, উদ্ধৃতি ছাড়া"
+        },
+        "p": [
+          {
+            "en": "At-Tabari also carries, from Ibn 'Abbas and 'Abdullah ibn 'Amr (RA), reports that the House was made long before the earth, and the earth was spread from it. The figure is two thousand years in his versions and a thousand in al-Qurtubi's. These are words of Companions, not raised to the Prophet ﷺ, and nothing here rests on them. The commentaries read for this verse attach no hadith of the Prophet ﷺ to it and give no occasion for its revelation. They speak of a verb and of provisions, and this reflection stays with that.",
+            "bn": "তাবারী ইবন আব্বাস ও আবদুল্লাহ ইবন আমর (রাঃ) থেকে এমন বর্ণনাও আনেন যে, কাবাঘর জমিনের বহু আগে তৈরি হয়েছিল, আর সেখান থেকেই জমিন বিছানো হয়েছে। তাঁর বর্ণনাগুলোতে সময়টা দুই হাজার বছর, কুরতুবীর বর্ণনায় এক হাজার। এসব সাহাবীর কথা, নবী ﷺ পর্যন্ত পৌঁছানো নয়। এ লেখার কোনো কথা এগুলোর উপর দাঁড়িয়ে নেই। এ আয়াতের যে তাফসীরগুলো পড়া হয়েছে, সেগুলো এর সঙ্গে নবী ﷺ-এর কোনো হাদীস যুক্ত করেনি, নাযিলের কোনো উপলক্ষও বলেনি। সেগুলোর আলোচনা ক্রিয়াটির অর্থ আর জীবিকা নিয়ে, এ লেখাও সেখানেই থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ground Readied Before I Came",
+          "bn": "আমি আসার আগেই তৈরি জমিন"
+        },
+        "p": [
+          {
+            "en": "The passage speaks to people who were asked, at 79:27, whether they were harder to create or the heaven. The Muyassar words the question this way: is your being raised after death harder in your reckoning, or the creation of the heaven? The spread earth is part of the answer, and the answer is aimed at a denial of the raising. The verse describes what the text describes, and it licenses nothing against any living person or community.",
+            "bn": "এ আয়াতগুলো তাদের উদ্দেশে, যাদের ৭৯:২৭ আয়াতে প্রশ্ন করা হয়েছিল, তোমাদের সৃষ্টি কঠিন, না আকাশের? মুয়াসসার প্রশ্নটা বলে এভাবে: মৃত্যুর পর তোমাদের আবার উঠানো কি তোমাদের হিসাবে বেশি কঠিন, নাকি আকাশ সৃষ্টি? বিছানো জমিন সেই জবাবেরই অংশ, আর জবাবটা পুনরুত্থান অস্বীকারের। আয়াত যা বর্ণনা করে, সেটুকুই বর্ণনা করে। জীবিত কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি এতে নেই।"
+          },
+          {
+            "en": "For whoever reads it now, the ground itself becomes the reminder. Nobody who walks on it laid it open, placed its benefits in it or made its water burst forth. Carrying as-Sa'di's gloss further, a step that is this reflection's own, a well or a field is a deposit we found, not a thing we began. The fitting answer is thanks, and care for what was readied for others as well. The passage, as read here, leaves the last step to the listener: He who brought out what the earth held can bring back those who are laid in it.",
+            "bn": "আজ যে আয়াতটি পড়ে, তার কাছে পায়ের নিচের মাটিই মনে করিয়ে দেওয়ার জন্য যথেষ্ট। এর উপর যারা হাঁটে তাদের কেউ একে মেলে দেয়নি, এর ভেতরে উপকার রাখেনি, পানিও বইয়ে দেয়নি। সা'দীর ব্যাখ্যা আরেকটু এগিয়ে নিলে, আর এ ধাপটা এ লেখার নিজের, একটা কুয়া বা একটা খেত আমাদের পাওয়া আমানত, আমাদের হাতে শুরু হওয়া কিছু নয়। এর মানানসই জবাব শুকরিয়া। আর যা অন্যদের জন্যও তৈরি রাখা হয়েছে, তার যত্ন নেওয়া। এ লেখার পাঠে শেষ ধাপটা আয়াতগুলো শ্রোতার হাতে ছেড়ে দেয়: জমিনের ভেতরে যা ছিল যিনি তা বের করে এনেছেন, তিনি তাতে শুয়ে থাকা মানুষদেরও ফিরিয়ে আনতে পারেন।"
+          }
+        ]
+      }
+    ]
+  },
   "79:32": {
     "sections": [
       {

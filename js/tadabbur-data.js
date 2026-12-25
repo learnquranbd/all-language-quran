@@ -64193,6 +64193,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When a bond is breaking, stay inside Allah's limits: take your time, guard the other person's home and dignity, and leave room for what He may still bring about.",
     "lessonBn": "সম্পর্ক ভাঙার মুহূর্তেও আল্লাহর সীমার ভেতরে থাকুন: তাড়াহুড়ো করবেন না, অন্যজনের ঘর ও সম্মান রক্ষা করুন, আর আল্লাহ এরপর যা ঘটাতে পারেন তার জন্য জায়গা রাখুন।"
+  },
+  "79:30": {
+    "reflectionEn": "The passage has been looking up: a heaven built, a night darkened, a morning brought out. Then, in four Arabic words, it looks down. And the earth, after that, He spread it. I hardly ever think about this. I wake, put my feet on the floor and trust the ground to be there, with water inside it and food growing out of it. None of that waited for my effort. It was laid open and filled with good things before I arrived. The passage answers people who found it hard to believe they would be raised. It asks me to look at what is already under my feet, and then to say what could be too hard for the One who spread it.",
+    "reflectionBn": "এতক্ষণ আয়াতগুলোর চোখ ছিল উপরে: আকাশ গড়া হলো, রাত আঁধার হলো, সকালের আলো বেরিয়ে এল। তারপর চারটি আরবি শব্দে দৃষ্টি নামে নিচে। আর জমিন, তারপর তিনি তা বিছিয়ে দিলেন। এ নিয়ে আমি প্রায় ভাবিই না। ঘুম ভাঙে, মেঝেতে পা রাখি, ধরে নিই মাটি তার জায়গাতেই আছে, তার ভেতরে পানি আছে, তার বুকে খাবার ফলছে। এর কোনোটাই আমার চেষ্টার অপেক্ষায় বসে ছিল না। আমি আসার আগেই জমিন মেলে দেওয়া হয়েছে, ভালো জিনিসে ভরে দেওয়া হয়েছে। আবার জীবিত হওয়ার কথা যাদের বিশ্বাস হতে চায়নি, এ আয়াতগুলো তাদেরই জবাব। আমাকেও বলে, পায়ের নিচে যা আছে আগে সেদিকে তাকাও। তারপর বলো, যিনি একে বিছিয়েছেন তাঁর কাছে কোন কাজটা কঠিন?",
+    "pointsEn": [
+      "What did I use today that came out of the ground, and did I thank the One who put it there?",
+      "When did I last stop on an ordinary piece of earth and remember that it was made ready before I was born?",
+      "Is there land, water or a shared path in my care, and am I leaving it fit for the people who come after me?",
+      "When being raised again feels far off, do I let what I can already see around me speak to that doubt?",
+      "What good has been placed within my reach that I have left lying unused?"
+    ],
+    "pointsBn": [
+      "মাটি থেকে আসা কোন কোন জিনিস আজ আমি কাজে লাগিয়েছি? যিনি সেগুলো সেখানে রেখেছেন, তাঁর শুকরিয়া কি আদায় করেছি?",
+      "খুব সাধারণ এক টুকরো জমিনে দাঁড়িয়ে শেষ কবে মনে হয়েছে, আমার জন্মের আগেই এটা তৈরি করে রাখা হয়েছিল?",
+      "কোনো জমি, পানি বা সবার চলার পথ কি আমার দায়িত্বে আছে? যারা পরে আসবে, তাদের জন্য কি আমি তা ভালো অবস্থায় রেখে যাচ্ছি?",
+      "আবার জীবিত হওয়ার কথা যখন দূরের মনে হয়, তখন চারপাশে যা চোখে দেখছি তাকে কি সেই সংশয়ের জবাব দিতে দিই?",
+      "আমার নাগালের মধ্যে কোন ভালো জিনিস রাখা আছে, যা আমি কাজে না লাগিয়ে ফেলে রেখেছি?"
+    ],
+    "lessonEn": "The ground under you was spread and filled with good before you came. Walk on it with thanks, use it with care, and trust the One who prepared it to raise you again.",
+    "lessonBn": "আপনি আসার আগেই আপনার পায়ের নিচের জমিন বিছিয়ে ভালো জিনিসে ভরে দেওয়া হয়েছে। এর উপর শুকরিয়া নিয়ে চলুন, যত্ন করে ব্যবহার করুন, আর ভরসা রাখুন, যিনি একে তৈরি করেছেন তিনিই আপনাকে আবার উঠাবেন।"
   }
 };
 
