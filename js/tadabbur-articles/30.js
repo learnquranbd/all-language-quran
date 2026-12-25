@@ -2379,6 +2379,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "30:31": {
+    "sections": [
+      {
+        "h": {
+          "en": "Said to One, Meant for All",
+          "bn": "বলা একজনকে, কিন্তু সবার জন্য"
+        },
+        "p": [
+          {
+            "en": "The verse opens without a verb of its own. Munibina ilayhi, turning to Him, is a description, and it leans on the command of 30:30: set your face toward the religion. Two commands follow, wa-ttaquhu, and fear Him, and wa-aqimu s-salah, and establish the prayer. Then comes a prohibition: wa la takunu mina l-mushrikin, and do not be among those who associate others with Allah. The Muyassar supplies the missing verb at the start and reads: and be people who return to Allah.",
+            "bn": "আয়াতটির শুরুতে নিজস্ব কোনো ক্রিয়া নেই। মুনীবীনা ইলাইহি, তাঁর দিকে ফিরে: এ এক অবস্থার বর্ণনা, যা ভর দিয়ে আছে ৩০:৩০-এর আদেশের উপর, দ্বীনের দিকে মুখ স্থির করুন। তারপর আসে দুটি আদেশ: ওয়াত্তাকূহু, তাঁকে ভয় করো, আর ওয়া আকীমুস সালাহ, নামায কায়েম করো। শেষে নিষেধ: ওয়ালা তাকূনূ মিনাল মুশরিকীন, আর মুশরিকদের দলে থেকো না। শুরুর না-বলা ক্রিয়াটা মুয়াসসার বসিয়ে দেয় এভাবে: তোমরা হও আল্লাহর দিকে ফিরে আসা মানুষ।"
+          },
+          {
+            "en": "At-Tabari puts a question to the sentence. The face in 30:30 belongs to the Prophet ﷺ alone, so how can the word describing him be plural? His answer is that Allah's command to him here is a command to him and to his community, as if it were said: set your face, you and your community, turning to Him. Al-Baghawi and al-Qurtubi say the same and point to 65:1, which calls on the Prophet ﷺ by himself and then speaks to many. So the reader is already inside the sentence.",
+            "bn": "তাবারী বাক্যটির সামনে একটা প্রশ্ন রাখেন। ৩০:৩০-এ যে মুখের কথা, তা তো কেবল নবী ﷺ-এর। তাহলে তাঁর অবস্থা বোঝাতে বহুবচন এল কেন? তাবারীর জবাব: এখানে তাঁকে দেওয়া আল্লাহর আদেশ তাঁর জন্যও, তাঁর উম্মতের জন্যও। যেন বলা হলো, আপনি ও আপনার উম্মত মুখ স্থির করুন, তাঁর দিকে ফিরে। বাগাভী আর কুরতুবীও একই কথা বলেন, আর দেখান ৬৫:১ আয়াতটি। সেখানে ডাকা হয়েছে শুধু নবী ﷺ-কে, অথচ কথা বলা হয়েছে অনেকের সঙ্গে। কাজেই পাঠক শুরু থেকেই এ বাক্যের ভেতরে আছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four Glosses, One Direction",
+          "bn": "চার ব্যাখ্যা, দিক একটাই"
+        },
+        "p": [
+          {
+            "en": "What does munibin mean? Al-Qurtubi says its meaning was disputed and lists the answers: returning to Him with repentance and sincerity; turning to face Him, from Yahya ibn Sallam and al-Farra'; obeying Him, from Ibn Zayd; and repenting to Him from sins. Then he closes the list himself: the meaning is one. Naba, taba, thaba and aba, he says, all mean to return. The verbs sound alike in Arabic, and on his account they describe a single movement.",
+            "bn": "মুনীবীন মানে কী? কুরতুবী বলেন, এর অর্থ নিয়ে মতভেদ হয়েছে। তারপর একে একে মতগুলো শোনান। তওবা আর ইখলাস নিয়ে তাঁর কাছে ফিরে আসা। তাঁর দিকে মুখ করা, যা ইয়াহইয়া ইবন সাল্লাম ও ফাররার কথা। তাঁর আনুগত্য করা, যা ইবন যায়দের কথা। আর গুনাহ থেকে তাঁর কাছে তওবা করা। শেষে তিনি নিজেই তালিকাটা গুটিয়ে আনেন: অর্থ একটাই। নাবা, তাবা, সাবা আর আবা, তাঁর মতে সবগুলোর মানেই ফিরে আসা। আরবিতে শব্দগুলো শুনতেও কাছাকাছি, আর তাঁর কথায় সবগুলো মিলে একই চলার বর্ণনা।"
+          },
+          {
+            "en": "The others gather these glosses more than they choose between them. At-Tabari strings them together: repenting, returning to Allah, facing Him. Al-Baghawi pairs them: returning to Him with repentance, facing Him with obedience. Ibn Kathir relays the sense of returning from Ibn Zayd and Ibn Jurayj. At-Tabari keeps Ibn Zayd's fuller words: the munib is obedient to Allah, someone who has turned to obeying Him and has gone back from what he was on before. The people had been disbelievers, Ibn Zayd adds, and they gave that up and returned to Islam.",
+            "bn": "অন্যরা এসব অর্থের মধ্যে বাছাই করার চেয়ে সেগুলো একসঙ্গে জড়ো করেন বেশি। তাবারী পরপর সাজিয়ে দেন: তওবাকারী, আল্লাহর কাছে ফিরে আসা, তাঁর দিকে মুখ করা। বাগাভী জোড়া মিলিয়ে বলেন: তওবা নিয়ে তাঁর কাছে ফেরা, আনুগত্য নিয়ে তাঁর দিকে মুখ করা। ইবন কাসীর ফিরে আসার অর্থটি আনেন ইবন যায়দ ও ইবন জুরাইজের কাছ থেকে। ইবন যায়দের পুরো কথাটা আছে তাবারীর কাছে: মুনীব হলো আল্লাহর অনুগত মানুষ, যে তাঁর আনুগত্যের দিকে ফিরেছে, আর আগে যা নিয়ে ছিল তা থেকে সরে এসেছে। ইবন যায়দ যোগ করেন, লোকগুলো ছিল কাফির, তারা তা ছেড়ে ইসলামে ফিরে এসেছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Tooth and the Water Turn",
+          "bn": "ধারালো দাঁত, পানির পালা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi then quotes al-Mawardi on where the word comes from, and there are two opinions. The first is that its origin is cutting. The canine tooth is called nab because it cuts, and so inaba is, as it were, cutting oneself off to Allah in obedience. The second is that its origin is returning, from naba yanubu, said of someone who comes back time after time. From this comes nawba, a turn, because a turn is a return to something customary.",
+            "bn": "এরপর কুরতুবী শব্দটির মূল নিয়ে মাওয়ার্দীর কথা আনেন। সেখানে মত দুটি। প্রথম মতে এর মূল অর্থ কাটা। ছেদন-দাঁতকে আরবিতে নাব বলে, কারণ তা কাটে। সে হিসেবে ইনাবা যেন নিজেকে কেটে এনে আনুগত্য নিয়ে আল্লাহর হয়ে যাওয়া। দ্বিতীয় মতে এর মূল অর্থ ফেরা। নাবা ইয়ানূবু বলা হয় তার বেলায়, যে একবারের পর আরেকবার ফিরে আসে। এখান থেকেই নাওবা, মানে পালা, কারণ পালা হলো অভ্যস্ত একটা জিনিসের কাছে ফিরে আসা।"
+          },
+          {
+            "en": "For that second sense al-Qurtubi adds al-Jawhari's example: people take turns among themselves, at water and at other things. He does not choose between the two origins. Setting them side by side is this article's own step, and they seem to describe two parts of the same life. The first picture is a break, where something is cut and left behind. The second is a rhythm, where a person comes back and, when the turn comes round, comes back again. Whoever cannot manage the clean break today can still begin with the return.",
+            "bn": "দ্বিতীয় অর্থটির জন্য কুরতুবী জাওহারীর একটা উদাহরণ যোগ করেন: পানি আর অন্য অনেক কিছুতে লোকেরা নিজেদের মধ্যে পালা করে নেয়। দুই মূলের কোনোটিকে তিনি বেছে নেন না। দুটিকে পাশাপাশি রেখে দেখা এই লেখার নিজের কাজ, আর তাতে মনে হয় একই জীবনের দুটি দিকের কথা হচ্ছে। প্রথম ছবিতে আছে ছেদ: কিছু একটা কেটে পেছনে ফেলে আসা। দ্বিতীয় ছবিতে আছে ছন্দ: মানুষ ফিরে আসে, আবার পালা এলে আবার ফিরে আসে। আজ যিনি এক কোপে সব ছাড়তে পারছেন না, তিনিও ফেরাটা দিয়ে শুরু করতে পারেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Pull Before the Step",
+          "bn": "আগে টান, তারপর পা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di reads the opening of the verse as an explanation of the command in 30:30. Setting the face toward the religion means this: the heart turns, and its motives are drawn toward what pleases Allah. From that it follows that the body is made to act on what is in the heart. So the words, he says, take in acts of worship both outward and inward. The same order, heart and then limbs, appears in his comment on following those who turn to Allah, under 31:15.",
+            "bn": "সা'দীর কাছে আয়াতের এই শুরুটা ৩০:৩০-এর আদেশেরই ব্যাখ্যা। দ্বীনের দিকে মুখ স্থির করার মানে হলো, মন ফিরে আসে, আর মনের সব টান চলে যায় আল্লাহর সন্তুষ্টির দিকে। তার অনিবার্য ফল, মনে যা আছে শরীরও সে অনুযায়ী চলে। তাই তাঁর কথায়, প্রকাশ্য আর গোপন দুই রকম ইবাদতই এর ভেতরে পড়ে। আগে মন, পরে হাত-পা: এই একই ক্রম তাঁর আরেক জায়গার কথাতেও আছে, ৩১:১৫-এ, যেখানে আল্লাহর দিকে ফেরা মানুষদের পথ ধরার কথা এসেছে।"
+          },
+          {
+            "en": "What follows is this article's reflection on his words. It is easy to hear set your face as a matter of posture, of standing in the right direction. In as-Sa'di's account the posture comes second. A person may stand in the row while the heart is still somewhere else, and another may feel the pull for a long time before the limbs follow. If you are the second person, the pull is worth noticing. It is the place where his explanation of the verse begins.",
+            "bn": "এবার তাঁর কথার উপর এই লেখার নিজের একটু ভাবনা। মুখ স্থির করা শুনলে সহজেই মনে হয়, এ বুঝি দাঁড়ানোর ভঙ্গি, ঠিক দিকে মুখ করে থাকা। সা'দীর ব্যাখ্যায় ভঙ্গি আসে পরে। কেউ কাতারে দাঁড়িয়ে আছেন, মন পড়ে আছে অন্য কোথাও। আবার কেউ অনেক দিন ধরে টান অনুভব করছেন, হাত-পা এখনো সাড়া দেয়নি। আপনি যদি দ্বিতীয় জন হন, ওই টানটুকুকে হেলা করবেন না। সা'দীর ব্যাখ্যা শুরুই হয় ঠিক ওখান থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fear That Stays Awake",
+          "bn": "যে ভয় জেগে থাকে"
+        },
+        "p": [
+          {
+            "en": "Then wa-ttaquhu, and fear Him. As-Sa'di explains why it comes next: the turning is not complete without leaving sins, the outward and the inward, and so He said, and fear Him. Taqwa here, he says, includes doing what is commanded and leaving what is forbidden. The Muyassar names the same pair, carrying out the commands and keeping away from the prohibitions. Al-Qurtubi has: fear Him, and carry out what He has commanded you.",
+            "bn": "তারপর ওয়াত্তাকূহু, আর তাঁকে ভয় করো। এ কথা এখানে কেন এল, সা'দী তা বুঝিয়ে দেন। প্রকাশ্য ও গোপন গুনাহ না ছাড়লে ফেরাটা পুরো হয় না, তাই আল্লাহ বললেন, তাঁকে ভয় করো। তাঁর মতে এখানে তাকওয়ার ভেতরে দুটোই আছে: যা করতে বলা হয়েছে তা করা, আর যা নিষেধ তা ছেড়ে দেওয়া। মুয়াসসারও এই জোড়াটাই বলে, আদেশ পালন আর নিষেধ থেকে দূরে থাকা। কুরতুবীর কথা: তাঁকে ভয় করো, আর তিনি যা আদেশ করেছেন তা পালন করো।"
+          },
+          {
+            "en": "At-Tabari and Ibn Kathir set a second verb beside fear: raqibuhu, be watchful of Him. At-Tabari spells out what the watching is for: that you should not fall short in obeying Him or commit what disobeys Him. Ibn Kathir's abridged English puts it as fearing Him and remembering that He is always watching. So the fear meant here is attentive. And notice who is asked for it: people already described as turning back. This article reads it as a guard set over their return, not as a wall built in front of it.",
+            "bn": "তাবারী আর ইবন কাসীর ভয়ের পাশে আরেকটি শব্দ রাখেন: রাকিবূহু, তাঁর ব্যাপারে সজাগ থাকো। কিসের জন্য এই সজাগ থাকা, তাবারী তা খুলে বলেন: যেন তাঁর আনুগত্যে কমতি না হয়, আর তাঁর নাফরমানিতে জড়িয়ে না পড়া হয়। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে আছে, তাঁকে ভয় করা আর মনে রাখা যে তিনি সব সময় দেখছেন। এ ভয় তাহলে জেগে থাকা ভয়। আর খেয়াল করুন, কাদের কাছে তা চাওয়া হচ্ছে: যারা ইতিমধ্যেই ফিরে আসছে। এই লেখার পাঠে তাই এ ভয় তাদের ফেরার পাহারাদার, পথ আটকানো দেয়াল নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Command Picked Out",
+          "bn": "সব আদেশের মধ্যে একটি"
+        },
+        "p": [
+          {
+            "en": "If taqwa already takes in every command, why name the prayer separately? As-Sa'di answers from 29:45. The prayer is singled out because it calls to both of the things just mentioned. It restrains from indecency and wrong, and that is its help toward taqwa. The same verse goes on to say that the remembrance of Allah is greater, and that, he says, is its urging toward inaba. So the prayer serves the turning and the guarding together. How it restrains is taken up under 29:45.",
+            "bn": "তাকওয়ার ভেতরে যদি সব আদেশই থাকে, তাহলে আলাদা করে নামাযের নাম কেন? সা'দী জবাব দেন ২৯:৪৫ থেকে। নামাযকে বেছে নেওয়া হয়েছে, কারণ একটু আগে বলা দুটো জিনিসের দিকেই সে ডাকে। নামায অশ্লীলতা আর মন্দ কাজ থেকে ফেরায়, এভাবে সে তাকওয়ায় সাহায্য করে। একই আয়াতে এরপর আছে, আল্লাহর জিকির আরও বড়। তাঁর মতে এভাবে নামায ইনাবার দিকে উৎসাহ দেয়। ফেরা আর সেই ফেরাকে পাহারা দেওয়া, নামায তাই দুই কাজেই লাগে। নামায কীভাবে মন্দ থেকে ফেরায়, সে আলোচনা আছে ২৯:৪৫-এর লেখায়।"
+          },
+          {
+            "en": "Ibn Kathir calls the prayer the great act of obedience. Ma'arif al-Qur'an ties it to 30:30, where human nature was said to carry a capacity to accept the truth: establishing prayer is the first requisite of that acceptance, because it shows submission to the truth and affirms faith in practice. The Muyassar says how it is to be established: complete, with its pillars, obligations and conditions. And in the exchange between 'Umar and Mu'adh (RA), told under 30:30, prayer is among the things that hold this community up.",
+            "bn": "ইবন কাসীর নামাযকে বলেন আনুগত্যের এক মহান কাজ। মাআরিফুল কুরআন একে জুড়ে দেয় ৩০:৩০-এর সঙ্গে। সেখানে বলা হয়েছিল, সত্যকে গ্রহণ করার যোগ্যতা মানুষের স্বভাবেই দেওয়া আছে। আর সেই গ্রহণের প্রথম দাবি হলো নামায কায়েম করা, কারণ নামাযে সত্যের সামনে নত হওয়া প্রকাশ পায়, ঈমানের স্বীকৃতি মেলে কাজে। কীভাবে কায়েম করতে হবে, মুয়াসসার তা বলে: রুকন, ওয়াজিব আর শর্তসহ পুরোপুরি। আর উমর ও মুআয (রাঃ)-এর যে কথোপকথন ৩০:৩০-এর লেখায় আছে, তাতেও এই উম্মতকে দাঁড় করিয়ে রাখা জিনিসগুলোর মধ্যে নামায রয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Second Aim in Worship",
+          "bn": "ইবাদতে দ্বিতীয় কোনো চাওয়া নয়"
+        },
+        "p": [
+          {
+            "en": "Wa la takunu mina l-mushrikin: after what is commanded comes what is forbidden. Al-Qurtubi draws the point from the order of the words. Allah made clear, he says, that worship is of no benefit without sincerity, and that is why He said: and do not be among those who associate others with Allah. Ibn Kathir turns the prohibition into its opposite. Be instead among those who affirm His oneness, who make their worship purely for Him and want nothing by it except Him.",
+            "bn": "ওয়ালা তাকূনূ মিনাল মুশরিকীন: যা করতে হবে তার পরে এল যা করা যাবে না। কুরতুবী কথার এই ক্রম থেকেই শিক্ষাটা বের করেন। তাঁর মতে আল্লাহ এখানে স্পষ্ট করে দিলেন, ইখলাস ছাড়া ইবাদত কোনো কাজে আসে না। সে জন্যই বললেন, মুশরিকদের দলে থেকো না। ইবন কাসীর নিষেধটাকে উল্টে তার ভালো দিকটা দেখান। বরং হও তাওহীদে বিশ্বাসীদের একজন, যারা ইবাদত করে খাঁটিভাবে শুধু তাঁরই জন্য, আর তা দিয়ে তাঁকে ছাড়া আর কিছু চায় না।"
+          },
+          {
+            "en": "As-Sa'di matches this with his point about the prayer. From the commands the prayer was picked out, and from the prohibitions their root is picked out, the thing alongside which no deed is accepted. Shirk, he says, is opposed in every way to inaba, whose spirit is sincerity. On that reading the end of the verse answers its beginning. It opens with a heart turning to Allah, and it closes by refusing to let that turning be divided between Him and anyone else.",
+            "bn": "নামায নিয়ে যে কথা সা'দী বলেছিলেন, এখানে তার জোড়া মেলান। আদেশগুলো থেকে বেছে নেওয়া হয়েছিল নামাযকে, আর নিষেধগুলো থেকে বেছে নেওয়া হলো তাদের গোড়াটাকে, যা থাকলে কোনো আমল কবুল হয় না। তিনি বলেন, ইনাবার প্রাণ হলো ইখলাস, আর শিরক সব দিক দিয়েই তার বিপরীত। এভাবে পড়লে আয়াতের শেষটা শুরুর জবাব দেয়। শুরুতে আছে আল্লাহর দিকে ফেরা একটা মন। শেষে বলা হলো, সেই ফেরায় তাঁর সঙ্গে আর কাউকে ভাগ দেওয়া চলবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Warning Without a Name",
+          "bn": "সতর্কবাণী, কারও নাম ছাড়া"
+        },
+        "p": [
+          {
+            "en": "What is the warning about? The Muyassar says where the sharing would be, and it is in worship: do not be among those who associate others with Allah in worship. Ma'arif al-Qur'an takes the clause as a call not to join people given over to shirk, and finds its reason in 30:30. The natural capacity to accept the truth was theirs too, and they did not make use of it. Al-Qurtubi, after tying the clause to sincerity, notes that he has already explained the point under an-Nisa', al-Kahf and other places. This article hears in it one question for each reader: whom is my worship for?",
+            "bn": "সতর্কবাণীটা কী নিয়ে? শরিক করার কথাটা কোন জায়গায়, মুয়াসসার তা বলে দেয়: ইবাদতে। ইবাদতে আল্লাহর সঙ্গে যারা অন্যকে শরিক করে, তোমরা তাদের দলে থেকো না। মাআরিফুল কুরআনে কথাটা এসেছে এভাবে: শিরকে ডুবে থাকা লোকদের সঙ্গে যোগ দিয়ো না। কারণটা সে খুঁজে পায় ৩০:৩০-এ। সত্যকে গ্রহণ করার স্বাভাবিক যোগ্যতা তাদেরও ছিল, তারা তা কাজে লাগায়নি। কুরতুবী এ অংশকে ইখলাসের সঙ্গে জুড়ে দেওয়ার পর জানান, কথাটা তিনি আগেই নিসা, কাহফ ও আরও কিছু জায়গায় বুঝিয়ে এসেছেন। এই লেখা এখানে প্রত্যেক পাঠকের জন্য একটাই প্রশ্ন শোনে: আমার ইবাদত কার জন্য?"
+          },
+          {
+            "en": "This needs saying plainly. The idolaters in view are those of that time, who worshipped others beside Allah. The verse names no group among Muslims, and it licenses nothing against any living person or community: no label for a relative who does not pray, no suspicion of a neighbour's faith, no harshness toward people of another religion. None of the commentaries read here attaches a saying of the Prophet ﷺ to these words, or an occasion on which they came down. What they offer is a way for readers to examine themselves.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। এখানে যে মুশরিকদের কথা, তারা সেই সময়ের মানুষ, যারা আল্লাহর পাশাপাশি অন্যের ইবাদত করত। মুসলমানদের কোনো দলের নাম আয়াতটি নেয় না। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছুর অনুমতিও দেয় না। নামায পড়েন না এমন আত্মীয়ের গায়ে ছাপ মারা নয়, প্রতিবেশীর ঈমান নিয়ে সন্দেহ নয়, অন্য ধর্মের মানুষের সঙ্গে রূঢ়তাও নয়। এখানে পড়া তাফসীরগুলোর কোনোটি এ কথাগুলোর সঙ্গে নবী ﷺ-এর কোনো হাদীস বা নাযিলের কোনো ঘটনা যুক্ত করেনি। সেগুলো থেকে পাঠক যা পান, তা নিজেকে যাচাই করার উপায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "For Someone Who Stopped Praying",
+          "bn": "নামায ছেড়ে দিয়েছেন যিনি"
+        },
+        "p": [
+          {
+            "en": "This last section is the article's own reflection, not a commentator's, and it gives no ruling. Perhaps you read establish the prayer and felt a door closing, because it has been weeks, or years. Look at the order again. The verse does not begin with the prayer. It begins with munibin, people coming back, and that word has room for someone who has been away. Al-Baghawi's gloss was returning to Him with repentance. And the other sense, the turn that comes round, has room for someone who came back once already and slipped.",
+            "bn": "শেষের এই অংশটুকু এই লেখার নিজের ভাবনা। এটা কোনো মুফাসসিরের কথা নয়, কোনো ফতোয়াও নয়। হয়তো নামায কায়েম করো কথাটা পড়ে আপনার মনে হলো, একটা দরজা বন্ধ হয়ে গেল। কারণ নামায ছুটেছে অনেক সপ্তাহ, হয়তো অনেক বছর। ক্রমটা আরেকবার দেখুন। আয়াত নামায দিয়ে শুরু হয়নি। শুরু হয়েছে মুনীবীন দিয়ে, যারা ফিরে আসছে। যে দূরে ছিল, এ শব্দে তারও জায়গা আছে। বাগাভীর ব্যাখ্যাও ছিল তওবা নিয়ে তাঁর কাছে ফেরা। আর পালা ঘুরে আসার যে অর্থ, তাতে জায়গা আছে তারও, যে একবার ফিরে এসে আবার পিছলে গেছে।"
+          },
+          {
+            "en": "And the return is welcomed. In a general narration, not attached to this verse, the Prophet ﷺ said that Allah's joy at a servant's repentance is greater than that of a traveller who finds the lost mount that carried his food and water. It is in Sahih Muslim (2747), and the reflection on 42:25 gives it in full. So begin with what is near: wudu, and the next prayer when its time comes in. Then the prayer after it. What to do about those already missed is a question for a scholar you trust; let it not keep you from starting.",
+            "bn": "আর ফিরে আসা মানুষকে সাদরে নেওয়া হয়। এ আয়াতের সঙ্গে যুক্ত নয়, এমন একটি সাধারণ হাদীসে নবী ﷺ জানিয়েছেন, বান্দার তওবায় আল্লাহর খুশি সেই মুসাফিরের খুশির চেয়েও বেশি, যে খাবার-পানিসহ হারিয়ে যাওয়া বাহন আবার খুঁজে পায়। হাদীসটি আছে সহীহ মুসলিমে (২৭৪৭), আর ৪২:২৫-এর লেখায় তা পুরোটা দেওয়া আছে। তাই শুরু করুন হাতের কাছের জিনিস দিয়ে: ওযু, আর ওয়াক্ত হলে সামনের নামাযটা। তারপর তার পরেরটা। যেগুলো ছুটে গেছে সেগুলো নিয়ে কী করবেন, তা আপনার আস্থাভাজন কোনো আলেমকে জিজ্ঞেস করে নিন। শুধু এ প্রশ্ন যেন আপনাকে শুরু করা থেকে আটকে না রাখে।"
+          },
+          {
+            "en": "If the person who stopped is someone you love, the verse gives you no name to call them by. It gives you an order in which to hope: the heart first, then the limbs. A kind word, a place kept beside you in the row, a prayer for them when they are out of the room: these keep the way back easy. Turning a heart is not in your hands. What you can do is be someone they would not be ashamed to come back and stand beside.",
+            "bn": "আর যিনি নামায ছেড়েছেন তিনি যদি আপনার প্রিয় কেউ হন, তাঁকে ডাকার মতো কোনো খারাপ নাম এ আয়াত আপনার হাতে দেয় না। দেয় আশা করার একটা ক্রম: আগে মন, তারপর হাত-পা। একটা নরম কথা, কাতারে নিজের পাশে একটু জায়গা রাখা, তাঁর আড়ালে তাঁর জন্য দোয়া করা, এতে ফেরার পথটা সহজ থাকে। কারও মন ফেরানো আপনার হাতে নেই। কিন্তু আপনি এমন মানুষ হতে পারেন, যাঁর পাশে এসে দাঁড়াতে তাঁর লজ্জা লাগবে না।"
+          }
+        ]
+      }
+    ]
+  },
   "30:32": {
     "sections": [
       {

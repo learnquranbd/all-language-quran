@@ -66367,6 +66367,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Tell your own day as truthfully as the record will, adding nothing and leaving nothing out, and put right tonight what you would not want to hear it say.",
     "lessonBn": "কিতাব যেমন সত্য বলবে, নিজের দিনের হিসাবও তেমনি সত্য করে নিন, কিছু না বাড়িয়ে, কিছু না কমিয়ে। যা সেদিন শুনতে চাইবেন না, তা আজ রাতেই শুধরে নিন।"
+  },
+  "30:31": {
+    "reflectionEn": "Before it says pray, this verse says turn. Its first word is about people coming back to Allah, and only then come mindfulness, prayer, and a heart that keeps no rival beside Him. I usually reverse the order. I wait until I am steady enough, clean enough, regular enough, and then I think I may come back. But the return is placed at the front, for whoever has drifted, and the prayer helps to hold it in place. Nothing here is handed to me for measuring other people. It asks about my own face: where has it been turned this week? And if I have stopped praying, the next prayer is still on its way to me, and I can meet it.",
+    "reflectionBn": "নামাযের কথা বলার আগে এ আয়াত বলে ফেরার কথা। প্রথম শব্দটাই তাদের নিয়ে, যারা আল্লাহর দিকে ফিরে আসছে। তার পরে আসে তাঁকে ভয় করে চলা, নামায, আর এমন এক মন যা তাঁর পাশে কাউকে বসায় না। আমি সাধারণত উল্টোটা করি। ভাবি, আগে একটু গুছিয়ে নিই, একটু ভালো হই, একটু নিয়মিত হই, তারপর ফিরব। অথচ ফেরাটাই রাখা হয়েছে সবার আগে, যে দূরে সরে গেছে তার জন্য। আর নামায সেই ফেরাকে ধরে রাখতে সাহায্য করে। অন্যকে মাপার কোনো ফিতা এখানে আমার হাতে দেওয়া হয়নি। প্রশ্নটা আমার নিজের মুখ নিয়ে: এ সপ্তাহে তা কোন দিকে ফেরানো ছিল? আর নামায যদি ছেড়েই দিয়ে থাকি, পরের ওয়াক্তটা তো এখনো আমার দিকে এগিয়ে আসছে। আমি গিয়ে তাকে ধরতে পারি।",
+    "pointsEn": [
+      "What have I been facing most this week, and when did I last turn from it toward Allah?",
+      "Am I waiting to become a better person before I pray, when prayer is part of how the return is kept?",
+      "If I have stopped praying, or pray only now and then, which prayer today could I meet on time?",
+      "When I worship, whose approval am I also hoping for, besides His?",
+      "Is there someone I judged for not praying, when I could have prayed for them and kept the way back easy?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে আমার মন সবচেয়ে বেশি কোন দিকে ফেরানো ছিল? সেখান থেকে শেষ কবে আল্লাহর দিকে ফিরেছি?",
+      "আমি কি আগে ভালো মানুষ হওয়ার অপেক্ষায় নামায ফেলে রাখছি, অথচ ফেরাটা টিকিয়ে রাখার একটা উপায়ই তো নামায?",
+      "নামায যদি ছেড়ে দিয়ে থাকি, কিংবা মাঝেমধ্যে পড়ি, তাহলে আজ কোন ওয়াক্তটা সময়মতো ধরতে পারি?",
+      "ইবাদত করার সময় তাঁর সন্তুষ্টির পাশাপাশি আর কার বাহবা আশা করি?",
+      "নামায পড়ে না বলে কাউকে কি আমি মনে মনে বিচার করে ফেলেছি, অথচ তার জন্য দোয়া করতে পারতাম, ফেরার পথটা সহজ রাখতে পারতাম?"
+    ],
+    "lessonEn": "Begin by turning back to Allah, as often as you need to; then guard that return with mindfulness, keep it alive with prayer, and let nothing share the heart that turns.",
+    "lessonBn": "শুরু করুন আল্লাহর দিকে ফিরে, যতবার দরকার ততবার। তারপর তাকওয়া দিয়ে সেই ফেরাকে পাহারা দিন, নামায দিয়ে তাকে বাঁচিয়ে রাখুন, আর ফেরা মনটাতে কাউকে ভাগ বসাতে দেবেন না।"
   }
 };
 
