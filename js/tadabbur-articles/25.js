@@ -1631,6 +1631,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "25:24": {
+    "sections": [
+      {
+        "h": {
+          "en": "Dust, Then a Dwelling",
+          "bn": "ধুলার পরে এক ঠিকানা"
+        },
+        "p": [
+          {
+            "en": "In 25:23 deeds turn to scattered dust. Then, in seven Arabic words, the scene changes sides: ashabu l-jannati yawma'idhin khayrun mustaqarran wa-ahsanu maqila, the companions of the Garden, that Day, are better in their place of settling and fairer in their place of rest. Ibn Kathir says that Allah, by describing the state of the happy, draws attention to the state of the wretched. The other side is left for the listener to picture.",
+            "bn": "২৫:২৩ আয়াতে আমল হয়ে যায় ছড়ানো ধুলা। তারপর মাত্র সাতটি আরবি শব্দে দৃশ্য চলে যায় অন্য পাশে: আসহাবুল জান্নাতি ইয়াওমাইযিন খাইরুম মুস্তাকাররান ওয়া আহসানু মাকীলা। সেদিন জান্নাতবাসীরা থাকবে উত্তম ঠিকানায়, আর তাদের বিশ্রামের জায়গা হবে আরও সুন্দর। ইবন কাসীর বলেন, আল্লাহ সৌভাগ্যবানদের অবস্থা জানিয়ে হতভাগ্যদের অবস্থার দিকেও নজর ফেরান। অন্য পাশের ছবিটা শ্রোতা নিজেই এঁকে নেয়।"
+          },
+          {
+            "en": "As-Sa'di fills in both the Day and the people. The Day is a terrifying one, crowded with distress. The companions of the Garden are those who believed in Allah, did righteous deeds and were mindful of their Lord. Ibn Kathir places 59:20 beside the verse: the companions of the Fire and the companions of the Garden are not equal; it is the companions of the Garden who succeed. What 59:20 says in general, this verse says about two things every person looks for: somewhere to settle, and somewhere to rest.",
+            "bn": "সেই দিন আর সেই মানুষ, দুয়েরই পরিচয় দেন সা'দী। দিনটি ভয়াবহ, দুশ্চিন্তা আর অস্থিরতায় ভরা। আর জান্নাতবাসী তারা, যারা আল্লাহর উপর ঈমান এনেছে, নেক আমল করেছে এবং নিজেদের রবকে ভয় করে চলেছে। ইবন কাসীর এ আয়াতের পাশে রাখেন ৫৯:২০: জাহান্নামবাসী আর জান্নাতবাসী সমান নয়, জান্নাতবাসীরাই সফল। ৫৯:২০ যে কথা সাধারণভাবে বলে, এ আয়াত তা বলে এমন দুটি জিনিস নিয়ে, যা প্রত্যেক মানুষ খোঁজে: থিতু হওয়ার একটা জায়গা, আর একটু বিশ্রামের জায়গা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Better Than Whom, Exactly?",
+          "bn": "ঠিক কাদের চেয়ে ভালো?"
+        },
+        "p": [
+          {
+            "en": "Better than whom? The verse does not say, and the commentators supply the answer. At-Tabari begins with the idolaters who boast of their wealth and of what they were given of this world's passing goods: the place where the people of the Garden settle is better than the place where those people settled in this world. Al-Baghawi is briefer: better than these arrogant idolaters. Al-Muyassar and as-Sa'di name the other side as the people of the Fire.",
+            "bn": "কাদের চেয়ে ভালো? আয়াত নিজে তা বলেনি, তাফসীরকারেরা জবাব দিয়েছেন। তাবারী শুরু করেন সেই মুশরিকদের দিয়ে, যারা নিজেদের ধনসম্পদ আর দুনিয়ার ক্ষণস্থায়ী প্রাপ্তি নিয়ে বড়াই করত। দুনিয়ায় তারা যেখানে থিতু হয়েছিল, জান্নাতবাসীদের ঠিকানা তার চেয়ে ভালো। বাগাভীর কথা আরও ছোট: এই অহংকারী মুশরিকদের চেয়ে ভালো। মুয়াসসার আর সা'দী অন্য পক্ষ হিসেবে নাম নেন জাহান্নামবাসীদের।"
+          },
+          {
+            "en": "At-Tabari then comes back to the question and refuses to narrow the answer. Allah spoke generally, he argues. He did not say that they are better off only than the others will be in the Fire, leaving out this world, nor only than the others were in this world, leaving out the next. So the statement has to stay as wide as Allah left it: the companions of the Garden are better settled and better rested than the people of the Fire in this life and the next. On this reading, even the most comfortable years of a proud life lose the comparison.",
+            "bn": "এরপর তাবারী আবার প্রশ্নটায় ফেরেন, আর জবাবকে ছোট করতে রাজি হন না। তাঁর যুক্তি, আল্লাহ কথাটা সাধারণভাবে বলেছেন। দুনিয়াকে বাদ দিয়ে শুধু জাহান্নামের অবস্থার সঙ্গে তুলনা করেননি, আবার আখিরাতকে বাদ দিয়ে শুধু দুনিয়ার অবস্থার সঙ্গেও নয়। আল্লাহ কথাটা যত ব্যাপক রেখেছেন, তত ব্যাপকই রাখতে হবে। জাহান্নামবাসীদের দুনিয়া ও আখিরাত, দুই অবস্থার চেয়েই জান্নাতবাসীদের ঠিকানা ভালো, বিশ্রামও ভালো। এই ব্যাখ্যায় অহংকারী জীবনের সবচেয়ে আরামের বছরগুলোও তুলনায় হেরে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When One Side Has Nothing",
+          "bn": "এক পাশে যখন কিছুই নেই"
+        },
+        "p": [
+          {
+            "en": "A second question follows. Better usually suggests that both sides have some good and the first has more. Is there any good in the abode of the Fire? Ibn Kathir says its people have none at all. As-Sa'di explains the wording: a comparative can be used where the other side holds nothing of the quality, since there is no good in where the people of the Fire settle or rest. He compares the question in 27:59: is Allah better, or what they associate with Him?",
+            "bn": "এখান থেকে আরেকটা প্রশ্ন ওঠে। 'এর চেয়ে ভালো' শুনলে মনে হয় দুই পাশেই কিছু ভালো আছে, প্রথম পাশে শুধু বেশি। জাহান্নামের ঠিকানায় কি তবে ভালো কিছু আছে? ইবন কাসীর বলেন, তাদের কাছে ভালো বলতে একেবারেই কিছু নেই। সা'দী শব্দের ব্যবহারটা বুঝিয়ে দেন: অন্য পাশে গুণটি একটুও না থাকলেও আরবিতে এভাবে তুলনা করা যায়, কারণ জাহান্নামবাসীদের ঠিকানা বা বিশ্রামে কোনো কল্যাণ নেই। তিনি মিলিয়ে দেখান ২৭:৫৯-এর প্রশ্নের সঙ্গে: আল্লাহ ভালো, নাকি তারা যাদের শরিক করে?"
+          },
+          {
+            "en": "An-Nahhas, in al-Qurtubi's report, does not accept that use. The Kufan grammarians allow someone to say that honey is sweeter than vinegar. He calls this a rejected view: to be better than another is to have more good, and vinegar has no sweetness at all. Al-Qurtubi then gives, from an-Nahhas and al-Mahdawi, both ways of parsing the phrase. Either it is a comparative, or it means that they have good in a place of settling. The reflection on 25:15 follows his longer discussion.",
+            "bn": "কুরতুবীর বর্ণনায় নাহহাস এই ব্যবহার মানেন না। কূফার ব্যাকরণবিদেরা বলতে দেন, মধু সিরকার চেয়ে মিষ্টি। নাহহাসের কাছে এ মত প্রত্যাখ্যাত। কারও চেয়ে ভালো হওয়া মানে তার চেয়ে বেশি ভালো থাকা, আর সিরকায় তো মিষ্টতা বলতে কিছুই নেই। এরপর কুরতুবী নাহহাস ও মাহদাবীর সূত্রে বাক্যটি বোঝার দুই পথই দেখান। হয় এটি তুলনা, নয়তো অর্থ হবে: থিতু হওয়ার জায়গায় তাদের জন্য কল্যাণ আছে। তাঁর লম্বা আলোচনাটা আছে ২৫:১৫ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "At-Tabari takes neither path. Once the verse is read as widely as he reads it, with this world counted in, the comparison is the ordinary kind people make when they say that this is better than that, and he holds that this shows the mistake of anyone who imagined otherwise. The scholars differ over how the word works, and the difference stands.",
+            "bn": "তাবারী এ দুই পথের কোনোটিতেই যান না। তিনি আয়াতকে যত ব্যাপক অর্থে পড়েন, দুনিয়াকেও হিসাবে ধরে, তাতে তুলনাটা একেবারে সাধারণ তুলনাই থাকে, মানুষ যেমন বলে 'এটা ওটার চেয়ে ভালো'। তাঁর মতে, যারা অন্য রকম ভেবেছে তাদের ভুল এতেই ধরা পড়ে। শব্দটি কীভাবে কাজ করছে তা নিয়ে আলেমদের মতভেদ আছে, সে মতভেদ থাকছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Settled, for Good or Ill",
+          "bn": "থিতু হওয়া, ভালোয় কিংবা মন্দে"
+        },
+        "p": [
+          {
+            "en": "Mustaqarr comes first. At-Tabari explains it as the place where they settle, among their dwellings in the Garden, and Ma'arif al-Qur'an as a permanent residence. Ibn Kathir describes what makes it good. The people of the Garden come to high ranks and secure chambers, so they are in a safe station, beautiful to look at and pleasant to stay in. He supports this with 25:76, where the same surah says of that dwelling: abiding in it; how good it is as a place to settle and to stay.",
+            "bn": "প্রথম শব্দ মুস্তাকার। তাবারীর ব্যাখ্যায় এ হলো জান্নাতের ঘরগুলোর মধ্যে তাদের থিতু হওয়ার জায়গা। মাআরিফুল কুরআন বলে, স্থায়ী বাসস্থান। জায়গাটা কেন ভালো, তা বলেন ইবন কাসীর। জান্নাতবাসীরা পৌঁছায় উঁচু মর্যাদায় আর নিরাপদ কক্ষে। তাই তাদের অবস্থান নিরাপদ, দেখতে সুন্দর, থাকতে আরামের। প্রমাণ হিসেবে তিনি আনেন ২৫:৭৬, যেখানে এই সূরাই সেই ঠিকানা সম্পর্কে বলে: সেখানে তারা স্থায়ী হবে; থিতু হওয়ার আর থাকার জায়গা হিসেবে তা কত সুন্দর!"
+          },
+          {
+            "en": "He sets the opposite beside it from 25:66, which says of Hell: how evil it is as a place to settle and to stay. So the surah uses mustaqarr for both ends. The word alone promises nothing pleasant; it says that the moving about is over. As-Sa'di describes the settling in this verse as the kind that truly benefits, with complete rest, because it holds the whole of bliss and nothing clouds it.",
+            "bn": "উল্টো দিকটাও তিনি পাশে রাখেন, ২৫:৬৬ থেকে। সেখানে জাহান্নাম সম্পর্কে বলা হয়েছে: থিতু হওয়ার আর থাকার জায়গা হিসেবে তা কত মন্দ! অর্থাৎ এই সূরায় মুস্তাকার শব্দটি দুই পরিণতির জন্যই এসেছে। শব্দটা একা কোনো সুখের কথা দেয় না, শুধু বলে, ঘোরাঘুরি শেষ। সা'দী বলেন, এ আয়াতের ঠিকানাই আসল উপকারী ঠিকানা, আর এর বিশ্রামই পূর্ণ বিশ্রাম, কারণ এতে আছে পুরো নিয়ামত, যাতে কোনো মলিনতা নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Midday Rest Without Sleep",
+          "bn": "ঘুম নেই, তবু দুপুরের বিশ্রাম"
+        },
+        "p": [
+          {
+            "en": "The second word is more surprising. Ma'arif al-Qur'an derives maqil from qaylula, the siesta, and explains it as the place where it is taken. At-Tabari voices the obvious objection himself: is there a midday rest in the Garden, that it should be called fairer in its maqil? His answer is that they are fairer in their repose there, at the hours when they used to take their midday rest in this world. He rests this on what is mentioned of them: in the Hereafter no more passes over them than the span of a day from its start to the midday rest, until they settle in their homes.",
+            "bn": "দ্বিতীয় শব্দটা আরও অবাক করে। মাআরিফুল কুরআন বলে, মাকীল এসেছে কাইলূলা থেকে, যার মানে দুপুরের বিশ্রাম, আর মাকীল হলো সেই বিশ্রামের জায়গা। যে আপত্তি সহজেই মনে আসে, তাবারী তা নিজেই তোলেন: জান্নাতে কি দুপুরের বিশ্রাম আছে যে তার মাকীলকে আরও সুন্দর বলা হবে? তাঁর জবাব, দুনিয়ায় যে সময়ে তারা দুপুরের বিশ্রাম নিত, জান্নাতে সেই সময়টাতে তাদের স্থিতি হবে আরও সুন্দর। এর ভিত্তি হিসেবে তিনি বলেন, তাদের সম্পর্কে উল্লেখ আছে, আখিরাতে দিনের শুরু থেকে দুপুরের বিশ্রাম পর্যন্ত যতটুকু সময়, তাদের উপর দিয়ে তার বেশি যাবে না, এর মধ্যেই তারা নিজেদের ঘরে থিতু হবে।"
+          },
+          {
+            "en": "Al-Baghawi quotes the lexicographer al-Azhari: qaylula and maqil mean resting at the middle of the day, even if no sleep goes with it, because Allah said fairer in maqil, and there is no sleep in the Garden. Qatada leaves the hour out and glosses the word as a refuge and a dwelling. Al-Qurtubi records Qatada's gloss first and then, without a name, the midday rest that the Arabs knew. So maqil is heard either as a home, or as an hour of ease within one.",
+            "bn": "বাগাভী ভাষাবিদ আযহারীর কথা আনেন: কাইলূলা আর মাকীল মানে দুপুরে বিশ্রাম নেওয়া, সঙ্গে ঘুম না থাকলেও। কারণ আল্লাহ বলেছেন 'আহসানু মাকীলা', অথচ জান্নাতে ঘুম নেই। কাতাদা সময়ের কথাই তোলেন না, শব্দটির অর্থ করেন আশ্রয় আর বাসস্থান। কুরতুবী আগে কাতাদার অর্থটি দেন, তারপর কারও নাম না নিয়ে জানান আরবদের চেনা দুপুরের বিশ্রামের কথা। তাই মাকীল কারও কানে একটা ঘর, কারও কানে সেই ঘরের ভেতর আরামের একটা সময়।"
+          },
+          {
+            "en": "The same root appears in 7:4, where the punishment reached towns by night or while they were resting at midday, and the reflection there explains the word. The two verses can be read side by side, though the commentaries read here do not pair them. In 7:4 the midday rest is broken into. Here, in as-Sa'di's description, it is a rest that nothing clouds.",
+            "bn": "একই মূলের শব্দ আছে ৭:৪ আয়াতে। সেখানে জনপদের উপর শাস্তি এসেছিল রাতে, কিংবা যখন তারা দুপুরে বিশ্রাম নিচ্ছিল। শব্দটির ব্যাখ্যা ওই আয়াতের আলোচনায় আছে। দুটি আয়াত পাশাপাশি রেখে পড়া যায়, যদিও এখানে দেখা তাফসীরগুলো তা করেনি। ৭:৪ আয়াতে দুপুরের বিশ্রাম ভেঙে যায়। আর এখানে, সা'দীর বর্ণনায়, সে বিশ্রামে কোনো মলিনতা নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Home Before Noon",
+          "bn": "দুপুরের আগেই ঘরে ফেরা"
+        },
+        "p": [
+          {
+            "en": "Several early voices heard in this word a hint of when the judgement ends. At-Tabari relays from Ibrahim, through al-A'mash: they used to hold that the reckoning of people on the Day of Resurrection would be finished at the middle of the day, and then these would take their midday rest in the Garden and those in the Fire. From Ibn Jurayj he relays that midday will not come before Allah has judged between them.",
+            "bn": "প্রথম যুগের কয়েকজন এই শব্দে শুনেছেন বিচার কখন শেষ হবে তার ইঙ্গিত। তাবারী আ'মাশের সূত্রে ইবরাহীমের কথা আনেন: তাঁরা মনে করতেন, কিয়ামতের দিন মানুষের হিসাব শেষ হবে দিনের মাঝামাঝি, তারপর এরা দুপুরের বিশ্রাম নেবে জান্নাতে আর ওরা জাহান্নামে। ইবন জুরাইজ থেকে তিনি আনেন, আল্লাহ তাদের মধ্যে ফয়সালা করার আগে দুপুর হবে না।"
+          },
+          {
+            "en": "Ibn 'Abbas (RA), in at-Tabari and al-Baghawi, places the reckoning in the first part of that Day. In Ibn Kathir, 'Ikrima says he knows the hour when the people of the Garden enter the Garden and the people of the Fire enter the Fire: it is the hour that in this world is the late forenoon, when people turn back to their families for the midday rest. The oath of Ibn Mas'ud (RA) to the same effect, followed by his recitation of this verse, is in the reflection on 37:68.",
+            "bn": "তাবারী ও বাগাভীর বর্ণনায় ইবন আব্বাস (রাঃ) বলেন, হিসাব হবে সেই দিনের প্রথম ভাগে। ইবন কাসীর আনেন ইকরিমার কথা। তিনি বলেন, জান্নাতবাসীরা কখন জান্নাতে আর জাহান্নামবাসীরা কখন জাহান্নামে ঢুকবে, সে সময়টা তিনি জানেন। দুনিয়ার হিসাবে তা বেলা অনেকটা চড়ে যাওয়ার সময়, মানুষ যখন দুপুরের বিশ্রামের জন্য পরিবারের কাছে ফেরে। একই কথা নিয়ে ইবন মাসউদ (রাঃ)-এর কসম, আর তারপর তাঁর এই আয়াত তিলাওয়াতের কথা আছে ৩৭:৬৮ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "These are the words of Companions and those who came after them. Al-Qurtubi also mentions a report on this subject raised to the Prophet ﷺ, which al-Mahdawi cited, and Ma'arif al-Qur'an refers to it. Neither names a collection, so nothing is built on it here, and no timetable of that Day should be drawn from these lines. What the speakers share is simpler: for the people of the Garden the reckoning has an end, and after it comes rest.",
+            "bn": "এগুলো সাহাবী ও তাঁদের পরের মানুষদের কথা। কুরতুবী এ বিষয়ে নবী ﷺ পর্যন্ত পৌঁছানো এক বর্ণনার কথাও বলেন, যা মাহদাবী এনেছেন। মাআরিফুল কুরআনও তার উল্লেখ করে। কেউই কোনো হাদীসগ্রন্থের নাম দেন না। তাই এখানে তার উপর কিছু দাঁড় করানো হলো না, আর এসব কথা থেকে সেই দিনের সময়সূচি বানানোও ঠিক নয়। সবার কথার মিল আরও সহজ জায়গায়: জান্নাতবাসীদের হিসাব একসময় শেষ হয়, আর তার পরে আসে বিশ্রাম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Showing, and It Ends",
+          "bn": "একবার পেশ, তারপর ছুটি"
+        },
+        "p": [
+          {
+            "en": "Through al-'Awfi, at-Tabari and Ibn Kathir relay another saying of Ibn 'Abbas (RA): they took their rest in the chambers of the Garden, and their reckoning was that they were shown to their Lord a single time. That, he says, is the easy reckoning, and he likens it to 84:7 to 84:9, where the person given his book in his right hand is reckoned easily and goes back to his people happy. What this showing means is explained in the reflection on 84:8.",
+            "bn": "আওফীর সূত্রে তাবারী ও ইবন কাসীর ইবন আব্বাস (রাঃ)-এর আরেকটি কথা আনেন: তারা বিশ্রাম নিয়েছে জান্নাতের কক্ষগুলোতে, আর তাদের হিসাব ছিল এই যে একবার তাদের রবের সামনে পেশ করা হয়েছে। তিনি বলেন, এটাই সহজ হিসাব। তিনি একে মেলান ৮৪:৭ থেকে ৮৪:৯ আয়াতের সঙ্গে, যেখানে ডান হাতে আমলনামা পাওয়া মানুষটির হিসাব সহজে নেওয়া হয় আর সে খুশিমনে আপনজনদের কাছে ফেরে। এই পেশ করার মানে কী, তা আছে ৮৪:৮ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Sa'id as-Sawwaf passes on something that reached him, without saying from whom. In Ibn Kathir's text it says that the Day of Resurrection is shortened for the believer until it is like the time between 'Asr and sunset, and that they rest in the meadows of the Garden until people's reckoning is finished. Al-Qurtubi adds a report raised to the Prophet ﷺ on how light that Day is for the believer; the reflection on 70:4 takes it up, and nothing is built on it here.",
+            "bn": "সাঈদ আস-সাওওয়াফ এমন এক কথা জানান, যা তাঁর কাছে পৌঁছেছে, তবে কার কাছ থেকে তা বলেন না। ইবন কাসীরের পাঠে কথাটা এই: মুমিনের জন্য কিয়ামতের দিন ছোট করে দেওয়া হবে, হয়ে যাবে আসর থেকে সূর্যাস্ত পর্যন্ত সময়ের মতো। মানুষের হিসাব শেষ না হওয়া পর্যন্ত তারা বিশ্রাম নেবে জান্নাতের বাগানে। মুমিনের জন্য সেই দিন কত হালকা হবে, তা নিয়ে কুরতুবী নবী ﷺ পর্যন্ত পৌঁছানো আরেকটি বর্ণনা যোগ করেন। সেটির কথা আছে ৭০:৪ আয়াতের আলোচনায়, এখানে তার উপর কিছু দাঁড় করানো হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Homes, Nothing Shared",
+          "bn": "দুই ঠিকানা, মিল নেই কোথাও"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir also describes the side the verse leaves unnamed. The people of the Fire, he writes, go down to the lowest levels, to regrets that follow one another and to kinds of punishment, a dwelling evil to look at and evil to stay in. Unlike the people of the Garden, they have not a single deed that would call for their entering the Garden and being saved from the Fire. So the comparison in this verse is between two homes that have nothing in common.",
+            "bn": "আয়াত যে পক্ষের নাম নেয়নি, ইবন কাসীর তার কথাও বলেন। জাহান্নামবাসীরা নামবে সবচেয়ে নিচের স্তরগুলোতে, একের পর এক আফসোস আর নানা রকম শাস্তির মধ্যে। সে ঠিকানা দেখতেও মন্দ, থাকতেও মন্দ। জান্নাতবাসীদের মতো নয় তারা। তাদের এমন একটি আমলও নেই, যার কারণে জান্নাতে ঢোকা আর জাহান্নাম থেকে বাঁচা যায়। তাই এ আয়াতের তুলনা এমন দুই ঠিকানার মধ্যে, যাদের কোনো মিলই নেই।"
+          },
+          {
+            "en": "A hadith in Sahih Muslim (2807), from Anas ibn Malik (RA), shows how completely that end outweighs a whole life here. The most comfortable person of this world, from the people of the Fire, and the most miserable, from the people of the Garden, are each dipped once and asked whether they ever knew ease or hardship, and each says no. None of the commentaries read here attaches it to this verse, and its wording is in the reflection on 10:24. It sits well beside at-Tabari's point that the comparison takes in this world as well as the next.",
+            "bn": "সহীহ মুসলিমে (২৮০৭) আনাস ইবন মালিক (রাঃ)-এর সূত্রে একটি হাদীস আছে। তাতে বোঝা যায়, সেই পরিণতির পাশে দুনিয়ার গোটা জীবন কত হালকা। জাহান্নামীদের মধ্যে দুনিয়ায় যে সবচেয়ে আরামে ছিল, আর জান্নাতীদের মধ্যে যে সবচেয়ে কষ্টে ছিল, দুজনকে একবার করে ডুবিয়ে জিজ্ঞেস করা হবে, আরাম বা কষ্ট তারা কখনো দেখেছে কি না। দুজনেই বলবে, না। এখানে দেখা কোনো তাফসীর হাদীসটিকে এ আয়াতের সঙ্গে জোড়েনি। এর পুরো কথা আছে ১০:২৪ আয়াতের আলোচনায়। তাবারীর কথার সঙ্গে এটি মেলে: তুলনায় আখিরাতের পাশে দুনিয়াও আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Rest Not Ours to Assign",
+          "bn": "বিশ্রামের ফয়সালা আমাদের হাতে নয়"
+        },
+        "p": [
+          {
+            "en": "The commentaries read here attach no sound hadith to this verse. The verse describes two outcomes on that Day. It licenses nothing against any living person or community, and it does not ask us to place anyone we know in either abode. As-Sa'di describes the companions of the Garden by faith, righteous deeds and mindfulness of their Lord, and he names no one. Those are marks to look for in ourselves.",
+            "bn": "এখানে দেখা তাফসীরগুলো এ আয়াতের সঙ্গে কোনো সহীহ হাদীস জোড়েনি। আয়াতটি সেই দিনের দুটি পরিণতির বর্ণনা দেয়। কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে কিছু করার অনুমতি দেয় না। চেনা কাউকে জান্নাতে বা জাহান্নামে বসিয়ে দিতেও বলে না। সা'দী জান্নাতবাসীদের পরিচয় দেন ঈমান, নেক আমল আর রবের ভয় দিয়ে, কারও নাম নেন না। এই চিহ্নগুলো খুঁজতে হয় নিজের মধ্যে।"
+          },
+          {
+            "en": "Ibn Kathir gives the reason for the good ending: they reached it through the accepted deeds they had done. The word accepted leaves room for hope and none for boasting, since we cannot see which of our deeds has been accepted. We plan with care for a house and for a free afternoon. After 25:23, where other deeds come to dust, this verse asks how much of that care goes to the place where we will settle, and to the rest that nothing interrupts.",
+            "bn": "এই সুন্দর পরিণতির কারণ বলেন ইবন কাসীর: তারা সেখানে পৌঁছেছে নিজেদের কবুল হওয়া আমল দিয়ে। 'কবুল হওয়া' কথাটায় আশার জায়গা আছে, বড়াইয়ের জায়গা নেই। কারণ আমাদের কোন আমল কবুল হলো, আমরা তা দেখতে পাই না। একটা বাড়ি কিংবা একটা অবসর বিকেলের জন্য আমরা কত যত্ন করে পরিকল্পনা করি! ২৫:২৩ আয়াতে অন্যদের আমল ধুলা হয়ে যাওয়ার পর এ আয়াত জানতে চায়, সেই যত্নের কতটুকু যায় চিরদিনের ঠিকানার জন্য, আর সেই বিশ্রামের জন্য যাতে কোনো ব্যাঘাত নেই।"
+          }
+        ]
+      }
+    ]
+  },
   "25:25": {
     "sections": [
       {

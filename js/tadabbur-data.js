@@ -63453,6 +63453,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Creating is Allah's, and so is choosing. Plan, ask and work, then be at peace with what your Lord chooses, and never use His gifts to look down on anyone.",
     "lessonBn": "সৃষ্টি আল্লাহর, বাছাইও তাঁরই। পরিকল্পনা করুন, চান, খাটুন, তারপর রবের বাছাই মন থেকে মেনে নিন। আর তাঁর দেওয়া দান দেখিয়ে কাউকে ছোট করবেন না।"
+  },
+  "25:24": {
+    "reflectionEn": "The passage has just shown deeds turning to dust. Now it shows people who have arrived. That Day they have the better place to settle and the fairer place to rest, and the word for rest is the one used for the pause at midday, when work stops. Some had boasted of what they owned in this life. The verse sets all of that beside a settled home and an undisturbed rest, and it is outweighed. No one we know is named on either side, so I can only ask it about myself. I plan carefully for a house, a holiday, a quiet afternoon. How much of that care goes to the home I will never move out of?",
+    "reflectionBn": "একটু আগেই দেখানো হলো, আমল ধুলা হয়ে উড়ে যাচ্ছে। এবার দেখা যায় সেই মানুষদের, যারা পৌঁছে গেছে। সেদিন তাদের ঠিকানা উত্তম, বিশ্রামের জায়গা আরও সুন্দর। বিশ্রামের জন্য যে শব্দটি এসেছে, তা দুপুরের সেই বিরতির শব্দ, যখন কাজ থেমে যায়। কেউ কেউ দুনিয়ায় নিজের সম্পদ নিয়ে বড়াই করেছিল। আয়াত সেই সবকিছু রাখে এক স্থায়ী ঘর আর নিশ্চিন্ত বিশ্রামের পাশে, আর তাতে বড়াইয়ের পাল্লা হালকা হয়ে যায়। কোনো পাশেই আমাদের চেনা কারও নাম নেই। তাই প্রশ্নটা আমি শুধু নিজেকেই করতে পারি। একটা বাড়ি, একটা ছুটি, একটা নিরিবিলি বিকেলের জন্য কত ভেবেচিন্তে পরিকল্পনা করি। যে ঘর আর কখনো বদলাতে হবে না, তার জন্য সেই যত্নের কতটুকু রাখি?",
+    "pointsEn": [
+      "If I listed what I worked for this week, how much of it was for a place I will have to leave?",
+      "What do I quietly boast about, and how would it look beside a home that lasts?",
+      "Which small deed of mine needs a cleaner intention so that I can hope it will be accepted?",
+      "When I finally rest, does that rest bring me closer to Allah or only further from my duties?",
+      "Do I ever decide in my heart where someone else will end up, when I do not know my own ending?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে যা কিছুর জন্য খেটেছি তার তালিকা করলে, কতটুকু ছিল এমন জায়গার জন্য যা একদিন ছেড়ে যেতে হবে?",
+      "মনে মনে আমি কী নিয়ে বড়াই করি? চিরস্থায়ী এক ঘরের পাশে রাখলে সেটা কেমন দেখাবে?",
+      "আমার কোন ছোট আমলের নিয়ত আরও খাঁটি করা দরকার, যাতে তা কবুল হওয়ার আশা রাখতে পারি?",
+      "শেষমেশ যখন বিশ্রাম নিই, সেই বিশ্রাম কি আমাকে আল্লাহর কাছে আনে, নাকি শুধু দায়িত্ব থেকে দূরে সরায়?",
+      "নিজের শেষটা না জেনেও আমি কি মনে মনে ঠিক করে ফেলি, অন্য কারও শেষ কোথায় হবে?"
+    ],
+    "lessonEn": "Every comfort here is a short stop. Prepare with faith and sincere deeds for the place where you will settle, and ask Allah for the rest that nothing disturbs.",
+    "lessonBn": "দুনিয়ার প্রতিটি আরাম অল্প সময়ের বিরতি। যেখানে চিরদিনের জন্য থিতু হবেন, ঈমান আর খাঁটি আমল দিয়ে তার প্রস্তুতি নিন, আর আল্লাহর কাছে সেই বিশ্রাম চান যাতে কোনো ব্যাঘাত নেই।"
   }
 };
 
