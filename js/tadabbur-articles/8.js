@@ -6199,6 +6199,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "8:73": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Other Side Has Allies Too",
+          "bn": "ওপারেও আছে পরস্পরের মিত্র"
+        },
+        "p": [
+          {
+            "en": "Walladhina kafaru ba'duhum awliya'u ba'd: and those who disbelieved, some of them are allies of others. The verse before had said the same of the Muhajirun and the Ansar, who had left their homes or opened them. Here it is said of the side that opposed them. Ibn Kathir explains the order: once Allah had mentioned that the believers are allies of each other, He cut the alliance between them and the disbelievers. As-Sa'di adds what holds the second group together: disbelief is what gathered them, so they stand by each other.",
+            "bn": "ওয়াল্লাযীনা কাফারূ বা'দুহুম আউলিয়াউ বা'দ: আর যারা কুফরী করেছে, তারা একে অন্যের মিত্র। আগের আয়াত ঠিক এ কথাই বলেছিল মুহাজির আর আনসারদের নিয়ে, যাঁরা ঘর ছেড়েছিলেন কিংবা ঘরের দরজা খুলে দিয়েছিলেন। এখানে তা বলা হলো তাঁদের বিরোধী পক্ষ সম্পর্কে। ক্রমটা ইবন কাসীর বুঝিয়ে দেন: আল্লাহ যখন জানালেন যে মুমিনরা একে অন্যের মিত্র, তখন তাদের আর কাফিরদের মধ্যকার মৈত্রী তিনি ছিন্ন করে দিলেন। দ্বিতীয় দলটি কীসে জোট বেঁধে আছে, সা'দী তা বলেন: কুফরই তাদের এক করেছে, তাই তারা একে অন্যের পাশে দাঁড়ায়।"
+          },
+          {
+            "en": "The phrase ba'duhum awliya'u ba'd comes in five verses of the Qur'an, and of very different people: the Muhajirun and the Ansar in 8:72, believing men and women in 9:71, the wrongdoers in 45:19. By itself, then, it is neither praise nor blame. It says that a shared cause makes people back each other. What sets our verse apart is its second half, where it turns from describing to warning: illa taf'aluhu, if you do not do it, there will be turmoil on the earth and a great corruption.",
+            "bn": "বা'দুহুম আউলিয়াউ বা'দ কথাটি কুরআনের পাঁচটি আয়াতে আছে, আর তা এসেছে একেবারে আলাদা আলাদা মানুষ সম্পর্কে। ৮:৭২ আয়াতে মুহাজির ও আনসার, ৯:৭১ আয়াতে মুমিন নর-নারী, ৪৫:১৯ আয়াতে জালিমরা। তাই কথাটা নিজে প্রশংসাও নয়, নিন্দাও নয়। এটুকুই বলে যে লক্ষ্য এক হলে মানুষ একে অন্যের পাশে দাঁড়ায়। আমাদের আয়াতকে আলাদা করে তার দ্বিতীয় অংশ। সেখানে বর্ণনা থেমে শুরু হয় সাবধানবাণী: ইল্লা তাফ'আলূহু, তোমরা যদি তা না করো, তবে পৃথিবীতে ফিতনা আর বড় বিপর্যয় দেখা দেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Wali Means in Speech",
+          "bn": "মুখের ভাষায় ওয়ালী মানে কী"
+        },
+        "p": [
+          {
+            "en": "Allies in what? At-Tabari's own answer is support: they are each other's helpers and backers, and they have a stronger claim on each other than the believers have. Al-Baghawi puts help and support first, and the Muyassar gives only that. At-Tabari also cites Ibn Ishaq, who says that Allah urged the believers to hold together, made the Muhajirun and the Ansar people of a single alliance in the religion, and made the disbelievers allies of each other.",
+            "bn": "কীসের মিত্র? তাবারীর নিজের উত্তর: সাহায্যের। তারা একে অন্যের সহায় ও সাহায্যকারী, আর একে অন্যের উপর তাদের দাবি মুমিনদের চেয়ে বেশি। বাগাভী সবার আগে সাহায্য-সহযোগিতার কথাই বলেন, আর মুয়াসসার বলে শুধু সেটুকু। তাবারী ইবন ইসহাকের কথাও আনেন। তাঁর ভাষায়, আল্লাহ মুমিনদের পরস্পর জুড়ে থাকতে উৎসাহ দিলেন, মুহাজির আর আনসারদের দ্বীনের ব্যাপারে এক মৈত্রীর মানুষ বানালেন, আর কাফিরদের বানালেন একে অন্যের মিত্র।"
+          },
+          {
+            "en": "The other answer is inheritance. From Ibn 'Abbas (RA) at-Tabari relates that the clause is about who inherits, and in another report that it came down about the estates of idolaters who were under treaty. Abu Malik tells of a man who said that they were letting their relatives among the idolaters inherit, and then the verse came down. Ma'arif al-Qur'an refuses to choose. Wali is a wide word, it says, and here it takes in both inheritance and the guardianship of one another's affairs.",
+            "bn": "আরেকটি উত্তর হলো উত্তরাধিকার। তাবারী ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন যে কথাটি মিরাস নিয়ে। আরেক বর্ণনায় আছে, এটি নাযিল হয়েছে চুক্তিবদ্ধ মুশরিকদের মিরাস সম্পর্কে। আবূ মালিক এক ব্যক্তির কথা বলেন। সে বলেছিল, মুশরিক আত্মীয়দের তারা ওয়ারিশ বানাচ্ছে, তারপর আয়াতটি নাযিল হয়। মাআরিফুল কুরআন একটাকে বেছে নেয় না। তার মতে ওয়ালী শব্দটির পরিসর বড়, আর এখানে উত্তরাধিকার যেমন আছে, একে অন্যের বিষয়-আশয়ের অভিভাবকত্বও তেমনি আছে।"
+          },
+          {
+            "en": "At-Tabari argues his choice from ordinary speech. What the Arabs know by wali, he says, is the helper and supporter, or the cousin and kinsman. Heir is not among its known meanings, except in the sense that an heir comes next and takes charge of what is left. He calls that a distant sense, though the words could bear it, and says Allah's speech is better taken in its plainer, better-known meaning. Over the believers' half the commentators divide in the same way, and the reflection on 8:72 tells that story.",
+            "bn": "তাবারী নিজের পছন্দের পক্ষে যুক্তি দেন মানুষের চলতি ভাষা থেকে। তিনি বলেন, আরবরা ওয়ালী বলতে বোঝে সাহায্যকারী ও সহায়, অথবা চাচাতো ভাই ও আত্মীয়। ওয়ারিশ এর পরিচিত অর্থগুলোর মধ্যে পড়ে না। তবে এক দিক থেকে মেলে: মৃতের পরে ওয়ারিশই আসে, রেখে যাওয়া সম্পদের ভার নেয়। তাঁর মতে এটা দূরের অর্থ, যদিও শব্দ তা বহন করতে পারে। আর আল্লাহর বাণীকে বেশি স্পষ্ট, বেশি পরিচিত অর্থে নেওয়াই ভালো। মুমিনদের অংশটি নিয়েও মুফাসসিররা একইভাবে দুই দিকে গেছেন। সে আলোচনা আছে ৮:৭২ আয়াতের তাদাব্বুরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Is the 'It'?",
+          "bn": "'তা' বলতে কোনটা"
+        },
+        "p": [
+          {
+            "en": "The warning hangs on small words. Illa here is not the 'except' of 8:72, where help stops at a people under treaty. The Muyassar unfolds it as 'and if you are not', Ibn Kathir as 'if you do not', and the same form opens 9:39 and 9:40. Then comes a verb with a pronoun fixed to its end, taf'aluhu, you do it. The verse does not say what 'it' is. At-Tabari reports that the people of interpretation differed, and al-Qurtubi lists their answers one after another.",
+            "bn": "সাবধানবাণীটা ঝুলে আছে ছোট ছোট শব্দের উপর। ৮:৭২ আয়াতে ইল্লা মানে ছিল 'তবে নয়', অর্থাৎ চুক্তিবদ্ধ জাতির সামনে এসে সাহায্য থেমে যায়। এখানকার ইল্লা সে রকম নয়। মুয়াসসার একে খুলে বলে 'আর তোমরা যদি না হও', ইবন কাসীর বলেন 'তোমরা যদি না করো'। ৯:৩৯ আর ৯:৪০ আয়াতের শুরুতেও এই একই গড়ন। এরপর ক্রিয়াটি, যার শেষে জুড়ে আছে একটা সর্বনাম: তাফ'আলূহু, তোমরা তা করো। এই 'তা' কোনটা, আয়াত বলে না। তাবারী জানান, ব্যাখ্যাকারেরা এ নিয়ে একমত হননি। কুরতুবী তাঁদের উত্তরগুলো একের পর এক সাজিয়ে দেন।"
+          },
+          {
+            "en": "One side says it is the rule of inheritance. Ibn 'Abbas (RA) explains: unless you follow, in inheritance, what I have commanded you. Ibn Zayd reads it the same way. At-Tabari spells the rule out: emigrants were to inherit from one another by their emigration, and the Ansar by their faith, and not their relatives among the desert Muslims or the disbelievers. So the warning guards a family rule, and one for its time. Ibn Zayd and Ibn Ishaq both say that inheritance was afterwards returned to blood ties.",
+            "bn": "এক পক্ষ বলেন, 'তা' মানে মিরাসের বিধান। ইবন আব্বাস (রাঃ) ব্যাখ্যা করেন: মিরাসের ব্যাপারে আমি তোমাদের যা আদেশ করেছি, তোমরা যদি তা না মানো। ইবন যাইদও এভাবেই পড়েন। বিধানটা কী ছিল, তাবারী তা খুলে বলেন। মুহাজিররা একে অন্যের ওয়ারিশ হবেন হিজরতের কারণে, আনসাররা ঈমানের কারণে। তাঁদের বেদুইন মুসলিম আত্মীয় বা কাফির আত্মীয়রা নয়। তাহলে সাবধানবাণীটা পাহারা দিচ্ছে পরিবারের একটা বিধানকে, আর সেটাও ছিল এক বিশেষ সময়ের। ইবন যাইদ আর ইবন ইসহাক দুজনেই বলেন, পরে মিরাস আবার রক্তের সম্পর্কে ফিরিয়ে দেওয়া হয়।"
+          },
+          {
+            "en": "The other side says it is help. Ibn Jurayj: unless you assist and support each other in the religion. Ibn Ishaq: unless believer stands with believer, and not with the disbeliever, even if he is a relative. At-Tabari prefers this, and his reason is the shape of the passage. It opened in 8:72 by urging alliance and mutual support, so it should close on the same subject. The Muyassar agrees. In al-Qurtubi's account this view is the weightier, because where support is missing the turmoil follows soon after.",
+            "bn": "অন্য পক্ষ বলেন, 'তা' মানে সাহায্য। ইবন জুরাইজ: তোমরা যদি দ্বীনের ব্যাপারে একে অন্যকে সাহায্য-সহযোগিতা না করো। ইবন ইসহাক: মুমিন যদি মুমিনের পাশে না দাঁড়িয়ে কাফিরের পাশে দাঁড়ায়, সে কাফির তার আত্মীয় হলেও। তাবারী এটাই পছন্দ করেন, আর তাঁর যুক্তি আলোচনাটির গড়ন থেকে নেওয়া। ৮:৭২ আয়াতে কথা শুরু হয়েছিল মৈত্রী আর পরস্পরকে সাহায্যের তাগিদ দিয়ে, তাই শেষটাও সেই বিষয়েই হওয়ার কথা। মুয়াসসারও একমত। কুরতুবীর বিবরণে দুই মতের মধ্যে এটিই বেশি জোরালো, কারণ সাহায্য না থাকলে ফিতনা দেখা দিতে দেরি হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Or the Pledge Just Mentioned",
+          "bn": "নাকি সদ্য বলা সেই অঙ্গীকার"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records another view without naming who held it. The pronoun goes back to keeping the covenant in 8:72, where believers must help those who ask, except against a people with whom they have a treaty. Then he marks how this view differs. When mutual help is neglected, turmoil comes as its result. When the covenant is not kept, that failure is the turmoil itself. On this reading nothing further has to go wrong. A pledge broken for the sake of our own side is already the disorder.",
+            "bn": "কুরতুবী আরেকটি মত আনেন, কার মত তা না বলে। এ মতে সর্বনামটি ফিরে যায় ৮:৭২ আয়াতের অঙ্গীকার রক্ষার দিকে। সেখানে সাহায্য চাইলে মুমিনদের সাহায্য করতেই হবে, তবে এমন জাতির বিরুদ্ধে নয় যাদের সঙ্গে চুক্তি আছে। এরপর তিনি দেখিয়ে দেন মতটা কোথায় আলাদা। পরস্পরের সাহায্য ছেড়ে দিলে ফিতনা আসে তার ফল হয়ে। কিন্তু অঙ্গীকার না রাখলে সেই না-রাখাটাই ফিতনা। এভাবে পড়লে আর কিছু ঘটার অপেক্ষা থাকে না। নিজের পক্ষের খাতিরে কথা ভাঙা হলে বিশৃঙ্খলা তখনই শুরু হয়ে গেছে।"
+          },
+          {
+            "en": "Others take 'it' more widely. Ma'arif al-Qur'an ties the sentence to all the rulings just given: the bond of the Muhajirun and the Ansar, help for those who had stayed behind, on its conditions, and leaving the others' guardianship and inheritance to them. Ibn Kathir reads it as standing with the believers and keeping apart from the idolaters. As-Sa'di, speaking of loyalty and enmity between the two camps, counts the ways to fail: siding with everyone, opposing everyone, or siding with the disbelievers against the believers. The readings are set side by side here, and none is ruled out.",
+            "bn": "অন্যরা 'তা' শব্দটিকে আরও চওড়া করে নেন। মাআরিফুল কুরআন বাক্যটিকে জোড়ে সদ্য বলা সব কটি বিধানের সঙ্গে: মুহাজির-আনসারের বন্ধন, রয়ে যাওয়া মানুষদের শর্ত মেনে সাহায্য, আর অপর পক্ষের অভিভাবকত্ব ও মিরাস তাদের হাতেই ছেড়ে দেওয়া। ইবন কাসীরের পাঠে এর মানে মুমিনদের পাশে থাকা আর মুশরিকদের থেকে আলাদা থাকা। সা'দী কথা বলেন দুই শিবিরের মধ্যে মৈত্রী আর শত্রুতা নিয়ে। ব্যর্থ হওয়ার পথগুলোও তিনি গুনে দেন: সবার পক্ষ নেওয়া, সবার বিপক্ষে যাওয়া, অথবা মুমিনদের বিপক্ষে গিয়ে কাফিরদের পাশে দাঁড়ানো। পাঠগুলো এখানে পাশাপাশি রাখা হলো, কোনোটিই বাদ দেওয়া হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Turmoil, and a Great Corruption",
+          "bn": "ফিতনা, আর বড় বিপর্যয়"
+        },
+        "p": [
+          {
+            "en": "What would follow is named twice, as fitnah on the earth and as fasad kabir, a great corruption. Both expressions occur in this verse alone. At-Tabari, setting out the inheritance reading, glosses the first as a trial arising because of it and the second as acts of disobedience to Allah. For Ibn Ishaq it is truth and falsehood becoming hard to tell apart, and corruption appearing on the earth. Ibn Kathir speaks of matters growing confused and a corruption that spreads far and wide. As-Sa'di adds that many of the great acts of worship would be lost.",
+            "bn": "কী ঘটবে, তার জন্য এসেছে দুটি নাম: পৃথিবীতে ফিতনা, আর ফাসাদুন কাবীর, অর্থাৎ বড় বিপর্যয়। দুটি কথাই কুরআনে শুধু এ আয়াতে আছে। মিরাসের মতটি বোঝাতে গিয়ে তাবারী প্রথমটির অর্থ করেন এর কারণে দেখা দেওয়া বিপদ-পরীক্ষা, আর দ্বিতীয়টির অর্থ আল্লাহর নাফরমানি। ইবন ইসহাকের কাছে এটা এমন অবস্থা, যখন সত্য-মিথ্যা আলাদা করা কঠিন হয়ে যায় আর পৃথিবীতে ফাসাদ প্রকাশ পায়। ইবন কাসীর বলেন সবকিছু গুলিয়ে যাওয়ার কথা, আর এমন ফাসাদের কথা যা দূর-দূরান্তে ছড়িয়ে পড়ে। সা'দী যোগ করেন, বড় বড় অনেক ইবাদতও তখন হারিয়ে যাবে।"
+          },
+          {
+            "en": "Others name the harm more concretely. In al-Qurtubi, fitnah is the ordeal of war with the raids, exile and captivity it drags along, and the great corruption is shirk coming into the open. The Muyassar speaks of believers tried in their religion and people barred from Allah's path. Al-Baghawi is briefest: the strength of disbelief, and the weakness of Islam. The surah has used the word fitnah before, in 8:25, 8:28 and 8:39. Here, near its close, it is something the believers could let in simply by not doing their part.",
+            "bn": "অন্যরা ক্ষতিটার নাম করেন আরও স্পষ্ট করে। কুরতুবীর তাফসীরে ফিতনা হলো যুদ্ধের পরীক্ষা, আর তার সঙ্গে টেনে আনা হামলা, দেশছাড়া হওয়া আর বন্দিত্ব। বড় বিপর্যয় হলো শিরক প্রকাশ্যে মাথা তোলা। মুয়াসসার বলে, দ্বীন নিয়ে মুমিনদের পরীক্ষায় ফেলা হবে, মানুষকে আল্লাহর পথ থেকে আটকানো হবে। সবচেয়ে ছোট কথা বাগাভীর: কুফরের শক্তি, আর ইসলামের দুর্বলতা। সূরাটিতে ফিতনা শব্দ আগেও এসেছে, ৮:২৫, ৮:২৮ আর ৮:৩৯ আয়াতে। এখানে, শেষের কাছে এসে, ফিতনা এমন কিছু যা মুমিনরা নিজেদের কাজটুকু না করেই ভেতরে ঢুকতে দিতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Small Rules, a Large Warning",
+          "bn": "ছোট বিধান, বিরাট সাবধানবাণী"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an stops at the tone. A warning in words like these, it says, is not generally attached to other rulings. So why here? On the surface these are a few subsidiary rules about who supports whom and who inherits. In reality, it answers, they are basic principles of equity and justice, and public peace rests on them. It hears a hint in the wording as well: these rulings have a power of their own to hold disorder and corruption back. The warning is as large as the thing the rules protect.",
+            "bn": "মাআরিফুল কুরআন থামে কথার সুরে এসে। তার মতে, এমন ভাষার সাবধানবাণী সাধারণত অন্য বিধানের সঙ্গে জুড়ে দেওয়া হয় না। তাহলে এখানে কেন? উপর থেকে দেখলে এগুলো খুঁটিনাটি কয়েকটা বিধান: কে কার পাশে দাঁড়াবে, কে কার ওয়ারিশ হবে। তার উত্তর, আসলে এগুলো ইনসাফ আর ন্যায়বিচারের মূলনীতি, জনজীবনের শান্তি এর উপর দাঁড়িয়ে আছে। কথার ভেতরে সে একটা ইশারাও পায়: বিশৃঙ্খলা আর ফাসাদ ঠেকিয়ে রাখার শক্তি এসব বিধানের নিজের মধ্যেই আছে। বিধানগুলো যা আগলে রাখে তা যত বড়, সাবধানবাণীও তত বড়।"
+          },
+          {
+            "en": "It gives two examples, and both set a limit on partisanship. The bond of religion, it says, outranks even the bond of blood, and yet the terms of a treaty come before it: they may not be broken in the heat of partisanship. And since the disbelievers were guardians and heirs of each other, their own rules on inheritance, on raising their orphans and on marrying off their daughters were to be left to them. Loyalty to our own, on this account, stops at two doors: a promise made to others, and the family life of others.",
+            "bn": "দুটি উদাহরণ সে দেয়, আর দুটিই লাগাম টানে দলাদলির। তার কথায়, দ্বীনের বন্ধন রক্তের বন্ধনেরও উপরে। তবু চুক্তির শর্ত তারও আগে, দলীয় আবেগের উত্তাপে তা ভাঙা চলে না। আর কাফিররা যেহেতু একে অন্যের অভিভাবক ও ওয়ারিশ, তাই মিরাস, এতিম সন্তানের লালনপালন আর মেয়েদের বিয়ের ব্যাপারে তাদের নিজেদের নিয়ম তাদের হাতেই থাকবে। এ ব্যাখ্যায় নিজের মানুষের প্রতি আনুগত্য দুটি দরজার সামনে এসে থামে: অন্যকে দেওয়া কথা, আর অন্যের পারিবারিক জীবন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Narrations Placed Beside It",
+          "bn": "আয়াতের পাশে রাখা দুটি বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir brings a hadith on inheritance here. In Sahih al-Bukhari (6764), Usamah ibn Zayd (RA) narrates that the Prophet ﷺ said, \"A Muslim cannot be the heir of a disbeliever, nor can a disbeliever be the heir of a Muslim.\" Sahih Muslim (1614) has it from him too. Its subject is inheritance, so it belongs beside that reading above. It is reported here as Ibn Kathir brings it, and this article gives no ruling on anyone's estate. The narration itself does not mention our verse. Ibn Kathir also notes a wording from al-Hakim in which the verse is recited after the statement; it is only mentioned here.",
+            "bn": "ইবন কাসীর এখানে মিরাস নিয়ে একটি হাদীস আনেন। সহীহ বুখারীতে (৬৭৬৪) উসামা ইবন যাইদ (রাঃ) বর্ণনা করেন, নবী ﷺ বলেছেন, \"মুসলিম কাফিরের ওয়ারিশ হয় না, আর কাফিরও মুসলিমের ওয়ারিশ হয় না।\" (আমাদের অনুবাদ) সহীহ মুসলিমেও (১৬১৪) এটি তাঁর থেকেই এসেছে। এর বিষয় মিরাস, তাই এর জায়গা উপরে বলা সেই পাঠটির পাশে। ইবন কাসীর যেভাবে এনেছেন, এখানে সেভাবেই জানানো হলো। কারও সম্পত্তি নিয়ে এ লেখা কোনো বিধান দেয় না। এ বর্ণনায় আমাদের আয়াতের কোনো উল্লেখ নেই। ইবন কাসীর হাকিমের আনা আরেকটি পাঠের কথাও বলেন, যেখানে কথাটির পরে আয়াতটি তিলাওয়াত করা হয়েছে। এখানে তার শুধু উল্লেখ রইল।"
+          },
+          {
+            "en": "The second narration belongs to another subject. Al-Qurtubi and Ibn Kathir both set beside this verse a report from Abu Hatim al-Muzani (RA), which at-Tirmidhi (1085) records. It concerns accepting a man in marriage, and its warning echoes the wording of our verse, which would explain its place here. At-Tirmidhi grades it hasan gharib. For that reason only its topic is mentioned, and nothing in this article rests on it. Neither narration is given as the occasion on which the verse came down.",
+            "bn": "দ্বিতীয় বর্ণনাটির বিষয় আলাদা। কুরতুবী ও ইবন কাসীর দুজনেই এ আয়াতের পাশে রাখেন আবূ হাতিম আল-মুযানী (রাঃ)-এর একটি বর্ণনা, যা তিরমিযী (১০৮৫) এনেছেন। তার বিষয় বিয়ের প্রস্তাব গ্রহণ করা। এর সাবধানবাণীতে আমাদের আয়াতের ভাষার প্রতিধ্বনি আছে, সম্ভবত সে কারণেই এটি এখানে জায়গা পেয়েছে। তিরমিযী একে হাসান গরীব বলেছেন। তাই এখানে শুধু বিষয়টুকু বলা হলো, এ লেখার কোনো কথা এর উপর দাঁড়িয়ে নেই। দুটি বর্ণনার কোনোটিকেই আয়াত নাযিলের উপলক্ষ বলা হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Camps of That Hour",
+          "bn": "সেই সময়ের দুই শিবির"
+        },
+        "p": [
+          {
+            "en": "These words were spoken of two sides in the Prophet's ﷺ own time: the Muhajirun and the Ansar, and the people who opposed them, while emigration and treaties were still being settled. The verse describes what it describes. It licenses nothing against any living person or community, and it is no ground for suspecting a neighbour, a colleague or a relative over their faith. This article draws from it no ruling for present-day affairs. The other side stands in 60:8, where Allah does not forbid kindness and justice towards those who have not fought the believers over religion or driven them from their homes.",
+            "bn": "কথাগুলো বলা হয়েছে নবী ﷺ-এর নিজের সময়ের দুই পক্ষ নিয়ে: একদিকে মুহাজির ও আনসার, অন্যদিকে তাঁদের বিরোধীরা। হিজরত আর চুক্তির বিষয়গুলো তখনো গুছিয়ে আসছে। আয়াতটি যা বর্ণনা করে, সেটুকুই বর্ণনা করে। কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এটি দেয় না। ধর্মের কারণে প্রতিবেশী, সহকর্মী বা আত্মীয়কে সন্দেহ করার অজুহাতও এটি নয়। আজকের কোনো বিষয়ে এ লেখা এখান থেকে কোনো বিধান টানে না। অন্য দিকটা আছে ৬০:৮ আয়াতে। যারা দ্বীনের কারণে মুমিনদের সঙ্গে লড়েনি, ঘরবাড়ি থেকেও তাড়ায়নি, তাদের সঙ্গে সদয় ও ন্যায্য আচরণ করতে আল্লাহ নিষেধ করেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Nobody Did Their Part",
+          "bn": "যেখানে কেউ নিজের কাজটা করেনি"
+        },
+        "p": [
+          {
+            "en": "On most of these readings, the turmoil begins with something left undone. The verse does not say 'if you do wrong'. It says 'if you do not do it'. Families know how this works. A mother falls ill, and each of her children is sure that another has gone to see her. Two brothers stop speaking, and everyone who could have said a word decides it is not his place. Nobody did anything, and that was the trouble.",
+            "bn": "বেশির ভাগ পাঠেই ফিতনার শুরু হয় ফেলে রাখা কোনো কাজ থেকে। আয়াত বলেনি 'তোমরা যদি অন্যায় করো'। বলেছে 'তোমরা যদি তা না করো'। ব্যাপারটা কেমন, পরিবারগুলো তা ভালো করেই জানে। মা অসুস্থ, আর প্রত্যেক সন্তান নিশ্চিত যে অন্য কেউ তাঁকে দেখে এসেছে। দুই ভাইয়ের কথা বন্ধ, আর যারা একটা কথা বলতে পারত তারা সবাই ভাবল, এটা আমার বলার বিষয় নয়। কেউ কিছুই করেনি, আর গোলমালটা সেখানেই।"
+          },
+          {
+            "en": "Qatada, in at-Tabari, describes a man who settled between the Muslims and the idolaters and said: if these win I am with them, and if those win I am with them. Allah refused them that, Qatada says. The small version is familiar: waiting to see how a quarrel ends before saying what we thought was right all along. So two questions to carry. What was given to me to do this week, and am I telling myself that someone else will do it? And when I do stand by my own, have I kept my word to everyone else?",
+            "bn": "তাবারীতে কাতাদা এমন এক লোকের কথা বলেন, যে মুসলিম আর মুশরিকদের মাঝখানে বাস করত আর বলত: এরা জিতলে আমি এদের সঙ্গে, ওরা জিতলে আমি ওদের সঙ্গে। কাতাদা বলেন, আল্লাহ তাদের এই পথ মেনে নেননি। এর ছোট রূপটা আমাদের চেনা। যা শুরু থেকেই ঠিক মনে হচ্ছিল, ঝগড়া কোন দিকে গড়ায় তা দেখার আগে আমরা সেটা মুখে আনি না। তাই সঙ্গে রাখার মতো দুটি প্রশ্ন। এ সপ্তাহে আমার ভাগে কোন কাজটা ছিল, আর আমি কি নিজেকে বোঝাচ্ছি যে অন্য কেউ করে দেবে? আর নিজের মানুষের পাশে যখন দাঁড়াই, বাকি সবার কাছে দেওয়া কথা কি রেখেছি?"
+          }
+        ]
+      }
+    ]
+  },
   "8:74": {
     "sections": [
       {

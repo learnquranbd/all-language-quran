@@ -61613,6 +61613,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The Messenger ﷺ was sent to all people, and so to you: believe in the One who sent him, and let that belief show in the way you follow him.",
     "lessonBn": "রাসূল ﷺ সব মানুষের কাছে প্রেরিত, তাই আপনার কাছেও। যিনি তাঁকে পাঠিয়েছেন তাঁর উপর ঈমান আনুন, আর সেই ঈমান যেন তাঁর অনুসরণে দেখা যায়।"
+  },
+  "8:73": {
+    "reflectionEn": "Some harm is done by nobody in particular. A duty everyone agreed on is left for somebody else, and trouble grows in the gap. The believers of Madinah had just been told to stand by one another, to answer a true call for help, and to keep a pledge even then. This verse looks across at the people who opposed them, who had no difficulty backing each other, and then warns: if you do not do it, there will be turmoil on the earth and a great corruption. The warning is not about a wicked deed. It is about a good one left undone. So I look at my own side of things. Who was counting on me, what had I promised, and what grew where I should have been?",
+    "reflectionBn": "কিছু ক্ষতি কেউ আলাদা করে করে না। যে দায়িত্ব সবাই মেনে নিয়েছিল, প্রত্যেকে তা অন্যের জন্য ফেলে রাখে, আর সেই ফাঁকেই গোলমাল বাড়ে। মদীনার মুমিনদের সদ্য বলা হয়েছে একে অন্যের পাশে দাঁড়াতে, সাহায্যের সত্যিকারের ডাকে সাড়া দিতে, আর তখনো দেওয়া কথা রাখতে। এ আয়াত তাকায় ওপারের মানুষদের দিকে, যারা তাদের বিরোধিতা করছিল। একে অন্যের পাশে দাঁড়াতে তাদের কোনো অসুবিধা হয়নি। তারপর আসে সাবধানবাণী: তোমরা যদি তা না করো, তবে পৃথিবীতে ফিতনা আর বড় বিপর্যয় দেখা দেবে। সাবধান করা হচ্ছে কোনো মন্দ কাজ নিয়ে নয়, একটা ভালো কাজ ফেলে রাখা নিয়ে। তাই আমি নিজের দিকটা দেখি। কে আমার উপর ভরসা করে ছিল, আমি কী কথা দিয়েছিলাম, আর যেখানে আমার থাকার কথা ছিল সেখানে কী গজিয়ে উঠেছে?",
+    "pointsEn": [
+      "Which duty am I leaving tonight because I assume somebody else has already picked it up?",
+      "Where am I waiting to see who comes out ahead before I say what I believe is right?",
+      "Who shares my faith and lives close to me, yet would not think of calling me in a hard week?",
+      "What small disorder in my home began with something I did not do, and can I still do it?",
+      "When I help my own people, whose trust or whose rights do I step over on the way?"
+    ],
+    "pointsBn": [
+      "আজ রাতে কোন দায়িত্বটা আমি ফেলে রাখছি এই ভেবে যে অন্য কেউ নিশ্চয়ই তা কাঁধে নিয়েছে?",
+      "কোথায় আমি অপেক্ষা করছি কে জেতে তা দেখার জন্য, তারপর বলব কোনটাকে আমি ঠিক মনে করি?",
+      "কে আমার মতোই ঈমান রাখে, আমার কাছেই থাকে, অথচ কঠিন সময়ে আমাকে ডাকার কথা তার মাথায়ও আসবে না?",
+      "আমার ঘরের কোন ছোট অশান্তির শুরু আমার না-করা কোনো কাজ থেকে? কাজটা কি এখনো করা যায়?",
+      "নিজের মানুষকে সাহায্য করতে গিয়ে পথে আমি কার আস্থা বা কার হক মাড়িয়ে যাই?"
+    ],
+    "lessonEn": "Trouble also grows out of what good people leave undone: do the part that was given to you, stand by those who count on you, and keep your word while you do it.",
+    "lessonBn": "ভালো মানুষেরা যা ফেলে রাখে, তা থেকেও বিপর্যয় জন্মায়। আপনার ভাগের কাজটুকু করুন, যারা আপনার উপর ভরসা করে তাদের পাশে দাঁড়ান, আর তা করতে গিয়ে নিজের দেওয়া কথাও রাখুন।"
   }
 };
 
