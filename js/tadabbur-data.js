@@ -58593,6 +58593,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Keep calling people to good, and be the first person you call: let every piece of advice pass through your own life before it reaches someone else's.",
     "lessonBn": "মানুষকে ভালোর দিকে ডাকা ছাড়বেন না, তবে সবার আগে ডাকুন নিজেকে; যে উপদেশ অন্যকে দেবেন, তা আগে নিজের জীবন ঘুরে আসুক।"
+  },
+  "2:80": {
+    "reflectionEn": "Some people had settled the matter for themselves: the Fire might touch them, but only for a few counted days. The answer is a question. Did Allah promise you this? If He did, His promise never fails. If He did not, you are speaking about Him without knowing. The trouble was not that they hoped. They had made up a sentence, then rested on it while they went on doing wrong. I have sentences like that too. It is only a small thing. Someone like me will be fine. None of them came from Allah; I keep them because they let me sleep. His real promises are better than mine, and they ask something of me: faith, obedience, turning back. Which am I leaning on tonight?",
+    "reflectionBn": "কিছু লোক ব্যাপারটা নিজেরাই মিটিয়ে ফেলেছিল: আগুন ছুঁলেও ছোঁবে গোনা কয়েক দিন। জবাব এল প্রশ্ন হয়ে। আল্লাহ কি তোমাদের এ কথা দিয়েছেন? দিয়ে থাকলে তাঁর কথা কখনো ভাঙে না। না দিয়ে থাকলে তোমরা না জেনেই তাঁর নামে কথা বলছ। আশা করাটা দোষ ছিল না। তারা নিজেরা একটা কথা বানিয়েছিল, তারপর তার উপর নিশ্চিন্ত হয়ে অন্যায় করেই যাচ্ছিল। এমন কথা আমারও আছে। এ তো সামান্য ব্যাপার। আমার মতো মানুষের কিছু হবে না। এর একটাও আল্লাহর কাছ থেকে আসেনি। তবু আঁকড়ে থাকি, কারণ এতে ঘুমটা ভালো হয়। তাঁর সত্যিকারের ওয়াদা আমার বানানো কথার চেয়ে অনেক ভালো, আর তা আমার কাছে কিছু চায়ও: ঈমান, আনুগত্য, ফিরে আসা। আজ রাতে আমি কোনটার উপর ভর দিয়ে আছি?",
+    "pointsEn": [
+      "Which comforting line about my own end do I repeat, and could I say where Allah promised it?",
+      "What wrong do I keep going because I have already decided how little it will cost me?",
+      "When did I last say 'Allah will surely' or 'Allah would never' about something I do not actually know?",
+      "Which real promise of Allah do I know well enough to lean on, and what does it ask me to do this week?",
+      "When someone tells me they are worried about a sin, do I offer them what Allah has said, or only what sounds soothing?"
+    ],
+    "pointsBn": [
+      "নিজের পরিণাম নিয়ে কোন সান্ত্বনার কথাটা আমি বারবার বলি? আল্লাহ কোথায় সে ওয়াদা করেছেন, তা কি দেখাতে পারব?",
+      "কোন অন্যায়টা চালিয়ে যাচ্ছি, কারণ আগেই ধরে নিয়েছি এর দাম সামান্য?",
+      "'আল্লাহ নিশ্চয়ই করবেন' বা 'আল্লাহ কখনো এমন করবেন না', না জেনে এমন কথা শেষ কবে বলেছি?",
+      "আল্লাহর কোন সত্যিকারের ওয়াদা আমি এত ভালো করে জানি যে তার উপর ভর দেওয়া যায়? এ সপ্তাহে সে ওয়াদা আমার কাছে কী চায়?",
+      "কেউ যখন কোনো গুনাহ নিয়ে দুশ্চিন্তার কথা বলে, আমি কি তাকে আল্লাহর কথা শোনাই, নাকি শুধু যা শুনতে আরাম লাগে তা-ই বলি?"
+    ],
+    "lessonEn": "Lean on what Allah has promised, not on a comfort you worked out for yourself; a false sense of safety only lets the wrong go on.",
+    "lessonBn": "আল্লাহ যা ওয়াদা করেছেন তার উপর ভর দিন, নিজের বানানো সান্ত্বনার উপর নয়। মিথ্যা নিশ্চিন্তি শুধু অন্যায়টাকেই চলতে দেয়।"
   }
 };
 

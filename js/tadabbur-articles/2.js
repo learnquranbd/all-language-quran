@@ -4835,6 +4835,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:80": {
+    "sections": [
+      {
+        "h": {
+          "en": "Harm Done, Safety Assumed",
+          "bn": "অন্যায়ও চলছে, নিশ্চিন্তও আছে"
+        },
+        "p": [
+          {
+            "en": "Wa-qalu lan tamassana an-naru illa ayyaman ma'dudah: and they say, the Fire will never touch us except for numbered days. Then comes the reply the Prophet ﷺ is told to give: have you taken a covenant with Allah, for Allah will never break His covenant, or do you say about Allah what you do not know? The verse before it, 2:79, warned those who wrote with their own hands and said, this is from Allah. Here the invention is not a page but a sentence, and its subject is their own end.",
+            "bn": "ওয়া কালূ লান তামাসসানান নারু ইল্লা আইয়ামাম মা'দূদাহ: তারা বলে, গোনা কয়েক দিন ছাড়া আগুন আমাদের কখনো ছোঁবে না। নবী ﷺ-কে তখন যে জবাব দিতে বলা হলো, তা এই: তোমরা কি আল্লাহর কাছ থেকে কোনো অঙ্গীকার নিয়েছ? তাহলে তো আল্লাহ তাঁর অঙ্গীকার কখনো ভাঙবেন না। নাকি আল্লাহর নামে এমন কথা বলছ, যা তোমরা জানো না? আগের আয়াত, ২:৭৯, সতর্ক করেছিল তাদের, যারা নিজ হাতে লিখে বলত, এ আল্লাহর কাছ থেকে এসেছে। এখানে বানানো জিনিসটা কোনো লেখা পাতা নয়, মুখের কথা। আর কথাটা তাদের নিজেদেরই পরিণাম নিয়ে।"
+          },
+          {
+            "en": "As-Sa'di reads the verse as the second half of a contrast. Allah mentioned their ugly deeds, he says, and then mentioned that alongside them they vouch for their own purity, and testify that they will be saved from His punishment and win His reward. So they joined two things: doing wrong and feeling safe. That pairing is what the verse puts to the question. It does not ask them how long the Fire will last. It asks where they got their safety from.",
+            "bn": "সা'দী আয়াতটিকে পড়েন এক বৈপরীত্যের দ্বিতীয় অংশ হিসেবে। তিনি বলেন, আল্লাহ আগে তাদের মন্দ কাজগুলোর কথা বলেছেন। তারপর বলেছেন, এসবের সঙ্গে তারা নিজেদের পবিত্র বলেও দাবি করে, আর সাক্ষ্য দেয় যে তারা তাঁর শাস্তি থেকে বাঁচবে, তাঁর পুরস্কারও পাবে। দুটি জিনিস তারা এভাবে এক করে ফেলেছে: অন্যায় করা আর নিশ্চিন্ত থাকা। আয়াত প্রশ্ন তোলে ঠিক এই জোড়াটা নিয়েই। আগুন কত দিন থাকবে, সে কথা জিজ্ঞেস করে না। জিজ্ঞেস করে, এই নিশ্চিন্তি তোমরা পেলে কোথায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tamassana, Ma'dudah, and the Count",
+          "bn": "ছোঁয়া, গোনা দিন, আর হিসাব"
+        },
+        "p": [
+          {
+            "en": "Tamassana, touch us, at-Tabari unfolds as two claims: the Fire will not meet our bodies, and we will not enter it. Why numbered, when no number is given? He answers that Allah was reporting the words of people who knew the figure they had fixed for their stay, so the figure was left out. As-Sa'di takes it as few, days to be counted on the fingers. Al-Baghawi has a measured amount, after which the punishment leaves us and bliss follows it. A fixed term, a short stay, and a way out at its end.",
+            "bn": "তামাসসানা, অর্থাৎ আমাদের ছোঁবে। তাবারী এর ভেতরে দুটি দাবি দেখেন: আগুন আমাদের শরীরে লাগবে না, আর আমরা তাতে ঢুকবও না। সংখ্যা বলা নেই, তবু দিনগুলো গোনা কেন? তাঁর উত্তর, আল্লাহ এমন লোকদের কথা জানাচ্ছেন যারা নিজেদের ঠিক করা মেয়াদটা জানত, তাই সংখ্যাটা আর বলা হয়নি। সা'দীর কাছে এর মানে অল্প, আঙুলে গুনে ফেলার মতো। বাগাভীর কাছে মাপা এক পরিমাণ, যার পর শাস্তি সরে যাবে, আর তার জায়গায় আসবে সুখ। তাহলে এতে আছে বাঁধা মেয়াদ, সেটাও ছোট, আর শেষে বেরোনোর পথ।"
+          },
+          {
+            "en": "Al-Qurtubi brings the phrase into a legal discussion on another subject. Some jurists had argued that ayyam, days, is said only of three to ten. He answers from the Quran itself: in the verses on fasting, numbered days means the whole month (2:184), and here, he says, it means forty days. The words alone, then, do not tell the reader how long the speakers had in mind. For that the commentators turned to reports, and the reports do not agree.",
+            "bn": "কুরতুবী কথাটা কাজে লাগান অন্য এক বিষয়ের ফিকহি আলোচনায়। কিছু ফকীহ যুক্তি দিয়েছিলেন, আইয়াম, অর্থাৎ দিনগুলো, বলা হয় কেবল ৩ থেকে ১০ পর্যন্ত। কুরতুবী জবাব দেন কুরআন থেকেই। রোযার আয়াতে গোনা কয়েক দিন মানে পুরো মাস (২:১৮৪), আর তাঁর মতে এখানে এর মানে চল্লিশ দিন। তাই শুধু শব্দ দেখে পাঠক বুঝতে পারেন না, তারা কত দিনের কথা ভাবছিল। সে জন্য তাফসীরকারেরা গেছেন বর্ণনার কাছে। আর বর্ণনাগুলো একমত নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Forty, Seven, or a Journey",
+          "bn": "চল্লিশ, সাত, না এক সফর"
+        },
+        "p": [
+          {
+            "en": "One answer is forty. At-Tabari relays it from Ibn Abbas (RA), through ad-Dahhak and by another chain, and from as-Suddi, Abu al-'Aliyah and others. Several of these reports tie the number to the days of the calf, and al-Baghawi credits that to Qatadah and 'Ata'. As-Suddi adds what they expected: the Fire consumes our sins and cleanses us, and then a caller has us brought out. Abu al-'Aliyah adds an oath: our Lord reproached us and swore to punish us forty nights, and then He will let us out.",
+            "bn": "একটা উত্তর চল্লিশ। তাবারী এটি আনেন ইবন আব্বাস (রাঃ) থেকে, যাহহাকের সূত্রে এবং আরেক সূত্রেও। আনেন সুদ্দী, আবুল আলিয়া ও আরও কয়েকজন থেকেও। এর কয়েকটি বর্ণনা সংখ্যাটাকে জুড়ে দেয় বাছুর পূজার দিনগুলোর সঙ্গে। বাগাভী এ ব্যাখ্যা উল্লেখ করেন কাতাদা ও আতার নামে। তারা কী আশা করত, সুদ্দী তা-ও জানান: আগুন আমাদের গুনাহ খেয়ে আমাদের সাফ করে দেবে, তারপর এক ঘোষণাকারীর ডাকে আমাদের বের করে আনা হবে। আবুল আলিয়ার বর্ণনায় আছে এক কসমের কথা: আমাদের রব আমাদের উপর অসন্তুষ্ট হয়ে কসম করেছেন, চল্লিশ রাত শাস্তি দেবেন, তারপর বের করে আনবেন।"
+          },
+          {
+            "en": "Another answer is seven. Through Ibn Ishaq, at-Tabari relays from Ibn Abbas that they used to say the world lasts seven thousand years, and people are punished one day for each thousand, so it is seven days and then the punishment stops. Mujahid says the same. A further account from Ibn Abbas measures distance: they claimed to have found in the Torah that Hell is forty years' journey from end to end, as far as the tree of Zaqqum, and said that when the term ran out Hell would be gone.",
+            "bn": "আরেক উত্তর সাত। ইবন ইসহাকের সূত্রে তাবারী ইবন আব্বাস থেকে আনেন, তারা বলত দুনিয়ার আয়ু ৭,০০০ বছর, আর প্রতি হাজার বছরের জন্য মানুষ শাস্তি পাবে এক দিন করে। তাহলে মোটে সাতটি দিন, তারপর শাস্তি শেষ। মুজাহিদও একই কথা বলেন। ইবন আব্বাস থেকে আসা আরেক বর্ণনায় হিসাবটা দূরত্বের। তাদের দাবি ছিল, তাওরাতে তারা পেয়েছে যে জাহান্নামের এক প্রান্ত থেকে আরেক প্রান্ত চল্লিশ বছরের পথ, যাক্কুম গাছ পর্যন্ত। মেয়াদ ফুরোলে জাহান্নামও থাকবে না।"
+          },
+          {
+            "en": "At-Tabari sets forty and seven side by side on this verse and chooses neither. The parallel sentence in 3:24 shows how open the matter stayed: there his own paraphrase says forty days, while Ibn Kathir's says seven. The Quran leaves the figure unsaid, and its reply does not correct anyone's arithmetic. Whether the number was forty or seven, it needed a promise behind it, and that is where the verse presses.",
+            "bn": "এ আয়াতে তাবারী চল্লিশ আর সাত দুটোই পাশাপাশি রাখেন, কোনোটা বেছে নেন না। বিষয়টা যে খোলাই থেকে গেছে, তা বোঝা যায় ৩:২৪ আয়াতের একই রকম কথায়। সেখানে তাবারীর নিজের ব্যাখ্যায় আছে চল্লিশ দিন, আর ইবন কাসীরের ব্যাখ্যায় সাতটি দিন। কুরআন সংখ্যাটা বলেনি, আর জবাবেও কারও অঙ্ক শুধরে দেয়নি। সংখ্যা চল্লিশ হোক বা সাত, তার পেছনে একটা প্রতিশ্রুতি থাকা দরকার ছিল। আয়াতের চাপ পড়ে সেখানেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reports of an Argument",
+          "bn": "এক তর্কের কয়েকটি বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi says the occasion of the verse is disputed. In Ibn Ishaq's report from Ibn Abbas, the Prophet ﷺ came to Madinah while Jews were saying this, and the verse came down about it. 'Ikrimah and Ibn Zayd describe an argument with the Prophet ﷺ himself, in which the speakers added that others would follow them into the Fire. Both reports carry words of his in reply. The commentators who relay them here give no grading, and the words were not confirmed in a collection, so they are only mentioned.",
+            "bn": "কুরতুবী বলেন, আয়াতটি কোন ঘটনায় নাযিল হয়েছে তা নিয়ে মতভেদ আছে। ইবন ইসহাক ইবন আব্বাস থেকে যে বর্ণনা এনেছেন, তাতে নবী ﷺ মদীনায় আসেন, তখন ইহুদিরা এ কথা বলছিল, আর এ নিয়েই আয়াত নাযিল হয়। ইকরিমা ও ইবন যায়দ বলেন খোদ নবী ﷺ-এর সঙ্গে এক তর্কের কথা। সেখানে তারা আরও বলেছিল, তাদের পরে অন্যরা আগুনে যাবে। দুই বর্ণনাতেই জবাবে নবী ﷺ-এর কিছু কথা আছে। যে তাফসীরকারেরা এগুলো এনেছেন, তাঁরা এখানে কোনো মান বলেননি। কোনো হাদীসগ্রন্থেও কথাগুলো মিলিয়ে দেখা যায়নি। তাই শুধু উল্লেখটুকুই থাকল।"
+          },
+          {
+            "en": "Ibn Kathir also brings, from Ibn Marduwayh, Abu Hurayrah's (RA) account of a conversation at Khaybar, and notes that Ahmad, al-Bukhari and an-Nasa'i recorded it similarly. It is in al-Bukhari's Sahih (3169), and in it some of those present voice the claim of a short stay in the Fire. Nothing in the account says that the verse came down about it. It shows that the claim was spoken aloud, and this article takes nothing more from it.",
+            "bn": "ইবন কাসীর ইবন মারদুওয়াইহ থেকে আবূ হুরায়রা (রাঃ)-এর একটি বর্ণনাও আনেন, খাইবারের এক কথোপকথন নিয়ে। তিনি জানান, আহমাদ, বুখারী ও নাসায়ীও কাছাকাছি ভাষায় এটি বর্ণনা করেছেন। বুখারীর সহীহ গ্রন্থে তা আছে (৩১৬৯)। সেখানে উপস্থিত কয়েকজনের মুখে আগুনে অল্প দিন থাকার দাবিটা শোনা যায়। এ আয়াত সে ঘটনায় নাযিল হয়েছে, এমন কথা বর্ণনায় নেই। দাবিটা যে সত্যিই মুখে উচ্চারিত হয়েছিল, বর্ণনা থেকে এটুকু জানা যায়। এ লেখাও এর বেশি কিছু সেখান থেকে নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Possibilities, No Third",
+          "bn": "দুই সম্ভাবনা, তৃতীয়টা নেই"
+        },
+        "p": [
+          {
+            "en": "The answer comes as a question. At-Tabari paraphrases: have you taken from Allah a pledge for what you say, for Allah does not break His pledge or change His promise? Or do you say what is false about Allah, out of ignorance and boldness against Him? Qatadah, in at-Tabari, turns it into a summons: do you have an argument and a proof for this? Then bring your argument and your proof.",
+            "bn": "জবাবটা এসেছে প্রশ্ন হয়ে। তাবারীর ভাষায়: তোমরা যা বলছ, তার জন্য কি আল্লাহর কাছ থেকে কোনো পাকা কথা নিয়েছ? তাহলে আল্লাহ তো তাঁর কথা ভাঙেন না, ওয়াদাও বদলান না। নাকি না জেনে, দুঃসাহস করে আল্লাহর নামে মিথ্যা বলছ? তাবারীর বর্ণনায় কাতাদা একে বানিয়ে দেন এক তলব: এ কথার পক্ষে তোমাদের কোনো যুক্তি, কোনো প্রমাণ আছে? থাকলে সেই যুক্তি আর প্রমাণ নিয়ে এসো।"
+          },
+          {
+            "en": "As-Sa'di finds a strict logic here. The truth of their claim hangs on one of two things, he says, with no third: either they have taken a covenant with Allah, and the claim is sound, or they are attributing to Him what He did not say, and it is false. Ibn Kathir says which. Had there been such a covenant, He would not break it, but it never happened. He reads am, or, as bal, rather: rather, you say about Allah what you do not know. Al-Qurtubi calls these words rebuke and reproach.",
+            "bn": "সা'দী এখানে আঁটসাঁট এক যুক্তি দেখেন। তিনি বলেন, তাদের দাবি সত্য কি না, তা ঝুলছে দুটি জিনিসের একটার উপর, তৃতীয় কিছু নেই। হয় তারা আল্লাহর কাছ থেকে অঙ্গীকার নিয়েছে, তাহলে দাবি ঠিক। নয়তো আল্লাহ যা বলেননি তা তাঁর নামে চালাচ্ছে, তাহলে দাবি মিথ্যা। কোনটা, তা বলে দেন ইবন কাসীর। এমন অঙ্গীকার হয়ে থাকলে আল্লাহ তা ভাঙতেন না, কিন্তু তা হয়ইনি। তিনি আম, অর্থাৎ নাকি, শব্দটাকে পড়েন বাল অর্থে: বরং তোমরা আল্লাহর নামে এমন কথা বলছ যা জানো না। কুরতুবীর মতে এ কথাগুলো ধমক ও তিরস্কার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Would Have Counted",
+          "bn": "কোন অঙ্গীকারে কাজ হতো"
+        },
+        "p": [
+          {
+            "en": "Which covenant does the question mean? One reading keeps to their claim. Mujahid: a firm pledge from Allah that it is as you say. Al-Baghawi: a pledge that He will not punish you beyond this term. Another looks to what Allah has truly promised. Ibn Abbas, through ad-Dahhak: have you said there is no god but Allah, associating nothing with Him? If you have, then hope by it. Al-Baghawi relays this sense from Ibn Mas'ud (RA), who pointed to 19:87, whoever has taken a covenant with the Most Merciful.",
+            "bn": "প্রশ্নে কোন অঙ্গীকারের কথা বলা হচ্ছে? একটা ব্যাখ্যা থাকে তাদের দাবির ভেতরেই। মুজাহিদ: আল্লাহর কাছ থেকে এমন পাকা কথা যে ব্যাপারটা তোমরা যেমন বলছ তেমনই। বাগাভী: এমন পাকা কথা যে এ মেয়াদের বেশি তিনি তোমাদের শাস্তি দেবেন না। আরেক ব্যাখ্যা তাকায় আল্লাহ সত্যিই যা ওয়াদা করেছেন তার দিকে। যাহহাকের সূত্রে ইবন আব্বাস: তোমরা কি লা ইলাহা ইল্লাল্লাহ বলেছ, তাঁর সঙ্গে কিছু শরিক না করে? বলে থাকলে তার ভরসায় আশা রাখো। বাগাভী এই অর্থ আনেন ইবন মাসউদ (রাঃ) থেকেও। তিনি দেখিয়েছেন ১৯:৮৭ আয়াত, যে দয়াময়ের কাছ থেকে অঙ্গীকার নিয়েছে।"
+          },
+          {
+            "en": "Al-Qurtubi allows both: did you send ahead good deeds, believing and obeying, or did you learn this by revelation? At-Tabari says the early wordings differ and their meanings agree: part of Allah's pledge to His servants is that whoever believes in Him and obeys His command, He saves from His Fire on the Day of Resurrection. The covenant is treated at length at 19:87, and the same question, put to one man, at 19:78.",
+            "bn": "কুরতুবী দুটোরই জায়গা রাখেন: তোমরা কি ঈমান এনে, আনুগত্য করে নেক আমল আগে পাঠিয়েছ, নাকি ওহীর মাধ্যমে এ কথা জেনেছ? তাবারী বলেন, আগের যুগের মতগুলোর ভাষা আলাদা, অর্থ এক। আল্লাহ বান্দাদের যে অঙ্গীকার দিয়েছেন, তার মধ্যে এটাও আছে: যে তাঁর উপর ঈমান আনে আর তাঁর আদেশ মানে, কিয়ামতের দিন তিনি তাকে তাঁর আগুন থেকে বাঁচাবেন। অঙ্গীকার নিয়ে বিস্তারিত আলোচনা আছে ১৯:৮৭ আয়াতের লেখায়। আর একই প্রশ্ন একজন মানুষকে করা হয়েছে ১৯:৭৮ আয়াতে।"
+          },
+          {
+            "en": "A hadith not attached to this verse speaks of such a promise. Al-Bukhari records (2856) that the Prophet ﷺ told Mu'adh (RA) of a right the servants have over Allah: that He not punish whoever associates nothing with Him. Mu'adh asked whether to give people the good news, and was told not to, lest they rely on it. The full wording is quoted at 4:36. There the promise is real, and still it comes with a caution about leaning on it. Here there was the leaning, without the promise.",
+            "bn": "এমন এক প্রতিশ্রুতির কথা একটি হাদীসে আছে, যা এ আয়াতের সঙ্গে জোড়া নয়। বুখারী বর্ণনা করেন (২৮৫৬), নবী ﷺ মুআয (রাঃ)-কে জানান, আল্লাহর উপর বান্দাদের একটা হক আছে: যে তাঁর সঙ্গে কিছু শরিক করে না, তাকে তিনি শাস্তি দেবেন না। মুআয জানতে চান, মানুষকে সুসংবাদটা দেবেন কি না। তাঁকে মানা করা হয়, পাছে লোকে এর ভরসায় বসে থাকে। পুরো বর্ণনা আছে ৪:৩৬ আয়াতের লেখায়। সেখানে প্রতিশ্রুতি সত্যি, তবু ভরসা করে বসে থাকার ব্যাপারে সাবধান করা হয়েছে। আর এখানে ভরসা ছিল, প্রতিশ্রুতিটাই ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Comes Out, and Why",
+          "bn": "কে বেরোয়, কেন বেরোয়"
+        },
+        "p": [
+          {
+            "en": "That someone may be punished and then released is not what the verse rejects. Ma'arif al-Qur'an calls it a principle common to all the revealed laws: a believer who sins may be punished for a time, according to his sins, but because he has faith he is not left in Hell forever. The error it finds lies in who was claiming this. They counted on it while denying messengers Allah had sent, and no Book of Allah, it says, holds out release on those terms.",
+            "bn": "শাস্তি পেয়ে কেউ পরে মুক্তি পেতে পারে, আয়াত এ কথা বাতিল করছে না। মাআরিফুল কুরআনের মতে এ নীতি সব শরীয়তেই এক: ঈমানদার গুনাহ করলে গুনাহ অনুযায়ী কিছুকাল শাস্তি পেতে পারে, কিন্তু ঈমান আছে বলে তাকে চিরকাল জাহান্নামে ফেলে রাখা হবে না। তাফসীরটির চোখে ভুলটা অন্যখানে, দাবিটা কারা করছিল সেখানে। আল্লাহর পাঠানো রাসূলদের অস্বীকার করেও তারা এর উপর ভরসা করছিল। আর আল্লাহর কোনো কিতাবই এমন শর্তে মুক্তির আশা দেয় না।"
+          },
+          {
+            "en": "Al-Bukhari records (44) from Anas (RA) that the Prophet ﷺ said: 'There comes out of the Fire whoever said there is no god but Allah and has in his heart a barley grain's weight of good; there comes out of the Fire whoever said there is no god but Allah and has in his heart a wheat grain's weight of good; and there comes out of the Fire whoever said there is no god but Allah and has in his heart a speck's weight of good' (our translation). No commentary read here attaches it to 2:80. It names a condition, and no number of days.",
+            "bn": "বুখারী বর্ণনা করেন (৪৪) আনাস (রাঃ) থেকে, নবী ﷺ বলেছেন: 'আগুন থেকে বেরিয়ে আসবে সে, যে লা ইলাহা ইল্লাল্লাহ বলেছে আর যার অন্তরে একটি যবের দানার ওজনের কল্যাণ আছে; আগুন থেকে বেরিয়ে আসবে সে, যে লা ইলাহা ইল্লাল্লাহ বলেছে আর যার অন্তরে একটি গমের দানার ওজনের কল্যাণ আছে; আগুন থেকে বেরিয়ে আসবে সে, যে লা ইলাহা ইল্লাল্লাহ বলেছে আর যার অন্তরে এক কণার ওজনের কল্যাণ আছে' (আমাদের অনুবাদ)। এখানে দেখা কোনো তাফসীর হাদীসটিকে ২:৮০ আয়াতের সঙ্গে জোড়েনি। হাদীসে শর্তের কথা আছে, দিনের কোনো সংখ্যা নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Comfort That Loosened the Reins",
+          "bn": "যে সান্ত্বনায় লাগাম ঢিলা হয়"
+        },
+        "p": [
+          {
+            "en": "The sentence returns in 3:24, with its result beside it: what they used to invent deceived them in their religion. As-Sa'di, on that verse, traces the steps: they made up the saying, took it for truth, acted on it, and so were not held back from what is forbidden. Ibn Kathir says there that this claim is what emboldened them to go against the truth. An opinion about the end of the road had changed how they walked it.",
+            "bn": "কথাটা আবার আসে ৩:২৪ আয়াতে, এবার ফলটাও পাশে: তারা যা বানিয়ে বলত, তা-ই তাদের দ্বীনের ব্যাপারে ধোঁকায় ফেলেছে। সে আয়াতের ব্যাখ্যায় সা'দী ধাপগুলো দেখান। কথাটা তারা নিজেরা বানাল, তারপর সত্যি বলে ধরে নিল, সে অনুযায়ী চলল। তাই হারাম থেকে আর নিজেদের ফেরাল না। ইবন কাসীর সেখানে বলেন, এ দাবিই তাদের সত্যের বিরুদ্ধে যাওয়ার সাহস জুগিয়েছে। পথের শেষটা নিয়ে এক ধারণা বদলে দিয়েছে পথ চলার ধরনটাই।"
+          },
+          {
+            "en": "The closing words return as well. In 2:169 Satan orders people to evil and indecency, and to say about Allah what they do not know. As-Sa'di, on 2:80, ranks speaking of Him without knowledge among the gravest of forbidden things. It rarely sounds grave. It can sound like reassurance, offered to a friend or to oneself. The reply to the claim itself opens with bala in the next verse, and the article on 2:81 follows it from there.",
+            "bn": "আয়াতের শেষ কথাগুলোও আবার আসে। ২:১৬৯ আয়াতে শয়তান মানুষকে আদেশ করে মন্দ আর অশ্লীল কাজের, আর আল্লাহর নামে না জেনে কথা বলার। ২:৮০ আয়াতের ব্যাখ্যায় সা'দী বলেন, না জেনে আল্লাহর নামে কথা বলা সবচেয়ে বড় হারামগুলোর মধ্যে পড়ে। অথচ শুনতে তা প্রায়ই গুরুতর লাগে না। বন্ধুকে বা নিজেকে দেওয়া সান্ত্বনার মতোই শোনায়। দাবিটার মূল জবাব শুরু হয় পরের আয়াতের বালা শব্দে। সেখান থেকে আলোচনা এগিয়ে নেয় ২:৮১ আয়াতের লেখা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before I Promise Myself Anything",
+          "bn": "নিজেকে কথা দেওয়ার আগে"
+        },
+        "p": [
+          {
+            "en": "Who said it needs care. At-Tabari, Ibn Kathir, al-Qurtubi and al-Baghawi take the speakers as Jews, al-Muyassar as the Children of Israel, and the reports place them in the Prophet's ﷺ own time. The passage itself speaks of a party of them (2:75) and of some among them (2:78). The verse describes what the text describes: a claim, and the question that undoes it. It licenses nothing against any living person or community, and it is no verdict on a people.",
+            "bn": "কথাটা কারা বলেছিল, তা বলতে সাবধান হওয়া দরকার। তাবারী, ইবন কাসীর, কুরতুবী ও বাগাভীর মতে বক্তারা ইহুদি, মুয়াসসারের মতে বনী ইসরাঈল। আর বর্ণনাগুলো তাদের রাখে নবী ﷺ-এর নিজের সময়ে। এই অংশের আয়াতগুলোও বলে তাদের একদলের কথা (২:৭৫), তাদের মধ্যকার কিছু লোকের কথা (২:৭৮)। আয়াতে যা আছে, আয়াত তা-ই বলে: একটা দাবি, আর সেই প্রশ্ন, যাতে দাবিটা টেকে না। আজকের কোনো ব্যক্তি বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। কোনো জাতির উপর এটা রায়ও নয়।"
+          },
+          {
+            "en": "Turned toward the reader, the question is plain. Which sentences about my own end do I repeat, though no verse and no sound hadith ever told me so? A little punishment at most. This one will be let go. People like us are safe. Each is a statement about Allah, and each needs what this verse asks for. His mercy is real, and the promises He did make are there to be leaned on. What I cannot do is write one in His name, and then live as though it were His.",
+            "bn": "পাঠকের দিকে ফেরালে প্রশ্নটা সোজা। নিজের পরিণাম নিয়ে কোন কোন কথা আমি বারবার বলি, অথচ কোনো আয়াত বা সহীহ হাদীস আমাকে তা বলেনি? বড়জোর একটু শাস্তি হবে। এটা মাফ হয়ে যাবে। আমাদের মতো লোকের ভয় নেই। প্রতিটাই আল্লাহ সম্পর্কে একটা কথা, আর এ আয়াত যা চায়, প্রতিটার জন্যই তা লাগবে। তাঁর রহমত সত্যি। যে ওয়াদা তিনি করেছেন, তাতে ভরসা রাখা যায়। কিন্তু তাঁর নামে নিজে একটা ওয়াদা লিখে নিয়ে, সেটা তাঁরই ভেবে জীবন কাটানো যায় না।"
+          }
+        ]
+      }
+    ]
+  },
   "2:81": {
     "sections": [
       {
