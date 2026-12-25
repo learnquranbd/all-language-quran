@@ -64493,6 +64493,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Return while returning is still possible: repent, mend what you broke and do the good now, because a time comes when no one goes back to make up what was missed.",
     "lessonBn": "ফেরার সুযোগ থাকতেই ফিরুন: তওবা করুন, যা ভেঙেছেন তা জোড়া লাগান, নেক আমল এখনই করুন। এমন সময় আসবে, যখন ছুটে যাওয়া কিছু পুষিয়ে নিতে কেউ আর ফিরতে পারবে না।"
+  },
+  "38:23": {
+    "reflectionEn": "Two litigants stand before Dawud (AS), and one of them speaks. This is my brother, he says. He has ninety-nine ewes and I have one. He told me to put it in his care, and he beat me in the talking. The complaint mentions no blow and no theft, only a demand from someone with plenty and an argument the weaker side could not win. He still calls the other his brother, and that makes the wrong heavier. I know both places. Sometimes I am the one who cannot find the words in time. Sometimes I am the one who keeps talking until the other gives up. When I win like that, have I shown that I was right, or only that I was stronger?",
+    "reflectionBn": "দাঊদ (আঃ)-এর সামনে দুই বিবাদী, কথা বলছে একজন। সে বলে, এ আমার ভাই। তার নিরানব্বইটা দুম্বী, আমার একটা। সে বলল, ওটাও আমার জিম্মায় দিয়ে দাও, আর কথার জোরে আমাকে হারিয়ে দিল। নালিশে মারধরের কথা নেই, চুরির কথাও নেই। আছে শুধু অনেক কিছুর মালিকের একটা দাবি, আর এমন এক তর্ক যাতে দুর্বল মানুষটার জেতার উপায় ছিল না। তবু সে লোকটাকে ভাই বলেই ডাকে, আর তাতে অন্যায়টা আরও ভারী হয়ে ওঠে। দুটো জায়গাই আমার চেনা। কখনো আমি সেই মানুষ, যে সময়মতো কথা খুঁজে পায় না। কখনো আমিই সেই মানুষ, যে অন্যজন হাল না ছাড়া পর্যন্ত বলেই চলে। এভাবে জিতলে কী প্রমাণ হয়? আমি হকের উপর ছিলাম, নাকি শুধু আমার জোর বেশি ছিল?",
+    "pointsEn": [
+      "Whose yes did I get lately because they agreed, and whose because they ran out of answers?",
+      "What do I already have in plenty, and whose single thing do I still catch myself looking at?",
+      "When someone close to me wrongs me, can I say plainly what they did and still call them brother or sister?",
+      "Do I ever dress a demand in kind words, such as let me look after that for you?",
+      "When someone cannot explain their case well, do I help them say it, or take their silence as proof that they are wrong?"
+    ],
+    "pointsBn": [
+      "ইদানীং কার 'হ্যাঁ' পেয়েছি সে রাজি ছিল বলে, আর কার 'হ্যাঁ' পেয়েছি তার জবাব ফুরিয়ে গিয়েছিল বলে?",
+      "কোন জিনিস আমার অনেক আছে, তবু অন্যের একটামাত্র সম্বলের দিকে আমার চোখ চলে যায়?",
+      "কাছের কেউ অন্যায় করলে আমি কি সোজাসুজি বলতে পারি সে কী করেছে, আবার তাকে ভাই বা বোন বলেও ডাকতে পারি?",
+      "আমি কি কখনো নিজের দাবিকে মিষ্টি কথায় মুড়ে দিই, যেমন: ওটা আমার কাছে দাও, আমি দেখে রাখব?",
+      "কেউ নিজের কথা গুছিয়ে বলতে না পারলে আমি কি তাকে বলতে সাহায্য করি, নাকি তার চুপ থাকাকেই ভুলের প্রমাণ ধরে নিই?"
+    ],
+    "lessonEn": "Winning an argument does not make you right. Be content with what you have, and do not press a weaker person until they have no words left to refuse.",
+    "lessonBn": "তর্কে জিতলেই হক আপনার হয়ে যায় না। নিজের যা আছে তাতে সন্তুষ্ট থাকুন, আর দুর্বল মানুষকে এমন চাপ দেবেন না যে তার না বলার ভাষাটুকুও ফুরিয়ে যায়।"
   }
 };
 

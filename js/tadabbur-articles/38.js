@@ -1663,6 +1663,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "38:23": {
+    "sections": [
+      {
+        "h": {
+          "en": "Five Steps to a Complaint",
+          "bn": "পাঁচ ধাপে এক নালিশ"
+        },
+        "p": [
+          {
+            "en": "Inna hadha akhi lahu tis'un wa tis'una na'jatan wa liya na'jatun wahida: this is my brother; he has ninety-nine ewes and I have one ewe. Then: fa-qala akfilniha wa 'azzani fi l-khitab, so he said, put it in my care, and he overpowered me in speech. In fifteen Arabic words one of the two litigants of 38:22 lays his case before Dawud (AS). 38:21 and 38:22 brought the pair in and gave their request for a true judgement; the answer comes in 38:24.",
+            "bn": "ইন্না হাযা আখী লাহূ তিস'উঁও ওয়া তিস'ঊনা না'জাতাঁও ওয়া লিয়া না'জাতুঁও ওয়াহিদাহ: এ আমার ভাই, তার আছে নিরানব্বইটা দুম্বী, আর আমার আছে একটা। তারপর: ফাকালা আকফিলনীহা ওয়া 'আযযানী ফিল খিতাব, সে বলল, ওটা আমার জিম্মায় দিয়ে দাও, আর কথায় সে আমাকে হারিয়ে দিল। ৩৮:২২ আয়াতের দুই বিবাদীর একজন পনেরোটি আরবি শব্দে দাঊদ (আঃ)-এর সামনে নিজের মামলা তুলে ধরে। দুজনের আসা আর হক বিচারের আবেদন ছিল ৩৮:২১ ও ৩৮:২২ আয়াতে, জবাব আসে ৩৮:২৪ আয়াতে।"
+          },
+          {
+            "en": "The complaint moves in five short steps: who the man is to me, what he owns, what I own, what he said, and how the talk ended. The Muyassar retells it almost as briefly: this brother of mine has ninety-nine ewes and I have only one; he coveted it, said give it to me, and beat me with his argument. One verb there is the commentary's own: tami'a, he coveted. The verse goes straight from the counting to the asking and leaves the listener to see what lies between.",
+            "bn": "নালিশটা এগোয় ছোট ছোট পাঁচ ধাপে: লোকটা আমার কে, তার কী আছে, আমার কী আছে, সে কী বলল, আর কথাবার্তার শেষে কী দাঁড়াল। মুয়াসসার প্রায় ততটাই অল্প কথায় সারে: আমার এই ভাইয়ের নিরানব্বইটা দুম্বী, আমার কাছে একটা ছাড়া আর নেই; সে ওটার লোভ করল, বলল ওটা আমাকে দাও, আর যুক্তি দিয়ে আমাকে হারিয়ে দিল। এর মধ্যে একটা শব্দ তাফসীরের নিজের যোগ করা: তামি'আ, সে লোভ করল। আয়াত হিসাব থেকে সোজা চাওয়ায় চলে যায়, মাঝখানে কী ছিল তা শ্রোতাকে বুঝে নিতে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Brother Comes Before the Grievance",
+          "bn": "অভিযোগের আগে ভাই বলে ডাকা"
+        },
+        "p": [
+          {
+            "en": "The first thing he says about the man who wronged him is that he is his brother. In what sense? At-Tabari says on my religion, and relays the same from Wahb ibn Munabbih; al-Baghawi has on my religion and my way. Al-Qurtubi also gives on my religion, then adds, as something said, my companion. As-Sa'di does not choose: the brotherhood may be of religion, of lineage or of friendship. The verse names the tie and does not say which kind it was, so the readings stand side by side.",
+            "bn": "যে তার উপর অন্যায় করেছে, তার সম্পর্কে প্রথম কথাটাই হলো: সে আমার ভাই। কোন অর্থে ভাই? তাবারী বলেন, আমার দীনের উপর আছে এমন ভাই, আর ওয়াহব ইবন মুনাব্বিহ থেকেও একই কথা আনেন। বাগাভীর ভাষায়, আমার দীন ও আমার পথের উপর। কুরতুবীও দীনের কথা বলেন, তারপর 'বলা হয়' বলে যোগ করেন: আমার সঙ্গী। সা'দী কোনো একটা বেছে নেন না। তাঁর মতে এ ভ্রাতৃত্ব দীনের হতে পারে, বংশের হতে পারে, বন্ধুত্বেরও হতে পারে। আয়াত সম্পর্কটার নাম নেয়, ধরনটা বলে না। তাই মতগুলো পাশাপাশিই থাকে।"
+          },
+          {
+            "en": "As-Sa'di explains what the word is doing there. Brotherhood is stated, he says, because it calls for no wronging, so that a wrong from a brother is graver than the same from anyone else. Heard that way, akhi is already part of the complaint. The speaker is not softening his charge with it, nor does he take the name back because of what was done to him. He says brother, and then he says what the brother did. Someone hurt by a relative or a friend may recognise both halves of that sentence.",
+            "bn": "শব্দটা এখানে কেন এল, সা'দী তা বুঝিয়ে দেন। ভ্রাতৃত্বের দাবিই হলো কেউ কারও উপর বাড়াবাড়ি করবে না, তাই ভাইয়ের হাতের জুলুম অন্য যে কারও জুলুমের চেয়ে গুরুতর। এভাবে শুনলে 'আখী' নিজেই নালিশের অংশ হয়ে যায়। বক্তা এ শব্দ দিয়ে অভিযোগ হালকা করছে না, আবার যা ঘটেছে তার জন্য ডাকটা ফিরিয়েও নিচ্ছে না। আগে বলছে ভাই, তারপর বলছে ভাই কী করেছে। আত্মীয় বা বন্ধুর কাছে যিনি কষ্ট পেয়েছেন, তিনি হয়তো কথাটার দুই অর্ধেকই চিনতে পারবেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Count on Either Side",
+          "bn": "দুই পাশের হিসাব"
+        },
+        "p": [
+          {
+            "en": "Then the count. The verse sets two figures side by side: tis'un wa tis'un, ninety-nine, and wahida, one. Both halves are built alike, lahu, he has, and wa liya, and I have, so the listener hears one measure laid against the other. The Muyassar makes the second half sound barer still: I have nothing but a single ewe. The speaker does not plead that he is poor. He gives two numbers and leaves the judge to hear the distance between them.",
+            "bn": "এবার হিসাব। আয়াত দুটি সংখ্যা পাশাপাশি রাখে: তিস'উন ওয়া তিস'ঊন, নিরানব্বই, আর ওয়াহিদাহ, একটা। দুই অংশের গড়ন একই: লাহূ, তার আছে, আর ওয়া লিয়া, আর আমার আছে। শ্রোতা যেন এক মাপের পাশে আরেক মাপ শোনে। মুয়াসসারের ভাষায় দ্বিতীয় অংশটা আরও খালি শোনায়: আমার কাছে একটা ছাড়া আর নেই। বক্তা বলে না যে সে গরিব। সে দুটি সংখ্যা দেয়, মাঝের ফারাকটা বিচারককে শুনে নিতে দেয়।"
+          },
+          {
+            "en": "The large flock itself is not blamed. The complaint never says that the ninety-nine were wrongly gained, and it makes no case against owning much. What it sets beside plenty is a demand for the single ewe the other man had. Read plainly, the trouble begins before anything is said, when the owner of ninety-nine looks past his own flock at the one that belongs to someone else. That is a reader's remark on the order of the words, though the Muyassar's he coveted stands at the same point.",
+            "bn": "বড় পালটাকে এখানে দোষ দেওয়া হয়নি। নিরানব্বইটা অন্যায় পথে এসেছে, নালিশে এমন কথা নেই। বেশি সম্পদ থাকার বিরুদ্ধেও এটা কোনো যুক্তি নয়। প্রাচুর্যের পাশে রাখা হয়েছে শুধু একটা দাবি: অন্য মানুষটার যে একটামাত্র দুম্বী, সেটাও চাই। সোজাভাবে পড়লে গোলমালটা শুরু হয় কিছু বলার আগেই, যখন নিরানব্বইটার মালিক নিজের গোটা পাল পেরিয়ে অন্যের একটার দিকে তাকায়। শব্দের ক্রম দেখে এ কথা পাঠকের নিজের, তবে মুয়াসসারের 'সে লোভ করল' ঠিক এই জায়গাতেই বসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Soft Word for Taking",
+          "bn": "কেড়ে নেওয়ার নরম ভাষা"
+        },
+        "p": [
+          {
+            "en": "Fa-qala akfilniha. The commentators give the demand in everyday words. Ibn 'Abbas (RA), in al-Baghawi and al-Qurtubi: give it to me. The Muyassar has the same. Abu l-'Aliya, in al-Qurtubi: join it to me so that I take charge of it. Ibn Kaysan, also there: make it my kifl, my share. As-Sa'di: leave it to me, and let it be in my keeping. All of them hear the same demand; the shade differs, a giving, a joining, a share or a guardianship.",
+            "bn": "ফাকালা আকফিলনীহা। তাফসীরকারেরা এ দাবিকে আটপৌরে ভাষায় বুঝিয়ে দেন। বাগাভী ও কুরতুবীতে ইবন আব্বাস (রাঃ)-এর অর্থ: ওটা আমাকে দাও। মুয়াসসারেও একই কথা। কুরতুবীতে আবুল আলিয়ার অর্থ: আমার সঙ্গে জুড়ে দাও, যাতে আমি ওটার ভার নিই। সেখানেই ইবন কাইসান: ওটাকে আমার কিফল, আমার ভাগ বানিয়ে দাও। সা'দী: ওটা আমার জন্য ছেড়ে দাও, আমার জিম্মায় থাকুক। সবাই একই দাবি শোনেন, তফাত শুধু রঙে: দেওয়া, জোড়া, ভাগ, নাকি দেখভাল।"
+          },
+          {
+            "en": "The last shade, guardianship, belongs to this root elsewhere in the Qur'an too, for taking a child into care: in 3:37 Zakariyya (AS) is given charge of Maryam, and in 28:12 a household is suggested that would look after the infant Musa (AS). Such a charge costs whoever carries it. Yet the owner of ninety-nine puts his demand in the language of care, as though the single ewe would be better off in his flock. These remarks are a reader's, not the commentators'. But most of us know the sentence: let me look after that for you.",
+            "bn": "শেষ অর্থটা, দেখভাল, কুরআনের অন্য জায়গায়ও এই ধাতুতে আছে, শিশুর ভার নেওয়া বোঝাতে। ৩:৩৭ আয়াতে মারইয়ামের ভার দেওয়া হয় যাকারিয়া (আঃ)-কে। ২৮:১২ আয়াতে এমন এক পরিবারের কথা বলা হয়, যারা শিশু মূসা (আঃ)-এর দেখাশোনা করবে। এমন ভার যে নেয়, খরচের বোঝা সে-ই বয়। অথচ নিরানব্বইটার মালিক তার দাবি সাজায় যত্নের ভাষায়, যেন একলা দুম্বীটা তার পালেই বেশি ভালো থাকবে। এ কথাগুলো পাঠকের ভাবনা, তাফসীরকারদের নয়। তবে বাক্যটা আমরা অনেকেই চিনি: ওটা আমার কাছে দাও, আমি দেখে রাখব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Clearer, Stronger, More in Number",
+          "bn": "কথায়, জোরে আর দলে ভারী"
+        },
+        "p": [
+          {
+            "en": "Wa 'azzani fi l-khitab. Ibn Kathir explains the verb: 'azza, ya'uzzu is said of one who overpowers and prevails, so the phrase means he defeated me. Al-Qurtubi gives the noun, 'izza, strength and the upper hand, and quotes a poet on a sandgrouse overpowered by a snare, who spent the night tugging at it with her wing already caught. He adds a proverb, man 'azza bazza: whoever prevails, plunders. The word 'izza returns in 2:206, where al-Qurtubi cites this very complaint; the reflection on that verse follows the word further.",
+            "bn": "ওয়া 'আযযানী ফিল খিতাব। শব্দটা ইবন কাসীর বুঝিয়ে দেন: 'আযযা, ইয়া'উযযু বলা হয় তখন, যখন কেউ চেপে বসে আর জিতে যায়। তাই অর্থ দাঁড়ায়, সে আমাকে হারিয়ে দিল। এ থেকেই আসে 'ইযযাহ, কুরতুবীর ভাষায় শক্তি আর প্রাধান্য। তিনি এক কবির কথা আনেন: কাতা নামের এক মরুপাখি ফাঁদের কাছে হেরে গেছে, ডানা আটকে আছে, তবু সারা রাত সে ফাঁদ টেনে চলেছে। একটা প্রবাদও আনেন, মান 'আযযা বাযযা: যে জেতে, সে লুটে নেয়। 'ইযযাহ শব্দটা ফিরে আসে ২:২০৬ আয়াতে, সেখানে কুরতুবী এই নালিশটাই উদ্ধৃত করেন। শব্দটির বাকি আলোচনা সেই আয়াতের প্রবন্ধে।"
+          },
+          {
+            "en": "How did he prevail? The early answers in at-Tabari count the ways. Ibn 'Abbas (RA): if I call and he calls, his side is the larger, and if I strike and he strikes, he is the stronger. Ad-Dahhak names three: if he speaks he is clearer than I am, if he strikes he is stronger, if he calls he has more. Qatada says he wronged me and overpowered me. Ibn Zayd says he overpowered me, and that khitab is simply speech. In these glosses the weaker man is outdone in words, in force and in numbers.",
+            "bn": "কীভাবে হারাল? তাবারীতে প্রথম যুগের জবাবগুলো একে একে পথগুলো দেখায়। ইবন আব্বাস (রাঃ): আমি ডাকলে আর সে ডাকলে তার দলই বড় হয়, আমি আঘাত করলে আর সে আঘাত করলে তার জোরই বেশি হয়। দাহহাক বলেন তিনটি কথা: মুখ খুললে সে আমার চেয়ে স্পষ্ট বলে, হাত তুললে সে আমার চেয়ে শক্ত, ডাক দিলে তার লোক আমার চেয়ে বেশি। কাতাদা বলেন, সে আমার উপর জুলুম করেছে, আমাকে দাবিয়ে দিয়েছে। ইবন যাইদ বলেন, সে আমাকে দাবিয়ে দিয়েছে, আর খিতাব মানে স্রেফ কথা। এসব ব্যাখ্যায় দুর্বল মানুষটা হারে কথায়, জোরে আর সংখ্যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "By Eloquence or by Power",
+          "bn": "কথার জোর, না ক্ষমতার জোর"
+        },
+        "p": [
+          {
+            "en": "The verse says he won fi l-khitab, in the talking. Why did he win? Ibn al-'Arabi, quoted by al-Qurtubi, reports two explanations. One is that he won by his eloquence. The other is that he won by his power, because once he had asked, the other could not go against him. On that view the argument was over before it began. The verse gives the result and names no reason, so both explanations are left standing. Neither of them says that the right was his.",
+            "bn": "আয়াত বলে সে জিতেছে ফিল খিতাব, কথাবার্তায়। কেন জিতল? কুরতুবীর উদ্ধৃতিতে ইবনুল আরাবী দুটি ব্যাখ্যা জানান। একটা হলো, সে জিতেছে বলার দক্ষতায়। অন্যটা হলো, সে জিতেছে ক্ষমতায়, কারণ সে চাওয়ার পর তার কথার বাইরে যাওয়ার সাধ্য অন্যজনের ছিল না। এই মতে তর্ক শুরুর আগেই শেষ। আয়াত ফলটা জানায়, কারণ বলে না, তাই দুটি ব্যাখ্যাই থাকল। হক যে তার ছিল, এ কথা কোনোটাই বলে না।"
+          },
+          {
+            "en": "As-Sa'di describes the method more than the strength: he beat me in speech, and kept on at me until he got it, or nearly did. No blow is mentioned in the verse, and no theft. There is a demand, and a conversation at the end of which one of them has nothing left to say. He reports that defeat himself, and still brings the matter to a judge. Why mere asking could be called wrongdoing is taken up in the reflection on 38:24.",
+            "bn": "সা'দী জোরের চেয়ে কায়দাটা বেশি দেখান: কথায় সে আমাকে হারাল, আর আমার পিছু ছাড়ল না, যতক্ষণ না জিনিসটা পেয়ে গেল, কিংবা প্রায় পেয়েই গেল। আয়াতে কোনো মারধরের কথা নেই, চুরির কথাও নেই। আছে একটা দাবি, আর এমন এক কথোপকথন যার শেষে একজনের আর বলার কিছু থাকে না। সেই হারের কথা সে নিজেই জানায়, তবু বিষয়টা বিচারকের কাছে আনে। শুধু চাওয়াটাকে কেন জুলুম বলা যায়, সে আলোচনা ৩৮:২৪ আয়াতের প্রবন্ধে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Real Quarrel or a Question",
+          "bn": "আসল ঝগড়া, নাকি সাজানো প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Did this quarrel happen? Some commentators take the speech as a case put forward to be answered. An-Nahhas and al-Muzani, both in al-Qurtubi, say it was spoken in the manner of a question, and al-Muzani adds that the visitors were not really litigants and that none of them owned ninety-nine ewes. The reflection on 38:22 sets this beside the question of who the visitors were. Either way the wrong described is the same, and so is what the listener is asked to weigh.",
+            "bn": "ঝগড়াটা কি সত্যিই ঘটেছিল? কোনো কোনো তাফসীরকার কথাটাকে ধরেন জবাব পাওয়ার জন্য তুলে ধরা এক মামলা হিসেবে। কুরতুবীতে নাহহাস ও মুযানী দুজনেই বলেন, কথাটা বলা হয়েছে প্রশ্নের ঢঙে। মুযানী যোগ করেন, আগন্তুকেরা আসলে বিবাদী ছিলেন না, তাঁদের কারও নিরানব্বইটা দুম্বীও ছিল না। তাঁরা কারা ছিলেন, সে প্রশ্নের পাশে রেখে ৩৮:২২ আয়াতের প্রবন্ধ এটা খুলে বলে। যেভাবেই পড়া হোক, অন্যায়ের ছবিটা একই, শ্রোতাকে যা ভেবে দেখতে বলা হচ্ছে তাও একই।"
+          },
+          {
+            "en": "Some books hang a story on the ewes; Ibn Kathir says that most of it is taken from the isra'iliyyat and that no hadith which must be followed is established in it from the Prophet ﷺ, and his counsel is given at 38:24. This reflection keeps to what the verse itself says: two litigants, a flock of ninety-nine, a single ewe and a conversation. None of the commentaries read here attaches a sound hadith to the complaint.",
+            "bn": "কিছু বই দুম্বীগুলোর সঙ্গে একটা কাহিনি জুড়ে দেয়; ইবন কাসীর বলেন, এর বেশির ভাগই ইসরাঈলিয়্যাত থেকে নেওয়া, নবী ﷺ থেকে মানতে হবে এমন কোনো হাদীস এতে প্রমাণিত নেই, আর তাঁর পরামর্শ আছে ৩৮:২৪ আয়াতের প্রবন্ধে। এই প্রবন্ধ আয়াতের নিজের কথাতেই থাকে: দুই বিবাদী, নিরানব্বইটার এক পাল, একলা একটা দুম্বী, আর একটা কথোপকথন। এখানে পড়া তাফসীরগুলোর কোনোটাই এ নালিশের সঙ্গে কোনো সহীহ হাদীস জুড়ে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Out-Argued, Not in the Wrong",
+          "bn": "জিতলেই হক নিজের হয় না"
+        },
+        "p": [
+          {
+            "en": "The complaint keeps apart two things easily confused: winning the talk and being right. In 38:24 the verdict goes to the one beaten in speech. A general narration, not attached to this verse, says as much from the judge's seat. In Sahih al-Bukhari 7169, from Umm Salamah (RA), the Prophet ﷺ tells those who bring him disputes that he is human and rules on what he hears, that one may put his case better than another, and that whoever is given something of his brother's right should not take it, for it is a piece of the Fire. The reflection on 47:29 quotes it whole; see also 4:109.",
+            "bn": "দুটি কথা সহজেই গুলিয়ে যায়: তর্কে জেতা আর হকের উপর থাকা। নালিশটা কথা দুটিকে আলাদা রাখে। ৩৮:২৪ আয়াতে রায় যায় তারই পক্ষে, যে কথায় হেরেছিল। একটি সাধারণ বর্ণনা, যা এ আয়াতের সঙ্গে যুক্ত নয়, বিচারকের আসন থেকে একই কথা বলে। সহীহ বুখারীর ৭১৬৯ নম্বর হাদীসে উম্মে সালামা (রাঃ) জানান, বিবাদ নিয়ে যারা আসে, নবী ﷺ তাদের বলেন তিনি একজন মানুষ, রায় দেন শোনা কথার উপর, আর কেউ অন্যজনের চেয়ে ভালো করে নিজের কথা সাজাতে পারে। ভাইয়ের হক থেকে যাকে কিছু দেওয়া হয়, সে যেন তা না নেয়, কারণ ওটা আগুনের একটা টুকরা। পুরো পাঠ আছে ৪৭:২৯ আয়াতের প্রবন্ধে। আরও দেখুন ৪:১০৯।"
+          },
+          {
+            "en": "Nearer by there is another echo. In 38:20 Dawud (AS) is given fasl al-khitab, the speech that settles a matter. Here someone comes to him beaten fi l-khitab, in speech. The same noun stands in both places: speech can close a dispute with justice, and it can close the mouth of whoever has fewer words. The pairing is this reflection's own observation, not a commentator's, but it suits the passage. The one who was out-argued has brought his case to a prophet given decisive speech, and 38:26 charges that prophet to judge between people with truth.",
+            "bn": "কাছেই আরেকটা প্রতিধ্বনি আছে। ৩৮:২০ আয়াতে দাঊদ (আঃ)-কে দেওয়া হয় ফাসলাল খিতাব, যে কথা বিবাদের মীমাংসা করে দেয়। আর এখানে একজন তাঁর কাছে আসে ফিল খিতাব, কথায় হেরে গিয়ে। দুই জায়গায় একই শব্দ। কথা ইনসাফের সঙ্গে বিবাদ মেটাতে পারে, আবার যার কথার পুঁজি কম, তার মুখ বন্ধও করে দিতে পারে। এই মিলটা এ প্রবন্ধের নিজের পর্যবেক্ষণ, কোনো তাফসীরকারের কথা নয়। তবে প্রসঙ্গের সঙ্গে তা খাপ খায়। তর্কে হেরে যাওয়া মানুষ নালিশ এনেছে এমন এক নবীর কাছে, যাঁকে মীমাংসার কথা দেওয়া হয়েছে। আর ৩৮:২৬ আয়াত তাঁকে মানুষের মাঝে হক মতো বিচারের দায়িত্ব দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When I Hold the Ninety-Nine",
+          "bn": "নিরানব্বইটা যখন আমার হাতে"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse reports what one litigant said about another. It licenses nothing against any living person or community: not against those who own much, not against those who speak well, and not against the neighbour, partner or relative with whom someone is in dispute today. Nor does it say that whoever loses an argument must be in the right. A complaint is one side's account, and the reflection on 38:24 takes up hearing the other side too.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। একজন বিবাদী অন্যজন সম্পর্কে যা বলেছে, আয়াত তা-ই জানায়। এর ভিত্তিতে আজকের কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি মেলে না। যার অনেক আছে তার বিরুদ্ধে নয়, যে গুছিয়ে কথা বলে তার বিরুদ্ধে নয়, আজ যে প্রতিবেশী, অংশীদার বা আত্মীয়ের সঙ্গে কারও বিবাদ চলছে, তার বিরুদ্ধেও নয়। তর্কে যে হারে সে-ই হকের উপর আছে, এমন কথাও আয়াত বলে না। নালিশ মানে এক পক্ষের বয়ান। অন্য পক্ষের কথাও শোনার আলোচনা আছে ৩৮:২৪ আয়াতের প্রবন্ধে।"
+          },
+          {
+            "en": "What the verse does offer is a way to check oneself. Most of us are the brother with one ewe in some rooms and the brother with ninety-nine in others: at home, at work, over a family plot or a shared wall. In the second kind of room the questions are simple. Did the other person agree, or run out of answers? Would the answer have been the same if I had no power to help or harm? Did I go on asking after the first no? And the thing I won: is it mine?",
+            "bn": "আয়াত যা দেয়, তা নিজেকে যাচাই করার একটা উপায়। আমরা বেশির ভাগ মানুষ কোথাও একটা দুম্বীওয়ালা ভাই, আবার কোথাও নিরানব্বইটার মালিক: ঘরে, কর্মস্থলে, পৈতৃক জমি বা দুই বাড়ির মাঝের দেয়াল নিয়ে। দ্বিতীয় জায়গায় দাঁড়ালে প্রশ্নগুলো সোজা। অন্যজন কি রাজি হয়েছিল, নাকি তার জবাব ফুরিয়ে গিয়েছিল? তার উপকার বা ক্ষতি করার ক্ষমতা আমার না থাকলেও কি সে একই জবাব দিত? প্রথমবার না শোনার পরও কি আমি চেয়েই গেছি? আর যা জিতে এনেছি, তা কি আসলেই আমার?"
+          },
+          {
+            "en": "Whoever stands in the first kind of room can learn from how the complaint is made. The speaker still says brother. He gives the numbers, the other man's words and his own defeat, adds no insult, and takes the matter to someone fit to judge it. He admits that he lost the argument without treating that as proof that he had no case. A person who cannot find the words in time has not lost the right by it.",
+            "bn": "যে প্রথম জায়গায় দাঁড়িয়ে, সে শিখতে পারে নালিশটা কীভাবে করা হলো। বক্তা তখনো বলছে ভাই। সে সংখ্যা জানায়, অন্যজনের কথাটা জানায়, নিজের হারটাও জানায়। কোনো গালি জোড়ে না, আর বিষয়টা নিয়ে যায় বিচারের যোগ্য একজনের কাছে। তর্কে যে হেরেছে, তা সে মেনে নেয়, কিন্তু সেটাকে নিজের দাবি ভুল হওয়ার প্রমাণ ধরে না। সময়মতো কথা খুঁজে না পেলেই কারও হক চলে যায় না।"
+          }
+        ]
+      }
+    ]
+  },
   "38:24": {
     "sections": [
       {
