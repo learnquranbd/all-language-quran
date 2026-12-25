@@ -6167,6 +6167,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "21:80": {
+    "sections": [
+      {
+        "h": {
+          "en": "Four Yous in Ten Words",
+          "bn": "দশ শব্দে চারবার 'তোমরা'"
+        },
+        "p": [
+          {
+            "en": "Two verses earlier Dawud (AS) sits in judgement (21:78), and in 21:79 the mountains and birds glorify Allah with him. This verse adds another gift, and it is of a different kind: wa-'allamnahu, and We taught him. What he is taught is san'ata labusin, the making of something worn. Judgement settles a quarrel, and praise fills a hillside. This gift is a craft, worked in metal, and it ends up on the bodies of other people.",
+            "bn": "দুই আয়াত আগে দাঊদ (আঃ) বিচার করছেন (২১:৭৮)। ২১:৭৯ আয়াতে পাহাড় আর পাখি তাঁর সঙ্গে আল্লাহর তাসবীহ পড়ে। এ আয়াত যোগ করে আরেকটি দান, আর তার ধরন আলাদা: ওয়া আল্লামনাহু, আর আমি তাঁকে শিখিয়েছি। কী শেখানো হলো? সানআতা লাবুস, গায়ে পরার এক জিনিস বানানোর কাজ। বিচারে ঝগড়া মেটে, তাসবীহে ভরে ওঠে পাহাড়ের ঢাল। এবারের দান এক কারিগরি। এর কাজ ধাতু নিয়ে, আর শেষে তা ওঠে অন্য মানুষের গায়ে।"
+          },
+          {
+            "en": "The verse then says who those other people are. Of its ten Arabic words, four hold a you: lakum, for you; li-tuhsinakum, to protect you; ba'sikum, your fighting; antum, you. No other verse from 21:78 to 21:82 turns to face its listeners like this. The count is our own observation, not a commentator's, but Ibn Kathir's gloss catches the turn: Allah inspired His servant Dawud with this and taught it to him min ajlikum, for your sake. There was one pupil, and on this reading the lesson had other people in view from the start.",
+            "bn": "সেই অন্য মানুষ কারা, আয়াত নিজেই বলে দেয়। দশটি আরবি শব্দের চারটিতেই আছে 'তোমরা' বা 'তোমাদের': লাকুম, তোমাদের জন্য; লিতুহসিনাকুম, যাতে তোমাদের রক্ষা করে; বা'সিকুম, তোমাদের লড়াই; আনতুম, তোমরা। ২১:৭৮ থেকে ২১:৮২ পর্যন্ত আর কোনো আয়াত এভাবে শ্রোতার দিকে মুখ ফেরায় না। এ গোনা আমাদের নিজেদের পর্যবেক্ষণ, কোনো তাফসীরকারের নয়। তবে ইবন কাসীরের ব্যাখ্যায় বাঁকটা ধরা পড়ে: আল্লাহ তাঁর বান্দা দাঊদকে এ জ্ঞান দিয়েছেন, শিখিয়েছেন মিন আজলিকুম, তোমাদেরই জন্য। ছাত্র ছিলেন একজন। কিন্তু এ ব্যাখ্যায় শিক্ষাটা শুরু থেকেই অন্যদের কথা ভেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Labus, Whatever Is Put On",
+          "bn": "লাবুস: যা গায়ে ওঠে"
+        },
+        "p": [
+          {
+            "en": "Labus is a wide word. At-Tabari says that among the Arabs it covers every kind of weapon, whether a coat of mail, a breastplate, a sword or a spear, and he supports this with a line in which a poet of Hudhayl uses it for his spear. Al-Qurtubi repeats the list and the line. Al-Baghawi begins from the other end: in the language it is a name for anything that is worn, and it is used for weapons of every sort as well.",
+            "bn": "লাবুস শব্দটির পরিধি বড়। তাবারী বলেন, আরবদের কাছে এটি সব রকম অস্ত্রকেই বোঝায়, তা বর্ম হোক, বুকের পাত হোক, তলোয়ার হোক বা বর্শা। এর পক্ষে তিনি হুযাইল গোত্রের এক কবির পঙক্তি আনেন, যেখানে কবি নিজের বর্শাকে লাবুস বলেছেন। কুরতুবীও একই তালিকা আর একই পঙক্তি আনেন। বাগাভী শুরু করেন উল্টো দিক থেকে: ভাষায় শব্দটি পরার যেকোনো জিনিসের নাম, আবার সব ধরনের অস্ত্রের বেলায়ও এটি চলে।"
+          },
+          {
+            "en": "In this verse they all narrow it to one object. At-Tabari reports that the people of interpretation took it to mean coats of mail; al-Qurtubi and al-Baghawi say the same, and al-Baghawi gives the reason, that mail is worn. Ma'arif al-Qur'an describes labus as what is worn at the neck for protection. So of everything the word could cover, sword and spear included, the commentators settle here on the piece whose whole work is to guard the one inside it.",
+            "bn": "এ আয়াতে এসে সবাই শব্দটিকে একটি জিনিসে সীমিত করেন। তাবারী জানান, তাফসীরবিদদের মতে এখানে উদ্দেশ্য বর্ম। কুরতুবী ও বাগাভীও তা-ই বলেন, আর বাগাভী কারণটাও দেন: বর্ম গায়ে পরা হয়। মাআরিফুল কুরআনের বর্ণনায় লাবুস হলো সুরক্ষার জন্য গলায় যা পরা হয়। শব্দটি তলোয়ার আর বর্শাকেও বোঝাতে পারত। তবু তাফসীরকারেরা এখানে বেছে নেন সেই জিনিসটি, যার একমাত্র কাজ ভেতরের মানুষটাকে আগলে রাখা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From Plates to Linked Rings",
+          "bn": "পাত থেকে গাঁথা কড়া"
+        },
+        "p": [
+          {
+            "en": "Qatada, whose report at-Tabari carries by two chains, says what changed. Before Dawud (AS) armour was made of plates, and he was the first to link it and shape it into rings. The reflection on 34:10 mentions this briefly; here it shows what the teaching was worth. A coat of mail, al-Baghawi notes, joins lightness to strength. Al-Muyassar speaks of interlocked rings that make it easy for the body to move. As-Sa'di adds that the craft then passed from Dawud to those who came after him.",
+            "bn": "কী বদলেছিল, তা বলেন কাতাদা। তাবারী তাঁর কথা এনেছেন দুই সনদে। দাঊদ (আঃ)-এর আগে বর্ম হতো পাতের, আর তিনিই প্রথম তা কড়া গেঁথে বানান। ৩৪:১০ আয়াতের আলোচনায় কথাটা অল্প করে এসেছে। এখানে তা থেকে বোঝা যায় শিক্ষাটার দাম কত। বাগাভী বলেন, কড়ার বর্ম একই সঙ্গে হালকা ও মজবুত। মুয়াসসার বলে একটার সঙ্গে আরেকটা গাঁথা কড়ার কথা, যাতে শরীর সহজে নড়তে পারে। সা'দী যোগ করেন, এ কারিগরি দাঊদের পর অন্যদের মধ্যেও ছড়িয়ে পড়ে।"
+          },
+          {
+            "en": "Ibn Kathir brings in 34:11, where Dawud (AS) is told to measure the links, and explains the instruction: do not make the ring so wide that the pin shakes in it, nor the pin so thick that it splits the ring. What follows is our own observation, not his. The teaching did not end at the grand idea of armour. It came down to the fit of a pin in its ring, a thing no one on the field would ever notice unless it failed.",
+            "bn": "ইবন কাসীর এখানে ৩৪:১১ আয়াত আনেন, যেখানে দাঊদ (আঃ)-কে কড়ার মাপ ঠিক রাখতে বলা হয়েছে। নির্দেশটির ব্যাখ্যা তিনি দেন এভাবে: কড়া এত চওড়া করো না যে পেরেক তাতে নড়বড় করে, আবার পেরেক এত মোটা করো না যে কড়া ফেটে যায়। এরপর যা বলছি, তা আমাদের নিজেদের পর্যবেক্ষণ, তাঁর নয়। বর্মের বড় ধারণাটুকু দিয়েই শিক্ষা শেষ হয়নি। তা নেমে এসেছে কড়ার ভেতর পেরেক ঠিকমতো বসা পর্যন্ত। যুদ্ধের মাঠে এ জিনিস কারও চোখেই পড়ে না, যতক্ষণ না তা ভেঙে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Craft, Coat, or Allah Himself",
+          "bn": "কারিগরি, বর্ম, নাকি আল্লাহ নিজে"
+        },
+        "p": [
+          {
+            "en": "The purpose sits in one verb, and the well-known reciters read it in three ways. Li-tuhsinakum, with ta', is read by Hafs from 'Asim, Abu Ja'far and Ibn 'Amir: so that the craft may protect you. Li-yuhsinakum, with ya', is the reading of most: so that the mail may protect you, or, as al-Baghawi and al-Qurtubi also record, so that Allah may. Li-nuhsinakum, with nun, is Abu Bakr's reading from 'Asim: so that We may protect you, in step with We taught him.",
+            "bn": "উদ্দেশ্যটা আছে একটি ক্রিয়ায়, আর প্রসিদ্ধ কারীদের কাছে তার পাঠ তিনটি। তা দিয়ে লিতুহসিনাকুম পড়েন আসিম থেকে হাফস, আবু জাফর ও ইবন আমির। অর্থ: যাতে এ কারিগরি তোমাদের রক্ষা করে। বেশির ভাগ কারী পড়েন ইয়া দিয়ে, লিয়ুহসিনাকুম। অর্থ: যাতে বর্ম তোমাদের রক্ষা করে, কিংবা, বাগাভী ও কুরতুবী যেমন আরও বলেন, যাতে আল্লাহ রক্ষা করেন। নূন দিয়ে লিনুহসিনাকুম পড়েন আসিম থেকে আবু বকর। অর্থ: যাতে আমি তোমাদের রক্ষা করি, আগের 'আমি শিখিয়েছি' কথার সঙ্গে মিলিয়ে।"
+          },
+          {
+            "en": "At-Tabari prefers the ya', because the main body of reciters in the great cities read it so. Yet he does not set the three against each other. They are close in meaning, he says, since the craft is the mail and the mail is the craft, and it is Allah who protects by it; the mail protects only because Allah has made it do so. He explains the protection itself simply: it keeps you from being killed when you wear it and meet your enemies.",
+            "bn": "তাবারীর পছন্দ ইয়া দিয়ে পড়া, কারণ বড় বড় শহরের কারীদের মূল অংশ তা-ই পড়েছেন। তবে তিনি তিন পাঠকে একে অন্যের বিপরীতে দাঁড় করান না। তাঁর কথায়, তিনটির অর্থ কাছাকাছি। কারিগরি মানে সেই বর্ম, আর বর্ম মানে সেই কারিগরি। এর মাধ্যমে যিনি রক্ষা করেন তিনি আল্লাহ, আর বর্ম রক্ষা করে কেবল আল্লাহ তাকে তেমন বানিয়েছেন বলে। রক্ষা বলতে কী বোঝায়, তা তিনি সহজ করে বলেন: বর্ম পরে শত্রুর মুখোমুখি হলে তা তোমাদের নিহত হওয়া থেকে বাঁচায়।"
+          },
+          {
+            "en": "Here is our own way of putting it, not a commentator's. Laid side by side, the readings give one answer in three layers: a skill in the hand, a coat on the back, and Allah behind both. Someone who trusts only the metal, or thanks only the smith, has stopped one layer short. Someone who speaks of trusting Allah and leaves the coat at home has skipped the other two, for this verse names the craft and the coat as the very means by which He guards.",
+            "bn": "কথাটা আমরা নিজেদের মতো করে বলছি, এটি কোনো তাফসীরকারের নয়। পাশাপাশি রাখলে পাঠগুলো মিলে একটাই উত্তর দেয়, তাতে স্তর তিনটি: হাতের দক্ষতা, গায়ের বর্ম, আর দুটোরই পেছনে আল্লাহ। যে শুধু লোহার উপর ভরসা করে, কিংবা শুধু কারিগরকে ধন্যবাদ দেয়, সে এক স্তর আগেই থেমে গেছে। আর যে আল্লাহর উপর ভরসার কথা বলে বর্মটা ঘরে ফেলে আসে, সে বাদ দিয়েছে বাকি দুই স্তর। কারণ আয়াতটি কারিগরি আর বর্মের কথাই বলে, এগুলো দিয়েই তিনি আগলে রাখেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Your War, Your Weapons, Their Blows",
+          "bn": "তোমাদের যুদ্ধ, অস্ত্র, নাকি আঘাত"
+        },
+        "p": [
+          {
+            "en": "Min ba'sikum, from your ba's. At-Tabari says ba's is fighting. Al-Qurtubi first glosses it as your war, then sets out other views: the sword, arrow and spear, meaning the tools of your ba's; from Ibn 'Abbas (RA), your weapons; from ad-Dahhak, the war your enemies wage. He closes the list by saying that the meaning is one. Al-Baghawi has your enemy's war, and brings as-Suddi's gloss, the blow of weapons landing among you. Ibn Kathir says only: in fighting.",
+            "bn": "মিন বা'সিকুম, তোমাদের বা'স থেকে। তাবারী বলেন, বা'স মানে লড়াই। কুরতুবী প্রথমে অর্থ করেন তোমাদের যুদ্ধ, তারপর আনেন আরও কয়েকটি মত। কারও মতে তলোয়ার, তীর ও বর্শা, মানে লড়াইয়ের হাতিয়ার। ইবন আব্বাস (রাঃ) থেকে: তোমাদের অস্ত্র। দাহহাক থেকে: তোমাদের শত্রুদের চালানো যুদ্ধ। শেষে তিনি বলেন, সব কটির অর্থ একই। বাগাভী বলেন তোমাদের শত্রুর যুদ্ধ, সঙ্গে আনেন সুদ্দীর ব্যাখ্যা: তোমাদের উপর এসে পড়া অস্ত্রের আঘাত। ইবন কাসীর শুধু বলেন: লড়াইয়ে।"
+          },
+          {
+            "en": "As-Sa'di calls the mail a shield for you and a safeguard in war, when the fighting grows fierce, and goes on to quote 16:81, where garments guard from heat and coats guard from ba's; the reflection on 16:81 takes up that verse. In all of these glosses the favour is that a person is kept from harm. The verse describes protection given to people in danger. It does not praise war, and it licenses no aggression against any person or community, then or now.",
+            "bn": "সা'দী বর্মকে বলেন তোমাদের জন্য ঢাল, আর যুদ্ধের সময় লড়াই তীব্র হলে তোমাদের হেফাজত। তারপর তিনি আনেন ১৬:৮১ আয়াত, যেখানে পোশাক বাঁচায় গরম থেকে, আর বর্ম বাঁচায় বা'স থেকে। সে আয়াতের কথা আছে ১৬:৮১ আয়াতের আলোচনায়। এসব ব্যাখ্যার প্রতিটিতেই নিয়ামতটা হলো মানুষের ক্ষতি থেকে বেঁচে যাওয়া। আয়াতটি বলছে বিপদে পড়া মানুষকে দেওয়া সুরক্ষার কথা। এতে যুদ্ধের প্রশংসা নেই। কোনো মানুষ বা জনগোষ্ঠীর উপর আগ্রাসনের অনুমতিও এ আয়াত দেয় না, সেকালেও না, আজও না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Softened by Wonder or by Fire",
+          "bn": "অলৌকিকভাবে, নাকি আগুনে নরম"
+        },
+        "p": [
+          {
+            "en": "The likenesses early commentators gave for the softened iron belong to the reflection on 34:10. Here as-Sa'di asks a further question: was this teaching outside the ordinary run of things? He sets out two possibilities. One, which he credits to the commentators, is that Allah softened the iron for Dawud (AS) until he worked it like dough and clay, without melting it over fire. The other is that Allah taught him in the ordinary way, through the means of melting iron that are known today.",
+            "bn": "নরম লোহার যেসব উপমা আগের যুগের তাফসীরকারেরা দিয়েছেন, সেগুলো আছে ৩৪:১০ আয়াতের আলোচনায়। সা'দী এখানে আরেকটা প্রশ্ন তোলেন: এ শিক্ষা কি স্বাভাবিক নিয়মের বাইরের কিছু ছিল? তিনি দুটি সম্ভাবনা রাখেন। একটি তিনি তাফসীরকারদের নামে বলেন: আল্লাহ দাঊদ (আঃ)-এর জন্য লোহা নরম করে দিয়েছিলেন, আগুনে না গলিয়েই তিনি তা খামির আর কাদার মতো গড়তেন। অন্যটি হলো, আল্লাহ তাঁকে শিখিয়েছিলেন স্বাভাবিক নিয়মেই, লোহা গলানোর যেসব উপায় আজ সবার জানা, সেগুলোর মাধ্যমে।"
+          },
+          {
+            "en": "As-Sa'di finds the second more apparent, and he argues from this verse. Allah counts the craft as a favour to His servants and tells them to be thankful for it. The very coats that Dawud (AS) made cannot be what is meant, so the favour lies in the kind, in armour as a thing people have been made able to produce. As for We softened iron for him, he says nothing there states that it happened without a cause. Then he ends: and Allah knows best.",
+            "bn": "সা'দীর কাছে দ্বিতীয়টিই বেশি স্পষ্ট মনে হয়, আর তাঁর যুক্তি আসে এ আয়াত থেকেই। আল্লাহ এ কারিগরিকে বান্দাদের উপর নিয়ামত হিসেবে গুনেছেন, তার শোকর করতেও বলেছেন। দাঊদ (আঃ) নিজে যে কটি বর্ম বানিয়েছিলেন, ঠিক সেগুলোই এখানে উদ্দেশ্য হতে পারে না। তাই নিয়ামতটা গোটা জিনিসটাতেই, যা বানানোর সামর্থ্য মানুষকে দেওয়া হয়েছে। আর 'আমি তাঁর জন্য লোহা নরম করেছি' কথাটায়, তিনি বলেন, এমন কিছু নেই যে তা কোনো উপায় ছাড়াই ঘটেছিল। শেষে তিনি বলেন: আল্লাহই ভালো জানেন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an gives both as well: either the iron became soft like wax in his hands, or he was taught to heat it until it softened and then to shape it, as foundries do. It does not choose between them, and neither does this reflection. The wonder that as-Sa'di reports from the commentators is not denied by asking the question. On either view the verb of the verse stands where it was: We taught him.",
+            "bn": "মাআরিফুল কুরআনও দুটোই রাখে: হয় তাঁর হাতে লোহা মোমের মতো নরম হয়ে যেত, নয়তো তাঁকে শেখানো হয়েছিল লোহা গরম করে নরম করতে, তারপর ছাঁচে গড়তে, যেমনটা ঢালাই কারখানায় হয়। কোনো একটিকে তা বেছে নেয় না, এ আলোচনাও নেয় না। তাফসীরকারদের নামে সা'দী যে অলৌকিক ঘটনার কথা জানান, প্রশ্নটা তুললেই তা অস্বীকার করা হয় না। যে মতই ধরা হোক, আয়াতের ক্রিয়াটি নিজের জায়গায় থাকে: আমি তাঁকে শিখিয়েছি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Root for Taking Up Trades",
+          "bn": "পেশা ধরার পক্ষে মূল দলিল"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi draws a principle: this verse is a root, asl, for taking up crafts and means. He is answering people who held that such means were laid down only for the weak. Means, he replies, are Allah's way in His creation, and whoever attacks that has attacked the Book and the Sunna. His other reason is close to daily life. By a craft a person keeps himself from needing people, and pushes harm and hardship away from himself.",
+            "bn": "কুরতুবী এখান থেকে একটি মূলনীতি টানেন: কারিগরি শেখা আর উপায় অবলম্বনের পক্ষে এ আয়াত এক আসল, মূল দলিল। তিনি জবাব দিচ্ছেন এমন কিছু লোকের, যাদের মতে এসব উপায় রাখা হয়েছে কেবল দুর্বলদের জন্য। তাঁর জবাব, উপায় হলো সৃষ্টির মধ্যে আল্লাহরই নিয়ম। যে একে আক্রমণ করে, সে আক্রমণ করে কিতাব ও সুন্নাহকে। তাঁর আরেকটি কারণ রোজকার জীবনের কাছাকাছি। হাতে কাজ থাকলে মানুষকে অন্যের কাছে হাত পাততে হয় না, আর নিজের কষ্ট ও ক্ষতিও সে ঠেকাতে পারে।"
+          },
+          {
+            "en": "Then he lists workers. Dawud (AS) made mail, worked palm leaves too, and ate from the work of his hand; Adam (AS) was a farmer, Nuh (AS) a carpenter, Luqman a tailor, and Talut a tanner or, it is said, a water-carrier. He gives no chain for the list, so it stands here as his report. One item is firmly known: that Dawud ate from what his own hands earned is in Sahih al-Bukhari (2072), and its wording is given in the reflection on 34:10.",
+            "bn": "এরপর তিনি কর্মজীবীদের এক তালিকা দেন। দাঊদ (আঃ) বর্ম বানাতেন, খেজুর পাতার কাজও করতেন, আর খেতেন নিজ হাতের কাজ থেকে। আদম (আঃ) ছিলেন চাষি, নূহ (আঃ) কাঠমিস্ত্রি, লুকমান দর্জি, আর তালূত চামড়ার কারিগর, কারও মতে পানি বহনকারী। তালিকাটির কোনো সনদ তিনি দেননি, তাই এখানে তা তাঁর বর্ণনা হিসেবেই থাকল। একটি কথা অবশ্য মজবুতভাবে জানা: দাঊদ নিজ হাতের উপার্জন থেকে খেতেন, তা আছে সহীহ বুখারীতে (২০৭২)। তার ভাষ্য দেওয়া আছে ৩৪:১০ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When a Skill Becomes Virtue",
+          "bn": "দক্ষতা কখন নেকি হয়"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an builds on the purpose the verse states. The need for protection is felt everywhere, it says, in religious and worldly matters alike, and that is why Allah says He taught this skill to Dawud (AS), as a gift to him. From this it concludes that learning and teaching any skill that serves people's need is an act of virtue, on one condition: that it is meant for the good of people, and not merely for the money it brings.",
+            "bn": "মাআরিফুল কুরআন এগোয় আয়াতে বলা উদ্দেশ্যটি ধরে। তার কথায়, সুরক্ষার প্রয়োজন সবখানেই আছে, দ্বীনের কাজে যেমন, দুনিয়ার কাজেও তেমন। এ জন্যই আল্লাহ বলেছেন, এ দক্ষতা তিনি দাঊদ (আঃ)-কে শিখিয়েছেন, আর তা ছিল তাঁর জন্য এক দান। এখান থেকে তার সিদ্ধান্ত: মানুষের প্রয়োজন মেটায় এমন যেকোনো দক্ষতা শেখা ও শেখানো নেকির কাজ। শর্ত একটাই। উদ্দেশ্য হতে হবে মানুষের উপকার, শুধু টাকা রোজগার নয়।"
+          },
+          {
+            "en": "That condition is about whom the work is for, and the verse has its own answer in two words side by side: labusin lakum, a thing worn, for you. We add an observation of our own here, not a commentator's. The for you comes even before the verse says what the thing does, so the people to be kept safe are named ahead of the protection itself. No commentary read here attaches a sound hadith to this verse, and the point needs none; it stands on the order of the words.",
+            "bn": "শর্তটা হলো কাজটা কার জন্য, আর আয়াতের নিজের উত্তর আছে পাশাপাশি দুটি শব্দে: লাবুসিন লাকুম, পরার জিনিস, তোমাদের জন্য। এখানে আমাদের নিজেদের একটি পর্যবেক্ষণ যোগ করি, এটি কোনো তাফসীরকারের নয়। জিনিসটা কী কাজ করে, আয়াত তা বলার আগেই এসেছে 'তোমাদের জন্য'। অর্থাৎ সুরক্ষার কথার আগেই এসেছে সেই মানুষদের কথা, যাদের রক্ষা করা হবে। এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে সহীহ কোনো হাদীস জোড়েনি। কথাটার জন্য তার দরকারও নেই, শব্দের ক্রমেই তা স্পষ্ট।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asked of Whom, Thanked How",
+          "bn": "প্রশ্ন কাদের, শোকর কীভাবে"
+        },
+        "p": [
+          {
+            "en": "The verse ends by asking: so will you be thankful? At-Tabari hears it put to people at large, and hears a command inside the question, so thank Me for it. We notice a small shift in his wording: the favour is in what Allah taught you of the making of mail, he writes, though it was Dawud (AS) who was taught. Al-Baghawi reports the question as spoken to Dawud and his household, and then, under it is said, to the people of Makka.",
+            "bn": "আয়াত শেষ হয় এক প্রশ্নে: তবে কি তোমরা শোকর করবে? তাবারীর কাছে প্রশ্নটা সব মানুষের প্রতি, আর তার ভেতরে তিনি শোনেন এক আদেশ: অতএব এর জন্য আমার শোকর করো। তাঁর ভাষায় ছোট্ট একটা বদল আমাদের চোখে পড়ে। তিনি লেখেন, নিয়ামতটা হলো বর্ম বানানোর যে কাজ আল্লাহ তোমাদের শিখিয়েছেন, অথচ শেখানো হয়েছিল দাঊদ (আঃ)-কে। বাগাভী বলেন, প্রশ্নটা দাঊদ ও তাঁর পরিবারের প্রতি। তারপর 'বলা হয়' দিয়ে আনেন আরেক মত: মক্কার লোকদের প্রতি।"
+          },
+          {
+            "en": "The thanks, too, is described in different ways. Al-Qurtubi has thanks for Allah's making the favour of mail easy for you, or, as is also said, thanks shown by obeying My Messenger; al-Baghawi words the address to the Makkans the same way. As-Sa'di and al-Muyassar look at the road the favour took: Allah made it flow by the hand of His servant Dawud (AS). In 34:13 his family is told to work in thanks, and the reflection there follows that command.",
+            "bn": "শোকর কেমন হবে, তা-ও তাঁরা একাধিকভাবে বলেন। কুরতুবীর এক ব্যাখ্যায়, আল্লাহ বর্মের নিয়ামত তোমাদের জন্য সহজ করেছেন, শোকর তারই জন্য। আরেক মতে, শোকর হলো আমার রাসূলের আনুগত্য। মক্কার লোকদের প্রতি সম্বোধনটাও বাগাভী এভাবেই বোঝান। সা'দী আর মুয়াসসার তাকান নিয়ামতটা যে পথে এল সেদিকে: আল্লাহ তা বইয়ে দিয়েছেন তাঁর বান্দা দাঊদ (আঃ)-এর হাত দিয়ে। ৩৪:১৩ আয়াতে তাঁর পরিবারকে বলা হয়েছে শোকর হিসেবে কাজ করতে। সে আদেশের কথা আছে ওই আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The closing thought is ours, not the commentators'. Most of what guards us still arrives by that road, through someone's hands. Somebody worked out the seat belt, the smoke alarm, the stitching on a firefighter's coat, and somebody taught them. To use such things and say nothing is to leave the question of 21:80 unanswered. So thank Allah for what shielded you today, by name if you can. Then look at your own trade, check the joint nobody will inspect, and ask whom it is for.",
+            "bn": "শেষ কথাটুকু আমাদের নিজেদের, তাফসীরকারদের নয়। যা আমাদের আগলে রাখে, তার বেশির ভাগ আজও আসে সেই পথেই, কারও না কারও হাত ঘুরে। গাড়ির সিটবেল্ট, ধোঁয়ার অ্যালার্ম, দমকলকর্মীর কোটের সেলাই, এসব কেউ ভেবে বের করেছে, আর তাকেও কেউ শিখিয়েছে। এগুলো ব্যবহার করে চুপ থাকা মানে ২১:৮০ আয়াতের প্রশ্নটার জবাব না দেওয়া। তাই আজ যা আপনাকে বাঁচিয়েছে, পারলে তার নাম ধরে আল্লাহর শোকর করুন। তারপর তাকান নিজের পেশার দিকে। যে জোড়াটা কেউ পরীক্ষা করবে না, সেটাও দেখে নিন, আর নিজেকে জিজ্ঞেস করুন: এ কাজ কার জন্য?"
+          }
+        ]
+      }
+    ]
+  },
   "21:81": {
     "sections": [
       {

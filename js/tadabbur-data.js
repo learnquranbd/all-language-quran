@@ -65547,6 +65547,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "An honoured place is still a servant's place. Be found at the post Allah has given you, do what He asks there, and leave to Him what is His alone.",
     "lessonBn": "সম্মানের জায়গাও বান্দারই জায়গা। আল্লাহ আপনাকে যেখানে রেখেছেন সেখানে হাজির থাকুন, তিনি যা চান তা করুন, আর যা শুধু তাঁর, তা তাঁরই থাকতে দিন।"
+  },
+  "21:80": {
+    "reflectionEn": "A prophet is taught to make coats of mail, and the verse says at once whom they are for: for you, to protect you. Judgement was given to him, and mountains and birds that joined his praise. Then comes this, a craft of small metal rings, with other people's lives resting on how well they fit. I look at what stands between me and harm on an ordinary day: a helmet, a lock, a wire someone wrapped with care. Somebody learned how to make each one, and all such teaching begins with Allah. The verse ends in a question: so will you be thankful? It reaches me every time something holds. Then it turns to my own hands. Whatever I know how to do, who is it for?",
+    "reflectionBn": "একজন নবীকে শেখানো হলো বর্ম বানানো। কার জন্য, আয়াত তা সঙ্গে সঙ্গেই বলে দেয়: তোমাদের জন্য, তোমাদের বাঁচাতে। তাঁকে দেওয়া হয়েছিল বিচারের জ্ঞান, আর তাঁর তাসবীহে গলা মেলাত পাহাড় ও পাখি। তারপর এল এই দান, ছোট ছোট ধাতুর কড়ার কাজ। কড়াগুলো কতটা ঠিকঠাক বসল, তার উপর নির্ভর করে অন্য মানুষের প্রাণ। আমি তাকাই নিজের সাধারণ একটা দিনের দিকে। বিপদ আর আমার মাঝখানে কী কী দাঁড়িয়ে আছে? একটা হেলমেট, দরজার তালা, যত্ন করে মোড়ানো একটা তার। প্রতিটিই কেউ না কেউ বানাতে শিখেছে, আর সব শিক্ষার শুরু আল্লাহর কাছ থেকে। আয়াত শেষ হয় এক প্রশ্নে: তবে কি তোমরা শোকর করবে? যতবার কোনো কিছু আমাকে বাঁচায়, প্রশ্নটা ততবার আমার কাছে আসে। তারপর তা ফেরে আমার নিজের হাতের দিকে। আমি যা পারি, তা কার জন্য?",
+    "pointsEn": [
+      "What protected me today that I used without a thought, and have I thanked Allah for it?",
+      "Who taught me the skill I live by, and when did I last pray for them?",
+      "If the people who depend on my work could see how I do it when no one checks, would they feel safe?",
+      "Do I measure my work by what it pays me, or also by whom it helps?",
+      "Which skill of mine could I teach to someone this month, so that the good of it does not stop with me?"
+    ],
+    "pointsBn": [
+      "আজ কোন জিনিস আমাকে বিপদ থেকে বাঁচিয়েছে, অথচ আমি খেয়ালও করিনি? তার জন্য কি আল্লাহর শোকর আদায় করেছি?",
+      "যে দক্ষতায় আমার রুজি চলে, তা কে শিখিয়েছিলেন? তাঁর জন্য শেষ কবে দোয়া করেছি?",
+      "আমার কাজের উপর যাঁরা ভরসা করেন, কেউ না দেখলে আমি কীভাবে কাজ করি তা দেখলে তাঁরা কি নিশ্চিন্ত থাকতেন?",
+      "নিজের কাজকে আমি কি শুধু আয় দিয়ে মাপি, নাকি কার উপকার হলো সেটাও দেখি?",
+      "আমার কোন দক্ষতা এ মাসে কাউকে শেখাতে পারি, যাতে তার কল্যাণ আমার মধ্যেই আটকে না থাকে?"
+    ],
+    "lessonEn": "Every skill that keeps people safe is a favour Allah taught; thank Him for the ones that shield you, and let your own skill be a shield for someone else.",
+    "lessonBn": "যে দক্ষতা মানুষকে নিরাপদ রাখে, তা আল্লাহরই শেখানো নিয়ামত। যা আপনাকে আগলে রাখে তার জন্য শোকর করুন, আর নিজের দক্ষতাকে করে তুলুন অন্য কারও ঢাল।"
   }
 };
 
