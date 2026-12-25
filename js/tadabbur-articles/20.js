@@ -919,6 +919,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "20:13": {
+    "sections": [
+      {
+        "h": {
+          "en": "Chosen, Then Asked to Listen",
+          "bn": "আগে বেছে নেওয়া, তারপর শোনা"
+        },
+        "p": [
+          {
+            "en": "Wa ana khtartuka fa-stami' li-ma yuha: and I have chosen you, so listen to what is revealed. The verse is five Arabic words, and it falls in the middle of a call. Musa (AS) has reached the fire and been called by name (20:11). He has been told who is calling, asked to take off his sandals, and told that he stands in the sacred valley (20:12). What is revealed to him begins in 20:14. Between the ground under his feet and the message itself stands this one line, with a gift in its first half and a task in its second.",
+            "bn": "ওয়া আনাখতারতুকা ফাসতামি' লিমা ইউহা: আর আমি তোমাকে বেছে নিয়েছি, তাই যা ওহী করা হচ্ছে তা শোনো। আরবিতে মাত্র পাঁচটি শব্দ, আর তা এসেছে একটা ডাকের মাঝখানে। মূসা (আঃ) আগুনের কাছে পৌঁছেছেন, তাঁকে নাম ধরে ডাকা হয়েছে (২০:১১)। তিনি জেনেছেন কে ডাকছেন, জুতা খোলার আদেশ পেয়েছেন, শুনেছেন যে তিনি পবিত্র উপত্যকায় দাঁড়িয়ে (২০:১২)। তাঁর কাছে যা ওহী করা হলো, তা শুরু হয় ২০:১৪ আয়াতে। পায়ের নিচের মাটি আর মূল বার্তার মাঝখানে এই একটি লাইন। এর প্রথম অর্ধেকে একটা দান, দ্বিতীয় অর্ধেকে একটা কাজ।"
+          },
+          {
+            "en": "The sandals and the valley have their own reflection at 20:12, and the first words of the revelation have theirs at 20:14, so these pages stay with what lies between. The order is worth noticing. The errand to Pharaoh is not named until 20:24. Before Musa (AS) is told to go to anyone or to say anything, he is told that he has been chosen, and that he is to listen.",
+            "bn": "জুতা আর উপত্যকার কথা আছে ২০:১২ আয়াতের আলোচনায়, ওহীর প্রথম কথাগুলো আছে ২০:১৪ আয়াতের আলোচনায়। এখানে তাই থাকছে শুধু মাঝখানের কথাটুকু। ক্রমটা খেয়াল করার মতো। ফেরাউনের কাছে যাওয়ার আদেশ আসবে আরও পরে, ২০:২৪ আয়াতে। কারও কাছে যেতে বা কাউকে কিছু বলতে বলার আগে মূসা (আঃ)-কে জানানো হলো, তাঁকে বেছে নেওয়া হয়েছে, আর তাঁকে শুনতে হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Chosen to Carry a Message",
+          "bn": "বার্তা বহনের জন্য বাছাই"
+        },
+        "p": [
+          {
+            "en": "Chosen for what? The commentaries read here largely agree. The Muyassar has: I have chosen you, O Musa, for My message. Al-Qurtubi glosses the clause as I have singled you out for the message, and al-Baghawi as I have singled you out with My messages. At-Tabari looks further down the road: We selected you for Our message, to those We send you to. In his wording the people who will later hear the message are already in view, though the verse has not yet named them.",
+            "bn": "কীসের জন্য বেছে নেওয়া? এখানে পড়া তাফসীরগুলো মোটামুটি একমত। মুয়াসসার বলে: হে মূসা, আমার রিসালাতের জন্য আমি তোমাকে বেছে নিয়েছি। কুরতুবীর ব্যাখ্যায়, রিসালাতের জন্য তোমাকে মনোনীত করেছি। বাগাভীর কথায়, আমার রিসালাত দিয়ে তোমাকে মনোনীত করেছি। তাবারীর দৃষ্টি যায় আরেকটু সামনে: আমরা তোমাকে নির্বাচন করেছি আমাদের রিসালাতের জন্য, যাদের কাছে তোমাকে পাঠাব তাদের প্রতি। পরে যারা এই বার্তা শুনবে, তাঁর কথায় তারা এখনই চোখের সামনে এসে গেছে, যদিও আয়াতে তাদের নাম এখনো আসেনি।"
+          },
+          {
+            "en": "Ibn Kathir explains the clause through another verse, 7:144, where Allah tells Musa (AS) that He has chosen him over the people with His messages and His speech. The people there, he says, are all who were alive in his time. So the comparison is with his own age, and it sets up no ranking of one prophet against another; the reflection on 6:154 gives Ibn Kathir's words on that. The same verse, 7:144, ends by telling Musa (AS) to take what he was given and be among the grateful.",
+            "bn": "ইবন কাসীর কথাটা বোঝান আরেকটি আয়াত দিয়ে। ৭:১৪৪ আয়াতে আল্লাহ মূসা (আঃ)-কে বলেন, তিনি তাঁকে তাঁর রিসালাত ও কালাম দিয়ে মানুষের উপর বেছে নিয়েছেন। সেখানে মানুষ বলতে, ইবন কাসীরের মতে, তাঁর যুগে যারা ছিল তারা সবাই। তুলনাটা তাই তাঁর নিজের যুগের সঙ্গে। এক নবীর সঙ্গে আরেক নবীর মর্যাদার হিসাব এতে নেই; এ নিয়ে ইবন কাসীরের কথা আছে ৬:১৫৪ আয়াতের আলোচনায়। ৭:১৪৪ আয়াতটি শেষ হয় এই আদেশে: যা দিয়েছি তা নাও, আর শোকরকারীদের একজন হও।"
+          },
+          {
+            "en": "Ibn Kathir also passes on, under the words it has been said, an exchange about why Musa (AS) was singled out for speech. He names no source for it and gives no grading, so it is mentioned here and left there. The verse itself states the choice and who made it, and gives no reason. Nor can a reader borrow the line: revelation was given to prophets, and no one who hears this verse today is being told that he has been chosen as Musa (AS) was.",
+            "bn": "মূসা (আঃ)-কে কেন কথা বলার জন্য আলাদা করা হলো, তা নিয়ে একটি কথোপকথনও ইবন কাসীর 'বলা হয়েছে' বলে উল্লেখ করেন। এর কোনো সূত্র তিনি দেননি, মান নিয়েও কিছু বলেননি। তাই এখানে শুধু উল্লেখটুকুই থাকল। আয়াত নিজে জানায় বেছে নেওয়ার কথা, আর কে বেছে নিয়েছেন সেই কথা; কারণ জানায় না। কোনো পাঠক এই কথাটা নিজের জন্য ধারও নিতে পারেন না। ওহী এসেছে নবীদের কাছে। আজ যে এই আয়াত শুনছে, তাকে বলা হচ্ছে না যে মূসা (আঃ)-এর মতো তাকেও বেছে নেওয়া হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Choice, Two Recited Forms",
+          "bn": "এক বাছাই, দুই কিরাআত"
+        },
+        "p": [
+          {
+            "en": "The first half has come down in two recited forms. One is wa ana khtartuka, and I have chosen you. The other, the reading of Hamza, is in the plural: We have chosen you, which al-Baghawi says is for majesty. For the singular al-Qurtubi names the reciters of Madinah, Abu 'Amr, 'Asim and al-Kisa'i. At-Tabari sorts the two by city, giving the plural to the general body of Kufa's reciters, and the singular to the general body of those of Madinah and Basra and to some of the Kufans.",
+            "bn": "প্রথম অর্ধেকটি দুইভাবে পড়া হয়ে এসেছে। একটি হলো ওয়া আনাখতারতুকা, আর আমি তোমাকে বেছে নিয়েছি। অন্যটি হামযার কিরাআত, বহুবচনে: আমরা তোমাকে বেছে নিয়েছি। বাগাভী বলেন, এই বহুবচন মহিমা বোঝাতে। একবচনের পাঠে কুরতুবী নাম নেন মদীনার কারীদের, আবু আমরের, আসিমের আর কিসাঈর। তাবারী ভাগ করেন শহর ধরে। বহুবচন পড়েছেন কুফার কারীদের বেশির ভাগ, আর একবচন পড়েছেন মদীনা ও বসরার কারীদের বেশির ভাগ এবং কুফার কেউ কেউ।"
+          },
+          {
+            "en": "At-Tabari explains that those who read the plural tie it back to he was called in 20:11, so that the choice becomes part of what the call said. The singular he describes as Allah telling, of Himself, that He chose him. His verdict favours neither. Both are readings recited by people of knowledge in the Qur'an, their meanings agree, and whichever of them a reciter uses, he has recited correctly.",
+            "bn": "তাবারী ব্যাখ্যা করেন, যাঁরা বহুবচন পড়েন তাঁরা একে জুড়ে দেন ২০:১১ আয়াতের 'তাঁকে ডাকা হলো' কথার সঙ্গে। তখন বেছে নেওয়ার কথাটাও সেই ডাকেরই অংশ হয়ে যায়। আর একবচনের পাঠে, তাঁর বর্ণনায়, আল্লাহ নিজের সম্পর্কে জানাচ্ছেন যে তিনি তাঁকে বেছে নিয়েছেন। রায়ে তিনি কোনো একদিকে ঝোঁকেন না। দুটিই এমন কিরাআত, যা কুরআনের জ্ঞানীরা পড়েছেন। দুটির অর্থও এক। যে যেটিই পড়ুক, সে ঠিক পড়েছে।"
+          },
+          {
+            "en": "Al-Qurtubi agrees that the meaning is one, then passes on a preference from an-Nahhas, who finds the singular more fitting here for two reasons. It is closer to the written text, and it suits the run of the speech, since the words just before were I am your Lord, so take off your sandals, and the address went on in that manner. This reflection settles nothing between the two, for in either form Musa (AS) hears the same news: the choice was Allah's.",
+            "bn": "অর্থ যে একই, কুরতুবীও তা বলেন। তারপর তিনি নাহহাসের একটি মত তুলে ধরেন। নাহহাসের কাছে এখানে একবচনের পাঠটি বেশি মানানসই, দুই কারণে। লিখিত রূপের সঙ্গে এর মিল বেশি। কথার ধারার সঙ্গেও এটি খাপ খায়, কারণ ঠিক আগেই বলা হয়েছে আমি তোমার রব, তাই জুতা খুলে ফেলো, আর সম্বোধন চলেছে সেভাবেই। এই আলোচনা কিরাআত দুটির মধ্যে কোনো ফয়সালা দেয় না। যেভাবেই পড়া হোক, মূসা (আঃ) একই খবর পাচ্ছেন: বেছে নিয়েছেন আল্লাহ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Favour That Calls for Thanks",
+          "bn": "যে নিয়ামত শোকর চায়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di dwells on the first half as a gift. I picked you out and selected you from among the people, he paraphrases, and he calls this the greatest favour and kindness that Allah bestowed on Musa (AS). A favour like that, he goes on, requires thanks that are fit for it. Then comes the link between the two halves: and this is why He said, so listen to what is revealed. On his reading the command is no change of subject. It follows from the favour.",
+            "bn": "সা'দী প্রথম অর্ধেকটিকে দেখেন দান হিসেবে। তাঁর ভাষায়, মানুষের মধ্য থেকে আমি তোমাকে বাছাই করেছি, মনোনীত করেছি। তিনি বলেন, মূসা (আঃ)-এর উপর আল্লাহর সবচেয়ে বড় নিয়ামত ও অনুগ্রহ এটাই। এমন নিয়ামত তার উপযুক্ত শোকর দাবি করে। এরপরই তিনি দুই অর্ধেককে জোড়া দেন: এ কারণেই আল্লাহ বললেন, তাই যা ওহী করা হচ্ছে তা শোনো। তাঁর ব্যাখ্যায় আদেশটা তাই নতুন কোনো প্রসঙ্গ নয়। নিয়ামতের সূত্র ধরেই তা এসেছে।"
+          },
+          {
+            "en": "That can correct how we usually think of thanks. We reach for words first, and words have their place. Here the servant who has just been told of the greatest favour given to him is not asked, in this verse, to say anything. He is asked for his attention. Gratitude does not end there, and the next verse goes on to worship and prayer. But it can begin there, with an ear turned to the One who gave, before a sentence has been put together.",
+            "bn": "শোকর নিয়ে আমাদের চেনা ধারণাটা এতে একটু শুধরে যায়। আমরা আগে কথা খুঁজি, কথার জায়গাও আছে। কিন্তু যে বান্দা এইমাত্র নিজের পাওয়া সবচেয়ে বড় নিয়ামতের কথা জানলেন, এই আয়াতে তাঁকে কিছু বলতে বলা হয়নি। চাওয়া হয়েছে তাঁর মনোযোগ। শোকর এখানেই শেষ নয়, পরের আয়াতেই আসে ইবাদত আর নামাযের কথা। তবে শুরুটা এখান থেকে হতে পারে। মুখে একটা বাক্য গুছিয়ে ওঠার আগেই যিনি দিয়েছেন তাঁর দিকে কান ফেরানো যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hear It, Keep It, Do It",
+          "bn": "শোনা, মনে রাখা, আমল করা"
+        },
+        "p": [
+          {
+            "en": "Then the command itself, fa-stami' li-ma yuha. At-Tabari unfolds it: listen to Our revelation that We reveal to you, retain it, and act by it. Ibn Kathir puts it in the present: listen now to what I say to you and reveal to you. As-Sa'di turns to the ear: lend your hearing to what is revealed to you. For at-Tabari, then, the listening is not over when the words have been heard. It goes on in what is kept and in what is done.",
+            "bn": "এবার আদেশটা, ফাসতামি' লিমা ইউহা। তাবারী একে খুলে বলেন: আমরা তোমার কাছে যে ওহী পাঠাচ্ছি তা শোনো, তা মনে ধরে রাখো, আর সে অনুযায়ী আমল করো। ইবন কাসীর কথাটাকে নিয়ে আসেন ঠিক সেই মুহূর্তে: আমি তোমাকে যা বলছি আর যা ওহী করছি, এখন তা শোনো। সা'দী বলেন কানের কথা: তোমার কাছে যা ওহী করা হলো, তার দিকে কান পেতে দাও। তাবারীর ব্যাখ্যায় তাই কথা কানে পৌঁছালেই শোনা ফুরিয়ে যায় না। যা মনে থাকে আর যা কাজে আসে, তার মধ্যেও শোনা চলতে থাকে।"
+          },
+          {
+            "en": "As-Sa'di also says why it deserves this. What is revealed is worthy of being listened to, because it is the root of the religion and its beginning, and the pillar of the call to Islam. Al-Qurtubi gives a reason from the listener's side: it is by this that understanding from Allah is gained. A message on which everything after it will rest has to be heard properly before it can be carried to anyone.",
+            "bn": "কেন এভাবে শুনতে হবে, সা'দী তা-ও বলেন। যা ওহী করা হচ্ছে তা কান পেতে শোনারই যোগ্য, কারণ তা দ্বীনের মূল ও সূচনা, আর ইসলামের দাওয়াতের খুঁটি। কুরতুবী কারণ দেখান শ্রোতার দিক থেকে: এভাবেই আল্লাহর পক্ষ থেকে বুঝ মেলে। যে বার্তার উপর পরের সবকিছু দাঁড়াবে, তা কারও কাছে বয়ে নেওয়ার আগে ঠিকমতো শুনে নিতে হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Listening, Praised and Blamed",
+          "bn": "যে শোনার প্রশংসা, যে শোনার নিন্দা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi treats this half of the verse as a single topic, how to listen well, and gathers three more verses around it. Allah has praised good listening: 39:18 speaks of those who listen to what is said and follow the best of it, and calls them the ones Allah has guided. He has blamed its opposite: in 17:47 He says that He knows best how certain people listened. And He has commanded it, to teach His servants good manners, in 7:204: when the Qur'an is recited, listen to it and be silent, so that you may be shown mercy.",
+            "bn": "আয়াতের এই অর্ধেকে কুরতুবীর আলোচনা একটাই বিষয় নিয়ে, কীভাবে ভালো করে শুনতে হয়। এর পাশে তিনি আরও তিনটি আয়াত জড়ো করেন। সুন্দর করে শোনার প্রশংসা আল্লাহ করেছেন: ৩৯:১৮ আয়াতে আছে তাদের কথা, যারা মন দিয়ে কথা শোনে আর তার সেরাটা মেনে চলে। আল্লাহ তাদেরই পথ দেখিয়েছেন। এর উল্টোটার নিন্দাও করেছেন: ১৭:৪৭ আয়াতে তিনি বলেন, কিছু লোক কীভাবে শুনত তা তিনিই সবচেয়ে ভালো জানেন। আর বান্দাদের আদব শেখাতে এর আদেশও দিয়েছেন ৭:২০৪ আয়াতে: কুরআন পড়া হলে তা মন দিয়ে শোনো আর চুপ থাকো, যাতে তোমাদের উপর রহমত হয়।"
+          },
+          {
+            "en": "What he singles out for praise is exact: the listener who falls silent to hear Allah's speech with his mind present. The listeners of 17:47 had ears too, and the reflection on that verse tells what they came for. That verse describes certain people in the Prophet's ﷺ own day and licenses nothing against any living person or community. Its use for a reader is inward, as a question about his own listening. The duty of quiet while the Qur'an is recited is taken up in the reflection on 41:28.",
+            "bn": "প্রশংসাটা ঠিক কার, কুরতুবী তা স্পষ্ট করে দেন: যে আল্লাহর কালাম শোনার জন্য চুপ হয়ে যায়, আর তার মন সেখানে হাজির থাকে। ১৭:৪৭ আয়াতের লোকদেরও কান ছিল; তারা কী উদ্দেশ্যে এসেছিল, সেই আয়াতের আলোচনায় তা আছে। আয়াতটি নবী ﷺ-এর যুগের কিছু মানুষের বর্ণনা দেয়। আজকের কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে তা কোনো কিছুর অনুমতি দেয় না। পাঠকের জন্য এর কাজ নিজের ভেতরে তাকানো, নিজের শোনা নিয়ে প্রশ্ন করা। কুরআন তিলাওয়াতের সময় চুপ থাকার দায়িত্ব নিয়ে কথা আছে ৪১:২৮ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Five Manners From Wahb",
+          "bn": "ওয়াহবের বলা পাঁচ আদব"
+        },
+        "p": [
+          {
+            "en": "Next al-Qurtubi brings a saying reported from Wahb ibn Munabbih. Among the manners of listening, it runs, are stillness of the limbs, lowering the gaze, giving the ear, presence of mind, and the resolve to act; and that is listening as Allah loves it. This is a saying of Wahb's, not a hadith, and it is given here as his. Five things are named, and only one of them is done with the ear.",
+            "bn": "এরপর কুরতুবী আনেন ওয়াহব ইবন মুনাব্বিহ থেকে বর্ণিত একটি কথা। শোনার আদবের মধ্যে আছে অঙ্গপ্রত্যঙ্গ স্থির রাখা, দৃষ্টি নামিয়ে রাখা, কান পেতে দেওয়া, মন হাজির রাখা, আর আমল করার দৃঢ় ইচ্ছা। আল্লাহ যেমন শোনা ভালোবাসেন, তা এটাই। কথাটা ওয়াহবের, হাদিস নয়, আর এখানে তাঁর কথা হিসেবেই রাখা হলো। পাঁচটি জিনিসের নাম এসেছে, তার মধ্যে কানের কাজ মাত্র একটি।"
+          },
+          {
+            "en": "The passage then says what each is for. The servant holds his limbs back from being busy, so that his heart is not drawn away from what he hears. He lowers his eyes, so that his heart is not distracted by what he sees. He gathers in his mind, so that it talks to itself about nothing but what he is listening to. And he resolves to understand, and then to act on what he understands. The body is quietened for the sake of the heart.",
+            "bn": "কোন আদব কী কাজে লাগে, এরপর তা-ও বলা আছে। বান্দা অঙ্গপ্রত্যঙ্গকে ব্যস্ততা থেকে সরিয়ে রাখে, যাতে যা শুনছে তা থেকে অন্তর সরে না যায়। চোখ নামিয়ে রাখে, যাতে চোখের সামনের জিনিসে অন্তর ভুলে না থাকে। মনকে গুটিয়ে আনে, যাতে যা শুনছে তা ছাড়া আর কিছু নিয়ে সে নিজের সঙ্গে কথা না বলে। আর ঠিক করে নেয় যে সে বুঝবে, তারপর যা বুঝল সে অনুযায়ী আমল করবে। শরীরকে শান্ত করা হচ্ছে অন্তরের জন্যই।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an cites Wahb too, and applies his words to the recitation of the Qur'an: sit still, let no part of the body be taken up with other work, keep the eyes down, and fix the mind on understanding the meaning. Whoever listens with this respect, it says, Allah rewards with a better understanding of His word. When al-Qurtubi reaches 50:37, on whoever gives ear while present, he says that how to listen, and what listening yields, has already been covered in Ta-Ha. He gives no verse number, but his passage on this verse fits that description.",
+            "bn": "মাআরিফুল কুরআনও ওয়াহবের কথা আনে, আর তা প্রয়োগ করে কুরআন তিলাওয়াত শোনার বেলায়। স্থির হয়ে বসুন, শরীরের কোনো অঙ্গকে অন্য কাজে লাগাবেন না, চোখ নামিয়ে রাখুন, মন দিন অর্থ বোঝার দিকে। যে এমন আদবের সঙ্গে শোনে, আল্লাহ তাকে পুরস্কার দেন তাঁর কালামের আরও ভালো বুঝ দিয়ে। যে হাজির থেকে কান পেতে দেয়, তার কথা আছে ৫০:৩৭ আয়াতে। সেখানে কুরতুবী বলেন, কীভাবে শুনতে হয় আর শোনার ফল কী, তা সূরা ত্ব-হায় আগেই বলা হয়েছে। আয়াতের নম্বর তিনি দেননি, তবে এ আয়াত নিয়ে তাঁর আলোচনাটি সেই বর্ণনার সঙ্গে মেলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Knowledge Starts",
+          "bn": "ইলমের শুরু যেখানে"
+        },
+        "p": [
+          {
+            "en": "After Wahb, al-Qurtubi cites Sufyan ibn 'Uyayna, who put the stages of knowledge in order: its first is listening, then understanding, then keeping, then acting, then spreading. Spreading comes last, with four steps in front of it. Musa (AS) will be sent to Pharaoh in 20:24, and the command to listen comes to him before that. Anyone eager to pass on what he heard this morning can look at Sufyan's list and see which of the middle steps he has skipped.",
+            "bn": "ওয়াহবের পর কুরতুবী উদ্ধৃত করেন সুফিয়ান ইবন উয়াইনাকে, যিনি ইলমের ধাপগুলো পরপর সাজিয়েছেন: প্রথমে শোনা, তারপর বোঝা, তারপর মনে রাখা, তারপর আমল, তারপর ছড়িয়ে দেওয়া। ছড়িয়ে দেওয়া আসে সবার শেষে, তার আগে চারটি ধাপ। মূসা (আঃ)-কে ফেরাউনের কাছে পাঠানো হবে ২০:২৪ আয়াতে, আর শোনার আদেশ আসে তারও আগে। আজ সকালে যা শুনলাম তা-ই অন্যকে শোনাতে যে ব্যস্ত, সে সুফিয়ানের তালিকাটা একবার দেখে নিতে পারে, মাঝের কোন ধাপটা বাদ পড়ে গেছে।"
+          },
+          {
+            "en": "The passage closes on hope. When a servant listens to the Book of Allah and the Sunnah of His Prophet ﷺ with a truthful intention, in the way Allah loves, Allah gives him understanding as He loves and places a light for him in his heart. This too is a scholar's statement and not a narration. It asks for more than a quiet room. It asks what the listener has come for.",
+            "bn": "আলোচনাটা শেষ হয় আশার কথা দিয়ে। বান্দা যখন আল্লাহর কিতাব আর তাঁর নবী ﷺ-এর সুন্নাহ সাচ্চা নিয়তে শোনে, আল্লাহ যেভাবে ভালোবাসেন সেভাবে, তখন আল্লাহ তাকে তেমন বুঝ দেন যেমন তিনি ভালোবাসেন, আর তার অন্তরে তার জন্য একটা নূর রেখে দেন। এটাও একজন আলেমের কথা, কোনো হাদিস নয়। এতে শুধু নিরিবিলি একটা ঘর চাওয়া হয়নি। জানতে চাওয়া হয়েছে, শ্রোতা এসেছে কীসের জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Within Reach of a Recitation",
+          "bn": "তিলাওয়াত যখন কানের কাছে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi also relays, through Ibn 'Atiyya and his father, how a later preacher, Abu l-Fadl al-Jawhari, pictured Musa (AS) as he listened. No chain carries that picture back to the moment itself, so it is only mentioned here, and nothing is built on it. Nor does any of the commentaries read here attach a hadith to this verse; the narrations on a missed prayer that Ibn Kathir brings nearby belong to 20:14. What the verse itself gives is the command to listen, and that is enough to act on.",
+            "bn": "মূসা (আঃ)-এর শোনার মুহূর্তটাকে পরের যুগের এক ওয়ায়েজ, আবুল ফাদল আল-জাওহারী, কীভাবে কল্পনা করেছিলেন, ইবন আতিয়্যা ও তাঁর পিতার সূত্রে কুরতুবী তা-ও আনেন। সেই ছবিকে মূল মুহূর্ত পর্যন্ত পৌঁছে দেয় এমন কোনো সনদ নেই। তাই এখানে শুধু উল্লেখটুকু থাকল, এর উপর কিছু দাঁড় করানো হলো না। এখানে পড়া কোনো তাফসীর এই আয়াতের সঙ্গে কোনো হাদিসও জুড়ে দেয় না। ছুটে যাওয়া নামায নিয়ে ইবন কাসীর কাছেই যে হাদিসগুলো আনেন, সেগুলো ২০:১৪ আয়াতের। আয়াত নিজে যা দেয় তা হলো শোনার আদেশ, আর আমল করার জন্য সেটুকুই যথেষ্ট।"
+          },
+          {
+            "en": "The choice in this verse belongs to Musa (AS). The manner of receiving is open to anyone within reach of a recitation. So the next time it begins, in a prayer led aloud or from a phone on the table, put the thing in your hand down. Lower your eyes. Let your mind stop its own conversation for the length of one page, or one verse. Then take at-Tabari's last word, act, and choose one thing heard to do before the day is over. Which verse did you last hear, and what has it changed?",
+            "bn": "এই আয়াতে বেছে নেওয়ার কথাটা মূসা (আঃ)-এর জন্য। তবে গ্রহণ করার আদবটা যে কেউ শিখতে পারে, যার কানে তিলাওয়াত পৌঁছায়। পরেরবার যখন তিলাওয়াত শুরু হবে, জামাতের নামাযে হোক বা টেবিলে রাখা ফোনে, হাতের জিনিসটা নামিয়ে রাখুন। চোখ নামান। একটা পৃষ্ঠা, কিংবা একটা আয়াতের সময়টুকু মনের নিজের সঙ্গে কথা বলা থামান। তারপর তাবারীর শেষ কথাটা নিন, আমল করো। যা শুনলেন তার একটা কাজ বেছে নিন, দিন ফুরানোর আগেই করার জন্য। সর্বশেষ কোন আয়াতটা শুনেছেন, আর তাতে কী বদলেছে?"
+          }
+        ]
+      }
+    ]
+  },
   "20:14": {
     "sections": [
       {

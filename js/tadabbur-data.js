@@ -67387,6 +67387,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Leave the verdict in this verse to Allah; ask whom your own deeds are really for, and when someone stumbles, want to see them back on their feet.",
     "lessonBn": "এ আয়াতের ফয়সালা আল্লাহর হাতেই ছেড়ে দিন। নিজের আমল আসলে কার জন্য, সেটা যাচাই করুন, আর কেউ হোঁচট খেলে মন থেকে চান সে আবার উঠে দাঁড়াক।"
+  },
+  "20:13": {
+    "reflectionEn": "A little while ago he was a traveller looking for fire for his family. Now he has been called by name, told whose voice it is, and asked to take off his sandals. Then he hears: I have chosen you. What comes next is not a title, and not yet an errand. It is one quiet task: so listen. The man who will soon speak before a king is first asked to be still and hear. None of us is chosen as he was, and no revelation will come to us. But what was revealed is recited within our hearing every day. When it begins, do my hands stop and my eyes come down, or does it play on behind my other thoughts?",
+    "reflectionBn": "একটু আগেও তিনি ছিলেন এক মুসাফির, পরিবারের জন্য আগুন খুঁজছিলেন। এখন তাঁকে নাম ধরে ডাকা হয়েছে, জানানো হয়েছে কে ডাকছেন, জুতা খুলতে বলা হয়েছে। তারপর তিনি শুনলেন: আমি তোমাকে বেছে নিয়েছি। এর পরে কোনো উপাধি এল না, কোনো অভিযানের কথাও তখনো নয়। এল শান্ত একটা কাজ: তাই শোনো। পরে যিনি এক বাদশাহর সামনে কথা বলবেন, তাঁকে আগে স্থির হয়ে শুনতে বলা হলো। তাঁকে যেভাবে বেছে নেওয়া হয়েছিল, আমাদের কাউকে সেভাবে নেওয়া হয়নি, আমাদের কাছে ওহীও আসবে না। তবে যা নাযিল হয়েছে, তার তিলাওয়াত রোজই আমাদের কানে আসে। সেটা শুরু হলে আমার হাত কি থামে, চোখ কি নামে? নাকি আমার হাজার ভাবনার পেছনে তা বেজেই চলে?",
+    "pointsEn": [
+      "When the Qur'an is recited near me, what do my hands, my eyes and my mind usually go on doing?",
+      "What have I been given that I never earned, and what would fitting thanks for it look like this week?",
+      "Do I listen so that I can act, or only so that I can say I have heard?",
+      "Which verse have I known for years and never yet carried into a single day?",
+      "Before I speak to others about the religion, how much have I sat quietly and taken in?"
+    ],
+    "pointsBn": [
+      "আমার কাছে কোথাও কুরআন তিলাওয়াত হলে আমার হাত, চোখ আর মন সাধারণত কী নিয়ে ব্যস্ত থাকে?",
+      "নিজে অর্জন করিনি, এমন কী কী আমি পেয়েছি? এ সপ্তাহে তার মানানসই শোকর কেমন হতে পারে?",
+      "আমি কি আমল করার জন্য শুনি, নাকি শুধু শুনেছি বলতে পারার জন্য?",
+      "কোন আয়াতটা বহু বছর ধরে জানি, অথচ একটা দিনের জন্যও জীবনে নামিয়ে আনিনি?",
+      "অন্যকে দ্বীনের কথা বলার আগে আমি নিজে চুপচাপ বসে কতটুকু শুনেছি, কতটুকু নিয়েছি?"
+    ],
+    "lessonEn": "When Allah's words are recited, be still and listen with your whole mind, ready to act on what you hear; attention is where thanks for His gift begins.",
+    "lessonBn": "আল্লাহর কালাম তিলাওয়াত হলে স্থির হয়ে পুরো মন দিয়ে শুনুন, যা শুনছেন তা আমল করার নিয়ত নিয়ে। তাঁর নিয়ামতের শোকর শুরু হয় এই মনোযোগ থেকেই।"
   }
 };
 
