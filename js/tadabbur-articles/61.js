@@ -603,6 +603,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "61:9": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Sender Named First",
+          "bn": "আগে প্রেরকের পরিচয়"
+        },
+        "p": [
+          {
+            "en": "Huwa alladhi arsala rasulahu bi-l-huda wa-dini l-haqq: it is He who sent His Messenger with guidance and the religion of truth. The sentence opens with the Sender. Before we hear what came, or what is to become of it, we hear whose act this was. Then comes the aim, li-yuzhirahu 'ala d-dini kullihi, to make it manifest over all religion, and the close, though those who associate partners with Allah dislike it. In at-Tabari's paraphrase the second act is Allah's as well: He makes manifest His true religion, with which He sent His Messenger.",
+            "bn": "হুয়াল্লাযী আরসালা রাসূলাহু বিল হুদা ওয়া দীনিল হাক্ক: তিনিই তাঁর রাসূলকে পাঠিয়েছেন হিদায়াত ও সত্য দ্বীন দিয়ে। বাক্য শুরু হয় প্রেরককে দিয়ে। কী এল, তার কী হবে, এসব শোনার আগেই আমরা জেনে যাই কাজটা কার। এরপর আসে উদ্দেশ্য, লিইউযহিরাহু আলাদ দীনি কুল্লিহি, যাতে একে সব দ্বীনের উপর প্রকাশ করে দেন। আর শেষ কথা, যদিও মুশরিকরা তা অপছন্দ করে। তাবারীর ব্যাখ্যায় দ্বিতীয় কাজটিও আল্লাহর: যে সত্য দ্বীন দিয়ে তিনি রাসূলকে পাঠিয়েছেন, তিনিই তা প্রকাশ করেন।"
+          },
+          {
+            "en": "The surah has been speaking of messengers. In 61:6 'Isa (AS) gives glad tidings of a messenger to come after him, and in 61:8 there are people who want to put out Allah's light with their mouths. This verse answers with a sending. Its fourteen words give the listener no task; the question put to the believers comes in 61:10 and its answer in 61:11. The same words stand in 9:33, straight after the verse on the light, which has its own reflection at 9:32. In 48:28 they return with a different ending, Allah as sufficient witness.",
+            "bn": "সূরাটি রাসূলদের কথাই বলে আসছে। ৬১:৬ আয়াতে ঈসা (আঃ) তাঁর পরে আসা এক রাসূলের সুসংবাদ দেন। ৬১:৮ আয়াতে আছে সেসব মানুষের কথা, যারা মুখের ফুঁয়ে আল্লাহর নূর নিভিয়ে দিতে চায়। এ আয়াত তার জবাব দেয় রাসূল পাঠানোর কথা বলে। এর চৌদ্দটি শব্দে শ্রোতাকে কোনো কাজ দেওয়া হয়নি। মুমিনদের কাছে প্রশ্ন আসে ৬১:১০ আয়াতে, উত্তর ৬১:১১ আয়াতে। হুবহু এই কথাগুলোই আছে ৯:৩৩ আয়াতে, নূরের আয়াতটির ঠিক পরে, যার আলোচনা আছে ৯:৩২-এর পাতায়। ৪৮:২৮ আয়াতে কথাগুলো ফিরে আসে ভিন্ন সমাপ্তি নিয়ে: সাক্ষী হিসেবে আল্লাহই যথেষ্ট।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Two Words Hold",
+          "bn": "দুই শব্দের ভেতরে যা আছে"
+        },
+        "p": [
+          {
+            "en": "What was sent is named in two parts, guidance and the religion of truth, and the commentaries read here fill them in differently. At-Tabari explains the guidance as the clear setting out of the truth, and the religion of truth as the religion of Allah, which is Islam. Al-Muyassar says the Qur'an and the religion of Islam. For the guidance al-Qurtubi gives truth and right direction. None of these shuts out the others: a Book, the truth it makes clear, and the way of life it asks for.",
+            "bn": "যা পাঠানো হয়েছে, তার নাম এসেছে দুই ভাগে: হিদায়াত আর সত্য দ্বীন। এখানে পড়া তাফসীরগুলো ভাগ দুটিকে নানাভাবে খুলে বলে। তাবারীর কাছে হিদায়াত মানে সত্যকে পরিষ্কার করে তুলে ধরা, আর সত্য দ্বীন মানে আল্লাহর দ্বীন, অর্থাৎ ইসলাম। মুয়াসসার বলে, কুরআন ও দ্বীন ইসলাম। হিদায়াতের অর্থে কুরতুবী বলেন সত্য ও সঠিক পথ। এর কোনোটিই অন্যটিকে বাদ দেয় না: কিতাব, সেই কিতাব যে সত্য স্পষ্ট করে, আর যে জীবন সে চায়।"
+          },
+          {
+            "en": "Ibn Kathir and as-Sa'di draw the line between knowing and doing. For Ibn Kathir the guidance is what the Messenger ﷺ brought of true reports, sound faith and useful knowledge, and the religion of truth is righteous deeds, sound and of benefit in this world and the next. As-Sa'di puts it more briefly: useful knowledge and righteous action. Read with them, the verse describes a single gift in two halves. Whoever learns and does not act is holding one half, and so is whoever acts and never asks whether the act is right.",
+            "bn": "ইবন কাসীর ও সা'দী রেখাটা টানেন জানা আর করার মাঝখানে। ইবন কাসীরের কাছে হিদায়াত হলো রাসূল ﷺ যা এনেছেন: সত্য সংবাদ, বিশুদ্ধ ঈমান ও উপকারী ইলম। আর সত্য দ্বীন হলো নেক আমল, যা সঠিক, দুনিয়া ও আখিরাতে উপকারী। সা'দী বলেন আরও অল্প কথায়: উপকারী ইলম আর নেক আমল। তাঁদের সঙ্গে পড়লে মনে হয়, আয়াতটি একটি নিয়ামতের দুই অর্ধেকের কথা বলছে। যে শেখে কিন্তু আমল করে না, তার হাতে এক অর্ধেক। যে আমল করে কিন্তু কাজটা ঠিক কি না কখনো জানতে চায় না, তার হাতেও তাই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Knowledge That Leads Somewhere",
+          "bn": "যে ইলম গন্তব্যে নেয়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di stays longest over these two phrases. The knowledge meant, he writes, is the knowledge that guides to Allah and to the abode of His honour. It guides to the best of deeds and of character, and it guides to what is good for people in this world and the next. Each clause gives knowledge a destination. By that measure a lesson can be tested by asking where it has taken me: nearer to Allah, gentler in manner, more useful to those around me, or only better informed.",
+            "bn": "এ দুটি কথার উপর সবচেয়ে বেশি সময় দেন সা'দী। তিনি লেখেন, এখানে সেই ইলমের কথা, যা আল্লাহর দিকে আর তাঁর সম্মানের ঘরের দিকে পথ দেখায়। সবচেয়ে ভালো আমল ও আখলাকের পথ দেখায়, আর পথ দেখায় দুনিয়া ও আখিরাতের কল্যাণের দিকে। তাঁর প্রতিটি কথায় ইলমের একটা গন্তব্য আছে। এই মাপে কোনো শিক্ষাকে যাচাই করা যায় একটা প্রশ্ন দিয়ে: এটা আমাকে কোথায় নিয়ে গেল? আল্লাহর আরও কাছে, আরও নরম আচরণে, আশপাশের মানুষের আরও উপকারে, নাকি শুধু কিছু তথ্য বাড়ল?"
+          },
+          {
+            "en": "The religion of truth, he goes on, is the religion by which the Lord of the worlds is served and worshipped. It is true and truthful, with nothing lacking in it and no flaw touching it. Then he speaks of what living by it is like. Its commands are food for hearts and spirits and rest for bodies, and leaving what it forbids is safety from evil and corruption. Whoever has met those commands only as a weight can take this as an invitation: to come to the next prayer the way a hungry person comes to a meal.",
+            "bn": "এরপর তিনি বলেন, সত্য দ্বীন হলো সেই দ্বীন, যা দিয়ে রব্বুল আলামীনের আনুগত্য ও ইবাদত করা হয়। তা হক, তা সত্য, তাতে কোনো কমতি নেই, কোনো খুঁত তাকে ছোঁয় না। তারপর আসে এই দ্বীন মেনে চলার স্বাদের কথা। এর হুকুমগুলো অন্তর ও রূহের খোরাক, শরীরের আরাম। আর যা সে নিষেধ করে, তা ছেড়ে দেওয়াই অনিষ্ট ও ফাসাদ থেকে নিরাপত্তা। হুকুমগুলো যার কাছে এতদিন শুধু বোঝা মনে হয়েছে, তার জন্য এ কথায় দাওয়াত আছে: ক্ষুধার্ত মানুষ যেভাবে খাবারের কাছে আসে, পরের নামাযে সেভাবে আসা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Proof That Outlasts Its Hour",
+          "bn": "সময় যে দলিলকে পুরনো করে না"
+        },
+        "p": [
+          {
+            "en": "From the message as-Sa'di draws a conclusion about the Messenger ﷺ. The guidance and the religion of truth he was sent with are the greatest evidence and proof that he spoke the truth. It is a proof, he says, that remains as long as time remains, and the more a thinking person reflects on it, the more joy and insight that person gains. The evidence he points to is therefore still within a reader's reach: what the message says, what it commands, and what it keeps people away from.",
+            "bn": "বার্তা থেকে সা'দী পৌঁছান বার্তাবাহক ﷺ-এর কথায়। তিনি যে হিদায়াত ও সত্য দ্বীন নিয়ে এসেছেন, তা-ই তাঁর সত্যবাদিতার সবচেয়ে বড় দলিল ও প্রমাণ। সা'দী বলেন, সময় যতদিন থাকবে, এ প্রমাণও ততদিন থাকবে। বুদ্ধিমান মানুষ যত ভাবে, তত তার আনন্দ বাড়ে, অন্তর্দৃষ্টি বাড়ে। তাই যে দলিল তিনি দেখান, পাঠক আজও তা হাতের কাছে পান: এই বার্তা কী বলে, কী হুকুম দেয়, আর মানুষকে কী থেকে দূরে রাখে।"
+          },
+          {
+            "en": "His word for the reader is al-'aqil, the person who uses reason, and his word for the work is tafakkur, reflection. Two gains are named for it, and joy comes before insight. The link is ours, but 38:29 describes the Book in the same spirit, as blessed and sent down so that people may ponder its verses and those of understanding may be reminded. A proof like this asks for time. It is met by reading slowly, going back to a verse that once seemed hard, and noticing what has opened since.",
+            "bn": "পাঠকের জন্য তাঁর শব্দ আল-আকিল, যে বুদ্ধি খাটায়। আর কাজটার নাম তাফাক্কুর, গভীরভাবে ভাবা। এর দুটি ফলের কথা তিনি বলেন, আনন্দ আগে, অন্তর্দৃষ্টি পরে। সম্পর্কটা আমরা টানছি, তবে ৩৮:২৯ আয়াতেও কিতাবের পরিচয়ে একই সুর: তা বরকতময়, নাযিল হয়েছে যাতে মানুষ এর আয়াত নিয়ে ভাবে আর বুদ্ধিমানরা উপদেশ নেয়। এমন দলিল সময় চায়। ধীরে পড়তে হয়, একসময় যে আয়াত কঠিন লেগেছিল তার কাছে ফিরতে হয়, আর খেয়াল করতে হয় এর মধ্যে কী খুলে গেল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Made Manifest, in What Sense",
+          "bn": "প্রকাশ করা মানে কী"
+        },
+        "p": [
+          {
+            "en": "What does li-yuzhirahu mean? Al-Qurtubi's first answer is brief, bi-l-hujaj, by proofs. As-Sa'di explains it as raising this religion above the others by argument and evidence, and he adds that, for the religion in itself, this description holds at every time: no one disputes with it and comes out ahead. On this reading the verse is not waiting for anything. What is true stays evident whether those who hold it are many or few, and a reader meets it by weighing the proofs.",
+            "bn": "লিইউযহিরাহু মানে কী? কুরতুবীর প্রথম উত্তর খুব ছোট: বিল হুজাজ, দলিল দিয়ে। সা'দী বলেন, যুক্তি ও প্রমাণ দিয়ে এই দ্বীনকে অন্য দ্বীনগুলোর উপরে তুলে ধরা। তিনি যোগ করেন, দ্বীনের নিজের বেলায় এ গুণ সব সময়ের: এর সঙ্গে তর্ক করে কেউ জিতে ফেরে না। এভাবে পড়লে আয়াতটি কিছুর অপেক্ষায় বসে নেই। যা সত্য, তা স্পষ্টই থাকে, একে ধরে রাখা মানুষ বেশি হোক বা কম। পাঠক তার দেখা পান দলিলগুলো বিচার করে।"
+          },
+          {
+            "en": "Other meanings stand beside this one. One concerns the high standing of the religion's people. Al-Qurtubi gives it, adding that it does not mean that no other religion remains, and as-Sa'di says it only of those who uphold the religion. Another looks to the end of time: at-Tabari ties the clause to the descent of 'Isa (AS) and relays this from Abu Hurayra (RA), and al-Qurtubi gives it from Abu Hurayra and Mujahid. Al-Qurtubi sets these meanings one after another and does not choose between them.",
+            "bn": "এর পাশে আরও কয়েকটি অর্থ আছে। একটি অর্থ এ দ্বীনের মানুষদের উঁচু অবস্থান নিয়ে। কুরতুবী অর্থটি দেন, সঙ্গে বলেন, এর মানে এই নয় যে আর কোনো দ্বীন থাকবে না। সা'দী কথাটি বলেন শুধু তাদের বেলায়, যারা দ্বীনকে কায়েম রাখে। আরেকটি অর্থ শেষ যামানার দিকে তাকায়: তাবারী কথাটিকে যুক্ত করেন ঈসা (আঃ)-এর অবতরণের সঙ্গে আর তা বর্ণনা করেন আবু হুরায়রা (রাঃ) থেকে, কুরতুবী তা আনেন আবু হুরায়রা ও মুজাহিদ থেকে। কুরতুবী অর্থগুলো একের পর এক রাখেন, কোনোটিকে বেছে নেন না।"
+          },
+          {
+            "en": "A further reading turns on the pronoun, the -hu in li-yuzhirahu. In at-Tabari's paraphrase it is the religion. Al-Qurtubi records, with the words it is said, that it is the Messenger ﷺ: Allah would acquaint him with the other religions, so that he knew them, what in them does not stand and what had been altered. He also notes that ad-din, singular in form, stands here for religions in the plural. At-Tabari says he has set out the dispute, and the view he holds right, in an earlier place. We leave the readings side by side.",
+            "bn": "আরেকটি ব্যাখ্যা নির্ভর করে সর্বনামের উপর, লিইউযহিরাহু শব্দের শেষের 'হু'। তাবারীর ব্যাখ্যায় এটি দ্বীন। কুরতুবী 'বলা হয়' বলে আরেকটি কথা আনেন: এটি রাসূল ﷺ। অর্থাৎ আল্লাহ তাঁকে অন্য দ্বীনগুলোর খবর জানাবেন, যাতে তিনি সেগুলো চেনেন, কোন কথা টেকে না আর কী বদলে ফেলা হয়েছে তা জানেন। তিনি আরও বলেন, আদ-দীন শব্দটি একবচন হলেও এখানে সব দ্বীনকে বোঝায়। তাবারী জানান, মতভেদটি আর তাঁর কাছে যেটি সঠিক, তা তিনি আগেই এক জায়গায় বলে এসেছেন। আমরা ব্যাখ্যাগুলো পাশাপাশিই রেখে দিলাম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What 'A'isha Had Supposed",
+          "bn": "আয়েশা (রাঃ) যা ভেবেছিলেন"
+        },
+        "p": [
+          {
+            "en": "A hadith in Sahih Muslim (2907) names this very wording, and both at-Tabari and Ibn Kathir bring it here. In gist, 'A'isha (RA) heard the Prophet ﷺ say that night and day would not end until Lat and 'Uzza, idols the Arabs had worshipped (see 53:19), were worshipped. She told him that when Allah sent this verse down she had supposed the matter was complete. He answered that there would be of it what Allah wills, and that a pleasant wind would then take everyone with even a mustard seed's weight of faith, leaving those with no good in them, who would return to their forefathers' religion.",
+            "bn": "সহীহ মুসলিমের একটি হাদীসে (২৯০৭) ঠিক এই কথাগুলোরই উল্লেখ আছে। তাবারী ও ইবন কাসীর দুজনেই হাদীসটি এখানে আনেন। সংক্ষেপে কথাটা এই: আয়েশা (রাঃ) নবী ﷺ-কে বলতে শোনেন, লাত ও উযযার ইবাদত না হওয়া পর্যন্ত রাত ও দিন শেষ হবে না। নাম দুটি আরবদের পূজিত মূর্তির, তাদের কথা আছে ৫৩:১৯ আয়াতের আলোচনায়। আয়েশা (রাঃ) বলেন, আল্লাহ যখন এ আয়াত নাযিল করলেন, তখন তিনি ভেবেছিলেন বিষয়টি পূর্ণ হয়ে গেছে। নবী ﷺ জবাব দেন, এর মধ্যে আল্লাহ যতটুকু চান ততটুকু হবে। তারপর এক মনোরম বাতাস এসে তুলে নেবে তাদের প্রত্যেককে, যার অন্তরে সরিষার দানা পরিমাণও ঈমান আছে। থেকে যাবে তারা, যাদের মধ্যে কোনো কল্যাণ নেই, আর তারা ফিরে যাবে বাপ-দাদার দ্বীনে।"
+          },
+          {
+            "en": "The published English marks the verse in this hadith as 9:33, whose words are the same as ours. The answer begins by placing the matter in what Allah wills, and it names no date. Nor do the two commentators who bring the hadith here. What it weighs is faith inside a heart, down to the measure of a mustard seed. That is a weight no one can take in another person, though each of us can ask about our own.",
+            "bn": "প্রকাশিত ইংরেজি অনুবাদে হাদীসের এই আয়াতটির পাশে লেখা আছে ৯:৩৩, যার কথাগুলো হুবহু আমাদের আয়াতেরই। জবাবের শুরুতেই বিষয়টি রাখা হলো আল্লাহর ইচ্ছার হাতে, কোনো তারিখ বলা হলো না। যে দুই তাফসীরকার হাদীসটি এখানে আনেন, তাঁরাও কোনো তারিখ দেন না। এখানে ওজন করা হচ্ছে অন্তরের ঈমান, সরিষার দানা পর্যন্ত। অন্যের অন্তরে এ ওজন কেউ মাপতে পারে না। তবে নিজের অন্তর নিয়ে প্রশ্নটা আমরা প্রত্যেকেই করতে পারি।"
+          },
+          {
+            "en": "What a reader can take from this scene is her way of reading. 'A'isha (RA) had an understanding of the verse, she spoke it aloud, and she brought it to the Messenger ﷺ, who returned it to the will of Allah. A promise of Allah is not a timetable in our hands. Whoever comes to this verse looking for a date, or for the name of a people, is asking it for something it does not say, and may miss what it does say about guidance.",
+            "bn": "এ দৃশ্য থেকে পাঠক নিতে পারেন আয়েশা (রাঃ)-এর পড়ার ধরনটা। আয়াতটির একটা অর্থ তিনি বুঝেছিলেন, মুখ খুলে তা বললেন, আর নিয়ে গেলেন রাসূল ﷺ-এর কাছে। তিনি তা ফিরিয়ে দিলেন আল্লাহর ইচ্ছার দিকে। আল্লাহর ওয়াদা আমাদের হাতে ধরা কোনো সময়সূচি নয়। এ আয়াতে যে তারিখ খোঁজে, বা কোনো জাতির নাম খোঁজে, সে এমন কিছু চাইছে যা আয়াত বলেনি। হিদায়াত নিয়ে আয়াত যা বলেছে, সেটাই হয়তো তার চোখ এড়িয়ে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bare Belonging Benefits No One",
+          "bn": "শুধু পরিচয়ে লাভ নেই"
+        },
+        "p": [
+          {
+            "en": "Having said that the religion itself always stands evident, as-Sa'di turns to those who belong to it and separates the two. When they uphold it, take light from its light and follow its guidance in what serves their religion and their life in this world, they share in its standing. When they let it go and make do with merely being attached to it, that does not benefit them. He says this can be known by looking at how the first Muslims lived and how the later ones did.",
+            "bn": "দ্বীন নিজে সব সময় স্পষ্ট, এ কথা বলার পর সা'দী আসেন সেই মানুষদের কথায়, যারা নিজেদের এই দ্বীনের বলে পরিচয় দেয়। দুটিকে তিনি আলাদা করেন। তারা যখন দ্বীনকে কায়েম রাখে, তার নূরে আলো নেয়, দ্বীন ও দুনিয়ার কল্যাণে তার হিদায়াত মেনে চলে, তখন তার মর্যাদায় তাদেরও ভাগ থাকে। আর যখন একে নষ্ট করে, শুধু পরিচয়টুকু নিয়েই সন্তুষ্ট থাকে, তখন তা তাদের কোনো উপকারে আসে না। তিনি বলেন, প্রথম যুগের মুসলিম আর পরের যুগের মুসলিমদের অবস্থা দেখলেই কথাটা বোঝা যায়।"
+          },
+          {
+            "en": "His phrase is mujarrad al-intisab, bare affiliation, and it can be recognised without looking at anyone else. A name given at birth, a line on a form, a shelf of unread books, a strong opinion about how others practise: each can sit comfortably beside a missed prayer or a debt left unpaid. The surah opened, in 61:2, by asking believers why they say what they do not do, and this is the same gap seen from another side. The repair can begin small and today, with something learned and that same thing done.",
+            "bn": "তাঁর ভাষায় এটা মুজাররাদ আল-ইনতিসাব, নিছক সম্পর্কের দাবি। একে চিনতে অন্য কারও দিকে তাকাতে হয় না। জন্মের সময় পাওয়া নাম, ফরমের একটা ঘর, তাকভরা না-পড়া বই, অন্যেরা কীভাবে দ্বীন মানে তা নিয়ে কড়া মতামত: এর সবই দিব্যি থাকতে পারে ছুটে যাওয়া নামায কিংবা শোধ না করা ঋণের পাশে। সূরার শুরুতে, ৬১:২ আয়াতে, মুমিনদের জিজ্ঞেস করা হয়েছে, যা করো না তা বলো কেন? এ সেই একই ফাঁক, শুধু অন্য দিক থেকে দেখা। মেরামত শুরু হতে পারে আজই, ছোট করে: কিছু একটা শেখা, আর সেটাই করা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Disliked by Some, Owed by Us",
+          "bn": "কারও অপছন্দ, আমাদের দায়"
+        },
+        "p": [
+          {
+            "en": "Wa-law kariha l-mushrikun: though those who associate partners with Allah dislike it. The commentaries read here say almost nothing about this close; al-Muyassar simply repeats it in a few words. A reader may notice that 61:8 ended on the disbelievers and this verse ends on those who associate partners, so the endings match except for the last word. The dislike is mentioned and then left behind. The Messenger has already been sent, and when the surah speaks again, in 61:10, it speaks to believers about what they themselves will do.",
+            "bn": "ওয়ালাউ কারিহাল মুশরিকূন: যদিও মুশরিকরা তা অপছন্দ করে। এই শেষ অংশ নিয়ে এখানে পড়া তাফসীরগুলো প্রায় কিছুই বলে না। মুয়াসসার কয়েক শব্দে কথাটাই আবার বলে। পাঠকের চোখে পড়তে পারে, ৬১:৮ শেষ হয়েছিল কাফিরদের কথায়, আর এ আয়াত শেষ হলো মুশরিকদের কথায়। শেষ শব্দটি ছাড়া দুই সমাপ্তি এক। অপছন্দের কথাটা একবার আসে, তারপর পেছনে পড়ে থাকে। রাসূল তো এসেই গেছেন। ৬১:১০ আয়াতে সূরা যখন আবার কথা বলে, তখন মুমিনদের সঙ্গে বলে, তারা নিজেরা কী করবে তা নিয়ে।"
+          },
+          {
+            "en": "So nothing should be borrowed from this verse that it does not give. It describes what Allah did and why, and it licenses nothing against any living person or community. It gives no one the right to force, despise or lay claim over the followers of any religion, and no group may present itself as the fulfilment of these words. 2:256 says that there is no compulsion in religion. What remains is for each reader alone. Guidance was sent, and a religion that is true. Has any of it become visible in me?",
+            "bn": "তাই আয়াত যা দেয়নি, তা এর নামে নেওয়া চলে না। আল্লাহ কী করেছেন আর কেন করেছেন, আয়াত সেটাই জানায়। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। কোনো ধর্মের অনুসারীকে জোর করার, তুচ্ছ করার বা তার উপর দাবি খাটানোর অধিকারও এ আয়াত কাউকে দেয় না। কোনো দল নিজেকে এ কথার বাস্তবায়ন বলে দেখাতেও পারে না। ২:২৫৬ বলে, দ্বীনের ব্যাপারে কোনো জবরদস্তি নেই। বাকি থাকে প্রত্যেক পাঠকের নিজের হিসাব। হিদায়াত এসেছে, এসেছে সত্য দ্বীন। আমার মধ্যে তার কিছু কি প্রকাশ পেয়েছে?"
+          }
+        ]
+      }
+    ]
+  },
   "61:10": {
     "sections": [
       {

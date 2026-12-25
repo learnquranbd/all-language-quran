@@ -65269,6 +65269,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Thank Allah for the fruit on your table and the pasture you never see; live by what is clear in His Book, and where you do not know, say so and ask.",
     "lessonBn": "টেবিলের ফল আর চোখের আড়ালের চারণভূমি, দুটোর জন্যই আল্লাহর শোকর করুন। তাঁর কিতাবে যা স্পষ্ট, তা মেনে চলুন; আর যা জানেন না, তা স্বীকার করে জিজ্ঞেস করুন।"
+  },
+  "61:9": {
+    "reflectionEn": "Two things were sent, guidance and a religion that is true, and the verse names the Sender before either of them. Making it manifest is His work too. Nothing in this line asks me to look down on anyone. It leaves me with a plainer question: what have I done with what was sent? I can carry the name of this religion on my papers and in my family, and still let its knowledge sit unread and its commands wait. The name came to me easily. The light comes only as I learn a little and live that little. So I stop measuring where other people stand, and ask whether anything of this guidance can be seen in how I speak, how I trade and how I pray.",
+    "reflectionBn": "পাঠানো হয়েছে দুটি জিনিস: হিদায়াত আর সত্য দ্বীন। দুটিরই আগে আয়াত নাম নেয় প্রেরকের। একে প্রকাশ করে দেওয়াও তাঁরই কাজ। কাউকে ছোট করে দেখতে বলে, এমন কোনো কথা এখানে নেই। আমার জন্য থাকে আরও সোজা এক প্রশ্ন: যা পাঠানো হলো, তা নিয়ে আমি কী করেছি? কাগজপত্রে আর পরিবারে এই দ্বীনের নাম বয়ে বেড়াতে পারি, অথচ তার ইলম না-পড়া পড়ে থাকে, তার হুকুম অপেক্ষায় থাকে। নামটা সহজেই পেয়ে গেছি। আলোটা আসে অল্প শিখলে, আর সেই অল্পটুকু মেনে চললে। তাই অন্যরা কোথায় দাঁড়িয়ে আছে, সে মাপ রেখে দিই। নিজেকে জিজ্ঞেস করি: আমার কথায়, লেনদেনে আর নামাযে এই হিদায়াতের কিছু কি চোখে পড়ে?",
+    "pointsEn": [
+      "Which part of this religion do I hold only by name, without having learned it or lived it?",
+      "When did something I learned about Allah last change how I treated a person at home or at work?",
+      "Which command do I still meet only as a weight, and could I come to it this week as something that feeds me?",
+      "Do I ever use my faith to feel above other people, and what does that do to my heart?",
+      "What one true thing could I learn today and act on before I sleep?"
+    ],
+    "pointsBn": [
+      "এই দ্বীনের কোন অংশটা আমি শুধু নামেই ধরে আছি, শিখিওনি, মেনেও চলিনি?",
+      "আল্লাহ সম্পর্কে শেখা কোনো কথা শেষ কবে ঘরে বা কাজে কারও সঙ্গে আমার আচরণ বদলে দিয়েছে?",
+      "কোন হুকুমটা এখনো আমার কাছে শুধুই বোঝা? এ সপ্তাহে কি সেটার কাছে যেতে পারি অন্তরের খোরাক ভেবে?",
+      "নিজের ঈমান দেখিয়ে আমি কি কখনো অন্যদের চেয়ে বড় বোধ করি? তাতে আমার অন্তরের কী হয়?",
+      "আজ কোন একটা সত্য কথা শিখে ঘুমানোর আগেই তার উপর আমল করতে পারি?"
+    ],
+    "lessonEn": "Do not rest on the name of this religion: learn one true thing it teaches, live it today, and leave its rise to the One who sent it.",
+    "lessonBn": "দ্বীনের শুধু নামটুকু নিয়ে বসে থাকবেন না। তার একটা সত্য শিখুন, আজই মেনে চলুন, আর দ্বীনকে উঁচু করার ভার ছেড়ে দিন তাঁরই হাতে, যিনি তা পাঠিয়েছেন।"
   }
 };
 
