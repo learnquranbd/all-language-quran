@@ -856,8 +856,8 @@ Object.assign(TADABBUR_ARTICLES, {
             "bn": "ক্রিয়াটি কীভাবে পড়া হয়েছে, কুরতুবী তাও লিখে রাখেন। অধিকাংশের কিরাআত ইয়াহদি, ইয়া-তে যবর আর দাল-এ যের: তিনি পথ দেখান, কারণ ঠিক আগেই আল্লাহর নাম এসেছে। সুলামী ও কাতাদা পড়েছেন ইউহদা কালবুহু, কর্মবাচ্যে: তার অন্তরকে পথ দেখানো হয়। এখানে অন্তরই বাক্যের কর্তা। তালহা ইবন মুসাররিফ ও আ'রাজ পড়েছেন নাহদি কালবাহু: আমি তার অন্তরকে পথ দেখাই, মর্যাদা বোঝাতে বহুবচনে। প্রতিশ্রুতি সব কিরাআতে একই।"
           },
           {
-            "en": "'Ikrimah read yahda' qalbuhu, with a hamza, meaning his heart becomes still and settles, and al-Qurtubi notes that Malik ibn Dinar read the same with the hamza softened. The text in the mushaf, and in this app, follows the first reading, yahdi. 'Ikrimah's reading sits close to as-Sa'di's gloss in the next section, that the guided heart is at rest when calamities come.",
-            "bn": "ইকরিমা পড়েছেন ইয়াহদা' কালবুহু, হামযাসহ। এর মানে, তার অন্তর শান্ত হয়, স্থির হয়। কুরতুবী জানান, মালিক ইবন দীনারও এভাবে পড়েছেন, তবে হামযা নরম করে। মুসহাফের পাঠ, আর এই অ্যাপের পাঠও, প্রথম কিরাআত অনুযায়ী: ইয়াহদি। ইকরিমার কিরাআত পরের অংশে সা'দীর ব্যাখ্যার খুব কাছাকাছি। সা'দী বলেন, বিপদ এলে পথ পাওয়া অন্তর প্রশান্ত থাকে।"
+            "en": "'Ikrimah read yahda' qalbuhu, with a hamza, meaning his heart becomes still and settles, and al-Qurtubi notes that Malik ibn Dinar read the same with the hamza softened. The text printed in the mushaf follows the first reading, yahdi. 'Ikrimah's reading sits close to as-Sa'di's gloss in the next section, that the guided heart is at rest when calamities come.",
+            "bn": "ইকরিমা পড়েছেন ইয়াহদা' কালবুহু, হামযাসহ। এর মানে, তার অন্তর শান্ত হয়, স্থির হয়। কুরতুবী জানান, মালিক ইবন দীনারও এভাবে পড়েছেন, তবে হামযা নরম করে। মুসহাফে ছাপা পাঠ প্রথম কিরাআত অনুযায়ী: ইয়াহদি। ইকরিমার কিরাআত পরের অংশে সা'দীর ব্যাখ্যার খুব কাছাকাছি। সা'দী বলেন, বিপদ এলে পথ পাওয়া অন্তর প্রশান্ত থাকে।"
           }
         ]
       },

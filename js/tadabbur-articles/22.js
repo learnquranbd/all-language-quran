@@ -1848,8 +1848,8 @@ Object.assign(TADABBUR_ARTICLES, {
         },
         "p": [
           {
-            "en": "Maqami' is a plural. Al-Qurtubi gives its singular as miqma'a, and also miqma', and explains the verb: qama'tuhu, I struck him with it. In the Qur'anic morphology data this app uses, the root q-m-' occurs in the whole Qur'an only here, in this single word. There is no second verse to set beside it, which is one reason the commentators turn to the Arabic language itself, and one reason their descriptions of the object do not agree.",
-            "bn": "মাকামি' বহুবচন। কুরতুবী এর একবচন বলেন মিকমা'আ, আবার মিকমা'ও বলা হয়। ক্রিয়াটিও তিনি বুঝিয়ে দেন: কামা'তুহু, অর্থাৎ আমি তাকে ওটা দিয়ে আঘাত করলাম। এই অ্যাপ যে শব্দতাত্ত্বিক তথ্য ব্যবহার করে, সে অনুযায়ী ক-ম-আ ধাতু গোটা কুরআনে শুধু এখানে, এই একটি শব্দে এসেছে। পাশে রেখে মিলিয়ে দেখার মতো দ্বিতীয় কোনো আয়াত নেই। তাফসীরকারেরা তাই আরবি ভাষার দিকেই ফিরে যান, আর জিনিসটির বর্ণনায় তাঁদের মধ্যে মিল হয় না।"
+            "en": "Maqami' is a plural. Al-Qurtubi gives its singular as miqma'a, and also miqma', and explains the verb: qama'tuhu, I struck him with it. By our count, the root q-m-' occurs in the whole Qur'an only here, in this single word. There is no second verse to set beside it, which is one reason the commentators turn to the Arabic language itself, and one reason their descriptions of the object do not agree.",
+            "bn": "মাকামি' বহুবচন। কুরতুবী এর একবচন বলেন মিকমা'আ, আবার মিকমা'ও বলা হয়। ক্রিয়াটিও তিনি বুঝিয়ে দেন: কামা'তুহু, অর্থাৎ আমি তাকে ওটা দিয়ে আঘাত করলাম। আমাদের গণনায় ক-ম-আ ধাতু গোটা কুরআনে শুধু এখানে, এই একটি শব্দে এসেছে। পাশে রেখে মিলিয়ে দেখার মতো দ্বিতীয় কোনো আয়াত নেই। তাফসীরকারেরা তাই আরবি ভাষার দিকেই ফিরে যান, আর জিনিসটির বর্ণনায় তাঁদের মধ্যে মিল হয় না।"
           },
           {
             "en": "Al-Qurtubi then gives the wider sense of the root. Qama'tuhu and aqma'tuhu mean the same: I overpowered him and humbled him, so he was subdued, fa-nqama'a. He adds a line from the philologist Ibn as-Sikkit: aqma'tu r-rajula 'anni, said when a man comes at you and you turn him back from yourself. The root therefore holds three things in one: a blow, a defeat, and a driving back. All three will meet again in the next verse.",
@@ -1876,8 +1876,8 @@ Object.assign(TADABBUR_ARTICLES, {
             "bn": "বাগাভী শুরু করেন চাবুক দিয়ে, তবে লোহার: সিয়াত মিন হাদীদ। এরপর তিনি লাইসের কথা আনেন, যাঁর মতে মিকমা'আ দেখতে লোহার জুরযের মতো, অর্থাৎ ভারী মুগুর। মুয়াসসার বলে হাতুড়ি, লোহার মাতারিক, যা আগেই দেখেছি। কুরআনএক্স সাইটে জালালাইনের ইংরেজি অনুবাদে এগুলো এমন দণ্ড, যা দিয়ে তাদের মাথায় পেটানো হবে। ইবন আব্বাস (রাঃ)-এর নামে প্রচলিত তাফসীর তানবীরুল মিকবাস বলে, এগুলো লোহার উত্তপ্ত দণ্ড, যা দিয়ে তাদের মাথায় আঘাত করা হবে।"
           },
           {
-            "en": "So there are three families of meaning: a hooked goad, a hammer or heavy club, and a whip, of iron for al-Baghawi and of fire in one of al-Qurtubi's reports. The English used in this app says maces; the Bengali says mugur, a club. The verse itself fixes two things only: the maqami' are for them, and they are of iron. Beyond that the commentators differ, and the difference stays where they left it.",
-            "bn": "অর্থের তাই তিনটি পরিবার: মাথা-বাঁকা অঙ্কুশ, হাতুড়ি বা ভারী মুগুর, আর চাবুক। বাগাভীর মতে সে চাবুক লোহার, কুরতুবীর উল্লেখ করা একটি মতে আগুনের। এই অ্যাপের ইংরেজি অনুবাদে আছে maces, বাংলায় মুগুর। আয়াত নিজে শুধু দুটি কথা স্থির করে দেয়: মাকামি' তাদের জন্য, আর তা লোহার তৈরি। এর বাইরে তাফসীরকারদের মধ্যে মতভেদ আছে, আর সেই মতভেদ যেখানে তাঁরা রেখে গেছেন, সেখানেই থাকল।"
+            "en": "So there are three families of meaning: a hooked goad, a hammer or heavy club, and a whip, of iron for al-Baghawi and of fire in one of al-Qurtubi's reports. The English translation used here says maces; the Bengali says mugur, a club. The verse itself fixes two things only: the maqami' are for them, and they are of iron. Beyond that the commentators differ, and the difference stays where they left it.",
+            "bn": "অর্থের তাই তিনটি পরিবার: মাথা-বাঁকা অঙ্কুশ, হাতুড়ি বা ভারী মুগুর, আর চাবুক। বাগাভীর মতে সে চাবুক লোহার, কুরতুবীর উল্লেখ করা একটি মতে আগুনের। এখানে ব্যবহৃত ইংরেজি অনুবাদে আছে maces, বাংলায় মুগুর। আয়াত নিজে শুধু দুটি কথা স্থির করে দেয়: মাকামি' তাদের জন্য, আর তা লোহার তৈরি। এর বাইরে তাফসীরকারদের মধ্যে মতভেদ আছে, আর সেই মতভেদ যেখানে তাঁরা রেখে গেছেন, সেখানেই থাকল।"
           }
         ]
       },
