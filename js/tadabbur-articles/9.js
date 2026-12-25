@@ -5531,6 +5531,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "9:65": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Answer They Would Give",
+          "bn": "জিজ্ঞেস করলে যা বলত"
+        },
+        "p": [
+          {
+            "en": "Verse 9:64 ended on a promise that Allah would bring out what the hypocrites feared. The next words go to the moment after, when the talk is known and a question is coming: wa-la'in sa'altahum, and if you ask them, la-yaqulunna, they will surely say. Al-Qurtubi places the verse in the expedition to Tabuk. At-Tabari paraphrases it: if you ask these hypocrites, O Muhammad, about the falsehood and lies they spoke, they will tell you that they said it only in play. The verse hands over their answer together with the question.",
+            "bn": "৯:৬৪ আয়াত শেষ হয়েছিল এক প্রতিশ্রুতিতে: মুনাফিকরা যা ভয় পায়, আল্লাহ তা বের করে আনবেন। এবার দৃশ্য তার পরের মুহূর্তের। কথাটা জানাজানি হয়ে গেছে, প্রশ্নও আসছে। ওয়ালাইন সাআলতাহুম, আপনি যদি তাদের জিজ্ঞেস করেন, লাইয়াকূলুন্না, তারা অবশ্যই বলবে। কুরতুবী আয়াতটিকে তাবুক অভিযানের সময়ে রাখেন। তাবারী নিজের ভাষায় বলেন: হে মুহাম্মাদ, এই মুনাফিকরা যেসব বাতিল ও মিথ্যা কথা বলেছে, তা নিয়ে জিজ্ঞেস করলে তারা বলবে, এ তো আমরা খেলাচ্ছলে বলেছি। প্রশ্নের সঙ্গে সঙ্গেই তাদের জবাবটাও আয়াত জানিয়ে দিচ্ছে।"
+          },
+          {
+            "en": "What they would be asked about, al-Muyassar says, is their disparaging of the Prophet ﷺ and his Companions; as-Sa'di says it is their attack on the Muslims and on their religion. The verse itself does not repeat the remark. It is thirteen words long, and it spends them on an excuse and a reply: innama kunna nakhudu wa-nal'ab, we were only wading in talk and playing; and then, say, was it Allah, and His verses, and His Messenger, that you were mocking? What had been said on the road is left to the commentators.",
+            "bn": "কী নিয়ে তাদের জিজ্ঞেস করা হবে? মুয়াসসারের মতে, নবী ﷺ ও তাঁর সাহাবীদের তারা যে খাটো করেছিল, তা নিয়ে। সা'দীর মতে, মুসলিমদের আর তাঁদের দ্বীনকে তারা যে আঘাত করেছিল, তা নিয়ে। আয়াত কিন্তু মন্তব্যটা আর উচ্চারণ করে না। গোটা আয়াত তেরো শব্দের, তাতে আছে একটা অজুহাত আর তার জবাব। ইন্নামা কুন্না নাখূদু ওয়া নাল'আব: আমরা তো শুধু গল্পে মেতে ছিলাম আর খেলছিলাম। তারপর জবাব: বলুন, তোমরা কি আল্লাহ, তাঁর আয়াত আর তাঁর রাসূলকে নিয়েই ঠাট্টা করছিলে? পথে ঠিক কী বলা হয়েছিল, তা জানতে হয় তাফসীরকারদের কাছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Several Versions of One Remark",
+          "bn": "একই মন্তব্যের নানা বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "They relate it in more than one way. At-Tabari carries, through Zayd ibn Aslam, the account of 'Abdullah ibn 'Umar (RA): at a gathering during the Tabuk expedition a man said he had seen none like these reciters of ours, so greedy, so untruthful, so cowardly when the enemy is met. Another man there told him he was lying, and that he would inform the Messenger ﷺ. The news reached him, and Qur'an came down. Muhammad ibn Ka'b, in at-Tabari and Ibn Kathir, reports the same jibe. As-Sa'di explains who the reciters were: they meant the Prophet ﷺ and his Companions.",
+            "bn": "বর্ণনা একাধিক। যায়েদ ইবন আসলামের সূত্রে তাবারী এনেছেন আবদুল্লাহ ইবন উমর (রাঃ)-এর বিবরণ। তাবুক অভিযানে এক মজলিসে একজন বলেছিল, আমাদের এই কারীদের মতো কাউকে সে দেখেনি: এত পেটুক, এত মিথ্যুক, শত্রুর সামনে এত ভীতু। সেখানেই আরেকজন তাকে বলেছিলেন, তুমি মিথ্যা বলছ, আমি রাসূল ﷺ-কে জানিয়ে দেব। খবর তাঁর কাছে পৌঁছাল, আর কুরআন নাযিল হলো। মুহাম্মাদ ইবন কা'বও একই কটূক্তির কথা বলেন, তাবারী ও ইবন কাসীরে তা আছে। কারী বলতে তারা কাদের বোঝাচ্ছিল, সা'দী তা খুলে বলেন: নবী ﷺ ও তাঁর সাহাবীদের।"
+          },
+          {
+            "en": "Qatada's account, also in at-Tabari, has people riding ahead of the Prophet ﷺ and scoffing at his hope of taking the palaces and forts of Sham. Mujahid has a man scoff that Muhammad tells them where so-and-so's camel is, and what does he know of the unseen? Al-Baghawi, from al-Kalbi, Muqatil and Qatada, speaks of three men, two mocking the Qur'an and the Messenger and the third laughing. The commentaries read here trace none of these to a well-known hadith collection, and the commentators grade none of them. They stand here as reports, and the verse does not depend on choosing between them.",
+            "bn": "কাতাদার বর্ণনাও তাবারীতে আছে। সেখানে কিছু লোক নবী ﷺ-এর আগে আগে চলছিল। তিনি শামের প্রাসাদ আর দুর্গ জয়ের আশা করেন, এ নিয়ে তারা টিটকারি দিচ্ছিল। মুজাহিদের বর্ণনায় একজনের বিদ্রূপ ছিল এমন: মুহাম্মাদ আমাদের বলে দেন অমুকের উট কোথায় আছে, গায়েবের তিনি কী জানেন? কালবী, মুকাতিল ও কাতাদা থেকে বাগাভী তিনজন লোকের কথা আনেন। দুজন কুরআন ও রাসূলকে নিয়ে ঠাট্টা করছিল, আর তৃতীয়জন হাসছিল। এখানে পড়া তাফসীরগুলো এসবের কোনোটির জন্য হাদীসের পরিচিত কোনো কিতাবের নাম দেয়নি, তাফসীরকারেরা কোনোটির মানও বলেননি। তাই এগুলো এখানে বর্ণনা হিসেবেই রইল। এর মধ্যে কোনো একটি বেছে নেওয়ার উপর আয়াতের অর্থ নির্ভর করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Holding the Camel's Strap",
+          "bn": "উটের রশি আঁকড়ে ধরা লোকটি"
+        },
+        "p": [
+          {
+            "en": "One picture stays from the reports. Ibn 'Umar (RA) says he saw the man clinging to the girth strap of the Prophet's ﷺ she-camel, stones striking his feet, and saying: we were only wading in talk and playing. The Messenger ﷺ was answering with the words of this verse, was it Allah, and His verses, and His Messenger, that you were mocking? A version in at-Tabari ends by noting that he added nothing to that. In Muhammad ibn Ka'b's account the man's feet scatter the stones, while the Prophet ﷺ, already mounted and on his way, does not turn towards him.",
+            "bn": "বর্ণনাগুলো থেকে একটা দৃশ্য মনে গেঁথে যায়। ইবন উমর (রাঃ) বলেন, তিনি লোকটিকে দেখেছেন। নবী ﷺ-এর উটনীর পেটের রশি সে আঁকড়ে ধরে আছে, পায়ে পাথরের আঘাত লাগছে, আর মুখে বলছে: আমরা তো শুধু গল্পে মেতে ছিলাম আর খেলছিলাম। রাসূল ﷺ জবাব দিচ্ছেন এই আয়াতের কথা দিয়েই: তোমরা কি আল্লাহ, তাঁর আয়াত আর তাঁর রাসূলকে নিয়েই ঠাট্টা করছিলে? তাবারীর এক বর্ণনার শেষে আছে, এর বেশি তিনি কিছুই বলছিলেন না। মুহাম্মাদ ইবন কা'বের বিবরণে লোকটির পায়ের ঘায়ে পাথর ছিটকে যাচ্ছে। নবী ﷺ তখন সওয়ার হয়ে রওনা দিয়েছেন, তার দিকে ফিরে তাকাচ্ছেন না।"
+          },
+          {
+            "en": "Who was he? The commentaries give names, and the names do not agree. Al-Qurtubi relays a name and then Ibn 'Atiyya's objection that it is a mistake, since that person was not at Tabuk at all. So no name is given here, and the scene needs none. The man repeats his excuse, and no new argument meets it; the same question comes back. As-Sa'di notes, under the next verse, that when they came with this apology the Messenger ﷺ added nothing to the words Allah had sent down. The excuse had never touched the question.",
+            "bn": "লোকটি কে ছিল? তাফসীরগুলো নাম দেয়, কিন্তু নামে নামে মেলে না। কুরতুবী একটি নাম আনেন, তারপর ইবন আতিয়্যার আপত্তিও আনেন: এটা ভুল, কারণ সেই ব্যক্তি তাবুকে ছিলই না। তাই এখানে কোনো নাম দেওয়া হলো না, দৃশ্যটির তা দরকারও নেই। লোকটি বারবার একই অজুহাত দেয়। জবাবে নতুন কোনো যুক্তি আসে না, ফিরে আসে সেই একই প্রশ্ন। পরের আয়াতের আলোচনায় সা'দী বলেন, তারা যখন এই ওজর নিয়ে এল, আল্লাহ যা নাযিল করেছেন তার বাইরে রাসূল ﷺ আর কিছুই যোগ করেননি। প্রশ্ন যা নিয়ে, অজুহাত তার ধারেকাছেও যায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Talk to Shorten the Road",
+          "bn": "পথ কাটানোর গল্প"
+        },
+        "p": [
+          {
+            "en": "The excuse rests on a pair of verbs. For the first, nakhudu, al-Qurtubi gives the picture at the root: khawd is entering water, and the word was then used for every entering that brings soiling and harm. The reflection on 6:68 and 6:69 follows that root further. The men mean something harmless by it. Al-Baghawi spells out their plea: we were chatting and wading into talk as riders do, to get through the road with conversation and play. At-Tabari's paraphrase is less kind to them: we said it in play, wading into talk for sport and mockery.",
+            "bn": "অজুহাতটা দাঁড়িয়ে আছে একজোড়া ক্রিয়ার উপর। প্রথমটি নাখূদু। কুরতুবী এর মূল ছবিটা দেখান: 'খাওদ' মানে পানিতে নামা। পরে শব্দটি এমন সব কিছুতে ঢুকে পড়া বোঝাতে চালু হয়, যাতে গায়ে ময়লা লাগে আর কষ্ট হয়। এই ধাতু নিয়ে আরও কথা আছে ৬:৬৮ ও ৬:৬৯ আয়াতের আলোচনায়। লোকগুলো অবশ্য নিরীহ কিছুই বোঝাতে চাইছিল। তাদের ওজরটা বাগাভী খুলে বলেন: কাফেলার লোকেরা যেমন গল্প আর খেলায় পথ কাটায়, আমরাও তেমনি কথাবার্তায় মেতে ছিলাম। তাবারীর ভাষ্য তাদের প্রতি এতটা নরম নয়: আমরা ওটা খেলাচ্ছলে বলেছি, হাসি আর ঠাট্টার ছলে কথায় মেতেছিলাম।"
+          },
+          {
+            "en": "As-Sa'di and al-Muyassar gloss the plea alike: we were speaking words with no intention behind them. As-Sa'di adds: and we did not mean to attack or find fault. Al-Qurtubi has: we were not serious. Each of these is a claim about the heart, which no bystander on that road could check. As-Sa'di says the reply shows that they had no excuse and were lying in what they said. A few verses later the same verb comes back as a charge. 9:69 tells them, you waded as they waded, about earlier people whose deeds came to nothing.",
+            "bn": "সা'দী ও মুয়াসসার ওজরটার ব্যাখ্যা দেন প্রায় একই কথায়: আমরা এমন কথা বলছিলাম, যার পেছনে কোনো উদ্দেশ্য ছিল না। সা'দী আরও যোগ করেন: আঘাত করা বা দোষ ধরাও আমাদের ইচ্ছা ছিল না। কুরতুবীর ভাষায়: আমরা গুরুত্ব দিয়ে বলিনি। এর প্রতিটিই মনের ভেতরের দাবি। সেই পথের কোনো শ্রোতার পক্ষে তা যাচাই করার উপায় ছিল না। সা'দী বলেন, আয়াতের জবাব দেখিয়ে দেয় যে তাদের কোনো ওজর ছিল না, আর এ কথায় তারা মিথ্যা বলছিল। কয়েক আয়াত পরে ঠিক এই ক্রিয়াটিই ফিরে আসে অভিযোগ হয়ে। ৯:৬৯ তাদের বলে, তারা যেমন মেতেছিল তোমরাও তেমনি মেতেছ। সেই আগের লোকদের আমল বরবাদ হয়ে গিয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Names They Left Out",
+          "bn": "অজুহাতে যে নামগুলো নেই"
+        },
+        "p": [
+          {
+            "en": "Set the excuse beside the reply and something is missing from the first. We were wading, we were playing: the speakers mention only themselves and their mood. The reply asks about the object. A-bi-llahi wa-ayatihi wa-rasulihi: was it Allah, and His verses, and His Messenger? At-Tabari reads ayatihi as the verses of His Book, and al-Baghawi simply as His Book. The word for mocking, tastahzi'un, is also supplied by the reply. They had said playing. In 2:14 the hypocrites, alone with their own, call themselves mockers outright; here, facing a question, they leave that word out.",
+            "bn": "অজুহাত আর জবাব পাশাপাশি রাখলে অজুহাতের একটা ফাঁক চোখে পড়ে। গল্পে মেতে ছিলাম, খেলছিলাম: নিজেদের আর নিজেদের মেজাজের বাইরে তারা কিছুই বলে না। জবাব জানতে চায়, কাকে নিয়ে? আবিল্লাহি ওয়া আয়াতিহি ওয়া রাসূলিহি: আল্লাহকে, তাঁর আয়াতকে আর তাঁর রাসূলকে নিয়ে? আয়াতিহি বলতে তাবারী বোঝেন আল্লাহর কিতাবের আয়াত, আর বাগাভী এক কথায় বলেন তাঁর কিতাব। ঠাট্টা শব্দটাও (তাসতাহযিঊন) আসে জবাবের দিক থেকে। তারা বলেছিল খেলা। ২:১৪ আয়াতে মুনাফিকরা নিজেদের লোকের কাছে একান্তে সরাসরি বলে যে তারা ঠাট্টাকারী। এখানে প্রশ্নের মুখে পড়ে তারা শব্দটা চেপে যায়।"
+          },
+          {
+            "en": "The order also deserves a pause. In Ibn 'Umar's (RA) report the jibe was aimed at men, at their appetite, their honesty and their courage. The reply does not ask, was it those men you were mocking? It begins with Allah, goes on to His verses, and ends with the Messenger who brought them. Read beside that report, ridicule of people for the Qur'an they carry does not stop at the people. This is a caution for whoever is speaking. It is not a shield for any teacher or reciter against honest criticism, which is a different thing from ridicule.",
+            "bn": "নামগুলোর ক্রমও একটু থেমে দেখার মতো। ইবন উমর (রাঃ)-এর বর্ণনায় কটূক্তির নিশানা ছিল মানুষ: তাদের খাওয়া, তাদের সততা, তাদের সাহস। কিন্তু জবাব এ কথা জিজ্ঞেস করে না যে তোমরা কি ওই লোকগুলোকে নিয়ে ঠাট্টা করছিলে। শুরু হয় আল্লাহর নামে, তারপর তাঁর আয়াত, শেষে সেই রাসূল যিনি তা নিয়ে এসেছেন। বর্ণনাটির পাশে রেখে পড়লে বোঝা যায়, কুরআন বহন করে বলে কাউকে বিদ্রূপ করলে তা ওই মানুষটির গায়ে গিয়েই থেমে থাকে না। এ সতর্কতা যিনি কথা বলছেন তাঁর জন্য। কোনো শিক্ষক বা কারীকে সৎ সমালোচনা থেকে আড়াল করার ঢাল এটা নয়। সমালোচনা আর বিদ্রূপ আলাদা জিনিস।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Excuse, Yet a Pardon",
+          "bn": "ওজর নয়, তবু ক্ষমার কথা"
+        },
+        "p": [
+          {
+            "en": "The reply runs on into 9:66: la ta'tadhiru, make no excuse; you have disbelieved after your belief. At-Tabari explains: do not excuse yourselves with a falsehood, saying, we were wading and playing. Al-Qurtubi hears rebuke in it, as though to say, do not do what brings no benefit. How could people who never believed disbelieve after belief? Al-Baghawi raises that question and answers that they had shown disbelief after showing faith. At-Tabari words it as denying the truth after affirming and acknowledging it. The sentence is Allah's own, about people whose hearts He knew.",
+            "bn": "জবাব গড়িয়ে যায় ৯:৬৬ আয়াতে: লা তা'তাযিরূ, ওজর দিয়ো না, ঈমানের পর তোমরা কুফরী করেছ। তাবারী ব্যাখ্যা করেন: বাতিল কথা দিয়ে ওজর দিয়ো না, বোলো না যে আমরা গল্পে মেতে ছিলাম আর খেলছিলাম। কুরতুবী এতে তিরস্কারের সুর শোনেন, যেন বলা হচ্ছে: যাতে লাভ নেই তা কোরো না। কিন্তু যারা কখনো ঈমানই আনেনি, তারা ঈমানের পর কুফরী করে কীভাবে? প্রশ্নটা বাগাভী নিজেই তোলেন। তাঁর জবাব: তারা ঈমান দেখানোর পর কুফর প্রকাশ করেছিল। তাবারীর ভাষায়, সত্যকে মেনে ও স্বীকার করে নেওয়ার পর তারা তা অস্বীকার করেছে। এ বাক্য স্বয়ং আল্লাহর, এমন লোকদের সম্পর্কে যাদের অন্তর তিনি জানতেন।"
+          },
+          {
+            "en": "Then the same verse speaks of pardon: if We pardon a party of you, We will punish another, because they were wrongdoers. Who is pardoned? At-Tabari records two explanations: whoever had objected to what the others said, or whoever repents. Al-Muyassar and as-Sa'di take the second. At-Tabari and al-Baghawi both have it that party here means a single man. Al-Qurtubi relays that he was the man who laughed and did not speak, and that people differed over him: a hypocrite who then repented sincerely, or a Muslim who heard the hypocrites, laughed for them and did not object.",
+            "bn": "এরপর একই আয়াতে আসে ক্ষমার কথা: তোমাদের এক দলকে যদি ক্ষমা করি, আরেক দলকে শাস্তি দেব, কারণ তারা ছিল অপরাধী। ক্ষমা পেল কে? তাবারী দুটি ব্যাখ্যা আনেন: অন্যদের কথায় যে আপত্তি করেছিল, অথবা যে তওবা করে। মুয়াসসার ও সা'দী দ্বিতীয়টি ধরেন। তাবারী ও বাগাভী দুজনের কাছেই আছে যে এখানে 'দল' মানে একজন মাত্র মানুষ। কুরতুবী বর্ণনা করেন, সে ওই লোক যে হেসেছিল কিন্তু কিছু বলেনি। তাকে নিয়ে মতভেদ আছে, সে কথাও তিনি আনেন। কারও মতে সে মুনাফিক ছিল, পরে খাঁটি তওবা করে। কারও মতে সে মুসলিমই ছিল, মুনাফিকদের কথা শুনে হেসেছিল, আপত্তি করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verse He Knew Was His",
+          "bn": "যে আয়াতে তিনি নিজেকে চিনেছিলেন"
+        },
+        "p": [
+          {
+            "en": "About a man he counts, if Allah wills, among the pardoned, 'Ikrima has a report, in at-Tabari and Ibn Kathir; al-Baghawi carries a similar account from Ibn Ishaq. It comes ungraded, and his name, on which the sources differ, is left aside. He used to tell Allah that he kept hearing a verse in which he was the one meant, a verse that makes skins shiver and hearts tremble. He asked to be killed in Allah's path, so that nobody could say, I washed him, I shrouded him, I buried him. He fell on the day of al-Yamama, and his alone, the report says, was the body not found.",
+            "bn": "ইকরিমা একজন মানুষের কথা বর্ণনা করেন, তাঁর মতে যিনি ইনশাআল্লাহ ক্ষমা পাওয়াদেরই একজন। বর্ণনাটি আছে তাবারী ও ইবন কাসীরে। কাছাকাছি একটি বিবরণ ইবন ইসহাক থেকে এনেছেন বাগাভী। তাফসীরকারেরা এর কোনো মান বলেননি। তাঁর নাম নিয়ে সূত্রে সূত্রে অমিল, তাই নামটাও এখানে বলা হলো না। তিনি আল্লাহকে বলতেন, একটা আয়াত তিনি বারবার শোনেন, যাতে তাঁর কথাই বলা হয়েছে। সে আয়াতে গা শিউরে ওঠে, বুক কেঁপে ওঠে। তিনি চাইতেন আল্লাহর পথে নিহত হতে, যাতে কেউ বলতে না পারে: আমি তাকে গোসল দিয়েছি, আমি কাফন পরিয়েছি, আমি দাফন করেছি। ইয়ামামার দিন তিনি প্রাণ দেন। বর্ণনায় আছে, শুধু তাঁর লাশটাই আর পাওয়া যায়নি।"
+          },
+          {
+            "en": "Put him beside the man at the camel's strap. Both stand before the same words. The first says it was only talk; the second hears the verse recited and says that he is the one it means. In Ibn Ishaq's telling he had even walked apart from the group and objected to some of what he heard, so he had more to plead than the others, yet the prayer reported from him holds no excuse. As-Sa'di draws from this passage that repentance is accepted from every sin, however great. On these reports the way out ran through owning the fault, not through making it smaller.",
+            "bn": "উটের রশি ধরা লোকটির পাশে তাঁকে রেখে দেখুন। দুজনের সামনে একই আয়াত। প্রথমজন বলে, ও তো কথার কথা। দ্বিতীয়জন আয়াতের তিলাওয়াত শুনে বলেন, এ তো আমাকেই বলা। ইবন ইসহাকের বিবরণে তিনি দল থেকে একটু দূরে হাঁটছিলেন, কিছু কথায় আপত্তিও করেছিলেন। ওজর দেখানোর মতো কথা তাঁরই ছিল সবচেয়ে বেশি, অথচ তাঁর যে দোয়া বর্ণনায় আছে, তাতে কোনো ওজর নেই। এই আয়াতগুলো থেকে সা'দী শিক্ষা নেন, গুনাহ যত বড়ই হোক, তওবা কবুল হয়। বর্ণনাগুলো ধরলে মুক্তির পথ ছিল দোষের দায় মেনে নেওয়ায়, দোষটাকে ছোট করে দেখানোয় নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Joking That Stays True",
+          "bn": "যে রসিকতা সত্য ছাড়ে না"
+        },
+        "p": [
+          {
+            "en": "What the verse questions is the object of the joke; it does not say that laughter as such is a fault. A general narration, not attached to this verse, shows joking of another kind. At-Tirmidhi (1990) records from Abu Hurayrah (RA): \"They said: 'O Messenger of Allah! You joke with us?' He said: 'Indeed I do not say except what is true.'\" At-Tirmidhi calls it a hasan sahih hadith. His Companions noticed that he joked with them, and he did not deny it. What he told them was the limit he kept: even then, nothing but the truth.",
+            "bn": "আয়াতের প্রশ্ন ঠাট্টাটা কাকে নিয়ে, তা ঘিরে। হাসি মাত্রই দোষের, এ কথা আয়াত বলে না। এই আয়াতের সঙ্গে যুক্ত নয়, এমন একটি সাধারণ হাদীসে দেখা যায় অন্য রকম রসিকতা। তিরমিযী (১৯৯০) আবু হুরায়রা (রাঃ) থেকে বর্ণনা করেন: \"তাঁরা বললেন, 'হে আল্লাহর রাসূল! আপনি আমাদের সঙ্গে রসিকতা করেন?' তিনি বললেন, 'আমি সত্য ছাড়া কিছু বলি না।'\" তিরমিযী হাদীসটিকে হাসান সহীহ বলেছেন। তিনি যে রসিকতা করেন, সাহাবীরা তা লক্ষ করেছিলেন, আর তিনিও তা অস্বীকার করেননি। শুধু জানিয়ে দিলেন নিজের সীমাটা: তখনও সত্যের বাইরে একটি কথা নয়।"
+          },
+          {
+            "en": "The commentaries reach the limit from another side. Al-Qurtubi recalls 2:67 here, where Musa (AS), asked whether he was taking his people in jest, sought refuge in Allah from being among the ignorant. He then turns to marriage and divorce spoken in jest, which the reflection on 2:231 covers. For the weight of a light word there is al-Bukhari (6478), quoted in the reflection on 24:15: a sentence its speaker hardly notices may raise him, or bring him down. The riders' chat al-Baghawi describes is an ordinary thing. The verse asks what it was about.",
+            "bn": "তাফসীরে সীমাটা আসে আরেক দিক থেকে। কুরতুবী এখানে ২:৬৭ আয়াত মনে করিয়ে দেন। মূসা (আঃ)-কে তাঁর কওম জিজ্ঞেস করেছিল, আপনি কি আমাদের নিয়ে ঠাট্টা করছেন? তিনি জাহেলদের দলে পড়া থেকে আল্লাহর আশ্রয় চেয়েছিলেন। এরপর কুরতুবী যান ঠাট্টাচ্ছলে বলা বিয়ে ও তালাকের আলোচনায়, সে কথা আছে ২:২৩১ আয়াতের আলোচনায়। হালকা চালে বলা কথার ওজন কত, তা জানায় বুখারীর হাদীস (৬৪৭৮), ২৪:১৫ আয়াতের আলোচনায় তা উদ্ধৃত আছে: যে কথা বক্তা নিজেই প্রায় খেয়াল করে না, তা তাকে উপরে তুলতে পারে, নিচেও নামাতে পারে। বাগাভী কাফেলার যে গল্পগুজবের কথা বলেন, তা সাধারণ ব্যাপার। আয়াত জানতে চায়, গল্পটা ছিল কী নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Mirror for My Own Tongue",
+          "bn": "আয়না আমার নিজের জিহ্বার জন্য"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse speaks of certain people in the Prophet's ﷺ time whose private talk was exposed by revelation, and revelation has ended. It licenses nothing against any living person or community, and it gives nobody the right to call someone a hypocrite, or to put them outside Islam, over a remark, a joke or a laugh. The judgement in 9:66, and the pardon beside it, are Allah's own words about those men, and neither is handed to a reader.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি নবী ﷺ-এর যুগের নির্দিষ্ট কিছু লোকের কথা বলে, যাদের গোপন আলাপ ওহি প্রকাশ করে দিয়েছিল। সেই ওহির ধারা শেষ হয়ে গেছে। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। একটা মন্তব্য, কৌতুক বা হাসির জন্য কাউকে মুনাফিক বলার বা ইসলামের বাইরে ঠেলে দেওয়ার অধিকারও কাউকে দেয় না। ৯:৬৬ আয়াতের রায় আর তার পাশের ক্ষমার কথা, দুটোই ওই লোকদের সম্পর্কে আল্লাহর নিজের কথা। এর কোনোটাই পাঠকের হাতে তুলে দেওয়া হয়নি।"
+          },
+          {
+            "en": "What is left is a mirror for my own tongue. When I say I was only joking, which name have I left out of the sentence? If a friend repeated my words back to me slowly, with the thing I laughed at put in its place, would I still call it play? And if I only laughed and said nothing, do I count that as nothing? The prayer reported from the man who was pardoned does not defend his laugh. The verse puts its question once, and a reader can answer it in private, with repentance instead of an excuse.",
+            "bn": "বাকি থাকে নিজের জিহ্বার সামনে ধরার মতো এক আয়না। যখন বলি 'মজা করছিলাম', কার নামটা আমি বাদ দিয়ে যাই? যা নিয়ে হেসেছি সেটাকে জায়গামতো বসিয়ে কোনো বন্ধু যদি আমার কথাগুলো ধীরে ধীরে আমাকেই শোনায়, তখনও কি একে খেলা বলব? আর আমি যদি শুধু হেসে থাকি, কিছু না বলে থাকি, সেটাকে কি কিছুই নয় ধরে নিই? ক্ষমা পাওয়া মানুষটির যে দোয়া বর্ণনায় আছে, তাতে নিজের হাসির পক্ষে কোনো সাফাই নেই। আয়াত প্রশ্নটা একবারই করে। পাঠক একান্তে তার জবাব দিতে পারেন, ওজর দিয়ে নয়, তওবা দিয়ে।"
+          }
+        ]
+      }
+    ]
+  },
   "9:67": {
     "sections": [
       {

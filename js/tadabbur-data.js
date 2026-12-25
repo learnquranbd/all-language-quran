@@ -61973,6 +61973,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When the world narrows on you, run to Allah and not away from Him: there is no refuge anywhere else, and even the power to return is His gift.",
     "lessonBn": "দুনিয়া যখন আপনার জন্য সংকীর্ণ হয়ে আসে, আল্লাহর কাছ থেকে নয়, আল্লাহরই কাছে ছুটুন। আশ্রয় আর কোথাও নেই, ফিরে আসার শক্তিটুকুও তাঁরই দান।"
+  },
+  "9:65": {
+    "reflectionEn": "Asked what they had been saying on the road, they had an answer ready: we were only chatting and playing. It makes the words small, and it mentions nobody but themselves. The reply puts back what the excuse left out: was it Allah, and His verses, and His Messenger, that you were mocking? The next verse refuses the excuse, yet still speaks of a party who may be pardoned. I am not asked to look for those people among my neighbours. I am asked to listen to my own only. When I say I was just joking, what was the joke about? Who laughed, and did I? If something sacred paid for that laugh, I do not need a better explanation. I need to be sorry.",
+    "reflectionBn": "পথে কী বলাবলি করছিলে, এ প্রশ্নের জবাব তাদের তৈরিই ছিল: আমরা তো শুধু গল্পগুজব আর খেলা করছিলাম। এতে কথাটা ছোট হয়ে যায়, আর নিজেদের ছাড়া কারও নামও আসে না। অজুহাতে যা বাদ পড়েছিল, আয়াতের জবাব সেটাই ফিরিয়ে আনে: তবে কি আল্লাহ, তাঁর আয়াত আর তাঁর রাসূলকে নিয়েই তোমরা ঠাট্টা করছিলে? পরের আয়াত অজুহাত মানে না, তবু এক দলের ক্ষমা পাওয়ার কথা বলে। সেই লোকগুলোকে আশপাশে খুঁজে বেড়ানো আমার কাজ নয়। আমার কাজ নিজের মুখের 'শুধু' শব্দটা কান পেতে শোনা। যখন বলি 'মজা করছিলাম', মজাটা ছিল কী নিয়ে? কে হেসেছিল, আমিও কি হেসেছিলাম? সেই হাসির দাম যদি পবিত্র কিছু দিয়ে মেটানো হয়ে থাকে, তবে আরও ভালো ব্যাখ্যা দিয়ে আমার কাজ নেই। দরকার অনুতপ্ত হওয়া।",
+    "pointsEn": [
+      "When I last said I was only joking, what was the joke actually about?",
+      "Do I make light of someone because they pray, recite or try to keep to their religion, and tell myself it is only about the person?",
+      "When a joke about faith goes round, do I laugh along and then count my silence as innocence?",
+      "Which words of mine am I still explaining, when I could simply repent of them?",
+      "Am I quicker to hear this verse about someone else's tongue than about my own?"
+    ],
+    "pointsBn": [
+      "শেষবার যখন বলেছি 'মজা করছিলাম', মজাটা আসলে কী নিয়ে ছিল?",
+      "কেউ নামায পড়ে, তিলাওয়াত করে বা দ্বীন মেনে চলতে চায় বলে কি আমি তাকে হালকা করি, আর নিজেকে বোঝাই যে কথাটা শুধু মানুষটাকে নিয়ে?",
+      "দ্বীন নিয়ে কোনো কৌতুক যখন মুখে মুখে ঘোরে, আমি কি তাতে হাসি, তারপর নিজে কিছু বলিনি বলে নিজেকে নির্দোষ ধরে নিই?",
+      "আমার কোন কথাটার ব্যাখ্যা আমি আজও দিয়ে যাচ্ছি, অথচ সোজা তওবা করে নিলেই হতো?",
+      "এই আয়াত শুনলে কি আমার আগে অন্যের জিহ্বার কথা মনে পড়ে, নাকি নিজেরটার?"
+    ],
+    "lessonEn": "Before you say it was only a joke, ask what the joke was about; where it touched Allah, His verses or His Messenger, drop the excuse and repent.",
+    "lessonBn": "'শুধু মজা করছিলাম' বলার আগে দেখুন মজাটা কী নিয়ে ছিল। তা আল্লাহ, তাঁর আয়াত বা তাঁর রাসূলকে ছুঁয়ে গেলে অজুহাত ছেড়ে তওবা করুন।"
   }
 };
 
