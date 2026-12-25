@@ -3315,6 +3315,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "40:35": {
+    "sections": [
+      {
+        "h": {
+          "en": "From Doubting to Disputing",
+          "bn": "সন্দেহ থেকে বিতর্কে"
+        },
+        "p": [
+          {
+            "en": "Alladhina yujadiluna fi ayati llahi bi-ghayri sultanin atahum: those who dispute about the signs of Allah without any authority having come to them. The verse opens on 'those who', so it has to be read with the verse before it. 40:34 ended on the transgressor and doubter whom Allah leaves astray, and at-Tabari refers this opening word back to him. Az-Zajjaj, in al-Baghawi, says it in a line: this explains the transgressor, the doubter. As-Sa'di too takes it as a description, though of 'the transgressor, the liar', the pair in 40:28. The phrase itself is read at 40:33 and 40:34; this verse shows what such a person does.",
+            "bn": "আল্লাযীনা ইউজাদিলূনা ফী আয়াতিল্লাহি বিগাইরি সুলতানিন আতাহুম: যারা নিজেদের কাছে কোনো দলিল না আসা সত্ত্বেও আল্লাহর আয়াত নিয়ে বিতর্ক করে। শুরুতেই আছে 'যারা', তাই আগের আয়াতটা সঙ্গে নিয়েই একে পড়তে হয়। ৪০:৩৪ শেষ হয়েছিল সেই সীমালঙ্ঘনকারী, সন্দেহবাদী মানুষের কথায়, যাকে আল্লাহ পথভ্রষ্ট করেন। তাবারী এই 'যারা' শব্দটিকে তার দিকেই ফেরান। বাগাভীর উদ্ধৃতিতে যাজ্জাজ এক বাক্যে বলেন, এ হলো সেই সীমালঙ্ঘনকারী সন্দেহবাদীরই ব্যাখ্যা। সা'দীও একে বর্ণনা হিসেবেই নেন, তবে তাঁর শব্দ 'সীমালঙ্ঘনকারী, মিথ্যাবাদী', যে জোড়া পাওয়া যায় ৪০:২৮ আয়াতে। শব্দগুলোর অর্থ ৪০:৩৩ ও ৪০:৩৪ আয়াতের আলোচনায় আছে। এ আয়াত দেখায়, এমন মানুষ কী করে।"
+          },
+          {
+            "en": "Whose words are these? At-Tabari takes them as still the speech of the believing man of Fir'awn's family. Al-Qurtubi reports both possibilities with 'it is said': the man's own words, or a new address from Allah. He does not choose, and neither does this page. On either view the step is clear. Doubt can be kept silent. Here it has found a voice and gone on the attack: at-Tabari glosses the verb as contending against the proofs the messengers brought, in order to knock them down with false arguments.",
+            "bn": "কথাগুলো কার? তাবারীর মতে এখনো ফিরআউনের পরিবারের সেই মুমিন ব্যক্তিই বলছেন। কুরতুবী 'বলা হয়' দিয়ে দুই সম্ভাবনাই রাখেন: কথাটা সেই মুমিনের, অথবা এখান থেকে আল্লাহর নতুন সম্বোধন শুরু। তিনি কোনোটা বেছে নেন না, এ লেখাও নেয় না। যে মতই ধরা হোক, ধাপটা পরিষ্কার। সন্দেহ মনের ভেতরে চুপ করেও থাকতে পারে। এখানে তা মুখ খুলেছে, আক্রমণেও নেমেছে। তাবারী ক্রিয়াটির ব্যাখ্যা করেন এভাবে: রাসূলগণ যে প্রমাণ এনেছেন, তারা তার বিরুদ্ধে ঝগড়া করে, যাতে বাতিল যুক্তি দিয়ে তা টলিয়ে দেওয়া যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Proof Had Reached Them",
+          "bn": "তাদের কাছে দলিল আসেনি"
+        },
+        "p": [
+          {
+            "en": "Bi-ghayri sultanin atahum. The commentators read sultan here as proof: al-Qurtubi and as-Sa'di say hujja and burhan, argument and demonstration; at-Tabari and al-Baghawi say hujja. The word has its own discussion at 40:23, where Musa (AS) comes with a sultan, and at 27:21, where the hoopoe must bring a sultan. What this verse adds is the small verb atahum, came to them. At-Tabari fills it in: no proof came to them from their Lord by which they could push back the truth of what the messengers had brought. Al-Baghawi's note on the verb is brief: from Allah.",
+            "bn": "বিগাইরি সুলতানিন আতাহুম। তাফসীরকারেরা এখানে সুলতান শব্দের অর্থ করেন প্রমাণ। কুরতুবী ও সা'দী বলেন হুজ্জাত ও বুরহান, অর্থাৎ যুক্তি আর অকাট্য দলিল। তাবারী ও বাগাভী বলেন হুজ্জাত। শব্দটির আলাদা আলোচনা আছে ৪০:২৩ আয়াতে, যেখানে মূসা (আঃ) সুলতান নিয়ে আসেন, আর ২৭:২১ আয়াতে, যেখানে হুদহুদকে সুলতান আনতে বলা হয়। এ আয়াতে নতুন হলো ছোট্ট ক্রিয়া আতাহুম: তাদের কাছে এসেছে। তাবারী কথাটা পূর্ণ করেন এভাবে: তাদের রবের কাছ থেকে এমন কোনো প্রমাণ আসেনি, যা দিয়ে তারা রাসূলদের আনা সত্যকে ঠেকাতে পারে। এ ক্রিয়ার উপর বাগাভীর টীকা খুব ছোট: আল্লাহর পক্ষ থেকে।"
+          },
+          {
+            "en": "Proofs were brought to these people, and all they bring against them is the wish to cancel them. Ibn Kathir describes people who push truth away with falsehood and dispute the proofs with no evidence from Allah on their side. The Muyassar says: without any acceptable proof. Al-Baghawi reads 'about the signs' as 'about cancelling them, by denial'. That aim is what the verse condemns. Someone who asks because a matter is unclear to him is doing something else. The reflection on 40:5 draws that line, with Ma'arif al-Qur'an, under honest questions.",
+            "bn": "এদের কাছে প্রমাণ এসেছিল। তার বিপরীতে এদের হাতে আছে শুধু তা বাতিল করার ইচ্ছা। ইবন কাসীর এমন লোকদের কথা বলেন, যারা বাতিল দিয়ে সত্যকে ঠেলে সরায় আর প্রমাণের বিরুদ্ধে তর্ক করে, অথচ আল্লাহর দেওয়া কোনো দলিল তাদের সঙ্গে নেই। মুয়াসসারের ভাষায়: গ্রহণযোগ্য কোনো প্রমাণ ছাড়া। 'আয়াত নিয়ে' কথাটাকে বাগাভী বোঝেন 'অস্বীকার করে আয়াত বাতিল করা নিয়ে'। আয়াতের নিন্দা এই উদ্দেশ্যের। কোনো বিষয় অস্পষ্ট লাগছে বলে যে প্রশ্ন করে, তার কাজ আলাদা। মাআরিফুল কুরআনের সূত্রে এই সীমারেখা টানা আছে ৪০:৫ আয়াতের আলোচনায়, সৎ প্রশ্নের প্রসঙ্গে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Signs Plain as the Sun",
+          "bn": "চোখের সামনে সূর্য যেমন"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di puts the disputing in its setting with an image. The signs of Allah, he writes, made truth distinct from falsehood, and became so evident that they are like the sun to the sight. These people dispute them, clear as they are, in order to push them away and cancel them. Whoever stands at noon and argues that there is no sun is not short of light. On this picture the trouble lies somewhere other than the evidence, and the end of the verse will say where: in the heart.",
+            "bn": "সা'দী এই বিতর্কের পটভূমি বোঝান একটা উপমা দিয়ে। তিনি লেখেন, আল্লাহর আয়াত সত্যকে মিথ্যা থেকে আলাদা করে দিয়েছে। তা এতই প্রকাশ্য যে চোখের কাছে সূর্য যেমন, এগুলোও তেমন। এত স্পষ্ট হওয়ার পরও এরা তা নিয়ে তর্ক করে, যাতে সরিয়ে দেওয়া যায়, বাতিল করা যায়। ভরদুপুরে দাঁড়িয়ে যে বলে সূর্য নেই, তার আলোর অভাব হয়নি। এ ছবিতে গোলমালটা প্রমাণে নয়, অন্য কোথাও। কোথায়, তা আয়াতের শেষ অংশ বলে দেবে: অন্তরে।"
+          },
+          {
+            "en": "He then closes a gap. One might hear 'without any authority having come to them' and suppose that some other disputer, better supplied, could have one. As-Sa'di says no. The description always fits whoever disputes Allah's signs, because it is impossible to dispute them with a proof: nothing can stand against the truth, so no evidence, from revelation or from reason, can ever oppose it. He is speaking of the signs of Allah themselves. A reader's own opinion, or his own explanation of a verse, has no such protection. He can be corrected in it.",
+            "bn": "এরপর তিনি একটা ফাঁক বন্ধ করেন। 'তাদের কাছে কোনো দলিল আসেনি' শুনে কারও মনে হতে পারে, অন্য কোনো বিতর্ককারীর হাতে হয়তো ভালো দলিল থাকবে। সা'দী বলেন, না। যে-ই আল্লাহর আয়াতের বিরুদ্ধে তর্ক করুক, এ বর্ণনা তার বেলায় সব সময় খাটে। কারণ দলিল দিয়ে সে তর্ক করা অসম্ভব। সত্যের সামনে দাঁড়ানোর মতো কিছু নেই, তাই ওহী থেকে হোক বা বুদ্ধি থেকে, কোনো প্রমাণই তার বিপরীতে যেতে পারে না। তিনি বলছেন স্বয়ং আল্লাহর আয়াতের কথা। পাঠকের নিজের মত, কিংবা কোনো আয়াতের নিজের করা ব্যাখ্যা, এই নিরাপত্তা পায় না। সেখানে তার ভুল ধরা পড়তেই পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Exactly Is Hateful",
+          "bn": "ঘৃণিত আসলে কোনটা"
+        },
+        "p": [
+          {
+            "en": "Kabura maqtan 'inda llah: great is it in hatefulness with Allah. What is great? The Arabic names nothing, and at-Tabari supplies it: that disputing of theirs about the signs of Allah. It is hidden as a pronoun inside the verb kabura, he explains, and he sets 18:5 beside it, where the reflection goes through the grammar. Al-Qurtubi, al-Baghawi and the Muyassar also say that it is the disputing. As-Sa'di words it as the saying that carries a rejection of truth by falsehood. So the first thing the sentence calls hateful is a deed.",
+            "bn": "কাবুরা মাকতান ইনদাল্লাহ: আল্লাহর কাছে তা অত্যন্ত ঘৃণিত। কোনটা ঘৃণিত? আরবিতে নাম বলা নেই। তাবারী বলে দেন: আল্লাহর আয়াত নিয়ে তাদের সেই বিতর্ক। তাঁর ব্যাখ্যায় কাবুরা ক্রিয়ার ভেতরেই একটা সর্বনাম হয়ে তা লুকিয়ে আছে। পাশে তিনি রাখেন ১৮:৫, যার আলোচনায় ব্যাকরণটা বিস্তারিত আছে। কুরতুবী, বাগাভী ও মুয়াসসারও বলেন, ঘৃণিত জিনিসটা ওই বিতর্ক। সা'দীর ভাষায় তা এমন কথা, যার ভেতরে মিথ্যা দিয়ে সত্যকে ফিরিয়ে দেওয়া আছে। বাক্যটি তাই প্রথমে যাকে ঘৃণিত বলছে, তা একটা কাজ।"
+          },
+          {
+            "en": "The word maqt has been met at 4:22, and the phrase kabura maqtan returns in 61:3, read in the reflection on 61:2. Here al-Qurtubi explains Allah's maqt by what comes with it, His blame and His punishment among them. As-Sa'di explains why it is so severe. This disputing holds three things at once: calling the truth a lie, accepting falsehood as true, and ascribing that falsehood to Allah. Allah's hatred of these things, he says, and of whoever is marked by them, is intense.",
+            "bn": "মাকত শব্দটির আলোচনা আছে ৪:২২ আয়াতে। আর কাবুরা মাকতান কথাটা আবার আসে ৬১:৩ আয়াতে, যা পড়া হয়েছে ৬১:২ আয়াতের আলোচনায়। এখানে কুরতুবী আল্লাহর মাকত বোঝান তার সঙ্গে যা আসে তা দিয়ে, যার মধ্যে আছে তাঁর নিন্দা আর তাঁর শাস্তি। এত কঠিন কেন, তা বলেন সা'দী। এই বিতর্কে একসঙ্গে তিনটি জিনিস থাকে: সত্যকে মিথ্যা বলা, মিথ্যাকে সত্য বলে মানা, আর সেই মিথ্যাকে আল্লাহর নামে চালানো। তিনি বলেন, এসব জিনিস আল্লাহর কাছে ভীষণ ঘৃণিত, আর এগুলো যার পরিচয় হয়ে দাঁড়ায়, সে-ও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Loathing That Follows",
+          "bn": "যে অপছন্দ রবের অনুসরণে"
+        },
+        "p": [
+          {
+            "en": "Wa 'inda lladhina amanu: and with those who believe. Why are they mentioned beside Allah? As-Sa'di answers that His believing servants feel the strongest loathing for this in agreement with their Lord. They are the select of His creation, he says, so their loathing is itself a proof of how foul its object is. Ibn Kathir writes that the believers too hate whoever has this description. Both of them speak of a description a person may carry. Neither puts a name to it, of a man, a people or a time.",
+            "bn": "ওয়া ইনদাল্লাযীনা আমানূ: আর যারা ঈমান এনেছে, তাদের কাছেও। আল্লাহর পাশে তাদের কথা কেন এল? সা'দীর উত্তর, আল্লাহর মুমিন বান্দারা একে সবচেয়ে বেশি অপছন্দ করে তাদের রবের সঙ্গে একমত হয়ে। তিনি বলেন, এরা আল্লাহর সৃষ্টির বাছাই করা মানুষ। তাই তাদের অপছন্দই প্রমাণ করে, জিনিসটা কত জঘন্য। ইবন কাসীর লেখেন, যার মধ্যে এই বৈশিষ্ট্য থাকে, মুমিনরাও তাকে অপছন্দ করে। দুজনেই বলছেন একটা বৈশিষ্ট্যের কথা, যা কোনো মানুষের মধ্যে থাকতে পারে। তাঁরা কারও নাম বসাননি, না কোনো ব্যক্তির, না কোনো জাতির, না কোনো যুগের।"
+          },
+          {
+            "en": "The order deserves notice. The believers' feeling comes second, and it follows. A dislike that begins in rivalry, wounded pride or loyalty to a side is not what these words describe, even when it borrows them. And if they are the believing man's words, as at-Tabari holds, listen to how he goes on. In 40:38 he turns to the same people and says: O my people, follow me, I will guide you to the way of right conduct. He can call the disputing hateful and still say 'my people'. The verse hands nobody a licence to hate a person or a group.",
+            "bn": "ক্রমটা খেয়াল করার মতো। মুমিনদের অপছন্দ আসে পরে, আর তা আসে অনুসরণ করে। যে অপছন্দের শুরু রেষারেষি, আহত অহংকার কিংবা দলের টানে, তা এই কথার ভেতরে পড়ে না, মুখে আয়াতের শব্দ থাকলেও না। আর কথাগুলো যদি সেই মুমিন ব্যক্তির হয়, যেমন তাবারী মনে করেন, তবে এরপর তিনি কী বলছেন শুনুন। ৪০:৩৮ আয়াতে সেই একই লোকদের দিকে ফিরে তিনি বলেন: হে আমার জাতি, আমার অনুসরণ করো, আমি তোমাদের সঠিক পথ দেখাব। বিতর্কটাকে তিনি ঘৃণিত বলতে পারেন, আবার 'আমার জাতি' বলেও ডাকতে পারেন। কোনো মানুষ বা কোনো দলকে ঘৃণা করার ছাড়পত্র এ আয়াত কারও হাতে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Heart's Pride, or the Man's",
+          "bn": "অহংকার কার, অন্তরের না মানুষের"
+        },
+        "p": [
+          {
+            "en": "Kadhalika yatba'u llahu 'ala kulli qalbi mutakabbirin jabbar: thus Allah seals every heart of an arrogant, overbearing person. Most readers join the heart to its owner in this way. Abu 'Amr read qalbin, unjoined, so that the two adjectives describe the heart itself: every heart that is arrogant and overbearing. At-Tabari names him alone against the readers of the cities; al-Baghawi adds Ibn 'Amir, and al-Qurtubi adds Ibn Dhakwan from the people of Syria. What moves between the readings is the place of the pride: in the person, or in the heart he carries.",
+            "bn": "কাযালিকা ইয়াতবাউল্লাহু আলা কুল্লি কালবি মুতাকাব্বিরিন জাব্বার: এভাবেই আল্লাহ প্রত্যেক অহংকারী, উদ্ধত মানুষের অন্তরে মোহর মেরে দেন। বেশির ভাগ কারী এভাবে অন্তরকে তার মালিকের সঙ্গে জুড়ে পড়েন। আবু আমর পড়েছেন কালবিন, না জুড়ে। তখন বিশেষণ দুটি খোদ অন্তরের: যে অন্তর অহংকারী আর উদ্ধত, এমন প্রত্যেক অন্তর। শহরগুলোর কারীদের বিপরীতে তাবারী একা তাঁর নামই নেন। বাগাভী যোগ করেন ইবন আমিরের নাম, আর কুরতুবী যোগ করেন শামবাসীদের মধ্য থেকে ইবন যাকওয়ানের নাম। দুই পাঠের মধ্যে সরে যায় অহংকারের জায়গাটা: তা মানুষটার মধ্যে, নাকি তার বয়ে বেড়ানো অন্তরে।"
+          },
+          {
+            "en": "At-Tabari prefers the first, and argues from the way we speak of deeds. Arrogance is the act of the person, done with his heart, just as a killer kills with his hand and yet the killing is ascribed to him. The heart is one of his limbs. Still, he does not turn the other reading away. The Arabs do say that so-and-so's hand struck, that his eyes saw, that his heart understood, giving the act to the limb when it really belongs to its owner. This page takes no side. Heard together, the readings leave no hiding place: the pride is mine, and it lives in my heart.",
+            "bn": "তাবারীর পছন্দ প্রথমটি। যুক্তিটা তিনি নেন কাজের কথা আমরা যেভাবে বলি, তা থেকে। অহংকার মানুষটারই কাজ, যা সে করে অন্তর দিয়ে। যেমন হত্যাকারী হত্যা করে হাত দিয়ে, অথচ হত্যাটা লেখা হয় তারই নামে। অন্তর তার অঙ্গগুলোরই একটি। তবু অন্য পাঠটিকে তিনি ফিরিয়ে দেন না। আরবরা তো বলেই থাকে, অমুকের হাত আঘাত করল, তার চোখ দেখল, তার অন্তর বুঝল। কাজটা আসলে মানুষের, কিন্তু বলা হয় অঙ্গের নামে। এ লেখা কোনো পক্ষ নেয় না। দুই পাঠ একসঙ্গে শুনলে লুকানোর জায়গা থাকে না: অহংকারটা আমার, আর তার বাস আমার অন্তরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heart by Heart",
+          "bn": "একটি একটি করে অন্তর"
+        },
+        "p": [
+          {
+            "en": "The common reading raises a question. Does kull, every, cover the whole of a single heart, or the heart of each such person? Al-Qurtubi answers that a second kull is understood: on every heart, of every arrogant, overbearing person. Without it, he says, the words would mean that Allah seals all of a man's heart, and that is not the sense. The sense is that He seals the hearts of the arrogant and overbearing qalban qalban, heart by heart.",
+            "bn": "প্রচলিত পাঠে একটা প্রশ্ন ওঠে। কুল্ল, অর্থাৎ 'প্রত্যেক', কি একটামাত্র অন্তরের পুরোটা বোঝায়, নাকি এমন প্রত্যেক মানুষের অন্তর? কুরতুবীর উত্তর, এখানে আরেকটা কুল্ল উহ্য আছে: প্রত্যেক অহংকারী, উদ্ধত মানুষের প্রত্যেক অন্তরে। তা না ধরলে অর্থ দাঁড়াত, আল্লাহ মানুষটার গোটা অন্তরে মোহর মারেন। তিনি বলেন, কথাটার অর্থ তা নয়। অর্থ হলো, অহংকারী আর উদ্ধতদের অন্তরে তিনি মোহর মারেন কালবান কালবান, একটি একটি করে।"
+          },
+          {
+            "en": "On the other reading al-Qurtubi explains how the heart can stand for the whole person: it is the heart that grows proud, and the other limbs follow it. Here he brings the hadith of the piece of flesh in the body, whose soundness or corruption spreads to all the rest. Ma'arif al-Qur'an brings it too, calling the heart the reservoir of all morals and deeds. Its wording, from Sahih al-Bukhari (52), is quoted at 2:7. The hadith is general; neither work says it was spoken about this verse, and the commentaries read here give no occasion for the verse's revelation.",
+            "bn": "অন্য পাঠটি নিয়ে কুরতুবী বোঝান, অন্তর বলে কীভাবে গোটা মানুষকে বোঝানো যায়: অহংকার করে অন্তরই, বাকি অঙ্গগুলো তার পেছনে চলে। এখানে তিনি আনেন শরীরের সেই গোশতের টুকরার হাদীস, যার ভালো-মন্দ ছড়িয়ে পড়ে বাকি সব অঙ্গে। মাআরিফুল কুরআনও হাদীসটি আনে, আর অন্তরকে বলে সব আখলাক ও আমলের ভাণ্ডার। হাদীসের শব্দগুলো সহীহ বুখারী (৫২) থেকে উদ্ধৃত আছে ২:৭ আয়াতের আলোচনায়। হাদীসটি সাধারণ। এ আয়াত প্রসঙ্গে তা বলা হয়েছিল, এমন কথা দুই তাফসীরের কোনোটিই বলে না। আর এখানে পড়া তাফসীরগুলো আয়াতটি নাজিলের কোনো উপলক্ষও জানায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Too Great to Follow Truth",
+          "bn": "সত্য মানতে যার মানে বাধে"
+        },
+        "p": [
+          {
+            "en": "Two words describe the owner. Mutakabbir, arrogant: too proud before Allah, says at-Tabari, to affirm His oneness and believe His messengers. As-Sa'di gives the word two directions. Such a person is arrogant toward the truth by rejecting it, and toward people by despising them. Jabbar, overbearing: at-Tabari explains it as holding oneself too great to follow the truth, while as-Sa'di and the Muyassar look at conduct, much wrongdoing and aggression.",
+            "bn": "অন্তরের মালিকের পরিচয় দুটি শব্দে। মুতাকাব্বির, অহংকারী। তাবারীর ব্যাখ্যায়, আল্লাহর সামনে তার এত অহংকার যে তাঁর তাওহীদ মানতে আর তাঁর রাসূলদের সত্য বলে স্বীকার করতে তার বাধে। সা'দী শব্দটির দুটি দিক দেখান। এমন মানুষ সত্যের সঙ্গে অহংকার করে তা ফিরিয়ে দিয়ে, আর মানুষের সঙ্গে অহংকার করে তাদের তুচ্ছ করে। জাব্বার, উদ্ধত। তাবারীর মতে এর অর্থ, সত্যের অনুসরণ করার চেয়ে নিজেকে বড় ভাবা। সা'দী ও মুয়াসসার তাকান আচরণের দিকে: প্রচুর জুলুম আর সীমালঙ্ঘন।"
+          },
+          {
+            "en": "Some early voices tie the word to bloodshed. Ibn Kathir relays from 'Ikrima, and as told of ash-Sha'bi, that a person is not a jabbar until he has killed two people; Abu 'Imran al-Jawni and Qatada said that the mark of the jababira, the overbearing, is killing without right. In this surah Fir'awn had said, leave me to kill Musa (40:26), and the believing man had asked whether they would kill a man for saying 'my Lord is Allah' (40:28). That link is this page's own. How far the word jabbar stretches is discussed at 26:130.",
+            "bn": "প্রথম যুগের কেউ কেউ শব্দটিকে রক্তপাতের সঙ্গে মিলিয়ে দেখেছেন। ইবন কাসীর ইকরিমা থেকে আনেন, আর শা'বীর নামেও এমন কথা বলা হয়, যে দুজন মানুষকে হত্যা না করা পর্যন্ত কেউ জাব্বার হয় না। আবু ইমরান আল-জাওনী ও কাতাদা বলেছেন, জাবাবিরা, অর্থাৎ উদ্ধতদের চিহ্ন হলো অন্যায়ভাবে হত্যা। এই সূরাতেই ফিরআউন বলেছিল, আমাকে ছাড়ো, আমি মূসাকে হত্যা করি (৪০:২৬)। আর মুমিন ব্যক্তি প্রশ্ন করেছিলেন, একজন মানুষ 'আমার রব আল্লাহ' বলে, শুধু এ কারণে কি তোমরা তাকে হত্যা করবে (৪০:২৮)? এই যোগসূত্র এ লেখার নিজের। জাব্বার শব্দের পরিধি নিয়ে আলোচনা আছে ২৬:১৩০ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Good Stops Looking Good",
+          "bn": "ভালোকে যখন আর ভালো লাগে না"
+        },
+        "p": [
+          {
+            "en": "Kadhalika, thus, ties this rule to the people just described. As Allah sealed the hearts of those disputers, say at-Tabari and al-Qurtubi, so He seals every such heart; as-Sa'di names the first group as Fir'awn's people. What does the seal take away? Ibn Kathir puts the trait first and the seal after it, and then, he says, the person no longer knows good as good nor objects to wrong as wrong. Al-Qurtubi: he neither grasps right guidance nor accepts the truth. How the seal is understood, and why it excuses nobody, is told at 2:7 and 7:101.",
+            "bn": "কাযালিকা, অর্থাৎ 'এভাবেই', নিয়মটাকে বেঁধে দেয় এইমাত্র যাদের কথা হলো তাদের সঙ্গে। তাবারী ও কুরতুবী বলেন, আল্লাহ যেমন ওই বিতর্ককারীদের অন্তরে মোহর মেরেছেন, তেমনি এমন প্রত্যেক অন্তরে মারেন। সা'দীর মতে প্রথম দলটি ফিরআউনের লোকেরা। মোহর কী কেড়ে নেয়? ইবন কাসীরের কথায় আগে আসে বৈশিষ্ট্য, তারপর মোহর। এরপর মানুষটা আর ভালোকে ভালো বলে চেনে না, মন্দকে মন্দ বলে আপত্তিও করে না। কুরতুবী বলেন, সে সঠিক পথ বোঝে না, সত্য গ্রহণও করে না। মোহরের ব্যাখ্যা কী, আর কেন তা কারও অজুহাত নয়, তা আছে ২:৭ ও ৭:১০১ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "This has to be said plainly. The verse describes those who disputed the signs of Allah without proof, as the text describes them, and it licenses nothing against any living person or community. Allah alone knows whose heart is sealed, and this verse names nobody alive today. No reader may say it of a neighbour, a rival in debate, a ruler or a people, or turn the word maqt into leave to hate them. The believing man himself did not stop calling the court he was warning.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। কোনো দলিল ছাড়া যারা আল্লাহর আয়াত নিয়ে বিতর্ক করেছিল, আয়াতটি তাদের বর্ণনা দেয়, যেমনটা এর ভাষায় আছে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। কার অন্তরে মোহর পড়েছে, তা জানেন কেবল আল্লাহ, আর এ আয়াত আজকের কারও নাম বলে না। প্রতিবেশী, তর্কের প্রতিপক্ষ, শাসক বা কোনো জাতি, কারও সম্পর্কে এ কথা বলার অধিকার কোনো পাঠকের নেই। মাকত শব্দটিকে তাদের ঘৃণা করার ছাড়পত্র বানানোরও নেই। সেই মুমিন ব্যক্তি যাদের সতর্ক করছিলেন, তাদের ডাকা তিনি নিজেও থামাননি।"
+          },
+          {
+            "en": "Turned toward ourselves, the verse asks useful things. Before I argue about the faith, what has actually reached me? When a truth is plain, do I look for a way around it because yielding would lower me? As-Sa'di's two directions can meet at once, when I refuse a truth because I despise the speaker. If you fear your own heart is sealed, this verse does not say that of you. In 39:53 Allah tells those who wronged themselves not to despair of His mercy, so turn back to Him with that fear. May Allah keep our hearts open to the truth, and humble before those who bring it.",
+            "bn": "নিজেদের দিকে ফেরালে আয়াতটি কাজের কিছু প্রশ্ন তোলে। দ্বীন নিয়ে তর্কে নামার আগে আমার কাছে আসলে কী পৌঁছেছে? সত্য স্পষ্ট হওয়ার পরও কি আমি পাশ কাটানোর পথ খুঁজি, কারণ মেনে নিলে ছোট হতে হবে? সা'দীর দেখানো দুটি দিক এক মুহূর্তেই মিলে যেতে পারে, যখন সত্য কথাটা ফিরিয়ে দিই শুধু এজন্য যে বক্তাকে আমি তুচ্ছ ভাবি। আর যদি ভয় হয় যে নিজের অন্তরেই মোহর পড়ে গেছে, তবে এ আয়াত আপনার সম্পর্কে সে কথা বলেনি। যারা নিজেদের উপর জুলুম করেছে, ৩৯:৫৩ আয়াতে আল্লাহ তাদের বলেন তাঁর রহমত থেকে নিরাশ না হতে। তাই সেই ভয়টুকু নিয়েই তাঁর দিকে ফিরে আসুন। আল্লাহ আমাদের অন্তর সত্যের জন্য খোলা রাখুন, আর যারা সত্য নিয়ে আসে তাদের সামনে বিনয়ী রাখুন।"
+          }
+        ]
+      }
+    ]
+  },
   "40:36": {
     "sections": [
       {

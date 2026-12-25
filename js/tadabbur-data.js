@@ -65887,6 +65887,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let people hold you back from wrong, look for the wish that hides behind your good reasons, and never make light of anyone's call upon their Lord.",
     "lessonBn": "অন্যায় থেকে কেউ আটকালে তাকে আটকাতে দিন। নিজের সুন্দর কারণগুলোর আড়ালে কোন ইচ্ছা লুকিয়ে আছে, খুঁজে দেখুন। আর কারও রবকে ডাকা নিয়ে কখনো তাচ্ছিল্য করবেন না।"
+  },
+  "40:35": {
+    "reflectionEn": "Someone argues against the signs of Allah with nothing in his hand: no proof ever came to him. The verse calls that arguing hateful to Allah and to those who believe. Then it looks past the tongue to the heart behind it, proud and overbearing, and speaks of a seal. We are not told whose heart that is today, and it is not ours to say. What we can watch is how our own arguments begin. Did I speak because something true had reached me, or because giving way would have made me look small? Asking in order to understand is a different thing. So let me hold my tongue until I know, and when the truth is plain, let me give way to it without counting the cost.",
+    "reflectionBn": "কেউ আল্লাহর আয়াতের বিরুদ্ধে তর্ক করছে, অথচ তার হাত খালি। কোনো দলিল তার কাছে আসেইনি। আয়াতটি বলছে, এমন তর্ক আল্লাহর কাছে ঘৃণিত, মুমিনদের কাছেও। তারপর জিহ্বা ছাড়িয়ে দৃষ্টি যায় তার পেছনের অন্তরে, যে অন্তর অহংকারী আর উদ্ধত, আর আসে মোহরের কথা। আজ কার অন্তর এমন, তা আমাদের জানানো হয়নি, বলার অধিকারও আমাদের নেই। আমরা শুধু খেয়াল রাখতে পারি, আমাদের নিজেদের তর্কগুলো কোথা থেকে শুরু হয়। আমি কি মুখ খুলেছিলাম সত্য কিছু জেনেছি বলে, নাকি হার মানলে ছোট দেখাবে বলে? বোঝার জন্য প্রশ্ন করা আলাদা জিনিস। তাই না জানা পর্যন্ত যেন মুখ সামলে রাখি। আর সত্য যখন স্পষ্ট, তখন লাভ-ক্ষতির হিসাব না কষে যেন মেনে নিই।",
+    "pointsEn": [
+      "When I last argued about something in the faith, what had actually reached me: a proof, or only the wish to win?",
+      "Which plain truth am I still talking my way around because accepting it would lower me in someone's eyes?",
+      "When I dislike a wrong way of arguing, do I keep that dislike on the deed, or let it turn into contempt for a person?",
+      "Whom do I look down on, and has that made it harder for me to hear something true from them?",
+      "Is there a wrong that used to trouble me and no longer does?"
+    ],
+    "pointsBn": [
+      "শেষবার যখন দ্বীনের কোনো বিষয়ে তর্ক করেছি, আমার হাতে আসলে কী ছিল: কোনো দলিল, নাকি শুধু জেতার ইচ্ছা?",
+      "কোন স্পষ্ট সত্যটা আমি এখনো কথার প্যাঁচে এড়িয়ে যাচ্ছি, কারণ মেনে নিলে কারও চোখে ছোট হয়ে যাব?",
+      "তর্কের কোনো ভুল ধরন যখন অপছন্দ করি, সেই অপছন্দ কি কাজটার উপরই রাখি, নাকি মানুষটাকেই তুচ্ছ করে বসি?",
+      "কাকে আমি নিচু চোখে দেখি? সে কারণে তার মুখের সত্য কথাও কি আমার কানে ঢুকতে চায় না?",
+      "এমন কোনো অন্যায় কি আছে, যা একসময় আমাকে অস্থির করত, এখন আর করে না?"
+    ],
+    "lessonEn": "Do not argue about Allah's signs empty-handed. Give way to the truth when it is plain and look down on no one, for it is the proud heart that is sealed.",
+    "lessonBn": "খালি হাতে আল্লাহর আয়াত নিয়ে তর্কে নামবেন না। সত্য স্পষ্ট হলে মেনে নিন, কাউকে ছোট ভাববেন না। কারণ মোহর পড়ে অহংকারী অন্তরেই।"
   }
 };
 
