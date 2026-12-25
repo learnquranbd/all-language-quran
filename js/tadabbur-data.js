@@ -59973,6 +59973,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Keep well away from the great wrongs, give every obligation its due, and bring the small slips back to Allah quickly, hoping in His promise and never making it an excuse.",
     "lessonBn": "বড় গুনাহ থেকে অনেক দূরে থাকুন, প্রতিটি ফরজ ঠিকমতো আদায় করুন, আর ছোট ভুল হলে দেরি না করে আল্লাহর কাছে ফিরুন। তাঁর ওয়াদায় আশা রাখুন, কিন্তু সেটাকে অজুহাত বানাবেন না।"
+  },
+  "4:87": {
+    "reflectionEn": "The verse before this one is about answering a greeting. The verse after it is about a quarrel. In between, with no command at all, Allah says that there is no god but He, swears that He will gather us all on a Day that is beyond doubt, and asks who is more truthful than He. People usually lie for something: to gain a little, or to escape a little trouble. He needs nothing and fears nothing, so what He says about that Day can be leaned on completely. I believe this when I recite it. The harder question is whether my week shows it: in the promise I let slide, the figure I rounded up, the hour nobody saw.",
+    "reflectionBn": "আগের আয়াত সালামের জবাব দেওয়া নিয়ে। পরের আয়াত এক মতবিরোধ নিয়ে। মাঝখানে কোনো আদেশ নেই। আল্লাহ শুধু জানিয়ে দেন, তিনি ছাড়া কোনো ইলাহ নেই। কসম করে বলেন, সন্দেহাতীত এক দিনে তিনি আমাদের সবাইকে একত্র করবেন। তারপর জিজ্ঞেস করেন, তাঁর চেয়ে সত্যবাদী আর কে? মানুষ সাধারণত কিছু একটার জন্য মিথ্যা বলে, হয় একটু লাভ, নয় একটু ঝামেলা থেকে বাঁচা। তাঁর কোনো কিছুর দরকার নেই, কোনো কিছুর ভয়ও নেই। তাই সেই দিন সম্পর্কে তাঁর কথায় পুরোপুরি ভরসা করা যায়। তিলাওয়াতের সময় আমি তা বিশ্বাস করি। কঠিন প্রশ্নটা অন্য জায়গায়: আমার সপ্তাহটা কি সে কথা বলে? যে ওয়াদা রাখিনি, যে হিসাব একটু বাড়িয়ে বলেছি, যে সময়টা কেউ দেখেনি, সেখানে?",
+    "pointsEn": [
+      "If I were gathered today with everyone I have dealt with, whom would I wish I had settled something with first?",
+      "What was I trying to gain, or to escape, the last time I said something that was not quite true?",
+      "Which part of my week would look different if I treated that Day as a fact and not only as a belief?",
+      "Whose word do I accept without checking, and does Allah's word get at least that much trust from me?",
+      "When a doubt about the Hereafter comes, do I look at the signs around me, or do I leave it alone and let it grow?"
+    ],
+    "pointsBn": [
+      "আজই যদি আমার চেনাজানা সবার সঙ্গে আমাকে একত্র করা হতো, কার সঙ্গে কোন হিসাবটা আগে মিটিয়ে না রাখার জন্য আফসোস হতো?",
+      "শেষবার যখন পুরোপুরি সত্য নয় এমন কিছু বলেছি, তখন কী পেতে চেয়েছিলাম, বা কী থেকে বাঁচতে চেয়েছিলাম?",
+      "সেই দিনকে শুধু বিশ্বাস নয়, বাস্তব ঘটনা হিসেবে ধরলে আমার সপ্তাহের কোন অংশটা বদলে যেত?",
+      "কার কথা আমি যাচাই না করেই মেনে নিই? আল্লাহর কথা কি আমার কাছে অন্তত ততটুকু ভরসা পায়?",
+      "আখিরাত নিয়ে মনে সন্দেহ এলে আমি কি চারপাশের নিদর্শনগুলোর দিকে তাকাই, নাকি সন্দেহটাকে ফেলে রেখে বাড়তে দিই?"
+    ],
+    "lessonEn": "Trust the word of the One who gains nothing by it: the gathering is certain, so let your unseen hours be ready for it.",
+    "lessonBn": "যাঁর কথায় তাঁর নিজের কোনো লাভ নেই, তাঁর কথায় ভরসা রাখুন: একত্র হওয়ার দিনটি আসবেই, তাই যে সময়টা কেউ দেখে না, সেটাকেও তার জন্য তৈরি রাখুন।"
   }
 };
 

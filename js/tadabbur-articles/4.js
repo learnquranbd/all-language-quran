@@ -6447,6 +6447,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:87": {
+    "sections": [
+      {
+        "h": {
+          "en": "Between a Greeting and a Quarrel",
+          "bn": "সালামের জবাব আর মতবিরোধের মাঝে"
+        },
+        "p": [
+          {
+            "en": "The verse stands between a courtesy and a quarrel. 4:86 teaches the believers how to answer a greeting, with a better one or at least the same, and ends by saying that Allah keeps account of all things. 4:88, which opens the passage treated in its own article, finds the believers split into two parties over the hypocrites. Between the two comes a verse of seventeen Arabic words that gives no instruction at all.",
+            "bn": "আয়াতটির একদিকে সৌজন্যের কথা, অন্যদিকে মতবিরোধের। ৪:৮৬ আয়াত মু'মিনদের শেখায় সালামের জবাব কীভাবে দিতে হয়: তার চেয়ে ভালো করে, নয়তো অন্তত সমান করে। শেষে বলে, আল্লাহ সবকিছুর হিসাব রাখেন। ৪:৮৮ আয়াতে দেখা যায়, মুনাফিকদের নিয়ে মু'মিনরা দুই দলে ভাগ হয়ে গেছেন। সে অংশের আলাদা প্রবন্ধ আছে। এই দুইয়ের মাঝখানে সতেরোটি আরবি শব্দের একটি আয়াত, যাতে কোনো নির্দেশই নেই।"
+          },
+          {
+            "en": "It moves in three steps. First a statement: Allah, there is no god but He. Then an oath: He will surely gather you to the Day of Resurrection, about which there is no doubt. Then a question that waits for no reply: who is more truthful than Allah in speech? None of the commentaries consulted explains why it stands exactly here. One link can be seen in the wording, though it is our own observation and not a reported view: 4:86 ends on an account being kept, and 4:87 names the Day on which people are gathered for it.",
+            "bn": "আয়াতটি এগোয় তিনটি ধাপে। প্রথমে একটি ঘোষণা: আল্লাহ, তিনি ছাড়া কোনো ইলাহ নেই। তারপর কসম: তিনি তোমাদের কিয়ামতের দিনে অবশ্যই একত্র করবেন, যাতে কোনো সন্দেহ নেই। তারপর এমন এক প্রশ্ন, যার জবাবের অপেক্ষা নেই: কথায় আল্লাহর চেয়ে সত্যবাদী কে? আয়াতটি ঠিক এখানে কেন, দেখা তাফসীরগুলোর কোনোটি তা বলে না। তবে শব্দের দিকে তাকালে একটা যোগসূত্র চোখে পড়ে। এটি আমাদের নিজেদের পর্যবেক্ষণ, কারও বর্ণিত মত নয়: ৪:৮৬ শেষ হয় হিসাব রাখার কথায়, আর ৪:৮৭ জানিয়ে দেয় সেই দিনের নাম, যেদিন হিসাবের জন্য মানুষকে একত্র করা হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Statement That Also Swears",
+          "bn": "যে ঘোষণার ভেতরেই কসম"
+        },
+        "p": [
+          {
+            "en": "Allahu la ilaha illa huwa. At-Tabari explains the words through worship: Allah is the One worshipped, to whom alone servitude is fitting, and to Him belong the worship of every thing and the obedience of everyone who obeys. Ibn Kathir explains them through uniqueness: the sentence tells us that Allah is one and that He alone is God for all created beings. Al-Muyassar keeps close to that, calling Him the only One who holds divinity over all creation.",
+            "bn": "আল্লাহু লা ইলাহা ইল্লা হুয়া। তাবারী কথাটি ব্যাখ্যা করেন ইবাদতের দিক থেকে। আল্লাহই সেই মাবুদ, যিনি ছাড়া আর কারও বন্দেগি সাজে না। প্রতিটি জিনিসের ইবাদত আর প্রত্যেক অনুগতের আনুগত্য তাঁরই। ইবন কাসীর দেখেন একত্বের দিক থেকে: বাক্যটি জানায়, আল্লাহ এক, আর সব সৃষ্টির ইলাহ একা তিনিই। মুয়াসসারের কথাও এর কাছাকাছি: গোটা সৃষ্টির উপর উলুহিয়্যাত একমাত্র আল্লাহর।"
+          },
+          {
+            "en": "Ibn Kathir then notices that the sentence does a second job. It is a report and an oath together, he says, because the next words open with a lam that prepares for an oath: la-yajma'annakum, He will surely gather you. So the declaration of oneness is also what the promise is sworn on. Al-Baghawi writes the oath out in full: by Allah, He will surely gather you. Al-Qurtubi gives a rule for recognising it, that every lam with a doubled nun after it is the lam of an oath. The article on 6:12 meets the same verb in another setting.",
+            "bn": "ইবন কাসীর এরপর খেয়াল করেন, বাক্যটি আরেকটা কাজও করছে। তাঁর কথায় এ একসঙ্গে খবর ও কসম। কারণ পরের শব্দটির শুরুতে যে লাম, তা কসমের ভূমিকা: লাইয়াজমাআন্নাকুম, তিনি তোমাদের অবশ্যই একত্র করবেন। অর্থাৎ যে বাক্যে একত্বের ঘোষণা, সেই বাক্যের উপরেই দাঁড়িয়ে আছে ওয়াদার কসম। বাগাভী কসমটা পুরো লিখে দেন: আল্লাহর কসম, তিনি তোমাদের অবশ্যই একত্র করবেন। কুরতুবী চেনার একটা নিয়ম দেন: যে লামের পরে দ্বিত্ব নূন থাকে, তা কসমের লাম। একই ক্রিয়া অন্য প্রসঙ্গে এসেছে ৬:১২ আয়াতে, সেখানকার প্রবন্ধে তার আলোচনা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From One God to One Day",
+          "bn": "এক ইলাহ থেকে এক দিন"
+        },
+        "p": [
+          {
+            "en": "Why would a verse about Allah's oneness go straight on to the Resurrection? As-Sa'di answers by following the thought from clause to clause. None is worshipped but Allah, he says, because He is perfect in His being and His attributes, because He alone creates and manages, and because every blessing, open or hidden, is from Him alone. That in turn requires that He be worshipped, and that people draw near to Him with every kind of devotion.",
+            "bn": "আল্লাহর একত্বের কথা বলে আয়াতটি সোজা কিয়ামতে চলে গেল কেন? সা'দী এর জবাব দেন অংশ থেকে অংশে চিন্তার সুতো ধরে। তিনি বলেন, আল্লাহ ছাড়া কোনো মাবুদ নেই। কারণ সত্তায় ও গুণে তিনি পূর্ণ, সৃষ্টি ও পরিচালনা একা তাঁর হাতে, আর প্রকাশ্য-গোপন সব নিয়ামতও একা তাঁরই দেওয়া। এর দাবি হলো তাঁর ইবাদত করতে হবে, আর সব রকমের বন্দেগি দিয়ে তাঁর কাছে যেতে হবে।"
+          },
+          {
+            "en": "And as He alone deserves that worship, He is also the One who repays His servants for what they carried out of it and what they left undone. That, as-Sa'di says, is why He swore that the place of recompense, the Day of Resurrection, will surely come. On his reading the verse is a single line of thought. The first clause says to whom everything is owed, and the second says when it will be answered for.",
+            "bn": "আর এই ইবাদতের হকদার যেহেতু একা তিনি, তাই বান্দা এর কতটুকু পালন করল আর কতটুকু ছেড়ে দিল, তার প্রতিদানও দেবেন তিনিই। সা'দী বলেন, এ কারণেই আল্লাহ কসম করে জানিয়েছেন, প্রতিদানের সেই জায়গা, অর্থাৎ কিয়ামতের দিন, আসবেই। তাঁর ব্যাখ্যায় গোটা আয়াত একটাই চিন্তার ধারা। প্রথম অংশ বলে, সবকিছু কার পাওনা। দ্বিতীয় অংশ বলে, তার জবাব দিতে হবে কখন।"
+          },
+          {
+            "en": "Al-Qurtubi gives the oath an occasion in one line. The verse, he says, came down about people who doubted the raising of the dead, so Allah swore by Himself. He names no one and gives no chain, and the other commentaries consulted mention no occasion. His line describes a doubt and the answer given to it. It licenses nothing against any person or community that doubts today. What the verse itself holds out to a doubter is an oath and a question, and both can be thought about calmly.",
+            "bn": "কসমটির একটা উপলক্ষ কুরতুবী এক লাইনে জানান। তাঁর কথায়, আয়াতটি নাযিল হয়েছে এমন লোকদের ব্যাপারে, যারা মৃতদের আবার জীবিত হওয়া নিয়ে সন্দেহ করেছিল, তাই আল্লাহ নিজের কসম করেছেন। তিনি কারও নাম নেননি, কোনো সনদও দেননি। দেখা অন্য তাফসীরগুলোতে কোনো উপলক্ষের উল্লেখ নেই। কথাটি একটা সন্দেহ আর তার জবাবের বর্ণনা। আজ যে ব্যক্তি বা সম্প্রদায় সন্দেহে আছে, তাদের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। সন্দেহকারীর সামনে আয়াতটি রাখে একটি কসম আর একটি প্রশ্ন, দুটোই শান্ত মনে ভেবে দেখার মতো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Everyone, on One Ground",
+          "bn": "সবাই, একই ময়দানে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari opens the verb into two acts. Allah will raise you after your death, and He will assemble you all at the station of the reckoning, where people are repaid for their deeds and judgement is given between those who obeyed Him and those who disobeyed, those who believed in Him and those who did not. Ibn Kathir pictures the ground itself: the first people and the last on a single plain, and each one who worked repaid for his work. As-Sa'di says it in fewer words: the first of you and the last of you, in one place.",
+            "bn": "তাবারী ক্রিয়াটির ভেতরে দুটি কাজ দেখান। আল্লাহ মৃত্যুর পর তোমাদের জীবিত করে তুলবেন। তারপর সবাইকে জড়ো করবেন হিসাবের জায়গায়। সেখানে মানুষ আমলের প্রতিদান পাবে, আর ফয়সালা হবে অনুগত ও নাফরমানের মধ্যে, মু'মিন ও অবিশ্বাসীর মধ্যে। ইবন কাসীর জায়গাটার ছবি আঁকেন: আগের ও পরের সব মানুষ একই সমতল ময়দানে, আর প্রত্যেক আমলকারী পাচ্ছে তার আমলের প্রতিদান। সা'দী আরও অল্প কথায় বলেন: তোমাদের প্রথমজন থেকে শেষজন, সবাই এক জায়গায়।"
+          },
+          {
+            "en": "The word after the verb, ila, raised a question of its own: gathered until a Day, or on a Day? Al-Baghawi reads the gathering as going on beforehand, in death and in the graves, until the Day of Resurrection. Al-Qurtubi gives the same sense, in death and beneath the earth, and then reports that some take ila as a connecting word only, so that it means He will gather you on the Day of Resurrection. Al-Muyassar paraphrases it that way without comment. The article on 6:12 sets the two readings side by side.",
+            "bn": "ক্রিয়ার পরের শব্দ ইলা নিয়ে আলাদা একটা প্রশ্ন আছে। একত্র করা কি সেই দিন পর্যন্ত, নাকি সেই দিনে? বাগাভীর ব্যাখ্যায় এই একত্র করা চলছে আগে থেকেই, মৃত্যুর মধ্যে আর কবরে, কিয়ামতের দিন পর্যন্ত। কুরতুবীও একই অর্থ দেন, মৃত্যুর মধ্যে আর মাটির নিচে। তারপর জানান, কারও কারও মতে ইলা এখানে শুধু জোড়া লাগানোর শব্দ, অর্থ দাঁড়ায় তিনি তোমাদের কিয়ামতের দিনে একত্র করবেন। মুয়াসসার কোনো মন্তব্য ছাড়াই এই দ্বিতীয় অর্থে আয়াতটি বুঝিয়ে দেয়। ৬:১২ আয়াতের প্রবন্ধে দুটি পাঠ পাশাপাশি আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Out of Graves, Before the Judge",
+          "bn": "কবর থেকে উঠে রবের সামনে"
+        },
+        "p": [
+          {
+            "en": "Yawm al-qiyamah is usually translated the Day of Resurrection, but the Arabic name is built on standing up. Al-Qurtubi and al-Baghawi both explain it from the verb yaqumu, and both give the same two reasons, each with a verse. One reason is the grave: people rise from their graves, as in 70:43, the Day they come out of the graves in haste. The other is the court: people stand for the Lord of the worlds, as in 83:6, or, in al-Baghawi's words, they rise to the reckoning.",
+            "bn": "ইয়াওমুল কিয়ামাহ বলতে আমরা সাধারণত পুনরুত্থানের দিন বুঝি। কিন্তু আরবি নামটির ভেতরে আছে উঠে দাঁড়ানোর অর্থ। কুরতুবী ও বাগাভী দুজনেই ইয়াকূমু ক্রিয়া দিয়ে নামটি ব্যাখ্যা করেন। দুজনেই একই দুটি কারণ বলেন, প্রতিটির সঙ্গে একটি করে আয়াত। একটি কারণ কবর: মানুষ কবর থেকে উঠে দাঁড়াবে, যেমন ৭০:৪৩ আয়াতে আছে, যেদিন তারা কবর থেকে দ্রুত বেরিয়ে আসবে। আরেকটি কারণ বিচার: মানুষ দাঁড়াবে রব্বুল আলামীনের সামনে, যেমন ৮৩:৬ আয়াতে আছে। বাগাভীর ভাষায়, তারা উঠে যাবে হিসাবের দিকে।"
+          },
+          {
+            "en": "They differ in the order. Al-Qurtubi gives the standing before Allah as his explanation and brings in the graves second, under the words it is said. Al-Baghawi does the reverse: the graves first, then, under it is said, the rising to the reckoning. Neither rejects the other view. At-Tabari's gloss on the verb, though he is not discussing the name, holds both moments: raised after death, then assembled where the account is taken. The articles on 70:43, 83:4 and 83:5 take up those passages in their own place.",
+            "bn": "তফাতটা ক্রমে। কুরতুবী আল্লাহর সামনে দাঁড়ানোকে নিজের ব্যাখ্যা হিসেবে আগে রাখেন, আর কবরের কথা আনেন পরে, 'বলা হয়' বলে। বাগাভী করেন উল্টোটা: আগে কবর, তারপর 'বলা হয়' বলে হিসাবের দিকে উঠে যাওয়া। কেউই অন্য মতটি বাতিল করেন না। তাবারী নামটি নিয়ে আলোচনা করেননি, কিন্তু ক্রিয়াটির যে ব্যাখ্যা দিয়েছেন তাতে দুটি মুহূর্তই আছে: মৃত্যুর পর জীবিত করা, তারপর হিসাবের জায়গায় জড়ো করা। ৭০:৪৩, ৮৩:৪ ও ৮৩:৫ আয়াতের আলোচনা আছে সেগুলোর নিজ নিজ প্রবন্ধে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Is Seen, What Is Told",
+          "bn": "যা চোখে দেখি, যা শুনি"
+        },
+        "p": [
+          {
+            "en": "La rayba fihi, there is no doubt about it. At-Tabari paraphrases the clause as Allah's own address: there is no doubt in the truth of what I tell you, that I will gather you to the Day of Resurrection after your death. As-Sa'di says there is no doubt or uncertainty about it from any side, and then he shows why. He offers two kinds of proof, one that reason can reach and one that comes by hearing, which is revelation.",
+            "bn": "লা রাইবা ফীহ, এতে কোনো সন্দেহ নেই। তাবারী অংশটি বুঝিয়ে দেন আল্লাহর নিজের সম্বোধনের ভঙ্গিতে: মৃত্যুর পর আমি তোমাদের কিয়ামতের দিনে একত্র করব, আমার এই খবরের সত্যতায় কোনো সন্দেহ নেই। সা'দী বলেন, কোনো দিক থেকেই এতে সন্দেহ বা সংশয় নেই। তারপর তিনি দেখান কেন নেই। তাঁর প্রমাণ দুই রকমের: একটা বুদ্ধি দিয়ে ধরা যায়, আরেকটা কানে শুনে পাওয়া, অর্থাৎ ওহী।"
+          },
+          {
+            "en": "The proof from reason has three parts. We watch the earth brought to life after it has died. We know that a first creation took place, and a second is more easily possible than a first. And there is wisdom, which makes it certain that Allah did not create His creatures for nothing, to live and then simply die. A field turning green, the plain fact of being here, the sense that a life must come to something: anyone can weigh them. The article on 22:7 follows the first two further.",
+            "bn": "বুদ্ধির প্রমাণ তিনটি। মরা মাটি আবার জীবিত হয়, এ আমরা চোখের সামনে দেখি। প্রথমবার সৃষ্টি যে হয়েছে, তা আমরা জানি, আর প্রথমবারের চেয়ে দ্বিতীয়বার হওয়া আরও সহজে সম্ভব। তৃতীয়টি হিকমত। এই হিকমত নিশ্চিত করে বলে, আল্লাহ তাঁর সৃষ্টিকে অকারণে বানাননি যে তারা বাঁচবে, তারপর মরে শেষ হয়ে যাবে। মাঠ সবুজ হয়ে ওঠা, আমাদের এই বেঁচে থাকা, জীবনের একটা পরিণতি থাকার বোধ: যে কেউ এগুলো ভেবে দেখতে পারে। প্রথম দুটির আলোচনা আরও আছে ২২:৭ আয়াতের প্রবন্ধে।"
+          },
+          {
+            "en": "The second proof is the report, and here as-Sa'di ties the middle of the verse to its end. The most truthful of all who speak has told us of that Day and has even sworn to it, and that, he says, is why the verse goes on to ask who is more truthful than Allah in speech. He adds that Allah also commanded His Messenger ﷺ to swear to it in several places in the Qur'an, and quotes 64:7 as his example. The article on 64:8 treats that oath.",
+            "bn": "দ্বিতীয় প্রমাণ হলো খবর। এখানে সা'দী আয়াতের মাঝের অংশকে শেষের সঙ্গে বেঁধে দেন। সব সত্যবাদীর মধ্যে যিনি সবচেয়ে সত্যবাদী, তিনিই সেই দিনের খবর দিয়েছেন, এমনকি কসমও করেছেন। তাঁর মতে, এ কারণেই আয়াতটি এরপর প্রশ্ন করে, কথায় আল্লাহর চেয়ে সত্যবাদী কে? তিনি আরও বলেন, কুরআনের একাধিক জায়গায় আল্লাহ তাঁর রাসূল ﷺ-কেও এ বিষয়ে কসম করতে আদেশ দিয়েছেন। উদাহরণ হিসেবে তিনি ৬৪:৭ আয়াত উদ্ধৃত করেন। সেই কসমের আলোচনা আছে ৬৪:৮ আয়াতের প্রবন্ধে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Anyone Tells a Lie",
+          "bn": "মানুষ মিথ্যা বলে কেন"
+        },
+        "p": [
+          {
+            "en": "Wa man asdaqu mina llahi hadithan: and who is more truthful than Allah in speech? At-Tabari first puts the question in plain terms, what speaker is truer than Allah in what he says, and then does something the other commentaries consulted do not. He argues for the answer. A liar, he says, lies only to draw some benefit to himself by his lie, or to keep some harm away from himself. Allah is the Creator of harm and of benefit. So a lie from Him is not possible, since nothing calls Him to win a benefit for Himself or to ward off a harm.",
+            "bn": "ওয়া মান আসদাকু মিনাল্লাহি হাদীসা: কথায় আল্লাহর চেয়ে সত্যবাদী কে? তাবারী প্রথমে প্রশ্নটা সোজা করে বলেন: কোন বক্তা নিজের কথায় আল্লাহর চেয়ে বেশি সত্যবাদী? তারপর তিনি এমন কিছু করেন, যা দেখা অন্য তাফসীরগুলোতে নেই। তিনি উত্তরটার পক্ষে যুক্তি দেন। মিথ্যাবাদী মিথ্যা বলে কেবল দুই কারণে: মিথ্যা দিয়ে নিজের জন্য কোনো লাভ টেনে আনতে, নয়তো নিজের উপর থেকে কোনো ক্ষতি সরাতে। অথচ লাভ আর ক্ষতি দুটোরই স্রষ্টা আল্লাহ। তাই তাঁর পক্ষ থেকে মিথ্যা হতেই পারে না। নিজের জন্য লাভ আনা বা ক্ষতি ঠেকানোর কোনো তাগিদ তাঁর নেই।"
+          },
+          {
+            "en": "The argument begins from something everyone knows from the inside. The small false excuse, the figure rounded up, the silence that lets a wrong impression stand: each has a gain in view, or a loss it hopes to escape. Take away every need and every fear, and the lie has no reason left. In the same comment at-Tabari paraphrases the verse as Allah saying that His word is truth with no lie in it, and His promise truth that is never broken, so there should be no doubting it.",
+            "bn": "যুক্তিটা শুরু হয় এমন জায়গা থেকে, যা প্রত্যেকে নিজের ভেতর থেকেই চেনে। ছোট্ট একটা মিথ্যা অজুহাত, একটু বাড়িয়ে বলা হিসাব, ভুল ধারণা ভাঙতে না দেওয়া চুপ থাকা: প্রতিটির পেছনে হয় কোনো লাভের আশা, নয় কোনো ক্ষতি এড়ানোর চেষ্টা। সব প্রয়োজন আর সব ভয় সরিয়ে নিন, মিথ্যা বলার আর কোনো কারণ থাকে না। একই আলোচনায় তাবারী আয়াতটি বুঝিয়ে দেন আল্লাহর কথার ভঙ্গিতে: তাঁর কথা এমন সত্য যাতে মিথ্যা নেই, তাঁর ওয়াদা এমন সত্য যা ভাঙে না, কাজেই এতে সন্দেহ করা চলে না।"
+          },
+          {
+            "en": "The others spell out what the word hadith covers here. Al-Baghawi glosses it as word and promise; Ibn Kathir as His speech and His report, His promise and His warning. Al-Muyassar keeps to what He has reported. Al-Baghawi also records that Hamza and al-Kisa'i recited asdaqu with the sad given a touch of the sound of zay, and al-Qurtubi puts this down to how near the two letters are in the mouth. The question comes back in 4:122 with qilan in place of hadithan, and that article follows it there.",
+            "bn": "হাদীস শব্দটি এখানে কী কী বোঝায়, বাকিরা তা খুলে বলেন। বাগাভীর কাছে এর অর্থ কথা ও ওয়াদা। ইবন কাসীরের কাছে আল্লাহর কথা ও খবর, তাঁর ওয়াদা ও সতর্কবাণী। মুয়াসসার থাকে তাঁর দেওয়া খবরের কথায়। বাগাভী আরও জানান, হামযা ও কিসাঈ আসদাকু পড়তেন সাদ হরফে যা-এর ধ্বনির একটু ছোঁয়া দিয়ে। কুরতুবী এর কারণ বলেন, মুখের ভেতরে হরফ দুটির উচ্চারণের জায়গা কাছাকাছি। প্রশ্নটি আবার ফিরে আসে ৪:১২২ আয়াতে, সেখানে হাদীসান-এর জায়গায় কীলান। সে আলোচনা ওই প্রবন্ধে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Measuring Claims by His Word",
+          "bn": "তাঁর কথাই যেখানে মাপকাঠি"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di ends by turning the question into a measure. The verse tells us, he says, that Allah's speech, reports and words stand at the very highest level of truth. So whatever is said, in belief or in practice, that contradicts what Allah has reported is false, because it contradicts a report that is true and certain. The principle weighs statements. It tells a reader what to do with a claim, and hands out no verdict on the person who made it. No commentary consulted attaches a hadith to this verse; the narrations in Ibn Kathir's grouped passage belong to the verses before it.",
+            "bn": "শেষে সা'দী প্রশ্নটিকে মাপকাঠি বানিয়ে দেন। তিনি বলেন, আয়াতটি জানাচ্ছে, আল্লাহর কথা, খবর ও বাণী সত্যের সবচেয়ে উঁচু স্তরে। তাই আকীদা বা আমল নিয়ে যে কথাই আল্লাহর দেওয়া খবরের বিপরীতে যায়, তা বাতিল। কারণ তা এক সত্য ও নিশ্চিত খবরের বিরোধী। এ নীতি কথাকে মাপে। কোনো দাবি সামনে এলে পাঠক কী করবেন, তা বলে দেয়। দাবিটা যে করেছে, তার সম্পর্কে কোনো রায় দেয় না। দেখা তাফসীরগুলোর কোনোটি এ আয়াতের সঙ্গে কোনো হাদীস জুড়ে দেয়নি। ইবন কাসীরের একত্রিত অংশে যে বর্ণনাগুলো আছে, সেগুলো আগের আয়াতগুলোর।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an draws the practical side from the first clause. Believe in Him as the only One worthy of worship, it says, and whatever you do, let it be with the intention of worship before Him. On the Day He gathers everyone, He will give each the return for the deeds he brings. The news of that Day, and of the reward and punishment in it, is all true, because it is Allah who gives it.",
+            "bn": "মাআরিফুল কুরআন আমলের দিকটা বের করে প্রথম অংশ থেকে। ইবাদতের যোগ্য একমাত্র সত্তা হিসেবে তাঁকে বিশ্বাস করুন, আর যা-ই করুন, তা যেন হয় তাঁর সামনে ইবাদতের নিয়তে। যেদিন তিনি সবাইকে একত্র করবেন, সেদিন যে যা আমল নিয়ে আসবে তার প্রতিদান দেবেন। সেই দিনের খবর, সেদিনের পুরস্কার ও শাস্তির খবর, সবই সত্য, কারণ খবরটা দিচ্ছেন আল্লাহ।"
+          },
+          {
+            "en": "It can be carried through an ordinary day in that order. Before a task: whom is this for? Before a choice nobody will check: I am going to be gathered with everyone it touches, and it will be among the things I am repaid for. And when that Day feels distant or unlikely, the last question can be asked slowly: who told me this, and what could He possibly gain by telling me anything untrue? At-Tabari's reasoning leaves only the answer that there is nothing.",
+            "bn": "সাধারণ একটা দিনে আয়াতটিকে এই ক্রমেই সঙ্গে রাখা যায়। কাজ শুরুর আগে: এটা কার জন্য? যে সিদ্ধান্ত কেউ যাচাই করবে না, তার আগে: এ সিদ্ধান্ত যাদের ছুঁয়ে যাবে, তাদের সবার সঙ্গে একদিন আমাকে একত্র করা হবে, আর এর প্রতিদানও সেদিন সামনে আসবে। আর সেই দিন যখন খুব দূরের বা অসম্ভব মনে হয়, তখন শেষ প্রশ্নটা ধীরে ধীরে করা যায়: খবরটা আমাকে কে দিয়েছেন? অসত্য বলে তাঁর কী লাভ? তাবারীর যুক্তিতে উত্তর একটাই: কোনো লাভই নেই।"
+          }
+        ]
+      }
+    ]
+  },
   "4:88-91": {
     "sections": [
       {
