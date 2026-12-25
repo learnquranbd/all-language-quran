@@ -62793,6 +62793,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "What Allah puts in your hands is yours to use for a set time, and then it goes where He directs. Use it gently, and let others share its good.",
     "lessonBn": "আল্লাহ যা আপনার হাতে দিয়েছেন, তা নির্দিষ্ট সময়ের জন্য। তারপর তা যাবে তাঁর ঠিক করা জায়গায়। তাই যত্ন করে ব্যবহার করুন, আর অন্যকেও তার উপকারে শরিক করুন।"
+  },
+  "12:22": {
+    "reflectionEn": "Between the day he was bought and the day the doors were shut on him, the Qur'an gives Yusuf one quiet verse. He grew up. That is nearly all we are told of those years: no teacher, no date, no incident. Then Allah tells us what He was doing meanwhile: when he reached his full strength, We gave him judgement and knowledge. As the surah tells it, the gift comes before the test that would call for it. And the reason is left open to everyone: this is how We reward those who do good. When nothing seems to be happening in my life, do I keep doing good, trusting that something may be given to me there which I will only need later?",
+    "reflectionBn": "যেদিন তাঁকে কেনা হলো আর যেদিন তাঁর উপর দরজা বন্ধ হলো, এই দুই দিনের মাঝখানে কুরআন ইউসুফ (আঃ)-কে দিয়েছে একটি শান্ত আয়াত। তিনি বড় হলেন। সেই বছরগুলোর কথা প্রায় এটুকুই: কোনো শিক্ষকের নাম নেই, তারিখ নেই, কোনো ঘটনার বিবরণ নেই। তারপর আল্লাহ জানান, এই সময়ে তিনি কী করছিলেন: সে যখন পূর্ণ শক্তিতে পৌঁছল, আমি তাকে দিলাম বিচারবোধ ও জ্ঞান। সূরার বর্ণনায় দানটি আসে আগে, আর যে পরীক্ষায় তা কাজে লাগবে, সেটি আসে পরে। আর কারণটা খোলা রাখা হলো সবার জন্য: সৎকর্মশীলদের আমি এভাবেই প্রতিদান দিই। জীবনে যখন মনে হয় কিছুই ঘটছে না, আমি কি তখনো ভালো কাজ করে যাই? এই ভরসা কি রাখি যে, এখানেই এমন কিছু পেতে পারি, যার দরকার পড়বে পরে?",
+    "pointsEn": [
+      "What good am I doing in this quiet stretch of my life that nobody has noticed yet?",
+      "What do I already know to be right and have still not acted on?",
+      "When Allah has left something unsaid, can I say I do not know, and be at peace with it?",
+      "Whatever my age, am I spending my strength on something that will outlast it?",
+      "Which hard day of mine was made bearable by something I had learned long before it came?"
+    ],
+    "pointsBn": [
+      "জীবনের এই চুপচাপ সময়টায় আমি এমন কোন ভালো কাজ করছি, যা এখনো কারও চোখে পড়েনি?",
+      "কোন কথাটা ঠিক বলে জানি, অথচ এখনো সে অনুযায়ী কাজ করিনি?",
+      "আল্লাহ যা বলে দেননি, সে ব্যাপারে আমি কি শান্ত মনে বলতে পারি, আমি জানি না?",
+      "বয়স আমার যা-ই হোক, আমার শক্তি কি এমন কিছুতে খরচ হচ্ছে, যা শক্তি ফুরালেও থেকে যাবে?",
+      "আমার কোন কঠিন দিনটা সহজ হয়েছিল অনেক আগে শেখা কোনো কিছুর কারণে?"
+    ],
+    "lessonEn": "Allah gave Yusuf judgement and knowledge before the day he needed them. Keep doing good in your quiet years, and act on what you already know.",
+    "lessonBn": "যেদিন দরকার পড়বে, তার আগেই আল্লাহ ইউসুফ (আঃ)-কে বিচারবোধ ও জ্ঞান দিয়েছিলেন। নিরিবিলি বছরগুলোতেও ভালো কাজ করে যান, আর যা জানেন তা কাজে লাগান।"
   }
 };
 

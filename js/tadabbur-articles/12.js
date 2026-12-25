@@ -1823,6 +1823,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "12:22": {
+    "sections": [
+      {
+        "h": {
+          "en": "Between a Purchase and a Door",
+          "bn": "কেনাবেচা আর বন্ধ দরজার মাঝে"
+        },
+        "p": [
+          {
+            "en": "Surah Yusuf passes over a whole growing-up in nine Arabic words. In 12:21 a man has bought the boy and told his wife to honour his place; in 12:23 the doors of that same house will be shut on him. Between them stands this verse: wa-lamma balagha ashuddahu ataynahu hukman wa-'ilman, wa-kadhalika najzi l-muhsinin, and when he reached his full strength We gave him judgement and knowledge, and thus do We reward those who do good. No teacher is mentioned, and no date. What the verse does name is the giver and the reason.",
+            "bn": "মাত্র নয়টি আরবি শব্দে সূরা ইউসুফ পেরিয়ে যায় গোটা একটা বেড়ে ওঠার কাল। ১২:২১ আয়াতে এক লোক বালকটিকে কিনে এনে স্ত্রীকে বলেছে, ওর থাকার জায়গাটা সম্মানের করো। ১২:২৩ আয়াতে সেই ঘরেরই দরজাগুলো তাঁর উপর বন্ধ হয়ে যাবে। মাঝখানে এই আয়াত: ওয়া লাম্মা বালাগা আশুদ্দাহু আতাইনাহু হুকমান ওয়া ইলমা, ওয়া কাযালিকা নাজযিল মুহসিনীন। সে যখন পূর্ণ শক্তিতে পৌঁছল, আমি তাকে দিলাম বিচারবোধ ও জ্ঞান; সৎকর্মশীলদের আমি এভাবেই প্রতিদান দিই। কোনো শিক্ষকের কথা নেই, তারিখও নেই। আয়াত জানিয়ে দেয় শুধু কে দিলেন, আর কেন দিলেন।"
+          },
+          {
+            "en": "The same sentence is said of Musa (AS) in 28:14, with one word more, and the reflection there sets the two side by side. What is particular to Yusuf (AS) is how differently the commentators fill the few words here: how old he was, what the judgement was, whether prophethood came now or earlier, and whom the closing promise has in view. None of the commentaries read here attaches a hadith to the verse, so none is quoted; each view is left with its owner's name.",
+            "bn": "একই বাক্য ২৮:১৪ আয়াতে বলা হয়েছে মূসা (আঃ)-কে নিয়ে, সেখানে শব্দ একটি বেশি। দুটি আয়াতকে পাশাপাশি রেখে আলোচনা সেখানেই আছে। ইউসুফ (আঃ)-এর বেলায় যা আলাদা, তা হলো এই কটি শব্দকে মুফাসসিরগণ কত ভিন্নভাবে বোঝেন: তাঁর বয়স কত ছিল, বিচারবোধ বলতে কী বোঝায়, নবুওয়াত কি তখনই এল নাকি আরও আগে, আর শেষের ওয়াদায় কে উদ্দেশ্য। এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে হাদীস যুক্ত করেনি, তাই কোনো হাদীস আনা হলো না। প্রতিটি মত থাকছে যাঁর মত তাঁরই নামে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Strength at Its Furthest Point",
+          "bn": "শক্তি যেখানে শেষ সীমায়"
+        },
+        "p": [
+          {
+            "en": "Ashudd is strength at its limit. At-Tabari explains the clause as Yusuf (AS) reaching the furthest point of his strength and power in his youth. He calls the word a plural whose singular was never heard, though by analogy it should be shadd. Al-Qurtubi lines up the grammarians: Sibawayh gives its singular as shidda, al-Kisa'i as shadd, and Abu 'Ubayd holds that the Arabs have no singular for it. Its meaning, al-Qurtubi says, is strength made complete, and after that comes decrease.",
+            "bn": "আশুদ্দ মানে শক্তির শেষ সীমা। তাবারীর ব্যাখ্যায় ইউসুফ (আঃ) যৌবনে নিজের শক্তি ও সামর্থ্যের শেষ প্রান্তে পৌঁছলেন। তিনি বলেন, শব্দটি বহুবচন, কিন্তু এর একবচন কখনো শোনা যায়নি; নিয়ম মানলে তা হওয়ার কথা শাদ্দ। কুরতুবী ভাষাবিদদের মত সাজিয়ে দেন। সীবাওয়াইহের কাছে একবচন শিদ্দাহ, কিসাঈর কাছে শাদ্দ, আর আবু উবাইদের মতে আরবদের কাছে এর কোনো একবচনই নেই। কুরতুবী বলেন, এর অর্থ শক্তি পূর্ণ হওয়া, আর তার পরেই শুরু হয় কমতি।"
+          },
+          {
+            "en": "The commentators do not all mean muscle. Ibn Kathir says that his reason had become complete and his frame fully formed. As-Sa'di speaks of strength of both kinds, inward and bodily, and adds what it was for: he had become fit to carry heavy loads, those of prophethood and messengership. Beside al-Qurtubi's remark, the timing is worth a pause, though that thought is this article's and not theirs. The body's strength goes down from here. What Allah gives him at its height, judgement and knowledge, is not a thing of the body at all.",
+            "bn": "তবে সবাই এখানে শুধু পেশির জোর বোঝেন না। ইবন কাসীর বলেন, তাঁর আকল পূর্ণ হলো, দেহের গড়নও সম্পূর্ণ হলো। সা'দী দুই রকম শক্তির কথাই বলেন, ভেতরের ও দেহের। সঙ্গে জানিয়ে দেন, সে শক্তি কীসের জন্য: তিনি ভারী বোঝা বইবার যোগ্য হলেন, নবুওয়াত ও রিসালাতের বোঝা। কুরতুবীর কথাটার পাশে রাখলে সময়টা নিয়ে একটু ভাবতে হয়, যদিও ভাবনাটা এ লেখার, তাঁদের নয়। দেহের জোর এখান থেকে কমে আসে। আর ঠিক সেই চূড়ায় আল্লাহ তাঁকে যা দিলেন, বিচারবোধ ও জ্ঞান, তা দেহের জিনিসই নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Year Nobody Can Prove",
+          "bn": "যে বছরের প্রমাণ কারও কাছে নেই"
+        },
+        "p": [
+          {
+            "en": "How old was he? Ibn Kathir's list runs from eighteen, the view of Sa'id ibn Jubayr, to forty, the view of al-Hasan, with twenty, twenty-five, thirty and thirty-three in between, each under its own name. Malik, Rabi'a, Zayd ibn Aslam and ash-Sha'bi say that ashudd is puberty. At-Tabari's own opening gloss allows a span from eighteen to sixty, or, it is said, to forty. The wider debate over the word is in the reflections on 46:15 and 28:14.",
+            "bn": "তখন তাঁর বয়স কত? ইবন কাসীরের তালিকায় সংখ্যাগুলো চলে আঠারো থেকে, যা সাঈদ ইবন জুবাইরের মত, চল্লিশ পর্যন্ত, যা হাসানের মত। মাঝে আছে বিশ, পঁচিশ, ত্রিশ ও তেত্রিশ, প্রতিটি আলাদা নামে। আর মালিক, রাবীআ, যায়দ ইবন আসলাম ও শাবী বলেন, আশুদ্দ মানে বালেগ হওয়া। তাবারী নিজে শুরুতে লম্বা একটা সীমা দেন: আঠারো থেকে ষাট, আর বলা হয়েছে চল্লিশ পর্যন্ত। শব্দটি নিয়ে বিস্তারিত আলোচনা আছে ৪৬:১৫ ও ২৮:১৪ আয়াতে।"
+          },
+          {
+            "en": "What at-Tabari does next matters more than any number. He reports thirty-three, thirty-odd and twenty with their chains, and then declines to choose. Yusuf (AS) may have been given this at eighteen, he says, or at twenty, or at thirty-three. Nothing in the Book of Allah shows which, no report from the Messenger ﷺ does, and no consensus of the community does. So the right course is to say of it what Allah said, until a proof is established that must be accepted; then it is accepted.",
+            "bn": "এরপর তাবারী যা করেন, তা যেকোনো সংখ্যার চেয়ে দামি। তেত্রিশ, ত্রিশের কিছু বেশি আর বিশ, মতগুলো তিনি সনদসহ আনেন, তারপর একটিও বেছে নেন না। তিনি বলেন, হতে পারে ইউসুফ (আঃ) এ দান পেয়েছিলেন আঠারো বছর বয়সে, হতে পারে বিশে, হতে পারে তেত্রিশে। কোনটি ঠিক, আল্লাহর কিতাবে তার কোনো ইশারা নেই, রাসূল ﷺ থেকে কোনো বর্ণনা নেই, উম্মতের ইজমাও নেই। তাই সঠিক পথ হলো, আল্লাহ যেমন বলেছেন ঠিক তেমনই বলা, যতক্ষণ না এমন প্রমাণ সাব্যস্ত হয় যা মেনে নেওয়া জরুরি। তখন তা মেনে নেওয়া হবে।"
+          },
+          {
+            "en": "A reader can keep that rule. On the same word in 46:15 at-Tabari did prefer a figure, as the reflection there records; about this one life he would not. Nothing in the lesson is lost. We know that his strength reached its height and that the gift came then. We do not know the year, and we can say so.",
+            "bn": "পাঠক এই নিয়মটা নিজের কাছে রেখে দিতে পারেন। ৪৬:১৫ আয়াতে এই একই শব্দ নিয়ে তাবারী একটি সংখ্যাকে এগিয়ে রেখেছিলেন, সেখানকার আলোচনায় তা আছে। কিন্তু এই একজন মানুষের জীবনের বেলায় তিনি তা করেননি। এতে শিক্ষার কিছুই কমে না। আমরা জানি, তাঁর শক্তি পূর্ণ হয়েছিল, আর দানটি এসেছিল তখনই। বছরটা আমরা জানি না, আর সে কথা সোজাসুজি বলা যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Gift Under Several Names",
+          "bn": "এক দান, কয়েকটি নাম"
+        },
+        "p": [
+          {
+            "en": "What was he given? Ibn Kathir answers in a word: prophethood, which Allah bestowed on him among those peoples. As-Sa'di says that Allah made him a prophet and messenger and a scholar devoted to his Lord, and he sums up the gift as judgement between people, abundant knowledge, and prophethood. Al-Baghawi divides the pair: judgement is prophethood, and knowledge is understanding of the religion. Ma'arif al-Qur'an goes furthest: whatever the commentators make of his age, it says, all agree that the gift named here is prophethood.",
+            "bn": "কী দেওয়া হলো তাঁকে? ইবন কাসীরের উত্তর ছোট্ট: নবুওয়াত, সেসব জাতির মাঝে আল্লাহ তাঁকে যা দান করেছিলেন। সা'দী বলেন, আল্লাহ তাঁকে বানালেন নবী ও রাসূল, আর রবের অনুগত এক আলেম। তাঁর কাছে দানটির সারকথা হলো মানুষের মাঝে বিচার, প্রচুর জ্ঞান আর নবুওয়াত। বাগাভী জোড়াটি ভাগ করেন: হুকম মানে নবুওয়াত, ইলম মানে দ্বীনের বুঝ। সবচেয়ে জোর দিয়ে বলে মাআরিফুল কুরআন। তাঁর বয়স নিয়ে মত যা-ই হোক, এখানকার দান যে নবুওয়াত, তাতে সব মুফাসসির একমত, এই হলো তার কথা।"
+          },
+          {
+            "en": "Yet other wordings stand in the same books. At-Tabari explains the pair as understanding and knowledge, and cites Mujahid: reason and knowledge, before prophethood. The Muyassar too says understanding and knowledge. Al-Baghawi adds, as something that is said, that judgement is being right in speech and knowledge is the interpretation of dreams. Al-Qurtubi opens with another such view: Allah put him in charge of judgement, so that he judged in the king's realm, and gave him knowledge of judging. Al-Qurtubi also quotes Mujahid, but there the words are reason, understanding and prophethood.",
+            "bn": "অথচ একই কিতাবগুলোতে অন্য কথাও আছে। তাবারী জোড়াটির ব্যাখ্যা দেন বুঝ ও জ্ঞান বলে, আর মুজাহিদের কথা আনেন: নবুওয়াতের আগে আকল ও জ্ঞান। মুয়াসসারও বলে বুঝ ও জ্ঞান। বাগাভী 'বলা হয়েছে' বলে যোগ করেন, হুকম হলো কথায় সঠিক হওয়া, আর ইলম হলো স্বপ্নের ব্যাখ্যা। কুরতুবীও শুরু করেন এমন একটি মত দিয়ে: আল্লাহ তাঁকে বিচারের দায়িত্ব দিলেন, রাজার রাজ্যে তিনি বিচার করতেন, আর বিচারের জ্ঞানও তাঁকে দেওয়া হলো। মুজাহিদের কথা কুরতুবীও আনেন, তবে সেখানে শব্দগুলো হলো আকল, বুঝ ও নবুওয়াত।"
+          },
+          {
+            "en": "So Mujahid is quoted on both sides, and the agreement that Ma'arif al-Qur'an reports sits beside at-Tabari's chain. Each is given here as its reporter gives it, and none is chosen. The commentaries read here do not count it, but the Qur'an pairs these words, hukman wa-'ilman, in only four verses: here, of Musa (AS) in 28:14, of Lut (AS) in 21:74, and of Dawud and Sulayman (AS) together in 21:79. Everyone named with the pair is a prophet, whichever moment the giving marks.",
+            "bn": "মুজাহিদের নাম তাই দুই দিকেই আছে। আর মাআরিফুল কুরআন যে ঐকমত্যের কথা বলে, তার পাশেই আছে তাবারীর সনদ। যিনি যেভাবে এনেছেন, এখানে সেভাবেই রাখা হলো, কোনোটি বেছে নেওয়া হলো না। এখানে পড়া তাফসীরগুলো গুনে দেখায় না, তবে কুরআনে হুকমান ওয়া ইলমা, এই জোড়া এসেছে মাত্র চারটি আয়াতে: এখানে, ২৮:১৪ আয়াতে মূসা (আঃ)-এর বেলায়, ২১:৭৪ আয়াতে লূত (আঃ)-এর বেলায়, আর ২১:৭৯ আয়াতে একসঙ্গে দাউদ ও সুলাইমান (আঃ)-এর বেলায়। দান যে মুহূর্তেরই হোক, এ জোড়ার সঙ্গে যাঁদের কথা এসেছে, তাঁরা সবাই নবী।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Knowing, Then Acting on It",
+          "bn": "জানা, তারপর সেই মতো চলা"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi passes on one more distinction, introduced with it is said, and it may be the most practical line on the verse. The knower, al-'alim, is the one who knows things. The wise one, al-hakim, is the one who does what knowledge requires. The two words share their roots with the pair in the verse, 'ilm and hukm. On this reading a person may have the first and lack the second, and the verse says that Yusuf (AS) was given both.",
+            "bn": "বাগাভী 'বলা হয়েছে' বলে আরও একটি পার্থক্য তুলে ধরেন, আর এ আয়াত নিয়ে সবচেয়ে কাজের কথা হয়তো এটিই। আলেম হলেন তিনি, যিনি বিষয়গুলো জানেন। হাকীম হলেন তিনি, যিনি জ্ঞানের দাবি অনুযায়ী কাজ করেন। দুটি শব্দের মূল আয়াতের জোড়াটির সঙ্গে মেলে: আলেম এসেছে ইলমের মূল থেকে, হাকীম হুকমের মূল থেকে। এ পাঠে কারও কাছে প্রথমটা থাকতে পারে, অথচ দ্বিতীয়টা নেই। আয়াত বলছে, ইউসুফ (আঃ)-কে দেওয়া হয়েছিল দুটোই।"
+          },
+          {
+            "en": "The surah goes on to let us hear both words from his own mouth. In the prison he tells his two companions that interpreting is part of what my Lord has taught me (12:37), and soon after that judgement belongs to none but Allah (12:40): al-hukm, the word of this verse. There both words point back to Allah. Later, before the king, he describes himself as hafizun 'alim, a keeper who knows (12:55). The commentaries read here do not draw this link; it lies in the surah's own wording.",
+            "bn": "সূরার পরের আয়াতগুলোতে দুটি শব্দই শোনা যায় তাঁর নিজের মুখে। কারাগারে তিনি দুজন সঙ্গীকে বলেন, এই ব্যাখ্যা সেই জ্ঞানের অংশ, যা আমার রব আমাকে শিখিয়েছেন (১২:৩৭)। একটু পরেই বলেন, হুকুম কেবল আল্লাহরই (১২:৪০)। আরবিতে শব্দটা আল-হুকম, এ আয়াতেরই শব্দ। সেখানে দুটি শব্দই ফিরে যায় আল্লাহর দিকে। পরে রাজার সামনে নিজের পরিচয় দেন হাফীযুন আলীম বলে, অর্থাৎ রক্ষণাবেক্ষণকারী ও জ্ঞানী (১২:৫৫)। এই যোগসূত্র ধরা পড়ে সূরার নিজের শব্দেই; এখানে পড়া তাফসীরগুলো এ নিয়ে কিছু বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Did Prophethood Begin?",
+          "bn": "নবুওয়াতের শুরু কখন?"
+        },
+        "p": [
+          {
+            "en": "If the gift is prophethood, a question follows, because something had already been revealed to him. In 12:15, as the brothers agreed to put him in the well, the Qur'an says wa-awhayna ilayhi, and We revealed to him. Ma'arif al-Qur'an answers that he was given prophethood much later than his arrival in Egypt, and that what reached him in the well was revelation only in the word's literal sense, which can also come to people who are not prophets. Its example is the mother of Musa (AS), of whom 28:7 uses the same verb.",
+            "bn": "দানটি নবুওয়াত হলে একটা প্রশ্ন ওঠে, কারণ তাঁর কাছে এর আগেও ওহী এসেছিল। ১২:১৫ আয়াতে ভাইয়েরা যখন তাঁকে কূপে ফেলতে একমত হলো, তখন কুরআন বলে, ওয়া আওহাইনা ইলাইহি: আর আমি তার কাছে ওহী পাঠালাম। মাআরিফুল কুরআনের উত্তর হলো, নবুওয়াত তিনি পেয়েছেন মিসরে আসার অনেক পরে। কূপে যা এসেছিল তা কেবল শব্দটির আভিধানিক অর্থে ওহী, যা নবী নন এমন মানুষের কাছেও আসতে পারে। তার উদাহরণ মূসা (আঃ)-এর মা, যাঁর বেলায় ২৮:৭ আয়াতে একই ক্রিয়া এসেছে।"
+          },
+          {
+            "en": "Al-Qurtubi keeps room for another answer. Whoever says that Yusuf (AS) was given prophethood as a boy, he writes, reads this verse as an increase: when he reached his full strength, We added to his understanding and knowledge. On the first account the verse marks a beginning, on the second a growth. The difference is over when he became a prophet, not whether he was a prophet, and neither account is weighed above the other here.",
+            "bn": "কুরতুবী আরেকটি উত্তরের জায়গাও রাখেন। তিনি লেখেন, যাঁরা বলেন ইউসুফ (আঃ) বালক বয়সেই নবুওয়াত পেয়েছিলেন, তাঁরা এ আয়াতকে পড়েন বৃদ্ধি হিসেবে: সে পূর্ণ শক্তিতে পৌঁছলে আমি তার বুঝ ও জ্ঞান আরও বাড়িয়ে দিলাম। প্রথম মতে আয়াতটি শুরুর কথা বলে, দ্বিতীয় মতে বেড়ে ওঠার কথা। মতভেদটা তিনি কখন নবী হলেন তা নিয়ে, নবী ছিলেন কি না তা নিয়ে নয়। এখানে কোনো মতকে অন্যটির উপরে রাখা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rewarded Thus, but Who?",
+          "bn": "এভাবেই প্রতিদান, কিন্তু কাকে?"
+        },
+        "p": [
+          {
+            "en": "The verse ends on a rule: wa-kadhalika najzi l-muhsinin. Who are the muhsinin? Al-Baghawi reports two answers from Ibn 'Abbas, the believers and the guided; at-Tabari has the second with its chain, and al-Qurtubi gives the believers as his own first gloss. Ad-Dahhak says those who are patient under calamities, as Yusuf (AS) was patient. At-Tabari describes whoever does good in his deeds, obeys Allah in what He commands and stops at what He forbids. Ibn Kathir says it of Yusuf himself: he did good in his work, acting in obedience to his Lord.",
+            "bn": "আয়াত শেষ হয় একটি নিয়মে: ওয়া কাযালিকা নাজযিল মুহসিনীন। কারা এই মুহসিন? বাগাভী ইবন আব্বাস (রাঃ) থেকে দুটি উত্তর আনেন: মুমিনরা, আর হেদায়েতপ্রাপ্তরা। দ্বিতীয়টি তাবারীর কাছে আছে সনদসহ, আর প্রথমটিকে কুরতুবী রাখেন নিজের প্রথম ব্যাখ্যা হিসেবে। দাহহাকের মতে তারা, যারা বিপদে সবর করে, যেমন সবর করেছিলেন ইউসুফ (আঃ)। তাবারীর বর্ণনায় মুহসিন সে, যে নিজের কাজ ভালোভাবে করে, আল্লাহর আদেশ মানে আর তাঁর নিষেধে থেমে যায়। ইবন কাসীর কথাটা বলেন স্বয়ং ইউসুফ (আঃ)-কে নিয়ে: তিনি ভালো কাজ করতেন, চলতেন রবের আনুগত্যে।"
+          },
+          {
+            "en": "As-Sa'di looks in two directions at once: ihsan in worshipping the Creator, by giving it effort and sincerity, and ihsan to the servants of Allah, by bringing them benefit. Part of what such people are given in return, he says, is beneficial knowledge. Ma'arif al-Qur'an adds that this was not restricted to Yusuf (AS): whoever acts as he did will receive Allah's blessings in the same way. The refrain's other places in the Qur'an are followed in the reflections on 37:80 and 77:44.",
+            "bn": "সা'দী একসঙ্গে দুই দিকে তাকান। এক দিকে স্রষ্টার ইবাদতে ইহসান, তাতে চেষ্টা আর আন্তরিকতা ঢেলে দেওয়া। অন্য দিকে আল্লাহর বান্দাদের প্রতি ইহসান, তাদের উপকার পৌঁছে দেওয়া। তিনি বলেন, এমন মানুষ প্রতিদানে যা পায়, তার একটা অংশ উপকারী জ্ঞান। মাআরিফুল কুরআন যোগ করে, এ কথা কেবল ইউসুফ (আঃ)-এর জন্য নয়; যে তাঁর মতো চলবে, সে-ও একইভাবে আল্লাহর অনুগ্রহ পাবে। এই বাক্য কুরআনে আরও জায়গায় ফিরে আসে, সেগুলোর কথা আছে ৩৭:৮০ ও ৭৭:৪৪ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Within this surah the word muhsinin comes in four more verses. Two prisoners say it of him (12:36). Allah says that the reward of such people is not lost (12:56). His brothers say it to his face without knowing who he is (12:78), and he says it himself once they know him (12:90). But Allah has said it first, here, before any person in the story does. The commentaries read here do not trace this order.",
+            "bn": "এ সূরায় মুহসিনীন শব্দটি আসে আরও চারটি আয়াতে। কারাগারের দুজন সঙ্গী তাঁর সম্পর্কে শব্দটি বলে (১২:৩৬)। আল্লাহ বলেন, এমন মানুষের প্রতিদান নষ্ট হয় না (১২:৫৬)। ভাইয়েরা তাঁকে না চিনে তাঁর সামনেই কথাটা বলে (১২:৭৮)। আর তারা চিনে ফেলার পর তিনি নিজেই শব্দটি উচ্চারণ করেন (১২:৯০)। কিন্তু বর্ণনার ক্রমে সবার আগে তা বলেছেন আল্লাহ, এই আয়াতে, কাহিনির কোনো মানুষ বলার আগেই। এখানে পড়া তাফসীরগুলো এই ক্রমের কথা তোলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Comfort for the Messenger ﷺ",
+          "bn": "রাসূল ﷺ-এর জন্য সান্ত্বনা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari then takes the promise further. Its wording, he says, covers everyone who does good, but the person meant by it is Muhammad ﷺ. As he explains it, Allah is telling His Prophet: as I did this for Yusuf, after what he met from his brothers and the trials he endured, and established him in the land, so I will do with you. I will save you from the idolaters of your people who come at you with enmity, establish you in the land, and give you judgement and knowledge, for that is My reward to those who do good.",
+            "bn": "তাবারী এরপর ওয়াদাটিকে আরও এগিয়ে নেন। তিনি বলেন, বাক্যটির ভাষা প্রত্যেক মুহসিনকেই ধরে, তবে এতে উদ্দেশ্য মুহাম্মাদ ﷺ। তাঁর ব্যাখ্যায় আল্লাহ যেন নবীকে বলছেন: ভাইদের হাতে ইউসুফ যা পেয়েছে, যে কষ্ট সয়েছে, তার পরে আমি তাকে যেমন দেশে প্রতিষ্ঠিত করেছি, আপনার সঙ্গেও তেমনই করব। আপনার কওমের যে মুশরিকরা শত্রুতা নিয়ে আপনার পেছনে লেগেছে, তাদের হাত থেকে আপনাকে বাঁচাব, জমিনে আপনাকে প্রতিষ্ঠা দেব, আর দেব হুকম ও জ্ঞান। কারণ মুহসিনদের জন্য এটাই আমার প্রতিদান।"
+          },
+          {
+            "en": "Al-Qurtubi relays this reading in at-Tabari's name, and the Muyassar closes its note on the verse by calling it a consolation for the Messenger ﷺ. In at-Tabari's comment the rule stays wide enough for every doer of good while it is spoken to someone who needed it then. His words concern Yusuf's (AS) brothers and those who opposed the Prophet ﷺ in his own time. The verse tells what it tells, and licenses nothing against any living person or community.",
+            "bn": "কুরতুবী তাবারীর নাম নিয়েই এ ব্যাখ্যা তুলে ধরেন। আর মুয়াসসার আয়াতের আলোচনা শেষ করে এই বলে যে, এতে রাসূল ﷺ-এর জন্য সান্ত্বনা আছে। তাবারীর কথায় নিয়মটি প্রত্যেক মুহসিনের জন্য খোলা থাকে, আবার তা শোনানো হয় এমন একজনকে, যাঁর তখন তা দরকার ছিল। তিনি লিখছেন ইউসুফ (আঃ)-এর ভাইদের কথা, আর নবী ﷺ-এর নিজের যুগে যারা তাঁর বিরোধিতা করেছিল তাদের কথা। আয়াত যা জানায়, তা-ই জানায়; আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Given Before It Was Needed",
+          "bn": "দরকারের আগেই দেওয়া"
+        },
+        "p": [
+          {
+            "en": "The trial in the house begins in the very next verse, and the reflection on 12:23 tells it. What belongs here is only the order, an observation from the surah's telling and not from the commentaries read here: judgement and knowledge come first, the shut doors after. The verse covers a stretch of life in which, seen from outside, little was happening. A young man far from his father was growing up under someone else's roof. It is beside that stretch that the Qur'an writes the words We gave him.",
+            "bn": "সেই ঘরের পরীক্ষা শুরু হয় ঠিক পরের আয়াতে, তার কথা আছে ১২:২৩ আয়াতের আলোচনায়। এখানে দেখার বিষয় কেবল ক্রমটা, আর তা সূরার বর্ণনা থেকে নেওয়া, এখানে পড়া তাফসীরগুলো থেকে নয়: আগে আসে বিচারবোধ ও জ্ঞান, তারপর বন্ধ দরজা। আয়াতটি জীবনের এমন এক সময়ের কথা বলে, যখন বাইরে থেকে দেখলে তেমন কিছুই ঘটছিল না। বাবার কাছ থেকে বহু দূরে এক তরুণ অন্যের ছাদের নিচে বড় হচ্ছিলেন। কুরআন ঠিক সেই সময়টার পাশেই লিখে রেখেছে: আমি তাকে দিলাম।"
+          },
+          {
+            "en": "That leaves a reader something to do in quiet years. If beneficial knowledge is part of what doers of good are given, as as-Sa'di says, then wanting to understand becomes a question about conduct. Is there one act of worship this week that I am giving real effort? Is anyone better off for having me near? Is there something I already know to be right and have not yet done? Al-Baghawi's line about the wise one waits exactly there, between knowing a thing and doing it.",
+            "bn": "নিরিবিলি বছরগুলোতেও পাঠকের তাই কিছু করার থাকে। সা'দী যেমন বলেন, উপকারী জ্ঞান যদি মুহসিনদের প্রতিদানের অংশ হয়, তাহলে বুঝতে চাওয়ার সঙ্গে নিজের আমলের প্রশ্নও এসে যায়। এ সপ্তাহে অন্তত একটি ইবাদতে কি আমি সত্যিকার চেষ্টা ঢালছি? আমি কাছে আছি বলে কারও কি একটু ভালো হচ্ছে? এমন কিছু কি আছে, যা ঠিক বলে জানি, অথচ এখনো করিনি? বাগাভীর আনা হাকীমের কথাটা দাঁড়িয়ে আছে ঠিক সেখানেই, জানা আর করার মাঝখানে।"
+          }
+        ]
+      }
+    ]
+  },
   "12:23": {
     "sections": [
       {
