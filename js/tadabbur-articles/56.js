@@ -796,8 +796,8 @@ Object.assign(TADABBUR_ARTICLES, {
         },
         "p": [
           {
-            "en": "As-Sa'di's entry for 56:11 in the quran.com edition gives only the verse text. His comment on it is filed under 56:12, which completes the same sentence, and there he reads the two verses as one. Those of whom this is the description, he says, are al-muqarrabun 'inda Allah, the ones brought near with Allah, in the Gardens of Bliss, in the highest of 'Illiyyin, in the lofty stations above which there is no station. His gloss adds height to nearness.",
-            "bn": "কুরআন ডটকমের সংস্করণে ৫৬:১১ আয়াতের ঘরে সাদীর তাফসীরে শুধু আয়াতের পাঠটুকু আছে। তাঁর ব্যাখ্যা রাখা আছে ৫৬:১২ আয়াতের ঘরে, যে আয়াত একই বাক্যকে সম্পূর্ণ করে। সেখানে তিনি দুই আয়াতকে একসঙ্গে পড়েন। তিনি বলেন, যাদের এই বর্ণনা, তারাই আল্লাহর কাছে নৈকট্যপ্রাপ্ত। তারা থাকবে নিয়ামতে ভরা জান্নাতে, ইল্লিয়্যীনের সর্বোচ্চ স্তরে, এমন উঁচু মর্যাদায় যার উপরে আর কোনো মর্যাদা নেই। তাঁর ব্যাখ্যায় নৈকট্যের সঙ্গে যুক্ত হয়েছে উচ্চতাও।"
+            "en": "As-Sa'di comments on 56:11 together with 56:12, which completes the same sentence, and he reads the two verses as one. Those of whom this is the description, he says, are al-muqarrabun 'inda Allah, the ones brought near with Allah, in the Gardens of Bliss, in the highest of 'Illiyyin, in the lofty stations above which there is no station. His gloss adds height to nearness.",
+            "bn": "সাদী ৫৬:১১ আয়াতের ব্যাখ্যা করেন ৫৬:১২ আয়াতের সঙ্গে মিলিয়ে, যে আয়াত একই বাক্যকে সম্পূর্ণ করে। দুই আয়াতকে তিনি একসঙ্গে পড়েন। তিনি বলেন, যাদের এই বর্ণনা, তারাই আল্লাহর কাছে নৈকট্যপ্রাপ্ত। তারা থাকবে নিয়ামতে ভরা জান্নাতে, ইল্লিয়্যীনের সর্বোচ্চ স্তরে, এমন উঁচু মর্যাদায় যার উপরে আর কোনো মর্যাদা নেই। তাঁর ব্যাখ্যায় নৈকট্যের সঙ্গে যুক্ত হয়েছে উচ্চতাও।"
           },
           {
             "en": "The Muyassar speaks in the same register of rank. Its sentence on these verses makes the forerunners to good deeds in this world the forerunners to the darajat, the degrees or ranks, in the Hereafter, and then names them as the near ones whom their Lord admits to the Gardens. The article on 56:10 sets out that matching; here, both commentaries place the near at the top of an order, not merely inside the Garden.",
@@ -3823,13 +3823,13 @@ Object.assign(TADABBUR_ARTICLES, {
       },
       {
         "h": {
-          "en": "Where the Fetched Notes Stop",
-          "bn": "সংগৃহীত টীকা যেখানে থেমে যায়"
+          "en": "Two Commentaries That Add Nothing",
+          "bn": "দুই তাফসীর যেখানে নীরব"
         },
         "p": [
           {
-            "en": "Some sources say nothing more, and that is reported as it is. Al-Baghawi's entry for this verse repeats its words, qul inna l-awwalina wa-l-akhirin, and adds no comment. Ma'arif al-Qur'an's note saved under this verse covers 56:39 to 56:48 and stops before it, so nothing from it is used. No commentary fetched for this verse attaches a hadith to it, so no narration is quoted, and none gives a cause of revelation. The verse is read in its place, as the reply to the words quoted just before it.",
-            "bn": "কিছু উৎস এর বেশি কিছু বলে না, আর সেটা যেমন আছে তেমনই জানানো হচ্ছে। এ আয়াতে বাগাভীর টীকায় শুধু আয়াতের শব্দগুলো আছে, কুল ইন্নাল আওয়ালীনা ওয়াল আখিরীন, কোনো ব্যাখ্যা নেই। এ আয়াতের ঘরে রাখা মাআরিফুল কুরআনের টীকা ৫৬:৩৯ থেকে ৫৬:৪৮ পর্যন্ত আয়াত নিয়ে, এ আয়াতের আগেই থেমে যায়। তাই সেখান থেকে কিছু নেওয়া হয়নি। এ আয়াতের জন্য সংগৃহীত কোনো তাফসীর এর সঙ্গে কোনো হাদীস জোড়েনি, তাই কোনো বর্ণনা উদ্ধৃত হয়নি। নাযিলের কোনো প্রেক্ষাপটও কেউ উল্লেখ করেনি। আয়াতটি পড়া হচ্ছে তার নিজের জায়গায়, ঠিক আগে উদ্ধৃত কথার জবাব হিসেবে।"
+            "en": "Two of the commentaries say nothing more, and that is reported as it is. Al-Baghawi repeats the verse's words, qul inna l-awwalina wa-l-akhirin, and adds no comment. Ma'arif al-Qur'an explains 56:39 to 56:48 together and stops before this verse, so nothing from it is used. None of the commentaries read here attaches a hadith to the verse, so no narration is quoted, and none gives a cause of revelation. The verse is read in its place, as the reply to the words quoted just before it.",
+            "bn": "দুটি তাফসীর এর বেশি কিছু বলে না, আর সেটা যেমন আছে তেমনই জানানো হচ্ছে। বাগাভী শুধু আয়াতের শব্দগুলো আবার লেখেন, কুল ইন্নাল আওয়ালীনা ওয়াল আখিরীন, কোনো ব্যাখ্যা যোগ করেন না। মাআরিফুল কুরআন ৫৬:৩৯ থেকে ৫৬:৪৮ পর্যন্ত আয়াত একসঙ্গে ব্যাখ্যা করে, এ আয়াতের আগেই থেমে যায়। তাই সেখান থেকে কিছু নেওয়া হয়নি। এখানে পড়া কোনো তাফসীর এর সঙ্গে কোনো হাদীস জোড়েনি, তাই কোনো বর্ণনা উদ্ধৃত হয়নি। নাযিলের কোনো প্রেক্ষাপটও কেউ উল্লেখ করেনি। আয়াতটি পড়া হচ্ছে তার নিজের জায়গায়, ঠিক আগে উদ্ধৃত কথার জবাব হিসেবে।"
           }
         ]
       },

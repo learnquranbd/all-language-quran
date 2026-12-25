@@ -283,17 +283,17 @@ Object.assign(TADABBUR_ARTICLES, {
       },
       {
         "h": {
-          "en": "Walls, Doors and Curtains",
-          "bn": "প্রাচীর, দরজা আর পর্দা"
+          "en": "Invited, Then Asking to Be Led",
+          "bn": "ডাক এসেছে, এবার পথ চাওয়া"
         },
         "p": [
           {
-            "en": "At-Tirmidhi (2859) narrates from an-Nawwas ibn Sam'an (RA) that the Prophet ﷺ said: \"Indeed Allah has struck a parable: a straight path. On the two sides of the path are two walls with open doors, and over the doors are curtains. A caller calls at the head of the path and a caller calls above it: and Allah invites to the Home of Peace and guides whom He wills to a straight path (10:25). The doors on the sides of the path are the limits of Allah, and nobody falls into the limits of Allah until the curtain is lifted. And the caller from above is his Lord's admonisher.\"",
-            "bn": "তিরমিযী (২৮৫৯) নাওয়াস ইবন সাম'আন (রাঃ) থেকে বর্ণনা করেন, নবী ﷺ বলেছেন: \"আল্লাহ একটি উপমা দিয়েছেন: একটি সরল পথ। পথের দুই পাশে দুটি প্রাচীর, তাতে খোলা দরজা, দরজাগুলোর উপর পর্দা ঝুলছে। পথের মাথায় একজন আহ্বানকারী ডাকছে, আর পথের উপর থেকে আরেকজন ডাকছে: আল্লাহ শান্তির আবাসের দিকে ডাকেন, আর যাকে চান সরল পথে পরিচালিত করেন (১০:২৫)। পথের দুই পাশের দরজাগুলো আল্লাহর সীমারেখা। পর্দা সরানো না হলে কেউ আল্লাহর সীমারেখায় গিয়ে পড়ে না। আর উপর থেকে যে ডাকে, সে তার রবের পক্ষ থেকে উপদেশদাতা।\""
+            "en": "Ibn Kathir also brings a report here about the straight path and those who call people along it. He gives it from Ahmad's Musnad. At-Tirmidhi (2859) records it too, from an-Nawwas ibn Sam'an (RA), in a shorter wording, and grades it hasan gharib. Because of that grading it is only mentioned here, and nothing in this article is built on it. The invitation to this path does not depend on it, for the Qur'an states it in its own words: and Allah invites to the Home of Peace and guides whom He wills to a straight path (10:25).",
+            "bn": "ইবন কাসীর এখানে সরল পথ আর সে পথে মানুষকে যারা ডাকে তাদের নিয়ে একটি বর্ণনাও আনেন, আহমাদের মুসনাদ থেকে। তিরমিযীও (২৮৫৯) নাওয়াস ইবন সাম'আন (রাঃ) থেকে এটি বর্ণনা করেছেন, সংক্ষিপ্ত শব্দে, আর একে হাসান গরীব বলেছেন। এই মানের কারণে এখানে শুধু এর উল্লেখ থাকল, এর উপর এ লেখার কোনো কথা দাঁড় করানো হয়নি। এ পথের দিকে ডাক অবশ্য এই বর্ণনার উপর নির্ভর করে না। কুরআন নিজের ভাষাতেই তা বলে দেয়: আল্লাহ শান্তির আবাসের দিকে ডাকেন, আর যাকে চান সরল পথে পরিচালিত করেন (১০:২৫)।"
           },
           {
-            "en": "At-Tirmidhi grades it hasan gharib. Ibn Kathir cites the report from Ahmad's Musnad in a fuller wording that names each part: the path is Islam, the two walls are Allah's limits, the open doors are what Allah has forbidden, the caller at the head of the path is the Book of Allah, and the caller from above is Allah's admonisher in the heart of every Muslim. Read beside it, ihdina asks to keep walking past doors that stand open behind a mere curtain.",
-            "bn": "তিরমিযী হাদীসটিকে হাসান গরীব বলেছেন। ইবন কাসীর একই বর্ণনা আহমাদের মুসনাদ থেকে আরও পূর্ণ শব্দে আনেন, যেখানে প্রতিটি অংশের নাম বলা আছে। পথ হলো ইসলাম, দুই প্রাচীর আল্লাহর সীমারেখা, খোলা দরজাগুলো আল্লাহর হারাম করা বিষয়, পথের মাথার আহ্বানকারী আল্লাহর কিতাব, আর উপরের আহ্বানকারী প্রত্যেক মুসলিমের অন্তরে আল্লাহর উপদেশদাতা। এর পাশে রেখে পড়লে ইহদিনা মানে সেই দরজাগুলো পেরিয়ে হাঁটতে থাকার প্রার্থনা, যেগুলো খোলা, মাঝখানে শুধু একটা পর্দা।"
+            "en": "Read beside that verse, the request of 1:6 finds its place. The invitation in 10:25 goes out to the Home of Peace; the guidance is Allah's to give, to whom He wills. Whoever says ihdina has heard the invitation and is asking for the guidance. This is a reading of two verses side by side, not a report, and it agrees with what the commentators said above: the road itself is clear, and what the servant still needs is to be helped along it and kept on it.",
+            "bn": "সেই আয়াতের পাশে রেখে পড়লে ১:৬ আয়াতের প্রার্থনা নিজের জায়গা খুঁজে পায়। ১০:২৫ আয়াতে ডাক যায় শান্তির আবাসের দিকে, আর হিদায়াত দেওয়া আল্লাহর হাতে, যাকে তিনি চান। যে ইহদিনা বলে, সে ডাক শুনেছে, এখন চাইছে হিদায়াত। এ হলো দুটি আয়াতকে পাশাপাশি রেখে পড়া, কোনো বর্ণনা নয়। উপরে মুফাসসিরদের কথার সঙ্গেও এর মিল আছে: পথ নিজে স্পষ্ট, বান্দার এখনো যা দরকার তা হলো সে পথে চলার সাহায্য আর তাতে টিকে থাকা।"
           }
         ]
       },
