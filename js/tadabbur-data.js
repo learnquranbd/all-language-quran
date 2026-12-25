@@ -60153,6 +60153,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah made you and knows where you are weak, so take the ease He has allowed, guard the places where you give way, and never turn weakness into an excuse for sin.",
     "lessonBn": "আল্লাহ আপনাকে বানিয়েছেন, আপনার দুর্বলতা তিনি জানেন। তাঁর দেওয়া সহজটুকু নিন, যেখানে হার মানেন সেখানে সতর্ক থাকুন, আর দুর্বলতাকে গুনাহের অজুহাত বানাবেন না।"
+  },
+  "4:127": {
+    "reflectionEn": "People ask for a ruling about women, and the Prophet ﷺ is told to say: Allah gives you the ruling. Then the answer goes straight to those least able to speak: orphan girls whose due was being held back, children treated as weak, orphans who need someone to stand up for them with justice. It also points to what is already recited to you in the Book. Part of the answer was there before the question. That is uncomfortable, because I too can keep asking when what I lack is not knowledge but willingness. The verse ends gently: whatever good you do, Allah knows it. So the paper signed on time, the money kept apart, the honest word on a child's behalf, none of it is lost.",
+    "reflectionBn": "মানুষ নারীদের ব্যাপারে ফাতওয়া চাইল। নবী ﷺ-কে বলতে বলা হলো: ফাতওয়া দিচ্ছেন আল্লাহ। তারপর জবাব সোজা চলে গেল তাদের কাছে, যাদের গলা সবচেয়ে কম শোনা যায়: যে এতিম মেয়েদের প্রাপ্য আটকে রাখা হচ্ছিল, যে শিশুদের দুর্বল ভাবা হতো, আর যে এতিমদের জন্য কাউকে ইনসাফ নিয়ে দাঁড়াতে হয়। জবাবে সেই কথাও আছে, যা কিতাবে আগে থেকেই শোনানো হচ্ছে। প্রশ্ন ওঠার আগেই জবাবের একটা অংশ এসে গিয়েছিল। এখানেই অস্বস্তি। আমিও তো বারবার প্রশ্ন করতে পারি, অথচ আমার অভাব জানার নয়, মানার। আয়াতটি শেষ হয় কোমল সুরে: তোমরা যে ভালো কাজই করো, আল্লাহ তা জানেন। তাই ঠিক সময়ে সই করা কাগজ, আলাদা করে রাখা টাকা, কোনো শিশুর হয়ে বলা সত্য কথা, কিছুই হারায় না।",
+    "pointsEn": [
+      "Whose money, papers or decisions pass through my hands because they cannot yet manage alone, and could I show them everything?",
+      "Is there a clear teaching I already recite, while I keep asking as if I had not heard it?",
+      "When I delay something that belongs to a woman or a child in my family, who gains from the delay?",
+      "If what is best for someone in my care meant that I lost something, would I still choose it for them?",
+      "Who in my family is passed over simply because nobody speaks for them, and what can I say on their behalf this week?"
+    ],
+    "pointsBn": [
+      "কার টাকা, কাগজপত্র বা সিদ্ধান্ত আমার হাত দিয়ে যায়, কারণ সে এখনো একা সামলাতে পারে না? সবকিছু কি আমি তাকে খুলে দেখাতে পারব?",
+      "এমন কোনো পরিষ্কার শিক্ষা কি আছে যা আমি নিজেই তিলাওয়াত করি, অথচ এমনভাবে প্রশ্ন করে যাই যেন কখনো শুনিনি?",
+      "পরিবারের কোনো নারী বা শিশুর পাওনা দিতে আমি দেরি করলে সেই দেরিতে লাভ হয় কার?",
+      "আমার দায়িত্বে থাকা কারও ভালো করতে গিয়ে যদি আমার কিছু হারাতে হয়, তবু কি আমি তার ভালোটাই বেছে নেব?",
+      "পরিবারে কে বাদ পড়ে যায় শুধু এ কারণে যে তার হয়ে কেউ কথা বলে না? এ সপ্তাহে তার পক্ষে আমি কী বলতে পারি?"
+    ],
+    "lessonEn": "When someone weak depends on you, give them what Allah has written for them, seek their good before your own, and trust that He knows every bit of it.",
+    "lessonBn": "দুর্বল কেউ যখন আপনার ওপর নির্ভর করে, আল্লাহ তার জন্য যা লিখে দিয়েছেন তা তাকে দিন, নিজের আগে তার ভালোটা খুঁজুন, আর ভরসা রাখুন, আল্লাহ এর সবটুকুই জানেন।"
   }
 };
 

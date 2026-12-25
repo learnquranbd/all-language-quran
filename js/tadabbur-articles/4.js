@@ -9983,6 +9983,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:127": {
+    "sections": [
+      {
+        "h": {
+          "en": "Asked Below, Answered Above",
+          "bn": "প্রশ্ন মানুষের, ফাতওয়া আল্লাহর"
+        },
+        "p": [
+          {
+            "en": "Wa yastaftunaka fi an-nisa': and they ask you for a ruling about women. As-Sa'di explains istifta' as asking for the shar'i ruling on a matter; the believers, he says, were asking the Messenger ﷺ about the rulings on women that concerned them. At-Tabari notes what the short phrase leaves unsaid: they were asking about women's affairs, what is due to them and what is due from them. The reply is quli Allahu yuftikum fihinna: say, Allah gives you a ruling about them. As-Sa'di puts it simply: Allah took charge of this fatwa Himself.",
+            "bn": "ওয়া ইয়াস্তাফতূনাকা ফিন নিসা: তারা আপনার কাছে নারীদের ব্যাপারে ফাতওয়া চায়। সা'দী ইসতিফতার অর্থ বলেন এভাবে: যে বিষয়ে প্রশ্ন, তার শরয়ী বিধান খুলে বলতে কাউকে অনুরোধ করা। মুমিনরা রাসূলুল্লাহ ﷺ-কে জিজ্ঞেস করছিলেন নারীদের সেসব বিধান নিয়ে, যার সঙ্গে তাঁরা নিজেরাও জড়িত। তাবারী ধরিয়ে দেন, ছোট এই বাক্যে একটা কথা না বলা রয়ে গেছে। প্রশ্নটা ছিল নারীদের বিষয়াদি নিয়ে: তাদের কী প্রাপ্য, আর তাদের ওপর কী কর্তব্য। জবাব এলো, কুলিল্লাহু ইউফতীকুম ফীহিন্না: বলুন, আল্লাহ তাদের ব্যাপারে তোমাদের ফাতওয়া দিচ্ছেন। সা'দীর কথায়, এই ফাতওয়ার ভার আল্লাহ নিজেই নিয়েছেন।"
+          },
+          {
+            "en": "Al-Qurtubi places the verse within the surah. An-Nisa' opened with the affairs of women, he says, and some rulings were left that people did not know, so they asked and were answered; this verse returns to that opening. He also cites Malik, through Ashhab: the Prophet ﷺ would be asked and would not answer until revelation came down to him. The same formula returns in 4:176, over the estate of a brother or sister. As-Sa'di hears the answer spread wide and then settle. It takes in all that Allah has commanded or forbidden about women, wives and others, young and old, and then singles out the weak: orphans and children.",
+            "bn": "সূরার ভেতরে আয়াতটির জায়গা দেখান কুরতুবী। সূরা নিসা শুরুই হয়েছিল নারীদের বিষয় দিয়ে। কিছু বিধান তখনও মানুষের অজানা ছিল, তাই তারা জিজ্ঞেস করল, জবাবও পেল। তাঁর মতে এ আয়াত সেই শুরুর কথায় ফিরে আসা। আশহাবের সূত্রে মালিকের একটি কথাও তিনি আনেন: নবী ﷺ-কে প্রশ্ন করা হলে ওহী না আসা পর্যন্ত তিনি জবাব দিতেন না। ভাই বা বোনের মিরাস নিয়ে ৪:১৭৬ আয়াতেও একই ভঙ্গিতে জবাব এসেছে। সা'দী দেখান, জবাবটা আগে ছড়ায়, পরে এক জায়গায় এসে থামে। স্ত্রী হোক বা অন্য কেউ, ছোট হোক বা বড়, নারীদের ব্যাপারে আল্লাহর সব আদেশ ও নিষেধ এর মধ্যে পড়ে। তারপর আলাদা করে আসে দুর্বলদের কথা: এতিম আর শিশু।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "They Waited for Another Word",
+          "bn": "আরেকটা হুকুমের অপেক্ষায়"
+        },
+        "p": [
+          {
+            "en": "What stirred the question? At-Tabari carries an account from Sa'id ibn Jubayr. Only a grown man used to inherit, not a young boy and not a woman. When the verse of inheritance in this surah came down, it weighed on people. Was a child who does no work in the property to inherit, and a woman too, just like the man who works in it? They hoped something new would come from heaven, and they waited. When nothing came, they said that if this stood, it was a duty with no way round it. Then they said: ask. They asked the Prophet ﷺ, and this verse came down.",
+            "bn": "প্রশ্নটা উঠল কোথা থেকে? তাবারী সাঈদ ইবন জুবাইরের একটি বর্ণনা আনেন। তখন মিরাস পেত শুধু প্রাপ্তবয়স্ক পুরুষ। ছোট ছেলে পেত না, নারীও না। এই সূরায় মিরাসের আয়াত নাযিল হলে মানুষের কাছে তা ভারী ঠেকল। যে শিশু সম্পদের কোনো কাজে হাত লাগায় না, সে পাবে? নারীও পাবে, যে পুরুষ সেখানে কাজ করে তার মতোই? তারা আশা করল, আসমান থেকে নতুন কিছু আসবে। অপেক্ষায় রইল, কিন্তু কিছুই এলো না। তখন তারা বলল, এটাই যদি বহাল থাকে, তবে এ তো মানতেই হবে, এড়ানোর পথ নেই। এরপর বলল, জিজ্ঞেস করো। তারা নবী ﷺ-কে জিজ্ঞেস করল, আর এ আয়াত নাযিল হলো।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an retells this waiting: some thought the shares of women and children were a passing measure that would later be lifted. Other occasions are named too. Al-Baghawi gives, from al-Kalbi through Abu Salih from Ibn 'Abbas (RA), the daughters of Umm Kujja and their inheritance (4:7). As-Suddi, in at-Tabari, links the verse to questions Jabir ibn 'Abdullah (RA) asked about a cousin who had inherited from her father. Neither commentator grades these reports here. 'A'isha (RA) gives another occasion, quoted below, and none is preferred on this page. What they share is the subject: property belonging to someone who could not easily claim it.",
+            "bn": "মাআরিফুল কুরআনেও এই অপেক্ষার কথা আছে। কেউ কেউ ভেবেছিল, নারী ও শিশুর অংশ হয়তো সাময়িক ব্যবস্থা, পরে উঠে যাবে। নাযিলের অন্য উপলক্ষের কথাও পাওয়া যায়। বাগাভী কালবী থেকে, আবূ সালিহ হয়ে ইবন আব্বাস (রাঃ)-এর সূত্রে উম্মে কুজ্জার মেয়েদের মিরাসের কথা আনেন (৪:৭)। তাবারীতে সুদ্দী আয়াতটিকে জুড়ে দেন জাবির ইবন আবদুল্লাহ (রাঃ)-এর প্রশ্নের সঙ্গে, যা ছিল বাবার মিরাস পাওয়া তাঁর এক চাচাতো বোনকে নিয়ে। এসব বর্ণনার মান নিয়ে দুজনের কেউ এখানে কিছু বলেননি। আয়েশা (রাঃ) আরেকটি উপলক্ষের কথা বলেন, তা নিচে আছে। এ লেখা কোনোটিকে এগিয়ে রাখে না। তবে বিষয় সবখানে এক: এমন কারও সম্পদ, যার পক্ষে নিজের দাবি তোলা সহজ ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Was Already Being Recited",
+          "bn": "যা আগে থেকেই পড়া হচ্ছিল"
+        },
+        "p": [
+          {
+            "en": "The reply has a second part: wa ma yutla 'alaykum fi al-kitab, and what is recited to you in the Book about the orphan girls. Which passage is that? At-Tabari lays out the answers. Ibn 'Abbas (RA) and Sa'id ibn Jubayr say the inheritance verses early in this surah; another report from Sa'id points to its last verse, 4:176. 'A'isha (RA) says it is 4:3, and al-Qurtubi names that verse too. Al-Baghawi names 4:2, the command to give orphans their wealth. Muhammad ibn Abi Musa took it as 4:128, a reading at-Tabari sets aside as outside what the interpreters said and far from the apparent wording.",
+            "bn": "জবাবে আরেকটা অংশ আছে: ওয়া মা ইউতলা আলাইকুম ফিল কিতাব, আর এতিম মেয়েদের ব্যাপারে কিতাবে তোমাদের যা তিলাওয়াত করে শোনানো হয়। সেটা কোন অংশ? তাবারী মতগুলো একে একে সাজান। ইবন আব্বাস (রাঃ) ও সাঈদ ইবন জুবাইর বলেন, এই সূরার শুরুর দিকের মিরাসের আয়াত। সাঈদের আরেক বর্ণনায় ইশারা সূরার শেষ আয়াত ৪:১৭৬-এর দিকে। আয়েশা (রাঃ)-এর মতে তা ৪:৩, কুরতুবীও এই আয়াতের কথাই বলেন। বাগাভী বলেন ৪:২, যেখানে এতিমদের সম্পদ তাদের হাতে দেওয়ার হুকুম এসেছে। মুহাম্মাদ ইবন আবী মূসা ধরেছেন ৪:১২৮। তাবারী এ মত নেননি; তাঁর চোখে তা মুফাসসিরদের কথার বাইরে, আয়াতের বাহ্যিক শব্দ থেকেও দূরে।"
+          },
+          {
+            "en": "At-Tabari prefers the inheritance verses, both at the opening of the surah and at its close, and he argues from the verse's own words. These girls were not being given ma kutiba lahunna, what is written for them. A dower is not written for a woman until she is married; before the contract nobody owes it to her. So what was being kept from them was the inheritance Allah had made due in His Book. Others hear more in the phrase. Al-Baghawi first explains it as their dower, then gives inheritance from al-Hasan and a group; al-Muyassar lists dower, inheritance and other rights together.",
+            "bn": "তাবারীর পছন্দ মিরাসের আয়াতগুলো, সূরার শুরুতে যা আছে, শেষেও যা আছে। যুক্তিটা তিনি নেন আয়াতের নিজের শব্দ থেকে। এই মেয়েদের দেওয়া হচ্ছিল না মা কুতিবা লাহুন্না, তাদের জন্য যা লিখে দেওয়া হয়েছে। মোহর তো বিয়ের আগে কোনো নারীর জন্য লেখা হয় না। আকদের আগে কারও কাছে তা পাওনাও থাকে না। তাহলে যা আটকে রাখা হচ্ছিল তা মিরাস, আল্লাহ তাঁর কিতাবে যা তাদের প্রাপ্য করে দিয়েছেন। অন্যরা কথাটাকে আরও বড় করে দেখেন। বাগাভী প্রথমে এর অর্থ করেন মোহর, তারপর হাসান ও এক দলের বরাতে মিরাসের কথা আনেন। মুয়াসসারে মোহর, মিরাস আর অন্যান্য হক একসঙ্গেই আছে।"
+          },
+          {
+            "en": "The sentence can also be joined in two ways. On the readings at-Tabari lists first, ma goes with fihinna: Allah gives you a ruling about them, and about what is recited to you. Al-Qurtubi joins it instead to the name of Allah, so the meaning becomes: and the Qur'an gives you a ruling about them. Al-Baghawi words it as a pair: Allah gives you a ruling, and His Book gives you a ruling. So people who came with a new question were sent back to verses they were already reciting.",
+            "bn": "বাক্যটা জোড়া যায় দুইভাবে। তাবারী শুরুতে যে মতগুলো আনেন, সে অনুযায়ী মা শব্দটি যায় ফীহিন্নার সঙ্গে: আল্লাহ ফাতওয়া দিচ্ছেন তাদের ব্যাপারে, আর তোমাদের যা শোনানো হয় তার ব্যাপারেও। কুরতুবী একে জোড়েন আল্লাহর নামের সঙ্গে। তখন অর্থ হয়, কুরআনও তাদের ব্যাপারে তোমাদের ফাতওয়া দিচ্ছে। বাগাভীর ভাষায়, আল্লাহ তোমাদের ফাতওয়া দেন, তাঁর কিতাবও দেয়। এভাবে পড়লে একটা জিনিস চোখে পড়ে। মানুষ নতুন প্রশ্ন নিয়ে এসেছিল, আর তাদের ফেরত পাঠানো হলো সেই আয়াতের কাছে, যা তারা আগে থেকেই তিলাওয়াত করছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wanting Her, or Turning Away",
+          "bn": "চাওয়া, নাকি মুখ ফেরানো"
+        },
+        "p": [
+          {
+            "en": "Then the clause that divided the commentators: wa targhabuna an tankihuhunna. The sense of the verb hangs on the small word that follows it. With fi it means to want a thing; with 'an, to turn away from it. The verse has neither. Al-Qurtubi says an 'an was dropped, you turn away from marrying them, then records the view that it was a fi, you want to marry them. He finds the first strengthened by the report of 'A'isha (RA), which speaks of a guardian's aversion to a ward with little wealth. In at-Tabari, al-Hasan reads it so, while 'Abida, when asked, answered: you want them.",
+            "bn": "এবার সেই অংশ, যেখানে এসে মুফাসসিররা ভাগ হয়ে যান: ওয়া তারগাবূনা আন তানকিহূহুন্না। ক্রিয়াটির অর্থ নির্ভর করে তার পরের ছোট শব্দের ওপর। ফী এলে অর্থ চাওয়া, আর আইন দিয়ে লেখা ‘আন এলে মুখ ফিরিয়ে নেওয়া। আয়াতে দুটির কোনোটিই নেই। কুরতুবী বলেন, এখানে ‘আন উহ্য আছে: তোমরা তাদের বিয়ে করতে চাও না। তারপর অন্য মতটিও আনেন, উহ্য শব্দটি ফী: তোমরা তাদের বিয়ে করতে চাও। তাঁর মতে আয়েশা (রাঃ)-এর বর্ণনা প্রথম মতকে জোর দেয়, কারণ সেখানে অল্প সম্পদের এতিম মেয়ের প্রতি অভিভাবকের অনাগ্রহের কথা আছে। তাবারীতে হাসানও এভাবেই পড়েন। আবীদার জবাবও তাবারীতে আছে। তাঁকে জিজ্ঞেস করা হলে তিনি বলেন: তোমরা তাদের চাও।"
+          },
+          {
+            "en": "At-Tabari chooses turning away, and gives his reason. These guardians held on to the girls' property and kept them from marrying so that they themselves would inherit it, with no husband in the way. Had they wanted the girls for themselves, he says, there would have been no sense in holding the property back, since they were the guardians and nothing barred them from the marriage. As-Sa'di, Ma'arif al-Qur'an and al-Muyassar carry both senses. Read either way, it is the girl who loses.",
+            "bn": "তাবারী বেছে নেন মুখ ফেরানোর অর্থ, কারণও বলেন। এই অভিভাবকেরা মেয়েদের সম্পদ আটকে রাখত, বিয়েও হতে দিত না, যাতে মাঝে কোনো স্বামী না আসে আর মিরাসটা তারাই পায়। তারা যদি মেয়েদের নিজেরাই বিয়ে করতে চাইত, তাহলে সম্পদ আটকে রাখার কোনো মানে থাকত না। তারাই তো অভিভাবক, বিয়েতে তাদের কোনো বাধাই ছিল না। সা'দী, মাআরিফুল কুরআন আর মুয়াসসারে দুই অর্থই আছে। যেভাবেই পড়ুন, ক্ষতিটা মেয়েটির।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Partner in the Date Palm",
+          "bn": "খেজুর গাছেও যার ভাগ"
+        },
+        "p": [
+          {
+            "en": "Al-Bukhari records 'A'isha (RA) on this very verse, from its opening down to targhabuna an tankihuhunna (Bukhari 4600). She said: “He is the man who has the orphan girl with him, being her guardian and her heir, and she has become his partner in his property, even in the date palm. So he is averse to marrying her, and he dislikes to marry her to a man who would then share his property with him through the share she has in it, and so he blocks her from marrying. So this verse came down.” (our translation)",
+            "bn": "বুখারী এই আয়াত নিয়েই আয়েশা (রাঃ)-এর কথা বর্ণনা করেন, আয়াতের শুরু থেকে তারগাবূনা আন তানকিহূহুন্না পর্যন্ত (বুখারী ৪৬০০)। তিনি বলেন: “সে হলো ওই পুরুষ, যার কাছে এতিম মেয়েটি থাকে, আর সে-ই তার অভিভাবক ও ওয়ারিশ। মেয়েটি তার সম্পদে শরিক হয়ে গেছে, এমনকি খেজুর গাছেও। তাই সে তাকে বিয়ে করতে অনাগ্রহী। আবার অন্য কোনো পুরুষের সঙ্গে তার বিয়ে দিতেও সে অপছন্দ করে, কারণ মেয়েটির অংশের সুবাদে সেই লোক তার সম্পদে শরিক হয়ে যাবে। তাই সে তার বিয়ে আটকে রাখে। তখন এ আয়াত নাযিল হয়।” (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "In al-Bukhari's Arabic her phrase is yarghabu an yankihaha, as open as the verse itself. The translation above follows a wording of hers in Muslim (Muslim 3018), where the missing word is supplied: yarghabu 'anha, he turns away from her. The last thing she names is 'adl, spelled with the letter dad: blocking a woman from marriage. The Qur'an uses that verb in 2:232 and 4:19, both times to forbid it. Her longer answer to her nephew, about the guardian who wants his ward without paying a fair dower, is told in the article on 4:3.",
+            "bn": "বুখারীর আরবিতে তাঁর কথাটা ইয়ারগাবু আন ইয়ানকিহাহা, আয়াতের মতোই খোলা। উপরের অনুবাদ চলেছে মুসলিমে তাঁর এক বর্ণনার শব্দ ধরে (মুসলিম ৩০১৮), যেখানে না বলা শব্দটি এসে গেছে: ইয়ারগাবু ‘আনহা, সে তার দিক থেকে মুখ ফেরায়। শেষে তিনি যে কাজের কথা বলেন, আরবিতে তার নাম আদ্বল, দোয়াদ অক্ষর দিয়ে: নারীর বিয়ে আটকে রাখা। কুরআন এই ক্রিয়া এনেছে ২:২৩২ ও ৪:১৯ আয়াতে, দুবারই নিষেধ করতে। ভাগনের প্রশ্নে তাঁর দীর্ঘ জবাবটি আছে ৪:৩-এর লেখায়। সেখানে অভিভাবক এতিম মেয়েকে চায়, কিন্তু ন্যায্য মোহর দিতে চায় না।"
+          },
+          {
+            "en": "Ibn Kathir finds both cases in the verse. A guardian who wants his ward must give her the dower that women like her receive, or turn to other women, for Allah has made ample room. A guardian who does not want her may not keep her from other husbands. He cites Ibn 'Abbas (RA) on the days of Jahiliyyah: a man would throw his garment over the orphan girl in his charge, and after that no one could ever marry her. Allah, he says, made that unlawful.",
+            "bn": "ইবন কাসীর আয়াতে দুই অবস্থাই দেখেন। অভিভাবক যদি এতিম মেয়েটিকে বিয়ে করতে চায়, তবে তার মতো অন্য মেয়েরা যে মোহর পায়, তাকেও তা দিতে হবে। নইলে সে অন্য নারীকে বিয়ে করুক, আল্লাহ তো সুযোগ প্রশস্ত রেখেছেন। আর যদি তাকে না চায়, তবে অন্যের সঙ্গে তার বিয়ে ঠেকানো চলবে না। জাহিলি যুগের কথা তিনি আনেন ইবন আব্বাস (রাঃ)-এর বরাতে। লোকটি তার কাছে থাকা এতিম মেয়ের গায়ে নিজের কাপড় ছুড়ে দিত, এরপর আর কেউ কখনো তাকে বিয়ে করতে পারত না। তিনি বলেন, আল্লাহ তা হারাম করেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heirs Passed Over as Small",
+          "bn": "ছোট বলে যারা বাদ পড়ত"
+        },
+        "p": [
+          {
+            "en": "The ruling widens again: wa-l-mustad'afina mina l-wildan, and the children treated as weak. As-Suddi, in at-Tabari, says people gave no inheritance to a girl, nor to a young boy. Mujahid passes on the excuse they made: such heirs do not go out on campaign and win no spoils. Ibn 'Abbas (RA) says Allah forbade this and made clear the share of every rightful heir, young or old, quoting 4:11. As-Sa'di draws out the duty: give them their right in inheritance and in other things, and do not seize their property by wrong and high-handedness.",
+            "bn": "ফাতওয়ার পরিধি আবার বাড়ে: ওয়াল মুসতাদআফীনা মিনাল বিলদান, আর দুর্বল করে রাখা শিশুদের ব্যাপারেও। তাবারীতে সুদ্দী বলেন, মানুষ মেয়েকে মিরাস দিত না, ছোট ছেলেকেও না। তারা কী অজুহাত দিত, মুজাহিদ তা জানান: এরা যুদ্ধে যায় না, গনিমতও আনে না। ইবন আব্বাস (রাঃ) বলেন, আল্লাহ এ কাজ নিষেধ করেছেন, আর প্রত্যেক হকদারের অংশ খুলে বলেছেন, সে ছোট হোক বা বড়। প্রমাণ হিসেবে তিনি ৪:১১ থেকে তিলাওয়াত করেন। সা'দী এখান থেকে করণীয়টা বের করেন: মিরাস ও অন্য সব ব্যাপারে তাদের হক তাদের দিন, আর জুলুম ও জবরদস্তি করে তাদের সম্পদ দখল করবেন না।"
+          },
+          {
+            "en": "The surah speaks of weak children elsewhere too: in 4:75 among those the believers are called to fight for, and in 4:98 among those with no way out. Here the child is at home, and the wrong is done when an estate is shared out, perhaps by people who love him. Abu Malik, in at-Tabari, says they gave inheritance only to the eldest, and then the next eldest. No one had to hate a young heir to pass over him. It was enough that nobody spoke for him.",
+            "bn": "দুর্বল শিশুদের কথা এই সূরায় আরও এসেছে। ৪:৭৫ আয়াতে মুমিনদের যাদের পক্ষে লড়তে ডাকা হয়, তাদের মধ্যে তারা আছে। ৪:৯৮ আয়াতে তারা আছে সেই মানুষদের মধ্যে, যাদের বেরোনোর পথ জানা নেই। এখানে শিশুটি নিজের ঘরেই আছে। অন্যায়টা ঘটে মিরাস ভাগের সময়, হয়তো এমন মানুষের হাতে যারা তাকে ভালোবাসে। তাবারীতে আবূ মালিক বলেন, তারা মিরাস দিত শুধু সবচেয়ে বড়জনকে, তারপর তার পরের বড়জনকে। ছোট ওয়ারিশকে বাদ দিতে তাকে ঘৃণা করার দরকার হতো না। তার হয়ে কেউ কথা না বললেই হতো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How a Guardian Stands",
+          "bn": "অভিভাবক যেভাবে দাঁড়ান"
+        },
+        "p": [
+          {
+            "en": "Then another charge: wa an taqumu li-l-yatama bi-l-qist, and that you stand up for orphans with justice. As-Suddi, in at-Tabari, explains qist as giving everyone who has a right that right, male or female, the young on the same footing as the old. As-Sa'di calls it complete justice and gives it two sides. The guardian holds them to what Allah requires of them, and he serves their worldly interest: growing their wealth, seeking what is most to their advantage, and never favouring a friend at their expense, in marriage or anything else.",
+            "bn": "এরপর আরেকটি দায়িত্ব: ওয়া আন তাকূমূ লিল ইয়াতামা বিল কিসত, আর এতিমদের জন্য তোমরা ইনসাফ নিয়ে দাঁড়াবে। তাবারীতে সুদ্দী কিসতের অর্থ বলেন: প্রত্যেক হকদারকে তার হক দেওয়া, পুরুষ হোক বা নারী, ছোটকে বড়র সমান ধরে। সা'দী বলেন, পূর্ণ ইনসাফ, আর এর দুটি দিক দেখান। একদিকে, আল্লাহ তাদের ওপর যা ফরজ করেছেন তা যেন তারা পালন করে, অভিভাবক সেটা দেখবেন। অন্যদিকে তাদের দুনিয়ার ভালো: সম্পদ বাড়ানো, তাদের জন্য সবচেয়ে লাভের পথ খোঁজা, আর বিয়ে বা অন্য কোনো ব্যাপারে তাদের হক কেটে বন্ধুকে খুশি না করা।"
+          },
+          {
+            "en": "At-Tabari shows it at work in two reports. Ibrahim relates that when the guardian of a wealthy and well-favoured orphan girl came to 'Umar (RA), he would tell him to marry her to someone else, and to look for a man better than himself. If she had neither, he told him to marry her himself. Another man asked 'Ali (RA) about his ward, and was told to choose what was good for her: if someone else was better for her, let her have that good. The question moves from what the guardian wants to what the girl needs.",
+            "bn": "কাজে এর চেহারা কেমন, তাবারীর দুটি বর্ণনায় তা ধরা পড়ে। ইবরাহীম জানান, ধনী ও রূপবতী এতিম মেয়ের অভিভাবক উমর (রাঃ)-এর কাছে এলে তিনি বলতেন, তাকে অন্য কারও সঙ্গে বিয়ে দিন, আপনার চেয়ে ভালো কাউকে তার জন্য খুঁজুন। মেয়েটির এর কোনোটিই না থাকলে বলতেন, আপনি নিজেই তাকে বিয়ে করুন। আরেকজন নিজের কাছে থাকা এতিম মেয়ের ব্যাপারে আলী (রাঃ)-কে জিজ্ঞেস করেন। তিনি বলেন, তার জন্য যা ভালো তা বেছে নিন; অন্য কেউ তার জন্য বেশি ভালো হলে তাকে সেই ভালোটাই পেতে দিন। অভিভাবক কী চান, সেটা তখন আর আসল প্রশ্ন থাকে না। আসল প্রশ্ন, মেয়েটির কী দরকার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Good That Allah Already Knows",
+          "bn": "যে ভালো আল্লাহর জানা"
+        },
+        "p": [
+          {
+            "en": "The verse ends quietly: wa ma taf'alu min khayrin fa-inna Allaha kana bihi 'alima, and whatever good you do, Allah is ever Knowing of it. At-Tabari explains that whatever justice you show in the property of orphans, He has always known it; He counts it and preserves it until He repays you on the Day of Resurrection. As-Sa'di takes the good as anything done for orphans or for others, little or much. Ibn Kathir hears encouragement in it, with the promise of the fullest reward.",
+            "bn": "আয়াতের শেষটা শান্ত: ওয়া মা তাফআলূ মিন খাইরিন ফা ইন্নাল্লাহা কানা বিহী আলীমা, তোমরা যে ভালো কাজই করো, আল্লাহ তা জানেন। তাবারী বলেন, এতিমের সম্পদে তোমরা যে ইনসাফই করো, তিনি সব সময়ই তা জানেন। তিনি তা গুনে রাখেন, হেফাজত করেন, আর কিয়ামতের দিন তার বদলা দেবেন। সা'দীর কাছে এই ভালো কাজ এতিমের জন্যও হতে পারে, অন্যের জন্যও, কম হোক বা বেশি। ইবন কাসীর এতে শোনেন ভালো কাজের উৎসাহ, সঙ্গে পরিপূর্ণ প্রতিদানের ওয়াদা।"
+          },
+          {
+            "en": "As-Sa'di says the words about withheld rights report a situation that existed at that time. The verse describes what some guardians were doing, and forbids it. It licenses nothing against any living person or community, and no suspicion of guardians as a class, many of whom carry an orphan faithfully for years. Nor does it hand anyone a reason to hold back what belongs to a woman or a child. Particular cases belong with people trained in the law; nothing here is a ruling.",
+            "bn": "সা'দী বলেন, হক আটকে রাখার কথাটা সেই সময়ের বাস্তব অবস্থার খবর। কিছু অভিভাবক যা করছিল, আয়াত তা বর্ণনা করে আর নিষেধ করে। আজকের কোনো মানুষ বা সমাজের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। অভিভাবকদের গোটা দলকে সন্দেহ করার অনুমতিও দেয় না; তাঁদের অনেকেই বছরের পর বছর বিশ্বস্তভাবে এতিমের ভার বয়ে চলেন। আবার কোনো নারী বা শিশুর প্রাপ্য আটকে রাখার অজুহাতও এখানে কারও হাতে আসে না। নির্দিষ্ট কোনো ঘটনা নিয়ে যেতে হবে বিজ্ঞ আলেমের কাছে। এখানে কোনো ফয়সালা দেওয়া হচ্ছে না।"
+          },
+          {
+            "en": "Is there someone whose money, papers or future passes through my hands because they cannot yet manage alone? Could I show them every page? When I put off a decision about them, whom does the delay serve? Have I ever received a clear answer from Allah's Book and gone on waiting for an easier answer? Good done in such places has few witnesses. The verse points to Him who always knows.",
+            "bn": "এমন কেউ কি আছে, যার টাকা, কাগজপত্র বা ভবিষ্যৎ আমার হাত দিয়ে যায়, কারণ সে এখনো একা সামলাতে পারে না? সব কাগজ কি আমি তাকে খুলে দেখাতে পারব? তার কোনো সিদ্ধান্ত আমি ঝুলিয়ে রাখলে সেই দেরিতে লাভ কার? আল্লাহর কিতাবে পরিষ্কার জবাব পেয়েও আমি কি সহজ কোনো জবাবের আশায় বসে থেকেছি? এমন জায়গার ভালো কাজের সাক্ষী কমই থাকে। আয়াতটি তাঁর কথাই মনে করায়, যিনি সব সময় জানেন।"
+          }
+        ]
+      }
+    ]
+  },
   "4:128": {
     "sections": [
       {
