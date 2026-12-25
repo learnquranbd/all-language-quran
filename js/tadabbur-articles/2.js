@@ -2307,6 +2307,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:29": {
+    "sections": [
+      {
+        "h": {
+          "en": "From Yourselves to the World",
+          "bn": "নিজের ভেতর থেকে চারপাশে"
+        },
+        "p": [
+          {
+            "en": "Huwa alladhi khalaqa lakum ma fi al-ardi jami'an: it is He who created for you all that is on the earth. The verse before, 2:28, asked how anyone could disbelieve in Allah after being lifeless and given life. Ibn Kathir reads the two verses as two proofs in a row. The first was drawn from people's own creation and from what they see in themselves; now, he says, Allah mentions another proof from what they see, the creation of the heavens and the earth. The gaze moves outward, from the body to the world it stands in.",
+            "bn": "হুয়াল্লাযী খালাকা লাকুম মা ফিল আরদি জামীআ: তিনিই তোমাদের জন্য সৃষ্টি করেছেন পৃথিবীর সবকিছু। আগের আয়াত, ২:২৮, প্রশ্ন করেছিল: প্রাণহীন ছিলে, তিনি প্রাণ দিলেন, তবু আল্লাহকে অস্বীকার করো কীভাবে? ইবন কাসীর আয়াত দুটিকে পড়েন পরপর দুটি প্রমাণ হিসেবে। প্রথমটি নেওয়া মানুষের নিজের সৃষ্টি থেকে, নিজেদের মধ্যে তারা যা দেখে তা থেকে। এবার, তিনি বলেন, আল্লাহ আরেকটি প্রমাণ আনছেন তাদের চোখের সামনের জিনিস থেকে, আসমান ও যমীনের সৃষ্টি থেকে। দৃষ্টি এবার বাইরে যায়, শরীর থেকে সেই জগতে, যেখানে শরীরটা দাঁড়িয়ে আছে।"
+          },
+          {
+            "en": "At-Tabari ties the two verses together by a pronoun. Huwa, He, goes back to the name of Allah in the question of 2:28, so the question runs on: how can you disbelieve in Allah, when it is He who favoured you with your livelihoods in the earth and with your evidences of His oneness? Al-Qurtubi hears one chain of lessons: giving life and causing death, creating, turning to the heaven and setting it right. For the One who had power over all that, he says, the power to bring back again is not far-fetched. The tafsirs consulted give no occasion of revelation for this verse.",
+            "bn": "তাবারী আয়াত দুটিকে জোড়েন একটি সর্বনাম দিয়ে। হুয়া, অর্থাৎ তিনি, ফিরে যায় ২:২৮ আয়াতের প্রশ্নে থাকা আল্লাহর নামের দিকে। তাই প্রশ্নটা চলতেই থাকে: আল্লাহকে অস্বীকার করো কীভাবে, অথচ যমীনে তোমাদের জীবিকা আর তাঁর একত্বের প্রমাণ দিয়ে তিনিই তোমাদের উপর অনুগ্রহ করেছেন? কুরতুবী এখানে শোনেন শিক্ষার একটানা একটা ধারা: জীবন দেওয়া ও মৃত্যু ঘটানো, সৃষ্টি করা, আকাশের দিকে ইসতিওয়া ও তাকে সুবিন্যস্ত করা। যিনি এ সবকিছুর ক্ষমতা রাখেন, তিনি বলেন, আবার ফিরিয়ে আনার ক্ষমতা তাঁর কাছ থেকে দূরের কিছু নয়। এ আয়াত নাযিলের কোনো উপলক্ষ দেখা তাফসীরগুলোতে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Made for Whose Sake",
+          "bn": "কার খাতিরে এত আয়োজন"
+        },
+        "p": [
+          {
+            "en": "Khalaqa, al-Qurtubi says, means He originated a thing and brought it into being after it was not. Lakum, for you, is where the views gather. Ibn Kaysan glosses it as for your sake. Al-Qurtubi records others: all of it is a favour to you, and so it is yours; it is evidence of Allah's oneness and a matter for reflection, which he calls the sound view; or it means whatever people need. Al-Baghawi also puts reflection first, so that you take lessons and draw proof, then adds: it is said, so that you may benefit.",
+            "bn": "কুরতুবী বলেন, খালাকা মানে কোনো কিছুকে নতুন করে বানানো, না থাকার পরে অস্তিত্বে আনা। মতগুলো জড়ো হয় লাকুম শব্দে, তোমাদের জন্য। ইবন কাইসান এর অর্থ করেন তোমাদের খাতিরে। কুরতুবী আরও কয়েকটি মত আনেন। একটি মতে, এর সবই তোমাদের উপর অনুগ্রহ, তাই এগুলো তোমাদের। আরেকটি মতে, এগুলো আল্লাহর একত্বের প্রমাণ আর ভেবে দেখার জিনিস; এটিকেই তিনি সঠিক বলেন। আবার এর অর্থ হতে পারে মানুষের যা কিছু দরকার। বাগাভীও আগে রাখেন ভেবে দেখাকে, যাতে তোমরা শিক্ষা নাও ও প্রমাণ খোঁজো। তারপর যোগ করেন: বলা হয়, যাতে তোমরা উপকার পাও।"
+          },
+          {
+            "en": "At-Tabari holds both together. In religion, everything on the earth is evidence of the oneness of people's Lord; in this world it is their livelihood and a means of reaching obedience to Him and carrying out what He made binding. In his chain Qatadah answers the clause as if spoken to: yes, by Allah, He subjected to you what is in the earth. As-Sa'di names three purposes, benefit, enjoyment and taking lessons, and says it was all made out of kindness to you and mercy.",
+            "bn": "তাবারী দুটোকে একসঙ্গে ধরেন। দ্বীনের দিক থেকে যমীনের সবকিছু মানুষের রবের একত্বের দলীল। আর দুনিয়ার দিক থেকে তা তাদের জীবিকা, তাঁর আনুগত্যে পৌঁছানোর আর তাঁর ফরয আদায় করার সহায়। তাঁর সনদে কাতাদা কথাটার জবাব দেন যেন তাঁকেই বলা হচ্ছে: হ্যাঁ, আল্লাহর কসম, যমীনে যা আছে তিনি তোমাদের বশে করে দিয়েছেন। সা'দী তিনটি উদ্দেশ্যের নাম নেন: উপকার, ভোগ আর শিক্ষা নেওয়া। তিনি বলেন, এর সবই বানানো হয়েছে তোমাদের প্রতি মমতা ও রহমত হিসেবে।"
+          },
+          {
+            "en": "What of things that only harm? Al-Qurtubi raises the objection himself: what lesson is there in scorpions and snakes? A person, he answers, may be reminded by the harmful things he sees of the punishments prepared in the Fire, and that becomes a cause of faith and of leaving sins, which is the greatest lesson. Ma'arif al-Qur'an answers differently: nothing in the world leaves people without some benefit, seen or unseen, and even poisonous or dangerous things do them some good.",
+            "bn": "তাহলে যেসব জিনিস শুধু ক্ষতিই করে? আপত্তিটা কুরতুবী নিজেই তোলেন: বিচ্ছু আর সাপে আবার কী শিক্ষা? তাঁর জবাব, কষ্টদায়ক জিনিস দেখে মানুষের মনে পড়তে পারে জাহান্নামে তৈরি রাখা শাস্তির কথা। তাতে সে ঈমান আনে, গুনাহ ছাড়ে, আর এটাই সবচেয়ে বড় শিক্ষা। মাআরিফুল কুরআনের জবাব অন্যরকম: দুনিয়ার কোনো কিছুই মানুষকে একেবারে উপকারহীন রাখে না, সে টের পাক বা না পাক। বিষাক্ত বা বিপজ্জনক জিনিসও তার কিছু না কিছু ভালো করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Created, So Is It Permitted?",
+          "bn": "সৃষ্টি হলেই কি হালাল?"
+        },
+        "p": [
+          {
+            "en": "A question of law grew out of this one clause. As-Sa'di finds in the verse evidence that things are by default permitted and pure, because the words come as the mention of a favour. He draws a limit from the same words: things were created for our benefit, so whatever is harmful falls outside, and the foul things with it; keeping us from them, he says, is part of completing the favour. Al-Qurtubi records others who argued from this verse, and from 45:13, that useful things are permitted until evidence of prohibition stands.",
+            "bn": "এই একটি কথা থেকেই উঠেছে ফিকহের এক প্রশ্ন। সা'দীর মতে এ আয়াত প্রমাণ করে, জিনিসপত্র মূলত হালাল ও পবিত্র, কারণ কথাটা এসেছে অনুগ্রহ মনে করিয়ে দিতে। সীমাটাও তিনি টানেন ওই কথা থেকেই। সবকিছু সৃষ্টি হয়েছে আমাদের উপকারের জন্য, তাই যা ক্ষতিকর তা এর বাইরে, নোংরা জিনিসও তার সঙ্গে বাইরে। এসব থেকে আমাদের দূরে রাখাও, তাঁর কথায়, অনুগ্রহ পূর্ণ করারই অংশ। কুরতুবী আরও কিছু আলিমের কথা আনেন, যাঁরা এ আয়াত ও ৪৫:১৩ থেকে দলীল নিয়েছেন: উপকারী জিনিস হালাল, যতক্ষণ না নিষেধের দলীল পাওয়া যায়।"
+          },
+          {
+            "en": "Al-Qurtubi himself rejects the reasoning they built on it, and quotes Ibn al-'Arabi: this report of Allah's power contains nothing that requires prohibition, permission or suspended judgement; it comes to point people to His oneness. Ma'arif al-Qur'an sets out the positions, that things are lawful until forbidden, that they are unlawful until a text allows them, and that neither side is taken. It then reports from al-Bahr al-Muhit that lakum only gives the reason, for your sake, so the verse proves neither.",
+            "bn": "কুরতুবী নিজে তাঁদের দাঁড় করানো যুক্তি মানেন না। তিনি ইবনুল আরাবীর কথা আনেন: আল্লাহর ক্ষমতার এই বিবরণে নিষেধ, অনুমতি বা মত স্থগিত রাখা, কোনোটাই জরুরি হয় না। এটি এসেছে মানুষকে তাঁর একত্বের দিকে পথ দেখাতে। মাআরিফুল কুরআন মতগুলো সাজিয়ে দেয়: নিষেধ না আসা পর্যন্ত জিনিস হালাল; কোনো দলীল অনুমতি না দেওয়া পর্যন্ত তা হালাল নয়; আর তৃতীয় দল কোনো পক্ষ নেয়নি। এরপর আল-বাহরুল মুহীত থেকে জানায়, লাকুম শুধু কারণটা বলে, তোমাদের খাতিরে। তাই আয়াতটি কোনো পক্ষেরই দলীল নয়।"
+          },
+          {
+            "en": "The scholars differed, and this article leaves the difference where they left it. Ma'arif al-Qur'an closes its discussion by saying that the ruling on a particular thing is given elsewhere in the Qur'an and the hadith, and that those rulings are to be followed. What it calls lawful and good to eat, and what it forbids, is treated at 2:168 and 2:172.",
+            "bn": "আলিমরা এখানে একমত হননি, আর এই লেখা মতভেদটাকে তাঁরা যেখানে রেখেছেন সেখানেই রাখে। মাআরিফুল কুরআন আলোচনা শেষ করে এই বলে: নির্দিষ্ট কোনো জিনিসের হুকুম দেওয়া আছে কুরআন ও হাদীসের অন্য জায়গায়, আর সেসব হুকুমই মেনে চলতে হবে। খাবারের বেলায় কুরআন কাকে হালাল ও পবিত্র বলেছে আর কী নিষেধ করেছে, তার আলোচনা আছে ২:১৬৮ ও ২:১৭২ আয়াতের প্রবন্ধে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Istawa, When Ila Follows",
+          "bn": "ইসতাওয়া, সঙ্গে যখন ইলা"
+        },
+        "p": [
+          {
+            "en": "Thumma istawa ila as-sama': then came the heaven's turn. How to gloss the verb is where the commentators differ, and this article reports their words without choosing among them. As-Sa'di sorts istawa by what comes after it. Alone, it means completion, as 28:14 says of Musa (AS) reaching full strength. With 'ala it means being high and rising, as in 7:54, of the Throne. With ila, as here, it means qasada, to intend: having created the earth, he explains, Allah intended the creation of the heavens.",
+            "bn": "সুম্মাসতাওয়া ইলাস সামা: এবার এলো আকাশের কথা। ক্রিয়াটির অর্থ কী, তা নিয়ে তাফসীরকারদের মধ্যে মতভেদ আছে। এই লেখা তাঁদের কথাগুলো জানায়, কোনোটা বেছে নেয় না। সা'দী ইসতাওয়া শব্দটিকে ভাগ করেন তার পরে কী আসে তা দেখে। একা এলে অর্থ পূর্ণতা, যেমন ২৮:১৪ আয়াতে মূসা (আঃ)-এর পূর্ণ শক্তিতে পৌঁছানোর কথা। সঙ্গে আলা এলে অর্থ উঁচু হওয়া, উপরে ওঠা, যেমন ৭:৫৪ আয়াতে আরশের কথা। আর ইলা এলে, যেমন এখানে, অর্থ কাসাদা, ইচ্ছা করা: যমীন সৃষ্টির পর আল্লাহ আসমান সৃষ্টির ইচ্ছা করলেন।"
+          },
+          {
+            "en": "Ibn Kathir reasons from the same small word. Istiwa' here, he says, carries the sense of intending and turning towards, because it is joined by ila; al-Muyassar also has qasada. Al-Baghawi gives three glosses in order. Ibn 'Abbas (RA) and most of the early commentators said: He rose to the heaven, irtafa'a. Ibn Kaysan, al-Farra' and a group of the grammarians said: He turned to creating the heaven, aqbala. And it is said: qasada, since He created the earth first and then set out to create the heaven.",
+            "bn": "ইবন কাসীর যুক্তি দেন ওই ছোট্ট শব্দ থেকেই। তিনি বলেন, এখানে ইসতিওয়ার ভেতরে ইচ্ছা করা ও অভিমুখী হওয়ার অর্থ আছে, কারণ এর সঙ্গে ইলা এসেছে। মুয়াসসারেও আছে কাসাদা। বাগাভী পরপর তিনটি অর্থ দেন। ইবন আব্বাস (রাঃ) ও সালাফের অধিকাংশ তাফসীরকার বলেছেন: তিনি আকাশের দিকে উঠলেন, ইরতাফাআ। ইবন কাইসান, ফাররা ও একদল ব্যাকরণবিদ বলেছেন: তিনি আকাশ সৃষ্টির দিকে মনোনিবেশ করলেন, আকবালা। আর বলা হয়: কাসাদা, কারণ তিনি আগে যমীন সৃষ্টি করেছেন, তারপর আকাশ সৃষ্টির দিকে গেছেন।"
+          },
+          {
+            "en": "At-Tabari lists several readings, among them turning towards it and 'amada, setting out for it, and reports from ar-Rabi' ibn Anas: He rose to the heaven. The sense he prefers is that He was high above them and rose, then ordered them by His power and created them seven heavens. Al-Qurtubi records qasada from Sufyan ibn 'Uyaynah and Ibn Kaysan and irtafa'a from Abu al-'Aliyah. The glosses on 41:11, where the heaven is called smoke, are in its own article.",
+            "bn": "তাবারী কয়েকটি পাঠ সাজিয়ে দেন। তার মধ্যে আছে আকাশের দিকে অভিমুখী হওয়া, আর আছে আমাদা, সেদিকে মনস্থ করা। রবী ইবন আনাস থেকে তিনি বর্ণনা করেন: তিনি আকাশের দিকে উঠলেন। তাঁর নিজের পছন্দের অর্থ: তিনি সেগুলোর উপর সমুন্নত হলেন ও উঠলেন, তারপর নিজ ক্ষমতায় সেগুলো পরিচালনা করলেন এবং সাতটি আসমান করে সৃষ্টি করলেন। কুরতুবী আনেন: সুফিয়ান ইবন উয়াইনা ও ইবন কাইসান থেকে কাসাদা, আবুল আলিয়া থেকে ইরতাফাআ। ৪১:১১ আয়াতে আকাশকে ধোঁয়া বলা হয়েছে; সেখানকার অর্থগুলো আছে ওই আয়াতের প্রবন্ধে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Garment Still in Thread",
+          "bn": "সুতা থাকতেই কাপড়ের নাম"
+        },
+        "p": [
+          {
+            "en": "Was there a heaven yet to speak of? At-Tabari takes up the question. The istiwa', he answers, was after Allah had created the heaven as smoke and before He made it seven, and he quotes 41:11. He also records another answer. The verse says to the heaven while there was no heaven, just as one man tells another, make this garment, when all he has with him is thread. The thing is named by what it is about to become.",
+            "bn": "তখন কি আকাশ ছিল, যে আয়াতে আকাশের কথা বলা হলো? প্রশ্নটা তাবারী তোলেন। তাঁর জবাব, ইসতিওয়া হয়েছে আকাশকে ধোঁয়া হিসেবে সৃষ্টির পরে, আর সাতটি আসমান করার আগে। দলীল হিসেবে তিনি ৪১:১১ আয়াত আনেন। আরেকটি জবাবও তিনি জানান। আকাশ না থাকতেই আয়াত বলেছে আকাশের দিকে, যেমন একজন আরেকজনকে বলে, এই কাপড়টা বানাও, অথচ তার হাতে আছে শুধু সুতা। জিনিসটা যা হতে চলেছে, সেই নামেই তাকে ডাকা হয়।"
+          },
+          {
+            "en": "The grammar raises a second question. As-sama' looks singular, yet the verse goes on fa-sawwahunna, and He set them right. At-Tabari takes sama' as a plural whose singular is samawah, as baqar, cattle, stands to baqarah, a cow; so it is sometimes masculine, as in 73:18. Some scholars of Arabic, he reports, held it to be one heaven that points to the rest. Ibn Kathir calls it a noun of kind. Al-Qurtubi allows both, a plural or a singular naming the kind.",
+            "bn": "ব্যাকরণ তোলে আরেক প্রশ্ন। আস-সামা দেখতে একবচন, অথচ আয়াত এরপর বলে ফাসাওয়াহুন্না, তিনি তাদের সুবিন্যস্ত করলেন। তাবারীর মতে সামা বহুবচন, এর একবচন সামাওয়াহ, যেমন বাকার মানে গরুর পাল আর বাকারাহ মানে একটি গরু। তাই শব্দটা কখনো কখনো পুংলিঙ্গেও আসে, যেমন ৭৩:১৮ আয়াতে। তিনি জানান, আরবি ভাষার কোনো কোনো পণ্ডিত একে একটি আকাশ ধরেন, যা বাকিগুলোর দিকে ইশারা করে। ইবন কাসীর একে বলেন জাতিবাচক নাম। কুরতুবী দুটোই সম্ভব মনে করেন: বহুবচন, অথবা জাতি বোঝানো একবচন।"
+          },
+          {
+            "en": "Taswiyah, at-Tabari says, is in Arabic speech to straighten a thing, put it right and make it smooth. So Allah prepared the heavens, created them, ordered them and set them upright as He willed. Al-Baghawi adds that He made them even, with no split or crack; al-Qurtubi, that He smoothed their surfaces or, it is said, made them equal; as-Sa'di, that He made them firm and perfected them. The verse gives their number as seven, and this article adds nothing to that from science. More on them is at 67:3 and 71:15.",
+            "bn": "তাবারী বলেন, আরবদের কথায় তাসবিয়া মানে কোনো কিছুকে সোজা করা, ঠিকঠাক করা, মসৃণ করে দেওয়া। অর্থাৎ আল্লাহ আসমানগুলোকে প্রস্তুত করলেন, সৃষ্টি করলেন, পরিচালনা করলেন আর নিজ ইচ্ছায় সুগঠিত করলেন। বাগাভী যোগ করেন, তিনি এগুলো সমান করে বানিয়েছেন, কোনো ফাটল বা চিড় নেই। কুরতুবী বলেন, তিনি এদের উপরিভাগ মসৃণ করেছেন, অথবা, বলা হয়, এদের সমান করেছেন। সা'দী বলেন, তিনি এদের মজবুত ও নিখুঁত করেছেন। আয়াত বলেছে আসমান সাতটি, বিজ্ঞান থেকে এতে এই লেখা কিছু যোগ করে না। আরও কথা আছে ৬৭:৩ ও ৭১:১৫ আয়াতের প্রবন্ধে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Came First, in Short",
+          "bn": "আগে কোনটা, সংক্ষেপে"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir takes the verse as showing that the earth was created before the heaven, and compares it to building, which starts with the lower part. Mujahid says the same in at-Tabari's chain. Ibn Kathir knows of no dispute on it among the scholars except what at-Tabari relayed from Qatadah, that the heaven came first. Al-Qurtubi finds a sound sense for that too: first the smoke of the heaven, then the earth, then the heaven, while still smoke, set right, then the earth spread out.",
+            "bn": "ইবন কাসীরের মতে এ আয়াত দেখায় যে যমীন সৃষ্টি হয়েছে আসমানের আগে। তিনি একে তুলনা করেন দালান তোলার সঙ্গে, যা শুরু হয় নিচের অংশ থেকে। তাবারীর সনদে মুজাহিদও একই কথা বলেন। ইবন কাসীর বলেন, এ নিয়ে আলিমদের মধ্যে কোনো মতভেদ তাঁর জানা নেই, শুধু তাবারী কাতাদা থেকে যা এনেছেন তা ছাড়া: আসমান আগে। কুরতুবী সে কথারও একটা সঠিক অর্থ খুঁজে পান। আগে আসমানের ধোঁয়া, তারপর যমীন, তারপর ধোঁয়া থাকতেই আসমানকে সুবিন্যস্ত করা, তারপর যমীন বিছিয়ে দেওয়া।"
+          },
+          {
+            "en": "What prompts the question is 79:30, where the earth is spread after the heaven is built. Through 'Ali ibn Abi Talhah, Ibn 'Abbas (RA) answers: Allah created the earth with its provisions before the heaven, without spreading it; then He made the seven heavens; then He spread the earth. Another view, which al-Qurtubi states and Ibn Kathir records, is that thumma here orders the telling and not the events. The fuller discussion, with the count of days, is in the article on 41:12.",
+            "bn": "প্রশ্নটা ওঠে ৭৯:৩০ আয়াত থেকে, যেখানে আসমান নির্মাণের পরে যমীন বিছানোর কথা। আলী ইবন আবি তালহার সূত্রে ইবন আব্বাস (রাঃ)-এর জবাব: আল্লাহ আসমানের আগে যমীন সৃষ্টি করেছেন তার খাদ্যসহ, কিন্তু তখনো বিছিয়ে দেননি। তারপর সাতটি আসমান করেছেন। তারপর যমীন বিছিয়েছেন। আরেকটি মত কুরতুবী নিজে বলেন, ইবন কাসীরও উল্লেখ করেন: এখানে সুম্মা ঘটনার ক্রম নয়, বলার ক্রম বোঝায়। দিনের হিসাবসহ বিস্তারিত আলোচনা আছে ৪১:১২ আয়াতের প্রবন্ধে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why the Verse Ends on Knowing",
+          "bn": "শেষ কথাটা কেন জানার"
+        },
+        "p": [
+          {
+            "en": "Wa huwa bi kulli shay'in 'alim: and He is Knowing of every thing. Why should a verse about making close on knowing? Ibn Kathir says His knowledge takes in all that He created, and quotes 67:14, does He who created not know? Al-Qurtubi quotes it too and argues: He is the Creator of every thing, so He must know every thing. As-Sa'di notes that the Qur'an often joins the two, because creating is the clearest evidence of His knowledge, wisdom and power.",
+            "bn": "ওয়া হুয়া বিকুল্লি শাইইন আলীম: আর তিনি সবকিছু জানেন। সৃষ্টির কথা বলা আয়াত জানার কথায় শেষ হয় কেন? ইবন কাসীর বলেন, তাঁর জ্ঞান তাঁর সব সৃষ্টিকে ঘিরে আছে। দলীল হিসেবে আনেন ৬৭:১৪ আয়াত: যিনি সৃষ্টি করেছেন তিনি কি জানেন না? কুরতুবীও আয়াতটি আনেন, আর যুক্তি দেন: তিনি সবকিছুর স্রষ্টা, তাই সবকিছু তাঁর জানা থাকতেই হবে। সা'দী খেয়াল করান, কুরআন প্রায়ই এ দুটিকে পাশাপাশি রাখে, কারণ সৃষ্টিই তাঁর জ্ঞান, হিকমত ও ক্ষমতার সবচেয়ে স্পষ্ট প্রমাণ।"
+          },
+          {
+            "en": "At-Tabari hears in it a warning to people who hide what they hold: the One who created you, and all that is on the earth for you, and the seven heavens with what they hold, misses nothing of what you show and what you hide in yourselves. From Ibn 'Abbas (RA) he reports a gloss on the name: the One who is complete in His knowledge. As-Sa'di quotes the words of 34:2 beside it: He knows what enters the earth and what comes out of it.",
+            "bn": "তাবারী এতে শোনেন এক সতর্কবাণী, তাদের জন্য যারা মনের কথা লুকায়: যিনি তোমাদের সৃষ্টি করেছেন, তোমাদের জন্য যমীনের সবকিছু সৃষ্টি করেছেন, আর সাতটি আসমান ও তার ভেতরের সবকিছু সুবিন্যস্ত করেছেন, তোমরা যা প্রকাশ করো আর মনে যা লুকাও তার কিছুই তাঁর অজানা নয়। নামটির একটি অর্থ তিনি ইবন আব্বাস (রাঃ) থেকে আনেন: যিনি নিজ জ্ঞানে পরিপূর্ণ। সা'দী পাশে রাখেন ৩৪:২ আয়াতের কথা: যমীনে যা প্রবেশ করে আর তা থেকে যা বের হয়, তিনি জানেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Served, So That You Serve",
+          "bn": "সব আপনার জন্য, আপনি কার জন্য"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi relays how those who weigh meanings read the clause: He created it for you so that you gain strength by it for obeying Him, not so that you turn it to disobeying Him. Abu 'Uthman said that He gave you all of it so that you see in it how wide His generosity is and rest in what He has guaranteed you in the life to come, for He began you with great favours before any deed. In Ma'arif al-Qur'an, Ibn 'Ata' says: the universe is to serve you, and you are to serve Allah.",
+            "bn": "অর্থ নিয়ে যাঁরা ভাবেন, তাঁদের পাঠ কুরতুবী এভাবে জানান: তিনি এসব তোমাদের জন্য সৃষ্টি করেছেন যাতে এর জোরে তোমরা তাঁর আনুগত্যে শক্তি পাও, তাঁর নাফরমানিতে লাগাও এ জন্য নয়। আবু উসমান বলেছেন, সবটাই তিনি তোমাকে দিয়েছেন যাতে এর মধ্যে তুমি তাঁর দানশীলতার বিস্তার দেখো, আর আখিরাতে তিনি যার জামিন হয়েছেন তাতে নিশ্চিন্ত হও। কোনো আমলের আগেই তো তিনি তোমাকে বড় বড় নেয়ামত দিয়ে শুরু করেছেন। মাআরিফুল কুরআনে ইবন আতা বলেন: জগৎ তোমার সেবার জন্য, আর তুমি আল্লাহর ইবাদতের জন্য।"
+          },
+          {
+            "en": "Al-Qurtubi also draws from it a lesson on giving. Fear of running short, he relays from the scholars he follows, comes from thinking ill of Allah, who created the earth and what is in it for the children of Adam. He cites 34:39, that He replaces what is spent, and a narration of Muslim (1029), which does not mention this verse. Asma' (RA), daughter of Abu Bakr, reported: \"The Messenger of Allah (ﷺ) said to me: Spend, and do not calculate, or otherwise Allah would also calculate in your case.\"",
+            "bn": "কুরতুবী এ থেকে দান নিয়েও একটি শিক্ষা টানেন। তিনি যে আলিমদের অনুসরণ করেন তাঁদের কথা: ফুরিয়ে যাওয়ার ভয় আসে আল্লাহ সম্পর্কে মন্দ ধারণা থেকে, অথচ তিনিই যমীন ও তার সবকিছু আদম-সন্তানের জন্য সৃষ্টি করেছেন। তিনি আনেন ৩৪:৩৯ আয়াত, খরচ করলে আল্লাহ তার বদলা দেন। আর আনেন মুসলিমের একটি হাদীস (১০২৯), যাতে এ আয়াতের উল্লেখ নেই। আবু বকরের মেয়ে আসমা (রাঃ) বলেন: \"আল্লাহর রাসূল ﷺ আমাকে বললেন: খরচ করো, হিসাব কষো না, নইলে আল্লাহও তোমার বেলায় হিসাব কষবেন।\""
+          },
+          {
+            "en": "So take one ordinary thing today, the salt on the table or the cloth on your back, and say the verse's words over it: He created for you. Then ask what it shows you of Him, and whether you are using it in obeying Him. If part of it can be given away, give it uncounted.",
+            "bn": "তাই আজ একটা সাধারণ জিনিস হাতে নিন, টেবিলের লবণ কিংবা গায়ের কাপড়, আর তার উপর আয়াতের কথাটা বলুন: তিনি তোমাদের জন্য সৃষ্টি করেছেন। তারপর নিজেকে জিজ্ঞেস করুন, এটা তাঁর সম্পর্কে আমাকে কী দেখায়, আর আমি কি এটা তাঁর আনুগত্যে কাজে লাগাচ্ছি? এর কিছু অংশ দিয়ে দেওয়া গেলে না গুনেই দিয়ে দিন।"
+          }
+        ]
+      }
+    ]
+  },
   "2:30-33": {
     "sections": [
       {

@@ -58673,6 +58673,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Keep walking towards Allah when the way looks dark as well as when it shines, and use the hearing and sight He has left you while you still have them.",
     "lessonBn": "পথ আলোকিত হোক বা অন্ধকার, আল্লাহর দিকে হাঁটা থামাবেন না। তিনি যে শোনার ও দেখার শক্তি আপনার কাছে রেখেছেন, থাকতেই তা কাজে লাগান।"
+  },
+  "2:29": {
+    "reflectionEn": "Look around the place where you are sitting. The wood, the salt, the cotton, the water in the glass: the verse says all of it was made, and it says for whom. For you. A few words later the same sentence leaves the ground and speaks of seven heavens set right, and it closes with a knowledge that misses nothing. So the gift has two ends. It was made for you, and the One who made it knows what you do with it. I own very little that I did not first receive. Do I treat the earth as a prize I won, or as something placed in my hands, to be used well, shared without fear, and read as a sign of the Giver?",
+    "reflectionBn": "যেখানে বসে আছেন, চারপাশে একবার তাকান। কাঠ, লবণ, সুতি কাপড়, গ্লাসের পানি। আয়াত বলছে, এর সবই সৃষ্টি করা, আর বলে দিচ্ছে কার জন্য। আপনার জন্য। কয়েক শব্দ পরেই বাক্যটা মাটি ছেড়ে উঠে যায় সাত আসমানের কথায়, আর শেষ হয় এমন এক জ্ঞানে, যার কাছে কিছুই বাদ পড়ে না। দানটার তাই দুটো দিক। এটা বানানো হয়েছে আপনার জন্য, আর যিনি বানিয়েছেন তিনি জানেন এ নিয়ে আপনি কী করছেন। আমার হাতে এমন জিনিস খুব কমই আছে, যা আগে কারও কাছ থেকে পাইনি। পৃথিবীটাকে কি আমি নিজের জেতা পুরস্কার ভাবি? নাকি ভাবি হাতে তুলে দেওয়া নেয়ামত, যা ভালো কাজে লাগাতে হয়, নির্ভয়ে ভাগ করে নিতে হয়, আর যার ভেতরে দাতার নিদর্শন পড়তে হয়?",
+    "pointsEn": [
+      "Which ordinary thing served me today without my once connecting it to the words \"for you\"?",
+      "Where am I using something He made for me in a way that disobeys Him?",
+      "What am I holding back from giving because I am afraid it will not be replaced?",
+      "When I look up at the sky, do my thoughts stop there, or do they go on to its Maker?",
+      "If He knows what I do with every gift, what would I put right before tonight?"
+    ],
+    "pointsBn": [
+      "আজ কোন সাধারণ জিনিসটা আমার কাজে লেগেছে, অথচ 'তোমাদের জন্য' কথাটা একবারও মনে আসেনি?",
+      "তিনি আমার জন্য যা বানিয়েছেন, তার কোনটা আমি তাঁরই নাফরমানিতে খরচ করছি?",
+      "ফুরিয়ে গেলে আর পাব না, এই ভয়ে কোন জিনিসটা দান করতে গিয়ে হাত গুটিয়ে নিচ্ছি?",
+      "আকাশের দিকে তাকালে আমার ভাবনা কি আকাশেই থেমে যায়, নাকি তার স্রষ্টা পর্যন্ত পৌঁছায়?",
+      "প্রতিটি নেয়ামত নিয়ে আমি কী করি তা যদি তিনি জানেন, তবে আজ রাতের আগেই কোনটা শুধরে নেব?"
+    ],
+    "lessonEn": "What the earth holds was made for you: let it lead you to its Maker, use it in obedience, and give from it without fear of running short.",
+    "lessonBn": "পৃথিবীর যা কিছু আছে আপনার জন্যই বানানো: তা দেখে স্রষ্টাকে চিনুন, তাঁর আনুগত্যে কাজে লাগান, আর ফুরিয়ে যাওয়ার ভয় না করে তা থেকে দান করুন।"
   }
 };
 
