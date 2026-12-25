@@ -315,6 +315,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "12:4": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Son Speaks First",
+          "bn": "প্রথম কথা এক ছেলের"
+        },
+        "p": [
+          {
+            "en": "Idh qala Yusufu li-abihi ya abati: when Yusuf said to his father, O my father. Until now the surah has spoken about itself. 12:1 calls its verses those of the clear Book, 12:2 names its language, and 12:3 promises the best of stories. Now, in fifteen Arabic words, the story begins, and its first voice is a son's, speaking to his father. No place is named, no date and no reason.",
+            "bn": "ইয কালা ইউসুফু লি-আবীহি ইয়া আবাতি: যখন ইউসুফ তাঁর বাবাকে বললেন, হে আমার বাবা। এতক্ষণ সূরাটি নিজের কথাই বলছিল। ১২:১ আয়াত বলেছে, এগুলো সুস্পষ্ট কিতাবের আয়াত। ১২:২ বলেছে এর ভাষার কথা, আর ১২:৩ কথা দিয়েছে সর্বোত্তম কাহিনির। এবার আরবি পনেরো শব্দে কাহিনি শুরু হয়। তার প্রথম কণ্ঠ এক ছেলের, কথা বলছেন বাবার সঙ্গে। কোথায়, কবে, কেন, কিছুই বলা হয়নি।"
+          },
+          {
+            "en": "The small word idh, when, has to hang on something, and the commentators hang it in two places. At-Tabari joins it to 12:3: you were unaware, O Muhammad, of the news of Yusuf, when he said to his father. Al-Qurtubi supplies a verb: mention to them the time when Yusuf spoke. Ibn Kathir, al-Baghawi and the Muyassar read it that way too. The first looks back to news the Prophet ﷺ had not yet been given; the second looks to the people he will tell.",
+            "bn": "'ইয' মানে যখন। ছোট এই শব্দটিকে কোনো কিছুর সঙ্গে জুড়তে হয়, আর মুফাসসিররা জুড়েছেন দুটি জায়গায়। তাবারী জোড়েন ১২:৩ আয়াতের সঙ্গে: হে মুহাম্মাদ, ইউসুফের খবর আপনার জানা ছিল না, যখন তিনি তাঁর বাবাকে বলেছিলেন। কুরতুবী ধরেন একটি উহ্য ক্রিয়া: তাদের কাছে সেই সময়ের কথা বলুন, যখন ইউসুফ বলেছিলেন। ইবন কাসীর, বাগাভী ও মুয়াসসারও এভাবেই পড়েন। প্রথম পাঠ ফিরে তাকায় এমন এক খবরের দিকে, যা নবী ﷺ-কে তখনো জানানো হয়নি। দ্বিতীয়টি তাকায় সেই মানুষদের দিকে, যাদের তিনি তা শোনাবেন।"
+          },
+          {
+            "en": "The verse does not name the father; the commentators do: Ya'qub, son of Ishaq, son of Ibrahim (AS). Ibn Kathir and al-Baghawi bring here the Prophet's ﷺ saying that counts four noble generations (al-Bukhari 3390), quoted in the reflection on 29:27. Ibn Kathir adds another (al-Bukhari 3353), on who is the most honourable of people, quoted at 19:49. Both honour the family; neither speaks of the dream. The call ya abati, O my father, is explained at 19:43 and 19:44.",
+            "bn": "আয়াতে বাবার নাম নেই, মুফাসসিররা নামটি বলে দেন: ইয়াকুব (আঃ), ইসহাকের ছেলে, ইবরাহীমের নাতি। ইবন কাসীর ও বাগাভী এখানে নবী ﷺ-এর সেই হাদিস আনেন, যাতে চারটি প্রজন্মের মর্যাদার কথা আছে (বুখারী ৩৩৯০)। তার ভাষ্য আছে ২৯:২৭ আয়াতের আলোচনায়। সবচেয়ে সম্মানিত মানুষ কে, সে বিষয়ে আরেকটি হাদিসও ইবন কাসীর আনেন (বুখারী ৩৩৫৩)। সেটি আছে ১৯:৪৯ আয়াতের আলোচনায়। দুটিই পরিবারটির সম্মানের কথা, স্বপ্নের নয়। 'ইয়া আবাতি', হে আমার বাবা, এই ডাকের ব্যাখ্যা আছে ১৯:৪৩ ও ১৯:৪৪ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seen While He Slept",
+          "bn": "ঘুমের মধ্যে যা দেখা"
+        },
+        "p": [
+          {
+            "en": "Inni ra'aytu: I saw. The verse does not add in sleep; at-Tabari supplies it, I saw in my sleep eleven stars, and so does the Muyassar. The next verse removes any doubt, for there his father calls it ru'yaka, your dream (12:5). Kawkab, al-Baghawi says, is a star among the stars of the sky. So the sight can be pictured: eleven stars, then the sun and the moon, the lights people raise their heads to see, all bowed low before him.",
+            "bn": "ইন্নী রাআইতু: আমি দেখেছি। ঘুমের কথাটা আয়াতে আলাদা করে নেই। তাবারী তা যোগ করে দেন, আমি ঘুমের মধ্যে ১১টি তারা দেখেছি। মুয়াসসারও তা-ই করে। পরের আয়াতে আর সন্দেহ থাকে না, সেখানে বাবা একে বলেন রু'ইয়াকা, তোমার স্বপ্ন (১২:৫)। বাগাভীর ভাষায়, কাওকাব মানে আকাশের তারাগুলোর একটি। দৃশ্যটা তাই চোখে ভাসে: ১১টি তারা, তারপর সূর্য ও চাঁদ। যেসব আলো মানুষ মাথা তুলে দেখে, সেগুলোই নত হয়ে আছে তাঁর সামনে।"
+          },
+          {
+            "en": "At-Tabari then notes that it is said the dreams of the prophets were revelation, and gives it from Ibn 'Abbas (RA) by two chains on this very verse. Ibn Kathir has it from him too. These are a Companion's words, not a saying raised to the Prophet ﷺ; the same principle from 'Ubayd ibn 'Umayr is discussed at 37:102. It is said of prophets. No one else's dream carries that weight, and this verse does not turn our own dreams into messages or promises.",
+            "bn": "তাবারী এরপর উল্লেখ করেন, বলা হয়েছে নবীদের স্বপ্ন ছিল ওহি। এ আয়াত প্রসঙ্গেই কথাটি তিনি ইবন আব্বাস (রাঃ) থেকে দুটি সনদে আনেন। ইবন কাসীরও তাঁর থেকে একই কথা আনেন। কথাটি একজন সাহাবীর, নবী ﷺ-এর বাণী হিসেবে বর্ণিত নয়। একই নীতি উবাইদ ইবন উমাইরের মুখে এসেছে ৩৭:১০২ আয়াতের আলোচনায়। কথাটি নবীদের নিয়ে। আর কারও স্বপ্নের সে ওজন নেই। এ আয়াত আমাদের স্বপ্নকে আসমানি বার্তা বা প্রতিশ্রুতি বানিয়ে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "I Saw, Then I Saw Them",
+          "bn": "দেখেছি, আবার বলছি দেখেছি"
+        },
+        "p": [
+          {
+            "en": "The sentence says its verb twice: ra'aytu, I saw, then ra'aytuhum, I saw them. At-Tabari explains the second as emphasis by repetition, as an Arab says, I spoke to your brother, I spoke to him. Al-Qurtubi says it in a single word, tawkid. Read this way, the first verb brings the stars, the sun and the moon into view, and the second gathers them all to say what they were doing.",
+            "bn": "বাক্যটিতে দেখার ক্রিয়া এসেছে দুবার: রাআইতু, আমি দেখেছি, তারপর রাআইতুহুম, আমি তাদের দেখেছি। তাবারীর ব্যাখ্যা, ক্রিয়াটি আবার বলে জোর দেওয়া হয়েছে। আরবরা যেমন বলে: তোমার ভাইয়ের সঙ্গে কথা বলেছি, তার সঙ্গে কথা বলেছি। কুরতুবী তা বলেন এক শব্দে, তাওকীদ। এভাবে পড়লে প্রথম ক্রিয়ায় চোখের সামনে আসে তারা, সূর্য ও চাঁদ। দ্বিতীয়টি তাদের সবাইকে একসঙ্গে ধরে জানায়, তারা কী করছিল।"
+          },
+          {
+            "en": "Li sajidin, prostrating to me, ends on a plural which, at-Tabari says, marks human beings, jinn and angels; stars, sun and moon ordinarily take another form. His answer is that prostration is the act of such beings, so whatever does it is spoken of in their form, as the ants are addressed in 27:18. Al-Baghawi cites the same verse and speaks of those who reason, and al-Qurtubi has that from al-Khalil and Sibawayh. The reflections on 21:33 and 41:11 meet this usage too, and compare our verse.",
+            "bn": "'লী সাজিদীন', আমাকে সাজদা করছে। তাবারী বলেন, শব্দটির এই বহুবচন মানুষ, জিন ও ফেরেশতাদের চিহ্ন। তারা, সূর্য ও চাঁদের জন্য সাধারণত আসে অন্য রূপ। তাঁর জবাব, সাজদা এমন সত্তাদেরই কাজ। তাই সে কাজ যে-ই করুক, তার কথা বলা হয় তাদের রূপে, যেমন ২৭:১৮ আয়াতে পিঁপড়াদের ডাকা হয়েছে। বাগাভী একই আয়াত আনেন, আর বলেন বুদ্ধিসম্পন্নদের কথা। কুরতুবী সে কথা আনেন খলীল ও সীবাওয়াইহ থেকে। ২১:৩৩ ও ৪১:১১ আয়াতের আলোচনায়ও এই রীতির কথা আছে, আর সেখানে তুলনায় এসেছে আমাদের এই আয়াত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Eleven Brothers as Stars",
+          "bn": "তারার রূপে এগারো ভাই"
+        },
+        "p": [
+          {
+            "en": "Who were they? On the stars the commentators read here agree. At-Tabari carries it from Qatada, ad-Dahhak, Ibn Jurayj and Ibn Zayd: his brothers. Ibn Kathir names Ibn 'Abbas (RA) too, and says the brothers were eleven men. Al-Baghawi explains the likeness: people sought light from them as they seek it from the stars. The surah will soon tell how these brothers wronged him, yet in his dream they are lights. This verse accuses no one, and it licenses nothing against any brother, family or person today.",
+            "bn": "এরা কারা? তারাগুলোর ব্যাপারে এখানে দেখা তাফসীরগুলো একমত। তাবারী কাতাদা, দাহহাক, ইবন জুরাইজ ও ইবন যায়দ থেকে আনেন: তাঁর ভাইয়েরা। ইবন কাসীর ইবন আব্বাস (রাঃ)-এর নামও নেন, আর বলেন, ভাইয়েরা ছিলেন ১১ জন। মিলটা কোথায়, বাগাভী তা বলেন: মানুষ তাঁদের কাছে আলো খুঁজত, যেমন খোঁজে তারার কাছে। এই ভাইয়েরা কীভাবে তাঁর উপর জুলুম করেছিলেন, সূরা একটু পরেই তা বলবে। অথচ স্বপ্নে তাঁরা আলো। এ আয়াতে কারও বিরুদ্ধে অভিযোগ নেই, আর আজকের কোনো ভাই, পরিবার বা মানুষের বিরুদ্ধে কিছু করার অনুমতিও নেই।"
+          },
+          {
+            "en": "On the sun and the moon the reports part. In at-Tabari, Qatada and ad-Dahhak say only: his two parents. Ibn Jurayj says the sun is his mother and the moon his father; al-Baghawi gives his reason, that the sun is feminine in Arabic and the moon masculine. Al-Qurtubi has the same from Ibn 'Abbas and Qatada, and as-Sa'di gives it as Ya'qub's (AS) own reading. Al-Baghawi also has the reverse from Qatada: the sun his father, the moon his mother. The question is left open here.",
+            "bn": "সূর্য আর চাঁদের বেলায় বর্ণনাগুলো আলাদা। তাবারীর কিতাবে কাতাদা ও দাহহাক শুধু বলেন, তাঁর মা-বাবা দুজন। ইবন জুরাইজ বলেন, সূর্য তাঁর মা আর চাঁদ তাঁর বাবা। কারণটা জানান বাগাভী: আরবিতে সূর্য শব্দটি স্ত্রীলিঙ্গ, চাঁদ পুংলিঙ্গ। কুরতুবী ইবন আব্বাস ও কাতাদা থেকে একই কথা আনেন, আর সা'দী একে বলেন ইয়াকুব (আঃ)-এর নিজের ব্যাখ্যা। বাগাভী আবার কাতাদা থেকে উল্টোটাও আনেন: সূর্য বাবা, চাঁদ মা। প্রশ্নটি এখানে খোলা থাকল।"
+          },
+          {
+            "en": "Some reports put a maternal aunt in the mother's place, on the view that his mother had died. At-Tabari mentions one from Ibn 'Abbas, says it came by a route that is not praised, and adds that he disliked citing it. The question of mother or aunt is laid out at 12:99, and nothing here depends on it. All these readings stay inside one household. Whichever light is whose, the dream concerns his own family, and he brings it to his own father.",
+            "bn": "কিছু বর্ণনায় মায়ের জায়গায় আসেন খালা, কারণ সেই মতে মা তখন বেঁচে নেই। ইবন আব্বাসের নামে আসা এমন একটি বর্ণনার কথা তাবারী বলেন। সঙ্গে জানান, এর সূত্র প্রশংসনীয় নয়, তাই তা উল্লেখ করা তাঁর অপছন্দ। মা না খালা, সে আলোচনা পুরোটা আছে ১২:৯৯ আয়াতে, এখানে তার উপর কিছু নির্ভর করে না। সব ব্যাখ্যাই থাকে এক পরিবারের ভেতরে। কোন আলো কার, তা যা-ই হোক, স্বপ্নটা তাঁর আপনজনদের নিয়ে, আর তিনি তা বলছেন নিজের বাবাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Complete As Allah Told It",
+          "bn": "আল্লাহ যেভাবে বলেছেন, সেভাবেই পূর্ণ"
+        },
+        "p": [
+          {
+            "en": "A report attributed to the Prophet ﷺ, found in at-Tabari, al-Qurtubi and Ibn Kathir, gives names for the eleven stars. Ibn Kathir says that al-Hakam ibn Zuhayr is alone in narrating it, that the imams weakened him, and that most of them abandoned him. So only its subject is mentioned here. The names are not repeated, and nothing in this reflection rests on them.",
+            "bn": "নবী ﷺ-এর নামে একটি বর্ণনা আছে তাবারী, কুরতুবী ও ইবন কাসীরের কিতাবে, যাতে ১১টি তারার নাম দেওয়া হয়েছে। ইবন কাসীর বলেন, হাকাম ইবন যুহাইর একাই এটি বর্ণনা করেছেন। ইমামরা তাঁকে দুর্বল বলেছেন, আর বেশিরভাগই তাঁকে বর্জন করেছেন। তাই এখানে শুধু বিষয়টুকু বলা হলো। নামগুলো দেওয়া হলো না, আর এ লেখার কিছুই সেগুলোর উপর দাঁড়িয়ে নেই।"
+          },
+          {
+            "en": "As-Sa'di opens his comment here with the principle behind that restraint. Allah said He tells His Messenger the best of stories in this Book, then told this story at length, so it is known to be complete, whole and beautiful. Whoever would complete or adorn it with Isra'iliyyat that have no known chain or transmitter, most of them false in his judgement, sets himself to correct Allah. The servant should understand what Allah has told, he says, and leave whatever else is not transmitted from the Prophet ﷺ.",
+            "bn": "সা'দী এ আয়াতের আলোচনা শুরুই করেন এই সংযমের মূলনীতি দিয়ে। আল্লাহ বলেছেন, এই কিতাবে তিনি তাঁর রাসূলকে সর্বোত্তম কাহিনি শোনান। তারপর এ কাহিনি তিনি বিস্তারিত বলেছেন। তাতেই বোঝা যায়, এটি সম্পূর্ণ, পরিপূর্ণ ও সুন্দর। যেসব ইসরাঈলী বর্ণনার সনদ বা বর্ণনাকারীর খোঁজ নেই, আর তাঁর মতে যার বেশিরভাগই মিথ্যা, তা দিয়ে কেউ একে পূর্ণ করতে বা সাজাতে চাইলে সে যেন আল্লাহর কথার উপর সংশোধনী আনতে বসে। বান্দার কাজ আল্লাহ যা শুনিয়েছেন তা বোঝা, আর এর বাইরে যা নবী ﷺ থেকে বর্ণিত নয় তা ছেড়ে দেওয়া।"
+          },
+          {
+            "en": "The verse shows how much can go unsaid. Al-Baghawi writes that Yusuf (AS) was twelve when he saw this, and adds a particular night under the words it is said, with no source for either in this passage. The Qur'an gives neither age nor night. It gives the father's answer in 12:5, ya bunayya, my dear son, and that is enough to hear the tenderness between them. On as-Sa'di's principle, what Allah left out is not a gap for us to fill.",
+            "bn": "কত কিছু না বলেও কাহিনি বলা যায়, আয়াতটি তা দেখায়। বাগাভী লিখেছেন, এ স্বপ্ন দেখার সময় ইউসুফ (আঃ)-এর বয়স ছিল ১২ বছর। 'বলা হয়' বলে তিনি একটি বিশেষ রাতের কথাও জুড়েছেন। এ অংশে কোনোটিরই সূত্র তিনি দেননি। কুরআন বয়সও বলেনি, রাতও বলেনি। কুরআন দিয়েছে ১২:৫ আয়াতে বাবার জবাব, ইয়া বুনাইয়া, আমার আদরের ছেলে। দুজনের মাঝের মায়াটুকু শোনার জন্য তা-ই যথেষ্ট। সা'দীর নীতি ধরলে, আল্লাহ যা বলেননি তা এমন কোনো ফাঁক নয়, যা আমাদের ভরতে হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kindness Sent Ahead",
+          "bn": "আগেই পাঠানো দয়া"
+        },
+        "p": [
+          {
+            "en": "Why show him this so early? The Muyassar answers that the dream was bushra, glad tidings of the high rank Yusuf (AS) would reach in this world and the next. As-Sa'di uses another word, muqaddima, a prelude to the elevation he reached in this world and the Hereafter. Glad tidings point to the end of the road. A prelude also has to do with the road itself, and that is where as-Sa'di turns next.",
+            "bn": "এত আগে তাঁকে এ দৃশ্য দেখানো হলো কেন? মুয়াসসারের জবাব, স্বপ্নটি ছিল বুশরা, সুসংবাদ। দুনিয়া ও আখিরাতে ইউসুফ (আঃ) যে উঁচু মর্যাদায় পৌঁছবেন, তারই সুসংবাদ। সা'দী ব্যবহার করেন আরেকটি শব্দ, মুকাদ্দিমা, অর্থাৎ সূচনা। দুনিয়া ও আখিরাতে তিনি যে উচ্চতায় পৌঁছেছিলেন, এ স্বপ্ন তার সূচনা। সুসংবাদ দেখায় পথের শেষটা। সূচনার সম্পর্ক পথটার সঙ্গেও, আর সা'দী এরপর সেদিকেই যান।"
+          },
+          {
+            "en": "He draws a general rule from the dream. When Allah wills one of the great matters, He sends a prelude before it, \"to prepare the way for it, to ease its course, and to ready the servant for the hardships that come upon him, out of gentleness to His servant and kindness to him\" (our translation). The rule does not say the hardships will be lifted. They come, and the servant has been made ready. The gentleness is in what arrives first.",
+            "bn": "স্বপ্নটি থেকে তিনি একটি সাধারণ নিয়ম বের করেন। আল্লাহ যখন বড় কোনো বিষয়ের ইচ্ছা করেন, তার আগে একটি সূচনা পাঠান, \"তার পথ তৈরি করতে, তার কাজ সহজ করতে, আর বান্দার উপর যে কষ্ট আসে তার জন্য প্রস্তুত করতে, নিজের বান্দার প্রতি কোমলতা ও অনুগ্রহ হিসেবে\" (আমাদের অনুবাদ)। কষ্ট তুলে নেওয়া হবে, এমন কথা নিয়মটিতে নেই। কষ্ট আসে, তবে বান্দাকে আগেই তৈরি করা হয়। কোমলতা সেখানেই, যা আগে এসে পৌঁছায়।"
+          },
+          {
+            "en": "Read on with that rule and the surah fills it in. After this verse come the pit in 12:15, the sale for a few dirhams in 12:20, and the prison of 12:35 and 12:42, where he stays several years. At the pit, too, a word reaches him early: Allah inspires to him that he will one day tell them of this deed. Then he is established in the land (12:56), and in 12:100 he says his Lord has made the dream true. Our verse mentions none of these troubles.",
+            "bn": "এই নিয়ম মাথায় রেখে সামনে পড়লে সূরা নিজেই তার ছবি এঁকে দেয়। এ আয়াতের পর আসে ১২:১৫ আয়াতের কূপ, ১২:২০ আয়াতে কয়েক দিরহামে বিক্রি, আর ১২:৩৫ ও ১২:৪২ আয়াতের কারাগার, যেখানে তাঁর কেটে যায় কয়েক বছর। কূপের সময়ও একটি কথা আগেভাগে আসে: আল্লাহ তাঁকে ওহি করে জানান, একদিন তিনি ভাইদের তাদের এ কাজের কথা বলবেন। তারপর দেশে তাঁর প্রতিষ্ঠা (১২:৫৬), আর ১২:১০০ আয়াতে তাঁর কথা, আমার রব স্বপ্নটি সত্য করেছেন। আমাদের আয়াতে এসব কষ্টের একটিরও উল্লেখ নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Road to That Rank",
+          "bn": "সেই মর্যাদায় পৌঁছার পথ"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di says Ya'qub (AS) understood from the dream that Yusuf's circumstances would change until they humbled themselves before him and prostrated in honour and esteem. That, he adds, happens only through causes that go before it: Allah's choosing him, the completing of His favour on him through knowledge and action, and his establishment in the land. On this reading the high ending of the dream is not reached in a single leap.",
+            "bn": "সা'দী বলেন, স্বপ্নটি থেকে ইয়াকুব (আঃ) বুঝেছিলেন, ইউসুফের অবস্থা বদলাতে থাকবে। শেষে এমন সময় আসবে, যখন তাঁরা তাঁর সামনে নত হবেন, সম্মান ও মর্যাদা দিয়ে সাজদা করবেন। আর তা হয় আগে আসা কিছু কারণের ভেতর দিয়েই। আল্লাহ তাঁকে বেছে নেবেন, ইলম ও আমল দিয়ে তাঁর উপর নিয়ামত পূর্ণ করবেন, দেশে তাঁকে প্রতিষ্ঠিত করবেন। এভাবে পড়লে স্বপ্নের উঁচু শেষটা এক লাফে পাওয়া কিছু নয়।"
+          },
+          {
+            "en": "He closes with a line that is easy to miss: this favour would take in the house of Ya'qub, who prostrated to him and became his followers in it. So the dream does not raise one brother by lowering the rest. What lifts him reaches them as well. What that prostration was belongs to 12:100. The reflection on 12:101 sets out the readings, and with them Ma'arif al-Qur'an's statement that in the Shari'ah of the Prophet ﷺ prostrating to anyone other than Allah is haram.",
+            "bn": "শেষে তিনি এমন একটি কথা বলেন, যা সহজেই চোখ এড়ায়। এই নিয়ামত ইয়াকুবের পরিবারকেও ঘিরে নেবে, যাঁরা তাঁকে সাজদা করেছিলেন আর এতে তাঁর অনুসারী হয়েছিলেন। স্বপ্নটা তাই অন্যদের নামিয়ে এক ভাইকে ওঠানোর নয়। যা তাঁকে উঁচু করে, তা তাঁদের কাছেও পৌঁছায়। সেই সাজদা কেমন ছিল, সে আলোচনা ১২:১০০ আয়াতের। ১২:১০১ আয়াতের আলোচনায় মতগুলো আছে, সঙ্গে আছে মাআরিফুল কুরআনের কথাটিও: নবী ﷺ-এর শরীয়তে আল্লাহ ছাড়া কাউকে সাজদা করা হারাম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Telling Only What Was Seen",
+          "bn": "যতটুকু দেখা, ততটুকু বলা"
+        },
+        "p": [
+          {
+            "en": "There is a manner of speech here worth learning. Yusuf (AS) says what he saw, repeats it, and stops. The verse records no claim built on it and no comparison with his brothers. Our own accounts usually go wrong in what we add: a motive we guessed, a meaning we preferred, a detail that made the story better. Say what you saw, and only as much as you saw.",
+            "bn": "এ আয়াতে কথা বলার একটা আদব আছে, শেখার মতো। ইউসুফ (আঃ) যা দেখেছেন তা বলেন, আবার বলেন, তারপর থামেন। এর উপর ভর করে কোনো দাবি কিংবা ভাইদের সঙ্গে তুলনা আয়াতে নেই। আমাদের কথায় গোলমাল বাধে সাধারণত বাড়তি অংশে: আন্দাজ করা উদ্দেশ্য, পছন্দের অর্থ, গল্প জমানোর জন্য জোড়া খুঁটিনাটি। যা দেখেছেন তা-ই বলুন, যতটুকু দেখেছেন ততটুকুই।"
+          },
+          {
+            "en": "The rule about preludes can be lived without dreams. A friend met before an illness, a skill learned a year before it was needed, a habit of prayer built in an easy season: a believer can look back and thank Allah for these as kindness that came early. That is a way of giving thanks, not of reading the future. A good sign does not mean no hardship will come, and a hard day does not mean Allah has left us. In this story the brightest sight came before the pit.",
+            "bn": "সূচনার নিয়মটি স্বপ্ন ছাড়াও জীবনে কাজে লাগে। অসুখের আগে পাওয়া একজন বন্ধু, দরকারের এক বছর আগে শেখা কোনো কাজ, সহজ সময়ে গড়ে ওঠা নামাজের অভ্যাস। মুমিন পেছনে তাকিয়ে এগুলোর জন্য আল্লাহর শুকরিয়া করতে পারে, আগেভাগে আসা দয়া হিসেবে। এ হলো শুকরিয়ার পথ, ভবিষ্যৎ জানার কৌশল নয়। ভালো কিছু দেখা মানে এ নয় যে কষ্ট আর আসবে না। কঠিন দিন মানেও এ নয় যে আল্লাহ আমাদের ছেড়ে দিয়েছেন। এ কাহিনিতে সবচেয়ে উজ্জ্বল দৃশ্যটি এসেছিল কূপের আগে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asking for Gentleness Beforehand",
+          "bn": "কষ্টের আগেই কোমলতা চাওয়া"
+        },
+        "p": [
+          {
+            "en": "Apart from the report left aside above, the commentaries read here bring two hadiths, both on the family's honour, and no supplication. Yusuf's (AS) own prayer comes at 12:101. So this is a plain prayer, not a narration: O Allah, be gentle with us before hardship and within it. Make us ready for what You have decreed, and make it easy. Complete Your favour on us and our families. Let us speak truly of what we have seen, and leave to You what we do not yet understand.",
+            "bn": "উপরে যে বর্ণনা একপাশে রাখা হলো, তা বাদে এখানে দেখা তাফসীরগুলো আনে দুটি হাদিস। দুটিই পরিবারটির সম্মান নিয়ে, কোনো দোয়া নয়। ইউসুফ (আঃ)-এর নিজের দোয়া আছে ১২:১০১ আয়াতে। তাই এটি সাদামাটা একটি দোয়া, হাদিস নয়: হে আল্লাহ, কষ্টের আগে ও কষ্টের ভেতরে আমাদের প্রতি কোমল হোন। আপনার ফয়সালার জন্য আমাদের প্রস্তুত করুন, তা সহজ করে দিন। আমাদের ও আমাদের পরিবারের উপর আপনার নিয়ামত পূর্ণ করুন। যা দেখেছি তা সত্য করে বলার তাওফিক দিন, আর যা এখনো বুঝি না তা আপনার উপর ছেড়ে দিতে শেখান।"
+          },
+          {
+            "en": "Some questions to keep. Which kindness of Allah reached me before a difficulty, and have I thanked Him for its timing? When I repeat an event, where does what I saw stop and what I assumed begin? Is there someone in my family I no longer see as a light? What is still unexplained in my life that I could leave with my Lord for now?",
+            "bn": "সঙ্গে রাখার মতো কিছু প্রশ্ন। কষ্ট আসার আগে আল্লাহর কোন দয়া আমার কাছে পৌঁছেছিল, আর ঠিক সময়ে আসার জন্য কি তাঁর শুকরিয়া করেছি? কোনো ঘটনা বলার সময় আমার দেখা কোথায় শেষ হয়, আন্দাজ কোথায় শুরু? পরিবারে এমন কেউ কি আছে, যাকে আমি আর আলো হিসেবে দেখি না? আমার জীবনের কোন বিষয়টি এখনো বোঝা যায়নি, যা আপাতত আমার রবের উপর ছেড়ে দিতে পারি?"
+          }
+        ]
+      }
+    ]
+  },
   "12:5-6": {
     "sections": [
       {

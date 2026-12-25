@@ -62713,6 +62713,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Recite with love even what you cannot explain, call a report a report, and rest your heart on what Allah has said plainly about Himself.",
     "lessonBn": "যা বুঝিয়ে বলতে পারেন না, তাও ভালোবেসে তিলাওয়াত করুন। বর্ণনাকে বর্ণনাই বলুন, আর মনের ভরসা রাখুন নিজের সম্পর্কে আল্লাহ যা স্পষ্ট করে বলেছেন তার উপর।"
+  },
+  "12:4": {
+    "reflectionEn": "The story opens with a voice, not an explanation. A son comes to his father and says what he saw in his sleep: eleven stars, the sun and the moon, and then, saying it again, I saw them prostrating to me. He adds nothing. The verse records no claim and no question. Between this sight and its day lie a well, a sale and a prison, and not one of them is mentioned here. What he is given is a glimpse of the end, before the hard part begins. My own dreams are not revelation and promise me nothing. But Allah has often been kind to me early, before I knew why I would need it. Do I remember that kindness when the road turns difficult?",
+    "reflectionBn": "কাহিনি শুরু হয় একটি কণ্ঠ দিয়ে, কোনো ব্যাখ্যা দিয়ে নয়। এক ছেলে বাবার কাছে এসে বলেন ঘুমের মধ্যে কী দেখেছেন: এগারোটি তারা, সূর্য আর চাঁদ। তারপর আবার বলেন, দেখলাম তারা আমাকে সাজদা করছে। আর কিছু যোগ করেন না। আয়াতে কোনো দাবি নেই, কোনো প্রশ্নও নেই। এই দৃশ্য আর তা সত্য হওয়ার দিনের মাঝে আছে কূপ, বিক্রি হয়ে যাওয়া আর কারাগার। এখানে তার একটিরও উল্লেখ নেই। কঠিন অংশ শুরু হওয়ার আগেই তাঁকে দেখানো হলো শেষটার এক ঝলক। আমার স্বপ্ন ওহি নয়, তা আমাকে কোনো কথাও দেয় না। কিন্তু আল্লাহ বহুবার আগেভাগেই আমার প্রতি দয়া করেছেন, কেন তা দরকার হবে আমি বোঝার আগেই। পথ কঠিন হলে সেই দয়ার কথা কি আমার মনে থাকে?",
+    "pointsEn": [
+      "Which kindness from Allah reached me before a hard time, so that I only understood it afterwards?",
+      "When I tell people what I saw or heard, do I stop there, or do I add what I think it proves?",
+      "If someone at home brings me something strange or large, do I listen to the end before I answer?",
+      "What in my life is still unexplained, and can I carry it without forcing a meaning on it?",
+      "Do I still see my brothers and sisters as lights, even when things between us are strained?"
+    ],
+    "pointsBn": [
+      "কঠিন সময়ের আগে আল্লাহর কোন দয়া আমার কাছে পৌঁছেছিল, যার মানে আমি বুঝেছি অনেক পরে?",
+      "যা দেখেছি বা শুনেছি তা বলার সময় আমি কি সেখানেই থামি, নাকি তা দিয়ে কী প্রমাণ হয় সেটাও জুড়ে দিই?",
+      "ঘরের কেউ অদ্ভুত বা বড় কোনো কথা নিয়ে এলে আমি কি জবাব দেওয়ার আগে শেষ পর্যন্ত শুনি?",
+      "আমার জীবনের কোন বিষয়টি এখনো বোঝা যায়নি? জোর করে অর্থ না বসিয়ে আমি কি তা বয়ে নিতে পারি?",
+      "সম্পর্কে টান পড়লেও আমি কি ভাইবোনদের আলো হিসেবে দেখি?"
+    ],
+    "lessonEn": "Allah may send kindness ahead of hardship. Remember what He has already given you, say only what you truly know, and leave to Him what is not yet clear.",
+    "lessonBn": "কষ্টের আগেই আল্লাহ দয়া পাঠাতে পারেন। তিনি যা দিয়ে রেখেছেন তা মনে রাখুন, যা সত্যিই জানেন শুধু তা-ই বলুন, আর যা এখনো পরিষ্কার নয় তা তাঁর উপর ছেড়ে দিন।"
   }
 };
 
