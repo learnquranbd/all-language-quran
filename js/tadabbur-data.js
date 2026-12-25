@@ -66447,6 +66447,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Treat those whose memory is fading with patience and honour, use what you know while you still know it, and lean on the One who never forgets.",
     "lessonBn": "যাঁদের স্মৃতি ফিকে হয়ে আসছে, তাঁদের সঙ্গে ধৈর্য আর সম্মান নিয়ে চলুন। যা জানেন, জানা থাকতেই কাজে লাগান। আর ভরসা রাখুন তাঁর উপর, যিনি কখনো ভোলেন না।"
+  },
+  "36:25": {
+    "reflectionEn": "He has asked his people why he should not worship the One who made him, and what their gods could ever do for him. Now he stops asking and says where he stands: I have believed in your Lord, so hear me. He does not say my Lord, as if Allah were his and not theirs. He says your Lord, perhaps to the very people who would not own it. He insults no one, and he is not looking for harm. He wants to be heard. His story does not blame those who must hide their faith to stay safe. But most of my silences are not about safety. When did I last say, plainly and kindly, what I believe?",
+    "reflectionBn": "যিনি বানিয়েছেন তাঁর ইবাদত কেন করবে না, এ প্রশ্ন সে নিজের কওমকে করেছে। তাদের উপাস্যরা তার কোন কাজে আসবে, সেটাও জিজ্ঞেস করেছে। এবার প্রশ্ন শেষ। সে কোথায় দাঁড়িয়ে আছে, সোজা বলে দেয়: আমি তোমাদের রবের উপর ঈমান এনেছি, কাজেই আমার কথা শোনো। সে আমার রব বলেনি, যেন আল্লাহ শুধু তার, তাদের নন। বলেছে তোমাদের রব, হয়তো তাদেরই, যারা সে কথা মানতে রাজি নয়। সে কাউকে গালি দেয় না, বিপদও খুঁজে বেড়ায় না। সে চায় তার কথাটা শোনা হোক। প্রাণের ভয়ে যাকে ঈমান লুকিয়ে রাখতে হয়, এ কাহিনি তাকে দোষ দেয় না। কিন্তু আমার বেশিরভাগ চুপ থাকা তো প্রাণের ভয়ে নয়। আমি কী বিশ্বাস করি, শেষ কবে তা স্পষ্ট করে, নরম গলায় বলেছি?",
+    "pointsEn": [
+      "Is there someone close to me who does not know what I believe, only because I have never said it?",
+      "When I speak of Allah to others, do I speak of Him as their Lord too, or as if He belonged to my side?",
+      "When I speak up for the truth, what do I want most: to be heard, to be proved right, or to be admired?",
+      "If someone were asked to testify before Allah about my faith, what have they seen in me that they could mention?",
+      "When another person keeps their faith quiet out of fear, do I judge them, or do I pray for their safety?"
+    ],
+    "pointsBn": [
+      "আমার কাছের এমন কেউ কি আছে, যে জানেই না আমি কী বিশ্বাস করি, শুধু এই কারণে যে আমি কখনো বলিনি?",
+      "অন্যের কাছে আল্লাহর কথা বলার সময় আমি কি তাঁকে তাদেরও রব বলে জানি, নাকি এমনভাবে বলি যেন তিনি শুধু আমার দলের?",
+      "সত্যের পক্ষে মুখ খোলার সময় আমি সবচেয়ে বেশি কী চাই: কথাটা শোনা হোক, আমি ঠিক প্রমাণিত হই, নাকি লোকে বাহবা দিক?",
+      "আল্লাহর সামনে আমার ঈমানের সাক্ষ্য দিতে কাউকে ডাকা হলে, সে আমার মধ্যে কী দেখেছে যা বলতে পারবে?",
+      "ভয়ে কেউ নিজের ঈমান চেপে রাখলে আমি কি তার বিচার করতে বসি, নাকি তার নিরাপত্তার জন্য দোয়া করি?"
+    ],
+    "lessonEn": "Give your reasons first, then say plainly and kindly that you believe in Allah, who is the Lord of the one listening too, and leave the hearing to them.",
+    "lessonBn": "আগে যুক্তিটা বুঝিয়ে বলুন, তারপর স্পষ্ট করে, নরম গলায় জানান যে আপনি আল্লাহর উপর ঈমান রাখেন, যিনি শ্রোতারও রব। শোনা না শোনা তার উপর ছেড়ে দিন।"
   }
 };
 

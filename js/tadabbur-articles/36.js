@@ -1483,6 +1483,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "36:25": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Statement After the Questions",
+          "bn": "প্রশ্নের পরে সোজা কথা"
+        },
+        "p": [
+          {
+            "en": "Inni amantu bi-rabbikum fa-sma'un: I have believed in your Lord, so hear me. In Arabic the verse is four words long. The man who came running in 36:20 has been reasoning with his people, and in 36:22 and 36:23 the reasoning took the shape of questions: why should I not worship, shall I take other gods? How that argument is built is told under 36:23. Here the asking is over. What is left is a plain statement about himself, and a request to be heard.",
+            "bn": "ইন্নী আমানতু বিরব্বিকুম ফাসমা'ঊন: আমি তোমাদের রবের উপর ঈমান এনেছি, কাজেই আমার কথা শোনো। আরবিতে আয়াতটি মাত্র চারটি শব্দের। ৩৬:২০ আয়াতে যে লোক ছুটে এসেছিল, সে এতক্ষণ নিজের কওমকে বোঝাচ্ছিল। ৩৬:২২ আর ৩৬:২৩ আয়াতে সে বোঝানোটা ছিল প্রশ্নের ভঙ্গিতে: আমি কেন ইবাদত করব না, আমি কি অন্য উপাস্য ধরব? সেই যুক্তি কীভাবে গড়া, তা বলা হয়েছে ৩৬:২৩-এর আলোচনায়। এখানে প্রশ্ন শেষ। বাকি রইল নিজের সম্পর্কে একটা সোজা কথা, আর সে কথা শোনার অনুরোধ।"
+          },
+          {
+            "en": "The verse before this one begins with the same word, inni, indeed I. There it opens a supposition: if I took such gods, I would be in clear error (36:24). Here it opens a fact. This is a reader's observation, not a point made in the commentaries read here, but the two lines stand together like two roads, the one he refuses and the one he has taken. At-Tabari, giving the first of two readings, describes the statement simply: the believer said this to his people to let them know of his faith in Allah.",
+            "bn": "আগের আয়াতটিও শুরু হয়েছে একই শব্দে, ইন্নী, নিশ্চয় আমি। সেখানে শব্দটি একটা অনুমান খুলে ধরে: এমন উপাস্য ধরলে আমি তো স্পষ্ট ভুলের মধ্যে পড়ব (৩৬:২৪)। এখানে সেটি খুলে ধরে একটা বাস্তব ঘটনা। এটি পাঠকের পর্যবেক্ষণ, এখানে পড়া তাফসীরগুলোর কথা নয়। তবু আয়াত দুটি পাশাপাশি দাঁড়ায় দুটি পথের মতো: একটা সে ফিরিয়ে দিচ্ছে, অন্যটা সে ধরে ফেলেছে। তাবারী দুটি ব্যাখ্যার প্রথমটি দিতে গিয়ে কথাটার পরিচয় দেন সহজ ভাষায়: এই মুমিন কথাটা বলেছিল নিজের কওমকে, আল্লাহর উপর তার ঈমানের কথা জানিয়ে দিতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Listeners Did He Mean?",
+          "bn": "কাদের শুনতে বলেছিল সে?"
+        },
+        "p": [
+          {
+            "en": "At-Tabari says the meaning is disputed, and the dispute is over whom he is speaking to. Some said it was his people. That report comes from Ibn Ishaq, in what reached him from Ibn 'Abbas (RA), Ka'b and Wahb ibn Munabbih, and it fills out the sentence: I have believed in your Lord, in whom you disbelieved, so hear my words. Al-Qurtubi gives the same reading from Ka'b and Wahb. The Muyassar, in one comment covering 36:23 to 36:25, also has him speaking to the crowd.",
+            "bn": "তাবারী জানান, এ কথার অর্থ নিয়ে মতভেদ আছে, আর মতভেদটা হলো সে কাকে উদ্দেশ করে বলছে তা নিয়ে। একদল বলেন, নিজের কওমকে। এ বর্ণনা এসেছে ইবন ইসহাক থেকে, ইবন আব্বাস (রাঃ), কা'ব ও ওয়াহব ইবন মুনাব্বিহের কাছ থেকে তাঁর কাছে যা পৌঁছেছিল তার মধ্যে। বর্ণনাটি বাক্যটাকে পূর্ণ করে দেয়: আমি তোমাদের সেই রবের উপর ঈমান এনেছি, যাঁকে তোমরা অস্বীকার করেছ, কাজেই আমার কথা শোনো। কুরতুবীও কা'ব ও ওয়াহব থেকে একই ব্যাখ্যা আনেন। মুয়াসসার ৩৬:২৩ থেকে ৩৬:২৫ পর্যন্ত একসঙ্গে যে ব্যাখ্যা দেয়, তাতেও সে কথা বলছে ভিড়ের সঙ্গে।"
+          },
+          {
+            "en": "Others, at-Tabari goes on without naming them, said that he was addressing the messengers. He told them: hear my words, so that you may testify for me before my Lord to what I say to you, that I have believed in you and followed you. Al-Qurtubi puts a name to this reading. Ibn Mas'ud (RA), he reports, said that the man addressed the messengers, telling them that he was a believer in Allah, their Lord. On this view he looks past the crowd for a moment and speaks to the very men it has threatened.",
+            "bn": "তাবারী এরপর নাম না বলে আরেক দলের কথা আনেন। তাঁদের মতে সে কথাটা বলেছিল রসূলদের উদ্দেশে। সে তাঁদের বলেছিল: আমার কথা শুনুন, যাতে আপনাদের যা বলছি, আমার রবের কাছে আপনারা তার সাক্ষ্য দিতে পারেন যে, আমি আপনাদের উপর ঈমান এনেছি আর আপনাদের অনুসরণ করেছি। কুরতুবী এই ব্যাখ্যার সঙ্গে একটি নাম জুড়ে দেন। তিনি জানান, ইবন মাসঊদ (রাঃ) বলেছেন, লোকটি রসূলদের সম্বোধন করে জানিয়েছিল যে সে তাঁদের রব আল্লাহর উপর ঈমান রাখে। এই মতে সে ক্ষণিকের জন্য ভিড়ের দিক থেকে চোখ সরিয়ে কথা বলে তাঁদেরই সঙ্গে, ভিড় যাঁদের হুমকি দিয়েছে।"
+          },
+          {
+            "en": "Ibn Kathir sets out both readings and says the second is clearer in meaning, then closes with Allah knows best. Ma'arif al-Qur'an allows both and chooses neither. The verse itself names no addressee, so the two are kept here side by side, with no verdict between them. The statement does not change with the audience. Whether he faces the people who reject him or the messengers who brought the call, he says aloud that he has believed, and he wants it heard.",
+            "bn": "ইবন কাসীর দুটি ব্যাখ্যাই তুলে ধরে বলেন, অর্থের দিক থেকে দ্বিতীয়টি বেশি স্পষ্ট। তারপর শেষ করেন এই বলে যে আল্লাহই ভালো জানেন। মাআরিফুল কুরআন দুটিরই সুযোগ রাখে, কোনোটি বেছে নেয় না। আয়াত নিজে শ্রোতার নাম বলেনি। তাই এখানে মত দুটি পাশাপাশিই রইল, কোনো রায় দেওয়া হলো না। শ্রোতা বদলালেও মূল কথাটা বদলায় না। সামনে তাকে প্রত্যাখ্যান করা মানুষ থাকুক, কিংবা দাওয়াত নিয়ে আসা রসূলগণ, সে মুখ ফুটে বলছে যে সে ঈমান এনেছে, আর চাইছে কথাটা শোনা হোক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Your Lord, Though They Refused",
+          "bn": "মানেনি, তবু তোমাদের রব"
+        },
+        "p": [
+          {
+            "en": "He could have said my Lord. He says your Lord, and each reading explains the word in its own way. If he is speaking to the messengers, Ibn Kathir explains it as your Lord who sent you. The messengers had already said our Lord knows, in 36:16, so on this reading the man takes up their own word and stands with them in it. That last link is a reader's; the commentaries read here do not make it.",
+            "bn": "সে আমার রব বলতে পারত। বলেছে তোমাদের রব। দুই ব্যাখ্যায় শব্দটির মানে খোলে দুভাবে। সে যদি রসূলদের বলে থাকে, তবে ইবন কাসীরের ব্যাখ্যায় এর অর্থ আপনাদের রব, যিনি আপনাদের পাঠিয়েছেন। ৩৬:১৬ আয়াতে রসূলগণ আগেই বলেছিলেন, আমাদের রব জানেন। তাহলে এই ব্যাখ্যায় লোকটি তাঁদেরই শব্দ তুলে নিয়ে তাঁদের পাশে এসে দাঁড়াচ্ছে। শেষের এই যোগসূত্র পাঠকের, এখানে পড়া তাফসীরগুলো এ কথা বলেনি।"
+          },
+          {
+            "en": "If he is speaking to his people, the word is more striking, because they would not have said it themselves. Ma'arif al-Qur'an answers this directly: calling Allah their Lord was to express a reality, though they did not accept it. The report from Ibn Ishaq holds the same tension inside one line, your Lord, in whom you disbelieved. Their refusal does not change whose servants they are. He is not announcing a private god of his own, or one the strangers brought with them. He has believed in the One who was their Lord all along.",
+            "bn": "আর সে যদি নিজের কওমকে বলে থাকে, তাহলে শব্দটা আরও চমকে দেয়, কারণ তারা নিজেরা এ কথা মুখে আনত না। মাআরিফুল কুরআন এর সোজা জবাব দেয়: আল্লাহকে তাদের রব বলা মানে একটা বাস্তব সত্য প্রকাশ করা, যদিও তারা তা মানেনি। ইবন ইসহাকের বর্ণনাতেও একই টান এক বাক্যে ধরা আছে: তোমাদের রব, যাঁকে তোমরা অস্বীকার করেছ। তারা না মানলেও তারা কার বান্দা, তা বদলে যায় না। সে নিজের জন্য আলাদা কোনো উপাস্যের খবর দিচ্ছে না, আগন্তুকদের আনা কোনো উপাস্যেরও নয়। সে ঈমান এনেছে তাঁরই উপর, যিনি শুরু থেকেই তাদের রব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Hear Me Asks For",
+          "bn": "'আমার কথা শোনো' মানে কী"
+        },
+        "p": [
+          {
+            "en": "Fa-sma'un: so hear me. The commentaries read here do not leave the word at the level of the ear, and they fill it out differently. The report from Ibn Ishaq has so hear my words, and al-Baghawi has hear it from me. The Muyassar goes a step further: listen to what I have said to you, and obey me by believing. On that reading he is asking for assent. Someone who listened politely to the end and then went home unchanged would not yet have given him what he asked for.",
+            "bn": "ফাসমা'ঊন: কাজেই আমার কথা শোনো। এখানে পড়া তাফসীরগুলো শব্দটিকে শুধু কানে শোনার মধ্যে আটকে রাখে না, আর তার অর্থ একেকজন একেকভাবে পূর্ণ করে। ইবন ইসহাকের বর্ণনায় আছে, আমার কথা শোনো। বাগাভী বলেন, আমার কাছ থেকে শোনো। মুয়াসসার আরেক ধাপ এগোয়: তোমাদের যা বলেছি তা মন দিয়ে শোনো, আর ঈমান এনে আমার কথা মানো। এই অর্থে সে চাইছে সম্মতি। কেউ যদি ভদ্রভাবে শেষ পর্যন্ত শুনে যেমন ছিল তেমনই বাড়ি ফিরে যায়, তবে লোকটি যা চেয়েছিল তা এখনো তাকে দেওয়া হয়নি।"
+          },
+          {
+            "en": "If he is speaking to the messengers, the word asks for something else. Al-Qurtubi explains it as bear witness, and then again as be my witnesses to faith. Ibn Kathir, on the same reading, has bear witness to that for me before Him. Explaining another verse, al-Baghawi passes on, with the words it is said, a view that hearing there means answering, and this verse is cited for it; the reflection on 3:38 has it. So one short word has been explained as listen, as obey, as testify and as answer, and none of these is satisfied by sound alone.",
+            "bn": "আর সে যদি রসূলদের বলে থাকে, তাহলে শব্দটি চায় অন্য কিছু। কুরতুবী এর অর্থ করেন, সাক্ষ্য দিন। তারপর আবার খুলে বলেন, আমার ঈমানের সাক্ষী হোন। একই ব্যাখ্যায় ইবন কাসীর বলেন, তাঁর কাছে আমার পক্ষে এর সাক্ষ্য দিন। অন্য এক আয়াত ব্যাখ্যা করতে গিয়ে বাগাভী 'বলা হয়' বলে একটি মত আনেন যে সেখানে শোনা মানে সাড়া দেওয়া, আর তার প্রমাণ হিসেবে আসে এই আয়াতটিই। তা আছে ৩:৩৮-এর আলোচনায়। তাহলে ছোট্ট একটা শব্দের অর্থ এসেছে শোনা, মানা, সাক্ষ্য দেওয়া আর সাড়া দেওয়া। শুধু কানে আওয়াজ পৌঁছালে এর কোনোটিই পূরণ হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Faith That Asks for Witnesses",
+          "bn": "যে ঈমান সাক্ষী রাখতে চায়"
+        },
+        "p": [
+          {
+            "en": "Stay a moment with the second reading, the one Ibn Kathir found clearer. A man standing against his own people turns to the messengers and asks them to testify, before Allah, that he believed. At-Tabari's wording places the testimony 'inda rabbi, before my Lord. Ma'arif al-Qur'an has the same: they should hear what he was saying and bear witness before Allah that he was a believer.",
+            "bn": "দ্বিতীয় ব্যাখ্যাটির কাছে একটু থামা যাক, ইবন কাসীর যেটিকে বেশি স্পষ্ট বলেছেন। নিজের কওমের বিপরীতে দাঁড়ানো এক মানুষ রসূলদের দিকে ফিরে অনুরোধ করছে, আল্লাহর সামনে আপনারা সাক্ষ্য দেবেন যে আমি ঈমান এনেছিলাম। তাবারীর ভাষায় সাক্ষ্যটা হবে 'ইনদা রব্বী, আমার রবের কাছে। মাআরিফুল কুরআনেও একই কথা: তাঁরা যেন তার কথা শোনেন আর আল্লাহর সামনে সাক্ষ্য দেন যে সে মুমিন ছিল।"
+          },
+          {
+            "en": "The Qur'an has a close parallel. In 3:52 the disciples of 'Isa (AS) say that they have believed in Allah, and ask him to bear witness that they are Muslims; their words are explained under that verse. The comparison is this article's own, and the commentaries read here do not draw it, but the shape is alike: a statement of faith, then a request that a messenger be its witness. Allah knows what is in a heart without being told. The request shows what the man himself held dear.",
+            "bn": "কুরআনে এর কাছাকাছি একটা দৃশ্য আছে। ৩:৫২ আয়াতে ঈসা (আঃ)-এর হাওয়ারীরা বলেন, তাঁরা আল্লাহর উপর ঈমান এনেছেন, আর তাঁকে সাক্ষী থাকতে বলেন যে তাঁরা মুসলিম। তাঁদের কথার ব্যাখ্যা আছে ওই আয়াতের আলোচনায়। এই তুলনা এই লেখার নিজের, এখানে পড়া তাফসীরগুলো তা টানেনি। তবু গড়নটা এক রকম: আগে ঈমানের ঘোষণা, তারপর একজন রসূলকে তার সাক্ষী হওয়ার অনুরোধ। অন্তরে কী আছে, আল্লাহ তা না বললেও জানেন। এই অনুরোধ থেকে বোঝা যায়, লোকটির নিজের কাছে কোন জিনিসটা দামি ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heard, and Then Attacked",
+          "bn": "শুনল, তারপর ঝাঁপিয়ে পড়ল"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di's whole comment on the verse is one line. His people killed him, he says, once they had heard this from him and he had answered them back as he did. His verb is sami'u, they heard, the very thing the man had asked for, if they were the ones he was asking. Al-Baghawi says they leapt on him as one man, and Ibn Ishaq's report, which says the same, adds that he had no one to defend him.",
+            "bn": "এ আয়াতে সা'দীর পুরো ব্যাখ্যা একটি মাত্র বাক্য। তিনি বলেন, কওমের লোকেরা যখন তার মুখে এ কথা শুনল আর সে তাদের কথার যে জবাব দেওয়ার তা দিল, তখন তারা তাকে হত্যা করল। তাঁর ক্রিয়াটি সামি'ঊ, তারা শুনল। লোকটি যদি কওমকেই বলে থাকে, তবে শোনার এই অনুরোধটুকুই সে তাদের করেছিল। বাগাভী বলেন, তারা সবাই এক হয়ে তার উপর ঝাঁপিয়ে পড়ল। ইবন ইসহাকের বর্ণনাতেও তা-ই আছে, সঙ্গে আছে আরেকটি কথা: তাকে রক্ষা করার কেউ ছিল না।"
+          },
+          {
+            "en": "How he was killed is reported in ways that do not agree, and at-Tabari says openly that the interpreters differed over it. The details are not needed here. One report is worth keeping for what he said. Qatadah, in at-Tabari, says it was mentioned to them that while his people stoned him he kept repeating, O Allah, guide my people. In Ibn Kathir's version of Qatadah's report the prayer goes on, for they do not know. As-Suddi relates the prayer as well, in al-Qurtubi and in al-Baghawi.",
+            "bn": "তাকে কীভাবে হত্যা করা হয়েছিল, তা নিয়ে বর্ণনাগুলো এক নয়। তাবারী খোলাখুলি বলেন, ব্যাখ্যাকারীদের মধ্যে এ নিয়ে মতভেদ আছে। সেসব খুঁটিনাটি এখানে দরকার নেই। তবে একটি বর্ণনা মনে রাখার মতো, তার মুখের কথাটুকুর জন্য। তাবারীতে কাতাদা বলেন, তাঁদের কাছে উল্লেখ করা হয়েছে যে কওমের লোকেরা যখন তাকে পাথর মারছিল, সে বারবার বলছিল: হে আল্লাহ, আমার কওমকে হিদায়াত দিন। ইবন কাসীর কাতাদার যে বর্ণনা এনেছেন, তাতে দোয়াটি আরেকটু এগোয়: কারণ তারা জানে না। কুরতুবী ও বাগাভীতে সুদ্দীও এই দোয়ার কথা বর্ণনা করেন।"
+          },
+          {
+            "en": "This is a report from early commentators about a man of the past, not a hadith of the Prophet ﷺ, and it should be passed on as what it is. None of the commentaries read here attaches a hadith to this verse, so none is quoted. What the man says after his death, and the hadith set beside it, belong to 36:26 and are read there.",
+            "bn": "এটি অতীতের এক মানুষ সম্পর্কে প্রথম যুগের তাফসীরকারদের বর্ণনা, নবী ﷺ-এর হাদীস নয়। তাই একে বর্ণনা হিসেবেই অন্যের কাছে পৌঁছানো উচিত। এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদীস জুড়ে দেয়নি, তাই এখানে কোনো হাদীস উদ্ধৃত করা হলো না। মৃত্যুর পরে লোকটি কী বলে, আর তার পাশে যে হাদীস রাখা হয়েছে, তা ৩৬:২৬-এর বিষয়, পড়া যাবে সেখানেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Summons to Danger",
+          "bn": "বিপদ খোঁজার ডাক নয়"
+        },
+        "p": [
+          {
+            "en": "The verse tells what one man said, and the reports tell what was done to him for it. Neither tells anyone to go looking for death, and none of the commentaries read here draws that from it. He had given reasons and he asked to be heard. The verse shows honesty about faith, and wanting to be hurt is no part of it.",
+            "bn": "আয়াতটি জানায় একজন মানুষ কী বলেছিল, আর বর্ণনাগুলো জানায় সে কথার জন্য তার সঙ্গে কী করা হয়েছিল। এর কোনোটিই কাউকে মৃত্যু খুঁজতে বলে না। এখানে পড়া কোনো তাফসীরও আয়াত থেকে এমন কথা বের করেনি। সে যুক্তি দিয়েছিল, আর চেয়েছিল তার কথা শোনা হোক। আয়াতটি দেখায় ঈমানের ব্যাপারে সততা, আঘাত পেতে চাওয়া তার কোনো অংশ নয়।"
+          },
+          {
+            "en": "Nor does it shame a believer who hides faith under threat. The Qur'an makes room for that person elsewhere. 16:106 excepts whoever is forced while his heart is at rest in faith, and 40:28 calls a man a believer in the same breath as it says he was concealing his faith. Both have their own reflections; setting them beside this verse is this article's own step, and the commentaries read here do not take it. Someone who keeps silent today because speaking would put a life or a family in danger is not the person this verse questions.",
+            "bn": "হুমকির মুখে যে মুমিন ঈমান লুকিয়ে রাখে, আয়াতটি তাকে লজ্জাও দেয় না। কুরআন অন্য জায়গায় তার জন্য জায়গা রেখেছে। যাকে বাধ্য করা হয়েছে অথচ যার অন্তর ঈমানে স্থির, ১৬:১০৬ আয়াত তাকে আলাদা করে রাখে। আর ৪০:২৮ আয়াত এক লোককে মুমিন বলে ডাকে ঠিক সেই বাক্যেই, যেখানে জানাচ্ছে যে সে নিজের ঈমান গোপন রাখছিল। দুটি আয়াতেরই আলাদা আলোচনা আছে। এ আয়াতের পাশে সে দুটিকে রাখা এই লেখার নিজের কাজ, এখানে পড়া তাফসীরগুলো তা করেনি। মুখ খুললে নিজের বা পরিবারের প্রাণ বিপদে পড়বে বলে আজ যে চুপ থাকে, এ আয়াতের প্রশ্ন তাকে নয়।"
+          },
+          {
+            "en": "This too needs saying plainly. Those who turned on him are the people of that town, in that story. The verse describes what the text describes and licenses nothing against any living person or community: no suspicion, no blame and no revenge. No reader may cast a neighbour, a family or a nation as that crowd. The man himself is the best answer to such a reading. In the verse he asks to be heard, and in the reports he asks Allah to guide them.",
+            "bn": "আরেকটা কথা সোজাসুজি বলা দরকার। যারা তার উপর চড়াও হয়েছিল, তারা ওই কাহিনির ওই জনপদের মানুষ। আয়াতটি যা বর্ণনা করে তা-ই বর্ণনা করে, কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে কিছুরই অনুমতি দেয় না: সন্দেহ নয়, দোষারোপ নয়, প্রতিশোধও নয়। কোনো পাঠক নিজের প্রতিবেশী, কোনো পরিবার বা কোনো জাতিকে সেই ভিড়ের জায়গায় বসাতে পারেন না। এমন পাঠের সবচেয়ে ভালো জবাব লোকটি নিজেই। আয়াতে সে চায় তার কথা শোনা হোক, আর বর্ণনায় সে আল্লাহর কাছে চায় তাদের হিদায়াত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Saying It Where You Are",
+          "bn": "নিজের জায়গায় দাঁড়িয়ে বলা"
+        },
+        "p": [
+          {
+            "en": "Most people who read this will never have to say it before an angry crowd. They will have smaller occasions: a table where faith is treated as a joke, a workplace where it is easier to let others assume, a friend who asks a sincere question and gets a vague reply. The man's sentence is a good measure for such moments. It is short. It begins with I, so it accuses no one. It names a Lord he shares with his listeners. And it comes after reasons, not in place of them.",
+            "bn": "যাঁরা এটি পড়ছেন, তাঁদের বেশিরভাগকে কখনো রাগী ভিড়ের সামনে এ কথা বলতে হবে না। তাঁদের সামনে আসবে ছোট ছোট উপলক্ষ। খাবার টেবিলে কেউ ঈমান নিয়ে ঠাট্টা করছে। অফিসে সবাই যা খুশি ধরে নিক, কিছু না বলাটাই সহজ। কোনো বন্ধু মন থেকে একটা প্রশ্ন করল, আর পেল একটা ঝাপসা জবাব। এসব মুহূর্তে লোকটির বাক্যটা ভালো মাপকাঠি। বাক্যটা ছোট। শুরু হয় আমি দিয়ে, তাই কাউকে দোষ দেয় না। এমন এক রবের কথা বলে, যিনি তার শ্রোতাদেরও রব। আর তা আসে যুক্তির পরে, যুক্তির বদলে নয়।"
+          },
+          {
+            "en": "Then there is the witness he may have been asking for. Who could give that testimony about us, and what would they have to go on: a prayer they saw us keep, a debt we paid when no one was checking, a kind word about Allah to someone far from Him? Begin where it costs nothing, by telling Allah Himself that you have believed in Him. Then say it to a person who would be glad to hear it, and live so that they could repeat it truthfully.",
+            "bn": "এরপর আসে সেই সাক্ষ্যের কথা, যা সে হয়তো চাইছিল। ভেবে দেখা যায়, আমাদের পক্ষে এমন সাক্ষ্য কে দিতে পারবে, আর কীসের ভিত্তিতে দেবে। হয়তো সে আমাদের কোনো নামাজ আদায় করতে দেখেছে। হয়তো দেখেছে, কেউ খোঁজ না রাখলেও আমরা পাওনা শোধ করেছি। হয়তো আল্লাহ থেকে দূরে থাকা কাউকে তাঁর সম্পর্কে একটা সুন্দর কথা বলতে শুনেছে। শুরুটা হোক সেখান থেকে, যেখানে কোনো ঝুঁকি নেই: আল্লাহকেই বলুন, আপনি তাঁর উপর ঈমান এনেছেন। তারপর বলুন এমন একজনকে, যে শুনে খুশি হবে। আর এমনভাবে চলুন, যাতে সে কথাটা সত্যি করেই অন্যকে বলতে পারে।"
+          }
+        ]
+      }
+    ]
+  },
   "36:26": {
     "sections": [
       {
