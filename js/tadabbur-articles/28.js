@@ -3691,6 +3691,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "28:48": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Excuse Gone, a Condition Appears",
+          "bn": "ওজর ফুরাল, এবার শর্ত"
+        },
+        "p": [
+          {
+            "en": "In 28:47 people are pictured pleading that no messenger had reached them. Here the messenger has come. Fa-lamma ja'ahumu l-haqqu min 'indina: then, when the truth came to them from Us, they said, why was he not given the like of what Musa was given? Ibn Kathir joins the two verses. Those who would have argued, had they been punished before the proof was set up, that no messenger came to them are the ones who, once the truth came on the tongue of Muhammad ﷺ, answered with obstinacy.",
+            "bn": "২৮:৪৭ আয়াতে একদল মানুষের ওজরের কথা ছিল: আমাদের কাছে তো কোনো রাসূল আসেননি। এখানে রাসূল এসে গেছেন। ফালাম্মা জাআহুমুল হাক্কু মিন ইনদিনা: তারপর আমার কাছ থেকে যখন তাদের কাছে সত্য এল, তারা বলল, মূসাকে যা দেওয়া হয়েছিল, তাঁকে তেমন কিছু দেওয়া হলো না কেন? ইবন কাসীর দুই আয়াতকে এক সুতায় গাঁথেন। প্রমাণ কায়েম হওয়ার আগে শাস্তি এলে যারা যুক্তি দিত যে তাদের কাছে কোনো রাসূল আসেননি, মুহাম্মাদ ﷺ-এর জবানে সত্য আসার পর তারাই জবাব দিল একগুঁয়েমি দিয়ে।"
+          },
+          {
+            "en": "What is the truth that came? At-Tabari, al-Qurtubi and al-Baghawi say it is Muhammad ﷺ, and at-Tabari adds, with the message from Allah to them. As-Sa'di says it is the Qur'an that Allah revealed to him, and calls it the truth in which there is no doubt. The two answers meet, since the Messenger came with the Book. Either way, the verse has named what came as the truth, and as from Us, before it lets anyone object.",
+            "bn": "যে সত্য এল, সেটা কী? তাবারী, কুরতুবী ও বাগাভী বলেন, তিনি মুহাম্মাদ ﷺ। তাবারী যোগ করেন, আল্লাহর পক্ষ থেকে তাদের কাছে রিসালাত নিয়ে। সা'দীর মতে এ হলো কুরআন, যা আল্লাহ তাঁর কাছে ওহী করেছেন। তিনি একে বলেন এমন সত্য, যাতে কোনো সন্দেহ নেই। দুই জবাব এক জায়গায় এসে মেলে, কারণ রাসূল এসেছিলেন কিতাব নিয়েই। যেটাই ধরা হোক, কাউকে আপত্তি তুলতে দেওয়ার আগেই আয়াতটি জানিয়ে দিয়েছে, যা এসেছে তা সত্য, আর তা এসেছে আল্লাহর কাছ থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Like of What, Exactly?",
+          "bn": "ঠিক কিসের মতো কিছু?"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi and al-Baghawi explain lawla here as halla, a pressing why not. What did they want him to have? Ibn Kathir, adding and Allah knows best, takes it to be Musa's many signs: the staff and the hand, the flood, the locusts, the frogs and the blood, the parting of the sea, the shade of the clouds, the manna and the quails. Al-Baghawi also puts the signs first, such as the white hand and the staff. On this reading they were asking for something to look at.",
+            "bn": "কুরতুবী ও বাগাভী এখানে লাওলা শব্দের অর্থ করেন হাল্লা, মানে জোর দিয়ে বলা, কেন নয়? তারা তাঁর হাতে কী দেখতে চেয়েছিল? ইবন কাসীর 'আল্লাহই ভালো জানেন' বলে নিয়ে জানান, তারা চেয়েছিল মূসা (আঃ)-এর অনেক নিদর্শনের মতো কিছু: লাঠি আর হাত, তুফান, পঙ্গপাল, ব্যাঙ আর রক্ত, সাগর ভাগ হওয়া, মেঘের ছায়া, মান্না আর সালওয়া। বাগাভীও আগে রাখেন নিদর্শনের কথা, যেমন উজ্জ্বল সাদা হাত আর লাঠি। এই অর্থ ধরলে তাদের দাবি ছিল চোখে দেখার মতো কিছু।"
+          },
+          {
+            "en": "Others hear a demand about how a Book should arrive. As-Sa'di explains: a Book sent down to him from heaven all at once. At-Tabari says simply, of the Book. Al-Baghawi gives the all-at-once view after it, under the words it is said. Al-Qurtubi joins both demands: the staff and the white hand, and a Qur'an sent down whole like the Torah. Al-Muyassar joins them too: miracles the senses can take in, and a Book that came down whole.",
+            "bn": "অন্যরা এখানে শোনেন কিতাব কীভাবে আসবে, সেই দাবি। সা'দীর ব্যাখ্যা: আসমান থেকে তাঁর উপর পুরো কিতাব একবারে নামুক। তাবারী শুধু বলেন, কিতাবের কথা। একবারে নামার মতটি বাগাভী আনেন পরে, 'বলা হয়' কথাটি দিয়ে। কুরতুবী দুটোকেই একসঙ্গে রাখেন: লাঠি আর সাদা হাত, সঙ্গে তাওরাতের মতো একবারে নাযিল হওয়া কুরআন। মুয়াসসারও দুটো মিলিয়ে বলে: ইন্দ্রিয় দিয়ে ধরা যায় এমন মুজিযা, আর একবারে নামা কিতাব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Portions Are No Evidence Against It",
+          "bn": "ভাগে ভাগে আসা দোষের প্রমাণ নয়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di answers that second demand head on. As he puts their thought, so long as it comes down in parts, it is not from Allah. Then he asks what evidence there is in this, and what doubt it could raise about where the Qur'an is from. They were objecting, he says, with something that is no objection. How a Book is delivered, a passage at a time or all at once, does not by itself tell anyone who sent it.",
+            "bn": "দ্বিতীয় দাবিটার জবাব সা'দী সরাসরি দেন। তাঁর ভাষায় তাদের ভাবনাটা এ রকম: যতক্ষণ ভাগে ভাগে নামছে, ততক্ষণ এটা আল্লাহর কাছ থেকে নয়। তিনি জিজ্ঞেস করেন, এতে দলিলটা কোথায়? কুরআন কোথা থেকে এসেছে, তা নিয়ে এতে সন্দেহই বা জাগে কীভাবে? তিনি বলেন, তারা এমন কিছু দিয়ে আপত্তি তুলেছিল, যা দিয়ে আপত্তিই চলে না। কিতাব একটু একটু করে আসুক কিংবা পুরোটা একবারে, শুধু তা দেখে বলা যায় না কে পাঠিয়েছেন।"
+          },
+          {
+            "en": "He then turns the complaint over. Coming in parts, he writes, belongs to the perfection of this Qur'an and to Allah's care for the Messenger who received it: by it Allah made his heart firm, and the believers gained more faith. He closes with the words of 25:33, that they bring you no example but We bring you the truth and a better explanation. What they listed as a lack was, in his reading, a kindness. The reflections on 25:33, 17:106 and 28:51 follow that thread further.",
+            "bn": "এরপর তিনি অভিযোগটা উল্টে দেখান। তিনি লেখেন, ভাগে ভাগে নামা এই কুরআনের পূর্ণতারই অংশ। যে রাসূল তা পেলেন, তাঁর প্রতি আল্লাহর যত্নও এতে প্রকাশ পায়। এভাবে আল্লাহ তাঁর অন্তর মজবুত করেছেন, আর মুমিনদের ঈমান বেড়েছে। তিনি শেষ করেন ২৫:৩৩ আয়াতের কথা দিয়ে: তারা তোমার কাছে যে উদাহরণই আনুক, আমি তোমাকে দিই সত্য আর আরও সুন্দর ব্যাখ্যা। তারা যাকে ঘাটতি বলে গুনেছিল, তাঁর ব্যাখ্যায় সেটা ছিল মমতা। ২৫:৩৩, ১৭:১০৬ ও ২৮:৫১ আয়াতের আলোচনায় এ কথাটা আরও এগিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Measure They Had Thrown Away",
+          "bn": "যে মাপকাঠি তারাই ফেলে দিয়েছিল"
+        },
+        "p": [
+          {
+            "en": "The second answer is the verse's own. To ask for the like of what Musa (AS) was given is to speak as if his gift were a standard everyone in the conversation accepted. A-wa-lam yakfuru bi-ma utiya Musa min qabl: did they not disbelieve in what Musa was given before? As-Sa'di calls their comparison with the Book of Musa a qiyas, an analogy, which they had themselves undone. How, he asks, do they measure this Book by a Book they rejected and did not believe in?",
+            "bn": "দ্বিতীয় জবাবটা আয়াতের নিজের। মূসা (আঃ)-কে যা দেওয়া হয়েছিল, তার মতো কিছু চাওয়ার মানে এমনভাবে কথা বলা, যেন তাঁর পাওয়া জিনিসটা সবার মেনে নেওয়া মাপকাঠি। আওয়ালাম ইয়াকফুরূ বিমা ঊতিয়া মূসা মিন কাবলু: মূসাকে আগে যা দেওয়া হয়েছিল, তারা কি তা অস্বীকার করেনি? মূসার কিতাবের সঙ্গে তাদের এই তুলনাকে সা'দী বলেন কিয়াস, আর জানান, সে কিয়াস তারা নিজেরাই ভেঙে দিয়েছে। তাঁর প্রশ্ন: যে কিতাব তারা অস্বীকার করেছে, যার উপর ঈমান আনেনি, তার সঙ্গে মিলিয়ে এ কিতাবকে তারা মাপে কীভাবে?"
+          },
+          {
+            "en": "The reply takes nothing away from Musa (AS). It rests on the greatness of what he was given; earlier, 28:43 calls his Book insight for people, a guidance and a mercy. What it takes away is the claim that a gift like his would have settled the matter for these objectors. Ibn Kathir makes the point from history: with all those signs, nothing took effect on Pharaoh and his chiefs. The like had been given once, and it was refused. More of the same was not what was missing.",
+            "bn": "এ জবাবে মূসা (আঃ)-এর মর্যাদা একটুও কমে না। তাঁকে যা দেওয়া হয়েছিল তা যে কত বড়, জবাবটা দাঁড়িয়ে আছে তার উপরেই। এর আগে ২৮:৪৩ তাঁর কিতাবকে বলেছে মানুষের জন্য অন্তর্দৃষ্টি, হিদায়াত ও রহমত। এ জবাব শুধু ভেঙে দেয় এই দাবি যে তেমন কিছু পেলেই আপত্তিকারীরা মেনে নিত। ইবন কাসীর কথাটা দেখান ইতিহাস থেকে: এত নিদর্শনের পরও ফিরআউন আর তার প্রধানদের উপর কোনো কাজ হয়নি। তেমন জিনিস একবার দেওয়া হয়েছিল, আর তা ফিরিয়ে দেওয়া হয়েছে। কাজেই একই জিনিস আরও চাইলেই অভাব মিটত না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Had Refused It Before?",
+          "bn": "আগে কারা অস্বীকার করেছিল?"
+        },
+        "p": [
+          {
+            "en": "Did they not disbelieve: who are they? At-Tabari takes them to be those of the Jews who had taught Quraysh this argument, and leans on Mujahid's report that they told Quraysh what to ask. Al-Muyassar also says the Jews. Al-Qurtubi relates the same account from some people, and says the argument then comes back on those who supplied the question. On this view the speakers in Makkah were repeating words others had handed them. Even then the charge rests on whoever framed the question, not on a people.",
+            "bn": "তারা কি অস্বীকার করেনি? এই 'তারা' কারা? তাবারীর মতে, ইহুদিদের মধ্যে যারা কুরাইশকে এই যুক্তি শিখিয়েছিল, তারা। তিনি ভর করেন মুজাহিদের বর্ণনায়: কী চাইতে হবে, কুরাইশকে তারাই বলে দিত। মুয়াসসারও বলে ইহুদিদের কথা। কুরতুবী একদল লোকের বরাতে একই বিবরণ আনেন, আর বলেন, তাহলে যারা প্রশ্নটা জুগিয়েছিল, যুক্তিটা ফিরে যায় তাদের দিকেই। এ মত ধরলে মক্কার বক্তারা আওড়াচ্ছিল অন্যের শেখানো কথা। তখনও দায় থাকে কেবল তাদের, যারা প্রশ্নটা সাজিয়েছিল, কোনো জাতির নয়।"
+          },
+          {
+            "en": "Ibn Kathir reads the word far more widely: did not mankind, al-bashar, disbelieve in those mighty signs that Musa was given? The people he has in view are Pharaoh and his chiefs. He quotes their answer to the two brothers in 10:78, that they would not believe them, and the summary in 23:48, that they called both of them liars and were among those destroyed.",
+            "bn": "ইবন কাসীর শব্দটাকে অনেক ব্যাপক অর্থে পড়েন: মূসাকে দেওয়া সেই বিরাট নিদর্শনগুলো কি মানুষ, আল-বাশার, অস্বীকার করেনি? তাঁর চোখের সামনে আছে ফিরআউন আর তার প্রধানরা। ১০:৭৮ আয়াত থেকে তিনি আনেন দুই ভাইকে দেওয়া তাদের জবাব: আমরা তোমাদের দুজনের উপর ঈমান আনব না। আর ২৩:৪৮ থেকে আনেন শেষ কথাটা: তারা দুজনকেই মিথ্যাবাদী বলল, ফলে তারা ধ্বংস হওয়া লোকদের দলে গেল।"
+          },
+          {
+            "en": "Al-Baghawi keeps it in Makkah. The disbelievers there, he says, had disbelieved in the signs of Musa just as they disbelieved in the signs of Muhammad ﷺ. Then the contradiction sits in one mouth: they appeal to a prophet whose signs they do not accept. Three readings, then. The reply works under each of them, since the standard being held up was one that somebody behind the question had already refused.",
+            "bn": "বাগাভী কথাটা মক্কাতেই রাখেন। তিনি বলেন, সেখানকার কাফিররা মুহাম্মাদ ﷺ-এর নিদর্শন যেমন অস্বীকার করেছে, মূসার নিদর্শনও তেমনি অস্বীকার করেছিল। তাহলে স্ববিরোধটা একই মুখে: যে নবীর নিদর্শন তারা মানে না, দোহাই দিচ্ছে তাঁরই। সব মিলিয়ে ব্যাখ্যা তিনটি। জবাবটা তিন ক্ষেত্রেই খাটে। কারণ যে মাপকাঠি তুলে ধরা হচ্ছিল, প্রশ্নটার পেছনে থাকা কেউ না কেউ সেটা আগেই ফিরিয়ে দিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sihran or Sahiran, and Why",
+          "bn": "সিহরান না সাহিরান, আর কেন"
+        },
+        "p": [
+          {
+            "en": "Then their verdict is quoted, so that it can be answered: two works of magic backing each other. The word is read in two ways. At-Tabari gives sihran, two works of magic, to most readers of Kufa, and sahiran, two magicians, to most readers of Madina and Basra. In both forms it is a slander, and it belongs to those who spoke it. The reflection on 28:50 lists whom or what they meant; what matters here is why the commentators lean as they do.",
+            "bn": "এরপর তাদের রায়টা তুলে ধরা হয়, যাতে তার জবাব দেওয়া যায়: দুটোই জাদু, একটা আরেকটাকে মদদ দেয়। শব্দটা পড়া হয় দুইভাবে। তাবারীর বর্ণনায় কুফার বেশির ভাগ কারী পড়েন সিহরান, দুই জাদু। মদীনা ও বসরার বেশির ভাগ কারী পড়েন সাহিরান, দুই জাদুকর। দুই রূপেই এটা অপবাদ, আর সে অপবাদ তাদেরই, যারা মুখে এনেছিল। তারা কাদের বা কী বোঝাতে চেয়েছিল, ২৮:৫০ আয়াতের আলোচনায় তার তালিকা আছে। এখানে দেখার বিষয়, তাফসীরকারেরা কে কেন কোন দিকে ঝোঁকেন।"
+          },
+          {
+            "en": "At-Tabari argues from what stands on either side. Before the phrase comes the demand for the like of what Musa was given, which he takes as talk of a Book. After it, in 28:49, comes bring a Book from Allah better in guidance than both. What lies between, he says, is more fittingly about a Book than about something else. So he prefers sihran, and takes the two to be the Torah, the Book of Musa, and the Injil, the Book of 'Isa (AS).",
+            "bn": "তাবারীর যুক্তি আসে আগে-পরের কথা থেকে। এর আগে আছে মূসাকে যা দেওয়া হয়েছিল তার মতো কিছু চাওয়া, আর তাঁর মতে সেটা কিতাবেরই কথা। এর পরে ২৮:৪৯ আয়াতে আছে, আল্লাহর কাছ থেকে এমন কিতাব আনো, যা এ দুটির চেয়ে ভালো পথ দেখায়। তিনি বলেন, মাঝখানের কথাটাও অন্য কিছুর চেয়ে কিতাব নিয়ে হওয়াই বেশি মানানসই। তাই তিনি বেছে নেন সিহরান। দুটি বলতে তিনি বোঝেন মূসা (আঃ)-এর কিতাব তাওরাত আর ঈসা (আঃ)-এর কিতাব ইনজীল।"
+          },
+          {
+            "en": "Ibn Kathir uses the same following verse and lands elsewhere: on the reading sihran, the evident sense is the Torah and the Qur'an, since 28:49 follows and Allah often pairs those two. Al-Baghawi gives the case for sahiran: backing each other suits people and their actions better than books, so with sihran the phrase is used by extension. As for the view that 'Isa and Muhammad, peace be upon them, were meant, Ibn Kathir finds it far-fetched, because 'Isa is not mentioned here.",
+            "bn": "ইবন কাসীর পরের ওই আয়াতই ধরেন, কিন্তু পৌঁছান অন্য জায়গায়। সিহরান পড়লে তাঁর কাছে স্পষ্ট অর্থ তাওরাত ও কুরআন, কারণ পরেই আসছে ২৮:৪৯, আর আল্লাহ এ দুই কিতাবের কথা প্রায়ই একসঙ্গে বলেন। সাহিরান পাঠের যুক্তি দেন বাগাভী: একে অন্যকে মদদ দেওয়ার কথা বইয়ের চেয়ে মানুষ আর তাদের কাজের সঙ্গে বেশি মানায়। তাই সিহরান পড়লে কথাটা ধরতে হয় একটু প্রসারিত অর্থে। আর যাঁরা বলেন এখানে ঈসা ও মুহাম্মাদ (আলাইহিমাস সালাম) উদ্দেশ্য, তাঁদের মত ইবন কাসীরের কাছে দূরের, কেননা এখানে ঈসার কোনো উল্লেখ নেই।"
+          },
+          {
+            "en": "At-Tabari also keeps a small scene. Mujahid was beside Ibn 'Abbas (RA), who was seeking refuge with Allah between the Corner and the Maqam, and asked him: how do you read it, sihran or sahiran? Ibn 'Abbas gave no answer. 'Ikrima said sahiran, and Mujahid supposed that Ibn 'Abbas would have objected had he disliked it. Later Humayd told 'Ikrima of this and asked how he used to read it, the report not naming whom he meant, and the answer was sihran, the Torah and the Injil. The scene settles nothing; the reading stays open here.",
+            "bn": "তাবারী ছোট একটা দৃশ্যও ধরে রেখেছেন। ইবন আব্বাস (রাঃ) রুকন ও মাকামের মাঝে আল্লাহর আশ্রয় চেয়ে দোয়া করছিলেন, মুজাহিদ ছিলেন তাঁর পাশে। তিনি জিজ্ঞেস করলেন, আপনি কীভাবে পড়েন, সিহরান না সাহিরান? কোনো জবাব এল না। ইকরিমা বললেন, সাহিরান। মুজাহিদ ভাবলেন, অপছন্দ হলে ইবন আব্বাস নিশ্চয়ই আপত্তি করতেন। পরে হুমাইদ ইকরিমাকে ঘটনাটা জানিয়ে জিজ্ঞেস করলেন, তিনি এটা কীভাবে পড়তেন? কার কথা জানতে চাইলেন, বর্ণনায় তার নাম নেই। জবাব এল, সিহরান, মানে তাওরাত ও ইনজীল। এ দৃশ্যে প্রশ্নটার মীমাংসা হয় না, এখানেও তা খোলা থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Backing Each Other, Heard Rightly",
+          "bn": "একে অন্যের সমর্থন, ঠিকভাবে শুনলে"
+        },
+        "p": [
+          {
+            "en": "Tazahara: they back each other. As-Sa'di spells out the insult, that the Qur'an and the Torah cooperate in their magic and in leading people astray. Yet two glosses in Ibn Kathir let the same word be heard another way. As-Suddi explains it as each of the two confirming the other. Mujahid, for whom the two are Musa and Harun (AS), says they helped each other and each affirmed the other. The objectors looked at agreement and called it a plot.",
+            "bn": "তাযাহারা: তারা একে অন্যকে মদদ দেয়। অপবাদটা কী ছিল, সা'দী তা খুলে বলেন: কুরআন আর তাওরাত নাকি জাদুতে আর মানুষকে পথহারা করায় একে অন্যের সহযোগী। অথচ ইবন কাসীরের আনা দুটি ব্যাখ্যায় একই শব্দ অন্যভাবে শোনা যায়। সুদ্দী বলেন, এর মানে দুটির প্রতিটি অন্যটিকে সত্য বলেছে। মুজাহিদের মতে এ দুজন মূসা ও হারূন (আঃ)। তিনি বলেন, তাঁরা একে অন্যকে সাহায্য করেছেন, একে অন্যকে সত্য বলেছেন। আপত্তিকারীরা দেখেছিল মিল, আর তার নাম দিয়েছিল চক্রান্ত।"
+          },
+          {
+            "en": "Agreement is what one would expect of words sent by one Lord. Ibn Kathir shows the Qur'an setting the two Books together, in 6:91 and 6:92, in 6:154 and 6:155, and in the words of the jinn in 46:30. He adds Waraqa ibn Nawfal's words, this is the Namus sent down to Musa. No Book sent to the prophets, he concludes, is more complete or more noble than the Qur'an, and next to it in honour stands the Torah given to Musa (AS).",
+            "bn": "একই রবের পাঠানো কথায় মিল থাকবে, সেটাই তো স্বাভাবিক। ইবন কাসীর দেখান, কুরআন এ দুই কিতাবকে বারবার পাশাপাশি রেখেছে: ৬:৯১ ও ৬:৯২ আয়াতে, ৬:১৫৪ ও ৬:১৫৫ আয়াতে, আর ৪৬:৩০ আয়াতে জিনদের কথায়। সঙ্গে তিনি আনেন ওয়ারাকা ইবন নাওফালের কথা: এ সেই নামূস, যা মূসার উপর নাযিল হয়েছিল। তাঁর শেষ কথা, নবীদের কাছে পাঠানো কিতাবগুলোর মধ্যে কুরআনের চেয়ে পূর্ণ বা সম্মানিত আর কোনোটি নয়। মর্যাদায় তার পরেই মূসা (আঃ)-কে দেওয়া তাওরাত।"
+          },
+          {
+            "en": "Their last words are inna bi-kullin kafirun, we disbelieve in each. In each of the two, say Ibn Kathir and al-Qurtubi; in every Book on earth, says at-Tabari, Torah, Injil, Zabur and Furqan. By now the opening demand has undone itself, for no one sincerely asks for the like of a thing he rejects. As-Sa'di says as much: they try to cancel the truth with what is no proof, and their sayings contradict each other.",
+            "bn": "তাদের শেষ কথা: ইন্না বিকুল্লিন কাফিরূন, আমরা প্রতিটিই অস্বীকার করি। ইবন কাসীর ও কুরতুবী বলেন, দুটির প্রতিটিই। তাবারী বলেন, জমিনে যত কিতাব আছে সব: তাওরাত, ইনজীল, যাবূর, ফুরকান। এতক্ষণে প্রথম দাবিটা নিজে থেকেই ভেঙে পড়েছে। যে জিনিস কেউ মানেই না, তার মতো আরেকটা সে মন থেকে চায় কী করে? সা'দীও এ কথাই বলেন: যা কোনো দলিল নয়, তা দিয়ে তারা সত্যকে বাতিল করতে চায়, আর তাদের এক কথা আরেক কথাকে কাটে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Named Then, Not Now",
+          "bn": "নামগুলো তখনকার, আজকের নয়"
+        },
+        "p": [
+          {
+            "en": "Al-Kalbi, quoted by al-Baghawi and al-Qurtubi, ties the saying to an occasion. Quraysh sent to leading Jews of Madina to ask about Muhammad ﷺ, were told that his description was in the Torah, and when the answer came back they said this. Neither commentator grades the account, so it stands here only as al-Kalbi's. None of the commentaries read here attaches a hadith of the Prophet ﷺ to the verse.",
+            "bn": "কথাটার একটা উপলক্ষের বিবরণ দেন কালবী, বাগাভী ও কুরতুবীর উদ্ধৃতিতে। কুরাইশ মুহাম্মাদ ﷺ সম্পর্কে জানতে মদীনার কয়েকজন ইহুদি নেতার কাছে লোক পাঠিয়েছিল। তাদের জানানো হলো, তাঁর বর্ণনা তাওরাতে আছে। সে জবাব ফিরে আসার পর তারা এ কথা বলল। দুই তাফসীরকারের কেউই বিবরণটির মান বলেননি, তাই এখানে এটা কেবল কালবীর বর্ণনা হিসেবেই রইল। এখানে যেসব তাফসীর পড়া হয়েছে, তার কোনোটিই আয়াতটির সঙ্গে নবী ﷺ-এর কোনো হাদীস যুক্ত করেনি।"
+          },
+          {
+            "en": "The commentators name Quraysh, Jews of that time, and Pharaoh's court, and they name them for what was said then, about those messengers. The verse describes what it describes. It licenses nothing against any living person or community, Jewish, Arab or any other, and no one today inherits blame for a sentence spoken in that hour. Nor is it a charge to bring against a neighbour with a hard question. Asking in order to learn is not the same as setting terms in order to refuse.",
+            "bn": "তাফসীরকারেরা নাম নিয়েছেন কুরাইশের, সে সময়ের কিছু ইহুদির, আর ফিরআউনের দরবারের। নিয়েছেন তখন, সেই রাসূলদের নিয়ে যা বলা হয়েছিল, শুধু তার জন্য। আয়াতটি যা বর্ণনা করে, সেটুকুই বর্ণনা করে। ইহুদি, আরব বা অন্য যে-ই হোক, জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। সেই সময়ে বলা কোনো কথার দায় আজকের কারও ঘাড়ে আসে না। কোনো প্রতিবেশী কঠিন প্রশ্ন করলে তার বিরুদ্ধে তোলার অভিযোগও এটা নয়। জানার জন্য প্রশ্ন করা আর না মানার জন্য শর্ত দেওয়া এক কথা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before I Ask for Another Sign",
+          "bn": "আরেকটা নিদর্শন চাওয়ার আগে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di ends with a question of his own. Was their disbelief in both a search for the truth, and a following of something they had that was better than the two, or was it mere desire? The answer comes two verses later, in 28:50. But the question travels. I can ask for a clearer verse, a wiser teacher or a better moment, and mean it. I can also ask so that the asking never has to end.",
+            "bn": "সা'দী শেষ করেন নিজের একটা প্রশ্ন দিয়ে। দুটোকেই তাদের অস্বীকার করা কি ছিল সত্যের খোঁজ, আর এ দুটির চেয়ে ভালো কিছুর অনুসরণ? নাকি নিছক খেয়ালখুশি? জবাব আসে দুই আয়াত পরে, ২৮:৫০ আয়াতে। তবে প্রশ্নটা আমার কাছেও এসে পৌঁছায়। আরও স্পষ্ট আয়াত, আরও জ্ঞানী শিক্ষক, আরও ভালো সময় আমি মন থেকেই চাইতে পারি। আবার এমনভাবেও চাইতে পারি, যাতে চাওয়াটা কোনোদিন শেষ করতে না হয়।"
+          },
+          {
+            "en": "The verse gives me a way to know which I am doing. When I say I would obey if only the proof were like some other proof, I can look at how I treated that other one. The Qur'an reached its first listeners part by part, and it reaches me that way too: a line heard in prayer, a page opened after a hard day. The part that has come to me today is the part I am asked to answer.",
+            "bn": "আমি কোনটা করছি, তা চেনার উপায় আয়াতটিই দেখিয়ে দেয়। যখন বলি, প্রমাণটা অমুক প্রমাণের মতো হলে মেনে নিতাম, তখন দেখতে পারি সেই অমুক প্রমাণের সঙ্গে আমি কী করেছিলাম। কুরআন তার প্রথম শ্রোতাদের কাছে এসেছিল ভাগে ভাগে। আমার কাছেও সেভাবেই আসে: নামাযে শোনা এক লাইন, কঠিন একটা দিনের শেষে খোলা একটা পাতা। আজ যে অংশটুকু আমার কাছে এসেছে, আমাকে সাড়া দিতে বলা হয়েছে সেটুকুতেই।"
+          }
+        ]
+      }
+    ]
+  },
   "28:50": {
     "sections": [
       {

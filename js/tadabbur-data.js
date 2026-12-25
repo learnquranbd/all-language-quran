@@ -63253,6 +63253,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Go in freely where Allah has lifted the blame, hold back where a home belongs to others, and keep an honest reason in both, for He knows what you hide.",
     "lessonBn": "আল্লাহ যেখানে বাধা তুলে নিয়েছেন সেখানে নিশ্চিন্তে যান, যে ঘর অন্যের সেখানে থেমে যান, আর দুই জায়গাতেই উদ্দেশ্য সৎ রাখুন। আপনি যা লুকান, তিনি তা জানেন।"
+  },
+  "28:48": {
+    "reflectionEn": "The truth has come, and the first answer to it is a condition: why was he not given the like of what Musa was given? It sounds like a request for proof. The verse replies with a question of its own: was what Musa was given not refused as well? Then it lets us hear the refusal in full: two works of magic, and we believe in neither. So a missing sign was never the reason. I know this move from the inside. I tell myself I would change if the reminder were clearer, the moment better, the proof more like someone else's. But what did I do with the last clear thing that reached me? The part I have already been given is still waiting for my answer.",
+    "reflectionBn": "সত্য এসে গেছে, আর তার প্রথম জবাব হলো একটা শর্ত: মূসাকে যা দেওয়া হয়েছিল, তাঁকে তেমন কিছু দেওয়া হলো না কেন? শুনতে মনে হয়, তারা প্রমাণ চাইছে। আয়াতটি পাল্টা প্রশ্ন করে: মূসাকে যা দেওয়া হয়েছিল, তা-ও কি মানতে অস্বীকার করা হয়নি? তারপর সেই অস্বীকার পুরোটা আমাদের শুনিয়ে দেয়: দুটোই জাদু, আমরা কোনোটাই মানি না। তার মানে নিদর্শনের অভাব আসল কারণ ছিল না। এই কৌশল আমার নিজেরও চেনা। নিজেকে বলি, উপদেশটা আরেকটু স্পষ্ট হলে, সময়টা আরেকটু ভালো হলে, প্রমাণটা অমুকের মতো হলে আমি বদলে যেতাম। কিন্তু শেষ যে স্পষ্ট কথাটা আমার কাছে পৌঁছেছিল, তার সঙ্গে আমি কী করেছি? যেটুকু আগেই পেয়েছি, সেটুকু এখনো আমার সাড়ার অপেক্ষায়।",
+    "pointsEn": [
+      "What condition have I set before doing something I already know Allah asks of me?",
+      "When I ask for a clearer proof, how did I treat the last clear thing I was shown?",
+      "Is there a question I keep asking so that I never have to act on its answer?",
+      "Do I ever hold up one person's example only to belittle another, while following neither?",
+      "When guidance reaches me a little at a time, do I answer each part, or wait for everything to arrive at once?"
+    ],
+    "pointsBn": [
+      "আল্লাহ আমার কাছে কী চান, তা জেনেও কোন কাজটা করার আগে আমি শর্ত জুড়ে রেখেছি?",
+      "আরও স্পষ্ট প্রমাণ যখন চাই, তখন কি ভেবে দেখি, আগের স্পষ্ট কথাটার সঙ্গে আমি কী আচরণ করেছি?",
+      "এমন কোনো প্রশ্ন কি আছে, যা বারবার করি শুধু উত্তর মেনে কাজে নামতে হবে না বলে?",
+      "আমি কি কখনো একজনের উদাহরণ টানি কেবল আরেকজনকে ছোট করতে, অথচ দুজনের কারও পথেই চলি না?",
+      "হিদায়াত যখন অল্প অল্প করে আসে, আমি কি প্রতিটি অংশে সাড়া দিই, নাকি সবটা একবারে আসার অপেক্ষায় বসে থাকি?"
+    ],
+    "lessonEn": "Do not put off the truth by asking for it in another form. Answer the part of Allah's guidance that has already reached you.",
+    "lessonBn": "সত্যকে অন্য কোনো রূপে চেয়ে সাড়া দেওয়া পিছিয়ে দেবেন না। আল্লাহর যে হিদায়াত আপনার কাছে পৌঁছে গেছে, আগে সেটুকুতে সাড়া দিন।"
   }
 };
 
