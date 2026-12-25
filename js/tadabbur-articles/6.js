@@ -5079,6 +5079,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:55": {
+    "sections": [
+      {
+        "h": {
+          "en": "What the Word Thus Gathers",
+          "bn": "‘এভাবেই’ শব্দটি যা জড়ো করে"
+        },
+        "p": [
+          {
+            "en": "Wa-kadhalika nufassilu l-ayati wa-li-tastabina sabilu l-mujrimin: and thus do We detail the verses, and so that the way of the criminals may become clear. Six Arabic words close a passage about people. In 6:52 the Prophet ﷺ is told not to send away those who call upon their Lord; in 6:54 believers are met with peace and a promise of mercy. Both verses have articles of their own. This verse steps back from the scene and says what so much explaining is for.",
+            "bn": "ওয়া কাযালিকা নুফাসসিলুল আয়াতি ওয়া লিতাসতাবীনা সাবীলুল মুজরিমীন: এভাবেই আমি আয়াতগুলো খুলে খুলে বলি, আর যেন অপরাধীদের পথ স্পষ্ট হয়ে যায়। ছয়টি আরবি শব্দে মানুষকে ঘিরে চলা এক আলোচনা শেষ হচ্ছে। ৬:৫২ আয়াতে নবী ﷺ-কে বলা হয়েছে, যারা রবকে ডাকে তাদের যেন সরিয়ে না দেন। ৬:৫৪ আয়াতে মুমিনদের জন্য এসেছে সালাম আর রহমতের ওয়াদা। দুটি আয়াতেরই আলাদা নিবন্ধ আছে। এই আয়াত দৃশ্য থেকে এক পা পিছিয়ে এসে বলে দেয়, এত খুলে বলা কিসের জন্য।"
+          },
+          {
+            "en": "Thus points backward, for at-Tabari a long way. As We have set out for you in this surah, from its opening to here, Our argument against the idolaters and Our proofs, so We set out Our signs and proofs in every truth that the people of falsehood deny, until you can tell what in it is true from what is false, and what is sound from what is sick. Al-Baghawi reports the same comparison under it is said; his own first gloss is and in this way. Ibn Kathir has it reach back to the proofs given for the way of guidance, and to the blame of quarrelling and stubbornness.",
+            "bn": "‘এভাবেই’ কথাটি পেছনের দিকে ইশারা করে, আর তাবারী সেই ইশারাকে অনেক দূর পর্যন্ত নিয়ে যান। তাঁর ব্যাখ্যায়: এ সূরার শুরু থেকে এ পর্যন্ত মুশরিকদের বিরুদ্ধে আমার যুক্তি ও প্রমাণ যেভাবে আপনার সামনে খুলে ধরেছি, বাতিলপন্থীরা যে হক অস্বীকার করে তার প্রতিটিতে আমার নিদর্শন ও প্রমাণ সেভাবেই খুলে ধরি। তাতে কোনটা হক আর কোনটা বাতিল, কোনটা সুস্থ আর কোনটা অসুস্থ, তা আলাদা করে চেনা যায়। বাগাভী এই তুলনাটিই এনেছেন ‘বলা হয়’ বলে, তাঁর নিজের প্রথম অর্থ শুধু ‘আর এমনিভাবে’। ইবন কাসীরের মতে কথাটি ফিরে যায় হিদায়াতের পথের পক্ষে আগে দেওয়া দলিলগুলোর দিকে, আর তর্ক ও একগুঁয়েমির যে নিন্দা এসেছে তার দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Marked Apart, One by One",
+          "bn": "আলাদা করে, একে একে"
+        },
+        "p": [
+          {
+            "en": "Nufassilu is the verb for this work. Qatada and Ibn Zayd, in at-Tabari's reports, gloss it with a single word, nubayyin: We make clear. Al-Qurtubi defines tafsil as the kind of making clear through which meanings come to light. Al-Baghawi pairs two verbs, We mark apart and We make clear. As-Sa'di shows what is being marked apart: the road of guidance from the road of error, so that the guided may be guided by it, and the truth that ought to be walked stands out.",
+            "bn": "এ কাজের জন্য ক্রিয়াটি হলো নুফাসসিলু। তাবারীর বর্ণনায় কাতাদা ও ইবন যায়দ এর অর্থ করেছেন এক শব্দে, নুবায়্যিন: আমি স্পষ্ট করি। কুরতুবীর কাছে তাফসীল হলো এমন স্পষ্ট করা, যাতে অর্থগুলো প্রকাশ পায়। বাগাভী দুটি ক্রিয়া পাশাপাশি রাখেন: আলাদা করি, আর স্পষ্ট করি। কী থেকে কী আলাদা হচ্ছে, তা দেখান সাদী: হিদায়াতের পথ গোমরাহির পথ থেকে। তাতে হিদায়াতপ্রাপ্তরা পথ পায়, আর যে হকের পথে চলা উচিত তা চোখে পড়ে।"
+          },
+          {
+            "en": "Al-Qutabi, quoted by al-Qurtubi, hears pace in the word. We bring the verses one thing after another, he says, and do not send them down as a single joined whole. On that reading the detail lies in the timing too: a point, then the next point, each given room. How much is detailed? Al-Qurtubi says, everything you need in the matter of religion. Ibn Kathir says the verses are those whose explanation the people addressed need. Both measure it by need, and both have in view the people who are listening.",
+            "bn": "কুরতুবী কুতাবীর একটি কথা এনেছেন, যিনি এ শব্দে শোনেন গতির কথা: আমি আয়াতগুলো একটির পর একটি আনি, সব একসঙ্গে জোড়া লাগিয়ে নাযিল করি না। এভাবে পড়লে খুলে বলাটা সময়ের ভেতরেও ছড়িয়ে থাকে। একটি কথা, তারপর আরেকটি, প্রতিটির জন্য আলাদা জায়গা। কতটুকু খুলে বলা? কুরতুবী বলেন, দ্বীনের ব্যাপারে তোমাদের যা কিছু দরকার তার সবটুকু। ইবন কাসীর বলেন, যেসব আয়াতের ব্যাখ্যা সম্বোধিত মানুষদের দরকার। দুজনের মাপকাঠিই প্রয়োজন, আর দুজনের নজরেই আছে যারা শুনছে তারা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Opening, Five Endings",
+          "bn": "এক শুরু, পাঁচ সমাপ্তি"
+        },
+        "p": [
+          {
+            "en": "The clause kadhalika nufassilu l-ayat comes five times in the Qur'an. Three times it ends with a people: those who know (7:32), those who reflect (10:24), those who reason (30:28). At 7:174 it ends with a hope, that perhaps they will return. Only here does it end with a road. The first three say who will benefit from the detail; this one says what the detail brings into view. This comparison is the article's own, made by reading the five verses side by side; none of the commentaries read here draws it.",
+            "bn": "কাযালিকা নুফাসসিলুল আয়াত কথাটি কুরআনে পাঁচবার এসেছে। তিনবার শেষ হয়েছে মানুষের কথা দিয়ে: যারা জানে (৭:৩২), যারা চিন্তা করে (১০:২৪), যারা বুদ্ধি খাটায় (৩০:২৮)। ৭:১৭৪ আয়াতে শেষ হয়েছে এক আশা দিয়ে, হয়তো তারা ফিরে আসবে। শুধু এখানেই শেষে আছে একটি পথ। প্রথম তিনটি বলে, খুলে বলায় কার উপকার হবে। এটি বলে, খুলে বললে চোখের সামনে কী ভেসে ওঠে। এ তুলনা এই নিবন্ধের নিজের, পাঁচটি আয়াত পাশাপাশি পড়ে টানা। এখানে পড়া কোনো তাফসীর এটি টানেনি।"
+          },
+          {
+            "en": "This ending also begins with words that need explaining: and so that, as though another purpose had already been named. Al-Qurtubi asks which verb the so that hangs on, and gives three accounts. The Kufan grammarians supply the missing words: We detail the verses to make things clear to you, and so that the way may become plain. An-Nahhas says none of this needs supplying; for him the sense is, thus do We detail the verses, We have detailed them. And it is said that the and leans on the meaning: so that the truth may appear, and so that the way may become clear.",
+            "bn": "এই শেষ অংশের শুরুর কথাটুকুর ব্যাখ্যা লাগে: ‘আর যেন’, মনে হয় আগে আরেকটি উদ্দেশ্য বলা হয়ে গেছে। কুরতুবী প্রশ্ন তোলেন, এই ‘যেন’ কোন ক্রিয়ার সঙ্গে যুক্ত। তারপর তিনটি ব্যাখ্যা দেন। কুফার ব্যাকরণবিদেরা না-বলা কথাটুকু বসিয়ে নেন: আয়াতগুলো খুলে বলি তোমাদের কাছে স্পষ্ট করার জন্য, আর যেন পথটি স্পষ্ট হয়। নাহহাস বলেন, এসব বসানোর কোনো দরকার নেই, তাঁর কাছে কথাটির মর্ম হলো: এভাবেই আমি আয়াতগুলো খুলে বলি, সেগুলো আমি খুলে বলেছি। আর বলা হয়, ‘আর’ যুক্ত হয়েছে অর্থের সঙ্গে: যেন হক প্রকাশ পায়, আর যেন পথটি স্পষ্ট হয়।"
+          },
+          {
+            "en": "The Muyassar's paraphrase has the same two steps as that last account: so that the truth becomes clear, and so that the way of the people of falsehood who oppose the messengers comes into the open. As-Sa'di also speaks first of the truth that ought to be walked, and only then of the way that ought to be left. The likeness is this article's own observation; neither of them discusses the grammar. Yet in both, the wrong road is shown second, after light has fallen on the right road.",
+            "bn": "শেষ ব্যাখ্যাটির মতো দুটি ধাপ মুয়াসসারের কথাতেও আছে: যেন হক স্পষ্ট হয়, আর যেন রাসূলদের বিরোধিতাকারী বাতিলপন্থীদের পথ প্রকাশ পায়। সাদীও আগে বলেন সেই হকের কথা যে পথে চলা উচিত, তারপর বলেন সেই পথের কথা যা ছাড়া উচিত। মিলটি এই নিবন্ধ নিজে লক্ষ করেছে, দুজনের কেউই ব্যাকরণের আলোচনায় যাননি। তবু দুজনের কথাতেই ভুল পথটি আসে পরে, সঠিক পথে আলো পড়ার পর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "You See It, or It Shows",
+          "bn": "আপনি দেখবেন, নাকি পথই ফুটে উঠবে"
+        },
+        "p": [
+          {
+            "en": "The second half of the verse is read in different ways, and the meaning shifts a little with each. At-Tabari reports that the readers of Madina generally read wa-li-tastabina sabila, with the way as the thing seen: so that you, Muhammad, may see clearly the way of the criminals. Al-Baghawi gives the same reading to the people of Madina and glosses the verb as coming to know. Ibn Kathir leaves the address open when he explains it: O Muhammad, or O you who are being addressed.",
+            "bn": "আয়াতের দ্বিতীয় অংশ একাধিকভাবে পড়া হয়, আর প্রতিটিতে অর্থ একটু করে সরে। তাবারী জানান, মদীনার ক্বারীরা সাধারণভাবে পড়েন ওয়া লিতাসতাবীনা সাবীলা। এতে পথটি হলো দেখার জিনিস: যেন আপনি, হে মুহাম্মাদ, অপরাধীদের পথ স্পষ্ট দেখতে পান। বাগাভীও মদীনাবাসীর এই পাঠই উল্লেখ করেন, আর ক্রিয়াটির অর্থ করেন জানতে পারা। ইবন কাসীর ব্যাখ্যায় সম্বোধনটি খোলা রাখেন: হে মুহাম্মাদ, অথবা হে সম্বোধিত জন।"
+          },
+          {
+            "en": "In the other readings the way itself does the appearing. Al-Baghawi names Hamza, al-Kisa'i and the reciter Abu Bakr for wa-li-yastabina sabilu, with ya', and gives wa-li-tastabina sabilu, with ta', to the rest; that is the form in the text shown above. At-Tabari sorts them by city: ya' with the readers of Kufa generally, ta' with some of the Makkans and some of the Basrans. He paraphrases the ta' form: so that the way of the criminals becomes plain to you and to the believers.",
+            "bn": "অন্য পাঠগুলোতে পথ নিজেই প্রকাশ পায়। বাগাভী ইয়া দিয়ে ওয়া লিয়াসতাবীনা সাবীলু পাঠে নাম নেন হামযা, কিসাঈ ও ক্বারী আবু বকরের। বাকিদের পাঠ তা দিয়ে, ওয়া লিতাসতাবীনা সাবীলু, উপরে দেখানো আয়াতে এটিই আছে। তাবারী ভাগ করেন শহর ধরে: ইয়া দিয়ে পড়েন সাধারণভাবে কুফার ক্বারীরা, তা দিয়ে পড়েন মক্কার কিছু আর বসরার কিছু ক্বারী। তা দিয়ে পড়া রূপটির অর্থ তিনি করেন: যেন অপরাধীদের পথ আপনার কাছে ও মুমিনদের কাছে স্পষ্ট হয়ে যায়।"
+          },
+          {
+            "en": "Between ya' and ta' here, at-Tabari says, nothing changes but the gender of a noun. Sabil, way, is masculine in the speech of Tamim and feminine in the speech of the Hijaz, say at-Tabari and al-Qurtubi, and at-Tabari adds the people of Najd to Tamim. The Qur'an itself uses both. Al-Qurtubi and al-Baghawi point to 7:146, where the way of right conduct takes a masculine pronoun, and to 3:99, where the way of Allah takes a feminine one.",
+            "bn": "তাবারী বলেন, এখানে ইয়া আর তা, এ দুয়ের ফারাক শুধু একটি শব্দের লিঙ্গে। সাবীল মানে পথ। তাবারী ও কুরতুবী বলেন, তামীম গোত্রের ভাষায় শব্দটি পুংলিঙ্গ, হিজাযবাসীর ভাষায় স্ত্রীলিঙ্গ। তামীমের সঙ্গে তাবারী নজদবাসীর কথাও যোগ করেন। কুরআনে দুই ব্যবহারই আছে। কুরতুবী ও বাগাভী দেখান ৭:১৪৬ আয়াত, যেখানে সঠিক পথের জন্য পুংলিঙ্গ সর্বনাম এসেছে, আর ৩:৯৯ আয়াত, যেখানে আল্লাহর পথের জন্য এসেছে স্ত্রীলিঙ্গ সর্বনাম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wider Than One Listener",
+          "bn": "একজন শ্রোতার চেয়ে বড়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari has a preference, and he gives his reason. He chooses sabilu, the way as the thing that becomes clear, because Allah detailed His verses so that everyone addressed by them could tell truth from falsehood, all of them and not some without others. Whoever reads sabila, he says, has confined that making clear to the Prophet ﷺ. Once the way is the subject, ta' and ya' are equal to him: two readings widespread among the reciters of the cities, two well-known usages of the Arabs, and no ground for choosing between them.",
+            "bn": "তাবারীর একটি পছন্দ আছে, কারণও তিনি বলেন। তিনি বেছে নেন সাবীলু, অর্থাৎ পথ নিজেই স্পষ্ট হয়। কেননা আল্লাহ আয়াতগুলো খুলে বলেছেন যেন যাদের উদ্দেশে বলা, তারা সবাই হককে বাতিল থেকে আলাদা করে চিনতে পারে, কিছু লোককে বাদ দিয়ে কিছু লোক নয়। তাঁর কথায়, যে সাবীলা পড়ে সে এই স্পষ্ট হওয়াকে নবী ﷺ-এর মধ্যে সীমিত করে ফেলে। পথ নিজে স্পষ্ট হয়, এভাবে পড়লে তা আর ইয়া তাঁর কাছে সমান: দুটিই নানা শহরের ক্বারীদের মধ্যে প্রচলিত পাঠ, দুটিই আরবদের চেনা ব্যবহার, একটিকে রেখে অন্যটি বাছার কারণ নেই।"
+          },
+          {
+            "en": "Al-Qurtubi takes up a question that arises once the verb is read as an address to the Prophet ﷺ: did he not already see that way clearly? He gives az-Zajjaj's answer. An address to the Prophet ﷺ is an address to his community, so the sense is: so that you, all of you, may see clearly the way of the criminals. Al-Qurtubi ends his comment on the same note, that the ta' speaks to the Prophet ﷺ and his community is meant. At-Tabari and az-Zajjaj reason differently, yet each leaves room for the ordinary listener.",
+            "bn": "ক্রিয়াটিকে নবী ﷺ-এর প্রতি সম্বোধন ধরলে একটি প্রশ্ন ওঠে, কুরতুবী সেটি তোলেন: তিনি কি সে পথ আগে থেকেই স্পষ্ট দেখতেন না? জবাবটি তিনি আনেন যাজ্জাজের কাছ থেকে। নবী ﷺ-কে সম্বোধন মানে তাঁর উম্মতকে সম্বোধন। তাই অর্থ দাঁড়ায়: যেন তোমরা সবাই অপরাধীদের পথ স্পষ্ট দেখতে পাও। কুরতুবী আলোচনা শেষও করেন একই কথায়, তা দিয়ে সম্বোধন নবী ﷺ-কে, আর উদ্দেশ্য তাঁর উম্মত। তাবারী ও যাজ্জাজের যুক্তি আলাদা, তবু দুজনের কথাতেই সাধারণ শ্রোতার জায়গা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Road Left Unsaid",
+          "bn": "যে পথের নাম নেওয়া হয়নি"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi asks one more thing: why is the way of the believers not mentioned? He records two answers. The first is that it has been left unsaid, as in 16:81, which speaks of garments that protect you from the heat and means the cold as well. So here the full sense would be: and so that the way of the believers may become clear too. The second is that naming one is enough, since once the way of the criminals is clear, the way of the believers has become clear.",
+            "bn": "কুরতুবী আরও একটি প্রশ্ন করেন: মুমিনদের পথের কথা বলা হলো না কেন? তিনি দুটি জবাব লেখেন। প্রথম জবাব, কথাটি না বলে রেখে দেওয়া হয়েছে, যেমন ১৬:৮১ আয়াতে আছে এমন পোশাকের কথা যা তোমাদের গরম থেকে বাঁচায়, অথচ ঠান্ডাও সেখানে উদ্দেশ্য। এখানেও পুরো অর্থ হবে: আর যেন মুমিনদের পথও স্পষ্ট হয়। দ্বিতীয় জবাব, একটির নাম নেওয়াই যথেষ্ট। অপরাধীদের পথ স্পষ্ট হয়ে গেলে মুমিনদের পথও স্পষ্ট হয়ে যায়।"
+          },
+          {
+            "en": "The two answers place the believers' way differently. In the first it belongs to the sentence, though the hearer has to supply it. In the second it follows from what the sentence says. The surah does name the other road in its own time: 6:126 says, and this is the path of your Lord, straight, and then uses the verb of this verse again, We have detailed the verses for a people who remember. That link is this article's own reading of the surah, offered beside al-Qurtubi's answers and not as one of them.",
+            "bn": "দুই জবাবে মুমিনদের পথের জায়গা দুই রকম। প্রথমটিতে সেটি বাক্যেরই অংশ, শুধু শ্রোতাকে তা বুঝে নিতে হয়। দ্বিতীয়টিতে সেটি বেরিয়ে আসে বাক্যের কথা থেকে। অন্য পথটির কথা এ সূরা সময়মতো নিজেই বলেছে। ৬:১২৬ আয়াতে আছে, আর এটি তোমার রবের পথ, সরল। তারপর আবার এই আয়াতের ক্রিয়াটিই ফিরে আসে: যারা উপদেশ নেয় তাদের জন্য আমি আয়াতগুলো খুলে বলেছি। এ সংযোগ এই নিবন্ধের নিজের পাঠ, কুরতুবীর জবাবগুলোর পাশে রাখা হলো, তাদের একটি হিসেবে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Shown So It Can Be Left",
+          "bn": "দেখানো হয় যেন ছাড়া যায়"
+        },
+        "p": [
+          {
+            "en": "Whose way is it? Ibn Zayd, in at-Tabari, keeps to the scene: the criminals are those who told the Prophet ﷺ to drive these people away, the demand told in the article on 6:52. Ibn Kathir reads it widely, the criminals who oppose the messengers, and the Muyassar says the people of falsehood who oppose the messengers. One answer points to a single demand made at one time, the other to a stance taken against messengers in general. Each of them describes the criminals by what they did.",
+            "bn": "পথটি কাদের? তাবারীর বর্ণনায় ইবন যায়দ দৃশ্যের ভেতরেই থাকেন: অপরাধী হলো তারা, যারা নবী ﷺ-কে বলেছিল এই মানুষদের তাড়িয়ে দিতে। সে দাবির কথা আছে ৬:৫২ আয়াতের নিবন্ধে। ইবন কাসীর অর্থটি চওড়া করেন: যে অপরাধীরা রাসূলদের বিরোধিতা করে। মুয়াসসার বলে, রাসূলদের বিরোধী বাতিলপন্থীরা। এক জবাব দেখায় এক সময়ের একটি দাবি, অন্যটি দেখায় সাধারণভাবে রাসূলদের বিরুদ্ধে দাঁড়ানোর অবস্থান। দুই জবাবেই অপরাধীদের চেনানো হয়েছে তাদের কাজ দিয়ে।"
+          },
+          {
+            "en": "As-Sa'di says why such a way should be shown at all. It leads to Allah's displeasure and His punishment. When it is clear and plain, it can be avoided and kept at a distance; were it doubtful and confused, this noble purpose would not be reached. The clarity, then, serves the person walking. A wrong road that looks wrong has lost much of its pull. The harder case is the blurred road, where a person can go a long way before asking where it leads.",
+            "bn": "এমন পথ দেখানোই বা কেন, তা বলেন সাদী। এ পথ নিয়ে যায় আল্লাহর অসন্তুষ্টি ও শাস্তির দিকে। পথটি স্পষ্ট ও পরিষ্কার হলে তা এড়ানো যায়, দূরে থাকা যায়। ঝাপসা আর গোলমেলে হলে এই মহৎ উদ্দেশ্য পূরণ হতো না। স্পষ্টতা তাই পথচারীরই কাজে লাগে। ভুল পথকে ভুল বলে চেনা গেলে তার টান অনেকটাই কমে যায়। কঠিন হলো ঝাপসা পথটি, যে পথে মানুষ অনেক দূর চলে যায়, তারপর জিজ্ঞেস করে এর শেষ কোথায়।"
+          },
+          {
+            "en": "This needs saying plainly. The verse speaks of a way, and it licenses nothing against any living person or community. It hands nobody a list of names, and it gives no one the right to call a neighbour, a rival or a group by the word it uses. Who ends where is known to Allah. What the reader receives is knowledge of a road, so as to keep off it, beginning with his or her own steps.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি বলছে একটি পথের কথা, জীবিত কোনো মানুষ বা জনগোষ্ঠীর বিরুদ্ধে কিছুর অনুমতি এ আয়াত দেয় না। এটি কারও হাতে নামের তালিকা তুলে দেয় না। প্রতিবেশী, প্রতিপক্ষ বা কোনো দলকে এই শব্দে ডাকার অধিকারও কাউকে দেয় না। কার শেষ কোথায়, তা আল্লাহ জানেন। পাঠক পান একটি পথের জ্ঞান, যেন সে পথ থেকে দূরে থাকা যায়, আর শুরুটা নিজের পা থেকেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where My Own Road Blurs",
+          "bn": "আমার পথ যেখানে ঝাপসা"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here sets a hadith beside this verse itself, so none is quoted. Its own words give enough to practise. Detail is how the Qur'an makes a way clear, and the same can be done, in a small way, with a habit that troubles me: where does it start, what does it ask of me next, who is hurt by it, and where does it end? Vague guilt seldom changes a step. A wrong seen part by part is easier to leave.",
+            "bn": "এখানে পড়া কোনো তাফসীর ঠিক এই আয়াতের পাশে কোনো হাদীস রাখেনি, তাই এখানেও কোনো হাদীস আনা হলো না। আমল করার জন্য আয়াতের নিজের কথাই যথেষ্ট। কুরআন খুলে খুলে বলে পথ স্পষ্ট করে। যে অভ্যাস আমাকে খোঁচায়, ছোট পরিসরে তার বেলাতেও তা করা যায়: এর শুরু কোথায়, এরপর আমার কাছে কী চায়, এতে কার কষ্ট হয়, আর শেষ কোথায়? অস্পষ্ট অপরাধবোধে পা কমই বদলায়। ভুলটা অংশ ধরে ধরে দেখতে পেলে ছাড়া সহজ হয়।"
+          },
+          {
+            "en": "Al-Qutabi's point about pace helps here too. The verses came one thing after another, so I need not expect every blurred corner to clear in one evening. I can take one matter this week, read what the Qur'an says about it, and ask Allah to show it to me as it is. And when a way has become clear, the next step is the one as-Sa'di names: to keep away from it. Which road have I been calling unclear because I already know where it goes?",
+            "bn": "কুতাবীর গতির কথাটিও এখানে কাজে লাগে। আয়াত এসেছে একটির পর একটি, তাই এক সন্ধ্যায় সব ঝাপসা কোণ পরিষ্কার হবে, এমন আশা করার দরকার নেই। এ সপ্তাহে একটি বিষয় ধরতে পারি, কুরআন সে বিষয়ে কী বলে তা পড়তে পারি, আর আল্লাহর কাছে চাইতে পারি তিনি যেন বিষয়টি যেমন আছে তেমনই আমাকে দেখান। পথ স্পষ্ট হয়ে গেলে পরের ধাপ সেটাই যা সাদী বলেন: তা থেকে দূরে থাকা। কোন পথকে আমি অস্পষ্ট বলে চলেছি, কারণ আসলে জানি সেটি কোথায় যায়?"
+          }
+        ]
+      }
+    ]
+  },
   "6:56": {
     "sections": [
       {

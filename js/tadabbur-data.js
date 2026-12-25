@@ -60853,6 +60853,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not call a thing forbidden or holy on your own word; ask what Allah has said, and let what He gave you reach the people it can help.",
     "lessonBn": "নিজের কথায় কোনো কিছুকে হারাম বা পবিত্র বানাবেন না। আল্লাহ কী বলেছেন, তা জেনে নিন। আর তাঁর দেওয়া নিয়ামত তাদের কাছে পৌঁছাতে দিন, যাদের তা কাজে লাগে।"
+  },
+  "6:55": {
+    "reflectionEn": "Some wrongs are easy to refuse because they look like wrongs. Others arrive blurred: a habit with a good excuse, a deal everyone seems to accept, a joke that costs someone else. This verse says that Allah sets out His verses in detail, and that through this the way of the criminals becomes clear. A way that can be seen can be avoided. It shows me a road and gives me no names, so the first person I check against it is myself. Where have I let something stay vague because seeing it clearly would mean leaving it? And when I open the Quran, do I let it point at my own steps before anyone else's?",
+    "reflectionBn": "কিছু অন্যায় দেখতেই অন্যায়, তাই ফিরিয়ে দেওয়া সহজ। কিছু আসে ঝাপসা হয়ে: ভালো অজুহাতে মোড়া কোনো অভ্যাস, সবাই মেনে নিয়েছে এমন কোনো লেনদেন, এমন কোনো ঠাট্টা যার দাম দেয় অন্য কেউ। এ আয়াত বলছে, আল্লাহ তাঁর আয়াতগুলো খুলে খুলে বলেন, আর তাতে অপরাধীদের পথ স্পষ্ট হয়ে যায়। যে পথ দেখা যায়, সে পথ এড়ানোও যায়। আয়াতটি আমাকে পথ দেখায়, কারও নাম দেয় না। তাই এর সামনে প্রথম যাকে দাঁড় করাই, সে আমি নিজে। কোন জিনিসটা আমি ঝাপসাই থাকতে দিয়েছি, কারণ স্পষ্ট দেখলে সেটা ছাড়তে হবে? আর কুরআন খুললে আমি কি তাকে অন্য কারও আগে আমার নিজের পায়ের দিকে আঙুল তুলতে দিই?",
+    "pointsEn": [
+      "Which habit of mine have I kept calling a grey area, and what would I see if I looked at it step by step?",
+      "When did I last change something because a verse made it clear to me, and not only because I was caught or embarrassed?",
+      "Do I read about wrongdoers in the Quran to examine my own steps, or to think of someone else?",
+      "What is one matter I could study properly this week, so that I stop guessing about it?",
+      "Who helps me see plainly when I am drifting, and do I thank them or avoid them?"
+    ],
+    "pointsBn": [
+      "আমার কোন অভ্যাসকে আমি বারবার ‘এতে তেমন কিছু নেই’ বলে পাশ কাটাই? ধাপে ধাপে তাকালে সেখানে কী দেখতাম?",
+      "শেষ কবে কোনো আয়াত আমার কাছে বিষয়টা স্পষ্ট করেছে বলে নিজেকে বদলেছি, শুধু ধরা পড়ে বা লজ্জায় পড়ে নয়?",
+      "কুরআনে অন্যায়কারীদের কথা পড়ে আমি কি নিজের পথ যাচাই করি, নাকি অন্য কারও কথা ভাবি?",
+      "এ সপ্তাহে কোন একটি বিষয় ঠিকমতো জেনে নিতে পারি, যাতে আর আন্দাজে চলতে না হয়?",
+      "আমি সরে যেতে থাকলে কে আমাকে সোজাসুজি ধরিয়ে দেয়? আমি কি তাকে ধন্যবাদ দিই, নাকি এড়িয়ে চলি?"
+    ],
+    "lessonEn": "Let the Quran make the wrong road clear to you in detail, then use that clarity to keep your own feet off it, never to label other people.",
+    "lessonBn": "কুরআনকে ভুল পথটি আপনার সামনে খুলে খুলে স্পষ্ট করতে দিন। তারপর সেই স্পষ্টতা দিয়ে নিজের পা সে পথ থেকে দূরে রাখুন, অন্যের গায়ে তকমা লাগাতে নয়।"
   }
 };
 
