@@ -63413,6 +63413,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah sees every wrong and is able to help. Stay within His limits while you wait, ask Him first, and never write yourself a permission He has not given.",
     "lessonBn": "আল্লাহ প্রতিটি জুলুম দেখেন, আর তিনি সাহায্য করতে সক্ষম। অপেক্ষার সময় তাঁর সীমার ভেতরে থাকুন, সবার আগে তাঁর কাছেই চান, আর যে অনুমতি তিনি দেননি তা নিজেকে নিজে দেবেন না।"
+  },
+  "24:5": {
+    "reflectionEn": "A sentence about someone's honour has left my mouth, and I cannot prove it. The verse before this one is severe with such a speaker. Then comes one small word: except. Whoever turns back after that and sets things right finds Allah Forgiving and Merciful. Two things are asked, not one. Regret can stay hidden in the chest while the person I named goes on living with what I said. Setting right has to travel where the words travelled. And when someone else has turned back, I am asked for something too: to stop calling them by what they once did. Whose name do I still owe a repair? And whom have I refused to let change?",
+    "reflectionBn": "কারও সম্মান নিয়ে একটা কথা মুখ থেকে বেরিয়ে গেছে, অথচ প্রমাণ আমার হাতে নেই। আগের আয়াতটি এমন বক্তার ব্যাপারে খুব কঠোর। তারপরই ছোট্ট একটি শব্দ: তবে। এরপর যে ফিরে আসে আর শুধরে নেয়, সে আল্লাহকে পায় ক্ষমাশীল, পরম দয়ালু হিসেবে। চাওয়া হয়েছে দুটি জিনিস, একটি নয়। অনুতাপ বুকের ভেতর লুকিয়ে থাকতে পারে, আর ওদিকে যার নাম নিয়েছি সে আমার কথার বোঝা বয়ে বেড়ায়। শুধরে নেওয়াকে তাই সেখানে পৌঁছাতে হয়, যেখানে যেখানে কথাটা পৌঁছেছে। আবার অন্য কেউ যখন ফিরে আসে, আমার কাছেও কিছু চাওয়া হয়: পুরোনো দোষের নামে তাকে আর না ডাকা। কার সুনাম মেরামত করা এখনো আমার বাকি? আর কাকে আমি বদলাতেই দিইনি?",
+    "pointsEn": [
+      "Is there something I said about a person that I have regretted in private but never taken back before those who heard it?",
+      "If I was sure of a thing but could not prove it, can I still admit that it was not mine to say?",
+      "What would it take to ask pardon of the person I talked about, and not only of Allah?",
+      "Whom do I still know by an old fault they have left behind, and what name would be fair to them today?",
+      "What one habit would keep my tongue from going back to the same kind of talk?"
+    ],
+    "pointsBn": [
+      "কারও সম্পর্কে এমন কিছু কি বলেছি, যার জন্য একা একা আফসোস করেছি, কিন্তু যারা শুনেছিল তাদের সামনে কথাটা ফিরিয়ে নিইনি?",
+      "কোনো ব্যাপারে নিশ্চিত ছিলাম অথচ প্রমাণ ছিল না, এমন হলে কি মানতে পারি যে কথাটা বলার অধিকার আমার ছিল না?",
+      "শুধু আল্লাহর কাছে নয়, যাকে নিয়ে কথা বলেছি তার কাছেও মাফ চাইতে আমাকে কী করতে হবে?",
+      "কাকে আমি এখনো এমন এক পুরোনো দোষ দিয়ে চিনি, যা সে ছেড়ে এসেছে? আজ তাকে কোন নামে ডাকলে ইনসাফ হয়?",
+      "কোন একটি অভ্যাস আমার জিভকে আবার সেই ধরনের কথায় ফিরে যাওয়া থেকে আটকে রাখতে পারে?"
+    ],
+    "lessonEn": "If your words have wounded someone's honour, turn back to Allah, take them back and mend the harm; and when someone else repents, stop naming them by their old fault.",
+    "lessonBn": "আপনার কথায় কারও সম্মানে আঘাত লেগে থাকলে আল্লাহর দিকে ফিরে আসুন, কথাটা ফিরিয়ে নিন, ক্ষতিটা শুধরে দিন। আর অন্য কেউ তওবা করলে পুরোনো দোষের নামে তাকে আর ডাকবেন না।"
   }
 };
 

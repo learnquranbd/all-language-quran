@@ -319,6 +319,142 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "24:5": {
+    "sections": [
+      {
+        "h": {
+          "en": "An Exception, But From What",
+          "bn": "ব্যতিক্রম, কিন্তু কোনটি থেকে"
+        },
+        "p": [
+          {
+            "en": "Illa alladhina tabu min ba'di dhalika wa-aslahu, fa-inna Allaha ghafurun rahim: except those who repent after that and set right, for Allah is Forgiving, Merciful. The reflection on 3:89 explains these same eleven Arabic words where they follow another verdict. Here they follow 24:4, which speaks of the one who throws a charge of indecency at a chaste person and brings no four witnesses. At-Tabari says what 'after that' means in this place: after they have committed the offence of accusing chaste women. The way back opens for the person whose tongue did the harm.",
+            "bn": "ইল্লাল্লাযীনা তাবূ মিম বা'দি যালিকা ওয়া আসলাহূ, ফা ইন্নাল্লাহা গাফূরুর রাহীম: তবে যারা এরপর তওবা করে আর শুধরে নেয়, কেননা আল্লাহ ক্ষমাশীল, পরম দয়ালু। এই একই ১১টি আরবি শব্দ অন্য এক রায়ের পরে এসেছে ৩:৮৯ আয়াতে, শব্দগুলোর ব্যাখ্যা সেখানকার আলোচনায় আছে। এখানে এরা এসেছে ২৪:৪ আয়াতের পরে। সে আয়াত এমন লোকের কথা বলে, যে কোনো সতী মানুষের দিকে অশ্লীলতার অভিযোগ ছুড়ে দেয় অথচ চারজন সাক্ষী আনে না। 'এরপর' বলতে এখানে কী বোঝায়, তাবারী তা বলে দেন: সতী নারীদের অপবাদ দেওয়ার অপরাধটি করে ফেলার পর। যার জিভ ক্ষতিটা করেছে, ফেরার পথ খুলছে তারই জন্য।"
+          },
+          {
+            "en": "An exception has to be taken from something, and that is where the discussion of this verse begins. Al-Qurtubi counts three rulings in 24:4: a penalty, the refusal of the accuser's testimony for ever, and the name fasiq, one who has left obedience. On two of them he reports consensus. The exception does not undo the penalty, apart from a report from ash-Sha'bi, and it does lift the name. What people disagreed about is the one in the middle. The reflection on 24:4 gives that dispute in brief, so here each side gets a short hearing, and then come the verse's own two verbs: repent, and set right.",
+            "bn": "ব্যতিক্রম মানেই কোনো কিছু থেকে আলাদা করা। কী থেকে আলাদা করা হলো, এ আয়াতের আলোচনা শুরু হয় সেখান থেকেই। কুরতুবী ২৪:৪ আয়াতে তিনটি বিধান গোনেন: শাস্তি, অপবাদদাতার সাক্ষ্য চিরতরে প্রত্যাখ্যান, আর ফাসিক নাম, মানে যে আনুগত্য থেকে বেরিয়ে গেছে। এর দুটিতে তিনি ইজমার কথা জানান। এ ব্যতিক্রমে শাস্তি বাতিল হয় না, শুধু শা'বীর একটি বর্ণনা এর বাইরে। আর ফাসিক নামটা উঠে যায়। মতভেদ মাঝেরটি নিয়ে। ২৪:৪ আয়াতের আলোচনায় সেই মতভেদ সংক্ষেপে আছে। তাই এখানে দুই পক্ষের কথা অল্পে শোনা হবে, তারপর আসবে আয়াতের নিজের দুটি ক্রিয়া: তওবা করা আর শুধরে নেওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "His Name and His Word Restored",
+          "bn": "নাম ফেরে, সাক্ষ্যও ফেরে"
+        },
+        "p": [
+          {
+            "en": "The first side takes the exception back to both. When he repents, the name goes and his testimony is accepted again. Al-Qurtubi calls this the view of the majority, and Ibn Kathir names Malik, ash-Shafi'i and Ahmad ibn Hanbal. Al-Qurtubi gives the reasoning: the testimony was refused because of the fisq, so when repentance removes the fisq, the testimony is accepted. At-Tabari relays the view from Ibn 'Abbas (RA) and chooses it himself. Allah, he says, set no condition in His Book that the testimony stay refused for ever after the penalty. As-Sa'di calls it the sound view.",
+            "bn": "প্রথম পক্ষের মতে ব্যতিক্রমটি দুটোর দিকেই ফেরে। তওবা করলে ফাসিক নামও যায়, সাক্ষ্যও আবার কবুল হয়। কুরতুবী একে বলেন অধিকাংশ আলেমের মত। ইবন কাসীর নাম নেন মালিক, শাফিঈ ও আহমাদ ইবন হাম্বলের। যুক্তিটা দেন কুরতুবী: সাক্ষ্য ফিরিয়ে দেওয়া হয়েছিল ফিসকের কারণে, তাই তওবায় ফিসক চলে গেলে সাক্ষ্যও কবুল হয়। তাবারী মতটি ইবন আব্বাস (রাঃ) থেকে আনেন, আর নিজেও এটিই বেছে নেন। তিনি বলেন, শাস্তির পর সাক্ষ্য চিরকাল অগ্রাহ্য থাকবে, আল্লাহ তাঁর কিতাবে এমন শর্ত দেননি। সা'দী এ মতকেই সহীহ বলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Between Him and His Lord",
+          "bn": "তার আর তার রবের মাঝে"
+        },
+        "p": [
+          {
+            "en": "The other side takes the exception back to the last clause only. Shurayh the judge, Ibrahim an-Nakha'i, al-Hasan al-Basri and Abu Hanifa held that repentance lifts the name fasiq, while the testimony stays refused. At-Tabari reports the reason given on this side, that 24:4 tied the refusal to the word 'ever', and he relays Shurayh's phrase: his repentance is between him and his Lord. This is no denial of mercy. Shurayh put both halves in one sentence: Allah accepts his repentance, and I do not accept his testimony. What stays closed, on this view, is a place in a human court, not the way to Allah.",
+            "bn": "অন্য পক্ষের মতে ব্যতিক্রমটি ফেরে শুধু শেষ বাক্যের দিকে। বিচারক শুরাইহ, ইবরাহীম নাখাঈ, হাসান বসরী ও আবু হানীফার মতে তওবায় ফাসিক নাম উঠে যায়, কিন্তু সাক্ষ্য অগ্রাহ্যই থাকে। এ পক্ষের যুক্তিটা তাবারী জানান: ২৪:৪ আয়াতে নিষেধটা 'কখনোই' শব্দের সঙ্গে জোড়া। শুরাইহের কথাটিও তিনি আনেন: তার তওবা তার আর তার রবের মাঝে। এতে রহমতকে অস্বীকার করা হয় না। শুরাইহ দুটো দিক এক বাক্যেই বলেছেন: আল্লাহ তার তওবা কবুল করেন, আর আমি তার সাক্ষ্য কবুল করি না। এ মতে বন্ধ থাকে মানুষের আদালতের একটি জায়গা, আল্লাহর দিকে ফেরার পথ নয়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an explains the reasoning further: the refusal of testimony is itself part of the penalty, and repentance remits only the torment of the Hereafter, not a penalty of this world. On the word 'ever', al-Baghawi records the first side's answer, that it lasts as long as the man persists in his accusation. Ash-Sha'bi put almost Shurayh's sentence to those who disagreed with him, as a protest: Allah accepts his repentance, and you refuse his testimony? Both sentences begin from the same certainty, that Allah accepts his repentance. None of the commentaries read here attaches a sound hadith to this verse.",
+            "bn": "যুক্তিটা আরও খুলে বলে মাআরিফুল কুরআন। সাক্ষ্য অগ্রাহ্য হওয়াটাও শাস্তিরই অংশ, আর তওবায় দুনিয়ার শাস্তি মাফ হয় না, মাফ হয় শুধু আখিরাতের আযাব। 'কখনোই' শব্দটি নিয়ে প্রথম পক্ষের জবাব আনেন বাগাভী: লোকটি যত দিন নিজের অপবাদে অটল থাকে, তত দিন। শা'বী ভিন্নমতের লোকদের প্রায় শুরাইহের বাক্যটাই বলেছিলেন, তবে আপত্তির সুরে: আল্লাহ তার তওবা কবুল করেন, আর তোমরা তার সাক্ষ্য ফিরিয়ে দাও? দুটি বাক্যের শুরু একই বিশ্বাসে, আল্লাহ তার তওবা কবুল করেন। এ লেখার জন্য পড়া তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে কোনো সহীহ হাদীস আনেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Repentance Others Can See",
+          "bn": "যে তওবা দেখা যায়"
+        },
+        "p": [
+          {
+            "en": "The verse sets two verbs side by side, tabu and aslahu: they repented, and they set right. Al-Qurtubi gives two meanings for the second, that they make their repentance visible, or that they put their deeds in order. Neither leaves repentance shut inside the chest. Al-Muyassar describes someone who repented, felt regret, went back on his accusation and mended his conduct; as-Sa'di, someone who exchanged his wrongdoing for good. A charge against someone's honour was heard by other people, so its repair has to reach other people too.",
+            "bn": "আয়াত পাশাপাশি রাখে দুটি ক্রিয়া, তাবূ আর আসলাহূ: তারা তওবা করল, আর শুধরে নিল। কুরতুবী দ্বিতীয়টির দুটি অর্থ দেন: তারা নিজেদের তওবা প্রকাশ করে, অথবা নিজেদের আমল ঠিক করে নেয়। কোনো অর্থেই তওবা বুকের ভেতর আটকে থাকে না। মুয়াসসারের বর্ণনায় এ এমন লোক, যে তওবা করেছে, অনুতপ্ত হয়েছে, অভিযোগ থেকে ফিরে এসেছে, নিজের আমল শুধরেছে। সা'দীর বর্ণনায়, যে মন্দ আচরণ বদলে ভালো আচরণ ধরেছে। কারও সম্মানের বিরুদ্ধে অভিযোগটা শুনেছিল অন্য মানুষেরা, তাই তার মেরামতও অন্য মানুষদের কাছে পৌঁছানো চাই।"
+          },
+          {
+            "en": "Reports in at-Tabari show how much weight this carried. Ash-Sha'bi says that after the penalty the ruler should call the accuser to repent, and if he repents and good is noticed in him, his testimony is allowed. In another report ash-Sha'bi and Ibrahim are discussing such a man's testimony. Why do you not accept it, ash-Sha'bi asks. Because, Ibrahim answers, I do not know whether he has repented or not. People cannot see into a heart. What they can see is whether the old talk has stopped, and whether the person it hurt has been given back a good name.",
+            "bn": "বিষয়টা কত গুরুত্ব পেত, তাবারীর আনা কয়েকটি বর্ণনায় তা বোঝা যায়। শা'বী বলেন, শাস্তির পর শাসকের উচিত অপবাদদাতাকে তওবার দিকে ডাকা। সে তওবা করলে আর তার মধ্যে ভালো দেখা গেলে তার সাক্ষ্য গ্রহণ করা যাবে। আরেক বর্ণনায় শা'বী আর ইবরাহীম এমন লোকের সাক্ষ্য নিয়ে কথা বলছেন। শা'বী জিজ্ঞেস করেন, আপনি তার সাক্ষ্য কবুল করেন না কেন? ইবরাহীম বলেন, কারণ আমি জানি না সে তওবা করেছে কি না। মানুষ কারও অন্তর দেখতে পায় না। মানুষ দেখতে পায় পুরোনো কথাবার্তা থেমেছে কি না, আর যে আঘাত পেয়েছে তার সুনাম ফিরিয়ে দেওয়া হয়েছে কি না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Calling Himself the Liar",
+          "bn": "নিজেকেই মিথ্যাবাদী বলা"
+        },
+        "p": [
+          {
+            "en": "What does this repentance look like? One answer is that he must declare his own words false. Al-Qurtubi gives it as the position of 'Umar (RA) and ash-Sha'bi. At-Tabari relays it from Tawus, and from ad-Dahhak, who speaks of a man confessing openly that he spoke slander, then turning to Allah and never going back to it. One can see the sense: harm done aloud is undone aloud. Ash-Sha'bi, as at-Tabari reports him, tied it to 24:13, which asks why the accusers brought no four witnesses and calls them the liars in the sight of Allah.",
+            "bn": "এ তওবার চেহারা কেমন? একটি উত্তর হলো, নিজের কথাকে তার নিজেকেই মিথ্যা বলতে হবে। কুরতুবী একে উমর (রাঃ) ও শা'বীর মত হিসেবে আনেন। তাবারী আনেন তাউস থেকে, আর দাহহাক থেকেও। দাহহাক বলেন এমন লোকের কথা, যে প্রকাশ্যে স্বীকার করে সে অপবাদ দিয়েছে, তারপর আল্লাহর কাছে তওবা করে, আর কখনো সে কাজে ফেরে না। কথাটার সঙ্গতি বোঝা যায়: যে ক্ষতি মুখ ফুটে করা, তা শোধরাতেও হয় মুখ ফুটে। তাবারীর বর্ণনায় শা'বী একে জুড়েছেন ২৪:১৩ আয়াতের সঙ্গে। সে আয়াত জিজ্ঞেস করে অভিযোগকারীরা কেন চারজন সাক্ষী আনল না, আর আল্লাহর কাছে তাদেরই মিথ্যাবাদী বলে।"
+          },
+          {
+            "en": "As-Sa'di presses the point hardest. The accuser is obliged to call himself a liar even if he was certain that it happened, because he did not bring four witnesses. Being sure is not the test. A charge that cannot be proved in the way Allah laid down was never his to speak, and the honour of the person he named stands exactly where it stood before he opened his mouth. That person is owed a clear withdrawal, not a mumble.",
+            "bn": "সবচেয়ে জোর দিয়ে কথাটা বলেন সা'দী। ঘটনাটা ঘটেছে বলে নিশ্চিত থাকলেও অপবাদদাতার উপর ওয়াজিব নিজেকে মিথ্যাবাদী বলা, কারণ সে চারজন সাক্ষী আনেনি। নিশ্চিত থাকাটা এখানে মাপকাঠি নয়। আল্লাহ যেভাবে প্রমাণ চেয়েছেন সেভাবে যে অভিযোগ প্রমাণ করা যায় না, তা মুখে আনার অধিকার তার কখনোই ছিল না। সে মুখ খোলার আগে অভিযুক্ত মানুষটির সম্মান যেখানে ছিল, এখনো ঠিক সেখানেই আছে। তার পাওনা হলো স্পষ্ট ভাষায় কথা ফিরিয়ে নেওয়া, বিড়বিড় করে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Regret, and Never Again",
+          "bn": "অনুতাপ, আর কখনো নয়"
+        },
+        "p": [
+          {
+            "en": "The other answer is that his repentance is like any other. He regrets what he did, asks Allah's forgiveness, does not return to it, and his conduct becomes sound. At-Tabari gives this as the view of a number of the Successors and others, Malik among them, and chooses it. His reasoning carries a condition. This is repentance for a sin between a believer and his Lord, and the accuser stands there only once the penalty has been carried out or he has been pardoned; what people owe one another is kept apart. Al-Qurtubi reports that on this view the man need not have called his words a lie.",
+            "bn": "অন্য উত্তরটি হলো, তার তওবা অন্য যেকোনো তওবার মতোই। সে অনুতপ্ত হবে, আল্লাহর কাছে মাফ চাইবে, ও কাজে আর ফিরবে না, আর তার চালচলন ঠিক হয়ে যাবে। তাবারী একে একদল তাবিঈ ও অন্যদের মত হিসেবে আনেন, মালিকও তাঁদের মধ্যে, আর নিজে এটিই বেছে নেন। তাঁর যুক্তির সঙ্গে একটা শর্ত আছে। এ হলো বান্দা আর তার রবের মাঝের গুনাহের তওবা, আর অপবাদদাতা সে জায়গায় আসে কেবল শাস্তি হয়ে যাওয়ার পর বা মাফ পাওয়ার পর। মানুষের কাছে মানুষের পাওনা আলাদা থাকে। কুরতুবী জানান, এ মতে নিজের কথাকে মিথ্যা বলাটা তার জন্য জরুরি নয়।"
+          },
+          {
+            "en": "At-Tabari preserves a small scene from Madinah. A narrator named Husayn saw a man punished for slander. When it was over, the man reached for his garment and said that he asked Allah's forgiveness and turned to Him from slandering chaste women. Husayn mentioned this to Abu z-Zinad, who told him the practice there: if a man says this when his punishment ends, and only good is known of him, his testimony is accepted. At-Tabari files the report under the first answer, though the man's words would suit the second as well. He began by naming his own sin.",
+            "bn": "মদীনার ছোট্ট একটি দৃশ্য তাবারী ধরে রেখেছেন। হুসাইন নামের এক বর্ণনাকারী দেখলেন, অপবাদের দায়ে এক লোকের শাস্তি হচ্ছে। শাস্তি শেষ হলে লোকটি নিজের কাপড় হাতে নিল আর বলল, সতী নারীদের অপবাদ দেওয়া থেকে সে আল্লাহর কাছে মাফ চায়, তাঁর কাছেই তওবা করে। হুসাইন কথাটা আবুয যিনাদকে জানালেন। তিনি বললেন সেখানকার নিয়ম: শাস্তি শেষে কেউ এ কথা বললে, আর তার সম্পর্কে ভালো ছাড়া কিছু জানা না থাকলে, তার সাক্ষ্য কবুল হয়। তাবারী বর্ণনাটি রেখেছেন প্রথম উত্তরের ঘরে, যদিও লোকটির কথা দ্বিতীয়টির সঙ্গেও মেলে। সে শুরু করেছিল নিজের গুনাহের নাম নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What She Is Still Owed",
+          "bn": "তাঁর পাওনা রয়েই যায়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari then asks whether the exception could also cancel the penalty, and answers no. In his reading the penalty is a right of the woman who was accused, as retaliation would be if he had injured her body. She may forgive it or claim it. A person's repentance, he says, removes the ugly names and descriptions; the rights that Allah gave people against each other do not lapse with it. Al-Baghawi says scholars in general hold the same, that it falls away by the accused's pardon and not by repentance, and records ash-Sha'bi as differing.",
+            "bn": "এরপর তাবারী প্রশ্ন তোলেন, ব্যতিক্রমটি কি শাস্তিও বাতিল করতে পারে? তাঁর জবাব, না। তাঁর ব্যাখ্যায় শাস্তিটা অভিযুক্ত নারীর হক, তাঁর শরীরে আঘাত করলে যেমন কিসাস হতো তাঁর হক। তিনি চাইলে মাফ করবেন, চাইলে দাবি করবেন। তাবারী বলেন, তওবায় মুছে যায় মন্দ নাম আর মন্দ পরিচয়। কিন্তু আল্লাহ মানুষকে একে অন্যের উপর যে হক দিয়েছেন, তা তওবায় বাতিল হয় না। বাগাভী জানান, আলেমদের সাধারণ মতও তাই। শাস্তি মাফ হয় অভিযুক্তের ক্ষমায়, তওবায় নয়। এখানে শা'বীর ভিন্নমতের কথাও তিনি উল্লেখ করেন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an builds this into the repentance itself. The accuser mends his ways until there is no risk of his doing it again, and he also obtains forgiveness from the one he accused. Whose right the penalty is has been discussed in the reflection on 24:4. What matters here is where the verse's mercy leaves the person who was wronged. The accused has done nothing that needs repentance. The way back is for the one who spoke, and it does not pass over the one he wounded, whether a woman or a man.",
+            "bn": "মাআরিফুল কুরআন এ কথাটা তওবার ভেতরেই বসিয়ে দেয়। অপবাদদাতা নিজেকে এমনভাবে শুধরে নেবে যেন একই কাজ আবার করার আশঙ্কা না থাকে, আর যাকে অপবাদ দিয়েছে তার কাছ থেকেও মাফ নেবে। শাস্তিটা কার হক, সে আলোচনা ২৪:৪ আয়াতের লেখায় আছে। এখানে দেখার বিষয়, আয়াতের এই রহমত মজলুম মানুষটিকে কোথায় রাখে। অভিযুক্ত তো এমন কিছু করেননি যার জন্য তওবা লাগে। ফেরার পথ তার জন্য, যে কথাটা বলেছিল। আর সে পথ আহত মানুষটিকে পাশ কাটিয়ে যায় না, তিনি নারী হোন বা পুরুষ।"
+          },
+          {
+            "en": "At-Tabari speaks of the accused in this passage as a woman: her pardon, her claim, her death before she could make it. 24:4 names women too, and the reflection there gives al-Qurtubi's reason, that the matter weighs more on them. An unproven word about a woman can stay with her long after the speaker has forgotten it. So the first care is owed to her. She does not have to prove her innocence, because 24:4 laid the burden of proof on the one who speaks. She owes the curious no explanation. The work that remains belongs to the person who spoke.",
+            "bn": "তাবারী এ অংশে অভিযুক্তকে নারী ধরেই কথা বলেন: তাঁর মাফ করা, তাঁর দাবি, দাবি তোলার আগেই তাঁর মৃত্যু। ২৪:৪ আয়াতেও নাম এসেছে নারীদের। বিষয়টা তাঁদের বেলায় বেশি গুরুতর, কুরতুবীর এই ব্যাখ্যা আছে ওই আয়াতের লেখায়। কোনো নারীকে নিয়ে বলা প্রমাণহীন একটি কথা তাঁর সঙ্গে থেকে যেতে পারে, বক্তা তা ভুলে যাওয়ার বহু পরেও। তাই প্রথম যত্নটা তাঁরই প্রাপ্য। নির্দোষ হওয়ার প্রমাণ তাঁকে দিতে হয় না, কারণ ২৪:৪ আয়াত প্রমাণের ভার রেখেছে বক্তার উপর। কৌতূহলী লোকের কাছে তাঁর কোনো কৈফিয়তও নেই। যে কাজ বাকি, তা তার, যে কথাটা বলেছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Names They Have Now",
+          "bn": "এখন তাদের যে নাম"
+        },
+        "p": [
+          {
+            "en": "Then the verse gives its reason: for Allah is Forgiving, Merciful. At-Tabari explains that He covers their sins by pardoning them, and in His mercy does not punish them for those sins after repentance. The one who tried to strip someone else of a good name is given a covering of his own. Al-Qurtubi's commentary also cites 20:82 here, where Allah says that He is ever forgiving to whoever repents, believes and does good. As-Sa'di says that He forgives all sins for whoever repents and turns back to Him. The door is wide, and the verse's two verbs, repent and set right, are the way through it.",
+            "bn": "তারপর আয়াত কারণটা জানায়: আল্লাহ ক্ষমাশীল, পরম দয়ালু। তাবারী বোঝান, তিনি মাফ করে তাদের গুনাহ ঢেকে দেন, আর তওবার পর সেই গুনাহের জন্য শাস্তি না দেওয়াই তাদের প্রতি তাঁর রহমত। যে অন্যের সুনাম কেড়ে নিতে চেয়েছিল, তাকেই দেওয়া হচ্ছে একটি আবরণ। কুরতুবীর তাফসীরে এ প্রসঙ্গে ২০:৮২ আয়াতও এসেছে, যেখানে আল্লাহ বলেন, যে তওবা করে, ঈমান আনে আর সৎকাজ করে, তিনি তার প্রতি পরম ক্ষমাশীল। সা'দী বলেন, যে তওবা করে তাঁর দিকে ফিরে আসে, তার সব গুনাহই তিনি মাফ করেন। দরজাটা চওড়া, আর তা পেরোনোর পথ আয়াতের ওই দুটি ক্রিয়া: তওবা করা আর শুধরে নেওয়া।"
+          },
+          {
+            "en": "At-Tabari ends with an instruction to everyone else. Accept their testimony, he says, and do not call them fasiqs; call them by the names that are theirs in the state of their repentance. The jurists differ about the courtroom, but al-Qurtubi reports no dispute that the name is lifted. He also relays Abu 'Ubayd, who argues for the first side: once Allah accepts a servant's repentance, other servants have all the more reason to accept it. People who may not spread a charge may not keep a repentant person tied to his worst sentence either. The reflection on 24:23 takes up a verse where no such exception is stated.",
+            "bn": "তাবারী শেষ করেন অন্য সবার উদ্দেশে একটি নির্দেশ দিয়ে। তাদের সাক্ষ্য কবুল করো, তিনি বলেন, আর তাদের ফাসিক বলে ডেকো না। তওবার অবস্থায় তাদের যে নাম, সে নামেই ডাকো। আদালতের প্রশ্নে ফকীহদের মতভেদ আছে, কিন্তু ফাসিক নামটা যে উঠে যায়, কুরতুবী তাতে কোনো মতভেদের কথা বলেন না। তিনি আবু উবাইদের কথাও আনেন, যিনি প্রথম পক্ষের হয়ে যুক্তি দেন: আল্লাহ যখন বান্দার তওবা কবুল করেন, তখন অন্য বান্দাদের তা কবুল করা আরও বেশি উচিত। যাদের অপবাদ ছড়ানোর অনুমতি নেই, তওবাকারীকে তার সবচেয়ে খারাপ কথাটার সঙ্গে বেঁধে রাখার অনুমতিও তাদের নেই। যে আয়াতে এমন ব্যতিক্রমের উল্লেখ নেই, সেই ২৪:২৩ আয়াতের আলোচনা আছে তার নিজের লেখায়।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes people who accused without proof and then repented, and it licenses nothing against any living person or community: no suspicion of women, no reopening of a charge that was withdrawn, no taunting of someone who has turned back. How a court should treat such a person's testimony is a question for qualified scholars, and this article does not settle it. What it leaves with a reader is simple. Guard the name you have not yet harmed. Where you have already harmed someone's, say so, ask pardon, and mend it.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি এমন লোকদের কথা বলে, যারা প্রমাণ ছাড়া অভিযোগ তুলেছিল, তারপর তওবা করেছে। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। নারীদের সন্দেহ করার নয়, ফিরিয়ে নেওয়া অভিযোগ আবার খুঁচিয়ে তোলার নয়, যে ফিরে এসেছে তাকে খোঁটা দেওয়ারও নয়। আদালত এমন লোকের সাক্ষ্য নিয়ে কী করবে, সে প্রশ্ন যোগ্য আলেমদের, এ লেখা তার মীমাংসা করে না। পাঠকের জন্য যা থাকে তা সহজ। যে সুনামে এখনো আঘাত করেননি, তা আগলে রাখুন। আর যেখানে আঘাত করেছেন, সেখানে তা স্বীকার করুন, মাফ চান, আর শুধরে দিন।"
+          }
+        ]
+      }
+    ]
+  },
   "24:6": {
     "sections": [
       {
