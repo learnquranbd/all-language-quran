@@ -8803,6 +8803,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:128": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Clause Set Inside the List",
+          "bn": "তালিকার মাঝখানে বসানো বাক্য"
+        },
+        "p": [
+          {
+            "en": "The verse opens in the middle of a sentence. 3:127 had begun to say what the help was for: to cut off a part of those who disbelieved, or to humble them. Two more outcomes are still to come, and before them the list stops for five words: laysa laka mina l-amri shay', nothing of the matter is yours. Ibn Kathir says Allah interposed here a sentence showing that the judgement in this world and the next is His alone. Al-Baghawi relays the same structure: 'or He turns to them' is joined to 'that He might cut off a part', and the five words are a parenthesis between them.",
+            "bn": "আয়াতটি শুরু হয় একটি চলমান বাক্যের মাঝখানে। সাহায্য কেন এসেছিল, ৩:১২৭ তা বলতে শুরু করেছিল: কাফিরদের একাংশকে কেটে ফেলতে, অথবা তাদের লাঞ্ছিত করতে। আরও দুটি পরিণতির কথা বাকি। তার আগেই তালিকা থেমে যায় পাঁচটি শব্দের জন্য: লাইসা লাকা মিনাল আমরি শাইউন, এ বিষয়ের কিছুই তোমার হাতে নয়। ইবন কাসীর বলেন, আল্লাহ এখানে মাঝখানে এমন এক বাক্য এনেছেন, যা জানিয়ে দেয় দুনিয়া ও আখিরাতের ফয়সালা একা তাঁরই। বাগাভীও বাক্যের এ গঠনটি তুলে ধরেন: 'অথবা তিনি তাদের দিকে ফিরবেন' কথাটি জুড়েছে 'যাতে তিনি একাংশকে কেটে ফেলেন' কথার সঙ্গে, আর ওই পাঁচটি শব্দ দুয়ের মাঝখানে বসানো আলাদা বাক্য।"
+          },
+          {
+            "en": "At-Tabari spells the order out: that He might cut off a part of them, or humble them, or turn to them, or punish them, for they are wrongdoers; nothing of the matter is yours. He allows a second reading, in which aw, 'or', carries the sense of hatta: nothing of the matter is yours until He turns to them. Al-Baghawi reports that from some; al-Qurtubi adds 'unless', with a line of Imru' al-Qays: we seek a kingdom, unless we die and are excused. At-Tabari prefers the first, since nothing of the creatures' affair belongs to anyone but their Creator, before the disbelievers repent or are punished, and after.",
+            "bn": "তাবারী ক্রমটা খুলে সাজিয়ে দেন: যাতে তিনি তাদের একাংশকে কেটে ফেলেন, বা লাঞ্ছিত করেন, বা তাদের দিকে ফেরেন, বা শাস্তি দেন, কারণ তারা যালিম; এ বিষয়ের কিছুই তোমার হাতে নয়। আরেকটি পাঠও তিনি সম্ভব মনে করেন। সেখানে 'আও' (অথবা) শব্দটি 'হাত্তা' (যতক্ষণ না) অর্থে আসে: তিনি তাদের দিকে না ফেরা পর্যন্ত এ বিষয়ের কিছুই তোমার হাতে নয়। বাগাভী কারও কারও বরাতে এ মত জানান। কুরতুবী যোগ করেন 'যদি না' অর্থটি, সঙ্গে আনেন ইমরুল কায়েসের এক পঙক্তি: আমরা রাজত্ব খুঁজছি, যদি না মরে গিয়ে ওজর পেয়ে যাই। তাবারীর পছন্দ প্রথম পাঠ। কারণ সৃষ্টির কোনো বিষয়ই স্রষ্টা ছাড়া আর কারও হাতে নেই, কাফিরদের তওবা বা শাস্তির আগেও নয়, পরেও নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Was Asked of Him",
+          "bn": "তাঁর কাছে যা চাওয়া হয়েছিল"
+        },
+        "p": [
+          {
+            "en": "Laka is literally 'for you' or 'yours'. Al-Baghawi reads the lam as ila, so that it means 'up to you', and compares 3:193, where a caller calls li-l-iman, to faith. At-Tabari then gives the clause its full length: nothing of My creatures' affair is up to you, Muhammad, except to carry out My command among them and to keep, in dealing with them, to obedience to Me; their affair is Mine, and judging between them is in My hand and no other's. Ibn Ishaq's shorter wording of the same exception is given at 3:127.",
+            "bn": "'লাকা' শব্দের সোজা অর্থ 'তোমার জন্য' বা 'তোমার'। বাগাভী এখানে 'লাম' হরফটিকে 'ইলা' অর্থে নেন, তখন অর্থ দাঁড়ায় 'তোমার উপর ন্যস্ত'। তুলনা দেন ৩:১৯৩ দিয়ে, যেখানে এক আহ্বানকারী 'লিল ঈমান', অর্থাৎ ঈমানের দিকে ডাকেন। তাবারী কথাটা পুরো খুলে বলেন: হে মুহাম্মাদ, আমার সৃষ্টির কোনো বিষয় তোমার উপর ন্যস্ত নয়; তোমার কাজ শুধু তাদের মধ্যে আমার হুকুম কার্যকর করা, আর তাদের ব্যাপারে আমার আনুগত্যে অটল থাকা। তাদের বিষয় আমার, তাদের ফয়সালাও আমার হাতে, আর কারও হাতে নয়। এই ব্যতিক্রমটুকু ইবন ইসহাক আরও ছোট করে বলেছেন, সে কথা ৩:১২৭-এর আলোচনায় আছে।"
+          },
+          {
+            "en": "So the sentence leaves a great deal standing. As-Sa'di names what remains with the Messenger ﷺ: to convey, to guide people, and to be eager for their good. What is not his is the outcome. Ibn Kathir sets three verses beside it, 13:40, 2:272 and 28:56: his part is to convey, while the reckoning and the giving of guidance are Allah's. The word amr, 'matter', also returns in this surah at 3:154, where a party at Uhud asks whether they have any share in the matter and is told that all of it belongs to Allah. The echo is a reader's observation, not a commentator's.",
+            "bn": "কাজেই বাক্যটি অনেক কিছুই তাঁর হাতে রেখে দেয়। রাসূল ﷺ-এর কাজ কী কী, সা'দী তা নাম ধরে বলেন: পৌঁছে দেওয়া, মানুষকে পথ দেখানো, তাদের ভালোর জন্য ব্যাকুল থাকা। যা তাঁর হাতে নয়, তা হলো ফলাফল। ইবন কাসীর এর পাশে তিনটি আয়াত রাখেন: ১৩:৪০, ২:২৭২ আর ২৮:৫৬। তাঁর কাজ পৌঁছে দেওয়া; হিসাব নেওয়া আর হিদায়াত দেওয়া আল্লাহর কাজ। 'আমর' বা 'বিষয়' শব্দটি এ সূরাতেই আবার ফিরে আসে ৩:১৫৪ আয়াতে। উহুদের একদল সেখানে জানতে চায়, এ বিষয়ে তাদের কোনো হাত আছে কি না। জবাব আসে, পুরো বিষয়টাই আল্লাহর। এই মিলটুকু পাঠকের চোখে পড়া, কোনো তাফসীরকারের কথা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Question Through the Blood",
+          "bn": "রক্ত মুছতে মুছতে এক প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Sahih Muslim (1791) carries the report most of the commentators bring here. Anas (RA) narrates: \"The Messenger of Allah ﷺ had his front tooth broken on the day of Uhud and was wounded in his head. He began wiping the blood from himself, saying: 'How will a people prosper who have wounded their Prophet and broken his tooth, while he is calling them to Allah?' So Allah, Mighty and Majestic, sent down: 'Nothing of the matter is yours.'\" (our translation) At-Tirmidhi records a close version from Anas (3002) and calls it hasan sahih.",
+            "bn": "এখানে অধিকাংশ তাফসীরকার যে বর্ণনাটি আনেন, তা আছে সহীহ মুসলিমে (১৭৯১)। আনাস (রাঃ) বর্ণনা করেন: \"উহুদের দিন আল্লাহর রাসূল ﷺ-এর সামনের দাঁত ভেঙে গেল, মাথায় জখম হলো। তিনি নিজের গা থেকে রক্ত মুছতে মুছতে বলছিলেন: 'যে জাতি তাদের নবীকে জখম করল, তাঁর দাঁত ভেঙে দিল, অথচ তিনি তাদের আল্লাহর দিকে ডাকছেন, তারা কীভাবে সফল হবে?' তখন মহান ও পরাক্রমশালী আল্লাহ নাযিল করলেন: 'এ বিষয়ের কিছুই তোমার হাতে নয়।'\" (আমাদের অনুবাদ) তিরমিযী আনাস থেকেই কাছাকাছি ভাষায় এটি বর্ণনা করেছেন (৩০০২) এবং একে হাসান সহীহ বলেছেন।"
+          },
+          {
+            "en": "Al-Qurtubi listens closely to that question. He calls it istib'ad: it expresses how remote it seemed that people who had done such a thing would be given tawfiq, Allah's enabling help. Then he hears the verse as the reply. It brings near what had seemed remote, he says, and gives hope that they would accept Islam. Read this way, the five words close no door on anyone. They lift the matter out of what could be seen on the field that day and keep it with the One who knew what those same people would become.",
+            "bn": "প্রশ্নটা কুরতুবী মন দিয়ে শোনেন। তিনি একে বলেন ইসতিবআদ: যারা এমন কাজ করল, তারা আল্লাহর তাওফীক পাবে, ব্যাপারটা কত দূরের মনে হচ্ছিল, প্রশ্নে সেটাই ফুটে উঠেছে। এরপর আয়াতটিকে তিনি শোনেন তার জবাব হিসেবে। যা দূরের মনে হচ্ছিল, আয়াতটি তাকে কাছে এনে দেয়, আর তাদের ইসলাম গ্রহণের আশা জাগায়। এভাবে পড়লে পাঁচটি শব্দ কারও জন্য কোনো দরজা বন্ধ করে না। সেদিন যুদ্ধের ময়দানে চোখে যা দেখা যাচ্ছিল, বিষয়টাকে তা থেকে তুলে নিয়ে রাখে সেই একজনের কাছে, যিনি জানতেন এই মানুষগুলোই একদিন কী হয়ে উঠবে।"
+          },
+          {
+            "en": "As-Sa'di frames the day itself with care: the hardships that came upon the Prophet ﷺ at Uhud were hardships by which Allah raised his rank. The order of the words in the hadith is worth hearing too. The wound is named, but the sentence ends on the call: while he is calling them to Allah. At-Tabari also carries, through a chain that stops at ar-Rabi' ibn Anas, that when the verse came the Messenger of Allah ﷺ held back from praying against them. The word arrived, and he acted on it.",
+            "bn": "দিনটির কথা সা'দী বলেন যত্নের সঙ্গে: উহুদে নবী ﷺ-এর উপর যে মুসিবতগুলো এসেছিল, সেগুলো দিয়ে আল্লাহ তাঁর মর্যাদা উঁচু করেছেন। হাদীসের শব্দের ক্রমটাও খেয়াল করার মতো। জখমের কথা আছে, কিন্তু বাক্য গিয়ে থামে দাওয়াতের কথায়: অথচ তিনি তাদের আল্লাহর দিকে ডাকছেন। রাবী ইবন আনাস পর্যন্ত পৌঁছে থেমে যাওয়া এক সনদে তাবারী আরও জানান, আয়াতটি নাযিল হলে আল্লাহর রাসূল ﷺ তাদের বিরুদ্ধে দোয়া করা থেকে বিরত হন। নির্দেশ এল, আর তিনি সে অনুযায়ী চললেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Several Occasions, Left Standing",
+          "bn": "একাধিক উপলক্ষ, পাশাপাশি রাখা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari sets out two accounts of when the verse came down. One is the wound at Uhud, from Anas and from al-Hasan, Qatada and ar-Rabi'. The other, he says, belongs to those who hold that it came because the Prophet ﷺ had prayed against certain people. Ibn 'Umar (RA) tells of such a prayer after the bowing in Fajr; al-Bukhari's wording of it (4069) is quoted whole at 3:127. Abu Hurayra (RA) tells of one as well, in al-Bukhari (4560), and 23:64 gives its gist. At-Tabari reports both accounts and does not choose between them.",
+            "bn": "আয়াতটি কখন নাযিল হয়েছিল, তাবারী তার দুটি বিবরণ দেন। একটি উহুদের জখমের, যা এসেছে আনাস থেকে, আবার হাসান, কাতাদা ও রাবী থেকেও। অন্যটি তাঁদের কথা, যাঁরা বলেন নবী ﷺ কিছু লোকের বিরুদ্ধে দোয়া করেছিলেন বলে আয়াতটি নাযিল হয়। ইবন উমর (রাঃ) ফজরে রুকুর পর এমন এক দোয়ার কথা জানান; বুখারীর শব্দে (৪০৬৯) পুরো বর্ণনাটি ৩:১২৭-এর আলোচনায় আছে। আবু হুরায়রা (রাঃ) থেকেও এমন বর্ণনা আছে বুখারীতে (৪৫৬০), তার সারকথা আছে ২৩:৬৪-এর আলোচনায়। তাবারী দুটি বিবরণই তুলে ধরেন, কোনোটিকে বেছে নেন না।"
+          },
+          {
+            "en": "Al-Baghawi opens with a third. A group, he says, held that it came down over Bi'r Ma'una: seventy reciters, sent in Safar, year 4, four months after Uhud, to teach people the Qur'an, were killed there, and the Prophet ﷺ grieved deeply and made qunut for a month. He also relays from Sa'id ibn al-Musayyab and Ibn Ishaq that the verse answered a vow to repay the mutilation of the dead at Uhud. Ad-Dahhak, in al-Qurtubi, says the Prophet ﷺ had intended to pray against the idolaters; others, there and in al-Baghawi, link the verse to a prayer for their complete destruction, for which, in al-Qurtubi's wording, he asked leave.",
+            "bn": "বাগাভী শুরুই করেন তৃতীয় এক মত দিয়ে। তিনি বলেন, একদলের মতে আয়াতটি নাযিল হয় বি'রে মাঊনার ঘটনায়। উহুদের চার মাস পর, ৪ হিজরির সফর মাসে, মানুষকে কুরআন শেখাতে পাঠানো সত্তর জন কারী সেখানে নিহত হন। নবী ﷺ গভীর শোক পান এবং এক মাস কুনূত পড়েন। সাঈদ ইবনুল মুসাইয়াব ও ইবন ইসহাকের বরাতে তিনি আরও জানান, উহুদে শহীদদের লাশ বিকৃত করার বদলা নেওয়ার এক শপথের জবাবে আয়াতটি আসে। কুরতুবীর কিতাবে দাহহাক বলেন, নবী ﷺ মুশরিকদের বিরুদ্ধে দোয়া করার ইচ্ছা করেছিলেন। দুই কিতাবেই অন্যদের মতে আয়াতটি জড়িয়ে আছে তাদের সমূলে ধ্বংসের এক দোয়ার সঙ্গে, আর কুরতুবীর ভাষায় সেই দোয়ার জন্য তিনি অনুমতি চেয়েছিলেন।"
+          },
+          {
+            "en": "As-Sa'di joins the wound and the prayer into one scene at Uhud. Ma'arif al-Qur'an, commenting on 3:125 to 3:129 together, gives the wound as the background and the prayer as another story from al-Bukhari. The verse itself names no event, and this article does not rank the reports. Read together, they point one way: people had done great harm, their end was being spoken of, and the answer was that it is Allah's to decide.",
+            "bn": "সা'দী জখম আর দোয়া, দুটোকে উহুদের একই দৃশ্যে মেলান। মাআরিফুল কুরআন ৩:১২৫ থেকে ৩:১২৯ পর্যন্ত একসঙ্গে ব্যাখ্যা করতে গিয়ে জখমের ঘটনাকে প্রেক্ষাপট বলে, আর দোয়ার ঘটনাকে আনে বুখারীর আরেকটি বর্ণনা হিসেবে। আয়াতে কোনো ঘটনার নাম নেই, তাই বর্ণনাগুলোর কোনটি আগে কোনটি পরে, এ লেখা তা ঠিক করছে না। একসঙ্গে পড়লে সবগুলো একই দিকে নিয়ে যায়: কিছু মানুষ বড় ক্ষতি করেছে, তাদের পরিণতির কথা উঠেছে, আর জবাব এসেছে, সে পরিণতি ঠিক করবেন আল্লাহ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Names That Became Companions",
+          "bn": "যে নামগুলো সাহাবীর নাম হলো"
+        },
+        "p": [
+          {
+            "en": "Who were these people? Al-Qurtubi writes that many of them did come to believe, and he names Khalid ibn al-Walid, 'Amr ibn al-'As and 'Ikrima ibn Abi Jahl. As-Sa'di lists the chiefs who were prayed against: Abu Sufyan ibn Harb, Safwan ibn Umayya, Suhayl ibn 'Amr and al-Harith ibn Hisham. Then he says that Allah turned to these very men, and to others, and guided them to Islam, may Allah be pleased with them. At-Tirmidhi has two reports from Ibn 'Umar (RA) on this subject (3004 and 3005); his own verdict on each includes the word gharib, so they are only mentioned here.",
+            "bn": "এই মানুষগুলো কারা ছিলেন? কুরতুবী লেখেন, তাদের অনেকেই পরে ঈমান এনেছেন। তিনি নাম নেন খালিদ ইবনুল ওয়ালীদ, আমর ইবনুল আস ও ইকরিমা ইবন আবু জাহলের। যে নেতাদের বিরুদ্ধে দোয়া হয়েছিল, সা'দী তাঁদের নাম দেন: আবু সুফিয়ান ইবন হারব, সাফওয়ান ইবন উমাইয়া, সুহাইল ইবন আমর ও হারিস ইবন হিশাম। এরপর বলেন, আল্লাহ ঠিক এই মানুষগুলোর এবং আরও অনেকের তওবা কবুল করেছেন, তাঁদের ইসলামের পথ দেখিয়েছেন, আল্লাহ তাঁদের প্রতি সন্তুষ্ট হোন। এ বিষয়ে তিরমিযীতে ইবন উমর (রাঃ) থেকে দুটি বর্ণনা আছে (৩০০৪ ও ৩০০৫)। দুটির বেলাতেই তাঁর নিজের রায়ে 'গরীব' শব্দটি আছে, তাই এখানে শুধু উল্লেখ করা হলো।"
+          },
+          {
+            "en": "Al-Baghawi relays the reason some gave for the verse: Allah knew that many of them would become Muslim. Al-Muyassar opens the same door for the listener, saying that perhaps some of those who fought you will have their hearts opened to Islam, and Allah will turn to them. When the verse was first recited, nobody in Madina could have drawn up al-Qurtubi's list. Every name on it was already known to Allah.",
+            "bn": "আয়াতটি কেন এল, কেউ কেউ তার একটি কারণ বলেছেন, বাগাভী তা তুলে ধরেন: আল্লাহ জানতেন, তাদের অনেকেই মুসলিম হবে। মুয়াসসারও শ্রোতার সামনে সেই আশার কথাই বলে: যারা তোমার বিরুদ্ধে লড়েছে, হয়তো তাদের কারও কারও বুক ইসলামের জন্য খুলে যাবে, আর আল্লাহ তাদের তওবা কবুল করবেন। আয়াতটি যখন প্রথম পড়া হয়, মদীনার কেউ কুরতুবীর এই তালিকা বানাতে পারতেন না। অথচ তালিকার প্রতিটি নাম আল্লাহর আগে থেকেই জানা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Only One Has a Reason",
+          "bn": "কারণ বলা আছে শুধু শাস্তির"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di notices something in how the two outcomes are worded. When Allah mentions turning to them, He ascribes the act to Himself and names nothing in them that called for it. That shows, he says, that the favour is pure grace, with no prior cause from the servant. When He mentions punishment, He sets their wrongdoing beside it and ties the two with fa-, the particle that gives a cause: fa-innahum zalimun, for they are wrongdoers. That shows the perfection of Allah's justice and wisdom: the penalty is put in its right place, and it is the servant who has wronged himself.",
+            "bn": "দুটি পরিণতি যে ভাষায় বলা, তার ভেতরে সা'দী একটা তফাত লক্ষ করেন। তাদের দিকে ফেরার কথা বলতে গিয়ে আল্লাহ কাজটিকে নিজের দিকে সম্পর্কিত করেন, কিন্তু তাদের মধ্যে এর কোনো কারণের কথা বলেন না। সা'দীর মতে এতে বোঝা যায়, এ নিয়ামত তাঁর খাঁটি অনুগ্রহ, বান্দার দিক থেকে আগে কোনো কারণ বা অসিলা ছিল না। আর শাস্তির কথা বলতে গিয়ে তিনি পাশেই তাদের যুলুমের কথা রাখেন, দুটোকে জুড়ে দেন কারণ বোঝানোর হরফ 'ফা' দিয়ে: ফাইন্নাহুম যালিমুন, কারণ তারা যালিম। এতে প্রকাশ পায় আল্লাহর পূর্ণ ইনসাফ ও হিকমত: শাস্তি বসেছে ঠিক জায়গায়, আর যুলুমটা বান্দা নিজেই নিজের উপর করেছে।"
+          },
+          {
+            "en": "Turning to them, Ibn Kathir says, means away from the disbelief they are in, with guidance after misguidance. Punishing them, at-Tabari says, may come soon, in this world, or later, in what is prepared in the Hereafter. Ibn Ishaq, in at-Tabari, explains the last words: they have earned it by disobeying Allah. A reader may also notice the order. When the list resumes, mercy is named first.",
+            "bn": "ইবন কাসীরের মতে তাদের দিকে ফেরা মানে তারা যে কুফরে আছে তা থেকে ফেরানো, আর পথ হারানোর পর পথ দেখানো। তাবারী বলেন, শাস্তি আসতে পারে শিগগিরই, এই দুনিয়ায়, অথবা পরে, আখিরাতে যা প্রস্তুত রাখা আছে তা দিয়ে। শেষ কথাটির ব্যাখ্যা তাবারীর কিতাবে দেন ইবন ইসহাক: আল্লাহর নাফরমানি করে তারা এর উপযুক্ত হয়েছে। ক্রমটাও পাঠকের চোখে পড়তে পারে। তালিকা আবার শুরু হলে আগে আসে রহমতের কথা।"
+          },
+          {
+            "en": "One thing needs saying plainly. 'Wrongdoers' here describes people who had fought the Prophet ﷺ and his companions, as the passage and the reports tell it. The verse describes what it describes, and it licenses nothing against any living person or community. The same commentaries name men from that side who became Companions, so even there the word did not settle how they would end. Whoever uses this verse to declare someone beyond mercy has claimed the very decision it keeps with Allah.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। এখানে 'যালিম' বলা হয়েছে এমন মানুষদের, যারা নবী ﷺ ও তাঁর সাহাবীদের বিরুদ্ধে যুদ্ধ করেছিল; আয়াতের প্রসঙ্গ আর বর্ণনাগুলো তা-ই বলে। আয়াতটি যা বর্ণনা করার তা-ই বর্ণনা করে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। এই তাফসীরগুলোই সেই পক্ষের এমন মানুষদের নাম দেয়, যাঁরা পরে সাহাবী হয়েছেন। কাজেই তাদের বেলাতেও শব্দটি শেষ পরিণতি ঠিক করে দেয়নি। এ আয়াত দেখিয়ে কেউ যদি কাউকে রহমতের বাইরে বলে ঘোষণা করে, তবে যে সিদ্ধান্ত আয়াতটি আল্লাহর হাতে রেখেছে, সে তা নিজের হাতে তুলে নিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Prayers Near This Verse",
+          "bn": "এ আয়াতের কাছাকাছি দুটি দোয়া"
+        },
+        "p": [
+          {
+            "en": "Did this verse end the qunut, the standing supplication in Fajr? Al-Qurtubi reports that some Kufan scholars held so: for them it abrogated the qunut the Prophet ﷺ used to make after the last bowing of the dawn prayer, and Ibn 'Umar's report was their evidence. Al-Qurtubi answers that nothing is abrogated here. Allah was drawing attention to the fact that the matter is not the Prophet's ﷺ, and that he knows of the unseen only what Allah teaches him. He goes on to list the scholars' wider disagreement over qunut; no ruling is offered here.",
+            "bn": "ফজরে দাঁড়িয়ে যে কুনূতের দোয়া পড়া হয়, এ আয়াত কি তা বন্ধ করে দিয়েছে? কুরতুবী জানান, কুফার কোনো কোনো আলেম তা-ই মনে করতেন। তাঁদের মতে নবী ﷺ ফজরের শেষ রাকাতে রুকুর পর যে কুনূত পড়তেন, এ আয়াত তা মানসূখ করেছে; দলিল ছিল ইবন উমরের বর্ণনা। কুরতুবীর জবাব, এখানে কিছুই মানসূখ হয়নি। আল্লাহ শুধু মনোযোগ টেনেছেন এই দিকে যে, বিষয়টা নবী ﷺ-এর হাতে নয়, আর গায়েবের যতটুকু আল্লাহ তাঁকে জানান, তিনি ততটুকুই জানেন। কুনূত নিয়ে আলেমদের আরও মতভেদ তিনি এরপর তুলে ধরেন; এখানে কোনো রায় দেওয়া হচ্ছে না।"
+          },
+          {
+            "en": "The second is a prayer for pardon. Once the verse had given him hope of their Islam, al-Qurtubi says, the Prophet ﷺ prayed for his people to be forgiven, because they did not know. He points to Ibn Mas'ud's report in Sahih Muslim of a prophet who prayed this for the people who had struck him; 36:26 gives the wording from al-Bukhari (3477). The hadith leaves that prophet unnamed. The scholars al-Qurtubi follows say he is Muhammad ﷺ himself, telling his own story. The further reports he brings for this carry no chain or grading there, so they are only mentioned.",
+            "bn": "দ্বিতীয়টি ক্ষমার দোয়া। কুরতুবী বলেন, আয়াতটি যখন তাদের ইসলামের আশা জাগাল, নবী ﷺ তখন নিজের কওমের জন্য মাগফিরাত চাইলেন, কারণ তারা জানে না। এর পক্ষে তিনি সহীহ মুসলিম থেকে ইবন মাসউদের বর্ণনা আনেন: এক নবী তাঁকে আঘাত করা কওমের জন্যই এ দোয়া করেছিলেন। বুখারীর শব্দে (৩৪৭৭) বর্ণনাটি আছে ৩৬:২৬-এর আলোচনায়। হাদীসে সেই নবীর নাম বলা নেই। কুরতুবী যে আলেমদের অনুসরণ করেন, তাঁদের মতে তিনি মুহাম্মাদ ﷺ নিজেই, নিজের কথাই বলছিলেন। এর পক্ষে কুরতুবী আরও যে বর্ণনাগুলো আনেন, সেগুলোর সনদ বা মান তিনি বলেননি, তাই এখানে শুধু উল্লেখ করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verdict Not in My Hands",
+          "bn": "যে রায় আমার হাতে নেই"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di draws lessons for every servant from this verse. Allah's choice prevails over the choices of His servants; it is He who directs every affair and guides whom He wills; and if even the Messenger ﷺ holds nothing of the matter, everyone else holds less still. Al-Qurtubi hears the sentence run on into 3:129: nothing of the matter is yours, and to Allah belongs all that is in the heavens and the earth; He forgives whom He wills. That next verse closes on two names, Forgiving and Merciful.",
+            "bn": "সা'দী এ আয়াত থেকে প্রত্যেক বান্দার জন্য শিক্ষা বের করেন। বান্দাদের পছন্দের উপর আল্লাহর পছন্দই জয়ী হয়। সব বিষয় পরিচালনা করেন তিনিই, যাকে চান পথ দেখান। আর রাসূল ﷺ-এর হাতেই যদি এ বিষয়ের কিছু না থাকে, অন্যদের হাতে তো আরও নেই। কুরতুবী শোনেন, বাক্যটি গড়িয়ে গেছে ৩:১২৯-এ: এ বিষয়ের কিছুই তোমার হাতে নয়, আসমান ও যমীনের সবকিছু আল্লাহর; তিনি যাকে চান মাফ করেন। পরের আয়াতটি শেষ হয় দুটি নাম দিয়ে: ক্ষমাশীল, পরম দয়ালু।"
+          },
+          {
+            "en": "Most of us keep a quiet list of people we have given up on: a relative who mocks the prayer, a friend who walked away, someone who hurt us while we were trying to help. This verse takes the list out of our hands. What stays is what stayed with him ﷺ: to convey, to advise, to want their good. It does not ask anyone to remain in harm's way or to drop a just claim. It asks us not to write the last line of another person's story, because we have never seen that page.",
+            "bn": "অনেকের মনেই চুপচাপ একটা তালিকা থাকে, যাদের আশা ছেড়ে দেওয়া হয়েছে: নামাজ নিয়ে ঠাট্টা করা কোনো আত্মীয়, দূরে সরে যাওয়া কোনো বন্ধু, ভালো করতে গিয়ে যার কাছ থেকে কষ্ট পেয়েছি এমন কেউ। এ আয়াত তালিকাটা আমাদের হাত থেকে নিয়ে নেয়। হাতে থাকে সেটুকুই, যা নবী ﷺ-এর হাতে ছিল: পৌঁছে দেওয়া, পরামর্শ দেওয়া, ভালো চাওয়া। এ আয়াত কাউকে ক্ষতির মুখে পড়ে থাকতে বলে না, ন্যায্য দাবি ছেড়ে দিতেও বলে না। শুধু বলে, অন্যের গল্পের শেষ লাইনটা আমরা যেন না লিখি। সে পাতাটা তো আমরা কখনো দেখিনি।"
+          }
+        ]
+      }
+    ]
+  },
   "3:130-132": {
     "sections": [
       {

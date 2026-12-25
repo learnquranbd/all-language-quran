@@ -59733,6 +59733,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The share of every heir, woman or man, was set by Allah however small the estate; treat it as already theirs, never as your favour to give.",
     "lessonBn": "সম্পদ যত কমই হোক, নারী-পুরুষ প্রত্যেক ওয়ারিশের অংশ আল্লাহই ঠিক করে দিয়েছেন; তা আগে থেকেই তাদের বলে জানুন, নিজের অনুগ্রহ ভাববেন না।"
+  },
+  "3:128": {
+    "reflectionEn": "A sentence is listing what Allah may do with people who came out to fight: cut off a part of them, or send them home with nothing. Then it pauses for five words addressed to the Prophet ﷺ: nothing of the matter is yours. Only after that does it go on: or He turns to them, or He punishes them, for they are wrongdoers. He was given a message to carry and people to care for. Their ending was never placed on his shoulders. And look at what stands first when the list resumes: that Allah may turn to them in mercy. I carry verdicts that were never mine, on people I have given up on. What would change if I handed them back and kept only my own part?",
+    "reflectionBn": "যারা যুদ্ধ করতে এসেছিল, আল্লাহ তাদের সঙ্গে কী কী করতে পারেন, বাক্যটি তা একে একে বলছিল: তাদের একাংশকে কেটে ফেলা, অথবা খালি হাতে ফিরিয়ে দেওয়া। হঠাৎ মাঝপথে থেমে নবী ﷺ-কে পাঁচটি শব্দে বলা হলো: এ বিষয়ের কিছুই তোমার হাতে নয়। এরপর তালিকা আবার চলতে থাকে: অথবা তিনি তাদের দিকে ফিরবেন, অথবা শাস্তি দেবেন, কারণ তারা যালিম। তাঁর কাঁধে ছিল বার্তা পৌঁছানো আর মানুষের ভালো চাওয়ার দায়িত্ব। তাদের শেষ পরিণতির ভার তাঁকে দেওয়া হয়নি। আর তালিকা আবার শুরু হতেই সবার আগে আসে কোন কথাটা, খেয়াল করুন: আল্লাহ দয়া করে তাদের তওবা কবুল করতে পারেন। কত মানুষের আশা আমি ছেড়ে দিয়েছি, তাদের নিয়ে কত রায় বয়ে বেড়াচ্ছি, অথচ সে রায় দেওয়ার কথা আমার ছিলই না। রায়গুলো যাঁর, তাঁকে ফিরিয়ে দিয়ে শুধু নিজের কাজটুকু হাতে রাখলে কী বদলাত?",
+    "pointsEn": [
+      "Whose ending have I already decided in my mind, and who gave me that decision to make?",
+      "With the person I find hardest to reach, what is actually my part, and have I done it?",
+      "When someone hurts me while I am trying to do them good, what is the first thing I say about them?",
+      "Can I seek justice for a wrong and still leave the door of Allah's mercy open for the one who did it?",
+      "Has anyone ever given up on me, and what did Allah do with me after that?"
+    ],
+    "pointsBn": [
+      "কার শেষ পরিণতি আমি মনে মনে ঠিক করে ফেলেছি? সে সিদ্ধান্ত নেওয়ার ভার আমাকে কে দিল?",
+      "যে মানুষটার কাছে পৌঁছানো আমার জন্য সবচেয়ে কঠিন, তার বেলায় আমার কাজ আসলে কতটুকু? সেটুকু কি আমি করেছি?",
+      "কারও ভালো করতে গিয়ে উল্টো কষ্ট পেলে, তার সম্পর্কে আমার মুখের প্রথম কথাটা কী হয়?",
+      "অন্যায়ের বিচার চেয়েও কি অন্যায়কারীর জন্য আল্লাহর রহমতের দরজা খোলা রাখতে পারি?",
+      "আমাকে নিয়ে কি কেউ কখনো আশা ছেড়ে দিয়েছিল? তারপর আল্লাহ আমার সঙ্গে কী করলেন?"
+    ],
+    "lessonEn": "Do your part towards people: convey, advise, care. Leave their ending to Allah, who may turn in mercy to the very person you have given up on.",
+    "lessonBn": "মানুষের প্রতি নিজের কাজটুকু করুন: কথা পৌঁছান, পরামর্শ দিন, ভালো চান। তাদের শেষটা আল্লাহর হাতে ছাড়ুন। যার আশা আপনি ছেড়ে দিয়েছেন, তিনি হয়তো দয়া করে তাকেই কাছে টেনে নেবেন।"
   }
 };
 
