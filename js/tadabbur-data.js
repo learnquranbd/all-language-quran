@@ -67447,6 +67447,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let the colours, shapes and uses of ordinary things remind you of what you already know about their Maker, and thank Him for them, one blessing after another.",
     "lessonBn": "সাধারণ জিনিসের রং, গড়ন আর উপকার দেখে তাদের স্রষ্টার জানা কথাগুলো মনে ফিরিয়ে আনুন, আর একটার পর একটা নিয়ামতের জন্য তাঁর শোকর করুন।"
+  },
+  "23:72": {
+    "reflectionEn": "Why would people refuse a word that is plainly for their good? The passage has been trying one reason after another, and now it tries money. Did you ask them for a payment? He never did. The call came to them free, from a man who wanted their good and took nothing for it. Then the verse turns from what he did not ask to what he already had: what your Lord gives is better, and He is the best of providers. That is a steady place to stand for anyone who does good and is not repaid. People may forget it, or suspect it. What matters most was never in their hands to give, and the One who holds it is better than all of them at giving.",
+    "reflectionBn": "যে কথায় নিজেরই ভালো, মানুষ তা ফিরিয়ে দেয় কেন? আগের আয়াতগুলো একটার পর একটা কারণ যাচাই করে এসেছে, এবার এসেছে টাকার কথা। আপনি কি তাদের কাছে কোনো পারিশ্রমিক চেয়েছেন? তিনি কখনো চাননি। ডাকটা তাদের কাছে এসেছে বিনা দামে, এমন একজনের মুখে যিনি তাদের ভালো চেয়েছেন, বিনিময়ে কিছু নেননি। এরপর আয়াত ঘুরে যায়, যা তিনি চাননি তা থেকে যা তাঁর আগে থেকেই আছে সেদিকে: আপনার রব যা দেন তা-ই উত্তম, আর তিনিই সেরা রিযিকদাতা। ভালো কাজ করে যে প্রতিদান পায় না, তার দাঁড়ানোর শক্ত মাটি এখানেই। মানুষ ভুলে যেতে পারে, সন্দেহও করতে পারে। আসল পাওনাটা তো কোনোদিন তাদের হাতে ছিল না। যাঁর হাতে আছে, দেওয়ার বেলায় তিনি সবার চেয়ে উত্তম।",
+    "pointsEn": [
+      "What good have I stopped doing because nobody repaid it, or even noticed it?",
+      "When I give someone advice, am I after their good, or after being proved right?",
+      "When I think about next month's needs, whose giving do I lean on first?",
+      "If I were offered money or standing to keep quiet about what is right, what would I find hardest to leave on the table?",
+      "Who has wished me well for years and asked for nothing, and when did I last pray for them?"
+    ],
+    "pointsBn": [
+      "কেউ প্রতিদান দেয়নি, এমনকি খেয়ালও করেনি, এই কষ্টে আমি কোন ভালো কাজটা ছেড়ে দিয়েছি?",
+      "কাউকে যখন পরামর্শ দিই, আমি কি তার ভালোটা চাই, নাকি নিজের কথা ঠিক প্রমাণ করতে চাই?",
+      "আগামী মাসের প্রয়োজনের কথা ভাবলে আমার মন সবার আগে কার দেওয়ার উপর ভরসা করে?",
+      "সত্য কথায় চুপ থাকার বদলে কেউ টাকা বা মর্যাদা দিতে চাইলে, কোনটা ফিরিয়ে দিতে আমার সবচেয়ে কষ্ট হতো?",
+      "বছরের পর বছর কে আমার ভালো চেয়েছেন, বিনিময়ে কিছুই চাননি? শেষ কবে তাঁর জন্য দোয়া করেছি?"
+    ],
+    "lessonEn": "Do good to people without waiting for them to pay it back; what your Lord gives is better than anything they could offer, and He is the best of providers.",
+    "lessonBn": "মানুষের ভালো করুন, তাদের কাছে প্রতিদানের অপেক্ষায় থাকবেন না। তারা যা দিতে পারে তার চেয়ে আপনার রবের দান উত্তম, আর তিনিই সেরা রিযিকদাতা।"
   }
 };
 

@@ -5903,6 +5903,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "23:72": {
+    "sections": [
+      {
+        "h": {
+          "en": "Trying the Reason of Money",
+          "bn": "টাকার অজুহাত যাচাই"
+        },
+        "p": [
+          {
+            "en": "Am tas'aluhum kharjan: or do you ask them for a payment? The passage has been testing the reasons the deniers of Makkah might have had for turning away, and the four questions that came first are set out in the article on 23:68. Those spoke about them. This time the Prophet ﷺ himself is asked. At-Tabari paraphrases it so: do you ask these idolaters of your people, O Muhammad, for a wage? Nine Arabic words hold the question, its answer, and a closing praise of Allah.",
+            "bn": "আম তাসআলুহুম খরজান: নাকি আপনি তাদের কাছে কোনো পারিশ্রমিক চান? মক্কার অস্বীকারকারীরা কী কী কারণে মুখ ফিরিয়ে নিতে পারত, এই অংশ সেগুলোই যাচাই করে আসছে। প্রথম চারটি প্রশ্নের কথা ২৩:৬৮ আয়াতের আলোচনায় আছে। সেগুলো ছিল তাদের সম্পর্কে। এবারের প্রশ্ন সরাসরি নবী ﷺ-কে। তাবারী কথাটা খুলে বলেন এভাবে: হে মুহাম্মাদ, আপনার কওমের এই মুশরিকদের কাছে আপনি কি কোনো মজুরি চান? আরবিতে মাত্র নয়টি শব্দ। তার মধ্যেই প্রশ্ন, তার জবাব, আর শেষে আল্লাহর প্রশংসা।"
+          },
+          {
+            "en": "At-Tabari ties the question to what was said a few verses earlier. Its sense, he writes, is this: did you ask them a wage for what you brought, so that they turned back on their heels when you recited it to them? That is the scene of 23:66, now tried against a possible cause. Al-Muyassar names the cause more sharply: was it this that kept them from faith, that you ask a wage for calling them, and so they were stingy? You did no such thing, it answers.",
+            "bn": "কয়েক আয়াত আগের কথার সঙ্গে তাবারী প্রশ্নটাকে জুড়ে দেন। তিনি লেখেন, এর অর্থ হলো: আপনি যা এনেছেন তার জন্য কি মজুরি চেয়েছিলেন, তাই পড়ে শোনানোর সময় তারা পেছন ফিরে চলে গেল? দৃশ্যটা ২৩:৬৬ আয়াতের, এখানে তার একটা সম্ভাব্য কারণ যাচাই হচ্ছে। মুয়াসসার কারণটা আরও সোজাসুজি বলে: আপনি দাওয়াতের জন্য মজুরি চান, আর তারা কৃপণতা করল, এটাই কি তাদের ঈমান আনতে দেয়নি? জবাবও সঙ্গে সঙ্গে দেয়: আপনি তো তা করেননি।"
+          },
+          {
+            "en": "As-Sa'di hears the same question, borrows for it the words of 52:40 about people weighed down by a debt, and says: the matter is not so. The messenger who asks no wage is the theme of the articles on 52:40 and 34:47, and Ibn Kathir gathers verses on it here: 34:47, 38:86, 42:23, and 36:20 with 36:21. This page stays with what belongs to 23:72, its two words for payment.",
+            "bn": "সা'দীও প্রশ্নটা এভাবেই শোনেন। ঋণের ভারে নুয়ে পড়া মানুষের যে কথা ৫২:৪০ আয়াতে আছে, তা এখানে এনে তিনি বলেন: ব্যাপারটা এমন নয়। রসূল কোনো মজুরি চান না, এ বিষয়ের আলোচনা আছে ৫২:৪০ ও ৩৪:৪৭ আয়াতে। ইবন কাসীর এখানে এ বিষয়ের আয়াতগুলো জড়ো করেন: ৩৪:৪৭, ৩৮:৮৬, ৪২:২৩, আর ৩৬:২০ ও ৩৬:২১। এ লেখা থাকবে ২৩:৭২-এর নিজের জিনিস নিয়ে: পারিশ্রমিকের জন্য তার দুটি শব্দ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kharj Instead of Ajr",
+          "bn": "আজর নয়, খরজ"
+        },
+        "p": [
+          {
+            "en": "The verses just named say ajr, a wage. This one says kharj, and the word is rare. It comes in only one other verse, 18:94, where a people in need of protection offer Dhul-Qarnayn a kharj if he will build them a barrier. There, those in need of help offer the payment themselves. Here, the one who brings the help is cleared of having asked for any. The pairing is this article's own, not the commentators'.",
+            "bn": "একটু আগে যে আয়াতগুলোর নাম এল, সেখানে শব্দটা আজর, মানে মজুরি। এখানে শব্দটা খরজ, আর কুরআনে এটি বিরল। আর একটিমাত্র আয়াতে তা আছে, ১৮:৯৪। সেখানে বিপন্ন এক জনগোষ্ঠী যুলকারনাইনকে খরজ দিতে চায়, যেন তিনি তাদের জন্য একটা বাঁধ গড়ে দেন। সেখানে সাহায্য যাদের দরকার, পারিশ্রমিকের প্রস্তাব তাদেরই। এখানে সাহায্য যিনি এনেছেন, তিনি যে কিছুই চাননি সেটাই জানানো হচ্ছে। আয়াত দুটিকে পাশাপাশি রাখা এ লেখার নিজের কাজ, তাফসীরকারদের নয়।"
+          },
+          {
+            "en": "The early glosses are brief. Al-Hasan says it means ajr, a wage; at-Tabari gives this with its chains. Ibn Kathir adds Qatada's word for it, ju'l, a set fee, and al-Baghawi uses both. At-Tabari says what the wage would have been for: the sincere counsel and the truth he brought them from Allah. Then the verse answers its own question, and the word shifts as it does: fa-kharaju rabbika khayr, the kharaj of your Lord is better.",
+            "bn": "প্রথম যুগের ব্যাখ্যাগুলো ছোট। হাসান বলেন, এর মানে আজর, মজুরি। তাবারী কথাটা সনদসহ আনেন। ইবন কাসীর সঙ্গে দেন কাতাদার শব্দ, জু'ল, মানে ঠিক করা পারিশ্রমিক। বাগাভী দুটোই বলেন। মজুরিটা কীসের জন্য হতো, তাবারী তা-ও বলে দেন: আল্লাহর কাছ থেকে আনা আন্তরিক নসীহত আর সত্যের জন্য। এরপর আয়াত নিজেই নিজের প্রশ্নের জবাব দেয়, আর সেই সঙ্গে শব্দটাও বদলে যায়: ফাখারাজু রব্বিকা খাইর, আপনার রবের খারাজ উত্তম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Words, or One",
+          "bn": "দুটি শব্দ, না একটিই"
+        },
+        "p": [
+          {
+            "en": "Why change the word? Some hear no change of meaning. Al-Qurtubi quotes al-Akhfash: kharj and kharaj are one, except that varying the wording is finer. At-Tabari also treats them together, as two verbal nouns that take no plural. Al-Mubarrad, in al-Qurtubi, calls kharj the verbal noun and kharaj the noun. Heard in al-Akhfash's way, the verse weighs like against like: what people might pay and what your Lord gives share one meaning, and the giver makes the difference.",
+            "bn": "শব্দটা বদলাল কেন? কারও কারও কানে অর্থ বদলায়নি। কুরতুবী আখফাশের কথা উদ্ধৃত করেন: খরজ আর খারাজ একই, তবে কথায় বৈচিত্র্য আনা বেশি সুন্দর। তাবারীও দুটিকে একসঙ্গে দেখেন। তাঁর মতে দুটিই মাসদার, আর এদের বহুবচন হয় না। কুরতুবীর উদ্ধৃতিতে মুবাররাদ বলেন, খরজ মাসদার আর খারাজ বিশেষ্য। আখফাশের মতো করে শুনলে আয়াত একই রকম দুটি জিনিস মেপে দেখে। মানুষ যা দিতে পারত আর আপনার রব যা দেন, দুয়ের অর্থ এক, তফাত গড়ে দেন দাতা।"
+          },
+          {
+            "en": "Others hear two things. Abu Hatim says kharj is a fee and kharaj a gift. He is not quoted as applying this to the verse, but the result is easy to hear: a charge people would have to meet on one side, a gift from your Lord on the other. Abu 'Amr ibn al-'Ala' divides them by whether the giving is owed or free, a saying told at 18:94. Another distinction is reported from him too: kharj is on persons, kharaj on land.",
+            "bn": "অন্যদের কানে শব্দ দুটি আলাদা। আবু হাতিম বলেন, খরজ হলো পারিশ্রমিক আর খারাজ হলো দান। কথাটা তিনি এ আয়াতে মিলিয়ে দেখিয়েছেন, এমন উদ্ধৃতি নেই। তবু ফলটা সহজেই কানে আসে: এক পাশে মানুষের ঘাড়ে চাপা একটা খরচ, অন্য পাশে আপনার রবের দান। আবু আমর ইবনুল আলা পার্থক্য করেন দেওয়াটা বাধ্যতামূলক না স্বেচ্ছায়, তা দিয়ে। সে কথা ১৮:৯৪ আয়াতের আলোচনায় আছে। তাঁর থেকে আরেকটা পার্থক্যও বর্ণিত: খরজ মানুষের মাথাপিছু, আর খারাজ জমির উপর।"
+          },
+          {
+            "en": "Al-Qurtubi lists these views without choosing between them. The recitation varies too. Al-Baghawi notes that Hamza and al-Kisa'i read kharaj in both places, that Ibn 'Amir read kharj in both, and that the others read kharj first and kharaj second. No reading is preferred here. In all of them the comparison comes out the same: whatever name is given to what people might pay, what comes from your Lord is better.",
+            "bn": "কুরতুবী মতগুলো পরপর লিখে যান, কোনোটা বেছে নেন না। কিরাআতেও ভিন্নতা আছে। বাগাভী জানান, হামযা ও কিসাঈ দুই জায়গাতেই পড়েছেন খারাজ, ইবন আমির দুই জায়গাতেই খরজ, আর বাকিরা প্রথমে খরজ, পরে খারাজ। কোনো কিরাআতকে এখানে এগিয়ে রাখা হচ্ছে না। সবগুলোতেই তুলনার ফল এক: মানুষের দেওয়া জিনিসের নাম যা-ই হোক, আপনার রবের কাছ থেকে যা আসে তা-ই উত্তম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Repayment, or a Living",
+          "bn": "প্রতিদান, না জীবিকা"
+        },
+        "p": [
+          {
+            "en": "What is the kharaj of your Lord? One answer is reward. At-Tabari puts it in terms of work done: your Lord's wage, for carrying out His command and seeking His pleasure, is better for you than that. Ibn Kathir says the Prophet ﷺ asks them for no fee, and for nothing at all, for calling them to guidance; he looks to Allah for its abundant reward. So the work does have a wage. It simply is not due from the people it was done for.",
+            "bn": "আপনার রবের খারাজ তাহলে কী? একটা উত্তর: সওয়াব। তাবারী একে কাজের বিনিময় হিসেবে দেখেন: আপনার রবের হুকুম পালন আর তাঁর সন্তুষ্টি খোঁজার যে মজুরি, তা আপনার জন্য এর চেয়ে উত্তম। ইবন কাসীর বলেন, হিদায়াতের দিকে ডাকার জন্য নবী ﷺ তাদের কাছে পারিশ্রমিক চান না, কোনো কিছুই চান না। এর বিপুল সওয়াবের আশা তিনি রাখেন আল্লাহর কাছে। কাজটার মজুরি তাই আছে। শুধু যাদের জন্য কাজটা করা, পাওনাটা তাদের কাছে নয়।"
+          },
+          {
+            "en": "The other answer is provision. Al-Qurtubi gives the sense as: or do you ask them for provision? The provision of your Lord is better. Read this way, the question reaches past a fee for one task to a person's whole living. He then records the first answer as well, under it is said: what Allah gives you as a wage for obeying Him and calling to Him is better than the goods of this world.",
+            "bn": "অন্য উত্তরটা রিযিক। কুরতুবী অর্থ দেন এভাবে: নাকি আপনি তাদের কাছে রিযিক চান? আপনার রবের রিযিকই উত্তম। এভাবে পড়লে প্রশ্নটা একটা কাজের পারিশ্রমিকে আটকে থাকে না, মানুষের গোটা জীবিকা পর্যন্ত পৌঁছে যায়। এরপর তিনি প্রথম উত্তরটাও লেখেন, 'বলা হয়েছে' দিয়ে: আল্লাহর আনুগত্য আর তাঁর দিকে ডাকার জন্য তিনি আপনাকে যে মজুরি দেন, তা দুনিয়ার সামগ্রীর চেয়ে উত্তম।"
+          },
+          {
+            "en": "Two commentaries hold both together. For al-Baghawi it is what Allah gives you of His provision and His reward; for al-Muyassar, what is with Allah of reward and giving. Someone who gives his days to other people's good has two worries, whether the effort counts and how he will live. Read with these two, the phrase speaks to both.",
+            "bn": "দুটি তাফসীর দুটোকেই একসঙ্গে ধরে। বাগাভীর কাছে এটা আল্লাহর দেওয়া রিযিক আর সওয়াব। মুয়াসসারের কাছে, আল্লাহর কাছে যে সওয়াব আর দান আছে। যে মানুষ অন্যের ভালোর পেছনে নিজের দিনগুলো দেয়, তার দুশ্চিন্তা দুটি: খাটুনিটা গোনায় আসবে তো, আর চলবে কী করে? এ দুই তাফসীর ধরে পড়লে কথাটা দুটিরই জবাব দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wealth Held Out, and Left",
+          "bn": "প্রস্তাব এল, তিনি নিলেন না"
+        },
+        "p": [
+          {
+            "en": "With the reading of reward, al-Qurtubi passes on a further point and credits its sense to al-Hasan. The people he was calling had already offered the Prophet ﷺ their wealth, and he did not accept it from them. So on this account the payment was more than never requested. It was held out to him, and he left it where it was. The reports of such offers are told at 17:90 and 109:1, and are not repeated here.",
+            "bn": "সওয়াবের ব্যাখ্যার সঙ্গে কুরতুবী আরেকটা কথা আনেন, যার মর্ম তিনি হাসানের বলে জানান। যাদের তিনি ডাকছিলেন, তারা তো আগেই নবী ﷺ-কে নিজেদের সম্পদ দিতে চেয়েছিল। তিনি তাতে সাড়া দেননি। এ বর্ণনা ধরলে, পারিশ্রমিক তিনি শুধু চাননি তা নয়। সেটা তাঁর সামনে বাড়িয়ে ধরা হয়েছিল, তিনি যেখানকার জিনিস সেখানেই রেখে দিয়েছেন। এমন প্রস্তাবের বর্ণনাগুলো আছে ১৭:৯০ ও ১০৯:১ আয়াতের আলোচনায়, এখানে আর বলা হলো না।"
+          },
+          {
+            "en": "That changes how the question sounds. The verse asks whether money was to pass from the people to the Messenger ﷺ. The remark answers that it could have, by their own wish, and still did not. If the account is taken as al-Qurtubi gives it, the people whose refusal is being examined had seen the test for themselves, and knew how it had ended.",
+            "bn": "এ কথায় প্রশ্নটার সুর বদলে যায়। আয়াত জানতে চায়, মানুষের হাত থেকে রসূল ﷺ-এর হাতে টাকা যাওয়ার কথা ছিল কি না। এ কথা জবাব দেয়: যেতে পারত, তাদের নিজেদের ইচ্ছাতেই, তবু যায়নি। কুরতুবী যেভাবে এনেছেন সেভাবে ধরলে, যাদের মুখ ফিরিয়ে নেওয়ার কারণ খোঁজা হচ্ছে তারা পরীক্ষাটা নিজেরাই দেখেছে, ফলও জানত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Repays and He Provides",
+          "bn": "তিনি বিনিময় দেন, রিযিকও দেন"
+        },
+        "p": [
+          {
+            "en": "Wa huwa khayru r-raziqin: and He is the best of providers. At-Tabari's gloss has two halves: Allah is the best of those who gave a return for work and who provided a provision. The two answers about kharaj meet in that sentence, though he does not say so himself. Reward is a return for work; provision is what a person lives on. The closing words, as he explains them, cover them both.",
+            "bn": "ওয়া হুওয়া খাইরুর রাযিকীন: আর তিনিই সেরা রিযিকদাতা। তাবারীর ব্যাখ্যায় দুটি অংশ আছে: যারা কাজের বিনিময় দেয় আর রিযিক জোগায়, আল্লাহ তাদের সবার চেয়ে উত্তম। খারাজ নিয়ে যে দুটি উত্তর, তা এই এক বাক্যে এসে মেলে, যদিও তিনি নিজে সে কথা বলেননি। সওয়াব হলো কাজের বিনিময়, আর রিযিক হলো মানুষ যা দিয়ে বাঁচে। তাঁর ব্যাখ্যায় আয়াতের শেষ কথাটা দুটোকেই ধরে রাখে।"
+          },
+          {
+            "en": "Al-Qurtubi explains the phrase by what nobody else can do: no one is able to provide as He provides, or to favour as He favours. Al-Muyassar says the same of provision. How people can be called providers at all is discussed at 34:39, and the phrase closes 22:58 and 5:114 as well. Here it closes a question about money, and it leaves the one who asked for none with the best Provider there is.",
+            "bn": "কুরতুবী কথাটা বোঝান অন্যদের অক্ষমতা দিয়ে: তাঁর মতো রিযিক দেওয়ার সাধ্য কারও নেই, তাঁর মতো অনুগ্রহ করারও নেই। রিযিকের বেলায় মুয়াসসারও একই কথা বলে। মানুষকে আদৌ রিযিকদাতা বলা যায় কীভাবে, সে আলোচনা আছে ৩৪:৩৯ আয়াতে। ২২:৫৮ আর ৫:১১৪ আয়াতও শেষ হয়েছে এই কথায়। এখানে তা শেষ করছে টাকা নিয়ে একটা প্রশ্ন। যিনি মানুষের কাছে কিছু চাননি, তাঁর জন্য রইলেন সবচেয়ে উত্তম রিযিকদাতা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Truer Than We Are to Ourselves",
+          "bn": "নিজের চেয়েও বড় হিতাকাঙ্ক্ষী"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di widens the view from this Messenger to all of them. The prophets told their peoples the same thing, he says, that they asked no wage and that their wage was upon Allah alone. Then he explains it. They do not call people out of a craving for the wealth that might come to them. They call out of sincere counsel, and to secure what is good for the very people who are listening.",
+            "bn": "সা'দী এই রসূল থেকে দৃষ্টি ছড়িয়ে দেন সব রসূলের দিকে। তিনি বলেন, নবীরা নিজেদের কওমকে এ কথাই বলেছেন: তাঁরা কোনো মজুরি চান না, তাঁদের মজুরি শুধু আল্লাহর কাছে। তারপর ব্যাখ্যা করেন। মানুষের কাছ থেকে কিছু সম্পদ হাতে আসবে, এই লোভে তাঁরা কাউকে ডাকেন না। তাঁরা ডাকেন খাঁটি হিতকামনা থেকে, যারা শুনছে তাদেরই কল্যাণ নিশ্চিত করতে।"
+          },
+          {
+            "en": "Then comes his strongest line: the messengers were truer in counsel to people than people are to themselves. It is easy to recognise. A person can want what harms him and resent whoever warns him, while the warner goes on wanting his good. As-Sa'di ends with a prayer, that Allah give them the best of rewards on behalf of their peoples, and that He grant us to follow them in every state.",
+            "bn": "এরপর আসে তাঁর সবচেয়ে জোরালো কথা: মানুষ নিজের যতটা হিতাকাঙ্ক্ষী, রসূলেরা মানুষের জন্য ছিলেন তার চেয়েও বেশি। কথাটা চিনতে কষ্ট হয় না। মানুষ নিজের ক্ষতির জিনিস চাইতে পারে, যে সাবধান করে তার উপর রাগও করতে পারে। অথচ যিনি সাবধান করেন, তিনি তার ভালোই চেয়ে যান। সা'দী শেষ করেন দোয়া দিয়ে: আল্লাহ যেন উম্মতদের পক্ষ থেকে তাঁদের সেরা প্রতিদান দেন, আর সব অবস্থায় তাঁদের অনুসরণের তাওফীক আমাদের দেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Good Am I After",
+          "bn": "আমি কার ভালো চাই"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here brings a hadith on this verse or an occasion for its revelation, so none is given. The people it speaks of are, in at-Tabari's words, the idolaters of the Prophet's ﷺ own people. The verse describes them and licenses nothing against any living person or community. It is no accusation against anyone who is paid to teach the religion, and no ruling on that is given here; the difference among scholars is noted at 26:109.",
+            "bn": "যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এ আয়াতে কোনো হাদীস আনেনি, শানে নুযূলও দেয়নি। তাই এখানেও কিছু দেওয়া হলো না। আয়াতে যাদের কথা, তাবারীর ভাষায় তারা নবী ﷺ-এর নিজের কওমের মুশরিক। আয়াত তাদের বর্ণনা দেয়, আজকের কোনো মানুষ বা সমাজের বিরুদ্ধে কিছুর অনুমতি দেয় না। দ্বীন শিখিয়ে যিনি বেতন নেন, তাঁর বিরুদ্ধে এটা কোনো অভিযোগ নয়। এ বিষয়ে কোনো হুকুমও এখানে বলা হচ্ছে না। আলেমদের মতভেদের কথা আছে ২৬:১০৯ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "What it leaves the rest of us is, first, a comparison. The verse does not call what people give worthless; it calls what comes from your Lord better. When a kindness goes unreturned, a night spent beside a sick parent, an errand run for a neighbour who never mentioned it again, that one word is worth holding on to. The better thing was not lost, because it was never theirs to pay.",
+            "bn": "আমাদের জন্য এতে প্রথমে আছে একটা তুলনা। মানুষ যা দেয় তাকে আয়াত মূল্যহীন বলে না। বলে, আপনার রবের কাছ থেকে যা আসে তা উত্তম। অসুস্থ মা-বাবার পাশে জেগে কাটানো রাত, কিংবা প্রতিবেশীর জন্য করে দেওয়া কোনো কাজ, যার কথা সে আর কখনো তোলেনি। ভালো কাজের প্রতিদান না পেলে এই একটা শব্দ আঁকড়ে ধরার মতো: উত্তম। সেই উত্তম জিনিসটা হারায়নি, কারণ তা দেওয়া কোনোদিন মানুষের হাতে ছিলই না।"
+          },
+          {
+            "en": "Second, there is as-Sa'di's measure. Before I advise a child, a friend or a brother, I can ask whose good I am after. Do I want them to be well, or do I want to be proved right, or to have them in my debt? Counsel that is really for the other person can bear to be refused, and it can be offered again tomorrow. Following the messengers can begin there, in small conversations at home.",
+            "bn": "এরপর আছে সা'দীর মাপকাঠি। সন্তান, বন্ধু বা ভাইকে কিছু বলার আগে নিজেকে জিজ্ঞেস করা যায়, আমি আসলে কার ভালো চাই? সে ভালো থাকুক, এটা চাই? নাকি চাই আমার কথাই ঠিক প্রমাণ হোক, কিংবা সে আমার কাছে ঋণী থাকুক? যে উপদেশ সত্যিই অন্যের জন্য, তা ফিরিয়ে দিলেও সয়ে নেওয়া যায়, কাল আবার বলাও যায়। রসূলদের অনুসরণ শুরু হতে পারে সেখানেই, ঘরের ছোট ছোট কথাবার্তায়।"
+          }
+        ]
+      }
+    ]
+  },
   "23:74": {
     "sections": [
       {
