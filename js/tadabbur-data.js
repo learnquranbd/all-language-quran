@@ -65907,6 +65907,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not argue about Allah's signs empty-handed. Give way to the truth when it is plain and look down on no one, for it is the proud heart that is sealed.",
     "lessonBn": "খালি হাতে আল্লাহর আয়াত নিয়ে তর্কে নামবেন না। সত্য স্পষ্ট হলে মেনে নিন, কাউকে ছোট ভাববেন না। কারণ মোহর পড়ে অহংকারী অন্তরেই।"
+  },
+  "19:76": {
+    "reflectionEn": "The verse before this one lets the rope out to people who are content to be lost. This one turns to the others. Whoever has begun to walk rightly is not left to manage on that first light: Allah adds to it. Then the verse names what stays. Not the wealth and the full rooms being shown off a moment ago, but the good deeds that remain with their Lord, better as a reward and better in what comes back. I notice how much of my day goes into things that will never return to me. And I notice how small a beginning is being asked for: one duty accepted, one thing learned and then done. The adding belongs to Him. The next step is mine.",
+    "reflectionBn": "আগের আয়াতে ঢিল পেয়েছিল তারা, যারা পথ হারিয়েও নিশ্চিন্ত। এ আয়াত ফিরে তাকায় অন্যদের দিকে। যে ঠিক পথে হাঁটতে শুরু করেছে, প্রথম আলোটুকু হাতে দিয়ে তাকে একা ছেড়ে দেওয়া হয় না। আল্লাহ তাতে আরও যোগ করেন। তারপর আয়াত জানায় কোন জিনিস থেকে যায়। একটু আগে যা নিয়ে বড়াই চলছিল, সেই সম্পদ বা ভরা মজলিস নয়। থাকে নেক আমল, রবের কাছে যার সওয়াব ভালো, যার ফিরে আসাটাও ভালো। খেয়াল করি, আমার দিনের কত বড় অংশ এমন জিনিসে যায় যা কোনোদিন আমার কাছে ফিরবে না। আবার দেখি, শুরুর জন্য চাওয়া হচ্ছে কত অল্প: একটা ফরজ মেনে নেওয়া, একটা কথা শিখে সেটা করে ফেলা। বাড়িয়ে দেওয়া তাঁর কাজ। পরের পা-টা আমার।",
+    "pointsEn": [
+      "What is one thing I already know to be right and have not yet started doing?",
+      "Looking back over a year, where has a good habit become easier for me than it was at the start?",
+      "Which part of yesterday would I be glad to have returned to me, and which part will simply be gone?",
+      "Do I ever read someone's comfort, or my own, as a sign of where they stand with Allah?",
+      "When a good deed comes easily, do I thank Allah for the ease or take the credit myself?"
+    ],
+    "pointsBn": [
+      "কোন কাজটা ঠিক বলে আমি আগে থেকেই জানি, অথচ এখনো শুরু করিনি?",
+      "গত এক বছরের দিকে তাকালে কোন ভালো অভ্যাসটা শুরুর চেয়ে এখন সহজ লাগে?",
+      "গতকালের কোন অংশটা ফিরে পেলে খুশি হব, আর কোন অংশটা একেবারেই হারিয়ে গেছে?",
+      "কারও আরাম-আয়েশ দেখে, কিংবা নিজেরটা দেখে, আমি কি ধরে নিই আল্লাহর কাছে তার অবস্থান কেমন?",
+      "কোনো নেক কাজ সহজে হয়ে গেলে আমি কি সেই সহজতার জন্য আল্লাহর শোকর করি, নাকি কৃতিত্বটা নিজেই নিয়ে নিই?"
+    ],
+    "lessonEn": "Take the next right step with what you already know; Allah adds guidance to those who walk by it, and only the good deeds that last will come back to you.",
+    "lessonBn": "যতটুকু জানেন, তা নিয়েই পরের সঠিক পা-টা ফেলুন। যারা হিদায়াতের পথে চলে, আল্লাহ তাদের হিদায়াত বাড়িয়ে দেন, আর আপনার কাছে ফিরে আসবে কেবল স্থায়ী নেক আমল।"
   }
 };
 

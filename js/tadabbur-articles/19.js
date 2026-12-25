@@ -6731,6 +6731,142 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "19:76": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Line After the Respite",
+          "bn": "ঢিলের পরের কথাটি"
+        },
+        "p": [
+          {
+            "en": "Wa-yazidu-llahu-lladhina-htadaw huda: and Allah increases in guidance those who are guided. The verse has thirteen Arabic words, and its first five answer the verse before. 19:75 spoke of whoever is in error and of the rope let out to him. Ibn Kathir joins the two: having told how the one in misguidance is extended in it and given more of it, Allah then tells of the guided being given more guidance. As-Sa'di hears the same turn. Allah extends the wrongdoers in their straying, and He increases the guided, out of His favour upon them and His mercy.",
+            "bn": "ওয়া ইয়াযীদুল্লাহুল্লাযীনাহতাদাও হুদা: আর যারা সৎপথে চলে, আল্লাহ তাদের হিদায়াত বাড়িয়ে দেন। আরবিতে আয়াতটি তেরো শব্দের, আর প্রথম পাঁচটি শব্দই আগের আয়াতের জবাব। ১৯:৭৫ বলেছিল গুমরাহির ভেতরে থাকা মানুষের কথা, যাকে ঢিল দেওয়া হয়। ইবন কাসীর দুটিকে জুড়ে দেন। গুমরাহ লোক যাতে আছে তাতেই তাকে সময় দেওয়া হয়, তা আরও বাড়ানো হয়, এ কথা বলার পর আল্লাহ জানালেন হিদায়াতপ্রাপ্তদের হিদায়াত বাড়ার কথা। সা'দীও একই মোড় দেখেন। যালিমদের আল্লাহ তাদের গুমরাহিতে ঢিল দেন, আর সৎপথের মানুষদের বাড়িয়ে দেন নিজের অনুগ্রহ ও রহমত থেকে।"
+          },
+          {
+            "en": "Both sides, then, are given more. What differs is what each was already holding. Ibn Kathir brings 9:124 and 9:125 to show it: one surah comes down, and it increases the believers in faith while it adds foulness to the foulness of those with disease in their hearts. The reflection on 19:75 follows the first half of the pair, the long ease that is no approval, and leaves the guided to this verse. So the question here is the other one. When Allah gives more to someone who has begun to walk rightly, what is the more?",
+            "bn": "তাহলে বাড়তি পায় দুই পক্ষই। তফাত শুধু এখানে যে কার হাতে আগে থেকে কী ছিল। ইবন কাসীর এটা দেখাতে আনেন ৯:১২৪ ও ৯:১২৫ আয়াত। একই সূরা নাযিল হয়, তাতে মুমিনদের ঈমান বাড়ে, আর যাদের অন্তরে রোগ, তাদের কলুষের উপর আরও কলুষ জমে। ১৯:৭৫ আয়াতের আলোচনা গেছে জোড়ার প্রথম অংশ ধরে, সেই লম্বা আরাম যা সন্তুষ্টির প্রমাণ নয়। হিদায়াতপ্রাপ্তদের কথা সেখানে এই আয়াতের জন্য রেখে দেওয়া হয়েছে। তাই এখানে প্রশ্ন অন্যটা। যে ঠিক পথে চলতে শুরু করেছে, আল্লাহ যখন তাকে আরও দেন, সেই বাড়তিটা কী?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the More Consists Of",
+          "bn": "বাড়তিটুকু আসলে কী"
+        },
+        "p": [
+          {
+            "en": "At-Tabari begins with who the guided are, and he describes people already on the move. Each has taken the straight road, believed in his Lord, affirmed His signs, acted on what He commanded and held back from what He forbade. The increase is what keeps arriving for such a person. Allah lays down an obligation; he believes in it, admits that it binds him, and acts on it. That, at-Tabari says, is Allah adding guidance to his guidance. Al-Muyassar says much the same: faith in Allah's obligations as it is renewed for them, and acting by them.",
+            "bn": "তাবারী শুরু করেন হিদায়াতপ্রাপ্ত কারা, সেই কথা দিয়ে। তাঁর বর্ণনায় এরা পথে নেমে পড়া মানুষ। সোজা রাস্তা ধরেছে, রবের উপর ঈমান এনেছে, তাঁর আয়াতকে সত্য বলে মেনেছে, তাঁর আদেশ পালন করেছে, নিষেধ থেকে সরে থেকেছে। এমন মানুষের কাছে নতুন করে যা আসতে থাকে, সেটাই বৃদ্ধি। আল্লাহ কোনো ফরজ দেন, সে তাতে ঈমান আনে, স্বীকার করে যে এটা তার উপর বাধ্যতামূলক, তারপর তা পালন করে। তাবারীর কথায়, এটাই তার হিদায়াতের উপর আল্লাহর বাড়তি হিদায়াত। মুয়াসসারও প্রায় একই কথা বলে: আল্লাহর ফরজগুলোর প্রতি তাদের ঈমান নতুন হতে থাকে, সঙ্গে চলে সে অনুযায়ী আমল।"
+          },
+          {
+            "en": "At-Tabari also records that some explained it by the abrogating and the abrogated: a ruling that replaces another, and the ruling it replaces. The guided believe in the later as they had believed in the earlier, and this is guidance on top of what they had. Al-Qurtubi relays much the same, its sense traced to al-Kalbi and Muqatil: they affirmed both the abrogating and the abrogated, which others disbelieved in. What abrogation means is discussed at 2:106. The point here is narrower. People who had said yes to a command said yes again when another took its place, and that is counted as growth.",
+            "bn": "তাবারী আরেকটি ব্যাখ্যাও লিখে রেখেছেন। কেউ কেউ কথাটা বুঝেছেন নাসিখ আর মানসূখ দিয়ে, মানে যে বিধান আগের বিধানের জায়গা নেয়, আর যে বিধানের জায়গা নেওয়া হয়। হিদায়াতপ্রাপ্তরা আগেরটিতে যেমন ঈমান এনেছিল, পরেরটিতেও তেমনি আনে, আর এটাই আগের হিদায়াতের উপর বাড়তি। কুরতুবীও প্রায় একই কথা আনেন, যার মর্ম কালবী ও মুকাতিলের: তারা নাসিখ আর মানসূখ দুটোকেই সত্য বলে মেনেছে, যা অন্যরা অস্বীকার করেছিল। নাসখ কী, সে আলোচনা ২:১০৬ আয়াতে। এখানে কথাটা ছোট। কোনো আদেশে যারা হ্যাঁ বলেছিল, তার জায়গায় আরেকটি এলে তারা আবার হ্যাঁ বলেছে। এটাকেই ধরা হলো বৃদ্ধি।"
+          },
+          {
+            "en": "Al-Qurtubi's own first answer is different. Allah keeps the believers firm upon guidance, increases them in help, and sends down verses that become a cause of greater certainty, as a requital for them. He then allows a third possibility: those who were guided to obedience, He increases in guidance to Paradise. The meanings, he remarks, are close to each other. Al-Baghawi needs only a few words: faith, and certainty on top of their certainty. Side by side, the answers place the increase in a duty accepted, in a ruling trusted, in a heart made firm, or at the end of the road.",
+            "bn": "কুরতুবীর নিজের প্রথম উত্তরটা অন্যরকম। আল্লাহ মুমিনদের হিদায়াতের উপর অটল রাখেন, তাদের সাহায্য বাড়িয়ে দেন, আর এমন আয়াত নাযিল করেন যা ইয়াকীন বাড়ার কারণ হয়। এ তাদের জন্য প্রতিদান। এরপর তিনি তৃতীয় এক সম্ভাবনার কথা বলেন: যারা আনুগত্যের পথ পেয়েছে, আল্লাহ তাদের আরও এগিয়ে জান্নাতের পথ দেখান। তাঁর মন্তব্য, অর্থগুলো কাছাকাছি। বাগাভী অল্প কথায় সারেন: ঈমান, আর তাদের ইয়াকীনের উপর আরও ইয়াকীন। পাশাপাশি রাখলে দেখা যায়, বৃদ্ধিটা কেউ দেখেন মেনে নেওয়া ফরজে, কেউ নতুন বিধানে আস্থায়, কেউ অন্তরের দৃঢ়তায়, কেউ পথের শেষ মাথায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Road That Eases Underfoot",
+          "bn": "চলতে চলতে সহজ হওয়া পথ"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di goes further than a definition. Guidance, he writes, covers both beneficial knowledge and righteous action. From that he draws a rule that leaves nobody out: everyone who walks a road in knowledge, faith and righteous action, Allah gives him more of it, smooths it for him and makes it easy. On this reading the increase is of the same kind as the step. Someone who learns a little and acts on it is given more to learn and more to do, and finds the next stretch lighter.",
+            "bn": "সা'দী সংজ্ঞা দিয়েই থেমে যান না। তিনি লেখেন, হিদায়াতের মধ্যে উপকারী জ্ঞান আছে, নেক আমলও আছে। সেখান থেকে এমন এক নিয়ম টানেন যাতে কেউ বাদ পড়ে না: জ্ঞান, ঈমান আর নেক আমলের কোনো পথে যে-ই হাঁটে, আল্লাহ তাকে সেটা আরও দেন, পথটা তার জন্য মসৃণ করেন, সহজ করে দেন। এভাবে পড়লে পা যেদিকে পড়েছে, বৃদ্ধিও আসে সেদিকেই। যে অল্প শিখে সেটুকু কাজে লাগায়, সে শেখার আরও পায়, করারও আরও পায়, আর সামনের পথটুকু তার কাছে হালকা লাগে।"
+          },
+          {
+            "en": "Then he adds a clause that is easy to pass over. Allah also grants such a person other things, which do not come under his own earning. It fits the way as-Sa'di opened, calling the increase favour and mercy, while al-Qurtubi called it a requital. Our own reading is that the two words fit together: something was done first, and what came back was more than it had earned. 18:13 tells it of the youths of the cave, who believed and were then increased in guidance.",
+            "bn": "এরপর তিনি এমন একটা কথা জোড়েন যা সহজেই চোখ এড়িয়ে যায়। আল্লাহ এমন মানুষকে আরও কিছু জিনিস দেন, যা তার নিজের উপার্জনের মধ্যে পড়ে না। সা'দী শুরুতেই বৃদ্ধিটাকে অনুগ্রহ আর রহমত বলেছিলেন, কুরতুবী বলেছিলেন প্রতিদান। কথা দুটি একসঙ্গে মেলে, এটা আমাদের নিজেদের পাঠ: আগে কিছু একটা করা হয়েছে, আর ফিরে এসেছে তার পাওনার চেয়ে বেশি। ১৮:১৩ আয়াতে গুহার যুবকদের বেলায় এটাই ঘটেছে। তারা ঈমান এনেছিল, তারপর তাদের হিদায়াত বাড়ানো হয়েছিল।"
+          },
+          {
+            "en": "From the same clause as-Sa'di argues that faith rises and falls, as the righteous early generations said. He cites 74:31 and 8:2, then points to plain experience. Faith, he says, is the speech of the heart and the tongue and the action of the heart, the tongue and the limbs, and believers differ in these as widely as can be. The proof texts are discussed at 8:2 to 8:4, 9:124 and 48:4. What belongs here is his appeal to what anyone can see: people who believe are not all standing in one place, and where a person stands today can change.",
+            "bn": "একই বাক্য থেকে সা'দী দলিল নেন যে ঈমান বাড়ে ও কমে, যেমনটা সালাফে সালেহীন বলেছেন। তিনি ৭৪:৩১ আর ৮:২ আনেন, তারপর আঙুল রাখেন চোখের সামনের বাস্তবতায়। তাঁর কথায় ঈমান হলো অন্তর ও জিহ্বার কথা, আর অন্তর, জিহ্বা ও অঙ্গপ্রত্যঙ্গের কাজ। এসব জায়গায় মুমিনদের মধ্যে তফাত বিরাট। দলিলগুলোর আলোচনা আছে ৮:২ থেকে ৮:৪, ৯:১২৪ আর ৪৮:৪ আয়াতে। এখানে কাজের কথাটা হলো সেই বাস্তবতা, যা যে কেউ দেখতে পায়: ঈমানদার সবাই এক জায়গায় দাঁড়িয়ে নেই, আর আজ যে যেখানে আছে, সেই জায়গা বদলাতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Everything Else Is Cut Off",
+          "bn": "বাকি সব যখন থেমে যায়"
+        },
+        "p": [
+          {
+            "en": "Wal-baqiyatu-s-salihat: and the enduring good deeds. From here to the end the verse shares its wording with 18:46, all but the last word: there the deeds are better in amal, hope, and here better in maradd. The long dispute over which deeds are meant is set out in the reflection on 18:46, and at-Tabari, al-Qurtubi and Ibn Kathir all send their readers back to that surah for it, Ibn Kathir for the hadiths on it too. Ma'arif states its own leaning here: submission to the commands of Allah, and good deeds whose benefits are everlasting.",
+            "bn": "ওয়াল বাকিয়াতুস সালিহাত: আর স্থায়ী নেক আমল। এখান থেকে শেষ পর্যন্ত আয়াতের শব্দ ১৮:৪৬ আয়াতের সঙ্গে মেলে, শুধু শেষ শব্দটা ছাড়া। সেখানে এই আমল উত্তম 'আমাল' বা আশার দিক দিয়ে, এখানে উত্তম 'মারাদ্দ' হিসেবে। কোন কোন আমল বোঝানো হয়েছে, সেই লম্বা মতভেদ ১৮:৪৬ আয়াতের আলোচনায় আছে। তাবারী, কুরতুবী আর ইবন কাসীর তিনজনই এ বিষয়ে পাঠককে ওই সূরায় ফেরত পাঠান, ইবন কাসীর এ নিয়ে আসা হাদীসগুলোর জন্যও। মাআরিফুল কুরআন নিজের ঝোঁকটা এখানেই জানায়: আল্লাহর হুকুমের সামনে নিজেকে সঁপে দেওয়া, আর এমন নেক আমল যার উপকার চিরদিনের।"
+          },
+          {
+            "en": "What the commentators do offer here is a close look at the two words. At-Tabari: the deeds Allah commanded His servants and was pleased with, which remain for them and do not perish. As-Sa'di: deeds that are not cut off when other things are cut off, and do not fade. His list runs from prayer, zakat, fasting, Hajj and 'umra, through recitation and the phrases of praise, to kindness towards created beings and works of heart and body. Al-Baghawi: the remembrances and righteous deeds that stay with whoever did them. All three put the weight on staying.",
+            "bn": "তবে শব্দ দুটিকে কাছ থেকে দেখার কাজটা মুফাসসিরগণ এখানেও করেছেন। তাবারী বলেন, এগুলো সেই আমল যা আল্লাহ বান্দাদের করতে বলেছেন, যাতে তিনি সন্তুষ্ট, আর যা তাদের জন্য থেকে যায়, ফুরায় না। সা'দীর কথায়, অন্য সবকিছু থেমে গেলেও এসব আমল থামে না, মিলিয়েও যায় না। তাঁর তালিকায় আছে নামায, যাকাত, রোযা, হজ্জ, উমরা, তিলাওয়াত, তাসবীহ-তাহলীল, সৃষ্টির প্রতি সদয় আচরণ, অন্তর ও শরীরের নানা আমল। বাগাভী বলেন, সেই যিকির আর নেক আমল যা আমলকারীর জন্য থেকে যায়। তিনজনের কথাতেই জোরটা থেকে যাওয়ার উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Deeds Set Against Wealth",
+          "bn": "সম্পদের বিপরীতে আমল"
+        },
+        "p": [
+          {
+            "en": "Why name lasting deeds just here? As-Sa'di raises the question and answers it with a careful \"and Allah knows best\". The wrongdoers had taken worldly conditions, wealth and children, a fine station and the like, as a sign that their owner was in a good state. So Allah tells them that the matter is not as they claimed. The deed that is the heading of happiness and the warrant of success, he says, is doing what Allah loves and is pleased with. The boast itself, about the better station and the finer assembly, is told at 19:73.",
+            "bn": "স্থায়ী আমলের কথা ঠিক এখানেই কেন এল? প্রশ্নটা সা'দী নিজে তোলেন, আর জবাব দেন 'আল্লাহই ভালো জানেন' বলে সাবধানে। যালিমরা দুনিয়ার অবস্থাকে, মানে সম্পদ, সন্তান, ভালো অবস্থান এসবকে, ধরে নিয়েছিল এগুলোর মালিক যে ভালো আছে তার আলামত। তাই আল্লাহ জানিয়ে দিলেন, ব্যাপারটা তাদের দাবির মতো নয়। সা'দীর কথায়, যে আমল সৌভাগ্যের শিরোনাম আর সফলতার সনদ, তা হলো আল্লাহ যা ভালোবাসেন ও পছন্দ করেন সেই কাজ করা। কার অবস্থান ভালো আর কার মজলিস সুন্দর, সেই বড়াইয়ের ঘটনা আছে ১৯:৭৩ আয়াতে।"
+          },
+          {
+            "en": "Better than what? At-Tabari completes the comparison: better than the stations of these idolaters, and the gatherings they boasted of over the people of faith in this world. Al-Qurtubi agrees, better in the Hereafter than what the disbelievers prided themselves on here. Ma'arif puts it as a matter of riches: good deeds alone are the real wealth, with a great reward and a result of eternal peace. As-Sa'di adds that the word better is not weighing two good things here, since no other deed benefits or keeps its reward; 18:46 takes up that point.",
+            "bn": "কিসের চেয়ে উত্তম? তুলনাটা তাবারী পুরো করে দেন: এই মুশরিকদের অবস্থান আর সেই সব মজলিসের চেয়ে, যা নিয়ে তারা দুনিয়ায় ঈমানদারদের উপর বড়াই করত। কুরতুবীও তা-ই বলেন, দুনিয়ায় কাফিররা যা নিয়ে গর্ব করেছে, আখিরাতে এই আমল তার চেয়ে উত্তম। মাআরিফুল কুরআন কথাটা বলে সম্পদের ভাষায়: আসল সম্পদ কেবল নেক আমল, যার সওয়াব বিরাট আর ফল চিরশান্তি। সা'দী যোগ করেন, 'উত্তম' বলে এখানে দুটি ভালো জিনিস মাপা হচ্ছে না, কারণ অন্য কোনো আমল উপকারে আসে না, তার সওয়াবও টেকে না। এ কথাটা ১৮:৪৬ আয়াতের আলোচনায় আছে।"
+          },
+          {
+            "en": "Better in what? The first measure is thawab, reward, set 'inda rabbika, with your Lord. Ibn Kathir and al-Qurtubi gloss it with a single word, jaza', recompense. At-Tabari adds whose it is: a recompense, with your Lord, for the people of these deeds. As-Sa'di writes that what is better with Allah is their reward and their wage, and al-Muyassar says when: in the Hereafter.",
+            "bn": "কোন দিক থেকে উত্তম? প্রথম মাপটি সওয়াব বা প্রতিদান, আর তা রাখা আছে 'ইনদা রাব্বিকা', তোমার রবের কাছে। ইবন কাসীর ও কুরতুবী এর অর্থ দেন একটিমাত্র শব্দে: জাযা, মানে প্রতিফল। তাবারী বলে দেন সেটা কাদের: তোমার রবের কাছে এসব আমলের আমলকারীদের জন্য প্রতিফল। সা'দী লেখেন, আল্লাহর কাছে যা উত্তম তা হলো এগুলোর সওয়াব ও পারিশ্রমিক। মুয়াসসার জানায় কখন: আখিরাতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Maradd, the Word That Returns",
+          "bn": "মারাদ্দ: যা ফিরে আসে"
+        },
+        "p": [
+          {
+            "en": "The verse closes on a word that 18:46 does not have. Ibn Kathir explains maradd as the outcome, and what comes back upon whoever did the deed. Al-Baghawi gives two words, outcome and return, and al-Muyassar the same pair. The deniers had measured the two parties by how things stood that day. This word measures by how things end. That contrast is our own reading.",
+            "bn": "আয়াত শেষ হয় এমন এক শব্দে, যা ১৮:৪৬ আয়াতে নেই। ইবন কাসীর মারাদ্দ-এর অর্থ করেন পরিণাম, আর আমলকারীর কাছে যা ফিরে আসে। বাগাভী দুটি শব্দ দেন, পরিণাম আর প্রত্যাবর্তন। মুয়াসসারেও এই জোড়াটাই আছে। অস্বীকারকারীরা দুই দলকে মেপেছিল সেদিনের অবস্থা দিয়ে। এই শব্দ মাপে শেষটা দিয়ে। এই তুলনাটুকু আমাদের নিজেদের পাঠ।"
+          },
+          {
+            "en": "Al-Qurtubi opens the word up. Maradd, he says, is a verbal noun like radd, giving back, so the sense is that these deeds are better in what they give back to their doer by way of reward. He illustrates it from ordinary speech: people say \"this returns more to you\", meaning it is more useful to you. As-Sa'di's paraphrase moves the same way, for he says that the benefit of these deeds and what they give back is plentiful for those who do them.",
+            "bn": "কুরতুবী শব্দটার ভেতরটা খুলে দেখান। তাঁর কথায় মারাদ্দ হলো 'রাদ্দ'-এর মতোই ক্রিয়ামূল, মানে ফিরিয়ে দেওয়া। তাহলে অর্থ দাঁড়ায়, সওয়াব হিসেবে আমলকারীকে যা ফিরিয়ে দেয়, তাতে এসব আমল উত্তম। উদাহরণ আনেন মানুষের মুখের কথা থেকে। লোকে বলে, 'এটা তোমাকে বেশি ফেরত দেবে', মানে এটা তোমার বেশি কাজে লাগবে। সা'দীর ব্যাখ্যাও একই দিকে যায়। তিনি বলেন, যারা এসব আমল করে তাদের জন্য এর উপকার আর ফেরত দুটোই প্রচুর।"
+          },
+          {
+            "en": "Al-Qurtubi records a second sense, introduced with \"it is said\": better as a place of return, since everyone is returned to the deed he did. In the first sense the deed comes back to the person; in the second the person is brought back to the deed. He sets them side by side and does not choose. Four verses later, 19:80 says that the man who boasted of wealth and children will come to Allah alone. Setting that verse beside this one is our own reading: what he owned does not travel with him, but on the second sense what he did is where he arrives.",
+            "bn": "কুরতুবী দ্বিতীয় একটি অর্থও লেখেন, শুরু করেন 'বলা হয়েছে' দিয়ে: ফেরার জায়গা হিসেবে উত্তম, কারণ প্রত্যেককে ফেরানো হবে তার নিজের করা আমলের কাছে। প্রথম অর্থে আমল ফিরে আসে মানুষের কাছে, দ্বিতীয় অর্থে মানুষকে ফিরিয়ে আনা হয় আমলের কাছে। কুরতুবী দুটোকে পাশাপাশি রাখেন, কোনোটা বেছে নেন না। এর চারটি আয়াত পরে ১৯:৮০ বলে, সম্পদ আর সন্তানের বড়াই করা লোকটি আল্লাহর কাছে আসবে একা। দুই আয়াতকে এভাবে পাশাপাশি রাখা আমাদের নিজেদের পাঠ: যা তার মালিকানায় ছিল তা সঙ্গে যায় না, কিন্তু দ্বিতীয় অর্থে সে যা করেছে সেখানেই গিয়ে পৌঁছায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Roll of the Guided",
+          "bn": "হিদায়াতের কোনো নামের তালিকা নেই"
+        },
+        "p": [
+          {
+            "en": "One thing this verse does not hand us is a list. It says what Allah does with those who are guided, as 19:75 says what He does with whoever is in error, and it names no living person on either side. It licenses nobody to count himself among the increased, or to place a neighbour, a relative or another community among those let run on. Nor can the two be told apart by how life is going. The deniers read wealth as a verdict. To read someone's hardship as a verdict, or my own ease, repeats their mistake.",
+            "bn": "এ আয়াত আমাদের হাতে কোনো তালিকা তুলে দেয় না। হিদায়াতপ্রাপ্তদের সঙ্গে আল্লাহ কী করেন, আয়াতটি তা জানায়, যেমন ১৯:৭৫ জানায় গুমরাহির ভেতরে থাকা মানুষের কথা। কোনো পক্ষেই জীবিত কারও নাম নেই। নিজেকে বাড়তি-পাওয়াদের দলে গুনে নেওয়ার অনুমতি এ আয়াত কাউকে দেয় না। প্রতিবেশী, আত্মীয় বা অন্য কোনো সম্প্রদায়কে ঢিল-পাওয়াদের দলে ফেলার অনুমতিও দেয় না। কার জীবন কেমন কাটছে, তা দেখেও দুই দল আলাদা করা যায় না। অস্বীকারকারীরা সম্পদকে রায় ভেবেছিল। কারও কষ্টকে, কিংবা নিজের আরামকে রায় ভাবলে সেই একই ভুল আবার করা হয়।"
+          },
+          {
+            "en": "What is left to me is the part that comes first. The verse speaks of people who are guided, and at-Tabari filled that out with believing, doing and leaving undone. None of it lies outside an ordinary day: a prayer kept in its time, a page read and one thing in it acted on, a wrong habit dropped, a kindness nobody will mention. If every road walked is met with more of it, as as-Sa'di says, then a small first step is not a small matter.",
+            "bn": "আমার ভাগে থাকে সেই অংশ, যেটুকু আগে আসে। আয়াত বলছে হিদায়াতপ্রাপ্তদের কথা, আর তাবারী তা ভরাট করেছেন ঈমান, আদেশ পালন আর নিষেধ থেকে সরে থাকা দিয়ে। এর কোনোটাই সাধারণ একটা দিনের বাইরে নয়। ওয়াক্তমতো এক নামায, এক পৃষ্ঠা পড়ে তার একটা কথা কাজে লাগানো, একটা খারাপ অভ্যাস ছেড়ে দেওয়া, এমন কোনো উপকার যার কথা কেউ বলবে না। সা'দী যেমন বলেন, যে পথে হাঁটা হয় আল্লাহ যদি সেটাই আরও দেন, তবে ছোট একটা প্রথম পা মোটেও ছোট ব্যাপার নয়।"
+          },
+          {
+            "en": "The last word then gives me a way to look back over a day. Much of what fills mine will not return to me: what I bought, who noticed, how the room looked. I can ask which hour of it might come back as reward, and which deed I would be content to be brought back to. And I can ask Allah for the next step before I take it, since in this verse the increase is His to give.",
+            "bn": "শেষ শব্দটা আমাকে দিনের দিকে ফিরে তাকানোর একটা উপায়ও দেয়। আমার দিন ভরে থাকে এমন অনেক কিছুতে যা আমার কাছে আর ফিরবে না: কী কিনলাম, কে খেয়াল করল, ঘরটা কেমন দেখাল। আমি নিজেকে জিজ্ঞেস করতে পারি, এর কোন সময়টুকু সওয়াব হয়ে ফিরতে পারে, আর কোন আমলের কাছে আমাকে ফেরানো হলে আমি খুশি থাকব। পরের পা ফেলার আগে সেটুকু আল্লাহর কাছে চেয়েও নিতে পারি। কারণ এ আয়াতে বাড়িয়ে দেওয়াটা তাঁরই হাতে।"
+          }
+        ]
+      }
+    ]
+  },
   "19:78": {
     "sections": [
       {
