@@ -63493,6 +63493,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Doubts thrown at Allah's words pass, and His verses stay. When one reaches you, seek refuge in Him, return to the verse, and ask someone who knows.",
     "lessonBn": "আল্লাহর কথার দিকে ছোড়া সংশয় চলে যায়, তাঁর আয়াত থেকে যায়। এমন সংশয় আপনার কাছে এলে তাঁর আশ্রয় চান, আয়াতে ফিরে যান, আর যিনি জানেন তাঁকে জিজ্ঞেস করুন।"
+  },
+  "25:73": {
+    "reflectionEn": "The recitation is on, or the book is open in front of me, and my eyes move along the line. When it ends I could not tell anyone what it said. This verse describes the servants of the Most Merciful by something they do not do: reminded of their Lord's verses, they do not fall upon them deaf and blind. My ears were working and my eyes were open, yet nothing went in and nothing moved. That is no label to pin on other people. It is a question about my own last recitation. What did I hear? What did it ask of me? Did I get up exactly as I had sat down? Tonight I can take one verse slowly, and let one thing in me answer it.",
+    "reflectionBn": "তিলাওয়াত চলছে, কিংবা কুরআন খোলা আছে সামনে, চোখ লাইন ধরে এগিয়ে যাচ্ছে। শেষ হলে কেউ জিজ্ঞেস করলে বলতেই পারতাম না কী পড়লাম। এ আয়াত রহমানের বান্দাদের চেনায় এমন এক কাজ দিয়ে, যা তারা করে না: রবের আয়াত স্মরণ করিয়ে দেওয়া হলে তারা তার উপর বধির ও অন্ধ হয়ে পড়ে না। আমার কান ঠিক ছিল, চোখও খোলা ছিল, তবু ভেতরে কিছু ঢোকেনি, কিছু নড়েওনি। এ কোনো তকমা নয় যে অন্যের গায়ে সেঁটে দেব। এ প্রশ্ন আমার নিজের শেষ তিলাওয়াত নিয়ে। কী শুনলাম? আয়াত আমার কাছে কী চাইল? যেমন বসেছিলাম, ঠিক তেমনই কি উঠে গেলাম? আজ রাতে একটা আয়াত ধীরে ধীরে পড়তে পারি, আর নিজের ভেতরের একটা কিছুকে তার জবাব দিতে দিতে পারি।",
+    "pointsEn": [
+      "What do I remember of the last passage I recited or listened to, and what did it ask of me?",
+      "When do the verses pass me by most easily: when I am tired, when I am hurrying to finish, or when I think I already know them?",
+      "Which verse have I heard many times and still not let change anything?",
+      "Do I go along with what others are doing around the Qur'an, or do I try to know what is being recited and why?",
+      "Who could I ask about a verse I keep reading without understanding?"
+    ],
+    "pointsBn": [
+      "শেষ যে অংশটুকু পড়েছি বা শুনেছি, তার কতটা মনে আছে? সে আমার কাছে কী চেয়েছিল?",
+      "আয়াত কখন সবচেয়ে সহজে আমার পাশ কেটে যায়? ক্লান্ত থাকলে, শেষ করার তাড়া থাকলে, নাকি যখন ভাবি এ তো আমার জানা?",
+      "কোন আয়াত বহুবার শুনেছি, অথচ আজও তাকে নিজের কিছু বদলাতে দিইনি?",
+      "কুরআনকে ঘিরে অন্যরা যা করছে আমি কি শুধু তাতে তাল মেলাই, নাকি জানতে চাই কী পড়া হচ্ছে আর কেন?",
+      "যে আয়াত বারবার পড়েও বুঝি না, তা নিয়ে কার কাছে জিজ্ঞেস করতে পারি?"
+    ],
+    "lessonEn": "When Allah's verses are recited to you, stay awake to them: listen, try to understand, and let at least one thing in you change before you move on.",
+    "lessonBn": "আল্লাহর আয়াত সামনে এলে মন জাগিয়ে রাখুন। শুনুন, বোঝার চেষ্টা করুন, আর উঠে যাওয়ার আগে নিজের অন্তত একটা কিছু বদলাতে দিন।"
   }
 };
 

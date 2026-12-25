@@ -5523,6 +5523,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "25:73": {
+    "sections": [
+      {
+        "h": {
+          "en": "Met by Their Lord's Verses",
+          "bn": "রবের আয়াত যখন সামনে আসে"
+        },
+        "p": [
+          {
+            "en": "Wa-lladhina idha dhukkiru bi-ayati rabbihim: and those who, when they are reminded of the verses of their Lord. The portrait of the servants of the Most Merciful has just shown them passing idle talk with dignity, in 25:72. Now the same people meet another kind of speech, and passing by will not do. Ma'arif al-Qur'an counts this as their twelfth characteristic. It is told through what they do not do: lam yakhirru 'alayha summan wa-'umyana, they do not fall upon the verses deaf and blind.",
+            "bn": "ওয়াল্লাযীনা ইযা যুক্কিরূ বিআয়াতি রব্বিহিম: আর তারা, যাদেরকে রবের আয়াত স্মরণ করিয়ে দেওয়া হলে। রহমানের বান্দাদের ছবিতে এর ঠিক আগে, ২৫:৭২ আয়াতে, দেখা গেছে তারা বেহুদা কথার পাশ দিয়ে সসম্মানে চলে যায়। এবার সেই মানুষদের সামনে এসেছে অন্য রকম কথা, যার পাশ কাটিয়ে গেলে চলে না। মাআরিফুল কুরআনের হিসাবে এটি তাদের বারো নম্বর গুণ। গুণটা বলা হয়েছে তারা কী করে না তা দিয়ে: লাম ইয়াখিররূ আলাইহা সুম্মান ওয়া উমইয়ানা, তারা আয়াতের উপর বধির ও অন্ধ হয়ে পড়ে না।"
+          },
+          {
+            "en": "Who reminds them, and of what? At-Tabari leaves the speaker open: when someone who reminds them reminds them of the proofs of Allah. Al-Muyassar names the verses of the Qur'an and the signs of Allah's oneness. Al-Qurtubi says what the reminder stirs: when the Qur'an is recited to them they remember their Hereafter and their return, and they are not so heedless as to be like a person who does not hear. As-Sa'di adds that these are the verses He commanded them to listen to and be guided by.",
+            "bn": "কে স্মরণ করায়, আর কী স্মরণ করায়? তাবারী বক্তার নাম বলেন না। তাঁর কথায়, কোনো স্মরণকারী যখন আল্লাহর প্রমাণগুলো তাদের স্মরণ করিয়ে দেয়। মুয়াসসারে আছে কুরআনের আয়াত আর আল্লাহর একত্বের নিদর্শনের কথা। এতে মনে কী জাগে, তা বলেন কুরতুবী: কুরআন পড়া হলে তাদের মনে পড়ে আখিরাত আর ফিরে যাওয়ার কথা, তারা এমন গাফেল হয় না যে না-শোনা মানুষের মতো হয়ে যাবে। সা'দী যোগ করেন, এ সেই আয়াত, যা মন দিয়ে শুনতে আর যা থেকে পথ পেতে আল্লাহই তাদের আদেশ করেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Sat, Though Nobody Sat",
+          "bn": "বসল, অথচ কেউ বসেনি"
+        },
+        "p": [
+          {
+            "en": "Kharra is to fall; al-Baghawi glosses lam yakhirru with two plain verbs, they did not fall and did not drop. Does the verse, then, picture bodies going down? One answer is that no real falling is meant. At-Tabari points to how the Arabs speak. I insulted a man and he stood weeping: he went on weeping, though there was no standing, and he may well have wept sitting down. I forbade a man something and he sat abusing me: he began to abuse me and kept at it, though there was no sitting.",
+            "bn": "খাররা মানে পড়ে যাওয়া। বাগাভী লাম ইয়াখিররূ-র অর্থ করেন দুটি সহজ ক্রিয়া দিয়ে: তারা পড়েনি, লুটিয়েও যায়নি। তাহলে কি আয়াতে সত্যিই শরীর পড়ে যাওয়ার ছবি আছে? একটা জবাব হলো, আসলে কোনো পড়া এখানে বোঝানো হয়নি। তাবারী দেখান আরবরা কীভাবে কথা বলে। 'লোকটাকে গালি দিলাম, সে দাঁড়িয়ে কাঁদতে লাগল': মানে সে কেঁদেই চলল, দাঁড়ানোর ব্যাপার সেখানে নেই, হয়তো বসেই কেঁদেছে। 'তাকে একটা কাজে মানা করলাম, সে বসে আমাকে গালি দিতে লাগল': মানে সে গালি শুরু করল আর দিয়েই চলল, বসার কোনো ব্যাপার নেই।"
+          },
+          {
+            "en": "This usage has run on Arab tongues, he says, until they simply understand what it means. So he reads the phrase this way: they were not deaf to the verses nor blind to them, and did not become deaf and blind at their Lord's door. Al-Qurtubi reports the choice in a line: there is no falling there, just as people say he sat weeping of a man who is not sitting. He also quotes al-Farra': they did not sit on in their first state, as if they had not heard.",
+            "bn": "তাবারী বলেন, কথাটা আরবদের মুখে মুখে এমন চালু হয়ে গেছে যে শুনলেই তারা অর্থ বুঝে নেয়। তাই বাক্যটি তিনি এভাবে বোঝেন: তারা আয়াতের ব্যাপারে বধির হয়নি, অন্ধও হয়নি, রবের দরজায় এসে বধির ও অন্ধ বনে যায়নি। কুরতুবী তাঁর এই মত এক কথায় তুলে ধরেন: সেখানে কোনো পড়ে যাওয়া নেই, যেমন বসে নেই এমন লোককেও বলা হয় সে বসে কাঁদছে। তিনি ফাররার কথাও আনেন: তারা আগের অবস্থাতেই বসে থাকেনি, যেন কিছু শোনেইনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Question at-Tabari Puts Himself",
+          "bn": "তাবারী নিজেই যে প্রশ্ন তোলেন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari then raises an objection himself. To say of the believers that they do not fall deaf and blind sounds as if somebody does. Do disbelievers fall deaf and blind when they are reminded of the verses of Allah, so that a thing which describes them has to be denied of these? Yes, he answers. When the verses of Allah are recited to a disbeliever, he falls upon them deaf and blind, and his falling upon them in this way is his remaining in his disbelief. The fall, on this reading, is a refusal to move.",
+            "bn": "এরপর তাবারী নিজেই একটা আপত্তি তোলেন। মুমিনরা বধির ও অন্ধ হয়ে পড়ে না, এ কথা শুনলে মনে হয় কেউ না কেউ নিশ্চয়ই পড়ে। তাহলে কি আল্লাহর আয়াত স্মরণ করিয়ে দিলে কাফিররা বধির ও অন্ধ হয়ে পড়ে, যে কারণে তাদের সেই দোষ মুমিনদের থেকে নাকচ করতে হলো? তাঁর জবাব: হ্যাঁ। কাফিরের সামনে আল্লাহর আয়াত পড়া হলে সে তার উপর বধির ও অন্ধ হয়েই পড়ে। আর তার এভাবে পড়া মানে কুফরের উপর অটল থাকা। এ ব্যাখ্যায় পড়ে যাওয়া মানে আসলে নড়তে না চাওয়া।"
+          },
+          {
+            "en": "Ibn Kathir draws the same contrast. The one who disbelieves hears the speech of Allah and it leaves no mark on him; he carries on as he was, as though he had not heard it. The believers are the people of 8:2, whose hearts tremble when Allah is mentioned and whose faith grows when His verses are recited to them. Beside it he sets 9:124 and 9:125, where a surah comes down and two kinds of listener come away from it differently; the reflection on 9:124 follows that scene. The words were the same for both.",
+            "bn": "ইবন কাসীরও একই তুলনা টানেন। যে কুফর করে, সে আল্লাহর কালাম শোনে, অথচ তার উপর কোনো দাগ পড়ে না। যেমন ছিল তেমনই চলতে থাকে, যেন শোনেইনি। আর মুমিনরা হলো ৮:২ আয়াতের মানুষ: আল্লাহর কথা উঠলে যাদের অন্তর কেঁপে ওঠে, তাঁর আয়াত পড়া হলে যাদের ঈমান বাড়ে। এর পাশে তিনি রাখেন ৯:১২৪ ও ৯:১২৫ আয়াত, যেখানে একটি সূরা নামে আর দুই রকম শ্রোতা ফেরে দুই রকম হয়ে। সেই দৃশ্যের কথা আছে ৯:১২৪ আয়াতের আলোচনায়। দুই দলের জন্য কথাগুলো কিন্তু একই ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Listener Who Stands Upright",
+          "bn": "যে শ্রোতা সোজা দাঁড়িয়ে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi quotes Ibn 'Atiyya at more length. To fall deaf and blind, he says, is the description of the disbelievers, and it is a way of expressing their turning away. He too compares so-and-so sat abusing me and so-and-so stood weeping, where you never set out to report any sitting or standing; such words only pave the way for the rest of the sentence. So far he agrees that nobody in the verse is dropping to the ground. But he does not leave the verb empty. He explains why falling, of all things, suits this thought.",
+            "bn": "কুরতুবী ইবন আতিয়্যার কথা একটু বিস্তারে আনেন। তাঁর মতে বধির ও অন্ধ হয়ে পড়া কাফিরদের বৈশিষ্ট্য, আর এ কথায় বোঝানো হয়েছে তাদের মুখ ফিরিয়ে নেওয়া। তিনিও সেই তুলনা দেন: অমুক বসে আমাকে গালি দিল, অমুক দাঁড়িয়ে কাঁদল। বসা বা দাঁড়ানোর খবর দেওয়া সেখানে আপনার উদ্দেশ্য নয়, শব্দটা কেবল পরের কথার পথ তৈরি করে। এ পর্যন্ত তিনিও একমত যে আয়াতে কেউ মাটিতে লুটিয়ে পড়ছে না। তবে ক্রিয়াটিকে তিনি অর্থহীনও রাখেন না। এত শব্দ থাকতে পড়ে যাওয়ার কথাই কেন মানানসই, সেটা তিনি খুলে বলেন।"
+          },
+          {
+            "en": "Whoever listens to the reminder, in his image, stands erect with his affair in order. When he turns away and goes astray, that is a khurur, a dropping without order or arrangement. He grants that the person who goes down in prostration has been likened to this, yet the root idea, he says, is a fall without order. The Qur'an uses the same verb in 16:26 for a roof that came down on the people beneath it. Listening can look passive. In this picture it is what keeps a person on his feet.",
+            "bn": "তাঁর ছবিতে, যে মন দিয়ে উপদেশ শোনে সে যেন সোজা হয়ে দাঁড়িয়ে আছে, তার সবকিছু গোছানো। যখন সে মুখ ফেরায় আর পথ হারায়, সেটাই খুরূর, অর্থাৎ এলোমেলো হয়ে ধসে পড়া। তিনি মানেন, সিজদায় নুয়ে পড়া মানুষকেও এর সঙ্গে তুলনা করা হয়েছে, তবে শব্দটির মূলে আছে বিশৃঙ্খলভাবে পড়ে যাওয়া। ১৬:২৬ আয়াতে কুরআন এই ক্রিয়াই ব্যবহার করেছে সেই ছাদের জন্য, যা নিচের মানুষদের উপর ভেঙে পড়েছিল। শোনাকে নিষ্ক্রিয় কাজ মনে হতে পারে। এ ছবিতে কিন্তু শোনাই মানুষকে দাঁড় করিয়ে রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bowed Down, Yet Not Deaf",
+          "bn": "নুয়ে পড়ে, তবে বধির হয়ে নয়"
+        },
+        "p": [
+          {
+            "en": "Others keep the fall real. Al-Qurtubi relays this reading with only it is said: when the verses of Allah are recited to them their hearts tremble, and they fall prostrating and weeping, and do not fall upon them deaf and blind. Here the denial lands on the deafness and the blindness, while the falling stays. Al-Muyassar ends in the same place: they did not neglect the verses as though they were deaf and blind; their hearts took them in, their insight opened to them, and they fell to Allah, prostrating and obedient.",
+            "bn": "অন্যরা পড়াটাকে সত্যিকারের পড়াই ধরেন। কুরতুবী এ ব্যাখ্যা আনেন শুধু 'বলা হয়' বলে: আল্লাহর আয়াত পড়া হলে তাদের অন্তর কেঁপে ওঠে, তারা কাঁদতে কাঁদতে সিজদায় লুটিয়ে পড়ে, আয়াতের উপর বধির ও অন্ধ হয়ে পড়ে না। এখানে নাকচ হচ্ছে বধিরতা আর অন্ধত্ব, পড়াটা থেকেই যাচ্ছে। মুয়াসসারও শেষে এখানেই পৌঁছায়: তারা বধির ও অন্ধের মতো আয়াত থেকে গাফেল থাকেনি। তাদের অন্তর তা ধারণ করেছে, অন্তর্দৃষ্টি তার জন্য খুলে গেছে, আর তারা আল্লাহর উদ্দেশে অনুগত হয়ে সিজদায় লুটিয়ে পড়েছে।"
+          },
+          {
+            "en": "As-Sa'di explains the state of these listeners with 32:15, whose people, reminded of the verses, fall down prostrating, glorify their Lord with praise and are not proud. The two verses share the verb kharra, denied in one and affirmed in the other. Ma'arif al-Qur'an finds two things held in this one verse: falling upon the revelation with full attention, which it commends, and falling upon it like the deaf, listening without purpose or commitment, so that the message never registers. The reflections on 32:15 and 19:58 tell of the praised fall. The two readings differ over the verb and agree about the listening.",
+            "bn": "এই শ্রোতাদের অবস্থা সা'দী বোঝান ৩২:১৫ আয়াত দিয়ে। সেখানকার মানুষেরা আয়াত স্মরণ করিয়ে দিলে সিজদায় লুটিয়ে পড়ে, প্রশংসাসহ রবের তাসবীহ পড়ে, অহংকার করে না। দুই আয়াতেই খাররা ক্রিয়াটি আছে, একটিতে নাকচ, অন্যটিতে সাব্যস্ত। মাআরিফুল কুরআন এই এক আয়াতে দুটি বিষয় দেখে। একটি হলো পুরো মনোযোগ নিয়ে ওহীর উপর ঝুঁকে পড়া, যা প্রশংসার। অন্যটি বধিরের মতো পড়া: শোনা হচ্ছে, কিন্তু উদ্দেশ্য নেই, সংকল্প নেই, তাই কথাটা মনে বসেই না। প্রশংসিত সেই লুটিয়ে পড়ার কথা আছে ৩২:১৫ ও ১৯:৫৮ আয়াতের আলোচনায়। ক্রিয়াটি নিয়ে দুই ব্যাখ্যার মতভেদ আছে, শোনা নিয়ে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wakeful Hearts, Discerning Minds",
+          "bn": "জাগ্রত অন্তর, বুঝদার মন"
+        },
+        "p": [
+          {
+            "en": "What exactly is missing in the deaf and blind? Mujahid, in at-Tabari and Ibn Kathir, names three things: they do not hear, do not see and do not understand. Al-Baghawi describes the opposite: they hear what they are reminded of and understand it, and they see the truth in it and follow it. He also carries al-Qutaybi's gloss, that they did not neglect the verses as though they were deaf people who had not heard them and blind people who had not seen them. In al-Baghawi's wording, hearing leads on to understanding, and seeing leads on to following.",
+            "bn": "বধির ও অন্ধের মধ্যে আসলে কী নেই? তাবারী ও ইবন কাসীরের বর্ণনায় মুজাহিদ তিনটি জিনিসের কথা বলেন: তারা শোনে না, দেখে না, বোঝে না। বাগাভী আঁকেন উল্টো ছবিটা: তাদের যা স্মরণ করানো হয় তা তারা শোনে ও বোঝে, তাতে সত্যকে দেখে আর তার পেছনে চলে। কুতাইবীর ব্যাখ্যাও তিনি আনেন: তারা আয়াত থেকে এমন গাফেল থাকেনি, যেন তারা বধির, শোনেইনি, যেন তারা অন্ধ, দেখেইনি। বাগাভীর কথায় শোনা পৌঁছে দেয় বোঝায়, আর দেখা পৌঁছে দেয় মেনে চলায়।"
+          },
+          {
+            "en": "At-Tabari's own description is warm: they are awake in heart and discerning in mind, understanding from Allah what He reminds them of, and they entrust His counsels to ears that heard them and hearts that held them. Qatada, in Ibn Kathir, says they were not deaf to the truth nor blind in it: by Allah, these are people who understood from Allah and benefited from what they heard of His Book. Ibn Zayd, in at-Tabari, calls the phrase a likeness Allah struck for them. They did not leave the verses for anything else, he says, and he recited 8:2.",
+            "bn": "তাবারীর নিজের বর্ণনায় মমতা আছে: তাদের অন্তর জাগ্রত, মন বুঝদার। আল্লাহ যা স্মরণ করিয়ে দেন তা তারা তাঁর কাছ থেকেই বুঝে নেয়, আর তাঁর উপদেশ জমা রাখে এমন কানে যা শুনেছে, এমন অন্তরে যা ধরে রেখেছে। ইবন কাসীরের বর্ণনায় কাতাদা বলেন, তারা সত্যের ব্যাপারে বধির হয়নি, অন্ধও হয়নি। আল্লাহর কসম, এরা এমন মানুষ যারা আল্লাহর কথা বুঝেছে, আর তাঁর কিতাব থেকে যা শুনেছে তা দিয়ে উপকৃত হয়েছে। তাবারীর বর্ণনায় ইবন যায়দ একে বলেন আল্লাহর দেওয়া এক উপমা। তারা আয়াত ছেড়ে অন্য কিছুর দিকে যায়নি, এ কথা বলে তিনি ৮:২ আয়াত পড়েন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Reciter Does Not Hear",
+          "bn": "যে পড়ে, সে-ই যখন শোনে না"
+        },
+        "p": [
+          {
+            "en": "Up to this point the deaf and blind have been people who reject the verses. One sentence in Ibn Kathir brings the danger much closer. Al-Hasan al-Basri said: how many a man recites them and falls upon them deaf and blind. He is speaking of someone with the verses on his own tongue. Ibn Kathir gives no name with it and no example, and the sentence is best kept by each reciter for himself. I can reach the end of a page, and read it well, without having heard anything on it myself.",
+            "bn": "এ পর্যন্ত বধির ও অন্ধ ছিল তারা, যারা আয়াত মানে না। ইবন কাসীরের আনা একটি বাক্য বিপদটাকে অনেক কাছে নিয়ে আসে। হাসান বসরী বলেছেন: কত মানুষ আয়াত পড়ে, অথচ তার উপর বধির ও অন্ধ হয়ে পড়ে। তিনি এমন মানুষের কথা বলছেন, আয়াত যার নিজের মুখেই আছে। ইবন কাসীর এর সঙ্গে কারও নাম দেননি, উদাহরণও দেননি। কথাটা প্রত্যেক তিলাওয়াতকারী নিজের জন্য রেখে দিলেই ভালো। আমি একটা পৃষ্ঠা শেষ পর্যন্ত পড়তে পারি, ভালোভাবেই পড়তে পারি, অথচ নিজে তার কিছুই না শুনে থাকতে পারি।"
+          },
+          {
+            "en": "As-Sa'di describes what the opposite is like from within. They meet the verses with acceptance, with a sense of needing them, with submission and surrender. You find in them ears that listen and hearts that hold. Their faith increases by the verses and their certainty grows complete; the verses stir energy in them, and they rejoice in them with delight. Each phrase can be turned into a question once the recitation is over. Did I feel any need of this? Did I accept it? Did it leave me with the energy to do anything?",
+            "bn": "উল্টো অবস্থাটা ভেতর থেকে কেমন, তা বলেন সা'দী। তারা আয়াতকে গ্রহণ করে কবুল করার মন নিয়ে, নিজের দরকার মনে করে, নিজেকে সঁপে দিয়ে। তাদের মধ্যে পাবেন এমন কান যা শোনে, এমন অন্তর যা ধরে রাখে। আয়াতে তাদের ঈমান বাড়ে, ইয়াকীন পূর্ণ হয়, ভেতরে উদ্যম জাগে, আর তারা আনন্দে ভরে ওঠে। তিলাওয়াত শেষে এর প্রতিটি কথাই নিজের জন্য প্রশ্ন হতে পারে। এ আয়াত যে আমার দরকার, তা কি টের পেলাম? মেনে নিলাম কি? কিছু করার উদ্যম কি পেলাম?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ash-Sha'bi Answers With a Verse",
+          "bn": "আয়াত পড়েই শা'বীর জবাব"
+        },
+        "p": [
+          {
+            "en": "At-Tabari and Ibn Kathir both carry an exchange in which this verse is itself the reply. In Ibn Kathir's version Ibn 'Awn asks ash-Sha'bi about a man who sees people prostrating and has not heard what they prostrated for: does he prostrate with them? Ash-Sha'bi recited this verse. At-Tabari leaves the exchange there. Ibn Kathir's text goes on to explain: he does not join them, because he has not pondered the verse of prostration, and a believer should not be an imma'a, a mere follower of others, but should act with insight and clear certainty. The reflection on 26:40 looks at that word.",
+            "bn": "তাবারী ও ইবন কাসীর দুজনেই এমন এক কথোপকথন আনেন, যেখানে জবাবটাই এই আয়াত। ইবন কাসীরের বর্ণনায় ইবন আওন শা'বীকে জিজ্ঞেস করেন: কেউ দেখল লোকেরা সিজদায় আছে, কিন্তু কোন আয়াতে সিজদা তা সে শোনেনি। সে কি তাদের সঙ্গে সিজদা করবে? শা'বী এই আয়াত পড়লেন। তাবারী এখানেই থামেন। ইবন কাসীরের কিতাবে এরপর ব্যাখ্যা আছে: সে তাদের সঙ্গে সিজদায় যোগ দেবে না, কারণ সিজদার আয়াতটি নিয়ে সে ভাবেনি। মুমিনের ইম্মা'আহ হওয়া সাজে না, অর্থাৎ এমন মানুষ, যে শুধু অন্যের দেখাদেখি চলে। সে চলবে বুঝেশুনে, স্পষ্ট ইয়াকীন নিয়ে। শব্দটির কথা আছে ২৬:৪০ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Al-Qurtubi records a different use of the verse. Some said that whoever hears a man recite a verse of prostration prostrates with him, since he has heard the verses of Allah recited to him. Ibn al-'Arabi replied that it is binding on the reciter alone, and on another person only in this case: if he sat with the reciter to listen, he prostrates too; if he had not undertaken to listen, none is due from him. These are jurists' positions, set down here without a verdict; the reflection on 53:62 takes up that discussion. Both exchanges turn on hearing: what was heard, and whether he sat to listen.",
+            "bn": "কুরতুবী আয়াতটির আরেক রকম ব্যবহার লিখে রেখেছেন। কেউ কেউ বলেছেন, কাউকে সিজদার আয়াত পড়তে শুনলে শ্রোতাও তার সঙ্গে সিজদা করবে, কারণ আল্লাহর আয়াত তার সামনে পড়া হয়েছে আর সে শুনেছে। ইবনুল আরাবীর জবাব: এটা জরুরি শুধু যে পড়ছে তার উপর। অন্যের উপর কেবল এক অবস্থায়: সে যদি শোনার জন্যই তার সঙ্গে বসে থাকে, তবে সে-ও সিজদা করবে। শোনার নিয়ত করে না বসলে তার উপর সিজদা নেই। এগুলো ফকীহদের মত, এখানে কোনো রায় দেওয়া হচ্ছে না। আলোচনাটি আছে ৫৩:৬২ আয়াতের পাতায়। দুই জায়গাতেই মূল কথা শোনা: কী শোনা হয়েছে, আর শোনার জন্যই বসা হয়েছিল কি না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kept for One's Own Ears",
+          "bn": "কথাটা নিজের কানের জন্য"
+        },
+        "p": [
+          {
+            "en": "The verse describes a way of receiving revelation, and it licenses nothing against any living person or community. Nobody is given the right to call someone else deaf or blind to the verses; what a heart has taken in cannot be seen from outside. Nor is it a word about people whose ears or eyes do not work, since the commentators explain the phrase as heedlessness, turning away and not understanding. The commentaries read here attach no hadith of the Prophet ﷺ to this verse, so none is quoted.",
+            "bn": "আয়াতটি বলছে ওহীকে কীভাবে গ্রহণ করতে হয়। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। অন্য কাউকে আয়াতের ব্যাপারে বধির বা অন্ধ বলার অধিকারও এ আয়াত কাউকে দেয় না। কার অন্তর কী গ্রহণ করেছে, বাইরে থেকে তা দেখা যায় না। যাঁদের কান বা চোখ কাজ করে না, কথাটা তাঁদের নিয়েও নয়। তাফসীরকারেরা এর অর্থ করেছেন গাফলতি, মুখ ফেরানো আর না বোঝা। এখানে যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস আনেনি, তাই কোনো হাদীস উদ্ধৃত করা হলো না।"
+          },
+          {
+            "en": "What it leaves the reader with is modest and close at hand. Read fewer lines, if that is what it takes to hear them. Ask what the verse says before asking how much is left. Where the meaning is unclear, ask someone who knows; Ma'arif al-Qur'an recalls here that learning from books needs a teacher's guidance. Then let one thing be different afterwards, since for al-Farra' the opposite was to sit on as before, as if nothing had been heard. In 25:74 the people who listened to their Lord begin to speak to Him.",
+            "bn": "পাঠকের জন্য যা থাকে তা সাদামাটা, হাতের নাগালেই। দরকার হলে কম আয়াত পড়ুন, তবু যেন শোনা হয়। আর কতটা বাকি, সে হিসাবের আগে জিজ্ঞেস করুন আয়াতটা কী বলছে। অর্থ পরিষ্কার না হলে যিনি জানেন তাঁকে জিজ্ঞেস করুন। মাআরিফুল কুরআন এখানে মনে করিয়ে দেয়, কিতাব থেকে শিখতে হলে শিক্ষকের দিকনির্দেশনা লাগে। তারপর নিজের একটা কিছু বদলাতে দিন। কারণ ফাররার কথায় উল্টোটা ছিল আগের মতোই বসে থাকা, যেন কিছু শোনাই হয়নি। ২৫:৭৪ আয়াতে এসে রবের কথা শোনা এই মানুষেরাই তাঁর সঙ্গে কথা বলতে শুরু করে।"
+          }
+        ]
+      }
+    ]
+  },
   "25:74": {
     "sections": [
       {
