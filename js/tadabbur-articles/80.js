@@ -2259,6 +2259,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "80:31": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Harvest's Last Two Words",
+          "bn": "ফসলের তালিকার শেষ দুই শব্দ"
+        },
+        "p": [
+          {
+            "en": "Wa-fakihatan wa-abba: and fruit and abb. The verse is two words in Arabic, two nouns joined by 'and', and like the nouns before them they rest on the verb of 80:27, We caused to grow. They come last, just before 80:32 says whom it was all for. The Muyassar, paraphrasing 80:25 to 80:32 together, ends the list with fruits and herbage, enjoyed by you and your livestock.",
+            "bn": "ওয়া ফাকিহাতাও ওয়া আব্বা: আর ফল, আর আব্ব। আরবিতে আয়াতটি মাত্র দুই শব্দের, 'আর' দিয়ে জোড়া দুটি নাম। আগের নামগুলোর মতো এ দুটিও দাঁড়িয়ে আছে ৮০:২৭ আয়াতের ক্রিয়ার উপর: আমি উৎপন্ন করেছি। এ দুটি আসে সবার শেষে, তারপরই ৮০:৩২ জানিয়ে দেয় এত সব কাদের জন্য। মুয়াসসার ৮০:২৫ থেকে ৮০:৩২ পর্যন্ত আয়াতগুলোর ভাবার্থ একসঙ্গে দেয়, আর তালিকা শেষ করে ফলমূল ও ঘাসপাতা দিয়ে, যা তোমরা ও তোমাদের পশুরা ভোগ করো।"
+          },
+          {
+            "en": "The two words are not equally familiar. Fakihah comes back often in the Qur'an, many times for the fruit of Paradise, as in 36:57 and 56:20, and at 55:11 for the fruit of this earth. Abb is found in this verse and nowhere else in the Qur'an. One word meets a reader on many pages, then, and at the other a great Companion paused to put a question. The look at one's food belongs to 80:24 and the rain to 80:25; this reflection stays with the pair, and most of all with the second.",
+            "bn": "শব্দ দুটি সমান চেনা নয়। ফাকিহা কুরআনে বারবার ফিরে আসে। অনেক জায়গায় তা জান্নাতের ফল, যেমন ৩৬:৫৭ ও ৫৬:২০ আয়াতে, আর ৫৫:১১ আয়াতে এই জমিনের ফল। কিন্তু আব্ব আছে শুধু এই আয়াতে, কুরআনের আর কোথাও নয়। একটি শব্দ তাই পাঠকের বারবার চোখে পড়ে, আর অন্যটির কাছে এসে এক মহান সাহাবী থেমে একটি প্রশ্ন করেছিলেন। খাবারের দিকে তাকানোর কথা ৮০:২৪ আয়াতের, বৃষ্টির কথা ৮০:২৫ আয়াতের। এ লেখা থাকবে এই জোড়া শব্দ নিয়ে, বিশেষ করে দ্বিতীয়টি নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fruit, Named for Delight",
+          "bn": "ফল মানেই তৃপ্তি"
+        },
+        "p": [
+          {
+            "en": "On the first word the commentators are brief and close together. At-Tabari explains it as what people eat of the fruits of trees. He carries al-Hasan's gloss, what the son of Adam eats, and Mujahid's, what people eat. Al-Qurtubi gives the same meaning with two examples, figs and peaches. Al-Baghawi says it means the various kinds of fruit. From Ibn 'Abbas (RA) Ibn Kathir relays a wider definition: fakihah is everything that is eaten fresh.",
+            "bn": "প্রথম শব্দটি নিয়ে তাফসীরকারেরা অল্পই বলেন, আর তাঁদের কথা কাছাকাছি। তাবারীর ব্যাখ্যা: গাছের ফলের মধ্যে মানুষ যা খায়। তিনি হাসানের কথা আনেন, আদমসন্তান যা খায়, আর মুজাহিদের কথা, মানুষ যা খায়। কুরতুবী একই অর্থ দেন দুটি উদাহরণসহ: ডুমুর আর পিচ। বাগাভী বলেন, এর মানে নানা রকমের ফল। ইবন কাসীর ইবন আব্বাস (রাঃ) থেকে আরও চওড়া একটি সংজ্ঞা আনেন: তাজা অবস্থায় যা কিছু খাওয়া হয়, সবই ফাকিহা।"
+          },
+          {
+            "en": "Two of them hear pleasure in the word. Ibn Kathir explains fakihah as what is enjoyed of fruits, ma yutafakkahu bihi, and as-Sa'di as what a person delights in: figs, grapes, peaches, pomegranates, and other than that. Grapes already had their own mention at 80:28, so this closing noun is wide enough to gather them in again with the rest. The list that opened with grain ends, on the human side, with food that is given to be enjoyed.",
+            "bn": "দুজন এ শব্দের ভেতরে আনন্দের সুর শোনেন। ইবন কাসীরের ব্যাখ্যায় ফাকিহা হলো ফলের মধ্যে যা উপভোগ করা হয়, মা ইউতাফাক্কাহু বিহি। সা'দীর ব্যাখ্যায়, মানুষ যা খেয়ে তৃপ্তি পায়: ডুমুর, আঙুর, পিচ, ডালিম, এবং এ ছাড়া আরও যা আছে। আঙুরের নাম তো ৮০:২৮ আয়াতে আলাদা করেই এসেছে। শেষের এই শব্দটি তাই এত চওড়া যে বাকিদের সঙ্গে তাকেও আবার টেনে নেয়। যে তালিকা শস্য দিয়ে শুরু, মানুষের দিক থেকে তার শেষ এমন খাবারে, যা দেওয়া হয়েছে উপভোগের জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fruit for Us, Abb for Them",
+          "bn": "আমাদের ফল, ওদের আব্ব"
+        },
+        "p": [
+          {
+            "en": "Set beside the fruit, abb is most often explained by who eats it. Qatadah speaks straight to the listener: the fruit is for you, and the abb is for your livestock, blessings from Allah, one supporting another. Ibn Zayd says it from the human side: the fruit is for us, the abb for our livestock. Ibn Kathir relays the same thought from Mujahid, al-Hasan, Qatadah and Ibn Zayd as a likeness: abb is to the beasts what fruit is to the children of Adam.",
+            "bn": "ফলের পাশে রেখে আব্বের পরিচয় বেশির ভাগ সময় দেওয়া হয় একটি প্রশ্ন দিয়ে: কে খায়? কাতাদা সরাসরি শ্রোতাকে বলেন, ফল তোমাদের জন্য, আর আব্ব তোমাদের পশুদের জন্য, আল্লাহর নিয়ামত, একটির পিঠে আরেকটি। ইবন যায়দ বলেন মানুষের দিক থেকে: ফল আমাদের, আর আব্ব আমাদের পশুদের। একই ভাব ইবন কাসীর মুজাহিদ, হাসান, কাতাদা ও ইবন যায়দ থেকে আনেন তুলনার ভাষায়: আদমসন্তানের কাছে ফল যেমন, পশুর কাছে আব্ব তেমন।"
+          },
+          {
+            "en": "That likeness is a generous one. It does not describe the abb as what is left over once people have eaten; it gives the animals something of their own, as fruit is ours. As-Sa'di, whose gloss on abb comes with the next verse, ties the two verses together: abb is what beasts and livestock eat, and that is why He said, provision for you and for your livestock. How that phrase divides the harvest is told in the reflection on 79:33, where the same words close another list.",
+            "bn": "তুলনাটা উদার। মানুষ খেয়ে যা ফেলে রাখল, আব্বকে এখানে তা বলা হয়নি। ফল যেমন আমাদের নিজের, পশুদেরও তেমনি নিজের একটা কিছু আছে। সা'দী আব্বের ব্যাখ্যা দেন পরের আয়াতে গিয়ে, আর দুই আয়াতকে জুড়ে দেন: আব্ব হলো তা-ই, যা জীবজন্তু ও গবাদি পশু খায়, আর এজন্যই আল্লাহ বলেছেন, তোমাদের ও তোমাদের পশুদের ভোগের জন্য। কথাটা ফসলকে কীভাবে ভাগ করে, তা ৭৯:৩৩ আয়াতের লেখায় আছে। সেখানেও একই শব্দগুলো দিয়ে আরেকটি তালিকা শেষ হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pasture That Nobody Sowed",
+          "bn": "যে চারণভূমি কেউ বোনেনি"
+        },
+        "p": [
+          {
+            "en": "The reading met most often, then, is pasture. At-Tabari's own gloss is what beasts eat of herbage and plants, and most of the reports he gathers agree with it: what the earth grows that animals eat and people do not, from Ibn 'Abbas (RA); pasture, from Mujahid and ad-Dahhak; green herbage, from al-Hasan; what livestock graze, from Ibn Zayd. Al-Baghawi adds a detail the others leave unsaid. It is the herbage and pasture that people did not sow. The gardens end, and the list steps out onto open ground.",
+            "bn": "সবচেয়ে বেশি যে অর্থটি পাওয়া যায়, তা তাই চারণের ঘাস। তাবারীর নিজের ব্যাখ্যা: ঘাস ও উদ্ভিদের মধ্যে জীবজন্তু যা খায়। তাঁর জড়ো করা বেশির ভাগ বর্ণনাও এর সঙ্গে মেলে। ইবন আব্বাস (রাঃ) থেকে: জমিন যা জন্মায়, যা পশু খায় কিন্তু মানুষ খায় না। মুজাহিদ ও দাহহাক থেকে: চারণভূমি। হাসান থেকে: সবুজ ঘাস। ইবন যায়দ থেকে: পশুরা যা চরে খায়। বাগাভী এমন একটি কথা যোগ করেন, যা অন্যরা বলেননি: এ হলো সেই ঘাস ও চারণভূমি, যা মানুষ বোনেনি। বাগান শেষ, তালিকা এবার নামে খোলা মাঠে।"
+          },
+          {
+            "en": "Al-Qurtubi looks into the name. It is said, he writes, that it is called abb because it is headed for and sought out as grazing, and he calls abb and amm, making for a thing, brothers. He quotes a poet who, praising the Prophet ﷺ, says that by his blessed prayer Allah brings up the harvest and the abb. The harvest, al-Qurtubi explains, is what human beings eat.",
+            "bn": "কুরতুবী নামটার দিকে তাকান। তিনি লেখেন, বলা হয়, একে আব্ব বলে কারণ চারণের খোঁজে মানুষ এর দিকেই রওনা হয়। আব্ব আর আম্ম, অর্থাৎ কোনো কিছুর দিকে এগিয়ে যাওয়া, তাঁর কথায় দুই ভাই। তিনি এক কবির চরণ আনেন। নবী ﷺ-এর প্রশংসায় কবি বলেন, তাঁর বরকতময় দোয়ায় আল্লাহ ফসল ও আব্ব জন্মান। কুরতুবী বুঝিয়ে দেন, ফসল হলো মানুষ যা খায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Name in Several Columns",
+          "bn": "এক নাম, কয়েক সারিতে"
+        },
+        "p": [
+          {
+            "en": "Not every report keeps people out of the pasture. From Sa'id ibn Jubayr, from Ibn 'Abbas (RA), at-Tabari has one report in two wordings: one narrator says what the earth grows for livestock, the other what the earth grows that people eat and livestock eat. Others widen the word to all greenery. Abu Razin says simply plants. 'Ata', in Ibn Kathir, says everything that grows on the face of the earth. Al-Kalbi, in al-Qurtubi, holds back one thing only: every plant except fruit.",
+            "bn": "সব বর্ণনা মানুষকে চারণভূমির বাইরে রাখে না। সাঈদ ইবন জুবায়রের সূত্রে ইবন আব্বাস (রাঃ) থেকে তাবারী একটি কথা আনেন দুই রকম ভাষায়। এক বর্ণনাকারী বলেন, জমিন পশুদের জন্য যা জন্মায়। অন্যজন বলেন, জমিন যা জন্মায়, যা মানুষও খায়, পশুও খায়। কেউ কেউ শব্দটিকে সব সবুজের উপর ছড়িয়ে দেন। আবু রাযীন শুধু বলেন, উদ্ভিদ। ইবন কাসীরের কিতাবে আতা বলেন, জমিনের বুকে যা কিছু গজায়। কুরতুবীর কিতাবে কালবী কেবল একটা জিনিস বাদ রাখেন: ফল ছাড়া সব উদ্ভিদ।"
+          },
+          {
+            "en": "Another group carries the word back to the human plate. At-Tabari records, as the view of others, a report from Ibn 'Abbas (RA) that abb is fresh fruits. Al-Qurtubi has it from ad-Dahhak that it is figs in particular, and says this too is related from Ibn 'Abbas. Then, under the words it is said, he gives a reading in which the verse divides one harvest in two: fakihah is the fruit while it is fresh, and abb is the same fruit once dried.",
+            "bn": "আরেক দল শব্দটিকে ফিরিয়ে আনেন মানুষের থালায়। তাবারী অন্যদের মত হিসেবে ইবন আব্বাস (রাঃ)-এর একটি বর্ণনা আনেন: আব্ব মানে তাজা ফল। কুরতুবী দাহহাক থেকে আনেন, এর মানে বিশেষ করে ডুমুর। তিনি বলেন, এ কথাও ইবন আব্বাস (রাঃ) থেকে বর্ণিত আছে। তারপর 'বলা হয়' কথাটি দিয়ে তিনি এমন এক অর্থ দেন, যেখানে আয়াতটি একই ফলনকে দুই ভাগ করে: তাজা থাকতে তা ফাকিহা, আর শুকিয়ে গেলে তা-ই আব্ব।"
+          },
+          {
+            "en": "Some names stand in several columns. Ad-Dahhak is reported for pasture in at-Tabari, for every plant but fruit in Ibn Kathir, and in al-Qurtubi both for all that grows and for figs alone. Ibn 'Abbas (RA) is reported for pasture, for what people and animals share, for fresh fruit and for figs. At-Tabari, al-Qurtubi and al-Baghawi each open with the pasture, and the rest is passed on beside it. In each of them the abb is something the earth was made to grow.",
+            "bn": "কিছু নাম একাধিক সারিতে দাঁড়িয়ে আছে। দাহহাকের নামে তাবারীতে আছে চারণভূমি, ইবন কাসীরে ফল ছাড়া সব উদ্ভিদ, আর কুরতুবীতে দুটি কথা: যা কিছু গজায় সব, আবার শুধু ডুমুর। ইবন আব্বাস (রাঃ)-এর নামে আছে চারণের ঘাস, মানুষ ও পশু দুইয়ের খাবার, তাজা ফল, আর ডুমুর। তাবারী, কুরতুবী ও বাগাভী তিনজনই শুরু করেন চারণের ঘাস দিয়ে, বাকিগুলো তার পাশে রেখে যান। প্রতিটি অর্থেই আব্ব এমন কিছু, যা জমিন থেকে জন্মানো হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "'Umar Questions His Own Question",
+          "bn": "নিজের প্রশ্নেই থামলেন উমর (রাঃ)"
+        },
+        "p": [
+          {
+            "en": "Anas ibn Malik (RA) tells how 'Umar ibn al-Khattab (RA) recited this surah and came to this verse. The reflection on 80:24 has the short form; the fuller reports add to it. In at-Tabari, through Ibn Shihab, 'Umar goes through the crops from the qadb of 80:28 to the abb, and says that all of this we have known, so what is the abb? Then he turns on the question itself and calls it takalluf, a burden a person loads onto himself without being asked.",
+            "bn": "আনাস ইবন মালিক (রাঃ) বলেন, উমর ইবনুল খাত্তাব (রাঃ) এই সূরা পড়তে পড়তে এ আয়াতে এলেন। ৮০:২৪ আয়াতের লেখায় ঘটনাটি সংক্ষেপে আছে, বিস্তারিত বর্ণনাগুলো তাতে আরও কিছু যোগ করে। তাবারীর কিতাবে ইবন শিহাবের সূত্রে উমর (রাঃ) ৮০:২৮ আয়াতের কাদব থেকে আব্ব পর্যন্ত ফসলের নামগুলো পড়েন। তারপর বলেন, এ সবই তো আমরা জানি, তাহলে আব্ব কী? এরপর তিনি প্রশ্নটাকেই ধরেন, আর একে বলেন তাকাল্লুফ: কেউ চাপায়নি, এমন বোঝা নিজে নিজে ঘাড়ে নেওয়া।"
+          },
+          {
+            "en": "Notice whom he corrects. In one of at-Tabari's reports he addresses himself as the son of al-Khattab. In al-Qurtubi and al-Baghawi he calls himself the son of 'Umar's mother, and asks what harm there is to him if he does not know what the abb is. He says it aloud, where Anas can hear him. No one else is scolded for wondering. He corrects himself where others can hear, and the caution he will ask of them he first asks of himself.",
+            "bn": "খেয়াল করুন, তিনি কাকে শোধরাচ্ছেন। তাবারীর একটি বর্ণনায় তিনি নিজেকে ডাকেন খাত্তাবের পুত্র বলে। কুরতুবী ও বাগাভীর বর্ণনায় নিজেকে বলেন উমরের মায়ের ছেলে, আর জিজ্ঞেস করেন, আব্ব কী তা না জানলে তোমার ক্ষতি কী? কথাটা তিনি বলেন মুখ ফুটে, আনাস (রাঃ) যেখানে শুনতে পান। জানতে চাওয়ার জন্য আর কাউকে তিনি বকেননি। অন্যরা শুনতে পায়, এমনভাবেই তিনি নিজেকে শোধরান। যে সতর্কতা তাদের কাছে চাইবেন, তা আগে চান নিজের কাছে।"
+          },
+          {
+            "en": "The reports also remember a staff in his hand. In one of at-Tabari's he says that what we have learned is enough for us, and throws the staff down. In al-Baghawi he lets it go; al-Qurtubi's text has him raise it; in the report through Ibn Shihab he strikes with his hand. One chain in at-Tabari even has the words 'then I think he said' before the closing remark. A story about caution with Allah's Book has been handed down with the same caution.",
+            "bn": "বর্ণনাগুলো তাঁর হাতের একটি লাঠির কথাও মনে রেখেছে। তাবারীর এক বর্ণনায় তিনি বলেন, যতটুকু জেনেছি তা-ই আমাদের জন্য যথেষ্ট, আর লাঠিটা ফেলে দেন। বাগাভীতে তিনি লাঠিটা ছেড়ে দেন, কুরতুবীর পাঠে সেটা উঁচু করেন, আর ইবন শিহাবের বর্ণনায় হাত দিয়ে আঘাত করেন। তাবারীর এক সূত্রে শেষ কথাটার আগে এমনকি আছে, 'তারপর আমার মনে হয় তিনি বলেছেন'। আল্লাহর কিতাব নিয়ে সতর্ক থাকার এই ঘটনা আমাদের কাছে এসেছেও ঠিক ততটাই সতর্ক হাতে।"
+          },
+          {
+            "en": "Then he turns to those around him: follow what is made clear to you of this Book, and what is not, leave it. At-Tabari, al-Qurtubi and al-Baghawi all carry this advice, in slightly different words. Ibn Kathir, as the reflection on 80:24 tells, holds that 'Umar knew the abb was a plant and wanted only its exact kind. On that understanding the detail he let go took nothing from the verse. The gift was clear, the Giver was clear, and thanks was already due.",
+            "bn": "এরপর তিনি আশপাশের মানুষদের বলেন, এ কিতাবের যা তোমাদের কাছে স্পষ্ট করা হয়েছে তা মেনে চলো, আর যা স্পষ্ট নয় তা ছেড়ে দাও। তাবারী, কুরতুবী ও বাগাভী তিনজনই উপদেশটি আনেন, শব্দে সামান্য হেরফেরসহ। ৮০:২৪ আয়াতের লেখায় আছে, ইবন কাসীরের মতে উমর (রাঃ) জানতেন আব্ব একটা উদ্ভিদ, তিনি জানতে চাইছিলেন সেটা ঠিক কোন জাতের। সেভাবে বুঝলে, যে খুঁটিনাটিটুকু তিনি ছেড়ে দিলেন, তা আয়াত থেকে কিছুই কমায়নি। দান স্পষ্ট ছিল, দাতা স্পষ্ট ছিলেন, শোকরও তখনই পাওনা হয়ে গিয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Caution That Still Teaches",
+          "bn": "সতর্কতা মানে চুপ থাকা নয়"
+        },
+        "p": [
+          {
+            "en": "Abu Bakr as-Siddiq (RA) was asked about the same words. Ibrahim at-Taymi's report of it stands in Ibn Kathir, al-Qurtubi and al-Baghawi, and his answer, given at 80:24, was that no sky would shade him and no earth carry him if he spoke about Allah's Book without knowledge. So both men are remembered beside one small noun, and for the same reason: neither would put a guess of his own into the meaning of the Qur'an.",
+            "bn": "একই শব্দ দুটি নিয়ে আবু বকর সিদ্দীক (রাঃ)-কেও জিজ্ঞেস করা হয়েছিল। ইবরাহীম তাইমীর সেই বর্ণনা আছে ইবন কাসীর, কুরতুবী ও বাগাভীতে। তাঁর উত্তর ৮০:২৪ আয়াতের লেখায় আছে: না জেনে আল্লাহর কিতাব নিয়ে কথা বললে কোনো আকাশ তাঁকে ছায়া দেবে না, কোনো জমিন তাঁকে বহন করবে না। ছোট্ট একটি শব্দের পাশে তাই দুজনকেই মনে রাখা হয়েছে, আর একই কারণে। কুরআনের অর্থে নিজের আন্দাজ বসাতে তাঁরা কেউই রাজি ছিলেন না।"
+          },
+          {
+            "en": "None of this closes the door on asking. 'Umar (RA) asked. Abu Bakr (RA) was asked, and what he feared was speaking without knowledge, not knowledge itself. Ibn 'Abbas (RA) had an explanation to give and gave it, and the commentators who preserve 'Umar's words explain the abb on the same page. What these reports rule out is guessing, not learning.",
+            "bn": "এর কোনোটাই প্রশ্ন করার দরজা বন্ধ করে না। উমর (রাঃ) প্রশ্ন করেছিলেন। আবু বকর (রাঃ)-কে প্রশ্ন করা হয়েছিল, আর তাঁর ভয় ছিল না জেনে বলাকে, জানাকে নয়। ইবন আব্বাস (রাঃ)-এর কাছে ব্যাখ্যা ছিল, তিনি তা দিয়েছেন। যে তাফসীরকারেরা উমর (রাঃ)-এর কথা ধরে রেখেছেন, তাঁরা একই পাতায় আব্বের অর্থও বুঝিয়েছেন। এসব বর্ণনা আন্দাজে বলতে মানা করে, শিখতে নয়।"
+          },
+          {
+            "en": "Sahih al-Bukhari (7293) keeps a short saying of 'Umar (RA) that also comes through Anas (RA). In gist, he says before those with him that they have been forbidden takalluf, the very word he uses of his own question in the reports above. The saying does not mention the abb, and the commentaries read here do not attach it to this verse; only the shared word places it here. They bring no sound hadith of their own for the verse either.",
+            "bn": "সহীহ বুখারীতে (৭২৯৩) উমর (রাঃ)-এর একটি ছোট কথা আছে, সেটিও আনাস (রাঃ)-এর সূত্রে। সারকথা হলো, সঙ্গে থাকা মানুষদের সামনে তিনি বলেন, তাকাল্লুফ থেকে তাঁদের নিষেধ করা হয়েছে। উপরের বর্ণনাগুলোতে নিজের প্রশ্নকে তিনি ঠিক এই শব্দটিই দিয়েছেন। এ কথায় আব্বের উল্লেখ নেই, এখানে পড়া তাফসীরগুলোও একে এ আয়াতের সঙ্গে জোড়ে না। শব্দ এক, শুধু এজন্যই কথাটি এখানে রাখা। আয়াতটির জন্য তাফসীরগুলো নিজেরাও কোনো সহীহ হাদীস আনে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seven Crops, Then the Abb",
+          "bn": "সাত ফসলের পরে আব্ব"
+        },
+        "p": [
+          {
+            "en": "Count the crops named since 80:27: grain, grapes, qadb, olives, palms, gardens, fruit. That makes seven, and the abb comes after them. At-Tabari reports that Ibn 'Abbas (RA) counted seven things in which man's provision was placed, and ended by saying that abb is what the earth grows that people do not eat. Al-Qurtubi closes on a similar count: the abb, named after the fruit, belongs to the animals, and Allah knows best. He ties this to a report raised to the Prophet ﷺ, with no collection named and no grading, so its wording is left out here.",
+            "bn": "৮০:২৭ আয়াত থেকে ফসলের নামগুলো গুনে দেখুন: শস্য, আঙুর, কাদব, যয়তুন, খেজুর, বাগান, ফল। হলো সাতটি, আর আব্ব আসে তাদের পরে। তাবারী বর্ণনা করেন, ইবন আব্বাস (রাঃ) সাতটি জিনিস গুনেছিলেন, যার মধ্যে মানুষের রিযিক রাখা হয়েছে, আর শেষে বলেছিলেন, আব্ব হলো জমিনের সেই উৎপাদন যা মানুষ খায় না। কুরতুবীও শেষ করেন এমন এক হিসাব দিয়ে: ফলের পরে যে আব্বের নাম এল, তা পশুদের জন্যই, আর আল্লাহই ভালো জানেন। তিনি একে জোড়েন নবী ﷺ-এর নামে বর্ণিত একটি কথার সঙ্গে। কোন কিতাবের তা তিনি বলেননি, মানও জানাননি, তাই তার ভাষা এখানে দেওয়া হলো না।"
+          },
+          {
+            "en": "On that reading, a man who was told to look at his own food is shown, last of all, food that is not his. Ma'arif al-Qur'an, on 80:23 to 80:32, says the passage warns the non-believing man, who should have pondered such favours and believed. He is a figure in the passage and gives no one a verdict on any living person. The next verse names both eaters together, and after it the surah turns to the Day.",
+            "bn": "এই অর্থে, যাকে নিজের খাবারের দিকে তাকাতে বলা হয়েছিল, তাকে সবশেষে দেখানো হয় এমন খাবার যা তার নয়। ৮০:২৩ থেকে ৮০:৩২ আয়াতের আলোচনায় মাআরিফুল কুরআন বলে, এখানে অবিশ্বাসী মানুষকে সতর্ক করা হচ্ছে, এসব নিয়ামত নিয়ে ভেবে যার ঈমান আনা উচিত ছিল। সে এই আয়াতগুলোর এক চরিত্র। এর জোরে জীবিত কোনো মানুষের উপর রায় দেওয়ার অধিকার কারও নেই। পরের আয়াত দুই দলের নামই একসঙ্গে নেয়। তারপর সূরা ফিরে যায় সেই দিনের দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "With Fruit in the Hand",
+          "bn": "হাতে যখন একটি ফল"
+        },
+        "p": [
+          {
+            "en": "The next time there is fruit in the house, take one piece slowly. Ibn Kathir and as-Sa'di heard enjoyment in its name, so enjoying it with thanks is part of receiving it. Then let the second word do its work. Somewhere a herd is eating what no one planted for it, and the milk or meat on the table began there. A person who thanks Allah for the fruit alone has thanked Him for half of this verse.",
+            "bn": "এর পরের বার ঘরে ফল এলে একটা টুকরো একটু ধীরেসুস্থে খান। ইবন কাসীর ও সা'দী এর নামের মধ্যেই তৃপ্তির কথা শুনেছেন। তাই শোকরের সঙ্গে উপভোগ করাটাও এ দান গ্রহণ করার অংশ। তারপর দ্বিতীয় শব্দটাকে তার কাজ করতে দিন। কোথাও একপাল পশু এমন ঘাস খাচ্ছে, যা তাদের জন্য কেউ বোনেনি। টেবিলের দুধ বা গোশতের শুরু সেখানেই। যে শুধু ফলের জন্য আল্লাহর শোকর করল, সে এ আয়াতের অর্ধেকটার শোকর করল।"
+          },
+          {
+            "en": "Keep the other lesson for the hours spent with the Qur'an. When a word stops you, say that you do not know it, then ask someone who does, or open a trustworthy commentary. Do not fill the gap with a guess. And do not let the one word you are missing hold back the many you have understood. Most of what this passage asks is clear already: look, and be thankful.",
+            "bn": "অন্য শিক্ষাটা তুলে রাখুন কুরআন নিয়ে বসার সময়ের জন্য। কোনো শব্দে আটকে গেলে বলুন, জানি না। তারপর যিনি জানেন তাঁকে জিজ্ঞেস করুন, অথবা নির্ভরযোগ্য কোনো তাফসীর খুলুন। ফাঁকটা আন্দাজ দিয়ে ভরবেন না। আবার একটা শব্দ বোঝেননি বলে যে অনেক কথা বুঝেছেন, সেগুলো আটকে রাখবেন না। এই আয়াতগুলো যা চায় তার বেশির ভাগ তো স্পষ্টই: তাকান, আর শোকর করুন।"
+          }
+        ]
+      }
+    ]
+  },
   "80:33": {
     "sections": [
       {

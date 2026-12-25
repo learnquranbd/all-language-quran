@@ -65249,6 +65249,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Death will come however long we look away from it; let its truth draw near gently now, and turn back to Allah while there is still time.",
     "lessonBn": "যতই মুখ ফিরিয়ে রাখি, মৃত্যু আসবেই। তাই এখনই এই সত্যকে শান্ত মনে কাছে আসতে দিন, আর সময় থাকতে আল্লাহর দিকে ফিরে আসুন।"
+  },
+  "80:31": {
+    "reflectionEn": "The list of what grows from the split earth is almost done, and it closes on two words: fruit, and abb. The first is for me, the part of a meal eaten for delight as much as for hunger. The second is most often explained as pasture, spread out for the animals. So a passage that sent me to look at my own food ends by showing me food that is not mine at all. At the word abb one of the greatest Companions paused to ask what it was, then reminded himself, aloud, not to strain after it. Can I thank Allah for what I do understand, and say plainly 'I don't know' about the rest?",
+    "reflectionBn": "ফাটা মাটি থেকে যা যা গজায়, তার তালিকা প্রায় শেষ। শেষ হচ্ছে দুটি শব্দে: ফল আর আব্ব। প্রথমটা আমার জন্য, খাবারের সেই অংশ যা মানুষ খিদের জন্য যতটা খায়, তৃপ্তির জন্যও ততটাই খায়। দ্বিতীয়টার অর্থ বেশির ভাগ সময় বলা হয় চারণের ঘাস, পশুদের জন্য বিছিয়ে রাখা। যে আয়াতগুলো আমাকে নিজের খাবারের দিকে তাকাতে বলেছিল, সেগুলো তাই শেষে এমন খাবার দেখায় যা আমার নয়ই। আব্ব শব্দটার কাছে এসে শ্রেষ্ঠ সাহাবীদের একজন থেমে জানতে চেয়েছিলেন, এটা কী। তারপর নিজেকেই মুখ ফুটে মনে করিয়ে দিয়েছিলেন, এর পেছনে কষ্ট করে ছুটতে হবে না। যতটুকু বুঝি, তার জন্য কি আমি আল্লাহর শোকর করতে পারি? আর বাকিটার বেলায় কি সোজাসুজি বলতে পারি, 'আমি জানি না'?",
+    "pointsEn": [
+      "When I next eat a piece of fruit, will I notice that it was given to be enjoyed, and not only to keep me going?",
+      "Which animals stand behind the food I ate this week, and have I ever thanked Allah for what feeds them?",
+      "When did I last say 'I don't know' about a matter of religion, and when did I guess instead?",
+      "Is there a verse whose clear message I keep putting off because of one detail in it that I have not worked out?",
+      "Whom could I ask, this week, about a word of the Qur'an that has puzzled me for a long time?"
+    ],
+    "pointsBn": [
+      "পরের বার একটা ফল খাওয়ার সময় কি আমার খেয়াল হবে, এটা শুধু বেঁচে থাকার জন্য নয়, উপভোগ করার জন্যও দেওয়া?",
+      "এ সপ্তাহে যা খেয়েছি, তার পেছনে কোন কোন পশু আছে? তাদের খাবারের জন্য কি কখনো আল্লাহর শোকর করেছি?",
+      "দ্বীনের কোনো বিষয়ে শেষ কবে বলেছি 'আমি জানি না'? আর কবে না জেনে আন্দাজে বলে ফেলেছি?",
+      "এমন কোনো আয়াত কি আছে, যার পরিষ্কার কথাটা মানতে আমি দেরি করছি, শুধু একটা খুঁটিনাটি বুঝিনি বলে?",
+      "কুরআনের যে শব্দটা অনেক দিন ধরে আমাকে ভাবাচ্ছে, এ সপ্তাহে সেটা কাকে জিজ্ঞেস করতে পারি?"
+    ],
+    "lessonEn": "Thank Allah for the fruit on your table and the pasture you never see; live by what is clear in His Book, and where you do not know, say so and ask.",
+    "lessonBn": "টেবিলের ফল আর চোখের আড়ালের চারণভূমি, দুটোর জন্যই আল্লাহর শোকর করুন। তাঁর কিতাবে যা স্পষ্ট, তা মেনে চলুন; আর যা জানেন না, তা স্বীকার করে জিজ্ঞেস করুন।"
   }
 };
 
