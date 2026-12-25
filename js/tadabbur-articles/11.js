@@ -10043,6 +10043,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "11:109": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Garden, These People",
+          "bn": "জান্নাতের পর এই মানুষগুলো"
+        },
+        "p": [
+          {
+            "en": "Surah Hud has just shown two groups and two homes: the wretched in the Fire in 11:106 and 11:107, and the happy in the Garden in 11:108, with a gift that is never cut off. Then it turns to the Prophet ﷺ and to the people around him. Fa-la taku fi miryatin mimma ya'budu ha'ula': so do not be in doubt about what these worship. At-Tabari and the Muyassar say who these are, the idolaters of his own people, and at-Tabari names what they worshipped as gods and idols.",
+            "bn": "সূরা হূদ এইমাত্র দুই দল আর দুই ঠিকানা দেখিয়েছে। ১১:১০৬ ও ১১:১০৭ আয়াতে হতভাগারা আগুনে, আর ১১:১০৮ আয়াতে সৌভাগ্যবানেরা জান্নাতে, এমন দান নিয়ে যা কখনো কেটে নেওয়া হবে না। এবার সূরা ফেরে নবী ﷺ-এর দিকে, আর তাঁর চারপাশের মানুষদের দিকে। ফালা তাকু ফী মিরইয়াতিম মিম্মা ইয়া'বুদু হাউলা: এরা যার ইবাদত করে, তা নিয়ে সন্দেহে থেকো না। এরা কারা, তাবারী ও মুয়াসসার তা বলে দেন: তাঁর নিজের কওমের মুশরিকরা। তারা কিসের ইবাদত করত, তাবারী তা-ও বলেন: নানা উপাস্য আর মূর্তির।"
+          },
+          {
+            "en": "The verse has twenty words in Arabic and three parts: a prohibition of doubt, a reason, and a promise. The reason carries a phrase the surah has let us hear twice already. Thamud asked Salih (AS) whether he forbade them to worship what their fathers worship (11:62), and Madyan asked Shu'ayb (AS) whether his prayer told them to leave what their fathers worship (11:87). There it was spoken in defence. Here Allah says it of the Prophet's own people, and it is simply the account of how they came to their idols. This link is our own observation.",
+            "bn": "আরবিতে আয়াতটি বিশ শব্দের, আর তার তিনটি অংশ: সন্দেহে নিষেধ, তার কারণ, তারপর একটা প্রতিশ্রুতি। কারণের জায়গায় যে কথাটা এসেছে, সূরাটি তা আগেও দুবার শুনিয়েছে। সামূদ সালিহ (আঃ)-কে বলেছিল, বাপদাদারা যার ইবাদত করে তার ইবাদত করতে কি তুমি আমাদের মানা করছ (১১:৬২)? মাদইয়ান শু'আইব (আঃ)-কে বলেছিল, তোমার নামায কি বলে যে বাপদাদারা যার ইবাদত করে আমরা তা ছেড়ে দিই (১১:৮৭)? সেখানে কথাটা ছিল আত্মপক্ষ সমর্থন। এখানে আল্লাহ তা বলছেন নবী ﷺ-এর নিজের কওম সম্পর্কে, আর তা শুধু জানিয়ে দেয় মূর্তির কাছে তারা কীভাবে পৌঁছেছিল। এই মিলটুকু আমাদের নিজেদের লক্ষ করা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Doubt Is Forbidden",
+          "bn": "কার সন্দেহে এই নিষেধ"
+        },
+        "p": [
+          {
+            "en": "Miryah means doubt: at-Tabari, al-Qurtubi and al-Baghawi all gloss it with shakk. The verb before it, taku, has lost its final nun, and al-Qurtubi says that is because the word is used so often. Doubt about what, then? About whether this worship has any truth in it. At-Tabari spells it out as error and falsehood, and as shirk, setting partners beside Allah. Ibn Kathir says much the same. As-Sa'di words it as their state: do not doubt their condition, or that what they are upon is false.",
+            "bn": "মিরইয়াহ মানে সন্দেহ। তাবারী, কুরতুবী ও বাগাভী তিনজনই এর অর্থ করেন শাক্ক। তার আগের ক্রিয়া তাকু-র শেষের নূন পড়ে গেছে। কুরতুবী বলেন, শব্দটা খুব বেশি ব্যবহৃত হয় বলেই এমন হয়েছে। কিন্তু সন্দেহটা কী নিয়ে? এই ইবাদতের মধ্যে আদৌ কোনো সত্য আছে কি না, তা নিয়ে। তাবারী খুলে বলেন, এ ভ্রান্তি আর বাতিল, এ শিরক, আল্লাহর সঙ্গে অন্যকে শরিক করা। ইবন কাসীরের কথাও প্রায় একই। সা'দী কথাটা বলেন তাদের অবস্থা দিয়ে: তাদের অবস্থা নিয়ে সন্দেহ কোরো না, তারা যার উপর আছে তা যে বাতিল, তা নিয়েও না।"
+          },
+          {
+            "en": "And who is being told? At-Tabari hears the words as spoken to the Prophet ﷺ: O Muhammad. The Muyassar does too, and adds that this is a direction for the whole Umma, although its wording is addressed to the Messenger ﷺ. Al-Qurtubi first gives a sense close to at-Tabari's, and then one he calls better: say, O Muhammad, to everyone who doubts, do not be in doubt about what these worship, for Allah never commanded them to it. None of the commentaries read here says that the Prophet ﷺ was himself in doubt.",
+            "bn": "কথাটা বলা হচ্ছে কাকে? তাবারীর পাঠে সরাসরি নবী ﷺ-কে: হে মুহাম্মাদ। মুয়াসসারও তা-ই বলে, সঙ্গে যোগ করে, এ নির্দেশনা গোটা উম্মাহর জন্য, যদিও শব্দগুলো রাসূল ﷺ-কে সম্বোধন করে। কুরতুবী প্রথমে তাবারীর কাছাকাছি একটা অর্থ দেন। তারপর আরেকটি অর্থ দেন, আর সেটাকেই বলেন বেশি সুন্দর: হে মুহাম্মাদ, যে-ই সন্দেহ করে তাকে বলো, এরা যার ইবাদত করে তা নিয়ে সন্দেহে থেকো না, আল্লাহ তাদের এর আদেশ দেননি। এখানে পড়া কোনো তাফসীরই বলে না যে নবী ﷺ নিজে সন্দেহে ছিলেন।"
+          },
+          {
+            "en": "In exactly this form, fa-la taku fi miryatin stands in the Qur'an only twice, both times in this surah. At 11:17 the question of who is meant receives the same kind of answer, and the reflection on 10:95 follows it further. What changes is the object. In 11:17 there is to be no doubt about what is then called the truth from your Lord. Here it is about idols that have no truth in them. Set side by side, in our own reading, one keeps a believer from wavering over what is true, the other over what is not.",
+            "bn": "ফালা তাকু ফী মিরইয়াতিন, ঠিক এই শব্দে কথাটা কুরআনে এসেছে মাত্র দুবার, আর দুবারই এই সূরায়। কাকে বলা হচ্ছে, সেই প্রশ্নের একই ধরনের জবাব ১১:১৭ আয়াতেও আছে, আর ১০:৯৫ আয়াতের আলোচনায় তা আরও বিস্তারিত এসেছে। বদলায় শুধু প্রসঙ্গ। ১১:১৭ আয়াতে সন্দেহ করতে মানা সেই জিনিস নিয়ে, যাকে তার পরেই বলা হয়েছে তোমার রবের পক্ষ থেকে সত্য। এখানে প্রসঙ্গ এমন মূর্তি, যার মধ্যে কোনো সত্য নেই। দুটি পাশাপাশি রাখলে আমাদের কাছে মনে হয়, একটি মুমিনকে সত্য নিয়ে দুলতে দেয় না, অন্যটি দুলতে দেয় না মিথ্যা নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither a Command Nor Evidence",
+          "bn": "আদেশও ছিল না, প্রমাণও না"
+        },
+        "p": [
+          {
+            "en": "Ma ya'buduna illa kama ya'budu aba'uhum min qabl: they worship only as their fathers worshipped before. At-Tabari unfolds the sentence. They did not worship these idols except by following their fathers' path and walking in their tracks. Then he names the two things that were missing: it was not by any command of Allah to them, and not by a proof that had become clear to them and made this worship due. Ibn Kathir is briefer: they have nothing to lean on in this except following their fathers.",
+            "bn": "মা ইয়া'বুদূনা ইল্লা কামা ইয়া'বুদু আবাউহুম মিন কাবল: এরা ইবাদত করে শুধু সেভাবেই, যেভাবে আগে তাদের বাপদাদারা করত। তাবারী কথাটা খুলে বলেন। এসব মূর্তির ইবাদত তারা করেছে কেবল বাপদাদার পথ ধরে, তাঁদের পায়ের ছাপে পা ফেলে। তারপর তিনি বলে দেন কোন দুটি জিনিস সেখানে ছিল না। আল্লাহ তাদের এর আদেশ দেননি। আর এমন কোনো প্রমাণও তাদের সামনে স্পষ্ট হয়নি, যা এই ইবাদতকে জরুরি করে তোলে। ইবন কাসীরের কথা আরও ছোট: এ কাজে বাপদাদার অনুসরণ ছাড়া ভর দেওয়ার মতো কিছুই তাদের নেই।"
+          },
+          {
+            "en": "The Arabic says as their fathers worship, with no word to mark the past except min qabl, before. Al-Baghawi explains that something is left unsaid: as their fathers used to worship. In our words: two generations stand in one sentence doing one thing, and no reason is seen passing between them. How the Qur'an answers this appeal to the fathers, and when following one's fathers is praised, is told at 2:170, 5:104, 43:22 and 43:24, so it is not repeated here.",
+            "bn": "আরবি বাক্যে আছে, যেভাবে তাদের বাপদাদারা ইবাদত করে। অতীত বোঝাতে আছে শুধু মিন কাবল, আগে থেকে। বাগাভী বলেন, এখানে একটা কথা উহ্য আছে: যেভাবে তাদের বাপদাদারা ইবাদত করত। আমাদের ভাষায়: দুই প্রজন্ম একই বাক্যে দাঁড়িয়ে একই কাজ করছে, অথচ এক প্রজন্ম থেকে আরেক প্রজন্মের হাতে কোনো যুক্তি যেতে দেখা যায় না। বাপদাদার দোহাইয়ের জবাব কুরআন কীভাবে দেয়, আর বাপদাদার অনুসরণ কখন প্রশংসার, তা বলা হয়েছে ২:১৭০, ৫:১০৪, ৪৩:২২ ও ৪৩:২৪ আয়াতের আলোচনায়। তাই এখানে আর বলা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Words That Still Need Proof",
+          "bn": "যে কথার নিজেরই দলিল লাগে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di goes a step further. They have no evidence for what they are upon, he writes, whether from revelation or from reason. All they can offer is that they worship as their fathers did, and that is not even a doubt with a case behind it, let alone a proof. He gives his reason in a short rule: the words of anyone other than the prophets are something proof is brought for, not something used as proof. And of these people he adds that their sayings about the foundations of religion remain an error even where they all agree on them.",
+            "bn": "সা'দী আরও এক ধাপ এগোন। তিনি লেখেন, তারা যার উপর আছে তার পক্ষে তাদের কোনো দলিল নেই, ওহী থেকেও না, যুক্তি-বুদ্ধি থেকেও না। তাদের বলার মতো কথা একটাই: বাপদাদারা যেভাবে ইবাদত করত, তারাও সেভাবে করে। এটা তো যুক্তিওয়ালা সংশয়ও নয়, দলিল হওয়া তো দূরের কথা। কারণটা তিনি বলেন ছোট একটা নিয়মে: নবীগণ ছাড়া আর সবার কথার পক্ষে দলিল আনতে হয়, সেই কথা নিজে দলিল হয় না। আর এই মানুষদের সম্পর্কে তিনি যোগ করেন, দ্বীনের মূল বিষয়ে তাদের কথায় সবাই একমত হলেও তা ভুলই থেকে যায়।"
+          },
+          {
+            "en": "As-Sa'di is explaining why an inherited worship of idols had nothing beneath it. He is not discussing how a Muslim learns from people of knowledge, and this article draws nothing from him on that. What any reader can take is an order of questions. What did Allah send down about this, and how do we know it? That comes first. Who said it, and how many agree, comes after. A grandfather's word may well be true. It is true because of what stands behind it, not because of his age.",
+            "bn": "সা'দী বোঝাচ্ছেন, বাপদাদার কাছ থেকে পাওয়া মূর্তিপূজার নিচে কেন কোনো ভিত্তি ছিল না। একজন মুসলিম কীভাবে আলেমদের কাছ থেকে শিখবে, সে আলোচনা তিনি করছেন না। এই লেখাও তাঁর কথা থেকে সে বিষয়ে কিছু টানছে না। তবে যেকোনো পাঠক এখান থেকে প্রশ্নের একটা ক্রম নিতে পারেন। আল্লাহ এ বিষয়ে কী নাযিল করেছেন, আর আমরা তা জানলাম কীভাবে? এটা আগে। কে বলেছে আর কতজন একমত, তা পরে। দাদার কথা সত্য হতেই পারে। তবে তা সত্য হয় কথার পেছনে যা আছে তার জোরে, দাদার বয়সের জোরে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Answers About the Share",
+          "bn": "অংশটা কী, তিনটি উত্তর"
+        },
+        "p": [
+          {
+            "en": "Wa-inna la-muwaffuhum nasibahum ghayra manqus: and We will surely pay them their share in full, undiminished. Nasib is a portion, and the verse does not say of what. Al-Qurtubi records three answers. Abu l-'Aliya says their share of provision. Ibn Zayd says their share of punishment. Ibn 'Abbas (RA) says what they were promised of good or evil. Al-Qurtubi sets the three down in that order and does not choose between them.",
+            "bn": "ওয়া ইন্না লামুওয়াফফূহুম নাসীবাহুম গাইরা মানকূস: আর আমি অবশ্যই তাদের অংশ তাদের পুরোপুরি দেব, কোনো কমতি ছাড়া। নাসীব মানে ভাগ, অংশ। কিসের অংশ, আয়াত তা বলে না। কুরতুবী তিনটি উত্তর লিখে রাখেন। আবুল আলিয়া বলেন, রিযিক থেকে তাদের অংশ। ইবন যায়দ বলেন, আযাব থেকে তাদের অংশ। ইবন আব্বাস (রাঃ) বলেন, ভালো বা মন্দ যা-ই তাদের ওয়াদা করা হয়েছে। কুরতুবী এই ক্রমেই তিনটি উল্লেখ করেন, কোনোটা বেছে নেন না।"
+          },
+          {
+            "en": "At-Tabari has the last two, with their chains. What he relays from Ibn 'Abbas (RA), always through Mujahid, comes in several wordings: what they were promised of good or evil, what was decreed for them of good and evil, what reaches them of good or evil. His own paraphrase speaks of promise too: their share of what I promised to pay them, of good or evil. Ibn Zayd's saying comes last, without comment. The Muyassar says what We promised them, and al-Baghawi says their share of the recompense.",
+            "bn": "তাবারী শেষের দুটি মত আনেন সনদসহ। ইবন আব্বাস (রাঃ) থেকে তিনি যা বর্ণনা করেন, তার সবই মুজাহিদের সূত্রে, তবে শব্দ কয়েক রকম। কোথাও আছে, ভালো বা মন্দ যা তাদের ওয়াদা করা হয়েছে। কোথাও, ভালো ও মন্দ যা তাদের জন্য নির্ধারিত হয়েছে। কোথাও, ভালো বা মন্দ যা তাদের কাছে পৌঁছায়। তাবারীর নিজের ব্যাখ্যাতেও ওয়াদার কথা আছে: ভালো বা মন্দ যা পুরোপুরি দেওয়ার ওয়াদা আমি তাদের করেছি, তার থেকে তাদের অংশ। ইবন যায়দের কথা আসে সবার শেষে, কোনো মন্তব্য ছাড়া। মুয়াসসার বলে, আমি তাদের যা ওয়াদা করেছি। বাগাভী বলেন, প্রতিদান থেকে তাদের অংশ।"
+          },
+          {
+            "en": "These answers do not cover the same ground, and this article leaves the difference where the commentators leave it. A similar phrase in 7:37, about people whose portion of the Book will reach them, drew even more answers, and they are sorted in the reflection on that verse. One thing holds under every view here: whatever the share turns out to be, nothing will be taken out of it.",
+            "bn": "উত্তরগুলোর পরিধি এক নয়। তাফসীরকারেরা মতভেদটা যেখানে রেখেছেন, এই লেখাও সেখানেই রাখে। ৭:৩৭ আয়াতে কাছাকাছি একটা কথা আছে, কিতাব থেকে যাদের অংশ তাদের কাছে পৌঁছাবে। সেখানে উত্তর এসেছে আরও বেশি, আর সেগুলো সাজানো আছে সেই আয়াতের আলোচনায়। এখানে যে মতই নেওয়া হোক, একটা কথা সবখানে টেকে: অংশটা যা-ই হোক, তা থেকে কিছুই কেটে রাখা হবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Full Measure, From Allah Himself",
+          "bn": "পুরো মাপ, আল্লাহর নিজের কাছ থেকে"
+        },
+        "p": [
+          {
+            "en": "Two words of this promise have a history in the surah. Manqus, diminished, shares its root with la tanqusu, do not diminish the measure and the scale, which Shu'ayb (AS) told Madyan in 11:84. Muwaffuhum, We will pay them in full, shares its root with awfu, give full measure, which he told them in 11:85. Here Allah speaks of what He Himself pays, and to people who set partners beside Him, and He takes nothing off it. None of the commentaries read here draws this line; it is our own observation.",
+            "bn": "এই প্রতিশ্রুতির দুটি শব্দ সূরায় আগেও এসেছে, অন্য চেহারায়। মানকূস মানে যা থেকে কমানো হয়েছে। একই মূল থেকে এসেছে লা তানকুসু, মাপে ও ওজনে কম দিয়ো না, শু'আইব (আঃ) যা মাদইয়ানকে বলেছিলেন ১১:৮৪ আয়াতে। মুওয়াফফূহুম মানে আমি তাদের পুরোপুরি দেব। একই মূল থেকে এসেছে আওফূ, পুরো মাপ দাও, যা তিনি বলেছিলেন ১১:৮৫ আয়াতে। এখানে আল্লাহ বলছেন তিনি নিজে কী দেন, তা-ও এমন মানুষদের, যারা তাঁর সঙ্গে শরিক করে। সেখান থেকেও তিনি কিছু কমান না। এখানে পড়া কোনো তাফসীর এই যোগসূত্র টানেনি। এটা আমাদের নিজেদের লক্ষ করা।"
+          },
+          {
+            "en": "At-Tabari dwells on that fullness. I do not take away from them anything of what I promised them, he paraphrases; I complete it for them, whole and entire. This is not approval: the same verse forbids any doubt about how empty their worship is. Yet being wrong does not cancel what is due to them. In our own reading, this verse can be set beside 11:108: for the people of the Garden a gift that is never cut off, for these a share that is never cut short.",
+            "bn": "এই পূর্ণতার কথাটা তাবারী জোর দিয়ে বলেন। তাঁর ব্যাখ্যায় কথাটা এমন: আমি তাদের যা ওয়াদা করেছি তা থেকে কিছু কমাব না, বরং পুরোপুরি, সম্পূর্ণভাবে তা মিটিয়ে দেব। এর মানে তাদের কাজ মেনে নেওয়া নয়। তাদের ইবাদত যে কতটা ফাঁপা, তা নিয়ে সন্দেহ করতে এই আয়াতই একটু আগে মানা করেছে। তবু ভুল পথে থাকলেই কারও পাওনা মুছে যায় না। আমাদের নিজেদের পাঠে, এ আয়াতের পাশে ১১:১০৮ আয়াত রাখা যায়। জান্নাতবাসীদের জন্য এমন দান, যা কখনো কেটে নেওয়া হবে না। আর এদের জন্য এমন অংশ, যা কখনো কম দেওয়া হবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Plenty Is Not a Verdict",
+          "bn": "প্রাচুর্য কোনো রায় নয়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di takes the share to be their portion of this world, which must reach them because it was written for them. Even if that portion is large, he says, or pleases your eye, it does not show that their state is sound, for Allah gives this world to those He loves and those He does not. How he ends that sentence is told at 9:28. His summary here ties both halves of the verse together: do not be deceived by people agreeing on an error their forefathers held, nor by what Allah has given them of this world.",
+            "bn": "সা'দীর মতে অংশটা হলো দুনিয়া থেকে তাদের ভাগ। তা তাদের কাছে পৌঁছাবেই, কারণ তা তাদের জন্য লেখা হয়ে আছে। তিনি বলেন, সেই ভাগ অনেক হলেও, তোমার চোখে সুন্দর লাগলেও, তাতে প্রমাণ হয় না যে তাদের অবস্থা ঠিক আছে। কারণ আল্লাহ দুনিয়া দেন যাকে ভালোবাসেন তাকেও, যাকে ভালোবাসেন না তাকেও। এই বাক্যের শেষটুকু বলা আছে ৯:২৮ আয়াতের আলোচনায়। তাঁর সারকথা আয়াতের দুই অংশকে এক করে দেয়: বাপদাদার ভুলের উপর মানুষ একমত হয়েছে দেখে ধোঁকায় পোড়ো না, আল্লাহ তাদের যে দুনিয়া দিয়েছেন তা দেখেও না।"
+          },
+          {
+            "en": "Ibn Kathir reads the clause as full recompense for this worship, and adds that if they had any good deeds, Allah has already paid them for those in this world before the Hereafter. A hadith in Sahih Muslim (2808), from Anas (RA), says in general terms that Allah wrongs no believer over a good deed, and that one who disbelieves is repaid for his good in this life. No commentary read here ties it to this verse; its wording is given at 11:15 and 43:35. So comfort does not show who is right, and no good deed is ignored, whoever does it.",
+            "bn": "ইবন কাসীরের পাঠে কথাটা এই ইবাদতের পুরো প্রতিফল নিয়ে। তিনি যোগ করেন, তাদের কোনো ভালো কাজ থেকে থাকলে আল্লাহ আখিরাতের আগে দুনিয়াতেই তার প্রতিদান পুরোপুরি দিয়ে দিয়েছেন। সহীহ মুসলিমে (২৮০৮) আনাস (রাঃ) থেকে একটি হাদীস আছে। সেখানে সাধারণভাবে বলা হয়েছে, আল্লাহ কোনো মুমিনের নেকির ব্যাপারে জুলুম করেন না, আর যে কুফরি করে সে তার ভালো কাজের প্রতিদান এই জীবনেই পেয়ে যায়। এখানে পড়া কোনো তাফসীর হাদীসটিকে এ আয়াতের সঙ্গে জোড়েনি। এর পুরো কথা আছে ১১:১৫ ও ৪৩:৩৫ আয়াতের আলোচনায়। তাই আরাম-আয়েশ দেখে বোঝা যায় না কে ঠিক পথে আছে। আবার ভালো কাজ যে-ই করুক, তা উপেক্ষিত থাকে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Ruling on Anyone's Parents",
+          "bn": "কারও বাবা-মায়ের বিচার নয়"
+        },
+        "p": [
+          {
+            "en": "This has to be said plainly. The verse speaks of the idolaters among the Prophet's ﷺ own people in that time, and it describes how they worshipped and on what ground. It licenses nothing against any living person or community: no insult, no contempt, no harm. It passes no judgement on anyone's living parents, family custom or people, and it tells no reader how any named person ended. Even toward those it does describe, what it promises is payment in full, and it keeps that payment in Allah's hands.",
+            "bn": "কথাটা স্পষ্ট করে বলা দরকার। আয়াতটি বলছে সেই যুগের মুশরিকদের কথা, নবী ﷺ-এর নিজের কওমের মধ্যে যারা ছিল। তারা কীভাবে ইবাদত করত আর কিসের ভিত্তিতে, আয়াত সেটুকুই জানায়। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। অপমানের না, তাচ্ছিল্যের না, ক্ষতিরও না। কারও জীবিত বাবা-মা, পরিবারের রীতি বা জাতির উপর এ আয়াত কোনো রায় দেয় না। নাম ধরে কোনো মানুষের শেষ কী হয়েছে, তা-ও বলে না। যাদের কথা আয়াতে আছে, তাদের বেলায়ও প্রতিশ্রুতিটা পুরো পাওনা মেটানোর, আর সেই ভার আল্লাহ রেখেছেন নিজের হাতে।"
+          },
+          {
+            "en": "On sources, briefly. None of the commentaries read here attaches a hadith of the Prophet ﷺ to this verse, and none gives an occasion for its coming down. The setting comes from the surah itself. In 11:110 it turns to the Book given to Musa (AS) and the disagreement over it. Then 11:111 says that your Lord will pay each of them in full for their deeds, with a verb from the same root as muwaffuhum.",
+            "bn": "সূত্র নিয়ে সংক্ষেপে। এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস জোড়েনি, শানে নুযূলও কেউ দেয়নি। প্রেক্ষাপটটা মেলে সূরার ভেতরেই। ১১:১১০ আয়াতে সূরা ফেরে মূসা (আঃ)-কে দেওয়া কিতাব আর তা নিয়ে মতভেদের দিকে। তারপর ১১:১১১ আয়াত বলে, তোমার রব প্রত্যেককে তার আমলের প্রতিফল পুরোপুরি দেবেন। সেখানকার ক্রিয়াটি এসেছে মুওয়াফফূহুম-এর একই মূল থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asking Gently What Lies Underneath",
+          "bn": "নরম মনে গোড়ার খোঁজ"
+        },
+        "p": [
+          {
+            "en": "Most of us received our religion, and much else, from the people who raised us. The verse finds fault with worship that had nothing beneath it but having been done before. It does not find fault with a mother who taught her child to pray. So the work it leaves is gentle. Take one thing done at home as religion and ask someone who knows where it comes from. If revelation stands beneath it, do it with more love. If nothing does, set it down quietly, and go on honouring those who handed it to you.",
+            "bn": "আমাদের বেশির ভাগই দ্বীন পেয়েছি, আরও অনেক কিছুই পেয়েছি, যাঁরা আমাদের বড় করেছেন তাঁদের হাত থেকে। আয়াত দোষ ধরে সেই ইবাদতের, যার নিচে 'আগে থেকে হয়ে আসছে' ছাড়া আর কিছু ছিল না। যে মা সন্তানকে নামায শিখিয়েছেন, তাঁর দোষ ধরে না। তাই যে কাজটা বাকি থাকে, তা নরম হাতের কাজ। ঘরে দ্বীন হিসেবে করা হয় এমন একটা জিনিস নিন। যিনি জানেন, তাঁর কাছে জিজ্ঞেস করুন এটা কোথা থেকে এসেছে। তার নিচে ওহী থাকলে আরও ভালোবাসা নিয়ে করুন। কিছু না থাকলে চুপচাপ নামিয়ে রাখুন, আর যাঁরা আপনার হাতে তা দিয়েছিলেন, তাঁদের সম্মান করতে থাকুন।"
+          },
+          {
+            "en": "O Allah, let our worship rest on what You sent down, and not on habit alone. Reward those who raised us for every good thing they taught us, and let us keep it with understanding. Do not let another person's wealth, or the size of a crowd, make us unsure of what is true. You pay every share undiminished. Teach us to be fair, so that we never shorten what is owed to someone because we think them wrong.",
+            "bn": "হে আল্লাহ, আমাদের ইবাদতকে শুধু অভ্যাসের উপর নয়, আপনি যা নাযিল করেছেন তার উপর দাঁড় করিয়ে দিন। যাঁরা আমাদের বড় করেছেন, তাঁদের শেখানো প্রতিটি ভালো জিনিসের প্রতিদান তাঁদের দিন, আর আমরা যেন তা বুঝে ধরে রাখি। কারও সম্পদ দেখে, কিংবা ভিড়ের আকার দেখে আমরা যেন সত্য নিয়ে দ্বিধায় না পড়ি। আপনি প্রত্যেকের অংশ কমতি ছাড়াই পুরো দেন। আমাদেরও ইনসাফ করতে শেখান, যেন কাউকে ভুল মনে করি বলে তার পাওনা কখনো কমিয়ে না দিই।"
+          }
+        ]
+      }
+    ]
+  },
   "11:110": {
     "sections": [
       {

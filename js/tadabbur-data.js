@@ -66147,6 +66147,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not measure your safety by strength or numbers, for they helped no one against Allah. If you have been given time, take it as mercy and turn back.",
     "lessonBn": "শক্তি বা লোকবল দিয়ে নিজের নিরাপত্তা মাপবেন না, আল্লাহর সামনে এসব কারও কাজে আসেনি। সময় পেয়ে থাকলে তাকে রহমত জেনে ফিরে আসুন।"
+  },
+  "11:109": {
+    "reflectionEn": "These people, the verse says, worship only as their fathers worshipped before. No command from Allah stands behind it, only the habit of those who came first, and the listener is told not to waver over how empty that is. Then comes something unexpected: We will pay them their share in full, nothing taken out. Even for people in deep error, the scale is not touched. I can take two things home. My own worship should rest on what Allah sent down, not only on having always been done. And when I think someone is wrong, even badly wrong, I still owe them what is theirs. Do I know why I pray the way I pray? And am I fair to the one I disagree with?",
+    "reflectionBn": "আয়াতটি বলছে, এরা ইবাদত করে শুধু সেভাবেই, যেভাবে আগে তাদের বাপদাদারা করত। এর পেছনে আল্লাহর কোনো আদেশ নেই, আছে কেবল আগের লোকদের অভ্যাস। এ যে কতটা ফাঁপা, তা নিয়ে শ্রোতাকে দ্বিধায় পড়তে মানা করা হচ্ছে। তারপর আসে এমন কথা, যা হয়তো আশা করিনি: তাদের অংশ আমি পুরোপুরি দেব, একটুও কম নয়। এত বড় ভুলে থাকা মানুষের বেলায়ও পাল্লায় হাত পড়ে না। এখান থেকে দুটি জিনিস আমি ঘরে নিয়ে যেতে পারি। আমার ইবাদত দাঁড়াবে আল্লাহ যা নাযিল করেছেন তার উপর, শুধু 'সব সময় এমনই হয়ে আসছে' বলে নয়। আর কাউকে ভুল মনে হলেও, খুব বড় ভুল মনে হলেও, তার যা হক তা আমার কাছে পাওনাই থাকে। আমি কি জানি, যেভাবে নামায পড়ি, কেন সেভাবে পড়ি? আর যার সঙ্গে আমার মত মেলে না, তার প্রতি আমি কি ইনসাফ করি?",
+    "pointsEn": [
+      "Which part of my worship could I trace back to the Qur'an or the Prophet's ﷺ teaching if a child asked me why?",
+      "Have I ever taken someone's wealth or success as a sign that their way must be right?",
+      "When many people repeat the same thing, do I still ask what it rests on?",
+      "Is there someone I consider wrong whose due I have quietly shortened: a wage, a thank you, a fair hearing?",
+      "What good thing did my parents hand me that I can now hold with understanding as well as love?"
+    ],
+    "pointsBn": [
+      "কোনো শিশু 'কেন' জিজ্ঞেস করলে আমার ইবাদতের কোন অংশটা আমি কুরআন বা নবী ﷺ-এর শিক্ষা পর্যন্ত নিয়ে গিয়ে দেখাতে পারব?",
+      "কারও সম্পদ বা সাফল্য দেখে কি কখনো ধরে নিয়েছি, তার পথটাই নিশ্চয় ঠিক?",
+      "অনেক মানুষ যখন একই কথা বলে, তখনও কি আমি জানতে চাই কথাটা কিসের উপর দাঁড়িয়ে আছে?",
+      "এমন কেউ কি আছে, যাকে আমি ভুল মনে করি বলে তার পাওনা চুপচাপ কমিয়ে দিয়েছি: মজুরি, একটা ধন্যবাদ, কিংবা মন দিয়ে তার কথা শোনা?",
+      "বাবা-মা আমার হাতে কোন ভালো জিনিসটা তুলে দিয়েছেন, যা এখন ভালোবাসার সঙ্গে বুঝেও ধরে রাখতে পারি?"
+    ],
+    "lessonEn": "Let your worship rest on what Allah sent down, not on habit alone, and give even those you think wrong their full due, as Allah pays every share undiminished.",
+    "lessonBn": "ইবাদতকে শুধু অভ্যাসের উপর নয়, আল্লাহ যা নাযিল করেছেন তার উপর দাঁড় করান। আর যাকে ভুল মনে করেন, তাকেও তার হক পুরো দিন, কারণ আল্লাহ প্রত্যেকের অংশ কমতি ছাড়াই দেন।"
   }
 };
 
