@@ -67327,6 +67327,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The One who raised seven heavens over you never lost sight of what lives beneath them. When people overlook you, remember that He does not, and do not overlook others.",
     "lessonBn": "যিনি আপনার উপরে সাত আসমান তুলেছেন, তার নিচের কাউকে তিনি কখনো ভুলে যাননি। মানুষ আপনাকে খেয়াল না করলে মনে রাখুন, তিনি খেয়াল রাখেন। আর আপনিও অন্যদের ভুলে থাকবেন না।"
+  },
+  "20:67": {
+    "reflectionEn": "The field is full of shapes that seem to move, the crowd is watching, and the Qur'an turns to what no one there could see: Musa (AS) felt a fear within himself. He is a messenger of Allah, sure of his Lord's promise, and he is also a human being. The verse does not scold him. The fear may have been of what he saw, or for the people, that they would be fooled before the truth was shown to them. He kept it inside. The next words he hears are do not fear. So I look at my own fears. Which are for myself, and which for others? Can I bring them to the One who already knows, and still do the next right thing?",
+    "reflectionBn": "মাঠভরা জিনিস যেন নড়ছে, জনতা তাকিয়ে আছে। ঠিক তখন কুরআন এমন কিছুর কথা বলে, যা সেখানে কেউ দেখতে পায়নি: মূসা (আঃ) নিজের ভেতরে ভয় অনুভব করলেন। তিনি আল্লাহর রাসূল, রবের ওয়াদায় তাঁর পূর্ণ বিশ্বাস, আবার তিনি মানুষও। আয়াত তাঁকে তিরস্কার করে না। ভয়টা হয়তো ছিল চোখের সামনের দৃশ্যের, হয়তো মানুষের জন্য, সত্য সামনে আসার আগেই যেন তারা ধোঁকায় না পড়ে। কথাটা তিনি মনেই রাখলেন। এরপর যে কথা তিনি শুনলেন, তা হলো: ভয় করো না। তাই নিজের ভয়গুলোর দিকে তাকাই। কোনটা নিজের জন্য, কোনটা অন্যের জন্য? যিনি আগে থেকেই জানেন, ভয়গুলো কি তাঁর কাছে নিয়ে যেতে পারি, আর তারপরও পরের ঠিক কাজটা করতে পারি?",
+    "pointsEn": [
+      "What fear am I carrying this week that nobody around me knows about, and have I told Allah about it?",
+      "Do I treat my fear as proof that my faith is weak, when a messenger of Allah felt fear too?",
+      "Who am I afraid for, because something false but impressive is drawing them in, and what could I gently explain to them?",
+      "When I am afraid, do I leave my place, or stay and do the next thing Allah has asked of me?",
+      "Is there someone quiet near me whose hidden fear I could ease with a kind word?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে কোন ভয়টা আমি বয়ে বেড়াচ্ছি, যার কথা আশপাশের কেউ জানে না? আল্লাহকে কি তা বলেছি?",
+      "ভয় পেলেই কি আমি ধরে নিই আমার ঈমান দুর্বল, অথচ আল্লাহর একজন রাসূলও ভয় অনুভব করেছিলেন?",
+      "কার জন্য আমার ভয় হয়, কারণ মিথ্যা অথচ জমকালো কিছু তাকে টানছে? তাকে নরমভাবে কী বুঝিয়ে বলতে পারি?",
+      "ভয় পেলে আমি কি জায়গা ছেড়ে সরে যাই, নাকি থেকে গিয়ে আল্লাহ যা চেয়েছেন তার পরের কাজটুকু করি?",
+      "আমার কাছের কোনো চুপচাপ মানুষের মনে কি এমন ভয় লুকিয়ে আছে, যা একটা ভালো কথায় হালকা করতে পারি?"
+    ],
+    "lessonEn": "Feeling fear does not mean your trust in Allah is gone. Bring it to Him, stay at your post, and let care for others, not panic, guide your next step.",
+    "lessonBn": "ভয় লাগা মানেই আল্লাহর উপর ভরসা চলে যাওয়া নয়। ভয়টা তাঁর কাছে নিয়ে যান, নিজের জায়গায় থাকুন, আর পরের পদক্ষেপ ঠিক করুন আতঙ্কে নয়, মানুষের জন্য দরদ থেকে।"
   }
 };
 

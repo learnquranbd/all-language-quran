@@ -5291,6 +5291,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "20:67": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Verse Set Inside One Man",
+          "bn": "একজন মানুষের ভেতরের খবর"
+        },
+        "p": [
+          {
+            "en": "Fa-awjasa fi nafsihi khifatan Musa: and Musa (AS) felt a fear within himself. The verse has five Arabic words, and none of them describes the field. The verse before gave the ropes and staffs as they seemed to him (20:66), and from 20:69 the story goes back to what hands do. In between, the Qur'an stops at one man and tells what was in his heart. Nobody in the crowd speaks here, and neither does he. We know that the fear was there only because the Qur'an tells us.",
+            "bn": "ফা-আওজাসা ফী নাফসিহী খীফাতান মূসা: মূসা (আঃ) নিজের ভেতরে এক ভয় অনুভব করলেন। আরবিতে আয়াতটি মাত্র পাঁচ শব্দের, আর তার একটিও মাঠের বর্ণনা দেয় না। আগের আয়াতে ছিল রশি আর লাঠির দৃশ্য, তাঁর চোখে যেমন ঠেকেছিল (২০:৬৬)। ২০:৬৯ থেকে কাহিনি আবার হাতের কাজে ফিরে যায়। মাঝখানে কুরআন একজন মানুষের কাছে এসে থামে, তাঁর মনের খবর দেয়। জনতার কেউ এখানে কথা বলে না, তিনিও না। কুরআন জানিয়েছে বলেই আমরা জানি, ভয়টা সেখানে ছিল।"
+          },
+          {
+            "en": "The order of the words deserves a look; this is the reflection's own remark, not a commentator's. The verb comes first. Then the place: fi nafsihi, within himself. Then what was there: khifatan, a fear. The name Musa closes the verse. Someone reading the Arabic learns where the fear was, and what it was, before the name is given. And the place that is named is inside him. The verse says nothing of the fear showing on his face or being heard in his voice.",
+            "bn": "শব্দগুলোর ক্রম খেয়াল করার মতো। কথাটা কোনো তাফসীরকারের নয়, এই লেখার নিজের পর্যবেক্ষণ। প্রথমে আসে ক্রিয়া। তারপর জায়গা: ফী নাফসিহী, তাঁর নিজের ভেতরে। তারপর সেখানে যা ছিল: খীফাতান, এক ভয়। মূসা নামটি আসে সবার শেষে। আরবি যিনি পড়ছেন, তিনি আগে জানেন ভয়টা কোথায় ছিল আর জিনিসটা কী, নামটা আসে তার পরে। যে জায়গার নাম নেওয়া হলো, তা-ও তাঁর ভেতরটা। চেহারায় বা গলার স্বরে সে ভয় ধরা পড়েছিল, এমন কথা আয়াতে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Found, Sensed, Kept Hidden",
+          "bn": "টের পেলেন, মনেই রাখলেন"
+        },
+        "p": [
+          {
+            "en": "How do the commentators explain awjasa? Al-Qurtubi gives three glosses. His first is admara, he kept it hidden. Then, each under the words it is said, come wajada, he found, and ahassa, he sensed. Al-Baghawi has two of the same in the other order: he found it, and, as something also said, he hid a fear within himself. At-Tabari's short comment keeps to finding: there was a fear in himself, and he found it. Al-Muyassar's verb is sha'ara, he felt.",
+            "bn": "আওজাসা শব্দটি তাফসীরকারেরা কীভাবে বোঝান? কুরতুবী তিনটি অর্থ দেন। প্রথমটি আদমারা, তিনি তা গোপন রাখলেন। তারপর 'বলা হয়' কথাটি দিয়ে আনেন আরও দুটি: ওয়াজাদা, তিনি পেলেন, আর আহাসসা, তিনি টের পেলেন। বাগাভীর কাছে এরই দুটি আছে, উল্টো ক্রমে। আগে তিনি পেলেন, তারপর 'বলা হয়' দিয়ে, তিনি মনের ভেতরে ভয় গোপন রাখলেন। তাবারীর ছোট্ট মন্তব্য থামে পাওয়াতেই: নিজের মনে ভয় ছিল, তিনি তা পেলেন। মুয়াসসারের ক্রিয়া শাআরা, তিনি অনুভব করলেন।"
+          },
+          {
+            "en": "Put together, the glosses show two sides of one moment. Found, sensed and felt say that he became aware of the fear. Hid says what he did with it. Ma'arif al-Qur'an puts the second side plainly: it was a fear he did not reveal to anyone. The noun, khifa, al-Qurtubi traces back to khawfa, its waw turned into a ya because of the kasra on the letter before it. So it belongs with khawf, the word at-Tabari and al-Baghawi use to explain it. The root of the verb is given in the reflection on 11:70.",
+            "bn": "অর্থগুলো পাশাপাশি রাখলে একই মুহূর্তের দুই দিক দেখা যায়। পেলেন, টের পেলেন, অনুভব করলেন: এগুলো বলে, ভয়টা তিনি বুঝতে পেরেছিলেন। গোপন রাখলেন: এটি বলে, ভয়টা নিয়ে তিনি কী করলেন। দ্বিতীয় দিকটা মাআরিফুল কুরআন সোজা কথায় বলে দেয়, এ ভয় তিনি কারও কাছে প্রকাশ করেননি। খীফা শব্দটির মূল রূপ কুরতুবীর মতে খাওফা। আগের হরফে কাসরা থাকায় ওয়াও বদলে ইয়া হয়েছে। তাই এটি খাওফ শব্দেরই আত্মীয়, যা দিয়ে তাবারী ও বাগাভী এর ব্যাখ্যা করেন। ক্রিয়াটির ধাতুর কথা আছে ১১:৭০ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Comes With Being Human",
+          "bn": "মানুষ বলেই যে ভয় আসে"
+        },
+        "p": [
+          {
+            "en": "What was the fear about? The commentators differ. The first answer looks at the field. Al-Qurtubi says it was of the snakes, in the way that such a thing comes over human nature. Al-Baghawi opens with the same view as something said: it was the fear that belongs to human nature, since he thought they were making for him. Al-Muyassar ties it to the sight just described: the strength of the magic made it seem to him that snakes were moving, and he felt fear in himself.",
+            "bn": "ভয়টা ছিল কীসের? এখানে তাফসীরকারদের কথা আলাদা হয়ে যায়। প্রথম উত্তরের চোখ মাঠের দিকে। কুরতুবী বলেন, ভয়টা ছিল সাপের, মানুষের স্বভাবে যেমনটা এসে পড়ে। বাগাভীও শুরু করেন এই মত দিয়ে, 'বলা হয়' বলে: এ ছিল মানুষের স্বভাবজাত ভয়, কারণ তাঁর মনে হয়েছিল ওগুলো তাঁর দিকেই আসছে। মুয়াসসার ভয়টাকে জুড়ে দেয় একটু আগের দৃশ্যের সঙ্গে: যাদুর জোরে তাঁর মনে হলো সাপ ছুটছে, আর তিনি নিজের মনে ভয় অনুভব করলেন।"
+          },
+          {
+            "en": "As-Sa'di gives this answer in one short sentence with two halves. The fear was what human nature calls for. Apart from that, he says, Musa (AS) was jazim, firmly certain, of Allah's promise and His help. He does not set the two against each other, or say that one had driven out the other. The heart that felt the fear is the heart that was certain. Someone who reads every tremor as a sign of weak faith may want to go over that sentence twice.",
+            "bn": "এই উত্তরটাই সা'দী দেন ছোট্ট এক বাক্যে, যার দুই ভাগ। ভয়টা ছিল মানবস্বভাবের দাবি। এর বাইরে, তিনি বলেন, মূসা (আঃ) ছিলেন জাযিম, আল্লাহর ওয়াদা ও সাহায্যের ব্যাপারে সম্পূর্ণ নিশ্চিত। দুটোকে তিনি মুখোমুখি দাঁড় করান না। একটা এসে অন্যটাকে তাড়িয়ে দিয়েছিল, এমনও বলেন না। যে অন্তরে ভয় এসেছিল, নিশ্চিত বিশ্বাসও ছিল সেই অন্তরেই। বুক একটু কাঁপলেই যিনি ভাবেন ঈমান দুর্বল হয়ে গেছে, বাক্যটা তিনি দুবার পড়ে দেখতে পারেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before the Crowd Went Home",
+          "bn": "জনতা ঘরে ফেরার আগেই"
+        },
+        "p": [
+          {
+            "en": "The second answer turns from the field to the people around it. Ibn Kathir says that he feared for the people: that they would be tried by the magic and taken in by the magicians, before he threw what was in his right hand. Al-Qurtubi records the same as something said: he feared that the people would be led into trial before he threw his staff. On this reading the danger lay in the order of events. The crowd had seen one side of the contest and not yet the other.",
+            "bn": "দ্বিতীয় উত্তরের চোখ মাঠ ছেড়ে চারপাশের মানুষের দিকে। ইবন কাসীর বলেন, তাঁর ভয় ছিল মানুষের জন্য: ডান হাতে যা আছে তা তিনি নিক্ষেপ করার আগেই তারা যাদু দেখে ফিতনায় পড়বে, যাদুকরদের ধোঁকায় ভুলবে। কুরতুবীও 'বলা হয়' দিয়ে একই কথা আনেন: লাঠি নিক্ষেপের আগেই মানুষ ফিতনায় পড়ে যাবে, এই ছিল তাঁর ভয়। এ ব্যাখ্যায় বিপদটা ঘটনার ক্রমে। জনতা প্রতিযোগিতার এক পক্ষ দেখেছে, অন্য পক্ষ তখনো দেখেনি।"
+          },
+          {
+            "en": "Al-Baghawi gives a fuller form, and names Muqatil for it. Musa (AS) feared for the people that the matter would become confused for them, so that they would doubt his case and not follow him. Here the worry is over what the onlookers could tell apart. They had just watched ropes and staffs that looked alive. If another staff were thrown, someone who knew nothing of magic or of prophethood might suppose that both were the same sort of thing.",
+            "bn": "বাগাভী আরেকটু খোলাসা করে কথাটা আনেন, আর বলেন এটি মুকাতিলের। মূসা (আঃ) মানুষের জন্য ভয় পেয়েছিলেন যে ব্যাপারটা তাদের কাছে গুলিয়ে যাবে, তাঁর বিষয়ে তারা সন্দেহে পড়বে, তাঁকে অনুসরণ করবে না। এখানে চিন্তা এই যে দর্শকেরা কতটুকু আলাদা করে চিনতে পারবে। একটু আগেই তারা দেখেছে রশি আর লাঠি যেন জ্যান্ত। এরপর যদি আরেকটি লাঠি পড়ে, যাদু বা নবুওয়াত কোনোটাই যে চেনে না, সে ভেবে বসতে পারে দুটোই এক জাতের জিনিস।"
+          },
+          {
+            "en": "Al-Qurtubi has a further version, also under it is said. The revelation telling him to throw the staff was slow in coming, and he feared that the people would part and go before it came, and so fall into trial. In this form the fear is about an audience that may not wait. The versions differ over what might go wrong: the people are deceived, or confused, or already gone. They agree on whose loss it would be, and in none of them is Musa (AS) afraid for himself.",
+            "bn": "কুরতুবীর কাছে আরও একটি রূপ আছে, সেটাও 'বলা হয়' দিয়ে। লাঠি নিক্ষেপের ওহী আসতে দেরি হচ্ছিল, আর তাঁর ভয় হলো, ওহী আসার আগেই মানুষ ছড়িয়ে পড়বে, আর এভাবে ফিতনায় পড়ে যাবে। এই রূপে ভয়টা এমন জনতাকে নিয়ে, যারা হয়তো অপেক্ষা করবে না। কী বিগড়ে যেতে পারে, তা নিয়ে বর্ণনাগুলো আলাদা: মানুষ ধোঁকা খাবে, কিংবা গুলিয়ে ফেলবে, কিংবা ততক্ষণে চলে যাবে। তবে ক্ষতিটা কার, সে কথায় মিল আছে। এর কোনোটিতেই মূসা (আঃ) নিজের জন্য ভীত নন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "People Ready to Follow",
+          "bn": "অনুসরণে তৈরি ছিল যারা"
+        },
+        "p": [
+          {
+            "en": "The Qur'an itself shows how much hung on that crowd. In 26:39 the people are asked whether they will gather, and 26:40 gives the words that we might follow the magicians, if they are the victors. What lay behind that sentence is told in the reflection on 26:40. No commentary read here links it to our verse, but the two sit well side by side. Muqatil speaks of people who might not follow Musa (AS); 26:40 speaks of people ready to follow his opponents. The Arabic verb for following is the same in both.",
+            "bn": "সেই জনতার উপর কতখানি নির্ভর করছিল, কুরআন নিজেই তা দেখায়। ২৬:৩৯ আয়াতে মানুষকে জিজ্ঞেস করা হয় তারা জড়ো হবে কি না। আর ২৬:৪০ আয়াতে আছে এই কথা: যাতে আমরা যাদুকরদের অনুসরণ করতে পারি, যদি তারাই জয়ী হয়। কথাটার পেছনে কী ছিল, তা আছে ২৬:৪০ আয়াতের আলোচনায়। এখানে পড়া কোনো তাফসীর সেটিকে আমাদের আয়াতের সঙ্গে জোড়েনি, তবু পাশাপাশি রাখলে মানায়। মুকাতিল বলছেন এমন মানুষের কথা, যারা হয়তো মূসা (আঃ)-কে অনুসরণ করবে না। ২৬:৪০ বলছে এমন মানুষের কথা, যারা তাঁর প্রতিপক্ষকে অনুসরণ করতে তৈরি। দুই জায়গাতেই অনুসরণের আরবি ক্রিয়াটি এক।"
+          },
+          {
+            "en": "This surah, too, shows Musa (AS) with other people on his mind. It was he who named the day of the festival, with the people assembled in the forenoon (20:59). When the magicians stood before him, he warned them: woe to you, do not invent a lie against Allah, or He will destroy you with a punishment (20:61). The warning was for the very men who had come to defeat him. These links are the reflection's own, and they do not settle what he feared. They show only that he cared what became of others, even of his opponents.",
+            "bn": "এই সূরাতেও দেখা যায়, মূসা (আঃ)-এর মনে অন্য মানুষের কথা ছিল। উৎসবের দিনটা তিনিই ঠিক করেছিলেন, যখন দিনের প্রথম ভাগে মানুষ জড়ো হবে (২০:৫৯)। যাদুকরেরা সামনে দাঁড়ালে তিনি তাদের সাবধান করেছিলেন: হায় তোমাদের দুর্ভাগ্য, আল্লাহর নামে মিথ্যা বানিয়ো না, তাহলে তিনি তোমাদের শাস্তি দিয়ে ধ্বংস করে দেবেন (২০:৬১)। সতর্কবার্তাটা ছিল তাদেরই জন্য, যারা এসেছিল তাঁকে হারাতে। এই যোগসূত্র এই লেখার নিজের, আর এতে তাঁর ভয়ের কারণ চূড়ান্ত হয় না। শুধু এটুকু বোঝা যায়, অন্যের কী পরিণতি হবে তা নিয়ে তিনি ভাবতেন, প্রতিপক্ষের বেলাতেও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither Answer Lowers Him",
+          "bn": "কোনো উত্তরেই মর্যাদা কমে না"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an brings the two answers together. Even if the fear was for his own safety, it says, that can be regarded as a natural human response to a dangerous situation, and it does not conflict with the mission of prophethood. But it holds it to be clear that he did not fear for his own life. His concern was that if the huge crowd sensed that the magicians had the upper hand, the purpose of his mission would be frustrated. So Ma'arif takes a side, after first making room for the other.",
+            "bn": "মাআরিফুল কুরআন উত্তর দুটিকে এক জায়গায় আনে। ভয়টা যদি নিজের নিরাপত্তার জন্যও হয়ে থাকে, তবু তাকে বিপদের মুখে মানুষের স্বাভাবিক সাড়া হিসেবে দেখা যায়, নবুওয়াতের দায়িত্বের সঙ্গে তার কোনো বিরোধ নেই। তবে মাআরিফের কাছে এটা স্পষ্ট যে নিজের প্রাণের ভয় তাঁর ছিল না। তাঁর চিন্তা ছিল, বিশাল জনতা যদি টের পায় যাদুকরেরাই এগিয়ে আছে, তাহলে তাঁকে পাঠানোর উদ্দেশ্যই ব্যর্থ হয়ে যাবে। মাআরিফ তাই এক পক্ষ বেছে নেয়, তবে আগে অন্য পক্ষের জন্য জায়গা রেখে।"
+          },
+          {
+            "en": "The others do not all choose. Al-Qurtubi puts human nature first and records the fear for the people after it. Al-Baghawi says openly that there was disagreement about this fear, and gives both views. As-Sa'di mentions only human nature, Ibn Kathir only the people. This reflection leaves the question open too. The commentators share something that matters more: none of them calls the fear a weakness or a fault. Other pages also speak of a prophet's fear: 28:18 and 28:21 on earlier days in the life of Musa (AS), 20:46 on him and Harun (AS) together, and 38:22 on Dawud (AS).",
+            "bn": "বাকিরা সবাই পক্ষ বাছেন না। কুরতুবী আগে রাখেন মানুষের স্বভাবের কথা, তারপর আনেন মানুষের জন্য ভয়ের মতগুলো। বাগাভী খোলাখুলি বলেন, এই ভয় নিয়ে মতভেদ আছে, আর দুই মতই তুলে ধরেন। সা'দী বলেন শুধু মানবস্বভাবের কথা, ইবন কাসীর শুধু মানুষের জন্য ভয়ের কথা। এই লেখাও প্রশ্নটা খোলা রাখছে। তার চেয়ে বড় কথা একটা জায়গায় তাঁদের মিল: কেউই এ ভয়কে দুর্বলতা বা দোষ বলেননি। নবীদের ভয়ের কথা অন্য আলোচনাতেও আছে: মূসা (আঃ)-এর জীবনের আগের দিনগুলো নিয়ে ২৮:১৮ ও ২৮:২১, তাঁকে ও হারূন (আঃ)-কে একসঙ্গে নিয়ে ২০:৪৬, আর দাউদ (আঃ)-কে নিয়ে ৩৮:২২।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hidden From All but Allah",
+          "bn": "আল্লাহর কাছে লুকোনো ছিল না"
+        },
+        "p": [
+          {
+            "en": "He showed the fear to no one, yet it was answered. Commenting on the next verse, al-Qurtubi says that Allah knew what was in his heart and revealed to him: do not fear. As-Sa'di says these words were spoken to make him firm and to reassure him. So what met the hidden fear was comfort, with no word of blame. The answer itself, do not fear, it is you who are uppermost, belongs to 20:68. The reflection on 11:70 notes that the same verb is met by the same comfort elsewhere, and 51:28 tells one such scene.",
+            "bn": "ভয়টা তিনি কাউকে দেখাননি, তবু তার জবাব এসেছে। পরের আয়াতের ব্যাখ্যায় কুরতুবী বলেন, তাঁর অন্তরে কী আছে আল্লাহ তা জানতেন, আর তাঁর কাছে ওহী পাঠালেন: ভয় করো না। সা'দী বলেন, কথাটা বলা হয়েছিল তাঁকে অবিচল রাখতে, আশ্বস্ত করতে। লুকোনো ভয়ের কাছে তাই এলো সান্ত্বনা, তিরস্কারের একটি শব্দও নয়। জবাবটা, ভয় করো না, তুমিই উপরে থাকবে, ২০:৬৮ আয়াতের নিজের বিষয়। একই ক্রিয়ার পর একই সান্ত্বনা কুরআনের অন্য জায়গাতেও আছে, ১১:৭০ আয়াতের আলোচনা তা ধরিয়ে দেয়। এমন একটি দৃশ্য আছে ৫১:২৮ আয়াতে।"
+          },
+          {
+            "en": "Two things should be said plainly. No commentary read here brings a hadith of the Prophet ﷺ to this verse, so none is quoted. And the magicians of this scene are the men of one contest in the past. The verse gives no ground for calling anyone today a sorcerer, or for acting against any living person or community. A few verses later these same men fall down in prostration and declare their faith (20:70). Those who had come to defeat Musa (AS) ended by believing in his Lord.",
+            "bn": "দুটি কথা সোজাসুজি বলা দরকার। এখানে পড়া কোনো তাফসীর এই আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস আনেনি, তাই কোনো হাদীস উদ্ধৃত হলো না। আর এই দৃশ্যের যাদুকরেরা অতীতের একটি প্রতিযোগিতার মানুষ। আজ কাউকে যাদুকর বলার, কিংবা কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার কোনো ভিত্তি এ আয়াত দেয় না। কয়েক আয়াত পরে এই মানুষগুলোই সাজদায় লুটিয়ে পড়ে ঈমানের ঘোষণা দেয় (২০:৭০)। যারা মূসা (আঃ)-কে হারাতে এসেছিল, শেষে তারা তাঁর রবের উপরই ঈমান আনল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When You Are the Frightened One",
+          "bn": "ভয় যখন আপনার নিজের"
+        },
+        "p": [
+          {
+            "en": "Someone who lives with worry can take comfort here. The verse names a fear in the heart of a messenger of Allah and does not scold him for it. So a racing heart before an interview, or on the night before hard news, is not by itself proof that trust in Allah has gone; as-Sa'di's sentence had room for both. Nor does the verse tell anyone to suffer in silence. It reports what Musa (AS) did that day. If your fear is heavy, tell Allah, and tell someone you trust, and let them help.",
+            "bn": "যিনি দুশ্চিন্তা নিয়ে দিন কাটান, তাঁর জন্য এখানে সান্ত্বনা আছে। আয়াতটি আল্লাহর এক রাসূলের অন্তরের ভয়ের কথা বলে, অথচ সে জন্য তাঁকে তিরস্কার করে না। তাই ইন্টারভিউয়ের আগে, কিংবা কঠিন কোনো খবরের আগের রাতে বুক ধড়ফড় করলেই প্রমাণ হয় না যে আল্লাহর উপর ভরসা চলে গেছে। সা'দীর বাক্যে তো দুটিরই জায়গা ছিল। আয়াত কাউকে চুপচাপ কষ্ট সয়ে যেতেও বলে না। সেদিন মূসা (আঃ) কী করেছিলেন, শুধু তা-ই জানায়। ভয়টা ভারী হলে আল্লাহকে বলুন, বিশ্বস্ত কাউকেও বলুন, তাঁর সাহায্য নিন।"
+          },
+          {
+            "en": "The second answer puts a different question: whom are we afraid for? Much of our fear circles around ourselves, and that is human. But a parent may fear that a child will be taken in by something dazzling and false, and a friend may watch someone lose the line between a truth and a clever copy of it. If the fear in this verse was for the people, that parent and that friend are in good company. Such a fear can be put to work: explain patiently, while the person is still listening, and pray for them by name.",
+            "bn": "দ্বিতীয় উত্তরটা অন্য এক প্রশ্ন তোলে: আমাদের ভয় কার জন্য? বেশির ভাগ ভয় নিজেকে ঘিরেই ঘোরে, মানুষ বলেই এমন হয়। তবে মা-বাবার ভয় হতে পারে, ঝলমলে অথচ মিথ্যা কিছু সন্তানকে ভুলিয়ে নেবে। বন্ধু হয়তো দেখছে, আসল সত্য আর তার চতুর নকলের তফাতটা কেউ হারিয়ে ফেলছে। এ আয়াতের ভয় যদি মানুষের জন্যই হয়ে থাকে, তবে সেই মা-বাবা আর সেই বন্ধু একা নন। এমন ভয়কে কাজে লাগানো যায়। মানুষটা যতক্ষণ শুনছে, ধৈর্য ধরে বুঝিয়ে বলুন, আর নাম ধরে তার জন্য দোয়া করুন।"
+          },
+          {
+            "en": "And the fear did not decide what happened next. The verse does not say that he left the field or called off the contest. When the command came he was there, and 26:45 says that he threw his staff. A fear can be real without giving the orders. Stay where your duty is, keep to what Allah has asked, and take the next step when it is time, even if your heart is not yet quiet.",
+            "bn": "এরপর কী হবে, সেটা কিন্তু ভয় ঠিক করে দেয়নি। আয়াত বলে না যে তিনি মাঠ ছেড়ে গেলেন বা প্রতিযোগিতা থামিয়ে দিলেন। আদেশ যখন এলো, তিনি সেখানেই ছিলেন, আর ২৬:৪৫ আয়াত বলে, তিনি তাঁর লাঠি নিক্ষেপ করলেন। ভয় সত্যি হতে পারে, তবু হুকুম দেওয়ার মালিক সে নয়। আপনার দায়িত্ব যেখানে, সেখানেই থাকুন। আল্লাহ যা চেয়েছেন তা আঁকড়ে ধরুন। সময় হলে পরের পা ফেলুন, মন তখনো পুরোপুরি শান্ত না হলেও।"
+          }
+        ]
+      }
+    ]
+  },
   "20:69": {
     "sections": [
       {
