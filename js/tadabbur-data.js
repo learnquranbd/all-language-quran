@@ -58633,6 +58633,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Recite what you can say even before you can explain it, admit what you do not know without shame, and spend your questions on what Allah has made plain.",
     "lessonBn": "ব্যাখ্যা জানার আগেও যা পারেন তিলাওয়াত করুন, যা জানেন না তা নিঃসংকোচে স্বীকার করুন, আর আপনার প্রশ্নগুলো রাখুন আল্লাহ যা স্পষ্ট করে দিয়েছেন তার জন্য।"
+  },
+  "2:7": {
+    "reflectionEn": "A letter is sealed so that nothing more can go in and nothing inside can slip out. This verse says that about hearts. It comes right after people for whom being warned and not being warned had become the same, and elsewhere the Qur'an says it was what people used to earn that rusted their hearts. I cannot see anyone's seal, and nobody asked me to look for one. What I can notice is my own hearing: the reminder I now sit through unmoved, the wrong that used to keep me awake and no longer does. A heart does not usually close all at once. So while a verse can still unsettle me, let me answer it today, and ask the One who opens hearts to keep mine open.",
+    "reflectionBn": "চিঠিতে মোহর পড়লে তাতে আর কিছু ঢোকানো যায় না, ভেতর থেকেও কিছু বেরোয় না। এ আয়াত সেই কথা বলছে অন্তর নিয়ে। ঠিক আগের আয়াতে আছে এমন মানুষ, যাদের সতর্ক করা আর না করা এক হয়ে গেছে। আর কুরআনই অন্য জায়গায় জানায়, মানুষের নিজের কামাই-ই তার অন্তরে মরিচা ধরিয়েছে। কারও মোহর আমি দেখতে পাই না, খুঁজে দেখতেও কেউ আমাকে বলেনি। আমি টের পাই শুধু নিজেরটুকু: যে নসিহত এখন কানে এলেও মনে কিছু নড়ে না, যে অন্যায় একসময় ঘুম কেড়ে নিত আর এখন নেয় না। অন্তর সাধারণত একবারে বন্ধ হয় না। তাই কোনো আয়াত এখনো আমাকে নাড়া দিলে আজই সাড়া দিই। আর যিনি অন্তর খোলেন, তাঁর কাছে চাই, আমারটা যেন খোলা থাকে।",
+    "pointsEn": [
+      "Which sin of mine has stopped bothering me, and when did that happen?",
+      "When the Qur'an is recited, do I listen to it, or wait for it to end?",
+      "Have I ever decided that someone was beyond guidance, and what did I really know about their heart?",
+      "Which reminder have I heard so often that I no longer let it reach me?",
+      "If one good deed leads to another and one wrong to another, which chain did I add to this week?"
+    ],
+    "pointsBn": [
+      "আমার কোন গুনাহ এখন আর আমাকে অস্থির করে না? কবে থেকে এমন হলো?",
+      "কুরআন পড়া হলে আমি কি মন দিয়ে শুনি, নাকি শেষ হওয়ার অপেক্ষায় থাকি?",
+      "আমি কি কখনো ধরে নিয়েছি যে অমুকের আর হিদায়াত হবে না? তার অন্তরের কতটুকু আমি সত্যিই জানতাম?",
+      "কোন নসিহত এত বার শুনেছি যে এখন আর তা মনে পৌঁছাতে দিই না?",
+      "এক নেকি যদি আরেক নেকির দিকে টানে আর এক গুনাহ আরেক গুনাহের দিকে, এ সপ্তাহে আমি কোন শিকলে কড়া জুড়েছি?"
+    ],
+    "lessonEn": "Answer the truth while it still reaches you, repent while the mark is small, and never declare another person's heart sealed, because only Allah knows what is in hearts.",
+    "lessonBn": "সত্য যতক্ষণ মনে পৌঁছায় ততক্ষণই সাড়া দিন, দাগ ছোট থাকতেই তওবা করুন। আর কারও অন্তরে মোহর পড়েছে বলে রায় দেবেন না, অন্তরের খবর শুধু আল্লাহ জানেন।"
   }
 };
 

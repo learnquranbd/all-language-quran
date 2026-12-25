@@ -471,6 +471,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:7": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Barrier Is Named",
+          "bn": "বাধার কথা এবার এল"
+        },
+        "p": [
+          {
+            "en": "Surah al-Baqarah has given four verses to those who believe (2:2 to 2:5). Then 2:6 turns to people for whom a warning and no warning come to the same thing, and our verse, twelve Arabic words, completes the statement. Al-Qurtubi says that Allah makes clear here what stands between them and faith. As-Sa'di opens in the same way: next come the barriers that keep them from it.",
+            "bn": "সূরা বাকারা চারটি আয়াতে মুমিনদের পরিচয় দিয়েছে (২:২ থেকে ২:৫)। তারপর ২:৬ ফেরে এমন লোকদের দিকে, যাদের সতর্ক করা আর না করা সমান, তারা ঈমান আনবে না। আরবিতে বারোটি শব্দের এই আয়াত সেই কথাটাই পুরো করে। কুরতুবী বলেন, তাদের আর ঈমানের মাঝে কী বাধা দাঁড়িয়ে আছে, আল্লাহ এখানে তা জানিয়ে দিচ্ছেন। সা'দীও শুরু করেন একইভাবে: এবার এল সেই বাধাগুলোর কথা, যা তাদের ঈমান থেকে আটকে রাখে।"
+          },
+          {
+            "en": "The sentence moves in three steps: a seal on the hearts and the hearing, a covering over the eyes, and a great punishment. As-Sa'di explains why these organs stand together. They are the roads by which knowledge and good reach a person, and here the roads are blocked. The Muyassar puts the cause inside its paraphrase: their disbelief and stubbornness after the truth had become clear to them.",
+            "bn": "বাক্যটা তিনটি ধাপে এগোয়: অন্তর আর কানে মোহর, চোখের উপর পর্দা, তারপর বড় আযাব। এগুলোর নাম একসঙ্গে কেন, সা'দী তা বোঝান। জ্ঞান আর কল্যাণ মানুষের কাছে পৌঁছায় এ পথগুলো দিয়েই, আর এখানে সেই পথ বন্ধ। মুয়াসসার নিজের ব্যাখ্যার ভেতরেই কারণটা বলে দেয়: সত্য স্পষ্ট হওয়ার পরও তাদের কুফর আর একগুঁয়েমি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sealed Like a Letter",
+          "bn": "চিঠির মতো মোহর"
+        },
+        "p": [
+          {
+            "en": "Khatama: He sealed. At-Tabari starts from ordinary use. The root sense of khatm is stamping, the khatam is the stamp, and a person says khatamtu al-kitab when he has sealed a letter. Al-Qurtubi defines it as covering a thing and making it fast so that nothing enters it, and gives the letter and the door as examples. Al-Baghawi adds the other direction: what has gone out does not come back in, and what is inside does not get out. A seal closes both ways.",
+            "bn": "খাতামা: তিনি মোহর করে দিলেন। তাবারী শুরু করেন রোজকার ভাষা থেকে। খাতমের মূল অর্থ ছাপ মেরে বন্ধ করা, খাতাম হলো সেই ছাপের মোহর, আর চিঠি মোহর করে মানুষ বলে খাতামতুল কিতাব। কুরতুবীর সংজ্ঞায় এর মানে কোনো জিনিস ঢেকে এমন পাকা করে বন্ধ করা, যাতে ভেতরে কিছু ঢুকতে না পারে। উদাহরণ দেন চিঠি আর দরজার। বাগাভী উল্টো দিকটাও যোগ করেন: যা বেরিয়ে গেছে তা আর ঢোকে না, যা ভেতরে আছে তা আর বেরোয় না। মোহর বন্ধ করে দুদিক থেকেই।"
+          },
+          {
+            "en": "At-Tabari then puts a question to himself. Sealing is done to containers and wrappings, so how can a heart be sealed? His answer is that hearts are containers: they hold the knowledge placed in them. Hearing stands beside them because through it what is heard is grasped, and through it a person reaches the truth of reports about the unseen. So the seal here matches the seal on any other container.",
+            "bn": "তাবারী এরপর নিজেই প্রশ্ন তোলেন। মোহর তো মারা হয় পাত্রে আর মোড়কে, অন্তরে মোহর হয় কীভাবে? জবাবও দেন নিজে: অন্তরও পাত্র। যে জ্ঞান তাতে রাখা হয়, অন্তর তা ধরে রাখে। পাশে কানের কথা আসে, কারণ শোনা জিনিস ধরা পড়ে কানে, আর গায়েবের খবরের সত্যটুকু মানুষ পায় কান দিয়েই। তাই এ মোহর অন্য সব পাত্রের মোহরের মতোই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Pause After the Hearing",
+          "bn": "কানের কথার পরে থামা"
+        },
+        "p": [
+          {
+            "en": "Is the covering part of the sealing? At-Tabari says no. The report about the seal ends at wa 'ala sam'ihim, and upon their hearing; wa 'ala absarihim ghishawa, and over their eyes a covering, starts a new statement. One of his reasons is that the word khatm is never used of eyes, in the Book of Allah, in any report from the Messenger ﷺ or in the speech of the Arabs. He points to 45:23, where the hearing and the heart are sealed and a covering is placed over the sight. He brings the same reading from Ibn 'Abbas (RA) and Ibn Jurayj.",
+            "bn": "পর্দাটা কি মোহরেরই অংশ? তাবারী বলেন, না। মোহরের কথা শেষ হয়েছে ওয়া আলা সাম'ইহিম, আর তাদের কানের উপর, এখানে। ওয়া আলা আবসারিহিম গিশাওয়াহ, আর তাদের চোখের উপর পর্দা, এটা নতুন কথা। তাঁর এক যুক্তি: আল্লাহর কিতাবে, রাসূল ﷺ-এর কোনো বর্ণনায় বা আরবদের ভাষায় চোখের বেলায় খাতম শব্দটি কোথাও আসেনি। তিনি ৪৫:২৩ দেখান। সেখানে মোহর কান আর অন্তরে, আর চোখের উপর পর্দা। ইবন আব্বাস (রাঃ) আর ইবন জুরায়জ থেকেও তিনি একই ব্যাখ্যা আনেন।"
+          },
+          {
+            "en": "Al-Baghawi and Ibn Kathir also take the covering as a separate sentence, and al-Qurtubi stops at sam'ihim too. But he records two other views without naming their holders. Some put the covering over both hearing and sight, and so paused after the hearts. Others said that the seal lies on all three and that the covering is the seal itself, so the pause comes after ghishawa. Ghishawa itself, at-Tabari says, is a cover.",
+            "bn": "বাগাভী আর ইবন কাসীরও পর্দার কথাকে আলাদা বাক্য ধরেন, কুরতুবীও থামেন সাম'ইহিম শব্দে। তবে কুরতুবী নাম না নিয়ে আরও দুটি মত উল্লেখ করেন। একদল বলেছেন, পর্দা কান আর চোখ দুটোরই উপর, তাই তাঁরা থেমেছেন অন্তরের কথার পরে। আরেক দলের মতে মোহর তিনটির উপরেই, আর পর্দাই সেই মোহর, তাই থামা হবে গিশাওয়াহর পরে। তাবারী জানান, গিশাওয়াহ মানে ঢাকনা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Many Hearts, One Hearing",
+          "bn": "অন্তর অনেক, শ্রবণ একটাই"
+        },
+        "p": [
+          {
+            "en": "Hearts and eyes are plural in the Arabic, qulub and absar, while hearing is singular, sam'. Al-Baghawi answers that sam' is a verbal noun, which is not put in the dual or the plural; the hearing of all of them is meant, just as the hearts are. Al-Qurtubi gives the same answer and a second: once the word is attached to a group, it is understood as the hearing of the whole group.",
+            "bn": "আরবিতে অন্তর আর চোখ এসেছে বহুবচনে, কুলূব আর আবসার। কিন্তু শোনার কথা এসেছে একবচনে, সাম'। বাগাভীর জবাব, সাম' হলো মাসদার, কাজের নাম, আর মাসদারের দ্বিবচন বা বহুবচন হয় না। বোঝানো হয়েছে তাদের সবার শ্রবণ, যেমন তাদের সবার অন্তর। কুরতুবী একই জবাব দিয়ে আরেকটা যোগ করেন: শব্দটি একটি দলের সঙ্গে জুড়ে গেলে বোঝা যায়, গোটা দলের শ্রবণের কথাই হচ্ছে।"
+          },
+          {
+            "en": "What does each of them lose? Al-Qurtubi goes through them and says that this is the sense of what Ibn 'Abbas, Ibn Mas'ud, Qatada and others said. The heart does not take in what Allah addresses to it or reflect on His signs. The hearing does not understand the Qur'an when it is recited, or the call to His oneness. The eyes are not led to look at His creation and its wonders. What is lost, in as-Sa'di's wording, is the hearing and looking that would have benefited them.",
+            "bn": "কে কী হারায়? কুরতুবী একে একে বলেন, আর জানান, ইবন আব্বাস, ইবন মাসউদ, কাতাদা ও অন্যদের কথার মর্ম এটাই। অন্তর আল্লাহর সম্বোধন ধরতে পারে না, তাঁর নিদর্শন নিয়ে ভাবেও না। কুরআন পড়া হলে বা তাওহীদের ডাক এলে কান তা বোঝে না। চোখ আল্লাহর সৃষ্টি আর তার বিস্ময়গুলো দেখার দিশা পায় না। সা'দীর কথায়, তারা হারায় সেই শোনা আর দেখা, যা তাদের কাজে আসত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Readings of the Seal",
+          "bn": "মোহরের নানা ব্যাখ্যা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari says that the interpreters differed over how to describe the seal. Mujahid said, as he had been told, that sins surround the heart from every side until they meet over it, and that this meeting is the seal; 83:14 tells how he showed it with his hand. At-Tabari himself rests on the hadith of the black spot, which at-Tirmidhi (3334) records and calls hasan sahih, and which is quoted at 83:14. When sins keep coming, he concludes, they close the heart, and then the seal comes to it from Allah: faith finds no way in, and disbelief no way out.",
+            "bn": "মোহরটা কেমন, তা নিয়ে ব্যাখ্যাকারদের মতভেদ আছে, জানান তাবারী। মুজাহিদ যেমন শুনেছিলেন তেমনই বলেন: গুনাহ চারদিক থেকে অন্তরকে ঘিরে ধরে, শেষে তার উপর এসে মিলে যায়, আর এই মিলে যাওয়াই মোহর। হাত দিয়ে তিনি কীভাবে তা দেখিয়েছিলেন, সে কথা আছে ৮৩:১৪ আয়াতের আলোচনায়। তাবারী নিজে ভর করেন কালো দাগের হাদীসের উপর। তিরমিযী (৩৩৩৪) তা বর্ণনা করে হাসান সহীহ বলেছেন, পুরো কথাটি আছে ৮৩:১৪ আয়াতের আলোচনাতেই। তাবারীর সিদ্ধান্ত, গুনাহের পর গুনাহ অন্তরকে বন্ধ করে দেয়, তখন আল্লাহর পক্ষ থেকে মোহর আসে। ঈমানের আর ঢোকার পথ থাকে না, কুফরেরও বেরোনোর পথ থাকে না।"
+          },
+          {
+            "en": "Others, whom at-Tabari does not name, took the words as a report of pride: Allah is telling us that they turned away from the truth they were called to, just as people say that a man is deaf to some talk when he refuses to hear it. At-Tabari replies that Allah Himself says that He sealed. The turning away, by that group's own account, is the disbeliever's act, so how could it be Allah's seal? Ibn Kathir repeats the reply and defends it.",
+            "bn": "আরেক দলের মত তাবারী নাম না নিয়ে আনেন। তাদের কাছে এ কথা অহংকারের খবর: যে সত্যের দিকে ডাকা হয়েছে, তা থেকে তারা মুখ ফিরিয়ে নিয়েছে, আল্লাহ সেটাই জানাচ্ছেন। যেমন কেউ কোনো কথা শুনতে না চাইলে লোকে বলে, সে এ কথায় কালা। তাবারীর জবাব, আল্লাহ বলেছেন মোহর তিনিই করেছেন। আর মুখ ফেরানো তো ওই দলের হিসাবেই কাফিরের নিজের কাজ, তা আল্লাহর মোহর হয় কীভাবে? ইবন কাসীর এ জবাব উদ্ধৃত করে তার পক্ষে দাঁড়ান।"
+          },
+          {
+            "en": "Al-Baghawi sets two more explanations side by side. Some said that Allah judged disbelief upon their hearts, because of what He knew of them from eternity; a group said that He placed a sign on their hearts by which the angels recognise them. Al-Qurtubi reports a further view, that the seal means naming them and declaring that they will not believe. He rejects it: to seal is to do something to the thing sealed, and here it is something Allah creates in the heart that keeps faith out. The difference touches Allah's act and human choice. This article reports it as given and takes no side.",
+            "bn": "বাগাভী পাশাপাশি আরও দুটি ব্যাখ্যা রাখেন। কেউ বলেছেন, তাদের সম্পর্কে আল্লাহর যে অনাদি জ্ঞান, তার ভিত্তিতে তিনি তাদের অন্তরের উপর কুফরের ফয়সালা দিয়েছেন। আরেক দল বলেছে, তিনি তাদের অন্তরে এমন এক চিহ্ন দিয়েছেন, যা দেখে ফেরেশতারা তাদের চিনতে পারে। কুরতুবী আরও একটি মত আনেন: মোহর মানে তাদের এই নাম দেওয়া আর জানিয়ে দেওয়া যে তারা ঈমান আনবে না। তিনি তা মানেন না। তাঁর কথা, মোহর করা মানে জিনিসটির উপর সত্যিই কিছু করা, আর এখানে তা এমন কিছু, যা আল্লাহ অন্তরে সৃষ্টি করেন আর যা ঈমানকে আটকে দেয়। এ মতভেদ আল্লাহর কাজ আর মানুষের ইচ্ছা নিয়ে। তাফসীরকারেরা যেভাবে বলেছেন, এ লেখা সেভাবেই তুলে ধরছে, কোনো পক্ষ নিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not an Excuse for Anyone",
+          "bn": "মোহর কারও অজুহাত নয়"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an asks it directly: if Allah Himself sealed their hearts, are they not helpless, and why punish them? It answers by reading the verse beside 83:14, where what they used to earn has rusted their hearts. By an arrogance they chose, they destroyed their own capacity for accepting the truth. Allah, it says, who creates every act, then produced that state in them, and so the sealing is ascribed to Him. Qatada gives the order in a line: Satan overpowered them when they obeyed him, so Allah sealed their hearts.",
+            "bn": "মাআরিফুল কুরআন প্রশ্নটা সরাসরি তোলে: আল্লাহ নিজেই যদি অন্তরে মোহর করে দেন, তবে তারা তো অসহায়, শাস্তি কেন? জবাবে আয়াতটিকে পড়া হয় ৮৩:১৪ আয়াতের পাশে, যেখানে তাদের নিজেদের কামাই অন্তরে মরিচা ধরিয়েছে। নিজেদের বেছে নেওয়া অহংকারে তারা সত্য গ্রহণের ক্ষমতাটাই নষ্ট করেছে। মাআরিফের ভাষায়, সব কাজের স্রষ্টা আল্লাহ, তিনিই তখন তাদের মধ্যে সেই অবস্থা সৃষ্টি করেছেন, তাই মোহরের কথা এসেছে তাঁর নামে। কাতাদা ক্রমটা এক লাইনে বলেন: তারা শয়তানের কথা মানল, শয়তান তাদের কাবু করল, ফলে আল্লাহ তাদের অন্তরে মোহর করে দিলেন।"
+          },
+          {
+            "en": "Ibn Kathir supports that order with two other verses: when they swerved, Allah made their hearts swerve (61:5), and We turn their hearts and eyes away, as they did not believe in it the first time (6:110). The seal, he says, is fitting recompense for persisting in falsehood, and just. Al-Qurtubi cites 4:155, where Allah seals hearts because of their disbelief, and argues the justice another way: what was withheld was a favour that was His to give, not a right that was due to them.",
+            "bn": "ইবন কাসীর এ ক্রমের পক্ষে আরও দুটি আয়াত আনেন: তারা যখন বেঁকে গেল, আল্লাহ তাদের অন্তর বাঁকিয়ে দিলেন (৬১:৫), আর আমি তাদের অন্তর ও চোখ ঘুরিয়ে দিই, যেমন তারা প্রথমবার এতে ঈমান আনেনি (৬:১১০)। তাঁর কথায়, বাতিলের উপর জেদ ধরে থাকার উপযুক্ত প্রতিদান এই মোহর, আর এটাই ইনসাফ। কুরতুবী আনেন ৪:১৫৫, যেখানে কুফরের কারণেই আল্লাহ অন্তরে মোহর করেন। ইনসাফের কথাটা তিনি বোঝান অন্যভাবে: তাদের যা দেওয়া হয়নি তা ছিল আল্লাহর অনুগ্রহ, তাদের কোনো পাওনা হক নয়।"
+          },
+          {
+            "en": "At-Tabari adds a point from how the verse ends. Allah sealed the hearts and the hearing of a class of people, yet He did not lift His commands from them or excuse their disobedience. A great punishment is theirs. The commentators explain the seal in different ways, but none of those read here turns it into an excuse. Nobody can say of himself: my heart is sealed, so nothing is asked of me.",
+            "bn": "আয়াতের শেষটুকু থেকে তাবারী আরেকটি কথা বের করেন। আল্লাহ জানাচ্ছেন, এক শ্রেণির মানুষের অন্তর আর কানে তিনি মোহর করে দিয়েছেন। তবু তাদের উপর থেকে হুকুম তুলে নেননি, নাফরমানির কোনো ওজরও মানেননি। তাদের জন্য আছে বড় আযাব। মোহরের ব্যাখ্যা তাফসীরকারেরা নানাভাবে দেন, কিন্তু এখানে পড়া কোনো তাফসীর একে অজুহাত বানায় না। তাই কেউ নিজের বেলায় বলতে পারে না: আমার অন্তরে মোহর পড়ে গেছে, আমার কাছে আর কিছু চাওয়ার নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Penalty Now and Later",
+          "bn": "আগাম শাস্তি, পরের শাস্তি"
+        },
+        "p": [
+          {
+            "en": "Wa lahum 'adhabun 'azim: and for them is a great punishment. As-Sa'di counts two penalties in the verse: the doors of faith are shut now, and the Fire, with the lasting anger of the Almighty, comes later. Ma'arif al-Qur'an dwells on the first: sometimes the punishment of a sin is that the help to mend oneself is withdrawn, until a person no longer even senses wrong. It cites certain elders: an evil deed is punished by the evil deed that comes after it.",
+            "bn": "ওয়া লাহুম আযাবুন আযীম: আর তাদের জন্য আছে বড় আযাব। সা'দী এ আয়াতে দুটি শাস্তি দেখেন। ঈমানের দরজা বন্ধ হয়ে যাওয়া হলো আগাম শাস্তি, আর জাহান্নামের আগুন ও মহাপরাক্রমশালীর স্থায়ী অসন্তোষ হলো পরেরটি। মাআরিফুল কুরআন প্রথমটি নিয়ে কথা বাড়ায়। কখনো গুনাহের সাজা এটাই যে নিজেকে শুধরানোর তাওফীক তুলে নেওয়া হয়, শেষে মন্দকে মন্দ বলে টেরও পাওয়া যায় না। কিছু বুযুর্গের কথাও সেখানে আছে: মন্দ কাজের শাস্তি আসে তার পরের মন্দ কাজ হয়ে।"
+          },
+          {
+            "en": "Al-Baghawi places the great punishment in the Hereafter. The word itself, he quotes al-Khalil as saying, means what holds a person back from what he wants, and sweet water is called 'adhb because it holds thirst back. Al-Qurtubi derives it from confining and preventing: whoever is punished is cut off from every good that suits the body. The verse opens with hearts closed to good and ends with people kept from it.",
+            "bn": "বাগাভীর মতে বড় আযাবটা আখিরাতে। শব্দটির অর্থ নিয়ে তিনি খলীলের কথা তুলে দেন: আযাব তা-ই, যা মানুষকে তার চাওয়া থেকে আটকে রাখে। মিঠা পানিকে আরবিতে আযব বলে, কারণ তা তৃষ্ণা আটকায়। কুরতুবীও শব্দটির গোড়ায় দেখেন আটকানো আর বাধা দেওয়া: যে শাস্তি পায়, শরীরের উপযোগী সব কল্যাণ থেকে তাকে আটকে রাখা হয়। আয়াত শুরু হয়েছিল কল্যাণের দিকে বন্ধ অন্তর দিয়ে, শেষ হয় কল্যাণ থেকে আটকে রাখা মানুষ দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Seal Nobody Else Can See",
+          "bn": "যে মোহর কেউ দেখে না"
+        },
+        "p": [
+          {
+            "en": "Whose hearts are these? At-Tabari takes them to be certain learned men of the Jews who denied the Prophet ﷺ while knowing that he was truthful, a view he carries from Ibn 'Abbas (RA). Ar-Rabi' ibn Anas said they were the leaders killed at Badr, and that of the leaders only two entered Islam. Al-Qurtubi says they are those whom Allah already knew would not believe: from the disbelievers of Quraysh, or the hypocrites, or the Jews, or all of these, and he calls the last more correct because it is general.",
+            "bn": "এরা কারা? তাবারীর মতে, ইহুদিদের কিছু আলেম, যারা নবী ﷺ-কে সত্যবাদী জেনেও অস্বীকার করেছিল। এ মত তিনি ইবন আব্বাস (রাঃ) থেকে আনেন। রবী ইবন আনাস বলেছেন, এরা বদরে নিহত নেতারা, আর নেতাদের মধ্যে ইসলামে এসেছিলেন মাত্র দুজন। কুরতুবী বলেন, এরা তারাই, যাদের ব্যাপারে আল্লাহ আগে থেকেই জানতেন যে তারা ঈমান আনবে না। তারা কুরাইশের কাফির, নাকি মুনাফিক, নাকি ইহুদি, নাকি এদের সবাই, সব মতই তিনি আনেন। শেষ মতটিকেই তিনি বেশি সঠিক বলেন, কারণ তা ব্যাপক।"
+          },
+          {
+            "en": "So, plainly: the verse speaks of people whose hearts Allah knows, and of whom He Himself has told us. It licenses nothing against any living person or community, of any faith, and it gives nobody the right to say that a neighbour, a relative or a stranger has a sealed heart. On 2:6 and this verse, Ma'arif al-Qur'an notes that no verse of the Qur'an tells the Prophet ﷺ to stop calling even such people, and that whoever calls others to good is rewarded even when it does not work.",
+            "bn": "তাই সোজা কথা: এ আয়াত এমন মানুষের কথা বলে, যাদের অন্তরের খবর আল্লাহ জানেন আর যাদের কথা তিনি নিজেই জানিয়েছেন। আজকের কোনো জীবিত মানুষ বা কোনো জনগোষ্ঠীর বিরুদ্ধে, সে যে ধর্মেরই হোক, কিছু করার অনুমতি এ আয়াত দেয় না। প্রতিবেশী, আত্মীয় বা অচেনা কারও অন্তরে মোহর পড়েছে, এমন কথা বলার অধিকারও কাউকে দেয় না। ২:৬ আর এ আয়াতের আলোচনায় মাআরিফুল কুরআন জানায়, এমন লোকদেরও দাওয়াত দেওয়া বন্ধ করতে নবী ﷺ-কে কুরআনের কোনো আয়াত বলেনি। আর যে মানুষকে ভালোর দিকে ডাকে, ফল না এলেও সে সওয়াব পায়।"
+          },
+          {
+            "en": "At-Tabari leaves one phrase worth keeping. Faith does not reach a heart that Allah has sealed, he writes, except after He breaks His seal and unties its bond. He says it to complete the picture of the sealed container, and promises nothing about the people of this verse. But it tells the reader in whose hand the opening lies, and so whom to ask, for himself and for others.",
+            "bn": "তাবারীর একটি কথা মনে রাখার মতো। আল্লাহ যে অন্তরে মোহর করেছেন, তিনি লেখেন, ঈমান সেখানে পৌঁছায় না, যতক্ষণ না আল্লাহ নিজেই সেই মোহর ভাঙেন আর তার বাঁধন খোলেন। কথাটা তিনি বলেছেন মোহর করা পাত্রের ছবিটা পুরো করতে, এ আয়াতের লোকদের ব্যাপারে কোনো আশ্বাস দিতে নয়। তবু পাঠক এখান থেকে জেনে যায়, খোলাটা কার হাতে। তাই নিজের জন্য আর অন্যদের জন্য কার কাছে চাইতে হবে, সেটাও জানা হয়ে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Piece of Flesh",
+          "bn": "এক টুকরা গোশত"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi brings a sound hadith into his comment here. Sahih al-Bukhari (52) records from an-Nu'man ibn Bashir (RA) that the Prophet ﷺ closed a longer saying about the lawful and the unlawful with these words: 'Beware! There is a piece of flesh in the body if it becomes good (reformed) the whole body becomes good but if it gets spoilt the whole body gets spoilt and that is the heart.' An earlier part of the same hadith is quoted at 88:4.",
+            "bn": "এ আয়াতের আলোচনায় কুরতুবী একটি সহীহ হাদীস আনেন। সহীহ বুখারীতে (৫২) নুমান ইবন বশীর (রাঃ) থেকে বর্ণিত, হালাল আর হারাম নিয়ে দীর্ঘ এক কথার শেষে নবী ﷺ বলেছেন: “জেনে রাখো, শরীরে এক টুকরা গোশত আছে। তা ঠিক থাকলে পুরো শরীর ঠিক থাকে, আর তা নষ্ট হলে পুরো শরীর নষ্ট হয়ে যায়। জেনে রাখো, তা হলো অন্তর।” (আমাদের অনুবাদ) একই হাদীসের আগের একটি অংশ আছে ৮৮:৪ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Al-Qurtubi sets it beside Mujahid's closing hand and finds in both together a proof that the seal is real. He also brings Hudhayfa's narration in Sahih Muslim (144), about trials offered to hearts in succession; 26:200 quotes its opening. None of this helps a reader measure another person's heart. It sends him back to his own, where a mark may still be small enough to wipe away.",
+            "bn": "কুরতুবী হাদীসটিকে রাখেন মুজাহিদের গুটিয়ে আনা হাতের পাশে, আর দুটো মিলিয়ে দলিল পান যে মোহরটা বাস্তব। সহীহ মুসলিম (১৪৪) থেকে তিনি হুযায়ফা (রাঃ)-এর বর্ণনাও আনেন: ফিতনা একটার পর একটা অন্তরের সামনে আসতে থাকে। তার শুরুর অংশ আছে ২৬:২০০ আয়াতের আলোচনায়। এসবের কিছুই অন্যের অন্তর মাপার কাজে লাগে না। পাঠককে তা ফিরিয়ে আনে নিজের অন্তরের কাছে, যেখানে দাগটা হয়তো এখনো মুছে ফেলার মতো ছোট।"
+          },
+          {
+            "en": "Think of one sin that has stopped troubling you, since Ma'arif al-Qur'an warns of exactly that loss of feeling, and repent of it today. When the Qur'an is recited, listen as the person being addressed. And ask in the words of 3:8: our Lord, do not let our hearts swerve after You have guided us. The fear of a sealed heart is best kept for one's own.",
+            "bn": "এমন একটি গুনাহের কথা ভাবুন, যা এখন আর মনে খোঁচা দেয় না। মাআরিফুল কুরআন ঠিক এই অনুভূতি হারানোর ব্যাপারেই সতর্ক করে। আজই তা থেকে তওবা করুন। কুরআন পড়া হলে এমনভাবে শুনুন, যেন কথাটা আপনাকেই বলা হচ্ছে। আর ৩:৮ আয়াতের ভাষায় চান: হে আমাদের রব, আপনি আমাদের হিদায়াত দেওয়ার পর আমাদের অন্তরকে বাঁকা হতে দেবেন না। অন্তরে মোহর পড়ার ভয়টা নিজের জন্যই রাখা ভালো।"
+          }
+        ]
+      }
+    ]
+  },
   "2:8-10": {
     "sections": [
       {
