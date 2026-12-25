@@ -2211,6 +2211,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "55:31": {
+    "sections": [
+      {
+        "h": {
+          "en": "We Shall Attend to You",
+          "bn": "এবার মন তোমাদের দিকে"
+        },
+        "p": [
+          {
+            "en": "Sa-nafrughu lakum ayyuha th-thaqalan: We shall attend to you, O two weighty kinds. The verse is four words in the Arabic, and this time the four words are not the refrain. The refrain stands on either side of it, at 55:30 and 55:32. In between, Allah speaks to jinn and mankind directly and tells them what lies ahead. At-Tabari and al-Qurtubi both call the verse a wa'id, a warning, and both add the word threat.",
+            "bn": "সানাফরুগু লাকুম আইয়ুহাস সাকালান: হে দুই ভারী জাতি, আমি তোমাদের দিকে মন দেব। আরবিতে আয়াতে চারটি শব্দ, তবে এ চার শব্দ সূরার সেই ফিরে ফিরে আসা প্রশ্ন নয়। প্রশ্নটি আছে এর দুই পাশে, ৫৫:৩০ ও ৫৫:৩২ আয়াতে। মাঝখানে আল্লাহ জিন ও মানুষকে সরাসরি ডেকে জানিয়ে দিচ্ছেন সামনে কী আসছে। তাবারী ও কুরতুবী দুজনেই আয়াতটিকে বলেন ওয়াঈদ, অর্থাৎ সতর্কবাণী, আর দুজনেই এর সঙ্গে হুমকি শব্দটিও জুড়ে দেন।"
+          },
+          {
+            "en": "Just before, at 55:29, everyone in the heavens and the earth asks of Him, and every day He is about some affair. There the creatures are spoken about; here they are spoken to. The dare of 55:33 and the flame of 55:35 follow, and each has its own article. This page stays with two words: the verb nafrughu, which raises a question the commentators take care to settle, and the name ath-thaqalan, for which they offer several reasons.",
+            "bn": "একটু আগে, ৫৫:২৯ আয়াতে, আসমান ও জমিনের সবাই তাঁর কাছে চায়, আর প্রতিদিন তিনি কোনো না কোনো কাজে আছেন। সেখানে কথা সৃষ্টিকে নিয়ে, এখানে কথা সৃষ্টির সঙ্গে। এরপর আসবে ৫৫:৩৩ আয়াতের চ্যালেঞ্জ আর ৫৫:৩৫ আয়াতের আগুনের শিখা, সেগুলোর আলাদা প্রবন্ধ আছে। এ পাতা থাকবে দুটি শব্দ নিয়ে। একটি নাফরুগু ক্রিয়া, যা নিয়ে ওঠা একটা প্রশ্ন তাফসীরকারেরা যত্ন করে মিটিয়ে দেন। অন্যটি আস-সাকালান নামটি, যার কয়েকটি কারণ তাঁরা দেখান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing Keeps Him Busy",
+          "bn": "কোনো কাজ তাঁকে আটকায় না"
+        },
+        "p": [
+          {
+            "en": "The verb belongs with faragh, being free of an occupation. Al-Qurtubi opens with its everyday use: I finished with the work, I made myself free for such a thing. Ma'arif al-Qur'an spells out what the word would tell us about a person: that something had been occupying him, and that he is now free of it. Neither, it says at once, applies to Allah, who is above both. Nothing occupies Him from attending to anything else, and He does not become free as human beings do.",
+            "bn": "ক্রিয়াটির সম্পর্ক ফারাগ শব্দের সঙ্গে, যার মানে কাজ থেকে অবসর পাওয়া। কুরতুবী শুরু করেন রোজকার ব্যবহার দিয়ে: কাজটা শেষ করে অবসর পেলাম, অমুক কাজের জন্য নিজেকে খালি করলাম। মানুষের বেলায় শব্দটা কী বোঝায়, মাআরিফুল কুরআন তা খুলে বলে: এতক্ষণ সে কিছু একটা নিয়ে ব্যস্ত ছিল, এখন তা থেকে মুক্ত। সঙ্গে সঙ্গেই সে জানিয়ে দেয়, এর কোনোটাই আল্লাহর বেলায় খাটে না, তিনি দুটোরই ঊর্ধ্বে। কোনো কিছু তাঁকে অন্য কিছু থেকে ব্যস্ত রাখে না, আর মানুষের মতো তিনি অবসরও পান না।"
+          },
+          {
+            "en": "None of the commentaries read here says otherwise. The report from Ibn 'Abbas (RA), through 'Ali ibn Abi Talha, in at-Tabari and Ibn Kathir, calls the verse a warning from Allah to the servants and adds that no occupation holds Allah. Al-Baghawi writes that freedom after work is not what is meant, since no affair distracts Allah from another. Al-Qurtubi says He has no work from which to become free. Ibn Kathir quotes al-Bukhari: nothing occupies Him from anything else. Whatever the verb means here, then, it does not mean that He was busy before.",
+            "bn": "এখানে পড়া কোনো তাফসীরই এর উল্টো কিছু বলে না। আলী ইবন আবি তালহার সূত্রে ইবন আব্বাস (রাঃ)-এর যে বর্ণনা তাবারী ও ইবন কাসীর আনেন, তাতে আয়াতটি বান্দাদের জন্য আল্লাহর সতর্কবাণী, আর আল্লাহর এমন কোনো ব্যস্ততা নেই যা তাঁকে ধরে রাখে। বাগাভী লেখেন, কাজ সেরে অবসর পাওয়া এখানে উদ্দেশ্য নয়, কারণ এক কাজ আল্লাহকে আরেক কাজ থেকে সরিয়ে রাখে না। কুরতুবী বলেন, তাঁর এমন কোনো কাজ নেই যা থেকে তাঁকে অবসর পেতে হবে। ইবন কাসীর বুখারীর কথা আনেন: কোনো কিছুই তাঁকে অন্য কিছু থেকে ব্যস্ত রাখে না। তাহলে ক্রিয়াটির মানে এখানে যা-ই হোক, তিনি আগে ব্যস্ত ছিলেন, এমন মানে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "I Will Find Time for You",
+          "bn": "তোমার ব্যাপারটা দেখছি"
+        },
+        "p": [
+          {
+            "en": "What does it mean, then? The first answer is an idiom. At-Tabari compares it to the words of a man threatening another, when no work keeps him from the punishment: la-atafarraghanna laka, I will surely make time for you. The sense, he says, is: I will be in earnest about your case and punish you. Ibn Kathir's text calls the expression well known in the speech of the Arabs, said by someone who has nothing to occupy him, and explains it as: I will surely seize you while you are off your guard.",
+            "bn": "তাহলে মানেটা কী? প্রথম জবাব, এটা আরবি বাগধারা। তাবারী তুলনা দেন এমন একজনের সঙ্গে, যে আরেকজনকে হুমকি দিচ্ছে, অথচ শাস্তি দিতে তাকে বাধা দেওয়ার মতো কোনো কাজ তার হাতে নেই। সে বলে, লাআতাফাররাগান্না লাকা, তোমার জন্য আমি সময় বের করবই। তাবারীর ভাষায় এর মানে: তোমার ব্যাপারে আমি এবার পুরোদমে লাগব, তোমাকে শাস্তি দেব। ইবন কাসীরের পাঠে আছে, আরবদের কথায় এ বাক্য পরিচিত। হাতে কোনো কাজ নেই, এমন লোকও এটা বলে, আর বোঝায়: তোমার অসতর্ক মুহূর্তেই তোমাকে ধরব।"
+          },
+          {
+            "en": "Ibn 'Abbas and ad-Dahhak are the names given for this reading; ad-Dahhak's comment is the single word wa'id. At-Tabari adds another usage. People say to someone who had no work at all, you have freed yourself for me, meaning: you have taken this up and turned to it. So too the verse: We shall call you to account and take up your case, O mankind and jinn. Two short glosses sit beside his. Ibn Jurayj has: We shall give judgement for you. Al-Bukhari, in Ibn Kathir's Arabic, has: We shall call you to account.",
+            "bn": "এ ব্যাখ্যার সঙ্গে নাম আসে ইবন আব্বাস ও দাহহাকের। দাহহাকের মন্তব্য একটিমাত্র শব্দ, ওয়াঈদ। তাবারী আরেকটা ব্যবহারও দেখান। যার হাতে আদৌ কোনো কাজ ছিল না, তাকেও লোকে বলে, তুমি দেখি আমার জন্য অবসর নিয়েছ। মানে, তুমি কাজটা ধরেছ, এদিকে মন দিয়েছ। আয়াতটিও তেমন: হে মানুষ ও জিন, আমি তোমাদের হিসাব নেব, তোমাদের ব্যাপার হাতে নেব। এর পাশে আছে দুটি ছোট ব্যাখ্যা। ইবন জুরাইজ বলেন, আমি তোমাদের ফয়সালা করে দেব। আর ইবন কাসীরের আরবি পাঠে বুখারীর কথা, আমি তোমাদের হিসাব নেব।"
+          },
+          {
+            "en": "Qatada's words stand a little apart. On reciting the verse he said: dana mina llahi faraghun li-khalqih, a faragh from Allah for His creation has drawn near. At-Tabari and Ibn Kathir both report the saying, and neither unpacks it. It keeps the verse's own root and adds nearness. Whoever hears it is told that what the verse announces is on its way, and is left to think about how close it may be.",
+            "bn": "কাতাদার কথাটা একটু আলাদা। আয়াতটি তিলাওয়াত করে তিনি বলেছিলেন, দানা মিনাল্লাহি ফারাগুন লিখালকিহ: আল্লাহর পক্ষ থেকে তাঁর সৃষ্টির জন্য এক ফারাগ কাছে এসে গেছে। তাবারী ও ইবন কাসীর দুজনেই কথাটা এনেছেন, কেউই ভেঙে বোঝাননি। আয়াতের মূল শব্দটা এতে থেকে গেছে, যোগ হয়েছে শুধু কাছে আসার কথা। যে শোনে সে জানতে পারে, আয়াতে যা বলা হচ্ছে তা আসছে। কত কাছে এসে গেছে, সে ভাবনা তার উপরেই থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Left Alone, Then Turned To",
+          "bn": "অবকাশের পর হিসাবের পালা"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi passes on a second view, from others he does not name: We shall turn to you after leaving you and granting you time, and take up your case. Al-Qurtubi comes close to it through the dictionary. Faragha, he says, can mean qasada, to make for something, so the sense is: We shall turn to repaying you, or to reckoning with you. He names al-Qutabi and al-Kisa'i among those who chose this. For him too it is a warning, like a man's threat: then I will make time for you.",
+            "bn": "বাগাভী দ্বিতীয় একটি মত আনেন, যাঁদের মত তাঁদের নাম না নিয়ে: তোমাদের ছেড়ে রেখে, সময় দিয়ে, তারপর আমি তোমাদের দিকে ফিরব, তোমাদের ব্যাপার হাতে নেব। কুরতুবী এর কাছাকাছি পৌঁছান শব্দের অর্থ ধরে। তিনি বলেন, ফারাগা কখনো কাসাদা অর্থেও আসে, অর্থাৎ কোনো কিছুর দিকে এগোনো। তখন মানে দাঁড়ায়: আমি তোমাদের প্রতিদান দেওয়ার দিকে, কিংবা হিসাব নেওয়ার দিকে ফিরব। যাঁরা এ অর্থ বেছে নিয়েছেন, তাঁদের মধ্যে তিনি কুতাবী ও কিসাঈর নাম নেন। তাঁর কাছেও এটা সতর্কবাণী, যেমন কেউ হুমকি দিয়ে বলে, দাঁড়াও, তোমার জন্য সময় বের করছি।"
+          },
+          {
+            "en": "A third view hears the verb as finishing something. Allah gave a promise to those who are mindful of Him and a threat to the wicked; then He said, in effect: We shall complete for you what We promised you, and bring each to it. Al-Qurtubi gives this from al-Hasan, Muqatil and Ibn Zayd. Al-Baghawi names the first two, and ends: so that is completed and finished with. At-Tabari closes his comment by allowing something like it as a possible sense, naming both the reward and the punishment that were promised.",
+            "bn": "তৃতীয় মতে ক্রিয়াটির মানে কোনো কিছু শেষ করা। যারা আল্লাহকে ভয় করে চলে তাদের তিনি প্রতিশ্রুতি দিয়েছেন, আর পাপাচারীদের দিয়েছেন শাস্তির হুঁশিয়ারি। তারপর যেন বলছেন: তোমাদের যা বলেছিলাম তা পুরো করব, প্রত্যেককে তার পাওনায় পৌঁছে দেব। কুরতুবী এ মত আনেন হাসান, মুকাতিল ও ইবন যায়দ থেকে। বাগাভী প্রথম দুজনের নাম নেন, আর শেষে বলেন, এভাবে ব্যাপারটা পূর্ণ হবে, শেষ হবে। তাবারীও মন্তব্যের শেষে এর কাছাকাছি একটা অর্থকে সম্ভব বলে মেনে নেন, আর সেখানে প্রতিশ্রুত পুরস্কার ও শাস্তি দুটোরই উল্লেখ করেন।"
+          },
+          {
+            "en": "These are not the same reading. One hears a threat in the form people use, one a turning after a time of being left alone, and one the completion of what was already promised. This page does not choose between them. Ma'arif al-Qur'an calls the verb a metaphor, of the kind used to show that a matter has someone's full attention; that description is its own, and is passed on here as its own. What waits at the end of each reading is the same: a reckoning, and what follows from it.",
+            "bn": "তিনটি ব্যাখ্যা এক নয়। একটিতে শোনা যায় মানুষের চেনা ভাষায় হুমকি, একটিতে কিছুকাল ছেড়ে রাখার পর ফিরে তাকানো, আরেকটিতে আগের প্রতিশ্রুতি পূর্ণ হওয়া। এ পাতা কোনোটিকে বেছে নিচ্ছে না। মাআরিফুল কুরআন ক্রিয়াটিকে বলে রূপক, যেমন কথা দিয়ে মানুষ বোঝায় যে কোনো ব্যাপারে তার পুরো মনোযোগ আছে। এ বর্ণনা মাআরিফের নিজের, এখানে তার কথা হিসেবেই তুলে ধরা হলো। তবে প্রতিটি ব্যাখ্যার শেষে অপেক্ষা করছে একই জিনিস: হিসাব, আর হিসাবের ফল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Punishment and Reward Together",
+          "bn": "শাস্তির পাশে পুরস্কারও"
+        },
+        "p": [
+          {
+            "en": "The warning has two ends. At-Tabari's paraphrase finishes with both: so We punish the people of disobedience and reward the people of obedience. The Muyassar closes on the same pair, after explaining the verb as attending to your reckoning and to your recompense for the deeds you did in the world. As-Sa'di, who takes this verse together with its refrain, has one line to the same effect about reckoning and recompense. None of the three keeps the verse for the guilty alone.",
+            "bn": "সতর্কবাণীটির দুটি দিক আছে। তাবারী নিজের ভাষায় আয়াতটি বুঝিয়ে শেষ করেন দুটো দিয়েই: তাই আমি নাফরমানদের শাস্তি দেব, আর অনুগতদের পুরস্কার দেব। মুয়াসসারও থামে এই জোড়াতেই। তার আগে সে ক্রিয়াটির মানে করে, দুনিয়ায় তোমরা যা করেছ তার হিসাব ও প্রতিদানের দিকে মন দেওয়া। সা'দী এ আয়াত আর তার পরের প্রশ্নটিকে একসঙ্গে ধরেছেন। হিসাব ও প্রতিদান নিয়ে তাঁরও একটি লাইন, কথা একই। তিনজনের কেউই আয়াতটিকে শুধু অপরাধীদের জন্য তুলে রাখেননি।"
+          },
+          {
+            "en": "At 55:32 the refrain asks its question again, and at-Tabari fits his gloss to the place. The favours he has in view there are Allah's reward for those who obey Him and His punishment of those who disobey Him. Why a warning can be counted a favour is told in the articles on 55:37 and 55:41. For 55:31 something smaller is enough. A person who did right when nobody noticed is hearing the same sentence as the one who did wrong, and for that person it is good news.",
+            "bn": "৫৫:৩২ আয়াতে প্রশ্নটি আবার ফিরে আসে, আর তাবারী তাঁর ব্যাখ্যা মিলিয়ে নেন জায়গাটার সঙ্গে। সেখানে নিয়ামত বলতে তিনি ধরেন অনুগতদের জন্য আল্লাহর পুরস্কার, আর নাফরমানদের জন্য তাঁর শাস্তি। সতর্কবাণী কীভাবে নিয়ামত হয়, সে আলোচনা আছে ৫৫:৩৭ ও ৫৫:৪১ আয়াতের প্রবন্ধে। ৫৫:৩১ আয়াতের জন্য ছোট একটা কথাই যথেষ্ট। কেউ দেখেনি, তবু যে ঠিক কাজটা করেছে, সেও শুনছে একই বাক্য, যা শুনছে অন্যায়কারী। আর তার জন্য এটা সুখবর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Day the Asking Ends",
+          "bn": "চাওয়ার পালা যেদিন ফুরোবে"
+        },
+        "p": [
+          {
+            "en": "Why this verb, of all the words for judging? Al-Baghawi, after the view of Ibn 'Abbas and ad-Dahhak, remarks that speaking of faragh sits well here because sha'n, an affair, has just been mentioned, at 55:29. Every day He is about some affair; now He says He will attend to you. The earlier word prepares the ear for the later. What those daily affairs are is told in the article on 55:30 and is not repeated here.",
+            "bn": "বিচার বোঝানোর এত শব্দ থাকতে এ ক্রিয়াটি কেন? ইবন আব্বাস ও দাহহাকের মত আনার পর বাগাভী বলেন, ফারাগের কথা এখানে মানিয়ে গেছে, কারণ একটু আগেই, ৫৫:২৯ আয়াতে, শা'ন অর্থাৎ কাজের কথা এসেছে। প্রতিদিন তিনি কোনো না কোনো কাজে আছেন, আর এখন বলছেন, তোমাদের দিকে মন দেবেন। আগের শব্দটা কানকে পরের শব্দের জন্য তৈরি করে রাখে। প্রতিদিনের সেই কাজগুলো কী, তা আছে ৫৫:৩০ আয়াতের প্রবন্ধে, এখানে আর বলা হলো না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, citing Ruh, takes the link further. In 55:29 those on earth ask for provision, health, forgiveness and Paradise, and those in the heavens need His mercy. On the Day of Judgement, it says, all petitions, their acceptance and the acting on them will come to an end. One thing remains, the taking account of deeds and passing judgement with absolute justice. Read this way, 55:31 also tells the listener what time it is now. The asking of 55:29 has not ended yet.",
+            "bn": "মাআরিফুল কুরআন রূহ-এর বরাতে যোগসূত্রটাকে আরও এগিয়ে নেয়। ৫৫:২৯ আয়াতে পৃথিবীর বাসিন্দারা চায় রিযিক, সুস্থতা, মাফ আর জান্নাত, আর আসমানের বাসিন্দাদের দরকার তাঁর রহমত। সে বলে, বিচারের দিনে সব আবেদন, আবেদন কবুল হওয়া আর সে অনুযায়ী দেওয়া, সবই শেষ হয়ে যাবে। থাকবে শুধু একটি কাজ: আমলের হিসাব নেওয়া আর পূর্ণ ইনসাফের সঙ্গে ফয়সালা করা। এভাবে পড়লে ৫৫:৩১ শ্রোতাকে এটাও বলে দেয় যে এখন কোন সময় চলছে। ৫৫:২৯ আয়াতের সেই চাওয়া এখনো শেষ হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "We Shall, or He Shall",
+          "bn": "আমি, নাকি তিনি"
+        },
+        "p": [
+          {
+            "en": "Reciters differ on the opening letter. At-Tabari reports that most readers of Madina and Basra and some Makkans read sa-nafrughu with nun, We shall attend, while most readers of Kufa read sa-yafrughu with ya, He shall attend. Al-Baghawi and al-Qurtubi name Hamza and al-Kisa'i for the ya. Its reason is the run of the passage: 55:29 says they ask Him, not they ask Us, so one statement about Him follows another. Al-Baghawi adds two earlier examples, 55:24 and 55:27.",
+            "bn": "প্রথম অক্ষরটি নিয়ে কারিদের পাঠে ভিন্নতা আছে। তাবারী জানান, মদীনা ও বসরার অধিকাংশ কারি আর মক্কার কেউ কেউ পড়েন নূন দিয়ে, সানাফরুগু, আমি মন দেব। কুফার অধিকাংশ কারি পড়েন ইয়া দিয়ে, সাইয়াফরুগু, তিনি মন দেবেন। ইয়া দিয়ে পড়ার ক্ষেত্রে বাগাভী ও কুরতুবী হামযা ও কিসাঈর নাম নেন। এর কারণ আগের কথার ধারা। ৫৫:২৯ আয়াতে আছে তারা তাঁর কাছে চায়, আমার কাছে চায় বলা হয়নি। তাই তাঁর সম্পর্কে একটি কথার পরে আসে আরেকটি কথা। বাগাভী আগের আরও দুটি উদাহরণ দেন, ৫৫:২৪ ও ৫৫:২৭।"
+          },
+          {
+            "en": "At-Tabari does not rank them. Both, he says, are well-known readings, close in meaning, and whoever recites with either is right. A reader may still notice what each brings out, though this is a reader's remark and not the commentators'. With ya, the passage goes on describing Him whom all creatures ask. With nun, the description gives way and He speaks for Himself.",
+            "bn": "তাবারী কোনোটিকে এগিয়ে রাখেন না। তিনি বলেন, দুটিই পরিচিত পাঠ, অর্থও কাছাকাছি, আর যে যেটিতেই পড়ুক, ঠিকই পড়ে। তবু কোন পাঠে কী ফুটে ওঠে, পাঠক তা খেয়াল করতে পারেন। এটুকু পাঠকের ভাবনা, তাফসীরকারদের কথা নয়। ইয়া দিয়ে পড়লে সেই সত্তার বর্ণনাই চলতে থাকে, যাঁর কাছে সবাই চায়। নূন দিয়ে পড়লে বর্ণনা থেমে যায়, আর তিনি নিজেই কথা বলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why They Are Called Weighty",
+          "bn": "নামটা কেন ভারী"
+        },
+        "p": [
+          {
+            "en": "Ath-thaqalan is the dual of thaqal, a load or weight, and it means the jinn and mankind. Ibn Kathir supports this from hadith, where the word names the two kinds who do not hear a certain sound. It is used so in Sahih al-Bukhari (1338), in Anas's narration of the questioning in the grave, and the published English there has human beings and jinns. The scene is told in the article on 14:27, from the parallel narration in the same collection (1374). It is mentioned here for the meaning of the word only.",
+            "bn": "আস-সাকালান হলো সাকাল শব্দের দ্বিবচন, সাকাল মানে বোঝা বা ভার। এখানে উদ্দেশ্য জিন ও মানুষ। ইবন কাসীর এর পক্ষে হাদীস থেকে প্রমাণ দেন, যেখানে শব্দটি এসেছে সেই দুই জাতির নাম হিসেবে যারা একটা বিশেষ আওয়াজ শুনতে পায় না। সহীহ বুখারীতে (১৩৩৮) কবরের প্রশ্ন নিয়ে আনাস (রাঃ)-এর বর্ণনায় শব্দটি এভাবেই আছে, আর প্রকাশিত ইংরেজি অনুবাদে সেখানে লেখা মানুষ ও জিন। দৃশ্যটি বলা আছে ১৪:২৭ আয়াতের প্রবন্ধে, একই সংকলনের কাছাকাছি আরেকটি বর্ণনা (১৩৭৪) থেকে। এখানে তার উল্লেখ শুধু শব্দের অর্থ বোঝাতে।"
+          },
+          {
+            "en": "Why that name? Al-Qurtubi first says that their affair is great beside all else on the earth, because they are charged with duties. Next comes the reason al-Baghawi gives first: they are a weight upon the earth, alive and dead, as in 99:2, a thread followed in the article on 99:1. Some scholars of meanings, quoted by both, call anything of worth that people compete for a thaqal; al-Qurtubi's example is the ostrich egg, whose finder is glad of it. Ma'arif stands near this: the weightiest and most valuable beings on earth.",
+            "bn": "এমন নাম কেন? কুরতুবীর প্রথম কথা, পৃথিবীর আর সবকিছুর তুলনায় এ দুইয়ের ব্যাপার অনেক বড়, কারণ তাদের উপর দায়িত্ব দেওয়া হয়েছে। এরপর যে কারণটি আসে, বাগাভী সেটিই আনেন সবার আগে: জীবিত হোক বা মৃত, তারা পৃথিবীর উপর ভার, যেমন আছে ৯৯:২ আয়াতে। সে আলোচনা ৯৯:১ আয়াতের প্রবন্ধে। দুজনেই আবার অর্থবিশারদদের কারও কারও কথা আনেন: যে দামি জিনিস পেতে মানুষ প্রতিযোগিতা করে, সেটাই সাকাল। কুরতুবীর উদাহরণ উটপাখির ডিম, যা পেলে মানুষ খুশি হয়। মাআরিফ এর কাছাকাছি: পৃথিবীর সবচেয়ে ওজনদার ও মূল্যবান সৃষ্টি তারাই।"
+          },
+          {
+            "en": "Ja'far as-Sadiq's reason, carried by both al-Baghawi and al-Qurtubi, turns inward: the two are weighed down by sins. So the one name has been heard as rank, as pressure on the ground, as worth and as burden, and neither commentator argues for one against the rest. Al-Qurtubi also notices the grammar. Lakum, for you, is plural while ath-thaqalan is dual, because these are two groups and each of them is a multitude. He points to the plural verb of 55:33 for the same thing.",
+            "bn": "জাফর আস-সাদিকের কারণটি বাগাভী ও কুরতুবী দুজনেই এনেছেন, আর সেটি তাকায় ভেতরের দিকে: এ দুই জাতি গুনাহের ভারে নুয়ে আছে। একই নামে তাহলে কেউ শুনেছেন মর্যাদা, কেউ মাটির উপর চাপ, কেউ মূল্য, কেউ বোঝা। চারটির মধ্যে কোনো একটির পক্ষে দুই তাফসীরকারের কেউ যুক্তি দাঁড় করাননি। কুরতুবী ব্যাকরণের একটা দিকও খেয়াল করেন। লাকুম, তোমাদের জন্য, বহুবচন, অথচ আস-সাকালান দ্বিবচন। কারণ দল দুটি, কিন্তু প্রতিটি দলে আছে অনেকে। একই ব্যাপার তিনি দেখান ৫৫:৩৩ আয়াতের বহুবচন ক্রিয়ায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before the Given Time Closes",
+          "bn": "অবকাশ ফুরোনোর আগে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi ends by noting that this surah, with al-Ahqaf and al-Jinn, shows the jinn to be commanded and forbidden, rewarded and punished as humans are; the article on 72:28 has the like from as-Sa'di. So the verse addresses all jinn and all mankind. It singles out no people, licenses nothing against any living person or community, and leaves the reckoning with Allah, not with any reader. The hadith these commentaries quote here explain its words, not the verse as a whole, and they mention no occasion of revelation.",
+            "bn": "কুরতুবী শেষে বলেন, এই সূরা, আল-আহকাফ আর আল-জিন মিলিয়ে দেখা যায়, মানুষের মতো জিনেরও আদেশ-নিষেধ আছে, পুরস্কার ও শাস্তি আছে। সা'দীর কাছ থেকে এমন কথা এসেছে ৭২:২৮ আয়াতের প্রবন্ধে। আয়াতটি তাই সব জিন আর সব মানুষকে ডাকে। কোনো জাতিকে আলাদা করে দেখায় না, জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতিও দেয় না। হিসাব নেওয়ার কাজ আল্লাহর, কোনো পাঠকের নয়। এ তাফসীরগুলো এখানে যে হাদীস আনে, তা আয়াতের শব্দ বোঝাতে, গোটা আয়াতের ব্যাখ্যা হিসেবে নয়। নাযিলের কোনো বিশেষ উপলক্ষের কথাও তারা বলে না।"
+          },
+          {
+            "en": "The time al-Baghawi's second view speaks of, being left alone and given time, is the time we are living in. What will be looked at then can be put right now: something taken can be returned, a neglected prayer can be taken up again, and forgiveness can be asked for one particular wrong and not only for wrongs in general. The good that nobody saw needs no announcing. He has said that He will attend to it.",
+            "bn": "বাগাভীর আনা দ্বিতীয় মতে যে সময়ের কথা আছে, ছেড়ে রাখা আর সুযোগ দেওয়ার সময়, আমরা এখন তার ভেতরেই আছি। সেদিন যা দেখা হবে, আজই তা শুধরে নেওয়া যায়। কারও জিনিস নিয়ে থাকলে ফিরিয়ে দেওয়া যায়, ছেড়ে দেওয়া নামায আবার ধরা যায়। শুধু সব গুনাহের জন্য নয়, নির্দিষ্ট একটা অন্যায়ের নাম করেও মাফ চাওয়া যায়। আর যে ভালো কাজ কেউ দেখেনি, তা কাউকে জানানোর দরকার নেই। তিনি তো বলেই দিয়েছেন, সেদিকে মন দেবেন।"
+          }
+        ]
+      }
+    ]
+  },
   "55:33": {
     "sections": [
       {

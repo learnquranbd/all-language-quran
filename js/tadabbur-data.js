@@ -66027,6 +66027,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When an argument turns into a defence of your own standing, stop and seek refuge in Allah: pride never reaches the height it is after.",
     "lessonBn": "তর্ক যখন নিজের মর্যাদা বাঁচানোর লড়াই হয়ে দাঁড়ায়, থামুন, আল্লাহর কাছে আশ্রয় চান। অহংকার যে উচ্চতা চায়, সেখানে সে কখনো পৌঁছায় না।"
+  },
+  "55:31": {
+    "reflectionEn": "All day I ask. I ask for health, for work to go well, for one more chance, and nothing I ask ever finds Him busy. Then this verse turns the talk towards me: We shall attend to you, O two weighty kinds. What I took for being overlooked was time, given so that I could put things right. The words carry a warning, and inside the warning a promise, because the One who will look into my wrongs will also look into the good that nobody saw. I am called weighty. So my days are not light things, and neither is what I do with them. If my case were opened tonight, what would I wish I had settled this morning?",
+    "reflectionBn": "সারাদিন আমি শুধু চাই। সুস্থতা চাই, কাজকর্ম ভালো চলুক চাই, আরেকটা সুযোগ চাই। যত চাই, তাঁকে কখনো ব্যস্ত পাই না। তারপর এ আয়াত কথাটা ঘুরিয়ে দেয় আমার দিকে: হে দুই ভারী জাতি, আমি তোমাদের দিকে মন দেব। ভেবেছিলাম আমাকে কেউ দেখছে না। আসলে ওটা ছিল সময়, নিজেকে শুধরে নেওয়ার জন্য দেওয়া। কথাটায় সতর্কবাণী আছে, আর সতর্কবাণীর ভেতরে আছে প্রতিশ্রুতিও। যিনি আমার অন্যায়ের হিসাব নেবেন, কারও চোখে না পড়া ভালো কাজটুকুও তিনিই দেখবেন। আমাকে ডাকা হয়েছে ভারী বলে। আমার দিনগুলো তাহলে হালকা কিছু নয়, সেই দিনে যা করি তাও নয়। আজ রাতেই যদি আমার হিসাব খোলা হয়, কোন কাজটা সকালে মিটিয়ে রাখলে ভালো হতো বলে মনে হবে?",
+    "pointsEn": [
+      "Which wrong have I left unsettled only because nothing has happened to me yet?",
+      "If I knew my case would be taken up tonight, whom would I call first, and what would I give back?",
+      "Which good deed of mine went unseen, and can I leave it with Allah without telling anyone?",
+      "What have I been asking Allah for this week, and was forgiveness anywhere on the list?",
+      "I am counted among the weighty ones of this earth. What in my week deserves that name, and what in it only weighs me down?"
+    ],
+    "pointsBn": [
+      "এখনো কিছু হয়নি, শুধু এই ভরসায় কোন অন্যায়টা আমি না মিটিয়ে ফেলে রেখেছি?",
+      "যদি জানতাম আজ রাতেই আমার হিসাব ধরা হবে, সবার আগে কাকে ফোন করতাম, আর কী ফিরিয়ে দিতাম?",
+      "আমার কোন ভালো কাজটা কারও চোখে পড়েনি? কাউকে না জানিয়ে সেটা কি আল্লাহর কাছেই রেখে দিতে পারি?",
+      "এ সপ্তাহে আল্লাহর কাছে কী কী চেয়েছি? সেই তালিকার কোথাও কি মাফ চাওয়াটা ছিল?",
+      "এ পৃথিবীর ভারী সৃষ্টির মধ্যে আমাকে ধরা হয়েছে। আমার সপ্তাহের কোন কাজ সেই নামের যোগ্য, আর কোনটা শুধু আমার বোঝা বাড়ায়?"
+    ],
+    "lessonEn": "Nothing distracts Allah from you, and the delay you enjoy is time given to put things right. Settle your accounts now, and trust that no good deed will be passed over.",
+    "lessonBn": "কোনো কিছুই আল্লাহকে আপনার দিক থেকে ব্যস্ত রাখে না। যে অবকাশ পাচ্ছেন, তা নিজেকে শুধরে নেওয়ার সময়। তাই হিসাব এখনই মিটিয়ে নিন, আর ভরসা রাখুন, কোনো ভালো কাজ বাদ পড়বে না।"
   }
 };
 
