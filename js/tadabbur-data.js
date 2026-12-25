@@ -62553,6 +62553,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Keep faith and good deeds together today, the heart's deeds as well as the hands', and live like someone on the way to a good place of return.",
     "lessonBn": "আজ ঈমান আর নেক আমলকে একসঙ্গে রাখুন, হাতের আমলের সঙ্গে অন্তরের আমলও। চলুন সেই মানুষের মতো, যে সুন্দর এক ঠিকানায় ফিরছে।"
+  },
+  "12:106": {
+    "reflectionEn": "Ask them who made the sky and they answer at once: Allah. Ask who sends the rain, and the answer is the same. They are right, and it changes nothing about whom they bow to. The verse sets the two halves side by side, a true answer and a divided worship. It speaks of people of its own time, and it is not mine to pin on anyone near me. But I know how it feels to say the right thing about Allah and then thank only people, to call on Him in the storm and forget Him on the shore, to do a good deed with one eye on who is watching. Where in my day does my own answer stop?",
+    "reflectionBn": "আসমান কে বানিয়েছেন জিজ্ঞেস করলে তারা সঙ্গে সঙ্গে বলে: আল্লাহ। বৃষ্টি কে নামান? একই উত্তর। উত্তর ঠিক, কিন্তু তারা কার সামনে মাথা নোয়ায়, তাতে কিছুই বদলায় না। আয়াত দুটো দিক পাশাপাশি রাখে: সত্য উত্তর, আর ভাগ হয়ে যাওয়া ইবাদত। কথাটা তার নিজের সময়ের মানুষদের নিয়ে। আশপাশের কারও গায়ে তা সেঁটে দেওয়ার অধিকার আমার নেই। তবু অনুভূতিটা আমার চেনা। আল্লাহ সম্পর্কে ঠিক কথাটাই বলি, তারপর ধন্যবাদ দিই শুধু মানুষকে। ঝড়ের সময় তাঁকে ডাকি, তীরে উঠে ভুলে যাই। ভালো কাজ করি, আর এক চোখে দেখি কে দেখছে। আমার দিনের কোন জায়গায় এসে আমার উত্তরটা থেমে যায়?",
+    "pointsEn": [
+      "When something good reached me this week, whose name did I say first, and did I mention Allah at all?",
+      "Which prayers did I make in a hard month that went quiet once the month was over?",
+      "Is there a good deed I would do differently, or not at all, if no one would ever hear of it?",
+      "What small sign or bad feeling still makes me change my plans, though I say that everything is in Allah's hands?",
+      "When I read a verse like this, whose face comes to mind first, and why is it not my own?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে ভালো কিছু পাওয়ার পর আমি আগে কার নাম নিয়েছি? আল্লাহর কথা কি আদৌ বলেছি?",
+      "কঠিন কোনো মাসে যে দোয়াগুলো করতাম, মাসটা কেটে যাওয়ার পর তার কোনগুলো থেমে গেছে?",
+      "এমন কোনো ভালো কাজ কি আছে, যা কেউ কোনোদিন জানবে না জানলে আমি অন্যভাবে করতাম, কিংবা করতামই না?",
+      "মুখে বলি সব আল্লাহর হাতে, তবু কোন ছোট লক্ষণ বা মনের খটকা এখনো আমার পরিকল্পনা বদলে দেয়?",
+      "এমন আয়াত পড়লে আমার মনে আগে কার মুখ ভাসে? সেটা আমার নিজের মুখ নয় কেন?"
+    ],
+    "lessonEn": "Let what you say about Allah reach your worship, your thanks and your intentions, and ask Him daily to guard you from the shirk you may not notice in yourself.",
+    "lessonBn": "আল্লাহ সম্পর্কে মুখে যা বলেন, তা আপনার ইবাদত, শোকর আর নিয়ত পর্যন্ত পৌঁছাক। আর যে শিরক নিজের ভেতরে হয়তো চোখেই পড়ে না, তা থেকে রোজ তাঁর কাছে আশ্রয় চান।"
   }
 };
 

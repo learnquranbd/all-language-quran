@@ -9371,6 +9371,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "12:106": {
+    "sections": [
+      {
+        "h": {
+          "en": "Faith With Something Beside It",
+          "bn": "ঈমানের পাশে আরও কিছু"
+        },
+        "p": [
+          {
+            "en": "Wa ma yu'minu aktharuhum bi-llahi illa wa hum mushrikun: and most of them do not believe in Allah except while they associate others with Him. Seven Arabic words place faith and shirk in the same people at the same time. The verse does not say that these people had no faith of any kind. It says that the faith they had came with something beside it. What was that faith, and what stood beside it?",
+            "bn": "ওয়া মা ইউ'মিনু আকসারুহুম বিল্লাহি ইল্লা ওয়া হুম মুশরিকূন: তাদের অধিকাংশ আল্লাহর উপর ঈমান আনে না, শরিক করা অবস্থায় ছাড়া। আরবিতে মাত্র সাতটি শব্দ। তাতে ঈমান আর শিরক একই মানুষের ভেতরে, একই সময়ে। আয়াত বলছে না যে তাদের কোনো রকম ঈমানই ছিল না। বলছে, যেটুকু ছিল তার সঙ্গে অন্য কিছু লেগে ছিল। সেই ঈমানটুকু কী, আর তার পাশে কী দাঁড়িয়ে ছিল?"
+          },
+          {
+            "en": "Who are they? At-Tabari answers from the verse before: the people who, in 12:105, pass by the signs in the heavens and the earth and turn away. The Muyassar begins in the same place. The word most is heard twice in this closing part of Surah Yusuf. In 12:103 most people will not believe, however much the Prophet ﷺ longs for it. Here most of them do affirm something, and it is still not what faith asks for.",
+            "bn": "এই 'তারা' কারা? তাবারী উত্তর নেন ঠিক আগের আয়াত থেকে। ১২:১০৫ আয়াতে যারা আসমান আর জমিনের নিদর্শনের পাশ দিয়ে চলে যায় আর মুখ ফিরিয়ে নেয়, এরা তারাই। মুয়াসসারও শুরু করে একই জায়গা থেকে। সূরা ইউসুফের এই শেষ অংশে 'অধিকাংশ' কথাটা দুবার শোনা যায়। ১২:১০৩ আয়াতে নবী ﷺ যত আগ্রহই রাখুন, অধিকাংশ মানুষ ঈমান আনবে না। আর এখানে অধিকাংশই কিছু একটা স্বীকার করে, কিন্তু ঈমান যা চায় তা তখনো সেখানে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Answer They Always Gave",
+          "bn": "যে উত্তর তারা সবসময় দিত"
+        },
+        "p": [
+          {
+            "en": "The reading with the most names behind it is also the plainest. Ibn 'Abbas (RA), in at-Tabari and Ibn Kathir, says that part of their faith is this: asked who created the heavens, the earth and the mountains, they say Allah, and they are idolaters all the same. Mujahid lists their words: Allah is our Creator, He provides for us and He causes us to die. This, he says, is faith together with the shirk of their worshipping others.",
+            "bn": "যে ব্যাখ্যার পেছনে সবচেয়ে বেশি নাম, সেটাই সবচেয়ে সোজা। তাবারী আর ইবন কাসীরে ইবন আব্বাস (রাঃ)-এর কথা আছে: তাদের ঈমানের একটা অংশ হলো, আসমান, জমিন আর পাহাড় কে সৃষ্টি করেছেন জিজ্ঞেস করলে তারা বলে আল্লাহ, অথচ তারা মুশরিকই থেকে যায়। মুজাহিদ তাদের মুখের কথাগুলো সাজিয়ে দেন: আল্লাহ আমাদের স্রষ্টা, তিনি আমাদের রিযিক দেন, তিনিই আমাদের মৃত্যু দেন। মুজাহিদ বলেন, এ হলো ঈমান, আর তার সঙ্গে আছে অন্যের ইবাদত করার শিরক।"
+          },
+          {
+            "en": "At-Tabari has 'Ikrima, ash-Sha'bi, Qatada, 'Ata' and Ibn Zayd to the same effect. You will not meet any of them, says Qatada, who does not tell you that Allah is his Lord, who created him and provided for him, and yet he gives Him partners in his worship. Al-Baghawi adds the question of who sends down the rain. Al-Qurtubi calls this the view of most commentators, and at-Tabari gives it as his own.",
+            "bn": "তাবারীতে ইকরিমা, শা'বী, কাতাদা, আতা আর ইবন যায়দ থেকেও একই অর্থের কথা এসেছে। কাতাদা বলেন, তাদের যার সঙ্গেই তোমার দেখা হবে, সে তোমাকে বলবে আল্লাহ তার রব, তিনিই তাকে সৃষ্টি করেছেন, রিযিক দিয়েছেন। অথচ ইবাদতে সে তাঁর সঙ্গে শরিক করে। বাগাভী আরেকটা প্রশ্ন যোগ করেন: বৃষ্টি কে নামান? কুরতুবী একে অধিকাংশ তাফসীরকারের মত বলেন, আর তাবারী একে নিজের মত হিসেবেই দেন।"
+          },
+          {
+            "en": "Where, then, did it go wrong? As-Sa'di draws the line. They affirmed Allah's lordship, that He creates, provides and arranges all affairs, and they gave Him partners in the worship that is His alone. At-Tabari names three forms of it: worshipping idols, taking lords besides Him, and claiming that He has a child. The right answer was on their tongues, and their worship did not follow it. The reflection on 31:25 stays longer with that gap.",
+            "bn": "তাহলে ভুলটা হলো কোথায়? সা'দী সীমারেখাটা টেনে দেন। আল্লাহর রুবুবিয়াত তারা মানত: তিনি সৃষ্টি করেন, রিযিক দেন, সব বিষয় পরিচালনা করেন। কিন্তু যে ইবাদত শুধু তাঁরই, তাতে তারা শরিক আনত। তাবারী এর তিনটি রূপের কথা বলেন: মূর্তির পূজা, আল্লাহকে ছেড়ে অন্যদের রব বানানো, আর তাঁর সন্তান আছে বলে দাবি করা। মুখে সঠিক উত্তর ছিল, ইবাদত সে পথে হাঁটেনি। এই ফাঁক নিয়ে ৩১:২৫ আয়াতের আলোচনায় আরও আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Except the Lord of the Worlds",
+          "bn": "রাব্বুল আলামীন ছাড়া"
+        },
+        "p": [
+          {
+            "en": "Ibn Zayd, whom at-Tabari quotes at length, turns this reading into a rule: no one worships another beside Allah without believing in Allah and knowing Him as his Lord, his Creator and his Provider, while he gives Him partners. Then he brings a proof. Do you not see, he asks, how Ibrahim (AS) spoke to his people? Have you considered what you have been worshipping, you and your forefathers of old? They are an enemy to me, except the Lord of the worlds (26:75 to 26:77).",
+            "bn": "ইবন যায়দের কথা তাবারী লম্বা করে উদ্ধৃত করেন। ইবন যায়দ এ ব্যাখ্যাকে একটা নিয়মে দাঁড় করান: যে-ই আল্লাহর সঙ্গে অন্যের ইবাদত করে, সে আল্লাহকে বিশ্বাস করে, তাঁকে নিজের রব, স্রষ্টা আর রিযিকদাতা বলে জানে, অথচ তাঁর সঙ্গে শরিক করে। তারপর তিনি প্রমাণ আনেন। দেখো না, ইবরাহীম (আঃ) তাঁর কওমকে কী বলেছিলেন? তোমরা আর তোমাদের আগেকার পূর্বপুরুষেরা যাদের ইবাদত করে আসছ, তাদের কথা ভেবে দেখেছ কি? তারা আমার শত্রু, রাব্বুল আলামীন ছাড়া (২৬:৭৫ থেকে ২৬:৭৭)।"
+          },
+          {
+            "en": "The proof rests on that word except. By setting the Lord of the worlds apart from the things they worshipped, Ibn Zayd reasons, Ibrahim (AS) showed that he knew they worshipped Him along with the rest. On this reading, Allah was never missing from their list. He was on it, beside many others. Ibrahim (AS) kept Him alone; the reflection on 26:75 tells of that break.",
+            "bn": "প্রমাণটা দাঁড়িয়ে আছে 'ছাড়া' শব্দটার উপর। ইবন যায়দের যুক্তি, তারা যাদের ইবাদত করত তাদের থেকে রাব্বুল আলামীনকে আলাদা করে ইবরাহীম (আঃ) দেখিয়ে দিলেন, তিনি জানতেন তারা অন্যদের সঙ্গে আল্লাহরও ইবাদত করে। এ ব্যাখ্যায় তাদের তালিকা থেকে আল্লাহর নাম কখনো বাদ ছিল না। নাম ছিল, তবে আরও অনেক নামের পাশে। ইবরাহীম (আঃ) রাখলেন শুধু তাঁকেই। সেই সম্পর্ক ছিন্ন করার কথা ২৬:৭৫ আয়াতের আলোচনায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "At the House and at Sea",
+          "bn": "কাবার পাশে, মাঝসমুদ্রে"
+        },
+        "p": [
+          {
+            "en": "Others point to a scene where faith and shirk were spoken in a single breath. Ibn 'Abbas (RA), in al-Baghawi and al-Qurtubi, says the verse came down about the talbiya of the idolaters of Arabia, and ad-Dahhak, in at-Tabari, says they gave Him partners in their talbiya. They called out that Allah has no partner, then made an exception for a partner whom, they said, He owns. Muslim (1185) records that call from Ibn 'Abbas without linking it to this verse, and the reflection on 30:28 gives its wording.",
+            "bn": "আরেক ব্যাখ্যায় আসে এমন এক দৃশ্য, যেখানে ঈমান আর শিরক এক নিঃশ্বাসে উচ্চারিত হতো। বাগাভী ও কুরতুবীতে ইবন আব্বাস (রাঃ) থেকে আছে, আয়াতটি নাযিল হয়েছে আরবের মুশরিকদের তালবিয়া নিয়ে। তাবারীতে দাহহাক বলেন, তারা তালবিয়ার মধ্যেই তাঁর সঙ্গে শরিক করত। তারা ডেকে বলত আল্লাহর কোনো শরিক নেই, তারপরই একজনকে আলাদা করে রাখত, আর বলত তার মালিকও তিনি। মুসলিম (১১৮৫) ইবন আব্বাস থেকে এই ডাকের কথা এনেছেন, তবে এ আয়াতের সঙ্গে জুড়ে নয়। কথাগুলো ৩০:২৮ আয়াতের আলোচনায় আছে।"
+          },
+          {
+            "en": "'Ata' is reported in two ways. In at-Tabari he gives the first reading: they know that Allah is their Lord. In al-Baghawi and al-Qurtubi he says the verse is about supplication: in ease the disbelievers forgot their Lord, and when trouble struck they called on Him sincerely. Both set 10:22 beside this, where people surrounded by waves call on Allah with pure devotion, and al-Baghawi adds 29:65: when He brings them safely to land, at once they give Him partners. The sincerity belongs to the storm, and the partners return with dry land. The reflection on 29:64 tells that scene.",
+            "bn": "আতা থেকে দুই রকম বর্ণনা আছে। তাবারীতে তিনি প্রথম ব্যাখ্যাটাই দেন: তারা জানে আল্লাহ তাদের রব। বাগাভী আর কুরতুবীতে তিনি বলেন, আয়াতটি দোয়া নিয়ে। সুখের দিনে কাফিররা রবকে ভুলে থাকত, বিপদ এলে একনিষ্ঠ হয়ে তাঁকে ডাকত। দুজনেই এর পাশে রাখেন ১০:২২ আয়াত, যেখানে ঢেউয়ে ঘেরা মানুষ খাঁটি মনে আল্লাহকে ডাকে। বাগাভী আরও আনেন ২৯:৬৫: তিনি যখন তাদের নিরাপদে ডাঙায় পৌঁছে দেন, তখনই তারা আবার শরিক করতে থাকে। একনিষ্ঠতাটুকু ঝড়ের, আর ডাঙায় পা পড়তেই ফিরে আসে শরিকেরা। দৃশ্যটা ২৯:৬৪ আয়াতের আলোচনায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Dog Got the Credit",
+          "bn": "কৃতিত্ব পেল কুকুর"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi passes on another reading, close to this, without naming who held it. They call on Allah to save them, and once He has, some of them say: had it not been for so-and-so, we would not have been saved; had it not been for the dog, the thief would have got in to us. So, he explains, they credit Allah's favour to so-and-so and His protection to the dog. The same saying about the dog is in Ibn 'Abbas's (RA) comment on 2:22, and the reflection there has it.",
+            "bn": "কাছাকাছি আরেকটা ব্যাখ্যা কুরতুবী আনেন, কার মত তা না বলে। তারা আল্লাহকে ডাকে বাঁচার জন্য। তিনি বাঁচিয়ে দিলে তাদের কেউ কেউ বলে: অমুক না থাকলে আমরা বাঁচতাম না, কুকুরটা না থাকলে চোর আমাদের ঘরে ঢুকে পড়ত। কুরতুবী বুঝিয়ে দেন, এভাবে আল্লাহর নেয়ামত চলে যায় অমুকের নামে, আর তাঁর হেফাজত কুকুরের নামে। কুকুর নিয়ে এই একই কথা ২:২২ আয়াতের ব্যাখ্যায় ইবন আব্বাস (রাঃ) বলেছেন, সেখানকার আলোচনায় তা আছে।"
+          },
+          {
+            "en": "Set beside 'Ata's reading, this moves the fault a step further on. There, people call on Allah in danger and forget Him in ease. Here, the danger is over, they are telling how they came through it, and the credit goes somewhere else. A friend may really have helped, and the dog may really have barked. The reading does not deny that. What it questions is a story of rescue in which Allah is never mentioned.",
+            "bn": "আতার ব্যাখ্যার পাশে রাখলে এখানে ভুলের জায়গাটা এক ধাপ সরে আসে। সেখানে মানুষ বিপদে আল্লাহকে ডাকে, আর সুখের দিনে ভুলে যায়। এখানে বিপদ কেটে গেছে, তারা শোনাচ্ছে কীভাবে বাঁচল, আর কৃতিত্বটা চলে যাচ্ছে অন্য কোথাও। বন্ধু হয়তো সত্যিই সাহায্য করেছে, কুকুরও হয়তো সত্যিই ডেকেছে। ব্যাখ্যাটা তা অস্বীকার করে না। প্রশ্ন তোলে সেই গল্প নিয়ে, যেখানে বেঁচে যাওয়ার কথা আছে, অথচ আল্লাহর নামটাই নেই।"
+          },
+          {
+            "en": "Another unnamed reading in al-Qurtubi looks to the smoke of 44:10. When it covered the people of Makka in the years of drought, they said: our Lord, lift the punishment from us, we are believers. That was their faith, and their shirk was the return to disbelief once it was lifted; he cites you will return, from 44:15. What that smoke was is disputed, and the reflection on 44:10 gives the sides.",
+            "bn": "কুরতুবীতে নাম না নেওয়া আরও একটা ব্যাখ্যা আছে, যার চোখ ৪৪:১০ আয়াতের ধোঁয়ার দিকে। দুর্ভিক্ষের বছরগুলোতে সেই ধোঁয়া যখন মক্কার লোকদের ঢেকে ফেলল, তারা বলল: হে আমাদের রব, আমাদের উপর থেকে আযাব সরিয়ে দিন, আমরা ঈমান এনেছি। এটুকুই তাদের ঈমান। আর আযাব সরে গেলে কুফরে ফিরে যাওয়াটা তাদের শিরক। প্রমাণ হিসেবে তিনি আনেন ৪৪:১৫ আয়াতের কথা, তোমরা ফিরে যাবেই। ধোঁয়াটা আসলে কী ছিল, তা নিয়ে মতভেদ আছে, ৪৪:১০ আয়াতের আলোচনায় সব পক্ষই আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "On the Tongue, Not Within",
+          "bn": "মুখে আছে, ভেতরে নেই"
+        },
+        "p": [
+          {
+            "en": "Al-Hasan al-Basri hears the verse differently. This, he says in Ibn Kathir, is the hypocrite, who does his deeds to be seen by people, and by that very deed gives Allah a partner. Ibn Kathir ties his words to 4:142, where the hypocrites stand up for prayer lazily, to be seen by people, and remember Allah only a little. Al-Qurtubi has a related reading from al-Hasan through al-Mawardi: such a man believes in Allah with his tongue while his heart denies.",
+            "bn": "হাসান বসরী আয়াতটি শোনেন অন্যভাবে। ইবন কাসীরে তাঁর কথা: এ হলো সেই মুনাফিক, যে আমল করে মানুষকে দেখানোর জন্য, আর সেই আমলেই আল্লাহর সঙ্গে শরিক করে বসে। ইবন কাসীর তাঁর কথাকে জুড়ে দেন ৪:১৪২ আয়াতের সঙ্গে, যেখানে মুনাফিকেরা নামাযে দাঁড়ায় অলসভাবে, লোক দেখাতে, আর আল্লাহকে স্মরণ করে সামান্যই। কুরতুবী মাওয়ার্দীর সূত্রে হাসান থেকে কাছাকাছি আরেকটা ব্যাখ্যা আনেন: এমন লোক মুখে আল্লাহর উপর ঈমান আনে, আর অন্তরে অস্বীকার করে।"
+          },
+          {
+            "en": "Al-Hasan is also counted among those who hold the first reading, and other reports from him and from Ibn 'Abbas (RA) apply the verse to people given an earlier scripture. The commentaries read here lay these views side by side, and this article does not choose between them. They share one shape: a person says something true about Allah, and then somewhere, in worship, in relief, in thanks or in intention, another is given a place beside Him.",
+            "bn": "প্রথম ব্যাখ্যার পক্ষেও হাসানের নাম আছে। আবার তাঁর থেকে আর ইবন আব্বাস (রাঃ) থেকে অন্য কিছু বর্ণনায় আয়াতটি আগের কিতাব পাওয়া লোকদের বেলায় ধরা হয়েছে। এখানে পড়া তাফসীরগুলো মতগুলো পাশাপাশি রাখে, এই লেখাও কোনো একটা বেছে নেয় না। সবগুলোর ছাঁচ এক। মানুষ আল্লাহ সম্পর্কে একটা সত্য কথা বলে, তারপর কোথাও না কোথাও, ইবাদতে, স্বস্তিতে, কৃতজ্ঞতায় বা নিয়তে, তাঁর পাশে আরেকজনকে জায়গা দিয়ে ফেলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Kind Its Doer Misses",
+          "bn": "যে শিরক নিজের চোখে পড়ে না"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir moves from the open to the hidden. The shirk of the idolaters, who worshipped others along with Allah, he calls the greatest kind, and he cites 31:13: shirk is a great wrong. Then he writes that there is another shirk, a hidden one, which the person who does it usually does not notice. Of the examples he brings, the deed shared between Allah and someone else has its own reflection (18:109 and 18:110). The others are not gone through here, because nobody's practice is judged in this article.",
+            "bn": "ইবন কাসীর প্রকাশ্য শিরক থেকে গোপন শিরকের দিকে যান। মুশরিকেরা আল্লাহর সঙ্গে অন্যের ইবাদত করত, এই শিরককে তিনি বলেন সবচেয়ে বড়, আর সঙ্গে আনেন ৩১:১৩ আয়াত: শিরক এক মহা জুলুম। তারপর তিনি লেখেন, আরেক রকম শিরক আছে, গোপন শিরক, যে করে সে সাধারণত টেরই পায় না। তাঁর আনা উদাহরণগুলোর মধ্যে একই আমলে আল্লাহর সঙ্গে অন্য কাউকে ভাগ দেওয়ার কথা আলাদা আলোচনায় আছে (১৮:১০৯ ও ১৮:১১০)। বাকিগুলো এখানে একে একে বলা হলো না, কারণ এ লেখায় কারও আমলের বিচার করা হচ্ছে না।"
+          },
+          {
+            "en": "The words usually does not notice turn the question round. In the first reading, people could be asked who made the heavens, and their worship of others stood in the open. Here little shows from outside, and even its doer may miss it. So the words give no one a reason to search for this shirk in somebody else. They give a reason to look at our own intentions, and to ask Allah for help with what stays unseen there. That is where Ibn Kathir's comment ends.",
+            "bn": "'সাধারণত টেরই পায় না', এই কথাটা প্রশ্নের মুখ ঘুরিয়ে দেয়। প্রথম ব্যাখ্যার লোকদের জিজ্ঞেস করা যেত আসমান কে বানিয়েছেন, আর তাদের অন্যের ইবাদত চলত সবার চোখের সামনে। এখানে বাইরে থেকে তেমন কিছু দেখা যায় না, যে করছে তার নিজের চোখও এড়িয়ে যেতে পারে। তাই কথাটা কাউকে অন্যের ভেতরে এই শিরক খুঁজে বেড়ানোর কারণ দেয় না। কারণ দেয় নিজের নিয়তের দিকে তাকানোর, আর যা নিজের চোখে পড়ে না তার জন্য আল্লাহর সাহায্য চাওয়ার। ইবন কাসীরের আলোচনাও শেষ হয় সেখানেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Abu Bakr (RA) Asked For",
+          "bn": "আবু বকর (রাঃ) যা চেয়েছিলেন"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir does not end with a ruling or a list of guilty people. He ends with a prayer, one that Abu Bakr (RA) asked for. At-Tirmidhi (3392) records it from Abu Hurayra (RA) and grades it hasan sahih. The narration does not mention this verse; Ibn Kathir is the one who sets it here, after what he says about hidden shirk. The link is easy to hear, for the prayer asks for refuge from Shaytan and from his shirk.",
+            "bn": "ইবন কাসীর কোনো হুকুম দিয়ে শেষ করেন না, দোষীদের কোনো তালিকা দিয়েও না। শেষ করেন একটা দোয়া দিয়ে, যা আবু বকর (রাঃ) চেয়ে নিয়েছিলেন। তিরমিযী (৩৩৯২) আবু হুরায়রা (রাঃ) থেকে এটি বর্ণনা করেছেন আর হাসান সহীহ বলেছেন। বর্ণনায় এ আয়াতের কথা নেই। গোপন শিরকের কথা বলার পর তিনিই একে এখানে এনে বসিয়েছেন। মিলটা সহজেই ধরা পড়ে, কারণ দোয়াটায় শয়তান আর তার শিরক থেকে আশ্রয় চাওয়া হয়েছে।"
+          },
+          {
+            "en": "At-Tirmidhi's published English, its transliteration of the prayer left out at the mark: \"Abu Bakr said: ‘O Messenger of Allah, command me with something that I may say when I reach morning and evening.’ He said: ‘Say: \"O Allah Knower of the Unseen and the Seen, Originator of the heavens and the earth, Lord of everything and its Possessor, I bear witness that there is none worthy of worship except You, I seek refuge from You from the evil of my soul and from the evil of Shaitan and his Shirk [...].’\" He said: ‘Say it when you reach morning, and evening, and when you go to bed.’\"",
+            "bn": "তিরমিযীর বর্ণনা: আবু বকর বললেন: 'হে আল্লাহর রাসূল, আমাকে এমন কিছু বলার আদেশ দিন, যা আমি সকালে আর সন্ধ্যায় বলব।' তিনি বললেন: 'বলো: হে আল্লাহ, অদৃশ্য আর দৃশ্যের জ্ঞাতা, আসমান আর জমিনের স্রষ্টা, সবকিছুর রব ও মালিক, আমি সাক্ষ্য দিচ্ছি যে আপনি ছাড়া ইবাদতের যোগ্য কেউ নেই। আমি আপনার কাছে আশ্রয় চাই আমার নফসের অনিষ্ট থেকে, আর শয়তানের অনিষ্ট ও তার শিরক থেকে।' তিনি বললেন: 'এটা বলো যখন সকাল হয়, যখন সন্ধ্যা হয়, আর যখন তুমি বিছানায় যাও।'"
+          },
+          {
+            "en": "Follow the order of the words. The prayer begins with who Allah is: Knower of the unseen and the seen, Originator of the heavens and the earth, Lord of everything. The people of the first reading could have said much of that. Then it takes the step they left out, the testimony that none is worthy of worship except Him. Only then does it ask for refuge, from the speaker's own soul before Shaytan and his shirk. And the man who asked for these words was Abu Bakr (RA).",
+            "bn": "কথাগুলোর ক্রমটা দেখুন। দোয়াটা শুরু হয় আল্লাহর পরিচয় দিয়ে: অদৃশ্য আর দৃশ্যের জ্ঞাতা, আসমান আর জমিনের স্রষ্টা, সবকিছুর রব। এর অনেকটাই প্রথম ব্যাখ্যার লোকেরাও বলতে পারত। তারপর দোয়াটা সেই ধাপে ওঠে, যেটা তারা বাদ দিয়েছিল: তিনি ছাড়া ইবাদতের যোগ্য কেউ নেই, এই সাক্ষ্য। এরপরই আসে আশ্রয় চাওয়া, আর সেখানে শয়তান ও তার শিরকের আগে আসে নিজের নফসের কথা। আর এ কথাগুলো যিনি চেয়ে নিয়েছিলেন, তিনি আবু বকর (রাঃ)।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verse Without Names",
+          "bn": "নাম না নেওয়া এক আয়াত"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: people who affirmed Allah and gave others a share in what is His, and the commentators differ over who they were. It licenses nothing against any living person or community. No reader may lay it on a neighbour, a family's custom or another group of believers and call them its people. The verse says most and gives no names. What a heart holds is known to Allah.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি তাদেরই বর্ণনা দেয়, যাদের কথা এর ভাষায় আছে: যারা আল্লাহকে স্বীকার করত, আবার যা শুধু তাঁর, তাতে অন্যদের ভাগ দিত। তারা ঠিক কারা, তা নিয়ে তাফসীরকারদের মত আলাদা। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। কোনো প্রতিবেশী, কোনো পরিবারের রীতি বা মুমিনদের অন্য কোনো দলের গায়ে এ আয়াত সেঁটে দিয়ে 'এরাই তারা' বলার অধিকার কোনো পাঠকের নেই। আয়াত বলে 'অধিকাংশ', কারও নাম নেয় না। কোন অন্তরে কী আছে, তা আল্লাহই জানেন।"
+          },
+          {
+            "en": "What the verse can do is question the one reciting it. When good news came, whose name did I say first? When the trouble passed, did my prayers pass with it? Was the deed for Allah, or also for the eyes in the room? The next verse asks whether such people feel secure (12:107). Abu Bakr's (RA) prayer is the opposite: morning, evening and bedtime, a believer asks again to be kept from a shirk he might not notice in himself.",
+            "bn": "আয়াত যা করতে পারে তা হলো, যে তিলাওয়াত করছে তাকেই প্রশ্ন করা। সুখবর এলে আমি আগে কার নাম নিয়েছি? বিপদ কেটে গেলে দোয়াগুলোও কি থেমে গেছে? আমলটা কি আল্লাহর জন্য ছিল, নাকি ঘরভর্তি চোখগুলোর জন্যও? পরের আয়াত জিজ্ঞেস করে, এমন লোকেরা কি নিশ্চিন্ত হয়ে গেছে (১২:১০৭)? আবু বকর (রাঃ) যে দোয়াটা পেয়েছিলেন, তা এই নিশ্চিন্ত ভাবের ঠিক উল্টো। সকালে, সন্ধ্যায় আর ঘুমাতে যাওয়ার সময় একজন মুমিন বারবার আশ্রয় চায় এমন শিরক থেকে, যা হয়তো তার নিজের চোখেই পড়েনি।"
+          }
+        ]
+      }
+    ]
+  },
   "12:107": {
     "sections": [
       {
