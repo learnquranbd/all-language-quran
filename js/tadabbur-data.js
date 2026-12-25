@@ -59113,6 +59113,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Keep your worship clear of filthy talk, sin and quarrels, carry your own weight on the road, and pack taqwa first, for it is the provision that lasts.",
     "lessonBn": "ইবাদতকে অশ্লীলতা, গুনাহ আর ঝগড়া থেকে মুক্ত রাখুন, পথে নিজের বোঝা নিজে বহন করুন, আর সবার আগে তাকওয়া গুছিয়ে নিন, কারণ শেষ পর্যন্ত এই পাথেয়ই টেকে।"
+  },
+  "2:206": {
+    "reflectionEn": "Someone says two words to him: fear Allah. They ask for nothing but a pause. He could have stopped and thought. Instead something rises in him and takes hold, and it is pride, not shame. The advice meant to pull him out of the sin pushes him further in. The verse then says what is left for him: Hell is enough, and what a wretched bed to lie on. It describes a man whose heart Allah knew; it hands me no label for anyone else. What it does hand me is my own last argument, when someone who cared for me said I was wrong and I felt the heat climb. What took hold of me then? And did I let it answer for me?",
+    "reflectionBn": "কেউ তাকে ছোট্ট একটা কথা বলে: আল্লাহকে ভয় করো। কথাটা শুধু একটু থামতে বলে। সে থেমে ভাবতে পারত। কিন্তু ভেতর থেকে কিছু একটা উঠে এসে তাকে চেপে ধরে, আর তা লজ্জা নয়, অহংকার। যে উপদেশ তাকে গুনাহ থেকে টেনে তুলতে এসেছিল, সেটা শুনেই সে আরও গভীরে নেমে যায়। এরপর আয়াত জানিয়ে দেয় তার জন্য কী বাকি রইল: জাহান্নামই যথেষ্ট, আর শোয়ার জন্য কী জঘন্য সেই বিছানা! এ বর্ণনা এমন একজনের, যার অন্তরের খবর আল্লাহ জানতেন। অন্য কারও গায়ে সাঁটার মতো কোনো তকমা এ আয়াত আমাকে দেয় না। আমাকে মনে করিয়ে দেয় নিজের শেষ তর্কটার কথা, যখন আমার ভালো চায় এমন কেউ বলেছিল আমি ভুল করছি, আর আমার মাথা গরম হয়ে উঠছিল। তখন কে আমাকে চেপে ধরেছিল? আমার হয়ে জবাবটা কি আমি তাকেই দিতে দিয়েছিলাম?",
+    "pointsEn": [
+      "When did someone last remind me of Allah, and what did I feel in the first few seconds?",
+      "When I am corrected, do I answer what was said, or do I ask who they are to say it?",
+      "Is there a wrong I keep doing mainly because someone told me to stop?",
+      "Whose honest word have I made so costly that they no longer offer it to me?",
+      "When I remind others to fear Allah, do I want good for them, or do I want to win?"
+    ],
+    "pointsBn": [
+      "শেষ কবে কেউ আমাকে আল্লাহর কথা মনে করিয়ে দিয়েছিল? প্রথম কয়েক মুহূর্তে আমার ভেতরে কী হয়েছিল?",
+      "কেউ ভুল ধরিয়ে দিলে আমি কি কথাটার জবাব দিই, নাকি জিজ্ঞেস করি, আমাকে এসব বলার তুমি কে?",
+      "এমন কোনো অন্যায় কি আছে, যা আমি এখনো করে চলেছি মূলত কেউ থামতে বলেছিল বলেই?",
+      "কার সৎ কথা শোনার বদলে আমি এমন ব্যবহার করেছি যে সে এখন আর আমাকে কিছু বলে না?",
+      "অন্যকে যখন আল্লাহকে ভয় করতে বলি, তখন কি তার ভালো চাই, নাকি তর্কে জিততে চাই?"
+    ],
+    "lessonEn": "When someone tells you to fear Allah, let the words reach you before your pride does: stop, look at what you are doing, and thank the one who spoke.",
+    "lessonBn": "কেউ আল্লাহকে ভয় করতে বললে অহংকার জেগে ওঠার আগেই কথাটা মনে পৌঁছাতে দিন। থামুন, কী করছেন ভেবে দেখুন, আর যে বলল তাকে ধন্যবাদ দিন।"
   }
 };
 

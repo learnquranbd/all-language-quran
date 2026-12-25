@@ -17295,6 +17295,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:206": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Words He Could Not Bear",
+          "bn": "যে কথাটুকু তার সইল না"
+        },
+        "p": [
+          {
+            "en": "The man of 2:204 spoke beautifully, and in 2:205 he left the gathering and set to work on ruin. Verse 2:206 gives him another scene. Someone says to him: ittaqi Allah, fear Allah. The verse does not tell us who spoke, or where. It gives the words and what they did to him: akhadhat-hu al-'izzatu bil-ithm, pride in sin took hold of him. Who the reports say he was, and what they say he burned, is told in the article on 2:205; here we stay with the moment of being advised.",
+            "bn": "২:২০৪ আয়াতের লোকটির কথা ছিল মুগ্ধ করার মতো। ২:২০৫ আয়াতে সে মজলিস ছেড়ে বেরিয়ে ধ্বংসের কাজে নামে। ২:২০৬ আয়াত তার আরেকটি দৃশ্য দেখায়। কেউ তাকে বলে: ইত্তাকিল্লাহ, আল্লাহকে ভয় করো। কে বলল, কোথায় বলল, আয়াত তা জানায় না। জানায় শুধু কথাটা আর তার ফল: আখাযাতহুল ইযযাতু বিল ইসম, গুনাহর অহংকার তাকে চেপে ধরল। বর্ণনাগুলো তাকে কে বলে, আর সে কী পুড়িয়েছিল বলে, তা ২:২০৫ আয়াতের লেখায় আছে। এখানে আমরা থাকব উপদেশ শোনার মুহূর্তটিতে।"
+          },
+          {
+            "en": "The words he could not bear are ordinary words in the Qur'an; the two links that follow are this page's own. Three verses earlier, in 2:203, the pilgrims are told to fear Allah as their rites close. In 33:1 the very same two words, ittaqi Allah, are addressed to the Prophet ﷺ himself. So being told to fear Allah is no insult. If a prophet can be addressed this way, nobody stands above hearing it. What the verse exposes is what rose in this man when he heard it.",
+            "bn": "যে কথা তার সইল না, কুরআনে তা খুব চেনা কথা। নিচের দুটি আয়াতের যোগসূত্র এই লেখার নিজের। মাত্র তিনটি আয়াত আগে, ২:২০৩ আয়াতে, হজের আমল শেষ হওয়ার মুখে হাজীদের বলা হয়েছে আল্লাহকে ভয় করতে। আর ৩৩:১ আয়াতে হুবহু এই দুটি শব্দ, ইত্তাকিল্লাহ, বলা হয়েছে স্বয়ং নবী ﷺ-কে। তাই আল্লাহকে ভয় করতে বলা মানে অপমান করা নয়। একজন নবীকে যদি এ কথা বলা যায়, তবে কেউই এ কথা শোনার ঊর্ধ্বে নয়। কথাটা শুনে লোকটির ভেতরে যা জেগে উঠল, আয়াত সেটাই সামনে আনে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Advice Asked of Him",
+          "bn": "উপদেশ তার কাছে যা চেয়েছিল"
+        },
+        "p": [
+          {
+            "en": "At-Tabari ties the words to the verse before. Fear Allah, he unfolds, and dread Him over your corruption in Allah's land, your striving in it in the disobedience He has forbidden you, and your destroying the crops and offspring of the Muslims. Al-Baghawi's gloss is short: be afraid of Allah. Al-Muyassar writes: fear Allah, beware of His punishment, and stop the corruption in the land. The advice was aimed at something he was doing and could have stopped.",
+            "bn": "তাবারী কথাটাকে আগের আয়াতের সঙ্গে জুড়ে দেন। তাঁর ব্যাখ্যায় কথাটা দাঁড়ায় এমন: আল্লাহকে ভয় করো। আল্লাহর জমিনে তুমি যে ফাসাদ ছড়াচ্ছ, তাঁর হারাম করা গুনাহ নিয়ে যে দৌড়ঝাঁপ করছ, মুসলিমদের খেত আর বংশধর ধ্বংস করছ, সে ব্যাপারে তাঁকে ভয় করো। বাগাভীর ব্যাখ্যা ছোট: আল্লাহর ভয় রাখো। মুয়াসসার লেখে: আল্লাহকে ভয় করো, তাঁর শাস্তি থেকে সাবধান হও, জমিনে ফাসাদ ছড়ানো বন্ধ করো। সে তখন যা করছিল, আর চাইলেই যা থামাতে পারত, উপদেশটা ছিল ঠিক তা নিয়ে।"
+          },
+          {
+            "en": "The commentators also tell us what kind of speech it was. Al-Muyassar says he was given sincere advice, nusiha. Ibn Kathir's Arabic says he was admonished, wu'iza, and told: fear Allah, give up what you say and do, and return to the truth. As-Sa'di calls the people on the other side an-nasihin, the sincere advisers. In Ibn Kathir's paraphrase the last thing the man hears is an invitation to come back.",
+            "bn": "কথাটা কোন সুরের ছিল, তাফসীরকারেরা তাও জানান। মুয়াসসার বলে, তাকে নসিহত করা হয়েছিল। ইবন কাসীর তাঁর আরবি তাফসীরে বলেন, তাকে উপদেশ দিয়ে বলা হয়েছিল: আল্লাহকে ভয় করো, তোমার এসব কথা আর কাজ ছাড়ো, সত্যের দিকে ফিরে এসো। আর যারা কথাটা বলেছিল, সা'দী তাদের ডাকেন নাসিহীন, অর্থাৎ যারা আন্তরিকভাবে ভালো চেয়ে উপদেশ দেয়। ইবন কাসীরের ভাষ্যে লোকটি সবশেষে যা শোনে, তা ফিরে আসার ডাক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Held by His Own Pride",
+          "bn": "নিজের অহংকারের মুঠোয় বন্দি"
+        },
+        "p": [
+          {
+            "en": "Look at who acts in the sentence. It does not say that he took up pride. It says that pride took him: al-'izzah does the seizing, and he is what it seizes. Al-Qurtubi keeps that picture in one of the readings he records. The man grew mighty in his own eyes, and that 'izzah threw him into sin when it seized him and bound him to it. He imagines that he is standing firm. The verse shows him being held.",
+            "bn": "বাক্যে কাজটা কে করছে, খেয়াল করুন। আয়াত বলছে না যে সে অহংকার করল। বলছে, অহংকার তাকে ধরল। ধরার কাজটা ইযযাতের, আর ধরা পড়েছে সে নিজে। কুরতুবী যেসব মত আনেন, তার একটিতে এই ছবিটাই আছে: লোকটি মনে মনে নিজেকে বড় ভাবল। তারপর সেই ইযযাত তাকে ধরে গুনাহর মধ্যে ফেলে দিল, আর গুনাহর সঙ্গেই বেঁধে রাখল। সে ভাবছে, সে নিজের জায়গায় অটল দাঁড়িয়ে আছে। আয়াত দেখাচ্ছে, সে আসলে আটকা পড়ে আছে।"
+          },
+          {
+            "en": "What is this 'izzah? The commentators lean different ways. Al-Qurtubi starts from strength and overpowering, and cites 38:23, where a man complains that another overpowered him in speech. He then records those who say it means hamiyyah, hot partisan pride, and those who say it means being unassailable and hard of self. Ibn Kathir joins that hot pride to anger: he refused, and both took hold of him. Al-Baghawi says arrogance and being unassailable. As-Sa'di says that he was arrogant and disdainful.",
+            "bn": "এই ইযযাত জিনিসটা কী? তাফসীরকারদের ঝোঁক এক দিকে নয়। কুরতুবী শুরু করেন শক্তি আর জয়ী হওয়ার অর্থ থেকে। প্রমাণ আনেন ৩৮:২৩ আয়াত, যেখানে একজন অভিযোগ করে যে কথার জোরে অন্যজন তাকে হারিয়ে দিয়েছে। এরপর তিনি অন্য মতও আনেন। কারও মতে এখানে অর্থ হামিয়্যাহ, অর্থাৎ নিজের পক্ষ নিয়ে গরম জেদ। কারও মতে এমন শক্ত মন, যাকে কেউ ছুঁতে পারে না। ইবন কাসীর সেই জেদের সঙ্গে রাগকে মেলান: সে মানতে অস্বীকার করল, আর জেদ ও রাগ তাকে পেয়ে বসল। বাগাভী বলেন, অহংকার আর কারও নাগালে না আসার ভাব। সা'দী বলেন, সে অহংকার করল, নাক সিঁটকাল।"
+          },
+          {
+            "en": "Qatadah, in al-Qurtubi, describes the result simply: when he is told to go easy, he grows bolder in disobedience. At-Tabari says that he became arrogant, that pride and zeal entered him over what Allah had forbidden him, and that he carried on in his error. We expect advice either to help or to be ignored. With this man it did something worse: the call to stop became a reason to go on.",
+            "bn": "ফল কী হলো, কুরতুবীর আনা কাতাদার কথায় তা সোজাসুজি আছে: তাকে যখন বলা হয়, একটু থামো, গুনাহে তার সাহস আরও বেড়ে যায়। তাবারী বলেন, সে অহংকার করল, আল্লাহর হারাম করা কাজ নিয়েই তার ভেতরে গর্ব আর জেদ ঢুকল, আর সে নিজের ভ্রান্তিতে এগিয়েই চলল। আমরা ধরে নিই, উপদেশে হয় কাজ হবে, নয়তো কেউ তা কানে তুলবে না। এ লোকের বেলায় হলো আরও খারাপ কিছু। থামতে বলাটাই হয়ে গেল তার চালিয়ে যাওয়ার কারণ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Small Letter, Four Readings",
+          "bn": "ছোট্ট এক হরফের চার পাঠ"
+        },
+        "p": [
+          {
+            "en": "The phrase ends with bil-ithm, and al-Qurtubi notes that its first letter, the ba, changes meaning with the interpretation. On the first reading, pride carried him to sin. Al-Baghawi has it so: 'izzah and the zeal of the days of ignorance drove him to act in sin, which he explains as wrongdoing. Al-Muyassar agrees that arrogance and that zeal carry him to still more sins. Here the new sin comes after the advice, and pride is what produces it.",
+            "bn": "কথাটা শেষ হয়েছে বিল ইসম দিয়ে। কুরতুবী জানান, এর প্রথম হরফ 'বা'-র অর্থ ব্যাখ্যাভেদে বদলে যায়। প্রথম পাঠে, অহংকার তাকে গুনাহর দিকে নিয়ে গেল। বাগাভীর ব্যাখ্যা এমনই: ইযযাত আর জাহিলিয়াতের জেদ তাকে গুনাহর কাজে ঠেলে দিল। গুনাহ বলতে তিনি এখানে বোঝান জুলুম। মুয়াসসারও বলে, অহংকার আর জাহিলিয়াতের জেদ তাকে আরও গুনাহর দিকে টেনে নেয়। এ পাঠে নতুন গুনাহটা আসে উপদেশের পরে, আর তার জন্ম অহংকার থেকে।"
+          },
+          {
+            "en": "On the second, the ba stands for because of. Pride kept him from accepting the admonition because of the sin in his heart, and al-Qurtubi says that this sin is hypocrisy. Al-Baghawi records the same view without naming who held it. Ibn Kathir's gloss runs close to it: zeal and anger took him by reason of the sins he held within him. Now the order is reversed. The sin was there first, and it made the advice unbearable.",
+            "bn": "দ্বিতীয় পাঠে 'বা' মানে কারণে। অন্তরে যে গুনাহ ছিল, তার কারণেই অহংকার তাকে উপদেশ মানতে দিল না। কুরতুবী বলেন, সেই গুনাহ হলো নিফাক। বাগাভীও এ মত আনেন, তবে কার মত তা বলেন না। ইবন কাসীরের ব্যাখ্যা এর কাছাকাছি: তার ভেতরে যেসব গুনাহ জমে ছিল, সেগুলোর কারণেই জেদ আর রাগ তাকে পেয়ে বসল। এবার ক্রমটা উল্টে গেল। গুনাহ আগে থেকেই ছিল, আর উপদেশ অসহ্য লাগল সেই গুনাহর কারণেই।"
+          },
+          {
+            "en": "Al-Qurtubi has two more. The ba may mean with: pride took him together with sin. Or pride took him through what made him sinful, that is, he committed disbelief for the sake of pride and the zeal of ignorance; beside this he sets 38:2, those who disbelieve are in pride and dissension. As-Sa'di does not discuss the letter, but says the man joins acts of disobedience to arrogance towards his advisers. The readings differ over which came first. All of them find pride and sin in the same place.",
+            "bn": "কুরতুবী আরও দুটি পাঠ আনেন। একটিতে 'বা' মানে সঙ্গে: অহংকার তাকে ধরল গুনাহ সমেত। অন্যটিতে অহংকার তাকে ধরল এমন কিছু দিয়ে, যা তাকে গুনাহগার বানায়। অর্থাৎ অহংকার আর জাহিলিয়াতের জেদের খাতিরে সে কুফর করে বসল। এর পাশে তিনি রাখেন ৩৮:২ আয়াত: যারা কুফর করেছে, তারা আছে অহংকার আর বিরোধিতার মধ্যে। সা'দী হরফটি নিয়ে আলোচনা করেন না। তবে তিনি বলেন, লোকটি একসঙ্গে দুটোই করে, গুনাহর কাজ আর উপদেশদাতাদের সামনে অহংকার। কোনটা আগে, তা নিয়ে পাঠগুলোর মত আলাদা। কিন্তু অহংকার আর গুনাহকে সব পাঠই এক জায়গায় পায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Wrongdoer, or Al-Akhnas",
+          "bn": "সব ফাসিক, নাকি শুধু আখনাস"
+        },
+        "p": [
+          {
+            "en": "Who is he? At-Tabari says the commentators differed, and he gives both sides. Some said the verse means every wrongdoer and hypocrite. Under that view he places two reports, one from 'Ali and one in which Ibn 'Abbas speaks before 'Umar; both hear these verses, up to 2:207, as two men in conflict, and they are only mentioned here. Others said it means al-Akhnas ibn Shariq, whose story is told under 2:205. At-Tabari's own paraphrase speaks of this hypocrite, without a name.",
+            "bn": "লোকটি কে? তাবারী বলেন, এ নিয়ে তাফসীরকারদের মতভেদ আছে, আর তিনি দুই পক্ষের কথাই আনেন। একদল বলেন, আয়াতটি প্রত্যেক ফাসিক আর মুনাফিকের কথা বলছে। এ মতের নিচে তিনি দুটি বর্ণনা রাখেন। একটি আলী (রাঃ) থেকে, আরেকটিতে উমর (রাঃ)-এর সামনে ইবন আব্বাস (রাঃ) কথা বলেন। দুটিতেই ২:২০৭ পর্যন্ত এই আয়াতগুলোকে দেখা হয়েছে দুজন মানুষের সংঘাত হিসেবে। এখানে শুধু উল্লেখটুকু থাকল। অন্যরা বলেন, আয়াতটি আখনাস ইবন শারীকের কথা বলছে, যার কাহিনি ২:২০৫ আয়াতের আলোচনায় আছে। তাবারী নিজের ব্যাখ্যায় বলেন শুধু 'এই মুনাফিক', কোনো নাম নেন না।"
+          },
+          {
+            "en": "Al-Qurtubi opens with a line that widens the frame and then turns it towards the believer. This, he says, is the description of the disbeliever and of the hypocrite carried away with himself in vanity. Then he adds that it is disliked for a believer to let haraj, the discomfort of being pressed, drop him into any part of this. The verse passes no verdict on that believer. But, as this page reads the caution, someone who hates being cornered can still pick up something of that manner.",
+            "bn": "কুরতুবীর প্রথম বাক্যটি ছবিটাকে বড় করে, তারপর ঘুরিয়ে দেয় মুমিনের দিকে। তিনি বলেন, এ হলো কাফিরের বর্ণনা, আর সেই মুনাফিকের, যে নিজেকে নিয়ে গর্বে মশগুল। এরপর যোগ করেন, চাপে পড়ার অস্বস্তি যেন মুমিনকে এর কোনো অংশে ফেলে না দেয়; তার জন্য তা অপছন্দনীয়। আয়াত সেই মুমিনের উপর কোনো রায় দেয় না। তবে এই লেখা সতর্কবাণীটি এভাবে পড়ে: কোণঠাসা হতে যার ভালো লাগে না, তার মধ্যেও সেই স্বভাবের কিছুটা ঢুকে পড়তে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Hell Is Called Enough",
+          "bn": "জাহান্নামই যখন যথেষ্ট"
+        },
+        "p": [
+          {
+            "en": "Fa-hasbuhu Jahannam: Hell is enough for him. Ibn Kathir and at-Tabari both take it as punishment enough for what he did. Al-Qurtubi hears a tone in it, the way one says to a man, enough for you is what has befallen you, when one finds it grave and wants him to feel its gravity. The same word can also console, and this link is the page's own: in 65:3, whoever relies on Allah, He is enough for him.",
+            "bn": "ফাহাসবুহু জাহান্নাম: জাহান্নামই তার জন্য যথেষ্ট। ইবন কাসীর আর তাবারী দুজনেই বোঝেন, সে যা করেছে তার শাস্তি হিসেবে এটুকুই যথেষ্ট। কুরতুবী এর মধ্যে একটা সুর শোনেন। কারও উপর বড় বিপদ নামলে আমরা যেমন বলি, তোমার যা হয়েছে তা-ই তোমার জন্য যথেষ্ট। বিপদটাকে আমরা গুরুতর মনে করি, আর চাই সেও এর ভার টের পাক। এই একই শব্দ আবার সান্ত্বনাও দেয়, এ যোগসূত্রও এই লেখার নিজের। ৬৫:৩ আয়াতে আছে, যে আল্লাহর উপর ভরসা করে, তিনিই তার জন্য যথেষ্ট।"
+          },
+          {
+            "en": "Then al-mihad. At-Tabari reads a bed and what is laid beneath a person, and says the man spread it for himself by his hypocrisy, his wickedness and his rebellion against his Lord. Al-Baghawi and al-Muyassar also say bed. As-Sa'di reads abode and dwelling, with lasting punishment, unbroken grief and no hope of reward. Al-Qurtubi gives two reasons for the name: Hell is where the disbelievers settle, or it is given to them in place of a bed, as a painful punishment is elsewhere announced as glad tidings.",
+            "bn": "এরপর আসে মিহাদ। তাবারীর মতে এর অর্থ বিছানা, যা মানুষের নিচে পাতা থাকে। তিনি বলেন, লোকটি নিজের নিফাক, পাপাচার আর রবের অবাধ্যতা দিয়ে নিজেই নিজের জন্য এটি পেতেছে। বাগাভী ও মুয়াসসারও বলেন বিছানা। সা'দী বলেন ঠিকানা আর বাসস্থান, যেখানে আছে স্থায়ী আযাব, একটানা দুশ্চিন্তা, আর সওয়াবের কোনো আশা নেই। জাহান্নামকে বিছানা বলার দুটি কারণ দেন কুরতুবী। হয় এটাই কাফিরদের থাকার জায়গা, নয়তো বিছানার বদলে এটাই তাদের দেওয়া হবে, যেমন কুরআনে অন্যত্র যন্ত্রণাদায়ক শাস্তির খবরকেও সুসংবাদ বলা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Zeal Against the Word of Taqwa",
+          "bn": "তাকওয়ার কথার মুখোমুখি জেদ"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir sets another verse beside it. In 22:72, when Allah's clear verses are recited to them, denial shows on the faces of those who disbelieve, and they all but attack the reciters; the answer they receive names the Fire. He finds the two alike, and says this is why 2:206 ends with Hell being enough for him. In both, a reminder meets a flare of anger.",
+            "bn": "ইবন কাসীর এ আয়াতের পাশে আরেকটি আয়াত রাখেন। ২২:৭২ আয়াতে আছে, কাফিরদের সামনে আল্লাহর স্পষ্ট আয়াত পড়া হলে তাদের চেহারায় অস্বীকৃতি ফুটে ওঠে। যারা পড়ছে, তাদের উপর তারা প্রায় ঝাঁপিয়ে পড়ে। জবাবে তাদের শোনানো হয় আগুনের কথা। ইবন কাসীর দুই আয়াতে মিল দেখেন, আর বলেন, এ কারণেই ২:২০৬ শেষ হয়েছে জাহান্নাম যথেষ্ট হওয়ার কথায়। দুই জায়গাতেই স্মরণ করিয়ে দেওয়ার জবাবে রাগ জ্বলে ওঠে।"
+          },
+          {
+            "en": "Two more verses stand close by. No tafsir fetched here cites them, so the link is this article's own. In 48:26 those who disbelieve put in their hearts the zeal of ignorance, the very phrase al-Baghawi, al-Qurtubi and al-Muyassar use here, while Allah sends down calm on His Messenger and the believers and holds them to the word of taqwa. And 63:8 answers a boast of the hypocrites: 'izzah belongs to Allah, His Messenger and the believers. Honour itself is no fault; this man's was guarding a sin.",
+            "bn": "আরও দুটি আয়াত এর খুব কাছাকাছি। এখানে আনা কোনো তাফসীর এগুলোর উল্লেখ করেনি, তাই যোগসূত্রটা এই লেখার নিজের। ৪৮:২৬ আয়াতে কাফিররা অন্তরে জায়গা দেয় জাহিলিয়াতের জেদকে। বাগাভী, কুরতুবী আর মুয়াসসার এ লোকের বেলায় ঠিক এই কথাটিই ব্যবহার করেন। আর আল্লাহ তাঁর রাসূল ও মুমিনদের উপর প্রশান্তি নামান, তাকওয়ার কথায় তাঁদের অটল রাখেন। ৬৩:৮ আয়াতে মুনাফিকদের এক বড়াইয়ের জবাব আসে: ইযযাত আল্লাহর, তাঁর রাসূলের আর মুমিনদের। সম্মান নিজে দোষের কিছু নয়। দোষ এখানে যে, এ লোকের ইযযাত পাহারা দিচ্ছিল একটা গুনাহকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mind Yourself, He Answers",
+          "bn": "জবাবে সে বলে, নিজেকে সামলাও"
+        },
+        "p": [
+          {
+            "en": "The commentators bring the verse into ordinary life through a Companion's words. Al-Baghawi has 'Abdullah ibn Mas'ud say that among the greatest sins with Allah is that a servant is told to fear Allah and replies, mind yourself. Al-Qurtubi, from 'Abdullah, words it differently: it is sin enough for a man that his brother tells him to fear Allah and he says, mind yourself, does someone like you advise me? Neither gives a chain. The reply says nothing about the deed. It only asks who dares to speak.",
+            "bn": "একজন সাহাবীর কথা দিয়ে তাফসীরকারেরা আয়াতটিকে নামিয়ে আনেন প্রতিদিনের জীবনে। বাগাভী আবদুল্লাহ ইবন মাসউদ (রাঃ)-এর কথা আনেন: আল্লাহর কাছে সবচেয়ে বড় গুনাহগুলোর একটি হলো, বান্দাকে বলা হয় আল্লাহকে ভয় করো, আর সে জবাব দেয়, নিজেকে সামলাও। কুরতুবী আবদুল্লাহ (রাঃ) থেকে আনেন অন্য ভাষায়: মানুষের গুনাহগার হওয়ার জন্য এটুকুই যথেষ্ট যে তার ভাই তাকে বলে আল্লাহকে ভয় করো, আর সে বলে, নিজেকে সামলাও, তোমার মতো লোক আমাকে উপদেশ দেয়! দুজনের কেউ সনদ দেননি। জবাবটায় কাজটার কথা একবারও নেই। আছে শুধু প্রশ্ন, আমাকে বলার সাহস তোমার হলো কী করে?"
+          },
+          {
+            "en": "Both commentators also relate the opposite response, again without a chain. In al-Baghawi, 'Umar ibn al-Khattab is told to fear Allah and lays his cheek on the ground in humility before Him. In al-Qurtubi, Harun ar-Rashid hears the same words from a man with an unmet need, gets down from his mount and prostrates, remembering this verse. These are mentioned here only as stories the commentators relate.",
+            "bn": "উল্টো ছবিও দুজনেই আনেন, এবারও সনদ ছাড়া। বাগাভীর বর্ণনায় উমর ইবনুল খাত্তাব (রাঃ)-কে আল্লাহকে ভয় করতে বলা হলে তিনি আল্লাহর সামনে বিনয়ে নিজের গাল মাটিতে রাখেন। কুরতুবীর বর্ণনায় হারুন আর-রশীদ একই কথা শোনেন এমন একজনের মুখে, যার প্রয়োজন মেটেনি। এই আয়াত মনে পড়ায় তিনি বাহন থেকে নেমে সিজদায় পড়ে যান। তাফসীরকারদের বলা কাহিনি হিসেবেই এগুলোর উল্লেখ থাকল, এর বেশি কিছু নয়।"
+          },
+          {
+            "en": "The commentaries fetched for this verse bring no hadith of the Prophet ﷺ on it. A general narration, not attached to it, carries the same counsel. In al-Bukhari (1283), from Anas ibn Malik, the Prophet ﷺ told a woman weeping beside a grave to fear Allah and be patient, and she sent him away, not recognising him. When she learned who he was, she went to him. The article on 12:83 has the wording. Hers was grief, not this man's pride, so a sharp reply is not always arrogance; and she came back.",
+            "bn": "এ আয়াতের জন্য আনা তাফসীরগুলোতে নবী ﷺ-এর কোনো হাদীস নেই। তবে একটি সাধারণ বর্ণনায় একই উপদেশ আছে, যদিও তা এ আয়াতের সঙ্গে যুক্ত নয়। বুখারীতে (১২৮৩) আনাস ইবন মালিক (রাঃ) থেকে এসেছে, কবরের পাশে কাঁদছিল এমন এক নারীকে নবী ﷺ আল্লাহকে ভয় করতে আর সবর করতে বলেছিলেন। সে তাঁকে চিনতে না পেরে সরে যেতে বলে। পরে তাঁর পরিচয় জেনে সে নিজেই তাঁর কাছে যায়। পুরো ভাষ্যটি আছে ১২:৮৩ আয়াতের লেখায়। তার মধ্যে ছিল শোক, এ লোকের অহংকার নয়। তাই কড়া জবাব মানেই অহংকার, এমন নয়। আর সে ফিরেও এসেছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Seconds After Being Corrected",
+          "bn": "ভুল ধরিয়ে দেওয়ার পরের মুহূর্তগুলো"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes a hypocrite whose description, at-Tabari says, Allah gave to His Prophet ﷺ, and a punishment that is Allah's alone to give. It licenses nothing against any living person or community. No one may point to a person who argues, falls silent or turns advice down and call them this man. Nor are the words fear Allah a tool for ending a fair argument or covering your own wrong. The commentators call them advice, and advice wishes its hearer well.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি এমন এক মুনাফিকের বর্ণনা দেয়, তাবারীর ভাষায় যার পরিচয় আল্লাহ নিজেই তাঁর নবী ﷺ-কে জানিয়েছিলেন। আর যে শাস্তির কথা আছে, তা দেওয়ার মালিক কেবল আল্লাহ। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছুরই অনুমতি এ আয়াত দেয় না। কেউ তর্ক করলে, চুপ করে গেলে বা উপদেশ না মানলে তাকে দেখিয়ে বলা যাবে না, এ-ই সেই লোক। আবার ন্যায্য তর্ক থামাতে বা নিজের অন্যায় ঢাকতে 'আল্লাহকে ভয় করো' কথাটাকে হাতিয়ার বানানোও চলে না। তাফসীরকারেরা একে বলেন উপদেশ, আর উপদেশ তো শ্রোতার ভালোই চায়।"
+          },
+          {
+            "en": "The question left over is about you, and about a few seconds. Your spouse says you were unfair to your brother. A child repeats a rule you have just broken. Heat rises before thought does, and it brings ready sentences: who are you to say, look at yourself. Feeling that heat is one thing, and letting it answer is another. The only useful question is whether what they said is true.",
+            "bn": "যে প্রশ্নটা বাকি থাকে, তা আপনাকে নিয়ে, আর মাত্র কয়েকটা মুহূর্ত নিয়ে। ঘরের মানুষটি বললেন, ভাইয়ের সঙ্গে আপনি অন্যায় করেছেন। আপনি এইমাত্র যে নিয়ম ভাঙলেন, সন্তান সেটাই আপনাকে মনে করিয়ে দিল। ভাবার আগেই মাথা গরম হয়ে ওঠে, আর জবাবও তৈরি থাকে: তুমি বলার কে, আগে নিজেকে দেখো। রাগ টের পাওয়া এক কথা, আর রাগকে জবাব দিতে দেওয়া আরেক কথা। তখন কাজের প্রশ্ন একটাই: কথাটা কি সত্য?"
+          },
+          {
+            "en": "So say less in the first minute. If the advice is true, say so aloud and stop, however clumsily it was put. If it is mistaken, say that calmly too. As-Sa'di closes his comment by seeking refuge with Allah from such people's state. In that spirit, here is a plain prayer of this page's own, not a narration: O Allah, when I am told to fear You, let those words take hold of me before pride does, and do not let me spread for myself a bed I could never bear.",
+            "bn": "তাই প্রথম মিনিটে কথা কম বলুন। উপদেশ সত্য হলে মুখে স্বীকার করুন, আর কাজটা থামান, বলার ধরনটা সুন্দর না হলেও। কথাটা ভুল হলে সেটাও শান্তভাবে বলুন। সা'দী তাঁর আলোচনা শেষ করেন এদের অবস্থা থেকে আল্লাহর আশ্রয় চেয়ে। সেই সুরেই সহজ ভাষায় একটি দোয়া রইল, এটি এই লেখার নিজের, কোনো বর্ণনা নয়: হে আল্লাহ, আমাকে যখন আপনাকে ভয় করতে বলা হয়, অহংকারের আগে সেই কথাটাই যেন আমাকে ধরে। আর যে বিছানা আমি কোনোদিন সইতে পারব না, নিজের জন্য তা যেন নিজের হাতে না পাতি।"
+          }
+        ]
+      }
+    ]
+  },
   "2:208-209": {
     "sections": [
       {
