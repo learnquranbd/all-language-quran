@@ -2975,6 +2975,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "35:43": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Pride Behind the Flight",
+          "bn": "পালানোর পেছনে যে অহংকার"
+        },
+        "p": [
+          {
+            "en": "The verse begins in the middle of a sentence. 35:42 ended with people who had sworn to follow a warner and who, when he came, were increased only in flight. Istikbaran fi al-ard, arrogance in the land, is the next thing said. Al-Baghawi gives the grammar that ties the two: istikbaran stands as a badal, a substitute, for the word flight. At-Tabari puts it in plain prose: they fled, out of arrogance in the land. The oath and the flight have their own reflection at 35:42; this verse says what was underneath.",
+            "bn": "আয়াতটি শুরু হয় বাক্যের মাঝখান থেকে। ৩৫:৪২ শেষ হয়েছিল এমন লোকদের কথায়, যারা কসম খেয়েছিল সতর্ককারীর পথ ধরবে, অথচ তিনি এলে তাদের পালানোটাই শুধু বাড়ল। ঠিক তার পরের কথা ইসতিকবারান ফিল আরদ: জমিনে অহংকার। কথা দুটি ব্যাকরণে কীভাবে বাঁধা, বাগাভী তা বলে দেন: ইসতিকবারান এখানে 'পালানো' শব্দটির বদল, অর্থাৎ তার জায়গায় বসা শব্দ। তাবারী বলেন সাদা গদ্যে: তারা পালাল জমিনে অহংকার করে। কসম আর পালানোর কথা ৩৫:৪২-এর আলোচনায় আছে। এ আয়াত বলে, তার তলায় কী ছিল।"
+          },
+          {
+            "en": "Arrogance toward what? Ibn Kathir says they were too proud to follow the signs of Allah. Al-Qurtubi calls it an insolent refusal of faith. Al-Muyassar looks at the people around them: arrogance in the land over the creation. As-Sa'di joins the two directions, over the creation and over the truth. The pairing is easy to recognise. Someone who has settled that he stands above others will find it hard to accept a truth that reaches him through one of them, and harder still to be seen accepting it.",
+            "bn": "কিসের সামনে এই অহংকার? ইবন কাসীর বলেন, আল্লাহর আয়াত মেনে চলতে তাদের অহংকারে বেধেছিল। কুরতুবীর ভাষায় এটা ঈমানের সামনে ঔদ্ধত্য। মুয়াসসার তাকায় আশপাশের মানুষের দিকে: জমিনে সৃষ্টির উপর বড়াই। সা'দী দুটি দিক এক করেন, সৃষ্টির উপর আর সত্যের উপর। এই জোড়াটা আমাদের চেনা। যে ধরেই নিয়েছে সে অন্যদের উপরে, তাদেরই একজনের হাত দিয়ে সত্য এলে তা মেনে নেওয়া তার জন্য কঠিন। আর মেনে নিচ্ছে, এটা লোকে দেখুক, তা আরও কঠিন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Oath Sworn for Onlookers",
+          "bn": "লোক দেখানো এক কসম"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di goes back to the oath itself and reads it again in this light. Their swearing, he says, was not for a good purpose or in search of the truth; had it been, they would have been granted it. It came from arrogance, and from a gilding of their own speech. By it they wanted plotting and deception: to pass for the people of truth, eager in seeking it, so that the gullible would be taken in and followers would walk behind them. Al-Muyassar gives the same judgement more briefly.",
+            "bn": "সা'দী ফিরে যান কসমটার কাছেই, আর এই আলোয় তা নতুন করে পড়েন। তিনি বলেন, তাদের কসম কোনো ভালো উদ্দেশ্যে ছিল না, সত্যের খোঁজেও ছিল না; থাকলে তারা সত্য পাওয়ার তাওফিক পেত। কসম এসেছিল অহংকার থেকে, আর কথার উপর চড়ানো চাকচিক্য থেকে। এ দিয়ে তারা চেয়েছিল চক্রান্ত আর ধোঁকা: লোকে তাদের সত্যের মানুষ ভাবুক, সত্যের জন্য ব্যাকুল ভাবুক, যাতে সরল মানুষ ধোঁকা খায় আর অনুসারীরা পেছনে হাঁটে। মুয়াসসার একই রায় দেয় আরও অল্প কথায়।"
+          },
+          {
+            "en": "On this reading the plot did not start after the warner came. The solemn words were already part of it, aimed at whoever was listening. That is not the only motive given. The reflection on 35:42 follows al-Qurtubi and al-Baghawi: the oath grew from scorn for communities that had denied their messengers, and al-Qurtubi adds that the Arabs used to wish for a messenger of their own. A wish and a performance can live in the same crowd, even in the same person. Which of the two filled a given heart is not for us to sort; 35:38 says who knows what the breasts hold.",
+            "bn": "এভাবে পড়লে চক্রান্তটা সতর্ককারী আসার পরে শুরু হয়নি। ওই ভারী কথাগুলোই ছিল তার অংশ, যারা শুনছিল তাদের দিকে তাক করা। তবে তাফসীরে এটাই একমাত্র উদ্দেশ্য নয়। ৩৫:৪২-এর আলোচনা চলেছে কুরতুবী আর বাগাভীর কথা ধরে: যেসব সম্প্রদায় নিজেদের রাসূলদের অস্বীকার করেছিল, তাদের প্রতি অবজ্ঞা থেকেই এসেছিল কসমটা। কুরতুবী আরও বলেন, আরবরা নিজেদের একজন রাসূল চাইত। সত্যিকারের চাওয়া আর লোক দেখানো একই ভিড়ে থাকতে পারে, একই মানুষের মধ্যেও। দুটির কোনটা কার অন্তরে ছিল, তা বাছাই করা আমাদের কাজ নয়। বুকের ভেতরের খবর কে রাখেন, ৩৫:৩৮ তা বলে দিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Plotting Was",
+          "bn": "চক্রান্তটা আসলে কী ছিল"
+        },
+        "p": [
+          {
+            "en": "Wa-makra al-sayyi': and the plotting of evil. The commentators do not all point at the same thing. At-Tabari first calls it an evil deception, in that they kept the weak from following the Prophet ﷺ while disbelieving in him themselves; then he says the plotting here is shirk, and reports that from Qatada. Al-Kalbi, in al-Baghawi, says it was their coming together on shirk and on killing the Prophet ﷺ. Ibn Kathir says they plotted against people by barring them from the way of Allah.",
+            "bn": "ওয়া মাকরাস সায়্যি: আর মন্দের চক্রান্ত। তাফসীরকারেরা সবাই একই জিনিসের দিকে আঙুল তোলেন না। তাবারী প্রথমে একে বলেন মন্দ এক ধোঁকা, কারণ তারা নিজেরা নবী ﷺ-কে অস্বীকার করেছে, আবার দুর্বলদেরও তাঁর অনুসরণ থেকে ঠেকিয়েছে। তারপর বলেন, এখানে চক্রান্ত মানে শিরক, আর কথাটা বর্ণনা করেন কাতাদা থেকে। বাগাভীর উদ্ধৃতিতে কালবী বলেন, শিরক আর নবী ﷺ-কে হত্যার উপর তাদের একজোট হওয়াটাই চক্রান্ত। ইবন কাসীর বলেন, মানুষকে আল্লাহর পথ থেকে ঠেকিয়ে তারা মানুষের সঙ্গেই চক্রান্ত করেছিল।"
+          },
+          {
+            "en": "Al-Qurtubi supplies a motive. The evil deed was disbelief and deceiving the weak, and they held people back from faith li-yakthura atba'uhum, so that their own followers would be many. So the readings differ in what they put first: a false worship, a threat to a life, or a campaign among ordinary people. In al-Qurtubi's reading, as in as-Sa'di's, the listener is what the plot is made of. He is someone to be added to a crowd, and nobody tells him so.",
+            "bn": "কুরতুবী একটা উদ্দেশ্যও জানান। মন্দ কাজটা ছিল কুফর আর দুর্বলদের ধোঁকা দেওয়া; মানুষকে তারা ঈমান থেকে ফেরাত লি-ইয়াকসুরা আতবাউহুম, যাতে নিজেদের অনুসারী বাড়ে। তাহলে ব্যাখ্যাগুলোর তফাত হলো কে কোনটাকে সামনে রাখেন: বাতিল ইবাদত, একজনের প্রাণের উপর হুমকি, নাকি সাধারণ মানুষের মধ্যে চালানো প্রচারণা। কুরতুবীর ব্যাখ্যায়, সা'দীর ব্যাখ্যাতেও, যে শুনছে তাকে দিয়েই চক্রান্তটা গড়া। তাকে দরকার শুধু দল ভারী করতে, আর সে কথা তাকে কেউ বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Phrase, Two Recitations",
+          "bn": "এক কথা, দুই কিরাআত"
+        },
+        "p": [
+          {
+            "en": "Word for word the phrase is the plotting of the evil. At-Tabari explains that evil is really a description of the plotting, although the two words are joined as if one owned the other, and he compares haqq al-yaqin, the certain truth, in 56:95. Al-Baghawi says the same: the plotting has been joined to its own quality. The next clause then sets the pair side by side in the ordinary way, noun and adjective, al-makru al-sayyi'u, the evil plot.",
+            "bn": "শব্দে শব্দে কথাটা দাঁড়ায় 'মন্দের চক্রান্ত'। তাবারী বুঝিয়ে দেন, মন্দ আসলে চক্রান্তেরই গুণ, যদিও শব্দ দুটি জোড়া হয়েছে এমনভাবে যেন একটা আরেকটার মালিক। তিনি মিলিয়ে দেখান ৫৬:৯৫-এর হাক্কুল ইয়াকীন, সুনিশ্চিত সত্য। বাগাভীও তা-ই বলেন: চক্রান্তকে জুড়ে দেওয়া হয়েছে তার নিজের গুণের সঙ্গে। এর পরের অংশেই শব্দ দুটি বসেছে সাধারণ নিয়মে, আগে বিশেষ্য পরে বিশেষণ: আল-মাকরুস সায়্যিউ, মন্দ চক্রান্ত।"
+          },
+          {
+            "en": "There is also a difference in recitation. Most reciters of the great cities, at-Tabari reports, give the last letter of al-sayyi' its vowel, and that is the reading he prefers. The reciter Hamza, and al-A'mash with him, read it without one. Al-Baghawi explains this as lightening, and others, in al-Qurtubi, as a pause where the sense is complete. Al-Qurtubi relays al-Qushayri's rule for such readings: what is firmly established as recited by the Prophet ﷺ has to be accepted. On either explanation the sense of the phrase stays the same.",
+            "bn": "কিরাআতেও একটা পার্থক্য আছে। তাবারী জানান, বড় শহরগুলোর বেশির ভাগ কারী আস-সায়্যি শব্দের শেষ হরফে হরকত দিয়ে পড়েন, আর এই কিরাআতই তাঁর পছন্দ। কারী হামযা, আর তাঁর সঙ্গে আ'মাশ, পড়েন হরকত ছাড়া। বাগাভীর মতে এটা উচ্চারণ হালকা করার জন্য; কুরতুবীর উদ্ধৃত অন্যদের মতে এখানে কথা পূর্ণ হয়েছে বলে থামা। এমন কিরাআত নিয়ে কুরতুবী কুশাইরীর নীতিটা তুলে ধরেন: নবী ﷺ পড়েছেন বলে যা সুপ্রতিষ্ঠিত, তা মানতেই হবে। দুই ব্যাখ্যার যেটাই ধরি, কথাটার অর্থ একই থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Down on Its Own People",
+          "bn": "নিজের লোকদের উপরেই নামে"
+        },
+        "p": [
+          {
+            "en": "Wa-la yahiqu al-makru al-sayyi'u illa bi-ahlihi: and the evil plot closes in on none but its own people. The verb, which carries both coming down and surrounding, is explained in the reflection on 6:10. What exactly comes down? At-Tabari is careful here: it is the makruh of that plotting, the hateful thing in it, that settles on no one but those who plotted. Al-Baghawi says the harm of their plotting returns to them, and quotes Ibn 'Abbas (RA): the outcome of shirk falls only on whoever commits it.",
+            "bn": "ওয়ালা ইয়াহীকুল মাকরুস সায়্যিউ ইল্লা বিআহলিহ: মন্দ চক্রান্ত তার নিজের লোকদের ছাড়া আর কাউকে ঘিরে ধরে না। ক্রিয়াটির মধ্যে নেমে আসা আর ঘিরে ফেলা, দুটো অর্থই আছে; ৬:১০-এর আলোচনায় তার ব্যাখ্যা দেওয়া আছে। কিন্তু নেমে আসে ঠিক কী? তাবারী এখানে মেপে কথা বলেন: ওই চক্রান্তের মাকরূহ, অর্থাৎ তার ভেতরের অপছন্দের জিনিসটা, চক্রান্তকারীদের ছাড়া আর কারও উপর নামে না। বাগাভী বলেন, চক্রান্তের ক্ষতি তাদের কাছেই ফেরে। তিনি ইবন আব্বাস (রাঃ)-এর কথাও আনেন: শিরকের পরিণাম কেবল তার উপরেই পড়ে, যে শিরক করে।"
+          },
+          {
+            "en": "When did it return? Al-Baghawi answers that they were killed on the day of Badr, and al-Qurtubi passes on the same as something that has been said. As-Sa'di sees a return of another kind. In these very words, he writes, Allah made it clear to His servants that they were lying in those oaths; their disgrace became plain, their bad intention was known, and their plot went back to their own throats. A plot needs to stay hidden. This one is recited aloud, and on his reading the oath meant to win trust has become the evidence.",
+            "bn": "ফিরল কখন? বাগাভীর জবাব, বদরের দিন তারা নিহত হয়েছিল। কুরতুবী একই কথা আনেন 'বলা হয়েছে' বলে। সা'দী দেখেন আরেক রকমের ফিরে আসা। তিনি লেখেন, ঠিক এই কথাগুলোতেই আল্লাহ বান্দাদের কাছে স্পষ্ট করে দিলেন যে ওই কসমে তারা মিথ্যা বলেছিল। তাদের লাঞ্ছনা প্রকাশ পেল, খারাপ নিয়তটা জানা গেল, চক্রান্ত ফিরে গেল তাদের নিজেদের গলায়। চক্রান্ত বাঁচে গোপন থাকলে। অথচ এটা এখন উঁচু গলায় তিলাওয়াত হয়, আর তাঁর ব্যাখ্যায় বিশ্বাস কুড়ানোর জন্য খাওয়া কসমটাই হয়ে গেছে তাদের বিরুদ্ধে প্রমাণ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Pit Dug for a Brother",
+          "bn": "ভাইয়ের জন্য খোঁড়া গর্ত"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi relates a short exchange. Ka'b said to Ibn 'Abbas (RA) that he found in the Torah: whoever digs a pit for his brother falls into it. Ibn 'Abbas replied that he could show him the same in the Qur'an. Where? Ka'b asked. Then read, he said, and recited this clause. Al-Qurtubi gives no chain for it, and sets beside it an Arab proverb about the man who digs a well for his brother and falls into it face down. It is a conversation between two people, passed on as a report. It is not a hadith.",
+            "bn": "কুরতুবী ছোট একটা কথোপকথন বর্ণনা করেন। কা'ব ইবন আব্বাস (রাঃ)-কে বললেন, তাওরাতে তিনি পান: যে তার ভাইয়ের জন্য গর্ত খোঁড়ে, সে নিজেই তাতে পড়ে। ইবন আব্বাস বললেন, একই কথা তিনি কুরআনেও দেখাতে পারেন। কা'ব জানতে চাইলেন, কোথায়? তিনি বললেন, তাহলে পড়ুন; তারপর শোনালেন আয়াতের এই অংশটুকু। কুরতুবী এর কোনো সনদ দেননি। পাশে রেখেছেন আরবদের একটা প্রবাদ, যেখানে ভাইয়ের জন্য কুয়া খুঁড়ে মানুষ নিজেই তাতে উপুড় হয়ে পড়ে। এটা দুজন মানুষের আলাপ, বর্ণনা হিসেবে এসেছে। এটা হাদিস নয়।"
+          },
+          {
+            "en": "Muhammad ibn Ka'b al-Qurazi, in Ibn Kathir, counted this among three things that no one does and then escapes before it comes down on him: plotting, wronging others and breaking a pledge. He found each confirmed in the Book of Allah, this verse for the first, 10:23 for the second and 48:10 for the third. Put side by side, the three verses have the same turn at the end. The wrong is against yourselves, the breach is against oneself, the plot is for its own people.",
+            "bn": "ইবন কাসীরের উদ্ধৃতিতে মুহাম্মাদ ইবন কা'ব আল-কুরাযী একে গোনেন তিনটি জিনিসের মধ্যে, যা করে কেউ পার পায় না, তা তার উপর নেমে আসেই: চক্রান্ত, অন্যের উপর জুলুম আর অঙ্গীকার ভাঙা। প্রতিটির সমর্থন তিনি পেয়েছেন আল্লাহর কিতাবে। প্রথমটির জন্য এ আয়াত, দ্বিতীয়টির জন্য ১০:২৩, তৃতীয়টির জন্য ৪৮:১০। আয়াত তিনটি পাশাপাশি রাখলে দেখা যায়, শেষের মোড়টা একই। জুলুম নিজেদেরই বিরুদ্ধে, অঙ্গীকার ভাঙা নিজেরই ক্ষতি, আর চক্রান্ত তার নিজের লোকদের জন্য।"
+          },
+          {
+            "en": "Reports raised to the Prophet ﷺ are also brought here. Ibn Kathir has one on the evil plot from Ibn Abi Hatim, through a man who is not named. Al-Qurtubi has one that az-Zuhri relates, on plotting and wronging, and another on plotting and deceit without saying which collection holds it. None of them comes with a grading in these commentaries. They are mentioned here so that a reader who meets them knows where they stand; they are not quoted, and nothing in this reflection rests on them.",
+            "bn": "নবী ﷺ-এর নামে কয়েকটি বর্ণনাও এখানে আনা হয়। ইবন কাসীর ইবন আবী হাতিম থেকে মন্দ চক্রান্ত নিয়ে একটি বর্ণনা আনেন, যার সনদে একজনের নাম বলা নেই। কুরতুবী আনেন যুহরীর বর্ণিত একটি, চক্রান্ত আর জুলুম নিয়ে; আরেকটি আনেন চক্রান্ত আর ধোঁকা নিয়ে, তবে কোন সংকলনে আছে তা বলেন না। এসব তাফসীরে কোনোটিরই মান উল্লেখ নেই। কোথাও এগুলো চোখে পড়লে পাঠক যেন অবস্থাটা জানেন, শুধু সেজন্যই এখানে উল্লেখ করা হলো। এগুলো উদ্ধৃত করা হয়নি, এ আলোচনার কিছুই এগুলোর উপর দাঁড়িয়ে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Waiting for an Old Way",
+          "bn": "পুরোনো রীতির অপেক্ষায়"
+        },
+        "p": [
+          {
+            "en": "Fa-hal yanzuruna illa sunnata al-awwalin: so do they wait for anything but the way of the earlier peoples? Al-Baghawi glosses the verb as waiting. At-Tabari hears Allah asking whether these idolaters await anything except that He bring on them, for their shirk and their denial of His Messenger, the like of what He brought on those before them; Qatada says simply, the punishment of the earlier peoples. As-Sa'di puts it starkly: nothing was left to them but to wait. 35:44 then sends them to look at the ruins.",
+            "bn": "ফাহাল ইয়ানযুরূনা ইল্লা সুন্নাতাল আওয়ালীন: তবে কি তারা আগের লোকদের রীতি ছাড়া আর কিছুর অপেক্ষায় আছে? বাগাভী ক্রিয়াটির অর্থ করেন অপেক্ষা করা। তাবারী এখানে আল্লাহর প্রশ্ন শোনেন: আগের লোকদের উপর তিনি যা নামিয়েছিলেন, নিজেদের শিরক আর তাঁর রাসূলকে অস্বীকারের কারণে এই মুশরিকরা কি নিজেদের উপর তেমন কিছু ছাড়া আর কিছুর অপেক্ষা করছে? কাতাদা সংক্ষেপে বলেন, আগের লোকদের শাস্তি। সা'দীর কথা আরও কঠিন: অপেক্ষা ছাড়া তাদের আর কিছুই বাকি রইল না। এরপর ৩৫:৪৪ তাদের পাঠায় ধ্বংসাবশেষ দেখতে।"
+          },
+          {
+            "en": "The verse ends on two words, tabdil and tahwil: no change in the way of Allah, and no turning of it. At-Tabari explains both as change, since nothing turns back His decree. Al-Qurtubi gives each its own work: no one can alter that way, and no one can turn the punishment away from himself onto another. The reflection on 17:77 follows the phrase through the Qur'an. Here the second word seems to answer the plotter directly. He had planned for somebody else to pay, and the way of Allah does not move a debt to another name.",
+            "bn": "আয়াতের শেষে দুটি শব্দ, তাবদীল আর তাহউইল: আল্লাহর রীতিতে কোনো বদল নেই, তাকে অন্যদিকে ঘোরানোও নেই। তাবারী দুটোরই অর্থ করেন বদল, কারণ আল্লাহর ফয়সালা ফেরানোর কেউ নেই। কুরতুবী দুই শব্দকে দেন দুই কাজ: এ রীতি কেউ বদলাতে পারে না, আর নিজের শাস্তি কেউ অন্যের দিকে ঘুরিয়েও দিতে পারে না। কথাটা কুরআনের আর কোথায় কোথায় এসেছে, ১৭:৭৭-এর আলোচনায় তা আছে। এখানে মনে হয় দ্বিতীয় শব্দটি সরাসরি চক্রান্তকারীকেই জবাব দেয়। সে ভেবেছিল দাম দেবে অন্য কেউ। আল্লাহর রীতি একজনের দেনা আরেকজনের নামে লেখে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Schemer Seems to Win",
+          "bn": "ফন্দিবাজ যখন জিতে যায় মনে হয়"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an raises the question many readers will have. It is common to see someone with an evil plan get away with it, while the loss lands on the person he meant it for. Its first answer comes from Maulana Ashraf Ali Thanavi. What the victim lost is limited to this mortal world; what awaits the plotter in the Hereafter is heavier and lasts longer, and set against that the worldly loss amounts to nothing. On this answer the words none but its own people stand without exception, but the account is not closed in this life.",
+            "bn": "অনেক পাঠকের মনে যে প্রশ্ন আসবে, মাআরিফুল কুরআন সেটাই তোলে। হামেশাই দেখা যায়, মন্দ পরিকল্পনা করে কেউ দিব্যি পার পেয়ে গেল, আর ক্ষতিটা হলো তারই, যার জন্য ফাঁদ পাতা হয়েছিল। প্রথম জবাবটা মাওলানা আশরাফ আলী থানভীর। যার ক্ষতি হলো, তার ক্ষতি এই নশ্বর দুনিয়া পর্যন্তই। চক্রান্তকারীর জন্য আখিরাতে যা আছে তা আরও ভারী, আরও দীর্ঘ; তার পাশে দুনিয়ার ক্ষতি কিছুই নয়। এই জবাবে 'নিজের লোকদের ছাড়া কাউকে নয়' কথাটায় কোনো ব্যতিক্রম থাকে না। শুধু হিসাবটা এ জীবনে শেষ হয় না।"
+          },
+          {
+            "en": "The second answer comes from elders it does not name. Plotting against an innocent person, or wronging him, more often than not falls back on the one who did it in this world too, especially when the victim is helpless, or could have taken revenge and chose to bear it. On this answer the restriction describes what happens in most cases and is not absolute. So one answer keeps the rule whole by looking to the Hereafter, and the other keeps it in this world as the usual course. Ma'arif sets down both and ends with Allah knows best.",
+            "bn": "দ্বিতীয় জবাবটা সে আনে কয়েকজন বুজুর্গের বরাতে, নাম না বলে। নিরপরাধ মানুষের বিরুদ্ধে চক্রান্ত বা জুলুম করলে বেশির ভাগ সময় তা এ দুনিয়াতেও জালিমের উপরেই ফিরে আসে। বিশেষ করে যখন মজলুম অসহায়, কিংবা বদলা নেওয়ার ক্ষমতা থাকা সত্ত্বেও সয়ে যায়। এই জবাবে আয়াতের কথাটা বেশির ভাগ ক্ষেত্রের নিয়ম, ব্যতিক্রমহীন নয়। তাহলে একটি জবাব আখিরাতের দিকে তাকিয়ে নিয়মটাকে পুরো রাখে, অন্যটা দুনিয়াতেই রাখে, সচরাচর যা ঘটে সেই হিসেবে। মাআরিফ দুটোই লিখে শেষ করে এই বলে যে আল্লাহই ভালো জানেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Plans I Would Rather Hide",
+          "bn": "যে পরিকল্পনা লুকাতে চাই"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes the Quraysh of that time, who swore an oath, fled the warner and plotted against his call. It licenses nothing against any living person or community. It is not a curse to throw at an opponent, and no one's misfortune may be read as proof that he had been plotting. Who has plotted, and when it returns to him, is known to Allah. For someone who has been wronged, the verse lifts one burden: he need not answer a scheme with a scheme.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি সে সময়ের কুরাইশের কথা বলে, যারা কসম খেয়েছিল, সতর্ককারীর কাছ থেকে পালিয়েছিল আর তাঁর দাওয়াতের বিরুদ্ধে চক্রান্ত করেছিল। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। এটা প্রতিপক্ষের দিকে ছুড়ে মারার বদদোয়া নয়। কারও বিপদ দেখে বলা যাবে না যে সে নিশ্চয়ই চক্রান্ত করছিল। কে চক্রান্ত করেছে আর কখন তা তার কাছে ফিরবে, আল্লাহই জানেন। যার উপর জুলুম হয়েছে, তার কাঁধ থেকে আয়াতটি একটা বোঝা নামিয়ে দেয়: ফন্দির জবাবে তাকে ফন্দি আঁটতে হবে না।"
+          },
+          {
+            "en": "For the rest of us it asks about smaller things. A message worded so that a colleague looks careless. A kindness done in front of witnesses so that a rival looks mean. A promise made in the strongest words because I want to be believed, not because I mean to keep it. A fair test is whether the plan would survive the other person reading all of it. If it would not, the time to take it apart is now, while 35:45 still speaks of people being given time.",
+            "bn": "আর বাকি আমাদের সে জিজ্ঞেস করে ছোট ছোট জিনিস নিয়ে। এমনভাবে লেখা বার্তা, যাতে সহকর্মীকে দায়িত্বহীন দেখায়। লোকের সামনে করা উপকার, যাতে প্রতিদ্বন্দ্বীকে ছোট মনের মনে হয়। সবচেয়ে জোরালো ভাষায় দেওয়া ওয়াদা, রাখব বলে নয়, লোকে বিশ্বাস করুক বলে। একটা সহজ পরীক্ষা আছে: অন্যজন পুরো পরিকল্পনাটা পড়ে ফেললে সেটা কি টিকবে? না টিকলে তা ভেঙে ফেলার সময় এখনই, যখন ৩৫:৪৫ এখনো মানুষকে সময় দেওয়ার কথা বলছে।"
+          }
+        ]
+      }
+    ]
+  },
   "35:44": {
     "sections": [
       {

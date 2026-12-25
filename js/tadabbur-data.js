@@ -64293,6 +64293,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Give Allah the full measure of what you can do, without despair over what you cannot, and ask Him to free your soul from the grip that keeps it from giving.",
     "lessonBn": "যতটা পারেন তার পুরোটা আল্লাহর জন্য দিন, যা পারেন না তা নিয়ে হতাশ হবেন না। আর যে কৃপণতা মনকে দিতে দেয় না, তা থেকে তাঁর কাছেই রক্ষা চান।"
+  },
+  "35:43": {
+    "reflectionEn": "Pride set them running, and a plot ran beside it. They had sworn to follow a warner; when he came they turned away, and worked to turn others away too. Then comes a sentence with no name in it: the evil plot closes in on none but its own people. I like to think plots belong to kings and enemies. But I know smaller ones: the message worded so that someone else looks careless, the promise made only to be trusted. I may even see one succeed. This verse does not measure by what I can see today. Allah's way does not change, and it does not hand my share to someone else. What am I arranging now that I would be ashamed to hear read aloud?",
+    "reflectionBn": "অহংকার তাদের পালানোর পথে নামাল, আর তার পাশে পাশে চলল এক চক্রান্ত। তারা কসম খেয়েছিল, সতর্ককারী এলে তাঁর পথ ধরবে। তিনি এলেন, আর তারা মুখ ফেরাল, অন্যদেরও ফেরাতে লেগে গেল। তারপর আসে একটা বাক্য, যেখানে কারও নাম নেই: মন্দ চক্রান্ত তার নিজের লোকদের ছাড়া আর কাউকে ঘিরে ধরে না। ভাবতে ভালো লাগে, চক্রান্ত করে রাজারা আর শত্রুরা। অথচ ছোট ছোট চক্রান্ত আমারও চেনা। এমনভাবে লেখা বার্তা, যাতে দোষটা অন্যের মনে হয়। এমন ওয়াদা, যা শুধু বিশ্বাস কুড়ানোর জন্য দেওয়া। কখনো হয়তো দেখি, কাজও হয়ে গেল। কিন্তু আজ চোখে যা দেখি, এ আয়াত তা দিয়ে মাপে না। আল্লাহর রীতি বদলায় না, আমার ভাগের বোঝা অন্যের ঘাড়েও চাপায় না। এখন আমি কী সাজাচ্ছি, যা সবার সামনে পড়ে শোনানো হলে আমি লজ্জা পাব?",
+    "pointsEn": [
+      "Is there a plan in my life right now that works only as long as the other person does not know about it?",
+      "When I last promised something solemnly, did I mean to keep it, or did I mean to be believed?",
+      "Have I ever talked someone out of a good step because their taking it would have shown me up?",
+      "When a scheme against me seems to succeed, can I leave its return to Allah and keep my own hands clean?",
+      "What could I undo or admit this week, before it finds its own way back to me?"
+    ],
+    "pointsBn": [
+      "আমার জীবনে এখন কি এমন কোনো পরিকল্পনা আছে, যা টিকে আছে শুধু অন্যজন জানে না বলে?",
+      "শেষবার যখন খুব জোর দিয়ে কোনো ওয়াদা করেছি, আমি কি তা রাখতে চেয়েছিলাম, নাকি শুধু চেয়েছিলাম লোকে আমাকে বিশ্বাস করুক?",
+      "কেউ ভালো কোনো কাজে এগোলে আমাকে ছোট দেখাবে, এই ভয়ে কি কখনো তাকে ফিরিয়ে এনেছি?",
+      "আমার বিরুদ্ধে কোনো ফন্দি সফল হচ্ছে মনে হলে, তার ফল কি আল্লাহর হাতে ছেড়ে দিয়ে নিজের হাত পরিষ্কার রাখতে পারি?",
+      "এ সপ্তাহে আমি কোন কাজটা শুধরে নিতে বা স্বীকার করতে পারি, সেটা নিজের পথে আমার কাছে ফিরে আসার আগেই?"
+    ],
+    "lessonEn": "An evil plot comes home to the one who made it, even when it seems to succeed; so drop the plan you would need to hide, and trust Allah with the plans of others.",
+    "lessonBn": "মন্দ চক্রান্ত সফল মনে হলেও শেষে তার মালিকের কাছেই ফেরে। তাই যে পরিকল্পনা লুকাতে হয় তা ছেড়ে দিন, আর অন্যের চক্রান্তের ভার আল্লাহর হাতে দিন।"
   }
 };
 
