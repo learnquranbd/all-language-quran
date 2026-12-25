@@ -8267,6 +8267,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:97": {
+    "sections": [
+      {
+        "h": {
+          "en": "Beside the Two Great Lights",
+          "bn": "দুই বড় আলোর পাশে"
+        },
+        "p": [
+          {
+            "en": "The sky has already come up once in this passage. 6:95 says that Allah splits the grain and the date stone, and 6:96 that He splits the daybreak and set the sun and moon to a reckoning. Then 6:97 begins a fresh sentence: wa huwa alladhi ja'ala lakumu an-nujum, and it is He who made for you the stars. Ma'arif al-Qur'an explains the step. Besides the sun and the moon there are other stars too, it says, and they are no less unique a manifestation of the perfect power of Almighty Allah.",
+            "bn": "এই অংশে আকাশের কথা আগেই একবার এসেছে। ৬:৯৫ আল্লাহর পরিচয় দেয় এভাবে: তিনি শস্যদানা আর খেজুরের আঁটি চিরে দেন। ৬:৯৬ বলে, তিনিই ভোর ফোটান, সূর্য আর চাঁদকে তিনিই হিসাবে বেঁধেছেন। তারপর ৬:৯৭ শুরু হয় নতুন বাক্যে: ওয়া হুওয়াল্লাযী জাআলা লাকুমুন নুজূম, আর তিনিই তোমাদের জন্য তারকারাজি বানিয়েছেন। ধাপটা মাআরিফুল কুরআন বুঝিয়ে দেয়। তাফসীরটি বলে, সূর্য আর চাঁদ ছাড়া আরও তারকা আছে, আর সর্বশক্তিমান আল্লাহর পূর্ণ ক্ষমতার নিদর্শন হিসেবে সেগুলোও কোনো অংশে কম অনন্য নয়।"
+          },
+          {
+            "en": "With the opening words, al-Qurtubi says, Allah makes plain the perfection of His power; and the stars hold abundant benefits, of which this verse mentions some. So the sentence carries two things together: what the stars show about their Maker, and what they do for the people who live beneath them. The commentaries are brief on this verse, and what they say keeps to these two sides: whom the stars serve, and what a person ought to see in them.",
+            "bn": "কুরতুবীর মতে, শুরুর কথাগুলোতেই আল্লাহ নিজের ক্ষমতার পূর্ণতা স্পষ্ট করে দিয়েছেন। আর তারকার মধ্যে উপকার আছে প্রচুর, এই আয়াত তার কয়েকটির কথা বলে। বাক্যটি তাহলে দুটি কথা একসঙ্গে বহন করে: তারাগুলো নিজেদের স্রষ্টা সম্পর্কে কী দেখায়, আর তাদের নিচে যারা বাস করে তাদের কী কাজে আসে। এই আয়াতে তাফসীরগুলোর কথা অল্প। সেই অল্প কথা এই দুই দিক নিয়েই: তারকা কার কাজে লাগে, আর মানুষের সেখানে কী দেখা উচিত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Created, and Created for You",
+          "bn": "সৃষ্টি, আর আপনারই জন্য"
+        },
+        "p": [
+          {
+            "en": "The verb is ja'ala, He made. Al-Qurtubi says it has here the meaning of khalaqa, He created, and al-Baghawi glosses the words as khalaqaha lakum, He created them for you. At-Tabari fills out the sense: Allah made the stars for you, O people, as guides on land and sea. The Muyassar calls them signs by which you know the roads at night. Both write O people, ayyuha an-nas, so the words reach human beings at large. Anyone can be the traveller who has lost the way.",
+            "bn": "ক্রিয়াটি হলো জাআলা, তিনি বানিয়েছেন। কুরতুবী বলেন, এখানে এর মানে খালাকা, তিনি সৃষ্টি করেছেন। বাগাভীও কথাটা খুলে বলেন এভাবে: খালাকাহা লাকুম, তিনি এগুলো তোমাদের জন্য সৃষ্টি করেছেন। তাবারী অর্থটা আরও ভরাট করেন: হে মানুষ, আল্লাহই তোমাদের জন্য জলে স্থলে তারকাকে পথের দিশারি বানিয়েছেন। মুয়াসসার বলে, এগুলো এমন চিহ্ন যা দেখে তোমরা রাতে রাস্তা চেনো। দুই তাফসীরেই সম্বোধন হলো হে মানুষ, আইয়ুহান নাস। কথাটা তাই সব মানুষের কাছে পৌঁছায়। পথ হারানো মুসাফির যে কেউ হতে পারে।"
+          },
+          {
+            "en": "The small word lakum, for you, opens out in as-Sa'di's comment. When the paths grow confused and the traveller is bewildered in his going, he writes, Allah has made the stars a guidance for creation to the roads they need to take, for their interests, their trade and their journeys. A trader with goods to deliver, a family on the move, someone with an errand in the next town: the verse counts their finding the road as something Allah Himself provided for.",
+            "bn": "ছোট্ট শব্দ লাকুম, তোমাদের জন্য। সা'দীর ব্যাখ্যায় এর ভেতরটা খুলে যায়। তিনি লেখেন, পথগুলো যখন গুলিয়ে যায় আর পথিক চলতে গিয়ে দিশেহারা হয়, তখনকার জন্য আল্লাহ তারকাকে সৃষ্টির দিশারি বানিয়েছেন। নিজেদের প্রয়োজনে, ব্যবসায় আর সফরে মানুষকে যেসব রাস্তা ধরতেই হয়, তারকা সেই রাস্তা চিনিয়ে দেয়। মাল পৌঁছে দিতে বেরোনো ব্যবসায়ী, ঘর বদলানো পরিবার, পাশের শহরে কাজে যাওয়া মানুষ: তাদের রাস্তা খুঁজে পাওয়াকে আয়াত গণ্য করে এমন জিনিস হিসেবে, যার ব্যবস্থা আল্লাহ নিজেই করে রেখেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Dark That Loses You",
+          "bn": "যে অন্ধকারে পথ হারায়"
+        },
+        "p": [
+          {
+            "en": "Li-tahtadu biha fi zulumati al-barri wa-l-bahr: so that you may be guided by them in the darknesses of land and sea. At-Tabari says what the darknesses are, and names three: the darkness of night, the darkness of error and straying, and the darkness of the earth or the water. Put side by side, they make a single scene. Night hides the road, a mistake takes you off it, and the bare ground or the open water gives you nothing to correct yourself by. The Muyassar speaks more simply of losing the way because the dark is so intense.",
+            "bn": "লিতাহতাদূ বিহা ফী যুলুমাতিল বাররি ওয়াল বাহর: যাতে তোমরা সেগুলো দেখে জলে স্থলে অন্ধকারে পথ পাও। এই অন্ধকারগুলো কী, তাবারী তা বলে দেন, আর তিনটির নাম নেন: রাতের অন্ধকার, ভুল আর পথভ্রষ্টতার অন্ধকার, আর মাটি বা পানির অন্ধকার। পাশাপাশি রাখলে এগুলো মিলে এক দৃশ্য হয়। রাত রাস্তাকে ঢেকে দেয়, ভুল আপনাকে রাস্তা থেকে সরিয়ে নেয়, আর খোলা প্রান্তর বা খোলা পানিতে ভুল শুধরে নেওয়ার মতো কিছু থাকে না। মুয়াসসারের কথা আরও সরল: অন্ধকার এত গাঢ় যে মানুষ পথ হারিয়ে ফেলে।"
+          },
+          {
+            "en": "At-Tabari also describes the rescue. When you lose the road, or are bewildered at night and cannot find it, you take the stars as your evidence for the mahajja, the clear road; by them you are guided to it, you travel it, and you come safely out of that dark. Beside this he sets 16:16, by the star they find their way. Then he passes on a short remark of Ibn Abbas (RA) on our verse: a man goes astray while he is in darkness and has swerved from the road.",
+            "bn": "উদ্ধারের ছবিটাও তাবারী আঁকেন। যখন তোমরা রাস্তা হারাও, কিংবা রাতে দিশেহারা হয়ে তা খুঁজে পাও না, তখন তারকাকে প্রমাণ ধরে মাহাজ্জা, অর্থাৎ স্পষ্ট রাস্তাটি চিনে নাও। তারকা দেখে সেই রাস্তায় পৌঁছাও, সেই রাস্তা ধরে চলো, আর ওই অন্ধকার থেকে নিরাপদে বেরিয়ে আসো। এর পাশে তিনি রাখেন ১৬:১৬: তারকা দেখে তারা পথ পায়। তারপর আমাদের আয়াত নিয়ে ইবন আব্বাস (রাঃ)-এর ছোট একটি কথা আনেন: মানুষ পথ হারায়, যখন সে অন্ধকারে থাকে আর রাস্তা থেকে সরে যায়।"
+          },
+          {
+            "en": "Al-Baghawi pictures someone crossing the empty wastes, guided by the stars through the nights to the place they are making for. The same phrase, the darknesses of land and sea, stands earlier in this surah, in 6:63, where several commentators read it as hardships and the people in danger beg to be saved. The reflection on 6:63 follows that cry. In 6:97 nobody is shown crying out. The help is described as already in place, and the reader is asked to notice it.",
+            "bn": "বাগাভীর ছবিতে একজন মানুষ জনমানবহীন প্রান্তর পাড়ি দিচ্ছে, আর রাতের পর রাত তারকা তাকে গন্তব্যের দিকে পথ দেখাচ্ছে। জল ও স্থলের অন্ধকার, এই একই কথা সূরার আগের দিকে ৬:৬৩ আয়াতেও আছে। সেখানে কয়েকজন তাফসীরকার এর মানে করেছেন কঠিন বিপদ, আর বিপদে পড়া মানুষেরা বাঁচার জন্য মিনতি করছে। সেই ডাকের কথা ৬:৬৩ আয়াতের আলোচনায় আছে। ৬:৯৭ আয়াতে কাউকে ডাকতে দেখা যায় না। সাহায্য আগে থেকেই জায়গামতো রাখা, পাঠকের কাজ শুধু সেটা খেয়াল করা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Light Someone Must Learn",
+          "bn": "যে আলো পড়া শিখতে হয়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di then says something that the other commentaries read here on this verse leave out. Among the stars, he writes, are some that are always seen and do not travel from their place, and others that keep on moving. People with knowledge of the matter know that movement, and by it they know the directions and the times. The description is his, given to explain how a traveller is guided, and this article adds no claim about astronomy to it.",
+            "bn": "এরপর সা'দী এমন একটি কথা বলেন, যা এই আয়াতে এখানে পড়া অন্য তাফসীরগুলোতে নেই। তিনি লেখেন, কিছু তারকা সব সময় দেখা যায় আর নিজের জায়গা ছেড়ে সরে না। আবার কিছু তারকা চলতেই থাকে। এ বিষয়ে যাদের জ্ঞান আছে, তারা সেই চলার খবর রাখে, আর তা দিয়ে দিক চেনে, সময়ও চেনে। বর্ণনাটি তাঁর নিজের। মুসাফির কীভাবে পথ পায়, তা বোঝাতেই তিনি কথাটা বলেছেন। এই লেখা তার সঙ্গে জ্যোতির্বিজ্ঞানের কোনো দাবি জুড়ে দিচ্ছে না।"
+          },
+          {
+            "en": "From this he draws a conclusion. This verse and others like it, he says, show that it is sanctioned to learn the courses of the stars and their positions, the study called 'ilm at-tasyir, because the guidance is not complete, and is not even possible, without it. The reasoning is short. Allah says the stars were made so that you may be guided by them. A light that nobody can read guides nobody. So learning to read it belongs with receiving it.",
+            "bn": "এখান থেকে তিনি একটি সিদ্ধান্তে পৌঁছান। তাঁর কথায়, এই আয়াত আর এর মতো অন্য আয়াত দেখায় যে তারকার চলার পথ আর অবস্থান শেখা শরীয়তসম্মত। এই বিদ্যার নাম ইলমুত তাসয়ীর। কারণ এটা ছাড়া পথ পাওয়া পূর্ণ হয় না, সম্ভবই হয় না। যুক্তিটা ছোট। আল্লাহ বলেছেন, তারকা বানানো হয়েছে যাতে তোমরা তা দেখে পথ পাও। যে আলোর ভাষা কেউ পড়তে জানে না, সে আলো কাউকে পথ দেখায় না। তাই সেই ভাষা শেখাও উপহারটা গ্রহণ করারই অংশ।"
+          },
+          {
+            "en": "Al-Qurtubi comes near this from another side. The benefits mentioned in this verse, he writes, are the ones the law has urged people to know. Both remarks stay with what the verse names, finding the way. They also suggest something about knowledge itself, and the thought is this article's own. The stars hang over everyone, but it takes a person who has learned them to turn them into a direction, and the rest of the caravan can walk safely behind that one person's learning.",
+            "bn": "কুরতুবী অন্য দিক থেকে এসে এর কাছাকাছি কথাই বলেন। তিনি লেখেন, এই আয়াতে যেসব উপকারের কথা আছে, সেগুলো জানতেই শরীয়ত মানুষকে উৎসাহ দিয়েছে। দুজনের কথাই আয়াতের বলা বিষয়ে থাকে, অর্থাৎ পথ খুঁজে পাওয়ায়। জ্ঞান সম্পর্কেও এখানে একটা ইশারা আছে, তবে ভাবনাটা এই লেখার নিজের। তারকা তো সবার মাথার উপরেই থাকে। কিন্তু সেগুলো দেখে দিক বলতে এমন একজন লাগে, যে তা শিখেছে। আর সেই একজনের শেখা জ্ঞানের পেছনে গোটা কাফেলা নিরাপদে হাঁটতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Some Drew the Line",
+          "bn": "যেখানে সীমা টানা হলো"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi says Allah created the stars for several benefits, and the first he lists is the one in this verse. The second is that they adorn the sky, for which he quotes 67:5, where the nearest heaven is adorned with lamps. Then comes the pelting of the devils, from the same verse. Al-Qurtubi points to that last use as well, setting the words of 37:7, a guard against every rebellious devil, beside those of 67:5. Our verse names one purpose, and other verses of the Qur'an name the others.",
+            "bn": "বাগাভী বলেন, আল্লাহ তারকা সৃষ্টি করেছেন কয়েকটি উপকারের জন্য। তাঁর তালিকায় প্রথমটিই এই আয়াতের উপকার। দ্বিতীয়টি হলো, তারা আকাশের সাজ। এর জন্য তিনি আনেন ৬৭:৫, যেখানে নিকটতম আকাশ প্রদীপ দিয়ে সাজানো। এরপর আসে শয়তানদের দিকে নিক্ষেপ, একই আয়াত থেকে। শেষ কাজটির দিকে কুরতুবীও ইশারা করেন। তিনি ৩৭:৭ আয়াতের কথা, প্রত্যেক অবাধ্য শয়তান থেকে হেফাজত, রাখেন ৬৭:৫ আয়াতের কথার পাশে। আমাদের আয়াত একটি উদ্দেশ্যের নাম নেয়, বাকিগুলোর নাম নেয় কুরআনের অন্য আয়াত।"
+          },
+          {
+            "en": "Ibn Kathir reports the limit that some of the early Muslims drew around these uses. Whoever holds any belief about the stars beyond three things, that they are an adornment for the sky, missiles for the devils and a guide in the darknesses of land and sea, has made a mistake, they said, and told a lie against Allah. Ibn Kathir does not name the speakers here. The reflection on 67:5 gives a saying of Qatada to the same effect, and the reflection on 72:26 takes up those who claim to read the unseen in the stars.",
+            "bn": "এই কাজগুলোর চারপাশে সালাফের কেউ কেউ যে সীমা টেনেছেন, ইবন কাসীর তা জানান। তারকা আকাশের সাজ, শয়তানদের দিকে ছোড়ার জিনিস, আর জলে স্থলে অন্ধকারে পথের দিশা। তাঁদের কথায়, এই তিনটি কাজের বাইরে তারকা নিয়ে যে অন্য কোনো বিশ্বাস রাখে, সে ভুল করেছে আর আল্লাহর নামে মিথ্যা বলেছে। কথাটা কারা বলেছেন, ইবন কাসীর এখানে তাঁদের নাম দেন না। একই মর্মে কাতাদার একটি উক্তি আছে ৬৭:৫ আয়াতের আলোচনায়। আর যারা তারকা দেখে গায়েব জানার দাবি করে, তাদের কথা আছে ৭২:২৬ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The verse's own wording keeps that limit in sight, though the reflection that follows is this article's own. The guidance it speaks of is guidance through the darknesses of land and sea, the kind a lost traveller needs. A star can show such a person which way is which. It has nothing to say about whom they will marry, what they will earn or when they will die. To put those questions to it is to ask the gift for something this verse never says was placed in it.",
+            "bn": "আয়াতের নিজের কথাতেও সেই সীমা চোখে পড়ে, তবে এর পরের ভাবনাটা এই লেখার নিজের। যে পথ দেখানোর কথা এখানে বলা হচ্ছে, তা জল ও স্থলের অন্ধকারে পথ দেখানো, পথ হারানো মুসাফিরের যা দরকার। কোন দিক কোনটা, তারকা তাকে সেটুকু দেখাতে পারে। কার সঙ্গে তার বিয়ে হবে, রোজগার কত হবে, মৃত্যু কবে আসবে, এসব নিয়ে তারকার বলার কিছু নেই। তাকে এসব জিজ্ঞেস করা মানে উপহারের কাছে এমন জিনিস চাওয়া, যা তার ভেতরে রাখা আছে বলে এই আয়াত বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Look Past the Star",
+          "bn": "তারকা পেরিয়ে তাকান"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an presses hardest on what the traveller should see. Among many considerations of divine wisdom, it says, an immediate benefit of the stars is that people on the high seas or in open country can chart their course in the dark of night. It adds, as its own remark, that even in days of highly sophisticated guiding systems there are situations in which guidance from the stars cannot be wholly ignored. The benefit is real, and it is meant to be used.",
+            "bn": "মুসাফিরের কী দেখা উচিত, এ নিয়ে সবচেয়ে জোর দিয়ে কথা বলে মাআরিফুল কুরআন। আল্লাহর হিকমতের বহু দিকের মধ্যে তারকার হাতের কাছের উপকারটি হলো, গভীর সমুদ্রে বা খোলা প্রান্তরে মানুষ রাতের অন্ধকারে নিজের পথ ঠিক করতে পারে। নিজের মন্তব্য হিসেবে তাফসীরটি যোগ করে, পথ দেখানোর অতি উন্নত ব্যবস্থার যুগেও এমন অবস্থা আসে, যখন তারকার দিশাকে একেবারে উপেক্ষা করা যায় না। উপকারটা সত্যিকারের, আর তা কাজে লাগানোর জন্যই দেওয়া।"
+          },
+          {
+            "en": "But the point of the verse, it goes on, is to rise above heedlessness and short-sightedness and see that the stars too are under the command of their Maker and Mover. They are not there by themselves, and they will not go on for ever. Those who fix their sight on the stars and never look to their Maker are, in its words, terribly short-sighted. Earlier in this surah Ibrahim (AS) turns away from a star because it sets (6:76), and 27:63 asks who guides you in the darknesses of land and sea. The star is a means; the guiding is Allah's.",
+            "bn": "তবে তাফসীরটির মতে, আয়াতের আসল কথা হলো গাফিলতি আর অদূরদর্শিতার উপরে ওঠা, আর দেখা যে তারাগুলোও চলছে তাদের স্রষ্টা ও চালকের হুকুমে। তারা নিজে নিজে সেখানে আসেনি, চিরকাল থাকবেও না। যারা তারকায় চোখ আটকে রাখে, অথচ তার স্রষ্টার দিকে তাকায় না, তারা এই তাফসীরের ভাষায় ভীষণ অদূরদর্শী। এই সূরার আগের দিকে ইবরাহীম (আঃ) এক তারকা থেকে মুখ ফেরান, কারণ তা ডুবে যায় (৬:৭৬)। আর ২৭:৬৩ জিজ্ঞেস করে, জল ও স্থলের অন্ধকারে কে তোমাদের পথ দেখান। তারকা উপায় মাত্র, পথ দেখান আল্লাহ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Each Sign Told Apart",
+          "bn": "প্রতিটি নিদর্শন আলাদা করে"
+        },
+        "p": [
+          {
+            "en": "Qad fassalna al-ayat: We have set out the signs in detail. At-Tabari reads it as: We have distinguished the proofs, separated the arguments among you and made them clear, O people. As-Sa'di hears sorting in the word as well. Allah has explained the signs, he says, and marked off each kind and sort of them from the other, so that they have come to stand open and visible. Ibn Kathir is briefer: We have made them clear and plain.",
+            "bn": "কাদ ফাসসালনাল আয়াত: আমি নিদর্শনগুলো বিশদভাবে বলে দিয়েছি। তাবারী এর অর্থ করেন: হে মানুষ, আমি প্রমাণগুলো আলাদা করেছি, তোমাদের মাঝে যুক্তিগুলো পৃথক করেছি, আর সেগুলো স্পষ্ট করে দিয়েছি। শব্দটিতে সা'দীও ভাগ করে সাজানোর অর্থ শোনেন। তাঁর কথায়, আল্লাহ নিদর্শনগুলো বুঝিয়ে দিয়েছেন, আর তার প্রতিটি জাত ও ধরনকে অন্যটি থেকে আলাদা করেছেন। ফলে সেগুলো এখন চোখের সামনে খোলা। ইবন কাসীরের কথা আরও ছোট: আমি এগুলো স্পষ্ট আর পরিষ্কার করে দিয়েছি।"
+          },
+          {
+            "en": "Al-Qurtubi gives the reason for the detail: the signs are explained at length so that they may work more strongly on whoever takes a lesson from them. The passage itself shows what that looks like, though this is the article's own observation. The seed has its verse, the dawn has its verse, and the stars have theirs; after them come the single soul of 6:98 and the rain and gardens of 6:99. Nothing is heaped together. A reader can stop at a sign, take it in, and then go on to the next.",
+            "bn": "এই বিশদ বলার কারণ জানান কুরতুবী: নিদর্শনগুলো খুলে বলা হয়েছে, যাতে যে শিক্ষা নেয় তার উপর তা আরও গভীর ছাপ ফেলে। দেখতে সেটা কেমন, এই অংশ নিজেই তা দেখিয়ে দেয়, যদিও পর্যবেক্ষণটা এই লেখার নিজের। বীজের জন্য আছে নিজের আয়াত, ভোরের জন্যও আছে, তারকার জন্যও। এরপর আসে ৬:৯৮ আয়াতের সেই একক প্রাণ, তারপর ৬:৯৯ আয়াতের বৃষ্টি আর বাগান। কোনো কিছু গাদা করে রাখা হয়নি। পাঠক একেক নিদর্শনের কাছে থামতে পারে, সেটা মনে নিতে পারে, তারপর পরেরটায় যেতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Knowledge That Turns You Back",
+          "bn": "যে জ্ঞান ফিরিয়ে আনে"
+        },
+        "p": [
+          {
+            "en": "Li-qawmin ya'lamun: for a people who know. Al-Qurtubi says they are singled out because they are the ones who benefit from the signs. As-Sa'di says they are the people of knowledge, to whom the address is directed and from whom an answer is sought. For those who turn away from the signs of Allah and from the knowledge the messengers brought, he adds, explanation is of no use, and no amount of detail clears up what confuses them. Ibn Kathir's people who know use their reason, recognise the truth and keep away from falsehood.",
+            "bn": "লিকাওমিন ইয়া'লামূন: সেই মানুষদের জন্য, যারা জানে। কুরতুবী বলেন, আলাদা করে তাদের কথা বলা হয়েছে, কারণ নিদর্শন থেকে উপকার পায় তারাই। সা'দী বলেন, তারা জ্ঞানের অধিকারী। কথাটা তাদের উদ্দেশেই বলা, আর জবাবও চাওয়া হয় তাদের কাছেই। তিনি যোগ করেন, যারা আল্লাহর নিদর্শন আর রাসূলদের আনা জ্ঞান থেকে মুখ ফিরিয়ে নেয়, ব্যাখ্যা তাদের কাজে আসে না, যত বিশদই হোক তাদের জট খোলে না। ইবন কাসীরের কাছে যারা জানে, তারা বুদ্ধি খাটায়, সত্য চেনে আর বাতিল থেকে দূরে থাকে।"
+          },
+          {
+            "en": "At-Tabari says what the knowing is for. Those who have knowledge of Allah, and those of sound understanding, are to ponder the proofs, turn back from the ignorance they have been living in, hold back from the wrong they have settled into, and not press on in stubbornness against Allah while they know that what they are doing is wrong. On this reading knowledge is not a rank already reached. It turns a person round, much as the stars turn round a traveller who has been walking the wrong way.",
+            "bn": "জানার কাজটা কী, তাবারী তা বলে দেন। যাদের আল্লাহ সম্পর্কে জ্ঞান আছে, আর যাদের বুদ্ধি পাকা, তারা প্রমাণগুলো নিয়ে ভাববে, যে অজ্ঞতায় এতদিন পড়ে ছিল তা থেকে ফিরে আসবে, আর যে ভুলে জমে বসেছিল তা থেকে হাত গুটিয়ে নেবে। নিজের কাজ ভুল জেনেও আল্লাহর বিরুদ্ধে জেদ ধরে এগিয়ে যাবে না। এভাবে পড়লে জ্ঞান এমন কোনো মর্যাদা নয়, যেখানে পৌঁছানো শেষ। জ্ঞান মানুষকে ঘুরিয়ে দেয়, যেমন ভুল দিকে হাঁটতে থাকা মুসাফিরকে তারকা ঘুরিয়ে দেয়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an adds that those who do not recognise Allah even from signs as open as these are unaware. That describes a way of passing a sign by. It gives nobody leave to pin the description on a neighbour, and the verse licenses nothing against any living person or community. The useful question runs inward: what have I been shown, and what did I do with it? None of the commentaries read here attaches a hadith to this verse, so none is quoted. The verse leaves the reader under the sky, with a road to find and Someone to thank.",
+            "bn": "মাআরিফুল কুরআন যোগ করে, এমন খোলা নিদর্শন দেখেও যারা আল্লাহকে চেনে না, তারা বেখবর। এ কথা নিদর্শনের পাশ কাটিয়ে যাওয়ার এক ধরনের বর্ণনা। পাশের মানুষটির গায়ে এই বর্ণনা সেঁটে দেওয়ার অনুমতি এতে কারও নেই, আর জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। কাজের প্রশ্নটা নিজের দিকে: আমাকে কী দেখানো হয়েছে, আর আমি তা নিয়ে কী করেছি? এখানে পড়া কোনো তাফসীর এই আয়াতের সঙ্গে কোনো হাদীস জুড়ে দেয়নি, তাই কোনো হাদীস উদ্ধৃত হলো না। আয়াতটি পাঠককে রেখে যায় আকাশের নিচে, সামনে খুঁজে নেওয়ার পথ, আর শুকরিয়া জানানোর জন্য একজন।"
+          }
+        ]
+      }
+    ]
+  },
   "6:99": {
     "sections": [
       {

@@ -60873,6 +60873,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let the Quran make the wrong road clear to you in detail, then use that clarity to keep your own feet off it, never to label other people.",
     "lessonBn": "কুরআনকে ভুল পথটি আপনার সামনে খুলে খুলে স্পষ্ট করতে দিন। তারপর সেই স্পষ্টতা দিয়ে নিজের পা সে পথ থেকে দূরে রাখুন, অন্যের গায়ে তকমা লাগাতে নয়।"
+  },
+  "6:97": {
+    "reflectionEn": "Imagine a road at night with no lamp and no signpost, or a small boat with water on every side. You stop, because you no longer know which way is home. Then you look up. The verse says the One who made those lights made them for you, so that you could find your way by them in the dark of land and sea. People would get lost, and the help was already set above them. Yet a light can hold the eye so well that the One who made it is forgotten. The verse ends by saying the signs are laid out for people who know. Do I use His gifts to get where I am going, and never look further than the gift?",
+    "reflectionBn": "ভাবুন, রাতের রাস্তা, কোথাও বাতি নেই, পথের কোনো চিহ্নও নেই। কিংবা ছোট একটা নৌকা, চারদিকে শুধু পানি। আপনি থেমে গেলেন, কারণ বাড়ি কোন দিকে তা আর বুঝতে পারছেন না। তখন মাথা তুলে তাকালেন। আয়াত বলছে, ওই আলোগুলো যিনি বানিয়েছেন, আপনার জন্যই বানিয়েছেন, যাতে জলে স্থলে অন্ধকারে সেগুলো দেখে পথ খুঁজে পান। মানুষ পথ হারাবে, আর সাহায্য আগে থেকেই মাথার উপরে রাখা আছে। তবু আলো কখনো চোখকে এমন আটকে রাখে যে, যিনি আলোটা বানালেন তাঁর কথাই মনে থাকে না। আয়াত শেষ হয় এই বলে যে নিদর্শনগুলো খুলে বলা হয়েছে তাদের জন্য, যারা জানে। তাঁর দেওয়া জিনিস কাজে লাগিয়ে আমি কি শুধু গন্তব্যেই পৌঁছাই, আর উপহারের ওপারে কখনো তাকাই না?",
+    "pointsEn": [
+      "When did I last stand under a night sky long enough to remember who put those lights there?",
+      "When I get home safely, do I thank Allah for the means that brought me, or do I praise only the means?",
+      "What do I know that could help someone who has lost the way, and whom have I shown it to?",
+      "Which road in my life has gone dark just now, and have I asked Allah to guide me on it?",
+      "What has Allah already made plain to me that I still live as if I had never seen?"
+    ],
+    "pointsBn": [
+      "শেষ কবে রাতের আকাশের নিচে এতক্ষণ দাঁড়িয়েছি যে মনে পড়েছে, ওই আলোগুলো কে ওখানে রেখেছেন?",
+      "নিরাপদে বাড়ি পৌঁছে আমি কি সেই উপায়ের জন্য আল্লাহর শুকরিয়া করি, নাকি শুধু উপায়টারই প্রশংসা করি?",
+      "আমি এমন কী জানি, যা পথ হারানো কারও কাজে লাগতে পারে? কাকে তা দেখিয়ে দিয়েছি?",
+      "এই মুহূর্তে আমার জীবনের কোন পথটা অন্ধকার হয়ে আছে? সেখানে পথ দেখাতে আমি কি আল্লাহকে বলেছি?",
+      "আল্লাহ আমার কাছে কোন কথাটা আগেই স্পষ্ট করে দিয়েছেন, অথচ আমি এমনভাবে চলি যেন কখনো দেখিইনি?"
+    ],
+    "lessonEn": "Find your way by the lights Allah set out for you, thank Him for them, and let them lead you past themselves to the One who made them.",
+    "lessonBn": "আল্লাহ আপনার জন্য যে আলো সাজিয়ে রেখেছেন তা দেখে পথ চিনুন, তার জন্য শুকরিয়া করুন, আর সেই আলো পেরিয়ে তার স্রষ্টার দিকে তাকান।"
   }
 };
 
