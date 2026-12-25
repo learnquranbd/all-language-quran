@@ -63273,6 +63273,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not put off the truth by asking for it in another form. Answer the part of Allah's guidance that has already reached you.",
     "lessonBn": "সত্যকে অন্য কোনো রূপে চেয়ে সাড়া দেওয়া পিছিয়ে দেবেন না। আল্লাহর যে হিদায়াত আপনার কাছে পৌঁছে গেছে, আগে সেটুকুতে সাড়া দিন।"
+  },
+  "15:95": {
+    "reflectionEn": "Three Arabic words, spoken to a man being laughed at. He has just been told to say the message openly, and anyone could guess what would follow: the jokes, the nicknames, the crowd enjoying itself. Allah does not hand him a clever reply. He says: We have sufficed you against the mockers. The matter is in Allah's hands, so his own are free for the work. Much of my day goes into answering people who are not listening, or rehearsing what I should have said. This promise was made to the Prophet ﷺ, and it makes me no one's judge. It still leaves me a question: when I am mocked for doing right, do I trust Allah enough to leave the laughter alone and finish the work?",
+    "reflectionBn": "যাঁকে নিয়ে লোকে হাসছে, তাঁকে বলা তিনটি আরবি শব্দ। একটু আগেই তিনি আদেশ পেয়েছেন, বার্তাটা প্রকাশ্যে বলো। এরপর কী হবে, আন্দাজ করা কঠিন নয়: টিপ্পনী, বাঁকা নাম, ভিড়ের মজা নেওয়া। আল্লাহ তাঁর হাতে কোনো মোক্ষম জবাব তুলে দেন না। বলেন, বিদ্রূপকারীদের ব্যাপারে আমিই তোমার জন্য যথেষ্ট। ব্যাপারটা এখন আল্লাহর হাতে, নবীর হাত খালি রইল আসল কাজের জন্য। আমার দিনের অনেকটা চলে যায় এমন লোককে জবাব দিতে, যে শুনছেই না। কিংবা কী বললে ভালো হতো, মনে মনে তার মহড়া দিতে। এ ওয়াদা নবী ﷺ-কে দেওয়া, তা আমাকে কারও বিচারক বানায় না। তবু আমার সামনে একটা প্রশ্ন রেখে যায়: ভালো কাজের জন্য কেউ আমাকে নিয়ে হাসলে আমি কি আল্লাহর উপর এতটা ভরসা রাখি যে হাসিটা ফেলে রেখে কাজটা শেষ করতে পারি?",
+    "pointsEn": [
+      "What have I stopped saying or doing because I was afraid someone would laugh?",
+      "How much of this week went into winning an argument, in my own head, with a person who was never going to listen?",
+      "Do I say that Allah is enough for me while acting as if my good name depended on having the last word?",
+      "Have I ever been the one laughing at someone's sincere effort, and what would it take to put that right?",
+      "When speaking openly would only bring harm, can I keep doing the good quietly instead of giving it up?"
+    ],
+    "pointsBn": [
+      "কেউ হাসবে, এই ভয়ে আমি কোন কথাটা বলা বা কোন কাজটা করা ছেড়ে দিয়েছি?",
+      "যে মানুষ কখনো শুনবেই না, মনে মনে তার সঙ্গে তর্কে জিততে গিয়ে এ সপ্তাহের কতটা সময় গেল?",
+      "মুখে বলি আল্লাহই আমার জন্য যথেষ্ট। অথচ এমনভাবে চলি না তো, যেন শেষ কথাটা আমি না বললে আমার মান থাকবে না?",
+      "কারও আন্তরিক চেষ্টা দেখে আমিই কি কখনো হেসেছি? সেটা শুধরে নিতে এখন আমার কী করা দরকার?",
+      "প্রকাশ্যে বললে যেখানে শুধু ক্ষতিই হবে, সেখানে ভালো কাজটা ছেড়ে না দিয়ে আমি কি নীরবে চালিয়ে যেতে পারি?"
+    ],
+    "lessonEn": "When you are laughed at for doing right, put the laughter down. Allah is enough for you, so give your strength to the work in front of you.",
+    "lessonBn": "ভালো কাজের জন্য কেউ হাসলে সেই হাসির বোঝা বয়ে বেড়াবেন না। আপনার জন্য আল্লাহই যথেষ্ট। আপনার শক্তিটুকু দিন সামনের কাজে।"
   }
 };
 

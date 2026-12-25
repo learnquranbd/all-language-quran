@@ -7231,6 +7231,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "15:95": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Reason Behind the Order",
+          "bn": "আদেশের পেছনের ভরসা"
+        },
+        "p": [
+          {
+            "en": "Inna kafaynaka al-mustahzi'in: We have sufficed you against the mockers. The verse before it, 15:94, gives the Prophet ﷺ two commands, to proclaim what he is commanded and to turn away from the idolaters, and the reflection on 15:94 follows them. This verse commands nothing. It tells him why the command can be obeyed. Three Arabic words hold three parties: Allah, who suffices, the man who is sufficed, and the people he is sufficed against. In the Arabic order he stands in the middle, between Allah and those who laugh at him.",
+            "bn": "ইন্না কাফাইনাকাল মুসতাহযিঈন: বিদ্রূপকারীদের ব্যাপারে আমিই তোমার জন্য যথেষ্ট হয়েছি। ঠিক আগের আয়াত ১৫:৯৪ নবী ﷺ-কে দুটি আদেশ দেয়: যে আদেশ পেয়েছ তা প্রকাশ্যে বলো, আর মুশরিকদের থেকে মুখ ফিরিয়ে নাও। সে কথা আছে ১৫:৯৪ আয়াতের আলোচনায়। এ আয়াতে নতুন কোনো আদেশ নেই। আছে সেই ভরসা, যার জোরে আদেশ মানা যায়। তিনটি আরবি শব্দে তিনটি পক্ষ: আল্লাহ, যিনি যথেষ্ট; নবী ﷺ, যাঁর জন্য যথেষ্ট; আর সেই লোকেরা, যাদের বিরুদ্ধে যথেষ্ট। আরবির ক্রমে নবী ﷺ দাঁড়িয়ে আছেন মাঝখানে, একদিকে আল্লাহ, অন্যদিকে যারা তাঁকে নিয়ে হাসে।"
+          },
+          {
+            "en": "What the words leave out is just as telling. They give no names, no number, no method and no date. The reports try to fill these gaps, and they fill them differently. The verse keeps to what the Prophet ﷺ needed in order to speak: the matter of the mockers is in Allah's hands and not in his. The next verse adds a single line about them, that they set up another god beside Allah and will come to know (15:96).",
+            "bn": "আয়াত কী বলেনি, সেটাও লক্ষ করার মতো। কারও নাম নেই, সংখ্যা নেই, কীভাবে আর কবে, তা-ও নেই। এসব ফাঁক ভরতে চেয়েছে বর্ণনাগুলো, আর একেক বর্ণনা ভরেছে একেকভাবে। আয়াত বলেছে ঠিক ততটুকু, যতটুকু জানলে নবী ﷺ মুখ খুলতে পারেন: বিদ্রূপকারীদের ব্যাপারটা তাঁর হাতে নয়, আল্লাহর হাতে। পরের আয়াত তাদের সম্পর্কে আর একটিমাত্র কথা যোগ করে। তারা আল্লাহর সঙ্গে অন্য উপাস্য দাঁড় করায়, আর শীঘ্রই জানতে পারবে (১৫:৯৬)।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verb That Says We",
+          "bn": "যে শব্দে আল্লাহ নিজে বলেন"
+        },
+        "p": [
+          {
+            "en": "The root k-f-y, to be enough, gives the Qur'an thirty-three words. Most of them come in one set phrase, kafa joined to the name of Allah or of the Lord, as in 4:81: and Allah is enough as the One entrusted with affairs. Only in 15:95 does the verb itself say We: kafayna, We sufficed. The set phrase states a truth about Allah. Here Allah speaks to a man directly, about that man's own trouble.",
+            "bn": "ক-ফ-য় ধাতুর অর্থ যথেষ্ট হওয়া। কুরআনে এ ধাতুর শব্দ আছে ৩৩টি। বেশির ভাগই আসে একটি চেনা ছাঁদে, কাফা শব্দের সঙ্গে আল্লাহ বা রবের নাম জুড়ে। যেমন ৪:৮১ আয়াতে: কাজের ভার নেওয়ার জন্য আল্লাহই যথেষ্ট। শুধু ১৫:৯৫ আয়াতে আল্লাহ ক্রিয়াটি বলেন নিজের পক্ষ থেকে: কাফাইনা, আমি যথেষ্ট হয়েছি। চেনা ছাঁদটি আল্লাহ সম্পর্কে একটা সত্য জানায়। আর এখানে আল্লাহ একজন মানুষের সঙ্গে সরাসরি কথা বলছেন, তাঁরই কষ্ট নিয়ে।"
+          },
+          {
+            "en": "The closest partner is 2:137, where the same two parties hang on the verb: fa-sa-yakfikahumu Allah, so Allah will suffice you against them. There the verb looks ahead; here it is in the past form, as if the matter were settled. In 39:36 it becomes a question, is not Allah enough for His servant? In 33:25 it is used of believers who were spared a battle. Each time, the weight is lifted off the one who was facing the danger.",
+            "bn": "সবচেয়ে কাছের জোড়া ২:১৩৭ আয়াত। সেখানেও ক্রিয়াটির সঙ্গে একই দুই পক্ষ: ফাসাইয়াকফীকাহুমুল্লাহ, তাদের ব্যাপারে আল্লাহই তোমার জন্য যথেষ্ট হবেন। সেখানে ক্রিয়ার চোখ সামনের দিকে। এখানে তা অতীতের রূপে, যেন ফয়সালা হয়ে গেছে। ৩৯:৩৬ আয়াতে কথাটা আসে প্রশ্ন হয়ে: আল্লাহ কি তাঁর বান্দার জন্য যথেষ্ট নন? আর ৩৩:২৫ আয়াতে ক্রিয়াটি এসেছে সেই মুমিনদের বেলায়, যাঁদের আর লড়তে হয়নি। প্রতিবারই বোঝা নেমে যায় তাঁর কাঁধ থেকে, যিনি বিপদের মুখে ছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Something Done or Something Promised",
+          "bn": "হয়ে গেছে, নাকি প্রতিশ্রুতি?"
+        },
+        "p": [
+          {
+            "en": "Does the past form report something finished, or promise something certain? At-Tabari takes it as a thing done that vouches for what is still to come. Proclaim Allah's command, he paraphrases, and fear nothing but Allah, for Allah suffices you against whoever opposes you and harms you, as He sufficed you against the mockers. On the next verse he says it more briefly: Allah told His Prophet that He had already sufficed him in their matter. Al-Baghawi and al-Qurtubi give the meaning in nearly the same words.",
+            "bn": "অতীতের রূপটি কি শেষ হয়ে যাওয়া কাজের খবর, নাকি নিশ্চিত কোনো প্রতিশ্রুতি? তাবারী একে নেন হয়ে যাওয়া ঘটনা হিসেবে, যা সামনের দিনেরও জামিন। তাঁর ভাষায় অর্থ দাঁড়ায়: আল্লাহর আদেশ প্রকাশ্যে বলো, আল্লাহ ছাড়া আর কিছুকে ভয় কোরো না। যে-ই তোমার বিরুদ্ধে দাঁড়াক আর তোমাকে কষ্ট দিক, তার বিরুদ্ধে আল্লাহই যথেষ্ট, যেমন তিনি বিদ্রূপকারীদের বেলায় যথেষ্ট হয়েছেন। পরের আয়াতে তিনি কথাটা বলেন আরও সংক্ষেপে: আল্লাহ তাঁর নবীকে জানিয়েছেন, ওদের ব্যাপারে তিনি আগেই যথেষ্ট হয়ে গেছেন। বাগাভী ও কুরতুবী প্রায় একই ভাষায় অর্থটি দেন।"
+          },
+          {
+            "en": "Look at how that sentence is built. The mockers are not the whole of the promise but the example inside it. What Allah did about a few men in Makkah becomes the measure for whoever else might stand against the Prophet ﷺ. Fear is answered with a memory. On this reading he is not asked to imagine that he will be safe; he is pointed to something he has already seen.",
+            "bn": "বাক্যটির গড়ন খেয়াল করুন। বিদ্রূপকারীরা এখানে পুরো প্রতিশ্রুতি নয়, তার ভেতরের উদাহরণ। মক্কার কয়েকজন লোকের বেলায় আল্লাহ যা করেছেন, তা-ই হয়ে যায় মাপকাঠি: নবী ﷺ-এর বিরুদ্ধে আর যে-ই দাঁড়াক, তার বেলাতেও তিনি তেমনি যথেষ্ট। ভয়ের জবাব এভাবে আসে স্মৃতি থেকে। নিরাপদ থাকবেন, এই পাঠে সে কথা তাঁকে কল্পনা করে নিতে হয় না। তাঁর সামনে তুলে ধরা হয় এমন কিছু, যা তিনি আগেই দেখেছেন।"
+          },
+          {
+            "en": "As-Sa'di hears a pledge. This is a promise from Allah to His Messenger, he writes, that the mockers will not harm him and that Allah will suffice him against them with whatever kinds of punishment He wills; and, he adds, He has done so. Ibn Kathir speaks in the present: do not fear them, for Allah is enough for you against them and guards you from them. So the verse is heard as a deed, as a promise since kept, and as a standing care. No commentary read here argues for one of these against the others.",
+            "bn": "সা'দী আয়াতটিতে শোনেন ওয়াদা। তিনি লেখেন, এ হলো রাসূলের প্রতি আল্লাহর প্রতিশ্রুতি: বিদ্রূপকারীরা তাঁর ক্ষতি করতে পারবে না, আর আল্লাহ যে ধরনের শাস্তি চান তা দিয়ে ওদের ব্যাপারে তাঁর জন্য যথেষ্ট হবেন। সঙ্গে যোগ করেন, আল্লাহ তা করেছেনও। ইবন কাসীর কথা বলেন বর্তমান কালে: ওদের ভয় কোরো না, ওদের বিরুদ্ধে আল্লাহই তোমার জন্য যথেষ্ট, তিনিই তোমাকে ওদের থেকে রক্ষা করেন। তাহলে কেউ শোনেন ঘটে যাওয়া কাজ, কেউ পূরণ হওয়া ওয়াদা, কেউ চলমান হেফাজত। এখানে পড়া কোনো তাফসীর এর একটি দিয়ে অন্যটি খণ্ডন করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Laughter Was Aimed At",
+          "bn": "হাসির নিশানায় কী ছিল"
+        },
+        "p": [
+          {
+            "en": "Al-mustahzi'in names the men by what they did. The commentaries word the target a little differently. At-Tabari has them mocking you and ridiculing you: the person. As-Sa'di says you and what you brought, and al-Baghawi ends his note with a similar pair, you and the Qur'an. In practice the two were hard to separate, since a message can be laughed out of a gathering by making its bearer look foolish. The labels thrown at the Book itself belong to the reflection on 15:91.",
+            "bn": "আল-মুসতাহযিঈন মানে যারা ঠাট্টা করে। আয়াত লোকগুলোকে চেনায় তাদের কাজ দিয়ে। ঠাট্টাটা কী নিয়ে, তা বলতে গিয়ে তাফসীরের ভাষায় সামান্য তফাত হয়। তাবারী বলেন, যারা তোমাকে নিয়ে ঠাট্টা-উপহাস করে: নিশানা মানুষটি। সা'দী বলেন, তোমাকে আর তুমি যা এনেছ তা নিয়ে। বাগাভীও আলোচনা শেষ করেন এমন জোড়া দিয়ে: তোমাকে আর কুরআনকে নিয়ে। বাস্তবে দুটি নিশানা আলাদা করা কঠিন। বার্তাবাহককে হাস্যকর বানাতে পারলে বার্তাটাও হেসে উড়িয়ে দেওয়া যায়। কিতাবকে তারা কী কী তকমা দিয়েছিল, তা আছে ১৫:৯১ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "At-Tabari says the chiefs of the mockers were well-known men of Quraysh. The report Ibn Ishaq carries from 'Urwa ibn az-Zubayr calls them men of age and standing among their people, and the Muyassar calls them leaders of Quraysh. One report in at-Tabari, from Ibn Abi Bazza and ungraded, brings it closer still: one of them, it says, was a son of the Prophet's ﷺ maternal uncle. The laughter came from people whose opinion counted in Makkah and, if that report holds, part of it from within his own family.",
+            "bn": "তাবারী বলেন, বিদ্রূপকারীদের সরদাররা ছিল কুরাইশের পরিচিত লোক। ইবন ইসহাক উরওয়া ইবনুয যুবাইর থেকে যে বর্ণনা আনেন, তাতে তারা নিজেদের কওমে বয়স্ক ও সম্ভ্রান্ত। মুয়াসসারের ভাষায় কুরাইশের নেতা। তাবারীর একটি বর্ণনা ব্যাপারটাকে আরও কাছে নিয়ে আসে। ইবন আবী বাযযার সেই বর্ণনায় এদের একজন ছিল নবী ﷺ-এর মামাতো ভাই, তবে বর্ণনাটির মান জানানো নেই। মক্কায় যাদের কথার দাম ছিল, হাসিটা এসেছিল তাদের মুখ থেকে। আর বর্ণনাটি ঠিক হলে তার খানিকটা এসেছিল নিজের আত্মীয়ের মুখ থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Five, Seven or Eight Men",
+          "bn": "পাঁচ, সাত, নাকি আটজন"
+        },
+        "p": [
+          {
+            "en": "How many were they? Five, in the report from 'Urwa, and at-Tabari has the same number from Sa'id ibn Jubayr and 'Ikrima. Ibn Kathir adds Mujahid, Miqsam, Qatada and others, and calls five the well-known view. Ash-Sha'bi, in one of at-Tabari's reports, says seven, though the narrator adds that he named four of them. Ibn Jurayj, through 'Amr ibn Dinar from Ibn 'Abbas (RA), has eight. None of these numbers is reported from the Prophet ﷺ himself.",
+            "bn": "তারা ছিল কতজন? উরওয়ার বর্ণনায় পাঁচজন। তাবারী সা'ঈদ ইবন জুবাইর ও ইকরিমা থেকেও একই সংখ্যা আনেন। ইবন কাসীর এর সঙ্গে যোগ করেন মুজাহিদ, মিকসাম, কাতাদা ও আরও কয়েকজনের নাম, আর পাঁচকেই বলেন প্রসিদ্ধ মত। তাবারীর একটি বর্ণনায় শা'বী বলেন সাতজন, তবে বর্ণনাকারী জানান, তাদের চারজনের নাম তিনি বলেছেন। ইবন জুরাইজ আমর ইবন দীনারের সূত্রে ইবন আব্বাস (রাঃ) থেকে যা আনেন, তাতে আটজন। এসব সংখ্যার কোনোটিই স্বয়ং নবী ﷺ থেকে বর্ণিত নয়।"
+          },
+          {
+            "en": "The names shift as well. No commentary read here grades the reports that carry them, so they are not repeated here; the reflection on 15:94 gives the five in 'Urwa's report. Miqsam and Qatada, in at-Tabari, have one man who is not on that list and leave out one who is. One man goes by three names in three reports. When a narrator told az-Zuhri that two of the reporters differed over him, he settled it in a sentence: both were right, for one had named the man through his mother and the other through his father.",
+            "bn": "নামও এক থাকে না। নামগুলো যেসব বর্ণনায় এসেছে, এখানে পড়া কোনো তাফসীর সেগুলোর মান জানায়নি, তাই এখানে আর নাম তোলা হলো না। উরওয়ার বর্ণনার পাঁচজনের নাম আছে ১৫:৯৪ আয়াতের আলোচনায়। তাবারীতে মিকসাম ও কাতাদার তালিকায় এমন একজন আছে, যে ওই পাঁচজনের মধ্যে নেই, আর ওই পাঁচজনের একজন সেখানে বাদ পড়েছে। তিনটি বর্ণনায় একই লোকের তিনটি নাম। তার নাম নিয়ে দুই বর্ণনাকারীর অমিলের কথা একবার যুহরীকে জানানো হয়। তিনি এক কথায় মিটিয়ে দেন: দুজনেই ঠিক বলেছেন, একজন তাকে চিনিয়েছেন মায়ের নামে, অন্যজন বাবার নামে।"
+          },
+          {
+            "en": "Not every difference dissolves so neatly, and the count stays open here. The verse does not depend on it. Allah said the mockers, and a promise worded that way covers them all, whether or not anyone wrote their names down. A reader who leaves the lists without a final figure has lost nothing the verse set out to give.",
+            "bn": "সব অমিল এত সহজে মেটে না, আর মোট সংখ্যার প্রশ্নটি এখানে খোলাই রইল। আয়াত অবশ্য সেই সংখ্যার উপর দাঁড়িয়ে নেই। আল্লাহ বলেছেন বিদ্রূপকারীরা। এভাবে বলা প্রতিশ্রুতির ভেতরে তারা সবাই পড়ে, কেউ তাদের নাম লিখে রাখুক বা না রাখুক। তালিকা পড়ে শেষ সংখ্যাটা না পেলেও পাঠক এমন কিছু হারান না, যা আয়াত তাঁকে দিতে চেয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reports That Do Not Agree",
+          "bn": "যেখানে বর্ণনাগুলো মেলে না"
+        },
+        "p": [
+          {
+            "en": "Several commentaries go on to tell how these men met their ends. The accounts do not agree about who suffered what, or about when it happened. Some are told with no chain, and no commentary read here grades any of them, so this reflection names the subject and leaves the stories out. Little is lost by that. The verse itself describes no one's end, and what it teaches a listener is trust in Allah, not the habit of looking on at another's pain.",
+            "bn": "কয়েকটি তাফসীরে এরপর আসে, এই লোকদের শেষটা কেমন হয়েছিল। কার কী হয়েছিল আর কখন হয়েছিল, তা নিয়ে বিবরণগুলো একটি আরেকটির সঙ্গে মেলে না। কোনো কোনোটি বলা হয়েছে সনদ ছাড়াই, আর এখানে পড়া কোনো তাফসীর এগুলোর মান জানায়নি। তাই এ আলোচনায় শুধু বিষয়টির উল্লেখ রইল, কাহিনিগুলো বলা হলো না। তাতে তেমন কিছু হারায় না। আয়াতটি নিজে কারও শেষ পরিণতির বিবরণ দেয় না। শ্রোতাকে তা শেখায় আল্লাহর উপর ভরসা করতে, অন্যের কষ্ট চেয়ে চেয়ে দেখতে নয়।"
+          },
+          {
+            "en": "No commentary read here attaches a sound hadith to this verse. Three narrations can only be mentioned: Ibn Ishaq's notice, introduced with as it has reached me, that the Prophet ﷺ had prayed against one of the men; exchanges about them between him and Jibril (AS); and a report from Anas (RA) that Ibn Kathir takes from al-Bazzar. The commentaries do not say how strong any of these is, so nothing here rests on them. Ibn Ishaq also says that 15:94 to 15:96 came down when the mockery had grown and grown; that too is ungraded.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি। তিনটি বর্ণনার শুধু উল্লেখ করা যায়। ইবন ইসহাক 'আমার কাছে যা পৌঁছেছে' বলে জানান, নবী ﷺ এদের একজনের বিরুদ্ধে দোয়া করেছিলেন। কিছু বর্ণনায় আছে এদের নিয়ে তাঁর ও জিবরীল (আঃ)-এর কথাবার্তা। আর ইবন কাসীর বাযযার থেকে আনেন আনাস (রাঃ)-এর একটি বর্ণনা। এগুলো কতটা মজবুত, তাফসীরগুলো তা বলে না, তাই এর উপর এখানে কিছু দাঁড় করানো হয়নি। ইবন ইসহাক আরও বলেন, ঠাট্টা যখন বেড়েই চলল, তখন ১৫:৯৪ থেকে ১৫:৯৬ নাযিল হয়। সে কথার মানও জানানো নেই।"
+          },
+          {
+            "en": "A general narration in Sahih al-Bukhari can be set beside the verse, though it does not mention 15:95 and no commentary read here links the two. In it the Prophet ﷺ invites his listeners to wonder at how Allah turned the insults of Quraysh away from him: the name they were abusing was not his name. It is number 3533, and its wording is given in the reflection on 25:41. The insult was spoken, and it was turned aside. That is a small picture of being sufficed.",
+            "bn": "সহীহ বুখারীর একটি সাধারণ বর্ণনা আয়াতটির পাশে রাখা যায়। তাতে ১৫:৯৫ আয়াতের উল্লেখ নেই, আর এখানে পড়া কোনো তাফসীরও দুটিকে জোড়া দেয়নি। সেখানে নবী ﷺ শ্রোতাদের অবাক হতে বলেন, আল্লাহ কীভাবে কুরাইশের গালি তাঁর দিক থেকে ফিরিয়ে দিলেন: ওরা যে নামে গালি দিচ্ছিল, সেটা তাঁর নামই নয়। হাদীসটির নম্বর ৩৫৩৩, পুরো কথাটা আছে ২৫:৪১ আয়াতের আলোচনায়। গালি দেওয়া হয়েছিল ঠিকই, কিন্তু তা ঘুরে গেছে অন্যদিকে। আল্লাহ যথেষ্ট হওয়ার এ এক ছোট ছবি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Being Sufficed Leaves Him",
+          "bn": "তাঁর হাতে যে কাজ রইল"
+        },
+        "p": [
+          {
+            "en": "If Allah deals with the mockers, what is left for the Prophet ﷺ? At-Tabari, al-Baghawi and al-Qurtubi all put an order in front of the promise: proclaim, and fear none but Allah. Ibn Kathir names something to let go of. Do not turn towards the idolaters who want to bar you from Allah's signs, he says, and quotes 68:9, they would like you to soften so that they would soften. A mocked man is pulled two ways, to go quiet or to trim his words until the laughing stops. Being sufficed frees him from both.",
+            "bn": "বিদ্রূপকারীদের ব্যাপার যদি আল্লাহর হাতে, তবে নবী ﷺ-এর জন্য কী রইল? তাবারী, বাগাভী ও কুরতুবী সবাই প্রতিশ্রুতির আগে রাখেন আদেশ: প্রকাশ্যে বলো, আল্লাহ ছাড়া কাউকে ভয় কোরো না। ইবন কাসীর বলেন কী ছাড়তে হবে: যে মুশরিকরা তোমাকে আল্লাহর আয়াত থেকে ফেরাতে চায়, তাদের দিকে তাকিয়ো না। সঙ্গে আনেন ৬৮:৯ আয়াত: তারা চায় তুমি নরম হও, তাহলে তারাও নরম হবে। যাকে নিয়ে হাসা হয়, তাকে দুটি জিনিস টানে। হয় চুপ হয়ে যাওয়া, নয়তো হাসি না থামা পর্যন্ত কথা কাটছাঁট করা। আল্লাহ যথেষ্ট হলে দুটির কোনোটিরই দরকার থাকে না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an draws guidance here for those who call others to Allah. Where a person sees no good coming from speaking openly, and fears harm for doing so, working quietly is also correct and allowed. Where there is the choice and the ability to speak openly, it should not be delayed. Trust in Allah, then, is not measured by how much danger someone walks into.",
+            "bn": "মাআরিফুল কুরআন এখান থেকে দাওয়াতের কাজের জন্য একটা দিকনির্দেশনা নেয়। প্রকাশ্যে বলায় যেখানে কোনো ভালো ফল দেখা যায় না, উল্টো ক্ষতির আশঙ্কা থাকে, সেখানে নীরবে কাজ করাও ঠিক, তার অনুমতি আছে। আর যেখানে প্রকাশ্যে বলার সুযোগ ও সামর্থ্য আছে, সেখানে দেরি করা উচিত নয়। তাহলে কে কতটা বিপদে ঝাঁপ দিল, তা দিয়ে আল্লাহর উপর ভরসা মাপা হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Promise, Never a Permit",
+          "bn": "প্রতিশ্রুতি, কারও হাতের পরোয়ানা নয়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di says the promise was kept, and he speaks in a single sweeping sentence of what became of those who openly mocked the Prophet ﷺ. The sentence is his own, and he cites no report for it. It looks back at the Prophet's ﷺ time; it is no rule for reading anyone's death today. Nobody can look at an illness, an accident or a loss and announce that this verse was at work. The verse tells us that Allah suffices. It does not tell us whom He is dealing with now, or how.",
+            "bn": "সা'দী বলেন, ওয়াদা পূর্ণ হয়েছে। যারা প্রকাশ্যে নবী ﷺ-কে নিয়ে বিদ্রূপ করেছিল, তাদের পরিণতির কথা তিনি বলেন একটিমাত্র ঢালাও বাক্যে। বাক্যটি তাঁর নিজের, এর জন্য তিনি কোনো বর্ণনা উদ্ধৃত করেননি। তাঁর চোখ নবী ﷺ-এর যুগের দিকে। আজ কারও মৃত্যুর অর্থ বের করার সূত্র এটা নয়। কারও অসুখ, দুর্ঘটনা বা ক্ষতি দেখে কেউ ঘোষণা করতে পারে না যে এখানে এ আয়াত কাজ করছে। আয়াত জানায়, আল্লাহ যথেষ্ট। এখন তিনি কার সঙ্গে কী করছেন, তা আয়াত জানায় না।"
+          },
+          {
+            "en": "It needs saying plainly that in this verse only Allah suffices. The words We have sufficed you leave no part for a volunteer. The verse describes men of Makkah who mocked the Prophet ﷺ, and it licenses nothing, in word or in deed, against any living person or community. Whoever hears what he loves insulted and takes this verse as leave to strike has read it backwards. It lifted the mockers out of the Prophet's ﷺ own hands; it did not place them in ours.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। এ আয়াতে যথেষ্ট কেবল আল্লাহ। 'আমিই তোমার জন্য যথেষ্ট হয়েছি', এ কথার ভেতরে আর কারও জন্য কোনো ভূমিকা রাখা হয়নি। আয়াতটি মক্কার সেই লোকদের কথা বলে, যারা নবী ﷺ-কে নিয়ে বিদ্রূপ করত। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই, না কথায়, না কাজে। প্রিয় কিছুর অপমান শুনে যে এ আয়াতকে আঘাত করার ছাড়পত্র বানায়, সে একে উল্টো পড়েছে। বিদ্রূপকারীদের ব্যাপারটা স্বয়ং নবী ﷺ-এর হাত থেকেই তুলে নেওয়া হয়েছে। আমাদের হাতে তা দেওয়া হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sufficed, and Still Stung",
+          "bn": "যথেষ্ট, তবু কষ্ট আছে"
+        },
+        "p": [
+          {
+            "en": "Two verses later Allah says: and We already know that your chest grows tight at what they say (15:97). Being sufficed, then, did not mean feeling nothing. As-Sa'di's promise is that the mockers would not harm him, and the passage sets the tight chest beside that promise without embarrassment. Ibn Kathir, explaining 15:97, returns to the word of this verse: rely on Allah, for He is enough for you and your helper against them, and busy yourself with remembering Him. The help is real, and so is the sting.",
+            "bn": "দুই আয়াত পরেই আল্লাহ বলেন, আমি তো জানি, তারা যা বলে তাতে তোমার বুক সংকুচিত হয় (১৫:৯৭)। তাহলে আল্লাহ যথেষ্ট হওয়ার মানে এই নয় যে আর কিছুই গায়ে লাগবে না। সা'দীর পাঠে ওয়াদা হলো, বিদ্রূপকারীরা তাঁর ক্ষতি করতে পারবে না। আয়াতগুলো সেই ওয়াদার পাশেই রাখে বুকের সংকোচ, কোনো লুকোছাপা ছাড়া। ১৫:৯৭ আয়াতের ব্যাখ্যায় ইবন কাসীর ফিরে আসেন এ আয়াতের শব্দটিতেই: আল্লাহর উপর ভরসা করো, তিনিই তোমার জন্য যথেষ্ট, তাদের বিরুদ্ধে তিনিই তোমার সাহায্যকারী, আর তাঁর জিকিরে মন দাও। সাহায্য যেমন সত্য, কষ্টও তেমনি সত্য।"
+          },
+          {
+            "en": "The promise was spoken to the Prophet ﷺ, and no reader can claim it as a pledge that every critic will fall silent. What a reader can take is an order of work. When you are laughed at for something right, the laughter arrives dressed as a task: answer it, win, prove yourself. Here that task was taken from the very man who was mocked. Say what is true, do not soften it to stop the laughing, do not repay the joke, and go back to your work. Whoever relies on Allah, says 65:3, He is enough for him.",
+            "bn": "ওয়াদাটি নবী ﷺ-কে দেওয়া। আমার প্রতিটি সমালোচক চুপ হয়ে যাবে, এমন দাবি এ থেকে কেউ করতে পারে না। পাঠক নিতে পারেন কাজের একটা ক্রম। ভালো কিছু করতে গিয়ে হাসির পাত্র হলে সেই হাসিও একটা কাজ সেজে আসে: জবাব দাও, জিতে দেখাও, নিজেকে প্রমাণ করো। এখানে সেই কাজটা তুলে নেওয়া হয়েছে তাঁর হাত থেকেই, যাঁকে নিয়ে হাসা হচ্ছিল। যা সত্য তা বলুন, হাসি থামাতে গিয়ে কথা নরম করবেন না, ঠাট্টার শোধ তুলবেন না, নিজের কাজে ফিরে যান। ৬৫:৩ আয়াত বলছে, যে আল্লাহর উপর ভরসা করে, তার জন্য তিনিই যথেষ্ট।"
+          }
+        ]
+      }
+    ]
+  },
   "15:97": {
     "sections": [
       {
