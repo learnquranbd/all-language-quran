@@ -4147,6 +4147,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "43:52": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Comparison Said Aloud",
+          "bn": "তুলনাটা এবার মুখ ফুটে এল"
+        },
+        "p": [
+          {
+            "en": "Am ana khayrun min hadha-lladhi huwa mahinun wa-la yakadu yubin: or am I better than this man, who is mahin and hardly makes himself clear? The sentence has eleven Arabic words. In 43:51 Pharaoh had asked his people to look at his kingdom and his rivers, and the comparison with Musa (AS) stayed unspoken. Al-Qurtubi opens his comment here by saying that Pharaoh then stated his position openly. What the crowd had been left to work out for itself is now said for it.",
+            "bn": "আম আনা খাইরুম মিন হাযাল্লাযী হুয়া মাহীনুঁ ওয়ালা ইয়াকাদু ইউবীন: নাকি আমি এই লোকের চেয়ে ভালো, যে মাহীন, আর নিজের কথাটাও প্রায় স্পষ্ট করতে পারে না? আরবিতে বাক্যটিতে শব্দ আছে ১১টি। ৪৩:৫১ আয়াতে ফেরাউন তার লোকদের বলেছিল নিজের রাজত্ব আর নদীগুলোর দিকে তাকাতে। মূসা (আঃ)-এর সঙ্গে তুলনাটা তখনো মুখে আসেনি। কুরতুবী এ আয়াতের আলোচনা শুরু করেন এই বলে যে এরপর ফেরাউন নিজের অবস্থান খোলাখুলি জানিয়ে দিল। এতক্ষণ যা লোকদের নিজে থেকে বুঝে নিতে হচ্ছিল, এবার সে তা নিজের মুখেই বলে দেয়।"
+          },
+          {
+            "en": "Whose words these are matters here more than anywhere else in the speech. At-Tabari introduces the verse as Allah's report of what Pharaoh said to his people, after he had argued with his kingdom, his authority, the clearness of his own tongue and the soundness of his own build. The slurs that follow are therefore quotation. The Qur'an relays them from a man whose end it tells in 43:55, and as Ibn Kathir and as-Sa'di explain them, they answer them. Nothing in them is a description of Musa (AS) by his Lord.",
+            "bn": "কথাগুলো কার, এ ভাষণের অন্য যেকোনো জায়গার চেয়ে এখানে তা মনে রাখা বেশি জরুরি। তাবারী আয়াতটির পরিচয় দেন এভাবে: ফেরাউন তার লোকদের কী বলেছিল, আল্লাহ তা জানাচ্ছেন। তার আগে সে নিজের রাজত্ব, ক্ষমতা, পরিষ্কার জবান আর নিখুঁত গড়নের যুক্তি দেখিয়েছে। তাই এরপরের কটু কথাগুলো উদ্ধৃতি। কুরআন এগুলো এমন এক লোকের মুখ থেকে শোনাচ্ছে, যার পরিণতির কথা ৪৩:৫৫ আয়াতে আছে। ইবন কাসীর ও সা'দী কথাগুলো ব্যাখ্যা করতে গিয়েই তার জবাব দেন। এর কোনোটিই মূসা (আঃ) সম্পর্কে তাঁর রবের দেওয়া বর্ণনা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Am Means Rather",
+          "bn": "'আম' যখন 'বরং' অর্থে"
+        },
+        "p": [
+          {
+            "en": "The first word, am, is the or of a question, and the commentators differ over what it does here. Some take it as bal, rather. At-Tabari reports this from as-Suddi, rather, I am better than this man, and says that some of the scholars of Arabic from Basra spoke in the same way. Al-Qurtubi names Abu 'Ubaydah beside as-Suddi. He and al-Baghawi both say that, in the view of most commentators, am is not a conjunction here but has the sense of bal. The Muyassar words its paraphrase that way too.",
+            "bn": "প্রথম শব্দ আম, মানে প্রশ্নের 'নাকি'। এখানে শব্দটি কী কাজ করছে, তা নিয়ে তাফসীরকারদের মধ্যে মতভেদ আছে। কেউ কেউ একে নেন বাল অর্থে, অর্থাৎ বরং। তাবারী সুদ্দী থেকে এ মত বর্ণনা করেন: বরং আমি এই লোকের চেয়ে ভালো। তিনি জানান, বসরার কিছু আরবি ভাষাবিদও এমনটাই বলতেন। কুরতুবী সুদ্দীর পাশে আবু উবাইদার নামও উল্লেখ করেন। কুরতুবী ও বাগাভী দুজনেই বলেন, বেশির ভাগ তাফসীরকারের মতে আম এখানে সংযোজক অব্যয় নয়, এর অর্থ বাল। মুয়াসসারও আয়াতের মর্ম লেখে এভাবেই।"
+          },
+          {
+            "en": "On this reading the sentence asks nothing at all, and at-Tabari records its holders as saying just that: it is not a question. Pharaoh is not inviting the crowd to judge between two men; he is handing them the judgement. Read with rather, the speech also steps past everything he owns and arrives at himself. Kingdom and rivers came first, and they turn out to have been the approach to this. A boast about property has become a boast about the person who holds it: I am better.",
+            "bn": "এভাবে পড়লে বাক্যটিতে কোনো প্রশ্নই থাকে না। তাবারী জানান, এ মতের লোকেরা ঠিক সে কথাই বলেন: এটা প্রশ্ন নয়। ফেরাউন লোকদের ডেকে বলছে না, দুজনের মধ্যে তোমরা বিচার করো। রায়টা সে নিজেই তাদের হাতে ধরিয়ে দিচ্ছে। 'বরং' ধরে পড়লে আরেকটা জিনিসও চোখে পড়ে। ভাষণ তার সব সম্পত্তি পেরিয়ে এসে থামে তার নিজের কাছে। আগে এসেছিল রাজত্ব আর নদী, এখন বোঝা যায় ওগুলো ছিল এ কথায় পৌঁছানোর সিঁড়ি। সম্পত্তির বড়াই এবার হয়ে গেল নিজেকে নিয়ে বড়াই: আমিই ভালো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Half He Left Out",
+          "bn": "যে অর্ধেক সে বলল না"
+        },
+        "p": [
+          {
+            "en": "Others keep the question. At-Tabari reports from some of the grammarians of Kufa that am introduces a question here because it is joined to the speech before it. Al-Qurtubi gives the same explanation from al-Farra', who also allowed linking it back to is not the kingdom of Egypt mine? At-Tabari adds what such a question needs. Something has been left out, because what is said points to it, and the full sense is: am I better, O people, than this man who is mahin, or is he? This is the reading he prefers.",
+            "bn": "অন্যরা প্রশ্নটা রেখে দেন। তাবারী কুফার কিছু ব্যাকরণবিদের কথা আনেন: আম এখানে প্রশ্নই আনছে, কারণ তা আগের কথার সঙ্গে জোড়া। কুরতুবী একই ব্যাখ্যা দেন ফাররার নামে। ফাররার মতে একে 'মিসরের রাজত্ব কি আমার নয়' কথাটির সঙ্গেও জুড়ে পড়া যায়। এমন প্রশ্নে কী লাগে, তাবারী তা-ও বলে দেন। এখানে কিছু কথা উহ্য আছে, কারণ যেটুকু বলা হয়েছে তা থেকেই বাকিটা বোঝা যায়। পুরো অর্থ দাঁড়ায়: হে লোকেরা, এই যে মাহীন লোক, আমি কি তার চেয়ে ভালো, নাকি সে? তাবারী এই ব্যাখ্যাকেই অগ্রাধিকার দেন।"
+          },
+          {
+            "en": "As-Sa'di ends his paraphrase on the same note: so which of us is better? This article adds a comparison of its own: a few verses later the surah has a question of this shape, with its second half spoken. In 43:58 the Prophet's ﷺ own people ask, are our gods better, or is he? In Pharaoh's sentence the closing or is he is never heard. So, on at-Tabari's reading, the words have the form of a fair question, but only the speaker's side of it has been said aloud, and the other man has already been described in the speaker's own terms.",
+            "bn": "সা'দীর ভাষ্যও শেষ হয় একই সুরে: তাহলে আমাদের মধ্যে কে ভালো? এ লেখা নিজের থেকে একটা তুলনা যোগ করছে: এ সূরাতেই কয়েক আয়াত পরে এমন গড়নের আরেকটি প্রশ্ন আছে, সেখানে দ্বিতীয় অর্ধেকটাও মুখে বলা হয়েছে। ৪৩:৫৮ আয়াতে নবী ﷺ-এর নিজের সম্প্রদায় জিজ্ঞেস করে: আমাদের উপাস্যরা ভালো, নাকি সে? ফেরাউনের বাক্যে শেষের ওই 'নাকি সে' কথাটা শোনাই যায় না। তাই তাবারীর ব্যাখ্যা ধরলে বাক্যটির চেহারা ন্যায্য প্রশ্নের মতো, কিন্তু মুখে এসেছে শুধু বক্তার নিজের দিকটা। অন্য মানুষটির পরিচয়ও আগেভাগে দেওয়া হয়ে গেছে বক্তার নিজের ভাষায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sight on His Terms",
+          "bn": "তার শর্তে চোখ থাকা"
+        },
+        "p": [
+          {
+            "en": "A third answer ties am to the last words of 43:51, then do you not see? Al-Qurtubi gives it from al-Khalil and Sibawayh: the sense is, do you not see, or are you people who see? They also explain how I am better can stand where you see would have been. If the crowd told Pharaoh, you are better than him, then in his eyes they would be people of sight. Al-Akhfash, in the same commentary, supposes a dropped verb, do you not see, or do you see?, after which Pharaoh begins afresh: I am better.",
+            "bn": "তৃতীয় একটি উত্তর আম-কে জুড়ে দেয় ৪৩:৫১ আয়াতের শেষ কথার সঙ্গে: তোমরা কি তবু দেখো না? কুরতুবী এটি আনেন খলীল ও সিবাওয়াইহ থেকে। অর্থ দাঁড়ায়: তোমরা কি দেখো না, নাকি তোমাদের দেখার চোখ আছে? 'তোমরা দেখো' কথাটির জায়গায় 'আমি ভালো' কীভাবে বসে, তা-ও তাঁরা বুঝিয়ে দেন। লোকেরা যদি ফেরাউনকে বলে, আপনিই তার চেয়ে ভালো, তবে তার চোখে তারা দৃষ্টিমান মানুষ। একই তাফসীরে আখফাশ একটি উহ্য ক্রিয়া ধরেন: তোমরা কি দেখো না, নাকি দেখো? এরপর ফেরাউন নতুন করে শুরু করে: আমি ভালো।"
+          },
+          {
+            "en": "Al-Baghawi gives that dropped verb from al-Farra', with a pause on am, and al-Qurtubi relates that 'Isa ath-Thaqafi and Ya'qub al-Hadrami paused there to the same effect. The sides are named here and not settled. Still, what al-Khalil and Sibawayh notice is worth keeping, whichever side a reader takes. On their account Pharaoh has decided in advance what counts as seeing: whoever agrees with him has eyes, and whoever does not is blind. In 43:54 the Qur'an tells how that crowd answered: they obeyed him.",
+            "bn": "উহ্য ক্রিয়ার কথাটি বাগাভী আনেন ফাররা থেকে, সঙ্গে আম শব্দে থামার কথাও। কুরতুবী জানান, ঈসা সাকাফী ও ইয়াকুব হাদরামীও একই অর্থে সেখানে থামতেন। এখানে মতগুলোর নাম বলা হলো, মীমাংসা করা হলো না। তবে পাঠক যে মতই নিন, খলীল ও সিবাওয়াইহ যা ধরিয়ে দেন তা মনে রাখার মতো। তাঁদের ব্যাখ্যায়, কাকে দেখা বলে ফেরাউন তা আগেই ঠিক করে রেখেছে। যে তার সঙ্গে একমত, তার চোখ আছে। যে একমত নয়, সে অন্ধ। সেই লোকেরা কী জবাব দিয়েছিল, কুরআন তা জানায় ৪৩:৫৪ আয়াতে: তারা তার কথা মেনে নিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Pharaoh Meant by Mahin",
+          "bn": "মাহীন বলে সে কী বোঝাল"
+        },
+        "p": [
+          {
+            "en": "The slur itself, mahin, is explained in several ways. Qatada and as-Suddi, in at-Tabari, say it means weak. Sufyan, in Ibn Kathir, says of little account. At-Tabari traces the weakness to its cause as Pharaoh saw it: the man has little wealth, and nothing of the kingdom and authority that Pharaoh has. Al-Baghawi joins weak and of little account. Al-Qurtubi and the Muyassar add a picture: he has no might behind him, so he lowers himself to seeing to his own needs. All of them are explaining what Pharaoh meant, not what Musa (AS) was, and Ibn Kathir calls the word a lie.",
+            "bn": "মাহীন, এই কটু শব্দটির ব্যাখ্যা এসেছে কয়েকভাবে। তাবারীর বর্ণনায় কাতাদা ও সুদ্দী বলেন, এর মানে দুর্বল। ইবন কাসীরের বর্ণনায় সুফিয়ান বলেন, তুচ্ছ। দুর্বলতার কারণটা ফেরাউনের চোখে কী ছিল, তাবারী তা খুলে বলেন: লোকটির ধনসম্পদ কম, আর ফেরাউনের যে রাজত্ব ও ক্ষমতা আছে তার কিছুই নেই। বাগাভী দুর্বল আর তুচ্ছ, দুটোই একসঙ্গে বলেন। কুরতুবী ও মুয়াসসার একটা ছবি জুড়ে দেন: তার পেছনে কোনো প্রতাপ নেই, তাই নিজের প্রয়োজনের কাজে নিজেকেই খাটিয়ে সে ছোট হয়। তাঁরা সবাই বলছেন ফেরাউন কী বোঝাতে চেয়েছিল, মূসা (আঃ) কেমন ছিলেন তা নয়। আর ইবন কাসীর শব্দটাকে মিথ্যা বলেন।"
+          },
+          {
+            "en": "Look at what these glosses share. Money, rule, might, people to run the errands: each is something a person has or lacks, and none of it touches whether he speaks the truth. The last picture says the most. In Pharaoh's eyes, a man who sees to his own needs has lowered himself. The Qur'an uses the same word for something Pharaoh had in common with everyone he looked down on: in 32:8 and 77:20 it describes the lowly water from which human beings are made. That link is this article's own remark, not taken from the commentaries.",
+            "bn": "ব্যাখ্যাগুলোর মধ্যে মিলটা কোথায় দেখুন। টাকা, রাজত্ব, প্রতাপ, ফরমাশ খাটার লোক: এগুলো কারও থাকে, কারও থাকে না। কিন্তু মানুষটা সত্য বলছে কি না, এর কোনোটিই তা বলে দেয় না। সবচেয়ে বেশি কথা বলে শেষের ছবিটা। যে মানুষ নিজের কাজ নিজে করে, ফেরাউনের চোখে সে নিজেকে নামিয়ে ফেলেছে। অথচ কুরআন এই শব্দটিই ব্যবহার করেছে এমন কিছুর বেলায়, যেখানে ফেরাউন আর তার চোখে ছোট সব মানুষ সমান: ৩২:৮ ও ৭৭:২০ আয়াতে এ শব্দ সেই তুচ্ছ পানির বর্ণনা, যা থেকে মানুষ সৃষ্টি হয়। এই যোগসূত্র এ লেখার নিজের কথা, তাফসীর থেকে নেওয়া নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Answered With Who He Is",
+          "bn": "জবাব এল তাঁর পরিচয় দিয়ে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di does not let the word pass. By mahin, he writes, Pharaoh meant Musa ibn 'Imran, to whom the Most Merciful spoke, and who is held in honour with Allah. Both descriptions rest on the Qur'an's own words: 4:164 says that Allah spoke to Musa directly, and 33:69 that he was wajih, honoured, in the sight of Allah. As-Sa'di then puts the boast as Pharaoh wanted it heard: I am the mighty, and he is the lowly and despised. Set the two descriptions side by side, and the question of who is better has its answer.",
+            "bn": "শব্দটিকে সা'দী এমনি এমনি পার হতে দেন না। তিনি লেখেন, মাহীন বলে ফেরাউন বোঝাচ্ছিল মূসা ইবন ইমরানকে, যাঁর সঙ্গে পরম দয়াময় কথা বলেছেন, আল্লাহর কাছে যিনি সম্মানিত। দুটি পরিচয়ই কুরআনের নিজের কথার উপর দাঁড়িয়ে। ৪:১৬৪ আয়াত জানায়, আল্লাহ মূসার সঙ্গে সরাসরি কথা বলেছেন। ৩৩:৬৯ আয়াত জানায়, তিনি ছিলেন আল্লাহর কাছে ওয়াজীহ, অর্থাৎ মর্যাদাবান। এরপর ফেরাউন তার বড়াইটা যেভাবে শোনাতে চেয়েছিল, সা'দী তা লেখেন: আমি প্রতাপশালী, আর সে হীন ও তুচ্ছ। দুই পরিচয় পাশাপাশি রাখুন। কে ভালো, সে প্রশ্নের জবাব পেয়ে যাবেন।"
+          },
+          {
+            "en": "Ibn Kathir is just as plain. After going through the views on am, he says that on any of them Pharaoh means that he is better than Musa (AS), and that in this he told a clear and open lie. The claim also has an older speaker. The words ana khayrun min, I am better than, are spoken in three verses of the Qur'an: here by Pharaoh, and in 7:12 and 38:76 by Iblis, about Adam (AS). The reflection on 38:76 looks at what that comparison is made of. The parallel is drawn here, not by the commentaries read for this verse.",
+            "bn": "ইবন কাসীরও একই রকম সোজাসাপ্টা। আম নিয়ে মতগুলো বলার পর তিনি জানান, যে মতই ধরা হোক, ফেরাউন বোঝাচ্ছে সে মূসা (আঃ)-এর চেয়ে ভালো, আর এ কথায় সে স্পষ্ট, খোলাখুলি মিথ্যা বলেছে। এ দাবি তার আগেও শোনা গেছে। আনা খাইরুম মিন, আমি তার চেয়ে ভালো, কথাটি কুরআনের তিনটি আয়াতে উচ্চারিত হয়েছে। এখানে ফেরাউনের মুখে, আর ৭:১২ ও ৩৮:৭৬ আয়াতে আদম (আঃ) সম্পর্কে ইবলীসের মুখে। সে তুলনা কী দিয়ে গড়া, ৩৮:৭৬ আয়াতের আলোচনায় তা আছে। এই মিলটা এ লেখাই দেখাচ্ছে, এ আয়াতের যে তাফসীরগুলো এখানে পড়া হয়েছে সেগুলো নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Words Come With Effort",
+          "bn": "কথা বলতে যাঁর কষ্ট হয়"
+        },
+        "p": [
+          {
+            "en": "The second slur is about speech: he hardly makes himself clear. Qatada, in at-Tabari, explains it as a tongue that struggles to express itself, al-Baghawi speaks of a lisp, and Ibn Kathir, who goes on to call the charge a slander, words it as hardly bringing his speech out plainly. Al-Qurtubi refers it to the knot in Musa's (AS) tongue, already discussed in Surah Ta-Ha. How much of that knot remained is a dispute set out in the reflection on 20:25 to 20:28, and the reflection on 43:53 gives the replies of Ibn Kathir and Ma'arif al-Qur'an to the charge. Neither is repeated here.",
+            "bn": "দ্বিতীয় খোঁচাটা কথা বলা নিয়ে: সে নিজের কথাটাও প্রায় স্পষ্ট করতে পারে না। তাবারীর বর্ণনায় কাতাদা এর ব্যাখ্যা দেন এমন জিভ, মনের কথা প্রকাশ করতে যার কষ্ট হয়। বাগাভী বলেন উচ্চারণের জড়তার কথা। ইবন কাসীর কথাটার মর্ম লেখেন এভাবে: কথা পরিষ্কার করে মুখে আনতে প্রায় না পারা। এরপরই তিনি জানান, অভিযোগটা অপবাদ। কুরতুবী একে মেলান মূসা (আঃ)-এর জিভের সেই গিঁটের সঙ্গে, যার আলোচনা সূরা ত্ব-হায় হয়ে গেছে। গিঁটের কতটুকু রয়ে গিয়েছিল, সে মতভেদ আছে ২০:২৫ থেকে ২০:২৮ আয়াতের আলোচনায়। আর এ অভিযোগের জবাবে ইবন কাসীর ও মাআরিফুল কুরআন কী বলে, তা আছে ৪৩:৫৩ আয়াতের আলোচনায়। এখানে সেসব আবার বলা হলো না।"
+          },
+          {
+            "en": "What as-Sa'di says about it deserves to be heard by itself. He words the charge like this: Musa (AS) could hardly put what was in his mind into speech, because he was not eloquent of tongue. Then he gives his own judgement. This is no fault at all, he says, so long as a man makes plain what is in his heart, even if speech is heavy for him. The measure is whether the meaning arrives. How smoothly it arrives, how fast, and how much it costs the speaker do not come into it.",
+            "bn": "এ নিয়ে সা'দী যা বলেন, তা আলাদা করে শোনার মতো। অভিযোগটা তিনি লেখেন এভাবে: মূসা (আঃ) মনের কথা মুখে ফুটিয়ে তুলতে প্রায় পারতেন না, কারণ তাঁর জবান তেমন সাবলীল ছিল না। তারপর সা'দী নিজের রায় দেন। তিনি বলেন, এটা মোটেই কোনো দোষ নয়, যদি মানুষ তার অন্তরের কথা বুঝিয়ে দিতে পারে, কথা বলা তার জন্য ভারী হলেও। মাপকাঠি তাহলে এই: অর্থটা পৌঁছাল কি না। কতটা মসৃণভাবে পৌঁছাল, কত দ্রুত পৌঁছাল, বলতে গিয়ে মানুষটার কত কষ্ট হলো, সেসব এ হিসাবে আসেই না।"
+          },
+          {
+            "en": "That is a comfort for anyone who stammers, searches for words or speaks with effort. In this verse the person who mocks another's speech is Pharaoh, and no believer should want to borrow his line. Musa (AS) took his tongue to Allah in prayer, and what he asked for in 20:27 and 20:28 was to be understood. A person who has to fight for each sentence, and still says what is true, has done what speech is for. And for bodily things that are not a person's own doing, Ibn Kathir notes, no one is to be faulted or blamed.",
+            "bn": "যাঁর কথা আটকে যায়, যাঁকে শব্দ হাতড়াতে হয়, কথা বলতে যাঁর কষ্ট হয়, তাঁর জন্য এতে সান্ত্বনা আছে। এ আয়াতে অন্যের কথা বলা নিয়ে যে বিদ্রূপ করে, সে ফেরাউন। কোনো মুমিনের তার মুখের কথা ধার করতে চাওয়া উচিত নয়। মূসা (আঃ) নিজের জিভের কথা নিয়ে গিয়েছিলেন আল্লাহর কাছে, দোয়ায়। ২০:২৭ ও ২০:২৮ আয়াতে তিনি যা চেয়েছিলেন, তা হলো মানুষ যেন তাঁর কথা বোঝে। প্রতিটি বাক্যের জন্য যাঁকে লড়তে হয়, তবু যিনি সত্যটাই বলেন, কথার যা কাজ তিনি তা করে ফেলেছেন। আর শরীরের যে বিষয়ে মানুষের নিজের হাত নেই, ইবন কাসীর মনে করিয়ে দেন, তা নিয়ে কাউকে দোষও দেওয়া যায় না, নিন্দাও করা যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pharaoh's Words, Not Our Licence",
+          "bn": "ফেরাউনের কথা, আমাদের অনুমতি নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse reports what Pharaoh said about a prophet, in one story. It licenses nothing against any living person or community: no ruler, country or people today is its subject, and Pharaoh is not a name to hand to someone we oppose. Nor does it lend anyone words for belittling another person's poverty, work or way of speaking. Whoever says such things about a neighbour has taken Pharaoh's part in this scene, whatever they think of Pharaoh.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি জানায়, একটি কাহিনিতে ফেরাউন একজন নবী সম্পর্কে কী বলেছিল। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। আজকের কোনো শাসক, দেশ বা জাতি এর বিষয় নয়। যার সঙ্গে আমাদের বিরোধ, তার গায়ে ফেরাউন নাম সেঁটে দেওয়ার জন্যও এ আয়াত নয়। কারও দারিদ্র্য, পেশা বা কথা বলার ধরন নিয়ে তাকে ছোট করার ভাষাও এ আয়াত কাউকে ধার দেয় না। প্রতিবেশীকে নিয়ে যে এমন কথা বলে, ফেরাউনকে সে যা-ই ভাবুক, এ দৃশ্যে সে ফেরাউনের জায়গাতেই দাঁড়িয়েছে।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse, and none gives an occasion of revelation for it, so none is offered. What can be given is its place in the surah. In 43:31 the Makkans asked why the Qur'an had not come down to some great man, and by great they meant wealth and standing; the reflection on that verse tells the story. Here the same scale is at work in an older court, where it was used against Musa (AS), and there too it measured the wrong thing.",
+            "bn": "এখানে পড়া কোনো তাফসীরই এ আয়াতের সঙ্গে কোনো হাদীস জুড়ে দেয়নি, নাযিলের কোনো প্রেক্ষাপটও উল্লেখ করেনি। তাই এখানেও তেমন কিছু দেওয়া হলো না। যা বলা যায়, তা হলো সূরায় আয়াতটির জায়গা। ৪৩:৩১ আয়াতে মক্কার লোকেরা বলেছিল, কোনো বড় মানুষের উপর কুরআন নাযিল হলো না কেন। বড় বলতে তারা বুঝত ধনসম্পদ আর প্রতিপত্তি। সে আয়াতের আলোচনায় ঘটনাটা আছে। এখানে সেই একই দাঁড়িপাল্লা দেখা যায় আরও পুরোনো এক দরবারে, যেখানে তা ব্যবহার করা হয়েছিল মূসা (আঃ)-এর বিরুদ্ধে। সেখানেও তা মেপেছিল ভুল জিনিস।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before I Think Myself Better",
+          "bn": "নিজেকে ভালো ভাবার আগে"
+        },
+        "p": [
+          {
+            "en": "Few of us would say Pharaoh's sentence aloud. It is easier to think it: about the colleague who dresses plainly, the relative who asks for help, the man at the mosque who takes a long time to finish what he is saying. The Qur'an gives a thought to put in its place. In 49:11 it forbids a people to ridicule another people, for perhaps they may be better than them. The word is the same, khayr, but it has moved to the other side of the comparison.",
+            "bn": "ফেরাউনের বাক্যটা আমরা কজনই বা মুখে বলি? মনে মনে ভাবা অনেক সহজ। সাদামাটা পোশাকের সহকর্মীকে নিয়ে ভাবি, সাহায্য চাইতে আসা আত্মীয়কে নিয়ে ভাবি, মসজিদের সেই মানুষটিকে নিয়ে ভাবি যাঁর একটা কথা শেষ করতে অনেক সময় লাগে। এ ভাবনার জায়গায় কুরআন আরেকটা ভাবনা বসাতে শেখায়। ৪৯:১১ আয়াতে আল্লাহ এক সম্প্রদায়কে আরেক সম্প্রদায় নিয়ে উপহাস করতে নিষেধ করেন, কারণ হতে পারে তারাই এদের চেয়ে ভালো। শব্দটা একই, খাইর। শুধু তুলনার এপাশ থেকে সরে গেছে ওপাশে।"
+          },
+          {
+            "en": "So the verse can be turned into small habits. When someone speaks slowly, I can wait, and let him finish his own sentence. When I catch myself looking at a person's clothes, job or accent, I can go back to what was actually said and ask whether it is true. And when my own words come out badly, I can remember as-Sa'di's measure and say the true thing anyway, as clearly as I am able. Pharaoh's opinion took nothing from Musa (AS). What counted was his standing with Allah.",
+            "bn": "এ আয়াত থেকে তাই ছোট ছোট কয়েকটা অভ্যাস গড়া যায়। কেউ ধীরে কথা বললে আমি অপেক্ষা করতে পারি, তাঁর বাক্যটা তাঁকেই শেষ করতে দিতে পারি। যখন টের পাই আমার চোখ কারও পোশাক, পেশা বা উচ্চারণের দিকে, তখন ফিরে যেতে পারি কথাটার কাছে, জিজ্ঞেস করতে পারি কথাটা সত্য কি না। আর আমার নিজের কথা যখন এলোমেলো হয়ে বেরোয়, তখন সা'দীর মাপকাঠি মনে করে সত্যটা তবু বলতে পারি, যতটা পরিষ্কার করে পারি। ফেরাউনের মতামতে মূসা (আঃ)-এর কিছুই কমেনি। আসল ছিল আল্লাহর কাছে তাঁর মর্যাদা।"
+          }
+        ]
+      }
+    ]
+  },
   "43:53": {
     "sections": [
       {

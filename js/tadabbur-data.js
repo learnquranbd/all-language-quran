@@ -64673,6 +64673,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Clear sight will come to you one day; ask Allah for it now, and act on what you see while acting can still help.",
     "lessonBn": "পরিষ্কার দেখার দিন একদিন আসবেই। আল্লাহর কাছে সেই দৃষ্টি আজই চান, আর যা দেখেন তা নিয়ে কাজে নামুন, যতক্ষণ কাজে লাভ আছে।"
+  },
+  "43:52": {
+    "reflectionEn": "Pharaoh has shown his people his kingdom and his rivers. Now he says what he was leading up to: I am better than this one. He calls a prophet lowly because he has no wealth or rank, and he mocks him for the way he speaks. About the message itself he says nothing. Yet the one he looked down on is the one Allah spoke to, a man honoured in the sight of Allah. If speaking is hard for me, this verse is no shame to me: a heavy tongue that makes the truth plain has done its work. And when I am the one listening, do I weigh what a person says, or how smoothly the words come out?",
+    "reflectionBn": "ফেরাউন তার লোকদের রাজত্ব আর নদী দেখিয়েছে। এবার আসল কথাটা বলে: আমি এই লোকের চেয়ে ভালো। একজন নবীকে সে ছোট করে, কারণ তাঁর ধনসম্পদ নেই, পদমর্যাদা নেই। তাঁর কথা বলার ধরন নিয়েও সে বিদ্রূপ করে। কিন্তু তিনি যে বার্তা এনেছেন, তা নিয়ে একটি কথাও বলে না। অথচ যাঁকে সে ছোট করল, তাঁর সঙ্গেই আল্লাহ কথা বলেছেন, আল্লাহর কাছে তিনি সম্মানিত। কথা বলতে যদি আমার কষ্ট হয়, এ আয়াতে আমার লজ্জার কিছু নেই। জিভ ভারী হোক, সত্যটা বুঝিয়ে দিতে পারলে তার কাজ হয়ে গেছে। আর যখন আমি শ্রোতা, তখন কী ওজন করি: মানুষটা কী বলছে, নাকি কথাগুলো কতটা মসৃণ হয়ে বেরোচ্ছে?",
+    "pointsEn": [
+      "Whom do I quietly think I am better than, and what does that feeling rest on: money, work, education, or the way they speak?",
+      "When someone takes a long time to say something, do I wait for them, or finish the sentence for them and stop listening?",
+      "Have I ever turned away something true because the person who said it was poor, plain or unpolished?",
+      "Is there something true I have kept to myself because I am ashamed of how I speak?",
+      "When I have no answer to what a person says, do I start talking about the person instead?"
+    ],
+    "pointsBn": [
+      "মনে মনে আমি কাকে নিজের চেয়ে ছোট ভাবি? সেই ভাবনা কিসের উপর দাঁড়িয়ে: টাকা, পেশা, পড়াশোনা, নাকি তার কথা বলার ধরন?",
+      "কারও একটা কথা বলতে অনেক সময় লাগলে আমি কি অপেক্ষা করি, নাকি তার বাক্যটা নিজেই শেষ করে দিয়ে শোনা বন্ধ করে দিই?",
+      "মানুষটা গরিব, সাদামাটা বা আনাড়ি বলে আমি কি কখনো তার মুখের সত্য কথাটা ফিরিয়ে দিয়েছি?",
+      "নিজের কথা বলার ধরন নিয়ে লজ্জায় কোনো সত্য কথা কি আমি নিজের মধ্যেই চেপে রেখেছি?",
+      "কারও কথার জবাব না থাকলে আমি কি কথাটা ছেড়ে মানুষটাকে নিয়ে বলতে শুরু করি?"
+    ],
+    "lessonEn": "Never think yourself better for wealth, rank or a smooth tongue: what counts is standing with Allah, and a heavy tongue that makes the truth plain is no fault.",
+    "lessonBn": "ধনসম্পদ, পদমর্যাদা বা মসৃণ কথার জোরে নিজেকে কখনো ভালো ভাববেন না। আসল হলো আল্লাহর কাছে মর্যাদা। আর জিভ ভারী হলেও যে সত্যটা বুঝিয়ে দিতে পারে, তার কোনো দোষ নেই।"
   }
 };
 
