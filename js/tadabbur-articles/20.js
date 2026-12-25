@@ -1635,6 +1635,130 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "20:24": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Staff and the Hand",
+          "bn": "লাঠি আর হাতের পরে"
+        },
+        "p": [
+          {
+            "en": "Idhhab ila Fir'awna innahu tagha: go to Pharaoh; indeed he has transgressed. In five Arabic words the verse gives an order, a destination and a reason. Everything since the fire has been moving towards it. Musa (AS) has been called by name, told who his Lord is, and commanded to worship and to pray (20:11 to 20:14). He has seen a staff become a snake and his own hand come out white (20:20 to 20:22). Until now the talk in the valley has been between him and his Lord. Here a third person is named.",
+            "bn": "ইযহাব ইলা ফিরআওনা ইন্নাহূ তাগা: ফেরাউনের কাছে যাও, সে তো সীমা ছাড়িয়ে গেছে। পাঁচটি আরবি শব্দে আছে এক আদেশ, এক গন্তব্য আর এক কারণ। আগুন দেখার পর থেকে সবকিছু এদিকেই এগোচ্ছিল। মূসা (আঃ)-কে নাম ধরে ডাকা হয়েছে, তাঁর রব কে তা জানানো হয়েছে, ইবাদত আর নামাজের হুকুম এসেছে (২০:১১ থেকে ২০:১৪)। তিনি দেখেছেন লাঠি সাপ হয়ে গেছে, নিজের হাত বেরিয়েছে সাদা হয়ে (২০:২০ থেকে ২০:২২)। এতক্ষণ উপত্যকার কথাবার্তা ছিল তাঁর আর তাঁর রবের মধ্যে। এবার সেখানে তৃতীয় একজনের নাম এল।"
+          },
+          {
+            "en": "At-Tabari introduces the words as Allah's speech to His prophet Musa (AS), and the Muyassar writes the name into its paraphrase: go, O Musa, to Pharaoh. Ibn Kathir fills in the destination. This is the king of Egypt, he says, from whom you had come out in flight. The road therefore runs back to the place he had escaped, and 28:21 remembers how he left it, afraid and watchful. How heavy that made the errand, and the prayer he answered it with, belong to the reflection on 20:25 to 20:28. This article stays with the command itself and the reason attached to it.",
+            "bn": "তাবারী কথাটিকে আনেন নবী মূসা (আঃ)-এর প্রতি আল্লাহর বাণী হিসেবে। মুয়াসসার তার ব্যাখ্যায় নামটাই বসিয়ে দেয়: হে মূসা, ফেরাউনের কাছে যাও। গন্তব্যটা খুলে বলেন ইবন কাসীর। এ হলো মিসরের সেই রাজা, যার কাছ থেকে তুমি পালিয়ে বেরিয়েছিলে। পথটা তাই ফিরে যাচ্ছে সেই জায়গায়, যেখান থেকে তিনি একদিন সরে এসেছিলেন। ২৮:২১ আয়াতে আছে, তিনি বেরিয়েছিলেন ভয়ে ভয়ে, চারপাশে নজর রেখে। এতে দায়িত্বটা কত ভারী হয়ে উঠেছিল, আর জবাবে তিনি কী দোয়া করেছিলেন, সে আলোচনা আছে ২০:২৫ থেকে ২০:২৮ আয়াতের লেখায়। এ লেখা থাকবে আদেশটুকু আর তার কারণ নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Put at Ease, Then Sent",
+          "bn": "আগে স্বস্তি, তারপর পাঠানো"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi looks at what came just before. When Allah had put him at ease with the staff and the hand, he writes, and had shown him what proved that he was a messenger, He ordered him to go to Pharaoh and to call him. Two things come before the order. A man who was told not to fear (20:21) has been calmed, and he has been given grounds to know what he now is. On this reading the signs speak to Musa (AS) first. They will be shown in Pharaoh's court, but their first witness is the messenger who carries them.",
+            "bn": "কুরতুবী তাকান ঠিক আগের মুহূর্তের দিকে। তিনি লেখেন, লাঠি আর হাত দিয়ে আল্লাহ যখন তাঁকে আশ্বস্ত করলেন, আর তিনি যে রাসূল তার প্রমাণও দেখালেন, তখন আদেশ দিলেন ফেরাউনের কাছে যেতে, তাকে ডাকতে। অর্থাৎ আদেশের আগেই দুটি কাজ সারা। যাঁকে বলা হয়েছিল ভয় পেয়ো না (২০:২১), তাঁর মন শান্ত হয়েছে। আর তিনি এখন কে, তা জানার ভিত্তিও তিনি পেয়েছেন। এভাবে পড়লে নিদর্শন দুটি প্রথমে কথা বলে মূসা (আঃ)-এর সঙ্গেই। পরে সেগুলো ফেরাউনের দরবারে দেখানো হবে, কিন্তু প্রথম সাক্ষী তিনি নিজে।"
+          },
+          {
+            "en": "As-Sa'di sets out the same order in his own terms: Allah gave Musa (AS) revelation, made him a prophet, showed him the dazzling signs, and then sent him to Pharaoh, king of Egypt. Ma'arif al-Qur'an speaks of equipment. He was armed with two great miracles, and only then commanded to go to Egypt and invite Pharaoh to the true faith. One commentator names comfort, one names knowledge, one names means. What the two signs were, and why two were enough, the reflection on 20:22 has already told.",
+            "bn": "একই ক্রম সা'দী সাজান নিজের ভাষায়: আল্লাহ মূসা (আঃ)-এর কাছে ওহি পাঠালেন, তাঁকে নবী করলেন, উজ্জ্বল নিদর্শনগুলো দেখালেন, তারপর পাঠালেন মিসরের রাজা ফেরাউনের কাছে। মাআরিফুল কুরআন বলে প্রস্তুতির কথা। দুটি বড় মুজিযা হাতে দিয়ে তবেই তাঁকে মিসরে যেতে বলা হলো, ফেরাউনকে সত্য দ্বীনের দাওয়াত দিতে। একজন বলেন স্বস্তির কথা, একজন জ্ঞানের, একজন উপকরণের। নিদর্শন দুটি কী ছিল, আর দুটিই কেন যথেষ্ট, তা বলা আছে ২০:২২ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Hearer Fills In",
+          "bn": "শ্রোতা যা নিজেই বুঝে নেয়"
+        },
+        "p": [
+          {
+            "en": "Read the verse again and something is missing. It says go, and it says why, but it does not say what Musa (AS) is to do when he arrives. At-Tabari stops at this. Something is left out of the speech, he says, because the hearer understands it from what is mentioned: so call him to the oneness of Allah and obedience to Him, and to sending the Children of Israel with you. A king has gone past his limit, and a prophet is told to go to him. The rest can be heard without being said.",
+            "bn": "আয়াতটি আরেকবার পড়ুন, দেখবেন কিছু একটা বলা হয়নি। যেতে বলা হলো, কেন যেতে হবে তা-ও বলা হলো। কিন্তু পৌঁছে মূসা (আঃ) কী করবেন, সে কথা নেই। তাবারী এখানেই থামেন। তিনি বলেন, এখানে কিছু কথা ঊহ্য আছে, কারণ যা বলা হয়েছে তা থেকেই শ্রোতা বাকিটা বুঝে নেয়: তাকে ডাকো আল্লাহর একত্ব আর আনুগত্যের দিকে, আর বনী ইসরাঈলকে তোমার সঙ্গে পাঠিয়ে দেওয়ার দিকে। এক রাজা সীমা ছাড়িয়েছে, আর এক নবীকে তার কাছে যেতে বলা হচ্ছে। বাকিটা না বললেও শোনা যায়।"
+          },
+          {
+            "en": "The others supply the missing line too, each in his own words. The Muyassar: call him to the oneness of Allah and to His worship. Al-Baghawi: call him to the worship of Allah. Al-Qurtubi says only that he was ordered to call him. Ibn Kathir gives the fullest version, and it has two halves. Call him to worship Allah alone, with no partner, and order him to treat the Children of Israel well and not to torment them. The first half concerns what Pharaoh owes his Lord, the second what he owes the people under his hand. The surah later says that second half aloud, in 20:47.",
+            "bn": "না-বলা কথাটুকু অন্যরাও জুড়ে দেন, যে যাঁর ভাষায়। মুয়াসসার: তাকে আল্লাহর একত্ব আর ইবাদতের দিকে ডাকো। বাগাভী: তাকে আল্লাহর ইবাদতের দিকে ডাকো। কুরতুবী শুধু বলেন, তাকে ডাকার আদেশ দেওয়া হয়েছিল। সবচেয়ে বিস্তারিত ইবন কাসীর, আর তাঁর কথায় আছে দুটি ভাগ। তাকে ডাকো এক আল্লাহর ইবাদতের দিকে, যাঁর কোনো শরিক নেই। আর তাকে আদেশ করো, সে যেন বনী ইসরাঈলের সঙ্গে ভালো ব্যবহার করে, তাদের কষ্ট না দেয়। প্রথম ভাগে আছে রবের কাছে ফেরাউনের দায়, দ্বিতীয় ভাগে তার হাতের নিচের মানুষদের কাছে দায়। দ্বিতীয় ভাগটা সূরা নিজেই পরে মুখে বলে দেয়, ২০:৪৭ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Past His Own Measure",
+          "bn": "নিজের মাপ ছাড়িয়ে"
+        },
+        "p": [
+          {
+            "en": "The reason is given in one verb, tagha. At-Tabari glosses it in two steps: he went past his measure, qadrahu, and rebelled against his Lord. He adds that he has explained tughyan earlier and need not repeat it here. The Muyassar keeps both steps. The picture is of a creature who has a size and a place, will not stay within them, and turns against the One who gave them. Where the Qur'an uses the same verb of water, of sight and of scales is gathered in the reflection on 79:37.",
+            "bn": "কারণটা বলা হয়েছে একটিমাত্র ক্রিয়ায়: তাগা। তাবারী একে বোঝান দুই ধাপে। সে নিজের কদর, অর্থাৎ নিজের মাপ ছাড়িয়ে গেছে, আর রবের বিরুদ্ধে বিদ্রোহ করেছে। তিনি যোগ করেন, তুগইয়ানের অর্থ তিনি আগেই বলেছেন, এখানে আবার বলার দরকার নেই। মুয়াসসারও দুটি ধাপই রাখে। ছবিটা এমন এক সৃষ্টির, যার একটা মাপ আছে, একটা জায়গা আছে। সে তার ভেতরে থাকতে রাজি নয়, আর যিনি তা দিয়েছেন তাঁর বিরুদ্ধেই দাঁড়ায়। কুরআন এই ক্রিয়া পানি, দৃষ্টি আর দাঁড়িপাল্লার বেলায় কোথায় এনেছে, তা আছে ৭৯:৩৭ আয়াতের লেখায়।"
+          },
+          {
+            "en": "Al-Qurtubi unpacks it into a row of verbs: he disobeyed, was arrogant, disbelieved, tyrannised, and went past the limit. Al-Baghawi keeps the last of these and names its field: he went past the limit in disobedience and rebellion. Ma'arif al-Qur'an says he had exceeded all bounds in tyranny and misdeeds. None of them ties the word to one particular crime. The glosses run from what he refused to give his Lord to what he did with his power, and the verse uses one word for all of it.",
+            "bn": "কুরতুবী শব্দটি খুলে সাজান পরপর কয়েকটি ক্রিয়ায়: সে অবাধ্য হয়েছে, অহংকার করেছে, কুফরি করেছে, জোরজুলুম করেছে, সীমা পেরিয়ে গেছে। বাগাভী শেষেরটি ধরেন আর ক্ষেত্রটা বলে দেন: অবাধ্যতা আর বিদ্রোহে সে সীমা ছাড়িয়েছে। মাআরিফুল কুরআনের ভাষায়, জুলুম আর অপকর্মে সে সব সীমা পার করেছিল। কেউই শব্দটিকে কোনো একটি অপরাধে আটকে দেন না। রবকে যা সে দেয়নি, সেখান থেকে শুরু করে ক্ষমতা দিয়ে যা সে করেছে, সবই এসব ব্যাখ্যায় আছে। আর আয়াত এ সবকিছুর জন্য এনেছে একটি শব্দ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Up to Claiming Lordship",
+          "bn": "রব হওয়ার দাবি পর্যন্ত"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di gives the word its widest reading. Pharaoh rebelled and went past the limit in disbelief, in corruption, in exalting himself in the land and in crushing the weak, so far that he even claimed lordship and divinity. The Qur'an reports those claims in Pharaoh's own words, in 28:38 and 79:24. In as-Sa'di's sentence the claim stands at the end of the list, as the point the rest had reached. Beside the refusal of Allah he sets the wrong done to people who had no strength to answer back.",
+            "bn": "শব্দটির সবচেয়ে বিস্তৃত ব্যাখ্যা দেন সা'দী। ফেরাউন বিদ্রোহ করেছে, সীমা ছাড়িয়েছে কুফরিতে, ফাসাদে, জমিনে নিজেকে বড় করে তোলায়, দুর্বলদের পিষে ফেলায়। এতদূর যে সে নিজেকে রব আর ইলাহ বলেও দাবি করেছে। সেই দাবি কুরআন এনেছে ফেরাউনের নিজের মুখে, ২৮:৩৮ আর ৭৯:২৪ আয়াতে। সা'দীর বাক্যে দাবিটা আসে তালিকার শেষে, যেন বাকি সব এসে সেখানে ঠেকেছে। আল্লাহকে অস্বীকার করার পাশেই তিনি রাখেন সেই মানুষদের উপর জুলুম, যাদের জবাব দেওয়ার শক্তি ছিল না।"
+          },
+          {
+            "en": "Ibn Kathir's explanation is shorter and looks inward: he transgressed and oppressed, preferred the life of this world, and forgot the Most High Lord. His words stand close to Surah an-Nazi'at. In 79:37 and 79:38 whoever transgressed also preferred the life of this world. And Ibn Kathir's name for the Lord he forgot, the Most High, is the title Pharaoh takes for himself in 79:24: I am your lord, most high. Both links are this article's own observation; Ibn Kathir does not draw them here.",
+            "bn": "ইবন কাসীরের কথা ছোট, তবে তা তাকায় ভেতরের দিকে: সে সীমা ছাড়িয়েছে, জুলুম করেছে, দুনিয়ার জীবনকে বেছে নিয়েছে, আর ভুলে গেছে সর্বোচ্চ রবকে। কথাগুলো সূরা নাযিআতের খুব কাছাকাছি। ৭৯:৩৭ ও ৭৯:৩৮ আয়াতে যে সীমা ছাড়ায়, সে-ই দুনিয়ার জীবনকে বেছে নেয়। আর ইবন কাসীর যাঁকে বলেন সর্বোচ্চ রব, ৭৯:২৪ আয়াতে ফেরাউন সেই উপাধি নেয় নিজের জন্য: আমিই তোমাদের সর্বোচ্চ রব। দুটি মিলই এ লেখার নিজের চোখে দেখা। ইবন কাসীর এখানে তা বলেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ruin Earned, a Messenger Sent",
+          "bn": "ধ্বংস পাওনা, এলেন রাসূল"
+        },
+        "p": [
+          {
+            "en": "Then as-Sa'di says what makes the verse more than an accusation. Pharaoh's transgression, he writes, was a cause for his destruction. Yet it is from Allah's mercy, wisdom and justice that He punishes no one until the proof has been established through the messengers. Set beside the verse, the thought changes how its two halves join. The words he has transgressed could have been followed by a sentence. Here they are the reason for a visit. What his tyranny brought to his door first was a prophet with an invitation.",
+            "bn": "এরপর সা'দী এমন এক কথা বলেন, যাতে আয়াতটি আর শুধু অভিযোগ থাকে না। তাঁর ভাষায়, ফেরাউনের সীমালঙ্ঘন ছিল তার ধ্বংসের কারণ। তবু আল্লাহর রহমত, হিকমত আর ইনসাফ এই যে, রাসূলদের মাধ্যমে প্রমাণ পৌঁছানোর আগে তিনি কাউকে শাস্তি দেন না। কথাটা আয়াতের পাশে রাখলে তার দুই অংশের জোড়টা অন্যভাবে চোখে পড়ে। 'সে সীমা ছাড়িয়েছে', এর পরে আসতে পারত শাস্তির ঘোষণা। অথচ এখানে সেটাই তার কাছে যাওয়ার কারণ। জুলুমের জবাবে তার দরজায় প্রথমে এলেন একজন নবী, সঙ্গে দাওয়াত।"
+          },
+          {
+            "en": "The rule is stated in 17:15, that Allah does not punish until He has sent a messenger, and 4:165 gives its purpose, that people should have no argument against Allah after the messengers. The reflections on those verses carry the discussion. Here the rule meets one man. Allah calls him a transgressor before he has heard a word, and still the word is sent to him. What he did with it the surah tells later, in 20:56: he was shown the signs, all of them, and he denied and refused.",
+            "bn": "নিয়মটি স্পষ্ট করে বলা আছে ১৭:১৫ আয়াতে: রাসূল না পাঠিয়ে আল্লাহ শাস্তি দেন না। আর ৪:১৬৫ বলে উদ্দেশ্যটা: রাসূলদের পরে আল্লাহর সামনে মানুষের যেন কোনো অজুহাত না থাকে। বিস্তারিত আছে ওই দুই আয়াতের লেখায়। এখানে নিয়মটি এসে দাঁড়ায় একজন মানুষের সামনে। একটি কথাও শোনার আগে আল্লাহ তাকে সীমালঙ্ঘনকারী বলেছেন, তবু কথাটা তার কাছে পাঠানো হলো। সে তা নিয়ে কী করল, সূরা পরে জানায় ২০:৫৬ আয়াতে: তাকে সব নিদর্শন দেখানো হলো, আর সে মিথ্যা বলে উড়িয়ে দিল, মানতে রাজি হলো না।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a sound hadith to this verse. A general narration, not about Pharaoh, speaks of why messengers are sent at all. In Sahih Muslim 2760 'Abdullah ibn Mas'ud (RA) reports from the Messenger of Allah ﷺ that no one loves excuse, al-'udhr, more than Allah does, and that for this He sent down the Book and sent the messengers. The published English takes the word as accepting people's apologies. The reflection on 4:165 gives the narration at length, with its other two clauses, in the wording Ibn Kathir cites there.",
+            "bn": "এখানে দেখা তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে কোনো সহীহ হাদীস জোড়ে না। তবে একটি সাধারণ হাদীস আছে, যা ফেরাউনকে নিয়ে নয়, কিন্তু রাসূল পাঠানোর কারণ বলে। সহীহ মুসলিমের ২৭৬০ নম্বর হাদীসে আবদুল্লাহ ইবন মাসউদ (রাঃ) রাসূলুল্লাহ ﷺ থেকে বর্ণনা করেন, আল্লাহর চেয়ে ওজর বেশি ভালোবাসে এমন কেউ নেই, আর এজন্যই তিনি কিতাব নাযিল করেছেন, রাসূলদের পাঠিয়েছেন। মূল শব্দটি আল-উযর। প্রকাশিত ইংরেজি অনুবাদ একে ধরেছে মানুষের ওজর কবুল করা অর্থে। বাকি দুই অংশসহ হাদীসটি বিস্তারিত আছে ৪:১৬৫ আয়াতের লেখায়, ইবন কাসীর সেখানে যে শব্দে এনেছেন সেভাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One King, and My Own Measure",
+          "bn": "এক রাজা, আর আমার মাপ"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse names one ruler of the past and states what he had done. It names no ruler, state or people alive today, and it licenses nothing against any living person or community. The charge, he has transgressed, is made by Allah, who knows the man. A reader has no such knowledge of a neighbour or an opponent, and this verse does not hand it over. Nor does it charge the king's people here. The sentence says he, not they.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি অতীতের একজন শাসকের নাম নেয়, আর সে কী করেছে তা বলে। আজকের কোনো শাসক, রাষ্ট্র বা জাতির নাম এতে নেই। জীবিত কোনো মানুষ বা জনগোষ্ঠীর বিরুদ্ধে কোনো কিছুর অনুমতিও এ আয়াত দেয় না। 'সে সীমা ছাড়িয়েছে', এ অভিযোগ আল্লাহর, যিনি মানুষটিকে জানেন। প্রতিবেশী বা প্রতিপক্ষ সম্পর্কে পাঠকের সে জ্ঞান নেই, আয়াতও তা তার হাতে তুলে দেয় না। রাজার জাতির বিরুদ্ধেও এখানে অভিযোগ নেই। বাক্যটি বলে 'সে', 'তারা' নয়।"
+          },
+          {
+            "en": "At-Tabari's word qadr, measure, is the easiest way into the verse for someone with no throne. Everyone has a measure, and most people have someone weaker within reach: a child, an employee, a person waiting for their signature. As-Sa'di's list includes crushing the weak, and that can be done in a small room. The question is not whether I resemble Pharaoh. It is whether there is a place where I have stopped behaving like someone who has a Lord, and whether I would let anyone tell me so.",
+            "bn": "যার কোনো সিংহাসন নেই, তার জন্য আয়াতে ঢোকার সহজ পথ তাবারীর ওই শব্দ: কদর, মাপ। মাপ সবারই আছে। আর প্রায় সবার নাগালেই আছে তার চেয়ে দুর্বল কেউ: একটি শিশু, একজন কর্মচারী, এমন কেউ যার কাজ আটকে আছে তার একটা সইয়ের জন্য। সা'দীর তালিকায় আছে দুর্বলকে পিষে ফেলা, আর তা ছোট একটা ঘরেও ঘটে। আমি ফেরাউনের মতো কি না, প্রশ্ন সেটা নয়। প্রশ্ন হলো, কোথাও কি আমি এমনভাবে চলছি যেন আমার কোনো রব নেই? আর কেউ তা ধরিয়ে দিলে আমি কি শুনব?"
+          },
+          {
+            "en": "The errand itself is the other way in. If there is someone I gave up on long ago, as-Sa'di's sentence asks me to look again at how much they ever heard from me, and in what tone. Pharaoh was called before he was punished; the people I am quick to dismiss have usually done far less. And when a true word reaches me about my own overstepping, the same sentence teaches me what to call it. It is mercy, and it has come while there is still time.",
+            "bn": "আরেক পথ হলো দায়িত্বটা নিজেই। যার আশা আমি অনেক আগেই ছেড়ে দিয়েছি, সা'দীর কথাটা তার দিকে আরেকবার তাকাতে বলে। আমার কাছ থেকে সে আসলে কতটুকু শুনেছে, আর কোন সুরে শুনেছে? শাস্তির আগে ফেরাউনও ডাক পেয়েছিল। আর যাদের আমি চট করে বাতিল করে দিই, তারা সাধারণত তার চেয়ে অনেক কমই করেছে। আমার নিজের সীমা ছাড়ানো নিয়ে যখন কোনো সত্য কথা আমার কাছে পৌঁছায়, তখন ওই একই কথা শেখায় তাকে কী নামে ডাকতে হয়। সে রহমত, আর সে এসেছে সময় থাকতেই।"
+          }
+        ]
+      }
+    ]
+  },
   "20:25-28": {
     "sections": [
       {

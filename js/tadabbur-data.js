@@ -66087,6 +66087,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The sky is a roof you did not build and do not guard; when you raise your eyes to it, do not lower them before you have thought of the One who made it.",
     "lessonBn": "আকাশ এমন এক ছাদ, যা আপনি বানাননি, পাহারাও দেন না। চোখ তুলে তাকালে যিনি এটা বানিয়েছেন তাঁর কথা একবার না ভেবে চোখ নামাবেন না।"
+  },
+  "20:24": {
+    "reflectionEn": "The staff has been a snake and is a staff again. The hand has shone white. Now the reason for it all arrives in five Arabic words: go to Pharaoh, he has transgressed. Musa (AS) is being sent back to the man he once had to flee. And look at what is sent to a tyrant who has already earned his ruin. Not the sea, not yet. First comes a man with a message, so that even Pharaoh hears the truth before he is punished. When someone has gone far past the limit, do I wish only for their downfall, or do I still want the truth to reach them? And when the truth reaches me about my own overstepping, do I hear mercy in it, or only an insult?",
+    "reflectionBn": "লাঠি সাপ হয়েছিল, আবার লাঠি হয়ে গেছে। হাত সাদা হয়ে জ্বলে উঠেছে। এবার পাঁচটি আরবি শব্দে জানা গেল এসব কেন: ফেরাউনের কাছে যাও, সে সীমা ছাড়িয়ে গেছে। যার কাছ থেকে মূসা (আঃ)-কে একদিন সরে যেতে হয়েছিল, তার কাছেই তাঁকে ফেরত পাঠানো হচ্ছে। আর দেখুন, যে জালিমের ধ্বংস পাওনা হয়ে গেছে, তার কাছে কী পাঠানো হলো। সাগর নয়, এখনই নয়। আগে এলেন একজন মানুষ, সঙ্গে একটা বার্তা, যাতে শাস্তির আগে ফেরাউনও সত্যটা শুনতে পায়। কেউ যখন সীমার অনেক বাইরে চলে যায়, আমি কি শুধু তার পতন চাই, নাকি এখনো চাই সত্যটা তার কাছে পৌঁছাক? আর আমার নিজের সীমা ছাড়ানোর কথা কেউ যখন আমাকে বলে, আমি কি তাতে রহমত শুনি, নাকি শুধু অপমান?",
+    "pointsEn": [
+      "Whom have I written off as too far gone, without ever having said one honest and kind word to them?",
+      "Where have I gone past my own measure, in anger, in money, or in how I treat someone weaker than me?",
+      "Is there a place or a person I ran from that a duty is now asking me to face again?",
+      "When I hold some power over others, what reminds me that I too have a Lord above me?",
+      "When someone tells me I have crossed a line, what do I protect first: the truth, or my standing?"
+    ],
+    "pointsBn": [
+      "কাকে আমি ধরেই নিয়েছি যে সে আর ফিরবে না, অথচ তাকে কোনোদিন একটা সৎ আর নরম কথাও বলিনি?",
+      "কোথায় আমি নিজের মাপ ছাড়িয়ে গেছি: রাগে, টাকাপয়সায়, নাকি আমার চেয়ে দুর্বল কারও সঙ্গে ব্যবহারে?",
+      "এমন কোনো জায়গা বা মানুষ কি আছে, যার কাছ থেকে আমি সরে এসেছিলাম, আর এখন কোনো দায়িত্ব আমাকে আবার তার সামনে দাঁড়াতে বলছে?",
+      "অন্যের উপর যখন আমার কিছু ক্ষমতা থাকে, তখন কী আমাকে মনে করিয়ে দেয় যে আমার উপরেও একজন রব আছেন?",
+      "কেউ যখন বলে আমি সীমা পেরিয়েছি, আমি আগে কোনটা বাঁচাই: সত্যটা, নাকি নিজের মান?"
+    ],
+    "lessonEn": "However far someone has gone, let the truth reach them before you give up on them; and when it reaches you, take it as mercy while there is still time to turn.",
+    "lessonBn": "কেউ যত দূরেই চলে যাক, হাল ছাড়ার আগে সত্যটা তার কাছে পৌঁছাতে দিন। আর সত্য যখন আপনার কাছে পৌঁছায়, ফেরার সময় থাকতেই তাকে রহমত ভেবে গ্রহণ করুন।"
   }
 };
 
