@@ -159,6 +159,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "73:7": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Night Explained by Daylight",
+          "bn": "দিনের কথায় রাতের কারণ"
+        },
+        "p": [
+          {
+            "en": "Inna laka fi n-nahari sabhan tawila: surely for you, in the day, there is a long sabh. The verse is six words in Arabic, and it speaks of daylight in the middle of a passage about the night. The verse before it, 73:6, has just said why the night hours suit prayer and recitation; that is told in the article on 73:1 to 73:6. Ibn Kathir opens his comment here with a small connecting phrase, wa li-hadha qala, and for this reason He said. He hears the sentence about the day as following directly from what was said of the night.",
+            "bn": "ইন্না লাকা ফিন নাহারি সাবহান তাওয়ীলা: দিনের বেলায় তোমার জন্য আছে এক দীর্ঘ সাবহ। আরবিতে এতে আছে ছয়টি শব্দ। চারপাশে চলছে রাতের কথা, আর তার মাঝখানে এ আয়াত বলছে দিনের কথা। ঠিক আগের আয়াত ৭৩:৬ জানিয়েছে, নামাজ আর তিলাওয়াতের জন্য রাতের প্রহর কেন বেশি উপযোগী। সে আলোচনা আছে ৭৩:১ থেকে ৭৩:৬ আয়াতের লেখায়। ইবন কাসীর এখানে ব্যাখ্যা শুরু করেন ছোট্ট এক সংযোগ দিয়ে: ওয়া লিহাযা কালা, আর এ কারণেই তিনি বলেছেন। তাঁর কাছে দিনের এই বাক্য রাতের কথারই সরাসরি জের।"
+          },
+          {
+            "en": "The address is singular. Laka, for you, is spoken to the Prophet ﷺ, and at-Tabari says so in his first line: surely for you, O Muhammad, in the day. Ma'arif al-Qur'an takes the point further, to him and to the Muslim community in general, since both have days that send them out among many tasks. None of the commentaries read here treats the line as a complaint about the day. It states what the day holds, and what the day holds turns on one word, sabh.",
+            "bn": "সম্বোধনটি একবচনে। লাকা, তোমার জন্য, কথাটি নবী ﷺ-কে বলা। তাবারী প্রথম লাইনেই তা খুলে বলেন: হে মুহাম্মদ, দিনে তোমার জন্য আছে। মাআরিফুল কুরআন কথাটাকে আরও ছড়িয়ে দেয়। তার মতে এটি তাঁর বেলায় যেমন, সাধারণভাবে মুসলিম উম্মতের বেলায়ও তেমন, কারণ দিন এলে সবাইকেই নানা কাজে ছড়িয়ে পড়তে হয়। এখানে পড়া কোনো তাফসীরই বাক্যটিকে দিনের বিরুদ্ধে অভিযোগ হিসেবে নেয়নি। দিনে কী আছে, আয়াত শুধু সেটুকু জানায়। আর দিনে কী আছে, তা নির্ভর করে একটি শব্দের উপর: সাবহ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word That Keeps Moving",
+          "bn": "যে শব্দ থেমে থাকে না"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi gives the root in two nouns: al-jary wa-d-dawaran, running and turning round. From it, he says, comes the word for a swimmer in water, because he turns over with his hands and his legs. Al-Baghawi puts the root in speed, sur'at adh-dhahab, going quickly, and he too draws swimming from it. Ma'arif al-Qur'an says the word means to flow, walk or move about, and it notices something else in the swimmer: he moves about in the water freely, with nothing obstructing him.",
+            "bn": "কুরতুবী ধাতুটির অর্থ দেন দুটি শব্দে: আল-জারয়ু ওয়াদ-দাওয়ারান, ছোটা আর ঘোরা। তাঁর মতে পানিতে যে সাঁতরায় তার নামও এখান থেকেই এসেছে, কারণ সে হাত-পা চালিয়ে এপাশ-ওপাশ করতে থাকে। বাগাভী ধাতুর মূলে দেখেন গতি, সুরআতুয যাহাব, দ্রুত চলা। সাঁতার শব্দটিকে তিনিও এর সঙ্গে জোড়েন। মাআরিফুল কুরআনের ভাষায় শব্দটির অর্থ বয়ে যাওয়া, হাঁটা বা চলাফেরা করা। সাঁতারুর মধ্যে তার চোখে পড়ে অন্য জিনিস: পানিতে সে চলে স্বাধীনভাবে, কিছুই তার পথ আটকায় না।"
+          },
+          {
+            "en": "So one picture carries three stresses: limbs that keep turning, speed, and free movement. The same root gives the lights that swim in their orbits in 36:40 and the swimmers of the oath in 79:3, and the horse that Arabs called a swimmer is discussed in the article on that verse. What 73:7 does with the root is closer to home. It sets the word down in an ordinary day and adds tawil, long. The reader is left to ask whether this swimmer is hard at work or at ease in open water.",
+            "bn": "একটি ছবিতে তাই তিনটি দিকে জোর পড়ে: অবিরাম হাত-পা চালানো, গতি, আর বাধাহীন চলা। ৩৬:৪০ আয়াতে আকাশের আলোগুলো যে নিজ নিজ কক্ষপথে সাঁতার কাটে, সেখানেও এই ধাতু। ৭৯:৩ আয়াতের শপথে যে সাঁতারুদের কথা, সেখানেও তাই। আরবরা যে ঘোড়াকে সাঁতারু বলত, সে আলোচনা ওই আয়াতের লেখায় আছে। ৭৩:৭ শব্দটিকে নিয়ে আসে আমাদের আরও কাছে, একটা সাধারণ দিনের ভেতরে, আর সঙ্গে জুড়ে দেয় তাওয়ীল, দীর্ঘ। পাঠকের মনে তখন প্রশ্ন জাগে, এই সাঁতারু কি খাটুনিতে ব্যস্ত, নাকি খোলা পানিতে স্বচ্ছন্দ?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Full Hours or Open Hours?",
+          "bn": "ভরা সময়, নাকি খোলা সময়?"
+        },
+        "p": [
+          {
+            "en": "Here the commentators part. Al-Qurtubi's first explanation, placed before the others, is activity: dealing with your needs, turning towards and turning away, going and coming. Al-Baghawi opens with almost the same words and adds your occupations. As-Sa'di reads it as going back and forth over your needs and your livelihood. Al-Muyassar speaks of moving about in your interests and of being widely occupied with the affairs of the message. On this side the day is long because it is full.",
+            "bn": "এখানে এসে তাফসীরকারদের পথ আলাদা হয়। কুরতুবী সবার আগে যে ব্যাখ্যা রাখেন, তা ব্যস্ততার: নিজের প্রয়োজনের কাজ, সামনে যাওয়া আর পেছনে ফেরা, যাওয়া আর আসা। বাগাভীও শুরু করেন প্রায় একই শব্দে, সঙ্গে যোগ করেন কাজকর্মের কথা। সা'দীর ব্যাখ্যায় এর মানে নিজের প্রয়োজন আর রুজির জন্য বারবার যাওয়া-আসা। মুয়াসসার বলে নিজের নানা কল্যাণের কাজে চলাফেরার কথা, আর রিসালাতের কাজে বিস্তৃত ব্যস্ততার কথা। এঁদের কাছে দিন দীর্ঘ, কারণ দিন কাজে ভরা।"
+          },
+          {
+            "en": "The other side hears free time. At-Tabari glosses the phrase as faraghan tawilan, a long stretch of free time, and gives Qatadah's identical words with a chain. Ibn Kathir lists the same gloss from Abu al-'Aliyah, Mujahid, ad-Dahhak, al-Hasan, ar-Rabi' ibn Anas and Sufyan ath-Thawri as well. From Mujahid at-Tabari carries a different wording, mata'an tawilan, a long enjoyment. Al-Qurtubi records the reading too, after his own, as free time for one's needs. On this side the day is long because there is room in it.",
+            "bn": "অন্য পক্ষ শব্দটিতে শোনেন অবসর। তাবারী কথাটির অর্থ করেন ফারাগান তাওয়ীলা, লম্বা অবসর, আর সনদসহ কাতাদার হুবহু একই কথা আনেন। ইবন কাসীর একই ব্যাখ্যা উল্লেখ করেন আবুল আলিয়া, মুজাহিদ, দাহহাক, হাসান, রবী ইবন আনাস আর সুফিয়ান সাওরী থেকেও। মুজাহিদের কাছ থেকে তাবারী আনেন আলাদা এক শব্দ, মাতাআন তাওয়ীলা, দীর্ঘ উপভোগ। কুরতুবীও নিজের ব্যাখ্যার পরে মতটি লিখে রাখেন: প্রয়োজন মেটানোর জন্য অবসর। এঁদের কাছে দিন দীর্ঘ, কারণ দিনে জায়গা আছে।"
+          },
+          {
+            "en": "The two are not as far apart as they first sound. At-Tabari's free time is a time in which you have room and turn about, tataqallabu fihi, so the movement is still there. Qatadah, in a second wording that Ibn Kathir keeps, joins three things: free time, something sought, and a going about. A swimmer can be pictured either way, straining or gliding. Al-Qurtubi and at-Tabari each lead with a reading of their own, and this article does not choose between them.",
+            "bn": "প্রথমে যতটা মনে হয়, দুই ব্যাখ্যার দূরত্ব আসলে ততটা নয়। তাবারীর অবসর এমন সময়, যেখানে জায়গা আছে, আবার চলাফেরাও আছে: তাতাকাল্লাবু ফীহি। নড়াচড়াটা তাই থেকেই যায়। ইবন কাসীর কাতাদার আরেকটি বাক্য ধরে রেখেছেন, তাতে তিনটি জিনিস একসঙ্গে: অবসর, কোনো কিছুর খোঁজ, আর ঘোরাফেরা। সাঁতারুকে দুভাবেই ভাবা যায়, প্রাণপণে হাত চালাচ্ছে, কিংবা অনায়াসে ভেসে চলেছে। কুরতুবী আর তাবারী দুজনেই নিজের ব্যাখ্যাটি আগে রাখেন। এ লেখা দুটোর মধ্যে কোনোটি বেছে নিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Your Needs and Your People's",
+          "bn": "নিজের কাজ, আপনজনের কাজ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari returns to the verse at the end of his comment and says what it means in his own words: in the day you have sa'ah, room, for meeting your needs and your people's. The last word is easy to pass over. The open hours are not described as belonging to one man alone; his people have a claim on them too. Ibn Zayd, whom at-Tabari quotes, keeps his gloss shorter: for your needs, so free the night for your religion.",
+            "bn": "আলোচনার শেষে তাবারী আবার আয়াতে ফেরেন এবং নিজের ভাষায় অর্থটা বলেন: দিনে তোমার জন্য আছে সাআহ, অর্থাৎ প্রশস্ততা, যাতে তুমি তোমার নিজের আর তোমার কওমের প্রয়োজন মেটাতে পারো। শেষ শব্দটা সহজেই চোখ এড়িয়ে যায়। দিনের এই খোলা সময় একা একজনের বলে বলা হয়নি, এতে তাঁর কওমেরও হক আছে। তাবারী ইবন যায়দের যে কথা আনেন, সেটা আরও ছোট: দিন তোমার প্রয়োজনের জন্য, তাই রাতটা খালি রাখো তোমার দ্বীনের জন্য।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an fills in what such a day looked like. It reads sabh as a long chain of engagements, duties to be carried out with alacrity, and it names them: educating the people, preaching to them, reforming humanity, household chores, social responsibilities, and moving about to many other tasks. Al-Muyassar, as seen above, names the affairs of the message. Read with either, the long day of the Prophet ﷺ is a day of service, and the work of the home stands in the same list as the teaching.",
+            "bn": "সেই দিনটা কেমন ছিল, মাআরিফুল কুরআন তার ছবি আঁকে। সাবহ বলতে সে বোঝে একের পর এক লম্বা ব্যস্ততা, যেসব দায়িত্ব উদ্যমের সঙ্গে সারতে হয়। নামও ধরে ধরে বলে: মানুষকে শেখানো, দাওয়াত দেওয়া, মানুষকে সংশোধন করা, ঘরের কাজ, সামাজিক দায়দায়িত্ব, আরও নানা কাজে ছোটা। মুয়াসসার, উপরে যেমন দেখা গেল, বলে রিসালাতের কাজের কথা। যেটাই ধরুন, নবী ﷺ-এর দীর্ঘ দিন ছিল মানুষের সেবার দিন। আর ঘরের কাজ সেখানে দ্বীন শেখানোর সঙ্গে একই তালিকায়।"
+          },
+          {
+            "en": "As-Sa'di's word for part of it is ma'ash, livelihood, so earning a living has its place in the verse as well, and it is named without blame. The day as a time for seeking Allah's bounty is the subject of 25:47 and 28:73, and the end of this same surah, 73:20, counts those who travel the land in search of that bounty among the people for whom the night prayer was lightened. Those verses have their own articles.",
+            "bn": "সা'দী এর একটা অংশের নাম দেন মাআশ, রুজি। রোজগারের জায়গাও তাই এ আয়াতে আছে, আর তার উল্লেখে কোনো নিন্দা নেই। দিন যে আল্লাহর অনুগ্রহ খোঁজার সময়, ২৫:৪৭ আর ২৮:৭৩ আয়াতের বিষয়ই তা। এই সূরার শেষ আয়াত ৭৩:২০ আবার সেই অনুগ্রহের খোঁজে যারা জমিনে সফর করে, তাদের রাখে ওই মানুষদের মধ্যে, যাদের জন্য রাতের নামাজ হালকা করা হয়েছে। এসব আয়াতের আলাদা লেখা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sleep That Serves the Night",
+          "bn": "যে ঘুম রাতের সহায়"
+        },
+        "p": [
+          {
+            "en": "A further reading narrows the free time to rest. At-Tabari carries Ibn 'Abbas's gloss, long free time, with the note ya'ni an-nawm, meaning sleep. Ibn Kathir gives free time and sleep from Ibn 'Abbas, 'Ikrimah and 'Ata'. Al-Qurtubi reports it from Ibn 'Abbas and 'Ata' in a fuller form: long free time for your sleep and your rest, so make the rising of the night for your worship. He also records a view that sabh here is simply sleep, since tasabbuh is stretching out, a point he credits to al-Khalil.",
+            "bn": "আরেক ব্যাখ্যা অবসরকে নিয়ে আসে বিশ্রামের দিকে। তাবারী ইবন আব্বাস (রাঃ)-এর কথা আনেন, লম্বা অবসর, আর সঙ্গে ছোট্ট টীকা: ইয়ানি আন-নাওম, মানে ঘুম। ইবন কাসীর অবসর আর ঘুম, এ অর্থ দেন ইবন আব্বাস, ইকরিমা ও আতার নামে। কুরতুবীর কাছে ইবন আব্বাস ও আতার কথাটি আরও পূর্ণ: তোমার ঘুম আর আরামের জন্য লম্বা অবসর আছে, তাই রাতের জাগরণকে রাখো তোমার ইবাদতের জন্য। তিনি আরেকটি মতও লেখেন, এখানে সাবহ মানে সোজা ঘুম, কারণ তাসাব্বুহ মানে গা এলিয়ে দেওয়া। কথাটি তিনি খলীলের বলে উল্লেখ করেন।"
+          },
+          {
+            "en": "Al-Baghawi, under it is said, sets sleep and errands side by side: free time and ample room for your sleep and for dealing with your needs, so pray in part of the night. As this article understands it, the verse heard this way is gentle with the body. The command to stand in the night does not leave a person without rest; it shows where some of that rest can be found. Ma'arif al-Qur'an says something close to this: a person should sleep according to his need and perform his night prayer as well.",
+            "bn": "বাগাভী 'বলা হয়' কথাটি দিয়ে ঘুম আর কাজকে পাশাপাশি রাখেন: তোমার ঘুমের জন্য আর প্রয়োজন মেটানোর জন্য অবসর আর প্রশস্ততা আছে, তাই রাতের কিছু অংশে নামাজ পড়ো। এ লেখা যেভাবে বুঝেছে, তাতে আয়াতটি শরীরের প্রতি কোমল। রাতে দাঁড়ানোর হুকুম মানুষকে বিশ্রামহীন রেখে দেয় না, বরং দেখিয়ে দেয় সেই বিশ্রামের কিছুটা কোথায় মিলবে। মাআরিফুল কুরআনের কথাও এর কাছাকাছি: মানুষ নিজের প্রয়োজনমতো ঘুমাবে, আবার রাতের নামাজও পড়বে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Night Let Slip",
+          "bn": "রাতে যা ছুটে গেল"
+        },
+        "p": [
+          {
+            "en": "Az-Zajjaj, quoted by al-Qurtubi, finds another use for the open hours. If something of the night escapes you, he says, then in the day you have free time for istidrak, for catching up on it. The day here is neither a rival to the night nor only a time for errands. It is a second chance at what was missed, open to someone who meant to stand and did not manage it. Of the glosses read here, his alone speaks to the morning after.",
+            "bn": "দিনের এই খোলা সময়ের আরেকটা কাজ খুঁজে পান যাজ্জাজ, তাঁর কথা এনেছেন কুরতুবী। তিনি বলেন, রাতের কিছু যদি তোমার ছুটে যায়, তবে দিনে তোমার অবসর আছে ইসতিদরাকের, অর্থাৎ তা পুষিয়ে নেওয়ার। দিন এখানে রাতের প্রতিদ্বন্দ্বী নয়, শুধু কাজকর্মের সময়ও নয়। যা ছুটে গেছে তার দ্বিতীয় সুযোগ এটা। সুযোগটা তার জন্য, যে রাতে দাঁড়াতে চেয়েছিল অথচ পেরে ওঠেনি। এখানে পড়া ব্যাখ্যাগুলোর মধ্যে এটিই কথা বলে পরদিন সকালের সঙ্গে।"
+          },
+          {
+            "en": "A narration in Sahih Muslim (746) sits well beside this: \"'A'isha reported that when the Messenger of Allah (ﷺ) missed the night prayer due to pain or any other reason, he observed twelve rak'ahs during the daytime.\" Muslim gives this short report along with the long one in which Sa'd ibn Hisham questions her about the night prayer. There she names sleep or pain as the cause, and says first that when he ﷺ prayed a prayer he liked to keep it up. Other parts of that long narration are in the articles on 73:1 to 73:6 and on 73:20.",
+            "bn": "সহীহ মুসলিমের (৭৪৬) একটি বর্ণনা এর পাশে সুন্দর মানিয়ে যায়: \"আয়েশা (রাঃ) বর্ণনা করেন, ব্যথা বা অন্য কোনো কারণে আল্লাহর রাসূল ﷺ-এর রাতের নামাজ ছুটে গেলে তিনি দিনের বেলায় ১২ রাকাত পড়তেন।\" ছোট এই বর্ণনার সঙ্গে মুসলিম একটি দীর্ঘ বর্ণনাও এনেছেন, যেখানে সা'দ ইবন হিশাম তাঁকে রাতের নামাজ নিয়ে প্রশ্ন করেন। সেখানে কারণ হিসেবে এসেছে ঘুম বা ব্যথার কথা। তার আগে তিনি জানান, নবী ﷺ কোনো নামাজ পড়লে তা নিয়মিত ধরে রাখতে পছন্দ করতেন। দীর্ঘ বর্ণনাটির অন্য অংশ আছে ৭৩:১ থেকে ৭৩:৬ আর ৭৩:২০ আয়াতের লেখায়।"
+          },
+          {
+            "en": "Setting the two together is this article's own step. Az-Zajjaj cites no hadith in the line al-Qurtubi quotes, and Ibn Kathir, who brings the long narration under this verse, uses it for the history of the night prayer and not for the making up. Yet one says that the day has room, and the other shows how the Prophet ﷺ used it. Ibn Kathir has a similar thought on 28:73, about a deed missed by night and made up by day; it is given in the article on that verse.",
+            "bn": "দুটিকে পাশাপাশি রাখা এ লেখার নিজের কাজ। কুরতুবী যাজ্জাজের যে কথা এনেছেন, তাতে কোনো হাদীসের উল্লেখ নেই। ইবন কাসীর এ আয়াতের নিচে দীর্ঘ বর্ণনাটি আনেন ঠিকই, তবে আনেন রাতের নামাজের ইতিহাস বোঝাতে, পুষিয়ে নেওয়ার প্রসঙ্গে নয়। তবু একজন বলছেন দিনে জায়গা আছে, আর বর্ণনাটি দেখাচ্ছে নবী ﷺ সে জায়গা কীভাবে কাজে লাগাতেন। ২৮:৭৩ আয়াতে ইবন কাসীরের কাছাকাছি একটি কথা আছে, রাতে ছুটে যাওয়া আমল দিনে পুষিয়ে নেওয়া নিয়ে। সেটি ওই আয়াতের লেখায় পাবেন।"
+          },
+          {
+            "en": "As-Suddi goes a step further. In Ibn Kathir's list, his gloss of the long sabh is tatawwu'an kathiran, much voluntary worship. Ibn Kathir passes it on without a comment or a reason, so nothing more is built on it here. Still, it keeps the day from being handed over entirely to errands: on this reading worship has its share of the daylight too. The next verse, 73:8, commands a remembrance tied to neither half, as its own article explains.",
+            "bn": "সুদ্দী আরও এক ধাপ এগিয়ে যান। ইবন কাসীরের তালিকায় তাঁর কাছে দীর্ঘ সাবহ মানে তাতাওউআন কাসীরা, প্রচুর নফল ইবাদত। ইবন কাসীর এর সঙ্গে কোনো মন্তব্য বা কারণ জোড়েননি, তাই এ লেখাও এর উপর আর কিছু দাঁড় করাচ্ছে না। তবু এ কথা দিনটাকে পুরোপুরি কাজকর্মের হাতে ছেড়ে দেয় না। এ ব্যাখ্যায় দিনের আলোতেও ইবাদতের ভাগ আছে। পরের আয়াত ৭৩:৮ এমন এক স্মরণের হুকুম দেয়, যা রাত বা দিন কোনোটার সঙ্গেই বাঁধা নয়। সে কথা ওই আয়াতের লেখায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Different Days, the Same Night",
+          "bn": "দিন নানা রকম, রাত একটাই"
+        },
+        "p": [
+          {
+            "en": "The glosses differ about the day, yet several go on to draw a conclusion, and it is the same one. Ibn Zayd: free the night for your religion. Ibn 'Abbas and 'Ata': make the rising of the night for your worship. The second view in al-Baghawi: pray in part of the night. Al-Muyassar: so free yourself at night for the worship of your Lord. Whether the day is crowded or open, the sentence about it ends, for each of them, at the night.",
+            "bn": "দিন নিয়ে ব্যাখ্যাগুলো আলাদা। অথচ কয়েকটি ব্যাখ্যা সেখান থেকে একটি সিদ্ধান্তে যায়, আর সিদ্ধান্তটি একই। ইবন যায়দ বলেন, রাতটা খালি রাখো তোমার দ্বীনের জন্য। ইবন আব্বাস ও আতা বলেন, রাতের জাগরণকে রাখো তোমার ইবাদতের জন্য। বাগাভীর দ্বিতীয় মতে, রাতের কিছু অংশে নামাজ পড়ো। মুয়াসসার বলে, তাই রাতে নিজেকে অবসর করো তোমার রবের ইবাদতের জন্য। দিন কাজে ঠাসা হোক বা খোলামেলা, দিনের কথা এঁদের সবার কাছে গিয়ে থামে রাতে।"
+          },
+          {
+            "en": "As-Sa'di explains why the night is needed. Going back and forth over needs and livelihood, he says, makes the heart occupied and keeps it from being completely free. He does not call the day's work wrong; he says what it does inside a person. Ma'arif al-Qur'an reasons the same way and counts it as the third point of wisdom in the night prayer: with such a chain of engagements it is difficult to concentrate on worship, so the night should be reserved for it.",
+            "bn": "রাতটা কেন দরকার, সা'দী তা বুঝিয়ে দেন। তাঁর কথায়, প্রয়োজন আর রুজির পেছনে বারবার যাওয়া-আসা মনকে ব্যস্ত করে রাখে, পুরোপুরি খালি হতে দেয় না। দিনের কাজকে তিনি ভুল বলেন না, শুধু জানান মানুষের ভেতরে তা কী করে। মাআরিফুল কুরআনের যুক্তিও একই। রাতের নামাজের পেছনে যে হিকমতগুলো সে গোনে, এটি তার তৃতীয়: এত ব্যস্ততার ভেতরে ইবাদতে মন বসানো কঠিন, তাই রাতটা এর জন্য আলাদা রাখা চাই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lightened, Yet Still Worth Keeping",
+          "bn": "হালকা হলো, তবু রাখার মতো"
+        },
+        "p": [
+          {
+            "en": "Ibn Zayd's comment comes with a note on timing. This was said, it runs, when the night prayer was an obligation; then Allah was gracious to His servants, lightened it and lifted it. The note moves from the opening of the surah to its last verse, 73:20, and then to 17:79, which speaks of the night prayer as something extra for the Prophet ﷺ. Ibn Kathir accepts this and supports it with 'A'ishah's long narration. How long the duty lasted, and whether it stayed binding on him ﷺ, is set out in the article on 73:20.",
+            "bn": "ইবন যায়দের কথার সঙ্গে সময় নিয়ে একটা টীকাও আছে। তাতে বলা হয়েছে, এ কথা তখনকার, যখন রাতের নামাজ ফরজ ছিল। পরে আল্লাহ বান্দাদের উপর অনুগ্রহ করে তা হালকা করেন এবং তুলে নেন। টীকাটি সূরার শুরু থেকে যায় শেষ আয়াত ৭৩:২০-এ, তারপর ১৭:৭৯ আয়াতে, যেখানে রাতের নামাজ নবী ﷺ-এর জন্য বাড়তি আমল হিসেবে এসেছে। ইবন কাসীর এ কথা মেনে নেন এবং আয়েশা (রাঃ)-এর দীর্ঘ বর্ণনা দিয়ে একে সমর্থন করেন। ফরজটি কত দিন ছিল, আর তাঁর ﷺ উপর তা রয়ে গিয়েছিল কি না, সে আলোচনা আছে ৭৩:২০ আয়াতের লেখায়।"
+          },
+          {
+            "en": "The duty was eased, but what the verse says of the day still holds. Most of us wake to a long sabh of our own: messages, work, children, the needs of a parent or a neighbour. Nothing here asks us to be ashamed of that. What the commentators draw from it is a part of the night kept for Allah. For someone who works through the night, or whom illness keeps in bed, this article adds only a gentle word, not a ruling: when sleep or pain took the night prayer from the Prophet ﷺ, he prayed by day, and the daylight is open to them too.",
+            "bn": "ফরজের ভার হালকা হয়েছে, কিন্তু দিন নিয়ে আয়াত যা বলে তা আজও সত্যি। আমাদের বেশির ভাগের ঘুম ভাঙে নিজের এক দীর্ঘ সাবহ নিয়ে: মেসেজ, কাজ, সন্তান, মা-বাবার বা প্রতিবেশীর প্রয়োজন। এ নিয়ে লজ্জা পেতে এখানে কেউ বলছে না। তাফসীরকারেরা এখান থেকে যা তুলে আনেন তা হলো, রাতের একটা অংশ আল্লাহর জন্য রাখা। যিনি রাত জেগে কাজ করেন, কিংবা অসুস্থতায় বিছানায় পড়ে আছেন, তাঁর জন্য এ লেখা শুধু একটি কোমল কথা যোগ করছে, কোনো বিধান নয়: ঘুম বা ব্যথায় রাতের নামাজ ছুটে গেলে নবী ﷺ দিনে নামাজ পড়তেন, আর দিনের আলো এমন মানুষের জন্যও খোলা।"
+          }
+        ]
+      }
+    ]
+  },
   "73:8": {
     "sections": [
       {

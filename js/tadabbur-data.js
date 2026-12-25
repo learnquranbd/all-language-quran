@@ -67347,6 +67347,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Feeling fear does not mean your trust in Allah is gone. Bring it to Him, stay at your post, and let care for others, not panic, guide your next step.",
     "lessonBn": "ভয় লাগা মানেই আল্লাহর উপর ভরসা চলে যাওয়া নয়। ভয়টা তাঁর কাছে নিয়ে যান, নিজের জায়গায় থাকুন, আর পরের পদক্ষেপ ঠিক করুন আতঙ্কে নয়, মানুষের জন্য দরদ থেকে।"
+  },
+  "73:7": {
+    "reflectionEn": "The night has just been praised as the best hour for prayer, and now one line turns to the day: in it you have a long stretch of coming and going. The word comes from the same root as swimming. Picture your own day that way, arms always moving: the calls, the errands, the people who need you, the living to be earned. None of it is blamed here. But a swimmer in the middle of the water is seldom still, and neither is a heart in the middle of its tasks. So a part of the night is kept for Him. And if tiredness takes the night from me, tomorrow's daylight has room for what I missed. Where, between this sunset and the next, will my heart be still?",
+    "reflectionBn": "এইমাত্র বলা হলো, নামাজের জন্য রাতের প্রহরই সবচেয়ে ভালো। এবার একটি বাক্যে কথা ঘুরে এল দিনের দিকে: দিনে তোমার আছে লম্বা ছোটাছুটি। শব্দটি এসেছে সাঁতারের ধাতু থেকে। নিজের দিনটাকেও সেভাবে ভেবে দেখুন, হাত দুটো চলছে তো চলছেই। ফোন, দৌড়ঝাঁপ, যাদের আপনাকে দরকার তারা, রুজি-রোজগার। এর কোনোটাকেই এখানে মন্দ বলা হয়নি। তবে মাঝদরিয়ার সাঁতারু সহজে স্থির হতে পারে না, কাজের মাঝখানে মনও পারে না। তাই রাতের একটা অংশ তোলা থাকে তাঁর জন্য। আর ক্লান্তি যদি রাতটা কেড়েই নেয়, যা ছুটে গেল তার জন্য কালকের দিনে জায়গা আছে। আজকের সূর্যাস্ত থেকে কালকের সূর্যাস্ত, এর মধ্যে আমার মন স্থির হবে কখন?",
+    "pointsEn": [
+      "Which part of my day carries me along so fast that I forget to lift my head and remember Allah?",
+      "When did I last have ten quiet minutes at night that belonged to nobody but Him?",
+      "When I miss a good habit at night, do I make it up the next day, or quietly let it go?",
+      "Do I count serving my family and the people around me as part of a day lived for Allah?",
+      "What could I put down earlier this evening so that my heart reaches the night less crowded?"
+    ],
+    "pointsBn": [
+      "দিনের কোন সময়টা আমাকে এমন টেনে নিয়ে যায় যে মাথা তুলে আল্লাহকে স্মরণ করতেই ভুলে যাই?",
+      "শেষ কবে রাতে দশটা মিনিট পেয়েছি, যা তাঁর ছাড়া আর কারও ছিল না?",
+      "রাতের কোনো ভালো অভ্যাস ছুটে গেলে পরদিন কি তা পুষিয়ে নিই, নাকি চুপচাপ ছেড়ে দিই?",
+      "পরিবার আর আশপাশের মানুষের জন্য যা করি, তাকে কি আল্লাহর জন্য কাটানো দিনের অংশ মনে করি?",
+      "আজ সন্ধ্যায় কোন কাজটা একটু আগে নামিয়ে রাখলে রাতে মনটা হালকা থাকবে?"
+    ],
+    "lessonEn": "Fill the day with good work, keep a quiet part of the night for Allah, and when the night slips away from you, let the daylight give you another chance.",
+    "lessonBn": "দিনটা ভালো কাজে ভরে রাখুন, রাতের একটা নিরিবিলি অংশ আল্লাহর জন্য রাখুন, আর রাত ফসকে গেলে দিনের আলোকে আরেকটা সুযোগ হতে দিন।"
   }
 };
 
