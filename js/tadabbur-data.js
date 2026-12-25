@@ -63633,6 +63633,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "You did not lift yourself out of the clay; Allah drew you out. Meet every person as someone of the same origin, and ask Him to go on shaping your heart.",
     "lessonBn": "মাটি থেকে আপনি নিজে উঠে আসেননি, আল্লাহই আপনাকে বের করে এনেছেন। প্রত্যেক মানুষকে একই উৎসের মানুষ হিসেবে দেখুন, আর আপনার অন্তরটা গড়ে দেওয়ার জন্য তাঁর কাছেই চান।"
+  },
+  "16:16": {
+    "reflectionEn": "You are somewhere new, looking for a turning. By day you watch for a hill, a bend, a tree someone told you about. After dark those marks are hidden, and travellers look up instead. This short verse puts both in one breath: marks, and the star by which they find their way. The day has its guide and the night has its own, so no hour is left without one. Most of us have arrived somewhere by a sign we never gave thanks for. Someone wore that path, someone told us where to turn, and behind them all is the One who made a world that can be read. What mark am I leaving for the person coming after me?",
+    "reflectionBn": "আপনি নতুন কোনো জায়গায়, একটা মোড় খুঁজছেন। দিনের বেলা চোখ রাখেন কোনো টিলায়, রাস্তার বাঁকে, কিংবা কারও বলে দেওয়া কোনো গাছে। অন্ধকার নামলে সেসব চিহ্ন ঢাকা পড়ে, তখন মুসাফির তাকায় উপরের দিকে। ছোট্ট এই আয়াত দুটোকেই এক নিঃশ্বাসে বলে: পথের চিহ্ন, আর তারকা, যা দেখে তারা পথ পায়। দিনের আছে নিজের দিশারি, রাতেরও আছে নিজের। কোনো প্রহরই দিশাহীন পড়ে থাকে না। আমরা প্রায় সবাই কোথাও না কোথাও পৌঁছেছি এমন কোনো চিহ্ন দেখে, যার জন্য কখনো শোকর করিনি। কারও পায়ে পায়ে সেই পথ তৈরি হয়েছে, কেউ বলে দিয়েছে কোথায় ঘুরতে হবে। আর সবার পেছনে আছেন তিনি, যিনি দুনিয়াটাকে এমন বানিয়েছেন যে তা দেখে পথ চেনা যায়। আমার পরে যে আসছে, তার জন্য আমি কোন চিহ্ন রেখে যাচ্ছি?",
+    "pointsEn": [
+      "Which mark did I find my way by today, a sign, a building or someone's directions, and did I thank Allah for it?",
+      "When the signs I usually rely on are hidden from me, where do I look next?",
+      "Who is coming behind me on a road I already know, and what clear mark have I left for them?",
+      "Have I ever left someone guessing when one plain word from me would have shown them the way?",
+      "Do I notice the help Allah placed in my nights as readily as the help He placed in my days?"
+    ],
+    "pointsBn": [
+      "আজ কোন চিহ্ন দেখে আমি পথ চিনেছি, কোনো সাইনবোর্ড, কোনো দালান, নাকি কারও বলে দেওয়া কথা? তার জন্য কি আল্লাহর শোকর করেছি?",
+      "যেসব চিহ্নের উপর আমি সাধারণত ভরসা করি, সেগুলো যখন চোখের আড়ালে চলে যায়, তখন আমি কোথায় তাকাই?",
+      "যে পথ আমার চেনা, সেই পথে আমার পেছনে কে আসছে? তার জন্য স্পষ্ট কোন চিহ্ন আমি রেখেছি?",
+      "আমার একটা সোজা কথায় কেউ পথ পেয়ে যেত, অথচ আমি তাকে অনুমানের উপর ছেড়ে দিয়েছি, এমন কি কখনো হয়েছে?",
+      "আল্লাহ আমার দিনের ভেতর যে সাহায্য রেখেছেন তা যত সহজে চোখে পড়ে, রাতের ভেতর রাখা সাহায্যও কি তত সহজে চোখে পড়ে?"
+    ],
+    "lessonEn": "Allah left people a mark for the day and a mark for the night. Thank Him for every sign that brought you home, and leave a clear one for whoever comes after you.",
+    "lessonBn": "আল্লাহ মানুষের জন্য দিনের চিহ্নও রেখেছেন, রাতের চিহ্নও। যে চিহ্ন দেখে আপনি ঘরে ফিরেছেন তার জন্য তাঁর শোকর করুন, আর আপনার পরে যে আসবে তার জন্য স্পষ্ট একটা চিহ্ন রেখে যান।"
   }
 };
 

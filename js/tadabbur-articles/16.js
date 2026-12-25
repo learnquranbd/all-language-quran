@@ -1679,6 +1679,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "16:16": {
+    "sections": [
+      {
+        "h": {
+          "en": "Completing the List of Roads",
+          "bn": "পথের তালিকা যেখানে শেষ"
+        },
+        "p": [
+          {
+            "en": "Wa-'alamat, wa-bi-n-najmi hum yahtadun: and marks, and by the star they find their way. The verse is four words in the Arabic, and it opens in the middle of a list. 16:15 named what Allah placed in the earth: firm mountains, rivers and roads, so that you may find your way. 16:16 adds marks to that list without a verb of its own. At-Tabari supplies the sense in his closing paraphrase: and He made for you, O people, marks by which you find your roads by day on your journeys, and stars by which you are guided by night along your ways.",
+            "bn": "ওয়া আলামাত, ওয়া বিন নাজমি হুম ইয়াহতাদূন: আর পথের চিহ্ন, আর তারকা দেখে তারা পথ পায়। আরবিতে আয়াতটি মাত্র চারটি শব্দের, আর শুরু হয়েছে একটা তালিকার মাঝখান থেকে। যমীনে আল্লাহ যা যা রেখেছেন, ১৬:১৫ তার নাম নিয়েছে: অটল পাহাড়, নদী আর পথ, যাতে তোমরা পথ খুঁজে পাও। ১৬:১৬ সেই তালিকায় যোগ করে চিহ্ন, নতুন কোনো ক্রিয়া ছাড়াই। তাবারী শেষে নিজের ভাষায় অর্থটা পুরো করে দেন: হে মানুষ, তিনি তোমাদের জন্য এমন চিহ্ন বানিয়েছেন যা দেখে সফরে দিনের বেলা তোমরা রাস্তা চেনো, আর এমন তারকা যা দেখে রাতে নিজেদের পথে দিশা পাও।"
+          },
+          {
+            "en": "Al-Muyassar says the same in one line and places the marks in the earth: He set in it landmarks by which you find the roads by day, just as He made the stars for finding the way by night. Ma'arif al-Qur'an explains why they come here. Travel for trade had just been mentioned, it says, so it was fitting to mention alongside it the conveniences Allah has provided in the heavens and the earth to help travellers cover distances and reach their destinations. The reflection on 16:15 follows the mountains, rivers and roads. This one begins where a road needs a sign.",
+            "bn": "মুয়াসসার একই কথা বলে এক বাক্যে, আর চিহ্নগুলোর জায়গা দেখায় যমীনে: তিনি যমীনে এমন নিশানা রেখেছেন যা দেখে তোমরা দিনে রাস্তা চেনো, যেমন রাতে পথ পাওয়ার জন্য বানিয়েছেন তারকা। কথাটা এখানে কেন এল, মাআরিফুল কুরআন তা বুঝিয়ে দেয়। একটু আগেই ব্যবসার সফরের কথা হয়েছে। তাই দূরত্ব পাড়ি দিয়ে গন্তব্যে পৌঁছাতে আসমানে ও যমীনে আল্লাহ মুসাফিরের জন্য যেসব সুবিধা রেখেছেন, পাশাপাশি সেগুলোর কথা আনাও মানানসই হয়েছে। পাহাড়, নদী আর পথের কথা আছে ১৬:১৫ আয়াতের আলোচনায়। এ লেখার শুরু সেখানে, যেখানে পথের একটা চিহ্ন দরকার হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Answers About the Marks",
+          "bn": "চিহ্ন নিয়ে তিনটি উত্তর"
+        },
+        "p": [
+          {
+            "en": "What are the 'alamat, the marks? At-Tabari begins by saying that the interpreters differed, and he sets out three answers. The first comes from Ibn 'Abbas (RA): the marks are the waymarks of the roads by day, and by the star they are guided at night. Al-Qurtubi gives the same words from him and explains them: He made for the road signs by which people are guided. Al-Baghawi opens with this meaning in his own voice, before he names anyone: the waymarks of the roads.",
+            "bn": "আলামাত বা চিহ্নগুলো আসলে কী? তাবারী শুরুতেই বলেন, এ নিয়ে তাফসীরকারদের মধ্যে মতভেদ আছে। তারপর তিনটি উত্তর সাজিয়ে দেন। প্রথমটি ইবন আব্বাস (রাঃ)-এর: চিহ্ন মানে দিনের বেলা পথের নিশানা, আর তারকা দেখে তারা পথ পায় রাতে। কুরতুবীও তাঁর থেকে একই কথা আনেন, আর বুঝিয়ে দেন: আল্লাহ পথের জন্য এমন চিহ্ন রেখেছেন যা দেখে মানুষ দিশা পায়। বাগাভী কারও নাম নেওয়ার আগে নিজের ভাষাতেই এই অর্থ দিয়ে শুরু করেন: পথের নিশানা।"
+          },
+          {
+            "en": "The second answer looks up. Mujahid and Ibrahim an-Nakha'i said that some of them are marks and some are what people steer by, and al-Baghawi explains that Mujahid meant the stars by all of it. Qatada too said that the marks are the stars. On this reading the whole verse is about the night sky, and its two halves divide the stars between them. Al-Qurtubi spells it out: among the stars are some by which people are guided, and some that serve as a mark and are not steered by.",
+            "bn": "দ্বিতীয় উত্তরের চোখ উপরের দিকে। মুজাহিদ আর ইবরাহীম নাখঈ বলেন, এর কিছু হলো চিহ্ন, আর কিছু দেখে মানুষ পথ ধরে। বাগাভী জানান, মুজাহিদ পুরোটা দিয়েই তারকা বুঝিয়েছেন। কাতাদাও বলেন, চিহ্নগুলো হলো তারকা। এভাবে পড়লে গোটা আয়াত রাতের আকাশ নিয়ে, আর তার দুই অংশ তারকাগুলোকে দুই ভাগে ভাগ করে নেয়। কুরতুবী কথাটা খুলে বলেন: তারকার মধ্যে কিছু আছে যা দেখে পথ পাওয়া যায়, আর কিছু আছে যা কেবল চিহ্ন, তা ধরে পথ চলা হয় না।"
+          },
+          {
+            "en": "The third answer is the mountains. At-Tabari gives it from al-Kalbi, and al-Baghawi from both Muhammad ibn Ka'b and al-Kalbi, adding the sense: mountains are the marks of the day, and stars are the marks of the night. Like the first answer, it shares the verse out between daylight and dark. The difference is that Ibn 'Abbas (RA) spoke of the waymarks of the roads in general, while this answer names only the mountains. All three answers keep the verse on finding the way. They differ only over what its first word points to.",
+            "bn": "তৃতীয় উত্তর হলো পাহাড়। তাবারী এটি এনেছেন কালবী থেকে। বাগাভী এনেছেন মুহাম্মাদ ইবন কা'ব ও কালবী দুজনের থেকেই, সঙ্গে অর্থটাও বলে দিয়েছেন: পাহাড় দিনের চিহ্ন, আর তারকা রাতের চিহ্ন। প্রথম উত্তরের মতো এটিও আয়াতকে দিন আর রাতের মধ্যে ভাগ করে। তফাত হলো, ইবন আব্বাস (রাঃ) বলেছেন সাধারণভাবে পথের নিশানার কথা, আর এই উত্তর নাম নেয় শুধু পাহাড়ের। তিনটি উত্তরেই আয়াতের বিষয় পথ খুঁজে পাওয়া। মতভেদ শুধু প্রথম শব্দটা কীসের দিকে ইশারা করছে তা নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Mark, Yet the Day's",
+          "bn": "সব চিহ্ন, তবু দিনেরই বেশি"
+        },
+        "p": [
+          {
+            "en": "At-Tabari begins wide. Allah is counting His favours to His servants, he says, and among them are the marks by which they are guided on the roads they travel; and He did not single out some marks and leave others. So every mark by which people find their roads is included in His word. He names a few: trodden roads are a mark of the direction being made for, mountains are marks that guide to the right course, and so are the stars by night.",
+            "bn": "তাবারী শুরু করেন বড় পরিসরে। আল্লাহ বান্দাদের উপর নিজের নিয়ামত গুনে শোনাচ্ছেন। তার মধ্যে আছে সেসব চিহ্ন, যা দেখে তারা চলার পথে দিশা পায়। আর তিনি কিছু চিহ্নকে আলাদা করে নিয়ে বাকিগুলো বাদ দেননি। তাই যে চিহ্ন দেখেই মানুষ নিজের রাস্তা খুঁজে পায়, তা এই কথার ভেতরে পড়ে। তিনি কয়েকটির নামও বলেন: মানুষের পায়ে চলা পথ গন্তব্যের দিকের চিহ্ন, পাহাড় সঠিক পথ দেখানোর চিহ্ন, রাতে তারকাও তা-ই।"
+          },
+          {
+            "en": "Then he narrows it. What suits the verse best, he says, is that the marks belong to the guides of the day, since Allah set the guides of the night apart from them with the words, and by the star they find their way. For that reason he holds that the view to take is the one reported from Ibn 'Abbas (RA): the marks are the waymarks and signs by which people find the straight road in daylight. As he reads it, the verse gives the day one guide and the night another.",
+            "bn": "তারপর তিনি পরিসরটা ছোট করে আনেন। তাঁর মতে আয়াতের সঙ্গে সবচেয়ে মানানসই হলো, চিহ্নগুলো দিনের দিশারি। কারণ রাতের দিশারিকে আল্লাহ আলাদা করে দিয়েছেন এই বলে: আর তারকা দেখে তারা পথ পায়। তাই তিনি বলেন, এখানে ইবন আব্বাস (রাঃ) থেকে বর্ণিত কথাটাই নিতে হবে: চিহ্ন হলো পথের সেই নিশানা ও আলামত, যা দেখে মানুষ দিনের আলোয় সোজা রাস্তা চিনে নেয়। তাঁর পাঠে আয়াতটি দিনকে দেয় একজন দিশারি, রাতকে আরেকজন।"
+          },
+          {
+            "en": "Others fill in what a mark can be. Ibn Kathir explains the word as pointers, such as great mountains, small hills and the like, by which travellers on land and sea find their direction when they have lost the road. Al-Qurtubi adds the winds. Ma'arif al-Qur'an lists mountains, rivers, trees, homes and things like that. None of these lists claims to be complete. Side by side they show how ordinary a mark may be: a hill on the skyline, or a tree beside the turning, is enough.",
+            "bn": "চিহ্ন কী কী হতে পারে, অন্যরা তা ভরে দেন। ইবন কাসীর শব্দটির অর্থ করেন দিকনির্দেশক জিনিস: বড় পাহাড়, ছোট টিলা আর এ ধরনের কিছু, যা দেখে জলে স্থলে মুসাফির পথ হারালে দিক খুঁজে নেয়। কুরতুবী যোগ করেন বাতাস। মাআরিফুল কুরআনের তালিকায় আছে পাহাড়, নদী, গাছ, ঘরবাড়ি আর এ রকম আরও জিনিস। কোনো তালিকাই নিজেকে সম্পূর্ণ বলে দাবি করে না। পাশাপাশি রাখলে বোঝা যায়, চিহ্ন কত সাধারণ জিনিস হতে পারে। দিগন্তে একটা টিলা কিংবা মোড়ের পাশে একটা গাছই যথেষ্ট।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Sentence May Stop",
+          "bn": "বাক্যটা কোথায় থামতে পারে"
+        },
+        "p": [
+          {
+            "en": "The commentators also ask where the sentence ends. Al-Baghawi reports that some said the speech is complete at wa-'alamat, and then a new sentence begins: and by the star they find their way. Al-Qurtubi records the same view with the words it is said. Read this way, the marks close the list that began with the mountains in 16:15, and the star has a statement of its own. On the other reading, al-Qurtubi says, the meaning is: and He made for you marks, and stars by which you are guided. The gift is then one, in two parts.",
+            "bn": "বাক্যটা কোথায় শেষ, তাফসীরকারেরা সে প্রশ্নও তোলেন। বাগাভী জানান, কারও কারও মতে ওয়া আলামাত পর্যন্ত এসে কথা পূর্ণ হয়ে যায়, তারপর শুরু হয় নতুন বাক্য: আর তারকা দেখে তারা পথ পায়। কুরতুবীও 'বলা হয়' বলে একই মত উল্লেখ করেন। এভাবে পড়লে ১৬:১৫ আয়াতে পাহাড় দিয়ে শুরু হওয়া তালিকা শেষ হয় চিহ্নে এসে, আর তারকা পায় নিজের আলাদা একটা বাক্য। অন্য পাঠের অর্থ কুরতুবী বলেন এভাবে: তিনি তোমাদের জন্য বানিয়েছেন চিহ্ন, আর তারকা যা দেখে তোমরা পথ পাও। তখন নিয়ামত একটাই, তার দুই ভাগ।"
+          },
+          {
+            "en": "There is one more turn in the wording. 16:15 ends la'allakum tahtadun, so that you may find the way. 16:16 keeps the verb and changes the person: hum yahtadun, they find the way. When at-Tabari and al-Qurtubi paraphrase the verse, they go back to you: marks for you, and stars by which you are guided. None of the commentaries read here says why the verse itself turns to they, so this article only points the change out.",
+            "bn": "শব্দের ভেতরে আরেকটা বাঁক আছে। ১৬:১৫ শেষ হয় লাআল্লাকুম তাহতাদূন দিয়ে, যাতে তোমরা পথ পাও। ১৬:১৬ ক্রিয়াটা একই রাখে, কিন্তু 'তোমরা' বদলে হয়ে যায় 'তারা': হুম ইয়াহতাদূন, তারা পথ পায়। তাবারী আর কুরতুবী যখন নিজের ভাষায় আয়াতের অর্থ বলেন, তখন আবার 'তোমরা'তেই ফিরে যান: তোমাদের জন্য চিহ্ন, আর তারকা যা দেখে তোমরা পথ পাও। আয়াত নিজে কেন 'তারা' বলল, এখানে পড়া কোনো তাফসীরে তার কারণ নেই। এ লেখা তাই শুধু বদলটা দেখিয়ে দিচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Star Is Meant",
+          "bn": "কোন তারকার কথা বলা হলো"
+        },
+        "p": [
+          {
+            "en": "An-najm is singular, the star, so the commentators ask which star it is. Al-Qurtubi first says that by the star the stars are meant, and al-Muyassar writes the stars as well. Al-Qurtubi then records a difference over which ones. Al-Farra' said al-Jady and the two Farqads. Another view, given without a name, is ath-Thurayya, the Pleiades. As-Suddi, in al-Baghawi's commentary, names four: the Pleiades, Banat Na'sh, the two Farqads and al-Jady, by which people are guided to the roads and to the qibla.",
+            "bn": "আন-নাজম একবচন, তারকা। তাই তাফসীরকারেরা জিজ্ঞেস করেন, কোন তারকা? কুরতুবী প্রথমে বলেন, এ শব্দ দিয়ে তারকারাজি বোঝানো হয়েছে, আর মুয়াসসারও লেখে তারকারাজি। এরপর কুরতুবী জানান, কোনগুলো উদ্দেশ্য তা নিয়ে মতভেদ আছে। ফাররা বলেন, আল-জাদী আর দুই ফারকাদ। আরেকটি মত তিনি কারও নাম ছাড়াই আনেন: সুরাইয়া, অর্থাৎ কৃত্তিকা। বাগাভীর তাফসীরে সুদ্দী চারটির নাম নেন: সুরাইয়া, বানাতু না'শ, দুই ফারকাদ আর আল-জাদী। এগুলো দেখে মানুষ রাস্তা চেনে, কিবলাও চেনে।"
+          },
+          {
+            "en": "At-Tabari settles on the same names as al-Farra'. The star by which people are guided at night, he writes, is al-Jady and the two Farqads, because travellers find their way by these and not by other stars. His reason is practical: he looks to the stars that people on a journey actually use. This article keeps the old Arabic names as the commentaries give them, and adds nothing of its own about the sky.",
+            "bn": "তাবারী শেষ পর্যন্ত ফাররার বলা নামগুলোতেই থামেন। তিনি লেখেন, রাতে যে তারকা দেখে পথ পাওয়া যায় তা হলো আল-জাদী আর দুই ফারকাদ। কারণ মুসাফিররা পথ চেনে এগুলো দেখেই, অন্য তারকা দেখে নয়। তাঁর যুক্তিটা কাজের দিক থেকে: সফরে মানুষ সত্যিই যে তারকা ব্যবহার করে, তিনি তাকিয়েছেন সেগুলোর দিকে। তাফসীরে পুরোনো আরবি নামগুলো যেমন আছে, এ লেখায় তেমনই রাখা হলো। আকাশ নিয়ে নিজের তরফ থেকে কিছু যোগ করা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Guides That Anyone Can Follow",
+          "bn": "যে দিশারি সবার জন্য"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi then brings a remark from Ibn al-'Arabi that is as much about people as about stars. As for the stars as a whole, he says, no one is guided by them except a person who knows where they rise and set and can tell the southern from the northern, and that is rare among later generations. The Pleiades are no easier: only someone who can steer by all the stars is guided by them. But guidance for everyone is by al-Jady and the two Farqads.",
+            "bn": "কুরতুবী এরপর ইবনুল আরাবীর একটি কথা আনেন, যা যতটা তারকা নিয়ে, ততটাই মানুষ নিয়ে। তিনি বলেন, সব তারকা দেখে পথ চিনতে পারে কেবল সে, যে জানে কোনটা কোথায় ওঠে আর কোথায় ডোবে, কোনটা দক্ষিণের আর কোনটা উত্তরের। পরের যুগের মানুষের মধ্যে এমন লোক কম। সুরাইয়াও সহজ নয়: সব তারকা দেখে যে পথ চেনে, সুরাইয়া দেখে পথ পায় শুধু সে-ই। কিন্তু সবার জন্য দিশা আছে আল-জাদী আর দুই ফারকাদে।"
+          },
+          {
+            "en": "These, he says, are always the guidance of people on land when the roads are lost to sight, at sea where the ships run, and for the qibla when its direction is not known. So some of this gift rewards long study, and the reflection on 6:97 gives as-Sa'di's words on learning the courses of the stars. Some of it is open to anyone who has once been shown where to look. That last thought is this article's own: a guide everyone can use is a kindness to those who never had the chance to study.",
+            "bn": "তাঁর কথায়, এগুলো সব সময় মানুষের দিশারি: স্থলে যখন রাস্তা চোখে পড়ে না, সাগরে যেখানে জাহাজ চলে, আর কিবলার বেলায় যখন দিক জানা থাকে না। তাহলে এই নিয়ামতের কিছু অংশ দীর্ঘদিন শেখার ফল দেয়। তারকার গতিপথ শেখা নিয়ে সা'দীর কথা আছে ৬:৯৭ আয়াতের আলোচনায়। আর কিছু অংশ খোলা তাদের সবার জন্য, যাদের কেউ একবার দেখিয়ে দিয়েছে কোথায় তাকাতে হবে। শেষ কথাটা এ লেখার নিজের: যে দিশারি সবাই কাজে লাগাতে পারে, তা তাদের প্রতি দয়া যারা শেখার সুযোগই পায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "On the Road, or Towards Prayer",
+          "bn": "সফরের পথ, নাকি কিবলার দিক"
+        },
+        "p": [
+          {
+            "en": "Guided to what? Al-Qurtubi gives two answers. The first is guidance on journeys, which he calls the view of the majority. The second is guidance to the qibla. As-Suddi's words in al-Baghawi hold both together: the roads and the qibla. Al-Qurtubi goes on to speak of someone who cannot see the Ka'bah and turns towards it by its indicators, and he counts among these the sun, the moon, the stars and the winds.",
+            "bn": "কীসের দিশা? কুরতুবী দুটি উত্তর দেন। প্রথমটি সফরে পথের দিশা, আর তাঁর ভাষায় এটাই অধিকাংশের মত। দ্বিতীয়টি কিবলার দিশা। বাগাভীর তাফসীরে সুদ্দীর কথায় দুটোই একসঙ্গে আছে: রাস্তা আর কিবলা। এরপর কুরতুবী এমন মানুষের কথা বলেন, যে কা'বা দেখতে পায় না, আলামত দেখে সেদিকে মুখ ফেরায়। সেই আলামতের মধ্যে তিনি গোনেন সূর্য, চাঁদ, তারকা আর বাতাস।"
+          },
+          {
+            "en": "Most of the commentaries read here stay with the journey. At-Tabari's paraphrase speaks of your roads on your journeys, Ibn Kathir of travellers on land and sea who have lost the way, and al-Muyassar of finding the roads. The qibla comes in with as-Suddi, and with the second view al-Qurtubi records. One thought here is this article's own: a traveller may need the same sky twice in one night, once to know which way to walk, and once to know which way to face in prayer. None of these commentaries brings a graded hadith on the verse, and none gives an occasion for its revelation.",
+            "bn": "এখানে পড়া বেশিরভাগ তাফসীর সফরের কথাতেই থাকে। তাবারীর ব্যাখ্যায় আছে সফরে তোমাদের রাস্তার কথা, ইবন কাসীরে জলে স্থলে পথ হারানো মুসাফিরের কথা, আর মুয়াসসারে রাস্তা চেনার কথা। কিবলা আসে সুদ্দীর কথায়, আর কুরতুবীর উল্লেখ করা দ্বিতীয় মতে। একটা ভাবনা এ লেখার নিজের: একই রাতে একই আকাশ মুসাফিরের দুবার কাজে লাগতে পারে, একবার কোন দিকে হাঁটবে তা জানতে, আরেকবার নামাজে কোন দিকে মুখ ফেরাবে তা জানতে। এসব তাফসীরের কোনোটিই এ আয়াতে মান জানানো কোনো হাদীস আনেনি, নাযিলের কোনো উপলক্ষও বলেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Use Among Others",
+          "bn": "অনেক কাজের একটি কাজ"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an hears something in the way the last clause is put. The address, it says, seems to hint that the stars were first created for some other purpose, and that helping people chart their course is an additional benefit. At-Tabari and al-Baghawi both record here Qatada's saying that the stars were created for three things, guidance among them, with a warning to whoever claims more. The reflection on 67:5 gives that saying in full, and the one on 6:97 takes up the limit.",
+            "bn": "শেষ অংশটি যেভাবে বলা হয়েছে, মাআরিফুল কুরআন তার মধ্যে একটা ইঙ্গিত শোনে। তাফসীরটির মতে, সম্বোধনের ধরন দেখে মনে হয় তারকা সৃষ্টির প্রথম উদ্দেশ্য অন্য কিছু, আর সফরে পথ চিনতে সাহায্য করা তার বাড়তি উপকার। তাবারী আর বাগাভী দুজনেই এখানে কাতাদার কথা আনেন: তারকা সৃষ্টি হয়েছে তিনটি কাজে, পথ দেখানো তার একটি। এর বেশি যে দাবি করে, তার জন্য আছে সতর্কবাণী। কথাটা পুরো আছে ৬৭:৫ আয়াতের আলোচনায়, আর সীমার প্রসঙ্গ আছে ৬:৯৭ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Read as marks for the day and a star for the night, the verse gives both the same work. A hill beside a crossroads tells you which way to turn; it says nothing about what your week will bring. Here the star stands next to the hill and takes over its task after dark. The comparison is this article's own, drawn from the two halves of the verse. It takes nothing from the beauty of the stars, and it asks of them only what the verse offers: a direction for someone on the road.",
+            "bn": "দিনের জন্য চিহ্ন আর রাতের জন্য তারকা, এভাবে পড়লে আয়াত দুটোকে একই কাজ দেয়। চৌরাস্তার পাশের টিলা বলে দেয় কোন দিকে ঘুরতে হবে। আপনার সপ্তাহটা কেমন যাবে, সে কথা টিলা বলে না। এখানে তারকা দাঁড়িয়ে আছে সেই টিলারই পাশে, অন্ধকার নামলে তার দায়িত্বটুকু নিয়ে নেয়। তুলনাটা এ লেখার নিজের, আয়াতের দুই অংশ থেকে নেওয়া। এতে তারকার সৌন্দর্য একটুও কমে না। শুধু আয়াত যা দিয়েছে, তারকার কাছে ততটুকুই চাওয়া হয়: পথে থাকা মানুষের জন্য একটা দিক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Mark for Whoever Follows",
+          "bn": "পরের পথিকের জন্য চিহ্ন"
+        },
+        "p": [
+          {
+            "en": "Put the two halves together as at-Tabari reads them, and no hour of the journey is left without a guide. While there is light the road has its marks, and when the dark hides them the star is there. The traveller made neither. Straight after this, 16:17 asks whether He who creates is like one who does not create, and 16:18 says that the favours of Allah cannot be numbered. A mark beside a road is a small thing to count, and the surah has counted it.",
+            "bn": "তাবারী যেভাবে পড়েন, সেভাবে দুই অংশ পাশাপাশি রাখলে দেখা যায়, সফরের কোনো প্রহরই দিশাহীন থাকে না। যতক্ষণ আলো, ততক্ষণ পথের চিহ্ন। অন্ধকারে চিহ্ন ঢাকা পড়লে আছে তারকা। মুসাফির এর একটাও বানায়নি। ঠিক এর পরেই ১৬:১৭ জিজ্ঞেস করে, যিনি সৃষ্টি করেন তিনি কি তার মতো যে সৃষ্টি করে না? আর ১৬:১৮ বলে, আল্লাহর নিয়ামত গুনে শেষ করা যায় না। পথের পাশের একটা চিহ্ন গোনার মতো বড় কিছু মনে হয় না, তবু সূরা সেটাকেও গুনেছে।"
+          },
+          {
+            "en": "What follows is this article's own reflection. Everyone who has arrived somewhere has leaned on marks that were there before them: a hill, a star, a worn path, a stranger's directions. So thank Allah for the ones that brought you home, and then leave one. Give directions that a newcomer can follow. Write down what you learned the hard way, so that the next person need not get lost in the same place. Walk beside someone until the way is clear to them. By day or by night, somebody is coming along behind.",
+            "bn": "এবারের কথাগুলো এ লেখার নিজের ভাবনা। যে-ই কোথাও পৌঁছেছে, সে ভর করেছে আগে থেকে থাকা কোনো চিহ্নের উপর: একটা টিলা, একটা তারকা, পায়ে চলা পথ, অচেনা কারও বলে দেওয়া দিক। যে চিহ্ন আপনাকে ঘরে ফিরিয়েছে, তার জন্য আল্লাহর শোকর করুন, তারপর নিজেও একটা রেখে যান। নতুন মানুষকে এমনভাবে পথ বলুন যাতে সে বুঝতে পারে। ঠেকে যা শিখেছেন তা লিখে রাখুন, যাতে পরের জন একই জায়গায় পথ না হারায়। কারও পাশে হাঁটুন, যতক্ষণ না পথটা তার কাছে পরিষ্কার হয়। দিনে হোক বা রাতে, পেছনে কেউ না কেউ আসছেই।"
+          }
+        ]
+      }
+    ]
+  },
   "16:18": {
     "sections": [
       {
