@@ -59333,6 +59333,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When a bond reaches its deciding point, decide honestly and without harm: every word you say is heard, and every reason you hide is known.",
     "lessonBn": "কোনো সম্পর্ক সিদ্ধান্তের মুখে এসে দাঁড়ালে সৎভাবে, কারও ক্ষতি না করে সিদ্ধান্ত নিন। আপনার প্রতিটি কথা শোনা হয়, আর যে কারণ লুকিয়ে রাখেন, তা-ও জানা থাকে।"
+  },
+  "2:234": {
+    "reflectionEn": "A man dies, and for a few days the house is full. Then it empties, and one person is still there. This verse turns from the dead man to her. It gives her four months and ten days, a time with a beginning and an end, in which nobody may hurry her into a new life. When it is over, the verse turns to the people around her: there is no blame on you for what she does with herself in a fair way. Grief is given its room, and then it is given a door. Whom have I rushed through a loss? Whom have I kept inside one after the door was open? Allah is aware of what I do with another person's sorrow.",
+    "reflectionBn": "একজন মানুষ মারা যান। কয়েক দিন ঘরভরা মানুষ। তারপর ঘর খালি হয়, থেকে যান শুধু একজন। আয়াতটি মৃত মানুষটির কথা ছেড়ে তাঁর দিকে ফেরে। তাঁকে দেয় চার মাস দশ দিন: এমন সময়, যার শুরু আছে, শেষও আছে, আর যার ভেতরে কেউ তাঁকে তাড়া দিয়ে নতুন জীবনে ঠেলে দিতে পারে না। সময় ফুরোলে আয়াত ফেরে আশপাশের মানুষের দিকে: তিনি নিজের ব্যাপারে ন্যায়সঙ্গতভাবে যা করেন, তাতে তোমাদের কোনো গুনাহ নেই। শোক এখানে নিজের জায়গা পায়, তারপর পায় বেরোনোর দরজা। কার শোক আমি তাড়াহুড়ো করে শেষ করাতে চেয়েছি? আর দরজা খোলার পরও কাকে আমি শোকের ভেতর আটকে রেখেছি? অন্যের কষ্ট নিয়ে আমি কী করি, আল্লাহ তা জানেন।",
+    "pointsEn": [
+      "Whose grief have I tried to hurry along because it made me uncomfortable?",
+      "Is there a widow near me whose needs I have guessed at instead of asking her?",
+      "When someone begins again after a loss, do I wish them well or whisper about loyalty to the dead?",
+      "If I am the one grieving, am I letting my sorrow have both its time and its end?",
+      "Over whom do I have some authority, and what would Allah see in the way I use it?"
+    ],
+    "pointsBn": [
+      "নিজের অস্বস্তি হয় বলে কার শোক আমি তাড়াতাড়ি শেষ করাতে চেয়েছি?",
+      "আমার কাছাকাছি কি এমন কোনো বিধবা আছেন, যাঁর কী দরকার তা জিজ্ঞেস না করে আমি নিজেই ধরে নিয়েছি?",
+      "কেউ শোক কাটিয়ে নতুন করে শুরু করলে আমি কি তাঁর জন্য দোয়া করি, নাকি মৃত মানুষটির প্রতি আনুগত্য নিয়ে কানাকানি করি?",
+      "শোক যদি আমার নিজের হয়, আমি কি তাকে তার সময় দিচ্ছি, আবার শেষও হতে দিচ্ছি?",
+      "কার উপর আমার কিছুটা কর্তৃত্ব আছে, আর সেটা আমি যেভাবে খাটাই তাতে আল্লাহ কী দেখেন?"
+    ],
+    "lessonEn": "Give a grieving person their time, help carry what they cannot, and when the waiting is over, let them choose their life without your judgement.",
+    "lessonBn": "শোকাহত মানুষকে তাঁর সময় দিন, যা তিনি একা পারছেন না তাতে হাত লাগান, আর অপেক্ষা শেষ হলে নিজের জীবন তাঁকে নিজে বেছে নিতে দিন, দোষ ধরতে যাবেন না।"
   }
 };
 

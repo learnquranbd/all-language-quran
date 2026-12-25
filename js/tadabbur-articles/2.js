@@ -20511,6 +20511,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:234": {
+    "sections": [
+      {
+        "h": {
+          "en": "From the Dead to the Living",
+          "bn": "মৃতদের ছেড়ে জীবিতদের কাছে"
+        },
+        "p": [
+          {
+            "en": "Wa-lladhina yutawaffawna minkum wa yadharuna azwajan: those of you who are taken in death and leave wives behind. Al-Baghawi explains the first verb as to die, to have one's term taken up, since tawaffi means taking a thing in full. The sentence opens with the men. After that it says nothing more about them. The waiting that follows, yatarabbasna, belongs to the women they left.",
+            "bn": "ওয়াল্লাযীনা ইউতাওয়াফফাওনা মিনকুম ওয়া ইয়াযারূনা আযওয়াজান: তোমাদের মধ্যে যারা মারা যায় আর স্ত্রী রেখে যায়। বাগাভী প্রথম ক্রিয়ার অর্থ করেন মৃত্যু, মানে একজনের মেয়াদ পুরো হয়ে যাওয়া, কারণ তাওয়াফফী মানে কোনো জিনিস পুরোপুরি নিয়ে নেওয়া। বাক্যটি শুরু হয় পুরুষদের দিয়ে। এরপর তাদের নিয়ে আর কিছু বলে না। তারপর যে অপেক্ষার কথা আসে, ইয়াতারাব্বাসনা, তা তাদের রেখে যাওয়া স্ত্রীদের।"
+          },
+          {
+            "en": "Where, at-Tabari asks for the reader, is the rest of the sentence about those who died? It is left out, he answers, because nothing was meant to be reported of them. What was meant was the duty of the women whose husbands had died, so the speech turns from the dead to their wives. Al-Qurtubi gives other ways to complete it: their wives shall wait, as az-Zajjaj put it, or they shall wait after them, as Abu 'Ali al-Farisi had it.",
+            "bn": "পাঠকের মনে যে প্রশ্ন আসবে, তাবারী নিজেই তা তোলেন: যারা মারা গেল, তাদের নিয়ে বাক্যের বাকিটা কোথায়? তাঁর উত্তর, তা বাদ রাখা হয়েছে, কারণ তাদের সম্পর্কে কিছু জানানো উদ্দেশ্য ছিল না। উদ্দেশ্য ছিল স্বামীহারা নারীদের কর্তব্য জানানো। তাই কথা মৃতদের থেকে ঘুরে যায় তাদের স্ত্রীদের দিকে। কুরতুবী বাক্যটি পূর্ণ করার আরও পথ দেখান। যাজ্জাজের কথায় অর্থ হয়, তাদের স্ত্রীরা অপেক্ষা করবে। আবু আলী আল-ফারিসীর কথায়, তাদের পরে তারা অপেক্ষা করবে।"
+          },
+          {
+            "en": "Why here? Al-Qurtubi answers that Allah had just mentioned the waiting of divorce, with nursing, so He mentioned that of death as well, lest anyone think the two alike. It covers a wife, Ibn Kathir says, whether or not the marriage was consummated, by consensus and by the general wording of the verse. Ibn Mas'ud's (RA) judgement on a bride widowed that early is told at 2:236.",
+            "bn": "কথাটা এখানেই কেন? কুরতুবী বলেন, আল্লাহ একটু আগে তালাকের ইদ্দত আর তার সঙ্গে দুধ খাওয়ানোর কথা বলেছেন। তাই মৃত্যুর ইদ্দতও বললেন, যাতে কেউ না ভাবে দুই ইদ্দত একই রকম। ইবন কাসীর বলেন, দাম্পত্য মিলন হোক বা না হোক, স্ত্রী এর আওতায় পড়ে। এতে ইজমা আছে, আয়াতের ব্যাপক শব্দও তা-ই বলে। মিলনের আগেই যে নববধূ বিধবা হলো, তার ব্যাপারে ইবন মাসঊদ (রাঃ)-এর ফয়সালা আছে ২:২৩৬ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Waiting, but From What?",
+          "bn": "অপেক্ষা, কিন্তু কী কী থেকে?"
+        },
+        "p": [
+          {
+            "en": "Yatarabbasna bi-anfusihinna: they keep themselves waiting. At-Tabari spells it out: they hold themselves back from husbands, from perfume and adornment, and from moving out of the home they lived in during their husbands' lives, for four months and ten days, unless they are pregnant. Among the reports he gives for this, Ibn 'Umar (RA) says that a widow does not use kohl or perfume and does not spend the night away from her house.",
+            "bn": "ইয়াতারাব্বাসনা বিআনফুসিহিন্না: তারা নিজেদের অপেক্ষায় রাখবে। তাবারী খুলে বলেন, তারা ৪ মাস ১০ দিন নিজেদের বিরত রাখবে বিয়ে থেকে, সুগন্ধি ও সাজসজ্জা থেকে, আর স্বামীর জীবদ্দশায় যে ঘরে থাকত সে ঘর ছেড়ে যাওয়া থেকে। গর্ভবতী হলে কথা আলাদা। এর পক্ষে তিনি যেসব বর্ণনা আনেন, তার মধ্যে ইবন উমর (রাঃ) বলেন, বিধবা সুরমা বা সুগন্ধি ব্যবহার করবে না, নিজের ঘরের বাইরে রাতও কাটাবে না।"
+          },
+          {
+            "en": "Others heard a single thing in it: marriage. At-Tabari reports that al-Hasan allowed a widow to adorn herself and saw no duty of mourning, and that Ibn 'Abbas (RA), through 'Ata', pointed out that Allah did not say she waits in her house, so let her wait where she wishes. Al-Qurtubi adds that the same about the house is reported from 'Ali, Jabir and 'A'isha (RA), and that Dawud held it.",
+            "bn": "অন্যরা এতে একটি কথাই শুনেছেন: বিয়ে। তাবারী জানান, হাসান বিধবাকে সাজগোজের অনুমতি দিতেন, শোকপালনকে কর্তব্য মনে করতেন না। আর আতার সূত্রে ইবন আব্বাস (রাঃ) ধরিয়ে দেন, আল্লাহ বলেননি যে সে নিজের ঘরেই ইদ্দত পালন করবে, তাই সে যেখানে চায় সেখানেই করুক। কুরতুবী যোগ করেন, ঘরের ব্যাপারে একই কথা আলী, জাবির ও আয়েশা (রাঃ) থেকেও বর্ণিত, আর দাউদের মতও তা-ই।"
+          },
+          {
+            "en": "Both sides read the same silence. Al-Qurtubi grants that nothing in the Qur'an's wording of the waiting points to mourning; the Sunnah made that clear. Those in at-Tabari who bind her to all of it argue that, since no single thing was named, the waiting covers every kind, except what a binding proof releases. On the house, al-Qurtubi has the jurists of the Hijaz, Syria, Iraq and Egypt keep her in it, after Furay'ah's report (told at 2:240 to 2:242), though she may go out for her needs from early morning until people settle at night.",
+            "bn": "দুই পক্ষই কথা বলেছেন একই নীরবতা থেকে। কুরতুবী মেনে নেন, কুরআনে ইদ্দতের শব্দে এমন কিছু নেই যা শোকপালন বোঝায়; সুন্নাহ তা স্পষ্ট করেছে। তাবারীর বর্ণনায় যাঁরা সব ক'টি তার উপর আবশ্যক করেন, তাঁদের যুক্তি: কোনো একটি জিনিসের নাম নেওয়া হয়নি, তাই অপেক্ষা সবকিছুকেই ধরে, মানতে বাধ্য এমন দলিল যেটুকু ছেড়ে দেয় সেটুকু বাদে। ঘরের প্রশ্নে কুরতুবী হিজায, সিরিয়া, ইরাক ও মিসরের ফকীহদের রাখেন ঘরে থাকার পক্ষে। দলিল ফুরাইআ (রাঃ)-এর বর্ণনা, যা আছে ২:২৪০ থেকে ২:২৪২ আয়াতের আলোচনায়। তবু নিজের প্রয়োজনে সে ভোর থেকে রাতে মানুষ শান্ত হওয়া পর্যন্ত বাইরে যেতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Wives and a Little Perfume",
+          "bn": "দুই নবীপত্নী ও সামান্য সুগন্ধি"
+        },
+        "p": [
+          {
+            "en": "That Sunnah comes through Zaynab, the daughter of Umm Salamah (RA). When Abu Sufyan (RA) died, his daughter Umm Habibah (RA), a wife of the Prophet ﷺ, called for a yellow scent, put some on a girl, then touched her own cheeks. She had no need of it, she said, but had heard the Messenger of Allah ﷺ say: \"It is not lawful for a lady who believes in Allah and the Last Day to mourn for a dead person for more than three days unless he is her husband for whom she should mourn for four months and ten days.\" (Bukhari 5334)",
+            "bn": "সেই সুন্নাহ এসেছে উম্মু সালামা (রাঃ)-এর মেয়ে যায়নাবের সূত্রে। আবু সুফিয়ান (রাঃ) মারা গেলে তাঁর মেয়ে, নবী ﷺ-এর স্ত্রী উম্মু হাবীবা (রাঃ), হলুদ সুগন্ধি আনালেন, এক বালিকাকে মাখালেন, তারপর নিজের দুই গালে ছোঁয়ালেন। বললেন, সুগন্ধির আমার কোনো দরকার নেই, তবে আমি রাসূলুল্লাহ ﷺ-কে বলতে শুনেছি: \"আল্লাহ ও শেষ দিনে বিশ্বাস রাখে এমন কোনো নারীর জন্য হালাল নয় মৃত কারও জন্য ৩ দিনের বেশি শোক পালন করা; তবে স্বামীর জন্য ৪ মাস ১০ দিন।\" (বুখারী ৫৩৩৪)"
+          },
+          {
+            "en": "Zaynab saw the same done by Zaynab bint Jahsh (RA) when her brother died: a little scent she did not want, and the same words, heard from the pulpit (Bukhari 5335). Muslim has both reports (1486). Grief for a father or a brother is not forbidden; what is given a limit is its outward sign. A husband's death is the exception, and the figure for it is the verse's own.",
+            "bn": "যায়নাব বিনতে জাহশ (রাঃ)-এর ভাই মারা গেলে যায়নাব তাঁর কাছেও একই দৃশ্য দেখেন: দরকার নেই, তবু একটু সুগন্ধি, আর একই কথা, যা তিনি মিম্বর থেকে শুনেছিলেন (বুখারী ৫৩৩৫)। মুসলিমে দুটি বর্ণনাই আছে (১৪৮৬)। বাবা বা ভাইকে হারিয়ে কষ্ট পাওয়া নিষেধ নয়। সীমা টানা হয়েছে শুধু সেই কষ্টের বাইরের প্রকাশে। ব্যতিক্রম স্বামীর মৃত্যু, আর তার মেয়াদ আয়াতেরই মেয়াদ।"
+          },
+          {
+            "en": "Ibn Kathir concludes from these reports that mourning is a duty on the widow for the length of her waiting. Al-Qurtubi describes it: she leaves off adornment in dress, perfume, jewellery, kohl and henna while the term lasts. He names a single dissenter, al-Hasan, whose proof was a report about Asma' bint 'Umays (RA). Those in at-Tabari who oblige her to mourn read that report another way.",
+            "bn": "এসব বর্ণনা থেকে ইবন কাসীর সিদ্ধান্ত টানেন, ইদ্দতের পুরো সময় ইহদাদ বা শোকপালন বিধবার উপর ওয়াজিব। কুরতুবী এর বর্ণনা দেন: ইদ্দত যত দিন চলে, সে পোশাকের সাজ, সুগন্ধি, গয়না, সুরমা ও মেহেদি ছেড়ে রাখবে। ভিন্নমত হিসেবে তিনি একজনের নামই আনেন, হাসান। তাঁর দলিল ছিল আসমা বিনতে উমাইস (রাঃ)-কে নিয়ে একটি বর্ণনা। তাবারীর বর্ণনায় যাঁরা শোকপালন আবশ্যক বলেন, তাঁরা সে বর্ণনার অর্থ করেন অন্যভাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Year in a Small Room",
+          "bn": "ছোট ঘরে বন্দি এক বছর"
+        },
+        "p": [
+          {
+            "en": "In al-Bukhari (5336), Umm Salamah (RA) tells of a mother who came to the Prophet ﷺ. Her daughter's husband had died, the daughter's eye was ailing, and she asked if kohl could be put on it. He said no, and no again each time she repeated it. Then he told her it was only four months and ten days, while in the days before Islam a widow among them would throw a dropping at the end of a year.",
+            "bn": "বুখারীতে (৫৩৩৬) উম্মু সালামা (রাঃ) এক মায়ের কথা বলেন, যিনি নবী ﷺ-এর কাছে এসেছিলেন। তাঁর মেয়ের স্বামী মারা গেছে, মেয়ের চোখে অসুখ, চোখে সুরমা দেওয়া যাবে কি না তিনি জানতে চাইলেন। নবী ﷺ বললেন, না। যতবার তিনি কথাটা তুললেন, ততবারই উত্তর এল, না। তারপর নবী ﷺ বললেন, এ তো মাত্র ৪ মাস ১০ দিন; অথচ জাহিলি যুগে তোমাদের বিধবারা বছর শেষে বিষ্ঠার টুকরা ছুড়ে মারত।"
+          },
+          {
+            "en": "Humayd asked Zaynab what that meant (Bukhari 5337). A widow, she said, would go into a small, wretched room, put on her worst clothes and touch no scent for a year. Then an animal was brought, a donkey, a sheep or a bird, for her to rub herself against. After that she came out, was handed a dropping to throw, and could use scent again.",
+            "bn": "হুমাইদ যায়নাবকে জিজ্ঞেস করেন, কথাটার মানে কী (বুখারী ৫৩৩৭)। যায়নাব বলেন, বিধবা ছোট, জীর্ণ ঘরে ঢুকত, সবচেয়ে খারাপ কাপড় পরত, আর বছরভর সুগন্ধি ছুঁত না। তারপর আনা হতো গাধা, ভেড়া বা পাখি, যার গায়ে সে নিজের শরীর ঘষত। এরপর সে বেরিয়ে আসত, তাকে বিষ্ঠার টুকরা দেওয়া হতো, সে তা ছুড়ে মারত। তারপর আবার সুগন্ধি মাখতে পারত।"
+          },
+          {
+            "en": "Set beside that year, the verse's term is a mercy in its very length; how it stands to the year's provision in 2:240 is told there. Nor did the jurists take the answer about kohl as leaving a sick eye untreated. Al-Baghawi reports that many of them, 'Ata', an-Nakha'i and Malik among them, allowed it when she is driven to it, and that ash-Shafi'i had her put it on at night and wipe it off by day.",
+            "bn": "সেই বছরের পাশে রাখলে আয়াতের মেয়াদ নিজেই দয়া। ২:২৪০ আয়াতে এক বছরের যে ভরণপোষণের কথা, তার সঙ্গে এর সম্পর্ক কী, তা সেই আয়াতের আলোচনাতেই আছে। আর সুরমার উত্তরটিকে ফকীহরা অসুস্থ চোখ ফেলে রাখার হুকুম হিসেবে নেননি। বাগাভী জানান, তাঁদের অনেকে, যেমন আতা, নাখাঈ ও মালিক, নিরুপায় হলে এর অনুমতি দিয়েছেন। আর শাফেঈর মতে সে রাতে লাগাবে, দিনে মুছে ফেলবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Subay'ah Went and Asked",
+          "bn": "সুবাইআ গিয়ে জিজ্ঞেস করলেন"
+        },
+        "p": [
+          {
+            "en": "A pregnant widow's waiting ends differently. At-Tabari has it end at the birth, citing Ibn 'Abbas (RA) through 'Ali ibn Abi Talhah, and az-Zuhri, who adds that if the pregnancy outlasts four months and ten days she is not free until she delivers. The basis, Ibn Kathir says, is 65:4, which sets the term of pregnant women at their delivery, even if it comes a moment after the death.",
+            "bn": "গর্ভবতী বিধবার অপেক্ষা শেষ হয় অন্যভাবে। তাবারীর মতে তা শেষ হয় প্রসবে। এর পক্ষে তিনি আলী ইবন আবি তালহার সূত্রে ইবন আব্বাস (রাঃ)-এর কথা আনেন, আর যুহরীর কথা। যুহরী যোগ করেন, গর্ভ ৪ মাস ১০ দিন ছাড়িয়ে গেলেও প্রসব না হওয়া পর্যন্ত সে মুক্ত নয়। ইবন কাসীর বলেন, এর ভিত্তি ৬৫:৪ আয়াত, যা গর্ভবতী নারীর মেয়াদ ঠিক করেছে প্রসব পর্যন্ত, স্বামীর মৃত্যুর এক মুহূর্ত পরে প্রসব হলেও।"
+          },
+          {
+            "en": "Others had her wait for the later of the two terms, the birth or the four months and ten days. Al-Baghawi reports this from 'Ali and Ibn 'Abbas (RA), so Ibn 'Abbas is reported on both sides. The reasoning, al-Qurtubi says, is to act on both verses and leave neither. Ibn Kathir calls it a strong line, were it not for Subay'ah's hadith, to which, he cites, Ibn 'Abbas is reported to have gone back.",
+            "bn": "অন্যরা বলেছেন, দুই মেয়াদের মধ্যে যেটি পরে শেষ হয়, প্রসব কিংবা ৪ মাস ১০ দিন, সে অপেক্ষা করবে সেটি পর্যন্ত। বাগাভী এ মত বর্ণনা করেন আলী ও ইবন আব্বাস (রাঃ) থেকে। তাই ইবন আব্বাসের নাম দুই দিকেই পাওয়া যায়। কুরতুবী যুক্তিটা বোঝান: এভাবে সে দুই আয়াতের উপরই আমল করে, কোনোটি ছাড়ে না। ইবন কাসীর একে মজবুত পথ বলেন, যদি না সুবাইআর হাদিস থাকত। তিনি এও উদ্ধৃত করেন, বর্ণিত আছে ইবন আব্বাস পরে সেই হাদিসে ফিরে আসেন।"
+          },
+          {
+            "en": "Sa'd ibn Khawlah (RA), who had fought at Badr, died during the Farewell Pilgrimage, leaving Subay'ah (RA) pregnant. Recovered from the birth, she dressed for suitors, and a man swore she could not marry until four months and ten days had passed. That evening she went and asked the Prophet ﷺ, and he told her she had been free since she gave birth (Muslim 1484). Al-Bukhari (5320) tells it briefly: \"Subai'a Al-Aslamiya gave birth to a child a few days after the death of her husband. She came to the Prophet and asked permission to remarry, and the Prophet (ﷺ) gave her permission, and she got married.\"",
+            "bn": "সা'দ ইবন খাওলা (রাঃ) বদরে যুদ্ধ করেছিলেন। বিদায় হজের সময় তিনি মারা যান, সুবাইআ (রাঃ) তখন গর্ভবতী। প্রসবের পর সেরে উঠে তিনি বিয়ের প্রস্তাবের আশায় সাজলেন। এক ব্যক্তি কসম করে বললেন, ৪ মাস ১০ দিন না গেলে তিনি বিয়ে করতে পারবেন না। সেদিন সন্ধ্যায় তিনি নিজে গিয়ে নবী ﷺ-কে জিজ্ঞেস করলেন। নবী ﷺ জানালেন, প্রসবের সঙ্গে সঙ্গেই তিনি মুক্ত হয়ে গেছেন (মুসলিম ১৪৮৪)। বুখারী (৫৩২০) ঘটনাটি সংক্ষেপে আনেন: \"সুবাইআ আল-আসলামিয়া স্বামীর মৃত্যুর কয়েক দিন পর সন্তান প্রসব করলেন। তিনি নবীর কাছে এসে আবার বিয়ে করার অনুমতি চাইলেন। নবী ﷺ তাঁকে অনুমতি দিলেন, আর তিনি বিয়ে করলেন।\""
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Ten Days More",
+          "bn": "বাড়তি দশ দিন কেন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari asks what the extra ten are for and gives two early answers that agree: Abu al-'Aliyah and Sa'id ibn al-Musayyib, when asked, said that in them the soul is breathed into the child. Ibn Kathir links this to Ibn Mas'ud's (RA) hadith on the stages in the womb, with ten added for caution. For as-Sa'di, a pregnancy shows within the four months and stirs at the start of the fifth. These are wisdoms the scholars offered; the verse itself gives no reason, and nothing here is a medical claim.",
+            "bn": "বাড়তি ১০ দিন কিসের জন্য, তাবারী এ প্রশ্ন তোলেন এবং প্রথম যুগের দুটি উত্তর আনেন, দুটোই একই কথা বলে। আবুল আলিয়া ও সাঈদ ইবনুল মুসাইয়িব, দুজনেই প্রশ্নের জবাবে বলেন, এই দশ দিনে সন্তানের মধ্যে রূহ ফুঁকে দেওয়া হয়। ইবন কাসীর একে মেলান মায়ের গর্ভের ধাপ নিয়ে ইবন মাসঊদ (রাঃ)-এর হাদিসের সঙ্গে, আর দশ দিনকে বলেন বাড়তি সাবধানতা। সা'দীর মতে, ৪ মাসে গর্ভ স্পষ্ট হয়, পঞ্চম মাসের শুরুতে নড়াচড়া শুরু হয়। এগুলো আলিমদের বলা হিকমত। আয়াত নিজে কোনো কারণ বলেনি, আর এ লেখায় চিকিৎসাবিজ্ঞানের কোনো দাবি নেই।"
+          },
+          {
+            "en": "The word is 'ashran, without the ending Arabic uses when it counts days. She still counts days with their nights, at-Tabari says; but when the Arabs give a number for days and nights without naming which, the nights take over, and they say we fasted ten of Ramadan. Once the counted thing is named, the forms part, as in 69:7: seven nights and eight days. Al-Mubarrad, in al-Baghawi, hears ten periods, each a day and its night.",
+            "bn": "শব্দটি আশরান, দিন গুনতে আরবিতে শেষে যে হা বসে তা ছাড়া। তাবারী বলেন, তবু সে গুনবে দিন, রাতসহ। তবে দিন না রাত তা না বলে আরবরা যখন শুধু সংখ্যা বলে, তখন রাতই প্রাধান্য পায়। তাই তারা বলে, রমজানের দশটি রোজা রেখেছি, আর শব্দটি থাকে রাতের রূপে। যা গোনা হচ্ছে তার নাম এলে রূপ আলাদা হয়ে যায়, যেমন ৬৯:৭ আয়াতে: সাতটি রাত আর আটটি দিন। বাগাভীর উদ্ধৃতিতে মুবাররাদ এখানে বোঝেন দশটি পর্ব, প্রতিটি এক দিন ও তার রাত।"
+          },
+          {
+            "en": "So is the tenth day part of it? Al-Qurtubi says Malik, ash-Shafi'i and the Kufans take it as days and nights together, while al-Awza'i held she is free once the ten nights are over. Ma'arif al-Qur'an, in a note covering 2:234 and 2:235, explains the months: if he died on the night of the new moon, they follow the moon, whether 29 days or 30; if later, each is counted as 30, making 130 days in all.",
+            "bn": "তাহলে দশম দিনটিও কি এর মধ্যে পড়ে? কুরতুবী জানান, মালিক, শাফেঈ ও কুফার ফকীহদের মতে এখানে দিন ও রাত দুটোই বোঝানো হয়েছে। আর আওযাঈর মত, দশটি রাত পার হলেই সে মুক্ত। মাআরিফুল কুরআন ২:২৩৪ ও ২:২৩৫ আয়াতের যৌথ আলোচনায় মাসের হিসাব বোঝায়: স্বামী নতুন চাঁদের রাতে মারা গেলে মাস চলবে চাঁদ ধরে, ২৯ দিনে হোক বা ৩০ দিনে। তার পরে মারা গেলে প্রতিটি মাস ধরা হবে ৩০ দিন, সব মিলিয়ে ১৩০ দিন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "On Whom There Is No Blame",
+          "bn": "কাদের উপর কোনো গুনাহ নেই"
+        },
+        "p": [
+          {
+            "en": "Fa-idha balaghna ajalahunna fa-la junaha 'alaykum: when they reach their term, there is no blame on you. The you is not the widow. At-Tabari takes it as her guardians, and Ibn Kathir gives the same from az-Zuhri. Al-Qurtubi hears all people in it, with rulers and guardians the ones who put it into practice; he notes, too, that the term is called theirs.",
+            "bn": "ফাইযা বালাগনা আজালাহুন্না ফালা জুনাহা আলাইকুম: তারা যখন নিজেদের মেয়াদে পৌঁছে যায়, তোমাদের উপর কোনো গুনাহ নেই। এই তোমরা বিধবা নয়। তাবারীর মতে তারা তার অভিভাবক, আর ইবন কাসীর যুহরী থেকেও একই কথা আনেন। কুরতুবী এতে শোনেন সব মানুষকে, তবে হুকুমটি কার্যকর করার ভার শাসক ও অভিভাবকদের। তিনি এও লক্ষ করেন, মেয়াদকে বলা হয়েছে তাদেরই মেয়াদ।"
+          },
+          {
+            "en": "Fi-ma fa'alna fi anfusihinna bi-l-ma'ruf: in what they do with themselves, in a fair way. For at-Tabari that is perfume, adornment, leaving the house where she waited, and marrying whom she may marry, all within what Allah has allowed. Others take it as marriage alone: as-Suddi says so, Mujahid calls it lawful, good marriage, and az-Zuhri marrying the man she has set her heart on, if it is fair. Al-Baghawi and al-Qurtubi add that the choice of husband is hers, while the contract itself is the guardian's.",
+            "bn": "ফীমা ফাআলনা ফী আনফুসিহিন্না বিল-মা'রূফ: তারা নিজেদের ব্যাপারে ন্যায়সঙ্গতভাবে যা করে। তাবারীর কাছে এর মানে সুগন্ধি, সাজগোজ, যে ঘরে ইদ্দত কাটিয়েছে তা ছেড়ে যাওয়া, আর যাকে বিয়ে করা তার জন্য বৈধ তাকে বিয়ে করা। সবই আল্লাহর অনুমতির সীমার ভেতরে। অন্যরা এতে শুধু বিয়ে বোঝেন। সুদ্দী তা-ই বলেন, মুজাহিদ বলেন হালাল ও উত্তম বিয়ে, আর যুহরী বলেন, সে যাকে মন থেকে চায় তাকে বিয়ে করা, যদি তা ন্যায়সঙ্গত হয়। বাগাভী ও কুরতুবী যোগ করেন, স্বামী বেছে নেওয়া তার নিজের কাজ, তবে আকদ সম্পন্ন করার ভার অভিভাবকের।"
+          },
+          {
+            "en": "The last words, wa-llahu bima ta'maluna khabir, Allah is aware of what you do, stay with the guardians in at-Tabari's reading: aware of how you deal with the women in your charge, whether you block them or marry them to those they want in a fair way. So read, the closing warning falls on those with power over the widow, not on her. As-Sa'di widens it to every deed, hidden and open, small and great.",
+            "bn": "শেষ কথা, ওয়াল্লাহু বিমা তা'মালূনা খাবীর: তোমরা যা করো আল্লাহ তার খবর রাখেন। তাবারীর পাঠে এ কথাও অভিভাবকদের উদ্দেশে: তোমাদের অধীন নারীদের সঙ্গে তোমরা কী করছ, তাদের আটকে রাখছ, নাকি যাকে তারা চায় তার সঙ্গে ন্যায়সঙ্গতভাবে বিয়ে দিচ্ছ, সবই তিনি জানেন। এ পাঠে শেষের সতর্কবার্তা পড়ে বিধবার উপর যাদের ক্ষমতা আছে তাদের ওপর, বিধবার ওপর নয়। সা'দী কথাটাকে ছড়িয়ে দেন সব কাজের উপর: গোপন ও প্রকাশ্য, ছোট ও বড়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Term, Not a Leash",
+          "bn": "মেয়াদ আছে, শিকল নেই"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse sets a widow's term and then clears the people around her. It licenses nobody, in-law, neighbour or guardian, to police a widow today: to watch her clothes, shut her in, shame her for a smile, or call her faithless when she marries again. The rulings above are reported as the scholars' positions. What applies to a given woman, above all if she is pregnant, ill or must earn a living, is hers to take to a scholar she trusts.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি বিধবার মেয়াদ ঠিক করে, তারপর আশপাশের মানুষকে দায়মুক্ত করে। শ্বশুরবাড়ি, প্রতিবেশী বা অভিভাবক, কাউকেই এ আয়াত আজকের কোনো বিধবার উপর পাহারা বসানোর অনুমতি দেয় না। তাঁর কাপড়ে নজর রাখা, তাঁকে ঘরে আটকে রাখা, একটু হাসলে লজ্জা দেওয়া, আবার বিয়ে করলে মৃত স্বামীর প্রতি অবিশ্বস্ত বলা, এর কোনোটিই এ আয়াতের নামে চলে না। ওপরের বিধানগুলো আলিমদের মত, তাঁদের মত হিসেবেই বলা। কোনো নির্দিষ্ট নারীর বেলায় কী প্রযোজ্য, বিশেষ করে তিনি গর্ভবতী বা অসুস্থ হলে কিংবা রোজগার করতে বাধ্য হলে, সে প্রশ্ন তিনি নিজে নিয়ে যাবেন এমন আলিমের কাছে, যাঁর উপর তাঁর ভরসা আছে।"
+          },
+          {
+            "en": "For the rest of us the verse is guidance about another's sorrow. While she waits, bring what she needs to her door. When the time is up, ask what she wants and do not answer for her; the next verse, 2:235, already speaks of men hinting at marriage. Subay'ah (RA) did not leave her case to the man who swore. She went out that evening and asked, and the answer she was given set her free.",
+            "bn": "আমরা যারা পাশে আছি, আমাদের জন্য এ আয়াত অন্যের শোকের সময় কীভাবে চলতে হয় তার শিক্ষা। তিনি যত দিন অপেক্ষায় আছেন, তাঁর যা দরকার তা দরজায় পৌঁছে দিন। সময় শেষ হলে জিজ্ঞেস করুন তিনি কী চান, তাঁর হয়ে উত্তর দেবেন না। পরের আয়াত ২:২৩৫-এ তো পুরুষদের বিয়ের ইঙ্গিত দেওয়ার কথাই আসে। কসম করা মানুষটির কথায় সুবাইআ (রাঃ) বিষয়টা ছেড়ে দেননি। সেই সন্ধ্যাতেই বেরিয়ে গিয়ে জিজ্ঞেস করেছেন, আর যে উত্তর পেয়েছেন তা তাঁকে মুক্ত করে দিয়েছে।"
+          }
+        ]
+      }
+    ]
+  },
   "2:236": {
     "sections": [
       {
