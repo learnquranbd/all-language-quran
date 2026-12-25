@@ -61113,6 +61113,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "What reaches you in this life is no proof that Allah is pleased with you; say only what is true about Him, and call on Him alone while calling still helps.",
     "lessonBn": "এ জীবনে হাতে যা আসে, তা আল্লাহর সন্তুষ্টির প্রমাণ নয়। তাঁর সম্পর্কে শুধু সত্যটুকুই বলুন, আর ডাক কাজে লাগার সময় থাকতে একমাত্র তাঁকেই ডাকুন।"
+  },
+  "7:28": {
+    "reflectionEn": "They did something shameful, and they had two answers ready. We found our fathers doing it. And Allah told us to. The first was true. The second was not, yet it came out in the same breath, as if the first had proved it. The reply does not argue about their fathers. It speaks of Allah: He does not command indecency. Then it asks one question: do you say about Allah what you do not know? I think of the things I defend because my elders did them, and of how easily our way becomes His command when I am pressed. There is no harm in calling a habit a habit. But when I speak in His name, do I know, or have I only always heard it?",
+    "reflectionBn": "লজ্জার এক কাজ করল তারা, আর দুটি জবাব তৈরিই ছিল। আমরা বাপ-দাদাকে এমন করতে পেয়েছি। আর আল্লাহই আমাদের এ হুকুম দিয়েছেন। প্রথম কথাটা সত্য। দ্বিতীয়টা নয়, অথচ তা বেরিয়ে এল একই নিঃশ্বাসে, যেন প্রথমটাই তার প্রমাণ। জবাবে বাপ-দাদা নিয়ে কোনো তর্ক নেই। কথা হলো আল্লাহকে নিয়ে: তিনি অশ্লীলতার হুকুম দেন না। তারপর একটাই প্রশ্ন: তোমরা কি আল্লাহ সম্পর্কে এমন কথা বলছ, যা তোমরা জানো না? আমি ভাবি সেসব কাজের কথা, যা মুরব্বিরা করতেন বলেই আমি আঁকড়ে থাকি। চাপে পড়লে আমাদের রীতি কত সহজে আল্লাহর হুকুম হয়ে যায়! অভ্যাসকে অভ্যাস বললে কোনো দোষ নেই। কিন্তু তাঁর নামে যখন কথা বলি, আমি কি জানি, নাকি শুধু বরাবর শুনে এসেছি?",
+    "pointsEn": [
+      "Which practice in my home do I defend only by saying that it has always been done?",
+      "When did I last say that Allah wants this, or forbids that, without knowing where I had it from?",
+      "If someone asked where my elders took a custom from, would I welcome the question or take offence?",
+      "Is there a wrong I have stopped noticing because people I love also did it?",
+      "Whom could I ask this week about one belief I have carried for years without checking?"
+    ],
+    "pointsBn": [
+      "আমার ঘরের কোন রীতির পক্ষে আমার একমাত্র যুক্তি, এটা তো বরাবর হয়ে আসছে?",
+      "শেষ কবে বলেছি যে আল্লাহ এটা চান বা ওটা নিষেধ করেন, অথচ কথাটা কোথায় পেয়েছি তা জানতাম না?",
+      "কেউ যদি জিজ্ঞেস করে আমার মুরব্বিরা কোনো রেওয়াজ পেলেন কোথা থেকে, আমি কি প্রশ্নটাকে স্বাগত জানাব, নাকি মনে কষ্ট নেব?",
+      "এমন কোনো অন্যায় কি আছে, যা আমার প্রিয় মানুষেরাও করতেন বলে এখন আর আমার চোখেই পড়ে না?",
+      "বহু বছর ধরে যাচাই না করে বয়ে চলা একটা ধারণা নিয়ে এ সপ্তাহে আমি কার কাছে জিজ্ঞেস করতে পারি?"
+    ],
+    "lessonEn": "Never pass off a habit as Allah's command: say honestly what you inherited, and speak in His name only of what you truly know.",
+    "lessonBn": "অভ্যাসকে আল্লাহর হুকুম বলে চালাবেন না। যা উত্তরাধিকারে পেয়েছেন তা সততার সঙ্গে বলুন, আর তাঁর নামে শুধু সেটুকুই বলুন যা সত্যিই জানেন।"
   }
 };
 

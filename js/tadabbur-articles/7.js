@@ -2323,6 +2323,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:28": {
+    "sections": [
+      {
+        "h": {
+          "en": "When They Speak for Themselves",
+          "bn": "এবার তাদের নিজেদের জবানি"
+        },
+        "p": [
+          {
+            "en": "Wa idha fa'alu fahishatan qalu: and when they commit an indecency, they say. Who are they? At-Tabari fills the pronoun from the line before: those who do not believe, for whom Allah made the devils allies, which is how 7:27 ended. The Muyassar says the disbelievers; as-Sa'di, the idolaters who commit sins and then claim that Allah commanded them. So a warning about an enemy you cannot see is followed at once by people heard in their own words.",
+            "bn": "ওয়া ইযা ফাআলূ ফাহিশাতান কালূ: আর তারা যখন কোনো অশ্লীল কাজ করে, তখন বলে। এই 'তারা' কারা? তাবারী উত্তরটা নেন ঠিক আগের কথা থেকে: যারা ঈমান আনে না, যাদের জন্য আল্লাহ শয়তানদের অভিভাবক বানিয়েছেন। ৭:২৭ আয়াত এ কথাতেই শেষ হয়েছিল। মুয়াসসার বলে, কাফিররা। সা'দী বলেন, মুশরিকরা, যারা গুনাহ করে আবার দাবি করে যে আল্লাহই এর হুকুম দিয়েছেন। যে শত্রুকে আপনি চোখে দেখেন না, তার ব্যাপারে সতর্ক করার পরপরই শোনা গেল একদল মানুষের নিজেদের মুখের কথা।"
+          },
+          {
+            "en": "The verse says very little about the deed. It calls it fahisha and moves on, giving most of its room to what was said in its defence: two excuses from them, then two sentences for the Prophet ﷺ to answer with. The first sentence states something about Allah, and the second is a question put to them. What Allah did command comes in 7:29, and the call to take one's adornment in 7:31. Each has its own article; this one stays with the excuses and the reply.",
+            "bn": "কাজটা নিয়ে আয়াত খুব কমই বলে। একে ফাহিশা বলেই এগিয়ে যায়, আর বেশির ভাগ জায়গা দেয় কাজটার পক্ষে যা বলা হয়েছিল তাকে। তাদের দিক থেকে দুটি অজুহাত, তারপর নবী ﷺ-কে জবাব হিসেবে শেখানো দুটি বাক্য। প্রথম বাক্যটি আল্লাহ সম্পর্কে একটা কথা জানায়, দ্বিতীয়টি তাদের দিকেই ছুড়ে দেওয়া প্রশ্ন। আল্লাহ তাহলে কিসের হুকুম দিয়েছেন, তা আছে ৭:২৯ আয়াতে, আর সাজসজ্জা গ্রহণের ডাক ৭:৩১ আয়াতে। দুটিরই আলাদা প্রবন্ধ আছে। এ লেখা থাকবে অজুহাত আর তার জবাব নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Act Is Meant",
+          "bn": "কোন কাজের কথা হচ্ছে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi reports that in the view of most commentators the fahisha here is their circling of the House unclothed. At-Tabari brings the same meaning through chains to Ibn 'Abbas (RA), Mujahid, Sa'id ibn Jubayr, ash-Sha'bi and as-Suddi, and builds his own explanation on it. Others heard something larger. Al-Qurtubi records from al-Hasan that it is shirk and disbelief, and al-Baghawi records from 'Ata' that it is shirk. On that reading the fault is not one act at the Ka'ba but a whole inherited religion.",
+            "bn": "কুরতুবী জানান, বেশির ভাগ মুফাসসিরের মতে এখানে ফাহিশা হলো তাদের বস্ত্রহীন অবস্থায় বাইতুল্লাহর তাওয়াফ। তাবারী একই অর্থ আনেন ইবন আব্বাস (রাঃ), মুজাহিদ, সাঈদ ইবন জুবাইর, শা'বী ও সুদ্দী পর্যন্ত পৌঁছানো সনদে, আর নিজের ব্যাখ্যাও দাঁড় করান এর উপর। কেউ কেউ শব্দটিতে আরও বড় কিছু শুনেছেন। কুরতুবী হাসান থেকে উল্লেখ করেন, এটি শিরক ও কুফর। বাগাভী আতা থেকে উল্লেখ করেন, এটি শিরক। তখন দোষটা আর কাবার পাশের একটা কাজে আটকে থাকে না, বাপ-দাদার কাছ থেকে পাওয়া গোটা ধর্মটাই এর আওতায় আসে।"
+          },
+          {
+            "en": "A third way starts from the word itself. Al-Baghawi's entry explains fahisha as a name for every ugly act that has reached the limit of ugliness. As-Sa'di says it is everything found foul and ugly, and that their unclothed tawaf is one case of it. Ma'arif al-Qur'an, citing Mazhari, speaks of every evil whose evil reaches the farthest limit and is plain to sound taste. Read so, the verse starts from one custom and reaches past it. The readings are left side by side here.",
+            "bn": "তৃতীয় পথ শুরু হয় শব্দটা থেকেই। বাগাভীর আলোচনায় ফাহিশা এমন প্রতিটি মন্দ কাজের নাম, যা কদর্যতার শেষ সীমায় পৌঁছে গেছে। সা'দী বলেন, যা কিছু জঘন্য ও কুৎসিত গণ্য হয় তার সবই ফাহিশা, আর তাদের বস্ত্রহীন তাওয়াফ তারই একটি উদাহরণ। মাআরিফুল কুরআন মাযহারীর বরাতে বলে, যে মন্দের কদর্যতা চরমে পৌঁছায় আর সুস্থ রুচির কাছে যা একেবারে স্পষ্ট, তা-ই ফাহিশা। এভাবে পড়লে আয়াতের শুরু একটি রীতি দিয়ে, কিন্তু তার কথা সেই রীতি ছাড়িয়ে যায়। ব্যাখ্যাগুলো এখানে পাশাপাশিই রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Scruple Nobody Had Commanded",
+          "bn": "যে সাবধানতার হুকুম ছিল না"
+        },
+        "p": [
+          {
+            "en": "How did such a custom hold? Ibn Kathir gives the reasoning behind it. The Arabs, apart from Quraysh, would not circle the House in the clothes they had been wearing, arguing that they would not make tawaf in clothes in which they had disobeyed Allah. Quraysh, called the Hums, circled in their own. Whoever was lent a garment by the Hums wore that; whoever had a new garment wore it, then threw it away, and nobody owned it afterwards. Whoever had neither went without.",
+            "bn": "এমন রীতি টিকে ছিল কীভাবে? এর পেছনের যুক্তিটা জানান ইবন কাসীর। কুরাইশ ছাড়া আরবের লোকেরা নিজেদের পরা কাপড়ে তাওয়াফ করত না। তাদের কথা ছিল, যে কাপড়ে আল্লাহর নাফরমানি করেছি, সে কাপড়ে তাওয়াফ করব না। কুরাইশকে বলা হতো হুমস, তারা নিজেদের কাপড়েই তাওয়াফ করত। হুমসের কেউ কাউকে কাপড় ধার দিলে সে তা পরে তাওয়াফ করত। যার নতুন কাপড় থাকত, সে তা পরে তাওয়াফ সেরে ফেলে দিত, এরপর আর কেউ তার মালিক হতো না। যার কোনোটাই জুটত না, সে তাওয়াফ করত কাপড় ছাড়াই।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an adds what followed: Quraysh could not clothe the whole of Arabia, so most people were left with nothing to wear. It also reports their defence, that tawaf in the clothes of sin was against etiquette, and answers that what they did instead was far more against it, and against human dignity. To this article the worry sounds, at first, like reverence. With no command from Allah behind it, it led them to the opposite of reverence.",
+            "bn": "এর ফল কী হলো, তা বলে মাআরিফুল কুরআন। গোটা আরবকে কাপড় জোগানো কুরাইশের পক্ষে সম্ভব ছিল না, তাই বেশির ভাগ মানুষের পরার মতো কিছু থাকত না। তাদের সাফাইও সেখানে আছে: গুনাহের কাপড়ে তাওয়াফ করা আদবের খেলাফ। মাআরিফ জবাব দেয়, তারা এর বদলে যা করত, তা আদবের আরও বেশি খেলাফ, মানুষের মর্যাদারও খেলাফ। এ লেখার কাছে তাদের দুশ্চিন্তাটা প্রথমে ভক্তির মতোই শোনায়। কিন্তু এর পেছনে আল্লাহর কোনো হুকুম ছিল না, আর তা তাদের নিয়ে গেল ভক্তির ঠিক উল্টো দিকে।"
+          },
+          {
+            "en": "The reports differ on who kept the custom. As-Suddi, in at-Tabari, speaks of a tribe of Arabs from the people of Yemen. Mujahid, in another of at-Tabari's reports, says the Hums made tawaf in clothes and the others without; Ibn Kathir too excepts only Quraysh. On where it came from, Ibn Kathir is direct: they had invented it of their own accord, followed their fathers in it, and believed that what their fathers did rested on a command and a law from Allah.",
+            "bn": "রীতিটা কাদের ছিল, তা নিয়ে বর্ণনাগুলো এক নয়। তাবারীর আনা বর্ণনায় সুদ্দী বলেন ইয়ামানবাসী এক আরব গোত্রের কথা। তাবারীরই আরেক বর্ণনায় মুজাহিদ বলেন, হুমস তাওয়াফ করত কাপড় পরে, অন্যরা কাপড় ছাড়া। ইবন কাসীরও কেবল কুরাইশকেই বাদ রাখেন। রীতিটা এল কোথা থেকে, সে ব্যাপারে ইবন কাসীরের কথা সোজাসাপটা: এটা তারা নিজেরাই বানিয়ে নিয়েছিল, এতে বাপ-দাদার পিছু চলেছিল, আর বিশ্বাস করত যে বাপ-দাদার কাজের ভিত্তি আল্লাহর হুকুম ও শরীয়ত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What 'Urwa Reported",
+          "bn": "উরওয়ার দেওয়া বিবরণ"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith from one of the collections to this verse. Al-Bukhari (1665), though, records a description of the same custom from 'Urwa, and it agrees with Ibn Kathir's. It is 'Urwa's own account, not words of the Prophet ﷺ, and it does not mention 7:28. On the clothing he says: \"The Hums used to give clothes to the men who would perform the Tawaf wearing them\". Women did the same for women, he adds, and those given nothing went without.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে হাদীসের কোনো সংকলন থেকে হাদীস যুক্ত করেনি। তবে বুখারী (১৬৬৫) উরওয়া থেকে একই রীতির একটি বিবরণ এনেছেন, আর তা ইবন কাসীরের কথার সঙ্গে মেলে। এটি উরওয়ার নিজের বিবরণ, নবী ﷺ-এর বাণী নয়, আর এতে ৭:২৮ আয়াতের উল্লেখ নেই। কাপড় নিয়ে তিনি বলেন: \"হুমস পুরুষদের কাপড় দিত, তারা তা পরে তাওয়াফ করত\" (আমাদের অনুবাদ)। তিনি আরও বলেন, নারীরাও নারীদের কাপড় দিত, আর যারা কিছু পেত না, তারা তাওয়াফ করত কাপড় ছাড়া।"
+          },
+          {
+            "en": "Two other reports should be kept in their places. The one Muslim (3028) records from Ibn 'Abbas (RA) about the unclothed tawaf names 7:31 as the verse sent down, and the article on 7:31 gives its gist. Mujahid's report, as Ibn Kathir relays it, says of the same custom that Allah then sent down 7:28. This article does not weigh one against the other. How the practice was brought to an end, by an announcement at the Hajj, is told in the article on 9:3.",
+            "bn": "আরও দুটি বর্ণনাকে যার যার জায়গায় রাখা দরকার। বস্ত্রহীন তাওয়াফ নিয়ে ইবন আব্বাস (রাঃ) থেকে মুসলিম (৩০২৮) যে বর্ণনা এনেছেন, তাতে নাযিল হওয়া আয়াত হিসেবে এসেছে ৭:৩১ আয়াতের কথা, আর সেই আয়াতের প্রবন্ধে তার সারকথা আছে। অন্যদিকে ইবন কাসীর মুজাহিদের বর্ণনাটি যেভাবে আনেন, তাতে একই রীতির কথা বলার পর আছে, তখন আল্লাহ ৭:২৮ আয়াত নাযিল করেন। এ লেখা একটির বিপরীতে অন্যটিকে মাপতে যায় না। হজের সময় এক ঘোষণার মাধ্যমে রীতিটা কীভাবে শেষ হলো, সে কথা আছে ৯:৩ আয়াতের প্রবন্ধে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Claim True, One False",
+          "bn": "এক দাবি সত্য, অন্যটি মিথ্যা"
+        },
+        "p": [
+          {
+            "en": "The defence has two parts, and as-Sa'di judges them separately. Wajadna 'alayha aba'ana, we found our fathers doing it: in this, he says, they told the truth. Wallahu amarana biha, and Allah commanded us to do it: in this they lied, and for that reason Allah answered this claim. So a true statement and a false one stand side by side in a single breath, and the true one makes the other easier to believe. That last remark is this article's own.",
+            "bn": "তাদের সাফাইয়ের দুটি অংশ, আর সা'দী দুটিকে আলাদা করে বিচার করেন। ওয়াজাদনা আলাইহা আবাআনা, আমরা আমাদের বাপ-দাদাকে এ কাজ করতে পেয়েছি: তিনি বলেন, এ কথায় তারা সত্য বলেছে। ওয়াল্লাহু আমারানা বিহা, আর আল্লাহ আমাদের এর হুকুম দিয়েছেন: এ কথায় তারা মিথ্যা বলেছে, আর সে কারণেই আল্লাহ এ দাবির জবাব দিয়েছেন। তাই এক নিঃশ্বাসে পাশাপাশি দাঁড়িয়ে আছে একটা সত্য কথা আর একটা মিথ্যা কথা, আর সত্যটার জোরে মিথ্যাটা বিশ্বাস করা সহজ হয়ে যায়। শেষের মন্তব্যটি এ লেখার নিজের।"
+          },
+          {
+            "en": "Al-Baghawi hears a longer conversation behind the words and supplies the steps left unsaid. They committed an indecency and were told to stop; they said, we found our fathers doing it. They were asked: and where did your fathers take it from? They said: Allah commanded us to do it. At-Tabari too has them answering blame: we do as our fathers did and keep to their way, and Allah commanded it, so we are following His command. On al-Baghawi's telling, Allah's name is brought in only when the fathers are no longer enough.",
+            "bn": "বাগাভী কথাগুলোর পেছনে শোনেন আরও লম্বা এক আলাপ, আর না-বলা ধাপগুলো জুড়ে দেন। তারা অশ্লীল কাজ করল, তাদের নিষেধ করা হলো। তারা বলল, আমরা বাপ-দাদাকে এমন করতে পেয়েছি। জিজ্ঞেস করা হলো, তোমাদের বাপ-দাদা এটা পেল কোথা থেকে? তারা বলল, আল্লাহ আমাদের এর হুকুম দিয়েছেন। তাবারীর ব্যাখ্যাতেও তারা তিরস্কারের জবাব দিচ্ছে: বাপ-দাদা যা করতেন আমরা তা-ই করি, তাঁদের পথেই চলি, আর আল্লাহ এর হুকুম দিয়েছেন, তাই আমরা তাঁর হুকুমই মানছি। বাগাভীর বয়ানে আল্লাহর নাম আসে তখনই, যখন শুধু বাপ-দাদার কথায় আর কাজ চলে না।"
+          },
+          {
+            "en": "The commentators describe the speakers' minds differently. As-Sa'di says they lied. Ibn Kathir says they believed it: in their eyes their fathers' practice went back to Allah. The verse's closing question reaches both cases, because it does not ask whether they were sincere. It asks whether they know. A person can hold a false claim about Allah quite honestly, simply because no one in the family ever asked where it came from.",
+            "bn": "বক্তাদের মনের অবস্থা মুফাসসিরগণ একভাবে বলেন না। সা'দী বলেন, তারা মিথ্যা বলেছে। ইবন কাসীর বলেন, তারা এটা বিশ্বাসই করত: তাদের চোখে বাপ-দাদার রীতির গোড়ায় ছিল আল্লাহর হুকুম। আয়াতের শেষ প্রশ্ন দুই অবস্থাকেই ধরে। কারণ প্রশ্নটা এই নয় যে তারা মন থেকে বলছে কি না। প্রশ্ন হলো, তারা জানে কি না। আল্লাহ সম্পর্কে একটা ভুল দাবি মানুষ একেবারে সরল মনেও ধরে রাখতে পারে, শুধু এই কারণে যে পরিবারে কেউ কোনোদিন জিজ্ঞেস করেনি কথাটা এল কোথা থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Excuse That Got No Reply",
+          "bn": "যে অজুহাতের জবাব এল না"
+        },
+        "p": [
+          {
+            "en": "The reply takes up the second claim and passes over the first. Ma'arif al-Qur'an explains why: the first needed no answer. Anyone of ordinary sense can see that a practice is not proved right because the forefathers kept it. The forefathers of different peoples did different things, even opposite things, and if ancestry were proof, every mistaken way in the world would be correct. Elsewhere the Qur'an does answer the plea of the fathers openly, and the articles on 2:170, 5:104 and 43:22 follow those answers.",
+            "bn": "আয়াত জবাব দেয় দ্বিতীয় দাবির, প্রথমটি নিয়ে কিছু বলে না। কারণটা জানায় মাআরিফুল কুরআন: প্রথমটির জবাবের দরকারই ছিল না। বাপ-দাদা করে গেছেন বলেই কোনো রীতি সঠিক হয়ে যায় না, সাধারণ বুদ্ধির মানুষও তা বোঝে। নানা জাতির বাপ-দাদা নানা রকম কাজ করেছেন, কখনো একেবারে উল্টো কাজ। বংশই যদি দলিল হতো, তবে দুনিয়ার সব ভুল পথই সঠিক হয়ে যেত। অন্য জায়গায় কুরআন বাপ-দাদার এই দোহাইয়ের জবাব খোলাখুলিই দেয়। ২:১৭০, ৫:১০৪ ও ৪৩:২২ আয়াতের প্রবন্ধে সেসব জবাবের আলোচনা আছে।"
+          },
+          {
+            "en": "Al-Qurtubi relays from al-Hasan another account of the second plea, subtler than a claimed order. By Allah commanded us, he says, they meant: had Allah disliked what we are upon, He would have moved us away from it. In that version no command is quoted at all; not being stopped is taken for approval. The idolaters say something close to it in 6:148, and the article there sets out how the commentators separate what Allah lets happen from what He commands and is pleased with.",
+            "bn": "দ্বিতীয় অজুহাতের আরেকটি ব্যাখ্যা কুরতুবী আনেন হাসান থেকে। সরাসরি হুকুমের দাবির চেয়ে এটা সূক্ষ্ম। তিনি বলেন, 'আল্লাহ আমাদের হুকুম দিয়েছেন' কথাটার মানে ছিল: আমরা যার উপর আছি তা আল্লাহ অপছন্দ করলে তিনি আমাদের তা থেকে সরিয়ে দিতেন। এখানে কোনো হুকুমের উদ্ধৃতিই নেই। বাধা না আসাকেই ধরে নেওয়া হয়েছে সম্মতি। ৬:১৪৮ আয়াতে মুশরিকরা এর কাছাকাছি কথাই বলে। আল্লাহ যা ঘটতে দেন, আর তিনি যার হুকুম দেন ও যাতে সন্তুষ্ট হন, মুফাসসিরগণ এ দুইয়ের ফারাক কীভাবে দেখান, তা আছে সেই আয়াতের প্রবন্ধে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What His Perfection Rules Out",
+          "bn": "যা তাঁর পূর্ণতার সঙ্গে মানায় না"
+        },
+        "p": [
+          {
+            "en": "Qul inna-llaha la ya'muru bil-fahsha': say, Allah does not command indecency. As-Sa'di explains the denial from who Allah is. It does not befit His perfection and His wisdom to command His servants to take up indecencies, neither this one that the idolaters do nor any other. Ma'arif al-Qur'an reasons in the same way, that such a command would go against His wisdom and His purity. At-Tabari states it for all creation: He does not command His creatures to ugly and evil acts.",
+            "bn": "কুল ইন্নাল্লাহা লা ইয়ামুরু বিল-ফাহশা: বলো, আল্লাহ অশ্লীলতার হুকুম দেন না। কেন দেন না, সা'দী তার ব্যাখ্যা খোঁজেন আল্লাহর নিজের পরিচয়ে। বান্দাদের অশ্লীল কাজে জড়ানোর হুকুম দেওয়া তাঁর পূর্ণতা ও হিকমতের সঙ্গে মানায় না, মুশরিকরা যেটা করছে সেটারও না, অন্য কোনোটারও না। মাআরিফুল কুরআনের যুক্তিও একই: এমন হুকুম তাঁর হিকমত ও পবিত্রতার বিপরীত। তাবারী কথাটা বলেন গোটা সৃষ্টির বেলায়: কদর্য ও মন্দ কাজের হুকুম তিনি তাঁর সৃষ্টিকে দেন না।"
+          },
+          {
+            "en": "Ibn Kathir keeps both halves of the argument together: this thing you do is a reprehensible indecency, and Allah does not command the like of it. The reply could have said only that no such order was given. It says instead something about Allah that holds for every claimant, so whoever learns it can test the next claim as well as this one. The articles on 17:64 and 6:148 return to the same clause, and 16:90 names al-fahsha' among what He forbids.",
+            "bn": "ইবন কাসীর যুক্তির দুই দিক একসঙ্গে ধরে রাখেন: তোমরা যা করছ তা নিন্দনীয় অশ্লীল কাজ, আর আল্লাহ এমন কাজের হুকুম দেন না। জবাবটা শুধু এটুকু হতে পারত যে এমন কোনো হুকুম দেওয়া হয়নি। তার বদলে আল্লাহ সম্পর্কে এমন একটা কথা বলা হলো, যা প্রত্যেক দাবিদারের বেলায় খাটে। কথাটা যে শিখে নেয়, সে এই দাবি যেমন যাচাই করতে পারে, পরের দাবিটাও পারে। ১৭:৬৪ ও ৬:১৪৮ আয়াতের প্রবন্ধে এ বাক্যটি আবার এসেছে। আর আল্লাহ যা নিষেধ করেন, ১৬:৯০ আয়াত তার মধ্যে ফাহশার নাম নেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asked for Knowledge, Not Ancestry",
+          "bn": "চাওয়া হলো জ্ঞান, বংশ নয়"
+        },
+        "p": [
+          {
+            "en": "A-taquluna 'ala-llahi ma la ta'lamun: do you say about Allah what you do not know? At-Tabari hears: do you relate of Allah that He commanded you to make tawaf without clothes, when you do not know that He commanded it? Ibn Kathir: do you ascribe to Allah words whose soundness you do not know? Al-Qurtubi says the reply shows them ruling by their own whim, with no proof that Allah commanded what they claimed. As-Sa'di asks what fabrication could be greater than this.",
+            "bn": "আতাকূলূনা আলাল্লাহি মা লা তা'লামূন: তোমরা কি আল্লাহ সম্পর্কে এমন কথা বলছ, যা তোমরা জানো না? তাবারীর ব্যাখ্যায় প্রশ্নটা এমন: তোমরা কি আল্লাহর নামে বর্ণনা করছ যে তিনি তোমাদের কাপড় ছাড়া তাওয়াফ করার হুকুম দিয়েছেন, অথচ তিনি যে এ হুকুম দিয়েছেন তা তোমরা জানো না? ইবন কাসীরের ব্যাখ্যায়: যে কথার সত্যতা তোমাদের জানা নেই, তা কি আল্লাহর নামে চালাচ্ছ? কুরতুবী বলেন, এ জবাব দেখিয়ে দেয় তারা নিজেদের খেয়ালে ফয়সালা দিচ্ছে, আর তাদের দাবি করা হুকুমের কোনো দলিল তাদের কাছে নেই। সা'দীর প্রশ্ন, এর চেয়ে বড় মিথ্যা রটনা আর কী হতে পারে?"
+          },
+          {
+            "en": "Ma'arif al-Qur'an measures the wrong by whose name is used. To attribute something to anyone without checking is already effrontery and injustice; to do it with Allah is a wrong whose size cannot be imagined. Then it guards the verse against misuse. The rulings that the mujtahid imams derive from the Qur'an do not fall under this rebuke, it says, because their work rests on the Qur'an's own words and meanings. The same phrase closes the list of forbidden things in 7:33.",
+            "bn": "অন্যায়টা কত বড়, মাআরিফুল কুরআন তা মাপে কার নাম ব্যবহার করা হলো তা দিয়ে। যাচাই না করে যেকোনো মানুষের নামে কিছু বলাই ধৃষ্টতা আর জুলুম। আল্লাহর নামে তা করলে অন্যায়টা এত বড় হয় যে কল্পনাও করা যায় না। এরপর আয়াতের অপব্যবহারের পথটাও সেখানে বন্ধ করা হয়। মুজতাহিদ ইমামগণ কুরআন থেকে যেসব বিধান বের করেন, সেগুলো এই তিরস্কারের আওতায় পড়ে না, কারণ তাঁদের কাজ দাঁড়িয়ে আছে কুরআনেরই শব্দ ও অর্থের উপর। ৭:৩৩ আয়াতে হারাম জিনিসের তালিকাও শেষ হয় এই একই কথা দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Our Way, or His Command",
+          "bn": "আমাদের রীতি, নাকি তাঁর হুকুম"
+        },
+        "p": [
+          {
+            "en": "The limits need stating plainly. The verse describes what those idolaters did at the House and what they said to defend it, and it licenses nothing against any living person or community. A tribe mentioned in one old report leaves no stain on anyone's descendants. Nor does the verse hand anyone a remark to make about another person. Its question goes to whoever speaks in Allah's name, and the first person I can put it to is myself.",
+            "bn": "সীমাটা সোজাসুজি বলা দরকার। আয়াতটি সেই মুশরিকদের কথা বলে, তারা বাইতুল্লাহর পাশে কী করত আর তার পক্ষে কী বলত। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। পুরোনো এক বর্ণনায় একটি গোত্রের কথা এসেছে বলে তাদের বংশধরদের গায়ে কোনো দাগ লাগে না। অন্য কাউকে নিয়ে মন্তব্য করার সুযোগও এ আয়াত কারও হাতে তুলে দেয় না। এর প্রশ্নটা তার কাছে, যে আল্লাহর নামে কথা বলে। আর প্রশ্নটা আমি সবার আগে করতে পারি নিজেকেই।"
+          },
+          {
+            "en": "What carries over is the shape of the sentence: we have always done it this way, so this must be what Allah wants. A family's wedding custom, the way a neighbourhood mourns, a rule everyone repeats and no one can source: any of these may be good, harmless or wrong, and their age does not settle which. The verse teaches me to keep the two halves apart. I may say honestly, this is how my elders did it. Before I add, and Allah commands it, I need to know.",
+            "bn": "আমাদের কাছে যা এসে পৌঁছায়, তা ওই বাক্যের গড়নটা: আমরা তো বরাবর এভাবেই করে আসছি, তাহলে আল্লাহও নিশ্চয়ই এটাই চান। পরিবারের বিয়ের রেওয়াজ, পাড়ার শোক পালনের ধরন, সবাই বলে অথচ কেউ উৎস দেখাতে পারে না এমন কোনো নিয়ম: এর যেকোনোটা ভালো হতে পারে, নির্দোষ হতে পারে, ভুলও হতে পারে। কত পুরোনো, তা দিয়ে সেটা ঠিক হয় না। আয়াত আমাকে দুই অংশ আলাদা রাখতে শেখায়। আমি সততার সঙ্গেই বলতে পারি, আমার মুরব্বিরা এভাবে করতেন। কিন্তু 'আর আল্লাহ এর হুকুম দিয়েছেন' কথাটা জুড়ে দেওয়ার আগে আমার জানা থাকা চাই।"
+          },
+          {
+            "en": "So, one habit for this week. When I am about to say that Allah requires a thing or forbids it, let me stop and ask where I have it from: a verse, a sound hadith, a scholar who can show the evidence, or only the memory of having always heard it. If it is only memory, I can say so, and go and ask. And if someone questions a practice I love, I can welcome the question al-Baghawi heard behind this verse: where did your fathers take it from?",
+            "bn": "তাই এ সপ্তাহের জন্য একটা অভ্যাস। আল্লাহ এটা করতে বলেছেন বা ওটা নিষেধ করেছেন, এমন কিছু বলার আগে একটু থেমে নিজেকে জিজ্ঞেস করি, কথাটা আমি পেলাম কোথায়? কোনো আয়াতে, সহীহ হাদীসে, দলিল দেখাতে পারেন এমন কোনো আলেমের কাছে, নাকি শুধু বরাবর শুনে আসছি বলে? শুধু শোনা কথা হলে সেটাই বলি, তারপর গিয়ে জেনে নিই। আর আমার প্রিয় কোনো রীতি নিয়ে কেউ প্রশ্ন তুললে, বাগাভী এ আয়াতের আড়ালে যে প্রশ্নটি শুনেছেন, সেটাকেই স্বাগত জানাতে পারি: তোমাদের বাপ-দাদা এটা পেল কোথা থেকে?"
+          }
+        ]
+      }
+    ]
+  },
   "7:29": {
     "sections": [
       {
