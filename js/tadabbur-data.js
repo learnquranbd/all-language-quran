@@ -61693,6 +61693,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Speak up gently about the wrong near you that you are able to change, beginning with your own, because harm left alone does not stay with the one who started it.",
     "lessonBn": "কাছের যে অন্যায় বদলানোর সাধ্য আপনার আছে, নিজেরটা দিয়ে শুরু করে তা নিয়ে নরমভাবে মুখ খুলুন। ছেড়ে দেওয়া ক্ষতি শুধু যে শুরু করেছে তার কাছেই আটকে থাকে না।"
+  },
+  "10:26": {
+    "reflectionEn": "Two promises stand here: the best, and then more. The verse does not measure the more. It leaves the word open and moves on. Then it turns to something I know well from this life, the face. Grief, shame and tiredness all write themselves there, and I spend effort hiding them. Allah promises the people of good a face on which no gloom settles and no humiliation rises, and a home they are never asked to leave. The way to it has a plain name: they did good. It does not say they were noticed or thanked. So I look at this one day and ask what good I gave, to my Lord in worship and to His servants in word and deed, while nobody was adding it up.",
+    "reflectionBn": "এখানে দুটো প্রতিশ্রুতি পাশাপাশি: সবচেয়ে ভালোটা, তারপর আরও বেশি। সেই 'আরও বেশি' কতখানি, আয়াত তা মেপে দেয় না। শব্দটা খোলা রেখেই এগিয়ে যায়। তারপর ফেরে এমন এক জিনিসের দিকে, যা এ জীবনে আমার খুব চেনা: মুখ। দুঃখ, লজ্জা, ক্লান্তি সবই মুখে লেখা হয়ে যায়, আর আমি তা লুকাতে ব্যস্ত থাকি। আল্লাহ সৎকর্মশীলদের কথা দিচ্ছেন এমন এক মুখের, যাতে মলিনতা জমবে না, অপমান উঠে আসবে না। আর এমন এক ঘরের, যা ছেড়ে যেতে কেউ কোনোদিন বলবে না। সেখানে যাওয়ার পথের নামটাও সোজা: তারা ভালো কাজ করেছে। লোকে তাদের দেখেছে বা ধন্যবাদ দিয়েছে, এমন কথা আয়াতে নেই। তাই আজকের দিনটার দিকে তাকাই। রবের ইবাদতে, আর তাঁর বান্দাদের সঙ্গে কথায় ও কাজে আমি কতটুকু ভালো দিলাম, যখন কেউ হিসাব রাখছিল না?",
+    "pointsEn": [
+      "What good did I do today that no one saw, and was I content that Allah saw it?",
+      "Which act of worship do I only get through, when I could do it well?",
+      "Who near me needs my money, my effort, my knowledge or my honest advice this week, and what holds me back?",
+      "Do I give people exactly what they are owed, or do I ever give the best and then a little more?",
+      "What am I doing now that I would not want to see written on my face on that Day?"
+    ],
+    "pointsBn": [
+      "আজ এমন কোন ভালো কাজটা করলাম যা কেউ দেখেনি? আল্লাহ দেখেছেন, এতেই কি আমার মন ভরেছে?",
+      "কোন ইবাদতটা আমি শুধু কোনোমতে সেরে ফেলি, অথচ চাইলে সুন্দর করে করতে পারতাম?",
+      "আমার কাছের কার এ সপ্তাহে আমার টাকা, শ্রম, জ্ঞান বা খাঁটি পরামর্শ দরকার? আমাকে আটকাচ্ছে কী?",
+      "মানুষকে কি আমি মেপে মেপে শুধু পাওনাটুকু দিই, নাকি কখনো সেরাটা দিয়ে তার উপর আরেকটু বাড়িয়ে দিই?",
+      "এখন এমন কী করছি, যা সেদিন নিজের মুখে লেখা দেখতে চাইব না?"
+    ],
+    "lessonEn": "Worship Allah well and do good to His servants without keeping count, for He has promised the doers of good the best, and more, and a face no humiliation will touch.",
+    "lessonBn": "আল্লাহর ইবাদত সুন্দর করে করুন, তাঁর বান্দাদের উপকার করুন হিসাব না কষে। সৎকর্মশীলদের তিনি কথা দিয়েছেন সবচেয়ে ভালোটার, তার উপর আরও বেশির, আর এমন এক মুখের, যাকে কোনো অপমান ছোঁবে না।"
   }
 };
 

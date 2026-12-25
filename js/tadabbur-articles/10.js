@@ -1967,6 +1967,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "10:26": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Deeds That Reach There",
+          "bn": "যে আমল সেই ঘরে পৌঁছায়"
+        },
+        "p": [
+          {
+            "en": "Li-lladhina ahsanu al-husna wa-ziyadah: for those who did good is the best, and more. The verse before, 10:25, said that Allah invites to the Home of Peace. As-Sa'di explains how this one follows: with that home mentioned, it is as if souls began to long for the deeds that lead to it, so Allah told of them. Ma'arif al-Qur'an sees a wider order. Two verses compared this world and the next; those that follow say what each people receives, beginning with the people of Paradise.",
+            "bn": "লিল্লাযীনা আহসানুল হুসনা ওয়া যিয়াদাহ: যারা ভালো কাজ করেছে তাদের জন্য আছে সবচেয়ে ভালোটা, আর আরও বেশি। আগের আয়াত, ১০:২৫, বলেছে আল্লাহ শান্তির ঘরের দিকে ডাকেন। সা'দী দেখান, এ আয়াত কীভাবে তার পিছু পিছু আসে। সেই ঘরের কথা শুনে মন যেন জানতে চাইল, কোন আমল সেখানে নিয়ে যায়। আল্লাহ তখন তা জানিয়ে দিলেন। মাআরিফুল কুরআন আরও বড় একটা বিন্যাস দেখে। আগের দুই আয়াতে দুনিয়া আর আখিরাত, এই দুই ঘরের তুলনা ছিল। এরপরের আয়াতগুলো বলে কোন দল কী পাবে, আর সে কথা শুরু হয় এখানে, জান্নাতবাসীদের দিয়ে।"
+          },
+          {
+            "en": "The verse is sixteen Arabic words long and moves in three steps. First come two gifts, al-husna and ziyadah. Then two things are kept away from the face, gloom and humiliation. Last comes a title, companions of Paradise, and a stay without end. The other side of the picture belongs to 10:27, whose reflection sets the two verses side by side.",
+            "bn": "আয়াতটি ষোলোটি আরবি শব্দের, আর এগোয় তিনটি ধাপে। প্রথমে দুটি দান: হুসনা আর যিয়াদাহ। তারপর দুটি জিনিস মুখ থেকে দূরে রাখা হয়: মলিনতা আর অপমান। শেষে একটা পরিচয়, জান্নাতের সঙ্গী, আর এমন থাকা যার শেষ নেই। ছবির উল্টো পিঠটা আছে ১০:২৭ আয়াতে, আর সেখানকার আলোচনায় দুই আয়াতকে পাশাপাশি রাখা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Good in Two Directions",
+          "bn": "দুই দিকে ভালো করা"
+        },
+        "p": [
+          {
+            "en": "The commentators open ahsanu, they did good, from different sides. At-Tabari: those of Allah's creation who worshipped Him well in this world and obeyed Him in what He commanded and forbade. The Muyassar says nearly the same of the believers. At-Tabari also carries a report from Ibn 'Abbas (RA) that they are those who bore witness that there is no god but Allah. Ibn Kathir joins faith to righteous deeds and quotes 55:60 beside it: is the reward of good anything but good?",
+            "bn": "'আহসানূ', মানে তারা ভালো করেছে, কথাটাকে তাফসীরকারেরা নানা দিক থেকে খোলেন। তাবারীর কাছে এরা আল্লাহর সেই সৃষ্টি, যারা দুনিয়ায় সুন্দর করে তাঁর ইবাদত করেছে, তাঁর আদেশ মেনেছে, নিষেধ থেকে দূরে থেকেছে। মুয়াসসারও মুমিনদের সম্পর্কে প্রায় একই কথা বলে। তাবারী ইবন আব্বাস (রাঃ) থেকে একটি বর্ণনাও আনেন: এরা তারা, যারা সাক্ষ্য দিয়েছে আল্লাহ ছাড়া কোনো ইলাহ নেই। ইবন কাসীর ঈমানের সঙ্গে নেক আমলকে জুড়ে দেন, আর পাশে রাখেন ৫৫:৬০ আয়াত: ভালোর প্রতিদান কি ভালো ছাড়া আর কিছু?"
+          },
+          {
+            "en": "As-Sa'di opens the word in two directions. Toward the Creator, they worshipped Him with watchfulness and sincerity, and did what they were able to of it. Toward His servants, they did what good they could in word and deed: spending wealth, giving bodily help, enjoining right and forbidding wrong, teaching those who do not know, advising those who turn away. In both halves he writes of what they were able to do. Read that way, the verse is within reach: it asks for what is in a person's power, done well.",
+            "bn": "সা'দী শব্দটাকে দুই দিকে মেলে ধরেন। স্রষ্টার দিকে: তারা তাঁর ইবাদত করেছে সজাগ মনে, আন্তরিকতার সঙ্গে, আর যতটুকু সাধ্যে ছিল ততটুকু করেছে। তাঁর বান্দাদের দিকে: কথায় ও কাজে যতটুকু পেরেছে ভালো করেছে। টাকা দিয়েছে, গায়ে খেটে সাহায্য করেছে, সৎ কাজের আদেশ আর মন্দ কাজে বাধা দিয়েছে, যে জানে না তাকে শিখিয়েছে, যে মুখ ফিরিয়ে নেয় তাকে নসিহত করেছে। দুই দিকের কথাতেই তিনি সাধ্যের কথা তোলেন। এভাবে পড়লে আয়াতটা নাগালের ভেতরে চলে আসে। মানুষের সাধ্যে যা আছে, আয়াত তা-ই চায়, তবে সুন্দর করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Name Cut From the Deed",
+          "bn": "কাজের ধাতু থেকেই পুরস্কারের নাম"
+        },
+        "p": [
+          {
+            "en": "Al-husna, the best, is Paradise for most of the voices here. At-Tabari lists it first: the Garden, which Allah made a reward for those who did good. Al-Baghawi and the Muyassar say the same in a word, and as-Sa'di hears the beauty in the name: it is the Garden, complete in its beauty. In Arabic the deed and the reward are built from the same three letters, so those who ahsanu are given al-husna. The reflection on 13:18 follows this word through its other readings.",
+            "bn": "হুসনা, মানে সবচেয়ে ভালোটা। এখানকার বেশির ভাগ তাফসীরকারের কাছে তা জান্নাত। তাবারী এ মতটাই প্রথমে আনেন: জান্নাত, যা আল্লাহ সৎকর্মশীলদের প্রতিদান বানিয়েছেন। বাগাভী আর মুয়াসসার এক শব্দে একই কথা বলেন। সা'দী নামটার ভেতরে সৌন্দর্যের কথা শোনেন: এ সেই জান্নাত, যা সৌন্দর্যে পরিপূর্ণ। আরবিতে কাজ আর পুরস্কার একই তিনটি অক্ষর থেকে তৈরি। যারা 'আহসানূ', তারাই পায় 'হুসনা'। শব্দটার আরও যেসব পাঠ আছে, ১৩:১৮ আয়াতের আলোচনায় তা পাওয়া যাবে।"
+          },
+          {
+            "en": "Other early glosses are smaller. Mujahid, in al-Baghawi and al-Qurtubi, reads al-husna as a good like the good that was done, an equal return. Al-Baghawi has a similar line from Ibn 'Abbas (RA). From 'Abd ar-Rahman ibn Sabit there are two wordings: at-Tabari has radiance, al-Qurtubi has glad tidings. Where the best is read as an equal return, everything beyond equal falls to the next word.",
+            "bn": "শুরুর যুগের আরও কিছু ব্যাখ্যা আছে, পরিসরে ছোট। বাগাভী ও কুরতুবীর বর্ণনায় মুজাহিদ হুসনা পড়েন এভাবে: যে ভালো করা হয়েছে, তার মতোই একটা ভালো, অর্থাৎ সমান প্রতিদান। বাগাভী ইবন আব্বাস (রাঃ) থেকেও কাছাকাছি একটা কথা আনেন। আবদুর রহমান ইবন সাবিতের কথা এসেছে দুই রকমে: তাবারীতে উজ্জ্বলতা, কুরতুবীতে সুসংবাদ। হুসনা যেখানে সমান প্রতিদান, সমানের উপরে যা কিছু, সব গিয়ে পড়ে পরের শব্দে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ziyadah, and Who Said What",
+          "bn": "যিয়াদাহ নিয়ে কে কী বলেছেন"
+        },
+        "p": [
+          {
+            "en": "Ziyadah is an addition, and the verse does not say of what. The answer reported from the most names is looking at the Face of Allah. At-Tabari relates it from Abu Bakr and Hudhayfa (RA), and from al-Hasan and Qatada. Al-Baghawi names Abu Musa and 'Ubada ibn as-Samit (RA) with them, and 'Ikrima, 'Ata' and others after them. Al-Qurtubi adds Ibn 'Abbas (RA) in one report, says that a group of the Successors held it, and writes that it is the sound view on the question.",
+            "bn": "যিয়াদাহ মানে বাড়তি কিছু। কিসের বাড়তি, আয়াত তা বলে না। সবচেয়ে বেশি মানুষের নামে যে উত্তরটা এসেছে তা হলো আল্লাহর চেহারার দিকে তাকানো। তাবারী তা এনেছেন আবু বকর ও হুযাইফা (রাঃ) থেকে, আর হাসান ও কাতাদা থেকে। বাগাভী তাঁদের সঙ্গে নাম নেন আবু মূসা ও উবাদা ইবন সামিত (রাঃ)-এর, আর তাঁদের পরে ইকরিমা, আতা ও আরও কয়েকজনের। কুরতুবী যোগ করেন, এক বর্ণনায় ইবন আব্বাস (রাঃ)-ও তা-ই বলেছেন, তাবেয়ীদের এক দলেরও একই মত। তিনি লেখেন, এ প্রশ্নে এটাই সঠিক মত।"
+          },
+          {
+            "en": "Other answers stand beside it. Multiplied reward, tenfold, and in some reports up to 700: Ibn 'Abbas (RA), who compared the verse to 50:35 and quoted 6:160 with its tenfold return, 'Alqama ibn Qays, and al-Hasan as Qatada reported him. Forgiveness from Allah and His good pleasure: Mujahid. A chamber made of a single pearl, with four doors: 'Ali (RA), in at-Tabari's report. What Allah gave them in this world and will not hold them to account for on the Day of Resurrection: Ibn Zayd, with 29:27 set beside it, We gave him his reward in this world.",
+            "bn": "পাশে আরও কয়েকটা উত্তর আছে। বহু গুণ সওয়াব, দশ গুণ, কোনো কোনো বর্ণনায় ৭০০ গুণ পর্যন্ত: বলেছেন ইবন আব্বাস (রাঃ), যিনি আয়াতটিকে ৫০:৩৫ আয়াতের সঙ্গে মেলান আর দশ গুণ প্রতিদানের ৬:১৬০ আয়াত পড়েন। বলেছেন আলকামা ইবন কাইস, আর কাতাদার বর্ণনায় হাসানও। আল্লাহর পক্ষ থেকে মাগফিরাত আর সন্তুষ্টি: বলেছেন মুজাহিদ। একটিমাত্র মুক্তা দিয়ে তৈরি একটা কামরা, যার চারটি দরজা: তাবারীর বর্ণনায় আলী (রাঃ)। দুনিয়ায় আল্লাহ তাদের যা দিয়েছেন, কিয়ামতের দিন যার হিসাব নেবেন না: বলেছেন ইবন যায়দ, পাশে ২৯:২৭ আয়াত রেখে: আমি তাকে দুনিয়াতেই তার প্রতিদান দিয়েছি।"
+          },
+          {
+            "en": "Several names stand in more than one place. Al-Hasan is reported for the looking and for the multiplying, and so is Ibn 'Abbas (RA). Al-Qurtubi lists 'Ali (RA) for the looking in one report, and also gives the pearl chamber from him. Ibn Kathir counts Mujahid among those who said the looking, while at-Tabari relates forgiveness and good pleasure from him. The commentaries hand these answers down side by side.",
+            "bn": "কয়েকজনের নাম একটির বেশি জায়গায় আছে। হাসানের নামে তাকানোর কথাও এসেছে, বহু গুণ সওয়াবের কথাও। ইবন আব্বাস (রাঃ)-এর বেলাতেও তা-ই। কুরতুবী এক বর্ণনায় আলী (রাঃ)-কে রাখেন তাকানোর পক্ষে, আবার মুক্তার কামরার কথাও আনেন তাঁর থেকেই। যাঁরা তাকানোর কথা বলেছেন, ইবন কাসীর তাঁদের মধ্যে মুজাহিদকেও গোনেন, অথচ তাবারী মুজাহিদ থেকে আনেন মাগফিরাত আর সন্তুষ্টির কথা। তাফসীরগুলো উত্তরগুলোকে পাশাপাশিই পৌঁছে দিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "As Wide as He Left It",
+          "bn": "যতটা খোলা রেখেছেন, ততটাই"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does not set one answer against the rest. Allah, he writes, promised those who did good the Garden for their obedience, and faces made bright, and with it an addition. Part of that addition is that He honours them with looking at Him, gives them chambers of pearl, and increases them in forgiveness and good pleasure. Our Lord made the word general and singled out nothing in it, so the soundest course, he says, is to leave it general as He did. Gathering all of it for them is nothing strange in Allah's bounty.",
+            "bn": "তাবারী এক উত্তরকে অন্যগুলোর বিপক্ষে দাঁড় করান না। তিনি লেখেন, সৎকর্মশীলদের আনুগত্যের প্রতিদানে আল্লাহ কথা দিয়েছেন জান্নাতের, উজ্জ্বল মুখের, আর তার সঙ্গে বাড়তি কিছুর। সেই বাড়তির মধ্যে আছে, তিনি তাদের সম্মানিত করবেন তাঁর দিকে তাকাতে দিয়ে, দেবেন মুক্তার কামরা, বাড়িয়ে দেবেন মাগফিরাত আর সন্তুষ্টি। আমাদের রব শব্দটাকে ব্যাপক রেখেছেন, এর ভেতর থেকে কোনো একটাকে আলাদা করেননি। তাই তাঁর মতে সবচেয়ে সঠিক হলো, আল্লাহ যেমন ব্যাপক রেখেছেন, তেমনই রেখে দেওয়া। আর এর সবটুকু তিনি তাদের জন্য একসঙ্গে জমা করবেন, আল্লাহর অনুগ্রহের বেলায় এতে অবাক হওয়ার কিছু নেই।"
+          },
+          {
+            "en": "Ibn Kathir also begins wide, and then climbs. The addition is the multiplying of reward, 10 to 700 times and beyond; it takes in the palaces of the Garden, Allah's pleasure with them, and the delight He has kept hidden for them. Better than that and highest, he writes, is looking at His noble Face, greater than all else they were given, and they do not deserve it by their deeds; it comes by His favour and mercy. As-Sa'di names the looking, hearing His speech, winning His pleasure, and joy in being near Him.",
+            "bn": "ইবন কাসীরও শুরু করেন ব্যাপক অর্থ দিয়ে, তারপর উপরে উঠতে থাকেন। বাড়তি মানে সওয়াব বহু গুণ হওয়া, ১০ থেকে ৭০০ গুণ, তারও বেশি। এর ভেতরে আছে জান্নাতের প্রাসাদ, তাদের প্রতি আল্লাহর সন্তুষ্টি, আর চোখ জুড়ানো যা কিছু তিনি তাদের জন্য লুকিয়ে রেখেছেন। তিনি লেখেন, এর চেয়েও উত্তম, সবার উপরে হলো তাঁর মহিমাময় চেহারার দিকে তাকানো। যা কিছু তারা পেয়েছে, এ তার সবকিছুর চেয়ে বড়। নিজেদের আমল দিয়ে তারা এর হকদার হয় না, এ আসে তাঁর অনুগ্রহ আর রহমতে। সা'দী নাম নেন তাকানোর, তাঁর কথা শোনার, তাঁর সন্তুষ্টি পাওয়ার, আর তাঁর কাছে থাকার আনন্দের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Promise With Allah Remains",
+          "bn": "আল্লাহর কাছে এক ওয়াদা বাকি"
+        },
+        "p": [
+          {
+            "en": "One narration quoted here speaks about this very verse. At-Tirmidhi records it (3105) from Suhayb (RA), that the Prophet ﷺ said of these words: \"When the people of Paradise enter Paradise, a caller will call out: You have a promise with Allah that He wants to fulfil for you. They will say: Have You not made our faces bright, saved us from the Fire and brought us into Paradise? He said: Then the veil will be lifted. He said: By Allah, He has given them nothing more beloved to them than looking at Him.\" (our translation)",
+            "bn": "এখানে যে একটি বর্ণনা উদ্ধৃত হলো, তা ঠিক এ আয়াত নিয়েই। তিরমিযী (৩১০৫) তা এনেছেন সুহাইব (রাঃ) থেকে। এ কথাগুলো সম্পর্কে নবী ﷺ বলেছেন: \"জান্নাতবাসীরা যখন জান্নাতে প্রবেশ করবে, একজন ঘোষক ডেকে বলবে: আল্লাহর কাছে তোমাদের একটি ওয়াদা আছে, তিনি তোমাদের জন্য তা পূরণ করতে চান। তারা বলবে: আপনি কি আমাদের মুখ উজ্জ্বল করেননি, আমাদের আগুন থেকে বাঁচাননি, জান্নাতে প্রবেশ করাননি? তিনি বললেন: তখন পর্দা সরিয়ে দেওয়া হবে। তিনি বললেন: আল্লাহর কসম, তিনি তাদের এমন কিছুই দেননি, যা তাদের কাছে তাঁর দিকে তাকানোর চেয়ে বেশি প্রিয়।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "At-Tirmidhi gives no grading here, but adds a note. More than one narrator passed it on from Hammad ibn Salama as words of the Prophet ﷺ. Sulayman ibn al-Mughira passed it on from Thabit as the saying of 'Abd ar-Rahman ibn Abi Layla, without mentioning Suhayb or the Prophet ﷺ. Muslim has Suhayb's narration through Hammad in his Sahih (181), in other wording: there Allah asks them whether they want anything more. The reflection on 36:58 carries that wording in full.",
+            "bn": "তিরমিযী এখানে কোনো মান বলেননি, তবে একটা টীকা জুড়েছেন। হাম্মাদ ইবন সালামা থেকে একাধিক বর্ণনাকারী একে নবী ﷺ-এর কথা হিসেবে এনেছেন। আর সুলাইমান ইবন মুগীরা তা সাবিত থেকে এনেছেন আবদুর রহমান ইবন আবী লাইলার নিজের কথা হিসেবে, সেখানে সুহাইব বা নবী ﷺ-এর উল্লেখ নেই। মুসলিমও তাঁর সহীহ গ্রন্থে (১৮১) হাম্মাদের সূত্রে সুহাইব (রাঃ)-এর বর্ণনাটি এনেছেন, ভিন্ন শব্দে। সেখানে আল্লাহ তাদের জিজ্ঞেস করেন, তারা আর কিছু চায় কি না। ৩৬:৫৮ আয়াতের আলোচনায় সেই বর্ণনা পুরোটা আছে।"
+          },
+          {
+            "en": "Other narrations on this topic are only named here. At-Tabari brings them from Abu Musa, Ubayy ibn Ka'b and Ka'b ibn 'Ujra (RA); al-Qurtubi mentions one from Anas (RA) without naming a collection. Neither author grades them, so nothing is built on them. At-Tabari also keeps Ibn Abi Layla's own words, a Successor's and not a hadith: imagine them, their scales heavy, their records in their right hands, the bridge over Hell behind them, the Garden entered, and all of it as nothing beside what they saw. For the commentators on that looking, see the reflection on 75:23.",
+            "bn": "এ বিষয়ের অন্য বর্ণনাগুলোর এখানে শুধু নাম থাকল। তাবারী সেগুলো এনেছেন আবু মূসা, উবাই ইবন কা'ব ও কা'ব ইবন উজরা (রাঃ) থেকে। কুরতুবী আনাস (রাঃ)-এর একটি বর্ণনার কথা বলেছেন, কোন কিতাবে আছে তা না জানিয়ে। দুজনের কেউ এগুলোর মান বলেননি, তাই এগুলোর উপর কিছু দাঁড় করানোও হলো না। তাবারী ইবন আবী লাইলার নিজের একটা কথাও রেখেছেন। এ একজন তাবেয়ীর কথা, হাদীস নয়: ভাবো তাদের কথা, পাল্লা ভারী হয়েছে, আমলনামা ডান হাতে এসেছে, জাহান্নামের সেতু পেরিয়ে তারা জান্নাতে ঢুকেছে। অথচ যা তারা দেখল, তার পাশে এর সবই যেন কিছু না। সেই তাকানো নিয়ে তাফসীরকারেরা কী বলেছেন, ৭৫:২৩ আয়াতের আলোচনায় তা একসঙ্গে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Never Settles on Them",
+          "bn": "যে মলিনতা মুখে জমবে না"
+        },
+        "p": [
+          {
+            "en": "Wa-la yarhaqu wujuhahum qatarun wa-la dhilla: no gloom will cover their faces, nor humiliation. Al-Qurtubi gives three senses for yarhaqu, to catch up with, to rise over and to cover, and calls them close; from the first comes murahiq, a boy who has caught up with grown men. Qatar is dust, for at-Tabari and al-Baghawi. Ibn 'Abbas (RA) explains it as blackness of the faces. Al-Qurtubi also records Ibn Bahr's reading, the smoke of the Fire.",
+            "bn": "ওয়া লা ইয়ারহাকু উজূহাহুম কাতারুন ওয়া লা যিল্লাহ: তাদের মুখ ঢাকবে না কোনো মলিনতা, কোনো অপমানও না। কুরতুবী 'ইয়ারহাকু' শব্দের তিনটি অর্থ দেন: নাগাল পাওয়া, উপরে উঠে আসা, আর ঢেকে ফেলা। বলেন, তিনটিই কাছাকাছি। প্রথম অর্থ থেকেই এসেছে 'মুরাহিক', যে কিশোর বড়দের নাগাল ধরে ফেলেছে। তাবারী ও বাগাভীর কাছে 'কাতার' মানে ধুলো। ইবন আব্বাস (রাঃ) ব্যাখ্যা করেন মুখ কালো হয়ে যাওয়া দিয়ে। কুরতুবী ইবন বাহরের পাঠও আনেন: জাহান্নামের ধোঁয়া।"
+          },
+          {
+            "en": "What would put such a thing on a face? At-Tabari answers from inside the person: no gloom or darkening will cover their faces so that, from sorrow, dust seems to have risen over them. As-Sa'di says nothing hateful will reach them in any way, because when it befalls a person it shows in the face, which changes and clouds; he quotes 83:24 on the radiance of bliss. Ibn Kathir says no humiliation touches them, inwardly or outwardly, and cites 76:11. The reflections on 3:106 and 80:40 follow the faces of that Day further.",
+            "bn": "মুখে এমন জিনিস আসে কোথা থেকে? তাবারী জবাব খোঁজেন মানুষের ভেতরে: কোনো বিষাদ বা মলিনতা তাদের মুখ ঢাকবে না, যাতে দুঃখে মনে হয় মুখের উপর ধুলো উঠে এসেছে। সা'দী বলেন, অপছন্দের কিছুই কোনোভাবে তাদের ছোঁবে না। কারণ মানুষের উপর তেমন কিছু এলে মুখেই তা ধরা পড়ে, মুখ বদলে যায়, ঘোলাটে হয়ে যায়। নেয়ামতের সজীবতা নিয়ে ৮৩:২৪ আয়াতটি তিনি উদ্ধৃত করেন। ইবন কাসীর বলেন, ভেতরে বা বাইরে কোনো অপমান তাদের স্পর্শ করবে না, আর আনেন ৭৬:১১ আয়াত। সেদিনের মুখগুলোর কথা আরও আছে ৩:১০৬ ও ৮০:৪০ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Only After, or All Along",
+          "bn": "শুধু পরে, নাকি সব সময়"
+        },
+        "p": [
+          {
+            "en": "On when this clause applies, two voices differ. At-Tabari relates from 'Abd ar-Rahman ibn Abi Layla that it is after they have looked at their Lord. Al-Baghawi passes the saying on without comment. Al-Qurtubi quotes it and writes that it needs a second look. Against it he sets 21:101 to 21:103, where those for whom al-husna has already gone ahead are kept far from the Fire and the greatest terror does not grieve them, and the repeated promise that there is no fear upon them and they will not grieve.",
+            "bn": "কথাটা কোন সময়ের, এ নিয়ে দুজনের মত আলাদা। তাবারী আবদুর রহমান ইবন আবী লাইলা থেকে আনেন, এ হবে তাদের রবের দিকে তাকানোর পরে। বাগাভী কোনো মন্তব্য ছাড়াই কথাটা পৌঁছে দেন। কুরতুবী তা উদ্ধৃত করে লেখেন, এ নিয়ে ভাবার আছে। বিপরীতে তিনি রাখেন ২১:১০১ থেকে ২১:১০৩ আয়াত। যাদের জন্য আগেই হুসনা লেখা হয়ে গেছে, সেখানে তাদের আগুন থেকে দূরে রাখা হয়, আর সবচেয়ে বড় আতঙ্কও তাদের দুঃখ দেয় না। সঙ্গে রাখেন বারবার ফিরে আসা সেই প্রতিশ্রুতি: তাদের কোনো ভয় নেই, তারা দুঃখও পাবে না।"
+          },
+          {
+            "en": "This, al-Qurtubi says, is general. By Allah's favour the face of the doer of good is not changed in any of those places, neither before the looking nor after it, by blackness from gloom or grief, and no smoke of Hell or anything else rises over it. He also cites 41:30, where angels come down on those who said our Lord is Allah and then stood firm, telling them not to fear and not to grieve. The two part only over the time; both say those faces are kept clear.",
+            "bn": "কুরতুবীর কথা, এ প্রতিশ্রুতি ব্যাপক। আল্লাহর অনুগ্রহে সেদিনের কোনো জায়গাতেই সৎকর্মশীলের মুখ বদলাবে না, তাকানোর আগেও না, পরেও না। বিষাদ বা দুঃখের কালিমা তাতে পড়বে না, জাহান্নামের ধোঁয়া বা অন্য কিছু তার উপর উঠবে না। তিনি ৪১:৩০ আয়াতও আনেন। যারা বলেছে আমাদের রব আল্লাহ, তারপর অবিচল থেকেছে, তাদের কাছে ফেরেশতারা নেমে এসে বলে: ভয় পেয়ো না, দুঃখ কোরো না। দুই মতের ফারাক শুধু সময় নিয়ে। ওই মুখগুলো পরিষ্কার থাকবে, এ কথা দুজনেই বলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Residents, Never Sent Away",
+          "bn": "বাসিন্দা, যাদের কেউ সরাবে না"
+        },
+        "p": [
+          {
+            "en": "Ula'ika ashabu al-jannah, hum fiha khalidun: those are the companions of Paradise, abiding in it. At-Tabari reads companions as its people and its residents, and closes off two fears. The Garden does not perish, so they never dread the loss of their bliss; and they are not put out of it, so nothing sours their pleasure. As-Sa'di says they do not move away, cease or change. Good things in this world carry both fears. Here neither remains.",
+            "bn": "উলাইকা আসহাবুল জান্নাহ, হুম ফীহা খালিদূন: তারাই জান্নাতের সঙ্গী, সেখানেই থাকবে চিরকাল। তাবারীর কাছে 'সঙ্গী' মানে জান্নাতের লোক, তার বাসিন্দা। তিনি দুটো ভয়ের পথ বন্ধ করে দেন। জান্নাত ধ্বংস হবে না, তাই নেয়ামত হারানোর ভয় তাদের নেই। সেখান থেকে তাদের বেরও করা হবে না, তাই আনন্দে কোনো তিক্ততা মিশবে না। সা'দী বলেন, তারা সরবে না, ফুরাবে না, বদলাবেও না। দুনিয়ার সব ভালো জিনিসের সঙ্গে এ দুটি ভয় লেগে থাকে। এখানে একটাও নেই।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes Allah's promise to those who did good. It names no living person, and it licenses nobody to decide who stands outside it. Nor does it speak of faces in this world: the colour of someone's skin, or the grief or tiredness on a face today, is no sign of that person's standing with Allah. Who is among these companions is for Him to declare on that Day.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি সৎকর্মশীলদের জন্য আল্লাহর প্রতিশ্রুতির বর্ণনা। আজ বেঁচে আছে এমন কারও নাম এখানে নেই, আর কে এর বাইরে, তা ঠিক করার অনুমতিও আয়াত কাউকে দেয় না। দুনিয়ার মুখ নিয়েও এখানে কোনো কথা নেই। কারও গায়ের রং, কিংবা আজ কারও মুখে লেগে থাকা দুঃখ বা ক্লান্তি, আল্লাহর কাছে তার মর্যাদার কোনো চিহ্ন নয়। কে এই সঙ্গীদের একজন, সেদিন তা জানাবেন আল্লাহ নিজে।"
+          },
+          {
+            "en": "As-Sa'di's two directions can shape a single day. Take one act of worship and do it well, as someone aware of being seen. Then do one good for a person, with money, effort, a lesson or honest advice, within what you are able, and tell no one. Ask Allah for the best and for the more. Ibn Kathir ends his comment on the verse with that prayer: may Allah make us among them by His favour and His mercy, amin.",
+            "bn": "সা'দীর দেখানো দুই দিক দিয়ে একটা দিন সাজানো যায়। একটা ইবাদত বেছে নিন, আর তা সুন্দর করে করুন, এ কথা মনে রেখে যে আপনাকে দেখা হচ্ছে। তারপর একজন মানুষের জন্য একটা ভালো কাজ করুন, টাকা দিয়ে, খেটে, কিছু শিখিয়ে বা খাঁটি পরামর্শ দিয়ে, সাধ্যে যতটুকু কুলায়। কাউকে জানাবেন না। আল্লাহর কাছে চান সবচেয়ে ভালোটা, চান আরও বেশিটাও। ইবন কাসীর এ আয়াতের আলোচনা শেষ করেন এই দোয়া দিয়ে: আল্লাহ তাঁর অনুগ্রহ ও রহমতে আমাদের তাদের একজন করুন, আমীন।"
+          }
+        ]
+      }
+    ]
+  },
   "10:27": {
     "sections": [
       {
