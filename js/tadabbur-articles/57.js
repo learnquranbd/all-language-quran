@@ -1039,6 +1039,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "57:13": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Same Day, Another Voice",
+          "bn": "একই দিন, অন্য পাশের কণ্ঠ"
+        },
+        "p": [
+          {
+            "en": "Yawma yaqulu al-munafiquna wa al-munafiqatu li-lladhina amanu: the Day the hypocrite men and hypocrite women will say to those who believed. 57:12 has just shown believing men and women with their light running ahead of them. This verse stays on that Day and names a second company, again men and women both, a pairing found also in 9:67, 9:68, 33:73 and 48:6. The Muyassar places the words on the Sirat, the bridge. Here nobody describes the hypocrites. They speak for themselves, and what they say is a request.",
+            "bn": "ইয়াওমা ইয়াকূলুল মুনাফিকূনা ওয়াল মুনাফিকাতু লিল্লাযীনা আমানূ: যেদিন মুনাফিক পুরুষ ও মুনাফিক নারীরা মু'মিনদের বলবে। একটু আগে ৫৭:১২ আয়াতে দেখা গেছে মু'মিন পুরুষ ও নারীদের, তাদের আলো ছুটছে তাদের আগে আগে। এ আয়াতও সেই দিনেরই কথা, তবে দলটা ভিন্ন। এখানেও পুরুষ আর নারী, দুয়েরই নাম আছে। এভাবে জোড়া বেঁধে মুনাফিকদের নাম এসেছে ৯:৬৭, ৯:৬৮, ৩৩:৭৩ ও ৪৮:৬ আয়াতেও। মুয়াসসার বলে, কথাগুলো তারা বলবে সিরাতের উপর, অর্থাৎ সেই সেতুতে। এখানে অন্য কেউ মুনাফিকদের বর্ণনা দিচ্ছে না। কথা বলছে তারা নিজেরাই, আর তাদের কথাটা একটা অনুরোধ।"
+          },
+          {
+            "en": "At-Tabari ties the opening word, the Day, to the end of 57:12: that is the great success, on the Day the hypocrites say this. Al-Qurtubi reads it the same way and records another view, that it restates the Day with which 57:12 began. Ibn Kathir fills in the setting: Allah is telling of the open plains of the Resurrection, with their alarming terrors and mighty quakes, where none will be saved but those who believed in Allah and His Messenger, did what He commanded and left what He forbade.",
+            "bn": "শুরুর 'দিন' শব্দটিকে তাবারী বাঁধেন ৫৭:১২-এর শেষ কথার সঙ্গে: সেটাই মহা সাফল্য, যেদিন মুনাফিকরা এ কথা বলবে। কুরতুবীও এভাবেই পড়েন। সঙ্গে আরেকটি মতও জানান, ৫৭:১২ যে দিনের কথা দিয়ে শুরু হয়েছিল, এখানে সেই দিনটিই আবার বলা হচ্ছে। দৃশ্যের পটভূমি পাওয়া যায় ইবন কাসীরের কাছে। কিয়ামতের খোলা ময়দানে যা ঘটবে, আল্লাহ এখানে তার খবর দিচ্ছেন: অস্থির করে দেওয়া বিভীষিকা, প্রচণ্ড কম্পন। সেদিন মুক্তি পাবে কেবল তারা, যারা আল্লাহ ও তাঁর রাসূলের উপর ঈমান এনেছে, তাঁর আদেশ মেনেছে আর তাঁর নিষেধ থেকে দূরে থেকেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wait, or Give Us Time",
+          "bn": "দাঁড়াও, নাকি সময় দাও"
+        },
+        "p": [
+          {
+            "en": "Their first word has been recited in two ways. At-Tabari reports that most reciters of Madinah and Basra, and some of Kufa, read unzuruna with a joined alif: wait for us. Most of the Kufans read anziruna with a cut alif: give us time. Al-Baghawi and al-Qurtubi name Hamzah among those who read it so. At-Tabari prefers the first: it is how the Arabs are known to ask someone to wait, and delay has no meaning in this place. The same verb in the sense of waiting is discussed at 38:15.",
+            "bn": "তাদের মুখের প্রথম শব্দটি দুইভাবে তিলাওয়াত হয়েছে। তাবারী জানান, মদীনা ও বসরার অধিকাংশ ক্বারী আর কুফার কেউ কেউ পড়েছেন উনযুরূনা, মিলিয়ে পড়া আলিফে। অর্থ, আমাদের জন্য অপেক্ষা করো। কুফার অধিকাংশ ক্বারী পড়েছেন আনযিরূনা, আলাদা করে উচ্চারিত আলিফে। অর্থ, আমাদের সময় দাও। যাঁরা এভাবে পড়েছেন, তাঁদের মধ্যে বাগাভী ও কুরতুবী হামযার নাম নেন। তাবারীর পছন্দ প্রথম পাঠ, কারণ কাউকে অপেক্ষা করতে বলার জন্য আরবদের পরিচিত ভাষা এটাই। আর তাঁর মতে এ জায়গায় দেরি চাওয়ার কোনো অর্থ হয় না। একই ক্রিয়া যেখানে অপেক্ষা অর্থে এসেছে, সে আলোচনা আছে ৩৮:১৫-এর লেখায়।"
+          },
+          {
+            "en": "He also reports that al-Farra' let the second reading carry the first meaning, since the Arabs say anzirni when they want someone to wait a little. The proof is a line of the poet 'Amr ibn Kulthum, who tells his listener not to rush at him but to give him a moment and hear the certain truth. That is a plea to be heard, al-Farra' explains, not to postpone. As-Sa'di takes the word as give us time, so that we may get from your light something to walk by and be saved from the punishment.",
+            "bn": "তাবারী আরও জানান, ফাররার মতে দুটি পাঠের দ্বিতীয়টিতেও প্রথম অর্থটা আসতে পারে, কারণ আরবরা 'আনযিরনী' বলে একটু অপেক্ষা করার কথাও বোঝায়। প্রমাণ কবি আমর ইবন কুলসুমের একটি পঙ্‌ক্তি। কবি সেখানে শ্রোতাকে বলছেন, আমার উপর তাড়াহুড়ো কোরো না, একটু সময় দাও, নিশ্চিত সত্যটা তোমাকে জানাই। ফাররার ব্যাখ্যায় এ হলো কথা শোনার আবদার, কোনো কিছু পিছিয়ে দেওয়ার নয়। সা'দী শব্দটির অর্থ ধরেন সময় দেওয়া: আমাদের একটু সময় দাও, তোমাদের আলো থেকে এতটুকু নিই যা দিয়ে হাঁটতে পারি, যেন আযাব থেকে বাঁচি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Flame From Another's Fire",
+          "bn": "অন্যের আগুন থেকে একটু শিখা"
+        },
+        "p": [
+          {
+            "en": "Naqtabis min nurikum: that we may take some of your light. At-Tabari explains the verb as lighting one's lamp from it, and adds that a qabas is a flame. Al-Qurtubi and al-Baghawi say: that we may get light from yours. A qabas is also what Musa (AS) hoped to bring back from the fire he saw, in 20:10 and 27:7. A fire can light another and lose nothing by it, so the request sounds small: only stand still, and let a flame be taken.",
+            "bn": "নাকতাবিস মিন নূরিকুম: তোমাদের আলো থেকে আমরা একটু নিই। তাবারী ক্রিয়াটির অর্থ করেন, তোমাদের আলো দিয়ে আমাদের বাতি জ্বালাই। সঙ্গে জানিয়ে দেন, কাবাস মানে আগুনের শিখা। কুরতুবী ও বাগাভী বলেন, তোমাদের আলো থেকে আমরাও আলো পাই। মূসা (আঃ) দূরে আগুন দেখে সেখান থেকে যা আনার আশা করেছিলেন, ২০:১০ ও ২৭:৭ আয়াতে তার নামও কাবাস। এক আগুন থেকে আরেক আগুন জ্বালালে প্রথমটার কিছু কমে না। তাই আবদারটা খুব ছোট শোনায়: শুধু একটু দাঁড়াও, একটা শিখা নিতে দাও।"
+          },
+          {
+            "en": "At-Tabari paraphrases the answer: go back the way you came and look for a light for yourselves there, for you have no way to borrow from ours. Al-Baghawi says almost the same. Both he and al-Qurtubi note that the believers' light is given in measure with their deeds, and a deed, unlike a flame, cannot be lent.",
+            "bn": "তাবারীর ভাষ্যে জবাবটা এমন: যেদিক থেকে এসেছ সেদিকে ফিরে গিয়ে নিজেদের জন্য আলো খোঁজো, আমাদের আলো থেকে নেওয়ার কোনো পথ তোমাদের নেই। বাগাভীও প্রায় একই কথা বলেন। তিনি ও কুরতুবী দুজনেই বলেন, মু'মিনদের এ আলো দেওয়া হয় তাদের আমলের পরিমাণে। আর আমল তো আগুনের শিখা নয় যে কাউকে ধার দেওয়া যাবে।"
+          },
+          {
+            "en": "Ibn Kathir brings a funeral address that uses another picture. At a burial by the gate of Damascus, Abu Umamah al-Bahili (RA) told the people that they were living where shares of good and bad deeds are taken, that they would soon move to the grave, and from there to the stations of the Resurrection, where a thick darkness covers people before light is divided. The disbeliever and the hypocrite, he said, get no light from the believer's, as a blind man gets none from another's sight. The words are his own, reported through Ibn Abi Hatim.",
+            "bn": "একই কথা আরেক ছবিতে আসে জানাযার একটি ভাষণে, ইবন কাসীর সেটি এনেছেন। দামেশকের ফটকের কাছে এক দাফনের সময় আবু উমামা আল-বাহিলী (রাঃ) মানুষকে বললেন, তোমরা এখন এমন ঘরে আছ, যেখানে নেকি আর গুনাহ যার যার ভাগে জমা হচ্ছে। শিগগিরই এখান থেকে যাবে কবরে, সেখান থেকে কিয়ামতের নানা অবস্থানে। সেখানে ঘন অন্ধকার মানুষকে ঢেকে ফেলবে, তারপর আলো বণ্টন হবে। তিনি বললেন, কাফির আর মুনাফিক মু'মিনের আলোয় কিছু দেখতে পাবে না, যেমন অন্ধ মানুষ অন্যের চোখ দিয়ে দেখতে পায় না। কথাগুলো তাঁর নিজের, ইবন আবী হাতিমের সূত্রে বর্ণিত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Had They Held Any Light?",
+          "bn": "তাদের হাতে কি আলো ছিল?"
+        },
+        "p": [
+          {
+            "en": "Did these people have a light of their own and lose it, or never have any? The commentators keep both answers. Abu Umamah, in that address, says the believer is given a light, while the disbeliever and the hypocrite are left and given nothing. Al-Baghawi and al-Qurtubi also bring al-Kalbi's view: the hypocrites walk by the light of the believers and are given none themselves. In al-Baghawi's version, they call out when the believers have gone ahead and left them in the dark.",
+            "bn": "এই মানুষগুলোর কি নিজের আলো ছিল, পরে হারিয়েছে? নাকি কখনো পায়ইনি? তাফসীরকারেরা দুটো উত্তরই রেখে দিয়েছেন। ওই ভাষণে আবু উমামা বলেন, মু'মিনকে আলো দেওয়া হবে, আর কাফির ও মুনাফিককে ছেড়ে দেওয়া হবে, তারা কিছুই পাবে না। বাগাভী ও কুরতুবী কালবীর মতও আনেন: মুনাফিকরা চলবে মু'মিনদের আলোয়, নিজেরা কোনো আলো পাবে না। বাগাভীর বর্ণনায়, মু'মিনরা যখন এগিয়ে যাবে আর তারা অন্ধকারে পড়ে থাকবে, তখনই তারা ডাক দেবে।"
+          },
+          {
+            "en": "The other answer is that they were given a light and it was put out. Al-Qurtubi reports from Ibn 'Abbas (RA) that they receive it because they were among the people of the call, unlike the disbeliever, and that the hypocrite is then stripped of it for his hypocrisy. In the abridged English Ibn Kathir, Mujahid says the hypocrites' light goes out when they reach the wall, and ad-Dahhak says at the Sirat. Al-Baghawi and al-Qurtubi connect this with 4:142, which has its own reflection with 4:143.",
+            "bn": "অন্য উত্তরটি হলো, আলো তারা পেয়েছিল, পরে নিভিয়ে দেওয়া হয়েছে। কুরতুবী ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, তারা আলো পাবে কারণ তারাও দাওয়াতের অন্তর্ভুক্ত লোক ছিল, কাফিরের মতো নয়। তারপর নিফাকের কারণে মুনাফিকের কাছ থেকে আলোটা কেড়ে নেওয়া হবে। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে মুজাহিদ বলেন, মুনাফিকদের আলো নিভবে প্রাচীরের কাছে পৌঁছালে। দাহহাক বলেন, সিরাতের কাছে। বাগাভী ও কুরতুবী একে মেলান ৪:১৪২ আয়াতের সঙ্গে। সে আয়াতের আলোচনা আছে ৪:১৪২ ও ৪:১৪৩-এর লেখায়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an sets the two side by side without choosing, and so does this reflection. A narration in Sahih Muslim (191), with Jabir (RA) speaking, also has the hypocrites given a light that is then put out. It is not attached to this verse, and its wording is in the reflection on 57:12. On either answer, the people in this verse stand in the dark, and the light they see belongs to others.",
+            "bn": "মাআরিফুল কুরআন দুটি মত পাশাপাশি রাখে, কোনোটিকে বেছে নেয় না। এখানেও সেভাবেই রাখা হলো। সহীহ মুসলিমের একটি বর্ণনাতেও (১৯১) মুনাফিকরা আলো পায়, পরে তা নিভে যায়। সেখানে বক্তা জাবির (রাঃ), আর বর্ণনাটি এ আয়াতের সঙ্গে যুক্ত নয়। তার ভাষ্য আছে ৫৭:১২-এর লেখায়। যে উত্তরই ধরা হোক, এ আয়াতের মানুষগুলো দাঁড়িয়ে আছে অন্ধকারে, আর যে আলো তারা দেখছে তা অন্যের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Go Back, but to Where?",
+          "bn": "ফিরে যাও, কিন্তু কোথায়?"
+        },
+        "p": [
+          {
+            "en": "Qila irji'u wara'akum fa-ltamisu nura: it will be said, go back behind you and look for a light. The verse does not say who speaks. Al-Baghawi names both sides: Ibn 'Abbas said the believers say it, and Qatada said the angels do. Al-Qurtubi gives the angels first and the believers second. The Muyassar chooses the angels, speaking in mockery. Ma'arif al-Qur'an leaves it open. At-Tabari's own wording names no speaker, though it ends with the words our light, and the report he brings from Ibn 'Abbas gives the reply to the believers.",
+            "bn": "কীলারজিঊ ওয়ারাআকুম ফালতামিসূ নূরা: বলা হবে, তোমরা পেছনে ফিরে যাও, সেখানে আলো খোঁজো। কে বলবে, আয়াত তা জানায় না। বাগাভী দুই পক্ষের নামই দেন: ইবন আব্বাস বলেছেন, কথাটা বলবে মু'মিনরা। কাতাদা বলেছেন, ফেরেশতারা। কুরতুবী আগে রাখেন ফেরেশতাদের, পরে মু'মিনদের। মুয়াসসারের মতে বলবে ফেরেশতারা, উপহাসের সুরে। মাআরিফুল কুরআন দুটোই খোলা রাখে। তাবারী নিজের ভাষ্যে বক্তার নাম নেন না, যদিও তার শেষে আছে 'আমাদের আলো' কথাটি। আর তিনি ইবন আব্বাসের যে বর্ণনা আনেন, তাতে জবাবটা দেয় মু'মিনরাই।"
+          },
+          {
+            "en": "Nor do they agree on what lies behind. In Ibn 'Abbas's account, carried by at-Tabari and Ibn Kathir, the believers mean the darkness the hypocrites came from: go back there and look for light. Another answer is the place where the light was shared out. Al-Qurtubi has the believers say, go back to where we took the light. Abu Umamah says they do go back, find nothing, and turn round to find the wall already standing. Al-Qurtubi records a third view, in which behind you is the world: why did you not seek light there by believing?",
+            "bn": "'পেছনে' বলতে কোন জায়গা, তা নিয়েও মত এক নয়। তাবারী ও ইবন কাসীর ইবন আব্বাসের যে বর্ণনা আনেন, তাতে মু'মিনরা বোঝায় সেই অন্ধকার, যেখান থেকে মুনাফিকরা এসেছে: ওখানেই ফিরে গিয়ে আলো খোঁজো। আরেক মতে জায়গাটা হলো যেখানে আলো বণ্টন হয়েছিল। কুরতুবীর ভাষ্যে মু'মিনরা বলে, আমরা যেখান থেকে আলো নিয়েছি, সেখানে যাও। আবু উমামা বলেন, তারা সত্যিই ফিরে যাবে, কিছু পাবে না, আর ঘুরে এসে দেখবে প্রাচীর দাঁড়িয়ে গেছে। কুরতুবী তৃতীয় একটি মতও আনেন, যেখানে পেছন মানে দুনিয়া: ঈমান এনে সেখানেই আলো খুঁজলে না কেন?"
+          },
+          {
+            "en": "As-Sa'di hears no real direction in the words. They mean, he explains, do it if it can be done, when it cannot be done at all. On his reading the sentence closes the request rather than answering it. Yet the third view above leaves something for whoever hears the verse today. For the people in the scene, the place where light could be sought is behind them. For the reader it is still underfoot.",
+            "bn": "সা'দী কথাটার মধ্যে সত্যিকারের কোনো পথনির্দেশ দেখেন না। তাঁর ব্যাখ্যায় এর মানে, সম্ভব হলে করো, অথচ তা কোনোভাবেই সম্ভব নয়। তাঁর পাঠে বাক্যটা আবদারের জবাব দেয় না, আবদারের ইতি টানে। তবু উপরের তৃতীয় মতটি আজকের শ্রোতার জন্য কিছু রেখে যায়। ওই দৃশ্যের মানুষদের জন্য আলো খোঁজার জায়গাটা পেছনে পড়ে গেছে। পাঠকের জন্য তা এখনো পায়ের নিচে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Wall Set Up That Day",
+          "bn": "সেদিন দাঁড় করানো প্রাচীর"
+        },
+        "p": [
+          {
+            "en": "Fa-duriba baynahum bi-sur: then a wall is set up between them. At-Tabari names the One who does it, Allah, and calls it a barrier between the people of Paradise and the people of the Fire. As-Sa'di describes its strength: a wall that cannot be breached, a firm fortress. Al-Qurtubi passes on al-Kisa'i's note that the letter ba' before the noun is only a connector, so the sense is simply a wall. The noun sur, meaning a wall, occurs nowhere else in the Qur'an.",
+            "bn": "ফাদুরিবা বাইনাহুম বিসূর: তারপর তাদের মাঝে একটি প্রাচীর দাঁড় করানো হবে। কাজটা কার, তাবারী তা বলে দেন: আল্লাহর। তাঁর ভাষায় এটি জান্নাতবাসী আর জাহান্নামবাসীর মাঝখানের আড়াল। সা'দী বলেন এর দৃঢ়তার কথা: দুর্ভেদ্য দেয়াল, মজবুত দুর্গ। কুরতুবী কিসাঈর একটি মন্তব্য আনেন, বিশেষ্যের আগের 'বা' হরফটি কেবল সংযোগের জন্য, অর্থ দাঁড়ায় শুধু 'একটি প্রাচীর'। প্রাচীর অর্থে 'সূর' শব্দটি কুরআনে আর কোথাও আসেনি।"
+          },
+          {
+            "en": "Which wall is it? Qatada and al-Hasan say it stands between Paradise and the Fire. Mujahid likens it to the barrier in Surah al-A'raf, and Ibn Zayd says it is that very barrier, named in 7:46, which has its own reflection. Ibn Kathir calls this the correct view, and describes a wall set up on the Day of Resurrection to keep the believers apart from the hypocrites. Ma'arif al-Qur'an also records commentators who take it as some other wall.",
+            "bn": "কোন প্রাচীর এটি? কাতাদা ও হাসান বলেন, জান্নাত আর জাহান্নামের মাঝখানের দেয়াল। মুজাহিদ একে তুলনা করেন সূরা আ'রাফের আড়ালের সঙ্গে, আর ইবন যায়দ বলেন এটি সেই আড়ালই, ৭:৪৬ আয়াতে যার কথা আছে, আর সে আয়াতের আলাদা লেখাও আছে। ইবন কাসীর এ মতকেই সঠিক বলেন। তাঁর বর্ণনায় এটি এমন এক প্রাচীর, যা কিয়ামতের দিন দাঁড় করানো হবে মু'মিন আর মুনাফিকদের আলাদা করতে। মাআরিফুল কুরআন এমন তাফসীরকারদের কথাও জানায়, যাঁদের মতে এটি অন্য কোনো প্রাচীর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Door, Two Faces",
+          "bn": "এক দরজার দুই পিঠ"
+        },
+        "p": [
+          {
+            "en": "Lahu babun batinuhu fihi ar-rahmatu wa zahiruhu min qibalihi al-'adhab: it has a door, with mercy inside it, and on its outer side the punishment. In at-Tabari, Ibn Zayd explains the mercy as Paradise and what is in it, and Qatada explains the punishment as the Fire. As-Sa'di and the Muyassar tell the two sides apart by who stands there: believers by the inner, hypocrites by the outer. Al-Qurtubi adds, under the words it has been said, that the mercy is the believers' light and the punishment is the hypocrites' darkness.",
+            "bn": "লাহূ বাবুন বাতিনুহূ ফীহির রাহমাতু ওয়া যাহিরুহূ মিন কিবালিহিল আযাব: তাতে থাকবে একটি দরজা, তার ভেতর দিকে রহমত, আর বাইরের দিকে আযাব। তাবারীর বর্ণনায় ইবন যায়দ রহমতের ব্যাখ্যা করেন জান্নাত আর তার ভেতরের সবকিছু দিয়ে, আর কাতাদা বলেন আযাব মানে আগুন। সা'দী ও মুয়াসসার দুই দিক চেনান কে কোথায় দাঁড়িয়ে তা দিয়ে: ভেতরের দিকটা মু'মিনদের পাশে, বাইরেরটা মুনাফিকদের। কুরতুবী 'বলা হয়েছে' কথাটি দিয়ে আরেকটি মত আনেন: রহমত হলো মু'মিনদের আলো, আর আযাব হলো মুনাফিকদের অন্ধকার।"
+          },
+          {
+            "en": "Why does a wall that separates have a door? Ma'arif al-Qur'an gives two possibilities. It may be where the two groups speak to each other, and 57:14 does begin with a call. Or all the believers pass through it and it is then sealed for good. Ibn Kathir describes the second: the believers enter by its door, and when the last of them is in, it is shut. The hypocrites stay behind it in bewilderment, darkness and punishment, he says, as they had been in this world in disbelief, ignorance, doubt and bewilderment. In his telling, the dark outside did not begin that Day.",
+            "bn": "আলাদা করার প্রাচীরে দরজা কেন? মাআরিফুল কুরআন দুটি সম্ভাবনার কথা বলে। হয়তো এখান দিয়েই দুই দল পরস্পরের সঙ্গে কথা বলবে, আর ৫৭:১৪ তো শুরুই হয় ডাক দিয়ে। অথবা সব মু'মিন এ দরজা দিয়ে ঢুকবে, তারপর তা চিরতরে বন্ধ হয়ে যাবে। ইবন কাসীরের বর্ণনা দ্বিতীয়টির: মু'মিনরা দরজা দিয়ে প্রবেশ করবে, সবার ঢোকা শেষ হলে দরজা বন্ধ হবে। মুনাফিকরা তার পেছনে পড়ে থাকবে দিশাহারা অবস্থায়, অন্ধকারে আর আযাবে, যেমন দুনিয়ায় তারা ছিল কুফর, অজ্ঞতা, সন্দেহ আর দিশাহারা অবস্থায়। তাঁর বর্ণনায় বাইরের অন্ধকারটা সেদিন শুরু হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seeking a Light of My Own",
+          "bn": "নিজের আলো নিজে খোঁজা"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a sound hadith to this verse, or an occasion of revelation. This needs saying plainly. The scene is Allah's judgement, on hearts that He knows, on a Day that has not yet come. It names no living person. It gives no one the right to call any living person or any group hypocrites, whatever they do, neglect or are suspected of hiding. Whoever uses it to sort people onto two sides of a wall takes up a judgement that was never theirs.",
+            "bn": "এখানে দেখা তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে কোনো সহীহ হাদিস বা নাযিলের বিশেষ কোনো উপলক্ষ যুক্ত করে না। একটা কথা সোজাসুজি বলা দরকার। এ দৃশ্য আল্লাহর ফয়সালার, যে অন্তরের খবর তিনি জানেন তার উপর, এমন এক দিনে যা এখনো আসেনি। এতে জীবিত কোনো মানুষের নাম নেই। কেউ যা-ই করুক, যা-ই ছেড়ে দিক, বা মনে যা-ই লুকিয়ে রেখেছে বলে সন্দেহ হোক, জীবিত কোনো মানুষ বা কোনো দলকে মুনাফিক বলার অধিকার এ আয়াত কাউকে দেয় না। যে কেউ এটি দিয়ে মানুষকে প্রাচীরের দুই পাশে ভাগ করতে বসে, সে এমন ফয়সালা হাতে তুলে নেয় যা কখনোই তার ছিল না।"
+          },
+          {
+            "en": "Kept within that limit, the plea is very human. Everyone has leaned on someone else's light: a mother's prayers, a teacher's learning, a family's good name, the company of people who pray. The verse does not blame such company. It shows what company alone cannot do. In Ibn 'Abbas's account, company is exactly what the callers plead: we were with you in the world. Nearness to believers did not leave them with a light of their own.",
+            "bn": "এই সীমার ভেতরে রাখলে আবদারটা খুব চেনা লাগে। আমরা সবাই কারও না কারও আলোয় ভর দিয়ে চলেছি: মায়ের দোয়া, শিক্ষকের ইলম, পরিবারের সুনাম, নামাজি মানুষের সঙ্গ। আয়াতটি এমন সঙ্গের দোষ ধরে না। শুধু সঙ্গ দিয়ে কী হয় না, সেটাই দেখায়। ইবন আব্বাসের বর্ণনায় যারা ডাকছে, তাদের দোহাই এই সঙ্গটাই: দুনিয়ায় তো আমরা তোমাদের সঙ্গেই ছিলাম। মু'মিনদের কাছে থেকেও শেষে তাদের হাতে নিজের কোনো আলো থাকল না।"
+          },
+          {
+            "en": "So the question comes back to my own lamp. What is left of my faith when no one is near whose faith carries mine? Is there a prayer, a gift or a repentance known only to Allah and me? The surah says where light is found: 57:9 speaks of clear verses sent down to bring people out of darknesses into the light, and 57:28 promises a light to walk by to those who are mindful of Allah and believe in His Messenger. In this scene, go back and seek a light is said too late. Heard today, it can still be obeyed.",
+            "bn": "প্রশ্নটা তাই ফিরে আসে আমার নিজের বাতির কাছে। যাঁর ঈমান আমাকে টেনে নিয়ে চলে, তিনি কাছে না থাকলে আমার ঈমানের কতটুকু থাকে? এমন কোনো নামাজ, দান বা তওবা কি আছে, যার কথা জানেন শুধু আল্লাহ, আর জানি আমি? আলো কোথায় মেলে, সূরাটি তা বলে দেয়। ৫৭:৯ বলে স্পষ্ট আয়াত নাযিলের কথা, যা মানুষকে অন্ধকার থেকে আলোয় বের করে আনে। যারা আল্লাহকে ভয় করে আর তাঁর রাসূলের উপর ঈমান রাখে, ৫৭:২৮ তাদের প্রতিশ্রুতি দেয় এমন আলোর, যা নিয়ে তারা হাঁটবে। এ দৃশ্যে 'ফিরে যাও, আলো খোঁজো' কথাটা বলা হয় বড় দেরিতে। আজ শুনলে তা এখনো মানা যায়।"
+          }
+        ]
+      }
+    ]
+  },
   "57:15": {
     "sections": [
       {

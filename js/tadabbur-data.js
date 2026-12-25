@@ -64153,6 +64153,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Answer Allah's call and speak His praise now, by choice; a Day is coming when everyone will answer, and the life behind them will seem only a little while.",
     "lessonBn": "আল্লাহর ডাকে এখনই নিজের ইচ্ছায় সাড়া দিন, এখনই তাঁর প্রশংসা করুন। এমন দিন আসছে যেদিন সবাই সাড়া দেবে, আর পেছনে ফেলে আসা জীবনকে মনে হবে অল্প একটু সময়।"
+  },
+  "57:13": {
+    "reflectionEn": "On a Day of darkness, some people see others moving ahead with light, and they call out: wait for us, let us take some of yours. It sounds like a small thing to ask. One flame can light another and lose nothing. But that light does not pass from hand to hand, and the answer sends them back to look for their own. Then a wall stands between the two groups, with a door, mercy on one side and punishment on the other. Allah alone knows whose hearts are meant, so this verse is not for searching other people's faces. It is for me. How much of my faith is borrowed from the people around me, and what have I lit myself?",
+    "reflectionBn": "সেদিন চারদিকে অন্ধকার। কিছু মানুষ দেখছে, অন্যরা আলো নিয়ে এগিয়ে যাচ্ছে। পেছন থেকে তারা ডাকে: একটু দাঁড়াও, তোমাদের আলো থেকে আমরাও একটু নিই। শুনতে খুব সামান্য আবদার। এক শিখা থেকে আরেক শিখা জ্বালালে প্রথমটার তো কিছু কমে না। কিন্তু ওই আলো হাতে হাতে দেওয়া যায় না। জবাব আসে, পেছনে ফিরে নিজেদের আলো নিজেরাই খোঁজো। তারপর দুই দলের মাঝে দাঁড়িয়ে যায় এক প্রাচীর, তাতে একটি দরজা। একদিকে রহমত, অন্যদিকে আযাব। কাদের অন্তরের কথা বলা হচ্ছে, তা জানেন শুধু আল্লাহ। তাই এ আয়াত হাতে নিয়ে অন্যের চেহারা খুঁজে দেখার কিছু নেই। কথাটা আমার জন্য। আমার ঈমানের কতটুকু আশপাশের মানুষের কাছ থেকে ধার করা, আর কতটুকু আমি নিজে জ্বালিয়েছি?",
+    "pointsEn": [
+      "If the people whose faith I lean on were not beside me, what would be left of my prayer?",
+      "Which part of my religion do I keep because others expect it, and which part is between me and Allah alone?",
+      "What have I been putting off because I assume I can always go back for it later?",
+      "When I read verses about hypocrites, do I look into my own heart, or start guessing at someone else's?",
+      "What small deed could I begin this week that no one but Allah will know about?"
+    ],
+    "pointsBn": [
+      "যাঁদের ঈমানের উপর আমি ভর দিয়ে চলি, তাঁরা পাশে না থাকলে আমার নামাজের কতটুকু টিকবে?",
+      "আমার দ্বীনের কোন অংশটা আমি ধরে রেখেছি লোকে আশা করে বলে, আর কোন অংশটা শুধু আমার আর আল্লাহর মাঝে?",
+      "পরে ফিরে গিয়ে করে নেওয়া যাবে ভেবে আমি কোন কাজটা ফেলে রেখেছি?",
+      "মুনাফিকদের নিয়ে আয়াত পড়ে আমি কি নিজের অন্তরের দিকে তাকাই, নাকি অন্যের অন্তর আন্দাজ করতে বসি?",
+      "এ সপ্তাহে কোন ছোট আমলটা শুরু করতে পারি, যার কথা আল্লাহ ছাড়া কেউ জানবে না?"
+    ],
+    "lessonEn": "Stop living on other people's faith and seek a light of your own from Allah today, while it is still possible to go back for it.",
+    "lessonBn": "অন্যের ঈমানের ভরসায় দিন কাটানো ছেড়ে আজই আল্লাহর কাছে নিজের আলো খুঁজুন, যতক্ষণ ফিরে গিয়ে খোঁজার সুযোগ আছে।"
   }
 };
 
