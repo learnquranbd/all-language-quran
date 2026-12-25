@@ -5639,6 +5639,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "43:67": {
+    "sections": [
+      {
+        "h": {
+          "en": "Friends on Opposite Sides",
+          "bn": "বন্ধু যখন মুখোমুখি"
+        },
+        "p": [
+          {
+            "en": "Al-akhilla'u yawma'idhin ba'duhum li-ba'din 'aduwwun illa l-muttaqin: close friends, on that Day, will be enemies to each other, except the God-fearing. The verse is seven words in Arabic. It names the friends first and the Day second. Al-Qurtubi says which Day is meant: the Day of Resurrection. The verse just before asked whether people are waiting for anything but the Hour (43:66). This verse tells what that Day will do between people who were close.",
+            "bn": "আল-আখিল্লাউ ইয়াওমাইযিন বা'দুহুম লিবা'দিন আদুওউন ইল্লাল মুত্তাকীন: সেদিন অন্তরঙ্গ বন্ধুরা হবে একে অপরের শত্রু, মুত্তাকীরা ছাড়া। আরবিতে সাতটি শব্দ। আগে আসে বন্ধুদের কথা, তারপর সেই দিনের কথা। কোন দিন, কুরতুবী তা বলে দেন: কিয়ামতের দিন। ঠিক আগের আয়াতে প্রশ্ন ছিল, মানুষ কি শুধু কিয়ামতেরই অপেক্ষায় আছে (৪৩:৬৬)? যারা একদিন খুব কাছের ছিল, সেদিন তাদের মধ্যে কী ঘটবে, এ আয়াত সেটাই জানায়।"
+          },
+          {
+            "en": "The word for enemy, 'aduww, stands in the singular, and al-Qurtubi glosses it with the plural, a'da', enemies. So the hostility is not with a stranger or an old rival. It runs between the very people who were close. Then comes the exception, and the verses after it follow those excepted: 43:68 has the call made to them, and 43:70 their entry into the Garden. This reflection stays with the friends themselves.",
+            "bn": "শত্রু বোঝাতে আয়াতে এসেছে আদুওউন, শব্দটি একবচন। কুরতুবী এর অর্থ করেন বহুবচনে, আ'দা, অর্থাৎ শত্রুরা। শত্রুতাটা তাহলে কোনো অচেনা লোক বা পুরোনো প্রতিপক্ষের সঙ্গে নয়, খোদ কাছের মানুষদের মধ্যেই। এরপর আসে ব্যতিক্রম, আর পরের আয়াতগুলো চলে সেই ব্যতিক্রমী মানুষদের নিয়ে: ৪৩:৬৮ আয়াতে তাদের ডাকা হয়, ৪৩:৭০ আয়াতে তারা জান্নাতে ঢোকে। এ লেখা থাকবে বন্ধুদের নিয়েই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Wide the Warning Reaches",
+          "bn": "সতর্কতার সীমা কতটা চওড়া"
+        },
+        "p": [
+          {
+            "en": "The commentators agree that friendships will turn, but they do not all draw the circle in the same place. At-Tabari speaks of those who befriended one another in the world upon acts of disobedience to Allah. Al-Baghawi and the Muyassar say the same in fewer words, and at-Tabari reports it from Mujahid: every friendship upon disobedience to Allah in this world, its people will be at enmity. As-Sa'di names what the friends shared: disbelief, denial and disobedience to Allah.",
+            "bn": "বন্ধুত্ব যে বদলে যাবে, তাতে তাফসীরকারেরা একমত। তবে কোন কোন বন্ধুত্ব, সেই সীমা সবাই এক জায়গায় টানেন না। তাবারী বলেন তাদের কথা, যারা দুনিয়ায় আল্লাহর নাফরমানির উপর বন্ধুত্ব গড়েছিল। বাগাভী আর মুয়াসসার আরও অল্প কথায় একই অর্থ দেয়। তাবারী মুজাহিদ থেকেও এটি বর্ণনা করেন: দুনিয়ায় আল্লাহর নাফরমানির উপর গড়া প্রতিটি বন্ধুত্বের লোকেরা পরস্পরের শত্রু হবে। বন্ধুরা কিসে এক ছিল, সা'দী তা নাম ধরে বলেন: কুফর, সত্যকে মিথ্যা বলা আর আল্লাহর নাফরমানি।"
+          },
+          {
+            "en": "Ibn Kathir draws it wider: every friendship and companionship that was for other than Allah turns into enmity on the Day of Resurrection. At-Tabari also carries a broad wording from Ibn 'Abbas (RA): every friendship is enmity, except the friendship of the God-fearing. Ibn Kathir gives a sentence much like it from Ibn 'Abbas, Mujahid and Qatadah together, so Mujahid's name stands beside both the narrower wording and the wider one.",
+            "bn": "ইবন কাসীর সীমাটা আরও চওড়া করেন: আল্লাহ ছাড়া অন্য কিছুর জন্য যত বন্ধুত্ব আর সাহচর্য, কিয়ামতের দিন সব শত্রুতায় বদলে যাবে। তাবারী ইবন আব্বাস (রাঃ) থেকেও ব্যাপক একটি কথা আনেন: মুত্তাকীদের বন্ধুত্ব ছাড়া প্রতিটি বন্ধুত্বই শত্রুতা। ইবন কাসীর প্রায় একই বাক্য আনেন ইবন আব্বাস, মুজাহিদ আর কাতাদার নামে একসঙ্গে। ফলে সংকীর্ণ আর ব্যাপক, দুই রকম কথার পাশেই মুজাহিদের নাম পাওয়া যায়।"
+          },
+          {
+            "en": "On the first wording, the verse is about friends who helped each other into wrong. On the second, it asks what a friendship was for, even where no particular wrong is named. None of the commentaries read here sets the two against each other, and this reflection does not choose between them. On both, the test is not how fond two people were of each other, but what their fondness rested on.",
+            "bn": "প্রথম কথা ধরলে আয়াতটি সেই বন্ধুদের নিয়ে, যারা একে অপরকে গুনাহে সাহায্য করেছিল। দ্বিতীয় কথা ধরলে প্রশ্নটা হয়, বন্ধুত্বটা ছিল কিসের জন্য, নির্দিষ্ট কোনো গুনাহের কথা না উঠলেও। এখানে পড়া কোনো তাফসীর এ দুটিকে মুখোমুখি দাঁড় করায় না, আর এ লেখাও কোনোটি বেছে নিচ্ছে না। দুই ক্ষেত্রেই যাচাই হয় একটা জিনিস: দুজনের টান কত গভীর ছিল তা নয়, টানটা কিসের উপর দাঁড়িয়ে ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From Closeness to Disowning",
+          "bn": "অন্তরঙ্গতা থেকে দায় অস্বীকার"
+        },
+        "p": [
+          {
+            "en": "What does this enmity look like? At-Tabari and the Muyassar use the same verb, yatabarra'u: they will disown one another, each declaring himself clear of the other. Al-Qurtubi says they will show each other enmity and curse each other. Ibn Kathir sets beside the verse the words of Ibrahim (AS) to his people in 29:25, that on the Day of Resurrection they will deny one another and curse one another. That scene has its own reflection.",
+            "bn": "সে শত্রুতা দেখতে কেমন? তাবারী আর মুয়াসসার একই ক্রিয়া ব্যবহার করে, ইয়াতাবাররাউ: তারা একে অপরের দায় অস্বীকার করবে, প্রত্যেকে বলবে ওর সঙ্গে আমার কোনো সম্পর্ক নেই। কুরতুবী বলেন, তারা পরস্পরের সঙ্গে শত্রুতা করবে, একে অপরকে লানত করবে। ইবন কাসীর আয়াতটির পাশে রাখেন ২৯:২৫ আয়াতে নিজের কওমকে বলা ইবরাহীম (আঃ)-এর কথা: কিয়ামতের দিন তোমরা একে অপরকে অস্বীকার করবে, একে অপরকে লানত করবে। সেই দৃশ্যের আলোচনা আছে তার নিজের জায়গায়।"
+          },
+          {
+            "en": "As-Sa'di gives the reason in one line: their friendship and love in the world were for other than Allah, so on the Day of Resurrection they turned into enmity. His verb is inqalabat, and Ibn Kathir uses another form of the same verb, tanqalibu, it turns over. Put that way, the enmity is not a new quarrel that breaks out between them. It is the old friendship itself, turned over, with its underside now showing.",
+            "bn": "কারণটা সা'দী এক কথায় বলেন: দুনিয়ায় তাদের বন্ধুত্ব আর ভালোবাসা ছিল আল্লাহ ছাড়া অন্য কিছুর জন্য, তাই কিয়ামতের দিন তা উল্টে শত্রুতা হয়ে গেল। তাঁর ক্রিয়াটি ইনকালাবাত। ইবন কাসীরও একই ক্রিয়ার আরেক রূপ আনেন, তানকালিবু, উল্টে যায়। এভাবে দেখলে শত্রুতাটা দুজনের মধ্যে নতুন করে বাধা কোনো ঝগড়া নয়। সেই পুরোনো বন্ধুত্বই উল্টে গেছে, আর তার যে পিঠ এত দিন চোখে পড়েনি, এখন সেটাই সামনে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an brings this down to daily life. The friendly ties people take such pride in, it says, and for which they do not even care about what is permitted and what is forbidden, will be of no use on that Day; they will turn into enmity. Examples are easy to supply: a lie told to cover for a friend, a prayer let go so as not to look odd in company.",
+            "bn": "মাআরিফুল কুরআন কথাটা নামিয়ে আনে রোজকার জীবনে। যে বন্ধুত্ব নিয়ে মানুষের এত গর্ব, যার খাতিরে হালাল-হারামেরও পরোয়া থাকে না, সেদিন তা কোনো কাজেই আসবে না, উল্টো শত্রুতা হয়ে যাবে। উদাহরণ খুঁজতে দূরে যেতে হয় না। বন্ধুকে বাঁচাতে বলা একটা মিথ্যা, কিংবা আড্ডায় বেমানান লাগবে ভেবে ছেড়ে দেওয়া এক ওয়াক্ত নামাজ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Khalil and Its Family of Words",
+          "bn": "খলীল শব্দের পরিবার"
+        },
+        "p": [
+          {
+            "en": "Akhilla' is the plural of khalil, a close friend. In the Qur'an, words for friend and friendship from the letters kh-l-l come in six verses, and the plural akhilla' only here. The reflection on 4:125 looks at khalil itself, where Allah took Ibrahim (AS) as a khalil; the reflection on 2:254 looks at khulla, friendship. What follows is this article's own reading of the six together; the commentaries read here do not set them side by side.",
+            "bn": "আখিল্লা হলো খলীলের বহুবচন, অর্থ অন্তরঙ্গ বন্ধু। কুরআনে খ-ল-ল থেকে আসা বন্ধু ও বন্ধুত্বের শব্দ পাওয়া যায় ছয়টি আয়াতে, আর আখিল্লা বহুবচনটি শুধু এখানেই। ৪:১২৫ আয়াতের আলোচনায় আছে খলীল শব্দটি, সেখানে আল্লাহ ইবরাহীম (আঃ)-কে খলীল হিসেবে গ্রহণ করেছেন। ২:২৫৪ আয়াতের আলোচনায় আছে খুল্লাহ, অর্থাৎ বন্ধুত্ব। ছয়টি আয়াত পাশাপাশি রেখে এরপর যা বলা হচ্ছে, তা এ লেখার নিজের পাঠ। এখানে পড়া তাফসীরগুলো এভাবে সাজায় না।"
+          },
+          {
+            "en": "The verses 2:254 and 14:31 tell believers to spend before a Day comes with no trade in it and no friendship. In 25:28 a man wishes he had never taken so-and-so as a close friend. In 17:73 a close friendship is on offer to the Prophet ﷺ, but only at the price of changing what was revealed. Our verse alone speaks of friends in the plural, and it alone adds an exception. So friendship as such is not condemned here. One kind of it is named as lasting.",
+            "bn": "২:২৫৪ আর ১৪:৩১ আয়াত মুমিনদের খরচ করতে বলে সেই দিন আসার আগে, যেদিন বেচাকেনা থাকবে না, বন্ধুত্বও না। ২৫:২৮ আয়াতে একজন আফসোস করে, অমুককে যদি বন্ধু না বানাতাম! ১৭:৭৩ আয়াতে নবী ﷺ-এর সামনে অন্তরঙ্গ বন্ধুত্বের হাত বাড়ানো হয়, তবে শর্ত একটাই, ওহী বদলে দিতে হবে। বন্ধুদের কথা বহুবচনে বলে শুধু আমাদের আয়াত, আর ব্যতিক্রমও জুড়ে দেয় শুধু এটিই। বন্ধুত্ব জিনিসটাকে তাহলে এখানে মন্দ বলা হচ্ছে না। বরং এক ধরনের বন্ধুত্বকে আলাদা করে টেকসই বলা হচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lasting Because He Lasts",
+          "bn": "তিনি চিরস্থায়ী, তাই এ বন্ধনও"
+        },
+        "p": [
+          {
+            "en": "The exception names people: illa l-muttaqin, except the God-fearing. As-Sa'di keeps it on the people and says what they guarded against: shirk, which is worshipping others beside Allah, and sins. Others carry it over to the friendship. At-Tabari: except those who befriended one another in the world upon fear of Allah. Al-Baghawi: except those who love each other for Allah, upon obedience to Allah. The two meet in one picture, of people whose fear of Allah has shaped the bond between them.",
+            "bn": "ব্যতিক্রমটা মানুষের নামে: ইল্লাল মুত্তাকীন, মুত্তাকীরা ছাড়া। সা'দী কথাটা মানুষের উপরই রাখেন, আর জানান তারা কী থেকে বেঁচে চলত: শিরক, মানে আল্লাহর সঙ্গে অন্য কারও ইবাদত, আর গুনাহ। অন্যরা কথাটা নিয়ে যান বন্ধুত্বের দিকে। তাবারী বলেন, তারা ছাড়া, যারা দুনিয়ায় আল্লাহর তাকওয়ার উপর বন্ধুত্ব গড়েছিল। বাগাভী বলেন, তারা ছাড়া, যারা আল্লাহর আনুগত্যে থেকে আল্লাহর জন্য একে অপরকে ভালোবাসে। দুই কথা মেলে একই ছবিতে: আল্লাহর তাকওয়াই যাদের সম্পর্কটাকে গড়ে দিয়েছে।"
+          },
+          {
+            "en": "How long does such a friendship last? The Muyassar says it lasts in this world and the next, and al-Qurtubi says these people are close friends in both, a meaning he gives from Ibn 'Abbas, Mujahid and others. Ibn Kathir adds why: what was for Allah is da'imun bi-dawamihi, lasting because He lasts. As-Sa'di says the same at more length: their love goes on and stays joined, by the lasting of the One for whose sake the love was. A friendship tends to live as long as the thing it was for, and this one is tied to Him who does not end.",
+            "bn": "এমন বন্ধুত্ব কত দিন টেকে? মুয়াসসার বলে, দুনিয়াতেও থাকে, আখিরাতেও। কুরতুবীও বলেন, এরা দুই জায়গাতেই অন্তরঙ্গ বন্ধু। এ অর্থ তিনি আনেন ইবন আব্বাস, মুজাহিদ ও অন্যদের কাছ থেকে। কেন টেকে, ইবন কাসীর সেটাও বলেন: যা আল্লাহর জন্য ছিল, তা দাইমুন বিদাওয়ামিহি, তিনি চিরস্থায়ী বলেই তা স্থায়ী। সা'দী একই কথা আরেকটু খুলে বলেন: তাদের ভালোবাসা চলতে থাকে, জোড়া থাকে, কারণ যাঁর জন্য সেই ভালোবাসা, তিনি চিরস্থায়ী। বন্ধুত্ব সাধারণত তত দিনই বাঁচে, যত দিন বাঁচে তার উপলক্ষ। আর এ বন্ধুত্ব বাঁধা তাঁর সঙ্গে, যাঁর কোনো শেষ নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What 'Ali Said of Four Friends",
+          "bn": "আলী (রাঃ)-এর বর্ণনায় চার বন্ধু"
+        },
+        "p": [
+          {
+            "en": "Several commentaries put a saying beside the verse. At-Tabari, al-Baghawi and Ibn Kathir give it from 'Ali (RA), and Ma'arif al-Qur'an retells it from Ibn Kathir. Al-Qurtubi gives it from ath-Tha'labi, without 'Ali's name. These are a Companion's words on the verse. None of these books raises them to the Prophet ﷺ, and none states a grade for them, so only the gist is given here.",
+            "bn": "কয়েকটি তাফসীর আয়াতটির পাশে একটি কথা রাখে। তাবারী, বাগাভী আর ইবন কাসীর এটি আনেন আলী (রাঃ) থেকে। মাআরিফুল কুরআন নেয় ইবন কাসীর থেকে। কুরতুবী আনেন সা'লাবী থেকে, সেখানে আলী (রাঃ)-এর নাম নেই। এটি আয়াতটি নিয়ে একজন সাহাবীর কথা। এসব গ্রন্থের কোনোটিই একে নবী ﷺ পর্যন্ত পৌঁছায় না, কোনোটিই এর মান জানায় না। তাই এখানে শুধু সারকথাটুকু বলা হলো।"
+          },
+          {
+            "en": "It speaks of two believing friends and two disbelieving ones. When one of the believers dies, he remembers what his friend used to tell him: to obey Allah, to do good, to keep from wrong, and that he would one day meet his Lord. So he prays for the friend he has left behind. Of the other pair, the one who dies says that his friend called him the opposite way. In the end the first two speak well of each other, and the last two speak ill. What each remembers is where his friend was calling him.",
+            "bn": "কথাটা দুজন মুমিন বন্ধু আর দুজন কাফির বন্ধুকে নিয়ে। মুমিনদের একজন মারা গেলে তার মনে পড়ে, বন্ধু তাকে কী বলত: আল্লাহর আনুগত্য করতে, ভালো কাজ করতে, মন্দ থেকে দূরে থাকতে, আর একদিন রবের সঙ্গে তার দেখা হবে। তাই পেছনে রেখে আসা বন্ধুর জন্য সে দোয়া করে। অন্য জোড়ার যে মারা যায় সে বলে, বন্ধু তাকে ডাকত ঠিক উল্টো দিকে। শেষে প্রথম দুজন একে অপরের প্রশংসা করে, পরের দুজন করে নিন্দা। বন্ধু কোন দিকে ডাকত, প্রত্যেকে মনে রাখে সেটাই।"
+          },
+          {
+            "en": "Someone who has lost a friend may find this verse hard to read. Neither the verse nor the saying tells us where any particular person now stands; that is with Allah alone. What stays open to the living is prayer. In 59:10 those who came after the first believers say: our Lord, forgive us and our brothers who preceded us in faith. Whoever misses a friend who shared that faith can say these words today, and can ask Allah to let the bond go on where no friendship breaks.",
+            "bn": "যিনি বন্ধু হারিয়েছেন, তাঁর কাছে আয়াতটি পড়া কঠিন লাগতে পারে। নির্দিষ্ট কোনো মানুষ এখন কোথায় আছে, তা না আয়াতটি বলে, না এই বর্ণনা। সে কথা শুধু আল্লাহই জানেন। জীবিতদের জন্য খোলা আছে দোয়ার পথ। প্রথম মুমিনদের পরে যারা এসেছে, ৫৯:১০ আয়াতে তারা বলে: হে আমাদের রব, আমাদের ক্ষমা করুন, আর আমাদের সেই ভাইদেরও, যারা ঈমানে আমাদের আগে গেছেন। একই ঈমানের যে বন্ধুর কথা মনে পড়ে, তার জন্য আজই এ কথাগুলো বলা যায়। আল্লাহর কাছে এ-ও চাওয়া যায়, বন্ধনটা যেন টিকে থাকে সেখানে, যেখানে কোনো বন্ধুত্ব ভাঙে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Shelter for Those Who Loved",
+          "bn": "যারা ভালোবেসেছিল, তাদের ছায়া"
+        },
+        "p": [
+          {
+            "en": "No commentary read here attaches a hadith with a stated grade to this verse. Ma'arif al-Qur'an says the merits of two Muslims who love each other purely for the sake of Allah are many in the hadith, and names one: they will be in the shade of the Throne. Ibn Kathir also relays, from Ibn 'Asakir, a report about two people who love each other for Allah; he gives no grade for it, so it is only mentioned here. A narration on the theme stands in Muslim's Sahih.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে মান উল্লেখ করা কোনো হাদীস জুড়ে দেয়নি। মাআরিফুল কুরআন বলে, যে দুই মুসলিম শুধু আল্লাহর জন্য একে অপরকে ভালোবাসে, হাদীসে তাদের বহু ফজিলত এসেছে। একটি সে উল্লেখও করে: তারা আরশের ছায়ায় থাকবে। ইবন কাসীর ইবন আসাকির থেকে আরও একটি বর্ণনা আনেন, আল্লাহর জন্য একে অপরকে ভালোবাসে এমন দুজনকে নিয়ে। তিনি এর মান জানাননি, তাই এখানে শুধু উল্লেখটুকু থাকল। এ বিষয়ে একটি বর্ণনা আছে মুসলিমের সহীহ গ্রন্থে।"
+          },
+          {
+            "en": "Muslim (2566): \"Abu Huraira reported Allah's Messenger (ﷺ) as saying: Verily. Allah would say on the Day of Resurrection: Where are those who have mutual love for My Glory's sake? Today I shall shelter them in My shadow when there is no other shadow but the shadow of Mine.\" He gives it no further grading, and it is a general narration, not a report about this verse. The longer hadith of the seven given shade, two such friends among them, is quoted in full with 12:25.",
+            "bn": "মুসলিম (২৫৬৬) আবু হুরায়রা (রাঃ) থেকে বর্ণনা করেন, আল্লাহর রাসূল ﷺ বলেছেন: \"কিয়ামতের দিন আল্লাহ বলবেন: আমার মহিমার খাতিরে যারা একে অপরকে ভালোবাসত, তারা কোথায়? আজ আমি তাদের আমার ছায়ায় আশ্রয় দেব, যেদিন আমার ছায়া ছাড়া আর কোনো ছায়া নেই।\" (আমাদের অনুবাদ) তিনি এর আলাদা কোনো মান উল্লেখ করেননি। এটি সাধারণ একটি বর্ণনা, এ আয়াত সম্পর্কে নয়। যে সাতজন ছায়া পাবে তাদের দীর্ঘ হাদীসটি, যার মধ্যে এমন দুই বন্ধুও আছে, পুরোটা উদ্ধৃত আছে ১২:২৫ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Verdict on Anyone's Friendship",
+          "bn": "কারও বন্ধুত্ব নিয়ে রায় নয়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi passes on from an-Naqqash that the verse came down about two Makkans who were close friends, Umayyah ibn Khalaf and 'Uqbah ibn Abi Mu'ayt. No chain is given for it there, and al-Qurtubi closes with his own view: the verse is general, for every believer and God-fearing person, and every disbeliever and everyone who leads others astray. The reports about that friendship are set out with 25:27 and 25:29.",
+            "bn": "কুরতুবী নাক্কাশ থেকে জানান, আয়াতটি নাযিল হয়েছিল মক্কার দুই অন্তরঙ্গ বন্ধুকে নিয়ে, উমাইয়া ইবন খালাফ আর উকবা ইবন আবী মুআইত। সেখানে এর কোনো সনদ নেই। কুরতুবী নিজে শেষ করেন এই বলে: আয়াতটি ব্যাপক, প্রত্যেক মুমিন ও মুত্তাকীর জন্য, প্রত্যেক কাফির ও পথভ্রষ্টকারীর জন্য। সেই দুজনের বন্ধুত্ব নিয়ে বর্ণনাগুলো আছে ২৫:২৭ আর ২৫:২৯ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes what its text describes: close friends on the Day of Resurrection. It licenses nothing against any living person or community. It is no warrant to cut off relatives, neighbours, colleagues or friends, and it tells no one whose friendship is false. Even where parents press their child to associate partners with Allah, 31:15 forbids obeying them in that and still commands keeping them company with kindness in this world.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি যা বর্ণনা করে, তা-ই বর্ণনা করে: কিয়ামতের দিনের অন্তরঙ্গ বন্ধুদের অবস্থা। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। আত্মীয়, প্রতিবেশী, সহকর্মী বা বন্ধুর সঙ্গে সম্পর্ক ছিন্ন করার ছাড়পত্র এটি নয়। কার বন্ধুত্ব মেকি, তা-ও কাউকে জানিয়ে দেয় না। মা-বাবা যদি সন্তানকে শিরকের জন্য চাপও দেয়, ৩১:১৫ আয়াত সে কথায় তাদের মানতে নিষেধ করে, আবার দুনিয়ায় তাদের সঙ্গে সদ্ভাবে থাকতেও আদেশ করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Friend I Am Being",
+          "bn": "বন্ধু হিসেবে আমি কেমন"
+        },
+        "p": [
+          {
+            "en": "It is tempting to read this verse and start sorting my friends. The nearer question is about me. In the report from 'Ali (RA) a friend is described by what he used to say. So what do I say? In an ordinary week, do my friends hear anything from me that makes obeying Allah easier? Or am I the voice that says it does not matter, everyone does it, do not be so strict?",
+            "bn": "আয়াতটি পড়ে বন্ধুদের বাছাই করতে বসে যাওয়া সহজ। কিন্তু আরও কাছের প্রশ্নটা আমাকে নিয়ে। আলী (রাঃ)-এর বর্ণনায় বন্ধুকে চেনানো হয়েছে সে কী বলত, তা দিয়ে। তাহলে আমি কী বলি? সাধারণ একটা সপ্তাহে বন্ধুরা কি আমার মুখে এমন কিছু শোনে, যাতে আল্লাহর আনুগত্য একটু সহজ হয়? নাকি আমার মুখেই শোনে, এতে কিছু হয় না, সবাই তো করে, এত কড়াকড়ির কী আছে?"
+          },
+          {
+            "en": "None of this calls for speeches. What the believer remembers can fit into a message or a walk: let us pray before we go; that was a good thing you did; let us not talk about someone who is not here; we will both meet our Lord one day. One more thing can be done without telling anyone, and in the saying from 'Ali (RA) the friend who died does it too: he prays for the one still on the road. A friendship like that already leans on the One who lasts.",
+            "bn": "এর জন্য ভাষণ দিতে হয় না। মুমিন বন্ধুটি যা মনে রেখেছে, তা একটা মেসেজে বা একসঙ্গে হাঁটতে হাঁটতেই বলা যায়: বেরোনোর আগে নামাজটা পড়ে নেওয়া যাক। কাজটা খুব ভালো হয়েছে। যে এখানে নেই, তাকে নিয়ে কথা না বলি। একদিন তো আমাদের দুজনকেই রবের সামনে দাঁড়াতে হবে। আরেকটা কাজ কাউকে না জানিয়েই করা যায়, আলী (রাঃ)-এর বর্ণনায় মৃত বন্ধুটিও যা করে: যে এখনো পথে আছে, তার জন্য দোয়া। এমন বন্ধুত্ব এখনই ভর দিয়ে আছে তাঁর উপর, যিনি চিরস্থায়ী।"
+          }
+        ]
+      }
+    ]
+  },
   "43:68": {
     "sections": [
       {

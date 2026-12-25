@@ -65033,6 +65033,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "You did not see your own beginning, but the One who made you knows it; trust what He says of it, and say 'Allah knows best' where your knowledge ends.",
     "lessonBn": "নিজের শুরু আপনি দেখেননি, কিন্তু যিনি আপনাকে বানিয়েছেন তিনি জানেন। তাঁর কথায় ভরসা রাখুন, আর নিজের জানা যেখানে শেষ সেখানে বলুন, 'আল্লাহই ভালো জানেন'।"
+  },
+  "43:67": {
+    "reflectionEn": "We lean on our friends. We know who would pick up the phone at midnight, who laughs at our jokes, who takes our side. This verse shows a Day when close friends will face each other as enemies, and it makes one exception: the God-fearing. The difference was never how warm the friendship felt. It was what the two of them helped each other towards. A friend who makes wrong easy for me is doing me no favour, and I do none when I make it easy for someone else. The verse does not ask me to put my friends on trial. It asks something closer to home: when they look back on what I brought into their lives, will they be glad they knew me?",
+    "reflectionBn": "বন্ধুদের উপর আমরা ভরসা করি। মাঝরাতে ফোন করলে কে ধরবে, কার সঙ্গে প্রাণ খুলে হাসা যায়, বিপদে কে পাশে দাঁড়াবে, সবই জানা। এ আয়াত এমন এক দিনের কথা বলে, যেদিন অন্তরঙ্গ বন্ধুরাই একে অপরের শত্রু হয়ে দাঁড়াবে। বাদ থাকবে শুধু মুত্তাকীরা। বন্ধুত্বে টান কতটা ছিল, তফাতটা সেখানে নয়। তফাত হলো, দুজন দুজনকে কোন দিকে এগিয়ে দিয়েছিল। যে বন্ধু আমার জন্য গুনাহ সহজ করে দেয়, সে আমার উপকার করছে না। আমি যখন কারও জন্য তা সহজ করি, আমিও তার উপকার করি না। আয়াতটি বন্ধুদের কাঠগড়ায় তুলতে বলে না। প্রশ্নটা আরও কাছের: তাদের জীবনে আমি কী এনে দিয়েছিলাম, সেদিন তা মনে করে তারা কি খুশি হবে যে আমাকে চিনত?",
+    "pointsEn": [
+      "Around which friend do I become better, and have I ever told them so?",
+      "What have I made easier for a friend lately: something good, or something we would both rather hide?",
+      "The last time a friend was about to do wrong, did I speak up kindly, stay quiet, or join in?",
+      "Which friend do I pray for by name when they will never know about it?",
+      "If a friend had to say on that Day what I used to call them to, what would they say?"
+    ],
+    "pointsBn": [
+      "কোন বন্ধুর কাছে থাকলে আমি আরও ভালো মানুষ হই? কথাটা কি তাকে কখনো বলেছি?",
+      "ইদানীং বন্ধুর জন্য কোন কাজটা সহজ করে দিয়েছি: কোনো নেকি, নাকি এমন কিছু যা দুজনেই লুকিয়ে রাখতে চাই?",
+      "শেষবার কোনো বন্ধু যখন ভুল পথে পা বাড়াচ্ছিল, আমি কি নরম গলায় কিছু বলেছিলাম, চুপ থেকেছিলাম, নাকি নিজেও সঙ্গে গিয়েছিলাম?",
+      "কোন বন্ধুর নাম ধরে আমি দোয়া করি, যে কথা সে কোনোদিন জানবেও না?",
+      "আমি তাকে কিসের দিকে ডাকতাম, সেদিন কোনো বন্ধুকে যদি তা বলতে হয়, সে কী বলবে?"
+    ],
+    "lessonEn": "Be the friend who helps others obey Allah, holds them back from wrong and prays for them; a bond kept for His sake will not turn when other friendships do.",
+    "lessonBn": "এমন বন্ধু হোন, যে আল্লাহর আনুগত্যে সাহায্য করে, গুনাহ থেকে ফেরায় আর দোয়ায় মনে রাখে। অন্য বন্ধুত্ব যেদিন শত্রুতায় বদলাবে, আল্লাহর জন্য গড়া বন্ধন সেদিনও টিকে থাকবে।"
   }
 };
 
