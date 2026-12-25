@@ -67287,6 +67287,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The angels glorify Allah without a gap; you will tire and forget, so choose a remembrance small enough for an ordinary day, and begin it again each time it slips.",
     "lessonBn": "ফেরেশতারা বিরামহীন আল্লাহর তাসবীহ করে; আপনি ক্লান্ত হবেন, ভুলেও যাবেন, তাই সাধারণ দিনে চালানোর মতো ছোট একটা জিকির বেছে নিন, আর ছুটে গেলেই আবার শুরু করুন।"
+  },
+  "18:88": {
+    "reflectionEn": "A ruler has a whole people in his hands, and he has just said what will happen to the one who does wrong. Then he turns to the one who believes and does right. He names the best first, the reward no king can give. Then comes the part that is his: we will speak to him with ease. A gentle word, a light hand, help in learning the way. This half is easy to forget. Wrong is loud and gets our attention, while the person who quietly does well often gets none. I hold a little authority somewhere, over a child, a class, a team. Have the people who do right under me ever felt ease from me?",
+    "reflectionBn": "গোটা একটা জাতি এক শাসকের হাতে। যে অন্যায় করবে তার কী হবে, সে কথা তিনি এইমাত্র বলেছেন। এবার তিনি ফেরেন তার দিকে, যে ঈমান আনে আর সৎকাজ করে। আগে বলেন সর্বোত্তমের কথা, যে প্রতিদান দেওয়ার সাধ্য কোনো রাজার নেই। তারপর আসে তাঁর নিজের অংশ: আমরা তাকে সহজ কথা বলব। একটা কোমল কথা, হালকা হাত, পথটা শিখে নিতে সাহায্য। এই অর্ধেকটা ভুলে যাওয়া সহজ। অন্যায় শব্দ করে, তাই আমাদের নজর কাড়ে। যে চুপচাপ ভালো করে যায়, তার দিকে অনেক সময় কেউ তাকায়ও না। কোথাও না কোথাও আমার হাতেও একটু কর্তৃত্ব আছে, কোনো সন্তানের উপর, কোনো ক্লাসের উপর, কোনো দলের উপর। আমার অধীনে যারা ঠিক কাজটা করে, তারা কি কখনো আমার কাছ থেকে সহজতা পেয়েছে?",
+    "pointsEn": [
+      "Who has been doing right in my care for a long time without hearing one kind word about it from me?",
+      "Do people find me easier to deal with when they do well, or do they only hear from me when something goes wrong?",
+      "What could I patiently teach someone this week that would bring them a step nearer to Allah?",
+      "When the person in charge praises me, does it stay something extra, or has it become the reward I work for?",
+      "If those who depend on me described my manner in one word, would it be ease or strain?"
+    ],
+    "pointsBn": [
+      "আমার দায়িত্বে থেকে কে অনেক দিন ধরে ঠিক কাজটা করে যাচ্ছে, অথচ এ নিয়ে আমার মুখে একটা ভালো কথাও শোনেনি?",
+      "ভালো করলে মানুষ কি আমার কাছে সহজ ব্যবহার পায়, নাকি শুধু কিছু বিগড়ালেই আমার গলা শোনে?",
+      "এ সপ্তাহে ধৈর্য ধরে কাকে এমন কী শেখাতে পারি, যা তাকে আল্লাহর দিকে এক কদম এগিয়ে দেবে?",
+      "দায়িত্বে থাকা মানুষটি আমার প্রশংসা করলে তা কি বাড়তি পাওনা হয়েই থাকে, নাকি সেটাই হয়ে গেছে আমার কাজের প্রতিদান?",
+      "যারা আমার উপর নির্ভর করে, তারা এক শব্দে আমার আচরণের কথা বললে শব্দটা কী হতো: সহজ, নাকি কঠিন?"
+    ],
+    "lessonEn": "Be as quick to ease the way for those who do right as you are to correct wrong: kind words, light dealings, and the best reward left to Allah.",
+    "lessonBn": "অন্যায় শোধরাতে আপনি যতটা তৎপর, যারা ঠিক কাজ করে তাদের পথ সহজ করতেও ততটাই তৎপর হোন। কোমল কথা বলুন, সহজ ব্যবহার করুন, আর সর্বোত্তম প্রতিদান আল্লাহর উপর ছেড়ে দিন।"
   }
 };
 

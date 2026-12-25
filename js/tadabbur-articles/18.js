@@ -8355,6 +8355,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "18:88": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Half Left Waiting",
+          "bn": "বাকি রয়ে যাওয়া অর্ধেক"
+        },
+        "p": [
+          {
+            "en": "Wa-amma man amana wa-'amila salihan fa-lahu jaza'an al-husna, wa-sanaqulu lahu min amrina yusra: and as for whoever believes and does right, for him is the best as a reward, and we will speak to him, from our command, with ease. Dhul-Qarnayn is still speaking. A people in the far west had been placed in his hands (18:86), and his answer about them has two halves. The choice he was given, the wrongdoer's half, and the question whether he was a prophet are told in the reflection on 18:87. This verse is the other half.",
+            "bn": "ওয়া আম্মা মান আমানা ওয়া আমিলা সালিহান ফালাহূ জাযাআনিল হুসনা, ওয়া সানাকূলু লাহূ মিন আমরিনা ইউসরা: আর যে ঈমান আনে ও সৎকাজ করে, প্রতিদান হিসেবে তার জন্য আছে সর্বোত্তমটা, আর আমরা তাকে আমাদের আদেশ থেকে সহজ কথা বলব। কথা বলছেন তখনও যুলকারনাইনই। দূর পশ্চিমের এক জাতিকে তাঁর হাতে দেওয়া হয়েছিল (১৮:৮৬), আর তাদের নিয়ে তাঁর জবাব দুই ভাগে। কী বেছে নেওয়ার সুযোগ তিনি পেয়েছিলেন, অন্যায়কারীর ভাগে কী পড়ল, তিনি নবী ছিলেন কি না, এসব আছে ১৮:৮৭ আয়াতের আলোচনায়। এ আয়াত জবাবের অন্য অর্ধেক।"
+          },
+          {
+            "en": "Whom does he mean? At-Tabari and al-Muyassar both add a word the verse leaves unsaid: minhum, of them. So the promise is first of all for people of that land. At-Tabari explains believing as holding Allah to be true and to be One, and doing right as acting in obedience to Him. Ibn Kathir hears an invitation behind it: whoever follows us in what we call him to, the worship of Allah alone, without partner. On his reading a call goes out to them, and this half of the answer is for those who say yes to it.",
+            "bn": "কাদের কথা বলছেন তিনি? আয়াত যে শব্দটি মুখে আনেনি, তাবারী আর মুয়াসসার দুই জায়গাতেই তা যোগ হয়েছে: মিনহুম, তাদের মধ্যে। তাই প্রতিশ্রুতিটা সবার আগে ওই এলাকার মানুষের জন্য। তাবারীর ব্যাখ্যায় ঈমান আনা মানে আল্লাহকে সত্য বলে মানা আর তাঁকে এক জানা, সৎকাজ মানে তাঁর আনুগত্যে চলা। ইবন কাসীর এর পেছনে একটা দাওয়াত শুনতে পান: আমরা যেদিকে ডাকি, শরিকহীন এক আল্লাহর সেই ইবাদতে যে আমাদের অনুসরণ করে। তাঁর পাঠে তাদের কাছে একটা ডাক যায়, আর জবাবের এই অর্ধেক তাদের জন্য, যারা সে ডাকে সাড়া দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Promise, Recited Two Ways",
+          "bn": "এক প্রতিশ্রুতি, দুই তিলাওয়াত"
+        },
+        "p": [
+          {
+            "en": "The promise itself is recited in two ways, and al-Baghawi lists them. Hamza, al-Kisa'i, Hafs and Ya'qub recite jaza'an al-husna, with the two words apart: the best is his, as a reward. The others recite jaza'u l-husna, with the two words joined: his is the reward of the best. At-Tabari finds the joined recitation among the reciters of Madinah generally, and among some of those of Basra and Kufa. Both promise the believer a reward; they differ in how the best is tied to it.",
+            "bn": "প্রতিশ্রুতির কথাটুকু পড়া হয় দুইভাবে, আর বাগাভী তার তালিকা দেন। হামযা, কিসাঈ, হাফস ও ইয়াকূব পড়েন জাযাআনিল হুসনা, শব্দ দুটি আলাদা রেখে: সর্বোত্তমটা তার, প্রতিদান হিসেবে। বাকিরা পড়েন জাযাউল হুসনা, শব্দ দুটি জুড়ে: তার জন্য আছে সর্বোত্তমের প্রতিদান। তাবারী এই জোড়া পাঠ পান মদিনার কারীদের সাধারণ তিলাওয়াতে, আর বসরা ও কুফার কিছু কারীর কাছে। দুই পাঠেই মুমিন প্রতিদান পায়। তফাত শুধু এতে, সর্বোত্তম কথাটা প্রতিদানের সঙ্গে কীভাবে যুক্ত।"
+          },
+          {
+            "en": "At-Tabari prefers the first and gives his reason: on it the meaning is that Paradise is theirs, as a reward. He calls it the nearer of the two to being right in his view, and the judgement is his own. The second recitation still raises a question the first does not. If a person is given the reward of the best, what is this best? Is it the place where he arrives, or the life that brought him there?",
+            "bn": "তাবারীর পছন্দ প্রথম পাঠ, কারণটাও তিনি বলেন: এতে অর্থ দাঁড়ায়, জান্নাত তাদের, প্রতিদান হিসেবে। তাঁর মতে দুটির মধ্যে এটাই সঠিকের বেশি কাছে, আর এ বিচার তাঁর নিজের। তবু দ্বিতীয় পাঠ এমন একটা প্রশ্ন তোলে, যা প্রথমটিতে ওঠে না। কেউ যদি সর্বোত্তমের প্রতিদান পায়, তবে সেই সর্বোত্তম কোনটা? যেখানে সে গিয়ে পৌঁছাল সেই জায়গা, নাকি যে জীবন তাকে সেখানে পৌঁছে দিল?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Garden's Name, or a Life's",
+          "bn": "বাগানের নাম, নাকি জীবনের"
+        },
+        "p": [
+          {
+            "en": "For most of the commentaries read here al-husna is Paradise. At-Tabari says so in as many words, and al-Muyassar has the same: Paradise, a reward from Allah. Al-Qurtubi gives this sense from al-Farra' for the joined recitation too. The reward is tied to Paradise there, he says, as home is tied to Hereafter in 12:109, and al-Baghawi spells out that the home in that verse is the Hereafter itself. As-Sa'di widens the word a little: Paradise, and the good state with Allah, as a reward on the Day of Resurrection.",
+            "bn": "এখানে দেখা বেশির ভাগ তাফসীরে আল-হুসনা মানে জান্নাত। তাবারী কথাটা খোলাখুলি বলেন, মুয়াসসারেও তা-ই: জান্নাত, আল্লাহর পক্ষ থেকে প্রতিদান। জোড়া পাঠের বেলাতেও কুরতুবী ফাররার বরাতে এই অর্থ দেন। সেখানে প্রতিদান জুড়েছে জান্নাতের সঙ্গে, যেমন ১২:১০৯ আয়াতে ঘর জুড়েছে আখিরাতের সঙ্গে। বাগাভী বুঝিয়ে দেন, ওই আয়াতে ঘর মানে আখিরাতই। সা'দী অর্থটাকে একটু ছড়িয়ে দেন: জান্নাত, আর আল্লাহর কাছে উত্তম অবস্থা, কিয়ামতের দিনের প্রতিদান হিসেবে।"
+          },
+          {
+            "en": "The joined recitation leaves room for another sense, and at-Tabari puts it first of the two he allows there. Al-husna is the person's own faith and righteous deeds, so the phrase means the reward of these good deeds. Al-Baghawi passes it on with the words it is said, and al-Qurtubi counts it as possible. Read this way, the verse gives the name the best to a life and not to a place. Other readings of the word are gathered in the reflection on 13:18, and 10:26 shows how near the deed and its reward stand in Arabic.",
+            "bn": "জোড়া পাঠে আরেকটি অর্থের জায়গা থাকে, আর তাবারী সেখানকার দুই অর্থের মধ্যে এটিকেই আগে রাখেন। আল-হুসনা হলো মানুষটির নিজের ঈমান আর নেক আমল। কথাটা তখন দাঁড়ায়, এই সুন্দর কাজগুলোর প্রতিদান। বাগাভী অর্থটি আনেন 'বলা হয়' কথাটি দিয়ে, কুরতুবীও একে সম্ভব বলে গোনেন। এভাবে পড়লে আয়াত সর্বোত্তম নামটা দিচ্ছে একটা জীবনকে, কোনো জায়গাকে নয়। শব্দটার অন্য পাঠগুলো আছে ১৩:১৮ আয়াতের আলোচনায়। আর আরবিতে আমল ও তার প্রতিদান কত কাছাকাছি, তা দেখা যায় ১০:২৬ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Givers in One Sentence",
+          "bn": "এক বাক্যে দুই দাতা"
+        },
+        "p": [
+          {
+            "en": "A ruler is announcing a reward, so it is fair to ask whose gift it is. Ibn Kathir answers with the place: in the home of the Hereafter, with Allah. Al-Muyassar names the Giver, and as-Sa'di names the day. Al-Qurtubi also has Paradise, with Allah, in the Hereafter, but he leaves another possibility open. The reward may come from Dhul-Qarnayn himself, as if he were saying: I give to him and show him favour.",
+            "bn": "পুরস্কারের ঘোষণা দিচ্ছেন এক শাসক, তাই দানটা কার, এ প্রশ্ন ওঠাই স্বাভাবিক। ইবন কাসীর জায়গা দিয়ে জবাব দেন: আখিরাতের ঘরে, আল্লাহর কাছে। মুয়াসসার দাতার নাম বলে, আর সা'দী বলেন দিনটার কথা। কুরতুবীর কাছেও তা জান্নাত, আখিরাতে, আল্লাহর কাছে। তবে তিনি আরেকটা সম্ভাবনা খোলা রাখেন। প্রতিদানটা যুলকারনাইনের নিজের পক্ষ থেকেও হতে পারে, যেন তিনি বলছেন: আমি তাকে দিই, তার প্রতি অনুগ্রহ করি।"
+          },
+          {
+            "en": "Al-Qurtubi says no more about it, and none of the other commentaries read here takes it up. If it holds, the whole sentence tells how a ruler treats those who do well under him: a gift, then an easy word. If the reward is Allah's, as the others have it, the sentence has two givers. The best belongs to the next life, and no king can hand it over. The ease belongs to this one, fi d-dunya, as at-Tabari says in explaining it, and that is well within a king's reach.",
+            "bn": "কুরতুবী এ নিয়ে আর কিছু বলেন না, এখানে দেখা অন্য কোনো তাফসীরেও কথাটা আসেনি। এ অর্থ ধরলে পুরো বাক্যটা জানায়, যারা ভালো করে তাদের সঙ্গে একজন শাসক কেমন আচরণ করেন: আগে দান, তারপর সহজ কথা। আর প্রতিদান যদি আল্লাহর হয়, যেমনটা অন্যরা বলেন, তবে এক বাক্যে দাতা দুজন। সর্বোত্তমটা পরের জীবনের, কোনো রাজার সাধ্য নেই তা হাতে তুলে দেওয়ার। সহজতাটা এই জীবনের। তাবারী এর ব্যাখ্যায় বলেন ফিদ-দুনইয়া, দুনিয়াতে। আর সেটা একজন রাজার নাগালের ভেতরেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Easy Word Holds",
+          "bn": "সহজ কথার ভেতরে যা আছে"
+        },
+        "p": [
+          {
+            "en": "Wa-sanaqulu lahu min amrina yusra. At-Tabari does not leave the easy word as a tone of voice. We will teach him in this world, he explains, what we are able to teach him of what brings him near to Allah, and we will speak to him gently. So the word has something in it: part of the ruler's ease is seeing that a new believer learns, as far as that can be managed. At-Tabari adds that Mujahid used to say something close to this.",
+            "bn": "ওয়া সানাকূলু লাহূ মিন আমরিনা ইউসরা। তাবারীর কাছে সহজ কথা শুধু গলার নরম সুর নয়। তাঁর ব্যাখ্যা: যা তাকে আল্লাহর কাছে নিয়ে যায়, তার যতটুকু শেখানো আমাদের পক্ষে সম্ভব, দুনিয়াতে আমরা তাকে তা শেখাব, আর তার সঙ্গে নরম করে কথা বলব। তার মানে কথাটার ভেতরে কিছু আছে। যে সবে ঈমান এনেছে, যতটা পারা যায় তার শেখার ব্যবস্থা করাও শাসকের সহজতার অংশ। তাবারী জানান, মুজাহিদও এর কাছাকাছি কথাই বলতেন।"
+          },
+          {
+            "en": "Mujahid's own gloss is one word, ma'ruf, what is kind and right, and Ibn Kathir and al-Baghawi carry it too. Al-Baghawi sets speech and conduct side by side: we will soften our words to him and deal with him with ease. Al-Muyassar and as-Sa'di name three things: good treatment, gentle speech and easy dealings. The ease spreads outward from the tongue. It shows in what a person is taught, in how he is spoken to, and in what it is like for him to have business with the one in charge.",
+            "bn": "মুজাহিদের নিজের ব্যাখ্যা একটিমাত্র শব্দ: মারূফ, যা সদয় ও সংগত। ইবন কাসীর ও বাগাভীও তা উদ্ধৃত করেন। বাগাভী কথা আর আচরণকে পাশাপাশি রাখেন: আমরা তার সঙ্গে নরম কথা বলব, আর সহজভাবে লেনদেন করব। মুয়াসসার ও সা'দীতে আছে তিনটি জিনিস: ভালো ব্যবহার, কোমল কথা, সহজ লেনদেন। সহজতা এভাবে মুখের কথা থেকে বাইরের দিকে ছড়ায়। মানুষটিকে কী শেখানো হচ্ছে, তার সঙ্গে কীভাবে কথা বলা হচ্ছে, দায়িত্বে থাকা লোকটির কাছে কোনো কাজে গেলে তার কেমন লাগছে, সবখানেই তা টের পাওয়া যায়।"
+          },
+          {
+            "en": "The Qur'an asks for soft speech elsewhere too, and the listeners differ. In 20:44 the gentle word is for Pharaoh, at the height of his arrogance. In 17:28 the easy word is for people who asked and have to be sent away with nothing. Here nobody is an enemy and nobody is being refused. The easy word goes to someone who has simply done well. That may be the case where we forget it most, because nothing about such a person forces us to choose our words.",
+            "bn": "কুরআন অন্য জায়গাতেও নরম কথা চেয়েছে, তবে শ্রোতা আলাদা। ২০:৪৪ আয়াতে কোমল কথা ফিরআউনের জন্য, যখন তার অহংকার চূড়ায়। ১৭:২৮ আয়াতে সহজ কথা তাদের জন্য, যারা কিছু চেয়েছে অথচ খালি হাতে ফেরাতে হচ্ছে। এখানে কেউ শত্রু নয়, কাউকে ফেরানোও হচ্ছে না। সহজ কথাটা যাচ্ছে এমন একজনের কাছে, যে শুধু ভালো কাজ করেছে। হয়তো এ জায়গাতেই আমরা কথাটা সবচেয়ে বেশি ভুলি। কারণ এমন মানুষের সামনে মেপে কথা বলার কোনো চাপ আমাদের উপর থাকে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Echoes in the Surah",
+          "bn": "সূরার ভেতরে দুই প্রতিধ্বনি"
+        },
+        "p": [
+          {
+            "en": "Two other verses of this surah stand close to these words. None of the commentaries read here makes either link, so both are offered only as something a reader may notice. In 18:86 Dhul-Qarnayn was told he could adopt husn, goodness, among this people. Here he promises the believer al-husna, the best. The two words share a root, and they stand at the two ends of one conversation.",
+            "bn": "এই সূরারই আরও দুটি আয়াত কথাগুলোর খুব কাছাকাছি। এখানে দেখা কোনো তাফসীর এ দুটি মিলের কোনোটাই দেখায়নি, তাই দুটোই রাখা হলো কেবল পাঠকের চোখে পড়ার মতো ব্যাপার হিসেবে। ১৮:৮৬ আয়াতে যুলকারনাইনকে বলা হয়েছিল, তিনি এ জাতির সঙ্গে হুসন, অর্থাৎ সদাচার বেছে নিতে পারেন। আর এখানে তিনি মুমিনকে শোনান আল-হুসনার কথা, সর্বোত্তমের কথা। দুটি শব্দের ধাতু এক, আর তারা আছে একই কথোপকথনের দুই মাথায়।"
+          },
+          {
+            "en": "The second is 18:73, and it too is only this reflection's own noticing. Musa (AS) asked al-Khidr: wa-la turhiqni min amri 'usra, do not press me, in my affair, with hardship. Here the promise is min amrina yusra, from our command, ease. The phrases are built alike and end in opposite words, 'usr and yusr. In 65:4 the same ease is promised by Allah Himself, min amrihi yusra, to whoever is mindful of Him.",
+            "bn": "দ্বিতীয়টি ১৮:৭৩, আর এটিও কেবল এই আলোচনার নিজের চোখে পড়া মিল। মূসা (আঃ) খিযিরকে বলেছিলেন: ওয়ালা তুরহিকনী মিন আমরী উসরা, আমার ব্যাপারে আমার উপর কঠিন কিছু চাপাবেন না। আর এখানে প্রতিশ্রুতি হলো মিন আমরিনা ইউসরা, আমাদের আদেশ থেকে সহজ কিছু। দুটি কথার গড়ন এক, শেষের শব্দ দুটি বিপরীত: উসর আর ইউসর। ৬৫:৪ আয়াতে এই সহজতার প্রতিশ্রুতি দেন আল্লাহ নিজে, মিন আমরিহী ইউসরা, যে তাঁকে ভয় করে চলে তার জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A King Who Names Himself Last",
+          "bn": "যে রাজা নিজের কথা শেষে বলেন"
+        },
+        "p": [
+          {
+            "en": "The two halves of his answer run in opposite orders. For the wrongdoer, the ruler's punishment came first and Allah's after it (18:87). For the believer, if the best is Allah's gift, it comes first, and only then we will speak to him. No commentary read here remarks on this, so take it as a reflection and not a report.",
+            "bn": "তাঁর জবাবের দুই অর্ধেক সাজানো উল্টো ক্রমে। অন্যায়কারীর বেলায় আগে এসেছে শাসকের শাস্তি, পরে আল্লাহর (১৮:৮৭)। মুমিনের বেলায়, সর্বোত্তমটা যদি আল্লাহর দান হয়, তবে সেটাই এসেছে আগে, তারপর 'আমরা তাকে বলব'। এখানে দেখা কোনো তাফসীরে এ কথা নেই, তাই একে বর্ণনা নয়, একটা ভাবনা হিসেবেই নিন।"
+          },
+          {
+            "en": "Read that way, the order keeps a ruler's favour in its place. Someone who has been promised the best does not need the king's approval as his wage; the gentle word reaches him as something extra. The king can make a person's days lighter, but he cannot be that person's reward. Praise from above is pleasant, and it can quietly become the thing we work for.",
+            "bn": "এভাবে পড়লে এই ক্রম শাসকের অনুগ্রহকে তার ঠিক জায়গায় রাখে। যাকে সর্বোত্তমের কথা দেওয়া হয়ে গেছে, মজুরি হিসেবে রাজার অনুমোদন তার দরকার নেই। কোমল কথাটা তার কাছে আসে বাড়তি পাওনা হয়ে। রাজা কারও দিনগুলো হালকা করতে পারেন, কিন্তু তার প্রতিদান হতে পারেন না। দায়িত্বে থাকা মানুষের প্রশংসা শুনতে ভালো লাগে। চুপচাপ সেটাই একসময় হয়ে উঠতে পারে আমাদের কাজের উদ্দেশ্য।"
+          },
+          {
+            "en": "This needs saying plainly. The verse gives a ruler's words about a people of a distant age. It names neither the people nor their land, no nation or leader of today should be read into them, and it licenses nothing against any living person or community. Nor does it tell any reader whose faith is accepted and whose is not. That judgement was never handed to us. What we can take from it is the manner: good news for whoever does well, and then ease.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতে আছে বহু দূরের এক কালে এক জাতিকে নিয়ে এক শাসকের কথা। সেই জাতি বা তাদের দেশের নাম আয়াত বলেনি। আজকের কোনো জাতি বা নেতাকে এর ভেতরে বসানো যায় না, আর জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতিও এ আয়াত দেয় না। কার ঈমান কবুল আর কারটা নয়, তা-ও কোনো পাঠককে জানানো হয়নি। সে বিচার কখনো আমাদের হাতে দেওয়া হয়নি। আমরা এখান থেকে নিতে পারি ধরনটা: যে ভালো করে তার জন্য সুসংবাদ, তারপর সহজতা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Has Felt My Ease?",
+          "bn": "আমার সহজতা কে টের পেয়েছে?"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse. A general narration, not tied to it, speaks to anyone who has others in their charge. In Sahih Muslim (1828) 'A'isha (RA) says that she heard the Messenger of Allah ﷺ say in her house: \"O God, who (happens to) acquire some kind of control over the affairs of my people and is hard upon them-be Thou hard upon him, and who (happens to) acquire some kind of control over the affairs of my people and is kind to them-be Thou kind to him.\"",
+            "bn": "এখানে দেখা কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদিস জুড়ে দেয়নি। আয়াতের সঙ্গে বাঁধা নয়, এমন একটি সাধারণ হাদিস আছে, যা অন্যের দায়িত্ব হাতে আছে এমন যে কারও জন্য। সহীহ মুসলিমে (১৮২৮) আয়েশা (রাঃ) বলেন, তিনি নিজের ঘরে রাসূলুল্লাহ ﷺ-কে বলতে শুনেছেন: \"হে আল্লাহ, যে আমার উম্মতের কোনো বিষয়ের দায়িত্ব পেল আর তাদের উপর কঠোর হলো, আপনি তার উপর কঠোর হোন। আর যে আমার উম্মতের কোনো বিষয়ের দায়িত্ব পেল আর তাদের সঙ্গে কোমল হলো, আপনি তার সঙ্গে কোমল হোন।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "Some kind of control is a phrase small enough to fit most of us. A parent has it, and so does a teacher, an employer, an older sister minding the younger children, the volunteer who holds the key to the hall. Correction usually gets done, because wrong makes noise. Ease for whoever does well makes none, so it gets put off. The child who told the truth hears nothing about it. The worker who is always on time is handed another task because he can be relied on.",
+            "bn": "কোনো বিষয়ের দায়িত্ব কথাটা এত ছোট মাপের যে আমাদের বেশির ভাগের গায়েই লাগে। বাবা-মায়ের এ দায়িত্ব আছে, শিক্ষকের আছে, মালিকের আছে। ছোট ভাইবোনদের দেখে রাখা বড় বোনের আছে, আছে মিলনায়তনের চাবি যাঁর কাছে সেই স্বেচ্ছাসেবকেরও। শাসন সাধারণত বাদ যায় না, কারণ অন্যায় শব্দ করে। যে ভালো করছে তার প্রাপ্য সহজতা কোনো শব্দ করে না, তাই তা পিছিয়ে যায়। যে শিশু সত্যি কথাটা বলল, সে এ নিয়ে কিছুই শোনে না। যে কর্মী রোজ সময়মতো আসে, ভরসা করা যায় বলে তার কাঁধেই আরেকটা কাজ চাপে।"
+          },
+          {
+            "en": "So think of one person who has been doing right in your care, and ask what your ease would look like to them. At-Tabari's answer was to teach what you can. Al-Baghawi's was softer words and easier dealings. It might be a thank you with their name in it, a day off given before they ask, or a few patient minutes explaining what they were shy to say they had not understood. None of this is their reward. That is with Allah, and it is the best. This is only the small part that was left to us.",
+            "bn": "তাই এমন একজনের কথা ভাবুন, যে আপনার দায়িত্বে থেকে ঠিক কাজটা করে যাচ্ছে। আপনার সহজতা তার চোখে কেমন হতে পারে? তাবারীর জবাব ছিল, যতটুকু পারেন শেখান। বাগাভীর জবাব ছিল নরম কথা আর সহজ লেনদেন। হতে পারে তা নাম ধরে বলা একটা ধন্যবাদ, চাওয়ার আগেই দেওয়া একদিনের ছুটি, কিংবা কয়েক মিনিট ধৈর্য ধরে এমন কিছু বুঝিয়ে দেওয়া, যা না বোঝার কথা সে লজ্জায় বলতে পারেনি। এর কোনোটাই তার প্রতিদান নয়। সেটা আল্লাহর কাছে, আর সেটাই সর্বোত্তম। আমাদের জন্য রাখা হয়েছে শুধু এই ছোট অংশটুকু।"
+          }
+        ]
+      }
+    ]
+  },
   "18:89": {
     "sections": [
       {
