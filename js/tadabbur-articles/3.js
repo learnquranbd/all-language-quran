@@ -6431,6 +6431,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:100": {
+    "sections": [
+      {
+        "h": {
+          "en": "No Qul This Time",
+          "bn": "এবার 'কুল' নেই"
+        },
+        "p": [
+          {
+            "en": "Ya ayyuha alladhina amanu in tuti'u fariqan mina alladhina utu al-kitaba yaruddukum ba'da imanikum kafirin: O you who believe, if you obey a party of those who were given the Scripture, they will turn you back, after your belief, into disbelievers. The two verses before it, 3:98 and 3:99, each open with qul, say, and give the Prophet ﷺ a question to put to the People of the Scripture. This verse has no qul. Allah turns to the believers Himself, and calls them by their faith.",
+            "bn": "ইয়া আইয়ুহাল্লাযীনা আমানূ ইন তুতী'ঊ ফারীকাম মিনাল্লাযীনা ঊতুল কিতাবা ইয়ারুদ্দূকুম বা'দা ঈমানিকুম কাফিরীন: হে মুমিনরা, যাদের কিতাব দেওয়া হয়েছিল তাদের একটি দলের আনুগত্য যদি তোমরা কর, তারা ঈমানের পর তোমাদের কাফির বানিয়ে ফিরিয়ে দেবে। আগের দুই আয়াত, ৩:৯৮ ও ৩:৯৯, শুরু হয়েছে 'কুল' দিয়ে, অর্থাৎ বলো। সেখানে নবী ﷺ-কে আহলে কিতাবের সামনে একেকটি প্রশ্ন রাখতে বলা হয়েছে। এ আয়াতে 'কুল' নেই। এবার আল্লাহ নিজেই মুমিনদের দিকে ফিরছেন, আর তাদের ডাকছেন ঈমানের পরিচয়ে।"
+          },
+          {
+            "en": "As-Sa'di sees kindness in the turn. After threatening and rebuking the others, he says, Allah in His mercy, generosity and goodness warned His believing servants, so that no scheme would reach them from where they did not perceive it. The form of the sentence matters too. It is a condition: if you obey, they will turn you back. It does not say that the believers had obeyed. At-Tabari describes the people addressed as those who affirmed Allah and His Messenger and acknowledged what their Prophet ﷺ brought them from Allah.",
+            "bn": "সম্বোধনের এই মোড় ঘোরায় সা'দী দেখেন মমতা। তাঁর কথায়, ওদের ধমক ও তিরস্কারের পর আল্লাহ নিজের রহমত, দানশীলতা ও অনুগ্রহে মুমিন বান্দাদের সাবধান করে দিলেন, যাতে তাদের অজান্তে কেউ চক্রান্ত করতে না পারে। বাক্যের গড়নটাও খেয়াল করার মতো। এটা শর্ত: যদি তোমরা আনুগত্য কর, তারা তোমাদের ফিরিয়ে দেবে। মুমিনরা আনুগত্য করে ফেলেছিল, এমন কথা আয়াতে নেই। যাদের ডাকা হচ্ছে, তাবারী তাদের পরিচয় দেন এভাবে: যারা আল্লাহ ও তাঁর রাসূলকে সত্য বলে মেনেছে, আর তাদের নবী ﷺ আল্লাহর কাছ থেকে যা এনেছেন তা স্বীকার করে নিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Many Is a Fariq?",
+          "bn": "ফারীক বলতে কতজন?"
+        },
+        "p": [
+          {
+            "en": "Fariqan mina alladhina utu al-kitab: a party of those who were given the Scripture. Al-Muyassar explains the word as jama'a, a group, of the Jews and Christians to whom Allah gave the Torah and the Gospel. At-Tabari uses the same word: a group of those who lay claim to the Book, from the people of the Torah and the Gospel. Al-Qurtubi narrows it to one man and his circle, Sha's and his companions; who he was is told at 3:99. On each of these readings the word remains a party.",
+            "bn": "ফারীকাম মিনাল্লাযীনা ঊতুল কিতাব: যাদের কিতাব দেওয়া হয়েছিল তাদের একটি দল। মুয়াসসার ফারীকের অর্থ করে জামাআত, অর্থাৎ একটি দল। তারা সেই ইহুদি ও খ্রিস্টানদের মধ্য থেকে, যাদের আল্লাহ তাওরাত ও ইনজীল দিয়েছিলেন। তাবারীও একই শব্দ বেছে নেন: তাওরাত ও ইনজীলের লোকদের মধ্যে যারা কিতাবের দাবিদার, তাদের একটি জামাআত। কুরতুবী পরিধিটা আরও ছোট করে আনেন একজন মানুষ আর তার সঙ্গীদের মধ্যে: শা'স ও তার সাথিরা। লোকটি কে, তা বলা আছে ৩:৯৯ আয়াতের প্রবন্ধে। যে ব্যাখ্যাই নিন, শব্দটা একটি দলের কথাই বলে।"
+          },
+          {
+            "en": "The surah keeps that measure elsewhere. In 3:23 it is a party of them who turn away, and in 3:78 a party among them who twist their tongues with the Book. Then 3:113 says outright that they are not all alike. So the limit has to be stated plainly here. The verse warns the first believers about a party who wished to undo their faith. It licenses nothing against any living Jewish or Christian person or community: no suspicion, no insult, no wrong. Whoever drops the word party has changed what the verse says.",
+            "bn": "এ মাপ সূরাটি অন্য জায়গাতেও ধরে রাখে। ৩:২৩ আয়াতে মুখ ফিরিয়ে নেয় তাদের একটি দল। ৩:৭৮ আয়াতে কিতাব পড়তে গিয়ে জিভ বাঁকায় তাদেরই একটি দল। আর ৩:১১৩ আয়াত তো খোলাখুলি বলে দেয়, তারা সবাই এক রকম নয়। তাই সীমাটা এখানে সোজাসুজি বলা দরকার। আয়াতটি প্রথম যুগের মুমিনদের সাবধান করছে এমন একটি দল সম্পর্কে, যারা তাদের ঈমান নষ্ট করতে চেয়েছিল। আজকের কোনো ইহুদি বা খ্রিস্টান ব্যক্তি কিংবা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। সন্দেহ নয়, অপমান নয়, জুলুমও নয়। 'একটি দল' কথাটা যে বাদ দেয়, সে আয়াতের কথাই বদলে ফেলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Accepting Counsel About Religion",
+          "bn": "দ্বীনের ব্যাপারে কার পরামর্শ"
+        },
+        "p": [
+          {
+            "en": "What would obeying them mean? At-Tabari answers in a clause: that you accept from them what they command you. He then states the purpose of the verse. Allah forbade the believers to take that party as sincere advisers, or to accept an opinion or counsel from them. Al-Muyassar gives nearly the same words and names what is at stake: do not trust them with your religion, and do not accept an opinion or counsel from them. Qatada, in at-Tabari's report, also says it: do not trust them with your religion.",
+            "bn": "তাদের আনুগত্য করা মানে কী? তাবারী এক বাক্যাংশেই উত্তর দেন: তারা যা করতে বলে, তোমরা তা মেনে নাও। এরপর তিনি আয়াতের উদ্দেশ্য জানান। ওই দলকে আন্তরিক উপদেষ্টা ভাবতে, কিংবা তাদের কোনো মত বা পরামর্শ গ্রহণ করতে আল্লাহ মুমিনদের নিষেধ করেছেন। মুয়াসসারের কথাও প্রায় এক, তবে কী ঝুঁকিতে আছে তা সে নাম ধরে বলে: তোমাদের দ্বীনের ব্যাপারে তাদের উপর ভরসা কোরো না, আর তাদের কোনো মত বা পরামর্শ নিয়ো না। তাবারীর বর্ণনায় কাতাদাও বলেন: তোমাদের দ্বীনের ব্যাপারে তাদের উপর ভরসা কোরো না।"
+          },
+          {
+            "en": "Your religion: the phrase itself marks the ground the warning covers. The article on 3:149, where a close twin of this sentence comes after Uhud, follows the commentators on that limit, and what it says about ordinary dealings is not repeated here. The Qur'an's own example can be added. In 31:15 a child whose parents press him to associate others with Allah is told, do not obey them, and in the same verse, keep them company in this world with kindness. Obedience in faith is refused, and good company stays.",
+            "bn": "তোমাদের দ্বীনের ব্যাপারে: সতর্কবাণী কতটুকু জায়গা জুড়ে, এ কথাতেই তার দাগ টানা আছে। উহুদের পরের আলোচনায় ৩:১৪৯ আয়াতে প্রায় একই রকম একটি বাক্য এসেছে। তাফসীরকারদের টানা সেই সীমা ওই আয়াতের প্রবন্ধে দেখানো হয়েছে, সাধারণ লেনদেনের কথাও সেখানে আছে, তাই এখানে আর বলা হলো না। কুরআনের নিজের একটি উদাহরণ যোগ করা যায়। ৩১:১৫ আয়াতে বাবা-মা সন্তানকে শিরকের জন্য চাপ দিলে তাকে বলা হয়, তাদের কথা মানবে না। আবার একই আয়াতে বলা হয়, দুনিয়ায় তাদের সঙ্গে সদ্ভাবে থেকো। ঈমানের প্রশ্নে আনুগত্য নেই, কিন্তু ভালো ব্যবহার থেকে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Wish, and Its Way In",
+          "bn": "কামনা, আর তার ঢোকার পথ"
+        },
+        "p": [
+          {
+            "en": "Why would anyone want this? Ibn Kathir and as-Sa'di both answer with 2:109: many of the People of the Scripture wished they could turn you back into disbelievers after your belief, out of envy from within themselves. What was envied, Ibn Kathir says, is the favour Allah gave the believers in sending His Messenger ﷺ. As-Sa'di names envy, aggression and a strong eagerness to turn them from their religion. The article on 2:109 works through that envy, and through the pardon the same verse asks of the believers.",
+            "bn": "কেউ এমনটা চাইবে কেন? ইবন কাসীর ও সা'দী দুজনেই উত্তর দেন ২:১০৯ আয়াত দিয়ে: আহলে কিতাবের অনেকে কামনা করেছিল, ঈমানের পর তোমাদের যদি আবার কাফির বানিয়ে ফেলা যেত। এর পেছনে ছিল তাদের নিজেদের ভেতরের হিংসা। হিংসা কী নিয়ে? ইবন কাসীর বলেন, আল্লাহ মুমিনদের যে অনুগ্রহ দিয়েছেন তা নিয়ে, তাদের কাছে তাঁর রাসূল ﷺ-কে পাঠানো নিয়ে। সা'দী বলেন তাদের হিংসা, সীমালঙ্ঘন আর দ্বীন থেকে মুমিনদের ফেরানোর প্রবল আগ্রহের কথা। ২:১০৯ আয়াতের প্রবন্ধে এই হিংসার কথা বিস্তারিত আছে। সেই আয়াতই যে মুমিনদের ক্ষমা করতে বলে, সে কথাও আছে।"
+          },
+          {
+            "en": "The two verses share a verb, radda, to turn back. In 2:109 it sits inside a wish: law yaruddunakum, if only they could turn you back. Here it sits inside a condition: if you obey, yaruddukum, they turn you back. Read together, they suggest that the wish cannot finish its work alone; what would carry it through is the believers' own obedience. At-Tabari puts a step in between: they lead you astray, and so turn you back. Al-Muyassar names the means: they throw doubts to you about your religion.",
+            "bn": "দুই আয়াতে একই ক্রিয়া, রাদ্দা, অর্থাৎ ফিরিয়ে দেওয়া। ২:১০৯ আয়াতে তা আছে কামনার ভেতরে: লাও ইয়ারুদ্দূনাকুম, আহা, যদি তোমাদের ফিরিয়ে দিতে পারত। এখানে আছে শর্তের ভেতরে: তোমরা আনুগত্য করলে ইয়ারুদ্দূকুম, তারা তোমাদের ফিরিয়ে দেবে। পাশাপাশি পড়লে মনে হয়, শুধু কামনায় কাজ শেষ হয় না। তাকে শেষ পর্যন্ত পৌঁছে দিতে পারে মুমিনদের নিজেদের আনুগত্যই। তাবারী মাঝখানে একটি ধাপ দেখান: তারা তোমাদের পথহারা করবে, আর এভাবেই ফিরিয়ে দেবে। উপায়টার নাম বলে মুয়াসসার: তারা তোমাদের দ্বীন নিয়ে তোমাদের মনে সংশয় ছুড়ে দেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Disbelievers in What Sense?",
+          "bn": "কাফির, কিন্তু কোন অর্থে?"
+        },
+        "p": [
+          {
+            "en": "Kafirin is the last word of the verse, and the early explanations do not fill it in the same way. At-Tabari, in his own voice, reads it as jahidin, deniers: people who reject the truth that came to them from their Lord after they had believed and affirmed it. Al-Muyassar likewise speaks of returning as deniers of the truth after having believed in it, once doubts had been thrown to them. On this reading what stands in danger is belief itself.",
+            "bn": "কাফিরীন আয়াতের শেষ শব্দ। শুরুর যুগের ব্যাখ্যাগুলো এর অর্থ এক রকম করে না। তাবারী নিজের ভাষায় এর মানে করেন জাহিদীন, অর্থাৎ অস্বীকারকারী। রবের কাছ থেকে আসা যে সত্যকে তারা বিশ্বাস করেছিল, সত্য বলে মেনেছিল, তাকেই তারা অস্বীকার করবে। মুয়াসসারও কাছাকাছি কথা বলে: মনে সংশয় ঢুকিয়ে দেওয়ার পর তারা সত্যে ঈমান আনা সত্ত্বেও আবার তার অস্বীকারকারী হয়ে ফিরবে। এ ব্যাখ্যায় বিপদটা সরাসরি বিশ্বাসের উপর।"
+          },
+          {
+            "en": "As-Suddi, in at-Tabari's report, ties the word to a deed: if you carry weapons and fight one another, you have disbelieved. None of the tafsirs read attaches a sound hadith to this verse. A general narration, not tied to it, comes close to as-Suddi's wording. Al-Bukhari records in his Sahih (7077), from Ibn 'Umar (RA), that he heard the Prophet ﷺ saying: 'Do not revert to disbelief after me by striking (cutting) the necks of one another.'",
+            "bn": "তাবারীর বর্ণনায় সুদ্দী শব্দটিকে বাঁধেন একটি কাজের সঙ্গে: তোমরা যদি অস্ত্র তুলে নিজেদের মধ্যে লড়াই কর, তবে কুফরি করলে। হাতে আসা তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে কোনো সহীহ হাদীস জুড়ে দেয়নি। তবে একটি সাধারণ বর্ণনা সুদ্দীর কথার খুব কাছাকাছি, যদিও সেটি এ আয়াতের প্রসঙ্গে আসেনি। বুখারী তাঁর সহীহ গ্রন্থে (৭০৭৭) ইবন উমর (রাঃ) থেকে বর্ণনা করেন, তিনি নবী ﷺ-কে বলতে শুনেছেন: 'আমার পরে তোমরা একে অপরের গর্দানে আঘাত করে কুফরিতে ফিরে যেয়ো না।'"
+          },
+          {
+            "en": "Both readings are left standing here, since at-Tabari reports as-Suddi's words without arguing against them. Neither hands the reader a label. As-Suddi's sentence explains a warning to men who, in his own report, had not yet fought. And 49:9 still says believers when it speaks of two factions who do fight. So this article draws from the verse no verdict on any Muslim who quarrels, and nobody should use it to declare another Muslim outside Islam. Its last word is there to make the hearer afraid for himself.",
+            "bn": "দুটি ব্যাখ্যাই এখানে যেমন আছে তেমন রাখা হলো, কারণ তাবারী সুদ্দীর কথা এনেছেন কোনো আপত্তি না তুলেই। তবে এর কোনোটিই পাঠকের হাতে কারও গায়ে লাগানোর তকমা তুলে দেয় না। সুদ্দীর কথাটা এমন লোকদের প্রতি সতর্কবাণীর ব্যাখ্যা, যারা তাঁর নিজের বর্ণনাতেই তখনো লড়াই শুরু করেনি। আর ৪৯:৯ আয়াত যখন লড়াইয়ে জড়ানো দুই দলের কথা বলে, তখনো তাদের মুমিনই বলে। তাই ঝগড়ায় জড়ানো কোনো মুসলিম সম্পর্কে এ লেখা আয়াতটি থেকে কোনো রায় টানে না। এ আয়াত দেখিয়ে কাউকে ইসলামের বাইরে বলে ঘোষণা করাও কারও উচিত নয়। শেষ শব্দটা এসেছে শ্রোতাকে তার নিজের ব্যাপারে ভয় পাইয়ে দিতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Tellings of One Quarrel",
+          "bn": "এক ঝগড়ার তিন বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "Who were the believers addressed? At-Tabari says the interpreters differed, though his reports all lead to the Ansar of Madinah. The first, from Zayd ibn Aslam, is the account of Sha's ibn Qays, told at 3:99 and in the article on 3:102 and 3:103. As-Suddi's is another: the verse came down about Tha'laba ibn 'Anama al-Ansari, who had exchanged words with some of the Ansar. A Jewish man of Qaynuqa' went between them and set some against others, until the two sides, the Aws and the Khazraj, were on the point of taking up arms.",
+            "bn": "যে মুমিনদের ডাকা হচ্ছে, তারা কারা? তাবারী বলেন, এ নিয়ে মুফাসসিরদের মত এক নয়, তবে তাঁর আনা সব বর্ণনাই গিয়ে মেলে মদীনার আনসারদের সঙ্গে। প্রথমটি যায়দ ইবন আসলামের, শা'স ইবন কায়সের ঘটনা। তা বলা হয়েছে ৩:৯৯ আয়াতের প্রবন্ধে, আর ৩:১০২ ও ৩:১০৩ আয়াতের প্রবন্ধে। সুদ্দীর বর্ণনা আলাদা: আয়াতটি নাযিল হয় সা'লাবা ইবন আনামা আল-আনসারীকে কেন্দ্র করে। আনসারদের কিছু লোকের সঙ্গে তাঁর কথা কাটাকাটি হয়েছিল। কায়নুকার এক ইহুদি লোক তাদের মাঝে গিয়ে কিছু লোককে অন্যদের বিরুদ্ধে উসকে দেয়। শেষে আওস ও খাযরাজ, দুই পক্ষই অস্ত্র হাতে নেওয়ার উপক্রম করে।"
+          },
+          {
+            "en": "Mujahid's telling names none of the men. One of the Aws and one of the Khazraj sat talking, and a Jewish man sitting with them kept reminding them of their battle days and old enmity until they traded insults and then blows. Each called his people, and the rows formed. The Prophet ﷺ kept walking to one side and then the other, calming them, until they went back and laid down their weapons. At-Tabari grades none of these reports and does not say which is right. All of them tell of one provocation, not of a people's character.",
+            "bn": "মুজাহিদের বর্ণনায় কারও নাম নেই। আওসের একজন আর খাযরাজের একজন বসে গল্প করছিল। পাশে বসা এক ইহুদি লোক বারবার তাদের যুদ্ধের দিনগুলো আর পুরোনো শত্রুতার কথা মনে করিয়ে দিতে থাকে। কথা গড়ায় গালাগালিতে, তারপর হাতাহাতিতে। দুজনেই নিজের গোত্রকে ডাকল, দুই পক্ষ সারি বেঁধে দাঁড়াল। নবী ﷺ একবার এদের কাছে, একবার ওদের কাছে হেঁটে গিয়ে তাদের শান্ত করতে থাকলেন, যতক্ষণ না তারা ফিরে গিয়ে অস্ত্র নামিয়ে রাখল। তাবারী এসব বর্ণনার কোনোটির মান নির্ণয় করেননি, কোনটি ঠিক তাও বলেননি। সবগুলোই একটি উসকানির কথা বলে, গোটা কোনো জাতির স্বভাবের কথা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Read Aloud Between Two Rows",
+          "bn": "দুই সারির মাঝখানে তিলাওয়াত"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi carries two accounts, and they place the verse at different moments. In the one he gives from 'Ikrimah, Ibn Zayd and Ibn 'Abbas (RA), it comes down while the rows are already drawn up. The Prophet ﷺ comes, stands between them and recites it with a raised voice. Hearing him, they fall silent and listen; when he finishes they throw down their weapons, embrace one another and weep. In the other, about Sha's, he reminds them and they disarm, and only afterwards is the verse sent down. Mujahid too has it come after.",
+            "bn": "কুরতুবী দুটি বর্ণনা আনেন, আর আয়াত নাযিলের মুহূর্ত দুটিতে দুই রকম। একটি তিনি দেন ইকরিমা, ইবন যায়দ ও ইবন আব্বাস (রাঃ) থেকে। সেখানে দুই পক্ষ সারি বেঁধে দাঁড়িয়ে গেছে, তখনই আয়াত নাযিল হয়। নবী ﷺ এসে দুই সারির মাঝখানে দাঁড়ান আর উঁচু গলায় আয়াতটি তিলাওয়াত করেন। তাঁর কণ্ঠ শুনে তারা চুপ হয়ে যায়, মন দিয়ে শোনে। তিলাওয়াত শেষ হতেই তারা অস্ত্র ছুড়ে ফেলে একে অপরকে জড়িয়ে ধরে কাঁদতে থাকে। অন্য বর্ণনাটি শা'সকে নিয়ে। সেখানে নবী ﷺ তাদের বোঝান, তারা অস্ত্র ফেলে দেয়, আয়াত নাযিল হয় তারও পরে। মুজাহিদের বর্ণনাতেও আয়াত আসে পরে।"
+          },
+          {
+            "en": "No grading comes with either, so both stay reports and the order stays open. One detail in the first is easy to miss. The quarrel was stirred by recitation: someone recited to them a poem one clan had made about their war, and the other clan answered with its own poet. It was settled by recitation too. The second account, like al-Baghawi's, has them leave with the Prophet ﷺ sami'in muti'in, hearing and obeying, a word from the same verb as tuti'u in the verse. Both commentators add, without a chain, a remark of Jabir (RA) on how badly that day began and how well it ended.",
+            "bn": "কোনোটির সঙ্গেই মান নির্ণয় দেওয়া নেই। তাই দুটিই বর্ণনা হিসেবে থাকল, কোনটি আগে কোনটি পরে সে প্রশ্নও খোলা থাকল। প্রথম বর্ণনার একটা জিনিস সহজে চোখ এড়িয়ে যায়। ঝগড়াটা বেধেছিল আবৃত্তি থেকে: একজন তাদের শোনাল যুদ্ধ নিয়ে এক গোত্রের বানানো কবিতা, আর অন্য গোত্র জবাব দিল নিজেদের কবির কথা তুলে। ঝগড়া থামলও তিলাওয়াতে। দ্বিতীয় বর্ণনায়, বাগাভীর বর্ণনাতেও, তারা নবী ﷺ-এর সঙ্গে ফিরে যায় সামি'ঈন মুতী'ঈন, শুনতে শুনতে ও মানতে মানতে। আয়াতের তুতী'ঊ যে ক্রিয়ার, মুতী'ঈনও সেই ক্রিয়া থেকেই এসেছে। দিনটা কত খারাপভাবে শুরু হয়ে কত সুন্দরভাবে শেষ হয়েছিল, তা নিয়ে জাবির (রাঃ)-এর একটি মন্তব্যও দুই তাফসীরকার সনদ ছাড়া যোগ করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Keeps Faith Standing",
+          "bn": "ঈমান কিসে টিকে থাকে"
+        },
+        "p": [
+          {
+            "en": "The passage does not leave the believers alone with the warning. 3:101 asks how they could disbelieve while the verses of Allah are recited to them and His Messenger is among them. As-Sa'di calls this the greatest cause of the believers' firmness, and says that their disbelieving is among the most unlikely of things. Ibn Kathir's English abridgement reads the question the same way: disbelief is far from touching you. Set beside al-Qurtubi's first account, it is almost a description of that field: the verse recited, and the Messenger ﷺ standing between the rows.",
+            "bn": "সতর্ক করেই মুমিনদের একা ছেড়ে দেওয়া হয়নি। ৩:১০১ আয়াত জিজ্ঞেস করে, তোমরা কুফরি করবে কীভাবে, যখন তোমাদের সামনে আল্লাহর আয়াত তিলাওয়াত করা হচ্ছে, আর তাঁর রাসূল তোমাদের মাঝেই আছেন? সা'দী একে বলেন মুমিনদের অবিচল থাকার সবচেয়ে বড় কারণ। তাঁর মতে এর পরও তাদের কুফরি করা সবচেয়ে দূরের ব্যাপারগুলোর একটি। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণও প্রশ্নটিকে এভাবেই পড়ে: কুফরি তোমাদের ছোঁয়া থেকে অনেক দূরে। কুরতুবীর প্রথম বর্ণনার পাশে রাখলে মনে হয়, এ যেন সেই ময়দানেরই ছবি: আয়াত তিলাওয়াত হচ্ছে, আর রাসূল ﷺ দাঁড়িয়ে আছেন দুই সারির মাঝখানে।"
+          },
+          {
+            "en": "Later believers did not stand on that field. Under 3:101 Ibn Kathir's English abridgement relates a hadith about the faith of people who would come afterwards; it names no collection there and gives no grading, so it is only mentioned here. The surah's own thread runs on. 3:102 and 3:103 ask for taqwa and a shared hold on the rope of Allah, and 3:105 warns against becoming like those who divided. Then 3:106 brings back this verse's words, after your belief, inside a question asked on the Day, which its own article takes up.",
+            "bn": "পরের যুগের মুমিনরা সেই ময়দানে ছিল না। ৩:১০১ আয়াতের আলোচনায় ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে পরে আসা মানুষদের ঈমান নিয়ে একটি হাদীস আছে। সেখানে কোনো হাদীসগ্রন্থের নাম নেই, মান নির্ণয়ও নেই, তাই এখানে শুধু উল্লেখটুকু থাকল। সূরার নিজের সুতো এগিয়ে চলে। ৩:১০২ ও ৩:১০৩ চায় তাকওয়া, আর সবাই মিলে আল্লাহর রশি আঁকড়ে থাকা। ৩:১০৫ সাবধান করে, যারা বিভক্ত হয়েছিল তাদের মতো হয়ো না। এরপর ৩:১০৬ এ আয়াতের কথাটাই ফিরিয়ে আনে, তোমাদের ঈমানের পর, এবার কিয়ামতের দিনের এক প্রশ্নের ভেতরে। সে আলোচনা আছে তার নিজের প্রবন্ধে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Words I Repeat",
+          "bn": "কার কথা আমি আওড়াই"
+        },
+        "p": [
+          {
+            "en": "Taken inward, the verse asks more about influence than about enemies. At-Tabari's gloss of obeying is accepting what they command, and that can happen quietly. A doubt heard often enough begins to sound like my own thought. An opinion about the religion is taken over because it was said with confidence. The work, then, is to know where I learned what I think about my faith, and to carry an honest question to the Book and to those who know it, without hating the person who raised it.",
+            "bn": "নিজের দিকে ফিরিয়ে পড়লে আয়াতটি শত্রুর চেয়ে প্রভাবের কথাই বেশি জিজ্ঞেস করে। তাবারীর ব্যাখ্যায় আনুগত্য মানে যা বলা হয় তা মেনে নেওয়া। সেটা নিঃশব্দেও ঘটতে পারে। কোনো সংশয় বারবার শুনতে শুনতে একসময় মনে হয়, এ তো আমারই ভাবনা। কেউ জোর গলায় বলেছে বলেই দ্বীন নিয়ে তার মত আমরা নিজের করে নিই। তাই জানা দরকার, দ্বীন নিয়ে যা ভাবি তা কোথা থেকে শিখেছি। আর মনে সত্যিকারের প্রশ্ন জাগলে তা নিয়ে যাওয়া দরকার কিতাবের কাছে, কিতাব যাঁরা জানেন তাঁদের কাছে। যে প্রশ্নটা তুলেছে, তাকে ঘৃণা না করেই।"
+          },
+          {
+            "en": "The reports add a question about old wounds. In them the men of the Aws and the Khazraj are not argued out of their faith; they are reminded of a war. Families and friends have their own versions of that poem: the inheritance, the wedding, the insult from years ago. When someone begins to recite it, I can notice what it is doing to me and stop before I answer with mine. The same tongue can recite something else. In al-Qurtubi's first account, one verse heard in silence was enough to empty the hands of both rows.",
+            "bn": "বর্ণনাগুলো পুরোনো ক্ষত নিয়েও একটা প্রশ্ন রেখে যায়। সেখানে আওস ও খাযরাজের লোকদের যুক্তি দিয়ে ঈমান থেকে সরানো হয়নি। তাদের শুধু একটা যুদ্ধের কথা মনে করিয়ে দেওয়া হয়েছিল। প্রতিটি পরিবারে, বন্ধুদের মধ্যেও সেই কবিতার নিজস্ব সংস্করণ থাকে: জমির ভাগ, কোনো বিয়েবাড়ির ঘটনা, বহু বছর আগের একটা অপমান। কেউ সেটা আওড়াতে শুরু করলে আমি খেয়াল করতে পারি আমার ভেতরে কী হচ্ছে, আর নিজের কবিতা শুরু করার আগেই থামতে পারি। একই জিভ অন্য কিছুও তিলাওয়াত করতে পারে। কুরতুবীর প্রথম বর্ণনায় চুপ করে শোনা একটি আয়াতই দুই সারির হাত খালি করে দিতে যথেষ্ট ছিল।"
+          }
+        ]
+      }
+    ]
+  },
   "3:102-103": {
     "sections": [
       {

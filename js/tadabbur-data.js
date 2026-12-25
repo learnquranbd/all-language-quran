@@ -59533,6 +59533,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Write down what you owe and what you are owed, state it in full as if only Allah were listening, and never let those who help you pay for their help.",
     "lessonBn": "দেনা-পাওনা লিখে রাখুন, আল্লাহ শুনছেন জেনে পুরোটাই বলুন, আর যারা আপনাকে সাহায্য করে, সাহায্যের দাম যেন তাদের দিতে না হয়।"
+  },
+  "3:100": {
+    "reflectionEn": "A wish can live for years in someone else's heart and never touch me. This verse names what would let it in: my own obedience. If you believers obey a party of those given the Scripture, it says, they will turn you back, after your belief, into disbelievers. It says a party, not everyone, and it warns before the harm is done. Faith does not have to be taken by force. It can be handed over, one borrowed opinion at a time, or through an old grievance that someone knows how to wake. So I look at what I have let in. Who taught me what I now think about my religion? And when an old quarrel is stirred, why am I so quick to answer?",
+    "reflectionBn": "কারও মনের কামনা বছরের পর বছর তার মনেই থেকে যেতে পারে, আমাকে ছুঁতেও পারে না। কিসে তা ভেতরে ঢোকার পথ পায়, এ আয়াত সেটাই বলে দেয়: আমার নিজের আনুগত্যে। হে মুমিনরা, কিতাব পাওয়া লোকদের একটি দলের কথা যদি তোমরা মেনে চল, তারা ঈমানের পর তোমাদের আবার কাফির বানিয়ে ছাড়বে। আয়াত বলছে একটি দলের কথা, সবার কথা নয়। আর সাবধান করছে ক্ষতি হয়ে যাওয়ার আগেই। ঈমান কেড়ে নিতে সব সময় জোর লাগে না। ধার করা একেকটা মত মেনে নিতে নিতে মানুষ নিজেই তা হাতছাড়া করতে পারে। কিংবা এমন কোনো পুরোনো ক্ষোভের ফাঁক দিয়ে, যা জাগিয়ে তুলতে কেউ একজন জানে। তাই দেখি, কী কী আমি ভেতরে ঢুকতে দিয়েছি। দ্বীন নিয়ে আজ যা ভাবি, তা আমাকে কে শিখিয়েছে? আর পুরোনো ঝগড়া কেউ খোঁচালে জবাব দিতে আমার এত তাড়া কেন?",
+    "pointsEn": [
+      "Which of my opinions about the religion did I take over from someone without ever checking it against the Book?",
+      "Is there an old quarrel in my family that a single sentence can still wake, and what do I usually do when I hear that sentence?",
+      "When a doubt about my faith troubles me, do I carry it to the Qur'an and to people of knowledge, or leave it to grow in silence?",
+      "Do I say all where this verse says a party, and judge a whole people by what some of them did?",
+      "Have I ever been the one who reminded two people of what stood between them?"
+    ],
+    "pointsBn": [
+      "দ্বীন নিয়ে আমার কোন ধারণাটা অন্যের মুখ থেকে নেওয়া, যা কখনো কিতাবের সঙ্গে মিলিয়ে দেখিনি?",
+      "আমার পরিবারে কি এমন কোনো পুরোনো ঝগড়া আছে, যা একটা বাক্যেই আবার জেগে ওঠে? সেই বাক্য শুনলে আমি সাধারণত কী করি?",
+      "ঈমান নিয়ে কোনো সংশয় মনে খচখচ করলে আমি কি তা কুরআন আর জ্ঞানী মানুষের কাছে নিয়ে যাই, নাকি চুপচাপ বাড়তে দিই?",
+      "আয়াত যেখানে বলে একটি দল, সেখানে আমি কি সবাই বলে ফেলি? কয়েকজনের কাজ দিয়ে কি গোটা একটা জাতিকে বিচার করি?",
+      "দুজন মানুষের মাঝের পুরোনো তিক্ততা কখনো কি আমিই তাদের মনে করিয়ে দিয়েছি?"
+    ],
+    "lessonEn": "Let no voice that wants your faith undone decide what you believe, and when someone stirs an old quarrel, lay it down and return to the verses of Allah.",
+    "lessonBn": "যে কণ্ঠ আপনার ঈমান নষ্ট দেখতে চায়, আপনি কী বিশ্বাস করবেন তা তাকে ঠিক করতে দেবেন না। আর কেউ পুরোনো ঝগড়া খোঁচালে তা নামিয়ে রেখে আল্লাহর আয়াতের কাছে ফিরে আসুন।"
   }
 };
 
