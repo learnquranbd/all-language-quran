@@ -64833,6 +64833,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Keep your family ties warm, pray by name for those you love, and walk toward the Garden yourself, since no one enters it on a family name.",
     "lessonBn": "আত্মীয়তার সম্পর্কে উষ্ণতা রাখুন, প্রিয়জনদের জন্য নাম ধরে দোয়া করুন, আর নিজেও জান্নাতের পথে হাঁটুন। বংশের নামে কেউ সেখানে ঢোকে না।"
+  },
+  "9:106": {
+    "reflectionEn": "Some people are waiting for an answer that only Allah can give. This verse speaks of such a group in a few words: others, put off until His command comes, whether He punishes them or turns to them. No date is given. While they waited, some said they were ruined, and others said perhaps Allah would forgive them. The answer, when it came, was mercy. I know something of that waiting, when my own repentance seems to go unanswered. Fear says one thing to me and hope says another. The verse gives me no verdict, on myself or on anyone else. It leaves me fear enough to keep turning back, hope enough not to stop, and a Lord who is Knowing and Wise.",
+    "reflectionBn": "কিছু মানুষ এমন এক জবাবের অপেক্ষায় থাকে, যা আল্লাহ ছাড়া কেউ দিতে পারে না। অল্প কয়েকটি শব্দে এ আয়াত তেমন কয়েকজনের কথা বলে। আল্লাহর আদেশ আসা পর্যন্ত তাঁদের ব্যাপার মুলতবি: হয় তিনি শাস্তি দেবেন, নয়তো তওবা কবুল করবেন। কবে, তা বলা নেই। তাঁরা যখন অপেক্ষায়, কেউ বললেন, এঁরা শেষ। কেউ বললেন, হয়তো আল্লাহ এঁদের মাফ করে দেবেন। শেষে যখন জবাব এল, তা ছিল রহমত। এমন অপেক্ষা আমিও কিছুটা চিনি, যখন নিজের তওবার কোনো সাড়া টের পাই না। ভয় আমাকে এক কথা বলে, আশা বলে আরেক কথা। আয়াতটি আমার হাতে কোনো রায় দেয় না, নিজের ব্যাপারেও না, অন্য কারও ব্যাপারেও না। আমার জন্য রেখে যায় এতটুকু ভয়, যাতে ফিরতে থাকি, এতটুকু আশা, যাতে থেমে না যাই, আর এমন এক রব, যিনি সব জানেন, যাঁর প্রতিটি ফয়সালা হিকমতে ভরা।",
+    "pointsEn": [
+      "Whose case have I already closed in my mind, though Allah has not told me how it ends?",
+      "When my own repentance seems unanswered, do fear and hope both move me to turn back again, or has one silenced the other?",
+      "What am I still waiting for Allah to settle, and what have I let the silence tell me about Him?",
+      "Is there a wrong I regret but have not yet turned back from, because I am waiting to feel forgiven first?",
+      "What would change in me today if I trusted that the One deciding knows all of it and is wise?"
+    ],
+    "pointsBn": [
+      "কার ব্যাপারে আমি মনে মনে শেষ রায় দিয়ে বসে আছি, অথচ তার পরিণতি আল্লাহ আমাকে জানাননি?",
+      "নিজের তওবার সাড়া টের না পেলে ভয় আর আশা দুটোই কি আমাকে আবার ফিরিয়ে আনে, নাকি একটি অন্যটিকে চুপ করিয়ে দিয়েছে?",
+      "কোন ব্যাপারে আমি এখনো আল্লাহর ফয়সালার অপেক্ষায় আছি? এই নীরবতা দেখে তাঁর সম্পর্কে আমি কী ধারণা করে বসেছি?",
+      "এমন কোনো গুনাহ কি আছে যার জন্য আমি অনুতপ্ত, তবু ফিরে আসিনি, কারণ আগে মাফ পাওয়ার অনুভূতিটা চাইছি?",
+      "ফয়সালা যাঁর হাতে তিনি সবটাই জানেন, আর তিনি প্রজ্ঞাময়, এ কথায় ভরসা করলে আজ আমার মধ্যে কী বদলাত?"
+    ],
+    "lessonEn": "When the verdict has not come, leave it with Allah: keep turning back to Him yourself, and speak of others with hope, because no servant knows how another's story will end.",
+    "lessonBn": "ফয়সালা না আসা পর্যন্ত তা আল্লাহর হাতেই ছেড়ে দিন। নিজে তাঁর দিকে ফিরতে থাকুন, আর অন্যের কথা বলুন আশা নিয়ে। কার শেষ কেমন হবে, কোনো বান্দা তা জানে না।"
   }
 };
 

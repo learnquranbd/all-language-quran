@@ -9867,6 +9867,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "9:106": {
+    "sections": [
+      {
+        "h": {
+          "en": "Others, With No Answer Yet",
+          "bn": "আরও কয়েকজন, জবাব তখনো আসেনি"
+        },
+        "p": [
+          {
+            "en": "Wa akharuna murjawna li-amri Allah: and others, deferred to Allah's command. The word akharuna, others, was heard four verses earlier. At-Tabari joins this one to it by grammar, to wa akharuna i'tarafu bi-dhunubihim in 9:102, others who acknowledged their sins, and explains: among those who stayed behind when you believers set out against your enemy, there are others. Al-Qurtubi supplies the same link, and among them are others. One group has been spoken of; now the surah turns to another.",
+            "bn": "ওয়া আখারূনা মুরজাওনা লি-আমরিল্লাহ: আর আছে আরও কিছু লোক, আল্লাহর আদেশের জন্য যাঁদের ব্যাপার মুলতবি। 'আখারূন', আরও কিছু লোক, শব্দটি চারটি আয়াত আগেও এসেছে। ৯:১০২ আয়াতে ছিল তাঁদের কথা, যাঁরা নিজেদের গুনাহ স্বীকার করেছিলেন। তাবারী ব্যাকরণের দিক থেকে এ আয়াতকে সেই আয়াতের সঙ্গে জুড়ে দেন। তাঁর ব্যাখ্যা: মুমিনরা, তোমরা যখন শত্রুর মোকাবিলায় বেরিয়েছিলে, তখন যারা থেকে গিয়েছিল, তাদের মধ্যে আরও কিছু লোক আছে। কুরতুবীও একই যোগসূত্র ধরেন: তাদের মধ্যে আছে আরও কিছু লোক। একটি দলের কথা হয়েছে, সূরা এবার ফিরল আরেক দলের দিকে।"
+          },
+          {
+            "en": "The two groups have been told different things. Those of 9:102 hear 'asa Allahu an yatuba 'alayhim, perhaps Allah will turn to them, and in 9:103 a charity is to be taken from their wealth. This group is given twelve Arabic words and no such opening. Nothing is asked of them and nothing is promised. The verse tells only their state, the two ways it may end, and two names of Him who will decide. By the report of Ibn 'Abbas (RA) in at-Tabari, it speaks of people whose waiting was not yet over.",
+            "bn": "দুই দল দুই রকম কথা শুনেছে। ৯:১০২ আয়াতের লোকেরা শুনেছেন, আসাল্লাহু আন ইয়াতূবা আলাইহিম, হয়তো আল্লাহ তাঁদের দিকে ফিরবেন। ৯:১০৩ আয়াতে তাঁদের সম্পদ থেকে সদাকা নেওয়ার কথাও আছে। আর এই দলের ভাগে এল বারোটি আরবি শব্দ, তাতে তেমন কোনো ইশারা নেই। তাঁদের কাছে কিছু চাওয়া হয়নি, কোনো কথাও দেওয়া হয়নি। আয়াত শুধু জানায় তাঁদের অবস্থা, তার দুটি সম্ভাব্য পরিণতি, আর যিনি ফয়সালা করবেন তাঁর দুটি নাম। তাবারীতে ইবন আব্বাস (রাঃ)-এর বর্ণনা অনুযায়ী আয়াতটি এমন মানুষদের কথা বলছে, যাঁদের অপেক্ষা তখনো ফুরোয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Put Off, or Left Hoping",
+          "bn": "মুলতবি, নাকি আশায় রাখা"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi, al-Muyassar and as-Sa'di explain murjawna with one word, mu'akhkharun: put off, kept for later. The verb behind it can be said with a hamza or without one. At-Tabari calls these two dialects with one meaning and notes that reciters have read the word both ways. Al-Baghawi names the sides: the people of Madinah and of Kufa, apart from the reciter Abu Bakr, read murjawna without the hamza, and the others read with it. Al-Qurtubi names the reciters Hamza and al-Kisa'i for the reading without it.",
+            "bn": "বাগাভী, মুয়াসসার ও সা'দী মুরজাওনের ব্যাখ্যা দেন একটিই শব্দে, মুআখখারূন: যাঁদের ব্যাপার পিছিয়ে দেওয়া হয়েছে, পরের জন্য রেখে দেওয়া হয়েছে। এর মূল ক্রিয়াটি হামযা দিয়েও বলা যায়, হামযা ছাড়াও বলা যায়। তাবারী বলেন, এ দুটি আলাদা উপভাষা, অর্থ একই। তিনি জানান, কারীরা দুভাবেই পড়েছেন। কারা কীভাবে পড়েছেন, বাগাভী তা বলেন: মদীনার কারীরা এবং আবু বকর ছাড়া কুফার কারীরা পড়েন হামযা ছাড়া, আর বাকিরা হামযাসহ। হামযা ছাড়া পাঠের জন্য কুরতুবী নাম নেন দুই কারীর, হামযা ও কিসাঈ।"
+          },
+          {
+            "en": "Does the lighter form carry anything more? Al-Qurtubi relays two answers. On the first it comes from arjaytuhu, I put it off, and the sense does not change. Al-Mubarrad did not accept that. Arjaytuhu, he said, is not used for putting off; the word would rather be from raja', hope. A similar choice is met with arjih in 7:111. Heard al-Mubarrad's way, these people are not simply postponed but left with something to hope for. Al-Qurtubi sets both down without deciding, and this page does the same.",
+            "bn": "হামযা ছাড়া পাঠে কি বাড়তি কোনো অর্থ আছে? কুরতুবী দুটি জবাব আনেন। প্রথমটি হলো, শব্দটি এসেছে 'আরজাইতুহু' থেকে, মানে আমি তা পিছিয়ে দিলাম। তাতে অর্থ বদলায় না। মুবাররাদ এ কথা মানেননি। তাঁর মতে পিছিয়ে দেওয়া অর্থে 'আরজাইতুহু' বলা হয় না, শব্দটি বরং আসবে 'রাজা' থেকে, যার মানে আশা। ৭:১১১ আয়াতের 'আরজিহ' শব্দেও কাছাকাছি এক প্রশ্ন ওঠে। মুবাররাদের কানে শুনলে এই মানুষগুলোর ব্যাপার শুধু পিছিয়ে যায়নি, আশা করার মতো কিছুও তাঁদের হাতে থেকেছে। কুরতুবী দুটি মতই লিখে রাখেন, মীমাংসা করেন না। এখানেও তা-ই করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kept for Allah's Decision",
+          "bn": "ফয়সালা তোলা থাকল আল্লাহর কাছে"
+        },
+        "p": [
+          {
+            "en": "Li-amri Allah: the matter is put off to someone. At-Tabari reads the phrase as Allah's command and decree, al-Baghawi as Allah's judgement concerning them, and al-Muyassar says they are put off so that Allah may decide about them what He is going to decide. Ibn Ishaq, in at-Tabari, adds that the Messenger of Allah ﷺ put their matter off until their tawba came to them from Allah. He was there among them, the one people would turn to for an answer, and he left the answer where the verse leaves it.",
+            "bn": "লি-আমরিল্লাহ: ব্যাপারটি মুলতবি একজনের কাছে। তাবারী এর অর্থ করেন আল্লাহর আদেশ ও ফয়সালা। বাগাভী বলেন, তাঁদের ব্যাপারে আল্লাহর হুকুম। মুয়াসসারের কথায়, তাঁদের ব্যাপার পেছানো হয়েছে যাতে আল্লাহ তাঁদের বিষয়ে যে ফয়সালা করার তা করেন। তাবারীতে ইবন ইসহাক আরও জানান, আল্লাহর কাছ থেকে তাঁদের তওবা কবুলের খবর আসা পর্যন্ত রাসূলুল্লাহ ﷺ তাঁদের ব্যাপার মুলতবি রেখেছিলেন। তিনি তাঁদের মাঝেই ছিলেন, জবাবের জন্য মানুষ তাঁর কাছেই যেত। আয়াত জবাব যেখানে রেখেছে, তিনিও তা সেখানেই রেখে দিলেন।"
+          },
+          {
+            "en": "At-Tabari passes on what was said about the delay. These men regretted what they had done. They offered the Messenger ﷺ no excuse when he returned, and they did not tie themselves to the pillars. So Allah put off their matter until their tawba was sound; then He turned to them and pardoned them. Ibn 'Abbas (RA) says in at-Tabari that they were held for a stretch of time, not knowing whether they would be punished or turned to. The story of those who did tie themselves belongs to 9:103 and 9:105.",
+            "bn": "কেন এই দেরি, তা নিয়ে যা বলা হয়েছে তাবারী তা তুলে ধরেন। এই মানুষগুলো নিজেদের কাজের জন্য অনুতপ্ত ছিলেন। রাসূল ﷺ ফিরে এলে তাঁর কাছে তাঁরা কোনো অজুহাত পেশ করেননি, খুঁটির সঙ্গে নিজেদের বাঁধেনওনি। তাই তাঁদের তওবা খাঁটি হওয়া পর্যন্ত আল্লাহ তাঁদের ব্যাপার পিছিয়ে দিলেন। তারপর তাঁদের দিকে ফিরলেন, মাফ করে দিলেন। তাবারীতে ইবন আব্বাস (রাঃ) বলেন, কিছুকাল তাঁদের ব্যাপার ঝুলে ছিল। শাস্তি হবে, নাকি তওবা কবুল হবে, তাঁরা জানতেন না। যাঁরা নিজেদের বেঁধেছিলেন, তাঁদের কথা আছে ৯:১০৩ ও ৯:১০৫ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Named Once, With Honour",
+          "bn": "নাম একবার, সম্মানের সঙ্গে"
+        },
+        "p": [
+          {
+            "en": "Who were they? The commentators who identify them agree: the three of 9:118, Ka'b ibn Malik, Hilal ibn Umayya and Murara ibn ar-Rabi' (RA). At-Tabari relays this from Ibn 'Abbas, 'Ikrima, Mujahid, ad-Dahhak, Qatada and Ibn Ishaq, and Mujahid and Qatada give the names. Ibn Kathir shuts out a suspicion before it can start: their staying was not from doubt or hypocrisy. Their case was deferred, and then Allah accepted them.",
+            "bn": "তাঁরা কারা? যেসব তাফসীরকার পরিচয় দিয়েছেন, তাঁরা একমত: এঁরা ৯:১১৮ আয়াতের সেই তিনজন, কা'ব ইবন মালিক, হিলাল ইবন উমাইয়া ও মুরারা ইবনুর রাবী (রাঃ)। তাবারী এ কথা আনেন ইবন আব্বাস, ইকরিমা, মুজাহিদ, দাহহাক, কাতাদা ও ইবন ইসহাক থেকে। নামগুলো পাওয়া যায় মুজাহিদ ও কাতাদার বর্ণনায়। সন্দেহ মাথা তোলার আগেই ইবন কাসীর তা থামিয়ে দেন: কোনো সংশয় বা মুনাফিকি থেকে তাঁরা থেকে যাননি। তাঁদের ব্যাপার মুলতবি ছিল, পরে আল্লাহ তাঁদের কবুল করেছেন।"
+          },
+          {
+            "en": "The silence around them and the good news that ended it are told at 9:118, and Ka'b's truthfulness at 9:119. This page stays with the verse that came before the answer. A reader today can turn a page and see the ending; the three, while they waited, could not. None of the commentaries read here attaches a hadith to this verse itself. Ibn Kathir points ahead to the hadith of Ka'b (RA), and Ma'arif al-Qur'an names al-Bukhari and Muslim for the story, without quoting a narration on these words.",
+            "bn": "তাঁদের ঘিরে সেই নীরবতা আর তা শেষ করা সুসংবাদের কথা আছে ৯:১১৮ আয়াতের আলোচনায়, কা'ব (রাঃ)-এর সত্যবাদিতার কথা ৯:১১৯ আয়াতে। এ লেখা থাকছে জবাব আসার আগের আয়াতটি নিয়ে। আজকের পাঠক পাতা উল্টে শেষটা দেখে নিতে পারেন। অপেক্ষার দিনগুলোতে সেই তিনজন তা পারেননি। এখানে পড়া কোনো তাফসীরই খোদ এ আয়াতের সঙ্গে কোনো হাদিস জোড়েনি। ইবন কাসীর সামনে কা'ব (রাঃ)-এর হাদিস আসবে বলে জানান। মাআরিফুল কুরআন ঘটনাটির জন্য বুখারী ও মুসলিমের নাম নেয়, তবে এ আয়াতের কথার উপর কোনো বর্ণনা উদ্ধৃত করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What People Said Meanwhile",
+          "bn": "মাঝের সময়ে মানুষ যা বলছিল"
+        },
+        "p": [
+          {
+            "en": "While the answer was awaited, people spoke of the three in two ways. Ibn 'Abbas (RA) says, in at-Tabari, that some began to say, \"They are ruined!\", since no excuse had come down for them, while others said, \"Perhaps Allah will forgive them!\" Ad-Dahhak describes the Companions as two parties over the matter. One said ruined, when Allah had not sent down about these men what He had sent down about the others; the other said, \"Perhaps Allah will pardon them!\" Al-Baghawi repeats the two sayings without naming who reported them.",
+            "bn": "জবাব আসার আগের সময়টায় এই তিনজনকে নিয়ে মানুষের মুখে ছিল দুই রকম কথা। তাবারীতে ইবন আব্বাস (রাঃ) বলেন, তাঁদের পক্ষে কোনো ওজর নাযিল হয়নি দেখে কেউ কেউ বলতে শুরু করলেন, \"এঁরা শেষ হয়ে গেছেন!\" অন্যরা বললেন, \"হয়তো আল্লাহ এঁদের মাফ করে দেবেন!\" দাহহাকের বর্ণনায় এ নিয়ে সাহাবিরা ছিলেন দুই দলে। একটি দল বলছিলেন, শেষ হয়ে গেছেন, যখন অন্যদের ব্যাপারে আল্লাহ যা নাযিল করেছেন, এঁদের ব্যাপারে তা করেননি। আরেক দল বলছিলেন, \"হয়তো আল্লাহ এঁদের ক্ষমা করবেন!\" বাগাভীও কথা দুটি আনেন, তবে কার বর্ণনা তা বলেন না।"
+          },
+          {
+            "en": "No names are given on either side, and none are needed. Both parties had the same thing in front of them, which was silence. One heard bad news in it. The other answered with 'asa, perhaps, the word 9:102 had used for those who confessed. Neither had been told anything, and neither is blamed here. Then, says ad-Dahhak, Allah sent down His mercy and His forgiveness. What came was what the second party had hoped for.",
+            "bn": "কোনো পক্ষেরই কারও নাম বলা হয়নি, তার দরকারও নেই। দুই দলের সামনে ছিল একই জিনিস, নীরবতা। এক দল তাতে দুঃসংবাদ শুনলেন। অন্য দল জবাব দিলেন 'আসা' দিয়ে, মানে হয়তো। যাঁরা গুনাহ স্বীকার করেছিলেন, তাঁদের জন্য ৯:১০২ আয়াতে এ শব্দটিই এসেছিল। কোনো দলকেই তখনো কিছু জানানো হয়নি, আর এখানে কাউকেই দোষ দেওয়া হচ্ছে না। দাহহাক বলেন, এরপর আল্লাহ তাঁর রহমত ও মাগফিরাত নাযিল করলেন। যা এল, তা দ্বিতীয় দলের আশার সঙ্গেই মিলল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said as Servants Know It",
+          "bn": "বান্দার জানার মাপে বলা কথা"
+        },
+        "p": [
+          {
+            "en": "Imma yu'adhdhibuhum wa-imma yatubu 'alayhim: either He punishes them or He turns to them. Imma, says al-Qurtubi, is used in Arabic for one of two things. Was the matter unsettled, then, with Allah? He answers at once: Allah knows where all things end, but the address is to the servants according to what they know. Then he puts the meaning in a sentence: let their case, with you, rest on hope, because servants have no more than this. The grammar of the pair is looked at in 76:3.",
+            "bn": "ইম্মা ইউআযযিবুহুম ওয়া ইম্মা ইয়াতূবু আলাইহিম: হয় তিনি তাঁদের শাস্তি দেবেন, নয়তো তাঁদের দিকে ফিরবেন। কুরতুবী বলেন, আরবিতে 'ইম্মা' আসে দুটির একটি বোঝাতে। তাহলে কি আল্লাহর কাছেও ব্যাপারটি ঠিক হয়নি? সঙ্গে সঙ্গেই তিনি জবাব দেন: সবকিছুর পরিণতি আল্লাহ জানেন, তবে বান্দাদের সঙ্গে কথা বলা হচ্ছে তারা যেভাবে জানে সেভাবে। তারপর এক বাক্যে অর্থটা বলেন: তোমাদের কাছে তাঁদের ব্যাপার আশার উপর থাকুক, কারণ বান্দার হাতে এর বেশি কিছু নেই। শব্দজোড়ার ব্যাকরণ আছে ৭৬:৩ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "So the either belongs to our side of the matter. It tells the listener that neither half may be spoken of as known. And al-Qurtubi did not say, let their case rest on doubt. He said hope, raja', the word al-Mubarrad heard in murjawna, though the link between the two is our remark and not his. Ibn Kathir weighs the halves as well. They are under Allah's pardon, he says: if He wills He does the one, and if He wills the other, but His mercy overcomes His anger. The report that speaks of this mercy is at 10:19.",
+            "bn": "অর্থাৎ 'হয় এটি, নয় ওটি' কথাটা আমাদের দিক থেকে। দুটির কোনোটিকেই জানা কথা বলে চালানো যাবে না, শ্রোতাকে আয়াত এটাই জানিয়ে দেয়। কুরতুবী কিন্তু বলেননি, তাঁদের ব্যাপার সংশয়ের উপর থাকুক। তিনি বলেছেন 'রাজা', আশা। মুবাররাদ মুরজাওনের ভেতরে এ শব্দটিই শুনেছিলেন। তবে দুটির মিল আমাদের চোখে পড়া, কুরতুবীর বলা নয়। ইবন কাসীরও দুই দিক ওজন করেন। তাঁর কথায়, তাঁরা আল্লাহর ক্ষমার অধীনে। তিনি চাইলে একটি করবেন, চাইলে অন্যটি। তবে তাঁর রহমত তাঁর ক্রোধের উপর জয়ী। এই রহমতের হাদিসটি আছে ১০:১৯ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Both Outcomes Turn on Tawba",
+          "bn": "দুই পরিণতিই তওবাকে ঘিরে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari spells out what each half would mean. That He punishes them would mean that Allah holds them back from tawba, leaving them without His help, and then punishes them in the Hereafter for the sins they died upon. That He turns to them would mean that He enables them to make tawba, so that they turn back from their sins and He forgives them. As-Sa'di speaks in a similar way: if His wisdom calls for forgiving them, He forgives and turns to them; if it calls for leaving them unaided, without the way to tawba, He does that.",
+            "bn": "কোন পরিণতির মানে কী, তাবারী তা খুলে বলেন। শাস্তি দেওয়ার অর্থ হতো, আল্লাহ তাঁদের সাহায্য না করে তওবা থেকে আটকে রাখতেন, তারপর যে গুনাহ নিয়ে তাঁরা মারা যেতেন তার জন্য আখিরাতে শাস্তি দিতেন। আর তাঁদের দিকে ফেরার অর্থ, তিনি তাঁদের তওবার তাওফীক দেবেন, তাঁরা গুনাহ থেকে ফিরে আসবেন, তিনি মাফ করে দেবেন। সা'দীর কথাও কাছাকাছি: তাঁর হিকমত যদি মাফ করার দাবি করে, তিনি মাফ করবেন, তওবা কবুল করবেন। আর হিকমত যদি দাবি করে সাহায্য ছাড়া ছেড়ে দেওয়ার, তওবার তাওফীক না দেওয়ার, তবে তিনি তা-ই করবেন।"
+          },
+          {
+            "en": "On this reading the frightening half begins before the punishment. It begins where a person no longer turns back. As-Sa'di hears two things in the clause at once: a severe warning to those who stayed behind, and an urging to tawba and regret. Fear is stirred by the first possibility, and the second leaves a reason to move. And yatubu 'alayhim, the verb of that second half, returns when the answer comes: thumma taba 'alayhim, then He turned to them (9:118). Of the two halves, that is what happened.",
+            "bn": "এ পাঠে ভয়ের দিকটা শুরু হয় শাস্তিরও আগে। শুরু হয় সেখানে, যেখানে মানুষ আর ফিরে আসে না। সা'দী এ অংশে একসঙ্গে দুটি কথা শোনেন: যারা থেকে গিয়েছিল তাদের জন্য কঠিন সতর্কবাণী, আর তওবা ও অনুতাপের জন্য তাগিদ। প্রথম সম্ভাবনা ভয় জাগায়, দ্বিতীয়টি পা বাড়ানোর কারণ রেখে দেয়। দ্বিতীয় অংশের ক্রিয়াটি হলো 'ইয়াতূবু আলাইহিম'। জবাব যখন এল, এই ক্রিয়াই ফিরে এল: সুম্মা তাবা আলাইহিম, তারপর তিনি তাঁদের দিকে ফিরলেন (৯:১১৮)। দুই সম্ভাবনার মধ্যে ঘটেছিল এটিই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Names That Close It",
+          "bn": "যে দুই নামে আয়াতের শেষ"
+        },
+        "p": [
+          {
+            "en": "Wa-Allahu 'alimun hakim: and Allah is Knowing, Wise. The commentators tie both names to the waiting. He knows their matter, says at-Tabari, and what they are heading for, whether tawba or staying on the sin, and He is wise in directing them and all His creation, with no flaw entering His judgement. Ibn Kathir takes the knowledge as telling those who deserve punishment from those who deserve pardon. As-Sa'di says He knows the states of His servants and their intentions, and that He puts things in their places.",
+            "bn": "ওয়াল্লাহু আলীমুন হাকীম: আল্লাহ সব জানেন, তিনি প্রজ্ঞাময়। তাফসীরকারেরা দুটি নামকেই এই অপেক্ষার সঙ্গে মেলান। তাবারী বলেন, তিনি তাঁদের ব্যাপার জানেন। তাঁরা কোন দিকে যাচ্ছেন, তওবার দিকে নাকি গুনাহে থেকে যাওয়ার দিকে, তা-ও জানেন। তাঁদের আর গোটা সৃষ্টির পরিচালনায় তিনি প্রজ্ঞাময়, তাঁর ফয়সালায় কোনো ত্রুটি ঢোকে না। ইবন কাসীরের কাছে এই জ্ঞান মানে, কে শাস্তির যোগ্য আর কে ক্ষমার যোগ্য তা তিনি জানেন। সা'দী বলেন, তিনি বান্দাদের অবস্থা আর নিয়ত জানেন, প্রতিটি জিনিস তার জায়গায় রাখেন।"
+          },
+          {
+            "en": "The verse holds back the answer, but it does not hold back who has it. The three did not know, and the people around them did not know, so the sentence ends with the One who does. Without these names a long delay could look like being forgotten. With them it reads as a decision in the hands of One who sees the whole case, intentions included, and sets it where it belongs.",
+            "bn": "আয়াত জবাবটা আটকে রাখে, তবে জবাব কার কাছে তা আটকে রাখে না। তিনজন জানতেন না, চারপাশের মানুষও জানতেন না। তাই বাক্যটি শেষ হয় তাঁকে দিয়ে, যিনি জানেন। নাম দুটি না থাকলে লম্বা দেরি দেখে মনে হতে পারত, সবাই বুঝি ভুলে গেছে। নাম দুটি থাকায় বোঝা যায়, ফয়সালা এমন একজনের হাতে, যিনি নিয়তসহ পুরো ব্যাপারটাই দেখেন আর তাকে ঠিক জায়গায় রাখেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Leaving Another's Case Open",
+          "bn": "অন্যের ব্যাপারে রায় না দেওয়া"
+        },
+        "p": [
+          {
+            "en": "The verse describes three Companions in their own time, whose case was deferred and then accepted. It licenses nothing against any living person or community, and no blame of these three. No one may pronounce another person's case ruined, or speak as if Allah had told them how someone's story ends. When a person we know has fallen, or is slow to change, we can hope for them; their end is not ours to announce. The fear and hope in this verse have a nearer use: my own case, whose end I cannot see either. Fear keeps me from putting off tawba, and hope keeps me from giving up.",
+            "bn": "আয়াতটি বলছে নিজেদের যুগের তিনজন সাহাবির কথা, যাঁদের ব্যাপার মুলতবি ছিল, পরে কবুল হয়েছে। জীবিত কোনো মানুষ বা সমাজের বিরুদ্ধে কিছু করার বা বলার অনুমতি এতে নেই। এই তিনজনকে দোষ দেওয়ারও সুযোগ নেই। কারও ব্যাপারে 'ও শেষ' বলে রায় দেওয়ার অধিকার কারও নেই। কার পরিণতি কী, আল্লাহ যেন তা জানিয়ে দিয়েছেন, এমন সুরে কথা বলারও অধিকার নেই। চেনা কেউ যখন পড়ে যায়, বা বদলাতে দেরি করে, আমরা তার জন্য আশা রাখতে পারি। তার শেষ কেমন হবে, তা ঘোষণা করা আমাদের কাজ নয়। এ আয়াতের ভয় আর আশা কাজে লাগানোর জায়গা আরও কাছে: আমার নিজের ব্যাপার, যার শেষ আমিও দেখতে পাই না। ভয় থাকলে তওবা ফেলে রাখি না, আশা থাকলে হাল ছাড়ি না।"
+          },
+          {
+            "en": "Our own waiting is smaller, but it can feel alike: a tawba I cannot tell is accepted, a wrong I have owned and not yet had an answer to. The verse gives no date for its ending. It tells me whose decision it is, and that He is Knowing and Wise; al-Qurtubi adds that hope is the servant's share. On at-Tabari's reading even turning back is something He grants, so the wish to turn is worth asking Him for today. And while I wait, I can speak of others who wait as I would want to be spoken of.",
+            "bn": "আমাদের অপেক্ষা তাঁদের চেয়ে ছোট, তবু অনুভূতিটা কাছাকাছি হতে পারে। তওবা করেছি, কবুল হলো কি না জানি না। ভুল স্বীকার করেছি, এখনো কোনো সাড়া পাইনি। অপেক্ষা কবে ফুরোবে, আয়াত তার তারিখ দেয় না। আয়াত জানায় ফয়সালা কার হাতে, আর তিনি সব জানেন, তিনি প্রজ্ঞাময়। কুরতুবী যোগ করেন, বান্দার ভাগে আছে আশা। তাবারীর পাঠে ফিরে আসাটাও তাঁরই দেওয়া তাওফীক। তাই ফেরার ইচ্ছাটুকু আজই তাঁর কাছে চেয়ে নেওয়া যায়। আর যতদিন অপেক্ষায় আছি, অপেক্ষায় থাকা অন্যদের কথা সেভাবেই বলতে পারি, যেভাবে নিজের কথা শুনতে চাই।"
+          }
+        ]
+      }
+    ]
+  },
   "9:107": {
     "sections": [
       {
