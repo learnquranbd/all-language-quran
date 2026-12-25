@@ -59213,6 +59213,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Ask Allah for wisdom as the greater wealth, and show you have received it by following what you already know to be right.",
     "lessonBn": "হিকমতকেই বড় সম্পদ জেনে আল্লাহর কাছে চান, আর যা সঠিক বলে জানেন তা মেনে চলে দেখান যে আপনি তা পেয়েছেন।"
+  },
+  "2:215": {
+    "reflectionEn": "They asked what to spend, and the answer hardly pauses on the what. Whatever good you give, it says, here is where it goes: parents first, then relatives, orphans, people in need, and the traveller far from home. The list starts at my own door and walks outward until it meets a stranger on the road. I notice how easily I skip its first names, because giving to family brings no applause. Then the verse opens wider: whatever good you do, Allah knows it. Do, not only spend. So an empty purse does not put me outside these words. A visit, an errand, a meal carried across the street, each is known to Him. Whose name on that list have I been walking past?",
+    "reflectionBn": "তারা জানতে চেয়েছিল, কী খরচ করবে। উত্তর 'কী' নিয়ে প্রায় থামেইনি। ভালো যা-ই দাও, তা যাবে এদের কাছে: আগে মা-বাবা, তারপর আত্মীয়, ইয়াতীম, অভাবী মানুষ, আর বাড়ি থেকে দূরে থাকা মুসাফির। তালিকা শুরু হয় আমার নিজের দরজায়, তারপর হাঁটতে হাঁটতে পৌঁছে যায় পথের অচেনা মানুষের কাছে। খেয়াল করি, প্রথম নামগুলোই আমি কত সহজে এড়িয়ে যাই, কারণ পরিবারকে দিলে কেউ বাহবা দেয় না। তারপর আয়াত আরও বড় হয়: ভালো যা-ই করো, আল্লাহ তা জানেন। শুধু খরচ নয়, করা। তাই পকেট খালি হলেও আমি এ কথার বাইরে নই। দেখতে যাওয়া, কারও কাজ করে দেওয়া, রাস্তা পেরিয়ে এক বেলার খাবার পৌঁছে দেওয়া, সবই তিনি জানেন। তালিকার কার পাশ দিয়ে আমি না দেখে হেঁটে চলেছি?",
+    "pointsEn": [
+      "What do my parents, or the elders who raised me, need right now that they have not said aloud?",
+      "Which relative would be the last to tell me they are struggling, and when did I last ask?",
+      "Do I give more readily where people will see it than where only my family will know?",
+      "Is there a child without a provider, or someone stranded far from home, whom I could help this month?",
+      "When I have no money to give, what good do I still do, trusting that Allah knows it?"
+    ],
+    "pointsBn": [
+      "আমার মা-বাবা, কিংবা যে মুরব্বিরা আমাকে বড় করেছেন, তাঁদের এখন কী দরকার, যা তাঁরা মুখ ফুটে বলেননি?",
+      "কোন আত্মীয় কষ্টে থাকলেও আমাকে সবার শেষে জানাবেন? শেষ কবে আমি নিজে থেকে খোঁজ নিয়েছি?",
+      "মানুষ যেখানে দেখবে সেখানে দিতে কি আমার হাত বেশি খোলে, আর শুধু ঘরের লোক জানলে কম?",
+      "রোজগারের কেউ নেই এমন কোনো শিশু, কিংবা বাড়ি থেকে দূরে আটকে পড়া কোনো মানুষ কি আছে, যাকে এ মাসে সাহায্য করতে পারি?",
+      "হাতে দেওয়ার মতো টাকা না থাকলে আমি আর কোন ভালো কাজ করি, এই ভরসায় যে আল্লাহ তা জানেন?"
+    ],
+    "lessonEn": "Before asking how much to give, ask who is waiting: begin with your parents and those nearest to you, and count no good too small for Allah to know.",
+    "lessonBn": "কত দেবেন ভাবার আগে ভাবুন কে অপেক্ষায় আছে। শুরু করুন মা-বাবা ও সবচেয়ে কাছের মানুষদের দিয়ে, আর কোনো ভালো কাজকেই এত ছোট ভাববেন না যে আল্লাহ তা জানবেন না।"
   }
 };
 

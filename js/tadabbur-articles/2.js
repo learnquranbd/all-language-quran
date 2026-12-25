@@ -18091,6 +18091,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:215": {
+    "sections": [
+      {
+        "h": {
+          "en": "What, How, or Where?",
+          "bn": "কী, কীভাবে, নাকি কোথায়?"
+        },
+        "p": [
+          {
+            "en": "Yas'alunaka madha yunfiqun: they ask you what they should spend. At-Tabari paraphrases a question with two parts: your companions ask you, O Muhammad, which things from their wealth they should give in charity, and on whom they should spend them. As-Sa'di hears the same breadth, saying the question covers both what is spent and the person it is spent on. The Muyassar too has them asking which kinds of their wealth to give, seeking nearness to Allah, and to whom.",
+            "bn": "ইয়াসআলূনাকা মাযা ইউনফিকূন: তারা আপনাকে জিজ্ঞেস করে, কী খরচ করবে। তাবারীর ব্যাখ্যায় প্রশ্নটার দুই ভাগ: হে মুহাম্মাদ, আপনার সাহাবীরা জানতে চান, নিজেদের সম্পদ থেকে কোন জিনিস তাঁরা দান করবেন, আর কাদের জন্য খরচ করবেন। সা'দীও প্রশ্নটাকে এতটাই চওড়া দেখেন। তাঁর কথায়, যা খরচ হয় আর যার জন্য খরচ হয়, দুটোই এর মধ্যে আছে। মুয়াসসারেও তা-ই: আল্লাহর নৈকট্য চেয়ে কোন ধরনের সম্পদ তাঁরা দেবেন, আর কাদের দেবেন।"
+          },
+          {
+            "en": "Others heard a different word behind it. Ibn Kathir gives the meaning as 'they ask you how they should spend', and says Ibn 'Abbas (RA) and Mujahid said this. Ibn Jurayj, in at-Tabari, has the believers asking the Messenger of Allah ﷺ where they should put their wealth. What, how, where: the commentators do not settle on a single word, yet they read the answer alike. It names the places where giving should go.",
+            "bn": "অন্যরা প্রশ্নটার পেছনে আলাদা শব্দ শুনেছেন। ইবন কাসীর অর্থ করেন, 'তারা আপনাকে জিজ্ঞেস করে, কীভাবে খরচ করবে', আর বলেন এ কথা ইবন আব্বাস (রাঃ) ও মুজাহিদের। তাবারীর বর্ণনায় ইবন জুরায়জ বলেন, মুমিনরা রাসূলুল্লাহ ﷺ-কে জিজ্ঞেস করেছিলেন, নিজেদের সম্পদ কোথায় রাখবেন। কী, কীভাবে, কোথায়: তাফসীরকারেরা এক শব্দে এসে মেলেননি। তবে উত্তরটা তাঁরা একইভাবে পড়েছেন। দান কোথায় যাবে, আয়াত সেই জায়গাগুলোর নাম বলে দেয়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an marks a turn in the surah here. Before this came broad commands: enter Islam completely, spend, stand firm under hardship, which is also the theme of 2:214 just before. From here come details on wealth, life, marriage and divorce, given as answers to the Companions' questions. Mujahid says of this question, in at-Tabari: they asked, and were given a ruling on it.",
+            "bn": "মাআরিফুল কুরআনের চোখে সূরা এখানে মোড় নেয়। এর আগে ছিল মোটা দাগের হুকুম: পুরোপুরি ইসলামে ঢোকো, খরচ করো, কষ্টে অটল থাকো। শেষ কথাটা ঠিক আগের ২:২১৪ আয়াতেরও বিষয়। এখান থেকে শুরু হয় সম্পদ, জীবন, বিয়ে ও তালাকের খুঁটিনাটি, সাহাবীদের প্রশ্নের জবাব হয়ে। তাবারীতে মুজাহিদ এ প্রশ্ন নিয়ে বলেন, তাঁরা জিজ্ঞেস করেছিলেন, আর এ বিষয়ে তাঁদের ফতোয়া দেওয়া হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Elder With Much Wealth",
+          "bn": "অনেক সম্পদের এক বৃদ্ধ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi and al-Baghawi both say the verse came down about 'Amr ibn al-Jamuh (RA), an old man with wealth. In al-Qurtubi's telling he said: O Messenger of Allah, my wealth is plentiful, so with what shall I give charity, and on whom shall I spend? In al-Baghawi's telling the words are 'we' rather than 'I'. Neither of them gives a chain for it here, or a grading, so it stands in this article as their report and not as an established occasion.",
+            "bn": "কুরতুবী ও বাগাভী দুজনেই বলেন, আয়াতটি নাযিল হয়েছে আমর ইবন আল-জামূহ (রাঃ)-কে নিয়ে। তিনি ছিলেন বৃদ্ধ, আর তাঁর সম্পদ ছিল। কুরতুবীর বর্ণনায় তিনি বলেন: হে আল্লাহর রাসূল, আমার সম্পদ অনেক, আমি কী দিয়ে দান করব, আর কার জন্য খরচ করব? বাগাভীর বর্ণনায় কথাটা 'আমি' নয়, 'আমরা' দিয়ে। এখানে তাঁদের কেউই সনদ দেননি, মানও বলেননি। তাই এ লেখায় ঘটনাটি রইল তাঁদের বর্ণনা হিসেবে, প্রমাণিত শানে নুযূল হিসেবে নয়।"
+          },
+          {
+            "en": "Another report makes the askers many. Ibn Jurayj, with at-Tabari's chain to him, says simply that the believers asked. Ma'arif al-Qur'an sets the reports side by side: 'Amr's question, which it takes from Ibn al-Mundhir, and at-Tabari's narration that it came from Muslims in general. The verse itself says only 'they' and names nobody. The same question returns in 2:219, and the article there carries 'Amr's part further.",
+            "bn": "আরেক বর্ণনায় প্রশ্নকারী অনেকে। ইবন জুরায়জ, তাবারীর দেওয়া সনদে, শুধু বলেন যে মুমিনরা জিজ্ঞেস করেছিলেন। মাআরিফুল কুরআন বর্ণনাগুলো পাশাপাশি রাখে: ইবনুল মুনযির থেকে আমরের প্রশ্ন, আর তাবারী থেকে সাধারণ মুসলিমদের প্রশ্ন। আয়াত নিজে শুধু বলে 'তারা', কারও নাম নেয় না। একই প্রশ্ন ২:২১৯ আয়াতে ফিরে আসে, আর আমরের কথা সেখানকার লেখায় আরও এগোয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Reply Turns to Whom",
+          "bn": "উত্তর ঘুরল মানুষের দিকে"
+        },
+        "p": [
+          {
+            "en": "Qul ma anfaqtum min khayrin fa-lil-walidayn: say, whatever good you spend is for parents, and then the rest of the list. They had asked what, and the reply lays its weight on whom. Ma'arif al-Qur'an explains this by dividing the question. The where was given more importance and answered openly; the what was answered in passing, by the closing words about whatever good you do. The hint, it says, is that Allah has set no restriction on the amount, and whatever a person spends within his capacity earns its reward.",
+            "bn": "কুল মা আনফাকতুম মিন খাইরিন ফালিল ওয়ালিদাইন: বলুন, ভালো যা-ই তোমরা খরচ করো, তা মা-বাবার জন্য, তারপর তালিকার বাকিদের জন্য। তারা জিজ্ঞেস করেছিল 'কী', অথচ উত্তরের জোর পড়ল 'কার জন্য' কথাটার উপর। মাআরিফুল কুরআন প্রশ্নটাকে ভাগ করে এর ব্যাখ্যা দেয়। 'কোথায়' অংশটা বেশি গুরুত্ব পেয়েছে, তাই তার জবাব এসেছে খোলাখুলি। 'কী' অংশের জবাব এসেছে প্রসঙ্গক্রমে, ভালো যা-ই করো, শেষের এই কথায়। মাআরিফ বলে, এতে ইঙ্গিত আছে যে আল্লাহ পরিমাণ বেঁধে দেননি। সাধ্যমতো যা-ই খরচ করা হোক, তার প্রতিদান আছে।"
+          },
+          {
+            "en": "The what is not wholly absent, though. It sits in a small phrase, min khayr, of good. At-Tabari and al-Baghawi gloss khayr here as wealth. As-Sa'di adds, whether little or much, and the Muyassar, whatever comes easily to you from the kinds of lawful and wholesome wealth. So the verse names no figure, yet it calls what is handed over good. When the question returns in 2:219 the reply does turn to the amount, what is left over.",
+            "bn": "তবে 'কী' একেবারে হারিয়ে যায়নি। ছোট এক কথায় তা রয়ে গেছে: মিন খাইর, ভালো কিছু। তাবারী ও বাগাভী বলেন, এখানে খাইর মানে সম্পদ। সা'দী যোগ করেন, অল্প হোক বা বেশি। মুয়াসসার বলে, হালাল ও পবিত্র সম্পদের মধ্যে যা তোমাদের জন্য সহজ হয়। আয়াত তাই কোনো অঙ্ক বলে না, তবে হাতে তুলে দেওয়া জিনিসটাকে ডাকে 'ভালো' বলে। ২:২১৯ আয়াতে প্রশ্নটা ফিরে এলে উত্তর যায় পরিমাণের দিকে, যা বাড়তি থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Parents Head the List",
+          "bn": "তালিকার শুরুতে মা-বাবা"
+        },
+        "p": [
+          {
+            "en": "Why parents first? As-Sa'di answers that the people with the strongest claim on your giving, most deserving to be put forward, are those whose right over you is greatest, and these are the two parents, whom it is obligatory to honour and forbidden to wrong. Then he makes it concrete. Among the greatest forms of birr towards them is spending on them, and among the greatest forms of 'uquq, failing them in their right, is to leave off spending on them.",
+            "bn": "মা-বাবা কেন সবার আগে? সা'দী বলেন, আপনার খরচে যাদের দাবি সবচেয়ে জোরালো, যাদের এগিয়ে রাখা সবচেয়ে উচিত, তারা হলো যাদের হক আপনার উপর সবচেয়ে বড়। আর তাঁরা হলেন মা-বাবা দুজন। তাঁদের সঙ্গে সদ্ব্যবহার ওয়াজিব, তাঁদের হক নষ্ট করা হারাম। তারপর তিনি কথাটাকে হাতে-কলমে নামিয়ে আনেন। তাঁদের প্রতি সবচেয়ে বড় সদ্ব্যবহারের মধ্যে আছে তাঁদের জন্য খরচ করা। আর সবচেয়ে বড় উকূক বা হক নষ্টের মধ্যে আছে তাঁদের জন্য খরচ ছেড়ে দেওয়া।"
+          },
+          {
+            "en": "For this reason, as-Sa'di says, supporting them is a duty on a child of means, and al-Qurtubi too speaks of a well-off man's duty to provide food, clothing and the like for parents in need. The finer rulings belong with scholars who know a family's circumstances, and this article gives none. What anyone can take from the order is simple. A parent's need does not wait for whatever charity leaves over. It is where the list begins.",
+            "bn": "এ কারণেই, সা'দী বলেন, সচ্ছল সন্তানের উপর তাঁদের খরচ চালানো ওয়াজিব। কুরতুবীও বলেন, মা-বাবা অভাবী হলে তাঁদের খাবার, কাপড় ও এমন সব প্রয়োজন মেটানো সচ্ছল মানুষের দায়িত্ব। এর খুঁটিনাটি মাসআলা সেই আলেমদের কাছে জানার বিষয়, যাঁরা পরিবারের অবস্থা জানেন। এ লেখা কোনো ফতোয়া দেয় না। তবে এ ক্রম থেকে সবাই একটা সহজ কথা নিতে পারেন। দান করে যা বাঁচবে, মা-বাবার প্রয়োজন তার অপেক্ষায় পড়ে থাকে না। তালিকা শুরুই হয় সেখান থেকে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an widens what counts. Even a gift given or food served to parents and other near relatives, if the intention is to obey Allah, is included in spending in His way and will be rewarded by Him. It adds a balance. Giving that hurts the giver's own family, overrides their due rights and leaves them in straitened circumstances is no act of merit, and a person who leaves debts unpaid yet goes on pouring money into voluntary charity is not liked in the sight of Allah.",
+            "bn": "কী কী এর মধ্যে পড়ে, মাআরিফুল কুরআন তা আরও খুলে বলে। মা-বাবা ও কাছের আত্মীয়কে দেওয়া উপহার, কিংবা তাঁদের সামনে রাখা খাবারও আল্লাহর পথে খরচ, যদি নিয়ত থাকে আল্লাহর আনুগত্যের। তাঁর কাছে এরও সওয়াব আছে। সঙ্গে আছে ভারসাম্যের কথা। নিজের পরিবারকে কষ্টে ফেলে, তাদের হক ডিঙিয়ে, টানাটানিতে রেখে দান করায় কোনো নেকি নেই। আর যে ঋণ শোধ না করে নফল দানে টাকা ঢেলে চলে, সে আল্লাহর কাছে পছন্দনীয় নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nearest, Then Next Nearest",
+          "bn": "আগে কাছের, তারপর তার পরের"
+        },
+        "p": [
+          {
+            "en": "Then al-aqrabin, the relatives. As-Sa'di reads them in their degrees, the nearest and then the next nearest, according to closeness and need, and says that spending on them is both charity and the keeping of ties. Ibn Zayd was asked about this part of the verse, and at-Tabari records his answer: this belongs to voluntary giving; He is saying that they have more right to your surplus than others do.",
+            "bn": "তারপর আল-আকরাবীন, আত্মীয়রা। সা'দী তাদের দেখেন স্তরে স্তরে: সবচেয়ে কাছের জন, তারপর তার পরের জন, নৈকট্য আর প্রয়োজন বুঝে। তাদের জন্য খরচ করা যেমন সদকা, তেমনি আত্মীয়তা রক্ষাও। আয়াতের এ অংশ নিয়ে ইবন যায়দকে জিজ্ঞেস করা হয়েছিল। তাবারী তাঁর উত্তর তুলে ধরেন: এ হলো নফল দানের কথা। আল্লাহ বলছেন, তোমার বাড়তি সম্পদে অন্যদের চেয়ে তাদের হক বেশি।"
+          },
+          {
+            "en": "To this list Ibn Kathir joins a hadith without naming its collector. Its words are in Sunan an-Nasa'i (2532), from Tariq al-Muharibi, who said: \"We came to Madinah, and there was the Messenger of Allah ﷺ standing on the pulpit, addressing the people and saying: The hand of the giver is the upper hand. Begin with those you support: your mother and your father, your sister and your brother, then the nearest to you, then the next nearest.\" (our translation). An-Nasa'i notes that it is abridged and gives no grading there. The article on 31:14 has a similar narration.",
+            "bn": "এ তালিকার সঙ্গে ইবন কাসীর এক হাদীস মেলান, তবে কার সংকলনে আছে তা বলেন না। কথাগুলো পাওয়া যায় সুনানে নাসাঈতে (২৫৩২), তারিক আল-মুহারিবী থেকে। তিনি বলেন: \"আমরা মদীনায় এলাম। দেখি রাসূলুল্লাহ ﷺ মিম্বরে দাঁড়িয়ে মানুষের উদ্দেশে খুতবা দিচ্ছেন আর বলছেন: দাতার হাতই উপরের হাত। যাদের ভরণপোষণ তুমি করো, তাদের দিয়ে শুরু করো: তোমার মা ও তোমার বাবা, তোমার বোন ও তোমার ভাই, তারপর যে তোমার সবচেয়ে কাছের, তারপর যে তার পরের কাছের।\" (আমাদের অনুবাদ)। নাসাঈ জানান বর্ণনাটি সংক্ষেপিত, আর সেখানে কোনো মান বলেন না। ৩১:১৪ আয়াতের লেখায় কাছাকাছি এক বর্ণনা আছে।"
+          },
+          {
+            "en": "Another narration is general, and none of these commentaries ties it to the verse. Muslim records in his Sahih (995) from Abu Hurayra (RA) that the Messenger of Allah ﷺ said: \"Of the dinar you spend as a contribution in Allah's path, or to set free a slave, or as a sadaqa given to a needy, or to support your family, the one yielding the greatest reward is that which you spent on your family.\" The other three are not made small by this. It answers whoever thinks bread bought for the house hardly counts.",
+            "bn": "আরেকটি বর্ণনা সাধারণ, এ তাফসীরগুলোর কোনোটিই তা এ আয়াতের সঙ্গে জুড়ে দেয় না। মুসলিম তাঁর সহীহ গ্রন্থে (৯৯৫) আবূ হুরায়রা (রাঃ) থেকে বর্ণনা করেন, রাসূলুল্লাহ ﷺ বলেছেন: \"একটি দীনার তুমি আল্লাহর পথে খরচ করেছ, একটি দীনার গোলাম আযাদ করতে, একটি দীনার মিসকীনকে সদকা করেছ, আর একটি দীনার খরচ করেছ নিজের পরিবারের জন্য। এগুলোর মধ্যে সওয়াবে সবচেয়ে বড় সেটি, যা তুমি পরিবারের জন্য খরচ করেছ।\" বাকি তিনটি এতে ছোট হয়ে যায় না। তবে ঘরের জন্য কেনা রুটিকে যে তেমন কিছু মনে করে না, তার জবাব এখানে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Beyond the Family Door",
+          "bn": "ঘরের দরজা পেরিয়ে"
+        },
+        "p": [
+          {
+            "en": "After family the list steps outside, and as-Sa'di gives a reason for each group. Orphans are the young who have nobody earning for them; they cannot yet manage their own interests, so Allah commended them to His servants out of mercy. The needy are those whom want has brought to a standstill, and they are given to so that their needs are met and they are made self-sufficient. The wayfarer is the stranger cut off in a land not his own, helped with what carries him to where he is going.",
+            "bn": "পরিবারের পর তালিকা ঘরের বাইরে পা রাখে, আর সা'দী প্রতিটি দলের জন্য কারণ বলেন। ইয়াতীম হলো সেই ছোটরা, যাদের হয়ে আয় করার কেউ নেই। নিজেদের ভালোমন্দ তারা এখনো সামলাতে পারে না, তাই আল্লাহ দয়া করে বান্দাদের কাছে তাদের সঁপে দিয়েছেন। মিসকীন হলো তারা, অভাব যাদের থমকে দিয়েছে। তাদের দেওয়া হয়, যাতে প্রয়োজন মেটে আর তারা স্বাবলম্বী হয়। মুসাফির হলো পরদেশে আটকে পড়া অচেনা মানুষ। গন্তব্যে পৌঁছানোর মতো খরচ দিয়ে তাকে সাহায্য করা হয়।"
+          },
+          {
+            "en": "At-Tabari sets 2:177 beside this verse, and al-Qurtubi 30:38; neither of those names the parents separately, as 2:215 does. Ibn Kathir relates that Maymun ibn Mihran recited this verse and said: these are the places for spending; He mentioned in them no drum and no pipe, no pictures of wood and no coverings for walls. The remark is his own, and it is cited here as a way of reading a household's accounts, not as a ruling on those things. Set the verse's names beside a month's spending, and see what reached them.",
+            "bn": "এ আয়াতের পাশে তাবারী রাখেন ২:১৭৭ আয়াতকে, আর কুরতুবী ৩০:৩৮ আয়াতকে। ও দুটির কোনোটিতে মা-বাবার নাম আলাদা করে আসেনি, ২:২১৫ আয়াতে এসেছে। ইবন কাসীর জানান, মায়মূন ইবন মিহরান এ আয়াত তিলাওয়াত করে বলেছিলেন: এগুলোই খরচের জায়গা। এর মধ্যে আল্লাহ ঢোল বা বাঁশির কথা বলেননি, কাঠের ছবি বা দেয়াল ঢাকার কাপড়ের কথাও না। মন্তব্যটা তাঁর নিজের। এখানে তা আনা হলো সংসারের হিসাব পড়ার এক উপায় হিসেবে, ওসব জিনিসের হুকুম হিসেবে নয়। এক মাসের খরচের পাশে আয়াতের নামগুলো রেখে দেখুন, তাদের কাছে কতটা পৌঁছেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Zakah Comes In",
+          "bn": "যাকাতের সঙ্গে সম্পর্ক কী"
+        },
+        "p": [
+          {
+            "en": "Did zakah replace this verse? As-Suddi, through at-Tabari's chain, said that on the day it came down there was no zakah, only what a man spent on his family and gave in charity, and that zakah then abrogated it. Al-Baghawi reports the same from the people of tafsir, unnamed. Al-Qurtubi relays a correction from Ibn 'Atiyyah: al-Mahdawi had ascribed to as-Suddi that the verse was about obligatory zakah itself, with the parents later removed from it, and that ascription was a mistake.",
+            "bn": "যাকাত কি এ আয়াতের জায়গা নিয়ে নিয়েছে? তাবারীর সনদে সুদ্দী বলেন, আয়াতটি যেদিন নাযিল হয় সেদিন যাকাত ছিল না। ছিল শুধু পরিবারের জন্য মানুষের খরচ, আর তার সদকা। পরে যাকাত তা মানসুখ করে। বাগাভী একই কথা বলেন তাফসীরবিদদের বরাতে, কারও নাম না নিয়ে। কুরতুবী এখানে ইবন আতিয়্যার এক সংশোধনী আনেন। মাহদাবী সুদ্দীর নামে বলেছিলেন যে আয়াতটি ফরয যাকাতেরই কথা, পরে তা থেকে মা-বাবাকে বাদ দেওয়া হয়। ইবন আতিয়্যার মতে, সুদ্দীর নামে এ কথা বলা ভুল।"
+          },
+          {
+            "en": "Others read it as voluntary giving, and on that reading, al-Qurtubi notes, nothing is cancelled. Ibn Jurayj said this is voluntary spending, and zakah is something apart from all of it. Ibn Zayd counted it among the voluntary deeds, and Muqatil ibn Hayyan, in Ibn Kathir, said the same. Ma'arif al-Qur'an reasons from the wording: zakah has a fixed threshold and a fixed rate, and the verse mentions neither. That also explains, it says, how parents can be named here although zakah is not given to them.",
+            "bn": "অন্যরা আয়াতটিকে নফল দানের কথা হিসেবে পড়েন। কুরতুবী বলেন, এ পাঠে কিছুই রহিত হয় না। ইবন জুরায়জ বলেন, এ হলো নফল খরচ, আর যাকাত এসবের বাইরে আলাদা জিনিস। ইবন যায়দ একে নফল আমলের মধ্যে ধরেন। ইবন কাসীরের বর্ণনায় মুকাতিল ইবন হাইয়ানও তা-ই বলেন। মাআরিফুল কুরআন যুক্তি দেয় আয়াতের কথা থেকে। যাকাতের নিসাব ও হার দুটোই নির্ধারিত, অথচ আয়াতে তার কোনোটিই নেই। মাআরিফের মতে, এতে আরেকটা খটকাও কাটে। মা-বাবাকে যাকাত দেওয়া হয় না, তবু এখানে তাঁদের নাম আছে।"
+          },
+          {
+            "en": "At-Tabari weighs as-Suddi's view and calls it possible, as something else is possible, but finds no proof of it in the verse. Allah may equally be urging people, he says, to spend on parents, relatives and the others named even where supporting them is not a duty, and teaching His servants the places of merit where spending goes. This, he adds, is what Ibn Jurayj's words say. Ibn Kathir says of the abrogation claim only that it is open to question. This article reports the sides and settles nothing.",
+            "bn": "তাবারী সুদ্দীর মতটা ওজন করে বলেন, এটা হতে পারে, অন্যটাও হতে পারে, কিন্তু আয়াতে এর পক্ষে কোনো দলিল নেই। তাঁর কথায়, এমনও হতে পারে যে আল্লাহ মা-বাবা, আত্মীয় ও বাকিদের জন্য খরচে উৎসাহ দিচ্ছেন, যেখানে তাদের ভরণপোষণ ওয়াজিব নয় সেখানেও। আর বান্দাদের চিনিয়ে দিচ্ছেন খরচের ফযিলতের জায়গাগুলো। তিনি বলেন, ইবন জুরায়জের কথাতেও এ মতই আছে। মানসুখ হওয়ার দাবি নিয়ে ইবন কাসীর শুধু বলেন, এতে প্রশ্ন আছে। এ লেখা সব পক্ষের কথা তুলে ধরে, কোনো রায় দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From Spending to Doing",
+          "bn": "খরচ থেকে কাজের দিকে"
+        },
+        "p": [
+          {
+            "en": "Wa ma taf'alu min khayrin fa-inna llaha bihi 'alim: and whatever good you do, Allah knows it. The word khayr returns, but now it is about doing, not spending. As-Sa'di explains the change. Allah singled out these groups because their need is severe, then made the statement general. This khayr takes in charity to them and to others, and beyond that every kind of obedience and act of nearness, since all of them enter under the name of good.",
+            "bn": "ওয়া মা তাফআলূ মিন খাইরিন ফাইন্নাল্লাহা বিহী আলীম: আর ভালো যা-ই তোমরা করো, আল্লাহ তা জানেন। খাইর শব্দটি আবার ফিরে এল, তবে এবার কথা খরচের নয়, করার। সা'দী বদলটা খুলে বলেন। এ মানুষগুলোর প্রয়োজন তীব্র, তাই আল্লাহ আগে আলাদা করে তাদের কথা বললেন, তারপর কথাটা সবার জন্য খুলে দিলেন। এ খাইরের মধ্যে আছে তাদের ও অন্যদের দেওয়া সদকা। আছে সব রকমের ইবাদত আর নৈকট্যের আমলও, কারণ সবই 'ভালো' নামের ভেতরে পড়ে।"
+          },
+          {
+            "en": "What does His knowing carry? Al-Qurtubi says the verse is outwardly a statement and contains a promise of recompense. At-Tabari says He counts it for you until He pays you your rewards in full on the Day of Resurrection, and Ibn Kathir that He wrongs nobody by the weight of an atom. As-Sa'di names what is weighed: a person's intention and sincerity, how much or little was spent, how severe the need for it was, and how far it reached and helped.",
+            "bn": "তাঁর জানার ভেতরে কী আছে? কুরতুবী বলেন, আয়াতের বাইরের রূপ খবর দেওয়ার, আর তার ভেতরে আছে প্রতিদানের ওয়াদা। তাবারী বলেন, তিনি তোমাদের জন্য তা গুনে রাখছেন, কিয়ামতের দিন পুরো সওয়াব বুঝিয়ে দেওয়া পর্যন্ত। ইবন কাসীর বলেন, তিনি কারও উপর অণু পরিমাণ জুলুমও করেন না। কী কী ওজন হয়, সা'দী তা বলে দেন: মানুষের নিয়ত ও ইখলাস, খরচ কম না বেশি, তার প্রয়োজন কত তীব্র ছিল, আর তা কতদূর পৌঁছে কতটা কাজে লাগল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Small Purse, Known Good",
+          "bn": "অল্প সামর্থ্য, জানা আমল"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di's measures leave room for people with little. The amount is among them, but so are intention, sincerity and the need that was met. Someone with nothing to send can still do good in the wide sense he describes, and Allah knows that too. So the verse gives nobody grounds to shame a person for what they cannot give.",
+            "bn": "সা'দীর এ হিসাবে অল্প সামর্থ্যের মানুষের জন্যও জায়গা আছে। পরিমাণ সেখানে আছে, তবে পাশেই আছে নিয়ত, ইখলাস আর যে প্রয়োজন মিটল তার কথা। যার পাঠানোর মতো কিছু নেই, সে-ও তাঁর বলা বড় অর্থে ভালো কাজ করতে পারে, আর আল্লাহ তা-ও জানেন। তাই কেউ দিতে পারছে না বলে তাকে লজ্জা দেওয়ার সুযোগ এ আয়াত কাউকে দেয় না।"
+          },
+          {
+            "en": "For a reader with something to give, the verse suggests an order of looking. Is there a need in my parents' home that they have not mentioned? After them, which relative is nearest, and which is most in want? Which child has lost the provider, who is struggling, and who is stranded away from home? The question began with what. The answer turns our eyes to whom, and closes by saying that Allah knows whatever good is done, whether people see it or not.",
+            "bn": "যার দেওয়ার মতো কিছু আছে, আয়াত তাকে দেখার এক ক্রম ধরিয়ে দেয়। মা-বাবার ঘরে এমন কোনো প্রয়োজন কি আছে, যা তাঁরা মুখে বলেননি? তাঁদের পর কোন আত্মীয় সবচেয়ে কাছের, আর কার অভাব সবচেয়ে বেশি? কোন শিশু তার রোজগারের মানুষটিকে হারিয়েছে, কে হিমশিম খাচ্ছে, কে বাড়ি থেকে দূরে আটকে আছে? প্রশ্ন শুরু হয়েছিল 'কী' দিয়ে। উত্তর আমাদের চোখ ফেরাল 'কার জন্য' তার দিকে, আর শেষ হলো এ কথায়: ভালো যা-ই করা হোক, মানুষ দেখুক বা না দেখুক, আল্লাহ তা জানেন।"
+          }
+        ]
+      }
+    ]
+  },
   "2:216": {
     "sections": [
       {
