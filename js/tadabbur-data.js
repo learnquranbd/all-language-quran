@@ -61673,6 +61673,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not let I have heard this before end your listening, and do not count as yours a good deed you only say you could do.",
     "lessonBn": "'এ তো আগেই শুনেছি' বলে শোনা থামিয়ে দেবেন না, আর যে ভালো কাজ শুধু চাইলে পারি বলেই রেখে দিয়েছেন, তাকে নিজের আমল বলে গুনবেন না।"
+  },
+  "8:25": {
+    "reflectionEn": "I tend to read warnings as though they were written for the people who do the wrong. This one is spoken to believers, and it says the harm will not stop at those who wronged. What I see and leave alone does not stay on someone else's side of the room. That is uncomfortable, because it is so easy to call my silence patience, or politeness, or minding my own affairs. The verse gives me no right to look at people in a calamity and guess what they did. It turns me towards the wrong that is near me, the one I could have answered with a gentle word, and asks why I said nothing.",
+    "reflectionBn": "সতর্কতার কথা পড়লে আমি ধরে নিই, এ বুঝি তাদের জন্য যারা অন্যায় করে। এ আয়াত কিন্তু মুমিনদেরই বলছে, আর বলছে, ক্ষতিটা শুধু জালিমদের গায়ে লেগে থেমে যাবে না। যা আমি দেখেও ছেড়ে দিই, তা ঘরের ওপাশে অন্যের হয়ে পড়ে থাকে না। কথাটা অস্বস্তির। কারণ নিজের চুপ থাকাকে ধৈর্য, ভদ্রতা কিংবা 'নিজের কাজ নিয়ে থাকা' বলে চালিয়ে দেওয়া খুব সহজ। বিপদে পড়া মানুষের দিকে তাকিয়ে তারা কী করেছিল তা আন্দাজ করার অধিকার এ আয়াত আমাকে দেয় না। সে আমাকে ফেরায় আমার কাছের অন্যায়টার দিকে, নরম একটা কথায় যার জবাব দিতে পারতাম। আর জিজ্ঞেস করে, আমি কিছু বললাম না কেন।",
+    "pointsEn": [
+      "What wrong have I seen lately, at home or at work, that I could have spoken about and did not?",
+      "When I stay quiet, what do I call it: patience, politeness, fear, or comfort?",
+      "Is there a quarrel I am walking towards that I would do better to sit out?",
+      "When I hear of people struck by a disaster, do I pray for them and help, or start guessing at their sins?",
+      "Which fault of my own are the people around me already paying for?"
+    ],
+    "pointsBn": [
+      "ঘরে বা কাজের জায়গায় সম্প্রতি কোন অন্যায় চোখে পড়েছে, যা নিয়ে আমি কথা বলতে পারতাম অথচ বলিনি?",
+      "চুপ থাকলে তার কী নাম দিই আমি: ধৈর্য, ভদ্রতা, ভয়, নাকি আরাম?",
+      "এমন কোনো ঝগড়ার দিকে কি এগিয়ে যাচ্ছি, যা থেকে দূরে বসে থাকাই আমার জন্য ভালো?",
+      "কোনো বিপদে মানুষ আক্রান্ত হয়েছে শুনলে আমি কি তাদের জন্য দোয়া করি, পাশে দাঁড়াই, নাকি তাদের গুনাহ আন্দাজ করতে বসি?",
+      "আমার নিজের কোন দোষের দাম আমার চারপাশের মানুষ এখনই দিচ্ছে?"
+    ],
+    "lessonEn": "Speak up gently about the wrong near you that you are able to change, beginning with your own, because harm left alone does not stay with the one who started it.",
+    "lessonBn": "কাছের যে অন্যায় বদলানোর সাধ্য আপনার আছে, নিজেরটা দিয়ে শুরু করে তা নিয়ে নরমভাবে মুখ খুলুন। ছেড়ে দেওয়া ক্ষতি শুধু যে শুরু করেছে তার কাছেই আটকে থাকে না।"
   }
 };
 

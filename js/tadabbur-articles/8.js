@@ -1987,6 +1987,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "8:25": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Warning to the Whole Company",
+          "bn": "গোটা সমাজের জন্য সতর্কতা"
+        },
+        "p": [
+          {
+            "en": "The verse before this one spoke of something nobody else can see: Allah comes between a person and his own heart, and to Him all will be gathered (8:24). This one looks outward. Wa-ttaqu fitnatan: and guard yourselves against a trial. At-Tabari reads it as spoken to those who believe in Allah and His Messenger. Ma'arif al-Qur'an places both verses in one run of good counsel, given to the Muslims after the events of Badr had been described.",
+            "bn": "আগের আয়াতে ছিল এমন এক কথা, যা বাইরে থেকে কেউ দেখতে পায় না: মানুষ আর তার অন্তরের মাঝে আল্লাহ অন্তরায় হন, আর সবাইকে তাঁরই কাছে সমবেত হতে হবে (৮:২৪)। এ আয়াতের দৃষ্টি বাইরের দিকে। ওয়াত্তাকূ ফিতনাতান: আর তোমরা এক ফিতনা থেকে নিজেদের বাঁচাও। তাবারীর পাঠে কথাটা বলা হচ্ছে তাঁদের, যাঁরা আল্লাহ ও তাঁর রাসূলের উপর ঈমান এনেছেন। মাআরিফুল কুরআন দুটি আয়াতকেই একই উপদেশমালার মধ্যে রাখে। বদরের ঘটনার বর্ণনা শেষে মুসলিমদের এই উপদেশগুলো দেওয়া হয়েছে।"
+          },
+          {
+            "en": "The sentence has three parts. An order: be on your guard. A description: it will not strike only those among you who did wrong. And something to keep in mind: wa'lamu, and know, that Allah is severe in penalty. The same word opened the last part of 8:24, about Allah coming between a person and his heart. The next verse turns from warning to memory: recall when you were few (8:26).",
+            "bn": "বাক্যটির তিনটি অংশ। প্রথমে হুকুম: সাবধান থাকো। তারপর বিবরণ: এই ফিতনা তোমাদের মধ্যে শুধু জালিমদের উপরই পড়বে না। শেষে মনে রাখার কথা: ওয়ালামূ, আর জেনে রাখো, আল্লাহ শাস্তিদানে কঠোর। ৮:২৪ আয়াতের শেষ অংশও শুরু হয়েছিল এই একই শব্দে, যেখানে আল্লাহ মানুষ ও তার অন্তরের মাঝে অন্তরায় হওয়ার কথা বলেছেন। পরের আয়াত সতর্কতা থেকে স্মৃতির দিকে ফেরে: মনে করো সেই সময়ের কথা, যখন তোমরা ছিলে অল্প কজন (৮:২৬)।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Word Fitna Covers",
+          "bn": "ফিতনা শব্দে কী কী আসে"
+        },
+        "p": [
+          {
+            "en": "What is this fitna? The commentaries read here do not give one answer. The first is a test. At-Tabari explains it as a trial by which Allah tries you and an affliction by which He afflicts you. Al-Baghawi uses nearly the same pair of words. Ibn Kathir says a test and an ordeal, one that takes in the person who did wrong and others besides, and al-Muyassar follows him closely. Read so, the fitna is something a whole company has to live through.",
+            "bn": "এই ফিতনা আসলে কী? এখানে পড়া তাফসীরগুলো এক জবাব দেয় না। প্রথম জবাব হলো পরীক্ষা। তাবারী বলেন, এ আল্লাহর পক্ষ থেকে এক যাচাই, যা দিয়ে তিনি তোমাদের পরখ করেন, আর এক বিপদ, যা দিয়ে তিনি তোমাদের পরীক্ষায় ফেলেন। বাগাভীর শব্দ দুটিও প্রায় একই। ইবন কাসীর বলেন যাচাই ও কঠিন পরীক্ষা, যা অন্যায়কারীকেও ধরে, অন্যদেরও ধরে। মুয়াসসার প্রায় হুবহু তাঁর পথেই চলে। এভাবে পড়লে ফিতনা এমন কিছু, যার ভেতর দিয়ে গোটা একটা সমাজকে যেতে হয়।"
+          },
+          {
+            "en": "The second answer is the punishment itself. As-Sa'di says that when wrongdoing becomes open and is not changed, its penalty covers the one who did it and others too. Al-Baghawi, having first said a test, also glosses the striking as the punishment. The third answer goes back a step, from the result to its cause. Ma'arif al-Qur'an reports that many commentators take the fitna here to be a sin: giving up the duty of bidding the fair and forbidding the unfair. Then what must be guarded against is the silence.",
+            "bn": "দ্বিতীয় জবাব, ফিতনা মানে খোদ শাস্তি। সা'দী বলেন, জুলুম যখন প্রকাশ্য হয়ে যায় অথচ কেউ তা বদলায় না, তখন তার শাস্তি জালিমকেও ঘিরে ফেলে, অন্যদেরও। বাগাভী প্রথমে পরীক্ষা বলেছেন, পরে আয়াতে যা আঘাত করার কথা, তার ব্যাখ্যা দিয়েছেন আযাব শব্দে। তৃতীয় জবাব ফল ছেড়ে কারণে যায়। মাআরিফুল কুরআন জানায়, অনেক তাফসীরকার এখানে ফিতনা বলতে একটি গুনাহ বোঝেন: সৎকাজের আদেশ আর অসৎকাজে নিষেধের দায়িত্ব ছেড়ে দেওয়া। তাহলে যা থেকে বাঁচতে হবে, তা হলো ওই চুপ থাকা।"
+          },
+          {
+            "en": "Ibn Zayd's view comes down in two forms. In at-Tabari he says one word, ad-dalala, going astray. In al-Baghawi he means that a people's word is split and they oppose one another. Ibn Mas'ud (RA), in the report as Ibn Kathir gives it, applies the word to everybody: there is not one of you who does not have some fitna about him, since wealth and children are called a fitna (8:28 and 64:15), so seek refuge with Allah from the trials that lead astray.",
+            "bn": "ইবন যায়েদের মত এসেছে দুই রূপে। তাবারীর কিতাবে তিনি বলেছেন একটি মাত্র শব্দ: দালালাহ, পথ হারানো। বাগাভীর কিতাবে তিনি বোঝান মানুষের ঐক্য ভেঙে যাওয়া আর একে অন্যের বিরোধিতা করা। ইবন মাসউদ (রাঃ)-এর কথা ইবন কাসীর যেভাবে এনেছেন, তাতে শব্দটি সবার বেলায় খাটে: তোমাদের এমন কেউ নেই যার সঙ্গে কোনো না কোনো ফিতনা জড়িয়ে নেই, কারণ ধন-সম্পদ আর সন্তানকেও ফিতনা বলা হয়েছে (৮:২৮ ও ৬৪:১৫)। তাই আল্লাহর কাছে আশ্রয় চাও সেই ফিতনা থেকে, যা পথ ভুলিয়ে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not the Wrongdoers Alone",
+          "bn": "শুধু জালিমদের উপর নয়"
+        },
+        "p": [
+          {
+            "en": "Alladhina zalamu: those who did wrong. At-Tabari describes them as people who did what was not theirs to do, whether crimes or sins between themselves and Allah. He hears in the verse a caution against the deed itself, against any disobedience that would earn a penalty. Minkum, among you, keeps the wrongdoers inside the community being addressed. The last word, khassatan, exclusively, carries the warning further: this trial does not single out the people who did the deed.",
+            "bn": "আল্লাযীনা যালামূ: যারা জুলুম করেছে। তাবারী এদের চেনান এভাবে: যা করার অধিকার তাদের ছিল না, তারা তা-ই করেছে, হোক তা কোনো অপরাধ, হোক আল্লাহ আর তাদের মধ্যকার কোনো গুনাহ। তিনি আয়াতে শোনেন খোদ কাজটার বিরুদ্ধেই সতর্কতা, এমন যেকোনো নাফরমানির বিরুদ্ধে যা শাস্তি ডেকে আনে। মিনকুম, তোমাদের মধ্য থেকে: জালিমরা এই সমাজেরই লোক, বাইরের কেউ নয়। শেষ শব্দ খাসসাতান, বিশেষভাবে, সতর্কতাকে আরও দূরে নিয়ে যায়: এ ফিতনা বেছে বেছে শুধু অপরাধীদের ধরে না।"
+          },
+          {
+            "en": "The trial, Ibn Kathir says, is not kept for people of sin, nor for whoever committed the act himself; it covers both, wherever it is not repelled and removed. Al-Qurtubi gives the aim of the verse in a line: guard against a trial that passes beyond the wrongdoer and strikes the upright and the corrupt. As-Sa'di names the safeguards: forbidding what is wrong, restraining those who do harm, and, as far as possible, not leaving them able to sin and oppress.",
+            "bn": "ইবন কাসীর বলেন, এ ফিতনা কেবল গুনাহগারদের জন্য তোলা থাকে না, যে নিজের হাতে গুনাহ করেছে কেবল তার জন্যও না। যেখানে তা ঠেকানো ও দূর করা হয় না, সেখানে দুই পক্ষকেই ঘিরে ফেলে। আয়াতের উদ্দেশ্য কুরতুবী এক কথায় বলেন: এমন ফিতনা থেকে বাঁচো যা জালিমকে ছাড়িয়ে যায়, ভালো-মন্দ সবার গায়ে লাগে। বাঁচার উপায় বলেন সা'দী: অন্যায়ে নিষেধ করা, যারা মন্দ ও ফাসাদ করে তাদের থামানো, আর যতটা সম্ভব গুনাহ ও জুলুমের সুযোগ তাদের হাতে না ছাড়া।"
+          },
+          {
+            "en": "The verb, la tusibanna, drew the grammarians. In at-Tabari, some from Basra call it a prohibition coming after a command, not its result, or the nun would not be there. Some from Kufa hear a result inside the prohibition, and compare the ant's words in 27:18: enter your homes, let Sulayman (AS) not crush you. Al-Qurtubi has al-Farra's everyday example: get down from the animal, it will not throw you. At-Tabari sums up that sense: if you do not guard against it, it will strike you.",
+            "bn": "লা তুসীবান্না ক্রিয়াটির গড়ন ব্যাকরণবিদদের ভাবিয়েছে। তাবারী জানান, বসরার কেউ কেউ একে বলেন হুকুমের পরে আসা এক নিষেধ, হুকুমের ফল নয়; ফল হলে এর নুন অক্ষরটি আসত না। কুফার কেউ কেউ নিষেধের ভেতরেই ফলের আভাস পান, আর মিলিয়ে দেখেন ২৭:১৮ আয়াতে পিঁপড়ার কথার সঙ্গে: তোমরা ঘরে ঢুকে পড়ো, সুলায়মান (আঃ) যেন তোমাদের পিষে না ফেলেন। কুরতুবী আনেন ফাররার ঘরোয়া উদাহরণ: বাহন থেকে নেমে পড়ো, সে তোমাকে ফেলে দেবে না। তাবারীর ভাষায় এ মতের সারকথা: না বাঁচলে ফিতনা তোমাদের ধরবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "First Hearers, Then Everyone",
+          "bn": "আগে প্রথম শ্রোতারা, তারপর সবাই"
+        },
+        "p": [
+          {
+            "en": "Who is being spoken to? Ibn Kathir gives two reports from Ibn 'Abbas (RA). In one, the words mean the Companions of the Prophet ﷺ in particular. In the other, Allah commanded the believers not to let what is wrong settle among them, or He would cover them all with the punishment. At-Tabari, al-Qurtubi and al-Baghawi carry this second report too. Ibn Kathir calls it a very good explanation, and says that this is why Mujahid remarked: it is also for you. Ad-Dahhak and others said the same.",
+            "bn": "কথাটা কাকে বলা হচ্ছে? ইবন কাসীর ইবন আব্বাস (রাঃ) থেকে দুটি বর্ণনা আনেন। একটিতে এখানে উদ্দেশ্য বিশেষভাবে নবী ﷺ-এর সাহাবীরা। অন্যটিতে আল্লাহ মুমিনদের হুকুম দিয়েছেন, নিজেদের মধ্যে অন্যায়কে যেন তারা টিকতে না দেয়, নইলে তিনি সবাইকে আযাবে ঘিরে ফেলবেন। দ্বিতীয় বর্ণনাটি তাবারী, কুরতুবী আর বাগাভীও এনেছেন। ইবন কাসীর একে বলেন খুবই সুন্দর ব্যাখ্যা। তাঁর মতে এ কারণেই মুজাহিদ আয়াতটি সম্পর্কে বলেছিলেন: এ তোমাদের জন্যও। দাহহাক এবং আরও অনেকে একই কথা বলেছেন।"
+          },
+          {
+            "en": "Ibn Kathir then gives his own judgement. The view that the warning takes in the Companions and others besides, though the words were addressed to them, is correct, he says, and the hadiths that warn against trials point to it. The verse was first recited to people who prayed behind the Prophet ﷺ, and it was not softened for them. No later generation can call itself too devout, or too distant from that time, to be included.",
+            "bn": "এরপর ইবন কাসীর নিজের রায় দেন। সম্বোধন সাহাবীদের প্রতি হলেও সতর্কতাটি তাঁদের আর অন্য সবার জন্য, এ মতই সঠিক। ফিতনা থেকে সাবধান করা হাদীসগুলো তাঁর কাছে এর প্রমাণ। আয়াতটি প্রথম তিলাওয়াত হয়েছিল তাঁদের সামনে, যাঁরা নবী ﷺ-এর পেছনে সালাত পড়তেন, আর তাঁদের জন্যও কথাটা নরম করা হয়নি। তাই পরের কোনো যুগের মানুষ বলতে পারে না, আমরা এত দ্বীনদার, কিংবা সেই সময় থেকে এত দূরে, যে এ কথা আমাদের জন্য নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Held for His Own Silence",
+          "bn": "নিজের চুপ থাকার দায়"
+        },
+        "p": [
+          {
+            "en": "A fair question follows, and al-Qurtubi raises it himself. Allah says that no bearer of burdens bears the burden of another, that every soul is held for what it earned (74:38), and that it has what it earned and answers for what it earned (2:286). How, then, can a penalty reach someone who did not do the deed? The first of these phrases is the subject of the reflections on 6:164 and 35:18. What belongs here is the answer the commentators give.",
+            "bn": "এখানে একটা ন্যায্য প্রশ্ন ওঠে, কুরতুবী নিজেই তা তোলেন। আল্লাহ তো বলেছেন, কোনো বোঝা বহনকারী অন্যের বোঝা বইবে না, প্রত্যেক প্রাণ নিজের কামাইয়ের দায়ে আটক (৭৪:৩৮), সে যা কামাই করে তা তারই, আর তার দায়ও তারই (২:২৮৬)। তাহলে যে কাজটা করেনি, শাস্তি তার গায়ে লাগে কীভাবে? প্রথম বাক্যটি নিয়ে আলাদা আলোচনা আছে ৬:১৬৪ ও ৩৫:১৮ আয়াতের লেখায়। এ আয়াতের নিজস্ব অংশ হলো তাফসীরকারদের জবাব।"
+          },
+          {
+            "en": "Al-Qurtubi takes his answer from Ibn al-'Arabi. When people commit wrong openly, everyone who sees it has a duty to change it. If he keeps silent, all of them are disobedient, one by his act and the other by his approval, for Allah has counted the one who approves with the one who acts. Ma'arif al-Qur'an puts it another way. The doers are seized for the sin they did, the others for the sin of leaving their own duty, so nobody's sin has been placed on another's shoulders.",
+            "bn": "কুরতুবী জবাবটা নেন ইবনুল আরাবী থেকে। মানুষ যখন প্রকাশ্যে অন্যায় করে, যে-ই তা দেখে তার উপর তা বদলানো ফরজ। সে চুপ থাকলে সবাই নাফরমান: একজন নিজের কাজে, অন্যজন তাতে রাজি থেকে। কারণ যে রাজি থাকে, আল্লাহ তাকে যে করে তার কাতারেই রেখেছেন। মাআরিফুল কুরআন কথাটা বলে অন্যভাবে। যারা গুনাহ করেছে তারা ধরা পড়েছে নিজেদের গুনাহে, আর বাকিরা ধরা পড়েছে নিজেদের দায়িত্ব ছাড়ার গুনাহে। কারও গুনাহ তাই অন্যের কাঁধে চাপেনি।"
+          },
+          {
+            "en": "That answer has a condition. Al-Muyassar says the trial strikes the righteous too when they were able to object to the wrong and did not. Ma'arif likewise speaks of people who had the ability to stop it. When a calamity sweeps up people who carry no such blame, al-Qurtubi says that a general ruin can be a cleansing for believers and a retribution for the defiantly disobedient. The hadith told at 7:91 adds that all are then raised according to their deeds.",
+            "bn": "এ জবাবের একটা শর্ত আছে। মুয়াসসার বলে, এ ফিতনা নেককারদেরও ধরে, যদি তাঁরা জুলুমের প্রতিবাদ করতে পারতেন অথচ করেননি। মাআরিফুল কুরআনও বলে তাদের কথা, যাদের থামানোর সাধ্য ছিল। আর যাদের এমন কোনো দায় নেই, তারাও যখন কোনো বিপদে পড়ে যায়? কুরতুবী বলেন, ব্যাপক ধ্বংস কখনো মুমিনদের জন্য পবিত্রতা, কখনো ফাসিকদের জন্য শাস্তি। ৭:৯১ আয়াতের লেখায় বলা হাদীসটি আরও জানায়, পরে সবাইকে ওঠানো হবে যার যার আমল অনুযায়ী।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Call That Meets No Answer",
+          "bn": "যে ডাকের জবাব আসে না"
+        },
+        "p": [
+          {
+            "en": "The commentators gather hadiths about speaking up around this verse. One of them Ibn Kathir takes from Ahmad, from Hudhayfa ibn al-Yaman (RA). At-Tirmidhi records it too (2169) and grades it hasan. In his wording the Prophet ﷺ said: \"By the One in Whose Hand is my soul! Either you command good and forbid evil, or Allah will soon send upon you a punishment from Him, then you will call upon Him, but He will not respond to you.\" It is a general narration. Ibn Kathir sets it beside the verse, though the hadith does not mention it.",
+            "bn": "এ আয়াতের পাশে তাফসীরকারেরা মুখ খোলার হাদীসগুলো জড়ো করেন। তার একটি ইবন কাসীর এনেছেন আহমাদ থেকে, হুযাইফা ইবনুল ইয়ামান (রাঃ)-এর সূত্রে। তিরমিযীও তা বর্ণনা করেছেন (২১৬৯) এবং হাসান বলেছেন। তাঁর শব্দে নবী ﷺ বলেন: \"যাঁর হাতে আমার প্রাণ, তাঁর শপথ! তোমরা অবশ্যই সৎকাজের আদেশ দেবে আর অসৎকাজে নিষেধ করবে, নইলে অচিরেই আল্লাহ তোমাদের উপর তাঁর পক্ষ থেকে শাস্তি পাঠাবেন, তারপর তোমরা তাঁকে ডাকবে, কিন্তু তোমাদের ডাকে সাড়া দেওয়া হবে না।\" (আমাদের অনুবাদ) এটি সাধারণ বর্ণনা। ইবন কাসীর একে আয়াতের পাশে রাখেন, হাদীসে আয়াতটির উল্লেখ নেই।"
+          },
+          {
+            "en": "Its last part adds something this verse does not say: after the punishment comes a call that meets no answer. Look at the order: first people stop speaking to each other about right and wrong, then the penalty comes, and only then do they speak, to Allah. The time for words was earlier, when a neighbour could still have heard them. This is our own reading of the order, not a commentator's.",
+            "bn": "হাদীসের শেষ অংশে এমন কথা আছে যা এ আয়াতে নেই: শাস্তির পরে এমন ডাক, যার জবাব আসে না। ধারাটা খেয়াল করুন। প্রথমে মানুষ ভালো-মন্দ নিয়ে একে অন্যের সঙ্গে কথা বলা বন্ধ করে, তারপর শাস্তি আসে, আর তখন গিয়ে তারা মুখ খোলে, আল্লাহর কাছে। কথা বলার সময় ছিল আরও আগে, যখন পাশের মানুষটা তা শুনতে পেত। ধারাটা এভাবে পড়া আমাদের নিজেদের, কোনো তাফসীরকারের নয়।"
+          },
+          {
+            "en": "Three more narrations brought here are told elsewhere: the passengers and the hole in the ship at 7:166, the question of Zaynab (RA) about perishing with the righteous present at 6:164, and the sermon of Abu Bakr (RA) on a wrongdoer whom no one stops at 11:116. Al-Baghawi and Ibn Kathir also carry a report, from the grandfather of 'Adi ibn 'Adi, on when the many are punished for the few. Ibn Kathir notes an unnamed narrator in it and that none of the six books has it, so nothing is built on it here.",
+            "bn": "এখানে আনা আরও তিনটি বর্ণনার কথা অন্য আয়াতের লেখায় বলা আছে: জাহাজের যাত্রী আর তলার ছিদ্র ৭:১৬৬ আয়াতে, নেককাররা থাকতেও ধ্বংস হওয়া নিয়ে যায়নাব (রাঃ)-এর প্রশ্ন ৬:১৬৪ আয়াতে, আর যে জালিমকে কেউ থামায় না তাকে নিয়ে আবু বকর (রাঃ)-এর খুতবা ১১:১১৬ আয়াতে। বাগাভী ও ইবন কাসীর আদী ইবন আদীর দাদা থেকেও একটি বর্ণনা আনেন, অল্প কজনের কাজে সবাই কখন শাস্তি পায় তা নিয়ে। ইবন কাসীর জানান, এতে একজন বর্ণনাকারীর নাম নেই, আর প্রসিদ্ধ ছয়টি কিতাবের কোনোটিতেই এটি নেই। তাই এর উপর এখানে কিছু দাঁড় করানো হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The One Who Stays Seated",
+          "bn": "ফিতনার দিনে যিনি বসে থাকেন"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi adds a hadith of another kind, through al-Bukhari's own chain. Al-Bukhari (7082) has it from Abu Hurayra (RA), that Allah's Messenger ﷺ said: \"There will be afflictions (in the near future) during which a sitting person will be better than a standing one, and the standing one will be better than a walking one, and the walking one will be better than a running one, and whoever will expose himself to these afflictions, they will destroy him. So whoever can find a place of protection or refuge from them, should take shelter in it.\" The bracketed words are the translator's.",
+            "bn": "বাগাভী আনেন অন্য ধরনের একটি হাদীস, খোদ বুখারীর সনদে। বুখারী (৭০৮২) তা বর্ণনা করেছেন আবু হুরাইরা (রাঃ) থেকে। আল্লাহর রাসূল ﷺ বলেছেন: \"সামনে অনেক ফিতনা আসবে। তাতে বসে থাকা মানুষ দাঁড়ানো মানুষের চেয়ে ভালো, দাঁড়ানো মানুষ হেঁটে চলা মানুষের চেয়ে ভালো, আর হেঁটে চলা মানুষ দৌড়ে চলা মানুষের চেয়ে ভালো। যে তার দিকে উঁকি দেবে, ফিতনা তাকে টেনে নেবে। তাই যে কোনো আশ্রয় বা ঠাঁই পায়, সে যেন সেখানে আশ্রয় নেয়।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The Arabic word for those afflictions is fitan, the plural of the word in this verse. The two hadiths can seem to pull apart, one saying speak, the other sit still. The commentaries do not discuss the pair, so this is only our way of holding them together. The first concerns a wrong that is plain and that you are able to object to. The second concerns turmoil, where hurrying in brings ruin and keeping away is better. Not every silence is guilty, and not every step forward is brave.",
+            "bn": "হাদীসে শব্দটি ফিতান, এ আয়াতের ফিতনা শব্দেরই বহুবচন। দুটি হাদীসকে প্রথমে উল্টো মনে হতে পারে: একটি বলে মুখ খোলো, অন্যটি বলে বসে থাকো। তাফসীরগুলো এ দুটিকে পাশাপাশি রেখে আলোচনা করে না, তাই মেলানোর এই চেষ্টা কেবল আমাদের। প্রথমটি এমন অন্যায় নিয়ে, যা স্পষ্ট আর যার প্রতিবাদ আপনার সাধ্যে আছে। দ্বিতীয়টি গোলযোগ নিয়ে, যেখানে ছুটে ঢুকলে সর্বনাশ, দূরে থাকাই ভালো। সব চুপ থাকা অপরাধ নয়, আবার সব এগিয়ে যাওয়াও সাহস নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Severe, and Read Inward",
+          "bn": "কঠোর শাস্তির কথা, নিজের জন্য"
+        },
+        "p": [
+          {
+            "en": "The verse ends: and know that Allah is severe in penalty. At-Tabari calls it a warning and a threat to whoever falls into the trial he was cautioned against: Allah's penalty is severe for whoever is tried through wronging himself and goes against His command. As-Sa'di says it is for whoever exposes himself to Allah's anger and turns aside from His pleasure; al-Muyassar, for whoever goes against His command and prohibition. None of the three aims these words at someone who carries no blame in the matter.",
+            "bn": "আয়াত শেষ হয় এই কথায়: আর জেনে রাখো, আল্লাহ শাস্তিদানে কঠোর। তাবারীর কাছে এ এক সতর্কতা ও হুমকি তার জন্য, যে ওই ফিতনায় গিয়ে পড়ে যা থেকে তাকে সাবধান করা হয়েছিল। নিজের উপর জুলুম করে যে ফিতনায় পড়ে আর আল্লাহর হুকুম অমান্য করে, তার জন্য তাঁর শাস্তি কঠোর। সা'দী বলেন, এ তার জন্য যে আল্লাহর অসন্তোষ ডেকে আনে আর তাঁর সন্তুষ্টি থেকে সরে থাকে। মুয়াসসার বলে, যে তাঁর আদেশ-নিষেধের বিরুদ্ধে যায় তার জন্য। এতে যার কোনো দায় নেই, তিনজনের কেউই কথাটা তার দিকে তাক করেন না।"
+          },
+          {
+            "en": "One thing needs saying plainly. This verse is a warning to oneself and one's own circle. It never allows anyone to say that people struck by a flood, an illness or any other disaster deserved it, for it does not tell us why a particular calamity came. Nor is it a warrant to use force on others in the name of stopping wrong. It describes a danger that follows open wrong left alone. It licenses nothing against any living person or community, and passes no verdict on them.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। এ আয়াত সতর্কতা নিজের জন্য, নিজের চারপাশের মানুষের জন্য। বন্যা, অসুখ বা অন্য কোনো বিপদে পড়া মানুষ সম্পর্কে 'এটা তাদের পাওনা ছিল' বলার অনুমতি এ আয়াত কাউকে দেয় না, কারণ কোন বিপদ কেন এল তা এখানে বলা নেই। অন্যায় থামানোর নামে কারও উপর জোর খাটানোর ছাড়পত্রও এ নয়। প্রকাশ্য অন্যায়কে ছেড়ে দিলে যে বিপদ আসে, আয়াত তার কথা বলে। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি দেয় না, তাদের সম্পর্কে কোনো রায়ও দেয় না।"
+          },
+          {
+            "en": "So the work is near and modest. In one family, the same person is mocked at every meal while the rest look at their plates. In one office, a small dishonesty is known to all and named by none. The words needed may be few, spoken gently and in private, and may have to begin with a fault of your own. This week, choose one wrong you are truly able to speak about, and ask Allah for the right words first.",
+            "bn": "কাজটা তাই কাছের, আর সাদামাটা। কোনো পরিবারে রোজ খাবার টেবিলে একই মানুষকে নিয়ে ঠাট্টা হয়, বাকিরা নিজের থালার দিকে তাকিয়ে থাকে। কোনো অফিসে ছোট একটা অসততার কথা সবাই জানে, কেউ মুখে আনে না। দরকার হয়তো অল্প কটা কথা, নরম গলায়, আড়ালে, আর শুরুটা হয়তো নিজের দোষ দিয়ে। এ সপ্তাহে এমন একটা অন্যায় বেছে নিন, যা নিয়ে কথা বলা সত্যিই আপনার সাধ্যে আছে। তার আগে আল্লাহর কাছে সঠিক কথাটা চেয়ে নিন।"
+          }
+        ]
+      }
+    ]
+  },
   "8:27": {
     "sections": [
       {
