@@ -21999,6 +21999,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:269": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Threat of Poverty",
+          "bn": "অভাবের ভয় দেখানোর পরে"
+        },
+        "p": [
+          {
+            "en": "Since 2:261 the surah has been speaking about spending: seeds and gardens, reminders that spoil a gift, and in 2:267 the order to give from what is good. Then 2:268 sets Satan's threat of poverty against Allah's promise of forgiveness and bounty. Now, in sixteen words, the subject seems to change. Yu'ti l-hikmata man yasha': He gives wisdom to whom He wills. Whoever is given wisdom has been given much good, and none take the reminder except ulu l-albab, people of understanding. No coin, field or harvest is mentioned.",
+            "bn": "২:২৬১ থেকে সূরা বলে চলেছে খরচের কথা: বীজ আর বাগান, খোঁটা দিয়ে দান নষ্ট করা, আর ২:২৬৭ আয়াতে ভালো জিনিস থেকে দেওয়ার আদেশ। তারপর ২:২৬৮ আয়াতে একদিকে শয়তানের দেখানো অভাবের ভয়, অন্যদিকে আল্লাহর ক্ষমা ও অনুগ্রহের ওয়াদা। এবার ষোলোটি শব্দে প্রসঙ্গ যেন বদলে গেল। ইউতিল হিকমাতা মাই ইয়াশা: তিনি যাকে চান হিকমত দেন। যাকে হিকমত দেওয়া হলো, তাকে দেওয়া হলো অনেক কল্যাণ। আর উপদেশ নেয় কেবল উলুল আলবাব, বোধসম্পন্ন মানুষেরা। টাকা, খেত বা ফসলের কোনো উল্লেখ নেই।"
+          },
+          {
+            "en": "Two commentators show how the verse belongs where it stands. As-Sa'di opens by looking back: Allah has just given great commands that carry inner purposes and wise reasons, and grasping these does not come to everyone, only to those He favours with wisdom. At-Tabari makes the link from the other end. The reminder in the closing words, he says, is what Allah admonished with in these verses, where He admonished those who spend their wealth, and others besides them. Read this way, wisdom bears directly on how a person spends.",
+            "bn": "আয়াতটি এখানে কেন, দুই তাফসীরকার তা দেখিয়ে দেন। সা'দী শুরুতেই পেছনে তাকান। আল্লাহ এইমাত্র বড় বড় আদেশ দিলেন, যার ভেতরে আছে গভীর উদ্দেশ্য আর হিকমত। সবাই তা ধরতে পারে না, পারে কেবল তারাই, যাদের তিনি অনুগ্রহ করে হিকমত দেন। তাবারী যোগসূত্রটা টানেন শেষ দিক থেকে। তাঁর মতে শেষ কথার উপদেশ মানে এই আয়াতগুলোতেই আল্লাহ যে উপদেশ দিয়েছেন, যারা সম্পদ খরচ করে তাদের এবং অন্যদেরও। এভাবে পড়লে মানুষ কীভাবে খরচ করে, তার সঙ্গে হিকমতের সম্পর্ক সরাসরি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wisdom as Knowing the Book",
+          "bn": "কিতাবকে চেনাই যখন হিকমত"
+        },
+        "p": [
+          {
+            "en": "What is this hikma? At-Tabari notes that the interpreters differed, and the first answer he lists is the Qur'an and understanding it. Through 'Ali ibn Abi Talha, Ibn 'Abbas (RA) spells it out: knowledge of the Qur'an, of what abrogates in it and what is abrogated, what is clear and what is ambiguous, what comes earlier and what comes later, its lawful and its unlawful, and its parables. That asks for more than a loose familiarity with the text.",
+            "bn": "কী এই হিকমত? তাবারী জানান, ব্যাখ্যাকারেরা এ নিয়ে মতভেদ করেছেন। তাঁর তালিকার প্রথম উত্তর: কুরআন আর তার বুঝ। আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) কথাটা খুলে বলেন। এ হলো কুরআনকে জানা: কোনটি রহিত করে আর কোনটি রহিত, কোনটি স্পষ্ট আর কোনটি দ্ব্যর্থবোধক, কোনটি আগের আর কোনটি পরের, তার হালাল ও হারাম, আর তার উপমাগুলো। কুরআনের সঙ্গে ভাসা ভাসা পরিচয়ে এতটা হয় না।"
+          },
+          {
+            "en": "Others stay close to this. Qatada says: the Qur'an, and understanding in the Qur'an. Abu l-'Aliya says: the Book, and the understanding of it. Al-Qurtubi's version of Ibn 'Abbas adds the Qur'an's unfamiliar words to the list. Abu Malik, in Ibn Kathir, answers differently: the Sunna. In other verses, where wisdom is taught beside the Book, that last answer comes to the front, and the articles on 3:48 and 62:2 follow it there. On this verse at-Tabari's list begins with the Book itself and the patient work of understanding it.",
+            "bn": "আরও কয়েকজন এর কাছাকাছি থাকেন। কাতাদা বলেন: কুরআন, আর কুরআনের গভীর বুঝ। আবুল আলিয়া বলেন: কিতাব, আর তা বোঝা। কুরতুবীর বর্ণনায় ইবন আব্বাসের তালিকায় কুরআনের অপরিচিত শব্দের জ্ঞানও যোগ হয়। ইবন কাসীরে আবু মালিকের উত্তর আলাদা: সুন্নাহ। যেসব আয়াতে কিতাবের পাশে হিকমত শেখানোর কথা আছে, সেখানে এই শেষ উত্তরটাই সামনে আসে। ৩:৪৮ ও ৬২:২ আয়াতের নিবন্ধে সে আলোচনা আছে। এ আয়াতে তাবারীর তালিকা শুরু হয় কিতাব দিয়ে, আর ধৈর্য ধরে তা বোঝার পরিশ্রম দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hitting the Mark, Fearing Allah",
+          "bn": "সঠিকে পৌঁছানো, আল্লাহকে ভয় করা"
+        },
+        "p": [
+          {
+            "en": "Mujahid appears in the sources with more than one answer. Through Layth he says that wisdom here is not prophethood but the Qur'an, knowledge and understanding. Through Ibn Abi Najih he says isaba, hitting what is right, which Allah gives to whom He wills. Al-Qurtubi and al-Baghawi word it as being right in speech and action, and al-Muyassar explains the verse by that sense. Ibrahim an-Nakha'i answers with understanding; al-Baghawi has him say, knowing the meanings of things and understanding them. Ibn Zayd says: reason, applied to religion.",
+            "bn": "মুজাহিদের নামে একটি নয়, একাধিক উত্তর পাওয়া যায়। লাইসের সূত্রে তিনি বলেন, এখানে হিকমত নবুওয়াত নয়, বরং কুরআন, ইলম আর ফিকহ। ইবন আবী নাজীহের সূত্রে তাঁর উত্তর ইসাবা, মানে সঠিকে পৌঁছানো, আল্লাহ যাকে চান তা দেন। কুরতুবী ও বাগাভীর ভাষায় তা কথায় ও কাজে সঠিক হওয়া। মুয়াসসার এই অর্থেই আয়াতটি ব্যাখ্যা করে। ইবরাহীম নাখাঈর উত্তর: বুঝ। বাগাভীতে তাঁর কথাটা এমন: জিনিসের অর্থ জানা ও তা বোঝা। ইবন যায়েদ বলেন: দ্বীনের ব্যাপারে আকল।"
+          },
+          {
+            "en": "A third kind of answer looks at the heart. Ar-Rabi' ibn Anas says wisdom is fear of Allah, because that fear is the head of everything, and he recites 35:28, where those of His servants who have knowledge are the ones who fear Allah. Ibn Kathir gives a like saying from Abu l-'Aliya. Al-Hasan says scruple, and in al-Baghawi it is scruple in Allah's religion. Ibn Kathir also relays two sayings about this word raised to the Prophet ﷺ, both from Ibn Mardawayh, and gives no grading; they are only mentioned here, and nothing rests on them.",
+            "bn": "তৃতীয় ধরনের উত্তর তাকায় অন্তরের দিকে। রবী ইবন আনাস বলেন, হিকমত হলো আল্লাহর ভয়, কারণ সেই ভয়ই সবকিছুর মাথা। তিনি তিলাওয়াত করেন ৩৫:২৮, যেখানে আল্লাহকে ভয় করার কথা এসেছে তাঁর জ্ঞানী বান্দাদের নিয়ে। ইবন কাসীর আবুল আলিয়া থেকেও এমন কথা আনেন। হাসান বলেন পরহেজগারি, আর বাগাভীতে তা আল্লাহর দ্বীনে পরহেজগারি। এই শব্দ নিয়ে নবী ﷺ-এর নামে বলা দুটি কথাও ইবন কাসীর ইবন মারদাওয়াইহ থেকে আনেন, কোনো মান উল্লেখ করেন না। এখানে তার শুধু উল্লেখ থাকল, এর উপর কোনো কথা দাঁড় করানো হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Malik's Two Men",
+          "bn": "ইমাম মালিকের দুই মানুষ"
+        },
+        "p": [
+          {
+            "en": "Ibn Wahb put the question to Malik directly: what is wisdom? At-Tabari preserves the reply: knowing the religion, understanding it, and following it. Al-Qurtubi has Ibn al-Qasim report two more answers from him. In the first, wisdom is pondering Allah's command and following it; in the second, it is obeying Allah, understanding the religion and acting on it. All of these end in doing. On this account a person may gather a great deal of religious information and still be short of wisdom, because knowledge that is not followed has stopped halfway.",
+            "bn": "ইবন ওয়াহব সরাসরি মালিককে জিজ্ঞেস করেছিলেন: হিকমত কী? তাবারী উত্তরটা ধরে রেখেছেন: দ্বীনকে জানা, তা গভীরভাবে বোঝা আর তা মেনে চলা। কুরতুবীতে ইবনুল কাসিম তাঁর থেকে আরও দুটি উত্তর আনেন। প্রথমটিতে হিকমত মানে আল্লাহর আদেশ নিয়ে চিন্তা করা ও তা অনুসরণ করা। দ্বিতীয়টিতে আল্লাহর আনুগত্য, দ্বীনের বুঝ আর সে অনুযায়ী আমল। সব কটি উত্তরই শেষ হয় কাজে গিয়ে। তাহলে দ্বীনের অনেক তথ্য জমিয়েও কারও হিকমতে ঘাটতি থাকতে পারে, কারণ যে জানা মানা হয় না, তা মাঝপথেই থেমে গেছে।"
+          },
+          {
+            "en": "Ibn Kathir carries a longer statement. It settles in my heart, Malik said, that wisdom is understanding in Allah's religion, something Allah puts into hearts out of His mercy and bounty. What makes it plain, he went on, is that you find a man intelligent and observant in worldly affairs, and you find another who is weak in his worldly affairs yet knows his religion and sees clearly in it. Allah gives it to the second and withholds it from the first. His picture separates two kinds of cleverness that people often take for one.",
+            "bn": "ইবন কাসীর মালিকের আরও দীর্ঘ একটি কথা এনেছেন। মালিক বলেন, আমার মনে হয় হিকমত হলো আল্লাহর দ্বীনের বুঝ, এমন কিছু যা আল্লাহ নিজের রহমত ও অনুগ্রহে অন্তরে ঢেলে দেন। কথাটা পরিষ্কার হয় এভাবে: একজনকে পাবেন দুনিয়ার কাজে বুদ্ধিমান, চোখ-কান খোলা। আরেকজনকে পাবেন দুনিয়ার কাজে দুর্বল, অথচ নিজের দ্বীন জানেন, তাতে তাঁর দৃষ্টি স্বচ্ছ। আল্লাহ দ্বিতীয়জনকে তা দেন, প্রথমজনকে দেন না। মানুষ প্রায়ই যে দুই রকম বুদ্ধিকে এক বলে ধরে নেয়, এই ছবি সে দুটিকে আলাদা করে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wider Than Prophethood?",
+          "bn": "নবুওয়াতের চেয়েও বিস্তৃত?"
+        },
+        "p": [
+          {
+            "en": "As-Suddi gave the narrowest answer: wisdom here is prophethood. Mujahid, through Layth, had said of this same verse that it is not. Ibn Kathir states where he stands. The sound view, as the majority said, is that wisdom is not confined to prophethood but is wider than it; prophethood is its highest part, and messengership is more particular still. The followers of the prophets have a share of the good, by way of following. A saying he adds here, about the person who memorises the Qur'an, comes through a narrator left unnamed, so it is only noted.",
+            "bn": "সবচেয়ে সংকীর্ণ উত্তরটি সুদ্দীর: এখানে হিকমত মানে নবুওয়াত। লাইসের সূত্রে মুজাহিদ এ আয়াত নিয়েই বলেছিলেন, তা নয়। ইবন কাসীর নিজের অবস্থান জানিয়ে দেন। অধিকাংশের কথাই তাঁর কাছে সঠিক: হিকমত নবুওয়াতে সীমিত নয়, তার চেয়ে ব্যাপক। নবুওয়াত তার সবচেয়ে উঁচু অংশ, আর রিসালাত আরও বিশেষ। নবীদের অনুসারীরা অনুসরণের পথ ধরে এই কল্যাণের একটা ভাগ পান। কুরআন মুখস্থকারীকে নিয়ে তিনি এখানে আরেকটি কথা যোগ করেন। তার সূত্রে এক বর্ণনাকারীর নাম নেই, তাই শুধু উল্লেখ করা হলো।"
+          },
+          {
+            "en": "At-Tabari makes room for as-Suddi in another way. The prophets, he writes, are guided aright, given understanding and helped to reach what is correct, so prophethood is one of the meanings of wisdom rather than a rival to the rest. Ma'arif al-Qur'an recalls that where wisdom is given to Dawud (AS), in 2:251, al-Bahr al-Muhit reads it as prophethood, because putting everything where it belongs is ideally achieved only through that. Whether wisdom must mean the same when someone else receives it is the question asked about Luqman at 31:12.",
+            "bn": "তাবারী অন্যভাবে সুদ্দীর কথাকে জায়গা দেন। তিনি লেখেন, নবীরা সঠিক পথে চালিত, তাঁদের বুঝ দেওয়া হয়, সঠিকে পৌঁছাতে সাহায্য করা হয়। তাই নবুওয়াত হিকমতেরই এক অর্থ, বাকি অর্থগুলোর প্রতিদ্বন্দ্বী নয়। মাআরিফুল কুরআন মনে করিয়ে দেয়, ২:২৫১ আয়াতে দাউদ (আঃ)-কে দেওয়া হিকমতকে আল-বাহরুল মুহীত নবুওয়াত বলে ব্যাখ্যা করেছে। কারণ প্রতিটি জিনিসকে তার জায়গায় রাখা পূর্ণরূপে সম্ভব কেবল নবুওয়াতের মাধ্যমে। অন্য কেউ হিকমত পেলেও কি একই অর্থ হবে? ৩১:১২ আয়াতে লুকমানকে নিয়ে প্রশ্নটা সেখানেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Root Under Many Answers",
+          "bn": "অনেক উত্তরের তলায় এক মূল"
+        },
+        "p": [
+          {
+            "en": "So many answers could look like confusion. At-Tabari does not read them that way. The word, he says, is taken from hukm, judging and settling a matter, and its meaning is hitting what is right. Nobody does that in his affairs without understanding, knowledge and awareness. So whoever gets things right out of real insight is a person of understanding who fears Allah, a person of fiqh and of knowledge, and every saying he has listed falls inside the one meaning.",
+            "bn": "এত উত্তর দেখে এলোমেলো মনে হতে পারে। তাবারী তা মনে করেন না। তাঁর মতে শব্দটি এসেছে হুকম থেকে, মানে বিচার করা ও বিষয়ের মীমাংসা করা। আর এর অর্থ সঠিকে পৌঁছানো। বুঝ, ইলম আর চেনাজানা ছাড়া কেউ নিজের কাজে সঠিকে পৌঁছায় না। তাই যে সত্যিকার বুঝ থেকে ঠিক কাজটা করে, সে বোঝে, আল্লাহকে ভয় করে, সে ফকীহ, সে আলেম। এভাবে তাঁর তালিকার সব কথাই একটি অর্থের ভেতরে এসে যায়।"
+          },
+          {
+            "en": "Al-Qurtubi also goes back to the word, but takes it from ihkam, doing a thing soundly in speech or action. He finds the sayings close to each other, except those of as-Suddi, ar-Rabi' and al-Hasan; each is a kind of wisdom, and wisdom is the genus. At root, he adds, hikma is what keeps a person from safah, foolishness, which he explains as every ugly act. Knowledge is called wisdom because it holds a person back, and so are the Qur'an, reason and understanding.",
+            "bn": "কুরতুবীও শব্দের মূলে ফেরেন, তবে তিনি তা নেন ইহকাম থেকে, মানে কথা বা কাজ নিখুঁতভাবে করা। তাঁর চোখে উক্তিগুলো পরস্পরের কাছাকাছি, কেবল সুদ্দী, রবী আর হাসানের কথা ছাড়া। যা যা বলা হয়েছে তা হিকমতের একেক প্রকার, আর হিকমত হলো মূল শ্রেণি, যার ভেতরে সেগুলো পড়ে। তিনি যোগ করেন, হিকমতের মূলে আছে সেই জিনিস, যা মানুষকে সাফাহ বা নির্বুদ্ধিতা থেকে আটকায়। সাফাহ মানে তাঁর ব্যাখ্যায় প্রতিটি কুৎসিত কাজ। ইলম মানুষকে আটকে রাখে বলেই তার নাম হিকমত। কুরআন, আকল আর বুঝের বেলায়ও তাই।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an cites al-Bahr al-Muhit, where the positions come to nearly thirty and are judged close together, with no contradiction among them. It finds more evident the view that wisdom in this verse covers them all, since the verse itself calls it much good. The commentators still part at the edges. At-Tabari's circle takes in prophethood and the fear of Allah, while al-Qurtubi leaves three sayings outside the group he calls close. Both are reported here, and neither is chosen.",
+            "bn": "মাআরিফুল কুরআন আল-বাহরুল মুহীতের কথা আনে। সেখানে মতের সংখ্যা প্রায় ত্রিশ, আর বলা হয়েছে সেগুলো কাছাকাছি, একটির সঙ্গে আরেকটির বিরোধ নেই। এ আয়াতে হিকমত সব অর্থকেই ধারণ করে, এই মতটিই মাআরিফের কাছে বেশি স্পষ্ট, কারণ আয়াত নিজেই একে বলেছে অনেক কল্যাণ। তবু কিনারায় গিয়ে তাফসীরকারেরা আলাদা হন। তাবারীর বৃত্তে নবুওয়াত আর আল্লাহর ভয়ও ঢোকে। কুরতুবী যাদের কাছাকাছি বলেন, তাদের বাইরে রাখেন তিনটি উক্তি। এখানে দুটিই জানানো হলো, কোনোটি বেছে নেওয়া হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Much Good, Beside a Little",
+          "bn": "অল্পের পাশে অনেক কল্যাণ"
+        },
+        "p": [
+          {
+            "en": "The verse could have said, whoever is given it. Instead the word returns in full: wa man yu'ta l-hikmata. Al-Qurtubi says Allah repeated it, and did not leave it to a pronoun, out of care for it and to draw attention to its honour and merit. Then comes the measure, khayran kathira, much good. What good, as-Sa'di asks, is greater than one that holds the happiness of both worlds and rescue from the misery of both? Whoever receives it, he adds, is singled out by this favour and is among the heirs of the prophets.",
+            "bn": "আয়াতে বলা যেত, যাকে তা দেওয়া হলো। তা না বলে পুরো শব্দটাই ফিরে আসে: ওয়া মাই ইউতাল হিকমাতা। কুরতুবী বলেন, আল্লাহ সর্বনাম না এনে শব্দটি আবার বলেছেন এর প্রতি গুরুত্ব দিয়ে, এর সম্মান ও মর্যাদার দিকে নজর টানতে। তারপর আসে পরিমাপ, খাইরান কাসীরা, অনেক কল্যাণ। সা'দী প্রশ্ন করেন: যে কল্যাণে দুই জাহানের সুখ আছে, আর দুই জাহানের দুর্ভাগ্য থেকে মুক্তি আছে, তার চেয়ে বড় কল্যাণ আর কী? তিনি যোগ করেন, যে তা পায়, এই অনুগ্রহ তাকে আলাদা করে নেয়, আর সে নবীদের ওয়ারিশদের একজন।"
+          },
+          {
+            "en": "As-Sa'di explains why so much hangs on it. A servant is made complete by completing two powers. The power of knowing is completed by knowing the truth and what is meant by it; the power of acting, by doing good and leaving evil. With both, a person can be right in word and deed and can give each matter its proper place, in himself and in others. Without them, he says, that is not possible.",
+            "bn": "এর উপর এত কিছু নির্ভর করে কেন, সা'দী তা বুঝিয়ে দেন। বান্দা পূর্ণতা পায় তার দুটি শক্তি পূর্ণ হলে। জানার শক্তি পূর্ণ হয় সত্যকে চিনলে আর তার উদ্দেশ্য বুঝলে। কাজের শক্তি পূর্ণ হয় ভালো কাজ করলে আর মন্দ ছাড়লে। দুটো থাকলে মানুষ কথায় ও কাজে সঠিক হতে পারে, নিজের ভেতরে আর অন্যের বেলায় প্রতিটি বিষয়কে তার ঠিক জায়গায় রাখতে পারে। তা না থাকলে, তিনি বলেন, এটা সম্ভব নয়।"
+          },
+          {
+            "en": "Al-Qurtubi passes on the advice of a sage he does not name. Whoever is given knowledge and the Qur'an should know his own worth, and not humble himself before the people of this world for the sake of what they own, because Allah called the enjoyment of this world little, as in 4:77, and called knowledge and the Qur'an much good. That is counsel against bowing to money, and no excuse for looking down on anyone. How \"much good\" fits with \"only a little\" knowledge is discussed at 17:85.",
+            "bn": "কুরতুবী নাম না জানিয়ে এক জ্ঞানী মানুষের উপদেশ শোনান। যাকে ইলম ও কুরআন দেওয়া হয়েছে, তার উচিত নিজের মূল্য বোঝা, দুনিয়াদারদের সামনে তাদের সম্পদের লোভে নিচু না হওয়া। কারণ আল্লাহ দুনিয়ার ভোগকে বলেছেন অল্প, যেমন ৪:৭৭ আয়াতে, আর ইলম ও কুরআনকে বলেছেন অনেক কল্যাণ। কথাটা টাকার সামনে মাথা না নোয়ানোর উপদেশ, কাউকে ছোট করে দেখার অজুহাত নয়। অনেক কল্যাণ আর সামান্য জ্ঞান দেওয়ার কথা কীভাবে মেলে, সে আলোচনা আছে ১৭:৮৫ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Giver in the Verb",
+          "bn": "কে দেন, ক্রিয়াই বলে দেয়"
+        },
+        "p": [
+          {
+            "en": "The verse speaks of giving three times: yu'ti, He gives; yu'ta, is given; utiya, has been given. Al-Qurtubi notes two readings of the second. Most reciters have yu'ta, with the giver left unsaid. Az-Zuhri and Ya'qub have yu'ti, whomever Allah gives wisdom, with Allah's name as the doer. The opening clause has already said who gives, so either way wisdom arrives from outside the person who holds it.",
+            "bn": "আয়াতে দেওয়ার কথা এসেছে তিনবার: ইউতি, তিনি দেন; ইউতা, দেওয়া হয়; উতিয়া, দেওয়া হয়েছে। দ্বিতীয়টির দুটি কিরাআত কুরতুবী উল্লেখ করেন। অধিকাংশ কারী পড়েন ইউতা, সেখানে দাতার নাম উহ্য। যুহরী ও ইয়াকুব পড়েন ইউতি, মানে আল্লাহ যাকে হিকমত দেন, সেখানে কর্তা আল্লাহর নাম। কে দেন, আয়াতের শুরুতেই তা বলা হয়ে গেছে। তাই যেভাবেই পড়া হোক, হিকমত মানুষের কাছে আসে তার নিজের বাইরে থেকে।"
+          },
+          {
+            "en": "Two sound hadiths are cited beside this verse. Both are general, and neither is reported as its occasion. Al-Qurtubi cites al-Bukhari (71), on Allah giving understanding of the religion to the person He wants good for; its wording is at 9:122. Ibn Kathir cites the narration of Ibn Mas'ud (RA), found in al-Bukhari (73) and Muslim (816), on the two people whose gifts may rightly be wished for: the giver of wealth, and the one who judges by wisdom and teaches it. Its wording is at 28:79. There too, wealth and wisdom stand side by side.",
+            "bn": "এ আয়াতের পাশে দুটি সহীহ হাদীস আনা হয়েছে। দুটিই সাধারণ অর্থের, কোনোটিই আয়াত নাযিলের কারণ হিসেবে বর্ণিত নয়। কুরতুবী আনেন বুখারীর হাদীস (৭১): আল্লাহ যার কল্যাণ চান, তাকে দ্বীনের বুঝ দেওয়া নিয়ে। তার শব্দগুলো আছে ৯:১২২ আয়াতের নিবন্ধে। ইবন কাসীর আনেন ইবন মাসউদ (রাঃ)-এর বর্ণনা, যা আছে বুখারী (৭৩) ও মুসলিমে (৮১৬)। তার বিষয় এমন দুজন, যাদের পাওয়া জিনিস নিজের জন্যও চাওয়া যায়: একজন সম্পদ দান করে, আরেকজন হিকমত দিয়ে ফয়সালা করে ও তা শেখায়। শব্দগুলো আছে ২৮:৭৯ আয়াতের নিবন্ধে। সেখানেও সম্পদ আর হিকমত পাশাপাশি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Minds That Take the Reminder",
+          "bn": "যে মন উপদেশ ধরে রাখে"
+        },
+        "p": [
+          {
+            "en": "Wa ma yadhdhakkaru illa ulu l-albab. Al-Qurtubi notes that albab are minds, and the singular is lubb. At-Tabari describes whom he means: those who have understood from Allah His commands and prohibitions, who remember His promise and His warning, hold back from what He forbade and obey what He ordered. Ibn Kathir says only a person with a mind that takes in the address benefits from admonition. As-Sa'di sees people divided by their answer to the messengers: those who responded remembered what helps them and did it, and what harms them and left it.",
+            "bn": "ওয়া মা ইয়াযযাক্কারু ইল্লা উলুল আলবাব। কুরতুবী জানান, আলবাব মানে আকল, একবচনে লুব্ব। কাদের কথা বলা হচ্ছে, তাবারী তা বর্ণনা করেন: যারা আল্লাহর আদেশ ও নিষেধ বুঝে নিয়েছে, তাঁর ওয়াদা আর সতর্কবাণী মনে রাখে, তিনি যা নিষেধ করেছেন তা থেকে থামে, যা আদেশ করেছেন তা মানে। ইবন কাসীর বলেন, উপদেশে উপকার পায় কেবল সে, যার এমন মন আছে যা কথাটা ধরতে পারে। সা'দীর চোখে রাসূলদের ডাকে সাড়া দেওয়া নিয়েই মানুষ ভাগ হয়ে যায়। যারা সাড়া দিল, তারা উপকারী জিনিস মনে রেখে তা করল, আর ক্ষতিকর জিনিস মনে রেখে তা ছাড়ল।"
+          },
+          {
+            "en": "None of this hands anyone a measure for other people. The verse says Allah gives wisdom to whom He wills. It does not list who has gone without, and it gives no licence to call any person, family or community unwise. Its use is closer to home. When the fear in 2:268 comes at the moment of giving, the reminder is there to be remembered and acted on. And because wisdom is given, it can be asked for, in study and in dua. The next verse, 2:270, returns to the gift in the hand and to Allah, who knows it.",
+            "bn": "এর কোনো কিছুই অন্যকে মাপার ফিতা নয়। আয়াত বলে, আল্লাহ যাকে চান হিকমত দেন। কে তা পায়নি, তার তালিকা দেয় না। কোনো ব্যক্তি, পরিবার বা সম্প্রদায়কে নির্বোধ বলার কোনো অনুমতিও দেয় না। এর কাজ নিজের ঘরে। দেওয়ার মুহূর্তে যখন ২:২৬৮ আয়াতের সেই ভয় এসে দাঁড়ায়, তখন উপদেশটা মনে করার আর সে অনুযায়ী চলার সময়। আর হিকমত যেহেতু দেওয়া জিনিস, তা চাওয়াও যায়, পড়াশোনার ভেতরে, দোয়ার ভেতরে। পরের আয়াত ২:২৭০ ফিরে যায় হাতের দানের কাছে, আর আল্লাহর কাছে, যিনি সে দানের কথা জানেন।"
+          }
+        ]
+      }
+    ]
+  },
   "2:270-271": {
     "sections": [
       {

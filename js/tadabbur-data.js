@@ -59193,6 +59193,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Before you return to a person or a promise, be honest with yourself and with them: go back only with a real hope, shared by both, of keeping Allah's limits.",
     "lessonBn": "কোনো মানুষ বা প্রতিশ্রুতির কাছে ফেরার আগে নিজের সঙ্গে আর তার সঙ্গে সৎ হোন: আল্লাহর সীমা রক্ষা করা যাবে, এ সত্যিকারের আশা দুজনেরই থাকলে তবেই ফিরুন।"
+  },
+  "2:269": {
+    "reflectionEn": "The passage is about money: what to give, how to give it, and the whisper that giving will leave me poor. Then, without a word about coins or crops, Allah speaks of another gift. He gives wisdom to whom He wills, and whoever receives it has been given much good. I count what is in my account more often than I count what I have understood. Yet every choice about wealth passes through this other gift first: seeing what is true, saying what is right, doing it when it costs me. It is given, so I cannot boast of it. It is given, so I can ask for it. And the reminder reaches only a mind that is awake to receive it. Is mine awake today?",
+    "reflectionBn": "কথা চলছিল সম্পদ নিয়ে: কী দেব, কীভাবে দেব, আর সেই ফিসফিসানি যে দিলে আমি গরিব হয়ে যাব। হঠাৎ টাকা বা ফসলের কোনো উল্লেখ ছাড়াই আল্লাহ বলছেন আরেক দানের কথা। তিনি যাকে চান হিকমত দেন, আর যে তা পেল, সে পেল অনেক কল্যাণ। আমার হিসাবে কত টাকা আছে, তা যতবার গুনি, কতটুকু বুঝলাম তা ততবার গুনি না। অথচ সম্পদ নিয়ে প্রতিটি সিদ্ধান্ত আগে এই দানের ভেতর দিয়েই যায়: সত্যটা দেখা, ঠিক কথাটা বলা, কষ্ট হলেও ঠিক কাজটা করা। এ তো দেওয়া জিনিস, তাই বড়াই চলে না। দেওয়া জিনিস বলেই চাওয়া যায়। আর উপদেশ পৌঁছায় কেবল সেই মনে, যে মন জেগে আছে। আমার মন কি আজ জেগে আছে?",
+    "pointsEn": [
+      "If I listed what I have been given, how far down the list would understanding appear?",
+      "Which decision about money am I making out of fear, and what would it look like made with wisdom?",
+      "What do I already know about my religion that I have not yet followed?",
+      "Whom do I treat with extra respect only because of what they own?",
+      "When did I last ask Allah for wisdom, and not only for the thing I wanted?"
+    ],
+    "pointsBn": [
+      "যা যা পেয়েছি তার তালিকা করলে বুঝশক্তির নাম কত নিচে আসবে?",
+      "টাকা নিয়ে কোন সিদ্ধান্তটা আমি ভয় থেকে নিচ্ছি? হিকমত দিয়ে নিলে সেটা কেমন হতো?",
+      "দ্বীনের কোন কথাটা আমি জানি, অথচ এখনো মেনে চলি না?",
+      "শুধু সম্পদ আছে বলেই কাকে আমি বাড়তি সম্মান দেখাই?",
+      "শুধু নিজের চাওয়া জিনিসটা নয়, হিকমত চেয়ে শেষ কবে আল্লাহর কাছে হাত তুলেছি?"
+    ],
+    "lessonEn": "Ask Allah for wisdom as the greater wealth, and show you have received it by following what you already know to be right.",
+    "lessonBn": "হিকমতকেই বড় সম্পদ জেনে আল্লাহর কাছে চান, আর যা সঠিক বলে জানেন তা মেনে চলে দেখান যে আপনি তা পেয়েছেন।"
   }
 };
 
