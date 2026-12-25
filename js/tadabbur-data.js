@@ -62833,6 +62833,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not throw guesses at what you cannot see. Say 'my Lord knows best', keep any argument short and gentle, and take your questions to those who know.",
     "lessonBn": "যা দেখেননি তার দিকে আন্দাজ ছুড়বেন না। বলুন, 'আমার রবই ভালো জানেন'। তর্ক করতে হলে অল্প কথায়, নরমভাবে করুন, আর প্রশ্ন নিয়ে যান তাদের কাছে, যারা জানে।"
+  },
+  "17:16": {
+    "reflectionEn": "A town is heading for ruin, and the verse does not begin with its poor. It begins with those who live in ease. They are commanded, they defy, and only then does the word come due. Others had been watching how they lived, and following. I may not think of myself as wealthy or powerful, yet someone takes their idea of what is normal from me: a child, a younger colleague, a friend. When a command of Allah is inconvenient, they see whether I bend to it or step around it. Comfort is not a sin. But comfort can teach me to hear His commands as meant for other people. What do those who follow me learn when He asks something of me?",
+    "reflectionBn": "একটা জনপদ ধ্বংসের দিকে যাচ্ছে, অথচ আয়াত শুরু হয় না সেখানকার গরিবদের দিয়ে। শুরু হয় তাদের দিয়ে, যারা আরামে থাকে। তাদের কাছে আদেশ আসে, তারা নাফরমানি করে, তারপরই কথাটি সাব্যস্ত হয়। অন্যরা এতদিন তাদের জীবন দেখছিল, আর সে পথেই চলছিল। নিজেকে হয়তো আমি ধনী বা ক্ষমতাবান ভাবি না। তবু কেউ না কেউ আমাকে দেখেই শেখে কোনটা স্বাভাবিক: সন্তান, ছোট সহকর্মী, বন্ধু। আল্লাহর কোনো হুকুম যখন আমার জন্য অসুবিধার হয়, তারা দেখে আমি মাথা নোয়াই, নাকি পাশ কাটিয়ে যাই। আরামে থাকা গুনাহ নয়। কিন্তু আরাম আমাকে শেখাতে পারে যে তাঁর হুকুম বুঝি অন্যদের জন্য। তিনি যখন আমার কাছে কিছু চান, আমার পেছনে চলা মানুষগুলো তখন কী শেখে?",
+    "pointsEn": [
+      "Who learns from me what is normal, and what did they see me do with Allah's commands this week?",
+      "Which comfort of mine makes obedience feel optional?",
+      "Whose habits do I copy without asking whether they are right, only because that person is successful?",
+      "What wrong has become ordinary around me, and when did I last say a kind, honest word about it?",
+      "When disaster strikes people somewhere, do I turn to helping them and mending myself, or to passing judgement on them?"
+    ],
+    "pointsBn": [
+      "কোনটা স্বাভাবিক, তা আমাকে দেখে কে শেখে? এ সপ্তাহে আল্লাহর হুকুমের সঙ্গে সে আমাকে কী করতে দেখেছে?",
+      "আমার কোন আরামের কারণে আনুগত্য ঐচ্ছিক মনে হয়?",
+      "শুধু সফল বলেই কার অভ্যাস আমি নকল করি, তা ঠিক কি না একবারও না ভেবে?",
+      "আমার চারপাশে কোন অন্যায় স্বাভাবিক হয়ে গেছে? তা নিয়ে শেষ কবে দরদ দিয়ে একটা সত্য কথা বলেছি?",
+      "কোথাও মানুষের উপর বিপদ নামলে আমি কি তাদের সাহায্যে আর নিজেকে শোধরাতে মন দিই, নাকি তাদের বিচার করতে বসি?"
+    ],
+    "lessonEn": "If Allah has given you ease or influence, be the first to obey Him; others follow what you do, so correct yourself while there is still time.",
+    "lessonBn": "আল্লাহ আপনাকে সচ্ছলতা বা প্রভাব দিয়ে থাকলে তাঁর হুকুম মানায় আপনিই আগে থাকুন। অন্যরা আপনাকে দেখে চলে, তাই সময় থাকতে নিজেকে শুধরে নিন।"
   }
 };
 

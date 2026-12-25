@@ -1183,6 +1183,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "17:16": {
+    "sections": [
+      {
+        "h": {
+          "en": "Once the Message Has Arrived",
+          "bn": "রাসূল আসার পরের কথা"
+        },
+        "p": [
+          {
+            "en": "Wa idha aradna an nuhlika qaryatan: and when We intend to destroy a town. The verse follows directly on 17:15, which ends with a promise: no punishment until a messenger has been sent. Al-Qurtubi ties the two together. The verse before, he says, told that Allah did not destroy the towns before messengers were sent; that is a promise from Him, and there is no breaking of His promise. So the message has already reached the town in 17:16. That promise has its own discussion in the reflection on 17:15.",
+            "bn": "ওয়া ইযা আরাদনা আন নুহলিকা কারইয়াতান: আর যখন আমি কোনো জনপদ ধ্বংস করতে চাই। আয়াতটি এসেছে ১৭:১৫ আয়াতের ঠিক পরে। সেটি শেষ হয়েছে এক ওয়াদায়: রাসূল না পাঠিয়ে কোনো শাস্তি নয়। কুরতুবী দুই আয়াতকে জুড়ে দেন। তিনি বলেন, আগের আয়াত জানিয়েছে, রাসূল পাঠানোর আগে আল্লাহ জনপদ ধ্বংস করেননি। এটা তাঁর দেওয়া ওয়াদা, আর তাঁর ওয়াদার খেলাফ হয় না। কাজেই ১৭:১৬ যে জনপদের কথা বলে, সেখানে বার্তা আগেই পৌঁছে গেছে। ওয়াদাটির আলোচনা আছে ১৭:১৫ আয়াতের লেখায়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, which explains 17:16 and 17:17 together, marks the same step. The earlier verses gave Allah's customary way with a people whom His commandments have not yet reached; this one tells what follows on the other side, when the messages do arrive and the people still defy them. Two short commentaries add what the town was already like. Al-Muyassar says the intent to destroy is for their wrongdoing. As-Sa'di speaks of a town from among the wrongdoing towns. In both, the wrong is named at the very start, before the affluent are mentioned.",
+            "bn": "মাআরিফুল কুরআন ১৭:১৬ ও ১৭:১৭ একসঙ্গে ব্যাখ্যা করে, আর সেখানেও এই ধাপটি ধরা পড়ে। আগের আয়াতগুলোতে ছিল আল্লাহর নিয়ম, যখন তাঁর বিধান কোনো জাতির কাছে এখনো পৌঁছায়নি। এ আয়াত বলে উল্টো দিকের কথা: বার্তা পৌঁছেছে, তবু মানুষ নাফরমানিতে অটল। জনপদটি আগে থেকে কেমন ছিল, দুটি ছোট তাফসীর তা যোগ করে। মুয়াসসার বলে, ধ্বংসের ইচ্ছা তাদের জুলুমের কারণে। সা'দীর কথায় এটি জালিম জনপদগুলোরই একটি। দুই তাফসীরেই জুলুমের কথা আসে একেবারে শুরুতে, সচ্ছলদের কথা ওঠারও আগে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Obedience Was the Order",
+          "bn": "হুকুম ছিল আনুগত্যের"
+        },
+        "p": [
+          {
+            "en": "Amarna mutrafiha: We command its affluent. Command them to do what? The verse does not spell it out, and the commentators fill the gap in different ways. The first reading is this: We commanded them to obey, and they disobeyed. At-Tabari carries it from Ibn 'Abbas through Ibn Jurayj, and from Sa'id ibn Jubayr. Al-Muyassar says what the order contained: obedience to Allah, affirming His oneness and believing His messengers. Al-Qurtubi adds its purpose: to leave them no excuse, to warn them, to make them fear and to threaten them.",
+            "bn": "আমারনা মুতরাফীহা: সেখানকার সচ্ছলদের আমি আদেশ করি। কিসের আদেশ? আয়াত তা খুলে বলে না, আর তাফসীরকারেরা শূন্যস্থানটি পূরণ করেন নানাভাবে। প্রথম মত: আমি তাদের আনুগত্যের আদেশ দিই, আর তারা নাফরমানি করে। তাবারী এটি এনেছেন ইবন জুরাইজের সূত্রে ইবন আব্বাস থেকে, আর সাঈদ ইবন জুবাইর থেকেও। আদেশে কী ছিল, মুয়াসসার তা জানায়: আল্লাহর আনুগত্য, তাঁর তাওহীদ মানা আর তাঁর রাসূলদের সত্য বলে বিশ্বাস করা। কুরতুবী যোগ করেন উদ্দেশ্যটুকু: যেন কোনো অজুহাত না থাকে, আর যেন তারা সতর্ক হয়, ভয় পায়, শাস্তির হুঁশিয়ারি শোনে।"
+          },
+          {
+            "en": "At-Tabari prefers this reading and gives his reason. The most common sense of amarna is command, the opposite of prohibition, and the words of Allah, he says, are best taken in their best-known sense wherever there is a way to do so. Ma'arif also calls 'We commanded' the well-known sense. That Allah ordered the sin is shut out: al-Baghawi says here that Allah does not command indecency, and Ibn Kathir records the same reason beside another reading. The words are those of 7:28, and the reflection on it takes them up. On this first reading the order was good, and the defiance was their own.",
+            "bn": "তাবারী এই মতটিকেই এগিয়ে রাখেন, কারণও বলেন। আমারনা শব্দের সবচেয়ে প্রচলিত অর্থ আদেশ, যা নিষেধের বিপরীত। তাঁর মতে, যতক্ষণ পথ থাকে, আল্লাহর কালামকে তার সবচেয়ে পরিচিত অর্থেই নেওয়া উচিত। মাআরিফও 'আমি আদেশ করেছি' অর্থটিকে সুপরিচিত বলে। আল্লাহ গুনাহের হুকুম দিয়েছেন, এমন অর্থ বাদ পড়ে যায়: বাগাভী এখানে বলেন, আল্লাহ অশ্লীল কাজের আদেশ দেন না, আর ইবন কাসীর অন্য একটি মতের সঙ্গে একই কারণ উল্লেখ করেন। কথাটি ৭:২৮ আয়াতের, সেখানেই এর আলোচনা আছে। এই প্রথম মতে আদেশটি ছিল ভালো, আর নাফরমানি ছিল তাদের নিজেদের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Given Power, or Given Numbers",
+          "bn": "ক্ষমতা দেওয়া, নাকি সংখ্যা বাড়ানো"
+        },
+        "p": [
+          {
+            "en": "The second reading is about power. Ibn Kathir relays it from Ibn 'Abbas through 'Ali ibn Abi Talha: We gave power to its wicked ones, they disobeyed in it, and when they did that they were destroyed with the punishment. Ibn 'Abbas linked it to 6:123. Ibn Kathir says Abu l-'Aliya, Mujahid and ar-Rabi' ibn Anas held the same. At-Tabari and al-Baghawi both allow that the common recitation can bear the sense of 'We made them rulers'. Ibn Kathir does not: in his view that sense belongs only to another recitation of the word.",
+            "bn": "দ্বিতীয় মত ক্ষমতার। আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস থেকে ইবন কাসীর আনেন: আমি সেখানকার দুষ্ট লোকদের হাতে ক্ষমতা দিই, তারা সেখানে নাফরমানি করে, আর তা করলে শাস্তি দিয়ে তাদের ধ্বংস করা হয়। ইবন আব্বাস একে ৬:১২৩ আয়াতের সঙ্গে মেলান। ইবন কাসীর জানান, আবুল আলিয়া, মুজাহিদ ও রবী ইবন আনাসও একই কথা বলেছেন। প্রচলিত কিরাআতেও 'আমি তাদের শাসক বানাই' অর্থটি চলতে পারে, এ কথা তাবারী ও বাগাভী দুজনেই মেনে নেন। ইবন কাসীর মানেন না। তাঁর মতে ওই অর্থ খাটে শুধু শব্দটির অন্য এক কিরাআতে।"
+          },
+          {
+            "en": "The third reading is about numbers: We made its affluent many. At-Tabari reports it from Ibn 'Abbas through al-'Awfi, and from 'Ikrima, al-Hasan, ad-Dahhak and Qatada. Ad-Dahhak explains the affluent here as the town's great men, Qatada as its tyrants. Al-Baghawi attaches the sense of number to the recitation with a long a, aamarna, and names Ya'qub among those who recite it so, though he allows that sense for the common recitation too. All three readings are carried back to Ibn 'Abbas, each through a different narrator. At-Tabari sets out the reports in turn before he states his own choice.",
+            "bn": "তৃতীয় মত সংখ্যার: আমি সেখানকার সচ্ছলদের সংখ্যা বাড়িয়ে দিই। তাবারী এটি এনেছেন আওফীর সূত্রে ইবন আব্বাস থেকে, আর ইকরিমা, হাসান, দাহহাক ও কাতাদা থেকে। সচ্ছল বলতে দাহহাক এখানে বোঝেন জনপদের বড় লোকদের, কাতাদা বোঝেন সেখানকার স্বৈরাচারীদের। বাগাভী সংখ্যার অর্থটি জুড়ে দেন আরেক কিরাআতের সঙ্গে, যেখানে শুরুর আলিফ টেনে পড়া হয়। যাঁরা এভাবে পড়েন তাঁদের মধ্যে তিনি ইয়াকুবের নাম নেন। তবে প্রচলিত কিরাআতেও এ অর্থ চলতে পারে বলে তিনি মানেন। তিনটি মতের প্রতিটিই ইবন আব্বাস পর্যন্ত পৌঁছায়, তবে আলাদা আলাদা বর্ণনাকারীর মাধ্যমে। তাবারী আগে বর্ণনাগুলো একের পর এক সাজান, তারপর নিজের পছন্দ জানান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When a Clan Had Grown",
+          "bn": "গোত্র যখন বেড়ে উঠত"
+        },
+        "p": [
+          {
+            "en": "Can the word really carry the idea of growing many? The debate is old. Al-Qurtubi quotes Ibn Mas'ud: in the Jahiliyya, when a clan had multiplied, we used to say that the affair of the sons of so-and-so had amira, grown. He also points to the sound hadith of Heraclius, in al-Bukhari (7), where Abu Sufyan, not yet a Muslim, says laqad amira of the Prophet's ﷺ affair; al-Qurtubi glosses it as increased. Some language scholars accepted this sense for the common recitation. Others allowed it only with the long a, and al-Qurtubi names al-Kisa'i among them.",
+            "bn": "শব্দটিতে কি সত্যিই সংখ্যায় বাড়ার অর্থ আসে? বিতর্কটি পুরোনো। কুরতুবী ইবন মাসউদের কথা আনেন: জাহিলিয়াতে কোনো গোত্রের লোক বেড়ে গেলে আমরা বলতাম, অমুক গোত্রের ব্যাপারটা 'আমিরা', অর্থাৎ বেড়ে গেছে। তিনি হিরাক্লিয়াসের সহীহ হাদীসটির দিকেও ইশারা করেন, যা বুখারীতে আছে (৭)। সেখানে আবু সুফিয়ান, তখনো মুসলিম হননি, নবী ﷺ-এর ব্যাপারে বলেন লাকাদ আমিরা। কুরতুবী এর অর্থ করেন, বেড়ে গেছে। ভাষাবিদদের কেউ কেউ প্রচলিত কিরাআতেই এ অর্থ মানেন। অন্যরা মানেন কেবল আলিফ টেনে পড়ার কিরাআতে, কুরতুবী তাঁদের মধ্যে কিসাঈর নাম নেন।"
+          },
+          {
+            "en": "Those who accepted it cited a report about the best of wealth, which Ibn Kathir relays from Imam Ahmad. The commentaries read here give it no grading, so it is only named, as evidence for a word. At-Tabari adds a line of the poet Labid: those who are envied are brought low, and if they grow many, one day they come to fewness. Abu 'Ubayd, as al-Qurtubi's text has the name (al-Baghawi's has Abu 'Ubayda), chose the common recitation because three meanings meet in it: command, leadership and abundance. On his view one short word holds them all.",
+            "bn": "যাঁরা এ অর্থ মেনেছেন, তাঁরা উত্তম সম্পদ নিয়ে একটি বর্ণনা দেখান, যা ইবন কাসীর আনেন ইমাম আহমাদ থেকে। এখানে পড়া তাফসীরগুলোতে এর কোনো মান বলা নেই, তাই শব্দের প্রমাণ হিসেবে শুধু নামটুকু নেওয়া হলো। তাবারী কবি লাবীদের একটি চরণও আনেন: যাদের দেখে লোকে ঈর্ষা করে তারা নিচে নামে, আর সংখ্যায় বাড়লেও একদিন তারা কমে আসে। আবু উবাইদ (বাগাভীর পাঠে নামটি আবু উবাইদা) প্রচলিত কিরাআতই বেছে নেন, কারণ তাতে তিনটি অর্থ মিলে যায়: আদেশ, নেতৃত্ব আর প্রাচুর্য। কুরতুবীও কথাটি এনেছেন। এ মতে ছোট্ট একটি শব্দ সবগুলো অর্থই ধরে রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Decree Rather Than Instruction",
+          "bn": "নির্দেশ নয়, তাকদীরের ফয়সালা"
+        },
+        "p": [
+          {
+            "en": "A fourth reading takes the command as decree rather than instruction. As-Sa'di explains the verse this way: Allah commanded the affluent with a command of decree, so they defied in the town and their transgression grew severe. Ibn Kathir lists the same view first, under 'it is said', and sets beside it 10:24, where Our command comes to the ripe land by night or by day. There too the command is not an instruction that someone may obey or refuse; it is what Allah brings about. Yet as-Sa'di still counts it among the wrongdoing towns, and the view as Ibn Kathir reports it still has them deserving the punishment.",
+            "bn": "চতুর্থ মতে এই আদেশ কোনো নির্দেশ নয়, তাকদীরের ফয়সালা। সা'দী আয়াতটি এভাবেই বোঝান: আল্লাহ সচ্ছলদের ব্যাপারে তাকদীরি আদেশ দেন, তারা সেখানে নাফরমানি করে, আর তাদের সীমালঙ্ঘন চরমে ওঠে। ইবন কাসীর মতটি আনেন সবার আগে, 'বলা হয়' কথাটি জুড়ে। এর পাশে তিনি রাখেন ১০:২৪ আয়াত, যেখানে ফসলভরা জমিনের উপর আল্লাহর আদেশ আসে রাতে বা দিনে। সেখানেও আদেশ মানে এমন নির্দেশ নয় যা কেউ মানবে বা অমান্য করবে; তা আল্লাহ ঘটান। তবু সা'দী জনপদটিকে জালিমই বলেন, আর ইবন কাসীরের আনা মতেও তারা শাস্তির হকদার।"
+          },
+          {
+            "en": "Ma'arif meets the question a reader may already be asking. If the intent comes first and the command after it, were these people helpless, and so to be excused? Its answer is no. Allah gave human beings reason and choice, and set out the ways of reward and punishment. When people choose nothing but what brings punishment, His customary way is to set in motion the causes that bring it. The real cause, it says, is their own resolve to stay with disbelief and sin. The four readings are left here side by side: a command to obey, power, numbers, a decree.",
+            "bn": "পাঠকের মনে হয়তো প্রশ্নটা উঠেই গেছে, মাআরিফ তার জবাব দেয়। ধ্বংসের ইচ্ছা যদি আগে আর আদেশ পরে আসে, তবে কি এরা অসহায় ছিল, আর তাই মাফ পাওয়ার যোগ্য? জবাব হলো, না। আল্লাহ মানুষকে বুদ্ধি আর বেছে নেওয়ার ক্ষমতা দিয়েছেন, সওয়াব ও শাস্তির পথও ঠিক করে দিয়েছেন। মানুষ যখন শুধু শাস্তির পথই বেছে নেয়, তখন তাঁর নিয়ম হলো সেই শাস্তির কারণগুলো চালু করে দেওয়া। আসল কারণ তাদের নিজেদের সংকল্প, কুফর ও গুনাহে থেকে যাওয়ার। চারটি মত এখানে পাশাপাশিই রইল: আনুগত্যের আদেশ, ক্ষমতা, সংখ্যা, তাকদীরের ফয়সালা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Named Because Others Follow",
+          "bn": "নাম এল, কারণ অন্যরা অনুসরণ করে"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi explains the mutrafin simply as those given comfort and wealth. The word itself is followed in the reflections on 34:34, 11:116, 23:64 and 56:45. The question here is why they are singled out. Al-Qurtubi and al-Muyassar give the same reason: the others follow them. At-Tabari, when he restates the reading he prefers, widens it to the whole town: We commanded its people to obey, and they disobeyed. So the order was not for the rich alone. The verse names the ones whose answer the rest were likely to copy.",
+            "bn": "বাগাভী মুতরাফীনের অর্থ করেন সোজা কথায়: যাদের আরাম-আয়েশ আর সম্পদ দেওয়া হয়েছে। শব্দটির আলোচনা আছে ৩৪:৩৪, ১১:১১৬, ২৩:৬৪ ও ৫৬:৪৫ আয়াতের লেখায়। এখানে প্রশ্ন হলো, আলাদা করে তাদের নাম কেন? কুরতুবী ও মুয়াসসার একই কারণ দেন: অন্যরা তাদের পেছনে চলে। তাবারী যে মতটি পছন্দ করেন, সেটি আবার বলার সময় তা গোটা জনপদে ছড়িয়ে দেন: আমি সেখানকার অধিবাসীদের আনুগত্যের আদেশ দিই, আর তারা নাফরমানি করে। কাজেই হুকুমটি শুধু ধনীদের জন্য ছিল না। আয়াত নাম নেয় তাদের, যাদের দেখাদেখি বাকিরা চলত।"
+          },
+          {
+            "en": "Ma'arif turns this into counsel. People are naturally affected by the deeds and morals of the rich among them and of those who govern them, and when these grow used to misdeeds, the rest follow. So those whom Allah has blessed with wealth, it says, should be more concerned to correct their own deeds and morals. Qatada passes on something that used to be said, which is not a hadith. It opens: when Allah wants good order for a people, He sends them one who sets things right. By that measure, influence is a chance to mend.",
+            "bn": "মাআরিফ এখান থেকে একটি নসিহত বের করে। সমাজের ধনী আর শাসকদের কাজ ও চরিত্রের ছাপ সাধারণ মানুষের উপর আপনা থেকেই পড়ে। তারা যখন মন্দে অভ্যস্ত হয়, বাকিরাও সে পথ ধরে। তাই আল্লাহ যাদের সম্পদ দিয়েছেন, নিজের আমল ও চরিত্র শোধরানোর চিন্তা তাদেরই বেশি থাকা দরকার। কাতাদা একটি কথা শোনান, যা আগে লোকমুখে বলা হতো, হাদীস নয়। তার শুরুটা এমন: আল্লাহ যখন কোনো জাতির ভালো চান, তখন তাদের কাছে এমন একজনকে পাঠান যিনি সব শুধরে দেন। সে হিসেবে প্রভাব থাকা মানে শুধরে দেওয়ার একটা সুযোগ পাওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Defiance, Then the Sentence",
+          "bn": "আগে নাফরমানি, তারপর রায়"
+        },
+        "p": [
+          {
+            "en": "Fa-fasaqu fiha: and they defied in it. At-Tabari explains that they went against Allah's command in the town and left obedience to Him; al-Qurtubi says the same in fewer words. Then fa-haqqa 'alayha l-qawl, so the word came due against it. That word, at-Tabari says, is the threat of ruin Allah made to those who disbelieve in Him and oppose His messengers. It fell due through their own disobedience, and only after every excuse had been removed and the warning given, by messengers and by proofs.",
+            "bn": "ফাফাসাকূ ফীহা: অতঃপর তারা সেখানে নাফরমানি করল। তাবারীর ব্যাখ্যায়, তারা সেই জনপদে আল্লাহর আদেশের বিরুদ্ধে গেল আর তাঁর আনুগত্য থেকে বেরিয়ে গেল। কুরতুবী আরও অল্প কথায় একই কথা বলেন। তারপর ফাহাক্কা আলাইহাল কাওল, কথাটি তার উপর সাব্যস্ত হলো। তাবারী বলেন, এই কথা হলো ধ্বংসের সেই হুঁশিয়ারি, যা আল্লাহ দিয়েছেন তাদের, যারা তাঁকে অস্বীকার করে আর তাঁর রাসূলদের বিরোধিতা করে। তা সাব্যস্ত হলো তাদের নিজেদের নাফরমানির কারণে, আর কেবল তখনই, যখন রাসূল ও প্রমাণ দিয়ে সব অজুহাত দূর করা হয়েছে, সতর্কও করা হয়েছে।"
+          },
+          {
+            "en": "Al-Muyassar and as-Sa'di call that word a sentence nothing can turn back. Fa-dammarnaha tadmira closes the verse: and We destroyed it with utter destruction. At-Tabari takes it as laying the town waste and destroying the people who were in it. Al-Qurtubi notes that the noun follows the verb to stress the punishment that fell on them. Set in order, the verse has a command, a refusal, a sentence and an end. Whichever of the four readings is followed, in the verse's own order their defiance stands between the command and the sentence.",
+            "bn": "মুয়াসসার ও সা'দী বলেন, এ এমন কথা যা আর ফেরানো যায় না। আয়াত শেষ হয় ফাদাম্মারনাহা তাদমীরা দিয়ে: তখন আমি তাকে পুরোপুরি ধ্বংস করে দিই। তাবারীর ব্যাখ্যায় এর মানে জনপদটি উজাড় করা আর সেখানকার বাসিন্দাদের ধ্বংস করা। কুরতুবী খেয়াল করিয়ে দেন, ক্রিয়ার পরে তার মূল শব্দটি আবার এসেছে তাদের উপর নামা শাস্তির তীব্রতা বোঝাতে। পরপর সাজালে আয়াতে আছে আদেশ, অস্বীকৃতি, রায় আর পরিণতি। চারটি মতের যেটিই কেউ নিন, আয়াতের নিজের ক্রমে আদেশ আর রায়ের মাঝখানে দাঁড়িয়ে আছে তাদের নাফরমানি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Evil Becomes Common",
+          "bn": "মন্দ যখন ছেয়ে যায়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari, al-Baghawi and al-Qurtubi all bring one hadith into their notes on this verse. Zaynab bint Jahsh (RA) tells that the Prophet ﷺ came to her alarmed, warning of an evil that had drawn near, and she asked whether they would be destroyed while righteous people were among them. His answer was yes, when evil has grown widespread. It is in al-Bukhari (3346), and the full wording is given in the reflection on 13:11. It is a general narration: none of the three says that he spoke it about this verse.",
+            "bn": "তাবারী, বাগাভী ও কুরতুবী তিনজনই এ আয়াতের আলোচনায় একটি হাদীস আনেন। যায়নাব বিনতে জাহশ (রাঃ) জানান, নবী ﷺ একদিন ভীত অবস্থায় তাঁর কাছে এলেন আর সতর্ক করলেন এমন এক অনিষ্টের, যা ঘনিয়ে এসেছে। তিনি জানতে চাইলেন, নেক মানুষ থাকতেও কি তাঁরা ধ্বংস হবেন? জবাব ছিল, হ্যাঁ, মন্দ যখন ছড়িয়ে পড়ে। হাদীসটি বুখারীতে আছে (৩৩৪৬), পুরো ভাষ্য রয়েছে ১৩:১১ আয়াতের আলোচনায়। এটি সাধারণ বর্ণনা। নবী ﷺ এ আয়াত প্রসঙ্গে কথাটি বলেছেন, তিনজনের কেউ এমন বলেন না।"
+          },
+          {
+            "en": "Al-Qurtubi draws the lesson in one sentence: when sins are done openly and are not changed, they become a cause of ruin for all. That carries the question from the rich to everyone else. Few readers will think of themselves as the town's affluent. But many of us have watched a wrong become ordinary and said nothing, because the person doing it was important, or generous, or paying the bill. That silence also helps a wrong to look normal. A gentle, honest word in private may be the smallest way of not leaving it unchanged.",
+            "bn": "কুরতুবী এক বাক্যে শিক্ষাটা টানেন: গুনাহ যখন প্রকাশ্যে হয় আর কেউ তা বদলায় না, তখন তা সবার ধ্বংসের কারণ হয়ে দাঁড়ায়। প্রশ্নটা তখন আর শুধু ধনীদের থাকে না, বাকি সবার কাছেও আসে। নিজেকে জনপদের সচ্ছলদের একজন ভাববেন, এমন পাঠক কমই। কিন্তু আমরা অনেকেই দেখেছি, একটা অন্যায় ধীরে ধীরে স্বাভাবিক হয়ে গেছে, আর আমরা চুপ থেকেছি। কারণ যিনি করছিলেন তিনি গণ্যমান্য, বা দানশীল, বা খরচটা তিনিই দিচ্ছিলেন। সেই নীরবতাও অন্যায়কে স্বাভাবিক দেখাতে সাহায্য করে। একান্তে নরম গলায় একটা সত্য কথা বলা হয়তো তা বদলানোর সবচেয়ে ছোট চেষ্টা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What No One May Announce",
+          "bn": "যে রায় দেওয়ার হক কারও নেই"
+        },
+        "p": [
+          {
+            "en": "Wealth itself is not blamed here. The verse describes affluent people who defied. It speaks of Allah's justice after a warning: the message came, they defied, and only then did the word fall due. It tells what Allah does with a town that His message has reached, and it is no comment on any town or any wealthy people of our own day. It licenses nothing against any living person or community, rich or poor, and it gives no one the right to call a flood, an earthquake or a war today a punishment on those it strikes.",
+            "bn": "এখানে সম্পদকে দোষ দেওয়া হয়নি। আয়াত বলছে এমন সচ্ছলদের কথা, যারা নাফরমানি করেছে। এখানে আছে সতর্ক করার পরে আল্লাহর ইনসাফের কথা: বার্তা এল, তারা নাফরমানি করল, আর কেবল তখনই কথাটি সাব্যস্ত হলো। যে জনপদে আল্লাহর বার্তা পৌঁছেছে, তার সঙ্গে তিনি কী করেন, আয়াত তা-ই জানায়। আজকের কোনো জনপদ বা ধনী মানুষদের নিয়ে এটি কোনো মন্তব্য নয়। ধনী হোক বা গরিব, জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না। আজকের কোনো বন্যা, ভূমিকম্প বা যুদ্ধকে আক্রান্ত মানুষের শাস্তি বলার হকও কাউকে দেয় না।"
+          },
+          {
+            "en": "What it does give is a place to look at oneself. Almost everyone is followed by someone: a parent, an older brother or sister, a manager, a teacher, the friend who is doing well. When a command of Allah reaches such a person, others watch what happens next. If ease has taught me to hear His commands as meant for other people, that habit is what this verse touches. Which comfort makes obedience feel optional to me? Who has learned a wrong from me? And what will I put right first, while there is still time to put it right?",
+            "bn": "আয়াত যা দেয়, তা হলো নিজেকে দেখার একটা জায়গা। প্রায় সবার পেছনেই কেউ না কেউ চলে: মা-বাবার পেছনে, বড় ভাই বা বোনের, অফিসের কর্তার, শিক্ষকের, সচ্ছল বন্ধুর পেছনে। এমন কারও কাছে আল্লাহর হুকুম পৌঁছালে অন্যরা দেখে, এরপর কী হয়। আরাম যদি আমাকে শিখিয়ে থাকে যে তাঁর হুকুম অন্যদের জন্য, তবে এ আয়াত আমার সেই অভ্যাসটাতেই হাত রাখে। কোন আরামের কারণে আনুগত্য আমার কাছে ঐচ্ছিক মনে হয়? আমার কাছ থেকে কে একটা ভুল শিখেছে? সময় থাকতে আমি আগে কোনটা ঠিক করব?"
+          }
+        ]
+      }
+    ]
+  },
   "17:17": {
     "sections": [
       {
