@@ -1219,6 +1219,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "23:17": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Grave, Look Up",
+          "bn": "কবরের পর আকাশের দিকে"
+        },
+        "p": [
+          {
+            "en": "Five verses have just carried a human being from clay to the womb, on to death, and from death to the raising (23:12 to 23:16). Now the surah lifts the eyes. Wa-laqad khalaqna fawqakum sab'a tara'iq: and We created above you seven tara'iq. Wa-ma kunna 'ani l-khalqi ghafilin: and We were never heedless of the creation. Ten Arabic words in two halves, one about what is over you, the other about how Allah regards what He has made.",
+            "bn": "পাঁচটি আয়াত এইমাত্র মানুষকে মাটি থেকে মায়ের গর্ভে, সেখান থেকে মৃত্যু, আর মৃত্যু থেকে আবার জীবিত হয়ে ওঠা পর্যন্ত নিয়ে এল (২৩:১২ থেকে ২৩:১৬)। এবার সূরা চোখ উপরে তোলে। ওয়া লাকাদ খালাকনা ফাওকাকুম সাব'আ তারাইক: আর আমি তোমাদের উপরে সাতটি তারাইক সৃষ্টি করেছি। ওয়া মা কুন্না আনিল খালকি গাফিলীন: আর সৃষ্টির ব্যাপারে আমি কখনো গাফিল ছিলাম না। আরবিতে দশটি শব্দ, দুই ভাগে। একটি ভাগে আছে আপনার মাথার উপরে কী, অন্যটিতে আছে আল্লাহ তাঁর সৃষ্টির কেমন খেয়াল রাখেন।"
+          },
+          {
+            "en": "Ibn Kathir sees a habit of the Qur'an in this turn. Allah often mentions the creation of the heavens and the earth together with the creation of man, he says. His first example is 40:57, which calls the creation of the heavens and the earth greater than the creation of people. His second is the opening of Surat as-Sajda: the heavens and the earth come first, then man's making from clay, and the surah goes on to the return and the recompense. The narration about when that surah was recited is in the reflection on 32:29.",
+            "bn": "এই মোড় ঘোরার মধ্যে ইবন কাসীর কুরআনের একটি অভ্যাস দেখতে পান। তিনি বলেন, আল্লাহ অনেক জায়গায় আসমান-জমিনের সৃষ্টি আর মানুষের সৃষ্টির কথা একসঙ্গে বলেন। তাঁর প্রথম উদাহরণ ৪০:৫৭, যেখানে আসমান-জমিনের সৃষ্টিকে মানুষ সৃষ্টির চেয়ে বড় বলা হয়েছে। দ্বিতীয় উদাহরণ সূরা সাজদার শুরুর অংশ: আগে আসমান-জমিন, তারপর মাটি থেকে মানুষ গড়ার কথা, এরপর সূরাটি এগোয় ফিরে যাওয়া আর প্রতিদানের দিকে। সূরাটি কখন পড়া হতো, সে বর্ণনা আছে ৩২:২৯ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "As-Sa'di puts it more simply: after the making of the human being, Allah mentions his dwelling, and the abundance of favours upon him from every side. The heavens, he says, are a roof for the lands and a benefit for the servants, adorned with the stars, the sun and the moon. So the listener who has just been told that he will die and be raised is now shown where he is living in the meantime. It is a house he did not build, and the next words tell him that its Owner has not forgotten who lives there.",
+            "bn": "সা'দী কথাটা আরও সহজ করে বলেন: মানুষ সৃষ্টির কথা বলার পর আল্লাহ বলছেন তার বাসস্থানের কথা, আর চারদিক থেকে তার উপর ঢেলে দেওয়া নিয়ামতের কথা। তিনি বলেন, আসমান হলো জনপদের ছাদ আর বান্দাদের কল্যাণ, তারা, সূর্য আর চাঁদ দিয়ে সাজানো। শ্রোতা এইমাত্র শুনেছে সে মারা যাবে, আবার তাকে ওঠানো হবে। এখন তাকে দেখানো হচ্ছে, মাঝের এই সময়টা সে থাকছে কোথায়। এ ঘর সে নিজে তোলেনি। আর পরের কথাগুলো জানিয়ে দেয়, ঘরের মালিক এখানে কে থাকে তা ভুলে যাননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Sandal and the Sky",
+          "bn": "এক শব্দে জুতা আর আকাশ"
+        },
+        "p": [
+          {
+            "en": "Tara'iq is the plural of tariqa. At-Tabari explains it from ordinary speech: the Arabs call everything that is above something else a tariqa. The seven heavens were called seven tara'iq only because some of them are above others, he says, so each heaven among them is a tariqa. He supports this with a short report from Ibn Zayd, that the tara'iq are the heavens, and Ibn Kathir passes on the same from Mujahid. As-Sa'di writes that each layer is above the other.",
+            "bn": "তারাইক শব্দটি তারীকার বহুবচন। তাবারী এর ব্যাখ্যা দেন মানুষের মুখের ভাষা থেকে: কোনো কিছুর উপরে যা থাকে, আরবেরা তাকেই তারীকা বলে। তিনি বলেন, সাতটি আসমানকে সাত তারাইক বলা হয়েছে শুধু এ কারণে যে সেগুলো একটি আরেকটির উপরে, তাই প্রতিটি আসমান একেকটি তারীকা। এর পক্ষে তিনি ইবন যায়দের ছোট একটি কথা আনেন, তারাইক মানে আসমানগুলো। ইবন কাসীর একই কথা আনেন মুজাহিদ থেকে। সা'দী লেখেন, প্রতিটি স্তর অন্যটির উপরে।"
+          },
+          {
+            "en": "Two of them go to the verb behind the noun. Al-Qurtubi relates from Abu 'Ubayda that people say taraqtu sh-shay' when they have set one part of a thing on top of another. Al-Baghawi says the heavens were named for lying one above another, and his example is a homely one: taraqtu n-na'l is said of a sandal, when you have set part of it over part. The word that names the heavens is kin to one people used about what they wore on their feet. Ma'arif al-Qur'an allows this sense too, saying that tariqa may be used as a synonym for tabaqa, a tier.",
+            "bn": "দুজন মুফাসসির শব্দটির পেছনের ক্রিয়ার কাছে যান। কুরতুবী আবূ উবায়দা থেকে উল্লেখ করেন, কোনো জিনিসের এক অংশ আরেক অংশের উপর রাখলে বলা হয় তারাকতুশ শাই। বাগাভী বলেন, একটির উপর আরেকটি থাকার কারণেই আসমানের এই নাম। তাঁর উদাহরণটা একেবারে ঘরোয়া: জুতার এক অংশ আরেক অংশের উপর বসালে বলা হয় তারাকতুন না'ল। আসমানের যে নাম, তারই আত্মীয় একটি শব্দ মানুষ বলত পায়ের জুতা নিয়ে। মাআরিফুল কুরআনও এ অর্থের সুযোগ রাখে। সেখানে বলা হয়েছে, তারীকা শব্দটি তাবাকা, অর্থাৎ স্তর, অর্থেও ব্যবহৃত হতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Or the Angels' Roads",
+          "bn": "নাকি ফেরেশতাদের চলার পথ"
+        },
+        "p": [
+          {
+            "en": "The same noun can mean something else. Al-Qurtubi and al-Baghawi each add, under the words it is said, that the heavens were called tara'iq because they are the roads of the angels. Neither tells us who said it. Ma'arif al-Qur'an gives this sense more weight. Road or passage, it says, is the other and more common meaning of tariqa, and on that reading these skies provide a path for the angels who bring commands from Allah to the earth.",
+            "bn": "একই শব্দের আরেকটি অর্থও হতে পারে। কুরতুবী আর বাগাভী দুজনেই 'বলা হয়' কথাটি দিয়ে যোগ করেন, আসমানকে তারাইক বলা হয়েছে কারণ সেগুলো ফেরেশতাদের চলার পথ। কথাটা কার, তা দুজনের কেউ জানান না। মাআরিফুল কুরআন এ অর্থকে আরও গুরুত্ব দেয়। সেখানে বলা হয়েছে, তারীকার অন্য এবং বেশি প্রচলিত অর্থ হলো রাস্তা বা যাওয়ার পথ। সে অর্থে এই আসমানগুলো সেই ফেরেশতাদের পথ, যাঁরা আল্লাহর হুকুম নিয়ে পৃথিবীতে আসেন।"
+          },
+          {
+            "en": "Both readings take the seven tara'iq to be the seven heavens; they differ over why the heavens carry that name, for lying one above another or for being travelled. At-Tabari gives only the first, but none of the commentaries consulted here argues against the second, so both are left standing. Nor does any of them turn the word into a plan of the sky, and this reflection takes no model of the heavens from it. The commentators also use the word tara'iq at 51:7, but there it explains another word, and that verse has its own reflection.",
+            "bn": "দুটি ব্যাখ্যাতেই সাত তারাইক মানে সাতটি আসমান। তফাত শুধু এ নামের কারণ নিয়ে: একটির উপর আরেকটি বলে, নাকি সেখান দিয়ে চলাচল হয় বলে। তাবারী শুধু প্রথমটির কথা বলেন, তবে এখানে দেখা তাফসীরগুলোর কোনোটিই দ্বিতীয়টির বিরুদ্ধে যুক্তি দেয় না, তাই দুটিই থাকল। কেউ শব্দটিকে আকাশের নকশাও বানান না, আর এ লেখাও এখান থেকে আকাশের কোনো মডেল বের করছে না। মুফাসসিরেরা ৫১:৭ আয়াতেও তারাইক শব্দটি ব্যবহার করেন। তবে সেখানে তা অন্য একটি শব্দের ব্যাখ্যা, আর সে আয়াতের আলোচনা আলাদা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Guarded From Their Own Roof",
+          "bn": "মাথার উপরের ছাদ থেকেও হেফাজত"
+        },
+        "p": [
+          {
+            "en": "Now the second half: We were never heedless of the creation. At-Tabari ties it closely to the first. In creating the seven heavens above you, he paraphrases, We were not heedless of Our creation beneath them; rather, We were guarding them, lest the heavens fall on them and destroy them. Al-Qurtubi reports this as the view of most commentators, with all creatures meant. Al-Baghawi says the same and supports it with 22:65, where Allah holds back the sky from falling on the earth except by His leave. The reflection on that verse dwells on the holding.",
+            "bn": "এবার দ্বিতীয় ভাগ: সৃষ্টির ব্যাপারে আমি কখনো গাফিল ছিলাম না। তাবারী একে প্রথম ভাগের সঙ্গে শক্ত করে বেঁধে দেন। তাঁর ভাষ্যে: তোমাদের উপরে সাতটি আসমান সৃষ্টি করতে গিয়ে আমি তার নিচে থাকা আমার সৃষ্টির ব্যাপারে গাফিল ছিলাম না। বরং আমি তাদের হেফাজত করছিলাম, যাতে আসমান তাদের উপর ভেঙে পড়ে তাদের ধ্বংস না করে। কুরতুবী জানান, অধিকাংশ মুফাসসিরের মত এটিই, আর এতে সব সৃষ্টিই উদ্দেশ্য। বাগাভীও একই কথা বলেন, আর দলিল আনেন ২২:৬৫ আয়াত থেকে: আল্লাহ আকাশকে ধরে রাখেন, যাতে তাঁর অনুমতি ছাড়া তা পৃথিবীর উপর না পড়ে। এই ধরে রাখার কথা বিস্তারিত আছে সেই আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "On this reading the clause answers a fear that the first half could raise. What is over your head is a shelter only for as long as it stays there. As-Sa'di has the same thought inside a longer list: nor are We heedless of the sky, so that it should fall on the earth. The care he describes covers the roof and the people under it together. Al-Qurtubi also records a narrower view, from some scholars he does not name: not heedless of the creating of the sky.",
+            "bn": "এ ব্যাখ্যায় বাক্যটি এমন এক ভয়ের জবাব দেয়, যা প্রথম ভাগ শুনে মনে জাগতে পারে। মাথার উপরে যা আছে, তা আশ্রয় ততক্ষণই, যতক্ষণ তা জায়গামতো থাকে। সা'দী একটি লম্বা তালিকার ভেতরে একই কথা বলেন: আকাশের ব্যাপারেও আমি গাফিল নই যে তা পৃথিবীর উপর পড়ে যাবে। তাঁর বর্ণনায় এই যত্ন ছাদ আর ছাদের নিচের মানুষ, দুটোকেই ঘিরে রাখে। কুরতুবী আরও সীমিত একটি মতও উল্লেখ করেন, কয়েকজন আলেমের, যাঁদের নাম তিনি দেননি: আকাশ সৃষ্টির ব্যাপারে গাফিল নই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Else the Denial Covers",
+          "bn": "গাফিল নন, আর কোন কোন অর্থে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi then offers a meaning of his own, and offers it as a possibility: never heedless of the creation in attending to its interests and preserving it. That, he adds, is the meaning of al-Hayy al-Qayyum, the Living, the Sustainer, names treated in the reflection on 2:255. Here the clause is no longer about one danger held off. It takes in the whole upkeep of whatever was made.",
+            "bn": "এরপর কুরতুবী নিজের পক্ষ থেকে একটি অর্থ দেন, আর দেন সম্ভাবনা হিসেবে: সৃষ্টির প্রয়োজন মেটানো আর তাকে টিকিয়ে রাখার ব্যাপারে আমি গাফিল নই। তিনি যোগ করেন, আল-হাইয়্যুল কাইয়্যুমের অর্থও এটাই, চিরঞ্জীব, সবকিছুর ধারক। নাম দুটির আলোচনা আছে ২:২৫৫ আয়াতে। এ অর্থে কথাটি আর একটিমাত্র বিপদ ঠেকিয়ে রাখার কথা থাকে না। যা কিছু সৃষ্টি হয়েছে, তার পুরো দেখাশোনাই এর ভেতরে চলে আসে।"
+          },
+          {
+            "en": "Al-Baghawi lists two more readings, each under it is said. One turns from safety to guidance: We did not leave them suda, without command and prohibition. That thought is treated at 75:36, and 23:115 returns to it near the end of this surah. The other stays with the sky: We built over them a heaven in which We made the sun, the moon and the stars rise. On the first, to be left without instruction would itself be neglect. On the second, the lights overhead are themselves a form of care.",
+            "bn": "বাগাভী আরও দুটি ব্যাখ্যা দেন, দুটিই 'বলা হয়' কথাটি দিয়ে। একটি নিরাপত্তা থেকে হেদায়েতের দিকে যায়: আমি তাদের সুদা, মানে আদেশ-নিষেধ ছাড়া, ছেড়ে দিইনি। এ কথার আলোচনা আছে ৭৫:৩৬ আয়াতে, আর এই সূরার শেষ দিকে ২৩:১১৫ আবার এতে ফিরে আসে। অন্যটি আকাশেই থাকে: আমি তাদের উপরে এমন আসমান বানিয়েছি, যেখানে উদিত করেছি সূর্য, চাঁদ আর তারা। প্রথম অর্থে, কোনো নির্দেশ ছাড়া পড়ে থাকাটাই হতো অবহেলা। দ্বিতীয় অর্থে, মাথার উপরের আলোগুলোই যত্নের একটি রূপ।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an reads the clause towards what follows. Allah did not abandon man after creating him, it says, but was ever mindful of his needs and provided for his sustenance and growth: He first created the skies, then sent rain from them on the earth, and the rain produced food. That is the order the surah itself follows in 23:18 and 23:19. The Muyassar's sentence is the shortest and the widest: We overlook no creature, and We do not forget it. None of these commentators argues against the others.",
+            "bn": "মাআরিফুল কুরআন বাক্যটি পড়ে পরের আয়াতগুলোর দিকে তাকিয়ে। সেখানে বলা হয়েছে, আল্লাহ মানুষকে সৃষ্টি করে ছেড়ে দেননি, সব সময় তার প্রয়োজনের খেয়াল রেখেছেন, তার রিজিক আর বেড়ে ওঠার ব্যবস্থা করেছেন। আগে আকাশ সৃষ্টি করেছেন, তারপর সেখান থেকে জমিনে বৃষ্টি পাঠিয়েছেন, আর বৃষ্টি থেকে এসেছে খাবার। সূরাটিও ২৩:১৮ ও ২৩:১৯ আয়াতে এই ক্রমেই এগোয়। মুয়াসসারের বাক্যটি সবচেয়ে ছোট, আবার সবচেয়ে বিস্তৃত: আমি কোনো সৃষ্টির ব্যাপারে গাফিল হই না, তাকে ভুলেও যাই না। এই মুফাসসিরদের কেউ অন্যদের বিরুদ্ধে যুক্তি দেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Heaven Screens Another",
+          "bn": "এক আসমানের আড়ালে আরেক আসমান নয়"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir comes to the clause by way of other verses. Beside the seven tara'iq he sets 17:44, where the seven heavens and the earth and whoever is in them glorify Allah; 71:15, seven heavens in layers; and 65:12, where the command descends among them so that you may know that Allah has power over all things and has encompassed all things in knowledge. That last verse ends on knowledge, and from there he says: and so He says here. His whole explanation of never heedless is about what Allah knows.",
+            "bn": "ইবন কাসীর এ বাক্যের কাছে আসেন অন্য কিছু আয়াতের পথ ধরে। সাত তারাইকের পাশে তিনি রাখেন ১৭:৪৪, যেখানে সাত আসমান, জমিন আর এগুলোর ভেতরের সবাই আল্লাহর তাসবীহ করে। রাখেন ৭১:১৫, স্তরে স্তরে সাতটি আসমান। আর রাখেন ৬৫:১২, যেখানে সেগুলোর মাঝে হুকুম নেমে আসে, যাতে তোমরা জানতে পারো আল্লাহ সবকিছুর উপর ক্ষমতাবান, আর তাঁর জ্ঞান সবকিছুকে ঘিরে আছে। শেষ আয়াতটি থামে জ্ঞানের কথায়, আর সেখান থেকেই তিনি বলেন: এখানেও তিনি তেমনই বলেছেন। গাফিল না হওয়ার যে ব্যাখ্যা তিনি দেন, তার পুরোটাই আল্লাহর জ্ঞান নিয়ে।"
+          },
+          {
+            "en": "He begins with the words of 57:4: Allah knows what enters the earth and what comes out of it, what comes down from the sky and what goes up into it, and He is with you wherever you are. Then he goes on in words of his own. No heaven screens another heaven from Him, and no earth another earth. There is no mountain but He knows what is in its rugged places, and no sea but He knows what is in its depths.",
+            "bn": "তিনি শুরু করেন ৫৭:৪ আয়াতের কথা দিয়ে: জমিনে যা ঢোকে আর যা বের হয়, আকাশ থেকে যা নামে আর যা সেখানে ওঠে, সবই আল্লাহ জানেন, আর তোমরা যেখানেই থাকো তিনি তোমাদের সঙ্গে আছেন। এরপর চলে তাঁর নিজের ভাষা। কোনো আসমান তাঁর কাছ থেকে আরেক আসমানকে আড়াল করে না, কোনো জমিন আরেক জমিনকে নয়। এমন কোনো পাহাড় নেই, যার দুর্গম জায়গায় কী আছে তিনি জানেন না। এমন কোনো সাগর নেই, যার গভীরে কী আছে তিনি জানেন না।"
+          },
+          {
+            "en": "He ends with counting. Allah knows the number of what is in the mountains, the hills and the sands, the seas, the wastelands and the trees, and the falling leaf of 6:59 closes his note. For us, whatever stands high or in between hides things: a ceiling hides the room above it, a hill the valley behind it. The verse has just placed seven heavens over our heads. On Ibn Kathir's reading, not one of them hides anything He made from its Maker.",
+            "bn": "তিনি শেষ করেন গোনার কথা দিয়ে। পাহাড়, টিলা আর বালুতে, সাগর, মরুপ্রান্তর আর গাছপালায় যা কিছু আছে, তার সংখ্যা আল্লাহ জানেন। আর তাঁর কথা থামে ৬:৫৯ আয়াতের ঝরে পড়া পাতায়। আমাদের বেলায় উঁচু জিনিস বা মাঝখানের জিনিস আড়াল তৈরি করে। ছাদ ঢেকে দেয় উপরের ঘরকে, পাহাড় ঢেকে দেয় ওপারের উপত্যকাকে। আয়াতটি এইমাত্র আমাদের মাথার উপরে সাতটি আসমান রেখেছে। ইবন কাসীরের ব্যাখ্যায়, এর একটিও কোনো সৃষ্টিকে তার স্রষ্টার কাছ থেকে আড়াল করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Made, Then Never Mislaid",
+          "bn": "সৃষ্টি করে হারিয়ে ফেলেন না"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di reasons from the making to the knowing. Just as Our creating takes in every creature, he paraphrases, so Our knowledge encompasses what We created: We do not overlook a creature or forget it, and We do not create something and then let it be lost. His examples go where no one visits. Not a speck is forgotten in the deeps of the seas or the reaches of the deserts, nor any creature but that We drive its provision to it. Here he cites 11:6; the reflection on that verse takes up the hard question of creatures that go hungry.",
+            "bn": "সা'দী সৃষ্টি থেকে জ্ঞানের দিকে যুক্তি টানেন। তাঁর ভাষ্যে: আমার সৃষ্টি যেমন প্রতিটি মাখলুককে নিয়ে, আমার জ্ঞানও তেমনি যা সৃষ্টি করেছি তার সবকিছুকে ঘিরে আছে। কোনো মাখলুকের ব্যাপারে আমি গাফিল হই না, তাকে ভুলি না, আর সৃষ্টি করে তাকে হারিয়ে যেতে দিই না। তাঁর উদাহরণগুলো এমন জায়গার, যেখানে কেউ যায় না। সাগরের গভীরে বা মরুপ্রান্তরের কোনো কোণে একটি কণাও ভোলা হয় না, আর এমন কোনো প্রাণী নেই, যার রিজিক আমি তার কাছে পৌঁছে দিই না। এখানে তিনি ১১:৬ আয়াত আনেন। যে প্রাণী না খেয়ে থাকে, তাকে নিয়ে কঠিন প্রশ্নটির আলোচনা সেই আয়াতেই আছে।"
+          },
+          {
+            "en": "He then points to a pairing the Qur'an often makes, creating beside knowing. One example is 67:14, which asks whether He who created does not know. The other is the close of 36:81: yes indeed, and He is the Creator of all, the All-Knowing. He gives the reason too: the creation of created things is among the strongest rational proofs of their Creator's knowledge and wisdom. Our verse has the same shape. It opens with We created and closes by denying heedlessness, so on his reasoning the second half is already implied in the first.",
+            "bn": "এরপর তিনি দেখান, কুরআন অনেক জায়গায় সৃষ্টি আর জ্ঞানকে পাশাপাশি রাখে। একটি উদাহরণ ৬৭:১৪, যেখানে প্রশ্ন করা হয়েছে, যিনি সৃষ্টি করেছেন তিনি কি জানবেন না? অন্যটি ৩৬:৮১ আয়াতের শেষ অংশ: অবশ্যই, তিনি মহাস্রষ্টা, সর্বজ্ঞ। কারণটাও তিনি বলেন: এত কিছু সৃষ্টি করাটাই স্রষ্টার জ্ঞান আর হিকমতের সবচেয়ে জোরালো বুদ্ধিগত প্রমাণগুলোর একটি। আমাদের আয়াতের গড়নও এমনই। শুরু হয় 'আমি সৃষ্টি করেছি' দিয়ে, শেষ হয় গাফিল না হওয়ার কথায়। তাই তাঁর যুক্তি ধরে এগোলে, দ্বিতীয় ভাগের কথাটা প্রথম ভাগের ভেতরেই আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Nobody Else Notices",
+          "bn": "যখন আর কেউ খেয়াল করে না"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries consulted here attaches a hadith to this verse or gives an occasion for its revelation. What they do say is enough to carry home. Much of a life passes where no one is looking: a night awake beside a sick parent, work whose credit goes to someone else, a worry never told to anyone. People miss such things because they are busy, or tired, or far away. The verse denies any such lapse of Allah. To go unseen by people is not to be forgotten by Him.",
+            "bn": "এখানে দেখা কোনো তাফসীরই এ আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেনি, নাজিল হওয়ার কোনো উপলক্ষও বলেনি। তবে যা বলেছে, ঘরে নিয়ে যাওয়ার জন্য তা যথেষ্ট। জীবনের অনেকটাই কাটে এমন জায়গায়, যেখানে কেউ তাকিয়ে নেই। অসুস্থ মা-বাবার পাশে জেগে থাকা একটা রাত, এমন কাজ যার কৃতিত্ব পেল অন্য কেউ, এমন দুশ্চিন্তা যা কাউকে বলা হয়নি। মানুষ এসব খেয়াল করে না, কারণ তারা ব্যস্ত, ক্লান্ত বা দূরে। আয়াতটি বলছে, আল্লাহর বেলায় এমন গাফিলতি নেই। মানুষের চোখে পড়েননি মানে এই নয় যে আল্লাহ আপনাকে ভুলে গেছেন।"
+          },
+          {
+            "en": "This comfort must not be turned into an argument against anyone in pain. The verse gives no one licence to tell a suffering person that their hardship shows they have been forgotten, or that they have no right to grieve or to ask for help. It speaks of Allah's care and passes no verdict on anybody's trouble. It does leave the listener something to do. If I say that my Lord is not heedless of those He made, I can be less heedless of them myself, starting with the one nobody has asked about today.",
+            "bn": "এই সান্ত্বনাকে কষ্টে থাকা কারও বিরুদ্ধে যুক্তি বানানো চলবে না। আয়াতটি কাউকে এ অনুমতি দেয় না যে সে কোনো কষ্টে থাকা মানুষকে বলবে, তোমার বিপদই প্রমাণ যে তোমাকে ভুলে যাওয়া হয়েছে, কিংবা তোমার কাঁদার বা সাহায্য চাওয়ার হক নেই। আয়াতটি আল্লাহর যত্নের কথা বলে, কারও বিপদ নিয়ে কোনো রায় দেয় না। তবে শ্রোতার জন্য একটা কাজ রেখে যায়। আমি যদি বলি আমার রব তাঁর সৃষ্টির ব্যাপারে গাফিল নন, তাহলে আমিও তাদের ব্যাপারে একটু কম গাফিল হতে পারি। শুরুটা হোক তাকে দিয়ে, আজ যার খোঁজ কেউ নেয়নি।"
+          }
+        ]
+      }
+    ]
+  },
   "23:18": {
     "sections": [
       {

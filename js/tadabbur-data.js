@@ -67307,6 +67307,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Be as quick to ease the way for those who do right as you are to correct wrong: kind words, light dealings, and the best reward left to Allah.",
     "lessonBn": "অন্যায় শোধরাতে আপনি যতটা তৎপর, যারা ঠিক কাজ করে তাদের পথ সহজ করতেও ততটাই তৎপর হোন। কোমল কথা বলুন, সহজ ব্যবহার করুন, আর সর্বোত্তম প্রতিদান আল্লাহর উপর ছেড়ে দিন।"
+  },
+  "23:17": {
+    "reflectionEn": "The surah has just told you that you will die and be raised. Then it turns your eyes upward. Above you are seven heavens, one over another, and after them comes a sentence that is easy to hurry past: We were never heedless of the creation. People forget one another without meaning any harm. A message stays unanswered, a kindness goes unthanked, a neighbour is ill for a week before anyone asks. The One who raised the sky over you does not lose track of what lives beneath it. He keeps it, provides for it, and does not leave it without guidance. So when I feel that no one has noticed me, which will I believe, the silence around me or this verse?",
+    "reflectionBn": "সূরাটি এইমাত্র আপনাকে জানাল, আপনি মারা যাবেন, আবার আপনাকে ওঠানো হবে। তারপর সে আপনার চোখ তুলে দেয় উপরের দিকে। মাথার উপরে সাত আসমান, একটির উপর আরেকটি। আর তার পরেই এমন একটি বাক্য, যা সহজেই নজর এড়িয়ে যায়: সৃষ্টির ব্যাপারে আমি কখনো গাফিল ছিলাম না। মানুষ মানুষকে ভুলে যায়, খারাপ কিছু না ভেবেই। কারও বার্তার জবাব দেওয়া হয় না, কারও উপকারের শুকরিয়া জানানো হয় না, প্রতিবেশী এক সপ্তাহ অসুস্থ থাকার পর কেউ খোঁজ নেয়। কিন্তু যিনি আপনার উপরে আকাশ তুলেছেন, তার নিচে যারা বাঁচে তাদের কাউকে তিনি হারিয়ে ফেলেন না। তিনি তাদের হেফাজত করেন, রিজিক দেন, পথ না দেখিয়ে ছেড়ে দেন না। তাই যখন মনে হয় কেউ আমাকে খেয়াল করেনি, তখন আমি কোনটা বিশ্বাস করব, চারপাশের নীরবতা, নাকি এই আয়াত?",
+    "pointsEn": [
+      "Where in my life do I feel unnoticed, and what changes if I say there: my Lord was never heedless of me?",
+      "What good thing have I stopped doing because nobody saw it or thanked me for it?",
+      "What care reached me this week, a meal, a roof, a danger that passed me by, that I put down to chance?",
+      "If being given commands is part of being cared for, which command have I been treating only as a burden?",
+      "Whom have I been heedless of lately, and what could I do for them today?"
+    ],
+    "pointsBn": [
+      "জীবনের কোন জায়গায় মনে হয় কেউ আমাকে খেয়াল করে না? সেখানে দাঁড়িয়ে যদি বলি, আমার রব কখনো আমার ব্যাপারে গাফিল ছিলেন না, তাহলে কী বদলায়?",
+      "কেউ দেখেনি বা ধন্যবাদ দেয়নি বলে কোন ভালো কাজটা আমি ছেড়ে দিয়েছি?",
+      "এ সপ্তাহে কোন যত্নটুকু আমার কাছে পৌঁছেছে, একবেলা খাবার, মাথার উপর ছাদ, পাশ কাটিয়ে যাওয়া কোনো বিপদ, অথচ আমি ভেবেছি এমনিই হয়েছে?",
+      "আদেশ পাওয়াটাও যদি যত্ন পাওয়ার অংশ হয়, তাহলে কোন আদেশকে আমি এতদিন শুধু বোঝা মনে করেছি?",
+      "ইদানীং কার ব্যাপারে আমি নিজেই গাফিল হয়ে আছি, আর আজ তার জন্য কী করতে পারি?"
+    ],
+    "lessonEn": "The One who raised seven heavens over you never lost sight of what lives beneath them. When people overlook you, remember that He does not, and do not overlook others.",
+    "lessonBn": "যিনি আপনার উপরে সাত আসমান তুলেছেন, তার নিচের কাউকে তিনি কখনো ভুলে যাননি। মানুষ আপনাকে খেয়াল না করলে মনে রাখুন, তিনি খেয়াল রাখেন। আর আপনিও অন্যদের ভুলে থাকবেন না।"
   }
 };
 
