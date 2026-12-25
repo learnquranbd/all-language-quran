@@ -911,6 +911,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:13": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Sign Already Behind Them",
+          "bn": "যে নিদর্শন আগেই ঘটে গেছে"
+        },
+        "p": [
+          {
+            "en": "The previous verse warns of something still to come. In 3:12 the Prophet ﷺ is told to say to those who disbelieve: you will be overcome. 3:13 then points backwards: qad kana lakum ayah, there has already been a sign for you, in two groups that met. At-Tabari reads this as part of what the Prophet ﷺ is to say, and ayah as a mark and a proof that his words, you will be overcome, are true. Ma'arif al-Qur'an introduces the verse as an example of how the prophecy has been fulfilled.",
+            "bn": "আগের আয়াতটি এমন কিছুর সতর্কবাণী, যা তখনো ঘটেনি। ৩:১২ আয়াতে নবী ﷺ-কে বলা হয়েছে, যারা কুফরী করে তাদের জানিয়ে দিন: তোমরা পরাজিত হবে। এরপর ৩:১৩ আঙুল তোলে পেছনের দিকে। কাদ কানা লাকুম আয়াহ: তোমাদের জন্য নিদর্শন তো এসেই গেছে, মুখোমুখি হওয়া দুটি দলের মধ্যে। তাবারীর মতে, নবী ﷺ-কে যা বলতে বলা হয়েছে, এটাও তারই অংশ। আর আয়াহ মানে আলামত ও প্রমাণ: 'তোমরা পরাজিত হবে', তাঁর এ কথা যে সত্য, তার প্রমাণ। মাআরিফুল কুরআন আয়াতটির পরিচয় দেয় ভবিষ্যদ্বাণীটি কীভাবে পূর্ণ হয়েছে তার উদাহরণ হিসেবে।"
+          },
+          {
+            "en": "The other commentators add to that one word. Ibn Kathir takes the sign as an indication that Allah honours His religion, helps His Messenger and makes His word prevail. Qatada, in at-Tabari, calls it a lesson and something to reflect on. Al-Qurtubi and al-Baghawi notice a point of grammar: ayah is feminine, yet the verb is kana, not kanat. One explanation they give is that the word is taken in the sense of bayan, a clear statement. Al-Qurtubi adds that nobody disputes which day is meant: it is the day of Badr.",
+            "bn": "এই একটি শব্দে অন্য তাফসীরকারেরাও কিছু যোগ করেন। ইবন কাসীরের কাছে নিদর্শনটি জানিয়ে দেয় যে আল্লাহ তাঁর দ্বীনকে সম্মান দেন, তাঁর রাসূলকে সাহায্য করেন, তাঁর কালিমাকে বিজয়ী করেন। তাবারীর বর্ণনায় কাতাদা একে বলেন শিক্ষা আর ভাবনার বিষয়। কুরতুবী ও বাগাভী ব্যাকরণের একটা দিক ধরেন: আয়াহ স্ত্রীলিঙ্গ, অথচ ক্রিয়া এসেছে কানা, কানাত নয়। তাঁদের দেওয়া এক ব্যাখ্যা হলো, শব্দটি এখানে বায়ান অর্থে, মানে স্পষ্ট বর্ণনা। কুরতুবী আরও বলেন, কোন দিনের কথা বলা হচ্ছে তা নিয়ে কারও দ্বিমত নেই: বদরের দিন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Hears 'For You'?",
+          "bn": "নিদর্শনটি কাদের জন্য?"
+        },
+        "p": [
+          {
+            "en": "Who is meant by you? At-Tabari takes it as the Jews living in the Prophet's town who had refused the message. Ibn Kathir and al-Muyassar also hear the Jews addressed. Al-Qurtubi does not settle it. He lists three possible addressees, the believers, all the disbelievers, or the Jews of Madinah, and adds that each of these has been held by some. If the believers are meant, he says, the benefit is to steady their souls and encourage them, so that they go forward against twice their number and more, as did happen.",
+            "bn": "'তোমাদের' বলতে কারা? তাবারীর মতে নবী ﷺ-এর শহরে বাস করা সেই ইহুদিরা, যারা দাওয়াত মেনে নেয়নি। ইবন কাসীর ও মুয়াসসারও এখানে ইহুদিদের সম্বোধন শোনেন। কুরতুবী বিষয়টা মীমাংসা করেন না। তিনি তিনটি সম্ভাবনা সাজিয়ে দেন: মুমিনরা, সব কাফির, অথবা মদিনার ইহুদিরা। সঙ্গে বলেন, প্রতিটি মতই কেউ না কেউ দিয়েছেন। তাঁর কথায়, মুমিনদের বলা হয়ে থাকলে এর উপকার হলো তাদের মন স্থির করা আর সাহস জোগানো, যাতে তারা দ্বিগুণ বা তারও বেশি শত্রুর সামনে এগিয়ে যায়। আর ঘটেছিলও তা-ই।"
+          },
+          {
+            "en": "The choice changes the tone. Said to those who refused, the verse warns them, and at-Tabari explains the warning: let them not be deceived by their own numbers and strength. Said to believers, the same words steady the heart. The verse itself names neither audience. It says only lakum, for you, and a reader today can listen from either side. Either way the question stands: will you learn from something you have already been shown?",
+            "bn": "কাকে বলা হচ্ছে, তার উপর আয়াতের সুর বদলে যায়। যারা অস্বীকার করেছিল তাদের বলা হলে এ এক সতর্কবাণী। তাবারী সেই সতর্কতা খুলে বলেন: নিজেদের সংখ্যা আর শক্তি দেখে তারা যেন ধোঁকায় না পড়ে। মুমিনদের বলা হলে একই কথা মনকে স্থির করে। আয়াত নিজে কোনো শ্রোতার নাম নেয় না। শুধু বলে লাকুম, তোমাদের জন্য। আজকের পাঠক দুই জায়গায় দাঁড়িয়েই তা শুনতে পারেন। দুই জায়গাতেই প্রশ্ন এক: যা আপনাকে আগেই দেখানো হয়েছে, তা থেকে কি শিখবেন?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fi'a: A Group to Return To",
+          "bn": "ফিআহ: ফিরে আসার দল"
+        },
+        "p": [
+          {
+            "en": "Each side is called a fi'a, a group. Al-Qurtubi explains the name by the verb for returning: people go back to their group in a time of hardship. Al-Baghawi also derives it from returning, because its members fall back on one another. Az-Zajjaj, quoted by al-Qurtubi, goes another way. For him a fi'a is a division, a part split off, from the expression for splitting someone's head with a sword. The one word leaves two pictures: people you can run back to, and a piece that has broken away from the rest.",
+            "bn": "দুই পক্ষকেই বলা হয়েছে ফিআহ, দল। কুরতুবী নামটির ব্যাখ্যা করেন ফিরে আসার ক্রিয়া দিয়ে: কঠিন সময়ে মানুষ নিজের দলের কাছেই ফেরে। বাগাভীও একে ফিরে আসা থেকেই আনেন, কারণ দলের লোকেরা একে অন্যের কাছে ফিরে যায়। কুরতুবীর উদ্ধৃতিতে যাজ্জাজ হাঁটেন অন্য পথে। তাঁর কাছে ফিআহ মানে আলাদা হয়ে যাওয়া একটি অংশ। শব্দটি এসেছে তলোয়ার দিয়ে কারও মাথা দুই ভাগ করার আরবি কথা থেকে। একই শব্দে তাই দুটি ছবি: যাদের কাছে দৌড়ে ফেরা যায়, আর যে টুকরো বাকিদের থেকে ভেঙে আলাদা হয়েছে।"
+          },
+          {
+            "en": "The two groups are not described alike. The first is known by what it does and for whom: it fights in the way of Allah, which at-Tabari explains as in obedience to Allah and upon His religion. The second is known by a single word, kafira, disbelieving. The verse does not say what it fights for; al-Muyassar supplies it, for falsehood. As-Sa'di describes Quraysh as leaving their homes in insolence and pride and to be seen by people, in words close to 8:47.",
+            "bn": "দুই দলের পরিচয় একভাবে দেওয়া হয়নি। প্রথম দলকে চেনা যায় তার কাজ দিয়ে, আর কার জন্য সেই কাজ তা দিয়ে। তারা লড়ে আল্লাহর পথে। তাবারীর ব্যাখ্যায় এর মানে আল্লাহর আনুগত্যে, তাঁর দ্বীনের উপর থেকে। দ্বিতীয় দলের পরিচয় একটিমাত্র শব্দে: কাফিরাহ, অবিশ্বাসী। তারা কিসের জন্য লড়ছে, আয়াত তা বলে না। মুয়াসসার বলে দেয়: বাতিলের জন্য। সা'দী কুরাইশের কথা বলেন ৮:৪৭ আয়াতের কাছাকাছি ভাষায়: তারা ঘর ছেড়েছিল দম্ভ আর গর্ব নিয়ে, লোক দেখাতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Counts the Reports Give",
+          "bn": "সংখ্যা নিয়ে যত বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "The verse gives no figures, so every number comes from reports. In at-Tabari, ar-Rabi' counts the Prophet's companions as 313 and the idolaters as 950, the figures al-Baghawi also gives. Qatada says a thousand idolaters or close to it, and Ibn Jurayj between 900 and 1,000. One report from Ibn 'Abbas (RA), through al-'Awfi, counts them as 626, exactly twice the Muslims. At-Tabari answers that it goes against what the other reports jointly say, and Ibn Kathir that it goes against what is well known among the historians.",
+            "bn": "আয়াতে কোনো সংখ্যা নেই, তাই সব সংখ্যাই এসেছে বর্ণনা থেকে। তাবারীতে রাবী নবী ﷺ-এর সাহাবীদের গোনেন ৩১৩ জন, মুশরিকদের ৯৫০ জন। বাগাভীও এ দুটি সংখ্যাই দেন। কাতাদার হিসাবে মুশরিকরা ছিল এক হাজার বা তার কাছাকাছি, ইবন জুরাইজের হিসাবে ৯০০ থেকে ১,০০০। ইবন আব্বাস (রাঃ) থেকে আওফীর সূত্রে আসা একটি বর্ণনায় তারা ৬২৬ জন, মুসলিমদের ঠিক দ্বিগুণ। তাবারীর জবাব: অন্য বর্ণনাগুলো মিলে যা বলে, এটা তার বিপরীত। ইবন কাসীরও বলেন, ইতিহাসবিদদের কাছে যা সুপরিচিত, এটা তার বিপরীত।"
+          },
+          {
+            "en": "On the usual counts, Ibn Kathir says, the idolaters were three times the Muslims. The equipment leaned the same way. Al-Baghawi and Ma'arif al-Qur'an give the Muslims 70 camels, 2 horses, 6 coats of mail and 8 swords, against 100 horses on the other side. Some reports, through Ibn Ishaq and through at-Tabari's own chain, tell how the Prophet ﷺ learned the enemy's number from captives; the commentators here give them no grading, so they are only mentioned. None of these tafsirs attaches a hadith from the well-known collections to this verse.",
+            "bn": "ইবন কাসীর বলেন, প্রচলিত হিসাবে মুশরিকরা ছিল মুসলিমদের ৩ গুণ। সরঞ্জামের পাল্লাও ঝুঁকে ছিল সেদিকেই। বাগাভী ও মাআরিফুল কুরআন জানায়, মুসলিমদের ছিল ৭০টি উট, ২টি ঘোড়া, ৬টি বর্ম আর ৮টি তলোয়ার। অন্য পক্ষে ঘোড়াই ছিল ১০০টি। বন্দীদের কাছ থেকে নবী ﷺ কীভাবে শত্রুর সংখ্যা জেনেছিলেন, তা নিয়ে কয়েকটি বর্ণনা আছে, ইবন ইসহাকের সূত্রে আর তাবারীর নিজের সনদে। এখানকার তাফসীরকারেরা এগুলোর কোনো মান বলেননি, তাই শুধু উল্লেখ করা হলো। এই তাফসীরগুলোর কোনোটিই সুপরিচিত হাদীসগ্রন্থের কোনো হাদীস এ আয়াতের সঙ্গে জুড়ে দেয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Eyes Saw Twice as Many?",
+          "bn": "কার চোখে কে দ্বিগুণ?"
+        },
+        "p": [
+          {
+            "en": "Yarawnahum mithlayhim: they saw them twice their number. The pronouns do not say who saw whom, and here the commentators part. In the first view the Muslims were looking, and Allah lessened a threefold enemy in their eyes to only double. At-Tabari prefers it, al-Baghawi calls it the sounder, and al-Qurtubi the more fitting, since 8:44 says the enemy was shown to them as few. It was done, he says, to strengthen them: they had been told that a hundred of them would overcome two hundred, as in 8:66.",
+            "bn": "ইয়ারাওনাহুম মিসলাইহিম: তারা তাদের দেখছিল দ্বিগুণ। কে কাকে দেখছিল, সর্বনাম তা খুলে বলে না। এখানেই তাফসীরকারদের পথ আলাদা হয়। প্রথম মতে দেখছিলেন মুসলিমরা, আর আল্লাহ তিনগুণ শত্রুকে তাঁদের চোখে কমিয়ে শুধু দ্বিগুণ করে দেখিয়েছিলেন। তাবারী এটিই বেছে নেন। বাগাভী একে বলেন বেশি সহীহ, কুরতুবী বলেন বেশি উপযুক্ত, কারণ ৮:৪৪ বলে শত্রুকে তাঁদের চোখে কম দেখানো হয়েছিল। কুরতুবীর কথায় উদ্দেশ্য ছিল তাঁদের মনে জোর দেওয়া। তাঁদের জানানো হয়েছিল, তাঁদের একশ জন দুইশ জনের উপর জয়ী হবে, যেমন আছে ৮:৬৬ আয়াতে।"
+          },
+          {
+            "en": "In a second view the Muslims were looking and saw the enemy as they really were. This belongs with the report of 626: the idolaters truly were double, and the sign lay in Allah's help, not in any change of sight. As-Sa'di too has the believers seeing the disbelievers as far more than themselves, double and beyond. A third view turns the sentence round: the idolaters saw the Muslims doubled, and Allah made that a cause of victory. Al-Muyassar explains the verse this way, and the English abridgement of Ibn Kathir puts it first.",
+            "bn": "দ্বিতীয় মতেও দেখছিলেন মুসলিমরাই, তবে শত্রু আসলে যত ছিল ততই তাঁরা দেখেছিলেন। এ মত দাঁড়ায় ৬২৬ জনের সেই বর্ণনার উপর: মুশরিকরা সত্যিই দ্বিগুণ ছিল। নিদর্শনটি তাহলে আল্লাহর সাহায্যে, দৃষ্টির কোনো হেরফেরে নয়। সা'দীও বলেন, মুমিনরা কাফিরদের দেখছিলেন নিজেদের চেয়ে অনেক বেশি, দ্বিগুণ বা তারও উপরে। তৃতীয় মত বাক্যটা ঘুরিয়ে দেয়: মুশরিকরাই মুসলিমদের দ্বিগুণ দেখছিল, আর আল্লাহ সেটাকে বিজয়ের একটা কারণ বানিয়েছিলেন। মুয়াসসার আয়াতটি এভাবেই ব্যাখ্যা করে। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণও এ মতটিই আগে রাখে।"
+          },
+          {
+            "en": "At-Tabari does not accept the third view. It goes against the plain sense of the revelation, he says, because 8:44 tells us that each side was made few in the other's sight. Al-Qurtubi relays Ibn 'Atiyya's judgement that it is rejected on several counts. Ibn Kathir, in the Arabic, sees one difficulty in it: a scout sent before the fighting had already told the idolaters that the Muslims were about 300. This article settles nothing between these readings.",
+            "bn": "তাবারী তৃতীয় মতটি মানেন না। তাঁর কথায় এটা ওহীর স্পষ্ট অর্থের বিপরীত, কারণ ৮:৪৪ জানায়, দুই পক্ষকেই অন্যের চোখে কম দেখানো হয়েছিল। কুরতুবী ইবন আতিয়্যার মন্তব্য আনেন: মতটি কয়েক দিক থেকেই প্রত্যাখ্যাত। ইবন কাসীর মূল আরবিতে এতে একটাই সমস্যা দেখেন। লড়াইয়ের আগে পাঠানো এক লোক মুশরিকদের জানিয়ে দিয়েছিল যে মুসলিমরা ৩০০ জনের মতো। এ লেখা এসব মতের মধ্যে কোনো ফয়সালা দেয় না।"
+          },
+          {
+            "en": "A fourth answer rests on another established reading. The reciters of Madinah, Nafi' among them, read tarawnahum, you saw them. At-Tabari explains it as said to the Jews: you saw the idolaters twice as many as the Muslims, and saw the smaller side win. Al-Baghawi reports that a group of them had come to Badr to see against whom the day would turn. Ibn Kaysan, in al-Qurtubi, has the Jews seeing even with the more common reading, yarawnahum, they saw them.",
+            "bn": "চতুর্থ জবাবটি দাঁড়িয়ে আছে আরেকটি প্রতিষ্ঠিত কিরাআতের উপর। মদিনার কারীরা, তাঁদের মধ্যে নাফি'ও আছেন, পড়েন তারাওনাহুম: তোমরা তাদের দেখছিলে। তাবারীর ব্যাখ্যায় কথাটা ইহুদিদের বলা: তোমরা মুশরিকদের দেখেছিলে মুসলিমদের দ্বিগুণ, আর দেখেছিলে ছোট দলটাই জিতল। বাগাভী জানান, দিনটা কার বিপক্ষে যায় তা দেখতে তাদের একদল বদরে এসেছিল। বেশি প্রচলিত কিরাআত ইয়ারাওনাহুম, তারা তাদের দেখছিল। কুরতুবীর বর্ণনায় ইবন কাইসান সেই পাঠেও বলেন, দেখেছিল ইহুদিরাই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Can Twice Mean Three Times?",
+          "bn": "দ্বিগুণ মানে কি তিনগুণ?"
+        },
+        "p": [
+          {
+            "en": "If the idolaters were 3 times as many, why say twice? Some answered from the way Arabs speak. A man who has a thousand and says, I need twice as much, may mean two thousand besides the one he holds, three in all. Al-Qurtubi traces this to al-Farra', who took the verse to mean that they saw them three times their number. Al-Baghawi relays the same argument on behalf of those who say the Muslims saw the enemy as they really were.",
+            "bn": "মুশরিকরা যদি ৩ গুণই হয়, তাহলে দ্বিগুণ বলা কেন? কেউ কেউ জবাব দিয়েছেন আরবদের কথা বলার ধরন থেকে। যার হাতে এক হাজার আছে সে যদি বলে, আমার এর দ্বিগুণ দরকার, সে হয়তো বোঝায় হাতের এক হাজার ছাড়া আরও দুই হাজার, মোট তিন। কুরতুবী কথাটা ফাররার বলে জানান। ফাররার মতে আয়াতের অর্থ, তারা তাদের তিনগুণ দেখেছিল। বাগাভী একই যুক্তি আনেন তাঁদের পক্ষ থেকে, যাঁরা বলেন মুসলিমরা শত্রুকে আসল সংখ্যাতেই দেখেছিলেন।"
+          },
+          {
+            "en": "Az-Zajjaj, quoted by al-Qurtubi, calls this a mistake by every analogy: the like of a thing is what equals it, and twice its like is what equals it two times over. Al-Qurtubi himself finds it far-fetched and unknown in the language. What misled al-Farra', his discussion goes on, was supposing that the enemy could only have been seen at their true number. Allah showed them otherwise for two reasons: He saw good in it, since it strengthened the believers' hearts, and it was a sign for the Prophet ﷺ.",
+            "bn": "কুরতুবীর উদ্ধৃতিতে যাজ্জাজ বলেন, সব কিয়াসেই এটা ভুল। কোনো জিনিসের সমান মানে যা তার বরাবর, আর তার দ্বিগুণ মানে যা তার দুইবারের বরাবর। কুরতুবী নিজেও ব্যাখ্যাটিকে দূরবর্তী মনে করেন, ভাষায় যার চল নেই। তাঁর আলোচনায় এরপর আসে ফাররা কোথায় ভুল করলেন: তিনি ধরে নিয়েছিলেন, শত্রুকে আসল সংখ্যা ছাড়া অন্যভাবে দেখা সম্ভবই নয়। আল্লাহ অন্য সংখ্যায় দেখিয়েছিলেন দুই কারণে। তিনি এতে কল্যাণ দেখেছিলেন, কারণ এতে মুমিনদের অন্তর শক্ত হয়। আর এটা ছিল নবী ﷺ-এর জন্য এক নিদর্শন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before the Lines and After",
+          "bn": "সারি বাঁধার আগে ও পরে"
+        },
+        "p": [
+          {
+            "en": "How does double sit with 8:44, where each side looked few to the other? Ibn Kathir raises the question and answers that the one belongs to one moment and the other to another. He rests this on a report from Ibn Mas'ud (RA), which at-Tabari also carries: they looked at the idolaters and saw them double, then looked again and did not see them as one man more than themselves. At-Tabari adds a third stage, fewer than the Muslims; the article on 8:43 tells that report.",
+            "bn": "৮:৪৪ আয়াতে দুই পক্ষই একে অন্যের চোখে কম। তাহলে দ্বিগুণ দেখার সঙ্গে তা মেলে কীভাবে? ইবন কাসীর প্রশ্নটি তোলেন, জবাবও দেন: একটা এক মুহূর্তের কথা, অন্যটা আরেক মুহূর্তের। তাঁর ভিত্তি ইবন মাসউদ (রাঃ)-এর একটি বর্ণনা, যা তাবারীও এনেছেন। তাঁরা মুশরিকদের দিকে তাকিয়ে দেখলেন দ্বিগুণ। আবার তাকিয়ে দেখলেন, তারা নিজেদের চেয়ে এক জনও বেশি নয়। তাবারী তৃতীয় এক ধাপ যোগ করেন, যখন তাদের মুসলিমদের চেয়েও কম মনে হয়েছিল। সেই বর্ণনা আছে ৮:৪৩ আয়াতের লেখায়।"
+          },
+          {
+            "en": "Ibn Kathir then draws the two moments out. At first sight each army saw the other as double: the Muslims, so that they would rely on Allah and ask Him for help; the idolaters, so that fear would enter them. When the ranks met, each looked few to the other, so that both would step forward. Al-Baghawi relays a different order from some: the Muslims looked few to the idolaters before the fighting, so that they would not turn back, and many once it began.",
+            "bn": "এরপর ইবন কাসীর দুই মুহূর্তকে খুলে দেখান। প্রথম দেখায় দুই বাহিনীই একে অন্যকে দেখল দ্বিগুণ। মুসলিমরা, যাতে তাঁরা আল্লাহর উপর ভরসা করেন আর তাঁর কাছে সাহায্য চান। মুশরিকরা, যাতে তাদের মনে ভয় ঢোকে। সারিগুলো মুখোমুখি হলে একে অন্যকে কম দেখল, যাতে দুই পক্ষই এগিয়ে আসে। বাগাভী কারও কারও কাছ থেকে অন্য ক্রম আনেন: লড়াইয়ের আগে মুশরিকদের চোখে মুসলিমরা ছিল কম, যাতে তারা ফিরে না যায়। লড়াই শুরু হলে সেই মুসলিমদেরই তারা দেখল বেশি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From the Eye to Insight",
+          "bn": "চোখ থেকে অন্তর্দৃষ্টি"
+        },
+        "p": [
+          {
+            "en": "Ra'y al-'ayn means by the sight of the eye. At-Tabari explains: where their gaze reached the others and their eyes took them in. Yet the verse closes on a different kind of seeing. In that is a lesson, 'ibra, for uli al-absar, people of sight. For at-Tabari these are whoever reasons, takes heed and so sees the truth. Al-Baghawi says people of understanding, and mentions another view, those who saw the two armies.",
+            "bn": "রা'ইয়াল আইন মানে চোখের দেখায়। তাবারী বুঝিয়ে বলেন: যেখানে তাদের দৃষ্টি গিয়ে পড়েছিল আর চোখ তাদের দেখেছিল। অথচ আয়াত শেষ হয় অন্য রকম এক দেখায়। এতে আছে ইবরাহ, শিক্ষা, উলিল আবসারের জন্য, মানে যাদের দৃষ্টি আছে। তাবারীর কাছে এরা সেই মানুষ, যারা বুদ্ধি খাটায়, উপদেশ নেয়, আর তাতে সত্যটা দেখে। বাগাভী বলেন বোধসম্পন্ন মানুষ। আরেকটি মতও তিনি আনেন: যারা দুই বাহিনীকে নিজের চোখে দেখেছিল।"
+          },
+          {
+            "en": "Between the two kinds of seeing stands the sentence that explains the day: wa Allahu yu'ayyidu bi-nasrihi man yasha', and Allah supports with His victory whom He wills. At-Tabari glosses yu'ayyidu as strengthens and ties it to ayd, strength, the word used of Dawud (AS) in 38:17. The verse does not credit the group's skill, or its small number. 3:123 recalls the same day in the same spirit: Allah helped you at Badr when you were weak.",
+            "bn": "দুই রকম দেখার মাঝখানে আছে সেই বাক্য, যা দিনটার ব্যাখ্যা দেয়: ওয়াল্লাহু ইউআইয়িদু বিনাসরিহী মাইঁ ইয়াশা, আল্লাহ যাকে চান নিজের সাহায্য দিয়ে শক্তিশালী করেন। তাবারী ইউআইয়িদু-র অর্থ করেন শক্তি জোগান। শব্দটিকে তিনি মেলান আইদ-এর সঙ্গে, মানে শক্তি, যা ৩৮:১৭ আয়াতে এসেছে দাউদ (আঃ)-এর বেলায়। আয়াত কৃতিত্ব দেয় না দলটির দক্ষতাকে, তাদের অল্প সংখ্যাকেও না। ৩:১২৩ একই সুরে দিনটা মনে করায়: তোমরা যখন দুর্বল ছিলে, আল্লাহ বদরে তোমাদের সাহায্য করেছিলেন।"
+          },
+          {
+            "en": "As-Sa'di says what insight adds. Someone who looked only at outward means, at numbers and equipment, would be certain that so small a group could not overcome so many. But behind the cause that eyes witness, he says, is a greater cause, which only people of insight, of faith in Allah and reliance on Him, perceive: His help for His believing servants. The visible cause stays where it was; it is not the last.",
+            "bn": "অন্তর্দৃষ্টি কী যোগ করে, সা'দী তা বলেন। যে শুধু বাইরের উপকরণ দেখে, সংখ্যা আর সরঞ্জাম, সে নিশ্চিত ধরে নেবে এত ছোট দল এত বড় দলকে হারাতে পারে না। কিন্তু চোখে দেখা কারণের পেছনে আছে আরও বড় এক কারণ, বলেন তিনি। তা টের পায় কেবল অন্তর্দৃষ্টির মানুষ, যাদের আল্লাহর উপর ঈমান ও ভরসা আছে। সেই কারণ হলো মুমিন বান্দাদের জন্য তাঁর সাহায্য। চোখে দেখা কারণটা নিজের জায়গাতেই থাকে। শুধু সেটাই শেষ কারণ নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Day, Not a Rule",
+          "bn": "একটি দিন, সব দিনের নিয়ম নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes one battle, between the Prophet ﷺ with his companions and the army of Quraysh, and many commentators hear it addressed to Jews who lived in Madinah then. It licenses nothing against any living person or community, neither Jews nor anyone else of another faith. It is no guide to any war or politics of today, and it gives nobody the right to cast himself as the first group and his opponent as the second.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি একটিমাত্র যুদ্ধের বর্ণনা দেয়, এক দিকে সাহাবীদের নিয়ে নবী ﷺ, অন্য দিকে কুরাইশের বাহিনী। অনেক তাফসীরকার এতে সেই সময় মদিনায় থাকা ইহুদিদের প্রতি সম্বোধন শোনেন। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না, ইহুদিদের বিরুদ্ধেও না, অন্য ধর্মের আর কারও বিরুদ্ধেও না। আজকের কোনো যুদ্ধ বা রাজনীতির নির্দেশিকাও এটা নয়। নিজেকে প্রথম দল আর প্রতিপক্ষকে দ্বিতীয় দল বানানোর অধিকার এ আয়াত কাউকে দেয় না।"
+          },
+          {
+            "en": "Nor does it promise that the outnumbered will win. It says whom He wills, and the surah goes on to a day of loss. 3:140 says such days are passed round among people, and 3:165 uses our verse's own word, twice as much: a calamity struck you, though you had struck twice its like. So use the means you have, count honestly, and leave room for what the count cannot show. Then ask which sign, already seen, is still waiting to be learned from.",
+            "bn": "সংখ্যায় কম হলেই জিতবে, এমন ওয়াদাও এখানে নেই। আয়াত বলে, যাকে তিনি চান। আর সূরাটি এগিয়ে যায় এক পরাজয়ের দিনের দিকে। ৩:১৪০ বলে, এমন দিনগুলো মানুষের মধ্যে পালা করে ঘোরে। ৩:১৬৫ আমাদের আয়াতের শব্দটিই ব্যবহার করে, দ্বিগুণ: তোমাদের উপর বিপদ এল, অথচ তোমরা এর দ্বিগুণ বিপদ ঘটিয়েছিলে। তাই হাতে যা উপায় আছে কাজে লাগান, সততার সঙ্গে গুনুন, আর গুনে যা ধরা পড়ে না তার জন্য জায়গা রাখুন। তারপর ভাবুন, কোন নিদর্শন দেখা হয়ে গেছে, অথচ তা থেকে শেখা এখনো বাকি।"
+          }
+        ]
+      }
+    ]
+  },
   "3:14-15": {
     "sections": [
       {

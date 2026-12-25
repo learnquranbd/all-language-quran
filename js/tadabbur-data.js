@@ -59433,6 +59433,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Bring your questions to Allah from inside your faith: say yes to Him first, then ask Him to rest your heart, and trust His power even where you are not shown.",
     "lessonBn": "ঈমানের ভেতরে থেকেই প্রশ্ন নিয়ে আল্লাহর কাছে যান: আগে তাঁকে 'অবশ্যই' বলুন, তারপর অন্তরের প্রশান্তি চান, আর যা আপনাকে দেখানো হয়নি সেখানেও তাঁর কুদরতের ওপর ভরসা রাখুন।"
+  },
+  "3:13": {
+    "reflectionEn": "Two groups met, and anyone who could count would have said how it must end. One was small, short of mounts and armour; the other was far larger. The verse does not ask us to despise the count. It says that eyes did see, and that what they saw was itself in Allah's hand. Then it says where the help came from: He strengthens with His victory whom He wills. This was one day. It is no promise that the smaller side always wins, and no licence against anyone now. It asks something quieter. When I have added up what I have and what stands against me, do I think I have seen everything? Eyes can take in the scene. Learning from it needs another kind of sight.",
+    "reflectionBn": "দুই দল মুখোমুখি হলো। গুনতে জানে এমন যে কেউ বলে দিত, ফল কী হওয়ার কথা। এক দল ছোট, বাহন আর বর্ম দুটোই কম। অন্য দল অনেক বড়। আয়াত আমাদের গোনাকে তুচ্ছ করতে বলে না। সে বলে, চোখ দেখেছিল ঠিকই, তবে চোখ কী দেখবে সেটাও ছিল আল্লাহর হাতে। তারপর জানায় সাহায্য কোথা থেকে এল: আল্লাহ যাকে চান নিজের সাহায্য দিয়ে শক্তি জোগান। এ একটি দিনের কথা। ছোট দলই সবসময় জিতবে, এমন ওয়াদা এখানে নেই। আজকের কারও বিরুদ্ধে কোনো অনুমতিও নেই। আয়াতের প্রশ্নটা আরও নিচু স্বরের। আমার কী আছে আর সামনে কী দাঁড়িয়ে, সব যোগ করার পর আমি কি ধরে নিই যে সবটাই দেখে ফেলেছি? দৃশ্য দেখতে চোখই যথেষ্ট। তা থেকে শিখতে লাগে অন্য এক দৃষ্টি।",
+    "pointsEn": [
+      "What am I facing now that I have already judged lost, or already judged won, by the numbers alone?",
+      "When something turned out better than the figures allowed, did I thank Allah, or did I credit my own planning?",
+      "Do I use the means I have and still ask Allah, or have I let one take the place of the other?",
+      "Which sign has already been set in front of me that I looked at and did not learn from?",
+      "Have I ever used a story of victory to look down on people today, when it was told so that I would look at myself?"
+    ],
+    "pointsBn": [
+      "এখন কোন ব্যাপারটাকে আমি শুধু সংখ্যা দেখেই হেরে যাওয়া বা জিতে যাওয়া বলে ধরে নিয়েছি?",
+      "হিসাবে যতটা সম্ভব ছিল তার চেয়ে ভালো কিছু যখন ঘটল, আমি কি আল্লাহর শোকর করেছি, নাকি কৃতিত্ব দিয়েছি নিজের পরিকল্পনাকে?",
+      "হাতে যা উপায় আছে তা কাজে লাগিয়ে আমি কি আল্লাহর কাছেও চাই, নাকি একটাকে দিয়ে আরেকটার কাজ সেরে ফেলি?",
+      "কোন নিদর্শন আমার সামনে আগেই এসে গেছে, যা আমি দেখেছি কিন্তু যা থেকে কিছু শিখিনি?",
+      "বিজয়ের কোনো কাহিনি টেনে আমি কি আজকের মানুষকে ছোট করে দেখেছি, অথচ কাহিনিটা শোনানো হয়েছিল আমি যেন নিজের দিকে তাকাই?"
+    ],
+    "lessonEn": "Count what you have and use it, but never take the count for the whole truth: help belongs to Allah, who strengthens whom He wills.",
+    "lessonBn": "যা আছে গুনে নিন, কাজেও লাগান। তবে সংখ্যাকেই পুরো সত্য ভাববেন না: সাহায্য আল্লাহর হাতে, তিনি যাকে চান শক্তি জোগান।"
   }
 };
 
