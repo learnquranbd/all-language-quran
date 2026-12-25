@@ -65429,6 +65429,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The fear that closes a hand would outlive even endless treasure. Open yours now, with the little you hold, and ask the One whose stores never run out.",
     "lessonBn": "যে ভয়ে মুঠো বন্ধ হয়, অফুরন্ত ভান্ডার পেলেও সে ভয় কাটত না। তাই হাতে যা অল্প আছে তা থেকেই এখন দিন, আর চান তাঁর কাছে যাঁর ভান্ডার কখনো ফুরায় না।"
+  },
+  "36:28": {
+    "reflectionEn": "A man had stood almost alone before his town, and the town killed him. We might expect the sky to fill with soldiers. The verse says none were sent, and that none were going to be. They had the crowd, and it counted for nothing; he had no crowd, and he was not forgotten. This is told of one people long ago, and it gives me no key to any ruin I hear about today. What it does give me is my own size. I lean on numbers, on noise, on how many agree with me. How little would it take, before Allah, to undo everything I call strength? And if the truth had only one voice left in my town, would I stand beside it?",
+    "reflectionBn": "একজন মানুষ প্রায় একাই নিজের জনপদের সামনে দাঁড়িয়েছিল, আর জনপদ তাকে মেরে ফেলল। মনে হতে পারে, এবার বুঝি আকাশ ভরে সৈন্য নামবে। আয়াত বলছে, কাউকে নামানো হয়নি, নামানোর কথাও ছিল না। তাদের ছিল ভিড়, সেই ভিড় কোনো কাজে আসেনি। তার কোনো ভিড় ছিল না, তবু তাকে ভুলে যাওয়া হয়নি। এ কথা বহু আগের এক জাতির। আজ যে ধ্বংসের খবর শুনি, তার কোনো ব্যাখ্যা এ আয়াত আমার হাতে তুলে দেয় না। যা দেয়, তা হলো আমার নিজের মাপ। আমি ভরসা করি সংখ্যায়, শোরগোলে, কতজন আমার সঙ্গে একমত তার উপর। আমি যাকে শক্তি বলি, আল্লাহর সামনে তা মুছে যেতে কতটুকুই বা লাগে? আর আমার এলাকায় সত্যের পক্ষে যদি একটিমাত্র কণ্ঠ বাকি থাকে, আমি কি তার পাশে গিয়ে দাঁড়াব?",
+    "pointsEn": [
+      "When did I last stay silent about something right because I would have been the only one saying it?",
+      "What do I count as my strength, whether people, money or health, and who would I be if it were gone tomorrow?",
+      "When news of a disaster reaches me, do I hurry to explain it, or do I pray and look for a way to help?",
+      "Can I still call people my own after they have hurt me, and want good for them?",
+      "Which reminder has already reached me that I keep putting off, as if another will always come?"
+    ],
+    "pointsBn": [
+      "ঠিক কথাটা শুধু আমাকেই বলতে হবে, এই ভয়ে শেষ কবে চুপ করে ছিলাম?",
+      "কোন জিনিসকে আমি আমার শক্তি ভাবি: মানুষ, টাকা, না স্বাস্থ্য? কাল তা না থাকলে আমি কে?",
+      "কোনো দুর্যোগের খবর পেলে আমি কি তাড়াহুড়ো করে তার কারণ বলতে বসি, নাকি দোয়া করি আর সাহায্যের পথ খুঁজি?",
+      "যারা আমাকে কষ্ট দিয়েছে, তাদের কি আমি এখনো আপন বলতে পারি, তাদের ভালো চাইতে পারি?",
+      "কোন উপদেশ আমার কাছে পৌঁছে গেছে, অথচ আমি ফেলে রাখছি, যেন আরেকটা সবসময়ই আসবে?"
+    ],
+    "lessonEn": "Numbers and strength settle nothing before Allah. Know how small you are, stand by the truth even with few beside you, and never claim to know the reason behind anyone's ruin today.",
+    "lessonBn": "আল্লাহর সামনে সংখ্যা আর শক্তি কিছুই ঠিক করে দেয় না। নিজে কত ছোট তা জানুন, পাশে অল্প মানুষ থাকলেও সত্যের সঙ্গে থাকুন, আর আজকের কারও ধ্বংসের কারণ জানেন বলে কখনো দাবি করবেন না।"
   }
 };
 

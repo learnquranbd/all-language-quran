@@ -1483,6 +1483,138 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "36:28": {
+    "sections": [
+      {
+        "h": {
+          "en": "Told by What Never Came",
+          "bn": "যা আসেনি, তার কথাই আগে"
+        },
+        "p": [
+          {
+            "en": "The man has been told to enter Paradise, and his last recorded words are a wish for the people who killed him (36:26 and 36:27). Now the verse turns back to the town he left. Wa-ma anzalna 'ala qawmihi min ba'dihi min jundin mina s-sama': We did not send down upon his people after him any host from the sky. Wa-ma kunna munzilin: nor were We to send down. Two denials stand side by side. One says what did not happen, the other that it was not going to happen.",
+            "bn": "লোকটিকে বলা হয়েছে জান্নাতে প্রবেশ করো। কুরআন তার শেষ যে কথা শোনায়, তা তার হত্যাকারীদের জন্যই এক আকাঙ্ক্ষা (৩৬:২৬ ও ৩৬:২৭)। এবার আয়াত ফিরে তাকায় সেই জনপদের দিকে, যাকে সে পেছনে রেখে গেছে। ওয়া মা আনযালনা আলা কাওমিহী মিম বা'দিহী মিন জুনদিম মিনাস সামা: তার পরে তার জাতির উপর আমি আকাশ থেকে কোনো বাহিনী নামাইনি। ওয়া মা কুন্না মুনযিলীন: আর আমি নামানোর ছিলামও না। পাশাপাশি দুটি না। একটি বলে কী ঘটেনি, অন্যটি বলে তা ঘটার ছিলই না।"
+          },
+          {
+            "en": "It is an unusual way to tell of an end. The verse names the one thing that did not come and leaves what did come to 36:29. Ibn Kathir supplies the setting: Allah tells that He took retribution on the man's people after they killed him, in anger at them, because they had denied His messengers and killed His friend (wali). In a report at-Tabari gives from Ibn Mas'ud (RA), Allah was angered for this believer because they had treated him as weak. The one the town thought weak had not been overlooked.",
+            "bn": "কোনো পরিণতির কথা বলার এ এক অন্য রকম ধরন। যা আসেনি, আয়াতটি তারই নাম নেয়। যা এসেছিল, তা রেখে দেয় ৩৬:২৯ আয়াতের জন্য। প্রেক্ষাপটটা জানান ইবন কাসীর: তারা লোকটিকে হত্যা করার পর আল্লাহ তার জাতির উপর ক্রুদ্ধ হয়ে প্রতিশোধ নেন, কারণ তারা তাঁর রাসূলদের মিথ্যা বলেছিল আর তাঁর বন্ধুকে (ওলী) হত্যা করেছিল। তাবারী ইবন মাসঊদ (রাঃ) থেকে একটি বর্ণনা আনেন: তারা এই মুমিনকে দুর্বল গণ্য করেছিল বলে আল্লাহ তার জন্য ক্রুদ্ধ হয়েছিলেন। জনপদ যাকে দুর্বল ভেবেছিল, আল্লাহ তাকে ভুলে যাননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Still Called His People",
+          "bn": "তখনও তারা তারই জাতি"
+        },
+        "p": [
+          {
+            "en": "The verse could have said the town, or the wrongdoers. It says qawmihi, his people. At-Tabari spells out whose: the people of this believer, whom his people killed for calling them to Allah and for his sincere counsel to them. In 36:26, a link we draw ourselves, he still said my people after they had killed him. The Qur'an leaves the bond standing in its own sentence too. They are described here by their tie to the man who wanted good for them, and that makes the loss feel nearer.",
+            "bn": "আয়াতটি জনপদ বলতে পারত, জালিমরাও বলতে পারত। বলেছে কাওমিহী, তার জাতি। কার জাতি, তাবারী তা খুলে বলেন: এই মুমিনের, যাকে তার জাতিই হত্যা করেছিল, কারণ সে তাদের আল্লাহর দিকে ডেকেছিল আর আন্তরিক উপদেশ দিয়েছিল। ৩৬:২৬ আয়াতে নিহত হওয়ার পরেও সে নিজে বলেছিল আমার জাতি (মিলটা আমাদের নিজেদের টানা)। কুরআন নিজের বাক্যেও সেই সম্পর্কটা রেখে দেয়। যে মানুষটি তাদের ভালো চেয়েছিল, তার সঙ্গে সম্পর্ক দিয়েই এখানে তাদের পরিচয়। ক্ষতিটা তাই আরও কাছের মনে হয়।"
+          },
+          {
+            "en": "Min ba'dihi, after him, is brief as well. At-Tabari takes it as after his death, and al-Muyassar as after they killed the man who counselled them and denied their messengers. Al-Qurtubi gives two ways: after that man, or after he was raised up to the sky; the report behind the second is told at 36:26. Al-Qurtubi and al-Baghawi call the man Habib, and al-Baghawi has the fuller Habib an-Najjar. The name comes from reports. The verse itself gives none, and at-Tabari here says only this believer.",
+            "bn": "মিম বা'দিহী, তার পরে, কথাটাও ছোট। তাবারীর মতে এর মানে তার মৃত্যুর পরে। মুয়াসসার বলে, উপদেশদাতা লোকটিকে হত্যা করার আর রাসূলদের মিথ্যা বলার পরে। কুরতুবী দুটি অর্থ রাখেন: সেই লোকটির পরে, অথবা তাকে আকাশে তুলে নেওয়ার পরে। দ্বিতীয় অর্থের পেছনের বর্ণনাটি ৩৬:২৬ আয়াতের আলোচনায় আছে। কুরতুবী ও বাগাভী লোকটির নাম বলেন হাবীব, বাগাভীর লেখায় পুরো নাম হাবীব নাজ্জার। নামটা এসেছে বর্ণনা থেকে। আয়াত কোনো নাম দেয় না, আর তাবারীও এখানে শুধু বলেন এই মুমিন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Soldiers, or Another Message",
+          "bn": "সৈন্যদল, নাকি আরেকটি বার্তা"
+        },
+        "p": [
+          {
+            "en": "What was the host that did not come? One group of early voices hears a message. Mujahid explained the words host from the sky with a single word, risalah, a message. Al-Qurtubi gives the view to Qatadah, Mujahid and al-Hasan together: after his killing We sent down to them no message and no prophet. That sounds strange at first, since a message does not look like soldiers. Al-Qurtubi then passes on al-Hasan's own explanation: the host is the angels who come down with revelation to the prophets.",
+            "bn": "যে বাহিনী আসেনি, সেটা কী ছিল? প্রথম যুগের একদল মনে করেন, এখানে বার্তার কথা বলা হয়েছে। আকাশ থেকে বাহিনী কথাটার ব্যাখ্যা মুজাহিদ দেন একটি শব্দে: রিসালাহ, অর্থাৎ বার্তা। কুরতুবী মতটি কাতাদা, মুজাহিদ ও হাসান, তিনজনেরই বলে জানান: তাকে হত্যার পর আমি তাদের কাছে কোনো বার্তা নামাইনি, কোনো নবীও না। শুনতে প্রথমে অদ্ভুত লাগে, কারণ বার্তা তো সৈন্যের মতো কিছু নয়। এরপর কুরতুবী হাসানের নিজের ব্যাখ্যাটা আনেন: বাহিনী হলেন সেই ফেরেশতারা, যাঁরা ওহী নিয়ে নবীদের কাছে নেমে আসেন।"
+          },
+          {
+            "en": "On that reading the silence is the heavy part. The messengers had spoken, the man had pleaded, the town had answered with threats and a killing, and no new word was sent to it. The other reading takes the host as soldiers. At-Tabari reports it from Ibn Mas'ud (RA), whose words are given at 36:29. Al-Baghawi says the host means the angels, and Ibn Kathir a host of angels sent to destroy them. Al-Qurtubi relays it too, as soldiers and armies that were never needed.",
+            "bn": "এ ব্যাখ্যায় ভারী হয়ে ওঠে নীরবতাটাই। রাসূলরা কথা বলেছেন, লোকটি মিনতি করেছে। জনপদ জবাব দিয়েছে হুমকি আর হত্যা দিয়ে, তারপর তাদের কাছে নতুন কোনো কথা আর আসেনি। অন্য ব্যাখ্যায় বাহিনী মানে সৈন্য। তাবারী মতটি আনেন ইবন মাসঊদ (রাঃ) থেকে, তাঁর কথাগুলো আছে ৩৬:২৯ আয়াতের আলোচনায়। বাগাভী বলেন, এখানে উদ্দেশ্য ফেরেশতা। ইবন কাসীর বলেন, তাদের ধ্বংস করতে পাঠানো ফেরেশতাদের বাহিনী। কুরতুবীও মতটি উল্লেখ করেন: এমন সৈন্যসামন্ত, যার কোনো দরকারই হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Message Is No Army",
+          "bn": "বার্তাকে বাহিনী বলে না"
+        },
+        "p": [
+          {
+            "en": "At-Tabari judges between the two, and he prefers the second. His first ground is the word: a message is not called a jund, a host. Then he allows for what Mujahid may have meant. If he meant the messengers themselves, that would have some basis, though it is far from what the verse plainly conveys. Messengers drawn from the children of Adam do not come down from the sky, and the verse speaks of a host that did not come down from the sky. That fits angels better than human beings.",
+            "bn": "দুই মতের মধ্যে তাবারী রায় দেন, আর দ্বিতীয়টিকেই এগিয়ে রাখেন। তাঁর প্রথম যুক্তি শব্দটা নিয়ে: বার্তাকে জুনদ, অর্থাৎ বাহিনী, বলা হয় না। এরপর তিনি ভেবে দেখেন মুজাহিদ কী বুঝিয়ে থাকতে পারেন। মুজাহিদ যদি রাসূলদেরই বুঝিয়ে থাকেন, তবে কথাটার একটা ভিত্তি থাকে, যদিও আয়াতের সরল অর্থ থেকে তা দূরে। কারণ আদমসন্তানদের মধ্য থেকে আসা রাসূলরা আকাশ থেকে নামেন না, অথচ আয়াত বলছে আকাশ থেকে না নামা এক বাহিনীর কথা। মানুষের চেয়ে ফেরেশতাদের সঙ্গেই তা বেশি মেলে।"
+          },
+          {
+            "en": "The Qur'an says something close to his last point elsewhere, though the comparison is ours. Had there been angels walking the earth at ease, Allah would have sent down to them from the sky an angel as a messenger (17:95); people are sent people. Yet al-Hasan's explanation, which at-Tabari does not mention here, meets part of the objection as we read it, for the angels of revelation do come down from the sky. So the question stays open among the early authorities. On either reading, the verse denies something a listener might have expected to follow the man's death.",
+            "bn": "তাঁর শেষ কথাটার কাছাকাছি একটা কথা কুরআনে অন্য জায়গায় আছে, তবে তুলনাটা আমাদের নিজেদের। পৃথিবীতে যদি ফেরেশতারা নিশ্চিন্তে চলাফেরা করত, তবে আল্লাহ আকাশ থেকে তাদের কাছে কোনো ফেরেশতাকেই রাসূল করে নামাতেন (১৭:৯৫)। মানুষের কাছে আসেন মানুষ রাসূল। তবু আমাদের মনে হয়, হাসানের ব্যাখ্যা আপত্তিটার একাংশের জবাব দেয়, কারণ ওহীর ফেরেশতারা তো আকাশ থেকেই নামেন। তাবারী এখানে সেই ব্যাখ্যার উল্লেখ করেন না। তাই প্রশ্নটা প্রথম যুগের আলেমদের মধ্যে খোলাই থেকে যায়। তবে যে মতই ধরা হোক, লোকটির মৃত্যুর পরে শ্রোতা যা আসবে ভাবতে পারতেন, আয়াত তেমন কিছুই নাকচ করছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Need, or Never the Practice",
+          "bn": "দরকার ছিল না, নাকি রীতি নয়"
+        },
+        "p": [
+          {
+            "en": "The last clause, wa-ma kunna munzilin, is read two ways. The first is that there was no need. As-Sa'di gives his reasons in a row: no need for it, the greatness of Allah's power, and the extreme weakness of the children of Adam, for whom the least thing of Allah's punishment that reaches them is enough. Al-Muyassar says of those people that they were weaker and slighter than that. Al-Qurtubi hears the clause as making little of them. Al-Baghawi puts it this way: the matter was easier than they suppose.",
+            "bn": "শেষ অংশ ওয়া মা কুন্না মুনযিলীন পড়া হয়েছে দুই ভাবে। প্রথম অর্থ, দরকার ছিল না। সা'দী কারণগুলো পরপর বলেন: এর প্রয়োজন ছিল না, আল্লাহর ক্ষমতা বিরাট, আর আদমসন্তান ভীষণ দুর্বল। আল্লাহর শাস্তির সামান্যতম কিছু ছুঁলেই তাদের জন্য তা যথেষ্ট। মুয়াসসার ওই লোকদের সম্পর্কে বলে, তারা এর তুলনায় অনেক দুর্বল, অনেক তুচ্ছ ছিল। কুরতুবীর মতে কথাটা তাদের ব্যাপারটাকে ছোট করে দেখায়। বাগাভী বলেন এভাবে: তারা যা ভাবে, ব্যাপারটা তার চেয়ে সহজ ছিল।"
+          },
+          {
+            "en": "The second is that it was never the practice. Al-Baghawi relays it with it is said: We did not send hosts down on the nations when We destroyed them, as with the flood, the thunderbolt and the wind. Al-Qurtubi and Ibn Kathir relay a view like it, also without a name. Al-Muyassar uses both, need for the first clause and practice for the last: other nations met a punishment that destroyed them, not a descent of angels. Ma'arif al-Qur'an likewise sets the two side by side. None of them says that one rules the other out.",
+            "bn": "দ্বিতীয় অর্থ, এটা কখনো রীতিই ছিল না। বাগাভী 'বলা হয়' বলে মতটি আনেন: জাতিগুলোকে ধ্বংস করার সময় আমি তাদের উপর বাহিনী নামাতাম না, যেমন প্লাবন, বজ্র ও ঝড়ের বেলায়। কুরতুবী ও ইবন কাসীরও কাছাকাছি একটা মত আনেন, কারও নাম না বলে। মুয়াসসার দুটোই কাজে লাগায়, প্রথম অংশে দরকার না থাকা, শেষ অংশে রীতি না থাকা: অন্য জাতিদের উপর এসেছিল ধ্বংস করে দেওয়া শাস্তি, ফেরেশতাদের অবতরণ নয়। মাআরিফুল কুরআনও দুটি কথা পাশাপাশি রাখে। এক অর্থ নিলে অন্যটা বাদ পড়ে যায়, এমন কথা তাঁদের কেউ বলেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Then Why Hosts at Badr?",
+          "bn": "তাহলে বদরে বাহিনী কেন?"
+        },
+        "p": [
+          {
+            "en": "If hosts are not needed, why were they sent at other times? Al-Qurtubi passes on this question from az-Zamakhshari, who asks it with the Qur'an's own words. At the Trench Allah sent against the armies a wind and hosts you did not see (33:9). For Badr he cites three thousand angels sent down, and then five thousand (3:124 and 3:125; the occasion is discussed at 3:123 to 3:126). The wording, we notice ourselves, comes close to our verse: there the angels are munzalin, sent down; here Allah says He was not munzilin, a sender of them.",
+            "bn": "বাহিনীর যদি দরকারই না থাকে, তবে অন্য সময়ে কেন পাঠানো হলো? প্রশ্নটা যামাখশারীর, কুরতুবী তা উদ্ধৃত করেন। যামাখশারী প্রশ্নটা তোলেন কুরআনের আয়াত দিয়েই। খন্দকে আল্লাহ শত্রুদলের উপর পাঠিয়েছিলেন ঝড়ো হাওয়া আর এমন বাহিনী, যা তোমরা দেখনি (৩৩:৯)। বদরের জন্য তিনি আনেন নামিয়ে আনা ৩ হাজার ফেরেশতা, তারপর ৫ হাজারের কথা (৩:১২৪ ও ৩:১২৫; উপলক্ষ নিয়ে আলোচনা আছে ৩:১২৩ থেকে ৩:১২৬ আয়াতে)। শব্দ দুটি খুব কাছাকাছি, এ মিল আমাদের নিজেদের চোখে পড়া। সেখানে ফেরেশতারা মুনযালীন, যাঁদের নামানো হয়েছে। এখানে আল্লাহ বলছেন, আমি মুনযিলীন, অর্থাৎ নামানোর, ছিলাম না।"
+          },
+          {
+            "en": "His answer leaves this verse as it stands. A single angel would have been enough, he says. The hosts were part of the honour and esteem that Allah gave to Muhammad ﷺ, and sending them down is among the great matters. Need, then, was not the reason there either. Ma'arif al-Qur'an gives another reason at 8:9: that hearts be at rest. The Qur'an says as much of the angels' help in 3:126. It was good tidings, so that hearts might be at rest, and victory comes only from Allah.",
+            "bn": "তাঁর জবাবে এ আয়াতের কথা বদলায় না। তিনি বলেন, একজন ফেরেশতাই যথেষ্ট ছিলেন। বাহিনী ছিল মুহাম্মাদ ﷺ-কে দেওয়া আল্লাহর সম্মান ও মর্যাদার অংশ, আর আকাশ থেকে বাহিনী নামানো বড় ব্যাপারগুলোর একটি। কাজেই সেখানেও দরকার কোনো কারণ ছিল না। ৮:৯ আয়াতের আলোচনায় মাআরিফুল কুরআন আরেকটি কারণ বলে: অন্তর যেন শান্ত হয়। ফেরেশতাদের সাহায্য নিয়ে কুরআন নিজেও ৩:১২৬ আয়াতে এমনই বলে। তা ছিল সুসংবাদ, যাতে মন শান্ত হয়, আর বিজয় আসে কেবল আল্লাহর কাছ থেকেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Verb They Had Denied",
+          "bn": "যে নাযিল তারা মানেনি"
+        },
+        "p": [
+          {
+            "en": "There is an echo inside the surah itself. In 36:15 the people of the town had told their messengers: the Most Merciful has sent down nothing. The verb was anzala, to send down, and they used it to deny. In 36:28 the same verb returns, again with a denial, but now Allah is the speaker: We did not send down upon his people. They had refused what was sent down while it was still being offered to them. This echo is seen in the surah's wording; the commentaries read here do not mention it.",
+            "bn": "সূরার ভেতরেই একটা প্রতিধ্বনি আছে। ৩৬:১৫ আয়াতে জনপদের লোকেরা রাসূলদের বলেছিল, দয়াময় কিছুই নাযিল করেননি। শব্দটা ছিল আনযালা, নামানো বা নাযিল করা, আর তারা সেটা বলেছিল অস্বীকার করতে। ৩৬:২৮ আয়াতে সেই শব্দ ফিরে আসে, এবারও না-এর সঙ্গে, কিন্তু এখন কথা বলছেন আল্লাহ: তার জাতির উপর আমি নামাইনি। যা নাযিল হয়েছিল, তা যখন তাদের সামনে ধরা হচ্ছিল, তখনই তারা ফিরিয়ে দিয়েছিল। এই মিলটা চোখে পড়ে সূরার শব্দে। এখানে পড়া তাফসীরগুলো এর উল্লেখ করে না।"
+          },
+          {
+            "en": "Near its opening the surah uses the same root, and this link too is our own. The Qur'an is called a sending down from the Mighty, the Merciful (36:5), so that a people may be warned (36:6). The listener is therefore where that town once was, before the end of its story: something has been sent down, and it is still being read aloud. The verse does not ask anyone to watch the sky for armies. It leaves us asking what we do with the words that have already come, while there is time to answer them.",
+            "bn": "সূরার শুরুর দিকেও একই মূলের শব্দ আছে, এ মিলটাও আমাদের নিজেদের দেখা। কুরআনকে সেখানে বলা হয়েছে মহাপরাক্রমশালী, পরম দয়ালুর নাযিল করা (৩৬:৫), যাতে একটি জাতিকে সতর্ক করা যায় (৩৬:৬)। কাজেই শ্রোতা আজ আছেন সেখানে, যেখানে কাহিনি শেষ হওয়ার আগে জনপদটি ছিল: কিছু একটা নাযিল হয়েছে, আর তা এখনো পড়ে শোনানো হচ্ছে। বাহিনীর খোঁজে আকাশের দিকে তাকিয়ে থাকতে আয়াতটি কাউকে বলে না। আমাদের জন্য সে রেখে যায় একটা প্রশ্ন: যে কথা এসে গেছে, জবাব দেওয়ার সময় থাকতে তা নিয়ে আমরা কী করছি?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Knowing Our Own Size",
+          "bn": "নিজের মাপ চেনা"
+        },
+        "p": [
+          {
+            "en": "The limits of this verse should be said plainly. It describes one people of the past, whom the Qur'an does not name, who denied their messengers and killed a man for his counsel. It licenses nothing against any living person or community. No flood, earthquake or ruined town of our own day can be explained by it. We know the reason here only because Allah told it, and we have been told no such thing about the disasters of our time. Nor does it leave room for pleasure at anyone's ruin; the man in this story wished his killers well.",
+            "bn": "এ আয়াতের সীমাটা সোজাসুজি বলা দরকার। এটি অতীতের এক জাতির কথা, কুরআন যাদের নাম বলেনি। তারা রাসূলদের মিথ্যা বলেছিল আর একজন মানুষকে হত্যা করেছিল তার উপদেশের জন্য। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। আমাদের সময়ের কোনো বন্যা, ভূমিকম্প বা বিধ্বস্ত শহরের ব্যাখ্যা এ আয়াত দিয়ে হয় না। এখানকার কারণ আমরা জানি শুধু আল্লাহ জানিয়েছেন বলে, আর আমাদের সময়ের দুর্যোগ নিয়ে আমাদের এমন কিছু জানানো হয়নি। কারও ধ্বংসে খুশি হওয়ার সুযোগও এতে নেই। কাহিনির লোকটি তো তার হত্যাকারীদেরও ভালো চেয়েছিল।"
+          },
+          {
+            "en": "None of the commentaries read here quotes a hadith from a named collection on this verse; the Qur'an's own sentence carries it. What stays with the reader is as-Sa'di's phrase, the weakness of the children of Adam. He does not limit it to that town. Beside it we may set 4:28, which says of all of us that the human being was created weak. Numbers and loud agreement did not make that town strong, and standing nearly alone did not make the man lost. To know one's real size is a mercy, and a good place to begin asking Him for help.",
+            "bn": "এখানে পড়া কোনো তাফসীরই এ আয়াতের জন্য কোনো সংকলনের নাম করে হাদীস উদ্ধৃত করে না। কুরআনের বাক্যটাই এখানে যথেষ্ট। পাঠকের সঙ্গে থেকে যায় সা'দীর একটি কথা: আদমসন্তানের দুর্বলতা। কথাটা তিনি শুধু ওই জনপদের মধ্যে আটকে রাখেন না। এর পাশে আমরা রাখতে পারি ৪:২৮ আয়াত, যা আমাদের সবার সম্পর্কেই বলে, মানুষকে সৃষ্টি করা হয়েছে দুর্বল করে। সংখ্যা আর চড়া গলার ঐকমত্য ওই জনপদকে শক্তিশালী করেনি। প্রায় একা দাঁড়িয়েও লোকটি হারিয়ে যায়নি। নিজের আসল মাপ জানা এক রহমত, আর তাঁর কাছে সাহায্য চাওয়া শুরু করার ভালো জায়গা।"
+          }
+        ]
+      }
+    ]
+  },
   "36:29": {
     "sections": [
       {
