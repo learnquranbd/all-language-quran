@@ -62673,6 +62673,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When the Qur'an speaks of Allah alone and something in you wants to leave, stay: the word that feels heavy is showing you what you have been leaning on beside Him.",
     "lessonBn": "কুরআন যখন একমাত্র আল্লাহর কথা বলে আর মন উঠে যেতে চায়, তখন থেকে যান। যে কথাটা ভারী লাগছে, সেটাই দেখিয়ে দিচ্ছে তাঁর পাশে আপনি আর কীসের উপর ভরসা করে আছেন।"
+  },
+  "19:64": {
+    "reflectionEn": "The voice that says we in this verse claims nothing for itself. It comes when it is told to come, and when it is not told, it does not come. Then it says why: what lies ahead, what lies behind and everything between belongs to Allah. The sentence could have ended there, with power. It ends with care instead: your Lord is never forgetful. I know what it is to wait, and to hear the silence as neglect. This verse does not tell me when anything I wait for will arrive, or whether it will. It tells me who holds the time I am waiting in. A delay can carry a wisdom I cannot see. It cannot mean that He forgot.",
+    "reflectionBn": "এ আয়াতে যে কণ্ঠ 'আমরা' বলছে, সে নিজের জন্য কিছুই দাবি করছে না। আসতে বলা হলে আসে, বলা না হলে আসে না। কারণটাও সে বলে দেয়: সামনে যা আছে, পেছনে যা আছে আর মাঝে যা আছে, সব আল্লাহর। কথাটা এখানেই থামতে পারত, ক্ষমতার বর্ণনায়। কিন্তু শেষ হলো যত্নের কথায়: আপনার রব কখনো ভুলে যান না। অপেক্ষা কাকে বলে আমি জানি। চারপাশের নীরবতাকে অবহেলা বলে মনে হওয়াটাও চিনি। আমি যার অপেক্ষায় আছি তা কবে আসবে, আদৌ আসবে কি না, এ আয়াত তা বলে না। বলে শুধু, যে সময়টার ভেতর আমি অপেক্ষা করছি তা কার হাতে। দেরির পেছনে এমন হিকমত থাকতে পারে, যা আমার চোখে পড়ে না। কিন্তু তিনি ভুলে গেছেন, দেরির মানে কখনো তা নয়।",
+    "pointsEn": [
+      "What am I waiting for now, and have I begun to read the silence as a sign that I was forgotten?",
+      "If everything ahead of me and behind me belongs to Allah, which part of it am I still trying to hold as my own?",
+      "When a command of Allah reaches me, do I move at once, or do I wait until it suits me?",
+      "Can I leave the reason for a delay unknown, without inventing one and without blaming anyone for it?",
+      "Whom do I love enough to miss their company, and have I told them so?"
+    ],
+    "pointsBn": [
+      "এখন আমি কীসের অপেক্ষায় আছি? নীরবতা দেখে কি ভাবতে শুরু করেছি যে আমাকে ভুলে যাওয়া হয়েছে?",
+      "আমার সামনের আর পেছনের সবকিছু যদি আল্লাহর হয়, তার কোন অংশটা আমি এখনো নিজের বলে আঁকড়ে ধরে আছি?",
+      "আল্লাহর কোনো হুকুম সামনে এলে আমি কি তখনই নড়ি, নাকি নিজের সুবিধার সময় খুঁজি?",
+      "কোনো দেরির কারণ না জেনেও কি আমি শান্ত থাকতে পারি, মনগড়া কারণ না বানিয়ে, কাউকে দোষ না দিয়ে?",
+      "কার সঙ্গ না পেলে আমার মন কেমন করে? কথাটা কি তাকে কখনো বলেছি?"
+    ],
+    "lessonEn": "Do not read delay as neglect. Everything ahead of you, behind you and between belongs to Allah, and He forgets nothing; so do what He commands today and leave the timing to Him.",
+    "lessonBn": "দেরিকে অবহেলা ভাববেন না। আপনার সামনে, পেছনে আর মাঝে যা আছে সব আল্লাহর, আর তিনি কিছুই ভোলেন না। তাই আজকের হুকুমটা আজ পালন করুন, সময়ের ভার তাঁর হাতে ছেড়ে দিন।"
   }
 };
 

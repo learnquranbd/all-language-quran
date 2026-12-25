@@ -4987,6 +4987,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "19:64": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Different We Speaks",
+          "bn": "এবার 'আমরা' বলছে অন্য কেউ"
+        },
+        "p": [
+          {
+            "en": "Wa ma natanazzalu illa bi-amri rabbik, lahu ma bayna aydina wa ma khalfana wa ma bayna dhalik, wa ma kana rabbuka nasiyya: and we do not descend except by the command of your Lord; to Him belongs what is before us, what is behind us and what is between that, and your Lord is never forgetful. In 19:63 the we was Allah's: the Garden that We give as an inheritance. In the next verse the we belongs to speakers who come down under orders, and who call Him your Lord. The contrast is this article's own observation.",
+            "bn": "ওয়া মা নাতানাযযালু ইল্লা বিআমরি রাব্বিক, লাহু মা বাইনা আইদীনা ওয়া মা খালফানা ওয়া মা বাইনা যালিক, ওয়া মা কানা রাব্বুকা নাসিয়্যা: আমরা আপনার রবের হুকুম ছাড়া নামি না। আমাদের সামনে যা আছে, পেছনে যা আছে আর এর মাঝে যা আছে, সব তাঁরই। আর আপনার রব কখনো ভুলে যান না। ১৯:৬৩ আয়াতে 'আমরা' ছিল আল্লাহর নিজের কথা: সেই জান্নাত, যার উত্তরাধিকার আমরা দিই। ঠিক পরের আয়াতেই 'আমরা' বলছে এমন কেউ, যারা হুকুম পেয়ে নামে। আল্লাহকে তারা বলছে 'আপনার রব'। এই তফাতটুকু এ লেখার নিজের পর্যবেক্ষণ।"
+          },
+          {
+            "en": "Al-Bukhari records the setting from Ibn 'Abbas (RA). The Prophet ﷺ asked Jibril (AS) why he did not visit more often, and this verse came down. The 19:65 article quotes the wording of his number 4731. He records it again at number 7455, through Khallad ibn Yahya, and there the narration closes by saying that this was the answer given to Muhammad ﷺ. Al-Qurtubi and al-Baghawi both bring that version. So the verse is a reply, and it reads best when its question is kept in mind.",
+            "bn": "প্রেক্ষাপটটি বুখারী এনেছেন ইবন আব্বাস (রাঃ) থেকে। নবী ﷺ জিবরীল (আঃ)-কে জিজ্ঞেস করেছিলেন, তিনি আরও বেশি আসেন না কেন। তখন এ আয়াত নাযিল হয়। বুখারীর ৪৭৩১ নম্বর হাদীসের ভাষ্য ১৯:৬৫-এর আলোচনায় উদ্ধৃত আছে। ৭৪৫৫ নম্বরে তিনি হাদীসটি আবার এনেছেন, খাল্লাদ ইবন ইয়াহইয়ার সূত্রে। সেখানে বর্ণনার শেষে বলা আছে, এটাই ছিল মুহাম্মাদ ﷺ-কে দেওয়া জবাব। কুরতুবী আর বাগাভী দুজনেই এই বর্ণনাটি এনেছেন। তাই আয়াতটি আসলে এক প্রশ্নের জবাব। প্রশ্নটা মনে রেখে পড়লে জবাবটাও ভালো বোঝা যায়।"
+          },
+          {
+            "en": "As-Sa'di names the feeling behind the question: longing for Jibril, loneliness at his absence, and the wish that his coming would set the heart at rest. It is the question of someone who misses a companion. Other reports in the commentaries measure the gap, anywhere from 3 days to 40, or describe what was said when Jibril returned, or tie the delay to matters of personal cleanliness. They are relayed there as reports, and nothing in the reading that follows depends on them.",
+            "bn": "প্রশ্নটার পেছনে কী অনুভূতি ছিল, সা'দী তা বলে দেন: জিবরীলের জন্য আকুলতা, তাঁর না থাকার একাকিত্ব, আর এই চাওয়া যে তিনি এলে মনটা শান্ত হবে। প্রিয় সঙ্গীর অভাব যে টের পায়, এ তারই প্রশ্ন। তাফসীরগুলোতে আরও কিছু বর্ণনা আছে। কোনোটি বিরতির দৈর্ঘ্য বলে, ৩ দিন থেকে ৪০ দিন পর্যন্ত। কোনোটি জানায় জিবরীল ফিরে এলে কী কথা হয়েছিল। কোনোটি আবার দেরিটাকে জুড়ে দেয় শরীরের পরিচ্ছন্নতার সঙ্গে। সেখানে এগুলো বর্ণনা হিসেবেই এসেছে। সামনের আলোচনার কোনো কথাই এগুলোর উপর দাঁড়িয়ে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Jibril, Angels, or Paradise's Newcomers",
+          "bn": "জিবরীল, ফেরেশতা, নাকি জান্নাতবাসী"
+        },
+        "p": [
+          {
+            "en": "The verse does not name its speaker, so the commentators do. Al-Qurtubi supplies the words left unsaid: Allah said, say, O Jibril, we do not descend except by the command of your Lord. Al-Muyassar opens in the same way and explains the we: we, the angels, from the heaven to the earth. As-Sa'di says Allah sent it down on the tongue of Jibril. At-Tabari relays two early voices: Qatada, who calls it the saying of Jibril, and Mujahid, who calls it the saying of the angels.",
+            "bn": "কে বলছে, আয়াতে তার নাম নেই। সেটা বলে দেন মুফাসসিররা। যে কথাটা উহ্য রয়ে গেছে, কুরতুবী তা বসিয়ে দেন: আল্লাহ বললেন, হে জিবরীল, বলো, আমরা আপনার রবের হুকুম ছাড়া নামি না। মুয়াসসারের শুরুও একই রকম। 'আমরা' কারা, সে তা খুলে বলে: আমরা ফেরেশতারা, আসমান থেকে যমীনে। সা'দী বলেন, আল্লাহ কথাটি নাযিল করেছেন জিবরীলের জবানে। তাবারী আগের যুগের দুজনের কথা আনেন। কাতাদা বলেন, এ জিবরীলের কথা। মুজাহিদ বলেন, এ ফেরেশতাদের কথা।"
+          },
+          {
+            "en": "Al-Qurtubi also reports, under the words it is said, a very different speaker. On this view the people of Paradise are talking, and they say it as they enter: we do not come down into these gardens except by the command of your Lord. He gives no name for the view, and at-Tabari does not mention it. Al-Qurtubi notes what it would change. The verse would then be joined to the verse before it, where the heirs of the Garden have just been described. On the other views it is not joined to what precedes.",
+            "bn": "কুরতুবী 'বলা হয়' কথাটি দিয়ে সম্পূর্ণ আলাদা এক বক্তার কথাও জানান। এ মতে কথা বলছেন জান্নাতবাসীরা, জান্নাতে ঢোকার সময়: আপনার রবের হুকুম ছাড়া আমরা এসব বাগানে নামি না। মতটি কার, কুরতুবী তা বলেননি। তাবারীও এর উল্লেখ করেননি। এ মত মানলে কী বদলায়, কুরতুবী তা দেখিয়ে দেন। আয়াতটি তখন আগের আয়াতের সঙ্গে জুড়ে যায়, যেখানে এইমাত্র জান্নাতের উত্তরাধিকারীদের কথা এসেছে। অন্য মতগুলোতে আগের কথার সঙ্গে এর এমন যোগ থাকে না।"
+          },
+          {
+            "en": "How can a verse stand apart from its neighbours? Al-Qurtubi answers with a general remark: the Qur'an is made of suras, the suras contain sentences, and one sentence may be separate from another. Even so, this sura has already let us hear a voice of this kind. In 19:19 the one sent to Maryam tells her, I am only the messenger of your Lord. He too says your Lord, and he too presents himself as someone sent. That link is this article's own. Whether the same voice runs on into the next verse is taken up in the 19:65 article.",
+            "bn": "আশপাশের আয়াত থেকে একটি আয়াত আলাদা হয় কী করে? কুরতুবীর জবাব একটি সাধারণ কথা: কুরআন সূরায় সূরায় সাজানো, সূরার ভেতরে থাকে অনেক বাক্য, আর এক বাক্য অন্য বাক্য থেকে আলাদা হতেই পারে। তবু এ ধরনের কণ্ঠ এ সূরায় আমরা আগেও শুনেছি। ১৯:১৯ আয়াতে মারইয়ামের কাছে যাঁকে পাঠানো হয়েছিল, তিনি বলেন: আমি তো কেবল আপনার রবের দূত। তিনিও বলেন 'আপনার রব', তিনিও নিজের পরিচয় দেন প্রেরিত বলে। এই যোগসূত্র এ লেখার নিজের। একই কণ্ঠ পরের আয়াতেও চলছে কি না, সে আলোচনা আছে ১৯:৬৫-এর লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Commanded to Come, or to Bring",
+          "bn": "আসার হুকুম, নাকি আনার"
+        },
+        "p": [
+          {
+            "en": "Illa bi-amri rabbik: except by the command of your Lord. Al-Qurtubi says the phrase can carry two senses. In the first, when we are commanded, we come down to you. In the second, when your Lord commands you, we come down to you. The difference, he explains, is where the command points. In the first it is directed at the descending itself, the angel's journey. In the second it is directed at the sending down, at what is brought to the Prophet ﷺ. Either way nothing arrives on the angel's own initiative.",
+            "bn": "ইল্লা বিআমরি রাব্বিক: আপনার রবের হুকুম ছাড়া নয়। কুরতুবী বলেন, কথাটির দুই রকম অর্থ হতে পারে। প্রথম অর্থ: আমাদের যখন হুকুম দেওয়া হয়, তখন আমরা আপনার কাছে নামি। দ্বিতীয় অর্থ: আপনার রব যখন আপনাকে কোনো হুকুম দেন, তখন আমরা আপনার কাছে নামি। তফাতটা কোথায়, তিনি তা বুঝিয়ে দেন। প্রথম অর্থে হুকুমটা খোদ নামার ব্যাপারে, মানে ফেরেশতার সফরের ব্যাপারে। দ্বিতীয় অর্থে হুকুমটা নাযিল করার ব্যাপারে, মানে নবী ﷺ-এর কাছে যা আনা হয় তার ব্যাপারে। যেটাই ধরুন, ফেরেশতার নিজের ইচ্ছায় কিছুই আসে না।"
+          },
+          {
+            "en": "At-Tabari takes the first sense: we do not come down from the heaven to the earth except by your Lord's command to us to come down to it. Al-Muyassar words it almost identically. As-Sa'di draws out what kind of servant speaks this way. We have no say in the matter; if He commands us we hurry to His command and disobey Him in nothing. He then cites 66:6, on angels who do not disobey Allah in what He commands them and do what they are commanded, and concludes: so we are servants under command.",
+            "bn": "তাবারী প্রথম অর্থটিই নেন: আসমান থেকে যমীনে নামার জন্য আপনার রব আমাদের হুকুম না দিলে আমরা নামি না। মুয়াসসারের ভাষাও প্রায় একই। এমন কথা কোন ধরনের বান্দা বলে, সা'দী তা ফুটিয়ে তোলেন: এ ব্যাপারে আমাদের কোনো হাত নেই। তিনি হুকুম দিলে আমরা ছুটে যাই, তাঁর কোনো হুকুম অমান্য করি না। এরপর তিনি ৬৬:৬ আয়াত আনেন, যেখানে সেই ফেরেশতাদের কথা আছে যারা আল্লাহর হুকুম অমান্য করে না, যা বলা হয় তা-ই করে। শেষে বলেন: কাজেই আমরা হুকুমের অধীন বান্দা।"
+          },
+          {
+            "en": "In its own place 66:6 describes the angels set over the Fire, and the 66:6 article treats it there. As-Sa'di hears the same obedience in the angels who bring revelation. Notice also what the reply leaves out. Asked why the visits are not more frequent, the speaker gives no reason and names no date. He says whose decision it is. And he says rabbika, your Lord: the One who holds the visitor back is the Lord of the very person who is waiting for him.",
+            "bn": "৬৬:৬ আয়াতটি নিজের জায়গায় জাহান্নামের দায়িত্বে থাকা ফেরেশতাদের বর্ণনা দেয়, সে আলোচনা আছে ৬৬:৬-এর লেখায়। সা'দী সেই একই আনুগত্য শুনতে পান ওহি নিয়ে আসা ফেরেশতাদের কথায়। জবাবে কী বলা হয়নি, সেটাও খেয়াল করার মতো। প্রশ্ন ছিল, আরও ঘন ঘন আসা হয় না কেন। বক্তা কোনো কারণ দেখান না, কোনো তারিখও দেন না। শুধু বলেন, সিদ্ধান্তটা কার। আর বলেন 'রাব্বিকা', আপনার রব। যিনি আগন্তুককে আটকে রেখেছেন, তিনি সেই মানুষটিরই রব, যিনি তাঁর অপেক্ষায় আছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing of the Path Is Theirs",
+          "bn": "পথের কিছুই তাদের নয়"
+        },
+        "p": [
+          {
+            "en": "Lahu, to Him: the word stands first, and three phrases follow it. What is it that belongs to Him? Al-Qurtubi and al-Baghawi supply the word knowledge: His is the knowledge of what is before us. At-Tabari speaks of possession and control: all of that is in His hand, He is its Owner and directs it, and none but He owns it. Al-Muyassar joins the scope to the authority: His is the whole matter, in time and in place.",
+            "bn": "লাহু, তাঁরই: শব্দটি এসেছে সবার আগে, তারপর তিনটি কথা। কিন্তু তাঁর কী? কুরতুবী আর বাগাভী এখানে 'জ্ঞান' শব্দটি বসান: আমাদের সামনে যা আছে, তার জ্ঞান তাঁরই। তাবারী বলেন মালিকানা আর নিয়ন্ত্রণের কথা: এ সবই তাঁর হাতে, তিনিই এর মালিক, তিনিই একে চালান, তিনি ছাড়া আর কেউ এর মালিক নয়। মুয়াসসার ব্যাপ্তি আর কর্তৃত্ব দুটোকে একসঙ্গে বলে: সময়ে ও স্থানে গোটা ব্যাপারটাই তাঁর।"
+          },
+          {
+            "en": "Why does a sentence about ownership follow a sentence about coming down? At-Tabari makes the first rest on the second. Since no one but He owns any of it, it is not for us to bring about anything in His dominion except by His command to us. Al-Baghawi ends his list of readings at the same point: all of that belongs to Allah, so we can do nothing except by His command. The angels are explaining themselves. Whoever owns no part of the way cannot decide when to travel it.",
+            "bn": "নামার কথার পর হঠাৎ মালিকানার কথা কেন? তাবারীর ব্যাখ্যায় প্রথম কথাটা দাঁড়িয়ে আছে দ্বিতীয়টার উপর। তিনি ছাড়া কেউ যখন এর কোনো কিছুর মালিক নয়, তখন তাঁর হুকুম ছাড়া তাঁর রাজত্বে কিছু ঘটানোর অধিকারও আমাদের নেই। বাগাভী মতগুলো একে একে বলার পর একই জায়গায় এসে থামেন: এ সবই আল্লাহর, তাই তাঁর হুকুম ছাড়া আমরা কিছুই করতে পারি না। ফেরেশতারা এখানে নিজেদের অবস্থাই বুঝিয়ে বলছে। পথের কোনো অংশ যার নয়, কখন সে পথে নামবে তা ঠিক করাও তার কাজ নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Direction Is Before Us",
+          "bn": "কোন দিকটা আমাদের সামনে"
+        },
+        "p": [
+          {
+            "en": "The 19:65 article names the two main readings of before, behind and between; here is how they work. In the first, before us is this world, behind us the Hereafter, and between is the time between the two blasts of the Trumpet. At-Tabari has it from ar-Rabi' and Abu l-'Aliya. The second turns the directions round: the Hereafter in front, this world behind. At-Tabari has that from Ibn 'Abbas, Qatada and ad-Dahhak. On between, Qatada is reported both ways: between this world and the Hereafter, or between the two blasts.",
+            "bn": "সামনে, পেছনে আর মাঝে: এর প্রধান দুটি ব্যাখ্যার নাম ১৯:৬৫-এর লেখায় এসেছে। এখানে দেখা যাক সেগুলো কীভাবে কাজ করে। প্রথম ব্যাখ্যায় সামনে দুনিয়া, পেছনে আখিরাত, আর মাঝে শিঙার দুই ফুঁৎকারের মধ্যকার সময়। তাবারী এটি এনেছেন রবী আর আবুল আলিয়া থেকে। দ্বিতীয় ব্যাখ্যায় দিক দুটো উল্টে যায়: সামনে আখিরাত, পেছনে দুনিয়া। এটি তিনি এনেছেন ইবন আব্বাস, কাতাদা আর দাহহাক থেকে। 'মাঝে' কথাটি নিয়ে কাতাদা থেকে দুই রকম বর্ণনাই আছে: দুনিয়া ও আখিরাতের মাঝে, অথবা দুই ফুঁৎকারের মাঝে।"
+          },
+          {
+            "en": "At-Tabari chooses the second and shows his reasons. When people say a matter is before you, they mostly mean something that has not come and is on its way. What a person has passed and left is called behind him. Then he states his rule: the Qur'an is interpreted by the most prevalent of its meanings, unless something that must be accepted stands in the way. In his closing paraphrase, what lies between runs from this time of ours until the Hour.",
+            "bn": "তাবারী বেছে নেন দ্বিতীয়টি, আর কারণও দেখান। মানুষ যখন বলে, ব্যাপারটা তোমার সামনে, তখন বেশির ভাগ সময় এমন কিছু বোঝায় যা এখনো আসেনি, তবে আসছে। আর মানুষ যা পার হয়ে এসেছে, ফেলে এসেছে, তাকে বলা হয় তার পেছনে। এরপর তিনি নিজের নীতিটি বলেন: কুরআনের ব্যাখ্যা হবে তার সবচেয়ে প্রচলিত অর্থ ধরে, যদি না এমন কিছু বাধা দেয় যা মেনে নেওয়া জরুরি। শেষে নিজের ভাষায় আয়াতটি বুঝিয়ে বলার সময় 'মাঝে' বলতে তিনি ধরেন আমাদের এই সময় থেকে কিয়ামত পর্যন্ত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Measured by a Life, by Air",
+          "bn": "জীবনের মাপে, আকাশের মাপে"
+        },
+        "p": [
+          {
+            "en": "Others start counting elsewhere. Ibn Jurayj, in at-Tabari, takes before us as what has already gone ahead of us in this world, and behind us as what will come after us, in this world and the Hereafter. Al-Akhfash, in al-Qurtubi, measures by a lifetime: before us is what was before we were created, behind us what will be after we die, and between is everything from our creation to our death. At-Tabari reports nearly the same from some scholars of Arabic in Basra, without naming them.",
+            "bn": "অন্যরা মাপ শুরু করেন অন্য জায়গা থেকে। তাবারীর বর্ণনায় ইবন জুরাইজ বলেন, সামনে মানে দুনিয়ার যা কিছু আমাদের আগে চলে গেছে। পেছনে মানে আমাদের পরে যা আসবে, দুনিয়ায় ও আখিরাতে। কুরতুবীর বর্ণনায় আখফাশ মাপেন একটা জীবন দিয়ে। সামনে মানে আমাদের সৃষ্টির আগে যা ছিল। পেছনে মানে আমাদের মৃত্যুর পরে যা হবে। আর মাঝে মানে সৃষ্টি থেকে মৃত্যু পর্যন্ত সবটুকু। তাবারীও বসরার কয়েকজন আরবি ভাষাবিদ থেকে প্রায় একই কথা আনেন, তবে তাঁদের নাম বলেন না।"
+          },
+          {
+            "en": "One reading leaves time for space. Al-Baghawi reports it under it is said: before us is the earth when we mean to come down to it, behind us the heaven once we have left it, and between them the air. Al-Qurtubi relays much the same from Ibn 'Abbas, and mentions the reverse as possible. He also explains why the Arabic says between that, not between those two: it means between what we have mentioned, as 2:68 says of the cow. No reading is preferred here. As-Sa'di simply takes in all of time and place.",
+            "bn": "একটি ব্যাখ্যা সময় ছেড়ে স্থানের দিকে যায়। বাগাভী এটি আনেন 'বলা হয়' বলে: সামনে যমীন, যখন আমরা সেখানে নামতে চাই। পেছনে আসমান, যখন আমরা সেখান থেকে নেমে আসি। আর এ দুয়ের মাঝে বাতাস। কুরতুবী ইবন আব্বাস থেকে প্রায় একই কথা আনেন, আর উল্টোটাও সম্ভব বলে জানান। আরবিতে 'ওই দুটির মাঝে' না বলে 'ওর মাঝে' বলা হলো কেন, তা-ও তিনি বুঝিয়ে দেন। অর্থ হলো, আমরা যা উল্লেখ করলাম তার মাঝে, যেমন ২:৬৮ আয়াতে গাভীর বেলায় বলা হয়েছে। এখানে কোনো মতকে এগিয়ে রাখা হচ্ছে না। সা'দী সোজাসুজি সব সময় আর সব স্থানকেই ধরে নেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Forgotten, and Nothing Forgotten",
+          "bn": "ভোলেননি আপনাকে, ভোলেন না কিছুই"
+        },
+        "p": [
+          {
+            "en": "Wa ma kana rabbuka nasiyya. At-Tabari ties the clause to the delay: your Lord is not given to forgetting, so that my coming down to you should be late because He forgot you; nothing in the heaven or on the earth escapes Him. Mujahid's gloss is short: your Lord has not forgotten you. Al-Baghawi adds, He has not left you, for whoever forgets, leaves. As-Sa'di says He would never forget you or neglect you, and cites 93:3: your Lord has not taken leave of you, nor come to hate you.",
+            "bn": "ওয়া মা কানা রাব্বুকা নাসিয়্যা। তাবারী কথাটিকে দেরির সঙ্গে মিলিয়ে পড়েন: আপনার রব ভুলে যাওয়ার নন যে তিনি আপনাকে ভুলে গেছেন বলে আমার নামতে দেরি হবে। আসমান ও যমীনের কিছুই তাঁর অগোচরে থাকে না। মুজাহিদের ব্যাখ্যা ছোট্ট: আপনার রব আপনাকে ভোলেননি। বাগাভী যোগ করেন, তিনি আপনাকে ছেড়ে দেননি, কারণ যে ভোলে সে-ই ছেড়ে দেয়। সা'দী বলেন, তিনি আপনাকে ভুলে যাবেন বা অবহেলা করবেন, এমন হওয়ার নয়। সঙ্গে আনেন ৯৩:৩ আয়াত: আপনার রব আপনাকে ছেড়ে যাননি, আপনার প্রতি বিরূপও হননি।"
+          },
+          {
+            "en": "Al-Muyassar reads it more widely: your Lord does not forget anything at all. Al-Qurtubi reports both senses. Two other verses can be set beside them, a link that is this article's own. The wide sense is what Musa (AS) tells Pharaoh in 20:52: my Lord neither errs nor forgets. The narrow one has its opposite in 9:67, where the hypocrites forgot Allah and He forgot them, which the article there explains as leaving. Here that leaving is denied. Ibn Kathir ends with a report from Abu d-Darda' (RA), relayed from Ibn Abi Hatim, about matters on which the Book is silent; the 6:145 article treats a similar saying.",
+            "bn": "মুয়াসসার অর্থটা আরও ছড়িয়ে নেয়: আপনার রব কোনো কিছুই ভোলেন না। কুরতুবী দুই অর্থই জানান। এর পাশে আরও দুটি আয়াত রাখা যায়, আর এই যোগটা এ লেখার নিজের। ব্যাপক অর্থটি পাওয়া যায় ২০:৫২ আয়াতে, ফিরাউনকে বলা মূসা (আঃ)-এর কথায়: আমার রব ভুলও করেন না, ভুলেও যান না। আর নির্দিষ্ট অর্থটির বিপরীত ছবি আছে ৯:৬৭ আয়াতে। সেখানে মুনাফিকরা আল্লাহকে ভুলে গিয়েছিল, তাই তিনিও তাদের ভুলে গেছেন। সেখানকার লেখায় এই ভোলার মানে করা হয়েছে ছেড়ে দেওয়া। এখানে সেই ছেড়ে দেওয়াকেই নাকচ করা হলো। শেষে ইবন কাসীর আবুদ দারদা (রাঃ)-এর একটি বর্ণনা আনেন ইবন আবী হাতিম থেকে। বিষয়: আল্লাহর কিতাব যেসব ব্যাপারে চুপ থেকেছে। কাছাকাছি একটি কথার আলোচনা আছে ৬:১৪৫-এর লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Wait That Had Its Wisdom",
+          "bn": "যে দেরিতে হিকমত ছিল"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di explains why the reply ends on that word. Once it is clear that the whole matter is Allah's and the angels are servants under His direction, one question remains: does the divine wisdom call for a thing, so that He carries it out, or not, so that He holds it back? Then he addresses the Prophet ﷺ in the angels' voice: if our coming is later than the usual time, do not let it grieve you; know that Allah is the One who willed it, for the wisdom He has in it.",
+            "bn": "জবাবটা কেন এই শব্দে এসে শেষ হলো, সা'দী তা বুঝিয়ে দেন। যখন পরিষ্কার হয়ে গেল যে গোটা ব্যাপারটাই আল্লাহর, আর ফেরেশতারা তাঁর পরিচালনার অধীন বান্দা, তখন প্রশ্ন থাকে একটাই। আল্লাহর হিকমত কি কাজটা চায়, যাতে তিনি তা ঘটিয়ে দেন? নাকি চায় না, তাই তিনি তা পিছিয়ে দেন? এরপর তিনি ফেরেশতাদের হয়ে নবী ﷺ-কে বলেন: স্বাভাবিক সময়ের চেয়ে আমাদের নামতে দেরি হলে আপনি দুঃখ পাবেন না। জেনে রাখুন, আল্লাহই তা চেয়েছেন, কারণ এতে তাঁর হিকমত আছে।"
+          },
+          {
+            "en": "Others had explained the silence differently. In Mujahid's report, which at-Tabari and Ibn Kathir carry, people were saying that he had come to be hated. The article on 93:3 to 93:5 follows that pause and what was said during it. This verse names none of those people; it answers with who Allah is. Their talk belongs to one moment in Makka, and nothing here licenses anything against any living person or community.",
+            "bn": "সেই নীরবতার অন্য ব্যাখ্যাও কেউ কেউ দিয়েছিল। মুজাহিদের একটি বর্ণনা তাবারী ও ইবন কাসীর দুজনেই এনেছেন। তাতে আছে, লোকে বলছিল, তিনি নাকি বিরাগভাজন হয়ে গেছেন। সেই বিরতি আর তখনকার কথাবার্তা নিয়ে আলোচনা আছে ৯৩:৩ থেকে ৯৩:৫-এর লেখায়। এ আয়াত সেই লোকদের কারও নাম নেয় না। জবাব দেয় আল্লাহ কে, সেই কথা দিয়ে। তাদের ওই কথা মক্কার এক বিশেষ সময়ের। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি এখানে নেই।"
+          },
+          {
+            "en": "The wait in this verse was for revelation, and it was the Prophet's ﷺ. So as-Sa'di's words are no promise about my own waiting, when it will end or what it is for. What reaches every reader is what the verse says of Allah: all that is ahead of me, behind me and between is His, and He does not forget. I can hold to that without inventing a reason for a delay. The next verse, 19:65, gives such patience its work: worship Him, and be steadfast in it.",
+            "bn": "এ আয়াতের অপেক্ষা ছিল ওহির জন্য, আর সে অপেক্ষা ছিল নবী ﷺ-এর। তাই সা'দীর কথাগুলো আমার নিজের অপেক্ষা নিয়ে কোনো প্রতিশ্রুতি নয়। তা কবে ফুরোবে বা কেন চলছে, এখানে তা বলা নেই। তবে আল্লাহ সম্পর্কে আয়াতটি যা বলে, তা প্রত্যেক পাঠকের জন্য: আমার সামনে, পেছনে আর মাঝে যা আছে সব তাঁর, আর তিনি ভোলেন না। দেরির মনগড়া কারণ না বানিয়েও আমি এই কথাটা ধরে থাকতে পারি। এমন সবরের কাজ কী, পরের আয়াত ১৯:৬৫ তা বলে দেয়: তাঁর ইবাদত করো, আর তাতে অবিচল থাকো।"
+          }
+        ]
+      }
+    ]
+  },
   "19:65": {
     "sections": [
       {
