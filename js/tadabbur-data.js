@@ -65309,6 +65309,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let what Allah left unnamed stay great and unnamed: say what you were told, admit what you do not know, and never fill the silence with a guess.",
     "lessonBn": "আল্লাহ যা নাম ধরে বলেননি, তাকে তেমনই বড় ও না-বলা থাকতে দিন। যা জানানো হয়েছে তা বলুন, যা জানেন না তা স্বীকার করুন, আর নীরবতার জায়গায় অনুমান বসাবেন না।"
+  },
+  "20:52": {
+    "reflectionEn": "Pharaoh asks about generations long dead, and Musa (AS) does not guess. The knowledge of them is with my Lord, he says, in a record; my Lord neither errs nor forgets. That record is no help to Allah's memory, for He needs none. I am the one who forgets. A verse explained to me, a promise made in passing, a debt, a good word of advice: I trust them all to my head, and many of them quietly leave. If the One who forgets nothing has told me of a record, why do I leave what matters to a memory I know is weak? Writing it down is a small way of admitting my limits, and of taking care of what I was given.",
+    "reflectionBn": "বহু আগে মরে যাওয়া প্রজন্মগুলোর কথা জিজ্ঞেস করে ফেরাউন। মূসা (আঃ) আন্দাজে কিছু বলেন না। তিনি বলেন, তাদের জ্ঞান আমার রবের কাছে এক কিতাবে আছে; আমার রব ভুল করেন না, ভুলেও যান না। সে কিতাব আল্লাহর স্মৃতির সহায়ক নয়, তাঁর তো কোনো সহায়তাই লাগে না। ভুলে যাই আমি। কারও বুঝিয়ে দেওয়া একটা আয়াত, কথার ফাঁকে দেওয়া ওয়াদা, একটা ঋণ, একটা ভালো উপদেশ, সবই আমি মাথায় রেখে দিই, আর তার অনেকগুলোই চুপচাপ হারিয়ে যায়। যিনি কিছুই ভোলেন না, তিনিই আমাকে এক কিতাবের কথা জানিয়েছেন। তাহলে নিজের দুর্বল স্মৃতির ভরসায় জরুরি জিনিস ফেলে রাখি কেন? লিখে রাখা মানে নিজের সীমাটা মেনে নেওয়া, আর যা পেয়েছি তার যত্ন নেওয়া।",
+    "pointsEn": [
+      "What did I learn about my religion this month that I can no longer recall, and where could I have written it?",
+      "Which debt or promise of mine exists only in my memory, and who would be wronged if I forgot it?",
+      "Do I treat what I have saved or noted as if I already knew it and lived by it?",
+      "Whom do I ask to check what I have written or understood, so that my mistake does not travel on to others?",
+      "When I am asked about something I do not know, can I say so as calmly as Musa (AS) did?"
+    ],
+    "pointsBn": [
+      "এ মাসে দ্বীনের কোন কথাটা শিখেছিলাম, যা এখন আর মনে নেই? কোথায় তা লিখে রাখতে পারতাম?",
+      "আমার কোন ঋণ বা ওয়াদা কেবল আমার মাথায় আছে? আমি ভুলে গেলে কার হক নষ্ট হবে?",
+      "যা জমিয়ে রেখেছি বা টুকে রেখেছি, তা কি আমি জানা আর আমল করা হয়ে গেছে বলে ধরে নিই?",
+      "আমার লেখা বা বোঝা ঠিক আছে কি না, তা কাকে দিয়ে যাচাই করাই, যাতে আমার ভুল অন্যের কাছে না পৌঁছায়?",
+      "যা জানি না তা নিয়ে কেউ প্রশ্ন করলে আমি কি মূসা (আঃ)-এর মতো শান্তভাবে বলতে পারি যে জানি না?"
+    ],
+    "lessonEn": "Allah forgets nothing, but we do. Write down the knowledge, promises and debts entrusted to you, then go back to the page, have it checked, and act on it.",
+    "lessonBn": "আল্লাহ কিছুই ভোলেন না, কিন্তু আমরা ভুলি। যে জ্ঞান, ওয়াদা আর ঋণ আপনার কাছে আমানত, তা লিখে রাখুন। তারপর সে লেখায় ফিরে আসুন, যাচাই করিয়ে নিন, আর সেই অনুযায়ী আমল করুন।"
   }
 };
 

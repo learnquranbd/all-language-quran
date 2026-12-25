@@ -3399,6 +3399,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "20:52": {
+    "sections": [
+      {
+        "h": {
+          "en": "Eleven Words for Pharaoh",
+          "bn": "ফেরাউনকে এগারো শব্দের জবাব"
+        },
+        "p": [
+          {
+            "en": "Qala 'ilmuha 'inda rabbi fi kitab, la yadillu rabbi wa la yansa: he said, the knowledge of them is with my Lord in a record; my Lord neither errs nor forgets. The verse is eleven words long, and it carries the answer to Pharaoh's question about the former generations (20:51). The Muyassar opens the answer with a correction: what you have asked about is not what we are dealing with; the knowledge of what those generations did is with my Lord in the Preserved Tablet, and I have no knowledge of it. As-Sa'di says Allah has counted their deeds, good and evil, and written them in a book.",
+            "bn": "কালা ইলমুহা ইনদা রব্বী ফী কিতাব, লা ইয়াদিল্লু রব্বী ওয়ালা ইয়ানসা: তিনি বললেন, তাদের জ্ঞান আমার রবের কাছে এক কিতাবে আছে; আমার রব ভুল করেন না, ভুলেও যান না। আয়াতটি ১১ শব্দের, আর এতেই আছে আগের যুগের লোকদের নিয়ে ফেরাউনের প্রশ্নের (২০:৫১) জবাব। মুয়াসসার জবাবটা শুরু করে প্রসঙ্গ শুধরে দিয়ে: তুমি যা জিজ্ঞেস করলে, আমাদের কথা তা নিয়ে নয়। ওই প্রজন্মগুলো কী করেছে, তার জ্ঞান আমার রবের কাছে লাওহে মাহফুযে, আর সে বিষয়ে আমার কোনো জ্ঞান নেই। সা'দী বলেন, আল্লাহ তাদের ভালো-মন্দ সব আমল গুনে রেখেছেন, আর এক কিতাবে তা লিখে রেখেছেন।"
+          },
+          {
+            "en": "The reflection on 20:51 follows both clauses through the commentators, so two additions are enough here. On 'does not err', Ma'arif al-Qur'an says it cannot be that Allah wills one thing and something different happens. And the fifth reading al-Qurtubi lists makes both verbs describe the record itself: it is not lost to Allah, and it does not forget Him. He points out what follows for the reciter. On that reading the speech runs on, and one does not stop at the word kitab; on the first reading he lists, the sentence was already complete at that word.",
+            "bn": "দুটি বাক্যাংশ নিয়ে তাফসীরকারদের কথা ২০:৫১ আয়াতের আলোচনায় বিস্তারিত এসেছে। তাই এখানে শুধু দুটি কথা যোগ করাই যথেষ্ট। 'ভুল করেন না' প্রসঙ্গে মাআরিফুল কুরআন বলে, আল্লাহ এক রকম চাইলেন আর ঘটল অন্য রকম, এমন হতেই পারে না। আর কুরতুবীর তালিকার পঞ্চম মতে দুটি ক্রিয়াই কিতাবের বিশেষণ: সে কিতাব আল্লাহর কাছ থেকে হারায় না, তাঁকে ভোলেও না। তিলাওয়াতে এর কী প্রভাব পড়ে, কুরতুবী তা-ও ধরিয়ে দেন। এ মতে কথাটা একটানা চলে, তাই 'কিতাব' শব্দে থামা হয় না। তালিকার প্রথম মতে কিন্তু বাক্য ওই শব্দেই পূর্ণ হয়ে যায়।"
+          },
+          {
+            "en": "What became of those people stays where Musa (AS) left it. The verse describes what it describes: a prophet's answer to one ruler about nations long gone. It licenses nothing against any living person or community, and it gives no one leave to pass sentence on another's forefathers. With that said plainly, this reflection turns to a single word of the verse, kitab, a record, and to the use al-Qurtubi makes of it before he explains anything else.",
+            "bn": "সেই মানুষগুলোর কী হয়েছে, মূসা (আঃ) তা যেখানে রেখে গেছেন সেখানেই থাকুক। আয়াত যা বলছে, তা-ই বলছে: বহু আগে গত হওয়া জাতিগুলো নিয়ে এক শাসককে দেওয়া একজন নবীর জবাব। কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এটি কিছুর অনুমতি দেয় না। অন্যের পূর্বপুরুষের উপর রায় দেওয়ার অধিকারও কাউকে দেয় না। কথাটা পরিষ্কার রেখে এই আলোচনা যাচ্ছে আয়াতের একটি শব্দের দিকে: কিতাব। কুরতুবী আর কিছু ব্যাখ্যা করার আগেই এ শব্দ থেকে একটা কাজের কথা তুলে আনেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lest What Is Known Be Lost",
+          "bn": "জানা জিনিস যেন হারিয়ে না যায়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi's first remark on this verse is not about Pharaoh at all. This verse, he says, and others like it before and after, point to recording the branches of knowledge and writing them down so that they are not forgotten. His reason is plain experience. Memory is open to harm, to error and forgetting, and a person may not hold on to what he hears, so he ties it down in writing lest it leave him.",
+            "bn": "এ আয়াতে কুরতুবীর প্রথম মন্তব্য ফেরাউনকে নিয়েই নয়। তিনি বলেন, এ আয়াত আর এর আগে-পরের এ ধরনের আয়াতগুলো নানা শাখার জ্ঞান লিপিবদ্ধ করার দিকে ইঙ্গিত করে, যাতে তা ভুলে যাওয়া না হয়। কারণটা সবার চেনা অভিজ্ঞতা। মুখস্থ বিদ্যায় বিপদ এসে পড়ে, ভুল হয়, বিস্মৃতি আসে। মানুষ যা শোনে, অনেক সময় তা মনে রাখতে পারে না। তাই হাতছাড়া হওয়ার আগেই সে তা লিখে বেঁধে রাখে।"
+          },
+          {
+            "en": "The step from Allah's record to our notebooks needs care. The writing with Allah is no help to His memory; this very verse says that He does not forget. The lesson runs the other way. He forgets nothing, and still He has told us of a record; we forget a great deal, and have far more need of written records. Qatada answered from this same verse when he was asked whether what was heard from him might be written down; the reflection on 20:51 gives his reply.",
+            "bn": "আল্লাহর কিতাব থেকে আমাদের খাতায় আসতে একটু সাবধান হওয়া দরকার। আল্লাহর কাছে যে লেখা, তা তাঁর স্মৃতির সহায়ক নয়। এ আয়াতই তো বলছে, তিনি ভোলেন না। শিক্ষাটা আসে উল্টো দিক থেকে। তিনি কিছুই ভোলেন না, তবু আমাদের এক কিতাবের কথা জানিয়েছেন। আর আমরা কত কিছু ভুলি, লিখে রাখার প্রয়োজন তো আমাদেরই অনেক বেশি। কাতাদাকে যখন জিজ্ঞেস করা হয়েছিল, তাঁর কাছে শোনা কথা লিখে রাখা যাবে কি না, তখন তিনি জবাব দিয়েছিলেন এ আয়াত দিয়েই। তাঁর জবাবটি আছে ২০:৫১ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Other Verses Called as Witnesses",
+          "bn": "সাক্ষী হিসেবে আরও কিছু আয়াত"
+        },
+        "p": [
+          {
+            "en": "Further on, al-Qurtubi lines up verses in which writing appears. Allah wrote for Musa (AS) on the tablets something of everything (7:145). He wrote in the Zabur, after the Reminder, that His righteous servants would inherit the earth (21:105). Musa (AS) prayed that good be written for him and his people in this world (7:156). Everything people have done is in written records, and every small and great thing is set down (54:52 and 54:53). Then he quotes this verse, 20:52, and says there are others besides.",
+            "bn": "আরও এগিয়ে কুরতুবী এমন কিছু আয়াত পাশাপাশি সাজান, যেখানে লেখার কথা আছে। মূসা (আঃ)-এর জন্য আল্লাহ ফলকে সব বিষয়ের কিছু না কিছু লিখে দিয়েছিলেন (৭:১৪৫)। যিকরের পরে যাবূরে তিনি লিখে দিয়েছেন, তাঁর নেক বান্দারা যমীনের উত্তরাধিকারী হবে (২১:১০৫)। মূসা (আঃ) দোয়া করেছিলেন, এ দুনিয়ায় তাঁর ও তাঁর কওমের জন্য যেন কল্যাণ লেখা হয় (৭:১৫৬)। মানুষ যা কিছু করেছে সবই আমলনামায় আছে, ছোট-বড় সবই লিপিবদ্ধ (৫৪:৫২ ও ৫৪:৫৩)। সবশেষে তিনি এই ২০:৫২ আয়াতটি আনেন, আর বলেন, এমন আয়াত আরও আছে।"
+          },
+          {
+            "en": "Three of these five passages come from the life of one prophet. Musa (AS) was given a writing, asked for a writing, and, when Pharaoh pressed him about the dead, pointed to a writing. That is our observation about the list, not a claim al-Qurtubi makes. His own point is broader. The verses and the hadith, he says, both come in favour of writing, and on the whole writing is the better course.",
+            "bn": "এই পাঁচ জায়গার তিনটিই একজন নবীর জীবন থেকে। মূসা (আঃ) একটি লেখা পেয়েছিলেন, একটি লেখা চেয়েছিলেন, আর ফেরাউন যখন মৃতদের নিয়ে চেপে ধরল, তখন একটি লেখার দিকেই ইঙ্গিত করেছিলেন। এটা তালিকাটা দেখে আমাদের পর্যবেক্ষণ, কুরতুবীর দাবি নয়। তাঁর নিজের কথা আরও ব্যাপক। তিনি বলেন, আয়াত আর হাদীস দুটোই লেখার পক্ষে এসেছে, আর মোটের উপর লিখে রাখাই উত্তম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Man From Yemen Asks",
+          "bn": "ইয়েমেনের এক লোকের আবদার"
+        },
+        "p": [
+          {
+            "en": "One hadith he cites is in Muslim's Sahih (1355), from Abu Hurayra (RA). After Makkah was opened to him, the Messenger of Allah ﷺ stood before the people and spoke of the city's sanctity: its game, its thorns, its lost property, and the rights of a slain person's family. A man of Yemen called Abu Shah stood up and asked that it be written down for him, and the Messenger of Allah ﷺ told them to write it for Abu Shah. Asked what the man wanted written, al-Awza'i, one of the narrators, said: this sermon, which he had heard from the Messenger of Allah ﷺ.",
+            "bn": "তাঁর আনা একটি হাদীস আছে ইমাম মুসলিমের সহীহ গ্রন্থে (১৩৫৫), আবু হুরায়রা (রাঃ) থেকে। মক্কা বিজয়ের পর আল্লাহর রসূল ﷺ মানুষের সামনে দাঁড়িয়ে শহরটির পবিত্রতার কথা বললেন: সেখানকার শিকার, কাঁটাগাছ, পড়ে থাকা জিনিস, আর নিহতের পরিবারের হক নিয়ে। তখন আবু শাহ নামে ইয়েমেনের এক লোক দাঁড়িয়ে আবদার করলেন, কথাগুলো যেন তাঁর জন্য লিখে দেওয়া হয়। আল্লাহর রসূল ﷺ আবু শাহের জন্য তা লিখে দিতে বললেন। লোকটি কী লিখিয়ে নিতে চেয়েছিলেন? বর্ণনাকারীদের একজন, আওযায়ী জানান: এই ভাষণটিই, যা তিনি আল্লাহর রসূল ﷺ-এর কাছে শুনেছিলেন।"
+          },
+          {
+            "en": "Al-Qurtubi reads this as the Prophet's ﷺ own command to write. In Muslim's text nobody asks Abu Shah why he needs it in writing; he asks, and the order is given. The hadith is a general one, not attached to this verse; it is brought for the writing alone. He cites two more narrations on the subject, and they are only named here: one about a man of the Ansar who found it hard to retain what he heard, whose chain at-Tirmidhi (2666) himself calls not firm, and one through 'Amr ibn Shu'ayb, for which al-Qurtubi names no collector.",
+            "bn": "কুরতুবী এটিকে পড়েন লেখার পক্ষে নবী ﷺ-এর নিজের নির্দেশ হিসেবে। মুসলিমের বর্ণনায় কেউ আবু শাহকে জিজ্ঞেস করে না, লেখাটা তাঁর কেন দরকার। তিনি চাইলেন, আর লিখে দেওয়ার নির্দেশ এল। হাদীসটি সাধারণ, এ আয়াতের সঙ্গে যুক্ত নয়; এখানে এটি এসেছে শুধু লেখার প্রসঙ্গে। একই বিষয়ে তিনি আরও দুটি বর্ণনা আনেন, এখানে সেগুলোর কেবল উল্লেখ থাকল। একটি এক আনসারীকে নিয়ে, শোনা কথা মনে রাখা যাঁর জন্য কঠিন ছিল। তিরমিযী (২৬৬৬) নিজেই বলেছেন, এর সনদ তেমন মজবুত নয়। অন্যটি আমর ইবন শুআইবের সূত্রে, যার কোনো সংকলকের নাম কুরতুবী দেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Those Who Kept the Pen",
+          "bn": "যাঁরা কলম হাতে রাখলেন"
+        },
+        "p": [
+          {
+            "en": "Most of the Companions and the Successors, al-Qurtubi says, held that knowledge may be written down and recorded. He names 'Umar, 'Ali, Jabir and Anas (RA), then great Successors after them, al-Hasan, 'Ata', Tawus and 'Urwa ibn az-Zubayr, then people of knowledge who came later. He also passes on a strong word from Mu'awiya ibn Qurra in favour of writing knowledge down. 'Abdullah ibn 'Amr (RA), who wrote what he heard from the Prophet ﷺ, is met in the reflection on 96:4.",
+            "bn": "কুরতুবী বলেন, অধিকাংশ সাহাবী ও তাবেয়ীর মতে জ্ঞান লেখা ও লিপিবদ্ধ করা জায়েয। তিনি নাম নেন উমর, আলী, জাবির ও আনাস (রাঃ)-এর। এরপর আসেন বড় তাবেয়ীরা: হাসান, আতা, তাউস ও উরওয়া ইবনুয যুবাইর, তারপর পরবর্তী আলেমগণ। জ্ঞান লিখে রাখার পক্ষে মুআবিয়া ইবন কুররার একটি জোরালো কথাও তিনি আনেন। আবদুল্লাহ ইবন আমর (রাঃ) নবী ﷺ-এর কাছে শোনা কথা লিখে রাখতেন; তাঁর প্রসঙ্গ আছে ৯৬:৪ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Some joined the two habits. Al-A'mash, 'Abdullah ibn Idris, Hushaym and others used to memorise first and then write what they had memorised. Al-Qurtubi calls this a precaution for the sake of memory. The order is worth noticing. For these men the page did not replace the labour of learning by heart. It stood guard behind it, so that when the mind slipped, what the hand had written could correct it.",
+            "bn": "কেউ কেউ দুই অভ্যাসকে একসঙ্গে ধরে রেখেছিলেন। আ'মাশ, আবদুল্লাহ ইবন ইদরীস, হুশাইম ও আরও কয়েকজন আগে মুখস্থ করতেন, তারপর মুখস্থ করা কথাটাই লিখে রাখতেন। কুরতুবী একে বলেন মুখস্থের জন্য সাবধানতা। ক্রমটা খেয়াল করার মতো। তাঁদের কাছে কাগজ মুখস্থ করার পরিশ্রমের বিকল্প ছিল না। কাগজ ছিল পেছনের পাহারাদার। মনের ভুল হলে হাতের লেখা তা শুধরে দিতে পারত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Those Who Wiped It Away",
+          "bn": "যাঁরা লিখেও মুছে ফেলতেন"
+        },
+        "p": [
+          {
+            "en": "Others held that knowledge should not be written down, and al-Qurtubi lets them speak. Abu Nadra relates that Abu Sa'id (RA) was asked: shall we write down this hadith of yours? He asked in return why they would make it a Qur'an, and told them to memorise as his own generation had memorised. Among those who did not write, al-Qurtubi names ash-Sha'bi, Yunus ibn 'Ubayd, Khalid al-Hadhdha', Ibn 'Awn and az-Zuhri.",
+            "bn": "অন্যদের মত ছিল, জ্ঞান লিখে রাখা উচিত নয়। কুরতুবী তাঁদের কথাও তুলে ধরেন। আবু নাদরা বর্ণনা করেন, আবু সাঈদ (রাঃ)-কে জিজ্ঞেস করা হয়েছিল, আপনাদের এ হাদীস কি আমরা লিখে রাখব? তিনি উল্টো জানতে চাইলেন, তোমরা একে কুরআন বানাবে কেন? তারপর বললেন, আমরা যেভাবে মুখস্থ করেছি, তোমরাও সেভাবে মুখস্থ করো। যাঁরা লিখতেন না, তাঁদের মধ্যে কুরতুবী নাম নেন শা'বী, ইউনুস ইবন উবাইদ, খালিদ আল-হাযযা, ইবন আওন ও যুহরীর।"
+          },
+          {
+            "en": "Some of them wrote and then erased. Muhammad ibn Sirin and 'Asim ibn Damra would write, and once they had memorised, wipe it out. Khalid said he had never written anything except one hadith, and when he had memorised it he erased it; Hisham ibn Hassan says the same about a single hadith of his own. The page served them like scaffolding, taken down once the building stood. What they kept, they kept by heart.",
+            "bn": "কেউ আবার লিখতেন, তারপর মুছে ফেলতেন। মুহাম্মাদ ইবন সীরীন ও আসিম ইবন দামরা লিখতেন, মুখস্থ হয়ে গেলে মুছে দিতেন। খালিদ বলেন, তিনি জীবনে একটিমাত্র হাদীস লিখেছিলেন, আর মুখস্থ হওয়ার পর সেটাও মুছে ফেলেছিলেন। হিশাম ইবন হাসসানও নিজের একটি হাদীসের বেলায় একই কথা বলেন। তাঁদের কাছে কাগজ ছিল ভারার মতো, দালান দাঁড়িয়ে গেলে যা খুলে ফেলা হয়। যা রাখার, তা তাঁরা রাখতেন মনে।"
+          },
+          {
+            "en": "Al-Qurtubi explains their reluctance without faulting them. Those of the first generations who disliked writing, he says, did so because the time was near and the chains were short: they did not want the writer to lean on the page and neglect the knowledge, or to lose the desire to memorise it and act on it. The danger they saw has not gone away. What is saved is easily mistaken for what is known, and what is known for what is done.",
+            "bn": "তাঁদের এই অনীহার কারণ কুরতুবী ব্যাখ্যা করেন, দোষ ধরেন না। তিনি বলেন, প্রথম যুগের যাঁরা লেখা অপছন্দ করতেন, তাঁদের সময়টা ছিল কাছের, সনদও ছিল ছোট। তাঁরা চাননি লেখক কাগজের ভরসায় জ্ঞানকে অবহেলা করুক, কিংবা তা মুখস্থ করা আর আমল করার আগ্রহ হারাক। সে ভয় আজও কাটেনি। যা জমা আছে তাকেই আমরা জানা বলে ধরে নিই, আর যা জানা আছে তাকেই ধরে নিই আমল বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Prohibition and Its Answer",
+          "bn": "এক নিষেধ আর তার জবাব"
+        },
+        "p": [
+          {
+            "en": "Those who held back also have a hadith. Muslim records (3004) from Abu Sa'id al-Khudri (RA) that the Messenger of Allah ﷺ said: 'Do not write down from me, and whoever has written down from me anything other than the Qur'an, let him erase it. Narrate from me, and there is no harm in it. And whoever lies about me, Hammam said: I think he said deliberately, let him take his seat in the Fire' (our translation). Hammam is one of its narrators, marking a word he was not sure of.",
+            "bn": "যাঁরা বিরত ছিলেন, তাঁদের পক্ষেও হাদীস আছে। ইমাম মুসলিম (৩০০৪) আবু সাঈদ খুদরী (রাঃ) থেকে এনেছেন, আল্লাহর রসূল ﷺ বলেছেন: 'আমার কাছ থেকে লিখে নিয়ো না। আমার কাছ থেকে কুরআন ছাড়া অন্য কিছু যে লিখেছে, সে যেন তা মুছে ফেলে। আমার কাছ থেকে বর্ণনা করো, তাতে দোষ নেই। আর যে আমার নামে মিথ্যা বলে, হাম্মাম বলেন: আমার মনে হয় তিনি বলেছেন ইচ্ছাকৃতভাবে, সে যেন জাহান্নামে নিজের ঠিকানা বানিয়ে নেয়' (আমাদের অনুবাদ)। হাম্মাম এ হাদীসের একজন বর্ণনাকারী। যে শব্দে তিনি নিশ্চিত ছিলেন না, সেটা তিনি আলাদা করে জানিয়ে দিয়েছেন।"
+          },
+          {
+            "en": "Al-Qurtubi expects someone to argue from this hadith and gives two answers. It came early, and was abrogated by the Prophet's ﷺ command to write and his permission to Abu Shah and others. And its purpose was to keep the Qur'an from being mixed with what is not part of it. Of another report from Abu Sa'id (RA) on the same subject he speaks with a condition: if it is soundly preserved, it belongs before the Hijra, when people might have been drawn away from the Qur'an. These answers are his. The hadith itself, like Abu Shah's, is general and not attached to this verse.",
+            "bn": "কেউ এ হাদীস দিয়ে আপত্তি তুলতে পারে, কুরতুবী তা আগেই ধরে নেন এবং দুটি জবাব দেন। এক, এটি ছিল আগের কথা। পরে নবী ﷺ লেখার নির্দেশ দিয়েছেন, আবু শাহ ও অন্যদের অনুমতি দিয়েছেন, তাতে এটি মানসূখ হয়ে গেছে। দুই, উদ্দেশ্য ছিল, কুরআন নয় এমন কিছু যেন কুরআনের সঙ্গে মিশে না যায়। একই বিষয়ে আবু সাঈদ (রাঃ)-এর আরেকটি বর্ণনা নিয়ে তিনি শর্ত রেখে কথা বলেন: সেটি যদি সংরক্ষিত হয়ে থাকে, তবে তা হিজরতের আগের, যখন মানুষ কুরআন ছেড়ে তাতে ব্যস্ত হয়ে পড়ার ভয় ছিল। জবাবগুলো কুরতুবীর নিজের। আর হাদীসটিও আবু শাহের হাদীসের মতো সাধারণ, এ আয়াতের সঙ্গে যুক্ত নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Chains Grew Long",
+          "bn": "সনদ যখন দীর্ঘ হলো"
+        },
+        "p": [
+          {
+            "en": "Then he describes a later age. The time has grown distant, the chains are no longer short, the routes differ, the transmitters resemble one another, forgetting stands in the way, and mistakes cannot be ruled out. In such a time, he says, tying knowledge down in writing is better and more satisfying, and the evidence for its being required is stronger. The early caution and the later practice can be seen to serve one purpose: that what was received should reach the next person whole.",
+            "bn": "এরপর তিনি পরের যুগের কথা বলেন। সময় দূরে সরে গেছে, সনদ আর ছোট নেই, বর্ণনার পথ নানা রকম, বর্ণনাকারীদের একজনকে আরেকজনের মতো লাগে। বিস্মৃতি পথ আটকে দাঁড়ায়, ভ্রম থেকেও নিরাপদ থাকা যায় না। এমন সময়ে, তিনি বলেন, জ্ঞানকে লেখায় বেঁধে রাখাই উত্তম ও বেশি তৃপ্তিদায়ক, আর তা আবশ্যক হওয়ার দলিলও বেশি শক্তিশালী। আগের যুগের সাবধানতা আর পরের যুগের লেখা, দুটোর লক্ষ্য একই বলে দেখা যায়: যা পাওয়া গেছে, তা যেন পরের মানুষটির কাছে অক্ষত পৌঁছায়।"
+          },
+          {
+            "en": "He does not say that ink is enough. Knowledge, in his words, is made firm only by writing, and then by comparing, studying together, returning to it, keeping it in memory, reviewing it with others, asking, examining those who pass it on, and being able to trust what they passed on. Writing comes first in that list, and most of what follows is done by people with each other. A page nobody checks can keep a mistake as faithfully as it keeps the truth.",
+            "bn": "কালিই যথেষ্ট, এমন কথা তিনি বলেন না। তাঁর কথায়, জ্ঞান মজবুত হয় কেবল লেখায়, আর তারপর মিলিয়ে দেখায়, একসঙ্গে পড়ায়, বারবার ফিরে আসায়, মুখস্থ রাখায়, পরস্পর আলোচনায়, জিজ্ঞাসায়, বর্ণনাকারীদের যাচাই করায় আর তাঁদের বর্ণনায় আস্থা পাওয়ায়। তালিকায় লেখা আসে সবার আগে, কিন্তু তার পরের বেশির ভাগ কাজ মানুষকে মানুষের সঙ্গে মিলেই করতে হয়। যে কাগজ কেউ যাচাই করে না, সে সত্যকে যেমন ধরে রাখে, ভুলকেও ঠিক তেমনি ধরে রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ink Worn Without Shame",
+          "bn": "জামায় কালির দাগ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi then passes on a small scene. 'Abdullah, the son of Ahmad ibn Hanbal, relates from his father: ash-Shafi'i saw me in his gathering with ink on my shirt, and I was hiding it. Why do you hide it and cover it? he said. Ink on a garment is part of honour (muruwwa), for to the eye it looks black, and to the inner sight it is white. Al-Qurtubi also carries practical advice from Abu Bakr al-Khatib: write hadith in black ink, since black is the strongest of colours and ink the most lasting through the ages.",
+            "bn": "এরপর কুরতুবী ছোট্ট একটা দৃশ্য আনেন। আহমাদ ইবন হাম্বলের ছেলে আবদুল্লাহ তাঁর বাবার কথা বর্ণনা করেন: শাফেয়ী তাঁর মজলিসে আমাকে দেখলেন, আমার জামায় কালি লেগে আছে আর আমি তা লুকাচ্ছি। তিনি বললেন, লুকাচ্ছ কেন, ঢাকছ কেন? কাপড়ে কালির দাগ তো মর্যাদার অংশ। চোখে তা কালো দেখায়, কিন্তু অন্তর্দৃষ্টিতে তা সাদা। আবু বকর আল-খতীবের একটি কাজের পরামর্শও কুরতুবী আনেন: হাদীস লেখা উচিত কালো কালিতে। কারণ কালো সবচেয়ে গাঢ় রং, আর কালি যুগের পর যুগ সবচেয়ে বেশি টিকে থাকে।"
+          },
+          {
+            "en": "Today the stain might be a note on a phone or two lines in the margin of a book, and the question is the same. What has been entrusted to me that I am leaving to a memory I know is weak? It may be the meaning of a verse someone explained, a teacher's correction, a debt, a promise, a parent's good advice. I can write it, or ask someone to, as Abu Shah did, check it with someone who knows, and act on it. Above all our pages is a record I did not write and cannot edit, with the One who neither errs nor forgets.",
+            "bn": "আজ সে দাগ হতে পারে ফোনের একটা নোট, কিংবা বইয়ের মার্জিনে লেখা দুটি লাইন। প্রশ্নটা তবু একই। আমার কাছে কী আমানত আছে, যা আমি নিজের দুর্বল স্মৃতির ভরসায় ফেলে রেখেছি? হতে পারে কারও বুঝিয়ে দেওয়া একটি আয়াতের অর্থ, শিক্ষকের ধরিয়ে দেওয়া একটা ভুল, একটা ঋণ, একটা ওয়াদা, মা-বাবার কোনো ভালো উপদেশ। আমি তা লিখে রাখতে পারি, কিংবা আবু শাহের মতো কাউকে লিখে দিতে বলতে পারি, জানেন এমন কাউকে দিয়ে যাচাই করাতে পারি, তারপর আমল করতে পারি। আর আমাদের সব কাগজের উপরে আছে এমন এক কিতাব, যা আমি লিখিনি, বদলাতেও পারব না। তা আছে তাঁর কাছে, যিনি ভুল করেন না, ভোলেনও না।"
+          }
+        ]
+      }
+    ]
+  },
   "20:53": {
     "sections": [
       {
