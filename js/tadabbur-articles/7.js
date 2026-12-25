@@ -14807,6 +14807,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:165": {
+    "sections": [
+      {
+        "h": {
+          "en": "What the Exchange Came To",
+          "bn": "সেই কথাবার্তার পরিণতি"
+        },
+        "p": [
+          {
+            "en": "The reflection on 7:163 tells of the town by the sea, its fish and the trick its people used on the Sabbath. In 7:164 an exchange is overheard. Some ask the warners why they advise a people whom Allah is about to destroy or punish severely, and the warners answer: to be absolved before your Lord, and perhaps they may fear Him. Our verse says how it ended. The reminder was forgotten, those who had forbidden evil were saved, and those who wronged were seized.",
+            "bn": "সাগরতীরের সেই জনপদ, তার মাছ আর শনিবার নিয়ে লোকদের কৌশলের কথা আছে ৭:১৬৩ আয়াতের আলোচনায়। ৭:১৬৪ আয়াতে শোনা যায় এক কথাবার্তা। কিছু লোক উপদেশদাতাদের জিজ্ঞেস করে, যাদের আল্লাহ ধ্বংস করবেন বা কঠিন শাস্তি দেবেন, তাদের উপদেশ দিচ্ছেন কেন? তাঁরা জবাব দেন, আপনাদের রবের কাছে দায়মুক্ত হওয়ার জন্য, আর হয়তো তারা তাঁকে ভয় করবে। শেষে কী হলো, তা বলে আমাদের আয়াত। উপদেশ ভুলে যাওয়া হলো, যারা মন্দ কাজে বাধা দিত তারা রক্ষা পেল, আর যারা জুলুম করেছিল তারা ধরা পড়ল।"
+          },
+          {
+            "en": "So the verse names two groups and two ends, and those who had asked the question appear in neither. The commentators noticed. Ibn 'Abbas (RA) is reported to have wept over it, and much of what Ibn Kathir and al-Baghawi write here concerns those missing people. The next verse, 7:166, carries the sentence passed on the wrongdoers and has its own reflection. Here we stay with the words of 7:165: what was forgotten, who was saved, what seized the others, and who is left unmentioned.",
+            "bn": "আয়াতে তাহলে দুটি দল আর দুটি পরিণতি। প্রশ্নটা যারা করেছিল, তারা এর কোনোটিতেই নেই। ব্যাপারটা মুফাসসিরদের চোখ এড়ায়নি। বর্ণনায় আছে, এ নিয়ে ইবন আব্বাস (রাঃ) কেঁদেছিলেন। ইবন কাসীর আর বাগাভী এখানে যা লিখেছেন, তার অনেকখানি ওই অনুল্লেখিত লোকদের নিয়েই। জালিমদের উপর যে ফয়সালা নেমেছিল, তা আছে পরের আয়াত ৭:১৬৬-তে, তার আলোচনাও আলাদা। এ আলোচনা থাকছে ৭:১৬৫ আয়াতের নিজের কথাগুলো নিয়ে: কী ভুলে যাওয়া হলো, কারা রক্ষা পেল, অন্যদের কীসে ধরল, আর কাদের কথা বলা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Forgetting by Choice",
+          "bn": "জেনেশুনে ভুলে যাওয়া"
+        },
+        "p": [
+          {
+            "en": "Fa-lamma nasu ma dhukkiru bihi: and when they forgot that by which they had been reminded. Al-Qurtubi says that nisyan is used of the absent-minded and also of whoever leaves a thing deliberately, and that here it means they left it on purpose. He sets beside it they have forgotten Allah, so He has forgotten them, in 9:67. Al-Baghawi and as-Sa'di also read the verb as leaving: they abandoned what they had been admonished with. As-Sa'di adds that they carried on in their error and their aggression.",
+            "bn": "ফালাম্মা নাসূ মা যুক্কিরূ বিহী: তাদের যে উপদেশ দেওয়া হয়েছিল, যখন তারা তা ভুলে গেল। কুরতুবী বলেন, নিসইয়ান শব্দটা অন্যমনস্ক মানুষের বেলায় চলে, আবার যে ইচ্ছে করে কিছু ছেড়ে দেয় তার বেলায়ও চলে। এখানে অর্থ, তারা জেনেশুনেই তা ছেড়ে দিয়েছিল। পাশে তিনি রাখেন ৯:৬৭ আয়াতের কথা: তারা আল্লাহকে ভুলে গেছে, তাই তিনিও তাদের ভুলে গেছেন। বাগাভী আর সা'দীও ক্রিয়াটির অর্থ করেন ছেড়ে দেওয়া। যে উপদেশ তারা পেয়েছিল, তা তারা ত্যাগ করেছিল। সা'দী যোগ করেন, নিজেদের ভ্রষ্টতা আর সীমালঙ্ঘনেই তারা চলতে থাকল।"
+          },
+          {
+            "en": "At-Tabari spells out what was left: Allah's command not to transgress on the Sabbath, and the warning of His punishment that the admonishing group had given them. Ibn Kathir puts it as a refusal, saying that those doing the wrong would not accept the advice. Ibn Jurayj, in at-Tabari, says that what they forgot was the believers' admonition to them. None of them describes a memory that failed. The same verb returns in 38:26, in a warning about the Day of Account, and that verse has its own reflection.",
+            "bn": "কী ছেড়ে দেওয়া হয়েছিল, তাবারী তা খুলে বলেন। শনিবারে সীমা না ছাড়ানোর যে হুকুম আল্লাহ দিয়েছিলেন, আর উপদেশদাতা দলটি আল্লাহর শাস্তির যে ভয় দেখিয়েছিল, দুটোই। ইবন কাসীর একে বলেন প্রত্যাখ্যান: অন্যায়কারীরা নসিহত মানতে রাজি হলো না। তাবারীতে ইবন জুরাইজের কথা, তারা ভুলেছিল মুমিনদের দেওয়া উপদেশ। স্মৃতি কাজ করেনি, এমন কথা তাঁদের কেউ বলেননি। একই ক্রিয়া ফিরে আসে ৩৮:২৬ আয়াতে, হিসাবের দিন নিয়ে এক সতর্কবাণীর ভেতর। সে আয়াতের আলোচনা আলাদা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Saved for Having Forbidden",
+          "bn": "বাধা দিয়ে যারা রক্ষা পেল"
+        },
+        "p": [
+          {
+            "en": "Anjayna alladhina yanhawna 'ani s-su': We saved those who had forbidden evil. The verse does not say which evil, and 'Ikrimah relates that Ibn 'Abbas (RA) said of these words: would that I knew what the evil was that they forbade. At-Tabari answers from the passage: it is disobeying Allah and treating as lawful what He had made sacred, and those who were seized had made lawful the fishing and eating Allah had forbidden them on the Sabbath. Al-Muyassar says simply that Allah saved those who forbade disobedience to Him.",
+            "bn": "আনজাইনাল্লাযীনা ইয়ানহাওনা আনিস-সূ: যারা মন্দ কাজে নিষেধ করত, তাদের আমি রক্ষা করলাম। কোন মন্দ কাজ, আয়াত তা বলেনি। ইকরিমা বর্ণনা করেন, এ কথা নিয়ে ইবন আব্বাস (রাঃ) বলেছিলেন, হায়, যদি জানতাম কোন মন্দ কাজে তারা নিষেধ করেছিল! তাবারী জবাব দেন আয়াতের প্রসঙ্গ থেকে। মন্দ কাজ মানে আল্লাহর নাফরমানি, তিনি যা হারাম করেছেন তাকে হালাল বানানো। শনিবারে যে মাছ ধরা আর খাওয়া আল্লাহ তাদের জন্য হারাম করেছিলেন, ধরা পড়া লোকগুলো তা হালাল করে নিয়েছিল। মুয়াসসার সোজা কথায় বলে, আল্লাহর নাফরমানি করতে যারা নিষেধ করত, তিনি তাদের বাঁচিয়ে দিলেন।"
+          },
+          {
+            "en": "As-Sa'di draws a rule from the clause. This is Allah's way with His servants, he says: when punishment comes down, those who enjoined what is right and forbade what is wrong are saved from it. Notice what the rescue rests on. The verse does not say the warning worked. In 7:164 the warners hoped that it might, and here the people they warned have put the reminder behind them. By every visible measure their advice failed, and the verse still names them, and names them first, as the ones Allah saved.",
+            "bn": "এ বাক্য থেকে সা'দী একটা নিয়ম বের করেন। বান্দাদের সঙ্গে আল্লাহর রীতি এটাই, তিনি বলেন। শাস্তি যখন নামে, তখন যারা সৎকাজের আদেশ দিত আর মন্দ কাজে নিষেধ করত, তারা তা থেকে বেঁচে যায়। রক্ষা পাওয়াটা কীসের উপর দাঁড়িয়ে, খেয়াল করুন। উপদেশে কাজ হয়েছিল, এমন কথা আয়াত বলে না। ৭:১৬৪ আয়াতে উপদেশদাতারা আশা করেছিলেন হয়তো কাজ হবে। আর এখানে দেখা যায়, যাদের বলা হয়েছিল তারা সে কথা পেছনে ফেলে দিয়েছে। বাইরে থেকে দেখলে তাঁদের নসিহত ব্যর্থ। তবু আল্লাহ যাঁদের রক্ষা করেছেন, তাঁদের কথাই আয়াত বলে, আর বলে সবার আগে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seized, and by What",
+          "bn": "কেমন সেই পাকড়াও"
+        },
+        "p": [
+          {
+            "en": "Wa-akhadhna alladhina zalamu: and We seized those who wronged. At-Tabari, as-Sa'di and al-Muyassar all take them to be those who transgressed on the Sabbath. The punishment is called ba'is. Mujahid and Ibn Zayd said it means severe; Qatadah said painful; a report from Ibn 'Abbas (RA), through a man left unnamed, says painful and hurting. Ibn Kathir finds these meanings close to one another, and at-Tabari says the interpreters agreed on severe. Al-Baghawi joins the two, severe and painful, and derives the word from ba's, which is severity.",
+            "bn": "ওয়া আখাযনাল্লাযীনা যালামূ: আর যারা জুলুম করেছিল, তাদের আমি পাকড়াও করলাম। তাবারী, সা'দী আর মুয়াসসার, সবার কাছে এরা শনিবারের সীমালঙ্ঘনকারী। শাস্তিটাকে বলা হয়েছে বাঈস। মুজাহিদ আর ইবন যায়দ বলেন, এর অর্থ কঠিন। কাতাদা বলেন, যন্ত্রণাদায়ক। ইবন আব্বাস (রাঃ)-এর নামে এক বর্ণনায় আছে, যন্ত্রণাদায়ক আর কষ্টকর, তবে সে সূত্রে একজনের নাম বলা নেই। ইবন কাসীরের চোখে অর্থগুলো কাছাকাছি। তাবারী বলেন, মুফাসসিররা কঠিন অর্থেই একমত। বাগাভী দুই অর্থ মিলিয়ে বলেন কঠিন ও যন্ত্রণাদায়ক। তাঁর মতে শব্দটা এসেছে বা'স থেকে, যার অর্থ কঠোরতা।"
+          },
+          {
+            "en": "The word is recited in several ways. Al-Baghawi lists them: Nafi' and Abu Ja'far bis, Ibn 'Amir bi's, 'Asim in Abu Bakr's transmission bay'as, and the others ba'is, which at-Tabari prefers. Then the verse gives its cause, bima kanu yafsuqun, because they were defiantly disobeying. At-Tabari explains it as going against Allah's command and so leaving obedience to Him for disobedience, and that, he says, is what fisq is. The charge is about conduct from beginning to end; no lineage and no nation is named in it.",
+            "bn": "শব্দটা কয়েকভাবে পড়া হয়। বাগাভী কিরাআতগুলো জানিয়ে দেন: নাফি আর আবু জাফর পড়েন বীস, ইবন আমির বি'স, আবু বকরের বর্ণনায় আসিম বাই'আস, আর বাকিরা বাঈস। তাবারীর পছন্দ শেষেরটি। এরপর আয়াত কারণ বলে দেয়, বিমা কানূ ইয়াফসুকূন: কারণ তারা নাফরমানি করত। তাবারীর ব্যাখ্যায়, তারা আল্লাহর হুকুমের বিরুদ্ধে যেত, এভাবে তাঁর আনুগত্য ছেড়ে নাফরমানিতে বেরিয়ে পড়ত। তিনি বলেন, ফিসক মানে এটাই। অভিযোগটা শুরু থেকে শেষ পর্যন্ত কাজের। কোনো বংশ বা কোনো জাতির নাম এতে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Silence About the Silent",
+          "bn": "নীরবদের ব্যাপারে নীরবতা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir states the gap precisely. The verse declares the rescue of those who forbade and the destruction of those who wronged, and it is silent about those who kept silent. He offers a reason: the recompense is of the same kind as the deed. They had not earned praise, so they are not praised, and they had not committed something grave, so they are not blamed. Even so, he goes on, the imams differed over them. Were they among the destroyed, or among the saved?",
+            "bn": "ফাঁকটা কোথায়, ইবন কাসীর তা স্পষ্ট করে বলেন। যারা নিষেধ করেছিল তাদের নাজাত আর যারা জুলুম করেছিল তাদের ধ্বংসের কথা আয়াত পরিষ্কার জানিয়ে দেয়। আর যারা চুপ ছিল, তাদের ব্যাপারে আয়াতও চুপ। তিনি একটা কারণ দেখান: প্রতিদান হয় কাজের ধরন অনুযায়ী। প্রশংসা পাওয়ার মতো কিছু তারা করেনি, তাই প্রশংসা নেই। গুরুতর কিছুও করেনি, তাই নিন্দাও নেই। তবু, তিনি বলেন, তাদের নিয়ে ইমামদের মতভেদ হয়েছে। তারা কি ধ্বংস হয়েছিল, নাকি বেঁচে গিয়েছিল?"
+          },
+          {
+            "en": "The first answer is that we do not know. Al-Baghawi has Ibn 'Abbas (RA) say: I hear Allah saying, We saved those who had forbidden evil and seized those who wronged, and I do not know what was done with the silent group. At-Tabari, under 7:164, carries the same uncertainty from him through several chains; in one of them he says, would that I knew what was done with those who asked. Al-Qurtubi, also under 7:164, remarks that this not knowing is what the verse shows on its face.",
+            "bn": "প্রথম জবাব: আমরা জানি না। বাগাভীর বর্ণনায় ইবন আব্বাস (রাঃ) বলেন, আমি শুনি আল্লাহ বলছেন, যারা মন্দ কাজে নিষেধ করত তাদের রক্ষা করলাম আর যারা জুলুম করেছিল তাদের পাকড়াও করলাম। কিন্তু নীরব দলটির সঙ্গে কী করা হলো, আমি জানি না। তাবারী ৭:১৬৪ আয়াতের আলোচনায় কয়েকটি সূত্রে তাঁর এই একই অনিশ্চয়তার কথা আনেন। একটিতে তিনি বলেন, হায়, যদি জানতাম ওই প্রশ্নকারীদের কী হলো! কুরতুবীও ৭:১৬৪ আয়াতের আলোচনায় মন্তব্য করেন, এই না-জানাটাই আয়াতের বাহ্যিক অর্থ।"
+          },
+          {
+            "en": "Even the word silent is an interpretation. Al-Qurtubi, under 7:164, gives three groups as the view of most commentators, but al-Kalbi, in at-Tabari under the same verse, counted only two, so that the ones who asked were the very people being warned. And in the account Ibn Kathir relates here from Ibn 'Abbas (RA) through 'Ali ibn Abi Talhah, the askers had themselves been forbidding the wrong. When it had gone on too long they said the punishment was now due, and they were angrier for Allah's sake than the others were. In that account both groups are saved.",
+            "bn": "'নীরব' কথাটাও আসলে একটা ব্যাখ্যা। কুরতুবী ৭:১৬৪ আয়াতের আলোচনায় তিনটি দলের কথাকে অধিকাংশ মুফাসসিরের মত বলেন। কিন্তু একই আয়াতের আলোচনায় তাবারী কালবীর যে হিসাব আনেন, তাতে দল মাত্র দুটি। সে হিসাবে যাদের উপদেশ দেওয়া হচ্ছিল, প্রশ্নটা করেছিল তারাই। আবার আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) থেকে ইবন কাসীর এখানে যে বর্ণনা আনেন, তাতে প্রশ্নকারীরা নিজেরাও নিষেধকারীদের মধ্যে ছিল। ব্যাপারটা অনেক দিন চলার পর তারা বলেছিল, এদের উপর শাস্তি অবধারিত হয়ে গেছে। আল্লাহর জন্য তাদের রাগ ছিল অন্যদের চেয়েও বেশি। সে বর্ণনায় দুই দলই রক্ষা পায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Case for Their Rescue",
+          "bn": "তারা বেঁচেছিল, এ মতের যুক্তি"
+        },
+        "p": [
+          {
+            "en": "The second answer is that they were saved, and 'Ikrimah argued it with Ibn 'Abbas (RA) himself. Do you not see, he asked, that they disapproved of what those people were doing and hated it, and said, why do you advise a people whom Allah is about to destroy? In al-Baghawi's telling he adds that Allah did not say He saved them, but neither did He say He destroyed them. Ibn 'Abbas (RA) was pleased with his words and had him clothed in two garments.",
+            "bn": "দ্বিতীয় জবাব: তারা বেঁচে গিয়েছিল। ইকরিমা স্বয়ং ইবন আব্বাস (রাঃ)-এর সঙ্গে এ নিয়ে যুক্তি দিয়ে কথা বলেছিলেন। তিনি জিজ্ঞেস করেন, আপনি কি দেখেন না, ওই লোকেরা যা করছিল তারা তা মেনে নেয়নি, ঘৃণা করেছে, আর বলেছে, আল্লাহ যাদের ধ্বংস করবেন তাদের উপদেশ দিচ্ছেন কেন? বাগাভীর বর্ণনায় তিনি আরও বলেন, আল্লাহ তাদের রক্ষা করার কথা বলেননি, আবার ধ্বংস করার কথাও বলেননি। কথাটা ইবন আব্বাস (রাঃ)-এর ভালো লাগে, আর তিনি ইকরিমাকে দুটি পোশাক পরানোর ব্যবস্থা করেন।"
+          },
+          {
+            "en": "Al-Baghawi gives the same view to Yaman ibn Rabab and to al-Hasan: both groups were saved, the one that asked and the one that answered, and only those who took the fish were destroyed. As-Sa'di, who finds this the more apparent view, offers three reasons. Allah tied the destruction to the wrongdoers and never said that these people did wrong. Enjoining right and forbidding wrong is a duty that lifts from the rest when some of them carry it. And their own question showed how strongly they hated the deed.",
+            "bn": "বাগাভী একই মত উল্লেখ করেন ইয়ামান ইবন রাবাব আর হাসানের নামে। যে দল প্রশ্ন করেছিল আর যে দল জবাব দিয়েছিল, দুটোই বেঁচে গেছে। ধ্বংস হয়েছে শুধু তারা, যারা মাছ ধরেছিল। সা'দীর কাছেও এ মতটাই বেশি স্পষ্ট। তিনি তিনটি কারণ দেখান। প্রথমত, আল্লাহ ধ্বংসকে জুড়েছেন জালিমদের সঙ্গে, আর এরা জালিম ছিল, এমন কথা বলেননি। দ্বিতীয়ত, সৎকাজের আদেশ আর মন্দ কাজে নিষেধ এমন দায়িত্ব, যা কিছু লোক পালন করলে বাকিদের উপর থেকে নেমে যায়। তৃতীয়ত, তাদের প্রশ্নটাই বলে দেয়, কাজটাকে তারা কতটা ঘৃণা করত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Case Against Them",
+          "bn": "তারাও ধ্বংস, এ মতের কথা"
+        },
+        "p": [
+          {
+            "en": "The third answer is that they perished too. Ibn Ishaq relates, through 'Ikrimah, that Ibn 'Abbas (RA) counted the people in thirds: those who forbade, those who asked why, and those who sinned, and none was saved but those who forbade. Al-Baghawi gives this view to Ibn Zayd, who called it the severest verse about giving up the forbidding of wrong. Yet at-Tabari's report from Ibn Zayd, under 7:164, reads differently: all of them had forbidden it, some better than others, and Allah punished only those who wronged and persisted.",
+            "bn": "তৃতীয় জবাব: তারাও ধ্বংস হয়েছিল। ইবন ইসহাক ইকরিমার সূত্রে বর্ণনা করেন, ইবন আব্বাস (রাঃ) লোকগুলোকে তিন ভাগে ভাগ করেছিলেন। এক ভাগ নিষেধ করেছিল, এক ভাগ প্রশ্ন তুলেছিল, আর এক ভাগ গুনাহ করেছিল। যারা নিষেধ করেছিল, তারা ছাড়া কেউ বাঁচেনি। বাগাভী এ মত দেন ইবন যায়দের নামে। ইবন যায়দ বলেছিলেন, মন্দ কাজে নিষেধ করা ছেড়ে দেওয়ার ব্যাপারে এটাই সবচেয়ে কঠোর আয়াত। অথচ ৭:১৬৪ আয়াতের আলোচনায় তাবারী ইবন যায়দ থেকে যা এনেছেন, তা অন্য রকম। তাদের সবাই নিষেধ করেছিল, তবে কেউ কেউ ছিল অন্যদের চেয়ে উত্তম। আল্লাহ শাস্তি দিয়েছেন শুধু তাদের, যারা জুলুম করেছে আর তাতে অটল থেকেছে।"
+          },
+          {
+            "en": "Ibn Kathir sets the two reports from Ibn 'Abbas (RA) side by side and holds that his return to 'Ikrimah's view is better to follow, since their condition became clear afterwards. He also hears in We seized those who wronged an implication that the rest were saved. At-Tabari lays out both camps under 7:164 and passes on without choosing. This reflection does not choose either. The Qur'an named the saved and the seized and stopped there, and what became of the third group is known to Allah.",
+            "bn": "ইবন আব্বাস (রাঃ)-এর দুটি বর্ণনা ইবন কাসীর পাশাপাশি রাখেন। তাঁর মতে, ইকরিমার মতের দিকে ইবন আব্বাস (রাঃ)-এর ফিরে আসাটাই গ্রহণ করা ভালো, কারণ তাদের অবস্থা পরে স্পষ্ট হয়ে গিয়েছিল। যারা জুলুম করেছিল তাদের পাকড়াও করলাম, এ কথার ভেতরেও তিনি ইঙ্গিত পান যে বাকিরা বেঁচে গিয়েছিল। তাবারী ৭:১৬৪ আয়াতের আলোচনায় দুই পক্ষের কথাই সাজিয়ে দেন, কোনোটা বেছে না নিয়ে এগিয়ে যান। এ আলোচনাও কোনো পক্ষ নিচ্ছে না। কারা রক্ষা পেল আর কারা ধরা পড়ল, কুরআন তা বলে থেমে গেছে। তৃতীয় দলটির কী হয়েছিল, তা আল্লাহ জানেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "We See Things and Say Nothing",
+          "bn": "আমরা দেখি, কিছু বলি না"
+        },
+        "p": [
+          {
+            "en": "The reflection on 7:163 tells how 'Ikrimah found Ibn 'Abbas (RA) weeping with the mushaf in his lap. The longer account, which Ibn Kathir gives here and which comes through a man the chain does not name, ends at our verse. Ibn 'Abbas (RA) recited it and said: I see that those who forbade were saved, and I do not see the others mentioned; and we see things we disapprove of and say nothing about them. In a shorter version, under 7:164 in at-Tabari, he says he fears that we may be like them.",
+            "bn": "৭:১৬৩ আয়াতের আলোচনায় আছে, ইকরিমা একদিন দেখেন ইবন আব্বাস (রাঃ) কোলে মুসহাফ নিয়ে কাঁদছেন। ঘটনাটার লম্বা বর্ণনা ইবন কাসীর এখানে এনেছেন, তার সূত্রে একজনের নাম বলা নেই। সে বর্ণনা শেষ হয় আমাদের এই আয়াতে এসে। আয়াতটি পড়ে ইবন আব্বাস (রাঃ) বলেন, দেখছি যারা নিষেধ করেছিল তারা বেঁচে গেছে, কিন্তু অন্যদের কথা তো দেখছি না। আর আমরাও এমন অনেক কিছু দেখি যা অপছন্দ করি, অথচ তা নিয়ে কিছু বলি না। তাবারীতে ৭:১৬৪ আয়াতের আলোচনায় ছোট একটি বর্ণনায় তিনি বলেন, ভয় হয় আমরাও না তাদের মতো হয়ে যাই।"
+          },
+          {
+            "en": "That is how a Companion read what the verse leaves unsaid about another people. In these reports he does not use the gap to pass judgement on them; he looks for himself inside it. 'Ikrimah's reasoning comforted him, and a reader may find comfort in it too. But the question that made him weep does not depend on how the dispute is settled. Whichever answer is right about the third group, none of these commentators disputes who the verse names as saved: the people who saw a wrong and spoke against it.",
+            "bn": "অন্য এক জাতির কাহিনিতে একটা কথা না-বলা থেকে গেছে, আর একজন সাহাবী তা পড়লেন এভাবে। এসব বর্ণনায় সেই ফাঁক ধরে তিনি তাদের বিচার করতে বসেননি, তার ভেতর নিজেকে খুঁজেছেন। ইকরিমার যুক্তি তাঁকে সান্ত্বনা দিয়েছিল। পাঠকও তাতে সান্ত্বনা পেতে পারেন। কিন্তু যে প্রশ্ন তাঁকে কাঁদিয়েছিল, মতভেদের মীমাংসার উপর তা নির্ভর করে না। তৃতীয় দল নিয়ে যে জবাবই ঠিক হোক, আয়াত কাদের নাজাতের কথা বলেছে তা নিয়ে এই মুফাসসিরদের কারও দ্বিমত নেই। তারা সেই মানুষ, যারা অন্যায় দেখে তার বিরুদ্ধে কথা বলেছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Town, Judged by Deeds",
+          "bn": "এক জনপদ, বিচার শুধু কাজের"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes the wrongdoers of one town and what they did, and it licenses nothing against any Jewish person or community today, or against any living people. The same sentence that reports their punishment reports that others among them, who had forbidden the wrong, were saved by Allah. The reflections on 2:65 and 2:66 and on 5:78 and 5:79, which touch on this passage, read it the same way, by conduct and never by descent. Nor does it hand us a verdict on people who stayed quiet, since it gives none.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি একটি জনপদের জালিমদের আর তাদের কাজের বর্ণনা দেয়। আজকের কোনো ইহুদি মানুষ বা সম্প্রদায়ের বিরুদ্ধে, কিংবা জীবিত কোনো জনগোষ্ঠীর বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। যে বাক্যে তাদের শাস্তির খবর, সে বাক্যেই আছে তাদের মধ্যকার অন্যদের কথা, যারা অন্যায়ে নিষেধ করেছিল আর আল্লাহ যাদের রক্ষা করেছিলেন। ২:৬৫ ও ২:৬৬, আর ৫:৭৮ ও ৫:৭৯ আয়াতের আলোচনায়ও এ প্রসঙ্গ এসেছে, সেখানেও পড়া হয়েছে একইভাবে: কাজ দিয়ে, বংশ দিয়ে নয়। যারা চুপ ছিল, তাদের ব্যাপারেও আয়াত আমাদের হাতে কোনো রায় তুলে দেয় না, কারণ সে নিজেই কোনো রায় দেয়নি।"
+          },
+          {
+            "en": "None of the commentaries read here attaches to this verse a hadith from the canonical collections. Two that speak to its subject are told in other reflections: the people sharing a boat, some of whom want to bore a hole in it, at 7:166, and the report of Ibn Mas'ud (RA) about the man who reproves a wrongdoer one day and sits down to eat with him the next, at 5:78 and 5:79. The task this verse leaves is small and near. Name the wrong you are able to speak about, speak gently, and leave what follows to Allah.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে প্রসিদ্ধ হাদীসগ্রন্থের কোনো হাদীস জুড়ে দেয়নি। তবে এ বিষয়ের দুটি হাদীস আছে অন্য আয়াতের আলোচনায়। একটি ৭:১৬৬ আয়াতে: একই নৌকার যাত্রীদের কথা, যাদের কেউ কেউ তলায় ছিদ্র করতে চায়। অন্যটি ৫:৭৮ ও ৫:৭৯ আয়াতে, ইবন মাসউদ (রাঃ)-এর বর্ণনা: এক লোক একদিন অন্যায়কারীকে সাবধান করে, পরদিন তার সঙ্গেই খেতে বসে যায়। এ আয়াত যে কাজ রেখে যায় তা ছোট, আর হাতের কাছেই। যে অন্যায় নিয়ে আপনি কথা বলতে পারেন, তার নাম নিন, নরম গলায় বলুন, তারপর যা হয় আল্লাহর উপর ছেড়ে দিন।"
+          }
+        ]
+      }
+    ]
+  },
   "7:166": {
     "sections": [
       {

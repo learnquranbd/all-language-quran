@@ -61413,6 +61413,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Begin with Allah, who is enough, before you count who is with you; then look at what the promise is tied to, and keep following.",
     "lessonBn": "কে কে পাশে আছে তা গোনার আগে আল্লাহকে দিয়ে শুরু করুন, তিনিই যথেষ্ট। তারপর দেখুন ওয়াদাটা কীসের সঙ্গে বাঁধা, আর অনুসরণে লেগে থাকুন।"
+  },
+  "7:165": {
+    "reflectionEn": "The reminder had been given, and they put it down. So the verse closes the matter in two strokes: those who had forbidden the evil were saved, and those who did the wrong were seized. The people who had asked why anyone should bother to warn them are not mentioned at all. I keep looking for them in the verse, and then I notice why I am looking. I know that place well. I see something I dislike, I tell myself it is no use speaking, and I stay quiet. The verse does not say what becomes of such a person, and I should not guess. It only shows me which group it names as saved, and leaves me to ask where I am standing.",
+    "reflectionBn": "উপদেশ দেওয়া হয়েছিল, আর তারা সেটা সরিয়ে রেখেছিল। আয়াত তাই দুই কথায় ঘটনার শেষ টানে। যারা মন্দ কাজে বাধা দিত, তারা বেঁচে গেল। যারা জুলুম করেছিল, তারা ধরা পড়ল। আর যারা জানতে চেয়েছিল, এদের উপদেশ দিয়ে কী লাভ, তাদের কথা একেবারেই নেই। আয়াতের ভেতর আমি বারবার তাদের খুঁজি। তারপর টের পাই, কেন খুঁজছি। জায়গাটা যে আমার খুব চেনা। অপছন্দের কিছু চোখে পড়ে, নিজেকে বোঝাই বলে কোনো লাভ নেই, তারপর চুপ করে থাকি। এমন মানুষের কী হয়, আয়াত তা বলেনি, আমারও আন্দাজ করা সাজে না। আয়াত শুধু দেখিয়ে দেয় কোন দলটির নাম সে নাজাতের সঙ্গে নিয়েছে। আমি কোথায় দাঁড়িয়ে আছি, সে প্রশ্নটা আমার জন্য রেখে দেয়।",
+    "pointsEn": [
+      "Which reminder have I already heard and understood, and then put aside because it was inconvenient?",
+      "When did I last say \"there is no use telling them\", and was it true, or was it only easier?",
+      "Is there one wrong close to me that I could speak about this week, kindly and in private?",
+      "When I advise someone, can I leave the result to Allah, even if nothing changes?",
+      "When I read about a people who were punished, do I look for others in the story, or for myself?"
+    ],
+    "pointsBn": [
+      "কোন উপদেশটা আমি শুনেছি, বুঝেছিও, তারপর অসুবিধা হবে বলে সরিয়ে রেখেছি?",
+      "'ওদের বলে লাভ নেই' কথাটা শেষ কবে বলেছি? কথাটা কি সত্যি ছিল, নাকি শুধু সহজ ছিল?",
+      "আমার কাছাকাছি এমন কোন অন্যায় আছে, যা নিয়ে এ সপ্তাহে আমি নরম গলায়, একান্তে কথা বলতে পারি?",
+      "কাউকে উপদেশ দেওয়ার পর কিছুই না বদলালেও আমি কি ফলটা আল্লাহর হাতে ছেড়ে দিতে পারি?",
+      "শাস্তি পাওয়া কোনো জাতির কথা পড়ার সময় আমি কি কাহিনিতে অন্যদের খুঁজি, নাকি নিজেকে?"
+    ],
+    "lessonEn": "Do not put a reminder aside once you have heard it, and when you see a wrong, speak against it gently and honestly; the verse names those who forbade evil as saved.",
+    "lessonBn": "উপদেশ একবার কানে এলে সরিয়ে রাখবেন না। অন্যায় দেখলে নরমভাবে, সৎভাবে তার বিরুদ্ধে কথা বলুন। আয়াত নাজাতের কথা বলেছে তাদেরই, যারা মন্দ কাজে বাধা দিত।"
   }
 };
 
