@@ -65389,6 +65389,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not be content to ask for news of a duty you could share in; turn up with your heart, and leave those who stay away to Allah.",
     "lessonBn": "যে দায়িত্বে নিজে শরিক হতে পারেন, তার শুধু খবর নিয়ে সন্তুষ্ট থাকবেন না। মন নিয়ে হাজির হোন, আর যারা দূরে থাকে তাদের বিষয় আল্লাহর উপর ছেড়ে দিন।"
+  },
+  "51:4": {
+    "reflectionEn": "By those who share out a matter. The winds, the clouds and the easy runners have been sworn by, and now the oath turns to servants I cannot see. They are the angels, and they carry what was commanded to whoever it was meant for: ease to one door, hardship to another, neither adding to it nor holding any back. Nothing in it is theirs, and none of it is decided by them. I often speak as if my share came from an employer, a relative or my own cleverness. This verse looks past the hands to the One who commands. If what reaches me was sent, how do I receive it? And when something is mine to divide, do I divide it as faithfully?",
+    "reflectionBn": "শপথ তাদের, যারা একেকটি বিষয় ভাগ করে পৌঁছে দেয়। বাতাস, মেঘ আর অনায়াসে বয়ে চলা জিনিসের শপথ হয়ে গেছে। এবার শপথ এমন বান্দাদের, যাদের আমি দেখি না। তারা ফেরেশতা। যা হুকুম হয়েছে, যার জন্য হয়েছে, তার কাছেই তারা তা নিয়ে যায়: কারও দরজায় স্বস্তি, কারও দরজায় কষ্ট। নিজে থেকে কিছু বাড়ায় না, কিছু রেখেও দেয় না। এর কিছুই তাদের নিজের নয়, ফয়সালাও তাদের নয়। আমি অনেক সময় এমনভাবে কথা বলি, যেন আমার ভাগটা এসেছে কোনো মালিক, কোনো আত্মীয় বা নিজের বুদ্ধির কাছ থেকে। এ আয়াত হাতগুলো পেরিয়ে তাকায় তাঁর দিকে, যাঁর হুকুমে সব আসে। আমার কাছে যা আসে তা যদি পাঠানো হয়ে থাকে, আমি তা কীভাবে গ্রহণ করি? আর ভাগ করার দায়িত্ব যখন আমার হাতে আসে, আমি কি ততটাই বিশ্বস্ত থাকি?",
+    "pointsEn": [
+      "What reached me this week that I credited only to the person who handed it over?",
+      "When hardship comes to my door, do I still remember that it did not come outside Allah's command?",
+      "What am I responsible for dividing, whether money, time or attention, and who has been receiving less than their share?",
+      "Have I ever looked at someone else's loss and spoken as if I knew why it was given to them?",
+      "Whom do I ask first when I need something, the one who carries or the One who commands?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে আমার কাছে কী এসেছে, যার কৃতিত্ব আমি শুধু হাতে তুলে দেওয়া মানুষটিকেই দিয়েছি?",
+      "কষ্ট যখন আমার দরজায় আসে, তখনও কি আমার মনে থাকে যে তা আল্লাহর হুকুমের বাইরে আসেনি?",
+      "টাকা, সময় বা মনোযোগ, কোন জিনিস ভাগ করার দায়িত্ব আমার উপর? কে এতদিন তার পাওনার চেয়ে কম পেয়ে আসছে?",
+      "অন্যের ক্ষতি দেখে আমি কি কখনো এমনভাবে কথা বলেছি, যেন জানি কেন তার ভাগে এটা পড়েছে?",
+      "কিছু দরকার হলে আমি সবার আগে কার কাছে চাই: যে বয়ে আনে তার কাছে, নাকি যাঁর হুকুমে আসে তাঁর কাছে?"
+    ],
+    "lessonEn": "Receive what reaches you as sent by Allah's command, ask Him for it and not the carriers, and when something is yours to divide, give each person their full share.",
+    "lessonBn": "যা আপনার কাছে আসে, তা আল্লাহর হুকুমে পাঠানো বলে গ্রহণ করুন। চাইবেন তাঁরই কাছে, বাহকের কাছে নয়। আর ভাগ করার দায়িত্ব আপনার হাতে এলে প্রত্যেককে তার পুরো পাওনা দিন।"
   }
 };
 

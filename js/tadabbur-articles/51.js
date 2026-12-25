@@ -319,6 +319,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "51:4": {
+    "sections": [
+      {
+        "h": {
+          "en": "An Oath by a Sharing Out",
+          "bn": "ভাগ করে দেওয়ার শপথ"
+        },
+        "p": [
+          {
+            "en": "Fa-l-muqassimati amra: then by those who distribute a matter. The verse is two words long in Arabic, and it is the last of the four oaths that open Surat adh-Dhariyat. The scatterers of 51:1, the load-bearers of 51:2 and the runners of 51:3 have gone before it, and the statement all four are sworn for follows at once in 51:5: what you are promised is true. Like its companions, the verse gives an act and leaves the doer unnamed. The difference lies in the act.",
+            "bn": "ফাল-মুকাসসিমাতি আমরা: তারপর শপথ তাদের, যারা বিষয় বণ্টন করে। আরবিতে আয়াতটি মাত্র দুই শব্দের। সূরা আয-যারিয়াতের শুরুতে যে চারটি শপথ, এটি তার শেষটি। এর আগে গেছে ৫১:১ আয়াতের ধুলো ওড়ানো বাতাস, ৫১:২ আয়াতের বোঝা বহনকারী আর ৫১:৩ আয়াতের অনায়াসে চলা জিনিস। যে কথার জন্য এত শপথ, তা আসে ঠিক পরেই, ৫১:৫ আয়াতে: তোমাদের যে ওয়াদা দেওয়া হচ্ছে তা সত্য। আগের তিনটির মতো এখানেও কাজের কথা আছে, কে করে তার নাম নেই। তফাত শুধু কাজটায়।"
+          },
+          {
+            "en": "Scattering, carrying and running are things an eye can follow, in dust, in cloud, on water. Dividing a matter is not. What is sworn by here is an allotment, and the verse shows neither the hand that gives nor the thing given. That contrast is this article's own observation, not a commentator's. It leaves a reader with two questions: who distributes, and what is distributed? The commentaries answer the first with a single word. The second draws out lists, and the lists are not all alike.",
+            "bn": "ধুলো ওড়া, বোঝা বওয়া, পানিতে ভেসে চলা: এসব চোখে দেখা যায়। বিষয় ভাগ করে দেওয়া চোখে দেখা যায় না। এখানে শপথ হচ্ছে বরাদ্দের। অথচ যে হাত দেয় আয়াত তা দেখায় না, যা দেওয়া হয় তাও না। এই তফাতটা কোনো তাফসীরকারের কথা নয়, এই লেখার নিজের লক্ষ করা। পাঠকের মনে তাই দুটি প্রশ্ন থেকে যায়: কারা বণ্টন করে, আর কী বণ্টন হয়? প্রথমটির জবাব তাফসীরগুলো দেয় এক কথায়। দ্বিতীয়টির জবাবে আসে তালিকা, আর সব তালিকা এক রকম নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Settled in a Single Word",
+          "bn": "এক কথাতেই মীমাংসা"
+        },
+        "p": [
+          {
+            "en": "The angels. At-Tabari gives this as his own gloss and says the people of interpretation said the same. He then sets out twelve reports that go back to 'Ali ibn Abi Talib (RA), and one each from Ibn 'Abbas (RA) and Mujahid. In some 'Ali is asked by an unnamed man, in others by Ibn al-Kawwa', and wherever the words are given the answer on this verse is the same: the angels. The scene at Kufa, with its rebuke and its lesson about asking, is told in the article on 51:1.",
+            "bn": "ফেরেশতারা। তাবারী নিজের ব্যাখ্যা হিসেবেই কথাটা বলেন, আর জানান যে তাফসীরের আলেমরাও তা-ই বলেছেন। এরপর তিনি আলী ইবন আবী তালিব (রাঃ) পর্যন্ত পৌঁছানো বারোটি বর্ণনা আনেন, আর ইবন আব্বাস (রাঃ) ও মুজাহিদ থেকে একটি করে। কোথাও আলী (রাঃ)-কে প্রশ্ন করে নাম না-জানা এক লোক, কোথাও ইবনুল কাওয়া। যেখানেই জবাবের শব্দ উল্লেখ আছে, এ আয়াতের বেলায় জবাব একই: ফেরেশতারা। কূফার সেই মজলিস, তার ধমক আর প্রশ্ন করার আদবের কথা আছে ৫১:১ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Ibn Kathir widens the list of names. Ibn 'Abbas, Ibn 'Umar, Mujahid, Sa'id ibn Jubayr, al-Hasan, Qatada, as-Suddi and others explained the oaths this way, he writes, and at-Tabari and Ibn Abi Hatim relate nothing else. Al-Qurtubi, who records a second opinion on 51:1 and again on 51:3, records none here about who distributes. Al-Baghawi, as-Sa'di, the Muyassar and Ma'arif al-Qur'an all say angels too. The oath just before it divides its readers between ships, clouds and stars; here they come back together.",
+            "bn": "ইবন কাসীর নামের তালিকাটা আরও লম্বা করেন। তিনি লেখেন, ইবন আব্বাস, ইবন উমর, মুজাহিদ, সাঈদ ইবন জুবাইর, হাসান, কাতাদা, সুদ্দী এবং আরও অনেকে শপথগুলোর এই ব্যাখ্যাই করেছেন, আর তাবারী ও ইবন আবী হাতিম এর বাইরে কিছু বর্ণনা করেননি। কুরতুবী ৫১:১ আয়াতে দ্বিতীয় মত এনেছেন, ৫১:৩ আয়াতেও এনেছেন, কিন্তু এখানে কারা বণ্টন করে সে প্রশ্নে কোনো দ্বিতীয় মত আনেননি। বাগাভী, সা'দী, মুয়াসসার ও মাআরিফুল কুরআনও ফেরেশতাই বলে। ঠিক আগের শপথে পাঠকেরা জাহাজ, মেঘ আর তারায় ভাগ হয়ে গিয়েছিলেন। এই শপথে এসে তাঁরা আবার এক জায়গায় মেলেন।"
+          },
+          {
+            "en": "One question of status belongs here. The word angels is not in the verse. It is an explanation, and a reader should know whose. No commentary read here attaches a hadith from the standard collections to this verse. What at-Tabari sets out are sayings of 'Ali and Ibn 'Abbas (RA), who were Companions, and of Mujahid, from the generation after them. This article rests on the same ground and claims no more than that.",
+            "bn": "এখানে একটা কথা বলে রাখা দরকার। ফেরেশতা শব্দটি আয়াতে নেই। এটি আয়াতের ব্যাখ্যা, আর ব্যাখ্যাটা কার, পাঠকের তা জানা থাকা ভালো। এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে প্রসিদ্ধ হাদীসগ্রন্থের কোনো হাদীস জুড়ে দেয়নি। তাবারী যা আনেন তা দুই সাহাবী আলী ও ইবন আব্বাস (রাঃ)-এর কথা, আর তাঁদের পরের প্রজন্মের মুজাহিদের কথা। এই লেখাও দাঁড়িয়ে আছে সেই ভিত্তির উপরই, এর বেশি কিছু দাবি করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Command, or Affair?",
+          "bn": "হুকুম, নাকি বিষয়?"
+        },
+        "p": [
+          {
+            "en": "The second word, amran, is a single noun, and the commentators render it from two sides. At-Tabari takes it as Allah's command: the angels divide amr Allah among His creation. The Muyassar repeats the phrase almost to the letter. Mujahid's answer, in at-Tabari, also has the word command in it: the angels, whom He sends down by His command upon whomever He wills. On this side the stress falls on where the thing comes from. What is shared out was first an order, issued above those who carry it.",
+            "bn": "দ্বিতীয় শব্দ আমরান একটিমাত্র বিশেষ্য, আর তাফসীরকারেরা একে দুই দিক থেকে ধরেন। তাবারী ধরেন আল্লাহর হুকুম অর্থে: ফেরেশতারা তাঁর সৃষ্টির মাঝে আল্লাহর আমর বণ্টন করে। মুয়াসসার প্রায় হুবহু সেই বাক্যটিই বলে। তাবারীতে মুজাহিদের জবাবেও হুকুম কথাটা আছে: ফেরেশতারা, যাদের তিনি নিজের হুকুমে নামান, যার উপর চান। এই দিক থেকে দেখলে জোর পড়ে জিনিসটা কোথা থেকে আসে তার উপর। যা বণ্টন হচ্ছে তা আগে ছিল এক আদেশ, আর সে আদেশ জারি হয়েছে বাহকদেরও উপর থেকে।"
+          },
+          {
+            "en": "Al-Baghawi takes the word as affairs, in the plural: they divide al-umur, matters, among the creatures. As-Sa'di likewise speaks of an affair among the affairs of this world and of the Hereafter. Ibn Kathir's wording has room for both sides. The angels come down, he says, with Allah's commands, ash-shar'iyya wa-l-kawniyya, those of His law and those of His decree over creation. The first kind tells people what to do, and the second is what happens to them. None of these writers argues against another's wording.",
+            "bn": "বাগাভী শব্দটি নেন বহুবচনে, বিষয়াদি অর্থে: তারা সৃষ্টির মাঝে আল-উমূর, মানে নানা বিষয়, বণ্টন করে। সা'দীও বলেন দুনিয়া ও আখিরাতের বিষয়গুলোর কোনো একটি বিষয়ের কথা। ইবন কাসীরের কথায় দুই দিকেরই জায়গা আছে। তিনি বলেন, ফেরেশতারা নামে আল্লাহর আদেশ নিয়ে, শারইয়্যা ও কাওনিয়্যা: তাঁর শরীয়তের আদেশ, আর সৃষ্টির উপর তাঁর ফয়সালার আদেশ। প্রথমটি মানুষকে জানায় কী করতে হবে, দ্বিতীয়টি মানুষের জীবনে ঘটে। এঁদের কেউ অন্যের কথার বিরুদ্ধে যুক্তি দেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Plenty and Drought Together",
+          "bn": "প্রাচুর্য আর খরা পাশাপাশি"
+        },
+        "p": [
+          {
+            "en": "What, then, is delivered? Ma'arif al-Qur'an, summing up the explanation handed down, lists sustenance, water, and different kinds of difficulties and comfort, as determined by Allah's orders and decrees. Al-Qurtubi brings another list through al-Farra', who introduces it only as something that was said: the angels come with a differing matter, of plenty and drought, rain, death and events. As-Sa'di names no items at all. He has just the two headings, the affairs of this world and the affairs of the next, and between them they leave nothing out.",
+            "bn": "তাহলে কী পৌঁছে দেওয়া হয়? বর্ণিত ব্যাখ্যাটির সারকথা দিতে গিয়ে মাআরিফুল কুরআন বলে রিযিক, পানি, আর নানা রকমের কষ্ট ও স্বস্তির কথা, আল্লাহর আদেশ ও ফয়সালা যেমন ঠিক করে। কুরতুবী আরেকটি তালিকা আনেন ফাররার সূত্রে, আর ফাররা সেটি আনেন শুধু 'বলা হয়েছে' বলে: ফেরেশতারা আসে ভিন্ন ভিন্ন বিষয় নিয়ে, প্রাচুর্য ও খরা, বৃষ্টি, মৃত্যু আর নানা ঘটনা। সা'দী আলাদা করে কোনো জিনিসের নাম নেন না। তাঁর আছে শুধু দুটি শিরোনাম, দুনিয়ার বিষয় আর আখিরাতের বিষয়। এ দুয়ের বাইরে আর কিছু থাকে না।"
+          },
+          {
+            "en": "Two things stand out when the lists are laid side by side. The first is that they are mixed. Drought stands next to plenty, difficulty next to comfort, and death in the same row as rain, so what is distributed is not only what people hope for. The second is that the lists do not match item for item. No commentator here says that his is complete, and this article does not blend them together. Al-Farra''s word mukhtalif, differing, suits them all.",
+            "bn": "তালিকাগুলো পাশাপাশি রাখলে দুটি জিনিস চোখে পড়ে। প্রথমত, এগুলো মেশানো। প্রাচুর্যের পাশেই খরা, স্বস্তির পাশেই কষ্ট, আর বৃষ্টির সারিতেই মৃত্যু। যা বণ্টন হয় তা তাই শুধু মানুষের চাওয়া জিনিস নয়। দ্বিতীয়ত, তালিকাগুলো হুবহু মেলে না। কোনো তাফসীরকার বলেননি যে তাঁর তালিকাই পূর্ণ, আর এই লেখাও সেগুলো মিশিয়ে ফেলে না। ফাররার মুখতালিফ শব্দটি, মানে ভিন্ন ভিন্ন, সবগুলোর সঙ্গেই মানায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Many Servants, Separate Charges",
+          "bn": "অনেক বান্দা, আলাদা আলাদা ভার"
+        },
+        "p": [
+          {
+            "en": "The verse speaks in the plural and stops there. It names no angel and describes no errand. As-Sa'di, whose note the next section takes up, adds one thing about that plural: each of them, fa-kullun minhum, Allah has set over the arranging of some affair. On his wording there are many servants, and every one of them has a charge. The distributors, one could say, were given their own portions first. That way of putting it is this article's, not as-Sa'di's.",
+            "bn": "আয়াতটি বহুবচনে কথা বলে, আর সেখানেই থামে। কোনো ফেরেশতার নাম নেয় না, কোনো দায়িত্বের বর্ণনাও দেয় না। এই বহুবচন নিয়ে সা'দী একটি কথা যোগ করেন, তাঁর বাকি কথা আসছে পরের অংশে: ফাকুল্লুন মিনহুম, তাদের প্রত্যেককে আল্লাহ কোনো না কোনো বিষয়ের ব্যবস্থাপনায় রেখেছেন। তাঁর কথায় এরা অনেক বান্দা, আর প্রত্যেকেরই একটা দায়িত্ব আছে। বলা যায়, যারা বণ্টন করে, তাদের নিজেদের ভাগটাই আগে বুঝিয়ে দেওয়া হয়েছে। এভাবে বলাটা এই লেখার, সা'দীর নয়।"
+          },
+          {
+            "en": "Elsewhere the Qur'an does name a charge: in 32:11 it speaks of the angel of death as entrusted with you. Al-Qurtubi's pages on other verses go further and list angels beside their tasks, and the lists differ. On 10:3 Jibril has revelation and Mika'il rain; on 32:5, in a saying of Ibn Sabit, Jibril has the winds and the armies. Both lists are given in the articles on those verses. Here, in 51:4, the plural is left as it is.",
+            "bn": "অন্য জায়গায় কুরআন দায়িত্বের নামও নেয়: ৩২:১১ আয়াতে আছে মৃত্যুর ফেরেশতার কথা, যাকে তোমাদের দায়িত্ব দেওয়া হয়েছে। অন্য আয়াতের তাফসীরে কুরতুবী আরও এগিয়ে ফেরেশতাদের নামের পাশে তাদের কাজের তালিকা দেন, আর তালিকাগুলো এক রকম নয়। ১০:৩ আয়াতে জিবরীলের দায়িত্ব ওহি, মীকাঈলের বৃষ্টি। ৩২:৫ আয়াতে ইবন সাবিতের এক উক্তিতে জিবরীলের দায়িত্ব বাতাস ও সেনাদল। দুটি তালিকাই ঐ আয়াতগুলোর আলোচনায় আছে। এখানে, ৫১:৪ আয়াতে, বহুবচনটা যেমন আছে তেমনই থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither Past the Line Nor Short",
+          "bn": "সীমা ছাড়ায় না, কমও দেয় না"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di's note on this verse is a single sentence, and it says more than the others about how the work is done. The angels divide the matter and arrange it by Allah's permission, each in the affair he was set over, whether of this world or of the next. And none of them goes past what was measured for him, bounded and drawn, or takes anything away from it. The sentence guards both edges. Whoever delivers adds nothing and holds nothing back.",
+            "bn": "এ আয়াতে সা'দীর কথা মাত্র এক বাক্যের, তবু কাজটা কীভাবে হয় সে বিষয়ে তিনিই সবচেয়ে বেশি বলেন। ফেরেশতারা আল্লাহর অনুমতিতে বিষয় বণ্টন করে, তার ব্যবস্থাপনা করে, যে যার দায়িত্বের বিষয়ে, সে বিষয় দুনিয়ার হোক বা আখিরাতের। যার জন্য যা মেপে দেওয়া হয়েছে, যে সীমা টেনে দেওয়া হয়েছে, সে তা পেরোয় না, তা থেকে কিছু কমায়ও না। বাক্যটি দুই দিকই পাহারা দেয়। যে পৌঁছে দেয় সে নিজে থেকে কিছু জুড়ে দেয় না, কিছু রেখেও দেয় না।"
+          },
+          {
+            "en": "The Qur'an describes angels in like terms elsewhere, though as-Sa'di does not cite it here. In 16:50, just after they are mentioned, they do what they are commanded, and the article on 66:6 follows al-Qurtubi on a similar clause, neither adding to the command nor leaving any of it out. Anyone who has divided an inheritance, a wage or a plate of food knows how seldom human hands manage that. One person's share grows a little, another's shrinks, and the divider can always find a reason.",
+            "bn": "কুরআন অন্য জায়গাতেও ফেরেশতাদের কথা এভাবেই বলে, যদিও সা'দী এখানে সেসব আয়াত আনেননি। ১৬:৫০ আয়াতে, তাদের উল্লেখের ঠিক পরেই, বলা হয়েছে তারা তা-ই করে যা তাদের হুকুম করা হয়। ৬৬:৬ আয়াতের আলোচনায় কাছাকাছি এক বাক্যে কুরতুবীর কথা আছে: তারা হুকুমে কিছু বাড়ায় না, কিছু বাদও দেয় না। যে কখনো মিরাস, মজুরি বা এক থালা খাবার ভাগ করেছে, সে জানে মানুষের হাতে এটা কত কম হয়। কারও ভাগ একটু বেড়ে যায়, কারওটা কমে যায়, আর যার হাতে ভাগ করার ভার সে একটা না একটা যুক্তি পেয়েই যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Dividing Is His",
+          "bn": "বণ্টন আসলে তাঁরই"
+        },
+        "p": [
+          {
+            "en": "The verse calls the angels distributors, and a hearer might stop there. Several of the commentators tie the work to its source in the same breath. Mujahid: He sends them down by His command upon whomever He wills. Al-Baghawi: they divide matters among the creatures according to what they were commanded. As-Sa'di: by Allah's permission. For at-Tabari and the Muyassar, what they divide is itself Allah's command. The distributing passes through their hands, and the deciding stays with Him.",
+            "bn": "আয়াতটি ফেরেশতাদের বণ্টনকারী বলে, আর শ্রোতা হয়তো সেখানেই থেমে যেতে পারেন। কিন্তু কয়েকজন তাফসীরকার একই নিঃশ্বাসে কাজটাকে তার উৎসের সঙ্গে বেঁধে দেন। মুজাহিদ বলেন, তিনি নিজের হুকুমে তাদের নামান, যার উপর চান। বাগাভী বলেন, তাদের যেমন হুকুম করা হয়েছে সে অনুযায়ীই তারা সৃষ্টির মাঝে বিষয় বণ্টন করে। সা'দী বলেন, আল্লাহর অনুমতিতে। তাবারী ও মুয়াসসারের কাছে তারা যা বণ্টন করে তা-ই আল্লাহর হুকুম। বণ্টন হয় তাদের হাত দিয়ে, ফয়সালা থাকে আল্লাহর কাছে।"
+          },
+          {
+            "en": "The same root carries the point in 43:32. When people spoke as if the Lord's mercy were theirs to hand out, the reply was: do they divide the mercy of your Lord? It is We who have divided among them their livelihood in the life of this world. There the dividing is His outright, and here it is done by His servants. The two do not compete, since delivering a share does not make someone its giver. No commentary read here sets 43:32 beside this verse; the pairing is this article's own.",
+            "bn": "একই ধাতুর শব্দে ৪৩:৩২ আয়াতও কথাটা জানিয়ে দেয়। লোকেরা যখন এমনভাবে কথা বলছিল, যেন রবের রহমত বিলি করার ভার তাদের হাতে, তখন জবাব এল: আপনার রবের রহমত কি তারা বণ্টন করে? দুনিয়ার জীবনে তাদের জীবিকা তো আমিই তাদের মাঝে বণ্টন করেছি। সেখানে বণ্টন সরাসরি তাঁর, এখানে তা হয় তাঁর বান্দাদের হাতে। দুই কথায় কোনো বিরোধ নেই, কারণ যে ভাগ পৌঁছে দেয় সে দাতা হয়ে যায় না। এখানে পড়া কোনো তাফসীর এ আয়াতের পাশে ৪৩:৩২ আনেনি। মিলিয়ে দেখাটা এই লেখার নিজের।"
+          },
+          {
+            "en": "So the verse gives no ground for calling on an angel in need; that conclusion is this article's own. Al-Qurtubi relays here that when the Lord swears by a thing He affirms an honour for it, and to be honoured is not to be prayed to. The Prophet ﷺ, opening his night prayer, named Jibril, Mika'il and Israfil, and it was their Lord he called upon. That is in Sahih Muslim (770), a general narration not attached to this verse, and its wording is quoted in the article on 27:78.",
+            "bn": "তাই নিজের প্রয়োজনে কোনো ফেরেশতাকে ডাকার ভিত্তি এ আয়াতে নেই। এই সিদ্ধান্তটুকু এই লেখার নিজের। কুরতুবী এখানে এই কথাটি বর্ণনা করেন যে রব যখন কোনো কিছুর শপথ করেন, তখন তার জন্য সম্মান সাব্যস্ত করেন। কিন্তু সম্মান পাওয়া আর দোয়ায় ডাকা এক জিনিস নয়। নবী ﷺ রাতের নামাজ শুরু করার সময় জিবরীল, মীকাঈল ও ইসরাফীলের নাম নিয়েছেন, আর ডেকেছেন তাদের রবকে। এটি আছে সহীহ মুসলিমে (৭৭০)। বর্ণনাটি সাধারণ, এ আয়াতের সঙ্গে যুক্ত নয়, আর এর পুরো শব্দ আছে ২৭:৭৮ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Unseen Hands in the Evidence",
+          "bn": "প্রমাণের সারিতে অদেখা হাত"
+        },
+        "p": [
+          {
+            "en": "Why swear by them at all? Al-Baghawi answers at this very verse, and for all the oaths together: He swore by these things because of what is in them of indication of His making and His power. Ibn Kathir names what the swearing is for: it is an oath from Allah that the Resurrection will take place. The article on 51:6 follows that promise through.",
+            "bn": "তাদের শপথ কেন? বাগাভী ঠিক এ আয়াতেই জবাব দেন, আর সব কটি শপথের জন্য একসঙ্গে: এসব জিনিসে তাঁর সৃষ্টি ও ক্ষমতার প্রমাণ আছে বলেই তিনি এগুলোর শপথ করেছেন। শপথ কোন কথার জন্য, তা বলেন ইবন কাসীর: এ হলো আল্লাহর পক্ষ থেকে শপথ যে পুনরুত্থান অবশ্যই ঘটবে। সেই ওয়াদার কথা আছে ৫১:৬ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Three of the oaths point to things people see. The fourth points to servants whom ordinary eyes do not see, though what they bring is met every day. As-Sa'di has them set over affairs of this world and of the Hereafter alike. On that wording, and this step is the article's and not his, the promise sworn to in 51:5 is no stranger to those sworn by in 51:4.",
+            "bn": "তিনটি শপথ মানুষের দেখা জিনিসের দিকে ইশারা করে। চতুর্থটি ইশারা করে এমন বান্দাদের দিকে, সাধারণ চোখ যাদের দেখে না, অথচ তারা যা নিয়ে আসে তার দেখা মেলে প্রতিদিন। সা'দীর কথায় তারা দুনিয়ার বিষয়েরও দায়িত্বে, আখিরাতের বিষয়েরও। এই কথা ধরে আরেক ধাপ এগোলে, আর ধাপটা এই লেখার, তাঁর নয়, দেখা যায় ৫১:৫ আয়াতের ওয়াদা ৫১:৪ আয়াতের বান্দাদের কাছে অচেনা কিছু নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Garden Watered by Name",
+          "bn": "নাম ধরে সেচ পাওয়া বাগান"
+        },
+        "p": [
+          {
+            "en": "One narration, which no commentary read here links to this verse, shows a share on its way to its owner. In Sahih Muslim (2984), Abu Hurayra (RA) relates from the Prophet ﷺ that a man in open country heard a voice in a cloud: \"Irrigate the garden of so and so.\" He followed the water to a man working in his garden, asked his name, and it was the name he had heard. The report does not say whose voice it was.",
+            "bn": "একটি বর্ণনায় দেখা যায়, একজনের ভাগ কীভাবে তার কাছে পৌঁছাচ্ছে। এখানে পড়া কোনো তাফসীর অবশ্য একে এ আয়াতের সঙ্গে যুক্ত করেনি। সহীহ মুসলিমে (২৯৮৪) আবু হুরায়রা (রাঃ) নবী ﷺ থেকে বর্ণনা করেন, খোলা প্রান্তরে এক লোক মেঘের ভেতর একটি আওয়াজ শুনল: \"অমুকের বাগানে পানি দাও।\" (আমাদের অনুবাদ) পানির পিছু পিছু গিয়ে সে দেখল, এক লোক নিজের বাগানে কাজ করছে। নাম জিজ্ঞেস করতেই জানা গেল, এ সেই নাম যা সে শুনেছিল। আওয়াজটি কার, বর্ণনায় তা নেই।"
+          },
+          {
+            "en": "Asked what he did with the garden, the man said that he looked at what it yielded and divided it: a third given in charity, a third eaten by him and his family, a third put back into the land. The water had come without his arranging it. What was left to him was the next division, which begins once a share is in a person's hands. A salary, a free hour, a skill, good health: each arrives as a portion, and each waits to be portioned again.",
+            "bn": "বাগান দিয়ে কী করে জিজ্ঞেস করলে লোকটি বলল, যা ফলন হয় তা দেখে সে ভাগ করে: এক-তৃতীয়াংশ সদকা, এক-তৃতীয়াংশ নিজের ও পরিবারের খাবার, এক-তৃতীয়াংশ আবার জমিতেই ফিরিয়ে দেওয়া। পানি এসেছিল তার কোনো ব্যবস্থা ছাড়াই। তার হাতে ছিল পরের ভাগটা, যে ভাগ শুরু হয় নিজের অংশ হাতে আসার পর। বেতন, অবসরের একটি ঘণ্টা, কোনো দক্ষতা, সুস্থ শরীর: প্রতিটিই আসে ভাগ হয়ে, আর প্রতিটিই আবার ভাগ হওয়ার অপেক্ষায় থাকে।"
+          },
+          {
+            "en": "One limit needs stating plainly. The verse says that matters are distributed; it does not say what was apportioned to anyone, or why. No one may look at another person's wealth or poverty, health or illness, gain or loss, and claim to read in it whether Allah is pleased with them or what they deserved. The verse licenses no such knowledge. What it offers is steadiness: whatever is on its way is with servants who, in as-Sa'di's account, neither overstep their measure nor cut it short.",
+            "bn": "একটা সীমা সোজাসুজি বলে রাখা দরকার। আয়াতটি বলে বিষয় বণ্টন হয়। কার ভাগে কী পড়েছে, কেন পড়েছে, তা বলে না। কারও সম্পদ বা অভাব, সুস্থতা বা অসুখ, লাভ বা ক্ষতি দেখে কেউ দাবি করতে পারে না যে আল্লাহ তার উপর সন্তুষ্ট কি না, বা সে কীসের যোগ্য ছিল, তা সে জেনে গেছে। এমন জানার কোনো অনুমতি এ আয়াত দেয় না। আয়াতটি যা দেয় তা হলো মনের স্থিরতা: যা আসার পথে আছে, তা এমন বান্দাদের কাছে, যারা সা'দীর কথায় নিজের মাপ ছাড়িয়ে যায় না, কমিয়েও দেয় না।"
+          }
+        ]
+      }
+    ]
+  },
   "51:6": {
     "sections": [
       {
