@@ -4623,6 +4623,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "18:52": {
+    "sections": [
+      {
+        "h": {
+          "en": "An Order, Not a Question",
+          "bn": "প্রশ্ন নয়, সরাসরি আদেশ"
+        },
+        "p": [
+          {
+            "en": "Wa-yawma yaqulu nadu shuraka'iya lladhina za'amtum: and the Day He will say, call My partners, the ones you claimed. In thirteen Arabic words the verse tells a whole scene: an order, a cry, a silence, and then something set between them, mawbiqan. Much of this is told elsewhere and has its own reflection: the same cry and silence in 28:64, the question about the partners in 6:22, the worshipped disowning their worshippers in 16:86 and 46:6. What belongs to this verse alone is its last clause.",
+            "bn": "ওয়া ইয়াওমা ইয়াকূলু নাদূ শুরাকাইয়াল্লাযীনা যা'আমতুম: আর যেদিন তিনি বলবেন, ডাকো আমার শরীকদের, যাদের তোমরা দাবি করতে। মাত্র তেরোটি আরবি শব্দে আয়াতটি পুরো এক দৃশ্য বলে দেয়: একটা আদেশ, একটা আর্তনাদ, তারপর নীরবতা। সবশেষে তাদের মাঝে রাখা হয় কিছু একটা, মাওবিকা। এ দৃশ্যের অনেকটাই অন্য আয়াতে বলা হয়েছে, সেগুলোর আলাদা আলোচনাও আছে। একই ডাক আর একই নীরবতা ২৮:৬৪ আয়াতে, শরীকদের নিয়ে প্রশ্ন ৬:২২ আয়াতে, আর উপাস্যরা উপাসকদের অস্বীকার করছে ১৬:৮৬ ও ৪৬:৬ আয়াতে। একান্তভাবে এ আয়াতের যা, তা হলো এর শেষ অংশ।"
+          },
+          {
+            "en": "The opening has a turn of its own too. By our own count, four other verses carry the words My partners, and in each they sit inside a question, ayna shuraka'i, where are My partners (16:27, 28:62, 28:74, 41:47). Here they sit inside an order: call them. Al-Qurtubi still hears the question in it, and he glosses the order as: call those you made partners with Me, and let them protect you from My punishment. Ibn Kathir says it is spoken in front of all the witnesses, as a rebuke.",
+            "bn": "শুরুটাতেও নিজস্ব একটা ভঙ্গি আছে। আমাদের নিজেদের গণনায় 'আমার শরীকেরা' কথাটা আরও চারটি আয়াতে এসেছে, আর প্রতিবারই প্রশ্নের ভেতরে: আইনা শুরাকাঈ, কোথায় আমার শরীকেরা (১৬:২৭, ২৮:৬২, ২৮:৭৪, ৪১:৪৭)। এখানে তা এসেছে আদেশের ভেতরে: ডাকো তাদের। কুরতুবী তবু এর মধ্যে সেই প্রশ্নটাই শুনতে পান। আদেশটার ব্যাখ্যা তিনি দেন এভাবে: যাদের তোমরা আমার সঙ্গে শরীক করেছিলে তাদের ডাকো, তারা আমার শাস্তি থেকে তোমাদের বাঁচাক। ইবন কাসীর বলেন, কথাটা বলা হবে সব সাক্ষীর চোখের সামনে, ভর্ৎসনা হিসেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Partners Only by Claim",
+          "bn": "শরীক কেবল তাদের দাবিতেই"
+        },
+        "p": [
+          {
+            "en": "Why would Allah say My partners, when He has none? As-Sa'di answers in one word, bi-za'mikum, by your claim. The phrase follows their false claim, he says, for in truth Allah has no partner in the earth or in the heaven. Al-Baghawi names the partners as the idols, and al-Qurtubi says the words are spoken to those who worshipped idols. As for the verb, Hamza recited naqulu, We say, and the others yaqulu, He says, which al-Qurtubi ties to the wording My partners, not Our partners.",
+            "bn": "আল্লাহর তো কোনো শরীক নেই, তাহলে তিনি 'আমার শরীক' বললেন কেন? সা'দী জবাব দেন একটি শব্দে: বিযা'মিকুম, তোমাদের দাবি অনুযায়ী। তিনি বলেন, কথাটা এসেছে তাদের ভ্রান্ত দাবির সূত্র ধরে, নইলে আসলে আসমানে বা যমীনে আল্লাহর কোনো শরীক নেই। বাগাভীর মতে এ শরীক হলো মূর্তিগুলো। কুরতুবীও বলেন, কথাটা মূর্তিপূজারীদেরই বলা হবে। ক্রিয়াটি হামযা পড়েছেন নাকূলু, আমরা বলব; বাকিরা পড়েছেন ইয়াকূলু, তিনি বলবেন। কুরতুবী এই পাঠটিকে মেলান আয়াতের শব্দের সঙ্গে: এখানে আছে 'আমার শরীক', 'আমাদের শরীক' নয়।"
+          },
+          {
+            "en": "Za'amtum, you claimed, has already been heard in this passage. In 18:48 people stand before their Lord in rows and are told: you claimed that We would never make an appointment for you. There the verb is naj'ala, We would make; here it is ja'alna, We made. Setting the two side by side is our own observation, not a commentator's. They claimed there would be no meeting, and they are standing in it. They claimed partners for Allah, and what He makes is a mawbiq.",
+            "bn": "যা'আমতুম, তোমরা দাবি করেছিলে: শব্দটা একটু আগেই শোনা গেছে। ১৮:৪৮ আয়াতে মানুষ সারি বেঁধে রবের সামনে দাঁড়ানো, আর তাদের বলা হচ্ছে: তোমরা তো দাবি করেছিলে, আমি তোমাদের জন্য কখনো কোনো নির্ধারিত সময় রাখব না। সেখানে ক্রিয়াটি নাজ'আলা, আমি রাখব। এখানে জা'আলনা, আমি রেখে দিলাম। দুটিকে পাশাপাশি রাখাটা আমাদের নিজেদের পর্যবেক্ষণ, কোনো তাফসীরকারের নয়। তারা দাবি করেছিল, দেখা হওয়ার কোনো দিন নেই, অথচ সেই দিনেই তারা দাঁড়িয়ে। তারা দাবি করেছিল, আল্লাহর শরীক আছে, আর আল্লাহ যা রাখলেন তা এক মাওবিক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither Aid Nor Shield",
+          "bn": "সাহায্যও নয়, আড়ালও নয়"
+        },
+        "p": [
+          {
+            "en": "Fa-da'awhum fa-lam yastajibu lahum: so they call them, and they do not answer them. The call is a cry for rescue. At-Tabari puts it in a pair of verbs: they sought help from them, and they gave them no help. Al-Baghawi says they neither answered them nor came to their aid. Al-Qurtubi divides the failure in two: they did not answer by helping them, and they did not hold anything back from them. One is the aid that was wanted, the other is the shield, and neither came.",
+            "bn": "ফাদা'আওহুম ফালাম ইয়াসতাজীবূ লাহুম: তারা ওদের ডাকবে, কিন্তু ওরা সাড়া দেবে না। এ ডাক আসলে উদ্ধারের আর্তি। তাবারী কথাটা বলেন এক জোড়া ক্রিয়ায়: তারা ওদের কাছে সাহায্য চাইল, ওরা সাহায্য করল না। বাগাভীর কথায়, ওরা জবাবও দিল না, পাশেও দাঁড়াল না। কুরতুবী ব্যর্থতাটাকে দুই ভাগে দেখান: ওরা সাহায্য নিয়ে সাড়া দিল না, আবার তাদের উপর থেকে কিছু ঠেকিয়েও রাখল না। একটা হলো চাওয়া সাহায্য, অন্যটা বিপদের সামনে আড়াল। কোনোটাই এল না।"
+          },
+          {
+            "en": "As-Sa'di gives the reason. Judgement and dominion on that Day belong to Allah, he says, and no one owns an atom's weight of benefit, for himself or for anyone else. Ibn Kathir explains the order by the same need: call them today, so that they may save you from what you are in. He sets beside it 6:94, where the intercessors they claimed are not to be seen, and 19:81 and 19:82, where gods taken as a source of strength become opponents.",
+            "bn": "কারণটা বলেন সা'দী। সেদিন ফয়সালা আর রাজত্ব আল্লাহর। নিজের জন্য হোক বা অন্যের জন্য, অণু পরিমাণ উপকারের মালিকও কেউ নয়। ইবন কাসীরও আদেশটা ব্যাখ্যা করেন সেই প্রয়োজনের দিক থেকে: আজ ওদের ডাকো, তোমরা যে অবস্থায় পড়েছ তা থেকে ওরা তোমাদের উদ্ধার করুক। এর পাশে তিনি রাখেন ৬:৯৪ আয়াত, যেখানে তাদের দাবি করা সুপারিশকারীদের দেখাই মেলে না। আরও রাখেন ১৯:৮১ ও ১৯:৮২ আয়াত, যেখানে শক্তির উৎস ভেবে গ্রহণ করা উপাস্যরা হয়ে যায় প্রতিপক্ষ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word From Perishing",
+          "bn": "যে শব্দের গোড়ায় ধ্বংস"
+        },
+        "p": [
+          {
+            "en": "Then comes the clause no other verse has: wa-ja'alna baynahum mawbiqan, and We put between them a mawbiq. At-Tabari explains the word from Arabic speech. The Arabs say awbaqta fulanan, he writes, when you have destroyed a man, and of a man who perishes they say wabaqa. His proof from the Qur'an is 42:34, aw yubiqhunna bima kasabu, or He destroys them for what they earned, said of ships at sea. By our count the root appears in these two verses only, there as a verb and here as a noun.",
+            "bn": "এরপর সেই অংশ, যা আর কোনো আয়াতে নেই: ওয়া জা'আলনা বাইনাহুম মাওবিকা, আর আমি তাদের মাঝে রেখে দিলাম এক মাওবিক। তাবারী শব্দটা বোঝান আরবদের মুখের ভাষা দিয়ে। তিনি লেখেন, কাউকে ধ্বংস করে দিলে আরবরা বলে আওবাকতা ফুলানান। আর যে নিজে ধ্বংস হয়, তার বেলায় বলে ওয়াবাকা। কুরআন থেকে তাঁর দলিল ৪২:৩৪, আও ইউবিকহুন্না বিমা কাসাবূ, অথবা তাদের কৃতকর্মের কারণে তিনি সেগুলো ধ্বংস করে দেন। কথাটা সাগরের জাহাজ নিয়ে। আমাদের গণনায় কুরআনে এ ধাতু এসেছে শুধু এই দুই আয়াতে: সেখানে ক্রিয়া হয়ে, এখানে বিশেষ্য হয়ে।"
+          },
+          {
+            "en": "Al-Qurtubi takes the shape of the word from al-Jawhari: mawbiq is built like maw'id, an appointment. He also gives the saying awbaqathu dhunubuhu, his sins brought him to ruin. A well-known hadith uses the same root. Al-Bukhari (2766) records from Abu Hurayra (RA) that the Prophet ﷺ warned against seven sins, called in Arabic al-mubiqat, those that ruin, and the first he named was joining others with Allah in worship. It is a general narration, not tied to this verse; its wording is in the reflection on 4:10.",
+            "bn": "শব্দের গড়নটা কুরতুবী নেন জাওহারী থেকে: মাওবিক তৈরি হয়েছে মাও'ইদের ছাঁচে, যার অর্থ নির্ধারিত সময়। আরবদের একটা কথাও তিনি আনেন: আওবাকাতহু যুনূবুহু, তার গুনাহ তাকে ধ্বংস করেছে। একই ধাতু আছে সুপরিচিত এক হাদীসে। বুখারী (২৭৬৬) আবু হুরায়রা (রাঃ) থেকে বর্ণনা করেন, নবী ﷺ সাতটি গুনাহ থেকে সাবধান করেছেন। আরবিতে সেগুলোর নাম আল-মূবিকাত, যা ধ্বংস করে। প্রথমেই তিনি বলেছেন আল্লাহর ইবাদতে অন্যকে শরীক করার কথা। হাদীসটি সাধারণ, এ আয়াতের সঙ্গে যুক্ত নয়। এর পূর্ণ ভাষ্য আছে ৪:১০ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ruin, Valley or Enmity",
+          "bn": "ধ্বংস, উপত্যকা, নাকি শত্রুতা"
+        },
+        "p": [
+          {
+            "en": "What is this mawbiq? At-Tabari says the interpreters differed, and he sets out three answers. The first is enmity. Al-Hasan, through two chains, said that He put enmity between them on the Day of Resurrection, and at-Tabari explains between whom: the idolaters, and what they used to call on besides Allah. As-Sa'di keeps ruin as the meaning of the word, but he adds that the partners' enmity towards them, and their disowning of them, comes into the open at that moment.",
+            "bn": "এই মাওবিক তাহলে কী? তাবারী বলেন, এ নিয়ে ব্যাখ্যাকারদের মতভেদ আছে, আর তিনি তিনটি জবাব সাজান। প্রথমটি শত্রুতা। হাসান থেকে দুই সূত্রে এসেছে: কিয়ামতের দিন আল্লাহ তাদের মাঝে শত্রুতা রেখে দেবেন। কাদের মাঝে, তাবারী তা খুলে বলেন: এক দিকে মুশরিকরা, অন্য দিকে আল্লাহকে ছেড়ে যাদের তারা ডাকত। সা'দী শব্দটার অর্থ ধ্বংসই রাখেন। তবে তিনি যোগ করেন, তাদের প্রতি ওই শরীকদের শত্রুতা আর সম্পর্ক অস্বীকার ঠিক তখনই প্রকাশ হয়ে পড়বে।"
+          },
+          {
+            "en": "The second answer is ruin. Ibn 'Abbas (RA) said mahlikan, a place of ruin, and 'Arfaja the same; Qatada and ad-Dahhak said halakan, destruction. Ibn Zayd made it mutual: the mawbiq is the ruin in which some of them destroyed others. He then recited a line from later in this surah, wa-ja'alna li-mahlikihim maw'idan, and We set an appointment for their destruction (18:59). At-Tabari words this view in his own way: We made that act of theirs a ruin for them.",
+            "bn": "দ্বিতীয় জবাব ধ্বংস। ইবন আব্বাস (রাঃ) বলেছেন মাহলিকান, ধ্বংসের জায়গা; আরফাজাও তা-ই বলেছেন। কাতাদা ও দাহহাক বলেছেন হালাকান, ধ্বংস। ইবন যায়দ একে পারস্পরিক করে দেখেন: মাওবিক সেই ধ্বংস, যার মধ্যে তারা একে অন্যকে ধ্বংস করেছে। তারপর তিনি তিলাওয়াত করেন এ সূরারই একটু পরের কথা, ওয়া জা'আলনা লিমাহলিকিহিম মাও'ইদা, আর তাদের ধ্বংসের জন্য আমি রেখেছি এক নির্ধারিত সময় (১৮:৫৯)। এ মতটা তাবারী নিজের ভাষায় বলেন এভাবে: তাদের ওই কাজকেই আমি তাদের জন্য ধ্বংস বানিয়ে দিলাম।"
+          },
+          {
+            "en": "The third answer is a valley in Hell. Mujahid said so, and in al-Qurtubi's version he adds that the valley is called Mawbiq. A valley in Hell is reported from Anas (RA) too, and a river there from 'Ikrima; both describe what it holds, and that description is left in the books. 'Abdullah ibn 'Amr (RA) spoke of a deep valley by which the people of guidance are parted from the people of error on the Day of Resurrection. His valley divides, and his words do not place it in Hell.",
+            "bn": "তৃতীয় জবাব জাহান্নামের এক উপত্যকা। মুজাহিদ তা-ই বলেছেন, আর কুরতুবীর বর্ণনায় তিনি যোগ করেন, উপত্যকাটির নামই মাওবিক। আনাস (রাঃ) থেকেও জাহান্নামের এক উপত্যকার কথা এসেছে, আর ইকরিমা থেকে সেখানকার এক নদীর কথা। ওতে কী আছে, দুজনেই তার বিবরণ দেন; সে বিবরণ এখানে আর তোলা হলো না। আবদুল্লাহ ইবন আমর (রাঃ) বলেছেন এক গভীর উপত্যকার কথা, যা দিয়ে কিয়ামতের দিন হেদায়াতের পথের মানুষ আর ভ্রান্ত পথের মানুষকে আলাদা করা হবে। তাঁর উপত্যকার কাজ ভাগ করা। সেটা জাহান্নামে, এমন কথা তাঁর বর্ণনায় নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ruin First, Then Its Form",
+          "bn": "আগে ধ্বংস, তারপর তার রূপ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari judges the second answer nearest to the truth, that of Ibn 'Abbas (RA) and those who agreed with him, because of how the Arabs use the word. Yet he shuts no door. The ruin placed between these idolaters may be the valley 'Abdullah ibn 'Amr (RA) spoke of, he says, and it may be the enmity al-Hasan spoke of. Ibn Kathir weighs it in much the same way: from the context the apparent meaning is ruin, and it may be a valley in Hell or something else.",
+            "bn": "তাবারীর বিচারে দ্বিতীয় জবাবটাই সত্যের সবচেয়ে কাছে, অর্থাৎ ইবন আব্বাস (রাঃ) ও তাঁর সঙ্গে যাঁরা একমত তাঁদের কথা। কারণ আরবরা শব্দটা এভাবেই ব্যবহার করে। তবু তিনি কোনো দরজা বন্ধ করেন না। তিনি বলেন, এই মুশরিকদের মাঝে রাখা ধ্বংসটা আবদুল্লাহ ইবন আমর (রাঃ)-এর বলা উপত্যকাও হতে পারে, আবার হাসানের বলা শত্রুতাও হতে পারে। ইবন কাসীরও প্রায় একইভাবে মাপেন: প্রসঙ্গ থেকে যে অর্থ ফুটে ওঠে তা ধ্বংস, তবে তা জাহান্নামের কোনো উপত্যকা বা অন্য কিছুও হতে পারে।"
+          },
+          {
+            "en": "Two more readings come from scholars of the language. Ibn al-A'rabi, in al-Baghawi and al-Qurtubi, says that whatever stands as a barrier between two things is a mawbiq. Abu 'Ubayda, in al-Qurtubi, reads it as an appointment for destruction. At-Tabari reports something close to this from a scholar of Basra he does not name, who took the word as an appointed time and cited a line of poetry. Ruin, valley, enmity, barrier, appointment: the five are kept here side by side.",
+            "bn": "আরও দুটি ব্যাখ্যা আসে ভাষাবিদদের কাছ থেকে। বাগাভী ও কুরতুবী দুজনেই ইবনুল আরাবীর কথা আনেন: দুই জিনিসের মাঝে যা-ই আড়াল হয়ে দাঁড়ায়, তা-ই মাওবিক। কুরতুবীর বর্ণনায় আবু উবায়দা শব্দটা পড়েন ধ্বংসের নির্ধারিত সময় হিসেবে। এর কাছাকাছি একটা কথা তাবারী আনেন বসরার এক ভাষাবিদ থেকে, যাঁর নাম তিনি দেন না। ওই ভাষাবিদ শব্দটাকে নির্ধারিত সময় অর্থে নিয়েছেন, আর দলিল হিসেবে এনেছেন কবিতার একটা চরণ। ধ্বংস, উপত্যকা, শত্রুতা, আড়াল, নির্ধারিত সময়: পাঁচটিই এখানে পাশাপাশি রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Stands on Either Side",
+          "bn": "কার আর কার মাঝে"
+        },
+        "p": [
+          {
+            "en": "Baynahum, between them, does not say between whom. At-Tabari, as-Sa'di and al-Muyassar take it as the idolaters and what they worshipped, and al-Baghawi puts the idols and their worshippers first. Ibn Kathir reads the context the same way and draws it out: these idolaters have no road to the gods they claimed in the world, He parts them in the Hereafter, and neither side can get through to the other, for between them lie ruin and great terror. Al-Qurtubi compares 10:28, which tells of such a parting.",
+            "bn": "বাইনাহুম, তাদের মাঝে: কাদের মাঝে, শব্দটা তা বলে না। তাবারী, সা'দী ও মুয়াসসারের মতে এক পাশে মুশরিকরা, অন্য পাশে তারা যাদের ইবাদত করত। বাগাভীও প্রথমে রাখেন মূর্তি আর মূর্তিপূজারীদের কথা। ইবন কাসীর প্রসঙ্গ থেকে একই অর্থ নেন আর তা খুলে বলেন: দুনিয়ায় যাদের উপাস্য বলে দাবি করত, তাদের কাছে পৌঁছানোর কোনো পথ এই মুশরিকদের নেই। আখিরাতে আল্লাহ তাদের আলাদা করে দেবেন। এক পক্ষ আরেক পক্ষের কাছে যেতে পারবে না, কারণ মাঝখানে ধ্বংস আর ভয়াবহ আতঙ্ক। কুরতুবী এর সঙ্গে মেলান ১০:২৮ আয়াত, সেখানেও এমন আলাদা করার কথা আছে।"
+          },
+          {
+            "en": "Others hear two different groups. 'Abdullah ibn 'Amr (RA) speaks of the people of guidance being parted from the people of error. Al-Baghawi records that view under it is said. Al-Qurtubi reports from Ibn 'Abbas (RA): We put a barrier between the believers and the disbelievers, and there it is the idols and their worshippers that come under it is said. If this reading is taken, Ibn Kathir says, the verse is like 30:14, 30:43 and 36:59, where people are separated on that Day.",
+            "bn": "অন্যরা এখানে দেখেন ভিন্ন দুটি দল। আবদুল্লাহ ইবন আমর (রাঃ)-এর কথায় হেদায়াতের পথের মানুষ আলাদা হয়ে যাবে ভ্রান্ত পথের মানুষ থেকে। বাগাভী এ মত আনেন 'বলা হয়' বলে। কুরতুবী ইবন আব্বাস (রাঃ) থেকে আনেন: মুমিন আর কাফিরদের মাঝে আমি এক আড়াল রেখে দিলাম। তাঁর কাছে বরং মূর্তি আর মূর্তিপূজারীদের কথাটাই এসেছে 'বলা হয়' বলে। ইবন কাসীর বলেন, এই ব্যাখ্যা নিলে আয়াতটি হয় ৩০:১৪, ৩০:৪৩ ও ৩৬:৫৯ আয়াতের মতো, যেখানে সেদিন মানুষকে আলাদা করে দেওয়ার কথা আছে।"
+          },
+          {
+            "en": "The name of Ibn 'Abbas (RA) therefore stands in three places. At-Tabari and Ibn Kathir cite him for ruin, al-Baghawi for a valley in the Fire, and al-Qurtubi for the barrier between believers and disbelievers. Each is given here as its own source has it, and none of them explains how the three reports fit together. Whichever two sides are meant, though, the parting is Allah's own doing: ja'alna, We made.",
+            "bn": "ইবন আব্বাস (রাঃ)-এর নাম তাই তিন জায়গায় পাওয়া যায়। তাবারী ও ইবন কাসীর তাঁর কথা আনেন ধ্বংস অর্থে, বাগাভী আনেন আগুনের এক উপত্যকা অর্থে, আর কুরতুবী আনেন মুমিন ও কাফিরদের মাঝের আড়াল অর্থে। যাঁর কিতাবে যেমন আছে, এখানে তেমনই রাখা হলো। তিনটি বর্ণনা কীভাবে একসঙ্গে মেলে, তাঁদের কেউ তা বলেননি। তবে যে দুই পক্ষই উদ্দেশ্য হোক, আলাদা করার কাজটা আল্লাহর নিজের: জা'আলনা, আমি রেখে দিলাম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Bond Is the Ruin",
+          "bn": "বন্ধনটাই যখন ধ্বংস"
+        },
+        "p": [
+          {
+            "en": "One more reading changes the sentence without changing a letter. Al-Farra', quoted by al-Baghawi and by al-Qurtubi, says: He made their tawasul in the world, the tie they kept with each other, a ruin for them in the Hereafter. Al-Baghawi explains how. On this view bayn is not the space between two sides but the joining itself, as in 6:94 for those who recite baynukum there, your bond has been severed. The verse then says: We made their bond a mawbiq.",
+            "bn": "আরেকটি ব্যাখ্যা একটা হরফও না বদলে বাক্যটার অর্থ বদলে দেয়। বাগাভী ও কুরতুবী দুজনেই ফাররার কথা আনেন: দুনিয়ায় তাদের তাওয়াসুল, অর্থাৎ পরস্পরের সঙ্গে রাখা সম্পর্ককে আল্লাহ আখিরাতে তাদের জন্য ধ্বংস বানিয়ে দিলেন। কীভাবে, তা বোঝান বাগাভী। এ মতে 'বাইন' মানে দুই পক্ষের মাঝের ফাঁক নয়, বরং জোড়াটাই। ৬:৯৪ আয়াতে যাঁরা বাইনুকুম পড়েন, তাঁদের পাঠে অর্থটা এমনই: তোমাদের বন্ধন ছিঁড়ে গেছে। তখন এ আয়াতের অর্থ দাঁড়ায়: আমি তাদের বন্ধনকেই বানিয়ে দিলাম মাওবিক।"
+          },
+          {
+            "en": "Heard this way, nothing new has to be placed between them on that Day. What joined them was already there, kept up through a whole life in the world, and that very tie is shown to be their ruin. In 6:94 the bond is cut; here, on al-Farra's reading, the bond is what destroys. It comes close to Ibn Zayd's words about people who destroyed each other, and to at-Tabari's line about their own act. The comparison is ours; the commentators give these readings separately.",
+            "bn": "এভাবে শুনলে সেদিন তাদের মাঝে নতুন কিছু এনে রাখার দরকার পড়ে না। যা তাদের জুড়ে রেখেছিল তা তো আগে থেকেই ছিল, দুনিয়ার গোটা জীবন ধরে টিকিয়ে রাখা। সেই সম্পর্কটাই দেখা দেয় তাদের ধ্বংস হয়ে। ৬:৯৪ আয়াতে বন্ধন ছিঁড়ে যায়; এখানে ফাররার ব্যাখ্যায় বন্ধনই ধ্বংস করে। ইবন যায়দ বলেছিলেন একে অন্যকে ধ্বংস করা মানুষের কথা, আর তাবারী বলেছিলেন তাদের নিজেদের কাজের কথা। এ ব্যাখ্যা দুটোরই কাছাকাছি। তুলনাটা আমাদের; তাফসীরকারেরা ব্যাখ্যাগুলো আলাদা আলাদাই দিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before the Order Is Given",
+          "bn": "আদেশ আসার আগেই"
+        },
+        "p": [
+          {
+            "en": "The commentaries read here attach no hadith to this verse and give no occasion for its revelation; what they bring are sayings of Companions and of those after them. One thing needs saying plainly. The verse describes idolaters on the Day of Resurrection and what they worshipped. It names no living person and no community of today, and it licenses nothing against anyone: no insult, no harm, no verdict on where a neighbour will stand that Day.",
+            "bn": "এখানে যেসব তাফসীর পড়া হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেনি, নাযিলের কোনো উপলক্ষও বলেনি। তাঁরা এনেছেন সাহাবী ও তাঁদের পরের যুগের মানুষদের কথা। একটা বিষয় সোজাসুজি বলা দরকার। আয়াতটি বর্ণনা করে কিয়ামতের দিনের মুশরিকদের কথা, আর তারা যাদের ইবাদত করত তাদের কথা। আজকের কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের নাম এতে নেই। কারও বিরুদ্ধে কোনো কিছুর অনুমতিও এ আয়াত দেয় না: অপমান নয়, ক্ষতি নয়, সেদিন কোন প্রতিবেশী কোথায় দাঁড়াবে সে রায়ও নয়।"
+          },
+          {
+            "en": "For the reader it is a question about ties. Most of what we lean on is no idol, and nobody should call it one. Yet a person can usually tell which of his bonds make it easier to do right, and which he keeps alive by giving up a little truth each time. The order to call will come on a Day when calling changes nothing. Today it still does. A need can be taken to Allah first, and a friendship that pulls both sides down can be turned, gently, towards Him.",
+            "bn": "পাঠকের জন্য আয়াতটি সম্পর্ক নিয়ে একটা প্রশ্ন। আমরা যেসবে ভর দিই তার বেশির ভাগই মূর্তি নয়, সেগুলোকে মূর্তি বলাও কারও উচিত নয়। তবু মানুষ সাধারণত বুঝতে পারে, কোন সম্পর্ক তার জন্য ভালো কাজ সহজ করে দেয়, আর কোনটা সে টিকিয়ে রাখে প্রতিবার একটু একটু করে সত্য ছেড়ে দিয়ে। ডাকার আদেশটা আসবে এমন দিনে, যেদিন ডেকে কিছু বদলাবে না। আজ এখনো বদলায়। প্রয়োজনটা আগে আল্লাহর কাছে নেওয়া যায়। আর যে বন্ধুত্ব দুজনকেই নিচে টানছে, তাকে আলতো করে তাঁর দিকে ফেরানো যায়।"
+          }
+        ]
+      }
+    ]
+  },
   "18:54": {
     "sections": [
       {

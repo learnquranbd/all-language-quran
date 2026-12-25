@@ -62853,6 +62853,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "If Allah has given you ease or influence, be the first to obey Him; others follow what you do, so correct yourself while there is still time.",
     "lessonBn": "আল্লাহ আপনাকে সচ্ছলতা বা প্রভাব দিয়ে থাকলে তাঁর হুকুম মানায় আপনিই আগে থাকুন। অন্যরা আপনাকে দেখে চলে, তাই সময় থাকতে নিজেকে শুধরে নিন।"
+  },
+  "18:52": {
+    "reflectionEn": "On that Day the One who has no partner will say: call My partners, the ones you claimed. The word is theirs, handed back to them. They will call, and the help they counted on will not come. Between the callers and the called, the verse leaves a single word, and its root is ruin. I read this and think of my own ties. Some rest on Allah. Others, if I am honest, rest on a hope that someone else will save me, and I keep them alive by small surrenders. A tie can feel strong for a whole lifetime and still be leading me away. Calling still helps today. Whom do I call first, and which of my bonds would I be glad to find standing on that Day?",
+    "reflectionBn": "সেদিন তিনি, যাঁর কোনো শরীক নেই, বলবেন: ডাকো আমার শরীকদের, যাদের তোমরা দাবি করতে। কথাটা তাদেরই, তাদের হাতেই ফিরিয়ে দেওয়া। তারা ডাকবে, কিন্তু যে সাহায্যের ভরসায় ছিল তা আসবে না। যারা ডাকল আর যাদের ডাকা হলো, তাদের মাঝে আয়াত রেখে দেয় একটাই শব্দ, যার গোড়ায় আছে ধ্বংস। পড়তে পড়তে নিজের সম্পর্কগুলোর কথা ভাবি। কিছু সম্পর্ক আল্লাহর উপর দাঁড়ানো। আর কিছু, সত্যি বলতে, দাঁড়িয়ে আছে এই আশায় যে অন্য কেউ আমাকে বাঁচাবে। বারবার একটু একটু হার মেনে আমি সেগুলো টিকিয়ে রাখি। একটা বন্ধন সারা জীবন মজবুত মনে হতে পারে, অথচ নিয়ে যেতে পারে দূরে, ভুল দিকে। আজ ডাকলে এখনো কাজ হয়। আমি প্রথমে কাকে ডাকি? আর আমার কোন বন্ধনটা সেদিন অটুট দেখলে আমি খুশি হব?",
+    "pointsEn": [
+      "When trouble comes, whose name do I call first, before I have had time to think about it?",
+      "What do I lean on that has never really been tested, only claimed?",
+      "Which of my close ties draws me towards Allah, and which one quietly draws me away from Him?",
+      "Is there something I keep doing only to hold on to a person's approval, though I know it is wrong?",
+      "If one bond in my life had to be rebuilt around Allah this month, which would it be, and what would the first step look like?"
+    ],
+    "pointsBn": [
+      "বিপদ এলে ভেবে দেখার সময় পাওয়ার আগেই আমার মুখে প্রথম কার নাম আসে?",
+      "কোন জিনিসে আমি ভরসা করি, যা কখনো সত্যি সত্যি যাচাই হয়নি, শুধু মুখেই দাবি করা হয়েছে?",
+      "আমার কাছের সম্পর্কগুলোর মধ্যে কোনটা আমাকে আল্লাহর দিকে টানে, আর কোনটা চুপচাপ তাঁর কাছ থেকে সরিয়ে নেয়?",
+      "এমন কিছু কি আছে, যা ভুল জেনেও আমি করে যাচ্ছি শুধু কারও মন ধরে রাখতে?",
+      "এ মাসে যদি আমার একটা সম্পর্ক আল্লাহকে কেন্দ্র করে নতুন করে গড়তে হয়, সেটা কোনটা হবে, আর প্রথম পদক্ষেপটা কেমন হবে?"
+    ],
+    "lessonEn": "Call on Allah alone now, while calling still helps, and build your ties around Him: a bond that leads away from Him can feel like support today and prove to be ruin.",
+    "lessonBn": "ডাকলে কাজ হয়, এমন সময় এখনো আছে, তাই শুধু আল্লাহকেই ডাকুন আর সম্পর্কগুলো গড়ুন তাঁকে ঘিরে। যে বন্ধন তাঁর কাছ থেকে দূরে নিয়ে যায়, আজ তা ভরসা মনে হলেও শেষে তা ধ্বংস হয়ে দেখা দিতে পারে।"
   }
 };
 
