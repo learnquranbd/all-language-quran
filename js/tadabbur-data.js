@@ -63953,6 +63953,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Slow down before you pray in anger. Allah in His kindness leaves many of our harsh prayers unanswered; thank Him for that, and ask Him for good instead.",
     "lessonBn": "রাগের মাথায় দোয়া করার আগে থামুন। আমাদের অনেক কঠিন দোয়া আল্লাহ দয়া করেই কবুল করেন না। সেজন্য তাঁর শোকর করুন, আর তাঁর কাছে কল্যাণ চান।"
+  },
+  "33:5": {
+    "reflectionEn": "A man has been going by another man's name. The verse asks that his own be given back: call them by their fathers, that is more just with Allah. Then it thinks of the person who has no father's name to return to, and it does not leave a blank there. It says: your brothers in religion. Nobody is sent away nameless. And because tongues slip and records go missing, it lifts the blame from an honest mistake and looks at what the heart set out to do. Nothing here makes light of those who take in a child and raise them with love. It asks that love and truth live in the same house. What do I call people, and is it true?",
+    "reflectionBn": "একজন মানুষ এতদিন অন্যের নামে পরিচিত ছিল। আয়াত বলছে, তার নিজের নামটা তাকে ফিরিয়ে দাও: তাদের ডাকো তাদের পিতার নামে, আল্লাহর কাছে এটাই বেশি ন্যায়সংগত। এরপর আয়াত ভাবে সেই মানুষটির কথা, যার ফিরে যাওয়ার মতো কোনো পিতার নাম জানা নেই। তার জায়গাটা সে ফাঁকা রাখে না। বলে দেয়: ওরা তোমাদের দ্বীনি ভাই। পরিচয়হীন করে কাউকে ফিরিয়ে দেওয়া হয় না। মুখ ফসকে যায়, পুরোনো তথ্যও হারিয়ে যায়। তাই সৎ ভুলের দায় তুলে নেওয়া হয়, দেখা হয় অন্তর কী চেয়েছিল। যাঁরা অন্যের সন্তানকে ঘরে তুলে মমতায় বড় করেন, তাঁদের এখানে একটুও ছোট করা হয়নি। চাওয়া শুধু এই, ভালোবাসা আর সত্য যেন একই ঘরে থাকে। আমি মানুষকে কী নামে ডাকি, আর সেটা কি সত্যি?",
+    "pointsEn": [
+      "Whose real name, family or story have I let slip away because another version was easier to say?",
+      "When I do not know where a person comes from, do I reach first for curiosity, or for the word brother or sister?",
+      "Have I ever used someone's parentage, or the lack of it, to make them feel smaller?",
+      "Which of my recent mistakes was truly a slip, and which did my heart intend before my tongue spoke?",
+      "Who do I know that is raising a child not born to them, and how could I make their week lighter?"
+    ],
+    "pointsBn": [
+      "কার আসল নাম, পরিবার বা জীবনের কথা আমি হারিয়ে যেতে দিয়েছি, কারণ অন্যভাবে বলাটা সহজ ছিল?",
+      "কারও শেকড় কোথায় তা না জানলে আমার মনে আগে কী আসে, কৌতূহল, নাকি ভাই বা বোন ডাকটা?",
+      "কারও বংশপরিচয়, কিংবা তা না থাকা, কখনো কি আমি তাকে ছোট করার কাজে লাগিয়েছি?",
+      "আমার সাম্প্রতিক ভুলগুলোর কোনটা সত্যিই মুখ ফসকে হয়েছে, আর কোনটা মুখে আসার আগেই অন্তর চেয়ে রেখেছিল?",
+      "আমার চেনা কে এমন একটি শিশুকে বড় করছেন, যে তাঁর গর্ভের বা ঔরসের নয়? এ সপ্তাহে তাঁর ভার আমি কীভাবে একটু হালকা করতে পারি?"
+    ],
+    "lessonEn": "Give every person their true name, and where a name is missing give them brotherhood; be careful with the truth, and leave honest mistakes to Allah's mercy.",
+    "lessonBn": "প্রত্যেক মানুষকে তার সত্য পরিচয়ে ডাকুন, পরিচয় জানা না থাকলে ভাই বলে কাছে টানুন। সত্যের ব্যাপারে যত্নবান থাকুন, আর সৎ ভুল ছেড়ে দিন আল্লাহর রহমতের উপর।"
   }
 };
 

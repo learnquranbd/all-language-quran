@@ -471,6 +471,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "33:5": {
+    "sections": [
+      {
+        "h": {
+          "en": "What to Say Instead",
+          "bn": "তাহলে কী বলে ডাকব"
+        },
+        "p": [
+          {
+            "en": "The verse before this, 33:4, took something away: Allah has not made your adopted sons your sons; that is only a saying in your mouths. This verse tells people what to say instead. Ud'uhum li-aba'ihim: call them by their fathers. As-Sa'di describes the movement: Allah now states openly that they are to leave the earlier practice, which carried a false statement, and to call these sons by the fathers who begot them.",
+            "bn": "আগের আয়াত, ৩৩:৪, একটা জিনিস সরিয়ে নিয়েছিল: তোমাদের পালকপুত্রদের আল্লাহ তোমাদের পুত্র বানাননি, ওটা কেবল তোমাদের মুখের কথা। তাহলে মানুষ তাদের কী বলে ডাকবে? এ আয়াত সেটাই শেখায়। উদঊহুম লিআবাইহিম: তাদের ডাকো তাদের পিতার নামে। সা'দী এই এগিয়ে যাওয়াটা ধরিয়ে দেন। আগের রীতির ভেতরে একটা মিথ্যা কথা ছিল, আল্লাহ এবার খোলাখুলি সেটা ছাড়তে বলছেন। ডাকতে বলছেন সেই পিতাদের নামে, যাঁরা তাদের জন্ম দিয়েছেন।"
+          },
+          {
+            "en": "At-Tabari makes it concrete. Trace those whom you joined to your own lineage back to their fathers, he says, and he hears the Prophet ﷺ himself addressed: join Zayd's lineage to his father Harithah, and do not call him Zayd ibn Muhammad. How Zayd came to carry that name is told in the reflection on 33:4, and the marriage that followed in the reflection on 33:37.",
+            "bn": "তাবারী কথাটাকে হাতে ধরা যায় এমন করে দেন। যাদের বংশ তোমরা নিজেদের সঙ্গে জুড়ে নিয়েছিলে, তাদের ফিরিয়ে দাও তাদের পিতার দিকে। তাঁর ব্যাখ্যায় এ সম্বোধন স্বয়ং নবী ﷺ-এর প্রতিও: যায়েদের বংশ তার পিতা হারিসার সঙ্গে যুক্ত করুন, তাকে যায়েদ ইবন মুহাম্মাদ বলে ডাকবেন না। যায়েদ (রাঃ) কীভাবে ওই নাম পেয়েছিলেন, তা আছে ৩৩:৪ আয়াতের আলোচনায়। পরের বিয়ের কথা আছে ৩৩:৩৭ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Custom Being Undone",
+          "bn": "যে রীতি ভাঙা হল"
+        },
+        "p": [
+          {
+            "en": "What was the old practice? Al-Qurtubi passes on a description. In the age of ignorance, when a man admired another's toughness and wit, he would join him to himself, assign him a male child's share of his inheritance, and the man would be called after him, so-and-so son of so-and-so. In that description it is a person's descent that changes hands. The care of a child in need is not what it describes.",
+            "bn": "পুরোনো রীতিটা আসলে কেমন ছিল? কুরতুবী একটা বর্ণনা তুলে ধরেন। জাহিলিয়াতে কোনো পুরুষের শক্তি-সামর্থ্য আর বুদ্ধি-চাতুর্য কারও ভালো লেগে গেলে সে তাকে নিজের সঙ্গে জুড়ে নিত। নিজের মিরাস থেকে তাকে দিত ছেলের সমান ভাগ। লোকেও তাকে ডাকত তারই ছেলে বলে, অমুকের ছেলে অমুক। এ বর্ণনায় যা হাতবদল হচ্ছে তা একজন মানুষের বংশপরিচয়। অসহায় কোনো শিশুর লালনপালনের কথা এখানে নেই।"
+          },
+          {
+            "en": "'A'ishah (RA) recalls the change from inside a household. In al-Bukhari (5088) she tells how Abu Hudhayfa adopted Salim, as the Prophet ﷺ had adopted Zayd, and how an adopted man used to be called after his adopter and inherit from him, until Allah revealed these words. Then such men were returned to their fathers, and whoever had no known father became a mawla and a brother in religion. This is a summary, not a quotation. An-Nahhas, in al-Qurtubi, says the verse abrogated the adoption people had practised; Ibn Kathir says it abrogated what had been allowed at the beginning of Islam.",
+            "bn": "একটা পরিবারের ভেতর থেকে এই বদলের কথা শোনান আয়েশা (রাঃ)। বুখারীর বর্ণনায় (৫০৮৮) তিনি বলেন, নবী ﷺ যেমন যায়েদকে পালকপুত্র করেছিলেন, আবু হুযাইফা (রাঃ)-ও তেমনি সালিমকে করেছিলেন। তখন পালকপুত্রকে ডাকা হত গ্রহণকারীর নামে, সে তার মিরাসও পেত। তারপর আল্লাহ এ কথাগুলো নাযিল করলেন। তখন তাদের ফিরিয়ে দেওয়া হল নিজ নিজ পিতার পরিচয়ে। যার পিতা জানা গেল না, সে হল মাওলা ও দ্বীনি ভাই। এটি সারকথা, হুবহু উদ্ধৃতি নয়। কুরতুবীর উদ্ধৃতিতে নাহহাস বলেন, পালকপুত্র গ্রহণের যে চর্চা মানুষের মধ্যে ছিল, আয়াতটি তা রহিত করেছে। ইবন কাসীর বলেন, রহিত করেছে সেটা, ইসলামের শুরুতে যার অনুমতি ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "More Just, and Also Truer",
+          "bn": "বেশি ন্যায্য, বেশি সত্য"
+        },
+        "p": [
+          {
+            "en": "Huwa aqsatu 'inda llah: that is more just with Allah. Qatada, in at-Tabari, explains aqsat as more just, and al-Qurtubi and al-Baghawi say the same. At-Tabari adds two words of his own: calling them by their fathers is more just with Allah, truer and more correct than calling them by others and tracing them to men who claimed them though they were not their sons. As-Sa'di has more just, more upright and better guided.",
+            "bn": "হুয়া আকসাতু ইনদাল্লাহ: আল্লাহর কাছে এটাই বেশি ন্যায়সংগত। তাবারীর বর্ণনায় কাতাদা আকসাত শব্দের অর্থ করেন বেশি ইনসাফপূর্ণ। কুরতুবী ও বাগাভীও তা-ই বলেন। তাবারী নিজে আরও দুটি কথা যোগ করেন। যারা তাদের জন্ম না দিয়েও নিজের বলে দাবি করেছে, তাদের নামে ডাকার চেয়ে পিতার নামে ডাকা আল্লাহর কাছে বেশি ইনসাফের, বেশি সত্য আর বেশি সঠিক। সা'দী বলেন, বেশি ন্যায্য, বেশি সোজা, হেদায়েতের বেশি কাছে।"
+          },
+          {
+            "en": "The phrase aqsatu 'inda llah stands in 2:282 as well, where it describes writing down a debt, small or large, with its term. Setting them side by side is this reflection's own observation, not something the commentaries read here say. In both places a true record protects people. There it is a lender and a borrower; here it is a person whose descent would otherwise be written over by someone else's.",
+            "bn": "আকসাতু ইনদাল্লাহ কথাটি ২:২৮২ আয়াতেও আছে। সেখানে কথা হচ্ছে ঋণ নিয়ে, ছোট হোক বা বড়, মেয়াদসহ তা লিখে রাখার ব্যাপারে। আয়াত দুটিকে পাশাপাশি রাখা এ লেখার নিজস্ব পর্যবেক্ষণ। এখানে পড়া তাফসীরগুলো কথাটা বলেনি। দুই জায়গাতেই সঠিক তথ্য মানুষকে রক্ষা করে। সেখানে রক্ষা পায় ঋণদাতা আর ঋণগ্রহীতা। এখানে রক্ষা পায় এমন একজন, যার বংশপরিচয় নইলে অন্যের নামের নিচে চাপা পড়ে যেত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If No Father's Name Survives",
+          "bn": "পিতার নাম যখন অজানা"
+        },
+        "p": [
+          {
+            "en": "Fa-in lam ta'lamu aba'ahum: and if you do not know their fathers. The verse foresees the gap, and an-Nahhas, in al-Qurtubi, sets out an order for it. People were told to call the man by his known father. If he had no known father, they traced him to his wala', the tie with whoever had freed him. If he had no known wala' either, the speaker would say to him: my brother, meaning in religion. The passage then quotes 49:10, that the believers are but brothers.",
+            "bn": "ফাইন লাম তা'লামূ আবাআহুম: আর যদি তোমরা তাদের পিতাদের না জানো। এমন ফাঁক যে থাকবে, আয়াত তা আগেই ধরে নিয়েছে। কুরতুবীর উদ্ধৃতিতে নাহহাস এর একটা ক্রম দেখান। মানুষকে বলা হল, জানা পিতার নামে ডাকো। পিতা জানা না থাকলে তারা তাকে যুক্ত করত তার ওয়ালার সঙ্গে, মানে যে তাকে মুক্ত করেছে তার সঙ্গের সম্পর্কে। সেই ওয়ালাও জানা না থাকলে বলত: হে আমার ভাই, অর্থাৎ দ্বীনের ভাই। এরপর সেখানে উদ্ধৃত হয়েছে ৪৯:১০ আয়াত, মু'মিনরা তো পরস্পর ভাই।"
+          },
+          {
+            "en": "As-Sa'di turns the clause into a discipline of speech. If their fathers are known, they are called by them; if not, one stops at what is known of them, which is brotherhood in religion and allegiance. Do not suppose, he warns, that not knowing their fathers excuses calling them after those who adopted them, for the objection is not removed by that. He holds that leaving the old form is binding. The ruling is his, and it concerns descent.",
+            "bn": "সা'দী এ বাক্য থেকে কথা বলার একটা শৃঙ্খলা বের করেন। পিতা জানা থাকলে পিতার নামেই ডাকা হবে। জানা না থাকলে যতটুকু জানা আছে ততটুকুতেই থামতে হবে, আর তা হল দ্বীনি ভ্রাতৃত্ব ও বন্ধুত্ব। তিনি সাবধান করেন, পিতাকে না জানাটা যেন পালনকারীর নামে ডাকার অজুহাত না হয়, কারণ আপত্তির জায়গাটা এতে দূর হয় না। তাঁর মতে পুরোনো ডাক ছেড়ে দেওয়া বাধ্যতামূলক। বিধানটি তাঁর, আর এর বিষয় বংশপরিচয়।"
+          },
+          {
+            "en": "Ibn Kathir hears a kindness in it. They are your brothers in religion and your mawali, he says, in place of the lineage they missed. A father's name can be lost in many ways, and a child has no hand in any of them. The verse does not ask how it was lost. It gives a word of belonging at once, the same word believers use for each other.",
+            "bn": "ইবন কাসীর এখানে একটা মমতার সুর শোনেন। তাঁর কথায়, যে বংশপরিচয় তারা পায়নি, তার বদলে তারা পেল এই পরিচয়: তোমাদের দ্বীনি ভাই ও মাওলা। পিতার নাম কত ভাবেই না হারাতে পারে, আর তার কোনোটিতেই সন্তানের হাত থাকে না। আয়াত জানতে চায় না নামটা কীভাবে হারাল। সঙ্গে সঙ্গে তাকে আপন করে নেওয়ার একটা শব্দ দেয়, যে শব্দে মু'মিনরা একে অন্যকে ডাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Two Senses of Mawali",
+          "bn": "মাওয়ালী শব্দের দুই অর্থ"
+        },
+        "p": [
+          {
+            "en": "Wa-mawalikum: and your mawali. The word has more than a single sense, and the commentators choose between them. At-Tabari reads each half with its own condition: they are your brothers in religion if they belong to your faith, and your mawali if you are the ones who freed them, and they are not your sons. Al-Baghawi begins with freed men too, then records another view under the words it is said: your mawali are your allies in religion.",
+            "bn": "ওয়া মাওয়ালীকুম: আর তোমাদের মাওয়ালী। শব্দটির একাধিক অর্থ আছে, আর মুফাসসিররা তার মধ্য থেকে বেছে নেন। তাবারী দুই অংশকে দুটি শর্তসহ পড়েন। তারা তোমাদের দ্বীনি ভাই, যদি তারা তোমাদের ধর্মের মানুষ হয়। আর তোমাদের মাওয়ালী, যদি তোমরাই তাদের মুক্ত করে থাকো। তবে তারা তোমাদের ছেলে নয়। বাগাভীও শুরু করেন মুক্ত করা মানুষের অর্থ দিয়ে। এরপর 'বলা হয়' কথাটি দিয়ে আরেকটি মত আনেন: তোমাদের মাওয়ালী মানে দ্বীনের ক্ষেত্রে তোমাদের বন্ধু ও সহায়।"
+          },
+          {
+            "en": "As-Sa'di and the Muyassar take the second path. Your mawali in that, as-Sa'di writes, meaning in Allah's religion, so call them by the sincere brotherhood of faith and by allegiance upon it. On the first reading the word remembers that a person was once freed; on the second it speaks only of loyalty in faith. The two stand side by side in the commentaries, and on either of them the person is not left without a tie.",
+            "bn": "সা'দী ও মুয়াসসার ধরেন দ্বিতীয় পথটি। সা'দী লেখেন, এ ব্যাপারে তারা তোমাদের মাওয়ালী, অর্থাৎ আল্লাহর দ্বীনের ব্যাপারে। তাই তাদের ডাকো ঈমানের খাঁটি ভ্রাতৃত্বের নামে, আর সেই ভিত্তিতে গড়া বন্ধুত্বের নামে। প্রথম অর্থে শব্দটি মনে রাখে যে মানুষটি একদিন মুক্তি পেয়েছিল। দ্বিতীয় অর্থে এর কথা শুধু দ্বীনের বন্ধন নিয়ে। তাফসীরে দুটি মতই পাশাপাশি আছে। আর যেটিই ধরা হোক, মানুষটি সম্পর্কহীন থেকে যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Our Brother and Our Mawla",
+          "bn": "আমাদের ভাই, আমাদের মাওলা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir finds both words of the verse in a scene from the life of the Prophet ﷺ, which al-Bukhari (2699) records from al-Bara' within a long account. As the Prophet ﷺ was leaving Makkah, Hamza's daughter ran after them, calling: O uncle, O uncle. 'Ali took her by the hand and gave her to Fatimah. Then 'Ali, Ja'far and Zayd each claimed the right to raise her. She was the daughter of their uncle, said 'Ali and Ja'far, and Ja'far added that her aunt was his wife; she was his brother's daughter, said Zayd.",
+            "bn": "আয়াতের শব্দ দুটিকেই ইবন কাসীর খুঁজে পান নবী ﷺ-এর জীবনের একটি দৃশ্যে। বুখারী (২৬৯৯) বারা (রাঃ) থেকে এক দীর্ঘ বর্ণনার ভেতরে তা এনেছেন। নবী ﷺ তখন মক্কা ছেড়ে যাচ্ছেন। হামযা (রাঃ)-এর মেয়ে তাঁদের পেছনে ছুটল, ডাকতে লাগল: চাচা, ও চাচা! আলী (রাঃ) তার হাত ধরে তাকে ফাতিমা (রাঃ)-এর কাছে দিলেন। এরপর আলী, জা'ফর ও যায়েদ (রাঃ) প্রত্যেকেই তাকে লালন করার হক দাবি করলেন। আলী ও জা'ফর বললেন, সে আমার চাচার মেয়ে। জা'ফর আরও বললেন, তার খালা আমার স্ত্রী। যায়েদ বললেন, সে আমার ভাইয়ের মেয়ে।"
+          },
+          {
+            "en": "The Prophet ﷺ gave her to her aunt, saying that a mother's sister holds a mother's place, and then he had a word for each of the three men. To Zayd, in the published English, he said: \"You are our brother (in faith) and our freed slave.\" The bracket is the translator's. The Arabic is akhuna wa-mawlana, our brother and our mawla, and Ibn Kathir says it is just as Allah says here: your brothers in religion and your mawali. He admires the judgement too: it was right, and it left each of them content.",
+            "bn": "নবী ﷺ মেয়েটিকে দিলেন তার খালার কাছে, বললেন, খালা মায়ের জায়গায়। তারপর তিনজনের প্রত্যেককে তিনি একটি করে কথা বললেন। যায়েদকে বললেন: \"তুমি আমাদের ভাই ও আমাদের মাওলা।\" (আমাদের অনুবাদ) প্রকাশিত ইংরেজি অনুবাদে বন্ধনীতে 'দ্বীনের' কথাটি আছে, সেটি অনুবাদকের যোগ করা। আরবিতে আছে আখূনা ওয়া মাওলানা। ইবন কাসীর বলেন, এ আয়াতে আল্লাহ যেমন বলেছেন, এ ঠিক তেমনই: তোমাদের দ্বীনি ভাই ও তোমাদের মাওয়ালী। ফয়সালাটিরও তিনি প্রশংসা করেন। তা হক ছিল, আবার প্রত্যেককে খুশিও করেছিল।"
+          },
+          {
+            "en": "The dispute itself deserves a second look. Three Companions were asking for the right to bring up a girl who was not their own daughter, and the report has no word of blame for their wanting it. Al-Bukhari does not connect the report to this verse; the link is Ibn Kathir's. Still, anyone who has opened a home to another family's child may recognise that eagerness, and may take heart from the honour given to the aunt who received her.",
+            "bn": "তাঁদের এই দাবি-পাল্টা দাবিটাও আরেকবার দেখার মতো। তিনজন সাহাবী একটি মেয়েকে বড় করার হক চাইছেন, অথচ সে তাঁদের কারও নিজের মেয়ে নয়। এমন চাওয়ার জন্য বর্ণনাটিতে তাঁদের প্রতি একটি দোষের কথাও নেই। বুখারী হাদিসটিকে এ আয়াতের সঙ্গে জোড়েননি, জুড়েছেন ইবন কাসীর। তবু অন্য পরিবারের সন্তানের জন্য যিনি নিজের ঘরের দরজা খুলে দিয়েছেন, তিনি হয়তো এই ব্যাকুলতা চিনতে পারবেন। যে খালা মেয়েটিকে পেলেন, তাঁকে দেওয়া সম্মান থেকে তিনি সাহসও পেতে পারেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Abu Bakra Finds His Place",
+          "bn": "আবু বাকরা নিজের জায়গা খুঁজে পান"
+        },
+        "p": [
+          {
+            "en": "At-Tabari carries, with a chain, a saying of the Companion Abu Bakra. He recited this verse and said: I am among those whose father is not known, and I am among your brothers in religion (our translation). In al-Qurtubi's telling he says: I am your brother in religion and your mawla; and al-Qurtubi notes that the hadith scholars list him as Nufay' ibn al-Harith. He saw the place the verse had kept for him, and said so aloud.",
+            "bn": "সাহাবী আবু বাকরা (রাঃ)-এর একটি কথা তাবারী সনদসহ এনেছেন। তিনি এ আয়াত পড়ে বললেন: আমি তাদেরই একজন, যাদের পিতা অজানা, আর আমি তোমাদের দ্বীনি ভাইদের একজন (আমাদের অনুবাদ)। কুরতুবীর বর্ণনায় তাঁর কথা: আমি তোমাদের দ্বীনি ভাই ও তোমাদের মাওলা। কুরতুবী এটাও জানান যে হাদিসের আলেমরা তাঁর নাম লেখেন নুফাই' ইবনুল হারিস। আয়াতে তাঁর জন্য রাখা জায়গাটা তিনি দেখলেন, আর সে কথা মুখ ফুটে বললেন।"
+          },
+          {
+            "en": "Al-Baghawi ends his comment on this verse with a warning narrated by Sa'd and by this same Abu Bakra, about anyone who knowingly claims a father other than his own. Al-Bukhari records it (6766), and its wording is in the reflection on 33:4. Al-Qurtubi adds a narration of Abu Dharr, found in al-Bukhari (3508), which is severe. Ibn Kathir explains its kind: a stern threat about disowning a lineage that is known. It is not aimed at a person who does not know, nor is it repeated here against adopted children or those who raise them, and it gives nobody a licence to judge another's faith.",
+            "bn": "বাগাভী এ আয়াতের আলোচনা শেষ করেন একটি সতর্কবাণী দিয়ে, যা বর্ণনা করেছেন সা'দ (রাঃ) ও এই আবু বাকরা (রাঃ)-ই। কথাটা তার ব্যাপারে, যে জেনেশুনে নিজের পিতা ছাড়া অন্য কাউকে পিতা বলে দাবি করে। বুখারী এটি সংকলন করেছেন (৬৭৬৬), এর ভাষ্য আছে ৩৩:৪ আয়াতের আলোচনায়। কুরতুবী সঙ্গে আনেন আবু যার (রাঃ)-এর একটি বর্ণনা, যা বুখারীতে আছে (৩৫০৮) এবং বেশ কঠোর। এর ধরনটা ইবন কাসীর বুঝিয়ে দেন: জানা বংশপরিচয় অস্বীকার করার ব্যাপারে এ এক কড়া হুমকি। যে জানেই না, তার দিকে এ কথা তাক করা নয়। পালক সন্তান কিংবা যাঁরা তাদের বড় করেন, তাঁদের বিরুদ্ধেও কথাটা এখানে আনা হয়নি। আর এ থেকে অন্যের ঈমান বিচার করার অনুমতিও কারও মেলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Slip, a Guess, a Habit",
+          "bn": "মুখ ফসকানো, ভুল ধারণা, পুরোনো অভ্যাস"
+        },
+        "p": [
+          {
+            "en": "Wa-laysa 'alaykum junahun fima akhta'tum bih: there is no blame on you for what you erred in. Which error? Qatada, in at-Tabari and al-Baghawi, says it is calling a man after someone other than his father while believing it to be so. Al-Qurtubi first describes a slip of the tongue, the old name coming out unintended, and as-Sa'di names both kinds. Ibn Kathir describes a mistake made after effort, when a person has done all he can to find the true parentage and still gets it wrong.",
+            "bn": "ওয়া লাইসা আলাইকুম জুনাহুন ফীমা আখতা'তুম বিহ: তোমরা যা ভুল করে ফেলো, তাতে তোমাদের কোনো গুনাহ নেই। কোন ভুল? তাবারী ও বাগাভীর উদ্ধৃতিতে কাতাদা বলেন, কাউকে তার পিতা ছাড়া অন্যের নামে ডাকা, অথচ যে ডাকছে সে সেটাকেই ঠিক মনে করছে। কুরতুবী আগে বলেন মুখ ফসকে যাওয়ার কথা, না চাইতেই পুরোনো নামটা বেরিয়ে আসা। সা'দী দুই রকমের কথাই বলেন। ইবন কাসীর বলেন চেষ্টার পরের ভুলের কথা: আসল পরিচয় খুঁজতে মানুষটি সাধ্যমতো সব করেছে, তবু ভুল হয়ে গেছে।"
+          },
+          {
+            "en": "Al-Baghawi's first reading divides by time: the error is what was done before the prohibition, and what your hearts intended is calling them so after it. Mujahid, in at-Tabari, likewise says the deliberate is what comes after the clarification and prohibition, in this matter and in others. Al-Qurtubi also records that 'Ata' and many scholars took the words generally, of any mistake, and applied them to certain oaths.",
+            "bn": "বাগাভীর প্রথম ব্যাখ্যায় ভাগটা সময়ের। ভুল হল নিষেধ আসার আগে যা হয়ে গেছে, আর অন্তরের ইচ্ছাকৃত কাজ হল নিষেধের পরেও ওই নামে ডাকা। তাবারীর বর্ণনায় মুজাহিদও বলেন, ইচ্ছাকৃত সেটাই, যা স্পষ্ট বর্ণনা ও নিষেধের পরে ঘটে, এ বিষয়ে হোক বা অন্য বিষয়ে। কুরতুবী আরও জানান, আতা ও বহু আলেম কথাটিকে সাধারণ অর্থে নিয়েছেন, যেকোনো ভুলের বেলায়, আর কিছু শপথের ক্ষেত্রেও তা প্রয়োগ করেছেন।"
+          },
+          {
+            "en": "What of a name that has simply stuck? Al-Qurtubi gives the case of al-Miqdad ibn 'Amr, whom al-Aswad had adopted in the age of ignorance and who was hardly known except as al-Miqdad ibn al-Aswad. When the verse came down he said: I am the son of 'Amr. The familiar name stayed in use all the same, and al-Qurtubi says nobody in the past was heard to call its users sinful. For Zayd he holds otherwise: he may not be called Zayd ibn Muhammad.",
+            "bn": "আর যে নাম লোকের মুখে মুখে বসে গেছে, তার কী হবে? কুরতুবী আনেন মিকদাদ ইবন আমর (রাঃ)-এর উদাহরণ। জাহিলিয়াতে আসওয়াদ তাঁকে পালকপুত্র করেছিল, আর মিকদাদ ইবনুল আসওয়াদ ছাড়া অন্য নামে তাঁকে প্রায় কেউ চিনতই না। আয়াত নাযিল হলে তিনি বললেন: আমি আমরের ছেলে। তবু চেনা নামটা চালু থেকে গেল। কুরতুবী বলেন, এ নামে ডাকার জন্য আগের যুগের কেউ কাউকে গুনাহগার বলেছেন বলে শোনা যায়নি। যায়েদ (রাঃ)-এর বেলায় তাঁর মত আলাদা: তাঁকে যায়েদ ইবন মুহাম্মাদ বলা যাবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Name Corrected, Love Untouched",
+          "bn": "নাম শুধরাল, ভালোবাসা রইল"
+        },
+        "p": [
+          {
+            "en": "Wa-lakin ma ta'ammadat qulubukum: but what your hearts intended. The sin, says at-Tabari, is in tracing a man to someone other than his father while knowing better. Ibn Kathir sets beside it 2:225, where Allah does not take people to task for idle words in their oaths but for what their hearts have earned. He also recalls the prayer about forgetting and error, treated in the reflection on 2:286, and the judge who errs after effort, in the reflection on 21:79.",
+            "bn": "ওয়া লাকিম মা তাআম্মাদাত কুলূবুকুম: তবে তোমাদের অন্তর যা ইচ্ছা করে করেছে। তাবারী বলেন, গুনাহ হল জেনেশুনে কাউকে তার পিতা ছাড়া অন্যের সঙ্গে জুড়ে দেওয়া। ইবন কাসীর এর পাশে রাখেন ২:২২৫ আয়াত। সেখানে আল্লাহ শপথের বেখেয়াল কথার জন্য ধরেন না, ধরেন অন্তর যা অর্জন করেছে তার জন্য। ভুলে যাওয়া ও ভুল করা নিয়ে দোয়াটিও তিনি মনে করিয়ে দেন, যার কথা আছে ২:২৮৬ আয়াতের আলোচনায়। আর চেষ্টার পরেও যে বিচারকের ভুল হয়, তাঁর কথা আছে ২১:৭৯ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Then two names close the verse, Ghafur and Rahim, and the commentators share them out differently. Al-Qurtubi: Forgiving of the deliberate act, Merciful in lifting the sin of the mistake. The Muyassar: Forgiving to whoever erred, Merciful to whoever repented. As-Sa'di: He did not punish you for what was past, and in mercy He made clear the rulings that set your religion and your worldly life right.",
+            "bn": "আয়াত শেষ হয় দুটি নামে, গাফূর ও রাহীম। মুফাসসিররা নাম দুটির ভাগ করেন ভিন্ন ভিন্নভাবে। কুরতুবী: ইচ্ছাকৃত কাজের জন্য ক্ষমাশীল, আর ভুলের গুনাহ তুলে নিয়ে দয়ালু। মুয়াসসার: যে ভুল করেছে তার জন্য ক্ষমাশীল, যে তওবা করেছে তার জন্য দয়ালু। সা'দী: যা হয়ে গেছে তার জন্য তিনি তোমাদের শাস্তি দেননি। আর দয়া করে তিনি স্পষ্ট করে দিয়েছেন সেই বিধান, যা তোমাদের দ্বীন ও দুনিয়া দুটোই ঠিক করে দেয়।"
+          },
+          {
+            "en": "The verse describes how descent is to be spoken of. It licenses nothing against adopted children, against people whose parentage is unknown, or against those who raise them: no teasing, no prying, no lower seat. No ruling is drawn here for any family's arrangements; that belongs to a scholar who knows them. Of orphans, 2:220 says that if you mix your affairs with theirs, they are your brothers; setting it here is this reflection's own link. Feeding, teaching and loving a child born to others is not what was corrected here. A name was.",
+            "bn": "আয়াতটির বিষয় হল কারও বংশপরিচয় কীভাবে বলা হবে। পালক সন্তান, যাদের পিতামাতা অজানা, কিংবা যাঁরা তাদের বড় করেন, তাঁদের কারও বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। খোঁটা দেওয়া নয়, খুঁচিয়ে জানতে চাওয়া নয়, নিচু আসনে বসানোও নয়। কোনো পরিবারের ব্যবস্থা কেমন হবে, সে বিধানও এখানে টানা হচ্ছে না। তা বলবেন এমন আলেম, যিনি তাদের অবস্থা জানেন। এতিমদের নিয়ে ২:২২০ আয়াত বলে, তোমরা তাদের সঙ্গে মিলেমিশে থাকলে তারা তো তোমাদেরই ভাই। আয়াতটি এখানে আনা এ লেখার নিজস্ব সংযোগ। অন্যের ঘরে জন্মানো শিশুকে খাওয়ানো, শেখানো, ভালোবাসা, এগুলো এখানে শুধরানো হয়নি। শুধরানো হয়েছে একটা নাম।"
+          }
+        ]
+      }
+    ]
+  },
   "33:6": {
     "sections": [
       {
