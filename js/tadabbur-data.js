@@ -66767,6 +66767,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "You will know exactly what you sent ahead and what you held back; send good on now, make up what you neglected, and start only what you would gladly see others follow.",
     "lessonBn": "কী আগে পাঠিয়েছেন আর কী পেছনে রেখেছেন, একদিন ঠিক ঠিক জানবেন। তাই এখনই ভালো কিছু পাঠান, যা অবহেলা করেছেন তা পূরণ করুন, আর এমন কিছুই চালু করুন যা অন্যেরা অনুসরণ করলে আপনি খুশি হবেন।"
+  },
+  "40:20": {
+    "reflectionEn": "A look that lasted a moment too long. A pair of eyes turned away when nobody was there to notice. The verse before this one says Allah knows what eyes do and what hearts hide, and this verse says He judges with truth. Whatever people call on besides Him cannot judge anything at all. He is the Hearing, the Seeing. That warns me, and it also comforts me. The wrong I hid is not hidden from Him, and neither is the wrong I held back from. And the judging is His. Reading other people's eyes was never my task. When I am alone with a choice, does it matter to me that the Judge already sees? When someone misjudges me, is it enough that He heard?",
+    "reflectionBn": "এক মুহূর্ত বেশি থেমে থাকা একটা চাহনি। আবার কেউ টের না পেলেও ফিরিয়ে নেওয়া দুটি চোখ। আগের আয়াত বলেছে, চোখ কী করে আর মন কী লুকায়, আল্লাহ সবই জানেন। এ আয়াত বলছে, তিনি ফয়সালা করেন সত্য দিয়ে। তাঁকে ছেড়ে মানুষ যাদের ডাকে, তারা কিছুরই ফয়সালা করতে পারে না। তিনিই সব শোনেন, সব দেখেন। কথাটা আমাকে সাবধান করে, আবার সান্ত্বনাও দেয়। যে অন্যায় লুকিয়েছি তা তাঁর কাছে লুকানো নেই। যে অন্যায় থেকে নিজেকে ফিরিয়ে রেখেছি, সেটাও না। আর বিচারের কাজটা তাঁর। অন্যের চোখের ভাষা পড়ে রায় দেওয়ার দায়িত্ব আমাকে কেউ দেয়নি। একা ঘরে যখন কিছু বেছে নিতে হয়, বিচারক যে দেখছেন, তাতে কি আমার কিছু আসে যায়? আর কেউ আমাকে ভুল বুঝলে, তিনি শুনেছেন, এটুকু কি আমার জন্য যথেষ্ট?",
+    "pointsEn": [
+      "When did I last turn my eyes away from something only because I will be asked about it?",
+      "What do I look at when I am alone that I would close the moment someone walked in?",
+      "Whose opinion do I treat as the final verdict on me, though they know only a small part of my story?",
+      "Have I decided what someone's look or silence meant, as if I could see into their heart?",
+      "Which unfair judgement about me am I still carrying that I could leave with the One who heard it all?"
+    ],
+    "pointsBn": [
+      "শেষ কবে আমি কোনো কিছু থেকে চোখ ফিরিয়েছি শুধু এই ভেবে যে একদিন এর জবাব দিতে হবে?",
+      "একা থাকলে আমি এমন কী দেখি, যা কেউ ঘরে ঢুকলেই বন্ধ করে দিতাম?",
+      "কার মতামতকে আমি নিজের সম্পর্কে শেষ রায় বলে মেনে নিই, অথচ আমার জীবনের কতটুকুই বা সে জানে?",
+      "কারও চাহনি বা চুপ থাকার মানে কি আমি নিজেই ঠিক করে ফেলেছি, যেন তার মনের ভেতরটা দেখতে পাই?",
+      "আমাকে নিয়ে করা কোন অন্যায় বিচার আমি এখনো বয়ে বেড়াচ্ছি, যা সব শুনেছেন যিনি, তাঁর হাতেই ছেড়ে দেওয়া যায়?"
+    ],
+    "lessonEn": "Turn away from what is wrong even when no one is watching, and leave the judging of other people's hearts to Allah, who hears, sees and judges with truth.",
+    "lessonBn": "কেউ না দেখলেও অন্যায় থেকে চোখ ফিরিয়ে নিন। আর অন্যের মনের বিচার ছেড়ে দিন আল্লাহর হাতে, যিনি সব শোনেন, সব দেখেন, ফয়সালা করেন সত্য দিয়ে।"
   }
 };
 

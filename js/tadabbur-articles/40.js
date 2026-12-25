@@ -1791,6 +1791,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "40:20": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Sentence the Eyes Began",
+          "bn": "শুরু চোখে, শেষ ফয়সালায়"
+        },
+        "p": [
+          {
+            "en": "Wa-llahu yaqdi bil-haqq: and Allah judges with truth. The verse has fifteen words in Arabic, and it opens with \"and\" because it carries on from the line before it. In 40:19 Allah knows the treachery of the eyes and what the breasts conceal. Here He judges. The knowledge is stated first and the verdict follows, so this judgement does not rest on guesswork or on what a witness happened to notice. What nobody else in the room saw is already before Him.",
+            "bn": "ওয়াল্লাহু ইয়াকদি বিল হাক্ক: আর আল্লাহ ফয়সালা করেন সত্য দিয়ে। আরবিতে আয়াতটি পনেরো শব্দের। শুরুতেই আছে 'আর', কারণ কথাটা আগের আয়াতের রেশ ধরে এগোয়। ৪০:১৯ আয়াতে আল্লাহ জানেন চোখের খেয়ানত, জানেন বুকের ভেতরে লুকানো কথাও। এখানে তিনি ফয়সালা করেন। আগে জানার কথা, তারপর রায়। তাই এ বিচার আন্দাজের উপর দাঁড়ায় না, কোনো সাক্ষীর চোখে কতটুকু পড়ল তার উপরও না। ঘরের আর কেউ যা টের পায়নি, তা আগে থেকেই তাঁর সামনে।"
+          },
+          {
+            "en": "The verse then moves in three steps. Allah judges with truth. Those whom people call on besides Him do not judge with anything. And Allah is the Hearing, the Seeing. The scene around it is the Day named in 40:18, when the wrongdoers have no close friend and no intercessor who is obeyed. At the end of this verse as-Sa'di looks back to that opening. The Day was described, he says, in terms that call for getting ready for it, because they hold both encouragement and warning.",
+            "bn": "এরপর আয়াতটি চলে তিনটি ধাপে। আল্লাহ সত্য দিয়ে ফয়সালা করেন। তাঁকে ছেড়ে মানুষ যাদের ডাকে, তারা কিছুরই ফয়সালা করে না। আর আল্লাহই সব শোনেন, সব দেখেন। চারপাশের দৃশ্যটা ৪০:১৮ আয়াতের সেই দিনের, যেদিন যালিমদের কোনো অন্তরঙ্গ বন্ধু থাকবে না, এমন সুপারিশকারীও না যার কথা মানা হবে। এ আয়াতের শেষে এসে সা'দী ফিরে তাকান সেই শুরুর দিকে। তিনি বলেন, দিনটির বর্ণনা এমনভাবে দেওয়া হয়েছে, যা তার জন্য তৈরি হতে বলে। কারণ তাতে উৎসাহও আছে, সতর্কবাণীও আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Becomes of a Glance",
+          "bn": "এক পলক চাহনির কী হয়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does not begin his comment with nations or courts. He begins with the eye. Allah judges with truth, he says, on what the eyes betrayed by their looking and what the breasts hid while the eyes looked. Then he describes two kinds of people. Some lowered their eyes and turned them from what Allah has forbidden, wary of standing before Him and being asked about it; He repays them with good. Others kept returning to the look, and their hearts settled on indecency if they should ever be able; they receive the recompense of that.",
+            "bn": "তাবারী তাঁর ব্যাখ্যা জাতি বা আদালত দিয়ে শুরু করেন না। শুরু করেন চোখ দিয়ে। তিনি বলেন, চোখ তাকিয়ে যে খেয়ানত করেছে আর তাকানোর সময় বুক যা লুকিয়েছে, আল্লাহ তার ফয়সালা করেন সত্য দিয়ে। এরপর তিনি দুই ধরনের মানুষের কথা বলেন। একদল চোখ নামিয়ে নিয়েছে, আল্লাহর হারাম করা জিনিস থেকে দৃষ্টি ফিরিয়েছে। তাদের ভয় ছিল, একদিন তাঁর সামনে দাঁড়াতে হবে, এ নিয়ে জবাব দিতে হবে। আল্লাহ তাদের উত্তম প্রতিদান দেন। আরেক দল বারবার তাকিয়েছে, আর সুযোগ পেলে অশ্লীল কাজ করবে বলে মনে মনে ঠিক করে রেখেছে। তারা পায় তারই প্রতিফল।"
+          },
+          {
+            "en": "Al-Qurtubi says the same in one line and lists three: Allah recompenses whoever lowered his gaze from forbidden things, whoever looked at them, and whoever resolved on indecency if he were able. In both comments the person who comes first is the one who looked away. A reader may hear in 40:19 only the warning that a hidden wrong is known. These two commentators hear more than that in 40:20. The restraint that nobody noticed is known as well, and it too has its recompense.",
+            "bn": "কুরতুবী একই কথা এক লাইনে বলেন, আর গোনেন তিনজনকে। যে হারাম থেকে চোখ নামিয়েছে, যে সেদিকে তাকিয়েছে, আর যে সুযোগ পেলে অশ্লীল কাজ করবে বলে সংকল্প করেছে, আল্লাহ প্রত্যেককে প্রতিদান দেন। দুজনের কথাতেই সবার আগে আসে সেই মানুষটি, যে চোখ ফিরিয়ে নিয়েছিল। ৪০:১৯ পড়ে মনে হতে পারে, এ শুধু গোপন গুনাহ ধরা পড়ার হুঁশিয়ারি। এ দুই তাফসীরকার ৪০:২০ আয়াতে তার চেয়ে বেশি কিছু শোনেন। কারও নজরে না পড়া সংযমটুকুও আল্লাহর জানা, আর তারও প্রতিদান আছে।"
+          },
+          {
+            "en": "How the gaze is lowered, and what is asked of someone whose eye falls on a thing by accident, is taken up in the reflection on 24:30. This verse adds the end of the story. Turning the eyes away usually earns nothing that anyone can see. No one thanks a person for it, because no one knows that it happened. On at-Tabari's reading Allah knew why it was done, and His judgement takes it in.",
+            "bn": "চোখ কীভাবে নামাতে হয়, আর হঠাৎ কিছুতে চোখ পড়ে গেলে কী করণীয়, সে আলোচনা আছে ২৪:৩০ আয়াতের ভাবনায়। এ আয়াত যোগ করে শেষটুকু। চোখ ফিরিয়ে নিলে সাধারণত এমন কিছু মেলে না, যা লোকে দেখতে পায়। কেউ ধন্যবাদ দেয় না, কারণ ঘটনাটা কেউ জানেই না। তাবারীর ব্যাখ্যায় আল্লাহ কিন্তু জানেন কাজটা কেন করা হয়েছিল, আর তাঁর ফয়সালায় সেটুকুও ধরা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "After a Silence, the Next Verse",
+          "bn": "একটু চুপ থেকে পরের আয়াত"
+        },
+        "p": [
+          {
+            "en": "At-Tabari relays, through al-A'mash and Sa'id ibn Jubayr, how Ibn 'Abbas (RA) explained these two verses together. He took 40:19 first: when you look, whether you intend a betrayal or not, and if you had the power, whether you would go through with the wrong or not. Then, the report says, he fell silent. Then he asked whether he should tell them of the verse that follows it, and the answer was yes. And Allah judges with truth, he recited: able to repay good with good, and evil with evil.",
+            "bn": "তাবারী একটি বর্ণনা আনেন আ'মাশ ও সাঈদ ইবন জুবাইরের সূত্রে। তাতে ইবন আব্বাস (রাঃ) এই আয়াত দুটি একসঙ্গে বুঝিয়েছেন। প্রথমে ৪০:১৯: তাকানোর সময় মনে খেয়ানতের ইচ্ছা আছে কি না, আর হাতের নাগালে পেলে আপনি অন্যায়টা করে বসবেন কি না। বর্ণনায় আছে, এরপর তিনি চুপ করলেন। তারপর জানতে চাইলেন, এর পরের আয়াতটির কথা বলবেন কি না। উত্তর এল, হ্যাঁ। তখন তিনি পড়লেন, আল্লাহ সত্য দিয়ে ফয়সালা করেন, আর বললেন: ভালোর বদলে ভালো আর মন্দের বদলে মন্দ দিতে তিনি সক্ষম।"
+          },
+          {
+            "en": "The pause shows how the two lines are being read: the second completes the first. One says that Allah knows what the eye wanted. The other says that He is able to answer it in kind. Ibn Kathir passes on the same explanation through al-A'mash and Sa'id ibn Jubayr, and sets it beside 53:31, where those who did evil are repaid for what they did and those who did good are repaid with what is best. The reflection on 53:31 looks at why the two halves are worded differently.",
+            "bn": "এই বিরতি থেকে বোঝা যায় আয়াত দুটিকে এখানে কীভাবে পড়া হচ্ছে। দ্বিতীয়টি প্রথমটিকে পূর্ণ করে। একটি বলে, চোখ কী চেয়েছিল আল্লাহ তা জানেন। অন্যটি বলে, তিনি তার উপযুক্ত বদলা দিতে সক্ষম। ইবন কাসীরও আ'মাশ ও সাঈদ ইবন জুবাইরের সূত্রে একই ব্যাখ্যা আনেন আর পাশে রাখেন ৫৩:৩১। সেখানে মন্দ যারা করেছে তারা পায় নিজেদের কাজের প্রতিফল, আর ভালো যারা করেছে তারা পায় সবচেয়ে উত্তম প্রতিদান। দুই অংশের ভাষা কেন আলাদা, তা দেখা হয়েছে ৫৩:৩১ আয়াতের ভাবনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Far 'With Truth' Reaches",
+          "bn": "'সত্য দিয়ে' কথাটা কত দূর যায়"
+        },
+        "p": [
+          {
+            "en": "What does bil-haqq, with truth, mean here? Ibn Kathir answers in two words, yahkumu bil-'adl: He judges with justice. Al-Muyassar gives the same sense and adds its scope: between people, in what they deserve. The Qur'an uses the phrase again in 39:69 and 39:75, where it is judged between them with truth, and later in this surah, in 40:78, where it is judged with truth when the command of Allah comes. In those three places the verb is passive and the clause does not name the judge. Here He is named, and His name comes before the verb.",
+            "bn": "বিল হাক্ক, সত্য দিয়ে: এখানে এর মানে কী? ইবন কাসীর দুই শব্দে জবাব দেন, ইয়াহকুমু বিল আদল, তিনি ন্যায়ের সঙ্গে বিচার করেন। মুয়াসসারও তা-ই বলে, সঙ্গে জানায় বিচারটা কাদের আর কিসের: মানুষের মধ্যে, যার যা প্রাপ্য তা নিয়ে। কথাটা কুরআনে আরও আছে। ৩৯:৬৯ ও ৩৯:৭৫ আয়াতে তাদের মধ্যে সত্য দিয়ে ফয়সালা হয়ে যায়। এ সূরাতেই পরে, ৪০:৭৮ আয়াতে, আল্লাহর আদেশ এলে সত্য দিয়ে ফয়সালা হয়। ওই তিনটি জায়গায় শুধু বলা আছে ফয়সালা হলো, কে করলেন তা ওই কথাটুকুতে নেই। এখানে তাঁর নাম আছে, আর আছে সবার আগে।"
+          },
+          {
+            "en": "As-Sa'di opens the phrase out. Allah judges with truth because His word is true, His ruling in the law He gives is true, and His ruling in recompense is true. He encompasses all things in knowledge, in writing and in keeping, and He is free of injustice, of deficiency and of every fault. Read this way, the truth of the verdict is not something that appears only on that Day. He who judges is the same Lord who spoke and commanded, and nothing He recorded has been lost.",
+            "bn": "সা'দী কথাটা আরও মেলে ধরেন। আল্লাহর ফয়সালা সত্য, কারণ তাঁর কথা সত্য, শরীয়তে তাঁর হুকুম সত্য, প্রতিদানেও তাঁর হুকুম সত্য। সবকিছু তাঁর জ্ঞানে ঘেরা, তাঁর কাছে লেখা, তাঁর হেফাজতে রাখা। যুলম, কমতি আর সব রকম দোষ থেকে তিনি পবিত্র। এভাবে পড়লে রায়ের এই সত্যতা শুধু সেদিন দেখা দেওয়া কিছু নয়। যিনি কথা বলেছেন, হুকুম দিয়েছেন, বিচারও করছেন তিনিই। আর যা তিনি লিখে রেখেছেন, তার কিছুই হারায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Called On, Yet Judging Nothing",
+          "bn": "ডাকা হয়, অথচ ফয়সালা নেই"
+        },
+        "p": [
+          {
+            "en": "Walladhina yad'una min dunihi la yaqduna bi-shay': and those they call on besides Him do not judge with anything. The verse repeats its own verb. Allah judges, and they do not; He judges with truth, and they with nothing at all. Who are they? Ibn Kathir says idols, images and rivals set up beside Allah. Al-Qurtubi and al-Baghawi say the idols. At-Tabari says the idols and gods worshipped by the idolaters among the Prophet's ﷺ own people. As-Sa'di takes the words to cover everything that is worshipped besides Allah.",
+            "bn": "ওয়াল্লাযীনা ইয়াদঊনা মিন দূনিহি লা ইয়াকদূনা বিশাইয়িন: তাঁকে ছেড়ে তারা যাদের ডাকে, তারা কিছুরই ফয়সালা করে না। আয়াতটি নিজের ক্রিয়াই আবার ফিরিয়ে আনে। আল্লাহ ফয়সালা করেন, ওরা করে না। তিনি করেন সত্য দিয়ে, ওদের কাছে কিছুই নেই। ওরা কারা? ইবন কাসীর বলেন মূর্তি, প্রতিমা আর আল্লাহর সঙ্গে দাঁড় করানো শরিক। কুরতুবী ও বাগাভী বলেন প্রতিমা। তাবারী বলেন, নবী ﷺ-এর নিজের কওমের মুশরিকরা যেসব প্রতিমা আর উপাস্যের পূজা করে, সেগুলো। সা'দীর মতে আল্লাহ ছাড়া আর যা কিছুর ইবাদত হয়, সবই এ কথার ভেতরে পড়ে।"
+          },
+          {
+            "en": "Why can they not judge? At-Tabari, al-Qurtubi and al-Baghawi give the same two reasons: they know nothing, and they have power over nothing. Al-Muyassar says simply that they are unable. As-Sa'di joins to inability a different lack: they have no will for good. Put side by side, these comments sketch what a judge has to be. He must know the case, be able to carry out his ruling, and want what is good. The idols fail on every count. That such gods cannot even answer a call is the subject of the reflection on 40:43.",
+            "bn": "ওরা ফয়সালা করতে পারে না কেন? তাবারী, কুরতুবী আর বাগাভী একই দুটি কারণ দেন: ওরা কিছু জানে না, আর কোনো কিছুর ক্ষমতাও রাখে না। মুয়াসসার সোজা কথায় বলে, ওরা অক্ষম। সা'দী অক্ষমতার সঙ্গে আরেকটি অভাব ধরেন: ভালো কিছুর ইচ্ছাও ওদের নেই। কথাগুলো পাশাপাশি রাখলে বিচারকের কী কী থাকা চাই, তার একটা ছবি দাঁড়ায়। ঘটনা তাঁর জানা থাকতে হবে, রায় কার্যকর করার ক্ষমতা থাকতে হবে, আর ভালোটা চাইতে হবে। প্রতিমা এর কোনোটাতেই উতরায় না। এমন উপাস্য যে ডাকে সাড়াও দিতে পারে না, সে আলোচনা ৪০:৪৩ আয়াতের ভাবনায়।"
+          },
+          {
+            "en": "At-Tabari turns the reasons into an invitation, worded as Allah's address to those worshippers. Worship the One who has power over everything and from whom none of your deeds is hidden, so that He repays the doer of good among you with good and the doer of evil with evil. Do not worship what has no power and no knowledge, and so could never tell the one from the other, to reward the first and punish the second. A thing that cannot recognise a good deed cannot honour it either.",
+            "bn": "কারণগুলোকে তাবারী বানিয়ে ফেলেন দাওয়াত। তাঁর ব্যাখ্যায় আল্লাহ ওই মুশরিকদের বলছেন: ইবাদত করো তাঁর, যিনি সবকিছুর ক্ষমতা রাখেন, তোমাদের কোনো আমল যাঁর কাছে লুকানো থাকে না। তাই যে ভালো করে তাকে তিনি ভালো প্রতিদান দেন, যে মন্দ করে তাকে দেন মন্দের বদলা। এমন কিছুর ইবাদত কোরো না, যার ক্ষমতাও নেই, জ্ঞানও নেই। কে ভালো আর কে মন্দ, সে তো তা চিনতেই পারে না, তাহলে একজনকে পুরস্কার আর আরেকজনকে শাস্তি দেবে কীভাবে? যে জিনিস নেক আমল চিনতেই পারে না, সে তার কদরও করতে পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "They Call, or You Call",
+          "bn": "'তারা ডাকে', নাকি 'তোমরা ডাকো'"
+        },
+        "p": [
+          {
+            "en": "One letter in this clause is read in two ways. Al-Baghawi records that Nafi' and Ibn 'Amir read tad'una, you call, with a ta', and that the others read yad'una, they call, with a ya'. Al-Qurtubi names Nafi', Shayba and Hisham for the ta'. He describes the ya' as the general reading, a report about the wrongdoers, and the choice of Abu 'Ubayd and Abu Hatim. At-Tabari sorts them by city: the reciters of Madinah in general with the ta', those of Kufa in general with the ya'.",
+            "bn": "এ বাক্যের একটি হরফ দুইভাবে পড়া হয়। বাগাভী জানান, নাফি' আর ইবন আমির পড়েছেন তা দিয়ে, তাদঊনা, তোমরা ডাকো। বাকিরা পড়েছেন ইয়া দিয়ে, ইয়াদঊনা, তারা ডাকে। কুরতুবী তা দিয়ে পড়ার বেলায় নাফি', শাইবা আর হিশামের নাম নেন। ইয়া দিয়ে পড়াকে তিনি বলেন সাধারণভাবে প্রচলিত পাঠ, যেখানে যালিমদের সম্পর্কে খবর দেওয়া হচ্ছে, আর আবু উবাইদ ও আবু হাতিম এটিই বেছে নিয়েছেন। তাবারী ভাগ করেন শহর ধরে: মদীনার কারীরা সাধারণভাবে তা দিয়ে, কুফার কারীরা সাধারণভাবে ইয়া দিয়ে।"
+          },
+          {
+            "en": "At-Tabari does not rank them. They are two known readings, he says, both sound in meaning, and whichever of them a reciter uses, he is right. What changes is where the listener stands. With the ya', the verse talks about people who are not in the room, and we overhear. With the ta', it turns and speaks to them directly: those whom you call on do not judge with anything. At-Tabari's own comment makes a similar turn, passing from words about the idolaters to words addressed to them.",
+            "bn": "তাবারী কোনোটিকে এগিয়ে রাখেন না। তাঁর কথায় দুটিই পরিচিত পাঠ, দুটিরই অর্থ ঠিক, আর কারী যেটিই পড়ুন, তিনি ঠিক পড়েছেন। বদলায় শুধু শ্রোতার জায়গা। ইয়া দিয়ে পড়লে কথা হচ্ছে এমন মানুষদের নিয়ে, যারা সামনে নেই, আমরা পাশ থেকে শুনছি। তা দিয়ে পড়লে কথাটা ঘুরে সরাসরি তাদের দিকে যায়: তোমরা যাদের ডাকো, তারা কিছুরই ফয়সালা করে না। তাবারীর নিজের ব্যাখ্যাতেও কাছাকাছি একটা মোড় আছে। মুশরিকদের সম্পর্কে বলতে বলতে তিনি চলে যান তাদের উদ্দেশে বলা কথায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Judge Who Heard It Himself",
+          "bn": "যিনি নিজে শুনেছেন, নিজে দেখেছেন"
+        },
+        "p": [
+          {
+            "en": "Inna llaha huwa s-sami'u l-basir: indeed Allah, He is the Hearing, the Seeing. At-Tabari ties both names to the listeners. He hears what your tongues speak and sees what you do, and He encompasses and counts all of it, to repay everyone on the Day of recompense. As-Sa'di widens each name. He hears all voices, in their different languages and with their many needs. He sees what was and what will be, what we see and what we do not, what His servants know and what they do not know.",
+            "bn": "ইন্নাল্লাহা হুওয়াস সামীউল বাসীর: নিশ্চয়ই আল্লাহ, তিনিই সব শোনেন, সব দেখেন। তাবারী নাম দুটিকে জুড়ে দেন শ্রোতাদের সঙ্গে। তোমাদের জিহ্বা যা বলে তিনি শোনেন, তোমরা যা করো তিনি দেখেন। সবই তাঁর আয়ত্তে, সবই তিনি গুনে রাখছেন, যেন প্রতিদানের দিনে সবাইকে বদলা দেন। সা'দী নাম দুটির পরিধি আরও বড় করে দেখান। যত ভাষা, যত রকম প্রয়োজন, সব আওয়াজ তিনি শোনেন। যা ছিল আর যা হবে, আমরা যা দেখি আর যা দেখি না, বান্দারা যা জানে আর যা জানে না, সবই তিনি দেখেন।"
+          },
+          {
+            "en": "The small word huwa, He, stands between the name and its descriptions. Al-Qurtubi gives two accounts of it: an added word that marks a separation, or a subject in its own right with what follows as its predicate. The pair as-sami' al-basir, with the article on both words, closes four verses of the Qur'an: 17:1, 40:20, 40:56 and 42:11. This surah has it twice. In the other three the phrase begins from \"He\". Only here is it built on the name Allah itself.",
+            "bn": "নাম আর গুণের মাঝখানে আছে ছোট্ট শব্দ হুওয়া, তিনি। কুরতুবী এর দুটি ব্যাখ্যা দেন। হয় এটি বাড়তি শব্দ, যা দুই অংশকে আলাদা করে দেখায়। নয়তো এটি নিজেই উদ্দেশ্য, আর পরের কথাটুকু তার খবর। আস-সামী' আল-বাসীর জোড়াটি, দুটি শব্দের সঙ্গেই আল যুক্ত হয়ে, কুরআনে চারটি আয়াতের শেষে আসে: ১৭:১, ৪০:২০, ৪০:৫৬ ও ৪২:১১। এ সূরাতেই দুবার। অন্য তিনটি আয়াতে কথাটা শুরু হয় 'তিনি' দিয়ে। শুধু এখানেই আছে সরাসরি আল্লাহর নাম।"
+          },
+          {
+            "en": "Read back from its last two words, the verse holds together. This is the article's own remark, not the commentators'. People know only what they happened to hear and see, or what others report to them. The idols cannot hear or see anything at all: in 19:42 Ibrahim (AS) asks his father why he worships what does not hear and does not see. Allah judges what He Himself heard and saw, down to the glance of 40:19 that no witness could have reported.",
+            "bn": "শেষ দুই শব্দ থেকে পেছনে ফিরে পড়লে গোটা আয়াত এক সুতোয় গাঁথা মনে হয়। এ কথা তাফসীরকারদের নয়, এ লেখার নিজের। মানুষ জানে শুধু ততটুকু, যতটুকু সে নিজে শুনেছে বা দেখেছে, কিংবা অন্যরা তাকে জানিয়েছে। প্রতিমা তো কিছু শুনতে বা দেখতেই পারে না। ১৯:৪২ আয়াতে ইবরাহীম (আঃ) তাঁর বাবাকে জিজ্ঞেস করেন, যা শোনে না, দেখে না, তার ইবাদত কেন করেন। আল্লাহ বিচার করেন তার, যা তিনি নিজে শুনেছেন, নিজে দেখেছেন। ৪০:১৯ আয়াতের সেই চাহনিও এর ভেতরে, যার সাক্ষ্য কেউ দিতে পারত না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Leaving Other People's Eyes Alone",
+          "bn": "অন্যের চোখের বিচার আমার নয়"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith of the Prophet ﷺ to this verse or reports an occasion for its revelation, so it is read on its own words. Those words describe the idolaters of that time and what they called on, and they license nothing against any living person or community. They give no one a share in the judging either. To say what another person's glance meant, or what a heart had resolved, needs the knowledge that 40:19 speaks of, and it speaks of it as Allah's, not ours.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস জুড়ে দেয়নি, নাযিলের কোনো উপলক্ষও জানায়নি। তাই আয়াতটি পড়া হলো তার নিজের শব্দে। সে শব্দ বর্ণনা করে সে সময়ের মুশরিকদের, আর তারা যাদের ডাকত তাদের। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি তাতে নেই। বিচারের কাজেও সে কাউকে ভাগ দেয় না। অন্যের চাহনির মানে কী ছিল, তার মন কী ঠিক করেছিল, তা বলতে হলে লাগে ৪০:১৯ আয়াতের সেই জ্ঞান। আয়াতটি সে জ্ঞানের কথা বলেছে আল্লাহর বেলায়, আমাদের বেলায় নয়।"
+          },
+          {
+            "en": "What is left is our own eyes and our own hearts. The verse can be kept close at two moments. When something forbidden is within reach and nobody is watching, at-Tabari's first group is the example: they turned away because they remembered that they would stand and be asked. And when a person has been misjudged, or a good deed went unnoticed, the same words console. The verdict that counts is with Him who heard what was said and saw what was done, and who is able, in the words relayed from Ibn 'Abbas (RA), to repay good with good.",
+            "bn": "বাকি থাকে নিজের চোখ আর নিজের মন। দুই সময়ে আয়াতটি কাছে রাখা যায়। হারাম যখন হাতের নাগালে আর কেউ দেখছে না, তখন সামনে রাখা যায় তাবারীর বলা প্রথম দলটিকে। তারা চোখ ফিরিয়েছিল, কারণ মনে ছিল একদিন দাঁড়াতে হবে, জবাব দিতে হবে। আর যখন কেউ আমাদের ভুল বোঝে, কিংবা কোনো ভালো কাজ কারও নজরেই পড়ে না, তখন এ কথাই সান্ত্বনা। আসল রায় তাঁর কাছে, যিনি বলা কথা শুনেছেন, করা কাজ দেখেছেন। ইবন আব্বাস (রাঃ) থেকে আসা বর্ণনার ভাষায়, ভালোর বদলে ভালো দিতে তিনি সক্ষম।"
+          }
+        ]
+      }
+    ]
+  },
   "40:21": {
     "sections": [
       {
