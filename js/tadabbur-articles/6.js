@@ -5371,6 +5371,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:58": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Same Words, With an If",
+          "bn": "একই কথা, এবার 'যদি' দিয়ে"
+        },
+        "p": [
+          {
+            "en": "Qul law anna 'indi ma tasta'jiluna bihi: say, if what you are hurrying for were with me. Just before this the Prophet ﷺ was told to say ma 'indi ma tasta'jiluna bihi, what you are hurrying for is not with me (6:57). Here the same words return behind an if, followed by what would have happened. At-Tabari names the people addressed: those who set gods and idols equal to their Lord, who called the Prophet ﷺ a liar in what he brought, and who asked him for a sign because they wanted the punishment hurried. As-Sa'di describes how they asked: in ignorance, stubbornness and wrongdoing.",
+            "bn": "কুল লাও আন্না ইনদী মা তাসতা'জিলূনা বিহী: বলুন, তোমরা যার জন্য তাড়াহুড়া করছ, তা যদি আমার কাছে থাকত। এর ঠিক আগে নবী ﷺ-কে বলতে বলা হয়েছিল, মা ইনদী মা তাসতা'জিলূনা বিহী, তোমরা যার জন্য তাড়াহুড়া করছ তা আমার কাছে নেই (৬:৫৭)। সেই কথাগুলোই এখানে ফিরে এসেছে 'যদি'র পেছনে, সঙ্গে এসেছে তাহলে কী হতো তার জবাব। কাদের বলা হচ্ছে, তাবারী তা জানিয়ে দেন। তারা দেব-দেবী আর মূর্তিকে নিজেদের রবের সমান দাঁড় করাত, নবী ﷺ যা এনেছেন তাকে মিথ্যা বলত, আর শাস্তি তাড়াতাড়ি চেয়ে তাঁর কাছে নিদর্শন দাবি করত। দাবিটা কেমন ছিল, তা বলেন সা'দী: অজ্ঞতা, জেদ আর জুলুম থেকে।"
+          },
+          {
+            "en": "'Indi, with me, is explained by at-Tabari and al-Baghawi as in my hand. What they were hurrying for is the punishment: at-Tabari, al-Baghawi, al-Qurtubi and the Muyassar all write the word into their paraphrases. Al-Qurtubi also defines the hurrying itself, isti'jal: to rush in asking for a thing before its time. Al-Baghawi's way of putting the same idea is given in the reflection on 13:6. On that definition the punishment has a time of its own. The demand was to have it ahead of that time, and it was put to a Messenger who had just said he did not hold it.",
+            "bn": "ইনদী, আমার কাছে: তাবারী ও বাগাভী এর অর্থ করেন 'আমার হাতে'। আর যার জন্য তাদের এত তাড়া, তা হলো শাস্তি। তাবারী, বাগাভী, কুরতুবী আর মুয়াসসার সবাই নিজেদের ব্যাখ্যায় শব্দটা বসিয়ে দেন। কুরতুবী এই তাড়াহুড়ার, অর্থাৎ ইসতি'জালের, সংজ্ঞাও দেন: সময় হওয়ার আগেই কোনো জিনিস চাইতে ব্যস্ত হয়ে পড়া। বাগাভী কথাটা কীভাবে বলেছেন, তা আছে ১৩:৬ আয়াতের আলোচনায়। এ সংজ্ঞা ধরলে শাস্তির নিজস্ব একটা সময় আছে। তারা চাইছিল সেই সময়ের আগেই তা এসে পড়ুক। আর চাইছিল এমন এক রাসূলের কাছে, যিনি এইমাত্র বলেছেন জিনিসটা তাঁর হাতে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Settled Would Have Meant",
+          "bn": "ফয়সালা হয়ে যেত, মানে কী"
+        },
+        "p": [
+          {
+            "en": "La-qudiya l-amru bayni wa baynakum: the matter would have been settled between me and you. Most of the commentators read here take this as the punishment itself ending the dispute. At-Tabari: it would have been decided with the quickest of decisions, by my hastening to you what you ask of me. The Muyassar: I would have sent it down on you, and the matter between us would be settled. Al-Qurtubi: I would have sent it down on you, so that the matter ran out to its very end.",
+            "bn": "লাকুদিয়াল আমরু বাইনী ওয়া বাইনাকুম: আমার আর তোমাদের মাঝের ব্যাপারটার ফয়সালা হয়ে যেত। এখানে দেখা তাফসীরগুলোর বেশির ভাগের মতে, শাস্তি নেমেই বিবাদটা শেষ করে দিত। তাবারী বলেন, সবচেয়ে দ্রুত ফয়সালাই হতো, কারণ তোমরা যা চাইছ আমি তা তাড়াতাড়ি এনে দিতাম। মুয়াসসার বলে, আমি তা তোমাদের উপর নামিয়ে দিতাম, আর আমাদের মাঝের ব্যাপারটা চুকে যেত। কুরতুবীর কথায়, আমি তা তোমাদের উপর নামিয়ে দিতাম, যাতে ব্যাপারটা একেবারে শেষ পর্যন্ত গিয়ে ফুরিয়ে যায়।"
+          },
+          {
+            "en": "Two other glosses come closer to the speaker. Al-Baghawi: the punishment would be over and done with, meaning I would have hastened it, so that I would be free of you. Ibn Kathir: if what you are hurrying for were referred to me, I would have brought down on you what you deserve of it. He keeps the word deserve, so in his paraphrase the punishment is no more than their due. None of them reports that the Prophet ﷺ asked for it. The sentence is a condition, and 6:57 has already said that the condition was not met.",
+            "bn": "আরও দুটি ব্যাখ্যায় বক্তার নিজের গলা বেশি শোনা যায়। বাগাভী: শাস্তির পর্ব চুকে যেত, অর্থাৎ আমি তা তাড়াতাড়ি এনে দিতাম, যাতে তোমাদের থেকে মুক্ত হতে পারি। ইবন কাসীর: তোমরা যার জন্য তাড়াহুড়া করছ, তার ভার আমার উপর থাকলে তোমরা তার যতটুকুর যোগ্য, ততটুকু তোমাদের উপর নামিয়ে দিতাম। তিনি 'যোগ্য' কথাটা রাখেন, তাই তাঁর ব্যাখ্যায় শাস্তিটা তাদের প্রাপ্যের বেশি কিছু নয়। এঁদের কেউই বলেন না যে নবী ﷺ শাস্তি চেয়েছিলেন। বাক্যটা শর্তের, আর শর্তটা যে পূরণ হয়নি, ৬:৫৭ তা আগেই বলে দিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Reading Borrowed From Maryam",
+          "bn": "সূরা মারইয়াম থেকে আনা অর্থ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari records another meaning under the words it has been said: the matter settled is the slaughtering of death. His chain stops at Ibn Jurayj, who says only that it reached him, balaghani, and does not say from whom. At-Tabari then guesses where the reading came from, and tells us it is a guess. He supposes that whoever said it was drawing on 19:39, warn them of the Day of Regret, when the matter is settled, because a story is narrated from the Prophet ﷺ on that verse which points to the same meaning.",
+            "bn": "'বলা হয়েছে' কথাটি দিয়ে তাবারী আরেকটি অর্থ আনেন: যে ব্যাপারের ফয়সালা হতো, তা হলো মৃত্যুকে জবাই করা। তাঁর সনদ গিয়ে থামে ইবন জুরাইজের কাছে। তিনি শুধু বলেন, কথাটা তাঁর কাছে পৌঁছেছে (বালাগানী), কার কাছ থেকে তা বলেন না। অর্থটা কোথা থেকে এল, তাবারী তা অনুমান করেন, আর অনুমান বলেই জানান। তাঁর ধারণা, যিনি এ কথা বলেছেন তিনি ১৯:৩৯ আয়াত থেকে টেনেছেন: তাদের সতর্ক করুন আফসোসের দিন সম্পর্কে, যখন ফয়সালা হয়ে যাবে। কারণ ওই আয়াত প্রসঙ্গে নবী ﷺ থেকে এমন এক ঘটনা বর্ণিত আছে, যা এই অর্থের দিকেই ইঙ্গিত করে।"
+          },
+          {
+            "en": "Then he sets it aside: the words of 6:58 have nothing to do with that. 19:39 speaks of a matter settled on the Day of Regret. This verse is a command to the Prophet ﷺ to answer people who wanted the decision between him and them hurried, through some sign he would bring. If the punishment and the signs were in my hand, at-Tabari has him say, I would have been quick to give you what you ask. The narration about death brought as a ram and slaughtered belongs with 19:39, and the reflection on that verse tells it.",
+            "bn": "এরপর তিনি অর্থটা সরিয়ে রাখেন: ৬:৫৮ আয়াতের কথার সঙ্গে ওই ব্যাপারের কোনো সম্পর্ক নেই। ১৯:৩৯ বলে আফসোসের দিনের ফয়সালার কথা। আর এ আয়াত নবী ﷺ-কে শেখায় সেই লোকদের জবাব, যারা তাঁর আনা কোনো নিদর্শনের মাধ্যমে তাঁর আর নিজেদের মাঝের ফয়সালাটা তাড়াতাড়ি চাইছিল। তাবারীর ভাষায় জবাবটা এই: শাস্তি আর নিদর্শন আমার হাতে থাকলে তোমরা যা চাইছ, তা আমি চটজলদি দিয়ে দিতাম। মৃত্যুকে ভেড়ার রূপে এনে জবাই করার হাদীসটির জায়গা ১৯:৩৯, সেখানকার আলোচনাতেই তা বলা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Answers That Seem to Differ",
+          "bn": "দুই জবাব কি মেলে?"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir gives most of his comment to a question. In this verse the Prophet ﷺ says that if the punishment were with him, the matter would already be settled. Yet a hadith in the two Sahihs shows him being offered the punishment of his people and not taking it. How do the two go together? He brings the hadith through Ibn Wahb, Yunus, az-Zuhri and 'Urwa from 'A'isha (RA), says the wording is Muslim's, and puts the question twice, before the hadith and after it. Among the commentaries read here he alone quotes a hadith on this verse, and none gives an occasion for its revelation.",
+            "bn": "ইবন কাসীরের আলোচনার বেশির ভাগ জুড়ে আছে একটা প্রশ্ন। এ আয়াতে নবী ﷺ বলছেন, শাস্তি তাঁর কাছে থাকলে ব্যাপারটা চুকেই যেত। অথচ দুই সহীহ গ্রন্থের একটি হাদীসে দেখা যায়, নিজের জাতির শাস্তির প্রস্তাব পেয়েও তিনি তা নেননি। তাহলে দুটো মেলে কীভাবে? তিনি হাদীসটি আনেন ইবন ওয়াহব, ইউনুস, যুহরী ও উরওয়ার সূত্রে আয়েশা (রাঃ) থেকে, আর জানান যে শব্দগুলো মুসলিমের। প্রশ্নটা তিনি তোলেন দুবার, হাদীসের আগে আর পরে। এখানে দেখা তাফসীরগুলোর মধ্যে শুধু তিনিই এ আয়াতে হাদীস উদ্ধৃত করেন। আয়াতটি নাযিলের কোনো উপলক্ষ কেউই বলেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "After the Day of al-'Aqaba",
+          "bn": "আকাবার সেই দিনের পর"
+        },
+        "p": [
+          {
+            "en": "Muslim records it (1795). 'A'isha (RA) asked the Messenger of Allah ﷺ whether any day had been harder for him than the day of Uhud. He said: \"I have suffered at the hands of your people, and the hardest thing I suffered from them was on the day of al-'Aqaba, when I presented myself to Ibn 'Abd Yalil ibn 'Abd Kulal and he did not give me the answer I wanted. I went away grieving, walking straight ahead, and did not come to myself until I was at Qarn ath-Tha'alib. I raised my head, and there was a cloud that had cast its shade over me\" (our translation).",
+            "bn": "মুসলিম হাদীসটি এনেছেন তাঁর সহীহ গ্রন্থে (১৭৯৫)। আয়েশা (রাঃ) রাসূলুল্লাহ ﷺ-কে জিজ্ঞেস করেছিলেন, উহুদের দিনের চেয়েও কঠিন কোনো দিন কি তাঁর জীবনে এসেছে। তিনি বললেন: \"তোমার জাতির হাতে আমি কষ্ট পেয়েছি। তাদের কাছ থেকে সবচেয়ে কঠিন কষ্টটা পেয়েছি আকাবার দিন, যখন আমি ইবন আবদে ইয়ালীল ইবন আবদে কুলালের কাছে নিজেকে পেশ করলাম, আর সে আমার চাওয়া মতো সাড়া দিল না। আমি দুঃখ নিয়ে সোজা সামনের দিকে চলতে থাকলাম। কারনুস সাআলিবে পৌঁছানোর আগে আমার হুঁশ ফেরেনি। মাথা তুলে দেখি, একখণ্ড মেঘ আমাকে ছায়া দিচ্ছে\" (আমাদের অনুবাদ)।"
+          },
+          {
+            "en": "The hadith goes on: \"I looked, and in it was Jibril. He called to me and said: 'Allah, Mighty and Majestic, has heard what your people said to you and how they answered you, and He has sent you the angel of the mountains, so that you may command him as you wish concerning them.' The angel of the mountains called to me and greeted me, then said: 'O Muhammad, Allah has heard what your people said to you. I am the angel of the mountains, and your Lord has sent me to you so that you may give me your command'\" (our translation).",
+            "bn": "হাদীসের পরের অংশ: \"তাকিয়ে দেখি, তাতে জিবরীল। তিনি আমাকে ডেকে বললেন: 'আপনার জাতি আপনাকে যা বলেছে আর যে জবাব দিয়েছে, মহাপরাক্রমশালী মহিমাময় আল্লাহ তা শুনেছেন। তিনি আপনার কাছে পাহাড়ের ফেরেশতাকে পাঠিয়েছেন, যাতে তাদের ব্যাপারে আপনি যা চান, তাঁকে সেই হুকুম দেন।' তখন পাহাড়ের ফেরেশতা আমাকে ডাকলেন, সালাম দিলেন, তারপর বললেন: 'হে মুহাম্মাদ, আপনার জাতি আপনাকে যা বলেছে, আল্লাহ তা শুনেছেন। আমি পাহাড়ের ফেরেশতা। আপনার রব আমাকে আপনার কাছে পাঠিয়েছেন, যাতে আপনি আমাকে আপনার হুকুম দেন'\" (আমাদের অনুবাদ)।"
+          },
+          {
+            "en": "The angel's next words are the offer: \"What do you wish? If you wish, I will close the two Akhshabs over them.\" The Messenger of Allah ﷺ said to him: \"Rather, I hope that Allah will bring out from their loins those who will worship Allah alone, associating nothing with Him\" (both our translation). Ibn Kathir explains the two Akhshabs: they are the mountains of Makkah that close it in from the south and the north. Al-Bukhari has the hadith too, and the reflection on 10:88 quotes its closing sentence from him.",
+            "bn": "ফেরেশতার পরের কথাটাই প্রস্তাব: \"আপনি কী চান? আপনি চাইলে আমি দুই আখশাব তাদের উপর চাপিয়ে দেব।\" রাসূলুল্লাহ ﷺ তাঁকে বললেন: \"বরং আমি আশা করি, আল্লাহ তাদের বংশ থেকে এমন মানুষ বের করবেন, যারা এক আল্লাহর ইবাদত করবে, তাঁর সঙ্গে কিছুই শরীক করবে না\" (দুটিই আমাদের অনুবাদ)। দুই আখশাব কী, ইবন কাসীর তা বলে দেন: মক্কার দুই পাহাড়, যা দক্ষিণ আর উত্তর দিক থেকে শহরটাকে ঘিরে রেখেছে। হাদীসটি বুখারীও এনেছেন। তাঁর কাছ থেকে এর শেষ বাক্যটি উদ্ধৃত হয়েছে ১০:৮৮ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asked For, or Only Offered",
+          "bn": "চাওয়া, নাকি শুধু প্রস্তাব"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir's answer, which he opens with the words and Allah knows best, turns on who was asking. The verse, he says, shows that if the falling of the punishment they were demanding had been up to the Prophet ﷺ, at the time they demanded it, he would have brought it down on them. The hadith holds no such demand. Nobody in it asks for the punishment. The angel of the mountains offers it, and that is why, Ibn Kathir says, the Prophet ﷺ sought time for them and asked that they be shown gentleness.",
+            "bn": "ইবন কাসীর জবাব শুরু করেন 'আল্লাহই ভালো জানেন' বলে, আর জবাবটা দাঁড়িয়ে আছে এক প্রশ্নের উপর: চেয়েছিল কে? তাঁর কথায়, আয়াতটি জানায়, তারা যে শাস্তি চাইছিল, তা নামানোর ভার যদি তাদের চাওয়ার মুহূর্তে নবী ﷺ-এর উপর থাকত, তবে তিনি তা তাদের উপর নামিয়ে দিতেন। হাদীসে এমন কোনো দাবি নেই। সেখানে কেউ শাস্তি চায়নি। প্রস্তাবটা এসেছে পাহাড়ের ফেরেশতার কাছ থেকে। ইবন কাসীর বলেন, এ জন্যই নবী ﷺ তাদের জন্য সময় চাইলেন, তাদের প্রতি কোমলতা চাইলেন।"
+          },
+          {
+            "en": "On his reading, then, the two texts belong to two situations. In the verse a people call for their own ruin, and the sentence says what that call would have met if granting it had lain with the Messenger they were taunting. In the hadith the people have refused him, but they have asked for nothing. An observation of our own may be added. Of the two, only the hadith shows the choice actually placed before him, and there his answer was a hope for those who would come after them. The settling in this verse stays inside its if.",
+            "bn": "অর্থাৎ তাঁর ব্যাখ্যায় দুই বাণী দুই আলাদা অবস্থার। আয়াতে একদল লোক নিজেদের ধ্বংস নিজেরাই ডাকছে। যাঁকে তারা খোঁচা দিচ্ছে, সেই ডাকে সাড়া দেওয়া তাঁর হাতে থাকলে কী হতো, বাক্যটি সেটুকুই বলে। হাদীসে লোকেরা তাঁকে ফিরিয়ে দিয়েছে ঠিকই, কিন্তু কিছু চায়নি। এর সঙ্গে আমাদের নিজেদের একটা কথা যোগ করা যায়। সিদ্ধান্তটা সত্যি সত্যি তাঁর সামনে রাখা হয়েছে শুধু হাদীসে, আর সেখানে তাঁর জবাব ছিল তাদের পরের প্রজন্মকে নিয়ে একটি আশা। আয়াতের ফয়সালাটা থেকে গেছে 'যদি'র ভেতরেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "In the Hand of the Forbearing",
+          "bn": "সহনশীল রবের হাতে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di carries the condition a step further: I would have brought it down on you, and there would have been no good for you in that. Then he turns to where the matter does lie. It is with the Forbearing, the Patient, al-Halim as-Sabur. The disobedient disobey Him and the insolent grow bold against Him, and all the while He keeps them in health, provides for them, and sends His favours on to them, the open and the hidden.",
+            "bn": "সা'দী শর্তের কথাটা আরেক ধাপ এগিয়ে নেন: আমি তা তোমাদের উপর নামিয়ে দিতাম, আর তাতে তোমাদের কোনো কল্যাণ হতো না। তারপর তিনি দেখান ব্যাপারটা আসলে কার কাছে। তা আছে সহনশীল, ধৈর্যশীল আল্লাহর কাছে (আল-হালীম, আস-সাবূর)। নাফরমানেরা তাঁর নাফরমানি করে, দুঃসাহসীরা তাঁর সামনে দুঃসাহস দেখায়। আর তিনি তাদের সুস্থ রাখেন, রিযিক দেন, প্রকাশ্য ও গোপন নেয়ামত পাঠাতেই থাকেন।"
+          },
+          {
+            "en": "At-Tabari ends on a neighbouring thought. The punishment, he has the Prophet ﷺ say, is in the hand of Him who knows what is good for His creation better than I do, and better than all His creation does. So the verse does more than say that the Prophet ﷺ does not hold this power. Read with at-Tabari, it also says why the power is well placed where it is. Put as-Sa'di's picture beside that and the scene changes: people demanding Allah's punishment while living on the health and the food He went on giving them.",
+            "bn": "তাবারী শেষ করেন কাছাকাছি এক কথা দিয়ে। তাঁর ভাষায় নবী ﷺ বলছেন, শাস্তি আছে তাঁরই হাতে, যিনি আমার চেয়ে আর তাঁর সব সৃষ্টির চেয়ে ভালো জানেন, কিসে তাঁর সৃষ্টির কল্যাণ। তাই ক্ষমতাটা নবী ﷺ-এর হাতে নেই, আয়াতটি শুধু এটুকু বলে থামে না। তাবারীর সঙ্গে মিলিয়ে পড়লে বোঝা যায়, ক্ষমতাটা যেখানে আছে সেখানেই কেন থাকা ভালো। এর পাশে সা'দীর ছবিটা রাখুন, দৃশ্যটা বদলে যাবে: মানুষ আল্লাহর শাস্তি দাবি করছে, অথচ বেঁচে আছে তাঁরই দিয়ে যাওয়া সুস্থতা আর খাবারের উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Time It Is to Know",
+          "bn": "সময়টা যাঁর জানা"
+        },
+        "p": [
+          {
+            "en": "Wallahu a'lamu bi-z-zalimin: and Allah knows best the wrongdoers. What does He know about them? At-Tabari answers with time: He knows best when to send the punishment on the wrongdoers, when to take vengeance on them, and how things will stand when He decides between the Prophet ﷺ and them. Al-Qurtubi is brief: He knows the idolaters, and the time of their punishment. As-Sa'di reads it of their condition: nothing of it is hidden from Him, so He gives them respite and does not neglect them. That pair of verbs is taken up in the reflection on 15:97.",
+            "bn": "ওয়াল্লাহু আ'লামু বিয যালিমীন: আর আল্লাহ জালিমদের সবচেয়ে ভালো জানেন। তাদের কোন বিষয়টা জানেন? তাবারীর জবাব সময় নিয়ে। জালিমদের উপর কখন শাস্তি পাঠাবেন, কখন তাদের কাছ থেকে প্রতিশোধ নেবেন, আর নবী ﷺ ও তাদের মাঝে ফয়সালার সময় অবস্থা কী হবে, তা তিনিই ভালো জানেন। কুরতুবী বলেন অল্প কথায়: তিনি মুশরিকদের জানেন, তাদের শাস্তির সময়ও জানেন। সা'দী দেখেন তাদের অবস্থার দিকটা। তার কিছুই আল্লাহর কাছে গোপন নয়, তাই তিনি তাদের ছাড় দেন, কিন্তু ছেড়ে দেন না। এই জোড়া ক্রিয়া নিয়ে আলোচনা আছে ১৫:৯৭ আয়াতে।"
+          },
+          {
+            "en": "Who are the wrongdoers here? At-Tabari explains the word by misplacement: they put worship, which is due to none but Allah, where it does not belong, and serve gods and idols instead of Him. The Muyassar: those who went past their limit and associated others with Him. Ma'arif al-Qur'an, in a note on 6:56 to 6:58, hears in this close a mention of Allah's perfect power, and says that what follows describes how His knowledge and power take in everything. 6:59 opens there, with Him are the keys of the unseen, and the reflection on that verse picks up the thread.",
+            "bn": "এখানে জালিম কারা? তাবারী শব্দটা বোঝান ভুল জায়গায় রাখা দিয়ে। ইবাদত আল্লাহ ছাড়া আর কারও প্রাপ্য নয়, অথচ তারা তা রাখে এমন জায়গায়, যেখানে তার থাকার কথা নয়। তাঁকে বাদ দিয়ে তারা দেব-দেবী আর মূর্তির পূজা করে। মুয়াসসার বলে, যারা নিজেদের সীমা পেরিয়ে তাঁর সঙ্গে অন্যকে শরীক করেছে। মাআরিফুল কুরআন ৬:৫৬ থেকে ৬:৫৮ আয়াতের আলোচনায় এই শেষ কথায় আল্লাহর পরিপূর্ণ কুদরতের উল্লেখ দেখে। আর বলে, এর পরে আছে তাঁর জ্ঞান ও কুদরত কীভাবে সবকিছু ঘিরে আছে তার বর্ণনা। ৬:৫৯ শুরু হয় সেখান থেকেই, গায়েবের চাবি তাঁরই কাছে। ওই আয়াতের আলোচনা এ সুতোটাই ধরে এগোয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No One's Punishment to Summon",
+          "bn": "শাস্তি ডাকার মালিক কেউ নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: idolaters of the Prophet's own time demanding the punishment, and the answer he was given for them. It licenses nothing against any living person or community. Nobody may call Allah's punishment down on a person or a people in the name of this verse, announce that theirs is due, or take it on himself to carry it out. The Messenger ﷺ himself was told to say that it was not with him. It cannot be with anyone who comes after him.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি শুধু সেটুকুই বর্ণনা করে, যা এর শব্দে আছে: নবী ﷺ-এর নিজের সময়ের মুশরিকরা শাস্তি দাবি করছিল, আর তাদের জন্য তাঁকে এই জবাব শেখানো হয়েছিল। আজকের কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। এ আয়াতের নাম নিয়ে কোনো মানুষ বা জাতির উপর আল্লাহর শাস্তি ডেকে আনার অধিকার কারও নেই। কারও শাস্তির সময় হয়ে গেছে বলে ঘোষণা দেওয়ার, কিংবা নিজের হাতে তা কার্যকর করার অধিকারও নেই। স্বয়ং রাসূল ﷺ-কে বলতে বলা হয়েছিল, তা তাঁর কাছে নেই। তাঁর পরে আসা কারও কাছে তা থাকতে পারে না।"
+          },
+          {
+            "en": "What is left for a reader is smaller and harder. Many of us carry some matter we would like settled today: an insult, a betrayal, a person who seems to get away with everything. The verse says nothing against seeking justice where it can be sought. It moves the final settling to Allah, who knows the wrong better than anyone it touched. And it turns the reader towards his own case. The health, the food and the days without punishment in as-Sa'di's picture are ours as well. They are time in which to turn back, and how much of it remains is not ours to know.",
+            "bn": "পাঠকের জন্য যা থাকে, তা আকারে ছোট, কিন্তু কঠিন। আমাদের অনেকের মনেই এমন কিছু জমে আছে, যার ফয়সালা আজই হলে ভালো লাগত: কোনো অপমান, কোনো বিশ্বাসভঙ্গ, কিংবা এমন কেউ যে সব করেও পার পেয়ে যাচ্ছে বলে মনে হয়। যেখানে বিচার চাওয়া যায়, সেখানে চাইতে এ আয়াত মানা করে না। তবে শেষ ফয়সালাটা সে তুলে দেয় আল্লাহর হাতে। অন্যায়টা যাদের গায়ে লেগেছে, তাদের চেয়েও তিনি তা ভালো জানেন। এরপর আয়াতটি পাঠককে নিজের দিকে ফেরায়। সা'দীর ছবির সেই সুস্থতা, খাবার আর শাস্তিহীন দিনগুলো তো আমাদেরও। এ হলো ফিরে আসার সময়, আর তার কতটুকু বাকি আছে তা আমাদের জানা নেই।"
+          }
+        ]
+      }
+    ]
+  },
   "6:59": {
     "sections": [
       {

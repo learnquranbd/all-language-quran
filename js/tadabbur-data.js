@@ -60973,6 +60973,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Lean on Allah alone and send good deeds ahead, for you will come to Him as you were first made, with everything else left behind your back.",
     "lessonBn": "ভরসা রাখুন শুধু আল্লাহর উপর, আর নেক আমল আগে পাঠান। তাঁর কাছে আপনি যাবেন ঠিক প্রথম সৃষ্টির মতো, বাকি সবকিছু পড়ে থাকবে পেছনে।"
+  },
+  "6:58": {
+    "reflectionEn": "They kept asking for the punishment, as a dare, as if it were his to send. The Prophet ﷺ is told to answer with an if: were it with me, the matter between us would be over by now. But it is not with him. It is with Allah, who hears every insult, goes on feeding the one who insults Him, and knows exactly who the wrongdoers are and when their time comes. So the delay they mocked was time they were being given. I have been given that time too. And I know the wish to see someone dealt with quickly. This verse takes the settling out of my hands and leaves me a quieter question: what am I doing with the days I have been allowed?",
+    "reflectionBn": "তারা বারবার শাস্তি চাইছিল, খোঁচা দিয়ে, যেন তা পাঠানো তাঁরই হাতে। নবী ﷺ-কে জবাব শেখানো হলো একটা 'যদি' দিয়ে: তা আমার কাছে থাকলে আমাদের মাঝের ব্যাপার এতক্ষণে চুকে যেত। কিন্তু তা তাঁর কাছে নেই। তা আছে আল্লাহর কাছে। তিনি প্রতিটি কটু কথা শোনেন, তবু যে বলে তাকে রিযিক দিয়ে যান। জালিম কারা আর তাদের সময় কখন, তা তিনি ঠিক ঠিক জানেন। যে দেরি নিয়ে তারা ঠাট্টা করছিল, সেটা আসলে তাদের দেওয়া সময়। সেই সময় আমিও পেয়েছি। কারও হিসাব তাড়াতাড়ি চুকে যাক, এমন ইচ্ছাও আমার চেনা। এ আয়াত ফয়সালার ভার আমার হাত থেকে সরিয়ে নেয়, আর রেখে যায় একটা শান্ত প্রশ্ন: যে দিনগুলো আমাকে দেওয়া হয়েছে, তা দিয়ে আমি কী করছি?",
+    "pointsEn": [
+      "Whose downfall have I been waiting for, and would I be glad if the waiting ended in their repentance instead?",
+      "When I say 'Allah will deal with them', am I handing the matter over, or hoping to watch?",
+      "Which wrong of mine did Allah let pass today while He kept me well and fed me?",
+      "What am I in a hurry for that was never mine to bring about?",
+      "If every quarrel of mine had been settled the moment I wanted, whom would I have lost by now?"
+    ],
+    "pointsBn": [
+      "কার পতনের অপেক্ষায় আছি আমি? সেই অপেক্ষা যদি তার তওবায় গিয়ে শেষ হয়, আমি কি খুশি হব?",
+      "'আল্লাহ ওদের দেখে নেবেন' বলার সময় আমি কি ব্যাপারটা তাঁর হাতে ছেড়ে দিই, নাকি নিজের চোখে দেখার আশায় থাকি?",
+      "আজ আমার কোন অন্যায়ের পরও আল্লাহ আমাকে সুস্থ রেখেছেন, খাইয়েছেন?",
+      "কোন জিনিসের জন্য আমি তাড়াহুড়া করছি, যা ঘটানো কখনো আমার হাতে ছিলই না?",
+      "আমার প্রতিটি ঝগড়ার ফয়সালা যদি আমার চাওয়ার মুহূর্তেই হয়ে যেত, এতদিনে কাকে কাকে হারিয়ে ফেলতাম?"
+    ],
+    "lessonEn": "Leave the settling of scores with Allah, who knows the wrongdoers and their time, and use the respite He gives you to turn back to Him.",
+    "lessonBn": "হিসাব চুকানোর ভার আল্লাহর হাতে ছেড়ে দিন, জালিম কারা আর তাদের সময় কখন তিনিই জানেন। আর নিজে যে অবকাশ পেয়েছেন, তা কাজে লাগান তাঁর দিকে ফিরে আসতে।"
   }
 };
 
