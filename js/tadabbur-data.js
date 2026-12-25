@@ -62153,6 +62153,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "What is in people's hearts is known to Allah. Put down the list you keep of others, and watch what you yourself are growing used to, before habit makes it feel natural.",
     "lessonBn": "মানুষের অন্তরের খবর আল্লাহই জানেন। অন্যদের নিয়ে মনে যে তালিকা রেখেছেন তা নামিয়ে রাখুন, আর নিজে কিসে অভ্যস্ত হয়ে উঠছেন সেদিকে নজর দিন, অভ্যাসে তা স্বাভাবিক লাগতে শুরু করার আগেই।"
+  },
+  "12:77": {
+    "reflectionEn": "The cup has been found in Binyamin's bag, and his brothers want to stand clear of him. So they reach for someone who, they think, is not there: a brother of his stole before. They mean Yusuf (AS), who was no thief, and he is the very man they are speaking to. One sentence from him could end it. He keeps it within himself and leaves what they describe to Allah, who knows. Two questions come out of this for me. When shame comes close, whose name do I use to keep mine clean? And when an old, untrue story about me is told in my hearing, can I hold back the reply that rises, and be content that Allah knows?",
+    "reflectionBn": "বিনইয়ামীনের বস্তায় পানপাত্র পাওয়া গেছে। ভাইয়েরা এখন তার থেকে নিজেদের আলাদা দেখাতে চায়। তাই তারা এমন একজনকে টেনে আনে, তাদের ধারণায় যে সেখানে নেই: এর আগে তার এক ভাইও চুরি করেছিল। তারা বোঝাচ্ছে ইউসুফ (আঃ)-কে, যিনি চোর ছিলেন না। আর যাঁর সামনে দাঁড়িয়ে কথাটা বলছে, তিনিই সেই ইউসুফ। তাঁর একটা কথাতেই সব থেমে যেতে পারত। কিন্তু তিনি তা মনেই রাখলেন, তাদের বলা কথা ছেড়ে দিলেন আল্লাহর উপর, যিনি জানেন। এখান থেকে আমার জন্য দুটো প্রশ্ন ওঠে। লজ্জার কিছু কাছে এসে পড়লে নিজের নাম পরিষ্কার রাখতে আমি কার নাম ব্যবহার করি? আর আমার সামনেই যখন আমাকে নিয়ে পুরোনো কোনো মিথ্যা কাহিনি বলা হয়, আমি কি মনে উঠে আসা জবাবটা সামলে নিতে পারি, আর আল্লাহ জানেন, এতেই তৃপ্ত থাকতে পারি?",
+    "pointsEn": [
+      "When did I last bring up someone else's past to make myself look better, and were they there to answer?",
+      "Which untrue thing said about me am I still answering in my head, and what would change if I left it with Allah?",
+      "Before I reply to an insult, can I tell whether speaking now will do some good or only ease my anger?",
+      "Have I ever judged a person by what their brother, sister or parent was said to have done?",
+      "Is there an old story about someone that I keep repeating without knowing whether it is true?"
+    ],
+    "pointsBn": [
+      "নিজেকে ভালো দেখাতে শেষ কবে আমি অন্যের অতীত টেনে এনেছি? জবাব দেওয়ার জন্য সে কি তখন সামনে ছিল?",
+      "আমার নামে বলা কোন মিথ্যা কথাটার জবাব আমি এখনো মনে মনে দিয়ে চলেছি? আল্লাহর উপর ছেড়ে দিলে কী বদলাত?",
+      "অপমানের জবাব দেওয়ার আগে আমি কি বুঝতে পারি, এখন কথা বললে কোনো উপকার হবে, নাকি শুধু আমার রাগটা হালকা হবে?",
+      "কারও ভাই, বোন বা বাবা-মা কী করেছে বলে শোনা যায়, তা দিয়ে আমি কি কখনো সেই মানুষটাকে বিচার করেছি?",
+      "কারও সম্পর্কে এমন কোনো পুরোনো কাহিনি কি আছে, যা সত্য কি না না জেনেই আমি বারবার বলে যাচ্ছি?"
+    ],
+    "lessonEn": "When an old, false story about you is told, hold back the angry reply and rest in what Allah knows; and never clear your own name by staining someone else's.",
+    "lessonBn": "আপনাকে নিয়ে পুরোনো কোনো মিথ্যা কাহিনি বলা হলে রাগের জবাবটা সামলে নিন, আল্লাহ জানেন এতেই ভরসা রাখুন। আর নিজের নাম পরিষ্কার করতে কখনো অন্যের নামে দাগ লাগাবেন না।"
   }
 };
 

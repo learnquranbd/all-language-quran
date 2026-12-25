@@ -6487,6 +6487,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "12:77": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Absent Brother, Standing There",
+          "bn": "অনুপস্থিত ভাইটি সামনেই দাঁড়িয়ে"
+        },
+        "p": [
+          {
+            "en": "The cup has come out of Binyamin's bag (12:76), and the brothers have to say something. What they say moves quickly from him to someone else: in yasriq fa-qad saraqa akhun lahu min qabl, if he steals, a brother of his stole before. At-Tabari explains that they mean his brother from the same father and mother, who is Yusuf (AS), and he reports the same from Mujahid. Ibn Kathir and as-Sa'di name him as well. They say it to the 'Aziz of Egypt, not knowing that he is the brother they are speaking of.",
+            "bn": "বিনইয়ামীনের বস্তা থেকে পানপাত্র বের হয়ে এসেছে (১২:৭৬)। এখন ভাইদের কিছু একটা বলতেই হয়। কিন্তু কথাটা তাকে ছেড়ে চট করে চলে যায় আরেকজনের দিকে: ইন ইয়াসরিক ফাকাদ সারাকা আখুল লাহু মিন কাবল, সে যদি চুরি করে থাকে, তবে এর আগে তার এক ভাইও চুরি করেছিল। তাবারী বুঝিয়ে বলেন, তারা বোঝাচ্ছে তার একই বাবা-মায়ের সন্তান ভাইকে, মানে ইউসুফ (আঃ)-কে। মুজাহিদ থেকেও তিনি একই কথা আনেন। ইবন কাসীর আর সা'দীও তাঁর নাম নেন। কথাটা তারা বলছে মিসরের আযীযের সামনে। তারা জানেই না, যে ভাইয়ের কথা বলছে, তিনিই সামনে দাঁড়িয়ে।"
+          },
+          {
+            "en": "Before anything else: the charge was not true. Al-Hasan, in al-Qurtubi, says they lied about him in what they ascribed to him. Al-Baghawi says there was no real theft on Yusuf's part, while their betrayal was real. Ma'arif al-Qur'an says the brothers were fully aware that he was totally free of this blame. The Qur'an reports the sentence as theirs and does not confirm it, and the verse closes by handing their description back to the knowledge of Allah.",
+            "bn": "সবার আগে যে কথা বলা দরকার: অভিযোগটা সত্য ছিল না। কুরতুবীর তাফসীরে হাসান বলেন, তারা ইউসুফের নামে যা বলেছে, তাতে তারা মিথ্যা বলেছে। বাগাভী বলেন, ইউসুফের দিক থেকে সত্যিকারের কোনো চুরি হয়নি, অথচ তাদের খিয়ানত ছিল সত্যিকারের। মাআরিফুল কুরআন বলে, তিনি যে এ দোষ থেকে একেবারে মুক্ত, ভাইয়েরা তা ভালো করেই জানত। কুরআন কথাটা তাদের মুখের কথা হিসেবেই তুলে ধরেছে, সত্য বলে মেনে নেয়নি। আর আয়াত শেষ হয় তাদের এই বর্ণনাকে আল্লাহর জ্ঞানের কাছে ফিরিয়ে দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reports, Not the Verse's Own Word",
+          "bn": "এগুলো বর্ণনা, আয়াতের কথা নয়"
+        },
+        "p": [
+          {
+            "en": "What were they pointing to? The verse names no incident. At-Tabari says the people of interpretation differed about the theft they ascribed to Yusuf (AS), and the commentaries carry different unproved stories, which this article does not repeat. In the commentaries read here none of them is raised to the Prophet ﷺ. A reader who meets such a story elsewhere can keep two things in mind: it is a report and not the verse's own word, and nothing in it may be held against Yusuf (AS), whom the commentators quoted above clear of the charge.",
+            "bn": "তারা আসলে কিসের দিকে ইঙ্গিত করছিল? আয়াত কোনো ঘটনার নাম নেয়নি। তাবারী বলেন, ইউসুফ (আঃ)-এর নামে তারা যে চুরির কথা বলেছিল, তা নিয়ে তাফসীরবিদদের মধ্যে মতভেদ আছে। তাফসীরগুলোতে আলাদা আলাদা কিছু কাহিনি পাওয়া যায়, যার কোনোটিই প্রমাণিত নয়। এ লেখায় সেগুলো আনা হলো না। এখানে পড়া তাফসীরগুলোতে এর কোনোটিই নবী ﷺ পর্যন্ত পৌঁছানো বর্ণনা নয়। অন্য কোথাও এমন কাহিনি চোখে পড়লে দুটি কথা মনে রাখা যায়। এটি বর্ণনা, আয়াতের নিজের কথা নয়। আর এর কিছুই ইউসুফ (আঃ)-এর বিরুদ্ধে ধরা যাবে না, উপরে যে মুফাসসিরদের কথা এসেছে তাঁরা তাঁকে এ অভিযোগ থেকে মুক্ত বলেছেন।"
+          },
+          {
+            "en": "The wording of the sentence does tell us something. They say akhun lahu, a brother of his, and not our brother, though they all had one father. Ma'arif al-Qur'an spells out the sense: Binyamin was only a step-brother to them, and the one they were accusing was his real brother. As-Sa'di and Ma'arif al-Qur'an both hear the same thing in the if: coming from him, a theft would be no surprise. So one charge has become two, and neither brother was a thief.",
+            "bn": "বাক্যটির শব্দগুলো কিন্তু কিছু একটা বলে দেয়। তারা বলছে আখুল লাহু, তার এক ভাই। আমাদের ভাই বলছে না, অথচ তাদের সবার বাবা একজনই। মাআরিফুল কুরআন অর্থটা খুলে বলে: বিনইয়ামীন তাদের কাছে শুধু সৎভাই, আর যাঁর উপর তারা দোষ চাপাচ্ছে তিনি তার আপন ভাই। 'যদি' কথাটিতে সা'দী ও মাআরিফুল কুরআন, দুই তাফসীরই একই সুর শোনে: তার কাছ থেকে চুরি এলে অবাক হওয়ার কিছু নেই। এভাবে একটা অভিযোগ হয়ে গেল দুটো, অথচ দুই ভাইয়ের কেউই চোর ছিলেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Clean Hands at Another's Cost",
+          "bn": "অন্যের দামে নিজের সাফাই"
+        },
+        "p": [
+          {
+            "en": "Why bring Yusuf (AS) into it at all? Ibn Kathir says they were disowning, before the 'Aziz, any likeness to Binyamin, by saying he had done as a brother of his did before. Al-Qurtubi says they spoke so as to be clear of his act, because he was not from their mother, and he spells out the thought: he followed his brother, and had he followed us he would not have stolen. As-Sa'di too says their aim was to clear themselves: theft might come from these two, and they are not full brothers of ours.",
+            "bn": "এখানে ইউসুফ (আঃ)-এর কথা টেনে আনা কেন? ইবন কাসীর বলেন, বিনইয়ামীনের সঙ্গে নিজেদের কোনো মিল আছে, আযীযের সামনে তারা সেটাই অস্বীকার করছিল। বলছিল, আগে তার এক ভাই যা করেছিল, সে-ও তা-ই করেছে। কুরতুবী বলেন, তার কাজ থেকে নিজেদের মুক্ত দেখাতেই তারা এ কথা বলেছিল, কারণ সে তাদের মায়ের সন্তান নয়। তাদের মনের ভাবটা তিনি খুলে বলেন: সে তার ভাইয়ের পথ ধরেছে, আমাদের পথ ধরলে চুরি করত না। সা'দীও বলেন, উদ্দেশ্য ছিল নিজেদের নির্দোষ দেখানো: এই দুজন চুরি করতেই পারে, আর এরা তো আমাদের সহোদর নয়।"
+          },
+          {
+            "en": "In 12:73 they had sworn by Allah: we have not been thieves. That 'we' covered everyone standing there. Now it shrinks. Two of their father's sons are moved outside it so that the rest may stay clean. As-Sa'di notices what this costs: there is in it, he says, a belittling of the two of them. One was, as far as they knew, long gone and could not answer. The other stood there accused, though 12:70 and 12:76 have already told the reader how the cup came to be in his bag, and that Allah planned it for Yusuf (AS).",
+            "bn": "১২:৭৩ আয়াতে তারা আল্লাহর কসম করে বলেছিল, আমরা চোর নই। সেই 'আমরা'র ভেতরে সেখানে দাঁড়ানো সবাই ছিল। এখন 'আমরা' ছোট হয়ে আসে। বাবার দুই ছেলেকে বাইরে ঠেলে দেওয়া হয়, যেন বাকিরা পরিষ্কার থাকে। এর দামটা সা'দীর চোখ এড়ায়নি। তিনি বলেন, এতে দুজনকেই খাটো করা হয়েছে। একজন তাদের জানামতে বহু আগেই হারিয়ে গেছেন, জবাব দেওয়ার উপায় তাঁর নেই। অন্যজন অভিযুক্ত হয়ে সামনেই দাঁড়িয়ে। অথচ পানপাত্রটা তার বস্তায় কীভাবে এল, আর এটা যে ইউসুফ (আঃ)-এর জন্য আল্লাহরই পরিকল্পনা, ১২:৭০ ও ১২:৭৬ আয়াত পাঠককে তা আগেই জানিয়ে দিয়েছে।"
+          },
+          {
+            "en": "With what feeling was it said? Ibn Ishaq, in at-Tabari, hears grief in it: they did not doubt that he had stolen, and they said this in sorrow, and to reproach him. Ma'arif al-Qur'an hears shame and irritation, and an anger with Binyamin that drew his brother's name in as well. The two accounts are not the same, and this article leaves both standing. Neither makes the words true.",
+            "bn": "কোন অনুভূতি থেকে কথাটা এসেছিল? তাবারীর তাফসীরে ইবন ইসহাক এতে দুঃখ শোনেন। সে যে চুরি করেছে, এ নিয়ে তাদের সন্দেহ ছিল না। তাই আফসোস থেকে, আর তাকে তিরস্কার করতে তারা এ কথা বলে। মাআরিফুল কুরআন শোনে লজ্জা আর বিরক্তি, আর বিনইয়ামীনের উপর এমন রাগ, যা তার ভাইয়ের নামটাও টেনে আনে। দুই ব্যাখ্যা এক নয়। এ লেখা দুটোকেই নিজের জায়গায় রেখে দেয়। তবে কোনোটিতেই কথাটা সত্য হয়ে যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fa-Asarraha: What Did He Keep?",
+          "bn": "ফাআসাররাহা: কী লুকিয়ে রাখলেন?"
+        },
+        "p": [
+          {
+            "en": "Fa-asarraha Yusufu fi nafsihi wa-lam yubdiha lahum: so Yusuf kept it within himself and did not reveal it to them. At-Tabari and al-Baghawi gloss the verb with another, admaraha: he held it inwardly. But what is the 'it'? At-Tabari notes that the thing referred to has not been mentioned earlier. The commentaries read here give two answers.",
+            "bn": "ফাআসাররাহা ইউসুফু ফী নাফসিহি ওয়ালাম ইউবদিহা লাহুম: ইউসুফ তা নিজের মনে গোপন রাখলেন, তাদের কাছে প্রকাশ করলেন না। তাবারী ও বাগাভী ক্রিয়াটির অর্থ করেন আরেকটি ক্রিয়া দিয়ে, আদমারাহা: মনের ভেতরে রেখে দিলেন। কিন্তু সেই 'তা' আসলে কী? তাবারী খেয়াল করিয়ে দেন, যার দিকে ইঙ্গিত, আগে তার কোনো উল্লেখ নেই। এখানে পড়া তাফসীরগুলোতে এর দুটি উত্তর পাওয়া যায়।"
+          },
+          {
+            "en": "The first looks ahead. At-Tabari says the word refers to al-kalima, a statement, and the statement is the one that follows: you are worse in position, and Allah knows best what you describe. He reports this from Qatada and Ibn 'Abbas (RA). The Arabs, he says, often refer to something not mentioned before when the listener will understand what is meant, and he points to min ba'diha in 16:110. Ibn Kathir calls it a pronoun placed before its mention and says there is much of it. Al-Baghawi reads it the same way.",
+            "bn": "প্রথম উত্তর সামনের দিকে তাকায়। তাবারী বলেন, এখানে বোঝানো হয়েছে একটি কথা, আল-কালিমা, আর সেই কথা হলো ঠিক পরের বাক্য: তোমরা অবস্থানে আরও মন্দ, আর তোমরা যা বলছ আল্লাহ তা সবচেয়ে ভালো জানেন। কাতাদা ও ইবন আব্বাস (রাঃ) থেকে তিনি এ ব্যাখ্যা আনেন। তিনি বলেন, শ্রোতা বুঝে নিতে পারলে আরবরা প্রায়ই আগে উল্লেখ না করেই কোনো কিছুর দিকে ইঙ্গিত করে। নমুনা হিসেবে তিনি দেখান ১৬:১১০ আয়াতের মিন বা'দিহা। ইবন কাসীর একে বলেন উল্লেখের আগেই ইঙ্গিত, আর বলেন এমন ব্যবহার প্রচুর। বাগাভীও এভাবেই পড়েন।"
+          },
+          {
+            "en": "The second looks back. Al-Qurtubi gives it first, from Ibn Shajara and Ibn 'Isa: what he kept within himself was their own sentence, if he steals, a brother of his stole before. Al-Muyassar likewise says he hid what he had heard. Ma'arif al-Qur'an says he heard what his brothers had to say and kept it in his heart, and did not let them know that he was affected by it in any way. On the first reading he holds back his answer; on the second, the hurt. This article leaves the two side by side.",
+            "bn": "দ্বিতীয় উত্তর তাকায় পেছনের দিকে। কুরতুবী এ মতটাই আগে আনেন, ইবন শাজারা ও ইবন ঈসা থেকে: তিনি মনে রেখেছিলেন তাদেরই বলা কথাটা, সে চুরি করে থাকলে তার এক ভাইও আগে চুরি করেছিল। মুয়াসসারও বলে, যা শুনলেন তা তিনি মনে লুকিয়ে রাখলেন। মাআরিফুল কুরআন বলে, ভাইদের কথা শুনে তিনি তা মনেই রেখে দেন, কথাটা যে তাঁর মনে লেগেছে তা তাদের বুঝতে দেননি। প্রথম পাঠে তিনি চেপে রাখেন নিজের জবাব, দ্বিতীয় পাঠে চেপে রাখেন কষ্টটা। এ লেখা দুটি পাঠই পাশাপাশি রেখে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Silent, or Half Aloud?",
+          "bn": "পুরোটা মনে, নাকি কিছুটা মুখে?"
+        },
+        "p": [
+          {
+            "en": "Then comes qala, he said. Said to whom? Most of the commentaries read here keep all of it inside him. Ibn Ishaq, in at-Tabari, says he spoke it secretly, within himself. Ibn Kathir says he said this within himself and did not reveal it to them. As-Sa'di places the words within himself right after he said, and al-Muyassar has him speaking to himself. On this reading the brothers never learnt that he had answered, and only Allah heard the sentence we now recite.",
+            "bn": "এরপর আসে কালা, তিনি বললেন। কাকে বললেন? এখানে পড়া বেশির ভাগ তাফসীর পুরো কথাটাই তাঁর মনের ভেতরে রাখে। তাবারীর তাফসীরে ইবন ইসহাক বলেন, তিনি তা বলেছিলেন গোপনে, নিজের মনে। ইবন কাসীর বলেন, এ কথা তিনি মনে মনে বলেছিলেন, তাদের কাছে প্রকাশ করেননি। সা'দী 'তিনি বললেন' কথাটির ঠিক পরেই বসান 'নিজের মনে'। মুয়াসসারের ভাষায় তিনি নিজেকেই কথাটা বলছিলেন। এ পাঠে ভাইয়েরা জানতেই পারেনি যে তিনি কোনো জবাব দিয়েছেন। যে বাক্য আমরা আজ তিলাওয়াত করি, তখন তা শুনেছিলেন শুধু আল্লাহ।"
+          },
+          {
+            "en": "A second reading divides the sentence. Al-Qurtubi reports, after the words it is said, and from Ibn 'Abbas (RA), that he kept you are worse in position to himself and then said aloud: and Allah knows best what you describe. Ma'arif al-Qur'an allows the same as a possibility. Yet at-Tabari and Ibn Kathir bring from Ibn 'Abbas (RA) that both clauses stayed within him, so his name stands on both sides and the question stays open. If the brothers heard anything at all, they heard only that Allah knows.",
+            "bn": "দ্বিতীয় পাঠ বাক্যটিকে দুই ভাগ করে। কুরতুবী 'বলা হয়' কথাটি দিয়ে ইবন আব্বাস (রাঃ) থেকে আনেন, 'তোমরা অবস্থানে আরও মন্দ' কথাটা তিনি মনেই রেখেছিলেন, তারপর মুখে বলেছিলেন: তোমরা যা বলছ আল্লাহ তা সবচেয়ে ভালো জানেন। মাআরিফুল কুরআনও একে সম্ভব বলে ধরে। অথচ তাবারী ও ইবন কাসীর সেই ইবন আব্বাস (রাঃ) থেকেই আনেন, দুটি অংশই তাঁর মনের ভেতরে ছিল। তাঁর নাম তাই দুই দিকেই আছে, প্রশ্নটাও খোলা থাকে। ভাইয়েরা যদি কিছু শুনেই থাকে, শুনেছিল শুধু এটুকু যে আল্লাহ জানেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sharrun Makanan: Worse Than Whom?",
+          "bn": "শাররুম মাকানা: কার চেয়ে মন্দ?"
+        },
+        "p": [
+          {
+            "en": "Antum sharrun makanan: you are worse in position. Than whom? Al-Baghawi: in rank before Allah, than the brother you charged with theft, for what you did to Yusuf. At-Tabari also speaks of rank before Allah, and gives as the reason their past deeds. Al-Qurtubi: worse than the man to whom you attributed this theft. Al-Muyassar: worse in standing than the person you mentioned, since you plotted against me as you did. As-Sa'di: you blamed us for something when you are guilty of worse.",
+            "bn": "আনতুম শাররুম মাকানা: অবস্থানে তোমরা আরও মন্দ। কার চেয়ে? বাগাভী বলেন, আল্লাহর কাছে মর্যাদায় তোমরা তার চেয়ে মন্দ, যার উপর চুরির দোষ চাপিয়েছ, কারণ ইউসুফের সঙ্গে তোমরা যা করেছ। তাবারীও আল্লাহর কাছে মর্যাদার কথা বলেন, আর কারণ হিসেবে দেখান তাদের আগের কাজগুলো। কুরতুবী বলেন, যার নামে তোমরা এই চুরির কথা বলছ, তার চেয়ে মন্দ। মুয়াসসার বলে, যার কথা তুললে তার চেয়ে, কেননা আমার বিরুদ্ধে তোমরা চক্রান্ত করেছিলে। সা'দী বলেন, তোমরা আমাদের এমন দোষ দিলে, যার চেয়ে মন্দ কাজ তোমাদেরই আছে।"
+          },
+          {
+            "en": "So the words weigh a deed against a charge. What they had done to him was real, and the Qur'an has told it since 12:15; what they said of him was not. And the sentence is spoken inwardly. He does not turn on them, does not name the well, does not tell them who he is. Kept within, it is a true judgement on what happened and not an insult thrown in anyone's face.",
+            "bn": "কথাটা তাহলে একটা কাজকে মাপছে একটা অভিযোগের পাশে রেখে। তারা তাঁর সঙ্গে যা করেছিল তা সত্যিই ঘটেছিল, ১২:১৫ থেকেই কুরআন তা বলে আসছে। আর তারা তাঁর নামে যা বলল, তা সত্য নয়। তার উপর কথাটা বলা হয়েছে মনে মনে। তিনি তাদের উপর ফেটে পড়েননি, কুয়ার কথা তোলেননি, নিজের পরিচয়ও দেননি। মনের ভেতরে রাখা এ কথা যা ঘটেছে তার সঠিক বিচার, কারও মুখের উপর ছুড়ে দেওয়া গালি নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bi-Ma Tasifun: Known to Allah",
+          "bn": "বিমা তাসিফুন: আল্লাহর জানা কথা"
+        },
+        "p": [
+          {
+            "en": "Wa-Allahu a'lamu bi-ma tasifun: and Allah knows best what you describe. Qatada, in at-Tabari, glosses it as what you lie about. Al-Muyassar says of lying and fabrication, and al-Qurtubi, that Allah knows best that what you said is a lie. Who is covered by it? At-Tabari applies it to their description of his brother Binyamin. As-Sa'di hears Yusuf (AS) speaking for them both: what you describe of us, calling us thieves, while Allah knows we are clear of it.",
+            "bn": "ওয়াল্লাহু আ'লামু বিমা তাসিফুন: আর তোমরা যে বর্ণনা দিচ্ছ, আল্লাহ তা সবচেয়ে ভালো জানেন। তাবারীর তাফসীরে কাতাদা এর অর্থ করেন, তোমরা যে মিথ্যা বলছ। মুয়াসসার বলে, তোমাদের মিথ্যা আর বানানো কথা। কুরতুবী বলেন, আল্লাহ ভালো জানেন যে তোমাদের কথাটা মিথ্যা। কথাটা কাকে নিয়ে? তাবারীর মতে, তাঁর ভাই বিনইয়ামীন সম্পর্কে তারা যা বলেছে তা নিয়ে। সা'দী শোনেন, ইউসুফ (আঃ) বলছেন দুজনের হয়ে: তোমরা আমাদের চোর বলছ, অথচ আল্লাহ জানেন আমরা এ থেকে মুক্ত।"
+          },
+          {
+            "en": "At-Tabari adds a line worth keeping: Allah knows your lie, even if many of the people present do not know it. Those standing there had only the brothers' word to go on, and Yusuf (AS), who knew better, kept it from them. And the Qur'an now tells every reader what he did not reveal that day. What he left with Allah was not lost; it waited until Allah made it known.",
+            "bn": "তাবারী মনে রাখার মতো একটি কথা যোগ করেন: আল্লাহ তোমাদের মিথ্যা জানেন, উপস্থিত অনেক মানুষ তা না জানলেও। সেখানে যারা দাঁড়িয়ে, তাদের কাছে ছিল শুধু ভাইদের কথা। ইউসুফ (আঃ) আসল ঘটনা জানতেন, কিন্তু তাদের কাছে তা প্রকাশ করলেন না। আর সেদিন তিনি যা প্রকাশ করেননি, কুরআন আজ প্রত্যেক পাঠককে তা জানিয়ে দেয়। আল্লাহর কাছে রেখে দেওয়া কথাটা হারায়নি, আল্লাহ জানিয়ে দেওয়া পর্যন্ত অপেক্ষায় ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Family Stands Accused",
+          "bn": "কোনো পরিবার এখানে আসামি নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes words spoken by these brothers, in this one story, about a brother they themselves had wronged. It licenses nothing against any living person, family, people or community. The idea that one brother's theft explains another's belongs to the accusers; the Qur'an reports it from their mouths, and here it was wrong about both. No one may be suspected because of what a relative did or is said to have done.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি বর্ণনা করছে এই একটি কাহিনির এই ভাইদের মুখের কথা, এমন এক ভাইয়ের নামে, যাঁর উপর তারা নিজেরাই জুলুম করেছিল। জীবিত কোনো মানুষ, পরিবার, জাতি বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। এক ভাইয়ের চুরি দিয়ে আরেক ভাইয়ের চুরি বুঝে ফেলার ধারণাটা অভিযোগকারীদের। কুরআন তা তাদের মুখ থেকেই তুলে ধরেছে, আর এখানে দুজনের বেলাতেই তা ভুল ছিল। কোনো আত্মীয় কী করেছে বা করেছে বলে শোনা যায়, তা দিয়ে কাউকে সন্দেহ করা চলে না।"
+          },
+          {
+            "en": "Nor is it the last word on the men who said it. Whether they were prophets, then or later, is set out under 12:10, and no side is taken here. What the surah does tell us is how their story ends. In 12:91 they own their wrong before him, and in 12:92 he answers, no blame upon you today, and asks Allah to forgive them. He had every right to bring this sentence back to them. In the Qur'an's account he never does.",
+            "bn": "যারা কথাটা বলেছিল, তাদের সম্পর্কেও এটি শেষ কথা নয়। এই ভাইয়েরা তখন বা পরে নবী হয়েছিলেন কি না, সে আলোচনা আছে ১২:১০ আয়াতের লেখায়। এখানে কোনো পক্ষ নেওয়া হচ্ছে না। তবে তাদের কাহিনি কীভাবে শেষ হয়, সূরাটি তা বলে দেয়। ১২:৯১ আয়াতে তারা তাঁর সামনে নিজেদের অন্যায় মেনে নেয়। ১২:৯২ আয়াতে তিনি জবাব দেন, আজ তোমাদের উপর কোনো দোষারোপ নেই, আর আল্লাহর কাছে তাদের জন্য ক্ষমা চান। এ কথাটা তাদের মনে করিয়ে দেওয়ার পুরো হক তাঁর ছিল। কুরআনের বর্ণনায় তিনি একবারও তা করেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Reply That Stayed Inside",
+          "bn": "যে জবাব মনেই রইল"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di draws attention to his conduct. He did not meet what they said with something they would dislike; rather, kazama al-ghayz, he swallowed his anger, and kept the matter within himself. The same root, in 3:134, describes people whom Allah praises, those who restrain anger, and in 12:84 it describes his father's grief. He had authority in the land (12:56) and the truth on his side, and he used neither against them. The commentaries read here attach no hadith to this verse.",
+            "bn": "সা'দী আমাদের চোখ ফেরান তাঁর আচরণের দিকে। তারা যা বলল, তার জবাবে তিনি তাদের অপছন্দের কিছু শোনাননি। বরং কাযামাল গাইয, রাগ গিলে ফেললেন, আর ব্যাপারটা নিজের মনেই রাখলেন। একই ধাতুর শব্দ ৩:১৩৪ আয়াতে এসেছে আল্লাহর প্রশংসা পাওয়া মানুষদের বেলায়, যারা রাগ সংবরণ করে। আর ১২:৮৪ আয়াতে এসেছে তাঁর বাবার শোকের বর্ণনায়। দেশে তাঁর কর্তৃত্ব ছিল (১২:৫৬), সত্যও ছিল তাঁর পক্ষে। কোনোটিই তিনি তাদের বিরুদ্ধে কাজে লাগাননি। এখানে পড়া তাফসীরগুলো এ আয়াতের সঙ্গে কোনো হাদীস জুড়ে দেয়নি।"
+          },
+          {
+            "en": "This is not a rule that the slandered must always keep quiet. Yusuf (AS) himself spoke when speaking was needed. In 12:26 he answered a false charge at once: it was she who sought to seduce me. In 12:50 he would not come out of prison until the women's case had been asked about. Here an answer would have told his brothers who he was before that hour had come. So he was silent by choice, for a reason, and for a time; and in 12:89 he raised with them what they had done.",
+            "bn": "মিথ্যা অপবাদ শুনলে সব সময় চুপ থাকতে হবে, আয়াত এমন নিয়ম দিচ্ছে না। দরকারের সময় ইউসুফ (আঃ) নিজেই মুখ খুলেছেন। ১২:২৬ আয়াতে মিথ্যা অভিযোগের জবাব দিয়েছেন সঙ্গে সঙ্গে: সে-ই আমাকে ফুসলাতে চেয়েছিল। ১২:৫০ আয়াতে সেই নারীদের ব্যাপারটা জিজ্ঞেস না করা পর্যন্ত তিনি জেল থেকে বের হতে চাননি। এখানে জবাব দিলে ভাইয়েরা জেনে যেত তিনি কে, অথচ সে সময় তখনো আসেনি। তাই এ নীরবতা তাঁর নিজের বেছে নেওয়া, তার কারণ ছিল, মেয়াদও ছিল। পরে ১২:৮৯ আয়াতে তারা কী করেছিল সে কথা তিনি নিজেই তাদের সামনে তোলেন।"
+          },
+          {
+            "en": "Most of us will one day hear our name used like this, at a family table or in an office: an old story brought out so that someone else can look clean. The reply that rises may even be true. The verse shows a man who had the true reply ready, held it, and rested on what Allah knows. It asks something of the other side too. When shame comes near me, whose name do I reach for so that I can stand clear of it?",
+            "bn": "একদিন হয়তো আমরাও নিজের নাম এভাবে ব্যবহার হতে শুনব, পরিবারের আড্ডায় বা অফিসে। কেউ নিজেকে পরিষ্কার দেখাতে পুরোনো একটা কাহিনি টেনে আনবে। মনে যে জবাব উঠে আসবে, তা হয়তো সত্যিই হবে। আয়াত এমন একজনকে দেখায়, সত্য জবাব যাঁর মনে তৈরিই ছিল। তিনি তা ধরে রাখলেন, আর ভরসা রাখলেন আল্লাহর জানার উপর। প্রশ্ন আছে অন্য পক্ষের জন্যও। লজ্জার কোনো ঘটনা যখন আমার কাছাকাছি এসে পড়ে, নিজেকে আলাদা দেখাতে আমি কার নামটা সামনে ঠেলে দিই?"
+          }
+        ]
+      }
+    ]
+  },
   "12:79": {
     "sections": [
       {
