@@ -163,6 +163,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "58:2": {
+    "sections": [
+      {
+        "h": {
+          "en": "Blame Placed on the Speakers",
+          "bn": "দায়টা যারা বলে তাদের"
+        },
+        "p": [
+          {
+            "en": "Alladhina yuzahiruna minkum min nisa'ihim: those among you who pronounce zihar against their wives. The surah's first verse listened to a wife; her pleading is told in the reflection on 58:1 and is not repeated here. This verse turns from her to the men who say such words. Al-Baghawi introduces it in a phrase: then He blamed zihar. No one is named. The plural takes in everyone who speaks this way, and when at-Tabari reaches the charge of false speech he spells out who is meant: the men say it.",
+            "bn": "আল্লাযীনা ইউযাহিরূনা মিনকুম মিন নিসাইহিম: তোমাদের মধ্যে যারা স্ত্রীদের সঙ্গে জিহার করে। সূরার প্রথম আয়াতে শোনা হয়েছিল এক স্ত্রীর কথা। তাঁর ফরিয়াদের বিবরণ ৫৮:১ আয়াতের আলোচনায় আছে, এখানে আর বলা হলো না। এই আয়াত তাঁর দিক থেকে ঘুরে দাঁড়ায় সেই পুরুষদের দিকে, যারা এমন কথা মুখে আনে। বাগাভী ছোট্ট এক বাক্যে ভূমিকা টানেন: এরপর আল্লাহ জিহারের নিন্দা করলেন। কারও নাম নেওয়া হয়নি। এমন কথা যে-ই বলে, বহুবচনে সে এসে যায়। আর মিথ্যা কথার অভিযোগে পৌঁছে তাবারী খুলে বলেন কাদের কথা হচ্ছে: পুরুষেরাই এ কথা বলে।"
+          },
+          {
+            "en": "Minkum, among you, matters too. Al-Qurtubi explains it as from among the Muslims. So the rebuke does not point at some distant people with strange customs; it speaks to believers about a habit carried over from the days before Islam. In twenty-three words the verse does four things. It names what they do, denies what they claim, gives the claim its true description, and then tells them who Allah is. This verse is about the words themselves; what a man must do afterwards comes in 58:3 and 58:4.",
+            "bn": "মিনকুম, তোমাদের মধ্যে, কথাটাও খেয়াল করার মতো। কুরতুবীর ব্যাখ্যায় এর মানে মুসলিমদের মধ্য থেকে। অর্থাৎ দূরের কোনো জাতির অদ্ভুত রীতির দিকে আঙুল তোলা হচ্ছে না। ইসলামের আগের যুগ থেকে বয়ে আসা একটা অভ্যাস নিয়ে মুমিনদের সঙ্গেই কথা হচ্ছে। তেইশটি শব্দে আয়াতটি চারটি কাজ করে। তারা কী করে তা বলে, তাদের দাবি নাকচ করে, সেই দাবির আসল পরিচয় দেয়, তারপর জানিয়ে দেয় আল্লাহ কেমন। এমন কথা বলে ফেললে কী করতে হবে, তা আছে ৫৮:৩ ও ৫৮:৪ আয়াতে। এই আয়াতের বিষয় খোদ কথাটাই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Back in the Name",
+          "bn": "নামের ভেতরেই পিঠ"
+        },
+        "p": [
+          {
+            "en": "Zihar comes from zahr, the back. The formula, as at-Tabari, the Muyassar and as-Sa'di give it, was: you are to me like my mother's back. The Muyassar adds what the husband meant by it: as forbidden to me in marriage as she is. As-Sa'di notes that back was the word they customarily used, and that this is why Allah called the practice zihar. Al-Qurtubi says the back is an indirect expression, chosen to keep covered what it refers to. The name itself, then, preserves the comparison that the verse is about to reject.",
+            "bn": "জিহার শব্দটি এসেছে যাহ্‌র থেকে, যার মানে পিঠ। তাবারী, মুয়াসসার ও সা'দীর বর্ণনায় কথাটা ছিল এরকম: তুমি আমার কাছে আমার মায়ের পিঠের মতো। স্বামী এতে কী বোঝাত, মুয়াসসার তাও বলে দেয়: বিয়ের সম্পর্কে মা যেমন হারাম, তুমিও তেমন। সা'দী বলেন, এ ব্যাপারে তাদের মুখে পিঠ শব্দটাই চলত, আল্লাহ তাই এর নাম দিয়েছেন জিহার। কুরতুবীর মতে পিঠ এখানে ইঙ্গিতের ভাষা, যাতে আসল কথাটা আড়ালে থাকে। যে তুলনা আয়াতটি একটু পরেই নাকচ করবে, নামটা সেই তুলনাকেই ধরে রেখেছে।"
+          },
+          {
+            "en": "The verb is recited in three ways. 'Asim reads yuzahiruna. Ibn 'Amir, Hamzah and al-Kisa'i read yazzaharuna, while Nafi', Abu 'Amr and Ibn Kathir (the reciter, not the commentator) read yazzahharuna, as al-Qurtubi lists them. At-Tabari traces the second and third to verbs whose t was merged into the letter after it, and concludes that all three are close in meaning: whichever of them a reciter uses, he is right. The readings differ in sound. About what these men were doing, they agree.",
+            "bn": "ক্রিয়াটি তিনভাবে পড়া হয়। আসিম পড়েন ইউযাহিরূনা। ইবন আমির, হামযা ও কিসাঈ পড়েন ইয়ায্‌যাহারূনা। আর নাফি, আবু আমর ও ইবন কাসীর (ইনি কারী, তাফসীরকার নন) পড়েন ইয়ায্‌যাহ্‌হারূনা। তালিকাটা কুরতুবীর। তাবারী দেখান, দ্বিতীয় ও তৃতীয় পাঠে মূল ক্রিয়ার তা অক্ষরটি পরের অক্ষরের সঙ্গে মিশে গেছে। তাঁর সিদ্ধান্ত, তিনটি পাঠের অর্থ কাছাকাছি, যে পাঠেই কেউ পড়ুক সে ঠিকই পড়ে। তফাতটা উচ্চারণে। ওই পুরুষেরা কী করত, তা নিয়ে পাঠগুলোর মধ্যে কোনো অমিল নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Harsher Than a Divorce",
+          "bn": "তালাকের চেয়েও কঠিন এক কথা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari says this was how a man divorced his wife in the Jahiliyyah, and he gives Abu Qilabah's words with a chain: zihar was a divorce in the Jahiliyyah, and once one of them had spoken it he never went back to his wife; then Allah revealed about it what He revealed. Ma'arif al-Qur'an calls it worse than divorce. A divorce could be taken back, it explains, but after zihar the old custom allowed no return at all. One sentence, and a marriage was closed for good.",
+            "bn": "তাবারী বলেন, জাহিলিয়াতে পুরুষ এভাবেই স্ত্রীকে তালাক দিত। এর পক্ষে তিনি সনদসহ আবু কিলাবার কথা আনেন: জাহিলিয়াতে জিহার ছিল তালাক। কেউ একবার কথাটা বলে ফেললে আর কখনো স্ত্রীর কাছে ফিরত না। তারপর আল্লাহ এ বিষয়ে যা নাজিল করার তা নাজিল করলেন। মাআরিফুল কুরআন একে বলে তালাকের চেয়েও খারাপ। কারণ তালাক ফিরিয়ে নেওয়া যেত, কিন্তু জিহারের পর পুরোনো রীতিতে ফেরার কোনো পথই ছিল না। একটামাত্র বাক্যে একটা সংসার চিরদিনের জন্য শেষ।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an counts two reforms in this passage. First, zihar was declared a sin: a man who truly needs to separate must use divorce, never this formula, which it calls absurd and false. Second, the words no longer make a wife unlawful for ever, yet the husband is not free to carry on as if he had said nothing; he owes an expiation first. The reflection on 58:4 follows the steps of that expiation. Here it is enough to see that what used to be a dead end has become a wrong with a way out.",
+            "bn": "মাআরিফুল কুরআন এই আয়াতগুলোতে দুটি সংস্কার দেখায়। প্রথমত, জিহারকে গুনাহ ঘোষণা করা হলো। কারও সত্যিই আলাদা হওয়ার দরকার হলে সে তালাকের পথ নেবে, এই কথার নয়। মাআরিফ একে বলে অর্থহীন ও মিথ্যা কথা। দ্বিতীয়ত, কথাটা বললেই স্ত্রী আর চিরকালের জন্য হারাম হয়ে যায় না। তবে স্বামীও এমনভাবে চলতে পারে না যেন কিছুই বলেনি, আগে তাকে কাফফারা দিতে হবে। কাফফারার ধাপগুলো আছে ৫৮:৪ আয়াতের আলোচনায়। এখানে এটুকু দেখাই যথেষ্ট: যেখানে আগে সব পথ বন্ধ ছিল, সেখানে এখন অন্যায়টা অন্যায়ই, তবে বেরোনোর পথ আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Only Birth Can Do",
+          "bn": "মা হয় জন্ম দিয়ে, কথায় নয়"
+        },
+        "p": [
+          {
+            "en": "Ma hunna ummahatihim: they are not their mothers. Al-Baghawi and al-Qurtubi compare the grammar with 12:31, ma hadha basharan, this is no human being, where the small word ma denies the whole description. At-Tabari spells out the result: their wives are not their mothers, that they should tell them you are to us like our mothers' backs; rather, they are lawful to them. The Muyassar says it from the other side: in reality they are not mothers, they are simply wives. The fact is stated before any penalty is mentioned.",
+            "bn": "মা হুন্না উম্মাহাতিহিম: তারা তাদের মা নয়। বাক্যের গড়ন বোঝাতে বাগাভী ও কুরতুবী ১২:৩১ আয়াতের মা হাযা বাশারান, এ তো মানুষ নয়, কথাটির সঙ্গে মিলিয়ে দেখান। সেখানেও ছোট্ট মা শব্দটি পুরো পরিচয়টাই নাকচ করে। ফল কী দাঁড়াল, তাবারী তা বলে দেন: এই স্ত্রীরা তাদের মা নয় যে তারা বলবে, তোমরা আমাদের কাছে আমাদের মায়ের পিঠের মতো। বরং তারা তাদের জন্য হালাল। মুয়াসসার কথাটা বলে উল্টো দিক থেকে: আসলে তারা মা নয়, তারা কেবল স্ত্রী। শাস্তির কোনো কথা ওঠার আগেই সত্যটা জানিয়ে দেওয়া হলো।"
+          },
+          {
+            "en": "In ummahatuhum illa alla'i waladnahum: their mothers are only those who gave birth to them. Al-Qurtubi glosses this simply as the women who bore them, and then quotes an Arab proverb, addressed to a woman: your child is the one who bloodied your heels. He leaves it without comment, but beside this clause it brings to mind what birth costs a mother. She is no figure of speech. She carried and delivered this man, and no sentence of his can hand her place to someone else.",
+            "bn": "ইন উম্মাহাতুহুম ইল্লাল্লাঈ ওয়ালাদনাহুম: তাদের মা তো কেবল তারাই, যারা তাদের জন্ম দিয়েছে। কুরতুবী সহজ করে বলেন, জন্মদাত্রী ছাড়া তাদের আর কোনো মা নেই। তারপর তিনি নারীকে সম্বোধন করা একটা আরবি প্রবাদ আনেন: তোমার সন্তান সে-ই, যে তোমার গোড়ালি রক্তে ভিজিয়েছে। প্রবাদটার কোনো ব্যাখ্যা তিনি দেন না। তবে এই বাক্যের পাশে রাখলে মনে পড়ে, সন্তান জন্ম দিতে মাকে কতটা সইতে হয়। মা কোনো উপমা নন। এই মানুষটাকে তিনি পেটে ধরেছেন, জন্ম দিয়েছেন। ছেলের মুখের একটা কথায় তাঁর জায়গা অন্য কারও হয়ে যায় না।"
+          },
+          {
+            "en": "Ibn Kathir puts the rule in one line. A woman does not become a man's mother because he says you are to me like my mother, or like my mother's back, or anything of the kind; his mother is the one who bore him. As-Sa'di hears astonishment in the clause: how can they speak words known to have no reality, and liken their wives to the mothers who gave birth to them? The reflection on 33:4 meets the same truth beside the case of the adopted son. Here it is said of the wife alone, and the reason given is birth.",
+            "bn": "ইবন কাসীর নিয়মটা এক কথায় বলে দেন। তুমি আমার মায়ের মতো, বা আমার মায়ের পিঠের মতো, কিংবা এ ধরনের কিছু বললেই কোনো নারী পুরুষের মা হয়ে যায় না। তার মা তিনিই, যিনি তাকে জন্ম দিয়েছেন। সা'দী এই বাক্যে শোনেন বিস্ময়ের সুর: যে কথার কোনো বাস্তবতা নেই বলে সবাই জানে, সে কথা তারা মুখে আনে কী করে? জন্মদাত্রী মায়ের সঙ্গে স্ত্রীর তুলনা করে কী করে? একই সত্য ৩৩:৪ আয়াতের আলোচনায় এসেছে পালকপুত্রের প্রসঙ্গের পাশাপাশি। এখানে কথাটা কেবল স্ত্রীকে নিয়ে, আর কারণ হিসেবে বলা হয়েছে জন্ম দেওয়ার কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Unknown, Ugly and Untrue",
+          "bn": "অচেনা, কুৎসিত আর মিথ্যা"
+        },
+        "p": [
+          {
+            "en": "Then the words are judged, twice over. Munkaran mina l-qawl, a munkar of speech: al-Baghawi explains it as something not known in any religious law, al-Qurtubi as hideous speech the Law does not know, and at-Tabari as speech whose truth is not recognised. As-Sa'di calls it a repulsive saying, and Ibn Kathir foul and void. Zur takes less explaining. Qatadah, in at-Tabari's report, says it is a lie, and al-Baghawi, al-Qurtubi and as-Sa'di gloss it the same way. The reflections on 22:30 and 25:72 follow that word further.",
+            "bn": "এরপর কথাটার বিচার হয়, একবার নয়, দুবার। মুনকারাম মিনাল কাওল: মুনকার ধরনের কথা। বাগাভীর ব্যাখ্যায়, কোনো শরীয়তে যার পরিচয় নেই। কুরতুবীর ব্যাখ্যায়, জঘন্য কথা, শরীয়ত যাকে চেনে না। তাবারীর ব্যাখ্যায়, যে কথার সত্যতা জানা নেই। সা'দী একে বলেন কদর্য কথা, ইবন কাসীর বলেন অশালীন ও বাতিল। যূর শব্দে এত ব্যাখ্যা লাগে না। তাবারীর বর্ণনায় কাতাদা বলেন, এর মানে মিথ্যা। বাগাভী, কুরতুবী ও সা'দীও তাই বলেন। শব্দটি নিয়ে আরও কথা আছে ২২:৩০ ও ২৫:৭২ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The two descriptions do different work. The words are ugly to the woman who has to hear them, and they are untrue, both about her and about the mother they borrow. Ma'arif al-Qur'an keeps the two charges side by side, calling the words contrary to truth and fact and also a heinous sin. As-Sa'di links the severity to what comes before it: because the comparison has no reality, Allah made the matter grave and declared it ugly.",
+            "bn": "দুটি বিশেষণের কাজ আলাদা। যে নারীকে এটা শুনতে হয়, তার কাছে কথাটা কুৎসিত। আবার তার সম্পর্কে আর যে মায়ের নাম টেনে আনা হলো তাঁর সম্পর্কেও কথাটা মিথ্যা। মাআরিফুল কুরআন দুটো অভিযোগ পাশাপাশি রাখে: কথাটা সত্য ও বাস্তবের উল্টো, আবার জঘন্য গুনাহও। সা'দী এই কঠোরতাকে মেলান ঠিক আগের বাক্যের সঙ্গে। তুলনাটার কোনো বাস্তবতা নেই, আল্লাহ তাই বিষয়টাকে গুরুতর করেছেন, একে কুৎসিত বলেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Jurists Stop Agreeing",
+          "bn": "ফকীহরা যেখানে একমত নন"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi reports that the jurists agree about the plain formula with the mother's back, but not about what else counts. Most of them, including Malik, Abu Hanifa, al-Hasan, an-Nakha'i and az-Zuhri, apply the ruling when a man likens his wife to any close relative he may never marry, such as a daughter or a sister. Qatadah and ash-Sha'bi confine it to the mother. From ash-Shafi'i two reports are carried, one on each side. As-Sa'di's own definition takes in the other relatives too, and Ibn Kathir calls that the correct view.",
+            "bn": "কুরতুবী জানান, মায়ের পিঠের সঙ্গে তুলনার সরাসরি কথাটা নিয়ে ফকীহরা একমত। এর বাইরে আর কোন কথা জিহার হবে, মতভেদ সেখানে। মালিক, আবু হানিফা, হাসান, নাখাঈ ও যুহরীসহ বেশির ভাগের মতে, মেয়ে বা বোনের মতো যে আত্মীয়াকে কখনো বিয়ে করা যায় না, তার সঙ্গে স্ত্রীর তুলনা করলেও একই বিধান। কাতাদা ও শা'বী বিধানটা কেবল মায়ের বেলায় সীমিত রাখেন। শাফিঈ থেকে দুটি বর্ণনাই আছে, দুই দিকে একটি করে। সা'দীর নিজের সংজ্ঞাতেও অন্য মাহরাম আত্মীয়ারা আছেন, আর ইবন কাসীর এ মতটিকেই সঠিক বলেন।"
+          },
+          {
+            "en": "What of a man who says you are like my mother, and means honour? Al-Baghawi answers that this is not zihar unless he intends it to be. Al-Qurtubi reports that ash-Shafi'i and Abu Hanifa also go by the intention, while Malik counts the phrase as zihar when the man had neither zihar nor divorce in mind. This reflection takes no side and issues no ruling. Whoever has said such words, or has had them said to her, should take the case to a qualified scholar who can hear its details.",
+            "bn": "কেউ যদি স্ত্রীকে বলে তুমি আমার মায়ের মতো, আর বোঝায় সম্মান? বাগাভীর উত্তর, জিহারের ইচ্ছা না থাকলে এটা জিহার নয়। কুরতুবীর বর্ণনায় শাফিঈ ও আবু হানিফাও নিয়ত দেখেন। আর মালিকের মতে, জিহার বা তালাক কোনোটার নিয়ত না থাকলেও কথাটা জিহার বলেই গণ্য হবে। এ আলোচনা কোনো পক্ষ নেয় না, কোনো ফতোয়াও দেয় না। যিনি এমন কথা বলে ফেলেছেন, কিংবা যাঁকে এমন কথা শুনতে হয়েছে, তিনি যেন একজন যোগ্য আলেমের কাছে যান, যিনি পুরো ঘটনা শুনে উত্তর দিতে পারবেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pardon With Equal Emphasis",
+          "bn": "ক্ষমার কথাও সমান জোরে"
+        },
+        "p": [
+          {
+            "en": "Wa inna Allaha la-'afuwwun ghafur: and indeed Allah is Pardoning, Forgiving. Set it beside the sentence before it. Wa innahum la-yaquluna, and indeed they do say; wa inna Allaha la-'afuwwun, and indeed Allah is Pardoning. The same inna and the same la- stand in both. The verse is as firm about the pardon as it is about the wrong, and the pardon is where it comes to rest.",
+            "bn": "ওয়া ইন্নাল্লাহা লা'আফুউউন গাফূর: আর নিশ্চয়ই আল্লাহ পাপ মোচনকারী, ক্ষমাশীল। আগের বাক্যটির পাশে এটি রেখে দেখুন। ওয়া ইন্নাহুম লাইয়াকূলূনা, নিশ্চয়ই তারা বলে। ওয়া ইন্নাল্লাহা লা'আফুউউন, নিশ্চয়ই আল্লাহ পাপ মোচনকারী। দুই জায়গাতেই সেই একই ইন্না, একই লা। অন্যায়টার কথা আয়াত যত জোর দিয়ে বলেছে, মাফের কথাও বলেছে ঠিক ততটাই জোর দিয়ে। আর আয়াতটি থেমেছে এই মাফের কথায় এসে।"
+          },
+          {
+            "en": "At-Tabari finds that pardon in repentance: Allah overlooks His servants' sins when they repent and turn back, and does not punish them for those sins after that. As-Sa'di and the Muyassar say much the same. Al-Qurtubi finds it in the expiation, which Allah made a release for them from this objectionable word, and al-Baghawi says that He pardoned and forgave them by requiring it. Ibn Kathir names what was done in the time of Jahiliyyah, and what slips off the tongue unmeant. None of them makes the words harmless, and none leaves the speaker without hope.",
+            "bn": "তাবারী এই মাফ দেখেন তওবায়: বান্দা গুনাহ থেকে তওবা করে ফিরে এলে আল্লাহ তা মাফ করে দেন, এরপর সে গুনাহের জন্য আর শাস্তি দেন না। সা'দী ও মুয়াসসারের কথাও প্রায় একই। কুরতুবী দেখেন কাফফারায়। আল্লাহ সেটাকে এই মন্দ কথা থেকে তাদের ছাড়া পাওয়ার উপায় করে দিয়েছেন। বাগাভীও বলেন, কাফফারা ওয়াজিব করেই আল্লাহ তাদের মাফ করেছেন। ইবন কাসীর বলেন জাহিলিয়াতের দিনে যা করা হয়েছে তার কথা, আর না চাইতেই মুখ ফসকে যা বেরিয়ে যায় তার কথা। কোনো ব্যাখ্যাই কথাটাকে তুচ্ছ করে না। আবার যে বলে ফেলেছে, তাকে নিরাশও করে না।"
+          },
+          {
+            "en": "For that last case Ibn Kathir cites a short report from Abu Dawud's Sunan, about a man who called his wife by a word of kinship. It stands there as no. 2210, with a second route at 2211. Abu Dawud gives no grading with either, and in 2210 no one is named between Abu Tamimah, who tells it, and the Prophet ﷺ. So it is mentioned here by its topic only, and nothing in this reflection rests on it.",
+            "bn": "শেষের এই কথাটার জন্য ইবন কাসীর আবু দাউদের সুনান থেকে একটি ছোট বর্ণনা আনেন, এক লোককে নিয়ে, যে স্ত্রীকে আত্মীয়তার একটা ডাকে ডেকেছিল। সেখানে এটি আছে ২২১০ নম্বরে, আর এর আরেকটি সূত্র ২২১১ নম্বরে। আবু দাউদ কোনোটিরই মান উল্লেখ করেননি। ২২১০ নম্বরে বর্ণনাকারী আবু তামীমা আর নবী ﷺ-এর মাঝখানে কারও নামও নেই। তাই এখানে শুধু বর্ণনাটির বিষয় জানানো হলো, এ আলোচনার কোনো কথা এর উপর দাঁড়িয়ে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing Held Against the Wife",
+          "bn": "স্ত্রীর উপর কোনো দোষ নেই"
+        },
+        "p": [
+          {
+            "en": "One thing needs saying plainly. The rebuke here falls on the words and on the men who speak them. It lays no fault on the wife, and it gives no husband a tool against her: not a threat to hold over her, not a way to keep her waiting between marriage and release. Ma'arif al-Qur'an says that even a man who needs to separate must not resort to it. Nor does the verse license contempt for any living person or family.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। এখানে তিরস্কার করা হয়েছে কথাটাকে, আর যে পুরুষেরা তা বলে তাদের। স্ত্রীর উপর কোনো দোষ চাপানো হয়নি। স্বামীর হাতেও স্ত্রীর বিরুদ্ধে কোনো হাতিয়ার তুলে দেওয়া হয়নি। এটা তাকে ভয় দেখানোর জিনিস নয়, সংসার আর মুক্তির মাঝখানে ঝুলিয়ে রাখার উপায়ও নয়। মাআরিফুল কুরআন বলে, আলাদা হওয়ার দরকার হলেও কেউ যেন এ পথে না যায়। কোনো জীবিত মানুষ বা পরিবারকে হেয় করার অনুমতিও আয়াতটি দেয় না।"
+          },
+          {
+            "en": "The verse guards two women at once. The mother keeps a place no phrase can lend out, because she gave birth. The wife keeps hers, because a cruel comparison cannot rename her. What is left for the reader is the tongue. People still reach for the sentence that will hurt most, and ask only later whether it was even true. This verse asks first. And to someone who has already said it, the last words are not munkar and zur but 'Afuww and Ghafur: own what you said, stop saying it, and turn back to Him.",
+            "bn": "আয়াতটি একসঙ্গে দুজন নারীর মর্যাদা রক্ষা করে। মায়ের জায়গা কোনো কথায় ধার দেওয়া যায় না, কারণ তিনি জন্ম দিয়েছেন। স্ত্রীর জায়গাও অটুট থাকে, কারণ নিষ্ঠুর একটা তুলনায় তার পরিচয় বদলায় না। পাঠকের জন্য থাকে নিজের জিহ্বার হিসাব। আজও মানুষ খুঁজে খুঁজে সেই কথাটাই বলে, যেটা সবচেয়ে বেশি বিঁধবে। কথাটা আদৌ সত্য ছিল কি না, সে প্রশ্ন আসে পরে। এই আয়াত প্রশ্নটা আগে করে। আর যে বলেই ফেলেছে, তার জন্য শেষ কথা মুনকার বা যূর নয়, শেষ কথা আফুউ আর গাফূর। যা বলেছেন তার দায় নিন, আর বলবেন না, তাঁর দিকে ফিরে আসুন।"
+          }
+        ]
+      }
+    ]
+  },
   "58:4": {
     "sections": [
       {

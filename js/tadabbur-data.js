@@ -64073,6 +64073,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When harm comes close and does not reach you, notice who held it back and thank Him; and never count it a win to push someone out of their place.",
     "lessonBn": "বিপদ কাছে এসেও যখন আপনাকে ছোঁয় না, খেয়াল করুন কে তা আটকে দিলেন, আর তাঁর শুকরিয়া আদায় করুন। কাউকে তার জায়গা থেকে ঠেলে সরানোকে কখনো জয় ভাববেন না।"
+  },
+  "58:2": {
+    "reflectionEn": "In anger, or to wound, a man tells his wife she is to him like his mother's back, forbidden to him. The Qur'an answers first with a plain fact: they are not their mothers. A mother is the woman who gave birth to you, and no sentence can hand her place to someone else or take a wife's place away. Then it names the words for what they are, ugly and untrue. I may never have used that phrase, but I know the habit behind it: reaching for the line that will hurt most, and asking only later whether it was even true. Yet the verse does not end on the wrong. It ends on Allah, who pardons and forgives, so the one who spoke still has a way back.",
+    "reflectionBn": "রাগের মাথায়, কিংবা আঘাত দিতে, স্বামী স্ত্রীকে বলে দেয়: তুমি আমার কাছে আমার মায়ের পিঠের মতো, আমার জন্য হারাম। কুরআন প্রথমেই জবাব দেয় একটা সোজা সত্য দিয়ে: তারা তাদের মা নয়। মা তিনিই, যিনি জন্ম দিয়েছেন। কোনো কথাতেই তাঁর জায়গা অন্য কাউকে দেওয়া যায় না, স্ত্রীর জায়গাও কেড়ে নেওয়া যায় না। তারপর আয়াত কথাটার আসল পরিচয় দেয়: কুৎসিত, আর মিথ্যা। আমি হয়তো ওই কথাটা কখনো বলিনি। কিন্তু এর পেছনের অভ্যাসটা আমার চেনা। যে কথা সবচেয়ে বেশি বিঁধবে সেটাই খুঁজে বলি, আর কথাটা আদৌ সত্য ছিল কি না, ভাবি পরে। তবু আয়াতটি অন্যায়ের কথায় শেষ হয় না। শেষ হয় আল্লাহর কথায়, যিনি মাফ করেন, ক্ষমা করেন। তাই যে বলে ফেলেছে, তার জন্যও ফেরার পথ খোলা।",
+    "pointsEn": [
+      "When I am angry, which sentence do I reach for because I know it will hurt, and is it even true?",
+      "Have I ever given someone in my home a name or a comparison that took away their rightful place?",
+      "Whose hurt have I brushed aside by saying they were only words?",
+      "How do I honour the woman who gave birth to me, and does my speech at home reflect that same respect?",
+      "Is there something I said that I still need to own, put right, and bring to Allah in repentance?"
+    ],
+    "pointsBn": [
+      "রেগে গেলে কোন কথাটা আমি বেছে নিই, কারণ জানি ওটাই সবচেয়ে বেশি লাগবে? কথাটা কি আদৌ সত্য?",
+      "ঘরের কাউকে কি কখনো এমন নাম দিয়েছি বা এমন তুলনা করেছি, যাতে তার প্রাপ্য জায়গাটাই কেড়ে নেওয়া হয়েছে?",
+      "ওটা তো শুধু কথার কথা, এই বলে আমি কার কষ্টকে উড়িয়ে দিয়েছি?",
+      "যে মা আমাকে জন্ম দিয়েছেন তাঁকে আমি কীভাবে সম্মান করি? ঘরে আমার কথাবার্তায় কি সেই সম্মানের ছাপ থাকে?",
+      "আমার বলা এমন কোনো কথা কি রয়ে গেছে, যার দায় নেওয়া, শুধরে নেওয়া আর আল্লাহর কাছে তওবা করা এখনো বাকি?"
+    ],
+    "lessonEn": "Weigh a sentence for truth before you use it to hurt; angry words cannot change who someone is, and Allah pardons the one who owns the wrong and turns back.",
+    "lessonBn": "কাউকে আঘাত করার আগে কথাটা সত্য কি না যাচাই করুন। রাগের কথায় কারও পরিচয় বদলায় না, আর যে নিজের অন্যায় মেনে নিয়ে ফিরে আসে, আল্লাহ তাকে মাফ করেন।"
   }
 };
 
