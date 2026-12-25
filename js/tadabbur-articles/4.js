@@ -14163,6 +14163,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:172": {
+    "sections": [
+      {
+        "h": {
+          "en": "What the Next Verse Adds",
+          "bn": "পরের আয়াত যা যোগ করে"
+        },
+        "p": [
+          {
+            "en": "Lan yastankifa l-masihu an yakuna 'abdan lillah: never would the Messiah disdain to be a servant of Allah. The verse before, 4:171, called the People of the Scripture away from excess about 'Isa (AS) and set out his titles, which the article there follows. As-Sa'di links the two: having mentioned that excess, and that 'Isa (AS) is His servant and messenger, Allah mentions here that he does not hold back from worshipping his Lord.",
+            "bn": "লাইঁ ইয়াসতানকিফাল মাসীহু আইঁ ইয়াকূনা আবদাল লিল্লাহ: আল্লাহর বান্দা হওয়াকে মাসীহ কখনো তুচ্ছ মনে করবেন না। আগের আয়াত, ৪:১৭১, আহলে কিতাবকে ঈসা (আঃ)-কে নিয়ে বাড়াবাড়ি করতে নিষেধ করেছে, তাঁর উপাধিগুলোও জানিয়ে দিয়েছে। সেগুলোর আলোচনা ওই আয়াতের প্রবন্ধে আছে। সা'দী দুই আয়াতকে জুড়ে দেন এভাবে: আগে এসেছে সেই বাড়াবাড়ির কথা, আর ঈসা (আঃ) যে তাঁর বান্দা ও রসূল সে কথা। এবার আল্লাহ জানাচ্ছেন, নিজের রবের ইবাদত থেকে তিনি পিছিয়ে থাকেন না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an describes the step in its own way: the text now strengthens the argument by showing that 'Isa (AS) would himself confess to being a servant of Allah, and so would the angels. So 4:171 says what he is, and 4:172 says how he himself stands towards it. The sentence uses his title, al-Masih, and in the same clause calls him 'abd, servant. The two words sit side by side, and nothing in the verse suggests that one takes anything away from the other.",
+            "bn": "মাআরিফুল কুরআন এই ধাপটা বোঝায় নিজের মতো করে। তার ভাষায়, যুক্তি এবার আরও মজবুত হচ্ছে: ঈসা (আঃ) নিজেই স্বীকার করবেন যে তিনি আল্লাহর বান্দা, ফেরেশতারাও তা-ই করবেন। তাহলে ৪:১৭১ বলে তিনি কে, আর ৪:১৭২ বলে সেই পরিচয়কে তিনি নিজে কীভাবে দেখেন। বাক্যে এসেছে তাঁর উপাধি, আল-মাসীহ, আর একই বাক্যাংশে তাঁকে বলা হয়েছে আবদ, বান্দা। শব্দ দুটি পাশাপাশি আছে। একটির কারণে অন্যটির মর্যাদা কমে, এমন কোনো ইঙ্গিত আয়াতে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verb Kept for This Place",
+          "bn": "যে শব্দ শুধু এখানেই আসে"
+        },
+        "p": [
+          {
+            "en": "The verb is istankafa. Its root, n-k-f, appears only three times in the Qur'an: twice in this verse and once in 4:173. The commentators explain it with several close words. At-Tabari: he will not scorn it or be too proud for it. Ibn 'Abbas (RA), as Ibn Kathir relays from Ibn Abi Hatim: he will not be arrogant. Qatada: lan yahtashim, he will not be shy of it. As-Sa'di: he does not hold back from it out of dislike.",
+            "bn": "আরবি শব্দটা ইসতানকাফা। এর ধাতু ন-ক-ফ কুরআনে এসেছে মাত্র তিনবার: দুবার এ আয়াতে, একবার ৪:১৭৩ আয়াতে। তাফসীরকারেরা কাছাকাছি কয়েকটি শব্দে এর অর্থ বোঝান। তাবারী বলেন, তিনি একে হেয় মনে করবেন না, এ নিয়ে অহংকারও করবেন না। ইবন আবী হাতিমের সূত্রে ইবন কাসীর ইবন আব্বাস (রাঃ)-এর ব্যাখ্যা আনেন: তিনি অহংকার করবেন না। কাতাদা বলেন, লাইঁ ইয়াহতাশিম, তিনি এতে লজ্জা পাবেন না। সা'দীর কথায়, অপছন্দ করে তিনি এ থেকে সরে থাকেন না।"
+          },
+          {
+            "en": "Later in the verse a second verb joins it, yastakbir, to be arrogant, and al-Baghawi passes on a distinction between the two. Istinkaf is pride together with disdain; istikbar is holding oneself high and being proud, without that disdain. One way to picture it: the first finds the act distasteful, and the second finds the self too great. As-Sa'di notes that the verse clears 'Isa (AS) and the angels of istinkaf, and says that they are then all the more clear of istikbar.",
+            "bn": "আয়াতের পরের অংশে এর সঙ্গে যোগ হয় আরেকটি শব্দ, ইয়াসতাকবির, অর্থাৎ অহংকার করা। বাগাভী দুটির মধ্যে একটি পার্থক্য উদ্ধৃত করেন। ইসতিনকাফ হলো অহংকার, যার সঙ্গে তুচ্ছজ্ঞান মিশে থাকে। ইসতিকবার হলো নিজেকে উঁচু ভাবা আর বড়াই করা, সেই তুচ্ছজ্ঞান ছাড়াই। সহজ করে ভাবলে, প্রথমটিতে কাজটাই অরুচিকর ঠেকে, দ্বিতীয়টিতে নিজেকে বেশি বড় মনে হয়। সা'দী বলেন, আয়াত ঈসা (আঃ) ও ফেরেশতাদের ইসতিনকাফ থেকে মুক্ত ঘোষণা করেছে, তাহলে ইসতিকবার থেকে তাঁরা আরও বেশি মুক্ত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who the Near Ones Are",
+          "bn": "যাঁদের কাছে টানা হয়েছে"
+        },
+        "p": [
+          {
+            "en": "Beside the Messiah stand al-mala'ikatu l-muqarrabun, the angels brought near. At-Tabari reads the word as those whom Allah brought near and whose stations He raised over others of His creation; they too will not disdain to affirm that they are His servants. Al-Qurtubi explains it as near to Allah's mercy and His pleasure. Al-Baghawi says they are the bearers of the Throne. Ad-Dahhak, asked by al-Ajlah who al-muqarrabun are, answered: the nearest of them to the second heaven. At-Tabari records that answer after his own reading and adds no comment.",
+            "bn": "মাসীহ (আঃ)-এর পাশে আছেন আল-মালাইকাতুল মুকাররাবূন, নৈকট্যপ্রাপ্ত ফেরেশতারা। তাবারীর মতে এঁরা তাঁরা, যাঁদের আল্লাহ কাছে টেনেছেন আর সৃষ্টির অন্যদের উপর যাঁদের মর্যাদা উঁচু করেছেন। নিজেদের আল্লাহর বান্দা বলে স্বীকার করতে তাঁদেরও কোনো আপত্তি নেই। কুরতুবীর ব্যাখ্যায় তাঁরা আল্লাহর রহমত আর সন্তুষ্টির কাছাকাছি। বাগাভী বলেন, তাঁরা আরশ বহনকারী। আজলাহ দাহহাককে জিজ্ঞেস করেছিলেন, মুকাররাবূন কারা? তাঁর জবাব: তাঁদের মধ্যে যাঁরা দ্বিতীয় আসমানের সবচেয়ে কাছে। তাবারী নিজের ব্যাখ্যার পরে এ জবাবটি এনেছেন, কোনো মন্তব্য করেননি।"
+          },
+          {
+            "en": "The word has a wider life in the Qur'an, and the article on 56:11 gathers its eight verses. One of them matters here. In 3:45 the angels give Maryam the news of al-Masih 'Isa, son of Maryam, honoured in this world and the Hereafter and one of al-muqarrabin. So both parties named in this sentence are among those brought near, and what the verse says about them together is that they do not scorn to be servants. Nearness and servanthood are not placed at opposite ends.",
+            "bn": "শব্দটি কুরআনের আরও জায়গায় এসেছে। সেই আটটি আয়াত একসঙ্গে পাওয়া যাবে ৫৬:১১-এর প্রবন্ধে। তার একটি এখানে বিশেষভাবে মনে পড়ে। ৩:৪৫ আয়াতে ফেরেশতারা মারইয়ামকে সুসংবাদ দেন মারইয়াম-পুত্র মাসীহ ঈসার, যিনি দুনিয়া ও আখিরাতে সম্মানিত, আর মুকাররাবীনের একজন। তাহলে এ বাক্যে যাঁদের কথা এসেছে, দুই পক্ষই নৈকট্যপ্রাপ্ত। আর দুই পক্ষ সম্পর্কে আয়াতের কথা একটাই: বান্দা হওয়াকে তাঁরা হেয় মনে করেন না। কাছের হওয়া আর বান্দা হওয়া এখানে পরস্পরের উল্টো কিছু নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Yes Inside a No",
+          "bn": "না-এর ভেতরে যে হ্যাঁ"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di takes the denial a step further. To deny a thing, he says, is to affirm its opposite. When Allah says that 'Isa (AS) and the near angels do not disdain His worship, He is telling us what is there instead: they longed for the worship of their Lord, loved it, and strove in it in the way that suits their states. This brought them great honour and great success. They did not disdain to be servants to His lordship or His divinity; they see their need of this as above every other need.",
+            "bn": "না-বাচক কথাটাকে সা'দী আরও এক ধাপ এগিয়ে নেন। তিনি বলেন, কোনো কিছু নাকচ করার মধ্যে তার বিপরীতটা সাব্যস্ত করাও থাকে। আল্লাহ যখন জানান যে ঈসা (আঃ) আর নৈকট্যপ্রাপ্ত ফেরেশতারা তাঁর ইবাদতকে হেয় মনে করেন না, তখন তার জায়গায় কী আছে তা-ও জানা হয়ে যায়। রবের ইবাদতের প্রতি তাঁদের আগ্রহ ছিল, ভালোবাসা ছিল, আর নিজেদের অবস্থার উপযোগী চেষ্টাও ছিল। এতেই তাঁরা পেয়েছেন বিরাট সম্মান আর বিরাট সাফল্য। তাঁর রুবূবিয়্যাত বা উলূহিয়্যাতের সামনে বান্দা হতে তাঁরা কুণ্ঠিত হননি। এর প্রয়োজনকে তাঁরা দেখেন আর সব প্রয়োজনের উপরে।"
+          },
+          {
+            "en": "Read that way, the verse is more than a point about who 'Isa (AS) is. It shows something of what he loved. A person can bow and resent it, or obey only because there is no way out. As-Sa'di's reading leaves no room for that here: these servants know whom they serve, and they want to serve Him. The article on 21:19 shows him putting longing and love first there too.",
+            "bn": "এভাবে পড়লে আয়াতটি শুধু ঈসা (আঃ)-এর পরিচয় নিয়ে কথা থাকে না, তিনি কী ভালোবাসতেন তারও একটু দেখা মেলে। মানুষ মাথা নোয়ায়, অথচ মনে মনে বিরক্ত থাকে, এমন হয়। আর কোনো উপায় নেই বলে হুকুম মানে, এমনও হয়। সা'দীর ব্যাখ্যায় এখানে তার কোনো জায়গা নেই। এই বান্দারা জানেন কার ইবাদত করছেন, আর তা করতে চান বলেই করেন। ২১:১৯-এর প্রবন্ধে দেখা যাবে, সেখানেও তিনি সবার আগে বলেন আগ্রহ আর ভালোবাসার কথা।"
+          },
+          {
+            "en": "He then corrects a mistake about perfection. Let no one think, he writes, that raising 'Isa (AS) or any other creature above the rank where Allah placed him, and above worship, is a perfection. It is deficiency itself, and it earns blame and punishment. An admirer who lifts a prophet beyond servanthood believes he is adding something. On as-Sa'di's reading he is taking away the very thing that prophet longed for and loved.",
+            "bn": "এরপর পূর্ণতা নিয়ে একটি ভুল ধারণা তিনি শুধরে দেন। তিনি লেখেন, কেউ যেন মনে না করে যে ঈসা (আঃ) বা অন্য কোনো সৃষ্টিকে আল্লাহর দেওয়া মর্যাদার উপরে, ইবাদতেরও ঊর্ধ্বে তুলে ধরা কোনো পূর্ণতা। এ তো খোদ অপূর্ণতা, নিন্দা আর শাস্তির কারণ। কোনো ভক্ত যখন একজন নবীকে বান্দার মর্যাদার উপরে তোলে, সে ভাবে কিছু একটা বাড়িয়ে দিচ্ছে। সা'দীর ব্যাখ্যা অনুযায়ী সে আসলে কেড়ে নিচ্ছে সেই জিনিসটাই, যা ওই নবী মনেপ্রাণে চাইতেন আর ভালোবাসতেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Honour With Two Witnesses",
+          "bn": "যে সম্মানের সাক্ষী তাঁরা নিজেরা"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an brings in a comment by Mawlana Shabbir Ahmad 'Uthmani on the opening words. Being a servant of Allah, devoted to His worship and obedient to His command, is an honour in itself, he says, and a nobility of the highest class. The Messiah and the near angels are the best witnesses to the worth of this blessing, so how could they spurn it? People ask how someone so honoured can be called a servant; he asks how someone who knows the worth of that honour could ever refuse it.",
+            "bn": "আয়াতের শুরুর কথাগুলো নিয়ে মাআরিফুল কুরআন মাওলানা শাব্বীর আহমাদ উসমানীর একটি মন্তব্য এনেছে। তিনি বলেন, আল্লাহর বান্দা হওয়া, তাঁর ইবাদতে নিবেদিত থাকা, তাঁর হুকুম মেনে চলা, এটাই এক সম্মান, সবচেয়ে উঁচু স্তরের মর্যাদা। এ নিয়ামতের মূল্য কত, তার সেরা সাক্ষী মাসীহ (আঃ) আর নৈকট্যপ্রাপ্ত ফেরেশতারা। তাহলে তাঁরা একে তুচ্ছ করবেন কীভাবে? লোকে জিজ্ঞেস করে, এত সম্মানিত কাউকে বান্দা বলা যায় কীভাবে? তিনি জিজ্ঞেস করেন, এ সম্মানের দাম যিনি জানেন, তিনি তা ফিরিয়ে দেবেন কীভাবে?"
+          },
+          {
+            "en": "Other verses carry the same thought. The article on 17:1 follows the word servant into the night journey of the Prophet ﷺ, where Ma'arif calls it the greatest honour a human being can hold. And 21:26, one of the verses Ibn Kathir quotes here, answers those who said the Most Merciful had taken a son: rather, they are honoured servants. There the honour and the servanthood are named in one breath.",
+            "bn": "অন্য আয়াতেও একই কথার দেখা মেলে। ১৭:১-এর প্রবন্ধে বান্দা শব্দটি আছে নবী ﷺ-এর রাতের সফরের আলোচনায়। মাআরিফ সেখানে একে বলে মানুষের পাওয়া সবচেয়ে বড় সম্মান। আর এ আয়াতের ব্যাখ্যায় ইবন কাসীর যেসব আয়াত আনেন, তার একটি ২১:২৬। যারা বলেছিল রহমান সন্তান গ্রহণ করেছেন, সেখানে তাদের জবাব দেওয়া হয়েছে: বরং তারা সম্মানিত বান্দা। সম্মান আর বান্দা হওয়া সেখানে এক নিঃশ্বাসে বলা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why the Angels Come Second",
+          "bn": "ফেরেশতাদের কথা কেন পরে এল"
+        },
+        "p": [
+          {
+            "en": "Why does the sentence go on from 'Isa (AS) to the angels? Some took the order as evidence in an old question, whether angels are higher than human beings. Al-Baghawi gives their argument: the verse climbs from 'Isa to the angels, and one climbs only to what is higher. People do not say, so-and-so does not scorn this, nor does his servant; they say, nor does his master. Al-Qurtubi, commenting on this verse, takes that side. He says it shows that the angels are better than the prophets, may Allah's blessings be on them all.",
+            "bn": "বাক্যটি ঈসা (আঃ)-এর পরে ফেরেশতাদের কথায় গেল কেন? একটা পুরোনো প্রশ্ন আছে: ফেরেশতারা কি মানুষের চেয়ে উঁচু মর্যাদার? কেউ কেউ বাক্যের এই ক্রমকে তার দলিল ধরেছেন। বাগাভী তাঁদের যুক্তিটা জানান। আয়াত ঈসা (আঃ) থেকে ফেরেশতাদের দিকে উঠেছে, আর ওঠা যায় শুধু উঁচুর দিকেই। কেউ বলে না, অমুক এ কাজে সংকোচ করে না, তার চাকরও করে না। বলে, তার মনিবও করে না। এ আয়াতের ব্যাখ্যায় কুরতুবী এ পক্ষই নিয়েছেন। তাঁর মতে আয়াতটি দেখায়, ফেরেশতারা নবীদের চেয়ে শ্রেষ্ঠ, তাঁদের সবার উপর আল্লাহর রহমত বর্ষিত হোক।"
+          },
+          {
+            "en": "Al-Baghawi and Ibn Kathir do not accept the inference. Al-Baghawi answers that the angels are named not to raise their station above that of human beings but in reply to those who say the angels are gods, as the verse replies about the Messiah. Ibn Kathir gives two explanations. Istinkaf is refusal, and the angels are more able to refuse than the Messiah; it does not follow from being stronger that they are better. Or, it is said, they are named because they too were taken as gods beside Allah, and he quotes 21:26 to 21:29.",
+            "bn": "বাগাভী ও ইবন কাসীর এ সিদ্ধান্ত মানেন না। বাগাভীর জবাব, মানুষের উপরে ফেরেশতাদের মর্যাদা তুলতে তাঁদের নাম আসেনি। নাম এসেছে তাদের জবাবে, যারা ফেরেশতাদের উপাস্য বলে, যেমন মাসীহ (আঃ)-এর ব্যাপারেও আয়াত জবাব দিয়েছে। ইবন কাসীর দুটি ব্যাখ্যা দেন। এক, ইসতিনকাফ মানে অস্বীকৃতি, আর অস্বীকার করার ক্ষমতা মাসীহ (আঃ)-এর চেয়ে ফেরেশতাদের বেশি। শক্তি বেশি হলেই মর্যাদাও বেশি, এমন নয়। দুই, বলা হয়েছে, আল্লাহর পাশাপাশি তাঁদেরও উপাস্য বানানো হয়েছিল বলেই তাঁদের নাম এসেছে। এর পক্ষে তিনি আনেন ২১:২৬ থেকে ২১:২৯ পর্যন্ত আয়াত।"
+          },
+          {
+            "en": "This article gives no verdict on the ranking. The article on 7:20 sets out more names on both sides, and at 17:70 al-Qurtubi's own remark is reported, that the question does not reach certainty. What the two sides share is the plain sense of the verse. Whichever is higher, neither the prophet nor the angel holds himself above worship. A reader can leave the order of ranks to Allah and still receive everything the verse asks of him.",
+            "bn": "কার মর্যাদা বেশি, এ প্রবন্ধ সে বিষয়ে কোনো রায় দেয় না। দুই পক্ষের আরও নাম আছে ৭:২০-এর প্রবন্ধে। আর ১৭:৭০-এর প্রবন্ধে আছে কুরতুবীর নিজেরই মন্তব্য যে এ প্রশ্নের আলোচনা নিশ্চিত সিদ্ধান্তে পৌঁছায় না। আয়াতের সোজা অর্থে দুই পক্ষ একমত। যাঁর মর্যাদাই বেশি হোক, নবী বা ফেরেশতা কেউই নিজেকে ইবাদতের ঊর্ধ্বে মনে করেন না। মর্যাদার হিসাব আল্লাহর হাতে ছেড়ে দিয়েও আয়াত পাঠকের কাছে যা চায়, তার সবটুকু নেওয়া যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Report, and a Plain Limit",
+          "bn": "একটি বর্ণনা, আর একটি সীমারেখা"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi opens his comment with an occasion: a delegation from Najran objected to 'Isa (AS) being called a servant of Allah, and the verse came down after the Prophet ﷺ had answered them. He gives neither a chain nor a collection for it, and no other commentary consulted here mentions it, so it is noted as his report and nothing is built on it. None of these commentaries attaches a hadith from the major collections to the verse. Two narrations that call 'Isa (AS) or the Prophet ﷺ the servant of Allah are quoted in the article on 4:171.",
+            "bn": "বাগাভী তাঁর ব্যাখ্যা শুরু করেন একটি শানে নুযূল দিয়ে। নাজরানের এক প্রতিনিধিদল ঈসা (আঃ)-কে আল্লাহর বান্দা বলায় আপত্তি তুলেছিল, নবী ﷺ তাদের জবাব দেওয়ার পর আয়াতটি নাযিল হয়। তিনি এর কোনো সনদ দেননি, কোনো হাদীসগ্রন্থের নামও বলেননি। এখানে দেখা অন্য কোনো তাফসীরেও এর উল্লেখ নেই। তাই এটি তাঁর বর্ণনা হিসেবেই জানানো হলো, এর উপর কোনো কথা দাঁড় করানো হয়নি। প্রধান হাদীসগ্রন্থের কোনো হাদীসও এসব তাফসীর আয়াতটির সঙ্গে যুক্ত করেনি। ঈসা (আঃ) বা নবী ﷺ-কে আল্লাহর বান্দা বলা হয়েছে, এমন দুটি হাদীস আছে ৪:১৭১-এর প্রবন্ধে।"
+          },
+          {
+            "en": "One thing needs saying plainly. The verse describes the Messiah, the angels, and whoever is too proud to worship Allah. It describes what it describes, and it licenses nothing against any living person or community: no contempt, no harm, no verdict on how anyone's life will end. A Muslim can say clearly that 'Isa (AS) is Allah's servant, say it with the love the Qur'an teaches for him, and treat Christian neighbours with fairness and courtesy while saying it.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। আয়াতটি বলে মাসীহ (আঃ)-এর কথা, ফেরেশতাদের কথা, আর এমন লোকের কথা, আল্লাহর ইবাদতে যার অহংকারে বাধে। যা বর্ণনা করে, শুধু সেটুকুই বর্ণনা করে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই: না অবজ্ঞার, না ক্ষতির, না কার শেষ পরিণতি কী হবে সে রায় দেওয়ার। ঈসা (আঃ) আল্লাহর বান্দা, এ কথা একজন মুসলিম স্পষ্ট করেই বলতে পারেন। বলবেন কুরআনের শেখানো ভালোবাসা নিয়ে, আর খ্রিস্টান প্রতিবেশীর সঙ্গে তাঁর আচরণও হবে ন্যায় ও সৌজন্যের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Gathered, Willing or Not",
+          "bn": "চাইলেও একত্র, না চাইলেও"
+        },
+        "p": [
+          {
+            "en": "The second half opens out to anyone at all: and whoever disdains His worship and is arrogant, He will gather them to Himself all together. At-Tabari spells out who is meant: anyone, from all creation, who holds himself too great for his Lord's worship and scorns to lower himself and yield to Him in obedience. The servant of the first clause, 'abd, and the worship of this one, 'ibada, share one root, '-b-d. To turn from the worship is to turn from the name.",
+            "bn": "আয়াতের দ্বিতীয় অংশ সবার জন্য খুলে যায়: আর যে তাঁর ইবাদতকে হেয় মনে করে ও অহংকার করে, তিনি তাদের সবাইকে নিজের কাছে একত্র করবেন। কার কথা বলা হচ্ছে, তাবারী তা খুলে বলেন। গোটা সৃষ্টির যে কেউ, যে নিজেকে রবের ইবাদতের চেয়ে বড় ভাবে আর আনুগত্যের মাধ্যমে তাঁর সামনে বিনীত হওয়াকে হেয় মনে করে। প্রথম অংশের আবদ, বান্দা, আর এ অংশের ইবাদাহ, ইবাদত, একই ধাতু থেকে এসেছে: আ-ব-দ। ইবাদত থেকে মুখ ফেরানো মানে বান্দার পরিচয় থেকেও মুখ ফেরানো।"
+          },
+          {
+            "en": "Who are the ones gathered? As-Sa'di says the whole creation, those who disdained and were arrogant and His believing servants as well, and then He judges between them with His just judgement. Al-Muyassar has all of them gathered on the Day of Resurrection and each repaid as he deserves. Ibn Kathir says of that judgement that there is no injustice in it and no leaning. So the gathering is for everyone, and the judgement after it does not tilt.",
+            "bn": "কাদের একত্র করা হবে? সা'দী বলেন, গোটা সৃষ্টিকে। যারা হেয় মনে করেছে আর অহংকার করেছে তাদের, আবার তাঁর মুমিন বান্দাদেরও। তারপর তিনি নিজের ন্যায়বিচারে তাদের মধ্যে ফয়সালা করবেন। মুয়াসসার বলে, কিয়ামতের দিন তাদের সবাইকে একত্র করা হবে, আর প্রত্যেকে পাবে যার যা প্রাপ্য। সেই ফয়সালা সম্পর্কে ইবন কাসীর বলেন, তাতে কোনো জুলুম নেই, কোনো দিকে ঝুঁকে পড়াও নেই। তাই একত্র হওয়া সবার জন্যই। আর তারপরের ফয়সালা কারও দিকে হেলে না।"
+          },
+          {
+            "en": "The outcomes come in the next verse. 4:173 takes the two groups in turn: full reward, and more from His bounty, for those who believed and did good, and a painful punishment for those who disdained and were arrogant. Ibn Kathir's abridged text adds 40:60, whose own article treats pride and worship. For 4:172 one word is enough to think about: ilayhi, to Him. The person who would not come to Allah in worship is brought to Him all the same.",
+            "bn": "ফলাফল আসে পরের আয়াতে। ৪:১৭৩ দুই দলের কথা একে একে বলে। যারা ঈমান এনেছে আর নেক আমল করেছে, তাদের জন্য পুরো প্রতিদান, সঙ্গে তাঁর অনুগ্রহ থেকে আরও বেশি। আর যারা হেয় মনে করেছে ও অহংকার করেছে, তাদের জন্য কষ্টদায়ক শাস্তি। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে এর সঙ্গে ৪০:৬০ আয়াতও আছে, সেই আয়াতের প্রবন্ধে অহংকার আর ইবাদতের আলোচনা পাওয়া যাবে। ৪:১৭২ নিয়ে ভাবতে একটা শব্দই যথেষ্ট: ইলাইহি, তাঁর কাছে। যে ইবাদত নিয়ে আল্লাহর কাছে আসতে চায়নি, তাকেও শেষে তাঁর কাছেই আনা হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where My Forehead Hesitates",
+          "bn": "কপাল যেখানে থমকে যায়"
+        },
+        "p": [
+          {
+            "en": "Few of us would say that worship is beneath us. Qatada's word points at something quieter, being shy of it. Someone at work looks for a hidden corner to pray, not for quiet but because he is embarrassed. A student says she was busy when in fact she was praying. None of this is the refusal the verse condemns, and the verse gives nobody the right to call another person proud. It is only a place to look at myself, and to remember who was not shy of being Allah's servant.",
+            "bn": "ইবাদত আমার মানায় না, এমন কথা আমরা প্রায় কেউই মুখে আনি না। কাতাদার শব্দটা দেখায় আরও চুপচাপ একটা জিনিস: লজ্জা পাওয়া। অফিসে কেউ নামাজের জন্য আড়াল খোঁজেন, নিরিবিলির জন্য নয়, কেউ দেখে ফেলবে এই সংকোচে। কোনো ছাত্রী বলে সে ব্যস্ত ছিল, আসলে সে নামাজ পড়ছিল। আয়াত যে প্রত্যাখ্যানের নিন্দা করে, এসব তা নয়। কাউকে অহংকারী বলার অধিকারও আয়াত কাউকে দেয় না। এ শুধু নিজের দিকে তাকানোর একটা জায়গা, আর মনে করার জায়গা যে আল্লাহর বান্দা হতে কারা লজ্জা পাননি।"
+          },
+          {
+            "en": "The two words al-Baghawi separates make two useful questions. Is there an act of worship I find distasteful, a long prostration, a place on the floor of a crowded mosque? And is there a matter where I think too well of myself to be told what Allah wants? As-Sa'di's comment suggests where to begin, with longing and love. I can pray one prayer slowly this week, ask Allah to make His worship dear to me, and let the name servant feel like something given to me and not something taken.",
+            "bn": "বাগাভী যে দুটি শব্দ আলাদা করেছেন, সেখান থেকে নিজের জন্য দুটি প্রশ্ন পাওয়া যায়। এমন কোনো ইবাদত কি আছে, যা আমার ভালো লাগে না, যেমন লম্বা সিজদা, কিংবা ভিড়ের মসজিদে মেঝেতে বসা? আর এমন কোনো বিষয় কি আছে, যেখানে নিজেকে এত বড় ভাবি যে আল্লাহ কী চান তা শুনতেও ইচ্ছা করে না? কোথা থেকে শুরু করা যায়, তার ইশারা আছে সা'দীর কথায়: আগ্রহ আর ভালোবাসা থেকে। এ সপ্তাহে একটা নামাজ ধীরে পড়তে পারি। আল্লাহর কাছে চাইতে পারি, তাঁর ইবাদত যেন আমার প্রিয় হয়। বান্দা নামটা তখন মনে হবে পাওয়া কিছু, হারানো কিছু নয়।"
+          }
+        ]
+      }
+    ]
+  },
   "4:174": {
     "sections": [
       {

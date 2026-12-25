@@ -60453,6 +60453,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah Himself bears witness to the Qur'an He sent down with His knowledge. Let His witness be enough for you, come to His Book to learn, and let your deeds follow.",
     "lessonBn": "নিজের জ্ঞানসহ যে কুরআন নাযিল করেছেন, আল্লাহ নিজেই তার সাক্ষী। তাঁর সাক্ষ্যকেই যথেষ্ট জানুন, শেখার মন নিয়ে তাঁর কিতাবের কাছে আসুন, আর যা শেখেন তা আমলে আনুন।"
+  },
+  "4:172": {
+    "reflectionEn": "Two kinds of honoured creature stand in one sentence, the Messiah and the angels brought near, and the verse tells me one thing about them: they would never disdain to be servants of Allah. It could have listed their wonders. It chose this instead. So servant is not a small word that greatness leaves behind; those who are near hold on to it. Then the verse turns to whoever is too proud for His worship, and says that all will be gathered to Him anyway. I will come to Him one way or the other. What is left for me to choose is how: gladly now, with my forehead on the ground, or later, with nothing left to be proud of.",
+    "reflectionBn": "এক বাক্যে পাশাপাশি দাঁড়িয়ে আছেন বড় সম্মানের অধিকারীরা, মাসীহ (আঃ) আর নৈকট্যপ্রাপ্ত ফেরেশতারা। তাঁদের সম্পর্কে আয়াত একটাই কথা জানায়: আল্লাহর বান্দা হতে তাঁদের কোনো সংকোচ নেই। তাঁদের বিস্ময়কর কত কিছুর কথাই তো বলা যেত, আয়াত বেছে নিয়েছে এ কথাটা। তাই বান্দা কোনো ছোট পরিচয় নয় যে বড় হলে তা পেছনে ফেলে আসতে হয়। যাঁরা কাছের, তাঁরাই এ পরিচয় আঁকড়ে থাকেন। এরপর আয়াত ফেরে তার দিকে, ইবাদতে যার অহংকারে বাধে। জানিয়ে দেয়, সবাইকেই তাঁর কাছে একত্র করা হবে। তাঁর কাছে আমাকে যেতেই হবে। বেছে নেওয়ার আছে শুধু ধরনটা: এখনই খুশিমনে, মাটিতে কপাল রেখে, নাকি পরে, যখন অহংকার করার মতো আর কিছুই থাকবে না।",
+    "pointsEn": [
+      "When I hear the word servant, do I hear something small, or the name that those near to Allah are glad to carry?",
+      "Is there an act of worship I avoid because I am embarrassed to be seen doing it?",
+      "Do I only put up with worship, or is there one part of it I have come to love?",
+      "Whom do I praise so highly that I forget they too bow to Allah?",
+      "If I were gathered to Him today, what would I have to put down first?"
+    ],
+    "pointsBn": [
+      "বান্দা শব্দটা শুনলে আমার কি ছোট কিছু মনে হয়, নাকি সেই পরিচয়, যা আল্লাহর কাছের জনেরা খুশিমনে বহন করেন?",
+      "এমন কোনো ইবাদত কি আছে, যা আমি এড়িয়ে যাই শুধু কেউ দেখে ফেলবে এই লজ্জায়?",
+      "ইবাদত কি আমি কেবল কোনোমতে সেরে ফেলি, নাকি এর কোনো একটা অংশকে ভালোবাসতে শিখেছি?",
+      "কার প্রশংসা আমি এত উঁচুতে তুলি যে ভুলেই যাই, তিনিও আল্লাহর সামনে মাথা নত করেন?",
+      "আজই যদি তাঁর কাছে হাজির হতে হয়, কোন অহংকারটা আমাকে সবার আগে নামিয়ে রাখতে হবে?"
+    ],
+    "lessonEn": "The Messiah and the angels brought near are glad to be Allah's servants; wear that name with love, and let no pride or embarrassment keep you from worshipping Him.",
+    "lessonBn": "মাসীহ (আঃ) আর নৈকট্যপ্রাপ্ত ফেরেশতারা আল্লাহর বান্দা হতে পেরেই খুশি; আপনিও ভালোবেসে এ পরিচয় ধারণ করুন, অহংকার বা লজ্জা যেন তাঁর ইবাদত থেকে আপনাকে দূরে না রাখে।"
   }
 };
 
