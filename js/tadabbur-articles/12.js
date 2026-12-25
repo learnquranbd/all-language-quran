@@ -631,6 +631,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "12:7": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Pause Before the Plot",
+          "bn": "চক্রান্তের আগে একটু থামা"
+        },
+        "p": [
+          {
+            "en": "Laqad kana fi Yusufa wa ikhwatihi ayatun lis-sa'ilin: in Yusuf and his brothers there were signs for those who ask. The verse stands between two scenes. In 12:4 to 12:6 a son has told his father a dream, and the father has cautioned him and given him good news. In 12:8 the brothers begin to speak against the love they see. Between the two, for seven Arabic words, the story stops, and the listener is told what to look for in it.",
+            "bn": "লাকাদ কানা ফী ইউসুফা ওয়া ইখওয়াতিহী আয়াতুল লিস-সাইলীন: ইউসুফ ও তাঁর ভাইদের মধ্যে নিদর্শন ছিল তাদের জন্য, যারা জানতে চায়। আয়াতটি দাঁড়িয়ে আছে দুই দৃশ্যের মাঝখানে। ১২:৪ থেকে ১২:৬ আয়াতে ছেলে বাবাকে স্বপ্ন শুনিয়েছেন, বাবা তাঁকে সাবধান করেছেন, সুসংবাদও দিয়েছেন। ১২:৮ আয়াতে ভাইয়েরা মুখ খুলবেন সেই ভালোবাসার বিরুদ্ধে, যা তাঁরা চোখে দেখছেন। মাঝখানে আরবি সাতটি শব্দের জন্য কাহিনি থামে। শ্রোতাকে বলে দেওয়া হয়, এর ভেতরে কী খুঁজতে হবে।"
+          },
+          {
+            "en": "The verse does not say 'in the story of Yusuf'. The Arabic has simply fi Yusufa wa ikhwatihi, in Yusuf and his brothers, and the commentators supply the sense. Al-Baghawi: in his report and the report of his brothers. Ibn Kathir: in the story of Yusuf and his report with his brothers. Al-Muyassar: in the story of Yusuf and his brothers. The brothers, whom at-Tabari counts as eleven, share the clause with him. What they went through, and where it led them, belongs to the signs as well.",
+            "bn": "আয়াতে 'ইউসুফের কাহিনিতে' কথাটা নেই। আরবিতে আছে শুধু ফী ইউসুফা ওয়া ইখওয়াতিহী, ইউসুফ ও তাঁর ভাইদের মধ্যে। মানেটা খুলে বলেন তাফসীরকারেরা। বাগাভী বলেন, তাঁর খবরে আর তাঁর ভাইদের খবরে। ইবন কাসীর বলেন, ইউসুফের কাহিনিতে, ভাইদের সঙ্গে তাঁর যা ঘটেছিল সেই খবরে। মুয়াসসার বলে, ইউসুফ ও তাঁর ভাইদের কাহিনিতে। তাবারীর হিসাবে ভাইয়েরা ছিলেন ১১ জন, আর একই বাক্যে তাঁরাও আছেন ইউসুফ (আঃ)-এর সঙ্গে। তাঁদের জীবনে যা ঘটল আর তা তাঁদের কোথায় নিয়ে গেল, সেটাও এই নিদর্শনের অংশ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Were the Askers?",
+          "bn": "জানতে চেয়েছিল কারা?"
+        },
+        "p": [
+          {
+            "en": "The verse does not name those who ask, and the answers differ. At-Tabari explains the words as those who ask about their reports and their stories, and then says whom Allah meant by them: His Prophet Muhammad ﷺ. Al-Qurtubi has whoever asks about their account. Ibn Kathir describes people who ask about it and seek news of it, because it is a wondrous report that deserves to be asked about. Al-Muyassar adds a wish: whoever asks about their news and desires to know it.",
+            "bn": "যারা জানতে চায়, আয়াত তাদের নাম বলে না। উত্তরও তাই এক রকম নয়। তাবারী কথাটির অর্থ করেন, যারা তাঁদের খবর ও কাহিনি জিজ্ঞেস করে। তারপর বলেন, এ দিয়ে আল্লাহ বুঝিয়েছেন তাঁর নবী মুহাম্মাদ ﷺ-কে। কুরতুবীর কাছে এরা হলো যে-ই তাঁদের কথা জিজ্ঞেস করে। ইবন কাসীর বলেন, যারা এ নিয়ে প্রশ্ন করে, এর খোঁজ নেয়। কারণ খবরটা বিস্ময়কর, খোঁজ নেওয়ারই যোগ্য। মুয়াসসার এর সঙ্গে আগ্রহের কথাও জুড়ে দেয়: যে তাঁদের খবর জিজ্ঞেস করে এবং তা জানতে চায় মন থেকে।"
+          },
+          {
+            "en": "Others tie the word to a question that was actually put. Al-Baghawi says the Jews asked the Messenger of Allah ﷺ about Yusuf (AS), or, in a view he opens with it is said, about why Ya'qub's (AS) children moved from Canaan to Egypt. Al-Qurtubi, through an-Nahhas, and Ma'arif al-Qur'an tell of a question sent from Madinah to Makkah, about a prophet of Sham who wept for a son taken to Egypt until he lost his sight. None of the three gives it a grading here. What the answer proved is told with 12:2.",
+            "bn": "অন্যরা শব্দটিকে জোড়েন সত্যিই করা এক প্রশ্নের সঙ্গে। বাগাভী বলেন, ইহুদিরা আল্লাহর রাসূল ﷺ-কে ইউসুফ (আঃ)-এর কথা জিজ্ঞেস করেছিল। 'বলা হয়' বলে তিনি আরেকটি মতও আনেন: তারা জানতে চেয়েছিল, ইয়াকুব (আঃ)-এর সন্তানেরা কেন কেনান ছেড়ে মিসরে গেলেন। কুরতুবী নাহহাসের সূত্রে, আর মাআরিফুল কুরআনও, মদীনা থেকে মক্কায় পাঠানো এক প্রশ্নের কথা বলেন। প্রশ্নটা ছিল শামের এক নবীকে নিয়ে। তাঁর ছেলেকে মিসরে নিয়ে যাওয়া হয়েছিল, আর কাঁদতে কাঁদতে তিনি দৃষ্টি হারিয়েছিলেন। তিনটি তাফসীরের কোনোটিই এখানে বর্ণনাটির মান বলেনি। উত্তরটা কী প্রমাণ করেছিল, তা আছে ১২:২ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an sets two explanations side by side. In the first, the signs are for the people who had put that question. In the second, the event in itself, apart from the question of the Jews, is full of great signs, which anyone who cares to look can find. As its comment opens, it names both kinds of listener: those who have asked, and those who would seek guidance through the story. The views are left side by side here. On the narrowest, a few people asked once. On the widest, the verse reaches every reader who comes to it looking for something.",
+            "bn": "মাআরিফুল কুরআন দুটি ব্যাখ্যা পাশাপাশি রাখে। প্রথমটিতে নিদর্শনগুলো তাদের জন্য, যারা ওই প্রশ্নটি করেছিল। দ্বিতীয়টিতে, ইহুদিদের প্রশ্ন ছাড়াও ঘটনাটি নিজেই বড় বড় নিদর্শনে ভরা, যে দেখতে চায় সে-ই তা খুঁজে পাবে। ব্যাখ্যার শুরুতে দুই ধরনের শ্রোতার কথাই আছে: যারা প্রশ্ন করেছে, আর যারা এ কাহিনি থেকে পথের দিশা চায়। মতগুলো এখানে পাশাপাশিই রইল। সবচেয়ে ছোট পরিসরে, কয়েকজন মানুষ একবার প্রশ্ন করেছিল। সবচেয়ে বড় পরিসরে, আয়াতটি পৌঁছায় এমন প্রত্যেক পাঠকের কাছে, যে কিছু খুঁজতে আসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Sign, or Many",
+          "bn": "একটি নিদর্শন, নাকি অনেক"
+        },
+        "p": [
+          {
+            "en": "The word is recited in two ways. Most reciters have the plural, ayat, signs. The reciter Ibn Kathir, who is not the commentator of the same name, has the singular, ayah, a sign. So al-Baghawi reports, and al-Qurtubi gives the singular to the people of Makkah; at-Tabari relays it from Mujahid and Ibn Kathir. The two readings differ in number and in nothing else. In both, the signs lie in Yusuf (AS) and his brothers, and in both they are there for those who ask.",
+            "bn": "শব্দটি দুইভাবে পড়া হয়। বেশির ভাগ কারী পড়েন বহুবচনে, আয়াত, অর্থাৎ অনেক নিদর্শন। কারী ইবন কাসীর, যিনি একই নামের তাফসীরকার নন, পড়েন একবচনে, আয়াহ, একটি নিদর্শন। দুই পাঠের এ বিবরণ বাগাভীর। কুরতুবী একবচনের পাঠটি মক্কাবাসীদের বলে উল্লেখ করেন, আর তাবারী তা বর্ণনা করেন মুজাহিদ ও ইবন কাসীর থেকে। দুই পাঠের তফাত শুধু সংখ্যায়, আর কিছুতে নয়। দুটিতেই নিদর্শন আছে ইউসুফ (আঃ) ও তাঁর ভাইদের মধ্যে, আর তা আছে যারা জানতে চায় তাদের জন্য।"
+          },
+          {
+            "en": "At-Tabari prefers the plural, because the reciters whose agreement he counts as proof are agreed on it. Abu 'Ubayd chose it too, al-Qurtubi notes, giving his reason: it is much good. An-Nahhas, whom al-Qurtubi quotes next, calls the singular a good reading here and hears it through the question from Madinah: for those who asked about Yusuf, there was a sign in what they were told. This reflection does not choose between them. One reading lets the whole story stand as a single sign; the other invites the reader to look for more than one.",
+            "bn": "তাবারী বহুবচনকে এগিয়ে রাখেন, কারণ যেসব কারীর ঐকমত্যকে তিনি দলিল ধরেন, তাঁরা এতে একমত। কুরতুবী জানান, আবু উবাইদও বহুবচনই বেছে নিয়েছিলেন। তাঁর যুক্তি: এতে আছে অনেক কল্যাণ। এর পরেই কুরতুবী নাহহাসের কথা আনেন। নাহহাস বলেন, এখানে একবচনও সুন্দর পাঠ। মদীনা থেকে আসা প্রশ্নের আলোয় তিনি এর অর্থ করেন: যারা ইউসুফের কথা জিজ্ঞেস করেছিল, তাদের যা জানানো হলো তার মধ্যেই ছিল নিদর্শন। এই লেখা দুই পাঠের মধ্যে বাছাই করে না। একটি পাঠে পুরো কাহিনিই দাঁড়ায় একটিমাত্র নিদর্শন হয়ে। অন্যটি পাঠককে ডাকে একটির বেশি খুঁজতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lesson, Proof and Wonder",
+          "bn": "শিক্ষা, প্রমাণ আর বিস্ময়"
+        },
+        "p": [
+          {
+            "en": "What kind of sign is meant? At-Tabari glosses the word as lessons and reminders, 'ibar wa dhikar. Ibn Kathir has a lesson and admonitions. Al-Qurtubi gathers four senses: admonition first, and then, each opened with it is said, a lesson, an insight and a wonder. For the last he gives everyday speech as his witness: people say that someone is an ayah in knowledge and beauty, meaning a marvel. Al-Baghawi, explaining the singular, joins admonition and lesson, and he records wonder too.",
+            "bn": "কী ধরনের নিদর্শন? তাবারী শব্দটির অর্থ করেন শিক্ষা আর স্মরণ করিয়ে দেওয়ার বিষয়, ইবার ওয়া যিকার। ইবন কাসীর বলেন, শিক্ষা ও উপদেশ। কুরতুবী চারটি অর্থ একত্র করেন। প্রথমে উপদেশ। তারপর 'বলা হয়' বলে একে একে আনেন শিক্ষা, অন্তর্দৃষ্টি আর বিস্ময়। শেষটির পক্ষে তিনি মুখের কথার নজির দেন: লোকে বলে, অমুক জ্ঞানে আর সৌন্দর্যে এক আয়াহ, মানে এক বিস্ময়। বাগাভী একবচনের ব্যাখ্যায় উপদেশ আর শিক্ষাকে একসঙ্গে বলেন, বিস্ময়ের মতটিও উল্লেখ করেন।"
+          },
+          {
+            "en": "Others hear evidence in the word. Al-Muyassar says lessons and proofs that point to Allah's power and wisdom. Ma'arif al-Qur'an speaks of signs of Allah's perfect power and of His instructions, and warns that this should not be taken as a common story. Al-Baghawi links the word to the question: the Jews found the account in agreement with the Torah, and that, he says, is the meaning of signs for those who ask. As-Sa'di is the widest: lessons and proofs of many good things worth seeking. The senses need not compete. One story can teach, warn, astonish and prove.",
+            "bn": "অন্যরা শব্দটিতে শোনেন প্রমাণের কথা। মুয়াসসার বলে, এমন শিক্ষা ও দলিল যা আল্লাহর কুদরত আর হিকমতের দিকে দেখিয়ে দেয়। মাআরিফুল কুরআন বলে আল্লাহর পূর্ণ কুদরতের নিদর্শন ও তাঁর দিকনির্দেশনার কথা, আর সতর্ক করে যে একে সাধারণ কাহিনি ভাবা চলবে না। বাগাভী শব্দটিকে জোড়েন সেই প্রশ্নের সঙ্গে: ইহুদিরা দেখল, বিবরণটি তাওরাতের সঙ্গে মিলে যায়। তাঁর কথায়, যারা জানতে চায় তাদের জন্য নিদর্শনের মানে এটাই। সবচেয়ে বড় পরিসর সা'দীর: চাওয়ার মতো বহু ভালো জিনিসের শিক্ষা ও দলিল। অর্থগুলোর মধ্যে রেষারেষির দরকার নেই। একটি কাহিনি একসঙ্গে শেখাতে, সাবধান করতে, অবাক করতে আর প্রমাণ দিতে পারে।"
+          },
+          {
+            "en": "The surah itself has an answering line at its far end. Its last verse opens with the same three words, laqad kana fi, and where 12:7 has ayat, 12:111 has 'ibra: in their stories there is a lesson for people of understanding. 'Ibra is the very word at-Tabari, Ibn Kathir and al-Baghawi use, in one form or another, to explain our verse. So nearly the whole story is told between two sentences that say what it is for: signs for those who ask, and a lesson for those who understand.",
+            "bn": "সূরার একেবারে শেষ প্রান্তে এ আয়াতের যেন এক জবাব আছে। শেষ আয়াতটিও শুরু হয় একই তিনটি শব্দে, লাকাদ কানা ফী। ১২:৭ আয়াতে যেখানে আয়াত, ১২:১১১ আয়াতে সেখানে ইবরাহ: তাঁদের কাহিনিতে বোধসম্পন্ন মানুষের জন্য শিক্ষা আছে। তাবারী, ইবন কাসীর ও বাগাভী আমাদের আয়াতের ব্যাখ্যায় এই শব্দটিই এনেছেন, কোনো না কোনো রূপে। তাই প্রায় পুরো কাহিনিটা বলা হয়েছে এমন দুটি বাক্যের মাঝখানে, যারা বলে দেয় কাহিনিটা কীসের জন্য। যারা জানতে চায় তাদের জন্য নিদর্শন, আর যারা বোঝে তাদের জন্য শিক্ষা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Told to One Living It",
+          "bn": "যিনি নিজেই তা সইছিলেন"
+        },
+        "p": [
+          {
+            "en": "Why was the story told to the Prophet ﷺ? Under this verse at-Tabari relays, with the words it is said, that Allah sent the surah down to teach him what Yusuf (AS) met of envy from those nearest to him and from his brothers, along with the honour Allah gave him. It was a comfort to the Prophet ﷺ, tasliyatan lahu, for what he was meeting from his own near relatives among the idolaters of Quraysh. On this account the story was sent to someone in the middle of a similar pain.",
+            "bn": "নবী ﷺ-কে কাহিনিটি কেন শোনানো হলো? এ আয়াতের নিচে তাবারী 'বলা হয়' বলে একটি কথা আনেন। আল্লাহ সূরাটি নাযিল করেছেন তাঁকে জানাতে, সবচেয়ে কাছের মানুষদের আর নিজের ভাইদের কাছ থেকে ইউসুফ (আঃ) কেমন হিংসা পেয়েছিলেন, সেই সঙ্গে আল্লাহ তাঁকে কেমন সম্মান দিয়েছিলেন। এ ছিল নবী ﷺ-এর জন্য সান্ত্বনা, তাসলিয়াতান লাহু। কারণ তিনিও তখন কষ্ট পাচ্ছিলেন কুরাইশের মুশরিকদের মধ্যে থাকা নিজের নিকট আত্মীয়দের কাছ থেকে। এ বর্ণনায় কাহিনিটি এসেছে এমন একজনের কাছে, যিনি নিজেই তখন একই রকম কষ্টের ভেতরে।"
+          },
+          {
+            "en": "He then gives Ibn Ishaq's words to the same effect. Allah told Muhammad ﷺ the account of Yusuf (AS), and of his brothers' wronging and envying him when he mentioned his dream, because the Messenger of Allah ﷺ had seen wrong and envy from his own people when Allah honoured him with prophethood. The purpose comes last: so that he might take Yusuf (AS) as his example. This is Ibn Ishaq's own statement, not a hadith. What at-Tabari says of the story's purpose once it has ended is told with 12:102.",
+            "bn": "এরপর তিনি একই মর্মে ইবন ইসহাকের কথা আনেন। আল্লাহ মুহাম্মাদ ﷺ-কে ইউসুফ (আঃ)-এর খবর শুনিয়েছেন। শুনিয়েছেন, স্বপ্নের কথা বলার পর ভাইয়েরা কীভাবে তাঁর উপর জুলুম করেছিলেন, তাঁকে হিংসা করেছিলেন। কারণ আল্লাহ যখন তাঁর রাসূল ﷺ-কে নবুয়ত দিয়ে সম্মানিত করলেন, তিনিও নিজের কওমের কাছ থেকে জুলুম আর হিংসা দেখেছিলেন। উদ্দেশ্যটা আসে সবার শেষে: যেন তিনি ইউসুফ (আঃ)-কে আদর্শ হিসেবে নেন। এটি ইবন ইসহাকের নিজের কথা, হাদীস নয়। কাহিনি শেষ হওয়ার পর তার উদ্দেশ্য নিয়ে তাবারী যা বলেছেন, তা আছে ১২:১০২ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Set this beside at-Tabari's view of the askers, and the verse grows more personal. By those who ask, he said, the Prophet ﷺ himself is meant. So the signs in Yusuf (AS) and his brothers were first signs for him, at a time when his own people opposed him. The comfort at-Tabari describes came as a true account of an earlier prophet, hurt by those closest to him and honoured by Allah. A person who is hurting can still be helped in that way, by a true story of someone who was there before.",
+            "bn": "যারা জানতে চায় তাদের ব্যাপারে তাবারীর মতের পাশে কথাটা রাখলে আয়াতটি আরও আপন হয়ে ওঠে। তিনি বলেছিলেন, এখানে উদ্দেশ্য নবী ﷺ নিজেই। তাহলে ইউসুফ (আঃ) ও তাঁর ভাইদের মধ্যে যে নিদর্শন, তা সবার আগে ছিল তাঁরই জন্য, এমন সময়ে যখন তাঁর নিজের কওম তাঁর বিরোধিতা করছে। তাবারী যে সান্ত্বনার কথা বলেন, তা এসেছিল আগের এক নবীর সত্য ঘটনা হয়ে, যাঁকে কষ্ট দিয়েছিল সবচেয়ে কাছের মানুষ আর সম্মান দিয়েছিলেন আল্লাহ। কষ্টে থাকা মানুষকে আজও এভাবে সাহায্য করা যায়: তার আগে যে সেখানে ছিল, তার সত্য গল্প শুনিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Story Holds Together",
+          "bn": "কাহিনিটি যা যা ধরে রাখে"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi ends with a list. In a view he opens with it is said, the verse means a lesson for those who take lessons, and he names what the story contains: the envy of Yusuf's brothers and what it came to; his dream and what Allah made true of it; his patience in holding back from desire, in slavery and in prison, and the rule his affair came to; and Ya'qub's (AS) grief and patience, until he reached what he longed for. There are other signs besides, he adds.",
+            "bn": "বাগাভী শেষ করেন একটি তালিকা দিয়ে। 'বলা হয়' বলে আনা এক মতে আয়াতের অর্থ, যারা শিক্ষা নেয় তাদের জন্য শিক্ষা। তারপর তিনি বলেন কাহিনিতে কী কী আছে। আছে ইউসুফের ভাইদের হিংসা আর তার পরিণতি। আছে তাঁর স্বপ্ন, আর আল্লাহ তার যা সত্য করলেন। আছে কামনা থেকে নিজেকে সামলে রাখায়, দাসত্বে আর কারাগারে তাঁর সবর, আর শেষে তাঁর শাসনক্ষমতা পাওয়া। আছে ইয়াকুব (আঃ)-এর শোক ও সবর, যতদিন না তিনি তাঁর চাওয়া জিনিস ফিরে পেলেন। তিনি বলেন, এ ছাড়া আরও নিদর্শন আছে।"
+          },
+          {
+            "en": "Each item is a beginning joined to its end, and three times he uses nearly the same phrase, ma ala ilayhi amruh, what his affair came to. People inside the story could see only the first half: a low price in 12:20, a prison in 12:35, a father's eyes turned white with grief in 12:84. Ma'arif al-Qur'an follows the thread through one life, a child in a pit whom Allah's power guarded from stage to stage. A hard middle is not yet the whole of a story.",
+            "bn": "তালিকার প্রতিটি জিনিসে একটি শুরু জুড়ে আছে তার শেষের সঙ্গে। প্রায় একই কথা তিনি তিনবার বলেন, মা আলা ইলাইহি আমরুহ, তাঁর ব্যাপারটা শেষে যেখানে পৌঁছাল। কাহিনির ভেতরের মানুষ দেখতে পেত শুধু প্রথম অর্ধেক: ১২:২০ আয়াতে সামান্য দাম, ১২:৩৫ আয়াতে কারাগার, ১২:৮৪ আয়াতে শোকে সাদা হয়ে যাওয়া বাবার চোখ। মাআরিফুল কুরআন সুতোটা ধরে একটি জীবনের ভেতর দিয়ে এগোয়: কূপে ফেলা এক শিশু, আল্লাহর কুদরত যাকে ধাপে ধাপে আগলে রেখেছে। মাঝখানের কঠিন সময়টাই পুরো কাহিনি নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asking Without a Word",
+          "bn": "মুখ না খুলেও জানতে চাওয়া"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di reads those who ask in a way none of the others here does. They are all who ask about the signs, bi-lisan al-hal aw bi-lisan al-maqal, with the tongue of their state or the tongue of speech. So a person may ask without saying anything. Someone who sits down with this surah in the middle of a family quarrel, or a long wait, has already brought a question, whether or not it was ever put into words.",
+            "bn": "যারা জানতে চায়, সা'দী তাদের এমনভাবে বোঝেন যা এখানে দেখা আর কোনো তাফসীরে নেই। নিদর্শন নিয়ে যে-ই প্রশ্ন করে, সে-ই এর মধ্যে পড়ে, বি-লিসানিল হাল আও বি-লিসানিল মাকাল, নিজের অবস্থার ভাষায় হোক বা মুখের ভাষায়। তাই কিছু না বলেও মানুষ প্রশ্ন করতে পারে। পারিবারিক ঝগড়ার মাঝখানে, কিংবা দীর্ঘ অপেক্ষার ভেতরে কেউ যখন এ সূরা নিয়ে বসে, সে প্রশ্ন সঙ্গে করেই এসেছে। মুখে তা কখনো বলা হোক বা না হোক।"
+          },
+          {
+            "en": "Then he gives the reason, and its other side. Those who ask are the ones who benefit from signs and lessons; those who turn away, al-mu'ridun, benefit neither from signs nor from stories and clear proofs. The surah brings the two words together near its close, in 12:105: how many a sign, ayah, in the heavens and the earth they pass by, while they turn away from it, mu'ridun. The sign is there either way. What differs is whether anyone stops to ask.",
+            "bn": "এরপর তিনি কারণটা বলেন, আর তার উল্টো দিকটাও। যারা জানতে চায়, নিদর্শন আর শিক্ষা থেকে উপকার পায় তারাই। যারা মুখ ফিরিয়ে নেয়, আল-মু'রিদুন, তারা নিদর্শন থেকেও উপকার পায় না, কাহিনি আর স্পষ্ট দলিল থেকেও না। সূরার শেষ দিকে, ১২:১০৫ আয়াতে, শব্দ দুটি পাশাপাশি আসে: আসমান ও জমিনে কত নিদর্শন, আয়াহ, তারা পার হয়ে যায় মুখ ফিরিয়ে রেখে, মু'রিদুন। নিদর্শন দুই অবস্থাতেই থাকে। তফাত শুধু এই, কেউ থেমে জানতে চায় কি না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Brothers Without a List",
+          "bn": "ভাইদের নামের তালিকা ছাড়াই"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi and al-Baghawi name the brothers here, and what they and Ma'arif al-Qur'an say of their mothers does not agree. The verse names Yusuf (AS) alone. The question of his mother is left where 12:99 leaves it, and the question of the brothers' rank where 12:10 does. The signs do not wait on an answer to either.",
+            "bn": "কুরতুবী আর বাগাভী এখানে ভাইদের নাম বলেন। তাঁদের মায়েদের নিয়ে এ দুজনের কথার সঙ্গে মাআরিফুল কুরআনের কথা মেলে না। আয়াত নাম নেয় শুধু ইউসুফ (আঃ)-এর। তাঁর মায়ের প্রশ্নটি ১২:৯৯ আয়াতের আলোচনায় যেখানে রাখা হয়েছে, এখানেও সেখানেই থাকল। ভাইদের মর্যাদার প্রশ্ন থাকল ১২:১০ আয়াতের আলোচনায় যেমন আছে তেমনই। নিদর্শনগুলো এ দুটির কোনোটির জন্য আটকে থাকে না।"
+          },
+          {
+            "en": "This needs saying plainly. The verse speaks of the brothers in this story. The reports around it speak of some of Quraysh who opposed the Prophet ﷺ, and of some Jews who put a question to him, at that time. None of it licenses anything against any living person, family or community. The surah itself does not leave the brothers in their wrong: in 12:91 they admit it, and in 12:92 Yusuf (AS) tells them there is no blame on them that day and asks Allah to forgive them.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি বলছে এই কাহিনির ভাইদের কথা। এর সঙ্গে আসা বর্ণনাগুলো বলছে সে সময়ের কুরাইশের কিছু লোকের কথা, যারা নবী ﷺ-এর বিরোধিতা করেছিল, আর কিছু ইহুদির কথা, যারা তাঁকে একটি প্রশ্ন করেছিল। এর কিছুই আজকের কোনো মানুষ, পরিবার বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি দেয় না। সূরা নিজেও ভাইদের ভুলের মধ্যে ফেলে রাখে না। ১২:৯১ আয়াতে তাঁরা ভুল স্বীকার করেন। ১২:৯২ আয়াতে ইউসুফ (আঃ) বলেন, আজ তোমাদের উপর কোনো অভিযোগ নেই, আর আল্লাহর কাছে তাঁদের জন্য ক্ষমা চান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before Reading On",
+          "bn": "সামনে পড়ার আগে"
+        },
+        "p": [
+          {
+            "en": "Before going on to 12:8, choose one question from your own life and keep it open until 12:111. None of the commentaries read here cites a hadith collection for this verse, so this closing is a plain prayer, not a narration: O Allah, make us people who ask and learn, not people who pass Your signs and turn away. Clean our hearts of envy. When those close to us hurt us, comfort us through Your Book, and bring what we bear to a good end.",
+            "bn": "১২:৮ আয়াতে যাওয়ার আগে নিজের জীবন থেকে একটি প্রশ্ন বেছে নিন, আর ১২:১১১ পর্যন্ত সেটা মনে খোলা রাখুন। এখানে দেখা কোনো তাফসীর এ আয়াতের জন্য হাদীসের কোনো কিতাবের নাম করেনি। তাই এই শেষ কথাগুলো সাধারণ দোয়া, কোনো বর্ণনা নয়: হে আল্লাহ, আমাদের এমন মানুষ বানান যারা জানতে চায় আর শেখে, এমন নয় যারা আপনার নিদর্শন পার হয়ে মুখ ফিরিয়ে নেয়। আমাদের অন্তর থেকে হিংসা ধুয়ে দিন। কাছের মানুষ কষ্ট দিলে আপনার কিতাব দিয়ে আমাদের সান্ত্বনা দিন, আর যা আমরা সয়ে যাচ্ছি তার শেষটা সুন্দর করুন।"
+          }
+        ]
+      }
+    ]
+  },
   "12:8": {
     "sections": [
       {

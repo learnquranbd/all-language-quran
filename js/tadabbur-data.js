@@ -65727,6 +65727,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Make your faith firm while life is calm, and ask Allah to keep it firm; what other hearts would do under fear is for Him alone to know.",
     "lessonBn": "জীবন শান্ত থাকতেই ঈমান মজবুত করুন, আর তা মজবুত রাখার জন্য আল্লাহর কাছে চান। ভয়ের মুখে অন্যের অন্তর কী করত, তা জানেন শুধু তিনি।"
+  },
+  "12:7": {
+    "reflectionEn": "Before the brothers say a word against Yusuf, the surah stops and tells me how to listen: in Yusuf and his brothers there are signs for those who ask. So I come with my questions. What did envy do to the people who carried it? What did patience look like in the years when nothing seemed to change? How was a grieving father's hope answered? I have heard this story many times, and perhaps that is why I have stopped asking it anything. I know the ending, so I hurry towards it. Today I can begin again with one honest question, taken from my own week. I can read slowly, listen for the answer, and let it reach the way I treat the people closest to me.",
+    "reflectionBn": "ইউসুফ (আঃ)-এর বিরুদ্ধে ভাইয়েরা একটি কথাও বলার আগে সূরা থেমে আমাকে শোনার নিয়মটা বলে দেয়: ইউসুফ ও তাঁর ভাইদের মধ্যে নিদর্শন আছে তাদের জন্য, যারা জানতে চায়। তাই আমি আমার প্রশ্ন নিয়ে আসি। হিংসা যাঁরা বয়ে বেড়িয়েছেন, তাঁদের সঙ্গে হিংসা কী করেছিল? যে বছরগুলোয় কিছুই বদলাচ্ছে না বলে মনে হয়, তখন সবর দেখতে কেমন ছিল? শোকে ডুবে থাকা এক বাবার আশা কীভাবে পূরণ হলো? এ কাহিনি আমি বহুবার শুনেছি। হয়তো সে জন্যই একে আর কিছু জিজ্ঞেস করি না। শেষটা জানি বলে তাড়াহুড়ো করে সেদিকেই ছুটি। আজ আবার শুরু করতে পারি নিজের এই সপ্তাহ থেকে নেওয়া একটি খাঁটি প্রশ্ন দিয়ে। ধীরে পড়তে পারি, উত্তরের জন্য কান পাততে পারি, আর সেই উত্তরকে পৌঁছাতে দিতে পারি কাছের মানুষদের সঙ্গে আমার ব্যবহার পর্যন্ত।",
+    "pointsEn": [
+      "What question am I carrying right now that I could bring to this surah before I read it again?",
+      "Whose blessing has been hard for me to be glad about, and what is that feeling doing to me?",
+      "Do I know this story so well that I have stopped listening to it?",
+      "When someone close to me hurts me, whose example do I reach for first?",
+      "Which sign did I notice this week and walk past without asking what it meant for me?"
+    ],
+    "pointsBn": [
+      "এই মুহূর্তে মনে কোন প্রশ্ন নিয়ে ঘুরছি, যা আবার পড়ার আগে এ সূরার কাছে আনতে পারি?",
+      "কার পাওয়া নিয়ামতে খুশি হতে আমার কষ্ট হয়েছে? সেই অনুভূতি আমার কী করছে?",
+      "কাহিনিটা কি এতই চেনা হয়ে গেছে যে আমি আর মন দিয়ে শুনি না?",
+      "কাছের কেউ কষ্ট দিলে আমি সবার আগে কার আদর্শের দিকে তাকাই?",
+      "এ সপ্তাহে কোন নিদর্শন চোখে পড়েছিল, অথচ আমার জন্য তার মানে কী তা না ভেবেই পাশ কাটিয়ে গেছি?"
+    ],
+    "lessonEn": "Come to the Qur'an's stories with a question, and let the answer change something. Signs help the one who asks; whoever turns away gains nothing from them.",
+    "lessonBn": "কুরআনের কাহিনির কাছে প্রশ্ন নিয়ে আসুন, আর উত্তরটাকে নিজের কিছু একটা বদলাতে দিন। যে জানতে চায়, নিদর্শন তারই কাজে লাগে। যে মুখ ফিরিয়ে নেয়, সে তা থেকে কিছুই পায় না।"
   }
 };
 
