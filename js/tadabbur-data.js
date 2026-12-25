@@ -65527,6 +65527,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let the fear of what you have earned come now, while repentance can still answer it, and keep doing good in hope of the bounty that Allah Himself calls great.",
     "lessonBn": "নিজের কামাইয়ের ভয়টা এখনই আসতে দিন, যখন তওবা দিয়ে তার জবাব দেওয়া যায়। আর আল্লাহ নিজে যে অনুগ্রহকে বড় বলেছেন, তার আশায় নেক আমল করে যান।"
+  },
+  "37:164": {
+    "reflectionEn": "People had given the angels a rank that was never theirs. When the angels speak for themselves, they say something smaller and firmer: there is none of us but has a known place. No one among them is without a post, and no one among them claims anything beyond it. I find that hard to say about myself. I tend to know my place by what I wish it were, or by who is standing ahead of me. They know theirs as something given, a place where Allah is worshipped. So the verse does not ask me how high I stand. It asks whether I am at the post I was given today, and whether I can serve there without reaching for what belongs to Allah alone.",
+    "reflectionBn": "লোকেরা ফেরেশতাদের এমন এক আসনে বসিয়েছিল, যা কখনো তাদের ছিল না। নিজেদের কথা বলতে গিয়ে ফেরেশতারা বলে অনেক ছোট, কিন্তু অনেক দৃঢ় একটা কথা: আমাদের এমন কেউ নেই, যার নির্দিষ্ট একটা স্থান নেই। তাদের কেউ দায়িত্বহীন নয়, আবার দায়িত্বের বাইরে কিছু দাবিও করে না। নিজের বেলায় এ কথা বলা আমার কাছে কঠিন লাগে। আমি নিজের জায়গা চিনি মনের ইচ্ছা দিয়ে, কিংবা কে আমার আগে দাঁড়িয়ে আছে তা দেখে। তারা চেনে আল্লাহর দেওয়া বলে, যেখানে তাঁর ইবাদত হয়। তাই আয়াতটা জানতে চায় না আমি কত উঁচুতে। জানতে চায়, আজ যে জায়গাটা আমাকে দেওয়া হয়েছে, আমি কি সেখানে আছি? আর যা শুধু আল্লাহর, সেদিকে হাত না বাড়িয়ে কি সেখানে কাজ করে যেতে পারি?",
+    "pointsEn": [
+      "What has Allah placed in my hands today, and am I at that post or somewhere else in my mind?",
+      "When I compare my place with someone else's, what am I hoping to find, and what do I lose by looking?",
+      "Have I ever let people say more of me than was true, and kept quiet because it pleased me?",
+      "Is there any created being, however honoured, to whom I give what belongs to Allah alone?",
+      "What moves my worship most just now: fear, hope, love or contentment? Which of them have I left untended?"
+    ],
+    "pointsBn": [
+      "আজ আল্লাহ আমার হাতে কোন কাজ দিয়েছেন? আমি কি সেখানেই আছি, নাকি মন পড়ে আছে অন্য কোথাও?",
+      "অন্যের জায়গার সঙ্গে নিজেরটা মেলাতে গিয়ে আমি আসলে কী খুঁজি? আর তাকিয়ে থাকতে থাকতে কী হারাই?",
+      "লোকে আমার সম্পর্কে সত্যের চেয়ে বাড়িয়ে বলেছে, আর শুনতে ভালো লাগছিল বলে আমি চুপ থেকেছি, এমন কি কখনো হয়েছে?",
+      "যত সম্মানিতই হোক, এমন কোনো সৃষ্টি কি আছে, যাকে আমি শুধু আল্লাহর প্রাপ্য কিছু দিয়ে ফেলি?",
+      "এ সময়ে কোনটা আমাকে ইবাদতে সবচেয়ে বেশি টানে: ভয়, আশা, ভালোবাসা, না সন্তুষ্টি? এর কোনটার যত্ন নেওয়া আমি ছেড়ে দিয়েছি?"
+    ],
+    "lessonEn": "An honoured place is still a servant's place. Be found at the post Allah has given you, do what He asks there, and leave to Him what is His alone.",
+    "lessonBn": "সম্মানের জায়গাও বান্দারই জায়গা। আল্লাহ আপনাকে যেখানে রেখেছেন সেখানে হাজির থাকুন, তিনি যা চান তা করুন, আর যা শুধু তাঁর, তা তাঁরই থাকতে দিন।"
   }
 };
 

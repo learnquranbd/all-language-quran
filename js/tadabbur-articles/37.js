@@ -11175,6 +11175,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "37:164": {
+    "sections": [
+      {
+        "h": {
+          "en": "Six Words in the First Person",
+          "bn": "ছয় শব্দে নিজেদের কথা"
+        },
+        "p": [
+          {
+            "en": "Wa ma minna illa lahu maqamun ma'lum: there is none of us but has a known place. The sentence is built from a denial and an exception, ma and then illa. First it says there is no one among us, and then it lets through only the one who has a place. So nobody in the group is left without one. The speakers do not say how high the place is, or whose place is above whose. They say two things about it: each of them has it, and it is known.",
+            "bn": "ওয়া মা মিন্না ইল্লা লাহূ মাকামুম মা'লূম: আমাদের এমন কেউ নেই, যার জানা একটা স্থান নেই। বাক্যটা দাঁড়িয়ে আছে একটা 'না' আর একটা ব্যতিক্রমের উপর, প্রথমে মা, তারপর ইল্লা। আগে বলা হলো আমাদের মধ্যে কেউ নেই, তারপর ছাড় দেওয়া হলো কেবল তাকে, যার স্থান আছে। ফলে দলের কেউই স্থানহীন থাকল না। সেই স্থান কত উঁচু, কারটা কার উপরে, বক্তারা তা বলে না। তারা বলে দুটি কথা: প্রত্যেকেরই স্থান আছে, আর সেটা জানা।"
+          },
+          {
+            "en": "The change of voice is sudden. In 37:161 to 37:163 the idolaters were being addressed: you, and whatever you worship. Here, with nothing to announce it, someone says us, and the first person runs on through 37:165 and 37:166. The describing word, ma'lum, known, has been heard once before in this surah. In 37:41 the chosen servants of Allah have a known provision, rizqun ma'lum; here the speakers have a known place. Setting the two side by side is this article's own observation, and the reflection on 37:41 takes up the earlier phrase.",
+            "bn": "কণ্ঠ বদলে যায় হঠাৎ। ৩৭:১৬১ থেকে ৩৭:১৬৩ আয়াতে কথা হচ্ছিল মুশরিকদের সঙ্গে: তোমরা, আর তোমরা যাদের ইবাদত করো। এখানে কোনো ঘোষণা ছাড়াই কেউ বলে ওঠে 'আমাদের', আর এই 'আমরা' চলতে থাকে ৩৭:১৬৫ ও ৩৭:১৬৬ আয়াতেও। মা'লূম মানে জানা বা নির্দিষ্ট। শব্দটা এ সূরায় আগে একবার এসেছে। ৩৭:৪১ আয়াতে আল্লাহর বাছাই করা বান্দাদের জন্য আছে রিযকুম মা'লূম, জানা রিযিক। আর এখানে বক্তাদের আছে জানা স্থান। দুটিকে পাশাপাশি রাখা এ লেখার নিজের পর্যবেক্ষণ। আগের কথাটার আলোচনা আছে ৩৭:৪১ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Word Left Out",
+          "bn": "যে শব্দ উহ্য রইল"
+        },
+        "p": [
+          {
+            "en": "Something is unsaid in the Arabic, and al-Qurtubi reports two ways of supplying it. The scholars of Kufa read it as wa ma minna illa man lahu maqamun ma'lum, there is none of us except one who has a known place, so that the dropped word is man, one who. Those of Basra read it as wa ma minna malakun illa lahu maqamun ma'lum, there is no angel among us but has a known place, so that the dropped word is malak, an angel.",
+            "bn": "আরবি বাক্যটায় একটা শব্দ উহ্য আছে। সেটা কী, কুরতুবী তার দুটি উত্তর জানান। কুফার আলেমদের মতে পুরো বাক্যটা এমন: ওয়া মা মিন্না ইল্লা মান লাহূ মাকামুম মা'লূম, আমাদের মধ্যে কেউ নেই, সে ছাড়া যার জানা স্থান আছে। এখানে উহ্য শব্দ মান, অর্থাৎ যে। বসরার আলেমদের মতে বাক্যটা এমন: ওয়া মা মিন্না মালাকুন ইল্লা লাহূ মাকামুম মা'লূম, আমাদের এমন কোনো ফেরেশতা নেই, যার জানা স্থান নেই। এখানে উহ্য শব্দ মালাক, অর্থাৎ ফেরেশতা।"
+          },
+          {
+            "en": "Both ways can be seen at work in the commentaries. At-Tabari restates the verse with man: there is none of us, the company of angels, except one who has a known place in heaven. Al-Baghawi restates it with the noun: there is no angel of us but has a known place in the heavens. Neither of them stops here to argue the grammar, and the sense comes out the same either way. What differs is only the word the listener supplies. In the second wording the angels are named inside the sentence itself.",
+            "bn": "দুটি পথই তাফসীরে চোখে পড়ে। তাবারী আয়াতটা খুলে বলেন মান দিয়ে: আমরা ফেরেশতার দল, আমাদের মধ্যে কেউ নেই, সে ছাড়া যার আসমানে জানা স্থান আছে। বাগাভী বলেন ফেরেশতা শব্দটা বসিয়ে: আমাদের এমন কোনো ফেরেশতা নেই, আসমানে যার জানা স্থান নেই। ব্যাকরণ নিয়ে দুজনের কেউই এখানে তর্কে যান না, আর অর্থও দুদিক থেকে একই দাঁড়ায়। তফাত শুধু এটুকু যে শ্রোতা মনে মনে কোন শব্দটা বসিয়ে নেবেন। দ্বিতীয় পথে ফেরেশতার নাম বাক্যের ভেতরেই চলে আসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Angels, or Jibril for Them",
+          "bn": "ফেরেশতারা, নাকি তাদের হয়ে জিবরীল"
+        },
+        "p": [
+          {
+            "en": "Who is us? At-Tabari calls the verse a report from Allah of what the angels said, and two of the early voices he quotes answer that one question and stop. As-Suddi says: the angels. Ibn Zayd says: these are the angels. The Muyassar begins its paraphrase in the same way, the angels said. Al-Baghawi gives the words to one of them: Jibril (AS) is speaking to the Prophet ﷺ, and by us he means the company of angels. The reflection on 37:166 follows that voice to the end of the speech.",
+            "bn": "এই 'আমরা' কারা? তাবারী বলেন, ফেরেশতারা যা বলেছে, এ আয়াত আল্লাহর পক্ষ থেকে তারই সংবাদ। প্রথম যুগের যাঁদের কথা তিনি আনেন, তাঁদের দুজন শুধু এই প্রশ্নটার উত্তর দিয়েই থেমে যান। সুদ্দী বলেন: ফেরেশতারা। ইবন যায়দ বলেন: এরা ফেরেশতা। মুয়াসসারের ব্যাখ্যাও শুরু হয় একইভাবে, ফেরেশতারা বলল। বাগাভী কথাটা দেন একজনের মুখে: জিবরীল (আঃ) বলছেন নবী ﷺ-কে, আর 'আমরা' বলে বোঝাচ্ছেন ফেরেশতার দলকে। এ কণ্ঠ শেষ পর্যন্ত কী বলে, তা আছে ৩৭:১৬৬ আয়াতের লেখায়।"
+          },
+          {
+            "en": "Al-Qurtubi also relays from Muqatil an account of when these three verses, 37:164 to 37:166, came down, set at the Lote Tree of the Utmost Boundary. He gives no chain for it and no grading. So only its subject is named here; its details are not retold, and nothing is built on them. The verse itself names no occasion and no tree. It gives a group that says us, and a place that each of them has. The tree is treated in the reflection on 53:14.",
+            "bn": "৩৭:১৬৪ থেকে ৩৭:১৬৬, এই তিনটি আয়াত কখন নাযিল হয়েছিল, কুরতুবী মুকাতিলের সূত্রে তার একটা বিবরণও আনেন। তার জায়গা সিদরাতুল মুনতাহা। কুরতুবী এর কোনো সনদ দেন না, কোনো মানও জানান না। তাই এখানে থাকল শুধু বিষয়টার উল্লেখ। খুঁটিনাটি বলা হলো না, তার উপর কিছু দাঁড়ও করানো হলো না। আয়াত নিজে কোনো উপলক্ষের কথা বলে না, কোনো গাছের কথাও নয়। আয়াতে আছে একটা দল, যারা বলে 'আমাদের', আর আছে তাদের প্রত্যেকের একটা স্থান। গাছটির আলোচনা আছে ৫৩:১৪ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If Believers Are Speaking",
+          "bn": "বক্তা যদি মুমিনরা হন"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi also records a very different speaker, under the words it was said and with no name attached. On this view the Messenger ﷺ and the believers are talking to the idolaters. The sense becomes: each one of us and of you has a known place in the Hereafter, and it is the place of the reckoning. Us now takes in both sides of the argument. And the place is no longer a post in the heavens; it is where each person will be brought to account.",
+            "bn": "কুরতুবী একেবারে আলাদা এক বক্তার কথাও লিখেছেন। মতটা তিনি আনেন 'বলা হয়েছে' বলে, কার মত তা জানান না। এ মতে কথা বলছেন রাসূল ﷺ ও মুমিনরা, আর শুনছে মুশরিকরা। অর্থ তখন দাঁড়ায়: আমাদের আর তোমাদের প্রত্যেকের জন্য আখিরাতে জানা একটা স্থান আছে, আর সেটা হিসাবের স্থান। 'আমাদের' কথাটার ভেতর তখন তর্কের দুই পক্ষই ঢুকে পড়ে। আর স্থান বলতে আসমানের কোনো জায়গা বোঝায় না, বোঝায় সেই জায়গা, যেখানে প্রত্যেককে হিসাব দিতে হবে।"
+          },
+          {
+            "en": "This view sits easily after 37:161 to 37:163, which are spoken to the idolaters. Al-Qurtubi still leans the other way. What is more apparent, he says, is that the verse goes back to the speech of the angels, and he closes with: and Allah knows best. At-Tabari, al-Baghawi, Ibn Kathir, as-Sa'di and the Muyassar do not mention the other view in their comments on this verse. It is kept here as what it is, an unnamed opinion that one commentator recorded and did not prefer.",
+            "bn": "৩৭:১৬১ থেকে ৩৭:১৬৩ আয়াতে মুশরিকদেরই বলা হচ্ছিল, তাই এ মত আগের কথার সঙ্গে সহজে মেলে। তবু কুরতুবীর ঝোঁক অন্য দিকে। তিনি বলেন, বেশি স্পষ্ট এটাই যে আয়াতটা ফেরেশতাদের কথার দিকে ফেরে। শেষে বলেন, আল্লাহই ভালো জানেন। তাবারী, বাগাভী, ইবন কাসীর, সা'দী ও মুয়াসসার এ আয়াতের ব্যাখ্যায় অন্য মতটার উল্লেখ করেন না। এখানে তাই সেটা যেমন, তেমনই রাখা হলো: নামহীন একটা মত, যা একজন তাফসীরকার লিখে রেখেছেন, কিন্তু নিজে এগিয়ে রাখেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Somewhere in the Heavens",
+          "bn": "আসমানের কোনো এক জায়গা"
+        },
+        "p": [
+          {
+            "en": "If the angels are speaking, what is the place? The plainest answer is a location. At-Tabari has a known place in heaven, and the Muyassar says the same. Al-Baghawi adds what is done there: it is a place in the heavens in which the angel worships Allah. Ibn Kathir's gloss has two parts. The first says where: a place set apart for him in the heavens and in the stations of worship. The second says how he keeps to it: he does not pass beyond it and does not overstep it.",
+            "bn": "বক্তা ফেরেশতারা হলে স্থানটা কী? সবচেয়ে সোজা উত্তর, একটা জায়গা। তাবারী বলেন, আসমানে জানা একটা স্থান। মুয়াসসারও তা-ই বলে। বাগাভী জুড়ে দেন সেখানে কী হয়: আসমানের সেই স্থানে ফেরেশতা আল্লাহর ইবাদত করে। ইবন কাসীরের ব্যাখ্যায় দুটি অংশ। প্রথম অংশ বলে স্থানটা কোথায়: আসমানে আর ইবাদতের মাকামগুলোতে তার জন্য আলাদা করা একটা জায়গা। দ্বিতীয় অংশ বলে সে কীভাবে সেখানে থাকে: জায়গাটা সে পেরিয়ে যায় না, তার সীমাও ভাঙে না।"
+          },
+          {
+            "en": "Another answer moves from the heavens to the worship itself. Al-Qurtubi glosses the phrase as a known place in worship, and gives this to Ibn Mas'ud (RA) and Ibn Jubayr. The place is then a position in worship more than a spot on a map. The two answers are not far apart, since al-Baghawi and Ibn Kathir name the heavens and worship in one breath. None of them goes on to describe the places or to say which angel stands where, and this article adds nothing to what they say.",
+            "bn": "আরেকটা উত্তর আসমান থেকে চোখ সরিয়ে আনে খোদ ইবাদতের দিকে। কুরতুবী কথাটার অর্থ করেন ইবাদতে জানা একটা স্থান, আর বলেন এটা ইবন মাসউদ (রাঃ) ও ইবন জুবাইরের কথা। তখন স্থান মানে মানচিত্রের কোনো বিন্দু যতটা নয়, তার চেয়ে বেশি ইবাদতের ভেতর একটা অবস্থান। দুই উত্তরের মাঝে দূরত্ব বেশি নয়, কারণ বাগাভী আর ইবন কাসীর আসমান ও ইবাদতের কথা একসঙ্গেই বলেন। তবে স্থানগুলো কেমন, কোন ফেরেশতা কোথায় দাঁড়ায়, তাঁদের কেউ সে বর্ণনায় যান না। এ লেখাও তাঁদের কথার বাইরে কিছু যোগ করছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nearness, Fear, Hope, Contentment",
+          "bn": "নৈকট্য, ভয়, আশা, সন্তুষ্টি"
+        },
+        "p": [
+          {
+            "en": "Some readers took the word maqam inward. As-Suddi, in al-Baghawi, says: a known place in nearness and witnessing, fi al-qurba wa al-mushahada. At-Tabari quotes as-Suddi only on who is speaking, so the two books carry different things under his name. Abu Bakr al-Warraq, also in al-Baghawi, says: a known station on which he worships Allah, such as fear, hope, love and contentment. The place has become the state in which a worshipper worships.",
+            "bn": "কেউ কেউ মাকাম শব্দটাকে নিয়েছেন ভেতরের দিকে। বাগাভীর আনা কথায় সুদ্দী বলেন: নৈকট্য আর মুশাহাদায় জানা একটা স্থান, অর্থাৎ কাছে থাকায় আর প্রত্যক্ষ করায়। তাবারী সুদ্দী থেকে আনেন শুধু বক্তার পরিচয়। তাঁর নামে তাই দুই কিতাবে পাওয়া যায় আলাদা দুটি কথা। বাগাভীর কিতাবেই আবু বকর আল-ওয়াররাক বলেন: জানা একটা মাকাম, যার উপর থেকে সে আল্লাহর ইবাদত করে, যেমন ভয়, আশা, ভালোবাসা ও সন্তুষ্টি। মাকাম এখানে হয়ে গেছে সেই অবস্থা, যা নিয়ে একজন ইবাদত করে।"
+          },
+          {
+            "en": "Al-Qurtubi has something close to this, again under it was said: among us is one who has the station of fear, another the station of hope, another that of sincerity, another that of thankfulness, and other stations besides. The two lists share fear and hope and then part. Al-Warraq names love and contentment; the unnamed view names sincerity and thanks. Both are given as examples, not as a full count. Al-Qurtubi does not say whether these are the stations of angels or of people, and he then calls the angels' speech the more apparent reading.",
+            "bn": "কুরতুবীও এর কাছাকাছি একটা কথা আনেন, আবার সেই 'বলা হয়েছে' দিয়ে: আমাদের কারও আছে ভয়ের মাকাম, কারও আশার, কারও ইখলাসের, কারও শোকরের, এ ছাড়া আরও নানা মাকাম। ভয় আর আশা দুই তালিকাতেই আছে, তারপর তারা আলাদা। ওয়াররাক বলেন ভালোবাসা ও সন্তুষ্টির কথা, নামহীন মতটা বলে ইখলাস ও শোকরের কথা। দুটিই উদাহরণ, পুরো তালিকা নয়। এসব মাকাম ফেরেশতাদের, না মানুষের, কুরতুবী তা খুলে বলেন না। এরপর তিনি জানান, ফেরেশতাদের কথা হিসেবে পড়াটাই বেশি স্পষ্ট।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Post, Not a Share",
+          "bn": "দায়িত্ব আছে, ভাগ নেই"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di's comment is short, and its interest is authority. The verse, he says, shows that the angels are clear of what the idolaters said about them: they are servants of Allah who do not disobey Him for the blink of an eye. There is none of them but has a place and a task that Allah has commanded him to carry out, and he does not go beyond it. Then comes the last phrase, wa laysa lahum min al-amri shay': nothing of the matter is theirs. They are given a post. They are not given a share in the command.",
+            "bn": "সা'দীর ব্যাখ্যা ছোট, আর তাঁর নজর কর্তৃত্বের প্রশ্নে। তিনি বলেন, মুশরিকরা ফেরেশতাদের নিয়ে যা বলত, ফেরেশতারা যে তা থেকে মুক্ত, এ আয়াত সেটাই দেখায়। তারা আল্লাহর বান্দা, চোখের পলকের জন্যও তাঁর নাফরমানি করে না। তাদের প্রত্যেকের আছে একটা স্থান আর একটা কাজ, যার হুকুম আল্লাহ তাকে দিয়েছেন। সে তা ছাড়িয়ে যায় না। শেষে আসে ওয়া লাইসা লাহুম মিনাল আমরি শাই': কোনো কিছুর ফয়সালা তাদের হাতে নেই। দায়িত্ব তাদের দেওয়া হয়েছে, হুকুমের ভাগ দেওয়া হয়নি।"
+          },
+          {
+            "en": "Other commentators set the verse against the same claim. Al-Qurtubi calls it the speech of the angels, said in reverence of Allah and in rejection of the worship of those who worshipped them. Ibn Kathir says Allah is clearing the angels here of the lie told about them, that they were His daughters. The claim itself is told in the reflection on 37:158, and the servants' answer to it at 37:166. What this verse adds is the limit. Whoever stands in a place assigned to him does not do the assigning.",
+            "bn": "অন্য তাফসীরকারেরাও আয়াতটাকে ওই দাবির মুখোমুখি রাখেন। কুরতুবী বলেন, এটা ফেরেশতাদের কথা। আল্লাহর মহিমা প্রকাশ করতে, আর যারা তাদের ইবাদত করত তাদের সেই ইবাদত প্রত্যাখ্যান করতে তারা এ কথা বলেছে। ইবন কাসীর বলেন, ফেরেশতারা আল্লাহর কন্যা, তাদের নামে বলা এই মিথ্যা থেকে আল্লাহ এখানে তাদের মুক্ত ঘোষণা করছেন। দাবিটার কথা আছে ৩৭:১৫৮ আয়াতের লেখায়, আর তার জবাবে বান্দাদের কথা ৩৭:১৬৬ আয়াতের লেখায়। এ আয়াত যোগ করে সীমার কথা। যে অন্যের ঠিক করে দেওয়া স্থানে দাঁড়ায়, স্থান ঠিক করার মালিক সে নয়।"
+          },
+          {
+            "en": "Two things need saying plainly. The claim answered here was made by the idolaters of that time, and the verse describes it and licenses nothing against any living person or community. And the stations named above are no scale for measuring people. The speakers say that each of them has a known place. The verse gives no reader the means to see where another person stands with Allah, and none of the commentaries read here puts it to that use.",
+            "bn": "দুটি কথা সোজাসুজি বলা দরকার। যে দাবির জবাব এখানে দেওয়া হচ্ছে, তা সেকালের মুশরিকদের। আয়াত সেটারই বর্ণনা দেয়, জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি দেয় না। আর উপরে যেসব মাকামের নাম এসেছে, সেগুলো মানুষ মাপার দাঁড়িপাল্লা নয়। বক্তারা বলছে, তাদের প্রত্যেকের জানা একটা স্থান আছে। আল্লাহর কাছে অন্য একজনের স্থান কোথায়, তা দেখার কোনো উপায় আয়াতটা পাঠকের হাতে দেয় না। এখানে পড়া কোনো তাফসীরও আয়াতটাকে সে কাজে লাগায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reports of Crowded Heavens",
+          "bn": "ভরা আসমানের বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "Several reports beside the verse are about how full the heavens are. Al-Qurtubi and al-Baghawi give a saying of Ibn 'Abbas (RA): there is no hand-span of space in the heavens but an angel is on it, praying and glorifying. Al-Baghawi's wording has praying or glorifying. It is a Companion's own saying, and it does not claim to be the Prophet's ﷺ words. A narration from 'A'ishah (RA) and a saying of Ibn Mas'ud (RA) belong to the same subject, and the reflection on 37:166 sets them out.",
+            "bn": "আয়াতটার পাশে কয়েকটা বর্ণনা আছে, যার বিষয় আসমান কতটা ভরা। কুরতুবী ও বাগাভী ইবন আব্বাস (রাঃ)-এর একটা কথা আনেন: আসমানে এক বিঘত জায়গাও নেই, যেখানে কোনো ফেরেশতা নামাজ ও তাসবীহে মশগুল নয়। বাগাভীর শব্দে আছে নামাজে অথবা তাসবীহে। কথাটা সাহাবীর নিজের, এটাকে নবী ﷺ-এর উক্তি বলে দাবি করা হয়নি। একই বিষয়ে আয়েশা (রাঃ)-এর একটা বর্ণনা আর ইবন মাসউদ (রাঃ)-এর একটা কথাও আছে। দুটিই পাওয়া যাবে ৩৭:১৬৬ আয়াতের লেখায়।"
+          },
+          {
+            "en": "Two more are only named here. At-Tirmidhi (2312) carries a narration from Abu Dharr (RA) on the same subject, and al-Qurtubi and al-Baghawi both bring it to this verse. At-Tirmidhi grades it hasan gharib and notes that it is also told as Abu Dharr's own words, so its wording is left to his book. Ibn Kathir relays the other from Ibn 'Asakir, through al-'Ala' ibn Sa'd, without grading it. None of the commentaries read here cites, for this verse, a narration that it calls sound, so this article quotes none.",
+            "bn": "আরও দুটি বর্ণনার এখানে শুধু উল্লেখ থাকল। একই বিষয়ে আবু যর (রাঃ)-এর একটা হাদীস আছে তিরমিযীতে (২৩১২), কুরতুবী ও বাগাভী দুজনেই সেটা এ আয়াতে আনেন। তিরমিযী একে বলেছেন হাসান গরীব, আর জানিয়েছেন যে এটা আবু যরের নিজের কথা হিসেবেও বর্ণিত। তাই এর শব্দগুলো তাঁর কিতাবেই থাকুক। অন্যটা ইবন কাসীর আনেন ইবন আসাকির থেকে, আলা ইবন সা'দের সূত্রে, কোনো মান না জানিয়ে। এখানে পড়া কোনো তাফসীরই এ আয়াতে এমন হাদীস আনে না, যাকে সে সহীহ বলেছে। এ লেখা তাই কোনো হাদীস উদ্ধৃত করছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Found at My Post",
+          "bn": "নিজের জায়গায় হাজির থাকা"
+        },
+        "p": [
+          {
+            "en": "What can a reader who is no angel take from this? Not the place itself, which the verse does not offer. But the way of speaking can be learned. Others had raised these beings to kinship with Allah. When they speak of themselves, they say that they have been given a place, and in the next two verses they say what they do: they stand in rows and they glorify. They do not repeat the title others gave them, and they ask for no new one. Their own account of who they are has room only for the place and the work.",
+            "bn": "যে ফেরেশতা নয়, সে এ আয়াত থেকে কী নেবে? স্থানটা নয়, আয়াত সেটা আমাদের দিচ্ছে না। তবে কথা বলার ধরনটা শেখা যায়। অন্যরা এদের তুলে দিয়েছিল আল্লাহর আত্মীয়ের আসনে। নিজেদের কথা বলতে গিয়ে তারা জানায়, তাদের একটা স্থান দেওয়া হয়েছে। পরের দুই আয়াতে জানায় তারা কী করে: সারি বেঁধে দাঁড়ায় আর তাসবীহ পড়ে। অন্যের দেওয়া উপাধি তারা মুখেও আনে না, নতুন কোনো উপাধিও চায় না। নিজেদের পরিচয়ে তারা জায়গা রাখে শুধু ওই স্থান আর ওই কাজের।"
+          },
+          {
+            "en": "As-Sa'di's two words, a place and a task, make a fair pair of questions for any day. Where has Allah put me: in which home, beside which people, with which prayer now due? And what does He ask of me there? Unrest about rank often comes from a third question, who is standing ahead of me, and the verse never raises it. To be found at one's post, to do what was asked, and to claim nothing that is Allah's alone: that much is open to a servant in any place at all.",
+            "bn": "সা'দীর দুটি শব্দ, স্থান আর কাজ। এ থেকে যেকোনো দিনের জন্য দুটি প্রশ্ন বেরিয়ে আসে। আল্লাহ আমাকে কোথায় রেখেছেন: কোন ঘরে, কোন মানুষদের পাশে, এখন কোন নামাজের ওয়াক্তে? আর সেখানে তিনি আমার কাছে কী চান? মর্যাদা নিয়ে অস্থিরতা অনেক সময় আসে তৃতীয় একটা প্রশ্ন থেকে: কে আমার আগে দাঁড়িয়ে আছে? আয়াত সে প্রশ্ন তোলেই না। নিজের জায়গায় হাজির থাকা, যা করতে বলা হয়েছে তা করা, আর যা শুধু আল্লাহর তা নিজের বলে দাবি না করা: এটুকু যেকোনো জায়গার বান্দাই পারে।"
+          }
+        ]
+      }
+    ]
+  },
   "37:166": {
     "sections": [
       {
