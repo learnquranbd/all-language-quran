@@ -615,6 +615,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "19:7": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Step Left Unsaid",
+          "bn": "যে ধাপ মুখে বলা হয়নি"
+        },
+        "p": [
+          {
+            "en": "Ya Zakariyya, inna nubashshiruka bi-ghulam: O Zakariyya, We give you good tidings of a boy. A moment ago the servant was the one speaking, and his last words asked his Lord to make the child pleasing (19:6). Now the voice has changed, unannounced. The commentators supply the missing step. At-Tabari writes: so his Lord answered him and said to him. Al-Baghawi calls it brevity and fills it the same way: so Allah answered his prayer and said. Al-Qurtubi and Ibn Kathir also note that something here is left out.",
+            "bn": "ইয়া যাকারিয়্যা, ইন্না নুবাশশিরুকা বিগুলাম: হে যাকারিয়া, আমি তোমাকে এক ছেলের সুসংবাদ দিচ্ছি। একটু আগেও কথা বলছিলেন বান্দা। তাঁর শেষ আরজি ছিল, রব যেন সন্তানটিকে সন্তোষভাজন করেন (১৯:৬)। এখন কণ্ঠ বদলে গেছে, অথচ বদলের কথা কেউ বলে দেয়নি। মাঝের ধাপটা তাফসীরকারেরা জুড়ে দেন। তাবারী লেখেন: তখন তাঁর রব সাড়া দিলেন এবং তাঁকে বললেন। বাগাভী একে বলেন সংক্ষেপ, আর ফাঁকটা ভরেন একইভাবে: আল্লাহ তাঁর দোয়া কবুল করলেন এবং বললেন। কুরতুবী আর ইবন কাসীরও জানান, এখানে কিছু কথা উহ্য আছে।"
+          },
+          {
+            "en": "What they supply, the Qur'an says outright in another telling: fa-stajabna lahu, so We answered him (21:90). That link is this reflection's own; the commentators do not cite the verse here. In Maryam the step is simply passed over, and the reader goes from the asking to the answer with no line between them. That is how the passage is arranged; it does not tell us how long he waited, and the commentaries read here give no figure. Al-Muyassar lets the news itself carry the point: We give you the good tidings of the answering of your prayer. The prayer has its own reflections, at 19:4 and 19:5.",
+            "bn": "তাঁরা যা জুড়ে দেন, কুরআন অন্য এক বর্ণনায় তা সরাসরিই বলেছে: ফাসতাজাবনা লাহু, তখন আমি তার ডাকে সাড়া দিলাম (২১:৯০)। এই মিলটি এ আলোচনার নিজের, তাফসীরকারেরা এখানে আয়াতটি আনেননি। সূরা মারইয়ামে কথাটা উহ্যই থেকে গেছে। পাঠক চাওয়া থেকে সোজা জবাবে গিয়ে পৌঁছান, মাঝে একটি বাক্যও নেই। এ হলো বর্ণনার বিন্যাস। তিনি কতদিন অপেক্ষা করেছিলেন, তা এখান থেকে জানা যায় না, আর এখানে পড়া তাফসীরগুলোও এ আয়াতে কোনো সময়ের কথা বলেনি। মুয়াসসার খবরটার ভেতরেই কথাটা রেখে দেয়: আমি তোমাকে তোমার দোয়া কবুলের সুসংবাদ দিচ্ছি। দোয়াটির আলোচনা আছে ১৯:৪ আর ১৯:৫ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "His Message, Their Voices",
+          "bn": "বার্তা তাঁর, বাহক ফেরেশতা"
+        },
+        "p": [
+          {
+            "en": "Who is speaking to him? The verb is 'We give you good tidings', and at-Tabari, al-Qurtubi and al-Baghawi each supply Allah as the speaker. Ibn Kathir words the missing step without naming a speaker, 'so it was said to him', and sets beside it 3:39, where the angels call to Zakariyya (AS) as he stands praying in the sanctuary. As-Sa'di joins them in a short phrase: Allah gave him the good tidings at the hands of the angels. The scene in the sanctuary is told under 3:39 and is not repeated here.",
+            "bn": "তাঁর সঙ্গে কথা বলছেন কে? ক্রিয়াটি হলো 'আমি তোমাকে সুসংবাদ দিচ্ছি'। তাবারী, কুরতুবী ও বাগাভী তিনজনই বক্তা হিসেবে আল্লাহর কথা বলেন। ইবন কাসীর উহ্য ধাপটি লেখেন বক্তার নাম না নিয়ে, 'তখন তাঁকে বলা হলো'। পাশে রাখেন ৩:৩৯ আয়াত, যেখানে যাকারিয়া (আঃ) মিহরাবে দাঁড়িয়ে সালাত পড়ছেন আর ফেরেশতারা তাঁকে ডাকছেন। সা'দী অল্প কথায় দুটোকে মিলিয়ে দেন: আল্লাহ তাঁকে সুসংবাদ দিয়েছেন ফেরেশতাদের হাতে। মিহরাবের সেই দৃশ্য ৩:৩৯ আয়াতের আলোচনায় আছে, এখানে আর বলা হলো না।"
+          },
+          {
+            "en": "The wording also ties the answer to the request, though it is this reflection that draws the link, not the commentators. He had said fa-hab li, so grant me (19:5). At-Tabari explains the tidings as bi-hibatina laka ghulaman, of Our granting you a boy, and al-Muyassar writes qad wahabna laka ghulaman, We have granted you a boy. Hab, hiba and wahabna share one root, and the Qur'an uses it again when it retells the moment: wa-wahabna lahu Yahya, and We granted him Yahya (21:90). He asked for something to be granted, and what came is described in his own word.",
+            "bn": "শব্দের মিলেও জবাবটা আরজির সঙ্গে বাঁধা, তবে এই যোগসূত্র টানছে এ আলোচনা, তাফসীরকারেরা নন। তিনি বলেছিলেন ফাহাব লী, আমাকে দান করো (১৯:৫)। তাবারী সুসংবাদটির ব্যাখ্যা করেন বিহিবাতিনা লাকা গুলামান বলে, অর্থাৎ তোমাকে আমার এক ছেলে দান করার সুসংবাদ। মুয়াসসার লেখে কাদ ওয়াহাবনা লাকা গুলামান, আমি তোমাকে এক ছেলে দান করেছি। হাব, হিবা আর ওয়াহাবনা একই ধাতুর শব্দ। মুহূর্তটির কথা আবার বলতে গিয়ে কুরআনও এই শব্দই আনে: ওয়া ওয়াহাবনা লাহু ইয়াহইয়া, আর আমি তাকে দান করলাম ইয়াহইয়া (২১:৯০)। যে শব্দে তিনি চেয়েছিলেন, পাওয়ার কথাও এল সেই শব্দেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Things in One Sentence",
+          "bn": "এক বাক্যে তিন প্রাপ্তি"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi counts what these tidings contain and finds three things. The first is the answering of his prayer, which he calls an honour, karama. The second is that he is given the child, which he calls strength, quwwa. The third is the naming, by which the child is singled out. The sentence is short, and someone in a hurry might hear only the middle item, a son. Al-Qurtubi slows down and finds that being heard was a gift by itself, before any child was mentioned.",
+            "bn": "এই সুসংবাদের ভেতরে কী কী আছে, কুরতুবী তা গুনে দেখেন, আর পান তিনটি জিনিস। প্রথমটি তাঁর দোয়া কবুল হওয়া, কুরতুবী একে বলেন কারামাহ, সম্মান। দ্বিতীয়টি সন্তান পাওয়া, একে তিনি বলেন কুওয়াহ, শক্তি। তৃতীয়টি নামকরণ, যা দিয়ে সন্তানটিকে আলাদা করে তোলা হয়েছে। বাক্যটি ছোট। তাড়াহুড়ো করে শুনলে কানে আসবে শুধু মাঝের কথাটা: একটি ছেলে। কুরতুবী থেমে দেখেন, সন্তানের কথা ওঠার আগেই, তাঁর ডাক যে শোনা হয়েছে, সেটাই আলাদা এক দান।"
+          },
+          {
+            "en": "On the third he adds a line further down: it was a favour from Allah that He did not leave the naming to the parents. As-Sa'di says the same thing simply: Allah named him Yahya for him. Al-Baghawi glosses ghulam as a male child. So the father learns in one breath that there will be a son and what the son will be called, and the name reaches him before there is any child to carry it. How such a birth could come about is his question in the next verse, 19:8, and is studied there.",
+            "bn": "তৃতীয়টি নিয়ে তিনি একটু পরে আরেকটি কথা যোগ করেন: আল্লাহর অনুগ্রহ যে তিনি নাম রাখার ভার মা-বাবার উপর ছেড়ে দেননি। সা'দী একই কথা বলেন সহজ করে: আল্লাহ তাঁর হয়ে ছেলেটির নাম রেখে দিলেন ইয়াহইয়া। বাগাভী গুলাম শব্দের অর্থ করেন পুত্রসন্তান। তাহলে পিতা একসঙ্গেই জানলেন, ছেলে হবে, আর তার নাম কী হবে। নাম বহন করার মানুষটি তখনো আসেনি, নাম পৌঁছে গেছে আগেই। এমন জন্ম কীভাবে সম্ভব, সে প্রশ্ন তিনি করেন পরের আয়াতে, ১৯:৮-এ। আলোচনাও সেখানেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Name Built on Living",
+          "bn": "জীবন দিয়ে গড়া নাম"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di finds that the name fitted its bearer, because Yahya can be heard as a verb, he lives. He lives a life of the body, and by it the favour is made complete. And he lives a life beyond the body, which as-Sa'di calls the life of the heart and the spirit, through revelation, knowledge and religion. Qatada, in at-Tabari, puts all the weight on that second life: a servant whom Allah brought to life for faith. His saying is also carried at 3:39, beside a report from Ibn 'Abbas (RA) about the mother.",
+            "bn": "সা'দীর চোখে নামটি নামের মানুষটির সঙ্গে মিলে গেছে। কারণ ইয়াহইয়া শব্দটিকে ক্রিয়া হিসেবেও শোনা যায়: সে বাঁচে। তিনি বাঁচেন দেহের জীবন নিয়ে, আর তাতে অনুগ্রহ পূর্ণ হয়। আবার বাঁচেন দেহ ছাড়িয়ে আরেক জীবন নিয়ে। সা'দী তাকে বলেন হৃদয় ও রূহের জীবন, যা আসে ওহী, ইলম আর দ্বীন থেকে। তাবারীর বর্ণনায় কাতাদা পুরো জোর দেন এই দ্বিতীয় জীবনের উপর: এমন এক বান্দা, যাঁকে আল্লাহ ঈমানের জন্য জীবিত করেছেন। তাঁর কথাটি ৩:৩৯ আয়াতের আলোচনাতেও আছে, মাকে নিয়ে ইবন আব্বাস (রাঃ)-এর এক বর্ণনার পাশে।"
+          },
+          {
+            "en": "Al-Qurtubi relays a third explanation, from Muqatil: he was named Yahya because he came to life between an aged father and an aged mother. It is open to question, he adds, given what came earlier, that the wife had been barren and did not bear; and he closes with 'and Allah knows best'. A further echo is this reflection's own observation: the surah keeps the sound of the name to the end of his story. Its last line on him gives peace on the day he was born, the day he dies, and the day he is raised alive, hayyan (19:15).",
+            "bn": "কুরতুবী তৃতীয় এক ব্যাখ্যা আনেন মুকাতিলের কাছ থেকে: তাঁর নাম ইয়াহইয়া, কারণ বৃদ্ধ পিতা আর বৃদ্ধা মায়ের মাঝে তিনি জীবন পেয়েছেন। সঙ্গে বলেন, এতে প্রশ্ন আছে, কারণ আগেই এসেছে যে স্ত্রী ছিলেন বন্ধ্যা, তাঁর সন্তান হতো না। শেষে লেখেন, আল্লাহই ভালো জানেন। আরেকটি প্রতিধ্বনি এ আলোচনার নিজের পর্যবেক্ষণ: নামটির সুর সূরায় তাঁর কাহিনির শেষ পর্যন্ত বাজে। তাঁকে নিয়ে শেষ কথাটি শান্তির: যেদিন তিনি জন্মেছেন, যেদিন তাঁর মৃত্যু হবে, আর যেদিন তাঁকে জীবিত করে তোলা হবে, হাইয়্যান (১৯:১৫)।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "First to Be Called Yahya",
+          "bn": "ইয়াহইয়া নামে প্রথম যিনি"
+        },
+        "p": [
+          {
+            "en": "Lam naj'al lahu min qablu samiyya: We have not made for him, before, any samiyy. The clause turns on its last word, and Ma'arif al-Qur'an gives the two meanings it can bear: a person who has the same name, or someone similar. Taken the first way, no one before him was called Yahya. At-Tabari reports this from Qatada, Ibn Jurayj, Ibn Zayd and as-Suddi; al-Qurtubi lists Ibn 'Abbas (RA) for it too, and al-Baghawi adds al-Kalbi. Al-Muyassar gives no other sense. The same word is asked about Allah in 19:65, and is studied there.",
+            "bn": "লাম নাজআল লাহু মিন কাবলু সামিয়্যা: এর আগে আমি তার কোনো সামিয়্য বানাইনি। পুরো কথাটা ঘোরে শেষ শব্দটিকে ঘিরে। মাআরিফুল কুরআন শব্দটির দুটি অর্থ দেয়: একই নামের মানুষ, অথবা সদৃশ কেউ। প্রথম অর্থ ধরলে দাঁড়ায়, তাঁর আগে কারও নাম ইয়াহইয়া ছিল না। তাবারী এ মত বর্ণনা করেন কাতাদা, ইবন জুরাইজ, ইবন যায়দ ও সুদ্দী থেকে। কুরতুবী এ তালিকায় ইবন আব্বাস (রাঃ)-কেও রাখেন, আর বাগাভী যোগ করেন কালবীর নাম। মুয়াসসার অন্য কোনো অর্থ দেয় না। একই শব্দে ১৯:৬৫ আয়াতে প্রশ্ন এসেছে আল্লাহকে নিয়ে, তার আলোচনা সেখানে।"
+          },
+          {
+            "en": "At-Tabari weighs the views and calls this reading closest to the meaning. His reason lies in the word: he takes samiyy as a form that stands for whoever is named, so the sentence says that before the boy being granted, nobody had been given his name. As-Sa'di also puts this sense first. Ma'arif al-Qur'an adds that even the plain sense hints at something more, since a name never carried before suggests that its bearer was given certain special qualities of his own.",
+            "bn": "মতগুলো বিচার করে তাবারী এটিকেই অর্থের সবচেয়ে কাছের বলেন। তাঁর যুক্তি শব্দটির গড়নে। সামিয়্যকে তিনি ধরেন এমন এক রূপ, যা বোঝায় যার নাম রাখা হয়েছে তাকে। তাই বাক্যের অর্থ: যে ছেলেটিকে দান করা হচ্ছে, তার আগে তার নামে কারও নাম রাখা হয়নি। সা'দীও এ অর্থটি আগে আনেন। মাআরিফুল কুরআন যোগ করে, এই সাদামাটা অর্থেও বাড়তি কিছুর ইশারা আছে। যে নাম আগে কেউ বহন করেনি, তা থেকে মনে হয়, নামের মানুষটি নিজস্ব কিছু বিশেষ গুণ পেয়েছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Without a Likeness Before Him",
+          "bn": "যাঁর আগে তুলনা মেলেনি"
+        },
+        "p": [
+          {
+            "en": "The second meaning is Mujahid's: a shabih, one who resembles him, or a mithl, a like. Al-Baghawi reports the same from Sa'id ibn Jubayr and 'Ata', and explains it by 19:65. Ibn Kathir says Mujahid drew it from the sense of that verse. Al-Qurtubi suggests that the word would then come, as it were, from sumuww, height. As-Sa'di allows this as a possibility after the first: in that case the clause is itself good news, of the boy's completeness and the praiseworthy qualities he would have.",
+            "bn": "দ্বিতীয় অর্থটি মুজাহিদের: শাবীহ, সদৃশ কেউ, কিংবা মিসল, সমতুল্য কেউ। বাগাভী একই মত আনেন সাঈদ ইবন জুবাইর ও আতা থেকে, আর তা বোঝান ১৯:৬৫ আয়াত দিয়ে। ইবন কাসীর বলেন, মুজাহিদ অর্থটি নিয়েছেন ওই আয়াতের মর্ম থেকেই। কুরতুবীর ইঙ্গিত, তখন শব্দটি যেন এসেছে সুমুও অর্থাৎ উচ্চতা থেকে। সা'দী প্রথম অর্থের পরে এটিকেও সম্ভব বলে মানেন। সে ক্ষেত্রে এ কথাটুকু নিজেই এক সুসংবাদ: ছেলেটি হবে পরিপূর্ণ, থাকবে প্রশংসনীয় সব গুণ।"
+          },
+          {
+            "en": "In what was he without a like? Al-Baghawi answers that he did not disobey, and never so much as intended a disobedience. He then relays another answer, under the words 'it was said': it concerns women, because he was sayyid and hasur, a master and a man of restraint. Those titles belong to 3:39 and are explained there. Ma'arif al-Qur'an points to hasur as well, for his self-denial and his turning away from worldly comforts. Each of these answers is praise of Yahya (AS), and none of them is a criticism of any other prophet.",
+            "bn": "কোন দিক থেকে তাঁর তুলনা ছিল না? বাগাভীর জবাব: তিনি অবাধ্যতা করেননি, কখনো অবাধ্যতার ইচ্ছাও করেননি। এরপর 'বলা হয়েছে' বলে তিনি আরেকটি জবাব আনেন: কথাটা নারীদের প্রসঙ্গে, কারণ তিনি ছিলেন সাইয়্যিদ ও হাসূর, অর্থাৎ নেতা, আর নিজেকে সংযত রাখা মানুষ। এ উপাধিগুলো ৩:৩৯ আয়াতের, ব্যাখ্যাও সেখানে। মাআরিফুল কুরআনও হাসূর শব্দটির দিকে ইশারা করে, তাঁর আত্মসংযম আর দুনিয়ার আরাম-আয়েশ থেকে দূরে থাকার কথা বলতে। প্রতিটি জবাবই ইয়াহইয়া (আঃ)-এর প্রশংসা। এর কোনোটিই অন্য কোনো নবীর সমালোচনা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "After the Long Childless Years",
+          "bn": "নিঃসন্তান দীর্ঘ বছরের পরে"
+        },
+        "p": [
+          {
+            "en": "A third reading comes from Ibn 'Abbas (RA) through 'Ali ibn Abi Talha: barren women never bore a child like him. At-Tabari places it first, and Ibn Kathir and al-Baghawi carry it. Al-Qurtubi has it as well, though he has just listed Ibn 'Abbas among those who say no one had the name, so the same Companion is reported on two sides. As this reflection reads the words, the comparison is a narrower one. It sets Yahya (AS) beside the children of women who had been unable to bear, and not beside everyone who came before him.",
+            "bn": "তৃতীয় এক ব্যাখ্যা এসেছে আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) থেকে: বন্ধ্যা নারীরা কখনো তাঁর মতো সন্তান জন্ম দেননি। তাবারী এটিকে রাখেন সবার আগে, ইবন কাসীর ও বাগাভীও এটি আনেন। কুরতুবীর তাফসীরেও এটি আছে। অথচ একটু আগেই তিনি ইবন আব্বাসকে রেখেছেন তাঁদের দলে, যাঁরা বলেন এ নাম আগে কারও ছিল না। অর্থাৎ একই সাহাবী থেকে দুই দিকেই বর্ণনা আছে। এ আলোচনার পাঠে, কথার গড়ন অনুযায়ী তুলনার পরিধি ছোট। এখানে ইয়াহইয়া (আঃ)-কে রাখা হচ্ছে সেই নারীদের সন্তানদের পাশে, যাঁদের সন্তান হতো না, আগের সব মানুষের পাশে নয়।"
+          },
+          {
+            "en": "Ibn Kathir draws evidence from it: Zakariyya (AS) had never had a child, and his wife had been barren from the beginning of her life. He sets them beside Ibrahim and Sarah (AS), who wondered at the tidings of Ishaq (AS) because of their great age, he says, and not because of barrenness, for Ibrahim already had Isma'il (AS), born thirteen years earlier. He quotes 15:54 and 11:72 for their words. Both homes were given their news late in life, but on his account this father had never yet had a child.",
+            "bn": "ইবন কাসীর এখান থেকে একটি প্রমাণ বের করেন: যাকারিয়া (আঃ)-এর আগে কখনো সন্তান হয়নি, আর তাঁর স্ত্রী ছিলেন জীবনের শুরু থেকেই বন্ধ্যা। পাশে রাখেন ইবরাহীম ও সারা (আঃ)-কে। তাঁর মতে, ইসহাক (আঃ)-এর সুসংবাদে তাঁরা অবাক হয়েছিলেন বয়সের কারণে, বন্ধ্যাত্বের কারণে নয়। কারণ তেরো বছর আগেই ইবরাহীমের ঘরে ইসমাঈল (আঃ) জন্মেছিলেন। তাঁদের কথাগুলো তিনি উদ্ধৃত করেন ১৫:৫৪ ও ১১:৭২ থেকে। সুসংবাদ দুই ঘরেই এসেছে শেষ বয়সে। তবে ইবন কাসীরের বর্ণনায়, এই পিতার এর আগে কখনো সন্তান হয়নি।"
+          },
+          {
+            "en": "One thing should be said plainly, and gently. That his wife had not borne a child is mentioned by the commentators as a fact of the story, never as a fault in her, and 19:7 itself does not mention it at all. The verse tells of a gift to one family. It blames no woman and no man who has no child, and it gives nobody licence to take a couple's childlessness as a sign of Allah's displeasure, or to speak to them as if it were. The man who reached old age without a child in this story is a prophet, and his Lord calls him by his name.",
+            "bn": "একটা কথা সোজাসুজি, আর কোমলভাবে, বলা দরকার। স্ত্রীর যে সন্তান হয়নি, তাফসীরকারেরা তা বলেন কাহিনির এক বাস্তবতা হিসেবে, কখনোই তাঁর দোষ হিসেবে নয়। আর ১৯:৭ আয়াত নিজে তো কথাটা তোলেইনি। আয়াতটি জানায় এক পরিবারের পাওয়া একটি দানের কথা। যে নারী বা পুরুষের সন্তান নেই, আয়াত তাঁদের কাউকে দোষ দেয় না। কোনো দম্পতির সন্তান না থাকাকে আল্লাহর অসন্তুষ্টির চিহ্ন ধরে নেওয়ার, কিংবা তাঁদের সঙ্গে সেভাবে কথা বলার অনুমতিও কাউকে দেয় না। এ কাহিনিতে যিনি সন্তান ছাড়াই বার্ধক্যে পৌঁছেছেন, তিনি একজন নবী, আর তাঁর রব তাঁকে ডাকছেন নাম ধরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Honour Without a Ranking",
+          "bn": "মর্যাদা আছে, প্রতিযোগিতা নেই"
+        },
+        "p": [
+          {
+            "en": "If no one before him was his like, what of the prophets who came earlier? The commentators who pass on this reading also set its limit. Al-Qurtubi finds it remote, since Yahya is not placed above Ibrahim and Musa (AS), unless something particular is meant, such as his nobility and restraint. As-Sa'di says that the general wording must then leave out Ibrahim, Musa, Nuh (AS) and those like them. Al-Baghawi relays the view that not every virtue is meant, only some. Ma'arif al-Qur'an, from Mazhari, agrees: having qualities peculiar to him does not make him superior to all before him.",
+            "bn": "তাঁর আগে যদি তাঁর মতো কেউ না থাকেন, তবে আগের নবীদের কথা কী? যাঁরা এ অর্থ বর্ণনা করেন, সীমাটাও তাঁরাই টেনে দেন। কুরতুবীর কাছে অর্থটি দূরের, কারণ ইয়াহইয়াকে ইবরাহীম ও মূসা (আঃ)-এর উপরে রাখা হয় না। তবে বিশেষ কোনো গুণ বোঝালে আলাদা কথা, যেমন তাঁর নেতৃত্ব ও সংযম। সা'দী বলেন, কথাটা তখন সাধারণ অর্থে নেওয়া যাবে না, ইবরাহীম, মূসা, নূহ (আঃ) ও তাঁদের মতো নবীদের এর বাইরে রাখতে হবে। বাগাভী এ মত আনেন যে সব গুণ নয়, কিছু গুণ বোঝানো হয়েছে। মাযহারীর সূত্রে মাআরিফুল কুরআনও একমত: নিজস্ব কিছু গুণ থাকা মানেই আগের সবার চেয়ে শ্রেষ্ঠ হওয়া নয়।"
+          },
+          {
+            "en": "That care is worth learning from: a gift peculiar to one servant can be honoured in full without being used to measure another, and this reflection draws no ranking of its own. Three readings, then, stand side by side: the name was new, or the boy had no like, or no mother so long without a child had borne one like him. At-Tabari has his preference, and each of the three honours the child.",
+            "bn": "এই সতর্কতা থেকে শেখার আছে। একজন বান্দার নিজস্ব দানকে পুরো মর্যাদা দেওয়া যায়, তা দিয়ে আরেকজনকে না মেপেও। এ আলোচনাও নিজে থেকে কোনো ক্রম সাজায় না। তাহলে তিনটি ব্যাখ্যা পাশাপাশি থাকল: নামটি নতুন, অথবা ছেলেটির তুলনা ছিল না, অথবা এত দীর্ঘদিন নিঃসন্তান কোনো মায়ের কোলে তাঁর মতো কেউ আসেনি। তাবারীর নিজের পছন্দ আছে, আর তিনটির প্রতিটিই ছেলেটির জন্য সম্মানের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "More Than He Had Asked",
+          "bn": "চাওয়ার চেয়েও বেশি পাওয়া"
+        },
+        "p": [
+          {
+            "en": "The commentaries read here attach no hadith of the Prophet ﷺ to this verse; what they carry are the sayings of early authorities. Al-Qurtubi does take one practical point from it, that good names deserve to be preferred. Set beside as-Sa'di's two lives, and this step is the reflection's own, a good name can hold a wish for the life of the body and, with it, for the life of the heart. Parents choosing a name can ask Allah for both.",
+            "bn": "এখানে পড়া তাফসীরগুলো এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস যুক্ত করেনি। সেগুলোতে আছে প্রথম যুগের আলিমদের কথা। কুরতুবী অবশ্য একটি কাজের কথা তুলে আনেন: সুন্দর নাম অগ্রাধিকার পাওয়ার যোগ্য। এর পাশে সা'দীর দুই জীবনের কথা রাখলে, আর এ ধাপটি এ আলোচনার নিজের, সুন্দর নামে থাকতে পারে দেহের জীবনের কামনা, সঙ্গে হৃদয়ের জীবনেরও। সন্তানের নাম রাখার সময় মা-বাবা আল্লাহর কাছে দুটোই চাইতে পারেন।"
+          },
+          {
+            "en": "For those still waiting, the verse makes no promise that every request will be met in this form. It records what Allah gave to one servant, who asked for an heir and was given a son, a name, and honour for that son before he was born. So ask plainly, as he did, and leave the shape of the answer to the One who gives it. And when some good does arrive, read it the way al-Qurtubi read this sentence, slowly, counting what is inside, beginning with the fact of having been heard.",
+            "bn": "যাঁরা এখনো অপেক্ষায় আছেন, আয়াত তাঁদের এমন কথা দেয় না যে সব চাওয়া এভাবেই পূরণ হবে। এখানে আছে এক বান্দার কথা, যিনি চেয়েছিলেন আর আল্লাহ তাঁকে দিয়েছিলেন। তিনি চেয়েছিলেন একজন উত্তরাধিকারী। পেলেন এক ছেলে, তার নাম, আর জন্মের আগেই তার সম্মান। তাই তাঁর মতো সোজাসুজি চান, আর জবাব কেমন হবে তা ছেড়ে দিন যিনি দেন তাঁর হাতে। কোনো কল্যাণ এসে পৌঁছালে কুরতুবী যেভাবে বাক্যটি পড়েছেন, সেভাবে পড়ুন। ধীরে ধীরে গুনে দেখুন ভেতরে কী কী আছে। গোনা শুরু করুন এখান থেকে যে আপনার ডাক শোনা হয়েছে।"
+          }
+        ]
+      }
+    ]
+  },
   "19:8": {
     "sections": [
       {

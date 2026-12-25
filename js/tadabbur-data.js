@@ -63553,6 +63553,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "What the earth hides is lost only to us, never to Allah; so stop arguing with the return and get ready for the meeting with your Lord.",
     "lessonBn": "মাটি যা লুকিয়ে ফেলে তা শুধু আমাদের কাছেই হারায়, আল্লাহর কাছে কখনো নয়। তাই ফিরে যাওয়া নিয়ে তর্ক ছেড়ে রবের সঙ্গে সাক্ষাতের প্রস্তুতি নিন।"
+  },
+  "19:7": {
+    "reflectionEn": "An old man has called on his Lord in private, and the next line is already the answer. He hears his own name first. Then he hears that the child will be a boy, and that the boy has a name, chosen by his Lord, a name tied to life, for a child set apart from those before him. He had asked for an heir; he was given more than he had put into words. The verse does not say that every prayer is answered in this way, and it blames no one who is still waiting. It shows that the One who is asked knows the asker by name. When good news reaches me, do I stop long enough to count everything inside it?",
+    "reflectionBn": "এক বৃদ্ধ নিরিবিলিতে তাঁর রবকে ডেকেছেন, আর ঠিক পরের কথাটাই জবাব। প্রথমে শোনা গেল তাঁর নিজের নাম। তারপর তিনি জানলেন, সন্তানটি হবে ছেলে, আর তার নামও ঠিক হয়ে আছে। নামটি বেছে দিয়েছেন তাঁর রব নিজে, জীবনের সঙ্গে জড়ানো এক নাম, এমন এক ছেলের জন্য যে আগের সবার থেকে আলাদা। তিনি চেয়েছিলেন একজন উত্তরাধিকারী, পেলেন মুখে যা বলেছিলেন তার চেয়েও বেশি। সব দোয়ার জবাব এভাবেই আসবে, আয়াত সে কথা বলে না। যে এখনো অপেক্ষায় আছে, তাকেও দোষ দেয় না। শুধু দেখিয়ে দেয়, যাঁর কাছে চাওয়া হয়, তিনি প্রার্থীকে নাম ধরে চেনেন। আমার কাছে যখন সুসংবাদ আসে, তার ভেতরে কী কী আছে তা গুনে দেখার মতো সময় কি আমি থামি?",
+    "pointsEn": [
+      "Which prayer of mine was answered so quietly that I never marked the moment it changed from asking to having?",
+      "When Allah gave me something I had asked for, what came with it that I had not thought to ask for?",
+      "What does my own name mean, and is there a part of that meaning I could still grow into?",
+      "Do I praise one person's gift without using it to make someone else look small?",
+      "Is there anyone near me still waiting for a child, or for some other gift, whom my words have made to feel at fault?"
+    ],
+    "pointsBn": [
+      "আমার কোন দোয়া এত নীরবে কবুল হয়েছে যে চাওয়া কখন পাওয়া হয়ে গেল, খেয়ালই করিনি?",
+      "যা চেয়েছিলাম আল্লাহ যখন তা দিলেন, সঙ্গে এমন কী এল যা চাওয়ার কথা আমার মাথায়ও আসেনি?",
+      "আমার নিজের নামের অর্থ কী? সেই অর্থের কোন দিকটা এখনো আমার জীবনে ফুটে ওঠা বাকি?",
+      "একজনের গুণের প্রশংসা করতে গিয়ে আমি কি আরেকজনকে ছোট করে ফেলি?",
+      "আমার কাছের কেউ কি এখনো সন্তানের জন্য, বা অন্য কোনো নেয়ামতের জন্য অপেক্ষা করছে, আর আমার কথায় নিজেকে দোষী ভেবেছে?"
+    ],
+    "lessonEn": "Ask your Lord plainly and leave the shape of the answer to Him; when it comes, count every gift inside it, and never turn one servant's gift into another's blame.",
+    "lessonBn": "রবের কাছে সোজাসুজি চান, জবাব কেমন হবে তা তাঁর হাতে ছেড়ে দিন। জবাব এলে তার ভেতরের প্রতিটি দান গুনে দেখুন, আর একজনের পাওয়াকে কখনো আরেকজনের দোষ বানাবেন না।"
   }
 };
 
