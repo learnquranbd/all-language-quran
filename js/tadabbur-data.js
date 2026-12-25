@@ -66267,6 +66267,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Look for the real reason behind your excuse before you offer it, and when you ask for forgiveness, let the heart ask along with the tongue; Allah already knows both.",
     "lessonBn": "অজুহাত দেওয়ার আগে তার পেছনের আসল কারণটা খুঁজে দেখুন। আর মাগফিরাত চাওয়ার সময় মুখের সঙ্গে মনও যেন চায়, কারণ আল্লাহ দুটোর খবরই রাখেন।"
+  },
+  "54:15": {
+    "reflectionEn": "The water is gone, and something has been left behind. The verse does not stop to say what: the event itself, the story told of it, the ship, or every ship since. It says only that it was left as a sign, then asks whether anyone will remember. I pass signs every day. Some I photograph, some I explain, and most I forget by evening. Remembering here is more than knowing that a flood once came. It is letting what happened to others reach me, so that I grow careful about my own road and turn back where I have strayed. The question does not ask how many people know the story. It asks whether there is anyone who takes it to heart. Could that be me, today?",
+    "reflectionBn": "পানি নেমে গেছে, পেছনে কিছু একটা রয়ে গেছে। কী রয়ে গেছে, আয়াতটি তা খুলে বলে না। সেই ঘটনা, ঘটনার কাহিনি, নৌকাটি, নাকি তারপরের সব নৌযান? শুধু বলে, একে নিদর্শন করে রেখে দেওয়া হয়েছে। তারপর মুখ ফিরিয়ে জিজ্ঞেস করে, মনে রাখার কেউ আছে কি? প্রতিদিন কত নিদর্শনের পাশ দিয়ে হেঁটে যাই। কোনোটার ছবি তুলি, কোনোটার ব্যাখ্যা দিই, আর বেশির ভাগই সন্ধ্যার আগে ভুলে যাই। এখানে মনে রাখা মানে শুধু এটুকু জানা নয় যে একদিন প্লাবন এসেছিল। অন্যদের সঙ্গে যা ঘটেছে, তা আমার ভেতরে পৌঁছাতে দেওয়া, যেন নিজের পথ নিয়ে সাবধান হই, আর যেখানে সরে গেছি সেখান থেকে ফিরে আসি। কতজন কাহিনিটা জানে, প্রশ্ন সেটা নয়। প্রশ্ন হলো, মনে গেঁথে নেওয়ার কেউ আছে কি না। আজ সেই একজন কি আমি হতে পারি?",
+    "pointsEn": [
+      "Which sign did I notice this week and then let slip without asking what it wanted of me?",
+      "When I hear of a people who were punished, do I think first of others, or of my own road?",
+      "What warning do I already know well, yet have never allowed to change a single habit?",
+      "Is there one wrong I could turn back from today, while the question is still being asked?",
+      "What skill in my hands do I treat as my own, forgetting Who first taught people such things?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে কোন নিদর্শনটা আমার চোখে পড়েছিল, অথচ সে আমার কাছে কী চায় তা না ভেবেই চলে যেতে দিয়েছি?",
+      "কোনো জাতির শাস্তির কথা শুনলে আমার মনে আগে কার কথা আসে, অন্যদের, নাকি আমার নিজের পথের?",
+      "কোন সতর্কবাণী আমি ভালো করেই জানি, অথচ তার জন্য একটা অভ্যাসও কখনো বদলাইনি?",
+      "প্রশ্নটা এখনো করা হচ্ছে। এই সময়ের মধ্যে আজই ফিরে আসতে পারি, এমন একটা গুনাহ কোনটি?",
+      "আমার হাতের কোন দক্ষতাকে আমি একেবারে নিজের বলে ভাবি, ভুলে যাই মানুষকে এসব প্রথম কে শিখিয়েছেন?"
+    ],
+    "lessonEn": "Allah leaves signs behind so that someone will take heed: when one reaches you, do not stop at knowing its story; let it turn you back from a wrong.",
+    "lessonBn": "আল্লাহ নিদর্শন রেখে দেন, যেন কেউ উপদেশ নেয়। কোনো নিদর্শন আপনার কাছে পৌঁছালে শুধু তার কাহিনি জেনে থেমে যাবেন না, তাকে একটা ভুল থেকে আপনাকে ফিরিয়ে আনতে দিন।"
   }
 };
 

@@ -1219,6 +1219,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "54:15": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Small Word for 'It'",
+          "bn": "ছোট্ট একটি 'হা'"
+        },
+        "p": [
+          {
+            "en": "Wa-laqad taraknaha ayatan fa-hal min muddakir: and We left it as a sign, so is there anyone who will remember? Six Arabic words follow the flood. Until now everything has been moving: the sky opened, the earth broke into springs, and the ark ran under Our eyes, as the reflection on 54:14 describes. Now a single verb, tarakna, We left, looks at what stayed behind, and the second half of the verse turns from the story to whoever is listening.",
+            "bn": "ওয়ালাকাদ তারাকনাহা আয়াতান ফাহাল মিম মুদ্দাকির: আর আমি একে নিদর্শন করে রেখে দিলাম, অতএব মনে রাখার কেউ আছে কি? প্লাবনের পরে আরবিতে মাত্র ছয়টি শব্দ। এতক্ষণ সবকিছু চলছিল। আকাশ খুলে গেল, জমিন ফেটে ঝর্ণা বেরোল, নৌকা ভেসে চলল আমার চোখের সামনে, যার কথা ৫৪:১৪ আয়াতের প্রবন্ধে আছে। এবার তারাকনা, আমি রেখে দিলাম, এই একটি ক্রিয়া তাকায় পেছনে যা রয়ে গেল তার দিকে। আর আয়াতের বাকি অর্ধেক কাহিনি ছেড়ে মুখ ফেরায় শ্রোতার দিকে।"
+          },
+          {
+            "en": "What was it that stayed behind? The Arabic has only -ha, it, at the end of taraknaha, and the verse does not name what is meant. The commentaries read here fill the gap in four ways: the deed itself, the story, the very ship that carried Nuh (AS), and ships as a kind. They are set out below under the names that hold them, and this article settles none of them.",
+            "bn": "পেছনে কী রয়ে গেল? আরবিতে তারাকনাহা শব্দের শেষে আছে শুধু একটি 'হা', অর্থাৎ 'একে'। কাকে, আয়াত তার নাম বলে না। এখানে দেখা তাফসীরগুলো এই ফাঁকা জায়গা ভরে চারটি উপায়ে: সেই ঘটনা নিজে, তার কাহিনি, নূহ (আঃ)-কে বহন করা সেই নৌকাটি, আর জাত হিসেবে সব নৌযান। কোন মত কার, নিচে নাম ধরে ধরে তা বলা হলো। এ প্রবন্ধ কোনোটির পক্ষে রায় দিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Deed Kept, a Story Told",
+          "bn": "যা ঘটেছিল, যা বলা হয়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi begins with the event. He means this deed, he writes, as a lesson: hadhihi al-fa'lata 'ibratan. The ship comes second in his commentary, under the words it is said. Al-Baghawi keeps the same order. His first gloss turns on the verb We did, a sign from which a lesson is taken, and only then does he add that it is said the ship was meant. On this reading nothing has to be standing anywhere. What Allah did to that people is itself the thing that was left.",
+            "bn": "কুরতুবী শুরু করেন ঘটনা দিয়ে। তিনি লেখেন, এখানে উদ্দেশ্য এই কাজটি, শিক্ষা হিসেবে: হাযিহিল ফা'লাতা ইবরাতান। নৌকার কথা তাঁর তাফসীরে আসে দ্বিতীয় স্থানে, 'বলা হয়' কথাটির পরে। বাগাভীও একই ক্রম রাখেন। তাঁর প্রথম ব্যাখ্যা দাঁড়িয়ে আছে 'আমি করেছি' ক্রিয়াটির উপর, এমন এক নিদর্শন যা থেকে শিক্ষা নেওয়া হয়। তারপরই কেবল তিনি যোগ করেন, বলা হয় উদ্দেশ্য হলো নৌকাটি। এই পাঠে কোথাও কিছু দাঁড়িয়ে থাকার দরকার পড়ে না। আল্লাহ সেই জাতির সঙ্গে যা করেছেন, সেটাই রেখে যাওয়া জিনিস।"
+          },
+          {
+            "en": "Two others say the story. Al-Muyassar, which comments on 54:15 and 54:16 together, has: We kept the story of Nuh with his people as a lesson and a proof of Our power for those after Nuh, so that they would take heed of what befell that nation. As-Sa'di's first reading is the story too, and he spells out what it teaches: whoever disobeys the messengers and stubbornly opposes them, Allah destroys with a severe punishment that takes them all. And a story lasts by being told, as this surah is telling it now.",
+            "bn": "আরও দুটি তাফসীর বলে, এটা কাহিনি। মুয়াসসার ৫৪:১৫ ও ৫৪:১৬ আয়াতের ব্যাখ্যা একসঙ্গে করে। তার কথায়: নূহ ও তাঁর জাতির কাহিনি আমি টিকিয়ে রেখেছি শিক্ষা হিসেবে, নূহের পরের মানুষদের জন্য আমার ক্ষমতার প্রমাণ হিসেবে, যাতে ওই জাতির উপর যা নেমে এসেছিল তা থেকে তারা উপদেশ নেয়। সা'দীর প্রথম পাঠও কাহিনি। সেটা কী শেখায়, তাও তিনি খুলে বলেন: যে রাসূলদের অবাধ্য হয় আর হঠকারিতা করে তাঁদের বিরোধিতা করে, আল্লাহ তাকে ধ্বংস করেন এমন কঠিন শাস্তিতে, যা সবাইকে ঘিরে ধরে। আর কাহিনি টিকে থাকে বলার মধ্য দিয়ে, যেমন এ সূরা এখন তা বলছে।"
+          },
+          {
+            "en": "The Qur'an's wording elsewhere leaves room for more than one answer. In 25:37 the people of Nuh are drowned and made a sign for mankind: there the sign is the people themselves. In 29:15 Allah saved him and the companions of the ship, and made it a sign for the worlds: again a bare it, close after the word ship. None of the commentaries read here brings either verse to 54:15, so this is a comparison of wordings, not an argument for a side.",
+            "bn": "কুরআনের অন্য জায়গার শব্দও একাধিক জবাবের সুযোগ রাখে। ২৫:৩৭ আয়াতে নূহের জাতি ডুবে যায়, আর আল্লাহ বলেন, আমি তাদেরকে মানুষের জন্য নিদর্শন বানালাম। সেখানে নিদর্শন ওই মানুষগুলোই। ২৯:১৫ আয়াতে আল্লাহ তাঁকে আর নৌকার সঙ্গীদের বাঁচালেন, আর একে বিশ্ববাসীর জন্য নিদর্শন বানালেন। সেখানেও নৌকা শব্দটির ঠিক পরেই একটি খোলা 'একে'। এখানে দেখা তাফসীরগুলোর কোনোটিই ৫৪:১৫ আয়াতের ব্যাখ্যায় এই দুই আয়াত আনেনি। তাই এটা কেবল শব্দ পাশাপাশি রেখে দেখা, কোনো পক্ষের দলিল নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Ship He Was Carried In",
+          "bn": "যে নৌকা তাঁকে বয়েছিল"
+        },
+        "p": [
+          {
+            "en": "At-Tabari names the object at once, and in full: We left the ship in which We carried Nuh and those who were with him as a sign. He explains sign by two words, 'ibra and 'iza, a lesson and an admonition, and says whom it is for: the nations that came after the people of Nuh. Then comes the purpose. They were to take the lesson and stop short of that people's road, disbelief in Allah and denial of His messengers, so that the like of their punishment would not strike them too.",
+            "bn": "তাবারী শুরুতেই জিনিসটার নাম বলে দেন, পুরো করেই বলেন: যে নৌকায় আমি নূহ ও তাঁর সঙ্গীদের বহন করেছিলাম, সেই নৌকাকে আমি নিদর্শন করে রেখে দিলাম। নিদর্শন বলতে কী বোঝায়, তা তিনি বলেন দুটি শব্দে, ইবরা আর ইযা, শিক্ষা আর উপদেশ। কাদের জন্য, তাও বলেন: নূহের জাতির পরে আসা জাতিগুলোর জন্য। তারপর আসে উদ্দেশ্য। তারা যেন শিক্ষা নেয়, আর আল্লাহকে অস্বীকার ও তাঁর রাসূলদের মিথ্যা বলার সেই পথে পা দেওয়ার আগেই থেমে যায়। তাহলে আগের লোকদের উপর যে শাস্তি এসেছিল, তা এদের উপর আসবে না।"
+          },
+          {
+            "en": "The second view that al-Qurtubi records runs close to this: the ship was meant, left as a sign for those after the people of Nuh, who would take a lesson from it and so not call the messengers liars. On either wording the ship is not kept for its own sake. Planks and nails, which is all that 54:13 calls it, say little to a passer-by who does not know their story.",
+            "bn": "কুরতুবী দ্বিতীয় যে মতটি উল্লেখ করেন, তা এর খুব কাছাকাছি: উদ্দেশ্য হলো নৌকাটি, নূহের জাতির পরের মানুষদের জন্য তা নিদর্শন হিসেবে রাখা হয়েছে, যাতে তারা তা থেকে শিক্ষা নেয় আর রাসূলদের মিথ্যাবাদী না বলে। দুজনের কথাতেই নৌকাটি নিছক নৌকা বলে রাখা হয়নি। ৫৪:১৩ একে বলেছে শুধু তক্তা আর কীলকের জিনিস। যে পথিক এর কাহিনি জানে না, তক্তা আর কীলক তাকে বিশেষ কিছু বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Qatada's Report of Baqarda",
+          "bn": "কাতাদার মুখে বাকারদার কথা"
+        },
+        "p": [
+          {
+            "en": "Behind the ship reading stands a report from Qatada. The reflection on 54:17 touches it in a line; here is the whole, as at-Tabari has it through Sa'id. Allah left it at Baqarda, in the land of al-Jazira, as a lesson and a sign, until the first of this Ummah looked upon it, and how many a ship that came after it has turned to ash. Al-Qurtubi gives it in nearly the same words, without a chain. Al-Baghawi has it too, but stops before the remark about the later ships.",
+            "bn": "নৌকার পাঠের পেছনে আছে কাতাদার একটি বর্ণনা। ৫৪:১৭ আয়াতের প্রবন্ধে তা এক লাইনে এসেছে। এখানে পুরোটা দেওয়া হলো, তাবারী যেভাবে সাঈদের সূত্রে এনেছেন। আল্লাহ একে আল-জাযীরা অঞ্চলের বাকারদায় রেখে দিয়েছিলেন, শিক্ষা আর নিদর্শন হিসেবে, যতদিন না এই উম্মতের প্রথম দিকের মানুষেরা তা চোখে দেখল। অথচ তার পরের কত নৌযান ছাই হয়ে গেছে। কুরতুবী প্রায় একই শব্দে কথাটি আনেন, সনদ ছাড়া। বাগাভীও এনেছেন, তবে পরের নৌযানগুলো নিয়ে মন্তব্যটুকুর আগেই থেমে গেছেন।"
+          },
+          {
+            "en": "At-Tabari adds a second wording from Qatada, through Ma'mar: Allah cast the ship of Nuh onto al-Judi, until the first of this Ummah reached it. The mountain is named in 11:44, and the reflection there gathers what the commentators say of its place. At-Tabari sets Baqarda and al-Judi one after the other with no remark on the difference. Ibn Kathir passes on a shorter form that names no place: Allah kept the ship of Nuh until the first of this Ummah reached it.",
+            "bn": "তাবারী মা'মারের সূত্রে কাতাদার আরেকটি বর্ণনা যোগ করেন: আল্লাহ নূহের নৌকাকে জুদীর উপর ফেললেন, অবশেষে এই উম্মতের প্রথম দিকের মানুষেরা তা পেল। পাহাড়টির নাম আছে ১১:৪৪ আয়াতে। সেটি কোথায়, তা নিয়ে তাফসীরকারদের কথা ওই আয়াতের প্রবন্ধে আছে। এক বর্ণনায় বাকারদা, অন্যটিতে জুদী। তাবারী দুটিকে পরপর রাখেন, পার্থক্য নিয়ে কোনো মন্তব্য করেন না। ইবন কাসীর আনেন আরও ছোট একটি রূপ, তাতে কোনো জায়গার নামই নেই: আল্লাহ নূহের নৌকা রেখে দিয়েছিলেন, যতদিন না এই উম্মতের প্রথম দিকের মানুষেরা তা পেল।"
+          },
+          {
+            "en": "This is Qatada's own explanation, not words raised to the Prophet ﷺ, and the commentaries that carry it here give it no grading. It speaks of what people saw in the first days of this Ummah. It does not say that anything can be seen now, and this article makes no claim about a site, a search or a find. The weight of the report falls on its last contrast: newer ships became ash, and one older ship was left, because Allah left it.",
+            "bn": "এটি কাতাদার নিজের ব্যাখ্যা, নবী ﷺ-এর বাণী হিসেবে বর্ণিত কিছু নয়। যে তাফসীরগুলো এখানে এটি এনেছে, তারা এর কোনো মানও উল্লেখ করেনি। বর্ণনাটি বলে এই উম্মতের প্রথম যুগের মানুষ কী দেখেছিল। এখনো কিছু দেখা যায়, এমন কথা এতে নেই। কোনো জায়গা, অনুসন্ধান বা আবিষ্কার নিয়ে এ প্রবন্ধও কোনো দাবি করছে না। বর্ণনার আসল জোর শেষের তুলনায়: নতুন নতুন নৌযান ছাই হয়ে গেল, আর পুরোনো একটি নৌকা রয়ে গেল, কারণ আল্লাহ তা রেখে দিয়েছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Kind, and a Craft",
+          "bn": "নৌযানের জাত, নির্মাণের বিদ্যা"
+        },
+        "p": [
+          {
+            "en": "The fourth answer is the widest. Having reported Qatada, Ibn Kathir finds it more apparent that the kind is meant, ships in general; the reflections on 54:17 and 69:11 give his view with the verses he sets beside it. What it changes here is where the sign is to be found: not one hull in one land, seen by one generation, but on every river and coast, in front of people who may never have thought of it as a sign.",
+            "bn": "চতুর্থ জবাবটি সবচেয়ে প্রশস্ত। কাতাদার কথা উল্লেখ করার পর ইবন কাসীর বলেন, বেশি স্পষ্ট মনে হয় যে উদ্দেশ্য হলো নৌযানের জাত, অর্থাৎ সাধারণভাবে সব নৌযান। এর পাশে তিনি যে আয়াতগুলো রাখেন, সেগুলোসহ তাঁর মত আছে ৫৪:১৭ ও ৬৯:১১ আয়াতের প্রবন্ধে। এতে এখানে যা বদলায়, তা হলো নিদর্শনটা কোথায় খুঁজব। তা আর এক দেশে পড়ে থাকা একটিমাত্র নৌকা নয়, যা দেখেছে শুধু এক প্রজন্ম। তা আছে প্রতিটি নদীতে, প্রতিটি উপকূলে, এমন মানুষের চোখের সামনে যারা হয়তো একে কখনো নিদর্শন বলে ভাবেইনি।"
+          },
+          {
+            "en": "As-Sa'di allows this as his second reading: the pronoun may go back to the ship and to its kind. What he adds is about the craft. The making of the ship was, at its origin, something Allah taught His servant Nuh (AS). Then Allah kept that making, and the kind itself, among people, so that it would point to His mercy to His creatures and His care for them, to the perfection of His power and the wonder of His making. His verb for keeping, abqa, is the verb Qatada used of the ship.",
+            "bn": "সা'দী এটিকে রাখেন তাঁর দ্বিতীয় পাঠ হিসেবে: 'একে' কথাটি নৌকা আর তার জাতের দিকেও ফিরতে পারে। তিনি যা যোগ করেন, তা নির্মাণবিদ্যা নিয়ে। নৌকা বানানোর কাজটি গোড়াতে ছিল আল্লাহর শেখানো, তিনি তা শিখিয়েছিলেন তাঁর বান্দা নূহ (আঃ)-কে। তারপর আল্লাহ সেই নির্মাণবিদ্যা আর নৌযানের জাত মানুষের মধ্যে টিকিয়ে রাখলেন। উদ্দেশ্য, তা যেন সৃষ্টির প্রতি তাঁর রহমত ও যত্নের দিকে ইশারা করে, আর ইশারা করে তাঁর ক্ষমতার পূর্ণতা ও তাঁর অপূর্ব কারিগরির দিকে। টিকিয়ে রাখার জন্য তাঁর ক্রিয়াটি আবকা, কাতাদা নৌকাটি নিয়ে ঠিক এ শব্দই বলেছিলেন।"
+          },
+          {
+            "en": "On that reading, what was left is a skill as well as a thing. Someone shaping a hull works inside a lesson first given to a prophet, for the sake of a rescue. The tone of the sign shifts with it: the deed and the story warn, while the craft also shows kindness, since the means of escape was not taken back once the water had gone down. The reflection on 36:42 has as-Sa'di's wider remarks on the vessels that came later.",
+            "bn": "এই পাঠে পেছনে শুধু একটি জিনিস রয়ে যায়নি, রয়ে গেছে একটি বিদ্যাও। আজ যে মানুষটি নৌকার কাঠামো গড়ছেন, তিনি কাজ করছেন এমন এক শিক্ষার ভেতরে, যা প্রথম দেওয়া হয়েছিল একজন নবীকে, মানুষ বাঁচানোর জন্য। তাতে নিদর্শনের সুরও একটু বদলে যায়। ঘটনা আর কাহিনি সতর্ক করে। নির্মাণবিদ্যা দয়াও দেখায়, কারণ পানি নেমে যাওয়ার পর বাঁচার সেই উপায়টা ফিরিয়ে নেওয়া হয়নি। পরের যুগের যানবাহন নিয়ে সা'দীর আরও বিস্তৃত কথা আছে ৩৬:৪২ আয়াতের প্রবন্ধে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Who Fears the Like",
+          "bn": "নিজের বেলায় যে ভয় পায়"
+        },
+        "p": [
+          {
+            "en": "Then the question: fa-hal min muddakir, so is there anyone who will remember? For al-Baghawi this is someone who remembers, is admonished, takes the lesson, and fears a punishment like theirs. Al-Qurtubi is shorter: admonished and afraid. At-Tabari follows the movement to its end. Is there anyone who calls to mind what We did to this nation, which disbelieved in its Lord and disobeyed His messenger Nuh, so that he takes the lesson, is wary of the like for himself, turns to repentance and goes back to obedience?",
+            "bn": "তারপর প্রশ্ন: ফাহাল মিম মুদ্দাকির, মনে রাখার কেউ আছে কি? বাগাভীর কাছে এ এমন একজন, যে স্মরণ করে, উপদেশ মানে, শিক্ষা নেয়, আর তাদের মতো শাস্তিকে ভয় পায়। কুরতুবীর কথা আরও ছোট: উপদেশ গ্রহণকারী, ভীত। তাবারী পুরো পথটা শেষ পর্যন্ত দেখান। এমন কেউ আছে কি, যে মনে করে এই জাতির সঙ্গে আমি কী করেছি, যারা নিজেদের রবকে অস্বীকার করেছিল আর তাঁর রাসূল নূহের অবাধ্য হয়েছিল? মনে করে সে শিক্ষা নেয়, নিজের বেলায় তেমন কিছুর ভয় করে, তওবার দিকে ফেরে, আর আনুগত্যে ফিরে আসে।"
+          },
+          {
+            "en": "As-Sa'di hears a question about attention. Is there anyone who remembers the signs, who casts his mind and his thought upon what comes to him from them? For they are, he says, as clear and as easy as can be. The word muddakir has a history of its own. At-Tabari and al-Qurtubi explain that it began as mudhtakir, from dhikr, and that the dhal and the ta' after it ended as one doubled dal. The reflection on 54:4 shows a like change in muzdajar.",
+            "bn": "সা'দী এখানে শোনেন মনোযোগের প্রশ্ন। এমন কেউ আছে কি, যে নিদর্শনগুলো স্মরণ করে, আর সেগুলো থেকে যা তার কাছে আসে তার দিকে নিজের মন আর চিন্তা ঢেলে দেয়? কারণ তাঁর কথায়, এগুলো একেবারে স্পষ্ট, একেবারে সহজ। মুদ্দাকির শব্দটিরও নিজের একটি ইতিহাস আছে। তাবারী ও কুরতুবী বোঝান, শব্দটি গোড়ায় ছিল মুযতাকির, এসেছে যিকর থেকে। যাল আর তার পরের তা মিলে শেষে হয়ে গেছে তাশদীদযুক্ত একটি দাল। ৫৪:৪ আয়াতের প্রবন্ধে মুযদাজার শব্দে এ রকমই এক বদল দেখানো হয়েছে।"
+          },
+          {
+            "en": "Put side by side, these glosses make remembering more than recall. It begins in the mind, which as-Sa'di asks to be turned to the signs. It passes through fear, which al-Baghawi and al-Qurtubi both name. It comes out in conduct, in the repentance and return that at-Tabari describes. A person could recite the whole story of the flood without a mistake and still not have answered the question.",
+            "bn": "ব্যাখ্যাগুলো পাশাপাশি রাখলে বোঝা যায়, এখানে মনে রাখা মানে শুধু স্মৃতিতে ধরে রাখা নয়। শুরুটা মনের ভেতরে, সা'দী সেই মনকেই নিদর্শনের দিকে ফেরাতে বলেন। তারপর তা যায় ভয়ের ভেতর দিয়ে, যার কথা বাগাভী ও কুরতুবী দুজনেই বলেছেন। শেষে তা বেরিয়ে আসে আমলে, যেখানে তাবারী বলেন তওবা আর আনুগত্যে ফেরার কথা। কেউ হয়তো প্লাবনের পুরো কাহিনি নির্ভুল শুনিয়ে দিতে পারেন। তাতেও প্রশ্নটার জবাব দেওয়া হয়ে যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Letter, a Man Asked",
+          "bn": "কোন অক্ষর, জানতে চাইলেন একজন"
+        },
+        "p": [
+          {
+            "en": "The same word was once put as a question to a teacher. Ibn Kathir and al-Baghawi both bring under this verse what al-Bukhari records as 4871: “From Abu Ishaq, that he heard a man ask al-Aswad: fa-hal min muddakir, or mudhdhakir? He said: I heard 'Abdullah recite it fa-hal min muddakir. He said: And I heard the Prophet ﷺ recite it fa-hal min muddakir, with a dal.” (our translation) The published English gives 'Abdullah's full name: he is 'Abdullah ibn Mas'ud (RA).",
+            "bn": "এই শব্দটি নিয়েই একবার এক শিক্ষকের কাছে প্রশ্ন এসেছিল। এ আয়াতের ব্যাখ্যায় ইবন কাসীর ও বাগাভী দুজনেই হাদীসটি এনেছেন, বুখারীতে এর নম্বর ৪৮৭১: “আবু ইসহাক থেকে বর্ণিত, তিনি এক ব্যক্তিকে আসওয়াদের কাছে জিজ্ঞেস করতে শুনলেন: ফাহাল মিম মুদ্দাকির, নাকি মুয্‌যাকির? তিনি বললেন: আমি আবদুল্লাহকে তা পড়তে শুনেছি ফাহাল মিম মুদ্দাকির। তিনি বললেন: আর আমি নবী ﷺ-কে তা পড়তে শুনেছি ফাহাল মিম মুদ্দাকির, দাল দিয়ে।” (আমাদের অনুবাদ) প্রকাশিত ইংরেজি অনুবাদে আবদুল্লাহর পুরো নাম দেওয়া আছে: আবদুল্লাহ ইবন মাসউদ (রাঃ)।"
+          },
+          {
+            "en": "The hearing from the Prophet ﷺ is Ibn Mas'ud's. In another route, through Shu'ba, which al-Bukhari also records and Ibn Kathir sets beside it, 'Abdullah himself says that the Prophet ﷺ used to recite it so. The report stands in al-Bukhari's Sahih, and he adds no separate grading. A companion report, 4874, where the Prophet ﷺ corrects Ibn Mas'ud's own reading of the word, is given in the reflection on 54:17.",
+            "bn": "নবী ﷺ-এর মুখ থেকে শোনার কথাটি ইবন মাসউদের। শু'বার সূত্রে আরেকটি বর্ণনা আছে, বুখারী সেটিও সংকলন করেছেন, আর ইবন কাসীর এর পাশেই তা রেখেছেন। সেখানে আবদুল্লাহ নিজেই বলছেন, নবী ﷺ এভাবেই পড়তেন। হাদীসটি আছে বুখারীর সহীহ গ্রন্থে, তিনি আলাদা কোনো মান উল্লেখ করেননি। সঙ্গের আরেকটি হাদীস, ৪৮৭৪, যেখানে নবী ﷺ ইবন মাসউদের নিজের পড়াই শুধরে দেন, তা আছে ৫৪:১৭ আয়াতের প্রবন্ধে।"
+          },
+          {
+            "en": "Neither report explains what was left as a sign. They show something else: a verse that asks for someone who remembers was itself remembered down to one letter, from the Prophet ﷺ to Ibn Mas'ud, and from him to al-Aswad. The man who asked is not named. He had two sounds in his ear and did not settle the matter by guessing; he went to someone who had learned it. That is one small way of being the person the verse looks for.",
+            "bn": "নিদর্শন হিসেবে কী রেখে যাওয়া হয়েছে, এ দুই হাদীসের কোনোটিই তা ব্যাখ্যা করে না। তবে আরেকটি জিনিস দেখায়। যে আয়াত মনে রাখার মানুষ খোঁজে, সেই আয়াতটিই মনে রাখা হয়েছে একটি অক্ষর পর্যন্ত ঠিক রেখে, নবী ﷺ থেকে ইবন মাসউদ, তাঁর কাছ থেকে আসওয়াদ। প্রশ্নকারী লোকটির নাম বলা হয়নি। তাঁর কানে দুটি উচ্চারণ ছিল। তিনি আন্দাজে ফয়সালা করেননি। গেছেন এমন একজনের কাছে, যিনি তা শিখেছেন। আয়াতটি যাকে খুঁজছে, তার মতো হওয়ার এটিও ছোট একটি পথ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Left for Whoever Is Listening",
+          "bn": "এখন যিনি শুনছেন, তাঁর জন্য"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse speaks of one people of the past, who denied Nuh (AS) and were drowned, and it licenses nothing against any living person or community. No flood that strikes a town today may be read as this sentence passed on the people who live there, and nobody is entitled to call others the people of Nuh. At-Tabari's account of the lesson runs the opposite way. The one who takes heed is wary for himself, and the road he changes is his own.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি অতীতের একটি জাতির কথা বলে, যারা নূহ (আঃ)-কে অস্বীকার করেছিল এবং ডুবে গিয়েছিল। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। আজ কোনো জনপদে বন্যা এলে তাকে সেখানকার মানুষের উপর এই শাস্তির রায় বলে পড়া যাবে না। অন্যকে নূহের জাতি বলে ডাকার অধিকারও কারও নেই। তাবারীর বলা শিক্ষাটা চলে ঠিক উল্টো দিকে। যে উপদেশ নেয়, সে ভয় করে নিজের জন্য, আর যে পথ সে বদলায়, সেটা তার নিজের পথ।"
+          },
+          {
+            "en": "So the question returns to whoever has just heard the story. Of the four things that may have been left, two at least are within anyone's reach: the story, whenever these verses are recited, and ships, wherever there is water. This week, let a boat on a river, or these few verses read slowly, hold your mind for a minute. Ask which warning you have been putting off. Then turn back from that one thing, while the question is still open.",
+            "bn": "প্রশ্নটা তাই ফিরে আসে তাঁর কাছে, যিনি এইমাত্র কাহিনিটা শুনলেন। যে চারটি জিনিস রেখে যাওয়া হয়ে থাকতে পারে, তার অন্তত দুটি সবার নাগালে। কাহিনিটা আছে, যখনই এ আয়াতগুলো তিলাওয়াত হয়। নৌযান আছে, যেখানেই পানি আছে। এ সপ্তাহে নদীর একটি নৌকা, কিংবা ধীরে পড়া এই কয়টি আয়াত, এক মিনিট আপনার মন ধরে রাখুক। নিজেকে জিজ্ঞেস করুন, কোন সতর্কবাণীটা আমি ঠেলে সরিয়ে রাখছি? তারপর সেই একটা জিনিস থেকে ফিরে আসুন, প্রশ্নটা খোলা থাকতে থাকতেই।"
+          }
+        ]
+      }
+    ]
+  },
   "54:17": {
     "sections": [
       {
