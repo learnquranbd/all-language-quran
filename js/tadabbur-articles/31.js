@@ -1191,6 +1191,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "31:20": {
+    "sections": [
+      {
+        "h": {
+          "en": "Look With Eyes and Heart",
+          "bn": "চোখ আর অন্তর দিয়ে দেখা"
+        },
+        "p": [
+          {
+            "en": "Alam taraw: do you not see? Luqman's counsel to his son ended in 31:19, and the surah now speaks to everyone; at-Tabari fills in the address as O people. As-Sa'di says that Allah is recounting His favours to His servants here and calling them to thank Him for them, to see them, and not to be heedless of them. The seeing he explains as witnessing with your eyes and your hearts. So the question wants more than a glance at the sky. It asks whether the looking has gone any further than the eye.",
+            "bn": "আলাম তারাও: তোমরা কি দেখোনি? ছেলের প্রতি লুকমানের উপদেশ শেষ হয়েছে ৩১:১৯ আয়াতে, এবার সূরাটি কথা বলছে সবার সঙ্গে। তাবারী সম্বোধনটা খুলে দেন: হে মানুষ। সাদী বলেন, আল্লাহ এখানে বান্দাদের নিজের নিয়ামতের কথা মনে করাচ্ছেন। তিনি তাদের ডাকছেন সেগুলোর শুকরিয়া আদায় করতে, সেগুলো দেখতে, আর সেগুলো থেকে গাফেল না হতে। এই দেখার ব্যাখ্যায় তিনি বলেন, চোখ আর অন্তর দুটো দিয়েই দেখা। তাই আকাশের দিকে একবার তাকালেই প্রশ্নটার জবাব হয় না। প্রশ্ন হলো, দেখাটা চোখ পেরিয়ে আর কোথাও পৌঁছেছে কি না।"
+          },
+          {
+            "en": "The verse has two halves, and they pull against each other. The first says what Allah has done: He has put what is in the heavens and the earth to work for you and completed His favours upon you. The second shows a person who receives all of this and argues about the One who gave it. Ibn Kathir marks the join: with all this, not all people believed, and among them is one who disputes about Allah. As-Sa'di marks it too: while these favours follow one upon another, there are people who do not give thanks for them.",
+            "bn": "আয়াতটির দুটি অংশ, আর দুটি যেন দুদিকে টানে। প্রথম অংশ বলে আল্লাহ কী করেছেন: আসমান ও যমীনের সবকিছু তোমাদের কাজে লাগিয়েছেন, আর তোমাদের উপর তাঁর নিয়ামত পূর্ণ করেছেন। দ্বিতীয় অংশে দেখা যায় এমন একজনকে, যে এর সবই পায়, আবার দাতাকে নিয়েই তর্ক করে। জোড়ের জায়গাটা ইবন কাসীর ধরিয়ে দেন: এত কিছুর পরও সব মানুষ ঈমান আনেনি, তাদের কেউ কেউ আল্লাহকে নিয়ে তর্ক করে। সাদীও তা ধরিয়ে দেন: একের পর এক নিয়ামত আসছে, তবু কিছু মানুষ শুকরিয়া করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Some Enjoyed, All of Benefit",
+          "bn": "ভোগ কিছুর, উপকার সবকিছুর"
+        },
+        "p": [
+          {
+            "en": "Sakhkhara lakum: He has put to work for you. The commentators spell out what that covers. In the heavens at-Tabari names the sun, the moon, the stars and the clouds; on the earth, animals, trees, water, sea and ships. All of it, he says, runs for your benefit and your good, for your food, your provision and your pleasures. Then he adds a careful distinction: you enjoy some of it, and you benefit from all of it. Ibn Kathir's list for the sky has rain, snow and hail, and the sky itself, made a guarded roof.",
+            "bn": "সাখখারা লাকুম: তিনি তোমাদের কাজে লাগিয়ে দিয়েছেন। কোথায় কী আছে, তাফসীরকারেরা তার তালিকা দেন। তাবারীর তালিকায় আসমানে আছে সূর্য, চাঁদ, তারা ও মেঘ; যমীনে আছে পশু, গাছ, পানি, সাগর ও নৌযান। তাঁর কথায়, এর সবই চলছে তোমাদের উপকার ও কল্যাণের জন্য, তোমাদের খাবার, রিযিক ও ভোগের জন্য। এরপর তিনি একটা সূক্ষ্ম তফাত করেন: এর কিছু তোমরা ভোগ করো, আর উপকার পাও সবটা থেকে। আসমানের তালিকায় ইবন কাসীর রাখেন বৃষ্টি, তুষার ও শিলা, আর খোদ আসমানকেও, যা বানানো হয়েছে এক সুরক্ষিত ছাদ।"
+          },
+          {
+            "en": "Al-Qurtubi puts on the list something no eye follows: angels, who surround people and bring their benefits to them. On the verb itself, Ma'arif al-Qur'an explains that some of these things were also placed under human command, while the stars, the rain and the rest of the sky serve people without taking their orders. The reflections on 14:32 and 16:12 draw this line too, the first with a sun that one person would want early and another late. In this verse the weight falls on lakum, for you: the service is meant for people, and Allah is the One who set it going.",
+            "bn": "কুরতুবী তালিকায় এমন কিছু রাখেন যা কোনো চোখে ধরা পড়ে না: ফেরেশতা, যাঁরা মানুষকে ঘিরে রাখেন আর তাদের কাছে তাদের উপকার পৌঁছে দেন। ক্রিয়াটি নিয়ে মাআরিফুল কুরআন বুঝিয়ে বলে, এসবের কিছু জিনিস মানুষের হুকুমের অধীনেও দেওয়া হয়েছে। কিন্তু নক্ষত্র, বৃষ্টি আর আকাশের বাকি সব মানুষের কাজ করে ঠিকই, মানুষের হুকুমে চলে না। ১৪:৩২ ও ১৬:১২ আয়াতের আলোচনায়ও এই রেখা টানা আছে; প্রথমটিতে একজন সূর্যকে চায় আগে, আরেকজন চায় দেরিতে। এই আয়াতে জোরটা পড়ে লাকুম শব্দে, তোমাদের জন্য। সেবাটা মানুষের জন্য, আর তা চালু করেছেন আল্লাহ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Completed Until It Covers You",
+          "bn": "পূর্ণ হয়ে আপাদমস্তক ঢেকে দেওয়া"
+        },
+        "p": [
+          {
+            "en": "Wa-asbagha 'alaykum ni'amahu: and He has made His favours full upon you. Al-Baghawi and al-Qurtubi gloss the verb asbagha with the same pair of words: He completed them and perfected them. Ma'arif al-Qur'an explains the noun, isbagh, as making a thing complete and giving it in great abundance, to the last fill. As-Sa'di's gloss is about the people who receive: He spread the favours over you all and flooded you with them. On the first gloss nothing is missing from the gift. On the second, nothing in the person is left dry.",
+            "bn": "ওয়া আসবাগা আলাইকুম নিআমাহু: আর তিনি তোমাদের উপর তাঁর নিয়ামত ভরপুর করে দিয়েছেন। আসবাগা ক্রিয়াটি বোঝাতে বাগাভী ও কুরতুবী একই দুটি শব্দ আনেন: পূর্ণ করেছেন, সম্পূর্ণ করেছেন। ইসবাগ শব্দটির ব্যাখ্যায় মাআরিফুল কুরআন বলে, কোনো কিছু পুরোপুরি দেওয়া, কানায় কানায় ভরে দেওয়া। সাদীর ব্যাখ্যা যারা পায় তাদের নিয়ে: নিয়ামত তোমাদের সবার উপর ছড়িয়ে দিয়েছেন, তাতে তোমাদের ডুবিয়ে দিয়েছেন। প্রথম ব্যাখ্যায় দানের কোনো কমতি নেই। দ্বিতীয় ব্যাখ্যায় মানুষের কোনো অংশই শুকনো থাকেনি।"
+          },
+          {
+            "en": "What does that fullness take in? As-Sa'di counts favours of this world and favours of religion, benefits that arrive and harms that are kept away. Ibn Kathir, explaining the outward and inward favours together, names things people seldom count: the sending of messengers, the sending down of Books, and the removal of doubts and excuses. On his reading, being told the truth plainly is itself among the favours. That makes the person at the end of the verse harder to understand. The reflection on 27:73 meets the same verb where the favours go on reaching people who wrong themselves.",
+            "bn": "এই পূর্ণতার ভেতরে কী কী পড়ে? সাদী গোনেন দুনিয়ার নিয়ামত ও দ্বীনের নিয়ামত, যে উপকার আসে আর যে ক্ষতি ঠেকিয়ে দেওয়া হয়। ইবন কাসীর প্রকাশ্য ও গোপন নিয়ামতের ব্যাখ্যা একসঙ্গে করেন, আর এমন কিছুর নাম নেন যা মানুষ কমই গোনে: রাসূল পাঠানো, কিতাব নাযিল করা, সন্দেহ ও অজুহাত দূর করা। তাঁর ব্যাখ্যায় সত্যটা পরিষ্কার জানিয়ে দেওয়াও একটা নিয়ামত। তাতে আয়াতের শেষের মানুষটিকে বোঝা আরও কঠিন হয়ে পড়ে। ২৭:৭৩ আয়াতের আলোচনায় এই একই ক্রিয়া এসেছে, যেখানে নিজের উপর জুলুম করা মানুষের কাছেও নিয়ামত পৌঁছাতেই থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Favour, or Favours",
+          "bn": "নিয়ামত, নাকি নিয়ামতসমূহ"
+        },
+        "p": [
+          {
+            "en": "The word for favours is recited in two ways. Nafi', Abu 'Amr and Hafs read ni'amahu, His favours, in the plural; the other reciters read ni'matan, a favour, in the singular. Al-Baghawi and al-Qurtubi hold that the singular still means many, as in 14:34: if you were to count the favour of Allah, you could not number it. At-Tabari cites the same verse, and beside it 16:121, where the word is plural. Both readings are well known, he says, and close in meaning, and whichever of them a person recites, he is right.",
+            "bn": "নিয়ামত শব্দটি দুইভাবে পড়া হয়। নাফি, আবু আমর ও হাফস পড়েন নিআমাহু, তাঁর নিয়ামতসমূহ, বহুবচনে। অন্য কারীরা পড়েন নিমাতান, একটি নিয়ামত, একবচনে। বাগাভী ও কুরতুবীর মতে একবচনেও অর্থ অনেক, যেমন ১৪:৩৪ আয়াতে: আল্লাহর নিয়ামত গুনতে গেলে তোমরা তার সংখ্যা নির্ণয় করতে পারবে না। তাবারীও এ আয়াতটি আনেন, পাশে আনেন ১৬:১২১, যেখানে শব্দটি বহুবচনে। তিনি বলেন, দুটি পাঠই সুপরিচিত, অর্থেও কাছাকাছি, আর যে যেটিই পড়ুক, সে ঠিক পড়ছে।"
+          },
+          {
+            "en": "Some gave the singular one definite meaning. At-Tabari says that those who read it this way explained it as Islam, or as the testimony that there is no god but Allah. He reports the first from Ibn 'Abbas (RA), and the second from both Ibn 'Abbas (RA) and Mujahid. Those who read the plural, he says, explained it as the favours Allah has put to work for people from what is in the heavens and the earth. So the singular was heard as one gift, faith in the One God, and the plural as the many gifts the verse has just spread out.",
+            "bn": "কেউ কেউ একবচনটির একটি নির্দিষ্ট অর্থ করেছেন। তাবারী বলেন, যাঁরা এভাবে পড়েছেন, তাঁরা এর ব্যাখ্যা করেছেন ইসলাম, কিংবা এই সাক্ষ্য যে আল্লাহ ছাড়া কোনো ইলাহ নেই। প্রথমটি তিনি বর্ণনা করেন ইবন আব্বাস (রাঃ) থেকে, আর দ্বিতীয়টি ইবন আব্বাস (রাঃ) ও মুজাহিদ দুজনের কাছ থেকেই। যাঁরা বহুবচনে পড়েছেন, তাবারীর কথায়, তাঁরা বুঝেছেন সেই নিয়ামতগুলো, যা আল্লাহ আসমান ও যমীন থেকে মানুষের কাজে লাগিয়ে দিয়েছেন। তাই একবচনে শোনা গেছে একটিই দান, এক আল্লাহর প্রতি ঈমান; আর বহুবচনে সেই অনেক দান, যেগুলো আয়াতটি একটু আগেই মেলে ধরেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Shows and What Is Covered",
+          "bn": "যা দেখা যায়, যা ঢাকা"
+        },
+        "p": [
+          {
+            "en": "Zahiratan wa-batinah: outward and inward. Here the commentators differ most. Some draw the line through the person. At-Tabari reads the outward as what the tongue says and the body and its limbs do, and the inward as what the heart believes and knows. Ar-Rabi', in al-Baghawi, is as brief as can be: the outward is with the limbs, the inward with the heart. Ad-Dahhak looks at how people are made: a fine form and well-proportioned limbs are the outward favour, and ma'rifah, knowledge, is the inward.",
+            "bn": "যাহিরাতান ওয়া বাতিনাহ: প্রকাশ্য ও গোপন। তাফসীরকারদের মতভেদ এখানেই সবচেয়ে বেশি। একদল রেখাটা টানেন মানুষের ভেতর দিয়ে। তাবারীর ব্যাখ্যায় প্রকাশ্য হলো যা জিহ্বা বলে আর শরীর ও অঙ্গপ্রত্যঙ্গ করে, গোপন হলো অন্তর যা বিশ্বাস করে ও চেনে। বাগাভীর উদ্ধৃতিতে রাবীর কথা খুবই ছোট: প্রকাশ্যটা অঙ্গপ্রত্যঙ্গে, গোপনটা অন্তরে। দাহহাক তাকান মানুষের গড়নের দিকে: সুন্দর চেহারা ও সুঠাম অঙ্গপ্রত্যঙ্গ প্রকাশ্য নিয়ামত, আর মারিফাত, অর্থাৎ জ্ঞান, গোপন নিয়ামত।"
+          },
+          {
+            "en": "Another group sets what can be seen against what has been covered. 'Ikrimah relates from Ibn 'Abbas (RA) that the outward favour is Islam and the Qur'an, and the inward is the sins Allah covered for you, without hurrying to punish you for them. Muqatil also puts the covered sins on the inward side, with a well-made body, provision and Islam on the outward. Ma'arif al-Qur'an keeps both ideas in its list of inward favours: faith, knowing Allah, reason and good character, and then sins left unexposed and wrongs not punished at once.",
+            "bn": "আরেক দল দেখা যায় এমন জিনিসের বিপরীতে রাখেন ঢেকে রাখা জিনিসকে। ইকরিমা ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, প্রকাশ্য নিয়ামত হলো ইসলাম ও কুরআন, আর গোপন নিয়ামত হলো আপনার যেসব গুনাহ আল্লাহ ঢেকে রেখেছেন, আর যেগুলোর শাস্তি দিতে তাড়াহুড়া করেননি। মুকাতিলও ঢেকে রাখা গুনাহকে গোপনের ঘরে রাখেন, আর প্রকাশ্যের ঘরে রাখেন সুগঠিত শরীর, রিযিক ও ইসলাম। গোপন নিয়ামতের তালিকায় মাআরিফুল কুরআন দুই ধারণাই রাখে: ঈমান, আল্লাহকে চেনা, বুদ্ধি ও ভালো চরিত্র, তারপর ফাঁস না হওয়া গুনাহ আর সঙ্গে সঙ্গে শাস্তি না পাওয়া অপরাধ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Gift, Sorted Several Ways",
+          "bn": "একই দান, নানা ভাগে"
+        },
+        "p": [
+          {
+            "en": "Others look further out. Al-Muhasibi, in al-Qurtubi, makes the outward the favours of this world and the inward those of the next. Mujahid, in al-Baghawi, makes the outward the rise of Islam and victory over the enemies, and the inward the help of the angels. An unnamed saying there moves the angels to the outward side and makes the inward the fear cast into the disbelievers' hearts. For Sahl ibn 'Abdullah, following the Messenger ﷺ is the outward favour, and loving him is the inward.",
+            "bn": "কেউ কেউ তাকান আরও দূরে। কুরতুবীর উদ্ধৃতিতে মুহাসিবীর কাছে প্রকাশ্য হলো দুনিয়ার নিয়ামত, গোপন হলো আখিরাতের। বাগাভীর উদ্ধৃতিতে মুজাহিদের কাছে প্রকাশ্য হলো ইসলামের উত্থান ও শত্রুর উপর বিজয়, আর গোপন হলো ফেরেশতাদের সাহায্য। সেখানেই নামহীন আরেকটি মত ফেরেশতাদের সরিয়ে আনে প্রকাশ্যের ঘরে, আর গোপন বলে কাফিরদের অন্তরে ঢেলে দেওয়া ভয়কে। সাহল ইবন আবদুল্লাহর কাছে রাসূল ﷺ-এর অনুসরণ প্রকাশ্য নিয়ামত, আর তাঁকে ভালোবাসা গোপন নিয়ামত।"
+          },
+          {
+            "en": "This reflection ranks none of them. Al-Qurtubi relays a wide saying: the outward is what eyes see among people, wealth, standing, beauty and being enabled to obey; the inward is what a person finds within, knowledge of Allah and good certainty, and the harms Allah turns away. Al-Mawardi listed nine sayings, he adds, and all of them come back to this. None of the commentaries read here attaches a hadith with a named source. Al-Qurtubi does relay an answer of the Prophet ﷺ to Ibn 'Abbas (RA) about the verse, but gives no collector, chain or grading, so it is only mentioned.",
+            "bn": "এই আলোচনা কোনোটিকে কোনোটির উপরে বসায় না। কুরতুবী একটি প্রশস্ত মত আনেন: প্রকাশ্য হলো মানুষের মধ্যে চোখে যা দেখা যায়, সম্পদ, মর্যাদা, সৌন্দর্য আর নেক কাজের তাওফিক; গোপন হলো মানুষ নিজের ভেতরে যা পায়, আল্লাহ সম্পর্কে জ্ঞান ও সুন্দর ইয়াকিন, আর যেসব বিপদ আল্লাহ সরিয়ে দেন। তিনি যোগ করেন, মাওয়ার্দী নয়টি মত সাজিয়েছেন, আর সবগুলো ঘুরেফিরে এখানেই আসে। এখানে পড়া কোনো তাফসীর উৎসের নাম দিয়ে কোনো হাদীস এ আয়াতের সঙ্গে জোড়েনি। ইবন আব্বাস (রাঃ)-কে দেওয়া নবী ﷺ-এর একটি জবাব কুরতুবী আনেন বটে, তবে কোনো সংকলক, সনদ বা মান উল্লেখ করেন না। তাই এখানে শুধু তার উল্লেখটুকু থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Arguing With Empty Hands",
+          "bn": "খালি হাতে তর্ক"
+        },
+        "p": [
+          {
+            "en": "Then the verse turns: wa-mina an-nasi man yujadilu fi Allah, and among people is he who disputes about Allah. At-Tabari explains what he disputes: Allah's oneness, and giving Him obedience and worship sincerely. Three things are missing from his hands. Without knowledge: without proof, says al-Qurtubi. Without guidance: at-Tabari reads this as a clear explanation that would show his claim to be sound, and as-Sa'di as guidance by which he would follow the guided. Without an illuminating Book: nothing sent down from Allah, says at-Tabari, that brings what he claims and shows it true.",
+            "bn": "এরপর আয়াতের মোড় ঘোরে: ওয়া মিনান নাসি মাইঁ ইউজাদিলু ফিল্লাহ, আর মানুষের মধ্যে এমন কেউ আছে যে আল্লাহকে নিয়ে তর্ক করে। তর্কটা কী নিয়ে, তাবারী তা বলে দেন: আল্লাহর একত্ব, আর একনিষ্ঠভাবে তাঁর আনুগত্য ও ইবাদত করা। তার হাতে তিনটি জিনিস নেই। জ্ঞান নেই: কুরতুবীর কথায়, কোনো দলিল নেই। পথনির্দেশ নেই: তাবারীর কাছে এর মানে এমন স্পষ্ট ব্যাখ্যা, যা তার দাবিকে সঠিক প্রমাণ করত; সাদীর কাছে এমন হেদায়েত, যা দিয়ে সে হেদায়েতপ্রাপ্তদের অনুসরণ করত। আলোকময় কিতাব নেই: তাবারী বলেন, আল্লাহর কাছ থেকে নাযিল হওয়া এমন কিছু নেই, যা তার দাবির কথা বলে ও তাকে সত্য প্রমাণ করে।"
+          },
+          {
+            "en": "What does he stand on, then? As-Sa'di answers that his arguing is built on imitating forefathers who were not guided, and the next verse, 31:21, reports it in such people's own words. As-Sa'di also shows what is not being blamed. Had the disputing come from knowledge, he says, the man would be left to it and allowed to speak. Asking in order to know is one thing, and arguing to knock down the truth is another. The same words about the disputer stand in 22:8; here they come straight after the favours.",
+            "bn": "তাহলে সে দাঁড়িয়ে আছে কিসের উপর? সাদীর জবাব, তার তর্কের ভিত্তি হলো এমন বাপ-দাদার অনুকরণ, যারা নিজেরাই পথ পায়নি। পরের আয়াত ৩১:২১ এমন মানুষদের নিজেদের মুখেই কথাটা শোনায়। কোনটা এখানে দোষের নয়, তাও সাদীর কথায় বোঝা যায়। তিনি বলেন, তর্কটা জ্ঞান থেকে এলে তাকে তার মতো ছেড়ে দেওয়া হতো, কথা বলতেও দেওয়া হতো। জানার জন্য প্রশ্ন করা এক জিনিস, আর সত্যকে হটানোর জন্য তর্ক করা আরেক জিনিস। তর্ককারীকে নিয়ে এই একই কথা ২২:৮ আয়াতেও আছে; এখানে তা এসেছে নিয়ামতের কথার ঠিক পরেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Names Given to the Disputer",
+          "bn": "তর্ককারীর যেসব নাম এসেছে"
+        },
+        "p": [
+          {
+            "en": "Who was he? The reports differ, and the commentaries read here grade none of them. Al-Baghawi says the words came down about an-Nadr ibn al-Harith, Ubayy ibn Khalaf, Umayya ibn Khalaf and others like them, who disputed with the Prophet ﷺ about Allah and His attributes. Al-Qurtubi relays from Ibn 'Abbas (RA) that it was an-Nadr, who used to call the angels daughters of Allah. From Mujahid he relays a different occasion, a man struck by a thunderbolt after questioning the Prophet ﷺ about his Lord; the reflection on 13:13 has that account.",
+            "bn": "সে কে ছিল? বর্ণনাগুলো এক নয়, আর এখানে পড়া তাফসীরগুলো এর কোনোটির মান বলে না। বাগাভী বলেন, কথাগুলো নাযিল হয়েছে নাদর ইবনুল হারিস, উবাই ইবন খালাফ, উমাইয়া ইবন খালাফ ও তাদের মতো লোকদের নিয়ে, যারা আল্লাহ ও তাঁর গুণাবলি নিয়ে নবী ﷺ-এর সঙ্গে তর্ক করত। কুরতুবী ইবন আব্বাস (রাঃ) থেকে আনেন, লোকটি ছিল নাদর, যে ফেরেশতাদের আল্লাহর কন্যা বলত। মুজাহিদ থেকে তিনি আনেন অন্য এক ঘটনা: এক লোক নবী ﷺ-কে তাঁর রব সম্পর্কে প্রশ্ন করার পর বজ্র এসে তাকে পাকড়াও করে। সে বর্ণনা আছে ১৩:১৩ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "At-Tabari, Ibn Kathir, as-Sa'di and al-Muyassar name no one here, and the verse itself says only among people. It describes those who disputed about Allah with nothing to support them, and it licenses nothing against any living person or community. Nor is it a label for whoever disagrees with us. Its three missing things are better asked of our own speech. Do I know what I am saying about Allah? Who guided me to it? Where does His Book say it? If there is no answer, silence is the safer course.",
+            "bn": "তাবারী, ইবন কাসীর, সাদী ও মুয়াসসার এখানে কারও নাম নেন না। আয়াতটিও শুধু বলে, মানুষের মধ্যে কেউ। যারা কোনো ভিত্তি ছাড়াই আল্লাহকে নিয়ে তর্ক করেছিল, আয়াতটি তাদের বর্ণনা দেয়। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। আমাদের সঙ্গে যার মত মেলে না, তার গায়ে সাঁটার তকমাও এটি নয়। যে তিনটি জিনিস তার ছিল না, সেগুলো বরং নিজের কথায় খোঁজা ভালো। আল্লাহ সম্পর্কে যা বলছি, তা কি জানি? কে আমাকে এর পথ দেখাল? তাঁর কিতাবের কোথায় আছে? জবাব না থাকলে চুপ থাকাই নিরাপদ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Gifts Are For",
+          "bn": "দানগুলো কিসের জন্য"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di moves from the favours to the duty they bring before he even reaches the disputer. Your task, he tells the reader, is to stand up to the thanks these favours call for, and he says how: by loving the Giver and being humble before Him, by spending the favours on what helps you obey Him, and by letting none of them be used to help you disobey Him. Thanks on this account is more than a phrase. It has a place in the heart, and it has a say in how each gift is used.",
+            "bn": "তর্ককারীর কথায় যাওয়ার আগেই সাদী নিয়ামত থেকে চলে যান দায়িত্বে। পাঠককে তিনি বলেন, আপনার কাজ এসব নিয়ামতের শুকরিয়া আদায় করা। কীভাবে, তাও বলে দেন: দাতাকে ভালোবেসে ও তাঁর সামনে বিনয়ী হয়ে, নিয়ামতগুলো তাঁর আনুগত্যের সহায়ক কাজে খরচ করে, আর এর কোনোটিকেই তাঁর নাফরমানির কাজে না লাগিয়ে। এই হিসাবে শুকরিয়া শুধু মুখের একটা কথা নয়। এর জায়গা আছে অন্তরে, আর কোন নিয়ামত কোথায় খরচ হবে, সে ব্যাপারেও এর কিছু বলার আছে।"
+          },
+          {
+            "en": "He also reads the outward and inward favours as those we know of and those hidden from us, and al-Muyassar adds what Allah has stored up for you and you do not know. So nobody's list is complete, a point the reflections on 14:34 and 16:18 take further. Tonight, name one favour you can see and one you nearly missed: a fault that stayed covered, a harm that never arrived. Say al-hamdu lillah for both. Then take one gift, an hour, some money or a skill, and spend it on something He loves.",
+            "bn": "প্রকাশ্য ও গোপন নিয়ামতকে সাদী আরেকভাবেও পড়েন: যা আমরা জানি, আর যা আমাদের কাছে অজানা। মুয়াসসার যোগ করে, আল্লাহ আপনার জন্য এমন কিছুও জমা রেখেছেন যা আপনি জানেন না। তাই কারও তালিকাই পুরো নয়। ১৪:৩৪ ও ১৬:১৮ আয়াতের আলোচনায় এ কথা আরও এগিয়েছে। আজ রাতে একটা নিয়ামতের নাম নিন যা চোখে দেখেন, আর একটা যা প্রায় চোখ এড়িয়ে যাচ্ছিল: ঢাকা থেকে যাওয়া একটা দোষ, এসে না পৌঁছানো একটা বিপদ। দুটোর জন্যই আলহামদুলিল্লাহ বলুন। তারপর একটা দান বেছে নিন, এক ঘণ্টা সময়, কিছু টাকা বা কোনো দক্ষতা, আর তা এমন কাজে লাগান যা তিনি ভালোবাসেন।"
+          }
+        ]
+      }
+    ]
+  },
   "31:22": {
     "sections": [
       {

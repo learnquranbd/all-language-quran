@@ -63693,6 +63693,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Keep your thanks undivided: trace each favour back to Allah, answer it with obedience, and ask Him to keep you on the straight path.",
     "lessonBn": "শোকরে কাউকে ভাগ দেবেন না। প্রতিটি নিয়ামতের সূত্র ধরে আল্লাহর কাছে ফিরুন, আনুগত্য দিয়ে তার জবাব দিন, আর সরল পথে টিকে থাকার তাওফিক তাঁর কাছেই চান।"
+  },
+  "31:20": {
+    "reflectionEn": "The sun came up this morning and no one had to ask it. The clouds, the animals, the rivers and the trees all did their work, and people lived on it. The verse asks whether I have seen this. Then it goes further: His favours have been made full over me, outward and inward. The outward ones I can list. The inward ones are harder: a fault He kept covered, a harm that never reached me, the faith still in my heart tonight. After all this, the verse shows someone who argues about Allah with no knowledge, no guidance and no Book in hand. The gifts had been coming to him too. I would rather be found thanking for them than arguing about their Giver.",
+    "reflectionBn": "আজ সকালে সূর্য উঠেছে, কাউকে ডাকতে হয়নি। মেঘ, পশু, নদী, গাছ যে যার কাজ করে গেছে, আর মানুষ তা দিয়েই বেঁচেছে। আয়াতটি জিজ্ঞেস করছে, এসব কি আমি দেখেছি? তারপর আরও এগিয়ে বলছে, তাঁর নিয়ামত আমার উপর পূর্ণ করে দেওয়া হয়েছে, প্রকাশ্যে ও গোপনে। প্রকাশ্যগুলো গুনে বলতে পারি। গোপনগুলো ধরা কঠিন: একটা দোষ যা তিনি ঢেকে রেখেছেন, একটা বিপদ যা আমার কাছে পৌঁছায়ইনি, আজ রাতেও অন্তরে টিকে থাকা ঈমান। এত কিছুর পর আয়াতটি এমন একজনকে দেখায়, যে আল্লাহকে নিয়ে তর্ক করে, অথচ তার হাতে না আছে জ্ঞান, না পথনির্দেশ, না কোনো কিতাব। নিয়ামত তো তার কাছেও আসছিল। আমি চাই, আমাকে যেন এসবের শুকরিয়ায় পাওয়া যায়, এসবের দাতাকে নিয়ে তর্কে নয়।",
+    "pointsEn": [
+      "What served me today without my asking, and did I notice it before this question?",
+      "Which fault of mine has Allah kept covered, and what have I done with the time He gave me?",
+      "Which inward favour, such as faith, understanding or a harm turned away, have I never once thanked Him for?",
+      "When I last spoke about Allah or His religion, did I know what I was saying, or did I only want to win?",
+      "Is there a gift of His, my time, money, health or skill, that I am using for something He dislikes?"
+    ],
+    "pointsBn": [
+      "আজ না চাইতেই কোন কোন জিনিস আমার কাজে লেগেছে? এই প্রশ্নের আগে কি তা খেয়াল করেছিলাম?",
+      "আমার কোন দোষ আল্লাহ ঢেকে রেখেছেন? যে সময়টুকু তিনি দিলেন, তা দিয়ে আমি কী করেছি?",
+      "ঈমান, বোধশক্তি বা সরে যাওয়া কোনো বিপদ, এমন কোন গোপন নিয়ামতের জন্য আমি একবারও শুকরিয়া জানাইনি?",
+      "শেষবার যখন আল্লাহ বা তাঁর দ্বীন নিয়ে কথা বলেছি, জেনে বলেছিলাম, নাকি শুধু জিততে চেয়েছিলাম?",
+      "আমার সময়, টাকা, স্বাস্থ্য বা দক্ষতা, তাঁর দেওয়া এমন কোনো নিয়ামত কি আমি তাঁর অপছন্দের কাজে লাগাচ্ছি?"
+    ],
+    "lessonEn": "Notice the favours you can see and remember the ones you cannot. Thank Allah by loving Him and using His gifts to obey Him, and never argue about Him without knowledge.",
+    "lessonBn": "যে নিয়ামত চোখে পড়ে তা খেয়াল করুন, যা চোখে পড়ে না তাও মনে রাখুন। আল্লাহকে ভালোবেসে, তাঁর দেওয়া জিনিস তাঁর আনুগত্যে লাগিয়ে শুকরিয়া আদায় করুন, আর না জেনে তাঁকে নিয়ে কখনো তর্ক করবেন না।"
   }
 };
 
