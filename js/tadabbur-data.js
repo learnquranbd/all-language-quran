@@ -58533,6 +58533,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "A proof you have seen does not hold you by itself; go back to what made the truth clear, above all when no one is near to remind you.",
     "lessonBn": "প্রমাণ একবার দেখলেই তা আপনাকে ধরে রাখে না। যা দেখে সত্য পরিষ্কার হয়েছিল, তার কাছে বারবার ফিরে যান, বিশেষ করে যখন মনে করিয়ে দেওয়ার মতো কেউ পাশে নেই।"
+  },
+  "2:26": {
+    "reflectionEn": "Someone hears a parable about a gnat and laughs: what could the Lord of all worlds want with something so small? Someone else hears the same words and grows quiet, because the truth has reached them in a shape they can hold. The verse does not trade the example for a grander one to spare anyone's pride. It says that Allah does not shy from striking a parable with a gnat or whatever is above it, and it shows us the two listeners. The parable is one. What differs is how each receives it. So the question moves from the gnat to me. When truth comes in a small, plain or unflattering form, do I look for what it is saying, or for a reason not to hear it?",
+    "reflectionBn": "মশার উপমা শুনে একজন হেসে ওঠে: এত তুচ্ছ জিনিস দিয়ে বিশ্বজগতের রব কী বোঝাবেন? আরেকজন সেই একই কথা শুনে চুপ হয়ে যায়, কারণ সত্যটা তার কাছে এসেছে এমন রূপে, যা সে মুঠোয় ধরতে পারে। কারও অহংকার বাঁচাতে আয়াতটি উপমা পাল্টে বড় কিছু আনে না। সোজা বলে দেয়, মশা হোক বা তার উপরের কিছু, উপমা দিতে আল্লাহ লজ্জা করেন না। তারপর সামনে দাঁড় করায় দুই শ্রোতাকে। উপমা একটাই। তফাত শুধু কে কীভাবে তা নেয়। প্রশ্নটা তাই মশা থেকে সরে আমার দিকে আসে। সত্য যখন ছোট, সাদামাটা বা অপ্রিয় চেহারায় আসে, আমি কি খুঁজি সে কী বলছে, নাকি খুঁজি না শোনার একটা অজুহাত?",
+    "pointsEn": [
+      "Which reminder have I brushed aside lately because of who brought it, or how plainly it was said?",
+      "When I ask why about something in the Qur'an, am I asking so that I can understand it, or so that I can put it down?",
+      "Which parable of the Qur'an have I heard many times without once asking what in my own life it speaks to?",
+      "When a verse stays unclear to me, can I hold it as true and keep learning, without pretending that I have grasped it?",
+      "What small creature did I pass today that could have taught me something if I had stopped to look?"
+    ],
+    "pointsBn": [
+      "সম্প্রতি কোন উপদেশ আমি এড়িয়ে গেছি শুধু কে বলেছে তা দেখে, কিংবা কথাটা খুব সাদামাটা ছিল বলে?",
+      "কুরআনের কোনো কথা নিয়ে যখন কেন জিজ্ঞেস করি, তখন কি বুঝতে চাই, নাকি কথাটা নামিয়ে রাখার ছুতো খুঁজি?",
+      "কুরআনের কোন উপমা বহুবার শুনেছি, অথচ একবারও ভাবিনি আমার জীবনের কোন জায়গাটা নিয়ে সে কথা বলছে?",
+      "কোনো আয়াত বুঝতে না পারলে আমি কি তাকে সত্য জেনে শেখা চালিয়ে যেতে পারি, বুঝে ফেলার ভান না করে?",
+      "আজ কোন ছোট্ট প্রাণীর পাশ দিয়ে চলে গেছি, একটু থেমে দেখলে যে আমাকে কিছু শেখাতে পারত?"
+    ],
+    "lessonEn": "Take the truth in whatever small form Allah sends it, ask in order to understand, and never let the plainness of an example become your excuse for turning away.",
+    "lessonBn": "আল্লাহ যত ছোট জিনিসের উপমাতেই সত্য পাঠান, তা গ্রহণ করুন। প্রশ্ন করুন বোঝার জন্য, আর উপমা সাদামাটা বলে মুখ ফিরিয়ে নেবেন না।"
   }
 };
 

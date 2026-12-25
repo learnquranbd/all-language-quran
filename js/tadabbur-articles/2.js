@@ -1515,6 +1515,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:26": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Book Answers a Complaint",
+          "bn": "আপত্তির জবাব দিচ্ছে কিতাব"
+        },
+        "p": [
+          {
+            "en": "The surah has just set its challenge (2:23), warned of the Fire (2:24) and promised gardens (2:25). Now it turns to a complaint about its own manner of speaking. Ma'arif al-Qur'an explains the link. The earlier verses affirmed that the Qur'an leaves no room for doubt; here an objection of the disbelievers is answered. The word of Allah, they said, would never use contemptible creatures like an ant or a gnat in its parables, when that would embarrass even a man with some sense of dignity.",
+            "bn": "সূরাটি সবে চ্যালেঞ্জ ছুড়েছে (২:২৩), আগুন থেকে সাবধান করেছে (২:২৪), জান্নাতের সুসংবাদ দিয়েছে (২:২৫)। এবার সে ফেরে তার নিজের কথা বলার ধরন নিয়ে তোলা এক আপত্তির দিকে। যোগসূত্রটা মাআরিফুল কুরআন বুঝিয়ে দেয়। আগের আয়াতগুলো জানিয়েছে, কুরআনে সন্দেহের জায়গা নেই। এখানে জবাব এসেছে কাফিরদের এক আপত্তির। তারা বলত, আল্লাহর কালাম হলে তাতে পিঁপড়া বা মশার মতো তুচ্ছ প্রাণীর উপমা থাকত না, সামান্য মর্যাদাবোধ আছে এমন মানুষও তো এতে লজ্জা পেত।"
+          },
+          {
+            "en": "The complaint is quoted inside the verse itself: madha arada Allahu bi-hadha mathalan, what did Allah intend by this as a parable? So the verse moves like a reply: first a statement about Allah, then two groups hearing the same parable, then what it does to each. As-Sa'di hears it so: it is as if this answers whoever objected to parables drawn from lowly things. There is no place here for objecting, he says; this is Allah teaching His servants, and a mercy to them, to be met with acceptance and thanks.",
+            "bn": "আপত্তিটা আয়াতের ভেতরেই তুলে ধরা আছে: মা যা আরাদাল্লাহু বিহাযা মাসালা, এ উপমা দিয়ে আল্লাহ কী বোঝাতে চাইলেন? আয়াতটা তাই এগোয় জবাবের মতো করে। প্রথমে আল্লাহ সম্পর্কে একটি কথা। তারপর একই উপমা শোনা দুটি দল। শেষে কার উপর তার কী প্রভাব। সা'দীও তা-ই শোনেন: তুচ্ছ জিনিসের উপমায় যারা আপত্তি তুলেছিল, এ যেন তাদেরই জবাব। তিনি বলেন, এখানে আপত্তির কোনো জায়গা নেই। এ হলো বান্দাদের প্রতি আল্লাহর শিক্ষা ও রহমত, যা নিতে হয় মেনে আর শুকরিয়া জানিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Objection Was It?",
+          "bn": "আপত্তিটা কারা তুলেছিল"
+        },
+        "p": [
+          {
+            "en": "On the occasion of the verse the early reports part ways. Through as-Suddi's chain, from Ibn 'Abbas, Ibn Mas'ud and other Companions, at-Tabari relates that when Allah struck the parables of the fire-kindler (2:17) and the rainstorm (2:19) for the hypocrites, they said: Allah is higher and more majestic than to strike such parables. Then this verse came down. From Qatada he relates another setting. When Allah mentioned the spider and the fly in His Book, the objectors were the polytheists, or, in a second wording, the people of misguidance.",
+            "bn": "আয়াতটি কোন ঘটনায় নাযিল হলো, এ নিয়ে প্রথম যুগের বর্ণনাগুলো আলাদা আলাদা পথে গেছে। সুদ্দীর সনদে ইবন আব্বাস, ইবন মাসউদ ও আরও কয়েকজন সাহাবী থেকে তাবারী বর্ণনা করেন: আল্লাহ যখন মুনাফিকদের জন্য আগুন জ্বালানো লোকটির (২:১৭) আর ঝড়বৃষ্টির (২:১৯) উপমা দিলেন, তারা বলল, এমন উপমা দেওয়ার চেয়ে আল্লাহ অনেক উঁচু, অনেক মহান। তখন এ আয়াত নাযিল হয়। কাতাদা থেকে তিনি আনেন অন্য প্রেক্ষাপট। আল্লাহ তাঁর কিতাবে মাকড়সা ও মাছির কথা বললে আপত্তি তোলে মুশরিকরা, আরেক বর্ণনার ভাষায় পথভ্রষ্ট লোকেরা।"
+          },
+          {
+            "en": "Al-Qurtubi relates something close to this from 'Ata', from Ibn 'Abbas: the objection came after the gods of the polytheists were likened to a spider's house and shown unable to take back what a fly snatches (29:41 and 22:73). From al-Hasan and Qatada he also relates that the objectors were Jews of the time; al-Baghawi gives that version first, then the polytheists under it is said. These are reports about one objection, not a portrait of any people. A further view, from ar-Rabi' ibn Anas, comes below.",
+            "bn": "কুরতুবী আতার সূত্রে ইবন আব্বাস থেকে এর কাছাকাছি একটি বর্ণনা আনেন। মুশরিকদের উপাস্যদের যখন মাকড়সার ঘরের সঙ্গে তুলনা করা হলো, আর দেখানো হলো মাছি কিছু ছিনিয়ে নিলে তারা তা ফেরাতেও পারে না (২৯:৪১ ও ২২:৭৩), তখনই আপত্তিটা ওঠে। হাসান ও কাতাদা থেকে তিনি এ-ও আনেন যে আপত্তিকারীরা ছিল সে সময়ের ইহুদি। বাগাভী এ বর্ণনাটি আগে দেন, তারপর 'বলা হয়' বলে মুশরিকদের কথা। এগুলো একটি আপত্তি নিয়ে কয়েকটি বর্ণনা, কোনো জাতির পরিচয় নয়। রাবী ইবন আনাসের আরেকটি মত সামনে আসছে।"
+          },
+          {
+            "en": "At-Tabari prefers the first. The parables just before this verse, in this very surah, were struck for the hypocrites, so the answer belongs to them more than to parables in other surahs. Ibn Kathir reports that choice, calls it closest to the surah, and finds it fitting. He also notes that the wording which names the polytheists hints at a Makkan verse, which this is not, so he holds Qatada's other wording nearer. None of the commentaries read here grades these chains, and the difference is reported here, not settled.",
+            "bn": "তাবারী প্রথম মতটিকে অগ্রাধিকার দেন। এ আয়াতের ঠিক আগে, এ সূরাতেই, উপমাগুলো দেওয়া হয়েছে মুনাফিকদের জন্য। তাই জবাবটা অন্য সূরার উপমার চেয়ে এগুলোর সঙ্গেই বেশি মানায়। ইবন কাসীর এ পছন্দের কথা উল্লেখ করে বলেন, সূরার সঙ্গে এটাই সবচেয়ে ঘনিষ্ঠ, আর তা মানানসই। তিনি আরও খেয়াল করেন, যে ভাষায় মুশরিকদের নাম আছে তা মাক্কী আয়াতের ইঙ্গিত দেয়, অথচ এ আয়াত মাক্কী নয়। তাই কাতাদার অন্য ভাষ্যটি তাঁর কাছে বেশি কাছাকাছি। এখানে পড়া কোনো তাফসীরই এসব সনদের মান বলেনি। মতভেদটা তাই এখানে তুলে ধরা হলো, মীমাংসা করা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Shyness Means Here",
+          "bn": "এখানে লজ্জা মানে কী"
+        },
+        "p": [
+          {
+            "en": "La yastahyi: He does not shy away. What does that mean, said of Allah? Al-Qurtubi lists the answers given: He does not fear; He does not leave it; He does not refrain. The root sense of the word, he says, is to shrink from a thing for fear of falling into something ugly, and that is impossible for Allah. At-Tabari relates the first answer from someone credited with knowledge of the Arabs' language, who pointed to 33:37 and read its word for fear as shyness.",
+            "bn": "লা ইয়াসতাহয়ী: তিনি লজ্জা করেন না। আল্লাহর বেলায় এ কথার মানে কী? কুরতুবী উত্তরগুলো সাজান: তিনি ভয় করেন না; তিনি তা ছেড়ে দেন না; তিনি বিরত থাকেন না। তাঁর মতে শব্দটির মূল অর্থ মন্দ কিছুতে জড়িয়ে পড়ার ভয়ে কোনো কিছু থেকে গুটিয়ে যাওয়া, আর আল্লাহর ক্ষেত্রে তা অসম্ভব। প্রথম উত্তরটি তাবারী আনেন আরবি ভাষায় পারদর্শী বলে পরিচিত একজনের কাছ থেকে। তিনি প্রমাণ দেন ৩৩:৩৭ আয়াত দিয়ে, যেখানে ভয়ের শব্দটিকে তিনি লজ্জার অর্থে পড়েন।"
+          },
+          {
+            "en": "Others use nearer words. Ibn Kathir: He does not disdain it. Al-Baghawi: He does not leave it, and shyness does not hold Him back. The Muyassar: Allah is not shy of the truth, so He mentions anything, little or much. Al-Qurtubi brings Sahih Muslim (313a), where Umm Sulaym opens a delicate question to the Prophet ﷺ by saying that Allah is not shy of the truth. He explains it: Allah does not command shyness about the truth, nor refrain from mentioning it. The Qur'an says the same of Allah in 33:53.",
+            "bn": "অন্যরা আরও কাছের শব্দ বেছে নেন। ইবন কাসীর: তিনি একে হেয় মনে করেন না। বাগাভী: তিনি তা ছেড়ে দেন না, লজ্জাও তাঁকে আটকায় না। আল-মুয়াসসার: সত্যের ব্যাপারে আল্লাহ লজ্জা করেন না, তাই কম হোক বা বেশি, যেকোনো কিছুর কথা তিনি বলেন। কুরতুবী আনেন সহীহ মুসলিমের (৩১৩ক) একটি বর্ণনা, যেখানে উম্মে সুলাইম নবী ﷺ-এর কাছে সংকোচের এক প্রশ্ন শুরু করেন এই বলে যে আল্লাহ সত্যের ব্যাপারে লজ্জা করেন না। কুরতুবীর ব্যাখ্যা: আল্লাহ সত্য নিয়ে লজ্জা করতে বলেন না, তা উল্লেখ করতেও বিরত থাকেন না। ৩৩:৫৩ আয়াতে কুরআনও আল্লাহ সম্পর্কে এ কথাই বলে।"
+          },
+          {
+            "en": "Then an yadriba mathalan ma. To strike a parable, at-Tabari says, is to make clear and describe, as in 30:28, He strikes for you a parable from yourselves; and a mathal is a likeness. Of the little word ma, Ibn Kathir says it marks smallness: any parable at all, by anything at all, small or large. As-Sa'di glosses it as whichever parable it may be, because parables carry wisdom and make the truth plain. The size of the picture, then, says nothing about the size of what it teaches.",
+            "bn": "তারপর আন ইয়াদরিবা মাসালাম মা। তাবারী বলেন, উপমা দেওয়া মানে স্পষ্ট করা ও বর্ণনা করা, যেমন ৩০:২৮ আয়াতে: তিনি তোমাদের জন্য তোমাদের নিজেদের মধ্য থেকেই উপমা দেন। আর মাসাল মানে সদৃশ কিছু। ছোট্ট মা শব্দটি নিয়ে ইবন কাসীর বলেন, এটি অল্পতা বোঝায়: যেকোনো উপমা, যা দিয়েই হোক, ছোট বা বড়। সা'দীর ব্যাখ্যা, উপমা যেমনই হোক, কারণ উপমার ভেতরে থাকে হিকমত, আর তা সত্যকে পরিষ্কার করে। ছবিটা কত ছোট, তা দিয়ে তাই শিক্ষাটা কত বড় তা মাপা যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Weakest Thing Allah Made",
+          "bn": "আল্লাহর সবচেয়ে দুর্বল সৃষ্টি"
+        },
+        "p": [
+          {
+            "en": "The creature named is ba'uda, a gnat. Al-Qurtubi traces the word to cutting a piece from meat, and passes on from al-Jawhari that it was so called for its smallness. Al-Baghawi hears in it ba'd, a part: gnats are the small ones among the baqq, biting insects, as though each were a part of them. In at-Tabari, Qatada calls it the weakest thing Allah created, and Ibn Jurayj says much the same.",
+            "bn": "যে প্রাণীর নাম এসেছে তা বা'উদা, অর্থাৎ মশা। কুরতুবীর মতে শব্দটির মূলে আছে মাংস থেকে টুকরা কাটার অর্থ। জাওহারীর সূত্রে তিনি জানান, ছোট বলেই এর এ নাম। বাগাভী এতে শোনেন বা'দ, অর্থাৎ অংশ: বাক্ক নামের কামড়ানো পোকাদের মধ্যে মশা ছোট, যেন সে তাদেরই একটা অংশ। তাবারীতে কাতাদা একে বলেন আল্লাহর সৃষ্টির মধ্যে সবচেয়ে দুর্বল, ইবন জুরাইজও প্রায় তা-ই বলেন।"
+          },
+          {
+            "en": "At-Tabari then guards against a misreading. The verse is not news about the gnat itself, as if Allah had said only that this one creature may appear in a parable. Being the weakest, it was singled out to stand for the least, so the news covers the smallest parables and the greatest, without limit. Allah strikes them as a test for His servants, to set those who believe in them apart from those who deny. That is how, he argues, a verse about a gnat can answer a complaint about a fire and a rainstorm.",
+            "bn": "এরপর তাবারী একটি ভুল বোঝা ঠেকান। আয়াতটা শুধু মশা নিয়ে খবর নয়, যেন আল্লাহ কেবল এ প্রাণীটির উপমার কথাই বলেছেন। সবচেয়ে দুর্বল বলেই মশাকে বেছে নেওয়া হয়েছে তুচ্ছতমের প্রতিনিধি হিসেবে। তাই খবরটা সবচেয়ে ছোট থেকে সবচেয়ে বড় সব উপমাকেই ধরে, কোনো সীমা ছাড়া। আল্লাহ এসব উপমা দেন বান্দাদের পরীক্ষা হিসেবে, যাতে বিশ্বাসীরা অস্বীকারকারীদের থেকে আলাদা হয়ে যায়। তাঁর যুক্তি, এভাবেই মশার আয়াত আগুন আর ঝড়বৃষ্টির উপমা নিয়ে তোলা আপত্তির জবাব হতে পারে।"
+          },
+          {
+            "en": "Ar-Rabi' ibn Anas saw a picture in the gnat itself. This, he said, is a parable Allah struck for the world: the gnat lives as long as it is hungry, and when it grows fat it dies. So it is with the people for whom this parable was struck; when they have drunk their fill of the world, Allah seizes them. Then he recited 6:44, where the gates of everything are opened to those who forgot, until they are taken suddenly. At-Tabari records this view but does not choose it.",
+            "bn": "রাবী ইবন আনাস মশার ভেতরেই একটা ছবি দেখেছেন। তিনি বলেন, এ হলো দুনিয়ার জন্য আল্লাহর দেওয়া উপমা: মশা যতক্ষণ ক্ষুধার্ত ততক্ষণই বাঁচে, পেট ভরে মোটা হলেই মরে। যাদের জন্য এ উপমা, তাদের অবস্থাও তা-ই। দুনিয়া দিয়ে তারা যখন কানায় কানায় ভরে ওঠে, আল্লাহ তাদের পাকড়াও করেন। তারপর তিনি পড়েন ৬:৪৪ আয়াত, যেখানে ভুলে যাওয়া লোকদের জন্য সব কিছুর দরজা খুলে দেওয়া হয়, তারপর হঠাৎ তাদের ধরা হয়। তাবারী মতটি উল্লেখ করেছেন, তবে বেছে নেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Above the Gnat, or Below",
+          "bn": "মশার উপরে, নাকি নিচে"
+        },
+        "p": [
+          {
+            "en": "Fama fawqaha: and what is above it. Above it in which direction? Two old answers stand. The first: larger than it. At-Tabari chooses this and builds it on Qatada and Ibn Jurayj. If the gnat is the weakest of creation, it is the end point of smallness, so whatever is above it can only be greater. Al-Qurtubi gives this reading from the same two men. Al-Baghawi explains the words first by the fly and the spider.",
+            "bn": "ফামা ফাওকাহা: আর যা তার উপরে। উপরে মানে কোন দিকে? পুরোনো দুটি উত্তর পাশাপাশি আছে। প্রথমটি: মশার চেয়ে বড়। তাবারী এটাই বেছে নেন, আর ভিত্তি করেন কাতাদা ও ইবন জুরাইজের কথার উপর। মশা যদি সবচেয়ে দুর্বল সৃষ্টি হয়, তবে ক্ষুদ্রতার শেষ সীমা সে-ই। তার উপরে যা আছে, তা কেবল বড়ই হতে পারে। কুরতুবীও এ দুজনের কাছ থেকেই মতটি আনেন। বাগাভী প্রথমে কথাটির ব্যাখ্যা করেন মাছি ও মাকড়সা দিয়ে।"
+          },
+          {
+            "en": "The second: above it in smallness, so slighter still. Al-Qurtubi gives this to al-Kisa'i, Abu 'Ubayda and others, and al-Baghawi cites Abu 'Ubayda too. Arabic does speak this way. Someone asks, do you find him short? and is told, or above that, meaning shorter than you think. Ibn Kathir's example is a man described as mean and miserly, of whom a listener says: yes, and he is above that. He adds from ar-Razi that most of the careful scholars hold it. At-Tabari sets it aside as contrary to the commentators whose knowledge is approved.",
+            "bn": "দ্বিতীয়টি: ক্ষুদ্রতায় তার উপরে, অর্থাৎ আরও তুচ্ছ। কুরতুবী এ মত দেন কিসাঈ, আবু উবাইদা ও অন্যদের নামে, বাগাভীও আবু উবাইদার কথা আনেন। আরবিতে এভাবে বলার চল আছে। কেউ জিজ্ঞেস করল, তোমার কি তাকে খাটো মনে হয়? উত্তর এল, কিংবা তারও উপরে, অর্থাৎ তুমি যা ভাবছ তার চেয়েও খাটো। ইবন কাসীরের উদাহরণ এমন এক লোক, যাকে নীচ ও কৃপণ বলা হলো, আর শ্রোতা বলল: হ্যাঁ, সে তারও উপরে। রাযীর সূত্রে তিনি যোগ করেন, অধিকাংশ গবেষক আলিম এ মতের। তাবারী মতটি সরিয়ে রাখেন, কারণ তাঁর বিচারে তা নির্ভরযোগ্য তাফসীরবিদদের ব্যাখ্যার বিপরীত।"
+          },
+          {
+            "en": "Ibn Kathir sets a hadith beside each side. For the larger reading he cites Muslim (2572a), where the same words, fama fawqaha, follow a thorn that pricks a Muslim: a rank is written for him and a sin erased. The article on 42:30 gives its wording. For the smaller reading he brings a report on how little this world weighs; at-Tirmidhi (2320) grades it sahih gharib, so it is only mentioned here. Neither hadith is about this verse, and neither reading is preferred here.",
+            "bn": "দুই মতের পাশেই ইবন কাসীর একটি করে হাদীস রাখেন। বড় অর্থের পক্ষে তিনি আনেন মুসলিম (২৫৭২ক), যেখানে মুসলিমের গায়ে কাঁটা ফোটার কথার পর ঠিক এ শব্দগুলোই এসেছে, ফামা ফাওকাহা। তাতে তার জন্য একটি মর্যাদা লেখা হয়, একটি গুনাহ মুছে যায়। হাদীসটির পূর্ণ ভাষ্য আছে ৪২:৩০ আয়াতের আলোচনায়। ছোট অর্থের পক্ষে তিনি আনেন দুনিয়া কত হালকা, সে বিষয়ের একটি বর্ণনা। তিরমিযী (২৩২০) একে সহীহ গরীব বলেছেন, তাই এখানে শুধু উল্লেখ করা হলো। কোনো হাদীসই এ আয়াত নিয়ে নয়, আর এখানে কোনো মতকেই এগিয়ে রাখা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Listeners, One Parable",
+          "bn": "উপমা এক, শ্রোতা দুই"
+        },
+        "p": [
+          {
+            "en": "As for those who believe, they know that it is the truth from their Lord. In at-Tabari, Qatada explains: they know it is the speech of ar-Rahman and the truth from Allah. As-Sa'di describes how that knowing works. Believers try to understand the parable and reflect on it. If they grasp what it holds in detail, their knowledge and faith grow. If they do not, they still know that it is true, though the way it is true stays hidden from them, since Allah did not strike it for nothing.",
+            "bn": "যারা ঈমান এনেছে, তারা জানে এ তাদের রবের পক্ষ থেকে সত্য। তাবারীতে কাতাদা ব্যাখ্যা করেন: তারা জানে এ রহমানের কালাম, আল্লাহর পক্ষ থেকে আসা সত্য। এই জানা কীভাবে কাজ করে, সা'দী তা বর্ণনা করেন। মুমিনরা উপমাটা বোঝার চেষ্টা করে, তা নিয়ে ভাবে। ভেতরের কথা বিস্তারিত বুঝে ফেললে তাদের জ্ঞান ও ঈমান বাড়ে। না বুঝলেও তারা জানে এটা সত্য, শুধু কোন দিক থেকে সত্য তা তাদের কাছে আড়ালে থাকে। কারণ আল্লাহ তা অকারণে দেননি।"
+          },
+          {
+            "en": "The others meet the same words with a question. Al-Qurtubi calls it denial in the form of asking; the Muyassar has them mocking: what does Allah want with these lowly insects? At-Tabari takes them to be the hypocrites first, who covered over what they knew to be true, and whoever was like them. Ibn Kathir compares 74:31, where the same sentence comes from those with sickness in their hearts and from the disbelievers. A believer may be puzzled too, but he asks in order to learn.",
+            "bn": "অন্যরা সেই একই কথার জবাব দেয় প্রশ্ন দিয়ে। কুরতুবী বলেন, প্রশ্নের চেহারায় এ আসলে অস্বীকার। আল-মুয়াসসারের বর্ণনায় তারা ঠাট্টা করে বলে, এসব তুচ্ছ পোকামাকড় দিয়ে আল্লাহ কী বোঝাতে চান? তাবারীর মতে তারা প্রথমত মুনাফিক, যারা সত্য জেনেও ঢেকে রেখেছিল, আর যারা তাদের মতো। ইবন কাসীর মিলিয়ে দেখেন ৭৪:৩১ আয়াত, যেখানে একই কথা আসে যাদের অন্তরে রোগ আছে তাদের আর কাফিরদের মুখে। মুমিনও ধাঁধায় পড়তে পারে, তবে সে জিজ্ঞেস করে শেখার জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Many Led Astray, Many Guided",
+          "bn": "অনেকের গোমরাহী, অনেকের হিদায়াত"
+        },
+        "p": [
+          {
+            "en": "Yudillu bihi kathiran wa yahdi bihi kathira: He leads many astray by it and guides many by it. Whose words are these? Some took them as the objectors still speaking, asking what Allah wants with a parable that divides people so. Al-Qurtubi finds it more fitting that they are news from Allah. At-Tabari holds the same and argues from 74:31, where the identical question is followed by Allah's own statement: thus Allah leads astray whom He wills and guides whom He wills.",
+            "bn": "ইউদিল্লু বিহী কাসীরাও ওয়া ইয়াহদী বিহী কাসীরা: এ দিয়ে তিনি অনেককে পথভ্রষ্ট করেন, আর এ দিয়েই অনেককে পথ দেখান। কথাগুলো কার? কেউ কেউ ধরেছেন, আপত্তিকারীরাই এখনো বলছে: যে উপমা মানুষকে এভাবে ভাগ করে, তা দিয়ে আল্লাহ কী চান? কুরতুবীর কাছে বেশি মানানসই হলো, এ আল্লাহর দেওয়া খবর। তাবারীরও একই মত। তাঁর যুক্তি ৭৪:৩১ আয়াত, যেখানে হুবহু একই প্রশ্নের পর আসে আল্লাহর নিজের কথা: এভাবেই আল্লাহ যাকে চান পথভ্রষ্ট করেন, আর যাকে চান পথ দেখান।"
+          },
+          {
+            "en": "How does one parable do both? At-Tabari explains that those led astray sink deeper by denying what they already knew to be true, while the guided are given more guidance and more faith by confirming it. As-Sa'di recalls 9:124 and 9:125, where one surah brings joy to some and deepens the stain in others. The Muyassar says the purpose is a test that tells the believer from the disbeliever, and that Allah wrongs no one. How Allah's leading astray relates to human choice is a long debate among theologians; this article takes no side in it.",
+            "bn": "এক উপমা দুই কাজ করে কীভাবে? তাবারীর ব্যাখ্যা, যারা পথভ্রষ্ট হয় তারা জানা সত্য অস্বীকার করে আরও গভীরে তলিয়ে যায়। আর যারা হিদায়াত পায়, তারা সেই সত্য মেনে নেয় বলে তাদের হিদায়াত ও ঈমান আরও বাড়ে। সা'দী মনে করিয়ে দেন ৯:১২৪ ও ৯:১২৫ আয়াত, যেখানে একই সূরা কাউকে আনন্দ দেয়, আর কারও ভেতরের কলুষ বাড়ায়। আল-মুয়াসসার বলে, উদ্দেশ্য হলো পরীক্ষা, যাতে মুমিন আর কাফির আলাদা হয়ে যায়, আর আল্লাহ কারও উপর জুলুম করেন না। আল্লাহর পথভ্রষ্ট করা আর মানুষের নিজের বেছে নেওয়ার সম্পর্ক নিয়ে কালামবিদদের দীর্ঘ বিতর্ক আছে। এ লেখা তাতে কোনো পক্ষ নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Only the Fasiqin, It Says",
+          "bn": "শুধু ফাসিকরাই, বলছে আয়াত"
+        },
+        "p": [
+          {
+            "en": "The verse closes by naming who goes astray by the parable: none but the fasiqin. At-Tabari gives the root: fisq is coming out of a thing, as a ripe date comes out of its skin, so the hypocrite and the disbeliever are called fasiq for coming out of obedience to their Lord. He cites 18:50, where the same verb is used of Iblis. Qatada puts it in a line: they came out of obedience, so Allah led them astray upon it. As-Sa'di calls this justice from Him, since they had made fisq their settled trait. 2:27 goes on to describe them by their deeds.",
+            "bn": "উপমাটির কারণে কারা পথ হারায়, আয়াত তা বলেই শেষ হয়: শুধু ফাসিকরা। তাবারী শব্দের মূল ধরিয়ে দেন। ফিসক মানে কোনো কিছু থেকে বেরিয়ে আসা, যেমন পাকা খেজুর খোসা ছেড়ে বেরিয়ে আসে। রবের আনুগত্য থেকে বেরিয়ে যায় বলেই মুনাফিক ও কাফিরকে ফাসিক বলা হয়। তিনি আনেন ১৮:৫০ আয়াত, যেখানে ইবলীসের বেলায় একই ক্রিয়া এসেছে। কাতাদা এক কথায় বলেন: তারা আনুগত্য ছেড়ে বেরিয়ে গেছে, তাই তার উপরেই আল্লাহ তাদের পথভ্রষ্ট করেছেন। সা'দী একে বলেন তাঁর পক্ষ থেকে ইনসাফ, কারণ ফিসককেই তারা নিজেদের স্থায়ী স্বভাব বানিয়েছিল। ২:২৭ আয়াত তাদের পরিচয় দেয় কাজ দিয়ে।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: objectors of its own time, and the trait behind their objection. It licenses nothing against any living person or community, and no one may use it to call a neighbour misguided or to silence an honest question. Ma'arif al-Qur'an draws from it that a teacher may use a lowly example when it serves guidance. The listener's part is harder: when the truth comes to me in a small picture, do I ask what it is for, or why it was not grander?",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি তা-ই বর্ণনা করে যা পাঠে আছে: সে সময়ের আপত্তিকারীদের কথা, আর আপত্তির পেছনের স্বভাব। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। প্রতিবেশীকে পথভ্রষ্ট বলতে বা কারও সৎ প্রশ্ন থামিয়ে দিতে একে ব্যবহার করা চলে না। মাআরিফুল কুরআন এ থেকে নেয়, হিদায়াতের কাজে লাগলে শিক্ষক তুচ্ছ জিনিসের উদাহরণও দিতে পারেন। শ্রোতার কাজটা আরও কঠিন: সত্য যখন ছোট এক ছবিতে আমার কাছে আসে, আমি কি জানতে চাই ছবিটা কেন দেওয়া হলো, নাকি কেন আরও বড় কিছু দেওয়া হলো না?"
+          }
+        ]
+      }
+    ]
+  },
   "2:27": {
     "sections": [
       {
