@@ -58893,6 +58893,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "You will always follow someone, so let what Allah has sent down lead you, and walk behind those who understand it and live by it.",
     "lessonBn": "আপনি কারও না কারও পেছনে চলবেনই। তাই আল্লাহ যা নাযিল করেছেন তাকেই সামনে রাখুন, আর তাদের পেছনে হাঁটুন যারা তা বোঝেন ও মেনে চলেন।"
+  },
+  "2:119": {
+    "reflectionEn": "You tell someone the truth as gently as you know how, and they walk away. That night the questions start. Was it my tone? Should I have pressed harder? This verse was spoken to the best of all who ever carried a message. He was sent with the truth, to give good news and to warn, and he was told he would not be asked about the people of the Fire. His task had an edge, and Allah drew it. That edge never excuses silence, because it comes after the message has been given. But once I have spoken honestly and kindly, the answer belongs to the other person and the reckoning to Allah. What have I left unsaid, and what am I carrying that was never mine?",
+    "reflectionBn": "যতটা নরম করে পারা যায়, কাউকে সত্য কথাটা বললেন। সে মুখ ফিরিয়ে চলে গেল। রাতে শুয়ে প্রশ্নগুলো শুরু হয়। আমার বলার ধরনে কি ভুল ছিল? আরও জোর দিয়ে বলা উচিত ছিল? এ আয়াত বলা হয়েছে তাঁকে, যাঁর চেয়ে ভালো করে কেউ কোনোদিন বার্তা পৌঁছায়নি। তাঁকে পাঠানো হলো সত্য দিয়ে, সুসংবাদ দিতে আর সতর্ক করতে। তারপর জানানো হলো, আগুনের অধিবাসীদের ব্যাপারে তাঁকে জিজ্ঞাসা করা হবে না। তাঁর কাজের একটা সীমা ছিল, আর সে সীমা টেনে দিয়েছেন আল্লাহ। এই সীমা চুপ থাকার অজুহাত নয়, কারণ তা আসে বার্তা পৌঁছানোর পরে। তবে সৎভাবে, দরদ দিয়ে বলা হয়ে গেলে সাড়া দেওয়া না-দেওয়া তার ব্যাপার, আর হিসাব আল্লাহর। কোন কথাটা আমি এখনো বলিনি? আর কোন বোঝা বয়ে বেড়াচ্ছি, যা কখনো আমার ছিলই না?",
+    "pointsEn": [
+      "Is there a truth I owe someone that I have kept putting off, and what would a kind way of saying it sound like?",
+      "When I remind people, do they hear good news from me as often as they hear a warning?",
+      "Whose choices am I blaming myself for, although I have already said and done what I could?",
+      "Have I ever spoken as if I knew where a particular person will end up in the Hereafter?",
+      "Who have I quietly given up on, although their heart may still change?"
+    ],
+    "pointsBn": [
+      "কোন সত্য কথাটা কাউকে বলা আমার দায়িত্ব ছিল, অথচ বারবার পিছিয়ে দিচ্ছি? দরদ দিয়ে বললে কথাটা কেমন শোনাত?",
+      "মানুষকে যখন মনে করিয়ে দিই, তারা কি আমার মুখে সতর্কবাণীর মতো সুসংবাদও শোনে?",
+      "যা বলার আর করার ছিল সবই করেছি, তবু কার সিদ্ধান্তের জন্য আমি এখনো নিজেকে দোষ দিচ্ছি?",
+      "আমি কি কখনো এমনভাবে কথা বলেছি, যেন অমুক মানুষটা আখিরাতে কোথায় যাবে তা আমার জানা?",
+      "কার ব্যাপারে মনে মনে হাল ছেড়ে দিয়েছি, অথচ তার অন্তর এখনো বদলাতে পারে?"
+    ],
+    "lessonEn": "Pass on the truth with its good news and its warning, honestly and kindly, then leave people's answer and their reckoning to Allah; never decide for Him who belongs to the Fire.",
+    "lessonBn": "সুসংবাদ আর সতর্কবাণী মিলিয়ে সত্যটা সৎভাবে, দরদ দিয়ে পৌঁছে দিন। তারপর মানুষের সাড়া আর হিসাব আল্লাহর হাতে ছেড়ে দিন। কে আগুনের অধিবাসী, সে ফয়সালা নিজে করতে যাবেন না।"
   }
 };
 

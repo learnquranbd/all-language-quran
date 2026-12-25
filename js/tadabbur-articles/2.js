@@ -9651,6 +9651,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:119": {
+    "sections": [
+      {
+        "h": {
+          "en": "Ten Words Between Two Demands",
+          "bn": "দুই দাবির মাঝখানে দশটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Inna arsalnaka bil-haqqi bashiran wa nadhiran, wa la tus'alu 'an ashab al-jahim: We have sent you with the truth, a bringer of good news and a warner, and you will not be asked about the companions of Hellfire. The Arabic is ten words. Just before them, in 2:118, people who do not know demand that Allah speak to them or that a sign come. Just after, in 2:120, others will not be pleased until he follows their way. Between the two demands Allah turns to His Messenger ﷺ and tells him what his task is, and where it stops.",
+            "bn": "ইন্না আরসালনাকা বিল হাক্কি বাশীরাও ওয়া নাযীরা, ওয়া লা তুসআলু আন আসহাবিল জাহীম: আমি আপনাকে সত্যসহ পাঠিয়েছি, সুসংবাদদাতা ও সতর্ককারী করে, আর জাহান্নামবাসীদের ব্যাপারে আপনাকে জিজ্ঞাসা করা হবে না। আরবিতে মোটে দশটি শব্দ। ঠিক আগে, ২:১১৮ আয়াতে, যারা জানে না তারা দাবি তোলে: আল্লাহ তাদের সঙ্গে কথা বলুন, নয়তো কোনো নিদর্শন আসুক। ঠিক পরে, ২:১২০ আয়াতে, অন্যরা তাঁর উপর খুশি হবে না, যতক্ষণ না তিনি তাদের পথ ধরেন। এই দুই দাবির মাঝখানে আল্লাহ তাঁর রাসূল ﷺ-এর দিকে ফেরেন। বলে দেন তাঁর কাজ কী, আর সে কাজের সীমা কোথায়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an reads this turn as consolation. The verse before had implied that those who kept denying the Prophet ﷺ did so out of malice and ignorance, and that reform was not to be expected of them. He had been sent as a mercy for all the worlds, so the thought was likely to grieve him. Allah therefore assures him that he will not answer for people who choose the road to Hell: let him go on with his own work, without worrying over who accepts it. The article on 26:3 follows that grief closely.",
+            "bn": "মাআরিফুল কুরআন এই ফেরাকে দেখে সান্ত্বনা হিসেবে। আগের আয়াতের ইঙ্গিত ছিল, যারা নবী ﷺ-কে অস্বীকার করেই চলেছে তারা তা করছে বিদ্বেষ আর অজ্ঞতা থেকে, তাদের শোধরানোর আশা করা যায় না। অথচ তিনি প্রেরিত হয়েছেন সারা জগতের জন্য রহমত হয়ে। কথাটা তাই তাঁকে কষ্ট দেওয়ারই কথা। আল্লাহ তখন তাঁকে আশ্বস্ত করেন: যারা নিজের ইচ্ছায় জাহান্নামের পথ ধরে, তাদের জন্য তাঁকে জবাবদিহি করতে হবে না। তিনি নিজের কাজ করে যাবেন, কে মানল সে চিন্তা তাঁর নয়। সেই কষ্টের কথা ২৬:৩ আয়াতের লেখায় বিস্তারিত আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What He Was Sent Carrying",
+          "bn": "কী নিয়ে তিনি প্রেরিত হলেন"
+        },
+        "p": [
+          {
+            "en": "He is sent bil-haqq, with the truth, and the commentators do not all fill that word the same way. At-Tabari takes it as Islam: We sent you with Islam, the religion besides which I accept no other, and that is the truth. The Muyassar, close to him, adds that this religion is backed by proofs and miracles. Al-Baghawi's own gloss is truthfulness, as in 10:53, where people ask the Prophet ﷺ, is it true? Beside it he sets the answers of others, each with a verse of its own.",
+            "bn": "তিনি প্রেরিত বিল হাক্ক, সত্যসহ। এই সত্য বলতে কী বোঝায়, তাতে তাফসীরকারেরা সবাই এক কথা বলেন না। তাবারী বলেন, সত্য মানে ইসলাম: আমি আপনাকে ইসলাম দিয়ে পাঠিয়েছি, যা ছাড়া আর কোনো দ্বীন আমি কারও কাছ থেকে কবুল করি না। মুয়াসসারও কাছাকাছি কথা বলে, সঙ্গে যোগ করে যে এ দ্বীনের পেছনে আছে দলিল ও মুজিযা। বাগাভী নিজে অর্থ করেন সত্যবাদিতা, যেমন ১০:৫৩ আয়াতে লোকে নবী ﷺ-কে জিজ্ঞেস করে, এটা কি সত্য? এরপর তিনি অন্যদের উত্তরগুলো পাশে রাখেন, প্রতিটির সঙ্গে আলাদা আয়াত।"
+          },
+          {
+            "en": "Ibn 'Abbas (RA), as al-Baghawi relays him, said it is the Qur'an, with 50:5 as proof: they denied the truth when it came to them. Ibn Kaysan said it is Islam and its laws, from 17:81, say: the truth has come. Muqatil heard another sense: We did not send you for nothing, just as 15:85 says that the heavens and the earth were created only with truth. The other answers name what the Messenger ﷺ carried; Muqatil's names the purpose behind his being sent.",
+            "bn": "বাগাভীর বর্ণনায় ইবন আব্বাস (রাঃ) বলেছেন, এই সত্য হলো কুরআন। প্রমাণ ৫০:৫ আয়াত: সত্য যখন তাদের কাছে এল, তারা তা অস্বীকার করল। ইবন কাইসান বলেছেন, ইসলাম ও তার বিধিবিধান। তাঁর দলিল ১৭:৮১: বলুন, সত্য এসেছে। মুকাতিল শুনেছেন অন্য অর্থ: আমি আপনাকে অনর্থক পাঠাইনি। ১৫:৮৫ আয়াত যেমন বলে, আসমান ও জমিন সৃষ্টি হয়েছে কেবল সত্যসহ। অন্য উত্তরগুলো বলে রাসূল ﷺ কী নিয়ে এসেছেন, আর মুকাতিলের উত্তর বলে কেন তাঁকে পাঠানো হলো।"
+          },
+          {
+            "en": "Bashiran wa nadhiran, a bringer of good news and a warner, is a pair opened at length under 33:45, 35:24 and 48:8. At-Tabari's point here is that each half reaches into both worlds: help now, then reward and lasting bliss, for whoever follows him; disgrace and lowliness now, then a humiliating punishment, for whoever throws the message back. Ibn Kathir begins with a report through Ibn Abi Hatim, which he does not grade, raising a gloss of the pair to the Prophet ﷺ. His closing theme, the Prophet's ﷺ description in the Torah, is told under 7:157.",
+            "bn": "বাশীরাও ওয়া নাযীরা, সুসংবাদদাতা ও সতর্ককারী। এই জোড়ার কথা ৩৩:৪৫, ৩৫:২৪ ও ৪৮:৮ আয়াতের লেখায় বিস্তারিত আছে। তাবারী এখানে দেখান, দুটো খবরই দুনিয়া আর আখিরাত দুই জায়গায় পৌঁছায়। যে তাঁর অনুসরণ করে, তার জন্য এখানে সাহায্য, পরে সওয়াব ও স্থায়ী নিয়ামত। যে বার্তা ফিরিয়ে দেয়, তার জন্য এখানে লাঞ্ছনা ও হীনতা, পরে অপমানকর শাস্তি। ইবন কাসীর শুরু করেন ইবন আবী হাতিমের এক বর্ণনা দিয়ে, যেখানে এই জোড়ার ব্যাখ্যা নবী ﷺ পর্যন্ত পৌঁছানো হয়েছে। বর্ণনাটির মান তিনি বলেননি। শেষে আনেন তাওরাতে নবী ﷺ-এর বিবরণ, যা ৭:১৫৭ আয়াতের লেখায় আগেই এসেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Signs in One Sending",
+          "bn": "এক পাঠানোয় তিনটি নিদর্শন"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di stays longest on the opening words. He calls the verse short and comprehensive, gathering the signs that show the Prophet ﷺ is truthful and what he brought is sound. They come down to three, he says: the sending itself, the Messenger's life and conduct, and what he brought of the Qur'an and the Sunnah. The first two he finds inside We have sent you, and the third inside with the truth. The people of 2:118 had just asked for a sign. The link is this page's own, but by his count the very next verse is full of them.",
+            "bn": "শুরুর কথাগুলোতে সবচেয়ে বেশি সময় দেন সা'দী। তাঁর ভাষায় আয়াতটি ছোট, অথচ সবকিছু ধরে রাখা। নবী ﷺ যে সত্যবাদী আর তাঁর আনা বিষয় যে সঠিক, তার নিদর্শনগুলো এখানে জড়ো হয়েছে। সেগুলোকে তিনি তিনটি ভাগে গোছান: খোদ তাঁকে পাঠানো, তাঁর জীবন ও আচরণ, আর তিনি যে কুরআন ও সুন্নাহ এনেছেন। প্রথম দুই ভাগ তিনি পান 'আমি আপনাকে পাঠিয়েছি' কথাটির ভেতরে, শেষেরটি 'সত্যসহ' কথাটিতে। ২:১১৮ আয়াতের লোকেরা এইমাত্র নিদর্শন চেয়েছিল। যোগটা এ পাতার নিজের, তবে সা'দীর হিসাব ধরে পড়লে দেখা যায়, ঠিক পরের আয়াতটাই নিদর্শনে ভরা।"
+          },
+          {
+            "en": "The sending comes first. People had been worshipping idols and others besides Allah, religions had been altered, and a darkness covered all but a remnant of the People of the Book, who had died out shortly before. Allah is Wise and Merciful and does not leave His creatures untended, so a messenger calling them to worship the Merciful alone is himself a great sign. Then the life: whoever fully knew the Prophet's ﷺ conduct before his mission, and how his noble traits only increased after it, would know them for the character of prophets. Then the message: true reports, good commands, and every ugly thing forbidden.",
+            "bn": "প্রথমে পাঠানোর কথা। মানুষ তখন আল্লাহকে ছেড়ে মূর্তি আর নানা কিছুর ইবাদতে ডুবে ছিল, ধর্মগুলো বদলে ফেলা হয়েছিল। আহলে কিতাবের যে অল্প কজন ঠিক ছিলেন, তাঁরাও কিছু আগে দুনিয়া ছেড়েছেন। অন্ধকার ঢেকে রেখেছিল বাকি সবাইকে। আল্লাহ প্রজ্ঞাময়, দয়ালু, তিনি সৃষ্টিকে অযত্নে ফেলে রাখেন না। তাই একমাত্র রহমানের ইবাদতের দিকে ডাকেন এমন রাসূলের আসাটাই বড় নিদর্শন। তারপর তাঁর জীবন। নবুয়তের আগে তাঁর চালচলন কেমন ছিল আর পরে তাঁর মহৎ গুণ কত বেড়েছে, যে পুরোপুরি জেনেছে সে বুঝবে, এ চরিত্র নবীদেরই। তারপর তাঁর বার্তা: সত্য সংবাদ, সুন্দর আদেশ, আর সব মন্দ কাজে নিষেধ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asked About Them, or Asking",
+          "bn": "জিজ্ঞাসিত হবেন, নাকি জিজ্ঞেস করবেন"
+        },
+        "p": [
+          {
+            "en": "The last clause turns on how its verb is read. Most reciters read wa la tus'alu, with a damma on the ta and on the lam: a statement, you will not be asked. At-Tabari gives it to the generality of reciters, Ibn Kathir to most of them, al-Qurtubi to the majority. At-Tabari's sense for it is: you have conveyed what you were sent with, only conveying and warning are upon you, and you are not answerable for whoever disbelieved in the truth you brought. Al-Qurtubi puts it as not being taken to task for anyone's disbelief after the good news and the warning.",
+            "bn": "শেষ বাক্যের অর্থ নির্ভর করে ক্রিয়াটি কীভাবে পড়া হচ্ছে তার উপর। বেশির ভাগ কারী পড়েন ওয়া লা তুসআলু, তা আর লাম দুই হরফেই পেশ দিয়ে। তখন এটি সংবাদ: আপনাকে জিজ্ঞাসা করা হবে না। তাবারী একে বলেন সাধারণভাবে কারীদের কিরাআত, ইবন কাসীর বলেন তাঁদের অধিকাংশের, কুরতুবী বলেন জমহুরের। তাবারীর মতে এর মানে: যা দিয়ে আপনাকে পাঠানো হয়েছে তা আপনি পৌঁছে দিয়েছেন। আপনার উপর শুধু পৌঁছানো আর সতর্ক করা। আপনার আনা সত্য যে অস্বীকার করল, তার জন্য আপনি দায়ী নন। কুরতুবীও একই কথা বলেন: সুসংবাদ আর সতর্কবাণী দেওয়া হয়ে গেলে কারও কুফরের জন্য তাঁকে ধরা হবে না।"
+          },
+          {
+            "en": "Others read wa la tas'al, with a fatha on the ta and no vowel on the lam: a prohibition, do not ask about them. Al-Qurtubi gives this reading to Nafi' alone, al-Baghawi to Nafi' and Ya'qub, and at-Tabari to some of the people of Madinah. Its meaning, at-Tabari explains, would be: We sent you with the truth to convey your message, not to ask about the companions of Hellfire, so do not ask about their state. In this page's words, the first reading lifts a question off the Prophet ﷺ; the second closes a question to him.",
+            "bn": "অন্যরা পড়েন ওয়া লা তাসআল, তা হরফে যবর আর লাম হরফে সাকিন দিয়ে। তখন এটি নিষেধ: তাদের ব্যাপারে জিজ্ঞেস করবেন না। কুরতুবী বলেন, এ কিরাআত শুধু নাফি'র। বাগাভী নাম নেন নাফি' ও ইয়াকুবের। তাবারী বলেন, মদীনার কিছু লোক এভাবে পড়েছেন। তাঁর ব্যাখ্যায় এর অর্থ দাঁড়ায়: আমি আপনাকে সত্যসহ পাঠিয়েছি বার্তা পৌঁছাতে, জাহান্নামবাসীদের খোঁজ নিতে নয়, তাই তাদের অবস্থা জানতে চাইবেন না। এ পাতার ভাষায় বললে, প্রথম কিরাআতে নবী ﷺ-এর উপর থেকে একটি প্রশ্ন সরিয়ে নেওয়া হয়। দ্বিতীয়টিতে তাঁর জন্য একটি প্রশ্ন বন্ধ করে দেওয়া হয়।"
+          },
+          {
+            "en": "Grammarians also tied the clause back to the pair before it. Al-Qurtubi explains that, on the majority's reading, the clause can be joined to bashiran and nadhiran and describe the state in which he was sent: giving good news, warning, and not answerable for them. At-Tabari relays the same idea from a grammarian of Basra and does not accept it. For him the clause starts a new sentence, and a new sentence is no description of state.",
+            "bn": "ব্যাকরণবিদেরা বাক্যটিকে আগের জোড়ার সঙ্গেও জুড়েছেন। কুরতুবী বুঝিয়ে বলেন, জমহুরের কিরাআতে বাক্যটিকে বাশীর ও নাযীরের সঙ্গে যুক্ত ধরলে এটি তাঁকে পাঠানোর সময়কার অবস্থা বোঝাতে পারে: সুসংবাদ দিচ্ছেন, সতর্ক করছেন, আর তাদের জন্য তিনি দায়ী নন। তাবারী বসরার এক ব্যাকরণবিদ থেকে একই কথা আনেন, কিন্তু মানেন না। তাঁর কাছে এখানে নতুন বাক্য শুরু হয়েছে, আর নতুন বাক্য অবস্থার বিবরণ হতে পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why At-Tabari Hears a Statement",
+          "bn": "তাবারী কেন একে সংবাদ বলেন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari judges the first reading correct, and argues from context. Allah had been telling of groups among the Jews and Christians who denied Him and were bold against His prophets; then He told His Prophet ﷺ that he was sent with good news for whoever believes and a warning for whoever refuses. Nothing before the clause says the Messenger ﷺ had asked his Lord about the companions of Hellfire, so a prohibition would have nothing to answer. Words keep their evident meaning, he holds, until a clear proof shows otherwise, and he finds no such proof here.",
+            "bn": "তাবারীর মতে প্রথম কিরাআতটিই সঠিক, আর তাঁর যুক্তি আসে প্রসঙ্গ থেকে। আল্লাহ এতক্ষণ ইহুদি ও খ্রিস্টানদের এমন কিছু দলের কথা বলছিলেন, যারা তাঁকে অস্বীকার করেছে, তাঁর নবীদের সঙ্গে দুঃসাহস দেখিয়েছে। এরপর নবী ﷺ-কে বললেন, তাঁকে পাঠানো হয়েছে যে ঈমান আনে তার জন্য সুসংবাদ আর যে ফিরিয়ে দেয় তার জন্য সতর্কবাণী দিয়ে। রাসূল ﷺ জাহান্নামবাসীদের ব্যাপারে রবের কাছে কিছু জানতে চেয়েছিলেন, এমন কথা আগে কোথাও আসেনি। তাই নিষেধ ধরলে তা কোনো কিছুর জবাব হয় না। তাঁর নীতি হলো, স্পষ্ট প্রমাণ না এলে কথার বাহ্যিক অর্থই থাকে। এখানে তেমন প্রমাণ তিনি পাননি।"
+          },
+          {
+            "en": "His second argument rests on a single letter. The clause opens with wa, and, not with fa, so. A prohibition growing out of the sending would have run: We have sent you with the truth, so do not ask. The wa, for him, is the clearest sign that a statement fits here better than a prohibition, and the raised ending better than the clipped one.",
+            "bn": "তাঁর দ্বিতীয় যুক্তি দাঁড়িয়ে আছে একটি হরফের উপর। বাক্যটি শুরু হয়েছে 'ওয়া' দিয়ে, যার মানে 'আর'। 'ফা' দিয়ে নয়, যার মানে 'তাই'। পাঠানোর কথা থেকে নিষেধ বের হলে বাক্যটি হতো: আমি আপনাকে সত্যসহ পাঠিয়েছি, তাই জিজ্ঞেস করবেন না। তাঁর চোখে এই 'ওয়া' সবচেয়ে স্পষ্ট ইঙ্গিত যে এখানে নিষেধের চেয়ে সংবাদ ধরাই বেশি মানানসই, আর শেষ হরফে সাকিনের চেয়ে পেশই বেশি উপযুক্ত।"
+          },
+          {
+            "en": "Those who read the prohibition, he says, explained it by a report from Muhammad ibn Ka'b about the Prophet's ﷺ parents; at-Tabari rejects what that report assumes, and this article builds nothing on it, while the sound account of the visit to his mother's grave is told under 9:113. Al-Qurtubi relays another occasion from Muqatil, without a chain, about people who would not believe, and it is only mentioned here.",
+            "bn": "তিনি জানান, যাঁরা নিষেধ পড়েন তাঁরা এর ব্যাখ্যায় মুহাম্মাদ ইবন কা'ব থেকে নবী ﷺ-এর পিতা-মাতা নিয়ে এক বর্ণনা আনেন; বর্ণনাটি যা ধরে নেয় তাবারী তা প্রত্যাখ্যান করেন, এ লেখাও তার উপর কিছু দাঁড় করায় না, আর মায়ের কবর যিয়ারতের সহীহ বর্ণনাটি আছে ৯:১১৩ আয়াতের লেখায়। কুরতুবী মুকাতিল থেকে, সনদ ছাড়া, আরেক প্রেক্ষাপট আনেন, যারা ঈমান আনতে চায়নি তাদের নিয়ে। এখানে শুধু তার উল্লেখটুকু থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Question Better Left Alone",
+          "bn": "যে প্রশ্ন না তোলাই ভালো"
+        },
+        "p": [
+          {
+            "en": "The second reading, al-Qurtubi says, can carry two senses. In the first, the Prophet ﷺ is told not to ask about the living who disbelieve or disobey, because such a person's state may change, from disbelief to faith and from disobedience to obedience. In the second, which he calls the more evident, the question concerns whoever died upon disbelief and disobedience, and the prohibition shows how grave that state is. People speak this way: do not ask about so-and-so, meaning he has gone beyond what you reckon.",
+            "bn": "কুরতুবীর মতে দ্বিতীয় কিরাআতের দুটি অর্থ হতে পারে। প্রথম অর্থে নবী ﷺ-কে বলা হচ্ছে, জীবিত যে মানুষ কুফর বা নাফরমানিতে আছে তার ব্যাপারে জিজ্ঞেস করবেন না। কারণ তার অবস্থা বদলাতে পারে, কুফর থেকে ঈমানে, নাফরমানি থেকে আনুগত্যে। দ্বিতীয় অর্থটিকে তিনি বেশি স্পষ্ট বলেন। সেখানে কথা হচ্ছে তাকে নিয়ে, যে কুফর ও নাফরমানির উপর মারা গেছে। নিষেধটা বুঝিয়ে দেয় সে অবস্থা কত ভয়াবহ। মানুষ যেমন বলে, অমুকের কথা আর জিজ্ঞেস কোরো না। মানে, তুমি যা ভাবছ সে তারও ওপারে চলে গেছে।"
+          },
+          {
+            "en": "Al-Baghawi knows the same idiom, under the words it is said, and draws something different from it. On that view the verb only sounds like a prohibition. It means: do not ask how bad things are with so-and-so, for it is more than you suppose. For al-Qurtubi it stays a prohibition, with the living or the dead in view; for those al-Baghawi quotes, it says that a thing is past describing.",
+            "bn": "বাগাভীও এই বাগধারা জানেন, তবে 'বলা হয়' কথাটি দিয়ে আনেন, আর তা থেকে অন্য কিছু বোঝেন। সে মতে ক্রিয়াটি শুধু শুনতেই নিষেধের মতো। আসলে মানে হলো: অমুকের অবস্থা কত খারাপ জিজ্ঞেস কোরো না, তা তোমার ধারণারও বেশি। কুরতুবীর কাছে এটি নিষেধই, জীবিত বা মৃত যাকে নিয়েই হোক। আর বাগাভী যাঁদের কথা আনেন, তাঁদের কাছে এর মানে, বিষয়টা বর্ণনার বাইরে।"
+          },
+          {
+            "en": "A general narration, which no commentary read here attaches to this verse, pictures how a living person's state may change. Al-Bukhari (1356) records from Anas (RA): \"A Jewish boy used to serve the Prophet ﷺ, and he fell ill. The Prophet ﷺ came to visit him, sat by his head and said to him: Accept Islam. The boy looked at his father, who was beside him, and the father said to him: Obey Abu al-Qasim ﷺ. So he accepted Islam, and the Prophet ﷺ went out saying: Praise be to Allah, who rescued him from the Fire.\" (our translation)",
+            "bn": "জীবিত মানুষের অবস্থা কীভাবে বদলাতে পারে, তার ছবি আছে এক সাধারণ বর্ণনায়। এখানে পড়া কোনো তাফসীর একে এ আয়াতের সঙ্গে জোড়েনি। আনাস (রাঃ) থেকে বুখারী (১৩৫৬) বর্ণনা করেন: \"এক ইহুদি বালক নবী ﷺ-এর খেদমত করত। সে অসুস্থ হয়ে পড়ল। নবী ﷺ তাকে দেখতে এলেন, তার মাথার কাছে বসলেন এবং তাকে বললেন: ইসলাম গ্রহণ করো। সে তার বাবার দিকে তাকাল, বাবা তার পাশেই ছিল। বাবা তাকে বলল: আবুল কাসিম ﷺ-এর কথা মানো। তখন সে ইসলাম গ্রহণ করল। নবী ﷺ এ কথা বলতে বলতে বের হয়ে এলেন: সমস্ত প্রশংসা আল্লাহর, যিনি তাকে আগুন থেকে উদ্ধার করেছেন।\" (আমাদের অনুবাদ)"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Naming Nobody Among Them",
+          "bn": "কাউকে এ দলে বসাবেন না"
+        },
+        "p": [
+          {
+            "en": "Al-jahim, at-Tabari says, is the Fire itself once its fuel is ablaze, and he cites a line of the poet Umayya ibn Abi as-Salt; al-Baghawi glosses it as the greater part of the Fire. Its companions here, in at-Tabari's words, are those who disbelieved in the truth the Prophet ﷺ brought. The Muyassar adds that they enter it on the Day of Resurrection and do not leave it. The word companions is opened under 5:10 and 22:51.",
+            "bn": "তাবারী বলেন, জাহীম হলো খোদ আগুন, যখন তার জ্বালানি দাউদাউ করে জ্বলে ওঠে। প্রমাণে তিনি কবি উমাইয়া ইবন আবিস সালতের এক চরণ আনেন। বাগাভীর কাছে এর অর্থ আগুনের বড় অংশ। এর সঙ্গী এখানে কারা? তাবারীর কথায়, নবী ﷺ যে সত্য এনেছেন তা যারা অস্বীকার করেছে। মুয়াসসার যোগ করে, কিয়ামতের দিন তারা সেখানে ঢুকবে, আর বের হবে না। আসহাব বা সঙ্গী শব্দটির আলোচনা আছে ৫:১০ ও ২২:৫১ আয়াতের লেখায়।"
+          },
+          {
+            "en": "This needs saying plainly. The verse speaks of an end that Allah knows and judges. It gives nobody the right to point at a living person, a neighbour, a relative or a whole community and name them among the companions of Hellfire, and it licenses nothing against anyone. It hands us no verdict on people of any faith today. If their account was not placed even on the Messenger ﷺ, it was certainly not placed on us.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি এমন এক পরিণতির কথা বলছে, যা আল্লাহ জানেন এবং তিনিই ফয়সালা করেন। কোনো জীবিত মানুষ, প্রতিবেশী, আত্মীয় বা গোটা সম্প্রদায়ের দিকে আঙুল তুলে তাদের জাহান্নামবাসী বলার অধিকার এ আয়াত কাউকে দেয় না। কারও বিরুদ্ধে কোনো কিছুর অনুমতিও দেয় না। আজকের কোনো ধর্মের মানুষের উপর রায়ও আমাদের হাতে তুলে দেয় না। তাদের হিসাব যখন রাসূল ﷺ-এর উপরও দেওয়া হয়নি, আমাদের উপর তো নিশ্চয়ই দেওয়া হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Part That Is Yours",
+          "bn": "যেটুকু আপনার ভাগের কাজ"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di ends the verse in the words of 13:40: upon you is only the conveying, and upon Us is the reckoning. Ibn Kathir and al-Baghawi bring the same words, and Ibn Kathir adds 88:21 and 88:22, you are only a reminder, not a controller over them, and 50:45, you are not a compeller over them. The Muyassar names the condition that keeps this release honest: after the conveying. This page sets 7:6 beside them, where a question still stands: We will surely ask those to whom a message was sent, and We will surely ask the messengers.",
+            "bn": "সা'দী আয়াতের কথা শেষ করেন ১৩:৪০ আয়াতের ভাষায়: আপনার উপর শুধু পৌঁছানো, আর হিসাব আমার উপর। ইবন কাসীর ও বাগাভীও এই কথাগুলো আনেন। ইবন কাসীর সঙ্গে যোগ করেন ৮৮:২১ ও ৮৮:২২, আপনি কেবল স্মরণ করিয়ে দেন, তাদের নিয়ন্ত্রক নন। আর ৫০:৪৫, আপনি তাদের উপর জবরদস্তিকারী নন। মুয়াসসার শর্তটা মনে করিয়ে দেয়, যাতে এই দায়মুক্তির ভুল অর্থ না হয়: পৌঁছে দেওয়ার পরে। এ পাতা পাশে রাখে ৭:৬ আয়াত, যেখানে একটা প্রশ্ন কিন্তু থেকেই যায়: যাদের কাছে রাসূল পাঠানো হয়েছে তাদের আমি অবশ্যই জিজ্ঞাসা করব, আর রাসূলদেরও অবশ্যই জিজ্ঞাসা করব।"
+          },
+          {
+            "en": "So the verse lifts a weight without lifting the work. A parent whose grown child has stopped praying, a teacher whose student walked off, a friend whose advice was laughed at: each can ask whether the good news was given along with the warning, clearly and kindly, and whether something is still unsaid. The answer that comes back cannot be forced. At that sickbed the Prophet ﷺ came, sat close and asked, and when the boy accepted he praised Allah for it. Do your part that way, and leave the count with Allah.",
+            "bn": "আয়াতটি তাই ভার নামায়, কাজ নামায় না। যে মা-বাবার বড় সন্তান সালাত ছেড়ে দিয়েছে, যে শিক্ষকের ছাত্র মুখ ফিরিয়ে চলে গেছে, যে বন্ধুর উপদেশ নিয়ে হাসাহাসি হয়েছে, তাঁরা প্রত্যেকে নিজেকে জিজ্ঞেস করতে পারেন: সতর্কবাণীর সঙ্গে সুসংবাদটাও কি দিয়েছি? পরিষ্কার করে, দরদ দিয়ে বলেছি? কিছু কি এখনো বলা বাকি? জবাবে যা আসবে, তা জোর করে আদায় করা যায় না। সেই অসুস্থ বালকের শিয়রে নবী ﷺ এলেন, কাছে বসলেন, ডাকলেন। সে সাড়া দিলে তিনি প্রশংসা করলেন আল্লাহর। নিজের ভাগের কাজটা এভাবেই করুন, আর হিসাব ছেড়ে দিন আল্লাহর কাছে।"
+          }
+        ]
+      }
+    ]
+  },
   "2:120-121": {
     "sections": [
       {
