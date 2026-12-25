@@ -64453,6 +64453,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Make room when asked and get up when told, gladly, for it is Allah who widens and raises, and no place given up for His sake is a loss.",
     "lessonBn": "জায়গা চাওয়া হলে দিন, উঠতে বলা হলে খুশিমনে উঠুন। প্রশস্ত করেন আল্লাহ, উঁচুও করেন তিনিই। তাঁর জন্য ছেড়ে দেওয়া কোনো জায়গাই লোকসান নয়।"
+  },
+  "33:56": {
+    "reflectionEn": "Before the command comes the news. Allah sends His blessing upon the Prophet ﷺ, and so do His angels, and only then are you asked to join. You are not starting something. You are stepping into a praise already being given in the highest company, and bringing to it one small voice from the earth. And when those around him asked how, they were taught to hand the request back to Allah: O Allah, send Your blessing upon him. We cannot give him what he deserves, so we ask the One who can. Then we greet him with peace, and not in passing. When his name reaches me today, on a page, in the call to prayer, in someone's talk, does my heart arrive before my tongue has finished?",
+    "reflectionBn": "আদেশের আগে এসেছে খবর। আল্লাহ নবী ﷺ-এর উপর রহমত পাঠান, তাঁর ফেরেশতারাও দরুদ পাঠান, তারপর আপনাকে ডাকা হয় শরিক হতে। নতুন কিছু আপনি শুরু করছেন না। সর্বোচ্চ মজলিসে যে প্রশংসা আগে থেকেই চলছে, আপনি তাতে পা রাখছেন, সঙ্গে আনছেন জমিনের ছোট্ট একটি কণ্ঠ। সাহাবিরা যখন জানতে চাইলেন কীভাবে পড়বেন, তখন তাঁদের শেখানো হলো চাওয়াটা আল্লাহর কাছেই ফিরিয়ে দিতে: হে আল্লাহ, আপনি তাঁর উপর রহমত পাঠান। তাঁর যা প্রাপ্য, তা দেওয়ার সাধ্য আমাদের নেই। তাই যাঁর আছে, তাঁর কাছেই চাই। তারপর তাঁকে সালাম জানাই, দায়সারাভাবে নয়। আজ যখন তাঁর নাম আমার কাছে আসবে, বইয়ের পাতায়, আযানে বা কারও কথায়, জিহ্বা থামার আগে আমার মন কি সেখানে পৌঁছাবে?",
+    "pointsEn": [
+      "When I hear or read the Prophet's ﷺ name, do I say the blessing with attention, or does my tongue run ahead of me?",
+      "What changes in these words when I remember that Allah and His angels were doing this before I was asked to?",
+      "I ask Allah to give him what I cannot. What other debt am I trying to repay alone that I should be taking to Allah in du'a?",
+      "Do I check the words I pass on about the Prophet ﷺ as carefully as I check money before I take it?",
+      "When did I last sit for a few quiet minutes only to send blessings and peace on him, with nothing else to ask for?"
+    ],
+    "pointsBn": [
+      "নবী ﷺ-এর নাম শুনলে বা পড়লে আমি কি মন দিয়ে দরুদ পড়ি, নাকি জিহ্বা আমাকে ফেলে এগিয়ে যায়?",
+      "আমাকে বলার আগে থেকেই আল্লাহ ও তাঁর ফেরেশতারা এ কাজ করছেন, এটা মনে রাখলে দরুদের কথাগুলো আমার কাছে কতটা বদলে যায়?",
+      "আমি যা দিতে পারি না, তা তাঁকে দিতে আল্লাহর কাছে চাই। আর কোন ঋণ আমি একা শোধ করতে চাইছি, যা দোয়ায় আল্লাহর কাছে তুলে ধরা উচিত?",
+      "টাকা নেওয়ার আগে যেমন যাচাই করি, নবী ﷺ-এর নামে কোনো কথা ছড়ানোর আগে কি তেমন যাচাই করি?",
+      "অন্য কিছু না চেয়ে শুধু তাঁর উপর দরুদ ও সালাম পড়ার জন্য শেষ কবে কয়েক মিনিট চুপচাপ বসেছি?"
+    ],
+    "lessonEn": "Join, every day, the praise that Allah and His angels already give the Prophet ﷺ: send blessings and peace on him slowly, in sound words, with your heart present.",
+    "lessonBn": "আল্লাহ ও তাঁর ফেরেশতারা নবী ﷺ-এর যে প্রশংসা আগে থেকেই করছেন, প্রতিদিন তাতে শরিক হোন। সহীহ শব্দে, ধীরে, মন হাজির রেখে তাঁর উপর দরুদ ও সালাম পাঠান।"
   }
 };
 

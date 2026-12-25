@@ -4507,6 +4507,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "33:56": {
+    "sections": [
+      {
+        "h": {
+          "en": "An Act Already Under Way",
+          "bn": "যে কাজ আগে থেকেই চলছে"
+        },
+        "p": [
+          {
+            "en": "Inna llaha wa-mala'ikatahu yusalluna 'ala n-nabi: indeed Allah and His angels send salah upon the Prophet ﷺ. Salah here is the blessing that Muslims also call durud, not the ritual prayer. The verse stands among verses about his household: 33:53 and 33:55 set manners and permissions at his door, and 33:57 warns those who harm him. Ma'arif al-Qur'an explains the place it holds. The verses before it named distinctions given to the Prophet ﷺ, and this verse asks for what those distinctions are for: that his high station be recognised, and that reverence, love and obedience take root in the believer.",
+            "bn": "ইন্নাল্লাহা ওয়া মালাইকাতাহু ইউসাল্লূনা আলান নাবী: নিশ্চয়ই আল্লাহ ও তাঁর ফেরেশতারা নবী ﷺ-এর উপর সালাত পাঠান। এখানে সালাত বলতে নামাজ নয়, আমরা যাকে দরুদ বলি, তা-ই বোঝানো হচ্ছে। আয়াতটি এসেছে তাঁর ঘর-সংসারের আলোচনার মাঝখানে। ৩৩:৫৩ ও ৩৩:৫৫ তাঁর ঘরের আদব আর অনুমতির কথা বলে, আর ৩৩:৫৭ সাবধান করে তাদের, যারা তাঁকে কষ্ট দেয়। এ জায়গায় আয়াতটি কেন, মাআরিফুল কুরআন তা বুঝিয়ে দেয়। আগের আয়াতগুলোতে নবী ﷺ-এর কিছু বিশেষ মর্যাদার কথা এসেছে। সেসব মর্যাদা যে জন্য, এ আয়াত ঠিক সেটাই চায়: তাঁর উঁচু মাকাম মানুষ চিনুক, আর মুমিনের ভেতরে তাঁর প্রতি শ্রদ্ধা, ভালোবাসা ও আনুগত্য শিকড় গাড়ুক।"
+          },
+          {
+            "en": "The order of the sentence carries a lesson too. The command does not come first. The verse tells what Allah and His angels already do, and only then turns to its hearers: ya ayyuha lladhina amanu sallu 'alayhi, O you who believe, send salah upon him. Ma'arif draws two points from this. The Prophet's ﷺ station is so high that what believers are asked to do for him is something Allah Himself does, and the angels with Him. And the believer who answers is honoured as well, given a share in that same act.",
+            "bn": "বাক্যের বিন্যাসেও শিক্ষা আছে। আদেশটা শুরুতে আসেনি। আল্লাহ ও তাঁর ফেরেশতারা আগে থেকেই যা করছেন, আয়াত প্রথমে তা জানায়। তারপর শ্রোতাদের দিকে ফেরে: ইয়া আইয়ুহাল্লাযীনা আমানূ সাল্লূ আলাইহি, হে মুমিনগণ, তোমরা তাঁর উপর দরুদ পাঠাও। মাআরিফ এখান থেকে দুটি কথা বের করে। নবী ﷺ-এর মর্যাদা এত উঁচু যে, মুমিনদের কাছে তাঁর জন্য যা চাওয়া হচ্ছে, আল্লাহ নিজেই তা করেন, ফেরেশতারাও করেন। আর যে মুমিন সাড়া দেয়, সম্মান সে-ও পায়, কারণ সেই একই কাজে তাকে শরিক করে নেওয়া হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Praise, Mercy or Blessing",
+          "bn": "প্রশংসা, রহমত, নাকি বরকত"
+        },
+        "p": [
+          {
+            "en": "What is salah when Allah is the one who sends it? The early scholars answer in more than one way. Ibn Kathir begins with what al-Bukhari relays, without its chain, from Abu al-'Aliyah: Allah's salah is His praise of the Prophet ﷺ before the angels, and the angels' salah is du'a. As-Sa'di explains it the same way: Allah praises him among the angels, in the highest company, because of His love for him. The Muyassar says that Allah praises him in the presence of the angels brought near. On this reading the verse lets us know of a praise we cannot hear.",
+            "bn": "সালাত যখন আল্লাহ পাঠান, তখন তার মানে কী? প্রথম যুগের আলেমরা একাধিক উত্তর দিয়েছেন। ইবন কাসীর শুরু করেন আবুল আলিয়ার কথা দিয়ে, যা বুখারী সনদ উল্লেখ না করে এনেছেন: আল্লাহর সালাত হলো ফেরেশতাদের সামনে নবী ﷺ-এর প্রশংসা, আর ফেরেশতাদের সালাত হলো দোয়া। সা'দীর ব্যাখ্যাও একই। আল্লাহ তাঁকে ভালোবাসেন, তাই ফেরেশতাদের মাঝে, সর্বোচ্চ মজলিসে তাঁর প্রশংসা করেন। মুয়াসসার বলে, নৈকট্যপ্রাপ্ত ফেরেশতাদের কাছে আল্লাহ তাঁর প্রশংসা করেন। এই অর্থে আয়াতটি আমাদের এমন এক প্রশংসার খবর দেয়, যা আমাদের কানে পৌঁছায় না।"
+          },
+          {
+            "en": "Others answer with another word. Ibn Kathir relays from at-Tirmidhi that Sufyan ath-Thawri and other people of knowledge said that the Lord's salah is mercy, and al-Qurtubi writes that it is His mercy and good pleasure. At-Tabari puts first a reading he carries from Ibn 'Abbas (RA), that they bless the Prophet ﷺ, and then allows that the meaning may be that Allah has mercy on him. Al-Baghawi sets several of these readings down without choosing. Praise, mercy and blessing each name a good that comes to him from Allah, and this reflection leaves them side by side.",
+            "bn": "অন্যরা উত্তর দেন অন্য শব্দে। ইবন কাসীর তিরমিযী থেকে আনেন, সুফিয়ান সাওরী ও আরও কয়েকজন আলেম বলেছেন, রবের সালাত হলো রহমত। কুরতুবী লেখেন, তা আল্লাহর রহমত ও সন্তুষ্টি। তাবারী প্রথমে রাখেন ইবন আব্বাস (রাঃ) থেকে আনা ব্যাখ্যাটি: তাঁরা নবী ﷺ-এর উপর বরকত পাঠান। এরপর তিনি বলেন, অর্থ এও হতে পারে যে আল্লাহ তাঁকে রহম করেন। বাগাভী কয়েকটি মত পাশাপাশি তুলে ধরেন, কোনোটি বেছে নেন না। প্রশংসা, রহমত, বরকত: প্রতিটিই আল্লাহর কাছ থেকে তাঁর কাছে আসা কল্যাণের নাম। এ লেখাও তাই সেগুলো পাশাপাশিই রেখে দিচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Verb or Two?",
+          "bn": "এক ক্রিয়া, নাকি দুই?"
+        },
+        "p": [
+          {
+            "en": "The verb yusalluna, they send salah, is plural, and al-Qurtubi records that scholars differed over who stands behind it. One group said it is Allah and the angels together, and that by these words Allah honoured His angels; it is for Him to join others to His mention as He wills. Another group said that something is left unspoken: Allah sends salah, and His angels send salah, so that the verse does not gather them under one pronoun. Al-Qurtubi lays out the arguments of both, and this reflection does not settle between them. Either way, the commentators explain His salah and theirs differently.",
+            "bn": "ইউসাল্লূনা ক্রিয়াটি বহুবচন: তাঁরা সালাত পাঠান। এই 'তাঁরা' কারা, কুরতুবী জানান, তা নিয়ে আলেমদের মধ্যে মতভেদ আছে। এক দল বলেন, এখানে আল্লাহ ও ফেরেশতারা একসঙ্গে। এ কথায় আল্লাহ তাঁর ফেরেশতাদের সম্মানিত করেছেন, আর নিজের উল্লেখের সঙ্গে অন্যকে যুক্ত করা তাঁরই এখতিয়ার। আরেক দল বলেন, কিছু কথা এখানে উহ্য আছে: আল্লাহ সালাত পাঠান, আর তাঁর ফেরেশতারাও সালাত পাঠান। তাহলে একটি সর্বনামে সবাইকে একত্র করা হয়নি। কুরতুবী দুই পক্ষের যুক্তিই তুলে ধরেন, আর এ লেখা তার মীমাংসা করছে না। যেভাবেই পড়া হোক, আল্লাহর সালাত আর ফেরেশতাদের সালাতের ব্যাখ্যা তাফসীরকারেরা আলাদা করেই দেন।"
+          },
+          {
+            "en": "Of the angels' part they speak in much the same terms. At-Tabari explains that salah from anyone other than Allah is, in the speech of the Arabs, du'a; the angels pray for the Prophet ﷺ and ask forgiveness for him. Al-Qurtubi says the same, du'a and asking forgiveness, and as-Sa'di writes that the angels praise him, pray for him and plead humbly. The believers' salah stands on the same ground. At-Tabari turns the command into plain words, pray for Allah's Prophet Muhammad ﷺ, and al-Qurtubi calls it du'a and honouring the Prophet's command.",
+            "bn": "ফেরেশতাদের অংশ নিয়ে তাঁদের কথা প্রায় একই। তাবারী বুঝিয়ে বলেন, আরবদের ভাষায় আল্লাহ ছাড়া অন্য কারও সালাত মানে দোয়া। ফেরেশতারা নবী ﷺ-এর জন্য দোয়া করেন, তাঁর জন্য ক্ষমা চান। কুরতুবীও তা-ই বলেন: দোয়া ও ইস্তিগফার। সা'দী লেখেন, ফেরেশতারা তাঁর প্রশংসা করেন, তাঁর জন্য দোয়া করেন, মিনতি জানান। মুমিনদের সালাতও এই একই ভিতের উপর। তাবারী আদেশটাকে সোজা কথায় বলে দেন: আল্লাহর নবী মুহাম্মাদ ﷺ-এর জন্য দোয়া করো। আর কুরতুবীর ভাষায়, তা দোয়া আর তাঁর আদেশের সম্মান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Worlds Joined in Praise",
+          "bn": "দুই জগতের মিলিত প্রশংসা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir says plainly what he takes the verse to be for. Allah told His servants of the station that His servant and Prophet ﷺ has with Him in the highest company: He praises him before the angels brought near, and the angels send salah upon him. Then He commanded the people of the lower world to send salah and peace upon him, so that the praise of the people of both worlds, the upper and the lower, should come together for him. A believer who says the words on an ordinary morning adds a small voice to a praise already being given.",
+            "bn": "আয়াতটির উদ্দেশ্য কী, ইবন কাসীর তা খোলাখুলি বলেন। সর্বোচ্চ মজলিসে আল্লাহর কাছে তাঁর বান্দা ও নবী ﷺ-এর কী মর্যাদা, আল্লাহ তা নিজের বান্দাদের জানিয়ে দিলেন: তিনি নৈকট্যপ্রাপ্ত ফেরেশতাদের সামনে তাঁর প্রশংসা করেন, আর ফেরেশতারা তাঁর উপর দরুদ পাঠান। তারপর তিনি নিচের জগতের বাসিন্দাদের আদেশ দিলেন তাঁর উপর দরুদ ও সালাম পাঠাতে, যাতে উপরের ও নিচের, দুই জগতের প্রশংসা তাঁর জন্য এক জায়গায় মেলে। সাধারণ কোনো সকালে যে মুমিন দরুদ পড়ে, সে আগে থেকেই চলতে থাকা সেই প্রশংসায় নিজের ছোট্ট কণ্ঠটুকু মিলিয়ে দেয়।"
+          },
+          {
+            "en": "Al-Qurtubi carries a saying of Sahl ibn 'Abdullah that draws out what this means. Sending salah upon Muhammad ﷺ, he said, is the best of the acts of worship, because Allah took it up Himself, with His angels, and then commanded the believers to do it, and the other acts of worship are not like that. This is one scholar's view. The same surah also speaks of a salah that comes down to the believers: in 33:43 Allah and His angels send it upon them. The reflection on 33:41 and 33:42 takes that verse up.",
+            "bn": "এর মানে কোথায় গিয়ে দাঁড়ায়, সাহল ইবন আবদুল্লাহর একটি উক্তি তা দেখায়। উক্তিটি এনেছেন কুরতুবী। মুহাম্মাদ ﷺ-এর উপর দরুদ পাঠানো সেরা ইবাদত, কারণ আল্লাহ নিজে তাঁর ফেরেশতাদের নিয়ে এ কাজ করেছেন, তারপর মুমিনদের তা করতে আদেশ দিয়েছেন। অন্য ইবাদত এমন নয়। এটি একজন আলেমের মত। এই সূরাতেই আবার এমন সালাতের কথা আছে, যা মুমিনদের উপর নেমে আসে। ৩৩:৪৩ আয়াতে আল্লাহ ও তাঁর ফেরেশতারা মুমিনদের উপর সালাত পাঠান। ৩৩:৪১ ও ৩৩:৪২ নিয়ে লেখাটিতে সে আয়াতের আলোচনা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Greeting They Already Knew",
+          "bn": "সালাম তো জানাই ছিল"
+        },
+        "p": [
+          {
+            "en": "The first hearers understood half of the command at once and asked about the rest. Al-Bukhari (4797) brings this, Ibn Kathir notes, in explaining this very verse, from Ka'b ibn 'Ujrah (RA). They knew how to greet him with peace, the Prophet ﷺ was told, but how was the salah to be sent? He taught them to ask Allah for two things, salah and then blessing, for Muhammad ﷺ and his family, as He had given the family of Ibrahim (AS), and to close each request with two names, Praiseworthy and Glorious. Another narration from Ka'b (3370) stands in full in the reflections on 11:73 and 16:122.",
+            "bn": "প্রথম শ্রোতারা আদেশের অর্ধেকটা সঙ্গে সঙ্গেই বুঝেছিলেন, জানতে চেয়েছিলেন বাকিটা। ইবন কাসীর জানান, বুখারী এ আয়াতের ব্যাখ্যাতেই হাদীসটি (৪৭৯৭) এনেছেন, কা'ব ইবন উজরা (রাঃ) থেকে। নবী ﷺ-কে বলা হলো, তাঁকে সালাম কীভাবে দিতে হয় তা তো জানা আছে, কিন্তু সালাত কীভাবে পাঠাতে হবে? তিনি তাঁদের শেখালেন আল্লাহর কাছে দুটি জিনিস চাইতে, প্রথমে সালাত, তারপর বরকত, মুহাম্মাদ ﷺ ও তাঁর পরিবারের জন্য, যেমন তিনি ইবরাহীম (আঃ)-এর পরিবারকে দিয়েছেন। আর প্রতিটি চাওয়া শেষ করতে শেখালেন তাঁর দুটি নাম দিয়ে: প্রশংসিত, মহিমান্বিত। কা'ব (রাঃ)-এর এ হাদীসের আরেকটি রেওয়ায়াত (৩৩৭০) পুরোটা আছে ১১:৭৩ ও ১৬:১২২ নিয়ে লেখায়।"
+          },
+          {
+            "en": "What they already knew, Ibn Kathir explains, was the greeting in the tashahhud, which the Prophet ﷺ taught them as he taught them a surah of the Qur'an: peace be upon you, O Prophet, and the mercy of Allah and His blessings. Abu Mas'ud al-Ansari (RA) tells of the same question in Sahih Muslim (405), where Bashir ibn Sa'd asks it. The Prophet ﷺ stayed silent until those present wished he had not been asked; then he taught them, and said that the greeting of peace was as they already knew. On the lasting praise of Ibrahim (AS), see the reflections on 26:84 and 37:110.",
+            "bn": "আগে থেকে যা জানা ছিল, ইবন কাসীরের ব্যাখ্যায় তা তাশাহহুদের সালাম। নবী ﷺ কুরআনের সূরা শেখানোর মতো করেই তাঁদের তা শেখাতেন: হে নবী, আপনার উপর সালাম, আর আল্লাহর রহমত ও তাঁর বরকত। একই প্রশ্নের কথা সহীহ মুসলিমে (৪০৫) বলেন আবু মাসউদ আনসারী (রাঃ)। সেখানে প্রশ্নটা করেন বাশীর ইবন সা'দ। নবী ﷺ চুপ করে রইলেন, এমনকি উপস্থিত সবাই ভাবলেন, প্রশ্নটা না করলেই ভালো হতো। তারপর তিনি তাঁদের শিখিয়ে দিলেন, আর বললেন, সালাম তো তোমরা যেমন জেনেছ তেমনই। ইবরাহীম (আঃ)-এর টিকে থাকা সুনামের কথা আছে ২৬:৮৪ ও ৩৭:১১০ নিয়ে লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why We Turn Back to Allah",
+          "bn": "আবার আল্লাহর কাছেই চাওয়া"
+        },
+        "p": [
+          {
+            "en": "Something in that answer is easy to miss. The verse tells believers to send salah, and the words they are taught hand the act back to Allah: O Allah, send salah upon Muhammad. Ma'arif al-Qur'an, citing Ruh al-Ma'ani, finds a hint in this. Giving the Prophet ﷺ the honour he is due is beyond the power of any of us, and so we are told to ask Allah for it instead. As-Sa'di looks at the same debt from the other side: our salah repays him some of his rights over us, and he says only some.",
+            "bn": "ওই জবাবে একটা ব্যাপার সহজেই চোখ এড়িয়ে যায়। আয়াত মুমিনদের বলছে সালাত পাঠাতে, অথচ শেখানো কথাগুলো কাজটা ফিরিয়ে দিচ্ছে আল্লাহর হাতে: হে আল্লাহ, মুহাম্মাদের উপর সালাত পাঠান। মাআরিফুল কুরআন রূহুল মাআনীর সূত্রে এখানে একটি ইশারা খুঁজে পায়। নবী ﷺ-এর যে সম্মান প্রাপ্য, তা পুরোপুরি আদায় করার সাধ্য আমাদের কারও নেই। তাই আমাদের বলা হয়েছে আল্লাহর কাছে তা চাইতে। একই ঋণের কথা সা'দী বলেন অন্য দিক থেকে: আমাদের দরুদ তাঁর কিছু হকের প্রতিদান। তিনি 'কিছু' বলেছেন, সব নয়।"
+          },
+          {
+            "en": "Then comes wa-sallimu taslima, and greet him with peace. At-Tabari and al-Baghawi read it as greeting him with the greeting of Islam, and al-Qurtubi relays from al-Qushayri that taslim is your saying, peace be upon you. Ma'arif opens up the word: salam is safety, so the greeting asks that he be in peace and safe from loss, defect and calamity. It adds that some early commentators took as-Salam here as one of Allah's beautiful names, so that the greeting means that Allah is enough to look after him.",
+            "bn": "এরপর ওয়া সাল্লিমূ তাসলীমা: আর তাঁকে সালাম জানাও। তাবারী ও বাগাভীর ব্যাখ্যায় এর মানে, ইসলামের অভিবাদন দিয়ে তাঁকে অভিবাদন জানাও। কুরতুবী কুশাইরী থেকে আনেন, তাসলীম মানে তোমার এ কথা বলা: আপনার উপর সালাম। মাআরিফ শব্দটা খুলে দেখায়। সালাম মানে নিরাপত্তা। তাই এ অভিবাদনে চাওয়া হয়, তিনি যেন শান্তিতে থাকেন, ক্ষতি, ত্রুটি ও বিপদ থেকে নিরাপদ থাকেন। মাআরিফ আরও জানায়, প্রথম যুগের কিছু তাফসীরকার এখানে আস-সালামকে আল্লাহর সুন্দর নামগুলোর একটি হিসেবে নিয়েছেন। তখন অভিবাদনের মানে দাঁড়ায়, তাঁর হেফাজতের জন্য আল্লাহই যথেষ্ট।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Often It Is Asked",
+          "bn": "কখন আর কতবার"
+        },
+        "p": [
+          {
+            "en": "When does the command bind? The scholars differ, and what follows is their views, not a ruling. Al-Qurtubi says there is no disagreement that it is required once in a lifetime, and that at all other times it is among the firmly stressed sunnas. He quotes az-Zamakhshari on the range: some required it every time the Prophet ﷺ is mentioned, some once in each sitting even if he is mentioned often, and some once in a lifetime, while caution calls for it at every mention. Ma'arif writes that most jurists hold it necessary when his name is mentioned, and that once may suffice within a single sitting.",
+            "bn": "আদেশটা কখন বাধ্যতামূলক হয়? আলেমদের মধ্যে মতভেদ আছে। এখানে তাঁদের মতগুলোই বলা হচ্ছে, কোনো ফতোয়া নয়। কুরতুবী বলেন, জীবনে একবার দরুদ পড়া যে ফরজ, তাতে কোনো দ্বিমত নেই। আর অন্য সব সময়ে তা জোর দেওয়া সুন্নতের মধ্যে পড়ে। মতগুলোর পরিসর বোঝাতে তিনি যামাখশারীকে উদ্ধৃত করেন। কারও মতে নবী ﷺ-এর উল্লেখ যতবার আসে, ততবারই তা ওয়াজিব। কারও মতে এক মজলিসে একবার, উল্লেখ বারবার এলেও। কারও মতে জীবনে একবার। তবে সতর্কতার দাবি হলো প্রতিবারই পড়া। মাআরিফ লেখে, বেশির ভাগ ফকীহের মতে তাঁর নাম এলে তা ওয়াজিব, আর এক মজলিসে একবার পড়লেও আদায় হতে পারে।"
+          },
+          {
+            "en": "On the prayer itself the views part again. Al-Qurtubi reports that the great majority count it among the sunnas and recommended acts of the prayer, while ash-Shafi'i held it required in the last tashahhud. Ibn Kathir defends ash-Shafi'i against those who said he stood alone, and names Ibn Mas'ud, Abu Mas'ud al-Badri and Jabir ibn 'Abdullah (RA) among the Companions from whom the same view is reported. Ma'arif sums up both sides: a stressed sunna for most of the imams, necessary for ash-Shafi'i and Ahmad. Whoever needs to act on one of these views can ask a scholar they trust.",
+            "bn": "নামাজের ভেতরে দরুদ পড়া নিয়েও মত ভাগ হয়ে যায়। কুরতুবী জানান, বিপুল সংখ্যাগরিষ্ঠের মতে তা নামাজের সুন্নত ও মুস্তাহাব কাজের মধ্যে, আর শাফিঈর মতে শেষ তাশাহহুদে তা আবশ্যক। যাঁরা বলেছেন শাফিঈ এ মতে একা, ইবন কাসীর তাঁদের জবাব দেন। তিনি জানান, একই মত বর্ণিত হয়েছে সাহাবিদের মধ্যে ইবন মাসউদ, আবু মাসউদ বদরী ও জাবির ইবন আবদুল্লাহ (রাঃ) থেকে। মাআরিফ দুই পক্ষের কথা সংক্ষেপে বলে: অধিকাংশ ইমামের কাছে সুন্নতে মুয়াক্কাদা, শাফিঈ ও আহমাদের কাছে ওয়াজিব। এর কোনো একটি মেনে চলতে হলে নিজের আস্থার আলেমের কাছে জিজ্ঞেস করা যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Words Chosen Like Sound Coins",
+          "bn": "খাঁটি মুদ্রার মতো শব্দ"
+        },
+        "p": [
+          {
+            "en": "After setting out several wordings, al-Qurtubi passes on a comparison from Ibn al-'Arabi. Some of these narrations are sound and some are not, he says, and people should look into their religion as they look into their money. No one takes a defective dinar in a sale; they choose the coin that is whole and good. In the same way, only what has a sound chain should be taken from the Prophet ﷺ, so that a person seeking merit does not slip into ascribing to him what is false.",
+            "bn": "কয়েকটি রেওয়ায়াত সাজানোর পর কুরতুবী ইবনুল আরাবীর একটি তুলনা শোনান। এসব বর্ণনার কিছু সহীহ, কিছু দুর্বল। মানুষ নিজের টাকাপয়সা যেভাবে দেখেশুনে নেয়, দ্বীনের ব্যাপারেও তেমনি দেখেশুনে নেওয়া উচিত। কেনাবেচায় কেউ খুঁতওয়ালা দিনার নেয় না, বেছে নেয় নিখুঁত, ভালো মুদ্রা। তেমনি নবী ﷺ-এর নামে শুধু সেটুকুই নেওয়া উচিত, যার সনদ সহীহ। নইলে সওয়াবের খোঁজে বেরিয়ে মানুষ তাঁর নামে মিথ্যা কথা জুড়ে দেওয়ার মধ্যে পড়ে যেতে পারে।"
+          },
+          {
+            "en": "Within what is sound there is room. The Muyassar says that the manner of sending salah is established in the Sunnah in several forms, and the wording in Sahih Muslim has fi l-'alamin, in all the worlds, a phrase that al-Bukhari's wording above (4797) does not have. Ma'arif says the command can be met with any words that carry salah and salam, though the reported ones are more blessed. It also recalls the scholars of hadith, who kept saying or writing the blessing each time his name came, even where it comes every line or two.",
+            "bn": "সহীহ বর্ণনার ভেতরেও জায়গা আছে। মুয়াসসার বলে, দরুদের পদ্ধতি সুন্নাহতে কয়েকভাবে প্রমাণিত। সহীহ মুসলিমের রেওয়ায়াতে আছে ফিল আলামীন, অর্থাৎ সব জগতের মাঝে। উপরে বলা বুখারীর রেওয়ায়াতে (৪৭৯৭) এ কথাটি নেই। মাআরিফ বলে, সালাত ও সালামের শব্দ আছে এমন যেকোনো বাক্যেই আদেশ পালিত হতে পারে, যদিও হাদীসে আসা শব্দগুলো বেশি বরকতময়। মাআরিফ হাদীসের আলেমদের কথাও মনে করিয়ে দেয়। তাঁর নাম যতবার এসেছে, ততবারই তাঁরা দরুদ পড়েছেন বা লিখেছেন, এক-দুই লাইন পরপর এলেও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Returns to the Sender",
+          "bn": "যে পাঠায়, সে যা পায়"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi and Ibn Kathir bring here a short hadith from Abu Hurayrah (RA), which Muslim records (408): whoever sends salah upon the Prophet ﷺ once, Allah sends salah upon that person ten times. The believer asked Allah for something on another's behalf, and it comes back in the same word. As-Sa'di lists what the command holds for the one who obeys it: following Allah and His angels, repaying some of the Prophet's ﷺ rights, completing one's faith, honouring and loving him, an increase in good deeds and a wiping away of bad ones.",
+            "bn": "বাগাভী ও ইবন কাসীর এখানে আবু হুরাইরা (রাঃ)-এর একটি ছোট হাদীস আনেন, যা মুসলিম বর্ণনা করেছেন (৪০৮)। কেউ নবী ﷺ-এর উপর একবার সালাত পাঠালে আল্লাহ তার উপর দশটি সালাত পাঠান। মুমিন আল্লাহর কাছে চেয়েছিল অন্যের জন্য, আর তা ফিরে আসে সেই একই শব্দে। যে এ আদেশ পালন করে, তার জন্য এতে কী আছে, সা'দী তার তালিকা দেন: আল্লাহ ও ফেরেশতাদের অনুসরণ, নবী ﷺ-এর কিছু হক আদায়, ঈমানের পূর্ণতা, তাঁর প্রতি সম্মান ও ভালোবাসা, নেকি বাড়া আর গুনাহ মাফ হওয়া।"
+          },
+          {
+            "en": "This verse gives believers an order; it accuses none of them. It does not say who speaks these words often or seldom, and it licenses no one to measure another believer's love for the Prophet ﷺ by what they hear, or to look down on someone who uses another sound wording. What it offers is a place in a praise that was there first. When his name is next read or spoken, the reader can say the words slowly, knowing what they ask for, and from whom.",
+            "bn": "এ আয়াত মুমিনদের একটি আদেশ দেয়, তাঁদের কাউকে দোষ দেয় না। কে এ কথাগুলো বেশি বলে, কে কম, আয়াত তা বলেনি। কারও মুখে যা শোনা যায় তা দিয়ে নবী ﷺ-এর প্রতি তার ভালোবাসা মাপার অনুমতিও এ আয়াত দেয় না। কেউ অন্য কোনো সহীহ রেওয়ায়াতের দরুদ পড়লে তাকে খাটো করার অনুমতিও না। আয়াত বরং ডাকে এমন এক প্রশংসায় শরিক হতে, যা আগে থেকেই চলছে। এরপর যখন তাঁর নাম পড়া বা শোনা হবে, পাঠক ধীরে ধীরে কথাগুলো বলতে পারেন, কী চাইছেন আর কার কাছে চাইছেন তা জেনে।"
+          }
+        ]
+      }
+    ]
+  },
   "33:57": {
     "sections": [
       {
