@@ -3911,6 +3911,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "16:44": {
+    "sections": [
+      {
+        "h": {
+          "en": "Finishing an Earlier Sentence",
+          "bn": "আগের বাক্যের বাকি অংশ"
+        },
+        "p": [
+          {
+            "en": "Bil-bayyinati waz-zubur: with the clear proofs and the scriptures. A sentence does not normally open on the word with, and this one does not: it is still finishing 16:43, which says that before the Prophet ﷺ Allah sent none but men to whom He revealed, and tells the doubters to ask the people of the Reminder. Who those people are, and why the messengers were men, belongs to the reflection on 16:43. This verse supplies what was still missing: what those men carried. Then, in the same breath, it turns to the Prophet ﷺ and to what came down to him.",
+            "bn": "বিল বায়্যিনাতি ওয়ায যুবুর: স্পষ্ট প্রমাণ আর কিতাব নিয়ে। আয়াত খুলতেই পাই প্রমাণ আর কিতাব, অথচ কারা এগুলো নিয়ে এলেন তা এখানে বলা নেই। কারণ বাক্যটা শুরু হয়েছে আগের আয়াতে। ১৬:৪৩ বলছে, নবী ﷺ-এর আগে আল্লাহ কেবল এমন পুরুষদেরই পাঠিয়েছেন যাঁদের কাছে তিনি ওহি করতেন। আর যারা সন্দেহ করছিল, তাদের বলছে যিকরের অধিকারীদের জিজ্ঞেস করতে। তারা কারা, আর রাসূলরা কেন মানুষ ছিলেন, সে আলোচনা আছে ১৬:৪৩ আয়াতের প্রবন্ধে। এ আয়াত জানায় বাকি কথাটুকু: ওই মানুষেরা কী নিয়ে এসেছিলেন। তারপর একই নিঃশ্বাসে কথা ঘুরে যায় নবী ﷺ-এর দিকে, তাঁর উপর যা নাজিল হলো তার দিকে।"
+          },
+          {
+            "en": "The grammarians asked what this with hangs on, and their answers differ. One view ties it to We sent in 16:43 and takes illa there to mean other than: We sent before you, with proofs and scriptures, none other than men. Al-Qurtubi gives this as al-Kalbi's view; at-Tabari leaves its holders unnamed. A second supplies an unspoken verb: We sent them with the proofs and the scriptures, and at-Tabari's own paraphrase closes in that form. A third, introduced by al-Qurtubi only as it is said, ties it to the end of 16:43: if you do not know the proofs and the scriptures.",
+            "bn": "এই 'নিয়ে' কোন কথার সঙ্গে জুড়বে, ভাষাবিদেরা তাতে একমত নন। একটি মত একে জোড়ে ১৬:৪৩ আয়াতের 'আমি পাঠিয়েছি'-র সঙ্গে। তখন সেখানে ইল্লা শব্দের অর্থ দাঁড়ায় 'ছাড়া অন্য কেউ': আপনার আগে প্রমাণ আর কিতাব দিয়ে আমি পুরুষ ছাড়া অন্য কাউকে পাঠাইনি। কুরতুবী বলেন এটি কালবীর মত, আর তাবারী কারও নাম নেন না। দ্বিতীয় মতে একটা ক্রিয়া উহ্য আছে: আমি তাঁদের পাঠিয়েছি প্রমাণ আর কিতাব দিয়ে। তাবারীর নিজের ব্যাখ্যা শেষ হয় এই রূপেই। তৃতীয় মতটি কুরতুবী আনেন শুধু 'বলা হয়' বলে। সেটি একে জোড়ে ১৬:৪৩ আয়াতের শেষের সঙ্গে: যদি তোমরা প্রমাণ আর কিতাবের কথা না জান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Messengers Brought With Them",
+          "bn": "রাসূলরা সঙ্গে যা এনেছিলেন"
+        },
+        "p": [
+          {
+            "en": "Al-bayyinat, the clear proofs. At-Tabari explains them as the evidences and arguments Allah gave His messengers to prove their prophethood, witnessing for them that what they brought from Allah was true. Mujahid, in his report, says it in one word: the signs. Al-Qurtubi says arguments and demonstrations. Az-zubur are the books, and here at-Tabari has Ibn Abbas (RA), Mujahid and ad-Dahhak all saying the same; Ibn Kathir names the same three. What the root of the word means, and how zubur sits beside other words for scripture, is told in the reflections on 3:184 and 21:105.",
+            "bn": "বায়্যিনাত মানে স্পষ্ট প্রমাণ। তাবারীর ব্যাখ্যায় এগুলো সেই দলিল ও যুক্তি, যা আল্লাহ তাঁর রাসূলদের দিয়েছিলেন নবুয়তের প্রমাণ হিসেবে। আল্লাহর কাছ থেকে তাঁরা যা এনেছেন তা যে সত্য, এগুলো তার সাক্ষ্য দিত। মুজাহিদ বলেছেন এক শব্দে: নিদর্শন। কুরতুবীর ভাষায় দলিল ও প্রমাণ। আর যুবুর মানে কিতাবসমূহ। তাবারী এখানে ইবন আব্বাস (রাঃ), মুজাহিদ ও দাহহাকের কাছ থেকে একই অর্থ বর্ণনা করেন, ইবন কাসীরও এই তিনজনেরই নাম নেন। শব্দটির মূল অর্থ কী, আর কিতাব বোঝানোর অন্য শব্দের পাশে এটি কীভাবে বসে, তা আছে ৩:১৮৪ ও ২১:১০৫ আয়াতের প্রবন্ধে।"
+          },
+          {
+            "en": "The two words do different work. A proof answers the question, why should I believe this man? A book answers the next: what is he asking of me? On at-Tabari's definitions the first concerns the messenger's truthfulness, and the second is writing that stays in people's hands. Those men, then, were not sent to be believed on their bare word. Reading the pair this way is our own observation, made by setting his two definitions side by side; none of the commentaries read here puts it in those terms.",
+            "bn": "দুটো শব্দের কাজ দুই রকম। প্রমাণ জবাব দেয় এই প্রশ্নের: মানুষটিকে আমি বিশ্বাস করব কেন? কিতাব জবাব দেয় পরের প্রশ্নের: তিনি আমার কাছে চান কী? তাবারীর সংজ্ঞা ধরে এগোলে প্রথমটির সম্পর্ক রাসূলের সত্যতার সঙ্গে, আর দ্বিতীয়টি সেই লেখা যা মানুষের হাতে থেকে যায়। অর্থাৎ শুধু মুখের কথায় বিশ্বাস করতে হবে, এমনভাবে তাঁদের পাঠানো হয়নি। জোড়াটিকে এভাবে দেখা আমাদের নিজেদের, তাঁর দুটি সংজ্ঞা পাশাপাশি রেখে। এখানে পড়া তাফসীরগুলোর কোনোটি কথাটা এভাবে বলেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sent to You, Sent to Them",
+          "bn": "আপনার প্রতি, আবার তাদেরও প্রতি"
+        },
+        "p": [
+          {
+            "en": "Wa anzalna ilayka adh-dhikr: and We sent down to you the Reminder. Here the commentaries hardly differ. At-Tabari, Ibn Kathir, al-Qurtubi, as-Sa'di and al-Muyassar all say it is the Qur'an, and Ma'arif al-Qur'an says this is so by consensus; al-Baghawi says the revelation. Two of them add a reason for the name. For at-Tabari it was sent down as a reminder to people and an admonition for them. As-Sa'di hears the other sense of dhikr, mention: in it is the mention of what servants need in their religion and their worldly life, outward and inward.",
+            "bn": "ওয়া আনযালনা ইলাইকায যিকর: আর আমি আপনার প্রতি যিকর নাজিল করেছি। এ শব্দে মতভেদ প্রায় নেই। তাবারী, ইবন কাসীর, কুরতুবী, সা'দী ও মুয়াসসার, সবার কথায় যিকর এখানে কুরআন। মাআরিফুল কুরআন বলে, এ বিষয়ে সবাই একমত। বাগাভী বলেন, উদ্দেশ্য ওহি। এই নাম কেন, দুজন তার কারণও বলেন। তাবারীর কাছে এটি নাজিল হয়েছে মানুষকে স্মরণ করিয়ে দিতে আর উপদেশ দিতে। সা'দী শোনেন শব্দটির অন্য অর্থ, উল্লেখ: দ্বীন ও দুনিয়ার কাজে, প্রকাশ্যে ও অন্তরে, বান্দার যা যা দরকার, তার উল্লেখ এতে আছে।"
+          },
+          {
+            "en": "Look at where the Reminder goes. It is sent down to you, ilayka, and a few words later it is what was sent down to them, ilayhim. At-Tabari joins them: that you may make known to them what was sent down to them of it. Ibn Kathir adds, from their Lord. As we read it, then, people are not bystanders overhearing a message meant for someone else. It came to the Prophet ﷺ, and through him it came to them. In 16:43 the word Reminder was part of a description of certain people, and who they are is disputed; here it names the Book he was given to explain.",
+            "bn": "যিকর কার কাছে গেল, খেয়াল করুন। নাজিল হলো ইলাইকা, আপনার প্রতি। কয়েক শব্দ পরেই সেটি মা নুযযিলা ইলাইহিম, যা তাদের প্রতি নাজিল হয়েছে। তাবারী দুটোকে জুড়ে দেন: এর মধ্য থেকে তাদের প্রতি যা নাজিল হয়েছে, আপনি তা তাদের জানিয়ে দেবেন। ইবন কাসীর যোগ করেন, তাদের রবের পক্ষ থেকে। আমরা যেভাবে পড়ি, মানুষ তাহলে দূরে দাঁড়িয়ে অন্যের কাছে পাঠানো কথা শুনছে না। কিতাব এল নবী ﷺ-এর কাছে, আর তাঁর মাধ্যমে তাদেরও কাছে। ১৬:৪৩ আয়াতে যিকর শব্দটি ছিল একদল মানুষের পরিচয়ে, আর তারা কারা তা নিয়ে মতভেদ আছে। এখানে শব্দটি সেই কিতাবের নাম, যা বুঝিয়ে দেওয়ার ভার তাঁকে দেওয়া হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Far 'Make Clear' Reaches",
+          "bn": "স্পষ্ট করা বলতে কতটুকু"
+        },
+        "p": [
+          {
+            "en": "Li-tubayyina lin-nas: so that you may make clear to people. This is the heart of the verse, and the commentaries measure it differently. At-Tabari's gloss is the shortest: that you may make known to them what has been sent down to them. Ibn Kathir's goes further: you spell out for them what is brief, and you clear up for them what is difficult. The first brings people the message. The second assumes the message is already in their hands and that they still need help, because some of it is brief and some of it is hard.",
+            "bn": "লিতুবায়্যিনা লিন্নাস: যাতে আপনি মানুষের কাছে স্পষ্ট করে দেন। আয়াতের প্রাণ এই কথায়, আর তাফসীরকারেরা এর পরিধি মাপেন ভিন্ন ভিন্নভাবে। সবচেয়ে সংক্ষিপ্ত তাবারী: তাদের প্রতি যা নাজিল হয়েছে, আপনি তা তাদের জানিয়ে দেবেন। ইবন কাসীর আরও এগিয়ে যান: যা সংক্ষেপে বলা হয়েছে আপনি তা খুলে বলবেন, আর যা তাদের কাছে কঠিন ঠেকে তা পরিষ্কার করে দেবেন। প্রথম ব্যাখ্যায় বার্তাটা মানুষের কাছে পৌঁছায়। দ্বিতীয়টি ধরে নেয় বার্তা হাতে এসে গেছে, তবু সাহায্য লাগবে, কারণ তার কিছু কথা সংক্ষিপ্ত, কিছু কথা কঠিন।"
+          },
+          {
+            "en": "As-Sa'di says the phrase takes in both: making its wording clear and making its meanings clear. Al-Muyassar looks at what a reader does not see at once, what is hidden of its meanings and its rulings. None of them sets his account against another's, so we take this as a difference of reach and not a quarrel. But the reach matters. On the narrowest gloss, the Prophet ﷺ delivers the words. On the widest, he also explains what they mean, and that second task is what the rest of the commentaries' discussion is about.",
+            "bn": "সা'দী বলেন, কথাটার মধ্যে দুটোই পড়ে: এর শব্দ স্পষ্ট করা, এর অর্থও স্পষ্ট করা। মুয়াসসারের নজর সেই দিকে যা পাঠক এক পলকে ধরতে পারে না: এর অর্থ ও বিধানের যেটুকু আড়ালে থাকে। তাঁরা কেউ নিজের ব্যাখ্যাকে অন্যের বিপরীতে দাঁড় করান না। তাই আমরা একে বিরোধ নয়, পরিধির কমবেশি হিসেবেই দেখি। তবে পরিধিটা গুরুত্বপূর্ণ। সবচেয়ে ছোট ব্যাখ্যায় নবী ﷺ কথাগুলো পৌঁছে দেন। সবচেয়ে বড় ব্যাখ্যায় সেগুলোর অর্থও তিনি বুঝিয়ে দেন। তাফসীরগুলোর বাকি আলোচনা এই দ্বিতীয় কাজটি নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "By Speech and by Example",
+          "bn": "মুখের কথায়, নিজের কাজে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi says how the making clear was done: by your word and by your deed. What is made clear is what this Book holds of rulings, of promise and of threat. The Messenger ﷺ, he writes, makes clear on Allah's behalf what He meant in the things He stated briefly in His Book, such as the rulings of prayer and zakah, and other matters He did not spell out in detail. The two examples are familiar ones. In 2:43 both are commanded side by side, in a handful of words.",
+            "bn": "এই স্পষ্ট করাটা কীভাবে হতো, কুরতুবী তা বলে দেন: আপনার কথা দিয়ে আর আপনার কাজ দিয়ে। স্পষ্ট করার বিষয় হলো এই কিতাবের বিধান, ওয়াদা আর সতর্কবাণী। তিনি লেখেন, আল্লাহ তাঁর কিতাবে যা সংক্ষেপে বলেছেন, তাতে তিনি কী চেয়েছেন, রাসূল ﷺ আল্লাহর পক্ষ থেকে তা স্পষ্ট করে দেন। যেমন নামাজ ও যাকাতের বিধান, আর এমন আরও বিষয় যা আল্লাহ সেখানে বিস্তারিত বলেননি। উদাহরণ দুটি আমাদের চেনা। ২:৪৩ আয়াতে অল্প কয়েকটি শব্দে দুটোর আদেশ এসেছে পাশাপাশি।"
+          },
+          {
+            "en": "A deed can explain what a definition cannot. Told to establish the prayer, a person still has to learn when to stand, when to bow and what to say, and the quickest teacher is someone who is already praying. Al-Baghawi states the principle in two short sentences: the Prophet ﷺ was the explainer of the revelation, and the explanation of the Book is sought from the Sunnah. In his wording the Sunnah is where a person goes to understand the Book: to the words and the life of the Prophet ﷺ to whom it was sent down.",
+            "bn": "সংজ্ঞা দিয়ে যা বোঝানো যায় না, কাজ তা দেখিয়ে দেয়। নামাজ কায়েম করতে বলা হলে মানুষকে তবু শিখতে হয় কখন দাঁড়াবে, কখন রুকু করবে, কী পড়বে। আর সবচেয়ে তাড়াতাড়ি শেখা যায় এমন কাউকে দেখে, যিনি নামাজ পড়ছেন। বাগাভী মূল কথাটা বলেন ছোট দুটি বাক্যে। নবী ﷺ ছিলেন ওহির ব্যাখ্যাকারী, আর কিতাবের ব্যাখ্যা খুঁজতে হয় সুন্নাহর কাছে। তাঁর এই কথায় কিতাব বুঝতে মানুষ যায় সুন্নাহর কাছে, অর্থাৎ যাঁর উপর কিতাব নাজিল হলো তাঁর কথা আর তাঁর জীবনের কাছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why the Task Was Given Him",
+          "bn": "এ ভার কেন তাঁরই হাতে"
+        },
+        "p": [
+          {
+            "en": "Why entrust this to him? Ibn Kathir, in the Arabic, answers with a list: because you know the meaning of what was sent down to you, because you are eager for it, and because you follow it; and because We know that you are the best of creation and the master of the children of Adam. Knowledge comes first, then care, then practice. The lesson we draw for ourselves is that someone who explains and knows but does not care, or who cares but does not live by it, meets only part of that description.",
+            "bn": "দায়িত্বটা তাঁকেই কেন? ইবন কাসীর তাঁর আরবি তাফসীরে কারণগুলো পরপর সাজিয়ে দেন। কারণ আপনার উপর যা নাজিল হয়েছে আপনি তার অর্থ জানেন, এর প্রতি আপনার গভীর আগ্রহ আছে, আর আপনি তা মেনে চলেন। আরও কারণ, আমি জানি আপনি সৃষ্টির সেরা, আদমসন্তানের সরদার। প্রথমে জ্ঞান, তারপর দরদ, তারপর আমল। এখান থেকে নিজেদের জন্য আমরা এই শিক্ষা নিই: যে ব্যাখ্যা করে সে যদি জানে অথচ দরদ না রাখে, কিংবা দরদ রাখে অথচ নিজে মেনে না চলে, তবে এই বর্ণনার কেবল একটা অংশ তার সঙ্গে মেলে।"
+          },
+          {
+            "en": "The third item on the list has a well-known witness. Ma'arif al-Qur'an, commenting on this verse, cites the answer 'A'isha (RA) gave when she was asked about the Prophet's character: she pointed the questioner to the Qur'an itself. The wording, from Sahih Muslim (746), is set out in the reflection on 68:4. That narration is about his character and not about this verse. Apart from that citation, none of the commentaries read here attaches a hadith to 16:44, and none gives the verse an occasion of its own, so none is offered here.",
+            "bn": "তালিকার তৃতীয় গুণটির এক পরিচিত সাক্ষ্য আছে। এ আয়াতের আলোচনায় মাআরিফুল কুরআন আয়েশা (রাঃ)-এর একটি জবাব আনে। তাঁকে নবী ﷺ-এর চরিত্র সম্পর্কে জিজ্ঞেস করা হয়েছিল, আর তিনি প্রশ্নকারীকে দেখিয়ে দিয়েছিলেন কুরআনের দিকেই। সহীহ মুসলিমের (৭৪৬) ভাষায় বর্ণনাটি আছে ৬৮:৪ আয়াতের প্রবন্ধে। সেটি তাঁর চরিত্র নিয়ে, এ আয়াত নিয়ে নয়। এই উদ্ধৃতিটুকু ছাড়া এখানে পড়া তাফসীরগুলো ১৬:৪৪ আয়াতের সঙ্গে কোনো হাদীস জোড়েনি, নাজিলের আলাদা কোনো উপলক্ষও বলেনি। তাই এখানেও তেমন কিছু দেওয়া হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Argument Ma'arif Builds",
+          "bn": "মাআরিফ যে যুক্তি গড়ে"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an builds more on this verse than the others do. If knowing Arabic were enough to reach what Allah intends, it argues, the task of explaining given to the Prophet ﷺ would have no meaning. It cites ash-Shatibi, in al-Muwafaqat, for the view that the whole Sunnah is an explanation of the Book of Allah, and brings in support 68:4 and then 53:3 and 53:4, where he does not speak from desire. And it holds that the promise to guard the Reminder, in 15:9, covers its meaning and not its words alone.",
+            "bn": "এ আয়াতের উপর মাআরিফুল কুরআন যতটা গড়ে তোলে, অন্যরা ততটা নয়। তার যুক্তি, আরবি জানলেই যদি আল্লাহর উদ্দেশ্য বোঝা যেত, তবে নবী ﷺ-কে ব্যাখ্যার দায়িত্ব দেওয়ার কোনো অর্থ থাকত না। শাতিবীর আল-মুওয়াফাকাত থেকে সে এই মত আনে যে গোটা সুন্নাহই আল্লাহর কিতাবের ব্যাখ্যা। সমর্থনে আনে ৬৮:৪ আয়াত, তারপর ৫৩:৩ ও ৫৩:৪ আয়াত, যেখানে আছে তিনি নিজের খেয়াল থেকে কথা বলেন না। মাআরিফ আরও বলে, ১৫:৯ আয়াতে যিকর হেফাজতের যে ওয়াদা, তা শুধু শব্দের জন্য নয়, অর্থের জন্যও।"
+          },
+          {
+            "en": "This is Ma'arif's position, and it is given here as Ma'arif's. The reflections on 15:9, 53:4 and 59:7 set out what other commentators say on the guarding, on how far revelation reaches, and on taking what the Messenger ﷺ gives, so that ground is not covered again. One thing should be said plainly. This verse describes a gift and a task. It licenses nothing against any living person or community. It names its own purposes: that the Reminder be made clear, and that people reflect.",
+            "bn": "এ মত মাআরিফের, এখানেও তা মাআরিফের বলেই তুলে ধরা হলো। হেফাজত, ওহির পরিধি আর রাসূল ﷺ যা দেন তা গ্রহণ করা নিয়ে অন্য তাফসীরকারেরা কী বলেন, তা আছে ১৫:৯, ৫৩:৪ ও ৫৯:৭ আয়াতের প্রবন্ধে। সে আলোচনা এখানে আর আনা হলো না। একটা কথা সোজাসুজি বলা দরকার। এ আয়াতে আছে এক দান আর এক দায়িত্বের কথা। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। উদ্দেশ্য কী, আয়াত নিজেই বলে দেয়: যিকর স্পষ্ট হোক, আর মানুষ চিন্তা করুক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Reflection Is Meant to Land",
+          "bn": "চিন্তা গিয়ে পৌঁছায় কোথায়"
+        },
+        "p": [
+          {
+            "en": "Wa la'allahum yatafakkarun: and so that they may reflect. At-Tabari explains: that they may take heed in it and draw a lesson from what We sent down to you. Al-Qurtubi says the same in one word: and so take heed. At-Tabari also passes on a shorter gloss from Mujahid: they obey. Ibn Kathir turns the thought inward: they look to themselves, are guided, and so win salvation in both worlds. Al-Muyassar has them ponder it and be guided by it. For all of them, reflection is meant to arrive somewhere: at a lesson, at guidance, at obedience.",
+            "bn": "ওয়া লাআল্লাহুম ইয়াতাফাক্কারুন: আর যাতে তারা চিন্তা করে। তাবারীর ব্যাখ্যা: যাতে তারা এতে উপদেশ পায়, আর আপনার উপর যা নাজিল করেছি তা থেকে শিক্ষা নেয়। কুরতুবীও এক শব্দে তা-ই বলেন: ফলে তারা উপদেশ গ্রহণ করে। মুজাহিদের আরও ছোট একটা ব্যাখ্যা তাবারী বর্ণনা করেন: তারা আনুগত্য করে। ইবন কাসীর চিন্তাকে ফেরান নিজের দিকে: তারা নিজেদের কথা ভেবে দেখবে, হেদায়েত পাবে, আর দুই জাহানে মুক্তি লাভ করবে। মুয়াসসারের কথায় তারা এ নিয়ে গভীরভাবে ভাববে আর এর মাধ্যমে হেদায়েত পাবে। সবার কাছেই চিন্তার একটা গন্তব্য আছে: শিক্ষা, হেদায়েত, আনুগত্য।"
+          },
+          {
+            "en": "As-Sa'di looks at what reflection finds. They will draw out its treasures and its knowledge, he says, each according to his readiness and his turning toward it. So there are two measures. Readiness is not the same for everyone: schooling, time and language differ from one person to the next. Turning toward the Book is within reach of anyone who sits down with it today. That last step is ours, though it follows his words. When two people read the same verse and one comes away with more, part of the reason may be how fully that person turned to it.",
+            "bn": "চিন্তা করে মানুষ কী পায়, সা'দী সেদিকে তাকান। তারা এর ভান্ডার আর জ্ঞান বের করে আনবে, যার যেমন প্রস্তুতি আর এর দিকে যার যেমন মনোযোগ, সেই অনুযায়ী। মাপকাঠি তাহলে দুটি। প্রস্তুতি সবার সমান নয়। লেখাপড়া, সময়, ভাষা একেকজনের একেক রকম। কিন্তু মনোযোগ দেওয়া সবার সাধ্যের মধ্যে, আজই যে কিতাবটা সামনে নিয়ে বসে তারও। শেষ কথাটুকু আমাদের, তবে তাঁর কথারই সূত্র ধরে। একই আয়াত পড়ে দুজনের একজন যখন বেশি পায়, তার একটা কারণ হয়তো এই যে সে বেশি মন দিয়ে পড়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Explains, You Reflect",
+          "bn": "তিনি বুঝিয়ে দেন, ভাবি আমরা"
+        },
+        "p": [
+          {
+            "en": "Set the two purposes side by side; the reading that follows is our own. You make clear; they reflect. The first belongs to the Prophet ﷺ, the second to people, and the verse keeps them both. If explaining were enough, the sentence could have ended at what was sent down to them. If reflecting were enough, there would have been no need to say that the Book came with someone to make it clear. The order helps too. The making clear is named first, so the thinking begins from what has been made clear, not from a blank page.",
+            "bn": "দুটি উদ্দেশ্য পাশাপাশি রাখুন, এরপরের কথাটুকু আমাদের নিজেদের পাঠ। আপনি স্পষ্ট করে দেবেন, তারা চিন্তা করবে। প্রথম কাজটি নবী ﷺ-এর, দ্বিতীয়টি মানুষের, আর আয়াত দুটোকেই ধরে রেখেছে। ব্যাখ্যাই যথেষ্ট হলে কথাটা 'তাদের প্রতি যা নাজিল হয়েছে' পর্যন্ত এসেই থামতে পারত। আবার শুধু চিন্তাই যথেষ্ট হলে কিতাবের সঙ্গে একজন ব্যাখ্যাকারীর কথা বলার দরকার হতো না। ক্রমটাও লক্ষ করার মতো। আগে এসেছে স্পষ্ট করার কথা। তাই চিন্তা শুরু হয় যা স্পষ্ট করা হয়েছে সেখান থেকে, শূন্য থেকে নয়।"
+          },
+          {
+            "en": "Most of us lean to one side. Some listen to lesson after lesson and never stay with a single verse long enough for it to ask something of them. Others trust a first impression and never look up how the Prophet ﷺ explained the verse or lived it. Choose one verse you recite often. Find out, from a person or a book you can trust, how he made it clear, in word or in deed. Then put the book down for a few minutes and ask what that verse wants from you today. Explaining was his part. Reflecting is yours.",
+            "bn": "আমরা বেশির ভাগই এক দিকে ঝুঁকে থাকি। কেউ একের পর এক আলোচনা শোনেন, কিন্তু একটা আয়াতের সঙ্গে এতটা সময় কাটান না যে সেটি তাঁর কাছে কিছু চাইতে পারে। কেউ আবার প্রথমে যা মনে আসে তাতেই ভরসা করেন, নবী ﷺ আয়াতটি কীভাবে বুঝিয়েছেন বা জীবনে মেনেছেন তা খুঁজে দেখেন না। যে আয়াতগুলো আপনি প্রায়ই পড়েন, তার একটি বেছে নিন। ভরসা করার মতো কোনো মানুষ বা বইয়ের কাছ থেকে জেনে নিন, কথায় বা কাজে তিনি সেটি কীভাবে স্পষ্ট করেছেন। তারপর বইটা সরিয়ে রেখে কয়েক মিনিট ভাবুন, আয়াতটি আজ আপনার কাছে কী চায়। বোঝানোর কাজ ছিল তাঁর। চিন্তার কাজটা আপনার।"
+          }
+        ]
+      }
+    ]
+  },
   "16:46": {
     "sections": [
       {

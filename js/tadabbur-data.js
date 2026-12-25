@@ -62733,6 +62733,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah may send kindness ahead of hardship. Remember what He has already given you, say only what you truly know, and leave to Him what is not yet clear.",
     "lessonBn": "কষ্টের আগেই আল্লাহ দয়া পাঠাতে পারেন। তিনি যা দিয়ে রেখেছেন তা মনে রাখুন, যা সত্যিই জানেন শুধু তা-ই বলুন, আর যা এখনো পরিষ্কার নয় তা তাঁর উপর ছেড়ে দিন।"
+  },
+  "16:44": {
+    "reflectionEn": "You can read every word of a letter and still need to ask what the writer meant. The Qur'an came with that need already met. Allah sent down the Reminder, and He sent it to a person whose task was to make it clear, by what he said and by how he lived. Then the verse adds one more purpose, and this one is ours: that they may reflect. Being given an explanation does not do my thinking for me. So I can miss this verse in two ways. I can lean on my own guesses and never ask how the Prophet ﷺ understood it and lived it. Or I can listen to explanations all my life and never once let a verse question me.",
+    "reflectionBn": "চিঠির প্রতিটি শব্দ পড়েও অনেক সময় জিজ্ঞেস করতে হয়, লেখক আসলে কী বলতে চেয়েছেন। কুরআন যখন এল, সেই প্রয়োজনের ব্যবস্থাও সঙ্গে এল। আল্লাহ যিকর নাজিল করলেন, আর করলেন এমন একজনের উপর, যাঁর দায়িত্বই ছিল তা স্পষ্ট করে দেওয়া, নিজের কথায় আর নিজের জীবনে। এরপর আয়াত আরেকটা উদ্দেশ্য যোগ করে, আর সেটি আমাদের জন্য: যাতে তারা চিন্তা করে। ব্যাখ্যা পেয়ে গেলেই আমার ভাবার কাজ শেষ হয় না। তাই এ আয়াত আমি দুভাবে হারাতে পারি। নিজের অনুমানে ভর দিয়ে চলি, নবী ﷺ কীভাবে বুঝেছেন ও মেনেছেন তা জানতে চাই না। কিংবা সারা জীবন ব্যাখ্যা শুনে যাই, অথচ একটা আয়াতকেও আমাকে প্রশ্ন করতে দিই না।",
+    "pointsEn": [
+      "Which verse do I recite often without ever having learned how the Prophet ﷺ explained it or acted on it?",
+      "When a verse seems unclear to me, do I look for his explanation, or settle for my first impression?",
+      "How much of my time with the Qur'an goes to listening to others, and how much to staying quietly with one verse?",
+      "What did the last verse I understood well actually change in my week?",
+      "When I explain something of the faith at home, does my own conduct explain it too?"
+    ],
+    "pointsBn": [
+      "কোন আয়াতটি আমি প্রায়ই পড়ি, অথচ নবী ﷺ তা কীভাবে বুঝিয়েছেন বা আমল করেছেন, কখনো জেনে দেখিনি?",
+      "কোনো আয়াত অস্পষ্ট লাগলে আমি কি তাঁর ব্যাখ্যা খুঁজি, নাকি প্রথমে যা মনে আসে তা নিয়েই সন্তুষ্ট থাকি?",
+      "কুরআনের জন্য যেটুকু সময় দিই, তার কতটা যায় অন্যের কথা শুনতে, আর কতটা একটা আয়াত নিয়ে চুপচাপ বসে থাকতে?",
+      "শেষ যে আয়াতটি ভালো করে বুঝেছি, সেটি আমার সপ্তাহে আসলে কী বদলেছে?",
+      "ঘরে যখন দ্বীনের কোনো কথা বুঝিয়ে বলি, আমার আচরণও কি সেই কথাটাই বোঝায়?"
+    ],
+    "lessonEn": "Let the Prophet ﷺ make the Qur'an clear to you, through his words and his life. Then do the part left to you: think a verse over until it changes something.",
+    "lessonBn": "নবী ﷺ-এর কথা আর জীবন থেকে কুরআন বুঝে নিন। তারপর নিজের অংশটুকু করুন: একটা আয়াত নিয়ে ততক্ষণ ভাবুন, যতক্ষণ না তা আপনার ভেতরে কিছু বদলায়।"
   }
 };
 
