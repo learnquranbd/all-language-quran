@@ -899,6 +899,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "53:13": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Pronouns, No Name",
+          "bn": "দুটি সর্বনাম, নাম একটিও নেই"
+        },
+        "p": [
+          {
+            "en": "Wa-laqad ra'ahu nazlatan ukhra: and he certainly saw him in another descent. The verse has four Arabic words and names no one. Someone saw and someone was seen, and both are left as pronouns. That the one who saw is the Prophet ﷺ is common ground in the commentaries read here. Whom he saw is the question this verse is known for. Ma'arif al-Qur'an ties it to one small syllable, the hu, him, at the end of ra'ahu, and records two views of whom it refers to.",
+            "bn": "ওয়ালাকাদ রাআহু নাযলাতান উখরা: অবশ্যই তিনি তাকে আরেক অবতরণে দেখেছেন। আয়াতটিতে চারটি আরবি শব্দ, আর কারও নাম নেই। একজন দেখেছেন, আরেকজনকে দেখা হয়েছে, দুজনের কথাই এসেছে সর্বনামে। যিনি দেখেছেন তিনি নবী ﷺ, এখানে পড়া তাফসীরগুলো এ বিষয়ে একমত। কাকে দেখেছেন, সেই প্রশ্নের জন্যই আয়াতটি পরিচিত। মাআরিফুল কুরআন প্রশ্নটা বেঁধে দেয় ছোট্ট একটা ধ্বনির সঙ্গে, রাআহু শব্দের শেষের 'হু', অর্থাৎ 'তাকে'। এই 'হু' কার দিকে ফেরে, তা নিয়ে সেখানে দুটি মত উল্লেখ আছে।"
+          },
+          {
+            "en": "The verse stands between a challenge and a place. Before it, 53:12 asks the deniers whether they will dispute with him over what he sees; after it, 53:14 names where this seeing happened, the Lote Tree of the Utmost Boundary. The Muyassar runs the passage together: will you deny Muhammad ﷺ and argue with him over the signs of his Lord that he sees, when he saw Jibril (AS) in his true form another time? None of the commentaries read here gives an occasion of revelation for the verse.",
+            "bn": "আয়াতটির একপাশে একটা চ্যালেঞ্জ, অন্যপাশে একটা জায়গা। আগের আয়াত ৫৩:১২ অস্বীকারকারীদের জিজ্ঞেস করে, তিনি যা দেখেন তা নিয়ে তারা কি তাঁর সঙ্গে বিতর্ক করবে? পরের আয়াত ৫৩:১৪ বলে দেয় দেখার জায়গাটা কোথায়: শেষসীমার বরই গাছের কাছে। মুয়াসসার পুরো অংশটা এক টানে পড়ে: তোমরা কি মুহাম্মাদ ﷺ-কে মিথ্যাবাদী বলবে, তাঁর রবের যেসব নিদর্শন তিনি দেখেন তা নিয়ে তর্ক করবে? অথচ জিবরীল (আঃ)-কে তিনি আসল আকৃতিতে আরেকবার দেখেছেন। এখানে পড়া তাফসীরগুলোর কোনোটিতে এ আয়াত নাজিলের আলাদা কোনো উপলক্ষ নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Another Time, Another Descent",
+          "bn": "আরেকবার, নাকি আরেক অবতরণ"
+        },
+        "p": [
+          {
+            "en": "The word to slow down on is nazla. At-Tabari explains the phrase simply as marratan ukhra: he saw him another time. Al-Qurtubi looks at the form of the word. Nazlatan, he says, is a verbal noun standing in the position of a hal, which describes the state in which something happens, as though the verse had said: he saw him coming down, in another coming-down. On the first explanation the phrase counts an occasion. On the second it also describes a movement.",
+            "bn": "যে শব্দে একটু থামতে হয়, তা হলো নাযলা। তাবারী কথাটার সহজ অর্থ বলেন মাররাতান উখরা: তিনি তাকে আরেকবার দেখেছেন। কুরতুবী তাকান শব্দের গঠনের দিকে। তাঁর মতে নাযলাতান একটি মাসদার, অর্থাৎ ক্রিয়ামূল, যা এখানে হাল-এর জায়গায় বসেছে। হাল জানায়, কাজটা কোন অবস্থায় ঘটেছে। আয়াতটি যেন বলছে: তিনি তাকে নামতে দেখেছেন, আরেকবারের নামায়। প্রথম ব্যাখ্যায় কথাটা কেবল কতবার তা গোনে। দ্বিতীয় ব্যাখ্যায় সঙ্গে একটা গতির ছবিও থাকে।"
+          },
+          {
+            "en": "Others keep both senses together. As-Sa'di writes that Muhammad ﷺ saw Jibril another time, coming down to him. Al-Baghawi writes that he saw Jibril, in the form in which he was created, coming down from heaven in another descent. Ma'arif al-Qur'an renders the phrase as another time or at another descent, and says that the overwhelming majority refer this descent to the second coming-down of Jibril (AS). So the word opens a second question beside the first. Not only who was seen, but whose descent was it?",
+            "bn": "অন্যরা দুটি অর্থই পাশাপাশি রাখেন। সা'দী লেখেন, মুহাম্মাদ ﷺ জিবরীলকে আরেকবার দেখেছেন, তাঁর কাছে নেমে আসা অবস্থায়। বাগাভী লেখেন, জিবরীলকে যে আকৃতিতে সৃষ্টি করা হয়েছে, তিনি তাঁকে সেই আকৃতিতে আকাশ থেকে আরেকবার নামতে দেখেছেন। মাআরিফুল কুরআন কথাটার অর্থ করে 'আরেকবার' অথবা 'আরেক অবতরণে'। সঙ্গে জানায়, বিপুল সংখ্যাগরিষ্ঠের মতে এই অবতরণ জিবরীল (আঃ)-এর দ্বিতীয়বার নেমে আসা। শব্দটি তাই প্রথম প্রশ্নের পাশে আরেকটা প্রশ্ন তোলে। কাকে দেখা হয়েছিল শুধু তা নয়, অবতরণটাই বা কার?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Once Below, Once Above",
+          "bn": "একবার নিচে, একবার উপরে"
+        },
+        "p": [
+          {
+            "en": "Ukhra, another, looks back to a first. Al-Baghawi counts the two: he saw Jibril in his own form twice, once on earth and once in heaven. Ma'arif al-Qur'an places the first in this world, on the uppermost horizon of Makkah, and the second in the seventh heaven near the Lote Tree. Since the Prophet ﷺ went up there on the night of the Mi'raj, it adds, the approximate time of the second can be known. Ibn Kathir dates it the same way, to the night of the Isra.",
+            "bn": "উখরা মানে 'আরেক', আর 'আরেক' বললেই একটা প্রথমের কথা মনে আসে। বাগাভী দুটিই গুনে দেন: জিবরীলকে তিনি নিজ আকৃতিতে দুবার দেখেছেন, একবার পৃথিবীতে, একবার আসমানে। মাআরিফুল কুরআনের মতে প্রথমবার এই দুনিয়াতেই, মক্কার ঊর্ধ্ব দিগন্তে। দ্বিতীয়বার সপ্তম আসমানে, বরই গাছটির কাছে। নবী ﷺ সেখানে উঠেছিলেন মি'রাজের রাতে। তাই দ্বিতীয় দেখার মোটামুটি সময়ও জানা যায়, মাআরিফ এ কথাও যোগ করে। ইবন কাসীরও একই সময় বলেন: ইসরার রাত।"
+          },
+          {
+            "en": "The count of two comes from early voices as well. At-Tabari reports from Mujahid that the Prophet ﷺ saw Jibril in his form twice, and Ibn Kathir adds that Qatadah, ar-Rabi' ibn Anas and others said likewise. Ibn Kathir's abridged English edition relays from Masruq that 'A'ishah (RA) named the two places as the Lote Tree and Ajyad. The first sighting is told in the reflection on 53:7, and the wings reported with it in the one on 53:10, so neither is repeated here. The other reading of our verse counts two as well, as will be seen.",
+            "bn": "দুবারের এই হিসাব প্রথম যুগের মানুষদের মুখেও পাওয়া যায়। তাবারী মুজাহিদ থেকে বর্ণনা করেন, নবী ﷺ জিবরীলকে তাঁর আকৃতিতে দুবার দেখেছেন। ইবন কাসীর জানান, কাতাদা, রাবী' ইবন আনাস ও অন্যরাও একই কথা বলেছেন। তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে মাসরূকের বর্ণনায় আয়িশা (রাঃ) জায়গা দুটির নামও বলেন: বরই গাছটির কাছে, আর আজইয়াদে। প্রথম দেখার কথা আছে ৫৩:৭ আয়াতের আলোচনায়, আর ডানার বর্ণনা ৫৩:১০ আয়াতের আলোচনায়। তাই এখানে তা আর বলা হলো না। আমাদের আয়াতের অন্য পাঠেও হিসাবটা দুবারেরই, একটু পরে তা দেখা যাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Those Who Answered Jibril",
+          "bn": "যাঁরা বলেছেন, তিনি জিবরীল"
+        },
+        "p": [
+          {
+            "en": "At-Tabari opens by saying that the people of interpretation differed over whom Muhammad ﷺ saw at the other descent, much as they differed over 53:11, and he sets out the two groups in turn. Under the first, that it was Jibril (AS), he gives 'A'ishah, Ibn Mas'ud (RA), Mujahid and ar-Rabi'. Al-Qurtubi names Ibn Mas'ud and Abu Hurayrah (RA) for it and points to Sahih Muslim. There (175) Abu Hurayrah, on these very words, says that he saw Jibril. The Muyassar, as-Sa'di and al-Baghawi word the verse this way.",
+            "bn": "তাবারী শুরুতেই বলেন, আরেক অবতরণে মুহাম্মাদ ﷺ কাকে দেখেছিলেন, তা নিয়ে ব্যাখ্যাকারদের মতভেদ আছে, যেমন মতভেদ আছে ৫৩:১১ আয়াত নিয়ে। এরপর তিনি একে একে দুই পক্ষের কথা আনেন। প্রথম পক্ষ বলে, তিনি জিবরীল (আঃ)। এখানে তাবারী আনেন আয়িশা ও ইবন মাসউদ (রাঃ), মুজাহিদ আর রাবী'-এর কথা। কুরতুবী এ মতে ইবন মাসউদ ও আবু হুরায়রা (রাঃ)-এর নাম বলেন, আর সহীহ মুসলিমের দিকে ইশারা করেন। সেখানে (১৭৫) ঠিক এই শব্দগুলোর ব্যাখ্যায় আবু হুরায়রা বলেন, তিনি জিবরীলকে দেখেছেন। মুয়াসসার, সা'দী ও বাগাভীও আয়াতটি এভাবেই বোঝান।"
+          },
+          {
+            "en": "'A'ishah's answer came in the middle of a conversation. In Sahih Muslim (177), Masruq was reclining in her company when he heard her deny that Muhammad ﷺ had seen his Lord. He sat up, asked her to give him a moment and not to hurry him, and put this verse before her together with 81:23. She answered that she was the first of this Ummah to ask the Messenger of Allah ﷺ about it, and that he had told her it was Jibril. She then recited 6:103 and 42:51. The Prophet's reply is quoted in the reflection on 53:5.",
+            "bn": "আয়িশা (রাঃ)-এর উত্তরটা এসেছিল এক আলাপের মাঝখানে। সহীহ মুসলিমে (১৭৭) আছে, মাসরূক তাঁর কাছে হেলান দিয়ে বসে ছিলেন। এমন সময় শুনলেন, মুহাম্মাদ ﷺ তাঁর রবকে দেখেছেন, এ কথা আয়িশা মানছেন না। মাসরূক সোজা হয়ে বসলেন। বললেন, আমাকে একটু সময় দিন, তাড়া দেবেন না। তারপর ৮১:২৩ আয়াতের সঙ্গে আমাদের আয়াতটি তাঁর সামনে রাখলেন। আয়িশা জানালেন, এই উম্মাহর মধ্যে তিনিই প্রথম রাসূলুল্লাহ ﷺ-কে এ বিষয়ে জিজ্ঞেস করেছিলেন, আর রাসূল ﷺ তাঁকে বলেছিলেন, তিনি জিবরীল। এরপর তিনি ৬:১০৩ ও ৪২:৫১ আয়াত তিলাওয়াত করলেন। নবীজির সেই জবাব ৫৩:৫ আয়াতের আলোচনায় উদ্ধৃত আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seen With the Heart",
+          "bn": "অন্তর দিয়ে দেখা"
+        },
+        "p": [
+          {
+            "en": "The second group in at-Tabari's arrangement said that he saw his Lord, Mighty and Majestic. He gives it from Ibn 'Abbas (RA) through 'Ikrimah: the Messenger of Allah ﷺ saw his Lord with his heart. A second report, through Abu Salamah, has Ibn 'Abbas say that the Prophet ﷺ saw Him, and does not mention the heart. Muslim (176) records from him, on 53:11 and this verse, a seeing with the heart, twice; the reflection on 53:7 gives that report. Al-Baghawi, on the next verse, relays from him both the heart and the eye.",
+            "bn": "তাবারীর সাজানো দ্বিতীয় পক্ষ বলেছে, তিনি তাঁর মহান রবকে দেখেছেন। ইকরিমার সূত্রে তাবারী কথাটা আনেন ইবন আব্বাস (রাঃ) থেকে: রাসূলুল্লাহ ﷺ তাঁর রবকে দেখেছেন নিজের অন্তর দিয়ে। আবু সালামার সূত্রে আসা আরেক বর্ণনায় ইবন আব্বাস বলেন, নবী ﷺ তাঁকে দেখেছেন, সেখানে অন্তরের উল্লেখ নেই। মুসলিম (১৭৬) ৫৩:১১ ও আমাদের আয়াতের ব্যাখ্যায় তাঁর থেকেই বর্ণনা করেন অন্তর দিয়ে দুবার দেখার কথা। বর্ণনাটি ৫৩:৭ আয়াতের আলোচনায় আছে। বাগাভী পরের আয়াতের ব্যাখ্যায় তাঁর থেকে দুটি কথাই আনেন, অন্তর দিয়ে দেখা এবং চোখ দিয়ে দেখা।"
+          },
+          {
+            "en": "An objection came at once. In at-Tabari's report a man asked how this could stand beside 6:103, which says that vision does not grasp Him while He grasps all vision. 'Ikrimah answered him with a question: do you not see the sky? The man said that he did. 'Ikrimah asked: and do you see all of it? The reply is 'Ikrimah's own, and it is about the wording of 6:103; it describes nothing of what was seen. Ibn Kathir's abridged English edition names Abu Salih and as-Suddi among others who also spoke of seeing twice with the heart.",
+            "bn": "সঙ্গে সঙ্গেই আপত্তি উঠল। তাবারীর বর্ণনায় এক লোক জিজ্ঞেস করলেন, তাহলে ৬:১০৩ আয়াতের কী হবে? সেখানে তো আছে, দৃষ্টি তাঁকে আয়ত্ত করতে পারে না, আর তিনি সব দৃষ্টিকে আয়ত্ত করেন। ইকরিমা জবাব দিলেন প্রশ্ন দিয়ে: তুমি কি আকাশ দেখো না? লোকটি বললেন, দেখি তো। ইকরিমা বললেন, পুরোটা কি দেখো? জবাবটা ইকরিমার নিজের, আর তা ৬:১০৩ আয়াতের কথাটুকু নিয়ে। কী দেখা হয়েছিল, তার কোনো বর্ণনা এতে নেই। অন্তর দিয়ে দুবার দেখার কথা আরও যাঁরা বলেছেন, তাঁদের মধ্যে আবু সালিহ ও সুদ্দীর নাম আছে ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "For Every Ascent, a Descent",
+          "bn": "যতবার ওঠা, ততবার নামা"
+        },
+        "p": [
+          {
+            "en": "If the one seen was Jibril, the descent is his, and as-Sa'di says so: coming down to him. If the verse speaks of the Prophet ﷺ seeing his Lord, whose descent does it mean? Al-Qurtubi takes up the point after giving Ibn 'Abbas's reading. On that reading nazlatan ukhra refers to Muhammad ﷺ himself, who went up and came down several times according to the number of the prescribed prayers, so that each ascent had its descent. At the Lote Tree, in 53:14, then means that Muhammad ﷺ was at the Lote Tree, and during some of those descents.",
+            "bn": "যাঁকে দেখা হয়েছিল তিনি যদি জিবরীল হন, তাহলে অবতরণটা তাঁর। সা'দী তা-ই বলেন: তাঁর কাছে নেমে আসা অবস্থায়। কিন্তু আয়াতটি যদি নবী ﷺ-এর নিজ রবকে দেখার কথা বলে, তাহলে অবতরণ কার? ইবন আব্বাসের পাঠটি আনার পর কুরতুবী এ প্রশ্নের জবাব দেন। এ পাঠে নাযলাতান উখরা কথাটি ফেরে স্বয়ং মুহাম্মাদ ﷺ-এর দিকে। ফরজ নামাজের সংখ্যা অনুযায়ী তিনি কয়েকবার উঠেছেন ও নেমেছেন, তাই প্রতিটি ওঠার সঙ্গে একটি নামা আছে। তখন ৫৩:১৪ আয়াতের অর্থ দাঁড়ায়, মুহাম্মাদ ﷺ ছিলেন বরই গাছটির কাছে, সেই নামাগুলোর কোনো কোনোটিতে।"
+          },
+          {
+            "en": "Al-Baghawi explains the view in nearly the same way under 53:14: that night the Prophet ﷺ had ascents to ask that the number of prayers be lightened, each ascent had its descent, and he saw his Lord in some of them. The going back and forth is narrated by Anas (RA) in Sahih Muslim (162), where fifty prayers become five as the Prophet ﷺ goes between his Lord and Musa (AS). That narration does not quote our verse. It supplies the setting the two commentators have in mind. Since each side can say whose descent it was, the word nazla alone does not close the question.",
+            "bn": "বাগাভী ৫৩:১৪ আয়াতের ব্যাখ্যায় মতটি প্রায় একইভাবে বোঝান। সে রাতে নামাজের সংখ্যা কমানোর আবেদন নিয়ে নবী ﷺ কয়েকবার উপরে উঠেছিলেন। প্রতিবার ওঠার সঙ্গে নামাও ছিল, আর সেগুলোর কোনো কোনোটিতে তিনি তাঁর রবকে দেখেছেন। এই আসা-যাওয়ার বর্ণনা আছে সহীহ মুসলিমে (১৬২), আনাস (রাঃ)-এর মুখে। নবী ﷺ তাঁর রব ও মূসা (আঃ)-এর মাঝে যাওয়া-আসা করেন, আর পঞ্চাশ ওয়াক্ত নামাজ কমে পাঁচে দাঁড়ায়। ওই বর্ণনায় আমাদের আয়াতটির উদ্ধৃতি নেই। তবে দুই তাফসীরকার কোন ঘটনার কথা ভাবছেন, তা এতে বোঝা যায়। অবতরণটা কার, দুই পক্ষই তার জবাব দিতে পারে। তাই শুধু নাযলা শব্দ দিয়ে প্রশ্নটা মেটে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Abu Dharr Asked Him",
+          "bn": "আবু যার তাঁকে যা জিজ্ঞেস করেছিলেন"
+        },
+        "p": [
+          {
+            "en": "Abu Dharr (RA) had put the question to the Prophet ﷺ in so many words. In Sahih Muslim (178), Abdullah ibn Shaqiq reported: \"I said to Abu Dharr: Had I seen the Messenger of Allah, I would have asked him. He (Abu Dharr) said: What is that thing that you wanted to inquire of him? He said: I wanted to ask him whether he had seen his Lord. Abu Dharr said: I, in fact, inquired of him, and he replied: I saw Light.\" Muslim placed it in his Sahih and adds no separate grading.",
+            "bn": "আবু যার (রাঃ) প্রশ্নটা সরাসরি নবী ﷺ-কেই করেছিলেন। সহীহ মুসলিমে (১৭৮) আবদুল্লাহ ইবন শাকীক বলেন: \"আমি আবু যারকে বললাম, রাসূলুল্লাহ ﷺ-কে দেখতে পেলে আমি তাঁকে জিজ্ঞেস করতাম। তিনি বললেন, কী বিষয়ে জিজ্ঞেস করতে? আমি বললাম, জিজ্ঞেস করতাম, আপনি কি আপনার রবকে দেখেছেন? আবু যার বললেন, আমি তো জিজ্ঞেস করেছিলাম। তিনি বলেছিলেন: আমি নূর দেখেছি।\" মুসলিম বর্ণনাটি তাঁর সহীহ গ্রন্থে রেখেছেন, আলাদা করে কোনো মান উল্লেখ করেননি।"
+          },
+          {
+            "en": "Just before it Muslim records a shorter wording from Abu Dharr, where the answer is: \"a light; how could I see Him?\" (our translation). Neither wording mentions 53:13; Ibn Kathir brings both under this verse. Nothing is added here to the word light, and no picture is drawn from it. Ibn Kathir also relays from Abu Dharr, through an-Nasa'i, that the Messenger of Allah ﷺ saw his Lord with his heart and not with his sight. So this Companion's name, too, belongs in any honest account of the question.",
+            "bn": "এর ঠিক আগে মুসলিম আবু যার থেকেই আরও ছোট একটি ভাষ্য আনেন। সেখানে জবাবটা এমন: \"এক নূর, আমি তাঁকে কীভাবে দেখব?\" (আমাদের অনুবাদ)। দুই ভাষ্যের কোনোটিতে ৫৩:১৩ আয়াতের উল্লেখ নেই। ইবন কাসীর দুটিই এনেছেন এ আয়াতের আলোচনায়। 'নূর' শব্দটির সঙ্গে এখানে কিছু যোগ করা হলো না, এ থেকে কোনো ছবিও আঁকা হলো না। নাসাঈর সূত্রে ইবন কাসীর আবু যার থেকে আরও আনেন, রাসূলুল্লাহ ﷺ তাঁর রবকে দেখেছেন অন্তর দিয়ে, চোখ দিয়ে নয়। এ প্রশ্নের সৎ বিবরণ দিতে গেলে তাই এই সাহাবির নামও বলতে হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Named, and Left Unranked",
+          "bn": "নাম আছে, রায় নেই"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir words the verse as the second time the Prophet ﷺ saw Jibril. He also says that Ibn 'Abbas affirmed the seeing on the night of the Isra and cited this verse for it, that a number of earlier and later scholars followed him, and that groups of the Companions, the Successors and others differed from him. Ma'arif al-Qur'an sets out both views of the pronoun, and its teacher's way of bringing them together is told in the reflection on 53:17. This article reports who said what and gives no verdict.",
+            "bn": "ইবন কাসীর নিজে আয়াতটিকে বোঝান জিবরীলকে নবী ﷺ-এর দ্বিতীয়বার দেখা হিসেবে। সঙ্গে তিনি এও জানান, ইবন আব্বাস ইসরার রাতে দেখার কথা মানতেন এবং এ আয়াতকে দলিল হিসেবে আনতেন। আগের ও পরের যুগের একদল আলেম তাঁকে অনুসরণ করেছেন। আবার সাহাবি, তাবেয়ি ও অন্যদের অনেকে তাঁর সঙ্গে দ্বিমত করেছেন। মাআরিফুল কুরআন সর্বনামটি নিয়ে দুটি মতই তুলে ধরে। তার উস্তাদ যেভাবে মতগুলো মেলান, তা আছে ৫৩:১৭ আয়াতের আলোচনায়। কে কী বলেছেন, এ লেখা শুধু সেটুকু জানায়। কোনো রায় দেয় না।"
+          },
+          {
+            "en": "What the two answers share should not be lost. Both receive the verse as a true report: he saw. Both weigh it beside other verses, and 6:103 is recited on one side and answered on the other. Ibn Kathir will not let anyone fault 'A'ishah for the position she took, and the same courtesy is owed to Ibn 'Abbas. A difference between two such people gives no one a licence to speak lightly of either, or to turn against a living Muslim who follows one answer and not the other.",
+            "bn": "দুই উত্তরের মধ্যে যে মিল আছে, তা যেন হারিয়ে না যায়। দুই পক্ষই আয়াতটিকে সত্য খবর হিসেবে নেয়: তিনি দেখেছেন। দুই পক্ষই একে অন্য আয়াতের পাশে রেখে বিচার করে। এক পক্ষ ৬:১০৩ তিলাওয়াত করে, অন্য পক্ষ সেই আয়াত নিয়ে ওঠা প্রশ্নের জবাব দেয়। আয়িশা (রাঃ)-এর অবস্থানের জন্য কেউ তাঁর ভুল ধরুক, ইবন কাসীর তা মানতে রাজি নন। ইবন আব্বাস (রাঃ)-এরও সেই একই সম্মান প্রাপ্য। এমন দুজন মানুষের মতভেদ কাউকে তাঁদের কারও সম্পর্কে হালকা কথা বলার অনুমতি দেয় না। যে মুসলিম আজ দুটির একটি উত্তর মানেন, তাঁর বিরুদ্ধে দাঁড়ানোর অনুমতিও দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sitting Up to Ask",
+          "bn": "সোজা হয়ে বসে প্রশ্ন করা"
+        },
+        "p": [
+          {
+            "en": "Look at how these answers reached us. 'A'ishah asked the Prophet ﷺ himself, and so did Abu Dharr. Masruq sat up, asked for a moment and brought his verses. A man heard Ibn 'Abbas's view and raised 6:103, and 'Ikrimah answered him. Behind each report stands an honest question, and in none of them is the questioner sent away. The dispute in 53:12 is another matter, a quarrel meant to deny. When I raise a question about my religion, which of the two does it resemble?",
+            "bn": "এসব উত্তর আমাদের কাছে কীভাবে পৌঁছেছে, একবার দেখুন। আয়িশা (রাঃ) জিজ্ঞেস করেছিলেন স্বয়ং নবী ﷺ-কে, আবু যার (রাঃ)-ও তা-ই। মাসরূক সোজা হয়ে বসেছেন, একটু সময় চেয়েছেন, তারপর আয়াতগুলো সামনে রেখেছেন। এক লোক ইবন আব্বাসের মত শুনে ৬:১০৩ আয়াতের কথা তুলেছেন, ইকরিমা তাঁকে জবাব দিয়েছেন। প্রতিটি বর্ণনার পেছনে আছে একটা আন্তরিক প্রশ্ন, আর কোথাও প্রশ্নকারীকে ফিরিয়ে দেওয়া হয়নি। ৫৩:১২ আয়াতের বিতর্ক আলাদা জিনিস, সেই ঝগড়ার উদ্দেশ্য ছিল অস্বীকার। দ্বীন নিয়ে আমি যখন প্রশ্ন তুলি, তা এ দুটির কোনটির মতো?"
+          },
+          {
+            "en": "There is a practical habit to take from this. When the verse comes up in a class or at home, say who said what: 'A'ishah, Ibn Mas'ud and Abu Hurayrah said Jibril; Ibn 'Abbas said his Lord, in at-Tabari's report with the heart. Add nothing to the unseen that the reports do not carry, and leave the gathering without a quarrel over it. The verse opens on certainty, wa-laqad ra'ahu, he certainly saw him. A believer can rest on that, and carry the rest with the care of someone passing on a trust.",
+            "bn": "এখান থেকে কাজে লাগানোর মতো একটা অভ্যাস নেওয়া যায়। কোনো ক্লাসে বা ঘরের আলাপে আয়াতটির কথা উঠলে বলুন, কে কী বলেছেন। আয়িশা, ইবন মাসউদ ও আবু হুরায়রা (রাঃ) বলেছেন জিবরীলের কথা। ইবন আব্বাস (রাঃ) বলেছেন তাঁর রবকে দেখার কথা, তাবারীর বর্ণনায় অন্তর দিয়ে। বর্ণনায় যা নেই, গায়েবের কথায় তা জুড়বেন না। এ নিয়ে ঝগড়া করেও আসর ছাড়বেন না। আয়াতটি শুরুই হয় নিশ্চয়তা দিয়ে, ওয়ালাকাদ রাআহু, অবশ্যই তিনি তাকে দেখেছেন। মুমিন সেটুকুর উপর নিশ্চিন্তে ভর দিতে পারেন। বাকিটা বহন করতে পারেন আমানত পৌঁছে দেওয়ার মতো যত্ন নিয়ে।"
+          }
+        ]
+      }
+    ]
+  },
   "53:14": {
     "sections": [
       {

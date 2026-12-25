@@ -64213,6 +64213,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The ground under you was spread and filled with good before you came. Walk on it with thanks, use it with care, and trust the One who prepared it to raise you again.",
     "lessonBn": "আপনি আসার আগেই আপনার পায়ের নিচের জমিন বিছিয়ে ভালো জিনিসে ভরে দেওয়া হয়েছে। এর উপর শুকরিয়া নিয়ে চলুন, যত্ন করে ব্যবহার করুন, আর ভরসা রাখুন, যিনি একে তৈরি করেছেন তিনিই আপনাকে আবার উঠাবেন।"
+  },
+  "53:13": {
+    "reflectionEn": "Four Arabic words: he certainly saw him in another descent. The verse gives no names, only he and him, and a word that says this had happened before. Who was seen? The Prophet's own Companions asked, and people who loved him dearly did not all give the same answer. They reasoned from the Qur'an, and all of them are honoured. Beneath both answers lies the same ground: he truly saw. I was not there. I can only receive this as it was handed to me. When I meet a question that the best of this community answered in two ways, can I carry both with care, without making a weapon of either? And when I ask, is it because I want to know?",
+    "reflectionBn": "মাত্র চারটি আরবি শব্দ: অবশ্যই তিনি তাকে আরেক অবতরণে দেখেছেন। আয়াতে কারও নাম নেই। আছে শুধু 'তিনি' আর 'তাকে', আর এমন একটা শব্দ, যা জানিয়ে দেয় এ দেখা প্রথমবার নয়। কাকে দেখেছিলেন? নবী ﷺ-এর নিজের সাহাবিরা এ প্রশ্ন করেছেন। যাঁরা তাঁকে প্রাণ দিয়ে ভালোবাসতেন, তাঁরাও সবাই এক উত্তর দেননি। তাঁরা যুক্তি এনেছেন কুরআন থেকে, আর তাঁরা সবাই আমাদের কাছে সম্মানিত। দুই উত্তরের নিচে মাটি একটাই: তিনি সত্যিই দেখেছিলেন। আমি সেখানে ছিলাম না। কথাটা আমার হাতে যেভাবে এসেছে, আমি কেবল সেভাবেই নিতে পারি। এই উম্মাহর সেরা মানুষেরা যে প্রশ্নের দুই রকম উত্তর দিয়েছেন, আমি কি দুটোই যত্ন করে বহন করতে পারি, কোনোটাকে অস্ত্র না বানিয়ে? আর আমি যখন প্রশ্ন করি, তা কি জানতে চাই বলেই করি?",
+    "pointsEn": [
+      "When I last asked a question about my religion, was I hoping to learn, or hoping to win?",
+      "Is there a matter where I repeat one answer as if no Companion had ever given another?",
+      "How do I speak about a believer who follows a different answer from mine on a question the first generation also differed over?",
+      "What have I added, in my own imagination, to something of the unseen that was told to us in only a few words?",
+      "What did I once see clearly about Allah's guidance that I need to be shown again?"
+    ],
+    "pointsBn": [
+      "দ্বীন নিয়ে শেষ যে প্রশ্নটা করেছিলাম, তা কি শেখার আশায় ছিল, নাকি জেতার আশায়?",
+      "এমন কোনো বিষয় কি আছে, যেখানে আমি একটা উত্তরই এমনভাবে বলে যাই, যেন কোনো সাহাবি কখনো অন্য কিছু বলেননি?",
+      "যে প্রশ্নে প্রথম প্রজন্মও একমত ছিলেন না, সেখানে কেউ আমার থেকে আলাদা উত্তর মানলে আমি তাঁর সম্পর্কে কীভাবে কথা বলি?",
+      "গায়েবের যে কথা আমাদের অল্প কয়েকটি শব্দে জানানো হয়েছে, কল্পনায় আমি তার সঙ্গে কী কী জুড়ে নিয়েছি?",
+      "আল্লাহর হেদায়েতের কোন কথাটা একদিন পরিষ্কার দেখেছিলাম, যা আমার আবার দেখা দরকার?"
+    ],
+    "lessonEn": "Hold firmly that he truly saw, pass on the Companions' differing answers with honesty and respect, and leave the unseen as it was told to us.",
+    "lessonBn": "তিনি সত্যিই দেখেছিলেন, এ বিশ্বাসে অটল থাকুন। সাহাবিদের ভিন্ন ভিন্ন উত্তর সততা ও সম্মানের সঙ্গে পৌঁছে দিন, আর গায়েবের কথা যেটুকু জানানো হয়েছে সেটুকুতেই রাখুন।"
   }
 };
 
