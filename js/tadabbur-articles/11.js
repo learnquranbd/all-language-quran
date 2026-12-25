@@ -8219,6 +8219,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "11:89": {
+    "sections": [
+      {
+        "h": {
+          "en": "Between Reform and Forgiveness",
+          "bn": "সংশোধন আর ক্ষমার মাঝখানে"
+        },
+        "p": [
+          {
+            "en": "In 11:88 Shu'ayb (AS) told his people that he wanted only reform, as far as he was able; that verse has its own reflection. Now he turns from his own conduct to their danger. Ma'arif al-Qur'an marks the step: after the good counsel, he warned them of the punishment of Allah. The verse that follows, 11:90, shows the way back: ask forgiveness of your Lord, then turn to Him, for my Lord is Merciful and Loving. As we read it, the warning stands between a statement of goodwill and an invitation.",
+            "bn": "১১:৮৮ আয়াতে শুআইব (আঃ) তাঁর জাতিকে বলেছিলেন, সাধ্যমতো সংশোধন ছাড়া তিনি আর কিছু চান না। সে আয়াতের আলোচনা আলাদা লেখায় আছে। এবার নিজের কথা ছেড়ে তিনি আসেন তাদের বিপদের কথায়। মাআরিফুল কুরআন ধাপটা ধরিয়ে দেয়: সদুপদেশের পর তিনি তাদের আল্লাহর আযাবের ব্যাপারে সতর্ক করলেন। পরের আয়াত ১১:৯০ ফেরার পথ দেখায়: তোমাদের রবের কাছে ক্ষমা চাও, তারপর তাঁর দিকে ফিরে এসো, আমার রব পরম দয়ালু, অতিশয় স্নেহময়। আমাদের চোখে, সতর্কবাণীটির এক পাশে কল্যাণকামনা, আরেক পাশে ফিরে আসার ডাক।"
+          },
+          {
+            "en": "It opens as he has opened before: wa ya qawmi, and O my people. He uses that address six times in this passage, in 11:84, 11:85, 11:88, 11:89, 11:92 and 11:93, and this is the fourth. Their mockery of his prayer in 11:87 is behind him, the talk of stoning in 11:91 is ahead, and the address does not change. The verse has twenty-two Arabic words, and qawm, people, is heard in it five times: once for Madyan, then for the peoples of Nuh, Hud, Salih and Lut. Both counts are ours, not a commentator's. He speaks to one people by way of four others.",
+            "bn": "শুরুটা তাঁর চেনা ডাকেই: ওয়া ইয়া কাওমি, হে আমার জাতি। এই অংশে তিনি মোট ৬ বার এভাবে ডেকেছেন, ১১:৮৪, ১১:৮৫, ১১:৮৮, ১১:৮৯, ১১:৯২ ও ১১:৯৩ আয়াতে। এটি চতুর্থবার। তাঁর নামাজ নিয়ে ১১:৮৭ আয়াতের বিদ্রূপ পেছনে পড়ে আছে, ১১:৯১ আয়াতের পাথর মারার কথা সামনে আসছে, অথচ ডাকটা বদলায় না। আয়াতে আরবি শব্দ বাইশটি, তার মধ্যে কাওম, অর্থাৎ জাতি, শোনা যায় পাঁচবার। একবার মাদইয়ানের জন্য, তারপর নূহ, হূদ, সালিহ ও লূতের জাতির জন্য। দুটি গণনাই আমাদের, কোনো মুফাসসিরের নয়। চারটি জাতির কথা তুলে তিনি আসলে একটি জাতির সঙ্গেই কথা বলছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Enmity, Parting, Opposing or Harming",
+          "bn": "শত্রুতা, বিচ্ছেদ, বিরোধিতা, নাকি ক্ষতি"
+        },
+        "p": [
+          {
+            "en": "The warning names a cause: shiqaqi, my shiqaq. The root of the word, a side split off from another, is explained in the reflections on 2:135 to 2:138 and 4:35. Here it ends in my, and the English works read here take him as the target of the quarrel. Ibn Kathir's abridged translation has your hatred and enmity of me, and Ma'arif al-Qur'an has your hostility towards me. On that reading the split is Madyan's doing, and it is Shu'ayb (AS) they have split from.",
+            "bn": "সতর্কবাণীতে কারণটার নাম আছে: শিকাকী, আমার সঙ্গে শিকাক। শব্দটির মূলে আছে এক পাশ থেকে আরেক পাশের আলাদা হয়ে যাওয়া। ২:১৩৫ থেকে ২:১৩৮ এবং ৪:৩৫ আয়াতের লেখায় তার ব্যাখ্যা আছে। এখানে শব্দের শেষে জুড়েছে 'আমার'। এখানে পড়া ইংরেজি তাফসীর দুটি বোঝে, বিরোধটা তাঁরই দিকে তাক করা। ইবন কাসীরের সংক্ষিপ্ত অনুবাদে আছে, আমার প্রতি তোমাদের ঘৃণা ও শত্রুতা। মাআরিফুল কুরআনে আছে, আমার প্রতি তোমাদের বৈরিতা। এভাবে পড়লে আলাদা হয়েছে মাদইয়ান, আর যাঁর কাছ থেকে আলাদা হয়েছে তিনি শুআইব (আঃ)।"
+          },
+          {
+            "en": "What kind of split it is, the commentators say differently. As-Suddi hears enmity. Al-Qurtubi reports that from him and sets beside it a line of the poet al-Akhtal, which asks its hearers how they found the taste of shiqaq. Ibn Kathir explains it as enmity and hatred. Qatada says parting from me. Al-Hasan al-Basri, in al-Qurtubi, says harming me. Al-Baghawi says opposing me, and as-Sa'di says opposing me and breaking with me.",
+            "bn": "বিরোধটা কেমন, তা নিয়ে মুফাসসিরদের কথা এক নয়। সুদ্দী এতে শোনেন শত্রুতা। কুরতুবী তাঁর এই মত আনেন, আর পাশে রাখেন কবি আখতালের একটি পঙ্‌ক্তি, যেখানে শ্রোতাদের জিজ্ঞেস করা হচ্ছে, শিকাকের স্বাদ কেমন পেলে? ইবন কাসীর ব্যাখ্যা করেন শত্রুতা ও ঘৃণা দিয়ে। কাতাদা বলেন, আমার থেকে বিচ্ছেদ। কুরতুবীর বর্ণনায় হাসান বসরী বলেন, আমার ক্ষতি করা। বাগাভী বলেন, আমার বিরোধিতা। আর সা'দী বলেন, আমার বিরোধিতা করা ও আমার সঙ্গে সম্পর্ক ছিন্ন করা।"
+          },
+          {
+            "en": "Some hold several of these at once. Ibn Jurayj, in at-Tabari, says my enmity, hatred of me and parting from me. At-Tabari himself names enmity and hatred, then adds a parting from the religion I am upon, and al-Muyassar follows him nearly word for word. This article does not choose among them. Side by side, they show how many ways there are to stand against someone who warns you: to hate him, leave him, contradict him or hurt him.",
+            "bn": "কেউ কেউ একসঙ্গে কয়েকটি অর্থ ধরেন। তাবারীর বর্ণনায় ইবন জুরাইজ বলেন: আমার সঙ্গে শত্রুতা, আমার প্রতি ঘৃণা আর আমার থেকে বিচ্ছেদ। তাবারী নিজে শত্রুতা ও ঘৃণার কথা বলেন, তারপর যোগ করেন, আমি যে দ্বীনের উপর আছি তা থেকে বিচ্ছেদ। মুয়াসসার প্রায় হুবহু তাঁর কথাই অনুসরণ করে। এই লেখা কোনো একটি মত বেছে নেয় না। পাশাপাশি রাখলে দেখা যায়, যে সতর্ক করে তার বিপক্ষে মানুষ কতভাবে দাঁড়াতে পারে। তাকে ঘৃণা করতে পারে, ছেড়ে যেতে পারে, তার কথার উল্টো চলতে পারে, তার ক্ষতিও করতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where a Quarrel Can Carry People",
+          "bn": "বিরোধ মানুষকে কোথায় নিয়ে যায়"
+        },
+        "p": [
+          {
+            "en": "The verb, la yajrimannakum, is explained in the reflections on 5:2 and 5:8. Here most of the commentators gloss it la yahmilannakum, let it not carry you. What follows is that there should strike you the like of what struck them, and al-Qurtubi gives two ways to join the halves. Al-Hasan and Qatada: let not enmity to me carry you to leave faith aside, so that what struck the disbelievers before you strikes you. Az-Zajjaj: let not my shiqaq earn you the punishment. In the first, the quarrel leads to a deed and the deed to the end. In the second, the quarrel itself earns it. Neither is preferred here.",
+            "bn": "লা ইয়াজরিমান্নাকুম ক্রিয়াটির ব্যাখ্যা আছে ৫:২ ও ৫:৮ আয়াতের লেখায়। এখানে বেশির ভাগ মুফাসসির এর অর্থ করেন লা ইয়াহমিলান্নাকুম, তা যেন তোমাদের টেনে না নেয়। এরপরই আছে, তাদের উপর যা এসেছিল তেমন কিছু তোমাদের উপর আসবে। দুই অংশ কীভাবে জোড়া লাগে, কুরতুবী তার দুটি পথ দেখান। হাসান ও কাতাদার মতে: আমার সঙ্গে শত্রুতা যেন তোমাদের ঈমান ছেড়ে দেওয়ার দিকে না নেয়, তাহলে আগের কাফিরদের যা ধরেছিল তা তোমাদেরও ধরবে। যাজ্জাজের মতে: আমার সঙ্গে বিরোধ যেন তোমাদের জন্য আযাব কামাই না করে। প্রথম মতে বিরোধ নিয়ে যায় একটা কাজের দিকে, আর সেই কাজ নিয়ে যায় পরিণতির দিকে। দ্বিতীয় মতে বিরোধটাই পরিণতি ডেকে আনে। এখানে কোনোটিকে প্রাধান্য দেওয়া হলো না।"
+          },
+          {
+            "en": "Those who take the first way fill in the deed in their own words. As-Suddi: going on in misguidance and disbelief. Ibn Kathir: persisting in the disbelief and corruption you are in. Al-Baghawi: doing what I forbid you. At-Tabari's list is the longest: persisting in disbelief in Allah, in the worship of idols, in shortchanging people by measure and weight, and in leaving off return and repentance. The first three are what 11:84 and 11:85 had asked them to stop. The last is what 11:90 is about to ask them to begin. That match is our own observation.",
+            "bn": "যাঁরা প্রথম পথে হাঁটেন, কাজটা কী তা তাঁরা নিজের নিজের ভাষায় বলে দেন। সুদ্দী: গোমরাহি আর কুফরে ডুবে থাকা। ইবন কাসীর: যে কুফর আর ফাসাদে আছ, তা আঁকড়ে থাকা। বাগাভী: যা থেকে তোমাদের নিষেধ করি, তা-ই করা। তাবারীর তালিকা সবচেয়ে লম্বা: আল্লাহর সঙ্গে কুফর, মূর্তিপূজা, মাপে ও ওজনে মানুষকে ঠকানো, আর আল্লাহর দিকে ফেরা ও তওবা ছেড়ে দেওয়া, এসবের উপর জেদ ধরে থাকা। প্রথম তিনটি ছাড়তেই ১১:৮৪ ও ১১:৮৫ আয়াতে তাদের বলা হয়েছিল। আর শেষেরটি, অর্থাৎ তওবা, শুরু করতে বলবে ১১:৯০ আয়াত। এই মিলটুকু আমাদের নিজের পর্যবেক্ষণ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Peoples Known by Their Prophets",
+          "bn": "নবীর নামে চেনা জাতিগুলো"
+        },
+        "p": [
+          {
+            "en": "Mithlu ma asaba, the like of what struck. Shu'ayb (AS) names the peoples and leaves their endings unsaid, and two commentators fill them in. At-Tabari gives the drowning for the people of Nuh, the punishment for the people of Hud and the quake for the people of Salih. Al-Baghawi gives the drowning, the wind and the cry. The quake and the cry, both told of Salih's people, are set side by side in the reflections on 9:70, 26:158 and 51:44.",
+            "bn": "মিসলু মা আসাবা: যা এসে পড়েছিল তার মতো কিছু। শুআইব (আঃ) জাতিগুলোর নাম নেন, পরিণতি খুলে বলেন না। দুজন মুফাসসির তা বলে দেন। তাবারীর কথায় নূহের জাতির বেলায় ডুবে যাওয়া, হূদের জাতির বেলায় আযাব, আর সালিহের জাতির বেলায় ভূমিকম্প। বাগাভীর কথায় ডুবে যাওয়া, ঝড়ো বাতাস আর বিকট আওয়াজ। সালিহের জাতির ব্যাপারে ভূমিকম্প ও আওয়াজ দুটোই বলা হয়েছে, আর ৯:৭০, ২৬:১৫৮ ও ৫১:৪৪ আয়াতের লেখায় দুটিকে পাশাপাশি দেখা হয়েছে।"
+          },
+          {
+            "en": "The order of the names is the order of the surah. Nuh's account begins at 11:25, Hud's at 11:50, Salih's at 11:61 and Lut's at 11:77, so whoever hears Surah Hud through has just heard all four. The peoples are also named by their prophets: he does not say 'Ad or Thamud, but the people of Hud and the people of Salih. Each name on the list is a messenger sent to his own people, as Shu'ayb (AS) was sent to his. These are observations on the wording, not a commentator's. Longer rolls of such peoples run through 38:12 and 38:13, and from 50:12 to 50:14.",
+            "bn": "নামগুলো এসেছে সূরার ক্রম ধরেই। নূহের বিবরণ শুরু ১১:২৫ আয়াতে, হূদের ১১:৫০ আয়াতে, সালিহের ১১:৬১ আয়াতে, লূতের ১১:৭৭ আয়াতে। কাজেই যিনি সূরা হূদ শুরু থেকে শুনে আসছেন, তিনি চারটি কাহিনিই একটু আগে শুনেছেন। আরেকটি বিষয়, জাতিগুলোর পরিচয় দেওয়া হয়েছে নবীদের নামে। তিনি আদ বা সামূদ বলেন না, বলেন হূদের জাতি, সালিহের জাতি। তালিকার প্রতিটি নাম এমন একজন রাসূলের, যাঁকে পাঠানো হয়েছিল তাঁর নিজের জাতির কাছে, যেমন শুআইব (আঃ)-কে পাঠানো হয়েছে তাঁর জাতির কাছে। এ কথাগুলো আয়াতের শব্দ দেখে বলা, কোনো মুফাসসিরের নয়। এমন জাতিদের আরও লম্বা তালিকা আছে ৩৮:১২ ও ৩৮:১৩ আয়াতে, আর ৫০:১২ থেকে ৫০:১৪ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Near in Years, Near in Place",
+          "bn": "সময়ে কাছে, জায়গায়ও কাছে"
+        },
+        "p": [
+          {
+            "en": "The fourth people get a clause of their own: wa ma qawmu Lutin minkum bi-ba'id, and the people of Lut are not far from you. One reading takes the nearness as time. Qatada, in at-Tabari, says they were of recent date, after Nuh and Thamud. Ibn Kathir's wording is that they were destroyed before you only yesterday, and his abridged translation gives that to Qatada too. Al-Baghawi and al-Qurtubi say Madyan lived close in time to the destruction of Lut's people. The reflection on 28:27 shows this clause used in an argument about dates.",
+            "bn": "চতুর্থ জাতির জন্য আছে আলাদা একটি বাক্য: ওয়া মা কাওমু লূতিম মিনকুম বিবাঈদ, আর লূতের জাতি তোমাদের থেকে দূরে নয়। এক ব্যাখ্যায় এই কাছে থাকা সময়ের হিসাবে। তাবারীর বর্ণনায় কাতাদা বলেন, তারা ছিল অল্প আগের যুগের, নূহ ও সামূদের পরে। ইবন কাসীরের ভাষায়, তারা তো তোমাদের সামনে এই গতকালই ধ্বংস হলো। তাঁর সংক্ষিপ্ত ইংরেজি অনুবাদ এ কথাও কাতাদার বলে উল্লেখ করে। বাগাভী ও কুরতুবী বলেন, লূতের জাতির ধ্বংসের অল্প পরেই ছিল মাদইয়ানবাসীর যুগ। এই বাক্য কীভাবে সময়কাল নিয়ে এক যুক্তিতে কাজে লেগেছে, তা আছে ২৮:২৭ আয়াতের লেখায়।"
+          },
+          {
+            "en": "A second reading takes it as place. Al-Baghawi reports it under the words it is said: the home of Lut's people is not far from you, for Madyan were their neighbours. Al-Qurtubi reports it too, as not in a far place, and says that is why the word for far is singular. He adds from al-Kisa'i: their homes are among your homes. At-Tabari, after Qatada's reports, allows that the meaning may be the home of the people of Lut. The reflection on 15:78 has two ruins lying on one road.",
+            "bn": "দ্বিতীয় ব্যাখ্যায় কাছে মানে জায়গার হিসাবে কাছে। বাগাভী 'বলা হয়েছে' বলে মতটি আনেন: লূতের জাতির বসতি তোমাদের থেকে দূরে নয়, কারণ মাদইয়ানবাসী ছিল তাদের প্রতিবেশী। কুরতুবীও মতটি আনেন, অর্থাৎ দূরের কোনো জায়গায় নয়। তাঁর মতে 'দূর' শব্দটি এ কারণেই একবচনে এসেছে। কিসাঈ থেকে তিনি যোগ করেন: তাদের ঘরবাড়ি তোমাদের ঘরবাড়ির মধ্যেই। কাতাদার বর্ণনাগুলোর পর তাবারীও বলেন, অর্থটা লূতের জাতির বসতিও হতে পারে। একই পথের ধারে দুই ধ্বংসস্তূপের কথা আছে ১৫:৭৮ আয়াতের লেখায়।"
+          },
+          {
+            "en": "Others keep both. As-Sa'di and al-Muyassar say not far in home nor in time, and Ibn Kathir, after giving the two, says the words can bear both. Ma'arif al-Qur'an says the overturned habitations of Lut's people were close to Madyan, and that the punishment which came on them was very close in time. None of the commentaries read here names a town of today for either people, and this article names none.",
+            "bn": "অন্যরা দুটোই রাখেন। সা'দী ও মুয়াসসার বলেন, বসতিতেও দূরে নয়, সময়েও নয়। ইবন কাসীর দুটি মত দিয়ে বলেন, কথাটা দুটোই ধারণ করতে পারে। মাআরিফুল কুরআন বলে, লূতের জাতির উল্টে যাওয়া জনপদ ছিল মাদইয়ানের কাছেই, আর তাদের উপর আসা আযাবও সময়ের হিসাবে খুব কাছের। এখানে পড়া কোনো তাফসীর এ দুই জাতির কারও জন্য আজকের কোনো শহরের নাম বলে না, এই লেখাও বলছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Far, Then Far Removed",
+          "bn": "দূরে নয়, তারপর দূর হোক"
+        },
+        "p": [
+          {
+            "en": "The clause ends on ba'id, far. The surah used almost the same phrase six verses earlier: closing the account of Lut's towns, 11:83 says that it is not far from the wrongdoers. Shu'ayb (AS) now says it of the people themselves. And when his own account closes, in 11:95, a word from the same root falls on his hearers: away with Madyan, as Thamud was taken away. That verdict, spoken in this surah over Nuh's people, 'Ad, Thamud and Madyan, is traced in the reflection on 11:44. Three of those four stand on his list here, and the fourth is the people he was warning.",
+            "bn": "বাক্যটি শেষ হয় বাঈদ শব্দে, মানে দূর। প্রায় একই কথা সূরায় এসেছে ৬ আয়াত আগে। লূতের জনপদের বিবরণ শেষ করতে গিয়ে ১১:৮৩ আয়াত বলে, তা জালিমদের থেকে দূরে নয়। শুআইব (আঃ) এবার কথাটা বলেন খোদ সেই জাতিকে নিয়ে। আর তাঁর নিজের বিবরণ যখন ১১:৯৫ আয়াতে শেষ হয়, একই মূলের একটি শব্দ এসে পড়ে তাঁর শ্রোতাদের উপর: দূর হোক মাদইয়ান, যেমন দূর হয়েছে সামূদ। এই সূরায় নূহের জাতি, আদ, সামূদ ও মাদইয়ানের উপর উচ্চারিত এই রায়ের কথা আছে ১১:৪৪ আয়াতের লেখায়। সেই চারটি জাতির তিনটি এখানে তাঁর তালিকায়, আর চতুর্থটি সেই জাতি, যাদের তিনি সতর্ক করছিলেন।"
+          },
+          {
+            "en": "That link is drawn from the surah's wording; no commentary read here makes it. What the commentators do say is that the clause was meant to be used. At-Tabari turns it into a question: will you not take admonition from it and take heed? Ma'arif al-Qur'an says that from this they could learn their lesson and leave their obstinacy. It then reports what happened instead: his people were enraged. Their answer is 11:91.",
+            "bn": "এই যোগসূত্র সূরার নিজের শব্দ থেকে নেওয়া, এখানে পড়া কোনো তাফসীরে তা নেই। মুফাসসিরেরা যা বলেন তা হলো, কথাটা বলা হয়েছিল কাজে লাগানোর জন্য। তাবারী একে প্রশ্ন বানিয়ে শোনান: তোমরা কি এ থেকে উপদেশ নেবে না, শিক্ষা নেবে না? মাআরিফুল কুরআন বলে, এ থেকে তারা শিক্ষা নিয়ে জেদ ছাড়তে পারত। তারপর জানায়, ঘটল উল্টোটা: তাঁর জাতি রেগে উঠল। তাদের জবাব ১১:৯১ আয়াত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not One Slip, but Persisting",
+          "bn": "একবারের ভুল নয়, আঁকড়ে থাকা"
+        },
+        "p": [
+          {
+            "en": "One thought keeps returning in these glosses: the danger of holding on. At-Tabari and Ibn Kathir both say al-israr, persisting. Al-Muyassar sets al-'inad, stubbornness, beside it. As-Suddi speaks of going on in misguidance, and Ma'arif al-Qur'an of an obstinacy they could have left. Setting these words side by side is our own observation; no commentary read here remarks on it. Read this way, the verse warns less about a single slip than about refusing to stop after the warning has come.",
+            "bn": "এসব ব্যাখ্যায় একটি কথা বারবার ফিরে আসে: আঁকড়ে থাকার বিপদ। তাবারী ও ইবন কাসীর দুজনেই বলেন আল-ইসরার, মানে জেদ ধরে থাকা। মুয়াসসার এর পাশে রাখে আল-ইনাদ, একগুঁয়েমি। সুদ্দী বলেন গোমরাহিতে ডুবে থাকার কথা, আর মাআরিফুল কুরআন বলে এমন এক জেদের কথা, যা তারা ছাড়তে পারত। শব্দগুলো এভাবে পাশাপাশি রাখা আমাদের নিজের পর্যবেক্ষণ, এখানে পড়া কোনো তাফসীর এ মিলের কথা বলে না। এভাবে পড়লে আয়াতের সতর্কতা একবারের ভুল নিয়ে ততটা নয়, যতটা সতর্ক হওয়ার পরও থামতে না চাওয়া নিয়ে।"
+          },
+          {
+            "en": "At-Tabari sums the warning up in two commands: take heed of these peoples, and beware that the like of what struck them does not strike you through your opposition to me. Of the people of Lut he says that the earth was overturned with them, and that what is not far is their destruction. Ibn Kathir counts them with the other three, under one warning of vengeance and punishment. None of the commentaries read here attaches a hadith of the Prophet ﷺ to this verse or records an occasion for its revelation.",
+            "bn": "তাবারী সতর্কবাণীটি গুটিয়ে আনেন দুটি আদেশে: এই জাতিগুলোকে দেখে শিক্ষা নাও, আর সাবধান থাকো, আমার সঙ্গে বিরোধের কারণে তাদের উপর যা এসেছিল তেমন কিছু যেন তোমাদের উপর না আসে। লূতের জাতি সম্পর্কে তিনি বলেন, জমিন তাদের নিয়ে উল্টে গিয়েছিল, আর যা দূরে নয় তা হলো তাদের ধ্বংস। ইবন কাসীর তাদের বাকি তিনটি জাতির সঙ্গেই গোনেন, শাস্তি ও আযাবের একই সতর্কবাণীতে। এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস যুক্ত করেনি, কোনো শানে নুযূলও উল্লেখ করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No One Alive Is Madyan",
+          "bn": "আজকের কেউ মাদইয়ান নয়"
+        },
+        "p": [
+          {
+            "en": "This has to be said plainly. The verse describes what one prophet told one people, and names four peoples before them as the Qur'an describes them. It licenses nothing against any living person or community, and it gives no one today the name of Madyan, of 'Ad, of Thamud or of Lut's people. The my in shiqaqi belongs to a prophet whom Allah sent. A preacher, a teacher or a parent cannot borrow it. Someone who disagrees with them, dislikes them or leaves their circle has not become the people this verse warns, and no one may promise him a flood or a quake on its strength.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি জানায় একজন নবী একটি জাতিকে কী বলেছিলেন, আর তাদের আগের চারটি জাতির কথা তোলে, কুরআন তাদের যেভাবে বর্ণনা করেছে সেভাবেই। কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। আজকের কাউকে মাদইয়ান, আদ, সামূদ বা লূতের জাতির নামও দেয় না। শিকাকী শব্দের 'আমার' কথাটি আল্লাহর পাঠানো একজন নবীর। কোনো বক্তা, শিক্ষক বা অভিভাবক তা ধার নিতে পারেন না। কেউ তাঁদের সঙ্গে একমত না হলে, তাঁদের অপছন্দ করলে বা তাঁদের দল ছেড়ে গেলে সে এই আয়াতের সতর্ক করা জাতি হয়ে যায় না। এ আয়াত দেখিয়ে তাকে বন্যা বা ভূমিকম্পের ভয় দেখানোর অধিকারও কারও নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Warner Is Disliked",
+          "bn": "উপদেশদাতাকে যখন ভালো লাগে না"
+        },
+        "p": [
+          {
+            "en": "What follows is reflection, not commentary. The verse pulls apart two things that feel like one: what I think of the person, and what I do about the wrong. A brother who always criticises tells me I am unfair at home. A colleague I cannot stand points out that my figures are padded. He may be clumsy, and I may have real complaints against him. But if I keep the wrong because stopping would look like his victory, my quarrel with him is now steering me. He loses nothing by it. The harm is mine.",
+            "bn": "এবারের কথাগুলো ভাবনা, তাফসীর নয়। দুটি জিনিস আমাদের কাছে একটাই মনে হয়, আয়াতটি সে দুটিকে আলাদা করে দেয়: মানুষটিকে আমি কেমন চোখে দেখি, আর অন্যায়টা নিয়ে আমি কী করি। যে ভাই সারাক্ষণ খুঁত ধরে, সে বলল ঘরে আমি ইনসাফ করছি না। যে সহকর্মীকে আমি সহ্য করতে পারি না, সে দেখিয়ে দিল আমার হিসাবে বাড়িয়ে লেখা আছে। তার বলার ধরন খারাপ হতে পারে, তার বিরুদ্ধে আমার সত্যিকারের অভিযোগও থাকতে পারে। কিন্তু ছেড়ে দিলে সে জিতে যাবে, শুধু এই ভেবে যদি অন্যায়টা ধরে রাখি, তাহলে তার সঙ্গে আমার বিরোধই আমাকে চালাচ্ছে। এতে তার কিছু যায় আসে না। ক্ষতিটা আমার।"
+          },
+          {
+            "en": "The last clause asks something too. The example Madyan most needed was the nearest one, and it did not move them. A lesson can be close enough to see and still be filed under other people. Whose advice have I refused because of whose mouth it came from? Which wrong have I kept longer than I wanted to, only so as not to give in? What have I watched happen near me, and learned nothing from?",
+            "bn": "শেষ বাক্যটিরও একটা জিজ্ঞাসা আছে। মাদইয়ানের সবচেয়ে বেশি দরকার ছিল সবচেয়ে কাছের দৃষ্টান্তটি, অথচ তা তাদের নাড়াতে পারেনি। শিক্ষা চোখের সামনে থাকলেও মানুষ ভাবতে পারে, এ তো অন্যদের কথা। কার উপদেশ আমি শুধু এ কারণে ফিরিয়ে দিয়েছি যে কথাটা তার মুখ থেকে এসেছে? কোন অন্যায় আমি চাওয়ার চেয়েও বেশি দিন ধরে রেখেছি, শুধু হার মানব না বলে? আমার কাছেই কী ঘটতে দেখেছি, অথচ তা থেকে কিছুই শিখিনি?"
+          },
+          {
+            "en": "The next verse opens the way out, and it leads to Allah rather than to winning an argument: ask forgiveness of your Lord, then turn to Him, for He is Merciful and Loving. The commentaries read here attach no supplication to our verse, so this prayer is only our own. O Allah, do not let my quarrel with anyone keep me from what is true. Bring me back to You while I can still turn.",
+            "bn": "বেরোনোর পথ দেখায় পরের আয়াত। সে পথ তর্কে জেতার দিকে নয়, আল্লাহর দিকে: তোমাদের রবের কাছে ক্ষমা চাও, তারপর তাঁর দিকে ফিরে এসো, তিনি পরম দয়ালু, অতিশয় স্নেহময়। এখানে পড়া তাফসীরগুলো এ আয়াতের সঙ্গে কোনো দোয়া যুক্ত করেনি, তাই এই দোয়াটি কেবল আমাদের নিজের ভাষায়। হে আল্লাহ, কারও সঙ্গে আমার বিরোধ যেন আমাকে সত্য থেকে সরিয়ে না রাখে। ফেরার সময় থাকতেই আমাকে আপনার দিকে ফিরিয়ে নিন।"
+          }
+        ]
+      }
+    ]
+  },
   "11:91": {
     "sections": [
       {

@@ -65627,6 +65627,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Even those nearest to you may refuse kind words. That does not prove you were wrong to care. Do not answer with contempt, and do not stay where you are harmed.",
     "lessonBn": "দরদ দিয়ে বলা কথাও খুব কাছের মানুষ ফিরিয়ে দিতে পারে। তাতে প্রমাণ হয় না যে দরদটা ভুল ছিল। জবাবে তাচ্ছিল্য করবেন না, আর যেখানে আঘাত আসছে সেখানে পড়ে থাকবেন না।"
+  },
+  "11:89": {
+    "reflectionEn": "Shu'ayb (AS) has just told his people that he wants nothing for them but reform. Now he warns them about something quieter than the short scale: their quarrel with him. Let it not carry you, he says, to an end like the one that struck the people of Nuh, of Hud, of Salih. And the people of Lut are not far from you. A person can know a thing is wrong and keep at it, because the one who pointed it out is someone he cannot bear. The grudge feels like strength, yet he is the one who pays for it. Whose voice have I stopped hearing because I dislike the speaker? And which lesson close to me have I filed under other people?",
+    "reflectionBn": "শুআইব (আঃ) একটু আগেই তাঁর জাতিকে বলেছেন, তাদের সংশোধন ছাড়া তিনি আর কিছু চান না। এবার তিনি সতর্ক করেন এমন এক জিনিস নিয়ে, যা মাপে কম দেওয়ার মতো চোখে পড়ে না: তাঁর সঙ্গে তাদের বিরোধ। তিনি বলেন, এই বিরোধ যেন তোমাদের এমন পরিণতির দিকে না নেয়, যা এসেছিল নূহ, হূদ আর সালিহের জাতির উপর। আর লূতের জাতি তো তোমাদের থেকে দূরে নয়। কাজটা অন্যায় জেনেও মানুষ তা ধরে রাখতে পারে, শুধু এ কারণে যে ভুলটা ধরিয়ে দিয়েছে এমন কেউ, যাকে তার সহ্য হয় না। রাগটাকে তখন শক্তি মনে হয়, অথচ দাম দিতে হয় তাকেই। বক্তাকে পছন্দ করি না বলে কার কথা আমি আর শুনি না? আর কাছের কোন শিক্ষাটা দেখে আমি ভেবেছি, এ তো অন্যদের কথা?",
+    "pointsEn": [
+      "Whose correction did I turn down because of who was speaking, though I knew the words were true?",
+      "Is there a wrong I am still holding on to mainly because stopping would feel like letting someone win?",
+      "When I am at odds with a person, can I still say out loud what they are right about?",
+      "What have I seen happen close to me, in my family or my street, that should have changed me and has not?",
+      "If I put the quarrel aside for one day, what would I ask Allah to forgive me for?"
+    ],
+    "pointsBn": [
+      "কার ধরিয়ে দেওয়া ভুল আমি মেনে নিইনি শুধু মানুষটার কারণে, অথচ জানতাম কথাটা সত্য?",
+      "এমন কোনো অন্যায় কি আমি এখনো ধরে আছি, মূলত এ জন্য যে ছেড়ে দিলে মনে হবে অন্য কেউ জিতে গেল?",
+      "কারও সঙ্গে বনিবনা না থাকলেও সে যেটুকু ঠিক বলছে, তা কি আমি মুখ ফুটে স্বীকার করতে পারি?",
+      "আমার পরিবারে বা মহল্লায়, একেবারে কাছে, এমন কী ঘটতে দেখেছি যা আমাকে বদলে দেওয়ার কথা ছিল, অথচ দেয়নি?",
+      "এক দিনের জন্য বিরোধটা সরিয়ে রাখলে আল্লাহর কাছে আমি কোন গুনাহের ক্ষমা চাইতাম?"
+    ],
+    "lessonEn": "Do not let your dislike of the one who warns you hold you in the wrong. Set the quarrel aside and turn back to Allah while the lesson is still near.",
+    "lessonBn": "যে আপনাকে সতর্ক করে তাকে ভালো লাগে না বলে অন্যায় আঁকড়ে থাকবেন না। বিরোধটা সরিয়ে রাখুন, শিক্ষাটা কাছে থাকতেই আল্লাহর দিকে ফিরে আসুন।"
   }
 };
 
