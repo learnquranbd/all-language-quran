@@ -14103,6 +14103,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:196": {
+    "sections": [
+      {
+        "h": {
+          "en": "Seven Words Between Two Promises",
+          "bn": "দুই ওয়াদার মাঝে সাত শব্দ"
+        },
+        "p": [
+          {
+            "en": "La yaghurrannaka taqallubu alladhina kafaru fil-bilad: do not be deceived by the movement of those who disbelieve through the land. In 3:195 the believers who prayed have just been answered, among them people who emigrated, who were driven from their homes, who were harmed in Allah's cause. In 3:198 gardens are promised to those who feared their Lord. Between the two promises stand 3:196 and 3:197, seven Arabic words each, and for that short space the passage looks the other way, at people who go about the land unhindered.",
+            "bn": "লা ইয়াগুররান্নাকা তাকাল্লুবুল্লাযীনা কাফারূ ফিল বিলাদ: দেশে দেশে কাফিরদের চলাফেরা যেন তোমাকে ধোঁকা না দেয়। ঠিক আগে, ৩:১৯৫ আয়াতে, দোয়া করা মুমিনরা তাঁদের জবাব পেয়েছেন। তাঁদের মধ্যে আছেন হিজরতকারীরা, ঘর থেকে বিতাড়িতরা, আল্লাহর পথে কষ্ট পাওয়া মানুষেরা। আর ৩:১৯৮ আয়াতে জান্নাতের ওয়াদা তাঁদের জন্য, যাঁরা রবকে ভয় করেছেন। এই দুই ওয়াদার মাঝখানে আছে ৩:১৯৬ ও ৩:১৯৭, দুটিতেই সাতটি করে আরবি শব্দ। এইটুকু জায়গায় দৃষ্টি ঘুরে যায় অন্য দিকে, সেই মানুষদের দিকে, যারা দেশে দেশে অবাধে ঘুরে বেড়ায়।"
+          },
+          {
+            "en": "Ibn Kathir hears an instruction about looking. Do not look, he paraphrases, at the luxury these disbelievers live in, the comfort and the joy; in a little while all of it will pass from them, and they will be held by their own evil deeds. Ma'arif al-Qur'an, taking 3:195 to 3:199 together, says that in 3:196 and 3:197 Muslims are told not to be deceived by the apparent affluence and worldwide movement of disbelievers, because it is passing. In both, the trouble begins with something seen.",
+            "bn": "ইবন কাসীর এখানে শোনেন তাকানো নিয়ে এক নির্দেশ। তাঁর ভাষায়: এই কাফিররা যে বিলাস, আরাম আর আনন্দে ডুবে আছে, সেদিকে তাকিয়ো না। অল্প দিনেই এর সবটা তাদের হাত থেকে চলে যাবে, আর তারা আটকা পড়বে নিজেদের মন্দ কাজের দায়ে। মাআরিফুল কুরআন ৩:১৯৫ থেকে ৩:১৯৯ পর্যন্ত আয়াতগুলো একসঙ্গে পড়ে। সেখানে বলা হয়েছে, ৩:১৯৬ ও ৩:১৯৭ আয়াতে মুসলিমদের শেখানো হচ্ছে, কাফিরদের বাইরের প্রাচুর্য আর দুনিয়াজোড়া দৌড়ঝাঁপে যেন তারা ধোঁকা না খায়, কারণ এসব ক্ষণস্থায়ী। দুই ব্যাখ্যাতেই বিপদের শুরু চোখে দেখা কিছু থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Listener, Many Meant",
+          "bn": "সম্বোধন একজনকে, উদ্দেশ্য অনেকে"
+        },
+        "p": [
+          {
+            "en": "The you in yaghurrannaka is a single person, and the commentators ask who it is. At-Tabari supplies the name: let it not deceive you, O Muhammad. He then says that the address went out to the Prophet ﷺ, while those meant by it are others, his followers and his Companions. Al-Baghawi says the same more briefly: the address is to the Prophet ﷺ, and someone other than him is meant. Al-Muyassar speaks the words to him directly, O Messenger, and does not raise the question of anyone else.",
+            "bn": "ইয়াগুররান্নাকা শব্দের 'তোমাকে' একজনকেই বলা। কে তিনি? তাবারী নামটা বসিয়ে দেন: হে মুহাম্মাদ, এ যেন তোমাকে ধোঁকা না দেয়। তারপর বলেন, সম্বোধন গেছে নবী ﷺ-এর দিকে, কিন্তু উদ্দেশ্য অন্যরা, তাঁর অনুসারী ও সাহাবীরা। বাগাভী একই কথা আরও সংক্ষেপে বলেন: সম্বোধন নবী ﷺ-কে, উদ্দেশ্য তিনি ছাড়া অন্য কেউ। মুয়াসসার 'হে রাসূল' বলে কথাটা সরাসরি তাঁকেই শোনায়। আর কেউ উদ্দেশ্য কি না, সে প্রশ্ন তোলে না।"
+          },
+          {
+            "en": "Al-Qurtubi sets two views side by side, each introduced with it is said. On the first, the address is to the Prophet ﷺ and the community is meant. On the second, it is to everyone. He does not choose between them here, though when he explains the sense his own wording is plural: let not their safety, as they move about on their journeys, deceive you all. The difference is over who is being addressed. On either view the warning reaches the ordinary believer who hears it.",
+            "bn": "কুরতুবী দুটি মত পাশাপাশি রাখেন, দুটোই 'বলা হয়' দিয়ে। এক মতে সম্বোধন নবী ﷺ-কে, উদ্দেশ্য উম্মত। অন্য মতে কথাটা সবাইকে বলা। এখানে তিনি কোনোটি বেছে নেন না। তবে অর্থ বোঝাতে গিয়ে নিজে বহুবচনে বলেন: সফরে সফরে ঘুরেও তারা যে নিরাপদ থাকে, তা যেন তোমাদের ধোঁকা না দেয়। মতভেদটা কাকে সামনে রেখে বলা হচ্ছে, তা নিয়ে। যে মতই ধরা হোক, সতর্কবাণী পৌঁছায় সেই সাধারণ মুমিনের কাছেও, যে আয়াতটি শুনছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Qatada Swears an Oath",
+          "bn": "কাতাদা কসম করে বলেন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari closes his comment with a saying of Qatada on this verse, and it opens with an oath: By Allah, they did not deceive the Prophet of Allah, and he handed over to them nothing of Allah's command, until Allah took him while he was upon that. Qatada leaves no room for misunderstanding. To tell someone not to be deceived is not to say that he was. The opponents had wealth and freedom of movement; by Qatada's word, it won them no say in what the Prophet ﷺ had been sent with.",
+            "bn": "তাবারী তাঁর আলোচনা শেষ করেন এ আয়াত নিয়ে কাতাদার একটি কথা দিয়ে। কথাটা শুরু হয় কসমে: আল্লাহর কসম, তারা আল্লাহর নবীকে ধোঁকায় ফেলতে পারেনি, আর তিনি আল্লাহর কোনো বিষয় তাদের হাতে ছেড়ে দেননি, শেষ পর্যন্ত এর উপর থাকতেই আল্লাহ তাঁকে তুলে নিয়েছেন। কাতাদা ভুল বোঝার কোনো ফাঁক রাখেন না। কাউকে ধোঁকা খেতে মানা করা মানে এই নয় যে সে ধোঁকা খেয়েছে। বিরোধীদের সম্পদ ছিল, চলাফেরার স্বাধীনতাও ছিল। কিন্তু কাতাদার কথায়, নবী ﷺ যা নিয়ে এসেছিলেন, তাতে এসবের জোরে তারা কোনো দখল পায়নি।"
+          },
+          {
+            "en": "At-Tabari's own sentence points the same way. After saying that others are meant, he says that the Prophet ﷺ proclaimed Allah's command openly and called to the truth. Read together, the two remarks suggest why he looks past the Prophet ﷺ to the people around him. The firmness was already there in the Messenger ﷺ. It was his followers who went short while they watched others prosper, and in the reports that follow, some of them put that into words.",
+            "bn": "তাবারীর নিজের কথাও সেদিকেই যায়। উদ্দেশ্য অন্যরা, এ কথা বলার পর তিনি নবী ﷺ-এর পরিচয় দেন এভাবে: তিনি আল্লাহর আদেশ প্রকাশ্যে ঘোষণা করতেন আর সত্যের দিকে ডাকতেন। এই দুটি কথা মিলিয়ে পড়লে আন্দাজ করা যায়, তাবারী কেন নবী ﷺ-কে ছাড়িয়ে তাঁর আশপাশের মানুষদের দিকে তাকান। রাসূল ﷺ-এর মধ্যে সেই দৃঢ়তা আগে থেকেই ছিল। অভাবে দিন কাটিয়ে অন্যের সচ্ছলতা দেখতে হচ্ছিল তাঁর অনুসারীদের। সামনের বর্ণনাগুলোতে তাঁদের কেউ কেউ কথাটা মুখেও এনেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Their Ease Beside Our Hunger",
+          "bn": "তাদের আরাম, আমাদের ক্ষুধা"
+        },
+        "p": [
+          {
+            "en": "Some commentators report what lay behind the verse. Al-Baghawi says it came down about the idolaters, who lived in ease and softness, trading and enjoying themselves. Some of the believers said: the enemies of Allah are in the good that we see, while we are in hardship. Then, he says, Allah sent down this verse. Al-Wahidi, in his book on the occasions of revelation, names the idolaters of Makkah, and has one believer speak of dying of hunger and toil.",
+            "bn": "আয়াতটির পেছনের ঘটনা কয়েকজন তাফসীরকার জানিয়েছেন। বাগাভী বলেন, এটি নাযিল হয়েছে মুশরিকদের বিষয়ে। তারা ছিল আরাম আর সচ্ছলতায়, ব্যবসা করত, ভোগে দিন কাটাত। তখন মুমিনদের কেউ কেউ বললেন: আল্লাহর শত্রুরা কত ভালো আছে তা তো দেখছি, আর আমরা আছি কষ্টে। বাগাভীর কথায়, এরপর আল্লাহ এ আয়াত নাযিল করেন। নাযিলের উপলক্ষ নিয়ে লেখা কিতাবে ওয়াহিদী নির্দিষ্ট করে মক্কার মুশরিকদের কথা বলেন। তাঁর বর্ণনায় একজন মুমিন বলেন ক্ষুধা আর খাটুনিতে মরে যাওয়ার কথা।"
+          },
+          {
+            "en": "Al-Qurtubi gives the words to the Muslims as a group: these disbelievers have trade and wealth and free movement in the land, while we are perishing of hunger; so this verse came down. The versions agree on the scene and differ in the details. In the texts consulted here, none of them comes with a chain of narrators or a grading, and at-Tabari mentions no occasion at all. So the account is passed on as these commentators tell it, not as an established report.",
+            "bn": "কুরতুবী কথাটা দেন মুসলিমদের সবার মুখে: এই কাফিরদের ব্যবসা আছে, সম্পদ আছে, দেশে দেশে ঘোরার সুযোগ আছে, আর আমরা ক্ষুধায় শেষ হয়ে যাচ্ছি। তখন এ আয়াত নাযিল হয়। বর্ণনাগুলোর দৃশ্য এক, খুঁটিনাটি আলাদা। এখানে যে পাঠগুলো দেখা হয়েছে, তার কোনোটিতে বর্ণনাকারীদের সনদ নেই, মান নিয়েও কিছু বলা নেই। তাবারী তো কোনো উপলক্ষের কথাই তোলেন না। তাই ঘটনাটা এখানে তুলে ধরা হলো এই তাফসীরকারদের কথা হিসেবে, প্রতিষ্ঠিত বর্ণনা হিসেবে নয়।"
+          },
+          {
+            "en": "The remark itself is short. It sets two facts beside each other, their comfort and our hunger, and it stops there without drawing a conclusion. The verse denies neither fact, and none of these accounts says that the speakers were blamed. As-Sa'di says that the purpose of the verse is tasliya, consolation, over the worldly goods that come to those who disbelieve. On that reading, people who had gone hungry are being comforted, and are being guarded against a conclusion they had not yet spoken.",
+            "bn": "কথাটা খুব ছোট। এতে দুটি বাস্তবতা পাশাপাশি রাখা হয়েছে, তাদের আরাম আর আমাদের ক্ষুধা। তারপর কথা থেমে গেছে, কোনো সিদ্ধান্ত টানা হয়নি। আয়াতটি এর কোনোটাই অস্বীকার করে না। আর যাঁরা কথাটা বলেছিলেন তাঁদের দোষ দেওয়া হয়েছে, এমন কথাও কোনো বর্ণনায় নেই। সা'দী বলেন, আয়াতটির উদ্দেশ্য তাসলিয়া, সান্ত্বনা, কাফিররা দুনিয়ার যে ভোগসামগ্রী পায় তা নিয়ে। এভাবে পড়লে, ক্ষুধার্ত মানুষদের এখানে সান্ত্বনা দেওয়া হচ্ছে। সেই সঙ্গে তাঁদের আগলে রাখা হচ্ছে এমন এক সিদ্ধান্ত থেকে, যা তাঁরা তখনো মুখে আনেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Much Taqallub Covers",
+          "bn": "তাকাল্লুব শব্দের পরিধি"
+        },
+        "p": [
+          {
+            "en": "The thing that might deceive is named: taqallub, their moving about. As-Suddi, in at-Tabari, explains it as their travelling through the lands, darbuhum fil-bilad, and at-Tabari says the same in his own words. Others name the purpose. For al-Baghawi it is trade and the various ways of earning. For al-Muyassar it is going from place to place for commerce, in search of profit and wealth. The same noun stands in 16:46, where it is the moment in which people may be seized, and that article follows its other readings.",
+            "bn": "কী ধোঁকা দিতে পারে, আয়াত তার নাম বলে দেয়: তাকাল্লুব, তাদের ঘোরাফেরা। তাবারীর বর্ণনায় সুদ্দী এর অর্থ করেন দেশে দেশে তাদের সফর, দারবুহুম ফিল বিলাদ। তাবারী নিজের ভাষায়ও একই কথা বলেন। অন্যরা সফরের উদ্দেশ্যও জানান। বাগাভীর মতে তা ব্যবসা আর নানা রকম রোজগার। মুয়াসসারের মতে তা লাভ আর সম্পদের খোঁজে ব্যবসার জন্য এক জায়গা থেকে আরেক জায়গায় যাওয়া। একই শব্দ আছে ১৬:৪৬ আয়াতে। সেখানে তা এমন এক মুহূর্ত, যখন মানুষকে পাকড়াও করা হতে পারে। শব্দটির অন্য অর্থগুলো ওই আয়াতের লেখায় আছে।"
+          },
+          {
+            "en": "The Qur'an says it again, almost word for word, in 40:4: so let not their movement through the land deceive you. There al-Qurtubi reports from Ibn 'Abbas that it means their trade from Makkah to Syria and to Yemen. Ma'arif al-Qur'an, also on 40:4, fills in the picture. Quraysh went to Yemen in winter and to Syria in summer, safe on the road because Arabia respected them for serving the House in Makkah, and these caravans were the backbone of their wealth and power.",
+            "bn": "কুরআন প্রায় একই ভাষায় কথাটা আবার বলে ৪০:৪ আয়াতে: দেশে দেশে তাদের চলাফেরা যেন তোমাকে ধোঁকা না দেয়। সেখানে কুরতুবী ইবন আব্বাস (রাঃ) থেকে জানান, এর অর্থ মক্কা থেকে শাম ও ইয়েমেনে তাদের ব্যবসা। ৪০:৪-এর আলোচনায় মাআরিফুল কুরআন ছবিটা আরও খুলে দেয়। কুরাইশরা শীতে যেত ইয়েমেনে, গ্রীষ্মে শামে। মক্কায় আল্লাহর ঘরের সেবা করত বলে সারা আরব তাদের সম্মান করত, তাই পথে তারা থাকত নিরাপদ। এই কাফেলাগুলোই ছিল তাদের সম্পদ আর ক্ষমতার মেরুদণ্ড।"
+          },
+          {
+            "en": "As-Sa'di's list is the widest. It takes in the goods of this world, their enjoyment of them, and their movement through the land in all kinds of trade, earning and pleasure. Then it adds kinds of might, and winning at certain times, al-ghalaba fi ba'd al-awqat. With that phrase the verse speaks to more than a full purse, since a person can also be shaken when the other side wins. Ibn Kathir's paraphrase leaves out travel altogether and names only the state they live in.",
+            "bn": "সবচেয়ে লম্বা তালিকা সা'দীর। তাতে আছে দুনিয়ার ভোগসামগ্রী, তা নিয়ে তাদের আরাম-আয়েশ, আর নানা রকম ব্যবসা, রোজগার ও আমোদে দেশে দেশে ঘোরাফেরা। তারপর তিনি যোগ করেন নানা রকম প্রতাপ, আর কোনো কোনো সময়ের বিজয়, আল-গালাবাতু ফী বা'দিল আওকাত। এ কথায় আয়াতটির নাগাল ভরা থলের বাইরেও যায়, কারণ অন্য পক্ষকে জিততে দেখলেও মানুষের মন টলে। ইবন কাসীর তাঁর ব্যাখ্যায় সফরের কথাই আনেন না, শুধু বলেন তারা যে অবস্থায় আছে তার কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Conclusion It Heads Off",
+          "bn": "যে ভুল সিদ্ধান্ত ঠেকানো হলো"
+        },
+        "p": [
+          {
+            "en": "If comfort and travel are simply facts, where is the deception? The commentators name several points. Al-Qurtubi names their safety while they move about on their journeys. Al-Muyassar names their wide living and ample provision. At-Tabari names their time: Allah forbade being deceived by their travelling and by His giving them respite, though they associate partners with Him, deny His favours and worship others. Respite is the subject of 3:178 in this same surah, and is left to that verse.",
+            "bn": "আরাম আর সফর যদি শুধু বাস্তব ঘটনাই হয়, তাহলে ধোঁকাটা কোথায়? তাফসীরকারেরা কয়েকটি জায়গা দেখান। কুরতুবী বলেন সফরে ঘোরাফেরার মধ্যে তাদের নিরাপদ থাকার কথা। মুয়াসসার বলে তাদের সচ্ছল জীবন আর প্রশস্ত রিযকের কথা। তাবারী বলেন সময়ের কথা: তারা আল্লাহর সঙ্গে শরিক করে, তাঁর নিয়ামত অস্বীকার করে, অন্যের ইবাদত করে। তবু তারা দেশে দেশে ঘুরছে আর আল্লাহ তাদের অবকাশ দিচ্ছেন। এতে ধোঁকা খেতেই আল্লাহ নিষেধ করেছেন। অবকাশের কথা এ সূরারই ৩:১৭৮ আয়াতের বিষয়, তাই সেটা ওই আয়াতের জন্যই রইল।"
+          },
+          {
+            "en": "Under 40:4 at-Tabari spells out the false conclusion. Let it not deceive you, he paraphrases, so that you suppose they were given time, and were not quickly punished, because they stood on something of the truth; that is not why We gave them time. Ma'arif al-Qur'an, there too, says that Quraysh took pride in exactly this argument: had they been guilty before Allah, all these blessings would have been taken from them. It adds that such a situation could have drawn even some Muslims into doubt.",
+            "bn": "ভুল সিদ্ধান্তটা কী, ৪০:৪-এর আলোচনায় তাবারী তা খুলে বলেন। তাঁর ভাষায়: এ যেন তোমাকে এমন ধোঁকায় না ফেলে যে তুমি ভেবে বসো, তারা সত্যের কিছু একটার উপর আছে বলেই সময় পেয়েছে, সঙ্গে সঙ্গে শাস্তি আসেনি। আমি সে কারণে তাদের সময় দিইনি। সেখানেই মাআরিফুল কুরআন বলে, কুরাইশরা ঠিক এই যুক্তি নিয়েই গর্ব করত: আমরা আল্লাহর কাছে অপরাধী হলে এত নিয়ামত তো কেড়েই নেওয়া হতো। এতে আরও বলা হয়েছে, এমন অবস্থা দেখে কোনো কোনো মুসলিমের মনেও সন্দেহ ঢুকে পড়তে পারত।"
+          },
+          {
+            "en": "As-Sa'di, also on 40:4, makes it a rule for every reader. No one should be deceived by a person's worldly condition, or think that what Allah gives him here is proof that Allah loves him and that he is in the right. People are to be weighed by the truth, he says, and the truth is not to be weighed by people. Beside 3:196 that completes the thought: the movement is real, and the mistake is to read it as a verdict.",
+            "bn": "সা'দীও ৪০:৪-এর আলোচনায় একে সব পাঠকের জন্য নিয়ম বানিয়ে দেন। কারও দুনিয়ার অবস্থা দেখে ধোঁকা খাওয়া উচিত নয়। এমন ভাবাও উচিত নয় যে আল্লাহ তাকে দুনিয়ায় দিয়েছেন মানেই তিনি তাকে ভালোবাসেন, আর সে সত্যের উপর আছে। তাঁর কথায়, মানুষকে মাপতে হবে সত্য দিয়ে, সত্যকে মানুষ দিয়ে মাপা যাবে না। ৩:১৯৬-এর পাশে রাখলে কথাটা পূর্ণ হয়। চলাফেরাটা সত্যি, ভুল হলো তাকে রায় ধরে নেওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Quiet Evening, a Late Hour",
+          "bn": "শান্ত সন্ধ্যা আর শেষ রাত"
+        },
+        "p": [
+          {
+            "en": "Moving on to 3:197, al-Qurtubi notes that Ya'qub read the verb of 3:196 with an unvowelled nun at its end, and brings a line of poetry with the same word: Let not a quiet evening deceive you; the hour before dawn may bring death. It is a poet's line, not a hadith, and al-Qurtubi does not name the poet. But it shows the word at work. The evening really is quiet. The listener goes wrong only by taking its quiet as a promise about the rest of the night.",
+            "bn": "৩:১৯৭-এর আলোচনায় গিয়ে কুরতুবী জানান, ইয়াকুব ৩:১৯৬-এর ক্রিয়াটি পড়েছেন শেষে সাকিন নূন দিয়ে। তারপর একই শব্দ দিয়ে লেখা কবিতার একটি পঙক্তি আনেন: শান্ত সন্ধ্যা যেন তোমাকে ধোঁকা না দেয়, ভোরের আগের প্রহর হয়তো মৃত্যু নিয়ে আসবে। এটা কবির কথা, হাদীস নয়। কবির নামও কুরতুবী বলেননি। তবে শব্দটা কীভাবে কাজ করে, তা এতে ধরা পড়ে। সন্ধ্যাটা সত্যিই শান্ত। ভুলটা হয় তখনই, যখন কেউ সেই শান্তিকে বাকি রাতের ওয়াদা ভেবে নেয়।"
+          },
+          {
+            "en": "3:197 then sizes up what is seen: a small enjoyment, and afterwards Hell is their refuge. At-Tabari says their movement is something they enjoy for a little, until they reach their appointed terms. Al-Qurtubi says it is called small because it perishes, and whatever perishes is small, even if there is much of it. None of the commentaries read here on 3:196 ties a hadith to it. Under 3:197 al-Qurtubi cites at-Tirmidhi's narration (2323) comparing this world with the Hereafter, which at-Tirmidhi grades hasan sahih; Muslim's version (2858) is quoted in the article on 9:38.",
+            "bn": "এরপর ৩:১৯৭ চোখে দেখা জিনিসটার মাপ বলে দেয়: সামান্য ভোগ, তারপর তাদের ঠিকানা জাহান্নাম। তাবারী বলেন, তাদের এই ঘোরাফেরা অল্প দিনের ভোগ, নির্ধারিত মেয়াদ পর্যন্ত। কুরতুবী বলেন, একে সামান্য বলা হয়েছে কারণ তা ফুরিয়ে যায়, আর যা ফুরিয়ে যায় তা পরিমাণে অনেক হলেও সামান্য। এখানে ৩:১৯৬-এর যে তাফসীরগুলো পড়া হয়েছে, তার কোনোটি এ আয়াতের সঙ্গে কোনো হাদীস জুড়ে দেয়নি। ৩:১৯৭-এর অধীনে কুরতুবী দুনিয়া ও আখিরাতের তুলনা নিয়ে তিরমিযীর একটি বর্ণনা (২৩২৩) আনেন, তিরমিযী যাকে হাসান সহীহ বলেছেন। মুসলিমের ভাষ্যটি (২৮৫৮) উদ্ধৃত আছে ৯:৩৮ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing Here Against the Traveller",
+          "bn": "মুসাফিরের বিরুদ্ধে এখানে কিছু নেই"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what it describes: people who disbelieved, whom the occasion accounts identify as the idolaters living in ease, and an end that Allah alone decides. It licenses nothing against any living person or community: no contempt, no harm, no pronouncement on anyone's end. It does not turn a neighbour's safe journey or good income into evidence against him. Nor is it a comment on the economies or politics of our own day, and it should not be used that way.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি যা বর্ণনা করে, তা-ই বর্ণনা করে: এমন মানুষ যারা কুফরি করেছিল, নাযিলের উপলক্ষের বর্ণনায় যারা আরামে থাকা মুশরিক, আর এমন এক পরিণতি যার ফয়সালা আল্লাহর হাতে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। অবজ্ঞার নয়, ক্ষতি করার নয়, কারও পরিণতি ঘোষণা করারও নয়। প্রতিবেশীর নিরাপদ সফর বা ভালো আয়কে তার বিরুদ্ধে প্রমাণ বানায় না। আমাদের সময়ের অর্থনীতি বা রাজনীতি নিয়েও এ আয়াত কোনো মন্তব্য নয়, একে সেভাবে ব্যবহার করাও উচিত নয়।"
+          },
+          {
+            "en": "Travel, trade and wealth are not blamed here either. Al-Baghawi, al-Muyassar and as-Sa'di mention trade as the thing that is seen, not as the wrong that was done. When at-Tabari names the wrong, his list is of another kind: associating partners with Allah, denying His favours, worshipping others. Someone who leaves this verse suspicious of a shopkeeper or a traveller has missed what it guards against, which is a conclusion forming in the person who watches.",
+            "bn": "সফর, ব্যবসা আর সম্পদকেও এখানে দোষ দেওয়া হয়নি। বাগাভী, মুয়াসসার ও সা'দী ব্যবসার কথা আনেন চোখে দেখা জিনিস হিসেবে, করা অন্যায় হিসেবে নয়। তাবারী যখন অন্যায়ের কথা বলেন, তাঁর তালিকা অন্য রকম: আল্লাহর সঙ্গে শরিক করা, তাঁর নিয়ামত অস্বীকার করা, অন্যের ইবাদত করা। এ আয়াত পড়ে কেউ যদি কোনো দোকানদার বা মুসাফিরকে সন্দেহ করতে শুরু করে, তবে আয়াতের আসল সতর্কতাটাই তার চোখ এড়িয়ে গেছে। সেই সতর্কতা দর্শকের নিজের মনে দানা বাঁধা এক সিদ্ধান্ত নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Someone Else Seems Ahead",
+          "bn": "অন্যকে যখন এগিয়ে যেতে দেখি"
+        },
+        "p": [
+          {
+            "en": "The moment this verse speaks to is an ordinary one. You kept a promise that cost you money, or refused a dishonest shortcut, and someone who did neither is doing better than you. A thought arrives quietly: perhaps it makes no difference. The believers in the reports said aloud what they saw, and we too can admit that it is hard. What the verse asks is that we stop before the next step, where a hard week becomes a doubt about the truth.",
+            "bn": "আয়াতটি যে মুহূর্তের সঙ্গে কথা বলে, তা খুব চেনা। কথা রাখতে গিয়ে আপনার টাকা গেছে, কিংবা অসৎ পথে সহজে কাজ সারতে আপনি রাজি হননি। আর যে এসবের ধার ধারেনি, সে আপনার চেয়ে ভালো আছে। মনে চুপিচুপি একটা কথা আসে: তাহলে হয়তো কিছুতেই কিছু আসে যায় না। বর্ণনার সেই মুমিনরা যা দেখেছেন, মুখ ফুটে বলেছেন। আমরাও স্বীকার করতে পারি যে কষ্ট হচ্ছে। আয়াতটি শুধু চায়, আমরা যেন পরের ধাপের আগে থামি, যেখানে কষ্টের একটা সপ্তাহ সত্য নিয়ে সন্দেহ হয়ে দাঁড়ায়।"
+          },
+          {
+            "en": "The same care applies to our own good days. If ease does not prove that another person is right, it does not prove it about me, and difficulty does not prove that Allah has left me. So when ease comes, thank Him and still examine the deed; when hardship comes, keep to the deed and ask for His help. The surah closes a few verses later, in 3:200, by calling believers to patience and taqwa, in the hope of success.",
+            "bn": "নিজের সুদিনেও একই সতর্কতা লাগে। আরাম যদি অন্যের বেলায় সঠিক পথে থাকার প্রমাণ না হয়, আমার বেলায়ও নয়। আবার কষ্টও প্রমাণ করে না যে আল্লাহ আমাকে ছেড়ে দিয়েছেন। তাই সুখের দিনে তাঁর শোকর করুন, তবু নিজের আমল যাচাই করুন। দুঃখের দিনে আমল আঁকড়ে থাকুন, আর তাঁর সাহায্য চান। কয়েক আয়াত পরেই ৩:২০০ আয়াতে সূরাটি শেষ হয় মুমিনদের সবর আর তাকওয়ার দিকে ডেকে, সফলতার আশা দিয়ে।"
+          }
+        ]
+      }
+    ]
+  },
   "3:198": {
     "sections": [
       {

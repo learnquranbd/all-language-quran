@@ -59693,6 +59693,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Rest your weight on Allah alone and hold to His command; what He gave no proof for cannot carry you when fear comes, and other hearts are His to turn.",
     "lessonBn": "ভর দিন একমাত্র আল্লাহর উপর, আর আঁকড়ে থাকুন তাঁর হুকুম। যার পক্ষে তিনি দলিল দেননি, ভয়ের দিনে তা আপনাকে ধরে রাখবে না। আর অন্যের অন্তর ফেরানোর মালিক তিনিই।"
+  },
+  "3:196": {
+    "reflectionEn": "Someone who shows no interest in what is right seems to be doing very well. Their journeys go smoothly, their business grows, and they come home safe. You watch, and a small sentence forms: perhaps it makes no difference. This verse steps in just there. It does not say that their comfort is unreal. It says, do not let it deceive you. What you can see is movement. What you cannot read from it is who is right, and the next verse calls all of it a small enjoyment. The verse gives me no right to look down on anyone, and no reason to dislike travel or trade. It asks about me: what am I letting another person's good fortune tell me about the truth?",
+    "reflectionBn": "সত্য-মিথ্যা নিয়ে যার মাথাব্যথা নেই, তার দিন যেন দিব্যি কাটছে। সফর নির্বিঘ্ন, ব্যবসা বাড়ছে, ঘরেও ফিরছে নিরাপদে। আপনি দেখছেন, আর মনের ভেতর ছোট্ট একটা কথা দানা বাঁধছে: তাহলে হয়তো কিছুতেই কিছু আসে যায় না। আয়াতটি এসে দাঁড়ায় ঠিক এই জায়গায়। তাদের আরাম মিথ্যা, এমন কথা সে বলে না। বলে, এ যেন তোমাকে ধোঁকা না দেয়। চোখে যা পড়ে তা শুধু চলাফেরা। কে সত্যের উপর আছে, তা এ থেকে পড়া যায় না। আর পরের আয়াত এর সবটাকেই বলে সামান্য ভোগ। কাউকে ছোট করে দেখার অধিকার এ আয়াত আমাকে দেয় না, সফর বা ব্যবসাকে খারাপ ভাবার কারণও দেয় না। প্রশ্নটা আমাকে নিয়ে: অন্যের সুদিন দেখে সত্য সম্পর্কে আমি কী ধরে নিচ্ছি?",
+    "pointsEn": [
+      "Whose easy life have I been watching lately, and what has it made me begin to doubt?",
+      "When I do the right thing and fall behind because of it, what do I tell myself?",
+      "Do I quietly treat money, travel or success as a sign of who is right?",
+      "When my own life is comfortable, do I take that as proof that Allah is pleased with me?",
+      "The next time envy starts, what can I do before it settles into a belief?"
+    ],
+    "pointsBn": [
+      "ইদানীং কার আরামের জীবনের দিকে আমি তাকিয়ে আছি, আর তা দেখে কোন বিষয়ে আমার মনে সন্দেহ ঢুকছে?",
+      "ঠিক কাজটা করে যখন পিছিয়ে পড়ি, তখন নিজেকে কী বলি?",
+      "টাকা, ঘোরাঘুরি বা সাফল্য দেখে আমি কি মনে মনে ধরে নিই, সে-ই ঠিক পথে আছে?",
+      "নিজের জীবন যখন আরামে কাটে, আমি কি ভেবে নিই আল্লাহ নিশ্চয়ই আমার উপর খুশি?",
+      "পরেরবার হিংসা জাগলে, তা বিশ্বাসে গেঁথে যাওয়ার আগেই আমি কী করতে পারি?"
+    ],
+    "lessonEn": "Do not let anyone's comfort or success make you doubt what is true: it lasts a short while, and it proves nothing about who is right.",
+    "lessonBn": "কারও আরাম বা সাফল্য দেখে সত্য নিয়ে সন্দেহে পড়বেন না। এসব অল্প দিনের, আর কে ঠিক পথে আছে তার প্রমাণও এসব নয়।"
   }
 };
 
