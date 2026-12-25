@@ -22815,6 +22815,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:263": {
+    "sections": [
+      {
+        "h": {
+          "en": "Lighter Purse, Heavier Scale",
+          "bn": "হালকা থলে, ভারী পাল্লা"
+        },
+        "p": [
+          {
+            "en": "Qawlun ma'rufun wa-maghfiratun khayrun min sadaqatin yatba'uha adha: a kind word and forgiveness are better than a charity that hurt follows. The whole verse is eleven Arabic words, two of Allah's names included. In 2:261 the giver was promised a harvest, and 2:262 keeps the reward for those who let no reminder or injury trail behind the gift. Now comes a weighing. On one side lie two things that cost no money. On the other lies real money, with something walking after it. The side with the money comes up light.",
+            "bn": "কাওলুম মা'রূফুন ওয়া মাগফিরাতুন খাইরুম মিন সাদাকাতিন ইয়াতবাউহা আযা: যে দানের পেছনে কষ্ট আসে, তার চেয়ে ভালো কথা আর ক্ষমা উত্তম। আল্লাহর দুটি নামসহ পুরো আয়াত আরবিতে মাত্র ১১টি শব্দ। ২:২৬১ আয়াতে দানকারী পেয়েছিল ফসলের ওয়াদা। ২:২৬২ আয়াত প্রতিদান রেখে দেয় তাদের জন্য, যারা দানের পেছনে খোঁটা বা কষ্ট জুড়ে দেয় না। এবার শুরু হলো ওজন। এক পাল্লায় দুটি জিনিস, যাতে কোনো টাকা লাগে না। অন্য পাল্লায় সত্যিকারের টাকা, কিন্তু তার পিছু পিছু আসছে কিছু একটা। দেখা গেল, টাকার পাল্লাটাই হালকা।"
+          },
+          {
+            "en": "Al-Baghawi reports ad-Dahhak saying that the verse came down about mending relations between people. He gives this in one line, without a chain, and none of the other commentaries consulted for this verse names an occasion, so it is noted here and not treated as settled. The placement explains enough. The next verse, 2:264, forbids the reminder and the hurt outright and shows the ruin they leave, which its own article describes. Our verse stands just before that prohibition and tells the giver what he can do instead.",
+            "bn": "বাগাভী দাহহাকের একটি কথা আনেন: আয়াতটি নাযিল হয়েছে মানুষের পারস্পরিক সম্পর্ক ঠিক করে দেওয়ার ব্যাপারে। কথাটা এসেছে এক লাইনে, কোনো সনদ ছাড়া। এ আয়াতের জন্য দেখা অন্য কোনো তাফসীরে নাযিলের কারণ নেই। তাই এখানে শুধু উল্লেখ করা হলো, নিশ্চিত বলে ধরা হলো না। আয়াতটি কোথায় বসেছে, তা দেখলেই অনেকটা বোঝা যায়। পরের আয়াত ২:২৬৪ খোঁটা আর কষ্ট দেওয়াকে সরাসরি নিষেধ করে, তার ফলে কী ধ্বংস হয় তাও দেখায়; সে কথা ওই আয়াতের লেখায় আছে। ঠিক সেই নিষেধের আগে দাঁড়িয়ে এ আয়াত দানকারীকে বলে দেয়, এর বদলে সে কী করতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Sentence, or Two?",
+          "bn": "বাক্য একটি, নাকি দুটি?"
+        },
+        "p": [
+          {
+            "en": "The verse reads easily as a single comparison, but al-Qurtubi opens with its grammar, because the grammarians heard more. An-Nahhas and al-Mahdawi take the kind word as a subject whose predicate is left unspoken: a kind word is more fitting and more excellent. An-Nahhas also allows the reverse, that something before it is unspoken: what you have been commanded is a kind word. Either way the phrase can stand on its own feet. Before any charity is mentioned, speaking well is already praised, or already ordered.",
+            "bn": "আয়াতটি সহজেই একটা তুলনা হিসেবে পড়া যায়। কিন্তু কুরতুবী শুরু করেন এর ব্যাকরণ দিয়ে, কারণ ব্যাকরণবিদেরা এতে আরও কিছু শুনেছেন। নাহহাস আর মাহদাবীর মতে 'ভালো কথা' এখানে উদ্দেশ্য, তার বিধেয়টা মুখে বলা হয়নি: ভালো কথাই বেশি মানানসই, বেশি উত্তম। নাহহাস উল্টোটাও সম্ভব মনে করেন, অর্থাৎ অনুক্ত অংশটা আগে: তোমাদের যা হুকুম করা হয়েছে তা হলো ভালো কথা। দুভাবেই কথাটা নিজের পায়ে দাঁড়াতে পারে। দানের প্রসঙ্গ আসার আগেই ভালো কথার প্রশংসা হয়ে গেছে, কিংবা হুকুম এসে গেছে।"
+          },
+          {
+            "en": "Forgiveness, an-Nahhas says, is the difficult part, and the grammar clears it up. It begins a sentence of its own, with better than charity as its predicate, and the sense, he says, adding that Allah knows best, is that a deed leading to forgiveness is better than charity followed by hurt. He allows another sense too, like telling someone that Allah's favour to you is greater than the charity you hold over others. Al-Qurtubi's own gloss still sets the kind word itself against the spoiled gift, so in his reading both stand on the scale.",
+            "bn": "নাহহাস বলেন, কঠিন অংশটা হলো মাগফিরাত, আর ব্যাকরণই তা খুলে দেয়। এখান থেকে আলাদা একটা বাক্য শুরু, যার বিধেয় 'দানের চেয়ে উত্তম'। 'আল্লাহই ভালো জানেন' বলে তিনি অর্থ করেন: যে কাজ মাগফিরাতের দিকে নিয়ে যায়, তা কষ্ট-জড়ানো দানের চেয়ে উত্তম। আরেকটা অর্থও তিনি সম্ভব মনে করেন, যেমন কাউকে বলা হয়, তুমি যে দানের খোঁটা দাও, তোমার উপর আল্লাহর অনুগ্রহ তার চেয়ে বড়। তবে কুরতুবী নিজে যখন ব্যাখ্যা করেন, তখন ভালো কথাকেই নষ্ট দানের বিপরীতে বসান। তাই তাঁর পাঠে দুটিই পাল্লায় ওঠে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Far a Kind Word Reaches",
+          "bn": "ভালো কথা কত দূর যায়"
+        },
+        "p": [
+          {
+            "en": "What counts as qawl ma'ruf? At-Tabari says beautiful speech, and a man's prayer for his Muslim brother. Ibn Kathir says much the same: a good word and a prayer for a Muslim. Al-Baghawi has al-Kalbi narrowing it to a good prayer made for one's brother in his absence, so the person in need may never learn of it. Al-Qurtubi names three things: praying for him, putting him at ease, and giving him hope in what is with Allah. On these readings the empty-handed still have something to give.",
+            "bn": "কাওলুম মা'রূফ বলতে কী বোঝায়? তাবারী বলেন, সুন্দর কথা, আর মুসলিম ভাইয়ের জন্য দু'আ। ইবন কাসীরও প্রায় একই কথা বলেন: ভালো কথা আর একজন মুসলিমের জন্য দু'আ। বাগাভী কালবীর যে কথা আনেন তাতে অর্থটা আরও নির্দিষ্ট: ভাইয়ের অনুপস্থিতিতে তার জন্য ভালো দু'আ করা। তাহলে অভাবী মানুষটি হয়তো কোনোদিন জানবেই না। কুরতুবী তিনটি জিনিসের নাম নেন: তার জন্য দু'আ করা, তাকে স্বস্তি দেওয়া, আর আল্লাহর কাছে যা আছে তার আশা জাগানো। এসব অর্থে খালি হাতের মানুষেরও দেওয়ার মতো কিছু থাকে।"
+          },
+          {
+            "en": "Others hear it at the moment of being asked. The Muyassar describes good speech with which the asker is turned away. Al-Baghawi gives fine words and a gracious reply, then, under it is said, a good promise. Ma'arif al-Qur'an speaks of the person who feels unable to give, for whom a reasonable and suitable excuse is far better than a gift that wounds. This is close to 17:28, where someone who must turn away from the needy, still hoping for his Lord's mercy, is told to speak to them a gentle word.",
+            "bn": "অন্যেরা কথাটা শোনেন ঠিক চাওয়ার মুহূর্তে। মুয়াসসার বলে, এমন ভালো কথা যা দিয়ে সাহায্যপ্রার্থীকে ফেরানো হয়। বাগাভী লেখেন সুন্দর কথা আর নরম জবাব, তারপর 'বলা হয়' বলে যোগ করেন, ভালো কোনো ওয়াদা। মাআরিফুল কুরআন বলে সেই মানুষের কথা, যার মনে হয় সে দিতে পারছে না। কষ্ট-জড়ানো দানের চেয়ে যুক্তিসঙ্গত, মানানসই ওজর তুলে ধরা তার জন্য অনেক ভালো। কথাটা ১৭:২৮ আয়াতের কাছাকাছি। সেখানে যে মানুষ রবের রহমতের আশায় থেকে অভাবীদের কাছ থেকে মুখ ফেরাতে বাধ্য হয়, তাকেও বলা হয়েছে তাদের সঙ্গে নরম কথা বলতে।"
+          },
+          {
+            "en": "As-Sa'di draws the widest circle. For him ma'ruf is what hearts recognise and do not reject, and it takes in every noble word that brings joy to a Muslim's heart; answering the asker beautifully and praying for him fall inside it. None of these readings cancels another. The Qur'an uses the same phrase, qawlan ma'rufa, elsewhere too. In 4:5 and 4:8 it comes where property is being handled and someone in the room has less say or less share. There too, money and speech arrive together.",
+            "bn": "সবচেয়ে বড় বৃত্ত আঁকেন সা'দী। তাঁর কাছে মা'রূফ হলো তা-ই, যা অন্তর চেনে, যাকে অন্তর ফিরিয়ে দেয় না। যে সম্মানজনক কথা মুসলিমের মনে আনন্দ আনে, তার সবই এর ভেতরে পড়ে। সাহায্যপ্রার্থীকে সুন্দরভাবে জবাব দেওয়া আর তার জন্য দু'আ করাও এর অংশ। এসব ব্যাখ্যা একটি আরেকটিকে বাতিল করে না। কাওলাম মা'রূফা কথাটি কুরআনের আরও জায়গায় আছে। ৪:৫ আর ৪:৮ আয়াতে তা আসে সম্পদ নিয়ে কাজের মাঝখানে, যেখানে উপস্থিত কারও কথা বা ভাগ কম। সেখানেও টাকা আর কথা আসে একসঙ্গে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Face That Meets the Asker",
+          "bn": "যে চেহারা সাহায্যপ্রার্থী দেখে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi supports his reading with words of the Prophet ﷺ from Muslim. The first part stands in Muslim (1009), from Abu Hurayra (RA), a general teaching not tied to this verse: \"Sadaqa is due on every joint of a person, every day the sun rises. Administering of justice between two men is also a Sadaqa. And assisting a man to ride upon his beast, or helping him load his luggage upon it, is a Sadaqa; and a good word is a Sadaqa; and every step that you take towards prayer is a Sadaqa, and removing of harmful things from the pathway is a Sadaqa.\"",
+            "bn": "কুরতুবী নিজের ব্যাখ্যার পক্ষে মুসলিম থেকে নবী ﷺ-এর কথা আনেন। তার প্রথম অংশ আছে মুসলিমে (১০০৯), আবু হুরায়রা (রাঃ) থেকে। এটি সাধারণ শিক্ষা, এ আয়াতের ব্যাখ্যায় বলা নয়: \"সূর্য ওঠে এমন প্রতিটি দিনে মানুষের প্রতিটি জোড়ার উপর সাদাকা রয়েছে। দুজনের মধ্যে ইনসাফ করা সাদাকা। কাউকে তার বাহনে উঠতে সাহায্য করা, বা তার মাল তাতে তুলে দেওয়া সাদাকা। ভালো কথা সাদাকা। নামাযের দিকে প্রতিটি কদম সাদাকা। আর রাস্তা থেকে কষ্টদায়ক জিনিস সরানো সাদাকা।\""
+          },
+          {
+            "en": "In that last clause the harmful thing is al-adha, the very word our verse uses for the hurt that trails a gift. This charity clears it from a stranger's road; the spoiled gift leaves it in his path. The second part al-Qurtubi cites, about a cheerful face, is Muslim (2626), told at 2:83. From the two he draws his manners: meet the asker with gladness and welcome, so that you are thanked if you give and excused if you do not.",
+            "bn": "হাদীসের শেষ কথায় কষ্টদায়ক জিনিসের আরবি আল-আযা। আমাদের আয়াতে দানের পেছনে আসা কষ্টের জন্যও ঠিক এই শব্দ। এই সাদাকা তা অচেনা মানুষের পথ থেকে সরায়, আর নষ্ট দান তা তার পথেই ফেলে রাখে। কুরতুবীর উদ্ধৃতির পরের অংশ, হাসিমুখের কথা, মুসলিমের (২৬২৬) হাদীস, যা ২:৮৩ আয়াতের লেখায় আছে। দুটি মিলিয়ে তিনি আদব বের করেন: সাহায্যপ্রার্থীকে আনন্দ আর স্বাগত জানিয়ে গ্রহণ করুন, যাতে দিলে শুকরিয়া পান, না দিলেও ওজর মেনে নেওয়া হয়।"
+          },
+          {
+            "en": "Then he passes on a story from Ibn Lankak. Abu Bakr ibn Durayd took a need to a certain vizier, who left it unmet and let his irritation show, and Ibn Durayd answered in verse. In our paraphrase: let no annoyance at an asker enter you, for your best days are those on which people see you being asked. Do not strike a hopeful face with a refusal. Soon you will be a report that others tell, so be one that is good to hear.",
+            "bn": "এরপর তিনি ইবন লানকাকের সূত্রে একটা ঘটনা শোনান। আবু বকর ইবন দুরাইদ কোনো এক উজিরের কাছে প্রয়োজন নিয়ে গিয়েছিলেন। উজির তা পূরণ করলেন না, বিরক্তিও লুকালেন না। ইবন দুরাইদ জবাব দিলেন কবিতায়। আমাদের ভাষায় তার সারকথা: কেউ চাইলে মনে বিরক্তি ঢুকতে দিয়ো না, কারণ তোমার সেরা দিন সেগুলোই, যখন মানুষ তোমার কাছে চায়। আশা নিয়ে আসা মুখে 'না' ছুড়ে মেরো না। অল্পদিন পরেই তুমি হবে লোকমুখের খবর, তাই এমন খবর হও যা শুনতে ভালো লাগে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Cover for Him, or Pardon?",
+          "bn": "তার জন্য আড়াল, নাকি ক্ষমা?"
+        },
+        "p": [
+          {
+            "en": "The second word, maghfira, divides the commentators. At-Tabari takes it as a covering: the giver veils what he has come to know of the man's need and poor state. Al-Baghawi also begins there, cover his need and do not tear his veil, and so does al-Qurtubi, who brings a Bedouin to show it. The man had begged from some people in eloquent Arabic, and one of them asked which tribe he was from. He answered: O Allah, cover! A poor way of earning keeps a man from naming his line.",
+            "bn": "দ্বিতীয় শব্দ মাগফিরাত নিয়ে তাফসীরকারেরা এক জায়গায় থাকেন না। তাবারীর কাছে এর অর্থ আড়াল করা: মানুষটির অভাব আর দুরবস্থার কথা যা জানা গেছে, দানকারী তা ঢেকে রাখে। বাগাভীও শুরু করেন এখান থেকে: তার অভাব ঢেকে রাখো, তার পর্দা ছিঁড়ো না। কুরতুবীও তা-ই বলেন, আর বোঝাতে এক বেদুইনের কথা আনেন। লোকটি বিশুদ্ধ, সুন্দর আরবিতে কিছু মানুষের কাছে সাহায্য চেয়েছিল। তাদের একজন জিজ্ঞেস করল, আপনি কোন গোত্রের? সে জবাব দিল: হে আল্লাহ, আড়াল করো! রোজগারের হাল খারাপ হলে মানুষ নিজের বংশের নাম নিতে পারে না।"
+          },
+          {
+            "en": "Others hear pardon for the way he asks. The Muyassar means his persistence. Al-Qurtubi gives this as a second view, its sense from an-Naqqash: let it pass when he presses, speaks roughly and is rude. Al-Baghawi, under it is said, pictures the poor man turning insolent when he is refused. Ma'arif al-Qur'an says that if his impolite behaviour angers the giver, forgiving him is far better than a gift followed by pain. The test falls on the giver, just when he feels most justified in snapping back.",
+            "bn": "অন্যেরা এতে শোনেন চাওয়ার ধরনটা মাফ করে দেওয়ার কথা। মুয়াসসারের কাছে তা হলো তার পীড়াপীড়ি। কুরতুবী এটাকে দ্বিতীয় মত হিসেবে আনেন, যার মর্ম নাক্কাশের: সে জেদ ধরলে, কড়া কথা বললে, রূঢ় আচরণ করলে তা উপেক্ষা করা। বাগাভী 'বলা হয়' বলে এমন গরিব মানুষের কথা আনেন, যে ফিরিয়ে দেওয়ার পর মুখের উপর কথা শোনায়। মাআরিফুল কুরআন বলে, তার অভদ্র আচরণে দানকারী রেগে গেলে, কষ্ট-জড়ানো দানের চেয়ে তাকে মাফ করা অনেক ভালো। পরীক্ষাটা এখানে দাতার, আর ঠিক সেই মুহূর্তে, যখন পাল্টা জবাব দেওয়াটা তার সবচেয়ে ন্যায্য মনে হয়।"
+          },
+          {
+            "en": "A third group widens the pardon beyond the asker. Al-Kalbi and ad-Dahhak, in al-Baghawi, speak of passing over whoever wronged you; Ibn Kathir, of forgiving a wrong in word or deed. As-Sa'di joins both: you do not take to task whoever hurt you, and the asker's improper conduct is included. An-Nahhas, as seen above, allows that the forgiveness is Allah's own. The commentaries leave these side by side, and so does this article.",
+            "bn": "আরেক দল ক্ষমাকে সাহায্যপ্রার্থীর বাইরেও ছড়িয়ে দেন। বাগাভীর বর্ণনায় কালবী আর দাহহাক বলেন, যে তোমার উপর জুলুম করেছে তাকে ছেড়ে দেওয়া। ইবন কাসীর বলেন, কথায় বা কাজে যে জুলুম হয়েছে তা মাফ করা। সা'দী দুটোকে মেলান: যে আপনাকে কষ্ট দিয়েছে তাকে পাকড়াও না করা, আর সাহায্যপ্রার্থীর অনুচিত আচরণ মাফ করাও এর মধ্যে। নাহহাসের কথা উপরে এসেছে: ক্ষমাটা আল্লাহর নিজেরও হতে পারে। তাফসীরগুলো এসব পাশাপাশি রেখে দিয়েছে, এ লেখাও তা-ই করছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kindness With Nothing to Spoil It",
+          "bn": "যে ভালো কাজে নষ্টের কিছু নেই"
+        },
+        "p": [
+          {
+            "en": "At-Tabari describes the hurt as complaining of the man over the gift and harming him because of it; al-Baghawi lists the reminder, shaming the asker, or any word that pains him. Al-Qurtubi's verdict: such a gift is charity on the outside and nothing on the inside, since a kind word earns a reward and this earns none. Ad-Dahhak, in at-Tabari, puts it in household terms. For a man to hold on to his wealth is better than to spend it and then send reminders and hurt after it.",
+            "bn": "তাবারীর ভাষায় কষ্ট দেওয়া মানে দানের কারণে মানুষটির নামে অভিযোগ করা, আর সেই অজুহাতে তাকে আঘাত করা। বাগাভী তালিকা দেন: খোঁটা, সাহায্যপ্রার্থীকে লজ্জা দেওয়া, কিংবা এমন যেকোনো কথা যা তাকে কষ্ট দেয়। কুরতুবীর রায়: এমন দান বাইরে সাদাকা, ভেতরে কিছুই না; কারণ ভালো কথায় সওয়াব আছে, এতে নেই। তাবারীর বর্ণনায় দাহহাক কথাটা বলেন ঘরোয়া হিসাবে। সম্পদ খরচ করে তার পেছনে খোঁটা আর কষ্ট পাঠানোর চেয়ে সম্পদ নিজের কাছে রেখে দেওয়া ভালো।"
+          },
+          {
+            "en": "As-Sa'di explains why. A kind word is goodness in speech, forgiveness is goodness by letting blame go, and neither has anything in it to spoil it; the gift does. He then reads the verse from its other side: a charity that no hurt follows is better than the kind word and the pardon. So the verse gives no cover to someone who could give cleanly and offers a smile instead. It ranks the spoiled gift below kind words, and leaves the clean gift above them.",
+            "bn": "কারণটা খুলে বলেন সা'দী। ভালো কথা হলো মুখের ইহসান, মাফ করা হলো দোষ না ধরার ইহসান। দুটোর কোনোটাতেই এমন কিছু নেই যা তাকে নষ্ট করে, অথচ ওই দানে আছে। এরপর তিনি আয়াতটির উল্টো দিকটাও পড়েন: যে দানের পেছনে কোনো কষ্ট আসে না, তা ভালো কথা আর ক্ষমার চেয়েও উত্তম। তাই যে মানুষ পরিষ্কার মনে দিতে পারত, অথচ দিল শুধু একটা হাসি, আয়াতটি তাকে কোনো আড়াল দেয় না। নষ্ট দান থাকে ভালো কথার নিচে, আর পরিষ্কার দান থাকে তার উপরে।"
+          },
+          {
+            "en": "The reminder is forbidden, he adds, because every favour belongs to Allah alone, so a servant cannot hold over others a bounty that never came from him. Whoever does so makes a slave of the person he helped, and lowliness and servitude are owed to Allah only. Ibn Kathir collects reports against the one who reminds; the one from Muslim is told at 2:264. Others, from an-Nasa'i, Ahmad and Ibn Majah, are only noted here, like a report on the kind word that 'Amr ibn Dinar introduces with no more than it reached us.",
+            "bn": "তিনি আরও বলেন, খোঁটা দেওয়া হারাম, কারণ সব অনুগ্রহ একমাত্র আল্লাহর। যে নেয়ামত বান্দার নিজের কাছ থেকে আসেনি, তা নিয়ে সে অন্যের উপর বড়াই করতে পারে না। যে তা করে, সে সাহায্য পাওয়া মানুষটিকে নিজের গোলাম বানিয়ে ফেলে, অথচ নত হওয়া আর গোলামি শুধু আল্লাহর পাওনা। খোঁটাদাতার বিরুদ্ধে ইবন কাসীর কিছু বর্ণনা জমা করেন; মুসলিমেরটি আছে ২:২৬৪ আয়াতের লেখায়। নাসাঈ, আহমাদ আর ইবন মাজাহর বর্ণনাগুলোর এখানে শুধু উল্লেখ থাকল। ভালো কথা নিয়ে আমর ইবন দীনারের একটি বর্ণনাও তেমনই, যার শুরুতে তিনি শুধু বলেন, আমাদের কাছে পৌঁছেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Angel Dressed as a Beggar",
+          "bn": "ভিখারির বেশে ফেরেশতা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi also relays, without a collection or a grading, a report from 'Umar (RA), raised to the Prophet ﷺ, on hearing an asker out; it is only mentioned here. For support he points to a hadith in Muslim (2964), also in al-Bukhari (3464), from Abu Hurayra (RA). In brief: Allah tested three men of the Children of Israel, one with leprosy, one bald, one blind. An angel healed each and gave him livestock that grew to fill a valley. Then the angel returned to each in the man's old condition, a stranded traveller asking for one animal.",
+            "bn": "সাহায্যপ্রার্থীর কথা শেষ পর্যন্ত শোনা নিয়ে উমার (রাঃ)-এর সূত্রে নবী ﷺ-এর কথা হিসেবে একটি বর্ণনাও কুরতুবী আনেন, তবে কোনো কিতাব বা মান উল্লেখ না করে। তাই এখানে শুধু উল্লেখই থাকল। এর সমর্থনে তিনি দেখান মুসলিমের (২৯৬৪) একটি হাদীস, যা বুখারীতেও (৩৪৬৪) আছে, আবু হুরায়রা (রাঃ) থেকে। সংক্ষেপে: আল্লাহ বনী ইসরাঈলের তিনজন মানুষকে পরীক্ষা করলেন। একজনের কুষ্ঠ, একজনের মাথায় টাক, একজন অন্ধ। এক ফেরেশতা প্রত্যেককে সুস্থ করলেন, আর প্রত্যেককে পশু দিলেন, যা বেড়ে বেড়ে এক একটি উপত্যকা ভরে ফেলল। পরে তিনি প্রত্যেকের কাছে ফিরে এলেন সেই মানুষটির আগের বেশে, পথে আটকে পড়া মুসাফির হয়ে, আর চাইলেন মাত্র একটি পশু।"
+          },
+          {
+            "en": "The first pleaded his many obligations and claimed he had inherited his wealth; the second said the same. The third remembered his blindness, told the traveller to take what he liked, and kept both his wealth and Allah's pleasure. The story is about three men, and it licenses nothing against any people, nor against anyone who lives with an illness. The verse, too, gives nobody the right to look down on the poor or to rule on which asker deserves help. Its demand falls on the one who is asked.",
+            "bn": "প্রথমজন নানা দায়দায়িত্বের ওজর দিল, আর দাবি করল এ সম্পদ সে বাপ-দাদার কাছ থেকে পেয়েছে। দ্বিতীয়জনও একই কথা বলল। তৃতীয়জনের মনে ছিল নিজের অন্ধত্বের কথা। সে মুসাফিরকে বলল, যা খুশি নিয়ে যান; তার সম্পদও রইল, আল্লাহর সন্তুষ্টিও মিলল। ঘটনাটি তিনজন মানুষের। কোনো জাতির বিরুদ্ধে, কিংবা কোনো রোগ নিয়ে বেঁচে থাকা মানুষের বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না। আয়াতটিও কাউকে গরিব মানুষকে ছোট করার, বা কোন সাহায্যপ্রার্থী যোগ্য আর কে নয় সেই রায় দেওয়ার অধিকার দেয় না। এর দাবি তার কাছে, যার কাছে চাওয়া হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rich, and in No Hurry",
+          "bn": "অভাবমুক্ত, তবু তাড়া নেই"
+        },
+        "p": [
+          {
+            "en": "Wa-llahu ghaniyyun halim: no other verse sets these two names side by side. At-Tabari: Allah is rich beyond what they give, and forbearing in not hastening punishment on a giver who reminds and hurts. Ibn 'Abbas (RA), through 'Ali ibn Abi Talha, says al-Ghani is He who is complete in His richness and al-Halim He who is complete in His forbearance. Al-Qurtubi adds that He commanded charity only to reward the givers. As-Sa'di says the benefit of what we spend comes back to us, and that Allah gives those who disobey Him time and varied signs, so that they may return.",
+            "bn": "ওয়াল্লাহু গানিয়্যুন হালীম। আর কোনো আয়াতে এ দুটি নাম পাশাপাশি আসেনি। তাবারী বলেন, তারা যা দান করে আল্লাহ তার মুখাপেক্ষী নন, আর তিনি সহিষ্ণু, কারণ যে খোঁটা দেয় ও কষ্ট দেয় তার শাস্তি তিনি তাড়াহুড়া করে দেন না। আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) বলেন, গনী তিনি, যাঁর প্রাচুর্য পূর্ণ; আর হালীম তিনি, যাঁর সহনশীলতা পূর্ণ। কুরতুবী যোগ করেন, তিনি দানের হুকুম দিয়েছেন কেবল দানকারীদের সওয়াব দেওয়ার জন্য। সা'দী বলেন, আমরা যা খরচ করি তার লাভ আমাদের কাছেই ফেরে। আর নাফরমানদের আল্লাহ সময় দেন, নানাভাবে নিদর্শন দেখান, যাতে তারা ফিরে আসে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an turns the name into conduct: whoever senses ingratitude in people he has treated well should look to Allah's forbearance, then forgive and forget. So before the next knock or the next message, three things can be ready. A prayer for the person, said even if they never hear it. An honest answer, yes or no, with no lecture attached. And silence afterwards about what they needed. O Allah, Rich and Forbearing, put a kind word on our tongues, and let no hurt follow what we give. (That du'a is composed here, not narrated.)",
+            "bn": "মাআরিফুল কুরআন এ নামকে আচরণে নামিয়ে আনে: যাদের উপকার করা হয়েছে তাদের মধ্যে অকৃতজ্ঞতা টের পেলে মানুষ যেন আল্লাহর সহনশীলতার দিকে তাকায়, তারপর মাফ করে ভুলে যায়। তাই পরের বার দরজায় কড়া নড়ার আগে, বা পরের মেসেজটা আসার আগে, তিনটি জিনিস তৈরি রাখা যায়। মানুষটির জন্য দু'আ, সে কোনোদিন না জানলেও। সোজা জবাব, হ্যাঁ বা না, সঙ্গে কোনো উপদেশ ছাড়া। আর পরে তার অভাব নিয়ে চুপ থাকা। হে আল্লাহ, আপনি অভাবমুক্ত, পরম সহিষ্ণু; আমাদের মুখে ভালো কথা দিন, আর আমাদের দানের পেছনে কোনো কষ্ট আসতে দেবেন না। (দু'আটি এ লেখার জন্য রচিত, কোনো বর্ণনা থেকে নেওয়া নয়।)"
+          }
+        ]
+      }
+    ]
+  },
   "2:264": {
     "sections": [
       {

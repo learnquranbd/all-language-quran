@@ -59393,6 +59393,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Live by the verses that are clear, carry the unclear back to them, and say of the whole Book: we believe in it, all of it is from our Lord.",
     "lessonBn": "স্পষ্ট আয়াত মেনে চলুন, অস্পষ্টকে তার কাছে ফিরিয়ে আনুন, আর পুরো কিতাব নিয়ে বলুন: আমরা এতে ঈমান এনেছি, সবই আমাদের রবের কাছ থেকে।"
+  },
+  "2:263": {
+    "reflectionEn": "Someone asks, and for a moment I am holding two things: what is in my hand and what is on my tongue. This verse weighs them. A kind word and forgiveness, it says, are better than a charity that hurt comes after. The word may be a prayer, a promise, an honest excuse, a little hope. The forgiveness may hide his need from other eyes, or overlook the way he asked. None of it costs money, and none of it leaves a bruise. Then two of Allah's names close the verse: free of need, and forbearing. He does not need my gift, and He is patient with me when I give it badly. Can I be patient with the one who asks?",
+    "reflectionBn": "কেউ কিছু চাইল। সেই মুহূর্তে আমার কাছে থাকে দুটি জিনিস: হাতে যা আছে, আর মুখে যা আসছে। আয়াতটি এ দুটিকে পাল্লায় তোলে। বলে, যে দানের পেছনে কষ্ট আসে, তার চেয়ে ভালো কথা আর ক্ষমা উত্তম। সেই কথা হতে পারে দু'আ, কোনো ওয়াদা, সত্যিকারের কোনো অপারগতা, একটু আশা। আর ক্ষমা হতে পারে তার অভাবটা অন্যের চোখ থেকে ঢেকে রাখা, কিংবা চাওয়ার ধরনটা উপেক্ষা করা। এতে টাকা লাগে না, কারও মনে দাগও পড়ে না। শেষে আসে আল্লাহর দুটি নাম: তিনি অভাবমুক্ত, তিনি পরম সহিষ্ণু। আমার দানের তাঁর দরকার নেই, আর খারাপভাবে দিলেও তিনি আমার ব্যাপারে ধৈর্য ধরেন। যে আমার কাছে চায়, তার ব্যাপারে আমি কি একটু ধৈর্য ধরতে পারি?",
+    "pointsEn": [
+      "The last time I had to say no to someone, did my words leave them lighter or smaller?",
+      "Whose need do I know about that others do not, and have I kept it covered?",
+      "Is there a gift I gave and later complained about, even to one other person?",
+      "When someone asks clumsily or too often, what comes out of me first: patience, or a lecture?",
+      "Do I ever hand over a kind word to get out of giving what I could easily and cleanly give?"
+    ],
+    "pointsBn": [
+      "শেষবার যখন কাউকে 'না' বলতে হয়েছিল, আমার কথায় তার মন হালকা হয়েছিল, নাকি সে নিজেকে ছোট মনে করেছিল?",
+      "কার অভাবের কথা শুধু আমিই জানি, আর আমি কি তা ঢেকে রেখেছি?",
+      "এমন কোনো দান কি আছে, যা দেওয়ার পর আমি কারও কাছে, একজনের কাছে হলেও, আক্ষেপ করেছি?",
+      "কেউ যখন বেখাপ্পাভাবে বা বারবার চায়, আমার ভেতর থেকে আগে কী বের হয়: ধৈর্য, নাকি উপদেশের বন্যা?",
+      "যা আমি সহজেই, কষ্ট না দিয়ে দিতে পারতাম, তা এড়াতে কি কখনো শুধু মিষ্টি কথা বলে পার পেয়েছি?"
+    ],
+    "lessonEn": "If you cannot give without hurting, give a kind word and cover the person's need; if you can give, let nothing painful follow it.",
+    "lessonBn": "কষ্ট না দিয়ে দিতে না পারলে ভালো কথা বলুন আর মানুষটির অভাব ঢেকে রাখুন; আর দিতে পারলে তার পেছনে কোনো কষ্ট জুড়ে দেবেন না।"
   }
 };
 
