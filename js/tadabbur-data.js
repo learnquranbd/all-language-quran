@@ -61173,6 +61173,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When a rule of yours keeps the good for you and leaves others the remains, ask whether Allah ever said it, and never pass off your own preference in His name.",
     "lessonBn": "আপনার কোনো নিয়মে ভালোটা আপনার ভাগে আর পড়ে থাকা অংশ অন্যের ভাগে গেলে জিজ্ঞেস করুন, আল্লাহ কি এ কথা বলেছেন? নিজের পছন্দ কখনো তাঁর নামে চালাবেন না।"
+  },
+  "7:16": {
+    "reflectionEn": "The threat in this verse names a place, and the place is Your straight path. The enemy says he will sit there and wait for people. So if I feel resistance when I set out to do something good, that is no proof I have taken a wrong turn. It may be the very spot he promised to occupy. He has lost his own way, and his answer is to plan the loss of others. I know that reflex in small forms: I was hurt, so let someone else be hurt too. And he sits. He can wait, and ask, and make me count the cost until I turn back by myself. What do I do when the doubt speaks up at the first step?",
+    "reflectionBn": "এ আয়াতের হুমকিতে একটা জায়গার নাম আছে, আর সে জায়গা হলো তোমার সরল পথ। শত্রু বলছে, সে ওখানেই বসে মানুষের অপেক্ষা করবে। তাই কোনো ভালো কাজে নামতে গিয়ে ভেতরে বাধা টের পেলে ধরে নেওয়ার কারণ নেই যে ভুল রাস্তায় এসেছি। হতে পারে ঠিক এখানটাতেই তার বসার কথা ছিল। সে নিজে পথ হারিয়েছে, আর তার জবাব হলো অন্যদের পথ হারানোর ফন্দি। এই স্বভাব ছোট আকারে আমারও চেনা: আমি কষ্ট পেয়েছি, এবার অন্য কেউও পাক। আর সে বসে থাকে। তার তাড়া নেই। সে প্রশ্ন করে, লাভ-লোকসানের হিসাব ধরিয়ে দেয়, যতক্ষণ না আমি নিজেই ফিরে যাই। প্রথম কদমেই যখন সন্দেহটা কথা বলে ওঠে, তখন আমি কী করি?",
+    "pointsEn": [
+      "Which good deed did I drop this month because of a question that came up right at the start?",
+      "When I meet resistance on the way to prayer, study or giving, do I read it as a sign to stop, or as a place where someone had promised to be sitting?",
+      "Have I ever wanted somebody else to fall because I had fallen?",
+      "Which cost do I hear repeated most when I think of obeying Allah: money, comfort, or what people will say?",
+      "Do I accuse people who disagree with me of blocking the road, when the verse names only one enemy on it?"
+    ],
+    "pointsBn": [
+      "শুরুতেই মনে একটা প্রশ্ন উঠল বলে এ মাসে কোন ভালো কাজটা আমি ছেড়ে দিয়েছি?",
+      "নামাজ, ইলম শেখা বা দানের পথে বাধা পেলে আমি কি সেটাকে থেমে যাওয়ার ইশারা ধরি, নাকি মনে রাখি যে এখানে একজনের বসে থাকার কথাই ছিল?",
+      "নিজে পড়ে গেছি বলে কখনো কি চেয়েছি অন্য কেউও পড়ুক?",
+      "আল্লাহর কথা মানার কথা ভাবলে কোন লোকসানের ভয়টা বারবার কানে আসে: টাকা, আরাম, নাকি লোকে কী বলবে?",
+      "আয়াতটি পথের উপর একজন শত্রুরই নাম নিয়েছে। তবু যাদের সঙ্গে আমার মত মেলে না, আমি কি তাদেরই পথ আটকানোর দোষ দিই?"
+    ],
+    "lessonEn": "The enemy has promised to wait on the straight path itself, so expect his questions at the start of a good deed, refuse them, and keep walking.",
+    "lessonBn": "শত্রু সরল পথের উপরেই বসে থাকার কথা দিয়েছে। তাই ভালো কাজের শুরুতে তার প্রশ্ন আসবে জেনে রাখুন, সে প্রশ্নে কান না দিয়ে হাঁটতে থাকুন।"
   }
 };
 

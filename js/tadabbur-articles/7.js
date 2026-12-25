@@ -1231,6 +1231,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:16": {
+    "sections": [
+      {
+        "h": {
+          "en": "Waiting for People Not Yet Born",
+          "bn": "যারা তখনো জন্মায়নি, তাদের অপেক্ষায়"
+        },
+        "p": [
+          {
+            "en": "7:16 is seven words in Arabic, and it falls into two halves. The first looks back: fa-bima aghwaytani, because You have put me in error. The second looks ahead: la-aq'udanna lahum sirataka l-mustaqim, I will surely sit in wait for them on Your straight path. The first half, and the long discussion around it, has a full section in the article on 7:17. This article stays with the second half: the people waited for, the sitting, and the road.",
+            "bn": "আরবিতে ৭:১৬ আয়াত সাতটি শব্দের, আর তার দুই অংশ। প্রথম অংশ পেছনে তাকায়: ফাবিমা আগওয়াইতানী, যেহেতু তুমি আমাকে বিভ্রান্ত করেছ। দ্বিতীয় অংশ সামনে তাকায়: লাআক'উদান্না লাহুম সিরাতাকাল মুস্তাকীম, আমি অবশ্যই তোমার সরল পথে তাদের জন্য ওত পেতে বসে থাকব। প্রথম অংশ আর তা নিয়ে লম্বা আলোচনার জন্য ৭:১৭ আয়াতের প্রবন্ধে পুরো একটা অনুচ্ছেদ আছে। এ লেখা থাকবে দ্বিতীয় অংশের কাছে: কাদের জন্য অপেক্ষা, বসা মানে কী, আর পথটা কোন পথ।"
+          },
+          {
+            "en": "Who are the people in lahum, for them? At-Tabari and al-Baghawi answer in the same words, the children of Adam; as-Sa'di says simply the creation. Ibn Kathir's paraphrase shows how strange the threat is. Iblis means Your servants, whom You will create from the offspring of this one on whose account You sent me away. None of them existed yet. On this reading the ambush was announced before a single traveller had set out, and nothing in it turns on anything they had done.",
+            "bn": "লাহুম, তাদের জন্য। এই তারা কারা? তাবারী আর বাগাভী একই শব্দে জবাব দেন, আদমের সন্তানেরা। সা'দী শুধু বলেন, সৃষ্টি। হুমকিটা কত অদ্ভুত, তা ধরা পড়ে ইবন কাসীরের ব্যাখ্যায়। ইবলিস বলতে চাইছে: তোমার সেই বান্দারা, যাদের তুমি সৃষ্টি করবে এর বংশ থেকে, যার কারণে তুমি আমাকে দূর করে দিয়েছ। তাদের কেউ তখনো দুনিয়ায় আসেনি। এ পাঠে পথে কোনো মুসাফির নামার আগেই ওত পাতার ঘোষণা হয়ে গেছে। তারা কিছু করেছে বলে এ শত্রুতা, এমন কোনো কথাও এতে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The First Half, Briefly",
+          "bn": "প্রথম অংশ, অল্প কথায়"
+        },
+        "p": [
+          {
+            "en": "On bima aghwaytani the commentators divide over two things. The first is the verb: You led me astray, which at-Tabari and Ibn Kathir carry from Ibn 'Abbas (RA), or You destroyed me, which both report from others. The second is the small word bima, read as a cause, an oath or a question. Behind both stands the decree, since Iblis traces his straying to Allah. The commentators argue that point at length. The article on 7:17 reports it, and this article adds no ruling to it.",
+            "bn": "বিমা আগওয়াইতানী নিয়ে তাফসীরকারদের মতভেদ দুই জায়গায়। এক, ক্রিয়াটির অর্থ। তাবারী আর ইবন কাসীর ইবন আব্বাস (রাঃ) থেকে আনেন, তুমি আমাকে বিপথে নিয়েছ। দুজনেই অন্যদের থেকে আরেকটি অর্থও জানান, তুমি আমাকে ধ্বংস করেছ। দুই, ছোট্ট শব্দ বিমা। কেউ একে পড়েন কারণ হিসেবে, কেউ কসম, কেউ প্রশ্ন। দুটোরই পেছনে আছে তাকদীরের আলোচনা, কারণ ইবলিস নিজের পথ হারানোকে আল্লাহর দিকে ফেরায়। এ নিয়ে তাফসীরকারেরা লম্বা কথা বলেছেন। ৭:১৭ আয়াতের প্রবন্ধে তা আছে, এ লেখা তাতে নিজের কোনো ফয়সালা যোগ করছে না।"
+          },
+          {
+            "en": "Two remarks can be added to what is told there. Al-Baghawi cites Ibn al-Anbari, who reads the clause as: because of the error You placed in my heart, which was the cause of my coming down from heaven. The phrase recalls the command of 7:13, go down from it. Al-Qurtubi says that Iblis's disbelief was not the disbelief of ignorance but of stubbornness and pride. He says it here without qualification; on 2:34 he had set out two views on that question, and the article on 38:74 gives them both.",
+            "bn": "সেখানে যা বলা আছে, তার সঙ্গে দুটি কথা যোগ করা যায়। বাগাভী ইবনুল আনবারীর ব্যাখ্যা আনেন: তুমি আমার অন্তরে যে বিভ্রান্তি ফেলেছ, যা আমার আসমান থেকে নেমে আসার কারণ হয়েছে, তার জন্য। কথাটা ৭:১৩ আয়াতের হুকুম মনে করিয়ে দেয়, নেমে যা এখান থেকে। আর কুরতুবী বলেন, ইবলিসের কুফরি অজ্ঞতার কুফরি নয়, জেদ আর অহংকারের কুফরি। এখানে তিনি কথাটা সোজাসুজি বলেন। তবে ২:৩৪ আয়াতে এ প্রশ্নে তিনি দুটি মত তুলে ধরেছিলেন, আর ৩৮:৭৪ আয়াতের প্রবন্ধে দুটোই আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "As He Fell, So Should They",
+          "bn": "নিজে যেমন পড়েছে, অন্যরাও পড়ুক"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi ties the two halves together. He had listed several senses for the verb in the first half, and three of them return when he explains the second. Iblis will sit on the path by barring people from it and making falsehood look attractive, until they perish as he perished, or stray as he strayed, or are left disappointed as he was, according to the three meanings already given for aghwaytani. Whichever sense a reader takes for what befell Iblis, it is also what he wants for others.",
+            "bn": "আয়াতের দুই অংশকে কুরতুবী এক সুতোয় বাঁধেন। প্রথম অংশের ক্রিয়াটির কয়েকটি অর্থ তিনি আগেই দিয়েছেন। দ্বিতীয় অংশ বোঝাতে গিয়ে তার তিনটি আবার ফিরে আসে। ইবলিস পথে বসবে মানুষকে সেখান থেকে ফিরিয়ে রাখতে আর বাতিলকে সুন্দর করে দেখাতে, যতক্ষণ না তারা ধ্বংস হয় যেমন সে ধ্বংস হয়েছে, বা পথ হারায় যেমন সে পথ হারিয়েছে, বা নিরাশ হয় যেমন সে নিরাশ হয়েছে। আগওয়াইতানীর যে তিন অর্থ আগে গেছে, এ তারই হিসাব। ইবলিসের কী হয়েছিল, তার যে অর্থই পাঠক নিন, অন্যদের জন্যও সে ঠিক তা-ই চায়।"
+          },
+          {
+            "en": "At-Tabari words the aim in much the same shape. The meaning of the speech, he says, is: I will bar the children of Adam from worshipping and obeying You, mislead them as You misled me, and lead them astray as You led me astray. Ibn Kathir adds what the straying is for: so that they do not worship You or affirm Your oneness. Two things follow for a reader. The target is worship itself. And the plan is a copy, drawn up by one who has lost something and sets out to see others lose it too.",
+            "bn": "তাবারীও লক্ষ্যটা প্রায় একই ছাঁচে বলেন। তাঁর মতে কথাটার অর্থ: আমি আদমসন্তানদের তোমার ইবাদত আর আনুগত্য থেকে ফিরিয়ে রাখব, তুমি আমাকে যেমন বিভ্রান্ত করেছ তাদের তেমনি বিভ্রান্ত করব, আমাকে যেমন বিপথে নিয়েছ তাদের তেমনি বিপথে নেব। এই বিপথে নেওয়া কেন, ইবন কাসীর তা জুড়ে দেন: যাতে তারা তোমার ইবাদত না করে, তোমার একত্ব না মানে। পাঠকের জন্য এখানে দুটি কথা। নিশানা খোদ ইবাদত। আর পুরো ফন্দিটা একটা নকল: নিজে যা হারিয়েছে, অন্যদেরও তা হারাতে দেখতে চায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sitting, With No Word for On",
+          "bn": "বসা আছে, 'উপরে' শব্দটি নেই"
+        },
+        "p": [
+          {
+            "en": "La-aq'udanna: I will surely sit. At-Tabari and al-Baghawi gloss it with a plain synonym, la-ajlisanna, I will surely sit down. As-Sa'di draws out what the sitting amounts to: I will cling to the path, and strive to the utmost of my effort to bar people from it and keep them from walking it. Al-Muyassar hears the same effort, I will strive hard. So the picture is not of someone who happens to be passing. He has chosen a place, settled there, and means to stay.",
+            "bn": "লাআক'উদান্না: আমি অবশ্যই বসব। তাবারী আর বাগাভী এর জায়গায় সহজ একটা প্রতিশব্দ দেন, লাআজলিসান্না, আমি অবশ্যই বসে পড়ব। এই বসার মানে কী দাঁড়ায়, সা'দী তা খুলে বলেন: আমি পথটা আঁকড়ে থাকব, আর মানুষকে তা থেকে ফিরিয়ে রাখতে, সে পথে চলতে না দিতে, আমার চেষ্টার শেষ সীমা পর্যন্ত যাব। মুয়াসসারও একই চেষ্টার কথা শোনে, আমি প্রাণপণ খাটব। তাহলে ছবিটা এমন কারও নয়, যে পথ দিয়ে যাচ্ছিল বলে দেখা হয়ে গেল। সে জায়গা বেছে নিয়েছে, সেখানে গেড়ে বসেছে, আর সেখানেই থাকার ইচ্ছা তার।"
+          },
+          {
+            "en": "The Arabic says sit Your path, with no preposition, and at-Tabari records two explanations. Some grammarians of Basra held that on is simply understood, as in he headed Makkah, meaning to Makkah, or as in 7:150, a-'ajiltum amra rabbikum, have you outrun the command of your Lord, where they understood a dropped 'an. Some of Kufa held that a road is by its sense a place word, so it can do without a preposition as words for time can: I will come to you tomorrow; I sat for you the face of the road.",
+            "bn": "আরবিতে কথাটা দাঁড়ায় 'তোমার পথ বসব', মাঝখানে কোনো অব্যয় নেই। তাবারী এর দুটি ব্যাখ্যা জানান। বসরার কিছু ব্যাকরণবিদের মতে 'উপরে' কথাটা উহ্য। যেমন আরবরা বলে 'মক্কা রওনা হলো', মানে মক্কার দিকে। ৭:১৫০ আয়াতের আ'আজিলতুম আমরা রাব্বিকুম, 'তোমরা কি তোমাদের রবের হুকুমের আগে তাড়াহুড়া করলে', এই বাক্যেও তাঁরা উহ্য একটা 'আন' ধরেন। কুফার কিছু ব্যাকরণবিদের মতে পথ শব্দটাই অর্থের দিক থেকে জায়গা বোঝায়। তাই সময়ের শব্দের মতো এরও অব্যয় লাগে না। যেমন বলা হয়, আমি কাল তোমার কাছে আসব; আমি তোমার জন্য পথের মুখ বসেছিলাম।"
+          },
+          {
+            "en": "At-Tabari prefers the second. Sitting, he says, calls for a place to sit in, so Arabs say I sat on Your path and I sat in Your path just as they say I sat in your place. They hardly ever do this with the names of towns: hardly anyone would say I sat Makkah or I stood Baghdad. Al-Qurtubi also supplies on or in, and quotes Sibawayh's example, Zayd was struck, the back and the belly. The dispute is about wording. On either account, the road itself is where he sits.",
+            "bn": "তাবারী দ্বিতীয়টিকে বেশি সঠিক মনে করেন। তাঁর কথা, বসতে গেলে বসার একটা জায়গা লাগে। তাই 'তোমার জায়গায় বসলাম' যেমন বলা হয়, তেমনি বলা হয় 'তোমার পথের উপর বসলাম', 'তোমার পথে বসলাম'। শহরের নামের বেলায় আরবরা এমন প্রায় করেই না। 'মক্কা বসলাম' বা 'বাগদাদ দাঁড়ালাম' কেউ বলে না বললেই চলে। কুরতুবীও 'উপরে' বা 'মধ্যে' উহ্য ধরেন, আর সীবাওয়াইহের উদাহরণ আনেন: যায়দকে মারা হলো, পিঠ আর পেট। মতভেদটা শব্দের গঠন নিয়ে। যেদিকেই যান, সে বসে আছে খোদ পথটার উপরেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Road He Meant",
+          "bn": "কোন পথের কথা বলেছিল সে"
+        },
+        "p": [
+          {
+            "en": "The commentators name the road in different words. Mujahid says the truth, and in one report the way of truth. At-Tabari says Your upright road, which is Allah's true religion, Islam and its laws; al-Baghawi likewise says Islam. Al-Qurtubi describes it by its end: the road that leads to Paradise. Ibn Kathir puts two descriptions together, the road of truth and the way of safety. Al-Fatihah asks for guidance to a path of this same name, and the article on 1:6 compares the names given to it there.",
+            "bn": "পথটার পরিচয় তাফসীরকারেরা দেন নানা শব্দে। মুজাহিদ বলেন হক, আর একটি বর্ণনায় হকের পথ। তাবারী বলেন, তোমার সোজা পথ, অর্থাৎ আল্লাহর সত্য দ্বীন, ইসলাম ও তার বিধান। বাগাভীও বলেন ইসলাম। কুরতুবী পথটা চেনান তার শেষ দিয়ে: যে পথ জান্নাতে পৌঁছে দেয়। ইবন কাসীর দুটি পরিচয় পাশাপাশি রাখেন, হকের পথ আর নাজাতের রাস্তা। সূরা ফাতিহায় আমরা এই নামের পথেরই হেদায়েত চাই। সেখানে পথটির কী কী নাম এসেছে, ১:৬ আয়াতের প্রবন্ধে তা মিলিয়ে দেখা হয়েছে।"
+          },
+          {
+            "en": "One answer is narrower. Through Muhammad ibn Suqa, both at-Tabari and Ibn Kathir report from 'Awn ibn 'Abdullah that it means the road to Makkah. At-Tabari does not throw the saying out; he sets a limit to it. The road to Makkah belongs to Allah's straight path, but it is not the whole of that path. The enemy of Allah announced that he would sit on the straight path, and he singled out no part of it from another.",
+            "bn": "একটি জবাব তুলনায় সংকীর্ণ। মুহাম্মাদ ইবন সূকার সূত্রে তাবারী আর ইবন কাসীর দুজনেই আউন ইবন আবদুল্লাহ থেকে আনেন, এর অর্থ মক্কার পথ। তাবারী কথাটা ফেলে দেন না, তবে তার সীমা টেনে দেন। মক্কার পথ আল্লাহর সরল পথেরই অংশ, কিন্তু সেটাই পুরো পথ নয়। আল্লাহর শত্রু ঘোষণা দিয়েছে সে সরল পথে বসবে, আর তার কোনো একটা অংশকে সে আলাদা করে বেছে নেয়নি।"
+          },
+          {
+            "en": "His reason reaches beyond grammar: the wicked one, he says, spares no effort in barring Allah's servants from everything that would bring them near to Allah. Ibn Kathir reports at-Tabari's verdict, that the straight path is wider than all of that, and brings a narration in its support. By that measure a pilgrim on the way to Makkah is on this road, and so is anyone on the way to a prayer, a lesson, a debt repaid or a quarrel ended for Allah's sake.",
+            "bn": "তাঁর যুক্তি ব্যাকরণ ছাড়িয়ে যায়। তিনি বলেন, যা কিছু আল্লাহর বান্দাদের তাঁর কাছে নিয়ে যায়, তার সব থেকেই তাদের ফিরিয়ে রাখতে এই দুষ্ট শত্রু চেষ্টার কোনো কমতি রাখে না। ইবন কাসীর তাবারীর রায়টি জানান, সরল পথ এ সবকিছুর চেয়ে ব্যাপক, আর তার সমর্থনে একটি বর্ণনা আনেন। এ মাপে মক্কার পথের হাজি এই পথেই আছেন। আবার যে নামাজে যাচ্ছে, দ্বীন শিখতে যাচ্ছে, ঋণ শোধ করতে যাচ্ছে বা আল্লাহর জন্য ঝগড়া মেটাতে যাচ্ছে, সেও এই পথেই আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Roads, One Tempter",
+          "bn": "তিন পথ, এক প্ররোচক"
+        },
+        "p": [
+          {
+            "en": "At-Tabari holds that this narration is closer to the verse's apparent sense than 'Awn's answer, and Ibn Kathir cites it from Imam Ahmad. It does not mention 7:16; the commentators set it beside the verse, and both speak of sitting on a road. It is given here whole, in the published English of Sunan an-Nasa'i (3134), where an-Nasa'i records no grading; the article on 64:14 has only its gist. For the third road the English says cost you your life and your wealth; the Arabic is jahd an-nafs wa-l-mal, the exertion of self and wealth. No present-day ruling is drawn from it here.",
+            "bn": "তাবারীর মতে আউনের জবাবের চেয়ে এ বর্ণনাটি আয়াতের প্রকাশ্য অর্থের বেশি কাছাকাছি। ইবন কাসীর এটি আনেন ইমাম আহমাদ থেকে। বর্ণনায় ৭:১৬ আয়াতের উল্লেখ নেই। তাফসীরকারেরাই দুটোকে পাশাপাশি এনেছেন, আর দুটোতেই আছে পথে বসার কথা। এখানে সুনান নাসাঈর (৩১৩৪) পাঠটি পুরোটাই দেওয়া হলো। নাসাঈ সেখানে কোনো মান উল্লেখ করেননি। ৬৪:১৪ আয়াতের প্রবন্ধে আছে শুধু এর সারকথা। তৃতীয় পথের কথায় আরবিতে আছে জাহদুন নাফসি ওয়াল মাল, অর্থাৎ নিজের সত্তা আর সম্পদের পরিশ্রম। আজকের কোনো পরিস্থিতির বিধান এখানে এ থেকে টানা হচ্ছে না।"
+          },
+          {
+            "en": "It was narrated that Sabrah bin Abi Fakih said: \"I heard the Messenger of Allah (ﷺ) say: 'the Shaitan sits in the paths of the son of Adam. He sits waiting for him, in the path to Islam, and he says: Will you accept Islam, and leave your religion, and the religion of your forefathers? But he disobeys him and accepts Islam. Then he sits waiting for him, on the path to emigration, and he says: Will you emigrate and leave behind your land and sky? The one who emigrates is like a horse tethered to a peg.",
+            "bn": "সাবরা ইবন আবী ফাকিহ (রাঃ) বলেন, আমি রাসূলুল্লাহ ﷺ-কে বলতে শুনেছি: \"শয়তান আদমসন্তানের পথগুলোতে বসে। সে তার জন্য ইসলামের পথে বসে আর বলে, তুমি ইসলাম গ্রহণ করবে, আর নিজের ধর্ম, তোমার বাপ-দাদার ধর্ম ছেড়ে দেবে? কিন্তু সে তার কথা অমান্য করে ইসলাম গ্রহণ করে। তারপর সে তার জন্য হিজরতের পথে বসে আর বলে, তুমি হিজরত করবে, আর তোমার জমিন ও আসমান ছেড়ে যাবে? মুহাজির তো লম্বা দড়িতে বাঁধা একটা ঘোড়ার মতো।"
+          },
+          {
+            "en": "But he disobeys him and emigrates. Then he sits, waiting for him, on the path to Jihad, and he says: Will you fight in Jihad when it will cost you your life and your wealth? You will fight and be killed, and your wife will remarry, and your wealth will be divided. But he disobeys him and fights in Jihad.'",
+            "bn": "কিন্তু সে তার কথা অমান্য করে হিজরত করে। তারপর সে তার জন্য জিহাদের পথে বসে আর বলে, তুমি জিহাদ করবে? এতে তো তোমার জান আর মাল খরচ হবে। তুমি লড়বে, মারা পড়বে, তোমার স্ত্রীর অন্যত্র বিয়ে হয়ে যাবে, তোমার সম্পদ ভাগ হয়ে যাবে। কিন্তু সে তার কথা অমান্য করে জিহাদ করে।\""
+          },
+          {
+            "en": "The Messenger of Allah (ﷺ) said: 'Whoever does that, then he had a right from Allah, the Mighty and Sublime, that He will admit him to paradise. Whoever is killed, he has a right from Allah, the Mighty and Sublime, that He will admit him to Paradise. If he is drowned, he has a right from Allah that He will admit him to paradise, or whoever is thrown by his mount and his neck is broken, he had a right from Allah that he will admit him to Paradise.'\" At-Tabari's version stops before this promise.",
+            "bn": "রাসূলুল্লাহ ﷺ বলেছেন: \"যে তা করে, আল্লাহ আযযা ওয়া জাল্লার উপর তার হক হয়ে যায় যে তিনি তাকে জান্নাতে প্রবেশ করাবেন। যে নিহত হয়, আল্লাহ আযযা ওয়া জাল্লার উপর তার হক হয়ে যায় যে তিনি তাকে জান্নাতে প্রবেশ করাবেন। সে ডুবে গেলেও আল্লাহর উপর তার হক যে তিনি তাকে জান্নাতে প্রবেশ করাবেন। আর তার বাহন তাকে ফেলে দিয়ে ঘাড় ভেঙে দিলেও আল্লাহর উপর তার হক যে তিনি তাকে জান্নাতে প্রবেশ করাবেন।\" তাবারীর বর্ণনা এই ওয়াদার আগেই থেমে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Your Path, in His Own Mouth",
+          "bn": "তার নিজের মুখে 'তোমার পথ'"
+        },
+        "p": [
+          {
+            "en": "There is something plain in the wording that the commentaries read here do not remark on. The speaker calls the road sirataka, Your path, and he calls it al-mustaqim, the straight. He does not say it leads nowhere, and he does not offer a better one. He names whose road it is and what kind of road it is, in the same breath as vowing to bar people from it. Knowing the right road and walking it are two different things, and his sentence shows how far apart they can be.",
+            "bn": "আয়াতের শব্দে একটা সোজা ব্যাপার আছে, এখানে পড়া তাফসীরগুলো যা নিয়ে আলাদা কিছু বলেনি। বক্তা পথটাকে বলছে সিরাতাকা, তোমার পথ। আবার বলছে আল-মুস্তাকীম, সরল। সে বলছে না যে এ পথ কোথাও পৌঁছায় না। এর চেয়ে ভালো কোনো পথের কথাও তুলছে না। পথটা কার আর কেমন, দুটোই সে নিজের মুখে বলছে, আর একই নিঃশ্বাসে মানুষকে তা থেকে ফিরিয়ে রাখার পণ করছে। ঠিক পথ চেনা আর সে পথে চলা দুটি আলাদা জিনিস। দুটোর মাঝে কতটা দূরত্ব থাকতে পারে, তার বাক্যটা তা দেখিয়ে দেয়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an asks its own question about the exchange. How did Iblis dare to speak this way, in a Presence whose awe would not let even angels and prophets draw breath? Its answer, given from the scholars and abridged from Bayan al-Qur'an, is that this was itself a manifestation of Allah's wrath. Because Iblis had been rejected, a veil fell across his sight. He became blind to the majesty before him, and irreverence settled over him. Read this way, the boldness of the speech is no sign of strength. It belongs to what he had lost.",
+            "bn": "এই কথোপকথন নিয়ে মাআরিফুল কুরআনের নিজস্ব একটা প্রশ্ন আছে। যে দরবারের ভয়ে ফেরেশতা আর নবীরাও নিঃশ্বাস ফেলতে পারেন না, সেখানে ইবলিস এভাবে কথা বলার সাহস পেল কী করে? জবাবটা তারা আনে আলেমদের কথা থেকে, বয়ানুল কুরআন সংক্ষেপ করে: এটাও ছিল আল্লাহর গজবেরই এক প্রকাশ। প্রত্যাখ্যাত হওয়ায় তার দৃষ্টির উপর পর্দা পড়ে গিয়েছিল। সামনের মহিমা সে আর দেখতে পাচ্ছিল না, বেয়াদবি তাকে ছেয়ে ফেলেছিল। এভাবে পড়লে কথার এই দুঃসাহস শক্তির চিহ্ন নয়। সে যা হারিয়েছে, এ তারই অংশ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Walking On Past Him",
+          "bn": "তাকে পেরিয়ে হেঁটে যাওয়া"
+        },
+        "p": [
+          {
+            "en": "In the narration the answer is the same at every stage: he disobeys him, and goes on. No argument is recorded, only the refusal and the next step. The questions all speak of a price: a family's religion, a homeland, a life and what it owns. None of them, as worded, says the road is wrong. That is worth remembering when a good intention meets a sudden list of costs. In 15:42 Allah says that Iblis has no authority over His servants, except those who follow him, so the question can be heard and left behind.",
+            "bn": "বর্ণনায় প্রতিটি ধাপে জবাব একটাই: সে তার কথা অমান্য করে, আর এগিয়ে যায়। কোনো তর্কের কথা নেই, আছে শুধু না বলা আর পরের কদম। প্রশ্নগুলোর সবই দামের কথা বলে: বাপ-দাদার ধর্ম, নিজের দেশ, জান আর মাল। পথটা ভুল, এমন কথা প্রশ্নগুলোর ভাষায় কোথাও নেই। ভালো নিয়ত করতেই যখন লোকসানের লম্বা ফর্দ সামনে এসে দাঁড়ায়, তখন কথাটা মনে রাখার মতো। ১৫:৪২ আয়াতে আল্লাহ বলেন, তাঁর বান্দাদের উপর ইবলিসের কোনো কর্তৃত্ব নেই, তবে যারা তার পিছু নেয় তারা ছাড়া। তাই প্রশ্নটা কানে এলেও তাকে পেছনে ফেলে যাওয়া যায়।"
+          },
+          {
+            "en": "Try it on a single deed this week. Choose a good act you have been putting off, and write down the first question that rises against it. If the question is only about cost, do the act anyway, even in a small form. And keep the verse in its place. The enemy it names is Iblis, and what it records is his vow. It gives nobody leave to say of a person he disagrees with, or of any community, that here is the one who sits on the road.",
+            "bn": "এ সপ্তাহে একটা কাজে এটা করে দেখুন। যে ভালো কাজটা অনেকদিন ধরে পিছিয়ে দিচ্ছেন, সেটা বেছে নিন। তার বিরুদ্ধে মনে প্রথম যে প্রশ্নটা ওঠে, লিখে ফেলুন। প্রশ্নটা যদি শুধু লোকসানের হয়, তবু কাজটা করুন, ছোট করে হলেও। আর আয়াতটাকে তার জায়গায় রাখুন। এতে যে শত্রুর কথা আছে সে ইবলিস, আর যা আছে তা তার পণ। যার সঙ্গে মত মেলে না এমন কোনো মানুষ বা কোনো সম্প্রদায়কে 'এই তো সেই, যে পথে বসে থাকে' বলার অনুমতি এ আয়াত কাউকে দেয় না।"
+          }
+        ]
+      }
+    ]
+  },
   "7:17": {
     "sections": [
       {
