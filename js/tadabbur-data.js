@@ -59093,6 +59093,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When you are wronged, keep your answer within the measure of the wrong and within the law, and let the fear of Allah stop you where anger would not.",
     "lessonBn": "আপনার উপর অন্যায় হলে জবাবটা রাখুন অন্যায়ের মাপে আর আইনের ভেতরে। রাগ যেখানে থামতে চায় না, সেখানে আল্লাহর ভয় যেন আপনাকে থামায়।"
+  },
+  "2:197": {
+    "reflectionEn": "Hajj has its known months, and whoever takes it on finds three things shut out of it: obscene talk and intimacy, disobedience, and quarrelling. It is not hard to see why quarrelling is on the list. Crowds, heat, tiredness and lost luggage can break anyone's temper, even on a journey made for Allah. Then the verse turns from what to leave to what to do: whatever good you do, Allah knows it, including the good that nobody else sees. After that it speaks of something as plain as food. Pack for the road, so that you are not a burden on others. And then it raises the same word higher: the best provision is taqwa. What have I packed for the journey that none of us can postpone?",
+    "reflectionBn": "হজের মাসগুলো সবার জানা। যে হজে নামে, তার জন্য তিনটি জিনিসের দরজা বন্ধ: অশ্লীল কথা ও কাজ, নাফরমানি, আর ঝগড়া। ঝগড়ার নাম এখানে কেন, তা বুঝতে কষ্ট হয় না। ভিড়, গরম, ক্লান্তি, হারানো ব্যাগ, এসবে আল্লাহর জন্য করা সফরেও মানুষের মেজাজ ভেঙে পড়ে। তারপর কী ছাড়তে হবে সেখান থেকে আয়াত আসে কী করতে হবে সেই কথায়: তোমরা যে ভালো কাজই করো, আল্লাহ তা জানেন। যে ভালো কাজ আর কেউ দেখে না, সেটাও। এরপর আসে খাবারের মতো সাদামাটা কথা। পথের জন্য গুছিয়ে নাও, যাতে অন্যের বোঝা না হও। তারপর একই শব্দকে আয়াত তুলে নেয় আরও উঁচুতে: সবচেয়ে ভালো পাথেয় তাকওয়া। যে সফর কেউ পিছিয়ে দিতে পারে না, তার জন্য আমি কী গুছিয়েছি?",
+    "pointsEn": [
+      "When I am tired, crowded or kept waiting, what gives way first in me: my tongue, my obedience or my temper?",
+      "Whom have I argued with until they were angry, and what would it cost me to let the point go?",
+      "What good did I do this week that nobody but Allah knows about?",
+      "Where do I call it trust in Allah when I have simply left my share of the work to others?",
+      "If taqwa is the best provision, what did I add to that bag today?"
+    ],
+    "pointsBn": [
+      "ক্লান্তিতে, ভিড়ে বা অপেক্ষায় পড়লে আমার মধ্যে আগে কোনটা ভাঙে: জিহ্বার সংযম, আল্লাহর আনুগত্য, নাকি মেজাজ?",
+      "কার সঙ্গে তর্ক করতে করতে তাকে রাগিয়ে দিয়েছি? কথাটা ছেড়ে দিলে আমার কী এমন ক্ষতি হতো?",
+      "এ সপ্তাহে এমন কী ভালো কাজ করেছি, যা আল্লাহ ছাড়া কেউ জানে না?",
+      "নিজের ভাগের কাজ অন্যের ঘাড়ে ফেলে রেখে কোথায় আমি তার নাম দিই আল্লাহর উপর ভরসা?",
+      "তাকওয়াই যদি সেরা পাথেয় হয়, আজ সেই থলেতে আমি কী রাখলাম?"
+    ],
+    "lessonEn": "Keep your worship clear of filthy talk, sin and quarrels, carry your own weight on the road, and pack taqwa first, for it is the provision that lasts.",
+    "lessonBn": "ইবাদতকে অশ্লীলতা, গুনাহ আর ঝগড়া থেকে মুক্ত রাখুন, পথে নিজের বোঝা নিজে বহন করুন, আর সবার আগে তাকওয়া গুছিয়ে নিন, কারণ শেষ পর্যন্ত এই পাথেয়ই টেকে।"
   }
 };
 

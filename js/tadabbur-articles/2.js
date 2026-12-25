@@ -16403,6 +16403,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:197": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Season Nobody Had to Explain",
+          "bn": "যে মৌসুম চিনিয়ে দিতে হয়নি"
+        },
+        "p": [
+          {
+            "en": "Al-hajju ashhurun ma'lumat: the Hajj is months well known. The sentence leaves a word out, and at-Tabari, al-Baghawi and the Muyassar supply it: the time of Hajj is months well known. Al-Qurtubi reads it beside the verse before. In 2:196 Hajj and 'umrah were named together; here their difference is made clear. The whole year is open for 'umrah, while Hajj comes once in the year and only in its own months.",
+            "bn": "আল-হাজ্জু আশহুরুম মা'লূমাত: হজ হলো জানা কয়েকটি মাস। বাক্যটিতে একটা শব্দ উহ্য আছে। তাবারী, বাগাভী ও মুয়াসসার সেটা বসিয়ে দেন: হজের সময় হলো জানা কয়েকটি মাস। কুরতুবী কথাটা পড়েন আগের আয়াতের পাশে রেখে। ২:১৯৬ আয়াতে হজ ও উমরার নাম এসেছিল একসঙ্গে। এবার দুইয়ের তফাতটা খুলে দেওয়া হলো: উমরার জন্য সারা বছর খোলা, আর হজ আসে বছরে একবার, শুধু তার নিজের মাসগুলোতে।"
+          },
+          {
+            "en": "Yet the verse never says which months. Al-Qurtubi answers in a line: Allah did not name them in His Book because they were already known to its hearers. As-Sa'di sets this beside the fast, whose month had to be specified, and the five prayers, whose times Allah made clear. Hajj needed no such naming, he says, because it belonged to the religion of Ibrahim (AS) and had stayed alive and familiar among his descendants. So the word ma'lumat carries a long memory: these listeners had inherited the season they were told to keep.",
+            "bn": "তবে মাসগুলোর নাম আয়াতে নেই। কুরতুবীর জবাব এক লাইনে: শ্রোতারা আগে থেকেই জানত বলে আল্লাহ তাঁর কিতাবে সেগুলোর নাম নেননি। সা'দী পাশে রাখেন রোযাকে, যার মাস নির্দিষ্ট করে দিতে হয়েছিল, আর পাঁচ ওয়াক্ত নামাযকে, যার সময় আল্লাহ জানিয়ে দিয়েছেন। তাঁর মতে হজের বেলায় সে দরকার পড়েনি। কারণ হজ ছিল ইবরাহীম (আঃ)-এর দ্বীনের অংশ, তাঁর বংশধরদের মধ্যে যা বরাবর চালু আর চেনা থেকে গেছে। মা'লূমাত শব্দটির পেছনে তাই লম্বা এক স্মৃতি। শ্রোতাদের যে মৌসুম মানতে বলা হলো, তা তারা পেয়েছিল উত্তরাধিকার হিসেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Months and a Part",
+          "bn": "দুই মাস, আর একটির অংশ"
+        },
+        "p": [
+          {
+            "en": "Which months, then? The first answer is Shawwal, Dhu al-Qa'dah and ten days of Dhu al-Hijjah. At-Tabari reports it from Ibn 'Abbas (RA), as-Suddi and others, and as-Sa'di calls it the view of most scholars. The second is Shawwal, Dhu al-Qa'dah and the whole of Dhu al-Hijjah, which al-Baghawi gives from 'Urwah ibn az-Zubayr and al-Qurtubi from az-Zuhri. Some names stand on both sides: Ibn 'Umar (RA) in Ibn Kathir's reports, Ibn Mas'ud (RA) and Malik in al-Qurtubi's. 'Urwah's reason comes with his view: after 'Arafah the pilgrim still has stoning, sacrifice, shaving, tawaf and nights at Mina.",
+            "bn": "তাহলে মাস কোনগুলো? এক মত: শাওয়াল, যিলকদ আর যিলহজের ১০ দিন। তাবারী এটি আনেন ইবন আব্বাস (রাঃ), সুদ্দী ও আরও অনেকের কাছ থেকে, আর সা'দী বলেন এটিই বেশির ভাগ আলেমের মত। অন্য মত: শাওয়াল, যিলকদ আর পুরো যিলহজ। বাগাভী এটি আনেন উরওয়া ইবন যুবাইর থেকে, কুরতুবী আনেন যুহরী থেকে। কয়েকটি নাম আছে দুই দিকেই: ইবন কাসীরের বর্ণনায় ইবন উমর (রাঃ), আর কুরতুবীর বর্ণনায় ইবন মাসউদ (রাঃ) ও মালিক। উরওয়ার মতের সঙ্গে কারণও আছে: আরাফাতের পরেও হাজির বাকি থাকে পাথর মারা, কুরবানি, মাথা মুড়ানো, তাওয়াফ আর মিনায় রাত কাটানো।"
+          },
+          {
+            "en": "At-Tabari prefers the first. The verse tells of the time set for Hajj, he argues, and no work of Hajj remains once the days of Mina have passed, so the whole third month cannot be meant. Why the plural, then, for two months and a part? Because Arabs speak of time this way: I visited him this year, I came to him today, though the visit never filled the year or the day. He points to 2:203, where \"in two days\" means a day and a half. Al-Baghawi clears up a smaller puzzle: those who say nine count days, those who say ten count nights, and both are sound.",
+            "bn": "তাবারী প্রথম মতটি বেছে নেন। তাঁর যুক্তি, আয়াত জানাচ্ছে হজের নির্ধারিত সময়ের কথা, আর মিনার দিনগুলো পার হলে হজের কোনো কাজ আর থাকে না। কাজেই পুরো তৃতীয় মাস উদ্দেশ্য হতে পারে না। তাহলে দুই মাস আর কিছু দিনকে বহুবচনে 'মাসগুলো' বলা কেন? কারণ সময়ের কথা আরবরা এভাবেই বলে: এ বছর তার কাছে গিয়েছিলাম, আজ তার কাছে এসেছিলাম, অথচ সাক্ষাতে পুরো বছর বা পুরো দিন লাগেনি। তিনি ২:২০৩ আয়াতও দেখান, যেখানে 'দুই দিনে' মানে আসলে দেড় দিন। ছোট একটা ধাঁধার জবাব দেন বাগাভী: যাঁরা ৯ বলেন তাঁরা দিন গোনেন, যাঁরা ১০ বলেন তাঁরা রাত গোনেন, আর দুই কথাই ঠিক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Binding Yourself by Beginning",
+          "bn": "শুরু করলেই নিজের উপর ফরজ"
+        },
+        "p": [
+          {
+            "en": "Fa-man farada fihinna l-hajj: whoever makes Hajj binding on himself in them. At-Tabari reports agreement that fard here means making a thing obligatory, then a difference over what does it. Some said the talbiyah, the call of labbayk; so Ibn 'Umar (RA) explained it. Others said ihram itself: Ibn 'Abbas (RA), al-Hasan and Qatadah. At-Tabari's own stress falls on resolve, to do all that Allah requires of the pilgrim and to leave all that He told him to leave. Al-Qurtubi gathers the act into three things: the intention within, ihram as the visible deed, and the talbiyah spoken aloud.",
+            "bn": "ফামান ফারাদা ফীহিন্নাল হাজ্জ: যে এ মাসগুলোতে নিজের উপর হজ ফরজ করে নিল। তাবারী জানান, এখানে ফরজ করা মানে যে নিজের উপর আবশ্যক করা, এতে সবাই একমত। মতভেদ হলো কোন কাজে তা হয়। কেউ বলেন তালবিয়ায়, অর্থাৎ লাব্বাইক ধ্বনিতে। ইবন উমর (রাঃ)-এর ব্যাখ্যা এটাই। কেউ বলেন খোদ ইহরামে: ইবন আব্বাস (রাঃ), হাসান ও কাতাদা। তাবারী নিজে জোর দেন সংকল্পে: আল্লাহ হাজির কাছে যা চান তার সবটুকু করা, আর যা ছাড়তে বলেছেন তার সবটুকু ছাড়া। কুরতুবী কাজটিকে সাজান তিনটি জিনিসে: ভেতরে নিয়ত, বাইরে ইহরাম, আর মুখে উচ্চারিত তালবিয়া।"
+          },
+          {
+            "en": "At root, al-Qurtubi says, fard is the cutting of a notch, and the duty holds like the groove in an arrow shaft. As-Sa'di adds that beginning Hajj makes it binding even when it was voluntary. The words \"in them\" open another question: does ihram for Hajj count if it is made before these months? Ash-Shafi'i and al-Awza'i said no, a view al-Baghawi also gives from Ibn 'Abbas and Jabir (RA). Abu Hanifah, ath-Thawri and Malik, in his best-known view, said yes, and as-Sa'di thinks the same words could support them, since a limit implies the act might fall outside it. The ruling belongs to the books of fiqh.",
+            "bn": "কুরতুবী বলেন, ফরজ শব্দের মূলে আছে খাঁজ কাটা। তীরের গায়ে খাঁজ যেমন বসে থাকে, দায়িত্বও তেমনি গেঁথে যায়। সা'দী যোগ করেন, হজ শুরু করলেই তা আবশ্যক হয়ে যায়, নফল হলেও। 'এ মাসগুলোতে' কথাটি আরেকটি প্রশ্ন তোলে: মাসগুলোর আগে হজের ইহরাম বাঁধলে তা কি হজ হবে? শাফিঈ ও আওযাঈ বলেন, হবে না। বাগাভী এ মত ইবন আব্বাস ও জাবির (রাঃ) থেকেও আনেন। আবু হানীফা, সাওরী, আর প্রসিদ্ধ মতে মালিক বলেন, হবে। সা'দীর মতে একই কথা এঁদের পক্ষেও দলিল হতে পারে, কারণ সময় বেঁধে দেওয়া মানে কাজটা তার বাইরেও ঘটতে পারে। ফয়সালা ফিকহের কিতাবের কাজ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Shut Out, Not Merely Forbidden",
+          "bn": "হজের ভেতরে এদের জায়গা নেই"
+        },
+        "p": [
+          {
+            "en": "Fa-la rafatha wa-la fusuqa wa-la jidala fi l-hajj. The verse does not say \"do not\"; it says \"there is none\": no obscenity, no disobedience, no quarrelling in Hajj. Al-Baghawi relays that the form is a denial and the meaning a prohibition. Ibn al-'Arabi, in al-Qurtubi, puts it another way: what is denied is their place in the law, not their happening, since people plainly do these things. Ma'arif al-Qur'an hears a hint in the wording, that such acts have no place in Hajj and cannot even be imagined there.",
+            "bn": "ফালা রাফাসা ওয়ালা ফুসূকা ওয়ালা জিদালা ফিল হাজ্জ। এখানে 'কোরো না' বলা হয়নি, বলা হয়েছে 'নেই': হজে অশ্লীলতা নেই, নাফরমানি নেই, ঝগড়া নেই। বাগাভী জানান, বাক্যের রূপ না-বাচক, অর্থ নিষেধ। কুরতুবীর বর্ণনায় ইবনুল আরাবী কথাটা বলেন অন্যভাবে: এখানে নাকচ হয়েছে শরীয়তে এদের স্থান, বাস্তবে এদের ঘটা নয়, কারণ মানুষ তো এসব করেই। মাআরিফুল কুরআন শব্দ বাছাইয়ে একটা ইশারা পায়: হজে এসবের জায়গা নেই, সেখানে এদের কথা ভাবাও যায় না।"
+          },
+          {
+            "en": "Rafath comes first. Many early voices, among them Ibn 'Abbas (RA), Mujahid, Qatadah and al-Hasan, read it as marital intimacy, its sense in 2:187. Others took it as speech: Tawus as hinting at intimacy in front of women, 'Ata' as a man telling his wife what he will do once ihram ends. Ibn 'Abbas is reported on this side too. At-Tabari takes the word whole. It began, he says, as coarseness in speech and was then used to allude to intimacy, and since nothing proves a narrower sense, the ban covers them all.",
+            "bn": "প্রথমে রাফাস। ইবন আব্বাস (রাঃ), মুজাহিদ, কাতাদা ও হাসানসহ পূর্বসূরিদের অনেকে একে পড়েছেন স্বামী-স্ত্রীর মিলন অর্থে, ২:১৮৭ আয়াতে শব্দটির যে অর্থ। অন্যরা পড়েছেন কথা হিসেবে। তাউসের মতে নারীদের সামনে মিলনের ইঙ্গিত দেওয়া। আতার মতে ইহরাম খুললে কী করবে, স্ত্রীকে তা বলা। ইবন আব্বাস (রাঃ) থেকে এ দিকেও বর্ণনা আছে। তাবারী শব্দটিকে নেন পুরোটা। তাঁর কথায়, শব্দটির শুরু অশ্লীল কথা বোঝাতে, পরে তা দিয়ে মিলনের দিকেও ইশারা করা হয়। অর্থ সরু করার কোনো দলিল নেই, তাই নিষেধ সব অর্থকেই ধরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Sin Heavier in Ihram",
+          "bn": "ইহরামে যে গুনাহ আরও ভারী"
+        },
+        "p": [
+          {
+            "en": "Fusuq divides them more sharply. Ibn 'Abbas (RA), and with him 'Ata', al-Hasan, Sa'id ibn Jubayr and many more, said it means every sin. Ibn 'Umar (RA) said it is what ihram forbids: hunting, clipping nails, cutting hair. Others went narrower: insults, said Ibrahim an-Nakha'i and Mujahid; hurtful nicknames, said ad-Dahhak, from 49:11; slaughter for idols, said Ibn Zayd, from 6:145. At-Tabari sides with Ibn 'Umar. Sin is forbidden to everyone in every state, so to forbid it to the pilgrim alone would say nothing new. What is meant, he says, is what was open to him before ihram and is closed to him now.",
+            "bn": "ফুসূক নিয়ে মতভেদ আরও স্পষ্ট। ইবন আব্বাস (রাঃ), আর তাঁর সঙ্গে আতা, হাসান, সাঈদ ইবন জুবাইর ও আরও অনেকে বলেন, এর মানে সব গুনাহ। ইবন উমর (রাঃ) বলেন, ইহরামে যা নিষেধ: শিকার করা, নখ কাটা, চুল কাটা। কেউ আরও সরু করে দেখেন। ইবরাহীম নাখঈ ও মুজাহিদের মতে গালি, দাহহাকের মতে মন্দ নামে ডাকা (৪৯:১১ থেকে), ইবন যায়দের মতে মূর্তির নামে যবেহ (৬:১৪৫ থেকে)। তাবারী ইবন উমরের পক্ষে। গুনাহ সবার জন্য সব অবস্থায় হারাম, কাজেই শুধু হাজিকে তা মানা করলে নতুন কিছু বলা হয় না। তাঁর মতে এখানে সেসবই বোঝানো হয়েছে, যা ইহরামের আগে তার জন্য খোলা ছিল, এখন বন্ধ।"
+          },
+          {
+            "en": "Ibn Kathir says those who meant every sin have it right, and draws support from the Qur'an. Wrongdoing is forbidden all year, yet 9:36 forbids it again in the sacred months, because there it is graver, and 22:25 warns against it in the Haram. Al-Qurtubi prefers the same view, since it takes in all the others. As-Sa'di says it simply: these things are barred in every place and time, but the bar is heavier in Hajj. Ma'arif al-Qur'an finds Ibn 'Umar's sense more fitting here, yet gives the wider sense its due: with labbayk on the tongue, how could anyone stoop to what Allah has forbidden?",
+            "bn": "ইবন কাসীরের মতে যাঁরা সব গুনাহের কথা বলেছেন, তাঁরাই ঠিক, আর দলিল তিনি নেন কুরআন থেকেই। জুলুম সারা বছর হারাম, তবু ৯:৩৬ আয়াত সম্মানিত মাসগুলোতে তা আবার মানা করে, কারণ সেখানে তা আরও গুরুতর। আর ২২:২৫ আয়াত হারামের ভেতরে জুলুম নিয়ে সতর্ক করে। কুরতুবীও এ মতটি বেছে নেন, কারণ বাকি সব মত এর ভেতরেই পড়ে। সা'দী সোজা কথায় বলেন: এসব সব জায়গায়, সব সময় মানা, তবে হজে মানাটা আরও কড়া। মাআরিফুল কুরআনের কাছে ইবন উমরের অর্থটি এখানে বেশি মানানসই। তবু ব্যাপক অর্থটিকেও সে জায়গা দেয়: মুখে লাব্বাইক নিয়ে আল্লাহর নিষেধ করা কাজে কেউ নামে কী করে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Until Your Companion Is Angry",
+          "bn": "সঙ্গীকে রাগিয়ে তোলা পর্যন্ত"
+        },
+        "p": [
+          {
+            "en": "Jidal comes from jadl, twisting, al-Qurtubi notes, as in a plaited halter. Ibn Mas'ud and Ibn 'Abbas (RA) define it by what it does to someone else: arguing with your companion until you make him angry. Ibn 'Umar (RA), in Ibn Kathir, counts insults, wrangling and disputes. Al-Qurtubi records its limit too: going over knowledge together is not forbidden. As-Sa'di gives the reason for the ban. Quarrels stir up evil and bring enmity, while Hajj is meant for lowliness and a broken heart before Allah.",
+            "bn": "কুরতুবী জানান, জিদাল এসেছে জাদল থেকে, যার মানে পাকানো, যেমন পাকানো লাগাম। ইবন মাসউদ ও ইবন আব্বাস (রাঃ) শব্দটি বোঝান অন্যের উপর তার ফল দিয়ে: সঙ্গীর সঙ্গে তর্ক করতে করতে তাকে রাগিয়ে তোলা। ইবন কাসীরের বর্ণনায় ইবন উমর (রাঃ) গোনেন গালি, বাদানুবাদ আর ঝগড়া। এ মতের একটা সীমাও আছে, কুরতুবী তা সঙ্গেই লেখেন: ইলমের আলোচনা এ নিষেধে পড়ে না। নিষেধের কারণ বলেন সা'দী। ঝগড়া মন্দকে জাগিয়ে তোলে, শত্রুতা ডেকে আনে, অথচ হজের উদ্দেশ্য আল্লাহর সামনে নত ও ভাঙা মন নিয়ে দাঁড়ানো।"
+          },
+          {
+            "en": "A second reading looks back. Before Islam people argued over the Hajj itself. Some stood at 'Arafah and others at Muzdalifah, each party sure that its place was Ibrahim's (AS); some said the Hajj is today and others tomorrow. Malik and Ibn Zayd, and Mujahid, who is reported on both sides, take the verse to close that dispute: the time and the places of Hajj are now plain, so nothing is left to argue. At-Tabari and al-Qurtubi prefer this. These reports describe an old quarrel; they license nothing against any living person or community.",
+            "bn": "আরেকটি ব্যাখ্যা তাকায় পেছনে। ইসলামের আগে মানুষ তর্ক করত খোদ হজ নিয়ে। কেউ দাঁড়াত আরাফাতে, কেউ মুযদালিফায়, আর প্রত্যেক দল নিশ্চিত ছিল, তাদের জায়গাটাই ইবরাহীম (আঃ)-এর। কেউ বলত হজ আজ, কেউ বলত কাল। মালিক, ইবন যায়দ, আর মুজাহিদ (যাঁর নাম দুই মতেই আছে) মনে করেন, আয়াত সেই বিবাদের দরজা বন্ধ করছে: হজের সময় ও জায়গা এখন পরিষ্কার, তর্কের কিছু বাকি নেই। তাবারী ও কুরতুবী এ মতটি বেছে নেন। এসব বর্ণনা পুরোনো এক ঝগড়ার কথা বলে। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু বলার অনুমতি এতে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "After the Refusals, the Good",
+          "bn": "নিষেধের পরেই নেকির ডাক"
+        },
+        "p": [
+          {
+            "en": "Wa-ma taf'alu min khayrin ya'lamhu llah: whatever good you do, Allah knows it. Ibn Kathir marks the turn. After forbidding what is ugly in word and deed, Allah urges what is beautiful, tells them He knows it, and will repay it in full on the Day of Resurrection. As-Sa'di says that nearness to Allah is not complete by leaving sins until His commands are done as well, and that min makes the word general: prayer, fasting, charity, tawaf, kindness in speech and act. Al-Qurtubi relays a view that pairs them off: good speech in place of obscenity, piety and good character in place of disobedience and quarrelling.",
+            "bn": "ওয়ামা তাফআলূ মিন খাইরিন ইয়া'লামহুল্লাহ: তোমরা যে ভালো কাজই করো, আল্লাহ তা জানেন। মোড়টা ধরিয়ে দেন ইবন কাসীর। কথায় ও কাজে যা মন্দ, তা মানা করার পর আল্লাহ সুন্দর কাজে উৎসাহ দিলেন, আর জানালেন, তিনি তা জানেন এবং কিয়ামতের দিন পুরোপুরি প্রতিদান দেবেন। সা'দী বলেন, শুধু গুনাহ ছেড়ে আল্লাহর নৈকট্য পূর্ণ হয় না, তাঁর আদেশও মানতে হয়। তাঁর মতে মিন শব্দটি কথাটাকে ব্যাপক করে দেয়: নামায, রোযা, সদকা, তাওয়াফ, কথায় ও কাজে ভালো ব্যবহার। কুরতুবী আরেকটি মত আনেন, যা জোড়া মিলিয়ে দেয়: অশ্লীলতার বদলে সুন্দর কথা, নাফরমানি আর ঝগড়ার বদলে নেকি ও ভালো চরিত্র।"
+          },
+          {
+            "en": "On this verse al-Baghawi, al-Qurtubi and Ibn Kathir all bring a saying of the Prophet ﷺ from Abu Hurayrah (RA), which al-Bukhari records (1521). Its gist: whoever makes Hajj for Allah and keeps clear of rafath and fusuq returns as he was on the day he was born. The article on 22:28 gives the wording. Two of this verse's three words are in it; jidal is not. As-Sa'di ties the verse to the accepted Hajj, whose reward is nothing less than Paradise. Al-Hasan, in al-Qurtubi, knew such a Hajj by its return: the pilgrim comes home wanting less of this world and longing for the next.",
+            "bn": "এ আয়াতের আলোচনায় বাগাভী, কুরতুবী ও ইবন কাসীর তিনজনই আবু হুরাইরা (রাঃ)-এর সূত্রে নবী ﷺ-এর একটি হাদীস আনেন, যা বুখারীতে আছে (১৫২১)। তার সারকথা: আল্লাহর জন্য হজ করে যে রাফাস ও ফুসূক থেকে দূরে থাকে, সে ফেরে জন্মের দিনের মতো হয়ে। হাদীসের ভাষ্য আছে ২২:২৮ আয়াতের আলোচনায়। আয়াতের তিনটি শব্দের দুটি তাতে এসেছে, জিদাল আসেনি। সা'দী আয়াতটিকে জোড়েন মাবরূর হজের সঙ্গে, যার পুরস্কার জান্নাত ছাড়া কিছু নয়। কুরতুবীর বর্ণনায় হাসান সেই হজ চেনান ফেরার পরের অবস্থা দিয়ে: দুনিয়ার প্রতি টান কমে, আখিরাতের প্রতি টান বাড়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Food in the Saddlebag First",
+          "bn": "থলেতে আগে খাবার নিন"
+        },
+        "p": [
+          {
+            "en": "Then the verse turns to luggage: wa-tazawwadu, take provisions. Al-Bukhari records (1523) from Ibn 'Abbas (RA): \"The people of Yemen used to make the Hajj without bringing provisions, and they would say: We are the ones who rely on Allah. Then, when they came to Makkah, they begged from people. So Allah the Exalted revealed: And take provisions, for the best provision is taqwa.\" (our translation) Al-Bukhari adds that Ibn 'Uyaynah passed it on, through 'Amr, from 'Ikrimah without Ibn 'Abbas. It tells of some pilgrims of the past and says nothing against the people of Yemen, then or now.",
+            "bn": "এবার আয়াত আসে সফরের সামানে: ওয়াতাযাওয়াদূ, পাথেয় নাও। বুখারী (১৫২৩) ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন: \"ইয়ামানের লোকেরা হজ করত, কিন্তু পাথেয় আনত না। তারা বলত: আমরা আল্লাহর উপর ভরসাকারী। তারপর মক্কায় পৌঁছে তারা মানুষের কাছে চাইত। তখন আল্লাহ তাআলা নাযিল করলেন: তোমরা পাথেয় নাও, নিশ্চয়ই সবচেয়ে ভালো পাথেয় তাকওয়া।\" (আমাদের অনুবাদ) বুখারী আরও জানান, ইবন উয়াইনা এটি আমরের সূত্রে ইকরিমা থেকে এনেছেন, ইবন আব্বাসের নাম ছাড়া। বর্ণনাটি অতীতের কিছু হাজির কথা। ইয়ামানের মানুষের বিরুদ্ধে, তখনকার বা এখনকার, এতে কিছু নেই।"
+          },
+          {
+            "en": "Is it really food? Ibn 'Atiyyah read the command as good deeds stored for the Hereafter. Al-Qurtubi disagrees: it means what a traveller actually eats, and most commentators say so. He recalls a man who told Ahmad ibn Hanbal that he would set out for Makkah on trust, without provisions. Then go without the caravan, said Ahmad. No, only with them, said the man. Then, said Ahmad, it is other people's bags you have trusted. As-Sa'di names the gain, freedom from needing what others own. Ma'arif al-Qur'an calls such packing the very essence of trust: use the means Allah gives, then rely on Him.",
+            "bn": "এ কি সত্যিই খাবার? ইবন আতিয়্যার মতে এটি আখিরাতের জন্য নেক আমল জমা করার আদেশ। কুরতুবী একমত নন। তাঁর কথায়, মুসাফির সত্যি সত্যি যা খায়, এখানে তা-ই উদ্দেশ্য, আর বেশির ভাগ মুফাসসিরের মতও এটাই। তিনি এক ব্যক্তির কথা আনেন, যে আহমাদ ইবন হাম্বলকে বলেছিল, পাথেয় ছাড়া শুধু তাওয়াক্কুলে মক্কায় যেতে চায়। আহমাদ বললেন, তাহলে কাফেলা ছাড়া যাও। সে বলল, না, ওদের সঙ্গেই যাব। আহমাদ বললেন, তাহলে তোমার ভরসা মানুষের থলের উপর। সা'দী বলেন লাভের কথা: অন্যের সম্পদের দিকে তাকাতে হয় না। মাআরিফুল কুরআনের চোখে এই গোছানোই তাওয়াক্কুলের আসল রূপ: আল্লাহর দেওয়া উপায় কাজে লাগান, তারপর তাঁর উপর ভরসা করুন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Packed for the Last Journey",
+          "bn": "কবরেও যে পাথেয় সঙ্গে যায়"
+        },
+        "p": [
+          {
+            "en": "Fa-inna khayra z-zadi t-taqwa: the best provision is taqwa. Ibn Kathir sees the step 7:26 takes, from clothing to the garment of taqwa; here it goes from food for this world's road to food for the next. Al-Qurtubi gives more than a single sense: add guarding against the forbidden to what you pack; or, the best provision is whatever saves a traveller from ruin or begging. He quotes a poet for whom nothing goes with a person into the grave but taqwa and good deeds. Whoever leaves this provision behind, as-Sa'di says, is stranded and open to every evil.",
+            "bn": "ফাইন্না খাইরায যাদিত তাকওয়া: নিশ্চয়ই সবচেয়ে ভালো পাথেয় তাকওয়া। ৭:২৬ আয়াত পোশাক থেকে যায় তাকওয়ার পোশাকে। ইবন কাসীর এখানে সেই ধাপই দেখেন: দুনিয়ার পথের খাবার থেকে আখিরাতের পথের খাবারে। কুরতুবী একাধিক অর্থ দেন। যা গোছান, তার সঙ্গে নিষিদ্ধ কাজ থেকে বাঁচাটাও যোগ করুন। অথবা যা মুসাফিরকে ধ্বংস বা হাত পাতা থেকে বাঁচায়, সেটাই সেরা পাথেয়। তিনি এক কবির কথা আনেন: কবরে মানুষের সঙ্গে যায় শুধু তাকওয়া আর নেক আমল। সা'দী বলেন, এ পাথেয় যে ছেড়ে দেয়, সে পথে আটকা পড়ে, সব অনিষ্টের সামনে খোলা।"
+          },
+          {
+            "en": "The last words call on the thoughtful: wa-ttaquni ya uli l-albab, fear Me, you who have understanding. A thing's lubb, al-Qurtubi explains, is its pure core, and so the mind is called lubb; the command is for everyone, but these are the ones who take it up. As-Sa'di says taqwa is the greatest thing a sound mind commands. None of this has to wait for a ticket to Makkah. An ordinary week will do: keep the tongue clean, let an argument go, do some good that Allah alone sees, and pay your own way.",
+            "bn": "শেষ কথাগুলো ডাকে চিন্তাশীলদের: ওয়াত্তাকূনি ইয়া উলিল আলবাব, আমাকে ভয় করো, হে বুদ্ধিমানেরা। কুরতুবী বোঝান, কোনো জিনিসের লুব্ব মানে তার খাঁটি সার, তাই বুদ্ধিকেও লুব্ব বলে। আদেশ সবার জন্য, তবে তা তুলে নেয় এরাই। সা'দী বলেন, সুস্থ বুদ্ধি যা কিছুর আদেশ দেয়, তার মধ্যে সবচেয়ে বড় তাকওয়া। এর কিছুই মক্কার টিকিটের অপেক্ষায় থাকে না। সাধারণ একটা সপ্তাহই যথেষ্ট: জিহ্বা পরিষ্কার রাখা, একটা তর্ক ছেড়ে দেওয়া, এমন কিছু ভালো কাজ করা যা শুধু আল্লাহ দেখেন, আর নিজের খরচ নিজে চালানো।"
+          }
+        ]
+      }
+    ]
+  },
   "2:198": {
     "sections": [
       {
