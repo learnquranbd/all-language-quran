@@ -65807,6 +65807,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Say what you have to say clearly and courteously, then step back: give people room to think and answer, and stay near enough to hear them.",
     "lessonBn": "যা বলার, স্পষ্ট করে আর আদবের সঙ্গে বলুন, তারপর একটু সরে দাঁড়ান। মানুষকে ভাবার আর জবাব দেওয়ার সুযোগ দিন, আর তাদের কথা শোনার মতো কাছে থাকুন।"
+  },
+  "25:65": {
+    "reflectionEn": "They have just spent the night in prayer, and you might expect them to rise from it feeling safe. Instead they ask to be spared: our Lord, turn the punishment of Hell away from us, for it clings. The word they use is kin to the Arabic for a creditor, the one who keeps coming to the door and will not go. Their fear does not make them give up, and they do not count their prayers as payment. They ask now, while asking is open. Their request can be heard as two: keep me from what leads there, and forgive what I have already done. Both are about today. What am I walking towards this morning that I should be begging to be kept from?",
+    "reflectionBn": "রাতটা নামাজে কাটিয়ে তাদের তো নিশ্চিন্ত হয়ে ওঠার কথা। অথচ তারা রেহাই চাইছে: হে আমাদের রব, জাহান্নামের শাস্তি আমাদের থেকে ফিরিয়ে দিন, সে শাস্তি যে আঁকড়ে ধরে থাকে। যে শব্দটি তারা বলে, আরবিতে তারই আত্মীয় 'পাওনাদার', যে বারবার দরজায় আসে, যেতে চায় না। এই ভয় তাদের হতাশ করে না। আবার নিজেদের নামাজকেও তারা দেনা শোধের টাকা ভাবে না। চাওয়ার সুযোগ থাকতে থাকতেই তারা চেয়ে নেয়। তাদের চাওয়াটাকে দুই ভাগে শোনা যায়: যা ওদিকে নিয়ে যায় তা থেকে আমাকে বাঁচান, আর যা করে ফেলেছি তা মাফ করে দিন। দুটোই আজকের কথা। আজ সকালে আমি কোন দিকে হাঁটছি, যেখান থেকে বাঁচার জন্য আমার কাকুতি করা উচিত?",
+    "pointsEn": [
+      "After a good deed, do I feel I have done enough, or does it leave me asking Allah for more?",
+      "Which habit of mine do I most need to be guarded from, and have I ever asked Allah for that by name?",
+      "What have I done this week that I should ask forgiveness for before I ask for anything else?",
+      "What can I not bear to be away from, and where is that attachment taking me?",
+      "When I hear of Hell, does my mind go first to other people or to myself?"
+    ],
+    "pointsBn": [
+      "ভালো কোনো কাজ করার পর আমার কি মনে হয় যথেষ্ট হয়েছে, নাকি আল্লাহর কাছে আরও চাইতে ইচ্ছা করে?",
+      "আমার কোন অভ্যাসটা থেকে বাঁচা সবচেয়ে জরুরি? সেটার নাম ধরে আল্লাহর কাছে কখনো কি চেয়েছি?",
+      "অন্য কিছু চাওয়ার আগে এ সপ্তাহের কোন কাজটার জন্য আমার মাফ চাওয়া দরকার?",
+      "কোন জিনিস ছেড়ে আমি থাকতে পারি না? সেই টান আমাকে কোথায় নিয়ে যাচ্ছে?",
+      "জাহান্নামের কথা শুনলে আমার মন আগে কার দিকে যায়, অন্যদের দিকে, নাকি নিজের দিকে?"
+    ],
+    "lessonEn": "Let your worship leave you humble enough to keep asking: beg Allah to guard you from whatever leads to Hell, and to forgive what you have already done.",
+    "lessonBn": "ইবাদত করে নিশ্চিন্ত হয়ে যাবেন না, চাইতে থাকুন: যা জাহান্নামের দিকে নিয়ে যায় তা থেকে আল্লাহ যেন বাঁচান, আর যা করে ফেলেছেন তা যেন মাফ করে দেন।"
   }
 };
 

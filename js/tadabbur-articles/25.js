@@ -5243,6 +5243,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "25:65": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Standing, the Asking",
+          "bn": "দাঁড়ানোর পরে চাওয়া"
+        },
+        "p": [
+          {
+            "en": "Wa-lladhina yaquluna rabbana-srif 'anna 'adhaba jahannam, inna 'adhabaha kana gharama: and those who say, our Lord, turn away from us the punishment of Hell; its punishment is a thing that clings. Arabic has 11 words here, and nine of them are the prayer itself. In the portrait that opens at 25:63, the servants of the Most Merciful have been seen walking gently, answering the ignorant with peace, and passing the night in worship. Now the reader hears what they say to their Lord.",
+            "bn": "ওয়াল্লাযীনা ইয়াকূলূনা রাব্বানাসরিফ আন্না আযাবা জাহান্নাম, ইন্না আযাবাহা কানা গারামা: আর যারা বলে, হে আমাদের রব, জাহান্নামের শাস্তি আমাদের থেকে ফিরিয়ে দিন; তার শাস্তি তো আঁকড়ে ধরে থাকে। আরবিতে শব্দ ১১টি, তার নয়টিই দোয়ার নিজের কথা। রহমানের বান্দাদের ছবি শুরু হয়েছে ২৫:৬৩ আয়াতে। এতক্ষণ দেখা গেছে তারা নম্রভাবে হাঁটে, অজ্ঞদের জবাবে শান্তির কথা বলে, রাত কাটায় ইবাদতে। এবার শোনা যায়, নিজেদের রবকে তারা কী বলে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, counting their traits, heads the verse 'The Fifth Characteristic' and treats it together with 25:66. It is the first of two prayers in the portrait. The other, in 25:74, asks for spouses and children who bring comfort to the eyes: something to be given. This one asks for something to be kept away. None of the commentaries read here attaches a hadith or an occasion of revelation to the verse, so what follows rests on its own words and on early sayings about them.",
+            "bn": "মাআরিফুল কুরআন তাদের গুণগুলো গুনে গুনে এ আয়াতের শিরোনাম দেয় 'পঞ্চম বৈশিষ্ট্য', আর আলোচনা করে ২৫:৬৬-এর সঙ্গে মিলিয়ে। এই ছবিতে দোয়া আছে দুটি, এটি প্রথম। অন্যটি ২৫:৭৪ আয়াতে, সেখানে চাওয়া হয় চোখজুড়ানো জীবনসঙ্গী ও সন্তান, অর্থাৎ কিছু পাওয়ার দোয়া। আর এখানে চাওয়া হচ্ছে একটা জিনিস যেন কাছে না আসে। এখানে যে তাফসীরগুলো পড়া হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস বা নাযিলের উপলক্ষ জুড়ে দেয় না। তাই পরের আলোচনা দাঁড়িয়ে আছে আয়াতের নিজের শব্দ আর সেগুলো নিয়ে প্রথম যুগের কিছু উক্তির উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Obedient, and Still Afraid",
+          "bn": "অনুগত, তবু ভয়ে ভয়ে"
+        },
+        "p": [
+          {
+            "en": "What stands out is who is asking. Al-Qurtubi writes that they are, ma'a ta'atihim, along with their obedience, anxious, fearful and trembling before the punishment of Allah. The Muyassar says the same in its own words: with all their exertion in worship they fear Allah, and so they call on Him to save them. At-Tabari describes the plea itself: they ask Allah to turn His punishment away from them, hadharan minhu wa wajalan, out of wariness of it and dread. In the first two, fear is set beside obedience and does not replace it.",
+            "bn": "সবার আগে চোখে পড়ে, চাইছে কারা। কুরতুবী লেখেন, তারা 'মাআ তাআতিহিম', অর্থাৎ আনুগত্য থাকা সত্ত্বেও আল্লাহর শাস্তির ভয়ে উদ্বিগ্ন, ভীত, কম্পিত। মুয়াসসার নিজের ভাষায় একই কথা বলে: ইবাদতে এত পরিশ্রমের পরও তারা আল্লাহকে ভয় করে, তাই তাঁকে ডাকে যেন তিনি বাঁচিয়ে দেন। তাবারী বর্ণনা দেন খোদ আর্জিটার: তারা আল্লাহর কাছে চায় তাঁর শাস্তি যেন তাদের থেকে ফিরে যায়, 'হাযারান মিনহু ওয়া ওয়াজালান', সতর্ক হয়ে, ভয়ে কেঁপে। প্রথম দুজনের কথায় ভয় বসে আনুগত্যের পাশে, তার জায়গা দখল করে না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an says that despite their constant prayers day and night these people do not sit content. They remain fearful and keep the Day of Judgment in mind, and to that end they keep alive both righteous deeds and supplication. That last remark separates healthy fear from the kind that crushes. On this account their fear has two results, more good work and more asking. The night of 25:64 is not handed over like a payment that closes the matter; those who prayed it are still asking.",
+            "bn": "মাআরিফুল কুরআন বলে, দিনরাত এত নামাজের পরও এরা নিশ্চিন্ত হয়ে বসে থাকে না। ভয়টা থেকে যায়, বিচারের দিনের কথাও মনে থাকে। সেই তাগিদেই তারা নেক আমল আর দোয়া দুটোই জারি রাখে। যে ভয় মানুষকে সুস্থ রাখে আর যে ভয় ভেঙে দেয়, দুইয়ের তফাত ধরিয়ে দেয় এই শেষ কথাটা। এ বর্ণনায় তাদের ভয়ের ফল দুটি: আরও আমল, আরও চাওয়া। ২৫:৬৪-এর রাতটা তারা এমন দাম হিসেবে জমা দেয় না যে লেনদেন চুকে গেল। রাতের সেই নামাজ যারা পড়েছে, তারা তখনো চাইছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said in Both Postures",
+          "bn": "দুই ভঙ্গিতেই এক কথা"
+        },
+        "p": [
+          {
+            "en": "When do they say it? Al-Qurtubi relates one line from Ibn 'Abbas (RA), without giving its chain: yaquluna dhalika fi sujudihim wa qiyamihim, they say that in their prostration and their standing. The two words are those of 25:64, sujjadan wa qiyama. Heard with this saying, the two verses become a single scene, one giving the body and the other the voice. The plea is then no separate act that waits until the prayer is over. It belongs to the prayer.",
+            "bn": "কথাটা তারা বলে কখন? কুরতুবী ইবন আব্বাস (রাঃ) থেকে এক লাইনের একটি উক্তি আনেন, সনদ উল্লেখ করেন না: 'ইয়াকূলূনা যালিকা ফী সুজূদিহিম ওয়া কিয়ামিহিম', তারা এ কথা বলে তাদের সিজদায় আর তাদের কিয়ামে। শব্দ দুটি ২৫:৬৪-এরই, সুজ্জাদান ওয়া কিয়ামা। উক্তিটি মাথায় রেখে পড়লে দুই আয়াত মিলে একটিই দৃশ্য হয়ে যায়। একটি আয়াত দেখায় শরীর, অন্যটি শোনায় কণ্ঠ। আর্জিটা তখন নামাজ শেষ হওয়ার অপেক্ষায় থাকা আলাদা কোনো কাজ নয়, নামাজেরই অংশ।"
+          },
+          {
+            "en": "The other commentaries read here name no moment. They say only that these people call on Allah, so the detail stands as Ibn 'Abbas's saying, and al-Qurtubi draws no ruling from it. How much of the night the prayer takes, and for whom it is offered, is the subject of the reflection on 25:64. What this line adds is smaller and useful: those long postures had words in them, and the words were a request. Someone who prays and finds nothing in the heart to ask for has here a request that the Qur'an reports from people it praises.",
+            "bn": "এখানে পড়া অন্য তাফসীরগুলো কোনো সময়ের কথা বলে না। শুধু বলে, এরা আল্লাহকে ডাকে। তাই কথাটা ইবন আব্বাস (রাঃ)-এর উক্তি হিসেবেই থাকল, আর কুরতুবীও এ থেকে কোনো বিধান বের করেন না। রাতের কতটুকু নামাজে যায়, কার জন্য যায়, সে আলোচনা আছে ২৫:৬৪-এর প্রবন্ধে। এই এক লাইন যোগ করে ছোট কিন্তু কাজের একটা কথা: সেই দীর্ঘ সিজদা আর কিয়ামে শব্দ ছিল, আর শব্দগুলো ছিল চাওয়ার। নামাজে দাঁড়িয়ে যে চাওয়ার মতো কিছু মনে খুঁজে পায় না, তার জন্য এখানে একটা চাওয়া আছে, যা কুরআন শুনিয়েছে তার প্রশংসিত মানুষদের মুখ থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Guarded Ahead, Forgiven Behind",
+          "bn": "সামনে হিফাজত, পেছনে মাফ"
+        },
+        "p": [
+          {
+            "en": "What exactly is being asked in isrif, turn away? As-Sa'di answers in one sentence: push it away from us, bi-l-'isma min asbabihi, by guarding us from its causes, and by forgiving what has already come from us that calls for the punishment. The single verb holds two requests. One looks ahead, to deeds not yet done, and asks for protection from them. The other looks back, to deeds that cannot be undone, and asks that they be forgiven. A whole life fits between the two.",
+            "bn": "'ইসরিফ', ফিরিয়ে দিন, এ কথায় আসলে কী চাওয়া হচ্ছে? সা'দী উত্তর দেন এক বাক্যে: আমাদের থেকে তা হটিয়ে দিন, 'বিল ইসমাতি মিন আসবাবিহি', শাস্তির কারণগুলো থেকে আমাদের বাঁচিয়ে, আর শাস্তি ডেকে আনার মতো যা আমরা করে ফেলেছি তা মাফ করে দিয়ে। একটি ক্রিয়ার ভেতরে দুটি আরজি। একটি তাকায় সামনে, যে কাজ এখনো করা হয়নি সেদিকে, আর তা থেকে হিফাজত চায়। অন্যটি তাকায় পেছনে, যে কাজ আর ফেরানো যাবে না সেদিকে, আর তার জন্য মাফ চায়। গোটা জীবনটাই এ দুইয়ের মাঝে ধরে যায়।"
+          },
+          {
+            "en": "Heard this way, the prayer is much closer to an ordinary morning than it first sounds. Hell may be far from a person's mind on the way to work; its causes are not. To ask to be guarded from them is to ask about the sentence I am about to say, the money I am about to accept, the grudge I am about to feed. To ask forgiveness is to admit that some of this has already happened. It is hard to say both halves honestly while keeping a firm grip on the sin.",
+            "bn": "এভাবে শুনলে দোয়াটা রোজকার সকালের অনেক কাছে চলে আসে। কাজে বেরোনোর পথে জাহান্নামের কথা হয়তো মনেই থাকে না, কিন্তু তার কারণগুলো আশপাশেই ঘোরে। সেগুলো থেকে হিফাজত চাওয়া মানে এমন সব জিনিস নিয়ে চাওয়া: যে কথাটা এখনই মুখ দিয়ে বেরোবে, যে টাকাটা এখনই হাতে নেব, যে রাগটা মনে মনে পুষতে যাচ্ছি। আর মাফ চাওয়া মানে মেনে নেওয়া, এর কিছু কিছু এরই মধ্যে ঘটে গেছে। গুনাহটাকে শক্ত মুঠোয় ধরে রেখে এই দুই আরজি সৎভাবে মুখে আনা কঠিন।"
+          },
+          {
+            "en": "The Qur'an uses the same verb for a cause as well as for a punishment. In 12:33 Yusuf (AS) asks his Lord to turn the women's plan away from him, and 12:34 says that his Lord did so. None of the commentaries read here makes that link; it is only there in the wording, and it sits well beside as-Sa'di's first half. The verb returns in 6:16, where the punishment of the tremendous Day feared in 6:15 is turned away as a mercy; the reflections on those two verses take it up.",
+            "bn": "একই ক্রিয়া কুরআনে শাস্তির বেলায়ও আসে, কারণের বেলায়ও আসে। ১২:৩৩ আয়াতে ইউসুফ (আঃ) রবের কাছে চান, নারীদের চক্রান্ত যেন তাঁর থেকে ফিরিয়ে দেওয়া হয়। ১২:৩৪ জানায়, তাঁর রব তা-ই করলেন। এখানে পড়া কোনো তাফসীর এই যোগসূত্র টানে না। মিলটা শুধু শব্দের, তবে সা'দীর ব্যাখ্যার প্রথম অংশের পাশে তা সুন্দর মানায়। ক্রিয়াটি আবার আসে ৬:১৬ আয়াতে। ৬:১৫-তে যে মহাদিনের ভয়ের কথা, সেদিনের শাস্তি ফিরিয়ে দেওয়াকে সেখানে বলা হয়েছে রহমত। ওই দুই আয়াতের প্রবন্ধে সে কথা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Gharam Means",
+          "bn": "গারাম শব্দের মানে"
+        },
+        "p": [
+          {
+            "en": "The plea carries its own reason: its punishment is gharam. The word stands nowhere else in the Qur'an, though its relatives do: maghram, a levy, in 52:40, and mughramun in 56:66, the cry of farmers whose crop is gone. At-Tabari explains it as pressing, lasting and clinging, never parting from the disbelievers who are punished with it, and ruinous to them. Al-Baghawi has the first part almost word for word. Al-Qurtubi and Ibn Kathir say lasting and clinging, Ibn Jurayj that it does not part from him, the Muyassar that it stays with its owner.",
+            "bn": "আর্জির ভেতরেই তার কারণ বলা আছে: এ শাস্তি গারাম। কুরআনে শব্দটি আর কোথাও নেই, তবে তার আত্মীয়রা আছে। ৫২:৪০ আয়াতে মাগরাম, মানে চাপিয়ে দেওয়া পাওনা। ৫৬:৬৬ আয়াতে মুগরামূন, ফসল হারানো কৃষকদের আর্তনাদ। তাবারীর ব্যাখ্যায় গারাম হলো নাছোড়, স্থায়ী, আঁকড়ে থাকা শাস্তি; যে কাফিররা এতে শাস্তি পায় তাদের সে ছাড়ে না, তাদের ধ্বংস করে দেয়। প্রথম অংশটুকু বাগাভী প্রায় হুবহু বলেন। কুরতুবী ও ইবন কাসীর বলেন স্থায়ী ও লেগে থাকা। ইবন জুরাইজ বলেন, তাকে ছেড়ে যায় না। মুয়াসসার বলে, শাস্তি তার প্রাপকের সঙ্গে লেগেই থাকে।"
+          },
+          {
+            "en": "Others heard a different shade. Al-Qurtubi quotes az-Zajjaj for the severest punishment, Ibn Zayd for evil, and Abu 'Ubayda for ruin. Al-Baghawi writes of an evil that clings and records ruin as a further opinion. Having set these beside his own gloss, al-Qurtubi adds a short remark, wa-l-ma'na wahid, the meaning is one: for him the answers describe a single thing from several sides. Al-Hasan's test of whether a suffering is gharam, by asking if it ever passes, is quoted in the reflection on 25:64.",
+            "bn": "অন্যরা শব্দটিতে শুনেছেন অন্য আভাস। কুরতুবী উদ্ধৃত করেন যাজ্জাজকে: সবচেয়ে কঠিন শাস্তি। ইবন যায়দকে: অকল্যাণ। আবু উবাইদাকে: ধ্বংস। বাগাভী লেখেন এমন অকল্যাণের কথা যা লেগে থাকে, আর ধ্বংস অর্থটিও আলাদা মত হিসেবে উল্লেখ করেন। নিজের ব্যাখ্যার পাশে এগুলো রেখে কুরতুবী ছোট্ট একটি কথা যোগ করেন, 'ওয়াল মা'না ওয়াহিদ', অর্থ একটাই। অর্থাৎ তাঁর চোখে উত্তরগুলো একই জিনিসের নানা দিক। কোনো কষ্ট গারাম কি না, তা চেনার যে মাপকাঠি হাসান দিয়েছেন, সেটি কখনো কেটে যায় কি না, তা উদ্ধৃত আছে ২৫:৬৪-এর প্রবন্ধে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Creditor Who Stays",
+          "bn": "যে পাওনাদার ফিরে যায় না"
+        },
+        "p": [
+          {
+            "en": "The same root names the gharim, the creditor. At-Tabari says he is called that because he seeks his due and presses his companion for it. Al-Baghawi adds that he stays at the man's side, and al-Qurtubi gives that staying as the whole reason for the name. As-Sa'di turns the picture into his gloss on this verse: the punishment clings to its people as a creditor clings to his debtor. He and the Muyassar use the image again at 25:77, for the word lizam, and the reflection there follows it up.",
+            "bn": "একই ধাতু থেকে এসেছে গারীম, পাওনাদার। তাবারী বলেন, নাম এমন হওয়ার কারণ, সে নিজের পাওনা চায় আর দেনাদারকে তাগাদা দিতে থাকে। বাগাভী যোগ করেন, সে লোকটার পাশ ছাড়ে না। কুরতুবীর কাছে নামটির কারণ এই লেগে থাকাটাই। সা'দী এ ছবি দিয়েই আয়াতের ব্যাখ্যা করেন: পাওনাদার যেমন দেনাদারের সঙ্গে লেগে থাকে, এ শাস্তিও তার প্রাপকদের সঙ্গে তেমনি লেগে থাকে। ২৫:৭৭ আয়াতে লিযাম শব্দের বেলায় তিনি ও মুয়াসসার আবার এ ছবি আনেন, সেখানকার প্রবন্ধে তার আলোচনা আছে।"
+          },
+          {
+            "en": "Al-Hasan carries the picture further. At-Tabari relates it with a chain, and al-Qurtubi repeats it: they know that every creditor parts from his debtor, except the creditor of Hell. The force lies in how familiar the first half is. Anyone who has owed money knows the caller at the door, and knows too that the caller at last goes home. Al-Hasan takes the most persistent visitor in ordinary life and says that even he leaves. The prayer in this verse is made before that other creditor has come.",
+            "bn": "হাসান ছবিটাকে আরও এগিয়ে নেন। তাবারী কথাটা সনদসহ বর্ণনা করেন, কুরতুবীও আনেন: তারা জানে, প্রত্যেক পাওনাদার একসময় তার দেনাদারকে ছেড়ে যায়, কেবল জাহান্নামের পাওনাদার ছাড়া। কথাটার জোর তার প্রথম অংশে, যা সবার চেনা। যার কখনো দেনা ছিল, সে দরজায় দাঁড়ানো লোকটাকে চেনে। এও জানে, লোকটা শেষমেশ বাড়ি ফেরে। রোজকার জীবনের সবচেয়ে নাছোড় মানুষটাকে সামনে এনে হাসান বলেন, সেও চলে যায়। আর এ আয়াতের দোয়াটা করা হচ্ছে সেই অন্য পাওনাদার আসার আগেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word Lovers Also Use",
+          "bn": "প্রেমেও যে শব্দ চলে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari records a gentler branch of the word. A man devoted to women is called mughram, and so-and-so is said to be mughram with someone when he cannot bear to be without that person. Al-Qurtubi has the same usage, attached to a thing and devoted to it, and cites Ibn al-A'rabi and Ibn 'Arafa that this is its meaning in the speech of the Arabs. At-Tabari and al-Qurtubi both quote the poet al-A'sha, in whose line the word is harsh again: if he punishes, it is gharam, and if he gives freely, he does not mind.",
+            "bn": "শব্দটির এক কোমল শাখার কথাও তাবারী জানান। নারীর প্রতি অনুরক্ত পুরুষকে বলা হয় মুগরাম। অমুক অমুকের প্রতি মুগরাম, এ কথা বলা হয় তখন, যখন তাকে ছাড়া সে থাকতে পারে না। কুরতুবীও একই ব্যবহার আনেন, কোনো কিছুর সঙ্গে লেগে থাকা, তার প্রতি অনুরক্ত হওয়া। তিনি ইবনুল আ'রাবী ও ইবন আরাফার বরাতে বলেন, আরবদের কথায় শব্দটির অর্থ এটাই। তাবারী ও কুরতুবী দুজনেই কবি আ'শার একটি চরণও আনেন, যেখানে শব্দটি আবার কঠিন: সে শাস্তি দিলে তা হয় গারাম, আর উজাড় করে দিলে তাতে তার কিছু যায় আসে না।"
+          },
+          {
+            "en": "The commentators bring these usages to explain a word, and draw no lesson from them. Still, a reader can take away a question. Creditor, lover and punishment share one feature here: each is something that will not let go. Everyone has some attachment that holds like that, and it quietly decides where the days and the money go. It is worth asking tonight which of mine leads towards the thing this prayer begs to be spared, and to ask for help in loosening it while it can still be loosened.",
+            "bn": "মুফাসসিররা এসব ব্যবহার আনেন শব্দটা বোঝাতে, এ থেকে কোনো শিক্ষা টানেন না। তবু পাঠক একটা প্রশ্ন সঙ্গে নিতে পারেন। পাওনাদার, প্রেমিক আর এই শাস্তি, তিনটির মিল এক জায়গায়: কেউই ছাড়তে চায় না। এমন কোনো না কোনো টান সবারই থাকে। দিনগুলো কোথায় যাবে, টাকা কোথায় যাবে, চুপচাপ সে-ই তা ঠিক করে দেয়। আজ রাতে ভেবে দেখা যায়, এ দোয়ায় যা থেকে রেহাই চাওয়া হচ্ছে, আমার কোন টানটা সেদিকেই নিয়ে যায়। আলগা করার সময় থাকতে সেটা আলগা করার সাহায্যও চাওয়া যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Price of the Favours",
+          "bn": "নিয়ামতের দাম চাওয়া হলে"
+        },
+        "p": [
+          {
+            "en": "Muhammad ibn Ka'b takes the root from the side of payment. In at-Tabari's report he says that Allah asked the disbelievers about His favours and they did not return them to Him, so He charged them, aghramahum, and entered them into the Fire. Al-Qurtubi and al-Baghawi have him speak of the price of those favours, which was asked for and not paid. Ibn Kathir's version mentions what they had enjoyed in this world. All four give this as Muhammad ibn Ka'b's own saying, not as a hadith, and it should be passed on in that way.",
+            "bn": "মুহাম্মাদ ইবন কা'ব ধাতুটিকে ধরেন দাম চুকানোর দিক থেকে। তাবারীর বর্ণনায় তিনি বলেন, আল্লাহ কাফিরদের তাঁর নিয়ামত সম্পর্কে জিজ্ঞেস করলেন, তারা তা তাঁকে ফিরিয়ে দিল না। তাই তিনি তাদের উপর তার দায় চাপালেন, 'আগরামাহুম', আর তাদের আগুনে ঢোকালেন। কুরতুবী ও বাগাভীর বর্ণনায় আছে নিয়ামতের দামের কথা, যা চাওয়া হয়েছিল কিন্তু শোধ করা হয়নি। ইবন কাসীরের বর্ণনায় আসে দুনিয়ায় তাদের ভোগের কথা। চারজনই এটি এনেছেন মুহাম্মাদ ইবন কা'বের নিজের উক্তি হিসেবে, হাদীস হিসেবে নয়। অন্যকে বলার সময়ও সেভাবেই বলা উচিত।"
+          },
+          {
+            "en": "The disbelievers are named in this saying, and in the glosses of at-Tabari and al-Baghawi. The verse describes what it describes. It licenses nothing against any living person or community, and it gives no reader the right to assign the Fire to anyone. The prayer itself is in the first person, 'anna, from us. People whom the Qur'an calls servants of the Most Merciful count themselves among those who need to be spared, and that is the only place this verse offers to whoever recites it.",
+            "bn": "এই উক্তিতে, আর তাবারী ও বাগাভীর ব্যাখ্যায়, কাফিরদের কথা এসেছে। আয়াত যা বর্ণনা করে, ততটুকুই বর্ণনা করে। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না, কাউকে জাহান্নামী ঠিক করে দেওয়ার অধিকারও কোনো পাঠককে দেয় না। দোয়ার শব্দটা হলো 'আন্না', আমাদের থেকে। কুরআন যাদের রহমানের বান্দা বলে ডাকে, তারাই নিজেদের গোনে রেহাইয়ের মুখাপেক্ষীদের দলে। যে এ আয়াত পড়ে, তার জন্যও আয়াতটি এই একটি জায়গাই রেখেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Place to Settle",
+          "bn": "থিতু হওয়ার জায়গা নয়"
+        },
+        "p": [
+          {
+            "en": "The next verse finishes the reason in four words: innaha sa'at mustaqarran wa muqama, it is evil as a place to settle and to stay. The Muyassar says it is the worst of settling and staying; Ibn Kathir, in the abridged English, says how evil it looks as a place to dwell and how evil it is as a place to rest. After a word for something that never leaves the person comes a place the person would never choose to remain.",
+            "bn": "পরের আয়াত চারটি শব্দে কারণটা শেষ করে: ইন্নাহা সাআত মুসতাকাররাঁও ওয়া মুকামা, থিতু হওয়ার ও থাকার জায়গা হিসেবে তা কতই না মন্দ। মুয়াসসার বলে, থিতু হওয়া আর থাকার জন্য এর চেয়ে মন্দ কিছু নেই। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি তাফসীরে আছে, বাসস্থান হিসেবে তা দেখতে কত মন্দ, আর বিশ্রামের জায়গা হিসেবেও কত মন্দ। আগের আয়াতে ছিল এমন কিছু যা মানুষকে ছাড়ে না। এবার এল এমন জায়গা, যেখানে কেউ স্বেচ্ছায় থাকতে চাইবে না।"
+          },
+          {
+            "en": "Yet the prayer that fears so much begins with rabbana, our Lord, and as-Sa'di finds forgiveness inside its request. 39:9, which Ibn Kathir sets beside the night of 25:64, holds both sides: wary of the Hereafter, hoping for the mercy of his Lord. So the verse can be prayed as it stands, tonight, with as-Sa'di's two halves in mind. Name one cause to be guarded from. Name one thing already done, and ask forgiveness for it. Then ask in the words of those who had prayed in the night and still asked.",
+            "bn": "তবু এত ভয়ের এই দোয়া শুরু হয় 'রাব্বানা', হে আমাদের রব, এই ডাক দিয়ে। আর সা'দী এর আরজির ভেতরেই মাফ চাওয়া খুঁজে পান। ২৫:৬৪-এর রাতের পাশে ইবন কাসীর যে ৩৯:৯ আয়াত আনেন, তাতে দুটি দিকই আছে: আখিরাতের ভয়, আবার রবের রহমতের আশা। কাজেই আয়াতটি যেমন আছে তেমনই আজ রাতে দোয়া হিসেবে পড়া যায়, সা'দীর দুই ভাগ মনে রেখে। একটি কারণের নাম নিন, যা থেকে হিফাজত চান। করে ফেলা একটি কাজের নাম নিন, তার জন্য মাফ চান। তারপর সেই মানুষদের ভাষায় চান, যারা রাতে নামাজ পড়েও চাওয়া থামায়নি।"
+          }
+        ]
+      }
+    ]
+  },
   "25:67": {
     "sections": [
       {
