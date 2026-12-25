@@ -9975,6 +9975,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "17:107": {
+    "sections": [
+      {
+        "h": {
+          "en": "Eighteen Words in Three Sixes",
+          "bn": "ছয় শব্দের তিন ধাপ"
+        },
+        "p": [
+          {
+            "en": "The verse has eighteen Arabic words, and they fall into three groups of six. Qul aminu bihi aw la tu'minu: say, believe in it or do not believe. Inna lladhina utu l-'ilma min qablihi: indeed, those who were given knowledge before it. Idha yutla 'alayhim yakhirruna li-l-adhqani sujjadan: when it is recited to them, they fall to their chins in prostration. The first six words are spoken to people who refuse. The other twelve are a picture of people who bow when they hear.",
+            "bn": "আয়াতটিতে আরবি শব্দ আঠারোটি, আর তা তিনটি ভাগে সাজানো, প্রতি ভাগে ছয় শব্দ। কুল আমিনূ বিহী আও লা তু'মিনূ: বলুন, তোমরা এতে ঈমান আনো বা না আনো। ইন্নাল্লাযীনা ঊতুল ইলমা মিন কাবলিহী: নিশ্চয়ই এর আগে যাদের জ্ঞান দেওয়া হয়েছে। ইযা ইউতলা আলাইহিম ইয়াখিররূনা লিল আযকানি সুজ্জাদা: তাদের সামনে তা তিলাওয়াত করা হলে তারা থুতনির উপর সাজদায় লুটিয়ে পড়ে। প্রথম ছয়টি শব্দ বলা হচ্ছে তাদের, যারা মানতে চায় না। বাকি বারোটি এমন মানুষের ছবি, যারা শুনে নত হয়।"
+          },
+          {
+            "en": "Who is being told this? At-Tabari ties the words to those who had said to the Prophet ﷺ, in 17:90, that they would not believe him until he made a spring burst from the ground for them; the reflection on 17:90 tells of that demand. For Ibn Kathir they are the disbelievers in the great Qur'an he brought them; for al-Muyassar, these deniers; for as-Sa'di, whoever denied it and turned away. At-Tabari also sets 17:88 inside the sentence: believe in this Qur'an, whose like mankind and jinn could not bring even if they gathered and backed one another.",
+            "bn": "কথাটা কাদের বলতে বলা হচ্ছে? তাবারী একে জুড়ে দেন তাদের সঙ্গে, যারা ১৭:৯০ আয়াতে নবী ﷺ-কে বলেছিল, মাটি ফুঁড়ে একটা ঝরনা বইয়ে না দিলে তারা তাঁর কথা মানবে না। সেই দাবির কথা ১৭:৯০ আয়াতের আলোচনায় আছে। ইবন কাসীরের মতে তারা সেই কাফিররা, যারা তাঁর আনা মহান কুরআন মানেনি। মুয়াসসার বলে, এই অস্বীকারকারীরা। সা'দী বলেন, যে একে মিথ্যা বলেছে আর মুখ ফিরিয়ে নিয়েছে, সে। তাবারী বাক্যটির ভেতরে ১৭:৮৮ আয়াতের কথাও এনে বসান: ঈমান আনো এই কুরআনে, মানুষ ও জিন এক হয়ে পরস্পরকে সাহায্য করলেও যার মতো কিছু আনতে পারবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Rebuke, Not an Option",
+          "bn": "অনুমতি নয়, তিরস্কার"
+        },
+        "p": [
+          {
+            "en": "Read alone, the opening could sound like two doors held open with equal courtesy. The commentators rule that out at once. Al-Qurtubi says these words come from Allah as a rebuke and a threat to them, not as the granting of a choice; his word for the rebuke is tabkit. Al-Baghawi says the same more briefly: this is spoken by way of warning and threat. The sentence is shaped as two ways, but its tone warns against one of them.",
+            "bn": "শুধু শুরুটুকু পড়লে মনে হতে পারে, দুটো দরজাই সমান সৌজন্যে খুলে রাখা হয়েছে। মুফাসসিররা এ ধারণা গোড়াতেই নাকচ করেন। কুরতুবী বলেন, আল্লাহর পক্ষ থেকে এ কথা এসেছে তাদের তিরস্কার আর হুমকি হিসেবে, বেছে নেওয়ার স্বাধীনতা হিসেবে নয়। তিরস্কারের জন্য তাঁর শব্দটি তাবকীত। বাগাভী একই কথা আরও কম শব্দে বলেন: এটি সতর্কবাণী ও হুমকির ভঙ্গিতে বলা। বাক্যের গড়নে দুটি পথ আছে ঠিকই, কিন্তু সুরটা তার একটি নিয়ে সাবধান করে।"
+          },
+          {
+            "en": "The same turn of speech stands in 18:29, whoever wills, let him believe, and whoever wills, let him disbelieve, and the reflection on that verse gathers the voices that hear a threat in it. The two verses go on differently, though. In 18:29 the next clause names the Fire. Here no punishment is named. What follows is a description of other people, face down on the ground. The refusers are answered by being shown listeners who already knew something, and who bowed.",
+            "bn": "একই ভঙ্গির কথা আছে ১৮:২৯ আয়াতে: যার ইচ্ছা ঈমান আনুক, যার ইচ্ছা কুফরি করুক। সেখানে যাঁরা হুমকির সুর শুনেছেন, তাঁদের কথা ওই আয়াতের আলোচনায় একসঙ্গে আছে। তবে দুই আয়াতের পরের অংশ এক নয়। ১৮:২৯ আয়াতে ঠিক পরেই আগুনের নাম আসে। এখানে কোনো শাস্তির নাম নেই। এখানে আসে অন্য কিছু মানুষের ছবি, যারা মাটিতে মুখ রেখে পড়ে আছে। যারা মানতে চায় না, তাদের জবাবে দেখানো হচ্ছে এমন শ্রোতা, যারা আগে থেকেই কিছু জানত, আর শুনে নত হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Stores Stay as Full",
+          "bn": "ভাণ্ডার কমে না, বাড়েও না"
+        },
+        "p": [
+          {
+            "en": "At-Tabari explains why the words can be said so freely. Your belief in it, he has the Prophet ﷺ tell them, will add nothing to the stores of Allah's mercy, and your leaving off belief will take nothing from them. His phrase has an echo close by: 17:100 says that if people owned the stores of my Lord's mercy, they would still hold back for fear of spending. Those stores are His, and He is not made richer by a believer or poorer by a denier.",
+            "bn": "এত নির্ভার হয়ে কথাটা বলা যায় কেন, তাবারী তা খুলে বলেন। তাঁর ব্যাখ্যায় নবী ﷺ তাদের বলছেন: তোমাদের ঈমান আল্লাহর রহমতের ভাণ্ডারে কিছু বাড়াবে না, আর তোমরা ঈমান না আনলে তা থেকে কিছু কমবেও না। কথাটার প্রতিধ্বনি আছে কাছেই। ১৭:১০০ আয়াতে বলা হয়েছে, মানুষ যদি আমার রবের রহমতের ভাণ্ডারের মালিক হতো, তবু খরচ হয়ে যাওয়ার ভয়ে তা আটকে রাখত। সেই ভাণ্ডার যাঁর, কারও ঈমানে তিনি ধনী হন না, কারও অস্বীকারে তাঁর কিছু ফুরায়ও না।"
+          },
+          {
+            "en": "The other commentators each turn the thought a little. Al-Muyassar looks at the Book: your belief does not increase it in perfection, and your denial attaches no defect to it. Ibn Kathir looks at its truth: whether you believe in it or not, it is true in itself. As-Sa'di looks at the people: Allah has no need of you, and you cannot harm Him at all; the harm of it falls on you. He brings this verse in at 3:177 as well, and the reflection there takes it up.",
+            "bn": "অন্য মুফাসসিররা একই ভাবনাকে একেক দিক থেকে দেখেন। মুয়াসসার তাকায় কিতাবের দিকে: তোমাদের ঈমান এর পূর্ণতা বাড়ায় না, তোমাদের অস্বীকার এতে কোনো খুঁত লাগায় না। ইবন কাসীর তাকান এর সত্যতার দিকে: তোমরা মানো বা না মানো, এটি নিজেই সত্য। সা'দী তাকান মানুষের দিকে: তোমাদের কাছে আল্লাহর কোনো দরকার নেই, তোমরা তাঁর কোনো ক্ষতিও করতে পারো না; ক্ষতি যা হওয়ার তোমাদেরই। ৩:১৭৭ আয়াতেও তিনি এ আয়াতটি এনেছেন, সেখানকার আলোচনায় সে কথা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Then Come Other Listeners",
+          "bn": "এরপর অন্য শ্রোতাদের কথা"
+        },
+        "p": [
+          {
+            "en": "Inna, indeed, opens the second part, and the commentators read what follows as belonging to the answer. As-Sa'di supplies the link: the harm is only yours, for Allah has servants other than you, those to whom He gave beneficial knowledge. At-Tabari joins it another way: and if you disbelieve in it, those who were given knowledge of Allah and His signs before it came down still fall prostrate when it is recited to them. One group's refusal is not the last word on how this Book is heard.",
+            "bn": "দ্বিতীয় অংশ শুরু হয় ইন্না দিয়ে, মানে নিশ্চয়ই। এরপর যা আসে, মুফাসসিররা তাকে জবাবেরই অংশ ধরেন। সা'দী যোগসূত্রটা বলে দেন: ক্ষতি শুধু তোমাদের, কারণ তোমরা ছাড়াও আল্লাহর বান্দা আছে, যাদের তিনি উপকারী জ্ঞান দিয়েছেন। তাবারী জোড়েন অন্যভাবে: আর তোমরা যদি একে না-ও মানো, তবু এটি নাযিল হওয়ার আগে যাদের আল্লাহ ও তাঁর নিদর্শনের জ্ঞান দেওয়া হয়েছিল, এর তিলাওয়াত শুনে তারা সাজদায় লুটিয়ে পড়ে। এ কিতাব কে কীভাবে শোনে, একটি দলের প্রত্যাখ্যানেই সে কথা শেষ হয়ে যায় না।"
+          },
+          {
+            "en": "Ibn Kathir finds the link further back in time. Allah sent this Qur'an down, he says, and spoke of it in ages past, in the Books He revealed to His messengers; and that is why He goes on to say, those who were given knowledge before it. Read this way, the Qur'an did not come to these people as a stranger. They had news of it before they heard it. The wording is worth a pause too: the verse does not say that they were learned, but that knowledge had been given to them.",
+            "bn": "ইবন কাসীর যোগসূত্র খোঁজেন আরও পেছনে। তাঁর কথায়, আল্লাহ এ কুরআন নাযিল করেছেন, আর বহু আগের যুগেই রাসূলদের উপর নাযিল করা কিতাবগুলোতে এর কথা বলে রেখেছেন। সেজন্যই এরপর বলা হলো, এর আগে যাদের জ্ঞান দেওয়া হয়েছে। এভাবে পড়লে এই মানুষদের কাছে কুরআন অচেনা হয়ে আসেনি। শোনার আগেই তারা এর খবর পেয়েছিল। শব্দটাও একটু থেমে দেখার মতো। আয়াত বলছে না যে তারা জ্ঞানী ছিল। বলছে, জ্ঞান তাদের দেওয়া হয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Knowledge Came Before",
+          "bn": "আগে জ্ঞান পেয়েছিল কারা"
+        },
+        "p": [
+          {
+            "en": "The verse does not name them, and al-Qurtubi sets several answers side by side. The first is also what most of the commentaries read here say: they are the believers among the People of the Book. He has it from Ibn Jurayj and others. At-Tabari says the believers from the people of the two Books; Ibn Kathir, the righteous among the People of the Book; al-Muyassar, the scholars who were given Books before the Qur'an and knew what revelation really is. The reflections on 3:113 to 3:115, 13:36, 28:54 and 46:10 also speak of such believers.",
+            "bn": "আয়াত তাদের নাম বলে না। কুরতুবী কয়েকটি উত্তর পাশাপাশি সাজান। প্রথমটি এখানে পড়া বেশির ভাগ তাফসীরেরও কথা: তারা আহলে কিতাবের মুমিন। কুরতুবী এটি আনেন ইবন জুরাইজ ও অন্যদের থেকে। তাবারী বলেন, দুই কিতাবের অনুসারীদের মধ্যে যারা মুমিন। ইবন কাসীর বলেন, আহলে কিতাবের নেককার লোকেরা। মুয়াসসার বলে, সেই আলেমরা, যাঁদের কুরআনের আগে কিতাব দেওয়া হয়েছিল, আর ওহী আসলে কী তা যাঁরা জানতেন। এমন মুমিনদের কথা ৩:১১৩ থেকে ৩:১১৫, ১৩:৩৬, ২৮:৫৪ ও ৪৬:১০ আয়াতের আলোচনাতেও আছে।"
+          },
+          {
+            "en": "Mujahid is more specific: they are some people from among the Jews. Al-Qurtubi calls this the more apparent reading, and his reason is a phrase in the verse itself, min qablihi, before it. Al-Hasan goes another way altogether: those who were given knowledge are the community of Muhammad ﷺ. Al-Qurtubi does not discuss al-Hasan's view further, nor does he reject it by name. He only says which reading sits more plainly with the words before it.",
+            "bn": "মুজাহিদের কথা আরও নির্দিষ্ট: তারা ইহুদিদের মধ্যকার কিছু মানুষ। কুরতুবী এই মতকে বেশি স্পষ্ট বলেন। তাঁর যুক্তি আয়াতেরই একটি কথা, মিন কাবলিহী, এর আগে। হাসান যান একেবারে অন্য দিকে। তাঁর মতে যাদের জ্ঞান দেওয়া হয়েছে, তারা মুহাম্মাদ ﷺ-এর উম্মত। কুরতুবী হাসানের মত নিয়ে আর আলোচনা করেন না, নাম ধরে তা বাতিলও করেন না। শুধু জানান, কোন মতটি 'এর আগে' কথাটির সঙ্গে বেশি মেলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Religion Known Without a Book",
+          "bn": "কিতাব ছাড়াই দ্বীনের জ্ঞান"
+        },
+        "p": [
+          {
+            "en": "One reading on al-Qurtubi's list, given only as something that is said, leaves the People of the Book altogether. They are people from the descendants of Isma'il (AS) who held fast to their religion until Allah sent the Prophet ﷺ. He sees what this does to the wording. On this view the verse does not mean that they were given the Book; it means that they were given knowledge of the religion. The reflection on 32:3 tells of people in Arabia who kept to the religion of Ibrahim and Isma'il (AS) before the Prophet ﷺ was sent.",
+            "bn": "কুরতুবীর তালিকার একটি মত আহলে কিতাবের বাইরে চলে যায়। তিনি একে আনেন শুধু 'বলা হয়' বলে। তারা ইসমাঈল (আঃ)-এর বংশের কিছু মানুষ, আল্লাহ নবী ﷺ-কে পাঠানো পর্যন্ত যারা নিজেদের দ্বীন আঁকড়ে ধরে ছিল। এতে কথাটার অর্থ কীভাবে বদলায়, তা-ও তিনি দেখান। এ মতে আয়াত কিতাব পাওয়ার কথা বলছে না, বলছে দ্বীনের জ্ঞান পাওয়ার কথা। নবী ﷺ প্রেরিত হওয়ার আগে আরবের যে মানুষেরা ইবরাহীম ও ইসমাঈল (আঃ)-এর দ্বীন ধরে রেখেছিলেন, তাঁদের কথা আছে ৩২:৩ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Al-Baghawi's answer brings the two pictures together. It is said, he writes, that they are the believers of the People of the Book, the ones who were seeking the religion before the Messenger of Allah ﷺ was sent and who embraced Islam after he was sent. Salman al-Farisi and Abu Dharr (RA) are among his examples. On this account the knowledge that came first was not a finished answer. It was enough to keep a person looking, and enough to know the truth when it came.",
+            "bn": "বাগাভীর উত্তরে দুটি ছবি এক জায়গায় আসে। তিনি লেখেন, বলা হয় তারা আহলে কিতাবের মুমিন। রাসূলুল্লাহ ﷺ প্রেরিত হওয়ার আগে তারা দ্বীনের খোঁজ করত, আর তিনি প্রেরিত হওয়ার পর ইসলাম গ্রহণ করেছে। তাঁর দেওয়া উদাহরণের মধ্যে আছেন সালমান ফারসী (রাঃ) ও আবু যর (রাঃ)। এ বর্ণনায় আগে পাওয়া জ্ঞান কোনো শেষ উত্তর নয়। তবে একজন মানুষকে খোঁজে লেগে থাকতে, আর সত্য সামনে এলে চিনে নিতে সেটুকুই যথেষ্ট ছিল।"
+          },
+          {
+            "en": "As-Sa'di names no group at all here. He says only that Allah gave them beneficial knowledge, al-'ilm an-nafi'. The whole list can be read through that one adjective. Whoever these people were, what they knew had done them good; it had made them able to listen. The names are not ours to settle, and the commentaries read here do not all agree on one.",
+            "bn": "সা'দী এখানে কোনো দলের নামই নেন না। শুধু বলেন, আল্লাহ তাদের উপকারী জ্ঞান দিয়েছেন, আল ইলমুন নাফি। গোটা তালিকাটা এই একটি বিশেষণ দিয়েও পড়া যায়। মানুষগুলো যারাই হোক, তারা যা জানত তা তাদের কাজে এসেছে, তাদের শোনার যোগ্য করেছে। নামগুলোর ফয়সালা করা আমাদের দায়িত্ব নয়। এখানে পড়া তাফসীরগুলোও সবাই এক নামে একমত হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Was Being Recited?",
+          "bn": "কী পড়ে শোনানো হচ্ছিল"
+        },
+        "p": [
+          {
+            "en": "Idha yutla 'alayhim: when it is recited to them. Al-Qurtubi reports from Mujahid that this is the Qur'an, and at-Tabari, al-Baghawi and Ibn Kathir say the same. Whenever these people heard what Allah had sent down of the Qur'an, al-Qurtubi goes on, they prostrated and said the words that 17:108 quotes. Ibn Jurayj takes it differently, as their own Book being recited to them. Al-Qurtubi also mentions, only as something that is said, a setting for the verse that concerns the reciting of both Books.",
+            "bn": "ইযা ইউতলা আলাইহিম: যখন তাদের সামনে তা তিলাওয়াত করা হয়। কুরতুবী মুজাহিদ থেকে আনেন, এর মানে কুরআন। তাবারী, বাগাভী, ইবন কাসীরও তা-ই বলেন। কুরতুবী এরপর বলেন, আল্লাহর নাযিল করা কুরআন শুনলেই এই মানুষেরা সাজদা করত, আর ১৭:১০৮ আয়াতে আসা কথাগুলো বলত। ইবন জুরাইজের মত আলাদা। তাঁর কাছে এর মানে তাদের নিজেদের কিতাব, যা তাদের সামনে তিলাওয়াত করা হতো। আয়াতটির একটি প্রেক্ষাপটের কথাও কুরতুবী উল্লেখ করেন, তবে শুধু 'বলা হয়' বলে। তার বিষয় দুই কিতাবেরই তিলাওয়াত।"
+          },
+          {
+            "en": "Before it: before what? Al-Qurtubi's own gloss covers both answers, before the Qur'an came down and before the Prophet ﷺ appeared. None of the commentaries read here attaches a hadith of the Prophet ﷺ to this verse. The setting al-Qurtubi mentions comes without a chain and without a narrator's name, so only its topic is given here. It is not presented as an established occasion for the verse, and nothing in this reflection rests on it.",
+            "bn": "মিন কাবলিহী, এর আগে। কীসের আগে? কুরতুবীর নিজের ব্যাখ্যায় দুটো উত্তরই আছে: কুরআন নাযিলের আগে, নবী ﷺ-এর আগমনেরও আগে। এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস জোড়েনি। কুরতুবী যে প্রেক্ষাপটের কথা বলেন, তা এসেছে সনদ ছাড়া, বর্ণনাকারীর নাম ছাড়া। তাই এখানে শুধু তার বিষয়টুকু বলা হলো। একে আয়াত নাযিলের প্রমাণিত প্রেক্ষাপট হিসেবে ধরা হয়নি, এ আলোচনার কোনো কথাও এর উপর দাঁড়িয়ে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Known to Be From Him",
+          "bn": "জেনেশুনেই সাজদা"
+        },
+        "p": [
+          {
+            "en": "Whether the chins here mean the faces or the beards is treated in the reflection on 17:109, where the same falling is described again. What the commentators add on this verse is the reason for it. At-Tabari gives three together: they go down in reverence for the Qur'an, in honour of it, and out of knowledge that it is from Allah. Al-Muyassar says they are humbled and prostrate in reverence for Allah and in thanks to Him. As-Sa'di says they are moved by it to the utmost and submit to it.",
+            "bn": "থুতনি বলতে এখানে চেহারা বোঝায় না দাড়ি, সে কথা ১৭:১০৯ আয়াতের আলোচনায় আছে, যেখানে একই লুটিয়ে পড়া আবার বর্ণিত হয়েছে। এ আয়াতে মুফাসসিরদের বাড়তি কথা হলো এর কারণ। তাবারী তিনটি কারণ একসঙ্গে বলেন: কুরআনের প্রতি ভক্তি, তার সম্মান, আর এই জ্ঞান যে তা আল্লাহর কাছ থেকে এসেছে। মুয়াসসার বলে, তারা বিনীত হয়, আর আল্লাহর প্রতি ভক্তিতে ও তাঁর শোকরে সাজদা করে। সা'দী বলেন, কুরআন তাদের চূড়ান্তভাবে নাড়া দেয়, আর তারা এর সামনে নত হয়।"
+          },
+          {
+            "en": "At-Tabari's third reason ties the two ends of the description together. Knowledge is there at the start, those who were given knowledge, and it is there again at the moment of falling: they know where these words come from. The next verse, 17:108, lets us hear them: \"Exalted is our Lord! Indeed, the promise of our Lord has been fulfilled.\" The people addressed at the start, as at-Tabari reads it, had asked for a spring from the ground before they would believe. No such demand is reported of these. What they had been given was enough for them to recognise the recitation.",
+            "bn": "তাবারীর তৃতীয় কারণটি বর্ণনার দুই প্রান্তকে বেঁধে দেয়। শুরুতে আছে জ্ঞান, যাদের জ্ঞান দেওয়া হয়েছে। লুটিয়ে পড়ার মুহূর্তেও আছে জ্ঞান: তারা জানে, এ কথা কোথা থেকে এসেছে। পরের আয়াত, ১৭:১০৮, তাদের মুখের কথা শোনায়: 'আমাদের রব পবিত্র, আমাদের রবের ওয়াদা পূর্ণ হয়েছেই।' তাবারীর ব্যাখ্যায় আয়াতের শুরুতে যাদের বলা হচ্ছে, তারা ঈমান আনার আগে মাটি থেকে ঝরনা চেয়েছিল। এদের মুখে তেমন কোনো দাবির কথা নেই। যা তাদের দেওয়া হয়েছিল, তিলাওয়াত চিনে নিতে তা-ই যথেষ্ট হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither Licence Nor Weapon",
+          "bn": "ছাড়পত্র নয়, হাতিয়ারও নয়"
+        },
+        "p": [
+          {
+            "en": "Some limits need stating plainly. The verse describes only what it describes: people who denied this recitation when the Prophet ﷺ brought it, and people with earlier knowledge who bowed on hearing it. It passes no verdict on any Jewish or Christian person or community living today, and it licenses nothing against anyone. Its praise is not a stick to beat others with. And believe in it or do not believe is neither a permission to disbelieve nor a threat for one person to make to another. The warning in it is Allah's.",
+            "bn": "কয়েকটি সীমা সোজাসুজি বলে রাখা দরকার। আয়াত যা বর্ণনা করে, কেবল সেটুকুই বলে: নবী ﷺ-এর আনা এই তিলাওয়াত যারা অস্বীকার করেছিল, আর আগে থেকে জ্ঞান পাওয়া যারা তা শুনে নত হয়েছিল। আজকের কোনো ইহুদি বা খ্রিস্টান মানুষ বা সম্প্রদায়ের উপর এতে কোনো রায় নেই, কারও বিরুদ্ধে কিছু করার অনুমতিও নেই। এ প্রশংসা অন্যকে আঘাত করার লাঠি নয়। আর 'ঈমান আনো বা না আনো' কুফরির অনুমতি নয়, একজন মানুষের মুখে আরেকজনকে দেওয়ার হুমকিও নয়। এর ভেতরের সতর্কবাণী আল্লাহর।"
+          },
+          {
+            "en": "A reader can take two habits from here. The first is to stop thinking of my faith as a favour done to the religion, and to thank Allah for being allowed to believe. The second is for anyone who passes the Qur'an on to others. Say it clearly and gently. If it is turned down, do not be afraid for the Qur'an, and do not trim its words to please the listener. Its truth does not rise or fall with the answer people give.",
+            "bn": "পাঠকের জন্য এখান থেকে দুটি অভ্যাস নেওয়া যায়। প্রথমটি, নিজের ঈমানকে দ্বীনের প্রতি অনুগ্রহ ভাবা ছেড়ে দেওয়া, আর আল্লাহ যে ঈমান আনার তাওফীক দিয়েছেন তার জন্য শোকর করা। দ্বিতীয়টি তাদের জন্য, যারা অন্যের কাছে কুরআনের কথা পৌঁছায়। কথাটা পরিষ্কার করে, নরমভাবে বলুন। কেউ ফিরিয়ে দিলে কুরআনের জন্য ভয় পাবেন না, শ্রোতাকে খুশি করতে এর কথা কাটছাঁটও করবেন না। মানুষের উত্তরে এর সত্যতা বাড়ে না, কমেও না।"
+          }
+        ]
+      }
+    ]
+  },
   "17:109": {
     "sections": [
       {

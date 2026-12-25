@@ -66667,6 +66667,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Every town, yours included, has a written end: pass no verdict on places that suffer, and use the time you still have to turn back to Allah.",
     "lessonBn": "প্রতিটি জনপদের শেষ লেখা আছে, আপনারটিরও। যে জনপদ কষ্টে আছে তার উপর রায় দেবেন না; হাতে যে সময়টুকু আছে, তাতে আল্লাহর দিকে ফিরে আসুন।"
+  },
+  "17:107": {
+    "reflectionEn": "The Prophet ﷺ is told to say something that sounds, at first, like leaving the matter open: believe in it, or do not believe. It is a warning, not an offer of two equal paths. It can be said so calmly because the truth of this Book does not hang on anyone's reply. Then the verse turns to other listeners, people who had been given knowledge before it came. The same recitation reaches them, and they go down to the ground. One Book, two kinds of hearing. It lost nothing when some turned away, and it gained nothing when others bowed. The gain and the loss were all on the listeners' side. So I cannot come to it as someone doing it a favour. I come as someone in need.",
+    "reflectionBn": "নবী ﷺ-কে এমন একটি কথা বলতে বলা হচ্ছে, যা প্রথমে শুনলে মনে হয় ব্যাপারটা খোলা ছেড়ে দেওয়া হলো: এতে ঈমান আনো বা না আনো। আসলে এটি সতর্কবাণী, দুটি সমান পথের প্রস্তাব নয়। এত শান্তভাবে কথাটা বলা যায়, কারণ এ কিতাবের সত্যতা কারও উত্তরের উপর ঝুলে নেই। এরপর আয়াত ফেরে অন্য শ্রোতাদের দিকে। এ কিতাব আসার আগেই তাদের জ্ঞান দেওয়া হয়েছিল। একই তিলাওয়াত তাদের কানে যায়, আর তারা মাটিতে লুটিয়ে পড়ে। কিতাব একটিই, শোনা দুই রকম। কেউ মুখ ফেরালে এর কিছু কমেনি, কেউ নত হলে এর কিছু বাড়েনি। লাভ-ক্ষতি যা হওয়ার, শ্রোতাদেরই হয়েছে। তাই এর কাছে আমি অনুগ্রহ করতে আসি না, আসি নিজের দরকারে।",
+    "pointsEn": [
+      "Do I ever speak or act as if Allah's religion were lucky to have me?",
+      "When someone turns away from what I share of the Qur'an, do I grow anxious or harsh, or can I leave the answer with Allah?",
+      "What did I already know that made some verse feel familiar and true the first time I really heard it?",
+      "Am I holding back from a command until I am shown one more sign, when what I have been given is already enough?",
+      "What did the last recitation I heard change in me, even in a small way?"
+    ],
+    "pointsBn": [
+      "আমার কথায় বা আচরণে কি কখনো এমন ভাব আসে, যেন আমাকে পেয়ে আল্লাহর দ্বীনেরই লাভ হয়েছে?",
+      "কুরআনের কোনো কথা জানানোর পর কেউ মুখ ফিরিয়ে নিলে আমি কি অস্থির বা কঠোর হয়ে যাই, নাকি উত্তরটা আল্লাহর হাতে ছেড়ে দিতে পারি?",
+      "কোনো আয়াত প্রথমবার মন দিয়ে শুনেই চেনা আর সত্য মনে হয়েছিল কি? আগে থেকে জানা কোন কথাটা তখন কাজে লেগেছিল?",
+      "যা পেয়েছি তা-ই যথেষ্ট, তবু কি আরেকটা নিদর্শন দেখার অপেক্ষায় কোনো হুকুম মানা আটকে রেখেছি?",
+      "শেষ যে তিলাওয়াতটা শুনেছি, তা আমার ভেতরে কী বদলেছে, অল্প হলেও?"
+    ],
+    "lessonEn": "The Qur'an does not need your belief; you need the Qur'an. Come to it as someone in need, and let what you already know make you quicker to bow.",
+    "lessonBn": "আপনার ঈমান কুরআনের দরকার নেই, কুরআনই আপনার দরকার। নিজের প্রয়োজন নিয়ে এর কাছে আসুন, আর যা আগে থেকে জানেন তা যেন আপনাকে আরও তাড়াতাড়ি নত করে।"
   }
 };
 
