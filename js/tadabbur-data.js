@@ -66107,6 +66107,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "However far someone has gone, let the truth reach them before you give up on them; and when it reaches you, take it as mercy while there is still time to turn.",
     "lessonBn": "কেউ যত দূরেই চলে যাক, হাল ছাড়ার আগে সত্যটা তার কাছে পৌঁছাতে দিন। আর সত্য যখন আপনার কাছে পৌঁছায়, ফেরার সময় থাকতেই তাকে রহমত ভেবে গ্রহণ করুন।"
+  },
+  "89:19": {
+    "reflectionEn": "Four words for an estate being eaten. The picture in the word lamm is a table cleared completely: everything on it gathered up, one's own portion and the next person's together, with no one stopping to ask whose it was. The wealth belonged to someone who has died, and some of it was on its way to people who could not easily speak up. The verse speaks to the one who eats. It lays no blame on the one left with nothing, and asking for a share that is yours is not greed. So when something comes to me that others also have a right in, do I count the shares first, or notice them only when the table is bare?",
+    "reflectionBn": "চারটি শব্দে মিরাস খেয়ে ফেলার ছবি। 'লাম্ম' শব্দটা মনে করায় এমন এক দস্তরখান, যার সবটুকু সাফ হয়ে গেছে। যা ছিল সব টেনে নেওয়া হয়েছে, নিজের ভাগ আর পাশের জনের ভাগ একসঙ্গে। কার জিনিস, সে কথা কেউ থেমে জিজ্ঞেস করেনি। সম্পদটা ছিল এমন একজনের, যিনি মারা গেছেন। তার কিছু অংশ যাচ্ছিল এমন মানুষের কাছে, যাদের পক্ষে মুখ খোলা সহজ নয়। আয়াতটি কথা বলে যে খাচ্ছে তার সঙ্গে। যার হাতে কিছুই এল না, তাকে কোনো দোষ দেয় না। নিজের প্রাপ্য ভাগ চাওয়া লোভও নয়। তাই যখন আমার হাতে এমন কিছু আসে যাতে অন্যেরও হক আছে, আমি কি আগে ভাগগুলো গুনে নিই, নাকি দস্তরখান খালি হওয়ার পর সেগুলো চোখে পড়ে?",
+    "pointsEn": [
+      "Is there anything in my hands today, from an estate or a shared account, that I have never checked was wholly mine?",
+      "When shares are discussed in my family, who finds it hard to speak, and have I made it easier for them?",
+      "Have I ever called someone greedy for asking for what was theirs?",
+      "If wealth came to me without any effort of mine, would I spend it as carefully as what I earned?",
+      "If I was kept from a share that was mine, can I let this verse show me that the blame is not mine, and whom could I trust to help me ask?"
+    ],
+    "pointsBn": [
+      "আজ আমার হাতে কি মিরাস বা যৌথ হিসাবের এমন কিছু আছে, যা পুরোটা আমার কি না তা কখনো যাচাই করিনি?",
+      "আমার পরিবারে ভাগের কথা উঠলে কার পক্ষে মুখ খোলা কঠিন হয়? আমি কি তার জন্য কথাটা সহজ করে দিয়েছি?",
+      "কেউ নিজের প্রাপ্য চেয়েছে বলে আমি কি কখনো তাকে লোভী বলেছি?",
+      "কোনো পরিশ্রম ছাড়া সম্পদ হাতে এলে আমি কি তা নিজের উপার্জনের মতোই হিসাব করে খরচ করতাম?",
+      "আমার প্রাপ্য ভাগ থেকে যদি আমাকে বঞ্চিত করা হয়ে থাকে, এ আয়াত থেকে কি আমি বুঝে নিতে পারি যে দোষটা আমার নয়? আর সে ভাগ চাইতে কার উপর ভরসা করে সাহায্য নিতে পারি?"
+    ],
+    "lessonEn": "When an estate reaches you, ask whose shares are in it before you touch your own. If you were the one left out, the blame is not yours.",
+    "lessonBn": "মিরাস হাতে এলে নিজের ভাগে হাত দেওয়ার আগে জেনে নিন, তাতে আর কার কার ভাগ আছে। আর বাদ পড়া মানুষটি যদি আপনি হন, দোষ আপনার নয়।"
   }
 };
 

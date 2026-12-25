@@ -1095,6 +1095,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "89:19": {
+    "sections": [
+      {
+        "h": {
+          "en": "Wealth Someone Left Behind",
+          "bn": "কারও রেখে যাওয়া সম্পদ"
+        },
+        "p": [
+          {
+            "en": "Wa ta'kuluna at-turatha aklan lamma: and you devour the inheritance with a devouring that is lamm. The verse is four words in the Arabic, and its second half bends back on the verb: you eat, an eating. It is the third charge in the answer that began with no at 89:17. The first two, the orphan left unhonoured and the poor whom nobody urges others to feed (89:18), name things left undone. The third names something that is being done, and done with appetite.",
+            "bn": "ওয়া তা'কুলূনাত তুরাসা আকলাল লাম্মা: আর তোমরা মিরাস খেয়ে ফেল, 'লাম্ম' খাওয়ায়। আরবিতে আয়াতটিতে শব্দ চারটি। শেষ অংশে খাওয়ার কথাটাই আবার ফিরে আসে: তোমরা খাও, এমন এক খাওয়া। ৮৯:১৭ আয়াতে 'না' দিয়ে যে জবাব শুরু হয়েছিল, এটি তার তৃতীয় অভিযোগ। প্রথম দুটিতে ছিল না-করা কাজের কথা: ইয়াতীমকে সম্মান না করা, আর মিসকিনকে খাওয়াতে একে অন্যকে তাগিদ না দেওয়া (৮৯:১৮)। এবারের কাজটি করা হচ্ছে, আর করা হচ্ছে লোভের সঙ্গে।"
+          },
+          {
+            "en": "At-turath is the inheritance, al-mirath; at-Tabari, al-Baghawi and Ibn Kathir all gloss it with that one word, and as-Sa'di says it is the wealth that is left behind. Al-Qurtubi explains its shape: it was wurath, from the verb for inheriting, and a ta' was put in place of the waw, as in several other words. The article on 12:73 meets the same change in the word of an oath. So what lies on the table in this verse is not a stranger's goods. It belonged to someone who has died, and it was on its way to those left behind.",
+            "bn": "তুরাস মানে মিরাস। তাবারী, বাগাভী আর ইবন কাসীর তিনজনই এই এক শব্দে অর্থ করেছেন। সা'দী বলেন, পেছনে রেখে যাওয়া সম্পদ। শব্দটার গড়ন বুঝিয়ে দেন কুরতুবী: আসলে ছিল ওয়ুরাস, মিরাস পাওয়ার ক্রিয়া থেকে। পরে ওয়াওয়ের জায়গায় তা বসেছে, যেমন আরও কয়েকটি শব্দে হয়েছে। ১২:৭৩ আয়াতের লেখায় একই বদল দেখা যায় এক কসমের শব্দে। তাহলে এ আয়াতে দস্তরখানে যা রাখা, তা অচেনা কারও জিনিস নয়। তার মালিক মারা গেছেন, আর তা যাচ্ছিল তাঁর রেখে যাওয়া মানুষদের কাছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing Left on the Table",
+          "bn": "দস্তরখানে কিছুই বাকি নেই"
+        },
+        "p": [
+          {
+            "en": "What kind of eating is lamm? At-Tabari answers with a meal. You eat the inheritance, O people, he writes, with a hard eating that leaves nothing of it. He takes this from an expression of the Arabs, lamamtu ma 'ala al-khiwan, said by someone who has eaten what was on the table and come to the end of all of it. Al-Baghawi passes on the same expression. As-Sa'di needs no table to say much the same: you eat it swiftly, leaving none of it behind.",
+            "bn": "লাম্ম খাওয়াটা কেমন? তাবারী উত্তর দেন খাবারের এক ছবি দিয়ে। তিনি লেখেন, হে মানুষ, তোমরা মিরাস খাও প্রচণ্ড খাওয়ায়, তার কিছুই বাকি রাখ না। আরবেরা বলত, লামামতু মা আলাল খিওয়ান। দস্তরখানে যা ছিল সবটুকু খেয়ে শেষ করলে এ কথা বলা হতো। তাবারীর মতে আয়াতের শব্দটা সেখান থেকেই নেওয়া। বাগাভীও এ কথাটি এনেছেন। সা'দী দস্তরখানের ছবি ছাড়াই প্রায় একই কথা বলেন: তোমরা তা দ্রুত সাবাড় কর, কিছুই অবশিষ্ট রাখ না।"
+          },
+          {
+            "en": "The early explanations that at-Tabari gathers run close together without being identical. Some hear force: Ibn 'Abbas (RA) in one report, Qatada and ad-Dahhak all say shadid, intense, and al-Qurtubi gives that word from as-Suddi as well. Others hear the manner of swallowing: Ibn 'Abbas (RA) in a second report says saff, gulping down, and Mujahid says that lamm is saff and adds a few words, the rolling up of everything. The Muyassar's own wording is the first, an intense eating. None of these is preferred here.",
+            "bn": "তাবারী প্রথম যুগের যেসব ব্যাখ্যা জড়ো করেছেন, সেগুলো কাছাকাছি, তবে হুবহু এক নয়। কেউ শোনেন তীব্রতা। একটি বর্ণনায় ইবন আব্বাস (রাঃ), আর কাতাদা ও দাহহাক বলেন 'শাদীদ', প্রচণ্ড। কুরতুবী সুদ্দী থেকেও এ শব্দটি এনেছেন। কারও কানে বাজে গেলার ধরন। অন্য এক বর্ণনায় ইবন আব্বাস (রাঃ) বলেন 'সাফফ', গোগ্রাসে গেলা। মুজাহিদও বলেন লাম্ম মানে সাফফ, সঙ্গে যোগ করেন: সবকিছু গুটিয়ে নেওয়া। মুয়াসসারের নিজের ভাষা প্রথমটির মতো, প্রচণ্ড খাওয়া। এখানে কোনোটিকে অন্যটির উপরে রাখা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word That Also Mends",
+          "bn": "যে শব্দ জোড়াও দেয়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi goes down to the root. In the speech of the Arabs, he says, lamm is at its base gathering: lamamtu ash-shay', I gathered the thing. From it comes a prayer for someone whose life has come apart, lamma Allahu sha'thahu, may Allah gather what has scattered of his affairs. From it too comes a compliment to a house, that it is lamuma, because it gathers people, cares for them and brings them together. He also quotes al-Layth, for whom lamm is a strong gathering.",
+            "bn": "কুরতুবী শব্দটার গোড়ায় যান। তিনি বলেন, আরবদের কথায় লাম্মের মূল অর্থ জড়ো করা। লামামতুশ শাই মানে, জিনিসটা আমি জড়ো করলাম। যার জীবন এলোমেলো হয়ে গেছে, তার জন্য এ শব্দেই দোয়া করা হয়: লাম্মাল্লাহু শা'সাহু, আল্লাহ তার ছড়িয়ে পড়া সব বিষয় গুছিয়ে দিন। এ শব্দে ঘরের প্রশংসাও হয়: ঘরটি 'লামূমা', কারণ সে ঘর মানুষকে কাছে টানে, তাদের যত্ন নেয়, এক জায়গায় মেলায়। লায়সের কথাও তিনি আনেন, যাঁর মতে লাম্ম হলো জোরের সঙ্গে জড়ো করা।"
+          },
+          {
+            "en": "He also brings a line he gives to an-Nabigha: you will not keep a brother whom you do not gather in, dishevelled as he is, for which of men is without flaw? (our translation). As this article reads it, then, the word carries no blame of its own. One verb can describe holding on to a brother with all his faults, and it can describe sweeping a whole estate onto one plate. Both can be in the room on the day an inheritance is opened. The blame in the verse comes from what is gathered, and from whom.",
+            "bn": "নাবিগার নামে একটি কবিতার লাইনও তিনি আনেন: যে ভাইকে তার উশকোখুশকো অবস্থাতেই তুমি কাছে টেনে নাও না, তাকে তুমি ধরে রাখতে পারবে না; নিখুঁত মানুষ আর কে আছে? (আমাদের অনুবাদ)। তাই এ লেখার পাঠে, শব্দটা নিজে কোনো দোষ বয়ে আনে না। একই ক্রিয়ায় দোষত্রুটিসহ এক ভাইকে আগলে রাখাও বোঝায়, আবার গোটা মিরাস নিজের পাতে টেনে নেওয়াও বোঝায়। মিরাস ভাগের দিন একই ঘরে দুটোই থাকতে পারে। আয়াতে দোষটা আসে কী জড়ো করা হচ্ছে আর কার কাছ থেকে, সেখান থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "His Portion and His Companion's",
+          "bn": "নিজের ভাগ, সঙ্গীর ভাগও"
+        },
+        "p": [
+          {
+            "en": "Gathering opens the way to the next reading, which looks less at the manner of eating than at whose food it was. Al-Hasan says of the verse: his share and his companion's share. Bakr ibn 'Abdullah says that lamm is overstepping in inheritance, a man eating his own inheritance and that of others. Al-Baghawi explains the intense eating the same way: a man eats his own share and the share of someone else. The Muyassar names the second half, the rights of others in the inheritance. On this reading two portions go into a single mouthful, and nothing on the plate shows where the first ended.",
+            "bn": "জড়ো করার এই অর্থ থেকে পরের ব্যাখ্যাটা বোঝা সহজ হয়। এখানে প্রশ্ন খাওয়ার ধরন নিয়ে ততটা নয়, যতটা খাবারটা কার তা নিয়ে। হাসান আয়াতটি নিয়ে বলেন: নিজের ভাগ আর সঙ্গীর ভাগ। বাকর ইবন আবদুল্লাহ বলেন, লাম্ম হলো মিরাসে সীমা ছাড়ানো: নিজের মিরাস খাওয়া, অন্যেরটাও খাওয়া। বাগাভীও প্রচণ্ড খাওয়াকে এভাবেই বোঝান: নিজের ভাগের সঙ্গে অন্যের ভাগ খাওয়া। মুয়াসসার বলে দ্বিতীয় অংশটার কথা, মিরাসে অন্যদের হক। এ পাঠে দুটি ভাগ এক লোকমায় মিশে যায়, কোনটা কোথায় শেষ হয়েছিল তা আর চেনার উপায় থাকে না।"
+          },
+          {
+            "en": "Two more voices turn to a question that was never asked. Ibn Zayd describes someone who eats everything he finds and does not ask about it, eating what is his and what is his companion's, not knowing whether it is lawful or unlawful. Ibn Kathir's gloss is wider: from whatever side it came to them, lawful or unlawful. Beside al-Hasan the difference is small but real. For al-Hasan the fault lies in a second share taken along with the first; for Ibn Zayd it begins earlier, in not caring to find out. This article leaves the readings side by side.",
+            "bn": "আরও দুজনের কথা যায় এমন এক প্রশ্নের দিকে, যা কেউ করেনি। ইবন যায়দ বলেন সেই লোকের কথা, যে সামনে যা পায় সবই খায়, কিছু জিজ্ঞেস করে না। নিজেরটা খায়, সঙ্গীরটাও খায়, হালাল না হারাম তা জানেও না। ইবন কাসীরের ব্যাখ্যা আরও ছড়ানো: যেদিক থেকেই তাদের হাতে আসুক, হালাল হোক বা হারাম। হাসানের কথার পাশে রাখলে তফাতটা ছোট, তবে সত্যিকারের। হাসানের কাছে দোষ হলো নিজের ভাগের সঙ্গে আরেকটি ভাগ নেওয়া। ইবন যায়দের কাছে দোষের শুরু আরও আগে, জানতে না চাওয়ায়। এ লেখা ব্যাখ্যাগুলোকে পাশাপাশিই রাখল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Shares That Had an Owner",
+          "bn": "যে ভাগের মালিক ছিল"
+        },
+        "p": [
+          {
+            "en": "Whose shares were these? Al-Qurtubi's first answer takes the reader two verses back: the inheritance here is the inheritance of orphans. Read so, the child who is not honoured in 89:17 may be the very child whose property is eaten in 89:19. Al-Baghawi and Ibn Zayd describe a custom: people then gave no inheritance to women or to children, and ate their portion. Ibn Zayd then recited part of 4:127, on orphan girls who are not given what is written for them, and on children treated as weak. Ma'arif al-Qur'an names orphans, widows and people who are absent.",
+            "bn": "এ ভাগগুলো ছিল কার? কুরতুবীর প্রথম উত্তর পাঠককে দুই আয়াত পেছনে নিয়ে যায়: এখানে মিরাস মানে ইয়াতীমদের মিরাস। এভাবে পড়লে ৮৯:১৭ আয়াতে যে শিশু সম্মান পায়নি, ৮৯:১৯ আয়াতে হয়তো তারই সম্পদ খাওয়া হচ্ছে। বাগাভী আর ইবন যায়দ এক প্রথার কথা বলেন: তখনকার লোকেরা নারী আর শিশুদের মিরাস দিত না, তাদের অংশ নিজেরাই খেয়ে ফেলত। ইবন যায়দ এরপর ৪:১২৭ আয়াতের অংশ পড়েন। সেখানে আছে সেই ইয়াতীম মেয়েদের কথা, যাদের জন্য লেখা হক তাদের দেওয়া হয় না, আর দুর্বল করে রাখা শিশুদের কথা। মাআরিফুল কুরআন নাম নেয় ইয়াতীম, বিধবা আর অনুপস্থিত মানুষের।"
+          },
+          {
+            "en": "The custom has articles of its own. The one on 4:7 shows how the Qur'an ended it, the one on 4:127 takes up the orphan girl's right, and the one on 107:2 gives the slogan by which fighters alone were called heirs. The warning about eating orphans' wealth is at 4:10, and the shares themselves are at 4:11 and 4:12. What 89:19 shows is the other end of the act. Where 4:7 speaks up for the person who was shut out, this verse turns to the person who ate, and says it to their face: you devour.",
+            "bn": "এ প্রথার কথা অন্য লেখায় আছে। ৪:৭ আয়াতের লেখা দেখায় কুরআন কীভাবে এর ইতি টেনেছে। ৪:১২৭ আয়াতের লেখা ধরে ইয়াতীম মেয়ের হকের কথা। আর ১০৭:২ আয়াতের লেখায় আছে সেই স্লোগান, যা দিয়ে শুধু যোদ্ধাদের ওয়ারিশ বলা হতো। ইয়াতীমের সম্পদ খাওয়ার সতর্কবাণী ৪:১০ আয়াতে, আর কার কোন অংশ তা ৪:১১ ও ৪:১২ আয়াতে। ৮৯:১৯ দেখায় একই ঘটনার অন্য প্রান্ত। ৪:৭ কথা বলে তার পক্ষে, যাকে বাইরে রাখা হয়েছিল। এ আয়াত ফেরে যে খেয়েছে তার দিকে, আর মুখের উপর বলে দেয়: তোমরা খেয়ে ফেল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two More Readings From al-Qurtubi",
+          "bn": "কুরতুবীর আরও দুই ব্যাখ্যা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records two further explanations that the other commentaries read here do not have. The first he introduces only with 'it is said': they eat what the dead person gathered by wrongdoing, and do so knowing it, so that the eating sweeps together its unlawful and its lawful. On this reading the fault is not in how the estate was divided. The wrong is older than the division and came down with the wealth. What an heir in that position ought to do is a question for a scholar who knows the case, and this article does not answer it.",
+            "bn": "কুরতুবী আরও দুটি ব্যাখ্যা দেন, যা এখানে পড়া অন্য তাফসীরগুলোতে নেই। প্রথমটি তিনি আনেন শুধু 'বলা হয়' বলে: মৃত ব্যক্তি জুলুম করে যা জমিয়েছিল, তারা জেনেশুনেই তা খায়, ফলে সে খাওয়ায় হারাম আর হালাল একসঙ্গে জড়ো হয়ে যায়। এ পাঠে দোষ মিরাস কীভাবে ভাগ হলো তাতে নয়। অন্যায়টা ভাগেরও আগের, সম্পদের সঙ্গে নেমে এসেছে। এমন অবস্থায় পড়া ওয়ারিশের কী করা উচিত, সে প্রশ্ন এমন আলেমের কাছে, যিনি ঘটনাটা জানেন। এ লেখা তার উত্তর দেয় না।"
+          },
+          {
+            "en": "The second concerns an heir whose share may be entirely his own. The blame can also fall, al-Qurtubi says, on the heir who came into wealth easily, without his forehead sweating for it, and who then spends it wastefully, eating widely of all the foods, drinks and fruits he fancies, as idle heirs do. Here the eating is nearly literal. This reading can reach a person who has wronged no other heir at all. As this article would put it, someone worked for that money, and it is being used as though nobody had.",
+            "bn": "দ্বিতীয়টি এমন ওয়ারিশকে নিয়ে, যার ভাগটা হয়তো পুরোপুরি তারই। কুরতুবী বলেন, নিন্দা সেই ওয়ারিশের উপরও আসতে পারে, যে কপালের ঘাম না ঝরিয়ে সহজে সম্পদ পেয়ে গেছে, তারপর তা অপচয় করে। যত খাবার, পানীয় আর ফল মন চায় সব নিয়ে সে ঢালাও খায়, যেমন অকর্মণ্য ওয়ারিশেরা করে। এখানে খাওয়া কথাটা প্রায় আক্ষরিক। এ ব্যাখ্যা এমন মানুষকেও ছুঁতে পারে, যে অন্য কোনো ওয়ারিশের হক মারেনি। এ লেখার ভাষায় বললে, ওই টাকার পেছনে কারও খাটুনি ছিল, অথচ তা খরচ হচ্ছে এমনভাবে যেন কারও ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Name Inheritance at All?",
+          "bn": "এত কিছু থাকতে মিরাস কেন?"
+        },
+        "p": [
+          {
+            "en": "Wealth can be taken wrongly in many ways, and Ma'arif al-Qur'an offers a reason why this one is named. Mixing lawful and forbidden wealth is not permitted in any transaction, it says. Inheritance is mentioned in particular probably because keeping a greedy eye on it, and running after it, is proof of how greedy for wealth a person has become; it likens that stare to a beast of prey's. An honourable and noble person, it says, would not look at the wealth of the deceased with greedy eyes. The word probably is Ma'arif's own, and it is kept here.",
+            "bn": "অন্যায়ভাবে সম্পদ নেওয়ার পথ অনেক। এর মধ্যে মিরাসের নাম কেন এল, মাআরিফুল কুরআন তার একটা কারণ বলে। সে বলে, হালাল আর হারাম সম্পদ মেশানো কোনো লেনদেনেই জায়েজ নয়। তবু আলাদা করে মিরাসের কথা এসেছে সম্ভবত এ জন্য যে, মিরাসের দিকে লোভের চোখে তাকিয়ে থাকা আর তার পেছনে ছোটা দেখিয়ে দেয় মানুষটা সম্পদের জন্য কতটা লোভী। সেই চাউনিকে মাআরিফ তুলনা করে শিকারি জন্তুর সঙ্গে। তার কথায়, সম্মানিত ও মহৎ মানুষ মৃত ব্যক্তির সম্পদের দিকে লোভের চোখে তাকায় না। 'সম্ভবত' কথাটা মাআরিফের নিজের, এখানে তা রেখে দেওয়া হলো।"
+          },
+          {
+            "en": "Who is being spoken to? At-Tabari writes O people, while Ma'arif counts this as the third evil trait of the unbelievers; the article on 89:20 sets out that difference. On any reading, the verse describes a way of taking, as the text describes it, and it licenses nothing against any living person, family or community, Arab or other. No reader may lift the words out and fix them on a brother, an aunt or a cousin. None of the commentaries read here attaches a hadith to this verse, so none is quoted.",
+            "bn": "কথাটা বলা হচ্ছে কাকে? তাবারী লেখেন, হে মানুষ। মাআরিফ একে গোনে অবিশ্বাসীদের তৃতীয় মন্দ স্বভাব হিসেবে। ৮৯:২০ আয়াতের লেখায় এ তফাত খুলে বলা আছে। যেভাবেই পড়া হোক, আয়াতটি বর্ণনা করে সম্পদ নেওয়ার একটা ধরন, যেমনটা তার শব্দে আছে। জীবিত কোনো মানুষ, পরিবার বা সম্প্রদায়ের বিরুদ্ধে, আরব হোক বা অন্য কেউ, এ আয়াত কোনো কিছুর অনুমতি দেয় না। শব্দগুলো তুলে এনে কোনো ভাই, ফুফু বা চাচাতো ভাইয়ের গায়ে সেঁটে দেওয়ার অধিকার কোনো পাঠকের নেই। এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে হাদীস যুক্ত করেনি, তাই কোনো হাদীস উদ্ধৃত করা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If You Were Left Out",
+          "bn": "বঞ্চিত মানুষটি যদি আপনি হন"
+        },
+        "p": [
+          {
+            "en": "Someone may be reading this verse from the other side of the table: told nothing, or told too late, or told that asking would shame the family. What follows is this article's own word and not a commentator's. Look at where the sentence points. Its verb is addressed to whoever eats. Nothing in it blames the person whose share was eaten, asks what they did to deserve it, or calls the loss a sign of anything about them. The hurt is real, and the verse has set the wrong down where it belongs.",
+            "bn": "কেউ হয়তো এ আয়াত পড়ছেন দস্তরখানের অন্য পাশে বসে। তাঁকে কিছু জানানো হয়নি, বা জানানো হয়েছে অনেক দেরিতে, অথবা বলা হয়েছে, চাইলে পরিবারের মানসম্মান যাবে। এরপরের কথাগুলো এ লেখার নিজের, কোনো তাফসীরকারের নয়। খেয়াল করুন, বাক্যটা কার দিকে মুখ করে আছে। ক্রিয়াটি বলা হয়েছে যে খায় তাকে। যার ভাগ খাওয়া হলো, আয়াতের কোথাও তাকে দোষ দেওয়া হয়নি। সে কী করেছিল যে এমন হলো, সে প্রশ্নও নেই। এ ক্ষতিকে তার সম্পর্কে কোনো কিছুর আলামতও বলা হয়নি। কষ্টটা সত্যি, আর অন্যায়টা যার, আয়াত তা তার কাছেই রেখেছে।"
+          },
+          {
+            "en": "Nor is it greed to ask for what is yours. 4:7 calls the share of men and of women nasiban mafruda, an obligatory share, be it little or much. What Allah has made obligatory is not a favour for a relative to grant, and wanting it is not the love of wealth that 89:20 blames. You may ask for it. You may ask someone you trust to speak for you, and you may take it to a scholar or a judge. How any particular estate should be settled is for those who can see its details; this page gives no ruling on a real case.",
+            "bn": "নিজের প্রাপ্য চাওয়া লোভ নয়। ৪:৭ আয়াত পুরুষের অংশকে, নারীর অংশকেও বলে নাসীবাম মাফরূদা, ফরজ করা অংশ, পরিমাণ অল্প হোক বা বেশি। আল্লাহ যা ফরজ করেছেন, তা কোনো আত্মীয়ের দয়ার দান নয়। তা চাওয়া মানে সেই সম্পদপ্রেমও নয়, ৮৯:২০ আয়াত যার নিন্দা করে। আপনি তা চাইতে পারেন। ভরসার কাউকে বলতে পারেন আপনার হয়ে কথা বলতে, আলেম বা বিচারকের কাছেও যেতে পারেন। কোন মিরাসের ফয়সালা কীভাবে হবে, তা বলবেন তাঁরা, যাঁরা সব খুঁটিনাটি দেখতে পান। এ পাতা বাস্তব কোনো ঘটনার রায় দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before the First Mouthful",
+          "bn": "হাত বাড়ানোর আগের প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "The verse can also be read by whoever sits at the head of the table, with the keys, the papers and the account numbers in hand. This too is the article's own reading. Al-Hasan's words suggest a first question: have the two shares been told apart? Ibn Zayd's suggest a second: has anyone asked? Both are easiest before the first mouthful, while the estate is still whole and everyone with a claim can be named, including the child, the widow and the relative who lives far away.",
+            "bn": "দস্তরখানের মাথায় যিনি বসে আছেন, চাবি, কাগজপত্র আর হিসাবের নম্বর যাঁর হাতে, আয়াতটি তিনিও পড়তে পারেন। এটাও এ লেখার নিজের পাঠ। হাসানের কথা থেকে উঠে আসে প্রথম প্রশ্ন: ভাগ দুটি কি আলাদা করা হয়েছে? ইবন যায়দের কথা থেকে ওঠে দ্বিতীয়টি: কেউ কি জিজ্ঞেস করেছে? প্রথম লোকমার আগেই দুটো প্রশ্ন করা সবচেয়ে সহজ। তখনো সম্পদ অক্ষত, আর যাদের হক আছে তাদের সবার নাম বলা যায়, শিশুটির, বিধবার, দূরে থাকা আত্মীয়েরও।"
+          },
+          {
+            "en": "At-Tabari's image can stay with the reader too, though what is drawn from it here is again the article's own. A cleared table looks the same whether one person ate or everyone did, and only those who sat around it know. But this verse is spoken to the eaters, and to be told you devour is to learn that the One speaking has seen the table. 89:20 goes on to name the love behind the appetite, and 89:21 turns to the Day when the earth is pounded flat. While a person lives, a share swallowed along with one's own can still be counted out and handed back.",
+            "bn": "তাবারীর ছবিটাও পাঠকের সঙ্গে থেকে যেতে পারে, তবে তা থেকে এখানে যা বলা হচ্ছে তা আবারও এ লেখার নিজের কথা। একজন খেয়েছে না সবাই খেয়েছে, খালি দস্তরখান দেখে তা বোঝা যায় না। জানে শুধু যারা চারপাশে বসেছিল। কিন্তু এ আয়াত বলা হচ্ছে যারা খেয়েছে তাদেরই। 'তোমরা খেয়ে ফেল' শোনার মানে এটাও জেনে যাওয়া যে, যিনি বলছেন তিনি দস্তরখানটা দেখেছেন। এরপর ৮৯:২০ আয়াত নাম নেয় এই ক্ষুধার পেছনের ভালোবাসার, আর ৮৯:২১ আয়াত ফেরে সেই দিনের দিকে, যেদিন পৃথিবীকে গুঁড়িয়ে সমান করা হবে। মানুষ যতদিন বেঁচে আছে, নিজের ভাগের সঙ্গে গিলে ফেলা অন্যের ভাগ গুনে ফিরিয়ে দেওয়ার সুযোগ থাকে।"
+          }
+        ]
+      }
+    ]
+  },
   "89:20": {
     "sections": [
       {
