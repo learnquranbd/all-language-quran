@@ -63853,6 +63853,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Help make good a loss that no one should have to carry alone, give exactly what is due, and let the fear of Allah guard you in every matter of money.",
     "lessonBn": "যে ক্ষতি কারও একার বয়ে বেড়ানোর কথা নয়, তা পূরণে হাত লাগান, যার যতটুকু পাওনা ঠিক ততটুকুই দিন, আর টাকাপয়সার প্রতিটি ব্যাপারে আল্লাহর ভয়কে পাহারায় রাখুন।"
+  },
+  "18:16": {
+    "reflectionEn": "They have already let go of the gods their people serve. Now the next thing is said aloud: since you have left, take shelter in the cave. A cave is narrow and dark, yet the sentence does not stop there. It goes on to your Lord, who will spread His mercy over you and make your affair easy. And in the middle stands one small exception: they left everything their people worshipped, except Allah. Him they never left. When I walk away from something wrong, do I also check what I must keep hold of? And when the only way open to me looks small and closed in, do I still expect something wide from my Lord there?",
+    "reflectionBn": "জাতির উপাস্যদের তারা আগেই ছেড়ে দিয়েছে। এবার মুখে আসে পরের কথাটা: ছেড়েই যখন এসেছ, গুহায় গিয়ে আশ্রয় নাও। গুহা তো সরু, অন্ধকার। কথাটা কিন্তু সেখানে থামে না। এগিয়ে যায় তোমাদের রবের দিকে, যিনি তোমাদের উপর তাঁর রহমত বিছিয়ে দেবেন, তোমাদের ব্যাপারটা সহজ করে দেবেন। আর মাঝখানে আছে ছোট্ট এক ব্যতিক্রম: জাতি যা কিছুর ইবাদত করত, সব তারা ছেড়েছে, শুধু আল্লাহকে নয়। তাঁকে তারা কখনো ছাড়েনি। কোনো অন্যায় থেকে সরে আসার সময় আমি কি খেয়াল করি, কোন জিনিসটা আঁকড়ে রাখতে হবে? আর যখন খোলা থাকে শুধু ছোট্ট, চারদিক বন্ধ একটা পথ, তখনও কি আমি সেখানে আমার রবের কাছ থেকে বড় কিছুর আশা রাখি?",
+    "pointsEn": [
+      "What have I already left in my heart but not yet stepped away from in my daily life?",
+      "When I turned from something wrong, did any part of my worship slip away along with it?",
+      "Which lawful means is still open to me, and am I passing it over because it looks too small?",
+      "Do I speak of my Lord's mercy to a frightened friend with the same trust these words carry?",
+      "What do I ask Allah for in prayer, and then go on living as if He will not give it?"
+    ],
+    "pointsBn": [
+      "কোন জিনিসটা মন থেকে ছেড়ে দিয়েছি, অথচ রোজকার জীবনে এখনো তা থেকে সরে আসিনি?",
+      "কোনো অন্যায় থেকে ফেরার সময় আমার ইবাদতের কোনো অংশও কি তার সঙ্গে হারিয়ে গেছে?",
+      "কোন হালাল উপায়টা আমার সামনে এখনো খোলা, আর ছোট বলে আমি কি সেটাকে পাশ কাটিয়ে যাচ্ছি?",
+      "ভয় পাওয়া কোনো বন্ধুকে আমি কি আমার রবের রহমতের কথা এমন ভরসা নিয়ে শোনাতে পারি?",
+      "দোয়ায় আল্লাহর কাছে কী চাই, অথচ চলি এমনভাবে যেন তিনি তা দেবেন না?"
+    ],
+    "lessonEn": "When leaving a wrong costs you your footing, keep hold of your worship of Allah, take the lawful way still open, and expect His mercy where it leads.",
+    "lessonBn": "অন্যায় ছাড়তে গিয়ে পায়ের নিচের মাটি সরে গেলেও আল্লাহর ইবাদত আঁকড়ে থাকুন, যে হালাল পথ খোলা আছে তা ধরুন, আর সেখানেই তাঁর রহমতের আশা রাখুন।"
   }
 };
 

@@ -1515,6 +1515,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "18:16": {
+    "sections": [
+      {
+        "h": {
+          "en": "Who Is Talking Here?",
+          "bn": "কে কাকে বলছে?"
+        },
+        "p": [
+          {
+            "en": "Wa-idhi'tazaltumuhum: and when you have withdrawn from them. The speech of 18:14 and 18:15 was about Allah and about a people. Here someone turns and says you, and the verse does not say who is speaking. At-Tabari reads it as the words of some of the youths to others: when you, young men, have withdrawn from your people who took gods besides Allah. Al-Baghawi and as-Sa'di open the same way, some of them said to others, and al-Qurtubi's gist takes that form too.",
+            "bn": "ওয়া ইযি'তাযালতুমূহুম: আর তোমরা যখন তাদের ছেড়ে সরে এসেছ। ১৮:১৪ ও ১৮:১৫ আয়াতে কথা হচ্ছিল আল্লাহকে নিয়ে, আর এক জাতিকে নিয়ে। এখানে কেউ একজন সরাসরি 'তোমরা' বলছে, অথচ কে বলছে, আয়াত তা জানায় না। তাবারীর ব্যাখ্যায় এ কথা যুবকদেরই কয়েকজনের, অন্যদের উদ্দেশে: হে যুবকেরা, তোমাদের যে জাতি আল্লাহকে বাদ দিয়ে উপাস্য বানিয়ে নিয়েছে, তাদের ছেড়ে তোমরা যখন সরে এসেছ। বাগাভী ও সা'দীও এভাবেই শুরু করেন: তাদের কয়েকজন অন্যদের বলল। কুরতুবীও আয়াতের সারকথা দেন এই ভঙ্গিতেই।"
+          },
+          {
+            "en": "Al-Qurtubi also records two other views, each introduced with it was said. One makes it Allah's own word to them. The other gives it to their leader, whom Ibn 'Atiyya calls Yamlikha and al-Ghaznawi calls Maksalmina; how little weight such names can bear is told at 18:10. The choice changes how the end of the verse sounds. From a companion, your Lord will spread out His mercy is trust. From Allah, it is a promise. Al-Qurtubi argues for none of them, and neither does this article.",
+            "bn": "কুরতুবী আরও দুটি মত আনেন, দুটোই 'বলা হয়েছে' দিয়ে। একটি মতে এ হলো তাদের প্রতি আল্লাহর নিজের কথা। অন্যটিতে কথাটা তাদের নেতার। ইবন আতিয়্যার বর্ণনায় সেই নেতার নাম ইয়ামলিখা, গাযনাবীর মতে মাকসালমিনা। এসব নামের উপর কতটুকু ভর করা যায়, তা ১৮:১০ আয়াতের লেখায় আছে। বক্তা বদলালে আয়াতের শেষটুকুও অন্যরকম শোনায়। সঙ্গীর মুখে 'তোমাদের রব রহমত বিছিয়ে দেবেন' কথাটা ভরসা। আল্লাহর কথা হলে তা ওয়াদা। কুরতুবী এগুলোর কোনোটির পক্ষেই যুক্তি দেননি, এ লেখাও দিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Leaving a People, Leaving Their Gods",
+          "bn": "মানুষ ছেড়ে, উপাস্য ছেড়ে"
+        },
+        "p": [
+          {
+            "en": "The withdrawal has two objects. Wa-ma ya'buduna: and what they worship. At-Tabari explains the grammar: ma is in the accusative, joined to the pronoun hum, them, in i'tazaltumuhum. So one verb covers both. You withdrew from the people, and you withdrew from the gods they serve. Al-Qurtubi relays the same parsing from Ibn 'Atiyya. The people are named first, yet it was over those gods that the youths had parted from them, as their own words in 18:15 make clear.",
+            "bn": "তারা ছেড়ে এসেছিল দুটি জিনিস। ওয়া মা ইয়া'বুদূন: আর তারা যার ইবাদত করে। তাবারী বাক্যের গাঁথুনি বুঝিয়ে দেন। ই'তাযালতুমূহুম শব্দের শেষে যে 'হুম' আছে, মানে 'তাদের', মা শব্দটি তারই সঙ্গে জোড়া। তাই এক ক্রিয়া দুটিকেই ধরে: তোমরা সরে এসেছ সেই মানুষদের কাছ থেকে, আর সরে এসেছ তাদের উপাস্যদের কাছ থেকেও। কুরতুবী ইবন আতিয়্যা থেকেও একই বিশ্লেষণ আনেন। মানুষের কথা আগে এসেছে, অথচ যুবকেরা তাদের থেকে আলাদা হয়েছিল ওই উপাস্যদের কারণেই। ১৮:১৫ আয়াতে তাদের নিজেদের কথাতেই তা স্পষ্ট।"
+          },
+          {
+            "en": "Surah Maryam describes Ibrahim (AS) in almost the same words; the comparison is this article's own. In 19:48 he says that he withdraws from you and from what you call upon besides Allah, and 19:49 begins: so when he had withdrawn from them and from what they worship besides Allah. The verb is the same, and so are the two things left behind. What he was given in return is told at 19:49. One thing differs. Those verses say min duni llah, besides Allah; this one says illa llah, except Allah.",
+            "bn": "সূরা মারইয়ামে ইবরাহীম (আঃ)-এর কথা এসেছে প্রায় একই শব্দে। তুলনাটা এ লেখার নিজের। ১৯:৪৮ আয়াতে তিনি বলেন, আমি আপনাদের ছেড়ে সরে যাচ্ছি, আর আল্লাহকে বাদ দিয়ে আপনারা যাদের ডাকেন তাদের ছেড়েও। ১৯:৪৯ আয়াতের শুরু: তিনি যখন তাদের ছেড়ে সরে গেলেন, আর আল্লাহকে বাদ দিয়ে তারা যাদের ইবাদত করে তাদের ছেড়েও। ক্রিয়া একই, যে দুটি জিনিস পেছনে পড়ে রইল তা-ও একই। বদলে তিনি কী পেলেন, সে কথা ১৯:৪৯ আয়াতের লেখায় আছে। পার্থক্য একটি জায়গায়। ওই দুই আয়াতে আছে মিন দূনিল্লাহ, আল্লাহকে বাদ দিয়ে। এখানে আছে ইল্লাল্লাহ, আল্লাহ ছাড়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The One They Never Left",
+          "bn": "যাঁকে তারা কখনো ছাড়েনি"
+        },
+        "p": [
+          {
+            "en": "That small word raises a question. If the youths withdrew from what their people worshipped, except Allah, did their people worship Allah as well? Al-Qurtubi relays Ibn 'Atiyya's answer in two halves. Suppose the people they fled did not know Allah at all and held only their idols to be gods. Then the exception is munqati', disconnected: what is excepted does not belong to the group just named. Al-Qurtubi's commentary gives the sense: you did not give up His worship.",
+            "bn": "ছোট এই শব্দটি একটা প্রশ্ন তোলে। জাতি যা কিছুর ইবাদত করত, যুবকেরা তা ছেড়ে এসেছিল, 'আল্লাহ ছাড়া'। তাহলে কি তাদের জাতি আল্লাহরও ইবাদত করত? কুরতুবী ইবন আতিয়্যার জবাব আনেন দুই ভাগে। ধরা যাক, যাদের কাছ থেকে তারা পালিয়েছিল, তারা আল্লাহকে চিনতই না, উপাস্য বলে মানত শুধু মূর্তিকে। তাহলে ব্যতিক্রমটি মুনকাতি, মানে বিচ্ছিন্ন: যাঁকে আলাদা রাখা হলো, তিনি আগে বলা উপাস্যদের মধ্যে পড়েন না। কুরতুবীর ভাষায় অর্থ দাঁড়ায়: তোমরা তাঁর ইবাদত ছাড়োনি।"
+          },
+          {
+            "en": "Suppose instead that they knew Allah, as the Arabs did, but gave their idols a share with Him in worship. Then the exception is muttasil, connected, because the youths withdrew from everything the disbelievers worshipped except Allah. Al-Qurtubi adds a report that fits this, which Abu Nu'aym carries from 'Ata' al-Khurasani: the youths came from a people who worshipped Allah and worshipped gods along with Him, and they withdrew from the worship of those gods, not from the worship of Allah. Al-Baghawi explains the verse in the same way.",
+            "bn": "আর যদি ধরা হয়, আরবদের মতো তারাও আল্লাহকে চিনত, তবে ইবাদতে মূর্তিগুলোকে তাঁর শরিক করত? তাহলে ব্যতিক্রমটি মুত্তাসিল, মানে যুক্ত। কারণ কাফেররা যা কিছুর ইবাদত করত, যুবকেরা তার সবই ছেড়েছিল, শুধু আল্লাহকে নয়। এর সঙ্গে মেলে এমন একটি বর্ণনা কুরতুবী যোগ করেন, আবু নুআইম যা এনেছেন আতা আল-খুরাসানী থেকে: যুবকেরা ছিল এমন এক জাতির, যারা আল্লাহর ইবাদত করত, আবার তাঁর সঙ্গে অন্য উপাস্যেরও ইবাদত করত। যুবকেরা ওই উপাস্যদের ইবাদত ছেড়েছিল, আল্লাহর ইবাদত ছাড়েনি। বাগাভীও আয়াতটির ব্যাখ্যা করেন এভাবেই।"
+          },
+          {
+            "en": "At-Tabari's paraphrase needs neither label. He reads the words as your people, who worship gods other than Allah, and Ibn 'Atiyya too mentions a sense in which illa stands for ghayr, other than. The same question is asked of the words of Ibrahim (AS) in 26:77 and 43:27, and the articles on 26:76 and 43:26 set it out. What this people believed about Allah is left open here. What the youths did is clear on every reading: they left the gods, and they kept the worship of Allah.",
+            "bn": "তাবারীর ব্যাখ্যায় এ দুই নামের কোনোটিই লাগে না। তিনি কথাটা বোঝান এভাবে: তোমাদের জাতি, যারা আল্লাহ ছাড়া অন্য উপাস্যের ইবাদত করে। ইবন আতিয়্যাও এমন এক অর্থের কথা বলেন, যেখানে ইল্লা এসেছে গাইর অর্থে, মানে 'তিনি ছাড়া অন্য'। ব্যতিক্রমটি যুক্ত না বিচ্ছিন্ন, এ প্রশ্ন ২৬:৭৭ ও ৪৩:২৭ আয়াতে ইবরাহীম (আঃ)-এর কথা নিয়েও উঠেছে। ২৬:৭৬ ও ৪৩:২৬ আয়াতের লেখায় তার বিস্তার আছে। এই জাতি আল্লাহ সম্পর্কে ঠিক কী মানত, তা এখানে খোলা থাকে। যুবকেরা কী করেছিল, তা সব ব্যাখ্যাতেই পরিষ্কার: তারা উপাস্যগুলোকে ছেড়েছে, আল্লাহর ইবাদত ধরে রেখেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "First in Faith, Then in Body",
+          "bn": "আগে দ্বীনে, পরে দেহে আলাদা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir hears two departures in the verse, one already made and one still to make. When you have parted from them and opposed them in your religion, over their worship of others than Allah, then part from them in your bodies too. The first had been spoken aloud in 18:14 and 18:15; the second is what the cave is for. As-Sa'di counts both as already done: once you have withdrawn from your people in your bodies and your religion, nothing remains but to escape their harm.",
+            "bn": "ইবন কাসীর এ আয়াতে দুটি বিচ্ছেদ দেখেন, একটি হয়ে গেছে, আরেকটি বাকি। তোমরা যখন দ্বীনে তাদের থেকে আলাদা হয়েছ, আল্লাহ ছাড়া অন্যের ইবাদতে তাদের বিরোধিতা করেছ, তখন দেহেও তাদের থেকে আলাদা হও। প্রথমটির কথা ১৮:১৪ ও ১৮:১৫ আয়াতে মুখেই বলা হয়ে গেছে। দ্বিতীয়টির জন্যই গুহা। সা'দী দুটোকেই হয়ে যাওয়া ধরেন: দেহে আর দ্বীনে জাতির কাছ থেকে তোমাদের সরে আসা যখন হয়ে গেছে, তখন তাদের অনিষ্ট থেকে বাঁচা ছাড়া আর কিছু বাকি নেই।"
+          },
+          {
+            "en": "As-Sa'di then explains why nothing else remained, and two doors close in turn. They had no way to fight their people, and no way to stay on among them while holding a different religion. What was left was to take up the means that lead to safety. Ma'arif al-Qur'an, citing Ibn Kathir, adds that they left a city in which it was not possible to worship Allah, and calls this the way of all prophets, who migrate from such places to a place where worship can be done.",
+            "bn": "আর কিছু কেন বাকি ছিল না, সা'দী তা-ও বলেন। একে একে দুটি পথই বন্ধ হয়ে যায়। জাতির সঙ্গে লড়ার উপায় তাদের ছিল না। আবার ভিন্ন দ্বীন নিয়ে তাদের মাঝে থেকে যাওয়ার উপায়ও ছিল না। বাকি রইল শুধু সেই উপায় ধরা, যা বাঁচার দিকে নিয়ে যায়। মাআরিফুল কুরআন ইবন কাসীরের বরাতে যোগ করে: তারা এমন এক শহর ছেড়েছিল, যেখানে আল্লাহর ইবাদত করা সম্ভব ছিল না। মাআরিফ একে বলে সব নবীর পথ: এমন জায়গা থেকে তাঁরা হিজরত করেন সেখানে, যেখানে ইবাদত করা যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Since You Have Left, Go",
+          "bn": "ছেড়েই যখন এসেছ, এবার চলো"
+        },
+        "p": [
+          {
+            "en": "Fa'wu ila l-kahf: then take refuge in the cave. At-Tabari says this command answers the idh at the head of the verse, as if the sense were: since you have withdrawn from your people, take refuge in the cave. He compares it to the saying, since you have sinned, ask Allah's forgiveness and turn to Him in repentance. As repentance is the next thing due after a sin, shelter was the next thing due after this parting.",
+            "bn": "ফা'উ ইলাল কাহফ: তবে গুহায় আশ্রয় নাও। তাবারী বলেন, এ আদেশ আয়াতের শুরুর 'ইয' শব্দটির জবাব। কথাটা যেন এমন: তোমরা যেহেতু জাতিকে ছেড়ে সরে এসেছ, তাই গুহায় আশ্রয় নাও। তিনি তুলনা দেন এই কথার সঙ্গে: তুমি যেহেতু গুনাহ করেছ, তাই আল্লাহর কাছে মাফ চাও আর তাঁর কাছে তওবা করো। গুনাহের পর যেমন তওবার পালা, এই সরে আসার পর তেমনি আশ্রয়ের পালা।"
+          },
+          {
+            "en": "The command itself is plain. Al-Baghawi and al-Muyassar gloss it as seek shelter there, and as-Sa'di as join yourselves to it and hide in it. Al-Muyassar adds what the shelter was for: the worship of your Lord alone. So the cave is more than a place to be safe in; it is where the worship they had kept could go on. The verse says al-kahf, the cave, the same word as in 18:10, and gives it no name and no place. Why that silence is enough is told at 18:11.",
+            "bn": "আদেশটি সাদাসিধে। বাগাভী ও মুয়াসসার অর্থ করেন: সেখানে গিয়ে আশ্রয় নাও। সা'দী বলেন: গুহায় গিয়ে ওঠো, সেখানে লুকিয়ে থাকো। মুয়াসসার আশ্রয়ের উদ্দেশ্যটাও বলে দেয়: শুধু তোমাদের রবের ইবাদতের জন্য। গুহা তাই কেবল নিরাপদ থাকার জায়গা নয়। যে ইবাদত তারা ধরে রেখেছিল, তা চালিয়ে যাওয়ারও জায়গা। আয়াতে শব্দটি আল-কাহফ, ১৮:১০ আয়াতেও তা-ই। গুহাটির নাম বা ঠিকানা আয়াত দেয় না। এই নীরবতাই কেন যথেষ্ট, সে কথা ১৮:১১ আয়াতের লেখায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mercy Unrolled Over Them",
+          "bn": "তাদের উপর বিছানো রহমত"
+        },
+        "p": [
+          {
+            "en": "Yanshur lakum rabbukum min rahmatihi: your Lord will spread out for you of His mercy. At-Tabari, Ibn Kathir, al-Baghawi and al-Muyassar all explain yanshur with the same verb, yabsut, He extends. What the mercy does, each says in his own way. Ibn Kathir: a mercy by which He hides you from your people. At-Tabari: He makes easy for you the way out of what the king, hunting you to put you to the trial, has thrown at you. Al-Muyassar looks further, to a mercy that covers you in both worlds.",
+            "bn": "ইয়ানশুর লাকুম রাব্বুকুম মির রাহমাতিহী: তোমাদের রব তোমাদের জন্য তাঁর রহমত থেকে বিছিয়ে দেবেন। তাবারী, ইবন কাসীর, বাগাভী ও মুয়াসসার, সবাই ইয়ানশুর শব্দটি বোঝান একই ক্রিয়া দিয়ে: ইয়াবসুত, তিনি প্রসারিত করবেন। সেই রহমত কী করবে, তা বলেন একেকজন একেকভাবে। ইবন কাসীর: এমন রহমত, যা দিয়ে তিনি জাতির কাছ থেকে তোমাদের আড়াল করবেন। তাবারী: ফিতনায় ফেলার জন্য রাজা তোমাদের খুঁজছে, তোমাদের যে বিপদে ফেলেছে, তা থেকে বেরোনোর পথ তিনি সহজ করে দেবেন। মুয়াসসার তাকায় আরও দূরে: এমন রহমত, যা দুই জাহানেই তোমাদের ঢেকে রাখবে।"
+          },
+          {
+            "en": "The king searched for them, Ibn Kathir writes, and it is said that Allah kept their news from him. Beside this he sets another cave, Thawr, where the Prophet ﷺ sheltered with Abu Bakr (RA) while Quraysh passed close by and did not find them. What was said between the two of them there is in Sahih al-Bukhari (3653), and the article on 9:40 gives its wording. The story of that cave, Ibn Kathir writes, is nobler, greater and more wondrous than theirs. No commentary read here attaches a sound hadith to 18:16 itself.",
+            "bn": "ইবন কাসীর লেখেন, রাজা তাদের খুঁজেছিল। বলা হয়, আল্লাহ তাদের খবর তার কাছে গোপন রেখেছিলেন। এর পাশে তিনি রাখেন আরেক গুহার কথা, সাওর। সেখানে নবী ﷺ আশ্রয় নিয়েছিলেন আবু বকর (রাঃ)-কে সঙ্গে নিয়ে। কুরাইশের লোকেরা পাশ দিয়েই গেছে, তাঁদের খুঁজে পায়নি। সেখানে দুজনের মধ্যে যে কথা হয়েছিল, তা সহীহ বুখারীতে আছে (৩৬৫৩), আর ৯:৪০ আয়াতের লেখায় তার শব্দগুলো দেওয়া আছে। ইবন কাসীর লেখেন, সাওরের ঘটনা এ ঘটনার চেয়েও মর্যাদাবান, মহান ও বিস্ময়কর। এখানে দেখা কোনো তাফসীরই সরাসরি ১৮:১৬ আয়াতের সঙ্গে কোনো সহীহ হাদীস জুড়ে দেয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mirfaq, the Help at Hand",
+          "bn": "মিরফাক, হাতের কাছের সহায়"
+        },
+        "p": [
+          {
+            "en": "Wa-yuhayyi' lakum min amrikum mirfaqa: and He will make ready for you, out of your affair, a mirfaq. At-Tabari sets the scene. The affair is the grief and distress you are in, out of fear for yourselves and your religion, and a mirfaq is anything you can draw help from. Al-Baghawi says: what your ease and comfort come back to. Al-Muyassar brings it down to daily needs, the means of living that will be of use to you in your life. Ibn Kathir keeps it short: something you can benefit from.",
+            "bn": "ওয়া ইউহাইয়ি' লাকুম মিন আমরিকুম মিরফাকা: আর তোমাদের ব্যাপারটা থেকে তোমাদের জন্য মিরফাক প্রস্তুত করে দেবেন। তাবারী অবস্থাটা খুলে বলেন। 'ব্যাপার' হলো নিজেদের প্রাণ আর দ্বীনের ভয়ে তোমরা যে দুশ্চিন্তা ও কষ্টে আছ। আর মিরফাক হলো এমন যেকোনো জিনিস, যা থেকে তোমরা সহায়তা পাও। বাগাভীর ভাষায়: যার কাছে তোমাদের সহজতা আর আরাম ফিরে আসে। মুয়াসসার অর্থটা নামিয়ে আনে রোজকার প্রয়োজনে: জীবন চালানোর যে উপকরণ তোমাদের কাজে লাগবে। ইবন কাসীর বলেন অল্প কথায়: এমন কিছু, যা থেকে তোমরা উপকার পাবে।"
+          },
+          {
+            "en": "The word is recited in two ways. Al-Baghawi says Abu Ja'far, Nafi' and Ibn 'Amir read marfiqa, the others mirfaqa, and that the meaning is the same. At-Tabari agrees that whoever recites either one is right, though he himself chooses mirfaqa as the more eloquent and better known form among the Arabs. Al-Qurtubi notes that the human elbow carries this name too. This article adds a link of its own: murtafaqa, from the same root, closes 18:29 as an evil resting place and 18:31 as a good one.",
+            "bn": "শব্দটি পড়া হয় দুইভাবে। বাগাভী জানান, আবু জাফর, নাফি ও ইবন আমির পড়েন মারফিকা, অন্যরা মিরফাকা, আর দুটোর অর্থ একই। তাবারীও বলেন, যে যেটাই পড়ুক, সে সঠিক। তবে তিনি নিজে বেছে নেন মিরফাকা, কারণ আরবদের কাছে সেটিই বেশি বিশুদ্ধ ও বেশি পরিচিত। কুরতুবী বলেন, মানুষের কনুইয়ের নামও এই শব্দেই। এ লেখা নিজের থেকে একটি মিল যোগ করছে: একই ধাতুর শব্দ মুরতাফাকা, যা ১৮:২৯ আয়াতের শেষে মন্দ বিশ্রামস্থল, আর ১৮:৩১ আয়াতের শেষে সুন্দর বিশ্রামস্থল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Prayer Returns as Trust",
+          "bn": "দোয়া ফিরে এল ভরসা হয়ে"
+        },
+        "p": [
+          {
+            "en": "Set this verse beside 18:10; the word-for-word comparison is this article's own. There the youths ask: give us from Yourself mercy, and make ready for us, out of our affair, right guidance. Here the key words come back: of His mercy, He will make ready for you, out of your affair. Us has become you, and a request has become an expectation. The last word differs: the prayer has rashad, right guidance, this verse mirfaq, ease. If the youths are speaking, what they beg of Allah there, they encourage each other to expect here.",
+            "bn": "আয়াতটিকে ১৮:১০ আয়াতের পাশে রাখুন। শব্দে শব্দে এই তুলনা এ লেখার নিজের। সেখানে যুবকেরা চাইছে: তোমার কাছ থেকে আমাদের রহমত দাও, আর আমাদের ব্যাপারটা থেকে আমাদের জন্য সঠিক পথ প্রস্তুত করে দাও। এখানে মূল শব্দগুলোই ফিরে আসে: তাঁর রহমত থেকে, তোমাদের ব্যাপারটা থেকে, তিনি প্রস্তুত করে দেবেন। 'আমাদের' হয়ে গেছে 'তোমাদের', চাওয়া হয়ে গেছে আশা। শেষ শব্দটি আলাদা: দোয়ায় ছিল রাশাদ, সঠিক পথ, এখানে আছে মিরফাক, সহজতা। কথাটা যদি যুবকদেরই হয়, তবে সেখানে তারা আল্লাহর কাছে যা চাইছে, এখানে তারই আশায় একে অন্যকে সাহস দিচ্ছে।"
+          },
+          {
+            "en": "As-Sa'di too recalls that prayer here. They gave up any claim to power or strength of their own, he says, turned to Allah to set their affair right and prayed to Him for it, and with this they joined trust that Allah would do it. Al-Qurtubi's summary runs close to this: let us make the cave our shelter and rely on Allah. He adds that all of it is a prayer about this world, while about their hereafter they already had confidence in Allah.",
+            "bn": "সা'দীও এখানে ওই দোয়াটি মনে করিয়ে দেন। তিনি বলেন, তারা দুটি দিক এক করেছিল। একদিকে নিজেদের শক্তি-সামর্থ্যের দাবি ছেড়ে দেওয়া, নিজেদের ব্যাপার ঠিক করতে আল্লাহর আশ্রয় নেওয়া আর তাঁর কাছে সেটাই চাওয়া। অন্যদিকে এই ভরসা যে আল্লাহ তা করবেন। কুরতুবীর সারকথাও এর কাছাকাছি: চলো গুহাকে ঠিকানা বানাই আর আল্লাহর উপর ভরসা করি। তিনি যোগ করেন, এ সবই দুনিয়ার বিষয়ে দোয়া। আখিরাতের ব্যাপারে আল্লাহর উপর তাদের আস্থা আগে থেকেই ছিল।"
+          },
+          {
+            "en": "The trust was met. As-Sa'di lists how: Allah spread His mercy over them and made ease ready in their affair. He guarded their religion and their bodies, made them a sign of His to His creation, and spread a good name for them, which as-Sa'di counts as part of the mercy. He eased every means for them, down to the place where they slept, which was as well protected as a place could be. The sun that kept clear of them is in 18:17, and the turning of their bodies is told at 18:18.",
+            "bn": "তাদের ভরসা বৃথা যায়নি। কীভাবে, সা'দী তা এক এক করে বলেন। আল্লাহ তাদের উপর রহমত বিছিয়ে দিলেন, তাদের ব্যাপারে সহজতা তৈরি করে দিলেন। তাদের দ্বীন ও দেহ দুটোই রক্ষা করলেন, সৃষ্টির সামনে তাদের বানালেন নিজের এক নিদর্শন। তাদের সুনাম ছড়িয়ে দিলেন, সা'দীর কাছে সেটাও ওই রহমতেরই অংশ। প্রতিটি উপায় তাদের জন্য সহজ করলেন, এমনকি তাদের ঘুমের জায়গাটাও ছিল যতটা সম্ভব সুরক্ষিত। সূর্য কীভাবে তাদের এড়িয়ে যেত, তা আছে ১৮:১৭ আয়াতে। ঘুমের মধ্যে তাদের পাশ ফেরানোর কথা ১৮:১৮ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What This Leaving Does Not Teach",
+          "bn": "এ ছেড়ে আসা যা শেখায় না"
+        },
+        "p": [
+          {
+            "en": "The verse speaks of a people in the past who worshipped idols, and of a few young believers whom 18:20 shows in fear of being stoned or forced back into their people's religion. It licenses nothing against any living person or community: no labelling, no cutting off, no harm. Nor does it offer leaving family or society as a way of life. The youths left when both of as-Sa'di's doors had closed, and the limits the commentators set on withdrawal are told at 18:10 and 18:15.",
+            "bn": "আয়াতটি বলছে অতীতের এক মূর্তিপূজারী জাতির কথা, আর অল্প কয়েকজন ঈমানদার যুবকের কথা। ১৮:২০ আয়াত দেখায়, তাদের ভয় ছিল পাথর মেরে হত্যার, কিংবা জোর করে জাতির ধর্মে ফিরিয়ে নেওয়ার। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না: না কাউকে তকমা দেওয়ার, না সম্পর্ক কাটার, না ক্ষতি করার। পরিবার বা সমাজ ছেড়ে যাওয়াকেও এটি জীবনের নিয়ম বানায় না। যুবকেরা সরে গিয়েছিল সা'দীর বলা দুটি পথই বন্ধ হওয়ার পর। সরে থাকার যে সীমা তাফসীরকারেরা টেনেছেন, তা আছে ১৮:১০ ও ১৮:১৫ আয়াতের লেখায়।"
+          },
+          {
+            "en": "What does carry over is the order inside the verse. False worship was left; the worship of Allah was not. Then came a cave, and the words say nothing of how the mercy would arrive or what shape the ease would take. They say only whose mercy it is. A right step may leave you with less in your hands than you had before it. When it does, take the lawful means still open to you, ask Allah to set your affair right, and expect good from your Lord.",
+            "bn": "সঙ্গে নেওয়ার মতো জিনিস হলো আয়াতের ভেতরের ক্রমটা। মিথ্যা উপাসনা ছাড়া হলো, আল্লাহর ইবাদত ছাড়া হলো না। তারপর সামনে এল গুহা। রহমত কীভাবে আসবে, সহজতা কোন চেহারা নেবে, কথাগুলোতে তার কিছুই বলা নেই। বলা আছে শুধু, রহমতটা কার। সঠিক কোনো পদক্ষেপের পর আপনার হাতে আগের চেয়ে কম থাকতে পারে। তখন যে হালাল উপায় এখনো খোলা আছে তা ধরুন, নিজের ব্যাপারটা ঠিক করে দিতে আল্লাহর কাছে চান, আর আপনার রবের কাছ থেকে ভালো কিছুরই আশা রাখুন।"
+          }
+        ]
+      }
+    ]
+  },
   "18:18": {
     "sections": [
       {
