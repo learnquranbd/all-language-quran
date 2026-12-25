@@ -1891,6 +1891,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "71:26": {
+    "sections": [
+      {
+        "h": {
+          "en": "Ten Words, One Request",
+          "bn": "দশ শব্দে একটি চাওয়া"
+        },
+        "p": [
+          {
+            "en": "Wa-qala Nuhun rabbi la tadhar 'ala al-ardi mina al-kafirina dayyara: and Nuh said, my Lord, do not leave upon the earth, from among the disbelievers, a single dweller. The verse is ten Arabic words. The one before it, 71:25, has already told how his people were drowned; this one goes back to his voice before the water came. It is the third time the surah names him, after 71:1 and 71:21, and the third of four verses in which he says my Lord: 71:5, 71:21, here and 71:28.",
+            "bn": "ওয়া কালা নূহুন রব্বি লা তাযার আলাল আরদি মিনাল কাফিরীনা দাইয়ারা: আর নূহ বললেন, হে আমার রব, কাফিরদের মধ্য থেকে পৃথিবীর বুকে একজন বাসিন্দাও রেখো না। আরবিতে দশটি শব্দ। এর আগের আয়াত ৭১:২৫ বলে দিয়েছে তাঁর কওম কীভাবে ডুবে গেল। এই আয়াত ফিরে যায় পানি আসার আগের সময়ে, তাঁর নিজের কণ্ঠে। ৭১:১ ও ৭১:২১ আয়াতের পর এই নিয়ে তৃতীয়বার সূরাটি তাঁর নাম নিল। সূরার যে চারটি আয়াতে তিনি 'হে আমার রব' বলে ডাকেন, এটি তার তৃতীয়। বাকিগুলো ৭১:৫, ৭১:২১ ও ৭১:২৮।"
+          },
+          {
+            "en": "The verb has already been heard in this surah, from other mouths. In 71:23 those who refused him say la tadharunna, never leave your gods. Here Nuh (AS) says la tadhar, do not leave, and says it to Allah. They told people to cling to what could not help them; he asks Him who truly can. Setting the two side by side is this page's observation, not a commentator's. His own reason follows in 71:27: if You leave them, they will lead Your servants astray. As-Sa'di's short note on this verse ends by pointing there.",
+            "bn": "এই ক্রিয়াটি সূরায় আগেও শোনা গেছে, তবে অন্যদের মুখে। ৭১:২৩ আয়াতে যারা তাঁকে ফিরিয়ে দিয়েছিল তারা বলে, লা তাযারুন্না, তোমাদের উপাস্যদের কখনো ছেড়ো না। এখানে নূহ (আঃ) বলেন লা তাযার, রেখো না, আর বলেন আল্লাহকে। তারা মানুষকে এমন কিছু আঁকড়ে থাকতে বলেছিল যা কোনো কাজে আসে না। তিনি চান তাঁর কাছে, যিনি সত্যিই পারেন। দুটি কথা পাশাপাশি রাখা এই লেখার নিজের পর্যবেক্ষণ, কোনো তাফসীরকারের নয়। তাঁর নিজের কারণটা আসে ৭১:২৭ আয়াতে: তুমি এদের ছেড়ে দিলে এরা তোমার বান্দাদের পথহারা করবে। এ আয়াতে সা'দীর ছোট্ট টীকাটি শেষ হয় সেদিকেই ইশারা করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Dayyar, the One Who Moves About",
+          "bn": "দাইয়ার মানে যে ঘোরাফেরা করে"
+        },
+        "p": [
+          {
+            "en": "The last word carries the verse. At-Tabari explains dayyar as one who goes round on the earth, going and coming on it. Al-Baghawi says nearly the same, anyone who goes round on the earth, so that he goes and comes, and traces the word to dawaran, turning. As-Sa'di needs only a phrase: one who goes round on the face of the earth. The Muyassar joins two verbs, anyone alive on the earth who goes round and moves. On this reading the word draws a person by his steps, someone up and about in the world.",
+            "bn": "আয়াতের ভার বহন করে শেষ শব্দটি। তাবারীর ব্যাখ্যায় দাইয়ার সে, যে পৃথিবীতে ঘোরে, সেখানে যায় আর আসে। বাগাভীও প্রায় একই কথা বলেন: পৃথিবীতে ঘোরে এমন যে-কেউ, যে যায় আর আসে। শব্দটির মূল তিনি ধরেন দাওয়ারান, মানে ঘোরা। সা'দীর লাগে একটি বাক্যাংশ: যে পৃথিবীর বুকে ঘুরে বেড়ায়। মুয়াসসার দুটি ক্রিয়া জুড়ে দেয়: পৃথিবীতে জীবিত যে-কেউ, যে ঘোরে আর নড়াচড়া করে। এভাবে পড়লে শব্দটি মানুষকে আঁকে তার পায়ের চলা দিয়ে। সে এমন একজন, যে দুনিয়ায় চলেফিরে বেড়াচ্ছে।"
+          },
+          {
+            "en": "At-Tabari also shows how the word was built. It began as daywar, on the pattern fay'al, from turning. A ya and a waw met, the ya came first and had no vowel, and the two merged into one doubled ya. Al-Qurtubi gives the same account, and both compare qayyam, which was once qaywam. Al-Qurtubi adds a test: had the pattern been fa''al, the word would have come out as dawwar. This is the only verse of the Qur'an in which dayyar occurs, and at-Tabari explains it from the speech of the Arabs.",
+            "bn": "শব্দটি কীভাবে গড়ে উঠল, তাবারী তাও দেখান। ঘোরা অর্থের ধাতু থেকে ফাই'আল ছাঁচে এটি ছিল দাইওয়ার। সেখানে ইয়া আর ওয়াও পাশাপাশি এল, ইয়া ছিল আগে আর তাতে কোনো স্বর ছিল না। তাই দুটি মিশে হলো একটি দ্বিত্ব ইয়া। কুরতুবীও একই বিবরণ দেন, আর দুজনেই তুলনা টানেন কাইয়াম শব্দের সঙ্গে, যা আগে ছিল কাইওয়াম। কুরতুবী একটা পরীক্ষাও যোগ করেন: ছাঁচটা ফা'আল হলে শব্দটি হতো দাওওয়ার। কুরআনে দাইয়ার শব্দটি এসেছে কেবল এই আয়াতে, আর তাবারী তা ব্যাখ্যা করেন আরবদের মুখের কথা থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A House, an Owner, or Anyone",
+          "bn": "ঘর, ঘরের মালিক, নাকি যে-কেউ"
+        },
+        "p": [
+          {
+            "en": "Another road leads to the word through dar, a house. Ibn Kathir quotes as-Suddi: the dayyar is the one who lives in the house. Al-Qurtubi gives as-Suddi's gloss too. Al-Baghawi cites Ibn Qutayba, who takes the origin of the word to be dar, so that it means one who settles in a house. Al-Qurtubi reports that view as well, under the name al-Qutabi, and adds, under it is said, the owner of the house. Ad-Dahhak, in Ibn Kathir, gives the shortest gloss of all: one.",
+            "bn": "শব্দটিতে পৌঁছানোর আরেকটা পথ আছে, দার বা ঘর দিয়ে। ইবন কাসীর সুদ্দীর কথা আনেন: দাইয়ার সে, যে ঘরে বাস করে। সুদ্দীর এই ব্যাখ্যা কুরতুবীও দেন। বাগাভী ইবন কুতাইবার কথা বলেন, যাঁর মতে শব্দটির মূল হলো দার, তাই এর মানে যে ঘরে এসে থাকে। কুরতুবীও মতটি উল্লেখ করেন, কুতাবী নামে, আর 'বলা হয়' বলে যোগ করেন: ঘরের মালিক। ইবন কাসীরের আনা দাহহাকের ব্যাখ্যাটি সবচেয়ে ছোট: একজন।"
+          },
+          {
+            "en": "One road looks at a person's feet, the other at his address. None of the commentaries read here makes a quarrel of it, and the sense they reach is close. Al-Qurtubi illustrates the house reading with something people say, ma bid-dari dayyar, there is no dayyar in the house, and explains the word there as ahad, anyone. So the one who walks the earth and the one who stays at home both come down to a single person, and the request is that not even one be left.",
+            "bn": "এক পথ তাকায় মানুষের পায়ের দিকে, অন্যটা তার ঠিকানার দিকে। এখানে পড়া তাফসীরগুলোর কোনোটিই এ নিয়ে বিবাদে যায় না, আর অর্থও গিয়ে দাঁড়ায় কাছাকাছি জায়গায়। ঘরের অর্থটি বোঝাতে কুরতুবী মানুষের মুখে চলা একটা কথা আনেন: মা বিদ্দারি দাইয়ার, ঘরে কোনো দাইয়ার নেই। সেখানে শব্দটির মানে তিনি বলেন আহাদ, অর্থাৎ কেউ। তাই যে পৃথিবীতে হেঁটে বেড়ায় আর যে ঘরে থাকে, দুজনেই শেষে গিয়ে দাঁড়ায় একজন মানুষে। আর চাওয়াটা হলো, সেই একজনও যেন না থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No One Left to Whistle",
+          "bn": "শিস দেওয়ারও কেউ নেই"
+        },
+        "p": [
+          {
+            "en": "At-Tabari sets the word among its companions in the speech of the Arabs. Of an empty place, he says, they say: there is no dayyar in it, no 'arib, no one to whistle, no one to blow on a kindling fire. By all such phrases, he explains, they mean that nobody is there. The last two phrases listen for small signs of life, a whistle, a breath on a flame, and report that there are none. Every one of his examples is a negative, as the verse itself is.",
+            "bn": "আরবদের কথায় শব্দটি কাদের সঙ্গে চলে, তাবারী তা দেখান। কোনো জায়গা ফাঁকা হলে তারা বলে: সেখানে কোনো দাইয়ার নেই, আরীব নেই, শিস দেওয়ার কেউ নেই, আগুনে ফুঁ দেওয়ারও কেউ নেই। এসব কথার একটাই মানে, তিনি বলেন: সেখানে কেউ নেই। শেষের দুটি কথা যেন কান পেতে জীবনের ছোট ছোট চিহ্ন খোঁজে, একটা শিস, আগুনে একটা ফুঁ, আর জানায় যে কিছুই নেই। তাঁর প্রতিটি উদাহরণই না-সূচক, আয়াতটি নিজেও যেমন।"
+          },
+          {
+            "en": "Ibn Kathir names what this does to the sentence: it is one of the forms that stress a negation. His paraphrase is, do not leave on the face of the earth a single one of them, and the abridged English adds, not even a lone individual. The words from among the disbelievers say whom the request concerns. As for how far the water reached, this page claims nothing; the reflection on 69:11 sets out what the commentators say about it and stops there.",
+            "bn": "এতে বাক্যটির কী হয়, ইবন কাসীর তা বলেন: না-কে জোরালো করার যেসব ভঙ্গি আছে, এ তারই একটি। তাঁর ভাষায় অর্থ দাঁড়ায়, পৃথিবীর বুকে তাদের একজনকেও রেখো না। সংক্ষিপ্ত ইংরেজি সংস্করণ যোগ করে, একা কোনো মানুষকেও না। 'কাফিরদের মধ্য থেকে' কথাটি জানিয়ে দেয় চাওয়াটা কাদের নিয়ে। পানি কতদূর পৌঁছেছিল, সে ব্যাপারে এই লেখা কোনো দাবি করে না। ৬৯:১১ আয়াতের আলোচনায় তাফসীরকারদের কথাগুলো আছে, আর সেখানেই তা থেমেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What He Knew When He Asked",
+          "bn": "চাওয়ার সময় যা তাঁর জানা ছিল"
+        },
+        "p": [
+          {
+            "en": "The commentators tie the request to knowledge. The Muyassar places it after he had despaired of his people. At-Tabari and al-Qurtubi connect it with what Allah had revealed to him, that none of his people would believe except those who already had, the words of 11:36. Al-Baghawi, on 71:27, says Allah told him that they would not believe and would have no believing child. As-Sa'di and Ibn Kathir, on that same verse, point to his long experience of them. The reflection on 71:28 gives the reports on timing, and the one on 11:36 the difference over which came first, prayer or revelation.",
+            "bn": "তাফসীরকারেরা এই চাওয়াকে জানার সঙ্গে বেঁধে দেন। মুয়াসসার একে রাখে কওমের ব্যাপারে তাঁর নিরাশ হওয়ার পরে। তাবারী ও কুরতুবী একে জোড়েন তাঁর কাছে আসা ওহীর সঙ্গে: যারা ঈমান এনেছে তারা ছাড়া তাঁর কওমের আর কেউ ঈমান আনবে না, যা ১১:৩৬ আয়াতের কথা। ৭১:২৭ আয়াতের আলোচনায় বাগাভী বলেন, আল্লাহ তাঁকে জানিয়েছিলেন যে তারা ঈমান আনবে না, আর তাদের ঘরে কোনো মু'মিন সন্তানও আসবে না। ঐ একই আয়াতে সা'দী ও ইবন কাসীর বলেন তাদের সঙ্গে তাঁর দীর্ঘ অভিজ্ঞতার কথা। সময় নিয়ে বর্ণনাগুলো আছে ৭১:২৮ আয়াতের আলোচনায়। দোয়া আগে নাকি ওহী আগে, সেই মতভেদ আছে ১১:৩৬ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "He also names whom he fears for, in 71:27: they will lead Your servants astray. At-Tabari takes Your servants to be those who had already believed, whom the others would bar from Allah's path, and the Muyassar agrees. Ibn Kathir takes them to be those Allah would create after them. The first reading thinks of the believers beside him, the second of people not yet born. As-Sa'di puts the harm on both sides: their staying was nothing but corruption, for themselves and for others. On any of these readings the request looks past Nuh's own hurt to someone else's faith.",
+            "bn": "কাদের জন্য তাঁর ভয়, ৭১:২৭ আয়াতে তিনি তা-ও বলেন: এরা তোমার বান্দাদের পথহারা করবে। তাবারীর মতে 'তোমার বান্দা' মানে যারা আগেই ঈমান এনেছে, এরা তাদের আল্লাহর পথ থেকে আটকে দেবে। মুয়াসসারও তাই বলে। ইবন কাসীরের মতে তারা সেই মানুষ, যাদের আল্লাহ এদের পরে সৃষ্টি করবেন। প্রথম ব্যাখ্যা ভাবে তাঁর পাশে থাকা মু'মিনদের কথা, দ্বিতীয়টি ভাবে যারা তখনো জন্মায়নি তাদের কথা। সা'দী ক্ষতিটা দেখান দুই দিকেই: এদের থেকে যাওয়া ছিল নিছক ফাসাদ, নিজেদের জন্যও, অন্যদের জন্যও। যে ব্যাখ্যাই নেওয়া হোক, নূহ (আঃ)-এর চাওয়া নিজের কষ্ট ছাড়িয়ে তাকিয়ে আছে অন্যের ঈমানের দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Reply, and What Is Reported",
+          "bn": "জবাব এলো, আর যা বর্ণিত আছে"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir follows the request straight to its answer. Allah responded to him, he writes, and destroyed the disbelievers on the face of the earth, even a son of Nuh (AS) who had kept himself apart from his father, and He saved those who believed and were carried in the ship. As-Sa'di, on 71:27, says it in a line: He drowned them all, and saved Nuh and the believers with him. What father and son said to each other belongs to 11:42 and 11:43, and it is not retold here.",
+            "bn": "ইবন কাসীর চাওয়া থেকে সোজা চলে যান জবাবে। তিনি লেখেন, আল্লাহ তাঁর ডাকে সাড়া দিলেন আর পৃথিবীর বুকের কাফিরদের ধ্বংস করলেন, এমনকি নূহ (আঃ)-এর সেই ছেলেকেও, যে বাবার কাছ থেকে নিজেকে সরিয়ে রেখেছিল। আর যারা ঈমান এনে নৌকায় উঠেছিল, তাদের তিনি বাঁচালেন। ৭১:২৭ আয়াতে সা'দী কথাটা বলেন এক বাক্যে: আল্লাহ তাদের সবাইকে ডুবিয়ে দিলেন, আর নূহ ও তাঁর সঙ্গের মু'মিনদের রক্ষা করলেন। বাবা আর ছেলে একে অন্যকে যা বলেছিলেন তা আছে ১১:৪২ ও ১১:৪৩ আয়াতে, এখানে তা আবার বলা হলো না।"
+          },
+          {
+            "en": "What of the children? Qatada, in al-Qurtubi, says no child was among them at the time of the punishment. Muhammad ibn Ka'b, Muqatil and others say their women had been made barren seventy years before it, or, it is said, forty. Al-Baghawi agrees that no child was there: 25:37 ties the drowning to denying the messengers, and denial is not found in children. Al-Hasan and Abu al-'Aliya differ, holding that Allah took the children without punishment and then destroyed the others by punishment. This page settles none of this.",
+            "bn": "আর শিশুরা? কুরতুবীর আনা কাতাদার কথা হলো, আযাবের সময় তাদের মধ্যে কোনো শিশু ছিল না। মুহাম্মাদ ইবন কা'ব, মুকাতিল ও আরও কয়েকজন বলেন, আযাবের সত্তর বছর আগে, কারও মতে চল্লিশ বছর আগে, তাদের নারীদের বন্ধ্যা করে দেওয়া হয়েছিল। বাগাভীও বলেন, কোনো শিশু সেখানে ছিল না: ২৫:৩৭ আয়াত ডুবিয়ে দেওয়ার কারণ বলেছে রাসূলদের অস্বীকার করা, আর শিশুদের মধ্যে অস্বীকার পাওয়া যায় না। হাসান ও আবুল আলিয়ার মত আলাদা। তাঁদের মতে আল্লাহ শিশুদের তুলে নেন কোনো আযাব ছাড়াই, তারপর বাকিদের ধ্বংস করেন আযাব দিয়ে। এই লেখা এর কোনোটির পক্ষে রায় দেয় না।"
+          },
+          {
+            "en": "No commentary read here reports an occasion of revelation for this verse. Ibn Kathir brings, through Ibn Abi Hatim, a report raised to the Prophet ﷺ about a mother and her child as the water rose. He himself calls it gharib, so it is only mentioned here, and nothing is built on it. The Qur'an's own account of that day is sober enough, and it asks to be read with a quiet heart, not with satisfaction.",
+            "bn": "এখানে পড়া কোনো তাফসীরই এ আয়াত নাযিলের আলাদা কোনো উপলক্ষ বলে না। ইবন কাসীর ইবন আবী হাতিমের সূত্রে একটি বর্ণনা আনেন, যা নবী ﷺ পর্যন্ত পৌঁছানো হয়েছে। বিষয় হলো পানি বাড়ার সময়ের এক মা ও তাঁর সন্তান। ইবন কাসীর নিজেই একে গরীব বলেছেন, তাই এখানে শুধু উল্লেখ করা হলো, এর উপর কিছু দাঁড় করানো হলো না। সেই দিনের কথা কুরআন নিজে যেভাবে বলেছে, তা-ই যথেষ্ট ভারী। তা পড়তে হয় শান্ত মনে, খুশি হয়ে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Told How They Would End",
+          "bn": "পরিণতি তাঁকে জানানো হয়েছিল"
+        },
+        "p": [
+          {
+            "en": "This prayer is spoken of again on another Day. In a long hadith in Sahih al-Bukhari (4712), from Abu Hurayra (RA), people come to Nuh (AS) on the Day of Resurrection. They address him as the first of the messengers to the people of the earth, whom Allah named a thankful servant, and he mentions the one prayer he had, which he made against his people. The reflections on 42:13 and 80:34 tell more of that scene. The hadith is not a comment on this verse, and this page draws nothing further from it.",
+            "bn": "এই দোয়ার কথা আবার শোনা যাবে আরেক দিন। সহীহ বুখারীর (৪৭১২) এক দীর্ঘ হাদীসে, আবু হুরায়রা (রাঃ) থেকে, কিয়ামতের দিন মানুষ আসে নূহ (আঃ)-এর কাছে। তারা তাঁকে ডাকে পৃথিবীর মানুষের কাছে পাঠানো প্রথম রাসূল বলে, যাঁকে আল্লাহ নাম দিয়েছেন কৃতজ্ঞ বান্দা। তিনি বলেন সেই একটি দোয়ার কথা, যা তাঁর ছিল আর যা তিনি নিজের কওমের বিরুদ্ধে করেছেন। সেই দৃশ্যের আরও কথা আছে ৪২:১৩ ও ৮০:৩৪ আয়াতের আলোচনায়। হাদীসটি এ আয়াতের ব্যাখ্যা হিসেবে আসেনি, আর এই লেখা তা থেকে এর বেশি কিছু টানে না।"
+          },
+          {
+            "en": "Al-Qurtubi, writing on this verse, turns to what stood behind the prayer. Nuh (AS) had been told that none of his people would believe except those who already had. In this way, al-Qurtubi says, he was made to know how they would end, and so he prayed; and on that footing the prayer carries the sense of having been bidden. He closes with Allah knows best. The words of this verse, then, come from a messenger whose Lord had told him about those people what no one else had any way to know.",
+            "bn": "এ আয়াতের আলোচনায় কুরতুবী তাকান দোয়াটির পেছনে কী ছিল, সেদিকে। নূহ (আঃ)-কে জানানো হয়েছিল, যারা আগেই ঈমান এনেছে তারা ছাড়া তাঁর কওমের আর কেউ ঈমান আনবে না। কুরতুবী বলেন, এভাবেই তাদের পরিণতি তাঁকে জানিয়ে দেওয়া হয়, আর তাই তিনি দোয়া করেন। এ হিসেবে দোয়াটির ভেতরে আদেশ পাওয়ার অর্থ আছে। শেষে তিনি বলেন, আল্লাহই ভালো জানেন। তাহলে এ আয়াতের কথাগুলো এমন একজন রাসূলের, যাঁকে তাঁর রব ঐ মানুষদের ব্যাপারে এমন কিছু জানিয়েছিলেন যা আর কারও জানার উপায় ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Prayer No One Inherits",
+          "bn": "এ দোয়া কারও উত্তরাধিকার নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse reports what one prophet asked, in his own time, about his own people. It licenses no prayer and no act against anyone living today. No living person, people or faith is meant by it, and no flood that strikes people now is their sentence. Al-Qurtubi's reasoning rests the prayer on knowledge of how those people would end, and no one today has been given that about anyone. The reflection on 71:28 gives Ibn al-'Arabi's rule: a particular person whose end is unknown is not prayed against, for he may end in happiness.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি জানায় একজন নবী তাঁর নিজের সময়ে নিজের কওমের ব্যাপারে কী চেয়েছিলেন। আজ জীবিত কারও বিরুদ্ধে কোনো দোয়া বা কোনো কাজের অনুমতি এতে নেই। কোনো জীবিত মানুষ, জাতি বা ধর্মের লোক এর উদ্দেশ্য নয়। এখন কোথাও মানুষ বন্যায় পড়লে সেটা তাদের উপর নেমে আসা কোনো রায়ও নয়। কুরতুবীর যুক্তিতে দোয়াটি দাঁড়িয়ে আছে ঐ কওমের শেষ পরিণতি জানার উপর, আর আজ কারও সম্পর্কে সেই জ্ঞান কাউকে দেওয়া হয়নি। ৭১:২৮ আয়াতের আলোচনায় আছে ইবনুল আরাবীর নিয়ম: যে নির্দিষ্ট মানুষের শেষ জানা নেই তার বিরুদ্ধে দোয়া করা যাবে না, কারণ তার শেষটা সৌভাগ্যেরও হতে পারে।"
+          },
+          {
+            "en": "Al-Qurtubi sets beside this verse a prayer of the Prophet ﷺ against the clans who had banded together against the believers, asking Allah to defeat them and shake them. That prayer belongs to its own battle. Its wording from al-Bukhari stands at 8:45 and 33:25. This page adds, on its own account, what the reflection on 3:128 tells: some of the very men who were once prayed against became Companions, and are now named with may Allah be pleased with them. How anyone living will end is known to Allah alone.",
+            "bn": "এ আয়াতের পাশে কুরতুবী নবী ﷺ-এর একটি দোয়া রাখেন। মু'মিনদের বিরুদ্ধে জোট বেঁধে আসা দলগুলোকে পরাজিত করতে আর কাঁপিয়ে দিতে তিনি আল্লাহর কাছে চেয়েছিলেন। সে দোয়া সেই যুদ্ধেরই। বুখারীর ভাষায় দোয়াটি আছে ৮:৪৫ ও ৩৩:২৫ আয়াতের আলোচনায়। এর পাশে এই লেখা নিজে থেকে যোগ করে ৩:১২৮ আয়াতের আলোচনার একটি কথা: একসময় যাদের বিরুদ্ধে দোয়া করা হয়েছিল, তাদেরই কয়েকজন পরে সাহাবী হয়েছেন। আজ তাঁদের নাম নেওয়া হয় আল্লাহ তাঁদের উপর সন্তুষ্ট হোন বলে। জীবিত কারও শেষ কেমন হবে, তা কেবল আল্লাহই জানেন।"
+          },
+          {
+            "en": "What remains for a reader is the direction of the words. Nuh (AS) takes the heaviest matter of his life to his Lord; he names the harm he fears for others; and he leaves the deciding with Allah. Two verses on, in 71:28, the same voice asks forgiveness for himself, his parents and every believing man and woman, and the reflection there follows that prayer. That is the part of his speech anyone may repeat tonight, for himself and for as many believers as his heart can hold.",
+            "bn": "পাঠকের জন্য যা থেকে যায়, তা হলো কথাগুলোর দিক। নূহ (আঃ) জীবনের সবচেয়ে ভারী ব্যাপারটা নিয়ে যান তাঁর রবের কাছে। অন্যদের জন্য যে ক্ষতির ভয় করেন, তা খুলে বলেন। আর ফয়সালাটা ছেড়ে দেন আল্লাহর হাতে। দুই আয়াত পরে, ৭১:২৮ আয়াতে, সেই একই কণ্ঠ ক্ষমা চায় নিজের জন্য, বাবা-মায়ের জন্য আর প্রতিটি মু'মিন পুরুষ ও নারীর জন্য। সেখানকার আলোচনা ঐ দোয়া ধরেই এগিয়েছে। তাঁর কথার এই অংশটা যে-কেউ আজ রাতেই পড়তে পারে, নিজের জন্য, আর মনে যত মু'মিনের জায়গা হয় ততজনের জন্য।"
+          }
+        ]
+      }
+    ]
+  },
   "71:28": {
     "sections": [
       {

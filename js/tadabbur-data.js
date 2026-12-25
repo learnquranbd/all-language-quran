@@ -67685,6 +67685,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When you are in the right but may be doubted, say the truth plainly and let others check it, so that no one is left to think ill of you.",
     "lessonBn": "আপনি হকের উপর আছেন, তবু কেউ সন্দেহ করতে পারে, এমন হলে সত্যটা খুলে বলুন আর যাচাই করার সুযোগ দিন, যাতে আপনাকে নিয়ে কারও মনে খারাপ ধারণা না থাকে।"
+  },
+  "71:26": {
+    "reflectionEn": "Nuh (AS) has carried his people's refusal for centuries, and he does not settle it with his hand. He takes it to his Lord, and in the next verse he says why: left as they are, they will lead Your servants astray. The request is heavy, and it belongs to him. The Qur'an says he was told that no more of his people would believe. Nobody has told me that about anyone. So I cannot borrow his prayer for someone who hurts me or a people I dislike. What I can borrow is where he took it, and whose good he had in view. When others wear me down, do I speak of them to everyone, or to Allah first? And do I still ask Him to guide them?",
+    "reflectionBn": "শত শত বছর ধরে নূহ (আঃ) নিজের কওমের ফিরিয়ে দেওয়া সয়েছেন। তবু ফয়সালাটা তিনি নিজের হাতে তুলে নেন না। তিনি যান তাঁর রবের কাছে, আর পরের আয়াতে কারণটাও বলেন: এদের এভাবে ছেড়ে দিলে এরা তোমার বান্দাদের পথহারা করবে। চাওয়াটা ভারী, আর তা কেবল তাঁরই। কুরআন বলছে, তাঁকে জানানো হয়েছিল যে তাঁর কওমের আর কেউ ঈমান আনবে না। কারও সম্পর্কে এমন কথা আমাকে কেউ জানায়নি। তাই যে আমাকে কষ্ট দেয় বা যাদের আমি অপছন্দ করি, তাদের বেলায় এ দোয়া আমি ধার নিতে পারি না। ধার নিতে পারি অন্য কিছু: ব্যাপারটা তিনি কার কাছে নিয়ে গেলেন, আর কাদের ভালোর কথা ভাবলেন। মানুষ যখন আমাকে ক্লান্ত করে দেয়, আমি কি তাদের কথা সবাইকে বলে বেড়াই, নাকি আগে আল্লাহকে বলি? আর আমি কি এখনো তাঁর কাছে তাদের হিদায়াত চাই?",
+    "pointsEn": [
+      "When someone's refusal wears me out, do I take it to Allah first, or to whoever will listen?",
+      "Whose end have I already decided in my mind, though nobody has told me how it will close?",
+      "When I ask for help against a wrong, am I thinking of the people it harms, or only of my own hurt?",
+      "Is there someone I stopped praying for, whose guidance I could ask for again tonight?",
+      "What am I leaving behind that could bring those who come after me closer to Allah, or take them further away?"
+    ],
+    "pointsBn": [
+      "কারও ফিরিয়ে দেওয়া যখন আমাকে ক্লান্ত করে ফেলে, আমি কি আগে আল্লাহর কাছে যাই, নাকি যে শুনতে রাজি তার কাছেই যাই?",
+      "কার শেষ পরিণতি আমি মনে মনে ঠিক করে ফেলেছি, অথচ সেটা কেমন হবে তা আমাকে কেউ জানায়নি?",
+      "কোনো অন্যায়ের বিরুদ্ধে সাহায্য চাওয়ার সময় আমি কি তাদের কথা ভাবি যাদের ক্ষতি হচ্ছে, নাকি শুধু নিজের কষ্টের কথা?",
+      "এমন কেউ কি আছে যার জন্য দোয়া করা ছেড়ে দিয়েছি, অথচ আজ রাতেই আবার তার হিদায়াত চাইতে পারি?",
+      "আমি পেছনে এমন কী রেখে যাচ্ছি, যা পরের মানুষদের আল্লাহর কাছে আনতে পারে, আবার দূরেও সরিয়ে দিতে পারে?"
+    ],
+    "lessonEn": "Take even your heaviest grief over people to your Lord, keep others' good in view, and leave how any living person will end to Him alone.",
+    "lessonBn": "মানুষকে নিয়ে সবচেয়ে ভারী কষ্টটাও রবের কাছে নিয়ে যান, অন্যদের ভালোর কথা মাথায় রাখুন, আর জীবিত কারও শেষ পরিণতি কী হবে তা কেবল তাঁর হাতেই ছেড়ে দিন।"
   }
 };
 
