@@ -64373,6 +64373,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Muhammad ﷺ is the last of the prophets and his guidance is complete: hold to him by following it, and keep your tongue from gossip about other people's homes.",
     "lessonBn": "মুহাম্মাদ ﷺ শেষ নবী, তাঁর আনা হেদায়েত পূর্ণ। তা মেনে চলেই তাঁর সঙ্গে সম্পর্ক গড়ুন, আর অন্যের ঘরের কথা নিয়ে গুজব থেকে জিহ্বাকে বাঁচিয়ে রাখুন।"
+  },
+  "57:19": {
+    "reflectionEn": "Those who believed in Allah and His messengers: those are the siddiqun. The word is built from truth, and it turns me back to my own faith. Is it true in what I hold inside, in what I say, and in what I do when no one is watching? The verse goes on to the martyrs with their Lord, and to a reward and a light that are their own. No title here is mine to claim, and none is mine to hand out. Allah keeps the names and the ranks. What He has left me is today: a promise to keep, a thing to say as it happened, a kindness to finish quietly. If someone read only my week, would they find my faith in it?",
+    "reflectionBn": "যারা আল্লাহ ও তাঁর রাসূলদের উপর ঈমান এনেছে, তারাই সিদ্দীক। শব্দটা সত্য থেকে গড়া। তাই নিজের ঈমানের দিকে আরেকবার তাকাতে হয়। আমার ঈমান কি আগাগোড়া সত্য? অন্তরে যা রাখি, মুখে যা বলি, আর কেউ না দেখলে যা করি, সবখানে? এরপর আয়াতে আসে রবের কাছে শহীদদের কথা, আর এমন প্রতিদান ও নূরের কথা, যা একান্তই তাদের। এখানকার কোনো উপাধি আমি নিজের বলে দাবি করতে পারি না, কাউকে বিলিয়েও দিতে পারি না। নাম আর মর্যাদার হিসাব আল্লাহর কাছে। আমার হাতে তিনি রেখেছেন আজকের দিনটা: একটা কথা রাখা, যা ঘটেছে ঠিক তা-ই বলা, নীরবে একটা ভালো কাজ শেষ করা। কেউ যদি শুধু আমার এই সপ্তাহটা পড়ত, সেখানে কি আমার ঈমান খুঁজে পেত?",
+    "pointsEn": [
+      "Where do my words and my deeds tell two different stories about what I believe?",
+      "Which promise have I made that is still waiting for me to make it true?",
+      "When did I last retell something and quietly make it better than it was?",
+      "Do I hand out titles and verdicts about other people that only Allah can give?",
+      "What good act could I finish this week without letting anyone know it was mine?"
+    ],
+    "pointsBn": [
+      "আমার বিশ্বাস নিয়ে আমার কথা আর কাজ কোথায় দুই রকম গল্প বলে?",
+      "কোন কথা দিয়ে রেখেছি, যা সত্য করা এখনো বাকি?",
+      "শেষ কবে কোনো ঘটনা বলতে গিয়ে চুপিচুপি একটু রং চড়িয়েছি?",
+      "মানুষকে নিয়ে এমন উপাধি বা রায় কি আমি দিয়ে বেড়াই, যা দেওয়ার মালিক শুধু আল্লাহ?",
+      "এ সপ্তাহে কোন ভালো কাজটা শেষ করতে পারি, কাউকে না জানিয়ে যে তা আমার করা?"
+    ],
+    "lessonEn": "Let your faith be true in heart, word and deed, and leave every title and rank to Allah, with whom the reward and the light are kept.",
+    "lessonBn": "অন্তরে, কথায় আর কাজে ঈমানকে সত্য করে তুলুন। উপাধি আর মর্যাদার হিসাব ছেড়ে দিন আল্লাহর উপর, প্রতিদান আর নূর তো তাঁরই কাছে।"
   }
 };
 

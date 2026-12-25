@@ -1635,6 +1635,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "57:19": {
+    "sections": [
+      {
+        "h": {
+          "en": "Believers Given a Name",
+          "bn": "ঈমানদারদের একটি নাম"
+        },
+        "p": [
+          {
+            "en": "Wa-lladhina amanu bi-llahi wa rusulihi ula'ika humu s-siddiqun, wa sh-shuhada'u 'inda rabbihim lahum ajruhum wa nuruhum: and those who believed in Allah and His messengers, those are the siddiqun, and the martyrs with their Lord, for them their reward and their light. The English is left loose on purpose, because where to put the full stop is the main question on this verse. The verse before it, 57:18, spoke of men and women who give. This one turns from the hand to the heart, and gives the believers a name.",
+            "bn": "ওয়াল্লাযীনা আমানূ বিল্লাহি ওয়া রুসুলিহী উলাইকা হুমুস সিদ্দীকূন, ওয়াশ শুহাদাউ ইনদা রাব্বিহিম লাহুম আজরুহুম ওয়া নূরুহুম: আর যারা আল্লাহ ও তাঁর রাসূলদের উপর ঈমান এনেছে, তারাই সিদ্দীক, আর রবের কাছে শহীদগণ, তাদের জন্য তাদের প্রতিদান ও তাদের নূর। অনুবাদটা ইচ্ছা করেই একটু আলগা রাখা হলো। কারণ দাঁড়িটা কোথায় বসবে, সেটাই এ আয়াতের বড় প্রশ্ন। আগের আয়াত ৫৭:১৮ বলেছিল দানশীল নারী-পুরুষের কথা। এ আয়াত হাত থেকে চোখ ফেরায় অন্তরের দিকে, আর ঈমানদারদের একটা নাম দেয়।"
+          },
+          {
+            "en": "At-Tabari paraphrases the opening: those who affirmed Allah's oneness and His sending of messengers, and so held the messengers to be true and believed in what they brought from their Lord. The word is plural, rusulihi, His messengers. Earlier in the surah, 57:7 called people to believe in Allah and His Messenger, in the singular. The Muyassar draws out the plural: they made no distinction between any of them. Ibn Kathir says the sentence completes the description of these believers by calling them siddiqun.",
+            "bn": "শুরুটা তাবারী এভাবে বুঝিয়ে বলেন: যারা স্বীকার করেছে যে আল্লাহ এক এবং তিনিই রাসূলদের পাঠিয়েছেন, তাই রাসূলদের সত্য বলে মেনেছে, আর রবের কাছ থেকে তাঁরা যা এনেছেন তাতে ঈমান এনেছে। শব্দটি বহুবচন, রুসুলিহী, তাঁর রাসূলদের। এ সূরাতেই ৫৭:৭ আয়াতে ডাক ছিল আল্লাহ ও তাঁর রাসূলের উপর ঈমান আনার, সেখানে শব্দটি একবচন। বহুবচনের দিকটা মুয়াসসার খুলে দেয়: তারা রাসূলদের কারও মধ্যে পার্থক্য করেনি। ইবন কাসীর বলেন, এ বাক্যে সেই মুমিনদের বর্ণনা পূর্ণ হলো, তাদের সিদ্দীক নাম দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Joined, or Begun Again",
+          "bn": "জোড়া বাক্য, না নতুন শুরু"
+        },
+        "p": [
+          {
+            "en": "Do the words wa sh-shuhada', and the martyrs, finish the sentence about the believers, or open a new one? Al-Qurtubi says there is disagreement over whether they are cut off from what comes before or joined to it. Al-Baghawi traces the difference to a single letter, the waw. For some it joins, so the believers are both siddiqun and shuhada'. For others it starts afresh: the speech was complete at humu s-siddiqun.",
+            "bn": "ওয়াশ শুহাদা, অর্থাৎ আর শহীদগণ, কথাটা কি মুমিনদের নিয়ে বলা বাক্যটিই শেষ করে, নাকি নতুন বাক্য শুরু করে? কুরতুবী জানান, শব্দটি আগের অংশ থেকে বিচ্ছিন্ন না তার সঙ্গে জোড়া, তা নিয়ে মতভেদ আছে। বাগাভী পুরো মতভেদটাকে নিয়ে আসেন একটিমাত্র হরফে, ওয়াও। কারও মতে এ ওয়াও জোড়া লাগায়, তাই মুমিনরা একই সঙ্গে সিদ্দীক ও শহীদ। কারও মতে এ ওয়াও দিয়ে নতুন কথা শুরু হয়: হুমুস সিদ্দীকূন বলেই আগের কথা শেষ, তারপর আরেক বাক্য।"
+          },
+          {
+            "en": "At-Tabari reports the stop from Ibn 'Abbas and ad-Dahhak, who called the words separated. Abu ad-Duha, he relates, read up to as-siddiqun and then began afresh. Masruq said of the words, it is for the martyrs especially. Ibn Kathir adds Muqatil ibn Hayyan and others. At-Tabari explains the grammar: as-siddiqun is tied back to hum, they, while ash-shuhada' is tied forward to lahum ajruhum wa nuruhum. On this reading, says al-Qurtubi, pausing at as-siddiqun is good.",
+            "bn": "থামার মতটি তাবারী বর্ণনা করেন ইবন আব্বাস ও দাহহাক থেকে, দুজনেই একে বলেন বিচ্ছিন্ন। তিনি আরও জানান, আবু দুহা আস-সিদ্দীকূন পর্যন্ত পড়ে তারপর নতুন করে শুরু করেছেন। মাসরূক কথাটি সম্পর্কে বলেন, এটি বিশেষভাবে শহীদদের জন্য। ইবন কাসীর এর সঙ্গে যোগ করেন মুকাতিল ইবন হাইয়ান ও আরও অনেকের নাম। বাক্যের গাঁথুনিটা তাবারী এভাবে বোঝান: আস-সিদ্দীকূন বাঁধা পেছনের হুম, অর্থাৎ তারা, শব্দের সঙ্গে, আর আশ-শুহাদা বাঁধা সামনের লাহুম আজরুহুম ওয়া নূরুহুম কথার সঙ্গে। কুরতুবী বলেন, এ মতে আস-সিদ্দীকূন শব্দে থামা সুন্দর।"
+          },
+          {
+            "en": "For those who join, al-Qurtubi names Mujahid and Zayd ibn Aslam: the siddiqun and the shuhada' are the believers, with no pause between them. At-Tabari has Mujahid call every believer a shahid; al-Baghawi has him say a siddiq and a shahid. Ma'arif al-Qur'an adds Qatada and 'Amr ibn Maymun. Ibn Kathir passes on 'Amr's picture: they will come on the Day of Resurrection together, like the two fingers.",
+            "bn": "যাঁরা জোড়া দিয়ে পড়েন, তাঁদের মধ্যে কুরতুবী নাম নেন মুজাহিদ ও যায়দ ইবন আসলামের। তাঁদের মতে সিদ্দীক আর শহীদ বলতে মুমিনরাই, তাই মাঝখানে থামা হবে না। তাবারীর বর্ণনায় মুজাহিদ বলেন, প্রত্যেক মুমিনই শহীদ। বাগাভীর বর্ণনায় তাঁর কথা, প্রত্যেক মুমিন সিদ্দীক ও শহীদ। মাআরিফুল কুরআন এ মতে যোগ করে কাতাদা ও আমর ইবন মাইমুনের নাম। আমরের আঁকা ছবিটা আছে ইবন কাসীরে: কিয়ামতের দিন তারা একসঙ্গে আসবে, দুই আঙুলের মতো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Names Found on Both Sides",
+          "bn": "দুই মতেই যাঁদের নাম"
+        },
+        "p": [
+          {
+            "en": "Some names stand on both sides. Al-Qurtubi counts the joined reading as Ibn Mas'ud's. Beside that reading at-Tabari relays through Hudhayl that 'Abdullah spoke of the different aims men fight for, and said that a man may die on his bed and be a shahid, words the narrator Shu'ba gives only in sense. Then 'Abdullah recited this verse. Yet Ibn Kathir relays through Masruq that 'Abdullah said, they are three classes: the givers, the siddiqun and the martyrs.",
+            "bn": "কয়েকটি নাম পাওয়া যায় দুই দিকেই। কুরতুবী জোড়া পাঠটিকে ইবন মাসউদের মত বলে গোনেন। এই মতের পাশে তাবারী আনেন হুযাইলের বর্ণনা। মানুষ কত রকম উদ্দেশ্যে লড়ে, আবদুল্লাহ সে কথা বললেন। আরও বললেন, কেউ মারা যায় নিজের বিছানায়, অথচ সে শহীদ। এ কথাটির শুধু মর্মটুকু জানান বর্ণনাকারী শু'বা। তারপর আবদুল্লাহ এ আয়াত পড়লেন। অথচ মাসরূকের সূত্রে ইবন কাসীর জানান, আবদুল্লাহ বলেছেন, তারা তিনটি শ্রেণি: দানশীল, সিদ্দীক আর শহীদ।"
+          },
+          {
+            "en": "Ibn Kathir supports the three classes with 4:69, where the siddiqin and the martyrs are listed separately, and adds that the siddiq without doubt stands higher than the martyr. The reflection on 4:69 and 4:70 describes those companies. Ad-Dahhak too is reported both ways. In at-Tabari he calls the two sentences separated. In al-Baghawi he appears among those who join, saying the shuhada' here are the same people he had already named as siddiqun. The reports are left side by side here.",
+            "bn": "এই তিনটি শ্রেণির পক্ষে ইবন কাসীর আনেন ৪:৬৯ আয়াত, যেখানে সিদ্দীক ও শহীদের নাম আলাদা করে এসেছে। তিনি বলেন, সিদ্দীকের মর্যাদা যে শহীদের চেয়ে উঁচু, তাতে সন্দেহ নেই। সেই দলগুলোর বর্ণনা আছে ৪:৬৯ ও ৪:৭০ আয়াতের আলোচনায়। দাহহাকের কথাও এসেছে দুইভাবে। তাবারীতে তিনি দুই বাক্যকে আলাদা বলেন। বাগাভীতে তিনি জোড়া দেওয়া দলের মধ্যে, বলছেন, এখানকার শহীদ তাঁরাই, যাঁদের নাম তিনি সিদ্দীক হিসেবে আগেই বলেছেন। বর্ণনাগুলো এখানে পাশাপাশিই রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Belief Alone Is Called",
+          "bn": "শুধু ঈমানের পরিচয়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari chooses the stop, for two reasons. It is the more usual sense of the words on their surface. And in common speech, he says, faith by itself does not earn a believer the name shahid, unless what is meant is a witness to what he has believed. He allows that sense as possible, though somewhat far, since the word is not known to mean this when it stands alone. So for him the shuhada' of this verse are those who were killed, or who perished, in the way of Allah.",
+            "bn": "তাবারী থামার মতটিই বেছে নেন, দুটি কারণে। শব্দগুলোর বাহ্যিক অর্থে এটাই বেশি প্রচলিত। আর মানুষের চলতি কথায় শুধু ঈমানের কারণে কাউকে শহীদ বলা হয় না, যদি না অর্থ হয় নিজের ঈমানের সাক্ষী। এ অর্থ তিনি একেবারে বাদ দেন না, তবে কিছুটা দূরের মনে করেন। কারণ শব্দটা একা এলে এ অর্থে পরিচিত নয়। তাই তাঁর কাছে এ আয়াতের শহীদ হলেন তাঁরা, যাঁরা আল্লাহর পথে নিহত হয়েছেন বা প্রাণ হারিয়েছেন।"
+          },
+          {
+            "en": "Al-Qushayri, quoted by al-Qurtubi, keeps the other door open. After citing 4:69 he allows that this verse may speak of everyone who held the messengers to be true, with shuhada' meaning those who bore witness to Allah's oneness. Then there is siddiq above siddiq, in degrees. Ma'arif al-Qur'an comes close to this: every believer belongs to the siddiqin and the shuhada' in some degree, while the separate names in 4:69 mark the highest ranks.",
+            "bn": "কুরতুবীর উদ্ধৃতিতে কুশাইরী অন্য দরজাটিও খোলা রাখেন। ৪:৬৯ আয়াত উল্লেখ করে তিনি বলেন, এ আয়াতে এমন সবার কথা হতে পারে, যারা রাসূলদের সত্য বলে মেনেছে। তখন শহীদ মানে হবে, যে আল্লাহর একত্বের সাক্ষ্য দিয়েছে। তাহলে এক সিদ্দীকের উপরে আরেক সিদ্দীক, মর্যাদার নানা ধাপে। মাআরিফুল কুরআন পৌঁছায় কাছাকাছি এক জায়গায়: কোনো না কোনো মাত্রায় প্রত্যেক মুমিন সিদ্দীক ও শহীদদের দলে, আর ৪:৬৯ আয়াতের আলাদা নামগুলো সবচেয়ে উঁচু স্তরের জন্য।"
+          },
+          {
+            "en": "For those degrees al-Qurtubi cites a saying of the Prophet ﷺ. At-Tirmidhi records it (3658) from Abu Sa'id and calls it hasan: \"Indeed the people of the higher levels, will be seen by those who are beneath them like the stars which appear far off in the sky. And indeed Abu Bakr and 'Umar are among them, and they have done well.\" Ibn Kathir brings a related narration from the two Sahihs, which the reflection on 20:76 gives in full. Its last words name men who believed in Allah and believed the messengers, close to the opening of this verse.",
+            "bn": "এই ধাপগুলোর কথায় কুরতুবী নবী ﷺ-এর একটি হাদীস আনেন। তিরমিযী এটি আবু সাঈদ থেকে বর্ণনা করেছেন (৩৬৫৮), আর বলেছেন হাসান: \"উঁচু মর্যাদার মানুষদের তাদের নিচের লোকেরা এমনভাবে দেখবে, যেমন তোমরা আকাশের দিগন্তে উদিত তারা দেখো। আর আবু বকর ও উমর তাদেরই মধ্যে, আর কতই না উত্তম তারা।\" ইবন কাসীর আনেন দুই সহীহ গ্রন্থের কাছাকাছি একটি বর্ণনা, যার পুরো ভাষ্য আছে ২০:৭৬ আয়াতের আলোচনায়। তার শেষে আছে এমন মানুষদের কথা, যারা আল্লাহর উপর ঈমান এনেছে আর রাসূলদের সত্য বলে মেনেছে। এ আয়াতের শুরুর সঙ্গে কথাটার বেশ মিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Is Called a Siddiq",
+          "bn": "সিদ্দীক কাকে বলে"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi defines the siddiq as someone abundant in truthfulness, as the title of Yusuf (AS) is explained in the reflection on 12:46. The Muyassar takes it as completeness: they affirmed fully what the messengers brought, in belief, in word and in deed. As-Sa'di gives the rank, above believers in general and below the prophets. Faith, he explains, takes in the speech of heart and tongue and the deeds of heart, tongue and limbs, and the siddiqun are those who gathered all of it.",
+            "bn": "বাগাভীর সংজ্ঞায় সিদ্দীক সে, যার সত্যবাদিতা অনেক বেশি। ১২:৪৬ আয়াতের আলোচনায় ইউসুফ (আঃ)-এর উপাধিটিও এ অর্থেই। মুয়াসসার দেখে পূর্ণতার দিক: রাসূলদের আনা বিষয়কে তারা পুরোপুরি সত্য বলে মেনেছে, বিশ্বাসে, কথায় ও কাজে। সা'দী বলেন মর্যাদার কথা: সাধারণ মুমিনদের উপরে, নবীদের নিচে। তাঁর ব্যাখ্যায় ঈমানের মধ্যে আছে অন্তর ও জিহ্বার কথা, আর অন্তর, জিহ্বা ও অঙ্গপ্রত্যঙ্গের আমল। এই সবটুকু যারা নিজের মধ্যে জড়ো করেছে, তারাই সিদ্দীক।"
+          },
+          {
+            "en": "Others gave names. Muqatil ibn Hayyan, in al-Qurtubi, says they believed the messengers and did not deny them for the blink of an eye, like the believer of Pharaoh's people (40:28), the man of Ya Sin (36:20), Abu Bakr and the people of the trench. Ad-Dahhak, in al-Baghawi, lists eight who were first to Islam in their time: Abu Bakr, 'Ali, Zayd, 'Uthman, Talha, az-Zubayr, Sa'd and Hamza, with 'Umar joined to them as a ninth for his true intention (RA).",
+            "bn": "কেউ কেউ নামও বলেছেন। কুরতুবীতে মুকাতিল ইবন হাইয়ানের কথা: তারা রাসূলদের উপর ঈমান এনেছে, চোখের পলকের জন্যও তাঁদের মিথ্যা বলেনি। উদাহরণ দেন ফেরাউনের বংশের সেই মুমিন (৪০:২৮), সূরা ইয়াসীনের সেই মানুষটি (৩৬:২০), আবু বকর আর গর্তের মানুষদের। বাগাভীতে দাহহাক গোনেন আটজনকে, যাঁরা নিজেদের সময়ে ইসলামে সবার আগে এসেছেন: আবু বকর, আলী, যায়দ, উসমান, তালহা, যুবাইর, সা'দ ও হামযা। আর নিয়তের সত্যতার জন্য তাঁদের সঙ্গে নবম হিসেবে যুক্ত হন উমর (রাঃ)।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an relays two narrower views. Mazhari limits those who believed here to the Companions (RA). Ruh al-Ma'ani applies the verse to people of full faith and righteous deeds, since a believer sunk in deeds that contradict faith can hardly be called siddiq or shahid. In support Ma'arif cites the Prophet's ﷺ warning about people given to cursing. Muslim records it (2598), and the reflection on 15:35 quotes it beside another (2597) on cursing and the siddiq. On that view the tongue, too, tests the title.",
+            "bn": "মাআরিফুল কুরআন আরও দুটি সীমিত মত জানায়। মাযহারীর মতে এখানে ঈমান আনা মানুষ বলতে শুধু সাহাবীরা (রাঃ)। রূহুল মাআনীর মতে আয়াতটি পূর্ণ ঈমান ও নেক আমলের মানুষদের জন্য। কারণ যে মুমিন ঈমানের উল্টো কাজে ডুবে আছে, তাকে সিদ্দীক বা শহীদ বলা কঠিন। এর সমর্থনে মাআরিফ আনে লানত করায় অভ্যস্ত মানুষদের নিয়ে নবী ﷺ-এর সতর্কবাণী। মুসলিম তা বর্ণনা করেছেন (২৫৯৮)। ১৫:৩৫ আয়াতের আলোচনায় তা উদ্ধৃত আছে, সঙ্গে আছে লানত ও সিদ্দীক নিয়ে আরেকটি হাদীস (২৫৯৭)। এ মতে উপাধিটির পরীক্ষা জিহ্বাতেও হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Witnesses, or Those Slain",
+          "bn": "সাক্ষ্যদাতা, না নিহত"
+        },
+        "p": [
+          {
+            "en": "Those who begin a new sentence at wa sh-shuhada' then ask who is meant, for the word serves for witnesses and for martyrs. One answer is the prophets, who will bear witness over their nations. Al-Baghawi relates it from Ibn 'Abbas and gives it as the view of Muqatil ibn Hayyan; al-Qurtubi gives it to al-Kalbi. At-Tabari records it without a name and with its proof, 4:41, where a witness is brought from every community.",
+            "bn": "যাঁরা ওয়াশ শুহাদা থেকে নতুন বাক্য ধরেন, তাঁদের সামনে আরেক প্রশ্ন: এরা কারা? শব্দটি তো সাক্ষীদের জন্যও আসে, শহীদদের জন্যও। একটি উত্তর, এরা নবীগণ, যাঁরা নিজ নিজ উম্মতের উপর সাক্ষ্য দেবেন। বাগাভী এটি ইবন আব্বাস থেকে বর্ণিত বলে জানান, আর বলেন এটি মুকাতিল ইবন হাইয়ানের মত। কুরতুবী বলেন, এটি কালবীর কথা। তাবারী কারও নাম না নিয়ে মতটি আনেন দলিলসহ, ৪:৪১ আয়াত, যেখানে প্রত্যেক উম্মত থেকে একজন সাক্ষী আনা হবে।"
+          },
+          {
+            "en": "A second answer in al-Qurtubi is the communities themselves. They witness over their own souls, to the obedience and disobedience they did, which he calls the sense of Mujahid's view; or, says al-Kalbi, they witness for their prophets that the message was delivered. The third answer is those killed in the way of Allah: Muqatil ibn Sulayman in al-Baghawi, and something similar from Ibn 'Abbas in al-Qurtubi. That is at-Tabari's choice. So Ibn 'Abbas is related for two of the three answers.",
+            "bn": "কুরতুবীর দ্বিতীয় উত্তর, এরা উম্মতগুলো নিজেরাই। তারা সাক্ষ্য দেবে নিজেদের উপর, যে আনুগত্য আর যে নাফরমানি করেছে তার। কুরতুবীর ভাষায় এটাই মুজাহিদের কথার মর্ম। অথবা, কালবীর মতে, তারা নিজেদের নবীদের পক্ষে সাক্ষ্য দেবে যে বার্তা পৌঁছানো হয়েছিল। তৃতীয় উত্তর, এরা আল্লাহর পথে নিহত মানুষ। বাগাভীতে এটি মুকাতিল ইবন সুলাইমানের কথা, আর কুরতুবীতে ইবন আব্বাস থেকেও কাছাকাছি বর্ণনা আছে। তাবারীর পছন্দও এটাই। তাহলে তিনটি উত্তরের দুটিতেই এল ইবন আব্বাসের নাম।"
+          },
+          {
+            "en": "This needs saying plainly. The verse places the martyrs with their Lord and leaves the judgement with Him. It asks no one to seek death, it gives no one the right to claim that title or hand it to any person or cause today, and it licenses harm to nobody. The reflection on 3:169 to 3:171 keeps the same reserve: Allah knows best who was wounded in His way. The deed this verse puts first is belief.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি শহীদদের রাখে তাঁদের রবের কাছে, আর ফয়সালাও ছেড়ে দেয় তাঁরই হাতে। কাউকে মৃত্যু খুঁজতে বলে না। আজকের কোনো মানুষ বা পক্ষের জন্য এ উপাধি দাবি করার বা বিলিয়ে দেওয়ার অধিকার কাউকে দেয় না। কারও ক্ষতি করার অনুমতিও দেয় না। ৩:১৬৯ থেকে ৩:১৭১ আয়াতের আলোচনাতেও এই সংযম আছে: কে তাঁর পথে আহত হয়েছে, আল্লাহই ভালো জানেন। এ আয়াত সবার আগে যে কাজটির নাম নেয়, তা ঈমান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Their Own Reward and Light",
+          "bn": "নিজের প্রতিদান, নিজের নূর"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir explains 'inda rabbihim, with their Lord, as in the gardens of bliss, and brings the narration of the martyrs' souls, which Muslim records (1887) and the reflection on 3:169 to 3:171 gives. As-Sa'di hears in the words great height and nearness to Allah, and cites the hundred degrees of Paradise, found in al-Bukhari (2790). Two reports are only mentioned here: one on ranks among martyrs, which at-Tirmidhi (1644) calls hasan gharib, and one at-Tabari relays from al-Bara' ibn 'Azib for the joined reading, which Ibn Kathir calls gharib.",
+            "bn": "ইনদা রাব্বিহিম, অর্থাৎ তাদের রবের কাছে। ইবন কাসীরের ব্যাখ্যায় এর মানে নিয়ামতভরা জান্নাতে। তিনি আনেন শহীদদের রূহ নিয়ে সেই বর্ণনা, যা মুসলিমে আছে (১৮৮৭), আর যার ভাষ্য আছে ৩:১৬৯ থেকে ৩:১৭১ আয়াতের আলোচনায়। সা'দী এ শব্দে শোনেন উঁচু মর্যাদা আর আল্লাহর নৈকট্য। তিনি আনেন জান্নাতের একশ স্তরের হাদীস, যা বুখারীতে আছে (২৭৯০)। আরও দুটি বর্ণনার এখানে শুধু উল্লেখ রইল। একটি শহীদদের স্তর নিয়ে, তিরমিযী (১৬৪৪) একে বলেছেন হাসান গরীব। অন্যটি জোড়া পাঠের পক্ষে বারা ইবন আযিব থেকে তাবারীর আনা, ইবন কাসীর একে বলেছেন গরীব।"
+          },
+          {
+            "en": "Lahum ajruhum wa nuruhum: for them, their reward and their light. Al-Qurtubi, on the separate reading, explains it as the reward of their own selves and the light of their own selves. Al-Baghawi says the reward is for the righteous deeds they did, and the light is on the Sirat. Ibn Kathir calls it a great light running before them, in which they differ according to their deeds in this world. The reflection on 57:12 tells of that light; in 57:13 the hypocrites ask for some of it and are turned back.",
+            "bn": "লাহুম আজরুহুম ওয়া নূরুহুম: তাদের জন্য তাদের প্রতিদান ও তাদের নূর। আলাদা বাক্যের মত ধরে কুরতুবী বলেন, এ তাদের নিজেদেরই প্রতিদান, নিজেদেরই নূর। বাগাভীর মতে প্রতিদানটা তাদের নেক আমলের জন্য, আর নূরটা সিরাতের উপর। ইবন কাসীর বলেন, বিরাট এক নূর তাদের সামনে ছুটে চলবে, আর দুনিয়ার আমল অনুযায়ী এতে তাদের মধ্যে কমবেশি হবে। সেই নূরের কথা আছে ৫৭:১২ আয়াতের আলোচনায়। আর ৫৭:১৩ আয়াতে মুনাফিকরা সেখান থেকে একটু ধার চায়, কিন্তু তাদের ফিরিয়ে দেওয়া হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither Reward nor Light",
+          "bn": "প্রতিদানও নেই, নূরও নেই"
+        },
+        "p": [
+          {
+            "en": "Wa-lladhina kafaru wa kadhdhabu bi-ayatina ula'ika ashabu l-jahim: and those who disbelieved and denied Our signs, those are the companions of Hellfire. At-Tabari reads the signs as Allah's proofs and arguments, al-Qurtubi as the messengers and the miracles. Al-Qurtubi and the Muyassar both complete the contrast: they have no reward and no light. The same words stand in 5:10.",
+            "bn": "ওয়াল্লাযীনা কাফারূ ওয়া কাযযাবূ বিআয়াতিনা উলাইকা আসহাবুল জাহীম: আর যারা কুফরি করেছে ও আমার নিদর্শনকে মিথ্যা বলেছে, তারাই জাহান্নামের অধিবাসী। তাবারীর মতে নিদর্শন মানে আল্লাহর দলিল ও প্রমাণ, কুরতুবীর মতে রাসূলগণ ও মুজিযা। কুরতুবী আর মুয়াসসার দুজনেই বৈপরীত্যটা পূর্ণ করেন: তাদের জন্য প্রতিদানও নেই, নূরও নেই। একই কথা আছে ৫:১০ আয়াতেও।"
+          },
+          {
+            "en": "The sentence states an end that Allah decides, for a denial that He alone can measure. It describes. It gives no one a licence to pass a verdict on any living person or community, or to harm them. No reader knows how another life will close. It leaves each listener with their own answer to the signs that have reached them.",
+            "bn": "এ বাক্য এমন এক পরিণামের কথা বলে, যার ফয়সালা আল্লাহর হাতে, আর এমন এক অস্বীকারের, যার মাপ শুধু তিনিই জানেন। আয়াতটি বর্ণনা দেয়। জীবিত কোনো মানুষ বা সম্প্রদায়ের উপর রায় দেওয়ার, কিংবা তাদের ক্ষতি করার কোনো অনুমতি কাউকে দেয় না। অন্য কারও জীবন কোন অবস্থায় শেষ হবে, কোনো পাঠক তা জানে না। শ্রোতার সামনে থাকে শুধু একটি প্রশ্ন: যে নিদর্শন আমার কাছে পৌঁছেছে, আমি তার কী জবাব দিলাম?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Room Below the Highest Rank",
+          "bn": "উঁচু স্তরের নিচেও জায়গা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di closes with a count. These verses, he says, gather the kinds of people: the givers, the siddiqun, the martyrs and the companions of Hellfire. One kind remains, named in Surah Fatir (35:32): the muqtasidun, who did what was required and left what was forbidden, yet fell short in some of the rights of Allah and of His servants. Their end is the Garden, he writes, even if some punishment reaches them for part of what they did.",
+            "bn": "সা'দী শেষ করেন একটা হিসাব দিয়ে। তাঁর কথায়, এ আয়াতগুলোতে মানুষের শ্রেণিগুলো একসঙ্গে এসেছে: দানশীল, সিদ্দীক, শহীদ আর জাহান্নামের অধিবাসী। বাকি থাকে আরেক দল, যাদের কথা আছে সূরা ফাতিরে (৩৫:৩২): মুকতাসিদ, মাঝপথের মানুষ। তারা ফরজ আদায় করেছে, হারাম ছেড়েছে, তবু আল্লাহর কিছু হক আর বান্দার কিছু হকে ত্রুটি করে ফেলেছে। তিনি লেখেন, তাদের শেষ ঠিকানা জান্নাত, যদিও নিজেদের কিছু কাজের জন্য কিছু শাস্তি তাদের হতে পারে।"
+          },
+          {
+            "en": "That leaves an ordinary believer with hope and with work. Nobody can award himself the rank of siddiq. But truth can be practised today: a promise kept as it was given, a mistake admitted, an event told without decoration, a kindness finished when no one is there to see it. Whichever way the sentence is read, it begins with believing in Allah and His messengers, and it ends with something each person carries as their own.",
+            "bn": "তাই সাধারণ মুমিনের জন্য এখানে আশাও আছে, কাজও আছে। সিদ্দীকের মর্যাদা কেউ নিজেকে নিজে দিতে পারে না। কিন্তু সত্যের চর্চা আজই করা যায়: যেমন কথা দিয়েছি তেমনই রাখা, ভুল হলে মেনে নেওয়া, ঘটনা রং না চড়িয়ে বলা, কেউ না দেখলেও ভালো কাজটা শেষ করা। বাক্যটা যেভাবেই পড়া হোক, শুরুটা আল্লাহ ও তাঁর রাসূলদের উপর ঈমান দিয়ে। আর শেষটা এমন কিছু দিয়ে, যা প্রত্যেকের একান্ত নিজের।"
+          }
+        ]
+      }
+    ]
+  },
   "57:20": {
     "sections": [
       {
