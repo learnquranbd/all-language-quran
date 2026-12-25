@@ -7951,6 +7951,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "10:98": {
+    "sections": [
+      {
+        "h": {
+          "en": "Pharaoh First, Then This Town",
+          "bn": "আগে ফেরাউন, তারপর এই জনপদ"
+        },
+        "p": [
+          {
+            "en": "Fa-lawla kanat qaryatun amanat: why was there not a town that believed? The verse comes eight verses after Pharaoh's last words. In 10:90 he declared his belief when drowning overtook him, and in 10:92 only his body was saved. Al-Qurtubi says this is why the story of the people of Yunus (AS) follows straight after his: Pharaoh believed when he saw the punishment and it did not benefit him, while they repented before that point. The surah sets a ruler whose belief came to nothing beside a town whose belief was accepted.",
+            "bn": "ফালাওলা কানাত কারইয়াতুন আমানাত: কেন এমন কোনো জনপদ হলো না, যে ঈমান আনল? ফেরাউনের শেষ কথার আটটি আয়াত পরে এ আয়াত। ১০:৯০ আয়াতে ডুবে যাওয়ার মুহূর্তে সে ঈমানের কথা মুখে আনে, আর ১০:৯২ আয়াতে রক্ষা পায় কেবল তার দেহ। কুরতুবী বলেন, ইউনুস (আঃ)-এর কওমের ঘটনা ঠিক তার পরেই এসেছে এ কারণে: ফেরাউন ঈমান এনেছিল আযাব দেখে, তাতে তার কোনো লাভ হয়নি। আর এরা তওবা করেছিল সে সময় আসার আগেই। যে শাসকের ঈমান কোনো কাজে আসেনি, সূরা তার পাশে রাখল এমন এক জনপদকে, যাদের ঈমান কবুল হয়েছিল।"
+          },
+          {
+            "en": "The verse also answers the lines just before it. 10:96 and 10:97 spoke of people who will not believe, whatever sign comes to them, until they see the painful punishment. Here, in 21 Arabic words, one people steps out of that line: illa qawma Yunusa, except the people of Yunus. When they believed, Allah says, We removed from them the punishment of disgrace in the life of this world and gave them enjoyment for a time. No other town is named beside them.",
+            "bn": "ঠিক আগের কথাগুলোরও জবাব আছে এ আয়াতে। ১০:৯৬ ও ১০:৯৭ বলছিল এমন লোকদের কথা, যাদের কাছে যে নিদর্শনই আসুক, যন্ত্রণাদায়ক আযাব না দেখা পর্যন্ত তারা ঈমান আনবে না। এখানে ২১টি আরবি শব্দের মধ্যে একটি কওম সেই সারি থেকে বেরিয়ে আসে: ইল্লা কাওমা ইউনুস, ইউনুসের কওম ছাড়া। আল্লাহ বলেন, তারা যখন ঈমান আনল, আমি দুনিয়ার জীবনে তাদের উপর থেকে অপমানের আযাব সরিয়ে দিলাম, আর কিছুকাল তাদের জীবন ভোগ করতে দিলাম। তাদের পাশে আর কোনো জনপদের নাম নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Question That Says None",
+          "bn": "প্রশ্নের ভেতরে লুকানো 'না'"
+        },
+        "p": [
+          {
+            "en": "Fa-lawla opens like a question. Al-Qurtubi relays from al-Akhfash and al-Kisa'i that it means fa-halla, why was there not. Al-Baghawi hears a denial inside it: asking in this way, he says, carries a kind of refusal, so the sense is that there was no such town. By a town, he adds, its people are meant. At-Tabari reads it the same way: there was no town that believed on seeing the punishment and was then helped by its belief at that time, except the people of Yunus.",
+            "bn": "ফালাওলা শুরু হয় প্রশ্নের মতো। কুরতুবী আখফাশ ও কিসাঈ থেকে এর অর্থ আনেন ফাহাল্লা, অর্থাৎ কেন হলো না। বাগাভী প্রশ্নটির ভেতরে একটা 'না' শুনতে পান। তিনি বলেন, এভাবে জিজ্ঞেস করার মধ্যে এক ধরনের অস্বীকৃতি থাকে, তাই অর্থ দাঁড়ায়: এমন জনপদ ছিলই না। জনপদ বলতে সেখানকার মানুষ, এ কথাও তিনি জুড়ে দেন। তাবারীও একইভাবে পড়েন: আযাব চোখে দেখে ঈমান এনেছে আর সে সময়ে সেই ঈমান কাজে লেগেছে, এমন কোনো জনপদ ছিল না। ব্যতিক্রম শুধু ইউনুসের কওম।"
+          },
+          {
+            "en": "Ibn Kathir puts the weight elsewhere. His stress falls on a town believing bi-kamaliha, in its entirety. No earlier town, he says, believed as a whole in its prophet except the people of Yunus (AS); every messenger was denied by his people or by most of them. He sets three verses beside this one, 36:30, 51:52 and 43:23, each about people turning a messenger away. He also cites a narration in which prophets pass by with a few followers or with none; Sahih al-Bukhari (5752) carries one to that effect, told under 11:40.",
+            "bn": "ইবন কাসীর জোর দেন অন্য জায়গায়। তাঁর কাছে মূল কথা হলো বিকামালিহা, অর্থাৎ গোটা জনপদের একসঙ্গে ঈমান আনা। তিনি বলেন, ইউনুস (আঃ)-এর কওম ছাড়া আগের কোনো জনপদ তাদের নবীর উপর পুরোপুরি ঈমান আনেনি। প্রত্যেক রাসূলকেই তাঁর কওম, কিংবা কওমের বেশির ভাগ মানুষ, মিথ্যাবাদী বলেছে। এর পাশে তিনি তিনটি আয়াত রাখেন, ৩৬:৩০, ৫১:৫২ ও ৪৩:২৩। প্রতিটিতেই মানুষ রাসূলকে ফিরিয়ে দিচ্ছে। তিনি একটি বর্ণনাও আনেন, যেখানে নবীরা যাচ্ছেন অল্প কজন অনুসারী নিয়ে, কেউ বা একেবারে একা। সহীহ বুখারীতে (৫৭৫২) এ মর্মের বর্ণনা আছে, ১১:৪০ আয়াতের আলোচনায় তা বলা হয়েছে।"
+          },
+          {
+            "en": "How can this people be an exception if they are not among the towns being denied? The commentators answer through grammar. At-Tabari and al-Baghawi treat the exception as munqati', cut off. At-Tabari says the people of Yunus (AS) were a different community from those they are excepted from, and al-Baghawi supplies the sense: but the people of Yunus. Al-Qurtubi holds two things together: cut off in its wording, joined in its meaning, because what is meant is that no town's people believed except the people of Yunus.",
+            "bn": "যেসব জনপদের কথা নাকচ করা হচ্ছে, এ কওম তো তাদের একটি নয়। তাহলে তারা ব্যতিক্রম হয় কীভাবে? তাফসীরকারেরা জবাব দেন ভাষার নিয়ম থেকে। তাবারী ও বাগাভী একে ধরেন মুনকাতি, অর্থাৎ আগের কথা থেকে বিচ্ছিন্ন ব্যতিক্রম। তাবারী বলেন, যাদের থেকে আলাদা করা হচ্ছে, ইউনুস (আঃ)-এর কওম তাদের চেয়ে ভিন্ন এক জাতি। বাগাভী অর্থটা খুলে দেন এভাবে: কিন্তু ইউনুসের কওম। কুরতুবী দুই কথাই একসঙ্গে ধরেন। শব্দের দিক থেকে ব্যতিক্রমটি বিচ্ছিন্ন, অর্থের দিক থেকে যুক্ত। কারণ কথাটার মর্ম হলো, ইউনুসের কওম ছাড়া কোনো জনপদের মানুষ ঈমান আনেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Did They See Coming?",
+          "bn": "তারা কী আসতে দেখেছিল?"
+        },
+        "p": [
+          {
+            "en": "The main question for the commentators is how far the punishment had come. Some hold that it had reached them. At-Tabari says their belief benefited them after the penalty had come down and displeasure had settled on them, and that Allah gave this to them alone among the nations. He relays from Sa'id ibn Jubayr that the punishment covered them as a cloth covers a grave. Al-Baghawi says most hold that they saw it with their own eyes. The proof offered is the verse's own word kashafna, We removed, since removing is said of what has fallen or has come close.",
+            "bn": "তাফসীরকারদের মূল প্রশ্ন হলো, আযাব কতটা কাছে এসেছিল। কারও কারও মতে তা এসেই পড়েছিল। তাবারীর কথা: শাস্তি নেমে আসার পর, অসন্তোষ তাদের উপর এসে পড়ার পরও তাদের ঈমান কাজে লেগেছিল। সব জাতির মধ্যে আল্লাহ শুধু তাদেরই এ সুযোগ দিয়েছেন। সাঈদ ইবন জুবাইর থেকে তিনি বর্ণনা করেন, কাপড় যেমন কবর ঢেকে দেয়, আযাব তেমনি তাদের ঢেকে ফেলেছিল। বাগাভী বলেন, বেশির ভাগের মতে তারা আযাব নিজের চোখে দেখেছিল। দলিল আয়াতেরই শব্দ কাশাফনা, আমি সরিয়ে দিলাম। কারণ সরানোর কথা বলা হয় তখনই, যখন কোনো কিছু এসে পড়েছে কিংবা একেবারে কাছে এসেছে।"
+          },
+          {
+            "en": "Others hold that they saw only its signs. Al-Qurtubi quotes az-Zajjaj: the punishment did not fall on them; they saw the mark that pointed to it, and had they seen the punishment itself, belief would not have helped them. Al-Qurtubi calls this a good view. The seeing after which repentance is of no use, he explains, is being caught in the punishment, as Pharaoh was. Ibn Kathir's account also has them believe out of fear that the punishment would arrive, after they had seen its asbab, the things that lead to it.",
+            "bn": "অন্যদের মতে তারা দেখেছিল শুধু আযাবের আলামত। কুরতুবী যাজ্জাজের কথা আনেন: আযাব তাদের উপর পড়েনি। তারা দেখেছিল সেই চিহ্ন, যা আযাবের খবর দেয়। খোদ আযাব দেখে ফেললে ঈমান তাদের কোনো কাজে আসত না। কুরতুবী বলেন, কথাটা সুন্দর। যে দেখার পর তওবায় আর লাভ নেই, তাঁর ব্যাখ্যায় সেটা হলো আযাবের মধ্যে পড়ে যাওয়া, ফেরাউনের বেলায় যা হয়েছিল। ইবন কাসীরের বর্ণনাতেও তারা ঈমান আনে আযাব এসে পড়ার ভয়ে, আযাবের আসবাব, অর্থাৎ তার আগমনের কারণগুলো, চোখে দেখার পর।"
+          },
+          {
+            "en": "Al-Qurtubi then goes a step further. In a report from Ibn Mas'ud (RA), Yunus (AS) warned them that it would come within three days and went out from among them; in the morning they did not find him, and they repented. This shows, al-Qurtubi says, that they repented before seeing even a sign. We removed would then mean the punishment he had warned them of, not something they had watched arrive. So there are three answers: they met the punishment, they saw its signs, or they had only the warning. The commentators differ, and the difference is left here as it stands.",
+            "bn": "এরপর কুরতুবী আরও এক ধাপ এগোন। ইবন মাসউদ (রাঃ) থেকে বর্ণিত আছে, ইউনুস (আঃ) তাদের সতর্ক করেছিলেন যে তিন দিনের মধ্যে আযাব আসবে, তারপর তাদের মধ্য থেকে বেরিয়ে যান। সকালে তাঁকে না পেয়ে তারা তওবা করে। কুরতুবী বলেন, এতে বোঝা যায়, কোনো আলামত দেখার আগেই তারা তওবা করেছিল। তখন সরিয়ে দিলাম কথাটির অর্থ হবে সেই আযাব, যার ব্যাপারে তিনি সতর্ক করেছিলেন, চোখের সামনে এসে পড়া কোনো আযাব নয়। তাহলে জবাব দাঁড়াল তিনটি: তারা আযাবের মুখে পড়েছিল, কিংবা তার আলামত দেখেছিল, কিংবা তাদের হাতে ছিল শুধু সতর্কবার্তা। তাফসীরকারেরা এখানে একমত নন, আর মতভেদটা এখানে মতভেদ হিসেবেই রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Spared by Rule or by Exception",
+          "bn": "নিয়মেই রেহাই, নাকি ব্যতিক্রম"
+        },
+        "p": [
+          {
+            "en": "What follows is whether an exception was made at all. For at-Tabari it was: belief did not help other towns once the punishment had come down, and it helped this one. Al-Qurtubi answers that if they repented in time, there is no difficulty, no contradiction and no special case. Ma'arif al-Qur'an takes the same road: their repentance was accepted in keeping with Allah's way, because they turned before the punishment seized them. All agree that Pharaoh's hour was too late. They differ on whether this town had already reached such an hour.",
+            "bn": "এখান থেকেই ওঠে পরের প্রশ্ন: আদৌ কি কোনো ব্যতিক্রম করা হয়েছিল? তাবারীর মতে হয়েছিল। আযাব নেমে আসার পর অন্য জনপদের ঈমান কাজে লাগেনি, এদের লেগেছে। কুরতুবী বলেন, তারা যদি সময় থাকতেই তওবা করে থাকে, তাহলে কোনো জটিলতা নেই, বিরোধ নেই, আলাদা ছাড়ও নেই। মাআরিফুল কুরআন একই পথে হাঁটে। আযাব তাদের ধরে ফেলার আগেই তারা ফিরেছিল, তাই তাদের তওবা কবুল হয়েছে আল্লাহর নিয়ম মেনেই। ফেরাউনের বেলায় যে সময় পেরিয়ে গিয়েছিল, এ নিয়ে সবাই একমত। মতভেদ হলো, এ জনপদও তেমন সময়ে পৌঁছে গিয়েছিল কি না।"
+          },
+          {
+            "en": "As-Sa'di counts them as an exception, and explains the rule first. Belief forced by necessity is not belief in truth; if the punishment were turned away, the one driven to it would go back to denial. Why then was this people spared? There must be a wisdom in it, he writes, that has not reached us and that our understanding has not grasped. Then, with the word perhaps, he offers one: others, if sent back, would have returned to what was forbidden them, while Allah knew that this people's belief would last. He ends with: and Allah knows best.",
+            "bn": "সা'দী তাদের ব্যতিক্রম বলেই গোনেন, তবে আগে নিয়মটা বুঝিয়ে দেন। ঠেকায় পড়ে আনা ঈমান আসলে ঈমান নয়। আযাব সরে গেলে সেই মানুষ আবার অস্বীকারে ফিরে যেত। তাহলে এ কওম রেহাই পেল কেন? তিনি লেখেন, এর পেছনে নিশ্চয়ই কোনো হিকমত আছে, যা আমাদের কাছে পৌঁছায়নি, আমাদের বুঝও তার নাগাল পায়নি। তারপর হয়তো শব্দটি দিয়ে একটি সম্ভাবনার কথা বলেন: অন্যদের ফিরিয়ে দিলে তারা আবার নিষিদ্ধ কাজেই ফিরত, আর আল্লাহ জানতেন এ কওমের ঈমান টিকে থাকবে। শেষে বলেন, আল্লাহই ভালো জানেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Known Never to Have Lied",
+          "bn": "যাঁর মুখে মিথ্যা শোনেনি কেউ"
+        },
+        "p": [
+          {
+            "en": "What did they believe? At-Tabari's gloss on lamma amanu is exact: when they affirmed their messenger as true and acknowledged what he had brought them. The reports keep a striking detail about him. In Sa'id ibn Jubayr's account in at-Tabari, when Yunus (AS) told them the punishment would reach them in the morning, they said that they had never known him to lie. In al-Qurtubi's version they call him a man who does not lie. The people saying this had refused his call. They turned his message away and still could not fault his word.",
+            "bn": "তারা কীসের উপর ঈমান এনেছিল? লাম্মা আমানু কথাটির ব্যাখ্যায় তাবারী স্পষ্ট: যখন তারা নিজেদের রাসূলকে সত্যবাদী বলে মেনে নিল, আর তিনি যা এনেছেন তা স্বীকার করল। বর্ণনাগুলোতে তাঁর সম্পর্কে একটি মন কাড়া কথা আছে। তাবারীর কিতাবে সাঈদ ইবন জুবাইরের বর্ণনায়, ইউনুস (আঃ) যখন জানালেন সকালে আযাব আসবে, তারা বলল, আমরা কখনো তাঁকে মিথ্যা বলতে দেখিনি। কুরতুবীর বর্ণনায় তাদের কথা: এ মানুষটি মিথ্যা বলেন না। যারা এ কথা বলছে, তারাই তাঁর ডাক ফিরিয়ে দিয়েছিল। তাঁর বার্তা তারা মানেনি, তবু তাঁর কথার সততায় কোনো খুঁত ধরতে পারেনি।"
+          },
+          {
+            "en": "Once he had gone, the accounts say, they looked for him. Ma'arif al-Qur'an says they sought Yunus (AS) to confess their denial and believe with him as witness; not finding him, they turned to Allah by themselves. In a report from ar-Rabi' ibn Anas, in at-Tabari, they ask their Lord to lift the punishment and to let their messenger come back. In Sa'id's account they cry out: we believe in what Yunus brought. His honesty went on speaking to them when he was no longer there. His own story is told under 21:87 and 37:147.",
+            "bn": "বর্ণনাগুলো বলে, তিনি চলে যাওয়ার পর মানুষ তাঁকেই খুঁজেছিল। মাআরিফুল কুরআন বলে, তারা ইউনুস (আঃ)-কে খুঁজছিল নিজেদের অস্বীকারের কথা মেনে নিতে, আর তাঁকে সাক্ষী রেখে ঈমান আনতে। তাঁকে না পেয়ে তারা নিজেরাই আল্লাহর দিকে ফেরে। তাবারীর কিতাবে রাবী ইবন আনাস থেকে আসা একটি বর্ণনায় তারা রবের কাছে চায়, আযাব সরে যাক, আর তাদের রাসূল ফিরে আসুন। সাঈদের বর্ণনায় তারা আকুল হয়ে বলে: ইউনুস যা এনেছেন, আমরা তার উপর ঈমান আনলাম। তিনি তখন সামনে নেই, তবু তাঁর সততা তাদের সঙ্গে কথা বলে গেছে। তাঁর নিজের কাহিনি আছে ২১:৮৭ ও ৩৭:১৪৭ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sackcloth, a Hill, a Returned Stone",
+          "bn": "চট, টিলা আর ফেরত দেওয়া পাথর"
+        },
+        "p": [
+          {
+            "en": "The Qur'an says that they believed and paints no scene. The scenes come from early reports and are passed on here as reports. Qatada, in at-Tabari, says that when they missed their prophet and thought the punishment had drawn near, Allah cast repentance into their hearts; they put on sackcloth and cried out to Allah for forty nights. In a second report from him they went out and camped on a hill, calling on Allah for forty nights until He accepted their repentance. The mothers parted from their young are described under 37:147.",
+            "bn": "কুরআন শুধু বলে তারা ঈমান এনেছিল, কোনো দৃশ্য আঁকে না। দৃশ্যগুলো এসেছে প্রথম যুগের বর্ণনা থেকে, আর এখানেও সেগুলো বর্ণনা হিসেবেই বলা হচ্ছে। তাবারীর কিতাবে কাতাদা বলেন, নবীকে খুঁজে না পেয়ে তারা যখন ভাবল আযাব কাছে এসে গেছে, আল্লাহ তাদের অন্তরে তওবা ঢেলে দিলেন। তারা চটের কাপড় পরল আর চল্লিশ রাত আল্লাহর কাছে আকুল হয়ে কাঁদল। তাঁরই আরেক বর্ণনায় তারা বেরিয়ে গিয়ে এক টিলায় উঠল, আর চল্লিশ রাত আল্লাহকে ডাকল, যতক্ষণ না তিনি তাদের তওবা কবুল করলেন। মায়েদের থেকে সন্তানদের আলাদা রাখার কথা আছে ৩৭:১৪৭ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Al-Qurtubi's account adds what they did with their hands: in that state they gave back what had been wrongfully taken. Ibn Mas'ud (RA), he relates, said that a man would come to a stone on which the foundation of his building had been laid, pull it out and return it. Other details circulate too: how far off the punishment was, a dark cloud, the day it happened, words of prayer taught by a learned man among them. These are only named here, because the verse says nothing of them.",
+            "bn": "কুরতুবীর বর্ণনায় আছে তাদের হাতের কাজের কথাও। সেই অবস্থাতেই তারা অন্যায়ভাবে নেওয়া জিনিস ফেরত দিয়েছিল। তিনি ইবন মাসউদ (রাঃ)-এর কথা আনেন: কোনো কোনো মানুষ এমন পাথরের কাছে যেত, যার উপর তার নিজের দালানের ভিত বসানো। সেটা উপড়ে তুলে সে ফেরত দিয়ে আসত। আরও কিছু খুঁটিনাটি প্রচলিত আছে: আযাব কত দূরে ছিল, কালো মেঘ, ঘটনার দিন, তাদের কোনো আলিমের শেখানো দোয়ার শব্দ। আয়াতে এসবের উল্লেখ নেই, তাই এখানে শুধু নামটুকুই থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Disgrace Removed, Time Granted",
+          "bn": "অপমান সরল, সময় মিলল"
+        },
+        "p": [
+          {
+            "en": "What was lifted has a name: 'adhab al-khizy, the punishment of disgrace. At-Tabari explains it as the punishment of humiliation and lowliness in their life in this world. What was given is named too: wa matta'nahum ila hin, and We gave them enjoyment for a time. He reads this as Allah putting back their terms and leaving them to enjoy this world until they died. As-Suddi, in al-Qurtubi, and al-Baghawi likewise say: until their terms ended. Al-Qurtubi also relays from Ibn 'Abbas (RA): until they come to Paradise or to the Fire.",
+            "bn": "যা সরানো হলো তার নাম আছে: আযাবাল খিযয়ি, অপমানের আযাব। তাবারীর ব্যাখ্যায় এটা দুনিয়ার জীবনে লাঞ্ছনা আর হীনতার শাস্তি। যা দেওয়া হলো তারও নাম আছে: ওয়া মাত্তানাহুম ইলা হীন, আর আমি কিছুকাল তাদের জীবন ভোগ করতে দিলাম। তিনি এর অর্থ করেন, আল্লাহ তাদের মেয়াদ পিছিয়ে দিলেন আর মৃত্যু পর্যন্ত দুনিয়া ভোগ করতে দিলেন। কুরতুবীর কিতাবে সুদ্দী আর নিজের তাফসীরে বাগাভীও বলেন, তাদের মেয়াদ শেষ হওয়া পর্যন্ত। কুরতুবী ইবন আব্বাস (রাঃ) থেকে আরেকটি কথা আনেন: যতক্ষণ না তারা জান্নাতে কিংবা জাহান্নামে পৌঁছায়।"
+          },
+          {
+            "en": "Was only this world's punishment lifted? Ibn Kathir records two views. The first says yes, since the verse itself limits it with the words in the life of this world. The second says the punishment of the Hereafter was lifted too, because 37:147 and 37:148 speak of their belief without any limit, and belief rescues from that punishment. This, he says, is the apparent view, and Allah knows best. Al-Qurtubi says that in Allah's prior knowledge the people of Nineveh were among the fortunate.",
+            "bn": "সরানো হলো কি শুধু দুনিয়ার আযাব? ইবন কাসীর দুটি মত উল্লেখ করেন। প্রথম মত বলে, হ্যাঁ, কারণ আয়াত নিজেই সীমা টেনে দিয়েছে: দুনিয়ার জীবনে। দ্বিতীয় মত বলে, আখিরাতের আযাবও সরানো হয়েছে। কারণ ৩৭:১৪৭ ও ৩৭:১৪৮ তাদের ঈমানের কথা বলেছে কোনো সীমা ছাড়া, আর ঈমান সেই আযাব থেকে বাঁচায়। তাঁর মতে এটাই বেশি স্পষ্ট, আর আল্লাহই ভালো জানেন। কুরতুবী বলেন, আল্লাহ আগে থেকেই জানতেন, নিনাওয়ার মানুষ সৌভাগ্যবানদের মধ্যে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Rescue Nobody May Claim",
+          "bn": "এ রেহাই কারও সনদ নয়"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here brings a saying of the Prophet ﷺ about this event itself. Al-Qurtubi supports az-Zajjaj with a narration on how long repentance stays open as death approaches. At-Tirmidhi records it (3537) and grades it hasan gharib, so it is only mentioned here; the reflection on 40:85 takes it up. Al-Qurtubi also relays, without a chain, a saying of 'Ali (RA) on caution, supplication and the decree, and that too is only mentioned.",
+            "bn": "এ ঘটনা নিয়ে নবী ﷺ-এর কোনো হাদীস এখানে পড়া তাফসীরগুলোর কোনোটিতে নেই। মৃত্যু কাছে এলে তওবার দরজা কতক্ষণ খোলা থাকে, যাজ্জাজের কথার পক্ষে কুরতুবী সে বিষয়ের একটি বর্ণনা আনেন। তিরমিযী (৩৫৩৭) সেটি সংকলন করেছেন আর হাসান গরীব বলেছেন। তাই এখানে শুধু উল্লেখ করা হলো, আলোচনা আছে ৪০:৮৫ আয়াতে। সতর্কতা, দোয়া আর তাকদীর নিয়ে আলী (রাঃ)-এর একটি কথাও কুরতুবী আনেন, সনদ ছাড়া। সেটিও শুধু উল্লেখ করা হলো।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes one people, in the time of Yunus (AS), who were warned, believed and were spared. It licenses nothing against any living person or community. No storm that turned aside and no illness that eased can be read from it as a punishment lifted, and no town that suffers may be called one that failed to repent. Here Allah Himself has told us who was spared. About our own day nobody has been told.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি বলছে একটি কওমের কথা, ইউনুস (আঃ)-এর সময়ের। তাদের সতর্ক করা হয়েছিল, তারা ঈমান এনেছিল, তারা রেহাই পেয়েছিল। আজকের কোনো মানুষ বা সমাজের বিরুদ্ধে কিছু বলার অনুমতি এ আয়াত দেয় না। কোনো ঝড় দিক বদলালে বা কোনো অসুখ সেরে গেলে এ আয়াত দেখিয়ে বলা যায় না যে আযাব সরেছে। আর যে জনপদ কষ্টে আছে, তাকেও বলা যায় না যে তারা তওবা করেনি। এখানে কে রেহাই পেয়েছিল, আল্লাহ নিজে জানিয়েছেন। আমাদের সময়ের ব্যাপারে কাউকে কিছু জানানো হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Stone Under My House",
+          "bn": "আমার ঘরের নিচের পাথর"
+        },
+        "p": [
+          {
+            "en": "Two things can come home with the reader. The first is the hour. Whichever reading is followed, this people turned and it helped them, and nobody knows how much time is still left. The second is the stone. In the report the wrong was not lying loose; it was under the house, holding it up. Some of our wrongs are like that: money, land or a good name taken long ago, with something comfortable built on top since. Giving it back costs part of the building.",
+            "bn": "পাঠক এখান থেকে দুটি জিনিস ঘরে নিয়ে যেতে পারেন। প্রথমটি সময়। যে ব্যাখ্যাই ধরা হোক, এ কওম ফিরেছিল আর সেই ফেরা কাজে লেগেছিল। কার হাতে কতটা সময় বাকি, তা কেউ জানে না। দ্বিতীয়টি সেই পাথর। বর্ণনায় অন্যায়টা আলগা পড়ে ছিল না, ছিল ঘরের নিচে, ঘরটাকে ধরে রেখেছিল। আমাদের কিছু অন্যায়ও তেমন। বহু আগে নেওয়া টাকা, জমি বা কারও সুনাম, যার উপর পরে আরামের কিছু গড়ে উঠেছে। ফেরত দিতে গেলে দালানের খানিকটা ভাঙতে হয়।"
+          },
+          {
+            "en": "A prayer in our own words, not a transmitted du'a: O Allah, turn my heart while turning still helps me, make it easy for me to give back what is not mine, and let my belief stay when the fear has gone. Then the questions. If I took the warnings I already accept as seriously as that people took theirs, what would change tonight? Whose stone is under my house? And when the last danger passed, did my prayer pass with it?",
+            "bn": "আমাদের নিজের ভাষায় একটি দোয়া, হাদীসে আসা কোনো দোয়া নয়: হে আল্লাহ, ফেরা যখন এখনো কাজে লাগে, তখনই আমার অন্তর ফিরিয়ে দিন। যা আমার নয় তা ফেরত দেওয়া আমার জন্য সহজ করে দিন। ভয় কেটে গেলেও আমার ঈমান যেন থেকে যায়। তারপর কয়েকটি প্রশ্ন। যেসব সতর্কবাণী আমি মুখে মানি, সেগুলো যদি সেই কওমের মতো গুরুত্ব দিয়ে নিতাম, আজ রাতেই কী বদলে যেত? আমার ঘরের নিচে কার পাথর? আর শেষবার বিপদ কেটে যাওয়ার সঙ্গে আমার দোয়াও কি থেমে গিয়েছিল?"
+          }
+        ]
+      }
+    ]
+  },
   "10:99": {
     "sections": [
       {

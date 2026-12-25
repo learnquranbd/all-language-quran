@@ -62193,6 +62193,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Trust Allah's promise without setting it a date. After you ask, go back to the duty you already had and stay upright in it; how you wait matters too.",
     "lessonBn": "আল্লাহর ওয়াদায় ভরসা রাখুন, তাতে নিজের তারিখ বসাবেন না। দুআ করে আগের দায়িত্বেই ফিরে যান আর তাতে অবিচল থাকুন। অপেক্ষাটা কেমন করে করছেন, সেটাও বড় কথা।"
+  },
+  "10:98": {
+    "reflectionEn": "A people heard the warning that others had heard before them. Then they believed, and the punishment of disgrace was taken off them. The Qur'an asks why no other town did the same, and the question is still in the air. I know this scene on a small scale. Fear comes, I pray hard, I promise everything. The fear goes, and the promises go with it. They were given time after the fear, and time is what I have been given too. So let me ask what I would do tonight if I truly believed what I have been told: whom I would call, what I would give back, which habit I would put down. Then let me do one of those things before anything forces me to.",
+    "reflectionBn": "একটি কওম সেই সতর্কবাণী শুনল, যা তাদের আগে অন্যরাও শুনেছিল। তারপর তারা ঈমান আনল, আর অপমানের আযাব তাদের উপর থেকে সরে গেল। কুরআন জিজ্ঞেস করে, আর কোনো জনপদ কেন এমন করল না? প্রশ্নটা আজও বাতাসে ভাসছে। ছোট পরিসরে এ দৃশ্য আমার চেনা। ভয় আসে, আমি মন দিয়ে দোয়া করি, সব কিছুর ওয়াদা করি। ভয় চলে যায়, ওয়াদাগুলোও তার সঙ্গে চলে যায়। ভয়ের পরে তাদের সময় দেওয়া হয়েছিল, আর সময় তো আমাকেও দেওয়া হয়েছে। তাই নিজেকে জিজ্ঞেস করি, যা জেনেছি তা সত্যিই বিশ্বাস করলে আজ রাতে আমি কী করতাম? কাকে ফোন করতাম, কী ফেরত দিতাম, কোন অভ্যাস ছেড়ে দিতাম? তারপর কোনো কিছু বাধ্য করার আগেই তার একটি যেন করে ফেলি।",
+    "pointsEn": [
+      "Which warning do I already accept as true and still have not acted on?",
+      "Did I once take money, credit or someone's good name that my comfort now rests on, and how could I give it back?",
+      "What did I promise Allah the last time I was afraid, and how much of that promise is left?",
+      "When an honest person warns me of something I do not want to hear, do I look at the warning or turn away from the person?",
+      "If I am given more time today, what do I want it to be for?"
+    ],
+    "pointsBn": [
+      "কোন সতর্কবাণী আমি সত্য বলে মানি, অথচ এখনো সে অনুযায়ী কিছু করিনি?",
+      "কারও টাকা, কৃতিত্ব বা সুনাম কি আমি কখনো নিয়েছি, যার উপর আজ আমার আরাম দাঁড়িয়ে আছে? কীভাবে তা ফেরত দিতে পারি?",
+      "শেষবার ভয় পেয়ে আল্লাহর কাছে কী ওয়াদা করেছিলাম? তার কতটা এখনো বাকি আছে?",
+      "সৎ কোনো মানুষ যখন এমন কিছু নিয়ে সতর্ক করেন যা শুনতে ভালো লাগে না, আমি কি কথাটা ভেবে দেখি, নাকি মানুষটার দিক থেকেই মুখ ফিরিয়ে নিই?",
+      "আজ যদি আমাকে আরও সময় দেওয়া হয়, সে সময়টা আমি কোন কাজে লাগাতে চাই?"
+    ],
+    "lessonEn": "Turn back while turning back still helps, and return what you owe. When the fear passes, keep the faith it woke in you and use the time you were given.",
+    "lessonBn": "ফেরা যখন কাজে লাগে, তখনই ফিরে আসুন, আর যার যা পাওনা তা ফেরত দিন। ভয় কেটে গেলে তার জাগানো ঈমানটুকু ধরে রাখুন, আর পাওয়া সময়টা কাজে লাগান।"
   }
 };
 
