@@ -66587,6 +66587,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Ask what each hope you lean on rests on: a proof, a word from Allah, or only what people keep telling one another. Then lean on what He has promised.",
     "lessonBn": "যে আশায় ভর দিয়ে আছেন, তার নিচে কী আছে জিজ্ঞেস করুন: কোনো প্রমাণ, আল্লাহর কোনো কথা, নাকি শুধু মানুষের মুখে মুখে ফেরা আশ্বাস। তারপর ভর দিন তাঁর ওয়াদার উপর।"
+  },
+  "20:55": {
+    "reflectionEn": "This verse says three short things, and the same earth is in all of them. From it We created you. Into it We will return you. From it We will bring you out another time. Many of us have stood inside the second one: the soil, the quiet, the walk home with one person fewer. The verse does not hurry past that moment, and it does not stop there either. It has one more thing to say. The ground that closed over someone we love is, in the words of the One who made them, a place they will be brought out of. And I am somewhere between the first line and the second, still walking on that ground. What am I doing with the walk?",
+    "reflectionBn": "আয়াতটি ছোট ছোট তিনটি কথা বলে, আর তিনটিতেই আছে একই মাটি। এ থেকেই আমি তোমাদের সৃষ্টি করেছি। এতেই তোমাদের ফিরিয়ে নেব। এ থেকেই তোমাদের আরেকবার বের করে আনব। মাঝের কথাটির ভেতরে আমরা অনেকেই দাঁড়িয়েছি: মাটি, চারপাশের নীরবতা, আর একজনকে রেখে বাড়ি ফেরা। আয়াতটি সেই মুহূর্ত তাড়াহুড়ো করে পার হয় না, আবার সেখানে থেমেও যায় না। তার আরও একটি কথা বলার আছে। যে মাটি আমাদের প্রিয় মানুষকে ঢেকে নিয়েছে, যিনি তাকে বানিয়েছেন তিনি বলছেন, সেখান থেকেই তাকে আবার বের করে আনা হবে। আর আমি আছি প্রথম আর দ্বিতীয় কথার মাঝখানে, এখনো সেই মাটির উপর হাঁটছি। এই হাঁটাটুকু আমি কী কাজে লাগাচ্ছি?",
+    "pointsEn": [
+      "Whose grave comes to mind when I hear this verse, and when did I last ask Allah to forgive them?",
+      "If my grief could hear only the third line today, what would become a little lighter?",
+      "What does it do to my pride to remember that I and everyone I meet began in the same earth?",
+      "What have I done on this earth that I would be glad to be repaid for, and what do I still need to put right?",
+      "Who near me has buried someone lately and might need company more than advice?"
+    ],
+    "pointsBn": [
+      "আয়াতটি শুনলে কার কবরের কথা মনে পড়ে? শেষ কবে আমি আল্লাহর কাছে তার জন্য মাগফিরাত চেয়েছি?",
+      "আমার শোক যদি আজ শুধু তৃতীয় কথাটি শুনতে পেত, তবে কোন ভারটা একটু হালকা হতো?",
+      "আমি আর আমার চেনা প্রতিটি মানুষ একই মাটি থেকে এসেছি, এ কথা মনে থাকলে আমার অহংকারের কী হয়?",
+      "এই মাটির উপর আমি এমন কী করেছি, যার প্রতিদান পেলে খুশি হব? আর কোন জিনিসটা এখনো ঠিক করা বাকি?",
+      "আমার কাছের কে সম্প্রতি কাউকে দাফন করে এসেছে, যার এখন উপদেশের চেয়ে সঙ্গ বেশি দরকার?"
+    ],
+    "lessonEn": "The earth is where you began and where you will be laid, but not where you end; grieve with hope, and do upon it what you would be glad to meet again.",
+    "lessonBn": "মাটি থেকে আপনার শুরু, মাটিতেই আপনাকে রাখা হবে, কিন্তু সেখানেই শেষ নয়। তাই আশা নিয়ে শোক করুন, আর এই মাটির উপর এমন আমল করুন, যার সঙ্গে আবার দেখা হলে খুশি হবেন।"
   }
 };
 

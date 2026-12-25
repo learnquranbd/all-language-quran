@@ -3971,6 +3971,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "20:55": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Earth in Three Clauses",
+          "bn": "তিন কথায় একই মাটি"
+        },
+        "p": [
+          {
+            "en": "Minha khalaqnakum wa-fiha nu'idukum wa-minha nukhrijukum taratan ukhra: from it We created you, and into it We will return you, and from it We will bring you out another time. The verse has eight Arabic words. Three times a clause opens with the earth, from it, into it, from it, and three times the verb that follows is something Allah does to you. The earth is not named here. The pronoun looks back to 20:53, and the commentaries read here put the noun in its place: the earth.",
+            "bn": "মিনহা খালাকনাকুম ওয়া ফীহা নুঈদুকুম ওয়া মিনহা নুখরিজুকুম তারাতান উখরা: তা থেকেই আমি তোমাদের সৃষ্টি করেছি, তাতেই তোমাদের ফিরিয়ে নেব, আর তা থেকেই তোমাদের আরেকবার বের করে আনব। আরবিতে শব্দ আটটি। তিনবার কথা শুরু হয় মাটি দিয়ে: তা থেকে, তাতে, তা থেকে। তিনবারই পরের কাজটি আল্লাহর, আর সে কাজ হচ্ছে তোমাদের নিয়ে। মাটির নাম কিন্তু আয়াতে নেই। সর্বনামটি ফিরে গেছে ২০:৫৩ আয়াতের দিকে, আর এখানে পড়া তাফসীরগুলো নামটি বসিয়ে দেয়: যমীন।"
+          },
+          {
+            "en": "As-Sa'di joins the verse to the ones before it. Allah has mentioned the earth's generosity, he says, and how well it gives thanks for the rain He sends down on it, bringing out plants of many kinds by its Lord's leave. Now He tells us that we were created from it too. The meal, the roads and the question of whose words these are belong to the reflections on 20:53 and 20:54. This verse adds that whoever eats from the earth also came from it.",
+            "bn": "সা'দী আয়াতটিকে আগের আয়াতগুলোর সঙ্গে জুড়ে দেন। তিনি বলেন, আল্লাহ যমীনের উদারতার কথা বলেছেন। বলেছেন, তার উপর যে বৃষ্টি তিনি নামান, যমীন কত সুন্দর করে তার শোকর আদায় করে: রবের অনুমতিতে সে নানা জাতের উদ্ভিদ বের করে আনে। এবার তিনি জানাচ্ছেন, আমাদেরও সৃষ্টি এই মাটি থেকেই। পথ, খাবার আর কথাগুলো কার, এসব আলোচনা আছে ২০:৫৩ ও ২০:৫৪ আয়াতে। এ আয়াত যোগ করে: মাটির ফসল যে খায়, সে নিজেও এসেছে মাটি থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Through Adam, or Every Drop",
+          "bn": "আদমের সূত্রে, নাকি প্রতিটি ফোঁটায়"
+        },
+        "p": [
+          {
+            "en": "How is each listener created from earth? One answer goes through the father of us all. Al-Qurtubi gives it from az-Zajjaj and others: the words mean Adam (AS), because he was created from the earth. Al-Baghawi says the same in a phrase, your father Adam. Ibn Kathir writes that the earth is your beginning, since your father Adam was created from dust, from the surface of the earth. How something done to him can be told to us as you is taken up in the reflection on 30:20.",
+            "bn": "শ্রোতাদের প্রত্যেকে মাটি থেকে সৃষ্টি হলো কীভাবে? একটা উত্তর যায় আমাদের সবার পিতার পথ ধরে। কুরতুবী কথাটা আনেন যাজ্জাজ ও অন্যদের থেকে: এখানে উদ্দেশ্য আদম (আঃ), কারণ তাঁর সৃষ্টি যমীন থেকে। বাগাভী দুই শব্দেই সেরে দেন, তোমাদের পিতা আদম। ইবন কাসীর লেখেন, যমীন থেকেই তোমাদের শুরু, কেননা তোমাদের পিতা আদমকে সৃষ্টি করা হয়েছে মাটি দিয়ে, যমীনের উপরিভাগ থেকে। তাঁর সঙ্গে যা হয়েছে, তা আমাদের 'তোমরা' বলে শোনানো হয় কেন, সে আলোচনা আছে ৩০:২০ আয়াতে।"
+          },
+          {
+            "en": "The other answer comes nearer to each of us: every drop from which a person grows is itself created from dust. Al-Qurtubi relays it under the words it is said, and adds that the plain wording of the Qur'an points this way. Ma'arif al-Qur'an sets down both, the father made from earth and the seed made from earth, and says the verse is addressed to all mankind. The two are left side by side here. At-Tabari speaks to everyone at once: We created you from the earth, O people, and made you into bodies that speak.",
+            "bn": "অন্য উত্তরটা আমাদের আরও কাছে আসে: যে ফোঁটা থেকে মানুষ গড়ে ওঠে, তার প্রতিটিই মাটি থেকে সৃষ্টি। কুরতুবী এটি আনেন 'বলা হয়' দিয়ে, আর যোগ করেন, কুরআনের সরল শব্দ এদিকেই ইশারা করে। মাআরিফুল কুরআন দুটিই রাখে, মাটি থেকে গড়া পিতা আর মাটি থেকে আসা বীজ। সে আরও বলে, এ আয়াতের সম্বোধন গোটা মানবজাতির প্রতি। দুটি মত এখানে পাশাপাশিই রইল। তাবারী একসঙ্গে সবাইকে বলেন: হে মানুষ, আমি তোমাদের যমীন থেকে সৃষ্টি করেছি, তারপর বানিয়েছি এমন দেহ, যা কথা বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reports About the Angel's Dust",
+          "bn": "ফেরেশতার আনা মাটির বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "Two reports tie the first clause to the second. Al-Baghawi and al-Qurtubi both carry a saying of 'Ata' al-Khurasani: an angel takes dust from the place where a person will be buried and scatters it over the drop, and Allah creates the person from the drop and from the dust. That, he says, is what this verse means. It is his own explanation; neither commentator presents it as a saying of the Prophet ﷺ.",
+            "bn": "দুটি বর্ণনা প্রথম কথাটিকে দ্বিতীয়টির সঙ্গে বেঁধে দেয়। বাগাভী ও কুরতুবী দুজনেই আতা আল-খুরাসানীর একটি উক্তি আনেন: মানুষটিকে যেখানে দাফন করা হবে, এক ফেরেশতা সেখানকার মাটি নিয়ে ফোঁটার উপর ছিটিয়ে দেন, আর আল্লাহ তাকে সৃষ্টি করেন সেই ফোঁটা আর সেই মাটি থেকে। তাঁর মতে আয়াতের অর্থ এটাই। ব্যাখ্যাটি তাঁর নিজের। দুই তাফসীরকারের কেউই একে নবী ﷺ-এর কথা হিসেবে আনেননি।"
+          },
+          {
+            "en": "Al-Qurtubi also brings a narration to a similar effect from Abu Hurayra (RA), raised to the Prophet ﷺ, and with it the judgement of Abu Nu'aym, who recorded it: a gharib hadith, one he had written down by a single route. So it is only mentioned, and nothing here is built on it. Neither report gives anyone a way to guess at a person's burial place. The next link is our own, not the commentators': in 31:34 the Qur'an closes that door, for no soul knows in what land it will die.",
+            "bn": "কুরতুবী কাছাকাছি অর্থের আরেকটি বর্ণনা আনেন আবু হুরায়রা (রাঃ) থেকে, নবী ﷺ-এর কথা হিসেবে। সঙ্গে জানান আবু নুআইমের রায়, যিনি বর্ণনাটি সংকলন করেছেন: হাদীসটি গরীব, আর তিনি তা লিখেছেন মাত্র একটি সূত্রে। তাই এখানে শুধু উল্লেখটুকু থাকল, এর উপর কোনো কথা দাঁড় করানো হয়নি। কার কবর কোথায় হবে, তা আন্দাজ করার কোনো উপায়ও এসব বর্ণনা দেয় না। এরপরের মিলটি আমাদের নিজেদের, তাফসীরকারদের নয়: ৩১:৩৪ আয়াতে কুরআন সে দরজা বন্ধ করে দিয়েছে, কারণ কেউ জানে না কোন যমীনে তার মৃত্যু হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Middle Clause Says",
+          "bn": "মাঝের কথাটি যা বলে"
+        },
+        "p": [
+          {
+            "en": "The middle clause is brief, and it is about all of us. As-Sa'di reads it as when we die and are buried in the earth; al-Baghawi, at death and burial. Al-Muyassar and al-Qurtubi say after death. Ibn Kathir says that to it you go when you have died and decayed. At-Tabari has Allah make you dust, as you were before He formed you as complete human beings. The reflection on 71:18 sets these two pictures, the burial and the dust, next to each other.",
+            "bn": "মাঝের কথাটি ছোট, আর তা আমাদের সবাইকে নিয়ে। সা'দীর ব্যাখ্যায়, যখন আমরা মারা যাই আর আমাদের মাটিতে দাফন করা হয়। বাগাভীও তা-ই বলেন, মৃত্যু ও দাফনের সময়। মুয়াসসার ও কুরতুবী বলেন, মৃত্যুর পরে। ইবন কাসীর বলেন, মরে গিয়ে যখন তোমাদের দেহ ক্ষয়ে যায়, তখন তোমরা এ মাটিতেই পৌঁছাও। তাবারীর ভাষ্যে আল্লাহ তোমাদের মাটি করে দেন, পূর্ণ মানুষ হিসেবে গড়ার আগে যেমন ছিলে। দাফন আর মাটি হওয়া, এ দুই ছবি পাশাপাশি রাখা আছে ৭১:১৮ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "What follows on the verb is our own reflection. Nu'idukum: We will return you. It is not a word for losing something or throwing it away. What is returned goes back to where it has been before, and the verse has only just said where we were before. The clause also names who does it. The ground does not take anyone; Allah returns them to it. A person who has stood beside a fresh grave may find some rest in knowing whose act that was.",
+            "bn": "ক্রিয়াটি নিয়ে এখন যা বলছি, তা আমাদের নিজেদের ভাবনা। নুঈদুকুম: আমি তোমাদের ফিরিয়ে নেব। হারিয়ে ফেলা বা ছুড়ে ফেলার শব্দ এটা নয়। যা ফেরানো হয়, তা যায় আগের জায়গাতেই, আর আমরা আগে কোথায় ছিলাম, আয়াত এইমাত্র সে কথা বলেছে। কাজটা কার, তা-ও এখানে বলা আছে। মাটি কাউকে কেড়ে নেয় না, আল্লাহ তাকে সেখানে ফিরিয়ে দেন। নতুন কবরের পাশে যিনি দাঁড়িয়েছেন, কাজটা কার ছিল জেনে তাঁর মন হয়তো একটু শান্ত হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Report From the Graveside",
+          "bn": "কবরের পাশের একটি বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir ends his comment beside a grave. He recalls a hadith, found in the Sunan, he says, about the Prophet ﷺ at a burial and the words of this verse. He does not say which of the Sunan, name the Companion, or give a grading, and we have not confirmed the narration at its source. Sunan Ibn Majah (1565) has a report on a related subject from Abu Hurayra (RA). Ibn Majah gives no grading with it, and none of the commentaries read here attaches it to 20:55. So both are only mentioned, without their wording, and no ruling on burial is drawn from either.",
+            "bn": "ইবন কাসীর তাঁর আলোচনা শেষ করেন এক কবরের পাশে। তিনি একটি হাদীসের কথা মনে করিয়ে দেন, যা তাঁর কথায় সুনানে আছে। বিষয়টা হলো এক দাফনে নবী ﷺ আর এ আয়াতের কথাগুলো। সুনানের কোন কিতাব, কোন সাহাবীর বর্ণনা, মান কী, ইবন কাসীর তা বলেন না। মূল উৎসে বর্ণনাটি আমরা নিশ্চিত করতে পারিনি। কাছাকাছি বিষয়ে আবু হুরায়রা (রাঃ) থেকে একটি বর্ণনা আছে সুনান ইবন মাজাহতে (১৫৬৫)। ইবন মাজাহ এর সঙ্গে কোনো মান উল্লেখ করেননি, আর এখানে পড়া কোনো তাফসীর একে ২০:৫৫ আয়াতের সঙ্গে জোড়েনি। তাই দুটিরই শুধু উল্লেখ থাকল, ভাষা দেওয়া হলো না, দাফনের কোনো মাসআলাও এ থেকে টানা হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Another Time, Counted From Birth",
+          "bn": "আরেকবার, গোনা শুরু জন্ম থেকে"
+        },
+        "p": [
+          {
+            "en": "Taratan ukhra: another time. At-Tabari reports Qatada's gloss, once more, and Ibn Zayd's, once more, the other creation. But another time after which first time? The verb just before is We will return you, and a listener might count from there. Al-Qurtubi says the phrase goes back to We created you, not to We will return you. He offers an everyday sentence: I bought a she-camel, a house, and another she-camel. The word another is counted from the first camel, not from the house in between.",
+            "bn": "তারাতান উখরা: আরেকবার। তাবারী কাতাদার ব্যাখ্যা আনেন, আরও একবার। ইবন যায়দের ব্যাখ্যাও আনেন, আরও একবার, সেই অন্য সৃষ্টি। কিন্তু কোন প্রথমবারের পর আরেকবার? ঠিক আগে আছে ফিরিয়ে নেওয়ার কথা, শ্রোতা সেখান থেকেই গুনতে পারেন। কুরতুবী বলেন, কথাটি ফিরে যায় 'তোমাদের সৃষ্টি করেছি'-র দিকে, 'তোমাদের ফিরিয়ে নেব'-র দিকে নয়। তিনি রোজকার একটা বাক্য শোনান: আমি কিনলাম এক উটনী, এক বাড়ি আর আরেক উটনী। 'আরেক' গোনা হচ্ছে প্রথম উটনী থেকে, মাঝখানের বাড়ি থেকে নয়।"
+          },
+          {
+            "en": "So the sense, al-Qurtubi says, is: We brought you out of the earth, and after death We will bring you out of the earth another time. At-Tabari sums the verse up in the same way. Allah brought you out of it when you had not yet been a complete creation, and He will bring you out of it once more after your death, alive as you were before it. On this reading our being made was already a bringing out, and what is promised for later has happened to us once before.",
+            "bn": "কুরতুবীর কথায় অর্থ তাই দাঁড়ায়: আমি তোমাদের যমীন থেকে বের করেছি, আর মৃত্যুর পর যমীন থেকেই তোমাদের আরেকবার বের করব। তাবারীও আয়াতের সারকথা এভাবেই বলেন। তোমরা যখন পূর্ণ কোনো সৃষ্টিই ছিলে না, আল্লাহ তোমাদের তা থেকে বের করেছেন। মৃত্যুর পর তিনি আবার তোমাদের তা থেকে বের করবেন, মৃত্যুর আগে যেমন জীবিত ছিলে, তেমনই। এভাবে পড়লে আমাদের সৃষ্টিটাই ছিল প্রথম বের করে আনা। সামনে যার ওয়াদা, আমাদের সঙ্গে তা আগেও একবার ঘটেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From the Known to the Promised",
+          "bn": "জানা থেকে ওয়াদার দিকে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di reasons from what we know to what we have not seen. Allah brought us into being from the earth when we were nothing, he says, and that we know for certain; so He will bring us back from it, by the raising, after we die. He counts two plain proofs in the passage. One is the plants that come out of the earth after it was dead; the other is people themselves, brought out of it when they were first made. Any field after rain shows the first, and every reader is the second.",
+            "bn": "সা'দী যুক্তি টানেন জানা জিনিস থেকে না-দেখা জিনিসের দিকে। তিনি বলেন, আমরা কিছুই ছিলাম না, আল্লাহ আমাদের যমীন থেকে অস্তিত্বে এনেছেন, আর এ কথা আমরা নিশ্চিতভাবে জানি। তাই মৃত্যুর পর তিনি পুনরুত্থানে আমাদের সেখান থেকেই ফিরিয়ে আনবেন। এ অংশে তিনি দুটি পরিষ্কার প্রমাণ গোনেন। একটি উদ্ভিদ, মরা মাটি থেকে যা বেরিয়ে আসে। অন্যটি মানুষ নিজে, প্রথম সৃষ্টির সময় যাকে সেখান থেকে বের করা হয়েছে। প্রথমটা দেখা যায় বৃষ্টির পর যে কোনো মাঠে। দ্বিতীয়টা প্রত্যেক পাঠক নিজে।"
+          },
+          {
+            "en": "Why are people brought out? As-Sa'di answers: so that He may repay us for the deeds we did upon it. Al-Muyassar says alive once more, for the reckoning and the recompense, and al-Qurtubi says for the raising and the reckoning. Between the first clause and the second, then, there is a life lived on this same ground. Ibn Kathir sets 7:25 beside this verse, and there the living is named as well. He also recalls 17:52, the Day of the call and the answer, which has its own reflection.",
+            "bn": "মানুষকে বের করা হবে কেন? সা'দীর জবাব: এই মাটির উপর আমরা যে আমল করেছি, তার প্রতিদান দিতে। মুয়াসসার বলে, আবার জীবিত করে, হিসাব ও প্রতিদানের জন্য। কুরতুবী বলেন, পুনরুত্থান ও হিসাবের জন্য। প্রথম আর দ্বিতীয় কথার মাঝখানে তাহলে আছে গোটা জীবন, আর তা কাটে এই একই মাটির উপর। ইবন কাসীর এ আয়াতের পাশে রাখেন ৭:২৫, যেখানে বেঁচে থাকার কথাও আছে। তিনি ১৭:৫২ আয়াতও মনে করিয়ে দেন, ডাক আর সাড়ার সেই দিন, যার আলাদা আলোচনা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A King Who Said Our Land",
+          "bn": "যে রাজা বলেছিল, আমাদের দেশ"
+        },
+        "p": [
+          {
+            "en": "In the story, the listener nearest to these words is Pharaoh, who had asked who the Lord of the two brothers was (20:49). Two verses on, he asks Musa (AS) whether he has come to drive them out of their land (20:57). The same root is in both places, nukhrijukum here and li-tukhrijana there; setting them side by side is our own observation. He feared being put out of a land he called his; this verse speaks of Allah bringing everyone out of the earth. It licenses nothing against any living person or community.",
+            "bn": "কাহিনিতে এ কথার সবচেয়ে কাছের শ্রোতা ফেরাউন, যে জানতে চেয়েছিল দুই ভাইয়ের রব কে (২০:৪৯)। দুই আয়াত পরেই সে মূসা (আঃ)-কে জিজ্ঞেস করে, তিনি কি তাদের দেশ থেকে তাদের বের করে দিতে এসেছেন (২০:৫৭)। দুই জায়গায় একই ধাতু, এখানে নুখরিজুকুম, সেখানে লিতুখরিজানা। এ দুটিকে পাশাপাশি রাখা আমাদের নিজেদের লক্ষ করা। তার ভয় ছিল, যে দেশকে সে নিজের বলে, সেখান থেকে তাকে বের হতে হবে। আর এ আয়াত বলছে, আল্লাহ সবাইকেই যমীন থেকে বের করে আনবেন। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে আয়াতটি কোনো অনুমতি দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "For Anyone Who Has Buried Someone",
+          "bn": "যাঁরা প্রিয়জনকে দাফন করেছেন"
+        },
+        "p": [
+          {
+            "en": "The verse does not argue with grief. It says where we came from, where we are laid, and what comes after, and in that order the grave is the middle line and not the last. Someone who has left a parent, a child or a friend in the ground can hear it slowly. The One who returned them to the earth has already said that He will bring people out of it. That is no reason to hold back tears. It is something to hold on to while they fall.",
+            "bn": "আয়াতটি শোকের সঙ্গে তর্ক করে না। সে বলে আমরা কোথা থেকে এসেছি, কোথায় আমাদের রাখা হবে, আর তারপর কী। এই ক্রমে কবর আছে মাঝখানে, শেষে নয়। যিনি মা-বাবা, সন্তান বা বন্ধুকে মাটিতে রেখে এসেছেন, তিনি কথাগুলো ধীরে ধীরে শুনতে পারেন। যিনি তাঁদের মাটিতে ফিরিয়ে নিয়েছেন, তিনিই বলে রেখেছেন, মানুষকে তিনি সেখান থেকে আবার বের করে আনবেন। তাই বলে চোখের পানি আটকে রাখতে হবে, এমন নয়। পানি যখন ঝরে, তখন আঁকড়ে ধরার মতো একটা কথা এটা।"
+          },
+          {
+            "en": "The rest of us are still between the first line and the second. The next time you pass a graveyard, or feel soil in your hand, ask Allah to forgive one person who has gone ahead of you, by name. Then look at your own day upon this earth: a debt that could be paid, a quarrel that could end. If you know someone newly bereaved, go and sit with them. They may not need an explanation, only another person beside them.",
+            "bn": "আমরা বাকিরা এখনো আছি প্রথম আর দ্বিতীয় কথার মাঝখানে। এরপর যখন কোনো কবরস্থানের পাশ দিয়ে যাবেন, কিংবা হাতে মাটি লাগবে, আগে চলে যাওয়া একজন মানুষের নাম ধরে আল্লাহর কাছে তাঁর মাগফিরাত চান। তারপর তাকান এই মাটির উপর নিজের দিনটার দিকে: যে ঋণ শোধ করা যায়, যে ঝগড়া মেটানো যায়। চেনা কেউ যদি সদ্য কাউকে হারিয়ে থাকেন, তাঁর কাছে গিয়ে বসুন। তাঁর হয়তো ব্যাখ্যার দরকার নেই, দরকার পাশে বসা আরেকজন মানুষ।"
+          }
+        ]
+      }
+    ]
+  },
   "20:56": {
     "sections": [
       {
