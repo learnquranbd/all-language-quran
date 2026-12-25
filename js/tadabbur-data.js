@@ -66627,6 +66627,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Test a claim before you repeat it, and do not wait for another sign when the Qur'an is already in your hands.",
     "lessonBn": "কোনো কথা ছড়ানোর আগে যাচাই করে নিন, আর কুরআন হাতে থাকতে অন্য কোনো নিদর্শনের অপেক্ষায় বসে থাকবেন না।"
+  },
+  "84:14": {
+    "reflectionEn": "Two short sentences explain the one whose record came from behind him. He was glad at home, and he thought he would never go back. The second shows what lay under the first. When a person is sure there is no return, there is nothing left to hope for and nothing to fear, and almost any wrong begins to look affordable. The Arabic word for going back here is an everyday one. A mother, it is told, once used it to call her little girl: come back to me. So the verse speaks of something as plain as a journey home, and he had left it out of his plans. I say with my tongue that I will return. Would anyone guess it from the way I spend today?",
+    "reflectionBn": "যার আমলনামা পেছন দিক থেকে এল, তার জীবনের কথা বলা হয়েছে ছোট দুটি বাক্যে। ঘরে সে আনন্দে ছিল, আর ভাবত কখনো ফিরে যেতে হবে না। প্রথম কথাটির নিচে কী ছিল, দ্বিতীয়টি তা দেখিয়ে দেয়। ফেরা নেই বলে যে নিশ্চিত, তার আশা করার কিছু থাকে না, ভয় পাওয়ারও কিছু থাকে না। তখন প্রায় যেকোনো অন্যায়কেই সস্তা মনে হয়। ফিরে যাওয়া বোঝাতে এখানে যে আরবি শব্দ এসেছে, তা একেবারে ঘরোয়া। শোনা যায়, এক মা এ শব্দেই তাঁর ছোট্ট মেয়েকে ডেকেছিলেন: আমার কাছে ফিরে এসো। আয়াতটি তাই ঘরে ফেরার মতোই সহজ এক কথা বলছে, অথচ লোকটি তা নিজের হিসাব থেকে বাদ দিয়ে রেখেছিল। মুখে আমি বলি, আমাকে ফিরে যেতে হবে। আমার আজকের দিনটা দেখে কেউ কি তা বুঝতে পারবে?",
+    "pointsEn": [
+      "If someone watched my last three days without hearing me speak, would they conclude that I expect to go back to Allah?",
+      "Which wrong has stopped troubling me, and when did I stop expecting to be asked about it?",
+      "What good have I put off because its reward feels too far away to count on?",
+      "Is there a good habit I now speak of only in the past tense, and what would it take to begin it again this week?",
+      "If the call to come back reached me tonight, what would I have to put down first?"
+    ],
+    "pointsBn": [
+      "আমার মুখের কথা না শুনে কেউ যদি শুধু আমার গত তিনটি দিন দেখত, সে কি বুঝত যে আমি আল্লাহর কাছে ফিরে যাওয়ার কথা ভেবে চলি?",
+      "কোন অন্যায়টা এখন আর আমার মনে খচখচ করে না? এর জবাব দিতে হবে, এ কথা ভাবা আমি কবে থেকে ছেড়ে দিয়েছি?",
+      "সওয়াব অনেক দূরের ব্যাপার মনে হয় বলে কোন ভালো কাজটা আমি ফেলে রেখেছি?",
+      "এমন কোনো ভালো অভ্যাস কি আছে, যার কথা এখন শুধু 'একসময় করতাম' বলেই বলি? এ সপ্তাহে তা আবার শুরু করতে কী লাগবে?",
+      "ফিরে আসার ডাক যদি আজ রাতেই আসে, সবার আগে আমাকে কোন জিনিসটা হাত থেকে নামাতে হবে?"
+    ],
+    "lessonEn": "Keep the return to Allah inside today's plans, because a heart that expects no return soon stops caring which wrongs it takes on.",
+    "lessonBn": "আজকের দিনের হিসাবেই আল্লাহর কাছে ফিরে যাওয়ার কথাটা রাখুন। যে মন ফেরার কথা ভাবে না, কোন গুনাহ কাঁধে নিচ্ছে তা নিয়েও সে আর মাথা ঘামায় না।"
   }
 };
 

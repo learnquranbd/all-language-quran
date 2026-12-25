@@ -611,6 +611,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "84:14": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Thought Beneath the Gladness",
+          "bn": "আনন্দের নিচে যে ধারণা"
+        },
+        "p": [
+          {
+            "en": "Innahu zanna an lan yahur: indeed, he thought he would never return. The verse has five words, and it is the second of two sentences that look back on the life of the one given his record behind his back. The first, 84:13, said what his days were like: glad among his people. This one says what he was thinking. Both open with the same word, innahu, indeed he, so they read as a pair: this is how he lived, and this is what he held.",
+            "bn": "ইন্নাহু যান্না আল লান ইয়াহূর: সে ভাবত, সে কখনো ফিরে যাবে না। আয়াতে শব্দ পাঁচটি। আমলনামা যাকে পিঠের পেছন দিয়ে দেওয়া হবে, দুটি বাক্যে তার দুনিয়ার জীবনের দিকে ফিরে তাকানো হয়েছে। এটি তার দ্বিতীয়টি। প্রথমটি, ৮৪:১৩, বলেছে তার দিন কেমন কাটত: পরিবারের মাঝে আনন্দে। এটি বলছে তার মাথায় কী ছিল। দুটিরই শুরু একই শব্দে, ইন্নাহু, 'নিশ্চয়ই সে'। পাশাপাশি পড়লে তাই একটা জোড়া দাঁড়ায়: এভাবে সে বেঁচেছে, আর এই ছিল তার ধারণা।"
+          },
+          {
+            "en": "The reflection on 84:12 and 84:13 has already described the man, his record and his gladness, and that on 84:15 and 84:16 takes up the answer he receives, bala, yes indeed. This article stays between them, with the thought itself. Its key word comes last: yahur. In this form the Qur'an uses it nowhere else, and al-Qurtubi above all takes trouble over it: a line of poetry, a mother's call, white bread and a supplication all come in to explain it.",
+            "bn": "৮৪:১২ ও ৮৪:১৩ আয়াতের আলোচনায় লোকটির পরিচয়, তার আমলনামা আর তার আনন্দের কথা এসে গেছে। সে যে জবাব পায়, বালা, 'অবশ্যই', তার আলোচনা আছে ৮৪:১৫ ও ৮৪:১৬ আয়াতে। এ লেখা থাকছে মাঝখানে, শুধু সেই ধারণাটুকু নিয়ে। মূল শব্দ শেষেরটি, ইয়াহূর। এই রূপে শব্দটি কুরআনে আর কোথাও নেই। এর পেছনে সবচেয়ে বেশি যত্ন দিয়েছেন কুরতুবী। কবিতার লাইন, এক মায়ের ডাক, সাদা রুটি আর একটি দোয়া, সবই তিনি এনেছেন শব্দটি বোঝাতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Return, Turn Back, Be Raised",
+          "bn": "ফেরা, প্রত্যাবর্তন, পুনরুত্থান"
+        },
+        "p": [
+          {
+            "en": "At-Tabari paraphrases the verse in the divine voice: he thought, in the world, that he would not return to Us and would not be raised after his death. He then lists earlier authorities, and their wordings are short. Ibn 'Abbas (RA): be raised. Mujahid: that he would not return to Us. Qatada: that there was no place of return for him and no coming back. Sufyan says simply: return. Al-Baghawi joins two of these, that he would not return to Us and would not be raised.",
+            "bn": "তাবারী আয়াতটির ভাব খুলে বলেন আল্লাহর জবানিতে: দুনিয়ায় সে ভেবেছিল, সে আমাদের কাছে ফিরবে না, মৃত্যুর পর তাকে ওঠানোও হবে না। এরপর তিনি আগের যুগের আলেমদের কথা আনেন, সবই ছোট ছোট। ইবন আব্বাস (রাঃ): পুনরুত্থিত হওয়া। মুজাহিদ: আমাদের কাছে ফিরবে না। কাতাদা: তার ফেরার কোনো জায়গা নেই, ফিরে আসাও নেই। সুফিয়ান শুধু বলেন: ফেরা। বাগাভী এক লাইনে দুটি কথা মিলিয়ে দেন: সে আমাদের কাছে ফিরবে না, তাকে ওঠানোও হবে না।"
+          },
+          {
+            "en": "Others add what the return is for. Al-Qurtubi: that he would not come back alive and raised, to be reckoned with and then rewarded or punished. The Muyassar: that he would not go back to his Creator alive for the reckoning. These are not rival readings. Some name the going back, some the rising from the grave that it needs, and some the account waiting at the end of it. On what this man had left out of his life, the commentaries read here agree.",
+            "bn": "কেউ কেউ ফেরার উদ্দেশ্যটাও বলে দেন। কুরতুবী বলেন, সে ভেবেছিল জীবিত হয়ে, পুনরুত্থিত হয়ে সে ফিরবে না, তাই হিসাবও হবে না, তারপর সওয়াব বা শাস্তিও দেওয়া হবে না। মুয়াসসার বলে, হিসাবের জন্য জীবিত হয়ে সে তার সৃষ্টিকর্তার কাছে ফিরবে না। এগুলো পরস্পরবিরোধী মত নয়। কেউ বলছেন ফিরে যাওয়ার কথা, কেউ কবর থেকে ওঠার কথা, যা ছাড়া সেই ফেরা হয় না। আবার কেউ বলছেন শেষে যে হিসাব অপেক্ষা করছে, তার কথা। লোকটি নিজের জীবন থেকে কী বাদ দিয়েছিল, সে বিষয়ে এখানে দেখা তাফসীরগুলো একমত।"
+          },
+          {
+            "en": "One gloss deserves a second look. In another chain Qatada explains the phrase as an lan yanqalib, that he would not turn back, meaning that he would not be raised. Ibn Zayd uses the same verb. Yanqalib is also the word of 84:9, where the one given his record in his right hand goes back to his people glad. No commentary read here draws the link; it is only a reader's remark. One life ends in a homecoming. The other was lived as though there were nowhere to go back to.",
+            "bn": "একটি ব্যাখ্যা আরেকবার দেখার মতো। অন্য এক সূত্রে কাতাদা কথাটির অর্থ করেন 'আন লান ইয়ানকালিব', সে ফিরে যাবে না, অর্থাৎ তাকে ওঠানো হবে না। ইবন যায়দও একই ক্রিয়া ব্যবহার করেন। এই ইয়ানকালিব শব্দটিই আছে ৮৪:৯ আয়াতে, যেখানে ডান হাতে আমলনামা পাওয়া মানুষটি আনন্দ নিয়ে আপনজনের কাছে ফিরে যায়। এখানে দেখা কোনো তাফসীর এ যোগসূত্র টানেনি, এটি কেবল পাঠকের চোখে পড়া কথা। একজনের জীবন শেষ হয় ঘরে ফেরায়। আরেকজন বেঁচেছিল এমনভাবে, যেন ফেরার কোনো জায়গাই নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Bedouin Mother Calls Her Daughter",
+          "bn": "এক বেদুঈন মায়ের ডাক"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi relays a report from Ibn 'Abbas (RA), without giving its chain. I did not know what yahur was, he says, until I heard a Bedouin woman calling a little daughter of hers: huri, that is, come back to me. The passage concludes that hawr, in the speech of the Arabs, is returning. At-Tabari gives an everyday use as well: people say hara of someone who turns back from a matter.",
+            "bn": "কুরতুবী ইবন আব্বাস (রাঃ)-এর একটি কথা এনেছেন, সনদ উল্লেখ করেননি। ইবন আব্বাস বলেন, ইয়াহূর মানে কী আমি জানতাম না। জানলাম যখন শুনলাম, এক বেদুঈন মহিলা তার ছোট্ট মেয়েকে ডাকছে: হূরী, মানে আমার কাছে ফিরে এসো। এরপর সেখানে বলা হয়েছে, আরবদের ভাষায় হাওর মানে ফেরা। তাবারীও রোজকার ব্যবহারের একটি নমুনা দেন: কেউ কোনো বিষয় থেকে ফিরে এলে তার বেলায় বলা হয় 'হারা'।"
+          },
+          {
+            "en": "The report is worth a pause. A man whose own reading of this verse the commentaries hand down says that it held a word he did not know, and that he learned it from a woman calling her child. Nothing suggests that she was teaching anyone. She wanted her daughter back, and she used an ordinary word. His gloss in at-Tabari, be raised, does not pull against this. The call shows what the word means, and the gloss says which return the verse has in view.",
+            "bn": "কথাটা একটু থেমে ভাবার মতো। এ আয়াতে যাঁর নিজের ব্যাখ্যা তাফসীরগুলো বয়ে এনেছে, তিনিই বলছেন, এর একটি শব্দ তাঁর জানা ছিল না। শব্দটি তিনি শিখেছেন সন্তানকে ডাকা এক মায়ের মুখে। মা কাউকে ভাষা শেখাচ্ছিলেন, এমন কোনো ইঙ্গিত নেই। তিনি মেয়েকে কাছে চেয়েছিলেন, তাই সাধারণ শব্দটাই মুখে এসেছে। তাবারীতে ইবন আব্বাসের যে ব্যাখ্যা, 'পুনরুত্থিত হওয়া', তার সঙ্গে এর বিরোধ নেই। মায়ের ডাক থেকে শব্দের অর্থ জানা যায়, আর ওই ব্যাখ্যা বলে দেয় আয়াতে কোন ফেরার কথা হচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Labid's Star and White Bread",
+          "bn": "লাবীদের উল্কা আর সাদা রুটি"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi also quotes a line of the poet Labid. A man, it says, is only like a shooting star and its light: he goes back (yahuru) to ash after he has been blazing. Al-Qurtubi brings it as evidence for the verb, which he explains as going back, and draws no lesson from it. Labid's picture is of a brightness that does not last. The light has its moment, and then it returns to something grey and cold.",
+            "bn": "কুরতুবী কবি লাবীদের একটি লাইনও এনেছেন। মানুষ তো কেবল উল্কা আর তার আলোর মতো: জ্বলজ্বল করার পর সে ফিরে যায় ছাইয়ে। আরবিতে 'ফিরে যায়' কথাটা এখানে 'ইয়াহূরু'। কুরতুবীর কাছে ক্রিয়াটির অর্থ ফিরে যাওয়া। লাইনটি তিনি এনেছেন তারই প্রমাণ হিসেবে, কোনো উপদেশ টানেননি। লাবীদের ছবিটা এমন এক উজ্জ্বলতার, যা টেকে না। আলো কিছুক্ষণ জ্বলে, তারপর ফিরে যায় ধূসর, ঠান্ডা এক জিনিসে।"
+          },
+          {
+            "en": "Set beside the verse, the line invites a thought, and it is this article's and not al-Qurtubi's. The poet follows the light as far as the ash, and his line ends there. Whoever thinks he will never be raised has stopped at the same place: a life burns for a while and goes out. The verse takes the same verb and speaks of another return, the one this man did not expect, which is not to ash but to Allah, alive, with his days still to be answered for.",
+            "bn": "আয়াতের পাশে রাখলে লাইনটি একটি ভাবনা জাগায়। ভাবনাটি এ লেখার, কুরতুবীর নয়। কবি আলোর পিছু নিয়েছেন ছাই পর্যন্ত, তাঁর লাইন সেখানেই শেষ। যে ভাবে তাকে আর কখনো ওঠানো হবে না, সে-ও থেমে গেছে ওই একই জায়গায়: জীবন কিছুদিন জ্বলে, তারপর নিভে যায়। আয়াত ওই একই ক্রিয়া দিয়ে আরেক ফেরার কথা বলে, লোকটি যার কথা ভাবেনি। সে ফেরা ছাইয়ের কাছে নয়, আল্লাহর কাছে, জীবিত হয়ে, আর তখনো তার দিনগুলোর জবাব দেওয়া বাকি।"
+          },
+          {
+            "en": "Not everyone took the word as Arabic. 'Ikrima and Dawud ibn Abi Hind, in al-Qurtubi, call yahur an Abyssinian word whose meaning is return. Al-Qurtubi replies that the two words may simply coincide, since this one has a derivation, and his example comes from the kitchen: white bread is called huwwara because it returns to whiteness. The meaning is the same on either account, so nothing in the verse hangs on which language had the word first.",
+            "bn": "শব্দটিকে সবাই আরবি বলেননি। কুরতুবীতে আছে, ইকরিমা ও দাউদ ইবন আবী হিন্দ একে বলেন হাবশি শব্দ, যার অর্থ ফেরা। কুরতুবীর জবাব, দুই ভাষার শব্দ মিলে যেতেই পারে, কারণ শব্দটির নিজস্ব ব্যুৎপত্তি আছে। উদাহরণটা তিনি নেন রান্নাঘর থেকে: সাদা রুটিকে হুওয়ারা বলে, কারণ তা সাদা রঙে ফিরে যায়। যেদিক থেকেই দেখা হোক, অর্থ একই থাকে। তাই শব্দটি আগে কোন ভাষায় ছিল, তার উপর আয়াতের কিছুই নির্ভর করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wrong Belief, or Missing Thought",
+          "bn": "ভুল বিশ্বাস, নাকি না-ভাবা কথা"
+        },
+        "p": [
+          {
+            "en": "The verse says zanna, he thought. Ibn Kathir explains it as something he believed: he used to hold that he would not return to Allah and that Allah would not bring him back after his death. He credits this to Ibn 'Abbas (RA), Qatada and others. As-Sa'di words it from the other side: he did not think that he was returning to his Lord and would be made to stand before Him. In the first wording a thought is present, and it is wrong. In the second, the right thought is missing.",
+            "bn": "আয়াতে আছে যান্না, সে ভাবত। ইবন কাসীর একে বিশ্বাস হিসেবে ব্যাখ্যা করেন: সে বিশ্বাস করত, আল্লাহর কাছে সে ফিরবে না, মৃত্যুর পর আল্লাহ তাকে ফিরিয়েও আনবেন না। কথাটি তিনি ইবন আব্বাস (রাঃ), কাতাদা ও অন্যদের থেকে আনেন। সা'দী একই কথা বলেন উল্টো দিক থেকে: সে ভাবেনি যে তাকে তার রবের কাছে ফিরতে হবে, তাঁর সামনে দাঁড়াতে হবে। প্রথম কথায় একটি ধারণা আছে, আর তা ভুল। দ্বিতীয় কথায় সঠিক ভাবনাটাই নেই।"
+          },
+          {
+            "en": "The two do not argue with each other, and one man may fit both. Still, the difference is useful to a reader who believes in the return. Such a person would never say aloud that there is none. It is far easier for the thought not to come up: not at work, not over a meal, not before a decision. One more link is this article's own: the same verb serves the opposite thought in 69:20, where someone given his record in his right hand says he had been sure he would meet his account.",
+            "bn": "দুজনের মধ্যে কোনো বিতর্ক নেই, একজন মানুষের বেলায় দুটি কথাই খাটতে পারে। তবু যে পাঠক ফিরে যাওয়ায় বিশ্বাস রাখেন, পার্থক্যটা তাঁর কাজে লাগে। ফেরা নেই, এমন কথা তিনি কখনো মুখে আনবেন না। কিন্তু কথাটা মনেই না আসা অনেক সহজ: কাজের সময় না, খাওয়ার টেবিলে না, সিদ্ধান্ত নেওয়ার আগেও না। আরেকটি যোগসূত্র এ লেখার নিজের: একই ক্রিয়া উল্টো ভাবনা বোঝাতে এসেছে ৬৯:২০ আয়াতে। সেখানে ডান হাতে আমলনামা পাওয়া মানুষটি বলে, নিজের হিসাবের মুখোমুখি হতে হবে, এ বিষয়ে সে নিশ্চিত ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing to Hope, Nothing to Fear",
+          "bn": "আশাও নেই, ভয়ও নেই"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does not stop at what the man thought. He says what came of it: so he did not care what sins he took on, because he was not hoping for a reward and was not afraid of a punishment. The sentence can be followed step by step. First there is the thought, then hope and fear fall away, and then he no longer minds what he does. The sins come last. By the time they arrive, what might have made him hesitate has already gone.",
+            "bn": "লোকটি কী ভাবত, তাবারী সেখানেই থামেন না। তার ফল কী হলো, সেটাও বলেন: তাই কোন গুনাহ সে কাঁধে নিচ্ছে, তার পরোয়া করত না, কারণ সে কোনো সওয়াবের আশা করত না, কোনো শাস্তির ভয়ও করত না। কথাটা ধাপে ধাপে মিলিয়ে দেখা যায়। আগে ওই ধারণা। তারপর আশা আর ভয় ঝরে যায়। এরপর কী করছে, তা নিয়ে আর মাথাব্যথা থাকে না। গুনাহ আসে সবার শেষে। যা তাকে একবার থামিয়ে দিতে পারত, ততক্ষণে তা চলে গেছে।"
+          },
+          {
+            "en": "He names two losses side by side, and both are worth keeping in view. Fear of punishment holds a person back from wrong. Hope of reward gives a reason to do a good that nobody else will see or repay. Someone who expects no return has given up both. Al-Qurtubi's gloss ends on the same pair, reckoned with and then rewarded or punished. To this reader, the question behind all this is what the Qur'an asks directly in 23:115 and in 75:36, and each has its own reflection.",
+            "bn": "তাবারী পাশাপাশি দুটি ক্ষতির কথা বলেন, আর দুটিই মনে রাখার মতো। শাস্তির ভয় মানুষকে অন্যায় থেকে আটকে রাখে। সওয়াবের আশা তাকে এমন ভালো কাজেও এগিয়ে দেয়, যা আর কেউ দেখবে না, যার প্রতিদানও কেউ দেবে না। ফেরার কথা যে ভাবে না, সে দুটিই হারিয়েছে। কুরতুবীর ব্যাখ্যাও শেষ হয় এই জোড়াতেই: হিসাব, তারপর সওয়াব বা শাস্তি। পাঠক হিসেবে মনে হয়, এসবের পেছনে সেই প্রশ্নটিই আছে, যা কুরআন সরাসরি তোলে ২৩:১১৫ ও ৭৫:৩৬ আয়াতে। সেগুলোর আলোচনা আলাদা করে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Traveller's Refuge From Decline",
+          "bn": "অবনতি থেকে মুসাফিরের আশ্রয়"
+        },
+        "p": [
+          {
+            "en": "For the noun, hawr, at-Tabari and al-Qurtubi both turn to a supplication in which the Prophet ﷺ sought refuge in Allah from al-hawr ba'd al-kawr. Neither names a collection or gives a chain, and both bring it for the word, not as a comment on what this man thought. No commentary read here attaches a hadith to the verse itself. The phrase is recorded, though, in Muslim's Sahih, among the things the Prophet ﷺ sought refuge from when he set out to travel.",
+            "bn": "হাওর বিশেষ্যটির জন্য তাবারী ও কুরতুবী দুজনেই একটি দোয়ার কথা আনেন, যেখানে নবী ﷺ আল্লাহর কাছে আশ্রয় চেয়েছেন 'আল-হাওরি বা'দাল কাওর' থেকে। কেউই কোনো হাদীসগ্রন্থের নাম বা সনদ দেননি। দুজনেই দোয়াটি এনেছেন শব্দটির জন্য, লোকটির ধারণার ব্যাখ্যা হিসেবে নয়। এখানে দেখা কোনো তাফসীর সরাসরি এ আয়াতের সঙ্গে কোনো হাদীস জুড়ে দেয়নি। তবে কথাটি মুসলিমের সহীহ গ্রন্থে আছে, সফরে বেরোনোর সময় নবী ﷺ যা যা থেকে আশ্রয় চাইতেন তার মধ্যে।"
+          },
+          {
+            "en": "The narration (Muslim 1343) reads: \"Abdullah b. Sarjis (Allah be pleased with him) reported that when Allah's Messenger (ﷺ) set forth on a journey, he sought refuge (with Allah) from the hardships of the travelling, and finding of evil changes on return, and disgrace after honour, and the curse of the oppressed and a gloomy sad scene in family and property.\" Here disgrace after honour is the published English for al-hawr ba'd al-kawr. The commentators explain the phrase in other ways.",
+            "bn": "বর্ণনাটি (মুসলিম ১৩৪৩) এই: \"আবদুল্লাহ ইবন সারজিস (রাঃ) বর্ণনা করেন, আল্লাহর রাসূল ﷺ যখন সফরে বের হতেন, তখন (আল্লাহর কাছে) আশ্রয় চাইতেন সফরের কষ্ট থেকে, ফিরে এসে খারাপ পরিবর্তন দেখা থেকে, সম্মানের পর লাঞ্ছনা থেকে, মজলুমের বদদোয়া থেকে, আর পরিবার ও সম্পদে মন খারাপ করা দৃশ্য থেকে।\" প্রকাশিত ইংরেজি অনুবাদে 'আল-হাওরি বা'দাল কাওর' হয়েছে সম্মানের পর লাঞ্ছনা। তাফসীরকারেরা কথাটির ব্যাখ্যা করেন অন্যভাবে।"
+          },
+          {
+            "en": "At-Tabari takes it as going back to disbelief after faith, al-Qurtubi as going back to loss after increase. It is also related with al-kawn as the last word, and then, al-Qurtubi says, it means a matter coming apart after it was complete. Asked about that wording, Ma'mar said: it is the kunti. 'Abd ar-Razzaq asked what that was, and he answered: a man who is good and then turns bad. Abu 'Amr uses kunti for a man grown old, and Ibn al-A'rabi for whoever says kuntu, I was: I was young, I was brave.",
+            "bn": "তাবারীর কাছে এর অর্থ ঈমানের পর কুফরে ফিরে যাওয়া, কুরতুবীর কাছে বাড়তির পর ঘাটতিতে ফিরে যাওয়া। কথাটি শেষে 'আল-কাওন' শব্দ দিয়েও বর্ণিত হয়েছে। কুরতুবী বলেন, তখন অর্থ হয় কোনো কিছু পূর্ণ হওয়ার পর ভেঙে ছড়িয়ে পড়া। সেই শব্দ নিয়ে জিজ্ঞেস করা হলে মা'মার বলেন: সে হলো কুনতি। আবদুর রাযযাক জানতে চান, কুনতি কী? তিনি বলেন: যে মানুষ ভালো থাকে, তারপর বদলে গিয়ে খারাপ হয়ে যায়। আবু আমরের কাছে কুনতি হলো বুড়িয়ে যাওয়া মানুষ। আর ইবনুল আরাবীর কাছে সে, যে বলে কুনতু, 'আমি ছিলাম': আমি জোয়ান ছিলাম, আমি সাহসী ছিলাম।"
+          },
+          {
+            "en": "So one word covers two movements, and the comparison is again only a reader's. In the prayer, hawr is a slide backwards that a believer asks to be spared. In the verse, it is the going back to Allah that this man did not expect. The first can be prayed against. The second is not open to refusal, as the bala of 84:15 will say. Forgetting the second return may well be one way of falling into the first.",
+            "bn": "একই শব্দে তাহলে দুটি গতি ধরা পড়ে, আর এ তুলনাও কেবল পাঠকের। দোয়ায় হাওর হলো পিছিয়ে পড়া, মুমিন যা থেকে বাঁচতে চায়। আয়াতে তা আল্লাহর কাছে ফিরে যাওয়া, লোকটি যার কথা ভাবেনি। প্রথমটি থেকে আশ্রয় চাওয়া যায়। দ্বিতীয়টি ফিরিয়ে দেওয়ার উপায় নেই, ৮৪:১৫ আয়াতের বালা সে কথাই বলবে। দ্বিতীয় ফেরাটি ভুলে থাকা হয়তো প্রথমটিতে গিয়ে পড়ারই এক রাস্তা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "My Own Plans for Returning",
+          "bn": "ফেরার জন্য আমার প্রস্তুতি"
+        },
+        "p": [
+          {
+            "en": "The Muyassar calls the man of these verses the disbeliever in Allah, and the verse describes him and what he thought. It licenses nothing against any living person or community. No reader may place a neighbour, a relative or a stranger in this verse, or say of anyone alive that his record will come to him from behind his back. Where any of us will stand on that Day is known to Allah, and the verse hands no one a name to fill in.",
+            "bn": "মুয়াসসার এ আয়াতগুলোর লোকটিকে বলে আল্লাহকে অস্বীকারকারী কাফির। আয়াত তার কথা আর তার ধারণার কথাই বলে। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি এতে নেই। কোনো পাঠক তার প্রতিবেশী, আত্মীয় বা অচেনা কাউকে এ আয়াতে বসাতে পারে না। জীবিত কারও সম্পর্কে বলতেও পারে না যে তার আমলনামা আসবে পিঠের পেছন দিয়ে। সেদিন আমরা কে কোথায় দাঁড়াব, তা আল্লাহ জানেন। আয়াতটি কারও হাতে নাম বসানোর জন্য কোনো খালি ঘর তুলে দেয় না।"
+          },
+          {
+            "en": "What it leaves me, as a reader, is a question about myself, and at-Tabari's sentence gives it an edge: do I still mind what I take on? If a wrong has stopped troubling me, the return may have slipped out of my day, whatever my tongue says. The word a mother once used to bring her child home can be heard here too: huri, come back. Everyone goes back in the end. Whoever turns back now, in repentance, sets out early and by choice.",
+            "bn": "পাঠক হিসেবে আমার জন্য থেকে যায় নিজেকে নিয়ে একটি প্রশ্ন, আর তাবারীর কথা তাকে আরও ধারালো করে: কী কাঁধে নিচ্ছি, তা নিয়ে আমি কি এখনো ভাবি? কোনো অন্যায় যদি আর মনে না বাধে, তবে মুখে যা-ই বলি, ফিরে যাওয়ার কথাটা হয়তো আমার দিন থেকে সরে গেছে। যে শব্দে এক মা তাঁর সন্তানকে ঘরে ডেকেছিলেন, তা এখানেও কানে আসে: হূরী, ফিরে এসো। শেষ পর্যন্ত সবাইকেই ফিরতে হবে। যে এখনই তওবা করে ফেরে, সে রওনা দেয় আগেভাগে, নিজের ইচ্ছায়।"
+          }
+        ]
+      }
+    ]
+  },
   "84:15-16": {
     "sections": [
       {
