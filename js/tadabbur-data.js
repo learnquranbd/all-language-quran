@@ -64713,6 +64713,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not let a comfortable circle stand between you and the Book: turn towards what is recited, ask about what you missed, and keep company that brings you nearer to it.",
     "lessonBn": "আরামের বৃত্তকে আপনার আর কিতাবের মাঝখানে দাঁড়াতে দেবেন না। যা তিলাওয়াত হচ্ছে তার দিকে মুখ ফেরান, যা বোঝেননি জিজ্ঞেস করুন, আর এমন সঙ্গ বাছুন যা আপনাকে এর কাছে আনে।"
+  },
+  "43:58": {
+    "reflectionEn": "They ask which is better, their gods or he, and the verse does not treat it as a question. They put it to you only for argument, it says. They already knew that their objection did not fit; it was a clever thing to say, and that was enough for them. So the fault here is not in asking. People asked the Prophet ﷺ many things and were answered. The fault is in asking with the answer already in hand, because the quarrel is sweeter than the truth. That can happen at my own table. When I raise a hard point, do I want to learn something, or to watch the other person struggle? And if a good answer came, would I be glad of it?",
+    "reflectionBn": "তারা জিজ্ঞেস করে, কে ভালো, আমাদের উপাস্যরা, নাকি সে? আয়াত একে প্রশ্ন হিসেবে নেয় না। বলে দেয়, শুধু তর্কের জন্যই তারা কথাটা আপনার সামনে তুলেছে। আপত্তিটা যে খাটে না, তা তাদের জানাই ছিল। কথাটা চতুর, তাদের কাছে এটুকুই যথেষ্ট। তাই দোষটা প্রশ্ন করায় নয়। মানুষ নবী ﷺ-কে কত কিছু জিজ্ঞেস করেছে, উত্তরও পেয়েছে। দোষ হলো উত্তর জেনেও প্রশ্ন তোলা, কারণ সত্যের চেয়ে ঝগড়াটাই বেশি মজার। এমন তো আমার নিজের ঘরেও হতে পারে। আমি যখন কঠিন কোনো কথা তুলি, তখন কি কিছু শিখতে চাই, নাকি সামনের মানুষটাকে বিপাকে পড়তে দেখতে চাই? আর ভালো একটা উত্তর পেয়ে গেলে আমি কি খুশি হতাম?",
+    "pointsEn": [
+      "In my last argument, was there a moment when I knew the other person was right and kept going anyway?",
+      "Which question about my faith do I keep raising without ever sitting down to look for its answer?",
+      "Do I honour the prophets by answering their call to worship Allah alone, or only with words of praise?",
+      "When I repeat what someone said against me, would they agree that I put it fairly?",
+      "Which dispute could I let go of this week, even though I might win it?"
+    ],
+    "pointsBn": [
+      "শেষবার তর্ক করতে গিয়ে এমন মুহূর্ত কি এসেছিল, যখন বুঝেছি অন্যজনই ঠিক, তবু থামিনি?",
+      "দ্বীন নিয়ে কোন প্রশ্নটা আমি বারবার তুলি, অথচ উত্তর খুঁজতে কখনো বসিনি?",
+      "আমি কি নবীদের সম্মান করি তাঁদের ডাকে সাড়া দিয়ে, এক আল্লাহর ইবাদত করে, নাকি শুধু মুখের প্রশংসায়?",
+      "আমার বিরুদ্ধে বলা কারও কথা যখন অন্যকে শোনাই, সে নিজে শুনলে কি বলত যে কথাটা ঠিকভাবে বলেছি?",
+      "জেতার সুযোগ থাকলেও কোন বিবাদটা আমি এ সপ্তাহে ছেড়ে দিতে পারি?"
+    ],
+    "lessonEn": "Ask in order to learn, never only to corner someone; and honour those near to Allah as they would wish, by giving worship to Allah alone.",
+    "lessonBn": "প্রশ্ন করুন শেখার জন্য, কাউকে শুধু কোণঠাসা করার জন্য নয়। আর আল্লাহর নৈকট্যপ্রাপ্তদের সম্মান করুন তাঁরা যেভাবে চাইতেন সেভাবে, ইবাদত শুধু আল্লাহর জন্য রেখে।"
   }
 };
 

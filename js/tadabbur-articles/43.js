@@ -4747,6 +4747,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "43:58": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Outcry Finds Its Words",
+          "bn": "হইচই এবার কথা হয়ে এল"
+        },
+        "p": [
+          {
+            "en": "The verse before this one, 43:57, records an outcry and gives no words for it. Here the words come: wa-qalu a-alihatuna khayrun am huwa, and they said, are our gods better, or is he? Two short statements follow. Ma darabuhu laka illa jadalan: they did not put it to you except for argument. Bal hum qawmun khasimun: rather, they are a quarrelsome people.",
+            "bn": "আগের আয়াত ৪৩:৫৭ একটা শোরগোলের খবর দেয়, কিন্তু কে কী বলেছিল তা জানায় না। এখানে এসে কথাগুলো শোনা যায়: ওয়া কালূ আআলিহাতুনা খায়রুন আম হুয়া, আর তারা বলল, আমাদের উপাস্যরা ভালো, নাকি সে? এরপর ছোট দুটি বাক্য। মা দারাবূহু লাকা ইল্লা জাদালা: শুধু তর্কের জন্যই তারা কথাটা আপনার সামনে তুলেছে। বাল হুম কাওমুন খাসিমূন: আসলে তারা এক ঝগড়াটে জাতি।"
+          },
+          {
+            "en": "How the comparison arose, whose objection delighted the gathering, and which verse they seized on are told in the reflection on 43:57. Who 'Isa (AS) is, a servant whom Allah favoured, belongs to 43:59. This reflection stays with the question itself. It leaves two things unsaid: what exactly they counted as their gods, and whom they meant by he. The commentators fill in both, and they do not all fill them in the same way.",
+            "bn": "তুলনাটা কোথা থেকে এল, কার আপত্তিতে মজলিস খুশি হয়ে উঠেছিল, কোন আয়াত ধরে তারা কথা তুলেছিল, সে কাহিনি আছে ৪৩:৫৭-এর আলোচনায়। আর ঈসা (আঃ) কে, আল্লাহর অনুগ্রহ পাওয়া এক বান্দা, সে কথা ৪৩:৫৯-এর। এখানে আমরা থাকব শুধু প্রশ্নটাকে নিয়ে। দুটি কথা তাতে খুলে বলা নেই। উপাস্য বলতে তারা ঠিক কাদের বোঝাচ্ছিল? আর 'সে' বলতে কাকে? মুফাসসিররা দুটোরই উত্তর দেন, তবে সবার উত্তর এক নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If He Means 'Isa",
+          "bn": "'সে' যদি ঈসা (আঃ) হন"
+        },
+        "p": [
+          {
+            "en": "For as-Suddi and Ibn Zayd, he is 'Isa (AS). At-Tabari and al-Baghawi report it from both, al-Qurtubi from as-Suddi, and as-Sa'di and al-Muyassar explain the word the same way. On this reading Quraysh pulled the name of a prophet into their dispute over 21:98, as though that verse reached him. As-Suddi's report does not leave it there. Allah, he says in at-Tabari, sent down the clearing of 'Isa (AS); and al-Qurtubi's telling names the words, 21:101, those for whom the best has gone before from Us are kept far from it.",
+            "bn": "সুদ্দী ও ইবন যায়দের মতে 'সে' হলেন ঈসা (আঃ)। তাবারী ও বাগাভী কথাটা দুজনের কাছ থেকেই এনেছেন, কুরতুবী এনেছেন সুদ্দীর কাছ থেকে। সা'দী আর মুয়াসসারও শব্দটিকে এভাবেই বোঝান। এই ব্যাখ্যায় কুরাইশ ২১:৯৮ নিয়ে নিজেদের তর্কে একজন নবীর নাম টেনে এনেছিল, যেন আয়াতটা তাঁর বেলায়ও খাটে। সুদ্দীর বর্ণনা সেখানে থামে না। তাবারীর কিতাবে তিনি বলেন, আল্লাহ তখন ঈসা (আঃ) যে এর বাইরে, সে কথা নাযিল করলেন। কোন কথায়, তা আছে কুরতুবীর বর্ণনায়। সেটি ২১:১০১: আমার পক্ষ থেকে যাদের জন্য আগেই কল্যাণ স্থির হয়ে আছে, তাদের তা থেকে দূরে রাখা হবে।"
+          },
+          {
+            "en": "Ibn Zayd's words, in at-Tabari, also say which gods were meant. Others have worshipped 'Isa, the disputants argued, and we worship the angels. On his report, then, the comparison was between a prophet and the angels, not between a prophet and a stone. Neither had asked to be worshipped. In 5:117 'Isa (AS) says to his Lord, \"I said not to them except what You commanded me.\" In 34:41 the angels, asked about people who worshipped them, begin their answer with \"Exalted are You!\" Setting these two verses beside his report is our own step, not Ibn Zayd's.",
+            "bn": "উপাস্য বলতে কাদের কথা হচ্ছিল, তাবারীর কিতাবে ইবন যায়দের কথায় তা-ও আছে। তর্ককারীদের যুক্তি ছিল, অন্যেরা ঈসার ইবাদত করেছে, আর আমরা করি ফেরেশতাদের। তাহলে তাঁর বর্ণনায় তুলনাটা একজন নবী আর ফেরেশতাদের মধ্যে, নবী আর পাথরের মধ্যে নয়। অথচ তাঁদের কেউই এমন ইবাদত চাননি। ৫:১১৭ আয়াতে ঈসা (আঃ) তাঁর রবকে বলেন, আপনি আমাকে যা আদেশ করেছেন, তা ছাড়া আমি তাদের আর কিছুই বলিনি। ৩৪:৪১ আয়াতে ফেরেশতাদের জিজ্ঞেস করা হয় তাদের উপাসকদের কথা, আর তাঁদের জবাব শুরু হয় এভাবে: আপনি পবিত্র! আয়াত দুটি এই বর্ণনার পাশে রেখেছি আমরা, ইবন যায়দ নন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If He Means the Messenger ﷺ",
+          "bn": "'সে' যদি রাসূল ﷺ হন"
+        },
+        "p": [
+          {
+            "en": "Qatadah understood he as Muhammad ﷺ; al-Baghawi, al-Qurtubi and Ibn Kathir all report it from him. At-Tabari puts this reading first, in his own voice: are our gods, which we worship, better, or Muhammad, so that we should worship Muhammad and leave our gods? Al-Baghawi's wording from Qatadah adds obedience: so that we worship him and obey him and leave our gods. At-Tabari then gives the other reading as what others said, with its two reports, and states no verdict between them. Nor does this reflection choose.",
+            "bn": "কাতাদা 'সে' বলতে বুঝেছেন মুহাম্মাদ ﷺ-কে। বাগাভী, কুরতুবী ও ইবন কাসীর তিনজনই তাঁর এ মত এনেছেন। তাবারী এই ব্যাখ্যাকেই রাখেন সবার আগে, নিজের ভাষায়: আমরা যাদের ইবাদত করি সেই উপাস্যরা ভালো, নাকি মুহাম্মাদ, যে আমাদের উপাস্যদের ছেড়ে তাঁর ইবাদত করব? বাগাভীর আনা কাতাদার কথায় আনুগত্যও যোগ হয়েছে: তাহলে আমরা তাঁর ইবাদত করব, তাঁকে মানব, আর আমাদের উপাস্যদের ছেড়ে দেব। এরপর তাবারী অন্য ব্যাখ্যাটি আনেন অন্যদের মত হিসেবে, দুটি বর্ণনাসহ। দুয়ের মধ্যে কোনটি ঠিক, তা তিনি বলে দেন না। আমরাও কোনোটি বেছে নিচ্ছি না।"
+          },
+          {
+            "en": "Heard this way, the question is less about rank than about loyalty. The same attachment speaks in 37:36, where they refuse to leave their gods for him. The question also rests on something he ﷺ never asked for. He called them to worship Allah alone, never himself. Their fear that he wanted worship for himself is told in the reflection on 43:57.",
+            "bn": "এভাবে শুনলে প্রশ্নটা মর্যাদার চেয়ে বেশি আনুগত্যের। একই টান শোনা যায় ৩৭:৩৬ আয়াতে, যেখানে তারা তাঁর কথায় নিজেদের উপাস্য ছাড়তে রাজি নয়। তা ছাড়া প্রশ্নটা দাঁড়িয়ে আছে এমন এক দাবির উপর, যা তিনি ﷺ কখনো করেননি। তিনি ডেকেছেন শুধু আল্লাহর ইবাদতের দিকে, নিজের দিকে কখনো নয়। তিনি বুঝি নিজের ইবাদত চান, তাদের এই আশঙ্কার কথা আছে ৪৩:৫৭-এর আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asked Without Waiting for an Answer",
+          "bn": "যে প্রশ্ন উত্তরের অপেক্ষা করে না"
+        },
+        "p": [
+          {
+            "en": "In form it is a question, but the commentators hear more in it than asking. Ibn Kathir gives Qatadah's paraphrase as a plain claim: they are saying, our gods are better than him. Al-Qurtubi, having set out Qatadah's view that he is Muhammad ﷺ, calls the sentence istifham taqrir, a question meant to affirm something, here that their gods are better.",
+            "bn": "গড়নে এটা প্রশ্ন, কিন্তু মুফাসসিররা এতে প্রশ্নের চেয়ে বেশি কিছু শোনেন। ইবন কাসীর কাতাদার যে ব্যাখ্যা আনেন, তা সোজাসাপ্টা দাবি: তারা বলছে, আমাদের উপাস্যরা তাঁর চেয়ে ভালো। কুরতুবী আগে কাতাদার মত জানান যে 'সে' হলেন মুহাম্মাদ ﷺ। তারপর বাক্যটির নাম দেন ইস্তিফহামে তাকরীর, মানে এমন প্রশ্ন যার উদ্দেশ্য কোনো কথা সাব্যস্ত করা। এখানে সেই কথা হলো, তাদের উপাস্যরাই ভালো।"
+          },
+          {
+            "en": "On the other reading it does a different job. As as-Sa'di sets it out, the question works as a lever: you honour 'Isa (AS), so why do you forbid his worship just as you forbid the worship of our gods? The aim is to catch the Prophet ﷺ between two things he taught. So the readings differ on who he is, and with that on whether the sentence is a boast or a trap. On neither is the speaker waiting to be taught.",
+            "bn": "অন্য ব্যাখ্যায় প্রশ্নটার কাজ আলাদা। সা'দী যেভাবে সাজান, তাতে এ এক চাপ দেওয়ার কৌশল: আপনি তো ঈসা (আঃ)-কে সম্মান করেন, তাহলে আমাদের উপাস্যদের মতো তাঁর ইবাদতও নিষেধ করেন কেন? উদ্দেশ্য হলো নবী ﷺ-কে তাঁরই শেখানো দুটি কথার মাঝখানে আটকে ফেলা। তাহলে 'সে' কে, তা নিয়ে যেমন মত আলাদা, বাক্যটা কী করছে তা নিয়েও তেমনি। এক ব্যাখ্যায় তা বড়াই, অন্যটায় ফাঁদ। কোনোটাতেই প্রশ্নকর্তা শেখার জন্য বসে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Objection at Full Strength",
+          "bn": "আপত্তিটা পুরো জোর দিয়ে বলা"
+        },
+        "p": [
+          {
+            "en": "Before he answers the objection, as-Sa'di states it as strongly as it can be stated. It is settled with us and with you, Muhammad, he has them say, that 'Isa is one of the servants of Allah who are brought near, those for whom the good end is kept. Why then have you made him and our gods equal in forbidding the worship of them all? Were your argument not false, it would not contradict itself. As-Sa'di calls this reasoning unjust. He still lets it speak in full before he replies.",
+            "bn": "জবাব দেওয়ার আগে সা'দী আপত্তিটা বলে নেন, যতটা জোর দিয়ে বলা যায় ততটাই। তাদের মুখে তিনি কথাটা বসান এভাবে: হে মুহাম্মাদ, আমাদের কাছেও ঠিক, আপনার কাছেও ঠিক যে ঈসা আল্লাহর নৈকট্যপ্রাপ্ত বান্দাদের একজন, যাঁদের জন্য আছে ভালো পরিণাম। তাহলে সবার ইবাদত নিষেধ করতে গিয়ে আপনি তাঁকে আর আমাদের উপাস্যদের এক কাতারে রাখলেন কেন? আপনার যুক্তি ভুল না হলে তো নিজের সঙ্গে নিজের বিরোধ হতো না। সা'দী একে বলেন অন্যায় যুক্তি। তবু জবাবের আগে সেটা পুরোটা বলতে দেন।"
+          },
+          {
+            "en": "The other half of their case was the general wording of 21:98, which they claimed took in 'Isa (AS); but 21:101 follows there and keeps such servants far from the Fire, and as-Sa'di's answers on that side are set out under 43:59. This, he says, is the utmost they could do to build up the doubt. Notice what their premise admits. 'Isa (AS) is brought near to Allah, and the angels tell his mother exactly that in 3:45. On this they were right. It was the conclusion that did not follow.",
+            "bn": "তাদের যুক্তির বাকি অর্ধেক ছিল ২১:৯৮-এর ব্যাপক শব্দ। তাদের দাবি, ঈসা (আঃ)-ও তার ভেতরে পড়েন। অথচ সেখানেই ২১:১০১ এমন বান্দাদের আগুন থেকে বহু দূরে রাখে। এ দিকটায় সা'দীর জবাবগুলো আছে ৪৩:৫৯-এর আলোচনায়। তিনি বলেন, সন্দেহটা দাঁড় করাতে তারা বড়জোর এটুকুই বলতে পারত। খেয়াল করুন, তাদের কথার গোড়ায় একটা স্বীকৃতি আছে। ঈসা (আঃ) আল্লাহর নৈকট্যপ্রাপ্ত। ৩:৪৫ আয়াতে ফেরেশতারা তাঁর মাকে ঠিক এ কথাই জানিয়েছেন। এটুকু তারা ঠিক বলেছিল। ভুল ছিল সেখান থেকে টানা সিদ্ধান্তটা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Ban, Because One Right",
+          "bn": "হক একজনের, তাই নিষেধও এক"
+        },
+        "p": [
+          {
+            "en": "His answer turns on the word right. Worship is a right that belongs to Allah Most High, and no one in creation is entitled to it: not the angels brought near, not the prophets who were sent, nor any creature besides them. So what doubt is there, he asks, in making the ban on worshipping 'Isa (AS) equal to the ban on worshipping others? The point that had thrilled a gathering he counts, with praise to Allah, among the weakest and most baseless of doubts.",
+            "bn": "তাঁর জবাবের ভর একটা শব্দে: হক। ইবাদত আল্লাহ তাআলার হক। সৃষ্টির কেউ এর হকদার নয়। নৈকট্যপ্রাপ্ত ফেরেশতারা নন, প্রেরিত নবীরা নন, তাঁদের বাইরে আর কোনো সৃষ্টিও নয়। তাহলে ঈসা (আঃ)-এর ইবাদত আর অন্যদের ইবাদত সমানভাবে নিষেধ করায় সন্দেহের কী আছে, তিনি জানতে চান। যে কথায় একটা মজলিস মেতে উঠেছিল, আল্লাহর প্রশংসা করে তিনি তাকে রাখেন সবচেয়ে দুর্বল আর সবচেয়ে ভিত্তিহীন সন্দেহগুলোর মধ্যে।"
+          },
+          {
+            "en": "It helps to hold the two questions apart. How near is this one to Allah? Here 'Isa (AS) stands very high, a messenger favoured by his Lord, and a carved figure has no standing at all. Whom do we worship? Here there is a single answer, Allah, and it does not change with the name put beside it. The ban belongs to the second question only. It does not seat a prophet next to an idol, and it takes nothing from his honour. It keeps for Allah what is His.",
+            "bn": "দুটি প্রশ্ন আলাদা করে ধরলে ব্যাপারটা সহজ হয়। কে আল্লাহর কতটা কাছের? এখানে ঈসা (আঃ)-এর স্থান অনেক উঁচুতে, তিনি রবের অনুগ্রহ পাওয়া রাসূল। আর খোদাই করা মূর্তির কোনো মর্যাদাই নেই। আমরা কার ইবাদত করি? এখানে উত্তর একটাই, আল্লাহ। পাশে যার নামই রাখা হোক, এ উত্তর বদলায় না। নিষেধটা শুধু দ্বিতীয় প্রশ্নের। তা কোনো নবীকে মূর্তির পাশে বসায় না, তাঁর সম্মান থেকেও কিছু কমায় না। যা আল্লাহর, তা শুধু আল্লাহর জন্যই রেখে দেয়।"
+          },
+          {
+            "en": "Those who are honoured want the same. \"Never would the Messiah disdain to be a servant of Allah, nor would the angels near [to Him],\" says 4:172, naming the near angels as as-Sa'di does here, and the reflection on that verse tells how they loved this service. So to keep worship for Allah alone is not to stand against 'Isa (AS). It is to answer the call he made himself, which this surah gives in his own words a few verses on, in 43:64: Allah is my Lord and your Lord, so worship Him.",
+            "bn": "সম্মানিত বান্দারা নিজেরাও এটাই চান। ৪:১৭২ আয়াত জানায়, আল্লাহর বান্দা হওয়াকে মাসীহ কখনো হেয় মনে করেন না, নৈকট্যপ্রাপ্ত ফেরেশতারাও না। সা'দীও এখানে সেই নৈকট্যপ্রাপ্ত ফেরেশতাদের কথাই বলেছেন। এই বন্দেগিকে তাঁরা কতটা ভালোবাসতেন, তা আছে ওই আয়াতের আলোচনায়। তাই ইবাদত শুধু আল্লাহর জন্য রাখা মানে ঈসা (আঃ)-এর বিপক্ষে দাঁড়ানো নয়। এ তো তাঁর নিজের ডাকেই সাড়া দেওয়া। কয়েক আয়াত পরে, ৪৩:৬৪-এ, এই সূরা তাঁর মুখেই সেই ডাক শোনায়: আল্লাহ আমার রব, তোমাদেরও রব, কাজেই তাঁরই ইবাদত করো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Known, and Said Anyway",
+          "bn": "জানা ছিল, তবু বলা"
+        },
+        "p": [
+          {
+            "en": "Illa jadalan, except for argument. What made it only that? Several commentators answer that they knew better. Ibn Kathir: they knew that 'Isa (AS) was not what 21:98 meant, since it addressed Quraysh, who worshipped idols and rivals set up beside Allah, not the Messiah; so what they said was only dispute, and they did not believe it was sound. Al-Baghawi says they knew the verse meant these idols. Al-Qurtubi says they knew it meant the lifeless things they had taken as gods.",
+            "bn": "ইল্লা জাদালা, শুধু তর্কের জন্য। শুধু তর্ক কেন? কয়েকজন মুফাসসিরের জবাব, আসল কথাটা তাদের জানা ছিল। ইবন কাসীর বলেন, ২১:৯৮ যে ঈসা (আঃ)-এর কথা বলছে না, তা তারা জানত। আয়াতটা বলা হয়েছিল কুরাইশকে, আর তারা পূজা করত মূর্তি আর আল্লাহর পাশে দাঁড় করানো শরিকদের, মাসীহের নয়। তাই তাদের কথাটা ছিল নিছক তর্ক, একে তারা নিজেরাও ঠিক মনে করত না। বাগাভী বলেন, তারা জানত আয়াতের উদ্দেশ্য এই মূর্তিগুলো। কুরতুবী বলেন, তারা জানত উদ্দেশ্য সেই প্রাণহীন জিনিসগুলো, যাদের তারা উপাস্য বানিয়েছিল।"
+          },
+          {
+            "en": "At-Tabari takes in the whole exchange: they did not strike this comparison for you, nor say this saying to you, except as argument and a quarrel in which they contend with you. Al-Qurtubi reads jadalan as describing the state they were in, as if to say, disputing; they struck it, he explains, wanting nothing but dispute. The same noun stands in 18:54, where man is more given to argument than anything, and the word is worked through there.",
+            "bn": "তাবারী পুরো কথাবার্তাটাকেই এর মধ্যে ধরেন: আপনার সামনে তারা এ দৃষ্টান্ত এনেছে, এ কথা বলেছে, কেবল তর্ক আর ঝগড়ার জন্য, যা দিয়ে তারা আপনার সঙ্গে লড়ে। কুরতুবীর মতে জাদালান শব্দটি তাদের তখনকার অবস্থা জানায়, মানে তারা ছিল তর্করত। তিনি বুঝিয়ে বলেন, তর্ক ছাড়া তাদের আর কোনো ইচ্ছাই ছিল না। একই শব্দ আছে ১৮:৫৪ আয়াতে, যেখানে মানুষ সবকিছুর চেয়ে বেশি তর্কপ্রিয়। শব্দটির বিস্তারিত আলোচনা সেখানেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bal, and What They Sought",
+          "bn": "বাল: আসলে তারা যা খুঁজছিল"
+        },
+        "p": [
+          {
+            "en": "Then bal, rather, turns from this one saying to the people who said it. At-Tabari paraphrases: these idolaters of your people, Muhammad, are not after the truth in what they argue with you; they are a quarrelsome people who seek a quarrel through falsehood. Al-Qurtubi and al-Muyassar also add that last phrase, bi-l-batil, through falsehood, and al-Baghawi has it in his gloss on argument. The addition matters. Arguing is not condemned as such, for 16:125 and 29:46 speak of doing it in the best way, and both have their own reflections. What is blamed is a quarrel that has let go of the truth.",
+            "bn": "এরপর বাল, মানে 'আসলে'। শব্দটি এই একটা কথা থেকে মুখ ফিরিয়ে তাকায় যারা কথাটা বলেছে তাদের দিকে। তাবারীর ব্যাখ্যা: হে মুহাম্মাদ, আপনার জাতির এই মুশরিকরা আপনার সঙ্গে যে তর্ক করে, তাতে তারা সত্য খোঁজে না। তারা ঝগড়াটে জাতি, বাতিলের উপর ভর করে ঝগড়া বাধাতে চায়। কুরতুবী ও মুয়াসসারও শেষের কথাটা যোগ করেন, বিল-বাতিল, অর্থাৎ মিথ্যা দিয়ে। বাগাভী কথাটা এনেছেন তর্ক শব্দের ব্যাখ্যায়। এই সংযোজনের গুরুত্ব আছে। তর্ক মাত্রই নিন্দার নয়। ১৬:১২৫ আর ২৯:৪৬ আয়াতে সুন্দরতম উপায়ে তর্ক করার কথাই আছে, দুটিরই আলাদা আলোচনা আছে। নিন্দা সেই ঝগড়ার, যা সত্যের হাত ছেড়ে দিয়েছে।"
+          },
+          {
+            "en": "A hadith stands beside this verse. At-Tirmidhi records from Abu Umamah (RA) that the Prophet ﷺ tied a guided people's going astray to their being given over to argument, and that he then recited these words. At-Tabari, al-Baghawi, al-Qurtubi and Ibn Kathir all bring Abu Umamah's report in their comments on this verse. The narration is quoted whole, with at-Tirmidhi's grading, in the reflection on 43:59.",
+            "bn": "এই আয়াতের সঙ্গে একটি হাদীস জড়িয়ে আছে। তিরমিযী আবু উমামা (রাঃ) থেকে বর্ণনা করেন, হেদায়াত পাওয়ার পর কোনো জাতির পথ হারানোকে নবী ﷺ জুড়ে দিয়েছেন তাদের তর্কে মেতে ওঠার সঙ্গে, তারপর এই কথাগুলোই তিলাওয়াত করেছেন। তাবারী, বাগাভী, কুরতুবী ও ইবন কাসীর চারজনই এই আয়াতের ব্যাখ্যায় আবু উমামা (রাঃ)-এর বর্ণনাটি এনেছেন। তিরমিযীর দেওয়া মানসহ পুরো বর্ণনাটি আছে ৪৩:৫৯-এর আলোচনায়।"
+          },
+          {
+            "en": "One limit must be stated plainly. The people called quarrelsome here are, in at-Tabari's words, these idolaters of your people: the men of Quraysh who put this comparison to the Prophet ﷺ. The verse describes them in that exchange. It licenses nothing against any living person or community, and it is not a label to pin on whoever disagrees with me.",
+            "bn": "একটা সীমা সোজাসুজি বলে রাখা দরকার। এখানে যাদের ঝগড়াটে বলা হয়েছে, তাবারীর ভাষায় তারা আপনার জাতির এই মুশরিকরা, অর্থাৎ কুরাইশের সেই লোকেরা যারা নবী ﷺ-এর সামনে এই তুলনা তুলেছিল। আয়াত তাদের কথাই বলছে, সেই ঘটনার ভেতরে। আজকের কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। আমার সঙ্গে যার মত মেলে না, তার গায়ে সেঁটে দেওয়ার তকমাও এটা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When I Already Know Better",
+          "bn": "যখন আমি নিজেই জানি"
+        },
+        "p": [
+          {
+            "en": "They knew, several commentators say, and spoke anyway. I can recognise that moment. The other person has made a fair point, I have seen it, and I reach for something cleverer because stopping would feel like losing. It happens between husband and wife, between friends, in a long thread of messages at midnight. From that point I am no longer asking anything; I am only guarding myself.",
+            "bn": "কয়েকজন মুফাসসির বলেন, তারা জানত, তবু বলেছে। এমন মুহূর্ত আমার চেনা। সামনের মানুষটা ন্যায্য কথা বলেছে, আমি তা বুঝেও ফেলেছি। তবু আরও চতুর কিছু হাতড়াই, কারণ থেমে গেলে মনে হবে হেরে গেলাম। স্বামী-স্ত্রীর মধ্যে এমন হয়, বন্ধুদের মধ্যে হয়, মাঝরাতে মেসেজের পর মেসেজেও হয়। তখন থেকে আমি আর কিছু জানতে চাইছি না, শুধু নিজেকে বাঁচাচ্ছি।"
+          },
+          {
+            "en": "As-Sa'di's manner on this verse suggests a remedy. State the other side's case so fairly that they would recognise it as theirs, then answer what was actually said, and where I have no answer, say so. Before the next hard conversation I can ask whether I would be glad to find the truth on the other side of the table. And I can ask something quieter: do I honour those who are near to Allah the way they would want, by turning my worship, my hope and my fear to Him alone?",
+            "bn": "এই আয়াতে সা'দী যেভাবে কথা বলেছেন, তার মধ্যেই একটা চিকিৎসা আছে। অন্য পক্ষের কথা এমন ন্যায্যভাবে বলি, যেন তারা শুনে বলে, হ্যাঁ, এটাই আমাদের কথা। তারপর যা বলা হয়েছে, জবাব দিই ঠিক সেটার। যেখানে জবাব জানা নেই, সেখানে তা মেনে নিই। কঠিন কোনো আলাপে বসার আগে নিজেকে জিজ্ঞেস করতে পারি, সত্যটা টেবিলের ওপাশে পাওয়া গেলে আমি কি খুশি হব? আরেকটা প্রশ্ন আছে, আরও নিচু গলার: আল্লাহর কাছের বান্দাদের আমি কি সেভাবে সম্মান করি, যেভাবে তাঁরা চাইতেন? আমার ইবাদত, আশা আর ভয় কি শুধু আল্লাহরই জন্য?"
+          }
+        ]
+      }
+    ]
+  },
   "43:59": {
     "sections": [
       {
