@@ -3755,6 +3755,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "24:38": {
+    "sections": [
+      {
+        "h": {
+          "en": "What All of It Was For",
+          "bn": "এত কিছু কীসের আশায়"
+        },
+        "p": [
+          {
+            "en": "Li-yajziyahumu llahu ahsana ma 'amilu: that Allah may reward them for the best of what they did. The verse opens in the middle of a thought. 24:37 named the men whom trade does not distract, and the Day they fear; its own reflection tells that part. At-Tabari gathers all of it into a short phrase, they did that: trade and sale did not divert them from the remembrance of Allah, they established the prayer, gave the zakah and obeyed their Lord. Then comes the purpose, so that Allah would reward them on the Day of Resurrection.",
+            "bn": "লিয়াজযিয়াহুমুল্লাহু আহসানা মা আমিলু: যাতে আল্লাহ তাদের সবচেয়ে ভালো আমলের প্রতিদান দেন। আয়াতটি শুরু হয়েছে চলতি কথার মাঝখান থেকে। ব্যবসা যাদের গাফেল করে না, আর যে দিনকে তারা ভয় করে, সে কথা এসেছে ২৪:৩৭ আয়াতে। তার নিজের আলোচনায় তা বলা আছে। তাবারী পুরো কথাটা ছোট এক বাক্যে গুটিয়ে আনেন: তারা এসব করেছে। অর্থাৎ ব্যবসা বা বেচাকেনা তাদের আল্লাহর জিকির থেকে সরাতে পারেনি, তারা নামায কায়েম করেছে, যাকাত দিয়েছে, রবের আনুগত্য করেছে। এরপর আসে উদ্দেশ্য: যাতে কিয়ামতের দিন আল্লাহ তাদের প্রতিদান দেন।"
+          },
+          {
+            "en": "At-Tabari's sentence carries two motives and does not choose between them. They did it, he says, out of fear of His punishment on the Day of Resurrection, and so that He would reward them for it. The fear looks back to the end of 24:37, and the hope is the opening of 24:38. Al-Baghawi names the hope as well: they occupied themselves with the remembrance of Allah, the prayer and the zakah so that Allah would reward them. Read this way, the reward is what the work was reaching for.",
+            "bn": "তাবারীর বাক্যে দুটি টান পাশাপাশি আছে। একটিকে রেখে অন্যটিকে তিনি বাদ দেন না। তিনি বলেন, তারা এ কাজ করেছে কিয়ামতের দিনের শাস্তির ভয়ে, আর করেছে যাতে আল্লাহ তাদের প্রতিদান দেন। ভয়টা ২৪:৩৭ আয়াতের শেষ কথা, আশাটা ২৪:৩৮ আয়াতের প্রথম কথা। আশার কথাটা বাগাভীও বলেন: তারা আল্লাহর জিকির, নামায আর যাকাতে ব্যস্ত থেকেছে, যাতে আল্লাহ তাদের প্রতিদান দেন। এভাবে পড়লে আমলের হাত শুরু থেকেই প্রতিদানের দিকে বাড়ানো ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Is Hoping for Reward a Fault?",
+          "bn": "সওয়াবের আশা কি দোষের?"
+        },
+        "p": [
+          {
+            "en": "Some readers grow uneasy here. Would a purer worshipper not want nothing at all? The verse praises these men and names the reward as the purpose of their work. Ibn Kathir's abridged English, which comments on 24:36 to 24:38 together, sets beside them the people of 76:8 to 76:12, who feed others and say they want no reward and no thanks from them. That refusal is spoken to the people being fed. The same passage has them fear a Day from their Lord, and it ends with how He rewarded them.",
+            "bn": "এখানে এসে কারও কারও অস্বস্তি লাগে। ইবাদত আরও খাঁটি হলে মানুষ কি কিছুই না চেয়ে ইবাদত করত না? আয়াত কিন্তু এই মানুষদের প্রশংসা করতে করতেই জানিয়ে দেয়, তাদের আমলের উদ্দেশ্য ছিল প্রতিদান। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি তাফসীরে ২৪:৩৬ থেকে ২৪:৩৮ একসঙ্গে ব্যাখ্যা করা। সেখানে এদের পাশে এসেছে ৭৬:৮ থেকে ৭৬:১২ আয়াতের মানুষেরা, যারা অন্যকে খাওয়ায় আর বলে, তোমাদের কাছে আমরা প্রতিদানও চাই না, কৃতজ্ঞতাও না। কথাটা বলা হচ্ছে তাদের, যাদের খাওয়ানো হচ্ছে। ওই আয়াতগুলোতেই তারা রবের পক্ষ থেকে এক দিনকে ভয় করে, আর শেষে আছে তিনি তাদের কী প্রতিদান দিলেন।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a narration from al-Bukhari or Muslim to the words of this verse. Ibn Kathir and al-Qurtubi relay a few reports without grading them; nothing here rests on them. A general narration, not attached to the verse, comes close to a working day. Al-Bukhari records in his Sahih (5351), from Abu Mas'ud al-Ansari (RA), that the Prophet ﷺ said: \"When a Muslim spends something on his family intending to receive Allah's reward it is regarded as Sadaqa for him.\" The groceries are the same either way. What the spender hopes for from Allah is what turns them into charity.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটি এ আয়াতের কথার সঙ্গে বুখারী বা মুসলিমের কোনো হাদীস জুড়ে দেয়নি। ইবন কাসীর ও কুরতুবী কয়েকটি বর্ণনা আনেন, তবে মান বলেন না। এখানকার কোনো কথা সেগুলোর উপর দাঁড়িয়ে নেই। আয়াতের সঙ্গে যুক্ত নয় এমন একটি সাধারণ হাদীস কর্মব্যস্ত দিনের খুব কাছের কথা বলে। বুখারী তাঁর সহীহে (৫৩৫১) আবু মাসউদ আনসারী (রাঃ) থেকে আনেন, নবী ﷺ বলেছেন: \"মুসলিম যখন সওয়াবের আশা রেখে নিজের পরিবারের জন্য কিছু খরচ করে, তা তার জন্য সদকা হয়।\" (আমাদের অনুবাদ) বাজারের থলে দুই ক্ষেত্রেই এক। খরচকারী আল্লাহর কাছে কী আশা করছে, সেটাই থলেটাকে সদকা বানায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Best, Heard Three Ways",
+          "bn": "সবচেয়ে ভালো বলতে কোনটা"
+        },
+        "p": [
+          {
+            "en": "Ahsana ma 'amilu, the best of what they did, is not heard in one way. At-Tabari says Allah rewards them on the Day of Resurrection by the best of the deeds they did in this world. The Muyassar is close to him: He gives them the reward of the best of their deeds. Here best is the finest part of a person's record. The reflection on 16:96 and 16:97 follows the same wording where it describes a wage.",
+            "bn": "আহসানা মা আমিলু, তারা যা করেছে তার সবচেয়ে ভালোটা। কথাটা সবাই একভাবে শোনেননি। তাবারী বলেন, দুনিয়ায় তারা যেসব আমল করেছে, কিয়ামতের দিন আল্লাহ তার সেরাগুলো দিয়ে তাদের প্রতিদান দেবেন। মুয়াসসারের কথাও কাছাকাছি: আল্লাহ তাদের সেরা আমলগুলোর সওয়াব দেবেন। এখানে সবচেয়ে ভালো মানে আমলনামার সেরা অংশ। একই কথা যেখানে মজুরির বর্ণনায় এসেছে, ১৬:৯৬ ও ১৬:৯৭ আয়াতের আলোচনায় তা দেখা হয়েছে।"
+          },
+          {
+            "en": "As-Sa'di hears a sorting. The best of what they did means their good and righteous deeds, he says, because such people also do things that are merely permitted, and other things besides, while reward belongs only to the good deed. He sets 39:35 beside it, where Allah clears the doers of good of the worst they did and rewards them by the best. On this reading the verse lifts the righteous deeds out of an ordinary day at the stall.",
+            "bn": "সা'দী এতে বাছাইয়ের কথা শোনেন। তাঁর মতে সবচেয়ে ভালো মানে তাদের নেক আমলগুলো। কারণ এমন মানুষ মুবাহ কাজও করে, আরও নানা কিছু করে, অথচ সওয়াব মেলে শুধু ভালো আমলের। পাশে তিনি রাখেন ৩৯:৩৫ আয়াত, যেখানে আল্লাহ সৎকর্মশীলদের সবচেয়ে মন্দ কাজ মুছে দেন আর সেরা আমল দিয়ে তাদের প্রতিদান দেন। এ ব্যাখ্যায় আয়াতটি দোকানে কাটানো সাধারণ একটা দিনের ভেতর থেকে নেক আমলগুলো তুলে নেয়।"
+          },
+          {
+            "en": "Ibn Kathir hears acceptance. These are among the people whose best deeds Allah accepts and whose bad deeds He passes over. Al-Baghawi runs near him: Allah rewards them for their good deeds, and whatever was bad in what they did, He does not repay them for it. Both say aloud something the verse leaves out, that these praised men had misdeeds as well. The three hearings are left side by side here.",
+            "bn": "ইবন কাসীর শোনেন কবুল হওয়ার কথা। এরা সেই লোকদের দলে, যাদের সেরা আমল আল্লাহ কবুল করেন আর মন্দ কাজগুলো মাফ করে ছেড়ে দেন। বাগাভীর কথাও এর কাছাকাছি: আল্লাহ তাদের নেক আমলের প্রতিদান দেন, আর তাদের কাজে মন্দ যা ছিল তার বদলা দেন না। আয়াত যা মুখে আনেনি, দুজনেই তা বলে দেন: প্রশংসা পাওয়া এই মানুষগুলোরও মন্দ কাজ ছিল। তিনটি ব্যাখ্যাই এখানে পাশাপাশি রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Only the Good Is Named",
+          "bn": "শুধু ভালো কাজের কথাই কেন"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi stops at that silence. The verse mentions the reward for good deeds and does not mention repayment for bad ones, even though, he notes, Allah does repay those as well. He gives two reasons. The first is that the verse is a targhib, words meant to awaken desire, so it keeps to what is hoped for. 24:37 had just ended with a Day that overturns hearts and eyes. The same people now hear only what draws them forward.",
+            "bn": "এই নীরবতার সামনে কুরতুবী থামেন। আয়াতে ভালো কাজের প্রতিদানের কথা আছে, মন্দ কাজের প্রতিফলের কথা নেই। অথচ, তিনি মনে করিয়ে দেন, আল্লাহ মন্দেরও প্রতিফল দেন। এর দুটি কারণ তিনি বলেন। প্রথমত, এ আয়াত তারগীব, মনে আগ্রহ জাগানোর কথা, তাই শুধু আশার দিকটাই এসেছে। ২৪:৩৭ শেষ হয়েছিল এমন এক দিনের কথায়, যেদিন অন্তর আর চোখ উল্টে যাবে। সেই একই মানুষেরা এবার শুনছে কেবল সেই কথা, যা তাদের সামনে টানে।"
+          },
+          {
+            "en": "His second reason looks at who is being described: a people from whom major sins do not come, so that their small sins were forgiven. That is al-Qurtubi's explanation, one of two, for why the verse is silent. It is not a certificate. Nobody can find his own prayer or his own shop in 24:37 and conclude that his sins no longer count. Al-Qurtubi's own sentence says in passing that bad deeds are repaid, and whose slips have been forgiven is known to Allah alone.",
+            "bn": "দ্বিতীয় কারণে তিনি দেখেন বর্ণনাটা কাদের। এরা এমন লোক, যাদের থেকে কবীরা গুনাহ হয় না, তাই তাদের ছোট গুনাহগুলো মাফ হয়ে গেছে। আয়াত কেন চুপ, এ হলো কুরতুবীর দেওয়া দুই ব্যাখ্যার একটি। কারও হাতে ধরিয়ে দেওয়া সনদ নয়। ২৪:৩৭ আয়াতে নিজের নামায বা নিজের দোকান খুঁজে পেয়ে কেউ ধরে নিতে পারে না যে তার গুনাহের আর হিসাব নেই। কুরতুবীর নিজের বাক্যেই তো আছে, মন্দ কাজেরও প্রতিফল আছে। আর কার ত্রুটি মাফ হয়েছে, তা জানেন শুধু আল্লাহ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "On Top of the Wage",
+          "bn": "পাওনার উপরে আরও"
+        },
+        "p": [
+          {
+            "en": "Wa yazidahum min fadlih: and give them more from His bounty. Al-Qurtubi allows two senses. The increase may be the good deed multiplied to ten like it, or it may be what Allah gives as a favour, not as recompense. Ibn Kathir takes the first way: Allah accepts the good from them and multiplies it, and he cites 4:40, 6:160, 2:245 and 2:261. The Muyassar likewise speaks of their good deeds being multiplied. In this sense there is still a deed underneath, grown far beyond its size.",
+            "bn": "ওয়া ইয়াযীদাহুম মিন ফাদলিহ: আর নিজ অনুগ্রহ থেকে তাদের আরও বাড়িয়ে দেন। কুরতুবী এর দুটি অর্থের সুযোগ রাখেন। বাড়তিটা হতে পারে নেকির ১০ গুণ হয়ে যাওয়া। আবার হতে পারে এমন দান, যা কোনো কিছুর প্রতিদান নয়, নিছক অনুগ্রহ। ইবন কাসীর প্রথম পথে হাঁটেন: আল্লাহ তাদের ভালোটা কবুল করেন আর তা বহু গুণ করে দেন। পাশে তিনি আনেন ৪:৪০, ৬:১৬০, ২:২৪৫ ও ২:২৬১। মুয়াসসারও নেকি বহু গুণ হওয়ার কথাই বলে। এ অর্থে বাড়তির নিচে একটা আমল থাকে, শুধু তা নিজের মাপ ছাড়িয়ে অনেক বড় হয়ে গেছে।"
+          },
+          {
+            "en": "Al-Baghawi goes the other way: the increase is what they did not earn by their deeds. At-Tabari says that, on top of the reward for their best deeds, Allah favours them with whatever He loves of His honour for them. As-Sa'di speaks of a great increase beyond the recompense that matches their deeds. The reflection on 35:29 and 35:30 follows the same phrase further.",
+            "bn": "বাগাভী যান অন্য পথে: বাড়তিটা তা-ই, যা তারা আমল দিয়ে পাওনা করেনি। তাবারী বলেন, সেরা আমলের সওয়াবের উপরে আল্লাহ নিজের পক্ষ থেকে তাদের আরও অনুগ্রহ করেন, তাদের জন্য যে সম্মান তিনি পছন্দ করেন তা দিয়ে। সা'দীর ভাষায় এ হলো আমলের সমান প্রতিদানের বাইরে অনেক বড় এক বৃদ্ধি। একই কথার আরও ব্যাখ্যা আছে ৩৫:২৯ ও ৩৫:৩০ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The order of the two clauses matters. First comes the reward, named beside what they did. Then comes the more, named beside Him: min fadlihi, from His bounty. A general narration in Sahih al-Bukhari (6463) keeps the same balance. The Prophet ﷺ told his Companions that no one's deeds would save him, his own included, unless Allah covered him with mercy; the wording is in the reflection on 5:10. So a believer can work for the reward, as this verse says, without treating the work as its price.",
+            "bn": "দুই অংশের ক্রমটা খেয়াল করার মতো। আগে প্রতিদান, যার পাশে আছে তাদের আমল। তারপর বাড়তি, যার পাশে আছেন তিনি নিজে: মিন ফাদলিহ, তাঁর অনুগ্রহ থেকে। সহীহ বুখারীর একটি সাধারণ হাদীস (৬৪৬৩) এই ভারসাম্যই ধরে রাখে। নবী ﷺ সাহাবীদের জানিয়েছিলেন, কারও আমল তাকে বাঁচাবে না, তাঁর নিজেরটাও নয়, যদি না আল্লাহ রহমতে ঢেকে নেন। পুরো ভাষ্য আছে ৫:১০ আয়াতের আলোচনায়। মুমিন তাই প্রতিদানের আশায় আমল করতে পারে, এ আয়াত যেমন বলছে, কিন্তু আমলটাকে সেই প্রতিদানের দাম ভেবে বসে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Phrase in Three Verses",
+          "bn": "তিন আয়াতে একই কথা"
+        },
+        "p": [
+          {
+            "en": "Min fadlihi has already been heard twice in this part of the surah. In 24:32, if those who are to be married are poor, Allah will enrich them from His bounty. In 24:33, those who cannot find the means to marry are to stay chaste until Allah enriches them from His bounty. In 24:38 the phrase returns for the men of the raised houses, and in at-Tabari's reading it belongs to the Day of Resurrection.",
+            "bn": "মিন ফাদলিহ কথাটা সূরার এ অংশে আগেও দুবার এসেছে। ২৪:৩২ আয়াতে যাদের বিয়ে দেওয়া হবে, তারা গরিব হলে আল্লাহ নিজ অনুগ্রহ থেকে তাদের সচ্ছল করবেন। ২৪:৩৩ আয়াতে যাদের বিয়ের সামর্থ্য নেই, তারা সংযমে থাকবে, যতদিন না আল্লাহ নিজ অনুগ্রহ থেকে তাদের সচ্ছল করেন। ২৪:৩৮ আয়াতে কথাটা ফিরে এল সেই সমুন্নত ঘরগুলোর মানুষদের জন্য। তাবারীর ব্যাখ্যায় এবার তা কিয়ামতের দিনের কথা।"
+          },
+          {
+            "en": "The commentators read here do not draw this line; a reader sees it only by setting the verses side by side. One person is short of money for a marriage. Another will stand before Allah with deeds that feel too few. Both are pointed to the same source, and it is not their own purse. Nor is this a promise that a shop which closes for prayer will always earn more: at-Tabari and as-Sa'di explain the end of the verse as favour, honour and reward.",
+            "bn": "এখানে পড়া তাফসীরকারেরা আয়াতগুলোর মাঝে এ রেখা টানেননি। পাশাপাশি রাখলে তবেই পাঠকের চোখে তা পড়ে। একজনের বিয়ের টাকা কম। আরেকজন আল্লাহর সামনে দাঁড়াবে এমন আমল নিয়ে, যা তার নিজের কাছেই কম মনে হয়। দুজনকেই দেখানো হচ্ছে একই উৎস, আর সে উৎস তাদের নিজেদের থলে নয়। নামাযের জন্য দোকান বন্ধ করলে আয় সব সময় বাড়বে, এমন প্রতিশ্রুতিও এখানে নেই। তাবারী ও সা'দী আয়াতের শেষ কথাটা ব্যাখ্যা করেন অনুগ্রহ, সম্মান আর সওয়াব দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Gift With No Questions",
+          "bn": "যে দানের হিসাব চাওয়া হয় না"
+        },
+        "p": [
+          {
+            "en": "Wa-llahu yarzuqu man yasha'u bi-ghayri hisab: and Allah provides for whom He wills without account. Two things are heard in hisab here. One is being called to account. At-Tabari says Allah does not reckon with a person over what He gave him; al-Qurtubi agrees and adds why: His giving has no end. The other is counting. The Muyassar and as-Sa'di both say without number and without measure, and as-Sa'di calls the phrase an expression for very great abundance. Such giving, he says, is beyond the reach of the person's deed, and even of his wish. The reflections on 2:212 and 40:40 collect other readings of the phrase.",
+            "bn": "ওয়াল্লাহু ইয়ারযুকু মাই ইয়াশাউ বিগাইরি হিসাব: আর আল্লাহ যাকে চান বিনা হিসাবে রিযিক দেন। হিসাব শব্দে এখানে দুটি কথা শোনা যায়। একটি কৈফিয়ত নেওয়া। তাবারী বলেন, আল্লাহ যা দান করলেন তা নিয়ে গ্রহীতার কাছে হিসাব নেন না। কুরতুবীও তা-ই বলেন, সঙ্গে কারণটা যোগ করেন: তাঁর দানের কোনো শেষ নেই। অন্যটি গোনা। মুয়াসসার ও সা'দী, দুই জায়গাতেই আছে: না গুনে, না মেপে। সা'দীর মতে কথাটা অঢেল পরিমাণ বোঝানোর এক প্রকাশভঙ্গি। তিনি বলেন, এ দান পর্যন্ত মানুষের আমল পৌঁছায় না, এমনকি তার আকাঙ্ক্ষাও নয়। কথাটার আরও ব্যাখ্যা আছে ২:২১২ ও ৪০:৪০ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The next verse ends on the same word, turned round. 24:38 closes bi-ghayri hisab, without account. 24:39, on those who disbelieved, says Allah paid the man his account in full, and closes wa-llahu sari'u l-hisab, Allah is swift in account. The mirage belongs to that verse's own reflection. Both verses describe deeds and where they lead with Allah. Neither licenses anyone to place a living person or a community on either side. This verse says whom He wills, and leaves the naming to Him.",
+            "bn": "পরের আয়াত শেষ হয় এই শব্দেই, তবে ঘুরিয়ে। ২৪:৩৮ থামে বিগাইরি হিসাব বলে, বিনা হিসাবে। ২৪:৩৯ কাফিরদের কথা বলতে গিয়ে জানায়, আল্লাহ লোকটির হিসাব পুরোপুরি চুকিয়ে দিলেন, আর থামে ওয়াল্লাহু সারীউল হিসাব বলে, আল্লাহ দ্রুত হিসাব নেন। মরীচিকার কথা সে আয়াতের নিজের আলোচনায় আছে। দুই আয়াতই বলছে আমলের কথা, আর আল্লাহর কাছে তা কোথায় গিয়ে দাঁড়ায়। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়কে এপাশে বা ওপাশে বসানোর অনুমতি কোনোটিই দেয় না। এ আয়াত শুধু বলে, যাকে তিনি চান। নাম বলার কাজটা তাঁরই হাতে থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Till Cannot Show",
+          "bn": "ক্যাশবাক্সে যা ধরা পড়ে না"
+        },
+        "p": [
+          {
+            "en": "A shopkeeper who shuts for prayer can work out by evening what it cost. What 24:38 sets on the other side cannot be worked out: the best of the deed rewarded, more added to it, and a giving that is not counted. The verse does not deny the loss. It says what these men were hoping for when they accepted it. Most days hold a small exchange like that, a message left unanswered until after the prayer, or zakah paid in a month when money is tight.",
+            "bn": "নামাযের জন্য দোকান বন্ধ করলে কত ক্ষতি হলো, সন্ধ্যায় তা বের করা যায়। ২৪:৩৮ আয়াত উল্টো পাল্লায় যা রাখে, তা বের করা যায় না: সেরা আমলের প্রতিদান, তার উপরে বাড়তি, আর না গুনে দেওয়া দান। আয়াত ক্ষতিটা অস্বীকার করে না। শুধু বলে, ক্ষতি মেনে নেওয়ার সময় এই মানুষেরা কীসের আশায় ছিল। আমাদেরও বেশির ভাগ দিনে এমন ছোটখাটো বিনিময় থাকে। নামাযের পর পর্যন্ত একটা মেসেজের উত্তর না দেওয়া, কিংবা টানাটানির মাসেও যাকাত দিয়ে দেওয়া।"
+          },
+          {
+            "en": "So the verse can be carried through a single deed. Before it, hope plainly for what Allah has named here. During it, try to make this one of your best, whether it is one prayer without hurry or one honest sale. Afterwards, do not present a bill. Ask for the more, which was never owed to anyone, and ask to be among those He wills. Whether the deed was accepted is with Him.",
+            "bn": "আয়াতটা তাই একটা আমলের শুরু থেকে শেষ পর্যন্ত সঙ্গে রাখা যায়। শুরুর আগে মন খুলে আশা করুন, আল্লাহ এখানে যা বলেছেন তার। করার সময় চেষ্টা করুন, এ আমলটা যেন আপনার সেরাগুলোর একটি হয়। তা হতে পারে তাড়াহুড়া ছাড়া এক ওয়াক্ত নামায, কিংবা সৎভাবে করা একটা বেচাকেনা। শেষ হলে পাওনার কাগজ এগিয়ে দেবেন না। সেই বাড়তিটুকু চান, যা কারও পাওনা ছিল না। আর চান, তিনি যাদের ইচ্ছা করেন তাদের একজন হতে। কবুল হলো কি না, সে খবর তাঁর কাছে।"
+          }
+        ]
+      }
+    ]
+  },
   "24:39": {
     "sections": [
       {

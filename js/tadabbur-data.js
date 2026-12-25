@@ -66987,6 +66987,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let the blessing nearest to you lead you to its Lord, then remember that everything is His. Worship Him alone, and take your own place among those who submit.",
     "lessonBn": "সবচেয়ে কাছের নিয়ামতটি ধরে তার রবের কাছে পৌঁছে যান, তারপর মনে রাখুন, সব কিছু তাঁরই। ইবাদত করুন শুধু তাঁর, আর আত্মসমর্পণকারীদের মধ্যে নিজের জায়গাটি নিন।"
+  },
+  "24:38": {
+    "reflectionEn": "Someone shuts a till in the middle of a busy hour and goes to pray. What did that cost? By evening the figure can be worked out. What it brought cannot. This verse says what such people were hoping for: that Allah would reward them for the best of what they did, and then give them more, out of His own bounty. It does not scold them for hoping. It ends by saying that He provides for whom He wills without account. So I look at my own small acts of obedience. Do I do them out of flat habit, or with this hope? And once they are done, do I wait to be paid, or ask for the more that was never owed to me?",
+    "reflectionBn": "ভরা বেচাকেনার সময়ে কেউ ক্যাশবাক্স বন্ধ করে নামাযে গেল। এতে কত গেল? সন্ধ্যায় বসে সে অঙ্ক বের করা যায়। কী এল, তা বের করা যায় না। এমন মানুষ কীসের আশায় ছিল, এ আয়াত সেটাই বলে: আল্লাহ তাদের সেরা আমলের প্রতিদান দেবেন, তারপর নিজের অনুগ্রহ থেকে আরও বাড়িয়ে দেবেন। আশা করেছে বলে আয়াত তাদের বকা দেয় না। শেষ করে এই বলে যে, তিনি যাকে চান বিনা হিসাবে রিযিক দেন। তখন নিজের ছোট ছোট আমলের দিকে তাকাই। এগুলো কি শুকনো অভ্যাসে করি, নাকি এই আশা নিয়ে? আর করা হয়ে গেলে কি পাওনার অপেক্ষায় বসে থাকি, নাকি সেই বাড়তিটুকু চাই, যা আমার পাওনাই ছিল না?",
+    "pointsEn": [
+      "Which good deed of mine has turned into flat habit, and what would change if I did it today hoping for Allah's reward?",
+      "What did I give up this week for the sake of a prayer or a duty, and did I count only the loss?",
+      "If one act from today were to be called the best of what I did, which would I want it to be?",
+      "After doing something good, do I feel that Allah owes me an easier day?",
+      "When I call someone at home to what is right, do I speak only of the danger, or also of the gift?"
+    ],
+    "pointsBn": [
+      "আমার কোন ভালো কাজটা এখন শুকনো অভ্যাস হয়ে গেছে? আজ সেটা আল্লাহর কাছে সওয়াবের আশায় করলে কী বদলাত?",
+      "এ সপ্তাহে কোনো নামায বা দায়িত্বের জন্য আমি কী ছেড়েছি? আর তখন কি শুধু ক্ষতিটাই গুনেছি?",
+      "আজকের একটা কাজকে যদি আমার সেরা আমল বলা হয়, আমি চাইব সেটা কোনটা হোক?",
+      "ভালো কিছু করার পর কি মনে হয়, আল্লাহর কাছে এখন আমার একটা সহজ দিন পাওনা হয়েছে?",
+      "ঘরের কাউকে ভালো কাজে ডাকার সময় আমি কি শুধু ভয়ের কথা বলি, নাকি প্রাপ্তির কথাও শোনাই?"
+    ],
+    "lessonEn": "Do the deed hoping for Allah's reward, try to make it one of your best, and when it is done, ask for the more that comes only from His bounty.",
+    "lessonBn": "আল্লাহর কাছে প্রতিদানের আশা রেখেই আমল করুন, চেষ্টা করুন তা যেন আপনার সেরাগুলোর একটি হয়। আর শেষ হলে সেই বাড়তিটুকু চান, যা আসে কেবল তাঁর অনুগ্রহ থেকে।"
   }
 };
 
