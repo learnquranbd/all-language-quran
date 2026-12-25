@@ -9699,6 +9699,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:140": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Wound, Two Camps",
+          "bn": "এক আঘাত, দুই শিবির"
+        },
+        "p": [
+          {
+            "en": "In yamsaskum qarhun fa-qad massa al-qawma qarhun mithluhu: if a wound touches you, a wound like it has already touched the other people. The verse has twenty-four words in Arabic and follows directly on 3:139, which told the believers not to weaken and not to grieve. At-Tabari paraphrases the address: if killing and wounds touch you, O Companions of Muhammad, killing and wounds like them have touched your enemies among the idolaters. From Ibn 'Abbas he records a plain gloss for the opening verb: if it strikes you.",
+            "bn": "ইন ইয়ামসাসকুম কারহুন ফাকাদ মাসসাল কাওমা কারহুম মিসলুহু: তোমাদের যদি আঘাত লাগে, তবে তেমনি আঘাত ওই দলকেও লেগেছে। আরবিতে আয়াতটি চব্বিশ শব্দের। ঠিক আগের আয়াত ৩:১৩৯ মুমিনদের বলেছে, দুর্বল হয়ো না, দুঃখ কোরো না। তাবারী সম্বোধনটা খুলে বলেন: হে মুহাম্মাদের সাহাবীরা, তোমাদের উপর যদি হত্যা আর জখম এসে থাকে, তবে তেমনি হত্যা আর জখম এসেছে তোমাদের মুশরিক শত্রুদের উপরও। প্রথম ক্রিয়াটির সহজ একটি অর্থ তিনি বর্ণনা করেন ইবন আব্বাস থেকে: যদি তোমাদের উপর এসে পড়ে।"
+          },
+          {
+            "en": "At-Tabari also preserves a glimpse of that day, through 'Ikrimah from Ibn 'Abbas: the Muslims slept with their wounds still on them. 'Ikrimah adds that this verse came down about them, and 4:104 too, which tells believers in pain that the other side is in pain as they are. At-Tabari gives the report no grading. As-Sa'di also brings 4:104 to this verse. You and they are level in the wound, he says, but you hope from Allah for what they do not hope for.",
+            "bn": "সেই দিনের ছোট একটা ছবিও তাবারী ধরে রেখেছেন, ইকরিমার সূত্রে ইবন আব্বাস থেকে: মুসলিমরা গায়ে জখম নিয়েই ঘুমিয়ে পড়েছিলেন। ইকরিমা যোগ করেন, এ আয়াত তাঁদের ব্যাপারেই নাযিল হয়েছে, আর ৪:১০৪ আয়াতও। সেখানে কষ্টে থাকা মুমিনদের বলা হয়েছে, তোমাদের মতো ওরাও কষ্ট পাচ্ছে। বর্ণনাটির কোনো মান তাবারী উল্লেখ করেননি। সা'দীও এ আয়াতের পাশে ৪:১০৪ আনেন। তিনি বলেন, আঘাতে তোমরা আর ওরা সমান, কিন্তু তোমরা আল্লাহর কাছে এমন কিছুর আশা রাখো, যার আশা ওরা রাখে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Cut and Its Ache",
+          "bn": "জখম আর জখমের ব্যথা"
+        },
+        "p": [
+          {
+            "en": "The word for wound is recited in two ways. Al-Baghawi reports that Hamza, al-Kisa'i and the reciter Abu Bakr read qurh, with a u, wherever the word occurs, and that the others read qarh, with an a. At-Tabari maps the difference by region: most reciters of the Hijaz, Madinah and Basra read qarh, and most of those of Kufa read qurh. Al-Qurtubi relays from al-Kisa'i and al-Akhfash that these are two dialect forms, and al-Baghawi gives the same view.",
+            "bn": "আঘাত বোঝানো শব্দটি তিলাওয়াত করা হয় দুইভাবে। বাগাভী জানান, হামযা, কিসাঈ আর কারী আবু বকর শব্দটি যেখানেই এসেছে সেখানে পড়েন কুরহ, উ-কার দিয়ে। বাকিরা পড়েন কারহ, আ-কার দিয়ে। তাবারী পার্থক্যটা দেখান অঞ্চল ধরে: হিজায, মদীনা ও বসরার বেশির ভাগ কারী পড়েন কারহ, আর কুফার বেশির ভাগ কারী কুরহ। কুরতুবী কিসাঈ ও আখফাশ থেকে বর্ণনা করেন, এ দুটি আসলে আরবি ভাষার দুই উপভাষার রূপ। বাগাভীও একই মত উল্লেখ করেন।"
+          },
+          {
+            "en": "Al-Farra', quoted by both al-Baghawi and al-Qurtubi, hears a difference: qarh is the wound, and qurh is the pain of the wound. At-Tabari prefers qarh, because the commentators agree that the meaning is killing and wounds, and he records Mujahid saying just that. He knows the view that the two forms mean the same, but he does not take it. Both forms come from named reciters, and this article calls neither of them wrong. Between them they name the cut and the ache that comes after it.",
+            "bn": "ফাররা দুটির মধ্যে পার্থক্য দেখেন। তাঁর কথা বাগাভী ও কুরতুবী দুজনেই এনেছেন: কারহ হলো জখম, আর কুরহ হলো জখমের ব্যথা। তাবারী বেছে নেন কারহ। কারণ মুফাসসিররা একমত যে এখানে অর্থ হত্যা ও জখম, আর মুজাহিদের মুখেও তিনি ঠিক এই ব্যাখ্যাই বর্ণনা করেন। দুই রূপের অর্থ এক, এ মতও তাঁর জানা, তবে তিনি তা নেন না। দুটি পাঠই এসেছে নামকরা কারীদের কাছ থেকে, তাই এ লেখা কোনোটিকেই ভুল বলে না। দুটি মিলে যেন জখমটার নামও বলে, তার পরের ব্যথাটার নামও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Like Wound Fell",
+          "bn": "তেমন আঘাত লেগেছিল কোথায়"
+        },
+        "p": [
+          {
+            "en": "Where, then, did the like wound fall? Most of the commentators read here answer: at Badr. Al-Hasan puts it in one line, recorded by at-Tabari: if they killed some of you on the day of Uhud, you had killed some of them on the day of Badr. Al-Baghawi, al-Qurtubi and al-Muyassar place the two wounds on the same two days. Ma'arif al-Qur'an mentions Badr as well, and then adds Uhud itself, where, it says, many on the other side were killed and wounded in the early part of the battle.",
+            "bn": "তাহলে সেই একই রকম আঘাত লেগেছিল কোথায়? এখানে যাঁদের তাফসীর দেখা হয়েছে, তাঁদের বেশির ভাগের উত্তর: বদরে। তাবারীর বর্ণনায় হাসান কথাটা বলেন এক বাক্যে: উহুদের দিন ওরা যদি তোমাদের কিছু মানুষকে হত্যা করে থাকে, তবে বদরের দিন তোমরাও ওদের কিছু মানুষকে হত্যা করেছ। বাগাভী, কুরতুবী ও মুয়াসসারও আঘাত দুটিকে রাখেন ওই দুই দিনেই। মাআরিফুল কুরআনও বদরের কথা বলে, তারপর যোগ করে খোদ উহুদের কথা। সেখানেও যুদ্ধের শুরুর দিকে ওপক্ষের অনেকে নিহত ও আহত হয়েছিল।"
+          },
+          {
+            "en": "The sources do not all count alike. At-Tabari has seventy idolaters killed and seventy captured at Badr, and seventy Muslims killed at Uhud, besides the wounded. In al-Bukhari (3039), al-Bara' ibn 'Azib (RA) gives the same figures. Al-Baghawi's own count for Uhud is seventy-five killed and seventy wounded. In another report in al-Bukhari (4078), Anas ibn Malik (RA) says that \"seventy from the Ansar were martyred on the day of Uhud\", a number for the Ansar alone. Ibn Kathir gives no figure here: your enemies, he says, were struck by something close to that, in killing and in wounds.",
+            "bn": "সব উৎসের হিসাব এক নয়। তাবারীর হিসাবে বদরে সত্তরজন মুশরিক নিহত আর সত্তরজন বন্দি হয়, আর উহুদে শহীদ হন সত্তরজন মুসলিম, আহতরা এর বাইরে। বুখারীতে (৩০৩৯) বারা ইবন আযিব (রাঃ) একই সংখ্যা দেন। উহুদ নিয়ে বাগাভীর নিজের হিসাব: পঁচাত্তরজন শহীদ, সত্তরজন আহত। বুখারীর আরেক বর্ণনায় (৪০৭৮) আনাস ইবন মালিক (রাঃ) বলেন, \"উহুদের দিন আনসারদের মধ্য থেকে সত্তরজন শহীদ হন\"। এ সংখ্যা শুধু আনসারদের। ইবন কাসীর এখানে কোনো সংখ্যা দেন না। তিনি বলেন, হত্যা আর জখমে তোমাদের শত্রুদের উপরও এসেছে এর কাছাকাছি কিছু।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Days That Change Hands",
+          "bn": "হাতবদল হওয়া দিন"
+        },
+        "p": [
+          {
+            "en": "Wa-tilka al-ayyamu nudawiluha bayna al-nas: and these days, We turn them among people. At-Tabari explains the verb as making the days turns, duwal, passed from one side to the other. He adds a related expression: adala Allahu fulanan min fulan is said when Allah gives a man the upper hand over one who had earlier had the better of him. Al-Qurtubi explains the noun dawla as karra, a turn that comes round again, and quotes a poet's line in which one day is for us and another is against us.",
+            "bn": "ওয়া তিলকাল আইয়ামু নুদাউইলুহা বাইনান নাস: আর এই দিনগুলো, আমি মানুষের মধ্যে পালা করে ঘোরাই। তাবারীর ব্যাখ্যায় ক্রিয়াটির অর্থ দিনগুলোকে দুওয়াল বা পালা বানিয়ে দেওয়া, যা একবার এর হাতে যায়, একবার ওর হাতে। একই ধাতুর আরেকটি কথাও তিনি আনেন: আদালাল্লাহু ফুলানান মিন ফুলান। কেউ আগে যার কাছে হেরেছিল, আল্লাহ যখন তাকে তার উপর জয় দেন, তখন এ কথা বলা হয়। কুরতুবী দাওলা শব্দের অর্থ করেন কাররাহ, অর্থাৎ যে পালা ঘুরে আবার আসে। সঙ্গে আনেন এক কবির পঙ্‌ক্তি, যেখানে একটি দিন আমাদের পক্ষে, আরেকটি আমাদের বিপক্ষে।"
+          },
+          {
+            "en": "Which days are meant? At-Tabari answers: the days of Badr and Uhud, and by people he understands the Muslims and the idolaters. As-Suddi puts it as a day for you and a day against you. Al-Qurtubi records two views, each opened with it is said: that this concerns war, or that it takes in joy and grief, health and illness, wealth and poverty. At-Tabari also transmits, through Ibn 'Awn, one short gloss from an earlier voice: it means the rulers.",
+            "bn": "কোন দিনগুলোর কথা? তাবারীর উত্তর: বদর ও উহুদের দিন। আর মানুষ বলতে তিনি বোঝেন মুসলিম আর মুশরিকদের। সুদ্দীর ভাষায়: একদিন তোমাদের পক্ষে, একদিন তোমাদের বিপক্ষে। কুরতুবী দুটি মত আনেন, দুটিই শুরু হয় 'বলা হয়' দিয়ে। এক মতে কথাটা যুদ্ধ নিয়ে। অন্য মতে এর ভেতরে আছে আনন্দ ও দুঃখ, সুস্থতা ও অসুস্থতা, সচ্ছলতা ও অভাব। তাবারী ইবন আওনের সূত্রে আগের যুগের একজনের ছোট একটি ব্যাখ্যাও বর্ণনা করেন: এর অর্থ শাসকেরা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Other Side Said It Too",
+          "bn": "কথাটা বলেছিল ওপক্ষও"
+        },
+        "p": [
+          {
+            "en": "On the day of Uhud something like this was said aloud by the other side. Under this verse al-Baghawi narrates, through al-Bukhari's chain, the long report of al-Bara' ibn 'Azib (RA), other parts of which are told at 3:121, 3:139 and 3:152. Near its end Abu Sufyan calls out: \"A day for the day of Badr, and war goes by turns\" (our translation). The words stand twice in al-Bukhari (3039, 4043). He was then speaking for the idolaters; he later entered Islam, as he himself tells in al-Bukhari (7).",
+            "bn": "উহুদের দিন এমন একটা কথা জোর গলায় বলা হয়েছিল ওপক্ষ থেকেও। এ আয়াতের নিচে বাগাভী বুখারীর সনদে বারা ইবন আযিব (রাঃ)-এর দীর্ঘ হাদীসটি বর্ণনা করেন। হাদীসটির অন্য অংশগুলো আছে ৩:১২১, ৩:১৩৯ ও ৩:১৫২ আয়াতের লেখায়। শেষের দিকে আবু সুফিয়ান ডেকে বলেন: \"বদরের দিনের বদলে একদিন, আর যুদ্ধ চলে পালা করে\" (আমাদের অনুবাদ)। কথাটা বুখারীতে আছে দুই জায়গায় (৩০৩৯, ৪০৪৩)। তখন তিনি কথা বলছিলেন মুশরিকদের পক্ষে। পরে তিনি ইসলাম গ্রহণ করেন, সে কথা তাঁর নিজের মুখেই আছে বুখারীতে (৭)।"
+          },
+          {
+            "en": "At-Tabari and al-Baghawi also relay versions from Ibn 'Abbas, without any grading. In al-Baghawi's, Abu Sufyan says that the days are turns, which comes close to the verse's own words. In at-Tabari's, 'Ikrimah adds that these days We turn among people came down about them, the people of that day. Abu Sufyan's words and the verse still differ: he names war and its turns; the verse names the One who turns them: nudawiluha, We turn them. The day has an Owner, and the next words say that He turns it for a purpose.",
+            "bn": "তাবারী ও বাগাভী ইবন আব্বাস থেকেও এর অন্য রূপ বর্ণনা করেন, তবে কোনো মান উল্লেখ না করে। বাগাভীর বর্ণনায় আবু সুফিয়ান বলেন, দিনগুলো তো পালা। আয়াতের শব্দের খুব কাছাকাছি কথা। তাবারীর বর্ণনায় ইকরিমা যোগ করেন, 'এই দিনগুলো আমি মানুষের মধ্যে ঘোরাই' কথাটা নাযিল হয়েছে তাঁদের, অর্থাৎ সেদিনের মানুষদের ব্যাপারে। তবু আবু সুফিয়ানের কথা আর আয়াতের কথা এক নয়। তিনি বলেন যুদ্ধ আর তার পালার কথা। আয়াত বলে পালা যিনি ঘোরান তাঁর কথা: নুদাউইলুহা, আমিই ঘোরাই। দিনের একজন মালিক আছেন। আর তিনি যে একটা উদ্দেশ্য নিয়েই ঘোরান, পরের কথাগুলো সে কথাই বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Turn Goes Against Believers",
+          "bn": "পালা যখন মুমিনদের বিপক্ষে"
+        },
+        "p": [
+          {
+            "en": "Why should a turn ever go against people of faith? Qatada, in at-Tabari, answers with an oath: by Allah, but for these turns the believers would not have been harmed. Yet the disbeliever may be given a turn over the believer, and the believer tried through him, so that Allah may know who obeys Him from who disobeys Him, and the truthful from the liar. Ibn Ishaq says the days are turned for trial and for purifying. Ibn Kathir sums it up: at times the enemy is given the upper hand, though the good end is yours, because of the wisdom Allah has in it.",
+            "bn": "ঈমানদারদের বিপক্ষে পালা আদৌ যাবে কেন? তাবারীর বর্ণনায় কাতাদা জবাব দেন কসম করে: আল্লাহর কসম, এই পালাবদল না থাকলে মুমিনদের গায়ে কষ্ট লাগত না। কিন্তু কখনো কাফিরকে মুমিনের উপর জয় দেওয়া হয়, তাকে দিয়ে মুমিনের পরীক্ষা হয়, যাতে আল্লাহ জেনে নেন কে তাঁর কথা মানে আর কে মানে না, কে সত্যবাদী আর কে মিথ্যাবাদী। ইবন ইসহাক বলেন, দিন ঘোরানো হয় পরীক্ষা আর পরিশুদ্ধির জন্য। ইবন কাসীর সারকথাটা বলেন: শেষ ফল তোমাদেরই, তবু কখনো কখনো শত্রুকে তোমাদের উপর জয় দেওয়া হয়, এর মধ্যে আল্লাহর হিকমত আছে বলে।"
+          },
+          {
+            "en": "As-Sa'di gives two reasons of his own. This world passes and ends, so Allah gives from it to the believer and the disbeliever, the righteous and the wicked: a day for this group, a day for that. The next home is different, and is kept for those who believed. And if victory stayed with the believers in every encounter, he says, people who did not want Islam would enter it. When some encounters bring a trial instead, those who truly want the faith, in ease and in hardship, are shown apart from those who do not.",
+            "bn": "সা'দী নিজের দুটি কারণ বলেন। দুনিয়া ফুরিয়ে যাওয়ার জিনিস, তাই আল্লাহ এখান থেকে মুমিনকেও দেন, কাফিরকেও দেন, নেককারকেও, বদকারকেও। একদিন এ দলের, একদিন ও দলের। আখিরাতের ঘর আলাদা। সেটা রাখা আছে শুধু যারা ঈমান এনেছে তাদের জন্য। আরেকটি কারণ: প্রতিটি লড়াইয়ে যদি মুমিনরাই জিতত, তাহলে এমন লোকও ইসলামে ঢুকে পড়ত যে আসলে ইসলাম চায় না। কিন্তু মাঝে মাঝে জয়ের বদলে পরীক্ষা এলে বোঝা যায়, সুখে-দুঃখে কে সত্যিই এ দ্বীন চায়, আর কে চায় না।"
+          },
+          {
+            "en": "Several early voices add a harder reason. Qatada and ar-Rabi' call what struck the Muslims at Uhud a penalty, and ar-Rabi' ties it to disobeying the Messenger ﷺ; az-Zajjaj, in al-Baghawi, says much the same. Al-Qurtubi records the view that the turn goes to the other side when believers disobey, so that Allah may test them and clear them of their sins. These are their words, reported with the respect the Companions are owed. The same surah says twice that Allah pardoned those concerned, in 3:152 and 3:155, so no later reader has a charge left to bring.",
+            "bn": "আগের যুগের কয়েকজন আরও কঠিন একটি কারণের কথা বলেন। কাতাদা ও রবী উহুদে মুসলিমদের উপর যা এসেছিল তাকে বলেন শাস্তি, আর রবী তার কারণ হিসেবে বলেন রাসূল ﷺ-এর আদেশ অমান্য করা। বাগাভীর বর্ণনায় যাজ্জাজও প্রায় একই কথা বলেন। কুরতুবী একটি মত আনেন: মুমিনরা অবাধ্য হলে পালা ওপক্ষে যায়, যাতে আল্লাহ তাদের পরীক্ষা করেন আর গুনাহ থেকে পরিষ্কার করেন। কথাগুলো তাঁদের, আর সাহাবীদের প্রাপ্য আদব রেখেই এখানে আনা হলো। এই একই সূরায় ৩:১৫২ ও ৩:১৫৫ আয়াতে দুবার বলা হয়েছে, আল্লাহ তাঁদের মাফ করে দিয়েছেন। তাই পরের যুগের কোনো পাঠকের হাতে তোলার মতো কোনো অভিযোগ আর বাকি নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Purpose Left Half Unspoken",
+          "bn": "উদ্দেশ্যের না-বলা অর্ধেক"
+        },
+        "p": [
+          {
+            "en": "Wa-li-ya'lama Allahu alladhina amanu: and so that Allah may know those who believe. At-Tabari pauses at the wa. Without it, he says, the words would simply attach to what came before: We turn the days so that Allah may know. With it, the listener waits for a statement on which this purpose hangs, and he supplies it: and so that Allah may know those who believe, and take martyrs from among you, He turns the days among people.",
+            "bn": "ওয়া লিইয়া'লামাল্লাহুল্লাযীনা আমানূ: আর যাতে আল্লাহ জেনে নেন কারা ঈমান এনেছে। তাবারী থামেন ওয়া বা 'আর' শব্দটিতে। তিনি বলেন, এটি না থাকলে কথাটা সোজাসুজি আগের অংশের সঙ্গে জুড়ে যেত: আমি দিন ঘোরাই, যাতে আল্লাহ জেনে নেন। শব্দটি আসায় শ্রোতা বোঝে, এই উদ্দেশ্য যার সঙ্গে বাঁধা, সেই কথাটা এখনো বলা বাকি। তাবারী তা বলে দেন: আর যাতে আল্লাহ জেনে নেন কারা ঈমান এনেছে, আর তোমাদের মধ্য থেকে শহীদ গ্রহণ করেন, সে জন্যই তিনি মানুষের মধ্যে দিন ঘোরান।"
+          },
+          {
+            "en": "He finds a second thing left unsaid: so that Allah may know those of you who believed from those of you who were hypocrites. The second half is dropped because the first points to it. Al-Qurtubi and al-Baghawi also read the clause as the believer shown apart from the hypocrite, and al-Qurtubi sets 3:166 and 3:167 beside it. Nothing here was hidden from Allah. Ibn Kathir relays Ibn 'Abbas's gloss on such phrases, so that We may see, and 3:142 tells how the commentators explain this knowing.",
+            "bn": "না-বলা আরেকটি কথাও তিনি খুঁজে পান: যাতে আল্লাহ তোমাদের মধ্যে যারা ঈমান এনেছে তাদের আলাদা করে জানেন যারা মুনাফিক তাদের থেকে। পরের অংশটা বলা হয়নি, কারণ আগের অংশই সেদিকে ইশারা করে। কুরতুবী ও বাগাভীও কথাটাকে এভাবেই পড়েন, মুমিনকে মুনাফিক থেকে আলাদা করে দেখানো। কুরতুবী এর পাশে আনেন ৩:১৬৬ ও ৩:১৬৭। আল্লাহর কাছে এখানে কিছুই গোপন ছিল না। এ ধরনের কথার ব্যাখ্যায় ইবন আব্বাস বলেন, 'যাতে আমি দেখি', আর তা বর্ণনা করেন ইবন কাসীর। এই জানার ব্যাখ্যা মুফাসসিররা কীভাবে করেন, তা আছে ৩:১৪২ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Taken From Among Them, as Witnesses",
+          "bn": "তাঁদের মধ্য থেকেই নেওয়া সাক্ষী"
+        },
+        "p": [
+          {
+            "en": "Wa-yattakhidha minkum shuhada': and take martyrs from among you. At-Tabari glosses it as honouring with martyrdom those of you whom He wills to honour with it. He records from Ibn 'Abbas, Ibn Jurayj and ad-Dahhak that the Muslims had been asking for this. In Ibn Jurayj's words they asked their Lord to show them a day like Badr, to fight on it, do well and seek martyrdom; then they met the idolaters at Uhud, and He took martyrs from among them. Ad-Dahhak links them to 2:154.",
+            "bn": "ওয়া ইয়াত্তাখিযা মিনকুম শুহাদা: আর তোমাদের মধ্য থেকে শহীদ গ্রহণ করেন। তাবারীর ব্যাখ্যা: তোমাদের মধ্যে যাকে তিনি চান, তাকে শাহাদাত দিয়ে সম্মানিত করেন। ইবন আব্বাস, ইবন জুরাইজ ও দাহহাক থেকে তিনি বর্ণনা করেন, মুসলিমরা আগে থেকেই এটা চাইছিলেন। ইবন জুরাইজের ভাষায়, তাঁরা রবের কাছে চেয়েছিলেন বদরের মতো একটা দিন, যেদিন তাঁরা লড়বেন, ভালো কিছু করে দেখাবেন, শাহাদাত খুঁজবেন। তারপর উহুদে মুশরিকদের মুখোমুখি হলেন, আর আল্লাহ তাঁদের মধ্য থেকে শহীদ গ্রহণ করলেন। দাহহাক তাঁদের কথা মিলিয়ে দেন ২:১৫৪ আয়াতের সঙ্গে।"
+          },
+          {
+            "en": "Why is a martyr called shahid, a witness? Al-Qurtubi collects three answers: they become witnesses over people by their deeds; or Paradise has been witnessed to be theirs; or their souls are already present in the Abode of Peace, since they are alive with their Lord. The third he calls correct. As-Sa'di looks at the rank itself. It is among the highest with Allah, and there is no way to it except through its causes, so out of mercy He set before them what souls dislike, to bring them to what they love.",
+            "bn": "শহীদকে শহীদ, অর্থাৎ সাক্ষী, বলা হয় কেন? কুরতুবী তিনটি উত্তর আনেন। তাঁরা নিজেদের আমল দিয়ে মানুষের উপর সাক্ষী হন। কিংবা তাঁদের জন্য জান্নাতের সাক্ষ্য দেওয়া হয়ে গেছে। কিংবা তাঁদের রূহ এখনই শান্তির ঘরে উপস্থিত, কারণ তাঁরা রবের কাছে জীবিত। তৃতীয়টিকেই তিনি সঠিক বলেন। সা'দী তাকান মর্যাদাটার দিকে। আল্লাহর কাছে এ মর্যাদা সবচেয়ে উঁচুগুলোর একটি, আর উপায়-উপকরণ ছাড়া সেখানে পৌঁছার রাস্তা নেই। তাই নিজ রহমতে তিনি তাঁদের সামনে এমন কিছু এনে দিলেন যা মন অপছন্দ করে, যাতে তাঁদের পৌঁছে দিতে পারেন সেখানে, যা তাঁরা ভালোবাসেন।"
+          },
+          {
+            "en": "Al-Qurtubi also brings narrations on the martyr's honour. An-Nasa'i (2053), through Rashid ibn Sa'd from one of the Companions, records that a man asked: \"O Messenger of Allah, why will the believers be tested in their graves except the martyr?\" He said: \"The flashing of the swords above his head is trial enough.\" An-Nasa'i gives it no grading. At-Tirmidhi (1668) has a report on the martyr's moment of death, which he grades hasan sahih gharib; it is only mentioned here. As for wishing to meet an enemy, see 3:142.",
+            "bn": "শহীদের মর্যাদা নিয়ে কুরতুবী কয়েকটি হাদীসও আনেন। নাসাঈতে (২০৫৩) রাশিদ ইবন সা'দের সূত্রে এক সাহাবী থেকে বর্ণিত, এক ব্যক্তি জিজ্ঞেস করলেন: \"হে আল্লাহর রাসূল, কবরে মুমিনদের পরীক্ষা হয়, শহীদের হয় না কেন?\" তিনি বললেন: \"মাথার উপর তরবারির ঝলকানিই তার পরীক্ষা হিসেবে যথেষ্ট।\" নাসাঈ এর কোনো মান উল্লেখ করেননি। শহীদের মৃত্যুর মুহূর্ত নিয়ে তিরমিযীতে (১৬৬৮) একটি বর্ণনা আছে। তিনি একে বলেছেন হাসান সহীহ গরীব, তাই এখানে শুধু উল্লেখ করা হলো। আর শত্রুর মুখোমুখি হওয়ার আকাঙ্ক্ষা নিয়ে দেখুন ৩:১৪২।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Day Measures His Love",
+          "bn": "দিন দেখে ভালোবাসা মাপা যায় না"
+        },
+        "p": [
+          {
+            "en": "Wallahu la yuhibbu al-zalimin: and Allah does not love the wrongdoers. Who are they? At-Tabari: those who wronged themselves by disobeying their Lord. Ibn Ishaq: the hypocrites, whose tongues show obedience while their hearts persist in disobedience. Al-Qurtubi: the idolaters. As-Sa'di and al-Muyassar: those who wronged themselves and held back from fighting in His path. Al-Qurtubi then adds that if Allah lets disbelievers gain something from the believers, He still does not love them, and if He lets pain reach the believers, He still loves them.",
+            "bn": "ওয়াল্লাহু লা ইউহিব্বুয যালিমীন: আর আল্লাহ যালিমদের ভালোবাসেন না। কারা এই যালিম? তাবারী: যারা রবের অবাধ্য হয়ে নিজেদের উপর যুলুম করেছে। ইবন ইসহাক: মুনাফিকেরা, যাদের মুখে আনুগত্য, অথচ অন্তর নাফরমানিতে অনড়। কুরতুবী: মুশরিকরা। সা'দী ও মুয়াসসার: যারা নিজেদের উপর যুলুম করেছে আর তাঁর পথে লড়াই থেকে বসে থেকেছে। এরপর কুরতুবী যোগ করেন, আল্লাহ যদি কাফিরদের মুমিনদের কাছ থেকে কিছু পেতেও দেন, তবু তিনি তাদের ভালোবাসেন না। আর মুমিনদের গায়ে যদি কষ্ট লাগতেও দেন, তবু তিনি মুমিনদের ভালোবাসেন।"
+          },
+          {
+            "en": "So a day, good or bad, is not a measure of love. The verse describes two camps at Badr and Uhud, and it licenses nothing against any living person or community; nobody can use it to announce that a conflict or a government of today is Allah's turn for any side. What it leaves a believer is closer to home. On a hard day, others have felt the like, and the day is in Allah's hand. On an easy day, the turn is lent, and wrongdoing is still unloved.",
+            "bn": "তাই দিন ভালো হোক বা খারাপ, তা দিয়ে ভালোবাসা মাপা যায় না। আয়াতটি বদর ও উহুদের দুই শিবিরের কথা বলে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। আজকের কোনো সংঘাত বা সরকারকে দেখিয়ে কেউ বলতে পারে না, এটা অমুক পক্ষের জন্য আল্লাহর দেওয়া পালা। মুমিনের হাতে আয়াতটি যা রেখে যায়, তা অনেক কাছের জিনিস। কঠিন দিনে মনে রাখা, এমন কষ্ট অন্যরাও পেয়েছে, আর দিনটা আল্লাহরই হাতে। সহজ দিনে মনে রাখা, এ পালা ধার দেওয়া, আর যুলুম তখনো আল্লাহর অপছন্দ।"
+          }
+        ]
+      }
+    ]
+  },
   "3:142": {
     "sections": [
       {

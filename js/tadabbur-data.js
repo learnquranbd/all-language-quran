@@ -59753,6 +59753,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do your part towards people: convey, advise, care. Leave their ending to Allah, who may turn in mercy to the very person you have given up on.",
     "lessonBn": "মানুষের প্রতি নিজের কাজটুকু করুন: কথা পৌঁছান, পরামর্শ দিন, ভালো চান। তাদের শেষটা আল্লাহর হাতে ছাড়ুন। যার আশা আপনি ছেড়ে দিয়েছেন, তিনি হয়তো দয়া করে তাকেই কাছে টেনে নেবেন।"
+  },
+  "3:140": {
+    "reflectionEn": "Some weeks every door opens, and some weeks every door sticks. This verse was spoken to people who were still bleeding, and it did not call the wound imaginary. It told them that others had been wounded too, that days like these belong to nobody, because Allah turns them among people, and that a hard day has work to do: it brings out who believes, and it raises some to a place no easy day could have given them. So a good day is no certificate that I am loved, and a bad day is no proof that I am forgotten. What did I say about Allah the last time the day turned against me? And how did I treat others when it turned my way?",
+    "reflectionBn": "কোনো সপ্তাহে সব দরজা খুলে যায়, কোনো সপ্তাহে একটাও খোলে না। এ আয়াত যাঁদের বলা হয়েছিল, তাঁদের ক্ষত থেকে তখনো রক্ত ঝরছে। আয়াত বলেনি যে ব্যথাটা মনের ভুল। বলেছে, অন্যদেরও আঘাত লেগেছে। বলেছে, এমন দিন কারও নিজের সম্পত্তি নয়, আল্লাহই মানুষের মধ্যে পালা করে ঘোরান। আর কঠিন দিনেরও কাজ আছে: কে সত্যিই ঈমান এনেছে তা সামনে আসে, আর কেউ কেউ এমন মর্যাদায় পৌঁছে যান, যা সহজ দিন কখনো দিতে পারত না। তাই ভালো দিন মানেই আমি আল্লাহর প্রিয়, এমন সনদ নয়। খারাপ দিন মানেই তিনি আমাকে ভুলে গেছেন, এমন প্রমাণও নয়। শেষবার দিন যখন আমার বিপক্ষে গেল, আল্লাহ সম্পর্কে আমি কী বলেছিলাম? আর যখন পক্ষে এল, অন্যদের সঙ্গে কেমন ব্যবহার করেছিলাম?",
+    "pointsEn": [
+      "Which wound am I carrying now as if nobody else had ever been touched by one like it?",
+      "When a day last turned my way, did I treat it as something I owned, or as something handed to me for a while?",
+      "What has a hard season shown about my faith that an easy one had kept hidden?",
+      "Have I ever judged how near someone is to Allah by their success or their loss?",
+      "Where am I wronging myself or someone else today, while things are going too well for me to notice?"
+    ],
+    "pointsBn": [
+      "কোন আঘাতটা আমি এমনভাবে বয়ে বেড়াচ্ছি, যেন এমন আঘাত আর কারও কখনো লাগেনি?",
+      "শেষবার দিন যখন আমার পক্ষে এল, আমি কি তাকে নিজের পাওনা ভেবেছি, নাকি কিছুদিনের জন্য হাতে পাওয়া আমানত?",
+      "কঠিন সময় আমার ঈমানের এমন কী দেখিয়ে দিয়েছে, যা সহজ সময়ে চাপা পড়ে ছিল?",
+      "কারও সাফল্য বা ক্ষতি দেখে আমি কি কখনো ধরে নিয়েছি, সে আল্লাহর কতটা কাছে?",
+      "আজ কোথায় আমি নিজের উপর বা অন্যের উপর যুলুম করছি, অথচ সব ভালো চলছে বলে টেরও পাচ্ছি না?"
+    ],
+    "lessonEn": "Do not read Allah's love off the day you are having: hold on to your faith when the day turns against you, and stay humble and just when it turns your way.",
+    "lessonBn": "আজকের দিনটা দেখে আল্লাহর ভালোবাসা মাপবেন না। দিন বিপক্ষে গেলে ঈমান আঁকড়ে থাকুন, আর পক্ষে এলে বিনয়ী ও ন্যায়পরায়ণ থাকুন।"
   }
 };
 
