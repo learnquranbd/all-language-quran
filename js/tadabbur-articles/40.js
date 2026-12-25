@@ -2247,6 +2247,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "40:26": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Demand, Then Its Reasons",
+          "bn": "আগে দাবি, পরে কারণ"
+        },
+        "p": [
+          {
+            "en": "The court has already spoken together. In 40:25 they said: kill the sons of those who believed with him, and keep their women alive. Now one man speaks for himself. Wa-qala Fir'awnu dharuni aqtul Musa: and Fir'awn said, leave me to kill Musa. At-Tabari and al-Baghawi have him speaking to his council, the Muyassar to the nobles of his people, Ibn Kathir simply to his people. In 7:127 his answer to the chiefs left Musa (AS) unnamed, and the reflection there looks at why. Here he says the name.",
+            "bn": "দরবার এর আগেই একসঙ্গে কথা বলে ফেলেছে। ৪০:২৫ আয়াতে তারা বলেছে, তার সঙ্গে যারা ঈমান এনেছে তাদের ছেলেদের হত্যা করো, আর তাদের নারীদের বাঁচিয়ে রাখো। এবার একজন কথা বলছে নিজের হয়ে। ওয়া কালা ফিরআউনু যারূনী আকতুল মূসা: ফিরআউন বলল, আমাকে ছাড়ো, আমি মূসাকে হত্যা করি। কাকে বলছে? তাবারী ও বাগাভীর মতে তার পারিষদদের, মুয়াসসারের মতে কওমের অভিজাতদের, আর ইবন কাসীর শুধু বলেন, নিজের কওমকে। ৭:১২৭ আয়াতে সর্দারেরা মূসা (আঃ)-এর কথা তুলেছিল, কিন্তু জবাবে সে নামটা মুখে আনেনি। কেন আনেনি, সে আলোচনা ওখানেই আছে। এখানে সে নাম ধরেই বলছে।"
+          },
+          {
+            "en": "The verse has eighteen Arabic words. Two introduce the speaker. Five say what he wants: leave me to kill Musa, and let him call upon his Lord. The other eleven are his reasons: I fear that he will change your religion, or that he will make corruption appear in the land. As-Sa'di follows the same order. After the demand, he says, Fir'awn mentions what moved him to want this killing: it was sincere advice to his people, and it would remove evil from the land. The killing is asked for first; the noble purpose arrives after it.",
+            "bn": "আয়াতে আরবি শব্দ ১৮টি। দুটি শব্দে জানা যায় কে বলছে। পাঁচটি শব্দে তার চাওয়া: আমাকে ছাড়ো, মূসাকে হত্যা করি, আর সে তার রবকে ডাকুক। বাকি ১১টি শব্দ জুড়ে তার কারণ: আমার ভয় হয়, সে তোমাদের দীন বদলে দেবে, কিংবা দেশে ফাসাদ ছড়াবে। সা'দীও এই ক্রমটাই ধরেন। তাঁর কথায়, দাবির পর ফিরআউন জানায় কেন সে এই হত্যা চায়। এ নাকি কওমের জন্য তার আন্তরিক উপদেশ, আর এতে দেশ থেকে মন্দ দূর হবে। হত্যার কথা এসেছে আগে, মহৎ উদ্দেশ্যটা এসেছে তার পরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Was Stopping a King?",
+          "bn": "রাজাকে আটকাচ্ছিল কে?"
+        },
+        "p": [
+          {
+            "en": "Leave me is a strange thing for a king to say. Who was holding him? Al-Baghawi answers from inside the palace. Among the people closest to Fir'awn, he says, there were some who kept him from killing Musa (AS), out of fear of ruin. He gives no names, and he does not say whose ruin they feared. On his reading the restraint was real, and that is why Fir'awn says dharuni: stop standing in my way.",
+            "bn": "রাজার মুখে 'আমাকে ছাড়ো' কথাটা কানে লাগে। তাকে ধরে রেখেছিল কে? বাগাভীর জবাব আসে প্রাসাদের ভেতর থেকে। তিনি বলেন, ফিরআউনের একেবারে কাছের লোকদের মধ্যে কেউ কেউ তাকে মূসা (আঃ)-কে হত্যা করতে দিচ্ছিল না, ধ্বংসের ভয়ে। কারা তারা, নাম বলেননি। কার ধ্বংসের ভয়, তা-ও বলেননি। তাঁর ব্যাখ্যায় বাধাটা সত্যিই ছিল, আর সেই জন্যই ফিরআউন বলে 'যারূনী': আমার পথ আগলে দাঁড়িয়ো না।"
+          },
+          {
+            "en": "As-Sa'di hears a claim, not a report. Fir'awn alleged, he says, that if it were not for regard for his people's feelings he would have killed him. On this reading we have only his own word that anything held him. Ibn Kathir does not ask who stopped him. He calls the sentence a firm resolve to kill Musa (AS), and words it like this: let me, so that I may kill this man for you. Put that way, even the killing sounds like a favour to them.",
+            "bn": "সা'দী এখানে শোনেন একটা দাবি, কোনো খবর নয়। তাঁর কথায়, ফিরআউন দাবি করল, নিজের লোকদের মনের দিকে খেয়াল না রাখলে সে তাঁকে মেরেই ফেলত। এই ব্যাখ্যায় কিছু যে তাকে ঠেকিয়ে রেখেছিল, তার সাক্ষী কেবল সে নিজে। কে আটকাচ্ছিল, ইবন কাসীর সে প্রশ্ন তোলেন না। তিনি বলেন, এ হলো মূসা (আঃ)-কে হত্যার পাকা সংকল্প, আর কথাটা সাজান এভাবে: আমাকে ছাড়ো, তোমাদের জন্য আমি একে মেরে ফেলি। এভাবে বললে হত্যাটাও শোনায় যেন তাদের প্রতি একটা অনুগ্রহ।"
+          },
+          {
+            "en": "The verse itself does not say who held him, so these readings stay side by side. One thing can be noticed in the Qur'an's own wording, though no commentary read here mentions it. Leave me, in this sense, comes in three other verses, 68:44, 73:11 and 74:11, and there the speaker is Allah, taking the matter of the deniers to Himself. The reflections on 73:11 and 74:11 explain how that lifts a burden from the Messenger ﷺ. Here a man says it so that nobody will hold him back from a killing.",
+            "bn": "কে তাকে ধরে রেখেছিল, আয়াত নিজে তা বলে না। তাই ব্যাখ্যাগুলো পাশাপাশিই থাকল। কুরআনের শব্দে অবশ্য একটা জিনিস চোখে পড়ে, যদিও এখানে দেখা কোনো তাফসীরে তা নেই। এই অর্থে 'আমাকে ছাড়ো' কথাটা এসেছে আরও তিনটি আয়াতে: ৬৮:৪৪, ৭৩:১১ ও ৭৪:১১। সেখানে বলছেন আল্লাহ, অস্বীকারকারীদের ব্যাপারটা তিনি নিচ্ছেন নিজের হাতে। এতে রাসূল ﷺ-এর কাঁধ থেকে কীভাবে ভার নামে, তা আছে ৭৩:১১ ও ৭৪:১১ আয়াতের আলোচনায়। আর এখানে একজন মানুষ বলছে 'আমাকে ছাড়ো', যেন হত্যা থেকে কেউ তাকে ফেরাতে না পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Prayer Turned Into a Dare",
+          "bn": "দোয়া নিয়ে তাচ্ছিল্য"
+        },
+        "p": [
+          {
+            "en": "Wa-l-yad'u rabbahu: and let him call upon his Lord. At-Tabari, al-Baghawi and the Muyassar fill out the dare in nearly the same words: let him call the Lord who, he claims, sent him to us, to protect him from us. Ibn Kathir's gloss is shorter: I do not care about him. He calls this the furthest point of denial, insolence and stubbornness. Al-Qurtubi, on the grammar, notes that let him call is a command. However it is worded, Fir'awn speaks as though the prayer can change nothing.",
+            "bn": "ওয়াল ইয়াদউ রাব্বাহু: আর সে তার রবকে ডাকুক। তাবারী, বাগাভী ও মুয়াসসার প্রায় একই কথায় চ্যালেঞ্জটা খুলে বলেন: যে রব তাকে আমাদের কাছে পাঠিয়েছেন বলে তার দাবি, তাঁকেই সে ডাকুক, তিনি তাকে আমাদের হাত থেকে বাঁচান। ইবন কাসীরের ব্যাখ্যা আরও ছোট: আমি তাকে পরোয়া করি না। তাঁর মতে এ হলো অস্বীকার, ধৃষ্টতা আর জেদের একেবারে শেষ সীমা। ব্যাকরণের দিক থেকে কুরতুবী জানান, 'সে ডাকুক' কথাটা আদেশের রূপ। যেভাবেই বলা হোক, ফিরআউনের কথার সুর এমন, যেন এই দোয়ায় কিছুই বদলাবে না।"
+          },
+          {
+            "en": "Al-Qurtubi brings another angle, under the words it was said. On this view the phrase shows that Fir'awn had been told: we are afraid that he will call against you and be answered. So he says it for their sake. Do not be terrified by what he mentions of his Lord, there is nothing real in it, and I am your lord most high. That last boast is in 79:24, which has its own reflection. If this is right, people in the court had taken the prayer seriously, and the dare was meant to calm them.",
+            "bn": "কুরতুবী আনেন অন্য এক দিক, 'বলা হয়েছে' কথাটি জুড়ে দিয়ে। এই মতে কথাটা থেকে বোঝা যায়, ফিরআউনকে কেউ বলেছিল: আমাদের ভয় হয়, সে আপনার বিরুদ্ধে দোয়া করবে, আর তা কবুল হয়ে যাবে। তাই কথাটা সে বলছে তাদেরই সাহস দিতে। সে তার রবের কথা যা বলে, তাতে ঘাবড়ে যেয়ো না, ওর মধ্যে সত্য কিছু নেই, আর আমিই তোমাদের সর্বোচ্চ রব। শেষের এই বড়াই আছে ৭৯:২৪ আয়াতে, তার আলোচনাও আলাদা আছে। এই মত ঠিক হলে দরবারের কিছু লোক দোয়াটাকে হালকাভাবে নেয়নি, আর এই তাচ্ছিল্য ছিল তাদের ভয় ভাঙানোর জন্য।"
+          },
+          {
+            "en": "The Qur'an says let him call in this form in only one other verse, and there it is Allah who says it. Of a man who tried to stop a servant from praying, 96:17 says: so let him call his assembly. The next verse answers that Allah will call the guards of Hell. Here a king dares a prophet, who has his Lord to call. There Allah dares a man who has only his assembly. Placing the two side by side is this page's own remark. Musa's (AS) call is in 40:27.",
+            "bn": "'সে ডাকুক', ঠিক এই রূপে কথাটা কুরআনে আছে আর একটিমাত্র আয়াতে, আর সেখানে বলছেন আল্লাহ। এক বান্দাকে যে নামাজ পড়তে বাধা দিচ্ছিল, তাকে নিয়ে ৯৬:১৭ আয়াত বলে: সে তার মজলিসের লোকদের ডাকুক। পরের আয়াতেই জবাব, আল্লাহ ডাকবেন জাহান্নামের প্রহরীদের। এখানে রাজা চ্যালেঞ্জ করছে এক নবীকে, যাঁর ডাকার জন্য আছেন তাঁর রব। আর ওখানে আল্লাহ চ্যালেঞ্জ করছেন এমন একজনকে, যার আছে শুধু তার মজলিস। দুটি আয়াত পাশাপাশি রাখা এই লেখার নিজের কাজ। মূসা (আঃ) কীভাবে ডেকেছিলেন, তা আছে ৪০:২৭ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Your Religion, He Told Them",
+          "bn": "বলল, তোমাদের দীন"
+        },
+        "p": [
+          {
+            "en": "Inni akhafu an yubaddila dinakum: I fear that he will change your religion. What did he mean by religion? At-Tabari: the religion you are upon, which Musa (AS) would alter, as Fir'awn has it, by his sorcery. Qatada, in at-Tabari, says: your affair that you are upon. Al-Qurtubi is the most pointed: your worship of me, exchanged for the worship of his Lord. For Ibn Kathir, Fir'awn feared that Musa would lead the people astray and change their ways and customs.",
+            "bn": "ইন্নী আখাফু আই ইউবাদ্দিলা দীনাকুম: আমার ভয় হয়, সে তোমাদের দীন বদলে দেবে। দীন বলতে এখানে কী? তাবারী বলেন, তোমরা যে দীনের উপর আছ, ফিরআউনের ভাষায় মূসা (আঃ) তা পাল্টে দেবেন তাঁর যাদু দিয়ে। তাবারীর তাফসীরে কাতাদার কথা: তোমাদের যে ব্যাপারের উপর তোমরা আছ। সবচেয়ে সোজাসাপটা কুরতুবী: তোমরা যে আমার ইবাদত করো, তার জায়গায় আসবে তার রবের ইবাদত। ইবন কাসীরের কথায়, ফিরআউনের ভয় ছিল, মূসা মানুষকে পথ ভোলাবেন আর তাদের রীতি ও অভ্যাস বদলে দেবেন।"
+          },
+          {
+            "en": "The word your deserves a pause; what follows is a remark on the wording, not a commentator's. He does not say, I am afraid for my throne, or for the worship I receive. He says your religion. Yet on al-Qurtubi's reading the thing in danger was the worship of Fir'awn himself. A loss that was his is handed to the listeners as if it were theirs, and they are asked to be alarmed for their own sake. His I fear and the believer's I fear are compared in the reflection on 40:30.",
+            "bn": "'তোমাদের' শব্দটার কাছে একটু থামা যায়। এটুকু শব্দ দেখে বলা, কোনো তাফসীরকারের কথা নয়। সে বলে না, আমার সিংহাসন নিয়ে ভয় হচ্ছে, কিংবা আমার যে ইবাদত হয় তা নিয়ে। সে বলে, তোমাদের দীন। অথচ কুরতুবীর ব্যাখ্যা ধরলে বিপদে পড়েছিল খোদ ফিরআউনের ইবাদত। লোকসানটা তার, কিন্তু শ্রোতাদের হাতে তা তুলে দেওয়া হচ্ছে তাদের নিজেদের লোকসান বলে, যেন তারা নিজেদের কথা ভেবেই ঘাবড়ে যায়। তার 'আমার ভয় হয়' আর মুমিন লোকটির 'আমার ভয় হয়' পাশাপাশি দেখা হয়েছে ৪০:৩০ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Corruption Meant to Him",
+          "bn": "তার চোখে ফাসাদ কী"
+        },
+        "p": [
+          {
+            "en": "Then he says al-fasad, corruption. Qatada explains it from where Fir'awn stood: corruption, to him, was that people should act in obedience to Allah. At-Tabari agrees. What he feared would appear in Egypt was the worship of the Lord to whom Musa (AS) was calling them, and in his eyes that was the corruption. Al-Baghawi: he meant changing the religion and worshipping someone other than him. Al-Qurtubi's gloss is about society: if Musa did not change their religion, disagreement would still break out among people because of him.",
+            "bn": "এরপর সে বলে আল-ফাসাদ। কাতাদা শব্দটা বোঝান ফিরআউনের জায়গায় দাঁড়িয়ে: তার কাছে ফাসাদ মানে আল্লাহর আনুগত্যে আমল হওয়া। তাবারীও তা-ই বলেন। মিসরের যমীনে যা প্রকাশ পাবে বলে তার ভয়, তা হলো সেই রবের ইবাদত, যাঁর দিকে মূসা (আঃ) তাদের ডাকছিলেন। তার চোখে এটাই ফাসাদ। বাগাভীর ব্যাখ্যা: দীন বদলে যাওয়া, আর তাকে ছেড়ে অন্য কারও ইবাদত। কুরতুবী তাকান সমাজের দিকে: মূসা তাদের দীন বদলাতে না পারলেও তাঁর কারণে মানুষের মধ্যে মতবিরোধ দেখা দেবে।"
+          },
+          {
+            "en": "So obedience to Allah is given the name of its opposite. The reflections on 2:12 and 7:127 already look at corrupters who speak like this. One verse can be added to them. After naming 'Ad, Thamud and Fir'awn, the Qur'an says in 89:12 that they spread much corruption in the lands: fa-aktharu fiha l-fasad. It is the same word he used, al-fasad, and this time it is said about him and those before him. The link is drawn here from the wording.",
+            "bn": "আল্লাহর আনুগত্যের গায়ে এভাবে বসে যায় তার উল্টো জিনিসের নাম। ফাসাদকারীরা যে এভাবে কথা বলে, তা নিয়ে ২:১২ ও ৭:১২৭ আয়াতের আলোচনায় বলা হয়েছে। তার সঙ্গে একটা আয়াত যোগ করা যায়। আদ, সামূদ আর ফিরআউনের নাম নেওয়ার পর ৮৯:১২ আয়াতে কুরআন বলে, ফাআকসারূ ফীহাল ফাসাদ: তারা দেশে দেশে অনেক ফাসাদ করেছিল। শব্দটা সেই আল-ফাসাদ, যা সে নিজে বলেছিল। এবার বলা হচ্ছে তাকে আর তার আগের ওই জাতিগুলোকে নিয়ে। যোগসূত্রটা এখানে শব্দ দেখে টানা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Fear, or Two",
+          "bn": "ভয় একটা, নাকি দুটো"
+        },
+        "p": [
+          {
+            "en": "Reciters differ over two small points here. By al-Baghawi's list, Ya'qub and the people of Kufa read aw an, or that, and the others wa-an, and that. The people of Madina and Basra, and Hafs, read yuzhira l-fasada, that he will make corruption appear; the others read yazhara l-fasadu, that corruption will appear. At-Tabari finds each pair close in meaning. If someone brings corruption out, it is out; and if it is out, someone brought it out.",
+            "bn": "এখানে ছোট দুটি জায়গায় কারিদের পড়া আলাদা। বাগাভীর তালিকা অনুযায়ী ইয়াকূব ও কুফার কারিরা পড়েন 'আও আন', কিংবা; বাকিরা পড়েন 'ওয়া আন', এবং। মদীনা ও বসরার কারিরা আর হাফস পড়েন 'ইউযহিরাল ফাসাদা', সে ফাসাদ প্রকাশ করবে; বাকিরা পড়েন 'ইয়াযহারাল ফাসাদু', ফাসাদ প্রকাশ পাবে। তাবারীর মতে দুই জায়গাতেই দুই পড়ার অর্থ কাছাকাছি। কেউ ফাসাদ প্রকাশ করলে তা প্রকাশ পায়, আর প্রকাশ পেলে বুঝতে হবে কেউ তা প্রকাশ করেছে।"
+          },
+          {
+            "en": "The little word or raises a real question: did he name one fear or two? For at-Tabari it was one. To Fir'awn, their religion changing was corruption appearing, and corruption appearing was their religion changing. Abu 'Ubayd, in al-Qurtubi, prefers or, and lets it mean and. An-Nahhas refuses: skilled grammarians do not allow that, since it would undo the meanings. And would mean that he feared both together. Or means one of the two: he will change your religion, and if he is unable to, he will bring out corruption in the land. The disagreement is left as it stands.",
+            "bn": "ছোট্ট 'কিংবা' শব্দটা একটা সত্যিকারের প্রশ্ন তোলে: সে কি একটা ভয়ের কথা বলেছে, নাকি দুটির? তাবারীর কাছে ভয় একটাই। ফিরআউনের চোখে দীন বদলানো মানেই ফাসাদ প্রকাশ পাওয়া, আর ফাসাদ প্রকাশ পাওয়া মানেই দীন বদলানো। কুরতুবীর তাফসীরে আবূ উবাইদ 'কিংবা' পড়াটাই পছন্দ করেন, আর তার অর্থ 'এবং' হতে পারে বলে মানেন। নাহহাস তা মানেন না। তাঁর কথায়, দক্ষ ব্যাকরণবিদেরা এর অনুমতি দেন না, তাতে অর্থই নষ্ট হয়। 'এবং' হলে বোঝাত, সে দুটিরই ভয় করছে। 'কিংবা' মানে দুটির একটা: সে তোমাদের দীন বদলাবে, আর তা না পারলে দেশে ফাসাদ ছড়াবে। মতভেদটা যেমন আছে তেমনই থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Fir'awn Turned Preacher",
+          "bn": "ফিরআউন যখন ওয়ায়েজ"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir reaches for a proverb: sara Fir'awnu mudhakkiran, Fir'awn has become a preacher. He explains the word as an adviser, fearful for the people because of Musa (AS). As-Sa'di finds hardly anything stranger: the worst of people advising others against following the best of them. He calls it gilding, done to make a thing pass, and says it enters only the minds of those described in 43:54. Our own remark: the sentence sounds kind, yet the man so worried about their religion opens by asking to kill the prophet who called them to their Lord. What he wants them to accept says more than the concern he shows.",
+            "bn": "ইবন কাসীর টেনে আনেন এক প্রবাদ: সারা ফিরআউনু মুযাক্কিরান, ফিরআউন এখন উপদেশ দিতে বসেছে। তিনি বুঝিয়ে বলেন, মানে সে এখন ওয়ায়েজ, মূসা (আঃ)-এর কারণে মানুষের জন্য তার বড় ভয়। সা'দীর কাছে এর চেয়ে অবাক করা ব্যাপার কমই আছে: সবচেয়ে মন্দ মানুষটি অন্যদের উপদেশ দিচ্ছে, যেন তারা সবচেয়ে ভালো মানুষটির পেছনে না চলে। তিনি একে বলেন উপরে মাখানো রং, জিনিসটা চালিয়ে দেওয়ার জন্য। এ রং ঢোকে শুধু তাদের মাথায়, যাদের বর্ণনা আছে ৪৩:৫৪ আয়াতে। এবার এই লেখার নিজের একটা কথা: ফিরআউনের বাক্যটা শুনতে দরদি, কিন্তু তাদের দীন নিয়ে যার এত চিন্তা, তার প্রথম কথাই হলো, যে নবী তাদের রবের দিকে ডাকলেন তাঁকে সে মেরে ফেলতে চায়। যতটা দরদ সে দেখাচ্ছে, তার চেয়ে বেশি বলে দেয় সে কী মানিয়ে নিতে চাইছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Old King, Not a Label",
+          "bn": "সেকালের রাজা, একালের তকমা নয়"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith of the Prophet ﷺ to this verse, and none gives an occasion for its revelation. Ma'arif al-Qur'an treats 40:24 to 40:27 together and says why the story is told at this point: the opposition of the deniers saddened the Prophet ﷺ, and the account of Musa (AS) and Fir'awn came to comfort him. On the words of this verse it adds nothing.",
+            "bn": "এখানে দেখা তাফসীরগুলোর কোনোটি এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস যুক্ত করেনি, নাযিলের কোনো প্রেক্ষাপটও দেয়নি। মাআরিফুল কুরআন ৪০:২৪ থেকে ৪০:২৭ আয়াত একসঙ্গে আলোচনা করে, আর জানায় কাহিনিটা এখানে কেন এল। অস্বীকারকারীদের বিরোধিতায় নবী ﷺ কষ্ট পাচ্ছিলেন, মূসা (আঃ) ও ফিরআউনের ঘটনা এসেছে তাঁকে সান্ত্বনা দিতে। এ আয়াতের শব্দগুলো নিয়ে সেখানে আলাদা কিছু বলা নেই।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: one king in the time of Musa (AS), what he wanted to do to a prophet, and the reasons he gave. It licenses nothing against any living person or community. Nobody alive today is its subject, and it gives no one the right to call another person Fir'awn. Nor does it teach that whoever voices a fear for religion must be lying. People warn sincerely too, as the believer of 40:28 does.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। আয়াতটি বর্ণনা করে শুধু সেটুকুই, যা এর ভাষায় আছে: মূসা (আঃ)-এর যুগের এক রাজা, একজন নবীর সঙ্গে সে কী করতে চেয়েছিল, আর তার দেখানো কারণ। কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না। আজকের কেউ এর বিষয় নয়, আর কাউকে ফিরআউন ডাকার অধিকারও এটি কাউকে দেয় না। দীন নিয়ে কেউ ভয়ের কথা বললেই সে মিথ্যা বলছে, আয়াত এমন শিক্ষাও দেয় না। মন থেকে সতর্ক করার মানুষও আছে, যেমন ৪০:২৮ আয়াতের মুমিন লোকটি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before I Say, Leave Me",
+          "bn": "'আমাকে ছাড়ো' বলার আগে"
+        },
+        "p": [
+          {
+            "en": "We say leave me too, often at the worst moment. The angry message is typed, the thumb is over the button, and a sister or a friend says, wait. On al-Baghawi's reading even Fir'awn had people who said wait. They were moved by fear of ruin, and still they stood between him and a crime. Someone who can stop us is a mercy. Then there is the reason we give: it is for your own good. Sometimes that is true. It helps to ask what I would lose if the other person were right.",
+            "bn": "আমরাও বলি 'আমাকে ছাড়ো', আর বলি প্রায়ই সবচেয়ে খারাপ মুহূর্তে। রাগের মেসেজটা লেখা হয়ে গেছে, আঙুল বোতামের উপর, এমন সময় বোন বা বন্ধু বলে, একটু থামো। বাগাভীর ব্যাখ্যা ধরলে ফিরআউনেরও থামতে বলার লোক ছিল। তাদের মনে ছিল ধ্বংসের ভয়, তবু সেটুকুই তার আর এক অপরাধের মাঝখানে দাঁড়িয়ে ছিল। যে আমাদের থামাতে পারে, সে আমাদের জন্য রহমত। তারপর আসে আমাদের দেখানো কারণ: তোমার ভালোর জন্যই তো করছি। কখনো কথাটা সত্যি। তবু নিজেকে জিজ্ঞেস করা ভালো, সে যদি ঠিক হয়, আমার কী হাতছাড়া হবে?"
+          },
+          {
+            "en": "And if someone we have hurt says, I will take this to Allah, the answer is never, let him. A short prayer can be made on the verse's theme; it is composed here and is not a transmitted du'a. O Allah, keep near me people who will hold me back from wrong, and let me thank them for it. Do not let me dress up my own wishes as care for others. Do not let me make light of anyone who calls upon You. And a question to carry away: who last told me to wait, and what did I say?",
+            "bn": "যাকে কষ্ট দিয়েছি সে যদি বলে, আমি আল্লাহর কাছে বলব, তার জবাব কখনোই 'বলুক গে' নয়। আয়াতের ভাব ধরে ছোট একটা দোয়া করা যায়। দোয়াটি এখানে লেখা, হাদীসে বর্ণিত কোনো দোয়া নয়। হে আল্লাহ, আমার কাছে এমন মানুষ রাখুন যারা আমাকে অন্যায় থেকে আটকাবে, আর আমাকে তাদের কাছে কৃতজ্ঞ থাকতে দিন। নিজের ইচ্ছাকে যেন অন্যের জন্য দরদ বলে না সাজাই। আপনাকে যে ডাকে, তাকে নিয়ে যেন কখনো তাচ্ছিল্য না করি। আর সঙ্গে নিয়ে যাওয়ার মতো একটা প্রশ্ন: শেষবার কে আমাকে থামতে বলেছিল, আর আমি কী বলেছিলাম?"
+          }
+        ]
+      }
+    ]
+  },
   "40:27": {
     "sections": [
       {

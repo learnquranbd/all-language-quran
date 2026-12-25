@@ -65867,6 +65867,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah described a prophet's life in two words, and the first was about truth. Let your words, deeds and heart agree, beginning with the next thing you say.",
     "lessonBn": "একজন নবীর জীবন আল্লাহ দুটি শব্দে তুলে ধরেছেন, আর প্রথমটিই সত্য নিয়ে। কথা, কাজ আর অন্তরকে এক করুন, শুরু করুন মুখের পরের কথাটি দিয়ে।"
+  },
+  "40:26": {
+    "reflectionEn": "Fir'awn stands before his own people and asks to be let go: leave me, I will kill Musa, and let him call upon his Lord. He makes light of the prayer. Then he gives his reason, and it sounds like care: I fear that he will change your religion, or bring corruption into the land. The wish comes first; the good reason follows. I know that order from my own life. I want something, someone says wait, and I push past them. Afterwards I find a fine reason for it. And when the person I have hurt turns to Allah, do I shrug? The call that was mocked that day was a call to the Lord of everyone in that room.",
+    "reflectionBn": "ফিরআউন নিজের লোকদের সামনে দাঁড়িয়ে বলছে: আমাকে ছাড়ো, আমি মূসাকে হত্যা করি, আর সে তার রবকে ডাকুক। দোয়াটাকে সে পাত্তাই দেয় না। তারপর কারণ দেখায়, আর শুনতে তা দরদের মতোই লাগে: আমার ভয় হয়, সে তোমাদের দীন বদলে দেবে, কিংবা দেশে ফাসাদ ছড়াবে। আগে ইচ্ছা, পরে সুন্দর কারণ। এই ক্রমটা আমার নিজের জীবনেও চেনা। কিছু একটা চাই, কেউ বলে একটু থামো, আমি তাকে ঠেলে এগিয়ে যাই। পরে একটা ভালো কারণও খুঁজে নিই। আর যাকে কষ্ট দিলাম, সে যখন আল্লাহর দিকে ফেরে, আমি কি কাঁধ ঝাঁকিয়ে উড়িয়ে দিই? সেদিন যে ডাক নিয়ে তাচ্ছিল্য করা হয়েছিল, তা ছিল ওই দরবারের প্রত্যেকটি মানুষের রবের কাছেই ডাক।",
+    "pointsEn": [
+      "Who in my life can still tell me to wait, and do I listen to them or push past?",
+      "When I say this is for your own good, what would I lose if the other person turned out to be right?",
+      "Did I ever decide first what I wanted, and only then go looking for a good reason?",
+      "Has someone I wronged said that they leave it to Allah, and did I take those words lightly?",
+      "When someone speaks to me with great concern, do I also look at what they are asking me to agree to?"
+    ],
+    "pointsBn": [
+      "আমার জীবনে এখনো কে আমাকে বলতে পারে, একটু থামো? তার কথা কি শুনি, নাকি ঠেলে সরিয়ে দিই?",
+      "যখন বলি, তোমার ভালোর জন্যই বলছি, তখন সামনের মানুষটির কথা ঠিক হলে আমার নিজের কী হাতছাড়া হতো?",
+      "কখনো কি এমন হয়েছে, আগে ঠিক করেছি কী চাই, তারপর খুঁজতে বেরিয়েছি একটা ভালো কারণ?",
+      "যার উপর অন্যায় করেছি, সে কি কখনো বলেছে, আল্লাহর কাছে ছেড়ে দিলাম? কথাটা কি আমি হালকাভাবে নিয়েছি?",
+      "কেউ খুব দরদ দেখিয়ে কথা বললে আমি কি এটাও দেখি, সে আমাকে আসলে কীসে রাজি করাতে চাইছে?"
+    ],
+    "lessonEn": "Let people hold you back from wrong, look for the wish that hides behind your good reasons, and never make light of anyone's call upon their Lord.",
+    "lessonBn": "অন্যায় থেকে কেউ আটকালে তাকে আটকাতে দিন। নিজের সুন্দর কারণগুলোর আড়ালে কোন ইচ্ছা লুকিয়ে আছে, খুঁজে দেখুন। আর কারও রবকে ডাকা নিয়ে কখনো তাচ্ছিল্য করবেন না।"
   }
 };
 
