@@ -58613,6 +58613,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Lean on what Allah has promised, not on a comfort you worked out for yourself; a false sense of safety only lets the wrong go on.",
     "lessonBn": "আল্লাহ যা ওয়াদা করেছেন তার উপর ভর দিন, নিজের বানানো সান্ত্বনার উপর নয়। মিথ্যা নিশ্চিন্তি শুধু অন্যায়টাকেই চলতে দেয়।"
+  },
+  "2:1": {
+    "reflectionEn": "The longest surah begins with three letters, said one by one. Alif. Lam. Mim. A child learning the alphabet can say them, and some of the most learned readers of this Book have said of them, Allah knows best. Some looked for their meaning, others left it with the One who sent them, and both went on reciting. I like to arrive already knowing. I want a line explained before I give it my voice. Here the Book asks for my voice first. It lets me stand at its door with something I can say and cannot solve, and then at once it begins to guide me. Perhaps that is a good way to come in: unhurried, a little smaller, and ready to be taught.",
+    "reflectionBn": "সবচেয়ে দীর্ঘ সূরাটি শুরু হয় তিনটি হরফ দিয়ে, একটা একটা করে। আলিফ। লাম। মীম। যে শিশু সবে বর্ণমালা শিখছে, সে-ও এগুলো বলতে পারে। অথচ এই কিতাবের বড় বড় জ্ঞানী পাঠকদের কেউ কেউ এগুলো নিয়ে বলেছেন, আল্লাহই ভালো জানেন। কেউ অর্থ খুঁজেছেন, কেউ অর্থটা ছেড়ে দিয়েছেন যিনি নাযিল করেছেন তাঁর কাছে, আর তিলাওয়াত করে গেছেন দুদলই। আমি সব জেনে তবেই ঢুকতে ভালোবাসি। আগে মানে বুঝব, তারপর মুখে আনব। এখানে কিতাব আগে আমার কণ্ঠটাই চায়। এমন কিছু হাতে দিয়ে দরজায় দাঁড় করায়, যা বলতে পারি কিন্তু ভেদ করতে পারি না, আর তার পরপরই পথ দেখাতে শুরু করে। হয়তো ভেতরে ঢোকার এটাই সুন্দর উপায়: তাড়াহুড়া ছাড়া, একটু ছোট হয়ে, শেখার জন্য তৈরি হয়ে।",
+    "pointsEn": [
+      "When did I last say 'I do not know' about something in the Qur'an, and did it feel like a loss or a relief?",
+      "Is there a part of the Qur'an I keep putting off reciting because I have not understood it yet?",
+      "Do I give more curiosity to what is hidden in the Book than effort to what it plainly asks of me?",
+      "When I hear a striking explanation of a verse, do I ask where it comes from before I pass it on?",
+      "How long has it been since Surat al-Baqara was heard in my home?"
+    ],
+    "pointsBn": [
+      "কুরআনের কোনো বিষয়ে শেষ কবে বলেছি 'আমি জানি না'? বলতে গিয়ে কি নিজেকে ছোট মনে হয়েছে, নাকি হালকা লেগেছে?",
+      "কুরআনের এমন কোনো অংশ কি আছে, এখনো বুঝিনি বলে যার তিলাওয়াত আমি বারবার পিছিয়ে দিচ্ছি?",
+      "কিতাবে যা আড়ালে আছে তা নিয়ে আমার যত কৌতূহল, যা সে সোজাসুজি চায় তা পালনে কি ততটা চেষ্টা আছে?",
+      "কোনো আয়াতের চমকে দেওয়া ব্যাখ্যা শুনলে অন্যকে বলার আগে কি জিজ্ঞেস করি, কথাটা এসেছে কোথা থেকে?",
+      "আমার ঘরে শেষ কবে সূরা বাকারার তিলাওয়াত শোনা গেছে?"
+    ],
+    "lessonEn": "Recite what you can say even before you can explain it, admit what you do not know without shame, and spend your questions on what Allah has made plain.",
+    "lessonBn": "ব্যাখ্যা জানার আগেও যা পারেন তিলাওয়াত করুন, যা জানেন না তা নিঃসংকোচে স্বীকার করুন, আর আপনার প্রশ্নগুলো রাখুন আল্লাহ যা স্পষ্ট করে দিয়েছেন তার জন্য।"
   }
 };
 

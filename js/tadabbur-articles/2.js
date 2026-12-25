@@ -11,6 +11,170 @@
 var TADABBUR_ARTICLES = window.TADABBUR_ARTICLES = (window.TADABBUR_ARTICLES || {});
 
 Object.assign(TADABBUR_ARTICLES, {
+  "2:1": {
+    "sections": [
+      {
+        "h": {
+          "en": "Where Other Openings Send You",
+          "bn": "অন্য সূচনাগুলো যেখানে ফেরত পাঠায়"
+        },
+        "p": [
+          {
+            "en": "Alif, Lam, Mim: a single written word, recited as the names of three letters. It is the whole of the first verse of Surat al-Baqara, and five more surahs, numbers 3, 29, 30, 31 and 32, open with it too. Ma'arif al-Qur'an explains how it is said: each letter is pronounced on its own, with no vowel sound added after it, and so they are called muqatta'at, isolated letters. The surah they open here is Madinan, and Ibn Kathir says nobody disputes that.",
+            "bn": "আলিফ, লাম, মীম: লেখায় একটি শব্দ, আর পড়তে গেলে তিনটি হরফের নাম। সূরা বাকারার প্রথম আয়াত এটুকুই। আরও পাঁচটি সূরা শুরু হয়েছে হুবহু এই শব্দ দিয়ে: ৩, ২৯, ৩০, ৩১ ও ৩২ নম্বর সূরা। কীভাবে পড়তে হয়, মাআরিফুল কুরআন তা বলে দেয়: প্রতিটি হরফ আলাদা উচ্চারিত হয়, শেষে কোনো স্বর যোগ হয় না। এ জন্যই এদের নাম মুকাত্তাআত, মানে বিচ্ছিন্ন হরফ। এখানে যে সূরা এগুলো দিয়ে খুলছে, তা মাদানী, আর ইবন কাসীরের কথায় এ নিয়ে কারও দ্বিমত নেই।"
+          },
+          {
+            "en": "Other openings lean on this verse. When the Muyassar meets such letters at 12:1 or 42:1 it sends the reader back here, and at-Tabari says at 11:1 that he has already given the dispute and his own view. The views themselves are told at those later verses: a map of the answers at 13:1, letters standing for names at 15:1, the challenge to the Arabs at 26:1. This article follows instead how the two sides argued, and what the commentators set beside the letters here.",
+            "bn": "পরের সূচনাগুলো এই আয়াতের উপরই ভর দেয়। ১২:১ বা ৪২:১ আয়াতে এমন হরফ এলে মুয়াসসার পাঠককে এখানেই ফেরত পাঠায়। ১১:১ আয়াতে তাবারীও বলেন, মতভেদ আর নিজের মত তিনি আগেই জানিয়ে এসেছেন। মতগুলো অবশ্য পরের আয়াতগুলোর আলোচনাতেই এসে গেছে: উত্তরগুলোর নকশা ১৩:১ আয়াতে, নামের বদলে হরফ ১৫:১ আয়াতে, আরবদের প্রতি চ্যালেঞ্জ ২৬:১ আয়াতে। এই লেখা বরং দেখবে, দুই পক্ষ কীভাবে যুক্তি দিয়েছে, আর তাফসীরকারেরা এখানে হরফগুলোর পাশে কী কী রেখেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Leave It, Ask the Rest",
+          "bn": "ওটা থাক, বাকিটা জিজ্ঞেস করো"
+        },
+        "p": [
+          {
+            "en": "One side returns the letters to Allah. Al-Qurtubi names 'Amir ash-Sha'bi, Sufyan ath-Thawri and a group of hadith scholars: the letters are Allah's secret in the Qur'an, to be believed in and recited as they came. Al-Baghawi keeps a small scene of it. Dawud ibn Abi Hind used to ask ash-Sha'bi about the openings of the surahs, and he answered: O Dawud, every book has a secret, and the secret of the Qur'an is the openings of the surahs, so leave them and ask about anything else.",
+            "bn": "একটি পক্ষ হরফগুলোর জ্ঞান আল্লাহর কাছেই ফিরিয়ে দেয়। কুরতুবী নাম নেন আমির শা'বী, সুফিয়ান সাওরী ও একদল মুহাদ্দিসের। তাঁদের কথা, এগুলো কুরআনে আল্লাহর গোপন রহস্য। এতে ঈমান আনতে হবে, আর যেভাবে এসেছে সেভাবেই পড়তে হবে। বাগাভী এ নিয়ে ছোট্ট একটা দৃশ্য ধরে রেখেছেন। দাউদ ইবন আবী হিন্দ শা'বীকে সূরার শুরুর হরফ নিয়ে জিজ্ঞেস করতেন। শা'বী বললেন, দাউদ, প্রত্যেক কিতাবের একটা রহস্য থাকে, আর কুরআনের রহস্য হলো সূরার সূচনাগুলো। তাই ওটা থাক, এর বাইরে যা আছে তা জিজ্ঞেস করো।"
+          },
+          {
+            "en": "The student is not told to stop asking. Al-Qurtubi reports the same balance from ar-Rabi' ibn Khuthaym. Allah sent down this Qur'an, he says, kept to Himself the knowledge of what He willed, and let you see what He willed. What He kept you will never reach, so do not ask about it; what He showed you is what you ask about and tell others of. Then he adds: you do not know all of the Qur'an, nor do you act on all that you know.",
+            "bn": "লক্ষ করার মতো, ছাত্রকে প্রশ্ন থামাতে বলা হয়নি। একই ভারসাম্য কুরতুবী বর্ণনা করেন রাবী' ইবন খুসাইম থেকে। তিনি বলেন, আল্লাহ এই কুরআন নাযিল করেছেন। এর যতটুকুর জ্ঞান চেয়েছেন নিজের কাছে রেখেছেন, যতটুকু চেয়েছেন তোমাদের জানিয়েছেন। যা নিজের কাছে রেখেছেন, তার নাগাল তোমরা পাবে না, তাই তা জিজ্ঞেস করো না। যা জানিয়েছেন, সেটা নিয়েই তোমরা জিজ্ঞেস করো আর অন্যকে বলো। এরপর তিনি যোগ করেন: কুরআনের সবটা তোমরা জানো না, আর যা জানো তার সবটার উপর আমলও করো না।"
+          },
+          {
+            "en": "What use, then, is a letter no one explains? Al-Baghawi answers in a line: they are mentioned so that belief in them may be sought. Al-Qurtubi passes on a longer answer from Abu Bakr al-Anbari: some letters had their meanings veiled from the whole world as a test from Allah, and whoever believes in them is rewarded. With it comes a saying of 'Abdullah, that no believer has believed with anything better than faith in the unseen; then he recited, those who believe in the unseen (2:3).",
+            "bn": "যে হরফের ব্যাখ্যা কেউ দেয় না, তাতে লাভ কী? বাগাভী এক লাইনে জবাব দেন: এগুলো উল্লেখের ফায়দা হলো এতে ঈমান চাওয়া। কুরতুবী আবু বকর আম্বারী থেকে আরেকটু লম্বা জবাব আনেন: কিছু হরফের অর্থ গোটা জগতের কাছে ঢেকে রাখা হয়েছে আল্লাহর পক্ষ থেকে পরীক্ষা হিসেবে, যে এতে ঈমান আনে সে সওয়াব পায়। সঙ্গে আছে আবদুল্লাহর একটি কথা: গায়েবের উপর ঈমানের চেয়ে উত্তম কিছু দিয়ে কোনো মুমিন ঈমান আনেনি। তারপর তিনি পড়েন, যারা গায়েবে ঈমান আনে (২:৩)।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Names, Both Camps",
+          "bn": "দুই দলেই একই নাম"
+        },
+        "p": [
+          {
+            "en": "The other side was large too: al-Qurtubi calls it a great number of scholars, who said the letters must be spoken about and their benefits sought. Yet the two sides share names. Al-Qurtubi reports silence from 'Ali (RA), and further on writes that it is related from Ibn 'Abbas, and from 'Ali also, that the letters are Allah's greatest name, except that we do not know how to compose it from them. Al-Baghawi has a similar thought from Sa'id ibn Jubayr: if people knew how to join these letters, they would know that name.",
+            "bn": "অন্য পক্ষটাও ছোট নয়। কুরতুবীর কথায়, তাঁরা আলিমদের বড় এক দল। তাঁরা বলেছেন, এগুলো নিয়ে কথা বলতে হবে, এর ভেতরের ফায়দা খুঁজতে হবে। অথচ দুই দলে একই নাম পাওয়া যায়। কুরতুবী আলী (রাঃ) থেকে নীরবতার মত আনেন। একটু পরেই লেখেন, ইবন আব্বাস (রাঃ) থেকে, আলী (রাঃ) থেকেও বর্ণিত আছে যে হরফগুলো আল্লাহর ইসমে আযম, তবে এগুলো জুড়ে সেই নাম কীভাবে হয় তা আমরা জানি না। বাগাভী কাছাকাছি কথা আনেন সাঈদ ইবন জুবাইর থেকে: মানুষ যদি হরফগুলো জোড়া দিতে জানত, তবে সেই নামটি জেনে যেত।"
+          },
+          {
+            "en": "At-Tabari's chains from Ibn 'Abbas (RA) alone carry several answers on Alif Lam Mim: the greatest name of Allah; an oath that is also one of His names; and ana llahu a'lam, I am Allah, I know best. At-Tabari does not grade these reports here. Nobody can settle the matter, then, by counting great names, because some of the same names would be counted on both sides. The difference runs through the reports of the same people.",
+            "bn": "শুধু ইবন আব্বাস (রাঃ) থেকেই তাবারীর সনদগুলো আলিফ লাম মীমের কয়েক রকম উত্তর আনে: আল্লাহর ইসমে আযম; এক কসম, যা তাঁর নামেরও অন্তর্ভুক্ত; আর আনাল্লাহু আ'লাম, আমি আল্লাহ, আমিই ভালো জানি। তাবারী এখানে এসব বর্ণনার মান বলেননি। তাই বড় বড় নাম গুনে এ প্রশ্নের ফয়সালা হয় না, কারণ একই নামের কয়েকটা দুই পাল্লাতেই পড়ে। একই মানুষদের থেকে আসা বর্ণনার ভেতরেই এই ভিন্নতা।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, which leans to the first side, shows how to respect the second. Those who offered meanings, it says, wished only to interpret symbolically, to awaken readers to the Qur'an's possible depths, or to make things simple. They never claimed that this was what Allah Himself intended, so their efforts should not be challenged. As-Sa'di's sentence, discussed at 42:1, guards the other edge: no meaning without a basis in revelation, and no thought that the letters came in vain.",
+            "bn": "মাআরিফুল কুরআন প্রথম পক্ষের দিকে ঝোঁকে, তবে দ্বিতীয় পক্ষকে কীভাবে সম্মান করতে হয় তা-ও দেখিয়ে দেয়। তার কথা, যাঁরা অর্থ বলেছেন তাঁরা চেয়েছেন শুধু ইঙ্গিতধর্মী ব্যাখ্যা দিতে, কুরআনে অর্থের কত সম্ভাবনা আছে সেদিকে পাঠকের মন জাগাতে, অথবা বিষয়টা সহজ করতে। আল্লাহ নিজে এটাই বুঝিয়েছেন, এমন দাবি তাঁরা কখনো করেননি। তাই তাঁদের চেষ্টাকে আক্রমণ করা ঠিক নয়। অন্য দিকটা সামলায় সা'দীর বাক্য, যার আলোচনা আছে ৪২:১ আয়াতে: শরয়ী ভিত্তি ছাড়া কোনো অর্থ বসানো নয়, আবার হরফগুলো অনর্থক এসেছে এমন ভাবাও নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Silence, Two Conclusions",
+          "bn": "এক নীরবতা, দুই সিদ্ধান্ত"
+        },
+        "p": [
+          {
+            "en": "At-Tabari refuses to choose one meaning. The letters were left unjoined, he argues, because Allah meant each of them to point to many meanings, and the right view holds what all the commentators said, with one exception. His proof is a silence. Had Allah intended one of these meanings and not the rest, His Messenger ﷺ would have made it plain beyond confusion, since the Book was sent down to him so that he might explain what people differed over. He singled none out, so all that the letters can bear is meant.",
+            "bn": "তাবারী কোনো একটি অর্থ বেছে নিতে রাজি নন। তাঁর যুক্তি, হরফগুলো আলাদা রাখা হয়েছে কারণ আল্লাহ চেয়েছেন প্রতিটি হরফ অনেক অর্থের দিকে ইঙ্গিত করুক। একটি মত ছাড়া তাফসীরকারদের বলা সব কথাই তাই এর ভেতরে পড়ে। তাঁর দলিল এক নীরবতা। আল্লাহ যদি এর মধ্যে একটি অর্থই চাইতেন, বাকিগুলো নয়, তবে তাঁর রাসূল ﷺ তা পরিষ্কার করে বলে দিতেন, কারণ মানুষ যা নিয়ে মতভেদ করে তা বুঝিয়ে দিতেই তাঁর উপর কিতাব নাযিল হয়েছে। তিনি কোনোটি আলাদা করে বলেননি, তাই হরফগুলো যত অর্থ ধরতে পারে সবই উদ্দেশ্য।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an starts from the same silence and walks the other way. The meaning is known to Allah alone, it reports, or perhaps entrusted to the Prophet ﷺ as a secret, and that is why no explanation has been reported from him. One fact, two conclusions. He did not narrow them, says one side, so all are meant; he did not explain them, says the other, so none is ours to state.",
+            "bn": "মাআরিফুল কুরআন একই নীরবতা থেকে শুরু করে হাঁটে উল্টো দিকে। তার বর্ণনায়, এর অর্থ কেবল আল্লাহ জানেন, কিংবা হয়তো নবী ﷺ-কে তা গোপন আমানত হিসেবে দেওয়া হয়েছে। এ কারণেই তাঁর কাছ থেকে হরফগুলোর কোনো ব্যাখ্যা বর্ণিত হয়নি। ঘটনা একটি, সিদ্ধান্ত দুটি। এক পক্ষ বলে, তিনি অর্থ সীমিত করেননি, তাই সবই উদ্দেশ্য। অন্য পক্ষ বলে, তিনি ব্যাখ্যা করেননি, তাই কোনোটিই আমাদের বলার নয়।"
+          },
+          {
+            "en": "At-Tabari's breadth has its critic. His example of a word with many senses is told at 27:1, and Ibn Kathir's reply at 15:1. His gathering even takes in the reading of the letters by numerical value, the very reading Ibn Kathir shuts out, as 13:1 records. The two scholars part here, and this article builds nothing on numbers.",
+            "bn": "তাবারীর এই উদারতার সমালোচকও আছেন। একটি শব্দের অনেক অর্থ হয়, তাঁর সেই উদাহরণ বলা হয়েছে ২৭:১ আয়াতে, আর ইবন কাসীরের জবাব আছে ১৫:১ আয়াতে। তাবারীর সংগ্রহে হরফের সংখ্যামান ধরে পড়ার মতটিও জায়গা পেয়েছে, অথচ ঠিক এই মতের দরজাই ইবন কাসীর বন্ধ করে দেন, যেমন ১৩:১ আয়াতে এসেছে। দুই আলিম এখানে আলাদা পথে গেছেন। এই লেখা সংখ্যার উপর কিছুই দাঁড় করায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not a Filler Word",
+          "bn": "ফাঁকা কোনো শব্দ নয়"
+        },
+        "p": [
+          {
+            "en": "The exception in at-Tabari's gathering is a view from some scholars of Arabic: these letters stand for the rest of the alphabet, as a father says his son is at a, b, t, th, so that the sense is, these letters are that Book, gathered together. He calls it mistaken, because it falls outside what the Companions, the Successors and the interpreters after them said.",
+            "bn": "তাবারীর সংগ্রহে যে মতটি জায়গা পায়নি, সেটি কিছু আরবি ভাষাবিদের। তাঁদের কথা, এই হরফগুলো গোটা বর্ণমালার প্রতিনিধি, যেমন কোনো বাবা বলেন, তাঁর ছেলে এখন আলিফ, বা, তা, সা-তে আছে। তখন অর্থ দাঁড়ায়: এই হরফগুলো মিলিয়েই সেই কিতাব। তাবারী একে ভুল বলেন, কারণ সাহাবী, তাবেঈ আর তাঁদের পরের তাফসীরকারদের কথার বাইরে এটি।"
+          },
+          {
+            "en": "He is firmer with a grammarian who likened the letters to bal, a word reciters of poetry used when breaking off to begin afresh, and who gave them no meaning. At-Tabari answers on three counts. It would mean Allah addressed the Arabs in something outside their language, when He calls the Qur'an clear Arabic speech (26:195). It would ascribe to Him words without benefit, which everyone who affirms His oneness denies. And bal itself is not empty: Arabs use it to turn back from what was said.",
+            "bn": "আরেক ব্যাকরণবিদের বেলায় তিনি আরও কঠোর। সেই ব্যাকরণবিদ হরফগুলোকে তুলনা করেছিলেন 'বাল' শব্দের সঙ্গে, কবিতা আবৃত্তিতে এক কথা থামিয়ে নতুন কথা ধরতে যা বলা হতো, আর এগুলোর কোনো অর্থ মানেননি। তাবারীর জবাব তিনটি। এ কথা মানলে আল্লাহ আরবদের এমন কিছু দিয়ে সম্বোধন করেছেন যা তাদের ভাষায় নেই, অথচ তিনি কুরআনকে বলেছেন সুস্পষ্ট আরবি ভাষা (২৬:১৯৫)। এতে আল্লাহর নামে এমন কথা চাপানো হয় যাতে কোনো ফায়দা নেই, আর তাওহীদে বিশ্বাসী সবাই তা অস্বীকার করে। তা ছাড়া 'বাল' নিজেও ফাঁকা শব্দ নয়, আরবরা তা দিয়ে আগের কথা থেকে ফিরে আসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Oath Missing Its Particle",
+          "bn": "অব্যয় ছাড়াই কি কসম হয়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi's list includes al-Kalbi's answer: the letters are oaths Allah swore because of their honour, and they are among His names. It is reported from Ibn 'Abbas too. Some scholars objected that an Arabic oath is tied to particles such as inna, qad, laqad and ma, and none stands here. Al-Qurtubi replies from the next verse. What is sworn to is la rayba fih, there is no doubt in it (2:2); if a man said, by Allah, there is no doubt in this Book, his words would be sound.",
+            "bn": "কুরতুবীর তালিকায় কালবীর উত্তরও আছে: হরফগুলো কসম, এদের মর্যাদার কারণে আল্লাহ এগুলো দিয়ে কসম করেছেন, আর এগুলো তাঁর নামের অন্তর্ভুক্ত। ইবন আব্বাস (রাঃ) থেকেও এ কথা বর্ণিত। কিছু আলিম আপত্তি তোলেন: আরবিতে কসম বাঁধা থাকে ইন্না, কাদ, লাকাদ, মা-এর মতো অব্যয়ের সঙ্গে, এখানে তার একটিও নেই। কুরতুবী জবাব দেন পরের আয়াত থেকে। যে কথার জন্য কসম, তা হলো লা রাইবা ফীহ, এতে কোনো সন্দেহ নেই (২:২)। কেউ যদি বলে, আল্লাহর কসম, এই কিতাবে কোনো সন্দেহ নেই, তার কথা তো ঠিকই থাকে।"
+          },
+          {
+            "en": "Then he raises a harder question. People were of two kinds: the believer believes without an oath, and the denier does not believe even then. Why, then, would Allah swear? His answer is that the Qur'an came down in the language of the Arabs, and an Arab who wants to give weight to his words swears to them; Allah willed to press the proof home, and swore that the Qur'an is from Him. Al-Qurtubi calls this reading sound. It stands on his page beside the others.",
+            "bn": "এরপর তিনি আরও কঠিন এক প্রশ্ন তোলেন। মানুষ তো দুই রকম। যে বিশ্বাস করে, সে কসম ছাড়াই করে। যে অস্বীকার করে, সে কসম শুনেও মানে না। তাহলে আল্লাহ কসম করবেন কেন? তাঁর জবাব, কুরআন নাযিল হয়েছে আরবদের ভাষায়, আর আরব যখন নিজের কথায় জোর দিতে চায় তখন কসম করে। আল্লাহ তাদের সামনে দলিলটা জোরালো করতে চেয়েছেন, তাই কসম করে বলেছেন কুরআন তাঁরই কাছ থেকে। কুরতুবী এ পাঠকে সঠিক বলেন। তাঁর পাতায় অন্য মতগুলোর পাশেই এটি জায়গা নিয়ে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Stopping in Stillness",
+          "bn": "থামা হয় সুকূনে"
+        },
+        "p": [
+          {
+            "en": "What the letters are taken to be decides even their grammar. The voice stops on them with sukun, al-Qurtubi says, because they are incomplete; only when something is said about them, or they are joined to another word, do they take endings. In the view of al-Khalil and Sibawayh they hold no grammatical place at all. They are like letters being spelled out, said just as they are.",
+            "bn": "হরফগুলোকে কে কী মনে করেন, তার উপর এদের ব্যাকরণও নির্ভর করে। কুরতুবী বলেন, এগুলোতে থামতে হয় সুকূন দিয়ে, কারণ এগুলো অসম্পূর্ণ। এগুলো নিয়ে কোনো খবর দিলে বা অন্য কিছুর সঙ্গে জুড়লে তবেই শেষে হরকত আসে। খলীল ও সীবাওয়াইহের মতে বাক্যে এদের ব্যাকরণগত কোনো স্থানই নেই। বানান করার সময় হরফ যেমন বলা হয়, এগুলোও তেমনি, যেমন আছে ঠিক তেমন করেই বলা।"
+          },
+          {
+            "en": "Other views do give them a place. Whoever takes them as the surah's name reads, this is Alif Lam Mim, as people say, this is Surat al-Baqara, or makes them the subject and dhalika, that, the predicate. Ibn Kaysan the grammarian hears an unspoken command: recite Alif Lam Mim. Whoever hears an oath puts them in the genitive. All of that sits inside a word whose last sound carries no vowel, and the reciter who stops on it in stillness has contradicted none of them.",
+            "bn": "অন্য মতগুলো অবশ্য এদের জায়গা দেয়। যিনি এগুলোকে সূরার নাম ধরেন, তিনি পড়েন 'এটি আলিফ লাম মীম', যেমন বলা হয় 'এটি সূরা বাকারা'। অথবা হরফগুলোকে ধরেন উদ্দেশ্য, আর যালিকা মানে 'ওই' শব্দটিকে বিধেয়। ব্যাকরণবিদ ইবন কাইসান এখানে শোনেন না-বলা এক আদেশ: আলিফ লাম মীম পড়ো। যিনি কসম শোনেন, তিনি এদের রাখেন মাজরূর হিসেবে। এত কিছু ধরা আছে এমন এক শব্দে, যার শেষ ধ্বনিতে কোনো হরকত নেই। যে তিলাওয়াতকারী সেখানে সুকূনে থামেন, তিনি এঁদের কারও বিরুদ্ধেই যান না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fourteen Letters, Half an Alphabet",
+          "bn": "চৌদ্দ হরফে অর্ধেক বর্ণমালা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir pauses here to count. Take all the letters that open surahs, drop the repetitions, and fourteen remain, half the alphabet by number. A phrase gathers them: nassun hakimun qati'un lahu sirr, a wise and decisive text that has a secret. Alif, lam and mim are all in it. He also quotes az-Zamakhshari, who found in them half of each class of sounds, voiceless and voiced, soft and firm, and ended by glorifying Him whose wisdom is subtle in everything.",
+            "bn": "ইবন কাসীর এখানে একটু থেমে গোনেন। যত হরফ দিয়ে সূরা শুরু হয়েছে, তার মধ্যে বারবার আসাগুলো বাদ দিলে থাকে চৌদ্দটি, সংখ্যায় বর্ণমালার অর্ধেক। একটি বাক্যে সব কটি ধরা আছে: নাসসুন হাকীমুন কাতিউন লাহু সিরর, অর্থাৎ প্রজ্ঞাময়, চূড়ান্ত এক বাণী, যার একটি রহস্য আছে। আলিফ, লাম, মীম তিনটিই এর ভেতরে। তিনি যামাখশারীর কথাও আনেন। যামাখশারী দেখেছেন, এই চৌদ্দটিতে প্রতিটি শ্রেণির ধ্বনির অর্ধেক আছে: অঘোষ ও ঘোষ, কোমল ও কঠিন। শেষে তিনি তাঁর পবিত্রতা ঘোষণা করেন, যাঁর হিকমত প্রতিটি জিনিসে সূক্ষ্ম হয়ে আছে।"
+          },
+          {
+            "en": "A count like this describes the letters; it does not decode them, and it yields no date and no forecast. The Muyassar's note on this verse, that a Book no one could match is made of the letters of the Arabs' own speech, is told at 15:1, and Ibn Kathir's weighing of it at 26:1. The letters are on every tongue. The Book made of them came from Allah.",
+            "bn": "এমন গণনা হরফগুলোর বর্ণনা দেয়, গোপন অর্থ বের করে না। এ থেকে কোনো তারিখ মেলে না, কোনো ভবিষ্যদ্বাণীও না। এ আয়াতে মুয়াসসারের টীকা বলে, যে কিতাবের সমকক্ষ একজনও আনতে পারেনি, তা আরবদের নিজেদের ভাষার হরফ দিয়েই গড়া। সে কথা আছে ১৫:১ আয়াতে, আর ইবন কাসীর একে কীভাবে যাচাই করেন তা ২৬:১ আয়াতে। হরফগুলো সবার মুখে মুখে। সেগুলো দিয়ে গড়া কিতাব এসেছে আল্লাহর কাছ থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Surah These Letters Open",
+          "bn": "এই হরফে খোলে যে সূরা"
+        },
+        "p": [
+          {
+            "en": "No commentary read here attaches a sound hadith that explains the letters. What al-Qurtubi and Ibn Kathir gather at this opening is the merit of the surah as a whole. Muslim (780) records: \"Abu Huraira reported Allah's Messenger (ﷺ) as saying: Do not make your houses as graveyards. Satan runs away from the house in which Surah Baqara is recited.\" In al-Bukhari (5018), Usayd ibn Hudayr is reciting it at night when his horse takes fright; he sees something like a cloud with lamps in it, and the Prophet ﷺ tells him that angels had drawn near to his voice.",
+            "bn": "হরফগুলোর ব্যাখ্যা দেয় এমন কোনো সহীহ হাদীস এখানে পড়া কোনো তাফসীর আনেনি। এই সূচনায় কুরতুবী ও ইবন কাসীর যা জড়ো করেন, তা গোটা সূরার ফযীলত। মুসলিম (৭৮০) বর্ণনা করেন: \"আবু হুরায়রা (রাঃ) থেকে বর্ণিত, আল্লাহর রাসূল ﷺ বলেছেন: তোমাদের ঘরগুলোকে কবরস্থান বানিয়ো না। যে ঘরে সূরা বাকারা পড়া হয়, শয়তান সে ঘর থেকে পালিয়ে যায়।\" বুখারীতে (৫০১৮) আছে, উসাইদ ইবন হুদাইর (রাঃ) রাতে এ সূরা পড়ছিলেন, এমন সময় তাঁর ঘোড়া ভয় পেয়ে লাফিয়ে ওঠে। তিনি দেখেন মেঘের মতো কিছু, তার ভেতরে যেন প্রদীপ। নবী ﷺ তাঁকে জানান, ফেরেশতারা তাঁর কণ্ঠ শুনে কাছে এসেছিলেন।"
+          },
+          {
+            "en": "At-Tirmidhi (2876) records another report and grades it hasan, noting that al-Layth ibn Sa'd relates it without Abu Hurayra's name. The Prophet ﷺ asked each man of an expedition what he knew of the Qur'an. One of the youngest knew Surat al-Baqara, and he was made their commander. Al-Qurtubi adds that 'Umar (RA) learned the surah, with its understanding and all it holds, over twelve years, and his son 'Abdullah over eight.",
+            "bn": "তিরমিযী (২৮৭৬) আরেকটি বর্ণনা এনে তাকে হাসান বলেন, আর জানান যে লাইস ইবন সা'দ এটি আবু হুরায়রা (রাঃ)-এর নাম ছাড়াই বর্ণনা করেছেন। নবী ﷺ একটি বাহিনী পাঠাচ্ছিলেন। প্রত্যেকের কাছে জানতে চাইলেন কুরআনের কতটুকু তার জানা। সবচেয়ে কমবয়সীদের একজন সূরা বাকারা জানত, তাকেই তিনি আমীর বানিয়ে দিলেন। কুরতুবী যোগ করেন, উমর (রাঃ) সূরাটি শিখেছেন এর বুঝ আর ভেতরের সবকিছুসহ ১২ বছরে, আর তাঁর ছেলে আবদুল্লাহ (রাঃ) ৮ বছরে।"
+          },
+          {
+            "en": "Al-Qurtubi also relays from Ibn 'Abd al-Barr that 'Umar once asked the poet Labid for his verses. Labid recited Surat al-Baqara instead, and said he would not make a line of poetry after Allah had taught him al-Baqara and Al 'Imran. A master of Arabic put his own words down before a surah that begins with letters any child can say. Say Alif, Lam, Mim, leave with Allah what is not known, and go on to the Book.",
+            "bn": "ইবন আবদুল বার থেকে কুরতুবী আরও আনেন, উমর (রাঃ) একবার কবি লাবীদের কাছে তাঁর কবিতা শুনতে চান। লাবীদ শোনান সূরা বাকারা, আর বলেন, আল্লাহ তাঁকে বাকারা ও আলে ইমরান শেখানোর পর তিনি আর এক চরণ কবিতাও বলবেন না। আরবি ভাষার এক ওস্তাদ নিজের কথা নামিয়ে রাখলেন এমন এক সূরার সামনে, যার শুরুর হরফগুলো যেকোনো শিশুও বলতে পারে। বলুন আলিফ, লাম, মীম। যা জানা নেই তা আল্লাহর কাছে ছেড়ে দিন, তারপর এগিয়ে যান কিতাবের দিকে।"
+          }
+        ]
+      }
+    ]
+  },
   "2:2": {
     "sections": [
       {
