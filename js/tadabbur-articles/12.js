@@ -4891,6 +4891,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "12:52": {
+    "sections": [
+      {
+        "h": {
+          "en": "That: A Refusal or a Confession",
+          "bn": "'যালিকা': ফিরিয়ে দেওয়া, না স্বীকারোক্তি?"
+        },
+        "p": [
+          {
+            "en": "Dhalika li-ya'lama anni lam akhunhu bi-l-ghayb, wa-anna llaha la yahdi kayda l-kha'inin: that is so he may know that I did not betray him bi-l-ghayb, and that Allah does not guide the plot of the betrayers. The verse is twelve words in the Arabic, and it names no person. It does not say who is speaking, or who is meant to know. It opens by pointing back at something already done, with the word that, and each commentary has to say first what is being pointed at.",
+            "bn": "যালিকা লিয়া'লামা আন্নী লাম আখুনহু বিল গাইব, ওয়া আন্নাল্লাহা লা ইয়াহদী কাইদাল খাইনীন: এটা এজন্য যে, সে যেন জানে আমি বিল গাইব তার সঙ্গে খেয়ানত করিনি, আর আল্লাহ খেয়ানতকারীদের চক্রান্তকে পথ দেখান না। আরবিতে মাত্র বারোটি শব্দ, আর তাতে কোনো মানুষের নাম নেই। কে বলছেন, বলা নেই। কে জানবে, তা-ও বলা নেই। আয়াত শুরুই হয়েছে আগের কোনো কাজের দিকে ইশারা করে, 'যালিকা' বা 'এটা' শব্দটি দিয়ে। তাই প্রত্যেক তাফসীরকে আগে বলতে হয়, ইশারাটা কোন কাজের দিকে।"
+          },
+          {
+            "en": "Two different deeds are offered. At-Tabari spells out the first: this deed that I did, turning back the king's messenger, not answering him or going out to him, and asking him to question the women who cut their hands. Al-Baghawi says the same in a few words: what I did in sending the king's messenger back. As-Sa'di, Ibn Kathir and the Muyassar point to a confession instead. In the Muyassar it is what I said in clearing him and admitting my own part. So the small word holds either a refusal sent out from a prison or an admission made about oneself.",
+            "bn": "দুটি আলাদা কাজের কথা পাওয়া যায়। প্রথমটি তাবারী খুলে বলেন: এই যে কাজটা আমি করলাম, রাজার দূতকে ফিরিয়ে দিলাম, ডাকে সাড়া দিয়ে বেরিয়ে গেলাম না, আর তাকে বললাম, যে নারীরা হাত কেটেছিল তাদের জিজ্ঞেস করতে। বাগাভী একই কথা অল্পে বলেন: রাজার দূতকে আমার ফিরিয়ে দেওয়া। সা'দী, ইবনে কাসীর ও মুয়াসসার ইশারাটা দেখেন এক স্বীকারোক্তির দিকে। মুয়াসসারের ভাষায়, তাঁকে নির্দোষ বলে আর নিজের দায় মেনে নিয়ে আমি যে কথা বলেছি। ছোট শব্দটি তাই হয় কারাগার থেকে পাঠানো এক অসম্মতি, নয়তো নিজের ব্যাপারে এক স্বীকারোক্তি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Speakers, None Announced",
+          "bn": "তিন বক্তা, কারও ঘোষণা নেই"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi opens his comment with the dispute itself: there is disagreement over who said it. He lists the wife of al-'Aziz, her words running on from now the truth has come out in 12:51; then Yusuf (AS), a view he gives to al-Hasan, Qatada and others; and then, under it is said, al-'Aziz himself. The arguments for the first two readings are set out in the reflection on 12:53. This article does not repeat them or choose between the voices.",
+            "bn": "কুরতুবী আলোচনা শুরুই করেন মতভেদের কথা দিয়ে: কথাটা কে বলেছেন, তা নিয়ে মতভেদ আছে। তিনি একে একে তিনটি মত আনেন। প্রথমে আযীযের স্ত্রী, যার কথা ১২:৫১ আয়াতের 'এখন সত্য প্রকাশ হয়ে গেছে' থেকেই চলছে। তারপর ইউসুফ (আঃ), এ মত তিনি হাসান, কাতাদা ও অন্যদের নামে বলেন। শেষে 'বলা হয়' বলে স্বয়ং আযীয। প্রথম দুই পাঠের যুক্তিগুলো ১২:৫৩ আয়াতের আলোচনায় বিস্তারিত আছে। এখানে সেগুলো আবার বলা হচ্ছে না, আর এ লেখা কোনো এক কণ্ঠকে বেছেও নিচ্ছে না।"
+          },
+          {
+            "en": "How could a new speaker begin without being introduced? At-Tabari, who hears Yusuf (AS), answers that the listeners know what is meant, so his words can be joined to hers with nothing between. Al-Baghawi gives the same reason. At-Tabari adds two places where he finds the same thing, 27:34 and 7:110, and the reflections on 27:34 and 7:109 look at them closely. On the reading that gives the words to the wife, the question does not arise, since al-Qurtubi joins the verse to the speech she has already begun.",
+            "bn": "পরিচয় না দিয়ে নতুন একজন কথা শুরু করেন কীভাবে? তাবারী এখানে ইউসুফ (আঃ)-এর কণ্ঠ শোনেন। তাঁর জবাব, শ্রোতারা অর্থটা জানে, তাই মহিলার কথার সঙ্গেই তাঁর কথা জুড়ে যেতে পারে। বাগাভীও একই কারণ দেখান। তাবারী এমন আরও দুটি জায়গা দেখান, ২৭:৩৪ ও ৭:১১০। ২৭:৩৪ ও ৭:১০৯ আয়াতের আলোচনায় সেগুলো কাছ থেকে দেখা হয়েছে। যে পাঠে কথাটা আযীযের স্ত্রীর, সেখানে এ প্রশ্ন ওঠে না, কারণ কুরতুবী আয়াতটিকে জুড়ে দেন মহিলার আগের কথার সঙ্গেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Him, Three Possible Men",
+          "bn": "একটি 'তার', তিনজন সম্ভাব্য মানুষ"
+        },
+        "p": [
+          {
+            "en": "Once a commentator settles on a speaker, the word him in I did not betray him finds its man. If Yusuf (AS) is speaking, most say it is his master. At-Tabari explains: I did not betray him in his wife. Ibn Ishaq, in his report, names the master Itfir, and has Yusuf (AS) say that he would never go behind the man's back to his family without his knowing. Mujahid's wording is, I did not betray my master; Abu Salih, al-Baghawi and Ma'arif al-Qur'an name al-'Aziz. Ad-Dahhak alone, among the authorities at-Tabari cites, says the king.",
+            "bn": "বক্তা যাঁকে ধরা হয়, 'তার সঙ্গে খেয়ানত করিনি' কথার 'তার' মানুষটিও সেই অনুযায়ী ঠিক হয়। ইউসুফ (আঃ) বললে বেশির ভাগের মতে সে তাঁর মনিব। তাবারীর ব্যাখ্যা: তার স্ত্রীর ব্যাপারে আমি তার সঙ্গে খেয়ানত করিনি। ইবনে ইসহাক তাঁর বর্ণনায় মনিবের নাম বলেন ইতফীর। সেখানে ইউসুফ (আঃ) বলেন, মনিবের আড়ালে, তার অজান্তে তার পরিবারের দিকে যাওয়ার লোক আমি নই। মুজাহিদের ভাষায়, আমি আমার মনিবের সঙ্গে খেয়ানত করিনি। আবু সালিহ, বাগাভী ও মাআরিফুল কুরআন আযীযের নাম নেন। তাবারীর উদ্ধৃত মনীষীদের মধ্যে একা দাহহাক বলেন, রাজা।"
+          },
+          {
+            "en": "If the wife is speaking, Ibn Kathir and the Muyassar take him to be her husband. In Ibn Kathir she says that the gravest thing did not happen: she tried to seduce the young man, he refused, and she is admitting it so that her husband may know she is innocent of that. As-Sa'di allows the same, that nothing took place beyond the attempt, and then allows another possibility: that the person who is to know is Yusuf (AS). He was not present, and she had now said that it was she who pursued him and that he was truthful, so she had not betrayed him in his absence.",
+            "bn": "কথাটা আযীযের স্ত্রীর হলে ইবনে কাসীর ও মুয়াসসারের মতে 'তার' মানে তার স্বামীর। ইবনে কাসীরের ব্যাখ্যায় মহিলা বলছে, সবচেয়ে বড় অন্যায়টা ঘটেনি। আমি এই যুবককে ফুসলাতে চেয়েছিলাম, তিনি রাজি হননি। কথাটা স্বীকার করছি, যাতে স্বামী জানেন ওই গুনাহ থেকে আমি মুক্ত। সা'দীও এ সম্ভাবনা রাখেন: চেষ্টার বেশি কিছু হয়নি। তারপর আরেকটি সম্ভাবনা আনেন, জানার মানুষটি ইউসুফ (আঃ)। তিনি সেখানে ছিলেন না। মহিলা এখন মেনে নিয়েছে যে সে-ই পিছু নিয়েছিল আর তিনি সত্যবাদী। তাই তাঁর অনুপস্থিতিতে সে তাঁর সঙ্গে খেয়ানত করেনি।"
+          },
+          {
+            "en": "The third voice turns the pronoun round again. In the view al-Qurtubi relays without a name, al-'Aziz says: that is so Yusuf may know that I did not betray him in his absence, and that I did not neglect to repay him for his trustworthiness. The verse's one small word can therefore point to the master of the house, to the king, or to Yusuf (AS). On every one of these readings the shape stays the same. Someone was not there to see, and something was owed to him all the same.",
+            "bn": "তৃতীয় কণ্ঠে এসে 'তার' আবার ঘুরে যায়। কুরতুবী কারও নাম না নিয়ে যে মতটি আনেন, তাতে আযীয বলছেন: এটা এজন্য যে, ইউসুফ যেন জানেন আমি তাঁর আড়ালে তাঁর সঙ্গে খেয়ানত করিনি, আর তাঁর বিশ্বস্ততার প্রতিদান দিতেও গাফিলতি করিনি। আয়াতের ছোট্ট শব্দটি তাহলে গৃহকর্তার দিকে যেতে পারে, রাজার দিকে যেতে পারে, ইউসুফ (আঃ)-এর দিকেও যেতে পারে। তবে সব পাঠেই ছবিটা এক। একজন মানুষ দেখার জন্য সেখানে ছিলেন না, তবু তাঁর একটা হক ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Behind His Back, or By Lying",
+          "bn": "আড়ালে, নাকি মিথ্যা বলে"
+        },
+        "p": [
+          {
+            "en": "Bi-l-ghayb is usually taken as absence. At-Tabari: in the state of his being away from me. Al-Baghawi: in the state of his absence. Al-Qurtubi, on the reading through Yusuf (AS): while he is absent. At-Tabari then draws a conclusion from the word. If he did not do this while the man was away, he says, then when the man was present he was all the more likely to be far from it. Absence is the harder test, and whoever passes it there has already answered for the easier one.",
+            "bn": "বিল গাইব কথাটির সাধারণ অর্থ ধরা হয় অনুপস্থিতি। তাবারী বলেন, আমার কাছ থেকে তার দূরে থাকার সময়ে। বাগাভী বলেন, তার অনুপস্থিতির সময়ে। ইউসুফ (আঃ)-এর কণ্ঠ ধরে কুরতুবীও বলেন, যখন সে অনুপস্থিত। এরপর তাবারী শব্দটি থেকে একটা সিদ্ধান্ত টানেন। মানুষটি দূরে থাকতেই যখন তিনি এ কাজ করেননি, তখন তার উপস্থিতিতে এ থেকে আরও দূরে থাকাই স্বাভাবিক। আড়ালের পরীক্ষাটাই কঠিন। যে সেখানে টিকে যায়, সহজ পরীক্ষার জবাব তার দেওয়া হয়ে গেছে।"
+          },
+          {
+            "en": "A second explanation moves from the deed to the tongue. The Muyassar has the wife say that she did not betray him by lying against him. Al-Qurtubi, on the same voice, also gives by lying against him, and continues: I did not speak ill of him while he was absent; I told the truth and turned away from betrayal. On this explanation a person can be betrayed with a sentence, said where he cannot hear it and cannot answer. Al-Qurtubi's definition of khiyana, which joins treachery to the hiding of a thing, is given in the reflection on 8:27.",
+            "bn": "আরেক ব্যাখ্যা কাজ থেকে চলে আসে জিহ্বায়। মুয়াসসারে আযীযের স্ত্রী বলছে, তার নামে মিথ্যা বলে আমি তার সঙ্গে খেয়ানত করিনি। একই কণ্ঠ ধরে কুরতুবীও বলেন, তার নামে মিথ্যা বলে। তারপর যোগ করেন: সে যখন অনুপস্থিত, তখন আমি তার বদনাম করিনি, বরং সত্য বলেছি আর খেয়ানত থেকে সরে এসেছি। এই ব্যাখ্যায় একটি বাক্য দিয়েও খেয়ানত হয়, যে বাক্য মানুষটি শুনতে পায় না, জবাবও দিতে পারে না। কুরতুবী খেয়ানতের সংজ্ঞায় বিশ্বাসঘাতকতার সঙ্গে কোনো কিছু লুকানোকেও রাখেন। ৮:২৭ আয়াতের আলোচনায় তা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Placing the Words in the Story",
+          "bn": "কাহিনির কোন জায়গার কথা"
+        },
+        "p": [
+          {
+            "en": "On the reading through Yusuf (AS), there is also the question of where he was standing. Al-Qurtubi reports two answers. In the first, he said it in the king's presence, and put it in the third person, so that he may know, out of respect for the king. In the second, he said it when the messenger came back to him, while he was still in the prison. Al-Qurtubi does not choose here. The reflection on 12:54 shows what he later draws from one verb in that verse, and how he leaves the other possibility open.",
+            "bn": "ইউসুফ (আঃ)-এর পাঠে আরেকটি প্রশ্ন থাকে: তিনি তখন কোথায় ছিলেন? কুরতুবী দুটি জবাব আনেন। এক, কথাটা তিনি বলেছিলেন রাজার সামনে। রাজার সম্মানে সরাসরি সম্বোধন না করে বলেছিলেন, 'সে যেন জানে'। দুই, দূত যখন তাঁর কাছে ফিরে এল, তখন বলেছিলেন, আর তিনি তখনও কারাগারে। এখানে কুরতুবী কোনোটি বেছে নেন না। ১২:৫৪ আয়াতের একটি ক্রিয়া থেকে পরে তিনি কী বোঝেন, আর অন্য সম্ভাবনাটাও কীভাবে খোলা রাখেন, তা সেই আয়াতের আলোচনায় আছে।"
+          },
+          {
+            "en": "Al-Baghawi relays another solution, under it is said: the order of the sentences has been changed, and the words belong with 12:50. There Yusuf (AS) says, go back to your master and ask him about the women who cut their hands; my Lord knows their plot. This verse would then complete that message: that is so he may know that I did not betray him in his absence. On this view the king's inquiry and the women's answers in 12:51 stand in between. The reading through the wife takes the verses in the order they stand, as one speech.",
+            "bn": "'বলা হয়' বলে বাগাভী আরেকটি সমাধান আনেন: বাক্যগুলোর ক্রম আগে-পরে হয়েছে, আসলে কথাটা ১২:৫০ আয়াতের সঙ্গে। সেখানে ইউসুফ (আঃ) বলেছিলেন, তোমার মনিবের কাছে ফিরে যাও, তাকে জিজ্ঞেস করো যে নারীরা হাত কেটেছিল তাদের ব্যাপার কী, আমার রব তাদের চক্রান্ত ভালোই জানেন। এ আয়াত তখন সেই বার্তারই শেষ অংশ: এটা এজন্য যে, সে যেন জানে আমি তার আড়ালে তার সঙ্গে খেয়ানত করিনি। এ মতে রাজার জিজ্ঞাসাবাদ আর নারীদের জবাব, অর্থাৎ ১২:৫১, মাঝখানে পড়ে। আর আযীযের স্ত্রীর পাঠে আয়াতগুলো যেমন সাজানো, তেমনই একটানা এক বক্তব্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ma'arif Finds Two Aims",
+          "bn": "মাআরিফের দেখা দুই উদ্দেশ্য"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an reads the verse as the words of Yusuf (AS) and finds in it two aims for delaying his release. The first concerns one man. Al-'Aziz had been his master while he lived in that house, and Ma'arif says it would have pained him if al-'Aziz went on carrying a doubt, all the more once royal honour had been given to Yusuf (AS) and al-'Aziz could no longer say much about it. And once al-'Aziz was sure of his innocence, it adds, people would stop talking by themselves.",
+            "bn": "মাআরিফুল কুরআন আয়াতটিকে ইউসুফ (আঃ)-এর কথা হিসেবে পড়ে, আর মুক্তিতে দেরি করার দুটি উদ্দেশ্য এখানে খুঁজে পায়। প্রথমটি একজন মানুষকে ঘিরে। ওই ঘরে থাকার সময় আযীয ছিলেন তাঁর মনিব। মাআরিফ বলে, আযীয মনে সন্দেহ বয়ে বেড়ালে তিনি কষ্ট পেতেন। রাজকীয় সম্মান পাওয়ার পর কষ্টটা আরও বাড়ত, কারণ তখন আযীয মুখ ফুটে তেমন কিছু বলতেও পারতেন না। আর আযীয একবার তাঁর নির্দোষিতা মেনে নিলে মানুষের কথাবার্তা আপনা থেকেই থেমে যেত।"
+          },
+          {
+            "en": "The second aim concerns everyone watching: they should learn that Allah does not lead the guile of betrayers to success. Ma'arif allows two ways to take this. The inquiry would expose the betrayal and leave a warning for others. Or, had he been honoured while the doubt still hung in the air, people might have concluded that someone can betray and be honoured at the same time, and their dislike of betrayal would have faded. The other commentators' reasons for his staying in prison are gathered in the reflection on 12:50.",
+            "bn": "দ্বিতীয় উদ্দেশ্যটি আশপাশের সবাইকে নিয়ে: তারা যেন জানে, আল্লাহ খেয়ানতকারীদের চক্রান্ত সফল হতে দেন না। মাআরিফ এর দুটি অর্থ রাখে। তদন্ত হলে খেয়ানত ধরা পড়বে, অন্যরাও সাবধান হবে। অথবা, সন্দেহ ঝুলে থাকতেই তিনি সম্মান পেলে মানুষ ভেবে বসতে পারত, খেয়ানত করেও সম্মান পাওয়া যায়। তখন খেয়ানতের প্রতি তাদের মনের ঘৃণাটাই ফিকে হয়ে যেত। তাঁর কারাগারে থেকে যাওয়ার যে কারণগুলো অন্য তাফসীরকারেরা বলেছেন, সেগুলো ১২:৫০ আয়াতের আলোচনায় এক জায়গায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Plot Left Without Guidance",
+          "bn": "যে চক্রান্ত পথ পায় না"
+        },
+        "p": [
+          {
+            "en": "What does it mean that Allah does not guide a plot? At-Tabari: He does not set right the work of those who betray trusts, and does not direct their actions in the betrayal. The Muyassar is close to this: He does not grant success to the people of betrayal or guide them in it. Al-Qurtubi moves the stress from the plot to the people and says the meaning is that Allah does not guide the betrayers by their plot. In at-Tabari it is the work that goes wrong; in al-Qurtubi's wording it is the schemers who find no guidance through it.",
+            "bn": "চক্রান্তকে আল্লাহ পথ দেখান না, এর মানে কী? তাবারী বলেন, যারা আমানতের খেয়ানত করে, তাদের কাজ আল্লাহ ঠিকঠাক করে দেন না, খেয়ানতের ভেতরে তাদের কর্মকে সঠিক দিশাও দেন না। মুয়াসসারের কথা এর কাছাকাছি: খেয়ানতকারীদের তিনি তাওফীক দেন না, খেয়ানতে তাদের পথও দেখান না। কুরতুবী জোরটা চক্রান্ত থেকে সরিয়ে মানুষের উপর আনেন। তাঁর মতে অর্থ হলো, আল্লাহ খেয়ানতকারীদেরকে তাদের চক্রান্তের মাধ্যমে পথ দেখান না। তাবারীর কথায় ভেস্তে যায় কাজটা। কুরতুবীর কথায় চক্রান্ত করে মানুষগুলোই কোনো দিশা পায় না।"
+          },
+          {
+            "en": "As-Sa'di describes how such a plot ends. Every betrayer, he says, will certainly find his betrayal and his scheming coming back on himself, and his affair will certainly come to light. The story has just shown it. Yusuf (AS) had been left in prison for several years (12:42), and then the king's question brought the truth out in 12:51. As-Sa'di promises an end; he does not say how long it takes. The word kayd, plot, runs through this surah, used of men and of women, and the reflection on 12:28 follows it.",
+            "bn": "এমন চক্রান্তের শেষ কোথায়, সা'দী তা বলেন। প্রত্যেক খেয়ানতকারীর খেয়ানত আর ফন্দি তার নিজের উপরেই ফিরে আসবে, আর তার ব্যাপারটা প্রকাশ হবেই। কাহিনিতে এইমাত্র তা-ই দেখা গেল। ইউসুফ (আঃ)-কে কয়েক বছর কারাগারে থাকতে হয়েছিল (১২:৪২)। তারপর রাজার প্রশ্নে ১২:৫১ আয়াতে সত্য বেরিয়ে এল। সা'দী শেষটার কথা বলেন, কত দিন লাগবে তা বলেন না। কাইদ বা চক্রান্ত শব্দটি এ সূরায় বারবার এসেছে, পুরুষের বেলায়ও, নারীর বেলায়ও। ১২:২৮ আয়াতের আলোচনায় শব্দটির পুরো হিসাব আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Hadith Here, and No Suspects",
+          "bn": "হাদিস নেই, সন্দেহভাজনও কেউ নয়"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith of the Prophet ﷺ to this verse, and none gives an occasion for its revelation. The English Ibn Kathir treats 12:50 to 12:53 together, and the saying about staying in prison that it quotes belongs to the answer Yusuf (AS) gave the messenger. It brings that saying as praise of his virtue, his honour and his patience, and the wording is in the reflection on 12:50. What at-Tabari reports on 12:52 itself is a set of short explanations from early authorities such as Mujahid, Qatada and ad-Dahhak. They deal with whose words these are and who was not betrayed.",
+            "bn": "এখানে দেখা কোনো তাফসীর এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদিস জুড়ে দেয় না, নাযিলের কোনো প্রেক্ষাপটও বলে না। ইংরেজি ইবনে কাসীর ১২:৫০ থেকে ১২:৫৩ একসঙ্গে আলোচনা করে। সেখানে কারাগারে থাকা নিয়ে যে হাদিস আছে, তা দূতকে দেওয়া ইউসুফ (আঃ)-এর জবাবের সঙ্গে সম্পর্কিত। হাদিসটি সেখানে এসেছে তাঁর গুণ, মর্যাদা ও ধৈর্যের প্রশংসা হিসেবে। তার পুরো পাঠ ১২:৫০ আয়াতের আলোচনায় পাবেন। আর ১২:৫২ নিয়ে তাবারী যা বর্ণনা করেন, তা মুজাহিদ, কাতাদা ও দাহহাকের মতো প্রথম যুগের মনীষীদের ছোট ছোট ব্যাখ্যা। কথাটা কার, আর কার সঙ্গে খেয়ানত হয়নি, ব্যাখ্যাগুলো এ দুই প্রশ্ন নিয়েই।"
+          },
+          {
+            "en": "It should also be said plainly that the verse describes a matter of trust between particular people in one story. It licenses no suspicion of women as a class, no suspicion of a wife or husband who is away, and no verdict from any reader that some living person is one of the betrayers. The last clause says what Allah does with a betrayer's plot. It gives no one a name to attach to it. And anyone who says they have been wronged is still owed a fair hearing.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। আয়াতটি এক কাহিনির কয়েকজন নির্দিষ্ট মানুষের মধ্যে আমানতের কথা বলে। নারীদের গোটা জাতকে সন্দেহ করার অনুমতি এতে নেই। দূরে থাকা স্বামী বা স্ত্রীকে সন্দেহ করার অনুমতিও নেই, জীবিত কাউকে খেয়ানতকারী বলে রায় দেওয়ারও নেই। শেষ বাক্যটি জানায়, খেয়ানতকারীর চক্রান্তের সঙ্গে আল্লাহ কী করেন। সেখানে বসানোর জন্য কোনো নাম সে আমাদের হাতে দেয় না। আর কেউ যদি বলে তার উপর অন্যায় হয়েছে, তার কথা ন্যায্যভাবে শোনা তার হক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Trusted While Out of Sight",
+          "bn": "চোখের আড়ালেও বিশ্বস্ত"
+        },
+        "p": [
+          {
+            "en": "Whoever is speaking, the claim is the same: I was true to someone who could not see me. Most of our trusts are kept or broken in that space. A husband or wife is travelling. An employer does not check the hours. A friend has left a key with us, or has told us something, and then the friend's name comes up among people who would enjoy hearing it. At-Tabari's inference can be turned into a question for ourselves: if the person walked in now, would anything have to stop, or be said differently?",
+            "bn": "বক্তা যিনিই হোন, দাবিটা একই: যে আমাকে দেখতে পাচ্ছিল না, তার সঙ্গে আমি সৎ ছিলাম। আমাদের বেশির ভাগ আমানত রক্ষা হয় বা নষ্ট হয় ঠিক ওই আড়ালে। স্বামী বা স্ত্রী সফরে। মালিক কাজের ঘণ্টা গুনে দেখেন না। বন্ধু চাবি রেখে গেছে, কিংবা মনের একটা কথা বলে গেছে, তারপর এমন আসরে তার নাম উঠল যেখানে কথাটা শুনতে সবাই মজা পাবে। তাবারীর সিদ্ধান্তটা নিজের জন্য প্রশ্ন বানানো যায়: মানুষটি এই মুহূর্তে ঘরে ঢুকলে কি কিছু থামাতে হতো, কিংবা কথাটা অন্যভাবে বলতে হতো?"
+          },
+          {
+            "en": "The two main readings also leave two habits. From the reading through Yusuf (AS), in Ma'arif's explanation, comes care for the doubt in another person's heart, so that someone who once gave us a home is not left wondering. From the reading through the wife, in al-Qurtubi's explanation, comes telling the truth about someone who is absent, even when it costs the speaker her own good name. Both then leave the outcome with Allah, who does not guide the plot of the betrayers. We can ask Him to keep us honest with people who will never know.",
+            "bn": "প্রধান দুই পাঠ থেকে দুটি অভ্যাসও পাওয়া যায়। ইউসুফ (আঃ)-এর পাঠে, মাআরিফের ব্যাখ্যা ধরে, পাই অন্যের মনের সন্দেহের প্রতি খেয়াল: যিনি একদিন আমাকে ঘরে জায়গা দিয়েছিলেন, তিনি যেন ধোঁয়াশায় না থাকেন। আযীযের স্ত্রীর পাঠে, কুরতুবীর ব্যাখ্যা ধরে, পাই অনুপস্থিত মানুষের ব্যাপারে সত্য বলা, তাতে নিজের সুনাম গেলেও। দুই পাঠেই শেষ ফয়সালা আল্লাহর হাতে, যিনি খেয়ানতকারীদের চক্রান্তকে পথ দেখান না। যাঁরা কোনো দিন জানতেও পারবেন না, তাঁদের সঙ্গেও যেন আমরা সৎ থাকি, আল্লাহর কাছে সেই তাওফীক চাইতে পারি।"
+          }
+        ]
+      }
+    ]
+  },
   "12:53": {
     "sections": [
       {

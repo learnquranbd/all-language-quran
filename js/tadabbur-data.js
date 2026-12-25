@@ -65329,6 +65329,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah forgets nothing, but we do. Write down the knowledge, promises and debts entrusted to you, then go back to the page, have it checked, and act on it.",
     "lessonBn": "আল্লাহ কিছুই ভোলেন না, কিন্তু আমরা ভুলি। যে জ্ঞান, ওয়াদা আর ঋণ আপনার কাছে আমানত, তা লিখে রাখুন। তারপর সে লেখায় ফিরে আসুন, যাচাই করিয়ে নিন, আর সেই অনুযায়ী আমল করুন।"
+  },
+  "12:52": {
+    "reflectionEn": "The sentence names nobody. Someone wants someone else to know: I did not betray him while he was away. Readers have long differed over whose words these are, and the verse lets the question stand. The weight falls on the place where loyalty is tested. A person who is present can look, ask, object. A person who is absent has only our honesty: for their home, their money, their name in a conversation they will never hear. Then the verse adds that Allah does not guide the plot of betrayers. A scheme can look clever for years and still fall back on the one who made it. When someone who trusts me is out of sight, what do I do with that trust, and what do I say about them?",
+    "reflectionBn": "এ বাক্যে কারও নাম নেই। কেউ একজন চায়, আরেকজন জানুক: সে যখন ছিল না, আমি তার সঙ্গে খেয়ানত করিনি। কথাটা কার, তা নিয়ে বহুকাল ধরে মতভেদ আছে, আর আয়াত প্রশ্নটা খোলাই রাখে। ভারটা পড়ে অন্য জায়গায়, বিশ্বস্ততার পরীক্ষা যেখানে হয়। সামনে থাকা মানুষ দেখতে পারে, জিজ্ঞেস করতে পারে, আপত্তি করতে পারে। যে সামনে নেই, তার ভরসা শুধু আমাদের সততা: তার ঘর, তার টাকাপয়সা, এমন আলাপে তার নাম যা সে কোনো দিন শুনবে না। তারপর আয়াত বলে, আল্লাহ খেয়ানতকারীদের চক্রান্তকে পথ দেখান না। ফন্দি বছরের পর বছর চতুর মনে হতে পারে, শেষে ফিরে আসে তারই উপর যে তা এঁটেছিল। আমাকে বিশ্বাস করে এমন কেউ যখন চোখের আড়ালে, তখন সেই বিশ্বাসের সঙ্গে আমি কী করি? তার ব্যাপারে কী বলি?",
+    "pointsEn": [
+      "Who is trusting me right now with something they cannot check?",
+      "If the person I last spoke about had been standing in the room, which of my words would I have left out?",
+      "Is there a doubt about me in someone's heart that one honest conversation could lift?",
+      "Have I let an absent person carry blame that I know is not theirs?",
+      "What small scheme of mine still depends on nobody finding out?"
+    ],
+    "pointsBn": [
+      "এই মুহূর্তে কে আমার উপর এমন কিছু ছেড়ে দিয়েছে, যা সে নিজে যাচাই করতে পারবে না?",
+      "শেষবার যার কথা বলেছি, সে ঘরে দাঁড়িয়ে থাকলে আমার কোন কথাগুলো মুখে আসত না?",
+      "আমাকে নিয়ে কারও মনে কি এমন সন্দেহ আছে, যা একবার খোলা মনে কথা বললেই কেটে যেত?",
+      "যে দোষ তার নয় বলে আমি জানি, অনুপস্থিত কাউকে কি সেই দোষ বইতে দিয়েছি?",
+      "আমার কোন ছোট ফন্দিটা এখনো টিকে আছে শুধু কেউ জানে না বলে?"
+    ],
+    "lessonEn": "Be as loyal to people when they are away as when they are watching, in what you do and in what you say, because a betrayer's scheme has no guidance from Allah.",
+    "lessonBn": "মানুষ সামনে থাকলে যেমন, আড়ালে থাকলেও কাজে আর কথায় তেমনই বিশ্বস্ত থাকুন, কারণ খেয়ানতকারীর চক্রান্তকে আল্লাহ পথ দেখান না।"
   }
 };
 
