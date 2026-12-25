@@ -14123,6 +14123,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:187": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Pledge Allah Did Take",
+          "bn": "অঙ্গীকার, যা আল্লাহ সত্যিই নিয়েছিলেন"
+        },
+        "p": [
+          {
+            "en": "Wa-idh akhadha Allahu mithaqa alladhina utu al-kitab: and when Allah took the covenant of those who were given the Book. At-Tabari supplies the unspoken verb: remember this too, O Muhammad ﷺ, of these Jews and others of the People of the Book. As-Sa'di weighs the word mithaq, a covenant that is heavy and made firm. Then come its terms, la-tubayyinunnahu lin-nasi wa-la taktumunah: you shall make it clear to the people and not conceal it.",
+            "bn": "ওয়া ইয আখাযাল্লাহু মীসাকাল্লাযীনা ঊতুল কিতাব: আর যখন আল্লাহ তাদের অঙ্গীকার নিলেন, যাদের কিতাব দেওয়া হয়েছিল। না-বলা ক্রিয়াটি তাবারী বসিয়ে দেন: হে মুহাম্মাদ ﷺ, এই ইহুদি ও আহলে কিতাবের অন্যদের এ কথাও স্মরণ করুন। মীসাক শব্দের ওজন বুঝিয়ে দেন সা'দী। তাঁর মতে এ হলো ভারী ও পাকাপোক্ত অঙ্গীকার। এরপর আসে তার শর্ত, লাতুবাইয়িনুন্নাহূ লিন্নাসি ওয়ালা তাকতুমূনাহ: তোমরা মানুষের কাছে তা অবশ্যই স্পষ্ট করে বলবে, লুকাবে না।"
+          },
+          {
+            "en": "Four verses earlier another covenant was mentioned. In 3:183 some people said Allah had charged them not to believe any messenger until he brought an offering that fire would consume; the article on 3:183 and 3:184 examines that claim. Here the speaker is Allah, and the covenant He names tells them to speak. Heard in order, the two verses set what people claimed to have promised beside what they had promised in fact.",
+            "bn": "চারটি আয়াত আগে আরেক অঙ্গীকারের কথা এসেছিল। ৩:১৮৩ আয়াতে কিছু লোক বলেছিল, আল্লাহ নাকি তাদের বলে রেখেছেন, আগুনে খেয়ে ফেলে এমন কুরবানি না আনা পর্যন্ত কোনো রাসূলকে যেন না মানে। সে দাবির বিচার আছে ৩:১৮৩ ও ৩:১৮৪ আয়াতের প্রবন্ধে। এখানে বক্তা আল্লাহ, আর তিনি যে অঙ্গীকারের কথা বলেন, তাতে আছে মুখ খোলার আদেশ। পরপর শুনলে আয়াত দুটি পাশাপাশি রাখে মানুষের দাবি করা ওয়াদা আর তাদের আসল ওয়াদা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Pledge Was It",
+          "bn": "অঙ্গীকারটি ছিল কাদের"
+        },
+        "p": [
+          {
+            "en": "At-Tabari says the interpreters differed over who is meant. Some said the Jews in particular. Ibn 'Abbas (RA), in a report through Ibn Ishaq, names Finhas, Ashya' and rabbis like them, names met at 3:181 and 3:188. As-Suddi also names the Jews. In another report al-Hajjaj ibn Yusuf asked those sitting with him about the verse, and a man got up and took the question to Sa'id ibn Jubayr. They are Jews, he answered, and what had to be made clear was Muhammad ﷺ.",
+            "bn": "আয়াতে কাদের কথা বলা হয়েছে, তাবারী জানান, তা নিয়ে তাফসীরকারদের মতভেদ আছে। কেউ বলেছেন, বিশেষভাবে ইহুদিদের কথা। ইবন ইসহাকের সূত্রে আসা এক বর্ণনায় ইবন আব্বাস (রাঃ) ফিনহাস, আশইয়া ও তাদের মতো পণ্ডিতদের কথা বলেন। নামগুলো পাঠক ৩:১৮১ ও ৩:১৮৮ আয়াতের আলোচনায় পেয়েছেন। সুদ্দীও ইহুদিদের কথাই বলেন। আরেক বর্ণনায় আছে, হাজ্জাজ ইবন ইউসুফ তাঁর সঙ্গে বসা লোকদের আয়াতটি নিয়ে জিজ্ঞেস করলেন। একজন উঠে গিয়ে প্রশ্নটা রাখলেন সাঈদ ইবন জুবাইরের কাছে। তিনি বললেন, এরা ইহুদিরা, আর যা স্পষ্ট করার ছিল তা মুহাম্মাদ ﷺ-এর কথা।"
+          },
+          {
+            "en": "Others draw the circle wider. The Muyassar names Jews and Christians, given the Torah and the Injil to act on them and make clear what is in them. At-Tabari's own paraphrase speaks of the Jews and others of the People of the Book. Under others said, he records a reading that changes the shape of the covenant: asked by Sa'id ibn Jubayr, Ibn 'Abbas said that Allah took the covenant of the prophets over their peoples. What the prophets themselves pledged is the subject of 3:81 and 3:82.",
+            "bn": "অন্যরা পরিধিটা বড় করে দেখেন। মুয়াসসার ইহুদি ও খ্রিষ্টান দুই দলের নামই নেয়: তাদের তাওরাত ও ইনজীল দেওয়া হয়েছিল, যেন তারা তার ওপর আমল করে আর তাতে যা আছে মানুষকে স্পষ্ট করে বলে। তাবারীর নিজের ব্যাখ্যাতেও আছে ইহুদি ও আহলে কিতাবের অন্যদের কথা। ‘অন্যরা বলেছেন’ বলে তিনি আরও একটা মত আনেন, যেখানে অঙ্গীকারের চেহারাই বদলে যায়। সাঈদ ইবন জুবাইরের প্রশ্নে ইবন আব্বাস (রাঃ) বলেন, আল্লাহ নবীদের অঙ্গীকার নিয়েছিলেন তাঁদের কওমের ব্যাপারে। নবীরা নিজেরা যে অঙ্গীকার দিয়েছিলেন, তা ৩:৮১ ও ৩:৮২ আয়াতের বিষয়।"
+          },
+          {
+            "en": "A third group said it means everyone given knowledge of the religion. Al-Qurtubi reports from Qatada and al-Hasan that it concerns all who have been given knowledge of anything in the Book. As-Sa'di writes that Allah took it from everyone to whom He gave the Books and taught knowledge. Al-Qurtubi keeps two of the answers together: the verse follows on from the mention of the Jews and rebukes them, and along with that it is a general statement about them and others. This article chooses none of them.",
+            "bn": "আরেক দলের মতে, দ্বীনের ইলম যাকেই দেওয়া হয়েছে আয়াতটি তার সম্পর্কে। কুরতুবী কাতাদা ও হাসানের নামে জানান, কিতাবের কোনো কিছুর জ্ঞান যে-ই পেয়েছে, আয়াতটি তার বেলায়। সা'দী লেখেন, আল্লাহ যাদের কিতাব দিয়েছেন ও ইলম শিখিয়েছেন, সবার কাছ থেকেই এ অঙ্গীকার নিয়েছেন। কুরতুবী দুটি উত্তরকে একসঙ্গে রাখেন। আয়াতটি ইহুদিদের আলোচনার সঙ্গে যুক্ত এবং তাদের জন্য ভর্ৎসনা, আবার সেই সঙ্গে তাদের ও অন্যদের সবার জন্য সাধারণ কথা। এ প্রবন্ধ কোনো মত বেছে নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Had to Be Told",
+          "bn": "যে কথা জানানোর ছিল"
+        },
+        "p": [
+          {
+            "en": "Make it clear: make what clear? Al-Qurtubi gives two answers. The pronoun goes back to Muhammad ﷺ, though he has not been named in the sentence. Or, it is said, it goes back to the Book, and then making the Prophet's ﷺ matter clear is included, because it is in the Book. Ibn Jurayj, in at-Tabari, says what the covenant held: that Islam is the religion of Allah, which He made binding on His servants, and that they find Muhammad ﷺ written with them in the Torah and the Injil. That last phrase echoes 7:157.",
+            "bn": "‘তা’ স্পষ্ট করে বলবে। কী স্পষ্ট করে বলবে? কুরতুবী দুটি জবাব দেন। শব্দটি ফিরে যায় মুহাম্মাদ ﷺ-এর দিকে, যদিও বাক্যে তাঁর নাম আসেনি। অথবা, বলা হয়, তা ফেরে কিতাবের দিকে। তখনও নবী ﷺ-এর কথা জানানো এর ভেতরেই পড়ে, কারণ তাঁর কথা কিতাবেই আছে। অঙ্গীকারে কী ছিল, তাবারীতে ইবন জুরাইজ তা বলেন: ইসলামই আল্লাহর দ্বীন, যা তিনি বান্দাদের ওপর ফরজ করেছেন, আর তারা মুহাম্মাদ ﷺ-কে নিজেদের কাছে তাওরাত ও ইনজীলে লেখা পায়। শেষ কথাটিতে ৭:১৫৭ আয়াতের সুর শোনা যায়।"
+          },
+          {
+            "en": "Another report from Ibn 'Abbas ties this covenant to other places in the Qur'an. They had been told, he says, to follow the unlettered Prophet of 7:158. When Allah sent Muhammad ﷺ, He spoke the words of 2:40: fulfil My covenant, and I will fulfil yours. In Ibn 'Abbas's account that meant: affirm him, and you will find with Me what you love. Ibn Kathir gives the purpose. They were to speak of him among the people, so that people would be ready for him and follow him when Allah sent him.",
+            "bn": "ইবন আব্বাস (রাঃ)-এর আরেকটি বর্ণনা এ অঙ্গীকারকে কুরআনের অন্য জায়গার সঙ্গে জুড়ে দেয়। তিনি বলেন, ৭:১৫৮ আয়াতের উম্মী নবীকে অনুসরণ করার আদেশ তাদের দেওয়া হয়েছিল। তারপর আল্লাহ যখন মুহাম্মাদ ﷺ-কে পাঠালেন, তখন বললেন ২:৪০ আয়াতের কথা: তোমরা আমার অঙ্গীকার পূরণ করো, আমিও তোমাদের অঙ্গীকার পূরণ করব। ইবন আব্বাস (রাঃ)-এর বর্ণনায় এর মানে: তাঁকে সত্য বলে মানো, আমার কাছে তোমাদের পছন্দের জিনিস পাবে। উদ্দেশ্যটা বলেন ইবন কাসীর: তারা মানুষের মধ্যে তাঁর কথা বলবে, যেন সবাই তাঁর জন্য তৈরি থাকে, আর আল্লাহ তাঁকে পাঠালে তাঁর অনুসরণ করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Explaining While Hiding Nothing",
+          "bn": "কিছু না লুকিয়ে বোঝানো"
+        },
+        "p": [
+          {
+            "en": "At first the two verbs look like a single command said twice. Al-Qurtubi notices that the second is not built like the first: the verse does not say taktumunnahu. His reason is that this clause gives the state in which the first is to be done: you shall make it clear, not concealing. It is possible to conceal while explaining. A person can speak at length, say nothing false, and still leave out the part the listener most needed. This covenant closes that gap.",
+            "bn": "প্রথম দেখায় মনে হয়, ক্রিয়া দুটি একই আদেশ দুবার বলছে। কুরতুবী লক্ষ করেন, দ্বিতীয়টির গঠন প্রথমটির মতো নয়, আয়াতে তাকতুমুন্নাহূ বলা হয়নি। তাঁর মতে কারণটা এই যে, প্রথম কাজটি কোন অবস্থায় করতে হবে, দ্বিতীয় অংশ তা-ই জানায়: তোমরা স্পষ্ট করে বলবে, না লুকিয়ে। বোঝাতে বোঝাতেও লুকানো যায়। কেউ অনেকক্ষণ কথা বলতে পারে, একটাও মিথ্যা না বলে, তবু শ্রোতার সবচেয়ে দরকারি অংশটা বাদ রেখে যেতে পারে। এ অঙ্গীকার সেই ফাঁকটা বন্ধ করে দেয়।"
+          },
+          {
+            "en": "The verse is recited in two ways. At-Tabari reports that most reciters of Madinah and Kufah read with ta', you shall make it clear, as words Allah spoke to them; others read with ya', they shall make it clear, as a report about people who were absent. At-Tabari calls both sound, widespread and alike in meaning, so whoever recites either is right. His own preference is ya', because fa-nabadhuhu, they threw it, also speaks about them and not to them.",
+            "bn": "আয়াতটি পড়ার দুটি রীতি আছে। তাবারী জানান, মদীনা ও কূফার বেশির ভাগ কারী পড়েন ‘তা’ দিয়ে, তোমরা স্পষ্ট করে বলবে, অর্থাৎ আল্লাহ সরাসরি তাদের বলছেন। অন্যরা পড়েন ‘ইয়া’ দিয়ে, তারা স্পষ্ট করে বলবে, যেন সামনে নেই এমন লোকদের কথা জানানো হচ্ছে। তাবারীর মতে দুই পাঠই সহীহ, সুপ্রচলিত, অর্থেও এক। যে যেটা পড়ে, ঠিকই পড়ে। তাঁর নিজের পছন্দ ‘ইয়া’, কারণ ফানাবাযূহু, ‘তারা তা ছুড়ে ফেলল’, কথাটাও তাদের সম্পর্কে বলা, তাদের উদ্দেশে নয়।"
+          },
+          {
+            "en": "Al-Hasan's explanation, in at-Tabari, finds a further duty in the word. You shall speak the truth, he says, and you shall confirm it by action. Making clear then happens in speech, and again in the life behind the speech. People often learn what a teacher believes by watching him when the truth costs him something. What I explain in the morning and contradict by evening, I have half concealed myself.",
+            "bn": "তাবারীতে হাসানের ব্যাখ্যা এ শব্দের ভেতরে আরও একটা দায়িত্ব দেখায়। তিনি বলেন, তোমরা অবশ্যই সত্য কথা বলবে, আর আমল দিয়ে তা সত্য প্রমাণ করবে। তাহলে স্পষ্ট করার কাজটা হয় মুখে, আবার হয় মুখের পেছনের জীবনে। শিক্ষক কী বিশ্বাস করেন, মানুষ প্রায়ই তা শেখে তাঁকে দেখে, বিশেষ করে যখন সত্য মানতে গিয়ে তাঁর কিছু হারাতে হয়। সকালে যে কথা বোঝালাম আর সন্ধ্যায় তার উল্টো করলাম, তার অর্ধেক আমি নিজেই লুকিয়ে ফেললাম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Pledge Landed",
+          "bn": "অঙ্গীকার গিয়ে পড়ল কোথায়"
+        },
+        "p": [
+          {
+            "en": "Fa-nabadhuhu wara'a zuhurihim: but they threw it behind their backs. At-Tabari calls this a likeness for their failing to uphold the covenant and leaving off acting on it. Al-Qurtubi explains nabdh as casting away, and says behind their backs heightens it. The same words come at 2:101, and the article there tells how at-Tabari explains the picture, how ash-Sha'bi explained it by people who had not stopped reading, and what Sufyan ibn 'Uyaynah said about silk and gold.",
+            "bn": "ফানাবাযূহু ওয়ারাআ যুহূরিহিম: কিন্তু তারা তা পিঠের পেছনে ছুড়ে ফেলল। তাবারী বলেন, এটি একটি উপমা। তারা অঙ্গীকারের দায়িত্ব পালন করেনি, তার ওপর আমল ছেড়ে দিয়েছে। কুরতুবীর ব্যাখ্যায় নাবয মানে ছুড়ে ফেলা, আর ‘পিঠের পেছনে’ কথাটা সেই ফেলে দেওয়াকে আরও জোরালো করে। ২:১০১ আয়াতেও একই শব্দগুলো আছে। তাবারী এ ছবির কী ব্যাখ্যা দেন, শা'বী কীভাবে একে এমন লোকদের কথা দিয়ে বোঝান যারা পড়া ছাড়েনি, আর রেশম ও সোনা নিয়ে সুফিয়ান ইবন উয়াইনা কী বলেছেন, সবই সেখানকার প্রবন্ধে আছে।"
+          },
+          {
+            "en": "What changes here is the thing thrown. At 2:101 it is the Book of Allah. Here, says Ibn Jurayj, they threw away the covenant. At-Tabari spells it out: they left Allah's command, broke the pledge, concealed the matter of the Prophet ﷺ and denied him. As-Sa'di says they paid such pledges no regard. Few promises are broken with an announcement. Most are set down behind us, and after a while we stop turning round to look.",
+            "bn": "এখানে বদলেছে ছুড়ে ফেলা জিনিসটা। ২:১০১ আয়াতে তা ছিল আল্লাহর কিতাব। এখানে, ইবন জুরাইজ বলেন, তারা ছুড়ে ফেলেছে অঙ্গীকার। তাবারী খুলে বলেন: তারা আল্লাহর আদেশ ছেড়ে দিল, অঙ্গীকার ভাঙল, নবী ﷺ-এর কথা লুকাল, তাঁকে অস্বীকার করল। সা'দী বলেন, এসব অঙ্গীকারকে তারা কোনো গুরুত্বই দেয়নি। ঘোষণা দিয়ে ওয়াদা ভাঙে খুব কম মানুষ। বেশির ভাগ ওয়াদা আমরা পেছনে নামিয়ে রাখি, তারপর একসময় ফিরে তাকানোও বন্ধ করে দিই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Silence Was Paid",
+          "bn": "চুপ থাকার মজুরি"
+        },
+        "p": [
+          {
+            "en": "Wa-shtaraw bihi thamanan qalila: and they bought with it a small price. What was it? Al-Baghawi says food and bribes. As-Suddi says they took what greed wanted and concealed the name of Muhammad ﷺ. As-Sa'di looks at what came to them, if anything came: some positions of leadership, and paltry wealth from followers who put their desires before the truth. At-Tabari calls it a mean, scant return from the goods of this world. Other views of the price are in the article on 2:41.",
+            "bn": "ওয়াশতারাও বিহী সামানান কালীলা: আর তার বদলে তারা কিনল সামান্য মূল্য। কী ছিল সেটা? বাগাভী বলেন, খাবারদাবার আর ঘুষ। সুদ্দী বলেন, লোভের জিনিস তারা নিয়েছে, আর মুহাম্মাদ ﷺ-এর নাম লুকিয়েছে। সা'দী দেখেন আদৌ কী জুটেছিল, যদি কিছু জুটে থাকে: কিছু নেতৃত্বের পদ আর তুচ্ছ সম্পদ, এমন অনুসারীদের কাছ থেকে যারা সত্যের আগে রাখে নিজের খেয়ালখুশি। তাবারীর ভাষায়, দুনিয়ার সামগ্রী থেকে নগণ্য, অল্প এক বিনিময়। মূল্য নিয়ে অন্য মতগুলো আছে ২:৪১ আয়াতের প্রবন্ধে।"
+          },
+          {
+            "en": "Small is measured against what was given up. Ibn Kathir says they took something slight in place of the good they had been promised in this world and the next, and he calls it a wretched bargain. As-Sa'di agrees: making the truth clear holds lasting happiness and every good of religion and of this life, and they turned from it to the meanest of returns. Fa-bi'sa ma yashtarun: how wretched is what they buy. At-Tabari hears the blame falling on the purchase itself, in which the covenant was wasted and the Book changed.",
+            "bn": "সামান্য কথাটা বোঝা যায় কী ছেড়ে দেওয়া হলো তা দেখলে। ইবন কাসীর বলেন, দুনিয়া ও আখিরাতের যে কল্যাণের ওয়াদা তাদের দেওয়া হয়েছিল, তার বদলে তারা নিল তুচ্ছ কিছু। তিনি একে বলেন মন্দ সওদা। সা'দীও একই কথা বলেন। সত্যকে স্পষ্ট করার মধ্যে আছে চিরস্থায়ী সৌভাগ্য, আছে দ্বীন ও দুনিয়ার কল্যাণ। তারা তা থেকে মুখ ফিরিয়ে নিল সবচেয়ে হীন বিনিময়। ফাবি'সা মা ইয়াশতারূন: কত মন্দ তারা যা কেনে। তাবারীর মতে দোষটা এই কেনারই, যাতে অঙ্গীকার নষ্ট হলো আর কিতাব বদলে গেল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Treasure Never Spent From",
+          "bn": "যে ধনভাণ্ডার থেকে খরচ হয় না"
+        },
+        "p": [
+          {
+            "en": "Qatada, in at-Tabari, draws the duty from the verse: whoever knows something should teach it, and beware of concealing knowledge, for concealing it is ruin. Then he passes on sayings people used to repeat. Knowledge that is not spoken is like a treasure that is not spent from, and wisdom that does not come out is like a standing idol that neither eats nor drinks. Blessed is a scholar who speaks, and blessed is a listener who takes it in.",
+            "bn": "তাবারীতে কাতাদা আয়াত থেকে দায়িত্বটা বের করে আনেন: যে কিছু জানে, সে যেন তা শেখায়। ইলম লুকানো থেকে সাবধান, কারণ তা ধ্বংস। এরপর তিনি লোকমুখে চলা কিছু কথা শোনান। যে ইলম মুখে আসে না, তা সেই ধনভাণ্ডারের মতো যা থেকে খরচ করা হয় না। আর যে হিকমত বের হয় না, তা দাঁড়িয়ে থাকা মূর্তির মতো, খায়ও না, পানও করে না। সৌভাগ্য সেই আলেমের যিনি কথা বলেন, সৌভাগ্য সেই শ্রোতার যে মনে গেঁথে নেয়।"
+          },
+          {
+            "en": "The same statement carries a caution in the other direction: no man should force himself to speak of what he has no knowledge of. So the verse is no licence to pronounce on everything. Muhammad ibn Ka'b, in al-Qurtubi, holds both sides together: it is not lawful for a scholar to keep silent upon his knowledge, nor for the ignorant to keep silent upon his ignorance. A verse stands beside each side there: this verse for the scholar, and for whoever does not know, the words of 16:43 and 21:7, ask the people of the Reminder if you do not know.",
+            "bn": "কাতাদার সেই কথাতেই উল্টো দিকের সাবধানবাণীও আছে: যে বিষয়ে জ্ঞান নেই, কেউ যেন জোর করে তা নিয়ে বলতে না যায়। তাই সব বিষয়ে রায় দেওয়ার অনুমতি এ আয়াত দেয় না। কুরতুবীতে মুহাম্মাদ ইবন কা'ব দুই দিক একসঙ্গে ধরে রাখেন: আলেমের জন্য নিজের ইলম নিয়ে চুপ থাকা জায়েয নয়, অজ্ঞ মানুষের জন্যও নিজের অজ্ঞতা নিয়ে চুপ থাকা জায়েয নয়। সেখানে দুই দিকের পাশেই আয়াত আছে। আলেমের জন্য এ আয়াত, আর যে জানে না তার জন্য ১৬:৪৩ ও ২১:৭ আয়াতের কথা: না জানলে জিকিরওয়ালাদের জিজ্ঞেস করো।"
+          },
+          {
+            "en": "Al-Baghawi and al-Qurtubi both tell how al-Hasan ibn 'Umara asked az-Zuhri for hadith and heard that he had given up narrating. So he passed on to him instead a saying relayed from 'Ali (RA): Allah did not bind the ignorant to learn until He had bound the scholars to teach. Az-Zuhri then narrated forty hadith to him. Neither commentator grades the story, so the saying stands here only as a relayed report.",
+            "bn": "বাগাভী ও কুরতুবী দুজনেই একটা ঘটনা বলেন। হাসান ইবন উমারা যুহরীর কাছে হাদীস শুনতে চাইলেন। শুনলেন, যুহরী হাদীস বর্ণনা ছেড়ে দিয়েছেন। তখন তিনি নিজেই যুহরীকে আলী (রাঃ) থেকে বর্ণিত একটা কথা শোনালেন: আল্লাহ অজ্ঞদের কাছ থেকে শেখার অঙ্গীকার নেননি, যতক্ষণ না আলেমদের কাছ থেকে শেখানোর অঙ্গীকার নিয়েছেন। যুহরী তখন তাঁকে চল্লিশটি হাদীস শোনালেন। দুই তাফসীরকারের কেউ ঘটনাটির মান বলেননি, তাই কথাটা এখানে শুধু একটা বর্ণনা হিসেবেই রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Warning to Our Own Scholars",
+          "bn": "সতর্কবার্তা আমাদের আলেমদের জন্যও"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. Where the commentators name Jews or Christians, the verse describes what some who held the earlier Books did with a pledge, in a particular time. It licenses nothing against any Jew or Christian, or against any person or community, living today. The same surah draws a distinction of its own twelve verses later: 3:199 speaks of those among the People of the Book who believe, humble before Allah, and who do not exchange His signs for a small price. The phrase that blames the trade here is the phrase that clears them there.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। তাফসীরকারেরা যেখানে ইহুদি বা খ্রিষ্টানদের নাম নেন, সেখানে আয়াতটি বলে আগের কিতাবের কিছু ধারক নির্দিষ্ট এক সময়ে অঙ্গীকারের সঙ্গে কী করেছিল। আজকের কোনো ইহুদি বা খ্রিষ্টানের বিরুদ্ধে, কিংবা আজ বেঁচে থাকা কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে, এ আয়াত কিছুরই অনুমতি দেয় না। একই সূরা বারোটি আয়াত পরে নিজেই পার্থক্য করে দেয়। ৩:১৯৯ বলে আহলে কিতাবের এমন মানুষদের কথা, যারা ঈমান রাখে, আল্লাহর সামনে বিনীত, আর তাঁর আয়াতের বদলে সামান্য মূল্য নেয় না। যে কথা এখানে লেনদেনটাকে দোষ দেয়, সেখানে সে কথাই তাদের দোষমুক্ত করে।"
+          },
+          {
+            "en": "Ibn Kathir turns the verse towards the scholars. It holds a warning for them, he writes, not to walk the same road, or what struck those people will strike them. They should give out the beneficial knowledge in their hands and conceal none of it. He then cites the hadith of the bridle of fire. Its wording and grading, Abu Hurayrah's reason for narrating so much, and when silence for a listener's sake is not concealment are all in the article on 2:159 and 2:160. Beyond these, the commentaries read here attach to this verse only the report of Ibn 'Abbas told at 3:188.",
+            "bn": "ইবন কাসীর আয়াতটিকে ঘুরিয়ে ধরেন আলেমদের দিকে। তিনি লেখেন, এতে আলেমদের জন্য সতর্কবার্তা আছে, তাঁরা যেন ওদের পথে না হাঁটেন, নইলে ওদের যা হয়েছে তাঁদেরও তা-ই হবে। হাতে থাকা উপকারী ইলম তাঁরা যেন বিলিয়ে দেন, কিছুই না লুকান। এরপর তিনি আগুনের লাগামের হাদীসটি আনেন। তার ভাষা ও মান, আবু হুরায়রা (রাঃ) কেন এত হাদীস বর্ণনা করতেন, আর শ্রোতার ভালোর জন্য কখন চুপ থাকা লুকানো নয়, সবই আছে ২:১৫৯ ও ২:১৬০ আয়াতের প্রবন্ধে। এর বাইরে এখানে পড়া তাফসীরগুলো এ আয়াতের সঙ্গে জুড়েছে শুধু ইবন আব্বাস (রাঃ)-এর সেই বর্ণনা, যা ৩:১৮৮ আয়াতের আলোচনায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Someone Needs to Know",
+          "bn": "কারও যখন জানা দরকার"
+        },
+        "p": [
+          {
+            "en": "When does the duty fall? People must be told what they need of what Allah has taught, as-Sa'di says, without miserliness, above all when they ask, or when something happens that calls for it. He also describes the people who kept the covenant. They taught others seeking their Lord's pleasure, out of compassion for His creation, and in fear of the sin of concealing. The middle motive makes teaching an act of care, and leaves no room for explaining in order to win or to shame.",
+            "bn": "দায়িত্বটা কখন এসে পড়ে? সা'দী বলেন, আল্লাহর শেখানো যে জিনিস মানুষের দরকার, তা জানাতে হবে, কৃপণতা করা যাবে না। বিশেষ করে মানুষ যখন জিজ্ঞেস করে, কিংবা এমন কিছু ঘটে যাতে বলা জরুরি হয়ে পড়ে। যাঁরা অঙ্গীকার রেখেছেন, তাঁদের কথাও তিনি বলেন। তাঁরা মানুষকে শিখিয়েছেন রবের সন্তুষ্টি চেয়ে, সৃষ্টির প্রতি দরদ থেকে, আর লুকানোর গুনাহের ভয়ে। মাঝের কারণটায় শেখানো হয়ে ওঠে দরদের কাজ, তর্কে জেতা বা কাউকে লজ্জা দেওয়ার সুযোগ থাকে না।"
+          },
+          {
+            "en": "Most of us are not scholars. Still, we know something that a person near us needs: a supplication they have forgotten, a verse that would ease a fear, a fact about a sale that the buyer ought to hear. I can ask what has kept me quiet, and name that small price honestly: comfort, a customer, a friend's good mood. Then I can say the true thing gently to whoever needs it, as far as I know it. Where my knowledge ends, I can admit it, and go with them to someone who knows.",
+            "bn": "আমরা বেশির ভাগই আলেম নই। তবু কাছের কারও দরকারি কিছু না কিছু আমরা জানি: ভুলে যাওয়া একটা দুআ, এমন একটা আয়াত যা কারও ভয় কমাতে পারে, কিংবা কেনাবেচার এমন একটা কথা যা ক্রেতার জানা উচিত। কী আমাকে চুপ রেখেছে, নিজেকে জিজ্ঞেস করতে পারি, আর সেই সামান্য মূল্যের নামটা সততার সঙ্গে নিতে পারি: আরাম, খদ্দের, বন্ধুর ভালো মেজাজ। তারপর যার দরকার তাকে সত্য কথাটা নরম করে বলতে পারি, যতটুকু জানি ততটুকুই। আমার জানা যেখানে শেষ, সেখানে তা স্বীকার করি, আর তাকে সঙ্গে নিয়ে এমন কারও কাছে যাই যিনি জানেন।"
+          }
+        ]
+      }
+    ]
+  },
   "3:188": {
     "sections": [
       {

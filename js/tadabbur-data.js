@@ -59833,6 +59833,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Care more about where you stand with Allah than where people place you: He sees every deed, so add a good one today and leave other people's ranks to Him.",
     "lessonBn": "মানুষ আপনাকে কোথায় বসায় তার চেয়ে আল্লাহর কাছে আপনি কোথায় দাঁড়িয়ে, সেটাই বড় করে দেখুন। তিনি প্রতিটি আমল দেখেন। তাই আজ একটা ভালো কাজ যোগ করুন, আর অন্যের মর্যাদার হিসাব তাঁর হাতে ছেড়ে দিন।"
+  },
+  "3:187": {
+    "reflectionEn": "Allah took a solemn pledge from people who had been given His Book: make it plain to everyone, and hide nothing. They let the pledge drop behind them and took something small in its place. Reading that, I look at my own silences. Perhaps I knew something that would have cost a friend money, so I did not say it. Perhaps a question made the room uneasy, so I gave half an answer. What did I get for it? A smoother evening, an easy friendship, a little approval. The price is always small, and it always comes quickly. What I gave away was larger, because someone went home without a truth they needed. Whatever I have truly learned was never meant for me alone. Others have a right in it.",
+    "reflectionBn": "যাদের হাতে আল্লাহর কিতাব দেওয়া হয়েছিল, তাদের কাছ থেকে তিনি পাকা অঙ্গীকার নিয়েছিলেন: সবার কাছে তা স্পষ্ট করে বলবে, কিছু লুকাবে না। অঙ্গীকারটা তারা পেছনে ফেলে দিল, বদলে নিল সামান্য কিছু। পড়তে পড়তে নিজের চুপ থাকাগুলোর দিকে তাকাই। হয়তো এমন একটা কথা জানতাম যা বললে বন্ধুর টাকা যেত, তাই বলিনি। হয়তো একটা প্রশ্নে ঘরের সবাই অস্বস্তিতে পড়েছিল, তাই অর্ধেক উত্তর দিয়েছি। বদলে কী পেলাম? নির্ঝঞ্ঝাট একটা সন্ধ্যা, সহজ বন্ধুত্ব, একটু বাহবা। দামটা সব সময় সামান্যই হয়, আর হাতে আসে খুব তাড়াতাড়ি। যা দিয়ে দিলাম তা অনেক বড়, কারণ একজন মানুষ দরকারি সত্যটা না জেনেই বাড়ি ফিরল। যা সত্যিই শিখেছি, তা শুধু আমার জন্য আসেনি। তাতে অন্যদেরও হক আছে।",
+    "pointsEn": [
+      "What do I know from Allah's Book that someone near me needs, and why have I not told them yet?",
+      "The last time I kept quiet about something true, what did my silence earn me?",
+      "Do I ever give half an answer because the other half would not be welcome?",
+      "When I do not know, do I say so and go and ask, or do I guess aloud?",
+      "Which truth that I explain to others is still missing from what I do?"
+    ],
+    "pointsBn": [
+      "আল্লাহর কিতাবের কোন কথাটা আমি জানি, যা আমার কাছের কারও দরকার? এখনো তাকে বলিনি কেন?",
+      "শেষবার যখন একটা সত্য কথা চেপে গেছি, চুপ থেকে আমি কী পেয়েছিলাম?",
+      "বাকি অর্ধেক কারও ভালো লাগবে না ভেবে আমি কি কখনো অর্ধেক উত্তর দিই?",
+      "না জানলে কি আমি সেটা স্বীকার করে কাউকে জিজ্ঞেস করি, নাকি আন্দাজে বলে দিই?",
+      "অন্যকে যে সত্য বোঝাই, তার কোনটা আমার নিজের কাজে এখনো নেই?"
+    ],
+    "lessonEn": "Share plainly what you truly know of Allah's guidance, admit what you do not know, and never let comfort, money or approval buy your silence.",
+    "lessonBn": "আল্লাহর হেদায়েতের যতটুকু সত্যিই জানেন তা স্পষ্ট করে বলুন, না জানলে স্বীকার করুন, আর আরাম, টাকা বা বাহবার দামে কখনো নিজের মুখ বন্ধ রাখবেন না।"
   }
 };
 
