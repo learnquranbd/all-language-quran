@@ -60393,6 +60393,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Believe in every messenger because Allah sent him, and hold to all that came from Him; leave the verdict on people to Allah, and examine your own reasons first.",
     "lessonBn": "আল্লাহ পাঠিয়েছেন বলেই প্রত্যেক রসূলকে মানুন, আর তাঁর কাছ থেকে যা এসেছে তার সবটুকু ধরে রাখুন। মানুষের রায় আল্লাহর হাতে ছেড়ে দিন, আগে যাচাই করুন নিজের কারণগুলো।"
+  },
+  "4:94": {
+    "reflectionEn": "Someone offers you peace. You do not know him, you have a reason to doubt him, and you may even gain something if he turns out to be false. That is the moment this verse steps into. Twice it says: make sure. It forbids one sentence, you are not a believer, because that sentence claims to see what only Allah sees. Then it points to two things we would rather not look at. One is what we want: the passing goods that make another person's guilt so easy to believe. The other is who we were before Allah was kind to us. Nobody opened our hearts to check. We were taken at our word, and given time. Can I give that to someone else?",
+    "reflectionBn": "কেউ আপনাকে সালাম দিল। আপনি তাকে চেনেন না, তাকে সন্দেহ করার একটা কারণও আছে। এমনকি সে মিথ্যুক প্রমাণিত হলে হয়তো আপনার কিছু লাভও হয়। ঠিক এই মুহূর্তে এসে দাঁড়ায় আয়াতটি। দুবার বলে: নিশ্চিত হয়ে নাও। আর একটি কথা মুখে আনতে নিষেধ করে: তুমি মুমিন নও। কারণ এ কথা যে বলে, সে এমন কিছু দেখার দাবি করে যা কেবল আল্লাহ দেখেন। এরপর আয়াতটি এমন দুটি জিনিস দেখায়, যেদিকে আমরা তাকাতে চাই না। এক, আমরা কী চাই: সেই ক্ষণস্থায়ী সম্পদ, যার টানে অন্যের দোষ বিশ্বাস করা এত সহজ হয়ে যায়। দুই, আল্লাহ দয়া করার আগে আমরা কেমন ছিলাম। কেউ আমাদের বুক চিরে যাচাই করেনি। আমাদের মুখের কথাই মেনে নেওয়া হয়েছিল, সময়ও দেওয়া হয়েছিল। এই সুযোগটুকু কি আমি অন্য কাউকে দিতে পারি?",
+    "pointsEn": [
+      "Whose faith or sincerity have I judged on a suspicion, and what do I actually know?",
+      "The last time I believed the worst about someone, did I stand to gain anything from it being true?",
+      "What was I like before Allah guided me to what I now find easy, and who was patient with me then?",
+      "When someone greets me, do I answer the greeting, or the motive I imagine behind it?",
+      "Which unclear matter this week should I look into before I speak or act on it?"
+    ],
+    "pointsBn": [
+      "কার ঈমান বা আন্তরিকতা নিয়ে আমি শুধু সন্দেহের উপর রায় দিয়ে ফেলেছি? আসলে আমি কতটুকু জানি?",
+      "শেষবার যখন কারও সম্পর্কে সবচেয়ে খারাপটা বিশ্বাস করেছিলাম, কথাটা সত্যি হলে কি আমার কোনো লাভ ছিল?",
+      "আজ যা আমার কাছে সহজ, আল্লাহ সেদিকে পথ দেখানোর আগে আমি কেমন ছিলাম? তখন কে আমার সঙ্গে ধৈর্য ধরেছিল?",
+      "কেউ সালাম দিলে আমি কি সালামের জবাব দিই, নাকি তার পেছনে যে মতলব কল্পনা করি, তার জবাব দিই?",
+      "এ সপ্তাহে কোন ঘোলাটে বিষয়টা নিয়ে কথা বলার বা কিছু করার আগে আমার খোঁজ নেওয়া দরকার?"
+    ],
+    "lessonEn": "Take people at the word they offer you, leave their hearts to Allah, and make sure before you act, remembering that you too once stood where they stand.",
+    "lessonBn": "মানুষ মুখে যা জানায় তা মেনে নিন, তার মনের খবর আল্লাহর হাতে ছেড়ে দিন, আর কিছু করার আগে নিশ্চিত হয়ে নিন। মনে রাখুন, সে আজ যেখানে, একদিন আপনিও সেখানেই ছিলেন।"
   }
 };
 

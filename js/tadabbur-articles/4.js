@@ -8011,6 +8011,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:94": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Greeting Met With Suspicion",
+          "bn": "সালামের জবাবে সন্দেহ"
+        },
+        "p": [
+          {
+            "en": "The two verses before this one deal with what follows when a believer's life has been taken, by mistake (4:92) or on purpose (4:93). This verse steps back to the minute before, when nothing has happened yet and a man stands before them with a greeting on his lips. Make sure, it tells the believers travelling in Allah's way. Do not say to one who offers you peace, you are not a believer, seeking the goods of this life.",
+            "bn": "এর আগের দুই আয়াতে কথা হচ্ছিল কোনো মুমিনের প্রাণ চলে যাওয়ার পরে কী হবে তা নিয়ে, ভুলে (৪:৯২) কিংবা জেনেশুনে (৪:৯৩)। এ আয়াত ফিরে যায় তার আগের মুহূর্তে। তখনো কিছু ঘটেনি, একজন মানুষ সামনে দাঁড়িয়ে আছে, মুখে সালাম। আল্লাহর পথে সফরে বের হওয়া মুমিনদের বলা হচ্ছে, নিশ্চিত হয়ে নাও। যে তোমাদের সালাম দেয়, দুনিয়ার জীবনের সম্পদের খোঁজে তাকে বোলো না, তুমি মুমিন নও।"
+          },
+          {
+            "en": "Al-Bukhari (4591) gives the scene from Ibn 'Abbas (RA): 'Regarding the Verse: \"And say not to anyone who offers you peace (by accepting Islam), You are not a believer.\" There was a man amidst his sheep. The Muslims pursued him, and he said (to them) \"Peace be on you.\" But they killed him and took over his sheep. Thereupon Allah revealed in that concern, the above Verse up to:-- \"...seeking the perishable good of this life.\" (4.94) i.e. those sheep.'",
+            "bn": "দৃশ্যটা বুখারী (৪৫৯১) এনেছেন ইবনে আব্বাস (রাঃ)-এর মুখে: 'যে তোমাদের সালাম দেয় তাকে বোলো না, তুমি মুমিন নও, এ আয়াত প্রসঙ্গে। এক লোক তার ভেড়ার পালের মধ্যে ছিল। মুসলিমরা তার পিছু নিয়ে তাকে ধরে ফেললেন। সে বলল, আসসালামু আলাইকুম। কিন্তু তাঁরা তাকে হত্যা করলেন আর তার পাল নিয়ে নিলেন। তখন এ ব্যাপারেই আল্লাহ আয়াতটি নাযিল করলেন, দুনিয়ার জীবনের ক্ষণস্থায়ী সম্পদের খোঁজে (৪.৯৪), এ পর্যন্ত। অর্থাৎ ওই ভেড়াগুলো।' (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "Muslim (3025) has the same account from him. At-Tirmidhi (3030) has it from him by another route and calls it hasan. There the man is from Banu Sulaym, and the thought behind the deed is spoken aloud: they told one another that he had greeted them only to protect himself from them. They had heard his words, and they answered a motive they could not see.",
+            "bn": "মুসলিমেও (৩০২৫) তাঁর থেকেই একই বিবরণ আছে। তিরমিযী (৩০৩০) তাঁর থেকেই অন্য এক সূত্রে এনেছেন এবং হাসান বলেছেন। সেখানে লোকটি বনু সুলাইমের, আর কাজের পেছনের ভাবনাটাও মুখে উচ্চারিত: তাঁরা একে অন্যকে বলেছিলেন, লোকটা কেবল নিজেকে বাঁচাতেই সালাম দিয়েছে। শুনেছিলেন তাঁরা মুখের কথা, আর জবাব দিয়েছিলেন এমন এক উদ্দেশ্যের, যা তাঁদের দেখার উপায় ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Story Was It?",
+          "bn": "ঘটনাটা আসলে কার"
+        },
+        "p": [
+          {
+            "en": "The reports do not agree on who the man was, or who struck him. Besides this shepherd, at-Tabari relays accounts from Ibn 'Umar (RA), Qatada, as-Suddi, Sa'id ibn Jubayr and Ibn Zayd, and they differ over the names, the tribe and the man's words: a greeting, I am a Muslim, or the testimony of faith. Al-Qurtubi lists the names, then suggests that these events perhaps fell close together and the verse came down about all of them. Ma'arif al-Qur'an says scholars see no contradiction here. This article names none of the men, since the verse names none.",
+            "bn": "লোকটি কে ছিল, আর কে তাকে আঘাত করেছিল, তা নিয়ে বর্ণনাগুলো একমত নয়। এই রাখালের বিবরণ ছাড়াও তাবারী ইবনে উমর (রাঃ), কাতাদা, সুদ্দী, সাঈদ ইবনে জুবাইর ও ইবনে যায়েদের বর্ণনা আনেন। নাম, গোত্র আর লোকটির মুখের কথা, সবখানেই অমিল। কোথাও সে সালাম দিয়েছিল, কোথাও বলেছিল আমি মুসলিম, কোথাও কালিমার সাক্ষ্য দিয়েছিল। কুরতুবী নামগুলো একে একে লেখেন, তারপর বলেন, ঘটনাগুলো হয়তো কাছাকাছি সময়ে ঘটেছিল, আর আয়াতটি নাযিল হয়েছিল সবগুলো নিয়েই। মাআরিফুল কুরআন জানায়, আলেমরা এখানে কোনো বিরোধ দেখেন না। এ লেখায় ওই মানুষদের কারও নাম নেই, কারণ আয়াতও কারও নাম নেয়নি।"
+          },
+          {
+            "en": "The verse opens with O you who have believed, and it says that to the very people it corrects. Ma'arif al-Qur'an observes that an admonition was judged enough, because the Companions did not yet know the rule clearly. Al-Qurtubi says something close: these were the early days of Islam, and they had taken the man's words for a shield against the weapon. A reader should keep the same courtesy. The verse was teaching them, and through them us. It gives nobody a reason to speak ill of them.",
+            "bn": "আয়াতের শুরু, হে যারা ঈমান এনেছ। যাদের ভুল ধরানো হচ্ছে, ডাকটা তাদেরই। মাআরিফুল কুরআন জানায়, এখানে উপদেশটুকুই যথেষ্ট ধরা হয়েছে, কারণ বিধানটা সাহাবিদের কাছে তখনো পরিষ্কার ছিল না। কুরতুবীর কথাও কাছাকাছি: তখন ইসলামের শুরুর দিক, আর তাঁরা ভেবেছিলেন লোকটি অস্ত্রের ভয়ে কথাটাকে ঢাল বানিয়েছে। পাঠকেরও একই আদব রাখা উচিত। আয়াতটি তাঁদের শেখাচ্ছিল, আর তাঁদের মাধ্যমে আমাদের। তাঁদের নিয়ে মন্দ কথা বলার কোনো সুযোগ এতে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Slow Down, Then Find Out",
+          "bn": "আগে থামুন, তারপর খোঁজ নিন"
+        },
+        "p": [
+          {
+            "en": "The verb for setting out is darabtum. Al-Qurtubi explains darb as travelling through the land, for trade, for war or for anything else. At-Tabari reads it here as travelling for Allah to strive against His enemies. Then comes fa-tabayyanu. Go slowly, he explains, before taking the life of anyone whose case is unclear to you, when you know neither the truth of his Islam nor of his disbelief, and do not hurry.",
+            "bn": "সফরে বের হওয়ার ক্রিয়াটি দারাবতুম। কুরতুবী বলেন, দারব মানে জমিনে পথ চলা, তা ব্যবসা, যুদ্ধ বা অন্য যে কাজেই হোক। তাবারীর মতে এখানে অর্থ, আল্লাহর জন্য তাঁর শত্রুদের বিরুদ্ধে জিহাদের পথে চলা। এরপর আসে ফাতাবাইয়ানূ। তাবারী বুঝিয়ে দেন: যার ব্যাপার তোমাদের কাছে ঘোলাটে, যার ইসলাম বা কুফর কোনোটার সত্যতাই তোমরা জানো না, তার প্রাণ নেওয়ার আগে ধীরে চলো, তাড়াহুড়া কোরো না।"
+          },
+          {
+            "en": "The word has two readings, as in 49:6, whose article sets them out. Here al-Baghawi names Hamza and al-Kisa'i for fa-tathabbatu, hold steady, and the rest for fa-tabayyanu, make it clear. At-Tabari calls both well known and the same in meaning, so whoever recites either is right. Al-Qurtubi hears a little more in the second, because a person may hold steady and still not make the matter clear. Put simply, not striking in haste is half of the command, and going to learn the truth is the other half.",
+            "bn": "শব্দটির দুটি কিরাআত আছে, যেমন আছে ৪৯:৬ আয়াতেও। সেখানকার লেখায় তা খুলে বলা হয়েছে। এখানে বাগাভী জানান, হামযা ও কিসাঈ পড়েন ফাতাসাব্বাতূ, স্থির থাকো। বাকিরা পড়েন ফাতাবাইয়ানূ, পরিষ্কার করে নাও। তাবারীর মতে দুটোই সুপরিচিত, অর্থও একই, তাই যে যেটাই পড়ুক, ঠিক পড়ে। কুরতুবী দ্বিতীয়টিতে একটু বেশি জোর পান, কারণ মানুষ স্থির থেকেও বিষয়টা পরিষ্কার না করতে পারে। সোজা কথায়, তাড়াহুড়া করে আঘাত না করা হুকুমের অর্ধেক, আর সত্যটা জানতে যাওয়া বাকি অর্ধেক।"
+          },
+          {
+            "en": "Why mention a journey at all? Al-Qurtubi answers that making sure before taking a life is owed at home and on the road alike, without disagreement, and that the journey is named only because the event happened during travel. Ma'arif al-Qur'an agrees, and adds another possible reason: doubts come up more easily in places we have never visited than in a town where people and things are familiar. The rule itself, it says, is general: do not act on a matter without looking into it.",
+            "bn": "তাহলে সফরের কথা আলাদা করে বলা কেন? কুরতুবীর জবাব, কারও প্রাণ নেওয়ার আগে নিশ্চিত হওয়া ঘরে-সফরে সমান ওয়াজিব, এতে কোনো দ্বিমত নেই। সফরের উল্লেখ এসেছে শুধু এজন্য যে ঘটনাটা সফরেই ঘটেছিল। মাআরিফুল কুরআনও তা-ই বলে, সঙ্গে আরেকটি সম্ভাব্য কারণ যোগ করে। নিজের শহরে মানুষ আর পরিবেশ চেনা, কিন্তু অচেনা জায়গায় সন্দেহ সহজে জাগে। বিধানটা অবশ্য সবার জন্য, সব সময়ের: খোঁজ না নিয়ে কোনো ব্যাপারে পদক্ষেপ নেওয়া চলবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Alif Between Two Readings",
+          "bn": "মাঝখানে শুধু একটি আলিফ"
+        },
+        "p": [
+          {
+            "en": "What did the man offer? The reciters differ here by a single letter. With an alif the word is as-salaam, the greeting. Without it, it is as-salam with a short vowel, which means yielding, as in 4:90, where people who stand aside from fighting offer it. Al-Baghawi gives the short form to the reciters of Madinah, Ibn 'Amir and Hamza, and the long form to the others. Ibn 'Abbas (RA) recited the long form, as the Arabic of al-Bukhari (4591) and of Muslim (3025) records.",
+            "bn": "লোকটি আসলে কী বাড়িয়ে দিয়েছিল? এখানে কারীদের পার্থক্য একটিমাত্র হরফে। আলিফ থাকলে লাম টেনে পড়া হয়, আর শব্দটির অর্থ দাঁড়ায় সালাম। আলিফ না থাকলে লামে টান পড়ে না, তখন অর্থ মেনে নেওয়া, আত্মসমর্পণ। ৪:৯০ আয়াতে লড়াই থেকে সরে দাঁড়ানো লোকেরা এটাই বাড়িয়ে দেয়। বাগাভীর হিসাবে না টেনে পড়েন মদীনার কারীরা, ইবনে আমির ও হামযা, আর টেনে পড়েন বাকিরা। ইবনে আব্বাস (রাঃ) টেনে পড়তেন। বুখারী (৪৫৯১) ও মুসলিম (৩০২৫), দুই কিতাবের আরবিতেই তা লেখা আছে।"
+          },
+          {
+            "en": "At-Tabari prefers the short form, and his reason is the spread of the reports. In some the man testified to the truth, in others he greeted them, in others he was already a Muslim. All of these, he says, are gathered in yielding, while the long form can only mean the greeting here. Al-Qurtubi relays an answer that joins them: a man who greets with the greeting of Islam announces by it that he obeys and yields.",
+            "bn": "তাবারী না টেনে পড়াকেই বেছে নেন, আর তাঁর যুক্তি বর্ণনাগুলোর ভিন্নতা। কোনোটিতে লোকটি সত্যের সাক্ষ্য দিয়েছিল, কোনোটিতে সালাম দিয়েছিল, কোনোটিতে সে আগে থেকেই মুসলিম ছিল। তাঁর কথা, আত্মসমর্পণ শব্দে এর সবই ধরা পড়ে, আর টেনে পড়লে এখানে সালাম দেওয়া ছাড়া আর কোনো অর্থ হয় না। কুরতুবী এমন এক জবাব আনেন যাতে দুটো মিলে যায়: যে ইসলামের সালাম দেয়, সে এই সালাম দিয়েই জানিয়ে দেয় যে সে মেনে নিয়েছে, আত্মসমর্পণ করেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Our Knowledge Stops",
+          "bn": "আমাদের জানার সীমানা"
+        },
+        "p": [
+          {
+            "en": "Ibn 'Abbas (RA) put the rule in the strongest terms, in a report at-Tabari relays. Allah, he said, has forbidden the believers to say to anyone who testifies that there is no god but Allah, you are not a believer, just as He has forbidden them carrion. Such a person is safe in his property and his blood, and his word is not to be thrown back at him. Nobody tastes forbidden meat to see if it might be all right, and this sentence is to be left alone in the same way.",
+            "bn": "ইবনে আব্বাস (রাঃ) বিধানটি বলেছেন সবচেয়ে কড়া ভাষায়। তাবারী তাঁর কথা এনেছেন: আল্লাহ মুমিনদের জন্য যেমন মৃত জন্তু হারাম করেছেন, তেমনি হারাম করেছেন লা ইলাহা ইল্লাল্লাহর সাক্ষ্য দেওয়া কাউকে বলা, তুমি মুমিন নও। তার সম্পদ নিরাপদ, তার রক্ত নিরাপদ, আর তার কথা তার মুখে ফিরিয়ে দেওয়া যাবে না। হারাম মাংস হয়তো ভালোও হতে পারে ভেবে কেউ চেখে দেখে না। এ কথাটা থেকেও ঠিক সেভাবেই দূরে থাকতে হবে।"
+          },
+          {
+            "en": "The same lesson stands in a report in Sahih Muslim (96), told by the Companion it happened to. He had struck a man who spoke the testimony, thinking it came from fear of the weapon, and the Prophet ﷺ asked him whether he had opened the man's heart to find out. The article on 8:39 has the wording. Al-Qurtubi and al-Baghawi both bring the report here. Looking inside is impossible, al-Qurtubi explains, so nothing is left except what a person's tongue makes plain.",
+            "bn": "একই শিক্ষা আছে সহীহ মুসলিমের (৯৬) এক বর্ণনায়। যে সাহাবির ঘটনা, তিনি নিজেই তা বলেছেন। কালিমার সাক্ষ্য দেওয়া এক লোককে তিনি আঘাত করেছিলেন, ভেবেছিলেন সে অস্ত্রের ভয়ে এ কথা বলছে। নবী ﷺ তাঁকে জিজ্ঞেস করেছিলেন, তিনি কি লোকটির বুক চিরে জেনে নিয়েছিলেন? হুবহু শব্দগুলো আছে ৮:৩৯ আয়াতের লেখায়। কুরতুবী ও বাগাভী দুজনেই বর্ণনাটি এখানে আনেন। কুরতুবী বুঝিয়ে দেন, ভেতরে উঁকি দেওয়া সম্ভব নয়, তাই মানুষ মুখে যা প্রকাশ করে, তা ছাড়া হাতে আর কিছু থাকে না।"
+          },
+          {
+            "en": "He calls this a great chapter of understanding: rulings hang on what is outward and apparent, not on certainty about what is hidden. Ma'arif al-Qur'an likewise says it is not permissible to dig into a person's inner state because of a suspicion, or to wait for proof of his certainty before treating him as a Muslim. Al-Baghawi applies the rule to whole towns: where fighters see a mark of Islam in a town or village, they must hold back.",
+            "bn": "কুরতুবীর ভাষায়, এতে ফিকহের এক বিরাট অধ্যায় আছে। ফয়সালা হয় বাইরে যা দেখা যায় তার উপর, গোপন কথা নিশ্চিত জানার উপর নয়। মাআরিফুল কুরআনও বলে, নিছক সন্দেহের বশে কারও ভেতরের অবস্থা খুঁড়ে দেখা জায়েয নয়। তার ঈমান কত পাকা, সেই প্রমাণের অপেক্ষায় মুসলিম হিসেবে তার প্রাপ্য আচরণ আটকে রাখাও চলে না। বাগাভী নিয়মটি গোটা জনপদের বেলায় খাটান: কোনো শহর বা গ্রামে ইসলামের নিশান দেখলে যোদ্ধাদের থেমে যেতে হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Small Flock, Many Gains",
+          "bn": "ছোট্ট পাল, অঢেল প্রাপ্তি"
+        },
+        "p": [
+          {
+            "en": "Then the verse names a desire: you seek the 'arad of worldly life. Al-Qurtubi says goods are called 'arad because they are passing and do not stay. In the report of Ibn 'Abbas (RA) it was that flock. Ma'arif al-Qur'an reads the clause as pointing to the weakness behind the mistake, and such a weakness works quietly. When I stand to gain from another person being false, his falseness soon begins to look obvious to me.",
+            "bn": "এরপর আয়াতটি এক চাওয়ার নাম নেয়: তোমরা দুনিয়ার জীবনের আরাদ খোঁজো। কুরতুবী বলেন, সম্পদকে আরাদ বলা হয় কারণ তা আসে আর চলে যায়, টেকে না। ইবনে আব্বাস (রাঃ)-এর বর্ণনায় সেটা ছিল ওই পালটুকু। মাআরিফুল কুরআন বলে, ভুলের পেছনের দুর্বলতাটাই এখানে দেখিয়ে দেওয়া হয়েছে। এমন দুর্বলতা কাজ করে চুপচাপ। কেউ মিথ্যুক হলে যখন আমার লাভ, তখন তার মিথ্যা আমার চোখে খুব তাড়াতাড়ি স্পষ্ট হয়ে ওঠে।"
+          },
+          {
+            "en": "Against that desire stands another store: with Allah are many gains. At-Tabari explains them as His provision and favours, better for you if you obey, so look for them from Him. Al-Qurtubi hears a promise of what will come in its proper way, with nothing forbidden in it. Al-Baghawi reads spoils, and relays another view: much reward for whoever refrains from killing a believer.",
+            "bn": "সেই চাওয়ার সামনে আয়াতটি রাখে আরেক ভান্ডার: আল্লাহর কাছে আছে অনেক প্রাপ্তি। তাবারীর ব্যাখ্যায় তা আল্লাহর রিযিক ও অনুগ্রহ, আনুগত্য করলে তোমাদের জন্য সেটাই ভালো, তাই তাঁর কাছেই তা খোঁজো। কুরতুবী এতে শোনেন এক ওয়াদা: তা আসবে সঠিক পথে, হারামের ছোঁয়া ছাড়া। বাগাভী অর্থ করেন গনীমত, আর আরেকটি মতও জানান: যে মুমিনকে হত্যা করা থেকে বেঁচে থাকে, তার জন্য অনেক সওয়াব।"
+          },
+          {
+            "en": "As-Sa'di turns the clause into advice for the soul. The little that perishes should not push you into wrong and cost you the abundant reward that lasts. When a person sees himself leaning towards something he desires and which harms him, he should remind his soul of what Allah has prepared for those who hold it back and put His pleasure first. That makes it eager to obey, even when obeying is hard.",
+            "bn": "সা'দী কথাটিকে নিজের নফসের জন্য উপদেশ বানিয়ে নেন। অল্প যা ফুরিয়ে যাবে, তা যেন আপনাকে অন্যায়ে ঠেলে না দেয়, আর যে বিপুল সওয়াব থেকে যাবে তা হাতছাড়া না করায়। মানুষ যখন দেখে তার মন এমন কিছুর দিকে ঝুঁকছে যা সে চায় অথচ যা তার ক্ষতি করবে, তখন সে যেন নফসকে মনে করিয়ে দেয়, নিজেকে যে সামলায় আর আল্লাহর সন্তুষ্টিকে আগে রাখে, তার জন্য আল্লাহ কী তৈরি রেখেছেন। তাঁর মতে, এতে হুকুম মানা কঠিন হলেও নফসের আগ্রহ জাগে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "You Were Once Like Him",
+          "bn": "একদিন তোমরাও এমন ছিলে"
+        },
+        "p": [
+          {
+            "en": "Kadhalika kuntum min qabl: so you were before. Like him in what? Sa'id ibn Jubayr said: you used to hide your faith among the idolaters, as this shepherd hid his. Ibn Zayd said: you were disbelievers as he was, and Qatada, in al-Baghawi, that you were astray until Allah favoured you with Islam and guidance. Al-Baghawi relays a third answer: before the hijra, la ilaha illa Allah kept you safe among your own people, so do not frighten whoever says it.",
+            "bn": "কাযালিকা কুনতুম মিন কাবল: আগে তোমরাও এমনই ছিলে। কোন দিক থেকে তার মতো? সাঈদ ইবনে জুবাইর বলেন, এই রাখাল যেমন নিজের ঈমান লুকিয়ে রেখেছিল, তোমরাও মুশরিকদের মধ্যে তেমনি লুকিয়ে রাখতে। ইবনে যায়েদ বলেন, তোমরাও তার মতো কাফির ছিলে। বাগাভীতে কাতাদার কথা, তোমরা পথহারা ছিলে, তারপর আল্লাহ ইসলাম আর হেদায়েত দিয়ে অনুগ্রহ করেছেন। বাগাভী তৃতীয় এক জবাবও আনেন: হিজরতের আগে লা ইলাহা ইল্লাল্লাহ বলেই তোমরা নিজেদের কওমে নিরাপদ থাকতে, তাই যে এ কথা বলে তাকে ভয় দেখিয়ো না।"
+          },
+          {
+            "en": "At-Tabari chooses the first. The men were confused, he reasons, because he was living among his idolatrous people, so the likeness lies in his hidden faith. The favour follows from it: Allah lifted your fear, making His religion manifest and its people strong, until you could show what you had concealed. As-Suddi had read it as Allah accepting their repentance. Ibn Kathir explains the clause the first way and sets 8:26 beside it, where the believers are told to remember when they were few.",
+            "bn": "তাবারী প্রথমটিই বেছে নেন। তাঁর যুক্তি, লোকটি নিজের মুশরিক কওমের মধ্যে থাকত বলেই তাঁদের মনে ধন্দ জেগেছিল, তাই মিলটা তার লুকানো ঈমানে। অনুগ্রহের অর্থও সেখান থেকেই আসে: আল্লাহ তাঁর দ্বীনকে প্রকাশ্য আর তার মানুষকে শক্তিশালী করে তোমাদের ভয় দূর করেছেন, তাই যা লুকাতে তা প্রকাশ করতে পেরেছ। সুদ্দীর মতে অনুগ্রহ মানে আল্লাহ তাঁদের তওবা কবুল করেছেন। ইবনে কাসীর প্রথম অর্থেই ব্যাখ্যা করেন আর পাশে রাখেন ৮:২৬ আয়াত, যেখানে মুমিনদের বলা হয়েছে সেই সময় মনে করতে, যখন তারা ছিল অল্প।"
+          },
+          {
+            "en": "As-Sa'di draws the widest lesson. As Allah guided you after you had strayed, so He guides others, and as guidance reached you little by little, so it reaches them. Whoever has come further looks back at his own unfinished state and treats those who are there now by what he knows of it, inviting them with wisdom and good counsel. That benefits them and him alike. 49:17 has the same verb: it is Allah who favours you, by guiding you to faith.",
+            "bn": "সবচেয়ে বড় শিক্ষাটা টানেন সা'দী। পথ হারানোর পর আল্লাহ যেমন তোমাদের পথ দেখিয়েছেন, অন্যদেরও তেমনি দেখান। হেদায়েত তোমাদের কাছে এসেছে একটু একটু করে, তাদের কাছেও সেভাবেই আসে। যে অনেকটা এগিয়ে গেছে, সে ফিরে তাকায় নিজের শুরুর সেই অপূর্ণ অবস্থার দিকে। আজ যারা সেখানে আছে, তাদের সঙ্গে সে চলে নিজের সেই অভিজ্ঞতা মনে রেখে, আর ডাকে হিকমত ও সুন্দর উপদেশ দিয়ে। সা'দীর মতে, এতে তাদেরও উপকার, নিজেরও। ৪৯:১৭ আয়াতেও একই ক্রিয়া: ঈমানের পথ দেখিয়ে আল্লাহই তোমাদের উপর অনুগ্রহ করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Order, Given Again",
+          "bn": "একই হুকুম, আরও একবার"
+        },
+        "p": [
+          {
+            "en": "Fa-tabayyanu now comes a second time. Ibn Kathir and al-Qurtubi call it emphasis. At-Tabari ties it to what was just said: do not hurry, for perhaps Allah has favoured this person with the same Islam He favoured you with. As-Sa'di draws a general rule. If people ready for war, with strong signs that the man greeted them only to save himself, were still told to make sure, then so is anyone in a doubtful matter.",
+            "bn": "ফাতাবাইয়ানূ এবার আসে দ্বিতীয়বার। ইবনে কাসীর ও কুরতুবী বলেন, এ হলো তাকিদ। তাবারী একে জুড়ে দেন ঠিক আগের কথার সঙ্গে: তাড়াহুড়া কোরো না, আল্লাহ তোমাদের যে ইসলাম দিয়ে অনুগ্রহ করেছেন, হয়তো একেও তা-ই দিয়েছেন। সা'দী এখান থেকে সাধারণ এক নিয়ম পান। যুদ্ধের জন্য তৈরি মানুষ, সামনে জোরালো আলামত যে লোকটি কেবল জান বাঁচাতেই সালাম দিয়েছে, তবু তাদের বলা হলো নিশ্চিত হতে। তাহলে সন্দেহ আছে এমন যেকোনো বিষয়ে সবার জন্যই হুকুমটা খাটে।"
+          },
+          {
+            "en": "The verse closes on Allah's knowledge: He is ever, of what you do, Aware. Sa'id ibn Jubayr heard a threat and a warning in these words, as Ibn Kathir relays. At-Tabari takes them to cover those who strike and those who hold back, all of it kept until the Day of Resurrection, when each is repaid. As-Sa'di adds intentions to deeds. What I cannot see in another person, Allah sees, and He also sees what moved me to judge him.",
+            "bn": "আয়াতটি শেষ হয় আল্লাহর জানার কথায়: তোমরা যা করো, আল্লাহ তার খবর রাখেন। ইবনে কাসীরের বর্ণনায় সাঈদ ইবনে জুবাইর এতে শুনেছেন হুমকি আর সতর্কবাণী। তাবারীর মতে যে আঘাত করে আর যে হাত গুটিয়ে নেয়, দুজনের কথাই এর মধ্যে আছে। সবই জমা থাকে, কিয়ামতের দিন যার যার প্রতিদান দেওয়া পর্যন্ত। সা'দী কাজের সঙ্গে নিয়তও যোগ করেন। অন্যের ভেতরে যা আমি দেখি না, আল্লাহ তা দেখেন। কী কারণে আমি তাকে বিচার করলাম, সেটাও দেখেন।"
+          },
+          {
+            "en": "This needs saying plainly. The verse speaks of an expedition in the Prophet's ﷺ time, and its commands hold back both hand and tongue. It licenses nothing against any living person or community, and no suspicion of anyone's faith. Its own order is worth noticing too. Between the first make sure and the second, it forbids one sentence, then turns the listeners to what they were seeking, to what Allah has with Him, and to what they themselves had been. About the man it says only that he offered peace. Everything else is said to those who heard him.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি নবী ﷺ-এর যুগের এক অভিযানের কথা বলে, আর এর হুকুমগুলো হাত ও জিহ্বা দুটোকেই থামায়। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না, কারও ঈমান নিয়ে সন্দেহ করারও না। আয়াতের ক্রমটাও লক্ষ করার মতো। নিশ্চিত হওয়ার প্রথম হুকুম আর দ্বিতীয় হুকুমের মাঝখানে একটি কথা বলতে নিষেধ করা হয়, তারপর শ্রোতাদের চোখ ফেরানো হয় তারা কী খুঁজছিল, আল্লাহর কাছে কী আছে আর তারা নিজেরা আগে কেমন ছিল, সেদিকে। লোকটি সম্পর্কে আয়াত বলে শুধু এটুকু যে সে সালাম দিয়েছিল। বাকি সব কথা তাদের উদ্দেশে, যারা সে সালাম শুনেছিল।"
+          }
+        ]
+      }
+    ]
+  },
   "4:95": {
     "sections": [
       {
