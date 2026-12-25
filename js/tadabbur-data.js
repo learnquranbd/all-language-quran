@@ -67027,6 +67027,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Even the wind moves by its Lord's command, so care more for your obedience than for your walls, and when disaster strikes others, bring help and prayer, never a verdict.",
     "lessonBn": "বাতাসও চলে তার রবের হুকুমে। তাই ঘরের দেয়ালের চেয়ে নিজের আনুগত্যের যত্ন বেশি নিন, আর অন্যের উপর দুর্যোগ এলে সাহায্য ও দোয়া নিয়ে এগিয়ে যান, রায় নিয়ে নয়।"
+  },
+  "46:4": {
+    "reflectionEn": "The question is put calmly. Those you call on besides Allah, what have they made? Point to a hill, a river, a single tree. Have they any share in the sky? If not, is there an earlier book that told you to call on them, or even a trace of knowledge handed down from someone who knew? One after another the doors of proof are opened, and nothing comes through them. What stops me is that the verse asks before it judges. It expects belief to be able to give an answer. So I turn the question on myself. How much of what I say about Allah could I trace to its source? How much is habit, or something I once heard and never checked?",
+    "reflectionBn": "প্রশ্নটা করা হয়েছে শান্ত গলায়। আল্লাহকে ছেড়ে যাদের ডাকো, তারা কী বানিয়েছে? একটা পাহাড় দেখাও, একটা নদী, অন্তত একটা গাছ। আসমানে কি তাদের কোনো অংশ আছে? না থাকলে, আগের কোনো কিতাব কি তাদের ডাকতে বলেছে? কিংবা সত্যিই জানতেন এমন কারও কাছ থেকে পাওয়া জ্ঞানের সামান্য কোনো চিহ্ন আছে? প্রমাণের দরজা একটার পর একটা খোলা হয়, কিন্তু কোনোটা দিয়েই কিছু আসে না। আমাকে থামিয়ে দেয় এই ব্যাপারটা যে আয়াত রায় দেওয়ার আগে জিজ্ঞেস করে। বিশ্বাসের পক্ষে জবাব থাকবে, এটাই সে আশা করে। তাই প্রশ্নটা নিজের দিকে ঘোরাই। আল্লাহ সম্পর্কে আমি যা বলি, তার কতটুকুর উৎস দেখাতে পারব? আর কতটুকু নিছক অভ্যাস, কিংবা কোথাও শোনা কথা, যা কখনো যাচাই করিনি?",
+    "pointsEn": [
+      "What do I believe about Allah that I could trace to His Book or His Messenger ﷺ, and what have I only heard repeated?",
+      "Who or what do I turn to first when I am afraid, and what has it ever made?",
+      "When did I last look at a hill, a river or a tree and let it remind me who alone deserves worship?",
+      "When I disagree with someone about faith, do I ask and listen, or do I begin with a verdict?",
+      "Is there something about religion I keep repeating that I should check before I say it again?"
+    ],
+    "pointsBn": [
+      "আল্লাহ সম্পর্কে আমার কোন বিশ্বাসগুলোর সূত্র তাঁর কিতাবে বা তাঁর রাসূল ﷺ-এর কথায় দেখাতে পারব, আর কোনগুলো শুধু লোকমুখে শুনে এসেছি?",
+      "ভয় পেলে আমি সবার আগে কার কাছে বা কিসের কাছে ছুটি? সে কি কখনো কিছু সৃষ্টি করেছে?",
+      "শেষ কবে একটা পাহাড়, নদী বা গাছের দিকে তাকিয়ে মনে পড়েছে, ইবাদতের হকদার একমাত্র কে?",
+      "ঈমানের কোনো বিষয়ে কারও সঙ্গে মত না মিললে আমি কি জিজ্ঞেস করি আর শুনি, নাকি শুরুতেই রায় দিয়ে বসি?",
+      "দ্বীনের নামে এমন কোনো কথা কি আমি বারবার বলি, যা আবার বলার আগে যাচাই করা দরকার?"
+    ],
+    "lessonEn": "Give your worship only to the One who made the earth and the heavens, and say nothing about Him that you cannot trace to sound knowledge.",
+    "lessonBn": "ইবাদত করুন শুধু তাঁরই, যিনি আসমান ও যমীন সৃষ্টি করেছেন। আর তাঁর সম্পর্কে এমন কিছু বলবেন না, যার পেছনে নির্ভরযোগ্য জ্ঞানের সূত্র নেই।"
   }
 };
 

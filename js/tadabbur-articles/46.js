@@ -307,6 +307,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "46:4": {
+    "sections": [
+      {
+        "h": {
+          "en": "First, a Fair Question",
+          "bn": "আগে একটা ন্যায্য প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Qul a-ra'aytum ma tad'una min duni Allah: say, have you considered what you call on besides Allah? Al-Qurtubi explains the calling as worship: what you worship, of idols and rivals, besides Allah. At-Tabari names the listeners as the idolaters among the Prophet's own people ﷺ, and has him address them as ayyuha al-qawm, O people. The verse does not open by passing sentence on them. It asks them to look again at the thing they call on, and to say what they see.",
+            "bn": "কুল আরাআইতুম মা তাদ'ঊনা মিন দূনিল্লাহ: বলুন, আল্লাহকে ছেড়ে তোমরা যাদের ডাকো, তাদের কথা কি ভেবে দেখেছ? কুরতুবীর ব্যাখ্যায় এই ডাকা মানে ইবাদত: আল্লাহকে ছেড়ে যেসব মূর্তি ও সমকক্ষের ইবাদত তোমরা করো। শ্রোতা কারা, তাবারী তা বলে দেন: নবী ﷺ-এর নিজের কওমের মুশরিকরা। তাঁর ব্যাখ্যায় নবী ﷺ তাদের ডাকেন 'আইয়ুহাল কাওম' বলে, অর্থাৎ হে লোকসকল। আয়াত শুরুতেই তাদের রায় শুনিয়ে দেয় না। যাকে তারা ডাকে, তার দিকে আরেকবার তাকাতে বলে। তারপর জানতে চায়, কী দেখলে?"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, whose comment here covers 46:4 to 46:8, states the rule behind the question. No claim can be accepted, by reason or by the principles of religion, unless concrete evidence supports it. Here the claim is that other gods exist, and the verse refutes it by asking for the proof. That gives the people being asked a fair hearing. They may bring anything that would count: something made, something revealed, something handed down.",
+            "bn": "মাআরিফুল কুরআনের আলোচনা এখানে ৪৬:৪ থেকে ৪৬:৮ পর্যন্ত একসঙ্গে। প্রশ্নটার পেছনের নিয়ম সেখানে বলা আছে: শক্ত প্রমাণ ছাড়া কোনো দাবিই মেনে নেওয়া যায় না, যুক্তির বিচারেও না, দ্বীনের মূলনীতিতেও না। এখানে দাবিটা হলো, আরও উপাস্য আছে। আয়াত তা খণ্ডন করে প্রমাণ চেয়ে। যাদের জিজ্ঞেস করা হচ্ছে, তারা এতে নিজেদের কথা বলার ন্যায্য সুযোগ পায়। গোনায় ধরার মতো যেকোনো কিছু তারা আনতে পারে: কোনো সৃষ্টি, কোনো ওহী, কিংবা আগের মানুষদের কাছ থেকে পাওয়া কোনো কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Of the Earth, Show Me",
+          "bn": "পৃথিবীর কোন অংশ, দেখাও"
+        },
+        "p": [
+          {
+            "en": "Aruni madha khalaqu mina al-ard: show me what they have created of the earth. At-Tabari lets the Prophet ﷺ put his own side to the same test. My Lord created the whole earth, he has him say; if your gods had made some part of it, and you called on them for that, you would have an argument for worshipping them. Part of my own argument for worshipping my God, and for giving godhood to Him alone, is that He created the earth and originated it from nothing before it.",
+            "bn": "আরূনী মাযা খালাকূ মিনাল আরদ: আমাকে দেখাও, পৃথিবীর কী তারা সৃষ্টি করেছে। তাবারীর ব্যাখ্যায় নবী ﷺ নিজের কথাটাও একই কষ্টিপাথরে রাখেন। তিনি যেন বলছেন: গোটা পৃথিবী আমার রবের সৃষ্টি। তোমাদের উপাস্যরা এর কোনো অংশ সৃষ্টি করে থাকলে, আর সে কারণে তোমরা তাদের ডাকলে, তাদের ইবাদতের পক্ষে তোমাদের একটা যুক্তি থাকত। আমি যে আমার ইলাহের ইবাদত করি, একমাত্র তাঁকেই ইলাহ মানি, তার একটা প্রমাণ এই যে তিনি পৃথিবী সৃষ্টি করেছেন আগের কোনো কিছু থেকে নয়, একেবারে নতুন করে।"
+          },
+          {
+            "en": "Ibn Kathir reads show me as a request for directions: guide me to the place on the earth that they created on their own. As-Sa'di breaks the one question into several. Did they create mountains? Did they make rivers run? Did they spread living creatures abroad, or make trees grow? Did they help with any of it? None of it, he answers, and they admit this themselves, before anyone else says so. The same demand returns in 35:40, and 31:11 has a close one; the reflection on 34:27 sets the three side by side.",
+            "bn": "ইবন কাসীরের কাছে 'দেখাও' মানে পথ দেখিয়ে নিয়ে যাওয়া: পৃথিবীর সেই জায়গাটা আমাকে চিনিয়ে দাও, যা তারা নিজেরাই সৃষ্টি করেছে। সা'দী এক প্রশ্নকে ভেঙে কয়েকটা করেন। তারা কি পাহাড় সৃষ্টি করেছে? নদী বইয়ে দিয়েছে? প্রাণী ছড়িয়ে দিয়েছে, গাছ গজিয়েছে? এর কোনোটায় কি হাত লাগিয়েছে? তিনি নিজেই উত্তর দেন, কিছুই না। আর এ কথা অন্য কেউ বলার আগে তারা নিজেরাই মানে। একই দাবি ফিরে আসে ৩৫:৪০ আয়াতে, কাছাকাছি কথা আছে ৩১:১১ আয়াতেও। ৩৪:২৭ আয়াতের আলোচনায় তিনটিকে পাশাপাশি রাখা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Any Share in the Heavens",
+          "bn": "আসমানে কোনো অংশ আছে?"
+        },
+        "p": [
+          {
+            "en": "Am lahum shirkun fi as-samawat: or have they a share in the heavens? The first question asked about something made alone; this one allows even for a partnership. Al-Qurtubi and the Muyassar explain shirk here as a nasib, a portion, in creating the heavens with Allah. At-Tabari again gives the other side of the argument: part of my proof for worshipping my Lord alone is that He has no partner in creating them. Ibn Kathir answers outright. They have no share in the heavens or in the earth, and they do not own even a qitmir, the thin skin on a date stone.",
+            "bn": "আম লাহুম শিরকুন ফিস সামাওয়াত: নাকি আসমানে তাদের কোনো অংশ আছে? প্রথম প্রশ্নটা ছিল একা কিছু সৃষ্টি করা নিয়ে। এবারের প্রশ্ন ভাগীদার হওয়ার সুযোগটুকুও রাখে। কুরতুবী ও মুয়াসসার এখানে শিরক শব্দের অর্থ করেন নাসীব, অর্থাৎ আল্লাহর সঙ্গে আসমান সৃষ্টিতে কোনো অংশ। তাবারী আবারও যুক্তির অন্য দিকটা রাখেন: আমি যে একমাত্র আমার রবের ইবাদত করি, তার একটা প্রমাণ, আসমান সৃষ্টিতে তাঁর কোনো শরিক নেই। ইবন কাসীর সরাসরি জবাব দেন। আসমানে বা যমীনে তাদের কোনো অংশ নেই। খেজুরের আঁটির গায়ের পাতলা পর্দা, আরবিতে যাকে কিতমীর বলে, তারা সেটুকুরও মালিক নয়।"
+          },
+          {
+            "en": "Why should creating settle who is worshipped? At-Tabari supplies the link. If it were true that these gods had made any of this, he says, they would have a share in the blessings you live among; you would owe them thanks, and they would have earned your service, because only Allah is able to create such things. Ibn Kathir then turns to the worshippers with plain questions. Who guided you to this? Who called you to it? Did He command it, or did you come up with it yourselves?",
+            "bn": "সৃষ্টি করার সঙ্গে ইবাদতের সম্পর্ক কী? তাবারী যোগসূত্রটা ধরিয়ে দেন। তিনি বলেন, এই উপাস্যরা এসবের কিছু সৃষ্টি করেছে, এ কথা সত্য হলে তোমরা যেসব নিয়ামতে ডুবে আছ তাতে তাদেরও ভাগ থাকত। তখন তাদের শোকর করা তোমাদের উপর ওয়াজিব হতো, তোমাদের খেদমতও তাদের পাওনা হতো। কারণ এমন কিছু সৃষ্টি করার ক্ষমতা আল্লাহ ছাড়া কারও নেই। ইবন কাসীর এরপর যারা ইবাদত করে তাদেরই সোজা কয়েকটা প্রশ্ন করেন। কে তোমাদের এ পথ দেখাল? কে এর দিকে ডাকল? তিনি কি এর আদেশ দিয়েছেন, নাকি তোমরা নিজেরাই এটা বানিয়ে নিয়েছ?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Scripture Older Than This",
+          "bn": "এর আগের কোনো কিতাব"
+        },
+        "p": [
+          {
+            "en": "I'tuni bi-kitabin min qabli hadha: bring me a book from before this, that is, before the Qur'an. At-Tabari says what such a book would have to state: that your gods created something of the earth, or that they have a partnership with Allah in the heavens. For Ibn Kathir it would be a book Allah sent down to the prophets, commanding you to worship these idols. The proof need not come from the Qur'an, which they did not accept; any earlier scripture from Allah would do.",
+            "bn": "ই'তূনী বিকিতাবিম মিন কাবলি হাযা: এর আগের কোনো কিতাব আমার কাছে নিয়ে এসো, অর্থাৎ কুরআনের আগের। তেমন কিতাবে কী লেখা থাকতে হতো, তাবারী তা বলেন: তোমাদের উপাস্যরা পৃথিবীর কিছু সৃষ্টি করেছে, কিংবা আসমানে আল্লাহর সঙ্গে তাদের অংশ আছে। ইবন কাসীরের ব্যাখ্যায় সেটি হতে হতো নবীদের উপর আল্লাহর নাযিল করা কোনো কিতাব, যা এই মূর্তিগুলোর ইবাদতের আদেশ দেয়। কুরআন তারা মানত না, তাই প্রমাণ কুরআন থেকেই আনতে হবে এমন শর্ত নেই। আল্লাহর দেওয়া আগের যেকোনো কিতাব হলেই চলত।"
+          },
+          {
+            "en": "As-Sa'di explains why no such book appears. They cannot bring a proof for this from any messenger, he says, because every messenger called people to worship their Lord alone and forbade setting up partners with Him. He quotes 16:36, on a messenger sent to every community, and the sentence each of them told his people, worship Allah, you have no god other than Him, the words of Nuh (AS) in 7:59. That call, as-Sa'di writes, is the greatest knowledge handed down from them. The trace exists, then, and it points the other way.",
+            "bn": "এমন কোনো কিতাব কেন সামনে আসে না, সা'দী তা বুঝিয়ে দেন। তিনি বলেন, কোনো রাসূলের কাছ থেকেই তারা এর পক্ষে দলিল আনতে পারবে না। কারণ সব রাসূল মানুষকে একমাত্র রবের ইবাদতের দিকে ডেকেছেন, তাঁর সঙ্গে শরিক করতে নিষেধ করেছেন। তিনি ১৬:৩৬ আয়াত উদ্ধৃত করেন, যেখানে প্রতিটি উম্মতের কাছে রাসূল পাঠানোর কথা আছে। আর আনেন সেই বাক্য, যা প্রত্যেক রাসূল নিজের কওমকে বলেছেন: আল্লাহর ইবাদত করো, তিনি ছাড়া তোমাদের কোনো ইলাহ নেই। ৭:৫৯ আয়াতে এটি নূহ (আঃ)-এর মুখের কথা। সা'দী লেখেন, রাসূলদের কাছ থেকে যত জ্ঞান এসেছে, তার মধ্যে এটিই সবচেয়ে বড়। জ্ঞানের চিহ্ন তাহলে আছে, তবে তা উল্টো দিক দেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Trace Could Be",
+          "bn": "জ্ঞানের সেই চিহ্ন কী"
+        },
+        "p": [
+          {
+            "en": "Aw atharatin min 'ilm: or a trace of knowledge. The early commentators explain atharah in different ways. Abu Bakr ibn 'Ayyash said it is a remnant of knowledge, and at-Tabari judges this the soundest, as the meaning known in the speech of the Arabs. He cites a line by the poet ar-Ra'i in which atharah is a remnant of fat. Al-Qurtubi has the everyday phrase, camels that fattened on an atharah, on fat left from before. Al-Baghawi gives the same reading from al-Kalbi, and the Muyassar also says a remnant of knowledge.",
+            "bn": "আও আসারাতিম মিন ইলম: অথবা জ্ঞানের কোনো চিহ্ন। আসারাহ শব্দটির ব্যাখ্যা প্রথম যুগের মুফাসসিররা একেকজন একেকভাবে করেছেন। আবু বকর ইবন আইয়াশ বলেন, এর মানে জ্ঞানের অবশিষ্ট অংশ। তাবারীর মতে এটিই সবচেয়ে সঠিক, কারণ আরবদের কথায় শব্দটির এ অর্থই পরিচিত। তিনি কবি রাঈর একটি পঙ্‌ক্তি আনেন, যেখানে আসারাহ মানে অবশিষ্ট চর্বি। কুরতুবী আনেন মুখের চলতি কথা: উট মোটা হয়েছে আসারাহর উপর, অর্থাৎ আগে থেকে রয়ে যাওয়া চর্বির উপর। বাগাভী একই অর্থ বর্ণনা করেন কালবী থেকে। মুয়াসসারও বলে, জ্ঞানের অবশিষ্ট কিছু।"
+          },
+          {
+            "en": "Others heard something else in the word. Qatadah: khassah min 'ilm, some knowledge special to them. Al-Hasan, as Ibn Kathir reports him: something a person draws out and so stirs up. Mujahid: someone who passes on knowledge, or, in al-Qurtubi's wording, a report you pass on from those before you. 'Ikrimah and Muqatil: a report from the prophets, which Ma'arif al-Qur'an adopts, adding that most exegetes accept it. Ibn 'Abbas (RA), through al-'Awfi: a clear proof of the matter. Az-Zajjaj: a sign.",
+            "bn": "অন্যরা শব্দটিতে অন্য অর্থ পেয়েছেন। কাতাদা বলেন, খাসসাতুম মিন ইলম, অর্থাৎ বিশেষ কোনো জ্ঞান, যা কেবল তাদেরই আছে। ইবন কাসীরের বর্ণনায় হাসান বসরী বলেন, এমন কিছু যা মানুষ বের করে এনে নাড়াচাড়া করে। মুজাহিদ বলেন, এমন কেউ যে জ্ঞান বর্ণনা করে। কুরতুবীর ভাষায় তাঁর কথাটা এরকম: আগের লোকদের কাছ থেকে তোমাদের বর্ণনা করা কোনো কথা। ইকরিমা ও মুকাতিল বলেন, নবীদের কাছ থেকে আসা বর্ণনা। মাআরিফুল কুরআন এ মতটিই নেয়, আর বলে, বেশিরভাগ মুফাসসির এটি গ্রহণ করেছেন। আওফীর সূত্রে ইবন আব্বাস (রাঃ) বলেন, বিষয়টির স্পষ্ট প্রমাণ। যাজ্জাজ বলেন, আলামত।"
+          },
+          {
+            "en": "How far apart are these? Ibn Kathir, whose own gloss is a clear proof for the path you have taken, lists them and says they all stand close together. At-Tabari adds that a remnant could take in several of the rest: knowledge from the drawing of lines, knowledge stirred up from the books of earlier peoples, or a special knowledge they had been favoured with. Ma'arif al-Qur'an is stricter, and says the views other than its own are neither well established nor in full harmony with the text. We leave the readings side by side.",
+            "bn": "মতগুলোর দূরত্ব কতটা? ইবন কাসীরের নিজের ব্যাখ্যা হলো, তোমরা যে পথ ধরেছ তার পক্ষে স্পষ্ট কোনো দলিল। সব মত উল্লেখ করে তিনি বলেন, এগুলো পরস্পরের কাছাকাছি। তাবারী যোগ করেন, 'অবশিষ্ট জ্ঞান' কথাটার ভেতরে অন্য কয়েকটি মতও ধরে যায়: রেখা টানার জ্ঞান, আগের লোকদের কিতাব ঘেঁটে বের করা জ্ঞান, কিংবা বিশেষ কোনো জ্ঞান যা তাদেরই দেওয়া হয়েছিল। মাআরিফুল কুরআন এখানে বেশি কড়া। তার মতে, নিজের গ্রহণ করা মতের বাইরের ব্যাখ্যাগুলো সুপ্রতিষ্ঠিত নয়, আয়াতের গাঁথুনির সঙ্গেও পুরোপুরি মেলে না। আমরা মতগুলো পাশাপাশিই রেখে দিচ্ছি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lines Drawn on the Ground",
+          "bn": "মাটিতে টানা রেখা"
+        },
+        "p": [
+          {
+            "en": "One reading needs more care. At-Tabari carries from Ibn 'Abbas (RA), through Abu Salamah, that the trace means lines the Arabs used to draw on the ground. Explaining this view, at-Tabari places the practice beside their omens and soothsaying, and words the demand accordingly: bring some knowledge, even from those lines, that your gods created anything of the earth. Read this way, the verse takes up a custom its listeners knew and asks what it ever told them about their gods. That is a challenge, not an approval, and at-Tabari himself prefers the remnant.",
+            "bn": "একটি ব্যাখ্যায় একটু বেশি সতর্কতা দরকার। আবু সালামার সূত্রে তাবারী ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, এই চিহ্ন মানে মাটিতে টানা সেই রেখা, যা আরবরা টানত। মতটি বোঝাতে গিয়ে তাবারী এই প্রথাকে রাখেন তাদের শুভ-অশুভ লক্ষণ দেখা আর গণকগিরির পাশে। দাবিটাও তিনি সেভাবে সাজান: তোমাদের উপাস্যরা পৃথিবীর কিছু সৃষ্টি করেছে, এমন কোনো জ্ঞান আনো, ওই রেখা থেকে হলেও। এভাবে পড়লে আয়াত শ্রোতাদের চেনা একটা প্রথাকেই সামনে এনে জিজ্ঞেস করে, উপাস্যদের ব্যাপারে এটা তোমাদের কবে কী জানিয়েছে? এ হলো চ্যালেঞ্জ, অনুমোদন নয়। আর তাবারী নিজে 'অবশিষ্ট জ্ঞান' অর্থটিকেই এগিয়ে রাখেন।"
+          },
+          {
+            "en": "None of this encourages fortune-telling. Al-Qurtubi, who discusses such lines at length and records that scholars differed over them, quotes Ibn al-'Arabi that the law has forbidden the practice, and that Allah has kept knowledge of the unseen for Himself and cut it off from creation. He also quotes al-Qadi 'Iyad that the law bars guesswork and every claim to the unseen. In a narration in Sahih Muslim (537) that is not about this verse, Mu'awiyah ibn al-Hakam (RA) mentions men among his people who go to soothsayers, and the Prophet ﷺ tells him not to go to them.",
+            "bn": "এর কোনোটাই ভাগ্যগণনায় উৎসাহ দেয় না। কুরতুবী এমন রেখা নিয়ে লম্বা আলোচনা করেন, আর জানান যে এ নিয়ে আলেমদের মতভেদ ছিল। তিনি ইবনুল আরাবীর কথা উদ্ধৃত করেন: শরীয়ত এ কাজ নিষেধ করেছে, আর গায়েবের জ্ঞান আল্লাহ নিজের জন্যই রেখেছেন, সৃষ্টির নাগালে রাখেননি। কাযী ইয়াযের কথাও আনেন: শরীয়ত আন্দাজে বলা আর গায়েব জানার যেকোনো দাবি নিষেধ করেছে। সহীহ মুসলিমের (৫৩৭) একটি বর্ণনায়, যা এ আয়াত নিয়ে নয়, মুআবিয়া ইবনুল হাকাম (রাঃ) নিজের কওমের এমন লোকদের কথা বলেন যারা গণকের কাছে যায়। নবী ﷺ তাঁকে গণকের কাছে যেতে নিষেধ করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Knowledge That Has a Lineage",
+          "bn": "যে জ্ঞানের সূত্র আছে"
+        },
+        "p": [
+          {
+            "en": "The word belongs to a family. Al-Baghawi and al-Qurtubi both trace it to athar, which they explain as riwayah, the passing on of a report. Athartu al-haditha, says al-Qurtubi, is what you say when you mention something from someone other than yourself, and a hadith is called ma'thur when later people carried it from earlier ones. In al-Baghawi's wording, even al-Kalbi's remnant is knowledge handed down from the first peoples and traced back to them.",
+            "bn": "শব্দটির একটা পরিবার আছে। বাগাভী ও কুরতুবী দুজনেই এর মূল খুঁজে পান 'আসার' শব্দে, আর তার অর্থ করেন রিওয়ায়াত, অর্থাৎ শোনা কথা অন্যের কাছে পৌঁছে দেওয়া। কুরতুবী বলেন, 'আসারতুল হাদীস' তখনই বলা হয় যখন কথাটা নিজের নয়, অন্যের কাছ থেকে বর্ণনা করা। যে হাদীস পরের লোকেরা আগের লোকদের কাছ থেকে বয়ে এনেছে, তাকে এ কারণেই মা'সূর বলে। কালবীর 'অবশিষ্ট জ্ঞান'ও বাগাভীর ভাষায় সেই জ্ঞান, যা আগের লোকদের থেকে বর্ণিত হয়ে আসে, যার সূত্র তাদের পর্যন্ত পৌঁছায়।"
+          },
+          {
+            "en": "Al-Qurazi, in al-Qurtubi's report, says the trace is the isnad, the chain of people a report came through. That makes the demand precise: who do you have this from, and who did they have it from? Ma'arif al-Qur'an says why this matters in belief. On anything concerning Allah, no one is an authority except Allah Himself, and His word is known through the revealed books or the sayings of the prophets He sent.",
+            "bn": "কুরতুবীর বর্ণনায় কুরাযী বলেন, এই চিহ্ন হলো ইসনাদ, অর্থাৎ যে মানুষদের হাত ঘুরে কোনো বর্ণনা এসেছে তাদের ধারা। দাবিটা তখন খুব নির্দিষ্ট হয়ে যায়: কথাটা কার কাছ থেকে পেয়েছ, আর তিনি পেয়েছেন কার কাছ থেকে? আকীদার বেলায় এটা কেন জরুরি, মাআরিফুল কুরআন তা বলে দেয়। আল্লাহ সম্পর্কে কোনো বিষয়ে আল্লাহ নিজে ছাড়া আর কারও কথা দলিল হতে পারে না। আর তাঁর কথা জানা যায় তাঁর নাযিল করা কিতাব থেকে, কিংবা তাঁর পাঠানো নবীদের বাণী থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Road of Proof",
+          "bn": "প্রমাণের সব পথ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi ends by stepping back from single words. This verse, he says, sets out the roads of proof, all of them. The first is reason, in show me what they have created: an argument that a lifeless thing cannot rightly be called on besides Allah, since it neither harms nor helps. Then, in bring me a book from before this, or a trace of knowledge, comes the proof that is heard and handed down.",
+            "bn": "আলোচনার শেষে কুরতুবী আলাদা আলাদা শব্দ ছেড়ে গোটা আয়াতের দিকে তাকান। তিনি বলেন, প্রমাণের যত পথ আছে, এ আয়াতে তার সবই এসে গেছে। প্রথমটি বুদ্ধি বা যুক্তির পথ: দেখাও, তারা কী সৃষ্টি করেছে। প্রাণহীন জিনিস কারও উপকার করতে পারে না, ক্ষতিও না। তাই আল্লাহকে ছেড়ে তাকে ডাকা যুক্তিতে টেকে না। এরপর আসে শুনে ও বর্ণনার মাধ্যমে পাওয়া প্রমাণ: এর আগের কোনো কিতাব আনো, কিংবা জ্ঞানের কোনো চিহ্ন।"
+          },
+          {
+            "en": "As-Sa'di divides the verse the same way: a decisive proof from reason, then the absence of any proof from revelation. Ma'arif al-Qur'an counts three kinds, a rational argument, a revealed book and an authentic saying of a prophet, each asked for and none produced. Ibn Kathir puts it in one line: you have no proof for this, neither transmitted nor rational. What follows when nothing is brought is the subject of 46:5.",
+            "bn": "সা'দীও আয়াতটিকে এভাবেই ভাগ করেন: প্রথমে যুক্তির অকাট্য প্রমাণ, তারপর দেখানো যে ওহীর কোনো দলিলও তাদের হাতে নেই। মাআরিফুল কুরআন প্রমাণ গোনে তিনটি: যুক্তি, নাযিল হওয়া কিতাব, আর কোনো নবীর নির্ভরযোগ্য বাণী। প্রতিটিই চাওয়া হয়েছে, একটিও আসেনি। ইবন কাসীর এক বাক্যে বলেন, এর পক্ষে তোমাদের কোনো দলিল নেই, বর্ণনার দিক থেকেও না, যুক্তির দিক থেকেও না। কোনো প্রমাণই যখন আসে না, তখন কী দাঁড়ায়, সে কথা ৪৬:৫ আয়াতের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Truthful Means Able to Show",
+          "bn": "সত্যবাদী হলে দেখাও"
+        },
+        "p": [
+          {
+            "en": "In kuntum sadiqin: if you are truthful. At-Tabari closes on a sentence that reaches past this one dispute: a claim, when no proof comes with it, is of no use to the one who makes it. The same words end 27:64, after a question about who begins creation and repeats it: bring your proof, if you are truthful. The pairing is ours.",
+            "bn": "ইন কুনতুম সাদিকীন: যদি তোমরা সত্যবাদী হও। তাবারী শেষ করেন এমন এক কথায়, যা এই একটি বিতর্কের বাইরেও খাটে: দাবির সঙ্গে প্রমাণ না থাকলে সে দাবি দাবিদারের কোনো কাজে আসে না। ২৭:৬৪ আয়াতও শেষ হয় একই শব্দে। সেখানে আগে প্রশ্ন আসে, কে সৃষ্টির সূচনা করেন, তারপর আবার তা ফিরিয়ে আনেন? এরপর বলা হয়, তোমাদের প্রমাণ আনো, যদি সত্যবাদী হও। আয়াত দুটিকে পাশাপাশি আমরাই রেখেছি।"
+          },
+          {
+            "en": "None of the commentaries read here gives an occasion for the verse. At-Tabari names those it addressed, the idolaters of the Prophet's own people ﷺ, and Ibn Kathir's abridged English heads the surah as revealed in Makkah. It describes their practice and answers it. It licenses nothing against any living person or community, and it is no ground for contempt towards people of another faith. Its own manner is to ask, and to let the other side reply.",
+            "bn": "এখানে পড়া কোনো তাফসীরই আয়াতটি নাযিলের বিশেষ কোনো উপলক্ষ জানায় না। কাদের উদ্দেশে বলা, তাবারী তা বলেছেন: নবী ﷺ-এর নিজের কওমের মুশরিকরা। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ শুরুতেই জানায়, সূরাটি মক্কায় নাযিল। আয়াত তাদের কাজের কথা বলে, তার জবাবও দেয়। কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে কিছু করার অনুমতি এতে নেই। অন্য ধর্মের মানুষকে তুচ্ছ করার অজুহাতও এটি নয়। আয়াতের নিজের রীতি হলো জিজ্ঞেস করা, আর অন্য পক্ষকে জবাব দিতে দেওয়া।"
+          },
+          {
+            "en": "The question also comes home. Someone who worships Allah alone still says many things about Him: what He wants, what pleases Him, why something happened. Each can be held up to this verse. Is it in His Book? Is it handed down, and from whom? Or is it only a habit of speech? Where I have no answer, the honest reply is that I do not know, and the next step is to ask someone who does.",
+            "bn": "প্রশ্নটা আমাদের নিজেদের ঘরেও আসে। যে একমাত্র আল্লাহর ইবাদত করে, সেও তাঁর সম্পর্কে কত কথা বলে: তিনি কী চান, কিসে খুশি হন, কোন ঘটনা কেন ঘটল। এর প্রতিটিই এ আয়াতের সামনে ধরা যায়। কথাটা কি তাঁর কিতাবে আছে? কারও কাছ থেকে বর্ণিত হয়ে এসেছে কি, এলে কার কাছ থেকে? নাকি শুধু মুখের অভ্যাস? যেখানে জবাব নেই, সেখানে সৎ উত্তর হলো 'আমি জানি না'। তারপরের কাজ, যিনি জানেন তাঁকে জিজ্ঞেস করা।"
+          }
+        ]
+      }
+    ]
+  },
   "46:5": {
     "sections": [
       {
