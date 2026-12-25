@@ -65967,6 +65967,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "You may take your due without blame; where you are safe and able, letting a wrong go for Allah's sake is a deed of resolve, and never something to demand of someone hurt.",
     "lessonBn": "নিজের হক বুঝে নিলে আপনার কোনো দোষ নেই। যেখানে আপনি নিরাপদ ও সমর্থ, সেখানে আল্লাহর জন্য অন্যায় ছেড়ে দেওয়া দৃঢ় সংকল্পের কাজ। তবে আঘাত পাওয়া কারও কাছে ক্ষমা দাবি করা চলে না।"
+  },
+  "17:83": {
+    "reflectionEn": "A favour comes, and he turns his face and moves off, as if no one had given it. Then trouble touches him, and he decides that nothing good will ever come again. In both scenes he has stopped turning to his Lord, first because he feels no need, then because he sees no use. The verse is not blaming tears, tiredness or a heavy heart. It is showing me two moments when it is easy to fall silent before Allah. I know them both. So I will try something small: one thank you today for a thing that went well, and one more request for the thing that has not, even if yesterday's seems to have had no reply. A late answer is not a closed door.",
+    "reflectionBn": "নিয়ামত এল, আর সে মুখ ফিরিয়ে সরে গেল, যেন কেউ তাকে কিছু দেয়ইনি। তারপর কষ্ট তাকে ছুঁল, আর সে ধরে নিল ভালো কিছু আর কোনোদিন আসবে না। দুই দৃশ্যেই সে রবের দিকে ফেরা ছেড়ে দিয়েছে। প্রথমবার, কারণ দরকার মনে হয়নি। পরেরবার, কারণ লাভ আছে বলে মনে হয়নি। আয়াতটি চোখের পানি, ক্লান্তি বা ভারী মনকে দোষ দিচ্ছে না। দেখিয়ে দিচ্ছে এমন দুটি মুহূর্ত, যখন আল্লাহর সামনে চুপ হয়ে যাওয়া খুব সহজ। দুটোই আমার চেনা। তাই ছোট্ট একটা চেষ্টা করব: যা ভালো হয়েছে তার জন্য আজ একবার শোকর, আর যা এখনো হয়নি তার জন্য আরও একবার চাওয়া, গতকালের চাওয়ার জবাব চোখে না পড়লেও। জবাব আসতে দেরি মানে দরজা বন্ধ নয়।",
+    "pointsEn": [
+      "Which act of worship did I hold on to in a hard time and let slip once things got better?",
+      "What good thing in my life today have I stopped seeing as something given to me?",
+      "When I am low, what do I tell myself about the future, and do I really know that it is true?",
+      "Is there a du'a I gave up because the answer seemed slow, and could I ask it again tonight?",
+      "When someone near me is grieving or worn out, do I sit with them gently, or do I start judging their faith?"
+    ],
+    "pointsBn": [
+      "কঠিন সময়ে কোন আমলটা আঁকড়ে ধরেছিলাম, আর অবস্থা ভালো হতেই ছেড়ে দিয়েছি?",
+      "আজ আমার জীবনে এমন কোন ভালো জিনিস আছে, যাকে আমি আর আল্লাহর দেওয়া দান বলে দেখি না?",
+      "মন ভেঙে গেলে ভবিষ্যৎ নিয়ে নিজেকে আমি কী বলি? কথাটা যে সত্যি, তা কি আমি আসলেই জানি?",
+      "জবাব আসতে দেরি হচ্ছে ভেবে কোনো দু'আ কি ছেড়ে দিয়েছি? আজ রাতে কি আবার সেটা চাইতে পারি?",
+      "কাছের কেউ শোকে বা ক্লান্তিতে ভেঙে পড়লে আমি কি নরম হয়ে তার পাশে বসি, নাকি তার ঈমান মাপতে শুরু করি?"
+    ],
+    "lessonEn": "Stay close to Allah in both seasons: thank Him when life is easy, and when it hurts keep asking, because a late answer is no reason to lose hope in Him.",
+    "lessonBn": "সুখে-দুঃখে আল্লাহর কাছাকাছি থাকুন: ভালো দিনে শোকর করুন, আর কষ্টের দিনে চাইতে থাকুন, কারণ জবাব আসতে দেরি হওয়া তাঁর উপর আশা হারানোর কারণ নয়।"
   }
 };
 

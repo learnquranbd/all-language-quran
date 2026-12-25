@@ -7607,6 +7607,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "17:83": {
+    "sections": [
+      {
+        "h": {
+          "en": "Ease, Then Hardship, in Twelve Words",
+          "bn": "বারো শব্দে সুখ আর দুঃখ"
+        },
+        "p": [
+          {
+            "en": "Wa idha an'amna 'ala al-insani a'rada wa na'a bi-janibihi, wa idha massahu ash-sharru kana ya'usa: and when We bestow favour on man, he turns away and draws off with his side, and when evil touches him, he is despairing. Twelve Arabic words make two sentences, and each opens with idha, when. The first shows what ease does to him and the second what hardship does. In neither is he turned towards his Lord.",
+            "bn": "ওয়া ইযা আনআমনা আলাল ইনসানি আ'রাদা ওয়া নাআ বিজানিবিহী, ওয়া ইযা মাসসাহুশ শাররু কানা ইয়াউসা: আমি যখন মানুষকে নিয়ামত দিই, সে মুখ ফিরিয়ে নেয় আর পাশ কাটিয়ে দূরে সরে যায়; আর মন্দ যখন তাকে ছোঁয়, তখন সে নিরাশ হয়ে পড়ে। আরবিতে বারোটি শব্দ, দুটি বাক্য, দুটিরই শুরু ইযা দিয়ে, মানে যখন। প্রথম বাক্য দেখায় সুখ তাকে কী করে, দ্বিতীয়টি দেখায় দুঃখ তাকে কী করে। রবের দিকে মুখ তার কোনোটিতেই নেই।"
+          },
+          {
+            "en": "The verse just before, 17:82, says that what comes down of the Qur'an is healing and mercy for the believers and adds to the wrongdoers nothing but loss. Al-Qurtubi reads the two verses together. The people whom the Qur'an increases in loss, he says, have this for their description: they turn away from pondering Allah's signs and are ungrateful for His blessings. The reflection on 17:82 takes up the healing and the loss. What follows stays with the man of 17:83, and above all with the last word said about him, ya'usa.",
+            "bn": "ঠিক আগের আয়াত ১৭:৮২ বলেছে, কুরআনের যা নাযিল হয় তা মুমিনদের জন্য আরোগ্য ও রহমত, আর যালিমদের তা ক্ষতি ছাড়া কিছুই বাড়ায় না। কুরতুবী আয়াত দুটি মিলিয়ে পড়েন। তাঁর কথায়, কুরআন যাদের ক্ষতি বাড়ায়, এ হলো তাদেরই পরিচয়: আল্লাহর আয়াত নিয়ে তারা ভাবে না, তাঁর নিয়ামতের শোকরও করে না। আরোগ্য আর ক্ষতির কথা আছে ১৭:৮২ আয়াতের আলোচনায়। এ লেখা থাকছে ১৭:৮৩ আয়াতের মানুষটির সঙ্গে, সবচেয়ে বেশি তার সম্পর্কে বলা শেষ শব্দটির সঙ্গে: ইয়াউসা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Portrait Is It?",
+          "bn": "ছবিটা কার?"
+        },
+        "p": [
+          {
+            "en": "Who is al-insan, man? Ibn Kathir reads the word as wide as it stands: Allah tells of a weakness in man as such, except for those whom Allah protects in both his states, ease and hardship. Al-Muyassar also says man as such, and closes with the same exception. As-Sa'di calls it the nature of man as such, except for whoever Allah guides. On this reading the verse names a pull that anyone may feel, and being kept from it is a gift from Allah rather than a private achievement.",
+            "bn": "আল-ইনসান, মানুষ, বলতে কাকে বোঝানো হয়েছে? ইবন কাসীর শব্দটিকে তার পুরো বিস্তারেই পড়েন: আল্লাহ এখানে মানুষ হিসেবে মানুষের দুর্বলতার কথা জানাচ্ছেন, তবে সুখ ও দুঃখ দুই অবস্থাতেই আল্লাহ যাকে রক্ষা করেন, সে ছাড়া। মুয়াসসারও বলে মানুষ হিসেবে মানুষ, আর শেষ করে একই ব্যতিক্রম দিয়ে। সা'দীর ভাষায় এটা মানুষেরই স্বভাব, তবে আল্লাহ যাকে হিদায়াত দিয়েছেন সে ছাড়া। এ পাঠে আয়াতটি এমন এক টানের কথা বলে, যা যে কেউ নিজের ভেতরে টের পেতে পারেন। আর তা থেকে বেঁচে থাকা নিজের বাহাদুরি নয়, আল্লাহর দান।"
+          },
+          {
+            "en": "Al-Qurtubi's reading is narrower. His subject is the people of 17:82, those whom the Qur'an increases only in loss. He then adds, under the words it is said, and with no chain, that the verse came down about a particular man. Without a chain to test, the name is left out here, and the other commentaries read here mention no such name. The two readings are left side by side. They differ over who is meant, and agree on what is blamed: turning away in ease and giving up hope in hardship.",
+            "bn": "কুরতুবীর পাঠ এর চেয়ে সীমিত। তাঁর কাছে এরা ১৭:৮২ আয়াতের সেই লোকেরা, কুরআন যাদের শুধু ক্ষতিই বাড়ায়। এরপর 'বলা হয়েছে' বলে, কোনো সনদ ছাড়া, তিনি জানান যে আয়াতটি নির্দিষ্ট এক ব্যক্তি সম্পর্কে নাযিল হয়েছে। যাচাই করার মতো সনদ নেই বলে নামটি এখানে বলা হলো না। এখানে পড়া অন্য কোনো তাফসীরে এমন কোনো নাম নেই। দুটি পাঠই পাশাপাশি থাকল। কাদের কথা, তা নিয়ে তাঁরা আলাদা। কিন্তু দোষটা কোথায়, তা নিয়ে একমত: সুখে মুখ ফেরানো, আর দুঃখে আশা ছেড়ে দেওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Cry That Stopped Ashore",
+          "bn": "তীরে উঠে থেমে যাওয়া ডাক"
+        },
+        "p": [
+          {
+            "en": "Which favour? At-Tabari's first example is a rescue. We saved him, he paraphrases, from the distress he was in at sea, when a storm wind had brought him to the edge of ruin, and We brought him to land, with other favours of Ours besides. In that hour the man had been crying to Allah for help and to no one else. Once ashore he turns away from remembering Him. This is the scene of 17:67, earlier in the surah, and Ibn Kathir quotes that verse here as a parallel.",
+            "bn": "কোন নিয়ামত? তাবারীর প্রথম উদাহরণ এক উদ্ধারের ঘটনা। তাঁর ব্যাখ্যায় আল্লাহ বলছেন: সমুদ্রে ঝোড়ো হাওয়ায় সে ধ্বংসের কিনারায় পৌঁছে গিয়েছিল, আমি তাকে সেই বিপদ থেকে বাঁচিয়ে ডাঙায় আনলাম। সঙ্গে তিনি যোগ করেন, আমার অন্য নিয়ামতও। ওই মুহূর্তে মানুষটি সাহায্যের জন্য আল্লাহকেই ডাকছিল, আর কাউকে নয়। তীরে উঠে সে তাঁর স্মরণ থেকে মুখ ফিরিয়ে নিল। দৃশ্যটি এ সূরারই ১৭:৬৭ আয়াতের, আর ইবন কাসীর এখানে মিল দেখাতে সেই আয়াত উদ্ধৃত করেন।"
+          },
+          {
+            "en": "Others widen the favour to the good things of an ordinary life. Ibn Kathir lists wealth, health, openings, provision and victory, and a man getting what he wants. Both at-Tabari and Ibn Kathir then bring in the words of 10:12, that he passes on as if he had never called on Us over a harm that touched him. None of them finds fault with the favour itself. As-Sa'di says where the fault lies: he rejoices in the blessings and grows insolent with them, and neither thanks his Lord nor remembers Him.",
+            "bn": "অন্যরা নিয়ামতকে ছড়িয়ে দেন রোজকার জীবনের ভালো জিনিসগুলোতে। ইবন কাসীরের তালিকায় আছে সম্পদ, সুস্থতা, সাফল্যের দরজা খুলে যাওয়া, রিযিক, বিজয়, আর মনের চাওয়া পূরণ হওয়া। এরপর তাবারী ও ইবন কাসীর দুজনেই আনেন ১০:১২ আয়াতের কথা: সে এমনভাবে চলে যায়, যেন তাকে ছুঁয়ে যাওয়া কোনো কষ্টের জন্য সে কখনো আমাকে ডাকেইনি। নিয়ামতকে তাঁরা কেউ দোষ দেননি। দোষটা কোথায়, সা'দী তা বলেন: সে নিয়ামত পেয়ে উল্লাস করে, দেমাগ দেখায়, অথচ রবের শোকর করে না, তাঁকে স্মরণও করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What He Quietly Leaves Behind",
+          "bn": "চুপচাপ যা ফেলে আসে"
+        },
+        "p": [
+          {
+            "en": "The commentators name what he moves away from, and their answers differ. Al-Baghawi says it is remembrance of Allah and calling on Him; he draws himself off, which means that he gives up seeking nearness to Allah through du'a. For Ibn Kathir it is obedience and worship, for al-Muyassar obedience to his Lord. Al-Qurtubi names pondering the signs of Allah, giving thanks, and upholding the rights that are Allah's. Mujahid's gloss, in at-Tabari, names no act at all: he drew far away from Us.",
+            "bn": "সে কী থেকে সরে যায়, তাফসীরকারেরা তা বলেন, আর উত্তরগুলো এক নয়। বাগাভীর কাছে তা আল্লাহর স্মরণ আর তাঁকে ডাকা। সে নিজেকে দূরে সরিয়ে নেয়, মানে দু'আর মাধ্যমে আল্লাহর নৈকট্য চাওয়া ছেড়ে দেয়। ইবন কাসীরের কাছে তা আনুগত্য আর ইবাদত, মুয়াসসারের কাছে রবের আনুগত্য। কুরতুবী বলেন আল্লাহর আয়াত নিয়ে ভাবা, শোকর করা, আর আল্লাহর হকগুলো আদায় করার কথা। তাবারীতে মুজাহিদের ব্যাখ্যায় কোনো আমলের নামই নেই, আছে শুধু এটুকু: সে আমার কাছ থেকে দূরে সরে গেল।"
+          },
+          {
+            "en": "Laid together, these are the parts of a day spent near Allah: a prayer, a word of remembrance, a thank you, a verse thought over. They can lapse little by little, sometimes without the man himself noticing. 'Ata', in al-Baghawi, sees pride in it: he made himself great and grew haughty. Al-Qurtubi joins the two senses: he was proud, and he drew far. At-Tabari explains bi-janibihi, with his side, as with his own self. What withdraws is the whole man.",
+            "bn": "সব মিলিয়ে দেখলে এগুলো আল্লাহর কাছাকাছি কাটানো একটা দিনেরই টুকরো: একটু দু'আ, একটু জিকির, একবার শোকর, কোনো আয়াত নিয়ে খানিক ভাবা। এগুলো একটু একটু করে খসে যেতে পারে, কখনো মানুষটি নিজেও টের পায় না। বাগাভীতে আতা এর মধ্যে দেখেন অহংকার: সে নিজেকে বড় ভাবল, দম্ভ করল। কুরতুবী দুটি অর্থ জুড়ে দেন: সে অহংকার করল আর দূরে সরে গেল। বিজানিবিহী, নিজের পাশ নিয়ে, কথাটির অর্থ তাবারী করেন: নিজেকে নিয়ে। অর্থাৎ সরে যায় গোটা মানুষটাই।"
+          },
+          {
+            "en": "The same words, a'rada wa na'a bi-janibihi, stand in 41:51, and the reflection there sets out the verb's family and a line of verse that al-Qurtubi quotes for it. A second reading, naa'a, puts the alif before the hamza. Al-Baghawi gives it to Ibn 'Amir and Abu Ja'far. Some take it as the same verb with its letters changed round, others as a word for rising up. At-Tabari accepts it as Arab usage, and holds na'a to be the purer Arabic.",
+            "bn": "আ'রাদা ওয়া নাআ বিজানিবিহী, হুবহু এ শব্দগুলো আছে ৪১:৫১ আয়াতেও। ক্রিয়াটির শব্দ-পরিবার আর কুরতুবীর আনা কবিতার চরণটি পাবেন সেখানকার আলোচনায়। শব্দটির আরেকটি কিরাআত না-আ, যেখানে আলিফ বসে হামযার আগে। বাগাভীর মতে এভাবে পড়েছেন ইবন আমির ও আবু জাফর। কেউ বলেন এটি একই ক্রিয়া, শুধু অক্ষরের জায়গা বদলেছে; কেউ বলেন এর অর্থ উঠে দাঁড়ানো। তাবারী একে আরবদের ব্যবহার বলে মেনে নেন, তবে তাঁর কাছে নাআ রূপটিই বেশি বিশুদ্ধ আরবি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ya'us: Letting Go of Hope",
+          "bn": "ইয়াউস: আশা ছেড়ে দেওয়া"
+        },
+        "p": [
+          {
+            "en": "Then comes the second season. The evil here is not a sin he commits; the commentators gloss it as things that happen to a person. Ibn Kathir says calamities, accidents and misfortunes. Al-Qurtubi says a hardship of poverty, sickness or misery, al-Muyassar poverty or sickness, as-Sa'di sickness and the like. The verb is massa, it touched him. Troubles like these reach thankful people and careless people alike, and the verse does not say that the man brought them on himself.",
+            "bn": "এবার দ্বিতীয় অবস্থা। এখানে মন্দ মানে তার করা কোনো গুনাহ নয়। তাফসীরকারেরা এর অর্থ করেন এমন জিনিস দিয়ে, যা মানুষের উপর এসে পড়ে। ইবন কাসীর বলেন বিপদ, দুর্ঘটনা, দুর্যোগ। কুরতুবী বলেন অভাব, অসুখ বা দুর্দশার কষ্ট, মুয়াসসার বলে অভাব বা অসুখ, সা'দী বলেন অসুখ ও এ রকম কিছু। ক্রিয়াটি মাসসা, তাকে ছুঁল। এমন কষ্ট শোকরগুজার মানুষের ঘরেও আসে, উদাসীন মানুষের ঘরেও। আর মানুষটি নিজেই তা ডেকে এনেছে, আয়াতে এমন কথা নেই।"
+          },
+          {
+            "en": "Kana ya'usa: he is despairing. Ibn 'Abbas, through at-Tabari's chain, glosses the word as qanut, a person who has lost hope. Qatada says that when evil touches him he despairs and loses hope. At-Tabari says what the hope was for: he has given up on al-faraj, relief, and on ar-rawh, ease. That second word is what Ya'qub (AS) says in 12:87, when he tells his sons not to despair of the rawh of Allah. The reflection on 12:86 and 12:87 takes up that word.",
+            "bn": "কানা ইয়াউসা: সে নিরাশ হয়ে পড়ে। তাবারীর সনদে ইবন আব্বাস (রাঃ) শব্দটির অর্থ করেন কানূত, যে আশা হারিয়েছে। কাতাদা বলেন, মন্দ ছুঁলে সে হতাশ হয়, আশা ছেড়ে দেয়। আশাটা কিসের ছিল, তাবারী তা বলে দেন: আল-ফারাজ, মানে মুক্তি, এবং আর-রাওহ, মানে স্বস্তি। দ্বিতীয় শব্দটিই ইয়াকুব (আঃ)-এর মুখে আছে ১২:৮৭ আয়াতে, যেখানে তিনি ছেলেদের আল্লাহর রাওহ থেকে নিরাশ হতে মানা করেন। শব্দটির কথা আছে ১২:৮৬ ও ১২:৮৭ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Thoughts Beneath the Despair",
+          "bn": "নিরাশার নিচে তিনটি ধারণা"
+        },
+        "p": [
+          {
+            "en": "Several commentators look under the feeling and find a belief. Al-Qurtubi and al-Muyassar give one reason in nearly the same words: he does not trust in the bounty of Allah. Ibn Kathir describes a judgement about the future: he has given up on any good coming to him again after this. As-Sa'di says he has cut off his hope from his Lord and supposes that what he is in will last for ever.",
+            "bn": "কয়েকজন তাফসীরকার অনুভূতির নিচে তাকিয়ে একটা ধারণা খুঁজে পান। কুরতুবী ও মুয়াসসার প্রায় একই শব্দে একটাই কারণ দেন: আল্লাহর অনুগ্রহের উপর তার ভরসা নেই। ইবন কাসীর বলেন ভবিষ্যৎ নিয়ে তার রায়ের কথা: এরপর আর কোনো কল্যাণ তার কাছে ফিরবে, সে আশা সে ছেড়ে দিয়েছে। সা'দী বলেন, সে রবের কাছ থেকে আশা কেটে ফেলেছে, আর ধরে নিয়েছে এ অবস্থা চিরকাল থাকবে।"
+          },
+          {
+            "en": "Each of these is a verdict on something he cannot see. The verse itself holds a quiet reply, for its account of him opened with a favour, so the hard season is not the only thing he has ever been given. That is a reader's observation, not a commentator's. Ibn Kathir quotes 11:10 and 11:11, where a man who tastes favour after harm grows exultant, and then an exception follows: those who were patient and did righteous deeds, for whom there is forgiveness and a great reward.",
+            "bn": "তিনটিই এমন বিষয়ে রায়, যা সে দেখতে পায় না। আয়াতের ভেতরেই একটা মৃদু জবাব আছে: মানুষটির কথা শুরু হয়েছিল নিয়ামত দিয়ে, কাজেই কঠিন সময়টাই তার জীবনের একমাত্র পাওয়া নয়। এ অবশ্য পাঠকের পর্যবেক্ষণ, কোনো তাফসীরকারের কথা নয়। ইবন কাসীর উদ্ধৃত করেন ১১:১০ ও ১১:১১ আয়াত। সেখানে কষ্টের পর নিয়ামতের স্বাদ পেয়ে মানুষ উল্লাসে মাতে, তারপরই আসে ব্যতিক্রম: যারা সবর করেছে আর নেক আমল করেছে, তাদের জন্য আছে ক্ষমা ও বড় পুরস্কার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asked, and Still Waiting",
+          "bn": "জবাব আসতে দেরি হলে"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi records a second reading of the last clause, introduced with it is said. Here the man does pray. When harm and hardship come he pleads and calls on Allah; then the answer is delayed, and he despairs. Al-Baghawi follows it with advice: a believer should not despair of being answered, even if the answer is late, and so abandon du'a. On this reading the fault is not in the pleading, nor in finding the wait long, but in taking delay for refusal and letting the asking stop.",
+            "bn": "আয়াতের শেষ অংশের দ্বিতীয় একটি পাঠ বাগাভী উল্লেখ করেন, 'বলা হয়েছে' কথাটি দিয়ে। এখানে মানুষটি দু'আ করে ঠিকই। কষ্ট আর বিপদে সে কাকুতি-মিনতি করে, আল্লাহকে ডাকে। তারপর জবাব আসতে দেরি হয়, আর সে নিরাশ হয়ে পড়ে। এর সঙ্গে বাগাভী একটা উপদেশ জুড়ে দেন: দেরি হলেও মুমিনের উচিত নয় জবাব পাওয়ার আশা ছেড়ে দু'আ বন্ধ করা। এ পাঠে কাকুতি-মিনতি দোষের নয়, অপেক্ষা লম্বা লাগাও নয়। দোষ তার পরের ধাপে, যখন দেরিকে প্রত্যাখ্যান ভেবে মানুষ চাওয়াই থামিয়ে দেয়।"
+          },
+          {
+            "en": "This bears on a question left open in the reflection on 41:51. That verse begins with the same words, yet its man, when evil touches him, is full of broad prayer, while the man here is despairing. How do long prayer and despair belong to one person? On the reading al-Baghawi relays, they come one after the other: first the prayer, then the despair when no answer is seen. He does not mention 41:51 himself, and the other commentaries read here do not carry this reading.",
+            "bn": "৪১:৫১ আয়াতের আলোচনায় একটা প্রশ্ন খোলা রাখতে হয়েছিল, এ পাঠ সেখানে কাজে আসে। সে আয়াতের শুরুও একই শব্দে, অথচ মন্দ ছুঁলে সেখানকার মানুষটি লম্বা-চওড়া দু'আ করে, আর এখানকার মানুষটি নিরাশ। লম্বা দু'আ আর নিরাশা একই মানুষের হয় কী করে? বাগাভীর আনা পাঠে দুটি আসে একটির পর একটি: আগে দু'আ, তারপর জবাব চোখে না পড়লে নিরাশা। তিনি নিজে ৪১:৫১ আয়াতের কথা তোলেননি, আর এখানে পড়া অন্য তাফসীরগুলোতেও এ পাঠ নেই।"
+          },
+          {
+            "en": "No commentary read here attaches a hadith to this verse. A sound narration that is not attached to it speaks of the same moment. Al-Bukhari (6340) relates from Abu Hurayrah (RA) that the Prophet ﷺ said a person's du'a is answered as long as he does not grow hasty and say that he called and was not answered. It is quoted whole in the reflection on 2:186. It warns against that hasty conclusion, and it names no date by which an answer must be seen.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেনি। তবে একটি সহীহ বর্ণনা, যা এ আয়াতের সঙ্গে যুক্ত নয়, ঠিক এমন মুহূর্তের কথাই বলে। বুখারী (৬৩৪০) আবু হুরায়রা (রাঃ) থেকে আনেন, নবী ﷺ জানিয়েছেন যে মানুষের দু'আ কবুল হয়, যতক্ষণ না সে তাড়াহুড়ো করে বলে বসে যে ডেকেছি কিন্তু সাড়া পাইনি। পুরো হাদীসটি আছে ২:১৮৬ আয়াতের আলোচনায়। হাদীসটি সাবধান করে ওই তাড়াহুড়োর সিদ্ধান্ত থেকে। কত দিনের মধ্যে জবাব চোখে পড়বে, তা সেখানে বলা নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not a Name for the Grieving",
+          "bn": "শোকার্ত মানুষের নাম নয়"
+        },
+        "p": [
+          {
+            "en": "This has to be said plainly. The verse describes what it describes: one way of meeting ease and one way of meeting hardship. It licenses nothing against any living person or community. It gives no one leave to call a grieving, sick or exhausted person despairing, or to measure their faith by their low mood. The commentators read here speak of cutting off hope in Allah. None of them says a word here against tears, sorrow or tiredness.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি যা বর্ণনা করে, শুধু তা-ই করে: সুখকে নেওয়ার একটা ধরন, আর দুঃখকে নেওয়ার একটা ধরন। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। শোকার্ত, অসুস্থ বা ক্লান্ত কাউকে 'নিরাশ মানুষ' বলার অধিকার কারও নেই, তার ভেঙে পড়া মন দেখে ঈমান মাপার অধিকারও নেই। এখানে পড়া তাফসীরকারেরা বলছেন আল্লাহর কাছ থেকে আশা কেটে ফেলার কথা। চোখের পানি, দুঃখ বা ক্লান্তির বিরুদ্ধে তাঁরা এখানে কিছুই বলেননি।"
+          },
+          {
+            "en": "Grief and hope can live in one heart. Ya'qub (AS) grieved until his eyes turned white (12:84), laid his sorrow before Allah (12:86), and told his sons not to despair (12:87). If you are reading this in a dark stretch, finding hope faint is not the same as having thrown it away. Ask once more, even in a few words. Tell someone you trust how heavy it is, and see a doctor if you need one; accepting help takes nothing from your hope in Allah. And 39:53 calls even those who have wronged themselves not to despair of His mercy.",
+            "bn": "শোক আর আশা একই বুকে থাকতে পারে। ইয়াকুব (আঃ) এত কষ্ট পেয়েছিলেন যে তাঁর চোখ সাদা হয়ে গিয়েছিল (১২:৮৪), সেই কষ্ট তিনি আল্লাহর কাছে পেশ করেছেন (১২:৮৬), আর ছেলেদের বলেছেন নিরাশ না হতে (১২:৮৭)। আপনি যদি অন্ধকার কোনো সময়ে এ লেখা পড়েন, জেনে রাখুন, আশা ক্ষীণ হয়ে আসা আর আশা ছুড়ে ফেলা এক কথা নয়। অল্প কথায় হলেও আরেকবার চান। কষ্টটা কত ভারী, বিশ্বস্ত কাউকে বলুন, দরকার হলে ডাক্তার দেখান। সাহায্য নিলে আল্লাহর উপর আশা কমে না। ৩৯:৫৩ আয়াত তো নিজের উপর যুলুম করা মানুষকেও ডেকে বলে, তাঁর রহমত থেকে নিরাশ হয়ো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How the Trial Grows Lighter",
+          "bn": "বিপদ যেভাবে হালকা হয়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di does not end with the despairing man. He sets another person beside him, a man whom Allah has guided. When blessings come, that person humbles himself to his Lord and thanks Him for them. When harm comes, he pleads, and hopes that Allah will give him wellbeing and remove what has befallen him. By this, as-Sa'di says, the trial grows light upon him. He does not say that it disappears; he says that it weighs less.",
+            "bn": "সা'দী নিরাশ মানুষটির ছবি দিয়ে শেষ করেন না। পাশে আরেকজনকে দাঁড় করান, আল্লাহ যাকে হিদায়াত দিয়েছেন। নিয়ামত এলে সে রবের সামনে নত হয়, তাঁর শোকর করে। কষ্ট এলে সে কাকুতি-মিনতি করে, আর আশা রাখে যে আল্লাহ তাকে সুস্থতা দেবেন, যা এসে পড়েছে তা সরিয়ে দেবেন। সা'দী বলেন, এতেই বিপদ তার উপর হালকা হয়ে আসে। বিপদ মিলিয়ে যায়, এ কথা তিনি বলেন না। তিনি বলেন ভার কমার কথা।"
+          },
+          {
+            "en": "The picture answers the verse piece by piece: humility where the other drew himself off, thanks where he forgot, hope where he let go. Man in his two seasons appears again in 11:10, 30:36, 39:49, 42:48 and 70:19, each with its own reflection. From this verse a reader can take two small habits. In a good week, keep one act of worship that you learned in a bad one, and name the gift when you give thanks. In a bad week, ask today for what you asked for yesterday.",
+            "bn": "ছবিটি আয়াতের জবাব দেয় অংশে অংশে: যেখানে অন্যজন সরে গিয়েছিল সেখানে বিনয়, যেখানে ভুলে গিয়েছিল সেখানে শোকর, যেখানে হাল ছেড়েছিল সেখানে আশা। সুখে-দুঃখে মানুষের কথা আবার এসেছে ১১:১০, ৩০:৩৬, ৩৯:৪৯, ৪২:৪৮ ও ৭০:১৯ আয়াতে, প্রতিটির আলোচনা আলাদা। এ আয়াত থেকে দুটি ছোট অভ্যাস নেওয়া যায়। ভালো সপ্তাহে ধরে রাখুন এমন একটা আমল, যা খারাপ সময়ে শিখেছিলেন, আর শোকর করুন নিয়ামতটার নাম ধরে। খারাপ সপ্তাহে গতকাল যা চেয়েছিলেন, আজও তা চান।"
+          },
+          {
+            "en": "The exceptions hold something more. Ibn Kathir says except whoever Allah protects, and as-Sa'di says except whoever Allah guides. So neither thanks in ease nor hope in hardship is something a person has to produce alone. Both can be asked for, as plainly as health or provision: O Allah, keep me near You when life is wide, and keep me asking You when it is narrow. Those words are this article's own, not a narration.",
+            "bn": "ব্যতিক্রমের কথাগুলোতে আরেকটা জিনিস আছে। ইবন কাসীর বলেন, আল্লাহ যাকে রক্ষা করেন সে ছাড়া; সা'দী বলেন, আল্লাহ যাকে হিদায়াত দিয়েছেন সে ছাড়া। তাহলে সুখের শোকর বা দুঃখের আশা, কোনোটাই মানুষকে একা একা নিজের ভেতর থেকে গড়ে তুলতে হয় না। সুস্থতা আর রিযিকের মতো এ দুটোও চেয়ে নেওয়া যায়: হে আল্লাহ, জীবন যখন প্রশস্ত, আমাকে তোমার কাছে রাখো; আর যখন সংকীর্ণ, আমাকে তোমার কাছে চাইতে দাও। কথাগুলো এ লেখার নিজের, কোনো হাদীস নয়।"
+          }
+        ]
+      }
+    ]
+  },
   "17:85": {
     "sections": [
       {
