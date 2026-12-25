@@ -315,6 +315,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "74:4": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Words, Eight Opinions",
+          "bn": "দুটি শব্দ, আটটি মত"
+        },
+        "p": [
+          {
+            "en": "Wa-thiyabaka fa-tahhir: and your garments, purify. The verse is two words in Arabic, one of the short commands that open Surat al-Muddaththir, after rise and warn in 74:2 and magnify your Lord in 74:3. How these verses came down is told at 74:1, and the word order they share, the thing named first and then the command, is discussed at 74:3 and 74:5. This reflection stays with the two words themselves: what the garments are, and what it means to purify them.",
+            "bn": "ওয়া সিয়াবাকা ফা তাহহির: আর তোমার পোশাক পবিত্র করো। আরবিতে মাত্র দুটি শব্দ। সূরা মুদ্দাসসিরের শুরুতে ছোট ছোট আদেশের যে সারি, এটি তারই একটি। এর আগে আছে ওঠো, সতর্ক করো (৭৪:২) আর তোমার রবের মহিমা ঘোষণা করো (৭৪:৩)। আয়াতগুলো কীভাবে নাযিল হলো, সে কথা ৭৪:১ আয়াতের আলোচনায় আছে। আগে জিনিসটার নাম, তারপর আদেশ, এই বাক্যগঠন নিয়ে কথা হয়েছে ৭৪:৩ ও ৭৪:৫ আয়াতে। এখানে আমরা শুধু শব্দ দুটি নিয়েই থাকব: পোশাক বলতে কী, আর তা পবিত্র করা মানে কী।"
+          },
+          {
+            "en": "Thiyab, Ma'arif al-Qur'an notes, is the plural of thawb, and its primary sense is clothes. It adds that the word is also used figuratively for a person's action, heart, soul, character and religion, and that the Qur'an and Arabic idiom bear this out. Al-Qurtubi counts eight opinions on the verse. Deeds, the heart, the self, the body, character and religion are among them, and the eighth is the clothes a person actually wears. The main readings are set side by side below, with no winner declared.",
+            "bn": "মাআরিফুল কুরআন জানায়, সিয়াব হলো সাওব শব্দের বহুবচন, আর এর মূল অর্থ কাপড়। রূপক অর্থে শব্দটি মানুষের কাজ, অন্তর, আত্মা, চরিত্র ও দীনের জন্যও আসে। কুরআন আর আরবি বাগধারায় তার সাক্ষ্য আছে। কুরতুবী এ আয়াত নিয়ে আটটি মত গুনেছেন। তার মধ্যে আছে আমল, অন্তর, সত্তা, শরীর, চরিত্র ও দীন। অষ্টমটি হলো গায়ে পরার আসল কাপড়। নিচে প্রধান ব্যাখ্যাগুলো পাশাপাশি রাখা হলো। কোনোটিকে এখানে চূড়ান্ত বলা হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Washed With Water",
+          "bn": "পানি দিয়ে ধোয়া"
+        },
+        "p": [
+          {
+            "en": "Take the words as they stand, and they are about cloth. At-Tabari records a very short gloss from Muhammad ibn Sirin: wash them with water. Ibn Zayd gives a setting: the idolaters did not purify themselves, so Allah commanded him to purify himself and to purify his garments. Al-Muyassar, which explains 74:1 to 74:7 together, reads it the same way: purify your clothes from impurities. Al-Baghawi has the same sense from Ibn Sirin and Ibn Zayd, and as-Sa'di allows it as one of two possibilities. What the jurists concluded from it about prayer is a question for a trusted scholar, and it is not taken up here.",
+            "bn": "শব্দ দুটি যেমন আছে তেমন নিলে কথাটা কাপড় নিয়েই। তাবারী মুহাম্মাদ ইবন সীরীনের খুব ছোট একটি ব্যাখ্যা এনেছেন: পানি দিয়ে তা ধুয়ে নাও। ইবন যায়েদ একটা প্রেক্ষাপট বলে দেন। মুশরিকরা পবিত্রতা অর্জন করত না, তাই আল্লাহ তাঁকে আদেশ দিলেন নিজে পবিত্র হতে আর নিজের পোশাক পবিত্র করতে। মুয়াসসার ৭৪:১ থেকে ৭৪:৭ একসঙ্গে ব্যাখ্যা করে, সেখানেও অর্থ একই: তোমার কাপড় নাপাকি থেকে পবিত্র করো। বাগাভীও ইবন সীরীন ও ইবন যায়েদ থেকে একই অর্থ এনেছেন, আর সা'দী একে দুটি সম্ভাবনার একটি হিসেবে রেখেছেন। এ থেকে নামাজ নিয়ে ফকীহরা কী সিদ্ধান্তে এসেছেন, তা আস্থাভাজন আলেমকে জিজ্ঞেস করার বিষয়, এখানে সে আলোচনা তোলা হচ্ছে না।"
+          },
+          {
+            "en": "At-Tabari weighs the readings at the end. What Ibn Sirin and Ibn Zayd said, he writes, is the most apparent of its meanings. Then he turns to the other reading, purity from sins, and says that most of the early Muslims held it. He closes with the words: Allah knows best what He meant by it. Ibn Kathir reports that Ibn Jarir, that is at-Tabari, chose the reading about clothes. At-Tabari's own lines are a little more open than that.",
+            "bn": "শেষে তাবারী মতগুলো ওজন করেন। তাঁর কথায়, ইবন সীরীন ও ইবন যায়েদের ব্যাখ্যাই আয়াতের সবচেয়ে স্পষ্ট অর্থ। তারপর তিনি অন্য ব্যাখ্যাটির কথা তোলেন, গুনাহ থেকে পবিত্রতা, আর বলেন সালাফের বেশির ভাগ এ মতেই ছিলেন। সবশেষে লেখেন, এতে আল্লাহর উদ্দেশ্য কী, তা আল্লাহই ভালো জানেন। ইবন কাসীর জানান, ইবন জারীর, অর্থাৎ তাবারী, কাপড়ের ব্যাখ্যাটিই বেছে নিয়েছেন। তাবারীর নিজের লেখা অবশ্য এর চেয়ে একটু বেশি খোলা।"
+          },
+          {
+            "en": "Two cautions belong here. The command was given to the Prophet ﷺ, and a command does not mean that what it asks for was missing; how the commentators explain this for the next command is told at 74:5. And Ibn Zayd's remark describes what the idolaters of that time did. It licenses nothing against any living person or community, and it gives no one a reason to measure another's faith or worth by clothes, by stains, or by poverty.",
+            "bn": "এখানে দুটি কথা মনে রাখা দরকার। আদেশটি নবী ﷺ-কে দেওয়া। আর কোনো আদেশ এলেই বোঝায় না যে সে জিনিসের অভাব ছিল। পরের আদেশটির বেলায় তাফসীরকারেরা এ কথা কীভাবে বুঝিয়েছেন, তা ৭৪:৫ আয়াতের আলোচনায় আছে। দ্বিতীয়ত, ইবন যায়েদের কথাটি সেই সময়ের মুশরিকদের আচরণের বর্ণনা। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে তা কোনো কিছুর অনুমতি দেয় না। কাপড়, কাপড়ের দাগ কিংবা দারিদ্র্য দেখে কারও ঈমান বা মর্যাদা মাপার সুযোগও দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Clean of Garments, They Said",
+          "bn": "আরবদের মুখে পরিষ্কার পোশাক"
+        },
+        "p": [
+          {
+            "en": "Why would a listener hear anything but cloth? Qatadah answers from the speech of the Arabs. In at-Tabari he calls it an expression the Arabs used to say, purify your garments, meaning from sins. In a second report he explains the usage: when a man broke his pledge and did not keep a covenant, they called him soiled of garments, and when he kept it and did right, they called him purified of garments. Al-Baghawi says the same of the Arabs in general: the truthful, loyal man is pure of garments, and the one who betrays is soiled.",
+            "bn": "কাপড় ছাড়া অন্য কিছু শ্রোতার মনে আসবে কেন? কাতাদা এর জবাব দেন আরবদের মুখের ভাষা থেকে। তাবারীর বর্ণনায় তিনি বলেন, তোমার পোশাক পবিত্র করো, এটি আরবদের একটি চালু কথা, মানে গুনাহ থেকে। আরেক বর্ণনায় তিনি ব্যবহারটা খুলে বলেন। কেউ অঙ্গীকার ভাঙলে, ওয়াদা না রাখলে আরবরা তাকে বলত ময়লা পোশাকের লোক। আর ওয়াদা রাখলে, ঠিকভাবে চললে বলত পবিত্র পোশাকের লোক। বাগাভীও আরবদের সম্পর্কে একই কথা বলেন: সত্যবাদী, বিশ্বস্ত মানুষ তাদের ভাষায় পবিত্র পোশাকের, আর বিশ্বাসঘাতক ময়লা পোশাকের।"
+          },
+          {
+            "en": "Others heard the idiom stretch over the whole of a person's conduct. Abu Razin says that when a man's deeds were foul, people said so-and-so is foul of garments, and when his deeds were good, they said he is pure of garments. As-Suddi, in al-Baghawi, reports the same two phrases for the righteous man and the wicked one. One report from Ibn 'Abbas (RA) gives only the phrase itself as the explanation: in the speech of the Arabs, clean of garments.",
+            "bn": "অন্যরা এই বাগধারায় মানুষের গোটা আচরণ দেখেছেন। আবু রাযীন বলেন, কারও কাজ খারাপ হলে লোকে বলত, অমুকের পোশাক নোংরা। কাজ ভালো হলে বলত, অমুকের পোশাক পবিত্র। বাগাভীর বর্ণনায় সুদ্দীও নেককার আর পাপাচারী মানুষের জন্য একই দুটি কথা জানান। ইবন আব্বাস (রাঃ) থেকে একটি বর্ণনায় ব্যাখ্যা হিসেবে এসেছে শুধু সেই চালু কথাটাই: আরবদের ভাষায়, পরিচ্ছন্ন পোশাকের মানুষ।"
+          },
+          {
+            "en": "Ibn 'Abbas (RA) also had a line of poetry for it. 'Ikrimah relates that a man came to him and asked about this verse. He answered, and then said: have you not heard what Ghaylan ibn Salamah of Thaqif said? In that line the poet praises Allah that he has not put on the garment of a wrongdoer, nor veiled himself in treachery. Betrayal, too, is something a man can put on, and the line gives thanks for never having worn it.",
+            "bn": "ইবন আব্বাস (রাঃ)-এর কাছে এর পক্ষে কবিতার একটি লাইনও ছিল। ইকরিমা বর্ণনা করেন, এক লোক তাঁর কাছে এসে এ আয়াত নিয়ে জানতে চাইল। তিনি জবাব দিলেন, তারপর বললেন, সাকীফ গোত্রের গাইলান ইবন সালামার কথাটা কি শোনোনি? সেই লাইনে কবি আল্লাহর প্রশংসা করছেন যে তিনি কখনো পাপাচারীর পোশাক পরেননি, বিশ্বাসঘাতকতায় নিজেকে ঢাকেননি। বিশ্বাসঘাতকতাও মানুষ গায়ে চড়ায়, আর তা কখনো পরেননি বলেই তাঁর এই শুকরিয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Worn Upon Treachery",
+          "bn": "গুনাহ গায়ে নিয়ে নয়"
+        },
+        "p": [
+          {
+            "en": "The answer Ibn 'Abbas (RA) gave that man was: do not wear them upon disobedience, nor upon treachery. 'Ikrimah and ad-Dahhak are also reported as saying not to wear them upon disobedience. Through 'Ata' comes a shorter answer from Ibn 'Abbas (RA), from sin, and at-Tabari carries similar words from Ibrahim, from 'Ata' himself and from 'Amir ash-Sha'bi, while Qatadah says: purify them from acts of disobedience. This is the reading at-Tabari says most of the early Muslims held, and he sums it up as: your body, purify it from sins.",
+            "bn": "সেই লোকটিকে ইবন আব্বাস (রাঃ) জবাব দিয়েছিলেন: নাফরমানির ওপর তা পরো না, বিশ্বাসঘাতকতার ওপরও না। নাফরমানির ওপর না পরার কথাটি ইকরিমা ও দাহহাক থেকেও এসেছে। আতার সূত্রে ইবন আব্বাস (রাঃ)-এর আরও ছোট একটি জবাব আছে: গুনাহ থেকে। ইবরাহীম, আতা নিজে এবং আমির শা'বী থেকেও তাবারী কাছাকাছি কথা এনেছেন। কাতাদা বলেন, নাফরমানি থেকে তা পবিত্র করো। তাবারীর মতে সালাফের বেশির ভাগ এই ব্যাখ্যাই দিয়েছেন। এর সারকথা তিনি লেখেন এভাবে: তোমার শরীরকে গুনাহ থেকে পবিত্র করো।"
+          },
+          {
+            "en": "Two more voices fill out the picture. Al-Baghawi relates from Ubayy ibn Ka'b (RA): do not wear them upon treachery, nor upon wrongdoing, nor sin; wear them while you are upright and pure. Al-Qurtubi relates from Sufyan ibn 'Uyaynah: do not wear your garments upon a lie, nor injustice, nor treachery, nor sin. The clothes may be the same ones as yesterday. What matters in these reports is the state of the person who steps into them.",
+            "bn": "আরও দুজনের কথায় ছবিটা পূর্ণ হয়। বাগাভী উবাই ইবন কাব (রাঃ) থেকে আনেন: বিশ্বাসঘাতকতা, জুলুম বা গুনাহের ওপর তা পরো না, তা পরো নেককার ও পবিত্র অবস্থায়। কুরতুবী আনেন সুফিয়ান ইবন উয়াইনার কথা: মিথ্যা, অবিচার, বিশ্বাসঘাতকতা কিংবা গুনাহের ওপর তোমার পোশাক পরো না। কাপড় হয়তো গতকালেরটাই। এসব বর্ণনায় আসল কথা হলো, যে মানুষটা তা পরছে তার অবস্থা কী।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Deeds, Heart and Character",
+          "bn": "আমল, অন্তর ও চরিত্র"
+        },
+        "p": [
+          {
+            "en": "Another group says directly what the garments stand for. Mujahid says: your deeds, set them right, and Abu Razin says the same. Sa'id ibn Jubayr says: your heart and your intention, purify. Al-Hasan and Muhammad ibn Ka'b al-Qurazi say: your character, make it good. Al-Qurtubi gives the reasoning for the last: a person's character wraps around all his states as his clothes wrap around him. For the heart he cites a line of Imru' al-Qays in which, he says, garments mean the heart.",
+            "bn": "আরেক দল সরাসরি বলে দেন, পোশাক মানে কী। মুজাহিদ বলেন: তোমার আমল, তা শুধরে নাও। আবু রাযীনও তা-ই বলেন। সাঈদ ইবন জুবাইর বলেন: তোমার অন্তর ও নিয়ত পবিত্র করো। হাসান বসরী ও মুহাম্মাদ ইবন কাব কুরাযী বলেন: তোমার চরিত্র সুন্দর করো। শেষ কথাটির যুক্তি দেন কুরতুবী: কাপড় যেমন মানুষকে ঘিরে থাকে, চরিত্রও তেমনি তার সব অবস্থাকে ঘিরে রাখে। অন্তর অর্থের পক্ষে তিনি ইমরুল কায়েসের কবিতার একটি লাইন আনেন, যেখানে তাঁর মতে পোশাক মানে অন্তর।"
+          },
+          {
+            "en": "Mujahid is reported with three answers, and Ibn Kathir keeps them all. One is deeds. Another is blunt: yourself, not his clothes. The third seems to come from elsewhere: you are no soothsayer and no sorcerer, so turn away from what they say. At-Tabari sets that one down as a view of its own and does not explain how it joins the word garments. Read that way, the words steady the Prophet ﷺ against a charge that was never true of him.",
+            "bn": "মুজাহিদ থেকে তিনটি জবাব এসেছে, ইবন কাসীর তিনটিই রেখে দিয়েছেন। একটি হলো আমল। আরেকটি একেবারে সোজা: তোমার নিজেকে, তাঁর কাপড়কে নয়। তৃতীয়টি যেন অন্য দিক থেকে আসে: তুমি গণক নও, জাদুকরও নও, তাই তারা যা বলে তা থেকে মুখ ফিরিয়ে নাও। তাবারী এটিকে আলাদা মত হিসেবে রেখেছেন, পোশাক শব্দের সঙ্গে এর যোগ কোথায় তা বলেননি। এভাবে পড়লে কথাটা এমন এক অপবাদের মুখে নবী ﷺ-কে স্থির রাখে, যা তাঁর বেলায় কখনো সত্য ছিল না।"
+          },
+          {
+            "en": "As-Sa'di puts the widest of these senses first. The garments may be all one's deeds, he says, and purifying them means making them sincere, doing them in the fullest way, and clearing them of whatever cancels, spoils or lessens them. Among the things a servant is told to keep out of his worship he names showing off, self-admiration, pride and heedlessness. No one else can see such stains, and a deed can look spotless while carrying them.",
+            "bn": "সা'দী এসবের মধ্যে সবচেয়ে প্রশস্ত অর্থটি আগে আনেন। তিনি বলেন, হতে পারে পোশাক মানে সব আমল। তখন তা পবিত্র করা মানে আমলকে খাঁটি করা, সবচেয়ে পূর্ণভাবে আদায় করা, আর যা কিছু আমলকে বাতিল করে, নষ্ট করে বা কমিয়ে দেয় তা থেকে মুক্ত রাখা। ইবাদতে যেসব থেকে বান্দাকে দূরে থাকতে বলা হয়েছে, তার মধ্যে তিনি নাম নেন লোক দেখানো, নিজেকে নিয়ে মুগ্ধতা, অহংকার আর গাফিলতির। এসব দাগ অন্য কেউ দেখতে পায় না। দাগ নিয়েও একটা আমল বাইরে থেকে ঝকঝকে দেখাতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Cloth Came From",
+          "bn": "কাপড়টা কেনা কী দিয়ে"
+        },
+        "p": [
+          {
+            "en": "One report keeps the garments as garments but asks how they were paid for. Through al-'Awfi, Ibn 'Abbas (RA) is reported to say: do not let the clothes you wear be from earnings that are not good. Al-Qurtubi lists this among the literal readings: wear only what comes from lawful earnings, so that the garments are pure of the unlawful. Ma'arif al-Qur'an allows the same sense.",
+            "bn": "একটি বর্ণনায় পোশাক মানে পোশাকই, তবে নজর পড়েছে তা কী দিয়ে কেনা সেদিকে। আওফীর সূত্রে ইবন আব্বাস (রাঃ) থেকে এসেছে: তোমার পরনের কাপড় যেন এমন উপার্জনের না হয় যা ভালো নয়। কুরতুবী এটিকে আক্ষরিক ব্যাখ্যাগুলোর মধ্যে রেখেছেন: শুধু হালাল উপার্জনের কাপড় পরো, যাতে তা হারাম থেকে পবিত্র থাকে। মাআরিফুল কুরআনেও এ অর্থের জায়গা আছে।"
+          },
+          {
+            "en": "Here cloth and conduct meet. A shirt can be washed white and still have been bought with a wage someone else was never paid, and water does not reach that. Tawus is reported with one more literal reading, to shorten the garments, because that keeps them clean. The water, the money and the hem are different concerns, but each begins with something a person puts on in the morning.",
+            "bn": "কাপড় আর আচরণ এখানে এসে মিলে যায়। জামা ধুয়ে ধবধবে করা যায়, অথচ তা হয়তো কেনা হয়েছে কারও না-দেওয়া মজুরির টাকায়। পানি সে দাগে পৌঁছায় না। তাউস থেকে আরও একটি আক্ষরিক ব্যাখ্যা আছে: পোশাক খাটো রাখা, কারণ তাতে তা পরিষ্কার থাকে। পানি, টাকা আর কাপড়ের ঝুল, ভাবনাগুলো আলাদা। তবে প্রতিটির শুরু এমন কিছু দিয়ে, যা মানুষ সকালে উঠে গায়ে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Shirt Seen in a Dream",
+          "bn": "স্বপ্নে দেখা জামা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi's seventh opinion is religion: your religion, purify. To show that clothing can stand for religion he turns to a dream of the Prophet ﷺ, which he places in the two Sahihs. Muslim has it (2390), and al-Bukhari's wording follows, both from Abu Sa'id al-Khudri (RA). The narration does not mention this verse. It shows what a garment meant when the Prophet ﷺ himself explained one.",
+            "bn": "কুরতুবীর গোনা সপ্তম মত হলো দীন: তোমার দীনকে পবিত্র করো। পোশাক দিয়ে যে দীন বোঝানো যায়, তা দেখাতে তিনি নবী ﷺ-এর একটি স্বপ্নের কথা আনেন, আর বলেন এটি দুই সহীহ গ্রন্থেই আছে। মুসলিমে তা আছে (২৩৯০), আর নিচে দেওয়া হলো বুখারীর শব্দ। দুটিই আবু সাঈদ খুদরী (রাঃ) থেকে। বর্ণনায় এ আয়াতের উল্লেখ নেই। নবী ﷺ নিজে যখন একটি পোশাকের ব্যাখ্যা দিয়েছেন, তখন তার অর্থ কী হয়েছে, এতে সেটুকুই দেখা যায়।"
+          },
+          {
+            "en": "Al-Bukhari records in his Sahih (23): 'Narrated Abu Said Al-Khudri: Allah's Messenger (ﷺ) said, \"While I was sleeping I saw (in a dream) some people wearing shirts of which some were reaching up to the breasts only while others were even shorter than that. Umar bin Al-Khattab was shown wearing a shirt that he was dragging.\" The people asked, \"How did you interpret it? (What is its interpretation) O Allah's Messenger (ﷺ)?\" He (the Prophet (ﷺ) ) replied, \"It is the Religion.\"'",
+            "bn": "বুখারী তাঁর সহীহ গ্রন্থে (২৩) বর্ণনা করেন: 'আবু সাঈদ খুদরী (রাঃ) বলেন, আল্লাহর রাসূল ﷺ বলেছেন, \"আমি ঘুমিয়ে ছিলাম, তখন (স্বপ্নে) কিছু মানুষকে দেখলাম, তাদের গায়ে জামা। কারও জামা শুধু বুক পর্যন্ত পৌঁছেছে, কারও তার চেয়েও খাটো। আর উমর ইবনুল খাত্তাবকে দেখানো হলো, তাঁর গায়ে এমন জামা যা তিনি টেনে চলছিলেন।\" লোকেরা জিজ্ঞেস করল, \"হে আল্লাহর রাসূল, আপনি এর কী ব্যাখ্যা করলেন?\" নবী ﷺ বললেন, \"দীন।\"'"
+          },
+          {
+            "en": "This is an image of religion, and nothing is drawn from it here about the length of clothes; the narration on dragging a garment out of pride, in al-Bukhari (5784), is a separate one. Through al-Mawardi, naming no collection, al-Qurtubi also relays a report on the garments people are raised in, read there as deeds. Abu Dawud has one close to it (3114), with no grading given. These are only mentioned here.",
+            "bn": "এ হলো দীনের একটি ছবি, কাপড় কত লম্বা হবে তা নিয়ে এখানে এ থেকে কিছু টানা হচ্ছে না। অহংকার করে কাপড় টেনে চলা নিয়ে বুখারীর হাদীসটি (৫৭৮৪) আলাদা। মাওয়ারদীর সূত্রে, কোনো গ্রন্থের নাম ছাড়া, কুরতুবী আরেকটি বর্ণনাও উল্লেখ করেন: মানুষকে যে কাপড়ে তোলা হবে তা নিয়ে, সেখানে কাপড়ের অর্থ ধরা হয়েছে আমল। আবু দাউদে এর কাছাকাছি একটি বর্ণনা আছে (৩১১৪), তিনি তার কোনো মান বলেননি। এগুলো এখানে শুধু উল্লেখ করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Outside and Inside Together",
+          "bn": "ভেতর-বাহির একসঙ্গে"
+        },
+        "p": [
+          {
+            "en": "Must one reading push out the rest? Several commentators say no. Ibn Kathir writes that the verse may include all of this, together with purity of the heart. Ibn al-'Arabi, quoted by al-Qurtubi, sees nothing to prevent taking it in its general sense, literal and figurative both. Ma'arif al-Qur'an says the interpretations are not in conflict and enrich the meaning. As-Sa'di and al-Muyassar describe where the two sides meet: outward purity is part of completing inward purity.",
+            "bn": "একটি ব্যাখ্যা নিলে কি বাকিগুলো বাদ দিতেই হবে? কয়েকজন তাফসীরকার বলেন, না। ইবন কাসীর লেখেন, আয়াতটি অন্তরের পবিত্রতাসহ এর সবকিছুকেই শামিল করতে পারে। কুরতুবীর উদ্ধৃতিতে ইবনুল আরাবী বলেন, আক্ষরিক ও রূপক দুটো মিলিয়ে ব্যাপক অর্থে আয়াতটি নিতে কোনো বাধা নেই। মাআরিফুল কুরআনের মতে ব্যাখ্যাগুলোর মধ্যে বিরোধ নেই, বরং এগুলো অর্থকে সমৃদ্ধ করে। দুই দিক কোথায় মেলে, তা বলেন সা'দী ও মুয়াসসার: বাইরের পবিত্রতা ভেতরের পবিত্রতাকে পূর্ণ করারই অংশ।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an closes with 2:222, that Allah loves those who keep repenting and those who keep themselves pure, and with a saying that purification is half of faith, which Muslim records (223); its wording is at 103:1. So a day can begin with this verse. There is the shirt, the money that bought it, yesterday's promise, and the temper others will meet. Cloth is washed with water. A broken word needs putting right, a sin needs repentance, and a deed done for show needs its intention mended.",
+            "bn": "মাআরিফুল কুরআন শেষ করে ২:২২২ আয়াত দিয়ে: যারা বারবার তওবা করে আর যারা পবিত্র থাকে, আল্লাহ তাদের ভালোবাসেন। সঙ্গে আনে পবিত্রতা ঈমানের অর্ধেক হওয়ার কথাটি, যা মুসলিমে আছে (২২৩); তার পুরো শব্দ আছে ১০৩:১ আয়াতের আলোচনায়। দিনটা তাই এ আয়াত দিয়ে শুরু হতে পারে। সামনে আছে জামাটা, যে টাকায় তা কেনা, গতকালের দেওয়া কথা, আর যে মেজাজের মুখোমুখি হবে অন্যরা। কাপড় ধোয়া যায় পানিতে। ভাঙা কথা জোড়া দিতে হয়, গুনাহের জন্য লাগে তওবা, আর লোক দেখানো আমলের জন্য নিয়ত ঠিক করা।"
+          }
+        ]
+      }
+    ]
+  },
   "74:5": {
     "sections": [
       {

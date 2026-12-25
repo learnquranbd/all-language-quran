@@ -67087,6 +67087,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "What you do again and again may already be choosing your company for that Day. Keep to deeds you would gladly be joined by, and leave the pairing of others to Allah.",
     "lessonBn": "যে কাজ আপনি বারবার করেন, তা হয়তো এখনই ঠিক করে দিচ্ছে সেদিন আপনার সঙ্গী কারা হবে। তাই এমন আমল ধরে রাখুন যার টানে কারও সঙ্গে মিলতে আপনার ভালো লাগবে, আর অন্যদের জোড়া মেলানোর ভার আল্লাহর হাতেই ছেড়ে দিন।"
+  },
+  "74:4": {
+    "reflectionEn": "A command of two words, sent early in the message: and your garments, purify. Of all we own, clothes sit closest to us. They pick up whatever we walk through, and people see them before they see us. The Arabs called a man who kept his word clean of garments, and one who broke it soiled, so the first hearers could catch more than cloth in the order. Water takes care of the cloth. What takes care of the rest: the promise I broke, the money I did not ask about, the temper I wear at home? I wash a stain the day I see it. Do I hurry the same way over a stain on my conduct, or do I only turn that side away from people?",
+    "reflectionBn": "রিসালাতের একেবারে শুরুর দিকে আসা দুই শব্দের একটি আদেশ: আর তোমার পোশাক পবিত্র করো। আমাদের যা কিছু আছে, তার মধ্যে কাপড়ই থাকে শরীরের সবচেয়ে কাছে। পথে যা মাড়িয়ে আসি তার ছাপ কাপড়ে লাগে, আর মানুষ আমাদের দেখার আগে আমাদের কাপড় দেখে। যে কথা রাখত, আরবরা তাকে বলত পরিষ্কার পোশাকের মানুষ। যে কথা ভাঙত, তার পোশাককে বলত ময়লা। তাই প্রথম শ্রোতারা এ আদেশে কাপড়ের চেয়ে বেশি কিছু শুনতে পেতেন। কাপড়ের জন্য তো পানি আছে। বাকিটার জন্য কী আছে? যে কথা রাখিনি, যে টাকার খোঁজ নিইনি, যে মেজাজ গায়ে চড়িয়ে ঘরে ফিরি? কাপড়ে দাগ দেখলে সেদিনই ধুয়ে ফেলি। আচরণের দাগ নিয়েও কি আমার এমন তাড়া থাকে, নাকি শুধু সেই দিকটা মানুষের চোখ থেকে ঘুরিয়ে রাখি?",
+    "pointsEn": [
+      "Which promise of mine is still unkept, and whom do I need to speak to about it this week?",
+      "Do I know where the money for the clothes I am wearing came from, and am I at ease with the answer?",
+      "When I get ready for prayer, do I look to my heart with the care I give to my clothes?",
+      "What would the people at home say my character looks like on an ordinary evening?",
+      "Have I ever judged someone's heart by the way they were dressed?"
+    ],
+    "pointsBn": [
+      "আমার কোন কথাটা এখনো রাখা হয়নি? এ সপ্তাহে তা নিয়ে কার সঙ্গে কথা বলা দরকার?",
+      "এখন যে কাপড় পরে আছি, তার টাকাটা কোথা থেকে এসেছে তা কি জানি? উত্তরটা নিয়ে মনে কি শান্তি আছে?",
+      "নামাজের প্রস্তুতিতে কাপড়ের দিকে যতটা খেয়াল করি, অন্তরের দিকে কি ততটা করি?",
+      "সাধারণ একটা সন্ধ্যায় আমার চরিত্র দেখতে কেমন, ঘরের মানুষেরা কী বলবে?",
+      "কারও পোশাক দেখে কি কখনো তার অন্তরের বিচার করে ফেলেছি?"
+    ],
+    "lessonEn": "Keep clean what people see and what they do not: the clothes you stand in, the word you gave, the earnings you live on, and the heart you bring to Allah.",
+    "lessonBn": "মানুষ যা দেখে আর যা দেখে না, দুটোই পরিষ্কার রাখুন: পরনের কাপড়, দেওয়া কথা, জীবিকার উপার্জন, আর যে অন্তর নিয়ে আল্লাহর সামনে দাঁড়ান।"
   }
 };
 
