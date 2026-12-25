@@ -62373,6 +62373,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Where you hold power over someone, take no more than is due, spare whoever cannot pay, and never turn a verse of one setting into a licence against people living now.",
     "lessonBn": "যার উপর আপনার ক্ষমতা আছে, তার কাছ থেকে পাওনার বেশি নেবেন না, যে দিতে পারে না তাকে ছাড় দিন, আর এক সময়ের প্রেক্ষাপটে আসা আয়াতকে আজকের মানুষের বিরুদ্ধে অনুমতিপত্র বানাবেন না।"
+  },
+  "14:5": {
+    "reflectionEn": "Musa (AS) is sent with signs and a task: bring your people out of the darknesses into the light. Then he is told how to begin: remind them of the days of Allah. It starts with a memory. Those days may be rescue, the sea opening and food in a wilderness, or the hour when peoples who refused the truth were overtaken. Either kind can move a heart that has stopped moving. And the verse closes by naming who finds the signs in them: the one who is patient again and again, and thankful again and again. I have days like that behind me too. When I look back, do I see Him in them, or only what I gained and what I lost?",
+    "reflectionBn": "মূসা (আঃ)-কে নিদর্শন দিয়ে পাঠানো হলো, সঙ্গে একটা কাজ: তোমার কওমকে অন্ধকাররাশি থেকে আলোর দিকে বের করে আনো। কীভাবে শুরু করবেন, তা-ও বলে দেওয়া হলো: তাদের আল্লাহর দিনগুলোর কথা মনে করিয়ে দাও। শুরুটা তাই স্মৃতি দিয়ে। সে দিনগুলো হতে পারে উদ্ধারের দিন, যেদিন সাগর পথ খুলে দিয়েছিল আর মরুর বুকে খাবার এসেছিল। আবার হতে পারে সেই মুহূর্ত, যখন সত্য ফিরিয়ে দেওয়া জাতিগুলো ধরা পড়েছিল। থেমে যাওয়া মনকে দুই রকম দিনই নাড়া দিতে পারে। আয়াতের শেষে আছে, এসব দিনে নিদর্শন খুঁজে পায় কে: যে বারবার সবর করে, বারবার শোকর করে। আমার পেছনেও এমন দিন আছে। ফিরে তাকালে আমি কি সেখানে তাঁকে দেখি, নাকি শুধু কী পেলাম আর কী হারালাম, সেটুকুই?",
+    "pointsEn": [
+      "Which day in my own life would I name first if someone asked me to speak of the days of Allah?",
+      "Is there a warning that once reached me in time, and have I let myself forget it?",
+      "When I want to help someone back to Allah, do I begin with blame, or with a reminder of His kindness to them?",
+      "Do I tell my family what Allah has done for us, or do those days go unspoken?",
+      "Is it patience or thankfulness that runs out in me first, and what would it take to practise it once more today?"
+    ],
+    "pointsBn": [
+      "কেউ যদি আমাকে আল্লাহর দিনগুলোর কথা বলতে বলে, নিজের জীবনের কোন দিনটার কথা আমি সবার আগে বলব?",
+      "এমন কোনো সতর্কবাণী কি আছে, যা একদিন ঠিক সময়ে আমার কাছে পৌঁছেছিল, আর আমি তা ভুলে বসে আছি?",
+      "কাউকে আল্লাহর দিকে ফিরতে সাহায্য করতে চাইলে আমি কি দোষ ধরা দিয়ে শুরু করি, নাকি তার উপর আল্লাহর দয়ার কথা মনে করিয়ে দিয়ে?",
+      "আল্লাহ আমাদের জন্য কী করেছেন, পরিবারের কাছে আমি কি তা বলি, নাকি সে দিনগুলোর কথা না-বলাই থেকে যায়?",
+      "আমার ভেতরে আগে ফুরায় কোনটা, সবর না শোকর? আজ আরেকবার সেটার চর্চা করতে কী লাগবে?"
+    ],
+    "lessonEn": "Keep alive the memory of what Allah has done, His kindnesses and His warnings, and let it lead you, and those you care for, towards the light with patience and thanks.",
+    "lessonBn": "আল্লাহ যা করেছেন, তাঁর দয়া আর তাঁর সতর্কবাণী, দুটোরই স্মৃতি জাগিয়ে রাখুন। সবর আর শোকর নিয়ে সেই স্মৃতিই আপনাকে ও আপনার প্রিয়জনদের আলোর দিকে এগিয়ে নিক।"
   }
 };
 

@@ -307,6 +307,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "14:5": {
+    "sections": [
+      {
+        "h": {
+          "en": "As You Were Sent, Musa Was",
+          "bn": "যেমন আপনি, তেমনি মূসা"
+        },
+        "p": [
+          {
+            "en": "Wa-laqad arsalna Musa bi-ayatina: and We certainly sent Musa with Our signs. The surah opened with a Book sent down to the Prophet ﷺ so that he might bring people out of the darknesses into the light (14:1). Now it names a messenger before him who carried the same charge. Ibn Kathir opens on that likeness: just as We sent you, O Muhammad, and sent down the Book to you, so We sent Musa (AS) among the Children of Israel. At-Tabari says it too: We sent Musa before you, as We sent you to your people with the like.",
+            "bn": "ওয়া লাকাদ আরসালনা মূসা বিআয়াতিনা: আর আমি তো মূসাকে আমার নিদর্শনসহ পাঠিয়েছি। সূরা শুরু হয়েছিল নবী ﷺ-এর উপর নাযিল হওয়া কিতাবের কথা দিয়ে, যাতে তিনি মানুষকে অন্ধকাররাশি থেকে আলোর দিকে বের করে আনেন (১৪:১)। এবার এল তাঁর আগের এক রাসূলের নাম, যাঁর কাঁধেও ছিল একই দায়িত্ব। ইবন কাসীর এই মিল দিয়েই শুরু করেন: হে মুহাম্মাদ, যেমন আপনাকে পাঠিয়েছি আর আপনার উপর কিতাব নাযিল করেছি, তেমনি মূসা (আঃ)-কে পাঠিয়েছি বনী ইসরাঈলের মধ্যে। তাবারীর কথাও তা-ই: আপনার আগে মূসাকে পাঠিয়েছি, যেমন আপনাকেও আপনার কওমের কাছে পাঠিয়েছি একই রকম প্রমাণ দিয়ে।"
+          },
+          {
+            "en": "As-Sa'di widens the circle. Allah commanded Musa (AS), he writes, with what He commanded His Messenger Muhammad ﷺ, and indeed with what all the messengers commanded their peoples. Ma'arif al-Qur'an stops at a single word that differs: here the command says your people, while 14:1 says mankind. It understands from this that Musa's mission was for the Children of Israel and for others in Egypt, and that the Prophet ﷺ was sent to the whole world. The errand is an old one, then, and what grows is its reach.",
+            "bn": "সা'দী পরিধিটা আরও বড় করে দেখান। তিনি লেখেন, আল্লাহ তাঁর রাসূল মুহাম্মাদ ﷺ-কে যে হুকুম দিয়েছেন, মূসা (আঃ)-কেও সেই হুকুমই দিয়েছেন। শুধু তা-ই নয়, সব রাসূলই নিজের কওমকে এই হুকুম দিয়েছেন। মাআরিফুল কুরআন থামে একটিমাত্র শব্দের পার্থক্যে। এখানে বলা হয়েছে তোমার কওম, আর ১৪:১ আয়াতে বলা হয়েছে মানবজাতি। এ থেকে তাফসীরটি বোঝে, মূসা (আঃ)-এর দায়িত্ব ছিল বনী ইসরাঈল ও মিসরের অন্যদের জন্য, আর নবী ﷺ এসেছেন গোটা দুনিয়ার জন্য। কাজটা তাই পুরোনো, বড় হয়েছে তার পরিসর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Miracles, Proofs, or the Torah",
+          "bn": "মুজিযা, প্রমাণ, নাকি তাওরাত"
+        },
+        "p": [
+          {
+            "en": "What were the signs? At-Tabari glosses them as Our evidences and Our proofs, and relays Mujahid's wordings: the clear proofs, and the nine signs, the flood and what came with it. Ibn Kathir and al-Qurtubi also give the nine in Mujahid's name. Al-Qurtubi explains the word as the miracles that point to his truthfulness, and the Muyassar says much the same: We supported him with miracles that showed he was true. Which nine they were, and how the lists differ, is set out in the reflection on 17:101.",
+            "bn": "কোন নিদর্শন নিয়ে তিনি গিয়েছিলেন? তাবারীর ব্যাখ্যায়, আমার দলিল ও প্রমাণসমূহ। মুজাহিদ থেকে তিনি একাধিক ভাষ্য আনেন: সুস্পষ্ট প্রমাণ, আবার নয়টি নিদর্শন, তুফান আর তার সঙ্গে যা যা এসেছিল। ইবন কাসীর ও কুরতুবীও মুজাহিদের নামে এই নয়টির কথা বলেন। কুরতুবীর মতে আয়াত মানে সেই মুজিযাগুলো, যা তাঁর সত্যবাদিতার প্রমাণ দেয়। মুয়াসসারের কথাও প্রায় এক: আমি তাঁকে এমন সব মুজিযা দিয়ে শক্তি জুগিয়েছি, যা দেখিয়ে দেয় তিনি সত্যবাদী। নয়টি কী কী, আর তালিকাগুলো কোথায় আলাদা, তা আছে ১৭:১০১ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an puts another possibility first. The ayat could be the verses of the Torah, since its very purpose was to spread the light of truth. Or they are miracles, among them the staff and the shining hand; in that case, it says, no sane person who had once seen them could go on clinging to denial. Either sense suits the command that follows. A verse recited can call people towards the light, and so can a sign seen with the eyes.",
+            "bn": "মাআরিফুল কুরআন আগে রাখে আরেকটি সম্ভাবনা। আয়াত বলতে তাওরাতের আয়াতও বোঝাতে পারে, কারণ সত্যের আলো ছড়ানোই ছিল তাওরাতের উদ্দেশ্য। আবার মুজিযাও হতে পারে, যেমন লাঠি আর উজ্জ্বল হাত। সে ক্ষেত্রে তাফসীরটি বলে, সুস্থ বিবেকের কেউ একবার এগুলো দেখলে আর অস্বীকার আঁকড়ে থাকতে পারে না। পরের হুকুমের সঙ্গে দুই অর্থই মানায়। তিলাওয়াত করা আয়াত মানুষকে আলোর দিকে ডাকে, চোখে দেখা নিদর্শনও ডাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "To Bring Out Is to Call",
+          "bn": "বের করে আনা মানে ডাক দেওয়া"
+        },
+        "p": [
+          {
+            "en": "An akhrij qawmaka mina z-zulumati ila n-nur: bring out your people from the darknesses into the light. At-Tabari explains the bringing out as calling: call them from misguidance to guidance, and from disbelief to faith. He relays the first pair from Ibn 'Abbas and from Qatada. Al-Baghawi names the means in a word, bi-d-da'wa, by the call. Ibn Kathir has the call lead somewhere: call them to good, so that they come out of the ignorance and misguidance they had been in, to the light of guidance and the insight of faith.",
+            "bn": "আন আখরিজ কাওমাকা মিনায যুলুমাতি ইলান নূর: তোমার কওমকে অন্ধকাররাশি থেকে আলোর দিকে বের করে আনো। তাবারীর কাছে এই বের করে আনার মানে ডাকা। তাদের ডাকো ভ্রষ্টতা থেকে হিদায়াতের দিকে, কুফর থেকে ঈমানের দিকে। প্রথম জোড়াটি তিনি ইবন আব্বাস (রাঃ) ও কাতাদা থেকে বর্ণনা করেন। বাগাভী উপায়টা এক শব্দে বলে দেন: বিদ-দাওয়াহ, দাওয়াতের মাধ্যমে। ইবন কাসীর দেখান সেই ডাক কোথায় নিয়ে যায়। তাদের কল্যাণের দিকে ডাকো, যাতে তারা যে অজ্ঞতা আর ভ্রষ্টতায় ছিল, তা থেকে বেরিয়ে আসে হিদায়াতের আলো আর ঈমানের অন্তর্দৃষ্টির দিকে।"
+          },
+          {
+            "en": "As-Sa'di names what stands on each side: the darknesses of ignorance and of disbelief with its branches, and the light of knowledge and of faith with what follows from it. The Muyassar puts the task in a line: We commanded him to call them to faith, so as to bring them out of misguidance to guidance. The verse gives Musa (AS) a charge, not a power over hearts. The opening verse says outright that people come out by their Lord's permission, and the reflection on 14:1 takes that up.",
+            "bn": "দুই পাশে কী আছে, সা'দী তার নাম বলে দেন। এক পাশে অজ্ঞতা, কুফর আর কুফরের শাখা-প্রশাখার অন্ধকার। অন্য পাশে ইলম, ঈমান আর ঈমানের সঙ্গে যা যা আসে, তার আলো। মুয়াসসার কাজটা এক বাক্যে বলে: আমি তাঁকে হুকুম দিয়েছি তাদের ঈমানের দিকে ডাকতে, যাতে তিনি তাদের ভ্রষ্টতা থেকে হিদায়াতে বের করে আনেন। আয়াতটি মূসা (আঃ)-কে দায়িত্ব দেয়, মানুষের অন্তরের উপর ক্ষমতা দেয় না। মানুষ যে বেরিয়ে আসে তাদের রবের অনুমতিতে, সূরার প্রথম আয়াত তা খোলাখুলি বলে দিয়েছে, আর সে আলোচনা ১৪:১ আয়াতের পাতায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Favours, Blows, or Both",
+          "bn": "নিয়ামত, আঘাত, নাকি দুটোই"
+        },
+        "p": [
+          {
+            "en": "Wa-dhakkirhum bi-ayyami llah: and remind them of the days of Allah. Every day is His, so which are these? Al-Baghawi and al-Qurtubi give a first answer in the names of Ibn 'Abbas, Ubayy ibn Ka'b, Mujahid and Qatada: the favours of Allah. In at-Tabari, Mujahid spells them out: He saved them from Pharaoh's people, split the sea for them, shaded them with clouds, and sent down manna and quails. At-Tabari reads the phrase this way himself: admonish them with My favours to them in the days that have passed.",
+            "bn": "ওয়া যাক্কিরহুম বিআইয়ামিল্লাহ: আর তাদের আল্লাহর দিনগুলোর কথা মনে করিয়ে দাও। সব দিনই তো তাঁর, তাহলে এগুলো কোন দিন? প্রথম উত্তরটা বাগাভী ও কুরতুবী আনেন ইবন আব্বাস, উবাই ইবন কা'ব (রাঃ), মুজাহিদ ও কাতাদার নামে: আল্লাহর নিয়ামত। তাবারীর বর্ণনায় মুজাহিদ সেগুলো একে একে বলেন। তিনি তাদের ফিরআউনের লোকদের হাত থেকে বাঁচিয়েছেন, তাদের জন্য সাগর চিরে দিয়েছেন, মেঘের ছায়া দিয়েছেন, নাযিল করেছেন মান্না ও সালওয়া। তাবারী নিজেও এভাবেই পড়েন: বিগত দিনগুলোতে তাদের উপর আমার যে নিয়ামত ছিল, তা দিয়ে তাদের উপদেশ দাও।"
+          },
+          {
+            "en": "Ibn Kathir explains the phrase the same way and names the same rescue. He also mentions a report, relayed by 'Abdullah the son of Imam Ahmad, that carries an explanation of these words back to the Prophet ﷺ, and he judges the version that stops at the Companion to be the likelier one. So it is only noted here, and nothing is built on it. The rescue itself is told in the next verse, where Musa (AS) speaks of it, and in the reflection on 14:6.",
+            "bn": "ইবন কাসীরও কথাটির একই ব্যাখ্যা দেন, একই উদ্ধারের কথা বলেন। ইমাম আহমাদের ছেলে আবদুল্লাহর একটি বর্ণনার কথাও তিনি আনেন, যেখানে এ শব্দগুলোর ব্যাখ্যা নবী ﷺ পর্যন্ত পৌঁছানো হয়েছে। তবে তাঁর বিচারে যে বর্ণনা সাহাবী পর্যন্ত এসে থামে, সেটাই বেশি সম্ভাব্য। তাই এখানে শুধু উল্লেখটুকু থাকল, এর উপর কিছু দাঁড় করানো হলো না। উদ্ধারের কাহিনিটা আছে পরের আয়াতে, মূসা (আঃ)-এর নিজের মুখে, আর তার আলোচনা ১৪:৬ আয়াতের পাতায়।"
+          },
+          {
+            "en": "The second answer hears something harder. For Ibn Zayd they are the days on which Allah took vengeance on the disobedient among the nations, recalled so that people fear meeting the same. Muqatil: what Allah brought upon past nations, which al-Qurtubi reports from Ibn 'Abbas as well. From Malik, through Ibn Wahb, he relays bala'uhu, His trials. Arabic knows this use, for a man is said to know the days of the Arabs, meaning their battles. The reflection on 10:102 meets the word on this side.",
+            "bn": "দ্বিতীয় উত্তরে সুরটা কঠিন। ইবন যায়দের মতে এগুলো সেই দিন, যেদিন আল্লাহ বিভিন্ন জাতির নাফরমানদের শাস্তি দিয়েছেন। সেগুলো মনে করানো হয়, যাতে মানুষ একই পরিণতির ভয় করে। মুকাতিল বলেন, অতীতের জাতিগুলোর উপর আল্লাহ যা নামিয়ে এনেছিলেন। কুরতুবী এ কথা ইবন আব্বাস (রাঃ) থেকেও আনেন। আর ইবন ওয়াহবের সূত্রে মালিক থেকে তিনি আনেন 'বালাউহু', তাঁর পরীক্ষা। আরবিতে এমন ব্যবহার চেনা। কেউ আরবদের দিনগুলো জানে বললে বোঝায়, সে তাদের যুদ্ধের ইতিহাস জানে। ১০:১০২ আয়াতের আলোচনায় শব্দটা এই দিক থেকেই এসেছে।"
+          },
+          {
+            "en": "Others hold both together. Al-Baghawi says what is meant is whatever those days held of favour and ordeal. The Muyassar has His favours and His punishments in His days. As-Sa'di speaks of His kindness to them and of His days among the nations who denied, so that they thank Him for His favours and beware of His punishment. Ma'arif al-Qur'an says the phrase has two senses and both can apply here. At-Tabari records a scholar of Arabic for whom it is like saying: take them with firmness and with gentleness. We settle on no side.",
+            "bn": "অন্যরা দুটোকেই একসঙ্গে ধরেন। বাগাভী বলেন, উদ্দেশ্য হলো সেই দিনগুলোতে নিয়ামত আর পরীক্ষা যা কিছু ছিল, সবই। মুয়াসসারে আছে, তাঁর দিনগুলোতে তাঁর নিয়ামত ও তাঁর শাস্তি। সা'দী বলেন তাদের উপর তাঁর অনুগ্রহের কথা, আর অস্বীকারকারী জাতিগুলোর মধ্যে তাঁর দিনগুলোর কথা, যাতে তারা তাঁর নিয়ামতের শোকর করে আর তাঁর শাস্তি থেকে সাবধান থাকে। মাআরিফুল কুরআনের মতে কথাটির দুটি অর্থ, আর এখানে দুটোই খাটে। তাবারী আরবি ভাষার এক পণ্ডিতের কথা আনেন, যাঁর কাছে এটা যেন বলা: তাদের কঠোরতা আর কোমলতা দুটো দিয়েই ধরো। আমরা কোনো পক্ষ চূড়ান্ত করছি না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why the Verse Says Days",
+          "bn": "আয়াতে 'দিন' বলা কেন"
+        },
+        "p": [
+          {
+            "en": "The verse does not say favours, and it does not say punishments. It says days. At-Tabari explains the economy: naming the days was enough in place of the favours, because they were days known to them, on which Allah had rescued them from Pharaoh's people, drowned their enemy, and made them heirs to land, homes and wealth. Al-Baghawi makes the same point about favour and ordeal alike. A people does not need a long account of a day it has lived through.",
+            "bn": "আয়াতে নিয়ামত বলা হয়নি, শাস্তিও বলা হয়নি। বলা হয়েছে দিন। এই সংক্ষেপের কারণ তাবারী বুঝিয়ে দেন। নিয়ামতের জায়গায় শুধু দিনের কথা বলাই যথেষ্ট ছিল, কারণ দিনগুলো তাদের চেনা। সেসব দিনে আল্লাহ তাদের ফিরআউনের লোকদের হাত থেকে উদ্ধার করেছেন, তাদের শত্রুকে ডুবিয়েছেন, তাদের বানিয়েছেন জমি, ঘরবাড়ি আর সম্পদের ওয়ারিস। বাগাভী একই কথা বলেন নিয়ামত ও পরীক্ষা দুটো নিয়েই। যে দিন কোনো জাতি নিজে পার করে এসেছে, তার লম্বা বিবরণ তাদের লাগে না।"
+          },
+          {
+            "en": "Can the word days itself mean favours? Some cited a line of the poet 'Amr ibn Kulthum, who calls his people's days bright and long, and al-Qurtubi cites it to that end. At-Tabari refuses the proof: the poet called them bright for his clan's strength in defying a king, and long because they were hard on its enemies. He keeps the reading, favours, and supports it from the early commentators instead. A sound conclusion does not make every argument offered for it sound, and he takes the trouble to say so.",
+            "bn": "'দিন' শব্দের নিজের অর্থই কি নিয়ামত হতে পারে? কেউ কেউ প্রমাণ এনেছেন কবি আমর ইবন কুলসুমের একটি পঙক্তি থেকে, যেখানে তিনি নিজের কওমের দিনগুলোকে বলেন উজ্জ্বল ও দীর্ঘ। কুরতুবীও সে উদ্দেশ্যেই পঙক্তিটি আনেন। তাবারী এ প্রমাণ মানেন না। কবি দিনগুলোকে উজ্জ্বল বলেছেন, কারণ এক রাজার সামনে মাথা না নোয়ানোর শক্তি তাঁর গোত্রের ছিল। আর দীর্ঘ বলেছেন, কারণ শত্রুদের জন্য দিনগুলো ছিল কঠিন। নিয়ামতের অর্থটা তিনি ঠিকই রাখেন, তবে তার সমর্থন আনেন প্রথম যুগের মুফাসসিরদের থেকে। সিদ্ধান্ত ঠিক হলেই তার পক্ষের সব যুক্তি ঠিক হয়ে যায় না, আর তিনি কষ্ট করে সেটা বলে দেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Scene in a Hadith",
+          "bn": "হাদীসে একই দৃশ্য"
+        },
+        "p": [
+          {
+            "en": "A hadith shows this very scene. Muslim records it in his Sahih (2380), in the second narration under that number, through Ibn 'Abbas from Ubayy ibn Ka'b (RA), who heard the Messenger of Allah ﷺ say: \"While Musa (peace be upon him) was among his people reminding them of the days of Allah, and the days of Allah are His favours and His trials\" (our translation). The published English shortens this clause, so it is given here from the Arabic. It is one clause of a long hadith; the rest is about his journey to Khadir, told at 18:60.",
+            "bn": "এই দৃশ্যটাই দেখা যায় একটি হাদীসে। মুসলিম তাঁর সহীহ গ্রন্থে এটি এনেছেন (২৩৮০), ওই নম্বরের দ্বিতীয় বর্ণনায়, ইবন আব্বাসের মাধ্যমে উবাই ইবন কা'ব (রাঃ) থেকে। তিনি রাসূলুল্লাহ ﷺ-কে বলতে শুনেছেন: \"মূসা আলাইহিস সালাম যখন তাঁর কওমের মধ্যে তাদের আল্লাহর দিনগুলোর কথা স্মরণ করিয়ে দিচ্ছিলেন, আর আল্লাহর দিনগুলো হলো তাঁর নিয়ামত ও তাঁর পরীক্ষা\" (আমাদের অনুবাদ)। প্রকাশিত ইংরেজি অনুবাদে এ অংশটুকু সংক্ষেপ করা, তাই এখানে আরবি থেকে দেওয়া হলো। এটি একটি দীর্ঘ হাদীসের একটিমাত্র বাক্যাংশ। বাকি অংশ খিযিরের কাছে তাঁর সফর নিয়ে, যা আছে ১৮:৬০ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Al-Qurtubi quotes this hadith under our verse. It does not say when or why the verse came down, but its words are the verse's words: his people, reminding, the days of Allah. The explanation inside it names both sides, favours and trials, the pair that the commentators above join or divide. In the commentaries read here, those who hold to a single side do not discuss this narration, so we leave their difference as it stands. What the hadith adds is a picture: Musa (AS) among his people, with this reminder on his tongue.",
+            "bn": "কুরতুবী এ আয়াতের আলোচনাতেই হাদীসটি আনেন। আয়াত কখন বা কেন নাযিল হয়েছে, হাদীসে তা নেই। তবে এর শব্দগুলো আয়াতেরই শব্দ: তাঁর কওম, স্মরণ করিয়ে দেওয়া, আল্লাহর দিন। হাদীসের ভেতরের ব্যাখ্যায় দুই দিকেরই নাম আছে, নিয়ামত ও পরীক্ষা। উপরের মুফাসসিরদের কেউ এ দুটোকে এক করেন, কেউ আলাদা করেন। এখানে যে তাফসীরগুলো পড়া হয়েছে, তাতে শুধু এক দিক ধরে রাখা মুফাসসিররা এ বর্ণনা নিয়ে কথা বলেননি। তাই তাঁদের মতভেদ যেমন আছে তেমনই থাকল। হাদীসটি যোগ করে একটা ছবি: কওমের মাঝে মূসা (আঃ), মুখে এই স্মরণের কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Task, Then Its Method",
+          "bn": "আগে কাজ, তারপর তার পদ্ধতি"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an notices how the two commands fit. The Qur'an's way of reform, it says, is to tie a command to the means of acting on it. Bring them out is the command, and remind them shows how. People who disobey are brought back by fear of punishment, or by being reminded of Allah's favours, and the days of Allah can serve either: the end of past communities for the first, and for the second the clouds in the wilderness, the manna, the streams from stone.",
+            "bn": "দুটি হুকুম কীভাবে একটার সঙ্গে আরেকটা মেলে, মাআরিফুল কুরআন তা খেয়াল করে। তার কথায়, কুরআনের সংশোধনের ধরন হলো হুকুমের সঙ্গেই তা পালনের উপায় জুড়ে দেওয়া। বের করে আনো, এটা হুকুম। মনে করিয়ে দাও, এটা তার উপায়। নাফরমানকে ফেরানো যায় শাস্তির ভয় দেখিয়ে, অথবা আল্লাহর নিয়ামতের কথা মনে করিয়ে দিয়ে। আল্লাহর দিনগুলো দুই কাজেই লাগে। প্রথমটির জন্য আছে অতীতের জাতিগুলোর পরিণতি। দ্বিতীয়টির জন্য আছে মরুভূমিতে মেঘের ছায়া, মান্না, আর পাথর ফেটে বেরোনো ঝরনা।"
+          },
+          {
+            "en": "On the second way it adds that a person good at heart, reminded of what his benefactor did for him, grows ashamed of his disobedience. Al-Qurtubi draws a rule of conduct from the hadith above: admonition that softens hearts and strengthens certainty is allowed, when it is free of every innovation and clear of every error and doubt. So the tender word must also be a true one. A moving story that never happened has no place among the days of Allah.",
+            "bn": "দ্বিতীয় উপায়টি নিয়ে তাফসীরটি আরও বলে, যার মনটা ভালো, উপকারীর অনুগ্রহের কথা মনে করিয়ে দিলে সে নিজের নাফরমানিতে লজ্জা পায়। উপরের হাদীস থেকে কুরতুবী একটি আচরণবিধি বের করেন। যে নসিহত অন্তর নরম করে আর ইয়াকীন মজবুত করে, তা জায়েয, যদি তা সব বিদআত থেকে মুক্ত হয়, আর সব ভ্রান্তি ও সন্দেহ থেকে পবিত্র হয়। তাই মন গলানো কথাকে সত্য কথাও হতে হবে। যে মর্মস্পর্শী কাহিনি কখনো ঘটেইনি, আল্লাহর দিনগুলোর মধ্যে তার জায়গা নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Finds Signs in Them",
+          "bn": "এসব দিনে নিদর্শন পায় কে"
+        },
+        "p": [
+          {
+            "en": "Inna fi dhalika la-ayatin li-kulli sabbarin shakur: in that are signs for everyone deeply patient, deeply grateful. Al-Baghawi glosses the pair as much patience and much thanks. Ibn Kathir has patience in hardship and thanks in ease, and cites Qatada: what an excellent servant, who is patient when tried and thankful when given. The Muyassar places patience in obeying Allah, in keeping from what He forbade, and under what He decrees. The pair is worked out more fully at 42:33 and 31:31.",
+            "bn": "ইন্না ফী যালিকা লাআয়াতিল লিকুল্লি সাব্বারিন শাকূর: এতে নিদর্শন আছে প্রত্যেক পরম ধৈর্যশীল, পরম কৃতজ্ঞের জন্য। বাগাভীর ব্যাখ্যায় শব্দ দুটির মানে অনেক সবর আর অনেক শোকর। ইবন কাসীর বলেন, কষ্টে সবর আর সুখে শোকর। কাতাদার কথাও তিনি আনেন: কী চমৎকার সেই বান্দা, যে পরীক্ষায় পড়লে সবর করে আর কিছু পেলে শোকর করে। মুয়াসসার সবরকে দেখে আল্লাহর আনুগত্যে, তাঁর নিষেধ থেকে দূরে থাকায়, আর তাঁর ফয়সালার সামনে। জোড়াটির বিস্তারিত আলোচনা আছে ৪২:৩৩ ও ৩১:৩১ আয়াতে।"
+          },
+          {
+            "en": "Why name only these, when the days are there for all to hear of? Because such a person takes the lesson and is not heedless of it, say al-Qurtubi and the Muyassar, and al-Qurtubi compares 79:45, where the Prophet ﷺ warns whoever fears the Hour, though he warns everyone. Al-Baghawi hears every believer in the phrase, since both are believers' traits. Muslim's hadith on the believer, for whom ease met with thanks and hardship met with patience are both good (2999), is quoted at 14:6.",
+            "bn": "দিনগুলোর কথা তো সবাই শোনে, তাহলে শুধু এদের নাম কেন? কুরতুবী ও মুয়াসসারের জবাব, এমন মানুষই তা থেকে শিক্ষা নেয়, তা থেকে গাফেল থাকে না। কুরতুবী মিলিয়ে দেখান ৭৯:৪৫ আয়াতের সঙ্গে। সেখানে নবী ﷺ সতর্ক করেন তাকে, যে কিয়ামতকে ভয় করে, যদিও তাঁর সতর্কবাণী সবার জন্য। বাগাভী এ কথায় প্রত্যেক মুমিনকেই দেখেন, কারণ দুটোই মুমিনের গুণ। মুমিনের সুখে শোকর আর দুঃখে সবর, দুটোই তার জন্য ভালো, মুসলিমের এই হাদীস (২৯৯৯) উদ্ধৃত আছে ১৪:৬ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Told to Heal, Not Accuse",
+          "bn": "সারানোর জন্য বলা, দোষ চাপাতে নয়"
+        },
+        "p": [
+          {
+            "en": "A plain word on limits. The days recalled here include what Pharaoh's people did and what overtook them, and the end of other nations who denied their messengers. The verse describes those events as the text describes them, and it licenses nothing against any living person or community. It names no people today as Pharaoh's heirs, hands no people today a claim from an ancient rescue, and gives no one leave to call a present disaster Allah's verdict on those it strikes.",
+            "bn": "সীমার কথাটা সোজাসুজি বলা দরকার। এখানে মনে করানো দিনগুলোর মধ্যে আছে ফিরআউনের লোকেরা যা করেছিল আর তাদের যা পাকড়াও করেছিল, আর রাসূলদের অস্বীকার করা অন্য জাতিগুলোর পরিণতি। আয়াতটি সেসব ঘটনার বর্ণনা দেয়, পাঠে যেভাবে আছে সেভাবেই। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুর অনুমতি দেয় না। আজকের কোনো জাতিকে এটি ফিরআউনের উত্তরসূরি বলে না, প্রাচীন সেই উদ্ধারের সূত্রে আজকের কোনো জাতির হাতে কোনো দাবিও তুলে দেয় না। আর আজকের কোনো দুর্যোগকে তার শিকার মানুষদের উপর আল্লাহর রায় বলে দেওয়ার অধিকারও কাউকে দেয় না।"
+          },
+          {
+            "en": "What it leaves us is a practice. Each of us has days to name: a door that opened after we had stopped asking, a warning that arrived in time. Say them at the table, to a child, to a friend who has lost heart, and say whose days they were. Meet the hard ones with patience and the kind ones with thanks. The verse promises signs in such days to people who do both, again and again.",
+            "bn": "আয়াতটি আমাদের হাতে রেখে যায় একটা চর্চা। বলার মতো দিন আমাদের সবারই আছে। চাওয়া ছেড়ে দেওয়ার পর যে দরজা খুলেছিল, যে সতর্কবাণী ঠিক সময়ে এসে পৌঁছেছিল। খাবার টেবিলে সেসব দিনের কথা বলুন, সন্তানকে বলুন, মনভাঙা বন্ধুকে বলুন, আর বলুন দিনগুলো কার ছিল। কঠিন দিনে সবর করুন, ভালো দিনে শোকর। যারা বারবার দুটোই করে, আয়াতটি এমন দিনগুলোর ভেতরে তাদের জন্যই নিদর্শনের কথা বলে।"
+          }
+        ]
+      }
+    ]
+  },
   "14:6": {
     "sections": [
       {
