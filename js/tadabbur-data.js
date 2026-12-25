@@ -64433,6 +64433,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Stay faithful to the people who have been faithful to you, and treat the limits Allah sets as shelter for them, because He watches over everything.",
     "lessonBn": "যাঁরা আপনার প্রতি বিশ্বস্ত থেকেছেন, আপনিও তাঁদের প্রতি বিশ্বস্ত থাকুন। আল্লাহর দেওয়া সীমাকে তাঁদের জন্য আশ্রয় মনে করুন, কারণ তিনি সবকিছুর উপর নজর রাখেন।"
+  },
+  "58:11": {
+    "reflectionEn": "The room is full when someone appears at the door. I see him, and for a second I consider not having seen him. I came early for this place, and moving will cost me a little comfort. The verse speaks into that second. Make room, it says, and Allah will make room for you. If you are told to get up, get up, and Allah will raise you. What I give is a small space on a floor. What is promised is space from Him, and a rank no seat can give. Faith and knowledge are what lift a person here, not how near the front he sits. So who is standing at the edge of my gathering today, waiting for me to look up?",
+    "reflectionBn": "ঘর ভর্তি, এমন সময় দরজায় একজন এসে দাঁড়াল। আমি তাকে দেখেছি, তবু এক মুহূর্ত ভাবি, না দেখার ভান করলে কেমন হয়। এই জায়গাটার জন্য আগে আগে এসেছি, সরতে গেলে একটু আরাম কমবে। আয়াতটি কথা বলে ঠিক ওই মুহূর্তে। জায়গা করে দাও, আল্লাহ তোমাদের জন্য জায়গা করে দেবেন। উঠে যেতে বলা হলে উঠে যাও, আল্লাহ তোমাদের উঁচু করবেন। আমি দিচ্ছি মেঝের সামান্য একটু জায়গা। আর প্রতিশ্রুতি হলো তাঁর দেওয়া প্রশস্ততা, এমন মর্যাদা যা কোনো আসন দিতে পারে না। এখানে মানুষকে উঁচু করে ঈমান আর জ্ঞান, কে কত সামনে বসল তা নয়। আজ আমার মজলিসের কিনারায় কে দাঁড়িয়ে আছে, আমি কখন চোখ তুলে তাকাব সেই অপেক্ষায়?",
+    "pointsEn": [
+      "When a latecomer looks for a place, do I move before anyone has to ask?",
+      "If a host asks me to give up my seat or to leave, do I go with a calm face, or carry it home as an insult?",
+      "Which seat, role or closeness am I guarding so tightly that someone else is left standing?",
+      "Has what I have learned made me easier to sit beside, or harder?",
+      "Where do I need Allah to make room for me, and for whom could I make room first?"
+    ],
+    "pointsBn": [
+      "দেরিতে আসা কেউ জায়গা খুঁজলে আমি কি বলার আগেই সরে বসি?",
+      "মেজবান জায়গা ছাড়তে বা চলে যেতে বললে কি শান্ত মুখে উঠি, নাকি অপমান ভেবে মনে পুষে বাড়ি ফিরি?",
+      "কোন আসন, পদ বা ঘনিষ্ঠতা আমি এত আঁকড়ে আছি যে আরেকজনকে দাঁড়িয়ে থাকতে হচ্ছে?",
+      "যা শিখেছি, তাতে কি আমার পাশে বসা মানুষের জন্য সহজ হয়েছে, নাকি কঠিন?",
+      "কোথায় আমার দরকার আল্লাহ আমার জন্য জায়গা করে দিন? তার আগে আমি কার জন্য জায়গা করে দিতে পারি?"
+    ],
+    "lessonEn": "Make room when asked and get up when told, gladly, for it is Allah who widens and raises, and no place given up for His sake is a loss.",
+    "lessonBn": "জায়গা চাওয়া হলে দিন, উঠতে বলা হলে খুশিমনে উঠুন। প্রশস্ত করেন আল্লাহ, উঁচুও করেন তিনিই। তাঁর জন্য ছেড়ে দেওয়া কোনো জায়গাই লোকসান নয়।"
   }
 };
 

@@ -1063,6 +1063,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "58:11": {
+    "sections": [
+      {
+        "h": {
+          "en": "Room Asked, Room Given",
+          "bn": "জায়গা ছাড়া, জায়গা পাওয়া"
+        },
+        "p": [
+          {
+            "en": "Ya ayyuha alladhina amanu idha qila lakum tafassahu fi al-majalisi fa-fsahu yafsahi Allahu lakum: O you who believe, when you are told to make room in the gatherings, then make room; Allah will make room for you. At-Tabari glosses tafassahu as spread out, from the phrase makan fasih, a wide place. The request, the command and the promise share a single root. What is asked for, what is given and what Allah gives back are all the same thing: space.",
+            "bn": "ইয়া আইয়ুহাল্লাযীনা আমানূ ইযা কীলা লাকুম তাফাসসাহূ ফিল মাজালিসি ফাফসাহূ ইয়াফসাহিল্লাহু লাকুম: হে মুমিনগণ, মজলিসে যখন তোমাদের জায়গা করে দিতে বলা হয়, তখন জায়গা করে দাও; আল্লাহ তোমাদের জন্য জায়গা করে দেবেন। তাবারীর ব্যাখ্যায় তাফাসসাহূ মানে ছড়িয়ে বসা। প্রশস্ত জায়গাকে আরবিতে বলে মাকান ফাসীহ, শব্দটি সেখান থেকেই। অনুরোধ, হুকুম আর প্রতিশ্রুতি, সবই একই মূল শব্দ থেকে। যা চাওয়া হয়, যা দেওয়া হয়, আর আল্লাহ যা ফিরিয়ে দেন, সবই জায়গা।"
+          },
+          {
+            "en": "Al-Qurtubi ties this verse to the false greeting of 58:8. After blaming that, he says, Allah added good manners in sitting with the Messenger ﷺ, so that the gathering would not be made narrow for him, and told the Muslims to be tender with each other and make room, until all could hear him and see him. As-Sa'di describes the ordinary case. Someone in a gathering, or someone arriving, needs space; giving it meets his need and does the person sitting no harm at all.",
+            "bn": "কুরতুবী আয়াতটিকে জুড়ে দেন ৫৮:৮ আয়াত আর তার বিকৃত সালামের সঙ্গে। তাঁর কথায়, সেই আচরণের নিন্দার পর আল্লাহ শেখালেন রাসূল ﷺ-এর সঙ্গে বসার আদব, যেন তাঁর মজলিস তাঁর জন্য সংকীর্ণ হয়ে না যায়। মুসলিমদের বললেন পরস্পরের প্রতি দরদি হতে, জায়গা করে দিতে, যাতে সবাই তাঁর কথা শুনতে পায়, তাঁকে দেখতে পায়। সা'দী বলেন সাধারণ অবস্থার কথা। মজলিসের কেউ, বা নতুন আসা কেউ, একটু জায়গা চায়। জায়গা দিলে তার প্রয়োজন মেটে, আর যে বসে আছে তার কোনো ক্ষতিই হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Gathering or Many",
+          "bn": "এক মজলিস, নাকি সব"
+        },
+        "p": [
+          {
+            "en": "Readers recite the word in two ways. 'Asim and a few others read al-majalis, gatherings; the rest read al-majlis, the gathering. At-Tabari prefers the singular, since the body of readers agrees on it. Al-Baghawi hears in the plural that each person there has a seat of his own, and in the singular the Prophet's ﷺ gathering. Al-Qurtubi allows the singular to stand for the whole kind. Both readings are received, and neither by itself says which gathering is meant.",
+            "bn": "শব্দটি দুই রকম পড়া হয়। আসিম ও আরও কয়েকজন পড়েন আল-মাজালিস, অর্থাৎ মজলিসগুলো; বাকিরা পড়েন আল-মাজলিস, অর্থাৎ মজলিস। তাবারী একবচনটি বেছে নেন, কারণ কারীদের বড় দল এতে একমত। বহুবচনে বাগাভী শোনেন, সেখানে প্রত্যেকের নিজের আসন আছে; আর একবচনে বোঝেন নবী ﷺ-এর মজলিস। কুরতুবীর মতে একবচন দিয়েও সব মজলিস বোঝানো যেতে পারে। দুটি কিরাআতই গৃহীত, আর শুধু কিরাআত দিয়ে ঠিক হয় না কোন মজলিসের কথা বলা হচ্ছে।"
+          },
+          {
+            "en": "On that the early voices part. Mujahid, Qatadah and Ibn Zayd, in at-Tabari, say it was the Prophet's ﷺ gathering; when people saw someone coming, Qatadah explains, they were loath to part with their places beside him. Ibn 'Abbas (RA) says it is the gathering for battle, and al-Baghawi names Abu al-'Aliyah, al-Qurazi and al-Hasan for this: a man would come to the row asking for room, and they would refuse him out of eagerness to fight and longing for martyrdom. Ad-Dahhak names both places.",
+            "bn": "এখানেই প্রথম যুগের মুফাসসিরদের মত আলাদা হয়ে যায়। তাবারীর বর্ণনায় মুজাহিদ, কাতাদা ও ইবন যায়দ বলেন, এ ছিল নবী ﷺ-এর মজলিস। কাতাদা বুঝিয়ে বলেন, কাউকে আসতে দেখলে তাঁর পাশের জায়গাটুকু ছাড়তে লোকের মন চাইত না। ইবন আব্বাস (রাঃ) বলেন, এ হলো যুদ্ধের মজলিস। বাগাভী এ মতে নাম নেন আবুল আলিয়া, কুরাযী ও হাসানের: কেউ কাতারে এসে জায়গা চাইত, আর লড়াইয়ের আগ্রহে, শাহাদাতের আকাঙ্ক্ষায় অন্যরা তাকে জায়গা দিত না। দাহহাক দুই জায়গার কথাই বলেন।"
+          },
+          {
+            "en": "At-Tabari declines to choose. Allah did not single out the Prophet's ﷺ gathering over the gathering for battle, he says, and both are called a majlis, so the command covers both. Al-Qurtubi goes wider and calls this the sound view: the verse is general for every gathering in which Muslims meet for good and for reward, be it of battle, of remembrance or of a Friday. He adds a limit: a person makes room for his brother as long as it does not harm him and force him out of his own place.",
+            "bn": "তাবারী কোনো পক্ষ নেন না। তিনি বলেন, আল্লাহ যুদ্ধের মজলিস বাদ দিয়ে শুধু নবী ﷺ-এর মজলিসের কথা বলেননি। দুটোকেই মজলিস বলা হয়, তাই হুকুমটি দুই জায়গাতেই খাটে। কুরতুবী আরও প্রশস্ত অর্থ নেন, আর সেটিকেই সঠিক বলেন: কল্যাণ ও সওয়াবের জন্য মুসলিমরা যেখানেই একত্র হয়, সেই সব মজলিসের জন্য আয়াতটি সাধারণ, তা যুদ্ধের হোক, জিকিরের হোক বা জুমার দিনের। সঙ্গে সীমাও বলে দেন: মানুষ ভাইকে জায়গা দেবে ততক্ষণ, যতক্ষণ তার নিজের কষ্ট না হয় আর চাপে পড়ে নিজের জায়গাটাই ছাড়তে না হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Guarding a Place Beside Him",
+          "bn": "তাঁর পাশের জায়গাটুকু আগলে রাখা"
+        },
+        "p": [
+          {
+            "en": "Ibn Zayd, in at-Tabari, lets us hear the request itself. A man would come to the Prophet's ﷺ gathering and say: make room for me, may Allah have mercy on you. Each one there held on to his nearness to Allah's Messenger ﷺ. So Allah commanded them to make room, Ibn Zayd says, and saw that it was better for them. What they were guarding was a good thing, closeness to him. The command asks them to let one more person share it.",
+            "bn": "তাবারীর বর্ণনায় ইবন যায়দ অনুরোধটুকুই শুনিয়ে দেন। নবী ﷺ-এর মজলিসে কেউ এসে বলতেন: আমাকে একটু জায়গা দিন, আল্লাহ আপনাদের রহম করুন। কিন্তু আল্লাহর রাসূল ﷺ-এর কাছের জায়গাটুকু কেউ ছাড়তে চাইতেন না। ইবন যায়দ বলেন, তাই আল্লাহ তাঁদের জায়গা করে দেওয়ার হুকুম দিলেন, আর দেখলেন এটাই তাঁদের জন্য ভালো। তাঁরা যা আগলে রাখছিলেন তা ভালো একটি জিনিস, তাঁর নৈকট্য। হুকুমটি চায়, আরও একজন যেন তার ভাগ পায়।"
+          },
+          {
+            "en": "One report adds a day and a place. Ibn Kathir relays it from Muqatil ibn Hayyan, as Ibn Abi Hatim recorded it, and al-Baghawi and al-Qurtubi bring Muqatil's account too. Its subject is a crowded Friday in the Suffah and seats for the men of Badr. None of the three gives it a grading, so only its subject is named here, and nothing is built on it.",
+            "bn": "একটি বর্ণনা এর সঙ্গে একটি দিন আর একটি জায়গা যোগ করে। ইবন কাসীর এটি আনেন মুকাতিল ইবন হাইয়ান থেকে, ইবন আবী হাতিমের সংকলনের সূত্রে; বাগাভী ও কুরতুবীও মুকাতিলের বর্ণনাটি আনেন। এর বিষয় সুফফায় ভিড়ের এক জুমার দিন, আর বদরের সাহাবীদের বসার জায়গা। তিনজনের কেউই বর্ণনাটির মান বলেননি। তাই এখানে শুধু বিষয়টুকু বলা হলো, এর উপর কিছু দাঁড় করানো হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Seat Not Yours to Claim",
+          "bn": "যে আসন আপনার নয়"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir, al-Baghawi and al-Qurtubi all place a hadith of Ibn 'Umar (RA) beside the verse. Sahih al-Bukhari (6270) has it in these words: \"The Prophet (ﷺ) forbade that a man should be made to get up from his seat so that another might sit on it, but one should make room and spread out. Ibn `Umar disliked that a man should get up from his seat and then somebody else sit at his place.\" The Arabic for make room here is tafassahu, the very word of the verse, though none of the three calls the hadith its occasion.",
+            "bn": "ইবন কাসীর, বাগাভী ও কুরতুবী, তিনজনই আয়াতের পাশে ইবন উমার (রাঃ)-এর একটি হাদীস রাখেন। সহীহ বুখারীতে (৬২৭০) তার ভাষ্য: \"নবী ﷺ নিষেধ করেছেন, কাউকে তার আসন থেকে উঠিয়ে দিয়ে সেখানে আরেকজন বসবে; বরং তোমরা জায়গা করে দাও, ছড়িয়ে বসো। আর ইবন উমার অপছন্দ করতেন যে, কেউ নিজের আসন থেকে উঠে যাবে, তারপর তার জায়গায় আরেকজনকে বসানো হবে।\" (আমাদের অনুবাদ) জায়গা করে দেওয়ার আরবি শব্দটি এখানে তাফাসসাহূ, ঠিক আয়াতের শব্দ। তবে তিনজনের কেউই হাদীসটিকে আয়াত নাযিলের কারণ বলেননি।"
+          },
+          {
+            "en": "The verse speaks to those already seated, and the hadith to the one who arrives: he may ask for room, but he may not empty a place for himself. Sahih Muslim has the same from Jabir (RA) about Friday (2178), and adds that Ibn 'Umar (RA) would not sit where a man had stood up for him (2177). From Abu Hurayrah (RA) it reports that whoever leaves his seat and returns to it has more right to it (2179). Whether to rise in honour of someone who comes in is a separate question, and Ibn Kathir reports that jurists differ over it.",
+            "bn": "আয়াতের কথা যারা আগে থেকে বসে আছে তাদের সঙ্গে, আর হাদীসের কথা সেই একজনের সঙ্গে যে পরে এল। সে জায়গা চাইতে পারে, কিন্তু নিজের জন্য কাউকে উঠিয়ে দিতে পারে না। সহীহ মুসলিমে জাবির (রাঃ) থেকে জুমার দিন নিয়ে একই কথা এসেছে (২১৭৮)। সেখানে আছে, কেউ ইবন উমার (রাঃ)-এর জন্য উঠে দাঁড়ালে তিনি সে জায়গায় বসতেন না (২১৭৭)। আবু হুরায়রা (রাঃ) থেকে আছে, যে নিজের আসন ছেড়ে উঠে আবার ফিরে আসে, সেই আসনে তার হকই বেশি (২১৭৯)। কেউ এলে সম্মানে উঠে দাঁড়ানো যাবে কি না, সেটা আলাদা প্রশ্ন। ইবন কাসীর বলেন, এ নিয়ে ফকীহদের মতভেদ আছে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an notices that the verse says when you are told, without saying who does the telling. The latecomer is ruled out by the hadith, so it gives the word to the host, or whoever runs the gathering. He may ask some guests to give up their places, but courteously, when they will lose nothing by it, and with care that nobody feels belittled. Like Ibn Kathir, it adds another courtesy: a newcomer does not come between two people sitting together without their leave, a hadith which at-Tirmidhi (2752) grades hasan sahih.",
+            "bn": "মাআরিফুল কুরআন খেয়াল করে, আয়াত বলছে যখন তোমাদের বলা হয়, কিন্তু কে বলবে তা বলেনি। হাদীস অনুযায়ী পরে আসা লোকটির সে অধিকার নেই। তাই কথাটা বলার ভার পড়ে মেজবানের, বা যিনি মজলিস চালাচ্ছেন তাঁর উপর। তিনি কিছু অতিথিকে জায়গা ছাড়তে বলতে পারেন। তবে বলতে হবে ভদ্রভাবে, যখন তাঁদের কোনো লোকসান হবে না, আর খেয়াল রাখতে হবে কেউ যেন ছোট বোধ না করেন। ইবন কাসীরের মতো এখানেও আরেকটি আদব আছে: পাশাপাশি বসা দুজনের মাঝখানে তাঁদের অনুমতি ছাড়া কেউ ঢুকবে না। এ হাদীসকে তিরমিযী (২৭৫২) হাসান সহীহ বলেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Room That Comes Back",
+          "bn": "যে জায়গা ফিরে আসে"
+        },
+        "p": [
+          {
+            "en": "Yafsahi Allahu lakum: Allah will make room for you. Where? In your dwellings in Paradise, says at-Tabari, and al-Baghawi says He will widen Paradise for you and the sittings in it. Al-Qurtubi opens with your graves, then passes on two more answers: your hearts, or ease in this world and the next. Ma'arif al-Qur'an speaks first of the Hereafter, then adds that room may well be made in this life also. The verse names no place, and the answers run from the grave to Paradise.",
+            "bn": "ইয়াফসাহিল্লাহু লাকুম: আল্লাহ তোমাদের জন্য জায়গা করে দেবেন। কোথায়? তাবারী বলেন, জান্নাতে তোমাদের ঘরে। বাগাভী বলেন, জান্নাত আর তার মজলিসগুলো তিনি তোমাদের জন্য প্রশস্ত করবেন। কুরতুবী প্রথমে বলেন কবরের কথা, তারপর আনেন আরও দুটি মত: অন্তরে প্রশস্ততা, কিংবা দুনিয়া ও আখিরাতে প্রশস্ততা। মাআরিফুল কুরআন আগে আখিরাতের কথা বলে, তারপর যোগ করে, এই জীবনেও সে জায়গা মিলতে পারে। আয়াত কোনো জায়গার নাম নেয়নি, আর উত্তরগুলো ছড়িয়ে আছে কবর থেকে জান্নাত পর্যন্ত।"
+          },
+          {
+            "en": "Ibn Kathir explains why the promise echoes the command: the reward is of the same kind as the deed. As-Sa'di says the same. Ibn Kathir also recalls the three men of Sahih al-Bukhari (66), who came while the Prophet ﷺ sat in the mosque with people around him. One found a gap in the circle and sat there, one sat behind, and the third went away. Of the first, the Prophet ﷺ said that he turned to Allah for shelter, and Allah gave him shelter.",
+            "bn": "প্রতিশ্রুতিটা হুকুমের মতোই শোনায় কেন, ইবন কাসীর তা বুঝিয়ে দেন: কাজ যেমন, প্রতিদানও তেমন। সা'দীও তা-ই বলেন। ইবন কাসীর সহীহ বুখারীর (৬৬) সেই তিনজনের কথাও আনেন। নবী ﷺ মসজিদে লোকজন নিয়ে বসে ছিলেন, এমন সময় তাঁরা এলেন। একজন বৃত্তের ভেতরে একটু ফাঁক পেয়ে বসে পড়লেন, একজন বসলেন পেছনে, আর অন্যজন চলে গেলেন। প্রথমজন সম্পর্কে নবী ﷺ বললেন, সে আল্লাহর কাছে আশ্রয় নিয়েছে, আল্লাহও তাকে আশ্রয় দিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rise, but Rise to What",
+          "bn": "উঠুন, কিন্তু কিসের দিকে"
+        },
+        "p": [
+          {
+            "en": "Wa-idha qila unshuzu fa-nshuzu: and when you are told to rise, then rise. Al-Qurtubi takes the word back to nashz, ground that stands up from what surrounds it; the verb is used of someone who lifts himself from his place and moves aside. Nafi', Ibn 'Amir and 'Asim recite unshuzu, with a u, and the rest inshizu, with an i. At-Tabari calls both well known, two forms of speech like ya'kufun and ya'kifun, and says that whichever of them a reciter reads, he is right.",
+            "bn": "ওয়া ইযা কীলানশুযূ ফানশুযূ: আর যখন বলা হয় উঠে যাও, তখন উঠে যাও। কুরতুবী শব্দটির গোড়া খোঁজেন নাশয শব্দে, যার মানে আশপাশের চেয়ে উঁচু হয়ে থাকা জমি। কেউ নিজের জায়গা থেকে উঠে সরে গেলে এই ক্রিয়া ব্যবহার হয়। নাফি', ইবন আমির ও আসিম পড়েন উনশুযূ, শিন অক্ষরে পেশ দিয়ে; বাকিরা পড়েন ইনশিযূ, যের দিয়ে। তাবারী বলেন দুটিই সুপরিচিত, ইয়াকুফূন ও ইয়াকিফূনের মতো ভাষার দুই রূপ। পাঠক যেটিই পড়ুক, সে ঠিক।"
+          },
+          {
+            "en": "Rise to what? To good and to prayer, says Ibn 'Abbas (RA) in at-Tabari. To every good, says Mujahid: fighting an enemy, enjoining what is right, or any other claim that is due. When you are called to good, answer, says Qatadah. Al-Hasan places all of it in battle, and ad-Dahhak ties this part to the call to prayer. Ibn Zayd keeps it in the Prophet's ﷺ house: each visitor wanted to be the last to leave him, but he had needs of his own, so when told to go they were to go. Ibn Kathir compares 24:28.",
+            "bn": "উঠবে কিসের জন্য? তাবারীর বর্ণনায় ইবন আব্বাস (রাঃ) বলেন, কল্যাণ আর নামাজের জন্য। মুজাহিদ বলেন, সব কল্যাণের জন্য: শত্রুর সঙ্গে লড়াই, সৎকাজের আদেশ, বা অন্য যেকোনো হক। কাতাদা বলেন, কল্যাণের দিকে ডাকা হলে সাড়া দাও। হাসান পুরোটাই নেন যুদ্ধের অর্থে, আর দাহহাক এ অংশ জোড়েন নামাজের আযানের সঙ্গে। ইবন যায়দ কথাটা রাখেন নবী ﷺ-এর ঘরে। প্রত্যেকে চাইত তাঁর কাছ থেকে সবার শেষে বের হতে, অথচ তাঁর নিজেরও প্রয়োজন ছিল। তাই যেতে বলা হলে যেন তারা চলে যায়। ইবন কাসীর এর সঙ্গে মেলান ২৪:২৮ আয়াত।"
+          },
+          {
+            "en": "At-Tabari and al-Qurtubi both lean to the widest of these. The command is general, at-Tabari argues, so it takes in every rising to good unless something binding narrows it, and al-Qurtubi calls Qatadah's answer sound because it covers all. As-Sa'di describes the everyday form: when a need comes up, be quick to leave your place, so that the good in it is secured. Al-Baghawi passes on a sense closer still to the first half: rise from your places to make room for your brothers.",
+            "bn": "তাবারী ও কুরতুবী দুজনেই সবচেয়ে প্রশস্ত অর্থটির দিকে ঝোঁকেন। তাবারীর যুক্তি, হুকুমটি সাধারণ। মানতেই হবে এমন কোনো দলিল একে সীমিত না করলে কল্যাণের জন্য সব ওঠাই এর ভেতরে পড়ে। কুরতুবী কাতাদার জবাবটিকে সঠিক বলেন, কারণ তাতে সবকিছু আসে। সা'দী বলেন রোজকার চেহারাটা: কোনো প্রয়োজন সামনে এলে চটপট জায়গা ছেড়ে ওঠো, যাতে সে কল্যাণটুকু হাতে আসে। বাগাভী আরেকটি অর্থ আনেন, যা আয়াতের প্রথম অংশের আরও কাছে: ভাইদের জায়গা দিতে নিজের জায়গা থেকে ওঠো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Raised by Getting Up",
+          "bn": "উঠে গিয়েই উঁচু হওয়া"
+        },
+        "p": [
+          {
+            "en": "Yarfa'i Allah: Allah will raise. The person just told to get up learns that he is being lifted. Ibn Kathir speaks to the feeling directly: do not think, when one of you makes room for his brother, or leaves because he was told to, that this takes something from his due. It is a rise and a distinction with Allah, who does not let it go to waste but repays it in this world and the next. At-Tabari too names these acts as what the believers are raised for: making room, and rising when told.",
+            "bn": "ইয়ারফাইল্লাহ: আল্লাহ উঁচু করবেন। এইমাত্র যাকে উঠে যেতে বলা হলো, সে জানল তাকেই উপরে তোলা হচ্ছে। ইবন কাসীর মনের খচখচানিটা ধরেই কথা বলেন। তোমাদের একজন যখন ভাইকে জায়গা দেয়, বা বেরিয়ে যেতে বলায় বেরিয়ে যায়, তখন যেন না ভাবে যে তার প্রাপ্য কমে গেল। আল্লাহর কাছে এ বরং উঁচু হওয়া, বাড়তি সম্মান। তিনি তা নষ্ট হতে দেন না, দুনিয়া ও আখিরাতে এর প্রতিদান দেন। মুমিনদের কেন উঁচু করা হবে, সে কারণ হিসেবে তাবারীও এ দুটি কাজের কথাই বলেন: জায়গা করে দেওয়া, আর বলা হলে উঠে যাওয়া।"
+          },
+          {
+            "en": "Two groups are named: those who believe among you, and those given knowledge, by degrees. For at-Tabari the believers given knowledge stand above the believers who were not, through the merit of what they know, provided they act on what they were commanded. Al-Baghawi relays through al-Hasan that Ibn Mas'ud (RA) recited this verse and told people to understand it and let it make them want knowledge. Al-Qurtubi keeps the words general: a believer is raised first by his faith, then by his knowledge. The theme is followed further at 12:76 and 27:15.",
+            "bn": "আয়াতে নাম আসে দুই দলের: তোমাদের মধ্যে যারা ঈমান এনেছে, আর যাদের জ্ঞান দেওয়া হয়েছে, মর্যাদার ধাপে ধাপে। তাবারীর মতে, জ্ঞান পাওয়া মুমিনরা জ্ঞানের ফযিলতে অন্য মুমিনদের উপরে থাকেন, তবে শর্ত হলো যা হুকুম করা হয়েছে তা আমলে আনতে হবে। বাগাভী হাসানের সূত্রে আনেন, ইবন মাসঊদ (রাঃ) আয়াতটি পড়ে লোকদের বললেন এটি বুঝতে, যেন এ আয়াত তাদের মনে জ্ঞানের আগ্রহ জাগায়। কুরতুবী কথাটিকে সাধারণ রাখেন: মুমিন উঁচু হয় আগে তার ঈমান দিয়ে, তারপর তার জ্ঞান দিয়ে। এ বিষয়ে আরও কথা আছে ১২:৭৬ ও ২৭:১৫ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Ibn Kathir and al-Qurtubi both bring a story from Sahih Muslim (817). 'Umar (RA) met Nafi' ibn 'Abd al-Harith, whom he had put in charge of Makkah, and asked whom he had left over the people of the valley. Ibn Abza, said Nafi', one of our freed clients. Asked about the choice, he said that the man was a reciter of Allah's Book and knew the laws of inheritance. 'Umar then recalled the Prophet's ﷺ words, that by this Book Allah raises some peoples and lowers others. Ibn Abza's seat came to him through what he had learned.",
+            "bn": "ইবন কাসীর ও কুরতুবী দুজনেই সহীহ মুসলিমের (৮১৭) একটি ঘটনা আনেন। উমার (রাঃ)-এর সঙ্গে দেখা হলো নাফি' ইবন আবদুল হারিসের, যাঁকে তিনি মক্কার দায়িত্ব দিয়েছিলেন। জিজ্ঞেস করলেন, উপত্যকার লোকদের ভার কাকে দিয়ে এসেছেন? নাফি' বললেন, ইবন আবযাকে, আমাদের একজন মুক্ত করা গোলাম। উমার এ বাছাই নিয়ে প্রশ্ন করলে নাফি' বললেন, তিনি আল্লাহর কিতাবের কারী, উত্তরাধিকারের বিধানও জানেন। তখন উমার মনে করিয়ে দিলেন নবী ﷺ-এর কথা: এই কিতাব দিয়ে আল্লাহ কিছু জাতিকে উঁচু করেন, আর অন্যদের নিচু করেন। ইবন আবযা সে আসন পেয়েছিলেন যা শিখেছিলেন তার জোরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Right Upon the Learned",
+          "bn": "জ্ঞানীর কাঁধে যে হক"
+        },
+        "p": [
+          {
+            "en": "Knowledge has a merit for its people, says Qatadah in at-Tabari, and it has a right over them. As-Sa'di finds in the verse that the beauty and fruit of knowledge are in taking on its manners and acting by it. Al-Qurtubi says the verse shows that rank with Allah comes through knowledge and faith, and not through racing to the front of gatherings. The verse licenses nothing against any living person: not belittling someone who knows less, nor judging anyone's faith by where they sit.",
+            "bn": "তাবারীর বর্ণনায় কাতাদা বলেন, জ্ঞান তার অধিকারীকে মর্যাদা দেয়, আবার তার উপর জ্ঞানের হকও আছে। সা'দী আয়াতে পান, জ্ঞানের সৌন্দর্য আর ফল হলো তার আদব নিজের করে নেওয়া, সে অনুযায়ী আমল করা। কুরতুবী বলেন, আয়াতটি দেখিয়ে দেয়, আল্লাহর কাছে উঁচু হওয়া যায় জ্ঞান আর ঈমান দিয়ে, মজলিসের সামনের সারিতে আগে পৌঁছে নয়। এ আয়াত কোনো জীবিত মানুষের বিরুদ্ধে কিছুর অনুমতি দেয় না: যে কম জানে তাকে তুচ্ছ করার নয়, কে কোথায় বসেছে তা দেখে কারও ঈমান মাপারও নয়।"
+          },
+          {
+            "en": "The verse closes with wallahu bima ta'maluna khabir: and Allah is aware of what you do. Neither the obedient nor the disobedient is hidden from Him, at-Tabari says, and Ibn Kathir adds that He knows who deserves this raising and who does not. The test of a crowded room is small. Did I see the person at the door? Did I shift before I was asked? When I was asked to go, did I go without sulking? Perhaps nobody in the room will notice. The verse says Who does.",
+            "bn": "আয়াত শেষ হয় ওয়াল্লাহু বিমা তা'মালূনা খাবীর দিয়ে: তোমরা যা কর, আল্লাহ তার খবর রাখেন। তাবারী বলেন, কে অনুগত আর কে অবাধ্য, তাঁর কাছে তা লুকানো নয়। ইবন কাসীর যোগ করেন, কে এই মর্যাদার যোগ্য আর কে নয়, তিনি জানেন। ভিড়ের ঘরের পরীক্ষাটা ছোট। দরজায় দাঁড়ানো মানুষটিকে কি দেখেছি? বলার আগেই কি একটু সরেছি? চলে যেতে বলা হলে কি মুখ ভার না করে গিয়েছি? ঘরের কেউ হয়তো খেয়ালও করবে না। কে খেয়াল রাখেন, আয়াতটি তা বলে দিয়েছে।"
+          }
+        ]
+      }
+    ]
+  },
   "58:12": {
     "sections": [
       {
