@@ -1239,6 +1239,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "92:19": {
+    "sections": [
+      {
+        "h": {
+          "en": "Nothing Left to Repay",
+          "bn": "শোধ করার কিছু বাকি নেই"
+        },
+        "p": [
+          {
+            "en": "Wa-ma li-ahadin 'indahu min ni'matin tujza: and no one has with him any favour to be repaid. The verse is six Arabic words, and all of them go to say what is not there. In 92:18 a person gives his wealth to be purified; in 92:20 the one aim of that giving is named. Between them stands this denial. It sets aside a motive most people would think decent, even honourable: he helped me once, so now I help him. The verse does not call that motive bad. It says this giver's gift is something else.",
+            "bn": "ওয়া মা লিআহাদিন ইনদাহু মিন নি'মাতিন তুজযা: তার কাছে কারও এমন কোনো অনুগ্রহ নেই, যার প্রতিদান দিতে হবে। আরবিতে শব্দ ছয়টি, আর ছয়টিই খরচ হয়েছে কী নেই তা জানাতে। ৯২:১৮ আয়াতে একজন মানুষ পবিত্র হতে নিজের সম্পদ দেয়। ৯২:২০ আয়াত সেই দেওয়ার একমাত্র লক্ষ্যের নাম বলে। মাঝখানে দাঁড়িয়ে আছে এই 'নেই'। এমন এক উদ্দেশ্যকে সে সরিয়ে রাখে, যাকে বেশির ভাগ মানুষ ভালোই বলবে, এমনকি সম্মানেরও: সে একদিন আমার উপকার করেছিল, তাই আজ আমি তার করছি। আয়াতটি এই উদ্দেশ্যকে মন্দ বলে না। শুধু জানায়, এই দাতার দান অন্য জিনিস।"
+          },
+          {
+            "en": "Two words carry the weight. Ni'ma is a favour, and the commentators explain it with the word yad, a hand. The grammarian whom at-Tabari quotes speaks of a hand for which the giver would be requiting someone; al-Qurtubi says a hand and a kindness bestowed. The picture is of a hand once held out in help. Tujza is to be repaid, and al-Baghawi spells it out in one short line: that he should recompense him and requite him for it. So the favour denied here is of one kind only, the kind that is still open and waiting for its return.",
+            "bn": "আয়াতের ভার দুটি শব্দের উপর। নি'মা মানে অনুগ্রহ, আর তাফসীরকারেরা এর ব্যাখ্যা দেন ইয়াদ শব্দ দিয়ে, যার অর্থ হাত। তাবারী যে ভাষাবিদের কথা আনেন, তিনি বলেন এমন এক হাতের কথা, দাতা যার বদলা দিচ্ছে। কুরতুবী বলেন, হাত ও অনুগ্রহ। ছবিটা হলো সাহায্যের জন্য একদিন বাড়িয়ে দেওয়া একটা হাতের। আর তুজযা মানে যার প্রতিদান দেওয়া হবে। বাগাভী ছোট্ট এক লাইনে তা খুলে বলেন: সে তাকে এর প্রতিদান দেবে, এর বদলা দেবে। তাহলে এখানে এক ধরনের অনুগ্রহের কথাই নাকচ হচ্ছে, যে অনুগ্রহ এখনো খোলা পড়ে আছে, ফেরত পাওয়ার অপেক্ষায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Kindness From Before",
+          "bn": "আগের কোনো উপকার নয়"
+        },
+        "p": [
+          {
+            "en": "How does this sentence bear on the gift? The first answer looks back. The grammarian in at-Tabari takes it that no one among Allah's creatures has, with this person who gives, a hand that he is now requiting. The glosses of Qatada and al-Baghawi in the same direction are set out in the reflection on 92:20. Ibn Kathir, in his Arabic text, speaks of what moves the giver: his spending is not to requite someone who had done him a kindness, with that alone having driven him.",
+            "bn": "দানের সঙ্গে এই বাক্যের সম্পর্কটা কী? প্রথম উত্তরটা পেছনে তাকায়। তাবারীর আনা ভাষাবিদের কথায়, এই যে মানুষটি দান করছে, আল্লাহর সৃষ্টির মধ্যে কারও এমন কোনো উপকার তার কাছে পাওনা নেই যার বদলা সে এখন দিচ্ছে। একই দিকের কথা কাতাদা ও বাগাভীও বলেছেন, সেগুলো ৯২:২০ আয়াতের আলোচনায় আছে। ইবন কাসীর তাঁর আরবি তাফসীরে কথাটা বলেন দাতার ভেতরের তাগিদ ধরে: কেউ তার উপকার করেছিল আর সে তারই বদলা দিচ্ছে, কেবল সেটাই তাকে দিতে ঠেলেছে, তার দান এমন নয়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an turns to the people on the receiving side. Those whom Abu Bakr (RA) freed, it says, had done him no favour in the past, so no one could say that he was returning one. On this reading the gift begins with the giver. It is not the second half of an exchange that somebody else opened. No earlier kindness explains it, so the listener has to wait for the explanation, and the next verse gives it.",
+            "bn": "মাআরিফুল কুরআন তাকায় যারা পেয়েছে তাদের দিকে। আবু বকর (রাঃ) যাঁদের মুক্ত করেছিলেন, তাঁরা আগে কখনো তাঁর কোনো উপকার করেননি। তাই কেউ বলতে পারবে না যে তিনি উপকার ফেরত দিচ্ছিলেন। এভাবে পড়লে দানের শুরুটা দাতার নিজের দিক থেকেই। অন্য কেউ একটা লেনদেন খুলেছিল আর এটা তার বাকি অর্ধেক, ব্যাপারটা এমন নয়। পুরোনো কোনো উপকার দিয়ে এ দানের ব্যাখ্যা মেলে না। ব্যাখ্যার জন্য শ্রোতাকে অপেক্ষা করতে হয়, আর পরের আয়াতই তা দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Return He Never Asked",
+          "bn": "যে প্রতিদান সে চায়নি"
+        },
+        "p": [
+          {
+            "en": "The same grammarian allows a second way, and it turns the sentence to face the future. The repaying, he says, may be something still to come, and then the meaning is: he did not want, by what he spent, a repayment from anyone. For this the li- attached to \"anyone\" is taken in sense with the pronoun of 'indahu, as if to say: he has no favour with anyone, in what he spent, whose reward he is looking for. In the first reading people hold no claim on him. In the second he is after no claim on them.",
+            "bn": "ওই ভাষাবিদই আরেকটি পথ খোলা রাখেন, তাতে বাক্যটা মুখ ফেরায় সামনের দিকে। তাঁর কথায়, প্রতিদানের ব্যাপারটা ভবিষ্যতেরও হতে পারে। তখন মানে দাঁড়ায়: যা সে খরচ করেছে, তা দিয়ে কারও কাছ থেকে বদলা চায়নি। এর জন্য 'কারও' শব্দের গায়ে লাগা লি- অব্যয়টিকে অর্থের দিক থেকে ধরতে হয় ইনদাহু শব্দের সর্বনামের সঙ্গে। যেন বলা হলো: তার খরচের মধ্যে কারও কাছে এমন কোনো অনুগ্রহ জমা নেই, যার প্রতিদান সে খুঁজছে। প্রথম ব্যাখ্যায় তার উপর মানুষের কোনো দাবি নেই। দ্বিতীয়টিতে মানুষের উপর কোনো দাবি সে নিজেই চায় না।"
+          },
+          {
+            "en": "The Arabs, he adds, may set a word out of its usual place when the meaning is known, and a line of the poet an-Nabigha is brought as evidence. Word for word, the poet says he was afraid until his fear did not exceed a mountain goat. What he means, as the explanation puts it, is the other way round: until the fear of a mountain goat did not exceed his own. The listener puts the words right without being told. This second reading asks the same small effort of 92:19.",
+            "bn": "তিনি আরও বলেন, অর্থ জানা থাকলে আরবরা কখনো কখনো শব্দকে তার চেনা জায়গা থেকে সরিয়ে বসায়। এর প্রমাণ হিসেবে আনা হয় কবি নাবিগার একটি পঙক্তি। শব্দ ধরে ধরে পড়লে কবি বলছেন, তিনি এত ভয় পেয়েছিলেন যে তাঁর ভয় একটা পাহাড়ি ছাগলকে ছাড়িয়ে যায়নি। কিন্তু ব্যাখ্যায় বলা হয়েছে, আসল কথাটা উল্টো: পাহাড়ি ছাগলের ভয়ও তাঁর ভয়কে ছাড়াতে পারেনি। শ্রোতাকে কেউ বলে দেয় না, সে নিজেই শব্দগুলো ঠিক জায়গায় বসিয়ে নেয়। দ্বিতীয় ব্যাখ্যাটি ৯২:১৯ আয়াতের বেলায় এটুকু খাটুনিই চায়।"
+          },
+          {
+            "en": "At-Tabari ends by saying that what this grammarian said, and held to be allowable, is the sound view, the one brought by the reports from the early interpreters. The reports he then gives touch both sides. In one, Qatada denies any requiting of people; in another, also from him, those who were freed were asked for neither requital nor thanks. The English abridgement of Ibn Kathir likewise looks ahead: he does not give in order to gain some favour from a person who would return some good to him.",
+            "bn": "শেষে তাবারী বলেন, এই ভাষাবিদ যা বলেছেন এবং যাকে জায়েয ধরেছেন, সেটাই সঠিক, আগের যুগের মুফাসসিরদের বর্ণনাও সেটাই নিয়ে এসেছে। এরপর তিনি যে বর্ণনাগুলো আনেন, তাতে দুই দিকই ছোঁয়া হয়। একটিতে কাতাদা বলেন, এতে মানুষকে বদলা দেওয়ার কিছু নেই। তাঁরই আরেক বর্ণনায় আছে, যাঁদের মুক্ত করা হয়েছিল তাঁদের কাছে বদলাও চাওয়া হয়নি, কৃতজ্ঞতাও না। ইবন কাসীরের তাফসীরের সংক্ষিপ্ত ইংরেজি সংস্করণও সামনের দিকে তাকায়: কেউ তাকে ভালো কিছু ফিরিয়ে দেবে, এমন কোনো সুবিধা পেতে সে দান করে না।"
+          },
+          {
+            "en": "Set side by side, the two readings shut both doors of an exchange: the favour that came before the gift, and the favour hoped for after it. Elsewhere the Qur'an guards the same ground: 2:264 warns believers not to spoil their charity with reminders and hurt, 2:272 speaks of spending only to seek the face of Allah, and in 76:9 those who feed the needy say they want from them neither reward nor thanks.",
+            "bn": "পাশাপাশি রাখলে দেখা যায়, দুই ব্যাখ্যা মিলে লেনদেনের দুটো দরজাই বন্ধ করে দেয়: দানের আগে পাওয়া উপকার, আর দানের পরে পাওয়ার আশা। কুরআন অন্য জায়গাতেও এই সীমানা পাহারা দেয়। ২:২৬৪ মুমিনদের সতর্ক করে, খোঁটা আর কষ্ট দিয়ে যেন তারা নিজেদের দান নষ্ট না করে। ২:২৭২ বলে শুধু আল্লাহর চেহারা চেয়ে খরচ করার কথা। আর ৭৬:৯ আয়াতে যারা অভাবীকে খাওয়ায় তারা বলে, তাদের কাছে তারা প্রতিদানও চায় না, কৃতজ্ঞতাও না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Kindness Already Answered",
+          "bn": "প্রতিটি উপকারের জবাব দেওয়া সারা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di hears something wider. Where the others ask why this gift was given, he describes the person who gave it. No creature, he says, has with this most God-fearing one a favour to be repaid, except that he has already repaid him for it; and it may be that he is the one left with a favour and a kindness over people. So on this reading the verse does not picture someone whom nobody ever helped. It pictures someone who let no help go unanswered.",
+            "bn": "সা'দী এখানে আরও বড় কিছু শোনেন। অন্যরা জানতে চান দানটা কেন দেওয়া হলো, আর তিনি বর্ণনা দেন দাতা মানুষটির। তাঁর কথায়, এই সবচেয়ে মুত্তাকী মানুষটির কাছে কোনো সৃষ্টির এমন অনুগ্রহ নেই যার প্রতিদান বাকি, কারণ সে তার বদলা আগেই দিয়ে দিয়েছে। বরং হতে পারে, মানুষের উপর বাড়তি অনুগ্রহটা রয়ে গেছে তারই। তাহলে এ ব্যাখ্যায় আয়াতটি এমন কারও ছবি নয়, যাকে কেউ কোনোদিন সাহায্য করেনি। ছবিটা এমন একজনের, যে কোনো সাহায্যকেই জবাব ছাড়া ফেলে রাখেনি।"
+          },
+          {
+            "en": "From this he draws what it means for worship. Such a person becomes purely a servant of Allah, because he is held by the kindness of Allah alone. The word as-Sa'di uses for held is raqiq, a person who is owned: it is Allah's kindness that owns him, and nobody else's. That is the freedom this reading finds in the verse. When a person has settled with people, none of them stands between him and his Lord with something still to collect.",
+            "bn": "এখান থেকে তিনি ইবাদতের কথাটা বের করেন। এমন মানুষ খাঁটিভাবে আল্লাহর বান্দা হয়ে যায়, কারণ সে বাঁধা কেবল আল্লাহরই ইহসানে। বাঁধা থাকার জন্য সা'দী যে শব্দটা বেছেছেন তা হলো রাকীক, মানে যার মালিক আছে। আল্লাহর ইহসানই তার মালিক, আর কারও নয়। এ ব্যাখ্যা আয়াতের ভেতরে এই স্বাধীনতাই খুঁজে পায়। মানুষের সঙ্গে যার হিসাব মিটে গেছে, তার আর তার রবের মাঝখানে পাওনা আদায়ের জন্য কেউ দাঁড়িয়ে নেই।"
+          },
+          {
+            "en": "He states the other side just as plainly. Someone who still carries people's favours, neither repaid nor answered, is bound to leave some things for their sake, and to do other things for them, that take something away. What is at stake shows in his closing words: when no creature has such a favour over a person, his deeds remain pure, khalisa, for the face of Allah. No bad intention is needed for the loss. To give an example of our own: a man sees his old benefactor do wrong, and says nothing, because of what he once received from him.",
+            "bn": "উল্টো দিকটাও তিনি সমান স্পষ্ট করে বলেন। যার উপর মানুষের অনুগ্রহ রয়ে গেছে, শোধও হয়নি, জবাবও দেওয়া হয়নি, সে মানুষের খাতিরে কিছু জিনিস ছাড়বেই, আবার তাদের জন্য কিছু কাজ করবেই, যাতে কোথাও একটা ঘাটতি পড়ে। ঘাটতিটা কীসের, বোঝা যায় তাঁর শেষ কথায়: যার উপর কোনো সৃষ্টির এমন অনুগ্রহ বাকি নেই, তার আমল আল্লাহর চেহারার জন্য খালিস, মানে খাঁটি থেকে যায়। এ ক্ষতির জন্য খারাপ নিয়ত লাগে না। আমাদের দিক থেকে একটা উদাহরণ: একজন দেখল, তার পুরোনো উপকারী মানুষটি অন্যায় করছে। তবু সে চুপ থাকল, কারণ একদিন সে তার কাছ থেকে কিছু পেয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Favour Beyond Repaying",
+          "bn": "যে অনুগ্রহের শোধ হয় না"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di then applies the verse to Abu Bakr (RA), with whom nobody had a favour to be repaid, not even the Messenger of Allah ﷺ, except the favour of the Messenger that cannot be repaid: the call to the religion of Islam, and the teaching of guidance and the religion of truth. The exception belongs to the sentence and should never be cut from it. To Allah and His Messenger, as-Sa'di goes on, belongs a favour upon every person, a favour that no repayment can meet and nothing can match.",
+            "bn": "এরপর সা'দী আয়াতটিকে মেলান আবু বকর (রাঃ)-এর সঙ্গে। তাঁর কাছে কারও এমন অনুগ্রহ ছিল না যার প্রতিদান বাকি, এমনকি রাসূলুল্লাহ ﷺ-এরও নয়, শুধু রাসূলের সেই অনুগ্রহ ছাড়া যার প্রতিদান দেওয়া সম্ভবই নয়: ইসলামের দিকে ডাকা, আর হিদায়াত ও সত্য দ্বীন শেখানো। এই 'ছাড়া' অংশটুকু বাক্যেরই অঙ্গ, একে কখনো কেটে আলাদা করা চলে না। সা'দী আরও বলেন, প্রতিটি মানুষের উপর আল্লাহ ও তাঁর রাসূলের অনুগ্রহ রয়েছে। কোনো প্রতিদান তার নাগাল পায় না, কোনো কিছু তার সমানও হয় না।"
+          },
+          {
+            "en": "The exception, we may add, fits the verse's last word. 92:19 does not say that no one ever did this person a favour. It says no one has with him a favour that is to be repaid. Read with as-Sa'di, that word parts two kinds of kindness. One can be answered, and he has answered it. The other is too large for any answer, and it does not pull against sincerity, because it is the very teaching that showed him for whose face to give.",
+            "bn": "আমাদের দিক থেকে যোগ করি, এই ব্যতিক্রম আয়াতের শেষ শব্দটির সঙ্গে ঠিক মিলে যায়। ৯২:১৯ বলে না যে এই মানুষটির উপকার কেউ কোনোদিন করেনি। বলে, তার কাছে কারও এমন অনুগ্রহ নেই যার প্রতিদান দিতে হবে। সা'দীর সঙ্গে মিলিয়ে পড়লে শব্দটা দুই রকম উপকারকে আলাদা করে দেয়। একটার জবাব দেওয়া যায়, আর সে তা দিয়েছে। অন্যটা এত বড় যে কোনো জবাবই যথেষ্ট নয়। তবু তা ইখলাসের পথে বাধা হয় না, কারণ কার চেহারার জন্য দিতে হয়, সেই শিক্ষাই তো তাকে এ কথা শিখিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Gratitude on the Way to Sincerity",
+          "bn": "কৃতজ্ঞতা পেরিয়ে ইখলাসে"
+        },
+        "p": [
+          {
+            "en": "It would be easy to take from this verse the advice to refuse people's help, or to skip thanking them, so as to owe nobody. As-Sa'di's reading points the other way: this giver is clear of people because he repaid them. Gratitude to people is then a road to sincerity and not its rival, a conclusion that is ours, drawn from his words. No commentary read here attaches a hadith to the wording of this verse, and the narration with which Ibn Kathir closes the surah is in the reflection on 92:18.",
+            "bn": "এ আয়াত থেকে কেউ সহজেই ভুল উপদেশ নিতে পারে: মানুষের সাহায্য নিয়ো না, ধন্যবাদও দিয়ো না, তাহলে কারও কাছে ঋণী থাকতে হবে না। সা'দীর ব্যাখ্যা দেখায় উল্টো পথ। এই দাতা মানুষের কাছে দায়মুক্ত, কারণ সে তাদের উপকার শোধ করেছে। তাই মানুষের প্রতি কৃতজ্ঞতা ইখলাসের প্রতিদ্বন্দ্বী নয়, ইখলাসে পৌঁছানোর রাস্তা। এ সিদ্ধান্ত আমাদের, তাঁর কথা থেকে টানা। এখানে পড়া কোনো তাফসীর এ আয়াতের কথার সঙ্গে কোনো হাদিস জুড়ে দেয়নি। ইবন কাসীর যে হাদিস দিয়ে সূরাটির আলোচনা শেষ করেন, তা আছে ৯২:১৮ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "A general narration, not attached to this verse, points the same way. In Sunan Abi Dawud (1672), 'Abdullah ibn 'Umar (RA) relates from the Prophet ﷺ a short list of dealings between people, and repaying a kindness is one of them. Someone who has nothing to repay with is told to keep praying for the person until it feels repaid. Abu Dawud gives no grading with it, so only the gist is given here, and as-Sa'di's reading of the verse does not rest on it.",
+            "bn": "একটি সাধারণ হাদিস, যা এ আয়াতের সঙ্গে যুক্ত নয়, একই দিকে ইশারা করে। সুনান আবু দাউদে (১৬৭২) আবদুল্লাহ ইবন উমর (রাঃ) নবী ﷺ থেকে মানুষের সঙ্গে আচরণের ছোট একটি তালিকা বর্ণনা করেন, উপকারের প্রতিদান দেওয়া তার একটি। প্রতিদান দেওয়ার মতো কিছু যার নেই, তাকে বলা হয়েছে মানুষটির জন্য দোয়া করে যেতে, যতক্ষণ না মনে হয় প্রতিদান দেওয়া হয়ে গেছে। আবু দাউদ এর সঙ্গে কোনো মান উল্লেখ করেননি, তাই এখানে শুধু সারকথাটুকু দেওয়া হলো। সা'দীর ব্যাখ্যা এই বর্ণনার উপর দাঁড়িয়ে নেই।"
+          },
+          {
+            "en": "The verb for repaying in that narration, kafa'a, is the one as-Sa'di uses for the giver who has already repaid each favour. Nor does the narration shut anyone out for having an empty hand: where there is nothing to give, there is du'a. The Prophet's ﷺ own way with gifts, from Sahih al-Bukhari (2585), is quoted in the reflection on 12:62, and the tie between thanking people and thanking Allah is taken up at 2:52 and 93:11.",
+            "bn": "ওই বর্ণনায় প্রতিদান দেওয়া বোঝাতে যে ক্রিয়াটি এসেছে তা হলো কাফাআ। যে দাতা প্রতিটি উপকার আগেই শোধ করে দিয়েছে, তার জন্যও সা'দী এই একই ক্রিয়া ব্যবহার করেন। আর হাত খালি বলে বর্ণনাটি কাউকে বাদ দেয় না। দেওয়ার কিছু না থাকলে আছে দোয়া। হাদিয়ার বেলায় নবী ﷺ নিজে কী করতেন, সহীহ বুখারীর (২৫৮৫) সেই বর্ণনা উদ্ধৃত আছে ১২:৬২ আয়াতের আলোচনায়। মানুষকে ধন্যবাদ দেওয়া আর আল্লাহর শোকর করার সম্পর্ক নিয়ে কথা আছে ২:৫২ ও ৯৩:১১ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Taunt and Its Answer",
+          "bn": "একটি খোঁটা ও তার জবাব"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi relates, from Ibn 'Abbas (RA) through 'Ata' and ad-Dahhak, that when Abu Bakr (RA) freed Bilal (RA) the idolaters said he had done it only for some hand Bilal had with him, and that this verse came down; Sa'id ibn al-Musayyib's version, which opens with \"it reached me\", says the same. The scene itself, and the people freed, are in the reflections on 92:20 and 92:7. None of the commentaries read here grades these reports.",
+            "bn": "কুরতুবী আতা ও দাহহাকের সূত্রে ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, আবু বকর (রাঃ) যখন বিলাল (রাঃ)-কে মুক্ত করলেন, মুশরিকরা বলল, বিলালের কোনো উপকার তাঁর কাছে পাওনা ছিল বলেই তিনি এ কাজ করেছেন, আর তখন আয়াতটি নাজিল হয়। সাঈদ ইবনুল মুসাইয়্যিবের বর্ণনাও একই কথা বলে, তার শুরু 'আমার কাছে খবর পৌঁছেছে' দিয়ে। পুরো ঘটনা আর মুক্তি পাওয়া মানুষদের কথা আছে ৯২:২০ ও ৯২:৭ আয়াতের আলোচনায়। এখানে পড়া কোনো তাফসীরই এসব বর্ণনার মান উল্লেখ করেনি।"
+          },
+          {
+            "en": "Behind the taunt lies an old assumption, that every good deed must hide a deal. The verse answers by taking the deal away. The report describes people of that day, and it licenses nothing against any living person or community. Nor does the verse stop at one man: as-Sa'di says it takes in everyone who has this quality, and Ibn Kathir that the wording of these verses is general. Around it, 92:17 keeps this giver far from the Fire and 92:21 promises that he will be satisfied.",
+            "bn": "খোঁটাটার পেছনে আছে পুরোনো এক ধারণা: প্রতিটি ভালো কাজের আড়ালে নিশ্চয়ই কোনো লেনদেন লুকিয়ে আছে। আয়াতটি জবাব দেয় সেই লেনদেনটাকেই সরিয়ে দিয়ে। বর্ণনাটি সেদিনের কিছু মানুষের কথা বলে, আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি এতে নেই। আবার আয়াতটি একজন মানুষে এসে থেমেও যায় না। সা'দী বলেন, যার মধ্যেই এই গুণ আছে, সে-ই এর আওতায় পড়ে। ইবন কাসীর বলেন, এ আয়াতগুলোর ভাষা সাধারণ। এর আগে-পরে ৯২:১৭ এই দাতাকে আগুন থেকে দূরে রাখে, আর ৯২:২১ কথা দেয়, সে সন্তুষ্ট হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before Your Next Gift",
+          "bn": "পরের দানটির আগে"
+        },
+        "p": [
+          {
+            "en": "These readings leave a giver with a few honest questions. Am I paying something back? Then let me call it that and pay it back well; it is a good deed in its own right. Am I hoping for something later: help, a kind word, a place in someone's memory? Then the second reading is speaking to me. And is there a kindness I have let slide, from a parent, a teacher or a neighbour, that still weighs on what I say and do? Then as-Sa'di's reading tells me where to begin.",
+            "bn": "এই ব্যাখ্যাগুলো দাতার হাতে কয়েকটা সোজাসাপ্টা প্রশ্ন ধরিয়ে দেয়। আমি কি কিছু শোধ করছি? তাহলে সেটাকে শোধই বলি, আর ভালোভাবে শোধ করি; সেটাও আলাদা একটা নেক কাজ। পরে কিছু পাওয়ার আশা কি আছে, সাহায্য, দুটো ভালো কথা, কারও মনে একটু জায়গা? তাহলে দ্বিতীয় ব্যাখ্যাটি আমাকেই বলছে। আর মা-বাবা, শিক্ষক বা প্রতিবেশীর কোনো উপকার কি আমি ভুলে বসে আছি, যা আজও আমার কথায় আর কাজে চেপে বসে থাকে? তাহলে কোথা থেকে শুরু করতে হবে, তা সা'দীর ব্যাখ্যাই বলে দেয়।"
+          },
+          {
+            "en": "A small exercise, ours and not the commentators': think of three people whose kindness you never answered. Answer one of them this week, with a gift, a visit or a proper thank you. For anyone you cannot reach or repay, make du'a by name. Then give something, however little, to a person who has never done anything for you and from whom you want nothing. No old kindness stands behind that gift, and no hope of return waits in front of it. That is the space 92:19 clears, and 92:20 names what fills it.",
+            "bn": "ছোট একটা অনুশীলন, এটা আমাদের কথা, তাফসীরকারদের নয়। এমন তিনজন মানুষের কথা ভাবুন, যাদের উপকারের জবাব কোনোদিন দেননি। এ সপ্তাহে একজনকে জবাব দিন: একটা উপহার, একবার দেখা করা, কিংবা ঠিকমতো একটা ধন্যবাদ। যার কাছে পৌঁছানোর বা শোধ করার উপায় নেই, নাম ধরে তার জন্য দোয়া করুন। তারপর এমন কাউকে সামান্য হলেও কিছু দিন, যে আপনার জন্য কোনোদিন কিছু করেনি, আর যার কাছ থেকে আপনি কিছু চানও না। সে দানের পেছনে পুরোনো কোনো উপকার নেই, সামনেও ফেরত পাওয়ার আশা নেই। ৯২:১৯ এই জায়গাটাই খালি করে দেয়, আর কী দিয়ে তা ভরবে, সেটা বলে ৯২:২০।"
+          }
+        ]
+      }
+    ]
+  },
   "92:20": {
     "sections": [
       {

@@ -66487,6 +66487,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The One who made you from nothing and fed you when you owned nothing also holds your death and your rising; worship Him alone, and turn to Him with what you need.",
     "lessonBn": "আপনি যখন কিছুই ছিলেন না তখন যিনি সৃষ্টি করেছেন, যখন কিছুরই মালিক ছিলেন না তখন যিনি খাইয়েছেন, আপনার মৃত্যু আর পুনরুত্থানও তাঁরই হাতে। ইবাদত করুন শুধু তাঁর, আর প্রয়োজন নিয়ে তাঁরই কাছে ফিরুন।"
+  },
+  "92:19": {
+    "reflectionEn": "Someone gives, and we go looking for the reason in his past. Did they help him once? Is he settling an old kindness? The verse finds nothing there: no one has a favour with him still waiting to be repaid. One way to hear it is that his gift is not a repayment. Another is that he hopes for none from anyone later. A third hears a whole life in it: he has already answered every kindness people did him, so nothing is left that could bend his deeds towards them. Heard that way, gratitude does not compete with sincerity; it clears the road to it. So before I ask whether my giving is pure, I can ask something smaller. Whose kindness am I still carrying, unanswered?",
+    "reflectionBn": "কেউ দান করলে আমরা তার অতীতে কারণ খুঁজি। ওরা কি একদিন তার উপকার করেছিল? সে কি পুরোনো কোনো ঋণ মেটাচ্ছে? আয়াতটি সেখানে কিছুই পায় না: তার কাছে কারও এমন কোনো অনুগ্রহ জমে নেই, যা এখনো শোধ করা বাকি। কথাটা একভাবে শুনলে মানে হয়, তার দান কোনো কিছুর শোধ নয়। আরেকভাবে শুনলে, পরে কারও কাছ থেকে শোধ পাওয়ার আশাও তার নেই। তৃতীয় এক ব্যাখ্যা এতে গোটা একটা জীবন দেখে: মানুষ তার যত উপকার করেছে, সব কটির জবাব সে দিয়ে ফেলেছে। তাই তার আমলকে মানুষের দিকে টেনে নেওয়ার মতো কিছু আর বাকি নেই। এভাবে শুনলে কৃতজ্ঞতা আর ইখলাসের মধ্যে কোনো রেষারেষি থাকে না, কৃতজ্ঞতাই ইখলাসের পথ পরিষ্কার করে। তাই আমার দান খাঁটি কি না, সে প্রশ্নের আগে ছোট একটা প্রশ্ন করা যায়। কার উপকার আমি আজও বয়ে বেড়াচ্ছি, জবাব না দিয়ে?",
+    "pointsEn": [
+      "Whose kindness to me have I never answered, not even with a proper thank you?",
+      "When I help someone, am I sometimes paying them back while calling it charity?",
+      "Is there a person I cannot be honest with because of what they once did for me?",
+      "What return am I quietly expecting from the last person I helped?",
+      "For someone I can never repay, have I made du'a by name this month?"
+    ],
+    "pointsBn": [
+      "কার উপকারের জবাব আমি কোনোদিন দিইনি, ঠিকমতো একটা ধন্যবাদও না?",
+      "কাউকে সাহায্য করার সময় আমি কি কখনো আসলে পুরোনো উপকার শোধ করি, অথচ মুখে বলি দান?",
+      "এমন কেউ কি আছে, যে একদিন আমার জন্য কিছু করেছিল বলে আজ তাকে সত্যি কথাটা বলতে পারি না?",
+      "শেষ যাকে সাহায্য করেছি, তার কাছ থেকে মনে মনে কী ফেরত পাওয়ার আশা করছি?",
+      "যার উপকার কোনোদিন শোধ করতে পারব না, এ মাসে কি তার নাম ধরে দোয়া করেছি?"
+    ],
+    "lessonEn": "Answer the kindness people have shown you, so that when you give, you are neither closing an old account with them nor opening a new one, but giving for Allah.",
+    "lessonBn": "মানুষের উপকারের জবাব দিয়ে দিন। তাহলে যখন দান করবেন, তাতে তাদের সঙ্গে পুরোনো হিসাব মেটানো বা নতুন হিসাব খোলার কিছু থাকবে না, দানটা হবে শুধু আল্লাহর জন্য।"
   }
 };
 
