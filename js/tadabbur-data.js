@@ -62053,6 +62053,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Gather every means you can, but never let your heart rest on how much you have; the One who helped when you had little is still the only help in plenty.",
     "lessonBn": "যত উপায় জোগাড় করা যায় করুন, কিন্তু কত আছে তার উপর মন ভর করতে দেবেন না। অল্পের দিনে যিনি সাহায্য করেছিলেন, প্রাচুর্যের দিনেও সাহায্য কেবল তাঁরই।"
+  },
+  "9:84": {
+    "reflectionEn": "Two things are withheld in this verse: a prayer, and a few minutes standing at a grave. Both are so common among us that I hardly think of them as gifts. Yet here their absence says something very heavy about how a life ended. The verse speaks of people whose hypocrisy was known, not guessed, who kept a believer's face and died without faith behind it. It hands me no list, and it lets me refuse nobody. What it leaves me is a double task. I can give that prayer freely to every brother or sister in faith who dies near me, without weighing them first. And while I am alive, I can bring what is inside me closer to what people see.",
+    "reflectionBn": "এ আয়াতে দুটি জিনিস আটকে দেওয়া হয়েছে: একটি নামায, আর কবরের পাশে কয়েক মিনিট দাঁড়ানো। আমাদের মধ্যে এ দুটো এতই চেনা যে এগুলোকে আলাদা করে উপহার বলে মনেই হয় না। অথচ এখানে এগুলো না পাওয়াটাই বলে দেয়, একটা জীবনের শেষ কত ভারী হতে পারে। আয়াতটি তাদের কথা বলে যাদের মুনাফিকি জানা ছিল, আন্দাজ করা নয়। মুখে তারা ছিল মুমিন, কিন্তু সেই মুখের পেছনে ঈমান ছাড়াই তারা মারা গেছে। আয়াত আমার হাতে কোনো তালিকা ধরিয়ে দেয় না, কাউকে ফিরিয়ে দেওয়ার অধিকারও দেয় না। আমার জন্য রেখে যায় দুটি কাজ। আশেপাশে যে মুসলিমই মারা যান, তাঁকে মাপতে না বসে মন খুলে সেই নামাযটুকু দিতে পারি। আর বেঁচে থাকতে থাকতে নিজের ভেতরটাকে নিয়ে আসতে পারি বাইরেরটার কাছাকাছি।",
+    "pointsEn": [
+      "When did I last go to the funeral of someone I barely knew, simply because a brother or sister in faith had died?",
+      "After a burial, do I stay a few minutes to pray for the dead, or am I already on my way to the gate?",
+      "Have I ever let a rumour about someone's faith decide whether I prayed for them?",
+      "If people could see the part of me that only Allah sees, what would I want to change first?",
+      "Who near me is grieving now, and what small thing have they asked for that I could give?"
+    ],
+    "pointsBn": [
+      "প্রায় অচেনা কারও জানাযায় শেষ কবে গিয়েছি, শুধু এই কারণে যে একজন মুসলিম মারা গেছেন?",
+      "দাফনের পর কি আমি কয়েক মিনিট থেকে মৃতের জন্য দোয়া করি, নাকি ততক্ষণে গেটের দিকে হাঁটা দিয়েছি?",
+      "কারও ঈমান নিয়ে শোনা কোনো গুজব কি কখনো ঠিক করে দিয়েছে আমি তার জন্য দোয়া করব কি না?",
+      "আমার যে দিকটা কেবল আল্লাহ দেখেন, মানুষ সেটা দেখে ফেললে আমি সবার আগে কী বদলাতে চাইতাম?",
+      "আমার আশেপাশে এখন কে শোকে আছেন? তিনি ছোট কোন জিনিসটা চেয়েছেন, যা আমি দিতে পারি?"
+    ],
+    "lessonEn": "Pray over every brother or sister in faith who dies and stand a while at the grave without weighing hearts, and spend your own life bringing your inside into line with what people see.",
+    "lessonBn": "যে মুসলিমই মারা যান, তাঁর অন্তর মাপতে না বসে জানাযা পড়ুন, কবরের পাশে একটু দাঁড়ান। আর নিজের জীবনটা কাটান ভেতরকে বাইরের সঙ্গে মেলানোর কাজে।"
   }
 };
 

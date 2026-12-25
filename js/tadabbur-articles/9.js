@@ -7459,6 +7459,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "9:84": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Acts Closed for Good",
+          "bn": "চিরদিনের জন্য দুটি বারণ"
+        },
+        "p": [
+          {
+            "en": "Wa la tusalli 'ala ahadin minhum mata abada: and never pray over any of them who has died. Wa la taqum 'ala qabrih: and do not stand at his grave. The address is to the Prophet ﷺ himself. At-Tabari reads any of them as the hypocrites who had stayed behind when he went out, so the verse carries straight on from the passage about those who sat at home. What is withheld is a prayer, and a presence.",
+            "bn": "ওয়া লা তুসাল্লি 'আলা আহাদিম মিনহুম মাতা আবাদা: তাদের কেউ মারা গেলে তার জানাযা কখনো পড়বে না। ওয়া লা তাকুম 'আলা কাবরিহ: তার কবরের পাশেও দাঁড়াবে না। কথাটা বলা হচ্ছে স্বয়ং নবী ﷺ-কে। তাবারীর মতে 'তাদের কেউ' মানে সেই মুনাফিকেরা, যারা তিনি বেরিয়ে যাওয়ার সময় পেছনে থেকে গিয়েছিল। ঘরে বসে থাকা লোকদের নিয়ে যে আলোচনা চলছিল, আয়াতটি তাই তারই পরের কথা। তুলে নেওয়া হলো একটি নামায, আর পাশে গিয়ে দাঁড়ানোটুকু।"
+          },
+          {
+            "en": "The word abadan, ever, has only just been heard. In 9:83 the Prophet ﷺ was told to say to them: you will not go out with me, ever. That was said to the living, and now the same word is said of their dead. Ibn Kathir calls the verse a command to have nothing to do with the hypocrites: not to pray over any of them when he dies, and not to stand at his grave to ask forgiveness or to supplicate for him.",
+            "bn": "'আবাদান', অর্থাৎ কখনোই না, শব্দটি একটু আগেই শোনা গেছে। ৯:৮৩ আয়াতে নবী ﷺ-কে বলা হয়েছিল তাদের জানিয়ে দিতে: তোমরা আমার সঙ্গে কখনোই বের হবে না। সেটা ছিল জীবিতদের জন্য। এবার একই শব্দ এল তাদের মৃতদের বেলায়। ইবন কাসীর বলেন, এ আয়াতে মুনাফিকদের সঙ্গে সম্পর্ক না রাখার হুকুম দেওয়া হয়েছে: তাদের কেউ মারা গেলে তার জানাযা পড়া যাবে না, মাগফিরাত চাইতে বা দোয়া করতে তার কবরের পাশে দাঁড়ানোও যাবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Son Comes Asking",
+          "bn": "ছেলে এলেন চাইতে"
+        },
+        "p": [
+          {
+            "en": "The occasion is in both Sahihs, from Ibn 'Umar (RA): in al-Bukhari at 1269 and 4670, and in Muslim at 2400 and 2774. When 'Abdullah ibn Ubayy died, his son, also named 'Abdullah, came to the Prophet ﷺ and asked for his shirt, to shroud his father in it, and for the funeral prayer. Ma'arif al-Qur'an describes this son as a sincere Muslim and a Companion. The shirt was given. When the Prophet ﷺ was about to pray, 'Umar (RA) took hold of him and objected that Allah had forbidden it.",
+            "bn": "ঘটনাটি দুই সহীহ গ্রন্থেই আছে, ইবন উমর (রাঃ)-এর বর্ণনায়: বুখারীতে ১২৬৯ ও ৪৬৭০, মুসলিমে ২৪০০ ও ২৭৭৪ নম্বরে। আবদুল্লাহ ইবন উবাই মারা গেলে তার ছেলে নবী ﷺ-এর কাছে এলেন। ছেলের নামও আবদুল্লাহ। বাবাকে কাফন পরাতে তিনি নবীজির জামাটি চাইলেন, আর চাইলেন তিনি যেন জানাযা পড়েন। মাআরিফুল কুরআন এই ছেলের পরিচয় দেয় খাঁটি মুসলিম ও সাহাবী হিসেবে। জামা দেওয়া হলো। নবী ﷺ নামায পড়তে যাবেন, এমন সময় উমর (রাঃ) তাঁকে ধরে আপত্তি জানালেন: আল্লাহ তো এটা নিষেধ করেছেন।"
+          },
+          {
+            "en": "The answer in these reports is that he had been given a choice, in the words of 9:80, ask forgiveness for them or do not ask; and three of the four add that he would go beyond seventy. He prayed, and the verse came after. Al-Qurtubi says the reports support each other on both points. In Muslim a second chain adds that he then gave up praying over them. The dead man is named here because both Sahihs name him; no other hypocrite will be.",
+            "bn": "এসব বর্ণনায় নবী ﷺ-এর জবাব ছিল, তাঁকে বেছে নেওয়ার সুযোগ দেওয়া হয়েছে। কথাটা ৯:৮০ আয়াতের: তাদের জন্য ক্ষমা চাও বা না চাও। চারটি বর্ণনার তিনটিতে আরও আছে, তিনি সত্তরের চেয়ে বেশি চাইবেন। তিনি জানাযা পড়লেন, আয়াত নাযিল হলো তার পরে। কুরতুবী বলেন, দুটি বিষয়েই বর্ণনাগুলো একে অন্যকে সমর্থন করে। মুসলিমে আরেক সনদে বাড়তি আছে, এরপর তিনি তাদের জানাযা পড়া ছেড়ে দেন। দুই সহীহ গ্রন্থে নাম আছে বলেই এখানে মৃত লোকটির নাম নেওয়া হলো। আর কোনো মুনাফিকের নাম এখানে আসবে না।"
+          },
+          {
+            "en": "A different account is carried from Anas (RA) through Yazid ar-Raqashi, in which Jibril comes before the prayer is offered. Ibn Kathir calls Yazid weak, and al-Qurtubi says the established reports say otherwise, so it is only mentioned and nothing here is built on it. The order both Sahihs give is the order this reflection follows: a request, a choice, a prayer, and only then a verse.",
+            "bn": "আনাস (রাঃ) থেকে ইয়াযীদ আর-রাকাশীর সূত্রে ভিন্ন একটি বর্ণনাও আছে। সেখানে জিবরীল আসেন জানাযার আগেই। ইবন কাসীর ইয়াযীদকে দুর্বল বলেছেন। আর কুরতুবী বলেন, প্রমাণিত বর্ণনাগুলো এর উল্টো কথা বলে। তাই এটি শুধু উল্লেখ করা হলো, এর ওপর কিছু দাঁড় করানো হলো না। দুই সহীহ গ্রন্থে ঘটনা যে ক্রমে আছে, এ লেখাও সেই ক্রমেই চলবে: আগে অনুরোধ, তারপর বেছে নেওয়া, তারপর জানাযা, আর সবশেষে আয়াত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "'Umar Tells It Himself",
+          "bn": "উমরের নিজের মুখে"
+        },
+        "p": [
+          {
+            "en": "'Umar (RA) told the story too, and al-Bukhari has it in his words (4671): “When `Abdullah bin Ubai bin Salul died, Allah's Messenger (ﷺ) was called in order to offer the funeral prayer for him. When Allah's Messenger (ﷺ) got up (to offer the prayer) I jumped towards him and said, \"O Allah's Messenger (ﷺ)! Do you offer the prayer for Ibn Ubai although he said so-and-so on such-and-such-a day?\" I went on mentioning his sayings. Allah's Messenger (ﷺ) smiled and said, \"Keep away from me, O `Umar!\"”",
+            "bn": "উমর (রাঃ) নিজেও ঘটনাটি বলেছেন, আর বুখারীতে তা আছে তাঁরই জবানিতে (৪৬৭১): “আবদুল্লাহ ইবন উবাই ইবন সালূল মারা গেলে তার জানাযা পড়ার জন্য আল্লাহর রাসূল ﷺ-কে ডাকা হলো। আল্লাহর রাসূল ﷺ (নামায পড়তে) দাঁড়ালে আমি লাফিয়ে তাঁর কাছে গিয়ে বললাম, 'হে আল্লাহর রাসূল ﷺ! আপনি ইবন উবাইয়ের জানাযা পড়বেন, অথচ সে অমুক দিন অমুক অমুক কথা বলেছে?' আমি তার কথাগুলো একে একে বলে যেতে থাকলাম। আল্লাহর রাসূল ﷺ মুচকি হেসে বললেন, 'উমর, আমার কাছ থেকে সরো!'”"
+          },
+          {
+            "en": "The report goes straight on: “But when I spoke too much to him, he said, \"I have been given the choice, and I have chosen (this) ; and if I knew that if I asked forgiveness for him more than seventy times, he would be forgiven, I would ask it for more times than that.\" So Allah's Messenger (ﷺ) offered the funeral prayer for him and then left, but he did not stay long before the two Verses of Surat-Bara'a were revealed, i.e.:-- 'And never (O Muhammad) pray for anyone of them that dies.... and died in a state of rebellion.' (9.84)”",
+            "bn": "বর্ণনা এখানেই থামে না: “কিন্তু আমি যখন তাঁকে অনেক বেশি বলে ফেললাম, তিনি বললেন, 'আমাকে বেছে নেওয়ার সুযোগ দেওয়া হয়েছে, আর আমি (এটাই) বেছে নিয়েছি। আমি যদি জানতাম, তার জন্য সত্তরবারের বেশি মাগফিরাত চাইলে তাকে ক্ষমা করা হবে, তবে আমি তার চেয়েও বেশিবার চাইতাম।' এরপর আল্লাহর রাসূল ﷺ তার জানাযা পড়লেন, তারপর চলে গেলেন। বেশি সময় যায়নি, এর মধ্যেই সূরা বারাআতের দুটি আয়াত নাযিল হলো: 'তাদের কেউ মারা গেলে তার জানাযা কখনো পড়বে না.... আর তারা মারা গেছে নাফরমান অবস্থায়।' (৯.৮৪)”"
+          },
+          {
+            "en": "And it closes: “Later I was astonished at my daring to speak like that to Allah's Messenger (ﷺ) and Allah and His Apostle know best.” What did he rest his objection on, when no ban had yet come? Al-Qurtubi says it may have occurred to him as an inspiration, or he may have understood it from 9:80, or, he adds, from 9:113, which has its own reflection. Ma'arif al-Qur'an takes it to be 9:80.",
+            "bn": "শেষ কথাটা এই: “পরে আমি অবাক হয়েছি, আল্লাহর রাসূল ﷺ-এর সঙ্গে ওভাবে কথা বলার সাহস আমি কীভাবে করলাম! আল্লাহ ও তাঁর রাসূলই ভালো জানেন।” নিষেধ তো তখনো আসেনি, তাহলে উমর (রাঃ)-এর আপত্তির ভিত্তি কী ছিল? কুরতুবী বলেন, কথাটা হয়তো ইলহাম হয়ে তাঁর মনে এসেছিল, অথবা তিনি তা বুঝেছিলেন ৯:৮০ থেকে। নিজের পক্ষ থেকে কুরতুবী আরেকটি সম্ভাবনা যোগ করেন, ৯:১১৩, যার আলোচনা সেই আয়াতের লেখায় আছে। মাআরিফুল কুরআনের মতে ভিত্তিটা ছিল ৯:৮০।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Choice Still Open",
+          "bn": "তখনো খোলা ছিল পথ"
+        },
+        "p": [
+          {
+            "en": "Was 9:80 a choice at all? Al-Qurtubi records two answers. Some read it as closing off hope: the words Allah will never forgive them settle the matter, and seventy is how the Arabs speak of a great many. Others, among them al-Hasan, Qatada and 'Urwa, read it as leaving the matter to him: if you wish, ask forgiveness for them, and if you wish, do not. For them his words to 'Umar (RA) show it, and the choice was later lifted when 63:6 came down.",
+            "bn": "৯:৮০ আয়াতে আসলেই কি বেছে নেওয়ার সুযোগ ছিল? কুরতুবী দুটি জবাব এনেছেন। একদল বলেন, আয়াতটি আশার পথ বন্ধ করে দেয়। 'আল্লাহ কখনোই তাদের ক্ষমা করবেন না', এ কথাতেই ফয়সালা হয়ে গেছে। আর সত্তর হলো আরবদের মুখে 'অনেক' বোঝানোর ধরন। আরেক দলে আছেন হাসান, কাতাদা ও উরওয়া। তাঁদের মতে ব্যাপারটা নবীজির হাতেই ছেড়ে দেওয়া হয়েছিল: চাইলে তাদের জন্য ক্ষমা চাও, না চাইলে চেয়ো না। উমর (রাঃ)-কে বলা তাঁর কথাই তাঁদের দলিল। তাঁরা আরও বলেন, পরে ৬৩:৬ নাযিল হলে সেই সুযোগ উঠে যায়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an hears both in the verse: its wording carries a choice, while its sense is that they would not be pardoned however often he asked. Still, it did not expressly forbid the asking. It compares 36:10, where warning such people or not is all the same for them, and yet the warning never stopped. Al-Qurtubi relays a view that the asking left to his choice was with the tongue only, and that its purpose was to comfort living relatives of the dead.",
+            "bn": "মাআরিফুল কুরআন আয়াতে দুটি অর্থই শুনতে পায়। শব্দের গড়নে বেছে নেওয়ার সুযোগ আছে। আবার মর্ম হলো, যতবারই চাওয়া হোক, তাদের ক্ষমা করা হবে না। তবু চাইতে সরাসরি নিষেধ করা হয়নি। তুলনা হিসেবে আসে ৩৬:১০: এমন লোকদের সতর্ক করা আর না করা তাদের কাছে সমান, অথচ সতর্ক করা কখনো থামেনি। কুরতুবী একটি মত উদ্ধৃত করেন: যে মাগফিরাত চাওয়ার ব্যাপারটা নবীজির ইচ্ছার ওপর ছিল, তা ছিল কেবল মুখের চাওয়া, আর তার উদ্দেশ্য ছিল মৃতের জীবিত আত্মীয়দের মনে সান্ত্বনা দেওয়া।"
+          },
+          {
+            "en": "So the sequence is plain. By his own words in both Sahihs the matter had been left to him, he took the gentler side of it, and afterwards Allah closed the choice. The verse says no word about the prayer already offered; it speaks of what is to come, never and over any of them. Al-Baghawi adds that after it the Prophet ﷺ did not pray over a hypocrite, nor stand at his grave, until he died.",
+            "bn": "ঘটনার ক্রম তাহলে পরিষ্কার। দুই সহীহ গ্রন্থে তাঁর নিজের কথাতেই আছে, ব্যাপারটা তাঁর হাতে ছাড়া ছিল। তিনি কোমল দিকটাই বেছে নিলেন, আর তার পরে আল্লাহ সেই সুযোগ বন্ধ করে দিলেন। যে জানাযা পড়া হয়ে গেছে, তা নিয়ে আয়াতে একটি শব্দও নেই। কথা শুধু সামনের দিনের: কখনো নয়, তাদের কারও বেলায় নয়। বাগাভী জানান, এরপর ইন্তেকাল পর্যন্ত নবী ﷺ আর কোনো মুনাফিকের জানাযা পড়েননি, তার কবরের পাশেও দাঁড়াননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Shirt Given, Two Reasons",
+          "bn": "একটি জামা, দুটি কারণ"
+        },
+        "p": [
+          {
+            "en": "Why give the shirt? Al-Qurtubi records two explanations and calls the first sounder. At Badr al-'Abbas (RA), the Prophet's ﷺ uncle, was brought in among the captives without a garment, and the shirt found to fit him was Ibn Ubayy's. Jabir (RA) tells this in al-Bukhari (3008) and gives it as the reason the Prophet ﷺ later took off his own shirt for the man. Al-Qurtubi says he wished to settle the favour in this world, so as not to meet him in the next still owing it.",
+            "bn": "জামাটা দেওয়া হলো কেন? কুরতুবী দুটি ব্যাখ্যা এনেছেন, আর প্রথমটিকে বলেছেন বেশি সঠিক। বদরের দিন নবী ﷺ-এর চাচা আব্বাস (রাঃ)-কে বন্দিদের সঙ্গে আনা হয়েছিল, তাঁর গায়ে কাপড় ছিল না। যে জামা তাঁর গায়ে লাগল, সেটি ছিল ইবন উবাইয়ের। জাবির (রাঃ) বুখারীতে (৩০০৮) এ ঘটনা শুনিয়ে বলেন, এ কারণেই নবী ﷺ পরে নিজের জামা খুলে লোকটিকে পরিয়েছিলেন। কুরতুবীর কথায়, নবীজি চেয়েছিলেন উপকারটা দুনিয়াতেই শোধ হয়ে যাক, যেন আখিরাতে তার কাছে কোনো ঋণ নিয়ে দেখা না হয়।"
+          },
+          {
+            "en": "The other explanation looks at the son: the shirt was given to honour him, to grant what he had asked, and to ease his heart. Ma'arif al-Qur'an gives both reasons and puts the son's first. It adds that the Prophet ﷺ knew neither the shirt nor the prayer would bring the dead man forgiveness. Reports of many of his people accepting Islam because of it are only mentioned here. On either explanation this was courtesy toward people, not a verdict on where the man stood with Allah.",
+            "bn": "অন্য ব্যাখ্যাটি তাকায় ছেলের দিকে: জামা দেওয়া হয়েছিল তাঁকে সম্মান করে, তাঁর আবদার রাখতে, তাঁর মনটা হালকা করতে। মাআরিফুল কুরআন দুটি কারণই বলে, আর ছেলের কথাটা রাখে আগে। সেখানে আরও আছে, নবী ﷺ জানতেন যে জামা বা জানাযা কোনোটাই মৃত লোকটিকে ক্ষমা এনে দেবে না। এ কারণে তার কওমের বহু লোক ইসলাম গ্রহণ করেছিল, এমন বর্ণনাও আছে। এখানে সেগুলো শুধু উল্লেখ করা হলো। যে ব্যাখ্যাই নিন, এ ছিল মানুষের প্রতি সৌজন্য। আল্লাহর কাছে লোকটির অবস্থান কী, তার রায় এটা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Standing, or Taking Charge",
+          "bn": "দাঁড়ানো, নাকি দায়িত্ব নেওয়া"
+        },
+        "p": [
+          {
+            "en": "What is it to stand at a grave? At-Tabari reads the words as: do not take charge of burying him, from the Arabic saying that a man stood by another's affair, meaning he saw to it for him. Al-Baghawi gives both senses, do not stop at the grave and do not take charge of the burial. Ibn Kathir, as-Sa'di and the Muyassar keep to the standing itself: do not stand there to pray for him, which as-Sa'di places after the burial.",
+            "bn": "কবরের পাশে দাঁড়ানো মানে কী? তাবারীর মতে অর্থ হলো: তার দাফনের দায়িত্ব নেবে না। আরবিতে কেউ কারও কাজে 'দাঁড়াল' বললে বোঝায়, সে তার হয়ে কাজটা সামলে দিল। বাগাভী দুটি অর্থই দেন: কবরের কাছে থামবে না, দাফনের দায়িত্বও নেবে না। ইবন কাসীর, সা'দী ও মুয়াসসার দাঁড়ানোর অর্থেই থাকেন: তার জন্য দোয়া করতে সেখানে দাঁড়াবে না। সা'দীর মতে এ দাঁড়ানো দাফনের পরের।"
+          },
+          {
+            "en": "As-Sa'di then says why the two acts go together: the Prophet's ﷺ prayer over them, and his standing at their graves, would be an intercession for them, and intercession does not benefit them. The ground is the last clause, innahum kafaru billahi wa rasulihi wa matu wa hum fasiqun. In at-Tabari's words, they denied the oneness of Allah and the messengership of His Messenger, and died outside Islam, having parted from what Allah commands and forbids. It speaks of what they held and how they died, not of whose sons they were.",
+            "bn": "দুটি কাজ কেন একসঙ্গে এল, সা'দী তা বলে দেন। তাদের জানাযা পড়া আর কবরের পাশে দাঁড়ানো হতো তাদের জন্য নবী ﷺ-এর সুপারিশ, আর তাদের বেলায় সুপারিশ কোনো কাজে আসে না। ভিত্তিটা আছে শেষ বাক্যে: ইন্নাহুম কাফারূ বিল্লাহি ওয়া রাসূলিহি ওয়া মাতূ ওয়া হুম ফাসিকূন। তাবারীর ব্যাখ্যায়, তারা আল্লাহর একত্ব আর তাঁর রাসূলের রিসালাত অস্বীকার করেছে, আর মারা গেছে ইসলামের বাইরে, আল্লাহর আদেশ-নিষেধ থেকে আলাদা হয়ে। বাক্যটি বলে তারা কী বিশ্বাস করত আর কীভাবে মারা গেছে। তারা কার সন্তান, সে কথা বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What a Believer Is Owed",
+          "bn": "মুমিনের যা পাওনা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di finds here a proof that praying over believers and standing at their graves to supplicate are prescribed, as the Prophet ﷺ used to do: tying the ban to the hypocrites shows the practice was already settled for the believers. Al-Qurtubi reports two views on whether the verse itself proves the duty. Some draw it from the reason given, since where disbelief is gone the prayer is due; others take it from outside the verse, from the hadiths and from consensus. The duty is agreed; only its source is discussed.",
+            "bn": "সা'দী এখানে দলিল পান যে মুমিনদের জানাযা পড়া আর তাদের কবরের পাশে দাঁড়িয়ে দোয়া করা শরীয়তসম্মত, যেমনটা নবী ﷺ করতেন। নিষেধটা মুনাফিকদের সঙ্গে জুড়ে দেওয়াতেই বোঝা যায়, মুমিনদের বেলায় এ আমল আগে থেকেই চালু ছিল। আয়াতটি নিজে এ দায়িত্বের দলিল কি না, তা নিয়ে কুরতুবী দুটি মত এনেছেন। কেউ তা বের করেন আয়াতে বলা কারণ থেকে: কুফর না থাকলে জানাযা পাওনা হয়ে যায়। কেউ তা নেন আয়াতের বাইরে থেকে, হাদীস ও ইজমা থেকে। দায়িত্বটা নিয়ে দ্বিমত নেই, কথা শুধু তার উৎস নিয়ে।"
+          },
+          {
+            "en": "Once these two acts were forbidden for the hypocrites, says Ibn Kathir, they became among the greatest means of drawing near to Allah where the believers are concerned. He cites the hadith of Abu Hurayra (RA) on the two qirats, found in al-Bukhari (1325): whoever attends until the prayer has a qirat of reward, whoever attends until the burial has two, and the two are likened to huge mountains. What the Prophet ﷺ told people to ask for a brother just buried is in the reflection on 14:27.",
+            "bn": "ইবন কাসীর বলেন, মুনাফিকদের জন্য কাজ দুটি নিষিদ্ধ হওয়ার পর মুমিনদের বেলায় এগুলোই হয়ে গেল আল্লাহর নৈকট্য পাওয়ার সবচেয়ে বড় আমলগুলোর মধ্যে। এখানে তিনি আনেন দুই কীরাত নিয়ে আবু হুরাইরা (রাঃ)-এর হাদীস, যা বুখারীতে আছে (১৩২৫): যে জানাযা পর্যন্ত থাকে তার সওয়াব এক কীরাত, যে দাফন পর্যন্ত থাকে তার দুই কীরাত, আর এ দুটির তুলনা দেওয়া হয়েছে বিশাল পাহাড়ের সঙ্গে। সদ্য দাফন করা ভাইয়ের জন্য নবী ﷺ কী চাইতে বলেছেন, তা আছে ১৪:২৭ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Suspicion at a Janazah",
+          "bn": "জানাযায় সন্দেহের জায়গা নেই"
+        },
+        "p": [
+          {
+            "en": "Any of them means people whose hypocrisy was known, not guessed. Ibn Kathir, the Muyassar and as-Sa'di all speak of whoever is known for it. Ibn Kathir says the Prophet ﷺ had told Hudhayfa (RA) who some of them were; the reflection on 9:74 has more of him. No one alive holds such a list, so nobody today may name a person as one of them. With the rest, as 2:8 to 2:10 discusses, people were judged by what they showed, and their secrets were left to Allah.",
+            "bn": "'তাদের কেউ' মানে এমন লোক যাদের মুনাফিকি জানা ছিল, আন্দাজ করা নয়। ইবন কাসীর, মুয়াসসার আর সা'দী সবাই বলেন তার কথা, যার মুনাফিকি জানা গেছে। ইবন কাসীর বলেন, তাদের কয়েকজনের পরিচয় নবী ﷺ হুযাইফা (রাঃ)-কে জানিয়েছিলেন, যাঁর কথা ৯:৭৪ আয়াতের আলোচনায় আরও আছে। আজ জীবিত কারও হাতে এমন কোনো তালিকা নেই, তাই আজ কাউকে তাদের একজন বলে চিহ্নিত করার অধিকারও কারও নেই। বাকিদের বেলায় নিয়ম ছিল, যেমন ২:৮ থেকে ২:১০ আয়াতের আলোচনায় এসেছে, বিচার হবে বাইরে যা দেখা যায় তা দিয়ে, আর গোপন কথা থাকবে আল্লাহর কাছে।"
+          },
+          {
+            "en": "So the verse describes particular people and their end, and it licenses nothing against any living person or community. Nobody may refuse a Muslim the funeral prayer on suspicion, or whisper at a graveside that the dead man was a hypocrite. Al-Qurtubi records the Muslims' agreement that the funeral prayer of Muslims may not be abandoned, whether they had fallen into major sins or were righteous; the few cases he sets apart are not this verse's subject and give no opening to anyone's suspicion. A doubt about someone's faith is a reason to pray for them, not to stay away.",
+            "bn": "আয়াতটি তাই নির্দিষ্ট কিছু মানুষ আর তাদের পরিণতির কথা বলে। জীবিত কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি এ আয়াত দেয় না। সন্দেহের বশে কোনো মুসলিমের জানাযা আটকে দেওয়ার অধিকার কারও নেই। কবরের পাশে দাঁড়িয়ে মৃত মানুষটিকে মুনাফিক বলে ফিসফিস করার অধিকারও নেই। কুরতুবী মুসলিমদের ঐকমত্যের কথা লেখেন: মুসলিমের জানাযা ছেড়ে দেওয়া জায়েয নয়, তিনি কবীরা গুনাহ করে থাকুন বা নেককার হোন। যে অল্প কয়েকটি ক্ষেত্র তিনি আলাদা করে রাখেন, তা এ আয়াতের বিষয় নয়, আর কারও সন্দেহের জন্য কোনো সুযোগও তাতে নেই। কারও ঈমান নিয়ে মনে খটকা জাগলে তাঁর জন্য দোয়া করুন, দূরে সরে থাকবেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Row I Will Need",
+          "bn": "যে কাতার আমারও লাগবে"
+        },
+        "p": [
+          {
+            "en": "Some day a row of people will stand before my body, knowing only my outside, and ask Allah to forgive the rest. This verse shows what it is to be without that. It asks me to give the same prayer generously while others need it: to go when a neighbour dies, to stay for the burial if I can, to stand a few minutes longer, and to think well of every Muslim laid there.",
+            "bn": "একদিন আমার লাশ সামনে রেখেও মানুষ কাতার বেঁধে দাঁড়াবে। তারা চেনে শুধু আমার বাইরেরটা, বাকিটুকুর জন্য আল্লাহর কাছে মাফ চাইবে। এই পাওনাটুকু হারানোর মানে কী, আয়াতটি তা দেখিয়ে দেয়। তাই অন্যের যখন দরকার, তখন এই নামায আমি যেন মন খুলে দিই। প্রতিবেশী মারা গেলে যাই, পারলে দাফন পর্যন্ত থাকি, আরও কয়েক মিনিট দাঁড়াই। আর সেখানে শোয়ানো প্রত্যেক মুসলিমের ব্যাপারে ভালো ধারণা রাখি।"
+          },
+          {
+            "en": "The people described here kept a Muslim's outside to the end; what cut them off was within. The answer is not to hunt for that in others but to close the gap in myself while I still can: an honest prayer when nobody is watching, a debt admitted, a grudge put down. A sentence of our own, not a du'a from the Sunnah: O Allah, let me die the same within as I appear without, and let the prayers of the believers benefit me.",
+            "bn": "এখানে যাদের কথা, শেষ পর্যন্ত তাদের বাইরেরটা ছিল মুসলিমের মতোই। তাদের আলাদা করে দিয়েছে ভেতরেরটা। এর জবাব অন্যের ভেতরে সেই দোষ খুঁজে বেড়ানো নয়। সময় থাকতে নিজের ভেতর-বাইরের ফাঁকটা বোজাতে হবে: কেউ না দেখলেও মন দিয়ে একটা নামায, স্বীকার করে নেওয়া একটা ঋণ, ঝেড়ে ফেলা একটা পুরোনো রাগ। এ আমাদের নিজেদের ভাষার কথা, সুন্নাহর দোয়া নয়: হে আল্লাহ, বাইরে আমি যেমন দেখাই, ভেতরেও তেমন রেখে আমাকে মৃত্যু দিন, আর মুমিনদের দোয়া আমার উপকারে আনুন।"
+          }
+        ]
+      }
+    ]
+  },
   "9:85": {
     "sections": [
       {
