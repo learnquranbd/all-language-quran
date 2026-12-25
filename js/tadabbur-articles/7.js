@@ -19527,6 +19527,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:202": {
+    "sections": [
+      {
+        "h": {
+          "en": "Seven Words After the Seeing",
+          "bn": "দেখার পরে সাত শব্দ"
+        },
+        "p": [
+          {
+            "en": "The previous verse closed on sight: the mindful are touched by something from the Shaytan, they remember, and at once they see (7:201). Seven more Arabic words follow: wa-ikhwanuhum yamuddunahum fi l-ghayyi thumma la yuqsirun. And their brothers: they draw them on in error, and then they do not stop short. Four pronouns pass, their, they, them and they again, and none of them comes with a name. Much of what the commentators say here is about who is meant.",
+            "bn": "আগের আয়াত শেষ হয়েছিল চোখ খুলে যাওয়ার কথায়। যারা আল্লাহকে ভয় করে চলে, শয়তানের দিক থেকে কিছু তাদের ছুঁয়ে গেলে তারা স্মরণ করে, আর সঙ্গে সঙ্গে দেখতে পায় (৭:২০১)। তার পরেই আসে সাতটি আরবি শব্দ: ওয়া ইখওয়ানুহুম ইয়ামুদ্দূনাহুম ফিল গাইয়ি সুম্মা লা ইউকসিরূন। আর তাদের ভাইয়েরা: তারা তাদের ভ্রান্তিতে টেনে নিয়ে চলে, তারপর আর থামে না। আরবিতে চারটি জায়গায় 'তারা' বা 'তাদের' বোঝানো হয়েছে, অথচ নাম একবারও আসেনি। কার কথা হচ্ছে, সেটা ঠিক করতেই তাফসীরকারদের আলোচনার বড় অংশ গেছে।"
+          },
+          {
+            "en": "At-Tabari calls the verse a report from Allah about two parties, faith and disbelief. A line in al-Qurtubi's commentary, right after a quotation from az-Zajjaj, sets the pair side by side: when a touch from the Shaytan reaches the believer he soon wakes to it, while the idolaters are drawn on by the Shaytan and do not stop short. Ma'arif al-Qur'an, which treats this verse with the two before it, counts it as further stress on seeking Allah's protection. No commentary read here attaches a hadith or an occasion of revelation to it.",
+            "bn": "তাবারীর মতে আয়াতটি দুই দল সম্পর্কে আল্লাহর দেওয়া খবর, ঈমানের দল আর কুফরের দল। কুরতুবীর তাফসীরে, যাজ্জাজের একটি উদ্ধৃতির ঠিক পরে, একটি কথায় দুই দল পাশাপাশি আসে: শয়তানের ছোঁয়া লাগলে মুমিন অল্প সময়েই সজাগ হয়ে যায়, আর মুশরিকদের শয়তান টেনে নিয়ে চলে, তারা থামে না। মাআরিফুল কুরআন এ আয়াতকে আলোচনা করে আগের দুই আয়াতের সঙ্গে মিলিয়ে। তার কাছে এটাও আল্লাহর আশ্রয় চাওয়ার উপর বাড়তি তাগিদ। এখানে যে তাফসীরগুলো পড়া হয়েছে, তার কোনোটিতেই এ আয়াতের সঙ্গে কোনো হাদীস বা শানে নুযূল নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Brothers Are These",
+          "bn": "এরা কাদের ভাই"
+        },
+        "p": [
+          {
+            "en": "The answer most of them give is that the brothers are human beings, and that 'their' points to the devils. Qatada, in at-Tabari: the brothers of the devils, whom the devils draw on in error. As-Suddi, also there, specifies the devils' brothers among the idolaters. Al-Qurtubi reports it from Qatada, al-Hasan and ad-Dahhak, explains the brothers as the wicked among misguided people, and calls this the best that has been said. At-Tabari, al-Baghawi, Ibn Kathir, as-Sa'di and the Muyassar explain the verse on the same lines.",
+            "bn": "বেশির ভাগ তাফসীরকারের উত্তর: ভাইয়েরা মানুষ, আর 'তাদের' বলতে শয়তানেরা। তাবারীর বর্ণনায় কাতাদা বলেন, এরা শয়তানদের ভাই, শয়তানেরা এদের ভ্রান্তিতে টেনে নিয়ে চলে। সেখানেই সুদ্দী নির্দিষ্ট করে বলেন, মুশরিকদের মধ্যে যারা শয়তানদের ভাই। কুরতুবী কথাটা আনেন কাতাদা, হাসান ও দাহহাক থেকে। তাঁর ব্যাখ্যায় এরা পথহারা মানুষের মধ্যকার পাপাচারীরা, আর তাঁর মতে এ নিয়ে যত কথা বলা হয়েছে, এটাই তার মধ্যে সবচেয়ে ভালো। তাবারী, বাগাভী, ইবন কাসীর, সা'দী আর মুয়াসসারও একই ধারায় ব্যাখ্যা করেন।"
+          },
+          {
+            "en": "A second answer turns the relation round: the brothers are themselves devils, and 'their' points to the people. Mujahid, in at-Tabari, glosses 'their brothers' as 'from the devils'. 'Abdullah ibn Kathir, an early authority quoted there through Ibn Jurayj, and not the later commentator Ibn Kathir, says that their brothers from the jinn draw on their brothers from mankind. Al-Kalbi, in al-Baghawi, goes furthest: every disbeliever has a brother from among the devils. That sentence is his, reported here only as his.",
+            "bn": "দ্বিতীয় উত্তরে সম্পর্কটা উল্টে যায়: ভাইয়েরাই শয়তান, আর 'তাদের' বলতে মানুষ। তাবারীর বর্ণনায় মুজাহিদ 'তাদের ভাইয়েরা' কথাটার অর্থ করেন 'শয়তানদের মধ্য থেকে'। সেখানে ইবন জুরাইজের সূত্রে আবদুল্লাহ ইবন কাসীরের কথাও আছে। তিনি আগের যুগের মনীষী, পরের যুগের তাফসীরকার ইবন কাসীর নন। তিনি বলেন, জিনদের মধ্যকার ভাইয়েরা মানুষের মধ্যকার ভাইদের টেনে নিয়ে চলে। সবচেয়ে দূরে যান কালবী, বাগাভীর বর্ণনায়: প্রত্যেক কাফিরের শয়তানদের মধ্যে একজন ভাই আছে। কথাটা তাঁর, এখানে শুধু তাঁর কথা হিসেবেই বলা হলো।"
+          },
+          {
+            "en": "The two answers differ over who is being called a brother. They agree on the direction: the devils draw, and people are drawn. Az-Zajjaj, whom al-Qurtubi also quotes, links the line further back by a change of order. He attaches it to those called upon besides Allah, who can help neither you nor themselves, close to the wording of 7:197; then comes 'and their brothers draw them on in error', because the disbelievers are the brothers of the devils.",
+            "bn": "দুই উত্তরের তফাত কাকে ভাই বলা হচ্ছে তা নিয়ে। কিন্তু টানটা কোন দিক থেকে, তাতে দুটোই এক: টানে শয়তানেরা, টান খায় মানুষ। কুরতুবী যাজ্জাজের কথাও আনেন। তিনি বাক্যের অংশ আগে-পরে ধরে আয়াতটিকে আরও পেছনের কথার সঙ্গে জুড়ে দেন। আল্লাহকে ছাড়া যাদের ডাকা হয়, তারা তোমাদের সাহায্য করতে পারে না, নিজেদেরও না; কথাটা ৭:১৯৭ আয়াতের ভাষার কাছাকাছি। তারপরই আসে, আর তাদের ভাইয়েরা তাদের ভ্রান্তিতে টেনে নিয়ে চলে, কারণ কাফিররা শয়তানদের ভাই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kin by Listening",
+          "bn": "কথা শুনে গড়া ভাইয়ের সম্পর্ক"
+        },
+        "p": [
+          {
+            "en": "Why brothers, of all words? Al-Qurtubi answers on the first reading: the wicked are called the devils' brothers because they accept from them. Ibn Kathir calls them the devils' followers, who listen to them and take their orders, and he sets beside this verse 17:27, where the squanderers are the brothers of the devils. Neither explanation says that these people were born to it. The family word is used for a habit of listening. The reflection on 26:161 follows the same word into other ties.",
+            "bn": "এত শব্দ থাকতে 'ভাই' কেন? প্রথম ব্যাখ্যা ধরে কুরতুবী জবাব দেন: পাপাচারীদের শয়তানদের ভাই বলা হয়েছে, কারণ তারা শয়তানদের কথা মেনে নেয়। ইবন কাসীরের কথায় এরা শয়তানদের অনুসারী, তাদের কথা কান পেতে শোনে, তাদের হুকুম মেনে নেয়। পাশে তিনি রাখেন ১৭:২৭ আয়াত, যেখানে অপচয়কারীদের বলা হয়েছে শয়তানদের ভাই। দুজনের কেউই বলেননি যে এ মানুষগুলো জন্ম থেকেই এমন। আত্মীয়তার শব্দটা এখানে এসেছে কান পেতে শোনার অভ্যাস বোঝাতে। একই শব্দ অন্য সম্পর্কে কীভাবে আসে, ২৬:১৬১ আয়াতের আলোচনায় তা আছে।"
+          },
+          {
+            "en": "If accepting is what makes the tie, then refusing is what loosens it. That is our inference, not their sentence, but the passage points the same way: 7:200 has just taught what to do when a prompting comes, seek refuge in Allah, and the people of 7:201 remember and are not carried along. Al-Qurtubi adds a small point of grammar. 'In error' may belong to 'draw them on', or it may belong to 'their brothers'. Taken the second way, error is the very thing the two sides share.",
+            "bn": "মেনে নেওয়া থেকে যদি সম্পর্কটা গড়ে ওঠে, তবে না মানলে তা আলগাও হয়। এটা আমাদের টানা সিদ্ধান্ত, তাঁদের কথা নয়। তবে আগের দুই আয়াতও সেদিকেই নিয়ে যায়। উস্কানি এলে কী করতে হবে, ৭:২০০ তা শিখিয়ে দিয়েছে: আল্লাহর আশ্রয় চাও। আর ৭:২০১ আয়াতের মানুষেরা স্মরণ করে, ভেসে যায় না। কুরতুবী ভাষার একটা সূক্ষ্ম দিকও দেখান। 'ভ্রান্তিতে' কথাটা 'টেনে নিয়ে চলে' অংশের সঙ্গে যেতে পারে, আবার 'তাদের ভাইয়েরা' অংশের সঙ্গেও। দ্বিতীয়ভাবে পড়লে, দুই পক্ষের মিলটাই হলো ভ্রান্তি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Drawn Out, or Supplied",
+          "bn": "টেনে বাড়ানো, নাকি জোগান দেওয়া"
+        },
+        "p": [
+          {
+            "en": "The verb is yamuddunahum, and 'Abdullah ibn Kathir explains its noun, al-madd, as increase. At-Tabari glosses it the same way: the devils increase them. The picture is of something already there being made longer, not of a single shove. Ibn Kathir the commentator describes how it is done: the devils help them to commit sins, make the sins easy for them, and make them look good to them. As-Sa'di describes how it goes on: once they have fallen into sins, the drawing on continues, sin after sin.",
+            "bn": "ক্রিয়াটি ইয়ামুদ্দূনাহুম। এর মূলে আছে 'মাদ্দ', আবদুল্লাহ ইবন কাসীর তার অর্থ করেন বাড়ানো। তাবারীও তাই বলেন: শয়তানেরা তাদের বাড়িয়ে দেয়। এক ধাক্কায় ফেলে দেওয়ার ছবি এ নয়। যা আগে থেকেই আছে, তা টেনে লম্বা করার ছবি। কাজটা কীভাবে হয়, তাফসীরকার ইবন কাসীর তা বলেন: শয়তানেরা তাদের গুনাহ করতে সাহায্য করে, গুনাহকে সহজ করে দেয়, আর চোখে সুন্দর করে তোলে। তারপর তা কীভাবে চলে, বলেন সা'দী: একবার গুনাহে পড়লে টানাটা চলতেই থাকে, একটার পর একটা গুনাহ।"
+          },
+          {
+            "en": "There are two recitations. Nafi' reads yumiddunahum, in al-Qurtubi; al-Baghawi names the people of Medina, and at-Tabari some of the Medinans. The rest read yamuddunahum. Al-Baghawi calls the two dialect forms with one meaning. At-Tabari prefers yamuddunahum, because what the devils add is of the same kind as what is already there, and for that the Arabs say madadtu, not amdadtu. Makki, in al-Qurtubi, prefers it too: madadtu is said of evil, as in 2:15, and amdadtu of good; and most readers are on it.",
+            "bn": "শব্দটির দুটি পাঠ আছে। কুরতুবীর বর্ণনায় নাফি পড়েছেন 'ইউমিদ্দূনাহুম'। বাগাভী বলেন মদীনাবাসীদের কথা, তাবারী বলেন মদীনার কিছু কারীর কথা। বাকিরা পড়েছেন 'ইয়ামুদ্দূনাহুম'। বাগাভীর মতে দুটি একই অর্থের দুই আঞ্চলিক রূপ। তাবারীর পছন্দ 'ইয়ামুদ্দূনাহুম'। কারণ শয়তানেরা যা বাড়ায়, তা আগে থেকে যা আছে তারই জাতের জিনিস, আর এমন ক্ষেত্রে আরবরা বলে 'মাদাদতু', 'আমদাদতু' নয়। কুরতুবীর বর্ণনায় মাক্কীরও একই পছন্দ: মন্দের বেলায় বলা হয় 'মাদাদতু', যেমন ২:১৫ আয়াতে, আর ভালোর বেলায় 'আমদাদতু'। তা ছাড়া বেশির ভাগ কারী এ পাঠেই আছেন।"
+          },
+          {
+            "en": "Al-Qurtubi also records an argument about the Medinan reading. An-Nahhas objected to it, as did Abu Hatim and Abu 'Ubayd, and Muhammad ibn Yazid is reported to have defended it: madadtu lahu means I made a thing attractive to him and invited him to do it, while amdadtuhu means I helped him in it, with an opinion or otherwise. These are preferences between two recitations that are both read; nothing here sets either aside. Heard through that defence, each form names half of what Ibn Kathir described: the help, and the making attractive.",
+            "bn": "মদীনার পাঠ নিয়ে একটা তর্কের কথাও কুরতুবী জানান। নাহহাস এতে আপত্তি করেন, আবু হাতিম আর আবু উবাইদও। আর মুহাম্মাদ ইবন ইয়াযীদ এর পক্ষে যুক্তি দেন বলে বর্ণিত। তাঁর কথায়, 'মাদাদতু লাহু' মানে কাজটা তার চোখে সুন্দর করে তুলে তাকে সেদিকে ডাকলাম, আর 'আমদাদতুহু' মানে পরামর্শ বা অন্য কিছু দিয়ে তাকে সাহায্য করলাম। এগুলো দুই পাঠ নিয়ে আলেমদের পছন্দের কথা। দুটোই তিলাওয়াত করা হয়, এখানে কোনোটিকেই বাদ দেওয়া হচ্ছে না। ওই যুক্তি ধরে শুনলে ইবন কাসীরের ব্যাখ্যার দুই অংশ দুই পাঠে মেলে: সাহায্য করা, আর সুন্দর করে দেখানো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Error, and Leaving Off",
+          "bn": "ভ্রান্তি, আর ছেড়ে দেওয়া"
+        },
+        "p": [
+          {
+            "en": "What they are drawn on in is al-ghayy. Al-Qurtubi explains it as ignorance, and Ibn Kathir as ignorance and foolishness. Mujahid, in at-Tabari, adds a single word to the drawing on, istijhalan, which puts the same idea into the devils' purpose: to make people act as the ignorant do (our rendering). Three verses earlier the Prophet ﷺ was told to turn away from al-jahilin, the ignorant (7:199). On these glosses the error is less a lack of information than a way of behaving that is kept up and fed.",
+            "bn": "যার ভেতরে তাদের টেনে নেওয়া হয়, তার নাম 'আল-গাইয়ি' (الغي)। কুরতুবীর অর্থে তা অজ্ঞতা, ইবন কাসীরের অর্থে অজ্ঞতা আর নির্বুদ্ধিতা। তাবারীর বর্ণনায় মুজাহিদ টেনে নেওয়ার সঙ্গে একটা শব্দ জুড়ে দেন, 'ইসতিজহালান'। তাতে শয়তানদের উদ্দেশ্যটাও ধরা পড়ে: মানুষকে দিয়ে জাহিলের মতো আচরণ করানো (আমাদের অনুবাদ)। তিনটি আয়াত আগেই নবী ﷺ-কে বলা হয়েছিল জাহিলদের এড়িয়ে চলতে (৭:১৯৯)। এসব অর্থ ধরলে এ ভ্রান্তি শুধু না জানার ব্যাপার থাকে না। এ এমন আচরণ, যা চলতে দেওয়া হয় আর যাতে ইন্ধন পড়তে থাকে।"
+          },
+          {
+            "en": "The last verb, yuqsirun, comes from iqsar, and al-Qurtubi defines that as leaving a thing off. He closes with half a line from Imru' al-Qays: a longing rose in you after it had left off (our translation). Al-Baghawi glosses the phrase accordingly: they do not desist. Al-Qurtubi's own first gloss goes a step further and names what stopping would have meant: they do not repent, and they do not turn back.",
+            "bn": "শেষ ক্রিয়া 'ইউকসিরূন' এসেছে 'ইকসার' থেকে। কুরতুবীর কাছে এর অর্থ কোনো কিছু ছেড়ে দেওয়া, তা থেকে বিরত হওয়া। আলোচনার শেষে তিনি আনেন ইমরুল কায়সের কবিতার আধখানা চরণ: থেমে যাওয়ার পর তোমার বুকে আবার জেগে উঠল এক আকুলতা (আমাদের অনুবাদ)। বাগাভীও কথাটার অর্থ করেন সেভাবেই: তারা বিরত হয় না। কুরতুবীর প্রথম ব্যাখ্যা আরেক ধাপ এগিয়ে জানিয়ে দেয়, থামা বলতে এখানে কী বোঝায়: তারা তওবা করে না, ফিরেও আসে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Does Not Stop Short",
+          "bn": "থামে না কে"
+        },
+        "p": [
+          {
+            "en": "Here the commentators divide again, over the last word. The first answer is that neither side stops. Ibn 'Abbas, through 'Ali ibn Abi Talha, says: humans do not stop short of the evil deeds they do, and the devils do not hold back from them. Al-Baghawi concludes that the phrase then describes the idolaters and the devils together. As-Sa'di explains it of both, and so does the Muyassar: the devils spare no effort in drawing people on, and those people spare none in acting on the suggestion.",
+            "bn": "শেষ শব্দটা নিয়ে তাফসীরকারেরা আবার ভাগ হয়ে যান। প্রথম উত্তর: কোনো পক্ষই থামে না। আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) বলেন, মানুষ নিজের করা মন্দ কাজ থেকে থামে না, শয়তানেরাও তাদের থেকে হাত গুটায় না। বাগাভী এ থেকে সিদ্ধান্ত টানেন, কথাটা তাহলে মুশরিক আর শয়তান দুই পক্ষেরই কাজের বর্ণনা। সা'দীর ব্যাখ্যাতেও দুই পক্ষ, মুয়াসসারেও তাই: শয়তানেরা মানুষকে টেনে নিতে চেষ্টার কিছু বাকি রাখে না, আর সেই মানুষেরাও তাদের কুমন্ত্রণা মতো কাজ করতে কিছু বাকি রাখে না।"
+          },
+          {
+            "en": "A second answer makes it the devils. Ibn 'Abbas, through al-'Awfi, says they are the jinn, who prompt their allies among mankind and do not tire. Ibn Kathir reports the same from as-Suddi and others, and explains that this is the devils' nature and habit, in which they neither slacken nor stop; he points to 19:83, which has its own reflection. Qatada, in at-Tabari, hears a lack of mercy: they do not hold back from them and do not have mercy on them.",
+            "bn": "দ্বিতীয় উত্তরে থামে না শয়তানেরা। আওফীর সূত্রে ইবন আব্বাস (রাঃ) বলেন, এরা জিন, মানুষের মধ্যকার বন্ধুদের মনে কথা ঢোকায়, আর ক্লান্ত হয় না। ইবন কাসীর সুদ্দী ও অন্যদের কাছ থেকেও একই কথা আনেন। তিনি বুঝিয়ে বলেন, এটা শয়তানদের স্বভাব আর অভ্যাস, এতে তারা ঢিলও দেয় না, থামেও না। সঙ্গে তিনি দেখান ১৯:৮৩ আয়াত, যার আলোচনা আলাদা আছে। তাবারীর বর্ণনায় কাতাদা এখানে শোনেন দয়ার অভাব: তারা এদের ছাড় দেয় না, এদের উপর দয়াও করে না।"
+          },
+          {
+            "en": "The third answer makes it the people. 'Abdullah ibn Kathir says that the idolaters do not stop short as the mindful do, and that faith does not restrain them. Ad-Dahhak and Muqatil, in al-Baghawi, say they do not stop short of misguidance and do not see it, unlike the believers, who remember and at once see. At-Tabari describes both sides as never stopping, then argues for the people: the verse before described believers drawing back from disobedience, so it is fitting that this verse describe others persisting in it.",
+            "bn": "তৃতীয় উত্তরে থামে না মানুষ। আবদুল্লাহ ইবন কাসীর বলেন, মুত্তাকীরা যেভাবে থেমে যায়, মুশরিকরা সেভাবে থামে না, ঈমান তাদের আটকায় না। বাগাভীর বর্ণনায় দাহহাক ও মুকাতিল বলেন, তারা ভ্রান্তি থেকে থামে না, ভ্রান্তিটা দেখতেও পায় না। মুমিনদের কথা এর উল্টো, তারা স্মরণ করে আর তখনই দেখতে পায়। তাবারী দুই পক্ষেরই না থামার কথা বলেন, তারপর যুক্তি দিয়ে মানুষের অর্থটাকেই এগিয়ে রাখেন: আগের আয়াতে ছিল নাফরমানি থেকে মুমিনদের ফিরে আসার কথা, তাই এখানে অন্যদের তাতে লেগে থাকার কথা আসাই বেশি মানায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Touch, Two Endings",
+          "bn": "এক ছোঁয়া, দুই পরিণতি"
+        },
+        "p": [
+          {
+            "en": "At-Tabari paints the two portraits side by side. When the Shaytan makes the people of taqwa slip, they remember Allah's greatness and His punishment; awe of Him holds them back and returns them to repentance for the slip. When the others commit a sin, the Shaytan adds error to their error, and neither taqwa nor fear of returning to Allah keeps them from going deeper. He does not say the first group never slip; his own word for what they did is zalla, a slip. What separates the two is what comes after it.",
+            "bn": "তাবারী দুটি ছবি পাশাপাশি আঁকেন। শয়তান যখন মুত্তাকীদের পা পিছলে দেয়, তারা আল্লাহর মহত্ত্ব আর তাঁর শাস্তি মনে করে। তাঁর ভয় তাদের আটকে দেয়, আর সেই পদস্খলন থেকে তওবার দিকে ফিরিয়ে আনে। আর অন্যরা যখন কোনো গুনাহ করে, শয়তান তাদের ভ্রান্তির উপর আরও ভ্রান্তি চাপায়। তাকওয়া বা আল্লাহর কাছে ফিরে যাওয়ার ভয়, কোনোটাই তাদের আরও গভীরে যাওয়া থেকে আটকায় না। প্রথম দলের পা কখনো পিছলায় না, এমন কথা তিনি বলেননি। তাদের বেলায় তাঁর শব্দটাই 'যাল্লাহ', পদস্খলন। দুই দলের তফাত তার পরের মুহূর্তে।"
+          },
+          {
+            "en": "As-Sa'di gives a reason for the devils' persistence, and it is a sobering one: they grew eager for these people when they saw them easy to lead. On his account, going along is not neutral; it is what encourages the next attempt. Of the mindful servant in the verse before he says the reverse, that his repentance sends his devil back defeated, and the reflection on 7:201 tells that part.",
+            "bn": "শয়তানেরা কেন লেগেই থাকে, সা'দী তার একটা কারণ বলেন, আর কারণটা ভাবিয়ে তোলে: তারা যখন দেখল এ মানুষগুলোকে সহজেই টেনে নেওয়া যায়, তখন তাদের লোভ জেগে উঠল। তাঁর কথা ধরলে, সায় দিয়ে যাওয়াটা নির্দোষ কিছু নয়, পরের চেষ্টার সাহসটা আসে সেখান থেকেই। আগের আয়াতে মুত্তাকী বান্দার বেলায় তিনি বলেন উল্টো কথা: তার তওবা শয়তানকে হারিয়ে ফিরিয়ে দেয়। সে অংশ ৭:২০১ আয়াতের আলোচনায় আছে।"
+          },
+          {
+            "en": "The two verses also answer each other in their closing words. One side ends in mubsirun, they see; the other in la yuqsirun, they do not stop short. The same line in al-Qurtubi's commentary adds the matter of time: the believer wakes soon. That suggests what to watch in oneself: not whether a prompting ever came, but how soon it was recognised. A companion who keeps a person from recognising it is the subject of 43:36 and 43:37.",
+            "bn": "দুই আয়াতের শেষ শব্দও যেন একে অন্যের জবাব। এক পক্ষের শেষ 'মুবসিরূন', তারা দেখতে পায়। অন্য পক্ষের শেষ 'লা ইউকসিরূন', তারা থামে না। কুরতুবীর তাফসীরের সেই কথাটিতে সময়ের দিকটাও আছে: মুমিন অল্প সময়েই সজাগ হয়। তা থেকে নিজের ভেতর কী লক্ষ করতে হবে, তার একটা ইশারা মেলে। উস্কানি কখনো এসেছিল কি না, প্রশ্ন সেটা নয়। প্রশ্ন হলো, কত তাড়াতাড়ি তা চেনা গেল। যে সঙ্গী মানুষকে তা চিনতেই দেয় না, তার কথা আছে ৪৩:৩৬ ও ৪৩:৩৭ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Test Turned on Myself",
+          "bn": "এবার নিজেকে যাচাই"
+        },
+        "p": [
+          {
+            "en": "One thing must be said plainly. The verse describes error that is fed and never left, and at-Tabari and as-Suddi speak here of the idolaters, set against the people of faith. It licenses nothing against any living person or community. No one may call a neighbour, an opponent or another Muslim a brother of the devils on the strength of it. 'They do not repent', al-Qurtubi's gloss, is said of the people the verse describes, and no onlooker can know it of someone who is still alive, because repentance may still come.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। আয়াতটি এমন ভ্রান্তির বর্ণনা দেয়, যাতে ইন্ধন জোগানো হয় আর যা কখনো ছাড়া হয় না। তাবারী ও সুদ্দী এখানে বলছেন মুশরিকদের কথা, ঈমানদারদের বিপরীতে। জীবিত কোনো মানুষ বা জনগোষ্ঠীর বিরুদ্ধে কোনো কিছুর অনুমতি এ আয়াত দেয় না। এর জোরে কেউ প্রতিবেশী, প্রতিপক্ষ বা অন্য কোনো মুসলিমকে শয়তানের ভাই বলতে পারে না। 'তারা তওবা করে না', কুরতুবীর এই ব্যাখ্যা আয়াতে যাদের বর্ণনা, তাদের নিয়েই। যে এখনো বেঁচে আছে, তার বেলায় বাইরের কেউ তা জানতে পারে না, কারণ তার তওবা এখনো আসতে পারে।"
+          },
+          {
+            "en": "What the verse leaves to a reader is the question that 7:201 opened. When I saw that a thing was wrong, did I stop, or go a step further? The extra step is usually small: a second sharp word to defend the first, a half-truth to protect an earlier one, one more hour of what I had already decided to leave. As-Sa'di's phrase, sin after sin, fits such small additions as well as great ones.",
+            "bn": "পাঠকের জন্য আয়াতটি রেখে যায় সেই প্রশ্ন, যা ৭:২০১ তুলেছিল। যখন দেখলাম কাজটা ভুল, তখন কি থেমেছি, নাকি আরও এক পা এগিয়েছি? বাড়তি পা-টা সাধারণত ছোটই হয়। প্রথম কড়া কথার পক্ষে আরেকটা কড়া কথা, আগের আধা-সত্যকে বাঁচাতে নতুন আরেকটা, যা ছাড়ব বলে ঠিক করেছিলাম তাতেই আরও এক ঘণ্টা। সা'দীর কথাটা, একটার পর একটা গুনাহ, এমন ছোট ছোট বাড়তির বেলাতেও খাটে, বড়গুলোর বেলাতেও।"
+          },
+          {
+            "en": "Stopping can be just as small: a sentence left unfinished, a message deleted unsent, an apology made while the matter is still one step long. The passage has already given the words for that moment, in 7:200: seek refuge in Allah, who hears and knows. One report from Ibn 'Abbas says the devils do not tire, so the stopping has to come from our side, with Allah's help. Iqsar, leaving a thing off, is the one act this verse finds missing, and it is open to anyone reading it today.",
+            "bn": "থামাটাও তেমনি ছোট হতে পারে। মুখের কথা মাঝপথে গিলে ফেলা, পাঠানোর আগেই বার্তাটা মুছে দেওয়া, ব্যাপারটা এক পা এগোতেই মাফ চেয়ে নেওয়া। সেই মুহূর্তে কী করতে হবে, ৭:২০০ আগেই শিখিয়ে দিয়েছে: আল্লাহর আশ্রয় চাও, তিনি শোনেন, তিনি জানেন। ইবন আব্বাস (রাঃ)-এর একটি বর্ণনা বলছে, শয়তানেরা ক্লান্ত হয় না। তাই থামতে হবে আমাদের দিক থেকেই, আল্লাহর সাহায্য নিয়ে। 'ইকসার', মানে ছেড়ে দেওয়া: এ আয়াতের মানুষদের মধ্যে এই একটা কাজই নেই। আজ যে আয়াতটি পড়ছে, তার জন্য সে পথ খোলা।"
+          }
+        ]
+      }
+    ]
+  },
   "7:203": {
     "sections": [
       {

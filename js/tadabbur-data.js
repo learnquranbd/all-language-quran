@@ -61833,6 +61833,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Take from people what comes to them easily, keep saying what is good, and when someone answers with rudeness, leave the quarrel without repaying it.",
     "lessonBn": "মানুষের কাছ থেকে সহজে যা আসে তা নিন, ভালো কথা বলা ছাড়বেন না, আর কেউ অভদ্রতা করলে বদলা না নিয়ে ঝগড়া থেকে সরে আসুন।"
+  },
+  "7:202": {
+    "reflectionEn": "A wrong turn rarely feels like a road when the first step is taken. A sharp word slips out, then another to defend it, then a story told to someone else so that the first word looks fair. The verse before this one spoke of people who are touched by a prompting from the Shaytan, who remember, and who at once see. This verse shows the other ending: error that is fed and drawn out, with nobody stopping. The difference is not that one side is never touched. It is that one side stops. This is no name to pin on anyone else. It is a line to hold against my own week. When I knew it was wrong, did I put it down, or go one step further?",
+    "reflectionBn": "ভুলের প্রথম পা ফেলার সময় কেউ ভাবে না, এটা একটা পথ। মুখ ফসকে একটা কড়া কথা বেরোল, তারপর সেটার পক্ষে আরেকটা, তারপর প্রথম কথাটাকে ঠিক দেখাতে অন্য কারও কাছে একটু সাজিয়ে বলা। আগের আয়াতে ছিল এমন মানুষের কথা, শয়তানের উস্কানি ছুঁয়ে গেলে যারা স্মরণ করে, আর সঙ্গে সঙ্গে দেখতে পায়। এ আয়াত দেখায় অন্য পরিণতি: ভ্রান্তিতে ইন্ধন পড়ছে, তা টেনে লম্বা করা হচ্ছে, আর কেউ থামছে না। এক দলকে কিছুই ছোঁয় না, পার্থক্যটা এমন নয়। পার্থক্য হলো, এক দল থেমে যায়। এ কোনো নাম নয় যে অন্যের গায়ে সেঁটে দেব। এ দিয়ে মাপতে হবে নিজের সপ্তাহটা। ভুল জেনেও আমি কি সেখানেই ছেড়ে দিয়েছি, নাকি আরও এক পা এগিয়েছি?",
+    "pointsEn": [
+      "What did I know was wrong this week, and did I stop there or go one step further?",
+      "Which small fault of mine has been growing by additions, each one covering for the last?",
+      "Whose voice, or which screen, makes a wrong thing look easy and attractive to me, and why do I still listen?",
+      "When I notice that I am being drawn along, how long does it take me to seek refuge in Allah?",
+      "Who would tell me to stop, and have I made it easy for them to say so?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে কোন কাজটা ভুল জেনেও করেছি? সেখানেই কি থেমেছি, নাকি আরও এক পা এগিয়েছি?",
+      "আমার কোন ছোট দোষটা একটু একটু করে বেড়ে চলেছে, যেখানে প্রতিটা নতুন ভুল আগেরটাকে ঢাকে?",
+      "কার কথা, বা কোন পর্দা, ভুল জিনিসকে আমার চোখে সহজ আর সুন্দর করে তোলে? তবু আমি কেন কান দিই?",
+      "টের পেলাম যে আমাকে টেনে নেওয়া হচ্ছে, তারপর আল্লাহর আশ্রয় চাইতে আমার কতক্ষণ লাগে?",
+      "কে আমাকে থামতে বলবে? কথাটা বলা কি আমি তার জন্য সহজ করে রেখেছি?"
+    ],
+    "lessonEn": "When you see that a thing is wrong, stop there and seek refuge in Allah; error grows by the next step, and the mindful are those who do not take it.",
+    "lessonBn": "কোনো কিছু ভুল বুঝতে পারলে সেখানেই থামুন, আল্লাহর আশ্রয় চান। ভ্রান্তি বাড়ে পরের পা ফেলায়, আর মুত্তাকীরা সেই পা-টা ফেলে না।"
   }
 };
 
