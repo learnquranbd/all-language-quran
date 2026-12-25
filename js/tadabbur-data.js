@@ -63753,6 +63753,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Answer for your own sins while there is still time, give your soul the worship it was made for, and never read another person's disaster as a verdict on them.",
     "lessonBn": "সময় থাকতে নিজের গুনাহের হিসাব নিন, আত্মাকে দিন সেই ইবাদত যার জন্য তার সৃষ্টি, আর কারও বিপদকে কখনো তার বিরুদ্ধে রায় বলে পড়বেন না।"
+  },
+  "27:22": {
+    "reflectionEn": "The king had asked where the hoopoe was, and had named a heavy penalty for its absence. The bird did not stay away. It came back soon and said: I know something you do not, and I bring you certain news. It was speaking to a prophet whose knowledge was vast, and nothing in that sentence made him small. It only showed that Allah shares out knowledge as He wills, and that a little bird may carry a piece of it to a great king. The king heard it out. I think of how fast I stop listening when the speaker is younger or poorer than I am, and how easily I say I am certain of things I only overheard.",
+    "reflectionBn": "রাজা জানতে চেয়েছিলেন হুদহুদ কোথায়, আর অনুপস্থিতির জন্য কঠিন শাস্তির কথাও বলে রেখেছিলেন। পাখিটি দূরে সরে থাকেনি। অল্প সময়ের মধ্যেই ফিরে এসে বলল: আপনি যা জানেন না, আমি তা জেনে এসেছি, আর আপনার জন্য এনেছি নিশ্চিত খবর। কথাটা সে বলছিল এমন এক নবীকে, যাঁর জ্ঞান ছিল বিপুল। এ কথায় তিনি একটুও ছোট হননি। শুধু বোঝা গেল, আল্লাহ জ্ঞান ভাগ করে দেন নিজের ইচ্ছামতো, আর তার একটা টুকরো ছোট্ট এক পাখিও বড় এক রাজার কাছে বয়ে আনতে পারে। রাজা তার কথা শেষ পর্যন্ত শুনলেন। আমি ভাবি, বক্তা বয়সে ছোট বা গরিব হলে আমি কত তাড়াতাড়ি কান সরিয়ে নিই। আর উড়ো কথা শুনেও কত সহজে বলে ফেলি, আমি নিশ্চিত।",
+    "pointsEn": [
+      "Who around me may know something I do not, and when did I last let them finish saying it?",
+      "What did I pass on this week as certain when I had only heard it in passing?",
+      "When I have a good excuse, do I still hurry back to my duty, or do I let the excuse stretch?",
+      "When I know something a parent, teacher or boss does not, can I say it truthfully and still with respect?",
+      "What rises in me when someone says, you did not know this: thanks, or hurt pride?"
+    ],
+    "pointsBn": [
+      "আমার আশপাশে কে এমন কিছু জানে যা আমি জানি না? শেষ কবে তাকে কথাটা শেষ করতে দিয়েছি?",
+      "এ সপ্তাহে কোন উড়ো কথা আমি নিশ্চিত খবর বলে অন্যের কানে তুলেছি?",
+      "ভালো ওজর থাকলেও কি আমি তাড়াতাড়ি কাজে ফিরি, নাকি ওজরটাকে টেনে লম্বা করি?",
+      "মা-বাবা, শিক্ষক বা বড় কর্তা যা জানেন না, তা জানা থাকলে আমি কি সত্যটা আদব রেখে বলতে পারি?",
+      "কেউ যখন বলে, এটা তো আপনি জানতেন না, তখন আমার মনে কী জাগে: কৃতজ্ঞতা, নাকি আহত অহংকার?"
+    ],
+    "lessonEn": "Bring only news you are sure of, say it truthfully and with respect, and when someone smaller than you knows what you do not, hear them out.",
+    "lessonBn": "যে খবরে আপনি নিশ্চিত, শুধু সেটাই আনুন, সত্য করে আর আদব রেখে বলুন। আর আপনার চেয়ে ছোট কেউ যদি এমন কিছু জানে যা আপনি জানেন না, তার কথা শেষ পর্যন্ত শুনুন।"
   }
 };
 

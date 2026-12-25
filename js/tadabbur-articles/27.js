@@ -1779,6 +1779,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "27:22": {
+    "sections": [
+      {
+        "h": {
+          "en": "Not Long in Coming",
+          "bn": "ফিরতে বেশি দেরি হয়নি"
+        },
+        "p": [
+          {
+            "en": "In 27:20 Sulayman (AS) asks why he does not see the hoopoe, and in 27:21 he warns of a punishment unless it brings a clear proof. This verse, fourteen words in Arabic, opens with how short the wait was: fa-makatha ghayra ba'id, and he stayed, not long. The readers differ by one vowel, makatha with 'Asim, and in al-Baghawi with Ya'qub too, makutha with the rest; at-Tabari holds both correct, though he likes makutha better, and al-Qurtubi gives both the same meaning, he stayed.",
+            "bn": "২৭:২০ আয়াতে সুলাইমান (আঃ) জানতে চান, হুদহুদকে দেখছি না কেন। ২৭:২১ আয়াতে তিনি সতর্ক করেন, স্পষ্ট প্রমাণ না আনলে শাস্তি হবে। আরবিতে এ আয়াতে শব্দ ১৪টি, আর শুরুতেই জানা যায় অপেক্ষাটা কত ছোট ছিল। ফামাকাসা গাইরা বাঈদ: এরপর সে থাকল, বেশিক্ষণ নয়। একটি হরকত নিয়ে কারীদের দুই পাঠ। আসিম পড়েন মাকাসা, বাগাভীর বর্ণনায় কারী ইয়াকুবও তা-ই, আর বাকিরা পড়েন মাকুসা। তাবারীর মতে দুটিই সঠিক, যদিও তাঁর বেশি পছন্দ মাকুসা। আর কুরতুবী বলেন, দুই পাঠেই অর্থ এক: সে থাকল।"
+          },
+          {
+            "en": "Who was it that stayed? The verb does not name him. Ibn Kathir says the hoopoe: it was absent for a short time, and then it came. Al-Muyassar reads it the same way, and al-Qurtubi says this is the view of most. At-Tabari takes it of Sulayman (AS): he stayed, not long, from the time he asked about the hoopoe until the hoopoe came. Al-Qurtubi allows this too, that Sulayman remained only a little while after the inspection and the warning.",
+            "bn": "কে থাকল? ক্রিয়াটি কারও নাম বলে না। ইবন কাসীর বলেন, হুদহুদ: সে অল্প সময় অনুপস্থিত ছিল, তারপর এসে গেল। মুয়াসসারও এভাবেই পড়ে, আর কুরতুবী জানান, বেশির ভাগের মত এটাই। তাবারী কথাটি নেন সুলাইমান (আঃ) সম্পর্কে: হুদহুদের খোঁজ করার পর থেকে সে আসা পর্যন্ত তিনি বেশিক্ষণ থাকেননি। কুরতুবীর কাছে এ অর্থও সম্ভব, অর্থাৎ পাখিদের খোঁজ নেওয়া আর সতর্ক করার পর সুলাইমান অল্প সময়ই কাটিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Good Excuse, Not Stretched",
+          "bn": "ওজর ছিল, তবু গড়িমসি নয়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di pauses on the shortness of the time. It shows, he says, how much Sulayman's troops stood in awe of him and how closely they kept to his command. Even this hoopoe, which a clear excuse had kept behind, could not stay away for long. The excuse was real, and the bird still did not stretch it. We often do the reverse. A good reason for being late becomes a reason to be later still, and a duty we were excused from for an hour is left lying for a week.",
+            "bn": "সময়টা যে অল্প ছিল, সা'দী ঠিক সেখানেই থামেন। তাঁর মতে এতে বোঝা যায়, সুলাইমানের বাহিনী তাঁকে কতটা সমীহ করত, আর তাঁর আদেশ কত যত্নে মানত। এই হুদহুদের দেরির পেছনে স্পষ্ট ওজর ছিল, তবু সে বেশিক্ষণ দূরে থাকতে পারেনি। ওজরটা খাঁটি, কিন্তু পাখি সেটাকে টেনে লম্বা করেনি। আমরা প্রায়ই উল্টোটা করি। দেরির ভালো কারণ পেলে আরও দেরি করি। যে কাজ থেকে এক ঘণ্টার ছাড় ছিল, তা পড়ে থাকে পুরো সপ্তাহ।"
+          },
+          {
+            "en": "What was said when they met? In al-Muyassar, Sulayman (AS) reproaches the bird for its absence, and then it speaks. At-Tabari too places its words after Sulayman's question about its staying behind, and he relays the question from Wahb ibn Munabbih: what kept you from your turn? That is a report from the early generations, not from the Prophet ﷺ. In this telling, the bold sentence that comes next is an answer. The bird was asked to account for itself, and it did.",
+            "bn": "দেখা হওয়ার পর কী কথা হলো? মুয়াসসারে আছে, সুলাইমান (আঃ) অনুপস্থিতির জন্য পাখির কাছে অনুযোগ করলেন, তারপর সে মুখ খুলল। তাবারীও পাখির কথাটি রাখেন সুলাইমানের প্রশ্নের পরে, যেখানে তিনি তার পিছিয়ে থাকার কারণ জানতে চান। ওয়াহব ইবন মুনাব্বিহ থেকে তিনি প্রশ্নটাও বর্ণনা করেন: তোমার পালার সময় কীসে তোমাকে আটকে রাখল? এটি প্রাচীন যুগের একজনের বর্ণনা, নবী ﷺ-এর কথা নয়। এভাবে দেখলে পরের সাহসী বাক্যটি আসলে জবাব। পাখির কাছে কৈফিয়ত চাওয়া হয়েছিল, সে কৈফিয়ত দিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Known From Every Side",
+          "bn": "চারদিক থেকে জানা"
+        },
+        "p": [
+          {
+            "en": "The answer begins ahattu bima lam tuhit bihi: I have encompassed what you have not encompassed. Al-Baghawi defines the noun behind the verb: ihata is knowing a thing from all its sides. Then he puts the sentence plainly: I have learned what you did not learn, and reached what neither you nor your troops reached. Ibn Kathir too says that neither he nor his troops had come upon it. Ibn Zayd's gloss, in at-Tabari, is the shortest of all: what you did not know.",
+            "bn": "জবাবের শুরু: আহাততু বিমা লাম তুহিত বিহী, আপনি যা পুরোপুরি জানেননি, আমি তা পুরোপুরি জেনেছি। ক্রিয়াটির মূলে যে শব্দ, সেই ইহাতার সংজ্ঞা দেন বাগাভী: কোনো কিছুকে সব দিক থেকে জানা। তারপর বাক্যটি সহজ করে বলেন: আপনি যা জানেননি আমি তা জেনেছি, আপনি বা আপনার বাহিনী যেখানে পৌঁছাননি আমি সেখানে পৌঁছেছি। ইবন কাসীরও বলেন, এর খোঁজ তিনি বা তাঁর সৈন্যরা কেউ পাননি। তাবারীতে ইবন যায়েদের ব্যাখ্যা সবচেয়ে ছোট: যা আপনি জানতেন না।"
+          },
+          {
+            "en": "So the claim is about fullness. The bird does not say that it has heard something about Saba', or passed close by. It says that it holds the matter whole, and al-Muyassar keeps that sense: I have learned, by way of encompassing it, something you have not learned. The same verb stands in 18:68, where al-Khidr asks Musa (AS) how he could be patient over what he has not encompassed. The reflection there speaks of two servants, each given a knowledge the other was not. Here the two are a bird and a prophet-king.",
+            "bn": "দাবিটা তাই পূর্ণ জানার। পাখি বলেনি যে সাবা সম্পর্কে কিছু শুনেছে, বা পাশ দিয়ে উড়ে এসেছে। সে বলছে, বিষয়টা তার পুরো জানা। মুয়াসসারও অর্থটা ধরে রাখে: এমন বিষয় আমি সবটুকু ঘিরে জেনেছি, যা আপনি জানেননি। একই ক্রিয়া আছে ১৮:৬৮ আয়াতে। সেখানে খিযির মূসা (আঃ)-কে বলেন, যা আপনার জ্ঞানের আয়ত্তে নেই, তাতে আপনি ধৈর্য ধরবেন কীভাবে? সে আয়াতের আলোচনায় আছে দুই বান্দার কথা, যাঁদের একজনকে দেওয়া জ্ঞান অন্যজন পাননি। এখানে সেই দুজন হলেন এক পাখি আর এক নবী-রাজা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Beside a King's Wide Knowledge",
+          "bn": "রাজার বিস্তৃত জ্ঞানের পাশে"
+        },
+        "p": [
+          {
+            "en": "Read carelessly, the sentence might sound like a slight. As-Sa'di does not let it. He has the bird say: I have knowledge of something you have not encompassed, for all your wide knowledge and your rank in it. The king's learning is honoured in the same breath as the one matter that lay outside it. This is the prophet who says in 27:16 that he has been taught the speech of birds, and it is through that gift that he can hear this answer at all. A piece of news had not yet reached him, and his rank stands where it stood.",
+            "bn": "হালকাভাবে পড়লে বাক্যটা অসম্মানের মতো শোনাতে পারে। সা'দী সে সুযোগ রাখেন না। তাঁর ব্যাখ্যায় পাখি বলছে: আপনার জ্ঞান বিস্তৃত, সে জ্ঞানে আপনার মর্যাদাও উঁচু, তবু আমার কাছে এমন কিছুর খবর আছে যা আপনার জানার মধ্যে আসেনি। যে একটি বিষয় বাইরে ছিল, তার কথা বলতে গিয়েই রাজার জ্ঞানকে সম্মান জানানো হলো। ইনিই সেই নবী, যিনি ২৭:১৬ আয়াতে বলেন, তাঁকে পাখির ভাষা শেখানো হয়েছে। সেই দানের জোরেই তো তিনি এ জবাব বুঝতে পারছেন। একটি খবর তখনো তাঁর কাছে পৌঁছায়নি, এটুকুই। তাঁর মর্যাদা যেখানে ছিল সেখানেই আছে।"
+          },
+          {
+            "en": "Al-Qurtubi draws a point of belief from these words: they answer whoever says that the prophets know the unseen. Ma'arif al-Qur'an relays this from him and calls it quite evident from the verse. The surah says it outright further on: none in the heavens and the earth knows the unseen except Allah (27:65). A prophet knows what Allah gives him to know, and Sulayman (AS) was given much, as 27:15 says of him and his father. This news Allah sent him by one of his own birds. Why the land had been hidden from him is taken up at 27:23.",
+            "bn": "এ কথা থেকে কুরতুবী আকীদার একটি বিষয় বের করেন: যারা বলে নবীরা গায়েব জানেন, এখানে তাদের জবাব আছে। মাআরিফুল কুরআন তাঁর এ কথা উদ্ধৃত করে বলে, আয়াত থেকেই তা একদম পরিষ্কার। সূরাটি পরে সোজাসুজি বলে দেয়: আসমান ও যমীনে আল্লাহ ছাড়া কেউ গায়েব জানে না (২৭:৬৫)। আল্লাহ যতটুকু জানান, নবী ততটুকুই জানেন। আর সুলাইমান (আঃ)-কে অনেক দেওয়া হয়েছিল, ২৭:১৫ আয়াত তাঁর ও তাঁর বাবার ব্যাপারে সে কথাই বলে। এই খবরটি আল্লাহ পাঠালেন তাঁরই এক পাখিকে দিয়ে। দেশটি তাঁর কাছে কেন গোপন ছিল, সে আলোচনা আছে ২৭:২৩ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "May a Learner Say This?",
+          "bn": "শিক্ষার্থী কি এমন বলতে পারে?"
+        },
+        "p": [
+          {
+            "en": "Can someone small say to someone great, I know what you do not? Al-Qurtubi answers from this verse. It is evidence, he says, that the young may say to the old, and the learner to the scholar, I have something that you do not have, once he has verified it and is certain of it. The permission carries its own condition. A guess does not earn that sentence, and neither does a strong feeling or a thing heard in passing. The hoopoe could say it because it had been there and seen.",
+            "bn": "ছোট কেউ কি বড় কাউকে বলতে পারে, আপনি যা জানেন না আমি তা জানি? কুরতুবী এ আয়াত থেকেই উত্তর দেন। তাঁর মতে এটি দলিল যে ছোট বড়কে, আর শিক্ষার্থী আলিমকে বলতে পারে: আমার কাছে এমন কিছু আছে যা আপনার কাছে নেই। তবে আগে বিষয়টা যাচাই করে তাকে নিশ্চিত হতে হবে। অনুমতির ভেতরেই শর্তটা আছে। আন্দাজের জোরে এ কথা বলা চলে না, মনের প্রবল ধারণা বা কানে আসা কথার জোরেও না। হুদহুদ বলতে পেরেছিল, কারণ সে নিজে সেখানে গিয়ে দেখে এসেছে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an sets a second view beside this. It relays from Ruh al-Ma'ani that such words, said before elders and scholars, go against good manners and should be avoided. On this view the hoopoe's case proves nothing more general, because it spoke to save itself from the punishment and to establish its excuse, and in such a situation it is not improper to step outside the usual manners. The two sides differ over how far the bird's example reaches.",
+            "bn": "মাআরিফুল কুরআন এর পাশে আরেকটি মত রাখে। রূহুল মাআনী থেকে সেখানে উদ্ধৃত আছে, বড়দের ও আলিমদের সামনে এমন কথা আদবের খেলাফ, তাই এড়িয়ে চলা উচিত। এ মতে হুদহুদের ঘটনা থেকে সাধারণ নিয়ম বের হয় না। সে বলেছিল শাস্তি থেকে বাঁচতে আর নিজের ওজর প্রমাণ করতে, আর এমন অবস্থায় প্রচলিত আদবের একটু বাইরে গেলে দোষ হয় না। দুই পক্ষের মতভেদ এখানে: পাখির উদাহরণ কত দূর খাটে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What One Companion Knew",
+          "bn": "এক সাহাবী যা জানতেন"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi supports his view with the Companions. He mentions several rulings, among them asking leave and tayammum, dry purification, that some of them knew and others did not. He is not counting faults. The point is that a person can be truly great, and truly learned, and still not know some particular thing, so that another, once sure of it, may be the one to bring it. There are many more cases like these, al-Qurtubi says, and he leaves it there.",
+            "bn": "কুরতুবী তাঁর মতের পক্ষে সাহাবীদের উদাহরণ আনেন। তিনি কয়েকটি বিধানের কথা বলেন, যেমন অনুমতি চাওয়া আর তায়াম্মুম, যা তাঁদের কারও জানা ছিল, কারও জানা ছিল না। তিনি এখানে দোষ গুনছেন না। কথাটা হলো, একজন মানুষ সত্যিই বড় ও সত্যিই জ্ঞানী হয়েও কোনো একটি বিষয় না জানতে পারেন। তখন অন্য কেউ, বিষয়টিতে নিশ্চিত হলে, তাঁকে তা জানাতে পারে। কুরতুবী বলেন, এমন উদাহরণ আরও অনেক, আর সেখানেই থামেন।"
+          },
+          {
+            "en": "None of this lowers anyone. In one example al-Qurtubi speaks of the person's greatness and learning in the same breath, just as as-Sa'di mentions Sulayman's wide knowledge as he explains the bird's words. Among the Companions knowledge was spread out, and a man could be among the most learned of them and still be told something by a friend. The rest of us, then, need not think that we have nothing to bring.",
+            "bn": "এতে কেউ ছোট হন না। একটি উদাহরণে কুরতুবী একই সঙ্গে সেই মানুষটির মর্যাদা ও ইলমের কথাও বলেন, যেমন পাখির কথা বোঝাতে গিয়ে সা'দী বলেন সুলাইমানের বিস্তৃত জ্ঞানের কথা। সাহাবীদের মধ্যে জ্ঞান ছড়িয়ে ছিল। কেউ তাঁদের সেরা আলিমদের একজন হয়েও বন্ধুর মুখে নতুন কিছু শুনতে পারতেন। তাই আমরা বাকিরাও যেন না ভাবি, আমাদের দেওয়ার মতো কিছুই নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The One Sent to Ask",
+          "bn": "জিজ্ঞেস করতে পাঠানো হলো যাঁকে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi's last example is a pilgrim in ihram washing his head. The report is in al-Bukhari (1840), and this is its outline. Two Companions differed over whether such a pilgrim may wash his head. One of them, Ibn 'Abbas (RA), held that he may, and he sent 'Abdullah ibn Hunayn to ask Abu Ayyub al-Ansari (RA) how the Prophet ﷺ used to do it. Abu Ayyub was bathing behind a cloth. He lowered it until his head could be seen, had water poured over it, and moved his hands over his head, forward and back. That, he said, was how he had seen the Prophet ﷺ do it.",
+            "bn": "কুরতুবীর শেষ উদাহরণ ইহরাম অবস্থায় মাথা ধোয়া নিয়ে। বর্ণনাটি আছে বুখারীতে (১৮৪০), এখানে তার সারকথা দেওয়া হলো। ইহরামে মাথা ধোয়া যাবে কি না, তা নিয়ে দুই সাহাবীর মত দুই রকম হলো। তাঁদের একজন ইবন আব্বাস (রাঃ), তাঁর মতে ধোয়া যাবে। নবী ﷺ ইহরামে কীভাবে মাথা ধুতেন, তা জানতে তিনি আবদুল্লাহ ইবন হুনাইনকে আবু আইয়ুব আনসারী (রাঃ)-এর কাছে পাঠালেন। আবু আইয়ুব তখন কাপড়ের আড়ালে গোসল করছিলেন। তিনি কাপড়টা নামালেন, তাতে তাঁর মাথা দেখা গেল। তাঁর কথায় মাথায় পানি ঢালা হলো, আর তিনি দুই হাত মাথার সামনে ও পেছনে চালালেন। তারপর জানালেন, নবী ﷺ-কে তিনি এভাবেই করতে দেখেছেন।"
+          },
+          {
+            "en": "The report does not speak of the hoopoe; al-Qurtubi only alludes to the event as an example. But notice how the answer was sought. Ibn 'Abbas already held a view, and he still sent someone to ask. The question travelled to a man who had seen for himself, and the answer that came back was not an argument but a memory: he had seen the Prophet ﷺ do it. That is the kind of certainty the hoopoe claimed when it said it had come from the place itself.",
+            "bn": "এ বর্ণনায় হুদহুদের কথা নেই। কুরতুবী শুধু উদাহরণ হিসেবে ঘটনাটির দিকে ইঙ্গিত করেন। তবু উত্তরটা কীভাবে খোঁজা হলো, খেয়াল করুন। ইবন আব্বাস (রাঃ)-এর নিজের একটি মত আগেই ছিল, তারপরও তিনি লোক পাঠিয়ে জেনে নিলেন। প্রশ্নটা গেল এমন একজনের কাছে, যিনি নিজে দেখেছেন। যে উত্তর ফিরে এল তা কোনো যুক্তিতর্ক নয়, চোখে দেখা স্মৃতি: নবী ﷺ-কে তিনি এভাবে করতে দেখেছেন। হুদহুদ যখন বলল সে খোদ সেই জায়গা থেকে এসেছে, তখন তার দাবিও ছিল এমন নিশ্চয়তার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Saba', Person or Place?",
+          "bn": "সাবা: মানুষ, না জায়গা?"
+        },
+        "p": [
+          {
+            "en": "The bird has come from Saba', and the commentators differ over what the name first named. Az-Zajjaj, in al-Qurtubi, denied that it was a man's name and said it is a city in Yemen known as Ma'rib, three days from San'a. Al-Qurtubi holds that a man's name is the sound view, resting on a report from Farwa ibn Musayk (RA) in at-Tirmidhi (3222), who grades it hasan gharib; the reflection on 34:16 takes it up. As-Sa'di says the well-known tribe in Yemen, and Ibn Kathir says Himyar, the kings of Yemen.",
+            "bn": "পাখি এসেছে সাবা থেকে। নামটি আসলে কীসের, তা নিয়ে মুফাসসিরদের মতভেদ আছে। কুরতুবীর উদ্ধৃতিতে যাজ্জাজ মানতে চান না যে এটি কোনো পুরুষের নাম। তাঁর মতে এটি ইয়ামানের এক শহর, যা মা'রিব নামে পরিচিত, সানআ থেকে ৩ দিনের পথ। কুরতুবীর কাছে সঠিক মত হলো, এটি একজন পুরুষের নাম। তাঁর ভিত্তি তিরমিযীতে (৩২২২) ফারওয়া ইবন মুসাইক (রাঃ)-এর বর্ণনা, যাকে তিরমিযী হাসান গরীব বলেছেন। ৩৪:১৬ আয়াতের আলোচনায় সেটি আছে। সা'দী বলেন, ইয়ামানের পরিচিত গোত্র। ইবন কাসীর বলেন, হিমইয়ার, ইয়ামানের রাজারা।"
+          },
+          {
+            "en": "Two ways of reciting the word follow from this. With the full ending, min saba'in, it is taken as a man's name; without it, min saba'a, as the name of a tribe, a woman or a town. At-Tabari says that both are well-known readings, and that whoever recites either is right. Al-Qurtubi also relays a summing up: it was at first a man's name, and then became the name of a people. However it is taken, the Arabic sets side by side two words that differ in one letter, saba' and naba', the name and the news.",
+            "bn": "শব্দটির দুই পাঠ এসেছে এখান থেকেই। শেষে তানবীন দিয়ে মিন সাবাইন পড়লে একে পুরুষের নাম ধরা হয়। তানবীন ছাড়া মিন সাবাআ পড়লে তা গোত্র, নারী বা শহরের নাম। তাবারী বলেন, দুটিই সুপরিচিত পাঠ, আর যে যেটিই পড়ুক, সে ঠিক পড়ছে। কুরতুবী একটি সারকথাও উদ্ধৃত করেন: শুরুতে এটি ছিল একজন পুরুষের নাম, পরে তা হয়ে যায় একটি জনগোষ্ঠীর নাম। অর্থ যেটাই হোক, আরবিতে পাশাপাশি বসেছে এমন দুটি শব্দ, যাদের তফাত মাত্র এক হরফের: সাবা আর নাবা, একটি নাম আর একটি খবর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "News Fit to Stand On",
+          "bn": "যে খবরে ভরসা করা যায়"
+        },
+        "p": [
+          {
+            "en": "What it carries is naba' yaqin, certain news. Ibn Kathir explains: a report that is true, real and certain. As-Sa'di says a report known with certainty, and al-Muyassar adds weight to certainty: news of grave importance, and I am sure of it. In al-Baghawi, Sulayman (AS) then asks: and what is that? Al-Qurtubi notes what the sentence achieved. The bird told Sulayman what he had not known, and by it turned away from itself the punishment and the slaughter he had warned of.",
+            "bn": "সে এনেছে নাবা ইয়াকীন, নিশ্চিত খবর। ইবন কাসীর ব্যাখ্যা করেন: সত্য, খাঁটি ও নিশ্চিত সংবাদ। সা'দী বলেন, এমন খবর যা নিশ্চিতভাবে জানা। মুয়াসসার নিশ্চয়তার সঙ্গে গুরুত্বও যোগ করে: খবরটা গুরুতর, আর আমি এ ব্যাপারে নিশ্চিত। বাগাভীতে আছে, সুলাইমান (আঃ) তখন জিজ্ঞেস করলেন: সেটা কী? বাক্যটি কী কাজ করল, কুরতুবী তা ধরিয়ে দেন। সুলাইমান যা জানতেন না, পাখি তা জানাল, আর এভাবে তিনি যে শাস্তি ও জবাইয়ের কথা বলেছিলেন, তা নিজের উপর থেকে সরিয়ে দিল।"
+          },
+          {
+            "en": "Certain news is still examined. The details come in 27:23 and after, and in 27:27 Sulayman (AS) says he will see whether the bird has told the truth. He does not brush the small speaker aside, and he does not act before checking. Something else must be said plainly. The verse tells what a bird reported to a prophet about a people of the past. It licenses nothing against any living person or community, in Yemen or anywhere else, and it gives no leave to spy on others, which 49:12 forbids.",
+            "bn": "নিশ্চিত খবরও যাচাই হয়। বিস্তারিত আসে ২৭:২৩ ও তার পরের আয়াতগুলোতে, আর ২৭:২৭ আয়াতে সুলাইমান (আঃ) বলেন, পাখি সত্য বলেছে কি না তিনি দেখবেন। ছোট বলে তিনি তাকে সরিয়ে দেন না, আবার যাচাইয়ের আগে কিছু করেও বসেন না। আরেকটি কথা সোজাসুজি বলা দরকার। আয়াতটি জানায়, অতীতের এক জাতি সম্পর্কে এক পাখি এক নবীকে কী খবর দিয়েছিল। ইয়ামানে হোক বা অন্য কোথাও, আজকের কোনো মানুষ বা সমাজের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। অন্যের পেছনে গোয়েন্দাগিরির অনুমতিও নেই, ৪৯:১২ আয়াত তা নিষেধ করে।"
+          },
+          {
+            "en": "So the verse has something for both sides of the conversation. If you bring news, bring it as the hoopoe did: soon, from the thing itself, and with the word certain only where it is true. What you half heard, call half heard, or leave unsaid; and 49:6 tells believers to check what an untrustworthy person brings. If you are in charge, the child, the new worker or the quiet student in front of you may hold something that you do not. Let them finish the sentence.",
+            "bn": "তাই কথোপকথনের দুই পক্ষের জন্যই এ আয়াতে কিছু আছে। খবর যদি আপনি আনেন, হুদহুদের মতো আনুন: দেরি না করে, নিজে জেনে, আর সত্যিই নিশ্চিত হলে তবেই 'নিশ্চিত' বলে। যা আধখানা শুনেছেন, তাকে আধখানা শোনা কথাই বলুন, নয়তো চুপ থাকুন। আর অনির্ভরযোগ্য কেউ খবর আনলে তা যাচাই করে নিতে বলে ৪৯:৬ আয়াত। দায়িত্ব যদি আপনার হাতে থাকে, তবে সামনে দাঁড়ানো শিশু, নতুন কর্মী বা চুপচাপ ছাত্রটির কাছে এমন কিছু থাকতে পারে, যা আপনার জানা নেই। তাকে কথাটা শেষ করতে দিন।"
+          }
+        ]
+      }
+    ]
+  },
   "27:23": {
     "sections": [
       {
