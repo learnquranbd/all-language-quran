@@ -64653,6 +64653,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "What you lack is not beyond Allah, and its absence is not a verdict on you. Ask Him, do your work, and trust the wisdom of the One who could give better.",
     "lessonBn": "যা আপনার নেই তা আল্লাহর নাগালের বাইরে নয়, আর তা না থাকা আপনার উপর কোনো রায়ও নয়। তাঁর কাছে চান, নিজের কাজ করে যান, আর যিনি আরও ভালো দিতে পারেন তাঁর হিকমতে ভরসা রাখুন।"
+  },
+  "50:22": {
+    "reflectionEn": "A whole life can pass in front of me while I look straight past where it is going. This verse shows the moment that ends: the cover is lifted, and sight is suddenly sharp. What had been out of view stands there, plain. Some commentators hear these words said to one who denied, others to every human being. Either way, clear sight will come. What this life decides is whether it comes while it can still change something. The people who see only then can do nothing with what they see. I can ask for a corner of that cover to be lifted now, while my hands are free to act. What am I managing not to look at today?",
+    "reflectionBn": "একটা গোটা জীবন চোখের সামনে দিয়ে চলে যেতে পারে, অথচ তা কোন দিকে যাচ্ছে সেদিকে আমার নজরই পড়ে না। এ আয়াত দেখায় সেই মুহূর্ত, যখন এই না-দেখার শেষ। পর্দা সরে যায়, দৃষ্টি হঠাৎ তীক্ষ্ণ হয়ে ওঠে। যা এতদিন চোখের আড়ালে ছিল, তা একেবারে সামনে, পরিষ্কার। কোনো কোনো তাফসীরকারের মতে কথাটা বলা হবে তাকে, যে অস্বীকার করেছিল। অন্যদের মতে প্রত্যেক মানুষকে। যেটাই হোক, পরিষ্কার দেখা একদিন আসবেই। কিন্তু সে দেখা কি এমন সময়ে আসবে, যখন তা দিয়ে কিছু বদলানো যায়? সেটা ঠিক হয় এই জীবনে। যারা শুধু সেদিনই দেখবে, সে দেখা তাদের আর কাজে লাগবে না। আমি আজই চাইতে পারি, পর্দার একটা কোণ সরে যাক, যখন কিছু করার জন্য হাত দুটো এখনো খোলা। আজ কোন জিনিসটা আমি দেখেও না দেখার ভান করছি?",
+    "pointsEn": [
+      "What do I already know will matter on that Day, yet keep arranging my week so that I do not have to think about it?",
+      "If the cover were lifted from my eyes tonight, which part of my life would look most different from how I describe it?",
+      "Whose hurt have I failed to notice because noticing it would ask something of me?",
+      "When did a reminder last wake me, and how long did I stay awake afterwards?",
+      "What one thing can I put right today, while seeing it clearly can still change it?"
+    ],
+    "pointsBn": [
+      "কোন বিষয়টা সেদিন গুরুত্ব পাবে বলে আমি এখনই জানি, অথচ সপ্তাহটা এমনভাবে সাজাই যাতে তা নিয়ে ভাবতে না হয়?",
+      "আজ রাতেই যদি চোখের পর্দা সরে যায়, জীবনের কোন দিকটা আমার নিজের বর্ণনার সঙ্গে সবচেয়ে কম মিলবে?",
+      "কার কষ্ট আমার চোখে পড়েনি, কারণ চোখে পড়লে আমাকে কিছু একটা করতে হতো?",
+      "শেষ কবে কোনো উপদেশ আমাকে জাগিয়ে দিয়েছিল, আর তারপর কতক্ষণ জেগে ছিলাম?",
+      "কোন একটা জিনিস আজই ঠিক করে নিতে পারি, যখন পরিষ্কার দেখাটা এখনো কাজে লাগে?"
+    ],
+    "lessonEn": "Clear sight will come to you one day; ask Allah for it now, and act on what you see while acting can still help.",
+    "lessonBn": "পরিষ্কার দেখার দিন একদিন আসবেই। আল্লাহর কাছে সেই দৃষ্টি আজই চান, আর যা দেখেন তা নিয়ে কাজে নামুন, যতক্ষণ কাজে লাভ আছে।"
   }
 };
 

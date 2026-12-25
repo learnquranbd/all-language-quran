@@ -1667,6 +1667,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "50:22": {
+    "sections": [
+      {
+        "h": {
+          "en": "Between the Escort and the Record",
+          "bn": "চালক ও আমলনামার মাঝখানে"
+        },
+        "p": [
+          {
+            "en": "Laqad kunta fi ghaflatin min hadha: you were certainly unmindful of this. The sentence is spoken in the middle of a scene. In 50:21 every soul arrives with a driver and a witness, and in 50:23 the companion comes forward with what he has ready. Between the two, the person who has just been brought is spoken to directly, in twelve Arabic words. They say three things in order: what he was, what has been done to him, and what he is able to do now.",
+            "bn": "লাকাদ কুনতা ফী গাফলাতিম মিন হাযা: তুমি তো এ ব্যাপারে গাফেল ছিলে। কথাটা বলা হয় একটা দৃশ্যের মাঝখানে। ৫০:২১ আয়াতে প্রত্যেক প্রাণ হাজির হয় একজন চালক আর একজন সাক্ষী নিয়ে। ৫০:২৩ আয়াতে সঙ্গী এগিয়ে আসে তার কাছে যা প্রস্তুত আছে তা নিয়ে। এই দুইয়ের মাঝখানে সদ্য হাজির করা মানুষটিকে সরাসরি কিছু কথা বলা হয়, আরবীতে বারোটি শব্দে। তাতে পরপর তিনটি কথা আছে: সে কেমন ছিল, তার সঙ্গে কী করা হলো, আর এখন সে কী পারে।"
+          },
+          {
+            "en": "The verse does not begin with \"he said\". At-Tabari supplies yuqalu lahu, it is said to him, and as-Sa'di opens with the same passive verb; then, in a second reading, he calls it an address from Allah to the servant. Yet the sentence does carry a We inside it, in the verb kashafna, We have removed. The person did not lift his own cover. That remark on the wording is ours, and it will matter at the end.",
+            "bn": "আয়াতের শুরুতে 'তিনি বললেন' জাতীয় কিছু নেই। তাবারী কথাটা পূরণ করেন ইউকালু লাহু দিয়ে, অর্থাৎ তাকে বলা হবে। সা'দীও শুরু করেন একই কর্মবাচ্যের ক্রিয়া দিয়ে। তারপর দ্বিতীয় এক ব্যাখ্যায় তিনি বলেন, এ হলো বান্দার প্রতি আল্লাহর সম্বোধন। তবে বাক্যের ভেতরেই একটা 'আমি' আছে, কাশাফনা ক্রিয়ায়: আমি সরিয়ে দিয়েছি। মানুষটি নিজের পর্দা নিজে সরায়নি। শব্দ দেখে করা এ মন্তব্যটা এ লেখার নিজের। শেষে গিয়ে এটা কাজে লাগবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said to One, or to All",
+          "bn": "একজনকে বলা, নাকি সবাইকে"
+        },
+        "p": [
+          {
+            "en": "Who is being told this? At-Tabari sets out the answers. The first is the disbeliever. He relays it from Ibn 'Abbas (RA), from Mujahid, who says it is for the disbeliever on the Day of Resurrection, and from Sufyan. Ibn Kathir adds ad-Dahhak and Salih ibn Kaysan to this side. Al-Qurtubi gives Ibn 'Abbas and ad-Dahhak as saying that those who associated partners with Allah are meant, who were heedless of where their affairs would end. As-Sa'di's first reading belongs here too: the words are a rebuke to the denier who turned away.",
+            "bn": "কথাটা বলা হচ্ছে কাকে? তাবারী উত্তরগুলো একে একে সাজিয়ে দেন। প্রথম উত্তর, কাফিরকে। তিনি এটি বর্ণনা করেন ইবন আব্বাস (রাঃ) থেকে, মুজাহিদ থেকে, আর সুফিয়ান থেকে। মুজাহিদের ভাষায়, এটি কিয়ামতের দিন কাফিরের জন্য। ইবন কাসীর এ পক্ষে আরও দুজনের নাম যোগ করেন, দাহহাক ও সালিহ ইবন কায়সান। কুরতুবী ইবন আব্বাস ও দাহহাকের মত আনেন এভাবে: এখানে মুশরিকদের কথা বলা হয়েছে, যারা নিজেদের কাজের পরিণতি নিয়ে গাফেল ছিল। সা'দীর প্রথম ব্যাখ্যাও এ দিকেই। তাঁর মতে কথাগুলো সেই মানুষের প্রতি তিরস্কার, যে অস্বীকার করেছিল আর মুখ ফিরিয়ে নিয়েছিল।"
+          },
+          {
+            "en": "The second answer is everyone. At-Tabari relays that al-Husayn ibn 'Abdullah was asked about the verse and said it means the righteous and the wicked: the cover is lifted from both, and each sees what he is going to. Al-Qurtubi calls this the view of most commentators, and both he and Ibn Kathir report it as at-Tabari's own choice. Ibn Kathir holds it himself: the words are addressed to the human being as such. Ma'arif al-Qur'an prefers it too. As-Sa'di's second reading, an address to the servant, sits beside it.",
+            "bn": "দ্বিতীয় উত্তর, সবাইকে। তাবারীর বর্ণনায় হুসাইন ইবন আবদুল্লাহকে এ আয়াত নিয়ে জিজ্ঞেস করা হয়েছিল। তিনি বলেন, এখানে নেককার ও পাপী দুজনের কথাই বলা হয়েছে। পর্দা সরে যাবে দুজনেরই, আর প্রত্যেকে দেখবে সে কোথায় যাচ্ছে। কুরতুবীর মতে বেশিরভাগ তাফসীরকারের কথা এটাই। তিনি ও ইবন কাসীর দুজনেই জানান, তাবারী নিজেও এ মত বেছে নিয়েছেন। ইবন কাসীরেরও একই মত: সম্বোধনটা মানুষকে, মানুষ হিসেবেই। মাআরিফুল কুরআনও এটাকে অগ্রাধিকার দেয়। সা'দীর দ্বিতীয় ব্যাখ্যা, বান্দার প্রতি সম্বোধন, এর কাছাকাছি।"
+          },
+          {
+            "en": "A third view, relayed from Ibn Zayd, takes the words as said to the Prophet ﷺ about the time before revelation came to him; Ibn Kathir says the apparent sense of the context is against it. So the main question stays between the first two answers, and this reflection does not decide it. It only notices that the verse just before, 50:21, says every soul. On either answer the person addressed has reached the same moment: what he gave no thought to is now standing in front of him.",
+            "bn": "তৃতীয় একটি মত ইবন যায়দ থেকে বর্ণিত, যেখানে কথাগুলোকে ধরা হয় নবী ﷺ-এর প্রতি বলা, তাঁর কাছে ওহী আসার আগের সময় নিয়ে। ইবন কাসীর বলেন, আয়াতের প্রসঙ্গ থেকে যা স্পষ্ট বোঝা যায় তা এ মতের বিপরীত। তাই মূল প্রশ্নটা থাকে প্রথম দুই উত্তরের মাঝে, আর এ লেখা তার ফয়সালা করছে না। শুধু এটুকু খেয়াল করছে যে ঠিক আগের আয়াত ৫০:২১ বলেছে প্রত্যেক প্রাণের কথা। যে উত্তরই ধরা হোক, মানুষটি পৌঁছেছে একই মুহূর্তে। যে বিষয় নিয়ে সে ভাবেনি, তা এখন তার সামনে দাঁড়িয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Had Slipped From View",
+          "bn": "যা নজর এড়িয়ে গিয়েছিল"
+        },
+        "p": [
+          {
+            "en": "Unmindful of what? The verse says only min hadha, of this, and the commentators fill the word in differently. For at-Tabari it is the terrors and hardships the person has now seen with his own eyes. For al-Baghawi and Ibn Kathir it is this Day. Al-Qurtubi relays, under \"it is said\", a narrower answer taken from the verse before: you were unmindful that every soul has a driver and a witness with it, since this is known only through divine texts. That reason is worth keeping. Some things are missed because no eye could have found them unaided.",
+            "bn": "কোন ব্যাপারে গাফেল? আয়াতে আছে শুধু মিন হাযা, 'এ ব্যাপারে'। তাফসীরকারেরা 'এ' কথাটাকে নানাভাবে খোলেন। তাবারীর মতে এ হলো সেই ভয়াবহতা আর কষ্ট, যা মানুষটি এখন নিজের চোখে দেখেছে। বাগাভী ও ইবন কাসীরের মতে এ হলো এই দিনটি। কুরতুবী 'বলা হয়' দিয়ে আরও নির্দিষ্ট একটি উত্তর আনেন, আগের আয়াত থেকে নেওয়া: প্রত্যেক প্রাণের সঙ্গে যে চালক আর সাক্ষী থাকে, তুমি সে ব্যাপারে গাফেল ছিলে, কারণ এ কথা জানা যায় কেবল আল্লাহর পাঠানো বাণী থেকে। কারণটা মনে রাখার মতো। কিছু জিনিস চোখ এড়িয়ে যায়, কারণ চোখ একা সেগুলো খুঁজে পেতেই পারে না।"
+          },
+          {
+            "en": "As-Sa'di describes how the unmindfulness showed itself. In his first reading the person denied this and gave up working for it. In his second he was, in this world, heedless of what he was created for. The phrase fi ghaflatin min hadha returns word for word in 21:97, where those who disbelieved say it of themselves: \"we had been unmindful of this; rather, we were wrongdoers.\" Here it is said to a person; there it is confessed. Setting the two side by side is this reflection's own step, and the reflection on 21:97 takes up that confession.",
+            "bn": "এই গাফলতি বাস্তবে কেমন ছিল, সা'দী তা বলে দেন। তাঁর প্রথম ব্যাখ্যায় মানুষটি একে অস্বীকার করত, এর জন্য কাজ করাও ছেড়ে দিয়েছিল। দ্বিতীয় ব্যাখ্যায় সে দুনিয়াতে গাফেল ছিল তার সৃষ্টির উদ্দেশ্য নিয়ে। ফী গাফলাতিম মিন হাযা কথাটা হুবহু ফিরে আসে ২১:৯৭ আয়াতে। সেখানে কাফিররা নিজেদের সম্পর্কেই বলে: আমরা তো এ ব্যাপারে গাফেল ছিলাম, বরং আমরা ছিলাম যালিম। এখানে কথাটা একজনকে বলা হচ্ছে, সেখানে তা স্বীকারোক্তি। কথা দুটিকে পাশাপাশি রাখা এ লেখার নিজের কাজ। সেই স্বীকারোক্তির আলোচনা আছে ২১:৯৭ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Your Cover, and Its Lifting",
+          "bn": "তোমার পর্দা, আর তা সরে যাওয়া"
+        },
+        "p": [
+          {
+            "en": "Fa-kashafna 'anka ghita'aka: so We have removed from you your cover. What had it covered? As-Sa'di and the Muyassar say the heart. Al-Baghawi says the heart, the hearing and the sight, in the world. Al-Qurtubi explains the cover as the person's blindness. At-Tabari describes the removal from the other side: We made it clear to you and showed it to your eyes, until you saw it, and the unmindfulness left you. The noun ghita' comes in one other verse, 18:101, about eyes that had been under a cover from the remembrance of Allah.",
+            "bn": "ফাকাশাফনা আনকা গিতাআকা: তাই আমি তোমার ওপর থেকে তোমার পর্দা সরিয়ে দিয়েছি। পর্দাটা ছিল কিসের ওপর? সা'দী ও মুয়াসসার বলেন, অন্তরের ওপর। বাগাভী বলেন, দুনিয়াতে তা ছিল অন্তর, কান ও চোখের ওপর। কুরতুবী পর্দার অর্থ করেন মানুষটির অন্ধত্ব। তাবারী পর্দা সরানোর কথাটা বলেন অন্য দিক থেকে: আমি তোমার কাছে তা স্পষ্ট করেছি, তোমার চোখের সামনে এনে দিয়েছি, শেষে তুমি তা দেখেছ, আর তোমার গাফলতি কেটে গেছে। গিতা শব্দটি আর একটিমাত্র আয়াতে আছে, ১৮:১০১। সেখানে বলা হয়েছে এমন চোখের কথা, যা আল্লাহর স্মরণ থেকে পর্দায় ঢাকা ছিল।"
+          },
+          {
+            "en": "When was it lifted? Al-Qurtubi gathers several answers. As-Suddi thinks of the womb: the person was inside his mother, and then was born. Another answer is the grave, from which he is raised, and al-Qurtubi calls this the sense of what Ibn 'Abbas said. Mujahid's answer is the time of being presented at the Resurrection. At-Tabari has a report from Ibn 'Abbas (RA) that points the same way as the answer of the grave: life after death. Qatada's comment, also in at-Tabari, is brief: he saw the Hereafter with his own eyes.",
+            "bn": "পর্দা সরল কখন? কুরতুবী কয়েকটি উত্তর আনেন। সুদ্দীর চোখে এ হলো মায়ের গর্ভের কথা: মানুষটি মায়ের পেটে ছিল, তারপর জন্ম নিল। আরেকটি উত্তর কবর, যেখান থেকে তাকে ওঠানো হয়। কুরতুবীর মতে ইবন আব্বাসের কথার অর্থ এটাই। মুজাহিদের উত্তর হলো কিয়ামতের দিন সামনে পেশ করার সময়। তাবারীর কাছে ইবন আব্বাস (রাঃ)-এর একটি বর্ণনা আছে, যা কবরের উত্তরটির দিকেই যায়: মৃত্যুর পরের জীবন। কাতাদার মন্তব্যও তাবারীতেই আছে, খুব সংক্ষেপে: সে নিজের চোখে আখিরাত দেখল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sharp in Heart or Eye",
+          "bn": "তীক্ষ্ণতা অন্তরে, নাকি চোখে"
+        },
+        "p": [
+          {
+            "en": "Fa-basaruka al-yawma hadid: so your sight today is sharp. Is this the sight of the heart or of the eye? At-Tabari reads it as knowledge: today your sight goes through, and you know what you were unmindful of in the world. He points to ordinary speech, where someone is called basir in a matter when he has knowledge of it. Al-Qurtubi relays this reading under \"it is said\", with the example of a person who is basir in fiqh.",
+            "bn": "ফাবাসারুকাল ইয়াওমা হাদীদ: তাই আজ তোমার দৃষ্টি তীক্ষ্ণ। এ কি অন্তরের দৃষ্টি, নাকি চোখের? তাবারী একে জ্ঞান অর্থে নেন: আজ তোমার দৃষ্টি ভেদ করে যায়, দুনিয়াতে যে ব্যাপারে গাফেল ছিলে তা তুমি এখন জানো। তিনি সাধারণ কথাবার্তার উদাহরণ দেন। কোনো বিষয়ে কারও জ্ঞান থাকলে আরবীতে তাকে সে বিষয়ে বাসীর বলা হয়। কুরতুবী 'বলা হয়' দিয়ে এ ব্যাখ্যা আনেন, আর উদাহরণ দেন ফিকহে বাসীর এমন একজনের।"
+          },
+          {
+            "en": "The other reading takes it as the eye itself, and al-Qurtubi calls this the apparent sense: the sight of your eye today is strong and piercing, and sees what had been veiled from you. Ibn Kathir explains hadid as strong, and the Muyassar as strong and intense in what you now witness. Al-Baghawi has piercing, and adds what it falls on: you see what you used to deny in the world. The two readings may not be far apart. In at-Tabari's own account the thing is first shown to the person's eyes, and what comes of it is that he knows.",
+            "bn": "অন্য ব্যাখ্যায় এ হলো চোখেরই দৃষ্টি। কুরতুবীর মতে আয়াতের বাহ্যিক অর্থ এটাই: আজ তোমার চোখের দৃষ্টি শক্তিশালী ও ভেদকারী, যা তোমার আড়ালে ছিল তা-ও সে দেখে। ইবন কাসীর হাদীদ শব্দের অর্থ করেন শক্তিশালী। মুয়াসসার বলে, যা এখন তুমি দেখছ তাতে তোমার দৃষ্টি শক্তিশালী ও প্রখর। বাগাভী বলেন ভেদকারী, আর জুড়ে দেন সে দৃষ্টি কিসের ওপর পড়ে: দুনিয়াতে তুমি যা অস্বীকার করতে, তা-ই এখন দেখছ। দুই ব্যাখ্যার মধ্যে হয়তো খুব বেশি দূরত্ব নেই। তাবারীর নিজের বর্ণনায় আগে জিনিসটা মানুষটির চোখের সামনে আনা হয়, আর তার ফলেই সে জানতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Pointer of Your Own Scale",
+          "bn": "নিজের দাঁড়িপাল্লার কাঁটা"
+        },
+        "p": [
+          {
+            "en": "One early explanation is strikingly concrete. Al-Baghawi and al-Qurtubi relay from Mujahid that the sharp sight is your looking at the tongue of your balance when your good and bad deeds are weighed, and al-Qurtubi says that ad-Dahhak held it too. The tongue, lisan al-mizan, is the pointer that shows whether the two pans hang level; the reflection on 55:9 describes it at an ordinary scale. On this reading the eye is fixed on one small needle, the looker's own.",
+            "bn": "প্রথম যুগের একটি ব্যাখ্যা আশ্চর্য রকম বাস্তব। বাগাভী ও কুরতুবী মুজাহিদ থেকে বর্ণনা করেন, তীক্ষ্ণ দৃষ্টি মানে তোমার নেকি ও গুনাহ মাপার সময় নিজের পাল্লার কাঁটার দিকে তোমার তাকিয়ে থাকা। কুরতুবী বলেন, দাহহাকেরও একই মত। এই কাঁটার আরবী নাম লিসানুল মীযান। পাল্লার দুই দিক সমান আছে কি না, কাঁটাই তা দেখায়। ৫৫:৯ আয়াতের লেখায় সাধারণ দাঁড়িপাল্লার প্রসঙ্গে এর কথা আছে। এ ব্যাখ্যায় চোখ আটকে আছে ছোট্ট একটা কাঁটায়, যে কাঁটা তাকিয়ে থাকা মানুষটির নিজের।"
+          },
+          {
+            "en": "At-Tabari has the saying from ad-Dahhak in a shorter form, just the words \"the tongue of the balance\", and he explains it with care: I suppose he meant by it. On his account it is a likeness. A person's knowledge of what he did in the world is a just witness over him, and it resembles the pointer by which a weight is known to be right, or over, or short. So the sharp sight becomes a person's own knowledge of his deeds, giving evidence. In 75:14 man \"against himself, will be a witness\"; that link is ours, not at-Tabari's.",
+            "bn": "তাবারীর কাছে দাহহাকের কথাটা এসেছে আরও সংক্ষেপে, শুধু 'পাল্লার কাঁটা' এটুকু। তিনি এর ব্যাখ্যা দেন সাবধানে, এই বলে যে আমার ধারণা তিনি এটাই বোঝাতে চেয়েছেন। তাঁর মতে এটি একটি উপমা। দুনিয়াতে মানুষ যা করেছে, সে সম্পর্কে তার নিজের জ্ঞানই তার ব্যাপারে ন্যায়পরায়ণ সাক্ষী। পাল্লার কাঁটা যেমন জানিয়ে দেয় ওজন ঠিক আছে, বেশি হয়েছে নাকি কম, এ জ্ঞানও তেমনি। তাহলে তীক্ষ্ণ দৃষ্টি দাঁড়ায় নিজের আমল সম্পর্কে মানুষের নিজের জ্ঞান, যা সাক্ষ্য দিচ্ছে। ৭৫:১৪ আয়াতে মানুষ নিজেই নিজের ব্যাপারে সাক্ষী। এই যোগসূত্রটা এ লেখার, তাবারীর নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seeing Straight, Too Late",
+          "bn": "ঠিকই দেখা, তবে দেরিতে"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir draws out the hardest part of the verse. On the Day of Resurrection, he says, everyone will see; even those who disbelieved in the world will be set straight that Day, but it will not benefit them. He brings two verses. In 19:38 Allah says how clearly they will hear and see on the Day they come to Him. In 32:12 the wrongdoers hang their heads and say, \"Our Lord, we have seen and heard, so return us [to the world]; we will work righteousness.\" Nothing is wrong with their sight by then. What they ask for is time.",
+            "bn": "আয়াতের সবচেয়ে কঠিন দিকটা সামনে আনেন ইবন কাসীর। তিনি বলেন, কিয়ামতের দিন প্রত্যেকেই দেখতে পাবে। দুনিয়াতে যারা কুফরি করেছিল, সেদিন তারাও সোজা হয়ে যাবে, কিন্তু তাতে তাদের কোনো লাভ হবে না। তিনি দুটি আয়াত আনেন। ১৯:৩৮ আয়াতে আল্লাহ বলেন, যেদিন তারা তাঁর কাছে আসবে, সেদিন কত স্পষ্টই না তারা শুনবে আর দেখবে। ৩২:১২ আয়াতে অপরাধীরা মাথা নিচু করে বলে: হে আমাদের রব, আমরা দেখলাম ও শুনলাম, এবার আমাদের ফেরত পাঠান, আমরা নেক কাজ করব। তখন তাদের দৃষ্টিতে কোনো ত্রুটি নেই। তারা চাইছে সময়।"
+          },
+          {
+            "en": "As-Sa'di says much the same in the language of time. The servant wakes up on that Day, but at a moment when he can neither make good what was neglected nor recover what was missed. All of this, he adds, is Allah putting His servants in fear, by telling them what will come upon those who denied. Al-Qurtubi also relays, under \"it is said\", that the disbeliever is gathered with sharp sight and afterwards goes blind; the blindness of that Day is discussed in the reflection on 20:124. For the reader, the warning has arrived early, and that is its kindness.",
+            "bn": "সা'দীর কথাও প্রায় একই, তবে তিনি বলেন সময়ের ভাষায়। সেদিন বান্দা জেগে উঠবে, কিন্তু এমন এক সময়ে, যখন অবহেলা করা কাজ পূরণ করার উপায় নেই, হারানো সুযোগ ফিরে পাওয়ারও উপায় নেই। তিনি যোগ করেন, এ সবই বান্দাদের প্রতি আল্লাহর ভয় দেখানো, অস্বীকারকারীদের কী হবে তা জানিয়ে দিয়ে। কুরতুবী 'বলা হয়' দিয়ে আরও একটি কথা আনেন: কাফিরকে তীক্ষ্ণ দৃষ্টি নিয়ে হাশরে তোলা হবে, পরে সে অন্ধ হয়ে যাবে। সেদিনের অন্ধত্বের আলোচনা আছে ২০:১২৪ আয়াতের লেখায়। পাঠকের কাছে সতর্কবার্তাটা এসেছে আগেভাগে, আর সেটাই এর দয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Like Waking From a Dream",
+          "bn": "যেন স্বপ্ন ভেঙে জেগে ওঠা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir records the reason given for reading the verse of everyone: beside this world, the Hereafter is like waking, and this world is like a dream. Ma'arif al-Qur'an develops the comparison. In a dream a person's eyes are closed, and he does not perceive the realities of the next world. When the bodily eyes close at death, the dream ends, wakefulness begins, and he can make those realities out. As-Sa'di uses the same picture in both his readings: the denier's heart was covered and his sleep was long; the servant wakes on that Day and his drowsiness leaves him.",
+            "bn": "আয়াতটি সবার জন্য, এ মতের পেছনের যুক্তিটা ইবন কাসীর লিখে রাখেন: দুনিয়ার তুলনায় আখিরাত হলো জেগে থাকার মতো, আর দুনিয়া স্বপ্নের মতো। মাআরিফুল কুরআন তুলনাটাকে আরও খুলে বলে। স্বপ্নের ভেতরে মানুষের চোখ বন্ধ থাকে, পরের জগতের বাস্তবতা সে টের পায় না। মৃত্যুতে যখন শরীরের চোখ বন্ধ হয়, তখন স্বপ্ন শেষ, জেগে থাকা শুরু, আর সে ওই বাস্তবতা দেখতে পায়। সা'দীর দুই ব্যাখ্যাতেই একই ছবি আছে। প্রথমটিতে অস্বীকারকারীর অন্তর ছিল পর্দায় ঢাকা, তার ঘুম ছিল দীর্ঘ। দ্বিতীয়টিতে বান্দা সেদিন জেগে ওঠে, আর তার ঘুমের ঘোর কেটে যায়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an then gives a saying that scholars have formulated: people are asleep, and when they die they wake up. It presents this as an aphorism of scholars, so it should be passed on as that and not as a hadith. None of the commentaries read here attaches a hadith to this verse; the narrations in the abridged English Ibn Kathir belong to the verses before it. Nor should the picture be pushed too far. A dream leaves nothing behind, while 50:18 speaks of every word being watched and 50:23 of something kept and ready.",
+            "bn": "এরপর মাআরিফুল কুরআন আলেমদের তৈরি একটি প্রবাদ আনে: মানুষ ঘুমিয়ে আছে, মৃত্যু হলে তারা জেগে উঠবে। সেখানে কথাটা আলেমদের উক্তি হিসেবেই দেওয়া হয়েছে। তাই অন্যকে বলার সময়ও সেভাবেই বলা উচিত, হাদিস হিসেবে নয়। এ লেখার জন্য পড়া কোনো তাফসীরই এ আয়াতের সঙ্গে কোনো হাদিস যুক্ত করেনি। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে যে বর্ণনাগুলো আছে, সেগুলো আগের আয়াতগুলোর প্রসঙ্গে। উপমাটাকে বেশি দূর টানাও ঠিক নয়। স্বপ্ন পেছনে কিছু রেখে যায় না, অথচ ৫০:১৮ বলছে প্রতিটি কথার ওপর নজর রাখা হচ্ছে, আর ৫০:২৩ বলছে প্রস্তুত করে রাখা কিছুর কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Looking While Looking Helps",
+          "bn": "দেখে লাভ থাকতে থাকতে দেখা"
+        },
+        "p": [
+          {
+            "en": "The first reading names the disbeliever, and the verses that follow give the verdict on people of a certain description. What the text describes belongs to that Day, and the judgement is Allah's own. The verse licenses nothing against any living person or community, and it gives nobody the right to tell another that their heart is covered. We cannot see anyone's cover, and the verse says who removes it. A reader can use it nearer home, as a mirror for their own unmindfulness: the prayer said without attention, the debt not thought about, the relative not called for months.",
+            "bn": "প্রথম ব্যাখ্যায় কাফিরের কথা বলা হয়েছে, আর পরের আয়াতগুলো নির্দিষ্ট বৈশিষ্ট্যের মানুষের ওপর রায় শোনায়। আয়াত যা বর্ণনা করছে তা সেদিনের কথা, আল্লাহর নিজের বিচার। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। কারও মুখের ওপর 'তোমার অন্তরে পর্দা পড়ে আছে' বলার অধিকারও কাউকে দেয় না। অন্যের পর্দা আমরা দেখতে পাই না, আর পর্দা কে সরান তা আয়াতেই বলা আছে। পাঠক বরং একে নিজের কাজে লাগাতে পারেন, নিজের গাফলতির আয়না হিসেবে: মন ছাড়া পড়া নামায, ভুলে থাকা ঋণ, মাসের পর মাস খোঁজ না নেওয়া আত্মীয়।"
+          },
+          {
+            "en": "A practical step follows, and it is our suggestion, not a commentator's. Choose one thing you already know will matter on that Day and have been managing not to look at: a wrong not put right, a duty put off, a habit with a better name than it deserves. Say plainly what you see, and ask Allah to show it to you as it is, since the lifting in this verse is His. Then act on part of it today. The people in 32:12 see, and ask only to be sent back to do good; whoever reads their words has not yet left.",
+            "bn": "এখান থেকে একটা কাজের কথা আসে। পরামর্শটা আমাদের, কোনো তাফসীরকারের নয়। এমন একটা বিষয় বেছে নিন, যা সেদিন গুরুত্ব পাবে বলে আপনি এখনই জানেন, অথচ যেদিকে তাকানো এড়িয়ে চলছেন। হতে পারে কারও প্রতি করা অন্যায়, যা এখনো শোধরানো হয়নি, কিংবা পিছিয়ে দেওয়া কোনো দায়িত্ব, কিংবা ভালো নামের আড়ালে লুকানো কোনো বদভ্যাস। যা দেখছেন, নিজের কাছে সোজাসুজি বলুন। আল্লাহর কাছে চান, তিনি যেন জিনিসটা যেমন, তেমনই দেখিয়ে দেন, কারণ এ আয়াতে পর্দা সরান তিনিই। তারপর আজই তার একটা অংশ নিয়ে কাজে নামুন। ৩২:১২ আয়াতের মানুষগুলো দেখতে পায়, আর চায় শুধু ফিরে গিয়ে নেক কাজ করতে। তাদের কথা যিনি পড়ছেন, তিনি এখনো এখান থেকে যাননি।"
+          }
+        ]
+      }
+    ]
+  },
   "50:23": {
     "sections": [
       {
