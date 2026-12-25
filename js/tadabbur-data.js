@@ -58813,6 +58813,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Fill the time of waiting with prayer, zakah and quiet good: what you send ahead is what you will truly own, and Allah sees all of it.",
     "lessonBn": "অপেক্ষার সময়টা নামাজ, যাকাত আর নীরব নেকি দিয়ে ভরে রাখুন। যা আগে পাঠাবেন, আসলে সেটুকুই আপনার, আর তার সবটাই আল্লাহ দেখেন।"
+  },
+  "2:167": {
+    "reflectionEn": "They followed someone to the very end, and at the end the one they followed let go of them first. Now they want one more turn at life. Listen to what they want it for: to walk away from those leaders, as the leaders walked away from them. Even their longing is still aimed at someone else. Then they are shown their own deeds, and what they see hurts. I follow people too, in what I buy, what I repeat, what I have come to call normal. The return they beg for is the day already in my hands. If this week's deeds were laid out before me, which would I wish I had left, and which good one would I wish I had not passed by?",
+    "reflectionBn": "তারা একজনের পেছনে শেষ পর্যন্ত গিয়েছিল। আর শেষে গিয়ে যার পেছনে চলা, সে-ই আগে হাত ছেড়ে দিল। এখন তারা আরেকবার জীবন চায়। কেন চায়, সেটা মন দিয়ে শুনুন: ওই নেতাদের ছেড়ে চলে আসবে বলে, যেভাবে নেতারা তাদের ছেড়ে গেছে। তাদের আকুতিটাও এখনো অন্যের দিকে তাক করা। তারপর দেখানো হয় তাদের নিজেদের আমল, আর সেদিকে তাকাতেই কষ্ট। আমিও তো মানুষের পেছনে চলি। কী কিনি, কোন কথা মুখে মুখে ফিরাই, কোনটাকে স্বাভাবিক বলে মেনে নিয়েছি, সবখানেই। যে ফেরার সুযোগ তারা ভিক্ষা চাইছে, সেটা আজকের দিন হয়ে আমার হাতেই আছে। এ সপ্তাহের আমলগুলো যদি আমার সামনে মেলে ধরা হতো, কোনটা দেখে মনে হতো, ইশ, না করলেই পারতাম? আর কোন নেকির পাশ কাটিয়ে গেছি বলে আফসোস হতো?",
+    "pointsEn": [
+      "Whose lead have I been following lately without asking where it goes?",
+      "When something goes wrong, do I look first at who led me there, or at my own steps?",
+      "Which deed of mine would I least want to be shown, and what would it take to leave it this week?",
+      "What good did I walk past recently, telling myself there would be another chance?",
+      "Is there anyone who follows me, at home or at work, and where am I taking them?"
+    ],
+    "pointsBn": [
+      "ইদানীং কার পেছনে চলছি, পথটা কোথায় যায় তা একবারও জিজ্ঞেস না করে?",
+      "কিছু বিগড়ে গেলে আগে কার দিকে তাকাই: যে আমাকে ওখানে নিয়ে গেছে তার দিকে, নাকি নিজের পায়ের দিকে?",
+      "আমার কোন আমলটা আমাকে দেখানো হোক, তা আমি সবচেয়ে কম চাই? এ সপ্তাহেই সেটা ছাড়তে হলে কী করতে হবে?",
+      "সম্প্রতি কোন ভালো কাজের পাশ দিয়ে চলে গেছি, পরে আবার সুযোগ আসবে ভেবে?",
+      "ঘরে বা কাজের জায়গায় কেউ কি আমার দেখাদেখি চলে? আমি তাদের কোন দিকে নিচ্ছি?"
+    ],
+    "lessonEn": "Check today whom you follow and what you do, while a wrong lead can still be left and a missed good can still be done.",
+    "lessonBn": "কার পেছনে চলছেন আর কী করছেন, আজই যাচাই করুন। ভুল পথ ছেড়ে আসার আর ফেলে রাখা নেকি করে নেওয়ার সময় এখনো আছে।"
   }
 };
 

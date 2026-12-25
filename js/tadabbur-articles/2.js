@@ -12703,6 +12703,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:167": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Followers Speak Last",
+          "bn": "এবার মুখ খোলে অনুসারীরা"
+        },
+        "p": [
+          {
+            "en": "In 2:166 the leaders act first. They disown those who followed them, all of them see the punishment, and the ties between them are cut; the article on 2:165 outlines that scene. Now the other side answers: wa qala lladhina ttaba'u, and those who followed will say. At-Tabari tells us who they are. They had taken men as rivals to Allah, obeying them in disobedience to Him, and disobeying their Lord for the sake of obeying them. They say it in the Hereafter, when they see His punishment.",
+            "bn": "২:১৬৬ আয়াতে আগে সরে দাঁড়ায় নেতারা। তারা অনুসারীদের সঙ্গে সম্পর্ক অস্বীকার করে, সবাই আযাব দেখে, মাঝের বন্ধনগুলো ছিঁড়ে যায়। দৃশ্যটার রূপরেখা ২:১৬৫ আয়াতের লেখায় আছে। এবার জবাব দেয় অন্য পক্ষ: ওয়া কালাল্লাযীনাত তাবাঊ, আর যারা অনুসরণ করেছিল তারা বলবে। এরা কারা, তাবারী তা জানান। এরা কিছু মানুষকে আল্লাহর সমকক্ষ বানিয়েছিল। আল্লাহর নাফরমানিতে তাদের কথা মানত, আর তাদের কথা মানতে গিয়ে নিজেদের রবের অবাধ্য হতো। কথাটা তারা বলবে আখিরাতে, আল্লাহর আযাব চোখে দেখার সময়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, which treats 2:166 and 2:167 together, compares the leaders to people who share in something illegal and, once caught, refuse to recognise their accomplices. The followers answer in the leaders' own word. The verb of 2:166, tabarra'a, to disown, returns in their wish and then returns again: so that we may disown them as they disowned us. Al-Qurtubi explains the act, tabarru', as separating oneself. They have just been cut off, and what they ask for is a turn at doing the cutting.",
+            "bn": "মাআরিফুল কুরআন ২:১৬৬ ও ২:১৬৭ আয়াতের আলোচনা একসঙ্গে করে। সেখানে নেতাদের তুলনা করা হয়েছে এমন লোকদের সঙ্গে, যারা মিলেমিশে বেআইনি কাজ করে, আর ধরা পড়লে সঙ্গীদের চিনতেই চায় না। অনুসারীরা জবাব দেয় নেতাদেরই শব্দ দিয়ে। ২:১৬৬ আয়াতের ক্রিয়া তাবাররাআ, মানে সম্পর্ক অস্বীকার করা, তাদের আকাঙ্ক্ষার ভেতরে ফিরে আসে, তারপর আবারও আসে: যাতে আমরা তাদের অস্বীকার করি, যেমন তারা আমাদের অস্বীকার করল। কুরতুবীর ব্যাখ্যায় তাবাররু মানে আলাদা হয়ে যাওয়া। এইমাত্র তাদের ছেঁটে ফেলা হয়েছে। এখন তারা চায়, এবার ছাঁটার পালাটা তাদের হোক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Turning Around to Charge",
+          "bn": "ঘুরে এসে আবার হামলা"
+        },
+        "p": [
+          {
+            "en": "Law anna lana karratan: if only we had a karra. At-Tabari explains the word from the language of attack. One says karartu 'ala l-qawm, I charged back at the people, when a man returns against them after having turned away from them, and a karra is a single such return. Al-Qurtubi defines the word more widely: a return, a going back to a state that once was.",
+            "bn": "লাও আন্না লানা কাররাতান: আহা, আমাদের যদি একটা কাররা থাকত। তাবারী শব্দটি বোঝান হামলার ভাষা থেকে। আরবরা বলে কারারতু আলাল কাওম, আমি ওদের ওপর আবার ঝাঁপিয়ে পড়লাম। কেউ কারও দিক থেকে সরে যাওয়ার পর ঘুরে এসে আবার হামলা করলে এভাবে বলা হয়। আর কাররা মানে এমন একবারের ফিরে আসা। কুরতুবীর সংজ্ঞা আরও খোলা: ফিরে যাওয়া, আগে যে অবস্থা ছিল সেখানে আবার পৌঁছানো।"
+          },
+          {
+            "en": "Return to where? At-Tabari gives the answer through Qatada and through ar-Rabi': to the world. Al-Baghawi and the Muyassar say the same. At-Tabari reads fa-natabarra'a, so that we may disown them, as the answer to a wish, and says the people wished for the return in order to disown those they had obeyed. He then puts a second cry in their mouths beside it, the words of 6:27: would that we were sent back, and did not deny the signs of our Lord, and were among the believers.",
+            "bn": "কোথায় ফেরা? কাতাদা ও রাবী'র সূত্রে তাবারী উত্তর দেন: দুনিয়ায়। বাগাভী আর মুয়াসসারও তা-ই বলেন। ফানাতাবাররাআ, যাতে আমরা তাদের অস্বীকার করতে পারি, কথাটাকে তাবারী পড়েন আকাঙ্ক্ষার জবাব হিসেবে। তাঁর কথায়, যাদের তারা মেনে চলত, তাদের অস্বীকার করতেই লোকগুলো ফিরতে চেয়েছিল। এরপর তিনি তাদের মুখে এর পাশে আরেকটি আর্তি বসান, ৬:২৭ আয়াতের কথা: হায়, আমাদের যদি ফেরত পাঠানো হতো, আমরা রবের আয়াত অস্বীকার করতাম না, আর মুমিনদের দলে থাকতাম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Wish Leaves Unsaid",
+          "bn": "আকাঙ্ক্ষায় যে কথা নেই"
+        },
+        "p": [
+          {
+            "en": "The article on 26:102 sets this wish beside the others that use the word karra. What stands out here is how little the followers' sentence promises. Its own words name a single purpose, to disown those people. The commentators fill in the rest. Al-Qurtubi has them say: so that we do good and disown them. Ibn Kathir: so that we turn from them and from worshipping them, and worship Allah alone. As-Sa'di: by leaving shirk and giving their deeds sincerely to Allah.",
+            "bn": "কাররা শব্দ দিয়ে করা অন্য আকাঙ্ক্ষাগুলোর পাশে এটিকে রেখে আলোচনা হয়েছে ২৬:১০২ আয়াতের লেখায়। এখানে চোখে পড়ে অন্য জিনিস: অনুসারীদের কথায় প্রতিশ্রুতি কত কম। তাদের নিজের শব্দে উদ্দেশ্য শুধু একটাই, ওই লোকদের অস্বীকার করা। বাকিটা ভরে দেন তাফসীরকারেরা। কুরতুবীর ব্যাখ্যায় তারা বলছে: যাতে নেক আমল করি আর ওদের অস্বীকার করি। ইবন কাসীরের ব্যাখ্যায়: যাতে ওদের থেকে আর ওদের ইবাদত থেকে মুখ ফিরিয়ে শুধু আল্লাহর ইবাদত করি। সা'দীর ব্যাখ্যায়: শিরক ছেড়ে, আমলকে আল্লাহর জন্য খাঁটি করে।"
+          },
+          {
+            "en": "Would they have kept to it? Ibn Kathir says they are lying in this: if they were sent back, they would return to what they had been forbidden, as Allah has told us of them. As-Sa'di says the same in nearly the same words, and adds that the moment has passed; this is no time for respite. The sentence both of them echo is in 6:28, and the article there follows that judgement through. What as-Sa'di adds here is why the words are spoken at all.",
+            "bn": "সুযোগ পেলে তারা কি কথা রাখত? ইবন কাসীর বলেন, এ কথায় তারা মিথ্যাবাদী। ফেরত পাঠালে যা থেকে নিষেধ করা হয়েছিল, তাতেই আবার ফিরে যেত, যেমন আল্লাহ তাদের সম্পর্কে জানিয়েছেন। সা'দী প্রায় একই শব্দে একই কথা বলেন। সঙ্গে যোগ করেন, সময় পেরিয়ে গেছে, এখন আর অবকাশ দেওয়ার সময় নয়। দুজনের কথাতেই যে বাক্যের প্রতিধ্বনি, তা আছে ৬:২৮ আয়াতে, আর সেখানকার লেখায় এ রায়ের বিস্তারিত আলোচনা আছে। এখানে সা'দী বাড়তি যা বলেন তা হলো, কথাগুলো আদৌ কেন মুখে এল।"
+          },
+          {
+            "en": "They are wishes, he says, spoken in fury and rage at the leaders for disowning them, while the fault is their own. He then turns to the head of all who are followed in evil, Iblis, and to what he tells his followers in 14:22 once the matter is decided: he had no authority over them, he only called and they answered, so they should blame themselves and not him. Heard this way, even the wish to go back is still busy with the leaders.",
+            "bn": "তিনি বলেন, এগুলো নিছক কামনা। নেতারা অস্বীকার করেছে বলে রাগে-ক্ষোভে এসব বলা, অথচ দোষটা তাদের নিজেদেরই। এরপর তিনি যান মন্দ কাজে যাদের অনুসরণ করা হয় তাদের সর্দার ইবলীসের কাছে। ফয়সালা হয়ে যাওয়ার পর ১৪:২২ আয়াতে সে অনুসারীদের বলে: তাদের ওপর তার কোনো জোর ছিল না, সে শুধু ডেকেছিল, তারা সাড়া দিয়েছে। তাই তারা যেন তাকে নয়, নিজেদেরই দোষ দেয়। এভাবে শুনলে বোঝা যায়, ফেরার আকাঙ্ক্ষাটুকুও এখনো নেতাদের নিয়েই ব্যস্ত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Shown Their Deeds as Regrets",
+          "bn": "আমল যখন আক্ষেপ হয়ে আসে"
+        },
+        "p": [
+          {
+            "en": "Kadhalika yurihimu llahu a'malahum: thus will Allah show them their deeds. Thus, like what? At-Tabari looks back to the words of 2:166, and they saw the punishment. As He showed them the punishment they used to deny in the world, so He shows them their foul deeds as well. Al-Qurtubi and the Muyassar make the same link. Al-Baghawi gives it first and then adds another, under it is said: like their disowning of each other, so will Allah show them.",
+            "bn": "কাযালিকা ইউরীহিমুল্লাহু আ'মালাহুম: এভাবেই আল্লাহ তাদের আমল তাদের দেখাবেন। এভাবে মানে কীভাবে? তাবারী ফিরে তাকান ২:১৬৬ আয়াতের কথায়, আর তারা আযাব দেখল। দুনিয়ায় যে আযাব তারা অস্বীকার করত, তা যেমন তিনি দেখালেন, তেমনি দেখাবেন তাদের মন্দ আমলও। কুরতুবী আর মুয়াসসারও এভাবেই জোড়েন। বাগাভী এটি আগে বলেন, তারপর 'বলা হয়েছে' বলে আরেকটি যোগ করেন: তারা যেমন একে অন্যকে অস্বীকার করল, তেমনি আল্লাহ তাদের দেখাবেন।"
+          },
+          {
+            "en": "What kind of showing is it? Al-Qurtubi allows two answers and chooses neither. It may be the sight of the eye: they look at their deeds, and the word regrets describes the state in which they appear. Or it may be the sight of the heart, a coming to know: they learn that their deeds are regrets. On either answer it is Allah who shows. The followers have been talking about their leaders, and He turns them to look at what they themselves did.",
+            "bn": "এ দেখানোটা কেমন? কুরতুবী দুটি উত্তরের জায়গা রাখেন, কোনোটিকে বেছে নেন না। হতে পারে চোখের দেখা: তারা নিজেদের আমলের দিকে তাকাবে, আর আক্ষেপ শব্দটা জানায় সেগুলো কী অবস্থায় সামনে আসবে। আবার হতে পারে অন্তরের দেখা, মানে জেনে যাওয়া: তারা বুঝে যাবে, তাদের আমলগুলোই আক্ষেপ। উত্তর যেটাই হোক, দেখাচ্ছেন আল্লাহ। অনুসারীরা এতক্ষণ নেতাদের কথা বলছিল। তিনি তাদের চোখ ফেরালেন তাদের নিজেদের কাজের দিকে।"
+          },
+          {
+            "en": "Hasarat is the plural of hasra. At-Tabari glosses the plural as remorse and adds, under it is said, that hasra is the most intense remorse. Al-Qurtubi calls it the highest degree of remorse over something that has slipped away. He then gives two origins for it. It may come from the word for a thing cut off whose strength is gone, like a camel that can go no further. Or it may come from uncovering: in war, the man with no armour on him is called hasir.",
+            "bn": "হাসারাত হলো হাসরার বহুবচন। তাবারী এর অর্থ করেন অনুতাপ, আর 'বলা হয়েছে' বলে যোগ করেন যে হাসরা হলো সবচেয়ে তীব্র অনুতাপ। কুরতুবীর কথায়, যা হাতছাড়া হয়ে গেছে তার জন্য অনুতাপের সর্বোচ্চ ধাপ। এরপর তিনি শব্দটির দুটি উৎস দেখান। এটি আসতে পারে হাসীর থেকে, যা থেমে গেছে আর যার শক্তি ফুরিয়ে গেছে, যেমন এমন উট যা আর চলতে পারে না। অথবা আসতে পারে অনাবৃত হওয়া থেকে: যুদ্ধে হাসির বলা হয় তাকে, যার গায়ে বর্ম নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Good Left Undone, or Evil Done",
+          "bn": "নেকি ছাড়ার আফসোস, নাকি গুনাহের"
+        },
+        "p": [
+          {
+            "en": "At-Tabari lets a questioner raise the difficulty. A person feels regret over good he left and missed. The deeds of these people were all disobedience, with no store of good whose smallness they could lament, so how can their own deeds be shown to them as regrets? The interpreters, he answers, differ about it, and he sets out what they said before giving his own choice. The dispute turns on a single word of the verse, a'malahum, their deeds, and on which deeds it means.",
+            "bn": "তাবারী এক প্রশ্নকারীর মুখে জটিলতাটা তুলে ধরেন। মানুষ আফসোস করে সেই নেকির জন্য, যা সে ছেড়ে দিয়েছে, যা হাতছাড়া হয়েছে। এদের আমল তো সবই নাফরমানি। কম হয়ে গেছে বলে দুঃখ করার মতো নেকিও তাদের নেই। তাহলে নিজেদের আমলই আক্ষেপ হয়ে দেখা দেবে কীভাবে? তিনি জবাব দেন, এ নিয়ে মুফাসসিরদের মতভেদ আছে। আগে তিনি তাঁদের কথাগুলো সাজান, পরে নিজের পছন্দ জানান। পুরো মতভেদ আয়াতের একটি শব্দ ঘিরে: আ'মালাহুম, তাদের আমল। কোন আমল?"
+          },
+          {
+            "en": "Some say: the good that Allah required of them and they neglected. As-Suddi describes it. The Garden is raised up before them, and they look at it and at the houses that would have been theirs had they obeyed Allah; then these are shared out among the believers, and that is when they feel remorse. Al-Qurtubi names Ibn Mas'ud (RA) beside as-Suddi for this reading. His saying about the two houses is told at 19:39. In at-Tabari's report here, the people of the Fire are told: if only you had done the deeds (our translation).",
+            "bn": "একদল বলেন: যে নেকি আল্লাহ তাদের ওপর ফরজ করেছিলেন আর তারা নষ্ট করেছে। সুদ্দী দৃশ্যটা বর্ণনা করেন। তাদের সামনে জান্নাত তুলে ধরা হবে। তারা দেখবে জান্নাত, আর দেখবে সেই ঘরগুলো, যা আল্লাহর আনুগত্য করলে তাদেরই হতো। তারপর সেগুলো মুমিনদের মধ্যে ভাগ করে দেওয়া হবে, আর তখনই তারা অনুতপ্ত হবে। এ মতে সুদ্দীর পাশে কুরতুবী ইবন মাসউদ (রাঃ)-এর নামও নেন। দুই ঘর নিয়ে তাঁর কথাটি ১৯:৩৯ আয়াতের লেখায় আছে। তাবারীর এখানকার বর্ণনায় জাহান্নামীদের বলা হবে: তোমরা যদি আমল করতে (আমাদের অনুবাদ)।"
+          },
+          {
+            "en": "Others say: the evil they did. Why did they do it, and why did they not do instead what pleases Allah? Ar-Rabi' says their foul deeds became a regret upon them on the Day of Resurrection. Ibn Zayd asks whether it was not by their foul deeds that Allah brought them into the Fire. Then he sets the other side next to it: the deeds of the people of the Garden are for them, and he recites from 69:24, for what you sent ahead in the days gone by.",
+            "bn": "আরেক দল বলেন: যে মন্দ তারা করেছে। কেন করলাম? এর বদলে আল্লাহ যাতে খুশি হন তা কেন করলাম না? রাবী' বলেন, তাদের মন্দ আমলই কিয়ামতের দিন তাদের ওপর আক্ষেপ হয়ে যাবে। ইবন যায়দ প্রশ্ন করেন, যে মন্দ আমলের কারণে আল্লাহ তাদের জাহান্নামে দিলেন, সেগুলোই কি নয়? তারপর পাশে রাখেন উল্টো ছবিটা: জান্নাতবাসীদের আমল তাদের পক্ষে থাকবে। আর পড়েন ৬৯:২৪ আয়াতের অংশ, বিগত দিনে তোমরা যা আগে পাঠিয়েছিলে তার বিনিময়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lunch Named Before It Is Eaten",
+          "bn": "খাওয়ার আগেই যে খাবার আমার"
+        },
+        "p": [
+          {
+            "en": "How can a deed nobody did be called theirs? On behalf of the first reading at-Tabari answers from ordinary speech. A man is shown a piece of work before he does it and told, this is your work, meaning the work he must do. His lunch is set out, and before he has tasted it he is told, this is your lunch today. Al-Qurtubi says it in a line: the good deeds are ascribed to them because they were commanded to do them, the corrupt ones because they did them.",
+            "bn": "যে আমল কেউ করেইনি, তা তার আমল হয় কী করে? প্রথম মতের পক্ষে তাবারী জবাব দেন রোজকার কথাবার্তা থেকে। কাউকে কাজ করার আগেই কাজটা দেখিয়ে বলা হয়, এটা তোমার কাজ। মানে, এটা তোমাকে করতে হবে। দুপুরের খাবার সামনে রাখা হলো, মুখে তোলার আগেই বলা হয়, এই তোমার আজকের খাবার। কুরতুবী কথাটা সংক্ষেপে সারেন: নেক আমল তাদের বলা হয়েছে, কারণ তা করার হুকুম তাদের ওপর ছিল। আর মন্দ আমল তাদের বলা হয়েছে, কারণ তারা তা করেছে।"
+          },
+          {
+            "en": "Having defended the first reading, at-Tabari still prefers the second: Allah shows them the foul deeds they did. His reason is a rule of reading. What the plain wording points to comes before a hidden sense the wording may bear but does not prove. As-Suddi's view, he says, is one the verse can hold, yet it is far-fetched, and no report establishes it. Al-Baghawi and al-Qurtubi set down both readings without choosing. The disagreement stands.",
+            "bn": "প্রথম মতের পক্ষে জবাব দিয়েও তাবারী বেছে নেন দ্বিতীয়টি: আল্লাহ তাদের দেখাবেন সেই মন্দ আমল, যা তারা করেছে। তাঁর যুক্তি আয়াত পড়ার একটি নিয়ম। শব্দ থেকে সোজাসুজি যা বোঝা যায়, তা আগে। যে গোপন অর্থ শব্দে আঁটে কিন্তু যার প্রমাণ নেই, তা পরে। তিনি বলেন, সুদ্দীর মত আয়াতে আঁটে বটে, তবে তা দূরের কথা, আর কোনো বর্ণনা তা প্রতিষ্ঠিত করে না। বাগাভী ও কুরতুবী দুটো মতই লিখে রাখেন, কোনোটিকে বেছে নেন না। মতভেদ তাই থেকেই যায়।"
+          },
+          {
+            "en": "Al-Qurtubi remarks that hadiths have been narrated in support of the first reading, but he quotes none and names no collection. None of the tafsirs read for this article quotes a hadith of the Prophet ﷺ on this verse itself, so none is offered here as its explanation. A sound general narration, about each person being shown the place that would have been theirs, is quoted at 26:102. It speaks of the Hereafter at large, and it is not tied to this verse.",
+            "bn": "কুরতুবী বলেন, প্রথম মতের পক্ষে কিছু হাদীস বর্ণিত হয়েছে। তবে তিনি একটিও উদ্ধৃত করেননি, কোনো সংকলনের নামও বলেননি। এ লেখার জন্য দেখা কোনো তাফসীরই ঠিক এ আয়াতের ব্যাখ্যায় নবী ﷺ-এর কোনো হাদীস উদ্ধৃত করেনি। তাই এখানেও আয়াতের ব্যাখ্যা হিসেবে কোনো হাদীস দেওয়া হলো না। প্রত্যেককে দেখানো হবে সেই জায়গা, যা তার হতে পারত, এ নিয়ে একটি সহীহ সাধারণ বর্ণনা ২৬:১০২ আয়াতের লেখায় উদ্ধৃত আছে। সেটি আখিরাত নিয়ে সাধারণ কথা, এ আয়াতের সঙ্গে বাঁধা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Devotion They Had Counted On",
+          "bn": "যে ইবাদতের ওপর ভরসা ছিল"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi records one more answer, from Ibn Kaysan. They joined idols with Allah in the hope that the idols would bring them near to Him. When they were punished for the very thing whose reward they had been hoping for, they were filled with regret and remorse. On this reading the regret is not over a sin they knew to be a sin. It is over the act they had placed their hopes in, which turns out to be what they are punished for.",
+            "bn": "বাগাভী ইবন কায়সানের কাছ থেকে আরও একটি উত্তর আনেন। তারা আল্লাহর সঙ্গে মূর্তিকে শরিক করেছিল এই আশায় যে মূর্তিগুলো তাদের আল্লাহর কাছে পৌঁছে দেবে। যে কাজের সওয়াব তারা আশা করছিল, সেই কাজের জন্যই যখন শাস্তি এল, তখন তারা আক্ষেপ আর অনুতাপে ভেঙে পড়ল। এ ব্যাখ্যায় আফসোসটা এমন গুনাহের জন্য নয়, যাকে তারা গুনাহ বলে জানত। আফসোস সেই কাজের জন্য, যার ওপর তারা আশা বেঁধেছিল, আর শেষে দেখা গেল শাস্তি আসছে সেটার জন্যই।"
+          },
+          {
+            "en": "Ibn Kathir explains the showing differently: their deeds go and fade away to nothing. He supports it with other verses in which the works of those who disbelieved come to nothing: 25:23, scattered dust; 14:18, ashes in a fierce wind; and 24:39, a mirage the thirsty man takes for water. The articles on 14:18 and 24:39 study those images.",
+            "bn": "ইবন কাসীর এ দেখানোর ব্যাখ্যা করেন অন্যভাবে: তাদের আমল চলে যাবে, মিলিয়ে গিয়ে শূন্য হয়ে যাবে। এর পক্ষে তিনি আরও কিছু আয়াত আনেন, যেখানে কাফিরদের আমল কোনো কাজে আসে না: ২৫:২৩ আয়াতে উড়ন্ত ধুলা, ১৪:১৮ আয়াতে ঝোড়ো হাওয়ায় ছাই, আর ২৪:৩৯ আয়াতে মরীচিকা, পিপাসার্ত যাকে পানি ভাবে। ১৪:১৮ ও ২৪:৩৯ আয়াতের লেখায় ছবিগুলোর আলোচনা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An End Not Ours to Assign",
+          "bn": "কার কী পরিণতি, আল্লাহই জানেন"
+        },
+        "p": [
+          {
+            "en": "Wa ma hum bi-kharijina mina n-nar: and they will not come out of the Fire. At-Tabari ties the clause to all that came before it. However hard their remorse becomes, and however they long for a return in which to repent and disown those who misled them, the remorse will not save them then. In the clause he sees Allah's answer to those who claim that the punishment of the disbelievers in the Fire has an end, after which it is gone. Al-Qurtubi takes it as proof that the disbelievers abide in the Fire and do not come out of it, and sets 7:40 beside it.",
+            "bn": "ওয়া মা হুম বিখারিজীনা মিনান নার: আর তারা আগুন থেকে বের হবে না। তাবারী বাক্যটিকে আগের সবকিছুর সঙ্গে বাঁধেন। তাদের অনুতাপ যত তীব্রই হোক, তওবা করতে আর বিভ্রান্তকারীদের অস্বীকার করতে তারা ফেরার যত আকাঙ্ক্ষাই করুক, সেদিন সে অনুতাপ তাদের বাঁচাবে না। যারা দাবি করে জাহান্নামে কাফিরদের শাস্তির একটা শেষ আছে, তারপর তা আর থাকবে না, তাবারী এ বাক্যে দেখেন তাদের কথার জবাব। আর কুরতুবীর কাছে এটি প্রমাণ যে কাফিররা আগুনে স্থায়ী হবে, সেখান থেকে বের হবে না। পাশে তিনি রাখেন ৭:৪০ আয়াত।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: people who took others as rivals to Allah, speaking on a Day when everything has been decided. It licenses nothing against any living person or community. It names no leader and no follower, and no one alive may be pointed to as one of its speakers. How any person's life will end is known to Allah alone, and for as long as someone lives, the return these speakers beg for has not yet been closed to them.",
+            "bn": "কথাটা পরিষ্কার করে বলা দরকার। আয়াতে যা আছে, আয়াত তারই বর্ণনা দেয়: এমন লোকদের কথা, যারা অন্যদের আল্লাহর সমকক্ষ বানিয়েছিল, আর কথা বলছে এমন এক দিনে, যখন সব ফয়সালা হয়ে গেছে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। এখানে কোনো নেতার নাম নেই, কোনো অনুসারীর নামও নেই। জীবিত কাউকে দেখিয়ে বলা যাবে না, এ তাদেরই একজন। কার জীবন কীভাবে শেষ হবে, তা শুধু আল্লাহ জানেন। আর মানুষ যতদিন বেঁচে আছে, এরা যে ফেরার সুযোগ ভিক্ষা চাইছে, তা তার জন্য এখনো বন্ধ হয়নি।"
+          },
+          {
+            "en": "The next verse turns to all mankind and uses the followers' own verb as a prohibition: do not follow the footsteps of Satan (2:168). Then 2:170 comes back to following once more, this time following forefathers. Everyone follows somebody. What these people ask for too late, the chance to step away from a wrong lead, a living reader can take today without announcing it to anyone. And a deed that would be painful to be shown can still be left, and repented of, before the showing.",
+            "bn": "পরের আয়াত সব মানুষকে ডাকে, আর অনুসারীদের সেই ক্রিয়াটিই ফিরে আসে নিষেধ হয়ে: শয়তানের পায়ের ছাপ অনুসরণ করো না (২:১৬৮)। তারপর ২:১৭০ আয়াতে আবার আসে অনুসরণের কথা, এবার বাপ-দাদাদের। কারও না কারও পেছনে সবাই চলে। ভুল লোকের পেছন থেকে সরে আসার যে সুযোগ এরা চাইছে বড় দেরিতে, জীবিত পাঠক তা আজই নিতে পারেন, কাউকে জানান না দিয়েই। আর যে আমল দেখানো হলে কষ্ট হবে, দেখানোর দিন আসার আগেই তা ছেড়ে দেওয়া যায়, তা থেকে তওবাও করা যায়।"
+          }
+        ]
+      }
+    ]
+  },
   "2:168-169": {
     "sections": [
       {
