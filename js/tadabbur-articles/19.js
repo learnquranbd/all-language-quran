@@ -4155,6 +4155,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "19:46": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Father Answers With a Question",
+          "bn": "বাবার জবাব এল প্রশ্ন হয়ে"
+        },
+        "p": [
+          {
+            "en": "Qala araghibun anta 'an alihati ya Ibrahim: he said, are you turning away from my gods, Ibrahim? The verse has twelve Arabic words and three parts: this question, a threat, and an order to keep away. It answers the four sentences of 19:42 to 19:45. The articles there take those up, along with the bare name that comes back in place of ya abati, my father. The son's first sentence was a question too: why do you worship what does not hear or see? The father does not answer it. He asks one of his own.",
+            "bn": "কালা আরাগিবুন আনতা আন আলিহাতী ইয়া ইবরাহীম: সে বলল, ইবরাহীম, তুমি কি আমার দেবদেবী থেকে মুখ ফিরিয়ে নিচ্ছ? আয়াতে আরবি শব্দ বারোটি, আর কথা তিনটি: এই প্রশ্ন, একটা হুমকি, আর দূরে সরে যাওয়ার হুকুম। এটি ১৯:৪২ থেকে ১৯:৪৫ আয়াতের চারটি বাক্যের জবাব। সেগুলোর আলোচনা আছে সেখানকার লেখায়। ইয়া আবাতি, হে আমার পিতা, এই ডাকের বদলে যে শুধু নামটা ফিরে এল, সে কথাও সেখানে আছে। ছেলের প্রথম বাক্যটাও ছিল প্রশ্ন: যা শোনে না, দেখে না, আপনি তার ইবাদত করেন কেন? বাবা এর উত্তর দেয়নি। উল্টো নিজেই একটা প্রশ্ন করেছে।"
+          },
+          {
+            "en": "Al-Qurtubi fills out the question: do you turn from them to something else? At-Tabari and al-Muyassar both supply the word worship: are you turning away from worshipping my gods? The same verb and preposition, raghiba 'an, stand in 2:130, who would turn away from the millah of Ibrahim, and the article there explains the usage. Here a father cannot see how anyone could leave his gods. There the Qur'an asks who could leave the way of the son. The comparison is this article's, not the commentators'.",
+            "bn": "কুরতুবী প্রশ্নটা খুলে দেন: তুমি কি এদের ছেড়ে অন্য কিছুর দিকে যাচ্ছ? তাবারী ও মুয়াসসার দুই জায়গাতেই ইবাদত শব্দটা যোগ হয়েছে: তুমি কি আমার দেবদেবীর ইবাদত থেকে মুখ ফেরাচ্ছ? রাগিবা আন, একই ক্রিয়া আর একই অব্যয়, আছে ২:১৩০ আয়াতেও: ইবরাহীমের মিল্লাত থেকে কে মুখ ফেরাবে? ব্যবহারটা সেখানকার লেখায় বোঝানো আছে। এখানে এক বাবা ভেবে পায় না, তার দেবদেবীকে কেউ ছাড়ে কী করে। আর সেখানে কুরআন জানতে চায়, এই ছেলের পথ ছাড়তে পারে কে। দুই আয়াতের এ তুলনা এ লেখার নিজের, তাফসীরকারদের নয়।"
+          },
+          {
+            "en": "As-Sa'di hears pride in the words my gods. The father, he says, boasted of his gods, which were stone and idols, and blamed Ibrahim (AS) for not wanting them; he praised himself for worshipping idols and called to it. So the question is also a reproach, and in the father's eyes it is the son who has something to explain. Nothing in it touches what the son had said: that these gods do not hear, do not see, and can do nothing for the one who serves them.",
+            "bn": "আমার দেবদেবী, এ কথার মধ্যে সা'দী গর্বের সুর শোনেন। তিনি বলেন, বাবা তার পাথর আর মূর্তির দেবতাদের নিয়ে বড়াই করেছে, আর ইবরাহীম (আঃ) এদের চান না বলে তাঁকেই দোষ দিয়েছে। মূর্তিপূজা নিয়ে সে নিজের প্রশংসা করত, অন্যকেও সেদিকে ডাকত। তাই প্রশ্নটা একই সঙ্গে তিরস্কার। বাবার চোখে জবাবদিহি করার কথা ছেলেরই। অথচ ছেলে যা বলেছিলেন, প্রশ্নটা তার ধারেকাছেও যায় না: এই দেবতারা শোনে না, দেখে না, যে এদের সেবা করে তার কোনো কাজেও আসে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Stop What, Exactly",
+          "bn": "থামতে হবে, কিন্তু কী থেকে"
+        },
+        "p": [
+          {
+            "en": "La'in lam tantahi: if you do not stop. The verse does not say stop what, so the commentators supply it, speaking for the father. At-Tabari: from speaking ill of them. Al-Baghawi: if you do not fall silent and turn back from faulting our gods and reviling them. Ibn Kathir: if you do not want to worship them, then leave off reviling, insulting and faulting them. Al-Muyassar: from reviling them. As-Sa'di names two things: from reviling my gods, and from calling me to the worship of Allah.",
+            "bn": "লাইন লাম তানতাহি: যদি তুমি না থামো। কী থেকে থামতে হবে, আয়াতে তা বলা নেই। তাফসীরকারেরা বাবার হয়ে কথাটা পূরণ করেন। তাবারী: এদের মন্দ বলা থেকে। বাগাভী: যদি চুপ না করো, আমাদের দেবতাদের দোষ ধরা আর গালি দেওয়া থেকে ফিরে না আসো। ইবন কাসীর: এদের ইবাদত করতে না চাইলে অন্তত এদের গালমন্দ করা আর খুঁত ধরা ছাড়ো। মুয়াসসার: এদের গালি দেওয়া থেকে। সা'দী বলেন দুটি জিনিসের কথা: আমার দেবতাদের গালি দেওয়া, আর আমাকে আল্লাহর ইবাদতের দিকে ডাকা।"
+          },
+          {
+            "en": "This is the father's complaint, and it should be read as his. It does not describe how Ibrahim (AS) spoke. His own words stand in the four verses before: a question about what the idols can do, an offer to guide, a plea not to worship Satan, and a fear for his father. Ma'arif al-Qur'an, commenting on 19:42 to 19:46 together, says that address holds not a single derogatory word which could hurt the father's feelings. As-Sa'di's second item, the call to worship Allah, comes closer to what the four verses hold.",
+            "bn": "এ হলো বাবার অভিযোগ, একে তার অভিযোগ হিসেবেই পড়া দরকার। ইবরাহীম (আঃ) কীভাবে কথা বলেছিলেন, এতে তার বিবরণ নেই। তাঁর নিজের কথা আছে আগের চারটি আয়াতে: মূর্তি কী পারে তা নিয়ে একটা প্রশ্ন, পথ দেখানোর প্রস্তাব, শয়তানের ইবাদত না করার মিনতি, আর বাবার জন্য ভয়। মাআরিফুল কুরআন ১৯:৪২ থেকে ১৯:৪৬ আয়াতের আলোচনা একসঙ্গে করেছে। সেখানে আছে, বাবার মনে কষ্ট দিতে পারে এমন একটা অসম্মানের শব্দও ওই কথাগুলোয় নেই। সা'দীর দ্বিতীয় জিনিসটা, আল্লাহর ইবাদতের দিকে ডাকা, চার আয়াতের কথার বেশি কাছাকাছি।"
+          },
+          {
+            "en": "The same opening is met elsewhere. The people of Nuh (AS) say in 26:116: if you do not stop, Nuh, you will surely be among those stoned. The people of Lut (AS) say in 26:167: if you do not stop, Lut, you will surely be among those driven out. In 36:18 a town says it to the messengers sent to it. In 19:46 the stoning and the sending away come together, and the speaker is not a crowd but a father. This, too, is only the verses set side by side.",
+            "bn": "একই সুরের কথা অন্য জায়গাতেও আছে। ২৬:১১৬ আয়াতে নূহ (আঃ)-এর কওম বলে: নূহ, তুমি না থামলে যাদের পাথর মারা হয়, তুমি অবশ্যই তাদের একজন হবে। ২৬:১৬৭ আয়াতে লূত (আঃ)-এর কওম বলে: লূত, তুমি না থামলে যাদের বের করে দেওয়া হয়, তুমি অবশ্যই তাদের একজন হবে। ৩৬:১৮ আয়াতে এক জনপদ একই কথা বলে তাদের কাছে পাঠানো রাসূলদের। ১৯:৪৬ আয়াতে পাথর মারা আর দূর করে দেওয়া একসঙ্গে এসে মেলে। আর বলছে কোনো জনতা নয়, নিজের বাবা। এটাও শুধু আয়াতগুলো পাশাপাশি রেখে দেখা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pelted With Words",
+          "bn": "কথা দিয়ে ছোড়া পাথর"
+        },
+        "p": [
+          {
+            "en": "La-arjumannaka: I will surely stone you, or, as a large group hears it, pelt you with words. At-Tabari gives this reading as his own: I will pelt you with speech, and that is abuse and ugly talk. He cites as-Suddi, with insults and speech; Ibn Jurayj, with speech, I will surely revile you; and ad-Dahhak, the pelting of words. Ibn Kathir names Ibn 'Abbas with these three, and others. Al-Baghawi has al-Kalbi, Muqatil and ad-Dahhak: I will revile you and drive you away from me with foul speech.",
+            "bn": "লাআরজুমান্নাকা: আমি অবশ্যই তোমাকে পাথর মারব। তবে অনেকের কানে এর অর্থ: কথা দিয়ে আঘাত করব। তাবারী এটাকেই নিজের ব্যাখ্যা হিসেবে দেন: আমি তোমাকে কথা ছুড়ে মারব, অর্থাৎ গালি আর কটু কথা। তিনি সুদ্দীর কথা আনেন, গালমন্দ আর কথা দিয়ে; ইবন জুরাইজের কথা, মুখের কথায়, আমি তোমাকে গালি দেবই; আর দাহহাকের কথা, কথার পাথর। ইবন কাসীর এ তিনজনের সঙ্গে ইবন আব্বাস ও আরও কয়েকজনের নাম নেন। বাগাভীতে আছেন কালবী, মুকাতিল ও দাহহাক: আমি তোমাকে গালি দেব, কুৎসিত কথা বলে নিজের কাছ থেকে তাড়িয়ে দেব।"
+          },
+          {
+            "en": "On this reading the threat matches the complaint. Ibn Kathir has the father say: if you do not stop, I will pay you back for it, and insult you and revile you. He believes his gods were abused, and he promises abuse in return. That does not make the threat small. It is his own father who tells the son this, and at-Tabari, explaining the next clause, calls it a threat and speaks of the punishment that would follow.",
+            "bn": "এ পাঠে হুমকিটা অভিযোগের সঙ্গে মিলে যায়। ইবন কাসীরের ব্যাখ্যায় বাবা বলছে: তুমি না থামলে আমি এর শোধ নেব, তোমাকে গালি দেব, মন্দ বলব। তার ধারণা, তার দেবতাদের গালি দেওয়া হয়েছে। তাই সে গালির বদলে গালির কথা দেয়। এতে হুমকিটা ছোট হয়ে যায় না। ছেলেকে এ কথা বলছে তার নিজের বাবা। পরের অংশের ব্যাখ্যায় তাবারীও একে হুমকি বলেন, আর এর পরে যে শাস্তি আসত তার কথা বলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Stones, Blows, or Exposure",
+          "bn": "পাথর, আঘাত, নাকি ফাঁস করা"
+        },
+        "p": [
+          {
+            "en": "Others take the word as it stands. Al-Hasan, in al-Qurtubi, says: with stones. 'Ikrima, in al-Baghawi: I will surely kill you with stones. Al-Muyassar and as-Sa'di both write of killing with stones, and Ma'arif al-Qur'an says the father threatened to stone him to death. A third reading, I will surely strike you, is given from Ibn 'Abbas by both al-Qurtubi and al-Baghawi. A fourth is recorded by al-Qurtubi under it is said, with no name attached: I will surely expose your affair.",
+            "bn": "অন্যরা শব্দটাকে সোজা অর্থেই নেন। কুরতুবীতে হাসানের কথা: পাথর দিয়ে। বাগাভীতে ইকরিমার কথা: আমি তোমাকে পাথর মেরে হত্যা করব। মুয়াসসার ও সা'দী দুই জায়গাতেই আছে পাথর মেরে হত্যার কথা। মাআরিফুল কুরআন বলে, বাবা তাঁকে পাথর মেরে হত্যার হুমকি দিয়েছিল। তৃতীয় পাঠ: আমি তোমাকে মারবই। কুরতুবী ও বাগাভী দুজনেই এটি ইবন আব্বাস থেকে বর্ণনা করেন। চতুর্থ পাঠ কুরতুবী আনেন 'বলা হয়' বলে, কারও নাম ছাড়াই: আমি তোমার ব্যাপারটা সবার সামনে ফাঁস করে দেব।"
+          },
+          {
+            "en": "Ibn 'Abbas therefore appears on two sides: for abuse in Ibn Kathir's list, and for striking in al-Qurtubi and al-Baghawi. None of the three explains the difference, and at-Tabari does not cite him on this clause. Both reports are left standing here. The same word is weighed for other speakers in the articles on 11:91, 36:18 and 44:20. What the readings share is plain enough. By tongue, hand, stone or exposure, a father promises to hurt his son over what the son has said to him.",
+            "bn": "ইবন আব্বাস তাই দুই দিকেই আছেন। ইবন কাসীরের তালিকায় তিনি গালির পক্ষে, কুরতুবী ও বাগাভীতে মারের পক্ষে। তিনজনের কেউ এ তফাতের ব্যাখ্যা দেন না। আর তাবারী এ অংশে তাঁর কোনো কথাই আনেন না। এখানে দুটি বর্ণনাই যেমন আছে তেমন রইল। অন্যদের মুখে এই একই শব্দের আলোচনা আছে ১১:৯১, ৩৬:১৮ ও ৪৪:২০ আয়াতের লেখায়। সব পাঠে যা এক, তা পরিষ্কার। মুখে, হাতে, পাথরে বা ফাঁস করে দিয়ে, যেভাবেই হোক, এক বাবা ছেলেকে কষ্ট দেওয়ার কথা দিচ্ছে। কারণ, ছেলে তাকে কিছু কথা বলেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Maliyya: A Long While",
+          "bn": "মালিয়্যা: লম্বা একটা সময়"
+        },
+        "p": [
+          {
+            "en": "Wa-hjurni maliyya: and keep away from me, maliyya. This last word is the one at-Tabari spends longest on, and he says the commentators differed over it. The first group takes it as a long stretch of time and ties it to mulawa, a long span. He cites Mujahid, an age, and in another report a while; al-Hasan, a long time; Sa'id ibn Jubayr and Ibn Ishaq, an age; and as-Suddi, for ever. Ibn Kathir adds 'Ikrima to those who said an age. Within one reading, then, the length runs from a while to for ever.",
+            "bn": "ওয়াহজুরনী মালিয়্যা: আর আমার কাছ থেকে দূরে থাকো, মালিয়্যা। শেষের এই শব্দটি নিয়েই তাবারী সবচেয়ে বেশি কথা বলেন। তিনি জানান, এর অর্থ নিয়ে তাফসীরকারদের মতভেদ আছে। প্রথম দলের কাছে এটি লম্বা সময়। তাঁরা একে মেলান মুলাওয়া শব্দের সঙ্গে, যার অর্থ দীর্ঘ কাল। তিনি মুজাহিদের কথা আনেন, বহুকাল, আরেক বর্ণনায় কিছুকাল; হাসানের কথা, লম্বা সময়; সাঈদ ইবন জুবাইর ও ইবন ইসহাকের কথা, বহুকাল; আর সুদ্দীর কথা, চিরকাল। যাঁরা বহুকাল বলেছেন, ইবন কাসীর তাঁদের মধ্যে ইকরিমার নামও যোগ করেন। একই পাঠের ভেতরে তাই সময়টা কিছুকাল থেকে চিরকাল পর্যন্ত গড়ায়।"
+          },
+          {
+            "en": "Al-Qurtubi supports it from usage. He quotes a line of al-Muhalhil in which widows weep over a dead man maliyya, for a long while, and relays from al-Kisa'i that one says hajartuhu maliyya, I kept away from him for a long time, along with several forms of the noun mulawa. Al-Baghawi adds al-malawan, the night and the day, which the article on 3:178 takes up. Al-Muyassar and as-Sa'di give the long time alone, and mention no other reading.",
+            "bn": "কুরতুবী এর সমর্থন খোঁজেন ভাষার ব্যবহারে। তিনি মুহালহিলের একটি পঙ্‌ক্তি আনেন, যেখানে বিধবারা এক মৃত মানুষের জন্য মালিয়্যা কাঁদে, অর্থাৎ দীর্ঘ সময় ধরে। কিসাঈ থেকে তিনি জানান, আরবিতে বলা হয় হাজারতুহু মালিয়্যা, আমি লম্বা সময় তার কাছ থেকে দূরে ছিলাম। মুলাওয়া শব্দের কয়েকটি রূপও তিনি উল্লেখ করেন। বাগাভী যোগ করেন আল-মালাওয়ান, অর্থাৎ রাত ও দিন। এ শব্দের আলোচনা আছে ৩:১৭৮ আয়াতের লেখায়। মুয়াসসার ও সা'দী শুধু লম্বা সময়ের কথাই বলেন, অন্য কোনো পাঠের উল্লেখ করেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Maliyya: While Still Unharmed",
+          "bn": "মালিয়্যা: অক্ষত থাকতে থাকতে"
+        },
+        "p": [
+          {
+            "en": "The second group hears something else: keep away from me safe and sound. At-Tabari says they took the word from the saying that someone is maliyy of a matter, meaning that he is equal to it and has ample means for it. He spells out the sense as though the father were saying: keep away from me while your honour is whole, untouched by my punishment, and your body is free of my harm. The word is then no longer a length of time. It is the condition the son is still in.",
+            "bn": "দ্বিতীয় দল শোনেন অন্য কথা: নিরাপদে, অক্ষত অবস্থায় আমার কাছ থেকে সরে যাও। তাবারী জানান, তাঁরা অর্থটা নিয়েছেন মানুষের একটা চলতি কথা থেকে। কাউকে কোনো কাজে মালিয়্য বলা হয় যখন সে কাজটার ভার নিতে পারে আর তার সে সামর্থ্য যথেষ্ট আছে। তাবারী বাবার মুখের কথা হিসেবে অর্থটা খুলে দেন: আমার কাছ থেকে সরে যাও, যখন তোমার সম্মান আমার শাস্তি থেকে অক্ষত আর তোমার শরীর আমার আঘাত থেকে মুক্ত। শব্দটা তখন আর সময়ের মাপ নয়। ছেলে এখনো যে অবস্থায় আছেন, তার কথা।"
+          },
+          {
+            "en": "The names here are many too. At-Tabari gives Ibn 'Abbas by two chains: avoid me, sound; and avoid me safely, before a punishment from me reaches you. Qatada and 'Atiyya al-Jadali say safe, and ad-Dahhak: avoid me safely, with no hurt from me touching you. Ibn Kathir adds Abu Malik, and al-Baghawi adds 'Ata'. Al-Qurtubi puts the difference into grammar. On this reading maliyya describes Ibrahim (AS) as he goes; on the other it is an expression of time.",
+            "bn": "এ পক্ষেও নাম অনেক। তাবারী দুটি সনদে ইবন আব্বাসের কথা আনেন: ভালোয় ভালোয় আমাকে এড়িয়ে চলো; আর, আমার কোনো শাস্তি তোমার উপর আসার আগেই নিরাপদে সরে যাও। কাতাদা ও আতিয়্যা আল-জাদালী বলেন, নিরাপদে। দাহহাক বলেন, নিরাপদে সরে যাও, যেন আমার কাছ থেকে কোনো কষ্ট তোমাকে না ছোঁয়। ইবন কাসীর যোগ করেন আবু মালিকের নাম, বাগাভী আতার। কুরতুবী তফাতটা ধরেন ব্যাকরণ দিয়ে। এ পাঠে মালিয়্যা বলছে, ইবরাহীম (আঃ) কোন অবস্থায় যাবেন। অন্য পাঠে শব্দটি সময় বোঝায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Reading at-Tabari Preferred",
+          "bn": "তাবারী যে পাঠ বেছে নেন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does not leave the two level. The better reading, he says, is the second, and his reason is the order of the sentence. The words come straight after if you do not stop, I will surely stone you, and that is a threat. What suits a threat is notice to stop before the punishment lands. As for an order to stay away for a long time, he sees no point in it here. Ibn Kathir and al-Qurtubi both record his choice, and neither states a preference himself.",
+            "bn": "তাবারী দুই পাঠকে সমান রেখে দেন না। তাঁর কাছে দ্বিতীয়টাই বেশি ঠিক, আর তাঁর যুক্তি কথার ধারাবাহিকতা। ঠিক আগেই আছে, তুমি না থামলে আমি তোমাকে পাথর মারবই। সেটা হুমকি। হুমকির পরে যা মানায় তা হলো শাস্তি নেমে আসার আগেই থেমে যাওয়ার সতর্কবাণী। লম্বা সময় দূরে থাকার হুকুমের কোনো মানে তিনি এখানে দেখেন না। ইবন কাসীর ও কুরতুবী দুজনেই জানান যে তাবারী এটি বেছে নিয়েছেন। নিজেদের কোনো পছন্দ তাঁরা যোগ করেন না।"
+          },
+          {
+            "en": "Yet at-Tabari cites this same clause elsewhere. Explaining the respite of 3:178, he quotes wa-hjurni maliyya and glosses it as a long while. There he brings the phrase in passing, to explain another word; here he argues the question. This article notes both places and goes no further. The choice does change the tone. If maliyya is time, the father shuts the door and means it to stay shut. If it is safety, he is telling his son to get clear before he acts. On both, the son is told to go.",
+            "bn": "তবু অন্য এক জায়গায় তাবারী এই একই কথা উদ্ধৃত করেন। ৩:১৭৮ আয়াতে অবকাশের ব্যাখ্যা দিতে গিয়ে তিনি ওয়াহজুরনী মালিয়্যা আনেন, আর অর্থ করেন লম্বা একটা সময়। সেখানে কথাটা এসেছে প্রসঙ্গক্রমে, অন্য একটা শব্দ বোঝাতে। এখানে তিনি প্রশ্নটা নিয়েই যুক্তি দেন। এ লেখা দুটি জায়গার কথাই জানিয়ে থামছে। তবে কোন পাঠ নেওয়া হলো, তাতে সুর বদলায়। মালিয়্যা সময় হলে বাবা দরজা বন্ধ করছে, আর বন্ধই রাখতে চায়। নিরাপত্তা হলে সে ছেলেকে বলছে, আমি কিছু করে বসার আগেই সরে যাও। দুই পাঠেই ছেলেকে চলে যেতে বলা হচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Silence, Distance, or the House",
+          "bn": "নীরবতা, দূরত্ব, নাকি ঘর ছাড়া"
+        },
+        "p": [
+          {
+            "en": "How far is away? The commentators measure wa-hjurni differently. As-Sa'di reads it as silence: do not speak to me for a long time. Al-Muyassar widens it: go away from me, do not meet me, and do not speak to me. Ibn 'Abbas, in al-Qurtubi and al-Baghawi, has withdraw from me. Ma'arif al-Qur'an takes it as far as the house itself: the father asked him to leave it. So the order may mean a refusal to talk, or the loss of a home.",
+            "bn": "দূরে মানে কত দূরে? ওয়াহজুরনী কথাটা তাফসীরকারেরা একেকজন একেকভাবে মাপেন। সা'দীর কাছে এর অর্থ নীরবতা: লম্বা সময় আমার সঙ্গে কথা বলবে না। মুয়াসসার আরও বাড়ায়: আমার কাছ থেকে চলে যাও, আমার সঙ্গে দেখা কোরো না, কথাও বোলো না। কুরতুবী ও বাগাভীতে ইবন আব্বাসের কথা: আমার কাছ থেকে আলাদা হয়ে যাও। মাআরিফুল কুরআন একে নিয়ে যায় ঘর পর্যন্ত: বাবা তাঁকে বাড়ি ছাড়তে বলেছিল। কাজেই হুকুমটার মানে হতে পারে কথা বন্ধ, হতে পারে ঘর হারানো।"
+          },
+          {
+            "en": "The Qur'an gives the same command elsewhere in another spirit. In 73:10 the Prophet ﷺ is told to be patient over what people say, wa-hjurhum hajran jamila, and to keep away from them graciously. There the distance is joined to patience; here it is joined to a threat. That comparison, too, is this article's own. What the son did with his father's order comes next: peace and a promise in 19:47, his own words of withdrawal in 19:48, and in 19:49 what Allah gave him after he had left. The threat does not have the last word.",
+            "bn": "একই হুকুম কুরআন অন্য জায়গায় দেয় একেবারে ভিন্ন মেজাজে। ৭৩:১০ আয়াতে নবী ﷺ-কে বলা হয়েছে, লোকে যা বলে তাতে সবর করতে, ওয়াহজুরহুম হাজরান জামীলা, আর সুন্দরভাবে তাদের কাছ থেকে দূরে থাকতে। সেখানে দূরত্বের সঙ্গী সবর, এখানে হুমকি। এ তুলনাটাও এ লেখার নিজের। বাবার হুকুম পেয়ে ছেলে কী করলেন, তা আছে পরের আয়াতগুলোয়: ১৯:৪৭ আয়াতে সালাম আর প্রতিশ্রুতি, ১৯:৪৮ আয়াতে তাঁর নিজের মুখে সরে যাওয়ার কথা, আর ১৯:৪৯ আয়াতে সরে যাওয়ার পর আল্লাহ তাঁকে যা দিলেন। হুমকিটাই শেষ কথা হয়ে থাকেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When a Parent Will Not Hear",
+          "bn": "বাবা-মা যখন শুনতে চান না"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith or an occasion of revelation to this verse. Its limits need stating plainly. It describes one father in one story, and it licenses nothing against any living person or community. It is no ground for scorn toward a parent, for guessing at anyone's end, or for cutting a tie. Where parents press a child to associate others with Allah, 31:15 says not to obey them in that, and to keep them company in this world with what is right. The article there takes it up.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে কোনো হাদিস বা নাযিলের প্রেক্ষাপট জুড়ে দেয় না। আয়াতের সীমাটুকু সোজাসুজি বলা দরকার। এটি একটি কাহিনির এক বাবার কথা বলে। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি দেয় না। বাবা-মাকে তাচ্ছিল্য করা, কারও পরিণতি আন্দাজ করা বা সম্পর্ক ছিন্ন করার দলিল এটি নয়। বাবা-মা সন্তানকে শিরকের জন্য চাপ দিলে কী করতে হবে, ৩১:১৫ তা বলে দেয়: সে ব্যাপারে তাঁদের কথা মানা যাবে না, আর দুনিয়ায় তাঁদের সঙ্গে থাকতে হবে সদ্ভাবে। এর আলোচনা আছে সেখানকার লেখায়।"
+          },
+          {
+            "en": "Some readers know this scene from the inside. They spoke with care, and what came back was anger, or silence, or a closed door. A refusal does not prove that the words were wrong; the words refused here were a prophet's. Nor is his patience a demand laid on a child who is being hurt. No one reading this is asked to stay within reach of harm. If home is not safe, getting to safety and telling someone you trust comes first.",
+            "bn": "কোনো কোনো পাঠক এ দৃশ্য ভেতর থেকে চেনেন। তাঁরা দরদ দিয়ে কথা বলেছিলেন, ফিরে এসেছে রাগ, নীরবতা, নয়তো বন্ধ দরজা। কেউ ফিরিয়ে দিলেই প্রমাণ হয় না যে কথাগুলো ভুল ছিল। এখানে যে কথা ফিরিয়ে দেওয়া হলো, তা তো একজন নবীর কথা। আবার যে সন্তান ঘরে আঘাত পাচ্ছে, নবীর এই সবর তার ঘাড়ে চাপানো কোনো দাবিও নয়। ক্ষতির নাগালে থেকে যেতে এখানে কাউকে বলা হচ্ছে না। ঘর নিরাপদ না হলে আগে নিরাপদ জায়গায় যান, আর বিশ্বস্ত কাউকে জানান।"
+          }
+        ]
+      }
+    ]
+  },
   "19:47": {
     "sections": [
       {

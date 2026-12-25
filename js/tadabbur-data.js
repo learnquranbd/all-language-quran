@@ -65607,6 +65607,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah wrongs no one. Whatever we trust in His place cannot turn harm away, and the trusting itself adds to our loss. Run to Him first, and stop wronging your own soul.",
     "lessonBn": "আল্লাহ কারও উপর জুলুম করেন না। তাঁর জায়গায় যার উপরই ভরসা করি, সে বিপদ ঠেকাতে পারে না, উল্টো সেই ভরসাই ক্ষতি বাড়ায়। আগে তাঁর কাছে ছুটুন, আর নিজের উপর জুলুম থামান।"
+  },
+  "19:46": {
+    "reflectionEn": "A son has spoken to his father four times, and each time he began by calling him father. What comes back has none of that warmth: a question, a threat, and an order to stay away. Ibrahim (AS) had only asked why, shared what he knew, and said that he was afraid for him. Sometimes true words, said kindly, still meet a closed door, and the closing does not prove they were wrong. If that door is in your own home, the Qur'an has told a scene like it. It gives no one leave to despise a parent, and it asks no one to stay where they are being harmed. When someone I love turns me away, what do I do with the hurt?",
+    "reflectionBn": "এক ছেলে বাবাকে চারবার কথা বলেছেন, প্রতিবার শুরু করেছেন বাবা বলে ডেকে। যা ফিরে এল, তাতে সেই উষ্ণতার কিছুই নেই: একটা প্রশ্ন, একটা হুমকি, আর দূরে থাকার হুকুম। ইবরাহীম (আঃ) শুধু জানতে চেয়েছিলেন কেন, যা জানেন তা জানিয়েছিলেন, আর বলেছিলেন বাবার জন্য তাঁর ভয় হয়। সত্য কথা দরদ দিয়ে বললেও কখনো কখনো দরজা বন্ধ হয়ে যায়। দরজা বন্ধ হলেই প্রমাণ হয় না যে কথাটা ভুল ছিল। সেই দরজা যদি আপনার নিজের ঘরের হয়, তবে জানুন, এমন এক দৃশ্যের কথা কুরআনও বলেছে। এ আয়াত কাউকে বাবা-মাকে তুচ্ছ করার অনুমতি দেয় না। যেখানে আঘাত আসছে সেখানে পড়ে থাকতেও কাউকে বলে না। প্রিয় মানুষ যখন আমাকে ফিরিয়ে দেয়, কষ্টটা নিয়ে আমি কী করি?",
+    "pointsEn": [
+      "When someone last brought me a hard truth, did I answer what they said, or only how it made me feel?",
+      "Have I ever heard an insult in words that were really spoken out of care for me?",
+      "Whose refusal am I still carrying as proof that I should never have spoken?",
+      "When I am angry with my family, what do I threaten, and what would it cost them if they believed me?",
+      "If someone near me is not safe at home, have I made it easy for them to tell me?"
+    ],
+    "pointsBn": [
+      "শেষবার কেউ যখন আমাকে কঠিন একটা সত্য বলেছিল, আমি কি তার কথার জবাব দিয়েছিলাম, নাকি শুধু নিজের খারাপ লাগার?",
+      "আমার ভালো চেয়ে বলা কোনো কথাকে কি আমি কখনো অপমান ভেবে নিয়েছি?",
+      "কার ফিরিয়ে দেওয়াকে আমি আজও বয়ে বেড়াচ্ছি, যেন সেটাই প্রমাণ যে আমার কিছু বলা উচিত হয়নি?",
+      "পরিবারের উপর রাগ হলে আমি কীসের ভয় দেখাই? তারা সেটা সত্যি ভেবে নিলে তাদের কতটা মূল্য দিতে হবে?",
+      "আমার কাছের কেউ যদি ঘরে নিরাপদ না থাকে, সে কথা আমাকে জানানো কি তার জন্য সহজ করে রেখেছি?"
+    ],
+    "lessonEn": "Even those nearest to you may refuse kind words. That does not prove you were wrong to care. Do not answer with contempt, and do not stay where you are harmed.",
+    "lessonBn": "দরদ দিয়ে বলা কথাও খুব কাছের মানুষ ফিরিয়ে দিতে পারে। তাতে প্রমাণ হয় না যে দরদটা ভুল ছিল। জবাবে তাচ্ছিল্য করবেন না, আর যেখানে আঘাত আসছে সেখানে পড়ে থাকবেন না।"
   }
 };
 
