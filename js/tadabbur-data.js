@@ -62253,6 +62253,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Ask Allah for what is lawful, and leave to Him the outcome you cannot see. Faith is a stronger tie than blood, yet kindness to family is still owed.",
     "lessonBn": "আল্লাহর কাছে হালাল জিনিস চান, আর যে পরিণতি দেখতে পান না তা তাঁর হাতে ছেড়ে দিন। ঈমানের বন্ধন রক্তের বন্ধনের চেয়ে মজবুত, তবু আপনজনের সঙ্গে সদাচরণের দায় থেকেই যায়।"
+  },
+  "12:19": {
+    "reflectionEn": "A caravan stops near a lonely well. One man goes ahead for water, lets down his bucket, and a boy comes up holding on to it. His first words are pure gladness: good news, here is a boy! Before the verse is over, that gladness has shrunk into a secret. The boy is hidden, as goods to be sold. No one in the verse asks whose child he is, or how he came to be there. Then the last words rise above them all: Allah knew well what they were doing. He knew the bucket, the whisper and the plan, and nothing had slipped from His hand. When someone is lifted into my life, do I see a person, or a profit?",
+    "reflectionBn": "নির্জন এক কূপের কাছে কাফেলা থেমেছে। একজন আগে গেছে পানির খোঁজে। সে বালতি নামাল, আর সেই বালতি ধরে উঠে এলেন এক বালক। লোকটির মুখের প্রথম কথায় শুধুই আনন্দ: কী সুখবর, এ তো এক বালক! আয়াত শেষ হওয়ার আগেই সেই আনন্দ গুটিয়ে গিয়ে হয়ে গেল গোপন কথা। বালকটিকে লুকিয়ে ফেলা হলো, বেচার মাল হিসেবে। তিনি কার সন্তান, এখানে এলেন কী করে, আয়াতে কেউ তা জিজ্ঞেস করে না। তারপর শেষ কথাটা সবার উপরে উঠে যায়: তারা যা করছিল, আল্লাহ তা ভালোভাবেই জানতেন। বালতি, ফিসফিস, মতলব, সবই তাঁর জানা ছিল। কিছুই তাঁর হাত থেকে ফসকে যায়নি। কেউ যখন আমার জীবনে উঠে আসে, আমি কি তখন মানুষটাকে দেখি, নাকি লাভটাকে?",
+    "pointsEn": [
+      "Who has come into my life without my looking for them, and have I asked what they need, or only what they can bring me?",
+      "What good news have I gone quiet about, because telling it would mean sharing it?",
+      "Is there someone whose work or weakness I profit from while others are kept from knowing?",
+      "When people decide things about me behind my back, does it steady me that Allah knows what they are doing?",
+      "Which wrong turning in my life later proved to be someone's way out, or my own?"
+    ],
+    "pointsBn": [
+      "না খুঁজতেই কে আমার জীবনে এসে পড়েছে? তার কী দরকার, তা কি জিজ্ঞেস করেছি, নাকি শুধু ভেবেছি সে আমার কী কাজে লাগবে?",
+      "কোন সুখবরটা আমি চেপে গেছি, কারণ বললে ভাগ দিতে হতো?",
+      "এমন কেউ কি আছে, যার খাটুনি বা অসহায়ত্ব থেকে আমি লাভ তুলছি, আর অন্যদের তা জানতে দিচ্ছি না?",
+      "আমার আড়ালে মানুষ যখন আমার ব্যাপারে সিদ্ধান্ত নেয়, তখন আল্লাহ সব জানেন, এ কথা কি আমার মনকে স্থির রাখে?",
+      "আমার জীবনের কোন ভুল মোড়টা পরে কারও মুক্তির পথ হয়েছে, কিংবা আমার নিজের?"
+    ],
+    "lessonEn": "When someone comes into your hands, see a person and never a profit; and when others are deciding about you, remember that Allah knows and has not let go.",
+    "lessonBn": "কেউ আপনার হাতে এসে পড়লে তাকে মানুষ হিসেবে দেখুন, লাভ হিসেবে কখনো নয়। আর অন্যেরা যখন আপনার ব্যাপারে সিদ্ধান্ত নেয়, মনে রাখুন, আল্লাহ জানেন, তিনি আপনাকে ছেড়ে দেননি।"
   }
 };
 

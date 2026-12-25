@@ -1351,6 +1351,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "12:19": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Caravan Off Its Road",
+          "bn": "পথ হারানো এক কাফেলা"
+        },
+        "p": [
+          {
+            "en": "Sixteen Arabic words carry Yusuf (AS) out of the well. In 12:18 the false blood has reached his father; now the telling goes back to the pit. Wa-ja'at sayyara: and a company of travellers came. At-Tabari explains them as people passing along the road, and al-Baghawi says they are called sayyara because they travel through the land. The word was heard before, in 12:10, when a speaker among the brothers proposed that some travellers would pick the boy up. Here the travellers arrive.",
+            "bn": "১৬টি আরবি শব্দে ইউসুফ (আঃ) কূপ থেকে উঠে আসেন। ১২:১৮ আয়াতে মিথ্যা রক্ত পৌঁছে গেছে তাঁর বাবার কাছে। এবার বর্ণনা ফিরে যায় সেই কূপে। ওয়া জা-আত সাইয়ারাহ: আর এক যাত্রীদল এল। তাবারীর ব্যাখ্যায় এরা পথ দিয়ে যাওয়া মুসাফির। বাগাভী বলেন, জমিনে চলাফেরা করে বলেই এদের নাম সাইয়ারা। শব্দটা আগেও শোনা গেছে, ১২:১০ আয়াতে। সেখানে ভাইদের একজন প্রস্তাব দিয়েছিল, কোনো যাত্রীদল ছেলেটিকে তুলে নেবে। এখানে যাত্রীরা সত্যিই এসে হাজির।"
+          },
+          {
+            "en": "Reports differ on where they came from. Al-Qurtubi has them going from al-Sham to Egypt, al-Baghawi from Madyan to Egypt, and as-Sa'di says only that they were bound for Egypt. Al-Qurtubi and al-Baghawi both say they had lost the road, and that the well lay in empty land far from any settlement, used by shepherds and passers-by. Ibn Kathir relates from Abu Bakr ibn 'Ayyash that Yusuf had been in the well for three days. The verse itself gives no route and no number of days.",
+            "bn": "তারা কোথা থেকে আসছিল, তা নিয়ে একাধিক বর্ণনা আছে। কুরতুবীর বর্ণনায় তারা যাচ্ছিল শাম থেকে মিসরে, বাগাভীর বর্ণনায় মাদইয়ান থেকে মিসরে। সা'দী শুধু বলেন, তাদের গন্তব্য ছিল মিসর। কুরতুবী ও বাগাভী দুজনেই বলেন, তারা পথ হারিয়ে ফেলেছিল। কূপটা ছিল লোকালয় থেকে অনেক দূরে, জনমানবহীন এক জায়গায়। রাখাল আর পথচারীরাই সেখানে পানি নিত। ইবন কাসীর আবু বকর ইবন আইয়াশের কথা আনেন যে ইউসুফ (আঃ) কূপে ছিলেন ৩ দিন। আয়াত নিজে কোনো পথের কথা বলে না, দিনের কোনো হিসাবও দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sent Ahead to Find Water",
+          "bn": "পানির খোঁজে যে আগে যায়"
+        },
+        "p": [
+          {
+            "en": "Fa-arsalu waridahum: so they sent their water-drawer. At-Tabari explains the warid as the one who comes to the watering place, his wurud being his arriving at it and entering it. Al-Baghawi describes the task: he goes ahead of the company to the water and gets the ropes and buckets ready. As-Sa'di calls him their forerunner, who scouts out water for them and prepares for them by making the basins ready. He is a man doing ordinary work for others. Some commentators report a name for him; the verse gives none.",
+            "bn": "ফা আরসালূ ওয়ারিদাহুম: তখন তারা তাদের পানি সংগ্রহকারীকে পাঠাল। তাবারীর ব্যাখ্যায় ওয়ারিদ হলো সে, যে পানির ঘাটে আসে। ঘাটে পৌঁছানো আর সেখানে ঢোকাকেই বলে উরূদ। বাগাভী কাজটার বিবরণ দেন: দলের আগে আগে সে পানির কাছে যায়, রশি আর বালতি তৈরি রাখে। সা'দী তাকে বলেন কাফেলার অগ্রগামী। সে সবার জন্য পানির খোঁজ করে, হাউজ ঠিকঠাক করে তাদের জন্য ব্যবস্থা করে রাখে। অন্যদের জন্য রোজকার কাজ করতে যাওয়া সাধারণ এক মানুষ। কোনো কোনো তাফসীরকার তার একটা নাম বর্ণনা করেন, আয়াত কোনো নাম দেয় না।"
+          },
+          {
+            "en": "Al-Qurtubi notices how the sentence shifts. The first verb, came, agrees with the singular word sayyara; the second, they sent, is plural and follows the meaning, since a company is made of people. Then fa-adla dalwah: and he let down his bucket. At-Tabari and al-Baghawi separate two verbs here. Adlaytu is said when you lower the bucket into the well, and dalawtu when you draw with it. The verse uses the first.",
+            "bn": "বাক্যটা কীভাবে বাঁক নেয়, কুরতুবী তা লক্ষ করেন। প্রথম ক্রিয়া 'এল' মিলেছে সাইয়ারা শব্দের সঙ্গে, আর শব্দটি একবচন। দ্বিতীয় ক্রিয়া 'তারা পাঠাল' বহুবচন, তা চলেছে অর্থের দিকে তাকিয়ে, কারণ দল মানেই অনেক মানুষ। এরপর ফা আদলা দালওয়াহ: আর সে তার বালতি নামাল। তাবারী ও বাগাভী এখানে দুটি ক্রিয়া আলাদা করে দেখান। কূপে বালতি নামালে বলা হয় আদলাইতু, আর তা দিয়ে পানি তুললে দালাওতু। আয়াতে এসেছে প্রথমটি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Bucket Brought Up",
+          "bn": "বালতি ধরে যিনি উঠে এলেন"
+        },
+        "p": [
+          {
+            "en": "Between the bucket going down and the shout there is a gap. At-Tabari says so directly: something has been left out, because what is mentioned is enough to point to it. Filled in, it reads: he let down his bucket, Yusuf held on to it and came out, and the man who had lowered it said, good news, this is a boy. Qatada, in at-Tabari, says the boy clung to the bucket; as-Suddi says he held on to the rope. The verse gives only the man's cry, and the listener works out the rescue from it.",
+            "bn": "বালতি নামা আর চিৎকার, এই দুইয়ের মাঝখানে একটা ফাঁক আছে। তাবারী তা সোজাসুজি বলেন: এখানে কিছু কথা ঊহ্য, কারণ যা বলা হয়েছে তা থেকেই বাকিটা বোঝা যায়। ফাঁকটা ভরলে দাঁড়ায়: সে বালতি নামাল, ইউসুফ তা আঁকড়ে ধরে বেরিয়ে এলেন, আর যে বালতি নামিয়েছিল সে বলে উঠল, কী সুখবর, এ তো এক বালক। তাবারীর বর্ণনায় কাতাদা বলেন, বালকটি বালতি আঁকড়ে ধরেছিলেন। সুদ্দী বলেন, ধরেছিলেন রশি। আয়াত শোনায় শুধু লোকটির চিৎকার। উদ্ধারের দৃশ্যটা শ্রোতা সেখান থেকেই বুঝে নেয়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an looks at the same moment from below: Yusuf (AS) saw the bucket as Allah's help coming down, and took hold of the rope. In 12:15, when his brothers had taken him away and agreed on the well, Allah had revealed to him that he would one day tell them of this deed of theirs. The bucket carries no message. It is an ordinary thing, let down by a stranger who does not know anyone is there. Yusuf says nothing in this verse. He holds on, and he is lifted.",
+            "bn": "একই মুহূর্তকে মাআরিফুল কুরআন দেখে নিচের দিক থেকে। ইউসুফ (আঃ) বালতিটাকে দেখলেন আল্লাহর সাহায্য নেমে আসা হিসেবে, আর রশি ধরে ফেললেন। ১২:১৫ আয়াতে, ভাইয়েরা যখন তাঁকে নিয়ে গিয়ে কূপে ফেলতে একমত হলো, আল্লাহ তাঁকে ওয়াহী করেছিলেন যে একদিন তিনি তাদের এই কাজের কথা তাদেরকেই জানাবেন। বালতিতে কোনো বার্তা লেখা নেই। খুব সাধারণ একটা জিনিস। যে অচেনা লোক তা নামাচ্ছে, সে জানেই না নিচে কেউ আছে। এ আয়াতে ইউসুফ (আঃ) কিছুই বলেন না। তিনি শক্ত করে ধরেন, আর উপরে উঠে আসেন।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a hadith that explains this scene. Three of them, al-Qurtubi, al-Baghawi and Ma'arif al-Qur'an, speak of his beauty as he came up and recall the words about half of beauty, which are part of the long Night Journey hadith in Sahih Muslim, number 162. They describe him, not the well. The reflection on 12:31, where the women see him, quotes that line and passes on one explanation of it.",
+            "bn": "এখানে পড়া কোনো তাফসীর এই দৃশ্যের ব্যাখ্যায় কোনো হাদীস আনেনি। কুরতুবী, বাগাভী আর মাআরিফুল কুরআন, এই তিনটি তাফসীর তাঁর উঠে আসার সময়কার সৌন্দর্যের কথা বলে, আর মনে করিয়ে দেয় সৌন্দর্যের অর্ধেক পাওয়ার কথাটি। কথাটি আছে সহীহ মুসলিমের ১৬২ নম্বরে, মিরাজের দীর্ঘ হাদীসে। তাতে তাঁর রূপের বর্ণনা আছে, কূপের ঘটনার কোনো বিবরণ নেই। ১২:৩১ আয়াতে নারীরা তাঁকে দেখে। সেই আয়াতের আলোচনায় লাইনটি উদ্ধৃত হয়েছে, সঙ্গে আছে তার একটি ব্যাখ্যা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Calling Out to Good News",
+          "bn": "সুখবরকেই ডেকে ওঠা"
+        },
+        "p": [
+          {
+            "en": "Qala ya bushra hadha ghulam. These are the only spoken words in the verse. The reciters read the first of them in two ways, and al-Qurtubi sets them out: the people of Madinah and Basra recite ya bushraya, O my good news, and the people of Kufa ya bushra, O good news. Al-Muyassar gives the mood of the moment: the water-drawer was glad and delighted to have found a boy, and said that this was a precious boy.",
+            "bn": "কালা ইয়া বুশরা হাযা গুলাম। গোটা আয়াতে মুখের কথা বলতে এটুকুই। প্রথম শব্দটি কারীরা দুইভাবে পড়েন, কুরতুবী তা দেখিয়ে দেন। মদীনা ও বসরার কারীরা পড়েন ইয়া বুশরায়া, ও আমার সুখবর। কুফার কারীরা পড়েন ইয়া বুশরা, ও সুখবর। মুহূর্তটার আমেজ ধরে দেয় মুয়াসসার: বালক খুঁজে পেয়ে লোকটি খুশিতে ভরে উঠল, বলল, এ তো এক অমূল্য বালক।"
+          },
+          {
+            "en": "How can anyone call out to good news, as if it could hear? Al-Qurtubi explains: O good news, this is your time and your season. Calling it like this, he says, is stronger than saying I am glad, just as people say ya 'ajabah, O wonder, this day is yours, so be present. He gives this as Sibawayh's view, and its purpose is to share the news with those standing there.",
+            "bn": "সুখবর কি শুনতে পায় যে তাকে ডাকা যাবে? কুরতুবী বুঝিয়ে বলেন: ও সুখবর, এই তো তোমার সময়, এই তো তোমার ক্ষণ। তাঁর মতে, 'আমি খুশি হয়েছি' বলার চেয়ে এভাবে ডাকার জোর বেশি। যেমন বলা হয় ইয়া আজাবাহ, ও বিস্ময়, আজ তোমারই দিন, হাজির হও। এটিকে তিনি সীবাওয়াইহের মত হিসেবে আনেন। এ ডাকের উদ্দেশ্য, পাশে যারা আছে তাদের খবরটা জানানো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Was Bushra a Companion's Name?",
+          "bn": "বুশরা কি কোনো সঙ্গীর নাম?"
+        },
+        "p": [
+          {
+            "en": "The shorter reading, ya bushra, left room for a second sense, and at-Tabari sets out both. Qatada says the man was giving his companions good news, and they rejoiced over the boy when they brought him out. As-Suddi says he was calling a companion named Bushra. At-Tabari allows that this reading can carry either: a man's name, as in O Zayd, or good news the speaker means as his own while leaving my unspoken, as Arabs say ya nafsu sbiri, O soul, be patient.",
+            "bn": "ছোট পাঠটি, অর্থাৎ ইয়া বুশরা, আরেকটি অর্থের সুযোগ রেখে দেয়। তাবারী দুটি অর্থই তুলে ধরেন। কাতাদা বলেন, লোকটি সঙ্গীদের সুখবর দিচ্ছিল, আর বালকটিকে বের করে আনার পর তারা তাঁকে নিয়ে আনন্দ করল। সুদ্দী বলেন, সে তার এক সঙ্গীকে ডাকছিল, যার নাম ছিল বুশরা। তাবারীর মতে, এ পাঠে দুটি অর্থই চলে। হয় এটি কোনো মানুষের নাম, যেমন কেউ ডাকে, ও যায়েদ। নয়তো নিজেরই সুখবর, শুধু 'আমার' শব্দটা মুখে আনা হয়নি। আরবরা যেমন বলে ইয়া নাফসুসবিরী, ও মন, সবর করো।"
+          },
+          {
+            "en": "Others weigh the two. An-Nahhas, in al-Qurtubi, finds Qatada's view more fitting, because the Qur'an seldom names people and usually refers to them indirectly. Al-Qurtubi calls the sense of gladness more correct, since a personal name would not be joined to my, as it is in the longer reading. Ibn Kathir finds as-Suddi's view strange: no one explained the reading this way before him, except in a report from Ibn 'Abbas (RA). He takes the shorter reading back to the meaning of the longer one.",
+            "bn": "অন্যরা দুটি মতের ওজন করেন। কুরতুবীর বর্ণনায় নাহহাসের কাছে কাতাদার কথাই বেশি মানানসই, কারণ কুরআন কদাচিৎ কারও নাম নেয়, সাধারণত ইঙ্গিতেই মানুষের কথা বলে। কুরতুবীও আনন্দের অর্থটিকে বেশি সঠিক বলেন। কারণ এটি কারও নাম হলে এর সঙ্গে 'আমার' জুড়ত না, অথচ লম্বা পাঠে তা জুড়েছে। ইবন কাসীরের কাছে সুদ্দীর মতটি অদ্ভুত। ইবন আব্বাস (রাঃ)-এর একটি বর্ণনা ছাড়া তাঁর আগে কেউ এ পাঠের এমন ব্যাখ্যা দেননি। ছোট পাঠটিকে তিনি লম্বা পাঠের অর্থেই ফিরিয়ে নেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kept From the Other Travellers",
+          "bn": "কাফেলার বাকিদের কাছে গোপন"
+        },
+        "p": [
+          {
+            "en": "Then the joy goes quiet. Wa-asarruhu bida'a: and they hid him as merchandise. Who are they? The commentators differ. Several take them to be the water-drawer and those with him. Mujahid, in several of at-Tabari's chains, says the owner of the bucket and his party told their companions that the boy was only goods entrusted to them, fearing that the others would want a share if they learned his price. Ibn Kathir gives this view first, and al-Muyassar explains the verse by it alone.",
+            "bn": "এরপর আনন্দটা চুপ হয়ে যায়। ওয়া আসাররূহু বিদাআহ: আর তারা তাঁকে লুকিয়ে ফেলল পণ্য হিসেবে। এই 'তারা' কারা? এখানে তাফসীরকারদের মত আলাদা। কয়েকজনের মতে, পানি সংগ্রহকারী আর তার সঙ্গের লোকেরা। তাবারীর কয়েকটি সনদে মুজাহিদ বলেন, বালতির মালিক ও তার সঙ্গীরা কাফেলার অন্যদের বলেছিল, এ তো অন্যের মাল, আমাদের হাতে দেওয়া হয়েছে মাত্র। তাদের ভয় ছিল, দাম জানলে অন্যেরা ভাগ চাইবে। ইবন কাসীর এ মতটিই আগে আনেন, আর মুয়াসসার শুধু এ মত ধরেই আয়াতের ব্যাখ্যা করে।"
+          },
+          {
+            "en": "As-Suddi's account includes a purchase. Two men had bought him, and were afraid that if they said so, their fellow travellers would ask for a share. So they agreed on an answer: these are goods the people of the water have sent with us. At-Tabari chooses this view, that the drawer and his party hid him from the rest. His reason is the order of the words. The clause comes straight after the news of the drawer, so it is more likely to be about him than about someone unconnected to that news.",
+            "bn": "সুদ্দীর বর্ণনায় একটা কেনার কথাও আছে। দুজন লোক তাঁকে কিনেছিল। তাদের ভয় ছিল, এ কথা বললে সফরসঙ্গীরা ভাগ চাইবে। তাই তারা একটা জবাব ঠিক করে রাখল: এ হলো পানির ধারের লোকদের মাল, আমাদের হাতে পাঠিয়েছে। পানি সংগ্রহকারী আর তার সঙ্গীরা কাফেলার বাকিদের কাছ থেকে তাঁকে লুকিয়েছিল, তাবারী এই মতটিই বেছে নেন। তাঁর যুক্তি কথার ক্রম। বাক্যটি এসেছে পানি সংগ্রহকারীর খবরের ঠিক পরেই। তাই কথাটা এই লোকটিকে নিয়ে হওয়াই বেশি স্বাভাবিক, ওই খবরের সঙ্গে যার কোনো যোগ নেই এমন কাউকে নিয়ে নয়।"
+          },
+          {
+            "en": "Two other reports in at-Tabari stay close to this. In one, Mujahid says the traders hid him from each other; in the other, Qatada says that what they hid was his sale. As-Sa'di, commenting on this verse and 12:20 together, says that when the travellers found him they resolved to keep his affair secret and count him among the goods they carried, until his brothers came. On the view at-Tabari chooses, what one man had just called out to his companions was soon being kept from the rest of the caravan.",
+            "bn": "তাবারীর আরও দুটি বর্ণনা এর কাছাকাছি। একটিতে মুজাহিদ বলেন, ব্যবসায়ীরা তাঁকে একে অন্যের কাছ থেকে লুকিয়েছিল। অন্যটিতে কাতাদা বলেন, তারা যা লুকিয়েছিল তা হলো তাঁর বিক্রির কথা। সা'দী এই আয়াত আর ১২:২০ আয়াতের ব্যাখ্যা একসঙ্গে করেন। তিনি বলেন, যাত্রীরা তাঁকে পেয়ে ঠিক করল ব্যাপারটা গোপন রাখবে, তাঁকে নিজেদের সঙ্গের মালপত্রের মধ্যেই ধরবে। এভাবেই চলল, যতক্ষণ না তাঁর ভাইয়েরা এল। তাবারীর বেছে নেওয়া মতে, একজন যে খবর এইমাত্র সঙ্গীদের ডেকে শোনাল, একটু পরেই তা কাফেলার বাকিদের কাছ থেকে লুকানো হচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Or Hidden by His Brothers?",
+          "bn": "নাকি লুকিয়েছিল ভাইয়েরাই?"
+        },
+        "p": [
+          {
+            "en": "Another report hands the verb to the brothers. Through al-'Awfi, at-Tabari and Ibn Kathir carry from Ibn 'Abbas (RA) that they hid his affair and concealed that he was their brother, while Yusuf (AS) kept silent about himself for fear that they would kill him. They told the water-drawer about him, the man called out to his companions, and the brothers sold him. Al-Qurtubi, listing whom they may refer to, puts the brothers first, then the traders who bought him, then the drawer and his companions.",
+            "bn": "আরেকটি বর্ণনায় লুকানোর কাজটা ভাইদের। আওফীর সূত্রে তাবারী ও ইবন কাসীর ইবন আব্বাস (রাঃ) থেকে আনেন: ভাইয়েরা তাঁর ব্যাপারটা গোপন করল, তিনি যে তাদের ভাই তা চেপে গেল। আর ইউসুফ (আঃ) নিজের পরিচয় নিয়ে চুপ থাকলেন, কারণ ভয় ছিল তারা তাঁকে মেরে ফেলবে। তারা পানি সংগ্রহকারীকে তাঁর কথা বলল, সে সঙ্গীদের ডেকে জানাল, আর ভাইয়েরা তাঁকে বেচে দিল। 'তারা' বলতে কাদের বোঝাতে পারে, সেই তালিকায় কুরতুবী আগে রাখেন ভাইদের, তারপর যে ব্যবসায়ীরা তাঁকে কিনেছিল, তারপর পানি সংগ্রহকারী ও তার সঙ্গীদের।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an keeps both possibilities. The man cried out in surprise, then on second thought decided to hide the boy and sell him later for good money; or the brothers, by concealing the truth, made him into merchandise themselves. This article settles nothing between the reports. The verse says that he was hidden, and as what; it does not say who they were.",
+            "bn": "মাআরিফুল কুরআন দুটি সম্ভাবনাই রাখে। হয় লোকটি প্রথমে অবাক হয়ে চেঁচিয়ে উঠেছিল, তারপর ভেবেচিন্তে ঠিক করল, ছেলেটিকে লুকিয়ে রেখে পরে ভালো দামে বেচবে। নয়তো ভাইয়েরাই সত্য গোপন করে তাঁকে পণ্য বানিয়েছিল। এ লেখা বর্ণনাগুলোর মধ্যে কোনো ফয়সালা করছে না। আয়াত বলে, তাঁকে লুকানো হয়েছিল, আর কী হিসেবে লুকানো হয়েছিল। কারা লুকিয়েছিল, তা বলে না।"
+          },
+          {
+            "en": "On every view, people treated a free child as goods. The next verse, 12:20, adds that the price was small, and the reflection on 12:10 records al-Qurtubi's principle that a foundling is presumed free. The label of merchandise belonged to those who used it, not to him. The verse describes what these brothers and these travellers did. It licenses nothing against any living person, people or trade, and it gives no one leave to treat a human being this way.",
+            "bn": "যে মতই ধরা হোক, একদল মানুষ এক স্বাধীন শিশুর সঙ্গে মালপত্রের মতো আচরণ করেছে। পরের আয়াত ১২:২০ যোগ করে, দামটা ছিল সামান্য। আর ১২:১০ আয়াতের আলোচনায় কুরতুবীর বলা নীতিটি আছে: কুড়িয়ে পাওয়া শিশুকে স্বাধীন বলেই ধরা হয়। পণ্যের তকমাটা যারা লাগিয়েছিল, সেটা তাদেরই, তাঁর নয়। আয়াতটি বর্ণনা করে এই ভাইয়েরা আর এই যাত্রীরা কী করেছিল। আজকের কোনো মানুষ, জাতি বা পেশার বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। কোনো মানুষের সঙ্গে এমন আচরণ করার ছাড়ও কাউকে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hidden From Men, Known to Allah",
+          "bn": "মানুষের আড়ালে, আল্লাহর জানায়"
+        },
+        "p": [
+          {
+            "en": "Wa-llahu 'alimun bima ya'malun: and Allah knew well what they were doing. At-Tabari takes this to cover those who sold Yusuf and those who bought him; nothing of it was hidden from Him. He left it unchanged so that His decree, already in His knowledge, would run its course, and to show Yusuf, his brothers and his father His power in it. Ibn Kathir agrees that He could have changed it, but had a wisdom and a prior decree, and adds words from 7:54: His are the creation and the command.",
+            "bn": "ওয়াল্লাহু আলীমুম বিমা ইয়া'মালূন: তারা যা করছিল, আল্লাহ তা ভালোভাবেই জানতেন। তাবারীর মতে, যারা ইউসুফকে বেচেছিল আর যারা কিনেছিল, কথাটা তাদের সবাইকে নিয়ে। এর কিছুই আল্লাহর কাছে গোপন ছিল না। তবু তিনি তা বদলে দেননি, যাতে তাঁর জ্ঞানে আগে থেকেই থাকা ফয়সালা কার্যকর হয়, আর যাতে ইউসুফ, তাঁর ভাইয়েরা ও তাঁর বাবা এর মধ্যে আল্লাহর কুদরত দেখতে পান। ইবন কাসীরও বলেন, আল্লাহ তা বদলে দিতে পারতেন। কিন্তু এর পেছনে ছিল তাঁর হিকমত আর আগে থেকে ঠিক করা তাকদীর। এর সঙ্গে তিনি জুড়ে দেন ৭:৫৪ আয়াতের কথা: সৃষ্টি তাঁরই, আদেশও তাঁরই।"
+          },
+          {
+            "en": "Both then turn to the Prophet Muhammad ﷺ. At-Tabari calls the sentence a reminder and a comfort for what he met from idolaters among his own relatives. Allah's leaving things as they were, he explains, was not because Yusuf was of little worth to Him, and neither was it so with the Prophet ﷺ. Ibn Kathir hears a promise as well: a respite for those who harmed him, then the outcome in his favour, as it was for Yusuf over his brothers. A wrong that is not stopped at once has not gone unseen.",
+            "bn": "এরপর দুজনেই ফেরেন নবী মুহাম্মাদ ﷺ-এর দিকে। তাবারীর কাছে এ বাক্য এক স্মরণ, এক সান্ত্বনাও। নিজের আত্মীয়দের মধ্যে যারা মুশরিক ছিল, তাদের কাছ থেকে তিনি যে কষ্ট পাচ্ছিলেন, এ সান্ত্বনা তারই জন্য। তাবারী বুঝিয়ে বলেন, আল্লাহ ব্যাপারটা যেমন ছিল তেমন রেখে দিয়েছিলেন, তার কারণ এই নয় যে ইউসুফ তাঁর কাছে তুচ্ছ ছিলেন। নবী ﷺ-এর বেলাতেও তা নয়। ইবন কাসীর এখানে একটা ওয়াদাও শোনেন: যারা তাঁকে কষ্ট দেয় তাদের কিছু অবকাশ, তারপর শেষ পরিণাম তাঁরই পক্ষে, যেমন হয়েছিল ভাইদের বিপরীতে ইউসুফের বেলায়। যে অন্যায় সঙ্গে সঙ্গে থামানো হয়নি, তা অদেখা থেকে যায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Accident at the Well",
+          "bn": "কূপের ধারে কিছুই দৈবাৎ নয়"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an opens its comment here with the thought that there is no accident in what Allah arranges. A caravan lost its usual road, reached that exact spot, and sent its man to that deserted well. People call such a chain of events chance. But it was the Creator and Protector of Yusuf (AS), it says, who moved the caravan off its route and brought it there, and it cites 85:16: He does whatever He wills. The travellers' wrong turning was the boy's way out.",
+            "bn": "মাআরিফুল কুরআন এ আয়াতের আলোচনা শুরুই করে এই কথা দিয়ে যে আল্লাহর ব্যবস্থাপনায় দৈবাৎ বলে কিছু নেই। এক কাফেলা চেনা পথ হারাল, এসে পৌঁছাল ঠিক ওই জায়গায়, আর লোক পাঠাল ঠিক ওই পরিত্যক্ত কূপেই। এমন একের পর এক ঘটনাকে মানুষ বলে কাকতালীয়। অথচ মাআরিফের কথায়, ইউসুফ (আঃ)-এর স্রষ্টা ও রক্ষকই কাফেলাকে পথ থেকে সরিয়ে সেখানে এনেছিলেন। সঙ্গে আনে ৮৫:১৬ আয়াত: তিনি যা চান তা-ই করেন। যাত্রীদের কাছে যা ছিল ভুল মোড়, বালকটির জন্য তা-ই ছিল বেরিয়ে আসার পথ।"
+          },
+          {
+            "en": "The reflection on 12:21 follows this thread to the words that Allah prevails over His affair. The lesson here is closer to hand. One bucket brought these travellers a joy, and with it a test of what they would do next. We too are handed people we did not look for: a child, a worker, a stranger in trouble. We can ask what they are worth to us, or who they are and what they need. And whoever is waiting at the bottom of something may hold on to the last words of this verse: Allah knows.",
+            "bn": "আল্লাহ তাঁর কাজে জয়ী, ১২:২১ আয়াতের আলোচনা এই সূত্র ধরে সেই কথায় পৌঁছায়। এখানকার শিক্ষা আরও হাতের কাছের। একটা বালতি এই যাত্রীদের এনে দিল আনন্দ, আর সঙ্গে এক পরীক্ষা: এবার তারা কী করবে? আমাদের হাতেও এমন মানুষ এসে পড়ে, যাদের আমরা খুঁজিনি। কোনো শিশু, কোনো কর্মচারী, বিপদে পড়া কোনো অচেনা লোক। আমরা হিসাব করতে পারি, একে দিয়ে আমার কী লাভ। আবার জানতে চাইতে পারি, মানুষটা কে, তার কী দরকার। আর যে এখন কোনো গভীর গর্তের তলায় অপেক্ষা করছে, সে আয়াতের শেষ কথাটা আঁকড়ে ধরতে পারে: আল্লাহ জানেন।"
+          }
+        ]
+      }
+    ]
+  },
   "12:21": {
     "sections": [
       {
