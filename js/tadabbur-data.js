@@ -65189,6 +65189,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Tend what is inside you as carefully as what people see and hear, and leave the judging of other hearts to Allah, who alone knows them.",
     "lessonBn": "মানুষ আপনার যা দেখে আর শোনে, তার যেমন যত্ন নেন, ভেতরটারও তেমনি যত্ন নিন। আর অন্যের অন্তরের বিচার ছেড়ে দিন আল্লাহর হাতে, অন্তরের খবর কেবল তিনিই জানেন।"
+  },
+  "46:31": {
+    "reflectionEn": "They have told their people what the Book is. Now they ask for something: answer the one who calls to Allah, and believe in him. In return they name two promises, that He will forgive you and that He will keep you from a painful punishment. One early explanation stays with me: once you turn back, He covers your sins and does not shame you with them on the Last Day. The caller wants nothing for himself. He calls only to his Lord, and all the gain belongs to whoever answers. I know the call. I know, too, what I would hate to see uncovered. So why do I delay? And when I invite someone else, do they see an open door, or only my wish to be right?",
+    "reflectionBn": "কিতাবটি কী, তা তারা নিজেদের লোকদের বলে ফেলেছে। এবার কিছু চাইছে: আল্লাহর দিকে যিনি ডাকেন, তাঁর ডাকে সাড়া দাও, তাঁর প্রতি ঈমান আনো। বদলে শোনাচ্ছে দুটি প্রতিশ্রুতি: তিনি তোমাদের মাফ করবেন, আর যন্ত্রণাদায়ক আযাব থেকে বাঁচাবেন। সেই মাফের একটা পুরনো ব্যাখ্যা মনে গেঁথে থাকে। ফিরে এলে তিনি গুনাহ ঢেকে দেন, শেষ দিনে তা দিয়ে লজ্জা দেন না। যিনি ডাকছেন, নিজের জন্য তিনি কিছু চান না। ডাকেন শুধু তাঁর রবের দিকে, আর লাভের সবটুকু যে সাড়া দেয় তার। ডাকটা আমি চিনি। কোন কথা ফাঁস হলে মুখ দেখাতে পারব না, তা-ও জানি। তাহলে দেরি করছি কেন? আর আমি যখন অন্য কাউকে ডাকি, সে কি একটা খোলা দরজা দেখতে পায়, নাকি শুধু আমার নিজেকে ঠিক প্রমাণ করার ইচ্ছা?",
+    "pointsEn": [
+      "Which call from Allah have I understood perfectly well and still not answered?",
+      "What am I carrying that I would dread to have uncovered, and have I turned back to the One who covers it?",
+      "When I invite someone to good, is there anything in it for me: praise, control, or the pleasure of being right?",
+      "Do I speak to people as my own, giving them a reason and some hope before I ask anything of them?",
+      "Is there a person I owe something to, whose right I should return while I am asking Allah to forgive me?"
+    ],
+    "pointsBn": [
+      "আল্লাহর কোন ডাকটা আমি ভালো করেই বুঝেছি, অথচ আজও সাড়া দিইনি?",
+      "কোন জিনিস বয়ে বেড়াচ্ছি, যা ফাঁস হওয়ার কথা ভাবলেই ভয় লাগে? যিনি ঢেকে রাখেন, তাঁর দিকে কি ফিরেছি?",
+      "কাউকে ভালোর দিকে ডাকার সময় তাতে আমার নিজের কোনো স্বার্থ কি মিশে থাকে: প্রশংসা, কর্তৃত্ব, কিংবা নিজে ঠিক হওয়ার আনন্দ?",
+      "মানুষের কাছে কিছু চাওয়ার আগে আমি কি তাদের আপন ভেবে কথা বলি, একটা কারণ আর একটু আশা দিই?",
+      "এমন কেউ কি আছে যার কাছে আমি দেনাদার? আল্লাহর কাছে মাফ চাওয়ার সঙ্গে সঙ্গে যার হকটা ফিরিয়ে দেওয়া দরকার?"
+    ],
+    "lessonEn": "Answer the one who calls to Allah and turn back while forgiveness is offered, and when you invite others, lead with hope and want nothing for yourself.",
+    "lessonBn": "আল্লাহর দিকে যিনি ডাকেন তাঁর ডাকে সাড়া দিন, ক্ষমার সুযোগ থাকতেই ফিরে আসুন। আর অন্যকে ডাকলে আশার কথা আগে বলুন, নিজের জন্য কিছু চাইবেন না।"
   }
 };
 

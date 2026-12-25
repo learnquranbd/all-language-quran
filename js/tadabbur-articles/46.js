@@ -2743,6 +2743,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "46:31": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Request After the Reason",
+          "bn": "আগে কারণ, তারপর অনুরোধ"
+        },
+        "p": [
+          {
+            "en": "Ya qawmana ajibu da'iya Allahi wa aminu bihi: O our people, answer the caller of Allah and believe in him. The listeners of 46:29 are still speaking, and they open with the same address they used in 46:30. At-Tabari introduces the words as Allah's report of what this band of jinn said to their own kind. Two things are asked, to answer and to believe. Two things are promised in return, forgiveness of sins and shelter from a painful punishment.",
+            "bn": "ইয়া কাওমানা আজীবূ দাঈয়াল্লাহি ওয়া আমিনূ বিহী: হে আমাদের সম্প্রদায়, আল্লাহর দিকে যিনি ডাকেন তাঁর ডাকে সাড়া দাও, আর তাঁর প্রতি ঈমান আনো। ৪৬:২৯ আয়াতের সেই শ্রোতারাই এখনো কথা বলছে। ৪৬:৩০ আয়াতে যে সম্বোধনে তারা শুরু করেছিল, এখানেও সেই একই সম্বোধন। তাবারী কথাগুলোর পরিচয় দেন এভাবে: জিনদের এই দলটি নিজেদের জাতিকে যা বলেছিল, আল্লাহ তা জানাচ্ছেন। চাওয়া হয়েছে দুটি জিনিস: সাড়া দেওয়া আর ঈমান আনা। বিনিময়ে কথা দেওয়া হয়েছে দুটি: গুনাহ মাফ, আর যন্ত্রণাদায়ক আযাব থেকে আশ্রয়।"
+          },
+          {
+            "en": "As-Sa'di notices where the request falls. When they had praised the Qur'an and made clear its place and its rank, he says, they called their people to faith in it. The reflection on 46:30 follows that description of the Book. Here the speech turns from what the Book is to what its hearers should do about it. It comes from their own, after a reason has been given, and it says straight away what whoever accepts will receive.",
+            "bn": "অনুরোধটা কোন জায়গায় এসেছে, সা'দী তা খেয়াল করেন। তিনি বলেন, কুরআনের প্রশংসা করে, তার স্থান আর মর্যাদা বুঝিয়ে দিয়ে তবেই তারা সম্প্রদায়কে এর প্রতি ঈমান আনতে ডাকল। কিতাবের সেই বর্ণনা আছে ৪৬:৩০ আয়াতের আলোচনায়। এখানে কথা মোড় নেয়। কিতাবটি কী, তা বলা হয়ে গেছে, এবার শুনে কী করতে হবে। এ ডাক দিচ্ছে আপনজনেরা, কারণটা আগে জানিয়ে। আর যে সাড়া দেবে সে কী পাবে, সেটাও সঙ্গে সঙ্গে বলে দিচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Calls Only to His Lord",
+          "bn": "যিনি ডাকেন শুধু রবের দিকে"
+        },
+        "p": [
+          {
+            "en": "Who is da'iya Allah, the caller of Allah? Al-Qurtubi and al-Baghawi answer with a name: Muhammad ﷺ. At-Tabari gives the command in full: answer the Messenger of Allah, Muhammad ﷺ, in what he calls you to of obedience to Allah. The Muyassar words it almost the same way. So the answer asked for is more than a polite reply to a speaker; it is taking up what he calls to. The title returns in the warning of 46:32, where more is said about the call.",
+            "bn": "দাঈয়াল্লাহ, আল্লাহর দিকে আহ্বানকারী, তিনি কে? কুরতুবী আর বাগাভী নাম ধরেই জবাব দেন: মুহাম্মাদ ﷺ। তাবারী নির্দেশটি পুরো খুলে বলেন: আল্লাহর রাসূল মুহাম্মাদ ﷺ আল্লাহর আনুগত্যের যে ডাক দিচ্ছেন, তাতে সাড়া দাও। মুয়াসসারের ভাষাও প্রায় একই। তাই যে সাড়া চাওয়া হচ্ছে, তা বক্তার কথায় ভদ্রতা করে মাথা নাড়া নয়। তিনি যেদিকে ডাকছেন, সেদিকে এগিয়ে যাওয়াই সাড়া। ৪৬:৩২ আয়াতের সতর্কবাণীতে একই উপাধি আবার আসে, এই ডাকের কথা সেখানে আরও আছে।"
+          },
+          {
+            "en": "As-Sa'di hears something in the title itself. The caller of Allah, he explains, is the one who calls only to his Lord. He does not call you to some aim of his own, nor to a desire. He calls you to your Lord, so that He may reward you and remove from you every evil and every hateful thing. This, as-Sa'di continues, is why they went on to speak of forgiveness and protection. Read this way, the promises say something about the caller too: all the gain he speaks of belongs to the one who answers.",
+            "bn": "উপাধিটির ভেতরেই সা'দী একটা কথা শুনতে পান। তাঁর ব্যাখ্যায় আল্লাহর আহ্বানকারী তিনি, যিনি শুধু নিজের রবের দিকেই ডাকেন। নিজের কোনো মতলবের দিকে তিনি তোমাদের ডাকেন না, খেয়ালখুশির দিকেও না। ডাকেন তোমাদের রবের দিকে, যেন তিনি তোমাদের সওয়াব দেন আর সব অকল্যাণ ও অপছন্দের জিনিস তোমাদের থেকে সরিয়ে দেন। সা'দী বলেন, এ কারণেই তারা এরপর ক্ষমা আর আশ্রয়ের কথা তুলেছে। এভাবে পড়লে প্রতিশ্রুতি দুটি আহ্বানকারী সম্পর্কেও কিছু বলে: যে লাভের কথা তিনি শোনান, তার সবটাই তার, যে সাড়া দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Messenger, Two Kinds",
+          "bn": "দুই জাতির এক রাসূল"
+        },
+        "p": [
+          {
+            "en": "If jinn tell jinn to answer Muhammad ﷺ, then he was sent to them as well. Al-Qurtubi and Ibn Kathir draw this from the verse, and al-Baghawi says the same. Ibn Kathir gives the grounds: he called both kinds to Allah, and he recited to the jinn the surah that addresses the two together, with their duties, the promise made to them and the threat, and that is Surat ar-Rahman. Al-Qurtubi and al-Baghawi add a remark of Muqatil, that Allah sent no prophet to jinn and humans together before him.",
+            "bn": "জিনেরা যখন জিনদের বলে মুহাম্মাদ ﷺ-এর ডাকে সাড়া দিতে, তখন বোঝা যায় তিনি তাদের কাছেও প্রেরিত। কুরতুবী ও ইবন কাসীর আয়াত থেকেই এ কথা বের করেন, বাগাভীও একই কথা বলেন। ইবন কাসীর ভিত্তিটাও বলেন। নবী ﷺ দুই জাতিকেই আল্লাহর দিকে ডেকেছেন। আর জিনদের সামনে পড়েছেন সেই সূরা, যেখানে দুই দলকে একসঙ্গে সম্বোধন করা হয়েছে, আছে তাদের দায়িত্ব, তাদের জন্য ওয়াদা আর হুঁশিয়ারি। সেটি সূরা আর-রহমান। কুরতুবী ও বাগাভী মুকাতিলের একটি কথাও আনেন: তাঁর আগে আল্লাহ কোনো নবীকে জিন ও মানুষ দুই জাতির কাছে পাঠাননি।"
+          },
+          {
+            "en": "Al-Qurtubi supports Muqatil with a hadith of Jabir (RA) in Sahih Muslim (521), on five things given to the Prophet ﷺ and to no one before him. One of the five is that each prophet was sent to his own people, and he to every red and black, which Mujahid explains as jinn and humans. Its wording is given in the reflections on 25:1 and 72:13. Al-Qurtubi and al-Baghawi also relay from Ibn 'Abbas (RA), naming no collection, that some seventy of their people answered, which is only mentioned here.",
+            "bn": "মুকাতিলের কথার পক্ষে কুরতুবী সহীহ মুসলিমের (৫২১) একটি হাদীস আনেন, জাবির (রাঃ) থেকে। তাতে আছে নবী ﷺ-কে দেওয়া পাঁচটি জিনিসের কথা, যা তাঁর আগে কেউ পাননি। পাঁচটির একটি হলো, অন্য নবীরা প্রেরিত হতেন নিজ নিজ জাতির কাছে, আর তিনি প্রত্যেক লাল ও কালোর কাছে। মুজাহিদ এর অর্থ করেন জিন ও মানুষ। হাদীসের ভাষ্য আছে ২৫:১ ও ৭২:১৩ আয়াতের আলোচনায়। কুরতুবী ও বাগাভী ইবন আব্বাস (রাঃ) থেকে আরেকটি বর্ণনাও আনেন, কোনো সংকলনের নাম ছাড়া: তাদের সম্প্রদায়ের জনা সত্তর সাড়া দিয়েছিল। সেটি এখানে শুধু উল্লেখ করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Believe in Him: In Whom?",
+          "bn": "তাঁর প্রতি ঈমান, কার প্রতি?"
+        },
+        "p": [
+          {
+            "en": "Wa aminu bihi: and believe in him. Al-Qurtubi gives two readings of the pronoun. The first, which he states as his own explanation, is the caller, Muhammad ﷺ. The second he passes on with the words it is said: the pronoun means Allah, because the words that follow are He will forgive you of your sins. Forgiving belongs to Allah, so on this view the believing is directed to Him too. At-Tabari and the Muyassar follow the first reading.",
+            "bn": "ওয়া আমিনূ বিহী: আর তাঁর প্রতি ঈমান আনো। এই 'তাঁর' বলতে কাকে বোঝায়, কুরতুবী দুটি পাঠ দেন। প্রথমটি তিনি নিজের ব্যাখ্যা হিসেবেই বলেন: আহ্বানকারীর প্রতি, অর্থাৎ মুহাম্মাদ ﷺ-এর প্রতি। দ্বিতীয়টি আনেন 'বলা হয়' কথাটি দিয়ে: আল্লাহর প্রতি, কারণ ঠিক এরপরই আছে, তিনি তোমাদের গুনাহ মাফ করবেন। মাফ করার মালিক আল্লাহ, তাই এ মতে ঈমানের কথাটাও তাঁর দিকেই ফেরে। তাবারী ও মুয়াসসার চলেন প্রথম পাঠে।"
+          },
+          {
+            "en": "At-Tabari gives that belief its content. Believe him, he writes, in what he has brought to you and to his own people of Allah's command and prohibition, and in whatever else he has called you to hold true. The Muyassar joins the deed to the belief: believe him, and act on what he brought you. At the end of his comment at-Tabari names the two together, faith in Allah and in His caller. In those closing words the two readings meet. Whoever believes the caller has believed Allah, to whom he calls.",
+            "bn": "সেই ঈমানে কী কী থাকবে, তাবারী তা বলে দেন। তিনি তোমাদের কাছে আর নিজের জাতির কাছে আল্লাহর যে আদেশ ও নিষেধ এনেছেন, তাতে তাঁকে বিশ্বাস করো। আর যা কিছু সত্য বলে মানতে তিনি ডেকেছেন, তাতেও। মুয়াসসার ঈমানের সঙ্গে আমলও জুড়ে দেয়: তাঁকে সত্য বলে মানো, আর তিনি যা এনেছেন সে অনুযায়ী আমল করো। মন্তব্যের শেষে তাবারী দুটিকে একসঙ্গে বলেন: আল্লাহর প্রতি আর তাঁর আহ্বানকারীর প্রতি ঈমান। তাঁর এই শেষ কথায় দুই পাঠ এসে মেলে। আহ্বানকারীকে যে বিশ্বাস করল, সে আল্লাহকেও বিশ্বাস করল, যাঁর দিকে তিনি ডাকেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sins Covered, Not Exposed",
+          "bn": "গুনাহ ঢাকা থাকবে, ফাঁস নয়"
+        },
+        "p": [
+          {
+            "en": "Yaghfir lakum min dhunubikum: He will forgive you of your sins. At-Tabari does not leave forgiveness as a bare word. Your Lord will cover your sins, he says; He will screen them for you, and will not disgrace you by them in the Hereafter by punishing you for them. Two fears are answered together, the fear of being punished and the fear of being exposed. Anyone who carries something they would hate to hear read aloud knows the weight of the second.",
+            "bn": "ইয়াগফির লাকুম মিন যুনূবিকুম: তিনি তোমাদের গুনাহ মাফ করবেন। মাফ কথাটাকে তাবারী খালি রেখে দেন না। তিনি বলেন, তোমাদের রব তোমাদের গুনাহ ঢেকে দেবেন, আড়াল করে রাখবেন। আখিরাতে সেই গুনাহের শাস্তি দিয়ে তোমাদের অপদস্থ করবেন না। এক কথায় দুটি ভয়ের জবাব মেলে: সাজা পাওয়ার ভয়, আর সব ফাঁস হয়ে যাওয়ার ভয়। যে এমন কিছু বয়ে বেড়ায়, যা সবার সামনে পড়ে শোনানো হলে মুখ দেখানো যেত না, সে জানে দ্বিতীয় ভয়টার ওজন কত।"
+          },
+          {
+            "en": "Wa yujirkum min 'adhabin alim: and protect you from a painful punishment. At-Tabari says He will rescue you from a punishment that hurts, and he states the condition: when you repent of your sins and turn from your disbelief to faith in Allah and in His caller. Ibn Kathir says He will guard you from His painful punishment. The promise, then, is made to someone who turns. What these jinn set before their people was a way back, not a pardon handed out regardless.",
+            "bn": "ওয়া ইউজিরকুম মিন আযাবিন আলীম: আর তোমাদের বাঁচাবেন যন্ত্রণাদায়ক আযাব থেকে। তাবারী বলেন, কষ্টদায়ক আযাব থেকে তিনি তোমাদের উদ্ধার করবেন। সঙ্গে শর্তটাও জানিয়ে দেন: যখন তোমরা গুনাহ থেকে তওবা করবে, আর কুফর ছেড়ে ফিরে আসবে আল্লাহ ও তাঁর আহ্বানকারীর প্রতি ঈমানে। ইবন কাসীরের ভাষায়, তিনি তোমাদের তাঁর যন্ত্রণাদায়ক আযাব থেকে আগলে রাখবেন। কাজেই কথাটা দেওয়া হয়েছে তাকে, যে ফেরে। জিনেরা নিজেদের লোকদের সামনে বিনা শর্তের ছাড়পত্র রাখেনি। রেখেছিল ফেরার একটা পথ।"
+          },
+          {
+            "en": "The small word min, of, before your sins raises the question it raises in the words of Nuh (AS) at 71:4. Al-Baghawi reads it as adding nothing: your sins. Ibn Kathir finds that open to question, since min is seldom added in an affirmative sentence, and reports the other view, some of your sins. Ma'arif al-Qur'an explains what some would mean: sins against the rights of Allah are forgiven by embracing Islam, but not the rights of people. The reflection on 71:4 sets out the whole discussion, and 71:10 takes up what we owe each other.",
+            "bn": "গুনাহর আগে ছোট্ট মিন শব্দটি সেই প্রশ্নই তোলে, যা ৭১:৪ আয়াতে নূহ (আঃ)-এর কথায় ওঠে। বাগাভীর মতে শব্দটি আলাদা কোনো অর্থ যোগ করে না, মানে তোমাদের গুনাহ। ইবন কাসীর বলেন, এতে আপত্তির জায়গা আছে, কারণ হ্যাঁ-বাচক বাক্যে মিন এভাবে বাড়তি হয়ে আসে কমই। অন্য মতটিও তিনি জানান: কিছু গুনাহ। কিছু বললে কোনগুলো, মাআরিফুল কুরআন তা বোঝায়: ইসলাম গ্রহণে আল্লাহর হকের গুনাহ মাফ হবে, মানুষের হক নয়। পুরো আলোচনা আছে ৭১:৪ আয়াতের পাতায়, আর একে অন্যের কাছে আমাদের দেনার কথা ৭১:১০ আয়াতের পাতায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Safety From the Fire Alone",
+          "bn": "শুধু আগুন থেকে বাঁচা"
+        },
+        "p": [
+          {
+            "en": "The jinn named two rewards, forgiveness and shelter, and said nothing of the Garden. An old question grew from that: what do believing jinn receive? A group of scholars answers, what this verse says and no more. Al-Qurtubi names al-Hasan: the believers among the jinn have no reward except their escape from the Fire, and this verse points to it. He and al-Baghawi both place Abu Hanifa with this view, and al-Baghawi says its holders rested it on the two promises made here.",
+            "bn": "জিনেরা দুটি প্রতিদানের নাম নিল, ক্ষমা আর আশ্রয়। জান্নাতের কথা মুখে আনল না। সেখান থেকেই পুরনো এক প্রশ্ন: মুমিন জিনেরা কী পাবে? একদল আলেমের জবাব, আয়াতে যেটুকু আছে সেটুকুই। কুরতুবী হাসানের নাম নেন। তাঁর মতে আগুন থেকে রেহাই ছাড়া মুমিন জিনদের আর কোনো সওয়াব নেই, আর এ আয়াতই সেদিকে ইঙ্গিত করে। কুরতুবী ও বাগাভী দুজনেই আবু হানীফাকে এ মতের সঙ্গে রাখেন। বাগাভী বলেন, এ মতের লোকেরা এখানকার প্রতিশ্রুতি দুটিকেই নিজেদের ভিত্তি করেছেন।"
+          },
+          {
+            "en": "Ibn Kathir disagrees with them, yet he first sets out their argument. These jinn, it runs, were speaking at a moment for exulting and for strong words. Had faith earned them anything higher than this, they would very likely have mentioned it. He also relays a saying of Ibn 'Abbas (RA) on this side, but its chain as he gives it has an unnamed link, so it is only mentioned here. Some on this side held that the jinn are then told to become dust, which is taken up at 78:40.",
+            "bn": "ইবন কাসীর এ মতের সঙ্গে একমত নন, তবু আগে তাঁদের যুক্তিটা তুলে ধরেন। যুক্তিটা এই: জিনেরা কথাগুলো বলছিল আনন্দ আর গর্বের জায়গায়, জোর দিয়ে বলার জায়গায়। ঈমানের বদলে এর চেয়ে বড় কিছু পাওয়ার থাকলে তারা খুব সম্ভব সেটাও বলত। এ পক্ষে ইবন আব্বাস (রাঃ)-এর একটি কথাও তিনি আনেন। তবে তাঁর দেওয়া সনদে একজনের নাম নেই, তাই এখানে শুধু উল্লেখ করা হলো। এ পক্ষের কেউ কেউ বলেছেন, এরপর জিনদের মাটি হয়ে যেতে বলা হবে। সে কথার আলোচনা আছে ৭৮:৪০ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rewarded as Humans Are",
+          "bn": "ভালোর বদলা মানুষের মতোই"
+        },
+        "p": [
+          {
+            "en": "Others hold that the jinn are rewarded for good just as they are punished for evil, in the same way as humans. Al-Qurtubi names Malik, ash-Shafi'i and Ibn Abi Layla for this, and al-Baghawi names Malik and Ibn Abi Layla. Both also give the words of ad-Dahhak: the jinn enter the Garden, and they eat and drink. Al-Qurtubi opens the whole question with a summary of his own: these verses show that the jinn are like humans in command and prohibition, and in reward and punishment.",
+            "bn": "অন্যদের মত, জিনেরা মন্দের জন্য যেমন শাস্তি পায়, ভালোর জন্যও তেমনি প্রতিদান পায়, ঠিক মানুষের মতো। কুরতুবী এ মতে মালিক, শাফিঈ আর ইবন আবী লায়লার নাম নেন। বাগাভী নেন মালিক আর ইবন আবী লায়লার নাম। দুজনেই দাহহাকের কথা আনেন: জিনেরা জান্নাতে ঢুকবে, খাবে, পান করবে। পুরো প্রসঙ্গটা কুরতুবী শুরু করেন নিজের একটি সারকথা দিয়ে: এ আয়াতগুলো দেখায়, আদেশ ও নিষেধে, সওয়াব ও শাস্তিতে জিনেরা মানুষেরই মতো।"
+          },
+          {
+            "en": "Ibn Kathir argues for this side. His own position is that believing jinn enter the Garden as believing humans do, which he calls the view of a group of the early generations. He points to 55:46 and 55:47, where two gardens are promised to whoever feared standing before his Lord and both kinds are asked which favour they would deny, and to the general promise of 18:107. If their disbeliever is repaid with the Fire, which is justice, he reasons, the Garden for their believer, which is favour, is more fitting. And whoever is sheltered from the Fire, he adds, enters the Garden, since the Hereafter holds only the two.",
+            "bn": "এ পক্ষে যুক্তি দেন ইবন কাসীর। তাঁর নিজের মত হলো, মুমিন জিনেরা মুমিন মানুষের মতোই জান্নাতে যাবে। তিনি একে বলেন সালাফের একদলের মত। দলিল হিসেবে আনেন ৫৫:৪৬ ও ৫৫:৪৭। রবের সামনে দাঁড়ানোকে যে ভয় করেছে, সেখানে তার জন্য দুটি বাগানের ওয়াদা, তারপরই দুই জাতিকে প্রশ্ন: কোন নিয়ামত অস্বীকার করবে? আনেন ১৮:১০৭ আয়াতের ব্যাপক ওয়াদাও। তাঁর যুক্তি, তাদের কাফির যদি আগুনে শাস্তি পায়, যা ইনসাফ, তবে মুমিনের জান্নাত পাওয়া, যা অনুগ্রহ, আরও বেশি মানানসই। তিনি আরও বলেন, আগুন থেকে যে আশ্রয় পেল, সে জান্নাতে যাবে, কারণ আখিরাতে আছে হয় জান্নাত নয় আগুন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Al-Qushayri Left Open",
+          "bn": "কুশাইরী যা খোলা রাখলেন"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di does not mention the dispute, but he reasons much as Ibn Kathir does. Once Allah has sheltered them from the painful punishment, nothing is left after it but bliss, and this is the reward of whoever answers the caller of Allah. Al-Qurtubi leans toward the Garden as well, from 6:132, for each there are degrees from what they did, which follows an address to jinn and humans together. Yet before giving that view he quotes al-Qushayri: the sound position is that nothing has been settled here with certainty, and the knowledge is with Allah.",
+            "bn": "সা'দী মতভেদের কথা তোলেন না, তবে তাঁর যুক্তি অনেকটা ইবন কাসীরের মতোই। যন্ত্রণাদায়ক আযাব থেকে আল্লাহ যখন তাদের আশ্রয় দিলেন, তারপর তো নিয়ামত ছাড়া আর কিছু বাকি থাকে না। আল্লাহর আহ্বানকারীর ডাকে যে সাড়া দেয়, এটাই তার প্রতিদান। কুরতুবীও জান্নাতের দিকে ঝোঁকেন, ৬:১৩২ আয়াত ধরে: প্রত্যেকের জন্য রয়েছে স্তর, তাদের আমল থেকে। কথাটা এসেছে জিন ও মানুষকে একসঙ্গে সম্বোধনের পরে। তবু নিজের মত দেওয়ার আগে তিনি কুশাইরীর কথা উদ্ধৃত করেন: সঠিক কথা হলো, এ বিষয়ে নিশ্চিত করে কিছু ফয়সালা হয়নি, জ্ঞান আল্লাহর কাছে।"
+          },
+          {
+            "en": "Other opinions are recorded too. 'Umar ibn 'Abd al-'Aziz is reported to have said that believing jinn stay around the Garden, in its outskirts. Some said that in the Garden they are inspired with glorifying Allah in place of food and drink. Ibn Kathir finds all of these open to question and says there is no proof for them. Nothing here chooses between the two main views. Both rest on what the verse says outright: the jinn are called to believe, and whoever among them does so is forgiven and kept from the Fire.",
+            "bn": "আরও কিছু মত লেখা আছে। উমর ইবন আবদুল আযীয থেকে বর্ণিত, মুমিন জিনেরা থাকবে জান্নাতের আশেপাশে, তার প্রান্তে। কেউ বলেছেন, জান্নাতে খাবার আর পানীয়ের বদলে তাদের অন্তরে ঢেলে দেওয়া হবে আল্লাহর তাসবীহ। ইবন কাসীরের মতে এসব কথার সবগুলোতেই আপত্তি আছে, আর এগুলোর কোনো দলিল নেই। মূল দুই মতের কোনোটি এখানে বেছে নেওয়া হলো না। দুটিই দাঁড়িয়ে আছে আয়াতের স্পষ্ট কথাটুকুর উপর: জিনদেরও ঈমানের দিকে ডাকা হয়েছে, আর তাদের যে ঈমান আনে, সে ক্ষমা পায়, আগুন থেকে বাঁচে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Invitation, Never a Verdict",
+          "bn": "এ দাওয়াত, কারও উপর রায় নয়"
+        },
+        "p": [
+          {
+            "en": "The verse describes what it describes: a band of jinn inviting their own people to the Messenger ﷺ, with hope placed first. It licenses nothing against any living person or community. No one may draw from it a right to announce whose sins are forgiven and whose are not; even on the final home of the believing jinn, scholars argued from texts, and some left the matter with Allah. Nor is it a call to go searching into the unseen.",
+            "bn": "আয়াতটি যা বর্ণনা করে, সেটুকুই বর্ণনা করে: জিনদের একটি দল নিজেদের লোকদের রাসূল ﷺ-এর দিকে ডাকছে, আর আশার কথাটা রাখছে সবার আগে। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। কার গুনাহ মাফ হয়েছে আর কার হয়নি, তা ঘোষণা করার অধিকারও এ থেকে কেউ পায় না। মুমিন জিনদের শেষ ঠিকানা নিয়েও আলেমেরা দলিল ধরে কথা বলেছেন, কেউ আবার বিষয়টা আল্লাহর কাছে ছেড়ে দিয়েছেন। অদেখা জগৎ খুঁজতে বেরোনোর ডাকও এটি নয়।"
+          },
+          {
+            "en": "What remains is the invitation, and it reaches us too. It asks for two things we can begin today: to take up what the Messenger ﷺ called to, and to trust him in it. It also shows how to invite. Speak to people as your own, give the reason before the request, lead with forgiveness, and want nothing for yourself, as as-Sa'di says of the caller. Someone hiding a fault they could not bear to have known may need at-Tabari's words before any others: turn back, and He will cover it and not put you to shame.",
+            "bn": "হাতে থাকে দাওয়াতটুকু, আর তা আমাদের কাছেও পৌঁছায়। দুটি কাজ সে চায়, যা আজই শুরু করা যায়: রাসূল ﷺ যেদিকে ডেকেছেন সেদিকে পা বাড়ানো, আর তাতে তাঁকে বিশ্বাস করা। কীভাবে ডাকতে হয়, সেটাও শেখায়। মানুষকে আপন ভেবে কথা বলুন। অনুরোধের আগে কারণটা বলুন। ক্ষমার কথা আগে রাখুন। আর নিজের জন্য কিছু চাইবেন না, আহ্বানকারী সম্পর্কে সা'দী যেমন বলেছেন। কেউ হয়তো এমন দোষ লুকিয়ে বেড়াচ্ছে, যা জানাজানি হলে সে সইতে পারবে না। তাবারীর কথাটা সবার আগে তারই শোনা দরকার: ফিরে এসো, আল্লাহ তা ঢেকে দেবেন, অপদস্থ করবেন না।"
+          }
+        ]
+      }
+    ]
+  },
   "46:32": {
     "sections": [
       {
