@@ -3991,6 +3991,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "11:43": {
+    "sections": [
+      {
+        "h": {
+          "en": "Six Words Against Nine",
+          "bn": "ছয় শব্দের জবাবে নয় শব্দ"
+        },
+        "p": [
+          {
+            "en": "In 11:42 the ship was already running through waves like mountains, and Nuh (AS) called to his son to come aboard. This verse holds the reply, the father's answer, and the end, in twenty-three Arabic words. Six of them are the son's: sa-awi ila jabalin ya'simuni mina l-ma', I will take refuge on a mountain that will protect me from the water. Nine are his father's: la 'asima l-yawma min amri llahi illa man rahim, there is no protector today from the command of Allah, except by His mercy. The rest is narration.",
+            "bn": "১১:৪২ আয়াতে নৌকা তখন পাহাড়ের মতো ঢেউ কেটে চলছে, আর নূহ (আঃ) ছেলেকে ডাকছেন উঠে আসতে। এ আয়াতে আছে ছেলের জবাব, সে জবাবে বাবার কথা, আর তারপর যা ঘটল। আরবিতে মোট তেইশটি শব্দ। ছয়টি ছেলের: 'সাআওয়ী ইলা জাবালিন ইয়া'সিমুনী মিনাল মা', আমি এক পাহাড়ে আশ্রয় নেব, তা আমাকে পানি থেকে বাঁচাবে। নয়টি বাবার: 'লা আসিমাল ইয়াওমা মিন আমরিল্লাহি ইল্লা মার রাহিম', আজ আল্লাহর হুকুম থেকে বাঁচানোর কেউ নেই, তাঁর রহমত ছাড়া। বাকিটুকু ঘটনার বর্ণনা।"
+          },
+          {
+            "en": "Set the two speeches side by side. The son mentions a mountain, himself and the water; he does not mention Allah. The father says nothing about the mountain. He names the day, the command of Allah, and mercy. They are looking at the same flood, and where one sees water the other sees an order being carried out. That contrast is this page's own. The commentaries read here report no occasion for its revelation and attach no saying of the Prophet ﷺ to it. Its setting is the story, which 11:44 continues.",
+            "bn": "দুজনের কথা পাশাপাশি রাখুন। ছেলের কথায় আছে পাহাড়, সে নিজে আর পানি। আল্লাহর নাম সেখানে নেই। বাবা পাহাড় নিয়ে কিছুই বলেন না। তিনি বলেন আজকের দিনটির কথা, আল্লাহর হুকুমের কথা, রহমতের কথা। দুজনের চোখের সামনে একই প্লাবন। একজন দেখছে পানি, অন্যজন দেখছেন এক হুকুম কার্যকর হচ্ছে। এ তুলনা এ পাতার নিজের। এখানে পড়া তাফসীরগুলোর কোনোটিই আয়াতটি নাযিলের আলাদা কোনো উপলক্ষ জানায় না, নবী ﷺ-এর কোনো বাণীও এর সঙ্গে জোড়ে না। আয়াতটির জায়গা কাহিনির ভেতরেই, আর সে কাহিনি এগিয়ে যায় ১১:৪৪ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How High He Thought It Reached",
+          "bn": "পানি কত উঁচুতে উঠবে ভেবেছিল"
+        },
+        "p": [
+          {
+            "en": "What was he thinking? Ibn Kathir answers: in his ignorance he believed that the flood would not reach the mountain tops, and that clinging to a mountain's top would save him from drowning. Ma'arif al-Qur'an says he took the flood for something that would pass, and told his father not to worry about him. As-Sa'di looks at what the plan refused. The son spoke, he writes, belying his father's word that nobody would be saved except those who boarded the ship with him.",
+            "bn": "সে কী ভেবেছিল? ইবন কাসীরের জবাব: অজ্ঞতার কারণে সে বিশ্বাস করেছিল, প্লাবন পাহাড়ের চূড়া পর্যন্ত পৌঁছাবে না, আর কোনো পাহাড়ের মাথা আঁকড়ে থাকলেই ডোবা থেকে বেঁচে যাবে। মাআরিফুল কুরআন বলে, সে ভেবেছিল এ প্লাবন কেটে যাবে, বাবাকে বলেছিল তার জন্য চিন্তা না করতে। সা'দী তাকান অন্য দিকে, পরিকল্পনাটি কোন কথাকে অস্বীকার করছিল সেদিকে। তিনি লেখেন, বাবা বলেছিলেন যারা তাঁর সঙ্গে নৌকায় উঠবে তারা ছাড়া কেউ বাঁচবে না। ছেলে সে কথাকে মিথ্যা মনে করেই এ জবাব দিয়েছিল।"
+          },
+          {
+            "en": "Sa-awi is, for al-Qurtubi, I will go back to and join myself to; for at-Tabari, I will make for a mountain and fortify myself on it against the water. The verb carries no blame of its own. In 18:10 the youths also took refuge, awa, in a mountain cave, and their first words there were a prayer: our Lord, grant us mercy from Yourself. The verb is the same, and so is the kind of shelter, but here it is the father who brings in the word mercy. Setting 18:10 beside this verse is this page's own step.",
+            "bn": "'সাআওয়ী' মানে কুরতুবীর কাছে: আমি ফিরে যাব, গিয়ে মিশে থাকব। তাবারীর কাছে: আমি কোনো পাহাড়ে চলে যাব, পানির হাত থেকে সেখানে নিজেকে সুরক্ষিত করব। ক্রিয়াটির নিজের মধ্যে কোনো দোষ নেই। ১৮:১০ আয়াতে যুবকেরাও আশ্রয় নিয়েছিল, 'আওয়া', পাহাড়ের এক গুহায়। সেখানে তাদের প্রথম কথাই ছিল দোয়া: হে আমাদের রব, আপনার কাছ থেকে আমাদের রহমত দিন। ক্রিয়া একই, আশ্রয়ের ধরনও একই। কিন্তু এখানে রহমত শব্দটি আসে বাবার মুখে। ১৮:১০ আয়াতকে এ আয়াতের পাশে রাখাটা এ পাতার নিজের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "His Verb, Returned as a Noun",
+          "bn": "ছেলের শব্দেই বাবার জবাব"
+        },
+        "p": [
+          {
+            "en": "Ya'simuni, it will protect me: at-Tabari explains it as it will hold the water back from drowning me, and points to the 'isam of a waterskin, the strap that ties its mouth and stops the water running out. The reflection on 5:67 takes up the same strap, where the verb is Allah's promise to His Messenger ﷺ. There it is Allah who protects; here the son hands the verb to a mountain. A strap keeps water in; he wanted something that would keep it off him. The strap is at-Tabari's image; the contrast is this page's.",
+            "bn": "'ইয়া'সিমুনী', তা আমাকে বাঁচাবে। তাবারীর ব্যাখ্যায়: পাহাড় পানিকে ঠেকিয়ে রাখবে, আমাকে ডুবতে দেবে না। উদাহরণ দেন মশকের 'ইসাম' দিয়ে, অর্থাৎ সেই রশি, যা দিয়ে মশকের মুখ বাঁধা হয়, যাতে পানি গড়িয়ে না পড়ে। ৫:৬৭ আয়াতের আলোচনায় এ রশির কথা এসেছে। সেখানে ক্রিয়াটি রাসূল ﷺ-কে দেওয়া আল্লাহর ওয়াদা, আর যিনি বাঁচান তিনি আল্লাহ। এখানে ছেলে ক্রিয়াটি তুলে দেয় এক পাহাড়ের হাতে। রশি পানিকে ভেতরে ধরে রাখে, আর সে চেয়েছিল এমন কিছু যা পানিকে তার থেকে দূরে রাখবে। রশির উদাহরণটি তাবারীর, বৈপরীত্যটুকু এ পাতার নিজের।"
+          },
+          {
+            "en": "The father answers in the son's own root. Ya'simuni becomes la 'asima: no protector at all. This noun, 'asim, comes three times in the Qur'an, in 10:27, here and in 40:33, and each time to say there is none. The danger is renamed too. The son had said from the water; Nuh (AS) says from the command of Allah. At-Tabari explains that command as the drowning and destruction that had come down on creation, al-Baghawi as Allah's punishment, and al-Muyassar as His command and His decree.",
+            "bn": "বাবা জবাব দেন ছেলের ব্যবহার করা ধাতু দিয়েই। 'ইয়া'সিমুনী' হয়ে যায় 'লা আসিমা': বাঁচানোর কেউই নেই। 'আসিম' শব্দটি কুরআনে এসেছে তিনবার, ১০:২৭ আয়াতে, এখানে আর ৪০:৩৩ আয়াতে। তিনবারই বলা হয়েছে, এমন কেউ নেই। বিপদের নামও বদলে যায়। ছেলে বলেছিল পানি থেকে, নূহ (আঃ) বলেন আল্লাহর হুকুম থেকে। তাবারীর ব্যাখ্যায় এ হুকুম হলো সৃষ্টির ওপর নেমে আসা ডুবে মরা আর ধ্বংস। বাগাভী বলেন আল্লাহর আযাব, আর মুয়াসসার বলে তাঁর হুকুম ও ফয়সালা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Stands After Except",
+          "bn": "ইল্লা-র পরে কার কথা"
+        },
+        "p": [
+          {
+            "en": "The centre of the verse is its last clause, illa man rahim. Man can mean the One who or the one whom, and here the commentators divide. On the first reading it is Allah Himself: there is no protector today except the One who has mercy. This is at-Tabari's choice: no protector protects today from the command of Allah except Allah. Al-Qurtubi relays an-Nahhas counting it among the best things said about the phrase. Al-Baghawi gives it first of the two readings he records.",
+            "bn": "আয়াতের কেন্দ্র তার শেষ অংশে: 'ইল্লা মার রাহিম'। 'মান' দিয়ে বোঝানো যায় যিনি রহমত করেন তাঁকে, আবার যার ওপর রহমত হয় তাকেও। মুফাসসিরদের মত এখানেই ভাগ হয়ে যায়। প্রথম পাঠে তিনি স্বয়ং আল্লাহ: আজ বাঁচানোর কেউ নেই, যিনি রহমত করেন তিনি ছাড়া। তাবারী এটিই বেছে নেন: আজ আল্লাহর হুকুম থেকে বাঁচানোর মতো কেউ নেই, আল্লাহ ছাড়া। কুরতুবী নাহহাসের কথা আনেন, এ অংশ নিয়ে যত কথা বলা হয়েছে তার মধ্যে এটি সবচেয়ে সুন্দর কথাগুলোর একটি। বাগাভী যে দুটি পাঠ লেখেন, তার প্রথমটিও এটি।"
+          },
+          {
+            "en": "On the second reading man is the person rescued. 'Asim, protector, then stands for ma'sum, protected: nobody is protected today except the one on whom Allah has mercy. At-Tabari reports that some grammarians of Kufa and of Basra allowed this; al-Qurtubi and al-Baghawi record it, and Ibn Kathir gives it under it is said. The same exchange of forms is cited from the Qur'an: in 86:6 the water called pouring is understood as poured, and in 69:21 the life called content is understood as one a person is content with.",
+            "bn": "দ্বিতীয় পাঠে 'মান' হলো সেই মানুষ, যে রক্ষা পেল। তখন 'আসিম', অর্থাৎ রক্ষাকারী, দাঁড়ায় 'মা'সূম' অর্থে, মানে রক্ষা পাওয়া মানুষ: আজ কেউ রক্ষা পাবে না, আল্লাহ যার ওপর রহমত করেন সে ছাড়া। তাবারী জানান, কুফা আর বসরার কিছু ব্যাকরণবিদ এ পাঠের সুযোগ রেখেছেন। কুরতুবী আর বাগাভী এটি লিখে রাখেন, ইবন কাসীর আনেন 'বলা হয়' কথাটি দিয়ে। শব্দরূপের একই অদলবদল দেখানো হয় কুরআনের অন্য জায়গা থেকেও। ৮৬:৬ আয়াতে পানিকে বলা হয়েছে যা সবেগে ঢালে, বোঝানো হয়েছে যা ঢালা হয়। ৬৯:২১ আয়াতে জীবনকে বলা হয়েছে সন্তুষ্ট, বোঝানো হয়েছে যে জীবন নিয়ে মানুষ সন্তুষ্ট।"
+          },
+          {
+            "en": "A third reading leaves protector as it is and takes except in the sense of but. Al-Qurtubi gives it from az-Zajjaj: but whoever Allah has mercy on, He protects him. At-Tabari reports the same turn from some grammarians of Basra. So the clause may name the Protector, or the one protected, or begin a fresh statement about whoever is shown mercy. The difference is real, and it is left open here. On all three readings, though, the mountain is ruled out, and what saves is the mercy of Allah.",
+            "bn": "তৃতীয় পাঠে 'আসিম' রক্ষাকারীই থাকে, কেবল 'ইল্লা' মানে হয় 'তবে'। কুরতুবী এটি আনেন যাজ্জাজ থেকে: তবে আল্লাহ যার ওপর রহমত করেন, তাকে তিনিই বাঁচান। তাবারীও বসরার কিছু ব্যাকরণবিদ থেকে একই কথা জানান। তাহলে অংশটি রক্ষাকারীর নাম হতে পারে, রক্ষা পাওয়া মানুষের কথাও হতে পারে, আবার যার ওপর রহমত হয় তাকে নিয়ে নতুন এক বাক্যও হতে পারে। মতভেদটি সত্যিকারের, এখানে তা খোলাই থাকল। তবে তিনটি পাঠেই পাহাড় বাদ পড়ে যায়, আর বাঁচায় আল্লাহর রহমত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Plainest Arabic First",
+          "bn": "সবচেয়ে চেনা আরবিটাই আগে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari backs his choice with a rule. The speech of Allah, he says, is to be taken in the most eloquent and best-known usage of the people in whose tongue it came down, as long as there is a way to do so. Nothing forces us, he argues, to make protector mean protected, or except mean but, when the words give a sound sense as they are commonly used. He offers a parallel: nobody gives out Zayd's food today except Zayd. Al-Qurtubi's discussion makes the same point for this reading.",
+            "bn": "তাবারী তাঁর বাছাইয়ের পক্ষে একটি নিয়ম দাঁড় করান। তিনি বলেন, আল্লাহর কালাম যাদের ভাষায় নেমেছে, তাদের সবচেয়ে প্রাঞ্জল আর সবচেয়ে চেনা ব্যবহারেই তা বুঝতে হবে, যতক্ষণ সে পথ খোলা আছে। তাঁর যুক্তি, রক্ষাকারীকে রক্ষা পাওয়া মানুষ বানাতে বা 'ছাড়া'-কে 'তবে' বানাতে কিছুই আমাদের বাধ্য করছে না, কারণ চেনা ব্যবহারেই শব্দগুলোর সঠিক অর্থ দাঁড়ায়। তিনি একটি মিল দেখান: আজ যায়দের খাবার খাওয়ানোর কেউ নেই, যায়দ ছাড়া। কুরতুবীর আলোচনাতেও এ পাঠের পক্ষে একই কথা আছে।"
+          },
+          {
+            "en": "As-Sa'di draws out the practical sense. No mountain protects anyone, nor does anything else, and if a person used every means within his power he would not be saved unless Allah saved him. This page adds only that it is not a word against means. In this same story Nuh (AS) builds a ship because he was told to, in 11:37, and the believers board it in the name of Allah, in 11:41. A ship is a means as well, but it came with a command and a call to climb in. The mountain was chosen instead of it.",
+            "bn": "বাক্যটির কাজের অর্থ খুলে দেন সা'দী। কোনো পাহাড় কাউকে বাঁচায় না, অন্য কিছুও না। মানুষ তার সাধ্যের সব উপায় কাজে লাগালেও আল্লাহ না বাঁচালে সে বাঁচত না। এ পাতা শুধু এটুকু যোগ করে: এর মানে এ নয় যে উপায় ধরা ভুল। এ কাহিনিতেই নূহ (আঃ) নৌকা বানান, কারণ তাঁকে বানাতে বলা হয়েছে, ১১:৩৭ আয়াতে। মুমিনরা তাতে ওঠেন আল্লাহর নামে, ১১:৪১ আয়াতে। নৌকাও তো উপায়। তবে নৌকা এসেছিল হুকুমের সঙ্গে, উঠে আসার ডাকের সঙ্গে। আর পাহাড় বেছে নেওয়া হয়েছিল তার বদলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Answer That Still Invites",
+          "bn": "যে জবাবেও ডাক আছে"
+        },
+        "p": [
+          {
+            "en": "It would be a mistake to hear the father's sentence as a door closing. Al-Muyassar completes it for him: so believe, and board the ship with us. In Ma'arif al-Qur'an he is warning him again: nothing would save anyone that day, not even a mountain, unless Allah Himself were to show mercy. The nine words that rule out the peak also show the way in. Al-Qurtubi explains the word today: on that day the punishment had come due upon the disbelievers. Even then the father is still speaking to his son.",
+            "bn": "বাবার কথাটিকে দরজা বন্ধের শব্দ ভাবলে ভুল হবে। মুয়াসসার তাঁর হয়ে কথাটা শেষ করে: তাই ঈমান আনো, আমাদের সঙ্গে নৌকায় ওঠো। মাআরিফুল কুরআন বলে, তিনি আবার সাবধান করলেন: সেদিন কিছুই কাউকে বাঁচাবে না, পাহাড়ও না, যদি না আল্লাহ নিজে রহমত করেন। যে নয়টি শব্দ পাহাড়কে বাদ দেয়, সেগুলোই ভেতরে আসার পথ দেখায়। 'আজ' কথাটির ব্যাখ্যা দেন কুরতুবী: সেদিন কাফিরদের ওপর আযাব অবধারিত হয়ে গিয়েছিল। তখনো বাবা ছেলের সঙ্গে কথা বলে চলেছেন।"
+          },
+          {
+            "en": "His own child has refused him, and he answers with the truth and with an opening in it. He does not mock the plan, and he does not bring up the years behind it. What he then asked of his Lord, and what he was told, belong to 11:45 and 11:46 and are left there. Here he is a father who keeps calling for as long as his voice can reach.",
+            "bn": "নিজের সন্তান তাঁর কথা ফিরিয়ে দিয়েছে। তিনি জবাব দেন সত্য দিয়ে, আর সে সত্যের ভেতরেই একটা পথ খোলা রাখেন। ছেলের পরিকল্পনা নিয়ে তিনি ঠাট্টা করেন না, পেছনের বছরগুলোর হিসাবও তোলেন না। এরপর তিনি রবের কাছে কী চেয়েছিলেন আর তাঁকে কী বলা হয়েছিল, তা ১১:৪৫ ও ১১:৪৬ আয়াতের কথা, সেখানেই থাকুক। এখানে তিনি একজন বাবা, গলার আওয়াজ যতক্ষণ পৌঁছায় ততক্ষণ যিনি ডেকে যান।"
+          },
+          {
+            "en": "Wa-hala baynahuma l-mawj: and the waves came between them. Ma'arif al-Qur'an pictures the two speaking across a distance until a wave rose and carried the son away. No reply to those nine words is recorded. The same verb is in 8:24, where Allah comes between a person and his heart, and the counsel drawn there is to answer while the chance lasts. Then fa-kana mina l-mughraqin: al-Baghawi reads kana as became, which the reflection on 38:74 explains. At-Tabari counts him with those of the people of Nuh (AS) whom Allah destroyed by drowning.",
+            "bn": "'ওয়া হালা বাইনাহুমাল মাওজ': আর ঢেউ এসে পড়ল দুজনের মাঝখানে। মাআরিফুল কুরআনের ছবিতে দুজন দূর থেকে কথা বলছিলেন, এর মধ্যে এক ঢেউ উঠে ছেলেকে ভাসিয়ে নিয়ে গেল। ওই নয়টি শব্দের কোনো জবাব আর লেখা নেই। 'হালা' ক্রিয়াটি আছে ৮:২৪ আয়াতেও, আল্লাহ সেখানে মানুষ আর তার অন্তরের মাঝে অন্তরায় হন। সে আয়াতের আলোচনায় উপদেশ আসে: সুযোগ থাকতেই সাড়া দিন। এরপর 'ফাকানা মিনাল মুগরাকীন'। বাগাভী 'কানা' পড়েন 'হয়ে গেল' অর্থে, ৩৮:৭৪ আয়াতের আলোচনায় এর ব্যাখ্যা আছে। তাবারী তাকে গোনেন নূহ (আঃ)-এর জাতির সেই লোকদের মধ্যে, আল্লাহ যাদের ডুবিয়ে ধ্বংস করেছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Glass, a Horse and Sinai",
+          "bn": "কাচের ঘর, ঘোড়া আর সিনাই"
+        },
+        "p": [
+          {
+            "en": "Stories gathered around this scene. One has the son making himself a vessel of glass. Ibn Kathir mentions it under it is said and marks it at once: this is from the isra'iliyyat, reports that came by way of the People of the Book, and Allah knows best whether it is sound. What the Qur'an states, he goes on, is that he said, I will take refuge on a mountain. Al-Qurtubi relays, also as it is said, a glass house, a horse, and a mountain named as Sinai. He gives no chain, and nothing here rests on them.",
+            "bn": "এ দৃশ্য ঘিরে নানা কাহিনি জমেছে। একটিতে ছেলে নিজের জন্য কাচের এক বাহন বানায়। ইবন কাসীর 'বলা হয়' বলে কথাটি আনেন, আর সঙ্গে সঙ্গেই চিনিয়ে দেন: এটি ইসরাইলি বর্ণনা, অর্থাৎ আহলে কিতাবের সূত্রে আসা কথা, এর সত্যতা আল্লাহই ভালো জানেন। এরপর তিনি বলেন, কুরআন যা স্পষ্ট করে জানিয়েছে তা হলো, সে বলেছিল আমি এক পাহাড়ে আশ্রয় নেব। কুরতুবীও 'বলা হয়' বলেই আনেন কাচের এক ঘর, একটি ঘোড়া, আর সিনাই নামের এক পাহাড়ের কথা। কোনো সনদ তিনি দেন না, আর এ লেখাও সেসবের ওপর কিছু দাঁড় করায় না।"
+          },
+          {
+            "en": "Al-Baghawi adds figures for the water: about forty cubits above the mountain tops, it was narrated, and fifteen, it is said. The reflections on 11:42 and 69:11 deal with such numbers. The verse gives no height for the water and no name for the mountain, only that the shelter the son counted on did not save him.",
+            "bn": "বাগাভী পানির মাপও যোগ করেন: এক বর্ণনায় পাহাড়ের চূড়া ছাড়িয়ে প্রায় চল্লিশ হাত, আর 'বলা হয়' কথাটি দিয়ে পনেরো হাত। ১১:৪২ ও ৬৯:১১ আয়াতের আলোচনায় এসব সংখ্যার কথা আছে। পানি কত উঁচু ছিল, পাহাড়ের নাম কী, আয়াত তা বলে না। শুধু জানায়, ছেলে যে আশ্রয়ের ভরসা করেছিল তা তাকে বাঁচায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Refuge Asked for at Bedtime",
+          "bn": "ঘুমের আগে চাওয়া আশ্রয়"
+        },
+        "p": [
+          {
+            "en": "Al-Bara' ibn 'Azib (RA) relates from the Messenger of Allah ﷺ, in al-Bukhari (7488): \"O so-and-so, when you go to your bed, say: O Allah, I have surrendered myself to You, turned my face to You, entrusted my affair to You and leaned my back on You, in hope of You and in fear of You. There is no refuge and no escape from You except to You. I believe in Your Book which You sent down and in Your Prophet whom You sent. If you die that night, you die upon the fitra, and if you reach morning, you gain a reward.\" (our translation)",
+            "bn": "বুখারীতে (৭৪৮৮) বারা ইবন আযিব (রাঃ) রাসূলুল্লাহ ﷺ থেকে বর্ণনা করেন: \"হে অমুক, তুমি যখন তোমার বিছানায় যাও তখন বলো: হে আল্লাহ, আমি নিজেকে আপনার কাছে সঁপে দিলাম, আমার মুখ আপনার দিকে ফেরালাম, আমার সব বিষয় আপনার হাতে ছেড়ে দিলাম, আর আমার পিঠ আপনার ভরসায় ঠেকালাম, আপনার প্রতি আশা নিয়ে, আপনাকে ভয় করে। আপনার থেকে আশ্রয়ের জায়গা নেই, পালানোর জায়গাও নেই, আপনার দিকে ছাড়া। আমি ঈমান আনলাম আপনার নাযিল করা কিতাবে আর আপনার পাঠানো নবীর প্রতি। সে রাতে তুমি মারা গেলে ফিতরাতের ওপর মারা যাবে, আর সকাল পেলে সওয়াব পাবে।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "This is a general narration; no commentary read here ties it to this verse or to the flood. The link is this page's own: when you go to your bed is idha awayta ila firashik, the verb of sa-awi, and no refuge is la malja'a, from the root al-Baghawi and al-Muyassar both use to explain what the son meant to do on his mountain. The prayer runs the way Nuh (AS) was pointing. Nothing shields a person from Allah, so the only way left to run is towards Him. The son went looking for height. This is said lying down.",
+            "bn": "হাদীসটি সাধারণ। এখানে পড়া কোনো তাফসীর একে এ আয়াত বা প্লাবনের সঙ্গে জোড়েনি। মিলটি দেখাচ্ছে এ পাতা নিজে: 'তুমি যখন তোমার বিছানায় যাও' আরবিতে 'ইযা আওয়াইতা ইলা ফিরাশিক', 'সাআওয়ী'-রই ক্রিয়া। আর 'আশ্রয়ের জায়গা নেই' হলো 'লা মালজাআ'। বাগাভী আর মুয়াসসার দুজনেই এ শব্দের ধাতু দিয়েই বোঝান, ছেলে পাহাড়ে গিয়ে কী করতে চেয়েছিল। নূহ (আঃ) যেদিকে দেখাচ্ছিলেন, দোয়াটিও সেদিকেই চলে। আল্লাহর হাত থেকে আড়াল করার কিছু নেই, তাই ছুটে যাওয়ার দিক থাকে একটাই, তাঁর দিকে। ছেলে খুঁজেছিল উচ্চতা, আর এ দোয়া মানুষ পড়ে শুয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not a Measure for Anyone's Child",
+          "bn": "কারও সন্তানকে মাপার দাগ নয়"
+        },
+        "p": [
+          {
+            "en": "What the reflection on 11:42 says of the father's call holds for this answer too. The verse describes one son and a people drowned long ago, and it licenses nothing against any living person or community. It is no verdict on a child who has walked away from the faith of the home, on parents who called and were not answered, or on any household. Nor does it explain a flood today. Those who drown in one are not condemned by this verse, and those who run for high ground do not repeat this son's refusal. They need help.",
+            "bn": "বাবার ডাক নিয়ে ১১:৪২ আয়াতের আলোচনায় যা বলা হয়েছে, এ জবাবের বেলাতেও তা-ই খাটে। আয়াতটি একজন ছেলের কথা বলে, আর বহু আগে ডুবে যাওয়া এক জাতির কথা। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না। যে সন্তান ঘরের দ্বীন ছেড়ে দূরে সরে গেছে তার ওপর এটি রায় নয়, যে বাবা-মা ডেকেও সাড়া পাননি তাঁদের ওপরও নয়, কোনো পরিবারের ওপরই নয়। আজকের কোনো বন্যার ব্যাখ্যাও এটি নয়। বন্যায় যারা ডুবে মারা যান, এ আয়াত তাঁদের দোষী বলে না। যারা উঁচু জায়গার দিকে ছোটেন, তাঁরাও এ ছেলের অস্বীকার নতুন করে করছেন না। তাঁদের দরকার সাহায্য।"
+          },
+          {
+            "en": "What is left is for the reader. Where is my mountain: the savings, the reputation, the clever plan I expect to stand when the water rises? Using them is no fault; forgetting who holds them up is. When someone who loves me warns me, do I answer the warning or only defend the plan? And when I am the caller and am turned down, can I do what this father did, and let mercy be the last word I say?",
+            "bn": "বাকিটা পাঠকের নিজের জন্য। আমার পাহাড় কোথায়? জমানো টাকা, সুনাম, নাকি বুদ্ধি করে সাজানো সেই পরিকল্পনা, পানি বাড়লেও যা দাঁড়িয়ে থাকবে বলে ভাবি? এগুলো কাজে লাগানোয় দোষ নেই, দোষ হলো এগুলোকে কে ধরে রেখেছেন তা ভুলে যাওয়ায়। যে আমাকে ভালোবাসে সে সাবধান করলে আমি কি সে কথার জবাব দিই, নাকি শুধু নিজের পরিকল্পনার পক্ষে লড়ি? আর আমি যখন ডাকি আর কেউ ফিরিয়ে দেয়, তখন কি এ বাবার মতো পারি, আমার শেষ কথাটা যেন রহমতের কথা হয়?"
+          }
+        ]
+      }
+    ]
+  },
   "11:44": {
     "sections": [
       {

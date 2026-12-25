@@ -62333,6 +62333,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Keep what Allah asked, when and as He asked it; getting the number right does not turn an arrangement of your own into His command.",
     "lessonBn": "আল্লাহ যা চেয়েছেন, যখন আর যেভাবে চেয়েছেন, সেভাবেই তা রাখুন। সংখ্যা মিলে গেলেই নিজের বানানো ব্যবস্থা তাঁর হুকুম হয়ে যায় না।"
+  },
+  "11:43": {
+    "reflectionEn": "The water is rising, and a father has called from the ship. The son has a plan: a mountain, high and solid, will keep the water off me. It sounds sensible. What it leaves out is who sent the water. His father does not argue about the height of the mountain. He speaks of the command behind the flood and of the one way through it, the mercy of Allah, and while he spoke that way was still open. Then a wave came between them and the talk was over. The verse passes no verdict on anybody's child today. It asks about my own mountain. What am I counting on to hold, and have I asked the One who holds it up?",
+    "reflectionBn": "পানি বাড়ছে, নৌকা থেকে বাবা ডাক দিয়েছেন। ছেলের মাথায় একটা পরিকল্পনা আছে: উঁচু, শক্ত একটা পাহাড়, পানি সেখানে আমার নাগাল পাবে না। শুনতে বুদ্ধির কথাই মনে হয়। শুধু একটা জিনিস হিসাব থেকে বাদ পড়ে গেছে: এ পানি পাঠিয়েছেন কে? বাবা জবাবে পাহাড়ের উচ্চতা নিয়ে তর্ক করেন না। তিনি বলেন প্লাবনের পেছনের হুকুমের কথা, আর বাঁচার একমাত্র পথের কথা, আল্লাহর রহমত। তিনি যখন বলছেন, সে পথ তখনো খোলা। তারপর দুজনের মাঝখানে এক ঢেউ এসে পড়ে, কথা ওখানেই শেষ। আজকের কারও সন্তানের ওপর এ আয়াত কোনো রায় দেয় না। প্রশ্নটা আমার নিজের পাহাড় নিয়ে। কোন জিনিস টিকে থাকবে বলে আমি ভরসা করে আছি? আর যিনি সেটাকে টিকিয়ে রাখেন, তাঁর কাছে কি চেয়েছি?",
+    "pointsEn": [
+      "What is my mountain, the thing I assume will hold when everything else gives way?",
+      "When someone who loves me warns me, do I take in the warning, or do I only reach for my plan?",
+      "Do I use the means I have while asking Allah, or in place of asking Him?",
+      "Which conversation do I keep putting off, as though nothing could cut it short?",
+      "When someone I love turns me down, does my answer still leave the way open, as this father's did?"
+    ],
+    "pointsBn": [
+      "আমার পাহাড় কোনটা? আর সবকিছু ভেঙে পড়লেও কোন জিনিসটা টিকবে বলে আমি ধরে নিয়েছি?",
+      "আমাকে ভালোবাসে এমন কেউ সাবধান করলে আমি কি কথাটা মনে নিই, নাকি সঙ্গে সঙ্গে নিজের পরিকল্পনা দেখাই?",
+      "হাতের উপায়গুলো কি আমি আল্লাহর কাছে চাইতে চাইতে কাজে লাগাই, নাকি চাওয়ার বদলে শুধু উপায় নিয়েই থাকি?",
+      "কোন কথাটা আমি বারবার পরের জন্য রেখে দিচ্ছি, যেন মাঝপথে তা থেমে যেতেই পারে না?",
+      "প্রিয় কেউ আমার কথা ফিরিয়ে দিলে আমার জবাবে কি তার ফেরার পথটুকু খোলা থাকে, যেমন এ বাবার জবাবে ছিল?"
+    ],
+    "lessonEn": "Safety is not in the height you climb to but in the mercy of Allah. Take the means you have, lean on Him, and answer the call while it can still be answered.",
+    "lessonBn": "কত উঁচুতে উঠলেন তাতে নিরাপত্তা নেই, নিরাপত্তা আল্লাহর রহমতে। হাতের উপায় কাজে লাগান, ভরসা রাখুন তাঁর উপর, আর সাড়া দেওয়ার সময় থাকতেই ডাকে সাড়া দিন।"
   }
 };
 
