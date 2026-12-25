@@ -2711,6 +2711,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "24:32": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Guarded Gaze",
+          "bn": "দৃষ্টি নামানোর পরের কথা"
+        },
+        "p": [
+          {
+            "en": "The two verses just before, 24:30 and 24:31, spoke to men and women about the gaze and about guarding themselves. Now the surah turns to marriage. Ma'arif al-Qur'an explains the order: where unlawful desire is strictly barred, it is just as important to open a lawful way for natural human feeling. Al-Qurtubi places the verse in the same setting, that of covering and integrity: marry off those among you who have no spouse, for that is the path to chastity. None of the commentaries read here reports an event behind this verse, so it is read by its place and its own words.",
+            "bn": "ঠিক আগের দুই আয়াত, ২৪:৩০ ও ২৪:৩১, নারী-পুরুষ দুজনকেই দৃষ্টি আর নিজের পবিত্রতা রক্ষার কথা বলেছে। এবার সূরা ফেরে বিয়ের দিকে। মাআরিফুল কুরআন এ ক্রমের কারণ বলে: হারাম কামনার পথ যেখানে কঠোরভাবে বন্ধ, সেখানে মানুষের স্বাভাবিক চাহিদার জন্য হালাল পথ খুলে দেওয়াও সমান জরুরি। কুরতুবীও আয়াতটিকে রাখেন সংযম ও সৎ জীবনের এই প্রসঙ্গেই: তোমাদের মধ্যে যাদের সঙ্গী নেই তাদের বিয়ে দাও, কারণ পবিত্র থাকার পথ এটাই। এখানে দেখা কোনো তাফসীর আয়াতটির পেছনে বিশেষ কোনো ঘটনা আনে না। তাই একে পড়তে হয় সূরায় এর জায়গা আর এর নিজের শব্দ ধরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Marry Off, Not Merely Marry",
+          "bn": "বিয়ে করো নয়, বিয়ে দাও"
+        },
+        "p": [
+          {
+            "en": "Wa-ankihu l-ayama minkum. Much here turns on a single letter. Al-Qurtubi reports that some took the words as addressed to husbands, but he judges it correct that they address guardians. Had husbands been meant, he argues, the verse would have said wa-nkihu, without the hamza: marry. With the hamza the verb means to marry someone off. At-Tabari glosses it the same way: give in marriage, O believers, those who have no spouse, from the free among your men and women, and the righteous among your slaves.",
+            "bn": "ওয়া আনকিহুল আয়ামা মিনকুম। এখানে অনেক কিছু নির্ভর করছে একটি হরফের উপর। কুরতুবী জানান, কেউ কেউ ভেবেছেন কথাটা স্বামীদের উদ্দেশে। তবে তাঁর কাছে সঠিক হলো, এ ডাক অভিভাবকদের। তাঁর যুক্তি, স্বামীরা উদ্দেশ্য হলে শব্দটি হতো হামযা ছাড়া, ওয়ানকিহূ, মানে বিয়ে করো। হামযা থাকায় অর্থ দাঁড়ায়, অন্যের বিয়ে দাও। তাবারীও সেভাবেই বোঝান: হে মুমিনেরা, তোমাদের স্বাধীন নারী-পুরুষের মধ্যে যাদের সঙ্গী নেই তাদের বিয়ে দাও, আর তোমাদের দাস-দাসীর মধ্যে যারা নেককার তাদেরও।"
+          },
+          {
+            "en": "As-Sa'di hears guardians and masters addressed together about those in their charge. A relative or an orphan's guardian, he says, must marry off someone in need of marriage whose upkeep he already owes. Then he reasons upward: if people are commanded to marry off those under their care, the command to marry, for themselves, holds all the more. On this reading the verse first questions the person who has a say in another's life.",
+            "bn": "সা'দীর মতে ডাকটা অভিভাবক ও মনিব দুই পক্ষকেই। যারা তাদের দায়িত্বে আছে, তাদের বিয়ের ব্যবস্থা করতে বলা হচ্ছে। তিনি বলেন, আত্মীয় হোক বা এতিমের অভিভাবক, যার ভরণপোষণ তার উপর, তার বিয়ের প্রয়োজন হলে বিয়ে দেওয়া তার উপর ওয়াজিব। এরপর তিনি যুক্তিটা আরও এগিয়ে নেন। অধীনদের বিয়ে দেওয়ার আদেশ যখন আছে, তখন নিজে বিয়ে করার আদেশ তো আরও বেশি করে আছে। এভাবে পড়লে আয়াতের প্রথম প্রশ্ন সেই মানুষকে, অন্যের জীবনে যার মতামত চলে।"
+          },
+          {
+            "en": "Must a guardian be there for a marriage to count? Jurists argued from this address and did not agree. Al-Qurtubi and al-Baghawi take it as evidence that a woman is given in marriage through a guardian, and call this the view of most scholars. Abu Hanifa, al-Qurtubi adds, held her marriage to a suitable man valid without him. Ma'arif al-Qur'an calls the guardian's part preferable and says the verse itself is silent on a marriage without it. The question is reported here, not settled.",
+            "bn": "বিয়ে শুদ্ধ হতে অভিভাবক কি লাগবেই? ফকীহরা এ সম্বোধন থেকে দলিল টেনেছেন, কিন্তু একমত হননি। কুরতুবী ও বাগাভী একে প্রমাণ ধরেন যে নারীর বিয়ে হবে অভিভাবকের মাধ্যমে। দুজনেই বলেন, বেশির ভাগ আলেমের মত এটাই। কুরতুবী আরও জানান, আবু হানীফার মতে উপযুক্ত পাত্রের সঙ্গে অভিভাবক ছাড়া বিয়ে করলেও নারীর বিয়ে শুদ্ধ। মাআরিফুল কুরআন অভিভাবকের মাধ্যমে হওয়াকে উত্তম বলে। সঙ্গে এও বলে, অভিভাবক ছাড়া হওয়া বিয়ের হুকুম নিয়ে আয়াতটি নিজে চুপ। এখানে মতভেদটা শুধু জানানো হলো, মীমাংসা করা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Without a Spouse, Man or Woman",
+          "bn": "সঙ্গীহীন পুরুষ, সঙ্গীহীন নারী"
+        },
+        "p": [
+          {
+            "en": "Al-ayama is the plural of ayyim. At-Tabari says the word describes male and female alike, whoever has no spouse. Ibn Kathir, citing al-Jawhari from the scholars of the language, adds that it makes no difference whether the person married and then parted or never married at all. Ma'arif al-Qur'an spells out whom that takes in: those not yet married, the divorced, the widow and the widower. The same word gathers them all, and it sets no rank among them.",
+            "bn": "আয়ামা শব্দটি আইয়িম-এর বহুবচন। তাবারী বলেন, শব্দটি নারী-পুরুষ দুজনের বেলাতেই চলে, যার সঙ্গী নেই সে-ই আইয়িম। ইবন কাসীর ভাষাবিদদের কথা আনেন জাওহারীর সূত্রে: আগে বিয়ে হয়ে ছাড়াছাড়ি হোক, কিংবা কখনো বিয়েই না হোক, দুই অবস্থাতেই শব্দটি খাটে। কারা এর ভেতরে পড়ে, মাআরিফুল কুরআন তা খুলে বলে: যার এখনো বিয়ে হয়নি, যার তালাক হয়েছে, বিধবা আর বিপত্নীক। এক শব্দেই সবাই এসে গেল, কাউকে কারও উপরে বা নিচে রাখা হলো না।"
+          },
+          {
+            "en": "Al-Qurtubi looks at where the word began. The linguists agree, he says, that an ayyim was in origin a woman without a husband, whether or not she had married before; Abu 'Ubayd adds that its use for men is rarer, almost a borrowing. Yet at-Tabari and al-Qurtubi both quote a poet who uses its verb of himself: \"If you marry, I will marry, and if you stay single, though I am younger than you, I will stay single.\" (our translation)",
+            "bn": "কুরতুবী শব্দটির গোড়ায় যান। তিনি বলেন, ভাষাবিদেরা একমত যে মূলে আইয়িম মানে স্বামীহীন নারী, আগে তাঁর বিয়ে হয়ে থাকুক বা না থাকুক। আবু উবায়দ যোগ করেন, পুরুষের বেলায় শব্দটির ব্যবহার কম, অনেকটা ধার করা। তবু তাবারী ও কুরতুবী দুজনেই এমন এক কবির পঙ্‌ক্তি আনেন, যিনি শব্দটির ক্রিয়ারূপ নিজের জন্যই ব্যবহার করেছেন: \"তুমি বিয়ে করলে আমিও করব, আর তুমি একা থাকলে, বয়সে তোমাদের চেয়ে ছোট হয়েও, আমি একাই থাকব।\" (আমাদের অনুবাদ)"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Binding Is the Command",
+          "bn": "আদেশটির জোর কতটুকু"
+        },
+        "p": [
+          {
+            "en": "The commentaries differ over the force of the order. Ibn Kathir reports that a group of scholars held marriage a duty on everyone able, leaning on the plain sense of the Prophet's ﷺ words to the young, which the reflection on 24:33 quotes. Al-Baghawi calls it a command of recommendation: marriage is recommended for whoever longs for it and has the means, while whoever lacks the means restrains desire by fasting. He cites that hadith too.",
+            "bn": "আদেশটির জোর কতটা, তা নিয়ে তাফসীরকারেরা এক কথা বলেন না। ইবন কাসীর জানান, একদল আলেমের মতে সামর্থ্য থাকলে বিয়ে করা ওয়াজিব। তাঁদের ভিত্তি যুবকদের উদ্দেশে নবী ﷺ-এর কথার বাহ্যিক অর্থ, যা ২৪:৩৩ আয়াতের আলোচনায় উদ্ধৃত আছে। বাগাভীর মতে এ আদেশ উৎসাহের, অর্থাৎ মুস্তাহাব। যার মন বিয়ে চায় আর সামর্থ্যও আছে, তার জন্য বিয়ে করা ভালো। সামর্থ্য না থাকলে সে রোজা রেখে কামনা দমন করবে। তিনিও ওই হাদীসটিই আনেন।"
+          },
+          {
+            "en": "The scholars al-Qurtubi calls ours tied the answer to the person's state: whoever fears ruin in religion, in this world or in both must marry. Where nothing is feared, he says, ash-Shafi'i called marriage allowed, a pleasure like eating and drinking, while Malik and Abu Hanifa called it recommended. Ma'arif al-Qur'an reports that jurists almost all call it binding on someone who has the means and strongly fears sin. Almost all of them, it adds, also call it forbidden or unbecoming for someone convinced he would fail a wife's rights.",
+            "bn": "কুরতুবী যাঁদের 'আমাদের আলেম' বলেন, তাঁরা উত্তরটা মানুষের অবস্থার উপর ছেড়ে দেন। দ্বীন, দুনিয়া বা দুটোই নষ্ট হওয়ার ভয় যার, তাকে বিয়ে করতেই হবে। তেমন ভয় না থাকলে শাফিঈর মতে বিয়ে শুধু বৈধ, পানাহারের মতোই এক তৃপ্তি। মালিক ও আবু হানীফার মতে মুস্তাহাব। মাআরিফুল কুরআন জানায়, প্রায় সব ফকীহর মতেই সামর্থ্য আছে আবার গুনাহে জড়ানোর প্রবল ভয়ও আছে, এমন মানুষের জন্য বিয়ে জরুরি। আর যে নিশ্চিত জানে স্ত্রীর হক সে আদায় করতে পারবে না, প্রায় সবার মতেই তার জন্য বিয়ে নিষিদ্ধ বা অনুচিত।"
+          },
+          {
+            "en": "What of someone able who feels no pull towards marriage? Al-Baghawi reports that ash-Shafi'i thought devotion to worship better, pointing to Yahya (AS), whom Allah honoured in 3:39, and to the elderly women, mentioned in 24:60 without any urging to marry. Abu Hanifa, in Ma'arif al-Qur'an, preferred marriage. That commentary relays a middle course from Tafsir Mazhari: marriage is preferable where family life will not hold a person back from remembering Allah. None of this gives anyone a reason to look down on a single person.",
+            "bn": "যার সামর্থ্য আছে, কিন্তু মনে বিয়ের টান নেই, তার কী হবে? বাগাভী জানান, শাফিঈর মতে তার জন্য ইবাদতে মগ্ন থাকাই উত্তম। তিনি দেখান ইয়াহইয়া (আঃ)-কে, ৩:৩৯ আয়াতে আল্লাহ যাঁকে সম্মানিত করেছেন। আরও দেখান বয়স্ক নারীদের, ২৪:৬০ আয়াতে যাঁদের কথা আছে, কিন্তু বিয়ের তাগিদ নেই। মাআরিফুল কুরআনের বর্ণনায় আবু হানীফা বিয়েকেই এগিয়ে রাখেন। সেখানে তাফসীরে মাযহারী থেকে মাঝামাঝি একটি পথও আছে: সংসার যদি আল্লাহর জিকিরে বাধা না হয়, তবে বিয়ে করাই ভালো। এসবের কোনোটিই অবিবাহিত কাউকে ছোট করে দেখার কারণ হতে পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Those in Bondage, Named Too",
+          "bn": "যারা দাসত্বে ছিল, তারাও"
+        },
+        "p": [
+          {
+            "en": "Wa-s-salihina min 'ibadikum wa-ima'ikum: and the righteous among your male and female slaves. Slavery was an institution of that age, now past, and the verse speaks to it as it stood. It places people in bondage inside the same command as the free. Ibn 'Abbas (RA), in at-Tabari, says Allah commanded the believers to marry off their free people and their slaves, and promised them riches in it. The next verse, 24:33, opens the written contract of freedom.",
+            "bn": "ওয়াসসালিহীনা মিন ইবাদিকুম ওয়া ইমাইকুম: আর তোমাদের দাস ও দাসীদের মধ্যে যারা সৎ। দাসপ্রথা সেই যুগের ব্যবস্থা, আজ তা অতীত, আর আয়াতটি কথা বলছে তখনকার বাস্তবতার ভেতরে। স্বাধীন মানুষের জন্য যে আদেশ, দাসত্বে থাকা মানুষকেও আয়াত সেই আদেশের ভেতরে আনে। তাবারীর বর্ণনায় ইবন আব্বাস (রাঃ) বলেন, আল্লাহ মুমিনদের আদেশ দিয়েছেন তাদের স্বাধীন মানুষ আর দাসদের বিয়ে দিতে, আর এতে সচ্ছলতার ওয়াদা করেছেন। পরের আয়াত ২৪:৩৩ খুলে দেয় মুক্তির লিখিত চুক্তির পথ।"
+          },
+          {
+            "en": "Which righteousness is meant? As-Sa'di allows two readings. It may be soundness in religion, so that the marriage rewards a good person and encourages that goodness. Or it may be fitness for marriage, those who need it, since a master is not told to arrange a marriage before there is need. He thinks both may well be intended. Al-Qurtubi explains the word as faith. Ma'arif al-Qur'an takes it as the capacity for married life, and reports that most jurists bound masters not to stand in the way.",
+            "bn": "কোন সততার কথা বলা হচ্ছে? সা'দী দুটি অর্থের জায়গা রাখেন। হতে পারে দ্বীনের সততা। তখন বিয়েটা নেককার মানুষের পুরস্কার, আর নেক থাকার উৎসাহ। আবার হতে পারে বিয়ের উপযুক্ততা, অর্থাৎ যাদের বিয়ের প্রয়োজন আছে। কারণ প্রয়োজন দেখা দেওয়ার আগে বিয়ে দিতে মনিবকে বলা হয়নি। তাঁর মতে দুটো অর্থই একসঙ্গে উদ্দেশ্য হওয়া অসম্ভব নয়। কুরতুবী শব্দটির ব্যাখ্যা দেন ঈমান দিয়ে। মাআরিফুল কুরআন একে নেয় দাম্পত্য জীবনের সামর্থ্য অর্থে। সেখানে আরও আছে, বেশির ভাগ ফকীহর মতে মনিবের জন্য জরুরি হলো বিয়েতে বাধা না দেওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Poverty Is No Refusal",
+          "bn": "দারিদ্র্য ফিরিয়ে দেওয়ার কারণ নয়"
+        },
+        "p": [
+          {
+            "en": "In yakunu fuqara'a yughnihimu llahu min fadlihi: if they are poor, Allah will enrich them from His bounty. At-Tabari turns this straight to the families: if those you marry off, men or women, free or slave, are in want, Allah enriches them from His bounty, so let their poverty not keep you from giving them in marriage. Al-Qurtubi takes the words as returning to the free, yet reaches the same counsel: do not hold back from a marriage because the man or the woman is poor.",
+            "bn": "ইঁই ইয়াকূনূ ফুকারাআ ইউগনিহিমুল্লাহু মিন ফাদলিহ: তারা গরিব হলে আল্লাহ নিজ অনুগ্রহে তাদের অভাবমুক্ত করবেন। তাবারী কথাটা সোজা পরিবারের দিকে ঘুরিয়ে দেন। যাদের বিয়ে দিচ্ছ তারা অভাবী হলে, নারী হোক বা পুরুষ, স্বাধীন হোক বা দাস, আল্লাহ নিজ অনুগ্রহে তাদের সচ্ছল করেন। তাই তাদের দারিদ্র্য যেন বিয়ে দিতে তোমাদের বাধা না হয়। কুরতুবীর মতে এ কথা আবার স্বাধীনদের প্রসঙ্গে ফিরেছে। তবে তাঁর পরামর্শও একই: পাত্র বা পাত্রী গরিব বলে বিয়ে আটকে রেখো না।"
+          },
+          {
+            "en": "As-Sa'di names the fear behind such a refusal: the notion that whoever marries will be made poor by a large family and the like. That, he says, should not stop you. Ma'arif al-Qur'an hears advice for those who turn a proposal away because of the suitor's present state: wealth does not always stay, and what matters is a person's merit. The verse questions the person refusing more than the person who is poor.",
+            "bn": "এমন ফিরিয়ে দেওয়ার পেছনে যে ভয়, সা'দী তার নাম বলে দেন: বিয়ে করলে বড় সংসারের চাপে মানুষ গরিব হয়ে যাবে, এই ধারণা। তিনি বলেন, এ যেন তোমাদের না থামায়। মাআরিফুল কুরআন এতে উপদেশ শোনে তাদের জন্য, যারা পাত্রের এখনকার অবস্থা দেখে প্রস্তাব ফিরিয়ে দেয়। সম্পদ সব সময় থাকে না, আসল হলো মানুষটির গুণ। আয়াতের প্রশ্ন তাই গরিবের চেয়ে বেশি তাকে, যে ফিরিয়ে দিচ্ছে।"
+          },
+          {
+            "en": "Early voices heard encouragement. Ibn Mas'ud (RA), in at-Tabari, tells people to seek riches in marriage and cites this verse. Al-Baghawi and al-Qurtubi relay the wonder of 'Umar (RA) at anyone who does not seek riches there when Allah has said this. Ibn Kathir relays from Ibn Abi Hatim a saying of Abu Bakr (RA), which its narrator introduces only with \"it reached me\": obey Allah in marriage, and He will fulfil the riches He promised. These are their words, resting on the verse.",
+            "bn": "প্রথম যুগের কয়েকজন কথাটাকে নিয়েছেন উৎসাহ হিসেবে। তাবারীর বর্ণনায় ইবন মাসউদ (রাঃ) মানুষকে বিয়ের মধ্যে সচ্ছলতা খুঁজতে বলেন, আর এ আয়াত শোনান। বাগাভী ও কুরতুবী আনেন উমর (রাঃ)-এর বিস্ময়: আল্লাহ এ কথা বলার পরও মানুষ বিয়ের মধ্যে সচ্ছলতা খোঁজে না কেন! ইবন কাসীর ইবন আবী হাতিমের সূত্রে আবু বকর (রাঃ)-এর একটি কথা আনেন, যা বর্ণনাকারী শুধু \"আমার কাছে পৌঁছেছে\" বলে উল্লেখ করেছেন: বিয়ের ব্যাপারে আল্লাহর আদেশ মানো, তিনি সচ্ছলতার ওয়াদা পূরণ করবেন। এগুলো তাঁদের নিজের কথা, দাঁড়িয়ে আছে এ আয়াতের উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Riches Do Not Follow",
+          "bn": "সচ্ছলতা যখন আসে না"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi raises the honest objection: we find people who marry and do not become rich. The promise, he has already said, is for those who marry seeking Allah's pleasure and protection from disobeying Him; al-Muyassar likewise speaks of a person who marries for chastity. His first answer is that the enrichment need not last: a single moment of it would make the promise true. Others, he reports, read it as richness of the soul, and he recalls the sound hadith quoted in the reflection on 93:8.",
+            "bn": "সৎ পাঠকের মনে যে প্রশ্ন আসবেই, কুরতুবী নিজেই তা তোলেন: আমরা তো দেখি, বিয়ে করেও কেউ কেউ সচ্ছল হয় না। তিনি আগেই বলে রেখেছেন, ওয়াদাটা তাদের জন্য, যারা আল্লাহর সন্তুষ্টি চেয়ে আর তাঁর নাফরমানি থেকে বাঁচতে বিয়ে করে। মুয়াসসারও বলে সেই মানুষের কথা, যে পবিত্র থাকার জন্য বিয়ে করতে চায়। কুরতুবীর প্রথম জবাব, এ সচ্ছলতা চিরস্থায়ী হওয়া শর্ত নয়, এক মুহূর্তের জন্য এলেও ওয়াদা সত্য। তিনি আরও জানান, কারও কারও মতে এ হলো মনের সচ্ছলতা। এ প্রসঙ্গে তিনি যে সহীহ হাদীস মনে করিয়ে দেন, তা ৯৩:৮ আয়াতের আলোচনায় উদ্ধৃত আছে।"
+          },
+          {
+            "en": "He records more answers. Some said riches are not promised in every case: wealth comes and goes, so hope for it. Some understood the words if He wills, as in 6:41, where Allah removes what people call on Him about if He wills. Others took the poverty as need of marriage itself, and the enrichment as the lawful, which keeps people from zina. Al-Baghawi reports two further readings: the riches are contentment, or they are two provisions joined, the husband's and the wife's. These are their readings, and this page adds no guarantee of money to them.",
+            "bn": "তিনি আরও কয়েকটি জবাব লিপিবদ্ধ করেন। কেউ বলেন, প্রত্যেকের বেলায় সম্পদের ওয়াদা এখানে নেই। সম্পদ আসে আর যায়, তাই আশা রাখো। কেউ ধরে নেন, এখানে 'তিনি চাইলে' কথাটি উহ্য আছে। যেমন ৬:৪১ আয়াতে, মানুষ যে বিপদে তাঁকে ডাকে, তিনি চাইলে তা দূর করেন। অন্যদের মতে অভাব মানে বিয়েরই অভাব, আর সচ্ছলতা মানে হালাল সঙ্গ, যা মানুষকে যিনা থেকে বাঁচায়। বাগাভী আরও দুটি ব্যাখ্যা জানান: এ সচ্ছলতা হলো অল্পে তুষ্টি, অথবা স্বামী আর স্ত্রীর দুই রিযিক এক হওয়া। এগুলো তাঁদের ব্যাখ্যা। এ লেখা নিজে থেকে কাউকে টাকার নিশ্চয়তা দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Whom Allah Helps",
+          "bn": "আল্লাহ সাহায্য করেন যে তিনজনকে"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir and al-Qurtubi both bring a hadith of Abu Hurayra (RA) here. At-Tirmidhi (1655), who grades it hasan, records that the Messenger of Allah ﷺ said: \"There are three for whom it is a right upon Allah to help him: The Mujahid in the cause of Allah, the Mukatab who intends to fulfill (the Kitabah), and the one getting married who intends chastity.\" A mukatab is a slave who has contracted to buy his freedom. An-Nasa'i (3218) and Ibn Majah (2518) record it too. What it names is Allah's help, not a sum of money.",
+            "bn": "ইবন কাসীর ও কুরতুবী দুজনেই এখানে আবু হুরায়রা (রাঃ)-এর একটি হাদীস আনেন। তিরমিযী (১৬৫৫) এটি বর্ণনা করে হাসান বলেছেন। রাসূলুল্লাহ ﷺ বলেছেন: \"তিনজনকে সাহায্য করা আল্লাহর উপর হক: আল্লাহর পথের মুজাহিদ, যে মুকাতাব চুক্তির অর্থ শোধ করতে চায়, আর যে বিয়ে করে পবিত্র থাকতে চায়।\" মুকাতাব মানে সেই দাস, যে নিজের মুক্তি কেনার চুক্তি করেছে। নাসাঈ (৩২১৮) ও ইবন মাজাহও (২৫১৮) হাদীসটি এনেছেন। এখানে যার কথা আছে তা আল্লাহর সাহায্য, টাকার কোনো অঙ্ক নয়।"
+          },
+          {
+            "en": "Both also recall a marriage made with almost nothing, which al-Bukhari (5087) records from Sahl ibn Sa'd (RA). A Companion who asked to marry a woman could not find even an iron ring and owned only his waist-wrap; the Prophet ﷺ married her to him for what he knew of the Qur'an. Ibn Kathir adds that Allah, in His known generosity, provides what is enough for them both.",
+            "bn": "দুজনেই মনে করিয়ে দেন প্রায় খালি হাতে হওয়া এক বিয়ের কথা, যা বুখারী (৫০৮৭) সাহল ইবন সা'দ (রাঃ) থেকে বর্ণনা করেছেন। এক সাহাবী বিয়ে করতে চাইলেন, অথচ লোহার একটা আংটিও জোগাড় করতে পারলেন না, সম্বল শুধু পরনের ইযার। কুরআনের যতটুকু তাঁর জানা ছিল, তার বিনিময়েই নবী ﷺ বিয়েটি দিয়ে দিলেন। ইবন কাসীর যোগ করেন, আল্লাহর চেনা দয়া এই যে তিনি দুজনের জন্য যথেষ্ট রিযিক দেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "His Bounty, Then His Knowledge",
+          "bn": "আগে তাঁর অনুগ্রহ, তারপর জ্ঞান"
+        },
+        "p": [
+          {
+            "en": "Wa-llahu wasi'un 'alim: and Allah is Vast, Knowing. At-Tabari ties the names to the command: Allah is vast in bounty and generous in His gifts, so give your slave women in marriage, for He widens His bounty for them if they are poor; and He knows the poor and the rich among them, and no state of His creatures is hidden from Him. As-Sa'di reads the second name as knowledge of who deserves His bounty, so that He gives each what His knowledge and wisdom require.",
+            "bn": "ওয়াল্লাহু ওয়াসিউন আলীম: আর আল্লাহর দান প্রশস্ত, তিনি সব জানেন। তাবারী নাম দুটিকে আদেশের সঙ্গে জুড়ে দেন। আল্লাহর অনুগ্রহ প্রশস্ত, দানে তিনি উদার। তাই তোমাদের দাসীদের বিয়ে দাও, তারা গরিব হলে তিনি নিজ অনুগ্রহে তাদের প্রশস্ততা দেবেন। তাদের মধ্যে কে গরিব, কে ধনী, তিনি জানেন, সৃষ্টির কোনো অবস্থাই তাঁর কাছে লুকানো নয়। সা'দীর কাছে দ্বিতীয় নামটির মানে, তাঁর অনুগ্রহ পাওয়ার যোগ্য কে, তা তিনি জানেন। তাই তাঁর জ্ঞান ও হিকমত যা চায়, প্রত্যেককে তিনি তা-ই দেন।"
+          },
+          {
+            "en": "Where it speaks of masters and slaves, the verse describes its own time. It licenses nothing against any living person or community: no pressure on any woman to marry, no contempt for the poor, none for people whose forebears were once enslaved. Nor does it reproach those who cannot marry or have not married. The next verse, 24:33, turns to people without the means, with patience and with the same bounty. For everyone who has a say in another's marriage, its question stays practical: who near me is waiting, and what could I make easier?",
+            "bn": "মনিব আর দাসের কথায় আয়াতটি তার নিজের সময়ের বর্ণনা দেয়। জীবিত কোনো মানুষ বা সমাজের বিরুদ্ধে কোনো কিছুর অনুমতি এতে নেই। কোনো নারীকে বিয়ের জন্য চাপ দেওয়ার অনুমতি নেই। গরিবকে তুচ্ছ করার অনুমতি নেই, যাদের পূর্বপুরুষ একদিন দাসত্বে ছিলেন তাদেরও নয়। যারা বিয়ে করতে পারেনি বা করেনি, তাদের কোনো দোষও আয়াতটি ধরে না। পরের আয়াত ২৪:৩৩ ফেরে সামর্থ্যহীনদের দিকেই, ধৈর্যের কথা আর সেই একই অনুগ্রহের আশা নিয়ে। অন্যের বিয়েতে যার মতামত চলে, তার জন্য প্রশ্নটা একেবারে হাতের কাছের: আমার আশপাশে কে অপেক্ষায় আছে, আর তার কোন কষ্টটা আমি কমাতে পারি?"
+          }
+        ]
+      }
+    ]
+  },
   "24:33": {
     "sections": [
       {

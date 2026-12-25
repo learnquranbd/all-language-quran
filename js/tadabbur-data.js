@@ -63373,6 +63373,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Argue only with knowledge and in the best way, begin from what you share, accept what is true from anyone, and leave unjudged what you cannot check.",
     "lessonBn": "তর্ক করুন শুধু জেনে আর উত্তম পন্থায়। শুরু করুন মিলের জায়গা থেকে, সত্য যার মুখেই আসুক মেনে নিন, আর যা যাচাই করতে পারেন না তা নিয়ে রায় দেবেন না।"
+  },
+  "24:32": {
+    "reflectionEn": "This verse does not speak first to the single person. It speaks to the people around them: marry off those among you who have no spouse. After two verses on guarding the eyes, it asks whoever has a say in someone's marriage to help open the lawful way. In an age of bondage it named men and women in bondage beside the free. Then it answers the excuse people reach for: if they are poor, Allah will enrich them from His bounty. He is Vast, and He knows. So I ask what I have been weighing. When someone decent came with little in hand, did I look at the person or at the purse? And do I give those still waiting kindness, or only questions?",
+    "reflectionBn": "আয়াতটি প্রথমেই অবিবাহিত মানুষটিকে ডাকে না। ডাকে তার আশপাশের মানুষকে: তোমাদের মধ্যে যাদের সঙ্গী নেই, তাদের বিয়ে দাও। চোখের হেফাজত নিয়ে দুটি আয়াতের পরই এ কথা। কারও বিয়েতে যাদের মতামতের দাম আছে, হালাল পথটা খুলে দেওয়ার কাজে তাদেরও হাত লাগাতে বলা হচ্ছে। দাসত্বের সেই যুগে স্বাধীন মানুষের পাশেই এসেছে দাস-দাসীর কথা। তারপর আসে সেই অজুহাতের জবাব, যা মানুষ সহজেই দেয়: তারা গরিব হলে আল্লাহ নিজ অনুগ্রহে তাদের অভাবমুক্ত করবেন। তাঁর দান প্রশস্ত, আর তিনি সব জানেন। তাই নিজেকে জিজ্ঞেস করি, আমি এতদিন কী মেপেছি? ভালো কোনো মানুষ যখন প্রায় খালি হাতে এসেছিল, আমি কি মানুষটাকে দেখেছি, নাকি তার পকেট? আর যারা এখনো অপেক্ষায়, তাদের আমি কি মমতা দিই, নাকি শুধু প্রশ্ন?",
+    "pointsEn": [
+      "Is there someone near me who hopes to marry, and what is one real thing I could do this month to help?",
+      "When talk of marriage turns to someone with little money, do I speak of that person with respect, or only of what they lack?",
+      "Do I let the cost of a wedding, or fear of what people will say, stand between two people who want a lawful life together?",
+      "How do I speak to people who are single, widowed or divorced: with respect, or with questions that hurt?",
+      "If Allah is Vast and Knowing, which worry about provision can I hand to Him today while I go on doing my part?"
+    ],
+    "pointsBn": [
+      "আমার কাছের কেউ কি বিয়ে করতে চাইছে? এ মাসে তার জন্য সত্যিকারের কোন কাজটা আমি করে দিতে পারি?",
+      "বিয়ের আলাপে যখন কম টাকার কোনো মানুষের কথা ওঠে, আমি কি তার কথা সম্মান দিয়ে বলি, নাকি শুধু তার কী নেই তা-ই বলি?",
+      "দুজন মানুষ হালাল জীবন গড়তে চায়। বিয়ের খরচ বা লোকে কী বলবে সেই ভয়কে আমি কি তাদের মাঝখানে দাঁড় করিয়ে রাখি?",
+      "যারা অবিবাহিত, বিধবা, বিপত্নীক বা তালাকপ্রাপ্ত, তাদের সঙ্গে আমি কীভাবে কথা বলি: সম্মান দিয়ে, নাকি এমন প্রশ্ন করে যা কষ্ট দেয়?",
+      "আল্লাহর দান প্রশস্ত, তিনি সব জানেন। তাহলে রিযিকের কোন দুশ্চিন্তাটা আজ তাঁর হাতে ছেড়ে দিয়ে আমি নিজের কাজটুকু করে যেতে পারি?"
+    ],
+    "lessonEn": "Help those around you who wish to marry, and never look down on anyone for having little; Allah's bounty is vast, and He knows their state.",
+    "lessonBn": "আশপাশে যারা বিয়ে করতে চায়, তাদের পাশে দাঁড়ান। হাতে কম আছে বলে কাউকে ছোট করে দেখবেন না। আল্লাহর অনুগ্রহ প্রশস্ত, আর তিনি সবার অবস্থা জানেন।"
   }
 };
 
