@@ -64333,6 +64333,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Answer the calls to Allah that reach you now, while an answer still helps, and when you warn others, let them hear that you fear for them.",
     "lessonBn": "আল্লাহর দিকে যে ডাক আজ আপনার কাছে পৌঁছায়, সময় থাকতেই তাতে সাড়া দিন। আর কাউকে সাবধান করলে এমনভাবে করুন, যেন সে বোঝে আপনি তার জন্যই ভয় পাচ্ছেন।"
+  },
+  "43:28": {
+    "reflectionEn": "Ibrahim (AS) spoke a sentence before his people, and this verse tells what became of it: it was made a word that stays among those who come after him, that they might return. Houses fall and herds scatter. A word can be lost sight of for generations and still be there to come back to. The verse does not say that every heir would hold it. It says the word would remain, and it leaves the returning as a hope. Someone carried this same word until it reached me. What have I done with it since? And when I am gone, what will those after me have heard from me so often that they can find their way back by it?",
+    "reflectionBn": "ইবরাহীম (আঃ) নিজের জাতির সামনে একটা কথা বলেছিলেন। সে কথার কী হলো, এ আয়াত তা জানায়: তা তাঁর পরে আসা মানুষদের মাঝে টিকে থাকা কালিমা হয়ে গেল, যাতে তারা ফিরে আসে। ঘর ভেঙে পড়ে, পশুর পাল ছড়িয়ে যায়। কিন্তু একটা কথা বহু প্রজন্ম চোখের আড়ালে থেকেও ফিরে আসার জায়গা হয়ে থাকতে পারে। আয়াত বলে না যে প্রত্যেক উত্তরাধিকারী তা ধরে রাখবে। বলে, কথাটা থাকবে, আর ফিরে আসাটা রাখে আশা হিসেবে। কেউ না কেউ এ কালিমা বয়ে এনেছেন বলেই তা আমার কাছে পৌঁছেছে। এরপর আমি তা নিয়ে কী করেছি? আর আমি যখন থাকব না, পরের মানুষগুলো আমার মুখে কোন কথা এত বার শুনে থাকবে যে তা ধরেই পথ চিনে ফিরতে পারে?",
+    "pointsEn": [
+      "Who carried the word of faith to me, and when did I last make du'a for them?",
+      "If the people closest to me had to say what they hear from me most, what would they name?",
+      "What part of my worship did I once hold close and have since let drop, and what would returning to it look like this week?",
+      "Do I ask Allah for the faith of the young people in my life as often as I worry about their future?",
+      "Do I lean on a pious family, or on being born into this religion, as if that could stand in for my own worship?"
+    ],
+    "pointsBn": [
+      "ঈমানের কথাটা আমার কাছে কে পৌঁছে দিয়েছিলেন? তাঁর জন্য শেষ কবে দোয়া করেছি?",
+      "সবচেয়ে কাছের মানুষদের যদি বলতে হয় আমার মুখে তারা কোন কথা সবচেয়ে বেশি শোনে, তারা কী বলবে?",
+      "কোন ইবাদতটা একসময় আঁকড়ে ধরেছিলাম, পরে ছেড়ে দিয়েছি? এ সপ্তাহে সেখানে ফিরতে হলে কী করতে হবে?",
+      "জীবনের ছোটদের ভবিষ্যৎ নিয়ে যত বার দুশ্চিন্তা করি, তাদের ঈমানের জন্য আল্লাহর কাছে তত বার চাই কি?",
+      "আমি কি দ্বীনদার পরিবার বা মুসলিম ঘরে জন্মের উপর এমনভাবে ভর করে আছি, যেন তা আমার নিজের ইবাদতের জায়গা নিতে পারে?"
+    ],
+    "lessonEn": "Keep the word of tawhid alive in your own speech and home, so that those after you have something to return to, and rely on your own worship, not on your lineage.",
+    "lessonBn": "নিজের মুখে ও ঘরে তাওহীদের কালিমা জীবন্ত রাখুন, যাতে পরের মানুষদের ফিরে আসার জায়গা থাকে। আর ভরসা রাখুন নিজের ইবাদতে, বংশপরিচয়ে নয়।"
   }
 };
 

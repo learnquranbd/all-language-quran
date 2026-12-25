@@ -2051,6 +2051,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "43:28": {
+    "sections": [
+      {
+        "h": {
+          "en": "What Became of the Sentence",
+          "bn": "সেই কথাটার পরে যা হলো"
+        },
+        "p": [
+          {
+            "en": "Wa ja'alaha kalimatan baqiyatan fi 'aqibihi la'allahum yarji'un: and he made it a word remaining among his descendants, that they might return. In 43:26 and 43:27 Ibrahim (AS) speaks to his father and his people. In this verse the speaking is over, and the Qur'an tells what became of the words. The reflection on 43:26 sets out the main reading, la ilaha illallah, with at-Tabari, Mujahid, Qatada and as-Suddi. It also gives the two answers on who made the word remain, Allah or Ibrahim, and as-Sa'di's account of how it lasted. What follows here is the handing on itself.",
+            "bn": "ওয়া জাআলাহা কালিমাতাম বাকিয়াতান ফী আকিবিহী লাআল্লাহুম ইয়ারজিঊন: আর তিনি একে তাঁর বংশধরদের মাঝে টিকে থাকা এক কালিমা করে দিলেন, যাতে তারা ফিরে আসে। ৪৩:২৬ ও ৪৩:২৭ আয়াতে ইবরাহীম (আঃ) কথা বলছেন পিতা আর নিজের জাতির সঙ্গে। এ আয়াতে বলা শেষ। কুরআন এবার জানায়, কথাটার কী হলো। কালিমাটির মূল ব্যাখ্যা লা ইলাহা ইল্লাল্লাহ, যা এসেছে তাবারী, মুজাহিদ, কাতাদা ও সুদ্দী থেকে। ৪৩:২৬ আয়াতের আলোচনায় তা বলা আছে। কে একে টিকিয়ে রাখলেন, আল্লাহ না ইবরাহীম (আঃ), সে প্রশ্নের দুটি উত্তরও সেখানে আছে। কথাটা কীভাবে টিকে রইল, তা নিয়ে সা'দীর বর্ণনাও আছে। এখানে আমরা দেখব হাতে হাতে তুলে দেওয়ার দিকটা।"
+          },
+          {
+            "en": "What does the it in ja'alaha pick up? At-Tabari takes the whole saying: I am free of what you worship, except Him who created me. Al-Qurtubi ties the pronoun to its last part, except Him who created me, and speaks of this word and this saying. As-Sa'di hears a quality more than a phrase. It is this praiseworthy trait, he says, the mother of all traits and their foundation: worship kept purely for Allah alone, and freedom from worshipping anything besides Him. A sentence can be repeated by rote. In as-Sa'di's reading, what was left behind was a way of worshipping.",
+            "bn": "জাআলাহা, 'একে করে দিলেন'। এই 'একে' বলতে কোনটা? তাবারী ধরেন পুরো কথাটা: তোমরা যার ইবাদত কর তা থেকে আমি মুক্ত, শুধু তিনি ছাড়া যিনি আমাকে সৃষ্টি করেছেন। কুরতুবী সর্বনামটি জোড়েন কথার শেষ অংশের সঙ্গে, 'শুধু তিনি ছাড়া যিনি আমাকে সৃষ্টি করেছেন', আর একে বলেন এই কালিমা ও এই উক্তি। সা'দী শোনেন বাক্যের চেয়ে বেশি কিছু, একটা গুণ। তাঁর ভাষায় এ সেই প্রশংসনীয় গুণ, যা সব গুণের মা ও ভিত্তি: ইবাদত খাঁটিভাবে শুধু আল্লাহর জন্য রাখা, আর তিনি ছাড়া অন্য সবকিছুর ইবাদত থেকে মুক্ত থাকা। না বুঝেও একটা বাক্য মুখস্থ আওড়ানো যায়। সা'দীর ব্যাখ্যায় যা রেখে যাওয়া হলো, তা ইবাদতের একটা ধরন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Other Names for the Word",
+          "bn": "কালিমাটির আরও যত নাম"
+        },
+        "p": [
+          {
+            "en": "Beside that main reading al-Qurtubi gathers several others. Ad-Dahhak: the word is that you worship none but Allah. 'Ikrima: it is Islam, because 22:78 says the name Muslims was given before. Al-Qurazi: it is the charge Ibrahim (AS) gave his sons, the words of 2:132. Ibn Zayd: it is his answer in 2:131, I have submitted to the Lord of the worlds; and at-Tabari reports that he recited 2:128 with it, make us both submissive to You.",
+            "bn": "এই মূল ব্যাখ্যার পাশে কুরতুবী আরও কয়েকটি মত জড়ো করেন। দাহহাক বলেন, কালিমাটি হলো: আল্লাহ ছাড়া কারও ইবাদত কোরো না। ইকরিমা বলেন, তা ইসলাম। তাঁর প্রমাণ ২২:৭৮ আয়াত, যেখানে আছে মুসলিম নামটা আগেই দেওয়া হয়েছিল। কুরাযী বলেন, তা ছেলেদের প্রতি ইবরাহীম (আঃ)-এর ওসিয়ত, ২:১৩২ আয়াতের কথাগুলো। ইবন যায়দ বলেন, তা ২:১৩১ আয়াতে তাঁর উত্তর: আমি সারা জগতের রবের কাছে আত্মসমর্পণ করলাম। তাবারীর বর্ণনায় ইবন যায়দ এর সঙ্গে ২:১২৮ আয়াতও পড়েছিলেন: আমাদের দুজনকে আপনার অনুগত করুন।"
+          },
+          {
+            "en": "Ibn Kathir brings several of these together. He counts 'Ikrima and ad-Dahhak among those who said la ilaha illallah, and of Ibn Zayd's word of Islam he says that it goes back to what the group said. Al-Qurtubi lists the views without weighing them, and adds another under the words it is said: the word is prophethood. With it he sets a remark of Ibn al-'Arabi, that prophethood did not cease to remain in the offspring of Ibrahim. That view stands apart. The others name something any heir could say and hold; prophethood went only to those Allah chose, and it was sealed with Muhammad ﷺ (33:40).",
+            "bn": "ইবন কাসীর এর কয়েকটিকে এক জায়গায় আনেন। যাঁরা লা ইলাহা ইল্লাল্লাহ বলেছেন, তাঁদের মধ্যেই তিনি ইকরিমা ও দাহহাকের নাম নেন। আর ইবন যায়দের 'ইসলামের কালিমা' নিয়ে বলেন, তা শেষ পর্যন্ত ওই দলের কথাতেই ফিরে যায়। কুরতুবী মতগুলো বলেন, কিন্তু কোনটি ভারী সে বিচার করেন না। 'বলা হয়' কথাটি দিয়ে তিনি আরও একটি মত যোগ করেন: কালিমাটি হলো নবুওয়াত। সঙ্গে আনেন ইবনুল আরাবীর মন্তব্য, ইবরাহীম (আঃ)-এর বংশে নবুওয়াত বরাবর টিকে ছিল। এ মতটি বাকিগুলো থেকে আলাদা। অন্য মতগুলোর কালিমা যেকোনো উত্তরাধিকারী মুখে বলতে ও আঁকড়ে ধরতে পারে। নবুওয়াত পেয়েছেন কেবল তাঁরা, আল্লাহ যাঁদের বেছে নিয়েছেন, আর তা শেষ হয়েছে মুহাম্মাদ ﷺ-এর মাধ্যমে (৩৩:৪০)।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Follows Behind a Thing",
+          "bn": "যা কোনো কিছুর পেছনে আসে"
+        },
+        "p": [
+          {
+            "en": "'Aqib here means descendants, but al-Qurtubi starts from something wider. In the language, he says, it is a thing that comes after a thing, whether of the same kind or not. People say a'qaba Allahu bi-khayr, meaning that He brought ease after hardship, and they say that white hair followed the black. That is why a man's children are called his 'aqib. From as-Sihah he also notes the same word for the heel, the back of the foot. The word looks at children from the side of time: they are the people who come after.",
+            "bn": "আকিব বলতে এখানে বংশধর। তবে কুরতুবী শুরু করেন আরও বড় অর্থ থেকে। ভাষায় আকিব হলো কোনো জিনিসের পরে আসা আরেক জিনিস, তা একই জাতের হোক বা না হোক। আরবেরা বলে আ'কাবাল্লাহু বিখাইর, মানে আল্লাহ কষ্টের পরে স্বস্তি এনে দিলেন। তারা এও বলে, কালো চুলের পিছু পিছু এল সাদা চুল। মানুষের সন্তানকে আকিব বলা হয় এ কারণেই। সিহাহ অভিধান থেকে তিনি আরও জানান, পায়ের পেছনের অংশ, অর্থাৎ গোড়ালির নামও এই শব্দ। শব্দটা সন্তানকে দেখে সময়ের দিক থেকে: তারা পরে আসা মানুষ।"
+          },
+          {
+            "en": "Who are they in this verse? His children, says Mujahid. Children and their children, says Ibn Shihab. His offspring, says Ibn Zayd. Ibn 'Abbas (RA) says those who come after him. At-Tabari, who relays these, does not arrange them as a dispute; he introduces them as saying much what he had said himself, that the 'aqib are Ibrahim's offspring. Al-Qurtubi glosses the word in the same way, his children and his children's children, and writes that the 'aqib is whoever comes after a person.",
+            "bn": "এ আয়াতে তারা কারা? মুজাহিদ বলেন, তাঁর সন্তান। ইবন শিহাব বলেন, সন্তান ও সন্তানের সন্তান। ইবন যায়দ বলেন, তাঁর বংশধর। ইবন আব্বাস (রাঃ) বলেন, তাঁর পরে যারা আসে। তাবারী এ মতগুলো বর্ণনা করেন, কিন্তু বিরোধ হিসেবে সাজান না। তিনি নিজে বলেছেন আকিব মানে ইবরাহীম (আঃ)-এর বংশধর, আর এঁদের কথাগুলো আনেন নিজের কথার কাছাকাছি বলে। কুরতুবীও শব্দটির একই ব্যাখ্যা দেন: তাঁর সন্তান ও সন্তানের সন্তান। তিনি লেখেন, কারও পরে যে আসে, সে-ই তার আকিব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kept Among Them, Not by All",
+          "bn": "তাদের মাঝে আছে, সবার কাছে নয়"
+        },
+        "p": [
+          {
+            "en": "The word is called baqiya, remaining. Qatada says what that means in practice, and at-Tabari has it from him by two chains. In the first: there have always been, among his offspring, those who say it after him. In the second: there are always among his offspring those who hold to the oneness of Allah and worship Him. Al-Qurtubi's version of the saying adds, until the Day of Resurrection. At-Tabari puts the same thing in his own voice: there has not ceased to be, in his offspring, someone who says this after him.",
+            "bn": "কালিমাটির বিশেষণ বাকিয়া, যা টিকে থাকে। কাজে তার মানে কী, তা বলেন কাতাদা। তাবারী কথাটা তাঁর কাছ থেকে এনেছেন দুটি সূত্রে। প্রথমটিতে আছে, ইবরাহীম (আঃ)-এর পরে তাঁর বংশে এ কথা বলার লোক সব সময়ই ছিল। দ্বিতীয়টিতে আছে, তাঁর বংশে এমন মানুষ সব সময়ই থাকে, যারা আল্লাহর একত্ব মানে আর তাঁর ইবাদত করে। কুরতুবীর আনা ভাষ্যে বাড়তি আছে, কিয়ামতের দিন পর্যন্ত। তাবারী নিজের ভাষায়ও একই কথা বলেন: ইবরাহীম (আঃ)-এর পরে তাঁর বংশে এ কথা বলার কেউ না কেউ বরাবরই ছিল।"
+          },
+          {
+            "en": "None of these sentences says that every descendant would hold to it. Ibn Kathir words it with care: the word was made lasting among his offspring, and those of them whom Allah guides follow him in it. Many of that line did worship idols, and the reflection on 14:35 gives the commentators' answers to that difficulty. Read through Qatada and Ibn Kathir, what remained was the word itself, always with someone to carry it, and so never out of reach of those who had let it drop.",
+            "bn": "এসব কথার কোনোটিই বলে না যে প্রত্যেক বংশধর তা ধরে রাখবে। ইবন কাসীর কথাটা বলেন মেপে: কালিমাটি তাঁর বংশে স্থায়ী করা হলো, আর তাদের মধ্যে আল্লাহ যাদের হিদায়াত দেন, তারা এতে তাঁর অনুসরণ করে। এ বংশের অনেকেই তো মূর্তিপূজা করেছে। তাফসীরকারেরা এ প্রশ্নের কী জবাব দিয়েছেন, তা আছে ১৪:৩৫ আয়াতের আলোচনায়। কাতাদা ও ইবন কাসীরের কথা ধরে পড়লে টিকে রইল কালিমাটিই। তাকে বহন করার কেউ না কেউ সব সময় ছিল। তাই যারা তা হাত থেকে ফেলে দিয়েছিল, তাদের নাগালের বাইরেও তা কখনো যায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heirs Who Charge Each Other",
+          "bn": "যে উত্তরাধিকার মুখে মুখে চলে"
+        },
+        "p": [
+          {
+            "en": "How does a word stay? Al-Qurtubi answers with two verbs. They inherited, he says, the disowning of all worship besides Allah's, and some of them charged others with it. Property changes hands by itself when its owner dies. This inheritance moved because people spoke. On al-Qurazi's reading the charge is the word itself: what remained in Ibrahim's line was his bequest to his sons, that Allah has chosen the religion for them. That scene, and Ya'qub's question to his sons at his death, belong to 2:132 and 2:133, and they are treated there.",
+            "bn": "একটা কথা টিকে থাকে কীভাবে? কুরতুবী উত্তর দেন দুটি ক্রিয়ায়। আল্লাহ ছাড়া অন্য সবকিছুর ইবাদত অস্বীকার করা তারা উত্তরাধিকার হিসেবে পেয়েছে, আর একে অন্যকে এর ওসিয়তও করেছে। মালিক মারা গেলে সম্পত্তি আপনা থেকেই হাত বদলায়। এ উত্তরাধিকার এগিয়েছে মানুষ মুখ খুলেছে বলে। কুরাযীর মতে তো ওসিয়তটাই সেই কালিমা। ইবরাহীম (আঃ)-এর বংশে যা টিকে রইল, তা ছেলেদের প্রতি তাঁর এই ওসিয়ত যে আল্লাহ তাদের জন্য এ দ্বীন বেছে নিয়েছেন। সে দৃশ্য, আর মৃত্যুর সময় ছেলেদের কাছে ইয়াকুব (আঃ)-এর প্রশ্ন, ২:১৩২ ও ২:১৩৩ আয়াতের বিষয়। আলোচনাও সেখানে আছে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an describes the outcome. Ibrahim (AS) did not keep tawhid to himself but urged his posterity to stay firm on it as well, and as a result a large number of them held to it. Its note that many in and around Makkah still kept his original religion when the Prophet ﷺ came is cited in the reflection on 43:29. The Makkans' own appeal to their fathers (43:22) is treated in the reflections on 43:26 and 43:29.",
+            "bn": "ফল কী হলো, তা বলে মাআরিফুল কুরআন। ইবরাহীম (আঃ) তাওহীদকে নিজের মধ্যে আটকে রাখেননি, বংশধরদেরও এর উপর অটল থাকতে তাগিদ দিয়েছেন। তারই ফলে তাদের বড় একটা অংশ তা ধরে রেখেছিল। নবী ﷺ যখন এলেন, তখনো মক্কা ও তার আশপাশে অনেকে তাঁর আদি দ্বীনে ছিলেন, মাআরিফের এ কথাটি আছে ৪৩:২৯ আয়াতের আলোচনায়। আর মক্কাবাসীরা নিজেরা যে বাপ-দাদার দোহাই দিত (৪৩:২২), সে কথা আছে ৪৩:২৬ ও ৪৩:২৯ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Prayers Behind the Gift",
+          "bn": "এই নিয়ামতের পেছনে দুই দোয়া"
+        },
+        "p": [
+          {
+            "en": "Why was this given to Ibrahim (AS)? Al-Qurtubi quotes Ibn al-'Arabi, who traces it to two prayers of his that were answered, and says that through them it stayed in his descendants, joined to the long ages. The first is in 2:124. Allah tells him, I am making you a leader for people; he asks, and of my offspring? The answer is, My covenant does not reach the wrongdoers. Ibn al-'Arabi hears a yes in that reply, with an exception: whoever among them does wrong has no covenant. The second is 14:35, keep me and my sons from worshipping idols.",
+            "bn": "ইবরাহীম (আঃ)-কে এ নিয়ামত দেওয়া হলো কেন? কুরতুবী এখানে ইবনুল আরাবীকে উদ্ধৃত করেন। তিনি এর উৎস দেখেন ইবরাহীম (আঃ)-এর কবুল হওয়া দুটি দোয়ায়। এ দোয়ার কারণেই তা তাঁর বংশধরদের মাঝে যুগের পর যুগ ধরে চলেছে। প্রথমটি ২:১২৪ আয়াতে। আল্লাহ বলেন, আমি তোমাকে মানুষের ইমাম বানাচ্ছি। তিনি জানতে চান, আমার বংশধরদের মধ্য থেকেও? উত্তর আসে, আমার প্রতিশ্রুতি যালিমদের কাছে পৌঁছায় না। ইবনুল আরাবী এ উত্তরে 'হ্যাঁ' শোনেন, তবে ব্যতিক্রমসহ: তাদের মধ্যে যে যুলুম করে, তার জন্য কোনো প্রতিশ্রুতি নেই। দ্বিতীয়টি ১৪:৩৫ আয়াতে: আমাকে ও আমার ছেলেদের মূর্তিপূজা থেকে দূরে রাখুন।"
+          },
+          {
+            "en": "Another opinion is recorded there, that the first of them is rather 26:84, grant me a tongue of truth among later people, so that every nation honours him, his own children and others who meet him in Sam or Nuh. The reflections on 14:35 and on 26:83 to 26:85 treat those prayers in full. What matters for 43:28 is the exception. As Ibn al-'Arabi explains it, the gift to the line was real, and descent alone still guaranteed nobody a place in it. A descendant who does wrong has the ancestor and is without the covenant.",
+            "bn": "সেখানে আরেকটি মতও আছে। সে মতে প্রথম দোয়াটি বরং ২৬:৮৪ আয়াতের: পরবর্তীদের মাঝে আমার জন্য সত্যের জবান রেখে দিন। তাই সব জাতিই তাঁকে সম্মান করে, তাঁর নিজের সন্তানেরা, আর অন্যেরাও, যাদের বংশধারা সাম বা নূহ (আঃ)-এ গিয়ে তাঁর সঙ্গে মেলে। দোয়াগুলোর পুরো আলোচনা আছে ১৪:৩৫ আর ২৬:৮৩ থেকে ২৬:৮৫ আয়াতের লেখায়। ৪৩:২৮ আয়াতের জন্য জরুরি হলো ওই ব্যতিক্রমটা। ইবনুল আরাবীর ব্যাখ্যায় বংশের প্রতি দানটা সত্যিই ছিল, তবু শুধু বংশের জোরে কারও জায়গা পাকা হয়নি। যে বংশধর যুলুম করে, তার পূর্বপুরুষ আছেন, কিন্তু প্রতিশ্রুতি নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Return, but to What",
+          "bn": "ফিরে আসা, কিন্তু কিসের দিকে"
+        },
+        "p": [
+          {
+            "en": "The verse closes on a hope: la'allahum yarji'un, that they might return. Return to what? Ibn Kathir and as-Sa'di say, to it, to the word. At-Tabari says: to obeying their Lord, coming back to His worship, and repenting of their disbelief and their sins. He relays Qatada's gloss, they repent, or they take heed. Al-Baghawi relays as-Suddi's, that they repent and return to obeying Allah, and the Muyassar joins obedience with tawhid. Some name the word and others the Lord it speaks of; none sets these against each other.",
+            "bn": "আয়াত শেষ হয় আশা দিয়ে: লাআল্লাহুম ইয়ারজিঊন, যাতে তারা ফিরে আসে। কিসের দিকে? ইবন কাসীর ও সা'দী বলেন, এর দিকে, মানে কালিমাটির দিকে। তাবারী বলেন, তারা ফিরবে রবের আনুগত্যে, ফিরে আসবে তাঁর ইবাদতে, তওবা করবে কুফর ও গুনাহ থেকে। কাতাদার ব্যাখ্যাও তিনি আনেন: তারা তওবা করবে, অথবা উপদেশ নেবে। বাগাভী আনেন সুদ্দীর কথা, তারা তওবা করে আল্লাহর আনুগত্যে ফিরবে। মুয়াসসার আনুগত্যের সঙ্গে তাওহীদও জুড়ে দেয়। কারও কথায় ফেরা কালিমার দিকে, কারও কথায় সেই রবের দিকে, কালিমাটি যাঁর কথা বলে। উত্তরগুলোকে তাঁদের কেউ মুখোমুখি দাঁড় করাননি।"
+          },
+          {
+            "en": "And who is they? Al-Baghawi names the people of Makkah: perhaps they will follow this religion and come back from what they are upon to the religion of Ibrahim. Al-Qurtubi offers a different reading, in which the order of the words is rearranged and the clause goes with 43:27: He will guide me, that they might return; and He made it a word remaining among his descendants. In that reading Ibrahim (AS) said it to the people in front of him, hoping they would turn back from worshipping others. Both readings are left here as they stand.",
+            "bn": "আর 'তারা' কারা? বাগাভী মক্কার লোকদের কথা বলেন: হয়তো তারা এ দ্বীনের অনুসরণ করবে, আর যা নিয়ে আছে তা ছেড়ে ইবরাহীম (আঃ)-এর দ্বীনে ফিরবে। কুরতুবী আরেকভাবেও পড়েন। সেখানে বাক্যের ক্রম আগে-পরে করে শেষ অংশটি জুড়ে যায় ৪৩:২৭ আয়াতের সঙ্গে: তিনি আমাকে পথ দেখাবেন, যাতে তারা ফিরে আসে; আর একে তিনি তাঁর বংশধরদের মাঝে টিকে থাকা কালিমা করে দিলেন। এভাবে পড়লে ইবরাহীম (আঃ) কথাটা বলেছিলেন সামনে দাঁড়ানো মানুষগুলোকেই, এই আশায় যে তারা অন্যের ইবাদত থেকে ফিরে আসবে। দুই পাঠই এখানে যেমন আছে তেমন রাখা হলো।"
+          },
+          {
+            "en": "Al-Baghawi's reading gives the word return its weight. The Makkans met the Prophet's call by pointing to what their fathers had done. In this reading he was calling them further back than those fathers, to a word left in their own line. What became of that hope among the heirs is the matter of the next verse, and the reflection on 43:29 follows it.",
+            "bn": "বাগাভীর কথা ধরলে 'ফেরা' শব্দটার ওজন বোঝা যায়। মক্কার লোকেরা নবী ﷺ-এর ডাকের জবাবে বাপ-দাদার রীতি দেখিয়েছিল। অথচ এ পাঠে তিনি তাদের ডাকছিলেন সেই বাপ-দাদারও আগের এক জায়গায়, তাদের নিজেদের বংশেই রেখে যাওয়া এক কথার কাছে। উত্তরাধিকারীদের মধ্যে সে আশার কী হলো, তা পরের আয়াতের বিষয়, আর ৪৩:২৯ আয়াতের আলোচনা সেদিকেই যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Parents Can Take Up",
+          "bn": "মা-বাবা যা হাতে নিতে পারেন"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an draws a duty for parents from this verse. The reflection on 43:29 sets it out, together with ash-Sha'rani's advice on du'a. One step in its reasoning belongs here. Ma'arif recalls that Ya'qub (AS), shortly before his death, directed his sons to remain firm on the correct faith, and it calls such effort a consistent practice of the prophets. The ways of doing it are many, it says, and should suit the situation.",
+            "bn": "মাআরিফুল কুরআন এ আয়াত থেকে মা-বাবার একটি কর্তব্য বের করে। ৪৩:২৯ আয়াতের আলোচনায় তা বলা আছে, সঙ্গে আছে দোয়া নিয়ে শা'রানীর পরামর্শও। তবে মাআরিফের যুক্তির একটি ধাপ এখানকার। মৃত্যুর অল্প আগে ইয়াকুব (আঃ) ছেলেদের সঠিক ঈমানের উপর অটল থাকতে বলেছিলেন। মাআরিফ সে কথা মনে করিয়ে দেয়, আর এমন চেষ্টাকে বলে নবীদের নিয়মিত রীতি। এর উপায় অনেক, পরিস্থিতি বুঝে কাজে লাগাতে হয়।"
+          },
+          {
+            "en": "That is a single commentary's lesson, and it sits well with the verse's own last words. The word is made to remain; the returning is put as a hope. What follows is our reflection, not a commentator's. A parent who has taught and prayed, and whose child has still wandered, is not told here that the work was wasted. What was said stays within the child's reach. And a person without children still has people who come after them, pupils, nephews and nieces, younger friends, who will remember what they heard from them most often.",
+            "bn": "এ শিক্ষা একটি তাফসীরের, আর আয়াতের শেষ শব্দগুলোর সঙ্গে তা মানায়। কালিমাটি টিকে থাকবে, এ কথা বলা হয়েছে। ফিরে আসাটা রাখা হয়েছে আশা হিসেবে। এর পরের ভাবনাটা আমাদের, কোনো তাফসীরকারের নয়। যে মা বা বাবা শিখিয়েছেন, দোয়াও করেছেন, তবু সন্তান দূরে সরে গেছে, এ আয়াত তাঁকে বলে না যে সব বৃথা গেল। যা বলা হয়েছে, তা সন্তানের নাগালেই থেকে যায়। যাঁর সন্তান নেই, তাঁর পরেও মানুষ আসে: ছাত্র, ভাগনে-ভাতিজি, বয়সে ছোট বন্ধু। তাঁর মুখে যে কথা সবচেয়ে বেশি শুনেছে, তারা সেটাই মনে রাখবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Heir by Holding On",
+          "bn": "ধরে রাখলেই উত্তরাধিকারী"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith to the meaning of this verse, and none gives an occasion for it. The narrations al-Qurtubi quotes belong to a legal discussion of gifts and endowments under the word 'aqib, and are left aside. Something needs saying plainly. The verse speaks of Ibrahim's descendants, and al-Baghawi applies its hope to the Makkans of the Prophet's time. It licenses nothing against any people, tribe or family living now, and it hands no family today a rank by its blood.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই আয়াতের অর্থের সঙ্গে কোনো হাদীস জোড়েনি, নাযিলের কোনো উপলক্ষও বলেনি। কুরতুবী যেসব বর্ণনা আনেন, সেগুলো আকিব শব্দ ধরে দান ও ওয়াকফের মাসআলার আলোচনায়, তাই এখানে বাদ রইল। একটা কথা সোজাসুজি বলা দরকার। আয়াতটি ইবরাহীম (আঃ)-এর বংশধরদের নিয়ে, আর বাগাভী এর আশাটুকু মেলান নবী ﷺ-এর সময়ের মক্কাবাসীর সঙ্গে। আজকের কোনো জাতি, গোত্র বা পরিবারের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। রক্তের জোরে মর্যাদার দাবিও এ আয়াত আজকের কোনো পরিবারের হাতে তুলে দেয় না।"
+          },
+          {
+            "en": "What it leaves is a question to put to oneself. This word reached me through people: a parent, a teacher, a book by a stranger, many mouths I will never be able to name. I did not start it. I can keep saying it with its meaning, let it decide whom I worship and whom I ask, and come back to it when I have drifted. I can also say it where those younger than me will hear. Then, when I am part of someone's past, there will be something there for them to return to.",
+            "bn": "যা থাকে তা নিজেকে করার মতো প্রশ্ন। এ কালিমা আমার কাছে এসেছে মানুষের হাত ধরে: মা-বাবা, কোনো শিক্ষক, অচেনা কারও লেখা বই, এমন বহু মুখ যাদের নাম আমি কোনোদিন জানব না। শুরুটা আমি করিনি। আমি পারি অর্থ বুঝে কথাটা বলে যেতে। কার ইবাদত করব, কার কাছে চাইব, তা এই কথাকেই ঠিক করতে দিতে পারি। দূরে সরে গেলে ফিরে আসতে পারি। এমন জায়গায়ও বলতে পারি, যেখানে আমার ছোটরা শুনবে। তাহলে আমি যখন কারও অতীত হয়ে যাব, তখন তাদের ফিরে আসার মতো কিছু সেখানে থাকবে।"
+          }
+        ]
+      }
+    ]
+  },
   "43:29": {
     "sections": [
       {
