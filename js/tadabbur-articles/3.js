@@ -12931,6 +12931,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:172": {
+    "sections": [
+      {
+        "h": {
+          "en": "Wounds Not Yet Closed",
+          "bn": "ক্ষত তখনো তাজা"
+        },
+        "p": [
+          {
+            "en": "Verse 3:171 ended on a promise: Allah does not let the reward of the believers be lost. This verse sets a group of people beside that promise. Alladhina istajabu lillahi wa-r-rasuli min ba'di ma asabahumu al-qarh: those who responded to Allah and the Messenger after the wound had struck them. Then comes what waits for them: for those of them who did good and feared Allah, a great reward. Fifteen words hold together three things we usually keep apart: an injury, an act of obedience, and a reward.",
+            "bn": "৩:১৭১ আয়াত শেষ হয়েছিল এক ওয়াদা দিয়ে: আল্লাহ মুমিনদের প্রতিদান নষ্ট হতে দেন না। এ আয়াত সেই ওয়াদার পাশে দাঁড় করায় কিছু মানুষকে। আল্লাযীনাসতাজাবূ লিল্লাহি ওয়ার রাসূলি মিম বা'দি মা আসাবাহুমুল কারহ: আঘাত পাওয়ার পরও যারা আল্লাহ ও রাসূলের ডাকে সাড়া দিয়েছে। তারপর আসে তাদের জন্য কী অপেক্ষা করছে: তাদের মধ্যে যারা ভালো কাজ করেছে ও আল্লাহকে ভয় করেছে, তাদের জন্য মহা প্রতিদান। আঘাত, আনুগত্য আর প্রতিদান, এই তিনটি জিনিস আমরা সাধারণত আলাদা করে রাখি। মাত্র পনেরোটি শব্দে আয়াত তিনটিকেই একসঙ্গে ধরে।"
+          },
+          {
+            "en": "Al-qarh is the injury. At-Tabari glosses it as wounds and cuts; Ibn Ishaq, whom he quotes, speaks of the pain of the wounds they carried; al-Muyassar names both pains and wounds. The same word stands in 3:140, where the believers are told that if a wound has touched them, a wound like it has touched the other people. There the word consoles. This verse praises the response and names the injury straight after, so nobody mistakes this for easy obedience.",
+            "bn": "কারহ মানে আঘাত। তাবারীর ব্যাখ্যায় তা জখম আর কাটাছেঁড়া। তিনি ইবন ইসহাকের কথা উদ্ধৃত করেন, যেখানে আছে জখমের যন্ত্রণা নিয়েই তাঁদের পথচলার কথা। মুয়াসসার যন্ত্রণা আর জখম দুটোরই নাম নেয়। একই শব্দ আছে ৩:১৪০ আয়াতে, যেখানে মুমিনদের বলা হয়, তোমাদের গায়ে আঘাত লেগে থাকলে অন্য পক্ষের গায়েও তেমনই আঘাত লেগেছে। সেখানে শব্দটি সান্ত্বনা দেয়। এ আয়াত সাড়ার প্রশংসা করে, ঠিক তার পরেই আঘাতের কথা বলে। কেউ যেন একে সহজ আনুগত্য না ভাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fresh Sentence or Continued Praise",
+          "bn": "নতুন বাক্য, না আগের জের"
+        },
+        "p": [
+          {
+            "en": "How does alladhina, those who, join what came before? Al-Qurtubi allows more than one answer. It may stand as the subject of a new sentence, or it may stand in for the believers of 3:171, or for those in 3:170 who have not yet joined the martyrs. At-Tabari takes the link with 3:171 and reads the two verses as one statement: Allah does not let the reward of the believers be lost, the ones who answered Allah and the Messenger after the wounds had struck them. Al-Baghawi reads it the same way, as a description of those believers.",
+            "bn": "আয়াতের শুরুর শব্দ আল্লাযীনা, অর্থাৎ যারা। আগের কথার সঙ্গে তা জুড়ল কীভাবে? কুরতুবী একাধিক উত্তরের পথ খোলা রাখেন। এটি নতুন বাক্যের কর্তা হতে পারে। আবার ৩:১৭১ আয়াতের মুমিনদের জায়গায় বসতে পারে, কিংবা ৩:১৭০ আয়াতের সেই মানুষদের জায়গায়, যারা এখনো শহীদদের সঙ্গে গিয়ে মেলেনি। তাবারী একে জোড়েন ৩:১৭১ আয়াতের সঙ্গে। তাঁর কাছে দুই আয়াত মিলে একটাই কথা: আল্লাহ মুমিনদের প্রতিদান নষ্ট করেন না, সেই মুমিনদের, যারা জখম হওয়ার পরও আল্লাহ ও রাসূলের ডাকে সাড়া দিয়েছে। বাগাভীও এভাবেই পড়েন, ওই মুমিনদের পরিচয় হিসেবে।"
+          },
+          {
+            "en": "Al-Baghawi then hears a stop after al-qarh. The statement is complete there, he says, and a new one begins: for those of them who did good and feared Allah, a great reward. None of these readings changes who is being praised. They differ over whether the verse introduces these people afresh or goes on describing the believers of the promise before it.",
+            "bn": "বাগাভী এরপর কারহ শব্দের শেষে একটা বিরতি শোনেন। তিনি বলেন, কথা সেখানেই পূর্ণ, এরপর শুরু হয় নতুন কথা: তাদের মধ্যে যারা ভালো কাজ করেছে ও আল্লাহকে ভয় করেছে, তাদের জন্য মহা প্রতিদান। কার প্রশংসা হচ্ছে, তা এসব মতের কোনোটিতেই বদলায় না। তফাত শুধু এটুকু: আয়াত কি এই মানুষদের নতুন করে চেনাচ্ছে, নাকি আগের ওয়াদার সেই মুমিনদেরই পরিচয় দিয়ে চলেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Only Yesterday's Company",
+          "bn": "গতকালের সঙ্গীরাই শুধু"
+        },
+        "p": [
+          {
+            "en": "Which occasion is this? At-Tabari places it at the pursuit to Hamra' al-Asad, the day after Uhud; al-Baghawi and al-Qurtubi call that the majority view, and Ibn Kathir the correct view. Mujahid and 'Ikrima are reported to have placed it at the Lesser Badr a year later; al-Qurtubi, who ties their view to 3:173 and 3:174, calls it isolated. Yet Ibn Kathir reports Hamra' al-Asad from 'Ikrima too. The article on 3:173 sets out the arguments.",
+            "bn": "এটি কোন ঘটনার কথা? তাবারীর মতে উহুদের পরদিন হামরাউল আসাদ পর্যন্ত শত্রুর পিছু নেওয়া। বাগাভী ও কুরতুবী একে বলেন অধিকাংশের মত, আর ইবন কাসীর বলেন এটাই সঠিক। মুজাহিদ ও ইকরিমা থেকে বর্ণিত আছে, ঘটনাটা এক বছর পরের, ছোট বদরের। কুরতুবী তাঁদের মতটা রাখেন ৩:১৭৩ ও ৩:১৭৪ আয়াতের বেলায়, আর একে বিচ্ছিন্ন মত বলেন। তবে ইকরিমা থেকেই ইবন কাসীর হামরাউল আসাদের কথাও বর্ণনা করেন। যুক্তিগুলো আছে ৩:১৭৩-এর প্রবন্ধে।"
+          },
+          {
+            "en": "Ibn Kathir gives the condition of that march in his own words: the Prophet ﷺ gave leave to go only to those who had been present at Uhud, and he names one exception, Jabir ibn 'Abdullah (RA). The people called were therefore the very ones on whom the blow had fallen. They set out, Ibn Kathir says, despite their wounds and the weakness those wounds had left, in obedience to Allah and His Messenger ﷺ.",
+            "bn": "সেই যাত্রার শর্ত ইবন কাসীর নিজের ভাষায় বলেন। যাঁরা উহুদে উপস্থিত ছিলেন, নবী ﷺ শুধু তাঁদেরই যাওয়ার অনুমতি দিয়েছিলেন। ব্যতিক্রম হিসেবে ইবন কাসীর একজনের নাম নেন, জাবির ইবন আবদুল্লাহ (রাঃ)। ফলে ডাক পেলেন ঠিক তাঁরাই, আঘাতটা যাঁদের ওপর এসে পড়েছিল। ইবন কাসীর বলেন, জখম আর জখমের দুর্বলতা নিয়েই তাঁরা বেরিয়ে পড়েন, আল্লাহ ও তাঁর রাসূল ﷺ-এর আনুগত্যে।"
+          },
+          {
+            "en": "Jabir's case comes from Ibn Ishaq's account, which at-Tabari and Ibn Kathir carry without grading it; al-Baghawi tells it too. His father had left him behind from Uhud with his seven sisters. It was not right for either of them, the father said, to leave those women with no man among them, and he would not put his son before himself in striving beside the Messenger ﷺ. Jabir had obeyed and stayed. Now he explained this, and he was allowed to march. What he lost at Uhud is told in the article that opens at 3:169.",
+            "bn": "জাবিরের ঘটনা আসে ইবন ইসহাকের বর্ণনায়। তাবারী ও ইবন কাসীর তা এনেছেন, তবে মান উল্লেখ করেননি। বাগাভীও ঘটনাটা বলেন। উহুদের সময় বাবা তাঁকে রেখে গিয়েছিলেন তাঁর সাতজন বোনের কাছে। বাবা বলেছিলেন, এই মেয়েদের কাছে কোনো পুরুষ না রেখে তাঁদের দুজনের কারওই চলে যাওয়া ঠিক নয়। আর রাসূল ﷺ-এর সঙ্গে জিহাদে যাওয়ার বেলায় ছেলেকে তিনি নিজের আগে রাখবেন না। জাবির কথা মেনে থেকে গিয়েছিলেন। এবার তিনি সব খুলে বললেন, আর যাওয়ার অনুমতি পেলেন। উহুদে তিনি কী হারিয়েছিলেন, তা আছে ৩:১৬৯ থেকে শুরু হওয়া প্রবন্ধে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Carried, One Walked",
+          "bn": "এক ভাই বয়, এক ভাই হাঁটে"
+        },
+        "p": [
+          {
+            "en": "Ibn Ishaq also passes on the words of a man of Banu 'Abd al-Ashhal, a Companion the report does not name. He and his brother had fought at Uhud and come home wounded. When the call went out, one said to the other: shall we miss an expedition with the Messenger of Allah ﷺ? They had no animal to ride, and both were badly hurt. The speaker's wounds were the lighter, so whenever his brother gave way he carried him for a stretch, and then the brother walked for a stretch, until they reached where the Muslims had reached. At-Tabari and Ibn Kathir carry it, ungraded.",
+            "bn": "ইবন ইসহাক বনু আবদিল আশহালের এক সাহাবীর কথাও পৌঁছে দেন, বর্ণনায় তাঁর নাম নেই। তিনি আর তাঁর ভাই উহুদে লড়ে জখম হয়ে ঘরে ফিরেছিলেন। বের হওয়ার ডাক শুনে একজন অন্যজনকে বললেন, রাসূলুল্লাহ ﷺ-এর সঙ্গে একটা অভিযান কি আমাদের হাতছাড়া হয়ে যাবে? চড়ার মতো কোনো বাহন নেই, দুজনেই গুরুতর জখম। যিনি ঘটনাটা বলছেন, তাঁর জখম ছিল তুলনায় হালকা। ভাই যখন আর পারতেন না, তিনি তাঁকে খানিকটা পথ বয়ে নিতেন, তারপর ভাই খানিকটা হাঁটতেন। এভাবেই তাঁরা পৌঁছান সেখানে, যেখানে মুসলমানরা পৌঁছেছিলেন। তাবারী ও ইবন কাসীর দুজনেই এটি এনেছেন, মান উল্লেখ না করে।"
+          },
+          {
+            "en": "Al-Qurtubi mentions, as something that has been said, that the verse came down about two wounded men of that clan, one leaning on the other. He gives no chain for it, and the verse itself speaks in the plural, of a company and not a pair. He adds that some, too badly wounded to walk and with nothing to ride, might be carried on men's necks. On one thing the reports agree: some could answer only because someone else helped them to.",
+            "bn": "কুরতুবী 'বলা হয়েছে' দিয়ে একটি কথা আনেন: আয়াতটি নাযিল হয়েছিল এই গোত্রেরই দুজন জখমি মানুষকে নিয়ে, যাঁদের একজন চলছিলেন অন্যজনের ওপর ভর দিয়ে। এর কোনো সনদ তিনি দেননি। আর আয়াত নিজে কথা বলে বহুবচনে, দুজনকে নিয়ে নয়, গোটা একটা দলকে নিয়ে। তিনি আরও বলেন, কেউ কেউ এত জখম ছিলেন যে হাঁটতে পারতেন না, বাহনও পেতেন না, তখন হয়তো তাঁদের কাঁধে করে নেওয়া হতো। এক জায়গায় বর্ণনাগুলো মেলে: কেউ কেউ সাড়া দিতে পেরেছিলেন শুধু এ কারণে যে অন্য কেউ তাঁদের সাহায্য করেছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "'A'isha to Her Sister's Son",
+          "bn": "বোনের ছেলেকে আয়েশার কথা"
+        },
+        "p": [
+          {
+            "en": "Al-Bukhari records in his Sahih (4077) that 'A'isha (RA) spoke of this verse to 'Urwa, son of her sister Asma': \"O son of my sister, your father az-Zubayr was among them, and Abu Bakr. When what struck the Messenger of Allah ﷺ on the day of Uhud had struck him and the idolaters had turned away from him, he feared that they would return. He said: Who will go after them? So seventy men of them came forward. He [the narrator] said: Among them were Abu Bakr and az-Zubayr.\" (our translation)",
+            "bn": "বুখারী তাঁর সহীহ গ্রন্থে (৪০৭৭) বর্ণনা করেন, আয়েশা (রাঃ) এ আয়াত নিয়ে তাঁর বোন আসমার ছেলে উরওয়াকে বলেছিলেন: \"হে আমার বোনের ছেলে, তাঁদের মধ্যে ছিলেন তোমার বাবা জুবাইর, আর আবু বকরও। উহুদের দিন রাসূলুল্লাহ ﷺ-এর ওপর যা আসার তা যখন এলো, আর মুশরিকরা তাঁর কাছ থেকে ফিরে গেল, তিনি আশঙ্কা করলেন তারা আবার আসবে। তিনি বললেন: কে তাদের পিছু নেবে? তখন তাঁদের মধ্য থেকে সত্তরজন সাড়া দিলেন। তিনি [বর্ণনাকারী] বলেন: তাঁদের মধ্যে ছিলেন আবু বকর ও জুবাইর।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "Sahih Muslim (2418) has it in shorter versions: both his fathers, she tells 'Urwa, were among the people of this verse, and one version explains that she meant Abu Bakr, his mother's father, and az-Zubayr. At-Tabari and al-Baghawi also carry a report in which she says it to another son of that sister, 'Abdullah ibn az-Zubayr: your father and your grandfather. Either way, a verse of praise reached the next generation with names attached.",
+            "bn": "সহীহ মুসলিমে (২৪১৮) কথাটা আরও ছোট আকারে আছে: উরওয়ার দুই বাবাই ছিলেন এই আয়াতের মানুষদের মধ্যে। একটি বর্ণনা বুঝিয়ে দেয়, তিনি বলছিলেন আবু বকর ও জুবাইরের কথা। আবু বকর উরওয়ার নানা। তাবারী ও বাগাভী আরেকটি বর্ণনা এনেছেন, সেখানে আয়েশা (রাঃ) কথাটা বলছেন ওই বোনেরই আরেক ছেলে আবদুল্লাহ ইবন জুবাইরকে: তোমার বাবা ও তোমার নানা। যেভাবেই হোক, প্রশংসার এই আয়াত পরের প্রজন্মের কাছে পৌঁছেছিল নামসহ।"
+          },
+          {
+            "en": "How many went? Al-Bukhari's report has seventy. Al-Baghawi also gives seventy and names twelve Companions among them, and a report from Ibn 'Abbas in at-Tabari has seventy as well. Al-Qurtubi says two hundred believers rose with the Prophet ﷺ, then sets al-Bukhari's seventy beside that number without choosing. Ma'arif al-Qur'an records both. The verse gives no number; it knows these people by what they did.",
+            "bn": "কতজন গিয়েছিলেন? বুখারীর বর্ণনায় সত্তর। বাগাভীও সত্তর বলেন, আর তাঁদের মধ্যে ১২ জন সাহাবীর নাম দেন। তাবারীতে ইবন আব্বাস (রাঃ) থেকে আসা এক বর্ণনাতেও সত্তর। কুরতুবী বলেন, নবী ﷺ-এর সঙ্গে দুশো মুমিন উঠে দাঁড়িয়েছিলেন। তারপর পাশেই রাখেন বুখারীর সত্তর, কোনোটা বেছে নেন না। মাআরিফুল কুরআনও দুই সংখ্যাই উল্লেখ করে। আয়াত নিজে কোনো সংখ্যা দেয় না। এই মানুষগুলোকে সে চেনায় তাঁদের কাজ দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Eight Miles to Be Seen",
+          "bn": "শত্রুকে দেখাতে আট মাইল"
+        },
+        "p": [
+          {
+            "en": "What was the march for? At-Tabari says the Prophet ﷺ followed Abu Sufyan as far as Hamra' al-Asad, eight miles from Madinah, so that people would see that he and his Companions still had strength against their enemy. Ibn Ishaq adds that it was to let the enemy know that what had struck the believers had not weakened them. They stayed there three days, Ibn Ishaq says, and went home. The strength on show was that of people who were hurt and came anyway.",
+            "bn": "এই যাত্রা কিসের জন্য? তাবারী বলেন, নবী ﷺ আবু সুফিয়ানের পিছু নিয়ে মদীনা থেকে ৮ মাইল দূরের হামরাউল আসাদ পর্যন্ত গিয়েছিলেন, যেন মানুষ দেখে, শত্রুর মোকাবিলায় তাঁর ও তাঁর সাহাবীদের শক্তি এখনো আছে। ইবন ইসহাক যোগ করেন, শত্রু যেন জানে, যে আঘাত এসেছে তা মুমিনদের দুর্বল করেনি। ইবন ইসহাক জানান, সেখানে তিনটি দিন থেকে তাঁরা ফিরে আসেন। যে শক্তি সেদিন দেখা গেল, তা এমন মানুষদের শক্তি, যাঁরা আহত, তবু এসেছেন।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: a company of Companions who answered a command given by the Messenger ﷺ himself, by most accounts the day after an army had attacked them. It licenses nothing against any living person or community, and it is no call to arms for anyone today. No person or group can lift that command out of its day and issue it in their own name. What passes to a reader is the manner of the answer: hurt, and still obedient.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াত সেটুকুই বর্ণনা করে, যা তার ভাষায় আছে: সাহাবীদের একটি দল রাসূল ﷺ-এর নিজের দেওয়া এক আদেশে সাড়া দিয়েছিলেন। অধিকাংশের মতে তার আগের দিনই এক বাহিনী তাঁদের আক্রমণ করেছিল। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। আজ কাউকে অস্ত্র হাতে নেওয়ার ডাকও দেয় না। সেই দিনের আদেশ তুলে এনে নিজের নামে জারি করার অধিকার কোনো ব্যক্তি বা দলের নেই। পাঠকের কাছে যা পৌঁছায় তা সাড়া দেওয়ার ধরন: আহত, তবু অনুগত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Call No Verse Records",
+          "bn": "কুরআনে যে ডাক লেখা নেই"
+        },
+        "p": [
+          {
+            "en": "The order to pursue came from the Messenger ﷺ, and no verse of the Qur'an, Ma'arif al-Qur'an says, mentions it. Yet when the Qur'an praises those who obeyed it, it says they responded to Allah and the Messenger. Ma'arif concludes that what the Messenger ﷺ commands is Allah's command too, even when the Book does not mention it. 4:80 states the principle outright: whoever obeys the Messenger has obeyed Allah. As-Sa'di puts it the same way: with their wounds on them, they went out answering and obeying Allah and His Messenger.",
+            "bn": "পিছু নেওয়ার আদেশ দিয়েছিলেন রাসূল ﷺ। মাআরিফুল কুরআন বলে, কুরআনের কোনো আয়াতে সে আদেশের উল্লেখ নেই। অথচ যাঁরা তা মেনেছিলেন, তাঁদের প্রশংসায় কুরআন বলে, তাঁরা আল্লাহ ও রাসূলের ডাকে সাড়া দিয়েছেন। গ্রন্থটি এ থেকে সিদ্ধান্ত টানে: রাসূল ﷺ যা আদেশ করেন তা আল্লাহরও আদেশ, আল্লাহর কিতাবে তার উল্লেখ না থাকলেও। ৪:৮০ আয়াত মূলনীতিটা খুলে বলে: যে রাসূলের আনুগত্য করল, সে আল্লাহরই আনুগত্য করল। সা'দীও এভাবেই বলেন: গায়ে জখম নিয়েই তাঁরা বের হয়ে আল্লাহ ও তাঁর রাসূলের ডাকে সাড়া দিয়েছেন, আনুগত্য করেছেন।"
+          },
+          {
+            "en": "Al-Qurtubi and al-Baghawi both gloss istajabu simply as answered. In 8:24 the same verb is a command, respond to Allah and to the Messenger, and the article there studies the word. Near the end of this surah it comes back the other way round. In 3:195 it is the Lord who answers, fa-stajaba lahum rabbuhum, and He tells those who called on Him that He lets no worker's deed be lost. Here servants answer their Lord; there their Lord answers them.",
+            "bn": "কুরতুবী ও বাগাভী দুজনেই ইসতাজাবূ শব্দের সরল অর্থ করেন: সাড়া দিল। ৮:২৪ আয়াতে এই ক্রিয়াই আসে আদেশ হয়ে: আল্লাহ ও রাসূলের ডাকে সাড়া দাও। শব্দটির খুঁটিনাটি সেখানকার প্রবন্ধে আছে। এ সূরার শেষ দিকে ক্রিয়াটি ফিরে আসে উল্টো দিক থেকে। ৩:১৯৫ আয়াতে সাড়া দেন স্বয়ং রব: ফাসতাজাবা লাহুম রব্বুহুম। যারা তাঁকে ডেকেছিল, তিনি তাদের জানান, কোনো আমলকারীর আমল তিনি নষ্ট হতে দেন না। এখানে বান্দা রবের ডাকে সাড়া দেয়, সেখানে রব সাড়া দেন বান্দার ডাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Small Word Minhum",
+          "bn": "ছোট্ট শব্দ মিনহুম"
+        },
+        "p": [
+          {
+            "en": "For those of them who did good: does of them, minhum, split the company into those who did good and those who did not? Ma'arif al-Qur'an says no. The word min here explains and does not single out a part, and most commentators, it says, read it so. Its argument is the verse's own opening: people could not have answered Allah and the Messenger like this without ihsan and taqwa already in them. On this reading the whole company is praised and promised the reward.",
+            "bn": "তাদের মধ্যে যারা ভালো কাজ করেছে। মিনহুম, অর্থাৎ তাদের মধ্যে, কথাটা কি দলটাকে ভাগ করে দেয়, একদল ভালো কাজ করেছে আর একদল করেনি? মাআরিফুল কুরআনের উত্তর: না। এখানে মিন কোনো অংশকে আলাদা করে না, কথাটাকে ব্যাখ্যা করে। গ্রন্থটির মতে অধিকাংশ মুফাসসির এভাবেই পড়েছেন। এর যুক্তি আয়াতের শুরুতেই আছে: অন্তরে আগে থেকে ইহসান ও তাকওয়া না থাকলে আল্লাহ ও রাসূলের ডাকে এভাবে সাড়া দেওয়া যেত না। এই পাঠে প্রশংসা পায় গোটা দল, প্রতিদানের ওয়াদাও গোটা দলের।"
+          },
+          {
+            "en": "Al-Baghawi and at-Tabari ask what the goodness and the fear consist of. For al-Baghawi it is the march itself: they did good by obeying the Messenger ﷺ and answering his call to the expedition, and they guarded themselves from disobeying. At-Tabari looks further on. The reward is promised to the doer of good among these Companions when he fears Allah, performs what Allah made obligatory, and obeys Him in command and prohibition for the rest of his life. Neither says that anyone in that company fell short. One reading looks at that road, the other at every road after it.",
+            "bn": "বাগাভী ও তাবারীর প্রশ্ন অন্য: এই ভালো কাজ আর ভয় আসলে কী? বাগাভীর কাছে তা ওই যাত্রাই। রাসূল ﷺ-এর কথা মেনে আর অভিযানের ডাকে সাড়া দিয়ে তাঁরা ভালো কাজ করেছেন, আর নিজেদের বাঁচিয়েছেন অবাধ্যতা থেকে। তাবারীর দৃষ্টি আরও সামনে। তাঁর মতে ওয়াদাটা এই সাহাবীদের মধ্যকার সৎকর্মশীলের জন্য, যখন তিনি আল্লাহকে ভয় করেন, তাঁর ফরজগুলো আদায় করেন, আর বাকি জীবন তাঁর আদেশ-নিষেধ মেনে চলেন। এ দলের কারও কমতি ছিল, এমন কথা তাঁদের কেউ বলেন না। একটি পাঠ তাকায় ওই পথের দিকে, অন্যটি তার পরের সব পথের দিকে।"
+          },
+          {
+            "en": "Ma'arif draws a rule from the pairing. However great the effort, and however much life or wealth is spent on it, it earns Allah's reward only when ihsan and taqwa stand behind it and it is done for His pleasure alone. Courage by itself, it says, is found among those who do not believe as well. For ihsan it turns to the hadith of Jibril, quoted from al-Bukhari in the article on 31:22. Everyone could see the march. Only Allah saw what was behind it.",
+            "bn": "এই জোড়া শব্দ থেকে মাআরিফুল কুরআন একটা নিয়ম টানে। পরিশ্রম যত বড়ই হোক, জান-মাল যতই খরচ হোক, আল্লাহর কাছে তা প্রতিদান পায় তখনই, যখন পেছনে ইহসান ও তাকওয়া থাকে, আর কাজটা হয় শুধু তাঁর সন্তুষ্টির জন্য। গ্রন্থটি বলে, নিছক সাহস তো যারা ঈমান আনেনি তাদের মধ্যেও পাওয়া যায়। ইহসানের সংজ্ঞায় এটি যায় জিবরীল (আঃ)-এর হাদীসে, যা ৩১:২২-এর প্রবন্ধে বুখারী থেকে উদ্ধৃত আছে। যাত্রাটা সবাই দেখতে পেয়েছিল। তার পেছনে কী ছিল, তা দেখেছেন শুধু আল্লাহ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Answering Before You Are Ready",
+          "bn": "প্রস্তুত হওয়ার আগেই সাড়া"
+        },
+        "p": [
+          {
+            "en": "Many of us keep a list of what we will do for Allah once things settle: once the grief lifts, once the debt is paid, once we sleep properly again. This verse praises people for whom nothing had settled. It does not scold the tired. It names the wound and gives it a place inside the praise, because the answer came after it. A prayer said on the worst evening of the year, or a promise kept in a lean month, stands closer to this verse than any grand plan for easier days.",
+            "bn": "সব একটু থিতু হলে আল্লাহর জন্য কী কী করব, তার তালিকা আমাদের অনেকেরই আছে: শোকটা কাটুক, ঋণটা শোধ হোক, ঘুমটা ঠিক হোক। এ আয়াত প্রশংসা করে এমন মানুষদের, যাঁদের কিছুই থিতু হয়নি। ক্লান্ত মানুষকে সে বকে না। আঘাতের নাম নেয়, প্রশংসার ভেতরেই তাকে জায়গা দেয়, কারণ সাড়াটা এসেছে আঘাতের পরে। বছরের সবচেয়ে খারাপ সন্ধ্যায় পড়া নামাজ, কিংবা টানাটানির মাসে রাখা কথা, সহজ দিনের বড় বড় পরিকল্পনার চেয়ে এ আয়াতের বেশি কাছে।"
+          },
+          {
+            "en": "Nor does it ask for what cannot be done. Allah charges no soul beyond its capacity, says 2:286, and in the reports those too weak to walk that road alone were helped along it. So when you are worn out, find the small thing Allah asks of you now and do that. If someone beside you is worse hurt, carry them for a stretch. Do it well, keep it for Him, and leave the reward with Him who, in 3:171, lets no believer's reward be lost.",
+            "bn": "যা পারা যায় না, আয়াত তা চায়ও না। ২:২৮৬ আয়াত বলে, আল্লাহ কারও ওপর তার সাধ্যের বেশি ভার দেন না। আর বর্ণনাগুলোতে দেখা যায়, ওই পথে একা হাঁটার শক্তি যাঁদের ছিল না, অন্যরা তাঁদের ধরে নিয়ে গেছেন। তাই ক্লান্ত লাগলে আল্লাহ এখন আপনার কাছে যে ছোট কাজটা চান, সেটা খুঁজে নিন, সেটাই করুন। পাশে কেউ আপনার চেয়েও বেশি জখম থাকলে তাকে খানিকটা পথ বয়ে দিন। কাজটা সুন্দর করে করুন, শুধু তাঁর জন্য। আর প্রতিদানটা রেখে দিন তাঁর কাছে, ৩:১৭১ আয়াতে যিনি বলেছেন মুমিনদের প্রতিদান তিনি নষ্ট হতে দেন না।"
+          }
+        ]
+      }
+    ]
+  },
   "3:173": {
     "sections": [
       {

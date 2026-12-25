@@ -59933,6 +59933,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Leave what you cannot know about those who oppose you to Allah, who knows it best, and ask Him for both things promised here: His care and His help.",
     "lessonBn": "বিরোধীদের মনের যে কথা আপনার জানার উপায় নেই, তা ছেড়ে দিন আল্লাহর উপর, তিনিই সবচেয়ে ভালো জানেন। আর এখানে যে দুটির প্রতিশ্রুতি আছে, দুটিই তাঁর কাছে চান: তাঁর অভিভাবকত্ব আর তাঁর সাহায্য।"
+  },
+  "3:172": {
+    "reflectionEn": "The wound had already struck when the call came. The verse praises the people who answered it, and in the same breath it names their injury, so that nobody imagines they felt nothing. It does not say the pain had stopped, or the grief had passed, or that they were finally rested. It says that Allah and the Messenger called, and they responded. I tend to promise my obedience for later: once I am well, once this loss is behind me, once life is calm again. These people had no such later. They brought what strength was left and gave it. And the verse ties their reward to doing good and fearing Allah, not to looking brave. What am I still putting off until I feel ready?",
+    "reflectionBn": "ডাক যখন এলো, আঘাত তার আগেই লেগে গেছে। যারা সাড়া দিয়েছিল, আয়াত তাদের প্রশংসা করে, আর সেই সঙ্গেই তাদের আঘাতের কথাও বলে। কেউ যেন না ভাবে, তাদের কিছুই লাগেনি। ব্যথা থেমে গিয়েছিল, শোক কেটে গিয়েছিল, কিংবা তারা শেষমেশ বিশ্রাম পেয়েছিল, এমন কথা আয়াতে নেই। আছে শুধু এটুকু: আল্লাহ ও রাসূল ডাকলেন, তারা সাড়া দিল। আমি আনুগত্যের কথা তুলে রাখি পরের জন্য: সুস্থ হলে, এই ক্ষতিটা সামলে উঠলে, জীবন আবার শান্ত হলে। তাদের সেই 'পরে' ছিল না। যেটুকু শক্তি বাকি ছিল, সেটুকু নিয়েই তারা হাজির হয়েছিল। আর আয়াত তাদের প্রতিদান জুড়ে দেয় ভালো কাজ ও আল্লাহর ভয়ের সঙ্গে, সাহসী দেখানোর সঙ্গে নয়। প্রস্তুত মনে হওয়ার অপেক্ষায় আমি এখনো কী ফেলে রেখেছি?",
+    "pointsEn": [
+      "Which duty to Allah have I put off until I feel better, and what small part of it could I do today?",
+      "After my last setback, did I step closer to what Allah asks of me, or quietly step back?",
+      "Who near me is carrying a wound of their own, and how could I help them along the next stretch?",
+      "When I do something hard, how much of it is for Allah, and how much is to be seen as strong?",
+      "When I truly cannot do something, do I accept Allah's ease without guilt, and can I tell that apart from simply not wanting to?"
+    ],
+    "pointsBn": [
+      "ভালো লাগার অপেক্ষায় আল্লাহর কোন হক আমি ফেলে রেখেছি? তার কোন ছোট অংশটা আজই করা যায়?",
+      "শেষবার ধাক্কা খাওয়ার পর আমি কি আল্লাহ যা চান তার দিকে এগিয়েছি, নাকি চুপচাপ পিছিয়ে এসেছি?",
+      "আমার কাছের কে নিজের কোনো জখম বয়ে বেড়াচ্ছে? সামনের পথটুকু পেরোতে আমি তাকে কীভাবে সাহায্য করতে পারি?",
+      "কঠিন কিছু করার সময় তার কতটা আল্লাহর জন্য, আর কতটা লোকে শক্ত মানুষ বলবে সেজন্য?",
+      "যা সত্যিই পারি না, সেখানে আল্লাহর দেওয়া ছাড় কি অপরাধবোধ ছাড়াই মেনে নিই? আর না পারা ও না চাওয়ার তফাতটা কি নিজের কাছে ধরতে পারি?"
+    ],
+    "lessonEn": "Answer Allah's call with whatever strength a hard day has left you, do it well and for Him alone, and do not wait to feel whole before you obey.",
+    "lessonBn": "কঠিন দিনের পর যেটুকু শক্তি বাকি থাকে, তা নিয়েই আল্লাহর ডাকে সাড়া দিন, সুন্দর করে, শুধু তাঁর জন্য। আনুগত্যের জন্য পুরোপুরি সেরে ওঠার অপেক্ষা করবেন না।"
   }
 };
 
