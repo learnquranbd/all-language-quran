@@ -62773,6 +62773,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not wave away the small wrong or the small good, for both are being written. Put right today what you would fear to read, and trust the Lord who wrongs no one.",
     "lessonBn": "ছোট অন্যায় বা ছোট নেকি, কোনোটাকেই হালকা ভাববেন না, দুটোই লেখা হচ্ছে। যা পড়তে ভয় পাবেন, আজই তা শুধরে নিন। আর ভরসা রাখুন সেই রবের উপর, যিনি কারও উপর জুলুম করেন না।"
+  },
+  "22:33": {
+    "reflectionEn": "A camel is walking towards Makkah. It gives milk, it grows wool, and its back can carry a tired man. For you in them are benefits, the verse says, until a set term; then their place is at the Ancient House. The sentence gives first and sets the limit second, and the limit points somewhere. The early readers asked what is being offered here, the animals, the markets or the rites themselves, and until when, and their answers differ. Yet every answer leaves the pilgrim with something good in hand and a day when it ends. Much of what I hold is like that. Do I use it gently while it is with me? And do I remember where it is going?",
+    "reflectionBn": "একটা উট মক্কার দিকে হাঁটছে। সে দুধ দেয়, তার গায়ে পশম বাড়ে, ক্লান্ত মানুষকে সে পিঠে তুলে নিতে পারে। আয়াত বলছে, এগুলোতে তোমাদের জন্য উপকার আছে নির্দিষ্ট এক সময় পর্যন্ত, তারপর এদের জায়গা সেই প্রাচীন ঘরের কাছে। আগে এল দান, পরে এল সীমা। আর সেই সীমারও একটা গন্তব্য আছে। প্রথম যুগের মানুষেরা ভেবেছেন, এখানে কিসের কথা হচ্ছে: পশু, বাজার, নাকি হজের কাজগুলোই? আর কত দিন পর্যন্ত? তাঁদের জবাব এক নয়। তবু প্রতিটি জবাবেই হাজীর হাতে ভালো কিছু থাকে, আর থাকে তা ফুরানোর একটা দিন। আমার হাতে যা আছে, তার অনেকটাই তো এমন। যত দিন কাছে আছে, আমি কি তা যত্ন করে ব্যবহার করি? কোথায় তা যাচ্ছে, সে কথা কি মনে রাখি?",
+    "pointsEn": [
+      "What am I using today that I know is with me only until a set day?",
+      "When I set something aside for Allah, do I become careless with it, or more gentle?",
+      "Which animal or person works for my comfort, and when did I last notice what they need?",
+      "What good did my last season of worship leave in me once its days were over?",
+      "Who could share the benefit of something I have already promised to Allah?"
+    ],
+    "pointsBn": [
+      "আজ আমি এমন কী ব্যবহার করছি, যা একটা ঠিক করা দিন পর্যন্তই আমার কাছে থাকবে?",
+      "আল্লাহর জন্য কিছু আলাদা করে রাখলে আমি কি তার ব্যাপারে গা-ছাড়া হয়ে যাই, নাকি আরও যত্নবান হই?",
+      "আমার আরামের জন্য কোন পশু বা কোন মানুষ খেটে যাচ্ছে? তার কী দরকার, শেষ কবে তা খেয়াল করেছি?",
+      "ইবাদতের গত মৌসুমের দিনগুলো শেষ হওয়ার পর আমার ভেতরে তার কোন ভালোটুকু রয়ে গেছে?",
+      "যা আমি আল্লাহর জন্য দেব বলে ঠিক করেছি, তার উপকারে আর কে ভাগ পেতে পারে?"
+    ],
+    "lessonEn": "What Allah puts in your hands is yours to use for a set time, and then it goes where He directs. Use it gently, and let others share its good.",
+    "lessonBn": "আল্লাহ যা আপনার হাতে দিয়েছেন, তা নির্দিষ্ট সময়ের জন্য। তারপর তা যাবে তাঁর ঠিক করা জায়গায়। তাই যত্ন করে ব্যবহার করুন, আর অন্যকেও তার উপকারে শরিক করুন।"
   }
 };
 

@@ -2411,6 +2411,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "22:33": {
+    "sections": [
+      {
+        "h": {
+          "en": "Honour First, Then Use",
+          "bn": "আগে সম্মান, তারপর ব্যবহার"
+        },
+        "p": [
+          {
+            "en": "The verse before this one says that whoever honours the rites of Allah, it comes from the piety of hearts (22:32). A listener might now expect a list of things he must not touch. Instead he hears lakum fiha manafi': for you in them are benefits. In 11 Arabic words the verse makes a gift, sets a limit to it, ila ajalin musamma, until a named term, and gives the whole a direction, thumma mahilluha ila l-bayti l-'atiq, then their place is at the Ancient House.",
+            "bn": "আগের আয়াতে বলা হয়েছে, যে আল্লাহর নিদর্শনগুলোকে সম্মান করে, তার সেই সম্মান আসে অন্তরের তাকওয়া থেকে (২২:৩২)। এরপর শ্রোতা হয়তো ভাববেন, এবার আসবে কী কী ছোঁয়া যাবে না তার তালিকা। অথচ কানে আসে লাকুম ফীহা মানাফি: এগুলোতে তোমাদের জন্য আছে নানা উপকার। আরবিতে মাত্র ১১টি শব্দ। তাতেই আছে একটি দান, আছে তার সীমা, ইলা আজালিম মুসাম্মা, নির্দিষ্ট এক সময় পর্যন্ত। আর আছে গন্তব্য, সুম্মা মাহিল্লুহা ইলাল বাইতিল আতীক, তারপর এদের জায়গা প্রাচীন ঘরের কাছে।"
+          },
+          {
+            "en": "Almost every question about the verse hangs on one small word, fiha, in them. In what? At-Tabari says the interpreters differed over these benefits just as they had differed over the rites, the sha'a'ir, of 22:32. Those who took the rites to be the sacrificial camels heard a promise about animals: milk, wool, a back to ride. Those who took them to be the places and acts of the Hajj heard a promise about markets or reward. Each side also had to say when the term runs out. Four answers have come down, and this reflection settles none of them.",
+            "bn": "আয়াতটি নিয়ে প্রায় সব প্রশ্ন ঝুলে আছে ছোট্ট একটি শব্দে: ফীহা, এগুলোতে। কোনগুলোতে? তাবারী বলেন, ২২:৩২ আয়াতের শাআইর বা নিদর্শন নিয়ে ব্যাখ্যাকারদের যে মতভেদ, এই উপকার নিয়েও ঠিক সেই মতভেদ। যাঁরা নিদর্শন বলতে কুরবানীর উট বুঝেছেন, তাঁরা এখানে পশুর কথা শুনেছেন: দুধ, পশম, চড়ার মতো পিঠ। যাঁরা বুঝেছেন হজের জায়গা আর কাজ, তাঁরা শুনেছেন বাজার কিংবা সওয়াবের কথা। সময়টা কখন ফুরায়, সেটাও দুই পক্ষকে বলতে হয়েছে। এভাবে চারটি জবাব আমাদের কাছে পৌঁছেছে। এ লেখা তার কোনোটির পক্ষে রায় দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before the Animal Is Named",
+          "bn": "হাদী নাম দেওয়ার আগে"
+        },
+        "p": [
+          {
+            "en": "The first answer places the benefits before the offering is made. Ibn 'Abbas, through Miqsam, explains the term in at-Tabari as so long as they have not been named budn, sacrificial camels. Mujahid is reported at greater length: riding, milk and young, and once the animal is named a badana or an offering, all of that goes. Other reports from him add wool and hair. Qatada speaks of their backs and their milk, until they are garlanded, and at-Tabari reports the garland as the limit from ad-Dahhak too.",
+            "bn": "প্রথম জবাবে উপকারের সময়টা পশু উৎসর্গ করার আগে। তাবারীতে মিকসামের সূত্রে ইবন আব্বাস (রাঃ) সময়সীমার ব্যাখ্যা দেন: যতক্ষণ এগুলোর নাম বুদন, অর্থাৎ কুরবানীর উট, রাখা হয়নি। মুজাহিদের বর্ণনা আরেকটু লম্বা: চড়া, দুধ আর বাচ্চা, তবে পশুটিকে বাদানা বা হাদী নাম দিলেই এসব শেষ। তাঁর অন্য বর্ণনায় পশম আর লোমের কথাও আছে। কাতাদা বলেন পিঠ আর দুধের কথা, গলায় মালা পরানো পর্যন্ত। দাহহাক থেকেও তাবারী মালা পরানোকেই সীমা হিসেবে বর্ণনা করেন।"
+          },
+          {
+            "en": "On this reading it is the naming that changes things. Al-Baghawi spells it out: the set term is the moment the owner names the animal and binds it as an offering, and after that none of its benefits are his. Al-Qurtubi puts the line at the owner's sending it as an offering, and gives this from Ibn 'Abbas. Nothing in the camel's body has altered. Her milk still comes and her back still carries. What is new is the word her owner has spoken over her, and the One for whom he spoke it.",
+            "bn": "এ ব্যাখ্যায় সবকিছু বদলে দেয় ওই নাম দেওয়াটাই। বাগাভী খুলে বলেন: নির্দিষ্ট সময় মানে সেই মুহূর্ত, যখন মালিক পশুটির নাম দেয় হাদী আর তা নিজের উপর আবশ্যক করে নেয়। এরপর তার কোনো উপকারই আর মালিকের নয়। কুরতুবী সীমাটা টানেন মালিক যখন তাকে হাদী হিসেবে পাঠিয়ে দেয় তখন, আর কথাটি আনেন ইবন আব্বাস (রাঃ) থেকে। উটের শরীরে কিছুই বদলায়নি। দুধ আগের মতোই আসে, পিঠও আগের মতোই বোঝা নেয়। নতুন শুধু মালিকের মুখের একটি কথা, আর যাঁর জন্য সে কথাটা বলেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Useful Until the Last Day",
+          "bn": "শেষ দিনটি পর্যন্ত কাজে লাগা"
+        },
+        "p": [
+          {
+            "en": "The second answer puts the benefits after the naming. It is the view of 'Ata' ibn Abi Rabah. In at-Tabari he explains the benefits as riding the camels and drinking their milk if there is need, and the term as until they are slaughtered; al-Qurtubi and al-Baghawi give his view the same way. At-Tabari describes what its holders meant: after you have taken the animals as offerings you still have benefits in them, riding when you need to, and drinking the milk if you are driven to it.",
+            "bn": "দ্বিতীয় জবাবে উপকারের সময়টা নাম দেওয়ার পরে। এটি আতা ইবন আবি রাবাহর মত। তাবারীতে তিনি উপকারের ব্যাখ্যা দেন: প্রয়োজন হলে উটে চড়া আর তার দুধ খাওয়া। আর সময়সীমা হলো জবাই পর্যন্ত। কুরতুবী আর বাগাভীও তাঁর মত এভাবেই আনেন। এই মতের লোকেরা কী বোঝাতে চেয়েছেন, তাবারী তা বলে দেন: পশুগুলোকে হাদী বানানোর পরও সেগুলোতে তোমাদের উপকার আছে। দরকার পড়লে তোমরা চড়বে, আর নিরুপায় হলে দুধ খাবে।"
+          },
+          {
+            "en": "The names are not perfectly tidy. At-Tabari also has a report, through Hajjaj, in which 'Ata' says until they are garlanded, and Ibn Kathir counts him with the first group. As-Sa'di explains the verse of offerings already being driven, the Muyassar of these offerings, and both place the term at the slaughter. Ma'arif al-Qur'an stands nearer the first answer: once an animal is reserved for the Haram, no benefit may be derived from it except in extreme emergency. All of them keep the order of the verse, first the use and then its end.",
+            "bn": "তবে কে কোন পক্ষে, তা একেবারে পরিপাটি নয়। হাজ্জাজের সূত্রে তাবারীর আরেক বর্ণনায় আতা বলেন, মালা পরানো পর্যন্ত। ইবন কাসীর তাঁকে প্রথম দলেই গোনেন। সা'দীর ব্যাখ্যায় কথাটা সেই হাদী নিয়ে, যা এর মধ্যেই হাঁকিয়ে নেওয়া হচ্ছে। মুয়াসসার বলেন, এই হাদীগুলো। দুজনের কাছেই সময়সীমা জবাই পর্যন্ত। মাআরিফুল কুরআন প্রথম জবাবের কাছাকাছি: হারামের জন্য নির্দিষ্ট হয়ে গেলে চরম জরুরি অবস্থা ছাড়া পশুটি থেকে উপকার নেওয়া যাবে না। আয়াতের ক্রমটা অবশ্য সবাই ধরে রাখেন: আগে ব্যবহার, পরে তার শেষ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Told Again to Ride",
+          "bn": "চড়ো, আবার বলা হলো"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi and al-Baghawi both bring a scene from the road to this verse, and al-Bukhari records it (1689): \"Narrated Abu Huraira': Allah's Messenger (ﷺ) (p.b.u.h) saw a man driving his Badana (sacrificial camel). He said, 'Ride on it.' The man said, 'It is a Badana.' The Prophet (ﷺ) said, 'Ride on it.' He (the man) said, 'It is a Badana.' The Prophet said, 'Ride on it.' And on the second or the third time he (the Prophet (ﷺ) ) added, 'Woe to you.'\" It is a report about riding, not an account of why the verse came down.",
+            "bn": "কুরতুবী আর বাগাভী দুজনেই এ আয়াতের আলোচনায় পথের একটি ঘটনা আনেন। বুখারী তা বর্ণনা করেছেন (১৬৮৯): \"আবূ হুরাইরা (রাঃ) থেকে বর্ণিত, আল্লাহর রাসূল ﷺ দেখলেন, এক লোক তার বাদানা হাঁকিয়ে নিয়ে যাচ্ছে। তিনি বললেন, 'এতে চড়ো।' লোকটি বলল, 'এটা তো বাদানা।' তিনি বললেন, 'এতে চড়ো।' সে বলল, 'এটা তো বাদানা।' তিনি বললেন, 'এতে চড়ো, তোমার জন্য আফসোস!' কথাটি তিনি বলেছিলেন তৃতীয়বারে কিংবা দ্বিতীয়বারে।\" (আমাদের অনুবাদ) এটি চড়া নিয়ে একটি বর্ণনা, আয়াত নাযিলের কারণ নয়।"
+          },
+          {
+            "en": "The man answers as if the word badana settled the matter. Al-Bukhari has the exchange from Anas (RA) too (1690), without the closing 'Woe to you'. Another report adds a measure, and Muslim records it (1324). Jabir (RA) was asked about riding an offering, and he passed on what he had heard from the Prophet ﷺ: that it may be ridden in a fair way by someone driven to it, until he finds another mount. Al-Qurtubi lets this report limit the first: the open command to ride is to be read through the condition of need.",
+            "bn": "লোকটির জবাব শুনে মনে হয়, বাদানা শব্দটাই যেন সব প্রশ্নের শেষ কথা। আনাস (রাঃ) থেকেও বুখারী ঘটনাটি এনেছেন (১৬৯০), তবে সেখানে শেষের আফসোসের কথাটি নেই। আরেকটি বর্ণনা এর সঙ্গে একটা মাপ জুড়ে দেয়, মুসলিম তা এনেছেন (১৩২৪)। জাবির (রাঃ)-কে হাদীর পশুতে চড়া নিয়ে জিজ্ঞেস করা হয়েছিল। নবী ﷺ-এর কাছে যা শুনেছেন, তিনি তা-ই জানান: যে নিরুপায়, সে ভালোভাবে তাতে চড়তে পারে, অন্য বাহন পাওয়া পর্যন্ত। কুরতুবীর মতে এই বর্ণনা প্রথমটির সীমা ঠিক করে দেয়। চড়ার খোলা আদেশটি পড়তে হবে প্রয়োজনের শর্ত মাথায় রেখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Scholars Weighed the Riding",
+          "bn": "চড়া নিয়ে আলেমদের মত"
+        },
+        "p": [
+          {
+            "en": "The scholars drew different conclusions. Al-Baghawi lists three. One group allows the owner to ride his offering and load it so long as this does not harm it, and he names Malik, ash-Shafi'i, Ahmad and Ishaq. The People of Opinion say he does not ride it. Others say he does not ride it unless he is forced to. Al-Qurtubi adds a further view: some held that the badana must be ridden, because the report says ride. Among those who took its outward wording he names Ahmad and Ishaq.",
+            "bn": "এসব থেকে আলেমরা এক সিদ্ধান্তে পৌঁছাননি। বাগাভী তিনটি মত গোনেন। একদল বলেন, ক্ষতি না হলে মালিক নিজের হাদীতে চড়তে পারে, বোঝাও চাপাতে পারে। এই দলে তিনি মালেক, শাফেয়ী, আহমাদ আর ইসহাকের নাম নেন। আসহাবুর রায় বলেন, সে চড়বে না। অন্যরা বলেন, নিরুপায় না হলে চড়বে না। কুরতুবী আরও একটি মত যোগ করেন: কারও কারও কাছে বাদানায় চড়া আবশ্যক, কারণ হাদীসে আছে চড়ো। যাঁরা কথাটির বাহ্যিক অর্থ নিয়েছেন, তাঁদের মধ্যে তিনি আহমাদ আর ইসহাকের নাম করেন।"
+          },
+          {
+            "en": "Al-Qurtubi calls it the better-known view that a man rides only when forced, and reports something similar from ash-Shafi'i and Abu Hanifa, so the two books do not place every name alike. Through Ibn Nafi' he relays from Malik that riding which does not overburden the animal is no harm. If the riding lowers its worth, Abu Hanifa and ash-Shafi'i say, the rider gives that value in charity. These are the scholars' positions as the commentaries report them. No ruling is given here, and anyone with an offering to bring should ask a person of knowledge.",
+            "bn": "কুরতুবীর কাছে বেশি পরিচিত মত হলো, নিরুপায় হলেই কেবল চড়বে। শাফেয়ী আর আবু হানীফা থেকেও তিনি কাছাকাছি কথা আনেন। তাই দুই কিতাবে সব নাম একই ঘরে বসে না। ইবন নাফির সূত্রে মালেক থেকে তিনি বর্ণনা করেন, পশুর উপর বেশি চাপ না পড়লে চড়ায় দোষ নেই। চড়ার কারণে পশুর দাম কমে গেলে আবু হানীফা আর শাফেয়ীর মতে সেই পরিমাণ মূল্য সদকা করতে হবে। এগুলো আলেমদের মত, তাফসীরে যেমন এসেছে। এখানে কোনো ফতোয়া দেওয়া হচ্ছে না। যাঁর হাদী নেওয়ার আছে, তিনি আলেমের কাছে জেনে নেবেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Calf Drinks First",
+          "bn": "আগে খাবে বাচ্চাটি"
+        },
+        "p": [
+          {
+            "en": "The reports about milk are the gentlest part of the discussion. Ibn Kathir relays that 'Ali (RA) saw a man driving a badana with her young beside her, and told him: \"Do not drink of her milk except what is left over from her young\" (our translation). The report goes on to say that mother and young are both slaughtered on the Day of Sacrifice. Al-Qurtubi puts the same order in his own words: her milk is drunk after her calf has had its fill.",
+            "bn": "এ আলোচনার সবচেয়ে কোমল অংশ দুধ নিয়ে বর্ণনাগুলো। ইবন কাসীর বর্ণনা করেন, আলী (রাঃ) এক লোককে বাদানা হাঁকিয়ে নিতে দেখলেন, সঙ্গে ছিল তার বাচ্চা। তিনি লোকটিকে বললেন: \"এর দুধ খেয়ো না, তবে বাচ্চার খাওয়ার পর যা বাড়তি থাকে তা ছাড়া।\" (আমাদের অনুবাদ) বর্ণনাটির পরের অংশে আছে, কুরবানীর দিন মা আর বাচ্চা দুটিকেই জবাই করা হবে। কুরতুবী নিজের ভাষায় একই ক্রম রাখেন: বাচ্চার পেট ভরার পরই তার দুধ খাওয়া হবে।"
+          },
+          {
+            "en": "'Ata', in at-Tabari, widens the kindness. Out of necessity the owner may seat on her the weary and the stranded, and when Ibn Jurayj asks whom he means, he names the man on foot and the man cut off on the road. If she gives birth, her young is carried on her. Whatever milk the young leaves may be drunk by the one who offered her and by the one who did not. As-Sa'di and the Muyassar keep one condition over every use: that it does her no harm.",
+            "bn": "তাবারীতে আতার কথায় এই মমতা আরও ছড়ায়। প্রয়োজনে মালিক তার পিঠে তুলে নিতে পারে ক্লান্ত আর পথে আটকে পড়া মানুষকে। ইবন জুরাইজ জানতে চান, এরা কারা? তিনি বলেন, যে হেঁটে চলেছে, আর যে পথে নিরুপায় হয়ে পড়েছে। উটনী বাচ্চা দিলে বাচ্চাটিকেও তার পিঠে তুলে নেওয়া হবে। বাচ্চা খাওয়ার পর দুধ বাড়তি থাকলে তা খেতে পারে যে হাদী দিয়েছে সে, আর যে দেয়নি সেও। সা'দী আর মুয়াসসার সব ব্যবহারের উপর একটি শর্ত রাখেন: তাতে পশুটির ক্ষতি হওয়া চলবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Markets, 'Arafa and Reward",
+          "bn": "বাজার, আরাফা আর সওয়াব"
+        },
+        "p": [
+          {
+            "en": "Other interpreters did not hear camels in fiha at all. For them the rites are the places and acts of the Hajj. Ibn 'Abbas, through Abu Razin, says in at-Tabari: their markets, for He mentions no benefits except those of this world. So he too is reported on two sides. At-Tabari sets beside this the words of Muhammad ibn Abi Musa on the term: leaving that place for another. Al-Baghawi describes the view as trade and markets, until people leave Makkah. The pilgrims' trade is told more fully at 22:28.",
+            "bn": "অন্য ব্যাখ্যাকারেরা ফীহা শব্দে উটের কথা শোনেনইনি। তাঁদের কাছে নিদর্শন হলো হজের জায়গা আর কাজ। আবু রাযীনের সূত্রে তাবারীতে ইবন আব্বাস (রাঃ) বলেন: তাদের বাজার, কারণ আল্লাহ এখানে দুনিয়ার উপকার ছাড়া অন্য উপকারের কথা বলেননি। কাজেই তাঁর কথাও দুই পক্ষে বর্ণিত। সময়সীমা নিয়ে তাবারী এর পাশে রাখেন মুহাম্মাদ ইবন আবি মূসার কথা: সে জায়গা ছেড়ে অন্য জায়গায় যাওয়া। বাগাভীর ভাষায় মতটি হলো ব্যবসা আর বাজার, মক্কা থেকে বের হওয়া পর্যন্ত। হাজীদের ব্যবসার কথা আরও খুলে বলা আছে ২২:২৮ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Ibn Zayd hears reward. The term, for him, is the end of the days of Hajj, and his proof is something anyone could see: when those days have gone, you see no one coming to stand at 'Arafa seeking the reward, nor at Muzdalifa, nor at the stoning of the pillars, though people had travelled from their lands for those very days. Al-Baghawi gives the reading without a name: reward for performing the rites, until the days of Hajj are over.",
+            "bn": "ইবন যায়দ শোনেন সওয়াবের কথা। তাঁর কাছে সময়সীমা মানে হজের দিনগুলোর শেষ। প্রমাণও দেন এমন, যা যে কেউ চোখে দেখতে পারে। সে দিনগুলো চলে গেলে আপনি কাউকে দেখবেন না সওয়াবের আশায় আরাফায় এসে দাঁড়াতে, মুযদালিফায় যেতে বা জামারায় পাথর মারতে। অথচ ঠিক ওই দিনগুলোর জন্যই মানুষ দেশ-দেশান্তর থেকে পাড়ি দিয়ে এসেছিল। বাগাভী কারও নাম না নিয়ে মতটি আনেন: হজের কাজগুলো আদায়ের সওয়াব, হজের দিন শেষ হওয়া পর্যন্ত।"
+          },
+          {
+            "en": "At-Tabari keeps the wording open to all of it. The rites, he argues, are every act or place Allah made a mark of the Hajj, since He singled none of them out. So each has its own benefit and its own term. For animals it runs from owning them until they are bound as offerings; for places, it is trade and commanded worship until people depart; for the appointed times, obedience and earning a living, until the House is circled or the Haram is reached or left.",
+            "bn": "তাবারী শব্দটিকে সবগুলোর জন্যই খোলা রাখেন। তাঁর যুক্তি, আল্লাহ যে কাজ বা যে জায়গাকেই হজের চিহ্ন বানিয়েছেন, সবই নিদর্শন, কারণ তিনি কোনোটিকে আলাদা করে নির্দিষ্ট করেননি। তাই প্রতিটির উপকার আলাদা, সময়সীমাও আলাদা। পশুর বেলায় তা মালিক হওয়া থেকে শুরু করে হাদী বানানো পর্যন্ত। জায়গার বেলায় ব্যবসা আর আদেশ করা ইবাদত, সেখান থেকে চলে যাওয়া পর্যন্ত। নির্ধারিত সময়ের বেলায় আনুগত্য আর জীবিকা খোঁজা, বাইতুল্লাহর তাওয়াফ পর্যন্ত, কিংবা হারামে পৌঁছা বা হারাম ছাড়া পর্যন্ত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Arrivals at the House",
+          "bn": "সেই ঘরে দুই রকম পৌঁছানো"
+        },
+        "p": [
+          {
+            "en": "Thumma mahilluha ila l-bayti l-'atiq. Those who read camels hear the place of their slaughter. Al-Baghawi says the House here means the whole land of the Haram, as the Sacred Mosque does in 9:28, and at-Tabari reports the same argument. The Muyassar also says the whole Haram, as-Sa'di Mina and the rest of it. Al-Baghawi cites Jabir's report from the Farewell Hajj, which Muslim records (1218): after sacrificing at his own spot, the Prophet ﷺ said that all of Mina is a place of sacrifice. Ma'arif al-Qur'an likewise puts the slaughter within the Haram, not outside it.",
+            "bn": "সুম্মা মাহিল্লুহা ইলাল বাইতিল আতীক। যাঁরা উটের কথা বোঝেন, তাঁরা এখানে শোনেন জবাইয়ের জায়গার কথা। বাগাভী বলেন, এখানে ঘর মানে হারামের পুরো এলাকা, ৯:২৮ আয়াতে মসজিদুল হারাম বলতে যেমন বোঝানো হয়েছে। তাবারীও এই যুক্তি বর্ণনা করেন। মুয়াসসারও বলেন পুরো হারাম, আর সা'দী বলেন মিনা ও হারামের বাকি অংশ। বাগাভী বিদায় হজ নিয়ে জাবির (রাঃ)-এর বর্ণনা আনেন, যা মুসলিমে আছে (১২১৮): নিজের জায়গায় কুরবানী করে নবী ﷺ জানিয়ে দেন, মিনার সবটাই কুরবানীর জায়গা। মাআরিফুল কুরআনও বলে, জবাই হবে হারামের ভেতরে, বাইরে নয়।"
+          },
+          {
+            "en": "Ibn Kathir stays with the building: the offering ends at the Ancient House, which is the Ka'ba. He points to the offering that reaches the Ka'ba in 5:95, and to the offering held back from its place in 48:25, where the word mahill returns. Mujahid's gloss on the name 'atiq also stands in at-Tabari under this verse: Allah freed the Ka'ba from tyrants.",
+            "bn": "ইবন কাসীর থাকেন ঘরটির কাছেই: হাদীর শেষ গন্তব্য প্রাচীন ঘর, আর তা হলো কাবা। তিনি ৫:৯৫ আয়াতের কথা তোলেন, যেখানে হাদী কাবায় পৌঁছে। আরও তোলেন ৪৮:২৫ আয়াতের কথা, যেখানে হাদীকে তার জায়গায় পৌঁছাতে দেওয়া হয়নি। মাহিল্ল শব্দটি সেখানেও আছে। আতীক নামটি নিয়ে মুজাহিদের ব্যাখ্যাও তাবারী এ আয়াতের নিচেই এনেছেন: আল্লাহ কাবাকে অত্যাচারীদের হাত থেকে মুক্ত করেছেন।"
+          },
+          {
+            "en": "Others hear people arriving. Muhammad ibn Abi Musa says the end of all these rites is the tawaf of the House. Al-Qurtubi gives this from Malik, deriving mahill from the pilgrim's release from ihram: 'Arafa, the stoning and the sa'y all end in the tawaf of ifada. To confine the rites to camels, he objects, narrows a general word and empties the mention of the House; then he adds, Allah knows best. At-Tabari gives each its own arrival: an offering by reaching the Haram, a rite by the tawaf. This reflection leaves both standing.",
+            "bn": "অন্যরা শোনেন মানুষের পৌঁছানোর কথা। মুহাম্মাদ ইবন আবি মূসা বলেন, এই সব নিদর্শনের শেষ হলো বাইতুল্লাহর তাওয়াফ। কুরতুবী কথাটি আনেন মালেক থেকে, আর মাহিল্ল শব্দটিকে মেলান হাজীর ইহরাম থেকে হালাল হওয়ার সঙ্গে: আরাফায় দাঁড়ানো, পাথর মারা, সাঈ, সবই শেষ হয় তাওয়াফে ইফাদায়। তাঁর আপত্তি, নিদর্শনকে শুধু উটে আটকে রাখলে ব্যাপক একটি শব্দ ছোট হয়ে যায়, আর আলাদা করে ঘরের উল্লেখও অর্থ হারায়। তারপর যোগ করেন, আল্লাহই ভালো জানেন। তাবারী দুটিকেই নিজের মতো পৌঁছাতে দেন: হাদী পৌঁছায় হারামে এসে, আর হজের কাজ পৌঁছায় তাওয়াফে। এ লেখা দুটি মতকেই বহাল রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Good Things on Loan",
+          "bn": "কিছুদিনের জন্য হাতে পাওয়া"
+        },
+        "p": [
+          {
+            "en": "However fiha is read, the shape of the verse holds. Something good is put within reach, lakum, for you; it stays for a term; then it goes to the House. Later verses say more about the camels, their good in 22:36 and what of them reaches Allah in 22:37. This one looks at the road in between, where, as 'Ata' tells it, an animal meant for Allah may still carry a stranded traveller and her own calf drinks first. What has been placed in my hands for a while, and how gently do I use it before its day comes?",
+            "bn": "ফীহা যেভাবেই পড়া হোক, আয়াতের গড়ন একই থাকে। ভালো কিছু হাতের নাগালে রাখা হলো, লাকুম, তোমাদের জন্য। তা থাকল একটা সময় পর্যন্ত। তারপর তা চলল সেই ঘরের দিকে। উট নিয়ে আরও কথা আছে পরের আয়াতগুলোতে: তাদের ভেতরের কল্যাণ ২২:৩৬ আয়াতে, আর তাদের কী আল্লাহর কাছে পৌঁছে তা ২২:৩৭ আয়াতে। এ আয়াতের চোখ মাঝখানের পথটুকুর দিকে। আতার কথামতো, সেখানে আল্লাহর জন্য ঠিক করা পশুও পথে আটকে পড়া মুসাফিরকে বইতে পারে, আর তার দুধ সবার আগে পায় নিজের বাচ্চা। আমার হাতে কিছুদিনের জন্য কী রাখা হয়েছে? তার দিন আসার আগে আমি তা কতটা যত্ন করে ব্যবহার করছি?"
+          }
+        ]
+      }
+    ]
+  },
   "22:34": {
     "sections": [
       {
