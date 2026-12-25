@@ -62133,6 +62133,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Notice, without staring, how the people at your table are doing, and when you see a fear nobody has spoken, answer it early with the plain truth.",
     "lessonBn": "একদৃষ্টে না তাকিয়ে খেয়াল রাখুন আপনার দস্তরখানের মানুষগুলো কেমন আছে। আর কারও না-বলা ভয় চোখে পড়লে দেরি না করে সত্যি কথাটা বলে তা দূর করুন।"
+  },
+  "9:101": {
+    "reflectionEn": "You do not know them; We know them. This was said to the Prophet ﷺ, to whom revelation came, about people he may have seen that same morning. If their hearts were not laid open to him, they are certainly not laid open to me. Yet I sort people: this one is sincere, that one is pretending, this one is safe, that one is lost. The verse takes the list out of my hand and leaves me one heart to examine, my own. It also says how people reach such a state. Not by slipping once, but by practice, until the pretence feels natural. So who they were is not my question. What am I getting used to today, and how would I feel if it were known?",
+    "reflectionBn": "তুমি তাদের চেন না, আমি তাদের চিনি। কথাটা বলা হয়েছে নবী ﷺ-কে, যাঁর কাছে ওহি আসত। আর বলা হয়েছে এমন লোকদের নিয়ে, যাদের তিনি হয়তো সেদিন সকালেও দেখেছেন। তাদের অন্তর যদি তাঁর সামনে খুলে দেওয়া না হয়ে থাকে, তবে আমার সামনে তো নয়ই। তবু আমি মানুষকে ভাগ করতে বসি: এ খাঁটি, ও ভান করছে, এ বেঁচে গেল, ও শেষ। আয়াতটি সেই তালিকা আমার হাত থেকে নিয়ে নেয়। যাচাই করার জন্য রেখে যায় একটাই অন্তর, আমার নিজের। মানুষ এমন অবস্থায় কীভাবে পৌঁছায়, আয়াতটি তা-ও বলে দেয়। একবার পা পিছলে নয়, চর্চা করতে করতে, যতদিন না ভানটাই স্বাভাবিক লাগে। তাই তারা কারা ছিল, সেটা আমার প্রশ্ন নয়। আজ আমি কিসে অভ্যস্ত হয়ে উঠছি? সেটা জানাজানি হলে আমার কেমন লাগবে?",
+    "pointsEn": [
+      "Whom have I quietly filed away as insincere, and what do I really know about them beyond what I saw?",
+      "Which small pretence have I repeated so often that it no longer troubles me?",
+      "If someone asked about my own standing with Allah, would I answer as confidently as I speak about other people's?",
+      "When a loss or an illness reaches someone I dislike, do I read it as a verdict on them, or do I offer help and a prayer?",
+      "What am I working hard to keep people from finding out, and have I admitted it to Allah yet?"
+    ],
+    "pointsBn": [
+      "কাকে আমি মনে মনে কপট বলে ধরে রেখেছি? চোখে যা দেখেছি তার বাইরে তার সম্পর্কে আমি আসলে কী জানি?",
+      "কোন ছোট ভানটা এতবার করেছি যে এখন আর তাতে মনে খচখচ করে না?",
+      "আল্লাহর কাছে আমার নিজের অবস্থান কী, কেউ জিজ্ঞেস করলে কি ততটাই জোর দিয়ে বলতে পারব, যতটা জোর দিয়ে অন্যদের কথা বলি?",
+      "অপছন্দের কারও ক্ষতি হলে বা অসুখ করলে আমি কি সেটাকে তার ব্যাপারে রায় বলে ধরে নিই, নাকি সাহায্যের হাত বাড়াই আর তার জন্য দোয়া করি?",
+      "কোন কথাটা মানুষের কাছ থেকে লুকাতে আমি এত কষ্ট করছি? আল্লাহর কাছে কি সেটা স্বীকার করেছি?"
+    ],
+    "lessonEn": "What is in people's hearts is known to Allah. Put down the list you keep of others, and watch what you yourself are growing used to, before habit makes it feel natural.",
+    "lessonBn": "মানুষের অন্তরের খবর আল্লাহই জানেন। অন্যদের নিয়ে মনে যে তালিকা রেখেছেন তা নামিয়ে রাখুন, আর নিজে কিসে অভ্যস্ত হয়ে উঠছেন সেদিকে নজর দিন, অভ্যাসে তা স্বাভাবিক লাগতে শুরু করার আগেই।"
   }
 };
 

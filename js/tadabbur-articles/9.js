@@ -9083,6 +9083,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "9:101": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Turn After the Forerunners",
+          "bn": "অগ্রণীদের পরেই বাঁক"
+        },
+        "p": [
+          {
+            "en": "Verse 9:100 ended with the forerunners among the Muhajirun and the Ansar, and with those who follow them in excellence. Now the passage looks around. Wa-mimman hawlakum mina l-a'rabi munafiqun: and among those around you of the bedouins are hypocrites. Then wa-min ahli l-Madinah: and among the people of Madinah too. At-Tabari explains: among the people around your city there are hypocrites, and among the people of your own city there are others like them. Desert and town stand together in the same sentence, as the reflection on 9:97 notes.",
+            "bn": "৯:১০০ আয়াত শেষ হয়েছিল মুহাজির ও আনসারদের অগ্রণীদের দিয়ে, আর যারা ইহসানের সঙ্গে তাঁদের অনুসরণ করে তাদের দিয়ে। এবার দৃষ্টি ঘোরে চারপাশে। ওয়া মিম্মান হাওলাকুম মিনাল আ'রাবি মুনাফিকূন: তোমাদের আশপাশের বেদুঈনদের মধ্যে মুনাফিক আছে। তারপর ওয়া মিন আহলিল মাদীনাহ: মদীনাবাসীদের মধ্যেও আছে। তাবারী ব্যাখ্যা করেন: তোমাদের শহরের চারপাশের লোকদের মধ্যে কিছু মুনাফিক আছে, আর তোমাদের নিজেদের শহরের লোকদের মধ্যেও আছে তাদেরই মতো কিছু লোক। মরু আর শহর এখানে এক বাক্যে পাশাপাশি, ৯:৯৭ আয়াতের আলোচনায় সে কথা এসেছে।"
+          },
+          {
+            "en": "Al-Baghawi's paraphrase keeps the small word min, from among: of these bedouins, and of the people of Madinah, some are hypocrites. Two of the commentaries go on to attach tribal names to the words around you. Those names are left out here, since the verse gives none and 9:99 has just confirmed sincere believers among the desert dwellers. No tribe, town or family is charged by this sentence. It speaks of some people, and its next words say who knows which ones.",
+            "bn": "বাগাভীর ব্যাখ্যায় ছোট্ট মিন শব্দটি, অর্থাৎ 'মধ্য থেকে', অটুট থাকে: এই বেদুঈনদের মধ্য থেকে কেউ কেউ মুনাফিক, আর মদীনাবাসীদের মধ্য থেকেও কেউ কেউ মুনাফিক। দুটি তাফসীর এরপর 'তোমাদের আশপাশের' কথাটির সঙ্গে কিছু গোত্রের নাম জুড়ে দেয়। সেসব নাম এখানে আনা হলো না। কারণ আয়াত নিজে কোনো নাম নেয়নি, আর একটু আগেই ৯:৯৯ মরুবাসীদের মধ্যে খাঁটি মুমিনদের কথা জানিয়ে গেছে। কোনো গোত্র, শহর বা পরিবার এ বাক্যে অভিযুক্ত নয়। কথাটা কিছু মানুষকে নিয়ে। তারা কারা, সেটা কে জানেন, পরের কথাগুলোই তা বলে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Practised Until It Felt Smooth",
+          "bn": "চর্চায় চর্চায় মসৃণ"
+        },
+        "p": [
+          {
+            "en": "Maradu 'ala n-nifaq. At-Tabari explains the verb as growing used to hypocrisy and becoming trained in it. He ties it to the word for a vicious, insolent devil, and to the saying that someone rebelled against his Lord, meaning he was insolent and made disobedience his habit. Al-Baghawi adds that such a person holds firm in it. As-Sa'di says they practised it, kept on, and increased in it in transgression. The word describes something learned by repetition.",
+            "bn": "মারাদূ আলান নিফাক। তাবারী ক্রিয়াটির অর্থ করেন: তারা নিফাকে অভ্যস্ত হয়ে গেছে, তাতে হাত পাকিয়েছে। শব্দটিকে তিনি মেলান দুষ্ট ও উদ্ধত শয়তানের নামের সঙ্গে। আরও মেলান সেই কথার সঙ্গে, যখন বলা হয় অমুক তার রবের বিরুদ্ধে বিদ্রোহ করেছে: সে উদ্ধত হয়েছে, আর নাফরমানিকেই অভ্যাস বানিয়েছে। বাগাভী যোগ করেন, এমন লোক তাতে অটল থাকে। সা'দী বলেন, তারা এর চর্চা করেছে, চালিয়ে গেছে, আর সীমালঙ্ঘনে আরও বেড়েছে। শব্দটি এমন কিছুর ছবি আঁকে, যা বারবার করতে করতে শেখা।"
+          },
+          {
+            "en": "Other early voices stress the refusal. Ibn Zayd, in at-Tabari, says they stayed in it and did not repent as the others repented; Ibn Ishaq says they dug in and refused anything else. Al-Qurtubi finds these meanings close. He puts the root of the word in softness, smoothness and bareness, as if they had stripped themselves for hypocrisy: sand called marda' has no plants on it. He also records two views of whom the word describes, those in Madinah, or, as is said, the hypocrites of both places.",
+            "bn": "প্রথম যুগের অন্যরা জোর দেন ফিরতে না চাওয়ার উপর। তাবারীতে ইবন যায়দ বলেন, তারা এতেই রয়ে গেছে, অন্যরা যেমন তওবা করেছে তেমন তওবা করেনি। ইবন ইসহাক বলেন, তারা গোঁ ধরে থেকেছে, এ ছাড়া আর কিছু মানতে চায়নি। কুরতুবীর চোখে অর্থগুলো কাছাকাছি। তাঁর মতে শব্দটির মূলে আছে কোমলতা, মসৃণতা আর খালি হয়ে যাওয়া। যেন নিফাকের জন্য তারা নিজেদের একেবারে খালি করে ফেলেছে। যে বালুতে কোনো গাছ জন্মায় না তাকে বলে মারদা। শব্দটি কাদের বর্ণনা, তা নিয়েও তিনি দুটি মত আনেন: মদীনার মুনাফিকদের, অথবা, 'বলা হয়', দুই জায়গার মুনাফিকদেরই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What He Was Not Shown",
+          "bn": "যা তাঁকে জানানো হয়নি"
+        },
+        "p": [
+          {
+            "en": "La ta'lamuhum, nahnu na'lamuhum: you do not know them; We know them. The words are addressed to the Prophet ﷺ, and the commentators differ a little over what they cover. At-Tabari: you do not know these hypocrites whom I have described to you, but We know them. As-Sa'di: you do not know them one by one, so that you would punish them or deal with them as their hypocrisy calls for. In that, he says, Allah has a dazzling wisdom.",
+            "bn": "লা তা'লামুহুম, নাহনু না'লামুহুম: তুমি তাদের চেন না, আমি তাদের চিনি। কথাটা নবী ﷺ-কে বলা, আর এর পরিধি নিয়ে মুফাসসিরদের মধ্যে সামান্য পার্থক্য আছে। তাবারী বলেন: যে মুনাফিকদের বর্ণনা তোমাকে দিলাম, তাদের তুমি চেন না, কিন্তু আমি চিনি। সা'দী বলেন: তুমি তাদের একজন একজন করে চেন না, যাতে তাদের শাস্তি দিতে বা তাদের নিফাক অনুযায়ী আচরণ করতে পার। তিনি বলেন, এর মধ্যে আল্লাহর উজ্জ্বল হিকমত আছে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an sets them beside the hypocrites of earlier verses, who had been exposed by their words and deeds; these were so well camouflaged that their hypocrisy had stayed hidden from him until then. Al-Qurtubi likens the sentence to you do not know them, Allah knows them, in 8:60. Then, introduced with it is said, he gives another reading: you do not know, O Muhammad, how their affairs will end, and that knowledge belongs to Us alone. On that reading the words bar anyone from judging a person to be for the Garden or for the Fire.",
+            "bn": "মাআরিফুল কুরআন এদের রাখে আগের আয়াতগুলোর মুনাফিকদের পাশে। তারা নিজেদের কথা আর কাজেই ধরা পড়ে গিয়েছিল। আর এদের আড়াল এত নিখুঁত ছিল যে তখন পর্যন্ত এদের নিফাক তাঁর কাছে গোপনই ছিল। কুরতুবী বাক্যটিকে মেলান ৮:৬০ আয়াতের সঙ্গে: তোমরা তাদের চেন না, আল্লাহ তাদের চেনেন। তারপর 'বলা হয়' দিয়ে আরেকটি অর্থ আনেন: হে মুহাম্মাদ, তাদের শেষ পরিণতি কী হবে তা তুমি জান না, সে জ্ঞান শুধু আমারই। এই অর্থে কথাটি কাউকে জান্নাতি বা জাহান্নামি বলে রায় দেওয়ার পথ বন্ধ করে দেয়।"
+          },
+          {
+            "en": "Ibn Kathir answers a possible question. In 47:30 Allah tells the Prophet ﷺ that he will know them by the tone of their speech. There is no contradiction, he says: that is recognition by traits, not knowledge of every hypocrite around him in person. The fourteen or fifteen men pointed out to Hudhayfa (RA), whom Ibn Kathir discusses under 9:74, were a particular case and do not mean that he was shown them all. None of these commentators treats the sentence as a fault in the Prophet ﷺ.",
+            "bn": "ইবন কাসীর সম্ভাব্য একটি প্রশ্নের জবাব দেন। ৪৭:৩০ আয়াতে আল্লাহ নবী ﷺ-কে বলেছেন, কথার ধরন থেকেই তুমি তাদের চিনে ফেলবে। তাহলে? তিনি বলেন, দুই আয়াতে কোনো বিরোধ নেই। সেখানে কথা হচ্ছে লক্ষণ দেখে চেনার, তাঁর আশপাশের প্রতিটি মুনাফিককে ব্যক্তি ধরে জানার নয়। হুযাইফা (রাঃ)-কে যে চৌদ্দ বা পনেরো জনের কথা জানানো হয়েছিল, ইবন কাসীর যাদের কথা ৯:৭৪ আয়াতে আলোচনা করেন, সেটা ছিল বিশেষ একটি ব্যাপার। তা থেকে বোঝায় না যে তাঁকে সবার কথাই জানানো হয়েছিল। এই মুফাসসিরদের কেউ বাক্যটিকে নবী ﷺ-এর কোনো ত্রুটি বলে দেখেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Qatada's Question to the Certain",
+          "bn": "নিশ্চিত লোকদের প্রতি কাতাদার প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "On this verse at-Tabari records a rebuke from Qatada, which Ibn Kathir also gives: \"What is the matter with people who take it upon themselves to know about others? So-and-so is in the Garden, and so-and-so is in the Fire! Then when you ask one of them about himself, he says: I do not know!\" (our translation). The sting is in the last words. A man certain about a stranger's final end turns modest over the only life he has seen from inside.",
+            "bn": "এই আয়াতের নিচে তাবারী কাতাদার একটি তিরস্কার আনেন, ইবন কাসীরও তা উল্লেখ করেন: \"লোকদের হলো কী যে তারা মানুষের খবর জানার ভার নিজের কাঁধে তুলে নেয়? অমুক জান্নাতে, অমুক জাহান্নামে! অথচ তাদের কাউকে তার নিজের কথা জিজ্ঞেস করলে বলে: জানি না!\" (আমাদের অনুবাদ)। খোঁচাটা শেষ কথায়। অচেনা মানুষের শেষ পরিণতি নিয়ে যে এত নিশ্চিত, সে-ই বিনয়ী হয়ে যায় সেই একটা জীবনের বেলায়, যা সে ভেতর থেকে দেখেছে।"
+          },
+          {
+            "en": "Qatada goes on: \"By my life, you know yourself better than you know the deeds of people, and you have taken on something that the prophets before you did not take on!\" (our translation). Then he calls his witnesses. Nuh (AS) said: and what knowledge have I of what they used to do (26:112)? Shu'ayb (AS) said: what Allah leaves is better for you, if you are believers, and I am not a guardian over you (11:86). And to His Prophet ﷺ Allah said: you do not know them; We know them.",
+            "bn": "কাতাদা আরও বলেন: \"আমার জীবনের কসম, মানুষের আমলের চেয়ে তুমি নিজেকেই বেশি জান। আর তুমি এমন এক ভার নিয়েছ, যা তোমার আগের নবীরাও নেননি!\" (আমাদের অনুবাদ)। তারপর তিনি সাক্ষী হাজির করেন। নূহ (আঃ) বলেছিলেন: তারা কী করত, তা আমি কী করে জানব (২৬:১১২)? শুআইব (আঃ) বলেছিলেন: আল্লাহ যা রেখে দেন তা-ই তোমাদের জন্য ভালো, যদি তোমরা মুমিন হও, আর আমি তোমাদের পাহারাদার নই (১১:৮৬)। আর আল্লাহ তাঁর নবী ﷺ-কে বলেছেন: তুমি তাদের চেন না, আমি তাদের চিনি।"
+          },
+          {
+            "en": "Set side by side, the three verses make his case. Nuh (AS) was answering chiefs who would not believe while those they looked down on followed him; the reflection on 26:113 tells that story. Shu'ayb (AS) was calling his people to honest measure. Each kept teaching and warning, and each said where his charge stopped. If the prophets did not take this on, whoever takes it on after them has appointed himself.",
+            "bn": "তিনটি আয়াত পাশাপাশি রাখলেই তাঁর কথাটা দাঁড়িয়ে যায়। নূহ (আঃ) জবাব দিচ্ছিলেন সেই সর্দারদের, যাদের চোখে তুচ্ছ লোকেরা তাঁর অনুসারী বলে তারা ঈমান আনতে চায়নি। সে কাহিনি আছে ২৬:১১৩ আয়াতের আলোচনায়। শুআইব (আঃ) তাঁর কওমকে ডাকছিলেন মাপে সৎ হতে। দুজনেই শিক্ষা দিয়ে গেছেন, সতর্ক করে গেছেন, আর নিজের দায়িত্ব কোথায় শেষ তা-ও বলে দিয়েছেন। নবীরা যে ভার নেননি, তাঁদের পরে কেউ তা নিলে সে নিজেই নিজেকে নিয়োগ দিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Rule 'Umar Worked By",
+          "bn": "উমর যে নিয়মে চলতেন"
+        },
+        "p": [
+          {
+            "en": "Can conduct never be weighed, then? 'Umar ibn al-Khattab (RA) stated the rule he followed after the Prophet's ﷺ lifetime. These are 'Umar's own words, not a saying of the Prophet ﷺ, and a general narration: they do not mention this verse, and none of the commentaries read here brings them under it. Those commentaries attach no hadith with a collector's grading to the verse, so it stands here for its subject only.",
+            "bn": "তাহলে কি মানুষের আচরণ কখনো বিচার করা যাবে না? নবী ﷺ-এর যুগের পরে উমর ইবনুল খাত্তাব (রাঃ) কোন নিয়মে চলতেন, তা তিনি নিজেই বলেছেন। কথাগুলো উমরের নিজের, নবী ﷺ-এর বাণী নয়। বর্ণনাটি সাধারণ। এতে এই আয়াতের উল্লেখ নেই, আর এখানে পড়া কোনো তাফসীর একে এ আয়াতের নিচে আনেনি। সেসব তাফসীর আয়াতটির সঙ্গে এমন কোনো হাদীসও জোড়েনি, যার মান সংকলক নিজে বলে দিয়েছেন। তাই এ বর্ণনা আয়াতের পাশে দাঁড়ায় শুধু বিষয়ের মিলে।"
+          },
+          {
+            "en": "Sahih al-Bukhari (2641): \"People were (sometimes) judged by the revealing of a Divine Inspiration during the lifetime of Allah's Apostle but now there is no longer any more (new revelation). Now we judge you by the deeds you practice publicly, so we will trust and favor the one who does good deeds in front of us, and we will not call him to account about what he is really doing in secret, for Allah will judge him for that; but we will not trust or believe the one who presents to us with an evil deed even if he claims that his intentions were good.\"",
+            "bn": "সহীহ বুখারী (২৬৪১): \"আল্লাহর রাসূল ﷺ-এর যুগে মানুষকে (কখনো কখনো) ওহির ভিত্তিতে ধরা হতো। এখন ওহি বন্ধ হয়ে গেছে। এখন আমরা তোমাদের ধরি তোমাদের সেই আমল দিয়ে, যা আমাদের সামনে প্রকাশ পায়। একজন আমাদের সামনে ভালো কাজ করলে আমরা তাকে বিশ্বাস করি, কাছে টানি। তার গোপন বিষয়ের হিসাব নেওয়া আমাদের কাজ নয়, সে হিসাব আল্লাহ নেবেন। আর যে আমাদের সামনে মন্দ প্রকাশ করে, আমরা তাকে বিশ্বাস করি না, তার কথা সত্য বলেও মানি না, যদিও সে বলে তার ভেতরটা ভালো।\""
+          },
+          {
+            "en": "So deeds that show may be weighed: a trust can be withheld, a harm stopped, a claim checked. What a person carries inside is left to Allah, and 'Umar (RA) says so while describing how strict he will be. The Prophet's ﷺ own words that he was not ordered to search people's hearts, from Sahih al-Bukhari (4351), are given in the reflection on 5:61.",
+            "bn": "তাহলে যে কাজ প্রকাশ পায়, তা বিচার করা যায়। কারও হাতে আমানত তুলে না দিলেও চলে, ক্ষতি ঠেকানো যায়, দাবি যাচাই করা যায়। কিন্তু মানুষ ভেতরে কী বয়ে বেড়ায়, তা আল্লাহর হাতে। উমর (রাঃ) নিজে কতটা কড়া হবেন, যে কথায় সেটা জানান, সেই কথার ভেতরেই এটাও বলে দেন। মানুষের অন্তর খুঁড়ে দেখার হুকুম তাঁকে দেওয়া হয়নি, নবী ﷺ-এর এই কথাটি আছে সহীহ বুখারীতে (৪৩৫১), আর তা এসেছে ৫:৬১ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Punished Twice, Then Returned",
+          "bn": "দুবার আযাব, তারপর ফেরা"
+        },
+        "p": [
+          {
+            "en": "Sanu'adhdhibuhum marratayn: We will punish them twice. At-Tabari places one punishment in this world and the other in the grave, then records how the early interpreters differed over the first. Abu Malik relays from Ibn 'Abbas that it was exposure, when what they hid was uncovered. Mujahid is reported with several answers: killing and captivity, hunger and the grave, hunger and killing. Al-Hasan, Qatada and Ibn Jurayj say only the punishment of this world and the punishment of the grave.",
+            "bn": "সানু'আযযিবুহুম মাররাতাইন: আমি তাদের দুবার শাস্তি দেব। তাবারী একটি শাস্তি রাখেন দুনিয়ায়, অন্যটি কবরে। তারপর দেখান, দুনিয়ার শাস্তিটি কী, তা নিয়ে প্রথম যুগের ব্যাখ্যাকারদের মত এক ছিল না। আবু মালিক ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, সেটা ছিল ফাঁস হয়ে যাওয়া, লুকিয়ে রাখা কথা প্রকাশ হয়ে পড়া। মুজাহিদ থেকে একাধিক উত্তর এসেছে: হত্যা ও বন্দিত্ব, ক্ষুধা ও কবরের আযাব, ক্ষুধা ও হত্যা। হাসান বসরী, কাতাদা ও ইবন জুরাইজ শুধু এটুকু বলেন: দুনিয়ার আযাব আর কবরের আযাব।"
+          },
+          {
+            "en": "Ibn Zayd, in at-Tabari, takes the first as losses in wealth and children, reciting 9:55, and the second as the Fire. Ibn Ishaq, giving what reached him, names their distress and rage over Islam, then the grave. As-Sa'di allows two possibilities: a real pair, grief in this world at the believers' victories and the Fire in the next, or a punishment made heavy, doubled and repeated. Al-Qurtubi too says the aim is punishment after punishment, or punishment doubled.",
+            "bn": "তাবারীতে ইবন যায়দ ৯:৫৫ আয়াত পড়ে বলেন, প্রথমটি সম্পদ আর সন্তানের উপর আসা বিপদ, দ্বিতীয়টি জাহান্নামের আগুন। ইবন ইসহাক তাঁর কাছে যা পৌঁছেছে তা-ই বলেন: ইসলামের অবস্থা দেখে তাদের মনঃকষ্ট আর ক্ষোভ, তারপর কবর। সা'দী দুটি সম্ভাবনা রাখেন। হয় সত্যিই দুটি শাস্তি: মুমিনদের বিজয় দেখে দুনিয়ার দুঃখ, আর আখিরাতে আগুন। নয়তো অর্থ এই যে শাস্তি কঠিন করা হবে, দ্বিগুণ করা হবে, বারবার দেওয়া হবে। কুরতুবীও বলেন, উদ্দেশ্য হলো শাস্তির পর শাস্তি, কিংবা শাস্তি দ্বিগুণ করা।"
+          },
+          {
+            "en": "At-Tabari then weighs them. Allah has told us of two punishments, he says, but has set up no proof that would lead us to their nature. Some of these views may be right; we do not know which. He does draw out this much: the words then they will be returned to a great punishment show that both come before the Fire, and most likely one of them is in the grave. Not every view above fits that, and the difference is left standing here.",
+            "bn": "এরপর তাবারী মতগুলো ওজন করেন। তিনি বলেন, আল্লাহ দুটি শাস্তির কথা জানিয়েছেন, কিন্তু সে দুটি কেমন, তা জানার মতো কোনো প্রমাণ আমাদের জন্য রাখেননি। মতগুলোর কোনোটি ঠিক হতে পারে, তবে কোনটি, তা আমাদের জানা নেই। একটা কথা তিনি আয়াত থেকেই বের করেন। 'তারপর তাদের ফিরিয়ে নেওয়া হবে মহা আযাবের দিকে', এ কথা দেখায় যে দুটি শাস্তিই আগুনে ঢোকার আগের। আর খুব সম্ভব তার একটি কবরে। উপরের সব মত এর সঙ্গে মেলে না, আর সেই পার্থক্য এখানে যেমন আছে তেমনই রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Misfortune Is Not Evidence",
+          "bn": "বিপদ দেখে অন্তর চেনা যায় না"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an pictures the worldly punishment from the inside. They are consumed by the concern to hide their hypocrisy and by the fear that it may be exposed, while they are forced to show an outward respect for what they resent. On this reading the hiding is itself the burden. Nobody watching from outside would see it, and nobody could point to it.",
+            "bn": "মাআরিফুল কুরআন দুনিয়ার শাস্তির ছবি আঁকে ভেতর থেকে। নিফাক লুকিয়ে রাখার চিন্তা আর ফাঁস হয়ে যাওয়ার ভয় তাদের কুরে কুরে খায়। যা তারা মনে মনে অপছন্দ করে, বাইরে তাকেই সম্মান দেখাতে বাধ্য হয়। এই ব্যাখ্যায় লুকিয়ে রাখাটাই বোঝা। বাইরে থেকে কেউ তা দেখতে পায় না, আঙুল তুলে দেখিয়েও দিতে পারে না।"
+          },
+          {
+            "en": "Nor can loss be read as a sign. Ibn Zayd says the same losses in wealth and children are a punishment for these people and a reward for the believers. Al-Qurtubi, giving illness as another reading from Ibn 'Abbas, sets beside it that a believer's illness is an expiation. From outside they look alike. A neighbour's trouble tells you to help. It does not tell you what is in that neighbour's heart.",
+            "bn": "কারও ক্ষতি দেখেও কিছু ধরে নেওয়া যায় না। ইবন যায়দ বলেন, সম্পদ আর সন্তানের উপর আসা একই বিপদ এদের জন্য শাস্তি, আর মুমিনদের জন্য সওয়াব। কুরতুবী ইবন আব্বাস (রাঃ) থেকে আরেকটি ব্যাখ্যা আনেন, অসুখবিসুখ। তার পাশেই তিনি রাখেন এই কথা যে মুমিনের অসুখ তার গুনাহের কাফফারা। বাইরে থেকে দুটোকে একই রকম দেখায়। প্রতিবেশীর বিপদ আপনাকে বলে সাহায্য করতে। তার অন্তরে কী আছে, তা বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A List Nobody Inherits",
+          "bn": "এ তালিকার কোনো ওয়ারিশ নেই"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes people of the Prophet's ﷺ own time, and it names none of them. It licenses nothing against any living person or community: no calling a Muslim a hypocrite, no suspicion of a tribe, a town or a people, no guessing at who is pretending. The verse itself shuts that door. The words you do not know them; We know them were said to the Messenger of Allah ﷺ, to whom revelation came. Nobody after him receives it, so nobody after him may sort people by their hearts.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি নবী ﷺ-এর নিজের যুগের কিছু মানুষের বর্ণনা দেয়, আর তাদের কারও নাম নেয় না। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি এ আয়াত দেয় না। কোনো মুসলিমকে মুনাফিক বলা যাবে না, কোনো গোত্র, শহর বা জাতিকে সন্দেহ করা যাবে না, কে ভান করছে তা আন্দাজ করাও যাবে না। দরজাটা আয়াত নিজেই বন্ধ করে দেয়। 'তুমি তাদের চেন না, আমি তাদের চিনি', এ কথা বলা হয়েছে আল্লাহর রাসূল ﷺ-কে, যাঁর কাছে ওহি আসত। তাঁর পরে আর কারও কাছে ওহি আসে না। তাই অন্তরের খবর ধরে মানুষকে ভাগ করার অধিকারও তাঁর পরে কারও নেই।"
+          },
+          {
+            "en": "Some reports are only mentioned here. At-Tabari, al-Baghawi and Ibn Kathir relay, ungraded, a report about men sent out of the mosque on a Friday, and Ibn Kathir brings two more, from Ahmad and Ibn 'Asakir. Qatada mentions one about twelve men named to Hudhayfa (RA); for a related narration in Sahih Muslim (2779), see 9:74. None of it gives anyone today the right to point at another person.",
+            "bn": "কিছু বর্ণনার কথা এখানে শুধু উল্লেখ করা হলো। তাবারী, বাগাভী ও ইবন কাসীর মান উল্লেখ না করে একটি বর্ণনা আনেন, জুমার দিনে মসজিদ থেকে কিছু লোককে বের করে দেওয়া নিয়ে। ইবন কাসীর আহমাদ ও ইবন আসাকির থেকে আরও দুটি বর্ণনা আনেন। কাতাদা একটির কথা বলেন, হুযাইফা (রাঃ)-কে ১২ জনের নাম জানানো নিয়ে। এর সঙ্গে সম্পর্কিত সহীহ মুসলিমের একটি বর্ণনা (২৭৭৯) এসেছে ৯:৭৪ আয়াতের আলোচনায়। এর কোনোটিই আজ কাউকে অন্যের দিকে আঙুল তোলার অধিকার দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Question Can Begin",
+          "bn": "প্রশ্নটা শুরু হয় যেখানে"
+        },
+        "p": [
+          {
+            "en": "With the list out of our hands, what is left for a reader? The verse and the commentaries read here point the same way. We know them: the knowledge of who they are rests with Allah. Qatada said that a person knows himself better than he knows the deeds of others. That leaves him one person he can honestly question. And maradu, as at-Tabari explains it, means growing used to a thing and becoming trained in it. A habit like that shows first to the one who has it, if he is willing to look.",
+            "bn": "তালিকা যখন হাতে নেই, পাঠকের জন্য তবে কী রইল? আয়াত আর এখানে পড়া তাফসীরগুলো একই দিক দেখায়। আমি তাদের চিনি: তারা কারা, সে জ্ঞান আল্লাহর কাছে। কাতাদা বলেছিলেন, মানুষ অন্যের আমলের চেয়ে নিজেকেই বেশি জানে। তাহলে সৎভাবে প্রশ্ন করার মতো একজনই থাকে, সে নিজে। আর তাবারীর ব্যাখ্যায় মারাদূ মানে কোনো কিছুতে অভ্যস্ত হয়ে যাওয়া, তাতে হাত পাকানো। এমন অভ্যাস সবার আগে ধরা পড়ে তার নিজের কাছেই, যদি সে তাকাতে রাজি থাকে।"
+          },
+          {
+            "en": "So the place to look is my own practice: the excuse I repeat, the piety I put on for company. What these people lacked, as Ibn Zayd put it, was repentance, and verse 9:102 goes on to others who acknowledged their sins. That road is still open. One honest admission to Allah tonight will do me more good than any verdict I could pass on someone else.",
+            "bn": "তাই তাকাতে হবে নিজের চর্চার দিকে: যে অজুহাত আমি বারবার দিই, যে দীনদারি শুধু লোকের সামনে গায়ে চড়াই। ইবন যায়দের কথায়, এই লোকদের মধ্যে যা ছিল না তা হলো তওবা। আর ৯:১০২ আয়াত এগিয়ে যায় এমন কিছু মানুষের দিকে, যারা নিজেদের গুনাহ স্বীকার করেছে। সে পথ এখনো খোলা। অন্যের ব্যাপারে আমি যত রায়ই দিই, আজ রাতে আল্লাহর কাছে একটা সত্যি স্বীকারোক্তি আমার তার চেয়ে বেশি কাজে আসবে।"
+          }
+        ]
+      }
+    ]
+  },
   "9:103": {
     "sections": [
       {
