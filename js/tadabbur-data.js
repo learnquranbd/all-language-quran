@@ -60093,6 +60093,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Ask Allah for the help to obey His Messenger ﷺ, and when you have wronged yourself, come back quickly with a plea for forgiveness and not with an excuse.",
     "lessonBn": "রাসূল ﷺ-কে মানার তাওফীক আল্লাহর কাছেই চান। আর নিজের উপর যুলুম করে ফেললে দেরি না করে ফিরে আসুন, অজুহাত নিয়ে নয়, ক্ষমা চাওয়া নিয়ে।"
+  },
+  "4:100": {
+    "reflectionEn": "Two fears keep people where they are. The first says: if I leave this for Allah's sake, what will I live on, and who will I have? The second says: what if I begin and never reach the end? This verse answers them both. Whoever leaves for Allah will find many places on the earth to turn to, and room to breathe. And whoever walks out of his door towards Allah and His Messenger, and death meets him on the way, his reward is already with Allah. I am asked to set out, for Him, while I can; the arriving is in His hands. So what am I still putting off, only because I cannot see how it ends?",
+    "reflectionBn": "দুটি ভয় মানুষকে এক জায়গায় আটকে রাখে। প্রথমটি বলে: আল্লাহর জন্য এটা ছেড়ে দিলে আমি খাব কী, পাশে থাকবে কে? দ্বিতীয়টি বলে: শুরু করলাম, কিন্তু শেষ পর্যন্ত যদি পৌঁছাতে না পারি? এ আয়াতে দুটি ভয়েরই জবাব আছে। আল্লাহর জন্য যে বেরিয়ে আসে, সে জমিনে আশ্রয়ের অনেক জায়গা পাবে, দম ফেলার মতো প্রশস্ততাও পাবে। আর যে আল্লাহ ও তাঁর রাসূলের দিকে ঘর ছেড়ে বের হয়, তারপর পথেই যার মৃত্যু এসে যায়, তার প্রতিদান আল্লাহর কাছে জমা হয়ে গেছে। আমার কাজ সময় থাকতে তাঁর জন্য বেরিয়ে পড়া। পৌঁছানোটা তাঁর হাতে। তাহলে শেষটা দেখতে পাচ্ছি না বলে কোন কাজটা আমি এখনো ফেলে রেখেছি?",
+    "pointsEn": [
+      "What have I been meaning to leave for Allah's sake, and which fear is holding me: losing something, or not finishing?",
+      "When did I last give something up for Allah and find that He had opened more room than I expected?",
+      "If my life ended this week, which good road would I be found on, even if only at its beginning?",
+      "When I call something impossible for me, have I looked honestly at what I still have: my health, my money, the people who would help?",
+      "Whose unfinished effort have I spoken lightly of, when Allah may already have accepted it?"
+    ],
+    "pointsBn": [
+      "আল্লাহর জন্য কোন জিনিসটা ছাড়ব ছাড়ব করছি? কোন ভয়টা আমাকে আটকে রেখেছে: কিছু হারানোর, নাকি শেষ করতে না পারার?",
+      "শেষ কবে আল্লাহর জন্য কিছু ছেড়েছি, আর দেখেছি তিনি আমার ধারণার চেয়েও বেশি জায়গা খুলে দিয়েছেন?",
+      "এ সপ্তাহেই যদি আমার জীবন শেষ হয়, কোন ভালো পথের উপর আমাকে পাওয়া যাবে, হোক তা পথের একেবারে শুরু?",
+      "কোনো কাজকে যখন বলি আমার পক্ষে অসম্ভব, তখন কি সৎভাবে দেখেছি হাতে কী কী আছে: স্বাস্থ্য, টাকাপয়সা, সাহায্য করার মতো মানুষ?",
+      "কার অসমাপ্ত চেষ্টা নিয়ে আমি হালকা কথা বলেছি, অথচ আল্লাহ হয়তো তা কবুল করে নিয়েছেন?"
+    ],
+    "lessonEn": "Set out for Allah with a true intention while you are able: He makes room for those who leave for Him, and never loses the reward of a road you could not finish.",
+    "lessonBn": "সামর্থ্য থাকতে খাঁটি নিয়তে আল্লাহর দিকে বেরিয়ে পড়ুন। তাঁর জন্য যে ছাড়ে, তিনি তার জন্য জায়গা করে দেন, আর যে পথ শেষ করা গেল না, তার প্রতিদানও তিনি হারাতে দেন না।"
   }
 };
 

@@ -7843,6 +7843,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:100": {
+    "sections": [
+      {
+        "h": {
+          "en": "What Leaving Might Cost",
+          "bn": "ছেড়ে গেলে কী হারাব"
+        },
+        "p": [
+          {
+            "en": "The verses just before (4:97 to 4:99) end with those who truly could not leave Makkah, for whom Allah's pardon is hoped. This verse turns to those who do leave. Both its halves open with wa-man, and whoever. Whoever emigrates in the way of Allah will find on the earth many a muragham, and sa'ah. And whoever goes out of his house as an emigrant to Allah and His Messenger, and death then overtakes him, his reward has fallen to Allah's charge.",
+            "bn": "ঠিক আগের আয়াতগুলো (৪:৯৭ থেকে ৪:৯৯) শেষ হয় তাদের কথা দিয়ে, যারা সত্যিই মক্কা ছাড়তে পারেনি, আর যাদের জন্য আল্লাহর মাফের আশা দেওয়া হয়েছে। এ আয়াত ফেরে তাদের দিকে, যারা বেরিয়ে পড়ে। এর দুই অংশই শুরু হয় ওয়া মান দিয়ে, অর্থাৎ আর যে কেউ। যে আল্লাহর পথে হিজরত করে, সে জমিনে পাবে অনেক মুরাগাম, আর সাআহ। আর যে আল্লাহ ও তাঁর রাসূলের দিকে হিজরত করে ঘর থেকে বের হয়, তারপর মৃত্যু তাকে ধরে ফেলে, তার প্রতিদান আল্লাহর জিম্মায় এসে গেছে।"
+          },
+          {
+            "en": "As-Sa'di names the fear that the first half answers. Many people, he says, imagine that hijrah means scattering after closeness, poverty after wealth, humiliation after honour and hardship after ease. It is not so, he replies: He who made this promise is true to it. The second half answers another fear, which no planning removes: what if I set out and never arrive?",
+            "bn": "প্রথম অংশ কোন ভয়ের জবাব, সা'দী তা বলে দেন। তাঁর কথায়, অনেকেই ভাবে হিজরত মানে মিলেমিশে থাকার পর ছড়িয়ে পড়া, সচ্ছলতার পর অভাব, সম্মানের পর অপমান, আরামের পর কষ্ট। তিনি বলেন, ব্যাপারটা তা নয়। যিনি এ ওয়াদা করেছেন, তিনি ওয়াদায় সত্যবাদী। দ্বিতীয় অংশ জবাব দেয় অন্য এক ভয়ের, কোনো পরিকল্পনায় যা কাটে না: বেরিয়ে পড়লাম, কিন্তু যদি পৌঁছাতে না পারি?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word With Dust in It",
+          "bn": "যে শব্দে ধুলো লেগে আছে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi traces muragham to ragham, dust. When the Arabs said that a man's nose had met the ragham, they meant it was stuck to the earth. From this comes the idea of two people in a dispute, each trying to press the other's nose into the dust by getting his own way over him. A muragham, in the strict sense of the word, is the place where that is done.",
+            "bn": "কুরতুবী মুরাগাম শব্দটিকে নিয়ে যান রাগাম পর্যন্ত, যার অর্থ ধুলোমাটি। আরবরা যখন বলত কারও নাক রাগামে ঠেকেছে, বোঝাত নাক মাটিতে লেগে গেছে। সেখান থেকে আসে বিবাদে জড়ানো দুজন মানুষের ছবি, যারা একে অন্যের ইচ্ছার উপর জিতে গিয়ে তার নাক ধুলোয় ঠেকাতে চায়। শব্দের খাস অর্থে মুরাগাম হলো সেই জায়গা, যেখানে এটা ঘটে।"
+          },
+          {
+            "en": "He then draws the scene for its first hearers. It is as if the disbelievers of Quraysh had pressed down the noses of the believers they kept confined in Makkah. Had one of them emigrated and reached a protected place beyond their grasp, the humbling would have been Quraysh's, and that protected place is the muragham. The picture belongs to Makkah and those shut up in it; it licenses nothing against any living person or community.",
+            "bn": "এরপর তিনি প্রথম শ্রোতাদের জন্য দৃশ্যটা আঁকেন। কুরাইশের কাফিররা যেন মক্কায় আটকে রাখা মুমিনদের নাক মাটিতে চেপে ধরেছিল। তাদের একজন যদি হিজরত করে কুরাইশের নাগালের বাইরে কোনো নিরাপদ জায়গায় পৌঁছে যেত, তবে নাক নিচু হতো কুরাইশেরই। সেই নিরাপদ জায়গাটাই মুরাগাম। ছবিটি মক্কার, আর সেখানে আটকে পড়া মানুষদের। আজকের কোনো জীবিত ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Way Out, Somewhere to Stand",
+          "bn": "বেরোনোর পথ, দাঁড়ানোর জায়গা"
+        },
+        "p": [
+          {
+            "en": "The early explanations of muragham look at where such a person ends up. Ibn 'Abbas (RA) says moving from land to land, and ad-Dahhak and ar-Rabi' say much the same. Mujahid says a way clear of what he dislikes; as-Suddi, a livelihood to seek; Ibn Zayd, the place emigrated to. At-Tabari's own wording is room to move about in the land and a way to go. Al-Qurtubi quotes an-Nahhas that such sayings agree in meaning, and himself calls them all close.",
+            "bn": "মুরাগামের প্রথম যুগের ব্যাখ্যাগুলো দেখে, এমন মানুষ শেষে কোথায় গিয়ে ওঠে। ইবন আব্বাস (রাঃ) বলেন, এক দেশ থেকে আরেক দেশে সরে যাওয়া। দাহহাক ও রবী' প্রায় একই কথা বলেন। মুজাহিদ বলেন, যা সে অপছন্দ করে তা থেকে সরে যাওয়ার পথ। সুদ্দী বলেন, জীবিকা খোঁজার জায়গা। ইবন যায়দ বলেন, হিজরতের গন্তব্য। তাবারীর নিজের ভাষায় তা হলো দেশে দেশে চলাফেরার জায়গা আর যাওয়ার পথ। কুরতুবী নাহহাসের কথা আনেন যে এ ধরনের মতগুলোর অর্থ মিলে যায়, আর নিজেও বলেন এগুলো সব কাছাকাছি।"
+          },
+          {
+            "en": "Ibn Kathir weighs it differently. What seems clear to him, and Allah knows best, is the strength of a protected position: a refuge in which the believer is safe and by which he frustrates those who oppose him. From Sufyan ibn 'Uyaynah he relays a more solid picture still: towers. Side by side, the readings look less like rivals than views of the same thing: a way out, somewhere to stand, something to live on. And the verse adds kathiran, many.",
+            "bn": "ইবন কাসীরের ঝোঁক অন্য দিকে। তাঁর কাছে যা স্পষ্ট মনে হয়, সঙ্গে তিনি বলেন আল্লাহই ভালো জানেন, তা হলো সুরক্ষিত অবস্থানের জোর: এমন আশ্রয়, যেখানে মুমিন নিরাপদ থাকে আর যার জোরে বিরোধীদের হতাশ করে। সুফিয়ান ইবন উয়াইনা থেকে তিনি আনেন আরও মজবুত এক ছবি: বুরুজ। পাশাপাশি রাখলে ব্যাখ্যাগুলোকে প্রতিপক্ষ মনে হয় না, মনে হয় একই জিনিসকে নানা দিক থেকে দেখা: বেরোনোর পথ, দাঁড়ানোর জায়গা, খেয়ে-পরে বাঁচার উপায়। আর আয়াত যোগ করে কাসীরান, অনেক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Room Where It Was Tight",
+          "bn": "যেখানে দম আটকে আসত, সেখানে প্রশস্ততা"
+        },
+        "p": [
+          {
+            "en": "Sa'ah means width, and the commentators ask: width in what? Ibn 'Abbas (RA), ad-Dahhak and ar-Rabi' say provision. Qatadah swears to something larger: yes, by Allah, from misguidance to guidance, and from want to sufficiency. Malik takes it as the breadth of the lands. Al-Qurtubi finds this last nearest to the eloquence of the Arabs, because a wide earth with many strongholds is what brings wide provision, and it opens the chest that was crowded with worries and thoughts.",
+            "bn": "সাআহ মানে প্রশস্ততা। তাফসীরকারদের প্রশ্ন, কিসের প্রশস্ততা? ইবন আব্বাস (রাঃ), দাহহাক ও রবী' বলেন, রিযিকের। কাতাদা কসম করে আরও বড় কথা বলেন: হ্যাঁ, আল্লাহর কসম, গোমরাহি থেকে হেদায়াতের দিকে, আর অভাব থেকে সচ্ছলতার দিকে। মালিকের মতে এ হলো দেশ-দেশান্তরের বিস্তার। কুরতুবীর কাছে এই শেষ মতটিই আরবদের ভাষাসৌন্দর্যের সবচেয়ে কাছাকাছি, কারণ জমিন প্রশস্ত হলে আর আশ্রয় অনেক হলে রিযিকেও প্রশস্ততা আসে, দুশ্চিন্তা আর ভাবনায় ঠাসা বুকও খুলে যায়।"
+          },
+          {
+            "en": "At-Tabari declines to narrow it. Allah has given no sign, he says, that He meant only some of the word's meanings, so every kind of relief from what those believers were in belongs to it: the tightness of their living, the grief of the company around them, and the tightness of a chest that could not show its faith openly. A person may have food and a roof and still be cramped, if what he loves most cannot be said aloud.",
+            "bn": "তাবারী অর্থটাকে সরু করতে রাজি নন। তাঁর কথায়, আল্লাহ এমন কোনো ইঙ্গিত দেননি যে শব্দটির কেবল কিছু অর্থই তিনি বুঝিয়েছেন। তাই সেই মুমিনরা যে অবস্থায় ছিলেন, তা থেকে সব রকমের স্বস্তিই এর মধ্যে পড়ে: জীবনযাপনের টানাটানি, চারপাশের মানুষদের নিয়ে কষ্ট, আর সেই বুকের চাপ, যে বুক নিজের ঈমান খোলাখুলি প্রকাশ করতে পারে না। ঘরে খাবার আছে, মাথার উপর ছাদ আছে, তবু মানুষের দম আটকে আসে, যদি সবচেয়ে ভালোবাসার কথাটাই মুখ ফুটে বলা না যায়।"
+          },
+          {
+            "en": "As-Sa'di shares the two words out: muragham holds the good of religion, sa'ah the good of this world. He points to the Companions, who left homes, children and wealth for Allah; their faith was made complete by it, and plenty came after. Ma'arif al-Qur'an adds a caution on each side. The hardship of the first years after hijrah was real, though it passed. And the promise is for someone who leaves for Allah, not for wealth, office or fame, which is the condition in the verse's own words, fi sabili Allah.",
+            "bn": "সা'দী শব্দ দুটিকে ভাগ করে দেন: মুরাগামে আছে দ্বীনের কল্যাণ, সাআহতে দুনিয়ার কল্যাণ। তিনি সাহাবীদের দেখান, যাঁরা আল্লাহর জন্য ঘরবাড়ি, সন্তান ও সম্পদ ছেড়েছিলেন। এতে তাঁদের ঈমান পূর্ণ হয়েছে, পরে সচ্ছলতাও এসেছে। মাআরিফুল কুরআন দুই দিকেই সতর্ক করে। হিজরতের পর প্রথম কয়েক বছরের কষ্ট সত্যিই ছিল, তবে তা কেটে গেছে। আর ওয়াদাটি তার জন্য, যে আল্লাহর জন্য ছাড়ে, সম্পদ, পদ বা খ্যাতির জন্য নয়। আয়াতের নিজের শব্দেই শর্তটি আছে: ফী সাবীলিল্লাহ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Carried Out on His Bed",
+          "bn": "খাটে শুয়েই যাত্রা"
+        },
+        "p": [
+          {
+            "en": "A story is told behind the second half. At-Tabari introduces it: a Muslim still living in Makkah heard the verses before this one, went out, and died before he reached Madinah. From Sa'id ibn Jubayr he reports that the man was ill, and told his family to spread bedding on his bed and carry him to the Messenger of Allah ﷺ. They did, and death came to him at at-Tan'im. Ad-Dahhak makes him a very old, ailing man, among those Allah had excused.",
+            "bn": "দ্বিতীয় অংশের পেছনে এক ঘটনার বর্ণনা আছে। তাবারী সেটি শুরু করেন এভাবে: মক্কায় থেকে যাওয়া এক মুসলিম আগের আয়াতগুলো শুনে বেরিয়ে পড়েন, আর মদীনায় পৌঁছানোর আগেই মারা যান। সাঈদ ইবন জুবাইর থেকে তিনি আনেন, লোকটি ছিলেন অসুস্থ। পরিবারকে বললেন, তাঁর খাটে বিছানা পেতে তাঁকে বয়ে নিয়ে যেতে রাসূলুল্লাহ ﷺ-এর কাছে। তারা তা-ই করল, আর তানঈমে এসে তাঁর মৃত্যু হলো। দাহহাকের বর্ণনায় তিনি অনেক বয়সী, রোগে ভোগা মানুষ, আল্লাহ যাদের ওজর কবুল করেছিলেন তাদেরই একজন।"
+          },
+          {
+            "en": "The verses had excused those who can devise no plan and find no way (4:98). In Qatadah's report he answers: by Allah, I have no excuse; I know the road well, and I have means, so carry me. In a report Ibn Kathir takes from Ibn Abi Hatim he had lost his sight, and still said that he was well off and did have a plan. The exemption lay open in front of him. He read himself against it honestly and did not claim it.",
+            "bn": "যারা কোনো উপায় বের করতে পারে না, পথও খুঁজে পায় না, আয়াত তাদের ওজর মেনে নিয়েছিল (৪:৯৮)। কাতাদার বর্ণনায় তিনি জবাব দেন: আল্লাহর কসম, আমার কোনো ওজর নেই। পথ আমার ভালো চেনা, সামর্থ্যও আছে, আমাকে বয়ে নিয়ে চলো। ইবন আবী হাতিম থেকে ইবন কাসীর যে বর্ণনা আনেন, তাতে তিনি দৃষ্টিশক্তি হারিয়েছিলেন, তবু বলেছিলেন তিনি সচ্ছল, আর উপায়ও তাঁর আছে। ছাড়ের দরজা তাঁর সামনে খোলাই ছিল। সৎভাবে নিজেকে মিলিয়ে দেখে তিনি সেই ছাড় দাবি করেননি।"
+          },
+          {
+            "en": "Al-Baghawi passes on a narration that as he lay dying at at-Tan'im he struck his right hand on his left, as in a pledge: O Allah, this is for You and this is for Your Messenger. Then people talked. Companions said that his reward would have been fuller had he reached Madinah. The idolaters laughed that he never got what he was after. In Ibn Zayd's report his own people mocked him: he had neither arrived nor stayed with his family to be nursed and buried. Then, these reports say, the verse came down.",
+            "bn": "বাগাভী এক বর্ণনা আনেন, তানঈমে মৃত্যুর মুখে তিনি বাইআতের ভঙ্গিতে ডান হাত বাম হাতের উপর মারলেন: হে আল্লাহ, এটা আপনার জন্য, আর এটা আপনার রাসূলের জন্য। তারপর শুরু হলো লোকের কথা। সাহাবীরা বললেন, মদীনায় পৌঁছাতে পারলে তাঁর প্রতিদান আরও পূর্ণ হতো। মুশরিকরা হাসল, যা চেয়েছিল তা তো পেল না। ইবন যায়দের বর্ণনায় তাঁর নিজের গোত্রের লোকেরা বিদ্রূপ করল: সে পৌঁছাতেও পারল না, আবার পরিবারের কাছেও থাকল না যে তারা সেবা করবে, দাফন করবে। বর্ণনাগুলো বলে, এরপরই আয়াতটি নাযিল হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fourteen Years for a Name",
+          "bn": "একটি নামের খোঁজে চৌদ্দ বছর"
+        },
+        "p": [
+          {
+            "en": "Who was he? The reports do not agree. Sa'id ibn Jubayr has Damrah ibn al-'Is, or al-'Is ibn Damrah; 'Ikrimah, Jundub ibn Damrah; as-Suddi, Damrah ibn Jundub; al-Baghawi, Jundu' ibn Damrah of Banu Layth. Al-Qurtubi's list is longer still. He also quotes 'Ikrimah, the freed slave of Ibn 'Abbas, saying that he looked for this man's name for fourteen years until he found it.",
+            "bn": "কে ছিলেন তিনি? বর্ণনাগুলো একমত নয়। সাঈদ ইবন জুবাইর বলেন দামরা ইবনুল ঈস, অথবা ঈস ইবন দামরা। ইকরিমা বলেন জুনদুব ইবন দামরা, সুদ্দী বলেন দামরা ইবন জুনদুব, আর বাগাভী বলেন বনু লাইসের জুনদু ইবন দামরা। কুরতুবীর তালিকা আরও লম্বা। তিনি ইবন আব্বাসের মুক্ত দাস ইকরিমার কথাও আনেন: এই মানুষটির নাম তিনি চৌদ্দ বছর খুঁজেছেন, শেষে পেয়েছেন।"
+          },
+          {
+            "en": "These commentaries pass the story on without grading its chains, so it stands here as a report, not as settled fact. The verse does not depend on it. Its words cover whoever leaves his house for Allah and is met by death on the way. People lost hold of who the man was, and a scholar needed years to find him again. His reward, if the verse is about him, was never lost for a day.",
+            "bn": "এই তাফসীরগুলো ঘটনাটি বর্ণনা করে, কিন্তু সনদের মান বলে না। তাই এখানে তা বর্ণনা হিসেবেই রইল, প্রমাণিত সত্য হিসেবে নয়। আয়াত এ ঘটনার উপর নির্ভরও করে না। আল্লাহর জন্য যে-ই ঘর ছেড়ে বের হয় আর পথে যার মৃত্যু আসে, আয়াতের কথা তাকে ঘিরে নেয়। মানুষ ভুলে গিয়েছিল লোকটি কে, এক আলেমের বছরের পর বছর লেগেছে তাঁকে খুঁজে পেতে। আয়াত যদি তাঁকে নিয়েই হয়, তবে তাঁর প্রতিদান এক দিনের জন্যও হারায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Due, by His Own Favour",
+          "bn": "নিজের অনুগ্রহেই নেওয়া জিম্মা"
+        },
+        "p": [
+          {
+            "en": "Fa-qad waqa'a ajruhu 'ala Allah. Al-Baghawi explains waqa'a as became binding, and says at once how: Allah made it binding on Himself, as a favour from Him. The Muyassar reads it the same way: the recompense of his deed is established with Allah, out of His grace and kindness. No servant placed this claim on Him. He took it on Himself and told us, so nobody need wonder where the reward of an interrupted journey went.",
+            "bn": "ফাকাদ ওয়াকাআ আজরুহু আলাল্লাহ। বাগাভী ওয়াকাআ শব্দের অর্থ করেন ওয়াজিব হয়ে গেছে, আর সঙ্গে সঙ্গেই বলে দেন কীভাবে: আল্লাহ নিজেই নিজের উপর তা ওয়াজিব করেছেন, তাঁর পক্ষ থেকে অনুগ্রহ হিসেবে। মুয়াসসারের পাঠও এমন: তার আমলের প্রতিদান আল্লাহর কাছে সাব্যস্ত হয়ে গেছে, তাঁর দয়া ও ইহসানে। কোনো বান্দা তাঁর উপর এ দাবি চাপায়নি। তিনি নিজে তা নিয়েছেন, তারপর আমাদের জানিয়ে দিয়েছেন, যাতে মাঝপথে থেমে যাওয়া সফরের প্রতিদান কোথায় গেল, তা নিয়ে কাউকে ভাবতে না হয়।"
+          },
+          {
+            "en": "Why a full reward for an unfinished deed? Because, as-Sa'di says, he intended it, resolved on it, and made a start. It is of Allah's mercy to him and to those like him that He gives them their reward complete although they did not complete the work. At-Tabari says the same of the man whom death cut off before he arrived: the reward for his hijrah, and for parting from homeland and kin, is due to him from his Lord. The article on 22:58 follows this promise further.",
+            "bn": "কাজ শেষ হলো না, তবু পুরো প্রতিদান কেন? সা'দী বলেন, কারণ সে নিয়ত করেছিল, দৃঢ় সংকল্প করেছিল, আর কাজটা শুরুও করেছিল। তার প্রতি আর তার মতো মানুষদের প্রতি আল্লাহর রহমত এই যে, কাজ পূর্ণ না হলেও তিনি তাদের প্রতিদান পূর্ণ করে দেন। পৌঁছানোর আগেই মৃত্যু যাকে থামিয়ে দিল, তার ব্যাপারে তাবারীর কথাও এমন: তার হিজরতের, দেশ আর আপনজন ছেড়ে আসার প্রতিদান তার রবের কাছে তার প্রাপ্য হয়ে গেছে। ২২:৫৮-এর আলোচনায় এ ওয়াদার কথা আরও আছে।"
+          },
+          {
+            "en": "The verse closes: wa-kana Allahu ghafuran rahima, and Allah is ever Forgiving, Merciful. As-Sa'di ties the names to what went before: Allah forgives such people what fell short in their hijrah and in other things. At-Tabari explains that He covers the sins of His believing servants by pardoning them, and is gentle with them. Few people set out perfectly; they leave late, or look back, or go with an unsteady heart. These names are there for that.",
+            "bn": "আয়াত শেষ হয় এভাবে: ওয়া কানাল্লাহু গাফূরার রাহীমা, আল্লাহ ক্ষমাশীল, পরম দয়ালু। সা'দী নাম দুটিকে জুড়ে দেন আগের কথার সঙ্গে: হিজরতে আর অন্য কাজে তাদের যে কমতি ছিল, আল্লাহ তা মাফ করে দেন। তাবারীর ব্যাখ্যায়, তিনি মাফ করে মুমিন বান্দাদের গুনাহ ঢেকে দেন, আর তাদের সঙ্গে কোমল আচরণ করেন। নিখুঁতভাবে বের হয় কম মানুষই। কেউ দেরি করে, কেউ পেছন ফিরে তাকায়, কারও মন টলমল করে। নাম দুটি তাদের জন্যই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who the Journey Is For",
+          "bn": "সফরটা কার জন্য"
+        },
+        "p": [
+          {
+            "en": "Muhajiran ila Allahi wa-rasulihi: an emigrant to Allah and His Messenger. That means, says as-Sa'di, seeking his Lord and His pleasure, out of love for His Messenger and to support Allah's religion, and for no other aim. Ibn Kathir brings here the hadith that a hijrah counts for whatever it was made for; al-Bukhari's wordings (1 and 54) are quoted in the articles on 4:134 and 3:145. He adds the killer of ninety-nine who died on the road to repentance and was forgiven (al-Bukhari 3470, quoted at 39:53).",
+            "bn": "মুহাজিরান ইলাল্লাহি ওয়া রাসূলিহি: আল্লাহ ও তাঁর রাসূলের দিকে হিজরতকারী। সা'দী বলেন, এর মানে সে চায় তার রবকে, তাঁর সন্তুষ্টিকে। তাকে টানে রাসূলের ভালোবাসা আর আল্লাহর দ্বীনকে সাহায্য করার ইচ্ছা, অন্য কোনো উদ্দেশ্য নয়। ইবন কাসীর এখানে সেই হাদিসটি আনেন, যাতে হিজরত যে উদ্দেশ্যে করা, সেই হিসেবেই গণ্য হয়। বুখারীর ভাষ্যগুলো (১ ও ৫৪) উদ্ধৃত আছে ৪:১৩৪ ও ৩:১৪৫-এর আলোচনায়। তিনি আরও আনেন ৯৯ জনের হত্যাকারীর কথা, তওবার পথে যার মৃত্যু হয়েছিল আর যাকে ক্ষমা করা হয়েছিল (বুখারী ৩৪৭০, উদ্ধৃত আছে ৩৯:৫৩-এর আলোচনায়)।"
+          },
+          {
+            "en": "No sound hadith in these commentaries fixes the verse's occasion, and further reports that Ibn Kathir relays, on dying while out in Allah's cause or on the way to hajj, are only mentioned here. Al-Qurtubi, following Ibn al-'Arabi, uses the verse to survey the journeys people make: to learn from those who came before, for hajj, for a living, for knowledge. The last he lists is visiting brothers for Allah's sake, and for it he cites a hadith about who a journey is for.",
+            "bn": "এ তাফসীরগুলোর কোনো সহীহ হাদিস আয়াতটির প্রেক্ষাপট নির্দিষ্ট করে দেয় না। আল্লাহর পথে বেরিয়ে বা হজের পথে মৃত্যু নিয়ে ইবন কাসীর আরও যে বর্ণনা আনেন, এখানে সেগুলোর শুধু উল্লেখ রইল। কুরতুবী ইবনুল আরাবীর অনুসরণে এ আয়াত ধরে মানুষের নানা সফরের হিসাব নেন: আগের মানুষদের পরিণতি দেখে শেখার সফর, হজের সফর, জীবিকার সফর, ইলমের সফর। তালিকার শেষে আসে আল্লাহর জন্য ভাইদের সঙ্গে দেখা করতে যাওয়া। এর জন্য তিনি একটি হাদিস আনেন, যার বিষয় সফরটা কার জন্য।"
+          },
+          {
+            "en": "Muslim records it (2567) from Abu Hurayrah (RA), from the Prophet ﷺ: 'A man visited a brother of his in another town, and Allah set an angel to wait for him on his road. When he came to him, he said: Where are you going? He said: To a brother of mine in this town. He said: Is there some favour of yours with him that you are tending? He said: No, only that I love him for the sake of Allah, Mighty and Majestic. He said: I am Allah's messenger to you, to say that Allah has loved you as you loved him for His sake' (our translation).",
+            "bn": "মুসলিম এটি বর্ণনা করেন (২৫৬৭) আবু হুরায়রা (রাঃ) থেকে, নবী ﷺ থেকে: 'এক লোক অন্য এক জনপদে তার এক ভাইকে দেখতে গেল। আল্লাহ তার পথে এক ফেরেশতাকে অপেক্ষায় রাখলেন। লোকটি তাঁর কাছে পৌঁছালে তিনি বললেন, কোথায় যাচ্ছ? সে বলল, এ জনপদে আমার এক ভাইয়ের কাছে। তিনি বললেন, তার কাছে কি তোমার কোনো অনুগ্রহ আছে, যা তুমি দেখাশোনা করছ? সে বলল, না, শুধু এই যে, আমি তাকে মহান আল্লাহর জন্য ভালোবাসি। তিনি বললেন, আমি তোমার কাছে আল্লাহর দূত। তুমি যেমন তাঁর জন্য তাকে ভালোবেসেছ, আল্লাহও তোমাকে তেমনি ভালোবেসেছেন' (আমাদের অনুবাদ)।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Found on the Road",
+          "bn": "পথের উপরেই পাওয়া গেল"
+        },
+        "p": [
+          {
+            "en": "This article tells no reader to leave any country. Whether hijrah is a duty today, and for whom, is a question of law; the article on 4:97 to 4:99 sets out what the commentators say, and anyone who faces it should ask a qualified scholar. But the verse also speaks to people who will never move house. Ma'arif al-Qur'an brings to it the hadith in al-Bukhari (10) that calls an emigrant whoever gives up what Allah has forbidden; the article on 2:218 quotes it in full.",
+            "bn": "এ লেখা কোনো পাঠককে দেশ ছাড়তে বলছে না। আজ হিজরত ফরজ কি না, কার উপর ফরজ, তা ফিকহের প্রশ্ন। তাফসীরকারেরা কী বলেন তা আছে ৪:৯৭ থেকে ৪:৯৯-এর আলোচনায়, আর যার সামনে প্রশ্নটি সত্যিই আসে, তার উচিত যোগ্য আলেমকে জিজ্ঞেস করা। তবে যারা কোনো দিন বাসা বদলাবে না, আয়াত তাদের সঙ্গেও কথা বলে। মাআরিফুল কুরআন এর সঙ্গে আনে বুখারীর সেই হাদিস (১০), যাতে মুহাজির বলা হয়েছে তাকে, যে আল্লাহর নিষেধ করা জিনিস ছেড়ে দেয়। হাদিসটি পুরো উদ্ধৃত আছে ২:২১৮-এর আলোচনায়।"
+          },
+          {
+            "en": "That road, too, has a first step and an end we may not live to see. Someone begins learning to read the Qur'an at sixty. Someone pays back an old debt in small amounts. Someone tries, after many failures, to leave a habit once more. None of them can promise to finish. The verse asks something nearer: when death comes, let it find me on the way to Allah, outside the door I was afraid to open.",
+            "bn": "সে পথেরও প্রথম পা আছে, আর এমন এক শেষ আছে, যা হয়তো দেখে যাওয়া হবে না। কেউ ষাট বছর বয়সে কুরআন পড়া শিখতে বসেন। কেউ পুরোনো ঋণ অল্প অল্প করে শোধ করেন। কেউ বহুবার হেরে গিয়েও একটা অভ্যাস ছাড়ার চেষ্টা আবার শুরু করেন। শেষ করতে পারবেন, এমন কথা তাঁদের কেউ দিতে পারেন না। আয়াত চায় আরও কাছের একটা জিনিস: মৃত্যু যখন আসবে, সে যেন আমাকে পায় আল্লাহর দিকে যাওয়ার পথে, যে দরজা খুলতে ভয় পাচ্ছিলাম তার বাইরে।"
+          }
+        ]
+      }
+    ]
+  },
   "4:102-103": {
     "sections": [
       {
