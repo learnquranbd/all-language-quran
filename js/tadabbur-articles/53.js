@@ -11,6 +11,162 @@
 var TADABBUR_ARTICLES = window.TADABBUR_ARTICLES = (window.TADABBUR_ARTICLES || {});
 
 Object.assign(TADABBUR_ARTICLES, {
+  "53:1": {
+    "sections": [
+      {
+        "h": {
+          "en": "Sworn by a Star Going Down",
+          "bn": "অস্তগামী তারকার শপথ"
+        },
+        "p": [
+          {
+            "en": "Wa-n-najmi idha hawa: by the star when it goes down. Three Arabic words open Surah an-Najm. The oath does not choose the hour when the star stands high and bright. It chooses the moment it sinks. As-Sa'di describes that moment: the star dropping to the horizon at the end of the night, as the night turns away and the day comes on. In that, he says, are great signs of Allah, such as called for His swearing by it.",
+            "bn": "ওয়ান নাজমি ইযা হাওয়া: শপথ তারকার, যখন তা অস্ত যায়। তিনটি আরবি শব্দে সূরা আন-নাজমের শুরু। তারকা যখন আকাশের উঁচুতে জ্বলজ্বল করে, শপথ সে সময়ের নয়। শপথ তার নেমে যাওয়ার মুহূর্তের। সা'দী সেই সময়টার ছবি দেন: রাতের শেষভাগে তারকা দিগন্তে নেমে যাচ্ছে, রাত বিদায় নিচ্ছে, দিন এগিয়ে আসছে। তাঁর কথায়, এর মধ্যে আল্লাহর এমন বড় বড় নিদর্শন আছে, যার কারণে তিনি এর শপথ করেছেন।"
+          },
+          {
+            "en": "What the oath is sworn for comes in the next verse, and the reflection on 53:2 takes it up. This page stays with the oath itself and asks three things of it: which star is meant, what its going down is, and why this oath should stand in front of this message. The first question has at least eight answers in the commentaries read here, set out below under the names of those who held them. Where a commentator chose one, the choice is reported as his, and the page adds none of its own.",
+            "bn": "শপথ কিসের জন্য, তা আসে পরের আয়াতে, আর ৫৩:২ আয়াতের আলোচনা সেটি নিয়েই। এ লেখা থাকে শপথের ভেতরে। প্রশ্ন তিনটি: কোন তারকা, তার নেমে যাওয়া মানে কী, আর এই বাণীর আগে ঠিক এই শপথ কেন। এখানে পড়া তাফসীরগুলোতে প্রথম প্রশ্নেরই অন্তত আটটি উত্তর আছে। যিনি যে মত দিয়েছেন, নিচে তাঁর নামেই তা রাখা হলো। কোনো তাফসীরকার একটি বেছে নিলে সেটি তাঁর পছন্দ হিসেবেই বলা হয়েছে। এ লেখা নিজে থেকে কোনোটি বেছে নেয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Makkan, and Heard by Many",
+          "bn": "মাক্কী সূরা, বহু শ্রোতা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir and al-Baghawi both call the surah Makkan. Al-Qurtubi gives the detail: all of it, in the view of al-Hasan, 'Ikrima, 'Ata' and Jabir; all but one verse, 53:32, in the view of Ibn 'Abbas (RA) and Qatada. He also mentions, without naming anyone for it, a view that the whole surah is Madinan, and answers that the sound position is Makkan.",
+            "bn": "ইবন কাসীর ও বাগাভী দুজনেই সূরাটিকে মাক্কী বলেন। কুরতুবী আরেকটু খুলে বলেন। হাসান, ইকরিমা, আতা ও জাবিরের মতে পুরো সূরাই মাক্কী। ইবন আব্বাস (রাঃ) ও কাতাদার মতে একটি আয়াত বাদে, সেটি ৫৩:৩২। পুরো সূরা মাদানী, এমন একটি মতও তিনি কারও নাম না নিয়ে উল্লেখ করেন। তারপর বলেন, সঠিক কথা হলো সূরাটি মাক্কী।"
+          },
+          {
+            "en": "People of different kinds heard this surah. Al-Bukhari records that when the Prophet ﷺ prostrated with this surah, Muslims and idolaters prostrated with him, and that it was the first surah in which a prostration came down. Both narrations are given in the reflection on 53:62, where the prostration falls. As for which star is meant, none of the commentaries read here brings a saying of the Prophet ﷺ about it under a collector's name. The answers below rest on the word itself and on the early commentators.",
+            "bn": "নানা ধরনের মানুষ এ সূরা শুনেছে। বুখারী বর্ণনা করেন, নবী ﷺ এ সূরা পড়ে সিজদা করলে তাঁর সঙ্গে মুসলিম ও মুশরিক সবাই সিজদা করেছিল, আর সিজদা নিয়ে নাযিল হওয়া প্রথম সূরা এটিই। সিজদার জায়গা ৫৩:৬২, দুটি বর্ণনাই আছে সেই আয়াতের আলোচনায়। তবে এখানে কোন তারকার কথা, সে বিষয়ে নবী ﷺ-এর কোনো বাণী এসব তাফসীর কোনো সংকলকের নামে আনেনি। তাই নিচের উত্তরগুলো দাঁড়িয়ে আছে শব্দটির উপর আর প্রথম যুগের তাফসীরকারদের কথার উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Named for Rising, Sworn Descending",
+          "bn": "ওঠার জন্য যার নাম"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi says the root meaning of najm is rising, coming up. The Arabs say najama of a tooth coming through, and of a man who rises in some land against its ruler. Al-Baghawi lists the tooth, the horn and the plant, and gives the rule: kullu tali'in najm, everything that rises is a najm. A star has the name because it comes up. Put the rest of the verse beside that and a turn can be heard in it: the thing named for its rising is sworn by as it goes down. That pairing is this page's own remark, not a commentator's.",
+            "bn": "কুরতুবী বলেন, নাজম শব্দের মূল অর্থ উদয় হওয়া, উঠে আসা। আরবরা দাঁত ওঠার বেলায় বলে নাজামা। কোনো এলাকায় কেউ শাসকের বিরুদ্ধে মাথা তুললেও একই ক্রিয়া চলে। বাগাভী উদাহরণ দেন দাঁত, শিং আর উদ্ভিদের, তারপর নিয়মটা বলে দেন: কুল্লু তালিইন নাজম, যা কিছু ওঠে তা-ই নাজম। তারকা ওঠে, তাই তার এই নাম। এর পাশে আয়াতের বাকিটুকু রাখলে একটা মোড় টের পাওয়া যায়: ওঠার জন্য যার নাম, শপথ হলো তার নামার সময়ের। এ মিলটুকু এ লেখার নিজের লক্ষ করা, কোনো তাফসীরকারের নয়।"
+          },
+          {
+            "en": "The verb is hawa. Al-Baghawi explains it as coming down from high to low, al-Qurtubi as descending and falling. Al-Qurtubi quotes al-Asma'i for hawa, yahwi, to fall downward, and sets beside it hawiya, yahwa, which is said of love. The noun of that second verb is al-hawa, inclination, and 53:3 says that the Prophet ﷺ does not speak from it. Each of the eight readings has to answer two questions: what is being called a najm, and in what sense does it come down?",
+            "bn": "ক্রিয়াটি হাওয়া। বাগাভী এর অর্থ করেন উপর থেকে নিচে নামা, কুরতুবী করেন নামা ও পড়ে যাওয়া। কুরতুবী আসমাঈর কথা আনেন: হাওয়া, ইয়াহউই মানে নিচের দিকে পড়া। এর পাশে তিনি রাখেন হাউইয়া, ইয়াহওয়া, যা বলা হয় ভালোবাসার বেলায়। এই দ্বিতীয় ক্রিয়ারই বিশেষ্য আল-হাওয়া, মনের ঝোঁক, আর ৫৩:৩ জানায় নবী ﷺ তা থেকে কথা বলেন না। আটটি মতের প্রতিটিকে দুটি প্রশ্নের জবাব দিতে হয়: নাজম বলা হচ্ছে কাকে, আর কোন অর্থে সে নেমে আসে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Star the Arabs Meant",
+          "bn": "আরবরা যাকে তারকা বলত"
+        },
+        "p": [
+          {
+            "en": "The first answer gives the star a name: ath-Thurayya, the Pleiades. At-Tabari carries it from Mujahid, through Ibn Abi Najih: when the Pleiades drop with the dawn. He gives the same identification from Sufyan. Al-Baghawi reports it from Ibn 'Abbas (RA) in the narrations of al-Walibi and al-'Awfi, the Pleiades when they drop and vanish, and explains that their going down is their setting. At-Tabari's own report from Ibn 'Abbas (RA) is shorter, only the words when it pours down, and no star is named in it.",
+            "bn": "প্রথম উত্তরে তারকাটির একটি নাম আছে: সুরাইয়া, বাংলায় কৃত্তিকা। তাবারী ইবন আবী নাজীহের সূত্রে মুজাহিদের কথা আনেন: সুরাইয়া যখন ভোরের সঙ্গে ঢলে পড়ে। সুফিয়ান থেকেও তিনি একই পরিচয় দেন। বাগাভী মতটি আনেন ওয়ালিবী ও আওফীর বর্ণনায় ইবন আব্বাস (রাঃ) থেকে: সুরাইয়া, যখন তা ঢলে পড়ে অদৃশ্য হয়। বাগাভীর ব্যাখ্যায়, তার নেমে যাওয়া মানে তার অস্ত যাওয়া। তাবারীর কাছে ইবন আব্বাস (রাঃ)-এর যে বর্ণনা আছে তা আরও ছোট, শুধু এটুকু: যখন তা ঝরে নামে। তাতে কোনো তারকার নাম নেই।"
+          },
+          {
+            "en": "At-Tabari chooses this reading and says why: the Arabs call the Pleiades an-najm, the star. Al-Qurtubi makes the same point about their usage, and notes that they say it in the singular although the Pleiades are several stars. Ibn Kathir reports the reading from Mujahid, says the like is related from Ibn 'Abbas (RA) and Sufyan ath-Thawri, and records that at-Tabari chose it. The argument is drawn from speech, from what people meant when they simply said the star.",
+            "bn": "তাবারী এই মতটিই বেছে নেন, কারণও বলেন: আরবরা সুরাইয়াকে আন-নাজম, অর্থাৎ তারকা বলেই ডাকে। কুরতুবীও এই ব্যবহারের কথা বলেন, আর খেয়াল করিয়ে দেন, সুরাইয়ায় কয়েকটি তারকা থাকলেও আরবরা নামটা একবচনেই বলে। ইবন কাসীর মতটি আনেন মুজাহিদ থেকে, বলেন ইবন আব্বাস (রাঃ) ও সুফিয়ান সাওরী থেকেও এমন বর্ণনা আছে, আর জানান যে তাবারী এটিই বেছে নিয়েছেন। যুক্তিটা মানুষের মুখের ভাষা থেকে নেওয়া: শুধু তারকা বললে লোকে কোনটিকে বুঝত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Singular Word, Whole Sky",
+          "bn": "এক শব্দে গোটা আকাশ"
+        },
+        "p": [
+          {
+            "en": "The second answer hears a whole kind in the singular word: the stars of the sky, all of them, when they set. Al-Baghawi and al-Qurtubi give it from Mujahid. Al-Qurtubi adds al-Hasan, who said that Allah swore by the stars when they disappear. Al-Baghawi explains that the word is singular and its meaning plural. As-Sa'di calls this the sound view, since an-najm is a generic noun that takes in all the stars. Al-Muyassar paraphrases the verse the same way, and Ma'arif al-Qur'an says it is the interpretation adopted in its translation.",
+            "bn": "দ্বিতীয় উত্তরে একটি শব্দই পুরো আকাশকে ধরে: আসমানের সব তারকা, যখন সেগুলো অস্ত যায়। বাগাভী ও কুরতুবী এ কথা আনেন মুজাহিদ থেকে। কুরতুবী হাসানের নামও নেন, যিনি বলেছেন, আল্লাহ তারকারাজির শপথ করেছেন যখন সেগুলো অদৃশ্য হয়। বাগাভী বুঝিয়ে দেন, শব্দটি একবচন, অর্থ বহুবচন। সা'দী এটিকেই সঠিক মত বলেন, কারণ আন-নাজম জাতিবাচক নাম, সব তারকাই এর মধ্যে পড়ে। মুয়াসসার আয়াতের অর্থ করে এভাবেই, আর মাআরিফুল কুরআন জানায়, তার অনুবাদে এ মতটিই নেওয়া হয়েছে।"
+          },
+          {
+            "en": "At-Tabari knew this view and passed it by. He reports it from a man of Basra versed in the speech of the Arabs, whom he does not name, and who cited a line by the poet called Ra'i al-Ibil about a night spent counting the star, where the stars are meant. At-Tabari grants that the view has a basis, but leaves it because he knows of none among the people of interpretation who held it. That sits oddly beside al-Baghawi, who names Mujahid for it, and al-Qurtubi, who names Mujahid and al-Hasan; the statements are left here side by side.",
+            "bn": "তাবারী মতটি জানতেন, তবু নেননি। তিনি এটি আনেন বসরার এক ভাষাবিদের কথা হিসেবে, তাঁর নাম না নিয়ে। সেই ভাষাবিদ প্রমাণ দেন রাঈ আল-ইবিল নামে পরিচিত কবির একটি চরণ থেকে। সেখানে রাতভর 'তারকা' গোনার কথা আছে, আর বোঝানো হয়েছে অনেক তারকা। তাবারী মানেন, কথাটার একটা ভিত্তি আছে। তবু ছেড়ে দেন, কারণ তাঁর জানামতে তাফসীরকারদের কেউ এ কথা বলেননি। অথচ বাগাভী এ মতে মুজাহিদের নাম নেন, আর কুরতুবী নেন মুজাহিদ ও হাসান দুজনের। কথাগুলো এখানে পাশাপাশিই রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If the Star Is Revelation",
+          "bn": "তারকা মানে যদি হয় কুরআন"
+        },
+        "p": [
+          {
+            "en": "The third answer turns from the sky to the Book. It is Mujahid again, this time through al-A'mash in at-Tabari: the Qur'an when it came down. Al-Baghawi gives it from Ibn 'Abbas (RA) in the narration of 'Ata', and from al-Kalbi; al-Qurtubi adds al-Farra'. The explanation lies in the word. The Qur'an came down in instalments, nujum, and al-Baghawi says it was called najm because it came down in separate portions over twenty years; dividing a thing up, he notes, is called tanjim. The going down in the verse is then the descent of revelation itself.",
+            "bn": "তৃতীয় উত্তর আকাশ থেকে চোখ ফেরায় কিতাবের দিকে। এবারও মুজাহিদ, তাবারীর কাছে আ'মাশের সূত্রে: কুরআন, যখন তা নাযিল হয়। বাগাভী এ মত দেন আতার বর্ণনায় ইবন আব্বাস (রাঃ) থেকে, আর কালবী থেকে। কুরতুবী যোগ করেন ফাররার নাম। ব্যাখ্যাটা শব্দের ভেতরেই। কুরআন নেমেছে নুজুম হয়ে, মানে কিস্তিতে কিস্তিতে। বাগাভী বলেন, বিশ বছর ধরে ভাগে ভাগে নেমেছে বলেই তার নাম নাজম, আর কোনো কিছু ভাগ ভাগ করাকে বলে তানজীম। তাহলে আয়াতের নেমে আসা হলো ওহীরই নেমে আসা।"
+          },
+          {
+            "en": "Ibn Kathir ends his note by setting the verse beside 56:75 to 56:80, where an oath by the setting of the stars is followed by the statement that this is a noble Qur'an, in a guarded Book, sent down from the Lord of the worlds. The reflection on 56:75 has the dispute over the stars there and the reports about the instalments. Mujahid's name is behind all three answers so far: the Pleiades, all the stars, and the Qur'an. The commentators hand the three on, and none of those read here explains how they fit together.",
+            "bn": "ইবন কাসীর তাঁর আলোচনা শেষ করেন আয়াতটিকে ৫৬:৭৫ থেকে ৫৬:৮০ আয়াতের পাশে রেখে। সেখানে তারকার অস্ত যাওয়ার শপথের পরেই বলা হয়েছে, এ এক সম্মানিত কুরআন, আছে সুরক্ষিত কিতাবে, রাব্বুল আলামীনের কাছ থেকে নাযিল। সেখানকার তারকা নিয়ে মতভেদ আর কিস্তির বর্ণনাগুলো আছে ৫৬:৭৫ আয়াতের আলোচনায়। এ পর্যন্ত তিনটি উত্তরের পেছনেই মুজাহিদের নাম: সুরাইয়া, সব তারকা, আর কুরআন। তাফসীরকারেরা তিনটিই পৌঁছে দিয়েছেন। এগুলো কীভাবে মেলে, এখানে পড়া তাফসীরগুলোর কোনোটি তা বলেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Five More Answers on Record",
+          "bn": "তালিকার বাকি পাঁচ উত্তর"
+        },
+        "p": [
+          {
+            "en": "Two more answers stay with the lights of the sky. Ad-Dahhak, in Ibn Kathir, reads: when the devils are pelted with it. In al-Baghawi, 'Ikrima relates the same from Ibn 'Abbas (RA), the missiles thrown at devils when they try to steal a hearing. Ibn Kathir remarks that this view has a point. The other looks ahead to the Day of Resurrection: the stars when they are scattered, in the words of Abu Hamza ath-Thumali in al-Baghawi, or when they fall, in those of al-Hasan in al-Qurtubi.",
+            "bn": "আরও দুটি মত আকাশের আলো নিয়েই। ইবন কাসীরের কাছে দাহহাকের কথা: যখন তা শয়তানদের দিকে ছোড়া হয়। বাগাভীর কাছে ইকরিমা একই কথা বলেন ইবন আব্বাস (রাঃ) থেকে: শয়তানেরা আড়ি পেতে শুনতে গেলে যা তাদের দিকে ছুড়ে মারা হয়। ইবন কাসীরের মন্তব্য, এ মতেরও যুক্তি আছে। অন্য মতটি তাকায় সামনে, কিয়ামতের দিনের দিকে। বাগাভীর কাছে আবু হামযা সুমালীর ভাষায়, তারকা যখন ছড়িয়ে পড়বে; কুরতুবীর কাছে হাসানের ভাষায়, যখন খসে পড়বে।"
+          },
+          {
+            "en": "As-Suddi named one light: az-Zuhara, Venus. Al-Qurtubi gives the reason, that some of the Arabs used to worship it. Ibn Kathir introduces the view with the words as-Suddi claimed. The worship of a star does come up again in this surah: 53:49 names another one and says that Allah is its Lord, and the reflection there takes that up. If Venus is meant here, the verse shows a light that people worshipped going down like any other. That last sentence is this page's own thought, not as-Suddi's.",
+            "bn": "সুদ্দী একটি আলোর নাম নেন: আয-যুহরা, অর্থাৎ শুক্র। কুরতুবী কারণটা জানান, আরবদের কিছু লোক এর পূজা করত। ইবন কাসীর মতটি আনেন এই বলে যে, এ হলো সুদ্দীর দাবি। তারকাপূজার কথা এ সূরায় আবারও আসে। ৫৩:৪৯ আরেকটি তারকার নাম নিয়ে জানায়, আল্লাহই তার রব, আর সে কথা আছে ওই আয়াতের আলোচনায়। এখানে শুক্র ধরে পড়লে আয়াতটি দেখায়, মানুষ যার পূজা করত, সে আলোও আর সবার মতোই ডুবে যায়। শেষ কথাটি এ লেখার নিজের ভাবনা, সুদ্দীর নয়।"
+          },
+          {
+            "en": "The last two leave the stars altogether. Al-Akhfash, in al-Baghawi, takes najm as a plant that has no stem, with 55:6 as an example, wa-n-najmu wa-sh-shajaru yasjudan; its going down is its falling to the ground. Ja'far as-Sadiq takes it as Muhammad ﷺ, when he came down from heaven on the night of the Mi'raj. Al-Baghawi and al-Qurtubi both relay this and neither comments on it. That makes eight answers, and whichever is taken, the oath is still sworn for what 53:2 says.",
+            "bn": "শেষ দুটি মত তারকা থেকে পুরোই সরে আসে। বাগাভীর কাছে আখফাশ বলেন, নাজম হলো সেই উদ্ভিদ যার কাণ্ড নেই। উদাহরণ ৫৫:৬: ওয়ান নাজমু ওয়াশ শাজারু ইয়াসজুদান, নাজম আর গাছ সিজদা করে। তার নেমে যাওয়া মানে মাটিতে পড়ে যাওয়া। আর জাফর সাদিকের মতে নাজম হলেন মুহাম্মাদ ﷺ, মিরাজের রাতে যখন তিনি আসমান থেকে নেমে আসেন। বাগাভী ও কুরতুবী দুজনেই কথাটি আনেন, কেউ মন্তব্য করেন না। উত্তর তাহলে আটটি। যেটিই ধরা হোক, শপথ সেই কথার জন্যই, যা ৫৩:২ বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ornament Above, Revelation Below",
+          "bn": "আসমানের সাজ, যমীনের সাজ"
+        },
+        "p": [
+          {
+            "en": "Why this oath for this message? As-Sa'di finds the fit wonderful. Allah swore by the stars to the truth of the revelation His Messenger ﷺ brought, and there is a likeness between them: Allah made the stars an adornment for the sky, and in the same way revelation and its traces are an adornment for the earth. Then he turns the picture over. Were it not for the knowledge inherited from the prophets, people would be in a darkness deeper than the blackest night.",
+            "bn": "এ বাণীর জন্য এই শপথই কেন? সা'দীর চোখে মিলটা চমৎকার। রাসূল ﷺ যে ওহী এনেছেন, তার সত্যতার উপর আল্লাহ তারকারাজির শপথ করেছেন। দুটোর মধ্যে মিলও আছে: তারকাকে তিনি বানিয়েছেন আসমানের সাজ, আর ওহী ও তার প্রভাব তেমনই যমীনের সাজ। এরপর সা'দী ছবিটা উল্টে ধরেন। নবীদের কাছ থেকে উত্তরাধিকারে পাওয়া ইলম না থাকলে মানুষ থাকত ঘুটঘুটে রাতের চেয়েও গাঢ় অন্ধকারে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an comes to the link by another road, and says probably. The Arabs worked out their course and direction in the sandy waste by the stars; so now they would be led to the goal of their spiritual journey by the Prophet ﷺ, whom it calls the star par excellence. The comparison is offered as a likely wisdom behind the oath, not as the meaning of the word najm. The Qur'an itself mentions finding the way by the star in 16:16, and the reflection there stays with that.",
+            "bn": "মাআরিফুল কুরআন একই মিলে পৌঁছায় অন্য পথে, আর কথাটা বলে 'সম্ভবত' জুড়ে দিয়ে। আরবরা মরুভূমির বালুতে পথ আর দিক ঠিক করত তারকা দেখে। তেমনি এখন তাদের রূহানি সফরের গন্তব্যে নিয়ে যাবেন নবী ﷺ, তাফসীরটির ভাষায় যিনি তারকাদের সেরা। তুলনাটা এসেছে শপথের পেছনের সম্ভাব্য হিকমত হিসেবে, নাজম শব্দের অর্থ হিসেবে নয়। তারকা দেখে পথ পাওয়ার কথা কুরআন নিজেই বলেছে ১৬:১৬ আয়াতে, আর সে কথা আছে ওই আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "In both explanations the star is a witness and not the point. It is called on for the sake of something else, and neither commentator credits it with any power of its own. Ibn Kathir also gives the rule about oaths, from ash-Sha'bi and others: the Creator swears by whatever He wills of His creation, but a created being should swear only by the Creator. The reflection on 37:3 says more about that rule.",
+            "bn": "দুই ব্যাখ্যাতেই তারকা সাক্ষী, আসল কথা অন্য কিছু। তাকে ডাকা হয়েছে আরেকটি সত্যের জন্য, আর তার নিজের কোনো ক্ষমতা আছে, এমন কথা দুই তাফসীরের কোনোটিতেই নেই। ইবন কাসীর শা'বী ও অন্যদের থেকে শপথের নিয়মটাও জানিয়ে দেন: স্রষ্টা তাঁর সৃষ্টির যা ইচ্ছা তার শপথ করেন, কিন্তু সৃষ্টির উচিত নয় স্রষ্টা ছাড়া আর কারও নামে শপথ করা। এ নিয়মের কথা আরও আছে ৩৭:৩ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Walking by Inherited Light",
+          "bn": "উত্তরাধিকারের আলোয় পথচলা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di's word for the knowledge the prophets left is mawruth, inherited. What follows is this page's own reflection on it. Whoever inherits has not earned what he receives, and he can waste it. Much of what a believer holds as certain came this way: who made him, what he owes, what comes after death, how to pray. He did not work it out alone. It came to Muhammad ﷺ, was heard by those around him, carried, written and taught, until it reached you through a parent, a teacher or a page.",
+            "bn": "নবীদের রেখে যাওয়া ইলমের জন্য সা'দীর শব্দ মাওরূস, উত্তরাধিকারে পাওয়া। এরপরের কথাগুলো এ লেখার নিজের ভাবনা। উত্তরাধিকার যে পায়, সে তা কামাই করে না, তবে নষ্ট করে ফেলতে পারে। মুমিন যা নিশ্চিত জানে, তার অনেকটাই এভাবে পাওয়া: কে তাকে বানিয়েছেন, তার দায় কী, মৃত্যুর পরে কী আছে, নামাজ কীভাবে পড়তে হয়। একা ভেবে সে এসব বের করেনি। মুহাম্মাদ ﷺ-এর কাছে তা এসেছে, তাঁর চারপাশের মানুষ শুনেছে, বয়ে নিয়েছে, লিখেছে, শিখিয়েছে। এভাবেই তা পৌঁছেছে আপনার কাছে, মা-বাবার মুখে, শিক্ষকের কাছে কিংবা বইয়ের পাতায়।"
+          },
+          {
+            "en": "The hour as-Sa'di names is worth keeping too: the end of the night, the star dropping, the day coming on. Many people are awake then, for Fajr or for an early shift. It is a good time for two small questions. Where in my life am I still going by guesswork, although there is guidance I could learn? And who might lose the way if I keep what I was given to myself? One verse understood before sunrise, and one passed on before nightfall, would be a fair answer to this oath.",
+            "bn": "সা'দী যে সময়টার কথা বলেছেন, তাও মনে রাখার মতো: শেষ রাত, তারকা ঢলে পড়ছে, দিন আসছে। ফজরের জন্য বা ভোরের কাজের জন্য অনেকেই তখন জেগে থাকেন। ছোট দুটি প্রশ্নের জন্য সময়টা ভালো। জীবনের কোন জায়গায় আমি এখনো আন্দাজে চলছি, অথচ শিখে নেওয়ার মতো হেদায়েত আছে? আর যা পেয়েছি তা নিজের কাছে আটকে রাখলে কে পথ হারাতে পারে? সূর্য ওঠার আগে একটি আয়াত বোঝা, আর রাত নামার আগে একটি কারও কাছে পৌঁছে দেওয়া, এ শপথের সুন্দর জবাব হতে পারে।"
+          }
+        ]
+      }
+    ]
+  },
   "53:2": {
     "sections": [
       {

@@ -67127,6 +67127,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When night gathers you in with everything else, let it find you holding something worth keeping: thanks for your shelter, and a little prayer before dawn.",
     "lessonBn": "রাত যখন সবকিছুর সঙ্গে আপনাকেও টেনে নেয়, তখন আপনার হাতে যেন রাখার মতো কিছু থাকে: আশ্রয়ের জন্য শুকরিয়া, আর ফজরের আগে একটু ইবাদত।"
+  },
+  "53:1": {
+    "reflectionEn": "This surah opens with an oath by a star, and the moment chosen is not its brightest. It is the moment it goes down. What the oath stands behind is a message and the man who carried it. The sky over me is lit by stars I did not hang there. My life is lit too, by words I did not discover: who made me, what I owe Him, how to treat a parent, a neighbour, even an enemy. Someone carried that light to me, and someone carried it to them, all the way back to the Prophet ﷺ. Without it I would be walking in a dark deeper than any night. Who handed it to me, and who is waiting for me to hand it on?",
+    "reflectionBn": "সূরাটি শুরু হয় তারকার শপথে, আর বেছে নেওয়া মুহূর্তটা তার সবচেয়ে উজ্জ্বল সময় নয়। বেছে নেওয়া হয়েছে তার নেমে যাওয়ার মুহূর্ত। শপথ যে কথার পেছনে দাঁড়ায়, তা এক বাণী আর সেই বাণীর বাহকের কথা। আমার মাথার উপরের আকাশ আলো হয়ে আছে এমন তারকায়, যা আমি সেখানে বসাইনি। আমার জীবনও আলো পেয়েছে এমন কথায়, যা আমি নিজে আবিষ্কার করিনি: কে আমাকে বানিয়েছেন, তাঁর কাছে আমার কী দায়, মা-বাবা, প্রতিবেশী, এমনকি শত্রুর সঙ্গেও কেমন আচরণ করতে হয়। কেউ একজন এই আলো আমার কাছে এনেছে, তার কাছে এনেছে আরেকজন, এভাবে পেছনে যেতে যেতে নবী ﷺ পর্যন্ত। এ আলো না থাকলে আমি হাঁটতাম যেকোনো রাতের চেয়ে গাঢ় অন্ধকারে। কে আমার হাতে এটা তুলে দিয়েছিল? আর কে অপেক্ষায় আছে, আমি কবে তার হাতে তুলে দেব?",
+    "pointsEn": [
+      "What do I know about Allah only because someone took the trouble to pass it on, and have I prayed for that person?",
+      "Which part of my life am I still walking through by guesswork, when there is guidance I could learn?",
+      "When a teacher or an elder I leaned on is gone from sight, do I still keep to the direction they showed me?",
+      "Which child, friend or neighbour might receive some of this light through me, and what one thing could I share this week?",
+      "What beauty has revelation put into my home, in the way we speak, forgive or sit down to eat together?"
+    ],
+    "pointsBn": [
+      "আল্লাহ সম্পর্কে কোন কথাটা আমি জানি শুধু এ কারণে যে কেউ কষ্ট করে তা আমার কাছে পৌঁছে দিয়েছে? সেই মানুষটার জন্য আমি কি দোয়া করেছি?",
+      "জীবনের কোন জায়গাটা আমি এখনো আন্দাজে পার হচ্ছি, অথচ শিখে নেওয়ার মতো হেদায়েত আছে?",
+      "যে শিক্ষক বা মুরব্বির উপর ভর করে চলতাম, তিনি চোখের আড়াল হলে তাঁর দেখানো পথে কি আমি থাকি?",
+      "কোন শিশু, বন্ধু বা প্রতিবেশী আমার মাধ্যমে এ আলোর কিছুটা পেতে পারে? এ সপ্তাহে কোন একটা কথা তাকে জানাতে পারি?",
+      "ওহী আমার ঘরে কী সৌন্দর্য এনেছে: আমাদের কথা বলায়, মাফ করায়, একসঙ্গে খেতে বসায়?"
+    ],
+    "lessonEn": "Allah opens this surah with a star going down, to vouch for the message He sent; live by the light that was handed to you, and hand it on as you received it.",
+    "lessonBn": "নিজের পাঠানো বাণীর সত্যতা জানাতে আল্লাহ সূরাটি শুরু করেছেন অস্তগামী তারকার শপথে। যে আলো আপনার হাতে এসেছে তা নিয়ে চলুন, আর যেমন পেয়েছেন তেমনই অন্যের হাতে তুলে দিন।"
   }
 };
 
