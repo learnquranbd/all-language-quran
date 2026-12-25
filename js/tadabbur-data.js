@@ -64693,6 +64693,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Never think yourself better for wealth, rank or a smooth tongue: what counts is standing with Allah, and a heavy tongue that makes the truth plain is no fault.",
     "lessonBn": "ধনসম্পদ, পদমর্যাদা বা মসৃণ কথার জোরে নিজেকে কখনো ভালো ভাববেন না। আসল হলো আল্লাহর কাছে মর্যাদা। আর জিভ ভারী হলেও যে সত্যটা বুঝিয়ে দিতে পারে, তার কোনো দোষ নেই।"
+  },
+  "70:37": {
+    "reflectionEn": "The question that began one verse earlier ends in a picture: on his right and on his left, in separate groups. They were close to the Messenger ﷺ, yet they sat in little knots, perhaps three here and four there, each turned in on itself. The Book was being recited beside them, and it was something to remark on, not something to want. One Arabic word holds it all: groups, and yet apart. I know that kind of seat. I can arrive with my friends, agree with my friends and leave with my friends, and never once turn my face to what was being said. When the last reminder ended, did I only talk about it, or did I let it speak to me?",
+    "reflectionBn": "আগের আয়াতে শুরু হওয়া প্রশ্নটা শেষ হয় একটা ছবিতে: তাঁর ডানে আর বাঁয়ে, আলাদা আলাদা দলে। তারা ছিল রাসূল ﷺ-এর কাছেই। তবু বসেছিল ছোট ছোট জটলায়, হয়তো এখানে তিনজন, ওখানে চারজন, প্রতিটি জটলা নিজেকে নিয়েই ব্যস্ত। পাশেই কিতাব তিলাওয়াত হচ্ছে। তাদের কাছে সেটা মন্তব্য করার বিষয়, চাওয়ার জিনিস নয়। আরবি একটি শব্দেই সব ধরা আছে: দল আছে, তবু বিচ্ছিন্ন। এমন বসা আমার চেনা। বন্ধুদের সঙ্গে আসি, বন্ধুদের কথায় সায় দিই, বন্ধুদের সঙ্গেই ফিরি, অথচ যা বলা হচ্ছিল তার দিকে একবারও মুখ ফেরাই না। শেষ যে নসিহতটা শুনেছি, আমি কি শুধু তা নিয়ে কথা বলেছি, নাকি তাকে আমার সঙ্গে কথা বলতে দিয়েছি?",
+    "pointsEn": [
+      "After the last talk or recitation I attended, what did my friends and I speak about first: the message, or everything around it?",
+      "Is there something in the Qur'an I did not understand and have only wondered about with others, without ever taking it to someone who knows?",
+      "Which circle do I feel most comfortable in, and does it make me want the Book more or less?",
+      "What am I so pleased with already that I have stopped looking for anything better?",
+      "Who sits at the edge of my circle, and have I ever moved over to make room?"
+    ],
+    "pointsBn": [
+      "শেষ যে আলোচনা বা তিলাওয়াতে ছিলাম, তারপর বন্ধুদের সঙ্গে প্রথম কথাটা কী নিয়ে হয়েছিল: মূল কথা, নাকি তার আশপাশের সবকিছু?",
+      "কুরআনের এমন কিছু কি আছে যা বুঝিনি, শুধু অন্যদের সঙ্গে বলাবলি করেছি, অথচ জানেন এমন কারও কাছে কখনো নিয়ে যাইনি?",
+      "কোন আসরে আমি সবচেয়ে স্বচ্ছন্দ? সেখানে বসলে কিতাবের প্রতি আমার টান বাড়ে, না কমে?",
+      "কী নিয়ে আমি এতটাই তৃপ্ত হয়ে আছি যে এর চেয়ে ভালো কিছু খোঁজাই ছেড়ে দিয়েছি?",
+      "আমার বৃত্তের কিনারায় কে বসে থাকে? তার জন্য সরে বসে জায়গা করে দিয়েছি কখনো?"
+    ],
+    "lessonEn": "Do not let a comfortable circle stand between you and the Book: turn towards what is recited, ask about what you missed, and keep company that brings you nearer to it.",
+    "lessonBn": "আরামের বৃত্তকে আপনার আর কিতাবের মাঝখানে দাঁড়াতে দেবেন না। যা তিলাওয়াত হচ্ছে তার দিকে মুখ ফেরান, যা বোঝেননি জিজ্ঞেস করুন, আর এমন সঙ্গ বাছুন যা আপনাকে এর কাছে আনে।"
   }
 };
 

@@ -2679,6 +2679,142 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "70:37": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Question Finished in Five Words",
+          "bn": "পাঁচ শব্দে শেষ হলো প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "'Ani l-yamini wa 'ani sh-shimali 'izin: on the right and on the left, in separate groups. The five Arabic words have no verb of their own. They finish the question begun in 70:36, where Allah asks what is the matter with those who disbelieve, hastening before the Prophet ﷺ. Whether that haste ran towards him or away from him is disputed, and the reflection on 70:36 sets out both sides. This verse adds two things to the picture: the places these people took up, and the shape in which they took them up.",
+            "bn": "আনিল ইয়ামীনি ওয়া আনিশ শিমালি ইযীন: ডানে আর বাঁয়ে, আলাদা আলাদা দলে। আরবিতে শব্দ পাঁচটি, নিজস্ব কোনো ক্রিয়া এতে নেই। প্রশ্ন শুরু হয়েছিল ৭০:৩৬-এ। সেখানে আল্লাহ জানতে চান, নবী ﷺ-এর সামনে ছুটতে থাকা এই কাফিরদের হলো কী। সেই ছোটা তাঁর দিকে, নাকি তাঁর কাছ থেকে দূরে, তা নিয়ে মতভেদ আছে। দুই পক্ষের কথাই ৭০:৩৬-এর আলোচনায় পাবেন। এ আয়াত ছবিতে দুটি জিনিস যোগ করে: মানুষগুলো কোথায় জায়গা নিয়েছিল, আর কেমন হয়ে জায়গা নিয়েছিল।"
+          },
+          {
+            "en": "The shape is carried by a single word, 'izin, and the commentators give it most of their space. Some describe how the scene looked, some say what had happened to the people in it, and at-Tabari and al-Qurtubi also look at how the word itself was made. The explanations lie close together, and no commentator read here sets one against another. For a verse this short, hearing them one at a time is the best way in.",
+            "bn": "কেমন হয়ে, তা জানায় একটিমাত্র শব্দ, ইযীন। তাফসীরকারেরা বেশির ভাগ কথা বলেছেন এটি নিয়েই। কেউ বলেছেন দৃশ্যটা দেখতে কেমন ছিল, কেউ বলেছেন মানুষগুলোর কী দশা হয়েছিল। তাবারী ও কুরতুবী আরও দেখেছেন শব্দটা কীভাবে গড়া। ব্যাখ্যাগুলো কাছাকাছি। এখানে পড়া তাফসীরকারদের কেউ একটিকে আরেকটির বিপক্ষে দাঁড় করাননি। এত ছোট আয়াতে ঢোকার সবচেয়ে ভালো পথ হলো এগুলো একে একে শোনা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Right and Whose Left",
+          "bn": "কার ডান, কার বাঁ"
+        },
+        "p": [
+          {
+            "en": "The verse says the right and the left without saying whose. At-Tabari supplies it by turning the words into direct address: on your right, O Muhammad, and on your left. Al-Qurtubi writes it as on the right of the Prophet ﷺ and on his left. So he is the fixed point of the scene, and the groups are placed by where he is. Beyond that this verse tells us little about them. It gives no name, no number and no word that they spoke.",
+            "bn": "আয়াতে আছে ডান আর বাম, কার ডান-বাম তা বলা নেই। তাবারী সরাসরি সম্বোধন করে কথাটা পূর্ণ করেন: হে মুহাম্মাদ, তোমার ডানে আর তোমার বাঁয়ে। কুরতুবী লেখেন, নবী ﷺ-এর ডানে ও তাঁর বাঁয়ে। অর্থাৎ পুরো দৃশ্যের কেন্দ্র তিনি। দলগুলো কোথায়, তা বোঝা যায় তিনি কোথায় আছেন তা দিয়ে। এর বাইরে এ আয়াত তাদের সম্পর্কে সামান্যই জানায়। কারও নাম নেই, সংখ্যা নেই, তাদের মুখের কোনো কথাও নেই।"
+          },
+          {
+            "en": "Al-Qurtubi also says what the two phrases attach to. He joins them to muhti'in, hastening, in the verse before, and adds that they may also be joined to 'izin itself. Taken the first way, right and left go with the hurrying; taken the second way, they go with the breaking into groups. Ibn Kathir's grammar concerns the last word. For him 'izin gives the state of those who were hastening, a state of separating and differing. Being near one man had not made them one gathering.",
+            "bn": "ডানে আর বাঁয়ে, এই দুটি অংশ কোন শব্দের সঙ্গে জুড়বে, কুরতুবী তা-ও বলেন। তিনি এগুলো জোড়েন আগের আয়াতের মুহতিঈন, অর্থাৎ ছুটন্ত শব্দটির সঙ্গে। সঙ্গে জানান, ইযীনের সঙ্গেও জুড়তে পারে। প্রথমভাবে পড়লে ডান-বাম যায় ছোটার সঙ্গে, দ্বিতীয়ভাবে পড়লে দলে দলে ভাগ হওয়ার সঙ্গে। ইবন কাসীরের কথা শেষ শব্দটি নিয়ে। তাঁর মতে ইযীন জানায় ওই ছুটন্ত মানুষদের অবস্থা: বিচ্ছিন্নতা আর অমিলের অবস্থা। একজন মানুষের এত কাছে থেকেও তারা এক মজলিস হয়ে ওঠেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sittings of Three and Four",
+          "bn": "তিনজন চারজনের আসর"
+        },
+        "p": [
+          {
+            "en": "Several early explanations see people seated. Qatada, in one of two reports at-Tabari carries from him on this word, says the 'izin are the rings, the sittings. Ad-Dahhak says rings and companions. Mujahid says majalis mujannabin, sittings kept off to the side. Ibn Zayd is the most exact: it is the sitting that has three or four people in it, and such sittings of three and four are the 'izun. His picture is not one crowd facing a speaker. It is a number of small circles, each with a centre of its own.",
+            "bn": "প্রথম যুগের কয়েকজনের ব্যাখ্যায় মানুষগুলো বসে আছে। এ শব্দ নিয়ে তাবারী কাতাদা থেকে দুটি বর্ণনা আনেন। তার একটিতে কাতাদা বলেন, ইযীন মানে বৃত্ত, বসার আসর। দাহহাক বলেন, বৃত্ত আর সঙ্গীদল। মুজাহিদ বলেন মাজালিস মুজান্নাবীন, একপাশে সরে থাকা আসর। সবচেয়ে নির্দিষ্ট করে বলেন ইবন যায়দ: যে আসরে তিনজন বা চারজন থাকে, তিন-চারজনের এমন আসরগুলোই ইযূন। বক্তার দিকে মুখ করা এক ভিড়ের ছবি এটা নয়। এখানে ছোট ছোট অনেক বৃত্ত, প্রতিটির কেন্দ্র আলাদা।"
+          },
+          {
+            "en": "At-Tabari gathers this into his own wording before he lists the reports: on your right and on your left, scattered in rings and sittings, group by group, turning away from you and from the Book of Allah. The last part matters as much as the first. The rings tell us how they sat; the turning away tells us what was wrong. On this reading a person could be within reach of the Prophet ﷺ, settled in company, and still have his face towards something else.",
+            "bn": "বর্ণনাগুলো আনার আগেই তাবারী নিজের ভাষায় সব এক জায়গায় করেন: তোমার ডানে ও তোমার বাঁয়ে তারা ছড়িয়ে আছে বৃত্তে আর আসরে, দলে দলে, তোমার দিক থেকে আর আল্লাহর কিতাব থেকে মুখ ফিরিয়ে। শেষ অংশটুকুর গুরুত্ব প্রথম অংশের চেয়ে কম নয়। বৃত্ত জানায় তারা কীভাবে বসেছিল। মুখ ফেরানো জানায় গোলমালটা কোথায়। এ পাঠে একজন মানুষ নবী ﷺ-এর নাগালের মধ্যে থেকে, সঙ্গীদের মাঝে জমিয়ে বসেও মুখ রাখতে পারে অন্য কিছুর দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Company Without Unity",
+          "bn": "দল আছে, ঐক্য নেই"
+        },
+        "p": [
+          {
+            "en": "Others hear the separation first. Abu 'Ubayda, whom al-Qurtubi quotes, defines 'izin as jama'at fi tafriqa, groups in a state of separation, and al-Baghawi gives the same definition in his own comment. The phrase holds two things that usually pull apart. There are groups, so people have come together; there is separation, so they have not. As-Sa'di keeps both halves as well: pieces set apart, and groups spread about. One word was enough to say that these people had company and no unity.",
+            "bn": "অন্যরা শব্দটিতে আগে শোনেন বিচ্ছেদ। কুরতুবী আবু উবায়দার সংজ্ঞা আনেন: জামাআত ফী তাফরিকা, বিচ্ছিন্ন অবস্থায় থাকা দল। বাগাভীও নিজের ব্যাখ্যায় একই সংজ্ঞা দেন। কথাটার ভেতরে এমন দুটি জিনিস আছে, যা সাধারণত একসঙ্গে থাকে না। দল আছে, মানে মানুষ জড়ো হয়েছে। বিচ্ছেদ আছে, মানে তারা এক হয়নি। সা'দীও দুটো দিকই রাখেন: আলাদা আলাদা টুকরো, আর ছড়িয়ে থাকা দল। তাদের সঙ্গী ছিল, ঐক্য ছিল না। এটুকু বলতে একটি শব্দই যথেষ্ট হলো।"
+          },
+          {
+            "en": "Ibn 'Abbas (RA), in a report at-Tabari carries and Ibn Kathir gives through al-'Awfi, speaks of bands of people to the right and the left, turning away from him and mocking him. Al-Hasan has them on the move: scattered, going off right and left, saying, what did this man say? The question is about what the Prophet ﷺ had said, yet it is not addressed to him, though he was near enough to be asked. To them he is only this man.",
+            "bn": "ইবন আব্বাস (রাঃ) থেকে একটি বর্ণনা আনেন তাবারী, ইবন কাসীর সেটি দেন আওফীর সূত্রে। তাতে আছে ডানে-বাঁয়ে মানুষের নানা দল, তাঁর দিক থেকে মুখ ফেরানো, তাঁকে নিয়ে ঠাট্টায় ব্যস্ত। হাসানের ব্যাখ্যায় তারা চলমান: বিচ্ছিন্ন হয়ে ডানে-বাঁয়ে সরে যাচ্ছে আর বলছে, এ লোকটা কী বলল? প্রশ্নটা নবী ﷺ-এর বলা কথা নিয়ে, অথচ তাঁকে উদ্দেশ করে নয়। তিনি কিন্তু এত কাছে যে তাঁকেই জিজ্ঞেস করা যেত। তাদের কাছে তিনি শুধু এ লোকটা।"
+          },
+          {
+            "en": "The Qur'an records a question much like it in 47:16. There some people listen to the Prophet ﷺ, and when they have left him they ask those who were given knowledge, what did he say just now? Setting it beside al-Hasan's words is this article's own step. The commentaries read here do not join the two verses, and 47:16 speaks of its own people in its own setting. The likeness is only in the wording: in both, people who had been near the Prophet ﷺ go off asking what he said.",
+            "bn": "৪৭:১৬-এ কুরআন প্রায় এমনই একটি প্রশ্ন তুলে এনেছে। সেখানে কিছু লোক নবী ﷺ-এর কথা শোনে। তারপর তাঁর কাছ থেকে বেরিয়ে, যাদের জ্ঞান দেওয়া হয়েছে তাদের জিজ্ঞেস করে, এইমাত্র তিনি কী বললেন? হাসানের কথার পাশে আয়াতটি রাখা এই লেখার নিজের কাজ। এখানে পড়া তাফসীরগুলো দুই আয়াতকে মেলায়নি, আর ৪৭:১৬ তার নিজের প্রসঙ্গে নিজের লোকদের কথা বলে। মিলটা কেবল কথার ধরনে: দুই জায়গাতেই নবী ﷺ-এর কাছে থাকা মানুষ সরে যেতে যেতে জিজ্ঞেস করে, তিনি কী বললেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word Missing One Letter",
+          "bn": "যে শব্দের একটি অক্ষর হারানো"
+        },
+        "p": [
+          {
+            "en": "The singular is 'izah, and at-Tabari sets it beside two words built the same way: thubah, plural thubin, and kurah, plural kurin. Al-Qurtubi explains the ending. The plural was made with waw and nun to compensate for a letter the word had lost. Which letter is a matter of more than one view. He first gives a ha', from an older form 'izhah; then, introduced by it is said, a waw, from 'izwah. From the dictionary as-Sihah he adds that the final ha' stands in place of a ya'.",
+            "bn": "একবচনে শব্দটি ইযাহ। তাবারী এর পাশে রাখেন একই ছাঁচের দুটি শব্দ: সুবাহ, বহুবচনে সুবীন, আর কুরাহ, বহুবচনে কুরীন। শেষের অংশটা কুরতুবী বুঝিয়ে দেন। শব্দটি একটি অক্ষর হারিয়েছে, আর তার ক্ষতিপূরণ হিসেবে বহুবচন হয়েছে ওয়াও ও নূন দিয়ে। কোন অক্ষর, তা নিয়ে একাধিক মত। প্রথমে তিনি বলেন হা, পুরোনো রূপ ইযহাহ। তারপর 'বলা হয়েছে' কথাটি দিয়ে আনেন ওয়াও, রূপটি ইযওয়াহ। অভিধান আস-সিহাহ থেকে তিনি আরও জানান, শেষের হা এসেছে ইয়া-র জায়গায়।"
+          },
+          {
+            "en": "The second view brings a meaning with it. 'Izwah comes from 'azahu, he traced or attached him to another, so that each of the groups, in al-Qurtubi's explanation, is attached to the other. He passes on al-Asma'i's note on usage: people say there are 'izun in the house, meaning different kinds of people. He also quotes poetry, including a line whose speakers are at someone's doors on a dark night, in rings, 'izin, and there he explains the word as scattered. Ring and scattering meet in one line.",
+            "bn": "দ্বিতীয় মতটির সঙ্গে একটা অর্থও আসে। ইযওয়াহ এসেছে আযাহু থেকে, মানে একজনকে আরেকজনের সঙ্গে সম্পর্কিত করা। কুরতুবীর ব্যাখ্যায় দলগুলোর প্রতিটি তাই অন্যটির সঙ্গে যুক্ত। শব্দটির ব্যবহার নিয়ে তিনি আসমাঈর কথা আনেন: লোকে বলে ঘরে ইযূন আছে, অর্থাৎ নানা ধরনের মানুষ। কবিতাও আনেন। একটি চরণে বক্তারা অন্ধকার রাতে কারও দরজায় আছে, বৃত্তে বৃত্তে, ইযীন হয়ে। সেখানে কুরতুবী শব্দটির অর্থ করেন বিচ্ছিন্ন। বৃত্ত আর বিচ্ছেদ মিলেছে একই চরণে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Word Said to Companions",
+          "bn": "একই শব্দ, সাহাবিদের বেলায়"
+        },
+        "p": [
+          {
+            "en": "The same word was once said to people of a very different kind. At-Tabari, al-Qurtubi and Ibn Kathir all bring here a report that Muslim records (430) from Jabir ibn Samura (RA). The Prophet ﷺ came out, saw his Companions sitting in rings, and asked why he saw them 'izin. The report shows the word in living use. It was said to believers, and it is not about the people of this verse. Its full wording is given in the reflection on 37:1.",
+            "bn": "এই শব্দটিই একবার বলা হয়েছিল একেবারে অন্য রকম মানুষদের। তাবারী, কুরতুবী ও ইবন কাসীর তিনজনই এখানে একটি বর্ণনা আনেন, যা মুসলিম (৪৩০) বর্ণনা করেছেন জাবির ইবন সামুরা (রাঃ) থেকে। নবী ﷺ বেরিয়ে এসে দেখলেন সাহাবিরা বৃত্তে বৃত্তে বসে আছেন। তিনি জানতে চাইলেন, কেন তাঁদের ইযীন দেখছেন। মুখের কথায় শব্দটির ব্যবহার এখানে ধরা পড়ে। কথাটা বলা হয়েছিল মুমিনদের, এ আয়াতের লোকদের নিয়ে নয়। পুরো বর্ণনা আছে ৩৭:১-এর আলোচনায়।"
+          },
+          {
+            "en": "What comes next in Muslim's report is worth noticing. The Prophet ﷺ came out to them again and urged them to stand in rows as the angels do before their Lord. They asked him how the angels stand in rows, and he told them. The people in al-Hasan's explanation had a question too, what did this man say, and they went off to the right and the left with it. Rings appear in both scenes, and so does a question. The Companions brought theirs to him.",
+            "bn": "মুসলিমের বর্ণনায় এরপর যা ঘটে, তা খেয়াল করার মতো। নবী ﷺ আবার তাঁদের কাছে বেরিয়ে এলেন, আর ফেরেশতারা রবের সামনে যেভাবে কাতার বাঁধেন সেভাবে কাতার বাঁধতে উৎসাহ দিলেন। তাঁরা তাঁকেই জিজ্ঞেস করলেন, ফেরেশতারা কীভাবে কাতার বাঁধেন। তিনি বলে দিলেন। হাসানের ব্যাখ্যায় যে মানুষগুলো, প্রশ্ন তাদেরও ছিল: এ লোকটা কী বলল? সে প্রশ্ন নিয়ে তারা সরে গেল ডানে আর বাঁয়ে। দুই দৃশ্যেই বৃত্ত আছে, জিজ্ঞাসাও আছে। সাহাবিরা তাঁদেরটা নিয়ে গেছেন তাঁর কাছেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Content in Their Own Corner",
+          "bn": "নিজের কোণে তৃপ্ত"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di ends his short comment with a clause the others do not have: each of them pleased with what he has. The wording recalls 23:53 and 30:32, where every party rejoices in what it has, and those verses have their own reflections. Here the clause suggests why a small circle stays small. Someone satisfied with what is already in his own ring sees no reason to get up and go to the one who brings the Book, even when he is only a few steps away.",
+            "bn": "সা'দীর ছোট মন্তব্যের শেষে এমন একটি কথা আছে, যা অন্যদের মধ্যে নেই: তাদের প্রত্যেকে নিজের কাছে যা আছে তা নিয়ে খুশি। কথাটা ২৩:৫৩ আর ৩০:৩২ মনে করিয়ে দেয়, যেখানে প্রত্যেক দল নিজেদের যা আছে তা নিয়ে উল্লসিত। ওই দুই আয়াতের আলোচনা আলাদা পাতায় আছে। এখানে কথাটা থেকে আঁচ করা যায়, ছোট বৃত্ত কেন ছোটই থেকে যায়। নিজের বৃত্তে যা আছে তাতেই যে তৃপ্ত, সে উঠে কিতাব নিয়ে আসা মানুষটির কাছে যাওয়ার কারণ দেখে না, তিনি কয়েক পা দূরে থাকলেও।"
+          },
+          {
+            "en": "Qatada's other report says it from the opposite side. They were parties around the Prophet of Allah ﷺ who had no desire for the Book of Allah and none for His Prophet. Pleased with one thing, wanting nothing of another: the two descriptions fit one heart. Neither as-Sa'di nor Qatada says that these people were far away or could not hear. What was missing was the wanting. The next verse, 70:38, asks about something they did hope for, and the reflection there takes it up.",
+            "bn": "কাতাদার অন্য বর্ণনাটি কথাটা বলে উল্টো দিক থেকে। তারা ছিল আল্লাহর নবী ﷺ-এর চারপাশে নানা দলে ভাগ হয়ে, না আল্লাহর কিতাবের প্রতি আগ্রহ ছিল, না তাঁর নবীর প্রতি। একটা জিনিস নিয়ে তৃপ্ত, আরেকটা চায়ই না: দুটি বর্ণনা একই অন্তরে মানায়। সা'দী বা কাতাদা কেউ বলেননি যে তারা দূরে ছিল বা শুনতে পেত না। অভাব ছিল চাওয়ার। তারা যা আশা করত, পরের আয়াত ৭০:৩৮ প্রশ্ন তোলে তা নিয়ে, আর সে আলোচনা সেখানেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Looking at My Own Circle",
+          "bn": "নিজের বৃত্তের দিকে তাকানো"
+        },
+        "p": [
+          {
+            "en": "The verse speaks of people who disbelieved and were around the Prophet ﷺ in his own lifetime, and it leaves them unnamed. It licenses nothing against any living person or community. No group, class, study circle or gathering of today may be labelled with this verse or seated among those people, and disagreeing with someone does not put him there. What was in their hearts Allah knew. A reader has no such knowledge of anyone else, only the chance to look at his own circle.",
+            "bn": "নবী ﷺ-এর জীবদ্দশায় যারা কুফরি করেছিল আর তাঁর আশপাশে ছিল, আয়াতটি তাদের কথা বলে, নাম না জানিয়েই। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। আজকের কোনো দল, ক্লাস, পাঠচক্র বা মজলিসের গায়ে এই আয়াতের তকমা লাগানো চলে না, ওই লোকদের পাশে বসানোও চলে না। কারও সঙ্গে মতের অমিল হলেই সে সেখানে পৌঁছে যায় না। তাদের অন্তরে কী ছিল, আল্লাহ জানতেন। অন্য কারও অন্তরের খবর পাঠকের কাছে নেই। তিনি কেবল নিজের বৃত্তের দিকে তাকাতে পারেন।"
+          },
+          {
+            "en": "That look can be simple. Most of us listen in small sets: family, friends, colleagues, the few whose opinions we already share. There is nothing wrong in that. But when a recitation or a reminder ends, it is easy to turn to each other at once and talk about the speaker, the voice, the length, and never return to what was said. The word 'izin leaves me with one honest check: did my circle bring me nearer to the Book, or only give me a comfortable place beside it?",
+            "bn": "সে তাকানোটা সহজ। আমরা বেশির ভাগ সময় শুনি ছোট ছোট দলে: পরিবার, বন্ধু, সহকর্মী, আগে থেকেই মতে মেলে এমন কয়েকজন। এতে দোষের কিছু নেই। তবে তিলাওয়াত বা নসিহত শেষ হতেই নিজেদের মধ্যে কথা শুরু হয়ে যায়: বক্তা কেমন, গলা কেমন, কতক্ষণ লাগল। যা বলা হলো, তাতে আর ফেরা হয় না। ইযীন শব্দটি আমার জন্য একটি সৎ প্রশ্ন রেখে যায়: আমার বৃত্ত কি আমাকে কিতাবের কাছে এনেছে, নাকি শুধু তার পাশে বসার একটা আরামের জায়গা দিয়েছে?"
+          }
+        ]
+      }
+    ]
+  },
   "70:38": {
     "sections": [
       {
