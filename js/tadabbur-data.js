@@ -66227,6 +66227,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Come to every reminder wanting to act on it, and carry at least one thing out of the door; good words that only pass the ear have not yet been received.",
     "lessonBn": "আমল করার নিয়তে প্রতিটি নসিহত শুনুন, আর দরজা পেরোনোর আগে অন্তত একটা কথা সঙ্গে নিন। ভালো কথা শুধু কান ছুঁয়ে গেলে তা এখনো পাওয়া হয়নি।"
+  },
+  "44:16": {
+    "reflectionEn": "The torment is lifted for a little while, and then comes this: the Day We strike with the greatest strike; We take retribution. Some of the earliest believers heard in it the day of Badr, others the Day of Resurrection. Either way, the relief before it was real, and it was not the end of the matter. I know that space. Something frightens me, I promise Allah a different life, the fear passes, and the promise slowly thins. This verse stands at the far end of such relief. It hands me no one to strike and no enemy to name; retribution is His. It asks what I am doing with the ease I begged for, while that ease is still in my hands.",
+    "reflectionBn": "অল্প সময়ের জন্য আযাব সরে যায়, তারপর আসে এ কথা: যেদিন আমি সবচেয়ে বড় পাকড়াও করব, সেদিন আমি প্রতিশোধ নেব। প্রথম যুগের কেউ কেউ এতে শুনেছেন বদরের দিনের কথা, কেউ কিয়ামতের দিনের। যেটাই হোক, আগের স্বস্তিটা সত্যি ছিল, কিন্তু ব্যাপারটা সেখানে চুকে যায়নি। এই মাঝের জায়গাটা আমার চেনা। কোনো কিছুতে ভয় পাই, আল্লাহকে কথা দিই জীবনটা বদলে ফেলব। ভয় কেটে যায়, আর কথাটাও আস্তে আস্তে ফিকে হয়ে আসে। এমন স্বস্তির শেষ মাথায় দাঁড়িয়ে আছে এ আয়াত। এটি আমার হাতে আঘাত করার মতো কাউকে তুলে দেয় না, কোনো শত্রুর নামও বলে না। প্রতিশোধ তাঁরই। এটি জানতে চায়, যে স্বস্তির জন্য মিনতি করেছিলাম, তা হাতে থাকতে আমি তা দিয়ে কী করছি।",
+    "pointsEn": [
+      "What did I promise Allah the last time I was afraid, and which part of it am I still keeping?",
+      "When a hardship lifts, what is the first old habit that comes back to me?",
+      "Do I treat a time of ease as the end of the matter, or as time given to put something right?",
+      "Have I ever been quick to call someone else's suffering Allah's punishment? What would it be to leave that judgement with Him?",
+      "When people of knowledge differ over a verse, can I live by what they share without needing to win the argument?"
+    ],
+    "pointsBn": [
+      "শেষবার ভয় পেয়ে আল্লাহকে কী কথা দিয়েছিলাম? তার কোন অংশটা এখনো রাখছি?",
+      "কষ্ট কেটে গেলে আমার কোন পুরোনো অভ্যাসটা সবার আগে ফিরে আসে?",
+      "সুখের সময়কে কি আমি ব্যাপার চুকে যাওয়া ভাবি, নাকি কিছু একটা শুধরে নেওয়ার জন্য পাওয়া সময়?",
+      "অন্যের কষ্ট দেখে কি কখনো চট করে বলে ফেলেছি, এটা আল্লাহর শাস্তি? সে বিচার তাঁর হাতে ছেড়ে দিলে কেমন হতো?",
+      "কোনো আয়াত নিয়ে আলেমদের মতভেদ থাকলে, তর্কে জেতার চেষ্টা না করে তাঁদের মিলের জায়গাটুকু নিয়ে কি আমি চলতে পারি?"
+    ],
+    "lessonEn": "Relief is time given, not a matter closed: keep in ease the promises you made in hardship, and leave retribution to Allah, to whom alone it belongs.",
+    "lessonBn": "স্বস্তি মানে ব্যাপার চুকে যাওয়া নয়, হাতে পাওয়া সময়। বিপদে দেওয়া কথা সুখের দিনেও রাখুন, আর প্রতিশোধ ছেড়ে দিন আল্লাহর হাতে, তা কেবল তাঁরই।"
   }
 };
 

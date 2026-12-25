@@ -1051,6 +1051,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "44:16": {
+    "sections": [
+      {
+        "h": {
+          "en": "Relief First, Then a Day",
+          "bn": "আগে স্বস্তি, তারপর সেই দিন"
+        },
+        "p": [
+          {
+            "en": "Yawma nabtishu al-batshata al-kubra, inna muntaqimun: the Day We strike with the greatest strike; indeed, We take retribution. The verse is six Arabic words, and it comes straight after a mercy. In 44:15 Allah says that He will remove the torment for a little while, and that those who had begged for this will go back. The passage opened with a Day to watch for, the Day of the smoke in 44:10. Now it closes with another.",
+            "bn": "ইয়াওমা নাবতিশুল বাতশাতাল কুবরা, ইন্না মুনতাকিমূন: যেদিন আমি সবচেয়ে বড় পাকড়াওয়ে পাকড়াও করব, সেদিন আমি অবশ্যই প্রতিশোধ নেব। আরবিতে মাত্র ছয়টি শব্দ, আর তা এসেছে একটি দয়ার কথার ঠিক পরে। ৪৪:১৫ আয়াতে আল্লাহ বলছেন, তিনি অল্প সময়ের জন্য আযাব সরিয়ে নেবেন, আর যারা এ জন্য মিনতি করেছিল, তারা আবার ফিরে যাবে। অংশটি শুরু হয়েছিল এক দিনের অপেক্ষা দিয়ে, ৪৪:১০ আয়াতের ধোঁয়ার দিন। শেষ হচ্ছে আরেক দিনের কথায়।"
+          },
+          {
+            "en": "The strike is named twice, in the verb nabtishu and again in the noun al-batsha, and then it is called the greatest. What kind of seizing the word carries is set out in the reflection on 26:130, where it is charged against the people of 'Ad. Here the strike is Allah's, whose seizing 85:12 calls severe. The closing word, muntaqimun, is met again at 32:22 and 43:41. Al-Qurtubi explains the expression simply: when it is said that Allah took retribution on someone, it means that He punished him.",
+            "bn": "পাকড়াওয়ের কথা এখানে দুবার আসে, একবার নাবতিশু ক্রিয়ায়, আবার আল-বাতশা শব্দে। তারপর তাকে বলা হয় সবচেয়ে বড়। শব্দটির ভেতরে কেমন ধরার কথা আছে, তা ২৬:১৩০ আয়াতের আলোচনায় বলা হয়েছে। সেখানে এটি ছিল ‘আদ জাতির বিরুদ্ধে অভিযোগ। এখানে পাকড়াও করছেন আল্লাহ, যাঁর পাকড়াওকে ৮৫:১২ আয়াত কঠিন বলেছে। শেষের শব্দ মুনতাকিমূন আবার পাওয়া যায় ৩২:২২ ও ৪৩:৪১ আয়াতে। কুরতুবী কথাটার সোজা অর্থ দেন: আল্লাহ কারও থেকে প্রতিশোধ নিলেন মানে তিনি তাকে শাস্তি দিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Word Day Belongs",
+          "bn": "‘দিন’ কথাটি কোথায় জুড়বে"
+        },
+        "p": [
+          {
+            "en": "The verse opens with the words 'the Day', and a reader may ask what that Day is attached to. Al-Qurtubi goes through the answers. The first is that the end of the verse supplies the sense: We take retribution on them on the Day We strike. Some grammarians, he notes, found this far-fetched. He also sets aside tying the Day to the return or to the lifting of the torment in 44:15, since the meaning does not run that way.",
+            "bn": "আয়াত শুরু হয় ‘যেদিন’ দিয়ে। পাঠক জানতে চাইতে পারেন, এই দিনটি কোন কথার সঙ্গে জুড়ে আছে। কুরতুবী সম্ভাবনাগুলো একে একে দেখান। প্রথমত, অর্থটা আসে আয়াতের শেষ থেকে: যেদিন পাকড়াও করব, সেদিন তাদের থেকে প্রতিশোধ নেব। তিনি জানান, কিছু ব্যাকরণবিদের কাছে এটা দূরের ব্যাখ্যা। ৪৪:১৫ আয়াতের ফিরে যাওয়া বা আযাব সরানোর সঙ্গে দিনটিকে জোড়াও তিনি ঠিক মনে করেন না, কারণ অর্থ সেদিকে যায় না।"
+          },
+          {
+            "en": "Then he gives what he does allow. An unspoken verb may stand behind the word: remind them of the Day, or remember it. Or the thought may run on from 44:15: they will return, and when you do return, I take retribution on you on the Day of the greatest strike. Others, he reports, heard 44:15 as complete in itself and this verse as a fresh start, with retribution on all the disbelievers. And others carried the command of 44:10 over to it: watch for the smoke, and watch for the Day We strike.",
+            "bn": "এরপর তিনি বলেন কোনগুলো চলে। শব্দটির পেছনে একটি না-বলা ক্রিয়া থাকতে পারে: তাদের সেই দিনের কথা মনে করিয়ে দিন, কিংবা সেই দিনকে স্মরণ করুন। আবার কথাটা ৪৪:১৫ থেকেই গড়িয়ে আসতে পারে: তারা ফিরে যাবে, আর তোমরা যখন ফিরে যাবে, সবচেয়ে বড় পাকড়াওয়ের দিন আমি তোমাদের থেকে প্রতিশোধ নেব। তিনি জানান, কারও কারও মতে ৪৪:১৫ নিজেই পূর্ণ কথা, আর এ আয়াত নতুন করে শুরু, যেখানে প্রতিশোধ সব কাফিরের থেকে। আবার কেউ ৪৪:১০ আয়াতের আদেশটাই এখানে টেনে আনেন: ধোঁয়ার অপেক্ষা করুন, আর অপেক্ষা করুন পাকড়াওয়ের দিনের।"
+          },
+          {
+            "en": "If the Day continues the sentence about returning, the verse speaks first to the people who went back, the idolaters of Quraysh. If it starts afresh, it can reach everyone who disbelieves. Two of the commentaries show the difference, though neither puts it in these terms. At-Tabari addresses the verse to those idolaters and thinks of this world. The Muyassar speaks of all the disbelievers and thinks of the Day of Resurrection.",
+            "bn": "দিনটি যদি ফিরে যাওয়ার কথারই বাকি অংশ হয়, তবে আয়াত আগে বলছে তাদের কথা যারা ফিরে গিয়েছিল, কুরাইশের মুশরিকদের কথা। আর যদি নতুন করে শুরু হয়, তবে তা প্রত্যেক কাফির পর্যন্ত পৌঁছাতে পারে। দুটি তাফসীরে পার্থক্যটা চোখে পড়ে, যদিও কেউই এভাবে বলেননি। তাবারী আয়াতটি ধরেন সেই মুশরিকদের উদ্দেশে, আর ভাবেন এই দুনিয়ার কথা। মুয়াসসার বলে সব কাফিরের কথা, আর তার চোখ কিয়ামতের দিনে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word Given Under Pressure",
+          "bn": "চাপে পড়ে দেওয়া কথা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari lets the two verses speak as one address. You idolaters, if I lift from you the torment that has come down on you and the harm that has settled on you, and you then go back to your disbelief and break the covenant you made with your Lord, I will take retribution on you on the Day I strike you with My greatest strike. Then he turns from the warning to what happened. Allah lifted it from them, he says, and they went back.",
+            "bn": "তাবারী দুই আয়াতকে একটাই সম্বোধন হিসেবে শোনান। হে মুশরিকরা, তোমাদের উপর যে আযাব নেমেছে আর যে কষ্ট চেপে বসেছে, আমি যদি তা সরিয়ে নিই, আর তারপর তোমরা কুফরিতে ফিরে যাও, রবের সঙ্গে করা অঙ্গীকার ভেঙে ফেলো, তবে যেদিন আমি তোমাদের সবচেয়ে বড় পাকড়াও করব, সেদিন তোমাদের থেকে প্রতিশোধ নেব। এরপর তিনি সতর্কবাণী থেকে আসেন ঘটনায়। তিনি বলেন, আল্লাহ তাদের থেকে তা সরিয়ে নিয়েছিলেন, আর তারা ফিরে গিয়েছিল।"
+          },
+          {
+            "en": "How long was 'a little'? Al-Baghawi takes the torment of 44:15 as hunger and quotes Muqatil: until the day of Badr. That makes the relief a stretch of time with this verse at its far end. Qatada, in at-Tabari, heard the return differently, as a return to Allah's punishment. Al-Qurtubi also keeps, for those who place the scene at the Resurrection, a conditional sense: were We to lift the torment from you, you would go back to disbelief.",
+            "bn": "‘অল্প সময়’ কতটুকু? বাগাভী ৪৪:১৫ আয়াতের আযাবকে ধরেন ক্ষুধা, আর মুকাতিলের কথা আনেন: বদরের দিন পর্যন্ত। তাতে স্বস্তিটা হয়ে যায় কিছু দিনের অবকাশ, যার শেষ মাথায় এ আয়াত। তাবারীর বর্ণনায় কাতাদা ফিরে যাওয়াকে বোঝেন অন্যভাবে, আল্লাহর শাস্তিতে ফিরে যাওয়া। যাঁরা পুরো দৃশ্যটাকে কিয়ামতের বলেন, তাঁদের জন্য কুরতুবী আরেকটি অর্থ রাখেন: আমি যদি তোমাদের থেকে আযাব সরিয়েও নিতাম, তোমরা কুফরিতেই ফিরে যেতে।"
+          },
+          {
+            "en": "Al-Qurtubi finds here the reason the surah turns next to Pharaoh. Pharaoh's people, he says, promised Musa (AS) that they would believe if the torment was lifted from them, and then did not believe until they drowned. Their story opens in the very next verse, 44:17. What matters here is the likeness he points to: a plea made under pressure, relief granted, and a word not kept.",
+            "bn": "সূরা এর পরেই ফেরাউনের কাহিনিতে যায় কেন, কুরতুবী তার কারণ খুঁজে পান এখানেই। তিনি বলেন, ফেরাউনের লোকেরা মূসা (আঃ)-কে কথা দিয়েছিল, আযাব সরে গেলে তারা ঈমান আনবে। তারপর ডুবে যাওয়ার আগ পর্যন্ত তারা ঈমান আনেনি। তাদের কাহিনি শুরু হয় ঠিক পরের আয়াতেই, ৪৪:১৭। এখানে দেখার বিষয় তিনি যে মিলটা ধরিয়ে দেন: চাপে পড়ে মিনতি, তারপর স্বস্তি, তারপর কথা না রাখা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Answer That Names Badr",
+          "bn": "যে উত্তরে আছে বদরের নাম"
+        },
+        "p": [
+          {
+            "en": "Which Day, then, is the greatest strike? The first answer is the day of Badr, and the voice most of these commentaries name first is Ibn Mas'ud (RA). The famine he saw behind the smoke, the Prophet's ﷺ prayer for rain and the return to old ways are told at 44:13, in al-Bukhari's long report (4821), which ends on this very verse with the comment that it means the day of Badr. His shorter sayings, which count the strike among things already past, are at 44:10 and 54:1.",
+            "bn": "তাহলে সবচেয়ে বড় পাকড়াওয়ের দিন কোনটি? প্রথম উত্তর বদরের দিন, আর এ তাফসীরগুলোর বেশির ভাগ সবার আগে যাঁর নাম নেয়, তিনি ইবন মাসউদ (রাঃ)। ধোঁয়ার পেছনে তিনি যে দুর্ভিক্ষ দেখেছিলেন, নবী ﷺ-এর বৃষ্টির দুআ, আর লোকদের আগের অবস্থায় ফিরে যাওয়া, সবই আছে ৪৪:১৩ আয়াতের আলোচনায়, বুখারীর দীর্ঘ বর্ণনায় (৪৮২১)। বর্ণনাটি শেষ হয় ঠিক এ আয়াত দিয়ে, সঙ্গে এই কথা যে এর মানে বদরের দিন। তাঁর ছোট উক্তিগুলো, যেখানে এ পাকড়াওকে ঘটে যাওয়া বিষয়ের মধ্যে গোনা হয়েছে, আছে ৪৪:১০ ও ৫৪:১ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "At-Tabari sets many names beside his. He carries the same answer from Ubayy ibn Ka'b (RA), from Masruq, Mujahid, Abu al-'Aliya, ad-Dahhak and Ibn Zayd, and through one chain from Ibn 'Abbas (RA). Al-Baghawi gives it as his own gloss and calls it the view of Ibn Mas'ud and of most scholars. Ibn Kathir describes it as the view of a group who agreed with Ibn Mas'ud about the smoke as well.",
+            "bn": "তাবারী তাঁর পাশে আরও অনেক নাম রাখেন। একই উত্তর তিনি আনেন উবাই ইবন কা'ব (রাঃ), মাসরূক, মুজাহিদ, আবুল আলিয়া, দাহহাক ও ইবন যায়দ থেকে, আর একটি সনদে ইবন আব্বাস (রাঃ) থেকেও। বাগাভী নিজের ব্যাখ্যা হিসেবেই এটি দেন, আর বলেন এটি ইবন মাসউদ ও অধিকাংশ আলেমের মত। ইবন কাসীরের ভাষায় এটি এমন একদলের মত, যাঁরা ধোঁয়ার ব্যাপারেও ইবন মাসউদের সঙ্গে একমত।"
+          },
+          {
+            "en": "At-Tabari's own paraphrase takes this side. The greatest strike, he writes, came in this nearer world, and those it came upon were killed by the sword. After the reports for both answers he says only that he has already explained his choice. That points back to his discussion of the smoke at 44:10, where he prefers Ibn Mas'ud's explanation: the threat is addressed to the idolaters of Quraysh, so it is likelier to have come upon them than to have been put off for others.",
+            "bn": "তাবারীর নিজের ব্যাখ্যাও এ পক্ষে। তিনি লেখেন, সবচেয়ে বড় পাকড়াও এসেছিল এই দুনিয়াতেই, আর যাদের উপর এসেছিল তারা তলোয়ারে নিহত হয়েছিল। দুই উত্তরের বর্ণনা সাজানোর পর তিনি শুধু বলেন, কোন মত তিনি বেছে নিয়েছেন আর কেন, তা আগেই বলা হয়েছে। কথাটা ইশারা করে ৪৪:১০ আয়াতে ধোঁয়া নিয়ে তাঁর আলোচনার দিকে। সেখানে তিনি ইবন মাসউদের ব্যাখ্যাকে প্রাধান্য দেন। তাঁর যুক্তি, হুমকিটা কুরাইশের মুশরিকদের উদ্দেশে, তাই অন্যদের জন্য তুলে রাখার চেয়ে তাদের উপরই তা এসে পড়ার সম্ভাবনা বেশি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Answer That Looks Further",
+          "bn": "যে উত্তর তাকায় আরও দূরে"
+        },
+        "p": [
+          {
+            "en": "The second answer also goes back to a Companion. Through 'Ikrima, at-Tabari carries these words of Ibn 'Abbas (RA): 'Ibn Mas'ud said: the greatest strike is the day of Badr, and I say: it is the Day of Resurrection' (our translation). One Companion knows what another has said, repeats it under his name, and sets his own view beside it. He neither hides the difference nor makes a quarrel of it.",
+            "bn": "দ্বিতীয় উত্তরটিও পৌঁছায় একজন সাহাবি পর্যন্ত। ইকরিমার সূত্রে তাবারী ইবন আব্বাস (রাঃ)-এর এই কথা আনেন: 'ইবন মাসউদ বলেছেন: সবচেয়ে বড় পাকড়াও হলো বদরের দিন। আর আমি বলি: তা কিয়ামতের দিন' (আমাদের অনুবাদ)। একজন সাহাবি জানেন আরেকজন কী বলেছেন, তাঁর নাম নিয়েই কথাটা শোনান, তারপর পাশে রাখেন নিজের মত। পার্থক্যটা তিনি লুকান না, তা নিয়ে ঝগড়াও বাধান না।"
+          },
+          {
+            "en": "Others stand with him. At-Tabari gives the same answer from al-Hasan, through Qatada, and from 'Ikrima. Al-Qurtubi words it as the punishment of Hell on the Day of Resurrection, names al-Hasan, 'Ikrima and Ibn 'Abbas for it, and adds that az-Zajjaj chose it. The Muyassar gives this reading alone: the Day when We punish all the disbelievers with the greatest punishment, the Day of Resurrection, which is the Day of Our retribution on them.",
+            "bn": "তাঁর সঙ্গে আছেন আরও কয়েকজন। তাবারী একই উত্তর আনেন কাতাদার সূত্রে হাসান থেকে, আর ইকরিমা থেকে। কুরতুবীর ভাষায় এটি কিয়ামতের দিন জাহান্নামের আযাব। এ মতের পক্ষে তিনি নাম নেন হাসান, ইকরিমা ও ইবন আব্বাসের, আর জানান যাজ্জাজ এটিই বেছে নিয়েছেন। মুয়াসসার শুধু এ ব্যাখ্যাটিই দেয়: যেদিন আমি সব কাফিরকে সবচেয়ে বড় শাস্তি দেব, সেটি কিয়ামতের দিন, আর সেটিই তাদের থেকে আমার প্রতিশোধের দিন।"
+          },
+          {
+            "en": "Look closely and some names stand on both sides. Ibn 'Abbas (RA) is reported for Badr and also, through 'Ikrima, for the Resurrection. At-Tabari records both, and so does Ibn Kathir. Al-Qurtubi lists him under each view and marks the second with the word 'also'. None of them explains how the two reports fit together, and this article will not guess. Ibn Kathir knows of two reports from 'Ikrima as well, and counts him with the Resurrection.",
+            "bn": "একটু খেয়াল করলে দেখা যায়, কিছু নাম দুই পক্ষেই আছে। ইবন আব্বাস (রাঃ) থেকে এক বর্ণনায় আসে বদর, আর ইকরিমার সূত্রে আরেক বর্ণনায় কিয়ামত। তাবারী দুটোই লিখে রাখেন, ইবন কাসীরও। কুরতুবী দুই মতের পাশেই তাঁর নাম দেন, আর দ্বিতীয়বার বলেন 'ইবন আব্বাসও'। বর্ণনা দুটি কীভাবে মেলে, তাঁরা কেউ তা বলেন না, এ লেখাও আন্দাজ করবে না। ইকরিমা থেকেও দুটি বর্ণনার কথা ইবন কাসীর জানেন, আর তাঁকে গোনেন কিয়ামতের পক্ষে।"
+          },
+          {
+            "en": "Ibn Kathir weighs the two and leans without closing the door. Of the reading of Badr he says that it is possible. Then he writes: 'The apparent sense is that this is the Day of Resurrection, although the day of Badr was a day of striking too' (our translation). He does not need to make Badr small in order to hear a larger Day in the verse.",
+            "bn": "ইবন কাসীর দুটিকেই ওজন করেন, একদিকে ঝোঁকেন, তবে দরজা বন্ধ করেন না। বদরের ব্যাখ্যা নিয়ে তিনি বলেন, তা হতে পারে। তারপর লেখেন: 'বাহ্যত এটি কিয়ামতের দিন, যদিও বদরের দিনটিও ছিল এক পাকড়াওয়ের দিন' (আমাদের অনুবাদ)। আয়াতে আরও বড় এক দিনের কথা শুনতে গিয়ে বদরকে তাঁর ছোট করতে হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reading the Passage in Two Parts",
+          "bn": "দুই ভাগে পড়া একটি অংশ"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di offers a way to keep both horizons. It is possible, he says, that 44:10 to 44:14, the smoke, the plea and the reply, all belong to the Day of Resurrection, while 44:15 and 44:16, the lifting, the return and the greatest strike, are what befell Quraysh. When the verses are taken in these two senses, he finds nothing in the wording that stands against it; they fit both completely. He closes with measure: this is what appears to him and what he finds weightier, and Allah knows best.",
+            "bn": "সা'দী এমন এক পথ দেখান, যাতে দুই দিকই থাকে। তিনি বলেন, হতে পারে ৪৪:১০ থেকে ৪৪:১৪ পর্যন্ত, অর্থাৎ ধোঁয়া, মিনতি আর তার জবাব, পুরোটাই কিয়ামতের দিনের কথা। আর ৪৪:১৫ ও ৪৪:১৬, অর্থাৎ আযাব সরানো, ফিরে যাওয়া আর সবচেয়ে বড় পাকড়াও, কুরাইশের উপর যা ঘটেছিল তার কথা। আয়াতগুলো এভাবে দুই অর্থে নিলে শব্দের মধ্যে কোনো বাধা তিনি পান না, বরং দুটির সঙ্গেই পুরোপুরি মিলে যায়। শেষে তিনি মেপে কথা বলেন: আমার কাছে এটাই স্পষ্ট, এটাই বেশি জোরালো মনে হয়, আর আল্লাহই ভালো জানেন।"
+          },
+          {
+            "en": "Al-Qurtubi keeps two quieter possibilities. It is said, without a name, that the strike is a smoke that comes in this world, or a hunger or drought that falls before the Day of Resurrection. And from al-Mawardi he adds that it could be the coming of the Hour itself, since that closes Allah's strikes in this world. None of the commentaries read here brings a saying of the Prophet ﷺ that names which Day this is. What they carry are the words of his Companions and of those who came after them.",
+            "bn": "কুরতুবী আরও দুটি সম্ভাবনার কথা জানান, তবে জোর না দিয়ে। কারও নাম না নিয়ে তিনি বলেন, বলা হয়, এ পাকড়াও হলো দুনিয়াতে আসা এক ধোঁয়া, কিংবা কিয়ামতের আগে আসা কোনো ক্ষুধা বা অনাবৃষ্টি। আর মাওয়ার্দীর সূত্রে যোগ করেন, এটি খোদ কিয়ামত কায়েম হওয়াও হতে পারে, কারণ দুনিয়ায় আল্লাহর পাকড়াওয়ের শেষ সেটিই। দিনটি কোনটি, তা বলে দেয় নবী ﷺ-এর এমন কোনো বাণী এখানে পড়া তাফসীরগুলোর কোনোটিতে নেই। সেখানে যা আছে, তা সাহাবিদের আর তাঁদের পরের মানুষদের কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Retribution That Stays With Him",
+          "bn": "প্রতিশোধ থাকে তাঁরই হাতে"
+        },
+        "p": [
+          {
+            "en": "On either answer the One who acts is the same. We strike, the verse says, and We take retribution, and the speaker is Allah. On the first reading it describes what befell the idolaters of Quraysh at that time, after a clear messenger had come to them and they had turned away. On the second it describes a Day that belongs to Him alone. It licenses nothing against any living person or community, and it gives no believer a share in carrying it out or a reason for revenge of his own.",
+            "bn": "যে উত্তরই নেওয়া হোক, যিনি করছেন তিনি একজনই। আয়াত বলছে, আমি পাকড়াও করব, আমি প্রতিশোধ নেব, আর কথাটা আল্লাহর। প্রথম ব্যাখ্যায় এটি সেই সময়ের কুরাইশ মুশরিকদের উপর যা ঘটেছিল তার বর্ণনা, যখন স্পষ্ট এক রসূল আসার পরও তারা মুখ ফিরিয়ে নিয়েছিল। দ্বিতীয় ব্যাখ্যায় এটি এমন এক দিনের বর্ণনা, যার মালিক কেবল তিনি। কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। এ কাজে কোনো মুমিনের ভাগ নেই, নিজের প্রতিশোধ নেওয়ার অজুহাতও এতে নেই।"
+          },
+          {
+            "en": "Two habits fall away with that. One is gloating over the men of Quraysh killed at Badr, as if the verse were a cheer. At-Tabari words it as a warning, spoken to people who could still have kept their word. The other is to point at a war, a famine or a disaster of our own day and announce that this is the greatest strike. Even the Companions differed over which Day was meant. Nothing in the verse gives a later reader the standing to name a new one.",
+            "bn": "এতে দুটি অভ্যাস ঝরে যায়। একটি হলো বদরে কুরাইশের যারা নিহত হয়েছিল তাদের নিয়ে উল্লাস করা, যেন আয়াতটি জয়ধ্বনি। তাবারী একে সাজান সতর্কবাণী হিসেবে, এমন লোকদের উদ্দেশে যাদের তখনো কথা রাখার সুযোগ ছিল। অন্যটি হলো আমাদের কালের কোনো যুদ্ধ, দুর্ভিক্ষ বা দুর্যোগের দিকে আঙুল তুলে ঘোষণা করা যে এটাই সেই সবচেয়ে বড় পাকড়াও। কোন দিন বোঝানো হয়েছে, তা নিয়ে সাহাবিদের মধ্যেও মতভেদ ছিল। পরের যুগের কোনো পাঠককে নতুন একটি দিনের নাম বলার অধিকার এ আয়াত দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Ease Is For",
+          "bn": "স্বস্তির সময়টা কিসের জন্য"
+        },
+        "p": [
+          {
+            "en": "What remains for a reader is the stretch between the two verses, between the relief and the Day. At-Tabari's paraphrase puts the fault there. The plea was answered and the torment lifted; what failed was the word given while it pressed. Most people know a smaller form of this. An illness passes, a debt is cleared, a fear comes to nothing, and the promise made in the dark loosens its hold a little more each day.",
+            "bn": "পাঠকের জন্য থেকে যায় দুই আয়াতের মাঝের সময়টুকু, স্বস্তি আর সেই দিনের মাঝখান। তাবারীর ব্যাখ্যায় দোষটা ঠিক এখানেই। মিনতি শোনা হয়েছিল, আযাব সরেছিল। টেকেনি শুধু চাপের মুখে দেওয়া কথাটা। এর ছোট একটা রূপ প্রায় সবারই চেনা। অসুখ সেরে যায়, ঋণ শোধ হয়, যে ভয়টা চেপে বসেছিল তা মিলিয়ে যায়। আর অন্ধকারে দেওয়া কথাটাও দিনে দিনে আলগা হতে থাকে।"
+          },
+          {
+            "en": "The disagreement over the Day need not be settled before the verse can be lived by. If the strike was Badr, a warning of Allah's came true upon the people it addressed. If it is the Resurrection, that Day still lies ahead of us all. Either way, relief is not the end of the matter. It is time given, and the honest use of it is to go on being, in ease, the person we promised to be in hardship.",
+            "bn": "দিনটি কোনটি, তার মীমাংসা না হলেও এ আয়াত মেনে চলা যায়। পাকড়াওটি যদি বদর হয়, তবে আল্লাহর সতর্কবাণী যাদের বলা হয়েছিল, তাদের উপরই তা সত্য হয়েছে। যদি কিয়ামত হয়, তবে সে দিন এখনো আমাদের সবার সামনে। দুই অবস্থাতেই স্বস্তি মানে ব্যাপারটা চুকে যাওয়া নয়। স্বস্তি হলো হাতে পাওয়া কিছু সময়। বিপদের দিনে যেমন মানুষ হওয়ার কথা দিয়েছিলাম, সুখের দিনেও তেমন থাকা, এটাই সে সময়ের সৎ ব্যবহার।"
+          }
+        ]
+      }
+    ]
+  },
   "44:17-18": {
     "sections": [
       {
