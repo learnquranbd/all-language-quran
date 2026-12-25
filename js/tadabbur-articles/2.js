@@ -14095,6 +14095,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:176": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Reason Comes Last",
+          "bn": "কারণটা এল শেষে"
+        },
+        "p": [
+          {
+            "en": "Dhalika bi-anna Allaha nazzala l-kitaba bil-haqq, wa inna alladhina khtalafu fi l-kitabi la-fi shiqaqin ba'id. In Arabic it is fourteen words: that is because Allah sent down the Book in truth, and those who differed over the Book are in far-off dissension. The first half gives a reason. The second turns to a group, those who differed, and says where they stand. The word kitab, Book, comes in both.",
+            "bn": "যালিকা বিআন্নাল্লাহা নাযযালাল কিতাবা বিল হাক্ক, ওয়া ইন্নাল্লাযীনাখ তালাফূ ফিল কিতাবি লাফী শিকাকিম বাঈদ। আরবিতে ১৪টি শব্দ। অর্থ: তা এজন্য যে, আল্লাহ সত্যসহ কিতাব নাযিল করেছেন; আর যারা কিতাব নিয়ে মতভেদ করেছে, তারা সুদূর বিরোধে পড়ে আছে। প্রথম অংশ দেয় কারণ। দ্বিতীয় অংশ তাকায় একদল মানুষের দিকে, যারা মতভেদ করেছে, আর বলে দেয় তারা কোথায় দাঁড়িয়ে। কিতাব শব্দটি দুই অংশেই আছে।"
+          },
+          {
+            "en": "The reason belongs to what came just before. 2:174 warned those who conceal what Allah sent down of the Book for a small price, and 2:175, which has its own article here, called them buyers of error and wondered at their patience for the Fire. As-Sa'di sums up these verses together: a warning to those who hide what Allah sent down and prefer the goods of this world to it; the cause of it, that they chose error over guidance; and then this, that the Book holds the truth, which calls for agreement upon it.",
+            "bn": "কারণটা ঠিক আগের কথার। যারা সামান্য দামের বিনিময়ে আল্লাহর নাযিল করা কিতাবের কথা গোপন করে, ২:১৭৪ তাদের সতর্ক করেছে। ২:১৭৫ তাদের বলেছে গোমরাহীর ক্রেতা, আর আগুনের উপর তাদের ধৈর্য নিয়ে বিস্ময় জানিয়েছে। সে আয়াতের আলাদা লেখা এখানে আছে। সা'দী আয়াতগুলোর সারকথা একসঙ্গে বলেন। আল্লাহর নাযিল করা কথা যারা লুকায় আর তার চেয়ে দুনিয়ার সম্পদকে বড় করে দেখে, তাদের জন্য এতে সতর্কবাণী আছে। তার কারণ, তারা হিদায়াতের বদলে গোমরাহী বেছে নিয়েছে। আর শেষে আছে এই কথা: কিতাবে রয়েছে সত্য, যা সবাইকে তার উপর একমত হতে ডাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Dhalika Points Back To",
+          "bn": "যালিকার ইশারা কোন দিকে"
+        },
+        "p": [
+          {
+            "en": "Dhalika means that, and at-Tabari begins by saying there was disagreement over what is meant by it. The first view he records takes it as what these people do: their boldness toward the punishment of the Fire, in going against Allah's command and hiding from people what He had ordered them to make clear about Muhammad ﷺ and his religion. They do this, on that view, because Allah sent down the Book in truth, and in it He had already told of them, in 2:6 and 2:7, that they would not believe.",
+            "bn": "যালিকা মানে 'তা' বা 'সেটা'। তাবারী আলোচনা শুরু করেন এ কথা বলে যে, এর উদ্দেশ্য নিয়ে মতভেদ আছে। তাঁর উল্লেখ করা প্রথম মতে, যালিকা মানে এদের নিজেদের কাজ: আগুনের শাস্তির সামনে দুঃসাহস দেখিয়ে আল্লাহর আদেশ অমান্য করা, আর মুহাম্মাদ ﷺ ও তাঁর দ্বীন সম্পর্কে যা স্পষ্ট করে বলার আদেশ ছিল, মানুষের কাছে তা গোপন করা। এ মতে তারা এমন করে, কারণ আল্লাহ সত্যসহ কিতাব নাযিল করেছেন, আর সেই কিতাবেই ২:৬ ও ২:৭ আয়াতে আগে জানিয়ে দিয়েছেন যে তারা ঈমান আনবে না।"
+          },
+          {
+            "en": "Al-Baghawi carries the same view under the words it is said, with the same verses. It is reported here as the commentators report it, and this article draws no conclusion from it about Allah's decree. The second view says: that is known to be theirs. Allah has said in several places of His revelation that the Fire is for the disbelievers, and His revelation is true, so the rest of the sentence is left unsaid. Al-Qurtubi gives this reading to al-Akhfash.",
+            "bn": "বাগাভীও 'বলা হয়' কথাটি দিয়ে একই মত আনেন, একই আয়াতসহ। তাফসীরকারেরা যেভাবে বলেছেন, এখানে সেভাবেই তুলে ধরা হলো। তাকদীর সম্পর্কে এ থেকে কোনো সিদ্ধান্ত এ লেখা টানছে না। দ্বিতীয় মতে অর্থ: তা যে তাদেরই, এ কথা জানা। আল্লাহ তাঁর কিতাবের বিভিন্ন জায়গায় জানিয়েছেন যে আগুন কাফিরদের জন্য, আর তাঁর কিতাব সত্য। তাই বাক্যের বাকি অংশ উহ্য রাখা হয়েছে। কুরতুবী এ ব্যাখ্যা আখফাশের নামে আনেন।"
+          },
+          {
+            "en": "The third view, which al-Qurtubi and al-Baghawi also record, reads it as an act of Allah: We did that to them, because Allah sent down the Book in truth and they disbelieved in it, or, in al-Baghawi's wording, differed over it. Al-Qurtubi himself opens with something simpler: it points to the judgement, as if the verse said, that sentence to the Fire. In grammar, at-Tabari allows dhalika to be read as nominative or accusative.",
+            "bn": "তৃতীয় মতটি কুরতুবী ও বাগাভীও উল্লেখ করেন। এতে যালিকা আল্লাহর কাজ: আমি তাদের সঙ্গে এমন করেছি, কারণ আল্লাহ সত্যসহ কিতাব নাযিল করেছেন আর তারা তা অস্বীকার করেছে। বাগাভীর ভাষায়, তারা তা নিয়ে মতভেদ করেছে। কুরতুবী নিজে শুরু করেন আরও সহজ এক কথা দিয়ে: ইশারাটা ফয়সালার দিকে, যেন আয়াত বলছে, আগুনের সেই ফয়সালা। ব্যাকরণের দিক থেকে যালিকা রফা না নসবের অবস্থায়, তাবারী দুটোরই সুযোগ রাখেন।"
+          },
+          {
+            "en": "At-Tabari's own choice is the widest. Dhalika points to everything from the words those who conceal onwards: what those Jewish rabbis did, hiding what they knew of Muhammad ﷺ and his prophethood for a base worldly gain, and also what was prepared for them, that Allah would not purify them or speak to them. All of that is because He sent down His Book in truth and they disbelieved in it and differed over it. Those last words are not spoken in the verse, he says; what is mentioned is enough to show them.",
+            "bn": "তাবারীর নিজের পছন্দের মতটি সবচেয়ে বিস্তৃত। 'যারা গোপন করে' কথাটি থেকে শুরু করে সবকিছুর দিকেই যালিকার ইশারা। এতে আছে সেই ইহুদি আলেমদের কাজ: দুনিয়ার তুচ্ছ লাভের আশায় মুহাম্মাদ ﷺ ও তাঁর নবুওয়াত সম্পর্কে জানা কথা লুকানো। আছে তাদের জন্য প্রস্তুত করা পরিণতিও: আল্লাহ তাদের পবিত্র করবেন না, তাদের সঙ্গে কথাও বলবেন না। সবকিছুর কারণ, তিনি সত্যসহ কিতাব নাযিল করেছেন, আর তারা তা অস্বীকার করেছে ও তা নিয়ে মতভেদ করেছে। শেষের এ কথাগুলো আয়াতে উচ্চারিত হয়নি। তাবারী বলেন, যা বলা হয়েছে তা থেকেই এগুলো বোঝা যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sent Down for a Purpose",
+          "bn": "উদ্দেশ্য নিয়ে নাযিল"
+        },
+        "p": [
+          {
+            "en": "Bil-haqq: in truth, or with the truth. Al-Qurtubi gives two glosses, that it means truthfully, or, as was also said, with proof. Ibn Kathir's Arabic text says what the truth was for: Allah sent down His books to establish what is true and to bring falsehood to nothing. Yet these people took the signs of Allah in mockery. Their own book commanded them to show knowledge and spread it, he says, and they went against it.",
+            "bn": "বিল হাক্ক মানে সত্যসহ। কুরতুবী এর দুটি অর্থ দেন: সত্যতার সঙ্গে, আর আরেক মতে দলিলের সঙ্গে। সেই সত্য কিসের জন্য, তা আছে ইবন কাসীরের আরবি তাফসীরে: আল্লাহ তাঁর কিতাবগুলো নাযিল করেছেন সত্যকে প্রতিষ্ঠিত করতে আর বাতিলকে মিটিয়ে দিতে। অথচ এরা আল্লাহর আয়াতকে ঠাট্টার বিষয় বানাল। ইবন কাসীর বলেন, তাদের নিজেদের কিতাবই তাদের আদেশ দিয়েছিল ইলম প্রকাশ করতে ও ছড়িয়ে দিতে। তারা সেই আদেশের বিরুদ্ধে গেল।"
+          },
+          {
+            "en": "As-Sa'di draws two points from the phrase. Part of the truth is that the one who does good is repaid for the good and the one who does wrong for the wrong, and so he reads dhalika itself as Allah's requital with justice, and His withholding the means of guidance from those who refused them and chose something else. The phrase also shows that Allah sent the Book down to guide His creatures and to make truth distinct from falsehood. Whoever turns it away from that aim, he says, deserves the greatest of penalties.",
+            "bn": "এ কথা থেকে সা'দী দুটি বিষয় বের করেন। সত্যের একটা অংশ হলো: যে ভালো করে সে ভালোর প্রতিদান পায়, যে মন্দ করে সে মন্দের। তাই যালিকা শব্দটিকেও তিনি পড়েন আল্লাহর ইনসাফপূর্ণ প্রতিদান হিসেবে। যারা হিদায়াতের উপায় ফিরিয়ে দিয়ে অন্য কিছু বেছে নিয়েছে, তাদের কাছ থেকে আল্লাহ সেই উপায় আটকে রেখেছেন। দ্বিতীয়ত, কিতাব নাযিল হয়েছে সৃষ্টিকে পথ দেখাতে আর সত্যকে বাতিল থেকে আলাদা করে দেখাতে। যে একে সেই উদ্দেশ্য থেকে সরিয়ে দেয়, সা'দীর মতে সে সবচেয়ে বড় শাস্তির উপযুক্ত।"
+          },
+          {
+            "en": "Read this way, the verse does not add a new charge; it shows how heavy the first charge is. If the Book held guesses, silence about it would cost little. But it came down as truth, to show people the way. The more precious the thing that was hidden, the heavier the warning over hiding it, and here the verse says how precious it was.",
+            "bn": "এভাবে পড়লে আয়াতটি আগের অভিযোগের সঙ্গে নতুন অভিযোগ যোগ করে না, আগেরটার ওজন বোঝায়। কিতাবটা অনুমানের বই হলে তা নিয়ে চুপ থাকায় তেমন ক্ষতি হতো না। কিন্তু এ তো সত্য হয়ে নাযিল হয়েছে, মানুষকে পথ দেখাতে। যা লুকানো হয়েছে তার দাম যত বেশি, লুকানোর সতর্কবাণীও তত ভারী। সেই দামের কথাই আয়াত এখানে বলে দিচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Book, Said Twice",
+          "bn": "দুবার বলা কিতাব কোনটি"
+        },
+        "p": [
+          {
+            "en": "Al-kitab appears twice, and the commentators take up which book is meant each time. In the first clause, al-Qurtubi says, the Qur'an is meant. Ibn Kathir's Arabic text reads it more widely: Allah sent His books down to Muhammad ﷺ and to the prophets before him. The Muyassar is close to that: His books sent to His messengers, containing the clear truth. On the first reading the reason given is about the Qur'an; on the others it is about every Book Allah sent.",
+            "bn": "আয়াতে কিতাব শব্দ দুবার এসেছে। কোনবার কোন কিতাব, তাফসীরকারেরা তা নিয়ে কথা বলেন। প্রথম অংশে কুরতুবীর মতে উদ্দেশ্য কুরআন। ইবন কাসীরের আরবি তাফসীরে অর্থটা আরও প্রশস্ত: আল্লাহ তাঁর কিতাবগুলো নাযিল করেছেন মুহাম্মাদ ﷺ-এর উপর এবং তাঁর আগের নবীদের উপর। মুয়াসসারও কাছাকাছি কথা বলে: রাসূলদের উপর নাযিল করা তাঁর কিতাবসমূহ, যাতে আছে সুস্পষ্ট সত্য। প্রথম ব্যাখ্যায় কারণটা কুরআনের, অন্যগুলোতে আল্লাহর পাঠানো সব কিতাবের।"
+          },
+          {
+            "en": "For the second clause al-Qurtubi gives several answers. First, it is the Torah: the Christians claimed that it held a description of 'Isa (AS), and the Jews denied it. The rest he brings under the words it was said. They broke with their forefathers and predecessors in holding fast to it. Or they went against the description of Muhammad ﷺ in it and differed over that. Or the Qur'an is meant, and those who differed are the disbelievers of Quraysh, some saying it is magic, some legends of the ancients, some that it was invented.",
+            "bn": "দ্বিতীয় অংশের জন্য কুরতুবী কয়েকটি উত্তর দেন। প্রথমে বলেন, এটি তাওরাত: খ্রিস্টানরা দাবি করল তাতে ঈসা (আঃ)-এর বর্ণনা আছে, ইহুদিরা তা অস্বীকার করল। বাকিগুলো তিনি আনেন 'বলা হয়েছে' কথাটি দিয়ে। তারা তাওরাত আঁকড়ে ধরার ব্যাপারে নিজেদের বাপ-দাদা ও পূর্বসূরিদের পথ ছেড়েছিল। অথবা তাওরাতে মুহাম্মাদ ﷺ-এর যে বর্ণনা আছে, তার বিরুদ্ধে গিয়ে তা নিয়ে মতভেদ করেছিল। অথবা উদ্দেশ্য কুরআন, আর মতভেদকারীরা কুরাইশের কাফির: কেউ বলত জাদু, কেউ বলত আগের যুগের লোকদের উপকথা, কেউ বলত বানানো কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Those Who Took Only Part",
+          "bn": "যারা নিল শুধু কিছু অংশ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari names the people directly: the Jews and the Christians. They differed over the Book of Allah, he says. The Jews disbelieved what Allah told in it of 'Isa son of Maryam (AS) and his mother; the Christians affirmed some of that and disbelieved some; and all of them disbelieved the command in it to believe Muhammad ﷺ. He reports the same identification from as-Suddi. The last view in al-Qurtubi's list has Quraysh instead.",
+            "bn": "তাবারী সরাসরি নাম নেন: এরা ইহুদি ও খ্রিস্টান। তিনি বলেন, তারা আল্লাহর কিতাব নিয়ে মতভেদ করেছে। তাতে মারইয়ামের পুত্র ঈসা (আঃ) ও তাঁর মায়ের যে কাহিনি আল্লাহ বলেছেন, ইহুদিরা তা অস্বীকার করেছে। খ্রিস্টানরা তার কিছু মেনেছে, কিছু মানেনি। আর মুহাম্মাদ ﷺ-কে সত্য বলে মেনে নেওয়ার যে আদেশ তাতে আছে, তা দুই দলই অস্বীকার করেছে। সুদ্দী থেকেও তিনি একই পরিচয় বর্ণনা করেন। কুরতুবীর তালিকার শেষ মতে এদের জায়গায় আছে কুরাইশ।"
+          },
+          {
+            "en": "Others describe the act more than the people. Al-Baghawi says they believed in part and disbelieved in part, and the Muyassar says the same. As-Sa'di adds those who distorted the Book and turned it toward their desires and their aims. 2:85 puts that habit as a question: do you believe in part of the Book and disbelieve in part? The article on 2:213 follows what keeps such differing alive after clear proofs have come.",
+            "bn": "অন্যরা মানুষের নামের চেয়ে কাজটার বর্ণনায় বেশি জোর দেন। বাগাভী বলেন, তারা কিতাবের কিছু অংশে ঈমান এনেছে আর কিছু অংশ অস্বীকার করেছে। মুয়াসসারও তা-ই বলে। সা'দী যোগ করেন তাদের কথা, যারা কিতাব বিকৃত করেছে আর নিজেদের খেয়াল ও উদ্দেশ্যের দিকে ঘুরিয়ে দিয়েছে। ২:৮৫ এ অভ্যাসকেই প্রশ্ন বানিয়ে ধরে: তোমরা কি কিতাবের কিছু অংশে ঈমান আনো আর কিছু অংশ অস্বীকার করো? স্পষ্ট প্রমাণ আসার পরও এমন মতভেদ কেন টিকে থাকে, সে আলোচনা আছে ২:২১৩ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Far From What, Exactly?",
+          "bn": "দূরত্বটা কিসের থেকে?"
+        },
+        "p": [
+          {
+            "en": "The verse ends la-fi shiqaqin ba'id. As-Suddi, in at-Tabari's report, hears enmity in it: they are in a far-off enmity. At-Tabari himself explains it as contention and a parting from the truth, far from right guidance and from what is correct, and he cites 2:137, where those who turn away are only in shiqaq. The Muyassar's words are nearly the same. Al-Baghawi has opposition and far-off error. As-Sa'di glosses shiqaq as setting oneself in opposition, and the distance as distance from the truth.",
+            "bn": "আয়াত শেষ হয় লাফী শিকাকিম বাঈদ দিয়ে। তাবারীর বর্ণনায় সুদ্দী এতে শোনেন শত্রুতা: তারা দূরের এক শত্রুতায় পড়ে আছে। তাবারী নিজে এর অর্থ করেন বিবাদ ও সত্য থেকে বিচ্ছেদ, যা হিদায়াত ও সঠিক পথ থেকে অনেক দূরে। সঙ্গে আনেন ২:১৩৭, যেখানে মুখ ফিরিয়ে নেওয়া লোকদের বেলায় বলা হয়েছে, তারা কেবল শিকাকেই আছে। মুয়াসসারের ভাষাও প্রায় একই। বাগাভীর অর্থ: বিরোধ ও সুদূর গোমরাহী। সা'দীর কাছে শিকাক মানে বিরুদ্ধাচরণ, আর দূরত্বটা সত্য থেকে দূরত্ব।"
+          },
+          {
+            "en": "The root of the word, a side, is told in the article on 2:135 to 2:138, and the same two words close 22:53. What this verse adds is the link with the Book. In most of these readings the distance is not measured from rival to rival. It is measured from the truth that came down. Two people can stand close together, agree with each other warmly, and both be a long way from it.",
+            "bn": "শিকাক শব্দের মূলে আছে 'পাশ' বা 'দিক'। সে কথা বলা হয়েছে ২:১৩৫ থেকে ২:১৩৮ আয়াতের লেখায়। ২২:৫৩ আয়াতও শেষ হয়েছে এই দুই শব্দে। এ আয়াত নতুন যা যোগ করে তা হলো কিতাবের সঙ্গে সম্পর্ক। এসব ব্যাখ্যার বেশির ভাগে দূরত্বটা এক দল থেকে আরেক দলের নয়, নাযিল হওয়া সত্য থেকে। দুজন মানুষ পাশাপাশি দাঁড়াতে পারে, একে অপরের সঙ্গে খুশিমনে একমতও হতে পারে, তবু দুজনেই সত্য থেকে অনেক দূরে থাকতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Truth That Calls for Agreement",
+          "bn": "যে সত্য এক হতে ডাকে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di explains why differing over the Book carries people so far. The Book came with the truth, he says, and that truth calls for agreement and for the absence of contradiction. Those who went against it were left with their affairs in confusion; their dissension multiplied, and separation followed from it. The order is worth noticing: going against the Book comes first, and the quarrels grow out of that.",
+            "bn": "কিতাব নিয়ে মতভেদ কেন মানুষকে এত দূরে নিয়ে যায়, সা'দী তা খুলে বলেন। কিতাব এসেছে সত্য নিয়ে। সেই সত্য একমত হতে ডাকে, স্ববিরোধ থেকে দূরে রাখে। যারা এর বিরুদ্ধে গেল, তাদের ব্যাপার এলোমেলো হয়ে গেল, বিরোধ বাড়ল, আর তার ফলে এল বিচ্ছিন্নতা। ক্রমটা খেয়াল করার মতো: আগে কিতাবের বিরুদ্ধে যাওয়া, তারপর সেখান থেকেই বাড়তে থাকে ঝগড়া।"
+          },
+          {
+            "en": "He sets others beside them: the people of the Book who believed in it and let it judge in everything. They agreed, he says, and were joined in love and in gathering upon it. So his comment on a verse of warning also holds a picture of what the Book does when it is taken whole. When people come to it together, much of the distance between them can close there.",
+            "bn": "তাদের পাশে তিনি আরেক দলকে রাখেন: আহলে কিতাবের সেই লোকেরা, যারা কিতাবে ঈমান এনেছে আর সব ব্যাপারে কিতাবকেই বিচারক মেনেছে। সা'দী বলেন, তারা একমত হয়েছে, আর ভালোবাসায় ও কিতাবকে ঘিরে একত্র থাকায় মিলে গেছে। তাই সতর্কবাণীর এ আয়াতের ব্যাখ্যায় আরেকটা ছবিও আছে: কিতাবকে পুরোটা মানলে কী হয়। একসঙ্গে কিতাবের কাছে এলে মাঝখানের অনেক দূরত্ব সেখানেই ঘুচে যেতে পারে।"
+          },
+          {
+            "en": "None of the commentaries consulted attaches a hadith to this verse; the one in the English abridgement of Ibn Kathir, on gold and silver vessels, belongs to 2:174. A general narration in Sahih Muslim (2666), from 'Abdullah ibn 'Amr (RA), touches the subject: the Prophet ﷺ heard two men differing over a verse, and warned that those who came before were ruined by differing over the Book. It is not given as an explanation of 2:176, and its wording is in the article on 4:82.",
+            "bn": "দেখা তাফসীরগুলোর কোনোটি এ আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেনি। ইবন কাসীরের ইংরেজি সংক্ষিপ্ত সংস্করণে সোনা-রুপার পাত্র নিয়ে যে হাদীস আছে, তা ২:১৭৪ আয়াতের। এ বিষয়ে সাধারণ একটি বর্ণনা আছে সহীহ মুসলিমে (২৬৬৬), আবদুল্লাহ ইবন আমর (রাঃ) থেকে। নবী ﷺ দুজন মানুষকে একটি আয়াত নিয়ে মতভেদ করতে শুনলেন এবং সতর্ক করলেন যে আগের লোকেরা কিতাব নিয়ে মতভেদ করেই ধ্বংস হয়েছে। হাদীসটি ২:১৭৬ আয়াতের ব্যাখ্যা হিসেবে আসেনি। এর ভাষ্য আছে ৪:৮২ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not a Name for Others",
+          "bn": "কাউকে দাগ দেওয়ার আয়াত নয়"
+        },
+        "p": [
+          {
+            "en": "This has to be said plainly. The verse and its commentators describe people of that time: Jews and Christians who rejected what the Book held, or Quraysh who could not agree on what to call the Qur'an. It licenses nothing against any living person or community, Jewish, Christian or other. Nor is those who differed over the Book a title to pin on Muslims today who understand a verse differently. Al-Baghawi, as-Sa'di and the Muyassar explain the phrase as believing part and rejecting part, which is another matter.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াত আর তার ব্যাখ্যা সেই সময়ের মানুষের কথা বলে: যেসব ইহুদি ও খ্রিস্টান কিতাবের কথা মানেনি, অথবা কুরাইশের যারা কুরআনকে কী নাম দেবে তা নিয়েই একমত হতে পারেনি। ইহুদি, খ্রিস্টান বা অন্য কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো অনুমতি দেয় না। আজকের যে মুসলিমরা কোনো আয়াত ভিন্নভাবে বোঝেন, 'কিতাব নিয়ে মতভেদকারী' তাঁদের গায়ে লাগানোর তকমাও নয়। বাগাভী, সা'দী ও মুয়াসসার কথাটির অর্থ করেছেন কিছু অংশে ঈমান আনা আর কিছু অংশ অস্বীকার করা। সেটা আলাদা ব্যাপার।"
+          },
+          {
+            "en": "The useful direction is inward. Ma'arif al-Qur'an, commenting on 2:174 to 2:176 together, says these punishments came because they elected to stray from the Book of Allah, something so clear and true. That sentence can be turned into a question for oneself: where have I moved away from something that was clear to me? A reader who finishes this verse holding a list of other people's names has read past its point.",
+            "bn": "এ আয়াত কাজে লাগে নিজের দিকে তাকালে। মাআরিফুল কুরআন ২:১৭৪ থেকে ২:১৭৬ একসঙ্গে আলোচনা করতে গিয়ে বলে, এসব শাস্তি এসেছে কারণ তারা আল্লাহর কিতাব থেকে সরে যাওয়া বেছে নিয়েছিল, অথচ সেই কিতাব এত স্পষ্ট, এত সত্য। কথাটা নিজের জন্য প্রশ্নও হতে পারে: যা আমার কাছে স্পষ্ট ছিল, তার কোনটা থেকে আমি সরে এসেছি? আয়াত পড়া শেষে যার হাতে অন্যদের নামের তালিকা থাকে, সে আয়াতের আসল কথাটা পেরিয়ে চলে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reading Without Bending It",
+          "bn": "নিজের দিকে না বাঁকিয়ে পড়া"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di's phrase for the fault is turning the Book toward one's own desires. That rarely feels like distortion from the inside. It looks like a verse quoted without the one after it, a ruling remembered only when it favours us, a passage we summarise and never read aloud. One habit helps: before using a verse, ask what it was sent to do, and read the lines on either side. If it corrects the person quoting it first, it is probably being read straight.",
+            "bn": "সা'দী দোষটার বর্ণনা দেন এভাবে: কিতাবকে নিজের খেয়ালের দিকে ঘুরিয়ে দেওয়া। যে এমন করে, তার কাছে ব্যাপারটা সাধারণত বিকৃতি মনে হয় না। কখনো তা দেখা দেয় পরের আয়াত বাদ দিয়ে এক আয়াত শোনানোয়, কখনো শুধু নিজের পক্ষে গেলে কোনো বিধান মনে পড়ায়, কখনো এমন অংশে যার সারমর্ম আমরা বলি কিন্তু মুখে পড়ে শোনাই না। একটা অভ্যাস কাজে দেয়। কোনো আয়াত বলার আগে ভাবুন, এটি কী করতে নাযিল হয়েছে, আর আগে-পরের আয়াত পড়ে নিন। আয়াতটি যদি বক্তাকেই আগে শোধরায়, তাহলে সম্ভবত তা সোজাই পড়া হচ্ছে।"
+          },
+          {
+            "en": "The same can be tried at home or in a study circle. Take one matter people keep arguing over, read what the Book says about it from beginning to end, and let each person say what the passage asks of him before saying what it asks of anyone else. The next verse, 2:177, describes righteousness, and among its parts it names belief in the Book and in the prophets. The warning ends here, and the work of taking the Book whole goes on there.",
+            "bn": "ঘরে বা পড়ার আসরেও এটা করে দেখা যায়। যে বিষয়ে বারবার তর্ক হয়, তেমন একটা বিষয় নিন। কিতাব সে ব্যাপারে কী বলে, শুরু থেকে শেষ পর্যন্ত পড়ুন। তারপর প্রত্যেকে আগে বলুন, এ অংশ তাঁর নিজের কাছে কী চায়; অন্যদের কাছে কী চায়, সে কথা পরে। ঠিক পরের আয়াত ২:১৭৭ নেকির বর্ণনা দেয়, আর তার অংশ হিসেবে কিতাব ও নবীদের উপর ঈমানের নাম নেয়। সতর্কবাণী এখানে শেষ, আর কিতাবকে পুরোটা মেনে চলার কাজ চলতে থাকে সেখানে।"
+          }
+        ]
+      }
+    ]
+  },
   "2:177": {
     "sections": [
       {

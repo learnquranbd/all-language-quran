@@ -58933,6 +58933,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Honour those who went before you without leaning on their deeds; look at your own state today, and send ahead something that is truly yours.",
     "lessonBn": "আগে যাঁরা চলে গেছেন তাঁদের সম্মান করুন, তবে তাঁদের আমলের ভরসায় বসে থাকবেন না; আজ নিজের অবস্থাটা দেখুন, আর নিজের কিছু আমল আগে পাঠিয়ে রাখুন।"
+  },
+  "2:176": {
+    "reflectionEn": "A long warning ends, and then comes its reason: Allah sent the Book down in truth. People had it in their hands. Some hid what it said, and some took the part they liked and refused the rest. The verse says where that leaves them: in a quarrel that has gone a long way from what is right. It speaks of people of that time, and it hands me no one to accuse. It does leave me a question about my own reading. The Book came as truth, and truth is meant to gather people around it. When I open it, do I let it correct me, or do I search it for a line that agrees with me? The part I skip may be the part I need most.",
+    "reflectionBn": "দীর্ঘ এক সতর্কবাণী শেষ হয়, তারপর আসে তার কারণ: আল্লাহ সত্যসহ কিতাব নাযিল করেছেন। সেই কিতাব মানুষের হাতেই ছিল। কেউ তার কথা লুকিয়েছে, কেউ পছন্দের অংশটুকু নিয়ে বাকিটা ফিরিয়ে দিয়েছে। আয়াত বলে দেয়, এতে তারা কোথায় গিয়ে দাঁড়ায়: এমন এক বিরোধে, যা সঠিক পথ থেকে অনেক দূরে। কথাটা সে সময়ের মানুষদের নিয়ে, অভিযোগ করার মতো কাউকে আয়াত আমার হাতে তুলে দেয় না। তবে আমার নিজের পড়া নিয়ে একটা প্রশ্ন রেখে যায়। কিতাব এসেছে সত্য হয়ে, আর সত্য মানুষকে নিজের চারপাশে এক করে। কিতাব খুলে আমি কি তাকে আমার ভুল ধরতে দিই, নাকি এমন একটা লাইন খুঁজি যা আমার সঙ্গে একমত? যে অংশটা আমি এড়িয়ে যাই, হয়তো সেটাই আমার সবচেয়ে বেশি দরকার।",
+    "pointsEn": [
+      "Which verse do I pass over quickly because it asks something of me that I do not want to give?",
+      "Before I last quoted a verse to someone else, had I let it speak to me first?",
+      "Is there something I know from the Book that a person near me needs to hear, and I have kept quiet about it?",
+      "When a verse and my own wish pull in different directions, which of the two do I usually explain away?",
+      "Which matter that we keep arguing over at home could we sit down and let the Book settle?"
+    ],
+    "pointsBn": [
+      "কোন আয়াতটা আমি তাড়াতাড়ি পার হয়ে যাই, কারণ তা আমার কাছে এমন কিছু চায় যা আমি দিতে চাই না?",
+      "শেষবার কাউকে কোনো আয়াত শোনানোর আগে আমি কি নিজে তা মন দিয়ে শুনেছিলাম?",
+      "কিতাবের এমন কোনো কথা কি আমি জানি, যা কাছের কারও শোনা দরকার, অথচ আমি চুপ করে আছি?",
+      "আয়াত একদিকে আর আমার ইচ্ছা আরেক দিকে টানলে, আমি সাধারণত কোনটাকে ব্যাখ্যা দিয়ে সরিয়ে দিই?",
+      "ঘরে যে বিষয় নিয়ে আমাদের বারবার তর্ক হয়, তার কোনটার মীমাংসা আমরা একসঙ্গে বসে কিতাবের হাতে ছেড়ে দিতে পারি?"
+    ],
+    "lessonEn": "Take the Book whole and let it correct you: its truth gathers those who follow it, and bending it to your wishes only carries you further away.",
+    "lessonBn": "কিতাবকে পুরোটা মেনে নিন, তাকে আপনার ভুল শোধরাতে দিন। তার সত্য অনুসারীদের এক করে, আর নিজের ইচ্ছার দিকে তাকে বাঁকালে দূরত্ব শুধু বাড়ে।"
   }
 };
 
