@@ -60233,6 +60233,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Act first on what you already know is from Allah; a person who sets that aside is rarely settled by one more answer.",
     "lessonBn": "আল্লাহর পক্ষ থেকে যা এসেছে বলে আপনি জানেন, আগে তার উপর আমল করুন; সেটা সরিয়ে রাখলে আরেকটা জবাবেও মন সাধারণত থিতু হয় না।"
+  },
+  "5:37": {
+    "reflectionEn": "They want to come out of the Fire, and they are not coming out. Read alone, the line could crush anyone. But who are they? The verse before it says: those who disbelieved, who would give the whole earth and as much again to be freed, and it is not accepted. Long ago a man quoted this line as though it shut out everyone, and he was told to read what stands above it. So the verse teaches me two things. It teaches me to read a sentence with its neighbours before I lay it on anyone, myself included. And it teaches me about time. There, wanting to leave changes nothing. Here, today, I can still want to leave a wrong, and walk out of it.",
+    "reflectionBn": "তারা আগুন থেকে বেরোতে চায়, কিন্তু বেরোতে পারবে না। একা পড়লে বাক্যটা যে কাউকে ভেঙে দিতে পারে। কিন্তু এই তারা কারা? আগের আয়াত বলছে: যারা কুফরী করেছে, মুক্তি পেতে গোটা পৃথিবী আর তার সমান আরও দিতে চাইলেও যাদের কাছ থেকে তা কবুল হবে না। বহু আগে একজন এই বাক্যটা এমনভাবে বলেছিল, যেন দরজা সবার জন্যই বন্ধ। তাকে বলা হয়েছিল, উপরেরটুকু পড়ো। এ আয়াত তাই আমাকে দুটি জিনিস শেখায়। একটা হলো, কোনো বাক্য কারও উপর, এমনকি নিজের উপরও, চাপানোর আগে তার আশপাশটা পড়ে নেওয়া। আরেকটা হলো সময়ের দাম। সেখানে বেরোতে চাওয়ায় কিছুই বদলায় না। এখানে, আজ, আমি এখনো কোনো অন্যায় থেকে বেরোতে চাইতে পারি, আর সত্যিই বেরিয়ে আসতে পারি।",
+    "pointsEn": [
+      "Which verse or saying do I repeat without ever having read what comes just before it?",
+      "Have I ever used a verse to decide someone else's end, when it was never given to me for that?",
+      "What wrong do I keep wishing to leave, without taking the first step out of it?",
+      "When someone corrects my reading of the Qur'an, do I go back to the passage and read it again, or only defend myself?",
+      "What would I give on that Day to be free of something I could simply give up today?"
+    ],
+    "pointsBn": [
+      "কোন আয়াত বা কথা আমি বারবার বলি, অথচ তার ঠিক আগে কী আছে কখনো পড়ে দেখিনি?",
+      "আয়াত দিয়ে আমি কি কখনো অন্য কারও পরিণাম ঠিক করে দিয়েছি, অথচ সে কাজের জন্য আয়াতটা আমাকে দেওয়াই হয়নি?",
+      "কোন অন্যায় ছাড়ার ইচ্ছা মনে মনে পুষে রাখি, কিন্তু বেরোনোর প্রথম পা-টা ফেলি না?",
+      "কুরআন বোঝায় কেউ আমার ভুল ধরিয়ে দিলে আমি কি ফিরে গিয়ে অংশটা আবার পড়ি, নাকি শুধু নিজের পক্ষে তর্ক করি?",
+      "আজ যা এমনিই ছেড়ে দিতে পারি, সেদিন তার দায় থেকে বাঁচতে আমি কী না দিতে চাইব?"
+    ],
+    "lessonEn": "Read a verse with what stands above it before you apply it to anyone, and walk out of what is wrong today, while leaving is still in your hands.",
+    "lessonBn": "কোনো আয়াত কারও উপর খাটানোর আগে তার উপরেরটুকু পড়ুন, আর অন্যায় থেকে আজই বেরিয়ে আসুন, বেরোনো যখন এখনো আপনার হাতে।"
   }
 };
 

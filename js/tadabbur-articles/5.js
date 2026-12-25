@@ -2867,6 +2867,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "5:37": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Ransom, the Door",
+          "bn": "মুক্তিপণের পর দরজাও বন্ধ"
+        },
+        "p": [
+          {
+            "en": "Yuriduna an yakhruju mina n-nar, wa ma hum bi-kharijina minha, wa lahum 'adhabun muqim: they want to come out of the Fire, and they are not coming out of it, and theirs is a lasting punishment. The sentence names nobody. It says they, and to learn who they are the eye has to go back a verse. There, in 5:36, are those who disbelieved. If they had all that is in the earth and the like of it with it, to offer as ransom on the Day of Resurrection, it would not be accepted from them. This article keeps returning to that backward glance, because two Companions did.",
+            "bn": "ইউরীদূনা আইঁ ইয়াখরুজূ মিনান নার, ওয়া মা হুম বিখারিজীনা মিনহা, ওয়া লাহুম আযাবুম মুকীম: তারা আগুন থেকে বেরিয়ে আসতে চায়, অথচ সেখান থেকে তারা বেরোবার নয়, আর তাদের জন্য আছে স্থায়ী শাস্তি। বাক্যটি কারও নাম বলে না, শুধু বলে 'তারা'। এই তারা কারা, জানতে হলে চোখ ফেরাতে হয় এক আয়াত পেছনে। সেখানে, ৫:৩৬ আয়াতে, আছে তাদের কথা যারা কুফরী করেছে। কিয়ামতের দিন মুক্তিপণ দেওয়ার জন্য পৃথিবীর সবকিছু আর তার সমান আরও যদি তাদের হাতে থাকত, তবু তা কবুল হতো না। এ লেখা বারবার সেই পেছনে তাকানোর কাছেই ফিরবে, কারণ দুজন সাহাবী ঠিক সেটাই করেছিলেন।"
+          },
+          {
+            "en": "As-Sa'di explains the two verses together. If they offered the earth's fill of gold and the like of it, it would not be accepted and would do no good, because the occasion for ransom has passed, and nothing is left but the painful, lasting punishment. So the pair closes two ways of escape in turn. First the price is refused, then the exit. The endings move in the same way: 5:36 closes on 'adhabun alim, a painful punishment, and 5:37 on 'adhabun muqim, a punishment that stays. The ransom itself, and the hadith about the easier thing that was asked, are told in the article on 10:54.",
+            "bn": "সাদী দুটি আয়াত ব্যাখ্যা করেন একসঙ্গে। তারা যদি পৃথিবীভরা সোনা আর তার সমান আরও মুক্তিপণ দিত, তা কবুল হতো না, কাজেও আসত না। কারণ মুক্তিপণের সুযোগ তখন পেরিয়ে গেছে, বাকি আছে শুধু যন্ত্রণাদায়ক, স্থায়ী শাস্তি। এভাবে আয়াত দুটি পরপর দুটি পথ বন্ধ করে। আগে ফেরানো হয় দাম, তারপর বেরোনোর চেষ্টা। দুই আয়াতের শেষ কথাও সেভাবে এগোয়: ৫:৩৬ থামে আযাবুন আলীমে, যন্ত্রণাদায়ক শাস্তিতে, আর ৫:৩৭ থামে আযাবুম মুকীমে, যে শাস্তি থেকে যায়। মুক্তিপণের কথা, আর তার চেয়ে সহজ যে জিনিসটি চাওয়া হয়েছিল সেই হাদীস, বলা আছে ১০:৫৪ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Senses of Wanting Out",
+          "bn": "বেরোতে চাওয়ার দুই অর্থ"
+        },
+        "p": [
+          {
+            "en": "What does it mean that they want to come out? Al-Baghawi says there are two views. On the first, they make for the way out and seek it: the wanting is an attempt. For this he cites the words of 22:22, every time they want to get out of it. On the second, they long for it in their hearts: the wanting is a wish. For this he cites what 23:107 reports from their own mouths, our Lord, bring us out of it. He sets the two side by side and does not choose between them.",
+            "bn": "তারা বেরোতে চায়, এ কথার মানে কী? বাগাভী বলেন, এখানে দুটি মত আছে। প্রথম মতে, তারা বেরোনোর পথের দিকে যেতে চায়, পথ খোঁজে। চাওয়া এখানে চেষ্টা। এর পক্ষে তিনি আনেন ২২:২২ আয়াতের কথা: যখনই তারা সেখান থেকে বেরোতে চাইবে। দ্বিতীয় মতে, তারা মনে মনে তা কামনা করে। চাওয়া এখানে আকাঙ্ক্ষা। এর পক্ষে তিনি আনেন ২৩:১০৭ আয়াতে তাদেরই মুখের কথা: হে আমাদের রব, আমাদের এখান থেকে বের করে দিন। দুটি মত তিনি পাশাপাশি রাখেন, কোনোটি বেছে নেন না।"
+          },
+          {
+            "en": "Ibn Kathir also cites 22:22 here, and he draws the scene. They go on wanting to leave because of the severity of what they are in and the pain of its touch, and they have no way to do it. Whenever the flame lifts them to the upper parts of Hell, the angels of punishment strike them with iron and send them back to its depths. He names no source for this picture here. The article on 22:21 follows those blows closely, and the article on 23:107 follows the plea. Al-Muyassar gives the reason for the wanting plainly: the horrors they meet there.",
+            "bn": "ইবন কাসীরও এখানে ২২:২২ আনেন, আর দৃশ্যটা এঁকে দেন। যে কঠিন অবস্থায় তারা আছে আর তার ছোঁয়ায় যে যন্ত্রণা, তাতে তারা কেবলই বেরোতে চাইতে থাকে, কিন্তু কোনো পথ পায় না। আগুনের শিখা যখনই তাদের জাহান্নামের উপরের দিকে তুলে আনে, শাস্তির ফেরেশতারা লোহা দিয়ে মেরে তাদের আবার তলায় ফিরিয়ে দেন। এই ছবির কোনো সূত্র তিনি এখানে উল্লেখ করেন না। সেই আঘাতের কথা ২২:২১ আয়াতের লেখায়, আর তাদের আকুতির কথা ২৩:১০৭ আয়াতের লেখায় খুলে বলা আছে। চাওয়ার কারণটা মুয়াসসার বলে সোজা কথায়: সেখানে তারা যে ভয়াবহতার মুখে পড়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Muqim Rules Out",
+          "bn": "মুকীম মানে যা সরে না"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's paraphrase adds two details. He says who they are, those who disbelieved in their Lord, and he says when they want this: after entering the Fire. So this is not the fear of someone standing at the edge. It is the wanting of someone inside. The Arabic answers that wanting with its own word, since yakhruju, that they come out, and bi-kharijin, coming out, share a root. Nearly the same clause closes 2:167, where it says from the Fire instead of from it, and at-Tabari's longer remark on the clause is told in that article.",
+            "bn": "তাবারীর ব্যাখ্যায় দুটি বাড়তি কথা আছে। তিনি বলে দেন এরা কারা: যারা নিজেদের রবের সঙ্গে কুফরী করেছে। আর বলে দেন চাওয়াটা কখন: আগুনে ঢোকার পর। তাই এটা কিনারায় দাঁড়ানো মানুষের ভয় নয়, ভেতরে থাকা মানুষের চাওয়া। আরবিতে সেই চাওয়ার জবাব আসে তারই শব্দ দিয়ে। ইয়াখরুজূ, তারা বেরিয়ে আসবে, আর বিখারিজীন, যারা বেরিয়ে আসে, দুটি একই মূল থেকে আসা। প্রায় একই কথায় শেষ হয় ২:১৬৭ আয়াত। সেখানে 'তা থেকে' না বলে সোজা বলা হয়েছে 'আগুন থেকে'। এ কথা নিয়ে তাবারীর দীর্ঘ মন্তব্য সেই আয়াতের লেখায় আছে।"
+          },
+          {
+            "en": "Then the last word. Muqim, at-Tabari says, is lasting and fixed, never leaving them and never moving away. Al-Qurtubi says almost the same: lasting, fixed, it neither ceases nor shifts. Both recite one line of poetry, in which the poet promises those he addresses a punishment from himself that is da'im and muqim, lasting and staying. Ibn Kathir has lasting and continuous, with no going out and no turning aside from it. As-Sa'di says they remain in it without end. Ma'arif al-Qur'an says this verse has made clear that the punishment is everlasting for disbelievers.",
+            "bn": "এরপর শেষ শব্দটি, মুকীম। তাবারী বলেন: স্থায়ী, অটল, যা তাদের ছেড়ে যায় না, কখনো সরেও না। কুরতুবীর কথাও প্রায় তা-ই: স্থায়ী ও অটল, যা শেষ হয় না, নড়েও না। দুজনেই কবিতার একই চরণ শোনান। সেখানে কবি যাদের উদ্দেশে বলছেন, তাদের নিজের পক্ষ থেকে এমন শাস্তির কথা দেন যা দাইম ও মুকীম, টিকে থাকে আর থেকে যায়। ইবন কাসীর বলেন: স্থায়ী, একটানা, যেখান থেকে বেরোনো নেই, সরে যাওয়ারও উপায় নেই। সাদী বলেন, তারা সেখানে থাকবে চিরকাল। মাআরিফুল কুরআনের কথায়, কাফিরদের জন্য এ শাস্তি যে চিরস্থায়ী, এ আয়াত তা স্পষ্ট করে দিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Read What Stands Above It",
+          "bn": "উপরেরটুকু পড়ে দেখো"
+        },
+        "p": [
+          {
+            "en": "About whom is this said? The question came to Ibn 'Abbas (RA) as an objection. At-Tabari records it through Yazid an-Nahwi from 'Ikrimah. A questioner protested at the claim that some people come out of the Fire, when Allah, Mighty and Majestic, has said: and they are not coming out of it. The objection sounds strong. The man was quoting the Qur'an, and he was not misquoting it. Every word he recited is in the verse.",
+            "bn": "কিন্তু কথাটা কাদের নিয়ে? ইবন আব্বাস (রাঃ)-এর কাছে প্রশ্নটা এসেছিল আপত্তি হয়ে। তাবারী ইয়াযীদ আন-নাহবীর সূত্রে ইকরিমা থেকে তা বর্ণনা করেন। কিছু মানুষ আগুন থেকে বেরিয়ে আসবে, এ কথায় এক প্রশ্নকারী আপত্তি তুলল। মহান আল্লাহ তো বলেছেন, তারা সেখান থেকে বেরোবার নয়। আপত্তিটা শুনতে জোরালো। লোকটি কুরআন থেকেই বলেছে, ভুল উদ্ধৃতিও দেয়নি। তার বলা প্রতিটি শব্দ আয়াতে আছে।"
+          },
+          {
+            "en": "Ibn 'Abbas answered in a few words: \"Read what is above it! This is for the disbelievers\" (our translation). He brought no rival verse, and he did not explain the words away. He sent the man back to the line before, 5:36, where the they of our verse receives its name: inna lladhina kafaru, those who disbelieved. The man had not misread the words in front of him. He had begun reading too late. The clause he recited comes from the middle of a thought, and whom it speaks of had already been stated before the place where he started.",
+            "bn": "ইবন আব্বাস (রাঃ) জবাব দিলেন অল্প কথায়: \"এর উপরে যা আছে তা পড়ো! এটা কাফিরদের জন্য\" (আমাদের অনুবাদ)। তিনি পাল্টা কোনো আয়াত আনলেন না, শব্দগুলোকে হালকা করে দেওয়ার চেষ্টাও করলেন না। লোকটিকে শুধু আগের আয়াতে পাঠালেন, ৫:৩৬-এ, যেখানে আমাদের আয়াতের 'তারা' নিজের পরিচয় পায়: ইন্নাল্লাযীনা কাফারূ, নিশ্চয় যারা কুফরী করেছে। সামনের শব্দগুলো লোকটি ভুল পড়েনি, সে পড়া শুরু করেছিল দেরিতে। যে টুকরোটা সে শুনিয়েছিল তা কথার মাঝখান থেকে নেওয়া। কথাটা কাদের নিয়ে, তা তার আগেই বলা হয়ে গিয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Jabir Was Challenged",
+          "bn": "জাবির (রাঃ)-এর সামনে আপত্তি"
+        },
+        "p": [
+          {
+            "en": "The same objection reached Jabir ibn 'Abdullah (RA), and this time the objector tells the story himself. Ibn Kathir gives it from Ibn Abi Hatim, through Mubarak ibn Fadalah. Yazid al-Faqir was sitting with Jabir, who was narrating that some people will come out of the Fire. In those days, Yazid says, I denied that, so I grew angry. He told them that it was not the people who amazed him but they, the Companions of Muhammad ﷺ, and he recited our verse. Jabir's companions rebuked him. Jabir, the most forbearing of them, said: leave the man; that is only for the disbelievers.",
+            "bn": "একই আপত্তি উঠেছিল জাবির ইবন আবদুল্লাহ (রাঃ)-এর সামনেও, আর এবার কাহিনিটা শোনাচ্ছেন আপত্তিকারী নিজেই। ইবন কাসীর তা এনেছেন ইবন আবি হাতিম থেকে, মুবারক ইবন ফাদালার সূত্রে। ইয়াযীদ আল-ফাকীর বসেছিলেন জাবির (রাঃ)-এর কাছে। তিনি বর্ণনা করছিলেন, কিছু মানুষ আগুন থেকে বেরিয়ে আসবে। ইয়াযীদ বলেন, সে সময় আমি তা মানতাম না, তাই রেগে গেলাম। তিনি বললেন, লোকদের দেখে তিনি অবাক হন না, অবাক হন মুহাম্মাদ ﷺ-এর সাহাবীদের দেখে। তারপর আমাদের আয়াতটি পড়লেন। জাবির (রাঃ)-এর সঙ্গীরা তাঁকে ধমক দিলেন। জাবির (রাঃ) ছিলেন তাঁদের মধ্যে সবচেয়ে সহনশীল। তিনি বললেন, লোকটিকে ছেড়ে দাও, এটা তো কেবল কাফিরদের জন্য।"
+          },
+          {
+            "en": "Then he recited from 5:36, those who disbelieved, if they had all that is in the earth, until he reached a lasting punishment. He did not stop at the disputed line; he began where the thought begins. Do you not read the Qur'an, he asked. Yazid said he had memorised it. Jabir recited 17:79, with its praised station, and said that this is that station: Allah holds people in the Fire for their sins as long as He wills, and when He wants to bring them out, He brings them out. Yazid ends: after that I never again denied it. Ibn Kathir gives the report no grading.",
+            "bn": "তারপর তিনি ৫:৩৬ থেকে পড়লেন, যারা কুফরী করেছে, পৃথিবীর সবকিছু যদি তাদের থাকত, এভাবে স্থায়ী শাস্তি পর্যন্ত। তর্কের বাক্যটিতে না থেমে তিনি শুরু করলেন কথার শুরু থেকে। জিজ্ঞেস করলেন, তুমি কি কুরআন পড়ো না? ইয়াযীদ বললেন, কুরআন তাঁর মুখস্থ। জাবির (রাঃ) তখন ১৭:৭৯ পড়লেন, যেখানে মাকামে মাহমুদের কথা আছে। বললেন, এ-ই সেই মাকাম। গুনাহের কারণে আল্লাহ কিছু মানুষকে যত দিন চান আগুনে আটকে রাখেন, আর যখন বের করতে চান, বের করেন। ইয়াযীদ শেষ করেন এই বলে: এরপর আমি আর কখনো তা অস্বীকার করিনি। বর্ণনাটির কোনো মান ইবন কাসীর বলেননি।"
+          },
+          {
+            "en": "Al-Qurtubi has the exchange in a shorter form, with a sentence of Jabir's that says what he objected to: \"You make the general particular and the particular general; this is about the disbelievers only\" (our translation). Yazid goes on: I read the verse, all of it, from its beginning to its end, and there it was, about the disbelievers only. As they saw it, words spoken of some had been stretched over everyone. Ibn Kathir also relays, from Ibn Mardawayh, a similar exchange between Jabir and Talq ibn Habib. It is only mentioned here.",
+            "bn": "কুরতুবীর কাছে একই কথাবার্তা আছে আরও ছোট করে, সঙ্গে জাবির (রাঃ)-এর এক বাক্য, যাতে বোঝা যায় তাঁর আপত্তি কোথায়: \"তোমরা ব্যাপক কথাকে বিশেষ বানাও, আর বিশেষ কথাকে ব্যাপক। এটা তো শুধু কাফিরদের নিয়েই\" (আমাদের অনুবাদ)। ইয়াযীদ বলেন, এরপর আমি আয়াতটি শুরু থেকে শেষ পর্যন্ত পুরো পড়লাম, দেখি তা শুধু কাফিরদের নিয়েই। তাঁদের চোখে, যে কথা কিছু মানুষের, তা টেনে সবার উপর বিছিয়ে দেওয়া হয়েছিল। ইবন কাসীর ইবন মারদাওয়াইহ থেকে জাবির (রাঃ) ও তালক ইবন হাবীবের এমন আরেকটি কথাবার্তাও আনেন। এখানে তার শুধু উল্লেখ রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Jabir Had Heard",
+          "bn": "জাবির (রাঃ) যা শুনেছিলেন"
+        },
+        "p": [
+          {
+            "en": "What had Jabir been narrating? Ibn Kathir notes that Ahmad and Muslim record this hadith by another route from Yazid, from Jabir. Under the same number in Sahih Muslim (191) stands a short narration through 'Amr, in which Jabir says he heard the Prophet ﷺ with his own ears: \"Allah will bring out people from the Fire and admit them into Paradise.\" Neither this nor Yazid's longer narration beside it mentions our verse. Muslim's text, then, does not attach the hadith to 5:37. The link comes from Jabir's answer as the commentators relay it.",
+            "bn": "জাবির (রাঃ) তাহলে কী বর্ণনা করছিলেন? ইবন কাসীর জানান, আহমাদ ও মুসলিম এই হাদীস অন্য সূত্রে ইয়াযীদ থেকে, তিনি জাবির (রাঃ) থেকে, বর্ণনা করেছেন। সহীহ মুসলিমের একই নম্বরে (১৯১) আমরের সূত্রে ছোট এক বর্ণনা আছে। তাতে জাবির (রাঃ) বলেন, তিনি নিজের কানে নবী ﷺ-কে বলতে শুনেছেন: \"আল্লাহ কিছু মানুষকে আগুন থেকে বের করে জান্নাতে প্রবেশ করাবেন।\" এখানে আমাদের আয়াতের উল্লেখ নেই, পাশে ইয়াযীদের দীর্ঘ বর্ণনাতেও নেই। তাই মুসলিমের বর্ণনা হাদীসটিকে ৫:৩৭ আয়াতের সঙ্গে জোড়ে না। সে যোগ এসেছে জাবির (রাঃ)-এর জবাব থেকে, তাফসীরকারেরা যেভাবে তা এনেছেন।"
+          },
+          {
+            "en": "In the longer narration Yazid says that a certain view had taken hold of him. He set out with a group for Hajj, and passing through Madinah they found Jabir sitting by a pillar, narrating. Here the verses Yazid raises are different: 3:192, whoever You admit to the Fire, You have disgraced him, and the words every time they want to get out of it they are returned to it, which are those of 32:20 and close to 22:22. Jabir asks whether he has heard of the station of Muhammad ﷺ, and says it is the praised station by which Allah brings out those He brings out.",
+            "bn": "দীর্ঘ বর্ণনায় ইয়াযীদ বলেন, একটা মত তাঁকে পেয়ে বসেছিল। এক দলের সঙ্গে তিনি হজের উদ্দেশ্যে বেরিয়েছিলেন। মদীনা দিয়ে যাওয়ার সময় তাঁরা দেখলেন, জাবির (রাঃ) খুঁটির পাশে বসে হাদীস শোনাচ্ছেন। এখানে ইয়াযীদের তোলা আয়াতগুলো আলাদা। একটি ৩:১৯২, আপনি যাকে আগুনে ঢোকান তাকে তো লাঞ্ছিতই করলেন। অন্যটি এই কথা: যখনই তারা সেখান থেকে বেরোতে চাইবে, তাদের সেখানেই ফিরিয়ে দেওয়া হবে। কথাগুলো ৩২:২০ আয়াতের, ২২:২২ আয়াতেরও কাছাকাছি। জাবির (রাঃ) জিজ্ঞেস করলেন, তিনি মুহাম্মাদ ﷺ-এর মাকামের কথা শুনেছেন কি না। তারপর বললেন, সেটাই মাকামে মাহমুদ, যার মাধ্যমে আল্লাহ যাদের বের করার, বের করেন।"
+          },
+          {
+            "en": "On the way back the group talked it over. Did they think, they asked one another, that this old man would tell a lie against the Messenger of Allah ﷺ? All but one of them gave the view up. The tellings differ over which verses were recited, and they share an outline: a man with a verse in his hand, a Companion who heard him and answered, and a mind that changed. What the praised station is belongs to the article on 17:78 and 17:79, and who comes out of the Fire, in the words of another hadith, to the article on 2:80.",
+            "bn": "ফেরার পথে দলটি নিজেদের মধ্যে কথা বলল। তোমরা কি মনে করো, এই বৃদ্ধ মানুষটি আল্লাহর রাসূল ﷺ-এর নামে মিথ্যা বলবেন? একজন বাদে সবাই সেই মত ছেড়ে দিল। কোন আয়াত পড়া হয়েছিল, তা নিয়ে বর্ণনাগুলো আলাদা, কিন্তু ছবিটা একই ধাঁচের: আয়াত হাতে এক মানুষ, এক সাহাবী যিনি তাঁর কথা শুনে জবাব দিলেন, তারপর মত বদল। মাকামে মাহমুদ কী, সে আলোচনা আছে ১৭:৭৮ ও ১৭:৭৯ আয়াতের লেখায়। আগুন থেকে কারা বেরোবে, আরেকটি হাদীসের ভাষায়, তা আছে ২:৮০ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Argument That Was a Prayer",
+          "bn": "দলিল নয়, আসলে দোয়া"
+        },
+        "p": [
+          {
+            "en": "Ibn 'Abbas's advice also fits one of the verses Yazid raised in Muslim's narration. He quoted 3:192 as proof about other people's end. Read what stands above it, and the words turn out to be a prayer. In 3:191 those who remember Allah standing, sitting and on their sides say: our Lord, You did not create this aimlessly; exalted are You, so protect us from the punishment of the Fire. Verse 3:192 is their next sentence. They are not deciding who is disgraced. They are asking not to be. This comparison is ours, not a commentator's.",
+            "bn": "মুসলিমের বর্ণনায় ইয়াযীদ যে আয়াতগুলো তুলেছিলেন, তার একটির বেলাতেও ইবন আব্বাস (রাঃ)-এর পরামর্শ খাটে। ৩:১৯২ তিনি এনেছিলেন অন্য মানুষের পরিণামের দলিল হিসেবে। অথচ উপরের আয়াত থেকে পড়লে দেখা যায়, কথাগুলো দোয়া। ৩:১৯১ আয়াতে যারা দাঁড়িয়ে, বসে ও শুয়ে আল্লাহকে স্মরণ করে, তারা বলে: হে আমাদের রব, আপনি এসব অনর্থক সৃষ্টি করেননি, আপনি পবিত্র, তাই আমাদের আগুনের শাস্তি থেকে বাঁচান। ৩:১৯২ তাদেরই পরের কথা। কে লাঞ্ছিত হবে, সে রায় তারা দিচ্ছে না। নিজেরা যেন না হয়, সেটাই চাইছে। এই তুলনা আমাদের, কোনো তাফসীরকারের নয়।"
+          },
+          {
+            "en": "The habit helps in smaller matters too. A verse often reaches us as a single line, on a screen or in a quarrel, with the people it speaks of left behind. Before agreeing with it, sending it on or being crushed by it, open the passage, read what is above, and see who they are. By his own account Yazid knew the Qur'an by heart, and he still needed someone to send him back one verse. The article on 9:5 comes to the same discipline from another side.",
+            "bn": "ছোটখাটো বিষয়েও এ অভ্যাস কাজে দেয়। আয়াত অনেক সময় আমাদের কাছে আসে মোবাইলের পর্দায় বা তর্কের মাঝে একটিমাত্র বাক্য হয়ে, কাদের কথা বলা হচ্ছে তা পেছনে ফেলে। মেনে নেওয়ার আগে, কাউকে পাঠানোর আগে, কিংবা ভেঙে পড়ার আগে পুরো অংশটা খুলুন। উপরেরটুকু পড়ুন, দেখুন 'তারা' কারা। ইয়াযীদের নিজের কথাতেই কুরআন তাঁর মুখস্থ ছিল, তবু তাঁকেও এক আয়াত পেছনে পাঠাতে হয়েছিল। ৯:৫ আয়াতের লেখা অন্য দিক থেকে এই একই অভ্যাসের কথায় পৌঁছায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Our Door Is Still Open",
+          "bn": "আমাদের দরজা এখনো খোলা"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: the state, on the Day of Resurrection, of those who disbelieved, which is where at-Tabari and as-Sa'di both place it. It licenses nothing against any living person or community. It gives no one the right to name who will be in the Fire, and neither Companion used it so. Asked about it, they said whom the words speak of, and they named no one. How anyone alive today will meet Allah is not known to us, and while a person lives the way back to Him stays open.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি যাদের কথা বলে, শুধু তাদেরই কথা বলে: কিয়ামতের দিন যারা কুফরী করেছে তাদের অবস্থা। তাবারী ও সাদী দুজনেই কথাটা সেখানে রাখেন। জীবিত কোনো মানুষ বা জনগোষ্ঠীর বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। কে আগুনে যাবে, তার নাম বলার অধিকারও কাউকে দেয় না। দুই সাহাবীর কেউই আয়াতটি সেভাবে ব্যবহার করেননি। তাঁরা শুধু বলেছেন কথাটা কাদের নিয়ে, কারও নাম নেননি। আজ যে বেঁচে আছে, সে কোন অবস্থায় আল্লাহর সামনে দাঁড়াবে আমরা জানি না। যত দিন সে বেঁচে আছে, তাঁর কাছে ফেরার পথ খোলা।"
+          },
+          {
+            "en": "Nor do the Companions' answers make sin small. Jabir said that Allah holds people in the Fire for their sins as long as He wills, and the hope of coming out is no reason to go in. What the verse leaves a reader with is timing. As-Sa'di says of that Day that the occasion for ransom has passed; today it has not. Wanting to leave what is wrong does nothing there, and it does a great deal here. Leave one wrong, give back what was taken, and say with the people of 25:65: our Lord, avert from us the punishment of Hell.",
+            "bn": "আবার সাহাবীদের জবাব গুনাহকে ছোটও করে না। জাবির (রাঃ) বলেছিলেন, গুনাহের কারণে আল্লাহ যত দিন চান মানুষকে আগুনে আটকে রাখেন। একদিন বেরোনো যাবে, এই আশা ভেতরে ঢোকার কারণ হতে পারে না। পাঠকের জন্য এ আয়াতে আছে সময়ের কথা। সাদী সেই দিন সম্পর্কে বলেন, মুক্তিপণের সুযোগ পেরিয়ে গেছে। আজ তা পেরোয়নি। অন্যায় থেকে বেরোতে চাওয়া সেখানে কোনো কাজে আসে না, এখানে অনেক কাজে আসে। একটা অন্যায় ছেড়ে দিন, যার হক নিয়েছেন তাকে ফিরিয়ে দিন, আর ২৫:৬৫ আয়াতের মানুষদের সঙ্গে বলুন: হে আমাদের রব, আমাদের থেকে জাহান্নামের শাস্তি দূরে সরিয়ে দিন।"
+          }
+        ]
+      }
+    ]
+  },
   "5:38": {
     "sections": [
       {
