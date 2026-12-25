@@ -5123,6 +5123,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "21:71": {
+    "sections": [
+      {
+        "h": {
+          "en": "Rescued Toward Somewhere",
+          "bn": "উদ্ধার, এক ঠিকানার দিকে"
+        },
+        "p": [
+          {
+            "en": "Wa-najjaynahu wa-Lutan: and We delivered him, and Lut. The fire has already turned cool (21:69), and the plot against Ibrahim (AS) has fallen back on its makers (21:70). Now the story moves. At-Tabari fills in what the two were delivered from: their enemies, Nimrod and his people, and the land of Iraq. Ibrahim parted from his people and their religion, he adds, and emigrated to ash-Sham. Ibn Kathir joins the two rescues in a single sentence: Allah kept him safe from his people's fire, and brought him out from among them as an emigrant.",
+            "bn": "ওয়া নাজ্জাইনাহু ওয়া লূতা: আর আমি তাঁকে ও লূতকে উদ্ধার করলাম। আগুন আগেই শীতল হয়ে গেছে (২১:৬৯)। ইবরাহীম (আঃ)-এর বিরুদ্ধে আঁটা চক্রান্ত ফিরে গেছে চক্রান্তকারীদেরই ঘাড়ে (২১:৭০)। এবার কাহিনি পথে নামে। দুজন কার হাত থেকে উদ্ধার পেলেন, তা খুলে বলেন তাবারী: তাঁদের শত্রু নমরূদ ও তার জাতির হাত থেকে, ইরাকের ভূমি থেকে। তিনি আরও বলেন, ইবরাহীম নিজের জাতি ও তাদের ধর্ম থেকে আলাদা হয়ে শামে হিজরত করেন। ইবন কাসীর দুই উদ্ধারকে এক বাক্যে বাঁধেন: আল্লাহ তাঁকে জাতির আগুন থেকে নিরাপদ রাখলেন, আর তাদের মাঝখান থেকে মুহাজির করে বের করে আনলেন।"
+          },
+          {
+            "en": "The verse has a direction that other rescues in this surah do not. Of Lut's later rescue it is said from what: from the town that did foul deeds (21:74). Of Nuh (AS) the same: from the great distress (21:76). Here the word is ila, to: delivered to the land which We blessed for the worlds. What lay behind them the reader recalls from the verses before. What this verse names is where they were being taken, and what Allah had placed there.",
+            "bn": "এ সূরার অন্য উদ্ধারগুলোতে যা নেই, এ আয়াতে তা আছে: একটা গন্তব্য। লূত (আঃ)-এর পরের উদ্ধারের বেলায় বলা হয়েছে কোথা থেকে: যে জনপদ নোংরা কাজ করত, সেখান থেকে (২১:৭৪)। নূহ (আঃ)-এর বেলাতেও তা-ই: মহাসংকট থেকে (২১:৭৬)। এখানে শব্দটা ইলা, অর্থাৎ দিকে। উদ্ধার সেই ভূমির দিকে, যাতে আমি বিশ্ববাসীর জন্য বরকত রেখেছি। পেছনে কী পড়ে রইল, পাঠক তা আগের আয়াতগুলো থেকে মনে করে নেন। এ আয়াত বলে, তাঁদের কোথায় নেওয়া হচ্ছিল, আর আল্লাহ সেখানে কী রেখেছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lut, Who Believed and Left",
+          "bn": "লূত ঈমান আনলেন, সঙ্গেও গেলেন"
+        },
+        "p": [
+          {
+            "en": "Another name stands in the verse, and as-Sa'di explains why. Of his people, none had believed in Ibrahim except Lut (AS), said to be his brother's son, and so Allah delivered him too. He then cites the Qur'an's own words: I am emigrating to my Lord (29:26). Al-Qurtubi gives the kinship from Ibn 'Abbas (RA): Ibrahim was his uncle. Al-Muyassar needs only a phrase: Lut, who believed in him. His own gifts come in 21:74, and the reflection on 26:161 follows his later life as an emigrant.",
+            "bn": "আয়াতে আরেকটি নাম আছে। কেন আছে, সা'দী তা বুঝিয়ে দেন। নিজের জাতির মধ্যে লূত (আঃ) ছাড়া আর কেউ ইবরাহীম (আঃ)-এর উপর ঈমান আনেনি। বলা হয়, তিনি ছিলেন তাঁর ভাইয়ের ছেলে। তাই আল্লাহ তাঁকেও উদ্ধার করলেন। এরপর সা'দী কুরআনের নিজের কথাটিই তুলে আনেন: আমি আমার রবের দিকে হিজরত করছি (২৯:২৬)। আত্মীয়তার কথাটি কুরতুবী আনেন ইবন আব্বাস (রাঃ) থেকে: ইবরাহীম ছিলেন তাঁর চাচা। মুয়াসসারের লাগে মাত্র একটুখানি কথা: লূত, যিনি তাঁর উপর ঈমান এনেছিলেন। তাঁর নিজের প্রাপ্তির কথা আসে ২১:৭৪ আয়াতে, আর পরের মুহাজির জীবনের কথা আছে ২৬:১৬১ আয়াতের লেখায়।"
+          },
+          {
+            "en": "Al-Baghawi, quoting Ibn Ishaq, counts differently. When they saw what Allah had done with the fire, some men of his people answered Ibrahim, though in fear of Nimrod and his chiefs; Lut believed in him, and so did Sarah. She was, Ibn Ishaq says, the daughter of Ibrahim's uncle. At-Tabari also has another account of her family, but Ibn Kathir calls it gharib, strange, so it is left aside here. What Ibn Ishaq's telling keeps in view is her faith: she believed, and she took the road with him.",
+            "bn": "বাগাভী ইবন ইসহাকের যে বর্ণনা আনেন, তাতে হিসাবটা অন্য রকম। আগুন নিয়ে আল্লাহ যা করলেন তা দেখে জাতির কিছু লোক ইবরাহীমের ডাকে সাড়া দিয়েছিল, তবে নমরূদ ও তার সর্দারদের ভয়ে ভয়ে। লূত ঈমান আনলেন, সারাহও আনলেন। ইবন ইসহাক বলেন, তিনি ছিলেন ইবরাহীমের চাচার মেয়ে। তাঁর পরিবার নিয়ে তাবারীতে আরেকটি বর্ণনাও আছে। তবে ইবন কাসীর সেটিকে বলেছেন গরীব, মানে অচেনা ধরনের, তাই এখানে তা তোলা হলো না। ইবন ইসহাকের বর্ণনায় চোখে পড়ে তাঁর ঈমান: তিনি ঈমান আনলেন, আর ইবরাহীমের সঙ্গে পথেও বেরোলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Stages on Ibn Ishaq's Map",
+          "bn": "ইবন ইসহাকের বলা মনজিলগুলো"
+        },
+        "p": [
+          {
+            "en": "The verse gives the end of the road, not its stages. Those come from Ibn Ishaq, whose account at-Tabari and al-Baghawi both carry. Ibrahim set out, emigrating to his Lord, with Lut and Sarah; al-Baghawi's version names the starting point, Kutha in Iraq. He stopped at Harran as long as Allah willed, left it for Egypt, and from Egypt went to ash-Sham. He settled at as-Sab' in the land of Filastin, the open country of ash-Sham, and Lut at al-Mu'tafika, a day and a night away or less.",
+            "bn": "আয়াত পথের শেষটা বলে, মাঝের মনজিলগুলো বলে না। সেগুলো পাওয়া যায় ইবন ইসহাকের বর্ণনায়, যা তাবারী ও বাগাভী দুজনেই এনেছেন। ইবরাহীম (আঃ) তাঁর রবের দিকে হিজরত করে বের হলেন, সঙ্গে লূত ও সারাহ। শুরুর জায়গাটার নাম আছে বাগাভীর বর্ণনায়: ইরাকের কূসা। হাররানে থামলেন, আল্লাহ যত দিন চাইলেন তত দিন থাকলেন। সেখান থেকে মিসর, মিসর থেকে শাম। তিনি ঘর বাঁধলেন ফিলিস্তিনের আস-সাব' এলাকায়, যা শামের খোলা প্রান্তর। লূত উঠলেন মু'তাফিকায়, এক দিন এক রাতের পথ, কিংবা তার চেয়েও কম।"
+          },
+          {
+            "en": "This is a historian's report, not a verse, but one clause in it says why anyone would take such a road. Ibrahim went out, Ibn Ishaq says, seeking to flee with his religion and to be safe in worshipping his Lord. Better soil and an easier life are not mentioned. The Qur'an records the same intent in the words I am emigrating to my Lord (29:26), and in Ibrahim's own: I am going to my Lord; He will guide me (37:99). The land is where he arrived. But it was to his Lord, he said, that he was going.",
+            "bn": "এটা একজন ইতিহাসবিদের বর্ণনা, কুরআনের আয়াত নয়। তবে এমন পথে মানুষ কেন নামে, তা এর একটি কথায় ধরা পড়ে। ইবন ইসহাক বলেন, ইবরাহীম বেরিয়েছিলেন নিজের দ্বীন নিয়ে সরে যেতে, আর নিরাপদে রবের ইবাদত করতে। উর্বর জমি বা আরামের জীবনের কথা সেখানে নেই। একই ইচ্ছা কুরআনেও আছে এই কথায়: আমি আমার রবের দিকে হিজরত করছি (২৯:২৬)। আছে ইবরাহীমের নিজের মুখেও: আমি আমার রবের দিকে চললাম, তিনি আমাকে পথ দেখাবেন (৩৭:৯৯)। ভূমিটা তাঁর পৌঁছানোর জায়গা। কিন্তু তিনি বলেছিলেন, তিনি যাচ্ছেন তাঁর রবের দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Naming the Blessed Land",
+          "bn": "বরকতময় ভূমিটির নাম কী"
+        },
+        "p": [
+          {
+            "en": "The verse does not name the land, and the early readers asked which it was. Most answers in at-Tabari are a single word, ash-Sham, greater Syria: so say Ubayy ibn Ka'b (RA), al-Hasan, Qatada, Ibn Jurayj and Ibn Zayd in his chains. At-Tabari himself, al-Qurtubi, al-Baghawi, as-Sa'di and al-Muyassar explain the verse that way, and Ibn Kathir adds, to the sacred land within it. Ma'arif al-Qur'an has the peaceful land of Syria, where Allah's bounties were in abundance. Other verses speak of blessed land too (7:137, 17:1, 21:81, 34:18), or of the holy land (5:21), and the reflections there keep those debates.",
+            "bn": "ভূমির নাম আয়াতে নেই, তাই প্রথম যুগ থেকেই প্রশ্নটা উঠেছে। তাবারীর আনা বেশির ভাগ জবাব এক শব্দের: শাম, অর্থাৎ বৃহত্তর সিরিয়া। তাঁর সনদগুলোতে এ কথা বলেন উবাই ইবন কা'ব (রাঃ), হাসান, কাতাদা, ইবন জুরাইজ ও ইবন যায়দ। তাবারী নিজে, কুরতুবী, বাগাভী, সা'দী আর মুয়াসসারও আয়াতের ব্যাখ্যা করেন এভাবেই। ইবন কাসীর যোগ করেন, শামের ভেতরের পবিত্র ভূমির দিকে। মাআরিফুল কুরআন বলে, সিরিয়ার শান্ত ভূমি, যেখানে আল্লাহর নেয়ামত ছিল অঢেল। বরকত দেওয়া ভূমির কথা আরও আয়াতে আছে (৭:১৩৭, ১৭:১, ২১:৮১, ৩৪:১৮), পবিত্র ভূমির কথা আছে ৫:২১ আয়াতে। সেসব আলোচনা ওই আয়াতগুলোর লেখাতেই থাকল।"
+          },
+          {
+            "en": "Others looked elsewhere. A report from Ibn 'Abbas (RA), through al-'Awfi, says Makkah, and takes its proof from the Qur'an: the first House set down for people was the one at Bakka, blessed and a guidance for the worlds (3:96). Both ideas of our verse are there, the blessing and the worlds. Ibn Kathir records Ka'b al-Ahbar's answer, Harran. Al-Qurtubi also has Makkah from Ibn 'Abbas, then two views under it is said: Bayt al-Maqdis, since Allah sent most of the prophets from it and it is fertile, with sweet water; and Egypt.",
+            "bn": "অন্য জবাবও আছে। আওফীর সূত্রে ইবন আব্বাস (রাঃ) থেকে একটি বর্ণনা বলে, ভূমিটি মক্কা। প্রমাণও দেয় কুরআন থেকেই: মানুষের জন্য স্থাপিত প্রথম ঘর বাক্কায়, যা বরকতময় এবং বিশ্ববাসীর জন্য হিদায়াত (৩:৯৬)। এ আয়াতের দুটি কথাই সেখানে আছে, বরকত আর বিশ্ববাসী। ইবন কাসীর কা'ব আল-আহবারের জবাবটিও লিখে রাখেন: হাররান। কুরতুবীও ইবন আব্বাস থেকে মক্কার কথা আনেন। তারপর 'বলা হয়েছে' বলে আরও দুটি মত দেন। প্রথমটি বাইতুল মাকদিস, কারণ আল্লাহ বেশির ভাগ নবীকে সেখান থেকেই পাঠিয়েছেন, আর জায়গাটি উর্বর, পানিও মিঠা। অন্যটি মিসর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Two Men Could Settle",
+          "bn": "দুজনেরই ঠিকানা হয় যেখানে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does not leave the question open here. He chooses ash-Sham and says why. None of the people of knowledge, he writes, disputes that Ibrahim's emigration from Iraq was to ash-Sham, and that he lived there in the days of his life. He did come to Makkah; he built the House, and settled his son Isma'il there with his mother Hajar. But he did not stay there or take it as a homeland for himself, and neither did Lut.",
+            "bn": "তাবারী এখানে প্রশ্নটা খোলা রাখেন না। তিনি শামকে বেছে নেন, কারণটাও বলেন। তিনি লেখেন, আলেমদের কারও এ নিয়ে দ্বিমত নেই যে ইরাক থেকে ইবরাহীম (আঃ)-এর হিজরত ছিল শামের দিকে, আর জীবনের দিনগুলো তিনি সেখানেই কাটিয়েছেন। মক্কায় তিনি এসেছিলেন ঠিকই। সেখানে কাবাঘর নির্মাণ করেছেন, ছেলে ইসমাঈল (আঃ)-কে তাঁর মা হাজেরার সঙ্গে সেখানে বসত করিয়েছেন। কিন্তু নিজে সেখানে থেকে যাননি, মক্কাকে নিজের বাসভূমিও বানাননি। লূতও না।"
+          },
+          {
+            "en": "The last words carry the argument. The verse says Allah delivered two men to this land, so whichever land is meant must suit them both. Makkah belongs to Ibrahim's story, but at-Tabari finds no home there for Lut. This is how he answers the report from Ibn 'Abbas: he records it with its verse, then sets beside it the emigration that scholars do not dispute, and adds that Lut did not make Makkah his home either. The other reading keeps its name and its proof on the page. Nor does this lower Makkah, whose blessing 3:96 states outright.",
+            "bn": "যুক্তির জোরটা শেষ কথাটুকুতে। আয়াত বলছে, আল্লাহ দুজন মানুষকে এই ভূমিতে পৌঁছে দিয়েছেন। তাই যে ভূমির কথাই ভাবা হোক, তা দুজনের সঙ্গেই মিলতে হবে। মক্কা ইবরাহীমের কাহিনির অংশ, কিন্তু তাবারী সেখানে লূতের কোনো ঠিকানা পান না। ইবন আব্বাস থেকে আসা বর্ণনাটির জবাব তিনি এভাবেই দেন: আগে সেটি তার আয়াতসহ লিখে রাখেন, তারপর পাশে বসান সেই হিজরতের কথা, যা নিয়ে আলেমদের দ্বিমত নেই। সঙ্গে বলেন, লূতও মক্কাকে নিজের বাসভূমি বানাননি। অন্য মতটির নাম আর প্রমাণ দুটোই পাতায় থেকে যায়। এতে মক্কার মর্যাদাও কমে না। তার বরকতের কথা ৩:৯৬ আয়াতে সোজাসুজি বলা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Good That Stays Put",
+          "bn": "যে কল্যাণ জায়গা ছাড়ে না"
+        },
+        "p": [
+          {
+            "en": "What does it mean for a land to be blessed? Al-Qurtubi goes to the word. Baraka, he says, is the staying of good, and from it comes baraka al-ba'ir, said of a camel when it keeps to its place and does not leave it. The image is worth keeping. Blessing in this sense is not a sudden plenty that comes with a season and goes with it. It is good that has settled down, and is still there when the traveller comes back.",
+            "bn": "ভূমিতে বরকত থাকা মানে কী? কুরতুবী শব্দটার গোড়ায় যান। তিনি বলেন, বরকত মানে কল্যাণের টিকে থাকা। উটের বেলায় যে বলা হয় বারাকাল বাঈর, কথাটা এখান থেকেই: উট নিজের জায়গা ধরে আছে, নড়ছে না। ছবিটা মনে রাখার মতো। এই অর্থে বরকত হঠাৎ আসা এমন প্রাচুর্য নয়, যা মৌসুমের সঙ্গে এসে মৌসুমের সঙ্গেই মিলিয়ে যায়। এ হলো থিতু হয়ে বসা কল্যাণ। মুসাফির ফিরে এসেও তাকে সেখানেই পায়।"
+          },
+          {
+            "en": "What settled there? Al-Baghawi lists fertility, many trees, fruits and rivers, and adds that most of the prophets were sent from it. Al-Qurtubi gives the same two reasons and calls the land ma'adin al-anbiya', the source-places of the prophets. Ma'arif al-Qur'an sorts it into inward blessing, the many prophets born there, and outward, its moderate climate, greenery and streams. As-Sa'di adds that Allah chose it as the place of emigration for His close friend, and that it holds Bayt al-Maqdis, one of His three sacred houses. On his reading, part of the land's honour is the very journey this verse tells.",
+            "bn": "সেখানে থিতু হয়েছিল কী? বাগাভী গোনেন উর্বরতা, প্রচুর গাছপালা, ফল আর নদী। সঙ্গে যোগ করেন, বেশির ভাগ নবী সেখান থেকেই প্রেরিত। কুরতুবীও এই দুটি কারণই বলেন, আর ভূমিটিকে বলেন মাআদিনুল আম্বিয়া, নবীদের উৎসভূমি। মাআরিফুল কুরআন একে দুই ভাগ করে। ভেতরের বরকত হলো, বহু নবীর জন্ম সেখানে। বাইরের বরকত নাতিশীতোষ্ণ আবহাওয়া, সবুজ আর স্রোতধারা। সা'দী যোগ করেন, আল্লাহ এ ভূমিকে তাঁর খলীলের হিজরতের জায়গা হিসেবে বেছে নিয়েছেন, আর তাঁর তিনটি পবিত্র ঘরের একটি, বাইতুল মাকদিস, এখানেই। তাঁর ব্যাখ্যায় এ ভূমির মর্যাদার এক অংশ তাই সেই সফরটাই, যার কথা এ আয়াত বলছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Quraysh Were Meant to Hear",
+          "bn": "কুরাইশের কানে এই কাহিনি"
+        },
+        "p": [
+          {
+            "en": "Why tell Quraysh this story? At-Tabari answers under this very verse. It is a reminder from Allah, he says, to the people of Muhammad ﷺ: in worshipping idols, and in hurting him for forbidding it and for calling them to worship Allah sincerely, they had taken the road of the enemies of their father Ibrahim. And Muhammad ﷺ, in turning from the idols, in his sincere worship, in his call and in his patience with what he met from them, was walking the way of his father Ibrahim.",
+            "bn": "কুরাইশকে এ কাহিনি শোনানো কেন? তাবারী এ আয়াতের নিচেই জবাব দেন। তিনি বলেন, মুহাম্মাদ ﷺ-এর জাতিকে আল্লাহ এর মাধ্যমে মনে করিয়ে দিচ্ছেন, তারা তাদের পিতা ইবরাহীমের শত্রুদের পথেই হাঁটছে। তারা মূর্তির পূজা করে। আর মুহাম্মাদ ﷺ তাতে বাধা দেন, একনিষ্ঠভাবে আল্লাহর ইবাদতের দিকে ডাকেন বলে তাঁকে কষ্ট দেয়। অন্যদিকে মূর্তি থেকে মুখ ফিরিয়ে, একনিষ্ঠ ইবাদতে, মানুষকে ডাকায় আর তাদের দেওয়া কষ্টে সবর করে মুহাম্মাদ ﷺ হাঁটছেন তাঁর পিতা ইবরাহীমের পথে।"
+          },
+          {
+            "en": "Then a promise comes out of the story. Allah would bring him out from among them, at-Tabari writes, as He brought Ibrahim out from among his people, when they persisted in their error, to his place of emigration in ash-Sham. By this Allah consoled His Prophet ﷺ for the harm he met, and let him know that He would deliver him as He delivered his father. Read that way, two emigrations stand in these eight words. One has been told. The other is still a promise.",
+            "bn": "এরপর কাহিনির ভেতর থেকে বেরিয়ে আসে একটা আশ্বাস। তাবারী লেখেন, ইবরাহীমের জাতি যখন গোমরাহিতে অটল থাকল, আল্লাহ তাঁকে তাদের মাঝখান থেকে বের করে শামে তাঁর হিজরতের জায়গায় নিয়ে গেলেন। মুহাম্মাদ ﷺ-কেও তিনি সেভাবেই বের করে আনবেন। এ কথা দিয়ে আল্লাহ তাঁর নবী ﷺ-কে জাতির দেওয়া কষ্টে সান্ত্বনা দিলেন, আর জানিয়ে দিলেন যে পিতা ইবরাহীমের মতো তাঁকেও তিনি উদ্ধার করবেন। এভাবে পড়লে আটটি শব্দে দুটি হিজরত দেখা যায়। একটির কাহিনি বলা হয়ে গেছে। অন্যটি তখনো প্রতিশ্রুতি।"
+          },
+          {
+            "en": "One detail of at-Tabari's wording is easy to pass over. He calls Ibrahim the father of Quraysh, and in the same passage the father of Muhammad ﷺ. Both sides share the man. What parts them, in his reading, is the road each is walking. An honoured ancestor does not settle where a person stands in the story; what they worship does, and how they treat the one who calls them to Allah.",
+            "bn": "তাবারীর কথার একটা খুঁটিনাটি সহজেই চোখ এড়িয়ে যায়। একই আলোচনায় তিনি ইবরাহীমকে বলেন কুরাইশের পিতা, আবার বলেন মুহাম্মাদ ﷺ-এরও পিতা। মানুষটি দুই পক্ষেরই। তাঁর ব্যাখ্যায় দুই পক্ষ আলাদা হয় পথের কারণে, কে কোন পথে হাঁটছে। সম্মানিত পূর্বপুরুষ থাকলেই ঠিক হয়ে যায় না, কাহিনিতে কে কোথায় দাঁড়িয়ে। সেটা ঠিক করে দেয়, সে কার ইবাদত করে, আর যে তাকে আল্লাহর দিকে ডাকে তার সঙ্গে কেমন আচরণ করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Blessing Meant for All",
+          "bn": "বরকত যখন সবার জন্য"
+        },
+        "p": [
+          {
+            "en": "The verse ends on a wide word: lil-'alamin, for the worlds. It does not say blessed for Ibrahim, or for those who lived there. Ma'arif al-Qur'an draws this out: the bounties were abundant not only for the locals but for the people of the world. The same word closes two other verses of this surah. Maryam and her son were made a sign for the worlds (21:91), and the Prophet ﷺ was sent as a mercy to the worlds (21:107). A land, a mother and child, a messenger: each given in one place, and meant for everyone.",
+            "bn": "আয়াত শেষ হয় একটা প্রশস্ত শব্দে: লিল আলামীন, বিশ্ববাসীর জন্য। ইবরাহীমের জন্য বরকত, কিংবা সেখানকার বাসিন্দাদের জন্য বরকত, এমন বলা হয়নি। মাআরিফুল কুরআন কথাটা খুলে দেয়: সেখানকার অঢেল নেয়ামত শুধু স্থানীয়দের জন্য ছিল না, ছিল সারা দুনিয়ার মানুষের জন্য। এ সূরার আরও দুটি আয়াত একই শব্দে শেষ হয়। মারইয়াম ও তাঁর ছেলেকে করা হলো বিশ্ববাসীর জন্য নিদর্শন (২১:৯১), আর নবী ﷺ-কে পাঠানো হলো বিশ্ববাসীর জন্য রহমত করে (২১:১০৭)। এক ভূমি, এক মা ও তাঁর ছেলে, একজন রাসূল: দেওয়া হলো এক জায়গায়, কিন্তু সবার জন্য।"
+          },
+          {
+            "en": "That breadth also sets a limit for this page. The verse describes only what it describes: two prophets brought away from a people who had tried to burn one of them. It licenses nothing against any living person or community, it makes no one today a stand-in for Nimrod's people, and the old place names in the commentaries mark the stages of one ancient journey, not a claim for or against anyone's land or border.",
+            "bn": "এই প্রশস্ততা এ লেখার একটা সীমাও টেনে দেয়। আয়াত শুধু তা-ই বর্ণনা করে, যা তাতে আছে: দুই নবীকে সরিয়ে আনা হলো এমন এক জাতির কাছ থেকে, যারা তাঁদের একজনকে পুড়িয়ে মারতে চেয়েছিল। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। আজকের কাউকে নমরূদের জাতির জায়গায় বসানোর অধিকারও দেয় না। আর তাফসীরে আসা পুরোনো জায়গার নামগুলো প্রাচীন এক সফরের মনজিল মাত্র, কারও ভূমি বা সীমানার পক্ষে বা বিপক্ষে কোনো দাবি নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Faith Needs a Road",
+          "bn": "ঈমান যখন পথ খোঁজে"
+        },
+        "p": [
+          {
+            "en": "The commentaries set some narrations about ash-Sham beside this verse. Al-Baghawi gives one from 'Abdullah ibn 'Amr (RA), through Shahr ibn Hawshab, on later emigration and the place Ibrahim emigrated to; Abu Dawud has it too (2482). At-Tabari gives another, on armies in three lands, with only the words it was mentioned to us; Abu Dawud has a narration on that subject (2483). No grading comes with either in the texts read here, and no commentary attaches to the verse a hadith it calls sound. So these are named and not quoted, and nothing on this page rests on them.",
+            "bn": "শাম নিয়ে কিছু বর্ণনাও তাফসীরগুলো এ আয়াতের পাশে রাখে। একটি আনেন বাগাভী, আবদুল্লাহ ইবন আমর (রাঃ) থেকে শাহর ইবন হাওশাবের সূত্রে। বিষয় পরের যুগের হিজরত আর ইবরাহীমের হিজরতের জায়গা। আবু দাউদেও এটি আছে (২৪৮২)। তাবারী আনেন আরেকটি, তিনটি দেশের সেনাদল নিয়ে, শুধু 'আমাদের কাছে উল্লেখ করা হয়েছে' বলে। এ বিষয়ে আবু দাউদেও একটি বর্ণনা আছে (২৪৮৩)। এখানে পড়া লেখাগুলোতে এগুলোর কোনো মান উল্লেখ নেই। কোনো তাফসীরই এ আয়াতের সঙ্গে সহীহ বলে কোনো হাদীস যুক্ত করেনি। তাই শুধু নামটুকু নেওয়া হলো, কথাগুলো উদ্ধৃত করা হলো না। এ লেখার কিছুই এগুলোর উপর দাঁড়িয়ে নেই।"
+          },
+          {
+            "en": "What can a reader who is not asked to cross a desert do with this? The verse sets no rule about who must leave and who should stay. Still, there is a measure in the story. Ibrahim wanted, as Ibn Ishaq tells it, to keep his religion and to worship in safety. Any move of ours, a job, a city, a circle of friends, can be held up to that: will my worship be safer there, or easier to lose? And when someone has left much behind for their faith, we can be to them what Lut was: company.",
+            "bn": "যাকে মরুভূমি পাড়ি দিতে বলা হয়নি, সে এ আয়াত নিয়ে কী করবে? কে ছেড়ে যাবে আর কে থেকে যাবে, সে নিয়ম এ আয়াত দেয় না। তবু কাহিনিতে একটা মাপকাঠি আছে। ইবন ইসহাকের বর্ণনায় ইবরাহীম চেয়েছিলেন নিজের দ্বীন বাঁচাতে আর নিরাপদে ইবাদত করতে। আমাদের যেকোনো বদল, চাকরি, শহর কিংবা বন্ধুদের মহল, এই প্রশ্নের সামনে রাখা যায়: সেখানে আমার ইবাদত কি আরও নিরাপদ থাকবে, নাকি সহজে হারিয়ে যাবে? আর কেউ যখন ঈমানের জন্য অনেক কিছু পেছনে ফেলে আসে, আমরা তার জন্য তা-ই হতে পারি, যা লূত (আঃ) ছিলেন: সঙ্গী।"
+          },
+          {
+            "en": "And the verb stays with Allah. Ibrahim walked, stopped and set out again; the verse gathers all of it into We delivered. He brought them to a land He Himself had blessed. Someone who has left a thing for His sake may not see the new ground yet. The verse does not promise them a particular place. It shows them Who does the bringing, and leaves them free to ask Him for good that stays.",
+            "bn": "আর উদ্ধার করার কাজটা আল্লাহরই থাকে। ইবরাহীম হেঁটেছেন, থেমেছেন, আবার বেরিয়েছেন। আয়াত সবটুকু এক কথায় ধরে: আমি উদ্ধার করলাম। তাঁদের তিনি নিয়ে গেলেন এমন ভূমিতে, যাতে বরকত রেখেছিলেন তিনি নিজেই। যে তাঁর জন্য কিছু ছেড়ে এসেছে, নতুন মাটি সে হয়তো এখনো দেখতে পাচ্ছে না। নির্দিষ্ট কোনো জায়গার প্রতিশ্রুতি আয়াত তাকে দেয় না। দেখিয়ে দেয়, পৌঁছে দেন কে। আর তাঁর কাছে এমন কল্যাণ চাওয়ার পথ খোলা রাখে, যা এসে থেকে যায়।"
+          }
+        ]
+      }
+    ]
+  },
   "21:72": {
     "sections": [
       {

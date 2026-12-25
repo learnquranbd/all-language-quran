@@ -63033,6 +63033,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Even with troubles of your own, look to the edge of the crowd. Ask the one left waiting what is wrong, and listen to the answer.",
     "lessonBn": "নিজের কষ্ট থাকলেও ভিড়ের কিনারায় একবার তাকান। যে অপেক্ষায় পড়ে আছে, তাকে জিজ্ঞেস করুন কী হয়েছে, আর তার জবাবটা মন দিয়ে শুনুন।"
+  },
+  "21:71": {
+    "reflectionEn": "They had tried to burn him, and soon we are told where he was taken. Not only out of danger, but to somewhere: a land Allah had blessed, and blessed for all the worlds. One man is named beside him, one who believed. Home was behind them and the road was long, yet the verse does not say they escaped. It says, We delivered them. When I have to leave something for the sake of my faith, a place, a habit, a circle of friends, I see mostly what I am losing. This verse asks me to look the other way. Who is bringing me out, and what good might He have settled where I have not yet arrived? And whose company will I keep on that road?",
+    "reflectionBn": "তারা তাঁকে পুড়িয়ে মারতে চেয়েছিল। তার একটু পরেই আমাদের বলা হয়, তাঁকে কোথায় নিয়ে যাওয়া হলো। শুধু বিপদ থেকে বের করে আনা নয়, একটা ঠিকানায় পৌঁছে দেওয়া: এমন ভূমি, যাতে আল্লাহ বরকত রেখেছেন, আর রেখেছেন সারা বিশ্ববাসীর জন্য। তাঁর পাশে নাম এসেছে একজনের, যিনি ঈমান এনেছিলেন। ঘর পড়ে রইল পেছনে, সামনে লম্বা পথ। তবু আয়াত বলে না যে তাঁরা পালিয়ে বাঁচলেন। বলে, আমি তাঁদের উদ্ধার করলাম। ঈমানের জন্য আমাকে যখন কিছু ছাড়তে হয়, কোনো জায়গা, কোনো অভ্যাস, কোনো বন্ধুমহল, তখন চোখে পড়ে শুধু কী হারাচ্ছি। এ আয়াত আমাকে উল্টো দিকে তাকাতে বলে। কে আমাকে বের করে আনছেন? যেখানে এখনো পৌঁছাইনি, সেখানে তিনি কী কল্যাণ রেখে থাকতে পারেন? আর সেই পথে আমি কার সঙ্গ ধরে রাখব?",
+    "pointsEn": [
+      "What am I staying in, a place, a habit or a circle, that makes my worship harder, and what first step away from it could I take this week?",
+      "Looking back on a departure that hurt, can I now see any of the good Allah was bringing me toward?",
+      "Who has walked beside me for the sake of faith, and have I ever thanked them for it?",
+      "Which good in my life has quietly stayed, year after year, and do I still notice it as a blessing?",
+      "Does what I have been given stop with me, or does it reach people outside my own circle?"
+    ],
+    "pointsBn": [
+      "কোন জায়গা, অভ্যাস বা মহলে পড়ে আছি, যা আমার ইবাদতকে কঠিন করে তুলছে? সেখান থেকে সরে আসার প্রথম কোন পা-টা এ সপ্তাহেই ফেলতে পারি?",
+      "যে বিদায় একদিন কষ্ট দিয়েছিল, আজ পেছনে তাকিয়ে কি দেখতে পাই আল্লাহ আমাকে কোন কল্যাণের দিকে নিয়ে যাচ্ছিলেন?",
+      "ঈমানের খাতিরে কে আমার পাশে হেঁটেছে? তাকে কি কখনো সে জন্য ধন্যবাদ দিয়েছি?",
+      "আমার জীবনের কোন কল্যাণটা বছরের পর বছর চুপচাপ থেকে গেছে? সেটাকে কি আমি এখনো বরকত বলে খেয়াল করি?",
+      "আমাকে যা দেওয়া হয়েছে, তা কি আমার কাছে এসেই থেমে যায়, নাকি আমার মহলের বাইরের মানুষের কাছেও পৌঁছায়?"
+    ],
+    "lessonEn": "Leave what endangers your faith, trusting the One who delivers and who chooses where you arrive; keep believing company on the road, and let your blessings reach others.",
+    "lessonBn": "যা ঈমানকে বিপদে ফেলে তা ছেড়ে আসুন, ভরসা রাখুন তাঁর উপর যিনি উদ্ধার করেন আর ঠিকানাও ঠিক করেন। পথে ঈমানদারের সঙ্গ ধরে রাখুন, আর নিজের বরকত অন্যের কাছেও পৌঁছে দিন।"
   }
 };
 
