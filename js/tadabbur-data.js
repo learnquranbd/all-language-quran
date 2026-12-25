@@ -61773,6 +61773,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Be slow to judge a weakness you have never been tested with, and guard your eyes and your heart, for what dazzles you can wound you before you feel it.",
     "lessonBn": "যে পরীক্ষায় নিজে কখনো পড়েননি, তা নিয়ে অন্যের বিচার করতে তাড়াহুড়ো করবেন না। চোখ আর মন সামলে রাখুন, কারণ যা চোখ ধাঁধায়, তা টের পাওয়ার আগেই জখম করে দিতে পারে।"
+  },
+  "7:190": {
+    "reflectionEn": "They asked for a sound child, and a sound child is what they were given. The prayer was answered in its own words. Then the thanks went missing: in the very gift He had given, they set up partners for Him. The verse gives no names, and it ends in the plural, so it is a picture of people and not a charge against one family. It makes me look at the hour after relief. While I was afraid, I knew exactly whom to call. Once everyone was safely home, I began sharing out the credit: some to my planning, some to luck, some to whoever stood nearby. People who helped deserve warm thanks. The gift itself came from Allah alone, and so will the next one.",
+    "reflectionBn": "তারা সুস্থ সন্তান চেয়েছিল, সুস্থ সন্তানই পেল। দোয়া কবুল হলো দোয়ার নিজের ভাষায়। তারপর শুকরিয়াটাই হারিয়ে গেল। তিনি যা দিলেন, ঠিক তাতেই তারা তাঁর শরীক বানাল। আয়াত কারও নাম নেয় না, শেষও হয় বহুবচনে। তাই এ মানুষের এক সাধারণ ছবি, কোনো এক পরিবারের বিরুদ্ধে অভিযোগ নয়। ছবিটা আমাকে তাকাতে বলে বিপদ কেটে যাওয়ার পরের সময়টার দিকে। ভয়ের সময় আমি ঠিকই জানতাম কাকে ডাকতে হবে। সবাই নিরাপদে ঘরে ফেরার পর কৃতিত্ব ভাগ করতে শুরু করলাম: কিছুটা আমার পরিকল্পনার, কিছুটা কপালের, কিছুটা পাশে থাকা মানুষের। যারা সাহায্য করেছে, তারা মন খোলা ধন্যবাদ পাওয়ার হকদার। কিন্তু দানটা এসেছে একা আল্লাহর কাছ থেকে, পরেরটাও আসবে তাঁরই কাছ থেকে।",
+    "pointsEn": [
+      "Which answered prayer in my life have I stopped mentioning to Allah?",
+      "How can I thank the doctors, relatives and friends who helped me, without speaking as if the gift itself were theirs?",
+      "What do the children around me learn from my daily words about who gave them life, and whose servants they are?",
+      "After a fear has passed, how many days does it take before my prayers go back to being short and hurried?",
+      "When good news reaches someone I love, do I help them turn to Allah first?"
+    ],
+    "pointsBn": [
+      "আমার জীবনে কবুল হওয়া কোন দোয়ার কথা আমি আল্লাহর কাছে আর তুলি না?",
+      "যে ডাক্তার, আত্মীয় আর বন্ধুরা আমাকে সাহায্য করেছেন, তাঁদের কীভাবে ধন্যবাদ দেব, যাতে মনে না হয় দানটা তাঁদেরই?",
+      "আমার রোজকার কথা থেকে আশপাশের শিশুরা কী শেখে: কে তাদের জীবন দিয়েছেন, আর তারা কার বান্দা?",
+      "ভয় কেটে যাওয়ার পর কত দিনের মধ্যে আমার দোয়া আবার ছোট আর তাড়াহুড়োর হয়ে যায়?",
+      "প্রিয় কারও কাছে সুখবর এলে আমি কি তাকে প্রথমে আল্লাহর দিকে ফিরতে সাহায্য করি?"
+    ],
+    "lessonEn": "When Allah gives you exactly what you asked for, keep the thanks whole: honour the people who helped, but give no one a share in what He alone gave.",
+    "lessonBn": "আল্লাহ যখন ঠিক যা চেয়েছিলেন তা-ই দেন, শুকরিয়াটা অটুট রাখুন। যারা সাহায্য করেছে তাদের সম্মান দিন, কিন্তু যা তিনি একাই দিয়েছেন তাতে কাউকে ভাগ দেবেন না।"
   }
 };
 

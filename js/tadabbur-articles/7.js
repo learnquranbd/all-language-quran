@@ -18167,6 +18167,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:190": {
+    "sections": [
+      {
+        "h": {
+          "en": "Granted in Its Own Words",
+          "bn": "যেমন চাওয়া, তেমনই পাওয়া"
+        },
+        "p": [
+          {
+            "en": "The prayer of 7:189 was la'in ataytana salihan, if You give us a sound child, with a promise attached: we will surely be among the grateful. The answer comes in the prayer's own vocabulary: fa-lamma atahuma salihan, so when He gave them a sound child. The verb of giving returns, and so does the word salih. What does not return is the gratitude. In its place stands ja'ala lahu shuraka'a fima atahuma: the two of them set up partners for Him in the very thing He had given them.",
+            "bn": "৭:১৮৯ আয়াতে দুজনের দোয়া ছিল লাইন আতাইতানা সালিহা: তুমি যদি আমাদের সুস্থ সন্তান দাও। সঙ্গে ছিল ওয়াদা, আমরা অবশ্যই কৃতজ্ঞদের দলে থাকব। জবাব এল দোয়ার নিজের শব্দেই: ফালাম্মা আতাহুমা সালিহা, তারপর যখন তিনি তাদের সুস্থ সন্তান দিলেন। দেওয়ার ক্রিয়াটি ফিরে এসেছে, সালিহ শব্দটিও ফিরে এসেছে। ফেরেনি শুধু কৃতজ্ঞতা। তার জায়গায় আছে জাআলা লাহূ শুরাকাআ ফীমা আতাহুমা: তিনি যা দিলেন, ঠিক তাতেই দুজনে তাঁর শরীক বানাল।"
+          },
+          {
+            "en": "The commentators leave no gap in the gift itself. At-Tabari says Allah provided the two with a sound child, just as they had asked; al-Baghawi, a well-formed human being. As-Sa'di counts what lay behind it: Allah brought the child into being in its mother's belly for a set time, the parents longed for it and prayed that it come out whole and healthy, and He completed the favour. The promise itself is studied in the reflection on 7:189. This verse, twelve Arabic words long, is about what was done with the answer.",
+            "bn": "দানে কোনো কমতি ছিল না, তাফসীরকারদের কথায় তা স্পষ্ট। তাবারী বলেন, দুজনে যেমন চেয়েছিল, আল্লাহ তেমন সুস্থ সন্তানই দিয়েছিলেন। বাগাভীর কথায়, সুঠাম এক মানবশিশু। এর পেছনে কত দান ছিল, সা'দী তা গুনে দেখান। আল্লাহ মায়েদের গর্ভে নির্দিষ্ট সময়ের জন্য সন্তান গড়েন। বাবা-মা তার পথ চেয়ে থাকে, দোয়া করে শিশু যেন সুস্থ ও পূর্ণাঙ্গ হয়ে আসে। তারপর আল্লাহ নেয়ামত পূর্ণ করেন। ওয়াদাটির কথা আছে ৭:১৮৯ আয়াতের আলোচনায়। মাত্র বারোটি শব্দের এই আয়াত বলে, পাওয়ার পর কী করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Hour After Relief",
+          "bn": "বিপদ কাটার পরের সময়টা"
+        },
+        "p": [
+          {
+            "en": "The broken pattern is not peculiar to parents. In 6:63 and again in 10:22 people caught in danger make the same promise in the same closing words, lanakunanna mina ash-shakirin, we will surely be among the grateful. 6:64 answers that Allah rescues them from it and from every distress, and then they associate others with Him. The danger is different, but the steps match: need, sincere calling, rescue, and a share handed to someone else. The reflection on 6:63 follows that scene.",
+            "bn": "ওয়াদা ভাঙার এই ধারা শুধু বাবা-মায়ের নয়। ৬:৬৩ আর ১০:২২ আয়াতেও বিপদে পড়া মানুষ একই শেষ কথায় একই ওয়াদা করে: লানাকূনান্না মিনাশ শাকিরীন, আমরা অবশ্যই কৃতজ্ঞদের দলে থাকব। ৬:৬৪ জবাব দেয়, আল্লাহই তাদের সে বিপদ থেকে আর সব কষ্ট থেকে বাঁচান, তারপরও তারা তাঁর সঙ্গে শরীক করে। বিপদটা আলাদা, কিন্তু ধাপগুলো মিলে যায়: অভাব, মন থেকে ডাকা, উদ্ধার, তারপর অন্য কাউকে ভাগ দেওয়া। সে দৃশ্যের কথা আছে ৬:৬৩ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "9:75 and 9:76 run closer still. Some people pledged that if Allah gave to them from His bounty they would give charity and be among the righteous; fa-lamma atahum, so when He gave them, they held it back and turned away. The opening is nearly the opening of 7:190. The first group kept back the wealth they had promised to spend; the second gave away the thanks they had promised to keep for Allah. In neither place is the asking at fault. The test falls after the answer, when nothing is pressing any more.",
+            "bn": "৯:৭৫ ও ৯:৭৬ আরও কাছাকাছি। কিছু লোক আল্লাহকে কথা দিয়েছিল, তিনি নিজ অনুগ্রহ থেকে দিলে তারা দান করবে আর নেককারদের দলে থাকবে। ফালাম্মা আতাহুম, তারপর যখন তিনি তাদের দিলেন, তারা হাত গুটিয়ে নিল, মুখও ফিরিয়ে নিল। ৭:১৯০-এর শুরুর সঙ্গে এর শুরু প্রায় এক। প্রথম দল খরচ করার কথা দিয়ে মাল আটকে রাখল। দ্বিতীয় দল শুকরিয়া আল্লাহর জন্য রাখার কথা দিয়ে তা অন্যকে বিলিয়ে দিল। চাওয়ায় দোষ ছিল না কোথাও। পরীক্ষা আসে পাওয়ার পরে, যখন আর কোনো তাড়া থাকে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two People, Then a Plural",
+          "bn": "দুজনের কথা, শেষে বহুজন"
+        },
+        "p": [
+          {
+            "en": "Three words in the verse speak of two people: atahuma, ja'ala, and atahuma again. The last word does not: yushrikun, they associate, is plural. Al-Qurtubi builds on that ending. He reports from some that the passage goes back to the human kind and describes those of Adam's descendants who associate partners with Allah, and says this is the view to rely on. The pair in ja'ala are then the disbelieving male and female as kinds. His proof is the close: Allah said yushrikun and did not use the dual.",
+            "bn": "আয়াতের তিনটি শব্দ দুজনের কথা বলে: আতাহুমা, জাআলা, আবার আতাহুমা। শেষ শব্দটি তা বলে না। ইউশরিকূন, তারা শরীক করে, বহুবচন। কুরতুবী এই শেষটুকুর উপরই ভর দেন। তিনি একদল আলেমের কথা আনেন: কথাটি মানবজাতির দিকে ফেরে, আর আদম (আঃ)-এর বংশধরদের মধ্যে যারা শিরক করে তাদের অবস্থা খুলে দেয়। তাঁর মতে ভরসা করতে হবে এ মতের উপরই। তখন জাআলা শব্দের দুজন হলো কাফির পুরুষ ও নারী, অর্থাৎ দুই শ্রেণি। প্রমাণ আয়াতের শেষে: আল্লাহ ইউশরিকূন বলেছেন, দ্বিবচন ব্যবহার করেননি।"
+          },
+          {
+            "en": "As-Sa'di describes the same movement: the speech opens with Adam (AS) and Hawwa', then passes to humankind, since partnering of this sort is found so often among their descendants. Ibn Kathir agrees and offers a parallel from 67:5. There Allah adorns the lowest heaven with lamps and makes of them missiles against the devils; the stars set as lamps, Ibn Kathir says, are not the same as the missiles that are thrown, yet one sentence carries the reader from the first to the second.",
+            "bn": "সা'দীর ব্যাখ্যায়ও কথা এভাবে এগোয়। শুরুটা আদম (আঃ) ও হাওয়াকে নিয়ে, তারপর কথা চলে যায় গোটা মানবজাতির দিকে, কারণ তাঁদের বংশধরদের মধ্যে এমন শরীক করা প্রচুর দেখা যায়। ইবন কাসীরও তা-ই বলেন, আর নজির আনেন ৬৭:৫ থেকে। সেখানে আল্লাহ নিচের আকাশকে প্রদীপ দিয়ে সাজান, আর সেগুলোকে করেন শয়তানদের দিকে ছোড়ার জিনিস। ইবন কাসীর বলেন, যে তারা প্রদীপ হয়ে আছে আর যা ছুড়ে মারা হয়, দুটো এক নয়। তবু একই বাক্য পাঠককে প্রথমটি থেকে দ্বিতীয়টিতে নিয়ে যায়।"
+          },
+          {
+            "en": "At-Tabari records, among the views he sets out, that a man and a woman of the disbelievers among Adam's children are meant, who gave Allah partners from their gods and idols when He provided them with the child. Those who hold this explain the change of voice too. The passage opens by addressing people, He created you, and then speaks about people who are absent. They compare 10:22, where you are in the ships, and then the ships sail with them.",
+            "bn": "তাবারী যেসব মত তুলে ধরেন, তার একটিতে এখানে আদমসন্তানদের মধ্যকার কাফির এক পুরুষ ও এক নারীর কথা বলা হয়েছে। আল্লাহ যখন তাদের সন্তান দিলেন, তারা নিজেদের উপাস্য ও মূর্তিগুলোকে তাঁর শরীক বানাল। যাঁরা এ কথা বলেন, তাঁরা সম্বোধন বদলানোর ব্যাখ্যাও দেন। শুরুতে মানুষকে সরাসরি বলা হয়েছে, তিনি তোমাদের সৃষ্টি করেছেন। তারপর কথা হচ্ছে অনুপস্থিত লোকদের নিয়ে। নজির হিসেবে তাঁরা আনেন ১০:২২: তোমরা যখন নৌকায় থাকো, তারপরই নৌকা তাদের নিয়ে চলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Family Is Named",
+          "bn": "কোনো পরিবারের নাম নেই"
+        },
+        "p": [
+          {
+            "en": "Al-Hasan's words, in at-Tabari, are short: \"This was among some of the people of the religions, and it was not Adam\" (our translation). In another report he takes it of Adam's descendants, those who associated after him. Ibn Kathir declares that he follows al-Hasan here, and calls the explanation one of the best and the most fitting for the verse. Ma'arif al-Qur'an says of Adam and Hawwa' (AS) that they \"have nothing to do with those who ascribed partners with Allah\", and rests this on Ibn 'Abbas, as Ibn al-Mundhir and Ibn Abi Hatim report it.",
+            "bn": "তাবারীর বর্ণনায় হাসানের কথা ছোট: \"এটা ঘটেছিল কোনো কোনো ধর্মের কিছু লোকের মধ্যে, আদমের বেলায় নয়\" (আমাদের অনুবাদ)। আরেক বর্ণনায় তিনি বলেন, উদ্দেশ্য আদম (আঃ)-এর বংশধর, তাঁর পরে তাদের মধ্যে যারা শিরক করেছে। ইবন কাসীর জানান, এখানে তিনি হাসানের মতেই আছেন। এটি তাঁর কাছে সেরা ব্যাখ্যাগুলোর একটি, আয়াতের সবচেয়ে উপযুক্ত অর্থ। মাআরিফুল কুরআন বলে, যারা আল্লাহর সঙ্গে শরীক করেছে তাদের সঙ্গে আদম ও হাওয়া (আঃ)-এর কোনো সম্পর্ক নেই। এর ভিত্তি ইবন আব্বাস (রাঃ)-এর কথা, যা ইবনুল মুনযির ও ইবন আবি হাতিম বর্ণনা করেছেন।"
+          },
+          {
+            "en": "'Ikrima's view points the same way. Allah did not single out Adam with it, he says in al-Qurtubi, but made it general for all creation after Adam. Al-Baghawi, who himself leans to another view, reports how 'Ikrima heard the opening: each person is addressed, created from his own father, with a mate made from his own kind. The Muyassar, too, speaks only of the two spouses. This article follows these readings without settling the dispute. Other commentators identify the couple differently, and that discussion is set out in the reflection on 7:191.",
+            "bn": "ইকরিমার কথাও একই দিকে যায়। কুরতুবী তাঁর কথা আনেন: আল্লাহ এ কথা শুধু আদমের জন্য বলেননি, আদমের পরের গোটা সৃষ্টির জন্য সাধারণ রেখেছেন। বাগাভীর নিজের ঝোঁক অন্য মতের দিকে। তবু তিনি জানান, আগের আয়াতের শুরুটা ইকরিমা কীভাবে শুনেছেন: প্রত্যেক মানুষকে বলা হচ্ছে, তাকে সৃষ্টি করা হয়েছে তার বাবা থেকে, আর তার জোড়া বানানো হয়েছে তারই জাত থেকে। মুয়াসসারও শুধু স্বামী-স্ত্রী দুজনের কথা বলে। এই লেখা এ ব্যাখ্যাগুলো ধরে এগোয়, তবে মতভেদের মীমাংসা করে না। অন্য তাফসীরকারেরা দম্পতির পরিচয় ভিন্নভাবে দেন, সে কথা আছে ৭:১৯১ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How the Credit Gets Divided",
+          "bn": "কৃতিত্ব যেভাবে ভাগ হয়ে যায়"
+        },
+        "p": [
+          {
+            "en": "What did the partnering consist of? The Muyassar says they made partners for Allah in a child He alone had created, and set that child to serve someone other than Him. As-Sa'di uses the same verb and gives it two forms: calling the child the servant of something besides Allah, or associating others with Allah in worship after all He had granted. Ibn Kaysan, in al-Baghawi, thinks of disbelievers who named their children 'Abd al-'Uzza, 'Abd al-Lat and 'Abd Manat, each the servant of an idol. What Ma'arif al-Qur'an rules about such names is given under 7:191.",
+            "bn": "শরীক করাটা আসলে কী ছিল? মুয়াসসার বলে, যে সন্তানকে আল্লাহ একাই সৃষ্টি করেছেন, তাতে তারা তাঁর শরীক বানাল আর সন্তানকে আল্লাহ ছাড়া অন্যের বান্দা করে দিল। সা'দীও একই ক্রিয়া ব্যবহার করেন, আর এর দুটি রূপ দেখান। হয় সন্তানের নাম রাখা হয় আল্লাহ ছাড়া অন্য কিছুর বান্দা বলে, নয়তো এত নেয়ামত পাওয়ার পরও ইবাদতে শরীক করা হয়। বাগাভী ইবন কায়সানের কথা আনেন: এরা সেই কাফিররা, যারা সন্তানদের নাম রাখত আবদুল উযযা, আবদুল লাত ও আবদ মানাত, অর্থাৎ মূর্তির বান্দা। এমন নাম নিয়ে মাআরিফুল কুরআনের বিধান আছে ৭:১৯১ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an describes the everyday ways it happens: parents come to believe the child was someone else's gift, or make offerings in another's name, or choose a name that assigns the child to a false god. So the gift itself becomes, in its words, \"the source of their misguidance\". None of these begins with a denial that Allah exists. These parents had called on Him a verse earlier. The gift is still in their arms; only the answer to one question has changed, the question of who gave it.",
+            "bn": "মাআরিফুল কুরআন দেখায়, রোজকার জীবনে এটা কীভাবে ঘটে। বাবা-মা মনে করতে শুরু করে সন্তানটি অন্য কারও দান। কেউ অন্যের নামে মানত-নজরানা দেয়। কেউ এমন নাম রাখে, যা সন্তানকে বাতিল উপাস্যের ভাগে ফেলে। এভাবে দানটাই হয়ে দাঁড়ায় তাদের পথ হারানোর কারণ। এর কোনোটাই আল্লাহকে অস্বীকার করা দিয়ে শুরু হয় না। এক আয়াত আগে এরা তো তাঁকেই ডেকেছিল। দান এখনো তাদের কোলে। বদলে গেছে শুধু একটা প্রশ্নের উত্তর: এটা কে দিয়েছেন?"
+          },
+          {
+            "en": "Al-Qurtubi reports another reading, in which the two are the two sexes in general and the child is given sound and healthy as they wished; they then turn him away from the fitra, the nature he was created on, towards shirk. Beside it he sets the Prophet's ﷺ saying that every child is born upon that nature and that it is his parents who lead him to something else. Al-Bukhari records it (1385); its wording is given in the reflection on 7:172, and 30:30 explores its meaning.",
+            "bn": "কুরতুবী আরেকটি ব্যাখ্যা আনেন, যেখানে দুজন মানে সাধারণভাবে পুরুষ ও নারী। তারা যেমন চেয়েছিল তেমন সুস্থ, পূর্ণাঙ্গ সন্তান পায়। তারপর যে ফিতরাতের উপর তার সৃষ্টি, সেখান থেকে তাকে শিরকের দিকে সরিয়ে নেয়। এর পাশে তিনি নবী ﷺ-এর কথা রাখেন: প্রতিটি শিশু ফিতরাতের উপর জন্মায়, বাবা-মাই তাকে অন্য দিকে নিয়ে যায়। হাদীসটি বুখারীতে আছে (১৩৮৫)। এর পুরো ভাষ্য আছে ৭:১৭২ আয়াতের আলোচনায়, আর অর্থ নিয়ে কথা আছে ৩০:৩০ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Far Above Every Share",
+          "bn": "সব ভাগাভাগির অনেক ঊর্ধ্বে"
+        },
+        "p": [
+          {
+            "en": "Fa-ta'ala Allahu 'amma yushrikun: exalted is Allah above what they associate. At-Tabari hears Allah declaring Himself free of, and magnifying Himself over, what the people of falsehood say about Him and the gods and idols they claim beside Him. As-Suddi calls the clause a separate statement, about the gods of the Arabs in particular. Ibn Jurayj hears other voices join in: Allah held Himself high above this, and so did the angels and everything that glorifies Him. The Muyassar widens it to every kind of shirk.",
+            "bn": "ফাতাআলাল্লাহু আম্মা ইউশরিকূন: তারা যা শরীক করে, আল্লাহ তার অনেক ঊর্ধ্বে। তাবারীর ব্যাখ্যায় আল্লাহ এখানে নিজেকে পবিত্র ও মহান ঘোষণা করছেন, বাতিলপন্থীরা তাঁর সম্পর্কে যা বলে আর তাঁর সঙ্গে যেসব উপাস্য ও মূর্তি দাবি করে, সব কিছু থেকে। সুদ্দী বলেন, কথাটি আলাদা, বিশেষভাবে আরবদের উপাস্যদের নিয়ে। ইবন জুরাইজ এতে আরও কণ্ঠ শোনেন: আল্লাহ নিজেকে এসবের ঊর্ধ্বে বলে ঘোষণা করেছেন, ফেরেশতারা আর যা কিছু তাঁর তাসবীহ পড়ে, তারাও করেছে। মুয়াসসার কথাটি আরও ব্যাপক করে: তিনি সব রকম শিরক থেকে পবিত্র।"
+          },
+          {
+            "en": "The readers of Madinah and Abu Bakr from 'Asim recite shirkan, which Abu 'Ubayda explains as a portion and a share, where the others recite shuraka'a, partners, and both are canonical. The first word fits what usually happens with a gift. Thanks is seldom refused outright; it is parcelled out. As-Sa'di adds that it is the gravest wrong, whether the associating is done in words or in deeds, for Allah alone had brought the child into being.",
+            "bn": "মদীনার কারীরা আর আসিম থেকে আবু বকর পড়েন শিরকান, আবু উবায়দার ব্যাখ্যায় যার মানে অংশ ও ভাগ; অন্যরা পড়েন শুরাকাআ, অর্থাৎ শরীকেরা, আর দুটোই প্রতিষ্ঠিত কিরাআত। দান পাওয়ার পর সাধারণত যা ঘটে, প্রথম শব্দটি তার সঙ্গে খুব মেলে। শুকরিয়া সরাসরি অস্বীকার করা হয় কমই। তা ভাগ হয়ে যায়। সা'দী যোগ করেন, শিরক কথায় হোক বা কাজে, তা চরম জুলুম। কারণ সন্তানটিকে অস্তিত্বে এনেছেন আল্লাহ একাই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How the Jurists Weighed Pregnancy",
+          "bn": "গর্ভকাল নিয়ে ফকীহদের হিসাব"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi draws a point of law from the passage: pregnancy counts as an illness. He quotes Malik, that its beginning is ease and joy and its end an illness among illnesses, and finds support in the couple's urgent prayer in 7:189. Because the matter is so grave, he adds, a woman's death in it was made martyrdom, as the hadith says. Abu Dawud (3111) records such a narration from Jabir ibn 'Atik, in which a woman who dies while pregnant is counted among the martyrs; he gives no grading there, and it is not attached to this verse.",
+            "bn": "কুরতুবী এই অংশ থেকে ফিকহের একটি কথা বের করেন: গর্ভাবস্থা রোগের মধ্যে পড়ে। তিনি মালিকের কথা আনেন, এর শুরুটা স্বস্তি ও আনন্দ, আর শেষটা রোগেরই একটি। ৭:১৮৯ আয়াতে দুজনের ব্যাকুল দোয়ায় তিনি এর সমর্থন দেখেন। তিনি আরও বলেন, ব্যাপারটা এত কঠিন বলেই এ অবস্থায় নারীর মৃত্যুকে শাহাদাত ধরা হয়েছে, যেমন হাদীসে এসেছে। আবু দাউদ (৩১১১) জাবির ইবন আতীক (রাঃ) থেকে এমন একটি হাদীস এনেছেন, যেখানে গর্ভাবস্থায় মারা যাওয়া নারীকে শহীদদের মধ্যে গোনা হয়েছে। সেখানে তিনি মান উল্লেখ করেননি, আর হাদীসটি এই আয়াতের সঙ্গে যুক্ত নয়।"
+          },
+          {
+            "en": "The practical question is her property. Al-Qurtubi says the jurists do not differ that a sick person's gifts are limited to a third of what he owns. Malik applied this to a pregnant woman once six months had passed from conception; Abu Hanifa and ash-Shafi'i applied it only in labour, arguing that pregnancy is ordinary and usually ends safely. This is a report of their reasoning and not a ruling for anyone's case. The gift this verse speaks of reached the couple through her body.",
+            "bn": "বাস্তব প্রশ্নটা তার সম্পদ নিয়ে। কুরতুবী বলেন, রোগী যা দান করে তা তার সম্পদের এক-তৃতীয়াংশের মধ্যে সীমিত, এ নিয়ে আলেমদের মতভেদ নেই। গর্ভধারণের পর ছয়টি মাস পার হলে মালিক গর্ভবতী নারীর বেলায়ও এ সীমা ধরেন। আবু হানীফা ও শাফিঈ ধরেন শুধু প্রসববেদনার সময়। তাঁদের যুক্তি, গর্ভধারণ স্বাভাবিক ব্যাপার, বেশির ভাগ ক্ষেত্রে তা নিরাপদেই শেষ হয়। এটি তাঁদের যুক্তির বিবরণ, কারও জন্য ফতোয়া নয়। আয়াতের দানটি দম্পতির কাছে পৌঁছেছে মায়ের শরীর বেয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Names That Return the Gift",
+          "bn": "যে নামে দাতার কথা থাকে"
+        },
+        "p": [
+          {
+            "en": "The Qur'an also shows a parent who kept her word. In 3:35 the wife of 'Imran pledges to Allah what is in her womb and asks Him to accept it. In 3:36, once she has given birth, she names the child Maryam and places her and her descendants under His protection. Ibrahim (AS), given Isma'il and Ishaq (AS) in old age, says in 14:39: praise to Allah, who granted them to me. The child arrives, and the words go back to Him who was asked.",
+            "bn": "কথা রেখেছেন, এমন মায়ের ছবিও কুরআনে আছে। ৩:৩৫ আয়াতে ইমরানের স্ত্রী গর্ভের সন্তানকে আল্লাহর জন্য উৎসর্গ করেন, আর তা কবুল করার দোয়া করেন। ৩:৩৬ আয়াতে সন্তান হওয়ার পর তিনি মেয়ের নাম রাখেন মারইয়াম, তারপর তাকে ও তার বংশধরদের সঁপে দেন আল্লাহর আশ্রয়ে। বুড়ো বয়সে ইসমাঈল ও ইসহাক (আঃ)-কে পেয়ে ইবরাহীম (আঃ) ১৪:৩৯ আয়াতে বলেন, সব প্রশংসা আল্লাহর, যিনি আমাকে তাদের দান করেছেন। সন্তান আসে, আর কথা ফিরে যায় তাঁরই কাছে, যাঁর কাছে চাওয়া হয়েছিল।"
+          },
+          {
+            "en": "A general narration, not attached to this verse, puts the same thing into a name. In Sahih Muslim (2132) Ibn 'Umar reports that Allah's Messenger ﷺ said: \"The names dearest to Allah are 'Abdullah and 'Abd al-Rahman.\" Each begins with 'abd, servant: servant of Allah, servant of the Most Merciful. Ma'arif al-Qur'an recalls this recommendation in its comment on this passage. The idol names Ibn Kaysan listed begin the same way; what differs is whose servant the child is said to be.",
+            "bn": "এই আয়াতের সঙ্গে যুক্ত নয়, এমন একটি সাধারণ হাদীস একই কথা নামের ভেতর নিয়ে আসে। সহীহ মুসলিমে (২১৩২) ইবন উমর (রাঃ) জানান, আল্লাহর রাসূল ﷺ বলেছেন: \"আল্লাহর কাছে সবচেয়ে প্রিয় নাম আবদুল্লাহ ও আবদুর রহমান।\" দুটো নামই শুরু হয় আবদ দিয়ে, মানে বান্দা: আল্লাহর বান্দা, পরম দয়াময়ের বান্দা। মাআরিফুল কুরআন এই অংশের ব্যাখ্যায় এমন নাম রাখার পরামর্শের কথা মনে করিয়ে দেয়। ইবন কায়সান যেসব মূর্তির নামের কথা বলেছেন, সেগুলোর শুরুও আবদ দিয়ে। তফাত শুধু এখানে: সন্তানকে কার বান্দা বলা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Keeping the Thanks Whole",
+          "bn": "শুকরিয়া যেন ভাগ না হয়"
+        },
+        "p": [
+          {
+            "en": "What the verse condemns is an act, and it describes only what its text describes. It licenses nothing against any living person, family or community. No living parent may be accused with it, and no woman: the verb lays the wrong on two people together and singles neither out. Nor does it say anything against a couple whose child is ill, was lost or never came; it speaks of people who received exactly what they had asked for. Its use is for the reader, who knows what he himself has been given.",
+            "bn": "আয়াতটি একটি কাজের নিন্দা করে, আর বলে ঠিক ততটুকুই, যতটুকু এর পাঠে আছে। কোনো জীবিত মানুষ, পরিবার বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। এ দিয়ে কোনো জীবিত বাবা-মাকে দোষ দেওয়া যায় না, কোনো নারীকেও না। ক্রিয়াটি দায় দেয় দুজনকে একসঙ্গে, আলাদা করে কাউকে নয়। যে দম্পতির সন্তান অসুস্থ, মারা গেছে বা আসেইনি, তাদের বিরুদ্ধেও এতে কিছু নেই। আয়াত বলছে এমন লোকদের কথা, যারা ঠিক যা চেয়েছিল তা-ই পেয়েছিল। এর কাজ পাঠকের নিজেকে নিয়ে, কারণ তাকে কী দেওয়া হয়েছে তা সে-ই জানে।"
+          },
+          {
+            "en": "A prayer for the season after the answer stands in 46:15: \"My Lord, enable me to be grateful for Your favor which You have bestowed upon me and upon my parents\". It goes on to ask, aslih li fi dhurriyyati, make my offspring righteous for me, from the root that gives salih. Even gratitude is asked for there. So ask: which gift did I once beg for and now take as ordinary? Whom do I thank for it, and where does that thanks stop? How can I thank people warmly and still call the gift Allah's?",
+            "bn": "পাওয়ার পরের সময়টার জন্য একটি দোয়া আছে ৪৬:১৫ আয়াতে: হে আমার রব, আমাকে সামর্থ্য দাও, যেন তোমার সেই নেয়ামতের শুকরিয়া আদায় করি, যা তুমি আমাকে ও আমার বাবা-মাকে দিয়েছ। একই আয়াতে এরপর চাওয়া হয় আসলিহ লী ফী যুররিয়্যাতী, আমার জন্য আমার সন্তানদের নেককার করো। শব্দটি এসেছে সেই ধাতু থেকেই, যেখান থেকে সালিহ। শুকরিয়াও সেখানে চেয়ে নেওয়ার জিনিস। এবার নিজেকে জিজ্ঞেস করুন। একসময় কোন নেয়ামতের জন্য কাকুতি করেছিলেন, যা এখন সাধারণ মনে হয়? তার জন্য কাকে ধন্যবাদ দেন, আর সেই ধন্যবাদ কোথায় গিয়ে থামে? মানুষকে মন খুলে ধন্যবাদ দিয়েও কীভাবে বলবেন, দানটি আল্লাহরই?"
+          }
+        ]
+      }
+    ]
+  },
   "7:191": {
     "sections": [
       {
