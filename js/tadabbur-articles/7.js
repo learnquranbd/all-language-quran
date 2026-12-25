@@ -11983,6 +11983,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:134": {
+    "sections": [
+      {
+        "h": {
+          "en": "Back to the Man They Refused",
+          "bn": "যাঁকে মানেনি, তাঁরই কাছে"
+        },
+        "p": [
+          {
+            "en": "Wa-lamma waqa'a 'alayhimu r-rijz: and when the punishment fell upon them. The verse has 22 words in Arabic, and 17 of them are Pharaoh's people speaking. At-Tabari opens up the first clause: when Allah's punishment came down on them and His displeasure settled on them. For what they did next, he and the Muyassar use the same verb, fazi'u: they ran in alarm to Musa (AS), so that he would ask his Lord to lift it from them.",
+            "bn": "ওয়ালাম্মা ওয়াকাআ আলাইহিমুর রিজয: আর যখন তাদের উপর শাস্তি নেমে এল। আরবিতে আয়াতটি ২২ শব্দের, আর তার ১৭টিই ফেরাউনের লোকদের মুখের কথা। শুরুর অংশটা তাবারী খুলে বলেন: তাদের উপর আল্লাহর আযাব নেমে এল, তাঁর অসন্তোষ এসে পড়ল। এরপর তারা কী করল, তা বোঝাতে তিনি ও মুয়াসসার একই ক্রিয়া ব্যবহার করেন, ফাযিঊ: আতঙ্কে তারা ছুটে গেল মূসা (আঃ)-এর কাছে, যেন তিনি তাঁর রবের কাছে এ বিপদ সরিয়ে দেওয়ার দোয়া করেন।"
+          },
+          {
+            "en": "Look at whom they ran to. In 7:131 they had called him and those with him an ill omen. In 7:132 they had declared that whatever sign he brought, they would not believe. Now he is the only one they can turn to. The five afflictions are told in the reflection on 7:133, and what became of this promise is told in 7:135 and 7:136. The commentators put three questions to this verse itself: what was it that fell on them, what did they mean by the pledge held with Musa (AS), and what exactly did they promise?",
+            "bn": "কার কাছে ছুটল, সেটা লক্ষ করার মতো। ৭:১৩১ আয়াতে মূসা (আঃ) আর তাঁর সঙ্গীদের তারা অলক্ষুণে বলেছিল। ৭:১৩২ আয়াতে জানিয়ে দিয়েছিল, তিনি যে নিদর্শনই আনুন, তারা ঈমান আনবে না। এখন যাওয়ার মতো জায়গা তাদের একটাই, তাঁর কাছে। পাঁচটি বিপদের কথা আছে ৭:১৩৩ আয়াতের আলোচনায়, আর এ ওয়াদার পরিণতি ৭:১৩৫ ও ৭:১৩৬ আয়াতে। এ আয়াতকে ঘিরে তাফসীরকারদের প্রশ্ন তিনটি। কী নেমে এসেছিল? মূসা (আঃ)-এর কাছে রাখা অঙ্গীকার বলতে তারা কী বুঝিয়েছিল? আর তারা ঠিক কী ওয়াদা করেছিল?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Sixth Blow, or Five",
+          "bn": "ষষ্ঠ আঘাত, না আগের পাঁচটি"
+        },
+        "p": [
+          {
+            "en": "Ar-rijz comes twice in the verse, and the first disagreement is over what it was. One view says at-ta'un, plague. At-Tabari brings it from Sa'id ibn Jubayr, and in another chain one of the narrators takes it back to Ibn Abbas (RA). Al-Baghawi relays Sa'id's view with its place in the order of events: it was the sixth punishment, after the five signs, and 70,000 of them died of it in a single day. Al-Qurtubi gives the same number from him. As-Sa'di says that many of the commentators held this view.",
+            "bn": "আর-রিজয শব্দটি আয়াতে দুবার এসেছে, আর প্রথম মতভেদ এ নিয়েই: জিনিসটা কী ছিল? এক মতে, তাঊন অর্থাৎ প্লেগ। তাবারী মতটি আনেন সাঈদ ইবন জুবাইর থেকে, আর অন্য এক সনদে একজন বর্ণনাকারী একে ইবন আব্বাস (রাঃ) পর্যন্ত নিয়ে যান। বাগাভীর বর্ণনায় সাঈদ ঘটনার ক্রমও বলে দেন: পাঁচটি নিদর্শনের পর এটি ছিল ষষ্ঠ শাস্তি, আর এতে এক দিনে তাদের ৭০,০০০ মানুষ মারা যায়। কুরতুবীও তাঁর থেকে একই সংখ্যা আনেন। সা'দী বলেন, বহু তাফসীরকারের মত এটাই।"
+          },
+          {
+            "en": "The other view keeps to the word itself: rijz is punishment. At-Tabari reports this from Mujahid, Qatada and Ibn Zayd, and Ibn Zayd says which punishment: the locusts, the qummal and the rest that Allah had set upon them. Al-Baghawi opens with this reading: the punishment came down on them, and it is what Allah has mentioned, the flood and the others. Al-Qurtubi records it too, under the words it is said. On this view the verse reports no new blow. It goes back to the five and lets us hear what was said under them.",
+            "bn": "অন্য মতটি শব্দের অর্থেই থাকে: রিজয মানে আযাব। তাবারী এটি বর্ণনা করেন মুজাহিদ, কাতাদা ও ইবন যায়দ থেকে। কোন আযাব, ইবন যায়দ তা-ও বলেন: পঙ্গপাল, কুম্মাল আর বাকি যেগুলো আল্লাহ তাদের উপর চাপিয়েছিলেন। বাগাভী শুরুই করেন এ মত দিয়ে: তাদের উপর আযাব নেমে এল, আর তা হলো আল্লাহ যা উল্লেখ করেছেন, প্লাবন ও অন্যগুলো। কুরতুবীও 'বলা হয়' কথাটি দিয়ে এ মত উল্লেখ করেন। এ মতে আয়াতটি নতুন কোনো আঘাতের খবর দেয় না। সেই পাঁচটির দিকেই ফিরে গিয়ে শোনায়, তার চাপে তারা কী বলেছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Blood on the Doors, Reported",
+          "bn": "দরজায় রক্ত: সাঈদের বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "Sa'id ibn Jubayr's account in at-Tabari is longer than a gloss. After the five signs, when Pharaoh's people had neither believed nor released the Children of Israel, Musa (AS) told his own people that each man should slaughter a ram, dye his palm in its blood and strike his door with it. Asked why, they said that Allah was sending a punishment, and that they would be safe while the others perished. By morning 70,000 of Pharaoh's people had been struck by plague; by evening they could not bury one another. It was then, in this account, that Pharaoh spoke the words of our verse.",
+            "bn": "তাবারীর তাফসীরে সাঈদ ইবন জুবাইরের বর্ণনা শুধু শব্দের অর্থে থামে না। পাঁচটি নিদর্শনের পরও ফেরাউনের লোকেরা ঈমান আনেনি, বনী ইসরাঈলকেও ছাড়েনি। তখন মূসা (আঃ) নিজের লোকদের বললেন, প্রত্যেকে যেন একটি ভেড়া জবাই করে, তার রক্তে হাতের তালু রাঙায়, তারপর সেই হাত দরজায় মারে। কেন, এ প্রশ্নে তারা জবাব দিল: আল্লাহ আযাব পাঠাচ্ছেন, আমরা বেঁচে যাব, তোমরা ধ্বংস হবে। সকালে দেখা গেল, ফেরাউনের ৭০,০০০ লোক প্লেগে আক্রান্ত। সন্ধ্যা নাগাদ একে অন্যকে দাফন করার সাধ্যও তাদের রইল না। এ বর্ণনায় ফেরাউন তখনই আমাদের আয়াতের কথাগুলো বলে।"
+          },
+          {
+            "en": "This is a report, and it should be held as one. The chain at-Tabari gives for it stops at Sa'id and is not raised to the Prophet ﷺ. The reflection on 26:52 mentions a similar story from Ibn Jurayj, with different details. The ending also needs care. Musa (AS) prays, the plague is lifted, and Pharaoh, described as the one among them who best kept his word, tells him to take the Children of Israel wherever he wishes. Yet the very next verse says that they broke their word (7:135). So nothing is built here on that ending, or on the number.",
+            "bn": "এটি একটি বর্ণনা, একে বর্ণনা হিসেবেই ধরতে হবে। তাবারীর দেওয়া সনদ সাঈদ পর্যন্ত গিয়ে থেমেছে, নবী ﷺ পর্যন্ত পৌঁছায়নি। কাছাকাছি একটি কাহিনি ইবন জুরাইজের সূত্রে ২৬:৫২ আয়াতের আলোচনায় আছে, তবে খুঁটিনাটি আলাদা। শেষ অংশটা নিয়েও সাবধান থাকা দরকার। সেখানে মূসা (আঃ) দোয়া করেন, প্লেগ সরে যায়। ফেরাউনের পরিচয় দেওয়া হয় তাদের মধ্যে সবচেয়ে বেশি কথা রাখা মানুষ বলে, আর সে মূসা (আঃ)-কে বলে, বনী ইসরাঈলকে নিয়ে যেখানে ইচ্ছা যাও। অথচ ঠিক পরের আয়াত বলছে, তারা ওয়াদা ভেঙেছিল (৭:১৩৫)। তাই এ সমাপ্তির উপর এখানে কিছু দাঁড় করানো হলো না, সংখ্যাটির উপরও না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "As Far as the Word Goes",
+          "bn": "শব্দ যতদূর নিয়ে যায়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari sets out both sides and then declines to choose. The rijz may have been the flood, the locusts, the qummal, the frogs and the blood, he says, since each of those was a punishment upon them; and it may have been a plague. Allah has not told us which, and no report that settles it is sound from the Messenger of Allah ﷺ. So the right course is to say what Allah said, that the rijz fell upon them, meaning His punishment and displeasure, and to go no further without an explanation the interpreters do not dispute. As-Sa'di also gives both possibilities and leaves them open.",
+            "bn": "দুই পক্ষের কথা সাজিয়ে তাবারী নিজে কোনোটি বেছে নেন না। তিনি বলেন, রিজয হতে পারে সেই প্লাবন, পঙ্গপাল, কুম্মাল, ব্যাঙ আর রক্ত, কারণ এর প্রতিটিই ছিল তাদের উপর আযাব। আবার প্লেগও হতে পারে। কোনটি ছিল, আল্লাহ আমাদের জানাননি। আল্লাহর রাসূল ﷺ থেকেও এর মীমাংসা করে এমন কোনো সহীহ খবর নেই। তাই আল্লাহ যেটুকু বলেছেন সেটুকুই বলা ঠিক: তাদের উপর রিজয নেমে এসেছিল, অর্থাৎ তাঁর আযাব ও অসন্তোষ। এর বেশি যেতে হলে চাই এমন ব্যাখ্যা, যা নিয়ে তাফসীরকারদের বিরোধ নেই। সা'দীও দুটি সম্ভাবনাই রাখেন, কোনোটি বেছে নেন না।"
+          },
+          {
+            "en": "Al-Baghawi does bring a hadith here. He relates from Usama ibn Zayd (RA) that the Prophet ﷺ called plague a rijz sent upon the Children of Israel or upon those who came before, and taught what to do when it breaks out. Al-Bukhari (3473) and Muslim (2218) record it, and the wording is given in the reflection on 2:58 and 2:59. It shows that plague can be called rijz. It does not mention Pharaoh's people or say what fell on them in this verse, so it leaves at-Tabari's statement standing.",
+            "bn": "বাগাভী অবশ্য এখানে একটি হাদীস আনেন। বর্ণনাটি উসামা ইবন যায়দ (রাঃ)-এর। তাতে নবী ﷺ প্লেগকে বলেছেন রিজয, যা পাঠানো হয়েছিল বনী ইসরাঈলের উপর অথবা আগের লোকদের উপর। প্লেগ দেখা দিলে কী করতে হবে, তা-ও শিখিয়েছেন। হাদীসটি বুখারী (৩৪৭৩) ও মুসলিমে (২২১৮) আছে, এর ভাষ্য রয়েছে ২:৫৮ ও ২:৫৯ আয়াতের আলোচনায়। প্লেগকে যে রিজয বলা যায়, এ হাদীস তা দেখায়। কিন্তু এতে ফেরাউনের লোকদের কথা নেই, এ আয়াতে তাদের উপর কী নেমেছিল তা-ও বলা নেই। তাবারীর কথা তাই নিজের জায়গাতেই থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Was Entrusted to Musa",
+          "bn": "মূসার কাছে কী গচ্ছিত ছিল"
+        },
+        "p": [
+          {
+            "en": "Bima 'ahida 'indaka: by what He has pledged with you. The commentators differ over what this pledge is. At-Tabari: by what He charged you with and commanded you. Al-Baghawi also begins with what He charged you with, then gives 'Ata's reading, by what He informed you of, and then, as something said, by His pledge to you that He would answer your prayer. Each reading rests the plea on a different thing: a duty given to him, something made known to him, or a promise made to him.",
+            "bn": "বিমা আহিদা ইনদাকা: তোমার কাছে তিনি যে অঙ্গীকার রেখেছেন, তার দোহাই। অঙ্গীকারটা কী, তা নিয়ে তাফসীরকারদের মত আলাদা। তাবারী বলেন: তিনি তোমাকে যে দায়িত্ব ও আদেশ দিয়েছেন। বাগাভীও দায়িত্বের অর্থটাই আগে দেন, তারপর আনেন আতার কথা: তিনি তোমাকে যা জানিয়েছেন। এরপর 'বলা হয়' বলে আরেকটি: তোমার দোয়া কবুল করার যে অঙ্গীকার তিনি করেছেন। একেক অর্থে তাদের মিনতির ভর একেক জায়গায়: কোথাও তাঁকে দেওয়া দায়িত্বে, কোথাও তাঁকে জানানো কথায়, কোথাও তাঁর সঙ্গে করা ওয়াদায়।"
+          },
+          {
+            "en": "Al-Qurtubi starts from the small word ma, which he takes as that which. The phrase then means what He placed in your keeping of knowledge, or what He singled you out with and so made you a prophet. Then he records another view, that these words are an oath and the ma is only a connecting word: by His covenant with you, do pray for us. Read that way, they are no longer describing what Musa (AS) holds. They are swearing by it, to press him into asking.",
+            "bn": "কুরতুবী শুরু করেন ছোট্ট শব্দ মা দিয়ে, যার অর্থ তিনি করেন 'যা'। তখন কথাটা দাঁড়ায়: তিনি তোমার কাছে যে জ্ঞান আমানত রেখেছেন, অথবা যা দিয়ে তোমাকে আলাদা করে নবী বানিয়েছেন। এরপর তিনি আরেকটি মত আনেন: কথাটা আসলে কসম, আর মা এখানে কেবল জোড়া লাগানোর শব্দ। তোমার কাছে তাঁর অঙ্গীকারের কসম, আমাদের জন্য দোয়া করো। এ পাঠে মূসা (আঃ)-এর কাছে কী আছে, তারা আর তার বর্ণনা দিচ্ছে না। সেটার কসম দিয়ে তাঁকে দোয়া করতে চাপ দিচ্ছে।"
+          },
+          {
+            "en": "As-Sa'di hears them seeking Musa's (AS) intercession through what Allah had entrusted to him of revelation and law. The Muyassar is the most specific: by what He revealed to you about lifting the punishment through repentance. If that is what they meant, they already knew the condition, and named it while asking. The same phrase returns in 43:49, where the commentators have their own list of readings and where Musa (AS) is addressed as a magician. Here they call him by his name.",
+            "bn": "সা'দীর পাঠে তারা মূসা (আঃ)-কে সুপারিশকারী ধরছে, আল্লাহ তাঁর কাছে যে ওহী ও শরীয়ত রেখেছেন তার দোহাই দিয়ে। মুয়াসসারের কথা সবচেয়ে নির্দিষ্ট: তওবা করলে আযাব তুলে নেওয়া হবে, তিনি ওহীতে তোমাকে এই যা জানিয়েছেন, তার দোহাই। তারা যদি এটাই বুঝিয়ে থাকে, তবে শর্তটা তাদের জানাই ছিল, আর চাওয়ার সময় নিজেদের মুখেই তা বলেছে। একই বাক্যাংশ ফিরে আসে ৪৩:৪৯ আয়াতে। সেখানে তাফসীরকারদের ব্যাখ্যার তালিকা আলাদা, আর মূসা (আঃ)-কে ডাকা হয় জাদুকর বলে। এখানে তারা তাঁকে নাম ধরে ডাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Promises for One Relief",
+          "bn": "এক স্বস্তির বদলে দুই ওয়াদা"
+        },
+        "p": [
+          {
+            "en": "La'in kashafta 'anna r-rijz: if you remove the rijz from us. The sentence sounds as though Musa (AS) himself would do the removing. Al-Qurtubi adds what is understood: by your supplication to your God, until He removes it. Their own plea had said as much, call on your Lord for us, and 7:135 names the One who did it: We removed. One more thing in the wording, and this is our own remark, not the commentators': they say your Lord, not our Lord. They know who can lift it, and still speak of Him as someone else's.",
+            "bn": "লাইন কাশাফতা আন্নার রিজয: তুমি যদি আমাদের উপর থেকে রিজয সরিয়ে দাও। শুনতে এমন, যেন সরানোর কাজটা মূসা (আঃ) নিজেই করবেন। না বলা কথাটা কুরতুবী জুড়ে দেন: তোমার ইলাহের কাছে তোমার দোয়ার মাধ্যমে, যতক্ষণ না তিনি সরিয়ে দেন। তাদের মিনতিতেও তো সেই কথাই ছিল, তোমার রবকে ডাকো। আর ৭:১৩৫ জানায় কাজটা কার: আমি সরিয়ে দিলাম। শব্দে আরও একটি জিনিস চোখে পড়ে, তবে এ কথা আমাদের, তাফসীরকারদের নয়। তারা বলে তোমার রব, আমাদের রব নয়। বিপদ কে সরাতে পারেন তারা জানে, তবু তাঁর কথা বলে যেন তিনি কেবল অন্যের রব।"
+          },
+          {
+            "en": "Then come two promises. La-nu'minanna laka: we will affirm as true what you brought and what you called us to, at-Tabari explains, and acknowledge it to you. Wa-la-nursilanna ma'aka Bani Isra'il: we will let the Children of Israel go with you and not stop them from going wherever they wish; the Muyassar says the same. The second is exactly what Musa (AS) had asked for in 7:105. Al-Qurtubi adds what it would cost them: they had been using them as servants.",
+            "bn": "এরপর দুটি ওয়াদা। প্রথমটি লানু'মিনান্না লাকা। তাবারীর ব্যাখ্যায়: তুমি যা এনেছ আর যেদিকে ডেকেছ, আমরা তা সত্য বলে মানব, তোমার কাছে তা স্বীকারও করব। দ্বিতীয়টি ওয়ালানুরসিলান্না মাআকা বনী ইসরাঈল: বনী ইসরাঈলকে তোমার সঙ্গে ছেড়ে দেব, তারা যেখানে যেতে চায় বাধা দেব না। মুয়াসসারও তা-ই বলে। ৭:১০৫ আয়াতে মূসা (আঃ) ঠিক এই দাবিই করেছিলেন। এতে তাদের কী ছাড়তে হবে, কুরতুবী তা ধরিয়ে দেন: বনী ইসরাঈলকে তারা নিজেদের কাজে খাটাত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asked Once, or Each Time",
+          "bn": "একবারের কথা, না বারবারের"
+        },
+        "p": [
+          {
+            "en": "Did they say this once, or again and again? The answer follows from the first question. If the rijz was a plague that came sixth, this is one scene. If it was the five signs, the words were repeated. Ibn Zayd, in at-Tabari: at every one of them they would make him a pledge, then break it. As-Sa'di: whenever one of them struck, they said this. Ibn Ishaq's account, which Ibn Kathir relays, already has the plea under the flood: the water stood on the land, they could neither plough nor do any work, hunger wore them out, and then they said these words.",
+            "bn": "কথাটা তারা একবার বলেছিল, না বারবার? প্রথম প্রশ্নের উত্তরের উপরই এটা নির্ভর করে। রিজয যদি ষষ্ঠবারে আসা প্লেগ হয়, তবে এ একটিমাত্র দৃশ্য। আর যদি সেই পাঁচ নিদর্শন হয়, তবে কথাগুলো বারবার বলা। তাবারীর বর্ণনায় ইবন যায়দ বলেন: প্রতিটির বেলায় তারা তাঁর সঙ্গে অঙ্গীকার করত, তারপর ভাঙত। সা'দী বলেন: এর যেটিই তাদের উপর আসত, তারা এ কথা বলত। ইবন কাসীর ইবন ইসহাকের যে বর্ণনা আনেন, তাতে প্লাবনের সময়েই এ মিনতি আছে: জমিতে পানি জমে আছে, চাষ বা অন্য কোনো কাজের উপায় নেই, ক্ষুধায় তারা কাহিল। তখনই তারা এ কথা বলে।"
+          },
+          {
+            "en": "As-Sa'di also says what lay behind the words. In this they were liars, he writes: they had no aim except that what had come down on them should go, and they supposed that once it was lifted nothing else would strike them. The first charge is about intent: the request was real and the promise was not. The second is about reckoning: they took relief from one trouble to mean that no other would follow. What they did when it was lifted is the subject of 7:135.",
+            "bn": "কথার আড়ালে কী ছিল, সা'দী তা-ও বলেন। তাঁর ভাষায়, এতে তারা ছিল মিথ্যাবাদী। যা নেমে এসেছে তা সরে যাক, এ ছাড়া তাদের আর কোনো উদ্দেশ্য ছিল না। তারা ধরে নিয়েছিল, এটা উঠে গেলে আর কিছু তাদের ধরবে না। প্রথম কথাটি নিয়তের: চাওয়াটা সত্যি ছিল, ওয়াদাটা ছিল না। দ্বিতীয় কথাটি হিসাবের: একটা বিপদ কেটে যাওয়াকে তারা ধরে নিয়েছিল আর কোনো বিপদ না আসার নিশ্চয়তা বলে। বিপদ সরে যাওয়ার পর তারা কী করল, সে কথা ৭:১৩৫ আয়াতের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Epidemic Names the Guilty",
+          "bn": "মহামারি কাউকে অপরাধী বানায় না"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: Pharaoh's people, under a punishment Allah sent on them, pleading with the prophet they had refused. It licenses nothing against any living person or community, and no people of today stands in their place. Nor is any illness today a verdict on those who fall ill. Whoever calls an epidemic Allah's punishment on a town, a nation or a patient is claiming a knowledge that this verse gives to no one.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। পাঠে যা আছে, আয়াতটি কেবল তা-ই বর্ণনা করে: আল্লাহর পাঠানো আযাবে পড়ে ফেরাউনের লোকেরা সেই নবীর কাছেই মিনতি করছে, যাঁকে তারা মানেনি। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না, আজকের কোনো জাতিও তাদের জায়গায় দাঁড়িয়ে নেই। আজকের কোনো অসুখও অসুস্থ মানুষের বিরুদ্ধে কোনো রায় নয়। কোনো শহর, জাতি বা রোগীর দিকে আঙুল তুলে যে বলে, এ মহামারি তাদের উপর আল্লাহর শাস্তি, সে এমন জ্ঞানের দাবি করে, যা এ আয়াত কাউকে দেয়নি।"
+          },
+          {
+            "en": "At-Tabari's caution makes the point stronger. Even with the verse in front of him he would not fix the name of the affliction, because Allah had not told us and no sound report from His Messenger ﷺ had settled it. How then could we announce the reason for a sickness about which nothing was revealed? In a general narration, not attached to this verse, Aisha (RA) relates from the Prophet ﷺ in al-Bukhari (5734) that plague was a punishment Allah used to send on whom He willed, and then made a mercy for the believers. What we owe the sick is care and du'a, not guesses about their sins.",
+            "bn": "তাবারীর সাবধানতা কথাটাকে আরও জোরালো করে। আয়াতটি তাঁর সামনেই ছিল, তবু বিপদটার নাম তিনি ঠিক করে দেননি। কারণ আল্লাহ তা জানাননি, তাঁর রাসূল ﷺ থেকেও মীমাংসা করার মতো কোনো সহীহ খবর আসেনি। তাহলে যে অসুখ নিয়ে কোনো ওহীই নেই, তার কারণ আমরা ঘোষণা করি কীভাবে? বুখারীর (৫৭৩৪) একটি সাধারণ হাদীসে, যা এ আয়াতের সঙ্গে যুক্ত নয়, আয়েশা (রাঃ) নবী ﷺ থেকে বর্ণনা করেন: প্লেগ ছিল এক আযাব, আল্লাহ যার উপর চাইতেন পাঠাতেন। পরে একে তিনি মুমিনদের জন্য রহমত বানিয়ে দেন। অসুস্থ মানুষের পাওনা সেবা আর দোয়া, তার গুনাহ নিয়ে অনুমান নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before Saying Pray for Me",
+          "bn": "দোয়া করবেন, বলার আগে"
+        },
+        "p": [
+          {
+            "en": "What remains is a question about asking. These people went to the right man and asked for the right thing, and on as-Sa'di's reading the fault lay in what they meant by it. Asking a righteous person to pray for us is easy, and it is just as easy to hide behind: let the devout aunt, the teacher, the friend leaving for Hajj carry it, while the thing I know I should change stays where it is. The request is good. It becomes honest when I join it, with my own du'a and my own turning back.",
+            "bn": "বাকি থাকে চাওয়া নিয়ে একটি প্রশ্ন। এই লোকেরা ঠিক মানুষের কাছেই গিয়েছিল, ঠিক জিনিসই চেয়েছিল। সা'দীর পাঠে গলদ ছিল তাদের নিয়তে। নেক কাউকে 'আমার জন্য দোয়া করবেন' বলা সহজ। এর আড়ালে লুকানোও ততটাই সহজ: দোয়ার ভার থাক পরহেজগার খালা, উস্তাদ বা হজে রওনা হওয়া বন্ধুর উপর, আর যে জিনিসটা বদলানো দরকার বলে আমি জানি, সেটা যেখানে আছে সেখানেই থাক। দোয়া চাওয়া ভালো কাজ। তা খাঁটি হয় তখন, যখন আমি নিজেও তাতে শরিক হই, নিজের দোয়া আর নিজের তওবা নিয়ে।"
+          },
+          {
+            "en": "And there is the man they asked. They had called him an ill omen, called his signs magic, and kept his people at work. In Ibn Ishaq's account, as Ibn Kathir relays it, their plea is answered at once: so Musa prayed to his Lord. It is one scene in a long story, and 10:88 records a very different prayer; nor does anything here suggest that he dropped the demand for his people's freedom. If someone who wronged me is in trouble today, could I ask tonight for their trouble to be lifted?",
+            "bn": "আর আছেন সেই মানুষটি, যাঁর কাছে তারা চেয়েছিল। তাঁকে তারা অলক্ষুণে বলেছে, তাঁর নিদর্শনকে বলেছে জাদু, তাঁর জাতিকে নিজেদের কাজে খাটিয়েছে। ইবন কাসীরের আনা ইবন ইসহাকের বর্ণনায় তাদের মিনতির ঠিক পরেই আসে: তখন মূসা তাঁর রবের কাছে দোয়া করলেন। লম্বা এক কাহিনির এটি একটিমাত্র দৃশ্য, আর ১০:৮৮ আয়াতে আছে একেবারে ভিন্ন এক দোয়া। নিজের জাতির মুক্তির দাবি তিনি ছেড়ে দিয়েছিলেন, এমন কোনো ইঙ্গিতও এখানে নেই। আমার উপর যে অন্যায় করেছে, সে যদি আজ বিপদে থাকে, আজ রাতে আমি কি তার বিপদ কেটে যাওয়ার দোয়া করতে পারি?"
+          }
+        ]
+      }
+    ]
+  },
   "7:136": {
     "sections": [
       {

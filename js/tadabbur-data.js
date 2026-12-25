@@ -61453,6 +61453,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "What Allah has taught you guards you while you live by it; stay inside it by acting on it, and hear this unnamed man's news as a warning to yourself.",
     "lessonBn": "আল্লাহ আপনাকে যা শিখিয়েছেন, তা মেনে চললে সেটাই আপনাকে আগলে রাখে। আমল দিয়ে তার ভেতরেই থাকুন, আর এই নাম-না-বলা লোকের খবরকে নিজের জন্য সতর্কবাণী হিসেবে শুনুন।"
+  },
+  "7:134": {
+    "reflectionEn": "Trouble falls, and the people who had called his signs magic run to the one man they refused. They ask well: call on your Lord for us. They promise well too: we will believe you, we will let your people go. Every word is in place, yet they still say your Lord, not our Lord. They wanted the trouble gone, and left the One who could lift it to somebody else. I know that way of asking. I hand my worry to a person I think is closer to Allah, feel lighter, and change nothing. The verse does not blame the asking. It makes me look at what I meant by it. The next time I say pray for me, will I be praying too?",
+    "reflectionBn": "বিপদ নেমে আসে। যারা তাঁর নিদর্শনকে জাদু বলেছিল, তারাই এবার ছুটে যায় সেই মানুষটির কাছে, যাঁকে তারা মানেনি। চাওয়াটা সুন্দর: আমাদের জন্য তোমার রবকে ডাকো। ওয়াদাও সুন্দর: আমরা তোমার উপর ঈমান আনব, তোমার লোকদের যেতে দেব। প্রতিটি কথা ঠিকঠাক, তবু তারা বলে তোমার রব, আমাদের রব নয়। তারা চেয়েছিল বিপদটা দূর হোক। আর যিনি তা সরাতে পারেন, তাঁর সঙ্গে সম্পর্কটা ছেড়ে দিয়েছিল অন্যের উপর। এভাবে চাওয়া আমারও চেনা। যাঁকে আল্লাহর বেশি কাছের মনে করি, দুশ্চিন্তাটা তাঁর হাতে তুলে দিই, মন হালকা হয়, আর আমি একটুও বদলাই না। আয়াত চাওয়াটাকে দোষ দেয় না। শুধু দেখতে বলে, চাওয়ার ভেতরে আমার নিয়ত কী ছিল। এরপর যখন কাউকে বলব আমার জন্য দোয়া করবেন, তখন আমি নিজেও কি দোয়া করব?",
+    "pointsEn": [
+      "When I last asked someone to pray for me, did I also ask Allah myself?",
+      "What have I promised Allah if a trouble passes, and did I mean it while I was saying it?",
+      "Do I speak to Allah as my Lord on easy days, or do I treat Him as Someone other people know better?",
+      "When I hear of an illness spreading somewhere, is my first word a prayer for the people there or a judgement on them?",
+      "Who has wronged me and is struggling now, and could I ask Allah to ease it for them?"
+    ],
+    "pointsBn": [
+      "শেষবার যখন কাউকে আমার জন্য দোয়া করতে বলেছি, তখন আমি নিজেও কি আল্লাহর কাছে চেয়েছিলাম?",
+      "কোনো বিপদ কেটে গেলে কী করব বলে আল্লাহকে কথা দিয়েছি? বলার সময় কথাটা কি মন থেকে বলেছিলাম?",
+      "সহজ দিনগুলোতে আমি কি আল্লাহকে নিজের রব বলে ডাকি, নাকি ভাবি তাঁকে অন্যরাই বেশি চেনে?",
+      "কোথাও অসুখ ছড়ানোর খবর শুনলে আমার মুখে প্রথমে কী আসে: সেখানকার মানুষের জন্য দোয়া, নাকি তাদের নিয়ে রায়?",
+      "কে আমার উপর অন্যায় করেছে আর এখন নিজে কষ্টে আছে? তার কষ্ট সহজ করে দিতে আমি কি আল্লাহর কাছে চাইতে পারি?"
+    ],
+    "lessonEn": "Ask others to pray for you, but do not leave your Lord to them: turn to Him yourself, and mean the promise you make while the trouble is still there.",
+    "lessonBn": "অন্যের কাছে দোয়া চান, তবে রবের কাছে চাওয়ার কাজটা শুধু তাদের উপর ছেড়ে দেবেন না। নিজেও তাঁর দিকে ফিরুন, আর বিপদের মধ্যে যে ওয়াদা করেন, তা মন থেকে করুন।"
   }
 };
 
