@@ -4155,6 +4155,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:46": {
+    "sections": [
+      {
+        "h": {
+          "en": "Asked About Your Own Ears",
+          "bn": "নিজের কান নিয়ে প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "6:45 closed the account of nations long gone. Now the Prophet ﷺ is told to turn to the people in front of him and ask about something nearer than any nation of the past: qul ara'aytum in akhadha llahu sam'akum wa absarakum wa khatama 'ala qulubikum. Say, have you considered: if Allah took away your hearing and your sight and set a seal upon your hearts, what god other than Allah could bring it back to you? The evidence is not far off. It is the very power by which they hear the question.",
+            "bn": "আগের আয়াত ৬:৪৫ শেষ করেছে বহু আগে চলে যাওয়া জাতিদের কাহিনি। এবার নবী ﷺ-কে বলা হচ্ছে সামনের মানুষগুলোর দিকে ফিরতে, আর এমন কিছু নিয়ে প্রশ্ন করতে যা অতীতের যেকোনো জাতির চেয়ে কাছের। কুল আরাআইতুম ইন আখাযাল্লাহু সামআকুম ওয়া আবসারাকুম ওয়া খাতামা আলা কুলূবিকুম। বলো, ভেবে দেখেছ কি, আল্লাহ যদি তোমাদের শোনার শক্তি আর দেখার শক্তি নিয়ে নেন, তোমাদের অন্তরে মোহর মেরে দেন, তবে আল্লাহ ছাড়া কোন ইলাহ তা তোমাদের ফিরিয়ে এনে দেবে? প্রমাণ খুঁজতে দূরে যেতে হয় না। যে শক্তি দিয়ে তারা প্রশ্নটা শুনছে, সেটাই প্রমাণ।"
+          },
+          {
+            "en": "At-Tabari names those being asked: people who set idols equal to Allah and who denied the Prophet ﷺ. Al-Baghawi addresses them in two words, O idolaters. Al-Muyassar opens the question with akhbiruni, tell me, and al-Qurtubi says that ara'aytum here means 'alimtum, have you known. The longer form, ara'aytakum, is discussed at 6:40. Al-Qurtubi adds that the answer to the if has been left out, and that it would be: then who will bring it to you? The listener is left to say it for himself.",
+            "bn": "প্রশ্নটা কাদের, তাবারী তা বলে দেন: যারা মূর্তিকে আল্লাহর সমান বানায় আর নবী ﷺ-কে মিথ্যা বলে। বাগাভী তাদের ডাকেন দুই শব্দে, হে মুশরিকরা। মুয়াসসার প্রশ্নটা শুরু করে আখবিরূনী দিয়ে, আমাকে জানাও। কুরতুবী বলেন, এখানে আরাআইতুম মানে আলিমতুম, তোমরা কি জেনেছ। এর লম্বা রূপ আরাআইতাকুমের আলোচনা আছে ৬:৪০ আয়াতে। কুরতুবী আরও বলেন, 'যদি'র জবাবটা আয়াতে উহ্য রাখা হয়েছে। সেটা হবে: তবে কে তা তোমাদের এনে দেবে? কথাটা শ্রোতা নিজের মুখেই বলুক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Taken in Which Sense",
+          "bn": "নিয়ে নেওয়ার মানে কী"
+        },
+        "p": [
+          {
+            "en": "On the plainest reading, hearing and sight themselves would go. At-Tabari paraphrases it as Allah taking away your hearing and taking away your sight. Al-Baghawi says: so that you would hear nothing at all and see nothing. As-Sa'di says: and you were left without hearing, sight or reason. Ibn Kathir gives this sense first too, that He withdraws them from you just as He gave them, and sets 67:23 beside it, where Allah brought you into being and made hearing and sight for you. The Giver is able to withdraw.",
+            "bn": "সবচেয়ে সোজা পাঠে, শোনা আর দেখার শক্তিই চলে যাবে। তাবারীর ব্যাখ্যায়, আল্লাহ তোমাদের শ্রবণ নিয়ে গেলেন, দৃষ্টি নিয়ে গেলেন। বাগাভী বলেন, ফলে তোমরা একেবারে কিছুই শুনবে না, কিছুই দেখবে না। সা'দীর কথায়, তোমরা রয়ে গেলে শ্রবণ, দৃষ্টি আর বুদ্ধি ছাড়া। ইবন কাসীরও প্রথমে এ অর্থই দেন: তিনি যেমন তোমাদের এগুলো দিয়েছিলেন, তেমনি তুলে নেবেন। পাশে তিনি রাখেন ৬৭:২৩, যেখানে আল্লাহই মানুষকে অস্তিত্বে এনেছেন আর তার জন্য শ্রবণ ও দৃষ্টি বানিয়েছেন। যিনি দিয়েছেন, তিনি তুলে নিতেও পারেন।"
+          },
+          {
+            "en": "Ibn Kathir then allows a second sense. The words may express being kept from the benefit that hearing and sight should bring in religion. That, he says, is why the next clause is, and set a seal upon your hearts. He supports it with 10:31, who owns hearing and sight, and 8:24, know that Allah comes between a person and his heart. On this reading ears and eyes may work perfectly while the real gift is lost: sounds arrive, sights arrive, and nothing in them leads a person to the truth.",
+            "bn": "এরপর ইবন কাসীর দ্বিতীয় একটি অর্থের সম্ভাবনা রাখেন। কথাটার মানে হতে পারে, দ্বীনের দিক থেকে শ্রবণ আর দৃষ্টির যে উপকার পাওয়ার কথা, তা আটকে দেওয়া। তাঁর মতে এ কারণেই পরের অংশে এসেছে, আর তোমাদের অন্তরে মোহর মেরে দেন। সমর্থনে তিনি আনেন ১০:৩১, শ্রবণ আর দৃষ্টির মালিক কে, আর ৮:২৪, জেনে রাখো, আল্লাহ মানুষ ও তার অন্তরের মাঝখানে এসে দাঁড়ান। এভাবে পড়লে কান আর চোখ ঠিকঠাক কাজ করলেও আসল নেয়ামতটা হারিয়ে যেতে পারে। আওয়াজ আসে, দৃশ্য আসে, কিন্তু কিছুই মানুষকে সত্যের দিকে নিয়ে যায় না।"
+          },
+          {
+            "en": "Al-Qurtubi brings a third sense, under the words it is said: what is meant is the faculties that reside in these organs. He adds that Allah may take the organs and their faculties together and leave nothing, and he quotes 4:47, before We wipe out faces. His own gloss on the verb take is to remove and to pull away. None of the three senses is preferred here.",
+            "bn": "কুরতুবী 'বলা হয়' কথাটি দিয়ে তৃতীয় একটি অর্থ আনেন। উদ্দেশ্য হলো সেই শক্তিগুলো, যা এসব অঙ্গের ভেতরে থাকে। তিনি যোগ করেন, আল্লাহ অঙ্গ আর তার শক্তি দুটোই একসঙ্গে নিয়ে নিতে পারেন, কিছুই বাকি না রেখে। সঙ্গে উদ্ধৃত করেন ৪:৪৭ আয়াতের কথা, আমি মুখমণ্ডল মুছে দেওয়ার আগে। নেওয়া ক্রিয়াটির অর্থ তিনি নিজে করেন সরিয়ে নেওয়া আর টেনে তুলে নেওয়া। তিনটি অর্থের কোনোটিকে এখানে এগিয়ে রাখা হলো না।"
+          },
+          {
+            "en": "One thing has to be said plainly. The question begins with if, and it speaks to its listeners as people who have hearing and sight. Its subject is what Allah is able to do, and who else could undo it. Nothing here makes deafness, blindness or any other disability a punishment, or the sign of a sealed heart, and none of the commentaries read here says so. A person who cannot hear or see may have a heart wide open to Allah.",
+            "bn": "একটা কথা এখানে সোজাসুজি বলা দরকার। প্রশ্নটা শুরু হয়েছে 'যদি' দিয়ে, আর শ্রোতাদের ধরা হয়েছে এমন মানুষ হিসেবে যাদের শ্রবণ ও দৃষ্টি আছে। এর বিষয় হলো আল্লাহ কী করতে পারেন, আর তা ফেরানোর সাধ্য আর কার আছে। কানে না শোনা, চোখে না দেখা বা অন্য কোনো প্রতিবন্ধিতা যে শাস্তি, কিংবা অন্তরে মোহর পড়ার আলামত, এমন কোনো কথা এখানে নেই। এখানে দেখা কোনো তাফসীরও তা বলে না। যিনি শুনতে বা দেখতে পান না, তাঁর অন্তর আল্লাহর জন্য পুরোপুরি খোলা থাকতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Heart Closes Too",
+          "bn": "অন্তরও যখন বন্ধ"
+        },
+        "p": [
+          {
+            "en": "The third loss goes deepest. At-Tabari explains the seal by its effect: until you understand no speech, see no proof and grasp nothing that can be grasped. What such a heart fails to see, in his wording, is not light but an argument. Al-Baghawi carries it further: until you understand nothing, and no longer know even what you know of the affairs of this world. In his reading the seal would cover the everyday understanding people live by, and not religion alone. What khatm means, and how a heart can be sealed, is told at 2:7.",
+            "bn": "তৃতীয় ক্ষতিটা সবচেয়ে গভীরে। মোহরের ফল কী, তাবারী তা দিয়েই বোঝান: ফলে তোমরা কোনো কথা বুঝবে না, কোনো দলিল দেখবে না, বোঝার মতো কিছুই ধরতে পারবে না। তাঁর কথায়, এমন অন্তর যা দেখতে পায় না তা আলো নয়, দলিল। বাগাভী কথাটা আরও দূরে নিয়ে যান: তোমরা কিছুই বুঝবে না, দুনিয়ার যেসব বিষয় এখন জানো তাও আর জানবে না। তাঁর পাঠে মোহরটা শুধু দ্বীনের বুঝ নয়, যে সাধারণ বুঝ নিয়ে মানুষ রোজ চলে, তাকেও ঢেকে ফেলত। খাতম শব্দের অর্থ কী, অন্তরে মোহর কীভাবে হয়, সে আলোচনা ২:৭ আয়াতে।"
+          },
+          {
+            "en": "Hearing is named before sight. Al-Qurtubi relays from an-Naqqash that this verse holds a proof that hearing is better than sight, because it comes first here and in other verses. The inference is an-Naqqash's, and it is left here under his name. It compares two faculties, never two people. The order of hearing, sight and then hearts is also found in 16:78 and 23:78, whose articles say more about it.",
+            "bn": "শ্রবণের নাম এসেছে দৃষ্টির আগে। কুরতুবী নাক্কাশের কথা আনেন: এ আয়াতে প্রমাণ আছে যে দৃষ্টির চেয়ে শ্রবণ উত্তম, কারণ এখানে আর অন্য আয়াতেও তা আগে এসেছে। সিদ্ধান্তটা নাক্কাশের, এখানে তাঁর নামেই রাখা হলো। তুলনাটা দুটি শক্তির মধ্যে, মানুষে মানুষে নয়। আগে শ্রবণ, তারপর দৃষ্টি, তারপর অন্তর, এ ক্রম ১৬:৭৮ আর ২৩:৭৮ আয়াতেও আছে। সেখানে ক্রমটা নিয়ে যা বলা হয়েছে, তা ওই দুই আয়াতের লেখায় পাওয়া যাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Small Word, Three Losses",
+          "bn": "তিন ক্ষতি, এক সর্বনাম"
+        },
+        "p": [
+          {
+            "en": "Man ilahun ghayru llahi ya'tikum bihi: what god other than Allah could bring it to you? Three things were named, yet the pronoun in bihi is singular. At-Tabari raises the question himself and allows two answers. It may stand for whatever was taken from you, the hearing, the sight and the hearts together, since the Arabs use a single pronoun for several actions, as in, your coming and your going, it pleases me. Or it may go back to the hearing, a word that is itself singular in the verse.",
+            "bn": "মান ইলাহুন গাইরুল্লাহি ইয়া'তীকুম বিহি: আল্লাহ ছাড়া কোন ইলাহ তা তোমাদের এনে দেবে? বলা হলো তিনটি জিনিসের কথা, অথচ বিহি শব্দের সর্বনামটি একবচন। তাবারী নিজেই প্রশ্নটা তোলেন, আর দুটি উত্তরকেই সম্ভব বলেন। এক, সর্বনামটি বোঝায় তোমাদের কাছ থেকে যা নেওয়া হলো তার সবটা, শ্রবণ, দৃষ্টি আর অন্তর মিলিয়ে। আরবরা একাধিক কাজের জন্যও একটিমাত্র সর্বনাম বসায়, যেমন বলে, তোমার আসা আর যাওয়া, এটা আমার ভালো লাগে। দুই, সর্বনামটি ফেরে শ্রবণের দিকে, আয়াতে যে শব্দটি নিজেও একবচন।"
+          },
+          {
+            "en": "Al-Baghawi and al-Qurtubi give both answers as well. If the pronoun refers to hearing, they say, the rest is included under it, as in 9:62, where Allah and His Messenger are named and one pronoun follows; that verse's article opens up the grammar. Al-Qurtubi adds a third possibility, any one of the things mentioned. A last view, which he and at-Tabari both report without a name, takes the pronoun to mean guidance: who but Allah could bring you guidance? The views are left side by side here. On every one of them the question has the same answer: no one.",
+            "bn": "বাগাভী আর কুরতুবীও দুটি উত্তরই দেন। তাঁরা বলেন, সর্বনামটি শ্রবণের দিকে ফিরলে বাকিগুলো তার ভেতরেই ধরা থাকে, যেমন ৯:৬২ আয়াতে আল্লাহ আর তাঁর রাসূলের নাম নিয়ে পরে এসেছে একটিমাত্র সর্বনাম। সে আয়াতের লেখায় ব্যাকরণটা খুলে বলা আছে। কুরতুবী তৃতীয় সম্ভাবনা যোগ করেন: উল্লেখ করা জিনিসগুলোর যেকোনো একটি। শেষ মতটি তিনি আর তাবারী দুজনেই কারও নাম ছাড়া আনেন: সর্বনামটি বোঝায় হিদায়াত, আল্লাহ ছাড়া কে তোমাদের হিদায়াত এনে দেবে? মতগুলো এখানে পাশাপাশিই রইল। যেভাবেই পড়া হোক, প্রশ্নের উত্তর একটাই: কেউ না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Could Give It Back",
+          "bn": "ফিরিয়ে দেওয়ার সাধ্য কার"
+        },
+        "p": [
+          {
+            "en": "At-Tabari says what this speech is for: Allah is teaching His Prophet ﷺ the argument to put to those who associate others with Him. Tell them, in his paraphrase, that those you worship besides Allah hold neither harm nor benefit for you. Worship is owed only to Him in whose hand are harm and benefit, withholding and giving, who is able to do all that He wills. It is not owed to anything that has no power at all.",
+            "bn": "এ কথা কেন, তাবারী তা বলে দেন। আল্লাহ তাঁর নবী ﷺ-কে শেখাচ্ছেন, যারা তাঁর সঙ্গে শরীক করে তাদের সামনে কোন দলিল রাখতে হবে। তাবারীর ভাষায়, তাদের বলো: আল্লাহ ছাড়া যাদের ইবাদত করো, তারা তোমাদের ক্ষতিরও মালিক নয়, উপকারেরও নয়। ইবাদতের হক শুধু তাঁর, যাঁর হাতে ক্ষতি আর উপকার, আটকে রাখা আর ঢেলে দেওয়া, যিনি যা চান তা করতে পারেন। কোনো কিছুর উপর যার ক্ষমতাই নেই, এ হক তার নয়।"
+          },
+          {
+            "en": "Is there another god, he goes on, who could return these things, so that you should worship him, or give him a share in the worship of your Lord? That Lord is able to take them from you and to return them to you if He wills. As-Sa'di turns the same point into a rebuke: if no one but Allah can bring it, why did you worship beside Him one who has no power over anything unless Allah wills it? He starts from creation: the One who is alone in creating and managing all things is alone in being God.",
+            "bn": "তিনি আরও বলেন, আর কোনো ইলাহ কি আছে যে এসব ফিরিয়ে দেবে, যাতে তোমরা তার ইবাদত করো, কিংবা তোমাদের রবের ইবাদতে তাকে ভাগ দাও? সেই রব তো এগুলো নিয়ে নিতেও পারেন, চাইলে ফিরিয়ে দিতেও পারেন। সা'দী একই কথা ধরেন তিরস্কারের সুরে: আল্লাহ ছাড়া কেউ যদি তা এনে দিতে না পারে, তবে তাঁর সঙ্গে এমন কারও ইবাদত করলে কেন, আল্লাহ না চাইলে কোনো কিছুর উপর যার ক্ষমতা নেই? সা'দীর শুরুটা সৃষ্টি থেকে: সবকিছুর সৃষ্টি আর পরিচালনায় যিনি একা, ইলাহ হিসেবেও তিনি একা।"
+          },
+          {
+            "en": "The same words, what god other than Allah could bring you, are put twice more in Surah al-Qasas. Who could bring you light, if the night were made to last until the Day of Resurrection (28:71)? Who could bring you a night to rest in, if the day were made to last (28:72)? There the gift imagined missing lies outside a person; here it lies within. In all three places the listener is asked to picture something familiar gone, and to say who could restore it.",
+            "bn": "আল্লাহ ছাড়া কোন ইলাহ তোমাদের এনে দেবে, এই একই কথা সূরা কাসাসে আরও দুবার এসেছে। রাতকে যদি কিয়ামত পর্যন্ত লম্বা করে দেওয়া হয়, কে তোমাদের আলো এনে দেবে (২৮:৭১)? দিনকে যদি তেমনি লম্বা করে দেওয়া হয়, কে এনে দেবে বিশ্রামের রাত (২৮:৭২)? সেখানে যে নেয়ামত নেই বলে ভাবতে বলা হয়েছে, তা মানুষের বাইরের। এখানে তা মানুষের ভেতরের। তিনটি জায়গাতেই শ্রোতাকে বলা হচ্ছে চেনা কোনো জিনিস হারিয়ে গেছে ভাবতে, তারপর নিজেই বলতে, কে তা ফিরিয়ে দেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Proof Following Proof",
+          "bn": "একের পর এক প্রমাণ"
+        },
+        "p": [
+          {
+            "en": "Then the Prophet ﷺ is told to look: unzur kayfa nusarrifu l-ayat, see how We turn the verses about. At-Tabari explains: see how We send them proof after proof, and set out parables and lessons, so that they may take heed, remember and turn back. Ibn Kathir says: We make them clear, plain and explained, showing that there is no god but Allah. Al-Baghawi says: We make clear to them the signs that point to the oneness of Allah and to prophethood.",
+            "bn": "এবার নবী ﷺ-কে বলা হলো তাকাতে: উনযুর কাইফা নুসাররিফুল আয়াত, দেখো, আয়াতগুলো আমি কেমন ঘুরিয়ে ফিরিয়ে আনি। তাবারীর ব্যাখ্যা: দেখো, আমি কীভাবে তাদের সামনে একের পর এক দলিল আনি, উপমা আর শিক্ষার কথা তুলে ধরি, যাতে তারা শিক্ষা নেয়, মনে করে, ফিরে আসে। ইবন কাসীর বলেন, আমি সেগুলো স্পষ্ট করি, খুলে বলি, ব্যাখ্যা করি, আর সেগুলো দেখিয়ে দেয় যে আল্লাহ ছাড়া কোনো ইলাহ নেই। বাগাভী বলেন, তাওহীদ আর নবুওয়াতের দিকে নিয়ে যায় এমন আলামতগুলো আমি তাদের কাছে স্পষ্ট করি।"
+          },
+          {
+            "en": "Al-Qurtubi thinks of directions: the verses are brought from many sides, removing excuses and warning, stirring hope and stirring fear. As-Sa'di thinks of kinds: We vary them and bring them in every manner, to light up the truth and make plain the way of the criminals. The surah returns to this phrase in 6:65 and 6:105, and 17:41 uses the root of this Qur'an. Here it looks back at what has just been said. The question about hearing and sight is itself one of the turns.",
+            "bn": "কুরতুবী ভাবেন দিকের কথা: আয়াতগুলো নানা দিক থেকে আনা হয়, কখনো ওজরের পথ বন্ধ করে, কখনো সতর্ক করে, কখনো আশা জাগিয়ে, কখনো ভয় দেখিয়ে। সা'দী ভাবেন ধরনের কথা: আমি সেগুলো নানা রকমে আনি, যাতে সত্য আলোকিত হয় আর অপরাধীদের পথ স্পষ্ট হয়ে যায়। এ সূরা কথাটিতে ফিরে আসে ৬:৬৫ আর ৬:১০৫ আয়াতে। এই কুরআন সম্পর্কে একই ধাতু এসেছে ১৭:৪১ আয়াতে। এখানে কথাটা ফিরে তাকায় এইমাত্র বলা কথার দিকে। শ্রবণ আর দৃষ্টির প্রশ্নটাও তো আয়াত ঘুরিয়ে আনারই একটি ধরন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Like a Camel's Leaning Foot",
+          "bn": "উটের হেলে থাকা পায়ের মতো"
+        },
+        "p": [
+          {
+            "en": "Thumma hum yasdifun: then they turn away. At-Tabari gives the usage: a man sadafa from me with his face when he swerved and turned aside. Mujahid and Qatada say they turn away; Ibn 'Abbas (RA) says they swerve; as-Suddi's word is yasuddun. Al-Qurtubi counts as-Suddi among those who mean turning away. Ibn Kathir, in his own explanation, uses that same verb for barring others: they turn from the truth and keep people from following it.",
+            "bn": "সুম্মা হুম ইয়াসদিফূন: তারপরও তারা মুখ ফিরিয়ে নেয়। তাবারী ব্যবহারটা দেখান: কেউ মুখ ঘুরিয়ে আমার দিক থেকে সরে গেলে বলা হয়, সাদাফা। মুজাহিদ আর কাতাদা বলেন, তারা মুখ ফেরায়। ইবন আব্বাস (রাঃ) বলেন, তারা সরে যায়। সুদ্দীর শব্দটি ইয়াসুদ্দূন। কুরতুবী তাঁকে রাখেন তাঁদের দলে, যাঁদের কাছে অর্থটা মুখ ফেরানো। ইবন কাসীর নিজের ব্যাখ্যায় এই একই ক্রিয়া দিয়ে বোঝান অন্যদের আটকানো: তারা সত্য থেকে মুখ ফেরায়, মানুষকেও তা অনুসরণ করতে বাধা দেয়।"
+          },
+          {
+            "en": "Al-Qurtubi adds a picture. Sadaf in a camel, he says, is when the foot of its fore or hind leg leans towards the outer side. So the people of this verse are leaning, turned away from the proofs and the evidence. Read with that picture in mind, the word does not need a slammed door. A lean is enough. Each step lands a little to the side, and the road is lost although no one ever decided to leave it.",
+            "bn": "কুরতুবী একটি ছবিও যোগ করেন। উটের বেলায় সাদাফ মানে, তার সামনের বা পেছনের পায়ের পাতা বাইরের দিকে হেলে থাকা। তাই এ আয়াতের মানুষগুলো হেলে আছে, দলিল আর প্রমাণ থেকে মুখ ফিরিয়ে। ছবিটা মাথায় রেখে পড়লে বোঝা যায়, শব্দটার জন্য সজোরে দরজা বন্ধ করা লাগে না। একটু হেলে থাকাই যথেষ্ট। প্রতিটি পা একটু পাশে পড়ে, আর পথ হারিয়ে যায়, অথচ পথ ছাড়ার সিদ্ধান্ত কেউ কখনো নেয়নি।"
+          },
+          {
+            "en": "The verb carries no blame by itself. A line of Ibn ar-Riqa', quoted by at-Tabari and al-Qurtubi, uses it for women who turn away from every evil that should be guarded against. What the verse faults is the thing they turned from, and thumma, then, sharpens the fault. Even with this clarity, says Ibn Kathir; even with this complete explanation, says as-Sa'di. At-Tabari names what was refused: remembering, and taking the lesson. The root returns in 6:157.",
+            "bn": "ক্রিয়াটি নিজে থেকে দোষের নয়। তাবারী ও কুরতুবী ইবনুর রিকার একটি পঙ্‌ক্তি আনেন, যেখানে এমন নারীদের কথা আছে যাঁরা এড়ানোর মতো প্রতিটি মন্দ থেকে মুখ ফিরিয়ে নেন। আয়াত দোষ ধরে তারা কী থেকে মুখ ফেরাল তার। আর সুম্মা, তারপরও, সে দোষকে আরও স্পষ্ট করে। ইবন কাসীর বলেন, এত স্পষ্ট করার পরও। সা'দী বলেন, এই পূর্ণ ব্যাখ্যার পরও। কোন জিনিস ফিরিয়ে দেওয়া হলো, তাবারী তার নাম নেন: মনে করা আর শিক্ষা নেওয়া। একই ধাতু আবার এসেছে ৬:১৫৭ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "While the Gift Is Here",
+          "bn": "নেয়ামত থাকতে থাকতে"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse or reports an occasion on which it came down. The narrations on Allah turning hearts are told at 3:8, 2:93 and 15:15. Hearing, sight and understanding seldom feel like gifts that arrived, because for most of us they were there before we knew how to ask. By imagining them gone, the question lets us notice them.",
+            "bn": "এখানে দেখা কোনো তাফসীর এ আয়াতের সঙ্গে হাদিস জুড়ে দেয় না, নাযিলের কোনো উপলক্ষও জানায় না। আল্লাহ অন্তর ঘুরিয়ে দেন, এ নিয়ে বর্ণনাগুলো আছে ৩:৮, ২:৯৩ আর ১৫:১৫ আয়াতের লেখায়। শ্রবণ, দৃষ্টি আর বুঝকে কমই মনে হয় কারও দেওয়া উপহার, কারণ আমাদের বেশির ভাগের বেলায় চাইতে শেখার আগেই তা ছিল। সেগুলো নেই ভাবতে বলে প্রশ্নটা সেগুলোর কথা মনে করিয়ে দেয়।"
+          },
+          {
+            "en": "The verse is an argument about who deserves worship, put to people who set partners beside Allah, and it describes what the text describes. It licenses nothing against any living person or community. No one may use it to say that someone else's heart has been sealed, or to call another person's illness or disability a judgement from Allah. The turning away it speaks of is best looked for in oneself, in the verse met many times and answered with a small lean to the side.",
+            "bn": "এ আয়াত একটি দলিল, ইবাদতের হক কার তা নিয়ে, আর তা রাখা হয়েছিল তাদের সামনে যারা আল্লাহর সঙ্গে শরীক করত। যা বর্ণনা করার, আয়াত তা-ই বর্ণনা করে। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। এটা দেখিয়ে কেউ বলতে পারে না যে অন্য কারও অন্তরে মোহর পড়ে গেছে। কারও অসুস্থতা বা প্রতিবন্ধিতাকে আল্লাহর রায় বলার সুযোগও এতে নেই। মুখ ফেরানোর যে কথা এখানে আছে, তা খোঁজার সবচেয়ে ভালো জায়গা নিজের ভেতর: বহুবার পাওয়া সেই আয়াত, যার সামনে আমরা একটু পাশে হেলে যাই।"
+          },
+          {
+            "en": "So thank Allah for whatever share of these powers you have been given, and use them for what He gave them for. Ibn Kathir's second sense adds a request to the thanks: that what reaches us should also do us good. Ask Him for a heart that understands, since no one else could give one back. Then choose one verse you have met often, whether by ear, by eye or by touch, and let it change one thing this week. A lean is undone the way it began, a little at a time.",
+            "bn": "তাই এসব শক্তির যতটুকু আপনি পেয়েছেন, তার জন্য আল্লাহর শোকর করুন, আর যে কাজের জন্য তিনি দিয়েছেন সে কাজেই লাগান। ইবন কাসীরের দ্বিতীয় অর্থটি শোকরের সঙ্গে একটি চাওয়াও জুড়ে দেয়: যা আমাদের কাছে পৌঁছায়, তা যেন আমাদের উপকারেও আসে। তাঁর কাছে এমন অন্তর চান যা বোঝে, কারণ আর কেউ তা ফিরিয়ে দিতে পারে না। তারপর বহুবার পাওয়া একটি আয়াত বেছে নিন, শুনে, দেখে বা ছুঁয়ে যেভাবেই তা আপনার কাছে এসে থাকুক। এ সপ্তাহে সেটা দিয়ে একটা জিনিস বদলান। হেলে যাওয়া যেভাবে শুরু হয়েছিল, সেভাবেই তা সোজা হয়, একটু একটু করে।"
+          }
+        ]
+      }
+    ]
+  },
   "6:47": {
     "sections": [
       {

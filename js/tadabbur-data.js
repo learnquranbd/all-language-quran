@@ -60813,6 +60813,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "What was done before the command carries no blame; fear Allah once you know it, keep fearing Him, and rise to the good that He loves.",
     "lessonBn": "হুকুম আসার আগে যা হয়েছে তাতে দোষ নেই; জানার পর আল্লাহকে ভয় করুন, সেই ভয় ধরে রাখুন, আর এগিয়ে যান সেই ভালো কাজের দিকে, যা তিনি ভালোবাসেন।"
+  },
+  "6:46": {
+    "reflectionEn": "You are taking in these words right now with something you never earned. This verse asks you to imagine it gone: the hearing, the sight, and the heart that makes sense of both. Who, other than Allah, could bring it back? It says nothing against anyone who lives without sight or hearing. It asks who holds every gift, and it was put to people who leaned on others beside Him. Then it points to how many ways the signs are explained, and how people still turn aside. I know that turning. It is seldom a refusal. It is a small lean away from a verse I have met many times. What would I do with today's hearing, sight and understanding if I remembered whose they are?",
+    "reflectionBn": "এই কথাগুলো আপনার কাছে পৌঁছাচ্ছে এমন কিছুর ভেতর দিয়ে, যা আপনি নিজে অর্জন করেননি। আয়াতটি বলছে, ভাবুন তো, সেটা আর নেই: শোনার শক্তি, দেখার শক্তি, আর যে অন্তর এ দুইয়ের মানে বোঝে। আল্লাহ ছাড়া কে তা ফিরিয়ে দেবে? যিনি দেখতে বা শুনতে পান না, তাঁর বিরুদ্ধে এখানে একটি কথাও নেই। প্রশ্নটা হলো, সব নেয়ামত কার হাতে। আর তা রাখা হয়েছিল এমন মানুষের সামনে, যারা তাঁর পাশে অন্যদের উপরও ভর করত। এরপর আয়াত দেখায়, নিদর্শনগুলো কত ভাবে বোঝানো হয়, তবু মানুষ পাশ কাটিয়ে যায়। এই পাশ কাটানো আমার চেনা। তা খুব কমই সরাসরি অস্বীকার। বহুবার পাওয়া কোনো আয়াত থেকে একটুখানি সরে যাওয়া মাত্র। আজকের শোনা, দেখা আর বোঝার শক্তি কার, তা মনে থাকলে আমি এগুলো দিয়ে কী করতাম?",
+    "pointsEn": [
+      "Which everyday gift have I stopped noticing because it has never been missing?",
+      "If something I depend on were gone tomorrow, whom would my heart turn to first?",
+      "What do I lean on as though it could give me what only Allah can give?",
+      "Which verse have I met so often that I now lean away from it without noticing?",
+      "What have I taken in this week, and what good has it done in me?"
+    ],
+    "pointsBn": [
+      "প্রতিদিনের কোন নেয়ামতটা আমার আর চোখেই পড়ে না, কারণ তা কখনো হারায়নি?",
+      "যার উপর আমি নির্ভর করি, কাল যদি তা না থাকে, আমার অন্তর সবার আগে কার দিকে ফিরবে?",
+      "কোন জিনিসের উপর আমি এমনভাবে ভর করি, যেন আল্লাহ ছাড়া কেউ যা দিতে পারে না, তা সে আমাকে দেবে?",
+      "কোন আয়াত এতবার পেয়েছি যে এখন অজান্তেই তা থেকে একটু সরে যাই?",
+      "এ সপ্তাহে আমি কী কী ভেতরে নিয়েছি, আর তা আমার ভেতরে কী ভালো করেছে?"
+    ],
+    "lessonEn": "Thank Allah for every power you have while you have it, worship the One who alone could return it, and do not lean away from the verses that remind you.",
+    "lessonBn": "যে শক্তিটুকু আছে, থাকতে থাকতেই তার জন্য আল্লাহর শোকর করুন। যিনি একা তা ফিরিয়ে দিতে পারেন, ইবাদত করুন শুধু তাঁরই, আর যে আয়াতগুলো এ কথা মনে করায়, তা থেকে সরে যাবেন না।"
   }
 };
 
