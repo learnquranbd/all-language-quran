@@ -467,6 +467,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:7": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Questions, Then an Account",
+          "bn": "দুই প্রশ্নের পর পুরো বিবরণ"
+        },
+        "p": [
+          {
+            "en": "Fa-la-naqussanna 'alayhim bi-'ilmin wa-ma kunna gha'ibin: then We will surely relate it to them with knowledge, and We were never absent. The verse before it, 7:6, swore to two questionings: those to whom messengers were sent will be asked, and the messengers will be asked. What each side is asked, and the report of Ibn 'Abbas (RA) on it, is told in the reflection on 7:4. Now the direction turns. After the asking comes the telling, in a verse of only six words in Arabic, as short as 7:6 itself.",
+            "bn": "ফালানাকুসসান্না আলাইহিম বিইলমিন ওয়ামা কুন্না গাইবীন: তারপর আমি জ্ঞানের ভিত্তিতে তাদের কাছে সব বর্ণনা করব, আর আমি তো অনুপস্থিত ছিলাম না। আগের আয়াত ৭:৬ শপথ করে দুটি জিজ্ঞাসাবাদের কথা জানিয়েছে: যাদের কাছে রাসূল পাঠানো হয়েছিল তাদের জিজ্ঞেস করা হবে, রাসূলদেরও জিজ্ঞেস করা হবে। কাকে কী জিজ্ঞেস করা হবে, আর এ নিয়ে ইবন আব্বাস (রাঃ)-এর বর্ণনা কী, তা ৭:৪ আয়াতের আলোচনায় এসেছে। এখানে কথার দিক ঘুরে যায়। আগে প্রশ্ন, তারপর জানানো। আয়াতটি আগেরটির মতোই ছোট, আরবিতে মাত্র ছয়টি শব্দ।"
+          },
+          {
+            "en": "The verb is used for telling an account. At-Tabari explains it as We will inform them, and al-Baghawi does the same. The surah uses it again in 7:101, where Allah says to the Prophet ﷺ about the ruined towns, We relate to you some of their news. There he is told about people who are gone. Here the people in the account are its hearers. After they have been asked about what they did, what they did is told to them.",
+            "bn": "ক্রিয়াটি বৃত্তান্ত শোনানোর ক্রিয়া। তাবারী এর অর্থ করেন, আমি তাদের জানিয়ে দেব। বাগাভীও তাই বলেন। এই সূরাতেই ক্রিয়াটি আবার আসে ৭:১০১ আয়াতে। সেখানে ধ্বংস হওয়া জনপদগুলো নিয়ে আল্লাহ নবী ﷺ-কে বলেন, আমি তোমাকে তাদের কিছু খবর শোনাচ্ছি। তিনি সেখানে শুনছেন এমন মানুষদের কথা, যারা আর নেই। আর এখানে যাদের বৃত্তান্ত, শুনবে তারা নিজেরাই। কী করেছে তা জিজ্ঞেস করার পর তাদের কাজের কথা তাদেরই শোনানো হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Is Told, and How",
+          "bn": "কাদের শোনানো হবে, কীভাবে"
+        },
+        "p": [
+          {
+            "en": "To them, 'alayhim, has been read in two widths. At-Tabari keeps it to the two groups of 7:6: Allah will inform the messengers, and those He sent them to, of what they did in the world with what He had commanded and forbidden. Al-Muyassar and as-Sa'di open it further, in the same phrase: He will relate to all creation what they did. The two readings do not quarrel. On the first, the account completes the questioning that 7:6 began. On the second, no one who ever acted is left outside it.",
+            "bn": "আলাইহিম মানে তাদের কাছে। এই 'তাদের' কারা, তা দুভাবে পড়া হয়েছে। তাবারী কথাটি ৭:৬ আয়াতের দুই দলের মধ্যেই রাখেন। আল্লাহ যা আদেশ করেছিলেন আর যা নিষেধ করেছিলেন, তা নিয়ে দুনিয়ায় কে কী করেছে, তিনি তা জানাবেন রাসূলদের, আর যাদের কাছে তাঁদের পাঠিয়েছিলেন তাদের। মুয়াসসার ও সা'দী পরিধিটা বড় করেন, দুই জায়গায় শব্দও এক: সমস্ত সৃষ্টিকে জানানো হবে তারা কী করেছে। দুই পাঠে কোনো ঝগড়া নেই। প্রথমটিতে ৭:৬ আয়াতের জিজ্ঞাসাবাদ এসে পূর্ণ হয়। দ্বিতীয়টিতে কাজ করেছে এমন কেউই এই বিবরণের বাইরে থাকে না।"
+          },
+          {
+            "en": "Then comes how it is told: bi-'ilm, with knowledge. At-Tabari explains it as certain knowledge of what they did. Al-Baghawi says simply: from knowledge. Al-Muyassar and as-Sa'di say it is His knowledge of their deeds. Al-Muyassar, like at-Tabari, also names what the deeds are set against: what We commanded them, and what We forbade them. So the account is no guess and no rumour, and it is told by a measure its hearers already had, because messengers had brought it to them.",
+            "bn": "এরপর বলা হয়েছে কীভাবে শোনানো হবে: বিইলম, জ্ঞানের সঙ্গে। তাবারী বলেন, তারা কী করেছে সে সম্পর্কে নিশ্চিত জ্ঞানের ভিত্তিতে। বাগাভী সংক্ষেপে বলেন, জেনেশুনে। মুয়াসসার ও সা'দী বলেন, এ হলো তাদের আমল সম্পর্কে আল্লাহর জ্ঞান। তাবারীর মতো মুয়াসসারও জানিয়ে দেয়, কাজগুলো মেলানো হবে কীসের সঙ্গে: আমি যা আদেশ করেছিলাম আর যা নিষেধ করেছিলাম। তাই এ বিবরণ আন্দাজ নয়, শোনা কথাও নয়। যে মাপকাঠিতে তা শোনানো হবে, তা শ্রোতাদের কাছে আগেই পৌঁছেছিল, কারণ রাসূলরা তা নিয়ে এসেছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asking Without Needing to Know",
+          "bn": "জানা কথাই কেন জিজ্ঞেস করা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari stops at the difficulty a careful reader will feel. How can Allah ask the messengers, and ask those they were sent to, when in the next breath He says that He will relate their deeds to them with knowledge? We do not usually ask for what we are about to tell. At-Tabari answers that this asking is not a request for direction, and not an attempt to learn from them something He does not know. It is a question of reproach, one that makes them own what they did, and its real meaning is a statement.",
+            "bn": "মনোযোগী পাঠকের মনে যে খটকা লাগে, তাবারী সেখানেই থামেন। আল্লাহ রাসূলদের জিজ্ঞেস করবেন, যাদের কাছে তাঁদের পাঠানো হয়েছিল তাদেরও জিজ্ঞেস করবেন। অথচ পরের কথাতেই বলছেন, তাদের কাজের বিবরণ তিনিই জেনেশুনে শোনাবেন। এ কেমন করে হয়? যে কথা আমরা নিজেরাই বলতে যাচ্ছি, তা তো সাধারণত কাউকে জিজ্ঞেস করি না। তাবারীর জবাব: এ প্রশ্ন পথ জানতে চাওয়ার প্রশ্ন নয়, অজানা কিছু তাদের কাছ থেকে জেনে নেওয়ার প্রশ্নও নয়। এ হলো ভর্ৎসনার প্রশ্ন, নিজের কাজ স্বীকার করিয়ে নেওয়ার প্রশ্ন। আসলে এতে একটা কথাই জানিয়ে দেওয়া হয়।"
+          },
+          {
+            "en": "He shows it from everyday speech. One man says to another: did I not do good to you, and you did wrong? Did I not keep the tie with you, and you cut it? The speaker knows both halves. He is not collecting facts. He is setting the other man's conduct in front of him, and he does it in the form of a question. Anyone who has heard such a sentence knows that no information is being sought, and that the answer is already inside it.",
+            "bn": "তিনি উদাহরণ দেন মানুষের রোজকার কথা থেকে। একজন আরেকজনকে বলে: আমি কি তোমার ভালো করিনি, আর তুমি করলে মন্দ? আমি কি সম্পর্ক জুড়ে রাখিনি, আর তুমি তা ছিঁড়ে ফেললে? যে বলছে, সে দুই দিকই জানে। সে খবর জোগাড় করছে না। প্রশ্নের আকারে অন্যজনের আচরণটা তার সামনে তুলে ধরছে। এমন কথা যে একবার শুনেছে, সে জানে এখানে কিছু জানতে চাওয়া হচ্ছে না। উত্তরটা প্রশ্নের ভেতরেই আছে।"
+          },
+          {
+            "en": "So, at-Tabari says, is Allah's question to those who were sent messengers. He words it himself: did My messengers not come to you with clear proofs? Did I not send warners to you? His model is a question the Qur'an reports from that Day, in 36:60 and 36:61: did I not charge you, children of Adam, not to worship Satan, a clear enemy to you, and to worship Me? In its outward form, he says, this is a question. In meaning it is telling and relating, and it is a rebuke besides.",
+            "bn": "তাবারী বলেন, যাদের কাছে রাসূল পাঠানো হয়েছিল, তাদের প্রতি আল্লাহর প্রশ্নও এমন। প্রশ্নটা তিনি নিজের ভাষায় সাজান: আমার রাসূলরা কি তোমাদের কাছে স্পষ্ট প্রমাণ নিয়ে আসেনি? আমি কি তোমাদের কাছে সতর্ককারী পাঠাইনি? তাঁর নমুনা সেই প্রশ্ন, যা ৩৬:৬০ ও ৩৬:৬১ আয়াতে কুরআন ওই দিনের কথা হিসেবে শোনায়: হে আদম সন্তান, আমি কি তোমাদের নির্দেশ দিইনি যে তোমরা শয়তানের ইবাদত করবে না, সে তোমাদের প্রকাশ্য শত্রু, আর আমারই ইবাদত করবে? তিনি বলেন, বাইরে থেকে দেখলে এটা প্রশ্ন। অর্থের দিক থেকে এটা জানানো আর বর্ণনা করা, সেই সঙ্গে ভর্ৎসনাও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Messengers Called as Witnesses",
+          "bn": "রাসূলদের সাক্ষ্য দিতে ডাকা"
+        },
+        "p": [
+          {
+            "en": "The question to the messengers is of another kind, and at-Tabari describes how it comes about. The nations that set up partners with Allah are asked, in words that also stand in 39:71, whether messengers from among themselves had not come to them, reciting their Lord's verses. Many of them deny it and say: no bringer of good news came to us, and no warner. Then the messengers are asked whether they conveyed what they were sent with. This, he says, is by way of calling them to witness over the nations they were sent to.",
+            "bn": "রাসূলদের প্রতি প্রশ্নটা অন্য ধরনের। সেটা কীভাবে আসে, তাবারী তার বর্ণনা দেন। শিরককারী জাতিগুলোকে জিজ্ঞেস করা হবে, তাদের নিজেদের মধ্য থেকে রাসূলরা এসে কি তাদের রবের আয়াত পড়ে শোনাননি? কথাগুলো ৩৯:৭১ আয়াতেও আছে। তাদের অনেকে অস্বীকার করবে, বলবে: আমাদের কাছে কোনো সুসংবাদদাতা আসেনি, কোনো সতর্ককারীও না। তখন রাসূলদের জিজ্ঞেস করা হবে, যা দিয়ে তাঁদের পাঠানো হয়েছিল তা কি তাঁরা পৌঁছে দিয়েছেন? তাবারী বলেন, এভাবে তাঁদের ডাকা হচ্ছে সাক্ষী হিসেবে, সেই জাতিগুলোর ব্যাপারে, যাদের কাছে তাঁরা গিয়েছিলেন।"
+          },
+          {
+            "en": "He says that a report from the Messenger of Allah ﷺ has come on this, without giving its words here, and sets 2:143 beside it: thus We have made you a middle community, so that you may be witnesses over people, and the Messenger a witness over you. Al-Bukhari (4487) records from Abu Sa'id al-Khudri (RA) how Nuh (AS) is asked whether he conveyed, how his nation denies it, and who testifies for him. None of the commentaries read here names that narration under this verse. It is told in the reflection on 2:143.",
+            "bn": "তাবারী বলেন, এ বিষয়ে রাসূলুল্লাহ ﷺ থেকে একটি হাদীস এসেছে, তবে এখানে তার শব্দগুলো দেন না। পাশে রাখেন ২:১৪৩ আয়াত: এভাবে আমি তোমাদের করেছি মধ্যপন্থী উম্মত, যাতে তোমরা মানুষের ব্যাপারে সাক্ষী হও আর রাসূল সাক্ষী হন তোমাদের ব্যাপারে। বুখারী (৪৪৮৭) আবু সাঈদ খুদরী (রাঃ) থেকে বর্ণনা করেন, নূহ (আঃ)-কে জিজ্ঞেস করা হবে তিনি পৌঁছে দিয়েছেন কি না, তাঁর কওম তা অস্বীকার করবে, আর তাঁর পক্ষে কারা সাক্ষ্য দেবে। এখানে পড়া কোনো তাফসীর এ আয়াতের অধীনে সেই বর্ণনার নাম নেয় না। ঘটনাটি আছে ২:১৪৩ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "So there are two questions with two purposes. For the nations, the question rebukes and makes them own what they did. For the messengers, it opens the way for them to testify. Then at-Tabari gathers both under the verb of our verse: all of it, he says, has the meaning of relating and informing. The asking in 7:6 and the relating in 7:7 are therefore not two acts that pull against each other. The question is already part of the account.",
+            "bn": "তাহলে প্রশ্ন দুটি, উদ্দেশ্যও দুটি। জাতিগুলোর বেলায় প্রশ্নটা ভর্ৎসনা করে, তাদের কাজ তাদের দিয়েই মানিয়ে নেয়। রাসূলদের বেলায় তা সাক্ষ্য দেওয়ার পথ খুলে দেয়। তারপর তাবারী দুটোকেই নিয়ে আসেন আমাদের আয়াতের ক্রিয়াটির নিচে: এ সবকিছুর অর্থই বর্ণনা করা আর জানানো। কাজেই ৭:৬ আয়াতের জিজ্ঞেস করা আর ৭:৭ আয়াতের বর্ণনা করা একে অন্যের উল্টো দিকে টানে না। প্রশ্নটাও সেই বিবরণেরই অংশ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Question He Never Asks",
+          "bn": "যে প্রশ্ন তিনি করবেন না"
+        },
+        "p": [
+          {
+            "en": "At-Tabari sets a different kind of question apart. It is the question of someone who does not know, put to someone who does, so that the asker may learn it from him. Allah does not ask in that way, he says, since He already knows all of it. And this, he explains, is the question the Qur'an denies in two places: on that Day neither man nor jinn will be asked about his sin (55:39), and the guilty will not be asked about their sins (28:78).",
+            "bn": "এক ধরনের প্রশ্ন তাবারী আলাদা করে সরিয়ে রাখেন। যে জানে না, সে জানা লোককে জিজ্ঞেস করে, যাতে তার কাছ থেকে জেনে নিতে পারে। তাবারী বলেন, আল্লাহ এভাবে জিজ্ঞেস করেন না, কারণ তিনি আগে থেকেই এর সব জানেন। তাঁর ব্যাখ্যায়, কুরআন দুই জায়গায় ঠিক এই প্রশ্নকেই নাকচ করেছে: সেদিন কোনো মানুষ বা জিনকে তার গুনাহ সম্পর্কে জিজ্ঞেস করা হবে না (৫৫:৩৯), আর অপরাধীদের তাদের গুনাহ সম্পর্কে জিজ্ঞেস করা হবে না (২৮:৭৮)।"
+          },
+          {
+            "en": "Read this way, the verses stop pulling against each other. What 7:6 affirms is not what 55:39 denies: the question that confronts will be asked, and the question that inquires will not. Other answers exist, one from Ibn 'Abbas (RA) and one from 'Ikrima, and the reflection on 15:92 sets them out. At-Tabari's answer here leans on the relating itself: the One who is about to tell the whole account has nothing to find out from its hearers.",
+            "bn": "এভাবে পড়লে আয়াতগুলোর মধ্যে আর টানাটানি থাকে না। ৭:৬ আয়াত যে প্রশ্নের কথা বলে, ৫৫:৩৯ আয়াত সেটাকে নাকচ করে না। মুখোমুখি দাঁড় করানোর প্রশ্ন হবে, খোঁজ নেওয়ার প্রশ্ন হবে না। এর অন্য জবাবও আছে, একটি ইবন আব্বাস (রাঃ)-এর, আরেকটি ইকরিমার। ১৫:৯২ আয়াতের আলোচনায় দুটোই পাওয়া যাবে। তাবারীর জবাবের আলাদা দিকটা হলো, এখানে তা ভর করে আছে ওই বর্ণনা করার উপরই। পুরো বিবরণ যিনি নিজেই শোনাবেন, শ্রোতাদের কাছ থেকে তাঁর জেনে নেওয়ার কিছু নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Record Speaks",
+          "bn": "আমলনামা যখন কথা বলবে"
+        },
+        "p": [
+          {
+            "en": "How will the account be told? Ibn 'Abbas (RA) answered that the book of their deeds will speak. Ibn Kathir gives his words as: the book will be set down on the Day of Resurrection, and it will speak of what they used to do. Al-Baghawi has it that the book of their deeds will speak about them, and he joins to it 45:29: this is Our book, speaking about you with the truth. On this reading the relating is done through the record, and people hear their own lives from it.",
+            "bn": "বিবরণটা শোনানো হবে কীভাবে? ইবন আব্বাস (রাঃ)-এর জবাব: তাদের আমলের কিতাবই কথা বলবে। ইবন কাসীরের উদ্ধৃতিতে তাঁর কথা এ রকম: কিয়ামতের দিন কিতাব রাখা হবে, আর তারা যা করত কিতাব তা বলে দেবে। বাগাভীর উদ্ধৃতিতে আছে, তাদের আমলের কিতাব তাদের ব্যাপারে কথা বলবে। সঙ্গে তিনি জুড়ে দেন ৪৫:২৯ আয়াত: এই আমার কিতাব, তোমাদের ব্যাপারে সত্য কথা বলছে। এ পাঠে বর্ণনাটা হয় আমলনামার মাধ্যমে। মানুষ নিজের জীবনের কথা শোনে সেখান থেকেই।"
+          },
+          {
+            "en": "At-Tabari calls that view not far from the truth, and then puts another before it. He brings a report from the Prophet ﷺ that he holds to be sound, on each person's Lord speaking to him that Day, and says that accepting the report of the Messenger of Allah ﷺ comes before accepting anyone else's. He gives no chain for it here and names no narrator. Its opening agrees with al-Bukhari's wording below. It then goes on to a reminder of past deeds that is not in that wording, so we only mention it.",
+            "bn": "তাবারী বলেন, কথাটা সত্য থেকে দূরে নয়। তবু তিনি আরেকটি মতকে এর আগে রাখেন। তিনি নবী ﷺ থেকে একটি হাদীস আনেন, যেটিকে তিনি সহীহ বলেন। বিষয়, সেদিন প্রত্যেকের সঙ্গে তার রবের কথা বলা। তাবারীর কথা, রাসূলুল্লাহ ﷺ-এর হাদীস মেনে নেওয়া অন্য কারও কথা মেনে নেওয়ার চেয়ে আগে। এখানে তিনি এর কোনো সনদ দেন না, বর্ণনাকারীর নামও বলেন না। এর শুরুটা নিচে আসা বুখারীর পাঠের সঙ্গে মেলে। এরপর অতীতের কাজ মনে করিয়ে দেওয়ার একটি অংশ আছে, যা সেই পাঠে নেই। তাই আমরা শুধু তার উল্লেখ করছি।"
+          },
+          {
+            "en": "Al-Bukhari (7443) records from 'Adi ibn Hatim (RA) that the Messenger of Allah ﷺ said: \"There will be none among you but his Lord will speak to him, and there will be no interpreter between them nor a screen to screen Him.\" A longer form, with the half date given in charity, is quoted in the reflection on 78:40. At-Tabari puts one view before the other and does not reject the second. Al-Baghawi, al-Qurtubi and Ibn Kathir bring only the saying of Ibn 'Abbas (RA) on this point.",
+            "bn": "বুখারী (৭৪৪৩) আদী ইবন হাতিম (রাঃ) থেকে বর্ণনা করেন, রাসূলুল্লাহ ﷺ বলেছেন: \"তোমাদের প্রত্যেকের সঙ্গেই তার রব কথা বলবেন। তাদের মাঝে কোনো দোভাষী থাকবে না, তাঁকে আড়াল করার মতো কোনো পর্দাও থাকবে না।\" অর্ধেক খেজুর দানের কথাসহ এর দীর্ঘ রূপটি উদ্ধৃত আছে ৭৮:৪০ আয়াতের আলোচনায়। তাবারী একটি মতকে অন্যটির আগে রাখেন, কিন্তু দ্বিতীয়টিকে বাতিল করেন না। বাগাভী, কুরতুবী আর ইবন কাসীর এখানে শুধু ইবন আব্বাস (রাঃ)-এর কথাটুকুই আনেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Never Absent, and From What",
+          "bn": "কী থেকে অনুপস্থিত ছিলেন না"
+        },
+        "p": [
+          {
+            "en": "Wa-ma kunna gha'ibin: and We were never absent. The clause looks back, kunna, We were, to the time when the deeds were being done. What He was not absent from, each commentator says in his own way. At-Tabari: from them, and from the deeds they used to do. Al-Baghawi follows the two questions of 7:6: from the messengers in what they conveyed, and from the nations in what they answered. Al-Qurtubi says it without the negative: We were witnesses of their deeds.",
+            "bn": "ওয়ামা কুন্না গাইবীন: আর আমি অনুপস্থিত ছিলাম না। কথাটা পেছনের দিকে তাকায়। কুন্না, ছিলাম, অর্থাৎ যখন কাজগুলো করা হচ্ছিল, সেই সময়ে। কী থেকে অনুপস্থিত ছিলেন না, তা তাফসীরকারেরা একেকজন একেকভাবে বলেন। তাবারী বলেন, তাদের থেকে আর তাদের কাজ থেকে। বাগাভী এগোন ৭:৬ আয়াতের দুই প্রশ্ন ধরে: রাসূলরা যা পৌঁছে দিয়েছেন তা থেকে, আর উম্মতেরা যে জবাব দিয়েছে তা থেকে। কুরতুবী কথাটা বলেন 'না' বাদ দিয়ে: আমি তাদের আমলের সাক্ষী ছিলাম।"
+          },
+          {
+            "en": "Others measure it by time and by size. Al-Muyassar says: in no state at all. As-Sa'di says: at no time, and he brings two verses, Allah has counted it while they forgot it (58:6), and We were never heedless of the creation (23:17). Ibn Kathir looks at the size of things: Allah will tell His servants what they said and did, little and much, weighty and slight, for nothing is hidden from Him. He ends with the falling leaf and the grain in the darkness of the earth, from 6:59.",
+            "bn": "অন্যরা মাপেন সময় আর আকার দিয়ে। মুয়াসসার বলে, কোনো অবস্থাতেই নয়। সা'দী বলেন, কোনো সময়েই নয়, আর দুটি আয়াত আনেন: আল্লাহ তা গুনে রেখেছেন, অথচ তারা ভুলে গেছে (৫৮:৬), আর আমি সৃষ্টির ব্যাপারে গাফেল ছিলাম না (২৩:১৭)। ইবন কাসীর দেখেন ছোট-বড়র দিকটা: বান্দারা যা বলেছে আর করেছে, অল্প হোক বা বেশি, বড় হোক বা তুচ্ছ, আল্লাহ তাদের সবই জানাবেন, কারণ কিছুই তাঁর অগোচরে থাকে না। শেষে তিনি আনেন ৬:৫৯ আয়াতের ঝরে পড়া পাতা আর মাটির অন্ধকারে থাকা দানার কথা।"
+          },
+          {
+            "en": "The verse as-Sa'di quotes from 58:6 gives the clause its edge: they forgot, and He did not. We remember our own lives in pieces, and often they are the pieces that flatter us. The account in this verse will be told by Him who was absent from none of it, so nothing in it hangs on the memory of those who listen. There is comfort in this too, for someone wronged where no one was looking, or someone whose good deed nobody noticed. It did not pass unseen.",
+            "bn": "সা'দীর আনা ৫৮:৬ আয়াতটিতে কথাটা ধারালো হয়ে ওঠে: তারা ভুলে গেছে, আল্লাহ ভোলেননি। নিজের জীবন আমাদের মনে থাকে টুকরো টুকরো, আর প্রায়ই থাকে সেই টুকরোগুলো, যেগুলোতে আমাদের ভালো দেখায়। এ আয়াতের বিবরণ শোনাবেন তিনি, যিনি এর কোনো কিছু থেকেই অনুপস্থিত ছিলেন না। শ্রোতার স্মৃতির উপর তাই এর কিছুই নির্ভর করে না। এতে সান্ত্বনাও আছে। যার উপর লোকচক্ষুর আড়ালে জুলুম হয়েছে, কিংবা যার ভালো কাজ কেউ খেয়াল করেনি, তার কোনোটাই অদেখা থাকেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Account Will Hold",
+          "bn": "বিবরণে যা লেখা থাকবে"
+        },
+        "p": [
+          {
+            "en": "The verse describes a scene of the Day of Resurrection, and the One who asks and relates in it is Allah. It describes what it describes, and it licenses nothing against any living person or community. It gives no one the right to put others on trial today, to announce what their account will hold, or to borrow that rebuking question for someone else's sins. The question belongs to the One who knows everything that was done. We seldom know half of it.",
+            "bn": "আয়াতটি কিয়ামতের দিনের একটি দৃশ্য বর্ণনা করে। সেখানে যিনি জিজ্ঞেস করবেন আর শোনাবেন, তিনি আল্লাহ। আয়াত যা বর্ণনা করে তা-ই বর্ণনা করে, আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছুরই অনুমতি দেয় না। আজ কাউকে কাঠগড়ায় দাঁড় করানোর, কার বিবরণে কী থাকবে তা ঘোষণা করার, কিংবা অন্যের গুনাহ নিয়ে ওই ভর্ৎসনার প্রশ্ন ধার করার অধিকার কারও নেই। সে প্রশ্ন তাঁরই, যিনি জানেন কে কী করেছে। আমরা তো তার অর্ধেকটাও কমই জানি।"
+          },
+          {
+            "en": "What stays in the reader's hands is the part that is still open. Since the account will be told with knowledge, there is no use in preparing our own version of it. What can still change is what it will contain: a command taken up, a wrong put right, a word of the Messenger ﷺ answered today and not put off. At the end of a day, tell that day to yourself honestly, with the parts you would rather leave out, and ask forgiveness for them while asking is still open.",
+            "bn": "পাঠকের হাতে থাকে সেই অংশটুকু, যা এখনো খোলা। বিবরণ যখন জ্ঞানের ভিত্তিতেই শোনানো হবে, তখন নিজের মতো একটা ভাষ্য সাজিয়ে রেখে লাভ নেই। এখনো বদলানো যায় বিবরণে কী থাকবে, সেটা: কোনো আদেশ মানা শুরু করা, কোনো অন্যায় শুধরে নেওয়া, রাসূল ﷺ-এর কোনো কথায় কাল নয়, আজই সাড়া দেওয়া। দিনের শেষে সেই দিনটার কথা নিজেকে সৎভাবে শোনান, যেটুকু বাদ দিতে মন চায় সেটুকুসহ। আর সেগুলোর জন্য মাফ চান, মাফ চাওয়ার দরজা খোলা থাকতেই।"
+          }
+        ]
+      }
+    ]
+  },
   "7:8": {
     "sections": [
       {

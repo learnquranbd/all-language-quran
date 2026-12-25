@@ -61253,6 +61253,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Take the good ground and the bad as a question about your own heart, never a label for someone else, and thank Allah for whatever good He lets grow in you.",
     "lessonBn": "ভালো জমি আর খারাপ জমিকে নিজের অন্তর নিয়ে প্রশ্ন হিসেবে নিন, অন্যের গায়ে লাগানোর তকমা হিসেবে নয়। আর আপনার ভেতরে আল্লাহ যেটুকু ভালো গজাতে দেন, তার জন্য শোকর করুন।"
+  },
+  "7:7": {
+    "reflectionEn": "First they are asked, and then they are told. The verse before this one promised a question to the people and a question to the messengers. Now Allah says He will relate it all to them with knowledge, and that He was never absent. So the question was never a search for facts. I know that kind of question: I was good to you, so what did you do? I carry my own version of my life, with some pages folded away and some I have honestly forgotten. This verse tells me there is an account with no folded pages, told by the One who missed none of it. If I heard today's part of it now, what would I want to change before evening?",
+    "reflectionBn": "আগে জিজ্ঞেস করা হবে, তারপর শোনানো হবে। আগের আয়াতে কথা ছিল, মানুষকে জিজ্ঞেস করা হবে, রাসূলদেরও জিজ্ঞেস করা হবে। এবার আল্লাহ বলছেন, তিনি জেনেশুনেই তাদের সব শোনাবেন, আর তিনি অনুপস্থিত ছিলেন না। তাহলে প্রশ্নটা কোনো খবর জানার জন্য ছিল না। এমন প্রশ্ন আমি চিনি: আমি তো তোমার ভালোই করেছিলাম, তুমি কী করলে? নিজের জীবনের একটা ভাষ্য আমি সঙ্গে নিয়ে ঘুরি। তার কিছু পাতা ভাঁজ করে লুকানো, কিছু সত্যিই ভুলে গেছি। এ আয়াত বলছে, আরেকটা বিবরণ আছে, যার কোনো পাতা ভাঁজ করা নেই। তা শোনাবেন তিনি, যাঁর কাছে এর কিছুই বাদ পড়েনি। তার আজকের অংশটুকু যদি এখনই শুনতাম, সন্ধ্যার আগে কোনটা বদলাতে চাইতাম?",
+    "pointsEn": [
+      "If I had to tell the story of today to someone who had seen all of it, which part would I hurry past?",
+      "What have I forgotten about my own conduct that another person may still be carrying?",
+      "When I say to someone, did I not do this for you, am I helping them see something or only making them feel small?",
+      "Which command of Allah do I know well, and still live as though nobody had ever told me?",
+      "What good have I done that no one noticed, and is it enough for me that Allah was not absent?"
+    ],
+    "pointsBn": [
+      "আজকের দিনটার কথা যদি এমন কাউকে শোনাতে হতো, যে সবটাই দেখেছে, কোন অংশটা আমি তাড়াহুড়ো করে পার হয়ে যেতাম?",
+      "আমার কোন আচরণ আমি ভুলে গেছি, অথচ আরেকজন হয়তো আজও তার ভার বয়ে বেড়াচ্ছে?",
+      "কাউকে যখন বলি, আমি কি তোমার জন্য এটা করিনি, তখন কি তাকে কিছু বুঝতে সাহায্য করি, নাকি শুধু ছোট করি?",
+      "আল্লাহর কোন আদেশটা আমি ভালো করেই জানি, অথচ এমনভাবে চলি যেন কেউ কোনোদিন আমাকে বলেইনি?",
+      "আমার কোন ভালো কাজ কারও চোখে পড়েনি? আল্লাহ অনুপস্থিত ছিলেন না, এটুকুই কি আমার জন্য যথেষ্ট?"
+    ],
+    "lessonEn": "Your life will be related to you by the One who was never absent from it, so put right today what you would not want to hear on that Day.",
+    "lessonBn": "আপনার জীবনের কথা আপনাকে শোনাবেন তিনি, যিনি তা থেকে কখনো অনুপস্থিত ছিলেন না। তাই সেদিন যা শুনতে চাইবেন না, আজই তা শুধরে নিন।"
   }
 };
 
