@@ -1523,6 +1523,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "14:14": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Second Half of the Answer",
+          "bn": "যে জবাব তখনো শেষ হয়নি"
+        },
+        "p": [
+          {
+            "en": "Wa-la-nuskinannakumu l-arda min ba'dihim: and We will surely cause you to dwell in the land after them. The verse opens in the middle of a reply. In 14:13 the disbelievers told their messengers to leave our land or return to our religion, and the messengers' Lord revealed to them that He would destroy the wrongdoers. The reflection on 14:13 follows that threat and the first half of the answer. Here the same revelation carries on for ten more Arabic words: four hold a promise, and six say whom it is for.",
+            "bn": "ওয়া লানুসকিনান্নাকুমুল আরদা মিন বা'দিহিম: আর তাদের পরে আমি অবশ্যই তোমাদের যমীনে বসবাস করাব। আয়াতটি শুরু হয় এক জবাবের মাঝখান থেকে। ১৪:১৩ আয়াতে কাফিররা রাসূলদের বলেছিল, আমাদের দেশ ছাড়ো, নয়তো আমাদের ধর্মে ফিরে এসো। তখন রাসূলদের রব তাঁদের কাছে ওহি পাঠালেন, তিনি জালিমদের ধ্বংস করবেন। সেই হুমকি আর জবাবের প্রথম অর্ধেকের কথা আছে ১৪:১৩ আয়াতের আলোচনায়। এখানে একই ওহি চলতে থাকে আরও দশটি আরবি শব্দে। চারটি শব্দে প্রতিশ্রুতি, আর ছয়টি শব্দে বলা আছে তা কার জন্য।"
+          },
+          {
+            "en": "Set beside the threat, the answer meets it at its own point. We will surely drive you out of our land, the disbelievers had said; We will surely cause you to dwell in the land, Allah says. Al-Baghawi glosses the closing words briefly: after them means after their destruction. The Muyassar spells out who is being addressed. Allah will give the good outcome to the messengers and to their followers, by settling them in the land of those disbelievers once He has destroyed them. On this reading the you of the verse is wider than the messengers alone.",
+            "bn": "হুমকি ছিল যে জায়গায়, জবাবও এল ঠিক সেখানে। কাফিররা বলেছিল, আমাদের দেশ থেকে তোমাদের বের করে দেবই। আল্লাহ বলছেন, যমীনে তোমাদের বসবাস করাবই। 'তাদের পরে' কথাটা বাগাভী অল্প কথায় খুলে দেন: অর্থাৎ তাদের ধ্বংসের পরে। আর কাকে বলা হচ্ছে, তা স্পষ্ট করে মুয়াসসার। আল্লাহ শুভ পরিণাম দেবেন রাসূলদের আর তাঁদের অনুসারীদের। ওই কাফিরদের ধ্বংস করার পর তাদের দেশে তিনি এঁদের বসবাস করাবেন। এ ব্যাখ্যায় আয়াতের 'তোমাদের' শুধু রাসূলগণ নন, অনুসারীরাও এর ভেতরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Help Pledged Under Threat",
+          "bn": "হুমকির মুখে সাহায্যের ওয়াদা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari names what kind of sentence this is. It is a promise from Allah, he says, to those of His prophets whom He promised help against the disbelievers among their people. Then he sets out the order of events. The messengers' nations persisted in disbelief and threatened to do them harm; Allah revealed to the messengers that He would destroy those of their nations who disbelieved in them, and He promised them help. So the promise does not reach people who have already won. It reaches them while the threat still stands.",
+            "bn": "বাক্যটা কী ধরনের, তাবারী আগে সেটাই বলে দেন। এ হলো আল্লাহর ওয়াদা, তাঁর সেই নবীদের জন্য, যাঁদের তিনি নিজ নিজ জাতির কাফিরদের বিরুদ্ধে সাহায্যের কথা দিয়েছেন। এরপর তিনি ঘটনার ক্রম সাজান। রাসূলদের জাতিগুলো কুফরে অনড় রইল, রাসূলদের ক্ষতি করার হুমকি দিল। তখন আল্লাহ রাসূলদের ওহি করে জানালেন, তাঁদের জাতির যারা তাঁদের অস্বীকার করেছে তাদের তিনি ধ্বংস করবেন, আর তাঁদের সাহায্যের ওয়াদা দিলেন। কাজেই এ ওয়াদা জিতে যাওয়া মানুষের কাছে আসেনি। এসেছে এমন সময়ে, যখন হুমকি তখনো মাথার উপর।"
+          },
+          {
+            "en": "Qatada, in a report at-Tabari gives here, hears two promises in the one clause: Allah promised them victory in this world and the Garden in the next. None of the other commentaries read here brings the Garden into this half of the verse. His line keeps the promise from ending at a piece of ground. The Muyassar and as-Sa'di use a broader term, the good outcome, and at-Tabari too speaks of outcomes: destruction for those who disbelieved, victory for the one they opposed. Ibn Kathir explains the promise by its kin, laying 37:171 to 37:173, 58:21, 21:105, 7:128 and 7:137 beside it; most of these have reflections of their own.",
+            "bn": "তাবারী এখানে কাতাদার একটি বর্ণনা আনেন। কাতাদা এই এক বাক্যে দুটি ওয়াদা শোনেন: দুনিয়ায় বিজয়, আর আখিরাতে জান্নাত। যে তাফসীরগুলো এখানে দেখা হয়েছে, তার আর কোনোটি আয়াতের এ অংশে জান্নাতের কথা আনেনি। কাতাদার কথায় ওয়াদাটা একখণ্ড জমিতে এসে শেষ হয়ে যায় না। মুয়াসসার ও সা'দী ব্যবহার করেন আরও চওড়া একটি কথা, শুভ পরিণাম। তাবারীও পরিণামের কথাই বলেন: যারা কুফরি করেছে তাদের জন্য ধ্বংস, আর যাঁর বিরোধিতা তারা করেছে তাঁর জন্য বিজয়। ইবন কাসীর ওয়াদাটি বোঝান একই ধরনের আয়াত পাশে রেখে: ৩৭:১৭১ থেকে ৩৭:১৭৩, ৫৮:২১, ২১:১০৫, ৭:১২৮ ও ৭:১৩৭। এগুলোর বেশিরভাগেরই আলাদা আলোচনা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Quraysh Among the Hearers",
+          "bn": "কুরাইশের জন্যও ছিল সতর্কবার্তা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does not leave the words in the distant past. All of that, he writes, was from Allah a threat and a warning to the idolaters among the people of our Prophet Muhammad ﷺ, for their disbelief in him and their boldness against him. It was also meant to make Muhammad ﷺ firm, and it was a command to him to be patient with the hurt he met from them, as the resolute messengers before him had been patient. And it let him know how such matters end, by the way of Allah with those who had gone before.",
+            "bn": "তাবারী কথাগুলোকে সুদূর অতীতে ফেলে রাখেন না। তিনি লেখেন, এর সবটাই ছিল আমাদের নবী মুহাম্মাদ ﷺ-এর জাতির মুশরিকদের জন্য আল্লাহর পক্ষ থেকে হুমকি আর হুঁশিয়ারি, কারণ তারা তাঁকে অস্বীকার করেছিল আর তাঁর বিরুদ্ধে দুঃসাহস দেখিয়েছিল। একই সঙ্গে তা ছিল মুহাম্মাদ ﷺ-কে অবিচল রাখার জন্য। তাদের হাতে তিনি যে কষ্ট পাচ্ছিলেন, তাতে সবর করার হুকুমও ছিল এতে, যেমন সবর করেছিলেন তাঁর আগের দৃঢ়সংকল্প রাসূলগণ। আর এতে তিনি জেনে গেলেন এসবের শেষ কোথায়, কারণ আগের লোকদের বেলায় আল্লাহর নিয়ম এটাই ছিল।"
+          },
+          {
+            "en": "One sentence, then, has two sets of hearers in at-Tabari's reading. Those who were threatening are themselves warned. The one under threat is steadied, and the only command at-Tabari hears in it for him is patience. That is worth noticing, because a promise of victory is easily misheard as a call to strike back. How matters turned out for the Prophet ﷺ, from the day he left Makkah until it was opened to him, is sketched by Ibn Kathir, and the reflection on 14:13 retells it.",
+            "bn": "তাহলে তাবারীর পাঠে এক বাক্যের শ্রোতা দুই দল। যারা হুমকি দিচ্ছিল, হুঁশিয়ারি এবার তাদেরই জন্য। আর যাঁকে হুমকি দেওয়া হচ্ছিল, তাঁর মন শক্ত করা হচ্ছে। তাঁর জন্য তাবারী এখানে একটিই হুকুম শোনেন, সবর। কথাটা খেয়াল করার মতো, কারণ বিজয়ের ওয়াদাকে পাল্টা আঘাতের ডাক বলে ভুল বোঝা সহজ। মক্কা ছেড়ে যাওয়া থেকে মক্কা বিজয় পর্যন্ত নবী ﷺ-এর বেলায় কী ঘটেছিল, তার ছবি আঁকেন ইবন কাসীর। সে কথা আছে ১৪:১৩ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where 'That' Is Pointing",
+          "bn": "'এ' বলতে কোন কথা"
+        },
+        "p": [
+          {
+            "en": "Dhalika li-man khafa maqami: that is for whoever feared My standing. The pointing word is small, and the commentaries do not all point it at the same thing. The Muyassar takes it back over the whole reply: that destruction of the disbelievers, and that settling of the believers in their land, is a confirmed matter for whoever feared. As-Sa'di takes it as the good outcome which Allah gave the messengers and those who followed them, a recompense for whoever feared. At-Tabari hears a rule: this is how I act towards whoever feared, helping him against those enemies of Mine who meant him harm.",
+            "bn": "যালিকা লিমান খাফা মাকামী: এ তার জন্য, যে আমার মাকামকে ভয় করেছে। 'এ' শব্দটা ছোট, কিন্তু তা দিয়ে কী বোঝানো হচ্ছে, সব তাফসীর এক কথা বলে না। মুয়াসসার একে পুরো জবাবের সঙ্গে জোড়ে: কাফিরদের সেই ধ্বংস আর তাদের দেশে মু'মিনদের সেই বসবাস, যে ভয় করেছে তার জন্য এ এক নিশ্চিত বিষয়। সা'দী বোঝেন সেই শুভ পরিণাম, যা আল্লাহ দিয়েছেন রাসূলগণ আর তাঁদের অনুসারীদের, যে ভয় করেছে তার প্রতিদান হিসেবে। তাবারী শোনেন এক নিয়মের কথা: যে ভয় করেছে, তার সঙ্গে আমার আচরণ এমনই। আমার যে শত্রুরা তার ক্ষতি চেয়েছে, তাদের বিরুদ্ধে আমি তাকে সাহায্য করি।"
+          },
+          {
+            "en": "Ibn Kathir's Arabic turns the word the other way, towards the warning: this threat of Mine is for whoever feared the standing before Me on the Day of Resurrection and dreaded My threat. The English abridgement of his work agrees that it is the warning which is for whoever fears standing before Him. On that reading the words do not hand over a reward; they say whom the warning reaches. So there are four ways of filling in one word, and this article does not rank them.",
+            "bn": "ইবন কাসীরের আরবি ভাষ্য শব্দটাকে ঘোরায় অন্য দিকে, হুঁশিয়ারির দিকে: আমার এ হুঁশিয়ারি তার জন্য, যে কিয়ামতের দিন আমার সামনে দাঁড়ানোকে ভয় করেছে আর আমার হুমকিতে শঙ্কিত হয়েছে। তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি সংস্করণও একমত, যে তাঁর সামনে দাঁড়ানোকে ভয় করে, হুঁশিয়ারিটাই তার জন্য। এভাবে পড়লে বাক্যটি পুরস্কার বুঝিয়ে দিচ্ছে না, বলছে হুঁশিয়ারি কার কাছে গিয়ে পৌঁছায়। তাহলে একটি শব্দের চারটি ব্যাখ্যা পাওয়া গেল। এ লেখা এর কোনোটিকে অন্যটির উপরে রাখে না।"
+          },
+          {
+            "en": "One feature of the wording holds under all four. The sentence has just been speaking to you, yet it does not say that is for you. It says li-man khafa, for whoever feared. The promise came to messengers under threat, but the sentence turns to a quality of the heart, and not to a name, a family or a place on the map.",
+            "bn": "তবে চারটি ব্যাখ্যাতেই বাক্যের একটা বৈশিষ্ট্য অটুট থাকে। এইমাত্র কথা হচ্ছিল 'তোমাদের' সঙ্গে, অথচ বলা হলো না যে এ তোমাদের জন্য। বলা হলো লিমান খাফা, যে ভয় করেছে তার জন্য। ওয়াদা এসেছিল হুমকির মুখে থাকা রাসূলদের কাছে। কিন্তু বাক্যটি মুখ ফেরাল অন্তরের এক গুণের দিকে, কোনো নাম, বংশ বা মানচিত্রের কোনো জায়গার দিকে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "His Standing, Yet Called Mine",
+          "bn": "দাঁড়াবে বান্দা, তবু 'আমার' দাঁড়ানো"
+        },
+        "p": [
+          {
+            "en": "Maqami is, word for word, My standing. Yet most of the commentaries read here make the servant the one who stands. At-Tabari says: whoever feared his standing before Me, where I make him stand for the reckoning. The Muyassar and al-Qurtubi's first gloss name the day, the Day of Resurrection, and al-Baghawi says it in brief, his standing before Me, citing 55:46. That raises a question. If it is the man who stands, how can the verse call the standing Mine?",
+            "bn": "মাকামী শব্দটির সরাসরি অর্থ আমার দাঁড়ানো। অথচ এখানে দেখা বেশিরভাগ তাফসীরে যে দাঁড়ায়, সে বান্দা। তাবারী বলেন, যে আমার সামনে তার দাঁড়ানোকে ভয় করেছে, যেখানে আমি তাকে হিসাবের জন্য দাঁড় করাব। মুয়াসসার আর কুরতুবীর প্রথম ব্যাখ্যা দিনটাও বলে দেয়, কিয়ামতের দিন। বাগাভী কথাটা সারেন সংক্ষেপে, আমার সামনে তার দাঁড়ানো, আর আনেন ৫৫:৪৬ আয়াত। এখানে একটা প্রশ্ন জাগে। দাঁড়াবে যদি মানুষ, তবে আয়াত সেই দাঁড়ানোকে 'আমার' বলে কীভাবে?"
+          },
+          {
+            "en": "At-Tabari answers from ordinary Arabic speech. The Arabs, he says, attach a deed to the one who does it and also to the one it falls upon, so a person may say I was glad of your seeing, or of my seeing you, and mean one thing. He finds the same in 56:82, where your provision means My providing for you. Al-Baghawi picks a rougher example: I regretted your beating, that is, my beating of you. Al-Qurtubi offers a reason, not an example: Allah attached the standing to Himself because it belongs to Him in particular.",
+            "bn": "তাবারী জবাব দেন আরবদের রোজকার কথা থেকে। তিনি বলেন, আরবরা কোনো কাজকে যে করে তার সঙ্গেও জোড়ে, আবার যার উপর কাজটা ঘটে তার সঙ্গেও জোড়ে। তাই কেউ বলতে পারে 'তোমার দেখায় খুশি হলাম', আবার বলতে পারে 'তোমাকে আমার দেখায় খুশি হলাম', দুটোর মানে একই। ৫৬:৮২ আয়াতেও তিনি এটাই পান। সেখানে 'তোমাদের রিযিক' মানে তোমাদেরকে আমার রিযিক দেওয়া। বাগাভীর উদাহরণটা একটু রুক্ষ: 'তোমার মারের জন্য আমি অনুতপ্ত', মানে তোমাকে যে আমি মেরেছি তার জন্য। কুরতুবী উদাহরণ নয়, কারণ দেখান: এ দাঁড়ানো বিশেষভাবে আল্লাহরই, তাই তিনি একে নিজের সঙ্গে জুড়েছেন।"
+          },
+          {
+            "en": "Other readings place the standing on Allah's side from the start. Al-Qurtubi adds that the words can mean My standing over him and My watching of him, and he quotes 13:33 on Him who stands over every soul for what it has earned. As-Sa'di reads it that way too. Al-Akhfash, as al-Qurtubi relays him, takes My standing to mean My punishment. The reflections on 55:46 and 79:40 lay out the servant's standing and Allah's standing over him at length. Here too the readings are left side by side, each under its own name.",
+            "bn": "অন্য কিছু পাঠে এ দাঁড়ানো গোড়া থেকেই আল্লাহর। কুরতুবী যোগ করেন, এর অর্থ হতে পারে বান্দার উপর আমার দাঁড়ানো, তার উপর আমার নজর রাখা। সমর্থনে তিনি আনেন ১৩:৩৩ আয়াত, যেখানে আল্লাহর কথা বলা হয়েছে যে প্রত্যেক প্রাণ যা অর্জন করে, তিনি তার উপর দাঁড়িয়ে আছেন। সা'দীও এভাবেই পড়েন। কুরতুবীর উদ্ধৃতিতে আখফাশ বলেন, আমার দাঁড়ানো মানে আমার শাস্তি। বান্দার দাঁড়ানো আর বান্দার উপর আল্লাহর দাঁড়ানো, এ দুই অর্থ বিস্তারিত আছে ৫৫:৪৬ ও ৭৯:৪০ আয়াতের আলোচনায়। এখানেও পাঠগুলো যার যার নামে পাশাপাশি রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fear Named a Second Time",
+          "bn": "ভয়ের কথা আরেকবার"
+        },
+        "p": [
+          {
+            "en": "The verse could have put both objects under one verb: whoever feared My standing and My threat. It says the verb again instead: khafa maqami wa khafa wa'id, feared My standing and feared My threat. The second object is explained in several ways. Al-Baghawi says My punishment. Ibn Kathir says My frightening and My punishment. Al-Akhfash, in al-Qurtubi, says the Qur'an and the warnings in it, and al-Qurtubi also records, as something said, that it is the punishment. The reflection on 50:14 follows the same word through Surah Qaf.",
+            "bn": "আয়াতটি দুটো কথা একটি ক্রিয়াতেই সেরে ফেলতে পারত: যে আমার মাকাম আর আমার হুমকিকে ভয় করেছে। তা না করে ক্রিয়াটি আবার বলা হলো: খাফা মাকামী ওয়া খাফা ওয়াঈদ, আমার মাকামকে ভয় করেছে, আর ভয় করেছে আমার হুমকিকে। ওয়াঈদ শব্দটির ব্যাখ্যা এসেছে কয়েকভাবে। বাগাভী বলেন, আমার শাস্তি। ইবন কাসীর বলেন, আমার ভয় দেখানো আর আমার শাস্তি। কুরতুবীর উদ্ধৃতিতে আখফাশ বলেন, কুরআন আর তার সতর্কবাণী। 'বলা হয়' কথাটি জুড়ে কুরতুবী শাস্তির অর্থটিও আনেন। সূরা ক্বাফে শব্দটি কীভাবে ফিরে ফিরে আসে, তা আছে ৫০:১৪ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "As-Sa'di separates the two fears by their object. The first is fear of Allah's standing over him in this world: such a person watches Allah with the watchfulness of one who knows that He sees him. The second is fear of what Allah has threatened for those who disobey Him. Then he names what this brings about in a person: holding back from what Allah dislikes, and hurrying to what He loves. At-Tabari's gloss ends in much the same place: he feared the threat, so he guarded himself by obeying Allah and kept clear of His anger.",
+            "bn": "সা'দী দুই ভয়ের বিষয় আলাদা করে দেখান। প্রথমটি হলো দুনিয়ার জীবনেই বান্দার উপর আল্লাহর দাঁড়ানোকে ভয় করা। এমন মানুষ আল্লাহর ব্যাপারে সজাগ থাকে, যেমন থাকে সেই ব্যক্তি যে জানে আল্লাহ তাকে দেখছেন। দ্বিতীয়টি হলো নাফরমানদের জন্য আল্লাহ যে শাস্তির কথা বলেছেন, তার ভয়। এরপর তিনি বলেন, এতে মানুষের ভেতরে কী ঘটে: আল্লাহ যা অপছন্দ করেন তা থেকে সে থেমে যায়, আর তিনি যা ভালোবাসেন তার দিকে ছুটে যায়। তাবারীর ব্যাখ্যাও থামে প্রায় একই জায়গায়: সে হুমকিকে ভয় করেছে, তাই আল্লাহর আনুগত্য করে নিজেকে বাঁচিয়েছে আর তাঁর অসন্তোষ থেকে দূরে থেকেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Allah's Promise, Nobody's Title Deed",
+          "bn": "আল্লাহর ওয়াদা, কারও দলিল নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what it describes: past peoples who threatened their messengers, and what Allah said that He Himself would do. It is He who destroys in 14:13 and He who settles in 14:14. The promise was made to messengers under threat and to those who followed them. It is no title to anyone's land, in any country, and no verdict on any people living today. It licenses nothing against any living person or community, and it appoints no reader to carry out what Allah kept in His own hands.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি যা বর্ণনা করে, তা-ই বর্ণনা করে: অতীতের কিছু জাতি, যারা রাসূলদের হুমকি দিয়েছিল, আর আল্লাহ নিজে কী করবেন বলে জানিয়েছিলেন। ১৪:১৩ আয়াতে ধ্বংস করেন তিনি, ১৪:১৪ আয়াতে বসবাস করানও তিনি। ওয়াদাটি দেওয়া হয়েছিল হুমকির মুখে থাকা রাসূলদের আর তাঁদের অনুসারীদের। পৃথিবীর কোনো দেশে কারও জমির মালিকানার দলিল এটি নয়, আজকের কোনো জাতির বিরুদ্ধে রায়ও নয়। জীবিত কোনো ব্যক্তি বা গোষ্ঠীর বিরুদ্ধে কোনো কিছুর অনুমতি এ আয়াত দেয় না। আল্লাহ যে কাজ নিজের হাতে রেখেছেন, তা করার দায়িত্বও কোনো পাঠককে দেয় না।"
+          },
+          {
+            "en": "The condition cannot be turned into a claim either. Fear of that standing is in the heart, and who has truly felt it is known to Allah. No reader can hold up his own fear as proof that the promise has come to him, or tell someone else that it has passed them by. As for sources, none of the commentaries read here attaches a hadith to this verse, and the narration about Hell in the English Ibn Kathir belongs to the verses that follow. Ma'arif al-Qur'an takes 14:8 to 14:17 together, but its entry as read here speaks only of 14:8.",
+            "bn": "শর্তটাকেও দাবি বানানো যায় না। সেই দাঁড়ানোর ভয় থাকে অন্তরে, আর কে সত্যিই ভয় করেছে তা আল্লাহ জানেন। নিজের ভয় দেখিয়ে কেউ প্রমাণ করতে পারে না যে ওয়াদাটি তার কাছে এসে গেছে। অন্য কাউকে বলতেও পারে না যে এ ওয়াদা তার জন্য নয়। উৎসের কথা বললে, এখানে দেখা কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদিস জোড়েনি। ইবন কাসীরের ইংরেজি সংস্করণে জাহান্নাম নিয়ে যে বর্ণনা আছে, তা পরের আয়াতগুলোর। আর মাআরিফুল কুরআন ১৪:৮ থেকে ১৪:১৭ একসঙ্গে ধরে, তবে এখানে দেখা অংশে কেবল ১৪:৮ নিয়েই কথা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Stops, What Hurries",
+          "bn": "কোথায় থামা, কোথায় ছোটা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di's two results give the reader something to look for on an ordinary day. One is a thing stopped: the reply typed in anger and deleted, the wrong figure on a form corrected before it is sent, the story about a colleague left untold. The other is a thing hurried to: the debt paid on the day the money arrives, the prayer taken at its time, the apology made before evening. Nobody else may notice either one. That suits the verse, because the first fear, as as-Sa'di reads it, belongs to someone who knows that Allah sees him.",
+            "bn": "সা'দী যে দুটি ফলের কথা বলেন, সাধারণ একটা দিনেই পাঠক তা খুঁজে দেখতে পারেন। একটি হলো থেমে যাওয়া। রাগের মাথায় লেখা জবাব না পাঠিয়ে মুছে ফেলা, ফরমের ভুল অঙ্কটা জমা দেওয়ার আগেই ঠিক করা, সহকর্মীর নামে শোনা গল্পটা আর কাউকে না বলা। অন্যটি হলো ছুটে যাওয়া। টাকা হাতে আসার দিনেই ঋণ শোধ করা, নামাজ সময়মতো পড়া, সন্ধ্যার আগেই মাফ চেয়ে নেওয়া। এর কোনোটাই হয়তো আর কারও চোখে পড়বে না। আয়াতের সঙ্গে তা মেলেও, কারণ সা'দীর ব্যাখ্যায় প্রথম ভয়টা তারই, যে জানে আল্লাহ তাকে দেখছেন।"
+          },
+          {
+            "en": "The promise also leaves something unsaid. The messengers were told that the threat was not the last word; in these two verses they were not told when. The surah moves on in 14:15 to the asking for Allah's decision, which has its own reflection. Anyone waiting for relief from an injustice knows that gap. The verse puts no date in it. It puts a question about fear there: while I wait, whom do I fear, the people pressing me, or the Lord before whom I will stand? When help comes, and in what form, is His. Answering that question is our part.",
+            "bn": "ওয়াদাটি একটা কথা না বলেও রাখে। রাসূলদের জানানো হলো, হুমকিটাই শেষ কথা নয়। কিন্তু কবে তা ঘটবে, এ দুই আয়াতে তা বলা হয়নি। সূরা এরপর ১৪:১৫ আয়াতে যায় আল্লাহর ফায়সালা চাওয়ার কথায়, তার আলোচনা সেখানেই। অন্যায় থেকে মুক্তির অপেক্ষায় যিনি আছেন, এই ফাঁকটা তিনি চেনেন। আয়াত সেখানে কোনো তারিখ বসায় না, বসায় ভয়ের প্রশ্ন: অপেক্ষার এ সময়ে আমি কাকে ভয় করছি, যারা আমাকে চেপে ধরেছে তাদের, নাকি যাঁর সামনে একদিন দাঁড়াব সেই রবকে? সাহায্য কখন আসবে আর কী রূপে আসবে, তা তাঁর হাতে। প্রশ্নটার জবাব দেওয়া আমাদের কাজ।"
+          }
+        ]
+      }
+    ]
+  },
   "14:15": {
     "sections": [
       {

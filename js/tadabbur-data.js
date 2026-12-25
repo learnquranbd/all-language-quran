@@ -66507,6 +66507,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Answer the kindness people have shown you, so that when you give, you are neither closing an old account with them nor opening a new one, but giving for Allah.",
     "lessonBn": "মানুষের উপকারের জবাব দিয়ে দিন। তাহলে যখন দান করবেন, তাতে তাদের সঙ্গে পুরোনো হিসাব মেটানো বা নতুন হিসাব খোলার কিছু থাকবে না, দানটা হবে শুধু আল্লাহর জন্য।"
+  },
+  "14:14": {
+    "reflectionEn": "They had been told to leave or to give in. The answer from their Lord was not only that the wrongdoers would be destroyed, but that the messengers would live in the land after them. Then the verse turns from the promise to the person: that is for whoever fears standing before Me and fears My warning. It names no tribe and gives no date. It asks about something only Allah can see. One day I will stand before Him, and He is watching over me now. He has also warned me, in words I can open and read tonight. When I am treated unfairly, I often ask when it will end. This verse asks me what I fear while I wait.",
+    "reflectionBn": "তাঁদের বলা হয়েছিল, হয় দেশ ছাড়ো, নয়তো হার মানো। রবের জবাব শুধু এটুকু ছিল না যে জালিমরা ধ্বংস হবে। তিনি ওয়াদা করলেন, তাদের পরে রাসূলগণই সে যমীনে বসবাস করবেন। তারপর আয়াত ওয়াদা থেকে চোখ ফেরায় মানুষের দিকে: এ তার জন্য, যে আমার সামনে দাঁড়ানোকে ভয় করে আর ভয় করে আমার হুঁশিয়ারিকে। কোনো গোত্রের নাম নেই, কোনো তারিখও নেই। প্রশ্নটা এমন কিছু নিয়ে, যা কেবল আল্লাহই দেখেন। একদিন আমি তাঁর সামনে দাঁড়াব, আর এই মুহূর্তেও আমি তাঁর নজরে আছি। তিনি আমাকে সতর্কও করেছেন, এমন কথায় যা আজ রাতেই খুলে পড়া যায়। অন্যায়ের শিকার হলে আমি প্রায়ই জানতে চাই, কবে এর শেষ। এ আয়াত আমাকে জিজ্ঞেস করে, অপেক্ষার সময়টায় আমার ভয়টা কীসের।",
+    "pointsEn": [
+      "When I am waiting for relief, do I think more about when it will come, or about what Allah sees me doing while I wait?",
+      "What did I do this week, alone, that I would have left if I had remembered that Allah was watching?",
+      "When I read a warning in the Qur'an, do I let it reach me, or do I think at once of someone else it fits?",
+      "What is one thing Allah dislikes that I could stop today, and one thing He loves that I keep putting off?",
+      "Do I ever speak as if Allah's promises to the faithful were already mine by right?"
+    ],
+    "pointsBn": [
+      "কষ্ট থেকে মুক্তির অপেক্ষায় থাকলে আমি বেশি ভাবি কোনটা নিয়ে, মুক্তি কবে আসবে, নাকি এ সময়ে আল্লাহ আমাকে কী করতে দেখছেন?",
+      "এ সপ্তাহে একা থাকতে এমন কী করেছি, যা আল্লাহ দেখছেন মনে থাকলে করতাম না?",
+      "কুরআনে কোনো হুঁশিয়ারি পড়লে আমি কি তা নিজের গায়ে লাগতে দিই, নাকি সঙ্গে সঙ্গে ভাবি এটা অমুকের জন্য?",
+      "আল্লাহ অপছন্দ করেন এমন কোন একটা কাজ আমি আজই থামাতে পারি? আর তিনি ভালোবাসেন এমন কোন একটা কাজ আমি বারবার পরের জন্য তুলে রাখছি?",
+      "মু'মিনদের জন্য আল্লাহর যে ওয়াদা, আমি কি কখনো এমনভাবে কথা বলি যেন তা আমার পাওনা হয়েই আছে?"
+    ],
+    "lessonEn": "Leave the time and the shape of Allah's help to Him, and tend to what He asks of you: fear of standing before Him that stops a wrong and hurries you to good.",
+    "lessonBn": "আল্লাহর সাহায্য কখন আর কী রূপে আসবে, তা তাঁর হাতে ছেড়ে দিন। আপনি খেয়াল রাখুন তাঁর সামনে দাঁড়ানোর ভয়ের দিকে, যে ভয় অন্যায় থেকে থামায় আর ভালোর দিকে ছুটিয়ে নেয়।"
   }
 };
 
