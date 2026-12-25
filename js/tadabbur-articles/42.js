@@ -3419,6 +3419,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "42:43": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Choice Laid Beside a Right",
+          "bn": "হকের পাশে রাখা আরেক পথ"
+        },
+        "p": [
+          {
+            "en": "Wa la-man sabara wa ghafara inna dhalika la-min 'azmi-l-umur: and whoever is patient and forgives, that is surely of the matters of resolve. Eight Arabic words close a passage about being wronged. 42:39 described believers who defend themselves when aggression strikes them. 42:40 set the measure and held out a reward for pardon. 42:41 lifted all blame from whoever takes his due after being wronged, and 42:42 placed the blame on those who wrong people. Only then does this verse speak.",
+            "bn": "ওয়া লামান সাবারা ওয়া গাফারা ইন্না যালিকা লামিন আযমিল উমূর: আর যে ধৈর্য ধরে ও ক্ষমা করে, তা নিশ্চয়ই দৃঢ় সংকল্পের কাজ। অন্যায়ের শিকার হওয়া নিয়ে যে আলোচনা চলছিল, আটটি আরবি শব্দে তা শেষ হচ্ছে। ৪২:৩৯ বলেছে সেই মুমিনদের কথা, বাড়াবাড়ির শিকার হলে যারা নিজেদের রক্ষা করে। ৪২:৪০ জবাবের মাপ বেঁধে দিয়েছে, আর ক্ষমার জন্য প্রতিদানের কথা শুনিয়েছে। ৪২:৪১ বলেছে, জুলুমের পর যে নিজের হক আদায় করে তার কোনো দোষ নেই। ৪২:৪২ দোষ রেখেছে তাদের উপর, যারা মানুষের উপর জুলুম করে। এত কিছুর পরেই আসে এ আয়াত।"
+          },
+          {
+            "en": "Ibn Kathir explains the order. Allah condemned wrongdoing and its people and laid down qisas, lawful retaliation, and then called people towards pardon and overlooking. His word is an encouragement, and nothing in his comment takes back what 42:41 gave. The wronged person therefore reads this verse with the right still in hand. It does not say that the claim was small, that the anger was a fault, or that anybody is owed forgiveness. It says what forgiving is worth when it is chosen.",
+            "bn": "এই ক্রমটা ইবন কাসীর বুঝিয়ে দেন। আল্লাহ জুলুম ও জালিমদের নিন্দা করেছেন, কিসাস অর্থাৎ বৈধ বদলার বিধান দিয়েছেন, তারপর ক্ষমা ও ছাড় দেওয়ার দিকে উৎসাহ দিয়েছেন। তাঁর শব্দটা উৎসাহের। ৪২:৪১ যা দিয়েছে, তাঁর ব্যাখ্যার কোথাও তা ফিরিয়ে নেওয়া হয়নি। মজলুম তাই এ আয়াত পড়েন নিজের হক হাতে রেখেই। আয়াত বলে না যে তাঁর দাবিটা তুচ্ছ, তাঁর রাগটা দোষের, কিংবা কাউকে ক্ষমা করতে তিনি বাধ্য। আয়াত শুধু জানায়, নিজের ইচ্ছায় ক্ষমা করলে তার দাম কত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Able to Answer, and Refraining",
+          "bn": "জবাবের সামর্থ্য আছে, তবু ছাড়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari draws the person with care. He is patient over an ill done to him, forgives the offender his offence, and does not take his due from him, though he is able to take it, seeking the face of Allah and His abundant reward. Two details carry the weight: he has the power to answer, and his reason for not using it is Allah's pleasure. Al-Qurtubi gives the same motive in fewer words: he left off taking his due for the face of Allah.",
+            "bn": "তাবারী মানুষটির ছবি আঁকেন যত্ন করে। তার সঙ্গে মন্দ আচরণ হয়েছে, সে ধৈর্য ধরে। যে মন্দ করেছে তার অপরাধ মাফ করে দেয়, তার কাছ থেকে নিজের হক আদায় করে না। অথচ আদায় করার ক্ষমতা তার আছে। সে এটা করে আল্লাহর সন্তুষ্টি ও তাঁর বিপুল প্রতিদানের আশায়। দুটি কথায় এখানে সবচেয়ে বেশি ভার: জবাব দেওয়ার সামর্থ্য তার আছে, আর সেই সামর্থ্য কাজে না লাগানোর কারণ আল্লাহর সন্তুষ্টি। কুরতুবী একই উদ্দেশ্যের কথা আরও অল্পে বলেন: সে আল্লাহর জন্য নিজের হক আদায় করা ছেড়ে দিয়েছে।"
+          },
+          {
+            "en": "That clause about ability matters to anyone who has been hurt and could do nothing about it. Silence under threat, because a livelihood, a child or a life is at stake, is not what at-Tabari is describing, and nobody should hear the verse as praise for being trapped. What comes next is this article's own wording, not a commentator's. A person with no safe way to answer has not failed at resolve, and has not been told here to forgive. The pardon in this verse comes from a free hand, from someone who could have done otherwise.",
+            "bn": "যে আঘাত পেয়েছে অথচ কিছুই করতে পারেনি, তার জন্য সামর্থ্যের এই কথাটা জরুরি। রুটিরুজি, সন্তান বা প্রাণের ভয়ে হুমকির মুখে চুপ করে থাকা তাবারীর বর্ণনার বিষয় নয়। ফাঁদে আটকে থাকার প্রশংসা হিসেবে আয়াতটি কারও শোনা উচিত নয়। এরপরের কথা এ লেখার নিজের, কোনো তাফসীরকারের নয়। জবাব দেওয়ার নিরাপদ পথ যার নেই, দৃঢ়তার পরীক্ষায় সে ফেল করেনি, আর এখানে তাকে ক্ষমা করতে বলাও হয়নি। এ আয়াতের ক্ষমা আসে মুক্ত হাত থেকে, এমন মানুষের কাছ থেকে যে চাইলে অন্য কিছুও করতে পারত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Is Borne, What Is Covered",
+          "bn": "কী সওয়া হয়, কী ঢাকা হয়"
+        },
+        "p": [
+          {
+            "en": "The two verbs are glossed much alike, with different edges. For Ibn Kathir they mean that he was patient over the hurt and covered the evil deed. The Muyassar has him meet the ill with pardon, overlooking and covering. Al-Baghawi says simply that he did not take his due, and as-Sa'di that he bears the harm that reaches him from people and lets them off for what they did. Al-Qurtubi also reports, under it is said, a reading turned towards one's own conduct: he was patient in keeping from sins, and covered over faults.",
+            "bn": "দুই ক্রিয়ার ব্যাখ্যা প্রায় একই, তবে ঝোঁকটা একেকজনের একেক দিকে। ইবন কাসীরের অর্থ: সে কষ্টে ধৈর্য ধরেছে আর মন্দ কাজটা ঢেকে দিয়েছে। মুয়াসসারে সে মন্দের জবাব দেয় ক্ষমা দিয়ে, ছাড় দিয়ে, ঢেকে রেখে। বাগাভী শুধু বলেন, সে নিজের হক আদায় করেনি। সা'দী বলেন, মানুষের কাছ থেকে পাওয়া কষ্ট সে সয়ে নেয় আর তাদের আচরণে ছাড় দেয়। কুরতুবী 'বলা হয়' কথাটি দিয়ে আরেকটা অর্থও আনেন, যার মুখ নিজের আমলের দিকে: সে গুনাহ থেকে নিজেকে ধৈর্যের সঙ্গে সরিয়ে রেখেছে, আর দোষত্রুটি ঢেকে দিয়েছে।"
+          },
+          {
+            "en": "On whom the verse has in view, al-Qurtubi says it concerns a person wronged by a Muslim. He also reports Ibn Zayd's view that these verses were about the idolaters and were later abrogated; the reflection on 42:40 sets out that debate. He relays an occasion for this verse and the three before it as well, but gives no chain for it, so the story is not told here and nothing is built on it. The wording itself is open to whoever is patient and forgives.",
+            "bn": "আয়াতটি কাকে নিয়ে? কুরতুবী বলেন, কোনো মুসলিম যার উপর জুলুম করেছে তাকে নিয়ে। ইবন যায়দের মতও তিনি জানান: এ আয়াতগুলো ছিল মুশরিকদের প্রসঙ্গে, পরে রহিত হয়ে যায়। সেই আলোচনা ৪২:৪০ আয়াতের লেখায় আছে। এ আয়াত ও এর আগের তিনটি আয়াত নাযিলের একটি ঘটনাও তিনি আনেন, কিন্তু তার কোনো সনদ দেননি। তাই ঘটনাটা এখানে বলা হলো না, তার উপর কিছু দাঁড় করানোও হলো না। আয়াতের শব্দ অবশ্য খোলা: যে-ই ধৈর্য ধরে ও ক্ষমা করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Leaving Pardon Is Better",
+          "bn": "যখন ক্ষমা না করাই উত্তম"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi will not let the verse become a blanket rule. Pardon is recommended, he writes; then in some circumstances the matter turns round, and leaving pardon becomes what is recommended. He says when: where aggression must be kept from growing and the source of the harm cut off. Ma'arif al-Qur'an, treating 42:39 to 42:44 together, likewise speaks of situations where forgiving gives the mischief a boost. As-Sa'di's condition on pardon, and an-Nakha'i on wrongdoers who grow bolder, are told in the reflections on 42:40 and 42:42.",
+            "bn": "কুরতুবী আয়াতটিকে সব অবস্থার ঢালাও নিয়ম হতে দেন না। তাঁর মোট কথা: ক্ষমা করা মুস্তাহাব, তবে কোনো কোনো অবস্থায় ব্যাপারটা উল্টে যায়, তখন ক্ষমা না করাই মুস্তাহাব হয়ে দাঁড়ায়। কখন, সেটাও তিনি বলেন: যখন জুলুমের বাড় ঠেকানো আর কষ্টের গোড়া কেটে দেওয়া দরকার হয়। মাআরিফুল কুরআন ৪২:৩৯ থেকে ৪২:৪৪ আয়াত একসঙ্গে আলোচনা করে। সেখানেও আছে এমন পরিস্থিতির কথা, যেখানে ক্ষমা করলে অনিষ্ট আরও প্রশ্রয় পায়। ক্ষমার সঙ্গে সা'দীর জুড়ে দেওয়া শর্ত আর জালিমের দুঃসাহস বেড়ে যাওয়া নিয়ে নাখঈর কথা আছে ৪২:৪০ ও ৪২:৪২ আয়াতের লেখায়।"
+          },
+          {
+            "en": "What follows is this article's own plain statement, resting on 42:41. Someone who is being beaten, threatened, cheated or abused is not asked by this verse to stay and bear it. Getting to safety, telling a person who can help, going to the authorities, asking for what is due: none of this is a lack of patience. Patience here does not mean remaining within reach of harm, and covering a fault does not mean hiding an injury from those who could stop it. Whether to forgive, and when, belongs to the person who was wronged and not to the onlookers.",
+            "bn": "এবার এ লেখার নিজের কিছু সোজা কথা, যার ভিত্তি ৪২:৪১। যাকে মারধর করা হচ্ছে, হুমকি দেওয়া হচ্ছে, ঠকানো হচ্ছে বা নির্যাতন করা হচ্ছে, এ আয়াত তাকে সেখানে থেকে সয়ে যেতে বলে না। নিরাপদ জায়গায় সরে যাওয়া, সাহায্য করতে পারে এমন কাউকে জানানো, কর্তৃপক্ষের কাছে যাওয়া, নিজের হক চাওয়া: এর কোনোটাই ধৈর্যের অভাব নয়। এখানে ধৈর্য মানে ক্ষতির নাগালে পড়ে থাকা নয়। দোষ ঢাকা মানেও এ নয় যে, যারা থামাতে পারে তাদের কাছ থেকে আঘাত লুকিয়ে রাখতে হবে। ক্ষমা করবে কি না, করলে কখন, তা ঠিক করবে যার উপর জুলুম হয়েছে সে-ই, আশপাশের দর্শকেরা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Matter Held Firm",
+          "bn": "শক্ত করে ধরা এক কাজ"
+        },
+        "p": [
+          {
+            "en": "'Azm al-umur is read from two sides. From Allah's side, at-Tabari says this patience and forgiving are among the matters to which Allah urged His servants and on which He resolved that they should act. Ibn Kathir reports Sa'id ibn Jubayr: part of what is right in the matters Allah commanded. Al-Baghawi has them simply right and firm, and reports from Muqatil: of the matters Allah commanded. Al-Qurtubi likewise has the resolves of Allah which He commanded. That word should be read beside al-Qurtubi's own statement on the same verse, that pardon is recommended.",
+            "bn": "আযমুল উমূর কথাটা দুই দিক থেকে পড়া হয়েছে। প্রথমটা আল্লাহর দিক থেকে। তাবারী বলেন, এই ধৈর্য ও ক্ষমা সেসব কাজের মধ্যে পড়ে, যার দিকে আল্লাহ বান্দাদের উৎসাহ দিয়েছেন এবং যা তারা করুক বলে দৃঢ়ভাবে চেয়েছেন। ইবন কাসীর সাঈদ ইবন জুবাইরের কথা আনেন: আল্লাহ যেসব বিষয়ের আদেশ দিয়েছেন, তার মধ্যে যা হক, এটা তারই অংশ। বাগাভীর অর্থ: হক ও মজবুত কাজ। মুকাতিল থেকে তিনি আনেন: আল্লাহর আদেশ করা কাজের একটি। কুরতুবীও বলেন, আল্লাহর সেই দৃঢ় সংকল্প, যার আদেশ তিনি দিয়েছেন। 'আদেশ' শব্দটা অবশ্য পড়তে হবে এ আয়াতেই কুরতুবীর নিজের আরেকটি কথার পাশে রেখে: ক্ষমা করা মুস্তাহাব।"
+          },
+          {
+            "en": "From the human side, al-Qurtubi reports under it is said: of the resolves of what is right, to which a person is guided. As-Sa'di says these are matters granted only to people of resolve and high aims, of understanding and insight. Al-Baghawi relays a reading from az-Zajjaj: the patient person is given reward for his patience, so the longing for that reward is the fuller resolve. On that reading, as this article understands it, the strength lies in what a person wants from Allah, and not in feeling nothing. The reflections on 3:186 and 31:17 take up the same phrase.",
+            "bn": "দ্বিতীয়টা মানুষের দিক থেকে। কুরতুবী 'বলা হয়' দিয়ে আনেন: সঠিক কাজের সেই দৃঢ় সংকল্প, যার তাওফীক মানুষকে দেওয়া হয়। সা'দী বলেন, এসব কাজের তাওফীক পায় কেবল দৃঢ় সংকল্প ও উঁচু হিম্মতের মানুষ, যাদের বুদ্ধি ও অন্তর্দৃষ্টি আছে। বাগাভী যাজ্জাজের একটি ব্যাখ্যা আনেন: ধৈর্যশীলকে তার ধৈর্যের জন্য সওয়াব দেওয়া হয়, তাই সেই সওয়াবের আকাঙ্ক্ষাই আরও পূর্ণ সংকল্প। এ ব্যাখ্যা থেকে এ লেখা যা বোঝে: শক্তিটা থাকে মানুষ আল্লাহর কাছে কী চায় তার মধ্যে, অনুভূতিহীন হয়ে যাওয়ার মধ্যে নয়। একই কথা নিয়ে আলোচনা আছে ৩:১৮৬ ও ৩১:১৭ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Man Who Wiped His Sweat",
+          "bn": "যিনি ঘাম মুছে উঠে দাঁড়ালেন"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi tells a short story, introduced only with the words it is told. A man insulted another in the gathering of al-Hasan. The insulted man kept holding his anger down; he sweated, and wiped the sweat away. Then he stood up and recited this verse. Al-Hasan said that, by Allah, he had grasped it and understood it, when the ignorant had let it go to waste. The story comes without a chain, and the comment is al-Hasan's own, not a word of the Prophet ﷺ.",
+            "bn": "কুরতুবী ছোট একটি ঘটনা বলেন, শুরুতে শুধু এটুকু: বর্ণনা করা হয়। হাসানের মজলিসে এক লোক আরেকজনকে গালি দিল। যাঁকে গালি দেওয়া হলো তিনি রাগ চেপে রাখছিলেন, ঘামছিলেন, আর ঘাম মুছছিলেন। তারপর উঠে দাঁড়িয়ে এ আয়াত তিলাওয়াত করলেন। হাসান বললেন, আল্লাহর কসম, সে আয়াতটা ধরতে পেরেছে, বুঝতে পেরেছে, অথচ অজ্ঞরা একে নষ্ট করেছে। ঘটনাটির কোনো সনদ দেওয়া নেই। আর মন্তব্যটা হাসানের নিজের, নবী ﷺ-এর কথা নয়।"
+          },
+          {
+            "en": "What the story keeps is the cost. Nobody in it pretends that the insult was light; the man's body shows what his tongue does not say. As it is told, no one says to him let it go, and no one in the gathering quotes the verse at him. He recites it himself, on his feet, about his own hurt. That is the difference between understanding this verse and using it. Al-Hasan's praise falls on a man who applied it to his own anger, and it gives nobody the right to recite it over another person's pain.",
+            "bn": "ঘটনাটি ক্ষমার দামটা লুকায় না। গালিটা হালকা ছিল, এমন ভান এখানে কেউ করে না। মুখ যা বলছে না, লোকটির শরীর তা বলে দিচ্ছে। বর্ণনায় কেউ তাঁকে বলে না, ছেড়ে দাও। মজলিসের কেউ আয়াতটা তাঁকে শুনিয়েও দেয় না। তিনি নিজেই দাঁড়িয়ে তা পড়েছেন, নিজের কষ্ট নিয়ে। আয়াতটা বোঝা আর আয়াতটা অন্যের উপর খাটানোর মধ্যে তফাত এখানেই। হাসানের প্রশংসা পেয়েছেন এমন একজন, যিনি নিজের রাগের উপর আয়াতটা প্রয়োগ করেছেন। অন্যের যন্ত্রণার উপর এ আয়াত পড়ে শোনানোর অধিকার তাতে কারও জন্মায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Al-Fudayl and the Wide Door",
+          "bn": "ফুদাইল ও ক্ষমার চওড়া দরজা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir brings, from Ibn Abi Hatim, some advice of al-Fudayl ibn 'Iyad for whoever is asked to listen. If a man comes to you complaining of another, say to him: my brother, pardon him, for pardon is nearer to taqwa. If he answers that his heart cannot bear to pardon, and that he will take his due as Allah commanded him, then say: if you can do that well, do it; if not, come back to the door of pardon, for it is a wide door.",
+            "bn": "ইবন কাসীর ইবন আবী হাতিমের সূত্রে ফুদাইল ইবন ইয়াযের কিছু পরামর্শ আনেন। পরামর্শটা তার জন্য, যার কাছে কেউ নালিশ নিয়ে আসে। কেউ আরেকজনের নামে অভিযোগ নিয়ে এলে তাকে বলো: ভাই, তাকে মাফ করে দাও, মাফ করা তাকওয়ার বেশি কাছাকাছি। সে যদি বলে, আমার মন ক্ষমা সইতে পারছে না, আল্লাহ যেমন আদেশ দিয়েছেন আমি সেভাবে নিজের হক আদায় করব, তাহলে বলো: ভালোভাবে করতে পারলে করো। না পারলে ক্ষমার দরজায় ফিরে এসো, কারণ সে দরজা চওড়া।"
+          },
+          {
+            "en": "He gives his reasons too: whoever pardons and sets things right has his reward with Allah, and he who pardons sleeps on his bed at night, while he who takes his due keeps turning matters over. The heart that cannot pardon is not scolded, and the way to taking his due stays open, provided it is done well. This is also counsel for a grievance brought to a friend. Where someone describes harm that is still going on, the listener's first concern, in this article's words, is that person's safety.",
+            "bn": "কারণও তিনি বলেন। যে ক্ষমা করে ও মিটমাট করে নেয়, তার প্রতিদান আল্লাহর কাছে। যে ক্ষমা করে সে রাতে নিজের বিছানায় ঘুমায়, আর যে হক আদায়ে নামে সে নানা হিসাব উল্টেপাল্টে দেখতে থাকে। যে মন ক্ষমা করতে পারছে না, তাকে বকা হয়নি। হক আদায়ের পথও খোলা থাকছে, শর্ত শুধু ভালোভাবে করা। তাছাড়া পরামর্শটা বন্ধুর কাছে আনা কোনো মনোমালিন্য নিয়ে। কেউ যদি এমন ক্ষতির কথা জানায় যা এখনো চলছে, তবে এ লেখার ভাষায়, শ্রোতার প্রথম চিন্তা হবে তার নিরাপত্তা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What 'That' Gathers Up",
+          "bn": "'তা' বলতে কোন দুটি কাজ"
+        },
+        "p": [
+          {
+            "en": "Inna dhalika, indeed that: what does the small word gather up? Al-Baghawi answers, the patience and the overlooking. At-Tabari says the same at more length: his patience in it, and his forgiving the sin of the one who did him ill. So the praise rests on both together. The verse does not name a reward in its own words, and the commentators supply it. Ibn Kathir calls these appreciated and praiseworthy deeds, which carry abundant reward and fine praise. The Muyassar speaks of abundant reward and good praise in almost the same terms.",
+            "bn": "ইন্না যালিকা, নিশ্চয়ই তা: ছোট এই 'তা' দিয়ে কী বোঝানো হলো? বাগাভীর উত্তর: ধৈর্য আর ছাড় দেওয়া। তাবারী একই কথা একটু খুলে বলেন: তার সেই ধৈর্য, আর যে তার সঙ্গে মন্দ করেছে তার গুনাহ মাফ করে দেওয়া। প্রশংসাটা তাই দুটোকে একসঙ্গে নিয়ে। আয়াত নিজের শব্দে কোনো প্রতিদানের নাম নেয় না, সে কথা আনেন তাফসীরকারেরা। ইবন কাসীর এগুলোকে বলেন কদর পাওয়ার মতো ও প্রশংসনীয় কাজ, যার জন্য আছে বিপুল সওয়াব ও সুন্দর প্রশংসা। মুয়াসসারও প্রায় একই ভাষায় বলে বিপুল সওয়াব ও উত্তম প্রশংসার কথা।"
+          },
+          {
+            "en": "As-Sa'di says Allah has urged people to these matters and stressed them, and has told that only the people of patience and of great portions are given them, words that echo 41:35. Ibn Kathir also brings a report from Ahmad, found in Abu Dawud too, on being insulted and answering back. Abu Dawud states no grading, and one of its routes is mursal: the Successor who tells it does not name his source. So only its topic is mentioned here. None of this is an instruction to someone who needs protection. That Allah increases in honour whoever pardons is in Muslim (2588), given in full in the reflection on 42:40.",
+            "bn": "সা'দী বলেন, আল্লাহ এসব কাজের দিকে উৎসাহ দিয়েছেন, এগুলোর উপর জোর দিয়েছেন, আর জানিয়েছেন যে ধৈর্যশীল ও বড় সৌভাগ্যের অধিকারী ছাড়া কেউ এগুলো পায় না। কথাটায় ৪১:৩৫ আয়াতের প্রতিধ্বনি আছে। অপমানের শিকার হওয়া আর তার জবাব দেওয়া নিয়ে আহমাদের একটি বর্ণনাও ইবন কাসীর আনেন, আবু দাউদেও তা আছে। আবু দাউদ এর কোনো মান উল্লেখ করেননি। এর একটি সূত্র আবার মুরসাল, অর্থাৎ বর্ণনাকারী তাবিঈ কার কাছ থেকে শুনেছেন তা বলেননি। তাই এখানে শুধু বিষয়টুকুর উল্লেখ থাকল। যার সুরক্ষা দরকার, তার জন্য এর কোনোটাই নির্দেশ নয়। যে ক্ষমা করে আল্লাহ তার সম্মান বাড়ান, এ কথা আছে মুসলিমে (২৫৮৮)। পুরো হাদীসটি আছে ৪২:৪০ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hard on the Self, Then Sweet",
+          "bn": "মনের জন্য কঠিন, তারপর মিষ্টি"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di does not make any of this sound easy. Giving up one's own defence, in word or in deed, is among the hardest things for the self, he writes, and patience over hurt, overlooking it, forgiving it and answering it with good is harder still. Yet it is easy for the one for whom Allah makes it easy, who strives with himself to take on the trait and asks Allah's help in it. Once the servant tastes its sweetness and sees its effects, he meets it with an open heart and delights in it. His similar words on 41:35 are in the reflection there.",
+            "bn": "সা'দী এর কোনোটাকেই সহজ বলে দেখান না। তিনি লেখেন, কথায় হোক বা কাজে, নিজের পক্ষে জবাব দেওয়া ছেড়ে দেওয়া মনের জন্য সবচেয়ে কঠিন কাজগুলোর একটি। আর কষ্ট সয়ে নেওয়া, ছাড় দেওয়া, ক্ষমা করা, তার বদলে ভালো ব্যবহার করা আরও কঠিন। তবু আল্লাহ যার জন্য সহজ করে দেন, তার জন্য সহজ। সে এই গুণ আয়ত্ত করতে নিজের সঙ্গে লড়াই করে আর আল্লাহর সাহায্য চায়। তারপর বান্দা যখন এর মিষ্টতা চেখে দেখে, এর ফল টের পায়, তখন খোলা মনে একে বরণ করে নেয়, এতে আনন্দ পায়। ৪১:৩৫ আয়াতে তাঁর কাছাকাছি কথাগুলো আছে সেই আয়াতের লেখায়।"
+          },
+          {
+            "en": "So the verse is best asked of oneself, and in small things first: a sharp word that could be returned and might be let go. It names no person or community and licenses nothing against anyone. Above all, no one may use it to silence a person who was wronged, to hurry them towards forgiving, or to shame them for seeking justice. Whoever does not forgive and takes a lawful due has 42:41 to stand on. Whoever is able to answer, and freely chooses to forgive, has Allah's own word that this belongs to the matters of resolve.",
+            "bn": "তাই আয়াতটা দিয়ে নিজেকেই প্রশ্ন করা ভালো, আর শুরুটা হোক ছোট ব্যাপারে: যে কড়া কথা ফিরিয়ে দেওয়া যেত, তা হয়তো ছেড়েও দেওয়া যায়। আয়াতটি কোনো ব্যক্তি বা সম্প্রদায়ের নাম নেয় না, কারও বিরুদ্ধে কিছু করার অনুমতিও দেয় না। সবচেয়ে বড় কথা, মজলুমকে চুপ করাতে, ক্ষমার জন্য তাড়া দিতে কিংবা বিচার চাওয়ায় লজ্জা দিতে এ আয়াত কেউ ব্যবহার করতে পারে না। যে ক্ষমা না করে বৈধ পথে নিজের হক আদায় করে, তার পায়ের নিচে আছে ৪২:৪১। আর জবাবের সামর্থ্য থাকতেও যে নিজের ইচ্ছায় ক্ষমা করে, তার জন্য আছে আল্লাহর নিজের কথা: এ দৃঢ় সংকল্পের কাজ।"
+          }
+        ]
+      }
+    ]
+  },
   "42:45": {
     "sections": [
       {

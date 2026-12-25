@@ -65947,6 +65947,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Every gift you have comes from your Lord, so spend none of it against Him. Let the kindness He has not cut off bring you back, and lend your help to what He loves.",
     "lessonBn": "আপনার প্রতিটি নিয়ামত আপনার রবের দেওয়া, তাই তার কিছুই তাঁর বিরুদ্ধে খরচ করবেন না। যে অনুগ্রহ তিনি বন্ধ করেননি, তা আপনাকে ফিরিয়ে আনুক। আর আপনার সাহায্য যাক তাঁর ভালোবাসার কাজে।"
+  },
+  "42:43": {
+    "reflectionEn": "A person has been hurt, and the verses just before this one have said clearly that taking what is due brings no blame. The right stays in their hand. Then a second road is shown: whoever bears it and forgives has done one of the great deeds of resolve. It is an invitation, and it is addressed to the one who was hurt. Nobody else may push them down it, and bearing a hurt never means staying where harm goes on. So I ask it of myself, about the small things: the sharp word I could return, the slight I keep replaying. I am able to answer. Could I let this one go for Allah's sake, and ask Him to make it light?",
+    "reflectionBn": "কেউ আঘাত পেয়েছে। ঠিক আগের আয়াতগুলো পরিষ্কার বলে দিয়েছে, নিজের পাওনা বুঝে নিলে তার কোনো দোষ নেই। হক তার হাতেই থাকছে। এরপর আরেকটা পথ দেখানো হলো: যে সয়ে নেয় আর ক্ষমা করে, সে দৃঢ় সংকল্পের বড় এক কাজ করে। এ এক আমন্ত্রণ, আর তা এসেছে যে আঘাত পেয়েছে তারই কাছে। অন্য কেউ তাকে ঠেলে এ পথে নামাতে পারে না। আর সয়ে নেওয়া মানে কখনোই এমন জায়গায় পড়ে থাকা নয়, যেখানে ক্ষতি চলছেই। তাই প্রশ্নটা আমি নিজেকে করি, ছোট ছোট ব্যাপারে: যে কড়া কথাটা ফিরিয়ে দিতে পারতাম, যে অবহেলা মনে বারবার ঘুরছে। জবাব দেওয়ার সামর্থ্য আমার আছে। আল্লাহর জন্য এবারেরটা কি ছেড়ে দিতে পারি? তাঁর কাছে কি চাইতে পারি, তিনি যেন কাজটা হালকা করে দেন?",
+    "pointsEn": [
+      "Which small hurt am I able to answer, and could freely leave for Allah's sake?",
+      "If I am being harmed now, whom can I tell, and what would make me safe, before anyone speaks to me of forgiving?",
+      "Have I ever used the words patience or forgiveness to quiet someone who came to me with a wrong?",
+      "The last time I said I had let something go, was it a choice, or was I only afraid to speak?",
+      "When forgiving feels too heavy, do I ask Allah for help, or pretend that it did not hurt?"
+    ],
+    "pointsBn": [
+      "কোন ছোট আঘাতের জবাব দেওয়ার সামর্থ্য আমার আছে, অথচ আল্লাহর জন্য খুশিমনে তা ছেড়ে দিতে পারি?",
+      "এখন যদি কেউ আমার ক্ষতি করতে থাকে, কাকে জানাতে পারি? ক্ষমার কথা ওঠার আগে কী করলে আমি নিরাপদ হব?",
+      "কেউ তার উপর হওয়া অন্যায়ের কথা নিয়ে এলে আমি কি কখনো ধৈর্য বা ক্ষমার কথা বলে তাকে চুপ করিয়ে দিয়েছি?",
+      "শেষবার যখন বলেছি 'ছেড়ে দিলাম', সেটা কি নিজের ইচ্ছায় ছিল, নাকি মুখ খুলতে ভয় পেয়েছিলাম?",
+      "ক্ষমা করা যখন খুব ভারী লাগে, আমি কি আল্লাহর সাহায্য চাই, নাকি ভান করি যে কষ্টই পাইনি?"
+    ],
+    "lessonEn": "You may take your due without blame; where you are safe and able, letting a wrong go for Allah's sake is a deed of resolve, and never something to demand of someone hurt.",
+    "lessonBn": "নিজের হক বুঝে নিলে আপনার কোনো দোষ নেই। যেখানে আপনি নিরাপদ ও সমর্থ, সেখানে আল্লাহর জন্য অন্যায় ছেড়ে দেওয়া দৃঢ় সংকল্পের কাজ। তবে আঘাত পাওয়া কারও কাছে ক্ষমা দাবি করা চলে না।"
   }
 };
 
