@@ -3623,6 +3623,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:50": {
+    "sections": [
+      {
+        "h": {
+          "en": "Still His Own Voice",
+          "bn": "কথা এখনো তাঁর নিজের মুখে"
+        },
+        "p": [
+          {
+            "en": "In 3:49 'Isa (AS) told the Children of Israel that he had come with a sign from their Lord, and named the signs. In 3:50 he goes on speaking. Nineteen Arabic words carry three statements: he confirms the Torah that was before him, he has come to make lawful some of what was forbidden to them, and he has come with a sign from their Lord. Then comes the call that follows from them: so fear Allah and obey me. 3:51 closes the speech: Allah is my Lord and your Lord, so worship Him.",
+            "bn": "৩:৪৯ আয়াতে ঈসা (আঃ) বনী ইসরাঈলকে বলেছিলেন, তিনি তাদের রবের নিদর্শন নিয়ে এসেছেন। তারপর একে একে নিদর্শনগুলোর কথা বলেন। ৩:৫০ আয়াতেও কথা বলছেন তিনিই। আরবিতে উনিশটি শব্দ, তাতে তিনটি কথা। তাঁর সামনে যে তাওরাত আছে, তিনি তাকে সত্য বলে মানেন। তাদের উপর যা হারাম ছিল, তার কিছু হালাল করতে এসেছেন। আর এসেছেন তাদের রবের নিদর্শন নিয়ে। এরপর সেই সূত্রেই ডাক: কাজেই আল্লাহকে ভয় করো আর আমার আনুগত্য করো। ৩:৫১ ভাষণটি শেষ করে: আল্লাহ আমার রব, তোমাদেরও রব, কাজেই তাঁর ইবাদত করো।"
+          },
+          {
+            "en": "At-Tabari shows from the wording that the voice is his. He takes musaddiqan, confirming, as the state in which he came: I have come to you confirming. Had it been joined to wajihan, distinguished, in the angels' words of 3:45, he argues, the sentence would have said what was before him. It says what was before me. Al-Qurtubi and al-Baghawi join the word to a messenger in 3:49. None of the tafsirs consulted for this verse reports an occasion of revelation or attaches a hadith to it.",
+            "bn": "কথাগুলো যে তাঁর নিজের মুখের, তাবারী তা আয়াতের শব্দ থেকেই দেখান। তাঁর মতে মুসাদ্দিকান, অর্থাৎ সত্যায়নকারী, জানিয়ে দেয় তিনি কোন অবস্থায় এসেছেন: আমি তোমাদের কাছে এসেছি সত্যায়ন করে। ৩:৪৫ আয়াতে ফেরেশতারা বলেছিলেন ওয়াজীহান, সম্মানিত। শব্দটি যদি তার সঙ্গে যুক্ত হতো, তাবারীর যুক্তি, তাহলে বাক্যে থাকত 'তার সামনে যা আছে'। অথচ আছে 'আমার সামনে যা আছে'। কুরতুবী ও বাগাভী শব্দটিকে জুড়েছেন ৩:৪৯ আয়াতের 'রসূল' কথাটির সঙ্গে। এ আয়াতের জন্য সংগৃহীত কোনো তাফসীরে শানে নুযূল নেই, আয়াতটির সঙ্গে কোনো হাদীসও জোড়া হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "At Home Under the Torah",
+          "bn": "তাওরাতের বিধান মেনেই চলা"
+        },
+        "p": [
+          {
+            "en": "Why begin by confirming? At-Tabari answers that 'Isa (AS) believed in the Torah, acknowledged it, and held that it was from Allah. Then he widens the point to every prophet. All of them confirm whatever books and messengers of Allah came before them, even where some rulings in their laws differ, because Allah Himself made them differ in that. Ibn Kathir explains the word with two short terms: he affirms the Torah for them and establishes it.",
+            "bn": "শুরুতেই তাওরাতকে সত্য বলা কেন? তাবারীর উত্তর: ঈসা (আঃ) তাওরাতে ঈমান রাখতেন, তা মেনে নিয়েছিলেন, আর বিশ্বাস করতেন এ কিতাব আল্লাহর কাছ থেকে এসেছে। এরপর তাবারী কথাটি সব নবীর বেলায় বলেন। আগে আল্লাহর যত কিতাব ও রসূল এসেছেন, নবীরা সবাই সেগুলোকে সত্য বলে মানেন। তাঁদের শরীয়তের কিছু বিধান আলাদা হতে পারে, কারণ সেখানে আল্লাহ নিজেই ভিন্নতা রেখেছেন। ইবন কাসীর শব্দটি বোঝান ছোট দুই কথায়: তিনি তাদের সামনে তাওরাতকে স্বীকার করেন আর প্রতিষ্ঠিত করেন।"
+          },
+          {
+            "en": "He lived by it too. At-Tabari says that, as it has reached us, 'Isa acted on the Torah and opposed none of its rulings, except what Allah lightened for its people in the Injil. He brings a report from Wahb ibn Munabbih: 'Isa followed the law of Musa (AS), kept the Sabbath and faced Bayt al-Maqdis, and told the Children of Israel that he had not called them against a single letter of the Torah, only to make lawful some of what was forbidden to them and take burdens off them. This is Wahb's account, not the Qur'an's wording.",
+            "bn": "শুধু মুখে মানা নয়, তিনি তাওরাত মেনে চলতেনও। তাবারী বলেন, আমাদের কাছে যতটুকু পৌঁছেছে, ঈসা তাওরাতের উপর আমল করতেন, তার কোনো বিধানের বিরোধিতা করতেন না। ব্যতিক্রম শুধু সেটুকু, যা আল্লাহ ইঞ্জিলে হালকা করে দিয়েছেন। তিনি ওয়াহব ইবন মুনাব্বিহের একটি বর্ণনা আনেন। ঈসা ছিলেন মূসা (আঃ)-এর শরীয়তের উপর, শনিবার পালন করতেন, বায়তুল মাকদিসের দিকে মুখ করতেন। বনী ইসরাঈলকে তিনি বলেন, তাওরাতের একটি হরফের বিরুদ্ধেও তাদের ডাকেননি। শুধু তাদের উপর হারাম কিছু জিনিস হালাল করবেন, আর কিছু ভার নামিয়ে দেবেন। এ হলো ওয়াহবের বর্ণনা, কুরআনের ভাষ্য নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How a True Claim Sounds",
+          "bn": "সত্য দাবি চেনার উপায়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di hears an argument in the word confirming. I have come, he paraphrases, with the same kind of thing that the Torah and Musa (AS) brought. The mark of a truthful man is that his news is of one kind with the news of the truthful: he reports what is true and commands what is just, without clash or contradiction. A false claimant is the opposite, and the greatest of claims is to be a prophet. Whoever lies in that claim, he says, is bound to be exposed, because his reports contradict the truthful and agree with the liars.",
+            "bn": "সত্যায়ন কথাটির ভেতরে সা'দী একটি দলিল দেখেন। তাঁর ব্যাখ্যায় ঈসা (আঃ) বলছেন: তাওরাত আর মূসা (আঃ) যা এনেছেন, আমিও সেই একই জাতের জিনিস এনেছি। সত্যবাদীকে চেনা যায় এভাবেই। তাঁর খবর অন্য সত্যবাদীদের খবরের সঙ্গে মেলে। তিনি সত্য জানান, ইনসাফের আদেশ দেন, তাঁর কথায় অমিল বা স্ববিরোধ থাকে না। মিথ্যা দাবিদার ঠিক এর উল্টো। আর সব দাবির মধ্যে সবচেয়ে বড় হলো নবুওয়াতের দাবি। সা'দী বলেন, এখানে যে মিথ্যা বলে সে ধরা পড়বেই। কারণ তার কথা সত্যবাদীদের খবরের সঙ্গে মেলে না, মেলে মিথ্যাবাদীদের সঙ্গে।"
+          },
+          {
+            "en": "Why must it become plain? As-Sa'di rests the answer on Allah's wisdom and mercy. In some smaller matters a truthful person and a liar may be confused. In prophethood they never are, because people's guidance or straying, their happiness or misery, hangs on it. The true claimant is among the most complete of people and the false one among the lowest, so Allah's mercy puts between them a difference that anyone with a mind can see. Read this way, confirming the Torah is itself evidence for 'Isa (AS), beside the signs of 3:49.",
+            "bn": "এটা স্পষ্ট হতেই হবে কেন? সা'দীর উত্তরের ভিত্তি আল্লাহর হিকমাত ও রহমত। ছোটখাটো কিছু বিষয়ে কে সত্য বলছে আর কে মিথ্যা, তা গুলিয়ে যেতে পারে। নবুওয়াতের বেলায় কখনো তা হয় না। কারণ মানুষের হেদায়েত বা গোমরাহি, সৌভাগ্য বা দুর্ভাগ্য এরই উপর দাঁড়িয়ে। সত্যিকার নবী সবচেয়ে পূর্ণ মানুষদের একজন, আর মিথ্যা দাবিদার সবচেয়ে নিচু মানুষদের একজন। তাই আল্লাহর রহমত দুজনের মাঝে এমন তফাত রাখে, যা বুদ্ধি আছে এমন সবাই দেখতে পায়। এভাবে পড়লে তাওরাতকে সত্য বলাটাই ঈসা (আঃ)-এর পক্ষে এক প্রমাণ, ৩:৪৯ আয়াতের নিদর্শনগুলোর পাশাপাশি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Became Lawful Again",
+          "bn": "আবার যা হালাল হলো"
+        },
+        "p": [
+          {
+            "en": "Wa li-uhilla lakum ba'da lladhi hurrima 'alaykum: and to make lawful for you some of what was forbidden to you. The verse gives no list. Al-Qurtubi says foods are meant; al-Baghawi says meats and fats. In at-Tabari's reports the early commentators are more specific. Qatada names camel meat, a kind of fat called thurub, and some birds and fish. Ar-Rabi' names the same, with other things in which they had been held to a stricter rule. Ibn Jurayj names camel meat and fats. Qatada and ar-Rabi' sum it up alike: what 'Isa brought was gentler than what Musa brought.",
+            "bn": "ওয়া লিউহিল্লা লাকুম বা'দাল্লাযী হুররিমা আলাইকুম: আর তোমাদের উপর যা হারাম করা হয়েছিল, তার কিছু যেন তোমাদের জন্য হালাল করি। কোন কোন জিনিস, আয়াত তা বলে না। কুরতুবী বলেন, এখানে খাবারের কথা। বাগাভী বলেন গোশত ও চর্বি। তাবারীর আনা বর্ণনায় প্রথম যুগের মুফাসসিররা আরও নির্দিষ্ট। কাতাদা বলেন উটের গোশত, সুরূব নামের এক ধরনের চর্বি, আর কিছু পাখি ও মাছ। রাবী'ও এগুলোই বলেন, সঙ্গে এমন আরও কিছু জিনিস যাতে তাদের উপর কড়াকড়ি ছিল। ইবন জুরাইজ বলেন উটের গোশত ও চর্বি। কাতাদা ও রাবী' দুজনের সারকথা এক: মূসা (আঃ) যা এনেছিলেন, তার চেয়ে ঈসা (আঃ)-এর আনা বিধান কোমল।"
+          },
+          {
+            "en": "What was the easing for? Muhammad ibn Ja'far ibn az-Zubayr, in at-Tabari, has 'Isa (AS) explain: it was forbidden to you, so you left it; now I make it lawful to lighten things for you, so that you reach its ease and come out from under its liability. Al-Hasan says he came to make lawful what had been forbidden to them, seeking by that their thankfulness. The Muyassar adds whose act it was: he would do it by revelation from Allah, as a lightening and a mercy from Him.",
+            "bn": "এই ছাড় কিসের জন্য? তাবারীর বর্ণনায় মুহাম্মাদ ইবন জা'ফার ইবনুয যুবাইর ঈসা (আঃ)-এর কথাটি খুলে বলেন এভাবে: এটা তোমাদের উপর হারাম ছিল, তাই তোমরা ছেড়ে দিয়েছিলে। এখন তোমাদের ভার কমাতে আমি তা হালাল করছি, যাতে তোমরা এর সহজটুকু পাও আর এর দায় থেকে বেরিয়ে আসো। হাসান বলেন, তাদের উপর যা হারাম ছিল তা হালাল করতে ঈসা এসেছিলেন, আর এর মাধ্যমে চেয়েছিলেন তাদের শোকর। কাজটা আসলে কার, মুয়াসসার তা বলে দেয়: তিনি তা করবেন আল্লাহর ওহী অনুযায়ী, আর এ ছিল আল্লাহর পক্ষ থেকে ভার লাঘব ও রহমত।"
+          },
+          {
+            "en": "Wahb's word for the burdens, al-asar, is the plural of isr, which is discussed at 7:157. There the unlettered Prophet ﷺ makes good things lawful for those who follow him and relieves them of their isr and the shackles that were upon them. In 2:286 the believers ask not to be given an isr like that of those before them. Wherever such a weight comes off, the easing is Allah's; a messenger carries it, or a prayer asks for it.",
+            "bn": "ওয়াহবের বর্ণনায় ভার বোঝাতে এসেছে আল-আসার, যা ইসর শব্দের বহুবচন। শব্দটির আলোচনা আছে ৭:১৫৭ আয়াতে। সেখানে উম্মী নবী ﷺ তাঁর অনুসারীদের জন্য পবিত্র জিনিস হালাল করেন, আর তাদের উপর থেকে নামিয়ে দেন ইসর ও শৃঙ্খল। ২:২৮৬ আয়াতে মুমিনরা দোয়া করে, আগের লোকদের উপর যেমন ইসর চাপানো হয়েছিল, তাদের উপর যেন তেমন না চাপে। এমন ভার যেখানেই নামে, সহজ করে দেন আল্লাহ। রসূল তা পৌঁছে দেন, কিংবা বান্দা তা দোয়ায় চায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Prohibition Was Lifted?",
+          "bn": "কার নিষেধ উঠে গেল?"
+        },
+        "p": [
+          {
+            "en": "Did 'Isa (AS) change the Torah's law? Ibn Kathir records two views. In the first, he abrogated part of it; Ibn Kathir finds this indicated by the verse and calls it the sound view. In the second, held by some scholars, he abrogated nothing. He only made lawful some of what they had been disputing and had got wrong, and uncovered what was hidden from them in it, as he says in 43:63: and to make clear to you some of that over which you differ.",
+            "bn": "ঈসা (আঃ) কি তাওরাতের বিধান বদলেছিলেন? ইবন কাসীর দুটি মত জানান। প্রথম মতে তিনি তার কিছু অংশ রহিত করেছেন। ইবন কাসীরের চোখে আয়াতটি এ দিকেই ইশারা করে, আর এটিকেই তিনি সঠিক মত বলেন। দ্বিতীয় মতটি কিছু আলেমের: তিনি কিছুই রহিত করেননি। যা নিয়ে তারা ঝগড়া করত আর ভুল করে বসেছিল, তার কিছু তিনি হালাল বলে জানিয়ে দেন, তাদের কাছে ঢাকা পড়া কথাটা খুলে দেন। ৪৩:৬৩ আয়াতে তিনি যেমন বলেন: আর তোমরা যা নিয়ে মতভেদ করছ, তার কিছু যেন তোমাদের কাছে স্পষ্ট করে দিই।"
+          },
+          {
+            "en": "At-Tabari speaks of what was forbidden to them in their own book, and Ma'arif al-Qur'an of things unlawful in the law of Musa (AS) being abrogated by the newer one. As-Sa'di measures how much: the law of the Injil had ease in it, yet it left most of the Torah's rulings standing, completing and confirming them. Al-Qurtubi relays two more opinions, each with it was said. These things had been forbidden for their sins and were not in the Torah, such as fats and every animal with zufur (6:146). Or their rabbis had forbidden them, though the Torah had not.",
+            "bn": "তাবারী বলেন তাদের নিজেদের কিতাবে যা হারাম ছিল তার কথা। মাআরিফুল কুরআন বলে, মূসা (আঃ)-এর শরীয়তে যা নিষিদ্ধ ছিল, নতুন শরীয়ত এসে তার কিছু রহিত করে। কতটুকু, সা'দী তা মেপে বলেন। ইঞ্জিলের শরীয়তে সহজতা ছিল, তবু তাওরাতের বেশির ভাগ বিধান সে বহাল রেখেছে, সেগুলোকে পূর্ণ ও দৃঢ় করেছে। কুরতুবী 'বলা হয়' বলে আরও দুটি মত আনেন। একটি হলো, এগুলো হারাম হয়েছিল তাদের গুনাহের কারণে, তাওরাতে ছিল না, যেমন চর্বি আর যুফুরওয়ালা সব প্রাণী (৬:১৪৬)। অন্যটি হলো, তাদের ধর্মগুরুরা এগুলো হারাম করেছিল, যদিও তাওরাতে তা হারাম ছিল না।"
+          },
+          {
+            "en": "The word some has its own small dispute. Abu 'Ubayda took it to mean all, with a line of the poet Labid, as al-Baghawi relays; al-Qurtubi calls that an error here, since 'Isa (AS) did not make killing, theft or indecency lawful to them (the same question arises at 40:28). So the views part over how much was lifted and whose prohibition it had been, and this article does not choose between them. On each of them, something these people had been living without was opened to them.",
+            "bn": "'কিছু' শব্দটি নিয়েও ছোট এক মতভেদ আছে। আবু উবায়দা এর অর্থ করেন 'সব', দলিল আনেন কবি লাবীদের এক পঙ্‌ক্তি থেকে। কথাটি বাগাভী উদ্ধৃত করেন। কুরতুবী বলেন, এখানে সে অর্থ ভুল, কারণ ঈসা (আঃ) তাদের জন্য হত্যা, চুরি বা অশ্লীলতা হালাল করেননি। একই প্রশ্ন উঠেছে ৪০:২৮ আয়াতেও। তাহলে মতভেদ থাকল দুই জায়গায়: কতটুকু উঠল, আর নিষেধটা কার ছিল। এ লেখা কোনো পক্ষ নিচ্ছে না। তবে প্রতিটি মতেই একটি কথা থেকে যায়। যা ছাড়া এই মানুষগুলো এতদিন চলছিল, তার কিছু তাদের জন্য খুলে গেল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Word for Many Signs",
+          "bn": "অনেক নিদর্শন, শব্দ একটাই"
+        },
+        "p": [
+          {
+            "en": "Wa ji'tukum bi-ayatin min rabbikum: and I have come to you with a sign from your Lord. The sentence echoes 3:49, where the signs were many, yet the word is singular. Al-Qurtubi and al-Baghawi give the same reason: they are all of one kind in proving that he is a messenger. Al-Baghawi and as-Sa'di take it to mean the signs already mentioned, which have their own reflection at 3:49.",
+            "bn": "ওয়া জি'তুকুম বিআয়াতিম মির রাব্বিকুম: আর আমি তোমাদের রবের পক্ষ থেকে নিদর্শন নিয়ে তোমাদের কাছে এসেছি। কথাটা ৩:৪৯ আয়াতের প্রতিধ্বনি। সেখানে নিদর্শন ছিল অনেক, অথচ শব্দটি একবচন। কুরতুবী ও বাগাভী একই কারণ দেখান: তিনি যে রসূল, তা প্রমাণ করার দিক থেকে সবগুলো এক জাতের। বাগাভী ও সা'দীর মতে এখানে সেই নিদর্শনগুলোই বোঝানো হয়েছে, যার কথা একটু আগে এসেছে। সেগুলো নিয়ে আলাদা আলোচনা আছে ৩:৪৯ আয়াতে।"
+          },
+          {
+            "en": "Others say what the sign does. At-Tabari calls it a proof and a lesson by which they would know the truth of what he told them; Ibn Kathir calls it a proof and an indication of his truthfulness. Mujahid, in at-Tabari, opens the word wider: all the things 'Isa (AS) made clear to them, and what his Lord gave him. On that reading his teaching belongs to the sign as well. Ma'arif al-Qur'an, on 3:48 to 3:51 together, ties this clause to what came before it: signs from their Lord proved his prophethood, and his prophethood was the argument for saying that a law had changed.",
+            "bn": "নিদর্শনের কাজ কী, অন্যরা তা বলেন। তাবারীর কাছে এটি এমন প্রমাণ ও শিক্ষা, যা দিয়ে তারা জানবে তাঁর কথা সত্য। ইবন কাসীরের ভাষায় এটি তাঁর সত্যবাদিতার প্রমাণ ও দলিল। তাবারীর বর্ণনায় মুজাহিদ শব্দটির পরিধি বাড়িয়ে দেন: ঈসা (আঃ) তাদের কাছে যা কিছু স্পষ্ট করেছেন তার সব, আর তাঁর রব তাঁকে যা দিয়েছেন তা-ও। এ অর্থে তাঁর শিক্ষাও নিদর্শনের অংশ। মাআরিফুল কুরআন ৩:৪৮ থেকে ৩:৫১ একসঙ্গে ব্যাখ্যা করতে গিয়ে এ কথাকে আগের কথার সঙ্গে জোড়ে। রবের নিদর্শনে তাঁর নবুওয়াত প্রমাণিত, আর বিধান বদলেছে, এ দাবির দলিল হলো সেই নবুওয়াত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fear Him, Obey Me",
+          "bn": "আল্লাহকে ভয়, আমাকে মানা"
+        },
+        "p": [
+          {
+            "en": "Fa-ttaqu Allaha wa ati'uni: so fear Allah and obey me. At-Tabari spells out each command. Fear Allah, O Children of Israel, in what He commanded and forbade you in the Book He sent down to Musa (AS), and fulfil the covenant you made with Him. And obey me in what I have called you to: believing what my Lord and your Lord sent me with, worshipping Him, and the making lawful of some of what was forbidden to you. The first command holds them to the Book they had; the second opens them to what had now come.",
+            "bn": "ফাত্তাকুল্লাহা ওয়া আতীঊন: কাজেই আল্লাহকে ভয় করো আর আমার আনুগত্য করো। তাবারী দুটি আদেশ আলাদা করে খুলে বলেন। হে বনী ইসরাঈল, আল্লাহ মূসা (আঃ)-এর উপর যে কিতাব নাযিল করেছেন, তার আদেশ-নিষেধে তাঁকে ভয় করো, তাঁর সঙ্গে করা অঙ্গীকার পূরণ করো। আর আমাকে মানো সেই বিষয়ে, যেদিকে আমি তোমাদের ডেকেছি: আমার রব ও তোমাদের রব আমাকে যা দিয়ে পাঠিয়েছেন তা সত্য বলে মানা, তাঁর ইবাদত করা, আর তোমাদের উপর হারাম কিছু জিনিস হালাল হওয়া। প্রথম আদেশ তাদের ধরে রাখে হাতের কিতাবে, দ্বিতীয়টি ডাকে নতুন যা এসেছে তার দিকে।"
+          },
+          {
+            "en": "Obeying a messenger is not a second loyalty beside Allah. As-Sa'di explains fear Allah as doing what He commanded and leaving what He forbade, and obey me by the rule that obeying the messenger is obeying Allah, as 4:80 also says. The Muyassar has: obey me in what I convey to you from Allah. The same short sentence is spoken by Nuh in 26:108, Hud in 26:126, Salih in 26:144, Lut in 26:163 and Shu'ayb (AS) in 26:179, and by 'Isa again in 43:63. He speaks as the messengers before him spoke.",
+            "bn": "রসূলকে মানা আল্লাহর আনুগত্যের পাশে আলাদা কোনো আনুগত্য নয়। সা'দীর ব্যাখ্যায় আল্লাহকে ভয় করা মানে তাঁর আদেশ পালন করা আর তাঁর নিষেধ ছেড়ে দেওয়া। আর রসূলের আনুগত্য মানে আল্লাহরই আনুগত্য, ৪:৮০ আয়াতও তা-ই বলে। মুয়াসসারের ভাষায়: আল্লাহর কাছ থেকে আমি যা পৌঁছে দিই, তাতে আমাকে মানো। এই ছোট বাক্যটিই ২৬:১০৮ আয়াতে নূহ, ২৬:১২৬ আয়াতে হূদ, ২৬:১৪৪ আয়াতে সালিহ, ২৬:১৬৩ আয়াতে লূত আর ২৬:১৭৯ আয়াতে শুআইব (আঃ) বলেন। ৪৩:৬৩ আয়াতে ঈসা (আঃ) তা আবার বলেন। তাঁর ভাষা তাঁর আগের রসূলদেরই ভাষা।"
+          },
+          {
+            "en": "Muhammad ibn Ja'far ibn az-Zubayr, in at-Tabari, reads the sentence together with 3:51, Allah is my Lord and your Lord. With these words, he says, 'Isa (AS) disowns what is said about him and argues on behalf of his Lord. Ibn Kathir, commenting on 3:48 to 3:51 together, puts it in his voice: I and you are equal in servitude, submission and humbleness to Him. The one who says obey me counts himself, in the same speech, among the servants.",
+            "bn": "তাবারীর বর্ণনায় মুহাম্মাদ ইবন জা'ফার ইবনুয যুবাইর বাক্যটি পড়েন ৩:৫১ আয়াতের সঙ্গে মিলিয়ে: আল্লাহ আমার রব, তোমাদেরও রব। তাঁর মতে ঈসা (আঃ)-কে নিয়ে যা বলা হয়, এ কথায় তিনি তা থেকে নিজেকে মুক্ত ঘোষণা করেন আর তাঁর রবের পক্ষে দলিল দেন। ইবন কাসীর ৩:৪৮ থেকে ৩:৫১ একসঙ্গে ব্যাখ্যা করার সময় কথাটি তাঁর জবানিতে বলেন: আল্লাহর বন্দেগিতে, তাঁর কাছে নত হওয়ায় আর বিনয়ে আমি ও তোমরা সমান। যিনি বলছেন আমাকে মানো, একই ভাষণে তিনি নিজেকে রাখছেন বান্দাদের কাতারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Taking the Ease With Thanks",
+          "bn": "সহজটুকু শোকরের সঙ্গে নেওয়া"
+        },
+        "p": [
+          {
+            "en": "A prophet spoke these words to a particular people. The verse describes what it describes, and it licenses nothing against any living person or community, Jewish or Christian. The speaker himself began by honouring the Book his listeners already had, and he called Allah their Lord and his. If there is a manner to learn from him here, it is this: say what is true in what people hold before telling them what has changed.",
+            "bn": "কথাগুলো এক নবী বলেছিলেন নির্দিষ্ট এক জনগোষ্ঠীকে। আয়াতটি যা বর্ণনা করে, সেটুকুই বর্ণনা করে। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে, ইয়াহূদী হোক বা খ্রিস্টান, এ আয়াত কোনো কিছুর অনুমতি দেয় না। বক্তা নিজেই শুরু করেছিলেন শ্রোতাদের হাতের কিতাবকে সম্মান দিয়ে, আর আল্লাহকে বলেছিলেন আমার রব, তোমাদেরও রব। তাঁর কাছ থেকে শেখার মতো আদব এটাই: মানুষের কাছে যেটুকু সত্য আছে আগে তা স্বীকার করা, তারপর বলা কী বদলেছে।"
+          },
+          {
+            "en": "The verse corrects two opposite habits. One is to make religion heavier than Allah made it, as if weight proved sincerity. The other is to enjoy every ease and skip the words that come after it: fear Allah and obey me. In 2:185 Allah says that He intends ease for us and does not intend hardship, and that verse ends with gratitude. Al-Hasan's comment on 3:50 meets it there: the ease was given, and thankfulness was sought.",
+            "bn": "দুটি উল্টো অভ্যাসকে আয়াতটি সোজা করে দেয়। একটি হলো, আল্লাহ দ্বীনকে যতটা ভারী করেননি তার চেয়ে ভারী করে তোলা, যেন কষ্ট বেশি হলেই ইখলাস প্রমাণ হয়। অন্যটি হলো, সব ছাড় খুশিমনে নেওয়া, কিন্তু তার পরের কথাটা এড়িয়ে যাওয়া: আল্লাহকে ভয় করো আর আমার আনুগত্য করো। ২:১৮৫ আয়াতে আল্লাহ বলেন, তিনি আমাদের জন্য সহজ চান, কঠিন চান না। আয়াতটি শেষ হয় শোকরের কথায়। ৩:৫০ নিয়ে হাসানের কথাও সেখানে গিয়ে মেলে: সহজ করে দেওয়া হলো, আর চাওয়া হলো শোকর।"
+          },
+          {
+            "en": "So I can ask: which permission did I use this week, a shortened prayer on a journey, a fast moved to another day, a lawful meal I gave no thought to, without thanking Allah who allowed it? What have I forbidden to myself or to others with no word from Allah behind it? And where the rule is clear and has not been lightened, am I obeying it, or waiting for it to change?",
+            "bn": "তাই নিজেকে জিজ্ঞেস করি। সফরে কসর নামাজ, অন্য দিনে সরিয়ে রাখা রোজা, কিংবা এমন এক বেলার হালাল খাবার যা নিয়ে আলাদা করে ভাবিইনি, এ সপ্তাহে কোন ছাড়টি নিয়েছি অথচ যিনি দিয়েছেন সেই আল্লাহর শোকর করিনি? আল্লাহর কোনো কথা ছাড়াই নিজের বা অন্যের উপর কী আমি হারাম বানিয়ে রেখেছি? আর যেখানে বিধান স্পষ্ট, কোনো ছাড় আসেনি, সেখানে আমি কি তা মানছি, নাকি বদলের অপেক্ষায় বসে আছি?"
+          }
+        ]
+      }
+    ]
+  },
   "3:52": {
     "sections": [
       {

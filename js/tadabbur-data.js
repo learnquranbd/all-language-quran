@@ -59633,6 +59633,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Leave the judging of people to Allah, and turn back to Him now while you can, because on the Last Day no supporter can stand between you and Him.",
     "lessonBn": "মানুষের বিচার আল্লাহর হাতে ছেড়ে দিন। আর সময় থাকতে এখনই তাঁর দিকে ফিরে আসুন, কারণ শেষ দিনে আপনার ও তাঁর মাঝে কোনো সাহায্যকারী দাঁড়াতে পারবে না।"
+  },
+  "3:50": {
+    "reflectionEn": "He stands before people who already hold a Book, and the first thing he says about it is that it is true. The next is that some of what weighed on them is being lifted. He invents neither: he brings a sign from their Lord. Then he says what it all leads to: fear Allah and obey me. I notice how I sort these. I welcome the easing and hurry past the fearing. Or I cling to hardship, as if religion were truer the heavier I made it. The verse leaves me neither habit. What Allah forbids is His to forbid, what He eases is His to ease, and both reach me through a messenger I am asked to follow.",
+    "reflectionBn": "যাদের সামনে তিনি দাঁড়িয়েছেন, তাদের হাতে আগে থেকেই এক কিতাব আছে। সেই কিতাব নিয়ে তাঁর প্রথম কথা, এ সত্য। পরের কথা, তাদের উপর চেপে থাকা কিছু ভার এবার নামছে। এর কোনোটাই তাঁর নিজের বানানো নয়, তিনি এসেছেন তাদের রবের নিদর্শন নিয়ে। তারপর বলেন, এসব কোন দিকে ডাকছে: আল্লাহকে ভয় করো আর আমার আনুগত্য করো। খেয়াল করি, আমি এগুলো থেকে বেছে বেছে নিই। ছাড়টুকু খুশিমনে নিই, ভয়ের কথাটা তাড়াতাড়ি পার হয়ে যাই। আবার কখনো কষ্টটাকেই আঁকড়ে ধরি, যেন যত ভারী করব, দ্বীন তত খাঁটি হবে। এ আয়াতে দুই অভ্যাসের কোনোটারই জায়গা নেই। হারাম করার মালিক আল্লাহ, সহজ করার মালিকও তিনি। দুটোই আমার কাছে পৌঁছায় এক রসূলের হাত ধরে, যাঁকে মেনে চলতে আমাকে বলা হয়েছে।",
+    "pointsEn": [
+      "Which ease that Allah has given me, in prayer, travel, illness or food, have I used without once thanking Him?",
+      "Do I call something forbidden or allowed out of habit, family custom or mood, without asking what Allah has said about it?",
+      "When someone tells me a truth, do I begin with what is right in it, or with what I can find wrong?",
+      "Where am I hoping a rule will become lighter, when what I need is more fear of Allah?",
+      "Which one instruction of the Messenger ﷺ can I start obeying this week without waiting to feel ready?"
+    ],
+    "pointsBn": [
+      "নামাজ, সফর, অসুখ বা খাবারে আল্লাহ আমাকে যে সহজ সুযোগ দিয়েছেন, তার কোনটি আমি নিয়েছি অথচ একবারও শোকর করিনি?",
+      "অভ্যাস, পরিবারের রেওয়াজ বা মেজাজের বশে আমি কি কোনো কিছুকে হারাম বা হালাল বলে ফেলি, আল্লাহ কী বলেছেন তা না জেনেই?",
+      "কেউ আমাকে কোনো সত্য কথা বললে আমি কি আগে তার ঠিক দিকটা দেখি, নাকি আগে খুঁত খুঁজি?",
+      "কোথায় আমি আশা করে আছি বিধানটা একটু হালকা হবে, অথচ আমার দরকার আসলে আল্লাহর ভয়?",
+      "মন তৈরি হওয়ার অপেক্ষা না করে রসূল ﷺ-এর কোন একটি নির্দেশ আমি এ সপ্তাহেই মানতে শুরু করতে পারি?"
+    ],
+    "lessonEn": "Honour every truth Allah has sent, take the ease He gives with thanks, and let both lead you to fear Him and follow His messenger.",
+    "lessonBn": "আল্লাহ যত সত্য পাঠিয়েছেন তার সম্মান করুন, তাঁর দেওয়া সহজটুকু শোকরের সঙ্গে নিন, আর দুটোই যেন আপনাকে তাঁর ভয় ও তাঁর রসূলের আনুগত্যের দিকে নিয়ে যায়।"
   }
 };
 
