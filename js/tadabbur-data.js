@@ -62593,6 +62593,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Before people admire what you know, tell them who taught you. Put a waiting heart at ease, and be clear about your faith without being harsh to the one who asked.",
     "lessonBn": "আপনার জ্ঞান দেখে মানুষ মুগ্ধ হওয়ার আগেই বলুন কে শিখিয়েছেন। অপেক্ষায় থাকা মনকে আশ্বস্ত করুন, আর যে জানতে এসেছে তার প্রতি রূঢ় না হয়ে নিজের ঈমানের কথা স্পষ্ট রাখুন।"
+  },
+  "16:7": {
+    "reflectionEn": "There are roads I could walk alone and arrive with nothing left. The verse looks at a road like that and names what spared people: animals that took the weight on their own backs and could not say when they were tired. Then it turns, and its last words are not about the animal or the road. They are about a Lord who is Kind and Merciful. I count what I receive, but seldom the strength I did not have to spend. Who carries part of my load today: a person, an animal, a machine? Do I ask of them only what they can bear? And when I arrive with something left in me, do I know whom to thank?",
+    "reflectionBn": "এমন পথও আছে, যা একা হেঁটে পার হতে পারি, কিন্তু পৌঁছাব একেবারে নিঃশেষ হয়ে। আয়াতটি এমন এক পথের দিকে তাকায়, আর বলে দেয় মানুষকে সেই কষ্ট থেকে কে বাঁচিয়েছে: কিছু পশু, যারা ভারটা নিজেদের পিঠে তুলে নিয়েছে, অথচ ক্লান্ত হলে মুখ ফুটে বলতে পারেনি। তারপর কথা ঘুরে যায়। শেষ শব্দগুলো পশু নিয়ে নয়, পথ নিয়েও নয়। সেগুলো এমন এক রবকে নিয়ে, যিনি বড়ই মমতাময়, বড়ই দয়ালু। যা পাই তা আমি গুনি, কিন্তু যে শক্তিটুকু খরচ করতে হয়নি তা গুনি না বললেই চলে। আজ আমার বোঝার একটা অংশ কে বইছে: কোনো মানুষ, কোনো পশু, কোনো যন্ত্র? তারা যতটুকু পারে, আমি কি ততটুকুই চাই? আর গন্তব্যে পৌঁছে যখন দেখি শরীরে এখনো কিছু শক্তি বাকি, তখন কি জানি শুকরিয়াটা কার পাওনা?",
+    "pointsEn": [
+      "What did I manage to do this week only because someone or something else carried the weight?",
+      "Is there a person or an animal in my care who is carrying more than they can bear and has not told me?",
+      "When a journey goes easily, do I notice the hardship I was spared, or only complain when it is hard?",
+      "How would I treat what serves me if I expected it to speak about me before Allah?",
+      "Which help have I used for so long that I no longer thank Allah for it?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে কোন কাজটা আমি পেরেছি শুধু এ কারণে যে ভারটা অন্য কেউ বা অন্য কিছু বয়ে দিয়েছে?",
+      "আমার দায়িত্বে থাকা কোনো মানুষ বা পশু কি সাধ্যের বেশি বোঝা বইছে, অথচ আমাকে কিছু বলেনি?",
+      "সফর যখন সহজে কেটে যায়, তখন যে কষ্ট থেকে বেঁচে গেলাম তা কি চোখে পড়ে? নাকি কষ্ট হলেই শুধু অভিযোগ করি?",
+      "যে আমার সেবা করে সে একদিন আল্লাহর সামনে আমার ব্যাপারে কথা বলবে, এ কথা মাথায় থাকলে তার সঙ্গে আমার আচরণ কেমন হতো?",
+      "কোন সাহায্যটা এতদিন ধরে নিচ্ছি যে তার জন্য আল্লাহর শুকরিয়া আদায় করাই ছেড়ে দিয়েছি?"
+    ],
+    "lessonEn": "Thank Allah for whatever takes the weight off you, and never load a person or an animal in your care beyond what they can bear.",
+    "lessonBn": "যা কিছু আপনার ভার হালকা করে, তার জন্য আল্লাহর শুকরিয়া আদায় করুন। আর আপনার দায়িত্বে থাকা কোনো মানুষ বা পশুর উপর সাধ্যের বেশি বোঝা চাপাবেন না।"
   }
 };
 

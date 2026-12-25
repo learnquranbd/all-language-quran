@@ -623,6 +623,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "16:7": {
+    "sections": [
+      {
+        "h": {
+          "en": "Ten Words, Then Four",
+          "bn": "দশ শব্দ, তারপর চার"
+        },
+        "p": [
+          {
+            "en": "Wa-tahmilu athqalakum ila baladin lam takunu balighihi illa bi-shiqqi l-anfus: and they carry your loads to a land you could not have reached except with hardship to yourselves. The sentence belongs to a list of gifts. 16:5 opened it with the grazing livestock, their warmth, their other benefits and their food, and 16:6 added their beauty. This verse adds their labour. The load, the road and the need are yours; the animals do the carrying.",
+            "bn": "ওয়া তাহমিলু আসকালাকুম ইলা বালাদিল লাম তাকূনূ বালিগীহি ইল্লা বিশিক্কিল আনফুস: আর এরা তোমাদের বোঝা বয়ে নিয়ে যায় এমন দেশে, যেখানে নিজেদের প্রাণান্তকর কষ্ট ছাড়া তোমরা পৌঁছাতে পারতে না। কথাটা এসেছে নিয়ামতের এক তালিকার ভেতরে। ১৬:৫ আয়াতে তালিকার শুরু গবাদি পশু দিয়ে: তাদের উষ্ণতা, আরও নানা উপকার আর খাবার। ১৬:৬ আয়াতে এসেছে তাদের সৌন্দর্য। এ আয়াতে এল তাদের খাটুনি। বোঝা মানুষের, পথ মানুষের, প্রয়োজনও মানুষের। বয়ে নেয় পশুরা।"
+          },
+          {
+            "en": "The verse has fourteen Arabic words. Ten describe the load, the distance and the cost of arriving; the last four turn to the Giver: inna rabbakum la-ra'ufun rahim, indeed your Lord is Kind, Merciful. None of the commentaries read here reports an occasion of revelation for this verse. Al-Qurtubi does bring two narrations from Sahih Muslim into his discussion of it, one about a cow and one about travelling with camels, and both are taken up below.",
+            "bn": "আয়াতে আরবি শব্দ চৌদ্দটি। দশটি শব্দে আছে বোঝা, দূরত্ব আর পৌঁছানোর কষ্টের কথা। শেষ চারটি ফিরে যায় দাতার দিকে: ইন্না রাব্বাকুম লারাঊফুর রাহীম, নিশ্চয়ই তোমাদের রব বড়ই মমতাময়, বড়ই দয়ালু। এখানে পড়া তাফসীরগুলোর কোনোটিই এ আয়াতের আলাদা কোনো শানে নুযূল উল্লেখ করে না। তবে কুরতুবী তাঁর আলোচনায় সহীহ মুসলিমের দুটি হাদীস এনেছেন। একটি এক গাভীকে নিয়ে, অন্যটি উট নিয়ে সফরের কথা। দুটিই সামনে আসছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Counts as a Load",
+          "bn": "বোঝা বলতে কী বোঝায়"
+        },
+        "p": [
+          {
+            "en": "What are the athqal, the loads? Al-Muyassar says the heavy things among your belongings. Al-Qurtubi lists goods, food and the like, and defines the word by the person who would have to lift it: whatever is heavy for a human being to carry. Ibn Kathir describes them as weighty burdens that you are unable to move or carry. In both, the measure is human weakness, and the animal comes in at the point where a person's own strength runs out.",
+            "bn": "আসকাল বা বোঝা বলতে কী বোঝানো হচ্ছে? মুয়াসসার বলে, তোমাদের মালপত্রের মধ্যে যা ভারী। কুরতুবী নাম নেন মালপত্র, খাবার আর এ জাতীয় জিনিসের। শব্দটির মাপকাঠি তিনি রাখেন মানুষকেই: যা বহন করতে মানুষের কষ্ট হয়। ইবন কাসীরের ভাষায় এগুলো এমন ভারী বোঝা, যা তোমরা সরাতেও পারো না, বইতেও পারো না। দুজনের কাছেই মাপটা মানুষের দুর্বলতা। মানুষের নিজের শক্তি যেখানে ফুরায়, পশুর কাজ শুরু হয় সেখান থেকে।"
+          },
+          {
+            "en": "Al-Qurtubi also passes on another reading, introduced only with the words it is said: that the loads are people's own bodies. Its support is 99:2, where the earth brings out its burdens and the same word is used. As-Sa'di arrives nearby without that argument. They carry your heavy loads, he writes, and they carry you too; some of them you ride, and on others you load what you wish, to distant lands and far-off regions. Read this way, the traveller is part of what the animal bears.",
+            "bn": "কুরতুবী আরেকটি ব্যাখ্যাও তুলে ধরেন, শুধু 'বলা হয়' কথাটি দিয়ে: বোঝা মানে মানুষের নিজের শরীর। এর দলিল ৯৯:২ আয়াত, যেখানে জমিন তার বোঝা বের করে দেয়, আর শব্দটা সেখানেও একই। সা'দী এই দলিল ছাড়াই কাছাকাছি জায়গায় পৌঁছান। তিনি লেখেন, এরা তোমাদের ভারী বোঝা বয়, এমনকি তোমাদেরও বয়ে নিয়ে যায়। কিছু পশুতে তোমরা চড়ো, আর কিছুর পিঠে ইচ্ছামতো বোঝা চাপিয়ে নিয়ে যাও দূরের দেশে, দূর দূর অঞ্চলে। এভাবে পড়লে পশু যা বইছে, মুসাফির নিজেও তার অংশ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Makkah, or Any Distant Town",
+          "bn": "মক্কা, নাকি যেকোনো দেশ"
+        },
+        "p": [
+          {
+            "en": "Which land does the verse mean? The text says only ila baladin, to a land, and two answers are recorded. 'Ikrima said that the land is Makkah; at-Tabari reports this from him with a chain, and al-Qurtubi and al-Baghawi repeat it. Al-Qurtubi then sets a wider view beside it, without saying who held it: the word is general, for every land whose road is travelled on an animal's back. Al-Baghawi's own gloss is another land, not your own. Al-Muyassar says a distant land and names none.",
+            "bn": "আয়াতে কোন দেশের কথা? সেখানে আছে শুধু ইলা বালাদিন, এক দেশের দিকে। এর দুটি উত্তর পাওয়া যায়। ইকরিমা বলেছেন, দেশটি মক্কা। তাবারী সনদসহ তাঁর এ কথা এনেছেন, কুরতুবী আর বাগাভীও তা উল্লেখ করেছেন। এর পাশে কুরতুবী আরও ব্যাপক এক মত রাখেন, তবে মতটা কার তা বলেন না: শব্দটি সাধারণ, পশুর পিঠে চড়ে যে দেশেই যেতে হয় সবই এর মধ্যে পড়ে। বাগাভীর নিজের ব্যাখ্যা, তোমাদের দেশ ছাড়া অন্য কোনো দেশ। মুয়াসসার বলে দূরের এক দেশ, কোনো নাম নেয় না।"
+          },
+          {
+            "en": "Ibn Kathir names no town. He names the journeys instead: Hajj, 'Umra, expeditions, trade and whatever is like them. His list has room for either answer, since the pilgrim's road leads to Makkah and the trader's may lead anywhere. The question is not settled in these commentaries, and it is left open here. What each of them keeps is the strain of getting there. The need in the heart that a person reaches on these animals belongs to 40:80, whose reflection quotes this verse.",
+            "bn": "ইবন কাসীর কোনো শহরের নাম নেন না। তিনি নাম নেন সফরের: হজ, উমরা, অভিযান, ব্যবসা আর এ ধরনের যা কিছু। তাঁর তালিকায় দুটি উত্তরই ধরে, কারণ হাজীর পথ যায় মক্কায়, আর ব্যবসায়ীর পথ যেতে পারে যেকোনো দিকে। এ তাফসীরগুলোতে প্রশ্নটির মীমাংসা হয়নি, এখানেও তা খোলাই রইল। তবে পৌঁছানোর কষ্টের কথাটা সবাই ধরে রেখেছেন। এসব পশুর পিঠে চড়ে মানুষ মনের যে প্রয়োজনে পৌঁছায়, তার আলোচনা ৪০:৮০ আয়াতে। সেখানে এ আয়াতটিও উদ্ধৃত হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Arriving With Half Your Strength",
+          "bn": "অর্ধেক শক্তি খুইয়ে পৌঁছানো"
+        },
+        "p": [
+          {
+            "en": "The force of the verse is in bi-shiqqi l-anfus. The early glosses in at-Tabari say much the same thing in different words. Mujahid: hardship upon you. Qatada: with the exertion of souls. 'Ikrima imagines the journey without the animals: had it been laid on you, you would not have reached that land except with severe effort. Al-Qurtubi defines the phrase as the hardship of souls and the utmost of their effort.",
+            "bn": "আয়াতের আসল জোর বিশিক্কিল আনফুস কথাটিতে। তাবারী প্রথম যুগের যেসব ব্যাখ্যা এনেছেন, সেগুলো ভিন্ন ভিন্ন শব্দে প্রায় একই কথা বলে। মুজাহিদ: তোমাদের উপর কষ্ট। কাতাদা: প্রাণের খাটুনি দিয়ে। ইকরিমা ভাবেন পশু ছাড়া সফরটা কেমন হতো: এর ভার তোমাদের উপর পড়লে কঠিন পরিশ্রম ছাড়া সেখানে পৌঁছাতে পারতে না। কুরতুবীর সংজ্ঞায়, প্রাণের কষ্ট আর তার চেষ্টার শেষ সীমা।"
+          },
+          {
+            "en": "There is a second way to hear it. Shiqq is also a word for half, and al-Qurtubi illustrates this with the Arab phrase for taking the half of a sheep. At-Tabari allows that the verse may be meant so: you would have reached that land only after losing strength, with half of your powers left and the other half gone. Al-Baghawi records this sense as well, and al-Qurtubi puts it almost as at-Tabari does: with half the powers of your souls, the other half having departed.",
+            "bn": "কথাটা আরেকভাবেও শোনা যায়। শিক্ক শব্দের আরেক অর্থ অর্ধেক। কুরতুবী উদাহরণ দেন আরবদের মুখের কথা দিয়ে, যেখানে ভেড়ার অর্ধেকটা নেওয়াকে এ শব্দেই বলা হয়। তাবারীর মতে আয়াতের অর্থ এমনও হতে পারে: শক্তি খুইয়ে তবেই তোমরা সে দেশে পৌঁছাতে, সামর্থ্যের অর্ধেক থাকত, বাকি অর্ধেক চলে যেত। বাগাভীও এই অর্থ উল্লেখ করেন। কুরতুবীর কথাও প্রায় তাবারীর মতো: প্রাণের অর্ধেক শক্তি নিয়ে, যখন অন্য অর্ধেক আর নেই।"
+          },
+          {
+            "en": "These books keep the two senses side by side, with hardship first. The second lets the first be measured. Hardship says that the road was hard, and half says what it took. Together they picture a traveller who does arrive, but as less than the person who set out. That is the loss the animal's back takes on, so that whoever rides or walks beside it can arrive whole.",
+            "bn": "এ তাফসীরগুলোতে দুই অর্থ পাশাপাশি আছে, আগে আসে কষ্টের অর্থটি। দ্বিতীয় অর্থটি যেন প্রথমটির মাপ বলে দেয়। কষ্ট বলে পথটা কঠিন ছিল, আর অর্ধেক বলে সে পথ কতখানি কেড়ে নিল। দুটি মিলিয়ে যে মুসাফিরের ছবি ফোটে, সে পৌঁছায় ঠিকই, কিন্তু যে মানুষটা রওনা হয়েছিল তার চেয়ে কম হয়ে। এই ক্ষয়টাই পশু নিজের পিঠে তুলে নেয়, যাতে মানুষটা গোটা অবস্থায় পৌঁছাতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Word, Two Vowels",
+          "bn": "এক শব্দ, দুই উচ্চারণ"
+        },
+        "p": [
+          {
+            "en": "There is also a small difference in recitation. At-Tabari says that the reciters of the cities read shiqq, with an i, except Abu Ja'far, the reciter of Madinah, who read shaqq, with an a, and used to explain it as the strain of the soul. At-Tabari also relays from Mu'adh al-Harra' that the Arabs use both. His own choice is the i, because the reciters he takes as proof agree on it, and that preference is his.",
+            "bn": "তিলাওয়াতেও ছোট একটা পার্থক্য আছে। তাবারী বলেন, বিভিন্ন শহরের কারীরা পড়েন শিক্ক, শীনে যের দিয়ে। ব্যতিক্রম মদীনার কারী আবু জাফর। তিনি পড়তেন শাক্ক, শীনে যবর দিয়ে, আর এর অর্থ বলতেন প্রাণের কষ্ট। তাবারী মুআয আল-হাররা থেকে এ কথাও এনেছেন যে আরবরা দুইভাবেই বলে। তাঁর নিজের পছন্দ যের দিয়ে পড়া, কারণ যে কারীদের কথা তিনি দলিল মানেন, তাঁরা এতে একমত। এ পছন্দ তাঁর নিজের।"
+          },
+          {
+            "en": "Al-Baghawi treats the two as dialects of a single word, like ritl and ratl, and al-Qurtubi brings the same from ath-Tha'labi. He also quotes al-Mahdawi, who finds the two vowels close, both meaning hardship, and links the word to a split in a stick: a split takes something out of the wood, as hardship takes something out of a person. Al-Qurtubi lists other uses too, among them a mountainside and a full brother, and calls it a word of several meanings.",
+            "bn": "বাগাভীর কাছে দুটি একই শব্দের দুই আঞ্চলিক রূপ, যেমন রিতল আর রাতল। কুরতুবী একই কথা আনেন সা'লাবী থেকে। তিনি মাহদাভীর কথাও আনেন। তাঁর মতে দুই উচ্চারণ কাছাকাছি, দুটিরই অর্থ কষ্ট। শব্দটিকে তিনি মেলান লাঠির ফাটলের সঙ্গে: ফাটল কাঠ থেকে কিছু কেড়ে নেয়, যেমন কষ্ট মানুষের ভেতর থেকে কিছু কেড়ে নেয়। কুরতুবী আরও কিছু ব্যবহার দেখান, যেমন পাহাড়ের এক পাশ আর আপন ভাই। তিনি বলেন, এ এক বহু অর্থের শব্দ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Cow That Turned Around",
+          "bn": "যে গাভী ফিরে তাকাল"
+        },
+        "p": [
+          {
+            "en": "Livestock covers several kinds of animal, so which of them carries? Al-Qurtubi says that Allah reminds people of the favour of livestock in general, and here singles out camels for the bearing of loads; sheep and goats are for grazing and slaughter, cattle for ploughing, camels for carrying. Ma'arif al-Qur'an, commenting on 16:5 to 16:7 together, names camels and oxen as the animals put to this service on a large scale.",
+            "bn": "গবাদি পশু তো কয়েক রকমের। তাহলে বোঝা বইছে কোনটি? কুরতুবী বলেন, আল্লাহ গবাদি পশুর নিয়ামতের কথা সাধারণভাবে মনে করিয়ে দিয়েছেন, আর বোঝা বওয়ার বেলায় এখানে আলাদা করে বলেছেন উটের কথা। ভেড়া-ছাগল চরানো আর জবাইয়ের জন্য, গরু চাষের জন্য, উট বোঝা বওয়ার জন্য। মাআরিফুল কুরআন ১৬:৫ থেকে ১৬:৭ আয়াত একসঙ্গে ব্যাখ্যা করতে গিয়ে বলে, এ কাজে ব্যাপকভাবে লাগানো হয়েছে উট আর বলদকে।"
+          },
+          {
+            "en": "Al-Qurtubi supports his view with a narration from Abu Hurayra (RA) in Sahih Muslim (2388). In outline, a man was driving a cow on which he had put a load, and she turned to him and told him that she had not been created for this, but for ploughing. People exclaimed in wonder and alarm that a cow should speak. The Prophet ﷺ said that he believed it, and that Abu Bakr and 'Umar (RA) did too. Al-Qurtubi concludes that cattle are neither loaded nor ridden; they are for ploughing, food, breeding and milk.",
+            "bn": "নিজের মতের পক্ষে কুরতুবী আনেন সহীহ মুসলিমে আবু হুরাইরা (রাঃ)-এর একটি বর্ণনা (২৩৮৮)। সংক্ষেপে ঘটনাটা এরকম: এক লোক একটি গাভীর পিঠে বোঝা চাপিয়ে তাকে হাঁকিয়ে নিয়ে যাচ্ছিল। গাভীটি তার দিকে ফিরে তাকিয়ে জানাল, তাকে এ কাজের জন্য সৃষ্টি করা হয়নি, সৃষ্টি করা হয়েছে চাষের জন্য। লোকেরা বিস্ময়ে আর ভয়ে বলে উঠল, গাভীও কথা বলে! নবী ﷺ জানালেন, তিনি এ কথা বিশ্বাস করেন, আবু বকর ও উমর (রাঃ)-ও করেন। কুরতুবীর সিদ্ধান্ত, গরুর পিঠে বোঝাও চাপানো হয় না, চড়াও হয় না। গরু চাষ, খাওয়া, বংশবৃদ্ধি আর দুধের জন্য।"
+          },
+          {
+            "en": "That conclusion is al-Qurtubi's. The oxen of Ma'arif al-Qur'an stand next to it, and no ruling is given here. The narration itself does not mention the verse; al-Qurtubi brings it to show what each animal is for. A reader can still take one plain thing from it. The use of an animal was set by the One who created it before any owner put a load on its back, and an owner who remembers that will load with more care.",
+            "bn": "এ সিদ্ধান্ত কুরতুবীর নিজের। তার পাশেই আছে মাআরিফুল কুরআনের বলদের কথা, আর এখানে কোনো ফতোয়া দেওয়া হচ্ছে না। হাদীসটিতে এ আয়াতের উল্লেখ নেই। কোন পশু কোন কাজের জন্য, তা দেখাতেই কুরতুবী এটি এনেছেন। তবু পাঠক এখান থেকে একটা সোজা কথা নিতে পারেন। মালিক পিঠে বোঝা তোলার আগেই পশুর কাজ ঠিক করে দিয়েছেন তার স্রষ্টা। যে মালিক কথাটা মনে রাখে, সে বোঝা চাপায় আরেকটু ভেবেচিন্তে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No More Than It Can Bear",
+          "bn": "যতটুকু সয়, ততটুকুই"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi's last point is about the animal's side of the bargain. The verse, he says, is evidence that travelling with beasts and loading them is allowed, but by the measure of what they can bear, without excess in the load and with gentleness on the road. He adds that the Prophet ﷺ commanded kindness to them, resting them, and seeing to their fodder and water. For evidence he turns to Sahih Muslim (1926), again from Abu Hurayra (RA), where two narrations share the number.",
+            "bn": "কুরতুবীর শেষ কথাটি পশুর পাওনা নিয়ে। তিনি বলেন, পশু নিয়ে সফর করা আর তাদের পিঠে বোঝা চাপানো যে জায়েয, এ আয়াত তার দলিল। তবে তা হবে তাদের সাধ্যের মাপে। বোঝায় বাড়াবাড়ি চলবে না, পথ চলায় থাকতে হবে কোমলতা। তিনি আরও বলেন, নবী ﷺ আদেশ করেছেন এদের সঙ্গে নরম আচরণ করতে, বিশ্রাম দিতে, ঘাস-পানির খেয়াল রাখতে। দলিল হিসেবে তিনি যান সহীহ মুসলিমের হাদীসে (১৯২৬)। এটিও আবু হুরাইরা (রাঃ) থেকে, আর সেখানে একই নম্বরে বর্ণনা আছে দুটি।"
+          },
+          {
+            "en": "The first reads: \"When you journey through a fertile land, you should (go slow and) give the camels a chance to graze in the land. When you travel In an arid (land) where there is scarcity of vegetation, you should quicken their pace (lest your camels grow feeble and emaciated for lack of fodder). When you halt for the night, avoid (pitching your tent on) the road, for it is the abode of noxious little animals at night.\" The bracketed words are the translator's. Al-Qurtubi quotes the opening of the second, whose advice is the same.",
+            "bn": "প্রথম বর্ণনাটি এই: \"তোমরা যখন উর্বর জমিন দিয়ে সফর করবে, তখন উটকে জমিন থেকে তার অংশ নিতে দেবে। আর যখন খরার জমিন দিয়ে সফর করবে, তখন তাদের নিয়ে দ্রুত চলবে। আর রাতে যখন যাত্রাবিরতি করবে, তখন পথ এড়িয়ে থাকবে, কারণ রাতে তা বিষাক্ত কীটপতঙ্গের আশ্রয়।\" (আমাদের অনুবাদ) কুরতুবী উদ্ধৃত করেছেন দ্বিতীয় বর্ণনার শুরুর অংশ, আর তার উপদেশও একই।"
+          },
+          {
+            "en": "He then brings a report about a Companion, through Mu'awiya ibn Qurra, and gives no grading for it. Abu ad-Darda' (RA) had a camel, and he used to say to it: \"do not dispute with me before your Lord\" (our translation). The verse ends by telling people that their Lord, rabbakum, is Kind and Merciful. In this report the same word, rabb, is used for the camel's Lord. The one who loads and the one who is loaded have one Lord, and the words hint that an animal may have a claim of its own against its owner.",
+            "bn": "এরপর তিনি মুআবিয়া ইবন কুররার সূত্রে এক সাহাবীর একটি ঘটনা আনেন, তবে এর মান বলেন না। আবু দারদা (রাঃ)-এর একটি উট ছিল। তিনি তাকে বলতেন: \"তোমার রবের সামনে আমার সঙ্গে বিবাদ কোরো না\" (আমাদের অনুবাদ)। আয়াতের শেষে মানুষকে বলা হয়েছে, তাদের রব, রাব্বাকুম, বড়ই মমতাময়, বড়ই দয়ালু। এ বর্ণনায় উটের রবের বেলাতেও এসেছে সেই একই রব শব্দ। যে বোঝা চাপায় আর যে বোঝা বয়, দুজনের রব একজনই। কথাটায় এ ইঙ্গিতও আছে যে মালিকের বিরুদ্ধে পশুরও নিজের একটা দাবি থাকতে পারে।"
+          },
+          {
+            "en": "Directly after it al-Qurtubi draws the lesson. Beasts are mute; they cannot contrive what they need, nor make their needs known. So whoever benefits from them and then neglects those needs, he says, has neglected gratitude and laid himself open to a dispute before Allah. Gratitude for a carried load is therefore more than a word on the tongue. It shows in fodder, water, rest and a weight the animal can manage.",
+            "bn": "এর পরপরই কুরতুবী শিক্ষাটা বলে দেন। পশু অবলা। যা দরকার তা নিজে জোগাড় করতে পারে না, দরকারের কথা মুখ ফুটে বলতেও পারে না। তাই যে এদের থেকে উপকার নেয়, তারপর এদের প্রয়োজনের দিকে তাকায় না, সে শুকরিয়া নষ্ট করল, আর আল্লাহর সামনে বিবাদের মুখে পড়ার ঝুঁকি নিল। বয়ে দেওয়া বোঝার শুকরিয়া তাই শুধু মুখের কথা নয়। তা দেখা যায় ঘাসে, পানিতে, বিশ্রামে, আর এমন ওজনে যা পশুটি বইতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Kindness Behind the Carrying",
+          "bn": "বয়ে নেওয়ার পেছনে যে মমতা"
+        },
+        "p": [
+          {
+            "en": "The ending gives the reason for all of this. Ibn Kathir ties the halves together: after counting these favours Allah says that your Lord is Kind, Merciful, the Lord who appointed these animals for you and subjected them to you. As-Sa'di finds the mercy in that subjection: He put at your service what you cannot do without, so praise belongs to Him. Al-Muyassar says the same, and joins thanks to the praise. Al-Baghawi speaks of kindness to His creation, for whom He made these benefits.",
+            "bn": "এ সবকিছুর কারণ আছে আয়াতের শেষে। ইবন কাসীর দুই অংশকে জুড়ে দেন এভাবে: এসব নিয়ামত গোনার পর আল্লাহ বলছেন, তোমাদের রব বড়ই মমতাময়, বড়ই দয়ালু। তিনিই এসব পশু তোমাদের জন্য ঠিক করে দিয়েছেন, এদের তোমাদের বশে এনে দিয়েছেন। সা'দী রহমত খুঁজে পান এই বশে এনে দেওয়ার মধ্যেই: যা ছাড়া তোমাদের চলে না, তা তিনি তোমাদের কাজে লাগিয়ে দিয়েছেন, তাই প্রশংসা তাঁরই। মুয়াসসারও একই কথা বলে, প্রশংসার সঙ্গে শুকরিয়াও যোগ করে। বাগাভী বলেন তাঁর সৃষ্টির প্রতি মমতার কথা, যাদের জন্য তিনি এসব উপকার রেখেছেন।"
+          },
+          {
+            "en": "At-Tabari takes it furthest. Out of His mercy, he says, Allah created the livestock for your benefit and good, and created the heavens and the earth as proofs of His oneness, so that you would thank Him for His favours and He would give you more of His bounty. Ibn Kathir places 36:71 and 36:72 beside the verse, and 43:12 to 43:14; the words said on mounting are treated at 43:13. The name Rahim comes back in 16:18, when the gifts are summed up.",
+            "bn": "সবচেয়ে দূর পর্যন্ত যান তাবারী। তিনি বলেন, আল্লাহ নিজের রহমতে গবাদি পশু সৃষ্টি করেছেন তোমাদের উপকার আর কল্যাণের জন্য। আসমান ও জমিন সৃষ্টি করেছেন তাঁর একত্বের প্রমাণ হিসেবে, যাতে তোমরা তাঁর নিয়ামতের শুকরিয়া আদায় করো আর তিনি নিজের অনুগ্রহ থেকে তোমাদের আরও বাড়িয়ে দেন। ইবন কাসীর এ আয়াতের পাশে রাখেন ৩৬:৭১ ও ৩৬:৭২, আর ৪৩:১২ থেকে ৪৩:১৪। বাহনে চড়ার সময়ের দোয়ার আলোচনা আছে ৪৩:১৩ আয়াতে। রাহীম নামটি আবার আসে ১৬:১৮ আয়াতে, যখন নিয়ামতের হিসাব টানা হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Tiredness You Never Felt",
+          "bn": "যে ক্লান্তি টেরই পাইনি"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an notes that even in a day of trains and cargo planes, some places are still reached only with these animals. Most readers send their loads another way now, but the question under the verse has not changed: what would this have cost me if I had carried it all myself? A hardship that never happened is easy to miss. The verse names it and traces its absence to the kindness of your Lord.",
+            "bn": "মাআরিফুল কুরআন বলে, ট্রেন আর মালবাহী বিমানের যুগেও কিছু জায়গায় যেতে এসব পশু ছাড়া উপায় নেই। বেশির ভাগ পাঠক এখন অন্যভাবে মাল পাঠান। তবু আয়াতের ভেতরের প্রশ্নটা বদলায়নি: সবটুকু নিজে বইতে হলে আমার কতটা যেত? যে কষ্ট ঘটেইনি, তা সহজে চোখে পড়ে না। আয়াত সেই কষ্টের নাম নেয়, আর দেখিয়ে দেয়, তা থেকে বেঁচে যাওয়াটা এসেছে আপনার রবের মমতা থেকে।"
+          },
+          {
+            "en": "One practice can follow. When something reaches your door, or you reach a place without being worn out, name who or what bore the weight, and thank Allah who put it at your service. Then look at the load. If an animal, a worker or someone at home is carrying something for you, ask whether they can bear it, and whether they have had food, water and rest. Al-Qurtubi was speaking of beasts; people deserve no less.",
+            "bn": "এখান থেকে একটা অভ্যাস গড়া যায়। কিছু যখন আপনার দরজায় এসে পৌঁছায়, কিংবা ক্লান্তিতে ভেঙে না পড়েই আপনি কোথাও পৌঁছান, তখন মনে মনে বলুন ভারটা কে বা কী বয়েছে। তারপর শুকরিয়া জানান আল্লাহকে, যিনি তাকে আপনার কাজে লাগিয়েছেন। এবার তাকান বোঝাটার দিকে। কোনো পশু, কোনো কর্মচারী বা ঘরের কেউ যদি আপনার হয়ে কিছু বয়, খোঁজ নিন সে তা পারছে কি না, খাবার, পানি আর বিশ্রাম পেয়েছে কি না। কুরতুবী বলছিলেন পশুর কথা। মানুষের পাওনা তার চেয়ে কম নয়।"
+          }
+        ]
+      }
+    ]
+  },
   "16:8": {
     "sections": [
       {
