@@ -62033,6 +62033,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Be careful with 'if I get this, I will': keep what you have already promised Allah, promise only what you mean, and leave other people's hearts to Him.",
     "lessonBn": "'এটা পেলে ওটা করব' বলার আগে সাবধান হোন। আল্লাহকে যে কথা দিয়েছেন তা রাখুন, যা মন থেকে চান শুধু তারই ওয়াদা করুন, আর অন্যের অন্তরের হিসাব তাঁর হাতে ছেড়ে দিন।"
+  },
+  "9:25": {
+    "reflectionEn": "A great number walks into a valley, and is pleased to be so many. Then the wide land closes in like a room without a door, and the number that pleased them cannot open it. But look at how the verse begins. Allah has already helped you, in many places, and even this day is counted among them. The crowd was never the help; it was only standing where help had come before. I know that feeling. The plan is full, the people are with me, this time nothing can go wrong. What was I counting when I thought so? And when the ground grew narrow, did I look round for more of the same, or for the One who had helped me every time before?",
+    "reflectionBn": "বিরাট এক দল উপত্যকায় নামছে, আর নিজেদের এত বড় দেখে মনে মনে খুশি। তারপর চওড়া জমিনটাই এমন চেপে এল, যেন দরজাহীন ঘর। যে সংখ্যা দেখে এত ভালো লেগেছিল, সে দরজা খুলতে তা কোনো কাজে এল না। তবে আয়াতটা শুরু হয়েছে কোথা থেকে, তা দেখুন। আল্লাহ তো আগেই তোমাদের সাহায্য করেছেন, বহু জায়গায়, আর এই দিনটাও সেই হিসাবেরই ভেতরে। ভিড় কোনোদিন সাহায্য ছিল না, সাহায্য যেখানে এসেছিল ভিড় শুধু সেখানে দাঁড়িয়ে ছিল। এই অনুভূতি আমার চেনা। সব গোছানো, লোকজন পাশে আছে, এবার আর কিছু ভুল হতে পারে না। কথাটা যখন মনে এসেছিল, তখন আমি কী গুনছিলাম? আর জমিন যখন ছোট হয়ে এল, আমি কি একই জিনিস আরও খুঁজেছি, নাকি তাঁকে, যিনি এর আগে প্রতিবার সাহায্য করেছেন?",
+    "pointsEn": [
+      "Which number in my life pleases me most when I count it, and what do I quietly expect it to do for me?",
+      "Can I name three places where Allah helped me when I had far less than I have now?",
+      "When did I last feel sure that nothing could go wrong, and what was that certainty resting on?",
+      "When a wide life has suddenly felt narrow, where did I turn first?",
+      "How can I prepare as fully as I am able and still keep my heart off the preparation?"
+    ],
+    "pointsBn": [
+      "আমার জীবনের কোন সংখ্যাটা গুনতে সবচেয়ে ভালো লাগে, আর মনে মনে সেটার কাছে আমি কী আশা করে বসে আছি?",
+      "আজকের চেয়ে অনেক কম নিয়েও আল্লাহর সাহায্য পেয়েছি, এমন তিনটা জায়গার নাম কি বলতে পারি?",
+      "শেষ কবে নিশ্চিত মনে হয়েছিল যে এবার কিছু ভুল হবে না, আর সেই নিশ্চয়তা দাঁড়িয়ে ছিল কিসের উপর?",
+      "খোলামেলা জীবনটা হঠাৎ যখন ছোট হয়ে এসেছে, আমি সবার আগে কার দিকে ফিরেছি?",
+      "সাধ্যমতো পুরো প্রস্তুতি নিয়েও মনটাকে কীভাবে সেই প্রস্তুতির উপর ভর করা থেকে সরিয়ে রাখব?"
+    ],
+    "lessonEn": "Gather every means you can, but never let your heart rest on how much you have; the One who helped when you had little is still the only help in plenty.",
+    "lessonBn": "যত উপায় জোগাড় করা যায় করুন, কিন্তু কত আছে তার উপর মন ভর করতে দেবেন না। অল্পের দিনে যিনি সাহায্য করেছিলেন, প্রাচুর্যের দিনেও সাহায্য কেবল তাঁরই।"
   }
 };
 

@@ -2407,6 +2407,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "9:25": {
+    "sections": [
+      {
+        "h": {
+          "en": "Counted Among the Days of Help",
+          "bn": "সাহায্যের দিনগুলোরই একটি"
+        },
+        "p": [
+          {
+            "en": "Laqad nasarakumu Allah: Allah has certainly helped you. As-Sa'di hears a favour being recounted: Allah reminds His believing servants of His help in many places of meeting and war, even on the day of Hunayn, when the crisis pressed hard on them. Ibn Kathir hears the same, and adds that the help was from Him, by His support and His decree, not by their numbers or their equipment, whether the gathering was small or large. Before the verse mentions anything that went wrong, it has said who helped them, and how often.",
+            "bn": "লাকাদ নাসারাকুমুল্লাহ: আল্লাহ তো তোমাদের সাহায্য করেছেনই। সা'দী এখানে অনুগ্রহ মনে করিয়ে দেওয়ার সুর শোনেন। আল্লাহ তাঁর মুমিন বান্দাদের মনে করাচ্ছেন, লড়াইয়ের কত ময়দানে তিনি তাদের সাহায্য করেছেন, এমনকি হুনায়নের দিনেও, যেদিন সংকট তাদের উপর কঠিন হয়ে চেপেছিল। ইবন কাসীরও তা-ই শোনেন। তিনি যোগ করেন, এ সাহায্য এসেছে আল্লাহর কাছ থেকে, তাঁর সমর্থনে ও ফয়সালায়। লোকবলে নয়, সরঞ্জামেও নয়, দল ছোট হোক বা বড়। কোথায় কী বিগড়াল সে কথা তোলার আগেই আয়াত জানিয়ে দিয়েছে কে সাহায্য করেছেন, আর কতবার।"
+          },
+          {
+            "en": "The hard day is placed inside the help. At-Tabari reads wa-yawma Hunayn as: and on the day of Hunayn too He helped you. Al-Qurtubi finds the same sense in the grammar: and He helped you on the day of Hunayn. Mujahid called this the first of Bara'ah to come down, while Abu d-Duha said that of 9:41. On 9:41 at-Tabari carries Mujahid's explanation: Allah was making His help known to them and readying them for the campaign of Tabuk.",
+            "bn": "কঠিন দিনটাকেও আয়াত সাহায্যের ভেতরেই রেখেছে। ওয়া ইয়াওমা হুনায়ন কথাটা তাবারী পড়েন এভাবে: হুনায়নের দিনেও তিনি তোমাদের সাহায্য করেছেন। কুরতুবীও বাক্যের গাঁথুনিতে একই অর্থ পান: আর তিনি তোমাদের সাহায্য করেছেন হুনায়নের দিনে। মুজাহিদের মতে সূরা বারাআতের মধ্যে এ আয়াতই প্রথম নাযিল হয়। আবুদ দুহা সে কথা বলেছেন ৯:৪১ আয়াত নিয়ে। ৯:৪১ আয়াতের আলোচনায় তাবারী মুজাহিদের ব্যাখ্যাটাও আনেন: আল্লাহ তাদের নিজের সাহায্যের কথা জানাচ্ছিলেন, আর তাবুক অভিযানের জন্য তাদের তৈরি করছিলেন।"
+          },
+          {
+            "en": "This needs saying plainly, and early. The verse recalls one battle, against a force that had already gathered to fight the Prophet ﷺ, and it licenses nothing against any living person or community. The enemy is not even named in it. Its attention is on the believers' own hearts, and it speaks to them as people whom Allah helped, so it gives no one a reason to think less of the Companions. What happened in the valley, and how they came back, is told in the reflection on 9:26.",
+            "bn": "একটা কথা শুরুতেই সোজাসুজি বলা দরকার। আয়াতটি একটি যুদ্ধের কথা মনে করায়, এমন এক বাহিনীর বিরুদ্ধে, যারা আগেই নবী ﷺ-এর সঙ্গে লড়তে জড়ো হয়েছিল। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি এতে নেই। শত্রুর নামটা পর্যন্ত আয়াতে নেই। আয়াতের নজর মুমিনদের নিজেদের মনের দিকে। তাদের সঙ্গে সে কথা বলছে আল্লাহর সাহায্য পাওয়া মানুষ হিসেবে, তাই সাহাবীদের খাটো করে দেখার কোনো কারণও এখানে নেই। উপত্যকায় কী ঘটেছিল, তারা কীভাবে ফিরে এলেন, সে কাহিনি আছে ৯:২৬ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mawatin, Ground You Settle On",
+          "bn": "মাওয়াতিন, যেখানে মন বাঁধা হয়"
+        },
+        "p": [
+          {
+            "en": "Fi mawatina kathira: in many places. At-Tabari explains the word through its own root: places of war in which you settle yourselves to meet your enemy, tuwattinuna fiha anfusakum. Al-Baghawi gives a synonym, mashahid, scenes; as-Sa'di, places of encounter and of war. When Mujahid says the verse was readying them for Tabuk, his verb is the same one, yuwattinuhum. To be reminded of the ground where help came before is already a way of being settled for the ground ahead.",
+            "bn": "ফী মাওয়াতিনা কাসীরা: বহু জায়গায়। তাবারী শব্দটা বোঝান তার মূল ধরে: যুদ্ধের এমন সব জায়গা, যেখানে শত্রুর মুখোমুখি হতে তোমরা নিজেদের মন বেঁধে নাও, তুওয়াত্তিনূনা ফীহা আনফুসাকুম। বাগাভী একটা প্রতিশব্দ দেন, মাশাহিদ, অর্থাৎ ঘটনার দৃশ্য। সা'দী বলেন মুখোমুখি হওয়ার আর লড়াইয়ের জায়গা। মুজাহিদ যখন বলেন এ আয়াত তাদের তাবুকের জন্য তৈরি করছিল, তাঁর ক্রিয়াটাও এই একই, ইউওয়াত্তিনুহুম। আগে যে মাটিতে সাহায্য এসেছিল, তার কথা মনে করলে সামনের মাটির জন্যও মন বাঁধা হয়ে যায়।"
+          },
+          {
+            "en": "Of the many places only one is named. Hunayn, says 'Urwa, is a valley beside Dhu l-Majaz; at-Tabari, al-Baghawi and al-Qurtubi put the valley between Makkah and at-Ta'if, while Qatada calls it a water between the two. Ma'arif al-Qur'an gives its distance as about ten miles from Makkah, and says the day was singled out because so much in it went against expectation, and thinking it over makes a person stronger in faith and bolder in deed.",
+            "bn": "এত জায়গার মধ্যে নাম এসেছে শুধু একটার। উরওয়া বলেন, হুনায়ন যুল মাজাযের পাশের এক উপত্যকা। তাবারী, বাগাভী ও কুরতুবীর মতে উপত্যকাটা মক্কা আর তায়েফের মাঝখানে। কাতাদা বলেন, ওটা এই দুই শহরের মাঝের একটা পানির জায়গা। মাআরিফুল কুরআন মক্কা থেকে দূরত্ব লেখে প্রায় ১০ মাইল। আলাদা করে এই দিনের নাম নেওয়ার কারণও বলে: এদিন অনেক কিছুই ঘটেছিল ধারণার বাইরে, আর সেসব নিয়ে ভাবলে ঈমান মজবুত হয়, কাজে সাহস বাড়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Sentence That Sounded Right",
+          "bn": "কথাটা শুনতে ঠিকই ছিল"
+        },
+        "p": [
+          {
+            "en": "Idh a'jabatkum kathratukum: when your great number pleased you. The reports hang one sentence on this clause. In Qatada and as-Suddi a man said it that day; in as-Sa'di and al-Qurtubi some of them said it: we shall not be overcome today for being few. Qatada's wording comes from the other side: we shall not be overcome today, being so many. Al-Baghawi explains the clause by the sentence itself: until you said it. The verse names no speaker, and nothing is gained by looking for one.",
+            "bn": "ইয আ'জাবাতকুম কাসরাতুকুম: যখন তোমাদের সংখ্যার আধিক্য তোমাদের ভালো লেগেছিল। বর্ণনাগুলো এ অংশের সঙ্গে একটা কথা জুড়ে দেয়। কাতাদা ও সুদ্দীর বর্ণনায় সেদিন একজন কথাটা বলেছিলেন, সা'দী ও কুরতুবীর বর্ণনায় কয়েকজন: আজ আমরা সংখ্যায় কম বলে হারব না। কাতাদার ভাষাটা আসে উল্টো দিক থেকে: এত লোক নিয়ে আজ আমরা হারব না। বাগাভী এই কথাটা দিয়েই অংশটার ব্যাখ্যা করেন: শেষে তোমরা এ কথা বলেই ফেললে। কে বলেছিলেন, আয়াত তা বলে না। তাঁকে খুঁজে বের করেও কোনো লাভ নেই।"
+          },
+          {
+            "en": "Look at how ordinary the sentence is. It denies nothing about Allah; taken alone, it is almost arithmetic. What the verse picks out is the pleasure underneath it, a'jabatkum, the moment of looking down the ranks and liking the sight. Al-Muyassar puts the result in two words, fa-gharratkumu l-kathra: so the great number deceived you. A number cannot lie. It can only be trusted with something it was never able to carry.",
+            "bn": "কথাটা কত সাধারণ, খেয়াল করুন। আল্লাহ সম্পর্কে এতে কোনো অস্বীকার নেই, আলাদা করে দেখলে এ প্রায় অঙ্কের হিসাব। আয়াত আঙুল রাখে তার নিচের ভালো লাগাটার উপর, আ'জাবাতকুম: সারির পর সারি দেখে মনটা যখন খুশি হয়ে ওঠে। ফলটা মুয়াসসার বলে দেয় দুই শব্দে, ফাগাররাতকুমুল কাসরা: আধিক্য তোমাদের ধোঁকায় ফেলল। সংখ্যা নিজে মিথ্যা বলে না। যে ভার বইবার সাধ্য তার কোনোদিন ছিল না, মানুষই সেই ভার তার কাঁধে তুলে দেয়।"
+          },
+          {
+            "en": "Then comes a phrase several of them share. As-Suddi, in at-Tabari, says fa-wukilu ila kalimati r-rajul, they were left to the man's word; al-Baghawi says the same, and al-Qurtubi says they were left to this word. For a moment they were handed over to the very thing that had pleased them, and it had nothing to give. Al-Qurtubi is careful about how long that lasted: the rout was at the beginning, until they came back, and then the help and the victory belonged to the Muslims.",
+            "bn": "এরপর একটা কথা কয়েকজনের মুখেই পাওয়া যায়। তাবারীর আনা বর্ণনায় সুদ্দী বলেন, ফাউকিলূ ইলা কালিমাতির রাজুল: তাদের ছেড়ে দেওয়া হলো সেই লোকের কথার হাতে। বাগাভীও তা-ই বলেন। কুরতুবীর ভাষায়, তাদের ছেড়ে দেওয়া হলো এই কথাটার হাতে। যে জিনিস তাদের এত ভালো লেগেছিল, কিছুক্ষণের জন্য তারই জিম্মায় তারা পড়ে গেল, আর তার দেওয়ার মতো কিছুই ছিল না। সেই সময়টা কতটুকু, কুরতুবী তা সাবধানে বলেন: পিছু হটা ছিল শুরুতে, তাদের ফিরে আসা পর্যন্ত। তারপর সাহায্য আর বিজয় মুসলিমদেরই হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither Little Nor Much",
+          "bn": "অল্পও নয়, বেশিও নয়"
+        },
+        "p": [
+          {
+            "en": "Fa-lam tughni 'ankum shay'a: and it availed you nothing. As-Sa'di measures the nothing: it did not benefit you with anything, little or much. Al-Baghawi draws the rule in half a line, that victory does not come by numbers. The same verb stands in 8:19, about a company that would avail nothing even if it should increase. Whom that verse addresses is weighed in the reflection on 8:19; here the warning is turned on the believers. The rule about numbers does not change with who is counting.",
+            "bn": "ফালাম তুগনি আনকুম শাইআ: তা তোমাদের কোনো কাজেই আসেনি। এই কিছু না-র মাপটা সা'দী বলে দেন: অল্প হোক বা বেশি, কোনো উপকারই তা তোমাদের করেনি। বাগাভী আধখানা বাক্যে নিয়মটা টানেন: বিজয় সংখ্যার জোরে আসে না। একই ক্রিয়া আছে ৮:১৯ আয়াতে, এমন এক দলের কথায়, যা সংখ্যায় বাড়লেও কোনো কাজে আসবে না। সে কথা কাদের বলা, তা দেখা হয়েছে ৮:১৯ আয়াতের আলোচনায়। এখানে সতর্কবাণীটা মুমিনদের দিকেই ফেরানো। কে গুনছে তা দেখে সংখ্যার নিয়ম বদলায় না।"
+          },
+          {
+            "en": "At-Tabari states what Allah is teaching them: help is in His hand and from Him, not by great numbers or a powerful grip, and He helps the few against the many when He wills. Al-Qurtubi seals the same point with half of 3:160: if He should forsake you, who is there that can aid you after Him? Ibn Kathir weaves in the words of 2:249, how many a small company has overcome a large company. In that verse a fearful voice among the few says, there is no power for us today. At Hunayn a pleased voice among the many spoke of today. Both were looking at the count.",
+            "bn": "আল্লাহ তাদের কী শেখাচ্ছেন, তাবারী তা খুলে বলেন: সাহায্য তাঁর হাতে, তাঁর কাছ থেকেই আসে। সংখ্যার আধিক্যে নয়, শক্ত মুঠোর জোরেও নয়। চাইলে তিনি বেশির বিরুদ্ধে অল্পকে সাহায্য করেন। কুরতুবীও এ কথা বলেন, আর শেষ করেন ৩:১৬০ আয়াতের আধখানা দিয়ে: তিনি যদি তোমাদের ছেড়ে দেন, তবে তাঁর পরে কে আছে যে তোমাদের সাহায্য করবে? ইবন কাসীর নিজের কথার ভেতরে বুনে দেন ২:২৪৯ আয়াতের বাণী, কত ছোট দল বড় দলকে হারিয়েছে। সে আয়াতে অল্পের ভেতর থেকে ভয় পাওয়া গলায় শোনা যায়, আজ আমাদের কোনো শক্তি নেই। হুনায়নে অনেকের ভেতর থেকে আজ শব্দটা এল খুশির গলায়। দুই গলারই নজর ছিল গুনতির দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "More Than They Had Ever Been",
+          "bn": "এর আগে কখনো এত নয়"
+        },
+        "p": [
+          {
+            "en": "How many were they? The reports disagree, and nothing here depends on settling it. The army is 12,000 in Qatada, as-Suddi and Ibn Zayd, 10,000 in al-Kalbi, 16,000 in 'Ata', and 14,000 in az-Zuhri as Ma'arif al-Qur'an cites him. The other side is 4,000 in as-Sa'di and al-Baghawi, 8,000 in al-Hasan and Mujahid, and 24,000 or 28,000 in Ma'arif, which suggests that women and children may be counted in. Those who stood firm are put at about 100, 80, 300, ten or three.",
+            "bn": "তারা ছিলেন কত জন? বর্ণনায় মিল নেই, আর এর মীমাংসার উপর এখানে কিছু দাঁড়িয়েও নেই। মুসলিম বাহিনী কাতাদা, সুদ্দী ও ইবন যায়দের বর্ণনায় ১২,০০০, কালবীর বর্ণনায় ১০,০০০, আতার বর্ণনায় ১৬,০০০, আর মাআরিফুল কুরআন যুহরী থেকে আনে ১৪,০০০। অন্য পক্ষ সা'দী ও বাগাভীতে ৪,০০০, হাসান ও মুজাহিদের কথায় ৮,০০০, মাআরিফে ২৪,০০০ বা ২৮,০০০। মাআরিফ বলে, এতে হয়তো নারী ও শিশুদেরও ধরা হয়েছে। যারা অটল ছিলেন, তাদের সংখ্যা কোথাও ১০০-র কাছাকাছি, কোথাও ৮০, কোথাও ৩০০, কোথাও ১০, কোথাও ৩।"
+          },
+          {
+            "en": "Beside the verse Ibn Kathir also sets a general narration about numbers, not one about Hunayn. Its subject is the best size for a group of companions, an expedition and an army. It is in Sunan Abi Dawud (2611) from 'Abdullah ibn 'Abbas (RA), but Abu Dawud adds that the correct form of it is mursal, with the Companion missing from the chain. At-Tirmidhi (1555) has it too, grades it hasan gharib, and mentions the mursal form as well. So it is only named here, and nothing is built on it. The verse does not need it; what it says about numbers is complete in its own words.",
+            "bn": "আয়াতের পাশে ইবন কাসীর সংখ্যা নিয়ে একটা সাধারণ বর্ণনাও রাখেন, যা হুনায়ন নিয়ে নয়। সঙ্গীদের দল, ছোট অভিযান আর বাহিনী কত বড় হলে সবচেয়ে ভালো, সেটাই এর বিষয়। সুনান আবু দাউদে (২৬১১) এটি আছে আবদুল্লাহ ইবন আব্বাস (রাঃ) থেকে। তবে আবু দাউদ যোগ করেন, এর সঠিক রূপটি মুরসাল, অর্থাৎ সনদে সাহাবীর নাম নেই। তিরমিযীও (১৫৫৫) এটি এনেছেন, হাসান গরীব বলেছেন, আর মুরসাল রূপটির কথাও জানিয়েছেন। তাই এখানে শুধু এর উল্লেখটুকু থাকল, এর উপর কিছু দাঁড় করানো হলো না। আয়াতের এর দরকারও নেই। সংখ্যা নিয়ে তার যা বলার, তা তার নিজের শব্দেই পুরো বলা আছে।"
+          },
+          {
+            "en": "Two remarks matter more here than any of the figures. Beside al-Kalbi's count, the smallest of them, al-Baghawi has the words that they were that day more than they had ever been. Ma'arif al-Qur'an says the same of their equipment: it was much more than they had ever had. So whichever number is right, the verse is speaking of a day when the count stood at its highest, and that is the day it chooses for saying that the count availed nothing. The other face of this, the few who were helped at Badr, is in the reflection on 3:123.",
+            "bn": "এসব সংখ্যার চেয়ে দুটি মন্তব্য এখানে বেশি কাজের। কালবীর সংখ্যাটা এগুলোর মধ্যে সবচেয়ে ছোট, তবু তার পাশেই বাগাভীতে আছে, সেদিন তারা ছিলেন আগের যেকোনো সময়ের চেয়ে বেশি। মাআরিফুল কুরআন একই কথা বলে তাদের সরঞ্জাম নিয়ে: এর আগে কখনো তাদের হাতে এত কিছু ছিল না। তাই সংখ্যা যেটাই ঠিক হোক, আয়াত বলছে এমন এক দিনের কথা, যেদিন গুনতি ছিল সবচেয়ে উঁচুতে। সংখ্যা কোনো কাজে আসেনি, এ কথা বলার জন্য আয়াত বেছে নিয়েছে ঠিক সেই দিনটাই। এর উল্টো পিঠ, বদরে অল্প কয়েকজনের সাহায্য পাওয়ার কথা, আছে ৩:১২৩ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Wide Land Closes In",
+          "bn": "চওড়া জমিন যখন চেপে আসে"
+        },
+        "p": [
+          {
+            "en": "Wa-daqat 'alaykumu l-ardu bima rahubat: and the earth, for all its breadth, closed in on you. At-Tabari says a roomy place is called rahib, and takes the ba in bima to mean in: it grew narrow for you in its very breadth. Al-Qurtubi records other senses for that small letter: along with its breadth, or in spite of it. On every reading the land itself did not shrink. First the great number, then the wide ground: two kinds of plenty, both still there, and neither of any use.",
+            "bn": "ওয়া দাকাত আলাইকুমুল আরদু বিমা রাহুবাত: এত চওড়া হয়েও জমিন তোমাদের উপর চেপে এল। তাবারী বলেন, প্রশস্ত জায়গাকে বলা হয় রাহীব। বিমা শব্দের 'বা' হরফটার অর্থ তিনি ধরেন ভেতরে: নিজের প্রশস্ততার ভেতরেই জমিন তোমাদের জন্য সরু হয়ে গেল। কুরতুবী ছোট্ট এই হরফের আরও অর্থ আনেন: প্রশস্ততাসহ, কিংবা প্রশস্ততা সত্ত্বেও। যেভাবেই পড়ুন, জমিন নিজে কিন্তু ছোট হয়নি। প্রথমে বিপুল সংখ্যা, তারপর চওড়া মাটি। প্রাচুর্য দুই রকমের, দুটোই জায়গামতো আছে, অথচ কোনোটাই কাজে লাগছে না।"
+          },
+          {
+            "en": "What closed it? Fear, says al-Qurtubi, and he quotes a poet: as though Allah's lands, wide as they are, were a trapper's snare around a frightened, hunted man (our translation). As-Sa'di says it was the worry and grief that came over them. Al-Muyassar says they found no refuge in the wide earth. The same words return in 9:118, about the three who were left behind: the earth closed in on them for all its breadth, and their own souls closed in with it. No army is mentioned there. That narrowness starts inside.",
+            "bn": "কিসে চেপে এল? কুরতুবী বলেন, ভয়ে। এক কবির চরণও আনেন: আল্লাহর জমিন এত চওড়া, তবু ভীত, তাড়া খাওয়া মানুষের কাছে তা যেন শিকারির ফাঁদ (আমাদের অনুবাদ)। সা'দী বলেন, তাদের উপর যে দুশ্চিন্তা আর কষ্ট নেমে এসেছিল, তাতে। মুয়াসসার বলে, এত বড় জমিনে তারা কোনো আশ্রয় পায়নি। একই শব্দ ফিরে আসে ৯:১১৮ আয়াতে, পিছনে রেখে দেওয়া সেই তিনজনকে নিয়ে। প্রশস্ত হয়েও জমিন তাদের উপর চেপে এসেছিল, নিজেদের প্রাণটাও হয়ে উঠেছিল দমবন্ধ। কোনো বাহিনীর কথা সেখানে নেই। এই সংকীর্ণতার শুরু ভেতর থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Thens in a Row",
+          "bn": "পরপর তিনটি 'তারপর'"
+        },
+        "p": [
+          {
+            "en": "Thumma wallaytum mudbirin: then you turned back, retreating. At-Tabari glosses it: away from your enemy, routed. The verse does not soften this, and it adds no word of reproach either. It is still the tail of a sentence that began with Allah's help. Nor does the account stop there. Two more verses open with the same word: then Allah sent down His tranquillity (9:26), then Allah accepts the repentance of whom He wills (9:27). The turning back is the first thumma of three, not the last.",
+            "bn": "সুম্মা ওয়াল্লাইতুম মুদবিরীন: তারপর তোমরা পিছন ফিরে সরে গেলে। তাবারী অর্থ করেন: শত্রুর সামনে থেকে, পর্যুদস্ত হয়ে। আয়াত কথাটা নরম করে না, আবার ভর্ৎসনার কোনো শব্দও যোগ করে না। এ তো সেই বাক্যেরই শেষ অংশ, যার শুরু আল্লাহর সাহায্য দিয়ে। বিবরণও এখানে থামে না। পরের দুটি আয়াত শুরু হয় একই শব্দে: তারপর আল্লাহ তাঁর প্রশান্তি নাযিল করলেন (৯:২৬), তারপর আল্লাহ যার চান তার তওবা কবুল করেন (৯:২৭)। পিছন ফেরা তিনটি সুম্মার প্রথমটি, শেষটি নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Means Taken, a Loan Repaid",
+          "bn": "উপায়ও নিলেন, ঋণও শোধ করলেন"
+        },
+        "p": [
+          {
+            "en": "None of this tells anyone to come unprepared. Al-Muyassar explains the earlier help in many places this way: it came when you took the means and relied on Allah. For this same campaign, al-Qurtubi relates, the Prophet ﷺ sent a scout ahead, borrowed coats of mail, and took a loan of thirty or forty thousand. Means were gathered with care. What the verse warns of is not having them, but the heart settling down on them.",
+            "bn": "তার মানে এই নয় যে কেউ বিনা প্রস্তুতিতে আসবে। আগের জায়গাগুলোতে সাহায্য কীভাবে এসেছিল, মুয়াসসার তা এভাবে বোঝায়: যখন তোমরা উপায় অবলম্বন করেছিলে আর আল্লাহর উপর ভরসা রেখেছিলে। কুরতুবী বলেন, এই অভিযানের জন্যই নবী ﷺ আগে একজন গোয়েন্দা পাঠিয়েছিলেন, বর্ম ধার নিয়েছিলেন, আর ৩০ বা ৪০ হাজার ঋণ নিয়েছিলেন। উপায় জোগাড় হয়েছিল যত্ন করেই। উপায় থাকাটা আয়াতের সতর্কবাণীর বিষয় নয়। বিষয় হলো, মনটা যখন তার উপর গেড়ে বসে।"
+          },
+          {
+            "en": "Sunan Ibn Majah (2424) keeps the end of that loan, in the lender's own family's report. When the Prophet ﷺ came back he paid it, then said to him: \"May Allah bless you in your family and your wealth. The only return for a loan is repayment and praise\" (our translation). Ibn Majah gives no grading, and the report is not a comment on the verse. Still, they sit well together. The verse remembers a number that pleased and did not help; the report remembers another number from those days, owed to a lender, and paid back with a prayer.",
+            "bn": "সেই ঋণের শেষটুকু আছে সুনান ইবন মাজাহতে (২৪২৪), ঋণদাতার নিজের পরিবারের বর্ণনায়। ফিরে এসে নবী ﷺ ঋণ শোধ করলেন, তারপর তাঁকে বললেন: \"আল্লাহ তোমার পরিবারে ও সম্পদে বরকত দিন। ঋণের প্রতিদান তো কেবল পরিশোধ আর প্রশংসা\" (আমাদের অনুবাদ)। ইবন মাজাহ এর কোনো মান বলেননি, আর বর্ণনাটা আয়াতের ব্যাখ্যাও নয়। তবু দুটো পাশাপাশি ভালো মানায়। আয়াত মনে রাখে এমন এক সংখ্যা, যা ভালো লেগেছিল কিন্তু কাজে আসেনি। বর্ণনাটা মনে রাখে সেই দিনগুলোরই আরেক সংখ্যা, একজন ঋণদাতার পাওনা, যা শোধ হলো দোয়াসহ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Count I Lean On",
+          "bn": "যে হিসাবে আমি ভর করি"
+        },
+        "p": [
+          {
+            "en": "Everyone has a great number of some kind: savings, years of experience, a full calendar, children, a wide circle of friends. The verse blames none of them. It asks what happened in the heart while they were being counted. One sign is the sentence that slips out, this time we cannot fail. When I hear it in my own mouth, I can answer it with what at-Tabari found here, that help is in His hand, and then go on working as hard as before.",
+            "bn": "কোনো না কোনো বড় সংখ্যা সবারই আছে: জমানো টাকা, বছরের পর বছরের অভিজ্ঞতা, ঠাসা দিনপঞ্জি, সন্তান, চেনাজানা মানুষের বড় বৃত্ত। আয়াত এর কোনোটাকে দোষ দেয় না। জানতে চায়, গোনার সময় মনের ভেতরে কী ঘটছিল। একটা লক্ষণ হলো মুখ ফসকে বেরিয়ে আসা কথাটা, এবার আর হারছি না। নিজের মুখে তা শুনলে আমি তাবারীর পাওয়া কথাটা দিয়ে তার জবাব দিতে পারি: সাহায্য তাঁরই হাতে। তারপর আগের মতোই খেটে কাজ করে যেতে পারি।"
+          },
+          {
+            "en": "The verse itself holds no supplication, but the line of 3:160 that al-Qurtubi quoted goes on to words worth keeping close: and upon Allah let the believers rely. They can be said before the counting as well as after a loss. And the opening of our verse can be turned into thanks. Allah has already helped you, in many places. Before adding up what I have today, I can name a few of those places, and remember how little I was holding in each.",
+            "bn": "আয়াতে নিজে থেকে কোনো দোয়া নেই। তবে কুরতুবী ৩:১৬০ আয়াতের যে অংশ এনেছেন, তার পরের কথাগুলো কাছে রাখার মতো: আর মুমিনরা যেন আল্লাহর উপরই ভরসা করে। হারানোর পরে যেমন বলা যায়, গুনতে বসার আগেও বলা যায়। আর আয়াতের শুরুটা হয়ে উঠতে পারে শোকর। আল্লাহ তো আগেই সাহায্য করেছেন, বহু জায়গায়। আজ কী কী আছে তা যোগ করার আগে আমি সেই জায়গাগুলোর কয়েকটার নাম নিতে পারি। মনে করতে পারি, প্রতিবার আমার হাতে কত অল্প ছিল।"
+          }
+        ]
+      }
+    ]
+  },
   "9:26": {
     "sections": [
       {
