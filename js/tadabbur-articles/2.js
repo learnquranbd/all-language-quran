@@ -11799,6 +11799,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:146": {
+    "sections": [
+      {
+        "h": {
+          "en": "Known, but Known as What?",
+          "bn": "চেনে, কিন্তু কী চেনে?"
+        },
+        "p": [
+          {
+            "en": "Alladhina ataynahumu al-kitaba ya'rifunahu kama ya'rifuna abna'ahum: those to whom We gave the Book know him, or know it, as they know their own sons. The verse falls in the middle of the qiblah passage. 2:144 has said that those given the Book know the new direction to be the truth from their Lord, and 2:145 that no sign would bring them to follow it. Now 2:146 measures the knowing itself against the surest recognition a household has, and then says that a group of them hides the truth.",
+            "bn": "আল্লাযীনা আতাইনাহুমুল কিতাবা ইয়ারিফূনাহূ কামা ইয়ারিফূনা আবনাআহুম: যাদের আমি কিতাব দিয়েছি তারা তাঁকে, অথবা সেটিকে, চেনে নিজের ছেলেদের চেনার মতো। আয়াতটি এসেছে কিবলার আলোচনার মাঝখানে। ২:১৪৪ বলেছে, কিতাবপ্রাপ্তরা জানে নতুন দিকটি তাদের রবের পক্ষ থেকেই সত্য। ২:১৪৫ বলেছে, কোনো নিদর্শনেই তারা সেদিকে ফিরবে না। এবার ২:১৪৬ সেই জানার গভীরতা মাপছে ঘরের সবচেয়ে নিশ্চিত চেনা দিয়ে। তারপর জানাচ্ছে, তাদের একটি দল সত্য লুকায়।"
+          },
+          {
+            "en": "A small ending holds the first question: the -hu of ya'rifunahu, him or it. The verse itself has not named whom or what it points to. Al-Qurtubi also records two ways of joining the sentence to what precedes it. It may open afresh, with alladhina as subject and ya'rifunahu as predicate. Or, he says, it is also valid for alladhina to describe the wrongdoers, al-zalimin, the last word of 2:145, with ya'rifuna telling the state they are in: wrongdoers who know.",
+            "bn": "প্রথম প্রশ্নটা লুকিয়ে আছে শব্দের শেষের ছোট্ট হূ-তে: ইয়ারিফূনাহূ, তাঁকে চেনে, নাকি সেটিকে চেনে? কার কথা বলা হচ্ছে, আয়াতের ভেতরে আগে তার নাম আসেনি। আগের কথার সঙ্গে বাক্যটি কীভাবে জোড়ে, কুরতুবী তারও দুটি পথ লিখেছেন। এক পথে এখান থেকে নতুন বাক্য শুরু: আল্লাযীনা উদ্দেশ্য, ইয়ারিফূনাহূ বিধেয়। আরেক পথও তাঁর মতে শুদ্ধ: আল্লাযীনা এখানে ২:১৪৫ আয়াতের শেষ শব্দ যালিমীনের বিবরণ, আর ইয়ারিফূনা জানাচ্ছে তাদের অবস্থা। অর্থাৎ এমন যালিম, যারা জানে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The House or the Messenger",
+          "bn": "কাবাঘর, নাকি রাসূল ﷺ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari gives one answer here. The rabbis of the Jews and the scholars of the Christians know that the Sacred House is their qiblah, the qiblah of Ibrahim (AS) and of the prophets before Muhammad ﷺ, as they know their sons. He relays it from several early voices. Ibn 'Abbas says the Ka'bah, the Sacred House, is meant; Qatadah, that they know the Sacred House is the qiblah; ar-Rabi', that it is the qiblah they had been commanded to face. As-Suddi, Ibn Zayd and Ibn Jurayj also read it of the Ka'bah and the qiblah.",
+            "bn": "তাবারী এখানে একটিই উত্তর দেন। ইহুদিদের পণ্ডিত আর খ্রিস্টানদের আলেমরা জানেন, বায়তুল হারামই তাদের কিবলা, ইবরাহীম (আঃ)-এর কিবলা, মুহাম্মাদ ﷺ-এর আগের নবীদেরও কিবলা। জানেন ঠিক যেমন নিজের ছেলেদের চেনেন। আগের যুগের কয়েকজনের কথা তিনি তুলে ধরেন। ইবন আব্বাস বলেন, উদ্দেশ্য কাবা, বায়তুল হারাম। কাতাদা বলেন, তারা জানে বায়তুল হারামই কিবলা। রাবী বলেন, এটাই সেই কিবলা যার আদেশ তাদের দেওয়া হয়েছিল। সুদ্দী, ইবন যায়দ ও ইবন জুরাইজও কথাটিকে কাবা ও কিবলার সঙ্গে মেলান।"
+          },
+          {
+            "en": "Others read the pronoun of the Prophet ﷺ. Al-Qurtubi puts this first: they know his prophethood and the truth of his message, a view he ascribes to Mujahid, Qatadah and others. Then, with the words it is said, he records the qiblah reading from Ibn 'Abbas, Ibn Jurayj, ar-Rabi' and Qatadah as well, so Qatadah's name stands on both sides. Al-Baghawi, as-Sa'di and the Muyassar read it of Muhammad ﷺ, and Ibn Kathir of the soundness of what the Messenger ﷺ brought them.",
+            "bn": "অন্যরা সর্বনামটি পড়েন নবী ﷺ সম্পর্কে। কুরতুবী এ মতটিই আগে আনেন: তারা চেনে তাঁর নবুওয়ত, চেনে তাঁর রিসালাতের সত্যতা। মতটি তিনি মুজাহিদ, কাতাদা ও আরও অনেকের বলে জানান। এরপর 'বলা হয়' বলে আনেন কিবলার ব্যাখ্যা, ইবন আব্বাস, ইবন জুরাইজ, রাবী এবং কাতাদারও সূত্রে। ফলে কাতাদার নাম পাওয়া যায় দুই দিকেই। বাগাভী, সা'দী ও মুয়াসসার পড়েন মুহাম্মাদ ﷺ সম্পর্কে। ইবন কাসীরের কথায়, তারা চেনে রাসূল ﷺ যা নিয়ে এসেছেন তার সত্যতা।"
+          },
+          {
+            "en": "This article names both readings and settles neither. They part over what was known and agree on how well it was known. The same opening words return in 6:20, in a passage about Allah's oneness and not about a direction of prayer, and the article on 6:21 follows the pronoun there. Here, in this page's view, the question stays alive, because the verses around it speak of the House, while the likeness of a son sits easily with a person.",
+            "bn": "এ লেখা দুটি মতই তুলে ধরে, কোনোটির পক্ষে রায় দেয় না। কী চেনা হয়েছিল, মতভেদ সেখানে। কত ভালোভাবে চেনা হয়েছিল, তাতে সবাই একমত। ঠিক এই কথাগুলো দিয়েই শুরু হয় ৬:২০, তবে সেখানে প্রসঙ্গ আল্লাহর একত্ব, নামাযের দিক নয়। সেখানকার সর্বনাম নিয়ে আলোচনা আছে ৬:২১ আয়াতের লেখায়। এ পাতার নিজের পর্যবেক্ষণ হলো, এখানে প্রশ্নটা জিইয়ে থাকে। আশপাশের আয়াত বলছে ঘরের কথা, অথচ ছেলেকে চেনার উপমা সহজে মানায় একজন মানুষের সঙ্গে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Holders of the Book?",
+          "bn": "কিতাবধারীদের মধ্যে কারা?"
+        },
+        "p": [
+          {
+            "en": "Who are the people doing the knowing? At-Tabari says the rabbis of the Jews and the scholars of the Christians. The Muyassar says the same and names the Books as the Torah and the Injil, and Ibn Kathir speaks of the scholars of the People of the Book. On this reading the verse is about the learned, who recognised what they met from what they had read. As-Sa'di words it more broadly: it had become settled among the People of the Book, and they were certain of it.",
+            "bn": "কারা এই চেনা মানুষ? তাবারীর উত্তর, ইহুদিদের পণ্ডিত আর খ্রিস্টানদের আলেমরা। মুয়াসসারও তা-ই বলে, সঙ্গে কিতাবের নাম দেয় তাওরাত ও ইনজীল। ইবন কাসীরও বলেন কিতাবধারীদের আলেমদের কথা। এ ব্যাখ্যায় আয়াতটি জ্ঞানীদের নিয়ে, যাঁরা পড়াশোনার কারণেই সামনে যা এল তা চিনতে পারার অবস্থায় ছিলেন। সা'দীর কথা আরেকটু খোলা: বিষয়টি কিতাবধারীদের কাছে সাব্যস্ত হয়ে গিয়েছিল, তারা এ নিয়ে নিশ্চিত ছিল।"
+          },
+          {
+            "en": "Al-Baghawi hears a different group in the opening words: the believers among the People of the Book, 'Abdullah ibn Salam (RA) and his companions. On his reading the first half of the verse describes people whose recognition had brought them to faith, and the hiding enters only with the second half. So, as this page sums it up, the sentence is either a reproach from its first word or a tribute that turns to reproach. The articles on 26:197 and 46:10 tell more of Ibn Salam.",
+            "bn": "বাগাভী শুরুর কথাগুলোয় শোনেন অন্য এক দলের কথা: কিতাবধারীদের মধ্যে যাঁরা ঈমান এনেছিলেন, আবদুল্লাহ ইবন সালাম (রাঃ) ও তাঁর সঙ্গীরা। তাঁর ব্যাখ্যায় আয়াতের প্রথম অংশ এমন মানুষদের নিয়ে, চেনাই যাঁদের ঈমানে পৌঁছে দিয়েছিল। লুকানোর কথা আসে কেবল দ্বিতীয় অংশে। এ পাতার ভাষায় গুছিয়ে বললে, বাক্যটি হয় প্রথম শব্দ থেকেই তিরস্কার, নয়তো প্রশংসা দিয়ে শুরু হয়ে পরে তিরস্কারে গড়ায়। ইবন সালামের কথা আরও আছে ২৬:১৯৭ ও ৪৬:১০ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why a Son and Not Oneself",
+          "bn": "নিজেকে নয়, ছেলেকে কেন"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi asks why sons are named rather than the self, though a person's own self is closer to him. His answer is a small observation about life: a stretch of a person's time passes in which he does not know himself, but no time passes over him in which he does not know his son. As-Sa'di draws out what such certainty excludes. They do not confuse their sons with anyone else, and in the same way their knowledge reached a point where they neither doubted nor disputed.",
+            "bn": "মানুষ তো নিজের সবচেয়ে কাছের, তবু নিজেকে চেনার কথা না বলে ছেলেদের কথা কেন? কুরতুবী প্রশ্নটা তোলেন, আর জবাব দেন জীবনের ছোট্ট এক পর্যবেক্ষণ দিয়ে। মানুষের জীবনে এমন কিছু সময় যায় যখন সে নিজেকে চেনে না, কিন্তু নিজের ছেলেকে চেনে না এমন সময় তার উপর দিয়ে যায় না। এমন নিশ্চয়তায় কীসের জায়গা থাকে না, সা'দী তা খুলে বলেন। নিজের ছেলেকে তারা অন্য কারও সঙ্গে গুলিয়ে ফেলে না। তেমনি তাদের এই জানাও এমন জায়গায় পৌঁছেছিল যেখানে সন্দেহ নেই, তর্কও নেই।"
+          },
+          {
+            "en": "Ibn Kathir hears an idiom in it: the Arabs used to strike this comparison for the soundness of a thing. He then allows a second shade, that a father knows his son from among the sons of all people, since no one doubts or wavers over his own boy when he sees him among everyone else's. Al-Baghawi has the same picture in a short phrase, from among the boys. This page pictures it as a crowd, and one face in it that needs no introduction.",
+            "bn": "ইবন কাসীর এর মধ্যে শোনেন প্রচলিত এক বাগধারা: কোনো কিছু যে একেবারে ঠিক, তা বোঝাতে আরবরা এই উপমা দিত। এরপর তিনি আরেকটি অর্থেরও সুযোগ রাখেন। সব মানুষের ছেলেদের ভিড় থেকেও বাবা নিজের ছেলেকে চিনে নেয়। সবার সন্তানের মধ্যে নিজের ছেলেকে দেখলে কেউ সন্দেহ করে না, দ্বিধায়ও পড়ে না। বাগাভীও অল্প কথায় একই ছবি আঁকেন: অন্য ছেলেদের মধ্য থেকে। এ পাতার চোখে উপমাটা যেন এক ভিড়ের, আর সেই ভিড়ে এমন এক মুখের, যাকে চিনিয়ে দিতে হয় না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an sets the limit of the likeness. A simile does not bring in every side of the two things compared, only the side that matters to the occasion. A son grows from infancy to manhood under his parents' eyes, so his face or general appearance is enough for his father to recognise him without hesitation. That ease of recognition is the whole point of comparison. Whatever else might be said about fathers and sons lies outside it.",
+            "bn": "উপমাটা কতদূর যাবে, মাআরিফুল কুরআন সেই সীমা টেনে দেয়। উপমায় দুটি জিনিসের সব দিক মেলানো হয় না, প্রসঙ্গে যে দিকটা দরকার শুধু সেটাই মেলে। ছেলে শৈশব থেকে যৌবনে পৌঁছায় বাবা-মায়ের চোখের সামনে। তাই তার মুখ বা চেহারার আদল দেখলেই বাবা বিনা দ্বিধায় তাকে চিনে ফেলে। এই সহজে চিনে ফেলাটাই উপমার আসল কথা। বাবা-ছেলে নিয়ে আর যা কিছু বলা যায়, আয়াতের কথা তা নিয়ে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Father Who Swore to It",
+          "bn": "বাবার মুখের কসম"
+        },
+        "p": [
+          {
+            "en": "To show the idiom at work, Ibn Kathir recalls a hadith without naming a collection: the Prophet ﷺ asked a man who had a youngster with him whether this was his son, and the man bore witness that he was. Abu Dawud records such a meeting (4495) from Abu Rimthah, the boy in the story, and gives no grading. There the father swears by the Lord of the Ka'bah, and the Prophet ﷺ smiles at the likeness of son to father and at the oath. The full wording is in the article on 6:164.",
+            "bn": "কথাটার ব্যবহার দেখাতে ইবন কাসীর একটি হাদীস মনে করিয়ে দেন, কোন কিতাবের তা বলেন না। এক লোকের সঙ্গে ছিল একটি ছোট ছেলে। নবী ﷺ জানতে চাইলেন এ তার ছেলে কি না, আর লোকটি সাক্ষ্য দিয়ে বলল, হ্যাঁ। এমন এক সাক্ষাতের বর্ণনা আবু দাউদে আছে (৪৪৯৫), সেই ছেলে আবু রিমসার নিজের মুখে। আবু দাউদ এর কোনো মান বলেননি। সেখানে বাবা কসম করেন কাবার রবের নামে। বাবা-ছেলের চেহারার মিল আর সেই কসম দেখে নবী ﷺ হাসেন। পুরো বর্ণনা আছে ৬:১৬৪ আয়াতের লেখায়।"
+          },
+          {
+            "en": "That narration shows how sure a father is; it was not spoken about this verse. Al-Qurtubi also mentions, as something narrated and with no chain, that 'Umar (RA) once asked 'Abdullah ibn Salam (RA) about this very comparison. Al-Baghawi has a longer form, again without a chain, and Ibn Kathir takes it from al-Qurtubi. None of them grades it, so it is only mentioned here. No commentary consulted attaches a sound hadith to 2:146 itself.",
+            "bn": "বাবা কতটা নিশ্চিত থাকেন, বর্ণনাটি তা-ই দেখায়। এ আয়াত প্রসঙ্গে কথাটি বলা হয়নি। কুরতুবী আরও উল্লেখ করেন, উমর (রাঃ) নাকি আবদুল্লাহ ইবন সালাম (রাঃ)-কে ঠিক এই উপমা নিয়েই জিজ্ঞেস করেছিলেন। তিনি একে শুধু 'বর্ণিত আছে' বলে আনেন, সনদ দেন না। বাগাভী আনেন আরও লম্বা রূপে, সেখানেও সনদ নেই। ইবন কাসীর তা নেন কুরতুবী থেকে। কেউই এর মান বলেননি, তাই এখানে শুধু উল্লেখটুকুই থাকল। যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই খোদ ২:১৪৬ আয়াতের সঙ্গে কোনো সহীহ হাদীস জুড়ে দেয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Group Is Not Everyone",
+          "bn": "একটি দল মানে সবাই নয়"
+        },
+        "p": [
+          {
+            "en": "Wa-inna fariqan minhum: and indeed a group of them. At-Tabari glosses fariq as ta'ifah, a party, of those given the Book, by whom he understands the Jews and the Christians. As-Sa'di takes this party to be the larger part, those who disbelieved in the Prophet ﷺ and hid this testimony though they were certain of it. Then he accounts for the others: another group did not hide the truth knowingly, and of these some believed in him and some disbelieved out of ignorance. So the fault here, this page gathers, is hiding, not ignorance.",
+            "bn": "ওয়া ইন্না ফারীকাম মিনহুম: আর তাদেরই একটি দল। তাবারী ফারীক শব্দের অর্থ করেন তায়িফা, মানে কিতাবপ্রাপ্তদের একটি অংশ, আর কিতাবপ্রাপ্ত বলতে তিনি বোঝেন ইহুদি ও খ্রিস্টানদের। সা'দীর মতে সংখ্যায় এ দলটাই বড়: যারা নবী ﷺ-কে অস্বীকার করেছিল এবং নিশ্চিত জেনেও এই সাক্ষ্য লুকিয়েছিল। এরপর তিনি বাকিদের কথাও বলেন। আরেক দল জেনেশুনে সত্য লুকায়নি। তাদের কেউ তাঁর উপর ঈমান এনেছিল, কেউ অস্বীকার করেছিল না জেনে। তাঁর কথা থেকে এ পাতা এটুকু বোঝে: এখানে যে দোষের কথা, তা লুকানো, না জানা নয়।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: people of the Prophet's ﷺ time who hid what they had recognised, a group and not a whole people. It licenses nothing against any living person or community, Jewish, Christian or any other: no insult, no harm, no suspicion that a neighbour secretly knows and hides. Elsewhere the Qur'an itself says of the People of the Book that they are not all alike (3:113). Nor does this article claim anything about what any community's scripture says today.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াত যা বলছে তা-ই বলছে: নবী ﷺ-এর যুগের কিছু মানুষ চেনা সত্য লুকিয়েছিল। তারা একটি দল, গোটা জাতি নয়। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না, তারা ইহুদি হোক, খ্রিস্টান হোক বা অন্য কেউ। অপমানের অনুমতি নেই, ক্ষতি করার অনুমতি নেই, প্রতিবেশী মনে মনে জেনেও লুকাচ্ছে এমন সন্দেহেরও অনুমতি নেই। কুরআন নিজেই অন্যত্র কিতাবধারীদের সম্পর্কে বলে, তারা সবাই এক রকম নয় (৩:১১৩)। কোনো সম্প্রদায়ের ধর্মগ্রন্থে আজ কী আছে, তা নিয়েও এ লেখা কিছু দাবি করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Exactly Was Hidden",
+          "bn": "ঠিক কোন সত্যটি লুকানো হলো"
+        },
+        "p": [
+          {
+            "en": "La-yaktumuna al-haqq: they do hide the truth. Which truth? The answers divide much as they did over the pronoun. In at-Tabari, Qatadah and Mujahid say they hid Muhammad ﷺ, and Mujahid adds that they were finding him written with them in the Torah and the Injil. Al-Qurtubi gives the same from both men and from Khusayf. Ar-Rabi' says the qiblah is meant. Al-Baghawi names the two together: the description of Muhammad ﷺ and the matter of the Ka'bah.",
+            "bn": "লাইয়াকতুমূনাল হাক্ক: তারা সত্যকে লুকায়ই। কোন সত্য? সর্বনাম নিয়ে যেমন, এখানেও উত্তর অনেকটা সেভাবেই ভাগ হয়ে যায়। তাবারীর বর্ণনায় কাতাদা ও মুজাহিদ বলেন, তারা লুকিয়েছিল মুহাম্মাদ ﷺ-এর কথা। মুজাহিদ যোগ করেন, অথচ তারা তাঁকে নিজেদের কাছে তাওরাত ও ইনজীলে লেখা পাচ্ছিল। কুরতুবী একই কথা আনেন এই দুজন এবং খুসাইফের কাছ থেকে। রাবী বলেন, উদ্দেশ্য কিবলা। বাগাভী দুটিকেই একসঙ্গে বলেন: মুহাম্মাদ ﷺ-এর বিবরণ আর কাবার বিষয়।"
+          },
+          {
+            "en": "At-Tabari's own answer starts from the qiblah to which Allah turned His Prophet ﷺ and which, he says, the earlier prophets had faced. Along with that, he adds, they hid the matter of Muhammad ﷺ. Ibn Kathir says they hid from people what their books held of the Prophet's description. Ma'arif al-Qur'an, which reads the knowing as knowledge of the Prophet ﷺ, explains the hidden truth as the new ruling on the qiblah. For several of them, then, the two matters stand close together.",
+            "bn": "তাবারীর নিজের উত্তর শুরু হয় কিবলা থেকে, যেদিকে আল্লাহ তাঁর নবী ﷺ-কে ফিরিয়েছেন। তাঁর কথায়, আগের নবীরাও সেদিকেই মুখ করতেন। এরপর তিনি যোগ করেন, এর সঙ্গে তারা মুহাম্মাদ ﷺ-এর বিষয়টিও লুকিয়েছিল। ইবন কাসীর বলেন, নবী ﷺ-এর যে বিবরণ তাদের কিতাবে ছিল, মানুষের কাছ থেকে তারা সেটাই লুকিয়েছিল। মাআরিফুল কুরআন চেনার কথাটি পড়ে নবী ﷺ সম্পর্কে, অথচ লুকানো সত্যের ব্যাখ্যা দেয় কিবলার নতুন বিধান দিয়ে। তাঁদের কয়েকজনের কাছে তাই বিষয় দুটি পাশাপাশিই থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hidden With Open Eyes",
+          "bn": "চোখ খোলা রেখেই গোপন"
+        },
+        "p": [
+          {
+            "en": "The verse ends wa-hum ya'lamun, while they know. It opened with knowing and it closes with knowing, and the hiding sits in between. At-Tabari spells out what they knew: that the truth was other than what they were doing, that Allah had made the opposite binding on them, and that hiding it was not theirs to do. So the disobedience was deliberate. He calls it a betrayal of Allah and a betrayal of His servants. Such silence, this page adds, wrongs people too.",
+            "bn": "আয়াত শেষ হয় ওয়া হুম ইয়ালামূন দিয়ে: অথচ তারা জানে। শুরু হয়েছিল জানা দিয়ে, শেষও হলো জানা দিয়ে, আর মাঝখানে রয়ে গেল লুকানো। তারা কী জানত, তাবারী তা খুলে বলেন। জানত যে তারা যা করছে সত্য তার উল্টো, আল্লাহ তাদের উপর এর বিপরীতটাই ওয়াজিব করেছেন, আর এ কথা লুকানোর অধিকার তাদের নেই। তাই নাফরমানিটা ছিল ইচ্ছাকৃত। তিনি একে বলেন আল্লাহর সঙ্গে খিয়ানত, তাঁর বান্দাদের সঙ্গেও খিয়ানত। এ পাতা যোগ করে, এমন নীরবতায় মানুষের হকও নষ্ট হয়।"
+          },
+          {
+            "en": "Al-Qurtubi finds in this closing clause plain evidence that refusal can come from obstinacy and not only from want of knowledge. He sets beside it 27:14, where people rejected the signs though their own souls were certain of them, and 2:89, where what they recognised came to them and they disbelieved in it. The article on 2:89 takes up why knowing is not yet faith. Al-Qurtubi is describing the people of these verses; nobody is given the power to read such knowledge in another person's heart.",
+            "bn": "শেষের এই কথাটুকুতে কুরতুবী স্পষ্ট প্রমাণ পান যে অস্বীকার জেদ থেকেও আসতে পারে, শুধু না জানা থেকে নয়। এর পাশে তিনি রাখেন ২৭:১৪, যেখানে মন নিশ্চিত জেনেও মানুষ নিদর্শন অস্বীকার করেছে। আরও রাখেন ২:৮৯, যেখানে চেনা জিনিস সামনে আসার পরও তারা তা মানেনি। জানা মানেই কেন ঈমান নয়, সে আলোচনা আছে ২:৮৯ আয়াতের লেখায়। কুরতুবী বলছেন এসব আয়াতের মানুষদের কথা। অন্যের মনে এমন জানা আছে কি না, তা পড়ে ফেলার ক্ষমতা কাউকে দেওয়া হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Knower Is Me",
+          "bn": "যখন জানা মানুষটি আমি নিজে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di turns the verse toward the person of knowledge. The scholar must bring the truth into the open, make it clear and make it attractive, with every expression, proof and example he can manage, and must set falsehood apart from it. Those who hid it reversed the task, he says, and so their own condition was reversed. He recalls 2:140, on hiding a testimony held from Allah; the article on 2:159 and 2:160 shows how such hiding is repaired. He finds comfort here too, for the Messenger ﷺ and the believers.",
+            "bn": "সা'দী আয়াতটিকে ফেরান জ্ঞানী মানুষের দিকে। আলেমের দায়িত্ব সত্যকে সামনে আনা, স্পষ্ট করা, সুন্দর করে তুলে ধরা, যত কথা, দলিল আর উদাহরণ তাঁর সাধ্যে আছে সব দিয়ে। মিথ্যাকেও সত্য থেকে আলাদা করে দেখাতে হবে। যারা লুকিয়েছে তারা কাজটা উল্টে দিয়েছে, তাই তাদের অবস্থাও উল্টে গেছে। তিনি মনে করিয়ে দেন ২:১৪০, আল্লাহর কাছ থেকে পাওয়া সাক্ষ্য লুকানোর কথা। এমন লুকানো কীভাবে শোধরাতে হয়, তা আছে ২:১৫৯ ও ২:১৬০ আয়াতের লেখায়। রাসূল ﷺ ও মুমিনদের জন্য সান্ত্বনাও তিনি এখানে পান।"
+          },
+          {
+            "en": "A general narration, not attached to this verse, names what often stands between knowing and saying. Ibn Majah records (4007) from Abu Sa'id al-Khudri (RA) that the Messenger of Allah ﷺ said in a sermon: \"Indeed, fear of people should not prevent a man from speaking the truth, if he knows it.\" Then Abu Sa'id wept, and said they had seen things and been afraid. Ibn Majah gives no grading. At-Tirmidhi records the same warning within a longer report (2191), which he grades hasan.",
+            "bn": "জানা আর বলার মাঝখানে প্রায়ই যা এসে দাঁড়ায়, একটি সাধারণ হাদীস তার নাম বলে দেয়। হাদীসটি এ আয়াতের সঙ্গে যুক্ত নয়। ইবন মাজাহ (৪০০৭) আবু সাঈদ খুদরী (রাঃ) থেকে বর্ণনা করেন, রাসূলুল্লাহ ﷺ এক খুতবায় বলেছেন: \"শোনো, কেউ যদি সত্য জানে, তবে মানুষের ভয় যেন তাকে সেই সত্য বলা থেকে আটকে না রাখে।\" এরপর আবু সাঈদ কেঁদে ফেলেন। বলেন, তাঁরা এমন অনেক কিছু দেখেছেন আর ভয় পেয়ে গেছেন। ইবন মাজাহ এর মান বলেননি। তিরমিযী একই সতর্কবাণী এনেছেন দীর্ঘ এক বর্ণনার ভেতরে (২১৯১), আর তাকে হাসান বলেছেন।"
+          },
+          {
+            "en": "So a verse that began with a father and his son ends by asking about us. Much of what we keep back is not in doubt: an error seen in the accounts, a promise we remember making, a ruling we know and hope nobody asks about. The next verse, 2:147, steadies the listener: the truth is from your Lord, so do not be among the doubters. If I have recognised something as true, what remains is to say it, gently and in time, to the person who needs it.",
+            "bn": "বাবা আর ছেলের ছবি দিয়ে যে আয়াতের শুরু, তার শেষ প্রশ্নটা আমাদের নিয়ে। আমরা যা চেপে রাখি, তার অনেকটা নিয়েই আমাদের কোনো সন্দেহ থাকে না। হিসাবে চোখে পড়া একটা ভুল, মনে থাকা একটা ওয়াদা, কিংবা এমন মাসআলা যা জানি অথচ মনে মনে চাই কেউ যেন জিজ্ঞেস না করে। পরের আয়াত ২:১৪৭ শ্রোতাকে স্থির করে: সত্য তোমার রবের পক্ষ থেকে, তাই সন্দেহকারীদের দলে যেয়ো না। কোনো কথা সত্য বলে চিনে থাকলে বাকি থাকে শুধু বলা, নরম করে, সময় থাকতে, যার দরকার তাকে।"
+          }
+        ]
+      }
+    ]
+  },
   "2:148": {
     "sections": [
       {

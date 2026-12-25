@@ -58993,6 +58993,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not let an old misuse keep you from what Allah has marked as His; walk it for Him, add some good of your own, and trust that He knows and thanks.",
     "lessonBn": "আল্লাহ যা নিজের নিদর্শন করেছেন, পুরোনো অপব্যবহারের ভয়ে তা ছেড়ে দেবেন না; তাঁর জন্যই করুন, নিজের ইচ্ছায় আরও কিছু ভালো যোগ করুন, আর ভরসা রাখুন তিনি জানেন, কদরও করেন।"
+  },
+  "2:146": {
+    "reflectionEn": "A father waiting outside a crowded school does not study every face. One glance, and he knows his child. The Quran takes that kind of knowing, the kind that needs no argument, and sets it beside a truth that learned people of an earlier time had recognised. Then comes the turn: a group of them hid it, knowing what they hid. A group, the verse says, not all. It hands me no verdict on anyone living. It hands me a mirror. Some things I know as surely as my own child's face: a duty, a debt, a fault that is mine. What do I do with them when saying so would cost me? Knowing was never the hard part. Not hiding it is.",
+    "reflectionBn": "স্কুল ছুটির ভিড়ে দাঁড়িয়ে থাকা বাবাকে একটা একটা করে মুখ মেলাতে হয় না। এক নজরেই নিজের সন্তানকে চিনে ফেলেন। এমন চেনা, যার জন্য কোনো যুক্তি লাগে না। কুরআন সেই চেনাকে এনে পাশে রেখেছে এক সত্যের, যা আগের যুগের কিছু জ্ঞানী মানুষ চিনেছিলেন। তারপরই কথার মোড় ঘোরে: তাদের একটি দল জেনেশুনে তা লুকিয়ে ফেলল। আয়াত বলছে একটি দল, সবাই নয়। আজকের কারও উপর রায় দেওয়ার ভার আমাকে দেওয়া হয়নি, দেওয়া হয়েছে আয়না। কিছু কথা আমিও নিজের সন্তানের মুখের মতোই নিশ্চিত জানি: একটা দায়িত্ব, একটা ঋণ, নিজেরই কোনো দোষ। সেটা বলতে গেলে যখন ক্ষতি হবে, তখন আমি কী করি? জানাটা কখনো কঠিন ছিল না। কঠিন হলো না লুকানো।",
+    "pointsEn": [
+      "What do I already know to be true, as surely as I know a face I love, and still avoid saying?",
+      "The last time I kept quiet about something I knew, what was I protecting: another person, or my own standing?",
+      "Is anyone being misled right now because I have let them go on not knowing?",
+      "When a few people do wrong, do my words lay the blame on everyone who shares their name or faith?",
+      "Whom could I tell the truth to gently this week, and what would my first sentence be?"
+    ],
+    "pointsBn": [
+      "কোন সত্যটা আমি প্রিয় মুখ চেনার মতোই নিশ্চিত জানি, অথচ মুখে আনতে চাই না?",
+      "শেষবার জেনেও যখন চুপ ছিলাম, কাকে বাঁচাচ্ছিলাম: অন্য কাউকে, নাকি নিজের মান?",
+      "আমি জানাইনি বলে এই মুহূর্তে কেউ কি ভুলের মধ্যে রয়ে গেছে?",
+      "কয়েকজনের অন্যায় দেখে আমার কথা কি তাদের নাম বা ধর্মের সবার ঘাড়ে দোষ চাপায়?",
+      "এ সপ্তাহে কাকে নরমভাবে সত্যটা বলতে পারি, আর শুরু করব কোন কথা দিয়ে?"
+    ],
+    "lessonEn": "What you recognise as true is a trust: do not bury it when speaking costs you, and never lay the fault of some on a whole people.",
+    "lessonBn": "যে সত্য আপনি চিনেছেন তা আমানত: বলতে গিয়ে ক্ষতি হলেও তা চাপা দেবেন না, আর কিছু মানুষের দোষ কখনো গোটা জাতির উপর চাপাবেন না।"
   }
 };
 
