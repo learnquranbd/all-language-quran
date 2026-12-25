@@ -4483,6 +4483,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "25:59": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Living One, Described Further",
+          "bn": "চিরঞ্জীবের পরিচয় এগিয়ে চলে"
+        },
+        "p": [
+          {
+            "en": "Alladhi khalaqa as-samawati wal-arda wa ma baynahuma: He who created the heavens and the earth and what is between them. The verse opens with who, because its sentence began a verse earlier. 25:58 told the Prophet ﷺ to rely on the Ever-Living who does not die, and al-Qurtubi says alladhi here is in the genitive, as a description of al-Hayy, the Living. At-Tabari shows the same join by repeating that command before he explains this verse.",
+            "bn": "আল্লাযী খালাকাস সামাওয়াতি ওয়াল আরদা ওয়া মা বাইনাহুমা: যিনি আসমান, যমীন আর এ দুইয়ের মাঝে যা আছে সব সৃষ্টি করেছেন। আয়াতের শুরু ‘যিনি’ দিয়ে, কারণ বাক্যটা শুরু হয়েছিল এক আয়াত আগে। ২৫:৫৮ আয়াতে নবী ﷺ-কে বলা হয়েছে সেই চিরঞ্জীবের উপর ভরসা করতে, যাঁর মৃত্যু নেই। কুরতুবী বলেন, এখানে আল্লাযী শব্দটি যের-অবস্থায় আছে, কারণ এটি আল-হাইয়্য, অর্থাৎ চিরঞ্জীব নামটিরই বর্ণনা। তাবারীও এ আয়াতের ব্যাখ্যা শুরুর আগে ওই নির্দেশটি আবার উল্লেখ করে জোড়াটা দেখিয়ে দেন।"
+          },
+          {
+            "en": "Ibn Kathir fills the join out: He is the Living who does not die, and He is the Creator of everything, its Lord and its Sovereign, who by His power and authority created the seven heavens in their height and breadth and the seven earths in their depth and density. As-Sa'di looks back to the Prophet's ﷺ task. Nothing of their guidance is charged to you, he writes, nor is the keeping of their deeds; all of that is in the hand of Allah, who created the heavens and the earth.",
+            "bn": "ইবন কাসীর জোড়াটা আরও খুলে বলেন। তিনিই চিরঞ্জীব, যাঁর মৃত্যু নেই। তিনিই সবকিছুর স্রষ্টা, রব ও মালিক। নিজের কুদরত আর ক্ষমতায় তিনি সাতটি আসমান সৃষ্টি করেছেন তাদের উচ্চতা ও প্রশস্ততাসহ, আর সাতটি যমীন সৃষ্টি করেছেন তাদের গভীরতা ও ঘনত্বসহ। সা'দী ফিরে তাকান নবী ﷺ-এর দায়িত্বের দিকে। তিনি লেখেন, তাদের হেদায়াতের কোনো ভার আপনার উপর নেই, তাদের আমলের হিসাব রাখাও আপনার কাজ নয়। এ সবই সেই আল্লাহর হাতে, যিনি আসমান ও যমীন সৃষ্টি করেছেন।"
+          },
+          {
+            "en": "One small word drew the grammarians. The heavens are many, yet the verse says baynahuma, between the two of them. At-Tabari and al-Qurtubi answer alike: two kinds are meant, and both quote a line of al-Qutami in which the ropes of two tribes, each a plural, are counted as two. On the six days the commentaries read here say little; the reflections on 10:3, 11:7, 32:4 and 41:12 carry what is reported about them.",
+            "bn": "ছোট একটি শব্দ ব্যাকরণবিদদের নজর কেড়েছে। আসমান তো অনেক, অথচ আয়াত বলছে বাইনাহুমা, অর্থাৎ ‘এ দুইয়ের মাঝে’। তাবারী ও কুরতুবীর উত্তর একই: উদ্দেশ্য হলো দুই শ্রেণি। দুজনেই কুতামীর একটি পঙ্‌ক্তি আনেন, যেখানে দুই গোত্রের রশিগুলোকে, প্রতিটি বহুবচন হলেও, দুই ধরে গোনা হয়েছে। ছয়টি দিন নিয়ে এখানে দেখা তাফসীরগুলো অল্পই বলে। সে বিষয়ে যা বর্ণিত হয়েছে, তা আছে ১০:৩, ১১:৭, ৩২:৪ ও ৪১:১২ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Few Words About the Throne",
+          "bn": "আরশ নিয়ে অল্প কথা"
+        },
+        "p": [
+          {
+            "en": "Thumma istawa 'ala al-'arsh: then He rose over the Throne. The verse says it, and this article says no more than that; how it is belongs to Allah. Two of the commentators move on quickly from here. On the creation in six days al-Qurtubi says only that it came earlier, in al-A'raf, and after two notes of grammar he goes straight to the name ar-Rahman. Al-Baghawi begins his remarks at the command to ask.",
+            "bn": "সুম্মাসতাওয়া আলাল আরশ: তারপর তিনি আরশের উপর উঠেছেন। আয়াত এ কথা বলেছে, আর এ লেখা এর বেশি কিছু বলে না। তা কেমন, সে জ্ঞান আল্লাহরই। দুজন তাফসীরকার এখান থেকে দ্রুত এগিয়ে যান। ছয়টি দিনে সৃষ্টির কথায় কুরতুবী শুধু বলেন, তা আগে সূরা আল-আ'রাফে এসে গেছে। তারপর ব্যাকরণের দুটি কথা সেরে তিনি সোজা চলে যান আর-রাহমান নামটিতে। বাগাভী কথা শুরুই করেন জিজ্ঞেস করার নির্দেশ থেকে।"
+          },
+          {
+            "en": "What is reported on these words is kept, with its names, in the reflections on 7:54, 20:5 and 32:4. What can be noticed here, and the comparison is this article's own, is where the sentence goes next. In 10:3 the same words lead on to the arranging of all affairs, and in 7:54 to the night covering the day. Here they lead to a name and a command to ask, and most of what al-Qurtubi and al-Baghawi write is about those last four words.",
+            "bn": "এ কথাগুলো নিয়ে যা বর্ণিত হয়েছে, তা নামসহ আছে ৭:৫৪, ২০:৫ ও ৩২:৪ আয়াতের আলোচনায়। এখানে খেয়াল করার বিষয় হলো, বাক্যটি এরপর কোন দিকে যায়। এই তুলনা এ লেখার নিজের। ১০:৩ আয়াতে একই শব্দের পরে আসে সব বিষয় পরিচালনার কথা, ৭:৫৪ আয়াতে আসে দিনকে রাতের ঢেকে দেওয়ার কথা। এখানে আসে একটি নাম আর জিজ্ঞেস করার নির্দেশ। কুরতুবী ও বাগাভী যা লিখেছেন, তার বেশির ভাগই শেষের এই চারটি শব্দ নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mercy Named at the Throne",
+          "bn": "আরশের কথায় দয়াময় নাম"
+        },
+        "p": [
+          {
+            "en": "Ar-Rahman: the Most Merciful. The sentence goes on from the Throne to a name, and as-Sa'di explains the match. The Throne, he says, is the roof of created things, the highest, widest and most beautiful of them, and it encompasses the heavens and the earth. The name beside it is ar-Rahman, whose mercy encompasses everything. So he sets the widest of created things next to the widest of attributes. What the two share, as he tells it, is breadth.",
+            "bn": "আর-রাহমান: পরম দয়াময়। বাক্যটি আরশের কথা থেকে এগিয়ে যায় একটি নামের দিকে, আর সা'দী এই মিলটা বুঝিয়ে দেন। তিনি বলেন, আরশ হলো সব সৃষ্টির ছাদ, সবচেয়ে উঁচু, সবচেয়ে প্রশস্ত, সবচেয়ে সুন্দর। আসমান ও যমীন তার ভেতরে এঁটে যায়। তার পাশে যে নামটি আছে তা আর-রাহমান, যাঁর রহমত সবকিছুকে ঘিরে আছে। এভাবে তিনি সবচেয়ে প্রশস্ত সৃষ্টির পাশে রাখেন সবচেয়ে প্রশস্ত গুণকে। তাঁর বর্ণনায় দুটির মিল এই প্রশস্ততায়।"
+          },
+          {
+            "en": "The grammar lets the name attach in more than one way. Al-Qurtubi allows it to stand for the pronoun within istawa, to mean He is the Most Merciful, or to open a new sentence whose predicate is the command itself; the reflection on 20:5 sets out a similar freedom. On the last of these the command hangs directly on the name: the Most Merciful, ask about Him.",
+            "bn": "ব্যাকরণ অনুযায়ী নামটি একাধিকভাবে বাক্যের সঙ্গে জুড়তে পারে। কুরতুবীর মতে এটি ইসতাওয়া ক্রিয়ার ভেতরের সর্বনামের জায়গায় বসতে পারে, ‘তিনিই পরম দয়াময়’ অর্থেও হতে পারে, আবার নতুন একটি বাক্যের শুরুও হতে পারে, যার বিধেয় ওই নির্দেশটিই। ২০:৫ আয়াতের আলোচনায় সেখানকার এমন সুযোগের কথা আছে। শেষ মতটিতে নির্দেশ সরাসরি নামের সঙ্গে বাঁধা: পরম দয়াময়, তাঁর সম্পর্কে জিজ্ঞেস করো।"
+          },
+          {
+            "en": "The next verse shows the name meeting a different kind of question. In 25:60 people are told to prostrate to ar-Rahman, and they say: and what is ar-Rahman? It only adds to their aversion. Set side by side, and the pairing is this article's, the two verses hold two ways of asking: one is sent to someone who knows, the other is a way of refusing. 25:60 describes what those people said; it licenses nothing against any living person or community.",
+            "bn": "পরের আয়াতে একই নামের সামনে আসে অন্য রকম এক প্রশ্ন। ২৫:৬০ আয়াতে কিছু লোককে বলা হয় আর-রাহমানকে সিজদা করতে, আর তারা বলে: আর-রাহমান আবার কী? এতে তাদের বিমুখতাই শুধু বাড়ে। আয়াত দুটি পাশাপাশি রাখলে, আর এই মিলিয়ে দেখা এ লেখারই, জিজ্ঞেস করার দুটি ধরন চোখে পড়ে। একটি প্রশ্ন যায় এমন কারও কাছে যে জানে। অন্যটি আসলে না মানার একটা উপায়। ২৫:৬০ ওই লোকদের কথারই বর্ণনা দেয়। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে তা কোনো কিছুর অনুমতি দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "To Whom the Command Speaks",
+          "bn": "জিজ্ঞেস করতে বলা হলো কাকে"
+        },
+        "p": [
+          {
+            "en": "Fas'al bihi khabira: so ask about Him one who is khabir, fully aware. To whom is this said? At-Tabari answers by naming him: ask, O Muhammad, one who is khabir of ar-Rahman and khabir of His creation. The Muyassar has: ask, O Prophet. Ma'arif al-Qur'an words the instruction for anyone: if someone wants this confirmed, he should find it out from those who know the truth. So the command is said to him first, and, as this article reads it, any reader can take it up after him.",
+            "bn": "ফাসআল বিহী খাবীরা: তাই তাঁর সম্পর্কে জিজ্ঞেস করো এমন কাউকে যে খাবীর, পুরোপুরি অবগত। কথাটা কাকে বলা হলো? তাবারী নাম ধরেই উত্তর দেন: হে মুহাম্মাদ, এমন একজনকে জিজ্ঞেস করুন যিনি আর-রাহমান সম্পর্কে খাবীর, তাঁর সৃষ্টি সম্পর্কেও খাবীর। মুয়াসসারে আছে: হে নবী, জিজ্ঞেস করুন। মাআরিফুল কুরআন নির্দেশটি যে কারও জন্যই বলে: কেউ এ কথার নিশ্চয়তা চাইলে সে যেন তাঁদের কাছ থেকে জেনে নেয়, যাঁরা সত্যটা জানেন। তাই কথাটা প্রথমে নবী ﷺ-কেই বলা, আর এ লেখার পাঠে, তাঁর পরে যেকোনো পাঠক এ নির্দেশ নিজের জন্য নিতে পারেন।"
+          },
+          {
+            "en": "Ibn Jurayj, whom at-Tabari cites, hears an assurance in it. Allah is saying to Muhammad ﷺ: when I tell you something, know that it is as I told you; I am the Khabir. Ibn Kathir relays much the same from Mujahid: whatever I have told you of anything, it is as I told you. Read so, this article would add, the answer comes before the question, and the command teaches trust in it. A reader who opens the Qur'an to learn who ar-Rahman is finds that He has already spoken.",
+            "bn": "তাবারী ইবন জুরাইজের কথা এনেছেন, যিনি এতে একটা আশ্বাস শোনেন। আল্লাহ মুহাম্মাদ ﷺ-কে বলছেন: আমি যখন আপনাকে কিছু জানাই, জেনে রাখুন, তা ঠিক তেমনই যেমন জানিয়েছি। আমিই খাবীর। ইবন কাসীর মুজাহিদ থেকেও প্রায় একই কথা আনেন: আপনাকে যা কিছুই জানিয়েছি, তা যেমন জানিয়েছি তেমনই। এ লেখা যোগ করতে চায়, এভাবে পড়লে প্রশ্নের আগেই উত্তর এসে গেছে, আর নির্দেশটি শেখায় সেই উত্তরে ভরসা রাখতে। আর-রাহমান কে, তা জানতে যে পাঠক কুরআন খোলেন, তিনি দেখেন, আল্লাহ আগেই বলে রেখেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Small Letter, Argued Over",
+          "bn": "ছোট এক হরফ নিয়ে আলোচনা"
+        },
+        "p": [
+          {
+            "en": "The ba' in bihi drew a longer discussion. Al-Qurtubi quotes az-Zajjaj: the meaning is fas'al 'anhu, ask about Him. A number of language scholars, he adds, relate that ba' can carry the sense of 'an, about. The support offered is 70:1, where an asker asks about a punishment, and two lines of old verse, one by 'Alqama, who uses the same two words in his line, ask and khabir. The reflection on 70:1 takes up that verse's own ba'.",
+            "bn": "বিহী শব্দের বা হরফটি নিয়ে আলোচনা আরও লম্বা। কুরতুবী যাজ্জাজের কথা আনেন: অর্থ হলো ফাসআল আনহু, তাঁর সম্পর্কে জিজ্ঞেস করো। তিনি যোগ করেন, একদল ভাষাবিদ বর্ণনা করেছেন যে বা হরফটি ‘আন’, অর্থাৎ ‘সম্পর্কে’ অর্থেও আসতে পারে। প্রমাণ হিসেবে আসে ৭০:১ আয়াত, যেখানে এক প্রশ্নকারী আযাব সম্পর্কে জিজ্ঞেস করে। আসে পুরোনো কবিতার দুটি পঙ্‌ক্তিও। তার একটি আলকামার, যেখানে জিজ্ঞেস করা আর খাবীর, এই একই দুই শব্দ এসেছে। ৭০:১ আয়াতের নিজের বা হরফটির কথা আছে সেই আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "'Ali ibn Sulayman would not accept this. Those who study the matter closely, he says, deny that ba' means 'an, because it would spoil what the Arabs mean by such sayings as: had you met so-and-so, the lion would have met you in him, that is, by your meeting him. So he reads: ask, by your asking Him, One who is khabir. Al-Qurtubi then finds a good sense for az-Zajjaj's reading too, if the khabir is someone other than Allah: ask about Him one who knows Him, His attributes and His names.",
+            "bn": "আলী ইবন সুলাইমান এ কথা মানেননি। তিনি বলেন, যাঁরা বিষয়টি খুঁটিয়ে দেখেন, তাঁরা বা হরফের অর্থ ‘আন’ হওয়া স্বীকার করেন না। কারণ তাতে আরবদের এমন কথার অর্থ নষ্ট হয়ে যায়: অমুকের সঙ্গে দেখা হলে তার মধ্যেই তুমি সিংহের দেখা পেতে, মানে তার সঙ্গে দেখা হওয়াটাই সিংহের সঙ্গে দেখা হওয়া। তাই তিনি পড়েন: তাঁকে জিজ্ঞেস করার মধ্য দিয়েই এক খাবীরকে জিজ্ঞেস করো। এরপর কুরতুবী যাজ্জাজের কথারও একটা সুন্দর অর্থ পান, যদি খাবীর আল্লাহ ছাড়া অন্য কেউ হন: তাঁর সম্পর্কে এমন কাউকে জিজ্ঞেস করো, যে তাঁকে, তাঁর গুণ আর তাঁর নামগুলোকে জানে।"
+          },
+          {
+            "en": "One more point of grammar touches the meaning. At-Tabari takes khabiran as a hal, a word describing a state, attached to the pronoun in bihi. Al-Qurtubi passes on al-Mahdawi's objection: a state mostly changes and passes, while ar-Rahman is khabir always. Al-Mahdawi leaves one way open, a hal that only confirms, as in 2:91: and it is the truth, confirming. Behind the terms, as this article reads them, stands a plain care: that nobody should take this awareness for something that comes and goes.",
+            "bn": "ব্যাকরণের আরেকটি কথা সরাসরি অর্থকে ছুঁয়ে যায়। তাবারী খাবীরান শব্দটিকে ধরেন হাল হিসেবে, অর্থাৎ অবস্থা বোঝানো শব্দ, যা বিহী শব্দের সর্বনামের সঙ্গে যুক্ত। কুরতুবী এতে মাহদাভীর আপত্তি তুলে ধরেন: অবস্থা বেশির ভাগ সময় বদলায়, আসে আর যায়, অথচ আর-রাহমান সব সময়ই খাবীর। মাহদাভী একটি পথ খোলা রাখেন, এমন হাল যা শুধু কথাটাকে জোরালো করে, যেমন ২:৯১ আয়াতে: আর তা-ই সত্য, সত্যায়নকারী। এ লেখার পাঠে, এসব পরিভাষার পেছনে আছে সোজা একটা সতর্কতা: কেউ যেন এই জানাকে এমন কিছু না ভাবে, যা আসে আর চলে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whom the Word Khabir Names",
+          "bn": "খাবীর শব্দটি কার কথা বলে"
+        },
+        "p": [
+          {
+            "en": "The verse closes on the word that closed 25:58. There khabira describes Allah, fully aware of His servants' sins. Here it stands without a name beside it, and the commentators ask whom it means. The echo is worth hearing in recitation, though no commentary read here uses it to decide the matter. Their answers follow, each with its names.",
+            "bn": "২৫:৫৮ আয়াত যে শব্দে শেষ হয়েছিল, এ আয়াতও শেষ হয় সেই শব্দেই। সেখানে খাবীরা শব্দটি আল্লাহর বর্ণনা, যিনি বান্দাদের গুনাহ সম্পর্কে পুরোপুরি অবগত। এখানে শব্দটির পাশে কোনো নাম নেই, তাই তাফসীরকারেরা প্রশ্ন তোলেন, কার কথা বলা হচ্ছে। তিলাওয়াতের সময় এই প্রতিধ্বনি খেয়াল করার মতো। তবে এখানে দেখা কোনো তাফসীর এর ভিত্তিতে প্রশ্নটির মীমাংসা করেনি। তাঁদের উত্তরগুলো নামসহ নিচে দেওয়া হলো।"
+          },
+          {
+            "en": "Many answer: Allah Himself. Ibn Jurayj says so in at-Tabari and Ibn Jubayr in al-Qurtubi; al-Baghawi records it, and as-Sa'di and the Muyassar both write that He means His own noble self. Where a reason is given, it is knowledge. For at-Tabari He is the Creator of everything, and what He created is not hidden from Him; 67:14, a link this article adds, puts a like thought as a question: does He who created not know? For as-Sa'di and the Muyassar it is He who knows His attributes, His greatness and His majesty.",
+            "bn": "অনেকের উত্তর: স্বয়ং আল্লাহ। তাবারীর বর্ণনায় ইবন জুরাইজ আর কুরতুবীর বর্ণনায় ইবন জুবাইর এ কথা বলেন। বাগাভীও মতটি লিখে রেখেছেন। সা'দী ও মুয়াসসার দুজায়গাতেই আছে, এখানে তিনি নিজের মহান সত্তাকেই বুঝিয়েছেন। যেখানে কারণ বলা হয়েছে, সেখানে কারণ হলো জ্ঞান। তাবারীর কাছে, তিনি সবকিছুর স্রষ্টা, আর যা তিনি সৃষ্টি করেছেন তা তাঁর কাছে গোপন নয়। ৬৭:১৪ কাছাকাছি একটি কথাই প্রশ্ন করে বলে, আর এই যোগটা এ লেখার: যিনি সৃষ্টি করেছেন, তিনি কি জানেন না? সা'দী ও মুয়াসসারের কাছে, নিজের গুণ, বড়ত্ব আর মহিমা তো তিনিই জানেন।"
+          },
+          {
+            "en": "Ibn Kathir takes it as someone who knows Him, and says who: it is known that no one knows more about Allah, or is more aware of Him, than His servant and Messenger Muhammad ﷺ. The Muyassar, though it names Allah as the khabir, adds the same thought: no human being knows more about Allah than His Messenger ﷺ. So these two part over whom the word names, and agree on where, among human beings, the fullest knowledge of Allah is found.",
+            "bn": "ইবন কাসীর ধরেন, এখানে এমন কারও কথা যিনি তাঁকে জানেন। তিনি কে, তা-ও বলে দেন: এ কথা জানা যে, আল্লাহকে তাঁর বান্দা ও রাসূল মুহাম্মাদ ﷺ-এর চেয়ে বেশি কেউ জানে না, তাঁর সম্পর্কে এর চেয়ে বেশি অবগতও কেউ নয়। মুয়াসসার খাবীর বলতে আল্লাহকেই ধরে, তবু একই কথা যোগ করে: মানুষের মধ্যে আল্লাহ সম্পর্কে তাঁর রাসূল ﷺ-এর চেয়ে বেশি কেউ জানে না। তাই শব্দটি কার কথা বলে, তা নিয়ে দুজনের মত আলাদা। কিন্তু মানুষের মধ্যে আল্লাহ সম্পর্কে সবচেয়ে পূর্ণ জ্ঞান কার কাছে, তাতে তাঁরা একমত।"
+          },
+          {
+            "en": "Three more answers are recorded. Shimr ibn 'Atiyya, in Ibn Kathir, says: this Qur'an is khabir of Him. Al-Baghawi reports, under the words it is said, that Jibril (AS) is meant, and Ma'arif names him too, beside Allah. Ma'arif also allows, with a reference to Mazhari, that the scholars of the earlier Books may be intended, since the truth was mentioned there as well. This article sets the answers side by side and chooses none.",
+            "bn": "আরও তিনটি উত্তর লেখা আছে। ইবন কাসীরের উদ্ধৃতিতে শিমর ইবন আতিয়্যা বলেন: এই কুরআনই তাঁর সম্পর্কে খাবীর। বাগাভী ‘বলা হয়’ কথাটি দিয়ে জানান, উদ্দেশ্য জিবরীল (আঃ)। মাআরিফুল কুরআনও আল্লাহর পাশাপাশি তাঁর নাম নেয়। মাযহারীর বরাত দিয়ে মাআরিফ আরেকটি সম্ভাবনাও রাখে: আগের কিতাবগুলোর আলেমরাও উদ্দেশ্য হতে পারেন, কারণ সেসব কিতাবেও এই সত্যের উল্লেখ ছিল। এ লেখা উত্তরগুলো পাশাপাশি রাখে, কোনোটি বেছে নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Answer Meant for Following",
+          "bn": "যে উত্তর মেনে চলার জন্য"
+        },
+        "p": [
+          {
+            "en": "For Ibn Kathir the asking does not end with information. Find out about Him from someone who knows Him, he writes, then follow him and take him as your example, fa-ttabi'hu wa-qtadi bihi. He explains why such a guide can be followed, in words that echo 53:3 and 53:4: he does not speak from desire; it is only revelation revealed. What he said is true, and what he reported is truthful. When people dispute over something, it must be taken back to him, and here he cites 4:59, 42:10 and 6:115.",
+            "bn": "ইবন কাসীরের কাছে জিজ্ঞেস করা শুধু তথ্য জানায় শেষ হয় না। তিনি লেখেন, যিনি তাঁকে জানেন তাঁর কাছ থেকে জেনে নিন, তারপর তাঁকে মেনে চলুন, তাঁকেই আদর্শ বানান: ফাত্তাবি'হু ওয়াকতাদি বিহী। এমন পথপ্রদর্শককে কেন মানা যায়, তা তিনি বোঝান ৫৩:৩ ও ৫৩:৪ আয়াতের প্রতিধ্বনি করা কথায়: তিনি মনগড়া কথা বলেন না, তা তো কেবল ওহী, যা তাঁর কাছে পাঠানো হয়। তিনি যা বলেছেন তা হক, যে খবর দিয়েছেন তা সত্য। মানুষ কোনো বিষয়ে বিবাদে জড়ালে তা তাঁর কাছেই ফেরাতে হবে। এখানে তিনি ৪:৫৯, ৪২:১০ ও ৬:১১৫ আয়াত উল্লেখ করেন।"
+          },
+          {
+            "en": "As-Sa'di reaches a similar place from the other answer. Allah, who knows His own attributes, has told you of this, he writes, and has made clear to you enough of His greatness to prepare you for knowing Him. Those who came to know Him humbled themselves before His majesty, while the disbelievers were too proud to worship Him. In his account the answer has already been given. What is left open, this article would add, is how the hearer will stand before it.",
+            "bn": "অন্য উত্তরটি ধরে এগিয়েও সা'দী কাছাকাছি জায়গায় পৌঁছান। তিনি লেখেন, আল্লাহ নিজের গুণাবলি জানেন, তিনিই তোমাদের এ খবর দিয়েছেন। নিজের বড়ত্বের এতটুকু তোমাদের কাছে স্পষ্ট করেছেন, যা দিয়ে তোমরা তাঁকে জানার জন্য তৈরি হতে পারো। যারা তাঁকে চিনেছে, তারা তাঁর মহিমার সামনে নত হয়েছে। আর কাফিররা তাঁর ইবাদত করতে অহংকার করেছে। তাঁর বর্ণনায় উত্তর আগেই দেওয়া হয়ে গেছে। এ লেখা যোগ করবে, বাকি থাকে শুধু এটুকু, শ্রোতা সেই উত্তরের সামনে কীভাবে দাঁড়াবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Carrying Your Question to Knowledge",
+          "bn": "আপনার প্রশ্ন নিয়ে কোথায় যাবেন"
+        },
+        "p": [
+          {
+            "en": "The commentaries read here attach no hadith to this verse; the account of al-Hudaybiyya in the abridged Ibn Kathir belongs to 25:60. The verse's own command is enough to work with. It says ask, and it sets a condition on the one who is asked. This article sets two more verses beside it. 35:14 closes on the same word: and none can inform you like one who is khabir. 16:43 gives a like instruction to those who do not know: ask the people of the Reminder.",
+            "bn": "এখানে দেখা তাফসীরগুলো এ আয়াতের সঙ্গে কোনো হাদিস যুক্ত করেনি। সংক্ষিপ্ত ইবন কাসীরে হুদাইবিয়ার যে ঘটনা আছে, তা ২৫:৬০ আয়াতের। আয়াতের নিজের নির্দেশই কাজে নামার জন্য যথেষ্ট। সে বলে, জিজ্ঞেস করো, আর যাকে জিজ্ঞেস করা হবে তার উপর একটা শর্তও দেয়। এ লেখা এর পাশে আরও দুটি আয়াত রাখে। ৩৫:১৪ আয়াতও শেষ হয় একই শব্দে: খাবীরের মতো করে কেউ তোমাকে জানাতে পারে না। যারা জানে না, ১৬:৪৩ তাদেরও এমন নির্দেশই দেয়: যিকরওয়ালাদের জিজ্ঞেস করো।"
+          },
+          {
+            "en": "This can become a habit for anyone who wonders about Allah. A question about Him deserves more than a guess, a mood, or the loudest voice in the room. The answers recorded above show where it can go: to Him in dua, to the Book in which He describes Himself, to the words of His Messenger ﷺ, and to someone who has studied these with care. And if the person we ask does not know, an honest I do not know is a better answer than a confident invention.",
+            "bn": "আল্লাহ সম্পর্কে যাঁর মনে প্রশ্ন জাগে, এটা তাঁর অভ্যাস হয়ে উঠতে পারে। তাঁর সম্পর্কে প্রশ্ন আন্দাজে, মনমেজাজ দিয়ে, কিংবা ঘরের সবচেয়ে জোরালো গলা শুনে মিটিয়ে ফেলার জিনিস নয়। উপরের উত্তরগুলো দেখিয়ে দেয়, প্রশ্নটা কোথায় নেওয়া যায়: দোয়ায় তাঁর কাছে, যে কিতাবে তিনি নিজের পরিচয় দিয়েছেন তার কাছে, তাঁর রাসূল ﷺ-এর কথার কাছে, আর যিনি যত্ন করে এগুলো শিখেছেন তাঁর কাছে। যাঁকে জিজ্ঞেস করি তিনি না জানলে, আত্মবিশ্বাস নিয়ে বানানো কথার চেয়ে সৎভাবে ‘জানি না’ বলাই ভালো উত্তর।"
+          },
+          {
+            "en": "The name in the verse also sets the tone of the asking. The One we ask about is ar-Rahman. People come to such questions with doubt, with shame, or with something they wondered as a child and never dared to say, and the name placed before the command is mercy. A small beginning is possible this week: take one name of Allah, find a verse that uses it, ask someone who knows what it means, and let the answer change one prayer.",
+            "bn": "আয়াতের নামটি জিজ্ঞেস করার সুরও ঠিক করে দেয়। আমরা যাঁর সম্পর্কে জিজ্ঞেস করছি, তিনি আর-রাহমান। এমন প্রশ্ন নিয়ে মানুষ আসে সংশয়ে, লজ্জায়, কিংবা ছোটবেলার এমন কোনো কৌতূহল নিয়ে, যা মুখ ফুটে বলার সাহস হয়নি। অথচ নির্দেশের আগেই যে নামটি রাখা হয়েছে, তা রহমতের। এ সপ্তাহেই ছোট করে শুরু করা যায়। আল্লাহর একটি নাম নিন, সেই নাম আছে এমন একটি আয়াত খুঁজুন, যিনি জানেন তাঁকে অর্থটা জিজ্ঞেস করুন, তারপর উত্তরটা দিয়ে অন্তত একটি নামায বদলে যেতে দিন।"
+          }
+        ]
+      }
+    ]
+  },
   "25:61": {
     "sections": [
       {

@@ -63813,6 +63813,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Before you are won over by what people offer, remember what Allah has already given you, and let no present stand in for a true answer.",
     "lessonBn": "মানুষের দেওয়া কিছুতে মন গলে যাওয়ার আগে মনে করুন আল্লাহ আপনাকে আগেই কী দিয়েছেন, আর সত্য জবাবের জায়গায় কোনো উপহারকে বসতে দেবেন না।"
+  },
+  "25:59": {
+    "reflectionEn": "He made the heavens, the earth and all that lies between them, and He rose over the Throne. Then the verse gives a name, and the name is the Most Merciful. After it comes a short instruction: ask about Him, and ask one who truly knows. I notice how often I have done the opposite. I have guessed about Allah from my moods, from a hard week, from a line someone threw out in passing. The next verse shows people asking what the Most Merciful is, only to turn away. The same question can open a door or shut one. So I want to ask like someone who means to listen, go where the knowledge is, and let the answer reach my prayer.",
+    "reflectionBn": "আসমান, যমীন আর এ দুইয়ের মাঝে যা আছে, সবই তিনি বানিয়েছেন, তারপর আরশের উপর উঠেছেন। এরপর আয়াতটি একটি নাম শোনায়, আর সেই নাম পরম দয়াময়। তার পরেই ছোট্ট একটি নির্দেশ: তাঁর সম্পর্কে জিজ্ঞেস করো, আর এমন কাউকে করো যে সত্যিই জানে। খেয়াল করে দেখি, আমি কতবার এর উল্টোটা করেছি। মন খারাপের দিনে, কঠিন একটা সপ্তাহের শেষে, কিংবা কারও মুখের হালকা একটা কথা শুনে আল্লাহ সম্পর্কে নিজের মতো ধারণা করে নিয়েছি। পরের আয়াতে কিছু লোক জিজ্ঞেস করে, দয়াময় আবার কী? জানার জন্য নয়, মুখ ফিরিয়ে নেওয়ার জন্য। একই প্রশ্ন দরজা খুলতেও পারে, বন্ধও করতে পারে। তাই আমি শোনার মন নিয়ে জিজ্ঞেস করতে চাই, জ্ঞান যেখানে আছে সেখানে যেতে চাই, আর চাই উত্তরটা আমার নামায পর্যন্ত পৌঁছাক।",
+    "pointsEn": [
+      "Where did my present picture of Allah come from: what He has said about Himself, or what I picked up along the way?",
+      "What question about Him have I carried for years without taking it to anyone who knows?",
+      "When I ask about my faith, am I ready to follow the answer, or only to argue with it?",
+      "The name given here is the Most Merciful. Does my dua sound as if I believe it?",
+      "When someone asks me about Allah and I am not sure, can I say that I do not know?"
+    ],
+    "pointsBn": [
+      "আল্লাহ সম্পর্কে আমার এখনকার ধারণাটা এল কোথা থেকে? তিনি নিজের সম্পর্কে যা বলেছেন তা থেকে, নাকি চলতে-ফিরতে যা কানে এসেছে তা থেকে?",
+      "তাঁর সম্পর্কে কোন প্রশ্নটা বছরের পর বছর মনে চেপে রেখেছি, অথচ জানেন এমন কারও কাছে নিয়ে যাইনি?",
+      "দ্বীন নিয়ে যখন জিজ্ঞেস করি, তখন কি উত্তরটা মেনে চলার জন্য তৈরি থাকি, নাকি শুধু তর্ক করার জন্য?",
+      "এখানে যে নামটি শোনানো হয়েছে তা পরম দয়াময়। আমার দোয়া শুনে কি মনে হয়, আমি এ কথা বিশ্বাস করি?",
+      "কেউ আল্লাহ সম্পর্কে কিছু জানতে চাইলে আর আমি নিশ্চিত না হলে, আমি কি বলতে পারি যে আমি জানি না?"
+    ],
+    "lessonEn": "Do not guess about Allah: take your questions about Him to what He has revealed and to those who truly know, and ask with the intention of following the answer.",
+    "lessonBn": "আল্লাহ সম্পর্কে আন্দাজে কিছু ধরে নেবেন না। প্রশ্ন নিয়ে যান তাঁর নাযিল করা কথার কাছে আর যাঁরা সত্যিই জানেন তাঁদের কাছে, এবং উত্তর মেনে চলার নিয়তেই জিজ্ঞেস করুন।"
   }
 };
 
