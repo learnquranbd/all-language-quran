@@ -155,6 +155,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "21:2": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Ending Every Time",
+          "bn": "প্রতিবার একই পরিণতি"
+        },
+        "p": [
+          {
+            "en": "Ma ya'tihim min dhikrin min rabbihim muhdathin illa istama'uhu wa hum yal'abun: no fresh reminder comes to them from their Lord except that they listen to it while they play. The Arabic has eleven words. The verse before it announces a reckoning drawn near and people turned away (21:1), and the verse after it goes on to distracted hearts and a whisper kept low (21:3). Each of those has its own reflection. This verse stays with the moment between them: a reminder arrives, and someone hears it.",
+            "bn": "মা ইয়া'তীহিম মিন যিকরিন মিন রব্বিহিম মুহদাসিন ইল্লাসতামাঊহু ওয়া হুম ইয়ালআবূন: রবের কাছ থেকে নতুন কোনো উপদেশ এলেই তারা তা শোনে খেলতে খেলতে। আরবিতে ১১টি শব্দ। আগের আয়াত জানিয়েছে, হিসাব ঘনিয়ে এসেছে আর মানুষ মুখ ফিরিয়ে আছে (২১:১)। পরের আয়াত যায় উদাসীন অন্তর আর চাপা গলার ফিসফাসে (২১:৩)। দুটিরই নিজস্ব আলোচনা আছে। এ আয়াত দাঁড়িয়ে আছে মাঝের মুহূর্তটিতে: একটা উপদেশ এসে পৌঁছাল, আর কেউ তা শুনল।"
+          },
+          {
+            "en": "The sentence shuts out every outcome except this. Whatever comes, the ending is the same: they listen, and they are at play. Al-Qurtubi relays al-Hasan describing it as a habit: each time the reminder was renewed for them, they carried on in ignorance. As-Sa'di sees two things that never stop. Allah does not cease to renew the reminding and the admonition for them, and they do not cease in their heedlessness and their turning away. The giving is repeated, and so is the failure to receive it.",
+            "bn": "বাক্যটি আর কোনো পরিণতির জায়গা রাখেনি। যা-ই আসুক, শেষটা একই: তারা শোনে, আর তখনো খেলায় থাকে। কুরতুবী হাসানের কথা এনেছেন, যেখানে ব্যাপারটা প্রায় অভ্যাসের মতো: যতবার তাদের সামনে উপদেশ নতুন করে এসেছে, ততবারই তারা অজ্ঞতায় অটল থেকেছে। সা'দী দেখেন দুটি জিনিস, যা থামে না। আল্লাহ তাদের বারবার নতুন করে মনে করিয়ে দেন, উপদেশ দেন। আর তারাও থেকে যায় গাফলতিতে, মুখ ফিরিয়ে। দেওয়া চলছে বারবার, না নেওয়াও চলছে বারবার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "New in Its Coming Down",
+          "bn": "নাযিলের দিক থেকে নতুন"
+        },
+        "p": [
+          {
+            "en": "The reminder is called muhdath, new. Ibn Kathir explains it in two words of his own: jadidun inzaluhu, newly sent down. Al-Qurtubi likewise ties it to the coming down, and to Jibril (AS) reciting it to the Prophet ﷺ, for it would come down surah after surah and verse after verse, time after time. At-Tabari paraphrases: whatever Allah newly sends down of this Qur'an to the people, reminding them by it and admonishing them. Al-Baghawi's wording is almost the same.",
+            "bn": "উপদেশটিকে বলা হয়েছে মুহদাস, নতুন। ইবন কাসীর নিজের দুই শব্দে এর অর্থ বলেন: জাদীদুন ইনযালুহু, সদ্য নাযিল হওয়া। কুরতুবীও কথাটাকে জুড়ে দেন নাযিল হওয়ার সঙ্গে, আর নবী ﷺ-এর কাছে জিবরীল (আঃ)-এর তিলাওয়াতের সঙ্গে। কারণ তা নামত সূরার পর সূরা, আয়াতের পর আয়াত, এক সময়ের পর আরেক সময়ে। তাবারী নিজের ভাষায় বলেন: এই কুরআনের যা কিছু আল্লাহ মানুষের জন্য নতুন করে নাযিল করেন, যা দিয়ে তিনি তাদের মনে করিয়ে দেন আর উপদেশ দেন। বাগাভীর কথাও প্রায় হুবহু তাই।"
+          },
+          {
+            "en": "The Muyassar keeps the hearer in view: whatever comes down of the Qur'an and is recited to them, renewing the reminder for them, they hear it in play and mockery. That sharpens the picture. What reached them was no old warning gone stale. It came fresh, and met an ear that had not changed since the last time. The same word stands in 26:5, and the reflection on 26:6 draws out what its freshness should have done. Here the mismatch is enough: a new reminder, an old way of hearing.",
+            "bn": "মুয়াসসার চোখ রাখে শ্রোতার উপর: কুরআনের যা-ই নাযিল হয়ে তাদের পড়ে শোনানো হয়, তাদের কাছে উপদেশকে নতুন করে তোলে, তারা তা শোনে খেলা আর বিদ্রূপের ছলে। এতে ছবিটা আরও স্পষ্ট হয়। তাদের কাছে যা পৌঁছেছিল তা বাসি হয়ে যাওয়া কোনো পুরোনো সতর্কবাণী নয়। এসেছিল টাটকা হয়ে, অথচ যে কান তা পেল সে কান আগের বারের মতোই রয়ে গেছে। একই শব্দ আছে ২৬:৫ আয়াতে, আর এই নতুনত্বের কী কাজ করার কথা ছিল তা বলা আছে ২৬:৬ আয়াতের আলোচনায়। এখানে শুধু অমিলটা দেখলেই চলে: উপদেশ নতুন, শোনার ধরন পুরোনো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Was the Reminder?",
+          "bn": "কোন উপদেশের কথা?"
+        },
+        "p": [
+          {
+            "en": "What is this dhikr, this reminder? The commentators do not all answer alike. The first answer is the Qur'an as it came down. At-Tabari reads the verse this way and supports it from Qatada: nothing of the Qur'an comes down to them except that they listen to it while they play. The Muyassar names the Qur'an outright, al-Baghawi opens with the same sense, and Ibn Kathir's gloss, newly sent down, fits it too. On this reading the verse describes how they heard a passage of revelation when it was newly recited to them.",
+            "bn": "এই যিকর, এই উপদেশ আসলে কী? সব তাফসীরকারের উত্তর এক নয়। প্রথম উত্তর: কুরআন, যেভাবে তা নাযিল হচ্ছিল। তাবারী আয়াতটি এভাবেই বোঝেন, আর কাতাদার কথা দিয়ে তা মজবুত করেন: কুরআনের যা-ই তাদের উপর নাযিল হয়, তারা তা শোনে খেলতে খেলতে। মুয়াসসার সরাসরি কুরআনের নাম নেয়, বাগাভী শুরু করেন এই অর্থ দিয়েই, আর ইবন কাসীরের 'সদ্য নাযিল হওয়া' কথাটিও এর সঙ্গে মেলে। এই মতে আয়াতটি বলছে, ওহীর কোনো অংশ যখন তাদের সামনে সদ্য পড়া হতো, তখন তারা তা কেমন করে শুনত।"
+          },
+          {
+            "en": "The second answer is the Prophet's ﷺ own counsel. Al-Baghawi reports it with the words it is said: the new reminder is what the Prophet ﷺ said and made clear of the sunan and admonitions, apart from what is in the Qur'an. Why then does the verse say from their Lord? Because, on this view, he spoke by the Lord's command. Al-Qurtubi relays it too, and gives the reason in his own way: the Prophet ﷺ speaks only by revelation, so his admonition and his warning are a reminder, and new as well. He cites 88:21: so remind, you are only a reminder.",
+            "bn": "দ্বিতীয় উত্তর: নবী ﷺ-এর নিজের উপদেশ। বাগাভী এটি এনেছেন 'বলা হয়' কথাটি দিয়ে: নতুন উপদেশ মানে কুরআনে যা আছে তার বাইরে নবী ﷺ যেসব সুন্নাহ ও নসিহত বলেছেন আর বুঝিয়ে দিয়েছেন। তাহলে আয়াতে 'তাদের রবের পক্ষ থেকে' কেন? এই মতে কারণটা হলো, তিনি কথা বলেছেন রবের আদেশেই। কুরতুবীও মতটি উল্লেখ করেন, আর কারণটা বলেন নিজের মতো করে: নবী ﷺ ওহী ছাড়া কথা বলেন না, তাই তাঁর নসিহত আর সতর্ক করাও উপদেশ, আর তা নতুনও। তিনি ৮৮:২১ আয়াত উদ্ধৃত করেন: আপনি উপদেশ দিন, আপনি তো কেবল উপদেশদাতা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If the Reminder Is a Person",
+          "bn": "উপদেশ যদি হন একজন মানুষ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi carries a third answer, from al-Husayn ibn al-Fadl: the reminder is the Messenger ﷺ himself. The evidence given for it is the context. The whisper in the next verse is, is this but a man like you? Had the Qur'an been meant, the argument runs, the words would have been, is this but tales of the ancients? The same sense is then found in 68:51 and 68:52, where they call him mad and the reply speaks of a reminder for the worlds, taken here to mean Muhammad ﷺ. Last come the words a reminder, a messenger, for which see the reflection on 65:10.",
+            "bn": "কুরতুবী তৃতীয় একটি উত্তরও এনেছেন, হুসাইন ইবনুল ফাদলের কাছ থেকে: উপদেশ মানে স্বয়ং রাসূল ﷺ। এর পক্ষে দলিল দেওয়া হয় আয়াতের প্রসঙ্গ থেকে। পরের আয়াতের ফিসফাস হলো, এ তো তোমাদের মতোই একজন মানুষ, তা ছাড়া আর কী? যুক্তিটা এরকম: কুরআন উদ্দেশ্য হলে কথাটা হতো, এ তো আগেকার লোকদের উপকথা, তা ছাড়া আর কী? একই অর্থ খুঁজে পাওয়া হয় ৬৮:৫১ ও ৬৮:৫২ আয়াতে। সেখানে তারা তাঁকে পাগল বলে, আর জবাবে আসে বিশ্ববাসীর জন্য এক উপদেশের কথা, এখানে যার অর্থ ধরা হয়েছে মুহাম্মাদ ﷺ। সবশেষে আসে 'এক উপদেশ, এক রাসূল' কথাটি, যার আলোচনা আছে ৬৫:১০ আয়াতে।"
+          },
+          {
+            "en": "The pronoun in istama'uhu, they listened to it, moves with the answer. They listened to him, Muhammad ﷺ, says al-Qurtubi, or to the Qur'an, from the Prophet ﷺ or from his ummah. That last phrase widens the scene. The words might reach them from the Messenger's own lips, or from a believer reciting where they could hear. Al-Qurtubi sets these answers side by side without ruling between them, and this reflection leaves them there as well. On each of them, what came to these people came from their Lord, and it came within earshot.",
+            "bn": "উত্তর বদলালে ইসতামাঊহু শব্দের 'তা' সর্বনামটিও সরে যায়। কুরতুবী বলেন, তারা শুনেছিল মুহাম্মাদ ﷺ-এর কথা, অথবা কুরআন, নবী ﷺ-এর মুখে কিংবা তাঁর উম্মতের মুখে। শেষ কথাটুকু দৃশ্যটাকে বড় করে দেয়। কথাগুলো তাদের কাছে পৌঁছাতে পারে রাসূলের নিজের মুখ থেকে, আবার কোনো মুমিনের তিলাওয়াত থেকেও, যা তাদের কানে আসছিল। কুরতুবী উত্তরগুলো পাশাপাশি রেখেছেন, কোনোটির পক্ষে রায় দেননি। এ আলোচনাও সেগুলোকে সেভাবেই রেখে দিচ্ছে। যে উত্তরই ধরা হোক, এই মানুষদের কাছে যা এসেছিল তা এসেছিল তাদের রবের কাছ থেকে, আর এসেছিল কানের নাগালে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "They Did Hear It",
+          "bn": "শুনেছিল তারা ঠিকই"
+        },
+        "p": [
+          {
+            "en": "Illa istama'uhu: except that they listened to it. The verse does not say the message failed to arrive. It grants them the hearing and then says what the hearing was like. As-Sa'di calls it a hearing by which the proof stands against them, words he uses again at 45:8. He also says what the reminder was doing while they heard it: telling them what would benefit them and urging them to it, telling them what would harm them and warning them off it. What passed by their ears was meant for their own good.",
+            "bn": "ইল্লাসতামাঊহু: তারা তা শুনেছেই। বার্তা পৌঁছায়নি, এমন কথা আয়াতটি বলছে না। শোনাটা মেনে নিয়েই সে বলে দিচ্ছে, শোনাটা কেমন ছিল। সা'দীর ভাষায় এ এমন শোনা, যা দিয়ে তাদের বিরুদ্ধে প্রমাণ দাঁড়িয়ে যায়। ৪৫:৮ আয়াতেও তিনি একই কথা বলেন। তারা যখন শুনছিল, উপদেশ তখন কী করছিল, সেটাও তিনি বলেন: কিসে তাদের উপকার তা জানিয়ে সেদিকে উৎসাহ দিচ্ছিল, আর কিসে ক্ষতি তা জানিয়ে তা থেকে ভয় দেখাচ্ছিল। কানের পাশ দিয়ে যা চলে গেল, তা ছিল তাদেরই ভালোর জন্য।"
+          },
+          {
+            "en": "Two other verses are built on the same frame. No new reminder comes to them from the Most Merciful except that they turn away from it (26:5), and no sign comes to them of the signs of their Lord except that they turn away from it (36:46). There the sentence ends in turning away. Here, in that very place, stands a listening. The comparison is ours, not one the commentaries read here draw, but the wording invites it: a person can turn away without leaving the room, with the words still going in.",
+            "bn": "একই ছাঁচে গড়া আয়াত আছে আরও দুটি। দয়াময়ের কাছ থেকে তাদের কাছে নতুন কোনো উপদেশ এলেই তারা তা থেকে মুখ ফিরিয়ে নেয় (২৬:৫)। আর রবের নিদর্শনগুলোর কোনো নিদর্শন তাদের কাছে এলেই তারা তা থেকে মুখ ফিরিয়ে নেয় (৩৬:৪৬)। সেখানে বাক্য শেষ হয় মুখ ফেরানোয়। আর এখানে ঠিক সেই জায়গাতেই আছে শোনা। এই তুলনা আমাদের, এখানে পড়া তাফসীরগুলোতে তা নেই, তবে আয়াতের শব্দই সেদিকে ডাকে। ঘর ছেড়ে না গিয়েও মানুষ মুখ ফিরিয়ে নিতে পারে, কথাগুলো কানে ঢুকতে থাকা অবস্থাতেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "At Play With What?",
+          "bn": "খেলাটা কী নিয়ে?"
+        },
+        "p": [
+          {
+            "en": "Wa hum yal'abun: while they play. Al-Qurtubi asks what the play was, and sorts the answers. He explains the verb as amusing themselves, and then, with the words it is said, as being busy. If it is amusement, its object may be their pleasures, or it may be the very recitation they were hearing. If it is busyness, they may be busy with the world, since the world is play, as in 47:36, or busy with finding fault in what they heard and raising objections to it.",
+            "bn": "ওয়া হুম ইয়ালআবূন: তারা তখন খেলছে। খেলাটা কী ছিল, কুরতুবী সেই প্রশ্ন তুলে উত্তরগুলো সাজিয়ে দেন। ক্রিয়াটির অর্থ তিনি করেন আমোদে মেতে থাকা। তারপর 'বলা হয়' বলে আরেকটি অর্থ আনেন: ব্যস্ত থাকা। আমোদ হলে তা হতে পারে নিজেদের ভোগবিলাস নিয়ে, আবার যে তিলাওয়াত শুনছে সেটাকেই আমোদ বানিয়ে। ব্যস্ততা হলে তা হতে পারে দুনিয়া নিয়ে, কারণ দুনিয়া তো খেলাই, যেমন আছে ৪৭:৩৬ আয়াতে। অথবা যা শুনছে তার খুঁত ধরা আর তাতে আপত্তি তোলা নিয়ে।"
+          },
+          {
+            "en": "Others place the weight differently. The Muyassar speaks of a hearing of play and mockery, and al-Qurtubi closes with a similar line, that they listen to the Qur'an in ridicule. Al-Baghawi looks at what was missing: they listen at play, neither drawing a lesson nor taking the admonition. Ma'arif al-Qur'an offers two explanations. Either they stay engaged in their own amusement and take no notice of the verses when these are recited before them, or they ridicule the verses themselves.",
+            "bn": "অন্যরা জোর দেন অন্য জায়গায়। মুয়াসসার বলে খেলা আর বিদ্রূপের শোনা। কুরতুবীও শেষ করেন কাছাকাছি একটি মত দিয়ে: তারা কুরআন শোনে ঠাট্টা করতে করতে। বাগাভী দেখেন কী ছিল না সেখানে: তারা শোনে খেলতে খেলতে, শিক্ষাও নেয় না, উপদেশও গ্রহণ করে না। মাআরিফুল কুরআন দুটি ব্যাখ্যা দেয়। হয় তারা নিজেদের আমোদে মেতে থাকে, সামনে আয়াত পড়া হলেও খেয়াল করে না। নয়তো আয়াতগুলো নিয়েই তারা ঠাট্টা করে।"
+          },
+          {
+            "en": "The distance between these readings is wide. A man lost in his trade while the verses pass over him may have no quarrel with them. A man who listens in order to pick holes has a great quarrel with them. The commentaries let the same short clause hold both, and by al-Baghawi's measure the two leave alike, with no lesson taken. On that measure the play lies less in the noise around the recitation than in what the listener came to do with it.",
+            "bn": "এই ব্যাখ্যাগুলোর মধ্যে দূরত্ব কম নয়। যে লোক কারবারে ডুবে আছে আর আয়াতগুলো তার মাথার উপর দিয়ে চলে যাচ্ছে, আয়াতের সঙ্গে তার হয়তো কোনো বিরোধ নেই। আর যে শুনছে খুঁত ধরবে বলে, তার বিরোধ অনেক বড়। তাফসীরগুলো এই ছোট্ট কথাটুকুর ভেতরে দুজনকেই জায়গা দেয়। বাগাভীর মাপে দুজনে ফেরে একইভাবে, কোনো শিক্ষা না নিয়ে। সেই মাপে খেলাটা তিলাওয়াতের চারপাশের আওয়াজে ততটা নয়, যতটা শ্রোতা তা নিয়ে কী করতে এসেছে, তার ভেতরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Newest of the Books",
+          "bn": "সবচেয়ে নতুন কিতাব"
+        },
+        "p": [
+          {
+            "en": "Beside this verse Ibn Kathir places a saying of Ibn 'Abbas (RA), and notes that al-Bukhari has something similar. Al-Bukhari's short version is number 7522, and a longer one is mentioned in the reflection on 38:41. These are the words of a Companion, not of the Prophet ﷺ. Only one point in them is taken up here, because it stands close to the word muhdath: the Qur'an is described as the most recent of the Books to come from Allah.",
+            "bn": "এ আয়াতের পাশে ইবন কাসীর রেখেছেন ইবন আব্বাস (রাঃ)-এর একটি কথা, আর জানিয়েছেন যে বুখারীতেও এর কাছাকাছি বর্ণনা আছে। বুখারীর সংক্ষিপ্ত বর্ণনাটির নম্বর ৭৫২২, দীর্ঘ একটি বর্ণনার কথা আছে ৩৮:৪১ আয়াতের আলোচনায়। কথাটি একজন সাহাবীর, নবী ﷺ-এর নয়। এখান থেকে নেওয়া হলো শুধু একটি বিষয়, কারণ তা মুহদাস শব্দটির খুব কাছের: আল্লাহর কাছ থেকে আসা কিতাবগুলোর মধ্যে কুরআনকে বলা হয়েছে সবচেয়ে সাম্প্রতিক।"
+          },
+          {
+            "en": "The link is newness. In Ibn Kathir's wording the Qur'an is ahdath al-kutub, the newest of the Books, a close relative of the muhdath in our verse. The saying is brought here only for what it tells a reader about the Book in his hands and when it came. It is not brought to belittle the people of the earlier Books, and it is turned against no living person and no community. As for the Prophet ﷺ himself, the commentaries read here bring no hadith of his on the words of 21:2.",
+            "bn": "যোগসূত্রটা নতুনত্বে। ইবন কাসীরের বর্ণনায় কুরআন হলো আহদাসুল কুতুব, কিতাবগুলোর মধ্যে সবচেয়ে নতুন। আমাদের আয়াতের মুহদাস শব্দের সে কাছের আত্মীয়। কথাটি এখানে আনা হয়েছে শুধু এটুকুর জন্য: পাঠকের হাতের কিতাবটি সম্পর্কে, আর তা কখন এল সে সম্পর্কে, এটি কী জানায়। আগের কিতাবগুলোর অনুসারীদের ছোট করার জন্য এটি আনা হয়নি, কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে ব্যবহারের জন্যও নয়। আর স্বয়ং নবী ﷺ-এর কোনো হাদীস ২১:২ আয়াতের কথাগুলো নিয়ে এখানে পড়া তাফসীরগুলো আনেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not a Name for the Distracted",
+          "bn": "অন্যমনস্ক মুমিনের নাম নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes people in Makkah who heard the reminder and denied it; the English abridgement of Ibn Kathir, treating 21:1 to 21:6 together, says the address is to Quraysh and to disbelievers like them. It describes what the text describes, and it licenses nothing against any living person or community. Nor is it a name for a Muslim whose mind drifts during the recitation. Believers who lose the thread of a verse and are sorry for it are not being described here, and nobody has the right to tell them that they are.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি বলছে মক্কার সেই মানুষদের কথা, যারা উপদেশ শুনে অস্বীকার করেছিল। ইবন কাসীরের ইংরেজি সংক্ষিপ্ত সংস্করণে ২১:১ থেকে ২১:৬ আয়াতের আলোচনা একসঙ্গে, আর সেখানে আছে, কথাটি কুরাইশ আর তাদের মতো কাফিরদের উদ্দেশে। আয়াত যা বর্ণনা করছে, তা-ই বর্ণনা করছে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে সে কিছুর অনুমতি দেয় না। তিলাওয়াতের সময় যে মুসলিমের মন এদিক-ওদিক চলে যায়, এটি তার নামও নয়। কোনো আয়াতের খেই হারিয়ে যে মুমিন আফসোস করে, এ বাক্যে তার কথা বলা হচ্ছে না। আয়াতটি তার কথাই বলছে, এমনটা তাকে শোনানোর অধিকার কারও নেই।"
+          },
+          {
+            "en": "What the verse can do is question its own reader. The kinds of play the commentators list are useful for that, because nothing in the list is strange to us: pleasures, work, the world, the habit of objecting. Pleasure and work have their own hours. The question is only whether they can be asked to wait when the reminder comes. It is a question for each of us to put to ourselves, quietly, about our own listening and nobody else's.",
+            "bn": "আয়াতটি যা পারে তা হলো নিজের পাঠককে প্রশ্ন করা। তাফসীরকারেরা যত রকম খেলার কথা বলেছেন, সে কাজে তা লাগে, কারণ তালিকার কিছুই আমাদের অচেনা নয়: ভোগবিলাস, কাজকারবার, দুনিয়া, আপত্তি তোলার অভ্যাস। আনন্দেরও সময় আছে, কাজেরও আছে। প্রশ্ন শুধু এটুকু: উপদেশ যখন আসে, তখন সেগুলোকে একটু অপেক্ষা করতে বলা যায় কি না। এ প্রশ্ন প্রত্যেকে চুপচাপ নিজেকে করবে, নিজের শোনা নিয়ে, অন্য কারও শোনা নিয়ে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Recitation Starts Again",
+          "bn": "আবার যখন তিলাওয়াত শুরু হয়"
+        },
+        "p": [
+          {
+            "en": "The Qur'an is no longer coming down passage by passage. Yet the Muyassar's phrase, renewing the reminder for them, can still be felt on a day when a familiar surah is heard again, in prayer, from a phone, through a neighbour's window. The words are known, but the listener has changed since last time. Something has happened, a debt, a quarrel, a loss, a piece of good news, which the verse has not yet been allowed to speak to.",
+            "bn": "কুরআন এখন আর অংশে অংশে নাযিল হচ্ছে না। তবু মুয়াসসারের কথাটি, উপদেশকে তাদের কাছে নতুন করে তোলা, আজও টের পাওয়া যায়। চেনা কোনো সূরা আবার কানে আসে নামাজে, ফোনে, পাশের বাড়ির জানালা দিয়ে। শব্দগুলো জানা, কিন্তু গতবারের পর শ্রোতা বদলে গেছে। এর মধ্যে কিছু একটা ঘটেছে: ঋণ, ঝগড়া, কাউকে হারানো, কোনো সুখবর। সেটা নিয়ে আয়াতটিকে এখনো কথা বলতে দেওয়া হয়নি।"
+          },
+          {
+            "en": "As-Sa'di's description of the reminder gives us questions small enough to carry into that moment. What good is this verse urging me towards? What harm is it warning me away from? They can be asked of a single verse, with the screen turned face down and the other task left alone for a minute. If the mind wanders, the verse can be heard again. The people in 21:2 were given the reminder and kept on playing. We have been given it too, and we can still stop and listen.",
+            "bn": "উপদেশ নিয়ে সা'দীর কথা থেকে এমন প্রশ্ন পাওয়া যায়, যা সেই মুহূর্তে সঙ্গে রাখার মতো ছোট। এই আয়াত আমাকে কোন ভালোর দিকে ডাকছে? কোন ক্ষতি থেকে সাবধান করছে? একটিমাত্র আয়াত নিয়েও এ প্রশ্ন করা যায়, ফোনটা উল্টে রেখে, হাতের কাজটা এক মিনিটের জন্য থামিয়ে। মন ছুটে গেলে আয়াতটা আবার শোনা যায়। ২১:২ আয়াতের মানুষেরা উপদেশ পেয়েও খেলেই গেছে। উপদেশ আমরাও পেয়েছি, আর থেমে শোনার সুযোগ আমাদের এখনো আছে।"
+          }
+        ]
+      }
+    ]
+  },
   "21:3": {
     "sections": [
       {

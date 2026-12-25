@@ -67407,6 +67407,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When Allah's words are recited, be still and listen with your whole mind, ready to act on what you hear; attention is where thanks for His gift begins.",
     "lessonBn": "আল্লাহর কালাম তিলাওয়াত হলে স্থির হয়ে পুরো মন দিয়ে শুনুন, যা শুনছেন তা আমল করার নিয়ত নিয়ে। তাঁর নিয়ামতের শোকর শুরু হয় এই মনোযোগ থেকেই।"
+  },
+  "21:2": {
+    "reflectionEn": "A new reminder arrives, and they listen to it. That is the surprising part: nobody in this verse shuts their ears. The words go in, and the playing goes on. Perhaps the mind was on its pleasures, perhaps on its business, perhaps on finding something in the words to mock. Each time the reminder came fresh, and each time it met the same old way of hearing. The verse speaks of people in Makkah who denied, and it is not a label for anyone whose thoughts wander. But it leaves me a question about myself. When the Qur'an is recited near me, what am I doing in the minute it reaches me, and what do I want from it?",
+    "reflectionBn": "নতুন এক উপদেশ এল, আর তারা তা শুনলও। অবাক হওয়ার জায়গাটা এখানেই: এ আয়াতে কেউ কানে আঙুল দেয়নি। কথাগুলো কানে ঢুকছে, খেলাও চলছে। মন হয়তো ছিল আমোদে, হয়তো কাজকারবারে, হয়তো ঠাট্টা করার মতো কিছু খুঁজে বের করায়। উপদেশ প্রতিবার এসেছে টাটকা হয়ে, আর প্রতিবার পেয়েছে সেই পুরোনো শোনা। আয়াতটি বলছে মক্কার সেই মানুষদের কথা, যারা অস্বীকার করেছিল। যার মন একটু এদিক-ওদিক যায়, তার গায়ে সেঁটে দেওয়ার নাম এটি নয়। তবে নিজেকে করার মতো একটা প্রশ্ন আমার জন্য থেকে যায়। আমার কাছে যখন কুরআন পড়া হয়, সেই মুহূর্তে আমি কী করছি, আর তার কাছে আমি আসলে কী চাই?",
+    "pointsEn": [
+      "What is usually in my hands or on my mind when the Qur'an is being recited near me?",
+      "Which verse have I heard so often that I no longer expect it to say anything to me?",
+      "Do I ever listen to a recitation only for the beauty of the voice, and let the meaning go by?",
+      "When a reminder is uncomfortable, do I look for what is true in it, or for something to object to?",
+      "What one verse will I hear again this week with everything else put down?"
+    ],
+    "pointsBn": [
+      "আমার আশপাশে যখন কুরআন পড়া হয়, তখন সাধারণত আমার হাতে কী থাকে, মনে কী ঘোরে?",
+      "কোন আয়াতটা এতবার শুনেছি যে সেটা আমাকে নতুন কিছু বলবে, এমন আশাই আর করি না?",
+      "আমি কি কখনো শুধু কণ্ঠের সৌন্দর্যের জন্য তিলাওয়াত শুনি, আর অর্থটা পাশ কাটিয়ে চলে যেতে দিই?",
+      "কোনো উপদেশ অস্বস্তিতে ফেললে আমি কি তার ভেতরের সত্যটা খুঁজি, নাকি আপত্তি তোলার মতো কিছু?",
+      "এ সপ্তাহে কোন একটি আয়াত আমি আবার শুনব, বাকি সব কাজ সরিয়ে রেখে?"
+    ],
+    "lessonEn": "A reminder can pass through open ears and leave nothing behind; when it reaches you, put the play aside for a moment and ask what it is calling you to.",
+    "lessonBn": "খোলা কান দিয়েও উপদেশ ঢুকে কোনো ছাপ না রেখে বেরিয়ে যেতে পারে; তা যখন আপনার কাছে পৌঁছায়, খেলাটা একটু থামান, আর ভাবুন সে আপনাকে কোন দিকে ডাকছে।"
   }
 };
 
