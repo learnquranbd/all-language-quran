@@ -3395,6 +3395,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "41:40": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Signs, Those Who Swerve",
+          "bn": "নিদর্শনের পরে, যারা সরে যায়"
+        },
+        "p": [
+          {
+            "en": "Inna lladhina yulhiduna fi ayatina la yakhfawna 'alayna: those who turn aside in Our ayat are not hidden from Us. The word ayat has just been at work in this surah. 41:37 and 41:39 both open with among His signs, and they point to night and day, sun and moon, and a dry earth that rain brings back to life. Now the same word returns with Our attached to it, and the subject is no longer the signs. It is the people who meet them and lean away.",
+            "bn": "ইন্নাল্লাযীনা ইউলহিদূনা ফী আয়াতিনা লা ইয়াখফাওনা আলাইনা: যারা আমার আয়াতগুলোর ব্যাপারে বাঁকা পথ ধরে, তারা আমার কাছ থেকে লুকানো নয়। আয়াত শব্দটি এ সূরায় একটু আগেই এসেছে। ৪১:৩৭ ও ৪১:৩৯ দুটিই শুরু হয়েছে 'তাঁর নিদর্শনের মধ্যে আছে' কথা দিয়ে। সেখানে দেখানো হয়েছে রাত-দিন, সূর্য-চাঁদ, আর বৃষ্টিতে জেগে ওঠা শুকনো মাটি। এবার একই শব্দ ফিরে আসে 'আমার' যোগ হয়ে। তবে কথা আর নিদর্শন নিয়ে নয়। কথা সেই মানুষদের নিয়ে, যারা এগুলো সামনে পেয়েও অন্যদিকে হেলে যায়।"
+          },
+          {
+            "en": "Which ayat are meant? At-Tabari explains the word as Our arguments and proofs, and al-Qurtubi and al-Baghawi also say Our proofs. Al-Qurtubi then becomes more exact: the ayat here are the verses of the Qur'an, and the people are those who said that it was not from Allah, or that it was poetry or magic. He also records a view that the miracles are meant, and says it comes back to the first, since the Qur'an is itself a miracle. He ties the verse to the words of 41:26, where the deniers urge each other not to listen.",
+            "bn": "কোন আয়াত? তাবারী শব্দটির ব্যাখ্যা করেন আমার যুক্তি ও প্রমাণ বলে। কুরতুবী আর বাগাভীও বলেন, আমার প্রমাণ। কুরতুবী এরপর আরও নির্দিষ্ট করেন: এখানে আয়াত মানে কুরআনের আয়াত। আর লোকগুলো তারা, যারা বলেছিল এ কুরআন আল্লাহর কাছ থেকে আসেনি, কিংবা এ কবিতা বা জাদু। তিনি আরেকটি মতও উল্লেখ করেন, যেখানে আয়াত মানে মুজিযা। তাঁর কথায়, সেটাও প্রথম মতেই ফিরে আসে, কারণ কুরআন নিজেই মুজিযা। আয়াতটিকে তিনি ৪১:২৬ আয়াতের কথার সঙ্গে জুড়ে দেন, যেখানে অস্বীকারকারীরা একে অন্যকে কুরআন না শুনতে বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Five Answers for One Verb",
+          "bn": "এক ক্রিয়ার পাঁচ ব্যাখ্যা"
+        },
+        "p": [
+          {
+            "en": "The verb is yulhiduna, and its noun is ilhad. Al-Qurtubi gives the sense in two words, leaning and turning aside, and mentions the lahd, the niche cut into the side of a grave. The reflection on 7:180 follows that root and the two ways of reciting the verb, so it is enough here to keep the picture: something that should be straight has gone over sideways. At-Tabari does much the same at this point. He says he has explained the root before, and moves on to what is meant by it in this place.",
+            "bn": "ক্রিয়াটি ইউলহিদূনা, আর কাজটির নাম ইলহাদ। কুরতুবী দুই শব্দে অর্থ বলে দেন: হেলে পড়া ও সরে যাওয়া। সঙ্গে আনেন লাহদের কথা, কবরের এক পাশে কাটা খোপ। এ ধাতু আর ক্রিয়াটির দুই কিরাআত নিয়ে ৭:১৮০ আয়াতের আলোচনায় কথা হয়েছে। এখানে ছবিটুকু মনে রাখলেই চলে: যা সোজা থাকার কথা, তা এক দিকে হেলে গেছে। তাবারীও এখানে অনেকটা তা-ই করেন। তিনি বলেন, ধাতুর অর্থ তিনি আগেই বুঝিয়ে এসেছেন। তারপর চলে যান এ জায়গায় শব্দটি দিয়ে কী বোঝানো হয়েছে, সেই প্রশ্নে।"
+          },
+          {
+            "en": "There he finds the early commentators giving five answers. Mujahid said it was the whistling and what is mentioned with it, which at-Tabari explains as the idolaters meeting the Qur'an with clamour and whistling to mock it; 8:35 speaks of whistling and clapping at the House. Qatadah said they call Our verses a lie. As-Suddi said they oppose and are stubborn. Ibn Zayd said these are the people of shirk, and that ilhad is disbelief and shirk. Ibn 'Abbas (RA) said it is to put speech where it does not belong.",
+            "bn": "সেখানে তিনি আগের যুগের তাফসীরকারদের পাঁচটি উত্তর পান। মুজাহিদ বলেন, এ হলো শিস দেওয়া আর তার সঙ্গে যা উল্লেখ করা হয়েছে। তাবারী বুঝিয়ে দেন: মুশরিকরা ঠাট্টা করে হইচই আর শিস দিয়ে কুরআনের মোকাবিলা করত। ৮:৩৫ আয়াতে বাইতুল্লাহর কাছে শিস আর হাততালির কথা আছে। কাতাদা বলেন, তারা আমার আয়াতকে মিথ্যা বলে। সুদ্দী বলেন, তারা বিরোধিতা করে, জেদ ধরে। ইবন যায়দ বলেন, এরা শিরকের লোক, আর ইলহাদ মানে কুফর ও শিরক। ইবন আব্বাস (রাঃ) বলেন, এ হলো কথাকে এমন জায়গায় বসানো, যা তার জায়গা নয়।"
+          },
+          {
+            "en": "The reports do not always match from book to book. Where at-Tabari has Qatadah speaking of calling the verses a lie, Ibn Kathir has Qatadah and others explaining ilhad as disbelief and stubbornness, which is closer to as-Suddi's answer. At-Tabari introduces the answer of Ibn 'Abbas (RA) as a report about people exchanging the meanings of Allah's Book. The disagreement is real, though each answer names something done to the verses.",
+            "bn": "সব কিতাবে বর্ণনাগুলো হুবহু এক নয়। তাবারীর কাছে কাতাদার কথা আয়াতকে মিথ্যা বলা নিয়ে। অথচ ইবন কাসীরের কাছে কাতাদা ও অন্যদের ব্যাখ্যায় ইলহাদ মানে কুফর ও জেদ, যা সুদ্দীর উত্তরের বেশি কাছাকাছি। ইবন আব্বাস (রাঃ)-এর উত্তরটিকে তাবারী তুলে ধরেন আল্লাহর কিতাবের অর্থ বদলে ফেলার খবর হিসেবে। মতভেদটা সত্যিকারের। তবে প্রতিটি উত্তরই এমন কিছুর নাম বলে, যা আয়াতের সঙ্গে করা হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Left as Wide as It Came",
+          "bn": "যতটা ব্যাপক, ততটাই থাক"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does not choose among the five. All of them, he says, are close in meaning, because lahd and ilhad mean leaning. A person can lean away from Allah's verses by denying them, by mocking them with whistling and clapping, by parting from them in stubbornness, or by distorting them and changing their meanings. No view, for him, is more correct than this: the statement should stay general, as our Lord made it general. Al-Qurtubi, after listing the same answers, closes even more briefly: their sense is close.",
+            "bn": "পাঁচটির মধ্যে তাবারী কোনোটি বেছে নেন না। তাঁর কথায়, সবগুলোর অর্থ কাছাকাছি, কারণ লাহদ ও ইলহাদ মানে হেলে পড়া। আল্লাহর আয়াত থেকে মানুষ হেলে যেতে পারে তা অস্বীকার করে, শিস আর হাততালি দিয়ে ঠাট্টা করে, জেদের বশে তা ছেড়ে দিয়ে, কিংবা তা বিকৃত করে ও তার অর্থ বদলে দিয়ে। তাঁর কাছে এর চেয়ে সঠিক কোনো মত নেই: আমাদের রব কথাটা যেমন ব্যাপক রেখেছেন, তেমন ব্যাপকই থাকুক। একই উত্তরগুলো সাজিয়ে কুরতুবীও শেষ করেন খুব ছোট করে: অর্থ কাছাকাছি।"
+          },
+          {
+            "en": "As-Sa'di arrives at a similar breadth by a shorter road. Ilhad in Allah's verses, he says, is leaning with them away from what is right, in whatever way it happens. He then sets out two ways. One is to deny and reject the verses and call the one who brought them a liar. The other is to distort them, turning them from their true meaning and fixing on them meanings that Allah did not intend. The first refuses the words. The second keeps the words and moves the sense, and the reflection on 41:42 takes up that second way.",
+            "bn": "সা'দী আরও সংক্ষেপে প্রায় একই ব্যাপকতায় পৌঁছান। তাঁর কথায়, আল্লাহর আয়াতে ইলহাদ মানে আয়াতকে সঠিক জায়গা থেকে হেলিয়ে দেওয়া, তা যেভাবেই হোক। এরপর তিনি দুটি পথ দেখান। একটি হলো আয়াত অস্বীকার ও প্রত্যাখ্যান করা, আর যিনি তা নিয়ে এসেছেন তাঁকে মিথ্যাবাদী বলা। অন্যটি হলো আয়াতকে বিকৃত করা, আসল অর্থ থেকে ঘুরিয়ে দিয়ে এমন অর্থ বসানো যা আল্লাহ চাননি। প্রথম পথে শব্দটাই মানা হয় না। দ্বিতীয় পথে শব্দ ঠিক থাকে, সরে যায় অর্থ। এই দ্বিতীয় পথ নিয়ে কথা আছে ৪১:৪২ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Known From Outside and Within",
+          "bn": "ভেতর-বাহির সবই জানা"
+        },
+        "p": [
+          {
+            "en": "Then comes the reply to every kind of leaning, and it is only three words long in Arabic: la yakhfawna 'alayna, they are not hidden from Us. At-Tabari hears a threat in it. We know them, he paraphrases, and We lie in wait for them when they come to Us; on arriving they will learn what painful punishment they are to meet. Ibn Kathir calls it a severe threat and a firm warning: Allah knows who deviates in His verses, His names and His attributes, and will repay it. The Fire has not been mentioned yet. First they are told only that they are known.",
+            "bn": "এরপর সব রকম হেলে পড়ার জবাব আসে, আরবিতে মাত্র তিনটি শব্দে: লা ইয়াখফাওনা আলাইনা, তারা আমার কাছ থেকে লুকানো নয়। তাবারী এতে হুমকি শোনেন। তাঁর ভাষায়: আমি তাদের জানি, তারা যখন আমার কাছে আসবে, আমি তাদের অপেক্ষায় থাকব। এসে পৌঁছালেই তারা জানবে, কী যন্ত্রণাদায়ক শাস্তি তাদের সামনে। ইবন কাসীর একে বলেন কঠিন হুমকি ও জোরালো সতর্কবাণী: আল্লাহর আয়াত, নাম ও গুণাবলিতে কে ইলহাদ করে তা তিনি জানেন, আর তার প্রতিফল দেবেন। আগুনের কথা এখনো আসেনি। প্রথমে শুধু জানিয়ে দেওয়া হয়, তাদের চেনা আছে।"
+          },
+          {
+            "en": "As-Sa'di says how far that knowledge goes: Allah is aware of such a person's outward and inward. Ma'arif al-Qur'an notices something in the phrasing. To say that they are not hidden suggests that this was a thing they wanted to hide. Whistling over a recitation can be heard by anyone nearby, but a meaning quietly moved may pass unnoticed by everyone who hears it. Before Allah that difference disappears. The loud one and the quiet one are equally known to Him.",
+            "bn": "এ জানা কত দূর পৌঁছায়, সা'দী তা বলে দেন: এমন মানুষের ভেতর-বাহির দুটোই আল্লাহর জানা। মাআরিফুল কুরআন কথার ধরনে একটা ইশারা লক্ষ করে। তারা লুকানো নয় বলার মানে, এ ছিল এমন কিছু যা তারা লুকাতে চেয়েছিল। তিলাওয়াতের উপর শিস দিলে আশপাশের সবাই শোনে। কিন্তু চুপচাপ একটা অর্থ সরিয়ে দিলে শ্রোতাদের কেউ হয়তো টেরই পায় না। আল্লাহর কাছে এ দুইয়ের তফাত থাকে না। যে শব্দ করে আর যে চুপচাপ করে, দুজনকেই তিনি সমান জানেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Is Thrown, One Arrives",
+          "bn": "একজনকে ছুড়ে ফেলা হয়, একজন আসে"
+        },
+        "p": [
+          {
+            "en": "Next the verse asks: is he who is thrown into the Fire better, or he who comes secure on the Day of Resurrection? The two halves are not built alike. The first is thrown, yulqa, a verb in which something is done to him; al-Qurtubi adds, on his face. The second comes, ya'ti, by his own movement, and the word for his state is aminan, secure. A listener might expect the Garden to be named against the Fire. Instead, the verse sets against the Fire a person who has nothing to fear.",
+            "bn": "এরপর প্রশ্ন: যাকে আগুনে ছুড়ে ফেলা হবে সে ভালো, নাকি যে কিয়ামতের দিন নিরাপদ হয়ে আসবে? প্রশ্নের দুই অংশ একভাবে গড়া নয়। প্রথমজনকে ফেলা হয়, ইউলকা। যা ঘটে, তার উপর ঘটানো হয়। কুরতুবী যোগ করেন, মুখের উপর। দ্বিতীয়জন আসে, ইয়া'তী। সে আসে নিজেই, আর তার অবস্থা আমিনান, নিরাপদ। আগুনের বিপরীতে জান্নাতের নাম আসবে, শ্রোতার এমনটাই মনে হতে পারে। কিন্তু আয়াত আগুনের বিপরীতে দাঁড় করায় এমন একজনকে, যার ভয়ের কিছু নেই।"
+          },
+          {
+            "en": "The commentators fill in what he is secure from. At-Tabari, as-Sa'di and al-Muyassar all say, from the punishment of Allah, and the last two add that he is deserving of His reward. Two commentators also answer the question outright. Ibn Kathir restates it as, are this and this equal? and replies that they are not. As-Sa'di says it is well known that the second is better. The verse itself leaves the listener to say it. The reflections on 27:90 and 39:24 set this same question beside their own verses.",
+            "bn": "কিসের ভয় নেই, তাফসীরকারেরা তা বলে দেন। তাবারী, সা'দী ও মুয়াসসার তিন জায়গাতেই আছে: আল্লাহর শাস্তি থেকে সে নিরাপদ। শেষের দুই জায়গায় আরও আছে, সে তাঁর সওয়াবের হকদার। দুজন তাফসীরকার প্রশ্নের জবাবও সরাসরি দিয়ে দেন। ইবন কাসীর ঘুরিয়ে বলেন, এ আর ও কি সমান? নিজেই জবাব দেন, সমান নয়। সা'দী বলেন, দ্বিতীয়জনই যে ভালো, তা জানা কথা। আয়াত নিজে উত্তরটা মুখে আনার ভার শ্রোতার উপর রাখে। ২৭:৯০ ও ৩৯:২৪ আয়াতের আলোচনায় এই প্রশ্নই সেই আয়াতগুলোর পাশে রাখা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Names Then, No Names Now",
+          "bn": "নাম তখনকার, এখনকার কারও নয়"
+        },
+        "p": [
+          {
+            "en": "Some reports tie the question to particular people. Al-Baghawi and al-Qurtubi relay from Muqatil an occasion of revelation about one opponent of the Prophet ﷺ. Both also list suggestions for who it is that comes secure, and al-Qurtubi's longer list runs from the Prophet ﷺ and some of his Companions to the believers as a whole. Neither book gives a chain for any of this, so only the topic is mentioned here and the names are left out. Ibn Bahr, also in al-Qurtubi, keeps it general: the disbeliever is thrown, the believer comes secure. At-Tabari gives no name.",
+            "bn": "কিছু বর্ণনায় প্রশ্নটাকে নির্দিষ্ট মানুষের সঙ্গে জোড়া হয়েছে। বাগাভী ও কুরতুবী মুকাতিল থেকে নাযিলের একটি উপলক্ষ আনেন, যা নবী ﷺ-এর এক বিরোধীকে নিয়ে। নিরাপদ হয়ে কে আসবেন, তা নিয়েও দুজনেই কয়েকটি মত জানান। কুরতুবীর তালিকাটা বেশি লম্বা, তাতে নবী ﷺ ও তাঁর কয়েকজন সাহাবী থেকে শুরু করে সব মুমিনের কথাই আছে। এসবের কোনো সনদ এ দুই কিতাবে নেই। তাই এখানে শুধু বিষয়টুকু বলা হলো, নামগুলো বাদ রাখা হলো। কুরতুবীর কাছেই ইবন বাহর কথাটাকে ব্যাপক রাখেন: ফেলা হবে কাফিরকে, নিরাপদে আসবে মুমিন। তাবারী কারও নাম নেন না।"
+          },
+          {
+            "en": "Whichever answer a reader follows, the names belong to that time. The verse describes people who turned away from Allah's verses, and what they will meet when they come to Him. It licenses nothing against any living person or community, and it hands nobody a label to fix on someone else. The knowledge it speaks of is Allah's: they are not hidden from Us, it says, and it does not ask the listener to find them. None of the commentaries read here attaches a hadith to the verse.",
+            "bn": "যে উত্তরই নেওয়া হোক, নামগুলো সেই সময়ের। আয়াত বর্ণনা করে তাদের কথা, যারা আল্লাহর আয়াত থেকে মুখ ফিরিয়েছিল, আর তাঁর কাছে এলে তারা কী পাবে। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। অন্যের গায়ে এঁটে দেওয়ার মতো কোনো তকমাও এ আয়াত কারও হাতে তুলে দেয় না। যে জানার কথা এখানে আছে, তা আল্লাহর। বলা হয়েছে, তারা আমার কাছ থেকে লুকানো নয়। তাদের খুঁজে বের করতে শ্রোতাকে বলা হয়নি। এখানে দেখা তাফসীরগুলোর কোনোটিই আয়াতটির সঙ্গে কোনো হাদীস যুক্ত করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Order With a Warning Inside",
+          "bn": "আদেশের সুরে সাবধানবাণী"
+        },
+        "p": [
+          {
+            "en": "I'malu ma shi'tum: do what you will. Heard alone, it could sound like leave. No commentator read here takes it that way. Mujahid called it a threat, and Ibn Kathir names ad-Dahhak and 'Ata' al-Khurasani with him. At-Tabari says it is a threat from Allah that has come out in the form of a command. Al-Qurtubi explains the order of the sentences: now that you know the two are not equal, repayment is something you cannot avoid. The reflections on 17:64, 18:29 and 39:15 show other commands that work this way.",
+            "bn": "ই'মালূ মা শি'তুম: তোমরা যা চাও করো। আলাদা করে শুনলে অনুমতি মনে হতে পারে। এখানে দেখা কোনো তাফসীরকার তা মনে করেননি। মুজাহিদ একে বলেছেন হুমকি। ইবন কাসীর তাঁর সঙ্গে দাহহাক ও আতা আল-খুরাসানীর নামও নেন। তাবারী বলেন, এ আল্লাহর পক্ষ থেকে হুমকি, যা এসেছে আদেশের চেহারায়। কুরতুবী বাক্যের ক্রমটা বুঝিয়ে দেন: দুজন যে সমান নয় তা তোমরা জেনে গেছ, এখন প্রতিফল এড়ানোর উপায় নেই। এভাবে বলা আরও আদেশের কথা আছে ১৭:৬৪, ১৮:২৯ ও ৩৯:১৫ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "To whom is it said? Al-Muyassar addresses it to those who deviate: do, you deviators, what you will. Ibn Kathir calls it a threat to the disbelievers, yet explains it as whatever you do of good or evil. As-Sa'di opens it widest. Truth has been made clear from falsehood, he says, and the road that saves from the road that destroys. So if you wish, take the road of right guidance, which leads to your Lord's pleasure and His Garden; and if you wish, take the road of error, which angers your Lord and leads to the home of misery.",
+            "bn": "কথাটা কাকে বলা? মুয়াসসারে সম্বোধন ইলহাদকারীদের: তোমরা যারা বাঁকা পথ ধরেছ, যা চাও করো। ইবন কাসীর একে বলেন কাফিরদের প্রতি হুমকি, তবে ব্যাখ্যা করেন এভাবে: ভালো বা মন্দ যা-ই করো। সা'দীর কাছে কথাটা সবচেয়ে খোলা। তিনি বলেন, সত্য আর মিথ্যা আলাদা হয়ে গেছে, বাঁচার পথ আর ধ্বংসের পথও। এবার চাইলে হিদায়াতের পথে চলো, যা পৌঁছায় তোমাদের রবের সন্তুষ্টি ও তাঁর জান্নাতে। চাইলে গোমরাহির পথে চলো, যা তোমাদের রবকে অসন্তুষ্ট করে আর পৌঁছায় দুর্ভাগ্যের ঘরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Safety Still Within Reach",
+          "bn": "নিরাপত্তা এখনো নাগালে"
+        },
+        "p": [
+          {
+            "en": "After setting the two side by side, at-Tabari turns to the first and says of this disbeliever that if he believes in Allah's verses and follows what Allah commands and forbids, Allah will make him secure on the Day of Resurrection from the punishment He warned him of. Whoever comes secure, he says, is so because of his belief in Allah. So the question in the verse is put to people who can still change which half of it describes them.",
+            "bn": "দুজনকে পাশাপাশি রাখার পর তাবারী প্রথমজনের দিকে ফেরেন। বলেন, এই কাফির যদি আল্লাহর আয়াতে ঈমান আনে, তাঁর আদেশ-নিষেধ মেনে চলে, তবে যে শাস্তির ব্যাপারে তিনি তাকে সাবধান করেছেন, কিয়ামতের দিন তা থেকে তাকে নিরাপদ রাখবেন। আর নিরাপদ হয়ে যে আসে, তাঁর কথায়, সে নিরাপদ আল্লাহর উপর ঈমানের কারণে। তার মানে প্রশ্নটা এমন মানুষদের সামনে রাখা, যারা এখনো প্রথম অংশ থেকে দ্বিতীয় অংশে সরে আসতে পারে।"
+          },
+          {
+            "en": "The last words hold the whole verse together: innahu bima ta'maluna basir, He sees what you do. At-Tabari turns them to all people: Allah has full knowledge of your deeds, O people, and nothing of them is hidden from Him. Al-Baghawi draws the result: He knows, so He will repay you for it. The verse began with some who were not hidden and ends with everyone seen. As-Sa'di says He repays you according to your states and your deeds, which will be a warning to some and a relief to others.",
+            "bn": "শেষ কথাটা গোটা আয়াতকে ধরে রাখে: ইন্নাহূ বিমা তা'মালূনা বাসীর, তোমরা যা করো তিনি তা দেখেন। তাবারী কথাটা ফেরান সব মানুষের দিকে: হে মানুষ, তোমাদের কাজের পুরো খবর আল্লাহর কাছে আছে, তার কিছুই তাঁর কাছে গোপন নয়। বাগাভী ফলটা বলে দেন: তিনি জানেন, তাই এর প্রতিফল দেবেন। আয়াত শুরু হয়েছিল কিছু মানুষকে নিয়ে, যারা লুকানো নয়। শেষ হলো এ কথায় যে সবাইকে তিনি দেখেন। সা'দী বলেন, তিনি প্রতিফল দেন তোমাদের অবস্থা ও আমল অনুযায়ী। কারও কাছে এ কথা সতর্কবাণী, কারও কাছে স্বস্তি।"
+          },
+          {
+            "en": "That leaves something to do with the verse besides wondering whom it meant. When the Qur'an is recited near me, do I go quiet, or talk over it? When a verse asks for something I would rather not give, do I start looking for a way round it? Nobody else may ever know the answer, and the verse has already said who does. The same seeing covers what is done right and never noticed: a recitation listened to, an order followed when no one was there. Belief and obedience, in at-Tabari's account, are how a person comes to that Day secure.",
+            "bn": "তাই আয়াতটি কাকে নিয়ে, তা ভাবা ছাড়াও পাঠকের করার কিছু আছে। কাছে কুরআন তিলাওয়াত হলে আমি কি চুপ করি, নাকি তার উপর দিয়ে কথা বলে যাই? কোনো আয়াত যখন এমন কিছু চায় যা দিতে মন চায় না, আমি কি তখন পাশ কাটানোর রাস্তা খুঁজি? উত্তরটা আর কেউ হয়তো কখনো জানবে না। কে জানেন, আয়াত তা আগেই বলে দিয়েছে। সেই দেখার মধ্যে আছে চোখে না পড়া ভালো কাজও: মন দিয়ে শোনা একটি তিলাওয়াত, কেউ না থাকতেও মেনে চলা একটি আদেশ। তাবারীর ব্যাখ্যায় ঈমান আর আনুগত্য নিয়েই মানুষ সেদিন নিরাপদ হয়ে আসে।"
+          }
+        ]
+      }
+    ]
+  },
   "41:42": {
     "sections": [
       {

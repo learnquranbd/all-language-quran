@@ -64873,6 +64873,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Live as someone who belongs to Allah: worship Him alone, hold what you have as His, and let the warnings of His Book turn you to yourself first.",
     "lessonBn": "আল্লাহর মালিকানার মানুষ হয়ে বাঁচুন: ইবাদত করুন শুধু তাঁর, হাতে যা আছে তা তাঁরই জিনিস বলে রাখুন, আর তাঁর কিতাবের সাবধানবাণী শুনে আগে নিজের দিকে তাকান।"
+  },
+  "41:40": {
+    "reflectionEn": "Two people reach the same Day. One is thrown into the Fire. The other simply arrives, and is safe. The verse asks which of them is better, and nobody needs help with the answer. What it says first is harder to sit with: those who lean away from Allah's verses are not hidden from Him. Some lean away loudly, with mockery and noise. Some do it so quietly that no one notices. Then come the words, do what you will, and they are a warning, not leave. He sees what I do. The sight that misses no one who turns away also sees every small yes that nobody thanked me for. The way to arriving safe is still open, and today I am walking towards one of those two.",
+    "reflectionBn": "একই দিনে দুজন এসে পৌঁছায়। একজনকে আগুনে ছুড়ে ফেলা হয়। অন্যজন শুধু আসে, আর সে নিরাপদ। আয়াত জিজ্ঞেস করে, দুজনের মধ্যে কে ভালো? উত্তর দিতে কারও সাহায্য লাগে না। কঠিন হলো এর আগের কথাটা: আল্লাহর আয়াত থেকে যারা হেলে যায়, তারা তাঁর কাছ থেকে লুকানো নয়। কেউ হেলে যায় শব্দ করে, ঠাট্টা আর হইচই নিয়ে। কেউ যায় এত চুপচাপ যে কেউ টেরই পায় না। তারপর আসে, তোমরা যা চাও করো। এ অনুমতি নয়, সতর্কবাণী। আমি যা করি, তিনি দেখেন। যে দেখা থেকে মুখ ফেরানো কেউ বাদ পড়ে না, সেই দেখায় ধরা থাকে আমার ছোট ছোট সাড়াও, যার জন্য কেউ ধন্যবাদ দেয়নি। নিরাপদে পৌঁছানোর পথ এখনো খোলা। আর আজও আমি ওই দুজনের কোনো একজনের দিকেই হাঁটছি।",
+    "pointsEn": [
+      "When the Qur'an is being recited near me, do I go quiet and listen, or carry on talking over it?",
+      "Which verse do I keep stepping around because I already know what it would ask of me?",
+      "What have I managed to hide from everyone about my faith, and what changes when I remember that it was never hidden from Allah?",
+      "If do what you will were said to me today, which of my plans would I drop at once?",
+      "What one act of obedience can I do this week that nobody but Allah will see?"
+    ],
+    "pointsBn": [
+      "কাছে কুরআন তিলাওয়াত হলে আমি কি চুপ করে শুনি, নাকি তার উপর দিয়েই কথা চালিয়ে যাই?",
+      "কোন আয়াতটা আমি বারবার পাশ কাটিয়ে যাই, কারণ সে আমার কাছে কী চাইবে তা আগে থেকেই জানি?",
+      "নিজের ঈমানের কোন দিকটা আমি সবার কাছ থেকে লুকিয়ে রাখতে পেরেছি? আল্লাহর কাছে তা কখনোই লুকানো ছিল না, এ কথা মনে পড়লে কী বদলায়?",
+      "তোমরা যা চাও করো, কথাটা আজ আমাকে বলা হলে কোন পরিকল্পনাটা আমি তখনই বাদ দিতাম?",
+      "এ সপ্তাহে আল্লাহর আনুগত্যের এমন কোন কাজটা করতে পারি, যা তিনি ছাড়া আর কেউ দেখবে না?"
+    ],
+    "lessonEn": "How you treat Allah's verses is never hidden from Him, so meet them now with belief and obedience, and hope to come before Him secure on the Day of Resurrection.",
+    "lessonBn": "আল্লাহর আয়াতের সঙ্গে আপনি কেমন আচরণ করেন, তা তাঁর কাছে কখনো গোপন থাকে না। তাই এখনই ঈমান ও আনুগত্য নিয়ে আয়াতের সামনে দাঁড়ান, আর আশা রাখুন কিয়ামতের দিন নিরাপদ হয়ে তাঁর কাছে আসার।"
   }
 };
 
