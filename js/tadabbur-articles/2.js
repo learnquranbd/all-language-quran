@@ -1387,6 +1387,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:20": {
+    "sections": [
+      {
+        "h": {
+          "en": "Now the Eyes Are in Danger",
+          "bn": "এবার বিপদ চোখের"
+        },
+        "p": [
+          {
+            "en": "The storm that opened in 2:19 has not passed. There the danger came through the ears, and the people caught in it pushed their fingers into them. Here it comes through the eyes: yakadu al-barqu yakhtafu absarahum, the lightning almost snatches away their sight. Then the verse watches their feet. Each time it shines for them they walk in it, and when it goes dark over them they stand.",
+            "bn": "২:১৯ আয়াতে যে ঝড় শুরু হয়েছিল, তা এখনো থামেনি। সেখানে বিপদ এসেছিল কানের পথে, আর ঝড়ে আটকে পড়া লোকেরা কানে আঙুল গুঁজে দিয়েছিল। এখানে বিপদ আসে চোখের পথে: ইয়াকাদুল বারকু ইয়াখতাফু আবসারাহুম, বিদ্যুৎ তাদের দৃষ্টি প্রায় কেড়ে নেয়। এরপর আয়াতটি তাকায় তাদের পায়ের দিকে। যখনই আলো হয়, তারা সেই আলোয় হাঁটে। আর আঁধার নামলে দাঁড়িয়ে পড়ে।"
+          },
+          {
+            "en": "After the scene come two sentences outside it: what Allah could have taken had He willed, and a statement of His power. With them a long portrait ends. Al-Qurtubi counts twenty verses to this point by the Kufan numbering: four describing the believers, two mentioning the disbelievers, and the rest about the hypocrites. What each part of the storm stands for is told on the page for 2:19; this page stays with the flash and the footsteps.",
+            "bn": "দৃশ্যের পর আসে ছবির বাইরের দুটি বাক্য: আল্লাহ চাইলে কী কেড়ে নিতে পারতেন, আর তাঁর ক্ষমতার ঘোষণা। এখানেই শেষ হয় দীর্ঘ এক বর্ণনা। কুরতুবী কুফার গণনারীতি ধরে হিসাব দেন, এ পর্যন্ত বিশটি আয়াত। চারটি মুমিনদের গুণ নিয়ে, দুটি কাফিরদের নিয়ে, বাকিগুলো মুনাফিকদের নিয়ে। ঝড়ের কোন অংশ কিসের প্রতীক, সে আলোচনা আছে ২:১৯ আয়াতের পাতায়। এ পাতা থাকবে বিদ্যুতের ঝলক আর পায়ের কদম নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Close, Yet It Never Happened",
+          "bn": "ঘটতে ঘটতেও যা ঘটেনি"
+        },
+        "p": [
+          {
+            "en": "Yakadu means it comes close. Al-Qurtubi and al-Baghawi give the same rule: kada is said when something was near and was not done. The Arabs say that the ostrich almost flies and that the bridegroom is almost a prince. Al-Qurtubi adds that the verb is better without the particle an after it, since that particle turns speech towards the future while kada describes nearness now. He compares 24:43, where the gleam of the lightning almost takes away the sight.",
+            "bn": "ইয়াকাদু মানে ঘটার কাছাকাছি চলে আসা। কুরতুবী ও বাগাভী একই নিয়ম বলেন: কাজটা কাছে এসেছিল, কিন্তু ঘটেনি, এমন জায়গায় 'কাদা' বসে। আরবরা বলে, উটপাখি প্রায় উড়েই যায়, বর তো প্রায় আমীরই হয়ে গেছে। কুরতুবী আরও বলেন, এ ক্রিয়ার পরে 'আন' না বসানোই ভালো। 'আন' কথাকে ভবিষ্যতের দিকে নিয়ে যায়, অথচ 'কাদা' বলে এখনকার নৈকট্যের কথা। তুলনায় তিনি আনেন ২৪:৪৩, যেখানে বিদ্যুতের ঝলক দৃষ্টি প্রায় কেড়ে নেয়।"
+          },
+          {
+            "en": "Yakhtafu is the snatching. At-Tabari glosses khatf as stripping a thing away, and says the hook that lifts a bucket from a well is called khuttaf because it snatches whatever catches on it. Al-Qurtubi calls it taking with speed, and says a bird is named khuttaf for its quickness. At-Tabari also carries a report from Ibn Abbas (RA), through ad-Dahhak, on the whole phrase: it snatches at their sight and has not yet done so.",
+            "bn": "ইয়াখতাফু হলো ছিনিয়ে নেওয়া। তাবারী খাতফের অর্থ করেন কেড়ে নেওয়া। তিনি বলেন, কুয়া থেকে বালতি তোলার আংটাকে খুত্তাফ বলা হয়, কারণ যা কিছু তাতে আটকায় তা-ই সে টেনে নেয়। কুরতুবী বলেন, এর অর্থ দ্রুত নিয়ে নেওয়া। দ্রুতগতির জন্য এক পাখির নামও খুত্তাফ। পুরো কথাটা নিয়ে তাবারী দাহহাকের সূত্রে ইবন আব্বাস (রাঃ) থেকে একটি বর্ণনাও আনেন: বিদ্যুৎ তাদের দৃষ্টি ছিনিয়ে নিতে যায়, তবে এখনো নেয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Is It That Dazzles?",
+          "bn": "চোখ ধাঁধায় কিসের আলো"
+        },
+        "p": [
+          {
+            "en": "If the lightning is a picture, what nearly blinds them? At-Tabari reads it as the confession they showed with their tongues, in Allah, His Messenger ﷺ and what he brought: the brilliance of the flash is a likeness for the light of that confession. Reports from Ibn Abbas (RA) in Ibn Kathir look elsewhere. Through Ibn Ishaq's chain, it is the intensity of the light of the truth. Through Ali ibn Abi Talha, the clear verses of the Qur'an come close to pointing out the hypocrites' hidden faults.",
+            "bn": "বিদ্যুৎ যদি উপমা হয়, তবে তাদের চোখ প্রায় অন্ধ করে দেয় কোন জিনিস? তাবারীর মতে তা হলো মুখে প্রকাশ করা স্বীকারোক্তি: আল্লাহর উপর, তাঁর রাসূল ﷺ-এর উপর আর তিনি যা এনেছেন তার উপর ঈমানের দাবি। বিদ্যুতের তীব্র আলো সেই স্বীকারোক্তির আলোর উপমা। ইবন কাসীরে ইবন আব্বাস (রাঃ)-এর বর্ণনাগুলো তাকায় অন্য দিকে। ইবন ইসহাকের সূত্রে: এটা সত্যের আলোর তীব্রতা। আলী ইবন আবী তালহার সূত্রে: কুরআনের সুস্পষ্ট আয়াতগুলো মুনাফিকদের গোপন দোষ প্রায় দেখিয়েই দেয়।"
+          },
+          {
+            "en": "Al-Qurtubi keeps two possibilities open. Whoever takes the lightning as a picture of fear will read: their dread of what may come down on them almost takes their sight. Whoever takes it as the clear teaching in the Qur'an will read: so much clarity reached them that it overwhelmed them. Al-Baghawi says the Qur'an dazzles their hearts. Ibn Kathir finds a cause on each side of the flash: its own force and strength, and the weakness of their insight, which does not hold steady for faith.",
+            "bn": "কুরতুবী দুটি সম্ভাবনাই খোলা রাখেন। যিনি বিদ্যুৎকে ভয়ের ছবি ধরেন, তাঁর পাঠে অর্থ দাঁড়ায়: তাদের উপর কী নেমে আসে, সেই আতঙ্কেই তাদের দৃষ্টি প্রায় চলে যায়। আর যিনি একে কুরআনের স্পষ্ট বয়ানের ছবি ধরেন, তাঁর পাঠে: এত স্পষ্ট কথা তাদের কাছে এসেছে যে তারা দিশেহারা হয়ে গেছে। বাগাভী বলেন, কুরআন তাদের অন্তর ধাঁধিয়ে দেয়। ইবন কাসীর কারণ দেখেন দুই দিকেই। এক দিকে বিদ্যুতের নিজের তীব্রতা ও শক্তি, অন্য দিকে তাদের অন্তর্দৃষ্টির দুর্বলতা, যা ঈমানের উপর স্থির থাকে না।"
+          },
+          {
+            "en": "The narrations Ibn Kathir brings here concern light on the Day, kinds of hearts and the traits of hypocrisy; none is reported as an explanation of this lightning. The verb itself does stand in a general hadith about prayer. Muslim records (429) from Abu Hurayrah (RA) that the Messenger of Allah ﷺ said: \"People should avoid lifting their eyes towards the sky while supplicating in prayer, otherwise their eyes would be snatched away.\" It is not attached to the verse and is placed here only for the word khatf.",
+            "bn": "ইবন কাসীর এখানে যে বর্ণনাগুলো আনেন, সেগুলো কিয়ামতের দিনের নূর, নানা রকম অন্তর আর মুনাফিকির স্বভাব নিয়ে। এই বিদ্যুতের ব্যাখ্যা হিসেবে কোনোটিই বর্ণিত হয়নি। তবে ক্রিয়াটি পাওয়া যায় নামায নিয়ে এক সাধারণ হাদীসে। মুসলিম (৪২৯) আবু হুরাইরা (রাঃ) থেকে বর্ণনা করেন, রাসূলুল্লাহ ﷺ বলেছেন: \"নামাযে দুআর সময় আকাশের দিকে চোখ তোলা থেকে লোকেরা যেন অবশ্যই বিরত থাকে, নইলে তাদের চোখ ছিনিয়ে নেওয়া হবে।\" হাদীসটি এ আয়াতের সঙ্গে যুক্ত নয়, এখানে আনা হলো শুধু খাতফ শব্দটির জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Steps as Long as the Flash",
+          "bn": "যতক্ষণ ঝলক, ততক্ষণ কদম"
+        },
+        "p": [
+          {
+            "en": "Kullama ada'a lahum mashaw fihi: each time it shines for them, they walk in it. Al-Baghawi explains that kullama is a tool of repetition, whenever, so the scene happens again and again. What does the lightning light up? Al-Qurtubi gives al-Mubarrad's view that an object is left unsaid, the road. In it, for at-Tabari, means in the light of the lightning.",
+            "bn": "কুল্লামা আদাআ লাহুম মাশাও ফীহ: যখনই তাদের জন্য আলো হয়, তারা তাতে হাঁটে। বাগাভী বলেন, কুল্লামা বারবার ঘটা বোঝায়, অর্থাৎ যখন যখন। দৃশ্যটা তাই বারবার ঘুরে আসে। বিদ্যুৎ আলোকিত করে কী? কুরতুবী মুবাররাদের মত আনেন: এখানে একটি শব্দ উহ্য আছে, আর তা হলো পথ। তাবারীর কাছে 'তাতে' মানে বিদ্যুতের আলোতে।"
+          },
+          {
+            "en": "Wa-idha azlama alayhim qamu: and when it goes dark over them, they stand. At-Tabari draws a traveller in the darkness of night and of the downpour. A flash lets him see his way; then its light fades and he halts, confused on his road, not knowing which way it runs. As-Sa'di and al-Baghawi both gloss qamu as they stopped, al-Baghawi adding bewildered. The verse gives them no lamp to carry. Their walking lasts as long as the flash does.",
+            "bn": "ওয়া ইযা আযলামা আলাইহিম কামূ: আর যখন তাদের উপর আঁধার নামে, তারা দাঁড়িয়ে যায়। তাবারী এক পথিকের ছবি আঁকেন, যে রাতের আঁধার আর বর্ষণের আঁধারে পথ চলছে। বিদ্যুৎ চমকালে সে পথ দেখতে পায়। আলো মিলিয়ে গেলে সে থেমে যায়, পথের মাঝে দিশেহারা, কোন দিকে যাবে জানে না। সা'দী ও বাগাভী দুজনেই কামূ-র অর্থ করেন, তারা থেমে গেল। বাগাভী যোগ করেন, হতভম্ব হয়ে। আয়াতে তাদের হাতে কোনো প্রদীপ নেই। ঝলক যতক্ষণ, হাঁটাও ততক্ষণ।"
+          },
+          {
+            "en": "As-Sa'di marks where the picture and the people part. When the hypocrites heard the Qur'an, its commands and prohibitions, its promise and threat, they turned from it as far as they could, disliking it as the man in the downpour dislikes the thunder he hears. For that man, he says, safety is possible. For the hypocrites, where would safety come from, when Allah surrounds them in power and knowledge? They cannot slip past Him.",
+            "bn": "ছবি আর মানুষের মধ্যে তফাতটা কোথায়, সা'দী তা ধরিয়ে দেন। মুনাফিকরা যখন কুরআন শুনত, তার আদেশ-নিষেধ, ওয়াদা আর হুমকি, তখন সাধ্যমতো মুখ ফিরিয়ে নিত। ঝড়ে পড়া লোকটি যেমন কানে আসা বজ্রের শব্দ অপছন্দ করে, তারাও তেমনি তা অপছন্দ করত। সা'দী বলেন, সেই লোকটির পক্ষে তবু নিরাপদ থাকা সম্ভব। কিন্তু মুনাফিকদের নিরাপত্তা আসবে কোথা থেকে, যখন আল্লাহ ক্ষমতা ও জ্ঞান দিয়ে তাদের ঘিরে আছেন? তারা তাঁর হাত এড়াতে পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Set Them Walking",
+          "bn": "কী দেখে তারা হাঁটত"
+        },
+        "p": [
+          {
+            "en": "The commentators differ over what lit the way. At-Tabari answers with worldly things: victory over enemies, spoils, conquests, wealth, and safety for body, family and children. When they saw these in Islam they held to it. When Allah tried the believers with hardship, a failed campaign or a loss, they stayed in their hypocrisy. Ali ibn Abi Talha's report from Ibn Abbas (RA) runs close to this: whatever reached them of Islam's honour reassured them, and when a setback struck Islam they stood, ready to return to disbelief.",
+            "bn": "কোন আলোয় তারা হাঁটত, এ নিয়ে তাফসীরকারদের মত আলাদা। তাবারীর জবাব দুনিয়ার লাভ: শত্রুর উপর বিজয়, গনীমত, একের পর এক এলাকা জয়, সম্পদ, শরীর ও পরিবার-সন্তানের নিরাপত্তা। ইসলামে এসব দেখলে তারা তা ধরে থাকত। আর আল্লাহ যখন মুমিনদের কষ্ট, অভিযানে ব্যর্থতা বা ক্ষতি দিয়ে পরীক্ষা করতেন, তখন তারা নিজেদের নিফাকেই পড়ে থাকত। আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ)-এর বর্ণনা এর কাছাকাছি: ইসলামের সম্মানের ভাগ পেলে তারা নিশ্চিন্ত হতো, আর ইসলামের উপর বিপদ এলে দাঁড়িয়ে পড়ত, কুফরে ফিরে যাওয়ার জন্য।"
+          },
+          {
+            "en": "Others place the light in the truth itself. Through Ibn Ishaq's chain, Ibn Abbas (RA) says they know the truth and speak it, and are upright while they speak it; when they fall back into disbelief, they stand bewildered. Ibn Kathir reports the same from Abu al-Aliya, al-Hasan al-Basri, Qatada and others, and calls it the sounder and clearer view. Al-Qurtubi relays from Ibn Abbas (RA) that they were at ease with the Qur'an when its proofs appeared, and held to their hypocrisy when something came down that they were blind to or that laid a duty on them.",
+            "bn": "অন্যরা আলোটা খোঁজেন সত্যের ভেতরেই। ইবন ইসহাকের সূত্রে ইবন আব্বাস (রাঃ) বলেন, তারা সত্য চেনে, মুখে তা বলেও, আর যতক্ষণ বলে ততক্ষণ সোজা পথে থাকে। তারপর কুফরে ফিরে গেলে দিশেহারা হয়ে দাঁড়িয়ে পড়ে। ইবন কাসীর আবুল আলিয়া, হাসান বাসরী, কাতাদা ও আরও কয়েকজন থেকেও একই কথা আনেন, আর একেই বলেন বেশি সঠিক ও স্পষ্ট। কুরতুবী ইবন আব্বাস (রাঃ) থেকে আনেন: কুরআনের প্রমাণ সামনে এলে তারা স্বস্তি নিয়ে সঙ্গে চলত। আর এমন কিছু নাযিল হলে নিফাকেই অটল থাকত, যা তাদের চোখে ধরা দিত না কিংবা তাদের উপর কোনো দায়িত্ব চাপাত।"
+          },
+          {
+            "en": "Al-Qurtubi also gives a homelier wording, from Ibn Mas'ud (RA) and Qatada. When their crops and herds did well, they said: the religion of Muhammad is a blessed religion. When a calamity struck, they were angry and stayed in their hypocrisy. An-Nahhas called this a good view and cited 22:11, about whoever worships Allah on an edge; at-Tabari, al-Baghawi and Ibn Kathir bring that verse here too. Al-Bukhari's report from Ibn Abbas (4742), of men who judged the religion by such gains, is quoted on the page for 22:11.",
+            "bn": "ইবন মাসউদ (রাঃ) ও কাতাদা থেকে কুরতুবী আরও ঘরোয়া এক বর্ণনা দেন। ফসল আর গবাদি পশু ভালো হলে তারা বলত, মুহাম্মাদের দ্বীন বরকতময় দ্বীন। বিপদ এলে রাগ করত, আর নিজেদের নিফাকেই থেকে যেত। নাহহাস এ মতকে ভালো বলেছেন, আর প্রমাণ দিয়েছেন ২২:১১ থেকে, যেখানে আছে কিনারায় দাঁড়িয়ে আল্লাহর ইবাদত করা মানুষের কথা। তাবারী, বাগাভী ও ইবন কাসীরও এখানে সে আয়াত আনেন। এমন লাভ-লোকসান দিয়ে দ্বীন মাপা লোকদের নিয়ে ইবন আব্বাস (রাঃ) থেকে বুখারীর বর্ণনা (৪৭৪২) উদ্ধৃত আছে ২২:১১ আয়াতের পাতায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Taking He Withheld",
+          "bn": "যা তিনি কেড়ে নেননি"
+        },
+        "p": [
+          {
+            "en": "Wa-law sha'a Allahu la-dhahaba bi-sam'ihim wa-absarihim: and had Allah willed, He would have taken away their hearing and their sight. In 2:17 the same expression, dhahaba bi, told of a light that was taken. Here it stands behind an if, and the thing has not been done. The Muyassar gives the reason in a clause: were it not for the respite Allah gives them, He would have stripped them of both, and He is able to do it at any time.",
+            "bn": "ওয়া লাও শাআল্লাহু লাযাহাবা বিসামইহিম ওয়া আবসারিহিম: আল্লাহ চাইলে তাদের শোনার ও দেখার শক্তি নিয়ে নিতেন। ২:১৭ আয়াতে একই প্রকাশভঙ্গি, যাহাবা বি, এসেছিল এমন এক আলোর কথায় যা কেড়ে নেওয়া হয়েছে। এখানে তা দাঁড়িয়ে আছে 'যদি'-র আড়ালে, কাজটা ঘটেনি। কারণটা মুয়াসসার এক কথায় বলে দেয়: আল্লাহ যদি তাদের অবকাশ না দিতেন, তবে দুটোই কেড়ে নিতেন। আর তা তিনি যেকোনো সময় করতে পারেন।"
+          },
+          {
+            "en": "Why these two senses? At-Tabari: because both have just been mentioned, the ears in 2:19 and the eyes here. Al-Qurtubi says the same, or else that they are the noblest things in a person. The verse puts hearing in the singular and sight in the plural. Some grammarians of Basra, at-Tabari relays, say the singular carries a plural sense, as in 14:43 and 54:45; for him, either word could correctly have gone either way.",
+            "bn": "এই দুটি শক্তির কথাই কেন? তাবারীর জবাব: একটু আগেই দুটোর কথা এসেছে, কান ২:১৯ আয়াতে, আর চোখ এখানে। কুরতুবীও তা-ই বলেন, কিংবা কারণ এই যে মানুষের মধ্যে এ দুটিই সবচেয়ে সম্মানের। আয়াতে শোনার শব্দটি একবচন, দেখার শব্দটি বহুবচন। তাবারী বসরার কিছু ব্যাকরণবিদের কথা আনেন: শব্দে একবচন হলেও অর্থে তা বহুবচন, যেমন ১৪:৪৩ ও ৫৪:৪৫ আয়াতে। তাঁর নিজের কথা, দুটি শব্দের যেকোনোটি যেকোনোভাবে এলেও ভাষা শুদ্ধ থাকত।"
+          },
+          {
+            "en": "What would have gone? As-Sa'di says the bodily senses, since they were already deaf and blind in meaning. Al-Baghawi says the outward ones, as the inward had gone already, and records another view: the honour and safety they had gained, which served them like hearing and sight. Ibn Abbas (RA), through Ibn Ishaq, names the cause: they left the truth after knowing it. Yet the threat leaves a door. At-Tabari says Allah warned them so that they would fear His might and hurry to Him in repentance.",
+            "bn": "কেড়ে নেওয়া হলে কী যেত? সা'দী বলেন, শরীরের শ্রবণ ও দৃষ্টি, কারণ অর্থের দিক থেকে তারা আগেই বধির ও অন্ধ। বাগাভীর মতে বাইরের শক্তি, ভেতরেরটা তো আগেই গেছে। আরেকটি মতও তিনি উল্লেখ করেন: যে সম্মান আর নিরাপত্তা তারা পেয়েছিল, যা তাদের কাছে শ্রবণ ও দৃষ্টির মতোই। কারণটা বলেন ইবন আব্বাস (রাঃ), ইবন ইসহাকের সূত্রে: সত্য চেনার পর তারা তা ছেড়ে দিয়েছে। তবু হুমকির ভেতরে একটা দরজা খোলা থাকে। তাবারী বলেন, আল্লাহ তাদের সাবধান করেছেন, যাতে তারা তাঁর শাস্তিকে ভয় করে আর তওবা নিয়ে দ্রুত তাঁর কাছে ফেরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why It Closes on Power",
+          "bn": "শেষ কথাটা কেন ক্ষমতার"
+        },
+        "p": [
+          {
+            "en": "Inna Allaha ala kulli shay'in qadir: Allah has power over all things. Why this name here? At-Tabari answers that Allah had warned the hypocrites of His might, and told them that He surrounds them and can take away their hearing and sight. Al-Qurtubi says much the same: a threat had just been spoken, so power suited it. Ibn Abbas (RA), in Ibn Kathir, hears both directions in the words: Allah is able to do whatever He wills with His servants, punishment or pardon.",
+            "bn": "ইন্নাল্লাহা আলা কুল্লি শাইইন কাদীর: আল্লাহ সবকিছুর উপর ক্ষমতাবান। এখানে এ নামটিই কেন? তাবারীর জবাব: আল্লাহ মুনাফিকদের তাঁর কঠোর শাস্তির ভয় দেখিয়েছেন, জানিয়েছেন তিনি তাদের ঘিরে আছেন, আর তাদের শোনার ও দেখার শক্তি তিনি নিয়ে নিতে পারেন। কুরতুবীর কথাও মূলত তা-ই: একটু আগে হুমকি এসেছে, তাই ক্ষমতার উল্লেখ এখানে মানানসই। ইবন কাসীরে ইবন আব্বাস (রাঃ) শব্দগুলোর মধ্যে দুই দিকই শোনেন: বান্দাদের নিয়ে আল্লাহ যা চান তা-ই করতে পারেন, শাস্তি হোক বা ক্ষমা।"
+          },
+          {
+            "en": "The word itself is weighed too. At-Tabari glosses qadir by the plain active participle, able, and notes that the form used in the verse adds emphasis. Al-Qurtubi relays both views: az-Zajjaji held this form to be the stronger description, and al-Harawi held the two to be one in meaning. As-Sa'di says what it tells of Him: nothing is beyond Him, and when He wills a thing He does it, with none to prevent or oppose.",
+            "bn": "শব্দটির ওজনও মেপে দেখা হয়েছে। তাবারী কাদীরের অর্থ করেন সাধারণ কর্তৃবাচক শব্দ দিয়ে, সক্ষম, আর মনে করিয়ে দেন যে আয়াতের রূপটিতে জোর বেশি। কুরতুবী দুটি মতই আনেন। যাজ্জাজীর মতে গুণ বোঝাতে এ রূপটি বেশি জোরালো। হারাবীর মতে দুটির অর্থ একই। এতে আল্লাহর কী পরিচয় মেলে, তা বলেন সা'দী: কিছুই তাঁর সাধ্যের বাইরে নয়। তিনি কিছু চাইলে তা করেন, ঠেকানোর বা বিরোধিতা করার কেউ নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Ending in a Prayer",
+          "bn": "একই শেষ কথা, এবার দুআয়"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir carries the picture forward to the Day of Resurrection. People are given light in the measure of their faith. For some it lights a great distance; for some it goes out and shines by turns, so that on the Sirat they walk for a time and stand for a time; and for the sheer hypocrites it is put out altogether. The page for 57:12 gives the saying of Ibn Mas'ud (RA) on how large or small those lights are.",
+            "bn": "ইবন কাসীর ছবিটাকে টেনে নিয়ে যান কিয়ামতের দিনে। মানুষকে নূর দেওয়া হবে ঈমানের মাপে। কারও নূর আলো করবে বহু দূর। কারও নূর একবার নিভবে, আবার জ্বলবে, ফলে সিরাতের উপর সে কখনো হাঁটবে, কখনো দাঁড়িয়ে থাকবে। আর যারা খাঁটি মুনাফিক, তাদের নূর একেবারেই নিভিয়ে দেওয়া হবে। সেই নূর কারটা কত বড় বা ছোট, তা নিয়ে ইবন মাসউদ (রাঃ)-এর কথা আছে ৫৭:১২ আয়াতের পাতায়।"
+          },
+          {
+            "en": "He then quotes 66:8, where the believers say: our Lord, complete our light for us and forgive us; You have power over all things. Ibn Abbas (RA), in the same commentary, describes them as anxious at the sight of the hypocrites' light going out. Set the two verses side by side and they end alike, ala kulli shay'in qadir. Here the words close a warning to people whose light comes and goes; there they close a plea from people who fear for theirs. That comparison is this page's own.",
+            "bn": "এরপর তিনি ৬৬:৮ আয়াত আনেন, যেখানে মুমিনরা বলে: হে আমাদের রব, আমাদের নূর পূর্ণ করে দিন, আমাদের ক্ষমা করুন, আপনি সবকিছুর উপর ক্ষমতাবান। একই তাফসীরে ইবন আব্বাস (রাঃ) বলেন, মুনাফিকদের নূর নিভতে দেখে মুমিনরা শঙ্কিত হয়ে পড়বে। আয়াত দুটি পাশাপাশি রাখুন, শেষ কথা একই: আলা কুল্লি শাইইন কাদীর। এখানে কথাটা শেষ করে এক সতর্কবাণী, যাদের আলো আসে আর যায় তাদের জন্য। সেখানে শেষ করে এক আকুতি, নিজেদের আলো নিয়ে যারা ভয়ে আছে তাদের মুখে। এ তুলনা এই পাতার নিজের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When My Own Road Darkens",
+          "bn": "আমার পথে যখন আঁধার"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes the hypocrites of the Prophet's time ﷺ, whose hearts Allah knew. It licenses nothing against any living person or community, and gives nobody the right to call a struggling or doubting Muslim a hypocrite. Nor is it a verdict on anyone who is deaf or blind. The verse speaks of a taking that Allah did not carry out, and losing hearing or sight is no sign of hypocrisy in anyone.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি নবী ﷺ-এর যুগের মুনাফিকদের বর্ণনা দেয়, যাদের অন্তরের খবর আল্লাহ জানতেন। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। দ্বিধায় থাকা বা কষ্টের সঙ্গে লড়তে থাকা কোনো মুসলিমকে মুনাফিক বলার অধিকারও কাউকে দেয় না। যিনি কানে শোনেন না বা চোখে দেখেন না, তাঁর সম্পর্কেও এটা কোনো রায় নয়। আয়াতে এমন এক কেড়ে নেওয়ার কথা আছে, যা আল্লাহ ঘটাননি। আর শ্রবণ বা দৃষ্টি হারানো কারও মধ্যেই নিফাকের আলামত নয়।"
+          },
+          {
+            "en": "What is left for me is a question about my own feet. When prayer feels sweet and life is kind, walking is easy. On the evening when nothing shines, do I stop until the next flash, or keep to what I already know of the road? The portrait that began in 2:8 ends with the senses still in place. Whoever can hear this verse today, or see it on the page, still has what the warning was given for: time, and a way back.",
+            "bn": "আমার জন্য তাই থাকে নিজের পা নিয়ে একটা প্রশ্ন। নামাযে যখন মন বসে, জীবন যখন সদয়, তখন হাঁটা সহজ। কিন্তু যে সন্ধ্যায় কোথাও কোনো আলো নেই, সেদিন কি পরের ঝলকের অপেক্ষায় থেমে থাকি, নাকি পথের যতটুকু জানি ততটুকু ধরে এগোই? ২:৮ আয়াতে যে বর্ণনা শুরু হয়েছিল, তা শেষ হচ্ছে শ্রবণ আর দৃষ্টি জায়গামতো রেখেই। আজ যে এ আয়াত শুনতে পাচ্ছে, কিংবা পাতায় দেখতে পাচ্ছে, সাবধান করার উদ্দেশ্যটুকু তার হাতে এখনো আছে: সময়, আর ফেরার পথ।"
+          }
+        ]
+      }
+    ]
+  },
   "2:22": {
     "sections": [
       {

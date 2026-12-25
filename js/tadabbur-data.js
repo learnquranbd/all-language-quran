@@ -58653,6 +58653,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Answer the truth while it still reaches you, repent while the mark is small, and never declare another person's heart sealed, because only Allah knows what is in hearts.",
     "lessonBn": "সত্য যতক্ষণ মনে পৌঁছায় ততক্ষণই সাড়া দিন, দাগ ছোট থাকতেই তওবা করুন। আর কারও অন্তরে মোহর পড়েছে বলে রায় দেবেন না, অন্তরের খবর শুধু আল্লাহ জানেন।"
+  },
+  "2:20": {
+    "reflectionEn": "The storm is still overhead, and now it is their eyes that are in danger. Lightning flares so hard it almost takes their sight. For a second the road shows, and they walk. Then the dark closes and they stand where they are. They have no light of their own; they move only when the sky lends them some. The verse draws people of the Prophet's time whose hearts Allah knew, and it hands me nobody to accuse. It asks about my own steps. Do I walk with Allah when faith brings ease, and stop when it costs me something? My hearing and sight are still with me, by His leave. While they are, I can ask Him for a light that stays.",
+    "reflectionBn": "ঝড় এখনো মাথার উপর। এবার বিপদ তাদের চোখের। বিদ্যুৎ এমন জোরে ঝলসে ওঠে যে দৃষ্টি প্রায় কেড়ে নেয়। এক পলকের জন্য পথ দেখা যায়, তারা হাঁটে। আবার আঁধার নামে, আর তারা যেখানে ছিল সেখানেই দাঁড়িয়ে পড়ে। নিজেদের কোনো আলো তাদের নেই। আকাশ যতটুকু আলো দেয়, ততটুকুই তাদের চলা। ছবিটা নবীজির ﷺ যুগের এমন কিছু মানুষের, যাদের অন্তরের খবর আল্লাহ জানতেন। কাউকে দোষ দেওয়ার জন্য এ আয়াত আমার হাতে দেওয়া হয়নি। প্রশ্নটা আমার নিজের চলা নিয়ে। দ্বীনের পথে যখন স্বস্তি মেলে, আমি কি তখনই শুধু হাঁটি? আর কিছু ছাড়তে হলে থেমে যাই? আমার শোনার আর দেখার শক্তি এখনো আছে, তাঁরই ইচ্ছায়। থাকতে থাকতেই তাঁর কাছে এমন আলো চেয়ে নিতে পারি, যা নিভে যায় না।",
+    "pointsEn": [
+      "Which act of worship do I keep up only while life is going well, and drop at the first hard week?",
+      "When was the last time the way looked dark to me, and did I stand still or keep to what I already knew was right?",
+      "Is there a truth that flashed clearly in front of me once, and that I walked by for a few days and then left?",
+      "If my hearing or sight were taken tomorrow, what would I wish I had listened to or read today?",
+      "Do I treat the time Allah is giving me as a chance to turn back, or as a sign that nothing is wrong?"
+    ],
+    "pointsBn": [
+      "কোন ইবাদতটা আমি শুধু ভালো সময়ে ধরে রাখি, আর প্রথম কঠিন সপ্তাহেই ছেড়ে দিই?",
+      "শেষ কবে পথ আমার কাছে অন্ধকার লেগেছিল? তখন কি থেমে গিয়েছিলাম, নাকি যা ঠিক বলে জানতাম তা ধরে রেখেছিলাম?",
+      "এমন কোনো সত্য কি আছে, যা একদিন চোখের সামনে পরিষ্কার হয়ে উঠেছিল, কদিন তা মেনে চলেছি, তারপর ছেড়ে দিয়েছি?",
+      "আগামীকাল যদি আমার শোনার বা দেখার শক্তি চলে যায়, তাহলে আজ কী শুনিনি বা পড়িনি বলে আফসোস করব?",
+      "আল্লাহ যে সময় দিচ্ছেন, তাকে কি আমি ফিরে আসার সুযোগ ভাবি, নাকি ধরে নিই যে আমার সব ঠিকই আছে?"
+    ],
+    "lessonEn": "Keep walking towards Allah when the way looks dark as well as when it shines, and use the hearing and sight He has left you while you still have them.",
+    "lessonBn": "পথ আলোকিত হোক বা অন্ধকার, আল্লাহর দিকে হাঁটা থামাবেন না। তিনি যে শোনার ও দেখার শক্তি আপনার কাছে রেখেছেন, থাকতেই তা কাজে লাগান।"
   }
 };
 
