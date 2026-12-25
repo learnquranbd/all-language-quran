@@ -66687,6 +66687,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The Qur'an does not need your belief; you need the Qur'an. Come to it as someone in need, and let what you already know make you quicker to bow.",
     "lessonBn": "আপনার ঈমান কুরআনের দরকার নেই, কুরআনই আপনার দরকার। নিজের প্রয়োজন নিয়ে এর কাছে আসুন, আর যা আগে থেকে জানেন তা যেন আপনাকে আরও তাড়াতাড়ি নত করে।"
+  },
+  "20:46": {
+    "reflectionEn": "Two messengers are about to walk into the court of a man who could have them killed, and they say so to their Lord: we are afraid. He does not blame them. He says: do not fear, I am with you both; I hear and I see. The ruler has not grown gentler and his court has not grown smaller. What they are given is company, and the knowledge that every word in that room will be heard and every movement seen. I have rooms I dread too, though I am no prophet. I want to stop treating my fear as proof that my faith is weak. I can tell it to Allah first, exactly as it is, and then take the step that is mine to take.",
+    "reflectionBn": "দুজন রাসূল যাচ্ছেন এমন এক লোকের দরবারে, যে চাইলে তাঁদের মেরে ফেলতে পারে। কথাটা তাঁরা চেপে রাখেননি, রবকে বলেছেন: আমাদের ভয় হচ্ছে। তিনি তাঁদের তিরস্কার করেননি। বলেছেন: ভয় করো না, আমি তোমাদের দুজনের সঙ্গেই আছি, আমি শুনি, আমি দেখি। এতে শাসক নরম হয়ে যায়নি, তার দরবারও ছোট হয়ে যায়নি। তাঁরা পেয়েছেন সঙ্গ, আর এই জানাটুকু যে সেখানকার প্রতিটি কথা শোনা হবে, প্রতিটি নড়াচড়া দেখা হবে। আমি নবী নই, তবু পা কাঁপে এমন জায়গা আমার জীবনেও আছে। ভয় পাওয়া মানেই ঈমান দুর্বল, এই ভাবনাটা আমি ছাড়তে চাই। ভয়টা যেমন, ঠিক তেমন করেই আগে আল্লাহকে বলব। তারপর আমার যেটুকু করার, সেই পা বাড়াব।",
+    "pointsEn": [
+      "What am I most afraid of right now, and have I told Allah about it in exact words, or only carried it around?",
+      "Have I ever been ashamed of being afraid, as if a real believer would not be? What does this verse say to that shame?",
+      "If I kept in mind that Allah hears and sees what happens in the room I dread, what would I say or do differently there?",
+      "What sensible step toward safety or help have I put off because I thought trusting Allah meant doing without it?",
+      "Who near me is frightened, and how can I stand beside them without telling them they should not feel it?"
+    ],
+    "pointsBn": [
+      "এই মুহূর্তে আমার সবচেয়ে বড় ভয় কীসের? সেটা কি আল্লাহকে খুলে বলেছি, নাকি শুধু মনে বয়ে বেড়াচ্ছি?",
+      "ভয় পেয়ে কখনো কি লজ্জা পেয়েছি, যেন খাঁটি মুমিন ভয় পায় না? সেই লজ্জাকে এ আয়াত কী বলে?",
+      "যে জায়গাটাকে আমি ভয় পাই, সেখানকার সব কথা আল্লাহ শোনেন, সব কিছু দেখেন। এটা মনে থাকলে সেখানে আমার কথা আর কাজ কতটা বদলে যেত?",
+      "আল্লাহর উপর ভরসা মানে সাহায্য না চাওয়া, এমন ভেবে নিরাপত্তার কোন দরকারি পদক্ষেপটা আমি ফেলে রেখেছি?",
+      "আমার কাছের কে এখন ভয়ে আছে? 'ভয় পাওয়া উচিত না' না বলে কীভাবে তার পাশে দাঁড়াতে পারি?"
+    ],
+    "lessonEn": "Tell Allah exactly what you fear, take the sensible step that is yours, and go on knowing that He hears and sees all that you are walking into.",
+    "lessonBn": "কীসের ভয়, আল্লাহকে খুলে বলুন। নিজের করণীয় পদক্ষেপটা নিন। তারপর এগিয়ে যান এই জেনে যে, যেখানে যাচ্ছেন সেখানকার সবই তিনি শোনেন ও দেখেন।"
   }
 };
 

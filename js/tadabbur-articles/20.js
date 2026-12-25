@@ -3079,6 +3079,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "20:46": {
+    "sections": [
+      {
+        "h": {
+          "en": "Seven Words Before the Road",
+          "bn": "পথে নামার আগে সাতটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "The two brothers have just said what they fear: that Pharaoh may rush at them, or go beyond all bounds (20:45). The verse that answers them is seven Arabic words long. Qala: He said. La takhafa: do not fear, both of you. Innani ma'akuma: I am with you both. Asma'u wa ara: I hear and I see. They are not told that the danger is small, and they are not blamed for naming it. They are told who is with them, and in 20:47 the errand simply goes on: so go to him.",
+            "bn": "দুই ভাই একটু আগে তাঁদের ভয়ের কথা বলেছেন: ফেরাউন হঠাৎ তাঁদের উপর চড়াও হতে পারে, কিংবা সব সীমা ছাড়িয়ে যেতে পারে (২০:৪৫)। যে আয়াতে এর জবাব, তাতে আরবি শব্দ সাতটি। কালা: তিনি বললেন। লা তাখাফা: তোমরা দুজন ভয় করো না। ইন্নানী মাআকুমা: আমি তোমাদের দুজনের সঙ্গেই আছি। আসমাউ ওয়া আরা: আমি শুনি, আমি দেখি। বিপদ ছোট, এমন কথা তাঁদের বলা হয়নি। বিপদের নাম নেওয়ায় তিরস্কারও করা হয়নি। জানানো হয়েছে শুধু কে তাঁদের সঙ্গে আছেন। এরপর ২০:৪৭ আয়াতে কাজটা যেমন ছিল তেমনই এগিয়ে চলে: তোমরা তার কাছে যাও।"
+          },
+          {
+            "en": "At-Tabari supplies the name the verse leaves out: do not fear Pharaoh. As-Sa'di ties the words to the exact worry the two had voiced: do not fear that he will rush at you. So the comfort is not vague. It takes up the very fear that was put into words and answers it. Musa and Harun (AS) had carried their fear to their Lord, not away from Him, and this reply was given to that honest speech.",
+            "bn": "আয়াতে যে নামটা নেই, তাবারী সেটা বসিয়ে দেন: ফেরাউনকে ভয় করো না। সা'দী কথাটা জুড়ে দেন দুজনের বলা আশঙ্কাটির সঙ্গেই: সে তোমাদের উপর চড়াও হবে, এ ভয় করো না। সান্ত্বনাটা তাই ভাসা ভাসা নয়। যে ভয় মুখ ফুটে বলা হয়েছে, জবাব এসেছে ঠিক সেটারই। মূসা ও হারূন (আঃ) ভয় নিয়ে রবের কাছ থেকে দূরে সরে যাননি, ভয়টা তাঁর কাছেই নিয়ে গেছেন। সেই অকপট কথার উত্তরেই এল এই আশ্বাস।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Befalls Every Human Heart",
+          "bn": "মানুষমাত্রেরই যে ভয়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi opens with a point he takes from the scholars. When the fear for their own lives that comes to human beings came to these two, Allah let them know that neither Pharaoh nor his people would reach them. Then he turns the verse toward a claim people sometimes make about themselves. This verse, he says, answers whoever says that he does not fear. Fear of enemies is Allah's way with His prophets and His friends, alongside their knowledge of Him and their trust in Him.",
+            "bn": "কুরতুবী শুরু করেন আলেমদের একটি কথা দিয়ে। নিজের প্রাণ নিয়ে মানুষের যে ভয় হয়, এই দুজনেরও তা হয়েছিল। তখন আল্লাহ তাঁদের জানিয়ে দিলেন, ফেরাউন বা তার লোকজন কেউই তাঁদের নাগাল পাবে না। এরপর তিনি আয়াতটিকে দাঁড় করান মানুষের একটা দাবির সামনে। যে বলে সে ভয় পায় না, এ আয়াত তার জবাব। শত্রুকে ভয় পাওয়া নবী ও আল্লাহর প্রিয় বান্দাদের বেলায় আল্লাহরই নিয়ম। আল্লাহকে চেনা আর তাঁর উপর ভরসা, দুটোই তখনও তাঁদের মধ্যে থাকে।"
+          },
+          {
+            "en": "So nothing here sets fear against faith. Two messengers, chosen and sent, feared a man who held power over life and death in his land, and what al-Qurtubi places beside that fear, in the same breath, is knowledge of Allah and reliance on Him. No reader should think any less of Musa or Harun (AS) for it. The reflections on 26:14 and 38:22 follow the same thought elsewhere, the second with Dawud (AS). What this verse adds is the reply: the fear is spoken, and it is answered with a promise.",
+            "bn": "কাজেই ভয় আর ঈমানকে এখানে মুখোমুখি দাঁড় করানো হয়নি। আল্লাহর বাছাই করা, তাঁরই পাঠানো দুজন রাসূল এমন এক লোককে ভয় পেয়েছেন, নিজের দেশে মানুষের বাঁচা-মরা যার হাতের মুঠোয় ছিল। আর কুরতুবী একই নিঃশ্বাসে সেই ভয়ের পাশে রাখেন আল্লাহকে চেনা ও তাঁর উপর ভরসার কথা। এ কারণে মূসা বা হারূন (আঃ)-কে কেউ যেন এতটুকু ছোট করে না দেখেন। ২৬:১৪ ও ৩৮:২২ আয়াতের আলোচনায় একই কথা অন্য প্রসঙ্গে এসেছে, দ্বিতীয়টিতে দাউদ (আঃ)-কে নিয়ে। এ আয়াতে বাড়তি যা আছে তা হলো উত্তরটা: ভয়ের কথা বলা হলো, আর জবাবে এল প্রতিশ্রুতি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Lion Beside the Water",
+          "bn": "পানির ধারে সিংহ"
+        },
+        "p": [
+          {
+            "en": "To press the point, al-Qurtubi brings a story about 'Amir ibn 'Abdullah. He and his companions had stopped at some water on the road to Syria, and a lion came between them and it. 'Amir went to the water all the same and took what he needed. Someone told him he had put his life at risk. He answered that he would rather have spears cross inside his body than have Allah know that he feared anything besides Him.",
+            "bn": "কথাটা স্পষ্ট করতে কুরতুবী আমির ইবন আবদুল্লাহর একটি ঘটনা আনেন। শামের পথে সঙ্গীদের নিয়ে তিনি এক জায়গায় পানির কাছে থেমেছিলেন। এমন সময় তাঁদের আর পানির মাঝখানে এসে দাঁড়াল এক সিংহ। আমির তবু পানির কাছে গেলেন, দরকারমতো পানি নিয়ে এলেন। একজন বলল, আপনি তো নিজের জীবন ঝুঁকিতে ফেললেন। তিনি জবাব দিলেন, আল্লাহ দেখবেন যে আমি তাঁকে ছাড়া অন্য কিছুকে ভয় পাচ্ছি, তার চেয়ে আমার পেটের ভেতর বর্শার ফলা এফোঁড়-ওফোঁড় হওয়া আমার কাছে বেশি পছন্দের।"
+          },
+          {
+            "en": "It is a striking answer, spoken out of awe of Allah, and nothing here is meant to belittle the man who gave it. Yet a listener could carry away the wrong lesson from it, that a believer who trembles in front of a lion has somehow failed. Al-Qurtubi tells the story for the sake of the reply that al-Basri made when it was brought to him, a reply he praises as well said. It names no fault in 'Amir. It only points to someone better than him.",
+            "bn": "কথাটা মনে দাগ কাটে। আল্লাহর প্রতি গভীর সমীহ থেকেই তা বলা, আর যিনি বলেছেন তাঁকে ছোট করা এখানে উদ্দেশ্য নয়। তবে শুনে কেউ ভুল শিক্ষাও নিতে পারেন। ভাবতে পারেন, সিংহের সামনে যে মুমিনের বুক কাঁপে, সে বুঝি কোথাও হেরে গেছে। কুরতুবী ঘটনাটি এনেছেন আসলে এর জবাবটার জন্য। খবরটা শুনে বসরী যে উত্তর দিয়েছিলেন, কুরতুবী বলেন তা চমৎকার উত্তর। তাতে আমিরের কোনো দোষ ধরা হয়নি। শুধু এমন একজনের কথা মনে করিয়ে দেওয়া হয়েছে, যিনি তাঁর চেয়ে উত্তম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Someone Better Was Afraid",
+          "bn": "তাঁর চেয়ে উত্তম যিনি, তাঁরও ভয়"
+        },
+        "p": [
+          {
+            "en": "Someone better than 'Amir was afraid, al-Basri said: Musa (AS). The proof is laid out from the Qur'an itself. When a man warned him that the chiefs were conferring to kill him, he left the city afraid and watchful, praying to be saved from the wrongdoing people (28:20 and 28:21). Before that, he had met the morning in the city afraid and watchful (28:18). And when the sorcerers threw down their ropes and staffs, he felt fear within himself, and was told: do not fear (20:67 and 20:68).",
+            "bn": "বসরীর জবাব ছিল এই: আমিরের চেয়ে যিনি উত্তম, তিনিও তো ভয় পেয়েছেন। তিনি মূসা (আঃ)। প্রমাণ আসে কুরআন থেকেই। এক লোক এসে তাঁকে জানাল, নেতারা তাঁকে হত্যার পরামর্শ করছে। তিনি ভীত, সতর্ক অবস্থায় শহর ছাড়লেন, আর জালিমদের হাত থেকে বাঁচার দোয়া করলেন (২৮:২০ ও ২৮:২১)। তার আগে শহরেই তাঁর এক সকাল কেটেছিল ভয়ে, চারদিকে নজর রেখে (২৮:১৮)। আর জাদুকররা যখন দড়ি ও লাঠি ছুড়ে দিল, তিনি মনে মনে ভয় অনুভব করলেন। তখন তাঁকে বলা হলো: ভয় করো না (২০:৬৭ ও ২০:৬৮)।"
+          },
+          {
+            "en": "The reflections on 28:18 and 28:21 stay with two of those moments. Set in a row, the verses also show something the commentaries read here do not spell out, so it is offered only as an observation. The fear did not stop him doing what came next. In 28:21 the frightened man is the praying man, already on his way. In this surah the two who said we are afraid are the two who then stand in front of Pharaoh and speak. Fear was in the heart, and the feet still went.",
+            "bn": "এর দুটি মুহূর্ত নিয়ে ২৮:১৮ ও ২৮:২১ আয়াতের আলোচনায় বিস্তারিত আছে। আয়াতগুলো পরপর রাখলে আরেকটা জিনিস চোখে পড়ে। এখানে পড়া তাফসীরগুলো তা খুলে বলে না, তাই এটুকু কেবল একটা পর্যবেক্ষণ। ভয় তাঁকে পরের কাজটা থেকে আটকে রাখেনি। ২৮:২১ আয়াতে যিনি ভীত, তিনিই দোয়া করছেন, আর ততক্ষণে পথেও নেমে পড়েছেন। এই সূরাতেও যে দুজন বলেছিলেন আমাদের ভয় হচ্ছে, তাঁরাই পরে ফেরাউনের সামনে দাঁড়িয়ে কথা বলেন। ভয় ছিল বুকে, পা তবু থামেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Trench and Two Migrations",
+          "bn": "এক পরিখা, দুই হিজরত"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi then adds proofs of his own. The Prophet ﷺ had the trench dug around Madinah to protect the Muslims and their property, though his reliance on his Lord stood where no one else's has ever reached. His Companions left their homes, once for Abyssinia and once for Madinah, afraid for themselves because of the idolaters of Makkah, and fleeing with their religion so that torture would not turn them from it. In his account, taking cover was no sign that trust had run out.",
+            "bn": "এরপর কুরতুবী নিজের পক্ষ থেকে আরও প্রমাণ যোগ করেন। মুসলিমদের জান ও মালের হেফাজতে নবী ﷺ মদীনার চারপাশে পরিখা খুঁড়িয়েছিলেন, অথচ রবের উপর তাঁর ভরসা এমন উচ্চতায় ছিল যেখানে আর কেউ পৌঁছায়নি। সাহাবীরাও ঘরবাড়ি ছেড়েছেন, একবার হাবশার পথে, একবার মদীনার পথে। মক্কার মুশরিকদের কারণে তাঁদের প্রাণের ভয় ছিল। নির্যাতন করে কেউ যেন দ্বীন থেকে সরাতে না পারে, তাই দ্বীন নিয়েই তাঁরা সরে গিয়েছিলেন। তাঁর বর্ণনায় আড়াল খোঁজা মানে ভরসা ফুরিয়ে যাওয়া নয়।"
+          },
+          {
+            "en": "His last witness is Asma' bint 'Umays (RA), who had made the migration to Abyssinia. He brings her memory of that land: they were hurt there and lived in fear, and it was for the sake of Allah and His Messenger ﷺ. Sahih al-Bukhari 4230 and Sahih Muslim 2502 carry it inside a longer report. Sahih al-Bukhari 4231 goes on to the good news the Prophet ﷺ gave her, that the people of the boat had two migrations to their credit. The hadith is not about this verse. But she had spoken of fear, and nothing in his answer faults them for it.",
+            "bn": "তাঁর শেষ সাক্ষী আসমা বিনতে উমাইস (রাঃ), যিনি হাবশায় হিজরত করেছিলেন। সেই দেশের যে স্মৃতি আসমা (রাঃ) বলেছিলেন, কুরতুবী তা আনেন: সেখানে তাঁদের কষ্ট দেওয়া হয়েছে, দিন কেটেছে ভয়ে, আর তা ছিল আল্লাহ ও তাঁর রাসূল ﷺ-এর জন্য। সহীহ বুখারী ৪২৩০ ও সহীহ মুসলিম ২৫০২-এ কথাটি আছে একটি দীর্ঘ বর্ণনার ভেতরে। এরপর সহীহ বুখারী ৪২৩১-এ আছে তাঁকে দেওয়া নবী ﷺ-এর সুসংবাদ: নৌকার যাত্রীদের হিজরত দুটি। হাদীসটি এ আয়াত নিয়ে নয়। তবে আসমা (রাঃ) ভয়ের কথাই বলেছিলেন, আর নবী ﷺ-এর জবাবে সেজন্য তাঁদের কোনো দোষ ধরা হয়নি।"
+          },
+          {
+            "en": "Then he returns to the scholars. Allah has shaped the children of Adam, they say, to run from whatever harms them, pains them or destroys them, and no harm is greater than a wild beast in open country to someone with no sword, spear, arrow or bow to drive it off. On this account the instinct to step back from danger was placed in us by our Maker. A person who feels it is feeling something He put there, and need not apologise for it.",
+            "bn": "তারপর তিনি আবার আলেমদের কথায় ফেরেন। তাঁরা বলেন, যা ক্ষতি করে, কষ্ট দেয় বা ধ্বংস করে, তা থেকে পালানোর স্বভাব দিয়েই আল্লাহ আদমসন্তানকে গড়েছেন। খোলা প্রান্তরে হিংস্র জন্তুর চেয়ে বড় বিপদ আর কী, যখন তাড়ানোর মতো তলোয়ার, বর্শা, তীর বা ধনুক কিছুই হাতে নেই? এ হিসাবে বিপদ দেখে পিছিয়ে আসার টানটা আমাদের স্রষ্টাই ভেতরে রেখে দিয়েছেন। যে তা টের পায়, সে তাঁর দেওয়া জিনিসই টের পায়। এর জন্য কারও কাছে কৈফিয়ত দেওয়ার কিছু নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Beside Them, With Help",
+          "bn": "সাহায্য নিয়ে পাশে থাকা"
+        },
+        "p": [
+          {
+            "en": "What does I am with you both promise? Al-Qurtubi says help, aid and power over Pharaoh, as people say the commander is with so-and-so when they mean that he protects him. At-Tabari says: I help you against him. Ibn Kathir says: with My guarding, My help and My support, while Pharaoh's forelock is in My hand, so that he does not speak, breathe or strike except by My leave. As-Sa'di says: you are in My keeping and My care. Ma'arif al-Qur'an speaks of divine help and support which human senses cannot perceive.",
+            "bn": "আমি তোমাদের দুজনের সঙ্গেই আছি, এ কথায় কী দেওয়া হলো? কুরতুবী বলেন, সাহায্য, সহায়তা আর ফেরাউনের উপর ক্ষমতা। মানুষ যেমন বলে, সেনাপতি অমুকের সঙ্গে আছেন, মানে তিনি তাকে রক্ষা করেন। তাবারীর ব্যাখ্যা: তার বিরুদ্ধে আমি তোমাদের সাহায্য করি। ইবন কাসীরের ব্যাখ্যা: আমার হেফাজত, সাহায্য ও সমর্থন তোমাদের সঙ্গে, আর ফেরাউনের কপালের চুলের গোছা আমার হাতে। আমার অনুমতি ছাড়া সে কথা বলে না, শ্বাস নেয় না, আঘাতও করে না। সা'দীর ব্যাখ্যা: তোমরা আমার হেফাজতে, আমার যত্নে। মাআরিফুল কুরআন বলে এমন আসমানি সাহায্যের কথা, মানুষের ইন্দ্রিয় যা ধরতে পারে না।"
+          },
+          {
+            "en": "That last remark matters to anyone who has asked for help and then seen nothing change. The two brothers would still face the same ruler on the same throne. What the verse tells them about is something they could not see: who stood with them there. The Qur'an speaks elsewhere of a being-with that takes in every creature (57:4), and of the being-with that means help, as in the cave (9:40). The reflections on those verses and on 16:127 take up the difference. Here the commentators just quoted are speaking of help.",
+            "bn": "যে সাহায্য চেয়েছে, অথচ চোখের সামনে কিছুই বদলাতে দেখেনি, শেষ কথাটা তার জন্য জরুরি। দুই ভাইকে তো সেই একই সিংহাসনের একই শাসকের মুখোমুখি হতে হবে। আয়াত তাঁদের জানায় সেই জিনিস, যা তাঁরা চোখে দেখছিলেন না: সেখানে তাঁদের সঙ্গে কে আছেন। কুরআনের অন্য জায়গায় এমন সঙ্গে থাকার কথা আছে যা সব সৃষ্টিকে ঘিরে রাখে (৫৭:৪)। আবার এমন সঙ্গে থাকার কথাও আছে যার মানে সাহায্য, যেমন গুহার ভেতরে (৯:৪০)। পার্থক্যটা নিয়ে কথা আছে ওই দুই আয়াত ও ১৬:১২৭ আয়াতের আলোচনায়। এইমাত্র যাঁদের কথা এল, তাঁরা এখানে সাহায্যের কথাই বলছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heard and Seen, for What",
+          "bn": "শোনা আর দেখা, কীসের জন্য"
+        },
+        "p": [
+          {
+            "en": "I hear and I see: hear what, and see what? Ibn 'Abbas (RA), in al-Baghawi, turns both words into care: I hear your prayer, so I answer it; I see what is intended against you, so I prevent it; I am not heedless of you, so do not be troubled. At-Tabari turns them toward the task: I hear what passes between you and him, so I make you understand what to say to him in reply, and I see what you do and what he does, and none of it is hidden from Me.",
+            "bn": "আমি শুনি, আমি দেখি। কী শোনেন, কী দেখেন? বাগাভীর বর্ণনায় ইবন আব্বাস (রাঃ) দুটি শব্দেই যত্নের কথা শোনেন: আমি তোমাদের দোয়া শুনি, তাই সাড়া দিই। তোমাদের নিয়ে কী মতলব আঁটা হচ্ছে তা দেখি, তাই ঠেকিয়ে দিই। তোমাদের ব্যাপারে আমি বেখবর নই, কাজেই দুশ্চিন্তা করো না। তাবারী শব্দ দুটিকে নেন সামনের কাজের দিকে: তোমাদের আর তার মধ্যে যে কথা চলবে তা আমি শুনি, তাই তাকে কী জবাব দিতে হবে তোমাদের বুঝিয়ে দিই। তোমরা কী করো আর সে কী করে, তাও দেখি। এর কিছুই আমার কাছে গোপন নয়।"
+          },
+          {
+            "en": "Ibn Kathir hears both sides of the meeting in the words: your speech and his speech, your place and his place. As-Sa'di keeps to the brothers: what you say, and all your states. Al-Qurtubi says that nothing at all stays hidden from Him. The readings stand side by side and are not ranked here. Between them no part of the meeting is left out: the prayer before it, the words spoken in it, the plan behind the other man's face. The reflection on 19:42 sets the same two words against the idol that neither hears nor sees.",
+            "bn": "ইবন কাসীর এতে সাক্ষাতের দুই পক্ষকেই পান: তোমাদের কথা ও তার কথা, তোমাদের অবস্থান ও তার অবস্থান। সা'দী থাকেন দুই ভাইয়ের দিকেই: তোমরা যা বলো, আর তোমাদের সব অবস্থা। কুরতুবী বলেন, তাঁর কাছে কোনো কিছুই লুকানো থাকে না। ব্যাখ্যাগুলো এখানে পাশাপাশি রাখা হলো, কোনোটিকে উপরে তোলা হলো না। সব মিলিয়ে সেই সাক্ষাতের কিছুই বাদ থাকে না: আগের দোয়া, ভেতরের কথাবার্তা, সামনের লোকটার মনের ফন্দি। যে মূর্তি শোনেও না, দেখেও না, তার বিপরীতে এই দুটি শব্দই এসেছে ১৯:৪২ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Ruler in This Story Only",
+          "bn": "শাসকটি শুধু এই কাহিনির"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. Pharaoh here is the ruler in the story the Qur'an tells. The verse describes what the text describes, and it licenses nothing against any living person or community. His name is not a label for a ruler, an official, a relative or an opponent today, and no one's quarrel becomes the errand of Musa and Harun (AS) by being compared to it. They were sent by revelation. We have been given their story to learn from, not a commission like theirs.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। ফেরাউন এখানে কুরআনের বলা কাহিনির সেই শাসক। আয়াতটি তা-ই বর্ণনা করে যা এর শব্দে আছে, জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি দেয় না। আজকের কোনো শাসক, কর্মকর্তা, আত্মীয় বা প্রতিপক্ষের গায়ে এই নাম সেঁটে দেওয়া চলে না। তুলনা টানলেই কারও ঝগড়া মূসা ও হারূন (আঃ)-এর মিশন হয়ে যায় না। তাঁদের পাঠানো হয়েছিল ওহী দিয়ে। আমরা পেয়েছি তাঁদের কাহিনি, শেখার জন্য। তাঁদের মতো কোনো দায়িত্বপত্র আমাদের হাতে আসেনি।"
+          },
+          {
+            "en": "Nor is the verse a promise that no believer will ever be harmed. That Pharaoh would not reach them was told to two messengers, for one task, and 28:35 says it again. In the same passage al-Qurtubi remembers Companions who faced torture for their faith and had to flee. So anyone in real danger may do what they did, and look for safety and for help, without thinking that this makes faith smaller. None of the commentaries read here attaches a hadith of the Prophet ﷺ to this verse.",
+            "bn": "আবার কোনো মুমিনের কখনো ক্ষতি হবে না, এমন প্রতিশ্রুতিও আয়াতটি দেয় না। ফেরাউন নাগাল পাবে না, এ কথা বলা হয়েছিল দুজন রাসূলকে, নির্দিষ্ট এক কাজের জন্য। ২৮:৩৫ আয়াতে কথাটা আবার এসেছে। একই আলোচনায় কুরতুবী সেই সাহাবীদের কথাও মনে করেন, ঈমানের কারণে যাঁদের নির্যাতনের মুখে পড়তে হয়েছে, দেশ ছাড়তে হয়েছে। তাই সত্যিকারের বিপদে যিনি আছেন, তিনি তাঁদের মতোই নিরাপদ জায়গা খুঁজতে পারেন, সাহায্য চাইতে পারেন। এতে ঈমান ছোট হয়ে যায় না। এখানে পড়া কোনো তাফসীরেই এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস জুড়ে দেওয়া হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If You Are Afraid Tonight",
+          "bn": "আজ রাতে যদি ভয় করে"
+        },
+        "p": [
+          {
+            "en": "Perhaps it is a diagnosis, a hearing, an examination, a person whose footsteps you know. Begin where the two brothers began: tell Allah, and tell Him exactly what you fear. They did not only say that they were afraid; they said what he might do. You are not a prophet and will receive no new revelation, but the Lord they spoke to is your Lord, and He hears you as you say it. A fear put into words before Him is already not a fear carried alone.",
+            "bn": "হয়তো রোগের রিপোর্ট, আদালতের তারিখ কিংবা পরীক্ষা। হয়তো এমন কেউ, যার পায়ের শব্দও আপনার চেনা। দুই ভাই যেখান থেকে শুরু করেছিলেন, আপনিও সেখান থেকে শুরু করুন। আল্লাহকে বলুন, আর ঠিক কীসের ভয় তা খুলে বলুন। তাঁরা শুধু ভয় পাচ্ছি বলে থামেননি, লোকটা কী করতে পারে সেটাও বলেছিলেন। আপনি নবী নন, নতুন কোনো ওহী আপনার কাছে আসবে না। তবে তাঁরা যাঁর সঙ্গে কথা বলেছিলেন তিনি আপনারও রব, আপনি বলার সময় তিনি শুনছেন। যে ভয় তাঁর সামনে মুখ ফুটে বলা হয়েছে, তা আর একা বয়ে বেড়ানো ভয় নয়।"
+          },
+          {
+            "en": "Then take the step that is yours. The people in al-Qurtubi's examples dug, left home and crossed the sea, and trusted Allah throughout. See the doctor, tell someone who can protect you, ask a friend to come along as Harun went with Musa (AS). As-Sa'di says that fear left the two and their hearts came to rest in their Lord's promise. For us that rest may come slowly, and a shaking hand is no disgrace. It can still hold on to what was said to two frightened servants: I am with you both; I hear and I see.",
+            "bn": "তারপর আপনার করণীয় পদক্ষেপটা নিন। কুরতুবীর উদাহরণের মানুষেরা মাটি খুঁড়েছেন, ঘর ছেড়েছেন, সাগর পাড়ি দিয়েছেন, আর পুরো সময় আল্লাহর উপর ভরসা রেখেছেন। ডাক্তার দেখান। যিনি আপনাকে রক্ষা করতে পারেন, তাঁকে জানান। মূসা (আঃ)-এর সঙ্গে যেমন হারূন (আঃ) গিয়েছিলেন, তেমনি কোনো বন্ধুকে সঙ্গে যেতে বলুন। সা'দী বলেন, দুজনের ভয় কেটে গিয়েছিল, রবের প্রতিশ্রুতিতে তাঁদের মন শান্ত হয়েছিল। আমাদের বেলায় সেই শান্তি হয়তো ধীরে আসবে। হাত কাঁপলে লজ্জার কিছু নেই। কাঁপা হাতেও আঁকড়ে ধরা যায় ভীত দুই বান্দাকে বলা সেই কথা: আমি তোমাদের দুজনের সঙ্গেই আছি, আমি শুনি, আমি দেখি।"
+          }
+        ]
+      }
+    ]
+  },
   "20:47": {
     "sections": [
       {
