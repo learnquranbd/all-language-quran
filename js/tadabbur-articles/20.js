@@ -6475,6 +6475,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "20:83": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Question With His Name",
+          "bn": "নাম ধরে ডাকা এক প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Wa ma a'jalaka 'an qawmika ya Musa: and what made you hasten from your people, O Musa? The verse has five Arabic words, and all of it is question. From 20:80 to 20:82 the address was to the Children of Israel, who were told of their rescue, their food and the forgiveness open to whoever repents. Now Allah speaks to one man and calls him by name.",
+            "bn": "ওয়া মা আ'জালাকা আন কাওমিকা ইয়া মূসা: হে মূসা, কিসে তোমাকে তোমার সম্প্রদায় ছেড়ে এত তাড়াতাড়ি নিয়ে এল? আয়াতে আরবি শব্দ পাঁচটি, আর পুরোটাই প্রশ্ন। ২০:৮০ থেকে ২০:৮২ আয়াতে কথা চলছিল বনী ইসরাঈলের সঙ্গে। তাদের শোনানো হচ্ছিল উদ্ধারের কথা, খাবারের কথা, আর যে তওবা করে তার জন্য খোলা থাকা মাগফিরাতের কথা। এবার আল্লাহ একজন মানুষের সঙ্গে কথা বলছেন, তাঁকে ডাকছেন নাম ধরে।"
+          },
+          {
+            "en": "The commentators read the opening words in much the same way. Al-Baghawi: what moved you to haste? Al-Qurtubi: what moved you to go ahead of them? At-Tabari fills it out: what thing made you hasten from your people, so that you went in front of them and left them behind you? Al-Muyassar adds the place he had reached, the right side of the mount, where 20:80 had set the meeting. So the question is about a distance. Musa (AS) is at the mountain, and his people are still behind.",
+            "bn": "শুরুর কথাটা তাফসীরকারেরা প্রায় একইভাবে বোঝেন। বাগাভী বলেন, তাড়াহুড়ার দিকে কী তোমাকে টেনে আনল? কুরতুবী বলেন, কিসে তুমি তাদের আগে চলে এলে? তাবারী আরেকটু খুলে বলেন: কোন জিনিস তোমাকে এত তাড়া দিল যে তুমি তাদের পেছনে রেখে আগে চলে এলে? মুয়াসসার জায়গাটার কথাও জুড়ে দেয়: তূর পাহাড়ের ডান পাশ, ২০:৮০ আয়াতে যেখানে সাক্ষাতের কথা ঠিক হয়েছিল। অর্থাৎ প্রশ্নটা মাঝের দূরত্ব নিয়ে। মূসা (আঃ) পাহাড়ে, তাঁর লোকেরা তখনো পেছনে।"
+          },
+          {
+            "en": "Ibn Kathir tells what led up to it. After Pharaoh was destroyed, Musa (AS) travelled on with the Children of Israel, and on the way they came upon a people devoted to their idols (7:138 and 7:139). His Lord then promised him thirty nights and followed them with ten, to be fasted by night and by day. Musa (AS) hurried to the mountain and left his brother Harun (AS) over the people; for this reason, says Ibn Kathir, the question was put. The nights themselves are the subject of 7:142.",
+            "bn": "এর আগে কী ঘটেছিল, ইবন কাসীর তা বলেন। ফিরআউন ধ্বংস হওয়ার পর মূসা (আঃ) বনী ইসরাঈলকে নিয়ে পথ চলছিলেন। পথে তাঁরা এমন এক জাতির দেখা পেলেন, যারা নিজেদের মূর্তি আঁকড়ে পড়ে ছিল (৭:১৩৮ ও ৭:১৩৯)। এরপর তাঁর রব তাঁকে ত্রিশ রাতের ওয়াদা দিলেন, তার সঙ্গে যোগ করলেন আরও দশটি রাত। এ সময়টা তাঁর রাতে-দিনে রোজা রাখার কথা। মূসা (আঃ) দ্রুত পাহাড়ের দিকে গেলেন, আর ভাই হারূন (আঃ)-কে রেখে গেলেন লোকদের দায়িত্বে। ইবন কাসীরের কথায়, এ কারণেই প্রশ্নটি এসেছে। রাতগুলোর আলোচনা আছে ৭:১৪২ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Was Behind Him",
+          "bn": "পেছনে কারা ছিল"
+        },
+        "p": [
+          {
+            "en": "The verse says your people and leaves the phrase there. Al-Baghawi takes them to be seventy men. Musa (AS) had chosen them to go with him to the mountain and receive the Torah; he set out with them, then went ahead from among them, left the seventy behind and told them to follow him to the mountain. Al-Qurtubi, writing on 20:84, passes on the same view from a group of scholars: the people meant are the seventy he chose, and he went ahead of them when he drew near the mountain.",
+            "bn": "আয়াত শুধু বলে তোমার সম্প্রদায়, এর বেশি কিছু খুলে বলে না। বাগাভীর মতে তারা সত্তর জন মানুষ। তাওরাত গ্রহণের জন্য তাঁর সঙ্গে পাহাড়ে যেতে মূসা (আঃ) তাদের বেছে নিয়েছিলেন। তাদের নিয়ে তিনি রওনা হলেন, তারপর তাদের মধ্য থেকে দ্রুত এগিয়ে গেলেন। সত্তর জনকে পেছনে রেখে বলে গেলেন, তারা যেন তাঁর পিছু পিছু পাহাড়ে আসে। ২০:৮৪ আয়াতের আলোচনায় কুরতুবীও একদল আলিমের কাছ থেকে একই মত আনেন: সম্প্রদায় মানে সেই বাছাই করা সত্তর জন, আর পাহাড়ের কাছাকাছি এসে তিনি তাদের ছাড়িয়ে এগিয়ে যান।"
+          },
+          {
+            "en": "On 20:83 itself al-Qurtubi records another view, introduced with it is said: all the Children of Israel are meant. On that basis it was said that Harun (AS) was left over them, while seventy men went out with Musa (AS) for the appointment. At-Tabari, with a report from Ibn Ishaq, also has the whole people in view, but on the move: Harun (AS) stayed among them and led them along the track of Musa (AS), to bring them up to him.",
+            "bn": "খোদ ২০:৮৩ আয়াতে কুরতুবী আরেকটি মত লেখেন 'বলা হয়' দিয়ে: এখানে গোটা বনী ইসরাঈলই উদ্দেশ্য। সেই হিসাবে বলা হয়েছে, হারূন (আঃ)-কে তাদের দায়িত্বে রাখা হয়েছিল, আর নির্ধারিত সাক্ষাতের জন্য মূসা (আঃ)-এর সঙ্গে বেরিয়েছিলেন সত্তর জন। তাবারীও ইবন ইসহাকের বর্ণনা এনে পুরো সম্প্রদায়ের কথাই বলেন, তবে তাঁর বর্ণনায় তারা পথ চলছে। হারূন (আঃ) তাদের মধ্যে থেকে মূসা (আঃ)-এর পথ ধরে তাদের এগিয়ে নিচ্ছেন, যাতে তাঁর কাছে পৌঁছে দিতে পারেন।"
+          },
+          {
+            "en": "The views are not settled here. The seventy also appear in 7:155, where the commentators give them a different setting, so not every account places them at the same moment. One detail does recur in these tellings: something had been arranged for those behind. In al-Baghawi the seventy have an order to follow. In at-Tabari the people have Harun (AS) at their head, on the same road.",
+            "bn": "কোন মতটি ঠিক, এখানে তার মীমাংসা করা হচ্ছে না। সত্তর জনের কথা ৭:১৫৫ আয়াতেও আছে, সেখানে তাফসীরকারেরা তাদের অন্য এক প্রসঙ্গে রাখেন। কাজেই দলটি কোন সময়ের, তা নিয়ে সবার বর্ণনা এক নয়। তবে একটা জিনিস এসব বর্ণনায় ঘুরে ঘুরে আসে: পেছনের মানুষদের জন্য ব্যবস্থা ছিল। বাগাভীর বর্ণনায় সত্তর জনের কাছে আদেশ আছে, পিছু পিছু এসো। তাবারীর বর্ণনায় লোকদের সামনে আছেন হারূন (আঃ), চলছেন একই পথে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Carried Him Ahead",
+          "bn": "কিসের টানে এগিয়ে যাওয়া"
+        },
+        "p": [
+          {
+            "en": "What made him hurry? Two commentators answer with the word shawq, longing. Al-Baghawi says he hastened out of longing for his Lord, Mighty and Majestic. As-Sa'di uses the same word and sets a second motive next to it: longing for his Lord, and eagerness for what he had been promised. The promise, as as-Sa'di tells it, was that he would come and the Torah would be sent down to him. In his sentence the One who promised comes first, and the gift comes after.",
+            "bn": "কিসের এত তাড়া ছিল? দুজন তাফসীরকার জবাব দেন একটি শব্দে: শওক, মানে আকুল টান। বাগাভী বলেন, মহান রবের প্রতি শওকেই তিনি দ্রুত এগিয়ে গিয়েছিলেন। সা'দীও একই শব্দ ব্যবহার করেন, তার পাশে রাখেন আরেকটি কারণ: রবের প্রতি শওক, আর যে ওয়াদা তিনি পেয়েছিলেন তার জন্য আগ্রহ। সা'দীর বর্ণনায় ওয়াদাটি ছিল, তিনি আসবেন আর তাঁর উপর তাওরাত নাযিল হবে। তাঁর বাক্যে তাই আগে আছেন ওয়াদাকারী, তারপর সেই দান।"
+          },
+          {
+            "en": "As-Sa'di returns to it on the next verse, 20:84, and gives three things that brought Musa (AS) on: seeking nearness to Allah, hurrying toward His pleasure, and longing for Him. For the words that You be pleased, al-Qurtubi relays from Qatada a gloss of one word: longing. In the view about the seventy, he adds that Musa (AS) was drawn by longing to hear the speech of Allah. He had heard it before, at Tuwa, when he came to a fire and was called by name (20:11 and 20:12).",
+            "bn": "পরের আয়াত ২০:৮৪-এর আলোচনায় সা'দী কথাটায় ফিরে আসেন। মূসা (আঃ)-কে যা টেনে এনেছিল, তিনি তার তিনটি দিক বলেন: আল্লাহর নৈকট্য চাওয়া, তাঁর সন্তুষ্টির দিকে ছুটে যাওয়া, আর তাঁর প্রতি শওক। 'যাতে আপনি সন্তুষ্ট হন' কথাটির ব্যাখ্যায় কুরতুবী কাতাদা থেকে আনেন একটিমাত্র শব্দ: শওক। সত্তর জনের মতটির সঙ্গে তিনি এ কথাও আনেন, মূসা (আঃ)-কে টেনেছিল আল্লাহর কথা শোনার আকুলতা। সে কথা তিনি আগেও শুনেছিলেন, তুওয়া উপত্যকায়, যখন আগুনের কাছে আসতেই তাঁকে নাম ধরে ডাকা হয়েছিল (২০:১১ ও ২০:১২)।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an describes the eagerness in more practical terms. He was eager to receive the Torah, it says, and he pushed ahead so that he could complete the prayers and fasts of the appointed period as early as possible. Here the haste is that of a man with worship to finish before he meets his Lord.",
+            "bn": "মাআরিফুল কুরআন আগ্রহটাকে দেখায় কাজের দিক থেকে। সেখানে বলা হয়েছে, তাওরাত পাওয়ার জন্য তিনি উদগ্রীব ছিলেন। তাই আগে আগে এগিয়ে গেলেন, যেন নির্ধারিত সময়ের ইবাদত আর রোজা যত দ্রুত সম্ভব পূর্ণ করতে পারেন। এ হলো এমন মানুষের তাড়া, রবের সাক্ষাতের আগে যাঁর ইবাদত বাকি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Longing, and Rain Just Fallen",
+          "bn": "শওক আর সদ্য নামা বৃষ্টি"
+        },
+        "p": [
+          {
+            "en": "On 20:84 al-Qurtubi stays with longing and looks for it elsewhere. He recalls what the Prophet ﷺ did when it rained, and counts it as longing of the same kind. Muslim records the event in his Sahih (898) from Anas (RA). The Prophet ﷺ drew back his garment so that some of the rain reached him, and he explained that it had only just come from its Lord. The full wording is in the reflection on 24:43.",
+            "bn": "২০:৮৪ আয়াতে কুরতুবী শওকের কথাতেই থাকেন, আর তার নমুনা খোঁজেন অন্য জায়গায়। বৃষ্টি নামলে নবী ﷺ কী করতেন, তিনি তা মনে করিয়ে দেন এবং একে একই জাতের শওক বলে গোনেন। মুসলিম তাঁর সহীহ গ্রন্থে (৮৯৮) আনাস (রাঃ) থেকে ঘটনাটি এনেছেন। নবী ﷺ কাপড় একটু সরিয়ে দিয়েছিলেন, তাতে বৃষ্টির কিছুটা তাঁর গায়ে লাগে। কারণ হিসেবে জানিয়েছিলেন, এ বৃষ্টি সদ্য তার রবের কাছ থেকে এসেছে। পুরো ভাষ্যটি আছে ২৪:৪৩ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The narration is about rain, and nothing in it mentions Musa (AS) or this verse. What joins the two is al-Qurtubi's remark that such an act is a kind of longing. None of the commentaries read here quotes a hadith under 20:83 itself, and none gives an occasion for its revelation. The verse is one step in a story told in order.",
+            "bn": "হাদীসটি বৃষ্টি নিয়ে। তাতে মূসা (আঃ)-এর নাম নেই, এ আয়াতের কথাও নেই। দুটিকে এক সুতায় গেঁথেছে কুরতুবীর মন্তব্য, এমন কাজও শওকেরই এক রূপ। এখানে পড়া তাফসীরগুলোর কোনোটি খোদ ২০:৮৩ আয়াতের ব্যাখ্যায় কোনো হাদীস উদ্ধৃত করে না, নাযিলের কোনো উপলক্ষও জানায় না। আয়াতটি ধারাবাহিক এক কাহিনিরই একটি ধাপ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before the Nights, or After",
+          "bn": "রাতগুলোর আগে, নাকি পরে"
+        },
+        "p": [
+          {
+            "en": "At what point did he hurry? As-Sa'di places it at the end. Allah had appointed thirty nights for Musa (AS) and completed them with ten, and when the term was complete he hastened to be present at the meeting. Ma'arif al-Qur'an places it earlier. Musa (AS) was leading his people toward the mountain and went ahead on the way, with the days of fasting still in front of him, while the people came on at their own pace.",
+            "bn": "তিনি তাড়া করলেন কোন সময়ে? সা'দীর মতে শেষে। আল্লাহ মূসা (আঃ)-এর জন্য ত্রিশ রাত ঠিক করেছিলেন, দশটি রাত দিয়ে তা পূর্ণ করলেন। মেয়াদ পুরো হতেই তিনি সাক্ষাতে হাজির হতে দ্রুত এগোলেন। মাআরিফুল কুরআন ঘটনাটা রাখে তার আগে। মূসা (আঃ) লোকদের নিয়ে পাহাড়ের দিকে যাচ্ছিলেন, পথেই তিনি আগে চলে গেলেন। রোজার দিনগুলো তখনো সামনে, আর লোকেরা আসছিল নিজেদের গতিতে।"
+          },
+          {
+            "en": "The report of Ibn Ishaq in at-Tabari lists the thirty nights, the ten that completed them and Harun (AS) left as deputy, and puts the question at the time when Allah spoke to Musa (AS). It does not say when he hurried. The verse fixes no date, and the accounts are left as they stand. In each of them he was going where he had been told to go. Al-Qurtubi words the reply in 20:84 that way: I hastened to the place You commanded me to go to, so that You would be pleased with me.",
+            "bn": "তাবারীতে ইবন ইসহাকের বর্ণনায় আছে ত্রিশ রাত, তা পূর্ণ করা দশটি রাত, আর প্রতিনিধি হিসেবে হারূন (আঃ)। প্রশ্নটি সেখানে আসে আল্লাহ যখন মূসা (আঃ)-এর সঙ্গে কথা বলেন, তখন। তিনি তাড়া করেছিলেন কোন সময়ে, বর্ণনাটি তা বলে না। আয়াতও কোনো তারিখ বেঁধে দেয় না, তাই বর্ণনাগুলো যেমন আছে তেমনই রাখা হলো। সব হিসাবেই তিনি যাচ্ছিলেন সেখানে, যেখানে তাঁকে যেতে বলা হয়েছিল। ২০:৮৪ আয়াতের জবাবটিকে কুরতুবী এভাবেই বলেন: আপনি আমাকে যেখানে যাওয়ার আদেশ দিয়েছেন, আমি সেখানে তাড়াতাড়ি এসেছি, যাতে আপনি আমার উপর সন্তুষ্ট হন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asked by One Who Knows",
+          "bn": "যিনি জানেন, প্রশ্ন তাঁরই"
+        },
+        "p": [
+          {
+            "en": "Allah knew where the people were and what had carried Musa (AS) ahead. Why, then, the question? Al-Qurtubi relays an answer from Ibn 'Abbas (RA), without giving a chain: Allah knew, but He said what made you hasten from your people as a mercy to Musa (AS), to honour him with these words, to settle his heart, and out of tenderness toward him. On this reading the question is itself a kindness. A servant who has come in longing is met with his own name and invited to speak.",
+            "bn": "লোকেরা কোথায়, আর মূসা (আঃ)-কে কিসে এগিয়ে এনেছে, আল্লাহ সবই জানতেন। তাহলে জিজ্ঞেস করা কেন? কুরতুবী ইবন আব্বাস (রাঃ)-এর একটি জবাব আনেন, সনদ উল্লেখ না করে। আল্লাহ জানতেন, তবু কথাটি বলেছেন মূসা (আঃ)-এর প্রতি রহমত হিসেবে, এ কথা দিয়ে তাঁকে সম্মান দিতে, তাঁর মন শান্ত করতে, আর তাঁর প্রতি কোমলতায়। এভাবে পড়লে প্রশ্নটা নিজেই এক দয়া। যে বান্দা এসেছেন শওক নিয়ে, তাঁকে বরণ করা হচ্ছে নাম ধরে ডেকে, কথা বলার সুযোগ দিয়ে।"
+          },
+          {
+            "en": "At-Tabari explains the question by what had led up to it, as the account had reached him. When Allah saved Musa (AS) and the Children of Israel from Pharaoh and took them across the sea, He promised them the right side of the mount. Musa (AS) hastened to his Lord, and Harun (AS) stayed among the people, bringing them along on his track. That, says at-Tabari, is why he was asked. The conversation does not stop at his reply. What he is told next comes in 20:85, and it is discussed there.",
+            "bn": "তাবারী প্রশ্নটা বোঝান আগের ঘটনা দিয়ে, বর্ণনাটি তাঁর কাছে যেভাবে পৌঁছেছে। আল্লাহ মূসা (আঃ) ও বনী ইসরাঈলকে ফিরআউনের হাত থেকে উদ্ধার করলেন, সাগর পার করালেন, আর তূরের ডান পাশের ওয়াদা দিলেন। মূসা (আঃ) তাঁর রবের দিকে দ্রুত এগিয়ে গেলেন। হারূন (আঃ) রইলেন লোকদের মধ্যে, তাঁর পথ ধরে তাদের নিয়ে আসছিলেন। তাবারীর কথায়, প্রশ্নটা এসেছে এ কারণেই। কথোপকথন তাঁর জবাবে শেষ হয় না। এরপর তাঁকে যা জানানো হলো, তা আসে ২০:৮৫ আয়াতে, সেখানেই তার আলোচনা।"
+          },
+          {
+            "en": "This is not the first time in the surah that Allah asks Musa (AS) about something He knows. At Tuwa He asked, and what is that in your right hand, O Musa? (20:17). The reasons the commentators give for that question are in the reflection on 20:18. Among them Ibn Kathir passes on that it was to put him at ease, which is close to what is relayed from Ibn 'Abbas (RA) here. In Arabic both questions open with wa ma, and both close with his name.",
+            "bn": "জানা বিষয়েও আল্লাহ মূসা (আঃ)-কে প্রশ্ন করছেন, এ সূরায় এমন ঘটনা এটাই প্রথম নয়। তুওয়ায় তিনি জিজ্ঞেস করেছিলেন, হে মূসা, তোমার ডান হাতে ওটা কী (২০:১৭)? সে প্রশ্নের যে কারণগুলো তাফসীরকারেরা দেন, তা আছে ২০:১৮ আয়াতের আলোচনায়। তার মধ্যে ইবন কাসীর একটি কথা পৌঁছে দেন, উদ্দেশ্য ছিল তাঁকে স্বস্তি দেওয়া। এখানে ইবন আব্বাস (রাঃ) থেকে যা এসেছে, তাও এর কাছাকাছি। আরবিতে দুটি প্রশ্নই শুরু হয় ওয়া মা দিয়ে, আর শেষ হয় তাঁর নামে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Halves of One Reply",
+          "bn": "এক জবাবের দুই ভাগ"
+        },
+        "p": [
+          {
+            "en": "His answer is the next verse, 20:84: they are close upon my track, and I hastened to You, my Lord, that You be pleased. The first half is about the people. Al-Baghawi: they are near me, coming after me. At-Tabari: they are on my track and will catch up with me. Ibn Kathir: they are arriving and camping near the mountain. Al-Qurtubi's first explanation differs. They were not walking behind him; they were nearby, waiting for him to return to them.",
+            "bn": "তাঁর জবাব পরের আয়াতে, ২০:৮৪: তারা আমার পায়ের চিহ্ন ধরে কাছেই আছে, আর হে আমার রব, আমি আপনার দিকে তাড়াতাড়ি এসেছি, যাতে আপনি সন্তুষ্ট হন। প্রথম ভাগ লোকদের নিয়ে। বাগাভী বলেন, তারা আমার কাছেই, আমার পরে আসছে। তাবারী বলেন, তারা আমার পথ ধরে আসছে, এসে আমার সঙ্গে মিলবে। ইবন কাসীর বলেন, তারা আসছে, পাহাড়ের কাছে এসে থামছে। কুরতুবীর প্রথম ব্যাখ্যা আলাদা: তারা তাঁর পেছনে হাঁটছিল না, কাছেই ছিল, তাঁর ফেরার অপেক্ষায়।"
+          },
+          {
+            "en": "The second half is about himself and his Lord. Al-Baghawi, Ibn Kathir and al-Muyassar all take that You be pleased as an increase: that Your pleasure may grow. The simpler glosses are given in the reflection on 20:85. Al-Qurtubi notices what the sentence leaves unsaid. Within a view that he introduces with it is said, he remarks that Musa (AS) was asked for the cause of his haste, and that he hinted at his longing, and at how true it was, by speaking of seeking Allah's pleasure.",
+            "bn": "দ্বিতীয় ভাগ তাঁর নিজের কথা, আর তাঁর রবের কথা। বাগাভী, ইবন কাসীর আর মুয়াসসার 'যাতে আপনি সন্তুষ্ট হন' কথাটিতে বৃদ্ধির অর্থ দেখেন: যাতে আপনার সন্তুষ্টি আরও বাড়ে। এর সরল ব্যাখ্যাগুলো আছে ২০:৮৫ আয়াতের আলোচনায়। বাক্যে কোন কথাটা মুখে বলা হয়নি, সেদিকে চোখ যায় কুরতুবীর। 'বলা হয়' দিয়ে শুরু করা এক মতের ভেতরে তিনি বলেন, মূসা (আঃ)-এর কাছে তাড়ার কারণ জানতে চাওয়া হয়েছিল। তিনি আল্লাহর সন্তুষ্টি চাওয়ার কথা বলে ইশারায় জানিয়েছেন নিজের শওক, আর সে শওক কত খাঁটি।"
+          },
+          {
+            "en": "Read that way, the reply is modest. He says only what he hoped for, that his Lord would be pleased. He says ilayka, to You, and rabbi, my Lord, side by side, and he does not mention the mountain. The question had named the people he came from. Half of the answer names the Lord he was coming to.",
+            "bn": "এভাবে পড়লে জবাবটায় বিনয় ধরা পড়ে। তিনি বলেন শুধু আশাটুকু, তাঁর রব যেন সন্তুষ্ট হন। ইলাইকা, আপনার দিকে, আর রব্বি, হে আমার রব: শব্দ দুটি আছে পাশাপাশি। পাহাড়ের নামটাও আসে না। প্রশ্নে ছিল, তিনি কাদের কাছ থেকে এলেন। জবাবের অর্ধেক জানিয়ে দেয়, তিনি কার দিকে আসছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Haste With a Direction",
+          "bn": "যে তাড়ার একটা দিক ছিল"
+        },
+        "p": [
+          {
+            "en": "The Qur'an speaks of haste in other places, and each time the haste is for something different. In 20:114, in this same surah, it is the eagerness of the Prophet ﷺ over the Qur'an as it came down, with the teaching to let the revelation be completed. In 21:37 it is the hurry of those who dared the punishment to come. Here the word comes with a direction attached. In 20:84 Musa (AS) says: to You, my Lord.",
+            "bn": "কুরআনে তাড়াহুড়ার কথা আরও জায়গায় আছে, আর একেক জায়গায় তাড়াটা একেক জিনিসের জন্য। এ সূরারই ২০:১১৪ আয়াতে আছে নাযিল হতে থাকা কুরআন নিয়ে নবী ﷺ-এর আগ্রহ, আর ওহি পূর্ণ হতে দেওয়ার শিক্ষা। ২১:৩৭ আয়াতে আছে সেই লোকদের তাড়া, যারা শাস্তি এনে দেখাতে বলত। এখানে তাড়ার কথাটার সঙ্গে একটা দিকও বলা আছে। ২০:৮৪ আয়াতে মূসা (আঃ) বলেন, হে আমার রব, আপনার দিকে।"
+          },
+          {
+            "en": "The people in this story are the Children of Israel of that generation, and what happened among them while Musa (AS) was at the mountain belongs to 20:85 and the verses after it. The verse describes what the text describes and licenses nothing against any living person or community. It records a question put to Musa (AS) by his Lord, the next verse records the answer he gave, and both are kept for us to learn from.",
+            "bn": "এ কাহিনির মানুষেরা সেই প্রজন্মের বনী ইসরাঈল। মূসা (আঃ) পাহাড়ে থাকার সময় তাদের মধ্যে যা ঘটেছিল, তার কথা ২০:৮৫ আর তার পরের আয়াতগুলোতে। আয়াত যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে তা কিছুরই অনুমতি দেয় না। এখানে আছে মূসা (আঃ)-কে করা তাঁর রবের এক প্রশ্ন, আর পরের আয়াতে তাঁর দেওয়া জবাব। দুটিই রাখা হয়েছে আমাদের শেখার জন্য।"
+          },
+          {
+            "en": "What can a reader take from it? The question can be put to one's own week. What made me hurry today, and away from whom? Most of our haste is for ordinary things: a queue, a deadline, a message. Some of it can be turned elsewhere: rising at the first words of the adhan, giving the charity we had in mind before the day is out, returning to Allah the same evening we slip. And where people depend on us, we can leave them in good hands before we go.",
+            "bn": "পাঠক এ থেকে কী নিতে পারেন? প্রশ্নটা নিজের সপ্তাহের সামনে রাখা যায়। আজ কিসে আমাকে তাড়া দিল, আর কাদের কাছ থেকে সরিয়ে নিল? আমাদের বেশির ভাগ তাড়া সাধারণ জিনিসের জন্য: লাইন, সময়সীমা, একটা মেসেজ। তার কিছুটা অন্য দিকে ফেরানো যায়। আযানের শুরুতেই উঠে পড়া যায়। যে দান করব ভেবেছি, দিন ফুরানোর আগেই তা করা যায়। ভুল হলে সেদিন সন্ধ্যাতেই আল্লাহর কাছে ফেরা যায়। আর যাঁরা আমাদের উপর নির্ভর করেন, যাওয়ার আগে তাঁদের ভালো কারও হাতে রেখে যাওয়া যায়।"
+          }
+        ]
+      }
+    ]
+  },
   "20:85": {
     "sections": [
       {

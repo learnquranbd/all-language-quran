@@ -67247,6 +67247,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let good manners be the sign of your understanding: honour the Messenger ﷺ, and when you need someone, wait with patience instead of calling them out.",
     "lessonBn": "আপনার আদবই হোক আপনার বুঝের চিহ্ন: রাসূল ﷺ-কে সম্মান করুন, আর কাউকে দরকার হলে ডাকাডাকি না করে সবরের সঙ্গে অপেক্ষা করুন।"
+  },
+  "20:83": {
+    "reflectionEn": "The surah has been speaking to a whole people: their rescue, their food, the forgiveness held open to them. Then it turns to one man and uses his name: what made you hasten from your people, O Musa? He had gone ahead to the mountain where his Lord had appointed a meeting, and he was there before them. His reply, in the next verse, has a direction in it: I hastened to You, my Lord, that You be pleased. I hurry all day and seldom ask what is pulling me. If I were asked by name what made me leave one thing and run to another, would my answer have my Lord in it, or only a clock?",
+    "reflectionBn": "এতক্ষণ কথা চলছিল গোটা এক সম্প্রদায়ের সঙ্গে: তাদের উদ্ধার, তাদের খাবার, তাদের জন্য খোলা রাখা মাগফিরাত। এবার কথা ঘুরল একজনের দিকে, তাঁর নাম ধরে: হে মূসা, কিসে তোমাকে তোমার সম্প্রদায় ছেড়ে এত তাড়াতাড়ি নিয়ে এল? যে পাহাড়ে রব সাক্ষাতের সময় ঠিক করেছিলেন, তিনি সেখানে সবার আগে পৌঁছে গেছেন। পরের আয়াতে তাঁর জবাবে একটা দিক আছে: হে আমার রব, আমি আপনার দিকেই ছুটে এসেছি, যাতে আপনি সন্তুষ্ট হন। আমি সারা দিন ছুটি, কিন্তু কিসের টানে ছুটি, তা কমই ভাবি। আমার নাম ধরে কেউ যদি জিজ্ঞেস করে, এটা ফেলে ওটার দিকে কেন দৌড়ালে, আমার জবাবে কি রবের কথা থাকবে, নাকি শুধু ঘড়ির কথা?",
+    "pointsEn": [
+      "What did I rush toward today, and could I say of any of it that I was hurrying to Allah?",
+      "When the adhan is called, what usually holds me back, and what would help me rise sooner?",
+      "Which good deed do I keep putting off that I could do before tonight?",
+      "Musa (AS) left his brother with his people. When I go off to something good, whom do I ask to look after those who need me?",
+      "If pleasing Allah were my only reason, which of this week's errands would still be on my list?"
+    ],
+    "pointsBn": [
+      "আজ আমি কিসের দিকে ছুটেছি? তার কোনোটা নিয়ে কি বলতে পারি, এ তাড়া ছিল আল্লাহর দিকে?",
+      "আযান হলে সাধারণত কী আমাকে আটকে রাখে, আর কী করলে আমি আরও আগে উঠতে পারব?",
+      "কোন ভালো কাজটা আমি বারবার পিছিয়ে দিচ্ছি, অথচ আজ রাতের আগেই করা যায়?",
+      "মূসা (আঃ) ভাইকে রেখে গিয়েছিলেন নিজের লোকদের কাছে। ভালো কোনো কাজে বেরোলে, আমাকে যাঁদের দরকার, তাঁদের দেখার ভার আমি কাকে দিয়ে যাই?",
+      "আল্লাহকে সন্তুষ্ট করাই যদি আমার একমাত্র কারণ হতো, এ সপ্তাহের কোন কাজগুলো তখনো তালিকায় থাকত?"
+    ],
+    "lessonEn": "Notice what you hurry toward. Let some of your haste each day be for Allah and His pleasure, and leave those who depend on you in good hands as you go.",
+    "lessonBn": "কিসের দিকে ছুটছেন, খেয়াল করুন। প্রতিদিনের তাড়ার কিছুটা থাকুক আল্লাহর জন্য, তাঁর সন্তুষ্টির জন্য। আর যাঁরা আপনার উপর নির্ভর করেন, যাওয়ার আগে তাঁদের ভালো কারও হাতে রেখে যান।"
   }
 };
 
