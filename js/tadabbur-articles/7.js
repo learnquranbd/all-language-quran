@@ -15715,6 +15715,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:175": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Signs Were Detailed",
+          "bn": "নিদর্শন খুলে বলার পরে"
+        },
+        "p": [
+          {
+            "en": "The verses before this one speak of everyone. In 7:172 the children of Adam are asked, am I not your Lord, and they say yes; 7:173 closes the plea that their fathers misled them. Then 7:174 says: thus We detail the signs, and perhaps they will return. The next thing recited is the news of one man who was given Allah's signs and went the other way. Ma'arif al-Qur'an draws the link: the earlier verses told of the covenant with all people and of some who did not keep their pledge, and this story comes after them.",
+            "bn": "এর আগের আয়াতগুলো সব মানুষের কথা বলে। ৭:১৭২ আয়াতে আদমসন্তানদের জিজ্ঞেস করা হয়, আমি কি তোমাদের রব নই? তারা বলে, হ্যাঁ। বাপ-দাদা ভুল পথে নিয়েছিল, এই অজুহাতের পথ বন্ধ করে ৭:১৭৩। তারপর ৭:১৭৪ বলে, এভাবেই আমি নিদর্শনগুলো খুলে খুলে বলি, হয়তো তারা ফিরে আসবে। এর ঠিক পরেই পড়ে শোনানো হচ্ছে একজন লোকের খবর, যে আল্লাহর নিদর্শন পেয়েও উল্টো দিকে হাঁটল। যোগসূত্রটা মাআরিফুল কুরআন ধরিয়ে দেয়: আগের আয়াতগুলোয় ছিল সব মানুষের সঙ্গে নেওয়া অঙ্গীকারের কথা, আর এমন কিছু লোকের কথা যারা কথা রাখেনি। তাদের পরেই এ কাহিনি।"
+          },
+          {
+            "en": "The verse has thirteen Arabic words. After the command to recite, it moves in four steps: We gave him Our signs, he slipped out of them, Satan caught up with him, and he became one of those who went astray. The reflection on 7:176 takes up who the man was and the likeness of the dog, and the one on 7:177 the verdict on the people who denied. This page stays with the four steps.",
+            "bn": "আয়াতটি আরবিতে তেরো শব্দের। পড়ে শোনানোর হুকুমের পর কথা এগোয় চার ধাপে: আমি তাকে আমার নিদর্শন দিলাম, সে সেগুলো থেকে বেরিয়ে গেল, শয়তান তার নাগাল পেল, আর সে পথভ্রষ্টদের একজন হয়ে গেল। লোকটি কে ছিল আর কুকুরের উপমার মানে কী, সে আলোচনা ৭:১৭৬ আয়াতে। যারা মিথ্যা বলেছে তাদের নিয়ে রায় ৭:১৭৭ আয়াতে। এ পাতা থাকছে ওই চারটি ধাপ নিয়েই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Recite This Man's News",
+          "bn": "লোকটির খবর পড়ে শোনাও"
+        },
+        "p": [
+          {
+            "en": "Wa-tlu 'alayhim naba'a alladhi: recite to them the news of the one. At-Tabari reads the command as addressed to Muhammad ﷺ, takes them as his people, and explains naba' as the man's report and his story. The Muyassar widens them to his community. Al-Qurtubi opens from another side, with the People of the Book, who knew this story in the Torah. Ma'arif al-Qur'an gives the purpose: to show how a devoted scholar and spiritual leader lost his knowledge, wisdom and fame by following worldly desires.",
+            "bn": "ওয়াতলু আলাইহিম নাবাআল্লাযী: তাদের সেই লোকের খবর পড়ে শোনাও। তাবারীর কাছে হুকুমটা মুহাম্মদ ﷺ-এর প্রতি, 'তাদের' মানে তাঁর কওম, আর 'নাবা' মানে লোকটির খবর ও কাহিনি। মুয়াসসার 'তাদের' কথাটাকে ছড়িয়ে দেয় তাঁর গোটা উম্মতের উপর। কুরতুবী শুরু করেন আরেক দিক থেকে, আহলে কিতাবের কথা দিয়ে। এ কাহিনি তারা তাওরাত থেকেই জানত। শোনানোর উদ্দেশ্যটা বলে মাআরিফুল কুরআন: একজন নিবেদিত আলেম ও আধ্যাত্মিক নেতা কীভাবে দুনিয়ার চাহিদার পেছনে ছুটে নিজের জ্ঞান, প্রজ্ঞা আর খ্যাতি হারাল, তা দেখানো।"
+          },
+          {
+            "en": "The same opening, recite to them the news of, stands in three other verses. In 5:27 it is the news of Adam's two sons, in 10:71 of Nuh (AS), and in 26:69 of Ibrahim (AS). In each of those the hearer learns at once whose news it is. Here the place where a name could stand is filled by a description: the one to whom We gave Our signs.",
+            "bn": "'তাদের অমুকের খবর পড়ে শোনাও', ঠিক এই শুরুটা আরও তিনটি আয়াতে আছে। ৫:২৭ আয়াতে আদমের দুই ছেলের খবর, ১০:৭১ আয়াতে নূহ (আঃ)-এর, আর ২৬:৬৯ আয়াতে ইবরাহীম (আঃ)-এর। ওসব জায়গায় শ্রোতা শুরুতেই জেনে যায় খবরটা কার। এখানে নামের জায়গায় বসেছে একটা পরিচয়: যাকে আমি আমার নিদর্শন দিয়েছিলাম।"
+          },
+          {
+            "en": "Who was he? The early authorities gave several names, and the reflection on 7:176 sets them out with their sides. The dispute stays open here too. At-Tabari says the right course is to say what Allah said and affirm the plain sense of the revelation. Al-Baghawi also carries a reading from Qatada that needs no name at all: this is a parable Allah struck for whoever is offered guidance and refuses to accept it.",
+            "bn": "লোকটি কে? প্রথম যুগের আলেমদের কাছ থেকে কয়েকটি নাম এসেছে, আর কে কোন পক্ষে তা ৭:১৭৬ আয়াতের আলোচনায় সাজানো আছে। মতভেদটা এখানেও খোলাই থাকছে। তাবারীর মতে সঠিক পথ হলো আল্লাহ যা বলেছেন তা-ই বলা, আর ওহীর সোজা অর্থটা মেনে নেওয়া। বাগাভী কাতাদার এমন এক ব্যাখ্যাও এনেছেন, যাতে কোনো নামই লাগে না: এ হলো আল্লাহর দেওয়া দৃষ্টান্ত, এমন প্রত্যেকের জন্য যার সামনে হিদায়াত তুলে ধরা হয় আর সে তা নিতে অস্বীকার করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What He Had Been Given",
+          "bn": "তাকে কী দেওয়া হয়েছিল"
+        },
+        "p": [
+          {
+            "en": "Ataynahu ayatina: We gave him Our signs. The commentators, at-Tabari reports, differed over what these were. One side says Allah's Greatest Name; he carries it from as-Suddi and Ibn 'Abbas, and beside it Ibn Zayd's words that the man asked Allah for nothing without being given it. Another side, again from Ibn 'Abbas, says he was given a book. Some said prophethood. Al-Qurtubi quotes al-Mawardi rejecting that, since Allah chooses for it only one He knows will not leave obedience for disobedience, and Ibn Kathir too says it is not sound.",
+            "bn": "আতাইনাহু আয়াতিনা: আমি তাকে আমার নিদর্শন দিয়েছিলাম। তাবারী জানান, এই নিদর্শন কী ছিল তা নিয়ে তাফসীরকারদের মতভেদ আছে। এক পক্ষ বলেন, আল্লাহর ইসমে আযম, তাঁর সবচেয়ে মহান নাম। তাবারী এ মত এনেছেন সুদ্দী ও ইবন আব্বাস (রাঃ) থেকে। এর পাশেই রেখেছেন ইবন যায়দের কথা: লোকটি আল্লাহর কাছে যা-ই চাইত, তা-ই পেত। আরেক পক্ষের মত, সেটিও ইবন আব্বাস (রাঃ) থেকে, তাকে একটি কিতাব দেওয়া হয়েছিল। কেউ কেউ নবুওয়াতের কথাও বলেছেন। কুরতুবী মাওয়ারদীর উক্তি এনেছেন, যিনি এ মত নাকচ করেন। কারণ আল্লাহ নবুওয়াতের জন্য কেবল এমন মানুষকেই বেছে নেন, যাঁর ব্যাপারে তাঁর জানা আছে যে তিনি আনুগত্য ছেড়ে নাফরমানিতে যাবেন না। ইবন কাসীরও বলেন, এ মত সঠিক নয়।"
+          },
+          {
+            "en": "At-Tabari's own judgement starts from the word. Ayat are proofs and evidences, so the verse speaks of a man to whom Allah gave His proofs. He then tests each sense against two names, Bal'am and Umayya ibn Abi as-Salt. If the proofs are those in a scripture sent down to a prophet, which this man studied, either name is possible, since Umayya is said to have read the earlier books. If they are a book sent down to the man himself, or the Greatest Name, Umayya is ruled out, for no one holds that he was given such a thing. At-Tabari settles neither the sense nor the man.",
+            "bn": "তাবারীর নিজের বিচার শুরু হয় শব্দটা থেকে। আয়াত মানে দলিল ও প্রমাণ। তাই এখানে এমন এক লোকের কথা, যাকে আল্লাহ তাঁর প্রমাণ দিয়েছিলেন। এরপর তিনি প্রতিটি অর্থ দুটি নামের সঙ্গে মিলিয়ে দেখেন, বালআম আর উমাইয়া ইবন আবিস সালত। প্রমাণ বলতে যদি কোনো নবীর উপর নাযিল হওয়া কিতাবের দলিল বোঝায়, যা এ লোক শিখেছিল, তাহলে দুজনের যে কেউ হতে পারে। কারণ বলা হয়, উমাইয়া আগের কিতাবগুলো পড়েছিল। আর যদি বোঝায় লোকটির নিজের উপর নাযিল হওয়া কিতাব, কিংবা ইসমে আযম, তাহলে উমাইয়া বাদ পড়ে যায়। এমন কিছু সে পেয়েছিল, এ কথা কেউই বলে না। শেষ পর্যন্ত তিনি অর্থটাও ঠিক করে দেন না, লোকটিকেও না।"
+          },
+          {
+            "en": "As-Sa'di reads the phrase as learning: Allah taught him His Book, and he became a great scholar. The Muyassar says he was given Allah's proofs and evidences and learned them. Al-Qurtubi's account pauses over the plural: the verse says Our signs, and did not say a sign. So the commentators part over the content and still describe a man to whom a great deal was given. Whatever went wrong afterwards, it was not that he had never been shown.",
+            "bn": "সা'দী কথাটা বোঝেন ইলম হিসেবে: আল্লাহ তাকে তাঁর কিতাব শেখালেন, আর সে হয়ে উঠল বড় আলেম। মুয়াসসারের কথা, তাকে আল্লাহর দলিল ও প্রমাণ দেওয়া হয়েছিল, আর সে তা শিখেও নিয়েছিল। কুরতুবীর বিবরণে নজর যায় বহুবচনের দিকে: আয়াত বলছে 'আমার নিদর্শনগুলো', 'একটা নিদর্শন' বলেনি। তাহলে জিনিসটা কী, তা নিয়ে তাফসীরকারেরা আলাদা হলেও সবার বর্ণনায় লোকটি অনেক কিছু পাওয়া একজন। পরে যা-ই ঘটে থাকুক, তাকে কখনো দেখানো হয়নি বলে ঘটেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Skin, or a Garment",
+          "bn": "সাপের খোলস, নাকি গায়ের কাপড়"
+        },
+        "p": [
+          {
+            "en": "Fa-nsalakha minha: so he slipped out of them. Al-Baghawi and al-Qurtubi both explain the verb by the snake that comes out of its skin, and al-Qurtubi defines insilakh simply as going out. Ma'arif al-Qur'an presses the picture further. The snake leaves its old skin behind and has no more concern with it; in the same way, it says, the man had totally disregarded the knowledge and wisdom Allah had granted him.",
+            "bn": "ফানসালাখা মিনহা: তারপর সে সেগুলো থেকে বেরিয়ে গেল। বাগাভী ও কুরতুবী দুজনেই ক্রিয়াটা বোঝান সাপ দিয়ে, যে নিজের খোলস ছেড়ে বেরিয়ে আসে। কুরতুবীর সংজ্ঞায় ইনসিলাখ মানে সোজা কথায় বেরিয়ে যাওয়া। মাআরিফুল কুরআন ছবিটাকে আরও এগিয়ে নেয়। সাপ পুরোনো খোলস পেছনে ফেলে যায়, তার সঙ্গে আর কোনো সম্পর্ক রাখে না। লোকটিও তেমনি আল্লাহর দেওয়া জ্ঞান ও প্রজ্ঞাকে পুরোপুরি উপেক্ষা করেছিল।"
+          },
+          {
+            "en": "The same root is used in two other verses. In 9:5 it describes the sacred months when they have passed, and the reflection there traces the word to the stripping of a hide. In 36:37 it describes the night: We strip the day from it, and at once they are in darkness. Set beside those, the verb here suggests something that had been close around the man and then parted from him.",
+            "bn": "এ শব্দের মূল আরও দুটি আয়াতে এসেছে। ৯:৫ আয়াতে হারাম মাসগুলো পার হয়ে যাওয়ার কথায়, আর সেখানকার আলোচনা শব্দটার গোড়া খুঁজে পায় পশুর চামড়া ছাড়ানোতে। ৩৬:৩৭ আয়াতে রাতের কথায়: আমি তা থেকে দিনকে খসিয়ে নিই, অমনি তারা অন্ধকারে পড়ে যায়। এ দুটির পাশে রাখলে মনে হয়, এখানকার ক্রিয়াটা এমন কিছুর কথা বলছে যা লোকটিকে একেবারে কাছ থেকে ঘিরে ছিল, তারপর আলাদা হয়ে গেল।"
+          },
+          {
+            "en": "As-Sa'di chooses another picture. What the man slipped out of, in his reading, was being truly described by knowledge of Allah's signs. Such knowledge, he explains, leaves its owner marked by noble character and good deeds and lifts him to the highest ranks. This man put the Book of Allah behind his back, threw away the character the Book commands, and took it off as a garment is taken off. By that measure a person can keep every fact he learned and still have slipped out.",
+            "bn": "সা'দী বেছে নেন অন্য ছবি। তাঁর ব্যাখ্যায় লোকটি বেরিয়ে গেল আল্লাহর আয়াতের জ্ঞানে সত্যিকার অর্থে গুণান্বিত থাকার অবস্থা থেকে। তিনি বলেন, এই জ্ঞান যার থাকে, তার চরিত্র হয় সুন্দর, আমল হয় ভালো, আর সে ওঠে সবচেয়ে উঁচু মর্যাদায়। এ লোক আল্লাহর কিতাব পিঠের পেছনে ফেলে রাখল, কিতাব যে চরিত্রের হুকুম দেয় তা ছুড়ে ফেলল, গা থেকে কাপড় খোলার মতো করে তা খুলে ফেলল। এই মাপে দেখলে, শেখা প্রতিটি তথ্য মনে রেখেও মানুষ বেরিয়ে গিয়ে থাকতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Let Go of Whom",
+          "bn": "কে কাকে ছাড়ল"
+        },
+        "p": [
+          {
+            "en": "In the verse's own wording the man does the leaving. One report from Ibn 'Abbas, in at-Tabari, keeps to that: Allah had given him His signs and he left them. At-Tabari explains it the same way: he went out of the signs Allah had given him and disowned them. The Muyassar is stronger: he learned the proofs, then disbelieved in them and threw them behind his back.",
+            "bn": "আয়াতের নিজের ভাষায় ছেড়ে যাওয়ার কাজটা লোকটির। তাবারীতে ইবন আব্বাস (রাঃ)-এর একটি বর্ণনা এ কথাতেই থাকে: আল্লাহ তাকে নিদর্শন দিয়েছিলেন, আর সে সেগুলো ছেড়ে দিল। তাবারীর ব্যাখ্যাও তা-ই: আল্লাহর দেওয়া নিদর্শন থেকে সে বেরিয়ে গেল, সেগুলোর সঙ্গে সম্পর্ক অস্বীকার করল। মুয়াসসারের ভাষা আরও কড়া: সে দলিলগুলো শিখল, তারপর সেগুলোর সঙ্গে কুফরি করল, পিঠের পেছনে ছুড়ে ফেলল।"
+          },
+          {
+            "en": "Other wordings describe a taking away. In at-Tabari, Ibn Jurayj relates from Ibn 'Abbas that the knowledge was drawn out of him. Al-Qurtubi says the same of the knowledge he used to have, and records, as something said, that the phrase is turned around: the signs slipped off the man. A longer report from Ibn 'Abbas has Allah strip him of what he had been upon, after he had given way. The commentaries read here do not argue the point out, and this page leaves both readings standing.",
+            "bn": "অন্য কিছু বর্ণনায় আছে কেড়ে নেওয়ার কথা। তাবারীতে ইবন জুরাইজ ইবন আব্বাস (রাঃ) থেকে জানান, তার ভেতর থেকে জ্ঞান টেনে বের করে নেওয়া হয়েছিল। কুরতুবীও বলেন, যে জ্ঞান তার ছিল, তা-ই টেনে নেওয়া হয়। 'বলা হয়' কথাটা জুড়ে তিনি আরেকটি মত আনেন: বাক্যটা আসলে উল্টো করে বলা, নিদর্শনগুলোই লোকটির গা থেকে খসে পড়েছিল। ইবন আব্বাস (রাঃ)-এর এক লম্বা বর্ণনায় আছে, সে চাপের কাছে নতি স্বীকার করার পর আল্লাহ তাকে তার আগের অবস্থা থেকে বের করে দেন। এখানে পড়া তাফসীরগুলো এ নিয়ে তর্কে যায় না। এ পাতাও দুটি পাঠই রেখে দিচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Caught Outside the Fortress",
+          "bn": "দুর্গের বাইরে ধরা পড়া"
+        },
+        "p": [
+          {
+            "en": "Fa-atba'ahu ash-shaytan: then Satan caught up with him. Al-Baghawi explains the verb as reached him and overtook him, and al-Qurtubi gives the usage: atba'tu al-qawm, I caught up with the people. At-Tabari reads it another way: Satan made the man his own follower, who goes by his command in disobeying Allah. Ibn Kathir describes the outcome: Satan gained mastery over him, so that whatever he ordered, the man carried out.",
+            "bn": "ফাআতবাআহুশ শাইতান: তখন শয়তান তার নাগাল পেল। বাগাভী ক্রিয়াটার অর্থ করেন, তার কাছে পৌঁছে গেল, তাকে ধরে ফেলল। কুরতুবী আরবদের ব্যবহার দেখান: আতবা'তুল কাওম, মানে আমি লোকগুলোর নাগাল পেলাম। তাবারী পড়েন অন্যভাবে: শয়তান লোকটিকে নিজের অনুসারী বানিয়ে নিল, যে আল্লাহর নাফরমানিতে তারই হুকুম মেনে চলে। ইবন কাসীর জানান ফলটা কী হলো: শয়তান তার উপর চেপে বসল, আর যা-ই হুকুম করল, সে তা পালন করল।"
+          },
+          {
+            "en": "For two commentators the order of the words carries the lesson. As-Sa'di says Satan gained power over him when he left the fortified stronghold, and then drove him hard into sins. Ma'arif al-Qur'an says that as long as he possessed the knowledge of the signs, Satan was unable to possess him, and that once he was deprived of it Satan overtook him. The verse names the slipping out first and the catching second.",
+            "bn": "দুই তাফসীরে শিক্ষাটা লুকিয়ে আছে কথাগুলোর ক্রমে। সা'দী বলেন, লোকটি মজবুত দুর্গ ছেড়ে বেরোতেই শয়তান তার উপর ক্ষমতা পেল, তারপর তাকে জোরে ঠেলে নিয়ে গেল গুনাহের দিকে। মাআরিফুল কুরআন বলে, যতদিন নিদর্শনের জ্ঞান তার কাছে ছিল, শয়তান তাকে কাবু করতে পারেনি। সে জ্ঞান থেকে বঞ্চিত হতেই শয়তান তাকে ধরে ফেলল। আয়াত আগে বলে বেরিয়ে যাওয়ার কথা, পরে ধরা পড়ার কথা।"
+          },
+          {
+            "en": "Fa-kana mina al-ghawin: and he became one of those who went astray. At-Tabari explains the word as those who perish, because the man strayed, went against his Lord's command and obeyed Satan. As-Sa'di measures the fall: he had been one of the rightly guided who guide others. The same word closes 15:42, where Iblis is told he has no authority over Allah's servants, except those who follow him, of the ghawin. There too it is the person who does the following.",
+            "bn": "ফাকানা মিনাল গাবীন: ফলে সে হয়ে গেল পথভ্রষ্টদের একজন। তাবারী শব্দটার অর্থ করেন ধ্বংস হয়ে যাওয়া লোক। কারণ লোকটি পথ হারিয়েছিল, রবের হুকুমের বিরুদ্ধে গিয়েছিল, আর শয়তানের কথা মেনেছিল। সা'দী দেখান সে কত উপর থেকে পড়ল: একসময় সে ছিল সঠিক পথের মানুষ, অন্যদেরও পথ দেখাত। একই শব্দে শেষ হয় ১৫:৪২ আয়াত। সেখানে ইবলীসকে বলা হয়, আল্লাহর বান্দাদের উপর তার কোনো ক্ষমতা নেই, তবে পথভ্রষ্টদের মধ্যে যারা তার পেছনে চলে তাদের কথা আলাদা। সেখানেও পেছনে চলার কাজটা মানুষের নিজের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Reports Say Happened",
+          "bn": "বর্ণনায় যা পাওয়া যায়"
+        },
+        "p": [
+          {
+            "en": "The verse does not say how he came to leave. Two short reports offer an answer, and they remain reports about a man the Qur'an leaves unnamed. In at-Tabari, Ibn 'Abbas says the man's kinsmen, afraid of Musa (AS) and his army, asked him to pray that Allah turn them back. He replied that if he did so, \"my world and my Hereafter are gone\" (our translation). They kept at him until he prayed against Musa (AS) and those with him.",
+            "bn": "সে কীভাবে বেরিয়ে গেল, আয়াত তা বলে না। ছোট দুটি বর্ণনায় একটা উত্তর মেলে, তবে সেগুলো বর্ণনাই, এমন এক লোককে নিয়ে যার নাম কুরআন বলেনি। তাবারীতে ইবন আব্বাস (রাঃ) বলেন, মূসা (আঃ) ও তাঁর বাহিনীর ভয়ে লোকটির আত্মীয়রা তাকে ধরল, সে যেন দু'আ করে আল্লাহ তাঁদের ফিরিয়ে দেন। সে বলল, এমন করলে \"আমার দুনিয়া ও আখিরাত শেষ\" (আমাদের অনুবাদ)। তারা তার পিছু ছাড়ল না, শেষে সে তাঁদের বিরুদ্ধে দু'আ করেই ফেলল।"
+          },
+          {
+            "en": "The other, in Ibn Kathir, is from Malik ibn Dinar. The man was a scholar of the Children of Israel whose prayers were answered. Musa (AS) sent him to the king of Madyan to call him to Allah; the king gave him land and gifts, and he took the king's religion and left that of Musa. One report has pressure, the other a gift. Longer tales are told of him too. The verse supports none of their details, so they are left out here.",
+            "bn": "অন্যটি ইবন কাসীরে, মালিক ইবন দীনারের কথা। লোকটি ছিল বনী ইসরাঈলের এক আলেম, যার দু'আ কবুল হতো। মূসা (আঃ) তাকে মাদইয়ানের রাজার কাছে পাঠালেন আল্লাহর দিকে ডাকতে। রাজা তাকে জমি আর উপহার দিল, আর সে মূসা (আঃ)-এর দ্বীন ছেড়ে রাজার ধর্ম ধরল। একটি বর্ণনায় চাপ, অন্যটিতে উপহার। তাকে নিয়ে আরও লম্বা কাহিনিও চালু আছে। সেসবের খুঁটিনাটির পক্ষে আয়াতে কিছু নেই, তাই এখানে সেগুলো আনা হলো না।"
+          },
+          {
+            "en": "No hadith that the commentaries tie to this verse could be confirmed in its own collection, so none is quoted. Ibn Kathir brings one that Abu Ya'la relates from Hudhayfa, about a reciter of the Qur'an who later abandons it. Al-Qurtubi brings another, naming no collection, on two kinds of knowledge. Only their topics are given here, and no grading. Nothing is built on them, and they are applied to no group.",
+            "bn": "তাফসীরগুলো এ আয়াতের সঙ্গে যেসব হাদীস জুড়েছে, তার কোনোটিই মূল সংকলনে মিলিয়ে নিশ্চিত করা যায়নি। তাই কোনো হাদীস উদ্ধৃত করা হলো না। ইবন কাসীর একটি এনেছেন, যা আবু ইয়া'লা হুযাইফা (রাঃ) থেকে বর্ণনা করেন। তার বিষয় কুরআনের এমন এক পাঠক, যে পরে তা ছেড়ে দেয়। কুরতুবী আরেকটি এনেছেন কোনো সংকলনের নাম ছাড়া, দুই রকম জ্ঞান নিয়ে। এখানে শুধু বিষয়টুকু জানানো হলো, কোনো মান বলা হলো না। এর উপর কোনো কথা দাঁড় করানো হয়নি, কোনো দলের উপরও এগুলো খাটানো হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Living Scholar Is This Man",
+          "bn": "জীবিত কোনো আলেম এই লোক নন"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse tells of one man and withholds his name. It licenses nothing against any living person or community. No reader may call a living scholar, teacher or preacher this man, and no one may use him against a people, since the reports do not even agree on which people he came from. Nor does the verse cast doubt on learning. In as-Sa'di's reading the learning was his fortress, and the harm began when he left it.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াত একজন লোকের কথা বলে, আর তার নামটা বলে না। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি এ আয়াত দেয় না। জীবিত কোনো আলেম, শিক্ষক বা বক্তাকে এই লোক বলার অধিকার কোনো পাঠকের নেই। তাকে দেখিয়ে কোনো জাতিকে দোষ দেওয়াও চলে না, কারণ সে কোন জাতির লোক, তা নিয়েই বর্ণনাগুলো একমত নয়। আয়াত ইলমের উপরেও সন্দেহ ফেলে না। সা'দীর পাঠে ইলমই ছিল তার দুর্গ, ক্ষতি শুরু হয়েছে সেখান থেকে বেরোনোর পর।"
+          },
+          {
+            "en": "A reader can ask a quieter question about himself. Every Muslim has been handed some of Allah's signs: verses learned by heart, a warning that once struck home, a prayer kept on time. Slipping out of them makes no noise. The verse is still remembered but no longer obeyed; the duty is still praised but no longer done. As-Sa'di's garment helps here, because what has been taken off can be noticed, and while life lasts it can be put on again.",
+            "bn": "পাঠক নিজেকে নিয়ে আরও নিরিবিলি একটা প্রশ্ন করতে পারেন। আল্লাহর কিছু না কিছু নিদর্শন প্রত্যেক মুসলিমের হাতে এসেছে: মুখস্থ করা আয়াত, একদিন বুকে গিয়ে লাগা কোনো সতর্কবাণী, সময়মতো পড়া নামাজ। এগুলো থেকে বেরিয়ে যাওয়ার কোনো শব্দ হয় না। আয়াত মনে আছে, মানা হচ্ছে না। ফরজের প্রশংসা মুখে আছে, আমলে নেই। সা'দীর কাপড়ের ছবিটা এখানে কাজে লাগে। গা থেকে কী খুলে গেছে তা টের পাওয়া যায়, আর যতদিন জীবন আছে, আবার গায়ে তুলে নেওয়াও যায়।"
+          },
+          {
+            "en": "Al-Qurtubi ends his remark on knowledge like this man's with a prayer: he seeks refuge in Allah from it, and asks Him for success and for a death in true certainty. The Qur'an's own prayer in 3:8 stands well beside his: our Lord, do not let our hearts deviate after You have guided us. Both are the prayers of people who already have something to lose. The verse leaves them a question: of all that Allah has shown me, what do I still live inside, and what do I only remember?",
+            "bn": "এই লোকের জ্ঞানের মতো জ্ঞান নিয়ে কথা শেষ করে কুরতুবী দু'আ করেন: এ থেকে তিনি আল্লাহর আশ্রয় চান, আর চান তাওফীক ও খাঁটি ইয়াকীনের উপর মৃত্যু। এর পাশে সুন্দর মানায় কুরআনের নিজের দু'আ, ৩:৮ আয়াতে: হে আমাদের রব, আমাদের পথ দেখানোর পর আমাদের অন্তরকে বাঁকা করে দেবেন না। দুটিই এমন মানুষের দু'আ, যাদের হারানোর মতো কিছু আছে। আয়াত তাদের সামনে একটা প্রশ্ন রেখে যায়: আল্লাহ আমাকে যা যা দেখিয়েছেন, তার কোনটার ভেতরে আমি এখনো বাস করি, আর কোনটা কেবল মনে রেখেছি?"
+          }
+        ]
+      }
+    ]
+  },
   "7:176": {
     "sections": [
       {

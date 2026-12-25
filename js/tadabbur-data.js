@@ -61433,6 +61433,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not put a reminder aside once you have heard it, and when you see a wrong, speak against it gently and honestly; the verse names those who forbade evil as saved.",
     "lessonBn": "উপদেশ একবার কানে এলে সরিয়ে রাখবেন না। অন্যায় দেখলে নরমভাবে, সৎভাবে তার বিরুদ্ধে কথা বলুন। আয়াত নাজাতের কথা বলেছে তাদেরই, যারা মন্দ কাজে বাধা দিত।"
+  },
+  "7:175": {
+    "reflectionEn": "The Prophet ﷺ is told to recite a man's news, and the verse keeps back the man's name. What it gives is the order of events. First comes a gift: Allah gave him His signs. Then a movement: he slipped out of them. Only after that does Satan catch up with him, and only at the end is he counted among those who went astray. Nothing is said of a sudden attack. The danger opened when he stepped out of what had been given to him. I hold some of Allah's signs too: words I have read, warnings I have heard, habits I once kept. Which of them still cover my life, and which have I quietly slipped out of?",
+    "reflectionBn": "নবী ﷺ-কে বলা হচ্ছে এক লোকের খবর পড়ে শোনাতে, অথচ লোকটির নাম আয়াত বলে না। বলে শুধু ঘটনাগুলো কোনটার পরে কোনটা ঘটল। প্রথমে এক দান: আল্লাহ তাকে তাঁর নিদর্শন দিলেন। তারপর তার নিজের সরে যাওয়া: সে সেগুলো থেকে বেরিয়ে গেল। এর পরেই কেবল শয়তান তার নাগাল পায়, আর সবার শেষে সে গোনা হয় পথভ্রষ্টদের মধ্যে। হঠাৎ কোনো হামলার কথা এখানে নেই। যা তাকে দেওয়া হয়েছিল, তার বাইরে পা রাখতেই বিপদের শুরু। আল্লাহর কিছু নিদর্শন আমার হাতেও আছে: পড়া কিছু কথা, শোনা কিছু সতর্কবাণী, একসময় ধরে রাখা কিছু অভ্যাস। এর কোনগুলো এখনো আমার জীবনকে ঢেকে রেখেছে, আর কোনগুলো থেকে আমি চুপচাপ বেরিয়ে এসেছি?",
+    "pointsEn": [
+      "What did I once know and practise that has now become only something I know about?",
+      "When did I last change something because of a verse I had just read or heard?",
+      "What loosens my hold more easily: people who keep asking, or a gift that is hard to refuse?",
+      "Which good habit, if I let it go, would leave me easiest to catch?",
+      "When I hear this man's news, whose face comes to mind first, and why is it not my own?"
+    ],
+    "pointsBn": [
+      "এমন কী আছে, যা একসময় জানতাম আর মানতাম, অথচ এখন শুধু জানাটুকুই রয়ে গেছে?",
+      "কোনো আয়াত পড়ে বা শুনে শেষ কবে আমি নিজের মধ্যে কিছু বদলেছি?",
+      "কোনটা আমার মুঠি সহজে আলগা করে দেয়: মানুষের বারবার চাপাচাপি, নাকি এমন কোনো উপহার যা ফেরানো কঠিন?",
+      "কোন ভালো অভ্যাসটা ছেড়ে দিলে আমাকে ধরে ফেলা সবচেয়ে সহজ হবে?",
+      "এই লোকের খবর শুনলে সবার আগে কার চেহারা মনে আসে? সেটা আমার নিজের চেহারা নয় কেন?"
+    ],
+    "lessonEn": "What Allah has taught you guards you while you live by it; stay inside it by acting on it, and hear this unnamed man's news as a warning to yourself.",
+    "lessonBn": "আল্লাহ আপনাকে যা শিখিয়েছেন, তা মেনে চললে সেটাই আপনাকে আগলে রাখে। আমল দিয়ে তার ভেতরেই থাকুন, আর এই নাম-না-বলা লোকের খবরকে নিজের জন্য সতর্কবাণী হিসেবে শুনুন।"
   }
 };
 
