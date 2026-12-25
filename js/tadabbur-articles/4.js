@@ -6347,6 +6347,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:73": {
+    "sections": [
+      {
+        "h": {
+          "en": "When the News Is Good",
+          "bn": "খবর যেদিন ভালো"
+        },
+        "p": [
+          {
+            "en": "Wa-la'in asabakum fadlun mina Allahi la-yaqulanna: and if a bounty from Allah reaches you, he will surely say. This is the second half of a pair. In 4:72 a man stayed behind, disaster struck those who went, and he called his absence a favour. Here the man is the same and only the news has changed. Who he was, a hypocrite or a believer weak in faith, is set out in the article on 4:72. This one stays with his second sentence, and with what the verse says about him before he speaks.",
+            "bn": "ওয়ালাইন আসাবাকুম ফাদলুম মিনাল্লাহি লাইয়াকূলান্না: আর আল্লাহর পক্ষ থেকে তোমাদের কাছে কোনো অনুগ্রহ পৌঁছালে সে অবশ্যই বলবে। এটি এক জোড়ার দ্বিতীয় ভাগ। ৪:৭২ আয়াতে লোকটি পেছনে থেকে গিয়েছিল। যারা বেরিয়েছিল তাদের উপর বিপদ এল, আর সে নিজের অনুপস্থিতিকে বলল নিয়ামত। এখানে লোকটি একই, বদলেছে শুধু খবরটা। সে কে ছিল, মুনাফিক নাকি দুর্বল ঈমানের মুমিন, সে আলোচনা আছে ৪:৭২-এর লেখায়। এ লেখা থাকবে তার দ্বিতীয় বাক্যটির সঙ্গে, আর সে মুখ খোলার আগেই আয়াত তার সম্পর্কে যা বলে দেয় তার সঙ্গে।"
+          },
+          {
+            "en": "The bounty, fadl, is explained in nearly the same words by the commentators read here. Al-Qurtubi writes booty and conquest, al-Baghawi conquest and booty, as-Sa'di victory and booty. Ibn Kathir lists three: victory, triumph and booty. The word itself is wider than that. Three verses earlier, in 4:70, the bounty from Allah is the company of the prophets and the righteous.",
+            "bn": "ফাদল মানে অনুগ্রহ। এখানে কোন অনুগ্রহ, তা নিয়ে তাফসীরকারদের কথা প্রায় এক। কুরতুবী লেখেন গনীমত ও বিজয়, বাগাভী বিজয় ও গনীমত, সা'দী জয় ও গনীমত। ইবন কাসীর বলেন তিনটি: জয়, সাফল্য আর গনীমত। তবে শব্দটি নিজে এর চেয়ে বড়। তিন আয়াত আগে, ৪:৭০-এ, আল্লাহর পক্ষ থেকে অনুগ্রহ হলো নবীগণ আর নেককারদের সঙ্গ।"
+          },
+          {
+            "en": "Set his two sentences side by side and a small thing shows; the observation is ours, not a commentator's. When he escaped a disaster he named Allah: Allah has favoured me. When others receive a bounty he does not name Him, and it is the verse that says the gift is from Allah. In both sentences the believers are them. Allah, speaking to those same people, says you.",
+            "bn": "তার দুটি বাক্য পাশাপাশি রাখলে একটা ছোট জিনিস চোখে পড়ে। কথাটা আমাদের নিজেদের, কোনো তাফসীরকারের নয়। বিপদ থেকে বেঁচে গিয়ে সে আল্লাহর নাম নিয়েছিল: আল্লাহ আমার উপর অনুগ্রহ করেছেন। অন্যরা যখন অনুগ্রহ পেল, তার মুখে আল্লাহর নাম নেই। দানটা যে আল্লাহর, সে কথা বলে দেয় আয়াতই। দুই বাক্যেই মুমিনরা তার কাছে 'ওরা'। অথচ আল্লাহ সেই মানুষগুলোকেই ডাকছেন 'তোমরা' বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Remark in Mid-Sentence",
+          "bn": "কথার মাঝখানে এক মন্তব্য"
+        },
+        "p": [
+          {
+            "en": "Between he will surely say and what he says comes a clause that is not his: ka-an lam takun baynakum wa-baynahu mawadda, as if there had been no affection between you and him. The commentators ask what it is fastened to. Al-Baghawi joins it to the verse before. The order has been shifted, he says, and he restores it: if a misfortune strikes you he says, Allah has favoured me in that I was not present with them, as if there had been no affection between you and him.",
+            "bn": "'সে অবশ্যই বলবে' আর তার কথার মাঝখানে এমন এক টুকরো বাক্য আছে, যা তার নিজের নয়: কাআন লাম তাকুন বাইনাকুম ওয়া বাইনাহূ মাওয়াদ্দাহ, যেন তোমাদের আর তার মধ্যে কোনো ভালোবাসাই ছিল না। তাফসীরকারেরা জিজ্ঞেস করেন, এ টুকরো জুড়বে কীসের সঙ্গে? বাগাভী একে জোড়েন আগের আয়াতের সঙ্গে। তিনি বলেন, এখানে কথার আগে-পরে আছে। মূল বিন্যাস তিনি এভাবে সাজান: তোমাদের উপর বিপদ এলে সে বলে, আল্লাহ আমার উপর অনুগ্রহ করেছেন যে আমি তাদের সঙ্গে হাজির ছিলাম না, যেন তোমাদের আর তার মধ্যে কোনো ভালোবাসাই ছিল না।"
+          },
+          {
+            "en": "Al-Qurtubi also speaks of a shifted order, but keeps it inside 4:73. He places the clause after the wish: he will say, oh, I wish I had been with them, as if there had been no affection between you and him. Then he adds two views, each introduced with it was said. In the first the meaning is, as if he had made no pact with you to strive. In the second the clause is grammatically a state, describing the condition he is in as he speaks.",
+            "bn": "কুরতুবীও কথার আগে-পরে থাকার কথা বলেন, তবে ৪:৭৩-এর ভেতরেই। টুকরোটিকে তিনি বসান আফসোসের পরে: সে বলবে, হায়, আমি যদি তাদের সঙ্গে থাকতাম, যেন তোমাদের আর তার মধ্যে কোনো ভালোবাসাই ছিল না। এরপর 'বলা হয়' দিয়ে তিনি আরও দুটি মত আনেন। প্রথম মতে অর্থ হলো, যেন সে তোমাদের সঙ্গে জিহাদের কোনো অঙ্গীকারই করেনি। দ্বিতীয় মতে এটি ব্যাকরণের ভাষায় হাল, অর্থাৎ কথাটা বলার সময় সে যে অবস্থায় আছে তার বর্ণনা।"
+          },
+          {
+            "en": "The difference is left open here. With al-Baghawi the missing affection shows when they suffer; with al-Qurtubi it shows when they are given something. As we read the recited order, the listener has the speaker described before his wish arrives, and so a wish that might have passed for eagerness is heard as the words of someone standing outside.",
+            "bn": "মতভেদটা এখানে খোলাই রইল। বাগাভীর কথায় ভালোবাসার অভাব ধরা পড়ে যখন মুমিনরা কষ্ট পায়। কুরতুবীর কথায় ধরা পড়ে যখন তারা কিছু পায়। তিলাওয়াতের ক্রম থেকে আমাদের বোঝা হলো, আফসোসটা কানে আসার আগেই শ্রোতা বক্তাকে চিনে ফেলে। যে কথাকে আগ্রহ ভেবে ভুল হতে পারত, তা তখন শোনায় বাইরে দাঁড়িয়ে থাকা মানুষের কথার মতো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four Names for One Bond",
+          "bn": "এক বাঁধনের চার নাম"
+        },
+        "p": [
+          {
+            "en": "What affection is meant? Al-Baghawi glosses mawadda as ma'rifa, acquaintance: he speaks as though he had never known you. Ibn Kathir explains the clause, as if he were not of the people of your religion. The Muyassar adds a limit, fi al-zahir, outwardly, so what he talks past is the affection that could be seen. As-Sa'di hears the strongest sense, al-mawadda al-imaniyya, the affection that comes of faith, and the heart of his comment rests on it.",
+            "bn": "কোন ভালোবাসার কথা হচ্ছে? বাগাভী মাওয়াদ্দার মানে করেন মারিফা, অর্থাৎ চেনাজানা: সে এমনভাবে কথা বলে যেন তোমাদের কোনোদিন চিনতই না। ইবন কাসীর বলেন, যেন সে তোমাদের দ্বীনের লোকই নয়। মুয়াসসার একটা শব্দ বাড়িয়ে বলে, ফিয যাহির, বাহ্যিকভাবে। অর্থাৎ বাইরে যেটুকু ভালোবাসা দেখা যেত, সে কথা বলে সেটুকুও পাশ কাটিয়ে। সবচেয়ে গভীর অর্থটি নেন সা'দী: আল-মাওয়াদ্দাতুল ঈমানিয়্যা, ঈমান থেকে জন্ম নেওয়া ভালোবাসা। তাঁর আলোচনার মূল কথাটা দাঁড়িয়ে আছে এরই উপর।"
+          },
+          {
+            "en": "The verb before that word is recited in two ways. Ibn Kathir the reciter, not the commentator, and Hafs from 'Asim read takun, with a ta'; al-Baghawi adds Ya'qub to them and says the rest read yakun, with a ya'. Al-Qurtubi explains both: the ta' follows the wording, mawadda, while the ya' takes it in the sense of wudd, love. In either reading the verse says as if. It does not say that no bond existed, only that he spoke as if there were none.",
+            "bn": "মাওয়াদ্দার আগের ক্রিয়াটি দুভাবে পড়া হয়। কারী ইবন কাসীর, যিনি তাফসীরকার ইবন কাসীর নন, আর আসিম থেকে হাফস পড়েন তাকুন, তা দিয়ে। বাগাভী তাঁদের সঙ্গে ইয়াকুবের নাম যোগ করেন, আর বলেন বাকিরা পড়েন ইয়াকুন, ইয়া দিয়ে। দুটোরই ব্যাখ্যা দেন কুরতুবী। তা আসে মাওয়াদ্দা শব্দের রূপ ধরে, আর ইয়া পড়লে মাওয়াদ্দাকে ধরা হয় উদ্দ অর্থে, মানে ভালোবাসা। দুই পাঠেই আয়াত বলে 'যেন'। বাঁধন ছিল না, এ কথা আয়াত বলে না। বলে, সে কথা বলেছে বাঁধনহীন মানুষের মতো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Word of an Envier",
+          "bn": "হিংসুকের মুখের কথা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari reports two early voices, and they agree almost to the letter. Qatada says of this verse: qawlu hasid, the word of an envier. Ibn Jurayj says: qawlu al-hasid, the word of the envier. At-Tabari sums up their view: when victory fell to the Muslims, the hypocrites who said I wish I had been with them said it only out of envy of them.",
+            "bn": "তাবারী প্রাচীন দুজনের কথা আনেন, আর দুজনের কথা প্রায় অক্ষরে অক্ষরে মেলে। কাতাদা এ আয়াত নিয়ে বলেন, কাওলু হাসিদ, এক হিংসুকের কথা। ইবন জুরাইজ বলেন, কাওলুল হাসিদ, হিংসুকের কথা। তাবারী দুজনের মত এভাবে তুলে ধরেন: মুসলমানদের জয় হলে যে মুনাফিকরা বলত, হায়, যদি ওদের সঙ্গে থাকতাম, তারা তা বলত কেবল মুসলমানদের প্রতি হিংসা থেকে।"
+          },
+          {
+            "en": "Others hear two feelings in the wish. Al-Qurtubi calls it the speech of a man regretful and envious, and later says it comes by way of envy, or of sorrow at having missed the booty, together with doubt about any recompense from Allah. The Muyassar pairs them too: hasidan mutahassiran, envying and full of regret. Envy looks at the people who received; regret looks at the thing that was missed. What envy is, and the refuge from it, is the subject of the article on 4:54 and 4:55.",
+            "bn": "অন্যরা এ কথায় দুটি অনুভূতি শোনেন। কুরতুবী একে বলেন আফসোস করা, হিংসুক মানুষের কথা। পরে তিনি বলেন, কথাটা আসে হিংসা থেকে, অথবা গনীমত হাতছাড়া হওয়ার দুঃখ থেকে, আর সঙ্গে থাকে আল্লাহর প্রতিদান নিয়ে সন্দেহ। মুয়াসসারও দুটোকে পাশাপাশি রাখে: হাসিদান মুতাহাসসিরান, হিংসা আর আফসোস নিয়ে। হিংসা তাকায় যারা পেয়েছে তাদের দিকে, আফসোস তাকায় যা পাওয়া হলো না তার দিকে। হিংসা কী, আর তা থেকে আশ্রয় কোথায়, সে আলোচনা আছে ৪:৫৪ ও ৪:৫৫ আয়াতের লেখায়।"
+          },
+          {
+            "en": "At-Tabari then widens the frame from one sentence to a habit. Allah is telling us of these hypocrites, he says, that if they attend a battle with the Muslims, it is in search of booty, and if they stay away, it is because of the doubt in their hearts. They hope for no reward by coming and fear no punishment from Allah for staying. On his account, then, the wish is no change of heart. It is the old reckoning, with a better return on offer.",
+            "bn": "এরপর তাবারী একটা বাক্য থেকে চোখ সরিয়ে একটা স্বভাব দেখান। তিনি বলেন, এই মুনাফিকদের ব্যাপারে আল্লাহ জানিয়ে দিচ্ছেন: মুসলমানদের সঙ্গে যুদ্ধে তারা এলে আসে গনীমতের খোঁজে, আর না এলে তার কারণ মনের সন্দেহ। এসে কোনো সওয়াবের আশা তারা করে না, না এসে আল্লাহর শাস্তির ভয়ও পায় না। তাঁর ব্যাখ্যায় তাই এ আফসোস মন বদলানোর লক্ষণ নয়। হিসাব সেই পুরোনোটাই, শুধু এবার লাভটা বেশি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What He Hoped to Win",
+          "bn": "সে কী জিততে চেয়েছিল"
+        },
+        "p": [
+          {
+            "en": "Fa-afuza fawzan 'aziman: so that I might attain a great attainment. What does he count as great? Ibn Kathir answers for him: that a share be allotted to me with them and I come to own it; and this, he adds, is his largest aim and the end of what he wants. Al-Baghawi has him say, I would take an ample portion of the booty. As-Sa'di says he wishes he had been present to get some of the spoils, and has no desire or purpose beyond that.",
+            "bn": "ফাআফূযা ফাওযান আযীমা: তাহলে আমি বিরাট সাফল্য পেতাম। বিরাট বলতে সে কী বোঝে? ইবন কাসীর তার হয়ে জবাব দেন: তাদের সঙ্গে আমার জন্যও একটা ভাগ ধরা হতো, আর আমি তা হাতে পেতাম। তিনি যোগ করেন, এটাই তার সবচেয়ে বড় লক্ষ্য, তার চাওয়ার শেষ সীমা। বাগাভী তার মুখে বসান: আমি গনীমতের মোটা একটা অংশ নিতাম। সা'দী বলেন, সে চায় সেখানে হাজির থেকে গনীমতের কিছু পেতে, এর বাইরে তার কোনো আগ্রহ বা উদ্দেশ্য নেই।"
+          },
+          {
+            "en": "The grammar gives the wish the shape of a bargain. Al-Qurtubi and al-Baghawi both note that the ending of fa-afuza marks it as the answer to the wish, and al-Qurtubi draws out the sense: if I am with them, I win. Al-Baghawi offers an everyday parallel: I would love to stand up, so that people follow me. As we read it, that speaker is not thinking much about standing, nor the man of this verse about the believers. Their company is his way to the share.",
+            "bn": "ব্যাকরণ এ আফসোসকে দরকষাকষির চেহারা দেয়। কুরতুবী ও বাগাভী দুজনেই দেখান, ফাআফূযা শব্দের শেষের যবর বলে দেয় এটি আকাঙ্ক্ষার জবাব। কুরতুবী অর্থটা খুলে বলেন: তাদের সঙ্গে থাকলে আমি জিতে যাব। বাগাভী রোজকার কথা থেকে উদাহরণ দেন: আমার ইচ্ছে, আমি উঠে দাঁড়াই, তাহলে লোকে আমার পিছু নেবে। আমাদের বোঝায়, যে এ কথা বলে, দাঁড়ানো নিয়ে তার তেমন ভাবনা নেই। এ আয়াতের লোকটিরও মুমিনদের নিয়ে তেমন ভাবনা নেই। তাদের সঙ্গ তার কাছে ভাগ পাওয়ার রাস্তা।"
+          },
+          {
+            "en": "The words themselves are larger than his use of them. The Qur'an says fawzan 'aziman in two other places, as the article on 85:11 counts. In 33:71 whoever obeys Allah and His Messenger has attained it. In 48:5 it is, in the sight of Allah, Gardens to live in for ever and misdeeds removed. On his tongue the same words mean a portion of goods. He knows the name of success and has given it to something small.",
+            "bn": "শব্দগুলো তার ব্যবহারের চেয়ে অনেক বড়। কুরআনে ফাওযান আযীমা আর আছে দুই জায়গায়, ৮৫:১১-এর লেখায় সে হিসাব দেওয়া আছে। ৩৩:৭১ আয়াতে এ সাফল্য পায় সে, যে আল্লাহ ও তাঁর রসূলের আনুগত্য করে। ৪৮:৫ আয়াতে আল্লাহর কাছে এ সাফল্য হলো চিরকাল থাকার জান্নাত আর গুনাহ মুছে যাওয়া। আর তার মুখে একই শব্দের মানে দাঁড়ায় কিছু মালের ভাগ। সাফল্যের নামটা সে জানে, শুধু নামটা দিয়েছে ছোট একটা জিনিসকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Good at a Brother's Hand",
+          "bn": "ভাইয়ের হাতে আসা কল্যাণ"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di goes past the fault to describe what should have been there. The affection of faith, he writes, entails that believers are partners in all that benefits them and in warding off what harms them. They are glad when a good is gained, even at the hand of another of their believing brothers, and they are pained when it is lost. They strive together in everything that sets right their religion and their worldly life. Whoever wishes for this world only, he concludes, is without that spirit.",
+            "bn": "সা'দী দোষ দেখিয়ে থামেন না, সেখানে কী থাকার কথা ছিল তাও বলেন। তিনি লেখেন, ঈমানের ভালোবাসার দাবি হলো, মুমিনরা নিজেদের সব কল্যাণে শরিক থাকবে, ক্ষতি ঠেকাতেও শরিক থাকবে। কোনো কল্যাণ এলে তারা খুশি হয়, তা অন্য কোনো মুমিন ভাইয়ের হাত দিয়ে এলেও। কল্যাণ হাতছাড়া হলে কষ্ট পায়। দ্বীন আর দুনিয়া যাতে ঠিক হয়, এমন প্রতিটি কাজে তারা একসঙ্গে খাটে। শেষে তিনি বলেন, যে শুধু দুনিয়া চায়, এই রূহ তার সঙ্গে নেই।"
+          },
+          {
+            "en": "Held against that picture, the man's two sentences are its reverse. When they were struck he was relieved; when they were given something he was pained, and only for himself. Another surah, speaking to the Prophet ﷺ, describes a like pattern: good that befalls him distresses them, and when disaster strikes him they turn away rejoicing (9:50). As-Sa'di's small phrase, even at the hand of another, carries the test.",
+            "bn": "এ ছবির পাশে রাখলে লোকটির দুটি বাক্য একেবারে উল্টো। তাদের উপর আঘাত এলে সে স্বস্তি পেয়েছিল। তারা কিছু পেলে সে কষ্ট পেল, তাও শুধু নিজের জন্য। আরেক সূরায় নবী ﷺ-কে সম্বোধন করে এমন স্বভাবের কথা আছে: তাঁর ভালো কিছু হলে তাদের খারাপ লাগে, আর তাঁর উপর বিপদ এলে তারা খুশি মনে সরে পড়ে (৯:৫০)। আসল পরীক্ষা সা'দীর ছোট কথাটুকুতে: অন্যের হাত দিয়ে এলেও।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse. A general narration, not tied to it, says briefly what as-Sa'di spells out. Al-Bukhari (13) records from Anas (RA) that the Prophet ﷺ said: 'None of you will have faith till he wishes for his (Muslim) brother what he likes for himself.' Al-Bukhari gives no separate grading. Beside the verse, it turns the man's wish around: he wanted for himself what the others had received.",
+            "bn": "এখানে দেখা কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদীস জুড়ে দেয়নি। সা'দী যা খুলে বলেন, এক সাধারণ বর্ণনা তা বলে দেয় অল্প কথায়, যদিও সেটি এ আয়াতের সঙ্গে জোড়া নয়। বুখারী (১৩) আনাস (রাঃ) থেকে বর্ণনা করেন, নবী ﷺ বলেছেন: 'তোমাদের কেউ মুমিন হবে না, যতক্ষণ না সে তার (মুসলিম) ভাইয়ের জন্য তা-ই পছন্দ করে, যা নিজের জন্য পছন্দ করে।' বুখারী আলাদা কোনো মান উল্লেখ করেননি। আয়াতের পাশে রাখলে হাদীসটি লোকটির চাওয়াকে ঘুরিয়ে দেয়। অন্যরা যা পেয়েছে, সে তা চেয়েছিল নিজের জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tears, and Not for Booty",
+          "bn": "যে কান্না গনীমতের জন্য নয়"
+        },
+        "p": [
+          {
+            "en": "The Qur'an lets us hear others who speak up once the result is known. In 4:141 those who wait and watch say, if a victory comes from Allah, were we not with you? In 29:10 some say, when victory comes from your Lord, we were with you. They claim to have been there. The man of 4:73 admits he was not. Yet all of them find their voice at the same moment, when speaking costs nothing.",
+            "bn": "ফল জানা হয়ে গেলে মুখ খোলে, এমন আরও মানুষের কথা কুরআন শোনায়। ৪:১৪১ আয়াতে যারা অপেক্ষায় থেকে নজর রাখে, আল্লাহর পক্ষ থেকে বিজয় এলে তারা বলে, আমরা কি তোমাদের সঙ্গে ছিলাম না? ২৯:১০ আয়াতে রবের পক্ষ থেকে বিজয় এলে কিছু লোক বলে, আমরা তো তোমাদের সঙ্গেই ছিলাম। তাদের দাবি, তারা সেখানে ছিল। ৪:৭৩-এর লোকটি মেনে নেয় সে ছিল না। তবু সবাই মুখ খোলে একই সময়ে, যখন কথা বলতে আর কিছু খরচ হয় না।"
+          },
+          {
+            "en": "There is also a way of missing out that carries no blame. In 9:92 people came to the Prophet ﷺ asking to be taken along. He had nothing to carry them on, and they turned back with their eyes overflowing, grieved that they could find nothing to spend. But they grieved over what they could not give; he grieved, once the outcome was known, over what he did not get. As we read these verses, longing to share in a good work is not the fault. The question is what I wanted from it.",
+            "bn": "বাদ পড়ার এমন ধরনও আছে, যাতে কোনো দোষ নেই। ৯:৯২ আয়াতে কিছু মানুষ নবী ﷺ-এর কাছে এসেছিলেন, যেন তাঁদের সঙ্গে নেওয়া হয়। তাঁদের বহন করার মতো কিছু তাঁর কাছে ছিল না। তাঁরা ফিরে গেলেন চোখভরা পানি নিয়ে, খরচ করার মতো কিছু নেই এই দুঃখে। কিন্তু তাঁদের কষ্ট ছিল দিতে না পারার। এ লোকটির কষ্ট এল ফল জানার পরে, আর তা না পাওয়ার। আয়াতগুলো থেকে আমাদের বোঝা হলো, ভালো কাজে শরিক হওয়ার আকাঙ্ক্ষা দোষ নয়। প্রশ্ন হলো, সেখান থেকে আমি কী চেয়েছিলাম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What My Wishes Give Away",
+          "bn": "আমার আফসোস যা ফাঁস করে"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes a kind of man in that time, and it licenses nothing against any living person or community. Al-Qurtubi notes that the phrase in 4:72 about him who will lag behind does not mean a particular man, and that he will say is singular here because it follows the wording of that phrase. So there is no name to hunt for. The verse is not a label for a neighbour, a rival or a group, and it carries no military or political application today. The heart it lets me search is my own.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি সেই যুগের এক ধরনের লোকের বর্ণনা দেয়। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না। কুরতুবী বলেন, ৪:৭২-এর 'যে পিছিয়ে থাকবে' কথাটি নির্দিষ্ট কোনো লোককে বোঝায় না। এখানে 'সে বলবে' একবচনে এসেছে ওই কথাটির শব্দরূপ ধরে। তাই খুঁজে বের করার মতো কোনো নাম নেই। প্রতিবেশী, প্রতিপক্ষ বা কোনো দলের গায়ে লাগানোর তকমা এটা নয়। আজকের কোনো সামরিক বা রাজনৈতিক কাজেও এর কোনো প্রয়োগ নেই। এ আয়াত দিয়ে আমি যে অন্তর তল্লাশি করতে পারি, সেটা আমার নিজের।"
+          },
+          {
+            "en": "In ordinary life the scene is familiar. A cousin's shop does well, a friend is asked to teach, a project I declined to join turns out beautifully, and the first words in my head are, I wish I had. As-Sa'di's description offers different first words: gladness that a good thing has come, through whoever's hand. Say the congratulation before the comparison. Make du'a for the one who received. And join the next shared work while nobody knows yet how it will end.",
+            "bn": "রোজকার জীবনে দৃশ্যটা চেনা। চাচাতো ভাইয়ের দোকান ভালো চলছে, বন্ধুর ডাক এসেছে পড়ানোর জন্য, যে কাজে যোগ দিতে রাজি হইনি সেটা চমৎকার দাঁড়িয়ে গেছে। মাথায় প্রথম যে কথাটা আসে: ইশ, আমিও যদি থাকতাম। সা'দীর বর্ণনা অন্য একটা প্রথম কথা শেখায়: কল্যাণ এসেছে, যার হাত দিয়েই আসুক, আমি খুশি। তুলনা করার আগে মোবারকবাদ দিন। যে পেয়েছে তার জন্য দোয়া করুন। আর পরের মিলিত কাজে যোগ দিন এমন সময়ে, যখন কেউ জানে না শেষটা কেমন হবে।"
+          },
+          {
+            "en": "The prayer for such a heart is already in the Book. In 59:10 those who come after the first believers ask their Lord to forgive them and their brothers who went before them in faith, and to put no resentment in their hearts toward those who have believed. And 4:32 shows where to take my own wanting: do not wish for what Allah has given some of you over others, but ask Allah of His bounty, His fadl. What reached the others came from One who can be asked.",
+            "bn": "এমন অন্তরের জন্য দোয়া কুরআনেই আছে। ৫৯:১০ আয়াতে প্রথম মুমিনদের পরে যারা আসে, তারা রবের কাছে চায়: তিনি যেন তাদের আর ঈমানে অগ্রগামী ভাইদের মাফ করেন, আর মুমিনদের প্রতি কোনো বিদ্বেষ তাদের অন্তরে না রাখেন। আর নিজের চাওয়া নিয়ে কোথায় যাব, তা দেখায় ৪:৩২: আল্লাহ তোমাদের কাউকে কারও উপর যা বেশি দিয়েছেন তার আকাঙ্ক্ষা কোরো না, আল্লাহর কাছে তাঁর ফাদল, তাঁর অনুগ্রহ চাও। অন্যদের কাছে যা পৌঁছেছে, তা এসেছে এমন একজনের কাছ থেকে, যাঁর কাছে চাওয়া যায়।"
+          }
+        ]
+      }
+    ]
+  },
   "4:74-76": {
     "sections": [
       {

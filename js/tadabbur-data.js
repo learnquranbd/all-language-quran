@@ -60333,6 +60333,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When the call to prayer is met with a joke, keep your fairness and your calm, and let your own prompt, attentive answer to it be your reply.",
     "lessonBn": "নামাযের ডাক নিয়ে কেউ ঠাট্টা করলে ইনসাফ আর ধৈর্য হাতছাড়া করবেন না। মন দিয়ে, দেরি না করে নিজে সেই ডাকে সাড়া দেওয়াটাই হোক আপনার জবাব।"
+  },
+  "4:73": {
+    "reflectionEn": "When the news was bad, he thanked Allah that he had not been there. Now the news is good. A bounty from Allah has reached the others, and the same man says: oh, I wish I had been with them, then I would have won something great. Listen to who fills his sentences. It is always I, and the others are only them. Just before his wish the verse slips in one line: as if there had been no affection between you and him. Affection would have sounded different. It would have said, I am glad for you. When something good reaches a person I know, what do I feel first: their joy, or the share I did not get?",
+    "reflectionBn": "খবর যখন খারাপ ছিল, সে আল্লাহর শোকর করেছিল যে সে ওখানে ছিল না। এবার খবর ভালো। অন্যদের কাছে আল্লাহর অনুগ্রহ পৌঁছেছে, আর সেই একই লোক বলছে: হায়, আমি যদি ওদের সঙ্গে থাকতাম, তাহলে বিরাট কিছু পেয়ে যেতাম। খেয়াল করুন, তার বাক্যগুলো জুড়ে কে আছে। সবখানে 'আমি', আর অন্যরা শুধু 'ওরা'। তার আফসোসের ঠিক আগে আয়াত এক টুকরো কথা বসিয়ে দেয়: যেন তোমাদের আর তার মধ্যে কোনো ভালোবাসাই ছিল না। ভালোবাসা থাকলে কথাটা অন্যরকম শোনাত। সে বলত, তোমাদের জন্য আমি খুশি। আমার চেনা কারও কাছে যখন ভালো কিছু পৌঁছায়, আমি আগে কী টের পাই: তার আনন্দ, নাকি যে ভাগটা আমি পেলাম না সেটা?",
+    "pointsEn": [
+      "When someone close to me is given something good, how long is it before I think of what I did not get?",
+      "Whose good news have I heard lately and still not congratulated them for?",
+      "Do I join shared work while it is still costly, or only wish I had joined once it has paid off?",
+      "What do I mean when I say great success, and will I still call it that on the Last Day?",
+      "Who in my family or my masjid could say that they feel my affection when things go well for them?"
+    ],
+    "pointsBn": [
+      "কাছের কেউ ভালো কিছু পেলে, আমি কী পেলাম না সে কথা মনে আসতে আমার কতক্ষণ লাগে?",
+      "সম্প্রতি কার সুখবর শুনেও আমি এখনো তাকে মোবারকবাদ দিইনি?",
+      "মিলিত কাজে আমি কি কষ্টের সময়েই যোগ দিই, নাকি ফল ভালো হলে শুধু আফসোস করি যে যোগ দিইনি?",
+      "বিরাট সাফল্য বলতে আমি কী বুঝি? কিয়ামতের দিনেও কি তাকে এই নামেই ডাকব?",
+      "পরিবারে বা মসজিদে কে বলতে পারবে যে তার ভালো সময়েও সে আমার ভালোবাসা টের পায়?"
+    ],
+    "lessonEn": "Be glad of the good that reaches others, join the work before you know what it will pay, and keep the word success for what Allah calls success.",
+    "lessonBn": "অন্যের কাছে পৌঁছানো কল্যাণে খুশি হোন, কী মিলবে তা জানার আগেই ভালো কাজে শরিক হোন, আর সাফল্য নামটা তুলে রাখুন সেই জিনিসের জন্য, আল্লাহ যাকে সাফল্য বলেন।"
   }
 };
 
