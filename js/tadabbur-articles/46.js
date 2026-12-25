@@ -2739,6 +2739,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "46:28": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Question Asked of Ruins",
+          "bn": "ধ্বংসের পরে তোলা প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Fa-lawla nasarahumu lladhina ttakhadhu min duni llahi qurbanan alihah: then why did they not help them, those they had taken besides Allah as gods, as a means of nearness? Al-Qurtubi and al-Baghawi both explain lawla here as halla, why did they not. Ibn Kathir puts the hour into his paraphrase: why did they not help them when they were in need of them? No god answers. The verse replies in its own words: rather, they strayed from them.",
+            "bn": "ফালাওলা নাসারাহুমুল্লাযীনাত তাখাযূ মিন দূনিল্লাহি কুরবানান আলিহাহ: আল্লাহকে ছেড়ে নৈকট্যের উপায় হিসেবে যাদের তারা ইলাহ বানিয়েছিল, তারা এদের সাহায্য করল না কেন? কুরতুবী ও বাগাভী দুজনেই বলেন, এখানে লাওলা মানে হাল্লা, অর্থাৎ 'কেন করল না'। ইবন কাসীর সময়টাও বলে দেন: যখন এদের ওদেরকে দরকার ছিল, তখন ওরা সাহায্য করল না কেন? কোনো উপাস্য জবাব দেয় না। আয়াত নিজেই বলে দেয়: বরং ওরা এদের কাছ থেকে হারিয়ে গেল।"
+          },
+          {
+            "en": "Who are the people left without help? Al-Muyassar says: the past nations whom We destroyed. The verse closes a passage that began with the brother of 'Ad in 46:21, and the verse before it has just told Makkah that the towns around it were destroyed. As-Sa'di ties the two together: when they did not believe, Allah seized them, and the gods they called on were of no use to them. So the question is asked after the event, about people who are gone, for people who can still hear.",
+            "bn": "সাহায্য না পাওয়া এই মানুষগুলো কারা? মুয়াসসার বলে, আগের যুগের সেই জাতিগুলো, যাদের আমি ধ্বংস করেছি। ৪৬:২১ আয়াতে আদ জাতির ভাইকে দিয়ে যে আলোচনা শুরু হয়েছিল, এ আয়াতে তা শেষ হচ্ছে। ঠিক আগের আয়াতে মক্কাকে জানানো হয়েছে, তাদের চারপাশের জনপদগুলো ধ্বংস হয়ে গেছে। সা'দী দুই আয়াতকে জুড়ে দেন: তারা যখন ঈমান আনল না, আল্লাহ তাদের পাকড়াও করলেন, আর যে উপাস্যদের তারা ডাকত, তারা কোনো কাজে এল না। প্রশ্নটা তাই উঠছে সব শেষ হওয়ার পরে। যারা নেই তাদের নিয়ে প্রশ্ন, শুনবে তারা যারা এখনো আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Word Qurban Holds",
+          "bn": "কুরবান শব্দে যা ধরে"
+        },
+        "p": [
+          {
+            "en": "Qurban belongs to the root of nearness. Al-Qurtubi quotes al-Kisa'i: it is everything by which one draws near to Allah, of obedience and sacrifice. Al-Baghawi gives the same sense, everything by which one draws near to Allah, and both note the plural, qarabin. The word carries no blame of its own. The Qur'an uses it in only two other verses, for the offering of Adam's two sons in 5:27 and for the offering consumed by fire in 3:183, and each has its own reflection.",
+            "bn": "কুরবান শব্দের মূলে আছে নৈকট্য। কুরতুবী কিসাঈর কথা আনেন: আনুগত্য হোক বা পশু উৎসর্গ, যা কিছু দিয়ে আল্লাহর কাছে যাওয়া যায়, সবই কুরবান। বাগাভীও একই অর্থ দেন, যা দিয়ে আল্লাহর নৈকট্য খোঁজা হয়। দুজনেই এর বহুবচন জানান: কারাবীন। শব্দটার নিজের কোনো দোষ নেই। কুরআনে এটি এসেছে আর মাত্র দুটি আয়াতে: ৫:২৭ আয়াতে আদমের দুই ছেলের কুরবানী, আর ৩:১৮৩ আয়াতে সেই কুরবানী যাকে আগুন খেয়ে ফেলে। দুটির আলোচনা আলাদা করে আছে।"
+          },
+          {
+            "en": "Here the word has moved. In those two verses something is offered; in this one, what is called a qurban is the gods. That comparison is this article's own. The commentators put the matter simply. Al-Baghawi: they took the idols as gods by which they drew near to Allah. Al-Muyassar: they took the worship of them as an offering to draw near to their Lord. Al-Qurtubi adds a word of distance, bi-za'mihim, by their own claim. The verse lets us hear what they said they wanted, nearness. What it faults is the route, named in the same breath: besides Allah.",
+            "bn": "এ আয়াতে এসে শব্দটা জায়গা বদলেছে। ওই দুই আয়াতে কিছু একটা পেশ করা হয়, আর এখানে কুরবান বলা হচ্ছে স্বয়ং উপাস্যদের। তুলনাটা এ লেখার নিজের। তাফসীরকারেরা কথাটা সহজ করে বলেন। বাগাভী: তারা মূর্তিগুলোকে ইলাহ বানিয়েছিল, ওদের দিয়ে আল্লাহর কাছে যাবে বলে। মুয়াসসার: ওদের ইবাদতকেই তারা রবের নৈকট্য পাওয়ার কুরবানী ধরে নিয়েছিল। কুরতুবী জুড়ে দেন একটু দূরত্বের কথা, বিযা'মিহিম, অর্থাৎ তাদের নিজেদের দাবি অনুযায়ী। তারা কী চায় বলত, আয়াত তা শোনায়: নৈকট্য। দোষটা ধরে পথের, যার নাম এক নিঃশ্বাসেই এসেছে: আল্লাহকে ছেড়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Taken On to Plead for Them",
+          "bn": "সুপারিশ করবে, এই ভরসায়"
+        },
+        "p": [
+          {
+            "en": "What did they expect in return? Al-Qurtubi and al-Muyassar answer: intercession, that the gods would plead for them with Allah. Al-Qurtubi hears behind the question their own saying, these are our intercessors with Allah, words that stand in 10:18, and he extends the question itself: why did the gods not shield them from the destruction that fell on them? As-Sa'di's phrase is plainer. They drew near to these gods and worshipped them in the hope of benefit from them. In his wording even the nearness has changed its address, for it is the gods they are drawing near to.",
+            "bn": "বিনিময়ে তারা কী আশা করত? কুরতুবী ও মুয়াসসারের জবাব: শাফাআত, উপাস্যরা আল্লাহর কাছে তাদের হয়ে সুপারিশ করবে। প্রশ্নটার পেছনে কুরতুবী তাদেরই মুখের কথা শুনতে পান: এরা আল্লাহর কাছে আমাদের সুপারিশকারী। কথাটা আছে ১০:১৮ আয়াতে। প্রশ্নটাকে তিনি আরেকটু এগিয়ে নেন: যে ধ্বংস তাদের উপর নেমে এল, উপাস্যরা তা থেকে তাদের বাঁচাল না কেন? সা'দীর কথা আরও সাদামাটা। উপকারের আশায় তারা এই উপাস্যদের কাছে যেত, ওদের ইবাদত করত। তাঁর ভাষায় নৈকট্যের ঠিকানাও বদলে গেছে, তারা কাছে যাচ্ছে উপাস্যদেরই।"
+          },
+          {
+            "en": "On the grammar one line is enough: al-Qurtubi relays that alihatan, gods, is what they took them as, and qurbanan describes the state in which they did so. The claim that such gods only bring people near is weighed in the reflection on 39:3, and the hope of being helped in the one on 36:74. Here both are set beside the outcome. Nearness had been claimed and help had been hoped for, and when the punishment came, neither arrived.",
+            "bn": "ব্যাকরণ নিয়ে এক কথাই যথেষ্ট: কুরতুবী উদ্ধৃত করেন, তারা ওদের যা বানিয়েছিল তা হলো আলিহাহ, ইলাহ, আর কুরবানান শব্দটি জানায় কোন অবস্থায় তা করেছিল। এমন উপাস্য শুধু কাছে পৌঁছে দেয়, এ দাবির বিচার আছে ৩৯:৩ আয়াতের আলোচনায়। আর সাহায্য পাওয়ার আশার কথা আছে ৩৬:৭৪ আয়াতের আলোচনায়। এখানে দুটোকেই রাখা হয়েছে ফলাফলের পাশে। দাবি ছিল নৈকট্যের, আশা ছিল সাহায্যের। শাস্তি যখন এল, দুটোর একটাও এল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Stone and Copper, Untouched",
+          "bn": "পাথর আর তামা অক্ষতই রইল"
+        },
+        "p": [
+          {
+            "en": "Bal dallu 'anhum: rather, they strayed from them. The verb ordinarily means to lose the road, and at-Tabari keeps the picture. Their gods left them, he writes, and took a road other than theirs. He gives the reason. The worshippers perished. The gods were stone or copper, and what struck the people did not strike them. The people called on them, and they neither answered nor came to their rescue. That, he says, is their straying from them.",
+            "bn": "বাল দাল্লূ আনহুম: বরং ওরা এদের কাছ থেকে হারিয়ে গেল। পথ হারানো বোঝাতে সাধারণত যে ক্রিয়া আসে, এখানেও সেটাই। তাবারী পথের ছবিটা ধরে রাখেন। তিনি লেখেন, উপাস্যরা তাদের ছেড়ে গেল, তাদের পথ বাদ দিয়ে অন্য পথ ধরল। কারণটাও তিনি দেন। যারা ইবাদত করত, তারা ধ্বংস হলো। উপাস্যরা ছিল পাথর বা তামা, মানুষের উপর যা নেমে এল তা ওদের ছুঁল না। মানুষ ওদের ডাকল, ওরা না দিল সাড়া, না করল উদ্ধার। তাবারীর কথায়, এটাই ওদের হারিয়ে যাওয়া।"
+          },
+          {
+            "en": "On this account the idols were never defeated in anyone's defence; they were simply not part of what happened. Al-Qurtubi records the same reason among his readings: the gods were lost to them because what struck the people did not strike the gods, since they are lifeless matter. A protector is expected to stand where the danger is. These stood outside it altogether.",
+            "bn": "এই ব্যাখ্যায় মূর্তিগুলো কাউকে বাঁচাতে গিয়ে হেরে যায়নি। যা ঘটছিল, তার মধ্যে ওরা ছিলই না। কুরতুবীও তাঁর আনা মতগুলোর একটিতে একই কারণ দেন: উপাস্যরা হারিয়ে গেল, কারণ মানুষের উপর যা নেমে এল তা ওদের ছোঁয়নি, ওরা তো জড় পদার্থ। যে রক্ষা করবে, বিপদের জায়গায় তার দাঁড়ানোর কথা। এরা ছিল বিপদের পুরোপুরি বাইরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Walked Away From Whom",
+          "bn": "কে কাকে ছেড়ে গেল"
+        },
+        "p": [
+          {
+            "en": "Other commentators hear the loss from the side of need. Ibn Kathir: they went away from them when they were most in need of them. Al-Baghawi quotes Muqatil: the gods were lost to them and did not benefit them when the punishment came down. As-Sa'di and al-Muyassar both say that they did not answer them and did not defend them. None of this contradicts at-Tabari. He explains why the gods were of no use, and these glosses fix the hour at which it was found out. The reflection on 7:37 hears the same verb from the mouths of the people themselves.",
+            "bn": "অন্য তাফসীরকারেরা এই হারানোটা দেখেন প্রয়োজনের দিক থেকে। ইবন কাসীর: ওদেরকে যখন সবচেয়ে বেশি দরকার, তখনই ওরা চলে গেল। বাগাভী মুকাতিলের কথা আনেন: উপাস্যরা হারিয়ে গেল, আযাব নামার সময় কোনো উপকারে এল না। সা'দী ও মুয়াসসার দুজনেই বলেন, ওরা সাড়া দেয়নি, তাদের হয়ে কিছু ঠেকায়ওনি। তাবারীর সঙ্গে এসবের কোনো বিরোধ নেই। উপাস্যরা কেন কাজে এল না, তিনি তা বোঝান। আর এঁরা দেখান, সেটা ধরা পড়ল ঠিক কোন মুহূর্তে। একই ক্রিয়া মানুষগুলোর নিজের মুখে শোনা যায় ৭:৩৭ আয়াতে, তার আলোচনা সেখানেই।"
+          },
+          {
+            "en": "Al-Qurtubi records three senses for the phrase. He begins with halaku 'anhum, they perished away from them. Next, under it was said, comes the reading above, that the gods were lost to them. Then, again under it was said: they abandoned the idols and disowned them. On that reading it is the worshippers who turn away. He sets them side by side without arguing for any of them, and this article does the same. Whichever way the verb runs, the bond they had counted on does not hold.",
+            "bn": "কুরতুবী কথাটার তিনটি অর্থ আনেন। প্রথমে বলেন হালাকূ আনহুম, ওরা তাদের কাছ থেকে ধ্বংস হয়ে গেল। এরপর 'বলা হয়েছে' দিয়ে আনেন উপরের মতটি, উপাস্যরা তাদের কাছ থেকে হারিয়ে গেল। তারপর আবার 'বলা হয়েছে' দিয়ে: তারাই মূর্তিগুলোকে ছেড়ে দিল, ওদের সঙ্গে সম্পর্ক অস্বীকার করল। এই পাঠে মুখ ফিরিয়ে নিচ্ছে ইবাদতকারীরা। তিনি এগুলো পাশাপাশি রাখেন, কোনোটির পক্ষে যুক্তি দেন না। এ লেখাও তা-ই করে। ক্রিয়াটা যেদিকেই চলুক, যে বাঁধনের উপর ভরসা ছিল তা টেকে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Word 'That' Names",
+          "bn": "'ওটাই' বলে কাকে বোঝানো"
+        },
+        "p": [
+          {
+            "en": "Wa dhalika ifkuhum: and that was their ifk, their lie. What does that point to? At-Tabari answers: the gods. Those that strayed from them when Allah's punishment came down, and failed them while they still hoped for rescue, are themselves the lie. He explains the wording. A noun for the act, lying, stands where the thing lied about is meant, since the gods do not lie; they are what the lie was about. Al-Qurtubi reads it the same way: the gods that were lost to them are their lie, in their saying that they bring them near to Allah.",
+            "bn": "ওয়া যালিকা ইফকুহুম: আর ওটাই ছিল তাদের ইফক, তাদের মিথ্যা। 'ওটা' বলতে কোনটা? তাবারীর জবাব, উপাস্যরা। আল্লাহর শাস্তি নেমে আসার সময় যারা হারিয়ে গেল, উদ্ধারের আশা থাকতেই যারা তাদের অসহায় ফেলে রাখল, তারা নিজেরাই সেই মিথ্যা। ভাষাটাও তিনি বুঝিয়ে দেন। শব্দটা মিথ্যা বলার কাজকে বোঝায়, কিন্তু উদ্দেশ্য সেই জিনিস, যার নামে মিথ্যা বলা হয়েছে। উপাস্যরা তো মিথ্যা বলে না, মিথ্যাটা তাদের নিয়ে। কুরতুবীও এভাবেই পড়েন: যে উপাস্যরা হারিয়ে গেল, তারাই এদের মিথ্যা, কারণ এরা বলত, ওরা আমাদের আল্লাহর কাছে পৌঁছে দেয়।"
+          },
+          {
+            "en": "Others look at the claim rather than the idols. For al-Baghawi the ifk is what they used to say, that the gods bring them near to Allah and intercede for them, and what they were inventing is that these are gods. At-Tabari puts that same claim of nearness and intercession under the last words, what they were inventing. Ibn Kathir reads those words as their invention in taking them as gods, and al-Muyassar ends the same way. How strong a word ifk is, and how gods can be called a lie, is set out in the reflection on 37:86.",
+            "bn": "অন্যরা মূর্তির চেয়ে দাবিটার দিকে তাকান। বাগাভীর কাছে ইফক হলো তাদের মুখের সেই মিথ্যা যে উপাস্যরা আল্লাহর কাছে পৌঁছে দেয়, তাদের হয়ে সুপারিশ করে। আর তারা যা রচনা করত তা হলো, এরা ইলাহ। নৈকট্য আর সুপারিশের ওই একই দাবিকে তাবারী রাখেন আয়াতের শেষ কথাটার নিচে, তারা যা রচনা করত। ইবন কাসীর কথাটা পড়েন এভাবে: ওদের ইলাহ বানানোটাই ছিল তাদের মনগড়া রচনা। মুয়াসসারও এখানেই শেষ করে। ইফক কত কঠিন শব্দ, আর উপাস্যকে কীভাবে মিথ্যা বলা যায়, তা আছে ৩৭:৮৬ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Words Heard Before",
+          "bn": "আগেও শোনা দুটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Two words at the close of this verse, ifk and yaftarun, come from roots heard earlier in the surah, from the other side. In 46:8 the deniers say of the Qur'an iftarahu, he has invented it, and in 46:22 the people of 'Ad ask Hud (AS) whether he has come li-ta'fikana, to delude them away from their gods. There the words are charges. Here they are said of those gods and of the claim made for them. No commentary read here draws that line. It is this article's own, and the reflection on 37:151 follows the word ifk through the rest of the Qur'an.",
+            "bn": "আয়াতের শেষ দিকের দুটি শব্দ, ইফক আর ইয়াফতারূন। দুটির মূলই এ সূরায় আগেও শোনা গেছে, তবে উল্টো পক্ষের মুখে। ৪৬:৮ আয়াতে অস্বীকারকারীরা কুরআন নিয়ে বলে ইফতারাহু, সে এটা বানিয়েছে। ৪৬:২২ আয়াতে আদ জাতি হূদ (আঃ)-কে জিজ্ঞেস করে, তুমি কি এসেছ লিতা'ফিকানা, মিথ্যা বলে আমাদের উপাস্যদের কাছ থেকে সরাতে? সেখানে শব্দগুলো অভিযোগ। এখানে তা বলা হচ্ছে সেই উপাস্যদের আর তাদের নিয়ে করা দাবির বেলায়। এখানে পড়া কোনো তাফসীর এই যোগসূত্র টানে না। এটা এ লেখার নিজের। বাকি কুরআনে ইফক শব্দটা কোথায় কীভাবে এসেছে, তা আছে ৩৭:১৫১ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Lie the Teller Believes",
+          "bn": "যে মিথ্যা নিজেকেই শোনানো"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di carries the lie inward. What they were inventing, he says, was part of the lie with which they fed their own hopes, yumannuna bihi anfusahum: they claimed that they were upon the truth and that their deeds would benefit them, and it was lost and came to nothing. In his reading the speaker is also the person deceived. Ma'arif al-Qur'an, in its note on 46:21 to 46:28, says that the false gods could not save them from the torment because they were coined only by their false imagination and had no real existence at all.",
+            "bn": "সা'দী মিথ্যাটাকে ভেতরের দিকে নিয়ে যান। তাঁর কথায়, তারা যা রচনা করত তা সেই মিথ্যারই অংশ, যা দিয়ে তারা নিজেদের আশা দিত, ইউমান্নূনা বিহী আনফুসাহুম। তারা দাবি করত, তারা হকের উপর আছে, তাদের আমল তাদের কাজে আসবে। সবই হারিয়ে গেল, বাতিল হয়ে গেল। এ পাঠে যে বলছে, ঠকছেও সে-ই। মাআরিফুল কুরআন ৪৬:২১ থেকে ৪৬:২৮ পর্যন্ত আয়াতের আলোচনায় বলে, মিথ্যা উপাস্যরা তাদের আযাব থেকে বাঁচাতে পারেনি, কারণ ওরা ছিল শুধু তাদের ভুল কল্পনার বানানো, বাস্তবে যাদের কোনো অস্তিত্বই নেই।"
+          },
+          {
+            "en": "This needs saying plainly. The verse speaks of nations the Qur'an says were destroyed, in a surah that was addressing the idolaters of Makkah. It describes what it describes, and it licenses nothing against any living person or community, of any faith. It is no verdict on any Muslim, group or practice of today, and it lets no one look at a people struck by disaster and announce that their hopes were false. None of the commentaries read here attaches a hadith to this verse or reports an occasion of revelation for it, so none is given.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। আয়াতটি বলছে সেই জাতিগুলোর কথা, কুরআন যাদের ধ্বংস হওয়ার খবর দিয়েছে, আর সূরাটি কথা বলছিল মক্কার মূর্তিপূজকদের সঙ্গে। আয়াত যা বর্ণনা করে, তা-ই বর্ণনা করে। কোনো ধর্মের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না। আজকের কোনো মুসলিম, দল বা আমলের উপর এটি রায় নয়। দুর্যোগে পড়া কোনো জাতিকে দেখিয়ে তাদের আশা মিথ্যা ছিল বলার সুযোগও এখানে নেই। এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে হাদীস বা নাযিলের বিশেষ ঘটনা যুক্ত করে না, তাই এ লেখাতেও কিছু আনা হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asking the Question Early",
+          "bn": "প্রশ্নটা আগেভাগে করা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir's closing words name two things that failed: their worship of these gods, and their reliance on them, i'timadihim 'alayha. Worship is the verse's subject, and ordinary trust in a friend, a doctor or a wage is not what it condemns. But every life leans on something. Savings, a good name, the friend who always answers the phone: each is a real help, and each can be out of reach on the day it is needed most. Why did they not help? is a question best asked early, while the heart can still move its weight.",
+            "bn": "ইবন কাসীরের শেষ কথায় ব্যর্থ হওয়া দুটি জিনিসের নাম আছে: এই উপাস্যদের ইবাদত, আর ওদের উপর ভরসা, ই'তিমাদিহিম আলাইহা। আয়াতের বিষয় ইবাদত। বন্ধু, ডাক্তার বা বেতনের উপর সাধারণ ভরসাকে এ আয়াত দোষ দেয় না। তবে সবার জীবনই কিছু একটার উপর ভর দিয়ে থাকে। জমানো টাকা, সুনাম, ফোন করলেই যাকে পাওয়া যায় সেই বন্ধু: প্রতিটিই সত্যিকারের সাহায্য, আবার প্রতিটিই সবচেয়ে দরকারের দিনে নাগালের বাইরে চলে যেতে পারে। সাহায্য করল না কেন, এ প্রশ্ন আগেভাগে করাই ভালো, মনের ভর সরানোর সময় যখন এখনো আছে।"
+          },
+          {
+            "en": "The next verse, 46:29, turns to a band of jinn who fall silent before the Qur'an and carry it home, and its reflection tells that story. Nearness to Allah was, in itself, a good thing to want. The Qur'an speaks of it from His side in 2:186: when My servants ask about Me, I am near, and I answer the caller when he calls on Me. So call on Him today, in ease and in your own words, before the day comes when every other call goes unanswered.",
+            "bn": "পরের আয়াত ৪৬:২৯ ঘুরে যায় একদল জিনের দিকে, যারা কুরআনের সামনে চুপ হয়ে যায় আর তা নিজেদের ঘরে বয়ে নিয়ে যায়। সে কাহিনি আছে ওই আয়াতের আলোচনায়। আল্লাহর নৈকট্য চাওয়া নিজে তো ভালো চাওয়া। কুরআন ২:১৮৬ আয়াতে সেই নৈকট্যের কথা বলে তাঁর দিক থেকে: বান্দারা আমার কথা জিজ্ঞেস করলে, আমি তো কাছেই; যে ডাকে, তার ডাকে আমি সাড়া দিই। তাই আজই তাঁকে ডাকুন, সহজ সময়ে, নিজের ভাষায়, সেই দিন আসার আগে যেদিন আর কোনো ডাকের জবাব মিলবে না।"
+          }
+        ]
+      }
+    ]
+  },
   "46:29": {
     "sections": [
       {

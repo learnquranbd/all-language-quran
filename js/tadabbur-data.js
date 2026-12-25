@@ -67147,6 +67147,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah opens this surah with a star going down, to vouch for the message He sent; live by the light that was handed to you, and hand it on as you received it.",
     "lessonBn": "নিজের পাঠানো বাণীর সত্যতা জানাতে আল্লাহ সূরাটি শুরু করেছেন অস্তগামী তারকার শপথে। যে আলো আপনার হাতে এসেছে তা নিয়ে চলুন, আর যেমন পেয়েছেন তেমনই অন্যের হাতে তুলে দিন।"
+  },
+  "46:28": {
+    "reflectionEn": "Whole nations are gone, and over what they left behind the Qur'an asks a quiet question: why did they not help them, the gods they had taken to bring them near to Allah? The answer comes at once. They had strayed from them. No one replied, and no one stood in the way of what was coming. That help had never existed. It was something they had told themselves until it felt like shelter. The verse speaks of the nations it describes; it is not mine to aim at anyone living. But I can turn its question towards my own heart. What am I leaning on that would be missing on the day I needed it most? And why wait for that day to find out?",
+    "reflectionBn": "গোটা গোটা জাতি নেই হয়ে গেছে। তাদের ফেলে যাওয়া জায়গার দিকে তাকিয়ে কুরআন শান্ত গলায় একটা প্রশ্ন করে: আল্লাহর কাছে পৌঁছে দেবে ভেবে যাদের তারা ইলাহ বানিয়েছিল, তারা এদের সাহায্য করল না কেন? জবাবও আসে সঙ্গে সঙ্গে। ওরা এদের কাছ থেকে হারিয়ে গিয়েছিল। কেউ সাড়া দেয়নি, যা আসছিল তার সামনে কেউ দাঁড়ায়নি। আসলে সে সাহায্য কোনোদিন ছিলই না। নিজেদের তারা কথাটা এতবার শুনিয়েছিল যে সেটাকেই আশ্রয় মনে হত। আয়াতটি যে জাতিগুলোর কথা বলছে, তাদের কথাই বলছে; জীবিত কারও দিকে একে তাক করার অধিকার আমার নেই। তবে প্রশ্নটা নিজের মনের দিকে ঘোরাতে পারি। আমি এমন কীসের উপর ভর দিয়ে আছি, যা সবচেয়ে দরকারের দিনে পাশে থাকবে না? আর তা জানার জন্য সেই দিন পর্যন্ত অপেক্ষা কেন?",
+    "pointsEn": [
+      "If the thing I rely on most were gone tomorrow, what would still be holding me up?",
+      "Which hope do I keep repeating to myself without ever asking whether it is true?",
+      "When trouble comes, do I call on Allah first, or only after every other call has gone unanswered?",
+      "Which of my deeds do I assume will help me, without asking whether I did them for Allah?",
+      "Have I used verses like this to judge other people, when the question was meant to reach me?"
+    ],
+    "pointsBn": [
+      "যার উপর আমার সবচেয়ে বেশি ভরসা, কাল সেটা না থাকলে আমাকে ধরে রাখবে কী?",
+      "কোন আশার কথা নিজেকে বারবার শোনাই, অথচ সেটা সত্যি কি না কখনো জিজ্ঞেস করিনি?",
+      "বিপদ এলে আমি কি আগে আল্লাহকে ডাকি, নাকি আর সব ডাক বিফল হওয়ার পর?",
+      "আমার কোন আমল কাজে আসবে বলে ধরে নিয়েছি, অথচ ভেবে দেখিনি সেটা আল্লাহর জন্য করেছিলাম কি না?",
+      "এমন আয়াত দিয়ে আমি কি অন্যকে মেপেছি, যখন প্রশ্নটা আমার কাছেই পৌঁছানোর কথা ছিল?"
+    ],
+    "lessonEn": "Lean on Allah, who hears and answers, and test your other hopes today, because a hope you invented for yourself cannot come to your help when you need it.",
+    "lessonBn": "ভরসা রাখুন আল্লাহর উপর, যিনি শোনেন ও সাড়া দেন। আর বাকি আশাগুলো আজই যাচাই করে নিন, কারণ নিজের বানানো আশা দরকারের দিনে সাহায্য করতে আসে না।"
   }
 };
 
