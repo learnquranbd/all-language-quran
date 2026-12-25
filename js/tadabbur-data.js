@@ -66747,6 +66747,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Being spared is time, not proof that you were better: thank Allah for what has passed you by, and use the years after it to deal justly with your own people.",
     "lessonBn": "বেঁচে যাওয়া মানে হাতে সময় পাওয়া, ভালো হওয়ার সনদ পাওয়া নয়। যা আপনার পাশ কাটিয়ে গেছে তার জন্য আল্লাহর শোকর করুন, আর তারপরের বছরগুলোতে আপন মানুষদের সঙ্গে ইনসাফ করুন।"
+  },
+  "82:5": {
+    "reflectionEn": "Four scenes have passed: the sky, the stars, the seas, the graves. Now the surah says what they were leading to. A soul will know what it sent ahead and what it held back. When I look over my life I usually count only the first part, the things I did. The second part is quieter. There is the duty I kept putting off until its time was gone. There is the money I meant to give and only kept. And there is whatever I started that others now do because they saw me do it, a kindness or a careless habit. One Day I will know all of it exactly. Today I can still look, add to the one, and put the other right.",
+    "reflectionBn": "চারটি দৃশ্য পেরিয়ে গেল: আকাশ, তারা, সমুদ্র, কবর। এবার সূরা জানায়, সব কিসের দিকে এগোচ্ছিল। প্রত্যেক প্রাণ জানবে সে কী আগে পাঠিয়েছে আর কী পেছনে রেখেছে। নিজের জীবনের দিকে তাকালে আমি সাধারণত প্রথম ভাগটাই গুনি, যা যা করেছি। দ্বিতীয় ভাগটা চুপচাপ পড়ে থাকে। সেখানে আছে সেই দায়িত্ব, যা আজ নয় কাল করতে করতে সময়ই পার হয়ে গেছে। আছে সেই টাকা, যা দেব ভেবেছিলাম অথচ শুধু জমিয়েই রেখেছি। আর আছে এমন কিছু, যা আমি শুরু করেছিলাম আর এখন অন্যেরা আমাকে দেখে করে, হোক তা কোনো ভালো কাজ বা কোনো বেখেয়ালি অভ্যাস। একদিন এর সবটাই আমি ঠিক ঠিক জানব। আজ এখনো তাকিয়ে দেখার সুযোগ আছে, একটায় যোগ করার আর অন্যটা শুধরে নেওয়ার সুযোগ আছে।",
+    "pointsEn": [
+      "If I had to name one thing I have truly sent ahead this month, what would it be?",
+      "Which duty to Allah do I keep moving to next week, and how long have I been doing that?",
+      "Of what I own, how much has already gone ahead as charity, and how much am I only looking after for whoever comes next?",
+      "What do my children, friends or colleagues do today because they first saw it in me, and am I glad of it?",
+      "Whom have I wronged that I could still settle with now, before the claim is brought on that Day?"
+    ],
+    "pointsBn": [
+      "এ মাসে সত্যি সত্যি আগে পাঠিয়েছি, এমন একটা জিনিসের নাম বলতে হলে কোনটার কথা বলব?",
+      "আল্লাহর কোন হকটা আমি বারবার আগামী সপ্তাহের জন্য তুলে রাখি? কত দিন ধরে এমন চলছে?",
+      "আমার যা আছে, তার কতটুকু দান হয়ে আগেই চলে গেছে, আর কতটুকু আমি শুধু পরের জনের জন্য পাহারা দিচ্ছি?",
+      "আমার সন্তান, বন্ধু বা সহকর্মীরা আজ এমন কী করে, যা প্রথম আমার মধ্যেই দেখেছিল? তা দেখে আমি কি খুশি?",
+      "কার উপর অন্যায় করেছি, যার সঙ্গে সেদিন দাবি ওঠার আগে এখনই মিটমাট করে নেওয়া যায়?"
+    ],
+    "lessonEn": "You will know exactly what you sent ahead and what you held back; send good on now, make up what you neglected, and start only what you would gladly see others follow.",
+    "lessonBn": "কী আগে পাঠিয়েছেন আর কী পেছনে রেখেছেন, একদিন ঠিক ঠিক জানবেন। তাই এখনই ভালো কিছু পাঠান, যা অবহেলা করেছেন তা পূরণ করুন, আর এমন কিছুই চালু করুন যা অন্যেরা অনুসরণ করলে আপনি খুশি হবেন।"
   }
 };
 

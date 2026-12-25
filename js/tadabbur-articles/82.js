@@ -311,6 +311,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "82:5": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Soul, Two Directions",
+          "bn": "এক প্রাণ, দুই দিকের হিসাব"
+        },
+        "p": [
+          {
+            "en": "'Alimat nafsun ma qaddamat wa-akhkharat: a soul will know what it has put forth and kept back. Five Arabic words finish the sentence that began in 82:1. The sky, the stars, the seas and the graves have each had a clause, and the reflection on 82:2 shows how those four clauses wait for this one. Ibn Kathir covers the link in a single short phrase: when this comes about, that takes place. The surah now leaves the sky and the ground and speaks of what a person will know about his own life.",
+            "bn": "আলিমাত নাফসুন মা কাদ্দামাত ওয়া আখখারাত: প্রত্যেক প্রাণ জানবে সে কী আগে পাঠিয়েছে আর কী পেছনে রেখেছে। ৮২:১ আয়াতে যে বাক্যের শুরু, পাঁচটি আরবি শব্দে তা এখানে শেষ হলো। আকাশ, তারা, সমুদ্র আর কবর একটি করে বাক্যাংশ পেয়েছে। সেই চারটি বাক্যাংশ কীভাবে এ আয়াতের অপেক্ষায় থাকে, ৮২:২ আয়াতের আলোচনায় তা আছে। ইবন কাসীর যোগসূত্রটা এক ছোট্ট কথায় সেরে দেন: যখন এটা হবে, তখন ওটা ঘটবে। আকাশ আর মাটির কথা ছেড়ে সূরা এবার বলে, মানুষ নিজের জীবন সম্পর্কে কী জানবে।"
+          },
+          {
+            "en": "At-Tabari, al-Qurtubi, as-Sa'di and the Muyassar all gloss nafsun, a soul, as every soul. Why one soul can stand for all is told in the reflection on 81:14, where the same two words open the answer to another run of scenes. There the soul knows one thing, what it has brought. Here it knows two, what went ahead and what stayed behind. Nearly everything the commentators say about this verse is an attempt to say what belongs on each side of that pair, and they do not all divide it in the same place.",
+            "bn": "নাফসুন মানে একটি প্রাণ। তাবারী, কুরতুবী, সা'দী আর মুয়াসসার সবাই এর ব্যাখ্যা করেন প্রত্যেক প্রাণ বলে। এক প্রাণ কেন সবার হয়ে দাঁড়াতে পারে, তা ৮১:১৪ আয়াতের আলোচনায় আছে। সেখানেও আরেক সারি দৃশ্যের জবাব শুরু হয় ঠিক এ দুটি শব্দে। সেখানে প্রাণ জানে একটি বিষয়, সে কী নিয়ে এসেছে। এখানে জানে দুটি: কী আগে গেছে আর কী পেছনে রয়ে গেছে। এ আয়াত নিয়ে তাফসীরকারদের প্রায় সব কথাই এই জোড়ার কোন পাশে কী পড়বে তা নিয়ে, আর ভাগটা সবাই এক জায়গায় করেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Practice Left Behind",
+          "bn": "পেছনে রেখে যাওয়া রীতি"
+        },
+        "p": [
+          {
+            "en": "At-Tabari begins with the reading he holds. Every soul will know what it sent ahead for that Day, min 'amalin salihin yanfa'uhu, of righteous work that benefits a person, and what it held back behind it, min shay'in sannahu fa-'umila bihi, of something he set as a practice and that was then acted upon. He cites al-Qurazi for the same view: what it sent ahead is what it did, and what it held back is the practice a man sets, which is acted on after him.",
+            "bn": "তাবারী শুরু করেন নিজের পছন্দের ব্যাখ্যা দিয়ে। প্রত্যেক প্রাণ জানবে সেই দিনের জন্য সে কী আগে পাঠিয়েছে, মিন আমালিন সালিহিন ইয়ানফাউহু, অর্থাৎ এমন নেক আমল যা মানুষের উপকারে আসে। আর জানবে কী পেছনে রেখে এসেছে, মিন শাইয়িন সান্নাহু ফা-উমিলা বিহি, অর্থাৎ এমন কোনো রীতি যা সে চালু করেছিল আর পরে তার উপর আমল হয়েছে। একই মতের পক্ষে তিনি কুরাযীর কথা আনেন: আগে পাঠানো মানে যা সে করেছে, আর পেছনে রাখা মানে সেই রীতি, যা মানুষ চালু করে যায় আর তার পরে অন্যেরা পালন করে।"
+          },
+          {
+            "en": "Al-Baghawi gives this reading first, introducing it with qila, it is said, and he widens both sides: righteous or evil work sent ahead, and a good or an evil practice held back. Ma'arif al-Qur'an offers it as its second possibility: the acts a person has done himself, and the acts he has not done himself but for which he laid down a custom in the society. On this reading a soul will meet deeds its own hands never did, because it showed other people the way to them.",
+            "bn": "বাগাভী এ ব্যাখ্যাটিই প্রথমে আনেন, কীলা অর্থাৎ 'বলা হয়' বলে, আর দুই পাশকেই চওড়া করেন: আগে পাঠানো নেক বা মন্দ আমল, আর পেছনে রাখা ভালো বা মন্দ রীতি। মাআরিফুল কুরআনে এটি এসেছে দ্বিতীয় সম্ভাবনা হিসেবে। এক দিকে মানুষের নিজের করা কাজ, অন্য দিকে এমন কাজ যা সে নিজে করেনি, তবে সমাজে তার চল শুরু করে দিয়ে গেছে। এ ব্যাখ্যা ধরলে প্রাণ সেদিন এমন আমলেরও দেখা পাবে, যা তার নিজের হাতে হয়নি, কারণ অন্যদের সে পথ দেখিয়েছিল সে-ই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Duties Paid, Duties Dropped",
+          "bn": "আদায় করা ফরজ, ছেড়ে দেওয়া ফরজ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari then sets out a second group, who tie the pair to duties: the obligations a soul carried out, and the obligations it let go to waste. 'Ikrima puts it briefly: what it sent ahead is what was made obligatory on it, and what it held back is also from what was made obligatory on it. Ibn 'Abbas is reported as saying that the soul will know what it sent ahead of obedience to Allah, and what it held back of a right it owed Him, one it was commanded and did not act on.",
+            "bn": "এরপর তাবারী দ্বিতীয় একটি দলের কথা আনেন। তাঁরা জোড়াটিকে দেখেন ফরজ দায়িত্বের দিক থেকে: যে ফরজ প্রাণ আদায় করেছে, আর যে ফরজ সে নষ্ট করেছে। ইকরিমার কথা খুব সংক্ষিপ্ত: আগে পাঠানো মানে যা তার উপর ফরজ করা হয়েছিল, আর পেছনে রাখাও তার উপর ফরজ করা জিনিসেরই অংশ। ইবন আব্বাস (রাঃ) থেকে বর্ণিত, প্রাণ জানবে আল্লাহর আনুগত্যের কী সে আগে পাঠিয়েছে, আর তার উপর আল্লাহর যে হকের আদেশ ছিল অথচ সে আমল করেনি, তার কী পেছনে ফেলে রেখেছে।"
+          },
+          {
+            "en": "Qatada comes through two chains. In one, what was sent ahead is good; in the other, it is obedience to Allah; in both, what was held back is what was due to Allah. Ibn Zayd is blunter. Qaddamat means 'amilat, it did. Akhkharat means tarakat wa dayya'at, it left undone and let go to waste, and what it put off was the righteous work to which Allah had called it. Ma'arif's first explanation stands near this and is broader: the good or evil a person did, and what he failed to do or refrained from doing.",
+            "bn": "কাতাদার কথা এসেছে দুটি সনদে। একটিতে আগে পাঠানো জিনিস হলো কল্যাণ, অন্যটিতে আল্লাহর আনুগত্য। পেছনে রাখা জিনিস দুটোতেই আল্লাহর হক। ইবন যায়দ আরও সোজাসাপটা। তাঁর কাছে কাদ্দামাত মানে আমিলাত, সে করেছে। আর আখখারাত মানে তারাকাত ওয়া দাইয়াআত, সে ছেড়ে দিয়েছে আর নষ্ট করেছে। যা সে পিছিয়ে রেখেছিল, তা সেই নেক আমল যার দিকে আল্লাহ তাকে ডেকেছিলেন। মাআরিফুল কুরআনের প্রথম ব্যাখ্যা এর কাছাকাছি, তবে আরও চওড়া: মানুষ ভালো বা মন্দ যা করেছে, আর যা করতে সে ব্যর্থ হয়েছে বা যা করা থেকে বিরত থেকেছে।"
+          },
+          {
+            "en": "Heard this way, the verse reaches the empty places in a life. The early voices give no list, so the examples here are this reflection's own: a prayer put off until its time had gone, a zakat worked out on paper and never paid. People seldom think of such things as something they did. They sit at the edge of memory, half excused. On this reading the soul will know them as clearly as it knows the good it was proud of, because the verse puts both under one verb of knowing.",
+            "bn": "এভাবে শুনলে আয়াতটি জীবনের ফাঁকা জায়গাগুলোতে গিয়ে পৌঁছায়। প্রথম যুগের এই মনীষীরা কোনো তালিকা দেননি, তাই উদাহরণ দুটি এ আলোচনার নিজের: যে নামাজ পেছাতে পেছাতে ওয়াক্তই চলে গেছে, যে যাকাতের হিসাব কাগজে হয়েছে অথচ দেওয়া হয়নি। এসবকে মানুষ নিজের করা কাজ বলে ভাবে না। স্মৃতির এক কোণে পড়ে থাকে, অর্ধেক মাফ করে দেওয়া অবস্থায়। এ ব্যাখ্যায় প্রাণ এগুলোও ততটাই স্পষ্ট জানবে, যতটা জানবে তার গর্বের নেক কাজগুলো। আয়াত দুটোকেই তো জানার একই ক্রিয়ার নিচে রেখেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neglect Has Already Gone Ahead",
+          "bn": "অবহেলাও আগেই চলে গেছে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does not leave the two readings lying side by side; he gives his reason for the first. Everything a servant has done, good or evil, is among what he has sent ahead. A right of Allah that he let go and fell short in is also something he has sent ahead, of evil. It cannot be called work held back, at-Tabari argues, because work is what a person has done. What he did not do is simply a bad deed he has sent on before him.",
+            "bn": "তাবারী দুই ব্যাখ্যাকে পাশাপাশি রেখে চলে যান না, প্রথমটি কেন বেছে নিলেন তার যুক্তি দেন। বান্দা ভালো বা মন্দ যা-ই করেছে, সবই তার আগে পাঠানো জিনিসের মধ্যে পড়ে। আল্লাহর যে হক সে নষ্ট করেছে, যাতে ত্রুটি করেছে, সেটাও সে আগে পাঠিয়ে দিয়েছে, মন্দ হিসেবে। তাবারীর যুক্তি, একে পেছনে রাখা আমল বলা চলে না, কারণ আমল হলো মানুষ যা করেছে। যা সে করেনি, তা কেবল এক মন্দ কাজ, যা সে আগেই পাঠিয়ে দিয়েছে।"
+          },
+          {
+            "en": "So what is held back, he concludes, must be the practice a person set, good or bad, of the kind that brings him, whenever someone acts on it, the like of that person's reward or burden. His opening sentence had named only righteous work; his argument has room for both kinds. It also has a sharp edge. A neglected duty usually feels like a blank on the page. In at-Tabari's account it is no blank: the neglect has travelled ahead as an entry of its own.",
+            "bn": "তাই তাঁর সিদ্ধান্ত, পেছনে রাখা জিনিস হলো মানুষের চালু করা রীতি, ভালো হোক বা মন্দ। এমন রীতি, যার উপর কেউ আমল করলে চালুকারীও আমলকারীর সমান সওয়াব বা সমান বোঝা পায়। শুরুর বাক্যে তিনি কেবল নেক আমলের কথা বলেছিলেন, কিন্তু তাঁর যুক্তিতে দুই ধরনেরই জায়গা আছে। যুক্তিটার একটা ধারালো দিকও আছে। ছেড়ে দেওয়া দায়িত্বকে সাধারণত খাতার ফাঁকা ঘর মনে হয়। তাবারীর হিসাবে তা ফাঁকা নয়। অবহেলা নিজেই একটা আলাদা হিসাব হয়ে আগে পৌঁছে গেছে।"
+          },
+          {
+            "en": "That reasoning is his, and it is given here as his. The other reading has 'Ikrima, Qatada and Ibn Zayd behind it, with a report from Ibn 'Abbas, and Ma'arif al-Qur'an sets both down, the practice as a further possibility. This reflection does not rank them. The difference is narrow. One side counts the neglected duty under akhkharat, what was held back; at-Tabari counts it under qaddamat, what was sent ahead. Neither side lets it drop out of the account.",
+            "bn": "এ যুক্তি তাঁর নিজের, আর এখানে তাঁর নামেই রাখা হলো। অন্য ব্যাখ্যার পক্ষে আছেন ইকরিমা, কাতাদা আর ইবন যায়দ, সঙ্গে ইবন আব্বাস (রাঃ) থেকে একটি বর্ণনা। মাআরিফুল কুরআন দুটোই লিখে রাখে, রীতির ব্যাখ্যাটি আনে আরেকটি সম্ভাবনা হিসেবে। এ আলোচনা কোনোটিকে এগিয়ে দেয় না। তবে পার্থক্যটা সরু। এক পক্ষ ছেড়ে দেওয়া দায়িত্বকে ধরে আখখারাতের ঘরে, যা পেছনে রাখা হয়েছে। তাবারী ধরেন কাদ্দামাতের ঘরে, যা আগে পাঠানো হয়েছে। হিসাব থেকে তা বাদ পড়তে দেন না কেউই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Charity Sent, Estates Left",
+          "bn": "দান গেল, সম্পত্তি রইল"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi records one more reading, again with qila. What the soul sent ahead is min as-sadaqat, of charities; what it held back is min at-tarikat, of the estates people leave when they die. He refers back to what he said at 75:13, where man is told on that Day what he sent ahead and held back. Here the two verbs divide a single person's wealth. Part of it was given away and has gone before him. The rest stayed where it was, and he went on without it.",
+            "bn": "বাগাভী আরও একটি ব্যাখ্যা লিখে রাখেন, এবারও কীলা বলে। প্রাণ যা আগে পাঠিয়েছে তা মিনাস সাদাকাত, দান-সদকা। আর যা পেছনে রেখেছে তা মিনাত তারিকাত, মৃত্যুর সময় মানুষ যে সম্পত্তি রেখে যায়। তিনি ৭৫:১৩ আয়াতে বলা নিজের কথার দিকে ফিরে তাকাতে বলেন, যেখানে মানুষকে সেদিন জানানো হয় সে কী আগে পাঠিয়েছে আর কী পেছনে রেখেছে। এখানে দুটি ক্রিয়া একজন মানুষের সম্পদকেই ভাগ করে। কিছুটা সে দিয়ে দিয়েছে, তা তার আগেই চলে গেছে। বাকিটা যেখানে ছিল সেখানেই রইল, আর সে চলে গেল তা ছাড়াই।"
+          },
+          {
+            "en": "Al-Baghawi draws no ruling from this and does not call an inheritance blameworthy. The Muyassar divides nothing at all: every soul will know all its deeds, ma taqaddama minha wa-ma ta'akhkhara, those that came earlier and those that came later, and will be repaid for them. At-Tabari lists a similarly wide view, good or evil sent ahead and good or evil held back. How he treats the closely matching words of 75:13 is told in the reflection on 75:14 and is not repeated here.",
+            "bn": "বাগাভী এখান থেকে কোনো বিধান টানেন না, উত্তরাধিকার রেখে যাওয়াকে দোষও বলেন না। মুয়াসসার কোনো ভাগই করে না: প্রত্যেক প্রাণ তার সব আমল জানবে, মা তাকাদ্দামা মিনহা ওয়া মা তাআখখারা, যা আগে হয়েছে আর যা পরে হয়েছে, আর তার প্রতিদানও পাবে। তাবারীও এমন এক চওড়া মতের কথা লিখে রাখেন: ভালো বা মন্দ যা আগে পাঠানো হয়েছে, আর ভালো বা মন্দ যা পেছনে রাখা হয়েছে। ৭৫:১৩ আয়াতের প্রায় একই শব্দ তিনি কীভাবে দেখেন, তা ৭৫:১৪ আয়াতের আলোচনায় আছে, এখানে আর বলা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Hour of Finding Out",
+          "bn": "জেনে ফেলার সেই ক্ষণ"
+        },
+        "p": [
+          {
+            "en": "When does the soul come to know? Al-Qurtubi gives two answers. In the first, when these things appear, min ashrat as-sa'a, among the signs of the Hour, deeds are sealed, and every soul knows what it has earned, because no work will benefit it after that. In the second, introduced with qila, these things mean that the Resurrection has come. Every soul is called to account and given its book in its right hand or its left, and as it reads, it remembers all its deeds.",
+            "bn": "প্রাণ কখন জানবে? কুরতুবী দুটি জবাব দেন। প্রথমটিতে, এসব যখন দেখা দেবে, মিন আশরাতিস সাআহ, অর্থাৎ কিয়ামতের আলামত হিসেবে, তখন আমলে মোহর পড়ে যাবে। প্রত্যেক প্রাণ জানবে সে কী কামাই করেছে, কারণ এরপর কোনো আমল আর তার কাজে আসবে না। দ্বিতীয়টি তিনি আনেন কীলা বলে: এসব ঘটা মানে কিয়ামত কায়েম হয়ে গেছে। প্রত্যেক প্রাণের হিসাব নেওয়া হবে, ডান বা বাম হাতে তার আমলনামা দেওয়া হবে, আর পড়তে পড়তে নিজের সব আমল তার মনে পড়ে যাবে।"
+          },
+          {
+            "en": "The two pictures differ. In one, knowledge comes as the door of action shuts; in the other, it comes as a memory woken by a page. Al-Qurtubi does not choose between them. He closes with a remark on the sentence itself, again with qila: it is a statement and not an oath, and that, he says, is the sound view, if Allah the Exalted wills. The view of al-Hasan, who heard an oath in the surah's opening, is told in the reflection on 82:4. On either timing, the knowing comes when nothing more can be added.",
+            "bn": "দুটি ছবি আলাদা। একটিতে জ্ঞান আসে আমলের দরজা বন্ধ হওয়ার সঙ্গে সঙ্গে। অন্যটিতে আসে স্মৃতি হয়ে, আমলনামার পাতা তাকে জাগিয়ে তোলে। কুরতুবী দুটির মধ্যে কোনোটি বেছে নেন না। শেষে বাক্যটি নিয়েই একটি কথা বলেন, আবারও কীলা দিয়ে: এটি একটি সংবাদ, কসম নয়, আর তাঁর কথায় এটাই সঠিক মত, ইনশাআল্লাহু তাআলা। সূরার শুরুতে আল-হাসান কসম শুনেছিলেন, তাঁর সে মত ৮২:৪ আয়াতের আলোচনায় আছে। সময় যেটাই ধরা হোক, জানাটা আসে তখন, যখন আর কিছু যোগ করার উপায় নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Cover Comes Off",
+          "bn": "ঢাকনা যখন সরে যাবে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di describes the moment itself. People are gathered before Allah to be repaid for their deeds. The cover is lifted, what was hidden is hidden no longer, and every soul knows what it holds of profit and loss. There the wrongdoer bites his hands when he sees his deeds come to nothing and his scale grown light, while the wrongs he did to others crowd in to claim from him and his bad deeds stand present. He becomes certain of lasting misery and punishment.",
+            "bn": "সা'দী সেই মুহূর্তটারই বর্ণনা দেন। আমলের প্রতিদানের জন্য মানুষকে আল্লাহর সামনে জড়ো করা হয়েছে। ঢাকনা সরে যায়, যা লুকানো ছিল তা আর লুকানো থাকে না, আর প্রত্যেক প্রাণ জানে তার হাতে লাভ কত, লোকসান কত। সেখানে জালিম নিজের হাত কামড়ায়, যখন দেখে তার আমল বাতিল হয়ে গেছে, পাল্লা হালকা হয়ে গেছে। যাদের উপর সে জুলুম করেছিল, তাদের দাবি চারদিক থেকে এসে জড়ো হয়, মন্দ কাজগুলোও সামনে হাজির। চিরস্থায়ী দুর্ভোগ আর শাস্তি সম্পর্কে তখন সে নিশ্চিত হয়ে যায়।"
+          },
+          {
+            "en": "And there, he goes on, the mindful win, al-muqaddimuna li-salihi al-a'mal, those who sent righteous deeds ahead: a great triumph, lasting bliss, safety from the punishment of the Fire. His word echoes the verse's own qaddamat, and his two halves belong together. The scene is for reading our own page. It licenses nothing against any living person or community, and nobody's end is ours to read. What a reader can act on is the claim of those he has wronged, while they can still be found and repaid.",
+            "bn": "আর সেখানেই, তিনি বলেন, সফল হয় মুত্তাকীরা, আল-মুকাদ্দিমূনা লি-সালিহিল আমাল, যারা নেক আমল আগে পাঠিয়েছিল। তাদের জন্য মহা সাফল্য, স্থায়ী নেয়ামত, জাহান্নামের শাস্তি থেকে নিরাপত্তা। তাঁর শব্দে আয়াতের কাদ্দামাতেরই প্রতিধ্বনি, আর তাঁর কথার দুই অর্ধেক একসঙ্গেই পড়তে হয়। দৃশ্যটি নিজের আমলনামা পড়ার জন্য। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না, আর কারও পরিণতি পড়ে ফেলার অধিকার আমাদের নেই। পাঠক যা করতে পারেন তা হলো, যাদের উপর জুলুম করেছেন, তাদের খুঁজে পাওয়া যায় এমন সময়েই পাওনা মিটিয়ে দেওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Others Copy From Us",
+          "bn": "আমাদের দেখে যা অন্যেরা শেখে"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an supports its second reading with a saying of the Prophet ﷺ, giving no collection or number. A hadith of the same sense stands in Sahih Muslim (1017), from Jarir; matching the two is this reflection's own step. Its gist is that whoever starts a good practice in Islam has its reward and the like of the reward of those who follow it, whoever starts an evil one bears its burden and the like of theirs, and no follower's share is reduced. Of the commentaries read here, only Ma'arif brings such a saying to this verse. Muslim's wording is given in the reflection on 7:80.",
+            "bn": "মাআরিফুল কুরআন তার দ্বিতীয় ব্যাখ্যার পক্ষে নবী ﷺ-এর একটি হাদীস আনে, তবে কোন গ্রন্থের বা কত নম্বর, তা বলে না। একই অর্থের একটি হাদীস আছে সহীহ মুসলিমে (১০১৭), জারীর (রাঃ) থেকে। দুটিকে মেলানোর কাজটি এ আলোচনার নিজের। হাদীসটির সারকথা এই: ইসলামে যে ভালো রীতি চালু করে, সে তার সওয়াব পায়, অনুসারীদের সমান সওয়াবও পায়। যে মন্দ রীতি চালু করে, সে তার বোঝা বয়, অনুসারীদের সমান বোঝাও বয়। আর অনুসারী কারও অংশ তাতে কমে না। এখানে পড়া তাফসীরগুলোর মধ্যে কেবল মাআরিফই এমন হাদীস এ আয়াতের সঙ্গে এনেছে। মুসলিমের ভাষ্য আছে ৭:৮০ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "A second report in Muslim (2674), from Abu Hurayra, says much the same of calling people to guidance or to error. No commentary read here attaches it to this verse, and its wording is given at 16:88. Such practices are usually small when they begin. A parent teaches a child one short du'a before sleep. Someone at work makes a joke of an absent colleague, and by the next month the whole room does it. The one who started either of them may have forgotten it long ago.",
+            "bn": "মুসলিমেরই আরেকটি বর্ণনা (২৬৭৪), আবু হুরায়রা (রাঃ) থেকে, মানুষকে হেদায়েত বা গোমরাহির দিকে ডাকা নিয়ে প্রায় একই কথা বলে। এখানে পড়া কোনো তাফসীর একে এ আয়াতের সঙ্গে জোড়েনি। এর ভাষ্য আছে ১৬:৮৮ আয়াতের আলোচনায়। এমন রীতি শুরু হয় সাধারণত ছোট আকারে। মা বা বাবা সন্তানকে ঘুমের আগের ছোট্ট একটি দোয়া শেখান। কর্মস্থলে কেউ অনুপস্থিত সহকর্মীকে নিয়ে ঠাট্টা করে, আর পরের মাসে গোটা ঘর তা-ই করে। যে শুরু করেছিল, সে হয়তো কবেই ভুলে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asking While It Is Open",
+          "bn": "সময় থাকতে নিজেকে জিজ্ঞাসা"
+        },
+        "p": [
+          {
+            "en": "Taken in turn, the readings hand a person plain questions. What have I done? What that I owed to Allah have I left undone? How much of my wealth have I sent on, and how much am I only keeping? What have I started that others now follow? The commentators differ over which of these the two verbs name, and this reflection leaves that where they left it. Any of them can be asked tonight, and the Muyassar's phrase, all its deeds, takes in every answer.",
+            "bn": "ব্যাখ্যাগুলো একে একে ধরলে মানুষের হাতে কিছু সোজা প্রশ্ন আসে। আমি কী করেছি? আল্লাহর কোন হক আমার উপর ছিল অথচ আদায় করিনি? আমার সম্পদের কতটা আগে পাঠিয়েছি, আর কতটা শুধু আগলে রেখেছি? এমন কী শুরু করেছি, যা এখন অন্যেরা অনুসরণ করে? দুটি ক্রিয়া এর মধ্যে কোনটির কথা বলে, তা নিয়ে তাফসীরকারদের মতভেদ আছে, আর তাঁরা যেখানে রেখেছেন এ আলোচনাও সেখানেই রাখল। তবে প্রতিটি প্রশ্নই আজ রাতে করা যায়, আর মুয়াসসারের 'সব আমল' কথাটার ভেতরে সব জবাবই এসে পড়ে।"
+          },
+          {
+            "en": "The surah does not pause here. In 82:6 it turns to the listener and asks man what has deceived him about his Lord, the Generous, and 82:9 will name what is being denied. This verse stands just before that question and tells a person, in advance, what he is going to know. The sky still holds and the graves are still closed. What was neglected can be taken up again, and something good can be begun that another person will still be doing after us.",
+            "bn": "সূরা এখানে থামে না। ৮২:৬ আয়াতে শ্রোতার দিকে ফিরে মানুষকে জিজ্ঞেস করে, মহান দাতা রব সম্পর্কে কিসে তাকে ধোঁকা দিল। আর কী অস্বীকার করা হচ্ছে, তার নাম আসবে ৮২:৯ আয়াতে। ঠিক সেই প্রশ্নের আগে দাঁড়িয়ে এ আয়াত মানুষকে আগেভাগে জানিয়ে দেয় সে কী জানতে চলেছে। আকাশ এখনো অটুট, কবর এখনো বন্ধ। যা অবহেলায় পড়ে আছে তা আবার হাতে নেওয়া যায়। এমন ভালো কিছুও শুরু করা যায়, যা আমাদের পরেও অন্য কেউ করে যাবে।"
+          }
+        ]
+      }
+    ]
+  },
   "82:6": {
     "sections": [
       {
