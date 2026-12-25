@@ -3975,6 +3975,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "10:45": {
+    "sections": [
+      {
+        "h": {
+          "en": "Who Is Gathered That Day",
+          "bn": "সেদিন জড়ো হবে কারা"
+        },
+        "p": [
+          {
+            "en": "Wa-yawma yahshuruhum: and the Day He gathers them. Al-Baghawi notes that Hafs read it so, while the others read nahshuruhum, We gather them. The verse before, 10:44, said that Allah does not wrong people in anything, but people wrong themselves. Now the scene moves to the Day of gathering. Twenty Arabic words hold three things: a stay that feels like an hour of daylight, a crowd whose members know each other, and a sentence of loss on those who denied that they would meet Allah. The first has been followed in the reflections on 79:46, 30:55 and 23:113. This article stays longest with the second.",
+            "bn": "ওয়া ইয়াওমা ইয়াহশুরুহুম: আর যেদিন তিনি তাদের একত্র করবেন। বাগাভী বলেন, হাফস এভাবেই পড়েছেন; অন্যরা পড়েছেন নাহশুরুহুম, আমি তাদের একত্র করব। আগের আয়াত ১০:৪৪ বলেছিল, আল্লাহ মানুষের প্রতি এতটুকু যুলম করেন না, মানুষই নিজের প্রতি যুলম করে। এবার দৃশ্য সরে এল হাশরের দিনে। আরবিতে বিশটি শব্দ, আর তার ভেতরে তিনটি কথা। থাকার সময়টা মনে হবে দিনের এক ঘণ্টার মতো। ভিড়ের মানুষগুলো একে অপরকে চিনবে। আর যারা আল্লাহর সাক্ষাৎ অস্বীকার করেছিল, তাদের জন্য লোকসানের ঘোষণা। প্রথম কথাটির আলোচনা আছে ৭৯:৪৬, ৩০:৫৫ ও ২৩:১১৩ আয়াতের লেখায়। এ লেখা বেশি সময় দেবে দ্বিতীয়টিকে।"
+          },
+          {
+            "en": "Who are they? At-Tabari reads the pronoun as these idolaters, whom Allah gathers at the standing place of the reckoning, and the Muyassar says the same: these idolaters, on the Day of raising and account. Ibn Kathir opens it wider. Allah, he writes, is reminding people of the coming of the Hour and of their gathering from their graves to the open grounds of the Resurrection. As-Sa'di too speaks of people, gathered for a Day in which there is no doubt. The commentators state their readings without arguing them out.",
+            "bn": "এই 'তারা' কারা? তাবারীর মতে এই মুশরিকরা, আল্লাহ যাদের হিসাবের ময়দানে জড়ো করবেন। মুয়াসসারও তা-ই বলে: পুনরুত্থান ও হিসাবের দিনে এই মুশরিকরা। ইবন কাসীর কথাটা আরও ছড়িয়ে দেন। তিনি লেখেন, আল্লাহ মানুষকে মনে করিয়ে দিচ্ছেন কিয়ামত আসার কথা, আর কবর থেকে উঠে হাশরের খোলা ময়দানে জড়ো হওয়ার কথা। সা'দীও বলেন মানুষের কথা, যাদের জড়ো করা হবে এমন এক দিনের জন্য যাতে কোনো সন্দেহ নেই। তাফসীরকারেরা যে যার কথা বলেছেন, তর্কে যাননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither Comfort Nor Misery Felt",
+          "bn": "না সুখের রেশ, না দুঃখের"
+        },
+        "p": [
+          {
+            "en": "Ka-an lam yalbathu illa sa'atan mina n-nahar: as if they had not stayed except an hour of the day. Al-Qurtubi notes that ka-an is a lightened form of ka-annahum, as if they. Stayed where? In the world, says ad-Dahhak in al-Baghawi, and so the Muyassar; in their graves, says Ibn 'Abbas (RA) in the same commentary. Al-Qurtubi gives both, and adds Ibn 'Abbas's word that they saw the length of their lives, set against eternity, as an hour. The dispute and its verses are told at 79:46 and 23:113.",
+            "bn": "কাআল্লাম ইয়ালবাসূ ইল্লা সাআতাম মিনান নাহার: যেন তারা দিনের এক ঘণ্টার বেশি থাকেনি। কুরতুবী বলেন, কাআন শব্দটি এখানে কাআন্নাহুম, অর্থাৎ 'যেন তারা', তারই হালকা করা রূপ। কিন্তু কোথায় থাকার কথা? দুনিয়ায়, বলেন দাহহাক, বাগাভীর তাফসীরে; মুয়াসসারও তা-ই বলে। কবরে, বলেন ইবন আব্বাস (রাঃ), একই তাফসীরে। কুরতুবী দুটিই আনেন, সঙ্গে ইবন আব্বাসের আরেকটি কথা: অনন্তকালের পাশে রেখে তারা নিজেদের গোটা জীবনকে দেখেছে এক ঘণ্টার মতো। এ মতভেদ ও তার আয়াতগুলোর আলোচনা আছে ৭৯:৪৬ ও ২৩:১১৩ আয়াতের লেখায়।"
+          },
+          {
+            "en": "As-Sa'di adds something of his own. The verse tells how quickly the world passes, he says: when Allah gathers people, it will be as if they had stayed only an hour of a day, and as if no comfort and no misery had ever passed over them. That second half deserves a pause. An hour is short, but it can still delight or hurt. On his reading even the feeling has gone, of the good years and the hard ones alike. What he leaves standing is the outcome: on that Day the God-fearing gain, and those who denied the meeting lose.",
+            "bn": "সা'দী এখানে নিজের একটি কথা যোগ করেন। তিনি বলেন, দুনিয়া কত দ্রুত ফুরিয়ে যায়, আয়াত সে খবরই দিচ্ছে। আল্লাহ যখন মানুষকে জড়ো করবেন, মনে হবে তারা দিনের এক ঘণ্টাই ছিল, আর যেন সুখ বা দুর্দশা কোনোটাই তাদের উপর দিয়ে কখনো যায়নি। শেষ কথাটায় একটু থামতে হয়। এক ঘণ্টা ছোট, তবু তাতে আনন্দও হয়, কষ্টও হয়। সা'দীর ব্যাখ্যায় সেই অনুভূতিটুকুও মুছে গেছে, ভালো বছরেরও, কঠিন বছরেরও। টিকে থাকে শুধু ফলাফল: সেদিন মুত্তাকীরা লাভবান হবে, আর যারা সাক্ষাৎ অস্বীকার করেছিল তারা লোকসানে পড়বে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not a Crowd of Strangers",
+          "bn": "অচেনা মানুষের ভিড় নয়"
+        },
+        "p": [
+          {
+            "en": "Yata'arafuna baynahum: they know each other, among themselves. Al-Baghawi spells it out: some of them know others, when they are raised from the graves, as they knew them in the world. Al-Qurtubi offers two ways to join the words to what comes before. They may describe the people being gathered, so that they are gathered in a state of knowing each other. Or they may stand apart, as if it were said: so they know each other. Either way, this is not a crowd of strangers.",
+            "bn": "ইয়াতাআরাফূনা বাইনাহুম: তারা নিজেদের মধ্যে একে অপরকে চিনবে। বাগাভী কথাটা খুলে বলেন: কবর থেকে ওঠার সময় তারা একে অপরকে চিনবে, যেমন দুনিয়ায় চিনত। আগের কথার সঙ্গে এর জোড় কীভাবে, কুরতুবী তার দুটি পথ দেখান। হতে পারে এটি জড়ো হওয়া মানুষদেরই অবস্থা, অর্থাৎ তারা জড়ো হবে পরস্পরকে চেনা অবস্থায়। আবার হতে পারে কথাটি আলাদা, যেন বলা হলো: ফলে তারা একে অপরকে চিনবে। দুভাবেই ভিড়টা অচেনা মানুষের ভিড় নয়।"
+          },
+          {
+            "en": "Ibn Kathir puts faces on it. Children know their parents, he says, and relatives know each other, just as they were in the world, but each is taken up with himself. Ma'arif al-Qur'an ties the recognising to the hour just mentioned: they will recognise each other as if not much time had passed since they last met. On that reading the two halves of the verse explain each other.",
+            "bn": "ইবন কাসীর এ কথায় চেনা মুখ বসিয়ে দেন। সন্তান তার বাবা-মাকে চিনবে, আত্মীয় আত্মীয়কে চিনবে, দুনিয়ায় যেমন ছিল। তবে প্রত্যেকে ব্যস্ত থাকবে নিজেকে নিয়ে। মাআরিফুল কুরআন এই চেনাকে জুড়ে দেয় একটু আগের ঘণ্টাটির সঙ্গে: তারা একে অপরকে এমনভাবে চিনবে, যেন শেষ দেখার পর বেশি সময় যায়নি। এভাবে পড়লে আয়াতের দুই অংশ একে অপরকে বুঝিয়ে দেয়।"
+          },
+          {
+            "en": "At-Tabari's paraphrase runs differently, and briefly. It is as if, before that Day, they had stayed only an hour of a day, knowing one another among themselves; then the knowing was cut off and that hour was over. He does not say here when it was cut off, or by what. The Muyassar keeps the same order, adding that they know each other as they did in the world. Read this way, the acquaintance may belong to the brief hour itself and end with it.",
+            "bn": "তাবারীর ভাষা একটু অন্য রকম, আর সংক্ষিপ্ত। যেন সেদিনের আগে তারা দিনের এক ঘণ্টাই ছিল, নিজেদের মধ্যে একে অপরকে চিনত; তারপর সেই চেনা ছিন্ন হলো, আর সেই ঘণ্টাও ফুরিয়ে গেল। কখন ছিন্ন হলো, কিসে ছিন্ন হলো, এখানে তিনি বলেন না। মুয়াসসারও একই ক্রম রাখে, সঙ্গে যোগ করে: দুনিয়ার অবস্থার মতোই তারা একে অপরকে চেনে। এভাবে পড়লে চেনাজানাটা হয়তো সেই ছোট ঘণ্টারই অংশ, আর তার সঙ্গেই শেষ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Known Face Accuses",
+          "bn": "চেনা মুখ যখন দোষ দেয়"
+        },
+        "p": [
+          {
+            "en": "What kind of knowing is it? Al-Qurtubi reports from al-Kalbi that they know one another, as they did in the world, when they come out of their graves. The passage goes on to describe it: a recognising of rebuke and exposure, in which one says to another, you misled me, you lured me, you pushed me into disbelief. It is not a recognising of tenderness, mercy or sympathy. On this reading the face a person once followed is the face he now accuses.",
+            "bn": "কেমন এই চেনা? কুরতুবী কালবী থেকে বর্ণনা করেন: কবর থেকে বেরিয়ে তারা একে অপরকে চিনবে, দুনিয়ায় যেমন চিনত। এরপর সেই চেনার ধরনটা বলা হয়েছে। এ চেনা তিরস্কারের, সব ফাঁস হয়ে যাওয়ার। একজন আরেকজনকে বলবে: তুমি আমাকে পথ ভুলিয়েছ, তুমি আমাকে ফুসলিয়েছ, তুমিই আমাকে কুফরের দিকে ঠেলে দিয়েছ। এতে মমতা নেই, দয়া নেই, সহানুভূতিও নেই। এ ব্যাখ্যায় মানুষ একদিন যে মুখের পেছনে চলেছিল, সেদিন সেই মুখের দিকেই আঙুল তুলবে।"
+          },
+          {
+            "en": "Does it last? Here the reports part. On the first, the knowing is cut off once they see the terrors of the Day, and 70:10 is brought in support: no close friend asks after a close friend. Al-Baghawi says the same about the terrors. On the second, the recognising of rebuke remains, and al-Qurtubi calls this the sound view. His evidence is three scenes: 34:31 and what follows it, where the wrongdoers are made to stand; 7:38, where each community curses its sister; and 33:67, where people say they obeyed their chiefs. The reflections on 34:31 and 7:38 tell the first two.",
+            "bn": "এ চেনা কি টিকে থাকবে? এখানে মত দুই রকম। প্রথম মতে, কিয়ামতের ভয়াবহতা চোখে দেখলে চেনাজানা ছিন্ন হয়ে যাবে। এর পক্ষে আনা হয় ৭০:১০: কোনো অন্তরঙ্গ বন্ধু অন্তরঙ্গ বন্ধুর খোঁজ নেবে না। ভয়াবহতার কথাটি বাগাভীও একইভাবে বলেন। দ্বিতীয় মতে তিরস্কারের চেনাটা থেকে যাবে, আর কুরতুবীর কাছে এটাই সঠিক। তাঁর দলিল তিনটি দৃশ্য: ৩৪:৩১ ও তার পরের কথা, যেখানে যালিমদের দাঁড় করিয়ে রাখা হবে; ৭:৩৮, যেখানে প্রতিটি দল তার সঙ্গী দলকে লানত করবে; আর ৩৩:৬৭, যেখানে তারা বলবে, আমরা আমাদের নেতাদের কথা মেনেছিলাম। প্রথম দুটি দৃশ্য আছে ৩৪:৩১ ও ৭:৩৮ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Question, or a Tenderness",
+          "bn": "জিজ্ঞাসা, নাকি মমতা"
+        },
+        "p": [
+          {
+            "en": "Two more readings stand in al-Qurtubi's commentary. One takes yata'arafun in the sense of yatasa'alun, they ask one another: how long did you stay? The support offered is the Qur'an's own sentence, they turn to one another, asking, which stands at 37:27 and 52:25. Al-Qurtubi calls this reading good. The hour of the day would then be more than a feeling each one keeps to himself; it would be the very thing they are asking each other about.",
+            "bn": "কুরতুবীর তাফসীরে আরও দুটি ব্যাখ্যা আছে। একটিতে ইয়াতাআরাফূন মানে ইয়াতাসাআলূন, তারা একে অপরকে জিজ্ঞেস করবে: তোমরা কতকাল ছিলে? পক্ষে আনা হয় কুরআনেরই বাক্য: তারা একে অপরের দিকে ফিরে জিজ্ঞাসাবাদ করবে। বাক্যটি আছে ৩৭:২৭ ও ৫২:২৫ আয়াতে। কুরতুবী এ ব্যাখ্যাকে ভালো বলেছেন। তখন দিনের ওই এক ঘণ্টা শুধু যার যার মনের অনুভূতি থাকে না। সেটাই হয়ে ওঠে তাদের পরস্পরকে করা প্রশ্নের বিষয়।"
+          },
+          {
+            "en": "The other is ad-Dahhak's, and it turns the scene round. The recognising is the mutual affection of the believers, he says; for the disbelievers there is no such affection, and 23:101 is cited, no lineage between them. Al-Qurtubi then remarks that the first view is the more apparent, and adds that Allah knows best. This article sets the readings side by side and chooses none of them.",
+            "bn": "অন্যটি দাহহাকের, আর তাতে দৃশ্যটাই ঘুরে যায়। তাঁর মতে এ চেনা হলো মুমিনদের পরস্পরের মমতা। কাফিরদের জন্য এমন মমতা নেই, আর এর সঙ্গে আনা হয় ২৩:১০১: তাদের মাঝে কোনো বংশের বন্ধন থাকবে না। এরপর কুরতুবী বলেন, প্রথম মতটিই বেশি স্পষ্ট, আর আল্লাহই ভালো জানেন। এ লেখা ব্যাখ্যাগুলো পাশাপাশি রাখছে, কোনোটি বেছে নিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Side by Side in Silence",
+          "bn": "পাশাপাশি, তবু নীরব"
+        },
+        "p": [
+          {
+            "en": "Set beside 23:101 and 70:10, the verse raises a question. Here they know one another; there, no lineage stands between them and no friend asks after a friend. Al-Qurtubi gives two answers. What those verses deny is an asking out of mercy and concern, so people can know each other, even blame each other, while that kind of asking is absent. Or, as is also said, the Resurrection has many stations, and a scene at one need not describe another. The verses themselves are taken up at 23:101 and 70:11.",
+            "bn": "২৩:১০১ ও ৭০:১০ আয়াতের পাশে রাখলে একটি প্রশ্ন ওঠে। এখানে তারা একে অপরকে চেনে। সেখানে বংশের বন্ধন নেই, বন্ধুও বন্ধুর খোঁজ নেয় না। কুরতুবী দুটি জবাব দেন। ওই আয়াতগুলো যে জিজ্ঞাসা নাকচ করে, তা হলো দয়া ও মমতার জিজ্ঞাসা। তাই মানুষ একে অপরকে চিনতে পারে, দোষও দিতে পারে, অথচ মমতার খোঁজখবর থাকে না। আবার এ-ও বলা হয়েছে, কিয়ামতের অনেকগুলো পর্যায় আছে, এক পর্যায়ের দৃশ্য অন্য পর্যায়ের বর্ণনা না-ও হতে পারে। আয়াতগুলোর নিজস্ব আলোচনা আছে ২৩:১০১ ও ৭০:১১ আয়াতের লেখায়।"
+          },
+          {
+            "en": "Al-Baghawi relays a quieter picture. In some reports, which he neither names nor grades, a person on the Day of Resurrection knows who is at his side and does not speak to him, out of awe and fear. Ma'arif al-Qur'an passes on much the same from Tafsir Mazhari: the recognising remains, but such is the awe of the moment that they cannot say anything. None of the commentaries read here attaches a hadith of the Prophet ﷺ to this verse, so these lines stand only as what the commentators relay.",
+            "bn": "বাগাভী আরও নীরব এক ছবি আনেন। কিছু বর্ণনায় আছে, কিয়ামতের দিন মানুষ তার পাশের জনকে চিনবে, কিন্তু ভয় ও সমীহে তার সঙ্গে কথা বলবে না। বর্ণনাগুলোর নাম তিনি দেননি, মানও বলেননি। মাআরিফুল কুরআন তাফসীরে মাযহারী থেকে প্রায় একই কথা আনে: চেনাটা থেকে যাবে, তবে পরিস্থিতির ভয়ে কেউ কিছু বলতে পারবে না। এখানে পড়া কোনো তাফসীরই এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস জোড়েনি। তাই কথাগুলো শুধু তাফসীরকারদের বর্ণনা হিসেবেই থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Deniers Lost",
+          "bn": "অস্বীকারকারীরা যা হারাল"
+        },
+        "p": [
+          {
+            "en": "Qad khasira alladhina kadhdhabu bi-liqa'i llah: lost are those who denied the meeting with Allah. Al-Qurtubi takes the meeting as being presented before Allah, and sets out three ways to hear the sentence. It may be Allah's own statement, after He has pointed to the raising: they have lost the reward of Paradise. It may be that they lose at the meeting itself, a state in which no undoing is hoped for and no repentance helps. Or, as an-Nahhas allows, it may be what they say as they recognise each other. On that last reading the crowd speaks its own verdict.",
+            "bn": "কাদ খাসিরাল্লাযীনা কাযযাবূ বিলিকাইল্লাহ: যারা আল্লাহর সাক্ষাৎ অস্বীকার করেছে, তারা লোকসানে পড়েছে। কুরতুবী বলেন, সাক্ষাৎ মানে আল্লাহর সামনে পেশ হওয়া। বাক্যটি শোনার তিনটি পথ তিনি দেখান। হতে পারে পুনরুত্থানের কথা জানানোর পর এ আল্লাহর নিজের ঘোষণা: তারা জান্নাতের সওয়াব হারিয়েছে। হতে পারে তারা লোকসানে পড়বে সাক্ষাতের সময়েই, কারণ তখন আর কিছু ফিরিয়ে নেওয়ার আশা থাকে না, তওবাও কাজে আসে না। অথবা, নাহহাসের মতে এমনও হতে পারে, একে অপরকে চিনে তারা নিজেরাই এ কথা বলবে। শেষ ব্যাখ্যায় রায়টা শোনা যায় ভিড়ের নিজের মুখে।"
+          },
+          {
+            "en": "What exactly is lost? At-Tabari: those who denied Allah's reward and punishment were cheated of their shares of good, and perished. Al-Baghawi: the self, and nothing is greater than that. As-Sa'di: bliss passed them by, and they came to deserve the Fire. Ibn Kathir: themselves and their families, and no loss is greater than being parted from those one loves on the Day of regret. The verse showed faces known again; he ends with those faces taken away. The same clause opens 6:31, where the picture of a sale and the dispute over the word meeting are told.",
+            "bn": "ঠিক কী হারাল তারা? তাবারী বলেন, যারা আল্লাহর সওয়াব ও শাস্তি অস্বীকার করেছে, তারা কল্যাণে নিজেদের অংশ থেকে ঠকেছে, আর ধ্বংস হয়েছে। বাগাভী বলেন, হারিয়েছে নিজেকে, আর তার চেয়ে বড় কিছু নেই। সা'দী বলেন, নিয়ামত তাদের হাতছাড়া হয়েছে, আর তারা জাহান্নামের উপযুক্ত হয়েছে। ইবন কাসীর বলেন, তারা হারিয়েছে নিজেদের ও নিজেদের পরিবারকে। আফসোসের সেই দিনে প্রিয়জনদের থেকে যাকে আলাদা করা হয়, তার চেয়ে বড় লোকসান কারও নেই। আয়াত দেখিয়েছিল চেনা মুখ, আর ইবন কাসীর শেষ করেন সেই মুখগুলো হারানোর কথায়। একই বাক্য দিয়ে শুরু হয় ৬:৩১। বেচাকেনার ছবি আর 'সাক্ষাৎ' শব্দ নিয়ে মতভেদ সেখানেই আছে।"
+          },
+          {
+            "en": "The verse ends wa-ma kanu muhtadin: and they were not guided. At-Tabari ties it to the very thing they did. They were not granted success in reaching what was right when they denied the meeting with Allah, because that denial earned them a punishment they have no strength to bear. As-Sa'di names what they missed: the straight path and the upright religion. Al-Qurtubi explains it in a phrase: not guided, that is, in Allah's knowledge. On at-Tabari's account the loss is not a misfortune met at the end of the road. It began with the denial.",
+            "bn": "আয়াত শেষ হয় ওয়ামা কানূ মুহতাদীন দিয়ে: আর তারা হিদায়াতপ্রাপ্ত ছিল না। তাবারী কথাটিকে তাদের ওই কাজের সঙ্গেই মেলান। আল্লাহর সাক্ষাৎ অস্বীকার করে তারা সঠিক পথ ধরার তাওফীক পায়নি, কারণ সেই অস্বীকার তাদের জন্য এমন আযাব ডেকে এনেছে যা সহ্য করার সাধ্য তাদের নেই। কোন জিনিস তারা পায়নি, সা'দী তার নাম বলেন: সরল পথ আর সঠিক দ্বীন। কুরতুবী এক কথায় বলেন: আল্লাহর জ্ঞানে তারা হিদায়াতপ্রাপ্ত ছিল না। তাবারীর ব্যাখ্যায় লোকসান পথের শেষে হঠাৎ আসা কোনো দুর্ভাগ্য নয়। তার শুরু অস্বীকারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Known by Some Good",
+          "bn": "কোনো ভালো দিয়ে চেনা"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes those who denied the meeting with Allah, and what becomes of them on the Day they are gathered. It licenses nothing against any living person or community. It does not let a reader look round a room and decide who will be accusing whom. The commentaries read here name no individual in explaining it. The only face it asks me to examine is my own.",
+            "bn": "একটি কথা সোজাসুজি বলা দরকার। আয়াতটি বর্ণনা করছে তাদের, যারা আল্লাহর সাক্ষাৎ অস্বীকার করেছে, আর বলছে তাদের জড়ো হওয়ার দিনে কী হবে। আজকের কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। ঘরভর্তি মানুষের দিকে তাকিয়ে কে সেদিন কাকে দোষ দেবে, তা ঠিক করে ফেলার অধিকারও দেয় না। এখানে পড়া তাফসীরগুলো এর ব্যাখ্যায় কোনো ব্যক্তির নাম নেয়নি। যে মুখটা আমাকে খুঁটিয়ে দেখতে হবে, তা আমার নিজের।"
+          },
+          {
+            "en": "The recognising can be prepared for now. Several of the commentators say people will know each other there as they did in this life. So what have I been to those who know me? Have I led someone towards a wrong, or laughed him out of something good? That can be owned and put right while we are still on speaking terms. And if someone has helped me towards Allah, this is the hour to thank him and to stay near him.",
+            "bn": "সেই চেনার প্রস্তুতি এখনই নেওয়া যায়। কয়েকজন তাফসীরকার বলেন, দুনিয়ায় যেমন চিনত, সেদিনও মানুষ একে অপরকে তেমনি চিনবে। তাহলে যারা আমাকে চেনে, তাদের কাছে আমি কেমন ছিলাম? কাউকে কি অন্যায়ের দিকে টেনে নিয়েছি? হাসাহাসি করে কি কারও ভালো কাজ থামিয়ে দিয়েছি? আমাদের কথাবার্তা যতদিন আছে, ততদিন দোষ স্বীকার করে তা শুধরে নেওয়া যায়। আর কেউ যদি আমাকে আল্লাহর দিকে এগিয়ে দিয়ে থাকেন, তাঁকে কৃতজ্ঞতা জানানোর আর তাঁর কাছাকাছি থাকার সময়ও এখনই।"
+          },
+          {
+            "en": "As-Sa'di's line helps with the rest. If one day neither comfort nor misery will seem to have touched me, then neither should decide how I answer Allah today. An easy year is no proof that I am safe, and a hard year is no reason to give up. O Allah, make me certain of meeting You, guide me before that Day, and let those who know me there know me by some good. Make this short hour one that I am glad to have stayed.",
+            "bn": "বাকিটায় সাহায্য করে সা'দীর কথাটি। একদিন যদি মনে হয় সুখ বা দুর্দশা কিছুই আমাকে ছোঁয়নি, তাহলে আজ আল্লাহর ডাকে আমি কেমন সাড়া দেব, তা এ দুটোর হাতে ছাড়া চলে না। সহজ একটা বছর আমার নিরাপত্তার প্রমাণ নয়, কঠিন একটা বছরও হাল ছাড়ার কারণ নয়। হে আল্লাহ, আপনার সাক্ষাতে আমাকে দৃঢ় ইয়াকীন দিন, সেদিনের আগেই আমাকে হিদায়াত দিন। সেখানে যারা আমাকে চিনবে, তারা যেন কোনো ভালো দিয়ে চেনে। এই ছোট্ট ঘণ্টাটুকু এমন করে দিন, যেন এখানে থাকাটা আমার খুশির কারণ হয়।"
+          }
+        ]
+      }
+    ]
+  },
   "10:47": {
     "sections": [
       {

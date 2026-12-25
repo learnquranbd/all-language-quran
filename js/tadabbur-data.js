@@ -64973,6 +64973,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Check before you pass on anything about your religion, because people who trust you may act on it. Correct what you got wrong, and hand on what is true.",
     "lessonBn": "দ্বীনের কোনো কথা অন্যকে বলার আগে যাচাই করে নিন, কারণ আপনাকে যারা বিশ্বাস করে তারা সেটা ধরেই চলতে পারে। ভুল বলে থাকলে শুধরে দিন, আর যা সত্য তা-ই পৌঁছে দিন।"
+  },
+  "10:45": {
+    "reflectionEn": "Meet someone you saw an hour ago, and no one has to introduce you. This verse pictures the Day Allah gathers people in that way: the whole stay will seem an hour of the day, and they will know one another. The people around me now may be the very ones I know there. What will be in that knowing, gratitude or blame? Then the verse names the real loss. It belongs to those who denied that they would meet Allah. I say with my tongue that I believe in that meeting. Do I live as if it were near? An hour is not much time. Still, it is enough to settle one matter with one person, and to turn back to Allah.",
+    "reflectionBn": "এক ঘণ্টা আগে যাকে দেখেছেন, তার সঙ্গে আবার দেখা হলে নতুন করে পরিচয় দিতে হয় না। আল্লাহ যেদিন মানুষকে একত্র করবেন, এ আয়াত সেদিনের ছবিটা এভাবেই আঁকে। গোটা থাকাটা মনে হবে দিনের এক ঘণ্টা, আর তারা একে অপরকে চিনবে। আজ যারা আমার চারপাশে, হয়তো সেদিনও তাদেরই চিনব। সেই চেনায় কী থাকবে, কৃতজ্ঞতা নাকি অভিযোগ? এরপর আয়াত বলে আসল লোকসানের কথা: যারা আল্লাহর সাক্ষাৎ অস্বীকার করেছে, লোকসান তাদেরই। আমি মুখে বলি, সেই সাক্ষাতে আমার ঈমান আছে। কিন্তু চলি কি এমনভাবে, যেন তা কাছেই? এক ঘণ্টা অল্প সময়। তবু একজন মানুষের সঙ্গে একটা ব্যাপার মিটিয়ে নিতে আর আল্লাহর দিকে ফিরতে তা যথেষ্ট।",
+    "pointsEn": [
+      "Who would I be uneasy to be recognised by on that Day, and what can I settle with them this week?",
+      "Whom have I led, by my words or my example, towards something wrong?",
+      "When an easy year or a hard year fills my mind, do I remember how short it will seem?",
+      "What did I do yesterday that shows I expect to meet Allah?",
+      "Whose company helps me towards that meeting, and have I thanked them for it?"
+    ],
+    "pointsBn": [
+      "সেদিন কে আমাকে চিনে ফেললে আমার অস্বস্তি হবে? তার সঙ্গে কোন ব্যাপারটা এ সপ্তাহেই মিটিয়ে নিতে পারি?",
+      "আমার কথা বা আমার আচরণ দেখে কে ভুল পথে গেছে?",
+      "সহজ কিংবা কঠিন কোনো বছর যখন মন জুড়ে থাকে, তখন কি মনে রাখি, একদিন তা কত ছোট মনে হবে?",
+      "গতকাল আমি এমন কী করেছি, যা দেখে বোঝা যায় আমি আল্লাহর সাক্ষাতের অপেক্ষায় আছি?",
+      "কার সঙ্গ আমাকে সেই সাক্ষাতের জন্য তৈরি হতে সাহায্য করে? তাকে কি কখনো কৃতজ্ঞতা জানিয়েছি?"
+    ],
+    "lessonEn": "The people you know now may know you again on the Day Allah gathers everyone. Put things right with them today, and live as one who expects to meet Him.",
+    "lessonBn": "আজ যাদের চেনেন, আল্লাহ যেদিন সবাইকে একত্র করবেন, সেদিন তারাও হয়তো আপনাকে চিনবে। আজই তাদের সঙ্গে সব ঠিক করে নিন, আর এমনভাবে চলুন যেন আল্লাহর সাক্ষাতের অপেক্ষায় আছেন।"
   }
 };
 
