@@ -11,6 +11,158 @@
 var TADABBUR_ARTICLES = window.TADABBUR_ARTICLES = (window.TADABBUR_ARTICLES || {});
 
 Object.assign(TADABBUR_ARTICLES, {
+  "16:1": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Warning Opens the Blessings",
+          "bn": "নিয়ামতের সূরা, শুরু সতর্কবাণীতে"
+        },
+        "p": [
+          {
+            "en": "Ata amru llahi fa-la tasta'jiluhu: Allah's command has come, so do not seek to hasten it. Subhanahu wa ta'ala 'amma yushrikun: glory be to Him, and exalted is He above what they associate with Him. Nine Arabic words make three moves: an announcement, a prohibition and a declaration of praise. Each raises a question. What has come? How can something that has come still be hurried? And why does a threat end in praise?",
+            "bn": "আতা আমরুল্লাহি ফালা তাসতা'জিলূহ: আল্লাহর আদেশ এসে গেছে, তাই তা তাড়াতাড়ি চেয়ো না। সুবহানাহু ওয়া তাআলা আম্মা ইউশরিকূন: তিনি পবিত্র, তারা যা শরীক করে তা থেকে বহু ঊর্ধ্বে। আরবিতে মাত্র নয়টি শব্দ, তার ভেতরে তিনটি ধাপ: ঘোষণা, নিষেধ, তারপর তাসবীহ। প্রতিটি ধাপ একটা করে প্রশ্ন তোলে। কী এসে গেছে? যা এসেই গেছে, তা আবার তাড়াতাড়ি চাওয়া যায় কীভাবে? আর হুমকির শেষে পবিত্রতার ঘোষণা কেন?"
+          },
+          {
+            "en": "The surah is an-Nahl, the bee, and al-Qurtubi says it is also called Surah an-Ni'am, the surah of blessings, for the favours Allah counts out in it. He reports it as wholly Makkan in the view of al-Hasan, 'Ikrima, 'Ata' and Jabir, while others place a few verses in Madina, among them 16:126. Al-Baghawi excepts from that verse to the end. So a surah known for its gifts does not begin with them. The warning comes first.",
+            "bn": "সূরার নাম নাহল, মানে মৌমাছি। কুরতুবী বলেন, এর আরেক নাম সূরা নিআম, নিয়ামতের সূরা, কারণ আল্লাহ এতে তাঁর নিয়ামতগুলো গুনে গুনে শুনিয়েছেন। তিনি জানান, হাসান, ইকরিমা, আতা ও জাবিরের মতে পুরো সূরাই মক্কী। অন্যরা কয়েকটি আয়াতকে মাদানী বলেন, যার মধ্যে ১৬:১২৬ আছে। বাগাভী ওই আয়াত থেকে সূরার শেষ পর্যন্ত অংশকে মক্কী হিসাবের বাইরে রাখেন। নিয়ামতের জন্য যে সূরার এত পরিচয়, তা কিন্তু নিয়ামত দিয়ে শুরু হয় না। আগে আসে সতর্কবাণী।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Command Has Come",
+          "bn": "কোন আদেশ এসে গেছে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari puts the question himself: what is this matter whose coming and nearness Allah has announced to His servants? He sets out two answers. The first makes it Allah's obligations and rulings; ad-Dahhak says, the rulings, the limits and the obligations. Al-Qurtubi reports the same from al-Hasan and Ibn Jurayj. The second makes it a threat to those who associated partners with Allah, telling them that the Hour had drawn near and that the term of their punishment was close.",
+            "bn": "প্রশ্নটা তাবারী নিজেই তোলেন: যে বিষয়ের আগমন আর নৈকট্যের খবর আল্লাহ বান্দাদের দিলেন, সেটি আসলে কী? তিনি দুটি জবাব সামনে রাখেন। প্রথম জবাবে তা আল্লাহর ফরজ ও বিধান। দাহহাকের কথায়: আহকাম, হুদুদ আর ফরজসমূহ। হাসান ও ইবন জুরাইজেরও একই মত ছিল বলে কুরতুবী জানান। দ্বিতীয় জবাবে তা আল্লাহর সঙ্গে শরীককারীদের প্রতি হুমকি। তাদের জানানো হচ্ছে, কিয়ামত কাছে এসে গেছে, তাদের শাস্তির মেয়াদও ঘনিয়ে এসেছে।"
+          },
+          {
+            "en": "Others divide the second answer further. Al-Qurtubi, in his own words, takes the command as Allah's punishment for those who held to shirk and denied His Messenger; az-Zajjaj, whom he quotes, says it is the requital they were promised for their disbelief. Ibn Kathir reads the Hour, as al-Kalbi and others do in al-Baghawi, who also records a group that took it as the punishment of the deniers. Al-Muyassar keeps both together: the Hour has drawn near, and so has Allah's decree of their punishment.",
+            "bn": "দ্বিতীয় জবাবটি অন্যদের হাতে আরও ভাগ হয়েছে। কুরতুবীর নিজের ভাষায় এটি তাদের উপর আল্লাহর শাস্তি, যারা শিরক আঁকড়ে ধরে ছিল আর তাঁর রাসূলকে অস্বীকার করেছিল। যাজ্জাজের যে কথা তিনি এনেছেন, তাতে এটি কুফরের সেই প্রতিফল, যার ওয়াদা তাদের দেওয়া হয়েছিল। ইবন কাসীর এখানে কিয়ামত বোঝেন। বাগাভীর তাফসীরে কালবী ও অন্যদের মতও তা-ই, তবে তিনি আরেক দলের কথাও লেখেন, যারা একে অস্বীকারকারীদের শাস্তি বলে ধরেছেন। মুয়াসসার দুই অর্থই একসঙ্গে রাখে: কিয়ামত কাছে এসেছে, তাদের শাস্তির ব্যাপারে আল্লাহর ফয়সালাও কাছে এসেছে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an puts the weight elsewhere. The command, it says, is the promise Allah made to His Messenger ﷺ, that his opponents would be overcome and that the Muslims would be given victory and honour. It adds that some commentators take the words to mean the Day of Resurrection. So the readings stand side by side: laws, punishment, the Hour, a promised victory. Whichever is meant, the verse calls it the command of Allah, and that settles whose it is to bring.",
+            "bn": "মাআরিফুল কুরআন জোর দেয় অন্য জায়গায়। তার মতে আদেশ মানে রাসূল ﷺ-এর সঙ্গে আল্লাহর সেই ওয়াদা: তাঁর বিরোধীরা পরাস্ত হবে, আর মুসলিমরা পাবে বিজয় ও সম্মান। সঙ্গে এ কথাও জানায় যে কোনো কোনো তাফসীরকার এর অর্থ করেন কিয়ামতের দিন। মতগুলো তাই পাশাপাশি থাকে: বিধান, শাস্তি, কিয়ামত, প্রতিশ্রুত বিজয়। অর্থ যেটিই হোক, আয়াত একে বলছে আল্লাহর আদেশ। তা আনার ভার কার, এ কথাতেই তার মীমাংসা হয়ে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nobody Rushed the Obligations",
+          "bn": "ফরজের জন্য তাড়া ছিল না কারও"
+        },
+        "p": [
+          {
+            "en": "At-Tabari prefers the second answer and gives two reasons. The verse goes straight on to say that Allah is exalted above what they associate with Him, which shows that it is rebuking the idolaters. And the wording needs people who were in a hurry. No report has reached us, he says, that any Companion of the Messenger of Allah ﷺ asked for duties before they were imposed, so as to be told: Allah's obligations have come, do not rush them. The idolaters who asked for the punishment early, he adds, were many.",
+            "bn": "তাবারী দ্বিতীয় জবাবটিকেই বেছে নেন, আর তার দুটি কারণ দেখান। প্রথমত, আয়াত এর পরপরই বলে, তারা যা শরীক করে আল্লাহ তা থেকে বহু ঊর্ধ্বে। এতে বোঝা যায়, ধমকটা মুশরিকদের জন্য। দ্বিতীয়ত, কথাটা খাটে তাদের বেলায়, যাদের তাড়া ছিল। তিনি বলেন, রাসূলুল্লাহ ﷺ-এর কোনো সাহাবী ফরজ হওয়ার আগেই কোনো ফরজ তাড়াতাড়ি চেয়েছেন, এমন খবর আমাদের কাছে পৌঁছেনি। তাই তাঁদের এ কথা বলারও উপলক্ষ ছিল না যে, আল্লাহর ফরজ এসে গেছে, তাড়াহুড়া কোরো না। অথচ মুশরিকদের মধ্যে আগেভাগে শাস্তি চাওয়ার লোক ছিল অনেক।"
+          },
+          {
+            "en": "Al-Qurtubi finds ad-Dahhak's view far-fetched for the same reason, and Ibn Kathir calls it surprising and repeats at-Tabari's reply. Yet al-Qurtubi also looks for what could be said in its favour: ad-Dahhak might be supported, he writes, by the saying of 'Umar (RA) that he agreed with his Lord in three matters, a narration taken up in the reflection on 2:125 and 2:126. The exchange shows how a reading is tested: does the rest of the verse fit it, and do the people who first heard it?",
+            "bn": "একই কারণে কুরতুবী দাহহাকের মতকে দূরবর্তী মনে করেন। ইবন কাসীর একে বলেন আশ্চর্য কথা, আর তাবারীর জবাবটাই আবার শোনান। তবু কুরতুবী এ মতের পক্ষে কী বলা যায়, তা-ও খুঁজে দেখেন। তিনি লেখেন, উমর (রাঃ)-এর একটি কথা দাহহাকের দলিল হতে পারে: তিনটি বিষয়ে তিনি তাঁর রবের সঙ্গে একমত হয়েছিলেন। বর্ণনাটির আলোচনা আছে ২:১২৫ ও ২:১২৬ আয়াতের লেখায়। একটা ব্যাখ্যা কীভাবে যাচাই করতে হয়, এই আলোচনা তা দেখিয়ে দেয়। আয়াতের বাকি অংশের সঙ্গে কি তা মেলে? প্রথম শ্রোতাদের অবস্থার সঙ্গে কি মেলে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Come as Promise, Not Event",
+          "bn": "ওয়াদা এসেছে, ঘটনা এখনো বাকি"
+        },
+        "p": [
+          {
+            "en": "Ata is a past tense, it has come, and the next words tell people not to ask for it yet. Al-Qurtubi first relays an answer from usage: it has come here means it will come, as in the sentence, if you honoured me, I honoured you, which looks ahead. Then he gives the reason. When Allah reports, past and future are alike, because what He reports will come without fail. So in 7:44 the people of the Garden have called out to the people of the Fire, though that Day is still ahead.",
+            "bn": "আতা অতীতকালের ক্রিয়া, মানে এসে গেছে। অথচ পরের কথাতেই বলা হচ্ছে, এখনই তা চেয়ে বোসো না। কুরতুবী প্রথমে ভাষার ব্যবহার থেকে একটি জবাব শোনান: এখানে 'এসে গেছে' মানে 'আসবে'। আরবিতে যেমন বলা হয়, তুমি আমাকে সম্মান করলে আমিও তোমাকে সম্মান করলাম, অথচ কথাটা সামনের দিনের। তারপর তিনি আসল কারণটা বলেন। আল্লাহ যখন খবর দেন, তখন অতীত আর ভবিষ্যৎ সমান, কারণ তাঁর দেওয়া খবর ঘটবেই। ৭:৪৪ আয়াতেও জান্নাতবাসীরা জাহান্নামবাসীদের ডেকে ফেলেছে, যদিও সেই দিন এখনো আসেনি।"
+          },
+          {
+            "en": "Ibn Kathir says the past form shows that the event is certain and will take place without doubt. At-Tabari glosses it as nearness: it has drawn close to you, people, so do not ask for its arrival early. Al-Baghawi passes on Ibn 'Arafa's account of Arab usage: they say the matter has come to you while it is still expected. The sense is then that Allah's command has come as a promise, so do not seek to hasten it as an event. That short pairing holds the verse together.",
+            "bn": "ইবন কাসীর বলেন, অতীতকালের এই রূপ জানিয়ে দেয় যে ঘটনাটা নিশ্চিত, তা ঘটবেই, এতে সন্দেহ নেই। তাবারী এর অর্থ করেন নৈকট্য দিয়ে: হে মানুষ, তা তোমাদের কাছে এসে পড়েছে, তাই আগেভাগে তার আগমন চেয়ো না। বাগাভী আরবদের কথার রীতি নিয়ে ইবন আরাফার বক্তব্য তুলে ধরেন। কোনো ব্যাপার তখনো আসার অপেক্ষায়, তবু তারা বলে, ব্যাপারটা তোমার কাছে এসে গেছে। অর্থ তাহলে দাঁড়ায়: ওয়াদা হিসেবে আল্লাহর আদেশ এসে গেছে, তাই ঘটনা হিসেবে তা তাড়াতাড়ি চেয়ো না। এই ছোট্ট জোড়াটাই পুরো আয়াতকে ধরে রাখে।"
+          },
+          {
+            "en": "As-Sa'di says the verse brings close what Allah has promised and confirms that it will happen, for it is coming, and what is coming is near. Al-Qurtubi and al-Baghawi add the Prophet's ﷺ saying that he and the Hour were sent like two fingers, which he held up; al-Bukhari records it, and the reflection on 47:18 gives a wording. How near is near is discussed at 21:1 and 54:1. This verse names no interval, and no reader has any business supplying one.",
+            "bn": "সাদী বলেন, আল্লাহ যা ওয়াদা করেছেন, আয়াতটি তাকে কাছে এনে দেয় আর তা যে ঘটবেই, সে কথা পাকা করে। কারণ তা আসছে, আর যা আসছে তা কাছেই। কুরতুবী ও বাগাভী এখানে নবী ﷺ-এর সেই বাণী আনেন, যেখানে তিনি দুটি আঙুল তুলে দেখিয়ে বলেছেন, তাঁকে আর কিয়ামতকে পাঠানো হয়েছে এ দুটির মতো। বুখারী তা বর্ণনা করেছেন, একটি পাঠ আছে ৪৭:১৮ আয়াতের লেখায়। কাছে মানে কত কাছে, সে আলোচনা আছে ২১:১ ও ৫৪:১ আয়াতে। এ আয়াত কোনো সময়ের ব্যবধান জানায় না। পাঠকেরও তা নিজে থেকে বসিয়ে দেওয়ার অধিকার নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Is Told Not to Hurry",
+          "bn": "তাড়াহুড়া করতে কাকে মানা"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi defines the verb in a line: isti'jal is asking for a thing before its time. Ibn Kathir asks what it refers to in do not hasten it. The pronoun may return to Allah or to the punishment, he says, and the two go together. He cites 29:53 and 29:54, where people ask the Prophet ﷺ to hasten the punishment, and only a named term holds it back. Whoever presses for the punishment is pressing the Lord who fixed that term.",
+            "bn": "ক্রিয়াটির সংজ্ঞা বাগাভী এক কথায় দেন: ইসতি'জাল মানে সময় হওয়ার আগেই কোনো জিনিস চাওয়া। 'তা তাড়াতাড়ি চেয়ো না' কথায় 'তা' বলতে কী বোঝায়, ইবন কাসীর সে প্রশ্ন ধরেন। তাঁর মতে তা আল্লাহকে বোঝাতে পারে, শাস্তিকেও বোঝাতে পারে, আর দুটি অর্থ একে অন্যের সঙ্গে বাঁধা। তিনি আনেন ২৯:৫৩ ও ২৯:৫৪। সেখানে লোকেরা নবী ﷺ-এর কাছে তাড়াতাড়ি শাস্তি চায়, আর কেবল একটি নির্ধারিত মেয়াদ তা ঠেকিয়ে রাখে। শাস্তির জন্য যে তাড়া দেয়, সে আসলে তাড়া দেয় সেই রবকে, যিনি মেয়াদটি ঠিক করেছেন।"
+          },
+          {
+            "en": "Who is being told? At-Tabari links this to the reciters. Those of Madina, with some of Basra and Kufa, read yushrikun, they associate; most of Kufa read tushrikun, you associate. On both, he explains, do not hasten it was taken as spoken to the Companions of the Messenger of Allah ﷺ. He himself prefers tushrikun, because he hears the whole verse as addressed to the idolaters: a threat at its opening, a rebuke at its close. The text given with this reflection has yushrikun, and both are recited.",
+            "bn": "কথাটা কাকে বলা হচ্ছে? তাবারী এর জবাব জোড়েন কারীদের পাঠের সঙ্গে। মদীনার কারীরা, সঙ্গে বসরা ও কুফার কেউ কেউ, পড়েন ইউশরিকূন: তারা শরীক করে। কুফার বেশির ভাগ কারী পড়েন তুশরিকূন: তোমরা শরীক কর। তাবারীর ব্যাখ্যায় দুই পাঠেই 'তাড়াতাড়ি চেয়ো না' কথাটা ধরা হয়েছে রাসূলুল্লাহ ﷺ-এর সাহাবীদের উদ্দেশে। তিনি নিজে তুশরিকূন পাঠকেই এগিয়ে রাখেন। কারণ তাঁর কানে পুরো আয়াতটাই মুশরিকদের সম্বোধন: শুরুতে হুমকি, শেষে তিরস্কার। এই লেখার সঙ্গে দেওয়া আয়াতে আছে ইউশরিকূন, আর দুই পাঠই তিলাওয়াত করা হয়।"
+          },
+          {
+            "en": "Ibn Kathir adds a contrast from 42:18: those who do not believe in the Hour ask for it to be hastened, while those who believe are fearful of it and know that it is the truth. Al-Muyassar names the mood of the first group: do not ask for the punishment early, in mockery of the Messenger's threat. Al-Qurtubi says such haste is reported from many of the disbelievers of Quraysh and others. He names an-Nadr ibn al-Harith, whose demand is told in the reflection on 8:32.",
+            "bn": "ইবন কাসীর ৪২:১৮ থেকে একটা বৈপরীত্য দেখান। কিয়ামতে যারা বিশ্বাস করে না, তারাই তা তাড়াতাড়ি চায়। আর যারা বিশ্বাস করে, তারা একে ভয় করে, আর জানে যে এটা সত্য। প্রথম দলের মনোভাব কী ছিল, মুয়াসসার তা বলে দেয়: রাসূলের দেওয়া হুমকি নিয়ে ঠাট্টা করে তাড়াতাড়ি শাস্তি চেয়ো না। কুরতুবী বলেন, কুরাইশ ও অন্য কাফিরদের অনেকের কাছ থেকেই এমন তাড়ার কথা বর্ণিত আছে। তিনি নাম নেন নাদর ইবনুল হারিসের, যার দাবির কথা আছে ৮:৩২ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Reports, Two Sequences",
+          "bn": "দুই বর্ণনা, দুই ক্রম"
+        },
+        "p": [
+          {
+            "en": "Two reports give the verse a setting, and they disagree on the order. In at-Tabari, Ibn Jurayj says that when this verse came down, some men, whom he calls hypocrites, told each other: this man claims that Allah's command has come, so hold back from some of what you do until you see what happens. When nothing came down, they said so, and 21:1 was revealed. The same thing happened again, and 11:8 was revealed.",
+            "bn": "আয়াতটির প্রেক্ষাপট নিয়ে দুটি বর্ণনা আছে, আর ক্রম নিয়ে সে দুটি একমত নয়। তাবারীর তাফসীরে ইবন জুরাইজ বলেন, এ আয়াত নাযিল হলে কিছু লোক, যাদের তিনি মুনাফিক বলেছেন, একে অন্যকে বলল: এই লোক দাবি করছে আল্লাহর আদেশ এসে গেছে। তোমরা যা করছিলে তার কিছুটা থামাও, দেখো কী হয়। কিছুই নামল না দেখে তারা সে কথা বলাবলি করল, তখন নাযিল হলো ২১:১। আবার একই ঘটনা ঘটল, তখন নাযিল হলো ১১:৮।"
+          },
+          {
+            "en": "Al-Qurtubi and al-Baghawi carry a longer account, without a chain, that puts this verse last: 54:1, then 21:1, then this one. Its topic is the same, a warning heard, a wait, and nothing seen. It differs on who is waiting, for there it is the disbelievers. It also has the words do not seek to hasten it come down separately, to calm those who thought the event had really arrived. At-Tabari has a short report from Abu Bakr ibn Hafs that touches this last step: people raised their heads at the opening words, and then came do not seek to hasten it.",
+            "bn": "কুরতুবী ও বাগাভী সনদ ছাড়া আরেকটি দীর্ঘ বর্ণনা আনেন, যেখানে এ আয়াত আসে সবার শেষে: আগে ৫৪:১, তারপর ২১:১, তারপর এটি। বিষয় একই: সতর্কবাণী শোনা, অপেক্ষা করা, আর কিছুই না দেখা। পার্থক্য হলো, এ বর্ণনায় অপেক্ষা করে কাফিররা। আর 'তা তাড়াতাড়ি চেয়ো না' কথাটি এখানে আলাদা করে নাযিল হয়, যারা ভেবেছিল ঘটনাটা সত্যিই এসে গেছে, তাদের শান্ত করতে। এই শেষ ধাপের সঙ্গে মেলে এমন একটি ছোট বর্ণনা তাবারীও এনেছেন, আবু বকর ইবন হাফস থেকে: শুরুর কথাটুকু নাযিল হলে লোকেরা মাথা তুলল, তারপর নাযিল হলো 'তা তাড়াতাড়ি চেয়ো না'।"
+          },
+          {
+            "en": "None of these commentaries grades what it relays, so both accounts are reported here and neither is used to settle an order. Ibn Kathir also relays from Ibn Abi Hatim, through 'Uqba ibn 'Amir (RA), a long report about the Hour; he gives no grading, and it is only mentioned. What the two accounts share is a habit: a warning comes, nothing visible follows, and the silence is taken as an answer. The verse refuses that conclusion.",
+            "bn": "এই তাফসীরগুলোর কোনোটিই বর্ণনা দুটির মান বলে দেয়নি। তাই এখানে দুটিই শুধু জানানো হলো, কোনোটি দিয়ে ক্রমের মীমাংসা করা হলো না। ইবন কাসীর ইবন আবি হাতিম থেকে উকবা ইবন আমির (রাঃ)-এর সূত্রে কিয়ামত নিয়ে একটি দীর্ঘ বর্ণনাও আনেন। তিনি এর মান বলেননি, তাই এখানে শুধু উল্লেখ থাকল। দুই বর্ণনায় একটা অভ্যাস একই রকম। সতর্কবাণী আসে, চোখে পড়ার মতো কিছু ঘটে না, আর সেই নীরবতাকেই লোকে জবাব ধরে নেয়। আয়াত এই সিদ্ধান্ত মানে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Praise That Answers a Denial",
+          "bn": "কোন কথা থেকে তিনি ঊর্ধ্বে"
+        },
+        "p": [
+          {
+            "en": "Subhanahu wa ta'ala 'amma yushrikun. At-Tabari reads it as declaring Allah free of, and high above, the shirk that Quraysh and the Arabs who shared their ways held as religion. As-Sa'di lists what is denied: a partner, a child, a consort, an equal, and anything else ascribed to Him that does not befit His majesty or conflicts with His perfection. Al-Baghawi puts it positively: by His praiseworthy attributes He is far greater than what the idolaters say of Him.",
+            "bn": "সুবহানাহু ওয়া তাআলা আম্মা ইউশরিকূন। তাবারীর ব্যাখ্যায় কুরাইশ আর তাদের পথের আরবরা যে শিরককে ধর্ম বানিয়েছিল, আল্লাহ তা থেকে পবিত্র ও বহু ঊর্ধ্বে। কী কী নাকচ হচ্ছে, সাদী তার তালিকা দেন: শরীক, সন্তান, স্ত্রী, সমকক্ষ, আর তাঁর নামে চালানো এমন সবকিছু, যা তাঁর মহিমার সঙ্গে মানায় না বা তাঁর পূর্ণতার বিরুদ্ধে যায়। বাগাভী কথাটা বলেন ইতিবাচক দিক থেকে: মুশরিকরা তাঁর সম্পর্কে যা বলে, প্রশংসনীয় গুণাবলিতে তিনি তার চেয়ে অনেক মহান।"
+          },
+          {
+            "en": "Why should praise follow a threat? Al-Qurtubi joins them. The claim rejected here, he says, is that Allah cannot bring about the Hour. They used to say that nobody can raise the dead, so they described Him with an inability that belongs only to created beings, and that is shirk. He also records the simpler sense, exalted above their associating. A general narration in al-Bukhari (4482), which these commentaries do not attach to the verse, likewise counts denial of being brought back as a lie against Allah; its wording is in the reflection on 16:38. The praise, then, completes the argument.",
+            "bn": "হুমকির পরে তাসবীহ কেন? কুরতুবী দুটিকে জুড়ে দেন। তাঁর মতে এখানে যে কথা নাকচ হচ্ছে তা হলো, আল্লাহ কিয়ামত ঘটাতে পারেন না। তারা বলত, মৃতকে জীবিত করার সাধ্য কারও নেই। এভাবে তারা তাঁর উপর এমন অক্ষমতা চাপিয়েছিল, যা কেবল সৃষ্টির বেলায় খাটে, আর সেটাই শিরক। সরল অর্থটাও তিনি লেখেন: তাদের শরীক করা থেকে তিনি ঊর্ধ্বে। বুখারীর একটি সাধারণ হাদীসেও (৪৪৮২) আবার জীবিত হওয়ার অস্বীকারকে আল্লাহর উপর মিথ্যা আরোপ হিসেবে ধরা হয়েছে। এই তাফসীরগুলো হাদীসটিকে এ আয়াতের সঙ্গে যুক্ত করেনি, এর পাঠ আছে ১৬:৩৮ আয়াতের লেখায়। তাসবীহ তাই যুক্তিটাকেই পূর্ণ করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Leaving the Hour With Him",
+          "bn": "সময়ের ভার তাঁর হাতে ছেড়ে"
+        },
+        "p": [
+          {
+            "en": "Something needs saying plainly. The verse warns people in Makkah who denied the Messenger ﷺ and dared the punishment to come. It describes them, and it licenses nothing against any living person or community. Nobody may point at a disaster, a war or a nation today and announce that this is the command, or wish it on others. The verse forbids pressing for the time of Allah's command, and guessing at that time or fixing a date for it honours the verse no better.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। আয়াতটি সতর্ক করছে মক্কার সেই লোকদের, যারা রাসূল ﷺ-কে অস্বীকার করেছিল আর শাস্তি আনার চ্যালেঞ্জ ছুড়েছিল। কথাটা তাদেরই বর্ণনা। আজকের কোনো ব্যক্তি বা জনগোষ্ঠীর বিরুদ্ধে কিছু করার অনুমতি এতে নেই। কোনো দুর্যোগ, যুদ্ধ বা জাতির দিকে আঙুল তুলে কেউ বলতে পারে না যে এটাই সেই আদেশ, অন্যের উপর তা কামনাও করতে পারে না। আল্লাহর আদেশের সময় নিয়ে তাড়া দিতে আয়াত মানা করে। সেই সময় আন্দাজ করা বা তার তারিখ ঠিক করাও আয়াতের মর্যাদা রাখে না।"
+          },
+          {
+            "en": "There is also a haste that belongs to believers. In al-Bukhari (3612), in a narration not tied to this verse, Khabbab ibn al-Aratt (RA) and others, under persecution, ask the Prophet ﷺ to seek Allah's help for them. He assures them that this matter will be completed, and closes by telling them that they are being hasty, with the same Arabic verb as here. The wording is in the reflection on 29:2 and 29:3. They asked out of pain, not mockery, and still they were taught to wait.",
+            "bn": "মুমিনের মধ্যেও এক ধরনের তাড়া থাকে। বুখারীর একটি হাদীসে (৩৬১২), যা এ আয়াতের সঙ্গে যুক্ত নয়, নির্যাতনের দিনগুলোতে খাব্বাব ইবনুল আরাত (রাঃ) ও তাঁর সঙ্গীরা নবী ﷺ-কে তাঁদের জন্য আল্লাহর সাহায্য চাইতে বলেন। তিনি আশ্বাস দেন যে এ বিষয়টি পূর্ণ হবেই। শেষে বলেন, তাঁরা তাড়াহুড়া করছেন। আরবি ক্রিয়াটা এ আয়াতেরই ক্রিয়া। হাদীসের পাঠ আছে ২৯:২ ও ২৯:৩ আয়াতের লেখায়। তাঁরা চেয়েছিলেন কষ্ট থেকে, ঠাট্টা করে নয়। তবু তাঁদের অপেক্ষা করতেই শেখানো হলো।"
+          },
+          {
+            "en": "So the verse gives a way to live between the promise and its day. When a warning seems slow, the slowness proves nothing. When help seems slow, it does not mean that Allah has forgotten or is unable. The closing words give the waiting something to say: subhanahu, glory be to Him. Whoever says that and means it stops measuring Allah by his own patience. What is left is today's work: a prayer kept, a wrong put right, a repentance not postponed.",
+            "bn": "ওয়াদা আর তার দিনের মাঝখানে কীভাবে বাঁচতে হয়, আয়াতটি তা-ই শেখায়। সতর্কবাণী ফলতে দেরি হচ্ছে মনে হলে সেই দেরি কিছুই প্রমাণ করে না। সাহায্য আসতে দেরি হচ্ছে মনে হলে তার মানে এ নয় যে আল্লাহ ভুলে গেছেন বা পারছেন না। অপেক্ষার সময় মুখে কী থাকবে, শেষ কথাটি তা জানিয়ে দেয়: সুবহানাহু, তিনি পবিত্র। যে তা মন থেকে বলে, সে নিজের ধৈর্যের মাপে আল্লাহকে আর মাপে না। তখন বাকি থাকে আজকের কাজ: সময়মতো নামায, শুধরে নেওয়া একটা অন্যায়, ফেলে না রাখা তওবা।"
+          }
+        ]
+      }
+    ]
+  },
   "16:2": {
     "sections": [
       {

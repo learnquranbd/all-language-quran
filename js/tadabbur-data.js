@@ -62433,6 +62433,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Hand what you cannot control to the One who raised the sky and arranges every matter, and live today as someone certain of meeting Him.",
     "lessonBn": "যা আপনার হাতে নেই, তা সঁপে দিন তাঁর কাছে, যিনি আকাশ উঁচু করেছেন আর সব বিষয় পরিচালনা করেন। আজকের দিনটা কাটান এমন মানুষের মতো, যে তাঁর সঙ্গে সাক্ষাতের ব্যাপারে নিশ্চিত।"
+  },
+  "16:1": {
+    "reflectionEn": "The surah that will count out blessing after blessing opens with a warning. Allah's command has come, so do not ask to hurry it. It is spoken as if already done, because what He promises is as sure as something that has happened. Some people in Makkah took the wait as proof that nothing was coming, and asked for it as a joke. I would not joke about it, but I know a quieter version. When a warning is slow, I relax. When help is slow, I fret. Both times I am judging His timing as if it were mine to judge. The verse ends by lifting Him above every partner they gave Him. If I truly believed that, how would I wait?",
+    "reflectionBn": "যে সূরা একের পর এক নিয়ামতের কথা শোনাবে, তার শুরু সতর্কবাণী দিয়ে। আল্লাহর আদেশ এসে গেছে, তাই তা তাড়াতাড়ি চেয়ো না। কথাটা বলা হচ্ছে যেন হয়েই গেছে, কারণ তাঁর ওয়াদা ঘটে যাওয়া ঘটনার মতোই নিশ্চিত। মক্কার কিছু লোক দেরি দেখে ধরে নিয়েছিল কিছুই আসবে না, ঠাট্টা করে তা চেয়েও বসেছিল। আমি এ নিয়ে ঠাট্টা করব না, তবে এর একটা নীরব রূপ আমার চেনা। সতর্কবাণী ফলতে দেরি হলে আমি নিশ্চিন্ত হয়ে যাই। সাহায্য আসতে দেরি হলে ছটফট করি। দুই বেলাতেই তাঁর সময়ের বিচার করছি আমি, যেন সে বিচারের ভার আমার। আয়াত শেষ হয় এই ঘোষণায় যে, তারা যত শরীক বানিয়েছে, তিনি সেসবের বহু ঊর্ধ্বে। কথাটা মন থেকে মানলে আমি কীভাবে অপেক্ষা করতাম?",
+    "pointsEn": [
+      "Which warning from Allah have I stopped taking seriously, only because nothing has happened yet?",
+      "Where am I pressing for an answer on my own schedule, and what would it mean to leave the hour of it with Allah?",
+      "If what Allah promised is as certain as something already done, what would I put right before tonight?",
+      "Do I treat the Last Day as a subject for guessing and curiosity, or as a meeting I am getting ready for?",
+      "When I say subhanallah, do I also let go of the weakness I imagine in Him whenever things are delayed?"
+    ],
+    "pointsBn": [
+      "এখনো কিছু ঘটেনি, শুধু এই কারণে আল্লাহর কোন সতর্কবাণীকে আমি আর গুরুত্ব দিই না?",
+      "কোন ব্যাপারে আমি নিজের সময়সূচি ধরে জবাব চাইছি? তার সময়টা আল্লাহর হাতে ছেড়ে দিলে আমার আচরণে কী বদলাত?",
+      "আল্লাহর ওয়াদা যদি ঘটে যাওয়া ঘটনার মতোই নিশ্চিত হয়, আজ রাতের আগে আমি কোন জিনিসটা ঠিক করে নিতাম?",
+      "শেষ দিন কি আমার কাছে কৌতূহল আর আন্দাজের বিষয়, নাকি এমন এক সাক্ষাৎ যার জন্য আমি তৈরি হচ্ছি?",
+      "সুবহানাল্লাহ বলার সময় আমি কি সেই অক্ষমতার ধারণাটাও ছেড়ে দিই, যা কোনো কিছু দেরি হলেই তাঁর ব্যাপারে মনে উঁকি দেয়?"
+    ],
+    "lessonEn": "Hold what Allah has promised as already certain, leave its hour to Him, and spend the wait preparing instead of doubting, mocking or demanding.",
+    "lessonBn": "আল্লাহর ওয়াদাকে ঘটে যাওয়া সত্যের মতো নিশ্চিত জানুন, তার সময় তাঁর হাতে ছেড়ে দিন। অপেক্ষার দিনগুলো সন্দেহ, ঠাট্টা বা দাবিতে নয়, প্রস্তুতিতে কাটান।"
   }
 };
 
