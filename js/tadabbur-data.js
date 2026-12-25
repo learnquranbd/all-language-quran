@@ -60793,6 +60793,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When Allah grants what you asked and makes a truth plain to you, hold on to it: what you do after the gift is what you will answer for.",
     "lessonBn": "আল্লাহ যখন আপনার চাওয়া পূরণ করেন আর কোনো সত্য পরিষ্কার করে দেন, তখন তা আঁকড়ে ধরুন। পাওয়ার পর আপনি কী করলেন, হিসাব হবে তারই।"
+  },
+  "5:93": {
+    "reflectionEn": "The verse answers a worry about the past, and it answers with a whole life. No blame for what they ate, it says, if they feared Allah, believed and did good; then feared Him and believed; then feared Him and did good again. Taqwa comes three times, as though once would never be enough. I like to file it under things I have already done, and this sentence keeps asking me for it. It also frees me from one fear: Allah does not hold against His servants what He had not yet forbidden. What He looks at is how I take a command once I know it, and whether I am still keeping it years later, when the first feeling has gone.",
+    "reflectionBn": "আয়াতটি অতীত নিয়ে এক দুশ্চিন্তার জবাব দেয়, আর জবাবে টেনে আনে গোটা জীবন। তারা যা খেয়েছে তাতে দোষ নেই, যদি তারা আল্লাহকে ভয় করে, ঈমান আনে ও নেক আমল করে; তারপর আবার ভয় করে ও ঈমান রাখে; তারপর আবার ভয় করে ও ভালো কাজ করে। তাকওয়া এসেছে তিনবার, যেন একবারে কুলায় না। আমি একে রেখে দিতে চাই সেরে ফেলা কাজের তালিকায়, আর এ বাক্য বারবার সেটাই আমার কাছে চায়। একটা ভয় থেকে আমাকে মুক্তিও দেয়: আল্লাহ তখনো যা নিষেধ করেননি, তার জন্য তিনি বান্দাকে ধরেন না। তিনি দেখেন, হুকুম জানার পর আমি তা কীভাবে নিই, আর বহু বছর পরে প্রথম আবেগটা চলে গেলেও তা ধরে রেখেছি কি না।",
+    "pointsEn": [
+      "Which command did I once accept gladly and have since let slide?",
+      "Am I more troubled by what I did before I knew better than by what I do knowingly now?",
+      "When I read a verse, do I look for what it asks of me, or for room to keep a habit?",
+      "What good could I do this week that nobody has required of me?",
+      "Whose past am I still holding against them, though they left it behind long ago?"
+    ],
+    "pointsBn": [
+      "কোন হুকুম একসময় খুশিমনে মেনে নিয়েছিলাম, আর এখন ধীরে ধীরে ছেড়ে দিয়েছি?",
+      "না জেনে যা করেছি, তা নিয়ে আমি কি বেশি অস্থির, নাকি এখন জেনেশুনে যা করছি তা নিয়ে?",
+      "আয়াত পড়ার সময় আমি কি খুঁজি এটি আমার কাছে কী চায়, নাকি খুঁজি কোনো অভ্যাস বাঁচিয়ে রাখার ফাঁক?",
+      "এ সপ্তাহে এমন কোন ভালো কাজ করতে পারি, যা কেউ আমার উপর বাধ্য করেনি?",
+      "কে বহু আগে নিজের অতীত ছেড়ে এসেছে, অথচ আমি এখনো তা তার বিরুদ্ধে ধরে রেখেছি?"
+    ],
+    "lessonEn": "What was done before the command carries no blame; fear Allah once you know it, keep fearing Him, and rise to the good that He loves.",
+    "lessonBn": "হুকুম আসার আগে যা হয়েছে তাতে দোষ নেই; জানার পর আল্লাহকে ভয় করুন, সেই ভয় ধরে রাখুন, আর এগিয়ে যান সেই ভালো কাজের দিকে, যা তিনি ভালোবাসেন।"
   }
 };
 

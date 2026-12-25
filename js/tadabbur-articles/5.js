@@ -8827,6 +8827,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "5:93": {
+    "sections": [
+      {
+        "h": {
+          "en": "Asked on Behalf of the Dead",
+          "bn": "মৃতদের হয়ে জিজ্ঞাসা"
+        },
+        "p": [
+          {
+            "en": "5:90 and 5:91 had just forbidden wine, and it was poured into the streets; the reflection on those two verses tells that part. Then came a question that pouring could not settle. At-Tirmidhi (3052) records from Ibn 'Abbas (RA) that people asked the Prophet ﷺ about those who had died while they were still drinking it, and this verse was revealed. He grades it hasan sahih, and gives the same grading to two chains (3050 and 3051) from al-Bara' ibn 'Azib (RA) on the same occasion.",
+            "bn": "৫:৯০ ও ৫:৯১ আয়াতে মদ সবে হারাম হয়েছে, আর তা ঢেলে দেওয়া হয়েছে রাস্তায়। সে কথা আছে ওই দুই আয়াতের আলোচনায়। এরপর উঠল এমন এক প্রশ্ন, যা ঢেলে দিয়ে মেটানো যায় না। তিরমিযী (৩০৫২) ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, লোকেরা নবী ﷺ-কে জিজ্ঞেস করলেন তাঁদের কথা, যাঁরা মদ খাওয়ার দিনগুলোতেই মারা গেছেন। তখন নাযিল হলো এ আয়াত। তিরমিযী একে হাসান সহীহ বলেছেন। একই ঘটনা বারা ইবন আযিব (রাঃ) থেকেও তিনি এনেছেন দুটি সনদে (৩০৫০ ও ৩০৫১), মানও দিয়েছেন একই।"
+          },
+          {
+            "en": "The reports put faces to the question. Mujahid, in at-Tabari, says the verse concerns those who used to drink and were killed with the Prophet ﷺ at Badr and Uhud. Qatada has Companions naming so-and-so who fell at Badr and so-and-so who fell at Uhud, and testifying that they were people of Paradise. Al-Bukhari (4620) carries the question from Anas (RA) too; the reflection on 9:115 cites it. At-Tabari adds the living to those who asked: what of our brothers who perished, and what of us, who used to drink it?",
+            "bn": "বর্ণনাগুলোতে সেই মানুষদের দেখা মেলে। তাবারীর আনা মুজাহিদের কথায়, আয়াতটি তাঁদের নিয়ে, যাঁরা মদ খেতেন এবং বদর ও উহুদে নবী ﷺ-এর সঙ্গে থেকে নিহত হয়েছেন। কাতাদার বর্ণনায় সাহাবীরা বলছেন, অমুক বদরে প্রাণ দিয়েছেন, অমুক উহুদে, আর সাক্ষ্য দিচ্ছেন যে তাঁরা জান্নাতি। বুখারীও (৪৬২০) আনাস (রাঃ) থেকে প্রশ্নটি এনেছেন; ৯:১১৫ আয়াতের আলোচনায় তার উল্লেখ আছে। তাবারী প্রশ্নকারীদের মধ্যে জীবিতদেরও রাখেন: আমাদের যে ভাইয়েরা চলে গেছেন তাঁদের কী হবে? আর আমাদেরই বা কী হবে, আমরাও তো খেতাম?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Fear Born of Tenderness",
+          "bn": "মমতা থেকে আসা ভয়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi stops to ask why they worried at all. Whoever does what is allowed him until he dies, he says, has nothing for it and nothing against it: no sin, no blame, no reward, no praise. So a man who died with wine in his body while it was allowed gave no cause for fear. He offers two explanations. Perhaps whoever asked had overlooked the proof that it was allowed. Or perhaps fear of Allah and tenderness for his believing brothers overcame him, and he imagined they would be held to account.",
+            "bn": "তাঁরা এত ভয় পেলেন কেন, কুরতুবী সেখানে একটু থামেন। তাঁর কথা: যে কাজের অনুমতি আছে, কেউ তা করতে করতেই মারা গেলে তার পক্ষে বা বিপক্ষে কিছু জমা হয় না। গুনাহ নেই, নিন্দা নেই, সওয়াব নেই, প্রশংসাও নেই। তাই মদ যখন বৈধ ছিল, তখন তা পেটে নিয়ে কেউ মারা গেলে দুশ্চিন্তার কারণ থাকে না। কুরতুবী দুটি ব্যাখ্যা দেন। হতে পারে, যিনি জিজ্ঞেস করেছিলেন, বৈধতার দলিলটা তাঁর খেয়ালে আসেনি। আবার হতে পারে, আল্লাহর ভয় আর মুমিন ভাইদের জন্য মমতা তাঁকে এমন পেয়ে বসেছিল যে তাঁর মনে হয়েছিল, এর জন্য বুঝি তাঁদের ধরা হবে।"
+          },
+          {
+            "en": "Allah lifted that fear with this verse, al-Qurtubi says. He calls it the counterpart of the question about those who died praying toward the first qiblah, and Ibn Kathir relays from Ahmad a report of Ibn 'Abbas (RA) that sets the two side by side; see the reflection on 2:143 and 2:144. People who had just given up a drink were thinking of friends who had not lived to give it up.",
+            "bn": "কুরতুবী বলেন, এ আয়াত দিয়ে আল্লাহ সেই ভয় সরিয়ে দিলেন। প্রথম কিবলার দিকে নামায পড়ে যাঁরা মারা গেছেন, তাঁদের নিয়েও এমন প্রশ্ন উঠেছিল। কুরতুবীর চোখে দুটি একই রকমের। ইবন কাসীর আহমাদ থেকে ইবন আব্বাস (রাঃ)-এর যে বর্ণনা আনেন, তাতে দুই প্রশ্ন পাশাপাশিই এসেছে; ২:১৪৩ ও ২:১৪৪ আয়াতের আলোচনা দেখুন। যাঁরা সবে মদ ছেড়েছেন, তাঁরা ভাবছিলেন সেই বন্ধুদের কথা, যাঁরা ছাড়ার সময়টুকু পাননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What They Ate, Drink Included",
+          "bn": "খাওয়ার কথায় পানীয়ও আছে"
+        },
+        "p": [
+          {
+            "en": "Laysa 'ala lladhina amanu, there is not upon those who believe, any junah. At-Tabari explains junah as haraj, blame; as-Sa'di as haraj and ithm, blame and sin. The verb that follows is ta'imu, they ate, though the question was about a drink. Al-Qurtubi says the word belongs first to eating, since Arabic says ta'ima of food and shariba of drink, but it can stretch: I have not tasted bread, nor water, nor sleep. He points back to a phrase in al-Baqarah, whoever does not taste it, which 2:249 says of a river.",
+            "bn": "লাইসা আলাল্লাযীনা আমানূ, যারা ঈমান এনেছে তাদের উপর কোনো জুনাহ নেই। তাবারী জুনাহর অর্থ করেন হারাজ, মানে দোষ। সা'দী বলেন হারাজ ও ইসম, দোষ আর গুনাহ। এরপরের ক্রিয়া তাইমূ, তারা খেয়েছে। অথচ প্রশ্নটা ছিল পানীয় নিয়ে। কুরতুবী বলেন, শব্দটি মূলত খাবারের জন্যই; আরবিতে খাবারের বেলায় বলা হয় তাইমা, পানীয়ের বেলায় শারিবা। তবে এর ব্যবহার ছড়ায়ও। যেমন বলা হয়: আমি রুটি, পানি বা ঘুম, কোনোটার স্বাদ নিইনি। তিনি মনে করিয়ে দেন আল-বাকারার সেই কথা, যে এর স্বাদ নেবে না, যা ২:২৪৯ আয়াতে এসেছে এক নদী নিয়ে।"
+          },
+          {
+            "en": "So the verb can hold both wine and gambling. Al-Baghawi fills it in that way: the wine they drank and the gambling money they ate. As-Sa'di also names the two, before they were forbidden. Al-Qurtubi relays a wider reading from Ibn Khuwayz Mindad: the verse takes in the enjoyment of lawful things, all that is pleasant in food, drink and marriage, even at a high price. That passage sets it beside 5:87, do not forbid the good things Allah has made lawful for you, and 7:32, which asks who has forbidden them.",
+            "bn": "তাই মদ আর জুয়া দুটোই এক ক্রিয়ায় ধরে যায়। বাগাভী সেভাবেই অর্থ করেন: যে মদ তারা পান করেছে, আর জুয়ার যে মাল খেয়েছে। সা'দীও দুটির নাম নেন, হারাম হওয়ার আগের সময়ের কথা হিসেবে। কুরতুবী ইবন খুওয়াইয মিনদাদের আরও প্রশস্ত এক ব্যাখ্যা আনেন: খাবার, পানীয় ও বিয়ের যা কিছু হালাল ও আনন্দের, তার ভোগ এ আয়াতে পড়ে, দাম যত বেশিই হোক। সেখানে আয়াতটির পাশে রাখা হয়েছে ৫:৮৭, আল্লাহ তোমাদের জন্য যে ভালো জিনিস হালাল করেছেন তা হারাম কোরো না, আর ৭:৩২, যেখানে জিজ্ঞেস করা হয়েছে, এসব হারাম করল কে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Taqwa Comes Three Times",
+          "bn": "তাকওয়ার কথা তিনবার কেন"
+        },
+        "p": [
+          {
+            "en": "The promise carries a long condition. Idha ma ttaqaw: if they have taqwa, if they fear Allah and guard themselves from what He forbids. That verb comes three times. Amanu, they believed, also comes three times, counting the opening words, and righteous deeds twice. The last taqwa is joined to a new verb, ahsanu, they did good. As-Sa'di explains why a condition is there at all: the words no blame would otherwise cover the things mentioned and others besides.",
+            "bn": "ওয়াদাটির সঙ্গে আছে লম্বা এক শর্ত। ইযা মাত্তাকাও: যদি তারা তাকওয়া রাখে, অর্থাৎ আল্লাহকে ভয় করে আর তাঁর নিষেধ থেকে নিজেকে বাঁচায়। এ ক্রিয়া এসেছে তিনবার। আমানূ, তারা ঈমান এনেছে, শুরুরটা ধরে সেটিও তিনবার। নেক আমলের কথা দুবার। শেষ তাকওয়ার সঙ্গে জুড়েছে নতুন এক ক্রিয়া, আহসানূ, তারা উত্তম কাজ করেছে। শর্তটা কেন আছে, সা'দী তা বুঝিয়ে দেন: দোষ নেই কথাটা একা থাকলে উল্লেখ করা জিনিসগুলোর সঙ্গে অন্য আরও কিছু এর ভেতরে ঢুকে যেত।"
+          },
+          {
+            "en": "At-Tabari separates the three. The first taqwa is to receive Allah's command with acceptance and belief, and to act on it. The second is to stay firm in that belief without altering it. The third is ihsan, drawing near to Allah through voluntary deeds. He then meets an objection: how do we know the third is not about obligations? Because the obligatory deeds were already named in the condition, he answers, and there would be no point in repeating them within one verse.",
+            "bn": "তাবারী তিনটিকে আলাদা করেন। প্রথম তাকওয়া হলো আল্লাহর হুকুম মেনে নেওয়া, সত্য বলে বিশ্বাস করা আর সে অনুযায়ী চলা। দ্বিতীয়টি সেই বিশ্বাসে অটল থাকা, তাতে কোনো বদল না আনা। তৃতীয়টি ইহসান, নফল আমল দিয়ে আল্লাহর কাছে আসা। এরপর তিনি একটি আপত্তির জবাব দেন: তৃতীয়টি যে ফরয আমল নিয়ে নয়, তা জানা গেল কীভাবে? তাঁর জবাব, ফরয আমলের কথা শর্তের ভেতরে আগেই বলা হয়ে গেছে। এক আয়াতেই সেটা আবার বলার কোনো মানে হয় না।"
+          },
+          {
+            "en": "Al-Qurtubi lists four views without choosing. In the first there is no repetition: they guarded against wine and believed in its ban, then that lasted, then they brought ihsan to it. In the second, taqwa is from other forbidden things before the ban, from wine after it, then in all their remaining deeds. In the third it is from shirk, then from major sins, then from minor ones, with voluntary deeds added. The fourth is at-Tabari's, which he quotes by name.",
+            "bn": "কুরতুবী চারটি মত তুলে ধরেন, কোনোটি বেছে নেন না। প্রথম মতে এখানে কোনো পুনরাবৃত্তি নেই: তারা মদ থেকে বেঁচেছে ও এর নিষেধে ঈমান এনেছে, তারপর সেটা টিকে থেকেছে, তারপর তাতে ইহসান যোগ হয়েছে। দ্বিতীয় মতে তাকওয়া প্রথমে নিষেধের আগে অন্য হারাম থেকে, তারপর নিষেধের পরে মদ থেকে, তারপর বাকি সব আমলে। তৃতীয় মতে প্রথমে শিরক থেকে, তারপর বড় গুনাহ থেকে, তারপর ছোট গুনাহ থেকে, সঙ্গে নফল আমল। চতুর্থটি তাবারীর, কুরতুবী তাঁর নাম নিয়েই তা উদ্ধৃত করেন।"
+          },
+          {
+            "en": "Al-Baghawi ties the steps to what was forbidden: shirk, then wine and gambling once they were banned, then all that Allah has forbidden them to eat and drink. He passes on other readings too, one of which ends in leaving every sin. Ma'arif al-Qur'an reads the repetition as degrees. Taqwa and faith are stronger in some people than in others, and the verse points to an ascent whose last station is ihsan. The readings are left side by side here.",
+            "bn": "বাগাভী ধাপগুলোকে মেলান নিষিদ্ধ জিনিসের সঙ্গে: আগে শিরক, তারপর হারাম হওয়ার পরে মদ ও জুয়া, তারপর আল্লাহ যত খাবার ও পানীয় হারাম করেছেন সব। তিনি অন্য মতও জানান, যার একটি শেষ হয় সব গুনাহ ছাড়ার কথায়। মাআরিফুল কুরআন এই পুনরাবৃত্তিতে দেখে নানা স্তর। তাকওয়া ও ঈমান কারও বেশি মজবুত, কারও কম। আয়াত ইশারা করছে এমন এক আরোহণের দিকে, যার শেষ মনযিল ইহসান। মতগুলো এখানে পাশাপাশিই রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "You Are One of Them",
+          "bn": "তুমি তাঁদেরই একজন"
+        },
+        "p": [
+          {
+            "en": "Sahih Muslim (2459) records: Abdullah reported that when this verse was revealed: \"There is no harm on persons who believe and perform good acts, what they had eaten (formerly) when they avoided it (now) and they affirmed their faith\" (v. 93) up to the end. Allah's Messenger (ﷺ) said to me: You are one amongst them. Ibn Kathir, citing the report, names the narrator as 'Abdullah ibn Mas'ud (RA). At-Tirmidhi (3053) records it too and grades it hasan sahih.",
+            "bn": "সহীহ মুসলিমে (২৪৫৯) এসেছে: আবদুল্লাহ বর্ণনা করেন, যখন এ আয়াত নাযিল হলো: \"যারা ঈমান এনেছে ও নেক আমল করেছে, তারা আগে যা খেয়েছে তাতে তাদের কোনো দোষ নেই, যদি তারা এখন তা থেকে বেঁচে থাকে ও ঈমান রাখে\" (আয়াত ৯৩), শেষ পর্যন্ত, তখন আল্লাহর রাসূল ﷺ আমাকে বললেন: তুমি তাঁদেরই একজন। ইবন কাসীর বর্ণনাটি এনে বর্ণনাকারীর নাম বলেন আবদুল্লাহ ইবন মাসউদ (রাঃ)। তিরমিযীও (৩০৫৩) হাদীসটি এনেছেন এবং হাসান সহীহ বলেছেন।"
+          },
+          {
+            "en": "In Muslim's Arabic the Prophet's ﷺ words open with qila li, it was said to me: he was passing on what he had been told. The verse had answered a question about the dead, and here a living man hears that it includes him. At-Tabari also reads the condition of the living: if those of them still alive fear Allah and watch themselves before Him by avoiding what He has forbidden. That word was given to one Companion in person. The rest of us have the description, and the work of growing into it.",
+            "bn": "মুসলিমের আরবি পাঠে নবী ﷺ-এর কথা শুরু হয় কীলা লী দিয়ে, আমাকে বলা হয়েছে। অর্থাৎ তাঁকে যা জানানো হয়েছে, তিনি তা-ই পৌঁছে দিচ্ছিলেন। আয়াতটি এসেছিল মৃতদের নিয়ে এক প্রশ্নের জবাবে, আর এখানে একজন জীবিত মানুষ শুনছেন যে তিনিও এর মধ্যে আছেন। তাবারীও শর্তটিকে জীবিতদের কথা হিসেবে পড়েন: তাঁদের মধ্যে যাঁরা বেঁচে আছেন, তাঁরা যদি আল্লাহকে ভয় করেন এবং তাঁর নিষেধ থেকে দূরে থেকে তাঁর সামনে সজাগ থাকেন। কথাটা বলা হয়েছিল একজন সাহাবীকে, সামনাসামনি। আমাদের বাকিদের কাছে আছে আয়াতের বর্ণনাটুকু, আর নিজেকে সে রকম করে গড়ার কাজ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Excuse and a Proof",
+          "bn": "কারও ওজর, কারও দলিল"
+        },
+        "p": [
+          {
+            "en": "Did the condition fit the dead as well? They had no time left to keep a new command. Qatada, in at-Tabari, answers from their own days: those people drank it while holding to taqwa of Allah and to ihsan, and at that time it was lawful to them; it was forbidden after them, so there is no blame on them for it. A report of Ibn 'Abbas (RA) in at-Tabari says something close: before the ban, if they were doers of good who had taqwa. The fear of Allah that the verse asks for could already be there before this one command came.",
+            "bn": "শর্তটা কি মৃতদের বেলাতেও খাটে? নতুন হুকুম মেনে চলার সময় তো তাঁরা পাননি। তাবারীর আনা কাতাদার কথায় জবাবটা আসে তাঁদের নিজেদের সময় থেকেই: আল্লাহর তাকওয়া ও ইহসানের উপর থেকেই তাঁরা তা পান করেছেন, আর তখন তা তাঁদের জন্য হালাল ছিল। হারাম হয়েছে তাঁদের পরে, তাই এতে তাঁদের কোনো দোষ নেই। তাবারীতে ইবন আব্বাস (রাঃ)-এর এক বর্ণনাও এর কাছাকাছি: হারাম হওয়ার আগে, যদি তাঁরা উত্তম কাজ করতেন ও তাকওয়া রাখতেন। আয়াত আল্লাহকে যে ভয় করার কথা বলে, এই একটি হুকুম আসার আগেও তা মানুষের মধ্যে থাকতে পারত।"
+          },
+          {
+            "en": "What does the verse cover, then, for those who came after? Al-Qurtubi relays from ad-Daraqutni the explanation of Ibn 'Abbas (RA): these verses were sent down as an excuse for those who had passed on and as a proof against the people. Pointing to 5:90 and the words after it, he says that if someone is one of those who believe and do righteous deeds, Allah has forbidden him to drink wine. Al-Muyassar puts the verse in one line: no sin on the believers who drank before the ban, if they gave it up, feared Allah's displeasure and believed in Him.",
+            "bn": "তাহলে পরে যারা এসেছে, তাদের বেলায় আয়াতটি কী বলে? কুরতুবী দারাকুতনী থেকে ইবন আব্বাস (রাঃ)-এর ব্যাখ্যা আনেন: আয়াতগুলো নাযিল হয়েছে যাঁরা চলে গেছেন তাঁদের জন্য ওজর হিসেবে, আর মানুষের বিরুদ্ধে দলিল হিসেবে। ৫:৯০ ও তার পরের কথাগুলো দেখিয়ে তিনি বলেন, কেউ যদি ঈমানদার ও নেক আমলকারীদের একজন হয়, তবে আল্লাহ তো তাকে মদ খেতে নিষেধ করেছেন। মুয়াসসার আয়াতটির কথা বলে এক বাক্যে: হারাম হওয়ার আগে যে মুমিনরা মদ খেয়েছেন তাঁদের গুনাহ নেই, যদি তাঁরা তা ছেড়ে দেন, আল্লাহর অসন্তুষ্টিকে ভয় করেন ও তাঁর উপর ঈমান রাখেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Condition That Must Last",
+          "bn": "যে শর্ত শেষ পর্যন্ত থাকে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di reads the repeated words as a condition that runs through time. They leave sins, hold a sound faith that brings good deeds out of them, and continue in that. A servant may be like this at times and not at others, he says, so it is not enough until he is so when his term comes, lasting in his ihsan. He sees two kinds of ihsan in the closing words: in worshipping the Creator, and in benefiting His servants.",
+            "bn": "সা'দীর পড়ায় বারবার আসা শব্দগুলো এমন শর্ত, যা সময়ের সঙ্গে চলতে থাকে। তারা গুনাহ ছাড়ে, এমন সঠিক ঈমান রাখে যা থেকে নেক আমল বেরিয়ে আসে, আর তাতেই লেগে থাকে। তিনি বলেন, বান্দা কোনো সময় এমন হয়, আবার অন্য সময় হয় না। তাই মৃত্যু আসা পর্যন্ত এমন থাকতে হবে, ইহসানে টিকে থাকতে হবে, নইলে তা যথেষ্ট নয়। শেষ কথাটিতে তিনি দুই রকম ইহসান দেখেন: স্রষ্টার ইবাদতে, আর তাঁর বান্দাদের উপকারে।"
+          },
+          {
+            "en": "As-Sa'di then opens the verse wider. It also takes in, he says, whoever consumed something forbidden, or did another wrong, after the ban, then admitted the sin and repented to Allah, feared Him, believed and did righteous deeds. Allah forgives him, and the sin is lifted. In a report at-Tabari carries, Ibn 'Abbas (RA) explains this verse by 2:275: whoever receives an admonition from his Lord and stops, for him is what is past.",
+            "bn": "এরপর সা'দী আয়াতের পরিধি আরও বাড়ান। নিষেধ আসার পরে কেউ হারাম কিছু খেয়েছে বা অন্য গুনাহ করেছে, তারপর নিজের দোষ স্বীকার করে আল্লাহর কাছে তওবা করেছে, তাঁকে ভয় করেছে, ঈমান এনেছে ও নেক আমল করেছে, সেও এ আয়াতে পড়ে। আল্লাহ তাকে মাফ করেন, গুনাহটি তার উপর থেকে উঠে যায়। তাবারীর আনা এক বর্ণনায় ইবন আব্বাস (রাঃ) আয়াতটি বুঝিয়েছেন ২:২৭৫ দিয়ে: রবের কাছ থেকে উপদেশ আসার পর যে থেমে যায়, আগে যা হয়ে গেছে তা তারই।"
+          },
+          {
+            "en": "This needs saying plainly. The verse gives no one who drinks or gambles today a reason to go on. It lifted blame for what was done before Allah forbade it, and it asks everyone after that to fear Him. It passes no sentence on any person either. The Companions who asked, and the friends they asked about, are honoured here, and nothing in the verse licenses contempt or harm toward any living person or community, including someone who is struggling to stop.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আজ যে মদ খায় বা জুয়া খেলে, এ আয়াত তাকে চালিয়ে যাওয়ার কোনো অজুহাত দেয় না। আল্লাহ হারাম করার আগে যা হয়েছে, আয়াত তার দোষ তুলে নিয়েছে, আর পরের সবাইকে বলেছে তাঁকে ভয় করতে। কোনো মানুষের ব্যাপারে রায়ও এখানে নেই। যে সাহাবীরা প্রশ্ন করেছিলেন আর যাঁদের কথা জিজ্ঞেস করেছিলেন, সবাই আমাদের কাছে সম্মানিত। কোনো জীবিত ব্যক্তি বা সম্প্রদায়কে তুচ্ছ করা বা কষ্ট দেওয়ার অনুমতি এ আয়াত দেয় না, যে মানুষটি ছাড়ার জন্য লড়ছে তাকেও না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Good That Nobody Demanded",
+          "bn": "যে ভালো কেউ চায়নি"
+        },
+        "p": [
+          {
+            "en": "The verse ends on love: wallahu yuhibbu l-muhsinin, and Allah loves those who do good. At-Tabari explains them as those who draw near to Him by voluntary deeds that please Him. Al-Qurtubi takes the ending as proof that whoever has taqwa and ihsan ranks above whoever has taqwa and faith and has done righteous deeds. Al-Muyassar describes people whose certainty has grown until they worship Allah as though they see Him. Ma'arif al-Qur'an names the reward of that last station: the love of Allah.",
+            "bn": "আয়াত শেষ হয় ভালোবাসায়: ওয়াল্লাহু ইউহিব্বুল মুহসিনীন, আর আল্লাহ মুহসিনদের ভালোবাসেন। তাবারী বলেন, এঁরা সেই মানুষ, যাঁরা আল্লাহর পছন্দের নফল আমল দিয়ে তাঁর কাছে আসেন। কুরতুবী এ থেকে দলিল নেন: যার তাকওয়া ও ইহসান আছে, সে ওই ব্যক্তির চেয়ে উপরে, যার তাকওয়া ও ঈমান আছে এবং যে নেক আমল করেছে। মুয়াসসার বলে এমন মানুষের কথা, যাঁদের ইয়াকীন বাড়তে বাড়তে তাঁরা এমনভাবে আল্লাহর ইবাদত করেন যেন তাঁকে দেখছেন। আর মাআরিফুল কুরআন সেই শেষ মনযিলের পুরস্কারের নাম দেয়: আল্লাহর ভালোবাসা।"
+          },
+          {
+            "en": "A verse that began with friends afraid for the dead ends by showing the living where to climb. It starts with accepting what Allah has said, goes on through staying firm, and in at-Tabari's reading arrives at the voluntary deed. For us that may be an extra prayer at night, or a visit nobody expected. Its first half is relief for those who went before; the second is work for whoever is still here.",
+            "bn": "যে আয়াতের শুরু মৃত বন্ধুদের জন্য ভয় থেকে, তার শেষে জীবিতরা দেখতে পায় কোথায় উঠতে হবে। প্রথমে আল্লাহর কথা মেনে নেওয়া, তারপর তাতে অটল থাকা, আর তাবারীর ব্যাখ্যায় শেষে নফল আমল। আমাদের জন্য সেটা হতে পারে রাতের বাড়তি একটু নামায, কিংবা এমন কাউকে দেখতে যাওয়া, যে আশাই করেনি। আয়াতের প্রথম অর্ধেক আগে চলে যাওয়া মানুষদের জন্য স্বস্তি, দ্বিতীয় অর্ধেক এখনো যারা আছে তাদের কাজ।"
+          },
+          {
+            "en": "Do I take up a command with energy and let it loosen once the feeling fades? Have I ever used a verse to protect a habit? What good have I done lately that no one asked of me? A prayer can be made from the verse's own words, offered as that and not as a transmitted text: O Allah, let me fear You and believe, then fear You and believe, then fear You and do good. Keep me so until my term comes, and count me among those You love.",
+            "bn": "কোনো হুকুম কি আমি জোশের সঙ্গে ধরি, তারপর আবেগ কমলে ঢিলা করে দিই? নিজের কোনো অভ্যাস বাঁচাতে কি কখনো আয়াতের আড়াল নিয়েছি? ইদানীং এমন কোন ভালো কাজ করেছি, যা কেউ আমার কাছে চায়নি? আয়াতের নিজের শব্দ থেকেই একটি দোয়া করা যায়, বর্ণিত দোয়া হিসেবে নয়: হে আল্লাহ, আমি যেন আপনাকে ভয় করি ও ঈমান রাখি, তারপরও আপনাকে ভয় করি ও ঈমান রাখি, তারপরও আপনাকে ভয় করি ও উত্তম কাজ করি। মৃত্যু পর্যন্ত আমাকে এভাবে রাখুন, আর আপনি যাদের ভালোবাসেন আমাকে তাদের একজন করুন।"
+          }
+        ]
+      }
+    ]
+  },
   "5:94": {
     "sections": [
       {
