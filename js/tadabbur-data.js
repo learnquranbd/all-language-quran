@@ -59173,6 +59173,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Choose the people closest to you for their faith before beauty, rank or wealth, because company always calls us somewhere, and let your own company call others towards Allah's forgiveness.",
     "lessonBn": "কাছের মানুষ বাছাই করুন রূপ, মর্যাদা বা সম্পদের আগে ঈমান দেখে, কারণ সঙ্গ সব সময় কোথাও না কোথাও ডাকে। আর নিজের সঙ্গও এমন রাখুন, যা অন্যকে আল্লাহর মাগফিরাতের দিকে ডাকে।"
+  },
+  "2:230": {
+    "reflectionEn": "They were husband and wife. It ended, then ended again, and after the third time there was no way back. She married someone else and lived that marriage, and it too came to a close. Now a way has opened, and the two of them wonder about returning. The verse does not shame them for wondering. There is no blame, it says, and then it asks one thing of them both: do you think you can keep Allah's limits this time? It does not ask for certainty, since nobody knows tomorrow, only for an honest hope that both of them hold. How often do I go back to a person, a habit or a promise because I miss it, without asking what broke it?",
+    "reflectionBn": "তারা ছিল স্বামী-স্ত্রী। সংসার একবার ভাঙল, আবার ভাঙল, আর তৃতীয়বারের পর ফেরার পথ রইল না। মহিলা অন্য একজনকে বিয়ে করল, সে সংসার সত্যিই করল, একসময় তারও ইতি হলো। এখন আবার একটা পথ খুলেছে, আর দুজনেই ভাবছে ফিরে যাবে কি না। এ ভাবনার জন্য আয়াত তাদের লজ্জা দেয় না। বলে, এতে কোনো গুনাহ নেই। তারপর দুজনের কাছেই জানতে চায় একটি কথা: তোমাদের কি মনে হয়, এবার আল্লাহর সীমা রক্ষা করতে পারবে? নিশ্চয়তা চাওয়া হয়নি, কারণ কাল কী হবে কেউ জানে না। চাওয়া হয়েছে সৎ একটা আশা, যা দুজনেরই মনে আছে। কোনো মানুষ, অভ্যাস বা প্রতিশ্রুতির কাছে আমি কতবার ফিরে যাই শুধু মনে পড়ে বলে, কেন তা ভেঙেছিল সে প্রশ্ন না করেই?",
+    "pointsEn": [
+      "Before I go back to something I once left, what do I honestly expect to be different this time?",
+      "When did words I spoke in anger close a door that I later wished were open?",
+      "Is there something the other person needs to know before we commit to each other, and have I told them?",
+      "Where am I keeping the outward form of a duty while emptying it of its purpose?",
+      "When someone's marriage has ended, do my words about them guard their dignity or feed other people's curiosity?"
+    ],
+    "pointsBn": [
+      "একবার যা ছেড়ে এসেছি তার কাছে ফেরার আগে, এবার কী আলাদা হবে বলে আমি সত্যিই মনে করি?",
+      "রাগের মাথায় বলা কোন কথা এমন দরজা বন্ধ করে দিয়েছে, যা পরে খোলা পেতে চেয়েছি?",
+      "একে অপরকে কথা দেওয়ার আগে অন্যজনের জানা দরকার এমন কিছু কি আছে? আমি কি তা বলেছি?",
+      "কোন দায়িত্বের বাইরের চেহারাটা ঠিক রেখেছি, অথচ ভেতরের উদ্দেশ্যটা খালি করে ফেলেছি?",
+      "কারও সংসার ভেঙে গেলে আমার কথা কি তার সম্মান বাঁচায়, নাকি মানুষের কৌতূহলের খোরাক জোগায়?"
+    ],
+    "lessonEn": "Before you return to a person or a promise, be honest with yourself and with them: go back only with a real hope, shared by both, of keeping Allah's limits.",
+    "lessonBn": "কোনো মানুষ বা প্রতিশ্রুতির কাছে ফেরার আগে নিজের সঙ্গে আর তার সঙ্গে সৎ হোন: আল্লাহর সীমা রক্ষা করা যাবে, এ সত্যিকারের আশা দুজনেরই থাকলে তবেই ফিরুন।"
   }
 };
 

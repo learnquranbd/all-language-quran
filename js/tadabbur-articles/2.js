@@ -19435,6 +19435,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:230": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Phrase, Two Husbands",
+          "bn": "একই কথা, দুই স্বামী"
+        },
+        "p": [
+          {
+            "en": "Fa-in tallaqaha: then if he divorces her. The phrase stands twice in this verse, for two different men. The first is the husband of 2:229, whose right to take his wife back ends here. The second, as at-Tabari and al-Qurtubi both say, is the man she has married since. After the first 'if' a door closes: she is not lawful to him afterwards until she marries a husband other than him. After the second it opens again, on a condition the couple themselves must weigh.",
+            "bn": "ফা-ইন তাল্লাকাহা: এরপর যদি সে তাকে তালাক দেয়। কথাটা এ আয়াতে এসেছে দুইবার, আর দুইবারে মানুষ দুজন আলাদা। প্রথমজন ২:২২৯ আয়াতের সেই স্বামী, স্ত্রীকে ফিরিয়ে নেওয়ার অধিকার যার এখানে এসে শেষ। দ্বিতীয়জন, তাবারী আর কুরতুবী দুজনেই বলেন, সেই পুরুষ যাকে মহিলা পরে বিয়ে করেছে। প্রথম 'যদি'র পর দরজা বন্ধ হয়ে যায়: অন্য কাউকে স্বামী হিসেবে গ্রহণ না করা পর্যন্ত সে আর আগের স্বামীর জন্য হালাল নয়। দ্বিতীয় 'যদি'র পর দরজা আবার খোলে, তবে এমন এক শর্তে, যা মেপে দেখতে হবে তাদের দুজনকেই।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an stops at the small word in, if. Having said in 2:229 that divorce is twice, the Qur'an could have said that the divorces are three. It says 'if' instead. Ma'arif hears a clear hint that the third stage should not be reached, and says nobody disputes that it is undesirable. Qatada, in at-Tabari, describes what a man still had before it: the right to return while her waiting lasted, and after that the standing of a suitor among other suitors. The third divorce takes even that away.",
+            "bn": "মাআরিফুল কুরআন থামে ছোট্ট 'ইন' শব্দটির কাছে, যার অর্থ যদি। ২:২২৯ আয়াতে বলা হয়েছে তালাক দুইবার। এরপর কুরআন বলতে পারত, তালাক তিনটি। তা না বলে বলেছে 'যদি'। মাআরিফ এতে পরিষ্কার ইশারা পায় যে তৃতীয় ধাপ পর্যন্ত যাওয়া উচিত নয়, আর বলে, তৃতীয় তালাক যে অপছন্দনীয় তা নিয়ে কারও দ্বিমত নেই। তার আগে স্বামীর হাতে কী ছিল, তাবারীর বর্ণনায় কাতাদা তা জানান: ইদ্দত চলাকালে ফিরিয়ে নেওয়ার অধিকার, আর ইদ্দত শেষে অন্য প্রস্তাবকদের মতোই একজন প্রস্তাবক হওয়ার সুযোগ। তৃতীয় তালাক সেটুকুও কেড়ে নেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Words Hold the Third",
+          "bn": "তৃতীয় তালাক কোন কথায়"
+        },
+        "p": [
+          {
+            "en": "The early commentators differed over what this opening refers to. For one group it is the third divorce, coming after the two counted in 2:229. At-Tabari reports this from Qatada, from Ibn Abbas (RA) through Ali ibn Abi Talha, from ad-Dahhak and from as-Suddi. Al-Baghawi, Ibn Kathir, as-Sa'di and the Muyassar all explain it the same way. On this reading 2:229 leaves the count at two, and the third is spoken of only here.",
+            "bn": "শুরুর কথাটা কোন তালাকের দিকে ইশারা করছে, তা নিয়ে প্রথম যুগের তাফসীরকারদের মধ্যে মতভেদ আছে। একদলের মতে এটি তৃতীয় তালাক, ২:২২৯ আয়াতে গোনা দুটি তালাকের পরেরটি। তাবারী এ মত বর্ণনা করেন কাতাদা থেকে, আলী ইবন আবি তালহার সূত্রে ইবন আব্বাস (রাঃ) থেকে, আর দাহহাক ও সুদ্দী থেকে। বাগাভী, ইবন কাসীর, সা'দী ও মুয়াসসারও একইভাবে ব্যাখ্যা করেন। এ মত অনুযায়ী ২:২২৯ আয়াত গুনেছে দুই পর্যন্ত, আর তৃতীয়টির কথা এসেছে কেবল এখানে।"
+          },
+          {
+            "en": "Mujahid said instead that the words go back to 2:229: keep with what is right or release with kindness. At-Tabari explains: the releasing is itself the third divorce, and this verse tells that husband what is now lawful to him. He prefers this reading, resting it on an ungraded report he carries from the Prophet ﷺ about the third divorce, which is only mentioned here. The two readings part over which words carry the third divorce, not over its result. Al-Qurtubi calls the ruling itself agreed upon, without dispute.",
+            "bn": "মুজাহিদ বলেন অন্য কথা: এ বাক্য ফিরে গেছে ২:২২৯ আয়াতের দিকে, যেখানে আছে ন্যায়সঙ্গতভাবে রেখে দাও অথবা সুন্দরভাবে বিদায় দাও। তাবারী কথাটা খুলে বলেন। ওই বিদায় দেওয়াটাই তৃতীয় তালাক, আর যে স্বামী এভাবে বিদায় দিয়েছে তার জন্য এখন কী হালাল আর কী হালাল নয়, এ আয়াত তা-ই জানাচ্ছে। তাবারী এ মতকেই অগ্রাধিকার দেন। তাঁর ভিত্তি তৃতীয় তালাক নিয়ে নবী ﷺ থেকে তাঁরই আনা একটি বর্ণনা। তিনি এর মান বলেননি, তাই এখানে কেবল উল্লেখ করা হলো। দুটি মতের তফাত কোন শব্দ তৃতীয় তালাক বহন করছে তা নিয়ে, ফলাফল নিয়ে নয়। আর মূল বিধান নিয়ে কুরতুবী বলেন, এতে সবাই একমত, কোনো বিরোধ নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Marrying Another Must Mean",
+          "bn": "অন্যকে বিয়ে করার অর্থ"
+        },
+        "p": [
+          {
+            "en": "Hatta tankiha zawjan ghayrahu: until she marries a husband other than him. At-Tabari asks which sense of nikah is meant, the contract or the consummation, and answers: both. It must be a sound marriage, and lived as a marriage; he rests this on the consensus of the community. If someone objects that consummation is not mentioned here, he answers that neither is her waiting period, yet 2:228 shows it is required. In the same way, he says, Allah made this plain through the Prophet ﷺ.",
+            "bn": "হাত্তা তানকিহা যাওজান গাইরাহু: যতক্ষণ না সে তাকে ছাড়া অন্য কাউকে স্বামী হিসেবে বিয়ে করে। তাবারী প্রশ্ন তোলেন, এখানে নিকাহ বলতে কী বোঝানো হচ্ছে, বিয়ের চুক্তি নাকি দাম্পত্য মিলন? তাঁর জবাব, দুটোই। বিয়েটা হতে হবে শুদ্ধ, আর তা দাম্পত্য হিসেবেই যাপন করতে হবে। এর ভিত্তি হিসেবে তিনি উম্মতের ইজমার কথা বলেন। কেউ বলতে পারে, আল্লাহর কিতাবে এখানে তো মিলনের উল্লেখ নেই। তিনি জবাব দেন, এখানে ইদ্দতের উল্লেখও নেই, অথচ ২:২২৮ আয়াত দেখিয়ে দেয় ইদ্দত জরুরি। একইভাবে এ বিষয়টাও আল্লাহ পরিষ্কার করেছেন নবী ﷺ-এর মাধ্যমে।"
+          },
+          {
+            "en": "An-Nahhas, quoted by al-Qurtubi, argues from the wording: 'a husband' already supplies the marriage, so 'marries' must add something more. Sa'id ibn al-Musayyib is reported to have held that the contract alone is enough. Ibn Kathir doubts that this is soundly from him, since Sa'id himself passes on from Ibn Umar (RA) the report that asks for more. Al-Qurtubi adds Sa'id ibn Jubayr, and supposes the hadith had not reached the two, or was not established for them. Even so, as he quotes them, both ruled out a marriage meant to make her lawful to the first.",
+            "bn": "কুরতুবীর উদ্ধৃতিতে নাহহাস যুক্তি দেন শব্দ থেকে: 'স্বামী' কথাটার মধ্যেই বিয়ে এসে গেছে, তাই 'বিয়ে করা' কথাটায় এর চেয়ে বাড়তি কিছু থাকতে হবে। সাঈদ ইবনুল মুসাইয়িবের নামে বর্ণনা আছে, তাঁর মতে শুধু চুক্তিই যথেষ্ট। এ বর্ণনা তাঁর থেকে সহীহভাবে এসেছে কি না, তা নিয়ে ইবন কাসীরের সন্দেহ আছে। কারণ যে বর্ণনায় চুক্তির চেয়ে বেশি কিছু চাওয়া হয়েছে, ইবন উমর (রাঃ) থেকে সেটি সাঈদ নিজেই পৌঁছে দিয়েছেন। কুরতুবী সঙ্গে সাঈদ ইবন জুবাইরের নামও যোগ করেন। তাঁর ধারণা, হাদীসটি এ দুজনের কাছে পৌঁছায়নি, অথবা তাঁদের কাছে প্রমাণিত হয়নি। তবু তাঁর উদ্ধৃতি অনুযায়ী দুজনেই সেই বিয়েকে বাদ রেখেছেন, যার উদ্দেশ্য মহিলাকে প্রথম স্বামীর জন্য হালাল করা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Answer Aisha Passed On",
+          "bn": "আয়েশা (রাঃ) যে জবাব পৌঁছালেন"
+        },
+        "p": [
+          {
+            "en": "The hadith behind the majority view comes through Aisha (RA). Sahih al-Bukhari (5261) has it in a short form: 'A man divorced his wife thrice (by expressing his decision to divorce her thrice), then she married another man who also divorced her. The Prophet (ﷺ) was asked if she could legally marry the first husband (or not). The Prophet (ﷺ) replied, \"No, she cannot marry the first husband unless the second husband consummates his marriage with her, just as the first husband had done.\"' The bracketed explanations are the translator's. The Arabic speaks of tasting sweetness, which Ibn al-Mundhir, in al-Qurtubi, explains as consummation.",
+            "bn": "অধিকাংশের মতের পেছনের হাদীসটি এসেছে আয়েশা (রাঃ)-এর সূত্রে। সহীহ বুখারীতে (৫২৬১) তা সংক্ষেপে আছে: 'এক লোক তার স্ত্রীকে তিন তালাক দিল। এরপর মহিলা অন্যত্র বিয়ে করল, সেই স্বামীও তালাক দিল। নবী ﷺ-কে জিজ্ঞেস করা হলো, সে কি প্রথমজনের জন্য হালাল? তিনি বললেন: না, যতক্ষণ না সে মহিলার মধুরতার স্বাদ পায়, যেমন প্রথমজন পেয়েছিল' (আমাদের অনুবাদ)। কুরতুবীর উদ্ধৃতিতে ইবনুল মুনযির মধুরতার স্বাদ পাওয়া কথাটার অর্থ করেন দাম্পত্য মিলন।"
+          },
+          {
+            "en": "Longer versions, in al-Bukhari (5260) and Muslim (1433), name the first husband, Rifa'a al-Qurazi, and carry the wife's private complaint, which is left there. At-Tirmidhi (1118) grades his version hasan sahih and says the people of knowledge in general, Companions and others, acted on it. Al-Baghawi says the verse came down about her, calling her Tamima, or, as 'it is said', Aisha bint Abd ar-Rahman ibn Atik; he gives no chain for that sentence. She brought a question about her own future to the Prophet ﷺ, and was answered.",
+            "bn": "বুখারী (৫২৬০) ও মুসলিমের (১৪৩৩) দীর্ঘ বর্ণনাগুলোতে প্রথম স্বামীর নাম আছে, রিফাআ আল-কুরাযী। স্ত্রীর একান্ত অভিযোগও সেখানে আছে, তা সেখানেই থাক। তিরমিযী (১১১৮) তাঁর বর্ণনাটিকে হাসান সহীহ বলেন, আর জানান, সাহাবী ও অন্যদের মধ্যে আলেমদের সাধারণ আমল এরই উপর। বাগাভী বলেন, আয়াতটি নাযিল হয়েছে এ মহিলার ব্যাপারে। তাঁর নাম তিনি বলেন তামীমা, অথবা 'বলা হয়' কথাটি দিয়ে, আয়েশা বিনত আবদুর রহমান ইবন আতীক। এ কথার কোনো সনদ তিনি দেননি। নিজের ভবিষ্যতের প্রশ্ন নিয়ে তিনি নবী ﷺ-এর কাছে এসেছিলেন, আর জবাব পেয়েছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Husband Who Means It",
+          "bn": "যে স্বামী সত্যিই সংসার চায়"
+        },
+        "p": [
+          {
+            "en": "What must the second marriage be? Ibn Kathir says its husband should want the woman and intend to go on living with her, as marriage is meant to be. The Muyassar asks for a marriage of desire, without the intention of making her lawful to the first. As-Sa'di says a marriage intended only for that is no marriage, and does not achieve what it was arranged for. Ma'arif al-Qur'an speaks of the second divorce as something that happens 'by chance'. None of them describes a marriage entered with its ending already agreed.",
+            "bn": "দ্বিতীয় বিয়েটা কেমন হতে হবে? ইবন কাসীর বলেন, এ স্বামীর মহিলার প্রতি আগ্রহ থাকবে, তাকে নিয়ে স্থায়ীভাবে সংসার করার ইচ্ছা থাকবে, বিয়ে তো এ জন্যই। মুয়াসসার চায় আগ্রহের বিয়ে, প্রথম স্বামীর জন্য হালাল করার নিয়তে করা বিয়ে নয়। সা'দী বলেন, যে বিয়ের উদ্দেশ্য কেবল সেটাই, তা বিয়েই নয়, আর যে কাজের জন্য তা সাজানো হয়েছিল সে কাজও তাতে হয় না। মাআরিফুল কুরআন দ্বিতীয় তালাকের কথা বলে এভাবে: ঘটনাক্রমে যদি তা ঘটে। তাঁদের কারও বর্ণনাতেই এমন বিয়ে নেই, যার বিচ্ছেদ আগে থেকে ঠিক করা।"
+          },
+          {
+            "en": "On the arranged version there is a stern text. At-Tirmidhi (1120) records from Abdullah ibn Mas'ud (RA): 'The Messenger of Allah ﷺ cursed the man who makes lawful and the man for whom it is made lawful' (our translation). He grades it hasan sahih, and names Umar, Uthman and Ibn Umar (RA) among the Companions who acted on it. The text names the two men of an arrangement. It does not name a woman who marries again.",
+            "bn": "সাজানো বিয়ের ব্যাপারে কঠোর এক বর্ণনা আছে। তিরমিযী (১১২০) আবদুল্লাহ ইবন মাসউদ (রাঃ) থেকে বর্ণনা করেন: 'যে হালাল করে দেয় আর যার জন্য হালাল করা হয়, আল্লাহর রাসূল ﷺ তাদের উপর লানত করেছেন' (আমাদের অনুবাদ)। তিনি একে হাসান সহীহ বলেন, আর যেসব সাহাবী এর উপর আমল করেছেন তাঁদের মধ্যে উমর, উসমান ও ইবন উমর (রাঃ)-এর নাম নেন। হাদীসটি যে দুজনের কথা বলে, তারা এক সাজানো ব্যবস্থার দুজন পুরুষ। যে মহিলা আবার বিয়ে করে, তার কথা এতে নেই।"
+          },
+          {
+            "en": "What if the aim stays unspoken? When it is declared in the contract, Ibn Kathir says, the majority of the imams hold the marriage void. Where it was not, al-Baghawi reports two sides. Sufyan ath-Thawri, al-Awza'i, Malik, Ahmad and Ishaq hold a marriage made for this purpose invalid. Others hold it valid if no parting was stipulated in it, though disliked. Al-Qurtubi gives a similar view from Abu Hanifa and from ash-Shafi'i's later book, and records differing opinions from some of these imams. This page only reports the views; anyone living the question needs a qualified scholar.",
+            "bn": "উদ্দেশ্যটা যদি মুখে বলা না হয়? ইবন কাসীর বলেন, চুক্তিতে তা খোলাখুলি বলা হলে অধিকাংশ ইমামের মতে বিয়ে বাতিল। বলা না হলে কী হবে, সে ব্যাপারে বাগাভী দুটি পক্ষের কথা জানান। সুফিয়ান সাওরী, আওযাঈ, মালিক, আহমাদ ও ইসহাকের মতে এ উদ্দেশ্যে করা বিয়ে ফাসিদ। অন্যদের মতে, বিয়েতে ছেড়ে দেওয়ার শর্ত না থাকলে তা শুদ্ধ, তবে অপছন্দনীয়। কুরতুবী এর কাছাকাছি মত আনেন আবু হানীফা থেকে এবং শাফিঈর পরের কিতাব থেকে, আর এ ইমামদের কারও কারও একাধিক মতও লিখে রাখেন। এ লেখা মতগুলো শুধু জানাচ্ছে, কোনো ফতোয়া দিচ্ছে না। যার জীবনে প্রশ্নটা এসেছে, তার যাওয়া দরকার যোগ্য আলেমের কাছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Return Belongs to Both",
+          "bn": "ফিরে আসা দুজনেরই সিদ্ধান্ত"
+        },
+        "p": [
+          {
+            "en": "If that second husband divorces her, fa-la junaha 'alayhima an yataraja'a: there is no blame on the two of them if they return to each other. The two are the woman and her first husband, as Ibn Abbas (RA) explained; al-Qurtubi says nobody disputes it. Ibn Abbas, in at-Tabari, adds the case in which the second husband dies. The Muyassar names the steps: her waiting period ends, and then come a new contract and a new dower. Nothing of the old marriage simply resumes.",
+            "bn": "এই দ্বিতীয় স্বামীও যদি তাকে তালাক দেয়, তবে ফালা জুনাহা আলাইহিমা আইঁ ইয়াতারাজাআ: তারা দুজন একে অপরের কাছে ফিরে গেলে তাদের কোনো গুনাহ নেই। কুরতুবী বলেন, এ দুজন হলো সেই মহিলা ও তার প্রথম স্বামী। ইবন আব্বাস (রাঃ) এভাবেই ব্যাখ্যা করেছেন, আর এ নিয়ে কারও দ্বিমত নেই। তাবারীর বর্ণনায় ইবন আব্বাস (রাঃ) দ্বিতীয় স্বামীর মৃত্যুর কথাটাও যোগ করেন। মুয়াসসার ধাপগুলো বলে দেয়: আগে ইদ্দত শেষ হবে, তারপর নতুন চুক্তি, নতুন মোহর। পুরোনো বিয়ে আপনা-আপনি আবার চালু হয়ে যায় না।"
+          },
+          {
+            "en": "As-Sa'di notices the verb. Returning is ascribed to both of them, and from this he concludes that the consent of both is required. Set it beside 2:228, where husbands have more right to take their wives back during the waiting. That step was his. This step, on as-Sa'di's reading, waits for her consent as well as his. Al-Qurtubi cites Ibn al-Mundhir for the scholars' agreement that the couple, once remarried, begin again with three divorces. The law gives them a fresh count. The next words ask whether anything else about them is fresh.",
+            "bn": "সা'দীর চোখ পড়ে ক্রিয়াটির দিকে। ফিরে আসার কাজটা দুজনের সঙ্গেই জুড়ে দেওয়া হয়েছে। এ থেকে তিনি সিদ্ধান্তে আসেন, দুজনেরই সম্মতি লাগবে। পাশে রাখুন ২:২২৮ আয়াত, যেখানে ইদ্দতের মধ্যে স্ত্রীদের ফিরিয়ে নেওয়ার বেশি হক স্বামীদের। সেখানে পদক্ষেপটা ছিল স্বামীর। আর এখানে, সা'দীর কথা অনুযায়ী, তার সম্মতির সঙ্গে মহিলার সম্মতিও লাগে। কুরতুবী ইবনুল মুনযিরের কথা আনেন: আলেমরা একমত যে আবার বিয়ে হলে এ দম্পতি নতুন করে তিনটি তালাকের হিসাব নিয়ে শুরু করে। বিধান তাদের দিচ্ছে নতুন হিসাব। পরের কথাটা জানতে চায়, তাদের মধ্যে আর কিছু নতুন হয়েছে কি না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hope, Where Certainty Is Impossible",
+          "bn": "নিশ্চয়তা নয়, সৎ আশা"
+        },
+        "p": [
+          {
+            "en": "In zanna an yuqima hududa llah: if they think that they will keep Allah's limits. Some, at-Tabari reports, took zanna here as being certain. He rejects it: nobody but Allah knows what will be. It means that they hope for it. Al-Baghawi gives 'know', and then, as 'it is said', 'hope', for the same reason. Mujahid applied the words to the marriage itself, that it be free of deceit. Tawus, in al-Qurtubi, applied them to conduct: that each will be good company to the other.",
+            "bn": "ইন যান্না আইঁ ইউকীমা হুদুদাল্লাহ: যদি তারা মনে করে যে আল্লাহর সীমা তারা রক্ষা করতে পারবে। তাবারী জানান, কেউ কেউ এখানে 'যান্না' শব্দের অর্থ করেছেন নিশ্চিত হওয়া। তিনি তা মানেন না। সামনে কী হবে তা আল্লাহ ছাড়া কেউ জানে না। তাঁর মতে অর্থ হলো, তারা এর আশা রাখে। বাগাভী অর্থ দেন 'জানে', তারপর একই কারণ দেখিয়ে 'বলা হয়' কথাটি দিয়ে আনেন 'আশা করে'। মুজাহিদ কথাটা নিয়েছেন বিয়ের ব্যাপারে: তাতে যেন কোনো ধোঁকা না থাকে। কুরতুবীর উদ্ধৃতিতে তাউস নিয়েছেন আচরণের দিকে: প্রত্যেকে অন্যজনের সঙ্গে সুন্দরভাবে জীবন কাটাবে।"
+          },
+          {
+            "en": "As-Sa'di describes what the hope should rest on. The two regret the life together that led to their parting, and resolve to replace it with a good life. If they expect the old bad company to be there still, he says, there is blame on them in returning. He then widens the lesson. Whoever wants to enter any matter, above all a position of charge over others, small or great, should first look at himself. If he finds the strength for it and trusts it, let him go forward; if not, let him hold back.",
+            "bn": "আশাটা কিসের উপর দাঁড়াবে, সা'দী তা বলে দেন। যে আচরণ তাদের বিচ্ছেদ ডেকে এনেছিল, দুজনেই তার জন্য অনুতপ্ত, আর তার জায়গায় সুন্দর জীবন গড়ার সংকল্প করেছে। কিন্তু যদি তাদের মনে হয় আগের অবস্থাই রয়ে গেছে, খারাপ আচরণ দূর হয়নি, তবে ফিরে যাওয়ায় তাদের গুনাহ আছে। এরপর তিনি শিক্ষাটাকে আরও ছড়িয়ে দেন। কেউ কোনো কাজে ঢুকতে চাইলে, বিশেষ করে অন্যের দায়িত্ব নেওয়ার কাজে, ছোট হোক বা বড়, আগে নিজের দিকে তাকাক। নিজের মধ্যে সে শক্তি পেলে আর তার উপর ভরসা থাকলে এগিয়ে যাক, নইলে থেমে যাক।"
+          },
+          {
+            "en": "Al-Qurtubi draws honesty out of the same condition. A man who knows he cannot provide for her, pay her dower or meet another right she has over him may not marry her until he makes that clear to her. Nor may he mislead her with a lineage, wealth or a trade that is not his. The woman, he says, owes the same openness about anything that would keep her from the rights of the marriage. The hope this verse asks for is reached by two people with the facts in front of them.",
+            "bn": "একই শর্ত থেকে কুরতুবী বের করে আনেন সততার কথা। যে পুরুষ জানে সে স্ত্রীর খরচ চালাতে পারবে না, মোহর দিতে পারবে না, বা তার অন্য কোনো হক আদায় করতে পারবে না, তা পরিষ্কার করে না জানানো পর্যন্ত সে তাকে বিয়ে করতে পারে না। যে বংশ, সম্পদ বা পেশা তার নয়, তার কথা বলে মহিলাকে ধোঁকাও দিতে পারে না। কুরতুবী বলেন, দাম্পত্যের হক আদায়ে বাধা হতে পারে এমন কিছু থাকলে মহিলারও তা খুলে বলা দরকার। এ আয়াত যে আশা চায়, দুজন মানুষ সেখানে পৌঁছায় সত্যটা সামনে রেখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Landmarks for People Who Know",
+          "bn": "যারা জানে, তাদের জন্য সীমানা"
+        },
+        "p": [
+          {
+            "en": "Wa-tilka hududu llahi yubayyinuha li-qawmin ya'lamun: those are Allah's limits, which He makes clear to people who know. At-Tabari gathers under 'those' all that this passage has explained, divorce, return, ransom, waiting and the oath to stay away, and calls them landmarks between lawful and unlawful, obedience and disobedience. Al-Qurtubi offers a picture: a hadd is what holds back, and a doorkeeper is called haddad because he keeps people out. In this verse the limits stand at both doors of a marriage, where it ends and where it might begin again.",
+            "bn": "ওয়া তিলকা হুদুদুল্লাহি ইউবাইয়িনুহা লিকাওমিইঁ ইয়া'লামুন: এগুলো আল্লাহর সীমা, যারা জানে তাদের জন্য তিনি তা পরিষ্কার করে দেন। তালাক, ফিরিয়ে নেওয়া, বিনিময় দিয়ে মুক্তি, ইদ্দত, স্ত্রীর কাছে না যাওয়ার শপথ, এ আয়াতগুলোতে যা যা এসেছে সবই তাবারী 'এগুলো' কথাটার মধ্যে ধরেন। তাঁর ভাষায় এসব হালাল আর হারামের, আনুগত্য আর নাফরমানির মাঝখানের চিহ্ন। কুরতুবী ছবি দেন: হদ মানে যা আটকে রাখে, আর দারোয়ানকে হাদ্দাদ বলা হয় কারণ সে লোকজনকে আটকায়। এ আয়াতে সীমাগুলো দাঁড়িয়ে আছে বিয়ের দুই দরজাতেই, যেখানে তা শেষ হয় আর যেখানে তা আবার শুরু হতে পারে।"
+          },
+          {
+            "en": "Why 'people who know'? Al-Qurtubi answers that an ignorant person, when commands and prohibitions grow many, neither remembers them nor looks after them, while a person who knows does both. At-Tabari says they are those who recognise that this comes from Allah, believe in it and act on it. As-Sa'di says they are the ones who benefit from it and benefit others. He sees here the merit of people of knowledge, and adds that Allah loves His servants to know the limits of what He sent down.",
+            "bn": "কেন 'যারা জানে'? কুরতুবীর জবাব, আদেশ-নিষেধ বেশি হয়ে গেলে অজ্ঞ লোক তা মনেও রাখে না, যত্নও নেয় না। যে জানে, সে দুটোই করে। তাবারী বলেন, এরা সেই মানুষ যারা চিনতে পারে যে এসব আল্লাহর পক্ষ থেকে, তা বিশ্বাস করে আর সে অনুযায়ী আমল করে। সা'দী বলেন, এরা নিজেরাও উপকৃত হয়, অন্যদেরও উপকার করে। তিনি এখানে আলেমদের মর্যাদা দেখতে পান। আরও বলেন, আল্লাহ যা নাযিল করেছেন তার সীমা বান্দারা জানুক, এটা তিনি ভালোবাসেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nobody Else's Story to Tell",
+          "bn": "অন্যের সংসার গল্পের খোরাক নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse sets out a ruling for a couple after a third divorce. It describes what the text describes, and it licenses nothing against any divorced woman: no gossip about her first marriage or her second, no suspicion about why she married again, no pressure to go back and none to stay away. It lets no family arrange a marriage, and its ending, on her behalf. 2:232, two verses on, forbids preventing women from remarrying their former husbands when both agree on what is right.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। তৃতীয় তালাকের পর এক দম্পতির জন্য বিধান কী, এ আয়াত তা জানায়। আয়াতে যা আছে, আয়াত ততটুকুই বলে। তালাকপ্রাপ্ত কোনো নারীর বিরুদ্ধে কোনো কিছুর অনুমতি এতে নেই: তার প্রথম বা দ্বিতীয় বিয়ে নিয়ে গীবত নয়, সে কেন আবার বিয়ে করল তা নিয়ে সন্দেহ নয়, ফিরে যাওয়ার চাপ নয়, দূরে থাকার চাপও নয়। তার হয়ে একটি বিয়ে আর তার বিচ্ছেদ সাজিয়ে দেওয়ার অনুমতিও কোনো পরিবারকে দেওয়া হয়নি। দুই আয়াত পরে ২:২৩২ নিষেধ করে, দুজনে ন্যায়সঙ্গতভাবে রাজি হলে আগের স্বামীকে আবার বিয়ে করতে মহিলাদের বাধা দেওয়া যাবে না।"
+          },
+          {
+            "en": "One question is left open here on purpose. How three divorces spoken at a single sitting are counted is discussed at length in Ma'arif al-Qur'an, which argues for one view and records another. This page does not settle it. Whoever is in that position should take their exact words and circumstances to a qualified scholar, not to relatives who want a particular answer. For everyone else the verse leaves a question that fits any return, to a person, a post or a promise: what do I honestly expect to be different this time?",
+            "bn": "একটি প্রশ্ন এখানে ইচ্ছে করেই খোলা রাখা হলো। এক বৈঠকে তিনটি তালাক বললে তা কীভাবে গোনা হবে, মাআরিফুল কুরআন তা নিয়ে লম্বা আলোচনা করে, এক মতের পক্ষে যুক্তি দেয়, অন্য মতটিও লিখে রাখে। এ লেখা তার মীমাংসা করছে না। যার জীবনে এমন হয়েছে, সে যেন ঠিক কী বলেছিল আর কোন অবস্থায় বলেছিল তা নিয়ে যোগ্য আলেমের কাছে যায়, নিজের পছন্দের জবাব চায় এমন আত্মীয়দের কাছে নয়। বাকি সবার জন্য আয়াতটি এমন এক প্রশ্ন রেখে যায়, যা মানুষ, দায়িত্ব বা প্রতিশ্রুতি, যেকোনো কিছুর কাছে ফিরে যাওয়ার বেলায় খাটে: এবার কী আলাদা হবে বলে আমি সত্যিই মনে করি?"
+          }
+        ]
+      }
+    ]
+  },
   "2:231": {
     "sections": [
       {
