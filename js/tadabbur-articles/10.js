@@ -7039,6 +7039,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "10:89": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Answer Before the Sea",
+          "bn": "সাগরের আগেই জবাব"
+        },
+        "p": [
+          {
+            "en": "10:88 ended with Musa (AS) asking. 10:89 opens with the reply: qala qad ujibat da'watukuma, He said, your supplication has been answered, the supplication of you both. The asking itself, and how a prophet came to pray against a people, are told in the reflection on 10:88. This verse is about what was said back. Its eleven Arabic words hold three things: a piece of news, a command and a prohibition.",
+            "bn": "১০:৮৮ শেষ হয়েছিল মূসা (আঃ)-এর চাওয়া দিয়ে। ১০:৮৯ শুরু হলো তার জবাব দিয়ে: কালা কাদ উজীবাত দা'ওয়াতুকুমা, তিনি বললেন, তোমাদের দুজনের দুআ কবুল হয়েছে। দুআয় কী চাওয়া হয়েছিল, একজন নবী কেন এক জাতির বিরুদ্ধে দুআ করলেন, এসব আছে ১০:৮৮ আয়াতের আলোচনায়। এ আয়াতের বিষয় হলো, উত্তরে কী বলা হলো। আরবিতে শব্দ মাত্র ১১টি। তাতে তিনটি জিনিস: একটা খবর, একটা আদেশ, আর একটা নিষেধ।"
+          },
+          {
+            "en": "The verse does not spell out who is speaking or what the answer covers; the commentators do. At-Tabari has Allah say it to the two of them, concerning Pharaoh, his chiefs and their wealth, and the Muyassar explains it the same way. Look, though, at where the news stands. The sea is crossed only in 10:90. The matter is already settled here, and in the surah's telling nothing has yet moved. None of the commentaries read here reports an occasion of revelation for the verse.",
+            "bn": "কে বলছেন, আর কবুল হলো ঠিক কোন বিষয়টা, আয়াত তা আলাদা করে বলে না। বলে দেন তাফসীরকারেরা। তাবারীর কথায়, আল্লাহ তাঁদের দুজনকে এ কথা বলেছেন ফিরআউন, তার সভাসদ আর তাদের সম্পদের ব্যাপারে। মুয়াসসারের ব্যাখ্যাও তা-ই। তবে খবরটা এসেছে কোন জায়গায়, সেটা দেখুন। সাগর পার হওয়ার কথা আসবে ১০:৯০ আয়াতে। এ কথা যখন বলা হচ্ছে, ফায়সালা তখন হয়ে গেছে, অথচ সূরার বর্ণনায় তখনো কিছুই নড়েনি। এখানে যে তাফসীরগুলো পড়া হয়েছে, তার কোনোটিতেই এ আয়াতের শানে নুযূল নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Spoke, Two Were Answered",
+          "bn": "বললেন একজন, জবাব দুজনকে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari raises the question a careful reader would ask: how is the answer given to two, when the supplication came from one? In 10:88 it is Musa (AS) who speaks. His reply is that the second was saying amin, and he was Harun (AS), and whoever says amin is himself supplicating. He reports this from 'Ikrima, Abu Salih, Muhammad ibn Ka'b, Abu l-'Aliya and ar-Rabi' ibn Anas, in nearly the same few words each time: Musa prayed, and Harun said amin.",
+            "bn": "মনোযোগী পাঠকের মনে যে প্রশ্ন জাগবে, তাবারী সেটাই তোলেন। দুআ তো করেছেন একজন, তাহলে কবুলের কথা দুজনকে বলা হলো কেন? ১০:৮৮ আয়াতে কথা বলছেন মূসা (আঃ)। তাবারীর জবাব: দ্বিতীয়জন আমীন বলছিলেন, আর তিনি হারূন (আঃ)। যে আমীন বলে, সে নিজেও দুআ করে। এ কথা তিনি বর্ণনা করেন ইকরিমা, আবু সালিহ, মুহাম্মাদ ইবন কা'ব, আবুল আলিয়া আর রাবী ইবন আনাস থেকে। প্রত্যেকের কথা প্রায় একই, দু-চার শব্দে: মূসা দুআ করলেন, হারূন আমীন বললেন।"
+          },
+          {
+            "en": "Ibn Zayd, in the same place, says it most fully: Harun was saying amin, so Allah said, your supplication has been answered; the amin became a supplication, and he became his brother's partner in it. Al-Baghawi agrees that saying amin is supplication. As-Sa'di draws a general point: the verse is evidence that the one who says amin is a partner of the one who prays in that prayer. The Muyassar gives the same reason for its being attributed to two.",
+            "bn": "কথাটা সবচেয়ে খুলে বলেছেন ইবন যায়দ, তাবারীর একই জায়গায়। হারূন আমীন বলছিলেন, তাই আল্লাহ বললেন, তোমাদের দুজনের দুআ কবুল হয়েছে। আমীন নিজেই দুআ হয়ে গেল, আর তিনি হয়ে গেলেন সেই দুআয় ভাইয়ের শরিক। বাগাভীও একমত যে আমীন বলা মানে দুআ করা। সা'দী এখান থেকে সাধারণ একটা কথা বের করেন: যে আমীন বলে, সে ওই দুআয় দুআকারীর শরিক, এ আয়াত তার দলিল। দুআটা দুজনের নামে কেন, মুয়াসসারও তার এই কারণই দেখায়।"
+          },
+          {
+            "en": "That word, partner, has a history between these two brothers. The commentators do not bring it up here, so the two links that follow are this reflection's own. In 20:32 Musa (AS) had asked for exactly this about Harun (AS): ashrikhu fi amri, let him share my task. The reflection on that verse says what the task was. Here the sharing reaches the prayer as well. And where 20:36 answered Musa by name, you have been granted your request, this reply takes in them both.",
+            "bn": "শরিক শব্দটা এ দুই ভাইয়ের বেলায় নতুন নয়। তাফসীরকারেরা এখানে সে কথা তোলেননি, তাই পরের দুটি যোগসূত্র এই আলোচনার নিজের। ২০:৩২ আয়াতে হারূন (আঃ)-এর জন্য মূসা (আঃ) ঠিক এটাই চেয়েছিলেন: আশরিকহু ফী আমরী, আমার কাজে তাকে শরিক করে দাও। কাজটা কী ছিল, তা ওই আয়াতের আলোচনায় আছে। এখানে সেই শরিকানা দুআ পর্যন্ত পৌঁছাল। ২০:৩৬ আয়াতে জবাব এসেছিল মূসা (আঃ)-এর নাম ধরে, তুমি যা চেয়েছ তা দেওয়া হলো। এবারের জবাবে আছেন দুজনেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Other Accounts of the Dual",
+          "bn": "দুজন বলার অন্য ব্যাখ্যা"
+        },
+        "p": [
+          {
+            "en": "Not everyone explains the two through the amin. Al-Qurtubi records, under the words it is said, that Harun (AS) prayed along with Musa as well. An-Nahhas heard 'Ali ibn Sulayman give a proof that the supplication belonged to both: Musa (AS) said rabbana, our Lord, and did not say rabbi, my Lord. On this account the prayer in 10:88 already carried a second voice, and the reply names what was there from the start.",
+            "bn": "দুজনকে সম্বোধনের কারণ সবাই আমীন দিয়ে বোঝান না। কুরতুবী 'বলা হয়' কথাটি দিয়ে একটি মত আনেন: হারূন (আঃ) নিজেও মূসা (আঃ)-এর সঙ্গে দুআ করেছিলেন। নাহহাস শুনেছেন, আলী ইবন সুলাইমান এর পক্ষে দলিল দিতেন। দুআটা যে দুজনেরই, তার প্রমাণ মূসা (আঃ) বলেছেন রব্বানা, হে আমাদের রব। রব্বি, হে আমার রব, বলেননি। এ মতে ১০:৮৮ আয়াতের দুআতেই দ্বিতীয় কণ্ঠ ছিল। গোড়া থেকে যা ছিল, জবাবে শুধু তা মুখে আনা হলো।"
+          },
+          {
+            "en": "Others take the dual as a manner of speaking. At-Tabari notes that some scholars of Arabic claimed the Arabs address one person in the form used for two, and he quotes a line of verse in which a poet speaks that way to a single companion. Al-Qurtubi gives the same view with the same line, and says what it rests on: that amin is not a supplication, and that the supplicating was not done by Harun (AS). The three accounts are left here as they stand.",
+            "bn": "আরেক দল একে দেখেন নিছক বলার ধরন হিসেবে। তাবারী জানান, আরবি ভাষার কোনো কোনো পণ্ডিতের দাবি, আরবরা একজনকেও দুজনের মতো করে সম্বোধন করে। নমুনা হিসেবে তিনি কবিতার একটা চরণ আনেন, যেখানে কবি একজনমাত্র সঙ্গীকে ওভাবেই ডাকছেন। কুরতুবীও একই চরণসহ মতটি আনেন, আর এর ভিত্তিও বলে দেন: এ মতে আমীন দুআ নয়, আর দুআটি হারূন (আঃ)-এর করা নয়। তিনটি ব্যাখ্যাই এখানে যেমন আছে তেমন রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What an Amin Asks For",
+          "bn": "আমীন বলে যা চাওয়া হয়"
+        },
+        "p": [
+          {
+            "en": "What does amin say? Al-Qurtubi answers in a phrase: your saying amin is a supplication, meaning, my Lord, answer me. That is how he explains Abu l-'Aliya's view: Harun (AS), who had said amin to the supplication, is named a supplicant. The word is short, but the request in it is whole. This reflection's own comparison is Badr, told under 8:9: the Companions around the Prophet ﷺ were saying amin, and the prayer is counted as the whole group's.",
+            "bn": "আমীন বলে আসলে কী বলা হয়? কুরতুবীর জবাব এক কথায়: আমীন বলাটাই দুআ, এর মানে, হে আমার রব, আমার ডাকে সাড়া দাও। আবুল আলিয়ার মতটা তিনি এভাবেই বোঝান। হারূন (আঃ) দুআয় আমীন বলেছিলেন, তাই তাঁকেও দুআকারী বলা হলো। শব্দটা ছোট, কিন্তু চাওয়াটা পুরো। বদরের সঙ্গে তুলনাটা এই আলোচনার নিজের। সেখানে নবী ﷺ-এর চারপাশের সাহাবীরা আমীন বলছিলেন, আর দুআটি ধরা হয়েছে পুরো দলের দুআ হিসেবে। সে কথা আছে ৮:৯ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an takes a point of manners from it. Since amin is part of the prayer, and the Qur'an teaches that supplication be made in a lowered voice, a lowered amin seems to it preferable. That is its own inference, worded as a preference, and it is reported here as no more. Al-Qurtubi also relays a narration from Anas (RA) about amin and this Ummah, from the Nawadir al-Usul of al-Hakim at-Tirmidhi. He gives no grading here, so it is only mentioned.",
+            "bn": "মাআরিফুল কুরআন এখান থেকে একটা আদবের কথা তোলে। আমীন দুআরই অংশ, আর কুরআন নিচু স্বরে দুআ করতে শেখায়। তাই তার কাছে আমীনও নিচু স্বরে বলাই পছন্দনীয় মনে হয়। এটা তার নিজের বুঝ, বলাও হয়েছে পছন্দের ভাষায়, আর এখানে সেভাবেই জানানো হলো। কুরতুবী আনাস (রাঃ) থেকে আমীন ও এ উম্মত নিয়ে একটি বর্ণনাও আনেন, হাকীম তিরমিযীর নাওয়াদিরুল উসূল থেকে। এখানে তিনি এর কোনো মান বলেননি। তাই শুধু উল্লেখটুকুই থাকল।"
+          },
+          {
+            "en": "A wider narration, which none of these commentaries attaches to the verse, shows amin answering across a distance. In Sahih Muslim (2733), when a Muslim prays for his brother in his absence, an appointed angel says amin and wishes him the same. The wording is in the reflection on 42:26. The answer given to these two prophets was theirs alone. The smaller habit is open to anyone: to hear a good prayer made for someone else, say amin to it, and mean it.",
+            "bn": "দূর থেকেও আমীন এসে মেলে, এমন কথা আছে একটি সাধারণ হাদীসে। এ তাফসীরগুলোর কোনোটি একে এ আয়াতের সঙ্গে জুড়ে দেয়নি। সহীহ মুসলিমে (২৭৩৩) আছে, মুসলিম যখন আড়ালে থাকা ভাইয়ের জন্য দুআ করে, তখন নিযুক্ত এক ফেরেশতা আমীন বলেন আর তার জন্যও একই জিনিস চান। হাদীসের ভাষ্য আছে ৪২:২৬ আয়াতের আলোচনায়। এ দুই নবী যে জবাব পেয়েছিলেন, তা কেবল তাঁদেরই। ছোট অভ্যাসটা সবার জন্য খোলা: অন্যের জন্য করা ভালো দুআ শুনলে মন থেকে আমীন বলা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Forty Years, or Forty Days",
+          "bn": "চল্লিশ বছর, নাকি চল্লিশ দিন"
+        },
+        "p": [
+          {
+            "en": "How long did it take for the answer to be seen? The verse gives no number. Ibn Jurayj, in at-Tabari and Ibn Kathir, passes on what people say: that Pharaoh remained forty years after this supplication. Al-Baghawi has the same span from some of the stories, forty years between the prayer of Musa (AS) and its answer. Ma'arif al-Qur'an repeats the figure and names al-Baghawi for it.",
+            "bn": "কবুল হওয়া দুআর ফল চোখে দেখা গেল কত দিন পরে? আয়াত কোনো সংখ্যা দেয় না। তাবারী ও ইবন কাসীরের বর্ণনায় ইবন জুরাইজ লোকমুখের কথা জানান: লোকে বলে, এ দুআর পর ফিরআউন চল্লিশ বছর টিকে ছিল। বাগাভীও একই সময়ের কথা আনেন, 'কোনো কোনো কাহিনিতে আছে' বলে: মূসা (আঃ)-এর দুআ আর তার ফলের মাঝে ছিল চল্লিশ বছর। মাআরিফুল কুরআন সংখ্যাটা আবার বলে, আর সূত্র হিসেবে বাগাভীর নাম নেয়।"
+          },
+          {
+            "en": "The name Muhammad ibn 'Ali stands on both sides. Ibn Kathir reports from Muhammad ibn 'Ali ibn al-Husayn that it was forty days. Al-Qurtubi sets Muhammad ibn 'Ali beside Ibn Jurayj for forty years, after which Pharaoh and his people were destroyed. These are reports, not the verse, and in these commentaries none of them is traced to the Prophet ﷺ. Nothing here depends on choosing one. What they share is an interval: the prayer was answered, and people still had to wait to see it.",
+            "bn": "মুহাম্মাদ ইবন আলী নামটা আছে দুই দিকেই। ইবন কাসীর মুহাম্মাদ ইবন আলী ইবনুল হুসাইন থেকে বর্ণনা করেন, সময়টা ছিল চল্লিশ দিন। অথচ কুরতুবী মুহাম্মাদ ইবন আলীকে ইবন জুরাইজের পাশে রাখেন, চল্লিশ বছরের পক্ষে, যার পর ফিরআউন ও তার জাতি ধ্বংস হয়। এগুলো বর্ণনা, আয়াতের কথা নয়। এ তাফসীরগুলোতে এর কোনোটির সূত্র নবী ﷺ পর্যন্ত পৌঁছায়নি। কোনো একটা বেছে নেওয়ার দরকারও নেই। সবগুলোতে একটা কথা মেলে: মাঝখানে সময় গেছে। দুআ কবুল হয়েছে, তবু তা দেখার জন্য অপেক্ষা করতে হয়েছে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an treats such a delay as a kind of test, and hears the rest of the verse as the way through it: go on with the calling, and do not grow embarrassed, disappointed or hasty, as the ignorant do, when the effect of an accepted prayer takes its due time. That caution serves anyone who prays. The verse could have ended with the good news. It goes on, and the rest is about the days between.",
+            "bn": "মাআরিফুল কুরআনের চোখে এমন দেরি নিজেই একরকম পরীক্ষা, আর আয়াতের বাকি অংশ সেই পরীক্ষা পার হওয়ার পথ। দাওয়াতের কাজ চালিয়ে যাও। কবুল হওয়া দুআর ফল আসতে সময় নিলে অজ্ঞদের মতো লজ্জা পেয়ো না, হতাশ হয়ো না, তাড়াহুড়াও করো না। যে-কেউ দুআ করে, এ সতর্কবাণী তার কাজে লাগে। আয়াতটা সুখবর দিয়েই শেষ হতে পারত, হয়নি। বাকিটুকু মাঝের দিনগুলো নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Upright in Work and Waiting",
+          "bn": "কাজে আর অপেক্ষায় অবিচল"
+        },
+        "p": [
+          {
+            "en": "Fa-staqima: so remain on a right course, the two of you. The commentators fill the command in three ways, and the first is the widest. Ibn 'Abbas (RA), through Ibn Jurayj in at-Tabari and Ibn Kathir, glosses it: go on with My command, and that is istiqama. Ibn Kathir ties it to the news before it: as your supplication has been answered, so stay upright upon My command. Being answered did not end the duty. It was given as the ground for keeping to it.",
+            "bn": "ফাসতাকীমা: কাজেই তোমরা দুজন সোজা পথে অবিচল থাকো। এ আদেশের তিনটি ব্যাখ্যা এসেছে, আর প্রথমটির পরিধি সবচেয়ে বড়। তাবারী ও ইবন কাসীর ইবন জুরাইজের সূত্রে ইবন আব্বাস (রাঃ) থেকে আনেন: আমার হুকুম পালন করে এগিয়ে যাও, এটাই ইস্তিকামাত। ইবন কাসীর একে আগের খবরের সঙ্গে জুড়ে দেন: তোমাদের দুআ যেমন কবুল হয়েছে, তেমনি আমার হুকুমের উপর অবিচল থাকো। দুআ কবুল হয়েছে বলে দায়িত্ব ফুরায়নি। বরং কবুলের খবরটাই দায়িত্বে লেগে থাকার কারণ হয়ে এসেছে।"
+          },
+          {
+            "en": "The second names the duty. At-Tabari reads it as holding firm to what they were charged with, calling Pharaoh and his people to affirm Allah's oneness and obey Him, until the punishment He had told them of arrived. Al-Farra', in al-Qurtubi, says much the same; al-Baghawi says the message and the calling; as-Sa'di and the Muyassar say, your religion and your calling. Weigh what that means. The people the prayer had been made against were still to be called, for as long as there was time.",
+            "bn": "দ্বিতীয় ব্যাখ্যা দায়িত্বটার নাম বলে দেয়। তাবারীর মতে এর মানে, যে কাজের ভার তাঁদের দেওয়া হয়েছে তাতে অটল থাকা। সে কাজ হলো ফিরআউন ও তার জাতিকে আল্লাহর তাওহীদ আর আনুগত্যের দিকে ডাকা, যতক্ষণ না আল্লাহর জানানো শাস্তি এসে পড়ে। কুরতুবীর বর্ণনায় ফাররাও প্রায় এ কথাই বলেন। বাগাভী বলেন, রিসালাত ও দাওয়াতের উপর। সা'দী আর মুয়াসসার বলেন, তোমাদের দ্বীন আর দাওয়াতের উপর। এর মানেটা ভেবে দেখুন। যাদের বিরুদ্ধে দুআ হয়ে গেছে, সময় যতক্ষণ আছে তাদেরও ডেকে যেতে হবে।"
+          },
+          {
+            "en": "The third turns inward. Al-Qurtubi records the view that it means: be upright in the supplication. Uprightness there, the explanation goes on, is to leave off hurrying for the thing sought. Hurry drops from the heart only when calm stands firm in it, and that calm comes only with a good contentment at all that appears from the unseen. None of these commentaries ties a hadith about haste to the verse; the Prophet's ﷺ words on haste in supplication are given in the reflection on 2:186.",
+            "bn": "তৃতীয় ব্যাখ্যা তাকায় ভেতরের দিকে। কুরতুবী একটি মত আনেন, এর মানে দুআয় অবিচল থাকো। সে ব্যাখ্যায় দুআয় অবিচল থাকা মানে চাওয়া জিনিসটা পাওয়ার জন্য তাড়াহুড়া ছেড়ে দেওয়া। অন্তরে প্রশান্তি থিতু না হলে সেখান থেকে তাড়াহুড়া যায় না। আর সে প্রশান্তি আসে কেবল তখন, যখন গায়েব থেকে যা-ই সামনে আসে, মানুষ তাতে সুন্দরভাবে রাজি থাকে। তাড়াহুড়া নিয়ে কোনো হাদীসকে এ তাফসীরগুলো এ আয়াতের সঙ্গে জোড়েনি। দুআয় তাড়াহুড়া নিয়ে নবী ﷺ-এর কথা আছে ২:১৮৬ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Those People Do Not Know",
+          "bn": "ওরা যে কথাটা জানে না"
+        },
+        "p": [
+          {
+            "en": "Wa-la tattabi'anni sabila lladhina la ya'lamun: and do not follow the way of those who do not know. Know what? At-Tabari: do not take the road of those who are ignorant of the truth of My promise, and so seek to hurry My decree, for My promise is never broken. Al-Baghawi has the same explanation without the clause on hurrying; al-Qurtubi and the Muyassar speak of the promise and the threat together. As-Sa'di describes the people instead: the ignorant and astray, who have swerved from the straight path.",
+            "bn": "ওয়ালা তাত্তাবিআন্নি সাবীলাল্লাযীনা লা ইয়া'লামূন: আর যারা জানে না, তাদের পথে চলো না। কী জানে না? তাবারীর ব্যাখ্যা: যারা আমার ওয়াদার সত্যতা জানে না, তাদের রাস্তা ধরো না, যার ফলে আমার ফায়সালা নিয়ে তাড়াহুড়া করা হয়। কারণ আমার ওয়াদার খেলাফ হয় না। বাগাভীর ব্যাখ্যাও এটাই, শুধু তাড়াহুড়ার কথাটা সেখানে নেই। কুরতুবী আর মুয়াসসার ওয়াদা ও শাস্তির হুঁশিয়ারি দুটোই একসঙ্গে বলেন। সা'দী বরং লোকগুলোর পরিচয় দেন: অজ্ঞ, পথহারা, সিরাতে মুস্তাকীম থেকে সরে যাওয়া মানুষ।"
+          },
+          {
+            "en": "Two other verses can be read beside this one. These commentaries do not bring them here, so both links are this reflection's own. In 45:18 the Prophet Muhammad ﷺ is set on a clear way and told: follow it, and do not follow the inclinations of those who do not know. That verse too closes on la ya'lamun. Then 37:118 says of these two brothers: We guided them on the straight path. Here they are told istaqima; there the path they were guided on is called al-mustaqim.",
+            "bn": "আরও দুটি আয়াত এ আয়াতের পাশে রেখে পড়া যায়। এ তাফসীরগুলো এখানে সেগুলো আনেনি, তাই দুটি যোগসূত্রই এই আলোচনার নিজের। ৪৫:১৮ আয়াতে নবী মুহাম্মাদ ﷺ-কে একটি স্পষ্ট পথের উপর রেখে বলা হয়েছে: এরই অনুসরণ করো, আর যারা জানে না তাদের খেয়ালখুশির অনুসরণ করো না। সে আয়াতও শেষ হয় লা ইয়া'লামূন দিয়ে। আর ৩৭:১১৮ আয়াতে এ দুই ভাইয়ের ব্যাপারে আল্লাহ বলেন: আমি তাঁদের দুজনকে সরল পথে চালিয়েছি। এখানে তাঁদের বলা হলো ইস্তাকীমা, আর সেখানে তাঁদের পথের নামই আল-মুস্তাকীম।"
+          },
+          {
+            "en": "This surah has already shown people who did not know the promise. In 10:48 they ask, when is this promise, if you are truthful? 10:55 answers that the promise of Allah is true, but most of them do not know, la ya'lamun, the words that close our verse. The comparison is this reflection's own, though it fits at-Tabari's reading. As for recitation, the verb is read with a doubled nun, and by Ibn 'Amir with a light one; for the light reading al-Qurtubi records one sense, stay upright, not following.",
+            "bn": "ওয়াদার সত্যতা যারা জানে না, এ সূরায় তাদের দেখা আগেই মিলেছে। ১০:৪৮ আয়াতে তারা জিজ্ঞেস করে, তোমরা সত্যবাদী হলে এ ওয়াদা কবে পূরণ হবে? ১০:৫৫ জানিয়ে দেয়, আল্লাহর ওয়াদা সত্য, কিন্তু তাদের বেশির ভাগই জানে না, লা ইয়া'লামূন। আমাদের আয়াতও শেষ হয়েছে ঠিক এ শব্দেই। তুলনাটা এই আলোচনার নিজের, তবে তাবারীর ব্যাখ্যার সঙ্গে তা মেলে। পাঠের কথা: ক্রিয়াটির নূন তাশদীদ দিয়ে পড়া হয়, আর ইবন আমির পড়েছেন তাশদীদ ছাড়া। তাশদীদ ছাড়া পাঠের একটি অর্থ কুরতুবী আনেন: অবিচল থাকো, ওদের পথে না চলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Between Asking and Seeing",
+          "bn": "চাওয়া আর দেখার মাঝখানে"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes the answer Allah gave two prophets about Pharaoh and his chiefs. It licenses nothing against any living person or community. No one may take up this prayer, or the news that it was accepted, and turn it on a ruler, a rival or a people today, or announce that a curse of their own has been answered. That news was Allah's to give, and He gave it to Musa and Harun (AS).",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। ফিরআউন ও তার সভাসদদের ব্যাপারে আল্লাহ দুই নবীকে যে জবাব দিয়েছিলেন, আয়াতটি তারই বর্ণনা। আজকের কোনো মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। এ দুআ বা এর কবুল হওয়ার খবর হাতে নিয়ে কোনো শাসক, প্রতিপক্ষ বা জাতির দিকে তাক করার অধিকার কারও নেই। নিজের বদদুআ কবুল হয়ে গেছে, এমন ঘোষণাও কেউ দিতে পারে না। সে খবর দেওয়ার মালিক আল্লাহ, আর তিনি তা দিয়েছিলেন মূসা ও হারূন (আঃ)-কে।"
+          },
+          {
+            "en": "What is left for the rest of us is the second half of the verse. Most people who pray are not told that they have been answered. They are left with yesterday's work, and the temptation to read silence as refusal. Read with at-Tabari and al-Qurtubi, the verse suggests two habits. Keep to the duty that was yours before you asked: the prayer, the honest work, the patient word to someone who does not listen. And keep asking, without fixing a date to it.",
+            "bn": "আমাদের জন্য থাকে আয়াতের পরের অংশ। দুআ কবুল হয়েছে, বেশির ভাগ দুআকারীকে এ কথা জানানো হয় না। তাদের সামনে থাকে গতকালের সেই একই কাজ, আর নীরবতাকে 'না' ধরে নেওয়ার টান। তাবারী আর কুরতুবীর ব্যাখ্যা ধরে পড়লে এ আয়াত দুটি অভ্যাস শেখায়। এক, চাওয়ার আগে যে দায়িত্ব ছিল তাতে লেগে থাকা: নামায, সৎ রোজগার, যে শোনে না তাকেও ধৈর্য ধরে ভালো কথা বলা। দুই, চাওয়াটা জারি রাখা, কিন্তু তাতে কোনো তারিখ না বসানো।"
+          },
+          {
+            "en": "The commentaries read here transmit no supplication with this verse, so what follows is made from its own words and is not a Sunnah du'a. O Allah, answer us, keep us upright while we wait, and do not let us walk the way of those who do not know how true Your promise is. And some questions to carry. Whose good prayer can I say amin to today? Which duty did I let slip when an answer seemed late?",
+            "bn": "এখানে পড়া তাফসীরগুলোতে এ আয়াতের সঙ্গে কোনো দুআ বর্ণিত নেই। তাই নিচের দুআটি আয়াতের শব্দ থেকেই সাজানো, এটি সুন্নাহর দুআ নয়: হে আল্লাহ, আমাদের ডাকে সাড়া দিন, অপেক্ষার দিনগুলোতে আমাদের অবিচল রাখুন, আর আপনার ওয়াদা কত সত্য তা যারা জানে না, আমাদের তাদের পথে চলতে দেবেন না। সঙ্গে থাকুক কয়েকটি প্রশ্ন। আজ কার ভালো দুআয় আমি আমীন বলতে পারি? জবাব আসতে দেরি হচ্ছে ভেবে কোন দায়িত্বটা ছেড়ে দিয়েছি?"
+          }
+        ]
+      }
+    ]
+  },
   "10:90": {
     "sections": [
       {

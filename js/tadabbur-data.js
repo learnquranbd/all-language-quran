@@ -62173,6 +62173,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When an old, false story about you is told, hold back the angry reply and rest in what Allah knows; and never clear your own name by staining someone else's.",
     "lessonBn": "আপনাকে নিয়ে পুরোনো কোনো মিথ্যা কাহিনি বলা হলে রাগের জবাবটা সামলে নিন, আল্লাহ জানেন এতেই ভরসা রাখুন। আর নিজের নাম পরিষ্কার করতে কখনো অন্যের নামে দাগ লাগাবেন না।"
+  },
+  "10:89": {
+    "reflectionEn": "Allah said to Musa and Harun: the supplication of you both has been answered. One had spoken it; the other, as the commentators explain, had said amin, and the reply counted them together. No date came with the news. What came was an order: stay upright, both of you, and do not follow the way of those who do not know. The sea was still ahead, and so was the work of calling people who would not listen. I know another way of waiting. I ask, I watch the clock, and when nothing moves I let go of the duty along with the hope. This verse sets the yes and the work side by side: trust Him, and carry on with what He gave you to do.",
+    "reflectionBn": "আল্লাহ মূসা ও হারূন (আঃ)-কে বললেন: তোমাদের দুজনের দুআ কবুল হয়েছে। দুআর কথাগুলো বলেছিলেন একজন। অন্যজন, তাফসীরকারেরা যেমন বুঝিয়েছেন, বলেছিলেন আমীন। জবাবে দুজনকেই একসঙ্গে ধরা হলো। কবে হবে, সে কথা জানানো হলো না। এল একটা হুকুম: দুজনেই অবিচল থাকো, আর যারা জানে না তাদের পথে চলো না। সাগর তখনো সামনে। যারা শুনতে চায় না, তাদের ডেকে যাওয়ার কাজও বাকি। আমি অপেক্ষার আরেকটা ধরন চিনি। দুআ করি, ঘড়ি দেখি, আর কিছু নড়তে না দেখলে আশার সঙ্গে দায়িত্বটাও ছেড়ে দিই। এ আয়াত কবুলের খবর আর কাজের হুকুমকে পাশাপাশি রাখে: তাঁর উপর ভরসা রাখুন, আর তিনি যে কাজ দিয়েছেন তা চালিয়ে যান।",
+    "pointsEn": [
+      "Which duty have I quietly dropped because the thing I prayed for has not come yet?",
+      "When I ask Allah for something, do I also set Him a date in my mind, and what happens to my heart when the date passes?",
+      "Whose good prayer could I say amin to today, and mean it as if it were my own?",
+      "Is there someone I have stopped speaking kindly to about Allah because I decided nothing would change?",
+      "If I knew for certain that my prayer had been heard, what would I do differently tomorrow morning?"
+    ],
+    "pointsBn": [
+      "যা চেয়েছি তা এখনো আসেনি বলে কোন দায়িত্বটা আমি চুপচাপ ছেড়ে দিয়েছি?",
+      "আল্লাহর কাছে কিছু চাওয়ার সময় মনে মনে কি একটা তারিখও ঠিক করে ফেলি? সেই তারিখ পেরিয়ে গেলে আমার অন্তরের কী হয়?",
+      "আজ কার ভালো দুআয় আমি আমীন বলতে পারি, এমনভাবে যেন দুআটা আমার নিজেরই?",
+      "কিছুই বদলাবে না ধরে নিয়ে আমি কি কারও সঙ্গে আল্লাহর কথা নরম করে বলা বন্ধ করে দিয়েছি?",
+      "আমার দুআ শোনা হয়েছে, এ কথা নিশ্চিত জানলে কাল সকালে আমি কোন কাজটা অন্যভাবে করতাম?"
+    ],
+    "lessonEn": "Trust Allah's promise without setting it a date. After you ask, go back to the duty you already had and stay upright in it; how you wait matters too.",
+    "lessonBn": "আল্লাহর ওয়াদায় ভরসা রাখুন, তাতে নিজের তারিখ বসাবেন না। দুআ করে আগের দায়িত্বেই ফিরে যান আর তাতে অবিচল থাকুন। অপেক্ষাটা কেমন করে করছেন, সেটাও বড় কথা।"
   }
 };
 
