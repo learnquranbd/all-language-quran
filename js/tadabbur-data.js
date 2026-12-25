@@ -60893,6 +60893,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Find your way by the lights Allah set out for you, thank Him for them, and let them lead you past themselves to the One who made them.",
     "lessonBn": "আল্লাহ আপনার জন্য যে আলো সাজিয়ে রেখেছেন তা দেখে পথ চিনুন, তার জন্য শুকরিয়া করুন, আর সেই আলো পেরিয়ে তার স্রষ্টার দিকে তাকান।"
+  },
+  "6:142": {
+    "reflectionEn": "Some animals take a load on their backs. Others are small and low to the ground, and give milk, meat and wool. The verse names both, then says: eat of what Allah has provided for you. Straight after comes a warning not to follow the footsteps of Satan. It sounds surprising beside a meal, until you remember whom the surah has been answering: people who fenced off good animals and called the fence religion. Here the step towards him looked like restraint. The verse closes by calling him a clear enemy, and his enmity has been plain since our first father. So I look at what carries me and what covers me today. Do I receive it as a gift? And who taught me to refuse what He gave?",
+    "reflectionBn": "কিছু পশু পিঠে বোঝা তুলে নেয়। কিছু পশু ছোটখাটো, মাটির কাছাকাছি, তারা দেয় দুধ, গোশত আর পশম। আয়াত দুই দলেরই নাম নেয়, তারপর বলে: আল্লাহ তোমাদের যে রিযিক দিয়েছেন তা থেকে খাও। ঠিক পরেই সতর্কবাণী, শয়তানের পদাঙ্ক অনুসরণ করো না। খাবারের পাশে কথাটা শুনতে অবাক লাগে। কিন্তু সূরাটি এতক্ষণ কাদের জবাব দিচ্ছিল, মনে করলেই বোঝা যায়। তারা ভালো ভালো পশুর চারপাশে বেড়া দিয়েছিল, আর সেই বেড়ার নাম দিয়েছিল দ্বীন। শয়তানের দিকে পা বাড়ানোটা এখানে দেখতে ছিল সংযমের মতো। শেষে আয়াত তাকে বলে প্রকাশ্য শত্রু, আর তার শত্রুতা আমাদের আদি পিতার সময় থেকেই স্পষ্ট। তাই আজ তাকিয়ে দেখি, কী আমাকে বয়ে নেয় আর কী আমাকে ঢেকে রাখে। আমি কি একে উপহার বলে গ্রহণ করি? আর তিনি যা দিয়েছেন, তা ফিরিয়ে দিতে আমাকে শেখাল কে?",
+    "pointsEn": [
+      "What carries me through an ordinary day, what covers me at night, and when did I last thank Allah for either?",
+      "Which small, quiet provision do I overlook because a bigger one has my attention?",
+      "Is there something lawful that I treat as forbidden, and can I say where I learned that?",
+      "Have I ever taken a step away from Allah that felt, at the time, like being more careful?",
+      "If Satan calls me only to what harms me, which of my present urges should I question first?"
+    ],
+    "pointsBn": [
+      "সাধারণ একটা দিনে কী আমাকে বয়ে নেয়, রাতে কী আমাকে ঢেকে রাখে? এ দুটির কোনোটির জন্য শেষ কবে আল্লাহর শোকর করেছি?",
+      "বড় কোনো নিয়ামতে চোখ আটকে থাকায় কোন ছোট, নীরব রিযিক আমার নজর এড়িয়ে যায়?",
+      "এমন কোনো হালাল জিনিস কি আছে, যাকে আমি হারামের মতো দেখি? কোথায় তা শিখেছি, বলতে পারব?",
+      "কখনো কি আল্লাহর কাছ থেকে এমনভাবে এক পা সরেছি, যা তখন বাড়তি সাবধানতা বলে মনে হয়েছিল?",
+      "শয়তান যদি কেবল আমার ক্ষতির দিকেই ডাকে, তাহলে এখনকার কোন ইচ্ছাটাকে আমার সবার আগে প্রশ্ন করা উচিত?"
+    ],
+    "lessonEn": "Receive what Allah has provided with thanks, the great gift and the small, and do not let Satan lead you into forbidding in Allah's name what He made lawful.",
+    "lessonBn": "ছোট হোক বা বড়, আল্লাহর দেওয়া রিযিক শোকরের সঙ্গে গ্রহণ করুন। আর তিনি যা হালাল করেছেন, শয়তানের কথায় তাঁরই নামে তা হারাম বানাবেন না।"
   }
 };
 

@@ -11711,6 +11711,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:142": {
+    "sections": [
+      {
+        "h": {
+          "en": "Livestock Joined to the Gardens",
+          "bn": "বাগানের সারিতে গবাদি পশু"
+        },
+        "p": [
+          {
+            "en": "Wa-mina al-an'am: and of the livestock. The verse opens with and, and its first clause has no verb of its own. The commentators supply it from the verse before. In 6:141 Allah is the One who produced gardens, palms and crops, and at-Tabari reads straight on: He produced from the livestock hamulah and farsh, along with what He produced of gardens trellised and untrellised. Ibn Kathir, al-Baghawi and al-Qurtubi complete the sentence the same way. What grows and what grazes stand in a single list, under a single Maker.",
+            "bn": "ওয়া মিনাল আনআম: আর গবাদি পশুর মধ্য থেকে। আয়াত শুরু হয় 'আর' দিয়ে, প্রথম অংশে নিজস্ব কোনো ক্রিয়া নেই। তাফসীরকারেরা ক্রিয়াটি নেন আগের আয়াত থেকে। ৬:১৪১-এ আল্লাহই বাগান, খেজুরগাছ আর ফসল সৃষ্টি করেছেন। তাবারী সেখান থেকে সোজা পড়ে যান: মাচায় তোলা আর মাচা ছাড়া বাগানের সঙ্গে তিনি গবাদি পশু থেকে সৃষ্টি করেছেন হামূলা ও ফারশ। ইবন কাসীর, বাগাভী আর কুরতুবীও বাক্যটা এভাবেই পূর্ণ করেন। যা মাটিতে জন্মায় আর যা মাঠে চরে, সবই একই তালিকায়, একই স্রষ্টার নামে।"
+          },
+          {
+            "en": "An'am is itself a word with a debate behind it. Al-Qurtubi counts three views among the scholars. The first keeps it for camels alone. The second also gives it to camels, but lets cattle and sheep share the name when they are found together with camels. The third, from Ahmad ibn Yahya, covers every animal that Allah has made lawful, and al-Qurtubi calls it the soundest. His evidence is 5:1, which declares the livestock lawful except for what is recited to you.",
+            "bn": "আনআম শব্দটা নিয়েও আলোচনা আছে। কুরতুবী আলিমদের তিনটি মত গোনেন। প্রথম মতে শব্দটি শুধু উটের জন্য। দ্বিতীয় মতেও তা উটেরই নাম, তবে উটের সঙ্গে গরু আর ভেড়া-ছাগল থাকলে সেগুলোও এ নামে পড়ে। তৃতীয় মতটি আহমাদ ইবন ইয়াহইয়ার: আল্লাহ যত প্রাণী হালাল করেছেন, সবই আনআম। কুরতুবীর কাছে এটিই সবচেয়ে সঠিক। তাঁর দলিল ৫:১, যেখানে তোমাদের কাছে যা পড়ে শোনানো হয় তা বাদে গবাদি পশুকে হালাল বলা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hamulah: Whatever Bears the Load",
+          "bn": "হামূলা: যে পশু বোঝা বয়"
+        },
+        "p": [
+          {
+            "en": "Hamulah, says at-Tabari, is so called because it carries. Al-Qurtubi, giving the view of Ibn Mas'ud (RA) and others, explains it as what is able to bear loads and to work. He then reports two ways of setting its range. Some restrict the word to camels. Abu Zayd gives it to anything a clan loads, donkey, mule or camel, whether or not a load is on its back at the time. A change of the first vowel changes the meaning: humulah, both commentators note, means the loads themselves.",
+            "bn": "তাবারী বলেন, হামূলা নামটা এসেছে বহন করা থেকে। কুরতুবী ইবন মাসউদ (রাঃ) ও অন্যদের মত তুলে ধরে অর্থ করেন: যে পশু বোঝা বইতে আর কাজ করতে পারে। শব্দটার পরিধি নিয়ে তিনি দুটি কথা জানান। কেউ কেউ একে উটেই সীমিত রাখেন। আবূ যায়দের মতে গোত্রের লোকেরা যার পিঠেই মাল তোলে, গাধা, খচ্চর বা উট, সবই হামূলা, সে মুহূর্তে পিঠে বোঝা থাকুক বা না থাকুক। প্রথম হরফের স্বর বদলালে অর্থও বদলে যায়। দুই তাফসীরকারই জানান, হুমূলা মানে খোদ বোঝাগুলো।"
+          },
+          {
+            "en": "The form of the word says something too. Al-Qurtubi notes that a word of this pattern, when it names the doer, is the same for male and female, as faruqah is said of a timid man and of a timid woman alike. At-Tabari adds that hamulah is a plural with no singular built from its own letters. So the word does not single out a male, a female or a particular beast. It shows the herd by the work it does for people, and that is how the verse chooses to introduce it.",
+            "bn": "শব্দের গড়নও কিছু বলে। কুরতুবী জানান, এ ছাঁচের শব্দ যখন কর্তাকে বোঝায়, তখন নর আর মাদীর জন্য তা একই থাকে। যেমন ভীরু পুরুষকেও ফারূকা বলা হয়, ভীরু নারীকেও। তাবারী যোগ করেন, হামূলা বহুবচন, আর এর নিজের হরফে গড়া কোনো একবচন নেই। তাই শব্দটা কোনো নর, মাদী বা বিশেষ পশুকে আলাদা করে দেখায় না। দেখায় গোটা পালকে, মানুষের জন্য সে যে কাজ করে সেই পরিচয়ে। আয়াত পশুগুলোকে এভাবেই সামনে আনে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Farsh, by Several Early Accounts",
+          "bn": "ফারশ কারা, নানা বর্ণনায়"
+        },
+        "p": [
+          {
+            "en": "The second word, farsh, is where the early authorities part. In at-Tabari's reports Ibn Mas'ud (RA) says that hamulah are the grown camels and farsh the small ones, and Mujahid likewise says that farsh are the small camels, those that do not carry. Al-Baghawi gives only this reading. As-Sa'di comes close to it, explaining farsh as animals unfit for loading or riding because they are small, such as young camels and the like. On this view a herd is divided by age and strength.",
+            "bn": "দ্বিতীয় শব্দ ফারশ নিয়েই প্রথম যুগের আলিমদের মত আলাদা হয়ে যায়। তাবারীর বর্ণনায় ইবন মাসউদ (রাঃ) বলেন, হামূলা হলো বড় উট, ফারশ ছোটগুলো। মুজাহিদও বলেন, ফারশ ছোট উট, যারা বোঝা বয় না। বাগাভী কেবল এ অর্থই দেন। সা'দীর কথাও এর কাছাকাছি: ফারশ সেসব পশু, ছোট বলে যাদের পিঠে বোঝা তোলা বা চড়া যায় না, যেমন উটের বাচ্চা ইত্যাদি। এ মতে একটা পালই ভাগ হয় বয়স আর শক্তি দিয়ে।"
+          },
+          {
+            "en": "Others divide by kind. Through 'Ali ibn Abi Talhah, Ibn 'Abbas (RA) is reported to say that hamulah is camels, horses, mules, donkeys and everything that is loaded, and farsh is sheep and goats. Ar-Rabi' ibn Anas and Qatadah name camels and cattle against sheep and goats. Ad-Dahhak agrees about the farsh; for the carriers, at-Tabari's report from him has camels, while al-Qurtubi and Ibn Kathir have camels and cattle. As-Suddi joins the two approaches: the carriers are camels, and the farsh are young camels, calves, sheep and goats.",
+            "bn": "অন্যরা ভাগ করেন জাত ধরে। আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) থেকে বর্ণিত: হামূলা হলো উট, ঘোড়া, খচ্চর, গাধা আর যার পিঠেই বোঝা তোলা হয়, ফারশ হলো ভেড়া-ছাগল। রাবী ইবন আনাস আর কাতাদা একদিকে রাখেন উট ও গরু, অন্যদিকে ভেড়া-ছাগল। ফারশ নিয়ে দাহহাক একমত। তবে ভারবাহীর বেলায় তাবারীর বর্ণনায় তাঁর কথা শুধু উট, আর কুরতুবী ও ইবন কাসীরের বর্ণনায় উট ও গরু। সুদ্দী দুই ধারাকে মিলিয়ে দেন: ভারবাহী হলো উট, আর ফারশ হলো উটের বাচ্চা, বাছুর, ভেড়া ও ছাগল।"
+          },
+          {
+            "en": "Two authorities are reported on both sides. Through other chains in at-Tabari, Ibn 'Abbas (RA) says that the farsh are the small camels. From al-Hasan at-Tabari has the small ones among the carriers in one report, and sheep and goats in another. The difference cannot be settled by counting names, and it is not settled here. What the reports share is a broad picture: some animals take the weight of travel and work, and others are too slight for it and serve in other ways.",
+            "bn": "দুজনের কথা দুই দিকেই বর্ণিত। তাবারীর অন্য সূত্রে ইবন আব্বাস (রাঃ) বলেন, ফারশ হলো ছোট উট। হাসানের বেলায় তাবারীর একটি বর্ণনায় ফারশ ভারবাহীদেরই ছোটগুলো, আরেকটিতে ভেড়া-ছাগল। তাই নাম গুনে এ মতভেদের মীমাংসা হয় না, এখানেও তা করা হচ্ছে না। তবে সব বর্ণনায় মোটামুটি একটা ছবি মেলে। কিছু পশু সফর আর কাজের ভার নেয়, কিছু পশু তার তুলনায় ছোটখাটো, তারা কাজে লাগে অন্যভাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Description, Not a Species",
+          "bn": "জাতের নাম নয়, বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari, after listing the reports, steps back from the question of species. What he holds correct is that hamulah is whatever carries among the livestock, because that describes them when they carry and is not a name for them, as camels, horses and mules are names. Since they are called hamulah only for carrying, he says, any of the livestock that carries on its back must be hamulah. Farsh is likewise a description, of what is slight, so that its body is near the ground.",
+            "bn": "সব বর্ণনা সাজিয়ে তাবারী জাতের প্রশ্ন থেকে সরে আসেন। তাঁর মতে সঠিক কথা হলো, গবাদি পশুর যেটাই বোঝা বয় সেটাই হামূলা। কারণ এটি বহন করার সময়কার বর্ণনা, উট, ঘোড়া বা খচ্চরের মতো কোনো নাম নয়। তিনি বলেন, বোঝা বয় বলেই যদি হামূলা নাম হয়, তাহলে গবাদি পশুর যে-ই পিঠে বোঝা নেয় সে-ই হামূলা। ফারশও তেমনি এক বর্ণনা: যে পশু গড়নে হালকা, তাই যার শরীর মাটির কাছাকাছি।"
+          },
+          {
+            "en": "Why that word for them? At-Tabari supposes they are likened, in their even ages and slightness, to the farsh of the land, the level ground that people tread. Al-Qurtubi gives a similar explanation beside Ibn Zayd's view: slight bodies, close to such ground. The Muyassar builds its paraphrase on the contrast: some livestock are fitted for loads by their size and height, like camels, and others, small and near the ground, are not, like cattle and sheep.",
+            "bn": "কিন্তু এ শব্দ কেন? তাবারীর ধারণা, বয়সে সমান আর গড়নে হালকা বলে এদের তুলনা করা হয়েছে জমিনের ফারশের সঙ্গে, অর্থাৎ মানুষ যে সমতল ভূমিতে হাঁটে। কুরতুবী ইবন যায়দের মতের পাশে কাছাকাছি একটা ব্যাখ্যা দেন: হালকা শরীর, এমন ভূমির কাছাকাছি। মুয়াসসারের ভাষ্যও এ তফাতের উপর দাঁড়ানো: কিছু পশু আকারে আর উচ্চতায় বোঝা বওয়ার উপযোগী, যেমন উট। কিছু পশু ছোট, মাটির কাছাকাছি, তারা সে কাজের নয়, যেমন গরু আর ভেড়া-ছাগল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Milk, Meat, Covers and Bedding",
+          "bn": "দুধ, গোশত, চাদর আর বিছানা"
+        },
+        "p": [
+          {
+            "en": "Ibn Zayd turns from size to use. Hamulah is what you ride, he says, and farsh is what you eat and milk: a sheep does not carry, but you eat its meat and make covers and bedding from its wool. Ibn Kathir calls this explanation good and brings three passages in support: 36:71 and 36:72, where some livestock are ridden and some eaten; 16:66 to 16:80, which runs from milk to wool and furnishings; and 40:79 to 40:81, where people ride them, eat of them and find other benefits in them.",
+            "bn": "ইবন যায়দ আকার ছেড়ে কাজের দিকে তাকান। তাঁর কথায়, হামূলা হলো যাতে তোমরা চড়ো, আর ফারশ হলো যা তোমরা খাও ও দোহাও। ভেড়া বোঝা বয় না, কিন্তু তোমরা তার গোশত খাও, তার পশম দিয়ে চাদর আর বিছানা বানাও। ইবন কাসীর এ ব্যাখ্যাকে সুন্দর বলেন আর পক্ষে তিনটি জায়গা দেখান। ৩৬:৭১ ও ৩৬:৭২, যেখানে কিছু পশুতে মানুষ চড়ে, কিছু খায়। ১৬:৬৬ থেকে ১৬:৮০, যেখানে কথা দুধ থেকে পশম আর ঘরের সামগ্রী পর্যন্ত যায়। আর ৪০:৭৯ থেকে ৪০:৮১, যেখানে মানুষ এদের পিঠে চড়ে, এদের থেকে খায়, আরও নানা উপকার পায়।"
+          },
+          {
+            "en": "Ibn Zayd's last word, bedding, is farsh again, and an-Nahhas hears the verse that way. Among the best of what has been said about the pair, in his words, is that hamulah are the animals made subservient and tame for carrying, and farsh is what Allah created of hides and wool to be sat upon and spread out. Al-Qurtubi, who quotes him, shows how widely the word is shared: household furnishings, crops that have spread, open country, and, from al-Asma'i, a scattering, as when it is said that Allah spread them out.",
+            "bn": "ইবন যায়দের শেষ শব্দ, বিছানা, আরবিতে আবার সেই ফারশ। নাহহাস আয়াতটা এ অর্থেই শোনেন। তাঁর ভাষায়, শব্দ দুটি নিয়ে সবচেয়ে সুন্দর কথাগুলোর মধ্যে আছে এটি: হামূলা হলো বোঝা বওয়ার জন্য বশ করা, পোষ মানানো পশু। আর ফারশ হলো চামড়া ও পশমের যা কিছু আল্লাহ সৃষ্টি করেছেন, যার উপর বসা হয়, যা বিছানো হয়। কথাটি উদ্ধৃত করে কুরতুবী দেখান, শব্দটা কত অর্থে চলে: ঘরের বিছানাপত্র, ছড়িয়ে পড়া ফসল, খোলা প্রান্তর। আসমাঈ থেকে আরেকটি অর্থ আসে, ছড়িয়ে দেওয়া, যেমন বলা হয় আল্লাহ এদের ছড়িয়ে দিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Unequal Loads, Equal Permission",
+          "bn": "বোঝা আলাদা, অনুমতি সমান"
+        },
+        "p": [
+          {
+            "en": "Kulu mimma razaqakumu Allah: eat of what Allah has provided for you. As-Sa'di shows how the command grows out of the words before it. For carrying and riding, he says, livestock fall into these two divisions. For eating and every kind of use, all of them are eaten and all of them bring benefit, and that is why Allah said: eat. Strength divides the herd and provision joins it again. An animal too small to bear a saddle is still counted among the gifts.",
+            "bn": "কুলূ মিম্মা রাযাকাকুমুল্লাহ: আল্লাহ তোমাদের যে রিযিক দিয়েছেন তা থেকে খাও। আগের শব্দগুলো থেকেই যে এ আদেশ বেরিয়ে আসে, সা'দী তা দেখিয়ে দেন। তিনি বলেন, বোঝা বওয়া আর চড়ার দিক থেকে গবাদি পশু এই দুই ভাগে পড়ে। কিন্তু খাওয়া আর নানা রকম ব্যবহারের দিক থেকে সবগুলোই খাওয়া যায়, সবগুলো থেকেই উপকার মেলে। এ কারণেই আল্লাহ বলেছেন: খাও। শক্তি পালকে ভাগ করে, রিযিক তাকে আবার এক করে। যে পশুর পিঠে গদি চাপানো যায় না, সেও দানের তালিকায় আছে।"
+          },
+          {
+            "en": "How much does the phrase cover? The Muyassar keeps it to the animals: eat of what Allah has permitted and given you of this livestock. At-Tabari and Ibn Kathir open it wider, to fruits, crops and livestock together, so that it looks back over 6:141 as well. Ibn Kathir's reason is short: Allah created all of them and made them provision for you. At-Tabari hears the command as addressed to the believers, and sets it against the division of 6:136, where a share was marked off for Allah and another for their partners.",
+            "bn": "কথাটার আওতা কতটুকু? মুয়াসসার একে পশুর মধ্যেই রাখেন: এই গবাদি পশু থেকে আল্লাহ যা হালাল করেছেন আর তোমাদের দিয়েছেন, তা খাও। তাবারী ও ইবন কাসীর পরিধি বাড়ান। ফল, ফসল, গবাদি পশু সবই এতে পড়ে, ফলে ৬:১৪১-এর কথাও এর ভেতরে চলে আসে। ইবন কাসীরের কারণ সংক্ষিপ্ত: এ সবই আল্লাহ সৃষ্টি করেছেন আর তোমাদের জন্য রিযিক বানিয়েছেন। তাবারীর মতে আদেশটি মুমিনদের উদ্দেশে। এর বিপরীতে তিনি রাখেন ৬:১৩৬-এর সেই ভাগাভাগি, যেখানে একটা অংশ রাখা হতো আল্লাহর জন্য, আরেকটা তাদের শরীকদের জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Forbidding as a Way of Following",
+          "bn": "হারাম বানানোও এক অনুসরণ"
+        },
+        "p": [
+          {
+            "en": "Wa-la tattabi'u khutuwati ash-shaytan: and do not follow the footsteps of Satan. A reader may expect the phrase to warn against indulgence. Here the commentators point to a refusal. Al-Baghawi says: do not take his road and his traces in forbidding crops and livestock. At-Tabari says: do not follow them as those did who marked out the bahirah and set the sa'ibah loose, so that you forbid yourselves the good provision they forbade, and by that obey Satan and disobey the Most Merciful. The reflections on 6:138 and 6:143 tell more of those customs.",
+            "bn": "ওয়ালা তাত্তাবিঊ খুতুওয়াতিশ শাইতান: আর শয়তানের পদাঙ্ক অনুসরণ করো না। পাঠকের মনে হতে পারে, এখানে ভোগবিলাস থেকে সাবধান করা হচ্ছে। তাফসীরকারেরা কিন্তু দেখান উল্টো দিক, ফিরিয়ে দেওয়া। বাগাভী বলেন, ফসল আর গবাদি পশু হারাম করতে গিয়ে তার পথ আর তার চিহ্ন ধরে চলো না। তাবারী বলেন, যারা বাহীরা চিহ্নিত করত আর সাইবা ছেড়ে দিত, তাদের মতো এ পথে চলো না। তাহলে তারা যে ভালো রিযিক হারাম করেছিল, তোমরাও তা নিজেদের উপর হারাম করে বসবে, আর তাতে শয়তানের কথা মানা হবে, দয়াময় আল্লাহর নাফরমানি হবে। সেসব প্রথার কথা আরও আছে ৬:১৩৮ ও ৬:১৪৩-এর আলোচনায়।"
+          },
+          {
+            "en": "As-Sa'di words it so that it reaches past any single custom: Satan's ways and deeds, among them that you forbid part of what Allah has provided for you. Ibn Kathir adds what made it grave: they forbade it as an invention against Allah. Ibn Zayd, in at-Tabari's report, turns the phrase into a question of obedience: do not follow obedience to him, for these are sins on your side, and obedience to the wicked enemy. The image of the footsteps itself is opened in the reflections that begin at 2:168 and 2:208.",
+            "bn": "সা'দীর ভাষা কোনো বিশেষ প্রথায় আটকে থাকে না: শয়তানের পথ ও কাজকর্ম, যার মধ্যে এটাও পড়ে যে আল্লাহর দেওয়া রিযিকের কিছু অংশ তোমরা হারাম করে নাও। ব্যাপারটা কেন এত গুরুতর, ইবন কাসীর তা যোগ করেন: তারা এসব হারাম করেছিল আল্লাহর নামে মিথ্যা বানিয়ে। তাবারীর বর্ণনায় ইবন যায়দের কাছে কথাটা আনুগত্যের: তার আনুগত্যের পেছনে যেয়ো না। এগুলো তোমাদের জন্য গুনাহ, আর ওই দুষ্ট শত্রুর জন্য আনুগত্য। পদাঙ্কের ছবিটি খুলে বলা হয়েছে ২:১৬৮ ও ২:২০৮ থেকে শুরু হওয়া আলোচনায়।"
+          },
+          {
+            "en": "The verse answers the idolaters of its own time, over rules they had made for their flocks and fields and then ascribed to Allah. It licenses nothing against any living person or community. Nor does it list which animals may be eaten; the surah comes to that question in 6:145. None of the commentaries read here attaches a saying of the Prophet ﷺ to this verse, so none is quoted.",
+            "bn": "আয়াতটি জবাব দেয় নিজের সময়ের মুশরিকদের। পশু আর ফসল নিয়ে তারা নিজেরা নিয়ম বানিয়েছিল, তারপর তা আল্লাহর নামে চালিয়েছিল। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। কোন কোন পশু খাওয়া যাবে, সে তালিকাও এখানে নেই। সূরা সে প্রশ্নে আসে ৬:১৪৫-এ। এখানে যেসব তাফসীর পড়া হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস জোড়েনি, তাই কোনো হাদীস আনা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Enmity Already Shown",
+          "bn": "যে শত্রুতা আগেই প্রকাশ পেয়েছে"
+        },
+        "p": [
+          {
+            "en": "Innahu lakum 'aduwwun mubin: he is to you a clear enemy. The commentators hear mubin from two sides. For Ibn Kathir and the Muyassar it describes the enmity, plain and open to view. At-Tabari takes it as something Satan did: he has made his enmity plain to you by declaring hostility to your father, that is Adam (AS), deceiving him out of envy and aggression until he had him put out of the Garden by his plot. The blame in that sentence rests on the deceiver.",
+            "bn": "ইন্নাহূ লাকুম আদুওউম মুবীন: সে তোমাদের প্রকাশ্য শত্রু। মুবীন শব্দটাকে তাফসীরকারেরা দুই দিক থেকে শোনেন। ইবন কাসীর ও মুয়াসসারের কাছে এটি শত্রুতার বর্ণনা, যে শত্রুতা স্পষ্ট, চোখের সামনে। তাবারীর কাছে এটি শয়তানের করা একটা কাজ। সে নিজেই তোমাদের সামনে নিজের শত্রুতা স্পষ্ট করে দিয়েছে। তোমাদের পিতা, অর্থাৎ আদম (আঃ)-এর সঙ্গে সে প্রকাশ্যে শত্রুতা করেছে, হিংসা আর বিদ্বেষে তাঁকে ধোঁকা দিয়েছে, শেষে নিজের চক্রান্তে তাঁকে জান্নাত থেকে বের করিয়েছে। এ বাক্যে দোষ পুরোটাই ধোঁকাবাজের।"
+          },
+          {
+            "en": "At-Tabari also says what this enemy is after: he wants your ruin, and wants to turn you from the path of your Lord. As-Sa'di draws the practical conclusion, that he commands you only to what holds harm for you and everlasting misery. Read straight after the command to eat, that gives a way to test any urge to refuse a lawful gift. Ibn Kathir sets three other verses beside these words, 35:6, 7:27 and 18:50, and says there are many more. Each of the three has its own reflection.",
+            "bn": "এ শত্রু কী চায়, তাবারী সেটাও বলেন: সে চায় তোমাদের ধ্বংস, আর চায় তোমাদের রবের পথ থেকে তোমাদের ফিরিয়ে দিতে। সা'দী এখান থেকে কাজের কথাটা বের করেন। সে তোমাদের কেবল সেদিকেই ডাকে, যেখানে আছে তোমাদের ক্ষতি আর চিরকালের দুর্ভাগ্য। খাওয়ার আদেশের ঠিক পরে পড়লে এতে একটা যাচাইয়ের পথ মেলে: হালাল কোনো দান ফিরিয়ে দেওয়ার ইচ্ছা জাগলে তাকে পরখ করা যায়। ইবন কাসীর এ কথার পাশে আরও তিনটি আয়াত রাখেন, ৩৫:৬, ৭:২৭ ও ১৮:৫০, আর বলেন এমন আয়াত অনেক। তিনটিরই আলাদা আলোচনা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Carries Me, What Covers Me",
+          "bn": "কী আমাকে বয়, কী ঢাকে"
+        },
+        "p": [
+          {
+            "en": "Few readers load a camel now, yet the two words still sort out a day. Something carries us to work and brings our goods to us, and something soft lies under us when we sleep. Ma'arif al-Qur'an, on this passage, says that it was Allah who bestowed these things, who made the animals work for people, and who made them lawful. The duty it draws is to remember His right, and to be grateful to Him whenever we benefit from His blessings. The great gift and the slight both belong in that thanks.",
+            "bn": "আজ খুব কম পাঠকই উটের পিঠে মাল তোলেন। তবু এই দুটি শব্দ দিয়ে এখনো একটা দিনকে সাজিয়ে দেখা যায়। কিছু আমাদের কাজে নিয়ে যায়, আমাদের জিনিসপত্র এনে দেয়। আর ঘুমের সময় নরম কিছু থাকে শরীরের নিচে। এ অংশের আলোচনায় মাআরিফুল কুরআন বলে, এসব আল্লাহরই দান। তিনিই পশুগুলোকে মানুষের কাজে লাগিয়েছেন, তিনিই এগুলো হালাল করেছেন। তাই দায়িত্ব হলো তাঁর হক মনে রাখা, আর তাঁর নিয়ামত থেকে যখনই উপকার পাই তখনই শোকর করা। বড় দান আর ছোট দান, দুটোই সে শোকরে জায়গা পায়।"
+          },
+          {
+            "en": "The other half of the verse guards the first. A person may leave a lawful thing for reasons of their own, and this verse does not take those up. Its concern is the moment when leaving it is called Allah's rule, with no word from Him behind it. Before taking that step, it is worth asking whose road it lies on. The enemy has already shown what he wants for those who walk behind him. The One who provided has shown what He wants too: He said, eat.",
+            "bn": "আয়াতের বাকি অর্ধেক প্রথম অর্ধেকের পাহারাদার। কেউ নিজের কোনো কারণে হালাল জিনিস ছেড়ে দিতে পারে, সে প্রসঙ্গ এখানে নয়। এ আয়াতের চিন্তা সেই মুহূর্ত নিয়ে, যখন ছেড়ে দেওয়াটাকে আল্লাহর বিধান বলা হয়, অথচ পেছনে তাঁর কোনো কথা নেই। সে পা বাড়ানোর আগে একটা প্রশ্ন করা ভালো: এ পথ কার? যারা পেছনে পেছনে হাঁটে তাদের জন্য শত্রু কী চায়, তা সে আগেই দেখিয়ে দিয়েছে। আর রিযিক যিনি দিয়েছেন, তিনি কী চান তা-ও তিনি জানিয়ে দিয়েছেন। তিনি বলেছেন, খাও।"
+          }
+        ]
+      }
+    ]
+  },
   "6:143": {
     "sections": [
       {
