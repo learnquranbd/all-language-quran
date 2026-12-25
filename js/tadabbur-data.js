@@ -60773,6 +60773,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Take what is lawful and good as Allah's gift, and let your faith in Him guard the meal: do not forbid what He allowed, and do not allow what He forbade.",
     "lessonBn": "হালাল ও পবিত্র জিনিস আল্লাহর দান হিসেবে গ্রহণ করুন, আর ঈমানকে খাবারের পাহারাদার বানান: তিনি যা হালাল করেছেন তা হারাম করবেন না, যা হারাম করেছেন তা হালাল করবেন না।"
+  },
+  "5:115": {
+    "reflectionEn": "They had asked for a table from heaven, and their prophet had carried the request to Allah. The answer is yes, and in the same breath it sets a term: whoever disbelieves after this will meet a punishment given to no one else. The gift and the warning arrive together. No one is named; the word is whoever. I notice how often I pray for certainty, as if being sure would settle everything, and forget that being sure also takes away my excuse. What I have been shown, I will be asked about. So before I ask for one more sign, I can go back to the answers I have already had, and look at what I did with them once they came.",
+    "reflectionBn": "তারা আসমান থেকে একটা দস্তরখান চেয়েছিল। তাদের নবী সেই আবদার আল্লাহর দরবারে তুলেছিলেন। জবাব এল, হ্যাঁ। আর সেই জবাবের সঙ্গেই এল শর্ত: এরপর যে কুফরি করবে, তার শাস্তি হবে এমন, যা আর কাউকে দেওয়া হয় না। দান আর সতর্কবাণী এসেছে হাত ধরাধরি করে। কারও নাম নেওয়া হয়নি, বলা হয়েছে শুধু 'যে'। আমি কত দোয়ায় মনের নিশ্চয়তা চাই, যেন নিশ্চিত হলেই সব মিটে যাবে। ভুলে যাই, নিশ্চিত হয়ে গেলে অজুহাতও আর থাকে না। যা আমাকে দেখানো হয়েছে, তার হিসাব আমাকে দিতে হবে। তাই আরেকটা নিদর্শন চাওয়ার আগে পুরোনো জবাবগুলোর কাছে একবার ফিরে যাই। দেখি, সেগুলো পাওয়ার পর আমি কী করেছি।",
+    "pointsEn": [
+      "Which prayer of mine was clearly answered, and what changed in me after the answer came?",
+      "What do I now know well enough that I can no longer say I was not sure?",
+      "Am I waiting for one more proof before I obey something that is already plain to me?",
+      "When I read of people who were warned, do I look for someone else to fit the warning, or do I check myself?",
+      "Which gift in my life would I hold differently if I remembered that I will be asked about it?"
+    ],
+    "pointsBn": [
+      "আমার কোন দোয়া স্পষ্টভাবে কবুল হয়েছে, আর কবুল হওয়ার পর আমার ভেতরে কী বদলেছে?",
+      "কোন কথাটা আমি এখন এত ভালো করে জানি যে 'নিশ্চিত ছিলাম না' বলার আর উপায় নেই?",
+      "যা আমার কাছে আগেই পরিষ্কার, তা মানতে কি আমি আরও একটা প্রমাণের অপেক্ষায় বসে আছি?",
+      "যাদের সতর্ক করা হয়েছিল তাদের কথা পড়লে আমি কি সতর্কবাণীটা অন্য কারও গায়ে বসাই, নাকি নিজেকে মিলিয়ে দেখি?",
+      "জীবনের কোন নিয়ামতের হিসাব দিতে হবে মনে রাখলে আমি সেটাকে অন্যভাবে আগলে রাখতাম?"
+    ],
+    "lessonEn": "When Allah grants what you asked and makes a truth plain to you, hold on to it: what you do after the gift is what you will answer for.",
+    "lessonBn": "আল্লাহ যখন আপনার চাওয়া পূরণ করেন আর কোনো সত্য পরিষ্কার করে দেন, তখন তা আঁকড়ে ধরুন। পাওয়ার পর আপনি কী করলেন, হিসাব হবে তারই।"
   }
 };
 

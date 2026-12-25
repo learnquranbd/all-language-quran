@@ -10591,6 +10591,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "5:115": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Yes That Carries Terms",
+          "bn": "হ্যাঁ, তবে শর্তসহ"
+        },
+        "p": [
+          {
+            "en": "Seventeen Arabic words close the story of the table. The disciples asked in 5:112, gave their reasons in 5:113, and Isa (AS) prayed in 5:114. Now Allah speaks: inni munazziluha 'alaykum, I am sending it down to you. Al-Qurtubi calls this a promise from Allah that answers the request of Isa, just as the request of Isa had answered the disciples. At-Tabari hears it as Allah's reply to the people themselves, about what they had asked their prophet to ask of his Lord.",
+            "bn": "সতেরোটি আরবি শব্দে দস্তরখানের ঘটনা শেষ হয়। হাওয়ারীরা চেয়েছিল ৫:১১২ আয়াতে, কারণ জানিয়েছিল ৫:১১৩ আয়াতে, আর ঈসা (আঃ) দোয়া করেছিলেন ৫:১১৪ আয়াতে। এবার আল্লাহ বলছেন: ইন্নী মুনাযযিলুহা আলাইকুম, আমি তা তোমাদের কাছে নামাচ্ছি। কুরতুবী একে বলেন আল্লাহর ওয়াদা। হাওয়ারীদের আবদারে সাড়া দিয়ে ঈসা চেয়েছিলেন, আর ঈসার চাওয়ায় সাড়া দিয়ে এল এই ওয়াদা। তাবারীর কাছে এ জবাব খোদ লোকগুলোর উদ্দেশে, তারা নবীকে তাঁর রবের কাছে যা চাইতে বলেছিল তার উত্তর।"
+          },
+          {
+            "en": "The promise and the warning stand side by side, joined by the small word fa: so whoever disbelieves afterwards. At-Tabari fills out the promise in the same voice: I am sending it down to you, O disciples, and feeding you with it. The verse sets no condition before the gift. The condition begins after it, with ba'du, afterwards. Read in order, the verse gives first and warns second, and what it warns against is not the asking but the denying. The asking had its own answer in 5:112, where Isa (AS) told them to fear Allah.",
+            "bn": "ওয়াদা আর সতর্কবাণী দাঁড়িয়ে আছে পাশাপাশি, মাঝে শুধু ছোট্ট একটা 'ফা': সুতরাং এরপর যে কুফরি করবে। তাবারী একই সুরে ওয়াদাটা খুলে বলেন: হে হাওয়ারীরা, আমি তা তোমাদের কাছে নামাচ্ছি, আর তা থেকে তোমাদের খাওয়াচ্ছি। দানের আগে আয়াত কোনো শর্ত রাখেনি। শর্ত শুরু হয় দানের পরে, বা'দু শব্দে, অর্থাৎ 'এরপর'। আয়াতটি তাই আগে দেয়, পরে সতর্ক করে। আর সতর্ক করে অস্বীকার করা নিয়ে, চাওয়া নিয়ে নয়। চাওয়ার জবাব ৫:১১২ আয়াতেই এসে গেছে, যেখানে ঈসা (আঃ) তাদের আল্লাহকে ভয় করতে বলেছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Once, or Time After Time",
+          "bn": "একবার, নাকি বারে বারে"
+        },
+        "p": [
+          {
+            "en": "The word for sending is recited in two ways. Al-Baghawi reports that the people of Madinah, Ibn Amir and Asim read munazziluha, with the doubled letter, because the table came down many times, and this form of the verb points to something repeated, time after time. The others read munziluha, without the doubling, because of the words of the prayer, anzil 'alayna, send down upon us. Both readings carry the same promise. They differ in what the word hints about how the gift would come.",
+            "bn": "'নামানো' শব্দটি দুই কিরাআতে পড়া হয়। বাগাভী জানান, মদীনার কারীরা, ইবন আমির ও আসিম পড়েন মুনাযযিলুহা, তাশদীদ দিয়ে। কারণ দস্তরখান নেমেছিল বহুবার, আর ক্রিয়ার এই রূপ বারবার ঘটা বোঝায়। বাকিরা পড়েন মুনযিলুহা, তাশদীদ ছাড়া। তাঁদের ভিত্তি দোয়ার শব্দ আনযিল আলাইনা, আমাদের উপর নামিয়ে দাও। ওয়াদা দুই কিরাআতেই এক। তফাত শুধু এটুকু যে, দানটা কীভাবে আসবে সে ব্যাপারে শব্দটি কী ইশারা দেয়।"
+          },
+          {
+            "en": "Each reason looks in its own direction. The first looks forward, to reports of what followed; al-Baghawi also relays from Qatada that the table used to come down to them morning and evening, wherever they were, like the manna and the quails for the Children of Israel. The second looks back, to the prayer: Isa (AS) had said anzil, and the answer returns his own verb to him.",
+            "bn": "দুই যুক্তির চোখ দুই দিকে। প্রথমটি তাকায় সামনে, পরে কী ঘটেছিল সেই বর্ণনার দিকে। বাগাভী কাতাদার কথাও আনেন: দস্তরখান তাদের কাছে নামত সকাল-সন্ধ্যা, তারা যেখানেই থাকুক, যেমন বনী ইসরাঈলের জন্য নামত মান্না ও সালওয়া। দ্বিতীয়টি তাকায় পেছনে, দোয়ার দিকে। ঈসা (আঃ) বলেছিলেন আনযিল, আর জবাবে তাঁর নিজের ক্রিয়াটিই ফিরে এল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Promised, Threatened, Then Silence",
+          "bn": "ওয়াদা, হুঁশিয়ারি, তারপর নীরবতা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di notices something the verse does not say. Allah promised that He would send the table down, he writes, and warned them with this threat if they disbelieved, and He did not mention that He sent it. So it is possible that He did not send it, because they did not choose it; in support he notes that the Gospel now in circulation does not mention it. It is also possible that it came down as Allah promised, and Allah does not break His promise.",
+            "bn": "আয়াত যে কথাটা বলেনি, সা'দী সেটা খেয়াল করেন। তিনি লেখেন, আল্লাহ দস্তরখান নামানোর ওয়াদা দিয়েছেন, কুফরি করলে এই শাস্তির হুঁশিয়ারিও দিয়েছেন, কিন্তু নামিয়েছেন কি না তা উল্লেখ করেননি। তাই হতে পারে তিনি নামাননি, কারণ তারা তা বেছে নেয়নি। এর পক্ষে তিনি বলেন, এখন প্রচলিত ইঞ্জিলে এর উল্লেখ নেই। আবার এও হতে পারে যে আল্লাহর ওয়াদামতো তা নেমেছিল, আর আল্লাহ ওয়াদা ভঙ্গ করেন না।"
+          },
+          {
+            "en": "If it did come, why is it missing there? As-Sa'di offers two answers. It may be part of what they were reminded of and forgot, a phrase that recalls 5:14, though that link is this article's own. Or it was never mentioned in the Gospel at all, but was passed down among them, later generations receiving it from earlier ones, and Allah let that suffice. For this he points to their own words in 5:113, that they would be among its witnesses. Then he lays the matter down: Allah knows best what truly happened.",
+            "bn": "নেমে থাকলে সেখানে তার উল্লেখ নেই কেন? সা'দী দুটি জবাব দেন। হতে পারে, যে অংশ তাদের মনে করিয়ে দেওয়া হয়েছিল আর তারা ভুলে গেছে, এটা তারই মধ্যে পড়ে। কথাটা ৫:১৪ আয়াত মনে করিয়ে দেয়, তবে যোগসূত্রটা এই লেখার নিজের। অথবা ইঞ্জিলে এর উল্লেখ কখনো ছিলই না। ঘটনাটা তাদের মধ্যে মুখে মুখে চলে এসেছে, পরের লোকেরা শুনেছে আগের লোকদের কাছে, আর আল্লাহ সেটুকুই যথেষ্ট রেখেছেন। এর পক্ষে তিনি আনেন ৫:১১৩ আয়াতে তাদের নিজেদের কথা: আমরা এর সাক্ষী হব। তারপর তিনি থেমে যান: আসলে কী ঘটেছিল, আল্লাহই ভালো জানেন।"
+          },
+          {
+            "en": "Others speak more firmly. The Muyassar says that the table came down as Allah had promised, and al-Qurtubi argues that the promise itself makes its coming certain, since Allah's promise is true. The early voices who held that nothing came down, and the replies given to them, are set out in the article on 5:114 and are not repeated here.",
+            "bn": "অন্যরা কথা বলেন আরও জোর দিয়ে। মুয়াসসার বলে, আল্লাহর ওয়াদামতো দস্তরখান নেমেছিল। কুরতুবীর যুক্তি, এই ওয়াদাই প্রমাণ করে যে তা নেমেছে, কারণ আল্লাহর ওয়াদা সত্য। প্রথম যুগের যাঁরা বলতেন কিছুই নামেনি, তাঁদের কথা আর তার জবাব আছে ৫:১১৪ আয়াতের আলোচনায়, এখানে তা আর আনা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Whoever Without a Name",
+          "bn": "নাম নেই, আছে শুধু 'যে'"
+        },
+        "p": [
+          {
+            "en": "The warning names no one: fa-man yakfur ba'du minkum, whoever disbelieves afterwards from among you. The verse does not say that anyone did. On who is addressed, the commentators differ slightly. At-Tabari takes the you as the disciples, who were promised the food. Ibn Kathir words it as speech to the prophet, whoever of your community, O Isa, which widens the circle to the people he was sent to. Neither supplies a name.",
+            "bn": "সতর্কবাণীতে কারও নাম নেই: ফামাই ইয়াকফুর বা'দু মিনকুম, এরপর তোমাদের মধ্যে যে কুফরি করবে। কেউ তা করেছিল, এমন কথা আয়াত বলে না। কাকে বলা হচ্ছে, এ নিয়ে মুফাসসিরদের মধ্যে সামান্য পার্থক্য আছে। তাবারীর কাছে 'তোমরা' মানে হাওয়ারীরা, যাদের খাবারের ওয়াদা দেওয়া হলো। ইবন কাসীর কথাটা সাজান নবীকে সম্বোধন করে: হে ঈসা, তোমার উম্মতের মধ্যে যে। এতে বৃত্তটা বড় হয়ে যায়, যাদের কাছে তিনি প্রেরিত তারা সবাই এর ভেতরে আসে। তবে দুজনের কেউই কোনো নাম বলেন না।"
+          },
+          {
+            "en": "What would that disbelief be? For at-Tabari it is to deny, after the table has come down and they have been fed from it, My message to him, to reject the prophethood of My prophet Isa, and to go against what I commanded and forbade. The Muyassar names Allah's oneness and the prophethood of Isa (AS) as what is denied. Ibn Kathir keeps to the sign: whoever denies it and stubbornly sets himself against it. The refusal may fall on the message, the messenger or the proof that confirmed him.",
+            "bn": "সেই কুফরিটা কী? তাবারীর ব্যাখ্যায়, দস্তরখান নামার পর, তা থেকে খাওয়ানোর পরও যে তার কাছে পাঠানো আমার বার্তা অস্বীকার করে, আমার নবী ঈসার নবুওয়াত মানে না, আর আমার আদেশ-নিষেধের বিরুদ্ধে যায়। মুয়াসসার বলে, অস্বীকার করা হয় আল্লাহর একত্ব আর ঈসা (আঃ)-এর নবুওয়াত। ইবন কাসীর থাকেন নিদর্শনটির কাছেই: যে একে মিথ্যা বলে আর জেদ করে এর বিরুদ্ধে দাঁড়ায়। প্রত্যাখ্যান তাই হতে পারে বার্তাকে, বার্তাবাহককে, কিংবা যে প্রমাণ তাঁকে সত্য বলে দেখাল সেটাকে।"
+          },
+          {
+            "en": "The weight rests on afterwards. As-Suddi, in at-Tabari, explains it as after the table has come to him. As-Sa'di gives the reason for the severity: such a person witnessed the dazzling sign and disbelieved out of stubbornness and wrongdoing, and so deserved the painful punishment. On this reading the verse is not speaking of someone who never understood. It speaks of someone who saw. A link of this article's own: in 5:113 they had asked for hearts at rest; here they learn what that rest would ask of them.",
+            "bn": "পুরো ভার গিয়ে পড়ে 'এরপর' কথাটার উপর। তাবারীর বর্ণনায় সুদ্দী এর অর্থ করেন: তার কাছে দস্তরখান এসে যাওয়ার পর। শাস্তি এত কঠিন কেন, সা'দী তার কারণ বলেন। সে চোখ-ধাঁধানো নিদর্শনটি নিজে দেখেছে, তারপরও জেদ আর জুলুমের বশে কুফরি করেছে, তাই যন্ত্রণাদায়ক শাস্তি তার পাওনা হয়েছে। এ ব্যাখ্যায় কথাটা এমন কারও ব্যাপারে নয় যে কখনো বোঝেইনি। কথাটা তার ব্যাপারে, যে দেখেছে। এই লেখার নিজের একটা যোগসূত্র: ৫:১১৩ আয়াতে তারা মনের প্রশান্তি চেয়েছিল। এখানে তারা জানল, সেই প্রশান্তি তাদের কাছে কী দাবি করবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Punishment of Its Own Kind",
+          "bn": "এমন শাস্তি, যার জুড়ি নেই"
+        },
+        "p": [
+          {
+            "en": "The threat says its verb twice: u'adhdhibuhu 'adhaban la u'adhdhibuhu ahadan, I will punish him with a punishment that I give to no one. Al-Baghawi explains 'adhaban as a kind of punishment, which suggests that what sets it apart is its kind and not only its degree. The Muyassar calls it severe. The verse itself does not describe it, and does not say whether it falls in this life or the next. It says only that no one in the worlds is given the like.",
+            "bn": "হুঁশিয়ারিতে একই ক্রিয়া এসেছে দুবার: উআযযিবুহু আযাবাল লা উআযযিবুহু আহাদা, আমি তাকে এমন শাস্তি দেব, যা আর কাউকে দিই না। বাগাভী 'আযাবান' শব্দের অর্থ করেন এক ধরনের শাস্তি। এতে ইঙ্গিত মেলে, এ শাস্তি আলাদা শুধু মাত্রায় নয়, ধরনেও। মুয়াসসার একে বলে কঠিন শাস্তি। আয়াত নিজে এর কোনো বিবরণ দেয় না। এ শাস্তি দুনিয়ায় না আখিরাতে, তাও বলে না। শুধু বলে, জগতের আর কেউ এর মতো শাস্তি পায় না।"
+          },
+          {
+            "en": "No one of the worlds, but which worlds? At-Tabari answers, the worlds of his time; al-Baghawi says the same, and Ibn Kathir says, the worlds of your time. On this reading the comparison is with the people living then. As-Suddi, whose words at-Tabari records after his own, sets no such limit: a punishment that I give to none of the worlds other than the people of the table. The first reading leaves room for others, in other ages, to be punished as severely. The second leaves none.",
+            "bn": "জগতের আর কেউ নয়, কিন্তু কোন জগৎ? তাবারীর জবাব, তার সময়ের জগৎ। বাগাভীও তাই বলেন, আর ইবন কাসীর বলেন, তোমাদের সময়ের জগৎ। এ ব্যাখ্যায় তুলনাটা সে যুগের মানুষের সঙ্গে। তাবারী নিজের কথার পরে সুদ্দীর কথা আনেন, আর সেখানে এমন কোনো সীমা নেই: এমন শাস্তি, যা দস্তরখানের লোকেরা ছাড়া জগতের আর কাউকে দিই না। প্রথম ব্যাখ্যায় অন্য যুগে অন্য কারও একই রকম কঠিন শাস্তি পাওয়ার অবকাশ থাকে। দ্বিতীয়টিতে থাকে না।"
+          },
+          {
+            "en": "Ibn Kathir then sets 40:46, on the people of Pharaoh, and 4:145, on the hypocrites, beside this verse. He adds a saying of Abdullah ibn Amr (RA), which at-Tabari transmits with his own chain, counting both groups, together with those of the people of the table who disbelieved, as the most severely punished. It is a Companion's saying and not a hadith of the Prophet ﷺ. The article on 4:145 discusses it as al-Qurtubi gives it, under the name of Ibn Umar (RA).",
+            "bn": "ইবন কাসীর এরপর এ আয়াতের পাশে রাখেন ফিরআউনের লোকদের নিয়ে ৪০:৪৬ আর মুনাফিকদের নিয়ে ৪:১৪৫। সঙ্গে আনেন আবদুল্লাহ ইবন আমর (রাঃ)-এর একটি উক্তি, যা তাবারী নিজের সনদে বর্ণনা করেন। সেখানে ওই দুই দলের সঙ্গে দস্তরখানের লোকদের মধ্যে যারা কুফরি করেছে, তাদেরও সবচেয়ে কঠিন শাস্তিপ্রাপ্তদের মধ্যে গোনা হয়েছে। এটি একজন সাহাবীর কথা, নবী ﷺ-এর হাদীস নয়। ৪:১৪৫ আয়াতের আলোচনায় উক্তিটি আছে কুরতুবীর বর্ণনামতো, ইবন উমর (রাঃ)-এর নামে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "As It Has Reached Us",
+          "bn": "আমাদের কাছে যেমন পৌঁছেছে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari goes further than the verse does. The people did this, he writes, denying after it had come down, as was mentioned to us; and they were punished, as has reached us, by being transformed. From Qatada he gives a shorter report on the same subject, again opening with it was mentioned to us. Al-Baghawi and al-Qurtubi speak of a transformation too. They are mentioned here and no more. At-Tabari's small phrases matter: he is passing on what came down to him, and he says so. The verse itself speaks of no denial that took place, and of no transformation.",
+            "bn": "তাবারী আয়াতের চেয়ে এগিয়ে যান। তিনি লেখেন, লোকেরা তা-ই করেছিল, নামার পরও অস্বীকার করেছিল, যেমনটা আমাদের কাছে বলা হয়েছে। আর তাদের শাস্তি হয়েছিল রূপান্তর, যেমনটা আমাদের কাছে পৌঁছেছে। কাতাদা থেকে তিনি একই বিষয়ে আরও ছোট একটি বর্ণনা আনেন, সেটাও শুরু হয় 'আমাদের কাছে বলা হয়েছে' দিয়ে। বাগাভী ও কুরতুবীও রূপান্তরের কথা বলেন। এসব বর্ণনা এখানে শুধু উল্লেখ করা হলো, তার বেশি নয়। তবে তাবারীর এই ছোট ছোট কথার দাম আছে। তাঁর কাছে যা পৌঁছেছে তিনি তা-ই পৌঁছে দিচ্ছেন, আর সেটা বলেও দিচ্ছেন। আয়াতে কিন্তু কারও অস্বীকার করে ফেলার কথা নেই, রূপান্তরের কথাও নেই।"
+          },
+          {
+            "en": "Ibn Kathir also takes from at-Tabari an account in the words of Ammar ibn Yasir (RA) himself, told to a man the chain leaves unnamed, who had prayed beside him. Ammar spoke of terms that were set for the people of the table and then broken. Then he turned to his listener's own people and warned them about hoarding gold and silver. That is also the subject of 9:34, though the link is this article's own. He did not leave the story with a distant people. He told it to warn those in front of him.",
+            "bn": "ইবন কাসীর তাবারী থেকে আরেকটি বর্ণনা আনেন, আম্মার ইবন ইয়াসির (রাঃ)-এর নিজের কথায়। তিনি তা বলেছিলেন একজন লোককে, যিনি তাঁর পাশে নামাজ পড়েছিলেন। সনদে লোকটির নাম নেই। আম্মার বললেন, দস্তরখানের লোকদের কিছু শর্ত দেওয়া হয়েছিল, আর তারা তা ভেঙেছিল। তারপর তিনি ফিরলেন শ্রোতার নিজের লোকদের দিকে, সোনা-রুপা জমিয়ে রাখার ব্যাপারে তাদের সতর্ক করলেন। ৯:৩৪ আয়াতের বিষয়ও এটাই, তবে যোগসূত্রটা এই লেখার নিজের। ঘটনাটা তিনি দূরের কোনো জাতির ঘাড়ে ফেলে রাখেননি। শুনিয়েছেন সামনের মানুষটিকে সাবধান করতে।"
+          },
+          {
+            "en": "The longest account, traced to Salman (RA), is not retold here: Ibn Kathir calls the version he gives very strange, and al-Qurtubi says his is not sound in its chain. One limit must be stated plainly. The verse warns whoever would disbelieve after that sign, at that time, and the reports speak of some people in one past episode. Neither licenses anything against any living person or community, whatever their faith, and nothing in these reports may be turned into an insult against anyone.",
+            "bn": "সবচেয়ে লম্বা বর্ণনাটি সালমান (রাঃ)-এর নামে। সেটা এখানে আনা হলো না, কারণ ইবন কাসীর তাঁর আনা রূপটিকে বলেন অত্যন্ত গরীব, আর কুরতুবী তাঁরটির ব্যাপারে বলেন, সনদের দিক থেকে এটি সহীহ নয়। একটা সীমা এখানে সোজাসুজি বলে রাখা দরকার। আয়াতটি সতর্ক করছে তাকে, যে সেই সময়ে সেই নিদর্শনের পর কুফরি করবে। আর বর্ণনাগুলো বলছে অতীতের একটি ঘটনায় কিছু লোকের কথা। ধর্ম যা-ই হোক, আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এর কোনোটিই কোনো কিছুর অনুমতি দেয় না। এসব বর্ণনার কোনো কথাকে কারও বিরুদ্ধে গালি বানানোও চলবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Leather Cloth, Unfolded",
+          "bn": "চামড়ার একখানা দস্তরখান"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi ends his comment in an unexpected place, at the Prophet's ﷺ own meals. The account from Salman calls the table a sufra, and al-Qurtubi follows the word through al-Hakim at-Tirmidhi. A khiwan stands off the ground on legs. A ma'idah is whatever is stretched and spread out. A sufra is made of leather, with fastenings by which it folds shut and opens. The sufra, al-Qurtubi says, was the table of the Prophet ﷺ and of the Arabs.",
+            "bn": "কুরতুবী তাঁর আলোচনা শেষ করেন অপ্রত্যাশিত এক জায়গায়, নবী ﷺ-এর নিজের খাওয়ার বর্ণনায়। সালমানের নামে আসা বর্ণনায় দস্তরখানটিকে বলা হয়েছে সুফরা। কুরতুবী হাকীম তিরমিযীর সূত্রে শব্দটির খোঁজ নেন। খিওয়ান পায়ার উপর মাটি থেকে উঁচু হয়ে থাকে। মায়িদা হলো যা কিছু টেনে বিছানো হয়। আর সুফরা চামড়ার তৈরি, তাতে বাঁধন থাকে, যা দিয়ে গুটিয়ে রাখা যায় আবার খোলাও যায়। কুরতুবী বলেন, নবী ﷺ আর আরবদের মায়িদা ছিল এই সুফরাই।"
+          },
+          {
+            "en": "He supports this with a narration of Anas (RA), which he quotes by another route. Al-Bukhari (5415) records it from Anas: 'The Prophet (ﷺ) never took his meals at a dining table, nor in small plates, and he never ate thin wellbaked bread. (The sub-narrator asked Qatada, \"Over what did they use to take their meals?\" Qatada said, \"On leather dining sheets.\"' This is a general narration and not about this verse. None of the commentaries read here attaches a sound hadith to it; the report in at-Tirmidhi (3061) is dealt with in the article on 5:114.",
+            "bn": "এর পক্ষে তিনি আনাস (রাঃ)-এর একটি বর্ণনা আনেন, অন্য এক সনদে। বুখারী (৫৪১৫) আনাস থেকে তা বর্ণনা করেন এভাবে: 'নবী ﷺ কখনো খিওয়ানের উপর রেখে খাননি, ছোট ছোট বাটিতেও নয়, আর তাঁর জন্য কখনো পাতলা রুটি বানানো হয়নি। (বর্ণনাকারী কাতাদাকে জিজ্ঞেস করলেন, \"তাহলে তাঁরা কিসের উপর খেতেন?\" কাতাদা বললেন, \"চামড়ার দস্তরখানের উপর।\")' (আমাদের অনুবাদ) এটি একটি সাধারণ বর্ণনা, এ আয়াত সম্পর্কে নয়। এখানে পড়া কোনো তাফসীরই এ আয়াতের সঙ্গে কোনো সহীহ হাদীস যুক্ত করে না। তিরমিযীর (৩০৬১) বর্ণনাটির আলোচনা আছে ৫:১১৪ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Once the Proof Has Come",
+          "bn": "প্রমাণ এসে যাওয়ার পর"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir closes with a report from Imam Ahmad about a request made to the Prophet ﷺ over the hill of as-Safa. The article on 17:59 tells it, and notes that the commentators there leave it ungraded. This verse asks its own question: what does a person owe once he has been shown? Ma'arif al-Qur'an, cited in the article on 5:114, answers with gratitude that grows with the gift. As-Sa'di's comment here adds the other half: refusal weighs more when the proof was seen.",
+            "bn": "ইবন কাসীর শেষ করেন ইমাম আহমাদের একটি বর্ণনা দিয়ে, যার বিষয় সাফা পাহাড় নিয়ে নবী ﷺ-এর কাছে করা একটি আবদার। ১৭:৫৯ আয়াতের আলোচনায় ঘটনাটি আছে, সঙ্গে এ কথাও যে সেখানকার মুফাসসিররা এর কোনো মান বলেননি। এ আয়াতের নিজেরও একটা প্রশ্ন আছে: দেখানো হয়ে গেলে মানুষের দায় কী? মাআরিফুল কুরআনের জবাব আছে ৫:১১৪ আয়াতের আলোচনায়: দান যত বড়, শোকরও তত বড়। সা'দীর এখানকার কথা বাকি অর্ধেকটা জুড়ে দেয়: প্রমাণ চোখে দেখার পর অস্বীকার করলে তার ভার বেশি।"
+          },
+          {
+            "en": "Few readers will ever ask for a table from the sky, but many have said, if only I could be sure. The verse treats certainty as a gift with an afterwards. When a truth has become plain, or a prayer has visibly been answered, the question is no longer what I will be shown. It is what I will do now that I have been shown. That is why the warning can be read without looking around for its target: its whoever is a place each reader can make sure to leave empty.",
+            "bn": "আসমান থেকে দস্তরখান চাইবেন, এমন পাঠক কমই আছেন। কিন্তু 'যদি একটু নিশ্চিত হতে পারতাম', এ কথা অনেকেই বলেছেন। আয়াতটি নিশ্চয়তাকে দেখে এমন এক দান হিসেবে, যার একটা 'এরপর' আছে। কোনো সত্য যখন পরিষ্কার হয়ে যায়, কিংবা কোনো দোয়া চোখের সামনে কবুল হয়, তখন আমাকে কী দেখানো হবে সে প্রশ্ন আর থাকে না। প্রশ্ন হয়, দেখার পর আমি কী করব। তাই এ সতর্কবাণী পড়ার সময় আশপাশে কাউকে খুঁজতে হয় না। এর 'যে' শব্দটা একটা খালি জায়গা, আর প্রত্যেক পাঠক খেয়াল রাখতে পারেন, নিজে যেন সেখানে গিয়ে না দাঁড়ান।"
+          },
+          {
+            "en": "The surah does not stop at the threat. A little later, in 5:118, Isa (AS) leaves both punishment and forgiveness with Allah, and the article there takes that up; pairing the two is this article's own link. Between this promise and that surrender there is room for a short, honest account of one's own. What did I ask for? What was I given? And after it came, did I become more truthful, more grateful and more obedient, or did I only begin to ask for the next thing?",
+            "bn": "সূরাটি এই হুঁশিয়ারিতে থেমে যায় না। একটু পরে, ৫:১১৮ আয়াতে, ঈসা (আঃ) শাস্তি আর ক্ষমা দুটোই আল্লাহর হাতে ছেড়ে দেন। সে আয়াতের আলোচনায় সেই কথা আছে। দুই আয়াত পাশাপাশি পড়াটা এই লেখার নিজের যোগসূত্র। এই ওয়াদা আর সেই সমর্পণের মাঝখানে নিজের একটা ছোট, সৎ হিসাব নেওয়ার জায়গা আছে। আমি কী চেয়েছিলাম? কী পেয়েছি? আর পাওয়ার পর কি আমি আরও সত্যবাদী, আরও শোকরগুজার, আরও অনুগত হয়েছি, নাকি শুধু পরের জিনিসটা চাইতে শুরু করেছি?"
+          }
+        ]
+      }
+    ]
+  },
   "5:116": {
     "sections": [
       {
