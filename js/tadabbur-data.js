@@ -64053,6 +64053,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "One true word does not vouch for the words around it: do not repeat what you only overheard, weigh the whole of what you are told, and leave the hidden with Allah.",
     "lessonBn": "একটা কথা সত্য হলেই তার আশপাশের সব কথা সত্য হয়ে যায় না। শুধু কানে আসা কথা বলে বেড়াবেন না, যা শোনেন তার পুরোটা যাচাই করুন, আর গায়েবের বিষয় আল্লাহর কাছেই থাকতে দিন।"
+  },
+  "17:76": {
+    "reflectionEn": "They had almost pushed him out. That is how Allah describes it to His Messenger ﷺ: the pressure was real, the plan was close, and still it went no further than Allah allowed. Those doing the pushing thought the town was theirs to empty and theirs to keep. The verse tells them otherwise: once he is gone, your own stay will be short. Power that drives out the truth does not get to settle down in its place. And for the one being pushed, there is comfort in a single word, almost. How many harms in my own life reached only that far? I count what I was given. I seldom count what came near me and was turned away, or thank the One who turned it.",
+    "reflectionBn": "আরেকটু হলেই তারা তাঁকে বের করে দিত। আল্লাহ তাঁর রসূল ﷺ-কে কথাটা এভাবেই জানাচ্ছেন। চাপটা ছিল সত্যি, পরিকল্পনাও প্রায় তৈরি। তবু আল্লাহ যতটুকু হতে দিয়েছেন, তার বেশি এক পা-ও এগোয়নি। যারা ঠেলছিল, তারা ভেবেছিল শহরটা তাদের, কাকে রাখবে আর কাকে তাড়াবে সেটা তারাই ঠিক করবে। আয়াত তাদের উল্টো কথা শোনায়: তিনি চলে গেলে তোমাদের থাকাটাও হবে অল্পদিনের। সত্যকে তাড়িয়ে তার জায়গায় কেউ নিশ্চিন্তে গেড়ে বসতে পারে না। আর যাঁকে ঠেলা হচ্ছে, তাঁর জন্য সান্ত্বনা আছে ওই 'আরেকটু হলেই' কথাটায়। আমার জীবনেও কত বিপদ ঠিক ওই পর্যন্ত এসে থেমে গেছে? যা পেয়েছি তা গুনি। যা কাছে এসেও ফিরে গেছে, তা কমই গুনি। যিনি ফিরিয়ে দিলেন, তাঁর শুকরিয়াও কমই আদায় করি।",
+    "pointsEn": [
+      "Which danger came close to me this year and then passed, and have I thanked Allah for it yet?",
+      "When someone makes a place hard for me to stay in, do I turn to Allah first, or only to my anger?",
+      "Have I ever made a home, a workplace or a gathering so uncomfortable for someone that they left, and called that winning?",
+      "Which place or position am I holding on to as if it were mine to keep?",
+      "When I have to leave somewhere I love, can I look for His care in the leaving, and not only for the hurt?"
+    ],
+    "pointsBn": [
+      "এ বছর কোন বিপদ আমার একদম কাছে এসেও কেটে গেছে? তার জন্য আল্লাহর শুকরিয়া কি আদায় করেছি?",
+      "কেউ যখন কোনো জায়গায় আমার টেকা কঠিন করে তোলে, আমি কি আগে আল্লাহর দিকে ফিরি, নাকি শুধু রাগের দিকে?",
+      "কারও জন্য ঘর, কর্মস্থল বা আড্ডা কি আমি কখনো এত অস্বস্তির করে তুলেছি যে সে চলে গেছে, আর সেটাকেই জয় ভেবেছি?",
+      "কোন জায়গা বা পদ আমি এমনভাবে আঁকড়ে আছি, যেন তা চিরকাল আমারই থাকবে?",
+      "প্রিয় কোনো জায়গা ছেড়ে যেতে হলে আমি কি শুধু কষ্টটাই দেখি, নাকি সেই যাওয়ার মধ্যে আল্লাহর যত্নও খুঁজি?"
+    ],
+    "lessonEn": "When harm comes close and does not reach you, notice who held it back and thank Him; and never count it a win to push someone out of their place.",
+    "lessonBn": "বিপদ কাছে এসেও যখন আপনাকে ছোঁয় না, খেয়াল করুন কে তা আটকে দিলেন, আর তাঁর শুকরিয়া আদায় করুন। কাউকে তার জায়গা থেকে ঠেলে সরানোকে কখনো জয় ভাববেন না।"
   }
 };
 

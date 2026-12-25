@@ -6527,6 +6527,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "17:76": {
+    "sections": [
+      {
+        "h": {
+          "en": "Almost Driven From the Land",
+          "bn": "দেশছাড়া হতে আর একটু বাকি"
+        },
+        "p": [
+          {
+            "en": "Wa in kadu la-yastafizzunaka mina al-ardi li-yukhrijuka minha: they had almost unsettled you from the land, to drive you out of it. Wa idhan la yalbathuna khilafaka illa qalila: and in that case they would not stay on after you, except a little. The verse has thirteen Arabic words in two halves. The first tells the Prophet ﷺ what some people came close to doing to him. The second tells him what doing it would cost them. It does not name these people, and it does not name the land.",
+            "bn": "ওয়া ইন কাদূ লাইয়াসতাফিযযূনাকা মিনাল আরদি লিইউখরিজূকা মিনহা: আরেকটু হলেই তারা তোমাকে এ ভূমি থেকে উৎখাত করে ফেলত, যাতে তোমাকে সেখান থেকে বের করে দিতে পারে। ওয়া ইযাল লা ইয়ালবাসূনা খিলাফাকা ইল্লা কালীলা: আর তখন তোমার পরে তারা অল্পকালের বেশি টিকত না। আরবিতে তেরোটি শব্দ, দুই ভাগে সাজানো। প্রথম ভাগ নবী ﷺ-কে জানায়, কিছু লোক তাঁর সঙ্গে কী করে ফেলার একেবারে কাছে চলে এসেছিল। দ্বিতীয় ভাগ জানায়, তা করলে তাদের নিজেদের কী হতো। এরা কারা, আয়াত তা বলে না। কোন ভূমি, তা-ও বলে না।"
+          },
+          {
+            "en": "The opening is an echo. 17:73 began with the same words, wa in kadu, they had almost, and there the aim was to tempt him away from what was revealed to him. Here the aim is to move him off the ground he stands on. The answer changes direction too. In 17:75 the word idhan, then, brought in what would have reached him had he leaned towards them. In 17:76 the same word brings in what would reach them. This comparison is our own.",
+            "bn": "শুরুটা কানে চেনা লাগে। ১৭:৭৩ আয়াতও শুরু হয়েছিল এ কথাগুলো দিয়েই: ওয়া ইন কাদূ, আরেকটু হলেই তারা। সেখানে তাদের লক্ষ্য ছিল তাঁকে ওহী থেকে সরিয়ে নেওয়া। এখানে লক্ষ্য তাঁর পায়ের নিচের মাটি থেকেই তাঁকে সরানো। জবাবের দিকটাও ঘুরে গেছে। ১৭:৭৫ আয়াতে 'ইযান', অর্থাৎ 'তাহলে', এনেছিল সেই পরিণতির কথা, যা তাদের দিকে ঝুঁকলে তাঁর উপর আসত। ১৭:৭৬ আয়াতে একই শব্দ আনে সেই পরিণতি, যা আসত তাদের উপর। এ তুলনা আমাদের নিজেদের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Shaken First, Then Sent Away",
+          "bn": "আগে নাড়া, তারপর বিদায়"
+        },
+        "p": [
+          {
+            "en": "What does the verb yastafizzunaka describe? At-Tabari glosses it as yastakhiffunaka: they almost shook you loose from the land you are in, to drive you out of it. Al-Baghawi defines istifzaz as unsettling someone in haste. Al-Muyassar says the disbelievers came near to driving him out of Makkah by the way they harassed him. Ma'arif al-Qur'an gives the literal sense as cutting off or tearing away, or provoking someone into moving from a place, and says that here it means expelling him from where he lived.",
+            "bn": "ইয়াসতাফিযযূনাকা শব্দে ঠিক কী বোঝায়? তাবারী এর অর্থ করেন ইয়াসতাখিফফূনাকা: তুমি যে ভূমিতে আছ, সেখান থেকে তারা তোমাকে প্রায় নাড়িয়ে আলগা করে ফেলেছিল, যাতে বের করে দিতে পারে। বাগাভীর সংজ্ঞায় ইসতিফযায মানে তাড়াহুড়ো করে কাউকে অস্থির করে তোলা। মুয়াসসার বলে, কাফিররা উত্ত্যক্ত করে করে তাঁকে মক্কা থেকে বের করে দেওয়ার কাছাকাছি চলে গিয়েছিল। মাআরিফুল কুরআন শব্দটির মূল অর্থ দেয় কেটে আলাদা করা বা ছিঁড়ে নেওয়া, কিংবা খুঁচিয়ে কাউকে জায়গা ছাড়তে বাধ্য করা। আর বলে, এখানে এর অর্থ তাঁকে তাঁর বসবাসের জায়গা থেকে বের করে দেওয়া।"
+          },
+          {
+            "en": "As-Sa'di looks behind the act to its motive: out of hatred for your staying among them, they had almost driven you from the land and removed you from it. Read together, the glosses put pressure first and removal second, and the verse itself marks the removal as the purpose: li-yukhrijuka, so as to drive you out. The same verb is used of Iblis in 17:64 and of Pharaoh in 17:103, where its shades are set out.",
+            "bn": "সা'দী কাজটার পেছনের কারণটা দেখান। তুমি তাদের মাঝে থাকো, এটা তাদের কাছে ছিল অসহ্য। সেই বিদ্বেষ থেকেই তারা তোমাকে দেশ থেকে প্রায় বের করে দিয়েছিল। ব্যাখ্যাগুলো একসঙ্গে পড়লে দেখা যায়, আগে চাপ, তারপর সরিয়ে দেওয়া। সরিয়ে দেওয়াই যে উদ্দেশ্য, আয়াত তা নিজেই বলে: লিইউখরিজূকা, যাতে তোমাকে বের করে দিতে পারে। একই শব্দ ১৭:৬৪ আয়াতে এসেছে ইবলীসের বেলায়, আর ১৭:১০৩ আয়াতে ফিরআউনের বেলায়। শব্দটির নানা দিক সেখানে আলোচিত হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Makkah, Madina, or All Arabia",
+          "bn": "মক্কা, মদীনা, নাকি গোটা আরব"
+        },
+        "p": [
+          {
+            "en": "At-Tabari says that the people of interpretation differed over who had almost unsettled him, and over which land they wanted him to leave. Some said Quraysh, and the land is Makkah. He gives this from Qatada: the people of Makkah had resolved to drive the Prophet ﷺ out of Makkah. He gives it from Mujahid as well: had Quraysh driven Muhammad ﷺ out, they would have been punished for it. Al-Qurtubi and al-Baghawi report the view from the same two men.",
+            "bn": "তাবারী বলেন, কারা তাঁকে উৎখাত করতে বসেছিল আর কোন ভূমি থেকে, এ নিয়ে তাফসীরবিদদের মতভেদ আছে। একদল বলেন, তারা কুরাইশ, আর ভূমিটা মক্কা। তাবারী মতটি আনেন কাতাদা থেকে: মক্কার লোকেরা নবী ﷺ-কে মক্কা থেকে বের করে দেওয়ার সংকল্প করেছিল। আনেন মুজাহিদ থেকেও: কুরাইশ মুহাম্মাদ ﷺ-কে বের করে দিলে সেজন্য তাদের শাস্তি পেতে হতো। কুরতুবী ও বাগাভীও এ মত এই দুজনের নামেই উল্লেখ করেন।"
+          },
+          {
+            "en": "Others place the verse in Madina. Their view rests on a report that some people there advised the Prophet ﷺ to go and live in another land. At-Tabari has it from Hadrami, who says only that it had reached him. Al-Baghawi has a longer account from al-Kalbi, and al-Qurtubi gives one from Ibn 'Abbas (RA), neither with a chain. None of the three grades the report. So this reflection gives its topic alone, and leaves out its wording and the group it names.",
+            "bn": "অন্যরা আয়াতটিকে রাখেন মদীনায়। তাঁদের মতের ভিত্তি একটি বর্ণনা: সেখানকার কিছু লোক নবী ﷺ-কে অন্য এক দেশে গিয়ে থাকার পরামর্শ দিয়েছিল। তাবারী এটি আনেন হাদরামী থেকে, যিনি শুধু বলেন, খবরটা তাঁর কাছে পৌঁছেছিল। বাগাভী কালবী থেকে আরও লম্বা এক বর্ণনা আনেন, আর কুরতুবী আনেন ইবন আব্বাস (রাঃ)-এর নামে একটি। এ দুটির কোনোটির সঙ্গেই সনদ নেই। তিনজনের কেউ বর্ণনাটির মান বলেননি। তাই এ আলোচনায় শুধু এর বিষয়টুকু জানানো হলো। এর ভাষা, আর এতে যে দলের নাম আছে, তা বাদ রাখা হলো।"
+          },
+          {
+            "en": "A third view stands in al-Qurtubi and al-Baghawi without a name, under the words it is said. All the disbelievers are meant, and the land is the land of the Arabs: they joined forces against him to unsettle him from it, and Allah prevented them. Al-Qurtubi's own gloss is that the land here is the land of Makkah. He compares 12:80, where Joseph's brother says he will not leave the land and means Egypt.",
+            "bn": "তৃতীয় একটি মত কুরতুবী ও বাগাভী দুজনেই আনেন কারও নাম না নিয়ে, শুধু 'বলা হয়' বলে। এ মতে সব কাফিরের কথাই বলা হয়েছে, আর ভূমিটা আরবদের ভূমি। তারা তাঁর বিরুদ্ধে জোট বেঁধেছিল, যাতে সেখান থেকে তাঁকে উৎখাত করতে পারে। আল্লাহ তাদের ঠেকিয়ে দেন। কুরতুবী নিজে শব্দটির ব্যাখ্যা করেন মক্কার ভূমি বলে। তিনি ১২:৮০ আয়াতের সঙ্গে তুলনা টানেন। সেখানে ইউসুফ (আঃ)-এর ভাই বলেন, আমি এ ভূমি ছাড়ব না, আর বোঝান মিসর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Weighed by the Verses Before",
+          "bn": "আগের আয়াতের পাল্লায় মাপা"
+        },
+        "p": [
+          {
+            "en": "The scholars weigh these views openly, and their reasons are worth following. At-Tabari calls the saying of Qatada and Mujahid the closer to what is correct, because the words they had almost come in the course of Allah's report about Quraysh and His mention of them. The group named in the Madinan report had not been mentioned before this, so nothing turns the words towards them. A report, he argues, is better taken as being about those who have already been spoken of than about anyone else.",
+            "bn": "আলিমরা মতগুলো খোলাখুলি যাচাই করেন, আর তাঁদের যুক্তিগুলো মন দিয়ে দেখার মতো। তাবারীর কাছে কাতাদা ও মুজাহিদের কথাটাই সঠিকের বেশি কাছে। কারণ 'আরেকটু হলেই তারা' কথাটা এসেছে কুরাইশকে নিয়ে আল্লাহর বর্ণনার ধারার ভেতরে। মদীনার বর্ণনায় যে দলের নাম আছে, এর আগে তাদের কোনো উল্লেখ আসেনি, তাই কথাটা তাদের দিকে ঘোরানোর মতো কিছু নেই। তাঁর যুক্তি হলো, যাদের কথা আগেই চলছিল, খবরটা তাদের নিয়ে ধরাই অন্য কাউকে নিয়ে ধরার চেয়ে ভালো।"
+          },
+          {
+            "en": "Al-Qurtubi calls the Makkan reading the sounder and gives three reasons: the surah is Makkan, what comes before the verse is a report about the people of Makkah, and the group in the other report has not been mentioned. Al-Baghawi finds it more fitting to the verse, for the first two of these reasons. Ibn Kathir calls the other view weak, because the verse is Makkan and living in Madina came afterwards. Al-Qurtubi does also record, under it is said, that this verse is Madinan, and the second view needs that to be so.",
+            "bn": "কুরতুবী মক্কার মতটিকেই বেশি সহীহ বলেন, আর তিনটি কারণ দেন। সূরাটি মক্কী। আয়াতের আগের কথাগুলো মক্কাবাসীদের নিয়ে। আর অন্য বর্ণনার সেই দলের কোনো উল্লেখ আসেনি। বাগাভীর কাছে এ মতই আয়াতের সঙ্গে বেশি মানানসই, এর প্রথম দুটি কারণেই। ইবন কাসীর অন্য মতটিকে বলেন দুর্বল। কারণ আয়াতটি মক্কী, আর মদীনায় বসবাস তার পরের ঘটনা। তবে কুরতুবী 'বলা হয়' বলে এটাও উল্লেখ করেন যে আয়াতটি মাদানী। দ্বিতীয় মতটি টিকতে হলে আয়াতটি মাদানী হতেই হয়।"
+          },
+          {
+            "en": "Look at the kind of argument this is. None of them settles the question by asking whom he would rather blame. They ask what the passage has been talking about, where the surah came down, and who has been named so far. That is a habit worth borrowing whenever a verse seems to point at someone: read what comes before it first.",
+            "bn": "যুক্তির ধরনটা খেয়াল করুন। কাকে দোষ দিতে ভালো লাগবে, এ হিসাব করে তাঁদের কেউ সিদ্ধান্তে যান না। তাঁরা জানতে চান, এতক্ষণ কাদের কথা চলছিল, সূরাটি কোথায় নাযিল হয়েছে, আর এ পর্যন্ত কাদের নাম এসেছে। কোনো আয়াত কারও দিকে আঙুল তুলছে মনে হলে এ অভ্যাসটা কাজে লাগে: আগে তার আগের আয়াতগুলো পড়ুন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Tabuk Account Set Aside",
+          "bn": "তাবুকের যে বর্ণনা টেকেনি"
+        },
+        "p": [
+          {
+            "en": "One form of the second view places the verse at Tabuk. Ibn Kathir relays it through al-Bayhaqi with its chain, back to 'Abd ar-Rahman ibn Ghanm; al-Qurtubi and Ma'arif al-Qur'an mention it too. It ties both the campaign and the verse to the advice in the Madinan report. Ibn Kathir says that the chain is open to question, and then that the more evident view is that the report is not sound.",
+            "bn": "দ্বিতীয় মতের একটি রূপ আয়াতটিকে নিয়ে যায় তাবুকে। ইবন কাসীর বায়হাকীর সূত্রে সনদসহ বর্ণনাটি আনেন, যা পৌঁছায় আবদুর রহমান ইবন গানম পর্যন্ত। কুরতুবী ও মাআরিফুল কুরআনেও এর উল্লেখ আছে। বর্ণনাটি তাবুক অভিযান আর এ আয়াত দুটোকেই জুড়ে দেয় মদীনার বর্ণনার সেই পরামর্শের সঙ্গে। ইবন কাসীর বলেন, এ সনদ নিয়ে প্রশ্ন আছে। তারপর বলেন, যা বেশি স্পষ্ট তা হলো, বর্ণনাটি সহীহ নয়।"
+          },
+          {
+            "en": "His reason concerns the Prophet ﷺ himself. He did not march to Tabuk on the word of those men, Ibn Kathir writes; he marched in obedience to the command of Allah, and he cites two verses of Surah at-Tawba for that command. The report is named here only so that a reader who meets it elsewhere knows how it was judged. Nothing in this reflection rests on it.",
+            "bn": "তাঁর যুক্তিটা স্বয়ং নবী ﷺ-কে নিয়ে। ইবন কাসীর লেখেন, তিনি ওই লোকদের কথায় তাবুকে যাননি, গিয়েছিলেন আল্লাহর হুকুম পালন করতে। সে হুকুমের প্রমাণ হিসেবে তিনি সূরা তাওবার দুটি আয়াত আনেন। বর্ণনাটির নাম এখানে নেওয়া হলো শুধু এজন্য যে অন্য কোথাও এটি চোখে পড়লে পাঠক যেন এর সম্পর্কে আলিমের রায়টা জানেন। এ লেখার কোনো কথা এর উপর দাঁড়িয়ে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Held Back Until the Command",
+          "bn": "হুকুম আসা পর্যন্ত ঠেকিয়ে রাখা"
+        },
+        "p": [
+          {
+            "en": "But he did leave Makkah in the end. Why, then, almost? Qatada answers in the first of two reports at-Tabari carries: the people of Makkah had resolved to drive him out, but Allah held them back from it until He gave him the command. Al-Baghawi gives the same from Mujahid and Qatada, and adds that when the command to emigrate came, he went out by himself. On this telling he went by his Lord's order, not by their push.",
+            "bn": "কিন্তু শেষ পর্যন্ত তিনি তো মক্কা ছেড়েছিলেন। তাহলে 'আরেকটু হলেই' কেন? তাবারী কাতাদার দুটি বর্ণনা আনেন, আর প্রথমটিতে উত্তরটা আছে। মক্কার লোকেরা তাঁকে বের করে দেওয়ার সংকল্প করেছিল, কিন্তু তাঁর কাছে হুকুম আসা পর্যন্ত আল্লাহ তাদের ঠেকিয়ে রেখেছিলেন। বাগাভী মুজাহিদ ও কাতাদা থেকে একই কথা আনেন। তিনি যোগ করেন, হিজরতের হুকুম এলে তিনি নিজেই বেরিয়ে যান। এ বর্ণনায় তিনি গেছেন রবের হুকুমে, তাদের ধাক্কায় নয়।"
+          },
+          {
+            "en": "Yet the Qur'an also says that he was driven out. 47:13 speaks to him of your town which drove you out. Al-Qurtubi brings that verse here himself and explains it: the people of the town had resolved to expel him, and for that reason the expelling is ascribed to it. Qatada's other report is plainer: they did do it after that, and Allah destroyed them on the day of Badr. As-Sa'di likewise writes that they plotted against him and drove him out. The plot is told at 8:30.",
+            "bn": "অথচ কুরআন এটাও বলে যে তাঁকে বের করে দেওয়া হয়েছিল। ৪৭:১৩ আয়াতে তাঁকে বলা হয় 'তোমার সেই জনপদ, যা তোমাকে বের করে দিয়েছে'। কুরতুবী নিজেই আয়াতটি এখানে আনেন আর বুঝিয়ে দেন: জনপদের লোকেরা তাঁকে বের করার সংকল্প করেছিল, সেজন্যই বের করার কাজটা জনপদের নামে বলা হয়েছে। কাতাদার অন্য বর্ণনাটি আরও সোজা: এর পরে তারা তা করেছিল, আর আল্লাহ বদরের দিন তাদের ধ্বংস করেন। সা'দীও লেখেন, তারা তাঁর বিরুদ্ধে চক্রান্ত করে তাঁকে বের করে দেয়। চক্রান্তের কথা আছে ৮:৩০ আয়াতে।"
+          },
+          {
+            "en": "These reports look at one departure from two sides. On one side there was a hatred that wanted him gone and a plan to remove him. On the other there was a Lord who kept that plan in check until the time He had chosen. The wrong stays with those who did it, and his leaving stays an act of obedience. What he said to Makkah as he left it is given in the reflections on 42:7 and 90:1.",
+            "bn": "বর্ণনাগুলো একই প্রস্থানকে দেখে দুই দিক থেকে। এক দিকে ছিল বিদ্বেষ, যা চাইত তিনি চলে যান, আর ছিল তাঁকে সরানোর পরিকল্পনা। অন্য দিকে ছিলেন রব, যিনি নিজের ঠিক করা সময় না আসা পর্যন্ত সে পরিকল্পনাকে আটকে রেখেছিলেন। অন্যায়ের দায় অন্যায়কারীদেরই থাকে, আর তাঁর চলে যাওয়াটা থাকে আনুগত্য। মক্কা ছাড়ার সময় তিনি শহরটিকে কী বলেছিলেন, তা আছে ৪২:৭ ও ৯০:১ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Khilafaka, Khalfaka, After You",
+          "bn": "খিলাফাকা, খালফাকা: তোমার পরে"
+        },
+        "p": [
+          {
+            "en": "The word for after you is recited in two well-known ways. Al-Qurtubi lists Nafi', Ibn Kathir the reciter, Abu Bakr and Abu 'Amr for khalfaka, and Ibn 'Amir, Hafs, Hamza and al-Kisa'i for khilafaka. Both, he says, mean after you, and at-Tabari and al-Baghawi also give the two one meaning. He and al-Baghawi link khilafaka to 9:81, where khilaf comes again and its two senses are discussed. Al-Qurtubi then passes on a distinction from Ibn al-Anbari: khalfaka is after you, and khilafaka is in opposition to you.",
+            "bn": "'তোমার পরে' কথাটির আরবি শব্দ দুটি সুপরিচিত কিরাআতে পড়া হয়। কুরতুবীর তালিকায় খালফাকা পড়েন নাফি', কারী ইবন কাসীর, আবু বকর ও আবু আমর। খিলাফাকা পড়েন ইবন আমির, হাফস, হামযা ও কিসাঈ। তিনি বলেন, দুটোরই অর্থ তোমার পরে। তাবারী ও বাগাভীও দুটির একই অর্থ করেন। কুরতুবী ও বাগাভী খিলাফাকা পাঠটিকে ৯:৮১ আয়াতের সঙ্গে মিলিয়ে দেখান। সেখানেও খিলাফ শব্দটি এসেছে, আর তার দুই অর্থ সেখানে আলোচিত হয়েছে। এরপর কুরতুবী ইবনুল আম্বারী থেকে একটা পার্থক্যও জানান: খালফাকা মানে তোমার পরে, আর খিলাফাকা মানে তোমার বিরোধিতা করে।"
+          },
+          {
+            "en": "To show the meaning, al-Qurtubi quotes a line of poetry: the dwellings were wiped away khilafahum, after them, as though mat-weavers had spread a mat among them (our translation). At-Tabari quotes a close variant. The line is about a place its people have left. In the verse the one who leaves is the Prophet ﷺ, and the ones who stay behind, expecting to keep the place, are told that their stay after him will be short.",
+            "bn": "অর্থটা বোঝাতে কুরতুবী একটি কবিতার চরণ আনেন: তাদের পরে, খিলাফাহুম, ঘরবাড়ি মুছে গেছে, যেন মাদুর বোনার মেয়েরা সেখানে মাদুর বিছিয়ে দিয়েছে (আমাদের অনুবাদ)। তাবারীও কাছাকাছি একটি চরণ আনেন। চরণটি এমন এক জায়গার, যার মানুষেরা চলে গেছে। আয়াতে চলে যাচ্ছেন নবী ﷺ। আর যারা রয়ে যাচ্ছে, ভাবছে জায়গাটা তাদেরই থাকবে, তাদের বলা হচ্ছে, তাঁর পরে তোমাদের থাকাটা হবে অল্পদিনের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Only a Little, Measured",
+          "bn": "অল্পকালের হিসাব"
+        },
+        "p": [
+          {
+            "en": "At-Tabari explains: had they driven you out, they would have stayed there after you only a little, until I destroyed them with a swift punishment. Then he measures the little, with the words as is said: from the Prophet's ﷺ departure from Makkah to the killing of the idolaters who were killed at Badr. He gives this from Ibn 'Abbas (RA) and from ad-Dahhak. Ibn Kathir counts a year and a half. Al-Qurtubi notes that the length depends on who is meant, and gives Badr for those who say Quraysh.",
+            "bn": "তাবারীর ব্যাখ্যা: তারা তোমাকে বের করে দিলে তোমার পরে সেখানে অল্পকালই থাকতে পারত, তারপর আমি দ্রুত শাস্তি দিয়ে তাদের ধ্বংস করতাম। এরপর 'যেমন বলা হয়' বলে তিনি এই অল্পের মাপ দেন: নবী ﷺ মক্কা ছাড়ার পর থেকে বদরে নিহত মুশরিকদের মৃত্যু পর্যন্ত। কথাটা তিনি আনেন ইবন আব্বাস (রাঃ) ও দাহহাক থেকে। ইবন কাসীর গোনেন দেড় বছর। কুরতুবী বলেন, সময়টা কত, তা নির্ভর করে কাদের কথা বলা হচ্ছে তার উপর। যাঁরা কুরাইশ বলেন, তাঁদের হিসাবে তা বদর পর্যন্ত।"
+          },
+          {
+            "en": "The verse itself gives no date. On the Makkan reading, those who heard it while the Prophet ﷺ still lived among them had the warning before the event, while there was time to stop. Only afterwards could the commentators put a length to it. Ma'arif al-Qur'an carries the account on to the eighth year of the hijrah, when he took Makkah itself. How the warning was fulfilled, and the rule it follows, is the subject of 17:77.",
+            "bn": "আয়াত নিজে কোনো তারিখ দেয় না। মক্কার মতটি ধরলে, নবী ﷺ যখন তাদের মাঝেই আছেন, তখনই তারা সতর্কবাণীটি শুনেছিল। ঘটনা তখনো ঘটেনি, থামার সময়ও ছিল। অল্প মানে কত দিন, তাফসীরকারেরা তা বলতে পেরেছেন ঘটনার পরে। মাআরিফুল কুরআন কাহিনিটা টেনে নেয় হিজরতের অষ্টম বছর পর্যন্ত, যখন খোদ মক্কাই তাঁর হাতে আসে। সতর্কবাণী কীভাবে সত্য হলো আর তার পেছনের নিয়মটা কী, তা ১৭:৭৭ আয়াতের বিষয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kept Safe, Asked to Notice",
+          "bn": "বেঁচে যাওয়াটা খেয়াল করা"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse speaks of people who tried to push the Messenger of Allah ﷺ out of his home: Quraysh, on the reading at-Tabari, al-Qurtubi, al-Baghawi and Ibn Kathir prefer. It describes those people at that time only. It licenses nothing against any living person or community, whatever name, faith or city they share with anyone in the story. No expulsion or conflict of our own day may be read as this verse coming true.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। যারা আল্লাহর রসূল ﷺ-কে তাঁর ঘর থেকে ঠেলে বের করতে চেয়েছিল, আয়াত তাদের কথা বলে। তাবারী, কুরতুবী, বাগাভী ও ইবন কাসীর যে মতটি এগিয়ে রাখেন, তাতে তারা কুরাইশ। আয়াত শুধু সেই সময়ের সেই লোকদের কথাই বলে। আজকের কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না, ঘটনার কারও সঙ্গে তাদের নাম, ধর্ম বা শহর মিললেও না। আমাদের সময়ের কোনো উচ্ছেদ বা সংঘাতকেও এ আয়াতের বাস্তবায়ন বলে পড়া যায় না।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a sound hadith to the verse, so none is quoted. What as-Sa'di draws from the passage is quieter than a history of enemies. In it, he says, Allah reminds His Messenger of His favour to him and of keeping him safe from harm. From this he concludes that Allah loves His servants to notice how He blessed them when the causes of harm were present, by protecting them from it and keeping them firm in faith.",
+            "bn": "এখানে যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই আয়াতটির সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি। তাই কোনো হাদীস উদ্ধৃত করা হলো না। সা'দী এখান থেকে যে শিক্ষা নেন, তা শত্রুদের ইতিহাসের চেয়ে অনেক শান্ত। তিনি বলেন, এখানে আল্লাহ তাঁর রসূলকে মনে করিয়ে দিচ্ছেন নিজের অনুগ্রহের কথা, আর অনিষ্ট থেকে তাঁকে বাঁচিয়ে রাখার কথা। এ থেকে তিনি বোঝেন, আল্লাহ ভালোবাসেন তাঁর বান্দারা খেয়াল করুক: অনিষ্টের কারণগুলো যখন হাজির ছিল, তখনও তিনি তাদের বাঁচিয়েছেন আর ঈমানে অটল রেখেছেন।"
+          },
+          {
+            "en": "That kind of blessing is easy to miss, because nothing happened. Most of us could write a list of what we were given; far fewer could list what was turned away. The word almost keeps a record of it. A reader can do the same tonight: remember one harm that came near and did not land, one door that closed in time, and thank the One who closed it. Two verses later, in 17:78, the passage turns to prayer.",
+            "bn": "এমন নিয়ামত সহজেই চোখ এড়িয়ে যায়, কারণ কিছু তো ঘটেইনি। কী কী পেয়েছি, তার তালিকা আমরা অনেকেই করতে পারি। কী কী ফিরিয়ে দেওয়া হয়েছে, তার তালিকা করতে পারি খুব কম জন। 'আরেকটু হলেই' কথাটা সেই হিসাবটাই ধরে রাখে। আপনিও আজ রাতে তা করতে পারেন। মনে করুন এমন একটা বিপদের কথা, যা কাছে এসেও আপনাকে ছুঁতে পারেনি, এমন একটা দরজার কথা, যা ঠিক সময়ে বন্ধ হয়ে গিয়েছিল। তারপর যিনি তা বন্ধ করেছিলেন, তাঁর শুকরিয়া আদায় করুন। দুই আয়াত পরে, ১৭:৭৮ আয়াতে, কথা ঘুরে যায় নামাযের দিকে।"
+          }
+        ]
+      }
+    ]
+  },
   "17:77": {
     "sections": [
       {
