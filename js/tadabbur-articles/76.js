@@ -747,6 +747,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "76:9": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Voice Turns to We",
+          "bn": "হঠাৎ 'আমরা' বলে কথা"
+        },
+        "p": [
+          {
+            "en": "Innama nut'imukum li-wajhi llah, la nuridu minkum jaza'an wa-la shukura: we feed you only for the Face of Allah; we want from you neither repayment nor thanks. Until now the righteous were 'they': they keep vows in 76:7, they give food in 76:8. Here, with no 'they said' in the Arabic, the verb of 76:8 returns with two sides facing each other: we feed, and you are fed. At-Tabari supplies the missing word, yaquluna, they say, and places it at the moment of feeding. Ibn Kathir supplies it as 'saying'. What kind of saying it was is where the commentaries part.",
+            "bn": "ইন্নামা নুত'ইমুকুম লিওয়াজহিল্লাহ, লা নুরীদু মিনকুম জাযাআন ওয়ালা শুকূরা: আমরা তোমাদের খাওয়াই শুধু আল্লাহর চেহারার জন্য; তোমাদের কাছে প্রতিদান চাই না, কৃতজ্ঞতাও না। এতক্ষণ নেককাররা ছিলেন 'তারা': ৭৬:৭ আয়াতে তারা মানত পূরণ করে, ৭৬:৮ আয়াতে খাবার খাওয়ায়। এখানে আরবিতে 'তারা বলে' কথাটা নেই, অথচ ৭৬:৮ আয়াতের সেই ক্রিয়াই ফিরে আসে দুই পক্ষকে মুখোমুখি বসিয়ে: আমরা খাওয়াই, তোমরা খাও। না-বলা শব্দটা তাবারী জুগিয়ে দেন, ইয়াকূলূনা, তারা বলে, আর কথাটাকে বসান খাওয়ানোর মুহূর্তে। ইবন কাসীরও একই অর্থের শব্দ যোগ করেন। তবে এ কেমন বলা, সেখানেই তাফসীরগুলো আলাদা হয়ে যায়।"
+          },
+          {
+            "en": "This article stays with the ten words themselves. Who the needy, the orphan and the captive are, and the accounts told of the occasion, belong to 76:8. Al-Qurtubi gives several of those accounts under our verse, among them a long one about the Prophet's ﷺ household; none of them is retold here. His own conclusion, that the passage is about all the righteous, leaves the sentence open to anyone who feeds another. Three questions remain. Were the words spoken? What does 'for the Face of Allah' mean? And what exactly is being turned down?",
+            "bn": "এ লেখা থাকছে আয়াতের দশটি শব্দ নিয়েই। মিসকীন, ইয়াতীম আর বন্দি কারা, আর কোন ঘটনায় এ আয়াত নাযিল হয়েছে বলে বর্ণনা আছে, সেসব ৭৬:৮ আয়াতের আলোচনায়। কুরতুবী এমন কয়েকটি বর্ণনা আমাদের আয়াতের নিচেই এনেছেন, তার একটি নবী ﷺ-এর পরিবারকে নিয়ে লম্বা এক বর্ণনা। এখানে সেগুলো আর বলা হচ্ছে না। তাঁর নিজের সিদ্ধান্ত, আয়াতগুলো সব নেককারের কথা বলে। তাই যে-ই কাউকে খাওয়ায়, বাক্যটা তার জন্যও খোলা। বাকি থাকে তিনটি প্রশ্ন। কথাগুলো কি মুখে বলা হয়েছিল? 'আল্লাহর চেহারার জন্য' মানে কী? আর ঠিক কোন জিনিসটা তাঁরা চাইছেন না?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "With the Tongue, to the Guest",
+          "bn": "মেহমানের সামনে মুখের কথা"
+        },
+        "p": [
+          {
+            "en": "One reading takes the words as speech. Al-Qurtubi opens his comment with it: they say with their tongues, bi-alsinatihim, to the needy one, the orphan and the captive. At-Tabari's paraphrase sounds the same. They say to those they are feeding: we do not want from you, O people, any reward or thanks for our feeding you. The 'you' in nut'imukum sits easily here, since someone is being addressed. Yet neither commentator stops there. Each goes on to report early authorities who said that none of this was uttered, and neither says in so many words which view he prefers.",
+            "bn": "এক ব্যাখ্যায় এগুলো মুখে বলা কথা। কুরতুবী তাঁর আলোচনা শুরুই করেন এটি দিয়ে: তারা নিজেদের জিহ্বায়, বিআলসিনাতিহিম, মিসকীন, ইয়াতীম ও বন্দিকে বলে। তাবারীর ব্যাখ্যাও শুনতে একই রকম। যাদের খাওয়াচ্ছে, তাদের তারা বলে: হে লোকেরা, তোমাদের খাওয়ানোর বদলে তোমাদের কাছে আমরা কোনো প্রতিদান বা কৃতজ্ঞতা চাই না। নুত'ইমুকুম শব্দের 'তোমাদের' এখানে সহজেই মানিয়ে যায়, কারণ সামনে শ্রোতা আছে। তবে দুজনের কেউই এখানে থেমে যান না। প্রথম যুগের যাঁরা বলেছেন এর কিছুই মুখে উচ্চারণ করা হয়নি, তাঁদের কথাও দুজনে আনেন। কোন মতটি তাঁদের কাছে এগিয়ে, তা কেউ স্পষ্ট করে বলেননি।"
+          },
+          {
+            "en": "If it was said aloud, it did something for the person eating. This is our reflection and not a commentator's: whoever takes food from a stranger may wonder what will be asked of him later. The sentence answers before he has to ask. Nothing is owed, now or when fortunes change. Spoken gently, it lets a hungry person eat without lowering his eyes. Spoken to be overheard, the same words would be fishing for the praise they refuse.",
+            "bn": "মুখে বলা হয়ে থাকলে যে খাচ্ছে তার একটা উপকার হয়েছিল। এটি আমাদের ভাবনা, কোনো তাফসীরকারের কথা নয়। অচেনা কারও হাত থেকে খাবার নিলে মনে খটকা লাগতে পারে, পরে এর বদলে কী চাওয়া হবে? প্রশ্নটা মুখে আনার আগেই বাক্যটা জবাব দিয়ে দেয়। কোনো দেনা রইল না, আজও না, দিন বদলালেও না। নরম গলায় বললে ক্ষুধার্ত মানুষটি চোখ না নামিয়ে খেতে পারে। আবার লোককে শোনানোর জন্য বললে এই কথাগুলোই সেই প্রশংসা খুঁজে বেড়ায়, যা মুখে ফিরিয়ে দিচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Only Allah Overheard",
+          "bn": "যে কথা শুধু আল্লাহ জানতেন"
+        },
+        "p": [
+          {
+            "en": "The other reading comes from two early authorities. At-Tabari gives it with his chains, both through Salim. Mujahid said that they did not speak it, but Allah knew it from their hearts and praised them for it, so that whoever desires may desire the same. Sa'id ibn Jubayr said it with an oath: by Allah, they did not say it with their tongues. Ibn Kathir joins the two names to one wording. Al-Baghawi reports only this view, from both men, and sets no other beside it.",
+            "bn": "অন্য ব্যাখ্যাটি আসে প্রথম যুগের দুজনের কাছ থেকে। তাবারী নিজের সনদসহ তা আনেন, দুটি সনদই সালিমের মাধ্যমে। মুজাহিদ বলেন, তারা এ কথা মুখে আনেনি; আল্লাহই তাদের অন্তর থেকে তা জেনেছেন আর এর জন্য তাদের প্রশংসা করেছেন, যাতে আগ্রহী মানুষ এমন হতে আগ্রহী হয়। সাঈদ ইবন জুবাইর কসম করে বলেন: আল্লাহর কসম, তারা জিহ্বায় এ কথা বলেনি। ইবন কাসীর দুজনের নামে একটিই ভাষ্য দেন। বাগাভী দুজনের বরাতে শুধু এ মতটিই আনেন, পাশে আর কোনো মত রাখেন না।"
+          },
+          {
+            "en": "The last clause deserves a pause: li-yarghaba fi dhalika raghib, so that one who desires may desire it. On this reading the sentence was never heard at the meal. Allah knew what was in their hearts and put it into words, and people have recited those words ever since. What the givers kept to themselves became an invitation to everyone who hears the surah. Al-Qurtubi also sets down a line from Ibn 'Abbas (RA): such were their intentions in this world when they gave the food.",
+            "bn": "শেষের অংশটায় একটু থামা দরকার: লিইয়ারগাবা ফী যালিকা রাগিব, যাতে আগ্রহী মানুষ এতে আগ্রহী হয়। এ ব্যাখ্যায় খাওয়ার সময় বাক্যটা কেউ শোনেইনি। তাদের মনে কী ছিল, আল্লাহ জানতেন। তিনিই তা ভাষায় আনলেন, আর তখন থেকে মানুষ সেই কথা তিলাওয়াত করে আসছে। দাতারা যা নিজেদের মনে রেখেছিলেন, সূরাটি যে-ই শোনে তার জন্য তা দাওয়াত হয়ে গেল। কুরতুবী ইবন আব্বাস (রাঃ)-এর একটি কথাও আনেন: দুনিয়ায় খাবার খাওয়ানোর সময় তাদের নিয়ত এমনই ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Deed Does the Talking",
+          "bn": "কাজই যখন কথা বলে"
+        },
+        "p": [
+          {
+            "en": "A third way of putting it stands between the two. Ibn Kathir writes that they were saying this bi-lisan al-hal, with the tongue of their state, and then quotes Mujahid and Sa'id. As-Sa'di uses the same phrase: by their spending and feeding they aim at the Face of Allah, and they say with the tongue of their state what the verse says. The mouth may be silent, in other words, while the way a person acts says it for him. Al-Muyassar, explaining 76:7 to 76:10 together, chooses different words: they say within themselves, fi anfusihim, that they do this good seeking Allah's pleasure.",
+            "bn": "এ দুইয়ের মাঝখানে আরেকভাবে কথাটা বলা হয়েছে। ইবন কাসীর লেখেন, তারা এ কথা বলছিল বিলিসানিল হাল, অর্থাৎ অবস্থার ভাষায়। এরপরই তিনি মুজাহিদ ও সাঈদের কথা আনেন। সা'দীও একই শব্দ ব্যবহার করেন: খরচ করে আর খাইয়ে তারা আল্লাহর চেহারা চায়, আর আয়াতের কথাটা তারা বলে অবস্থার ভাষায়। সোজা কথায়, মুখ হয়তো চুপ, কিন্তু মানুষটার আচরণই তার হয়ে বলে দেয়। মুয়াসসার ৭৬:৭ থেকে ৭৬:১০ একসঙ্গে ব্যাখ্যা করতে গিয়ে অন্য শব্দ বেছে নেয়: তারা মনে মনে বলে, ফী আনফুসিহিম, এ ভালো কাজ তারা করছে আল্লাহর সন্তুষ্টি চেয়ে।"
+          },
+          {
+            "en": "So the sides are these: spoken with the tongue, never uttered but known to Allah from the heart, said by the state they were in, or said inwardly. This page does not settle it. What they share is plain. On every reading the sentence was true of the people it describes, and none of these comments makes it a formula that a giver must recite over a plate.",
+            "bn": "তাহলে মতগুলো দাঁড়ায় এমন: মুখে বলা হয়েছে; কখনো উচ্চারণ হয়নি, আল্লাহ অন্তর থেকে জেনেছেন; অবস্থাই তা বলেছে; অথবা মনে মনে বলা হয়েছে। এ লেখা কোনো একটিকে চূড়ান্ত করছে না। মিলের জায়গাটা পরিষ্কার। যে ব্যাখ্যাই ধরা হোক, আয়াত যাদের কথা বলছে তাদের বেলায় বাক্যটা সত্য ছিল। আর খাবারের থালা সামনে রেখে দাতাকে এ বাক্য পড়তেই হবে, এমন কথা এসব ব্যাখ্যার কোথাও নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Reward, but Not From You",
+          "bn": "সওয়াব চাই, তবে তোমাদের কাছে নয়"
+        },
+        "p": [
+          {
+            "en": "Li-wajhi llah, for the Face of Allah: the commentators explain the phrase by what the givers hoped for. At-Tabari: seeking Allah's pleasure and nearness to Him. Ibn Kathir: hoping for Allah's reward and His pleasure. Al-Muyassar: seeking what pleases Allah, and seeking His reward. Al-Qurtubi alone puts fear beside hope: for Allah, in dread of His punishment and in longing for His reward. That fear has a footing in the passage itself, for in the next verse, 76:10, the same speakers give it as their reason: we fear from our Lord a Day that is stern and distressful.",
+            "bn": "লিওয়াজহিল্লাহ, আল্লাহর চেহারার জন্য। দাতারা কী আশা করছিলেন, তাফসীরকারেরা তা দিয়েই কথাটা বোঝান। তাবারী: আল্লাহর সন্তুষ্টি আর তাঁর নৈকট্য চেয়ে। ইবন কাসীর: আল্লাহর সওয়াব ও সন্তুষ্টির আশায়। মুয়াসসার: আল্লাহ যাতে খুশি হন তা চেয়ে, আর তাঁর সওয়াব চেয়ে। আশার পাশে ভয়কে রাখেন একা কুরতুবী: আল্লাহর জন্য, তাঁর আযাবের ভয়ে আর তাঁর সওয়াবের আকাঙ্ক্ষায়। এ ভয়ের সূত্র আয়াতগুলোর ভেতরেই আছে। ঠিক পরের আয়াত ৭৬:১০-এ এই মানুষেরাই কারণ হিসেবে বলে: আমরা আমাদের রবের পক্ষ থেকে এক কঠিন, ভয়ংকর দিনের ভয় করি।"
+          },
+          {
+            "en": "None of this describes people who want nothing at all. The refusal carries one small word, minkum, from you. They do hope for a reward, and three of these glosses say so openly; they do not want it from the person eating. The surah later answers that hope, and the article on 76:12 to 76:22 follows how the words for repayment and thanks come back there as gifts from Allah. The same aim is named in 2:272 and 92:20. The article on 55:26 and 55:27 sets this verse beside 18:28, where the Face is again what is sought.",
+            "bn": "এর কোনোটিই এমন মানুষের ছবি নয়, যারা কিছুই চায় না। না-চাওয়ার বাক্যে ছোট একটি শব্দ আছে, মিনকুম, তোমাদের কাছ থেকে। সওয়াবের আশা তাদের আছেই, উপরের তিনটি ব্যাখ্যা তা খোলাখুলি বলে। শুধু যে খাচ্ছে, তার কাছ থেকে তারা তা চায় না। সূরাটি পরে সেই আশার জবাব দেয়। প্রতিদান আর কৃতজ্ঞতার শব্দ দুটি সেখানে কীভাবে আল্লাহর দান হয়ে ফিরে আসে, তা আছে ৭৬:১২ থেকে ৭৬:২২ আয়াতের আলোচনায়। একই উদ্দেশ্যের কথা আছে ২:২৭২ ও ৯২:২০ আয়াতে। ৫৫:২৬ ও ৫৫:২৭ আয়াতের আলোচনায় এ আয়াতের পাশে রাখা হয়েছে ১৮:২৮, সেখানেও চাওয়ার বিষয় আল্লাহর চেহারা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Money, Not Mention",
+          "bn": "টাকা নয়, নামডাকও নয়"
+        },
+        "p": [
+          {
+            "en": "Two things are turned down. Jaza' is the return: at-Tabari glosses it as thawab, a reward, al-Qurtubi as mukafa'a, a repayment, and al-Muyassar as 'iwad, something given in exchange. Shukur is the thanks. Al-Qurtubi: nor that you praise us for it. Al-Muyassar: we do not aim at praise or commendation from you. As-Sa'di puts the pair most briefly, no return in money and no praise in words. Between them the two words cover what a person can give back, whether it is in the hand or on the tongue.",
+            "bn": "দুটি জিনিস তারা চায় না। জাযা মানে বিনিময়। তাবারী এর অর্থ করেন সাওয়াব, প্রতিদান; কুরতুবী করেন মুকাফাআহ, শোধ; আর মুয়াসসার করে ইওয়ায, বদলে দেওয়া জিনিস। শুকূর হলো কৃতজ্ঞতা। কুরতুবীর কথায়: এর জন্য তোমরা আমাদের প্রশংসা করবে, তা-ও চাই না। মুয়াসসারের কথায়: তোমাদের কাছ থেকে প্রশংসা বা গুণগান আমাদের উদ্দেশ্য নয়। সা'দী জোড়াটা বলেন সবচেয়ে সংক্ষেপে: টাকাপয়সার প্রতিদান নয়, মুখের প্রশংসাও নয়। মানুষ যা ফিরিয়ে দিতে পারে, হাতে হোক বা মুখে, দুই শব্দ মিলে তার সবটাই ধরে ফেলে।"
+          },
+          {
+            "en": "Ibn Kathir adds a detail to the second: nor that you thank us 'inda n-nas, before people. That is narrower than thanks itself; it is the mention that builds a name. As-Sa'di and al-Muyassar speak of praise without that limit. On the form of the word, at-Tabari allows two explanations: a plural of shukr, as fulus is of fals, or a verbal noun like qu'ud, sitting, and khuruj, going out. Al-Baghawi gives only the second.",
+            "bn": "দ্বিতীয়টির সঙ্গে ইবন কাসীর একটু বাড়তি কথা যোগ করেন: ইনদান নাস, মানুষের সামনে তোমরা আমাদের কৃতজ্ঞতা জানাবে, তা-ও চাই না। এটি শুধু কৃতজ্ঞতার চেয়ে সরু অর্থ; এতে মানুষের নাম ছড়ায়। সা'দী ও মুয়াসসার প্রশংসার কথা বলেন এমন কোনো সীমা না টেনে। শব্দের গঠন নিয়ে তাবারী দুটি ব্যাখ্যার সুযোগ রাখেন। হয় এটি শুকর শব্দের বহুবচন, যেমন ফালস থেকে ফুলূস; নয়তো কু'ঊদ (বসা) আর খুরূজ (বের হওয়া) শব্দের মতো কাজের নাম। বাগাভী শুধু দ্বিতীয়টি বলেন।"
+          },
+          {
+            "en": "Think of who is being fed. A person in need, a child without a father and a captive have little to pay with. A word of thanks may be the one thing they can still offer, and the sentence releases them even from that. This too is our own reflection. Many of us would never ask a poor person to pay us back, yet we feel it when the thank-you does not come. The verse names that second wish right after the first, as one more thing a giver can want, and can stop wanting.",
+            "bn": "কাদের খাওয়ানো হচ্ছে, একবার ভাবুন। অভাবী মানুষ, বাবা-হারা শিশু আর বন্দি, শোধ দেওয়ার মতো তাদের তেমন কিছু নেই। হয়তো শুধু একটা কৃতজ্ঞতার কথাই তারা দিতে পারে, আর বাক্যটা সেই দায় থেকেও তাদের ছেড়ে দেয়। এটিও আমাদের নিজেদের ভাবনা। গরিব মানুষের কাছে টাকা ফেরত চাওয়ার কথা আমাদের অনেকের মাথায়ই আসে না। কিন্তু ধন্যবাদটা না এলে মনে ঠিকই লাগে। আয়াত প্রথম চাওয়ার পরপরই এই দ্বিতীয় চাওয়ার নাম নেয়। দাতার মনে এ চাওয়াও থাকতে পারে, আর তা ছেড়েও দেওয়া যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Guest's Side of It",
+          "bn": "যিনি পেলেন, তাঁর করণীয়"
+        },
+        "p": [
+          {
+            "en": "The commentaries read here bring no hadith to explain these words. A general one, not attached to the verse, speaks to the person who receives. Abu Dawud records it (1672) from 'Abdullah ibn 'Umar (RA), with no grading of his own. Among other instructions, the Prophet ﷺ tells anyone who has been done a kindness to recompense the one who did it, and, if he lacks the means, to pray for that person until he feels it has been repaid.",
+            "bn": "এখানে পড়া তাফসীরগুলো এ কথাগুলোর ব্যাখ্যায় কোনো হাদীস আনে না। তবে সাধারণ একটি হাদীস, যা এ আয়াতের সঙ্গে যুক্ত নয়, কথা বলে যিনি পেলেন তাঁর সঙ্গে। আবু দাউদ এটি বর্ণনা করেছেন (১৬৭২) আবদুল্লাহ ইবন উমর (রাঃ) থেকে, নিজে কোনো মান উল্লেখ করেননি। অন্য কয়েকটি নির্দেশের সঙ্গে নবী ﷺ সেখানে বলেন, কেউ উপকার করলে তার প্রতিদান দিতে হবে। সামর্থ্য না থাকলে তার জন্য দোয়া করে যেতে হবে, যতক্ষণ না মনে হয় শোধ হয়ে গেছে।"
+          },
+          {
+            "en": "The Arabic command there is fa-kafi'uhu, recompense him, from the same root as mukafa'a, the word al-Qurtubi uses for the return these givers do not want. The verse and the hadith speak to different people. The one who gives is shown wanting no repayment. The one who receives is told to offer it, and to pray when he has nothing else. So 'no need to thank me' tells nobody to stop being grateful. Thanking people stays a good habit, and narrations about it are at 93:11. Nor does the verse ask a giver to push thanks away when it comes.",
+            "bn": "হাদীসটির আরবি আদেশ হলো ফাকাফিঊহু, তার প্রতিদান দাও। কুরতুবী যে মুকাফাআহ শব্দ দিয়ে এই দাতাদের না-চাওয়া প্রতিদান বুঝিয়েছেন, এটি সেই একই ধাতু থেকে আসা। আয়াত আর হাদীস কথা বলে দুই আলাদা মানুষের সঙ্গে। যিনি দেন, তিনি শোধ চান না। যিনি পান, তাঁকে বলা হচ্ছে শোধ দিতে, আর কিছুই না থাকলে দোয়া করতে। তাই 'ধন্যবাদ লাগবে না' কথাটা কাউকে কৃতজ্ঞতা ছাড়তে বলে না। মানুষকে ধন্যবাদ দেওয়া ভালো অভ্যাসই থাকে, এ নিয়ে কয়েকটি হাদীস আছে ৯৩:১১ আয়াতের আলোচনায়। আর কেউ কৃতজ্ঞতা জানালে তা ফিরিয়ে দিতে হবে, আয়াত দাতাকে এমন কথাও বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Window Into Other Hearts",
+          "bn": "অন্যের নিয়ত মাপার আয়াত নয়"
+        },
+        "p": [
+          {
+            "en": "The verse praises certain givers; it does not hand us a measure for others. On the reading of Mujahid and Sa'id, their motive is known only because Allah knew it from their hearts, and no onlooker has that knowledge. So the verse licenses no verdict on the sincerity of any living person or community: not the donor whose name is on a wall, not the charity that thanks its supporters in public, not the guest who forgot to thank us. What spoils a gift, reminders, hurt and the wish for increase, is discussed at 2:264 and 30:39.",
+            "bn": "আয়াতটি কিছু দাতার প্রশংসা করে, অন্যদের মাপার ফিতা আমাদের হাতে তুলে দেয় না। মুজাহিদ ও সাঈদের ব্যাখ্যায় তাদের নিয়ত জানা গেছে শুধু এ কারণে যে আল্লাহ তাদের অন্তর থেকে তা জেনেছেন। বাইরে থেকে দেখা কোনো মানুষের সেই জ্ঞান নেই। তাই জীবিত কোনো ব্যক্তি বা সমাজের ইখলাস নিয়ে রায় দেওয়ার অনুমতি এ আয়াত দেয় না। যে দাতার নাম দেয়ালে লেখা, যে সংস্থা সবার সামনে দাতাদের ধন্যবাদ দেয়, যে মেহমান আমাদের ধন্যবাদ দিতে ভুলে গেছে, কারও ব্যাপারেই না। দান কিসে নষ্ট হয়, খোঁটা, কষ্ট দেওয়া আর বাড়তি পাওয়ার লোভ, সে আলোচনা আছে ২:২৬৪ ও ৩০:৩৯ আয়াতে।"
+          },
+          {
+            "en": "Nor is it a reason to leave one's own family unfed. Under this verse al-Qurtubi quotes al-Hakim at-Tirmidhi, who recalls two hadiths about what a person owes to his household: that the best charity is given from what is left over once one's needs are met, and that it is sin enough to neglect those who depend on you. The hadiths themselves are quoted at 2:219 and 4:85.",
+            "bn": "নিজের পরিবারকে না খাইয়ে রাখার অজুহাতও এ আয়াত নয়। এ আয়াতের নিচে কুরতুবী হাকীম তিরমিযীর কথা আনেন। পরিবারের প্রতি মানুষের দায়িত্ব নিয়ে তিনি দুটি হাদীস মনে করিয়ে দেন। একটির কথা, নিজের প্রয়োজন মেটার পর যা বাঁচে, তা থেকে দেওয়া দানই সেরা। অন্যটির কথা, যাদের ভরণপোষণ আপনার উপর, তাদের অবহেলা করাই গুনাহ হিসেবে যথেষ্ট। হাদীস দুটি উদ্ধৃত আছে ২:২১৯ ও ৪:৮৫ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "What is left is a question for one's own hand. After the plate has gone, what am I still waiting for? A message, a mention, a favour to be remembered later? If none of them comes and the gift feels wasted, the waiting has shown me something. The sentence need not be said aloud. It can be said before knocking on the door, to the One whose answer is wanted: this is for You, and I ask nothing for it from them.",
+            "bn": "বাকি থাকে নিজের হাতের কাছে একটা প্রশ্ন। খাবারের থালাটা চলে যাওয়ার পরও আমি কিসের অপেক্ষায় আছি? একটা মেসেজ, কারও মুখে আমার নাম, নাকি এমন এক উপকার, যা পরে মনে রাখা হবে? এর কিছুই যদি না আসে, আর দানটা জলে গেল বলে মনে হয়, তবে ওই অপেক্ষাই আমাকে কিছু একটা দেখিয়ে দিল। বাক্যটা জোরে বলার দরকার নেই। দরজায় টোকা দেওয়ার আগে মনে মনে তাঁকেই বলা যায়, যাঁর জবাবটা আমি চাই: এটা আপনার জন্য, এদের কাছে এর বদলে কিছু চাই না।"
+          }
+        ]
+      }
+    ]
+  },
   "76:11": {
     "sections": [
       {

@@ -66887,6 +66887,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Even while you are busy with good work, look up often enough to see who has come to you sincerely, and turn to them while they are still at the door.",
     "lessonBn": "ভালো কাজে ব্যস্ত থাকলেও মাঝে মাঝে মুখ তুলে দেখুন, খাঁটি মন নিয়ে কে আপনার কাছে এসেছে। সে দরজায় থাকতেই তার দিকে ফিরুন।"
+  },
+  "76:9": {
+    "reflectionEn": "Someone hungry is eating, and the one who brought the food wants nothing back, no return, not even a thank-you. It was for Allah's pleasure. Whether those words were spoken at the meal or only true in the heart, Allah knew them and let us hear them. I can usually say I want no repayment. The thank-you is harder. I notice when it does not come, when my name is left out, when the message stays unanswered. Being thanked is no wrong, and when I am the one receiving, I should be quick to thank. But when I give, whose answer am I waiting for? Perhaps the next plate I carry can leave my hands with that question already settled.",
+    "reflectionBn": "ক্ষুধার্ত কেউ খাচ্ছে, আর যিনি খাবার এনেছেন তিনি কিছুই ফেরত চান না। বিনিময় না, একটা ধন্যবাদও না। এ ছিল আল্লাহর সন্তুষ্টির জন্য। কথাগুলো খাওয়ার সময় মুখে বলা হোক, কিংবা শুধু মনেই সত্য থাকুক, আল্লাহ তা জানতেন আর আমাদেরও শুনিয়ে দিলেন। টাকা ফেরত চাই না, এ কথা আমি সহজেই বলতে পারি। কঠিন হলো ধন্যবাদটা। না এলে টের পাই। আমার নামটা বাদ পড়লে টের পাই, মেসেজের জবাব না এলেও। কেউ ধন্যবাদ দিলে তাতে দোষ নেই, আর আমি যখন পাই, তখন আমারই আগে ধন্যবাদ দেওয়া উচিত। কিন্তু যখন দিই, তখন কার জবাবের অপেক্ষায় থাকি? পরের থালাটা হাত থেকে যাওয়ার আগেই হয়তো এ প্রশ্নের ফয়সালা করে নেওয়া যায়।",
+    "pointsEn": [
+      "The last time I gave something, what did I quietly expect afterwards, and from whom?",
+      "Is there a kindness I still bring up, or remember with a sting, because nobody thanked me for it?",
+      "Can I do one good thing this week that no one will know to thank me for?",
+      "When someone is kind to me, do I thank them and pray for them, or do I take it as my due?",
+      "Do I guess at other people's motives in giving more often than I look at my own?"
+    ],
+    "pointsBn": [
+      "শেষবার যখন কাউকে কিছু দিয়েছি, মনে মনে তার পরে কী আশা করেছিলাম, আর কার কাছে?",
+      "এমন কোনো উপকার কি আছে, যার কথা আমি এখনো তুলি, কিংবা মনে পড়লে খোঁচা লাগে, কারণ কেউ ধন্যবাদ দেয়নি?",
+      "এ সপ্তাহে কি এমন একটা ভালো কাজ করতে পারি, যার জন্য ধন্যবাদ দেওয়ার কথা কেউ জানবেই না?",
+      "কেউ আমার উপকার করলে আমি কি তাকে ধন্যবাদ দিই, তার জন্য দোয়া করি, নাকি এটাকে নিজের পাওনা ধরে নিই?",
+      "নিজের নিয়তের দিকে যতবার তাকাই, অন্যের দানের নিয়ত নিয়ে কি তার চেয়ে বেশি আন্দাজ করি?"
+    ],
+    "lessonEn": "When you give, look to Allah for the answer, not to the one you helped; and when you are the one helped, be the first to give thanks.",
+    "lessonBn": "যখন দেন, জবাবের আশা রাখুন আল্লাহর কাছে, যাকে সাহায্য করলেন তার কাছে নয়। আর যখন আপনি সাহায্য পান, তখন সবার আগে আপনিই কৃতজ্ঞতা জানান।"
   }
 };
 
