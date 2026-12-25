@@ -3003,6 +3003,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "16:28": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Description Carried Over",
+          "bn": "আগের আয়াতের কথার জের"
+        },
+        "p": [
+          {
+            "en": "Alladhina tatawaffahumu l-mala'ikatu zalimi anfusihim: those whom the angels take in death while they are wronging themselves. The verse opens with those whom, not with a name, so it leans on what came before it, and 16:27 ended on the disbelievers. At-Tabari begins his comment by repeating that ending: those given knowledge said that disgrace and evil are today upon whoever disbelieved in Allah. Then he runs straight on into whom the angels take. On his telling, the description belongs to what they say on the Day of Resurrection.",
+            "bn": "আল্লাযীনা তাতাওয়াফফাহুমুল মালাইকাতু যালিমী আনফুসিহিম: ফেরেশতারা যাদের প্রাণ নেয় এমন অবস্থায় যে তারা নিজেদের প্রতি যুলম করছে। আয়াত শুরু হয়েছে 'যাদের' দিয়ে, কোনো নাম দিয়ে নয়। তাই অর্থ বুঝতে পেছনে তাকাতে হয়, আর ১৬:২৭ শেষ হয়েছিল কাফিরদের কথায়। তাবারী সেই শেষটুকু আবার বলেই আলোচনা শুরু করেন: যাদের জ্ঞান দেওয়া হয়েছিল তারা বলল, আজ লাঞ্ছনা আর মন্দ তার উপর, যে আল্লাহর সঙ্গে কুফরি করেছে। সেখান থেকে তিনি সোজা চলে যান তাদের কথায়, ফেরেশতারা যাদের প্রাণ নেয়। তাঁর বর্ণনায় এ বিবরণ কিয়ামতের দিন জ্ঞানীদের বলা কথারই অংশ।"
+          },
+          {
+            "en": "Al-Muyassar runs the two verses together in the same way. Ibn Kathir starts afresh: Allah is telling of the state of the idolaters, who wrong themselves, when death is upon them and the angels come to take their souls. Al-Qurtubi says only that this describes the disbelievers. Al-Baghawi identifies the takers as the angel of death and his helpers, whom the reflection on 32:11 explains, and he notes that Hamza read the verb with the letter ya', yatawaffahum.",
+            "bn": "মুয়াসসারও আয়াত দুটি এভাবে একটানা পড়ে। ইবন কাসীর শুরু করেন নতুন করে। তাঁর কথায়, মুশরিকরা নিজেদের প্রতি যুলমকারী। তাদের মৃত্যু যখন উপস্থিত হয় আর ফেরেশতারা প্রাণ নিতে আসে, তখন তাদের কী অবস্থা হয়, আল্লাহ সে খবর দিচ্ছেন। কুরতুবী শুধু বলেন, এ হলো কাফিরদের বর্ণনা। প্রাণ কারা নেয়, বাগাভী তা জানিয়ে দেন: মৃত্যুর ফেরেশতা আর তাঁর সহকারীরা। তাঁদের কথা আছে ৩২:১১ আয়াতের আলোচনায়। বাগাভী আরও জানান, হামযা ক্রিয়াটি পড়েছেন ইয়া অক্ষর দিয়ে, ইয়াতাওয়াফফাহুম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The State Death Found",
+          "bn": "মৃত্যু যে অবস্থায় পেল"
+        },
+        "p": [
+          {
+            "en": "Zalimi anfusihim is more than a second fact about them. Al-Qurtubi and al-Baghawi both explain its grammar: it is a hal, a phrase for the state someone is in while something happens to him. The angels take them, and this is how they are when they are taken. Al-Baghawi fills it in as, in the state of their disbelief. At-Tabari has, while they are upon their disbelief and their associating partners with Allah, and al-Muyassar too names the wrong as disbelief.",
+            "bn": "যালিমী আনফুসিহিম তাদের সম্পর্কে নিছক বাড়তি একটা তথ্য নয়। কুরতুবী ও বাগাভী দুজনেই এর ব্যাকরণ বলে দেন: এটি 'হাল', অর্থাৎ কারও সঙ্গে কিছু ঘটার সময় সে যে অবস্থায় থাকে, তার বিবরণ। ফেরেশতারা তাদের প্রাণ নেয়, আর নেওয়ার মুহূর্তে তারা ঠিক এমনই। বাগাভী কথাটা পূর্ণ করেন এভাবে: তাদের কুফরের অবস্থায়। তাবারী বলেন, তখনো তারা কুফরের উপর, আল্লাহর সঙ্গে শিরকের উপর। মুয়াসসারও এ যুলমের নাম দেয় কুফর।"
+          },
+          {
+            "en": "How does someone wrong himself? Al-Qurtubi answers in half a line: they brought their own selves to the places of ruin. As-Sa'di looks at how much of it there was. The angels take them in a state in which their wrongdoing and their straying had grown great. He then recalls what wrongdoers meet at that hour. The reflections on 8:50, 6:93 and 47:27 deal with that, and it is not retold here. How the harm of such wrong falls back on its doer is treated in the reflection on 16:33.",
+            "bn": "মানুষ নিজের প্রতি যুলম করে কীভাবে? কুরতুবী আধা লাইনে জবাব দেন: তারা নিজেরাই নিজেদের ধ্বংসের জায়গায় এনে ফেলেছে। সা'দীর চোখ পড়ে পরিমাণের দিকে। ফেরেশতারা তাদের প্রাণ নেয় এমন অবস্থায়, যখন তাদের যুলম আর গোমরাহি অনেক বেড়ে গেছে। এরপর তিনি মনে করিয়ে দেন, সে সময় যালিমদের সামনে কী আসে। ৮:৫০, ৬:৯৩ আর ৪৭:২৭ আয়াতের আলোচনায় সে কথা আছে, এখানে তা আবার বলা হলো না। এমন যুলমের ক্ষতি কীভাবে যুলমকারীর নিজের উপরেই এসে পড়ে, তা আছে ১৬:৩৩ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "'Ikrima in Three Wordings",
+          "bn": "ইকরিমার কথা, তিন বর্ণনায়"
+        },
+        "p": [
+          {
+            "en": "So far the words have been read of disbelievers in general. A report from 'Ikrima ties them to particular people. At-Tabari gives it with its chain: there were people in Makkah who had affirmed Islam and had not emigrated. They were taken out to Badr against their will, some of them were killed, and Allah sent down these words about them. Al-Qurtubi relates much the same from him, adding that the verse came down in Madinah and that it was Quraysh who took them out. In his telling the wrong they did themselves was staying in Makkah and leaving the emigration.",
+            "bn": "এতক্ষণ কথাগুলো পড়া হলো সাধারণভাবে কাফিরদের সম্পর্কে। ইকরিমার একটি বর্ণনা এগুলোকে নির্দিষ্ট কিছু মানুষের সঙ্গে জুড়ে দেয়। তাবারী সেটি সনদসহ আনেন: মক্কায় কিছু মানুষ ছিল, যারা ইসলাম স্বীকার করেছিল কিন্তু হিজরত করেনি। তাদের ইচ্ছার বিরুদ্ধে বদরে নিয়ে যাওয়া হয়, কয়েকজন সেখানে নিহত হয়, আর আল্লাহ তাদের সম্পর্কে এ কথাগুলো নাযিল করেন। কুরতুবীও তাঁর কাছ থেকে প্রায় একই কথা আনেন। তাতে বাড়তি আছে, আয়াতটি নাযিল হয়েছে মদীনায়, আর তাদের বের করে নিয়েছিল কুরাইশ। তাঁর বর্ণনায় নিজেদের প্রতি তাদের যুলম ছিল মক্কায় থেকে যাওয়া আর হিজরত না করা।"
+          },
+          {
+            "en": "Al-Baghawi reports 'Ikrima in one short line that says something else: he meant by this the disbelievers who were killed at Badr. So one man's view has come down in wordings that do not describe the same people, and none of the three commentators stops to reconcile them. At-Tabari and al-Qurtubi both give the general reading first and this one after it, and neither argues against it. The report in al-Bukhari (4596) and the dispute over such men belong to 4:97, whose opening is nearly the same, and the reflection on 4:97 to 4:99 sets them out.",
+            "bn": "বাগাভী ইকরিমার কথা আনেন ছোট্ট এক লাইনে, আর সেখানে কথাটা অন্যরকম: এর উদ্দেশ্য বদরে নিহত কাফিরেরা। একই মানুষের মত তাহলে এমন কয়েক রকম শব্দে পৌঁছেছে, যা একই লোকদের কথা বলে না। তিনজন তাফসীরকারের কেউই থেমে এগুলোর মধ্যে মিল করাননি। তাবারী ও কুরতুবী দুজনেই সাধারণ অর্থটি আগে আনেন, এটি আনেন পরে, আর কেউই এর বিরুদ্ধে যুক্তি দেন না। বুখারীর বর্ণনা (৪৫৯৬) আর এমন মানুষদের নিয়ে মতভেদের জায়গা হলো ৪:৯৭, যার শুরুটা প্রায় একই রকম। ৪:৯৭ থেকে ৪:৯৯ আয়াতের আলোচনায় তা বিস্তারিত আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Peace, Surrender or Humility",
+          "bn": "শান্তি, আত্মসমর্পণ, নাকি নত হওয়া"
+        },
+        "p": [
+          {
+            "en": "Fa-alqawu s-salam: literally, then they threw as-salam. What did they throw? Al-Qurtubi's first answer is al-istislam, giving oneself up. Then, under 'Ikrima's reading, he takes the phrase to mean their going out with them, and lists three senses for the word. Al-Akhfash said it is sulh, the making of peace. Qutrub said it is surrender. Muqatil said it is khudu', humbling oneself. Al-Qurtubi sets the three names and their three words next to each other and chooses none.",
+            "bn": "ফা-আলকাউস সালাম: আক্ষরিক অর্থে, তখন তারা 'আস-সালাম' ছুঁড়ে দিল। কী ছুঁড়ে দিল তারা? কুরতুবীর প্রথম জবাব আল-ইসতিসলাম, নিজেকে সঁপে দেওয়া। এরপর ইকরিমার মতের আলোচনায় তিনি কথাটার অর্থ করেন ওদের সঙ্গে তাদের বেরিয়ে যাওয়া, আর শব্দটির তিনটি অর্থ জানান। আখফাশ বলেছেন, এটি সুলহ, শান্তি স্থাপন। কুতরুব বলেছেন, আত্মসমর্পণ। মুকাতিল বলেছেন, খুদূ', নত হওয়া। কুরতুবী তিনজনের নাম আর তাঁদের তিনটি শব্দ পাশাপাশি রাখেন, কোনোটি বেছে নেন না।"
+          },
+          {
+            "en": "The same phrase can therefore be looking at different moments. On the general reading it is what people do when death is in front of them. On 'Ikrima's it goes back earlier, to the day these men went along with those who took them out. Later in this surah, 16:87 uses the phrase of those who offer their submission to Allah on the Day. That link is our own, and the commentaries read here do not make it. The verse just before it, 16:86, has the same verb with a reply as the thing thrown, and its own reflection explains it.",
+            "bn": "একই কথা তাহলে ভিন্ন ভিন্ন মুহূর্তের দিকে তাকাতে পারে। সাধারণ অর্থে এ হলো মৃত্যু সামনে এসে দাঁড়ালে মানুষ যা করে। ইকরিমার মতে তা আরও আগের কথা, যেদিন এই মানুষেরা তাদের বের করে নেওয়া লোকদের সঙ্গে চলে গিয়েছিল। এই সূরাতেই পরে, ১৬:৮৭ আয়াতে, কথাটি এসেছে তাদের বেলায়, যারা কিয়ামতের দিন আল্লাহর কাছে আত্মসমর্পণ করবে। এই যোগসূত্র আমাদের নিজেদের, এখানে পড়া তাফসীরগুলো তা টানে না। ঠিক আগের আয়াত ১৬:৮৬-তে আছে একই ক্রিয়া, সেখানে ছুঁড়ে দেওয়া হয় একটি জবাব। সে কথা আছে ওই আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Giving In, Then Denying",
+          "bn": "হার মানা, তারপর অস্বীকার"
+        },
+        "p": [
+          {
+            "en": "When did they give in? At-Tabari: they surrendered to Allah's command and yielded to Him once they saw with their own eyes that death had come down on them. Al-Muyassar says much the same. Al-Qurtubi says what they admitted, that lordship belongs to Allah. Al-Muyassar and as-Sa'di add that they disowned what they used to worship besides Him. Ibn Kathir chooses a verb of display, azharu: they showed hearing, obedience and compliance. The abridged English takes this as pretence: they will make it appear as if they used to listen and obey.",
+            "bn": "কখন তারা হার মানল? তাবারী বলেন, যখন নিজের চোখে দেখল মৃত্যু নেমে এসেছে, তখন তারা আল্লাহর হুকুমের কাছে আত্মসমর্পণ করল, তাঁর অনুগত হলো। মুয়াসসারের কথাও প্রায় একই। কুরতুবী বলেন তারা কী মেনে নিল: প্রভুত্ব আল্লাহর। মুয়াসসার ও সা'দী যোগ করেন, আল্লাহকে ছেড়ে যাদের ইবাদত করত, তাদের তারা অস্বীকার করল। ইবন কাসীর বেছে নেন দেখানোর ক্রিয়া, 'আযহারূ': তারা শোনা, মানা আর অনুগত হওয়া প্রকাশ করল। সংক্ষিপ্ত ইংরেজি সংস্করণ একে ভান হিসেবে নেয়: তারা এমন ভাব দেখাবে যেন শুনত আর মানত।"
+          },
+          {
+            "en": "What follows says something about it. Straight after the surrender comes a denial. They stop resisting, and they still do not tell the truth about what they did. None of the commentators draws this out in so many words; it comes from reading the two halves of the sentence together. Yielding to a power that can no longer be refused is not the same as being honest about what was done, and here the first has come without the second. A person can give up every argument with his Lord and go on arguing about himself.",
+            "bn": "এর পরের কথাটুকু অনেক কিছু বলে দেয়। আত্মসমর্পণের ঠিক পরেই আসে অস্বীকার। তারা আর বাধা দেয় না, অথচ নিজেদের কাজ সম্পর্কে সত্যটাও বলে না। তাফসীরকারদের কেউ কথাটা এভাবে খুলে বলেননি, বাক্যের দুই অংশ একসঙ্গে পড়লে এমনই মনে হয়। যে শক্তিকে আর ঠেকানো যায় না তার কাছে নত হওয়া এক কথা। নিজের কাজের ব্যাপারে সৎ হওয়া আরেক কথা। এখানে প্রথমটা এসেছে, দ্বিতীয়টা আসেনি। মানুষ তার রবের সঙ্গে সব তর্ক ছেড়ে দিয়েও নিজেকে নিয়ে তর্ক চালিয়ে যেতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "We Did No Evil",
+          "bn": "কোনো মন্দ কাজ করিনি"
+        },
+        "p": [
+          {
+            "en": "Ma kunna na'malu min su': we were not doing any evil. Nothing in the Arabic announces that they are now the ones speaking. At-Tabari explains that something has been left out, because the listener understands it from the rest: they said. Al-Qurtubi, al-Baghawi and Ibn Kathir each supply a word for saying too. And what evil do they mean? Al-Qurtubi and al-Baghawi answer, shirk. Al-Muyassar makes it wider, no act of disobedience at all, and at-Tabari's paraphrase is as wide: we were not disobeying Allah.",
+            "bn": "মা কুন্না না'মালু মিন সূ': আমরা তো কোনো মন্দ কাজ করতাম না। কথাটা যে এবার তাদের মুখের, আরবিতে তা আলাদা করে বলা নেই। তাবারী বোঝান, একটা শব্দ এখানে বাদ রাখা হয়েছে, কারণ বাকি কথা থেকেই শ্রোতা তা বুঝে নেয়: 'তারা বলল'। কুরতুবী, বাগাভী ও ইবন কাসীরও নিজেদের ব্যাখ্যায় 'বলা'র একটি শব্দ জুড়ে দেন। কোন মন্দের কথা তারা বলছে? কুরতুবী ও বাগাভীর জবাব, শিরক। মুয়াসসার অর্থটা আরও ছড়িয়ে দেয়: কোনো গুনাহই নয়। তাবারীর ব্যাখ্যাও তেমনি ব্যাপক: আমরা আল্লাহর নাফরমানি করতাম না।"
+          },
+          {
+            "en": "Why say it, to angels who have come for the soul? At-Tabari answers that they lied, holding on to falsehood in the hope that it would save them. As-Sa'di, speaking of the Day, gives much the same motive: they think denying will help them. Ibn Kathir hears the same voice on the Day of Resurrection, in 6:23, by Allah, our Lord, we were not associators, and in 58:18, where they swear to Him as they swear to you. That oath has its own reflection at 6:23. On his reading the denial has already been tried once, at death.",
+            "bn": "যে ফেরেশতারা প্রাণ নিতে এসেছে, তাদের সামনে এ কথা কেন? তাবারীর জবাব, তারা মিথ্যা বলল, বাতিলকে আঁকড়ে ধরল এই আশায় যে তাতে রক্ষা পাবে। সা'দী কিয়ামতের দিনের প্রসঙ্গে প্রায় একই কারণ বলেন: তারা ভাবে, অস্বীকার করলে লাভ হবে। ইবন কাসীর একই সুর শোনেন কিয়ামতের দিনেও। ৬:২৩ আয়াতে: আমাদের রব আল্লাহর কসম, আমরা মুশরিক ছিলাম না। আর ৫৮:১৮ আয়াতে, যেখানে তারা তাঁর কাছে কসম করবে, যেমন তোমাদের কাছে করে। ওই কসমের কথা আছে ৬:২৩ আয়াতের আলোচনায়। তাঁর ব্যাখ্যায় এই অস্বীকারের চেষ্টা এর আগেই একবার হয়ে গেছে, মৃত্যুর সময়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Says Bala to Them",
+          "bn": "তাদের 'বালা' বললেন কে"
+        },
+        "p": [
+          {
+            "en": "Bala inna llaha 'alimun bima kuntum ta'malun: yes indeed, Allah is Knowing of what you used to do. The reply comes without a named speaker. Al-Qurtubi and al-Baghawi give it to the angels. At-Tabari and Ibn Kathir give it to Allah, who declares their words false. As-Sa'di and al-Muyassar say only that it is said to them. How the word bala turns a denial around is set out in the reflection on 16:38.",
+            "bn": "বালা ইন্নাল্লাহা আলীমুম বিমা কুনতুম তা'মালূন: হ্যাঁ, অবশ্যই! তোমরা যা করতে, আল্লাহ তা ভালো করেই জানেন। জবাবটা কে দিচ্ছেন, আয়াতে তাঁর নাম নেই। কুরতুবী ও বাগাভীর মতে এ কথা ফেরেশতাদের। তাবারী ও ইবন কাসীরের মতে এ কথা আল্লাহর, তিনি তাদের দাবি মিথ্যা বলে দিচ্ছেন। সা'দী ও মুয়াসসার শুধু বলেন, তাদের বলা হবে। 'বালা' শব্দটি কীভাবে অস্বীকারকে উল্টে দেয়, তা আছে ১৬:৩৮ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "At-Tabari fills in what they had denied: you used to do evil and turn people away from the path of Allah. Then he explains the closing words. Allah has knowledge of the disobedience you used to do in the world, and of what you did there that angers Him. The answer in the verse brings no list and calls no witness. It takes up their own verb. They said ma kunna na'malu, we were not doing, and the reply ends on ma kuntum ta'malun, what you were doing.",
+            "bn": "তারা যা অস্বীকার করেছিল, তাবারী তা পূরণ করে দেন: তোমরা মন্দ কাজ করতে, আর মানুষকে আল্লাহর পথ থেকে ফিরিয়ে রাখতে। এরপর তিনি শেষ কথাটির ব্যাখ্যা দেন। দুনিয়ায় তোমরা যেসব নাফরমানি করতে, যা কিছু তাঁকে অসন্তুষ্ট করে, সবই আল্লাহর জানা। আয়াতের জবাবে কোনো তালিকা নেই, কোনো সাক্ষীও ডাকা হয় না। জবাবটা তাদের নিজেদের ক্রিয়াটাই তুলে নেয়। তারা বলেছিল 'মা কুন্না না'মালু', আমরা করতাম না। আর জবাব শেষ হয় 'মা কুনতুম তা'মালূন' দিয়ে, তোমরা যা করতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "At Death, or on the Day",
+          "bn": "মৃত্যুর সময়, নাকি কিয়ামতের দিন"
+        },
+        "p": [
+          {
+            "en": "When is this said? At-Tabari, Ibn Kathir, al-Qurtubi and al-Muyassar connect it with the moment of death. As-Sa'di places the denial elsewhere. This is at some of the standing-places of the Resurrection, he writes, where they deny what they had been upon in the world. When their limbs testify against them and the truth of it becomes plain, they admit and confess. The testimony of the limbs belongs to 36:65 and 41:20, and the reflections there tell it.",
+            "bn": "এ কথা বলা হয় কখন? তাবারী, ইবন কাসীর, কুরতুবী ও মুয়াসসার একে মৃত্যুর মুহূর্তের সঙ্গে জোড়েন। সা'দী অস্বীকারটাকে রাখেন অন্য জায়গায়। তিনি লেখেন, এটা কিয়ামতের কোনো কোনো অবস্থানস্থলের কথা। দুনিয়ায় তারা যেমন ছিল, সেখানে তারা তা অস্বীকার করবে। তারপর যখন তাদের অঙ্গপ্রত্যঙ্গ তাদের বিরুদ্ধে সাক্ষ্য দেবে আর আসল অবস্থা স্পষ্ট হয়ে যাবে, তখন তারা মেনে নেবে, স্বীকার করবে। অঙ্গপ্রত্যঙ্গের সেই সাক্ষ্যের কথা ৩৬:৬৫ আর ৪১:২০ আয়াতের, সেখানকার আলোচনায় তা আছে।"
+          },
+          {
+            "en": "The two placings agree on the outcome. Denial will not help you at all, as-Sa'di writes. Al-Qurtubi says that, on the general reading, no disbeliever or hypocrite leaves this world until he yields, surrenders and is humbled, and that neither repentance nor faith benefits them then. He quotes 40:85, and the reflection there explains how a true statement can come too late. None of the commentaries read here brings a hadith of the Prophet ﷺ for this verse, so none is quoted.",
+            "bn": "সময় নিয়ে মত দুটি হলেও পরিণতি একই। সা'দী লেখেন, অস্বীকার তোমাদের কোনো কাজেই আসবে না। কুরতুবী বলেন, সাধারণ অর্থটি ধরলে কোনো কাফির বা মুনাফিক নত না হয়ে, আত্মসমর্পণ না করে, বিনীত না হয়ে দুনিয়া ছাড়ে না। আর তখন তওবা বা ঈমান কোনোটিই তাদের উপকার করে না। তিনি ৪০:৮৫ আয়াত উদ্ধৃত করেন। সত্য কথাও কীভাবে দেরিতে আসতে পারে, তা আছে সেই আয়াতের আলোচনায়। এখানে পড়া তাফসীরগুলোর কোনোটিই এ আয়াতে নবী ﷺ-এর কোনো হাদীস আনে না, তাই এখানেও কোনো হাদীস উদ্ধৃত হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Question for the Living",
+          "bn": "প্রশ্নটা জীবিতদের জন্য"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes, and it licenses nothing against any living person or community. It licenses no verdict on the dead either. No one can say of a person who is dying, or who has died, that this verse is about them. The commentators explain it from its own words or from a report about Badr, and none of them gives a sign by which a family or a neighbour could recognise it.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। মৃতদের সম্পর্কে রায় দেওয়ার অনুমতিও নেই। যে মানুষ মৃত্যুশয্যায়, কিংবা যে মারা গেছে, তার সম্পর্কে কেউ বলতে পারে না যে এ আয়াত তার কথা বলছে। তাফসীরকারেরা এর ব্যাখ্যা করেন আয়াতের শব্দ থেকে, অথবা বদরের একটি বর্ণনা থেকে। পরিবার বা প্রতিবেশী দেখে চিনে নিতে পারে, এমন কোনো আলামত তাঁদের কেউই দেন না।"
+          },
+          {
+            "en": "If you have lost someone, the verse does not ask you to search their last hours for a clue. We add 56:84 and 56:85, which the commentaries read here do not bring in, spoken to those beside a departing soul: you are looking on, and We are nearer to him than you, but you do not see. The reflection there takes nothing seen at a bedside as evidence of anyone's standing with Allah. Silence, confusion or a hard word near the end can come from illness, pain and fear. What they did, and how they met their Lord, He knows, and you are not asked to answer for it.",
+            "bn": "আপনি যদি কাউকে হারিয়ে থাকেন, এ আয়াত আপনাকে তাঁর শেষ সময়গুলো হাতড়ে কোনো ইঙ্গিত খুঁজতে বলে না। এর পাশে আমরা নিজেরা রাখছি ৫৬:৮৪ ও ৫৬:৮৫, এখানে পড়া তাফসীরগুলো তা রাখে না। প্রাণ চলে যাওয়ার সময় যারা পাশে থাকে, সেখানে তাদের বলা হয়: তোমরা তাকিয়ে থাকো, আর আমি তোমাদের চেয়ে তার বেশি কাছে, কিন্তু তোমরা দেখতে পাও না। মৃত্যুশয্যার পাশে যা চোখে পড়ে, ওই আয়াত দুটির আলোচনায় তাকে আল্লাহর কাছে কারও মর্যাদার প্রমাণ ধরা হয়নি। শেষ দিকে চুপ হয়ে যাওয়া, এলোমেলো কথা বা একটা কঠিন কথা রোগ, যন্ত্রণা আর ভয় থেকেও আসতে পারে। তিনি কী করেছেন, কীভাবে তাঁর রবের সামনে গেছেন, তা রবই জানেন। এর জবাব দেওয়ার ভার আপনার উপর নেই।"
+          },
+          {
+            "en": "For the living there is a way in, and it is the state. We find it, not the commentaries read here, by setting this verse beside 16:32. That verse opens with the same words, those whom the angels take in death, and closes with the same words, what you used to do. Between them the state is different: there it is good and pure. The reflection on 16:33 sets the two deathbeds together. Repentance can still change a state while there is time. Today is one of the days that shape it.",
+            "bn": "জীবিতদের জন্য এ আয়াতে ঢোকার একটা পথ আছে, আর তা হলো ওই 'অবস্থা'। পথটা আমরা পাই এ আয়াতকে ১৬:৩২ আয়াতের পাশে রেখে, এখানে পড়া তাফসীরগুলো থেকে নয়। ১৬:৩২ শুরু হয় একই কথায়, ফেরেশতারা যাদের প্রাণ নেয়, আর শেষও হয় একই কথায়, তোমরা যা করতে। মাঝখানে অবস্থাটা আলাদা: সেখানে তারা পবিত্র। ১৬:৩৩ আয়াতের আলোচনায় এই দুই মৃত্যুশয্যা পাশাপাশি রাখা হয়েছে। সময় থাকতে তওবা একজনের অবস্থা বদলে দিতে পারে। আজকের দিনটাও সেই অবস্থা গড়ে তোলার একটা দিন।"
+          },
+          {
+            "en": "The people in this verse spoke when death had left them nothing to hold out with, and what they said was a denial. In as-Sa'di's account the admission comes in the end anyway, once their own limbs have testified. What is open today is to make it early and unforced: to take one wrong, call it by its own name before Allah, and ask Him to forgive it. That tells Him nothing He does not know. It only ends our pretending that there was nothing to tell.",
+            "bn": "এ আয়াতের মানুষেরা মুখ খুলল তখন, যখন মৃত্যুর সামনে তাদের আর ঠেকিয়ে রাখার মতো কিছু ছিল না, আর যা বলল তা ছিল অস্বীকার। সা'দীর বর্ণনায় স্বীকারোক্তি শেষ পর্যন্ত আসেই, তাদের নিজেদের অঙ্গপ্রত্যঙ্গ সাক্ষ্য দেওয়ার পর। আজ যা খোলা আছে, তা হলো আগেভাগে, কোনো চাপ ছাড়াই তা করা। একটা অন্যায় বেছে নিন, আল্লাহর সামনে সেটাকে তার আসল নামে ডাকুন, আর তাঁর কাছে মাফ চান। এতে তাঁর অজানা কিছু তাঁকে জানানো হয় না। শুধু আমাদের এই ভানটুকু শেষ হয় যে বলার মতো কিছু ছিল না।"
+          }
+        ]
+      }
+    ]
+  },
   "16:30": {
     "sections": [
       {

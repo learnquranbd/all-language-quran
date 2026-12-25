@@ -67527,6 +67527,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Treat your word as something you will be asked about, and look after whatever belongs to someone who cannot check on you, an orphan above all, in the best way you can.",
     "lessonBn": "দেওয়া কথাকে এমন জিনিস ভাবুন, যা নিয়ে একদিন জিজ্ঞাসা হবে। আর যে আপনার হিসাব নিতে পারে না, বিশেষ করে এতিম, তার জিনিস আগলে রাখুন সবচেয়ে ভালোভাবে।"
+  },
+  "16:28": {
+    "reflectionEn": "The angels come, and there is nothing left to hold out for. They give in. Then, with the surrender hardly made, they say: we were not doing any evil. The answer is short. Yes, you were, and Allah knows what you used to do. It is possible, then, to stop resisting and still not tell the truth. No one can say of a dying or dead person that this verse is about them, and it asks no grieving family to wonder. It speaks to me while I can still speak freely. There are things I describe more kindly than they were. What state am I living in today? Which wrong could I call by its own name before Allah tonight, with nobody forcing me?",
+    "reflectionBn": "ফেরেশতারা এসে গেছে, ঠেকিয়ে রাখার মতো আর কিছু নেই। তারা হার মানে। কিন্তু আত্মসমর্পণ শেষ হতে না হতেই বলে ওঠে: আমরা তো কোনো মন্দ কাজ করতাম না। জবাবটা ছোট। হ্যাঁ, করতে, আর তোমরা যা করতে আল্লাহ তা জানেন। তাহলে বাধা দেওয়া ছেড়ে দিয়েও সত্যটা না বলা যায়। মৃত্যুপথযাত্রী বা মৃত কারও সম্পর্কে কেউ বলতে পারে না যে এ আয়াত তার কথা বলছে। কোনো শোকার্ত পরিবারকেও আয়াতটি দুশ্চিন্তায় পড়তে বলে না। এ কথা আমাকে বলা, যখন আমি এখনো নিজের ইচ্ছায় মুখ খুলতে পারি। কিছু কাজের কথা আমি যতটা সুন্দর করে বলি, সেগুলো ততটা সুন্দর ছিল না। আজ আমি কোন অবস্থায় দিন কাটাচ্ছি? কোন অন্যায়টাকে আজ রাতে আল্লাহর সামনে তার আসল নামে ডাকতে পারি, কেউ বাধ্য না করলেও?",
+    "pointsEn": [
+      "Which wrong of mine do I keep describing in softer words than it deserves?",
+      "When I say I have done nothing wrong, whom am I trying to convince?",
+      "If I were taken today, in what state would I be found, and what would I want to change before tonight?",
+      "Where have I given in outwardly, only because I had no choice, while my heart still argues?",
+      "Can I leave the endings of other people to Allah and spend that worry on my own days?"
+    ],
+    "pointsBn": [
+      "আমার কোন অন্যায়টাকে আমি বারবার নরম কথায় ঢেকে বলি?",
+      "যখন বলি আমি তো কোনো ভুল করিনি, তখন আসলে কাকে বোঝাতে চাইছি?",
+      "আজই যদি আমার ডাক আসে, কোন অবস্থায় আমাকে পাওয়া যাবে? আর আজ রাতের আগে আমি কী বদলাতে চাইব?",
+      "কোথায় আমি শুধু উপায় নেই বলে বাইরে থেকে মেনে নিয়েছি, অথচ মন এখনো তর্ক করে চলেছে?",
+      "অন্যদের শেষ পরিণতির ভার আল্লাহর হাতে ছেড়ে দিয়ে সেই চিন্তাটুকু কি নিজের দিনগুলোর জন্য খরচ করতে পারি?"
+    ],
+    "lessonEn": "Call your own wrongs by their name before Allah while you are still free to, for He already knows them, and leave every other person's ending to Him.",
+    "lessonBn": "নিজের ইচ্ছায় বলার সুযোগ থাকতেই আল্লাহর সামনে নিজের অন্যায়কে তার আসল নামে ডাকুন, তিনি তো তা জানেনই। আর অন্য সবার শেষ পরিণতি তাঁর হাতে ছেড়ে দিন।"
   }
 };
 
