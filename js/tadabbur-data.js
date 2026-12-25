@@ -63513,6 +63513,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When Allah's verses are recited to you, stay awake to them: listen, try to understand, and let at least one thing in you change before you move on.",
     "lessonBn": "আল্লাহর আয়াত সামনে এলে মন জাগিয়ে রাখুন। শুনুন, বোঝার চেষ্টা করুন, আর উঠে যাওয়ার আগে নিজের অন্তত একটা কিছু বদলাতে দিন।"
+  },
+  "30:7": {
+    "reflectionEn": "I can tell when a price is unfair, when rain is on its way, which road will be blocked at five. This verse does not laugh at knowledge like that. It shows where it stops. When word came that beaten Rome would rise again, some people looked for a cause, saw none, and were sure it could not happen. They had read the surface well and left out the One who moves it. And of the life to come they were heedless. The verse is not handed to me for grading my neighbours. I ask it of myself: what do I know by heart about this week, and what have I never stopped to think about the Day I will meet my Lord?",
+    "reflectionBn": "কোন দামটা বেশি চাওয়া হচ্ছে, কখন বৃষ্টি নামবে, বিকেল পাঁচটায় কোন রাস্তা আটকে থাকবে, এসব আমি বলে দিতে পারি। এমন জানাকে এ আয়াত ঠাট্টা করে না। শুধু দেখিয়ে দেয়, জানাটা কোথায় গিয়ে থেমে যায়। খবর এসেছিল, পরাজিত রোম আবার উঠে দাঁড়াবে। কিছু মানুষ কারণ খুঁজল, পেল না, আর ধরে নিল এটা হতেই পারে না। উপরের দিকটা তারা ভালোই পড়েছিল, বাদ দিয়েছিল তাঁকে, যাঁর হাতে সবকিছু চলে। আর সামনের জীবনের ব্যাপারে তারা ছিল গাফেল। প্রতিবেশীদের নম্বর দেওয়ার জন্য এ আয়াত আমার হাতে আসেনি। প্রশ্নটা আমি নিজেকেই করি: এ সপ্তাহের কোন কোন খবর আমার মুখস্থ, আর যেদিন রবের সামনে দাঁড়াব, সেদিনের কোন কথাটা নিয়ে আমি কখনো থেমে ভাবিনি?",
+    "pointsEn": [
+      "What do I check many times a day, and when did I last check how I am praying?",
+      "Is there something I have ruled out only because I cannot see how it would come about?",
+      "When a plan of mine works, how long does it take me to think of the One who made the means work?",
+      "Does the thought of the Garden or the Fire still move anything in me, and if not, what has taken its place?",
+      "How could the work I am already good at become something I carry into the next life?"
+    ],
+    "pointsBn": [
+      "দিনে বহুবার আমি কোন জিনিসটা দেখে নিই? আর আমার নামাজ কেমন হচ্ছে, তা শেষ কবে দেখেছি?",
+      "কীভাবে হবে তা দেখতে পাচ্ছি না, শুধু এ কারণে কোন ব্যাপারটাকে আমি অসম্ভব ধরে নিয়েছি?",
+      "আমার কোনো পরিকল্পনা সফল হলে, যিনি উপায়গুলোকে কাজে লাগালেন, তাঁর কথা মনে পড়তে আমার কত দেরি হয়?",
+      "জান্নাত বা জাহান্নামের কথা ভাবলে মনে কি এখনো কিছু নড়ে ওঠে? না উঠলে সে জায়গা কে দখল করেছে?",
+      "যে কাজে আমি এখনই দক্ষ, তাকে কীভাবে আখিরাতের সম্বল বানাতে পারি?"
+    ],
+    "lessonEn": "Learn your work and use every means well, but do not stop at what the eye can see: look to the One who makes the means work, and prepare to meet Him.",
+    "lessonBn": "নিজের কাজ ভালো করে শিখুন, সব উপায় ঠিকমতো কাজে লাগান, তবে চোখের দেখায় থেমে যাবেন না। উপায়কে যিনি কার্যকর করেন, তাঁর দিকে তাকান, আর তাঁর সামনে দাঁড়ানোর প্রস্তুতি নিন।"
   }
 };
 

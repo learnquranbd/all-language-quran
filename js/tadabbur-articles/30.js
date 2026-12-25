@@ -315,6 +315,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "30:7": {
+    "sections": [
+      {
+        "h": {
+          "en": "How Far Their Knowledge Goes",
+          "bn": "জানার দৌড় কতটুকু"
+        },
+        "p": [
+          {
+            "en": "The verse before this one ends on a negative: most of the people la ya'lamun, do not know (30:6). This verse opens with the same verb and no negative: ya'lamun, they know. The two do not cancel each other. Al-Qurtubi reads the second as a measurement: here Allah made plain the extent of what they do know. As-Sa'di supplies what is missing from it. They do not know the inner side of things, nor where things end; what they know is an outward part of this life.",
+            "bn": "আগের আয়াত শেষ হয়েছে না-বাচক কথায়: অধিকাংশ মানুষ লা ইয়া'লামূন, জানে না (৩০:৬)। এ আয়াত শুরু হয় সেই একই ক্রিয়া দিয়ে, তবে 'না' ছাড়া: ইয়া'লামূন, তারা জানে। দুই কথায় কোনো বিরোধ নেই। কুরতুবীর ব্যাখ্যায়, তারা কতটুকু জানে, আল্লাহ এখানে সেই মাপটাই স্পষ্ট করে দিয়েছেন। সেই মাপের বাইরে কী রয়ে গেল, তা বলেন সা'দী: জিনিসের ভেতরের দিক আর তার শেষ পরিণতি তারা জানে না। তাদের জানা এ জীবনের বাইরের একটা অংশ মাত্র।"
+          },
+          {
+            "en": "Ten Arabic words carry two statements. Ya'lamuna zahiran mina l-hayati d-dunya: they know something outward of the life of this world. Wa-hum 'ani l-akhirati hum ghafilun: and of the Hereafter they are heedless. In the second half the pronoun hum, they, is said twice; none of the commentaries read here remarks on it, so it is only pointed out. The promise about Rome, and the joy it brought, are told in the reflections on 30:3 and 30:5. This verse turns from the promise to the kind of knowing that could not take it in.",
+            "bn": "আরবি দশটি শব্দে দুটি কথা। ইয়া'লামূনা যাহিরাম মিনাল হায়াতিদ দুনইয়া: তারা দুনিয়ার জীবনের বাইরের কিছুটা জানে। ওয়া হুম আনিল আখিরাতি হুম গাফিলূন: আর আখিরাতের ব্যাপারে তারা গাফেল। দ্বিতীয় কথাটায় 'হুম', অর্থাৎ তারা, এসেছে দুবার। এখানে যেসব তাফসীর পড়া হয়েছে, তার কোনোটি এ নিয়ে মন্তব্য করেনি, তাই শুধু খেয়াল করিয়ে দেওয়া হলো। রোম নিয়ে প্রতিশ্রুতি আর তার আনন্দের কথা আছে ৩০:৩ ও ৩০:৫ আয়াতের আলোচনায়। এ আয়াত প্রতিশ্রুতি থেকে চোখ ফেরায় সেই জানার দিকে, যে জানা প্রতিশ্রুতিটাকে জায়গা দিতে পারেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sowing, Selling and Building",
+          "bn": "চাষ, ব্যবসা আর ঘর তোলা"
+        },
+        "p": [
+          {
+            "en": "What is it that they know? Most of the early answers at-Tabari collects point to everyday work. Ibn 'Abbas (RA), through 'Ikrima, says: their livelihoods, when to reap and when to plant. Al-Hasan says they know when their sowing is due and when their harvest. 'Ikrima and Ibrahim say: their livelihoods and what serves them well. Qatada speaks of this world's trades, its dealings and the pursuit of it, and Abu al-'Aliya of managing it to earn a living.",
+            "bn": "তারা তাহলে কী জানে? তাবারী শুরুর যুগের যেসব মত জড়ো করেছেন, তার বেশির ভাগই রোজকার কাজের কথা বলে। ইকরিমার সূত্রে ইবন আব্বাস (রাঃ) বলেন: তাদের রুজি-রোজগার, কখন ফসল কাটতে হয় আর কখন চারা লাগাতে হয়। হাসান বলেন, কখন বোনার সময় আর কখন কাটার সময়, তা তারা জানে। ইকরিমা ও ইব্রাহীমের কথা: তাদের জীবিকা আর যাতে তাদের ভালো হয়। কাতাদা বলেন দুনিয়ার পেশা, লেনদেন আর তার পেছনে ছোটার কথা। আবুল আলিয়া বলেন রুজির জন্য দুনিয়াকে সামলানোর কথা।"
+          },
+          {
+            "en": "Others picture particular hands at work. In several reports 'Ikrima names the saddlers, and in one of them the leather stitchers beside them. Al-Baghawi lists how they earn and trade, when they plant, sow and reap, and how they build and live. Al-Qurtubi quotes ad-Dahhak, who looks at larger works: building the world's palaces, cutting its rivers, planting its trees. Al-Qurtubi's verdict on the difference is short: the meaning is one. From the saddler's bench to the palace, each answer names competence in this life.",
+            "bn": "কেউ কেউ একেবারে নির্দিষ্ট পেশার ছবি আঁকেন। কয়েকটি বর্ণনায় ইকরিমা নাম নেন ঘোড়ার জিন তৈরির কারিগরদের, একটিতে তাদের পাশে চামড়া সেলাইয়ের কারিগরদেরও। বাগাভীর তালিকায় আছে: কীভাবে আয় ও ব্যবসা করতে হয়, কখন চারা লাগাতে, বীজ বুনতে ও ফসল কাটতে হয়, কীভাবে ঘর তুলতে ও জীবন চালাতে হয়। কুরতুবী দাহহাকের কথা আনেন, যাঁর চোখ আরও বড় কাজের দিকে: দুনিয়ার প্রাসাদ গড়া, নদী-নালা কাটা, গাছ লাগানো। এ পার্থক্য নিয়ে কুরতুবীর রায় ছোট: অর্থ একই। ঘোড়ার জিনের কারিগর থেকে প্রাসাদের নির্মাতা, প্রতিটি মতই এ জীবনের দক্ষতার কথা বলছে।"
+          },
+          {
+            "en": "Al-Qurtubi adds a royal example from al-Mubarrad: Kisra shared out his days by the weather, windy days for sleep, cloudy days for hunting, rainy days for drink and amusement, sunny days for business. Ibn Khalawayh remarked how well they knew the running of their worldly life, and added the words of this verse. Nobody in these lists is accused of knowing wrongly. The seed does go in at the right time, and the building does stand. The question the verse raises is what such knowing leaves out.",
+            "bn": "কুরতুবী মুবাররাদের সূত্রে এক রাজার উদাহরণও আনেন: কিসরা দিন ভাগ করেছিলেন আবহাওয়া দেখে, বাতাসের দিন ঘুমের, মেঘলা দিন শিকারের, বৃষ্টির দিন পান আর আমোদের, রোদের দিন কাজকর্মের। ইবন খালাওয়াইহ বলেন, নিজেদের দুনিয়া চালানোর বিদ্যা তারা কত ভালোই না জানত, আর সঙ্গে জুড়ে দেন এ আয়াতের কথা। এসব তালিকার কাউকেই ভুল জানার দোষ দেওয়া হয়নি। বীজ ঠিক সময়েই মাটিতে পড়ে, দালানও ঠিকই দাঁড়িয়ে থাকে। আয়াতের প্রশ্ন অন্য জায়গায়: এই জানা থেকে কী বাদ পড়ে গেল?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Answers Further Off",
+          "bn": "আরও দুটি ভিন্ন মত"
+        },
+        "p": [
+          {
+            "en": "At-Tabari then records a different answer, under 'others said', from Sa'id, whom al-Qurtubi names in full as Sa'id ibn Jubayr. The devils steal a hearing and throw what they caught to their allies among people, who load lies upon it; the part that comes true is the part that was overheard. Al-Qurtubi shortens it: what the devils pass to them of this world's affairs when they eavesdrop at the lowest heaven. On this answer their knowledge of the world is partly borrowed, and from a bad source. The stealing itself is told at 72:9 and 26:222.",
+            "bn": "এরপর তাবারী 'অন্যরা বলেছেন' বলে আরেকটি মত আনেন সাঈদের কাছ থেকে, কুরতুবী যাঁর পুরো নাম বলেন সাঈদ ইবন জুবাইর। শয়তানেরা আড়ি পেতে শোনে, তারপর যা ধরতে পারে তা ছুড়ে দেয় মানুষের মধ্যে তাদের বন্ধুদের কাছে। তারা এর উপর মিথ্যার বোঝা চাপায়। যেটুকু সত্যি হয়, সেটুকু ওই আড়ি পেতে শোনা অংশ। কুরতুবী কথাটা সংক্ষেপ করেন: দুনিয়ার আকাশে আড়ি পেতে শয়তানেরা দুনিয়ার যেসব খবর তাদের কাছে পৌঁছে দেয়। এ মতে দুনিয়া নিয়ে তাদের জানার একটা অংশ ধার করা, আর ধারটা মন্দ জায়গা থেকে। আড়ি পাতার কথা আছে ৭২:৯ ও ২৬:২২২ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Al-Qurtubi has one more, introduced with 'it is said' and given no name: the outward and the inward, as Allah says in another place, am bi-zahirin mina l-qawl, or in an outward show of words (13:33). He does not explain the comparison further, so it is left as he leaves it. Then he gives his own view: the saying of Ibn 'Abbas (RA) is the closest to 'the outward of the life of this world'. For al-Qurtubi, then, the plain reading stands first: they know how to make a living.",
+            "bn": "কুরতুবী আরও একটি মত আনেন, 'বলা হয়' কথাটা দিয়ে, কারও নাম না নিয়ে: বাইরের দিক আর ভেতরের দিক। যেমন আল্লাহ আরেক জায়গায় বলেছেন, আম বিযাহিরিম মিনাল কাওল, নাকি কেবল কথার বাইরের খোলস (১৩:৩৩)। তুলনাটা তিনি আর খুলে বলেন না, তাই এখানেও সেভাবেই রাখা হলো। তারপর নিজের মত দেন: 'দুনিয়ার জীবনের বাইরের দিক' কথাটার সবচেয়ে কাছাকাছি ইবন আব্বাস (রাঃ)-এর ব্যাখ্যা। অর্থাৎ কুরতুবীর কাছে সোজা অর্থটাই আগে: তারা রুজি-রোজগার করতে জানে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Part, Even of This World",
+          "bn": "পুরোটা নয়, একটা দিক"
+        },
+        "p": [
+          {
+            "en": "One small feature of the Arabic matters here. The word is zahiran, 'something outward', in the indefinite, not 'the outward side'. Ma'arif al-Qur'an says this form indicates that even the surface of worldly life is not fully known to them. What they know is one aspect; of its other aspects they are ignorant, and of the Hereafter they are wholly negligent. On this reading the verse is narrower than it first sounds. It does not grant them this world and deny them the next. It says that of this world, too, they hold only a part.",
+            "bn": "আরবির একটা ছোট বিষয় এখানে বড় হয়ে ওঠে। শব্দটা যাহিরান, অনির্দিষ্ট রূপে, মানে 'বাইরের কিছু একটা'; 'বাইরের দিকটা' নয়। মাআরিফুল কুরআন বলে, এ রূপ বুঝিয়ে দেয় যে দুনিয়ার জীবনের উপরের স্তরটাও তাদের পুরোপুরি জানা নেই। তারা জানে একটা দিক, অন্য দিকগুলো তাদের অজানা, আর আখিরাত নিয়ে তারা একেবারেই গাফেল। এ ব্যাখ্যায় আয়াতের কথা প্রথমে যতটা মনে হয়, তার চেয়েও সূক্ষ্ম। দুনিয়ার জ্ঞান তাদের আছে, শুধু আখিরাতেরটা নেই, কথাটা এমন নয়। দুনিয়ারও তারা পেয়েছে কেবল একটা অংশ।"
+          },
+          {
+            "en": "Which part is missing? Ma'arif names it: the side of this life that shows why it was made. A person is not a permanent resident here but a visitor on a short stay; the lasting home is the Hereafter, and this is the place to gather what will be of comfort there, true faith and righteous deeds. Read this way, the Hereafter is no separate subject that they happened not to study. It is the other side of the very life they thought they understood.",
+            "bn": "কোন অংশটা বাদ পড়ল? মাআরিফুল কুরআন সেটা বলে দেয়: এ জীবনের সেই দিক, যা দেখায় জীবনটা কেন দেওয়া হয়েছে। মানুষ এখানকার স্থায়ী বাসিন্দা নয়, অল্প দিনের মেহমান। তার আসল ঠিকানা আখিরাত, আর সেখানে যা আরাম দেবে তা জোগাড় করতে হয় এখান থেকেই: খাঁটি ঈমান আর নেক আমল। এভাবে পড়লে আখিরাত এমন কোনো আলাদা বিষয় নয়, যা তাদের পড়া হয়ে ওঠেনি। যে জীবন তারা বুঝে ফেলেছে বলে ভাবত, আখিরাত তারই অন্য পিঠ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Causes Stop",
+          "bn": "কারণে এসে থেমে যাওয়া"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di goes to the root of it. They look at causes, he says. When the causes of a thing seem to them to have come together, they declare that it will happen. When they have seen no cause that would bring a thing about, they are certain that it will not. So they are waqifuna ma'a l-asbab, standing with the causes, and do not look to Allah, who makes them causes and has them at His disposal. Their knowledge ends at the last thing they could see.",
+            "bn": "সা'দী যান একেবারে গোড়ায়। তাঁর কথায়, তারা তাকায় কারণের দিকে। কোনো কিছুর কারণ জড়ো হয়েছে মনে হলে তারা বলে দেয়, এটা হবেই। আর কোনো কিছু ঘটানোর মতো কারণ চোখে না পড়লে তারা নিশ্চিত থাকে, এটা হবে না। এভাবে তারা ওয়াকিফূনা মা'আল আসবাব, কারণের কাছেই দাঁড়িয়ে থাকে। যিনি কারণকে কারণ বানিয়েছেন, যাঁর হাতে এর নিয়ন্ত্রণ, তাঁর দিকে আর তাকায় না। চোখ যেখানে শেষ, তাদের জানাও সেখানে শেষ।"
+          },
+          {
+            "en": "It matters where he puts the fault. He does not say that causes are unreal, or that a believer should ignore them; the complaint is about standing still in front of them. A farmer who knows when to sow is using a cause that Allah placed in the world. On his reading, that knowledge falls short only when the farmer takes the season for the giver of the crop. 'I can see how this will happen' is an observation. 'I cannot see how, so it cannot happen' is a claim to have seen everything.",
+            "bn": "দোষটা তিনি কোথায় রাখলেন, তা খেয়াল করার মতো। কারণ বলে কিছু নেই, কিংবা মুমিন যেন কারণকে পাত্তা না দেয়, এমন কথা তিনি বলেননি। আপত্তি শুধু কারণের সামনে এসে থেমে যাওয়া নিয়ে। যে কৃষক বোনার সময় চেনে, সে আল্লাহর রাখা একটা কারণই কাজে লাগায়। তাঁর ব্যাখ্যা ধরলে, সেই জানা খাটো পড়ে কেবল তখন, যখন সে মৌসুমকেই ফসলের দাতা ভেবে বসে। 'কীভাবে হবে তা দেখতে পাচ্ছি', এটা দেখার কথা। 'কীভাবে হবে দেখতে পাচ্ছি না, তাই হবেই না', এটা সব দেখে ফেলার দাবি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rome, With No Cause Showing",
+          "bn": "রোম উঠবে, কিন্তু কীভাবে?"
+        },
+        "p": [
+          {
+            "en": "Two of the commentaries tie the verse to the news that opened the surah. For at-Tabari, those who know only an outward part are the people who denied the truth of Allah's report that Rome would overcome Persia. Al-Muyassar runs 30:6 and 30:7 together: Allah gave the believers a firm promise of help for Rome, but most of the disbelievers of Makkah did not know that what He promised is true; they knew only the outward things of this world and its glitter.",
+            "bn": "সূরার শুরুর খবরটার সঙ্গে আয়াতটিকে জুড়ে দেয় দুটি তাফসীর। তাবারীর মতে, যারা কেবল বাইরের কিছুটা জানে, তারা সেই লোকেরা, যারা আল্লাহর দেওয়া এ খবরকে মিথ্যা বলেছিল যে রোম পারস্যকে হারাবে। মুয়াসসার ৩০:৬ ও ৩০:৭ একসঙ্গে পড়ে: আল্লাহ মুমিনদের পাকা কথা দিয়েছেন যে রোম সাহায্য পাবে, কিন্তু মক্কার অধিকাংশ কাফির জানত না যে আল্লাহর এ প্রতিশ্রুতি সত্য। তারা জানত শুধু দুনিয়ার বাইরের দিক আর তার চাকচিক্য।"
+          },
+          {
+            "en": "As-Sa'di does not mention Rome here, but his words and theirs meet; the joining is ours. Rome lay beaten. No cause of its recovery was in sight, and so the deniers were sure there would be none. How unlikely it looked is told at 30:3. Nor had they misread the surface: 30:2 itself says that the Romans had been defeated. What they left out is in 30:4: to Allah belongs the command, before and after. Every figure in their sum was right, and the answer was wrong.",
+            "bn": "সা'দী এখানে রোমের নাম নেননি, তবে তাঁর কথা আর ওই দুই তাফসীরের কথা এক জায়গায় এসে মেলে। মেলানোটা আমাদের। রোম তখন পরাজিত। তার উঠে দাঁড়ানোর কোনো কারণ চোখে পড়ছিল না, তাই অস্বীকারকারীরা নিশ্চিত ছিল, সে আর উঠবে না। ব্যাপারটা কত অসম্ভব ঠেকছিল, তা আছে ৩০:৩ আয়াতের আলোচনায়। উপরের দিকটা তারা ভুলও পড়েনি, রোমের পরাজয়ের কথা ৩০:২ আয়াত নিজেই বলেছে। তারা বাদ দিয়েছিল ৩০:৪ আয়াতের কথাটা: আগে ও পরে সব ফয়সালা আল্লাহর। হিসাবের প্রতিটি অঙ্ক ঠিক ছিল, উত্তরটা ভুল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Far 'They' Reaches",
+          "bn": "'তারা' কথাটা কত দূর যায়"
+        },
+        "p": [
+          {
+            "en": "Who, then, are 'they'? The answers differ in width. At-Tabari has the deniers of the news about Rome, and al-Muyassar most of the disbelievers of Makkah. Ibn 'Abbas (RA), in both at-Tabari and Ibn Kathir, says the disbelievers: they know how to build up this world, and in the matter of religion they are ignorant. Ibn Kathir opens it widest, to most people: their only knowledge is of this world, its earnings and its affairs, in which they are skilled and sharp. All four stand here as they were given.",
+            "bn": "তাহলে 'তারা' কারা? মতগুলোর পরিধি এক নয়। তাবারীর কাছে তারা রোমের খবর অস্বীকারকারী, মুয়াসসারের কাছে মক্কার অধিকাংশ কাফির। ইবন আব্বাস (রাঃ)-এর কথা তাবারী আর ইবন কাসীর দুজনেই এনেছেন: এরা কাফিররা, দুনিয়া আবাদ করতে জানে, কিন্তু দীনের ব্যাপারে অজ্ঞ। সবচেয়ে চওড়া অর্থ নেন ইবন কাসীর, অধিকাংশ মানুষ। দুনিয়া, তার আয়-রোজগার আর তার কাজকর্ম ছাড়া তাদের আর কোনো জ্ঞান নেই, আর সেখানে তারা দক্ষ ও চৌকস। চারটি মতই এখানে যেমন আছে তেমন রাখা হলো।"
+          },
+          {
+            "en": "However wide it is read, the verse names no one. It describes a state of heart, and it licenses nothing against any living person or community: no contempt for a nation, no verdict on a neighbour's faith, no sneer at someone's learning or success. Nor does it give a way to tell from outside who is heedless. A stall, a degree or a full barn shows what a person knows about this life. It does not show what that person thinks about at night concerning the next one.",
+            "bn": "অর্থ যত চওড়াই ধরা হোক, আয়াতে কারও নাম নেই। এতে আছে মনের একটা অবস্থার বর্ণনা। আজকের কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। কোনো জাতিকে তুচ্ছ করা, প্রতিবেশীর ঈমান নিয়ে রায় দেওয়া, কারও বিদ্যা বা সাফল্য নিয়ে বিদ্রূপ করা, কোনোটারই নয়। কে গাফেল, বাইরে থেকে তা চেনার উপায়ও এখানে বলা হয়নি। দোকান, সনদ বা ভরা গোলা দেখে বোঝা যায়, একজন মানুষ এ জীবনের কী জানে। পরের জীবন নিয়ে রাতের নিরিবিলিতে সে কী ভাবে, তা বোঝা যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Things the Heedless Lack",
+          "bn": "গাফেল থাকা মানে কী"
+        },
+        "p": [
+          {
+            "en": "Ghafilun, heedless. At-Tabari explains it by the mind: they do not think about their Hereafter, or about what in it would save them from Allah's punishment. Al-Baghawi says they are inattentive to it and ignorant of it, do not reflect on it and do not work for it. Al-Qurtubi keeps two of these: heedless of knowing it and of working for it. Put together, the word covers three absences: no thought, no knowledge, no work. A reader who believes in the Last Day can still ask which of the three is their own.",
+            "bn": "গাফিলূন, অর্থাৎ গাফেল, বেখেয়াল। তাবারী একে ব্যাখ্যা করেন ভাবনা দিয়ে: নিজেদের আখিরাত নিয়ে, আর সেখানে আল্লাহর শাস্তি থেকে কী তাদের বাঁচাবে তা নিয়ে, তারা ভাবে না। বাগাভী বলেন, তারা এ ব্যাপারে অমনোযোগী ও অজ্ঞ, এ নিয়ে ভাবেও না, এর জন্য আমলও করে না। কুরতুবী এর দুটি বলেন এক কথায়: আখিরাতকে জানা আর তার জন্য আমল করা, দুটি থেকেই গাফেল। সব মিলিয়ে শব্দটায় তিনটি অভাব: ভাবনা নেই, জানা নেই, আমল নেই। শেষ দিনে বিশ্বাসী পাঠকও নিজেকে জিজ্ঞেস করতে পারেন, তিনটির কোনটি তাঁর নিজের।"
+          },
+          {
+            "en": "As-Sa'di describes it from the inside. Their hearts, desires and wills have turned to this world, so that they work for it, run after it, and come and go with it. Then he lists what no longer happens: the Garden stirs no longing, the Fire no fear, and standing before Allah does not trouble them. He calls this a sign of misery and the mark of heedlessness. The next verse answers at once, with a question: have they not reflected within themselves? That question is taken up at 30:8.",
+            "bn": "সা'দী দেখান ভেতরের ছবিটা। তাদের মন, চাওয়া আর ইচ্ছা সবই দুনিয়ামুখী। দুনিয়ার জন্যই তারা খাটে, দৌড়ায়, তার সঙ্গেই আসে আর যায়। তারপর তিনি গুনে দেন, কী কী আর ঘটে না: জান্নাতের জন্য মন টানে না, জাহান্নামের ভয় জাগে না, আল্লাহর সামনে দাঁড়ানোর কথাও অস্থির করে না। তাঁর ভাষায় এ হলো দুর্ভাগ্যের আলামত আর গাফলতের চিহ্ন। জবাবটা আসে ঠিক পরের আয়াতেই, প্রশ্নের আকারে: তারা কি নিজেদের মধ্যে ভেবে দেখেনি? সে আলোচনা আছে ৩০:৮ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Coin on a Fingernail",
+          "bn": "নখের উপর একটি দিরহাম"
+        },
+        "p": [
+          {
+            "en": "Three of the commentaries keep a saying of al-Hasan al-Basri on this verse. In Ibn Kathir's wording, he swears by Allah that one of them goes so far in his worldly skill that he turns a dirham over on his fingernail and tells you its weight, yet does not know how to pray well. In al-Baghawi's wording the man taps the coin with the tip of his nail, names the weight and makes no mistake. Al-Qurtubi has him test the coin and tell you its weight. The ending is the same in all three.",
+            "bn": "এ আয়াতে হাসান বসরীর একটি কথা ধরে রেখেছে তিনটি তাফসীর। ইবন কাসীরের ভাষায়, তিনি আল্লাহর কসম করে বলেন, দুনিয়ার কাজে তাদের কেউ কেউ এত পাকা যে নখের উপর দিরহাম উল্টে তার ওজন বলে দেয়, অথচ ঠিকমতো নামাজ পড়তে জানে না। বাগাভীর ভাষায়, লোকটা নখের ডগা দিয়ে মুদ্রায় টোকা দেয়, ওজন বলে দেয়, ভুলও করে না। কুরতুবীর ভাষায়, সে দিরহাম পরখ করে তার ওজন জানিয়ে দেয়। শেষ কথাটা তিন জায়গাতেই এক।"
+          },
+          {
+            "en": "Al-Hasan does not say that weighing coins is a sin. The fault lies in the second half of his sentence, and the verse has the same shape: first what they know, then what they are heedless of. The sowing is not blamed, nor the trade, nor the knowledge, only the heedlessness beside them. This is al-Hasan's saying and not a hadith; the commentaries read here attach no hadith to the words of this verse, and none has been supplied.",
+            "bn": "মুদ্রা ওজন করা গুনাহ, হাসান তা বলেননি। দোষ তাঁর বাক্যের দ্বিতীয় অংশে। আয়াতের গড়নও তেমন: আগে তারা যা জানে, তারপর যে ব্যাপারে তারা গাফেল। এখানে চাষের নিন্দা নেই, ব্যবসার নেই, জ্ঞানেরও নেই। নিন্দা শুধু এসবের পাশে থাকা গাফলতের। মনে রাখা দরকার, এটা হাসানের কথা, হাদীস নয়। এখানে পড়া তাফসীরগুলো এ আয়াতের কথার সঙ্গে কোনো হাদীস জোড়েনি, তাই এখানেও কিছু যোগ করা হলো না।"
+          },
+          {
+            "en": "So the coin comes back to the reader's own hand. Most of us can weigh something on a fingernail: a price that is a little too high, a machine that sounds wrong, the mood in a room. That skill is a gift from Allah, and this week it will be used many times. Then comes the prayer. Do I know it as well as I know my work, its words, its stillness, and who it is I am speaking to? And when no way forward is in sight, do I stop at what I can see?",
+            "bn": "মুদ্রাটা তাই ফিরে আসে পাঠকের নিজের হাতে। নখের উপর ওজন করার মতো কিছু না কিছু আমাদের প্রায় সবারই আছে: কোন দামটা একটু বেশি, মেশিনের কোন শব্দটা ঠিক নয়, ঘরের মানুষের মেজাজ কেমন। এ দক্ষতা আল্লাহর দান, এ সপ্তাহেও তা বহুবার কাজে লাগবে। তারপর আসে নামাজ। নিজের কাজ যত ভালো জানি, নামাজ কি ততটা জানি: তার কথা, তার স্থিরতা, কার সঙ্গে কথা বলছি? আর সামনে যখন কোনো পথ দেখা যায় না, তখন কি আমি চোখের দেখাতেই থেমে যাই?"
+          }
+        ]
+      }
+    ]
+  },
   "30:8": {
     "sections": [
       {
