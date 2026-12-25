@@ -9675,6 +9675,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "5:109": {
+    "sections": [
+      {
+        "h": {
+          "en": "Listen, and Then the Day",
+          "bn": "আগে শোনো, তারপর সেই দিন"
+        },
+        "p": [
+          {
+            "en": "5:108 closes the passage on bequests and oaths with a command: fear Allah and listen. 5:109 follows with no verb in front of it: yawma yajma'u llahu r-rusul, the Day Allah gathers the messengers. The commentators ask what the word Day hangs on. At-Tabari supplies a verb, beware of the Day, and says it was left out because fear Allah and listen had already carried it; the whole is a warning of Allah's punishment for disobeying Him. Al-Muyassar supplies remember, O people.",
+            "bn": "অসিয়ত আর কসমের আলোচনা ৫:১০৮ আয়াতে শেষ হয় এক নির্দেশে: আল্লাহকে ভয় করো, আর শোনো। তারপর ৫:১০৯ শুরু হয় সোজা 'দিন' শব্দটি দিয়ে, সামনে কোনো ক্রিয়া নেই: ইয়াওমা ইয়াজমাউল্লাহুর রুসুল, যেদিন আল্লাহ রাসূলদের একত্র করবেন। এই 'দিন' কোন কথার সঙ্গে জুড়ে আছে, তাফসীরকারেরা সেটাই খোঁজেন। তাবারীর মতে এখানে 'সেই দিন থেকে সাবধান হও' কথাটি ঊহ্য। 'আল্লাহকে ভয় করো আর শোনো' বলাতেই তা বোঝা যায়, তাই আলাদা করে বলার দরকার হয়নি। পুরো কথাটি নাফরমানির শাস্তি থেকে আল্লাহর সতর্কবাণী। মুয়াসসার ধরে নেয় 'স্মরণ করো, হে মানুষ'।"
+          },
+          {
+            "en": "At-Tabari shows the habit from a poet's line: I fed her straw and cold water. The listener supplies gave her to drink without being told. Al-Qurtubi lists other ways to join the words: listen to the news of a Day; or fear the Day, from az-Zajjaj; or remember, or beware. The meanings are close, he says, and the purpose is warning. He also ties the verse to the bequest before it: it restrains anyone who shows something other than what he hides, in a will or elsewhere, since He who repays it knows it.",
+            "bn": "আরবিতে এভাবে বলার চল আছে, তাবারী এক কবির চরণ দিয়ে তা দেখান: আমি তাকে খড় আর ঠান্ডা পানি খাওয়ালাম। পানিটা যে পান করানো হয়েছে, শ্রোতা তা নিজেই বুঝে নেয়। কুরতুবী আরও কয়েকভাবে কথাটা জোড়েন: এক দিনের খবর শোনো; কিংবা সেই দিনকে ভয় করো, যা যাজ্জাজের মত; কিংবা স্মরণ করো, বা সাবধান হও। তাঁর মতে সবগুলোর অর্থ কাছাকাছি, উদ্দেশ্য সতর্ক করা। আগের অসিয়তের আলোচনার সঙ্গেও তিনি আয়াতটিকে মেলান। অসিয়তে বা অন্য কিছুতে যে বাইরে এক আর ভেতরে আরেক রাখে, আয়াতটি তাকে থামায়, কারণ যিনি এর বদলা দেবেন তিনি তা জানেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Reply Came Back",
+          "bn": "ফিরে এসেছিল কোন জবাব"
+        },
+        "p": [
+          {
+            "en": "Then the question: madha ujibtum, what were you answered? The verb is passive, and the commentators name who did the answering. Al-Qurtubi and al-Baghawi: what did your nations answer you, and what did your people give back to you, when you called them to My oneness? Al-Baghawi adds, and to obeying Me. At-Tabari spells out the call: to My oneness, to acknowledging Me, to acting in obedience to Me and to leaving disobedience. The question takes the calling as done and asks about the reply.",
+            "bn": "তারপর প্রশ্ন: মাযা উজিবতুম, তোমাদের কী জবাব দেওয়া হয়েছিল? জবাব কারা দিয়েছিল, ক্রিয়াটি তা বলে না, বলে দেন তাফসীরকারেরা। কুরতুবী ও বাগাভীর ভাষায়: তোমরা যখন আমার তাওহীদের দিকে ডেকেছিলে, তোমাদের উম্মত কী জবাব দিয়েছিল, তোমাদের জাতি কী ফিরিয়ে দিয়েছিল? বাগাভী যোগ করেন, আর আমার আনুগত্যের দিকে। সেই ডাকে কী কী ছিল, তাবারী খুলে বলেন: আমার একত্ব, আমাকে স্বীকার করা, আমার আনুগত্যে আমল করা আর নাফরমানি থেকে সরে আসা। ডাকার কাজ যে হয়ে গেছে, প্রশ্নটি তা ধরেই নেয়। প্রশ্ন শুধু জবাব নিয়ে।"
+          },
+          {
+            "en": "The other half of this question is in 28:65, where the nations are called and asked madha ajabtum, what did you answer the messengers? Ours asks those who carried the call, that verse those who heard it; the article on 28:65 follows that second question. Ibn Kathir sets two other places beside ours: 7:6, We will surely question those to whom a message was sent, and We will surely question the messengers; and 15:92 and 15:93, by your Lord, We will surely question them all about what they used to do.",
+            "bn": "এ প্রশ্নের অন্য দিকটা আছে ২৮:৬৫ আয়াতে। সেখানে ডাকা হয় জাতিগুলোকে, আর জিজ্ঞেস করা হয় মাযা আজাবতুম, তোমরা রাসূলদের কী জবাব দিয়েছিলে? আমাদের আয়াতে প্রশ্ন তাঁদের কাছে, যাঁরা ডাক পৌঁছে দিয়েছেন। ওই আয়াতে তাদের কাছে, যারা সেই ডাক শুনেছে। দ্বিতীয় প্রশ্নটির আলোচনা আছে ২৮:৬৫ আয়াতের নিবন্ধে। ইবন কাসীর আমাদের আয়াতের পাশে আরও দুটি জায়গা রাখেন। ৭:৬ আয়াত: যাদের কাছে রাসূল পাঠানো হয়েছিল তাদের আমি অবশ্যই জিজ্ঞেস করব, রাসূলদেরও অবশ্যই জিজ্ঞেস করব। আর ১৫:৯২ ও ১৫:৯৩: আপনার রবের কসম, তারা যা করত তা নিয়ে তাদের সবাইকে আমি জিজ্ঞেস করবই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asked by One Who Knows Better",
+          "bn": "যিনি জানেন, তিনিই জিজ্ঞেস করছেন"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi passes on a question from al-Mawardi: why would Allah ask them about something He knows better than they do? Two answers follow. In the first, He asks so as to let them know what they had not known, the disbelief and hypocrisy of their nations and the lies told against them after they were gone. In the second, He means to expose those people before all the witnesses, so that the exposure is itself a kind of punishment for them. In neither does the One who asks find anything out.",
+            "bn": "কুরতুবী মাওয়ার্দীর একটি প্রশ্ন তুলে আনেন: আল্লাহ তো রাসূলদের চেয়ে ভালো জানেন, তবু তাঁদের জিজ্ঞেস করবেন কেন? জবাব আসে দুটি। এক, রাসূলদের বিদায়ের পর তাঁদের উম্মতের লোকেরা যে কুফরী ও মুনাফিকি করেছে, তাঁদের নামে যে মিথ্যা বলেছে, তার যা তাঁরা জানতেন না, এভাবে তা তাঁদের জানিয়ে দেওয়া হবে। দুই, যারা এসব করেছে, সব সাক্ষীর সামনে তাদের মুখোশ খুলে দেওয়া হবে, আর সেটাও হবে তাদের এক রকম শাস্তি। দুই জবাবের কোনোটিতেই আল্লাহর নতুন করে কিছু জেনে নেওয়ার কথা নেই।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an looks at who is watching. The whole world will be assembled, it says, yet the first question goes to the prophets, so that all creation may see that no one is exempt from the reckoning that Day; and though it is addressed to them, it is really aimed at their communities. An-Nahhas, in al-Qurtubi, reads it as: what were you answered in secret and in the open? It is a rebuke to those who disbelieved, and the messengers' reply, he says, gives the lie to those who took the Messiah as a god.",
+            "bn": "মাআরিফুল কুরআনের নজর যারা দেখছে তাদের দিকে। সেদিন গোটা দুনিয়া একত্র হবে, তবু প্রথম প্রশ্ন যাবে নবীদের কাছে, যেন সমস্ত সৃষ্টি দেখে, সেদিন হিসাব থেকে কেউ বাদ নেই। প্রশ্নটি করা হবে নবীদের, কিন্তু আসলে তার লক্ষ্য তাঁদের উম্মতেরা। কুরতুবীর উদ্ধৃতিতে নাহহাস প্রশ্নটি পড়েন এভাবে: গোপনে আর প্রকাশ্যে তোমাদের কী জবাব দেওয়া হয়েছিল? যারা কুফরী করেছে, এ প্রশ্ন তাদের জন্য তিরস্কার। আর যারা মসীহকে ইলাহ বানিয়েছে, নাহহাসের মতে রাসূলদের জবাব তাদের কথাকে মিথ্যা প্রমাণ করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Next to What You Know",
+          "bn": "আপনার জ্ঞানের তুলনায়"
+        },
+        "p": [
+          {
+            "en": "The reply is short: la 'ilma lana, we have no knowledge. The commentators give it several meanings, set here side by side without choosing. Ibn Abbas, through Ali ibn Abi Talha, reads: no knowledge except a knowledge that You know better than we do. At-Tabari prefers this and argues from the verse's own ending, You are the Knower of the unseen: nothing we know of this is hidden from You. What they deny, he says, is having any knowledge that He does not have, not that they knew what they had witnessed.",
+            "bn": "জবাবটি ছোট: লা ইলমা লানা, আমাদের কোনো জ্ঞান নেই। তাফসীরকারেরা এর কয়েকটি অর্থ দিয়েছেন। এ নিবন্ধ সেগুলো পাশাপাশি রাখছে, কোনোটি বেছে নিচ্ছে না। আলী ইবন আবি তালহার সূত্রে ইবন আব্বাসের ব্যাখ্যা: আমাদের যেটুকু জ্ঞান, তা আপনি আমাদের চেয়ে ভালো জানেন, এর বাইরে আমাদের কিছু জানা নেই। তাবারী এটিই পছন্দ করেন, আর যুক্তি নেন আয়াতের শেষ অংশ থেকে: আপনিই তো গায়েবের মহাজ্ঞানী, এ ব্যাপারে আমাদের যা জানা তা আপনার কাছে গোপন নয়। তাঁর কথায়, রাসূলেরা শুধু এটুকুই অস্বীকার করছেন যে তাঁদের কাছে এমন কিছু জানা আছে যা আল্লাহ জানেন না। নিজেরা যা দেখেছেন তা জানতেন না, এমন কথা তাঁরা বলছেন না।"
+          },
+          {
+            "en": "His proof is that the messengers do speak. Allah tells us, he says, that they report how the nations answered them and call witnesses that they conveyed the message, and he quotes 2:143: that you be witnesses over the people, and the Messenger a witness over you. The article on 2:143 tells of Nuh (AS) and his witnesses, and the 4:41 article of each nation's prophet as its witness. Ibn Kathir calls the reading of Ibn Abbas good without doubt, and names what it holds: courtesy with the Lord. Beside His knowledge, which surrounds everything, ours is like no knowledge.",
+            "bn": "তাবারীর দলিল হলো, রাসূলেরা তো কথা বলবেনই। তিনি বলেন, আল্লাহ নিজেই জানিয়েছেন, উম্মতেরা কী জবাব দিয়েছিল রাসূলেরা তা বলবেন, আর পৌঁছে দেওয়ার পক্ষে সাক্ষীও ডাকবেন। এখানে তিনি ২:১৪৩ উদ্ধৃত করেন: যেন তোমরা মানুষের উপর সাক্ষী হও, আর রাসূল তোমাদের উপর সাক্ষী হন। নূহ (আঃ) ও তাঁর সাক্ষীদের কথা আছে ২:১৪৩ আয়াতের নিবন্ধে, আর প্রত্যেক উম্মতের উপর তাদের নবীর সাক্ষ্যের কথা ৪:৪১ আয়াতের নিবন্ধে। ইবন আব্বাসের ব্যাখ্যাটিকে ইবন কাসীর নিঃসন্দেহে ভালো বলেন, আর এর ভেতরে যা আছে তার নাম দেন রবের সঙ্গে আদব। আল্লাহর জ্ঞান সবকিছু ঘিরে আছে। তার তুলনায় আমাদের জ্ঞান যেন জ্ঞানই নয়।"
+          },
+          {
+            "en": "Mujahid is reported with a shorter completion: no knowledge except what You have taught us. Al-Qurtubi gives it from Ibn Abbas and Mujahid, noting that the report from them varies. The Qur'an has these very words elsewhere. In 2:32 the angels, asked for the names, say: exalted are You, we have no knowledge except what You have taught us. The phrase la 'ilma lana comes only in these two verses, once from the angels and once from the messengers, and both times innaka anta follows, it is You who are, with a name of His that speaks of knowing.",
+            "bn": "মুজাহিদ থেকে আরও ছোট এক ব্যাখ্যা আছে: আপনি যা শিখিয়েছেন তা ছাড়া আমাদের কোনো জ্ঞান নেই। কুরতুবী এটি ইবন আব্বাস ও মুজাহিদের নামে আনেন, সঙ্গে বলে দেন যে তাঁদের থেকে বর্ণনায় ভিন্নতা আছে। এ ব্যাখ্যা যে কথাটুকু জুড়ে দেয়, তা কুরআনেই আছে। ২:৩২ আয়াতে নামগুলো জিজ্ঞেস করা হলে ফেরেশতারা বলেন: আপনি পবিত্র, আপনি যা শিখিয়েছেন তা ছাড়া আমাদের কোনো জ্ঞান নেই। 'লা ইলমা লানা' কথাটি কুরআনে আছে শুধু এই দুই আয়াতে, একবার ফেরেশতাদের মুখে, আরেকবার রাসূলদের মুখে। দুবারই এর পরে আসে 'ইন্নাকা আনতা', নিশ্চয়ই আপনিই, আর সঙ্গে আল্লাহর এমন এক নাম, যা তাঁর জানার কথা বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Weight of That Hour",
+          "bn": "সেই মুহূর্তের ভার"
+        },
+        "p": [
+          {
+            "en": "Others heard in the reply the terror of the Day itself. This is reported from Mujahid, al-Hasan al-Basri and as-Suddi, and al-Baghawi adds Ibn Abbas. As-Suddi describes two stations: at the first, where the scene is overwhelming, they are asked and say we have no knowledge; then they come to another and testify over their people. At-Tabari, reporting this view, marks what it does not mean: it was no denial by the messengers that they had known what their nations did. On this reading too they testify, at the next station.",
+            "bn": "আরেক দল এ জবাবে সেই দিনের ভয়াবহতাই শুনতে পান। মুজাহিদ, হাসান বসরী ও সুদ্দী থেকে এ কথা বর্ণিত, বাগাভী তাঁদের সঙ্গে ইবন আব্বাসের নামও আনেন। সুদ্দী দুটি মনযিলের কথা বলেন। প্রথম মনযিলের দৃশ্য সবকিছু ছাপিয়ে যায়, সেখানে প্রশ্ন এলে তাঁরা বলেন, আমাদের কোনো জ্ঞান নেই। তারপর তাঁরা আরেক মনযিলে আসেন, আর নিজেদের জাতির ব্যাপারে সাক্ষ্য দেন। এ মত জানাতে গিয়ে তাবারী বলে দেন, এর অর্থ কী নয়: জাতির লোকেরা কী করেছে তা যে রাসূলেরা জানতেন, সেটা তাঁরা অস্বীকার করেননি। এ ব্যাখ্যাতেও সাক্ষ্য তাঁরা দেন, দেন পরের মনযিলে।"
+          },
+          {
+            "en": "An-Nahhas did not accept it. The messengers, he says, have no fear upon them, nor do they grieve. Al-Qurtubi answers that this holds in most of the stations of that Day, and that if the question is put at its most terrible moment, as some said, then the view of Mujahid and al-Hasan is sound; and he adds that Allah knows best. The reports he brings in support come with no collection or grading, so they are only mentioned here. Neither side takes anything from the messengers' honour: the reading speaks of how vast that hour is, the objection of how safe they are in it.",
+            "bn": "নাহহাস এ ব্যাখ্যা মানেননি। তাঁর কথা, রাসূলদের কোনো ভয় নেই, তাঁরা চিন্তিতও হবেন না। কুরতুবীর জবাব: সেদিনের বেশির ভাগ মনযিলে কথাটা ঠিক। তবে কেউ কেউ যেমন বলেছেন, প্রশ্নটা যদি সেদিনের সবচেয়ে ভয়াবহ মুহূর্তে হয়, তাহলে মুজাহিদ ও হাসানের কথাও সঠিক। এরপর তিনি বলেন, আল্লাহই ভালো জানেন। নিজের কথার পক্ষে তিনি যে বর্ণনাগুলো আনেন, সেগুলো কোন কিতাবের বা কোন মানের, তা বলেননি। তাই এখানে কেবল উল্লেখটুকু থাকল। কোনো পক্ষই রাসূলদের মর্যাদা এতটুকু কমায় না। এক পক্ষ বলছে সেই মুহূর্ত কত ভয়াবহ, অন্য পক্ষ বলছে তার মধ্যেও তাঁরা কত নিরাপদ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Beyond What They Witnessed",
+          "bn": "যা ছিল তাঁদের দেখার বাইরে"
+        },
+        "p": [
+          {
+            "en": "Other readings ask which knowledge is meant. The first al-Qurtubi lists is: we do not know the inner side of what our nations answered, and it is the inner side that is repaid. He says it is also related from the Prophet ﷺ but names no source, so this article only notes that. Al-Muyassar has the same: we do not know what was in people's hearts. Al-Baghawi records, under it was said, a reading about the question itself: we do not know the wisdom in Your asking us about a matter You know better than we do.",
+            "bn": "আরও কয়েকটি ব্যাখ্যা বলে দেয়, কোন জ্ঞানের কথা হচ্ছে। কুরতুবীর তালিকার প্রথমটি হলো: আমাদের উম্মত যে জবাব দিয়েছিল, তার ভেতরের দিকটা আমরা জানি না, আর বদলা দেওয়া হয় সেই ভেতরেরটার উপরেই। তিনি বলেন, এ ব্যাখ্যা নবী ﷺ থেকেও বর্ণিত, কিন্তু কোনো উৎস বলেন না, তাই এখানে কেবল উল্লেখটুকু থাকল। মুয়াসসারও একই কথা বলে: মানুষের অন্তরে কী ছিল আমরা জানি না। বাগাভী 'বলা হয়' বলে আরেকটি অর্থ আনেন, সেটা খোদ প্রশ্নটি নিয়ে: যে বিষয় আপনি আমাদের চেয়ে ভালো জানেন, তা আমাদের জিজ্ঞেস করার হিকমত কী, তা আমরা জানি না।"
+          },
+          {
+            "en": "Ibn Jurayj takes the question to be about later years: what did they do after you, and what did they bring about after you? In al-Baghawi's wording the messengers answer that they do not know how their people's affair ended. At-Tabari rejects this. Prophets knew of what came after them only what Allah told them, he argues, and had this been meant they would have been asked: what did We let you know would come from them after you? The plain sense, he says, points elsewhere. Al-Muyassar still keeps both: neither what was in hearts, nor what they brought about after us.",
+            "bn": "ইবন জুরাইজের মতে প্রশ্নটি পরের দিনগুলো নিয়ে: তোমাদের পর তারা কী করেছে, কী নতুন কিছু ঘটিয়েছে? বাগাভীর বর্ণনায় রাসূলেরা তখন বলেন, তাদের ব্যাপারটা শেষে কোথায় গিয়ে দাঁড়াল আমরা জানি না। তাবারী এ ব্যাখ্যা মানেন না। তাঁর যুক্তি, পরে কী হবে তা নবীরা ততটুকুই জানতেন, যতটুকু আল্লাহ তাঁদের জানিয়েছেন। এটাই উদ্দেশ্য হলে প্রশ্নটা হতো অন্য রকম: তোমাদের পর তাদের থেকে কী ঘটবে বলে আমি তোমাদের জানিয়েছিলাম? তাঁর মতে আয়াতের সোজা অর্থ অন্য দিকে যায়। মুয়াসসার অবশ্য দুটোই রাখে: মানুষের অন্তরে কী ছিল তাও আমরা জানি না, আমাদের পর তারা কী ঘটিয়েছে তাও না।"
+          },
+          {
+            "en": "Al-Baghawi finds the proof of Ibn Jurayj's reading in the verse's own ending, You are the Knower of all that is hidden. He then sets a hadith beside it, and Abu Ubayd, in al-Qurtubi, also says the reading resembles that hadith. Al-Bukhari (6582) records it from Anas (RA). Its gist: at his Pool, the Prophet ﷺ will be told that what some people brought about after him had not been known to him. It names no one and does not mention this verse. It shares one thing with the verse: such knowledge lies with Allah, who tells His messengers what He wills of it.",
+            "bn": "ইবন জুরাইজের ব্যাখ্যার দলিল বাগাভী পান আয়াতের শেষ কথাতেই: সব গোপন বিষয়ের মহাজ্ঞানী তো আপনিই। এরপর তিনি এর পাশে একটি হাদীস রাখেন। কুরতুবীর উদ্ধৃতিতে আবু উবাইদও বলেন, ব্যাখ্যাটি এ হাদীসের সঙ্গে মেলে। বুখারী (৬৫৮২) এটি আনাস (রাঃ) থেকে বর্ণনা করেন। সারকথা এই: নবী ﷺ-কে তাঁর হাউজের কাছে জানানো হবে, তাঁর পরে কিছু লোক যা ঘটিয়েছে, তা তাঁর জানা ছিল না। হাদীসে কারও নাম নেই, এ আয়াতের উল্লেখও নেই। আয়াতের সঙ্গে এর মিল এক জায়গায়: এমন জ্ঞান আল্লাহর কাছে, আর তিনি যতটুকু চান রাসূলদের ততটুকুই জানান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Certain Knowledge, and a Kind Silence",
+          "bn": "নিশ্চিত জ্ঞান, মমতার নীরবতা"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an asks about those who lived beside their prophets, whose faith or refusal the prophets saw. It relays ar-Razi's answer through al-Bahr al-Muhit. Certain knowledge, 'ilm, differs from weighty opinion, zann. In this world even someone sitting beside a man can speak of his faith only by opinion, since faith is a secret of the heart, and the laws of religion are applied to what shows. On that Day opinion will not serve, so of what hearts held, we have no knowledge is the exact truth.",
+            "bn": "যারা নবীদের পাশেই ছিল, যাদের ঈমান বা অস্বীকার নবীরা নিজের চোখে দেখেছেন, তাদের ব্যাপারে কী বলা হবে? মাআরিফুল কুরআন প্রশ্নটি তোলে, আর বাহরুল মুহীতের সূত্রে রাযীর জবাব আনে। নিশ্চিত জ্ঞান বা ইলম আর প্রবল ধারণা বা যন এক নয়। দুনিয়ায় পাশে বসা মানুষের ঈমান নিয়েও ধারণার বেশি কিছু বলা যায় না, কারণ ঈমান অন্তরের গোপন ব্যাপার, আর দ্বীনের বিধান চলে বাইরে যা দেখা যায় তার উপর। সেদিন ধারণা দিয়ে কাজ চলবে না। তাই মানুষের অন্তরের বেলায় 'আমাদের কোনো জ্ঞান নেই' কথাটি হুবহু সত্য।"
+          },
+          {
+            "en": "Ma'arif then sees something more. The prophets did have an opinion of their people and knew who had obeyed. They could have said that much and left only the certainty to Allah. Instead they mention nothing of what they saw and hand it all to His knowledge. Ma'arif reads this as affection: prophets care for their people and would not choose to say a word against them; had they been required to, they would have. The answer is true, and it is also gentle.",
+            "bn": "মাআরিফুল কুরআন এখানে আরও একটা জিনিস দেখে। নিজেদের জাতি সম্পর্কে নবীদের একটা ধারণা তো ছিলই, কে মেনেছে তাও তাঁরা জানতেন। সেটুকু বলে শুধু নিশ্চিত জ্ঞানের ভার আল্লাহর উপর ছেড়ে দিতে পারতেন। তাঁরা তা না করে, যা দেখেছেন তার কিছুই না বলে সবটা আল্লাহর জ্ঞানের হাতে তুলে দেন। মাআরিফ একে মমতা বলে। নবীরা নিজেদের মানুষদের ভালোবাসেন, নিজে থেকে তাদের বিরুদ্ধে কিছু বলতে চান না। বলতেই হলে অবশ্য বলতেন। জবাবটি সত্য, আবার কোমলও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Left With the Knower",
+          "bn": "যিনি জানেন তাঁর হাতে"
+        },
+        "p": [
+          {
+            "en": "The reply ends innaka anta 'allamu l-ghuyub, it is You who are the Knower of all that is hidden. As-Sa'di explains: You know things absent and present. Al-Baghawi: You know what is out of sight, and we know only what we witness. Al-Qurtubi notes that the reciters Hamza, al-Kisa'i and Abu Bakr read ghiyub, the rest ghuyub. In 5:116 Isa (AS) says this same sentence; the name comes again in 9:78 and 34:48.",
+            "bn": "জবাবের শেষ কথা: ইন্নাকা আনতা আল্লামুল গুয়ূব, নিশ্চয়ই আপনিই সব গোপন বিষয়ের মহাজ্ঞানী। সাদী বলেন, যা সামনে নেই আর যা সামনে আছে, সবই আপনি জানেন। বাগাভীর ভাষায়, যা চোখের আড়ালে তা আপনি জানেন, আর আমরা জানি শুধু যা নিজেরা দেখি। কুরতুবী জানান, কারী হামযা, কিসাঈ ও আবু বকর শব্দটি পড়েছেন গিয়ূব, বাকিরা গুয়ূব। ৫:১১৬ আয়াতে ঈসা (আঃ) হুবহু এই বাক্যটিই বলেন। নামটি আবার আসে ৯:৭৮ ও ৩৪:৪৮ আয়াতে।"
+          },
+          {
+            "en": "This needs saying plainly. The verse tells of a question Allah puts to His messengers on His Day about the nations they were sent to. It describes what it describes, and it licenses nothing against any living person or community. If the messengers, who saw their people with their own eyes, leave what was hidden in them to Allah, nobody today can claim to know who answered truly and who did not.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি এক প্রশ্নের কথা বলছে, যা আল্লাহ তাঁর দিনে তাঁর রাসূলদের করবেন, যে জাতিগুলোর কাছে তাঁদের পাঠানো হয়েছিল তাদের নিয়ে। আয়াত সেই দৃশ্যের বিবরণ দেয়, কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি দেয় না। রাসূলেরা নিজেদের মানুষদের চোখের সামনে দেখেছেন, তবু তাদের ভেতরের খবর ছেড়ে দিয়েছেন আল্লাহর উপর। তাহলে আজ কে সত্যিকারের জবাব দিয়েছে আর কে দেয়নি, তা জানার দাবি কেউ করতে পারে না।"
+          },
+          {
+            "en": "What stays in our hands is the reply. Take a command you have heard many times and put off, and answer it today. And when talk turns to what is in someone's heart, say what the messengers say, we have no knowledge, and leave it with Him who knows. Many of us are ashamed to say I do not know. On that Day the most honoured of people will say it before Allah, and Ibn Kathir calls it courtesy.",
+            "bn": "আমাদের হাতে থাকে শুধু জবাবটুকু। যে নির্দেশ বহুবার শুনেও ফেলে রেখেছেন, আজ তার একটিতে সাড়া দিন। আর কারও অন্তরের খবর নিয়ে কথা উঠলে রাসূলদের কথাটুকুই বলুন, আমাদের জানা নেই, তারপর বিষয়টা ছেড়ে দিন তাঁর হাতে, যিনি জানেন। 'জানি না' বলতে আমাদের অনেকের লজ্জা লাগে। অথচ সেদিন সবচেয়ে সম্মানিত মানুষেরা আল্লাহর সামনে এ কথাই বলবেন, আর ইবন কাসীর একে বলেন আদব।"
+          }
+        ]
+      }
+    ]
+  },
   "5:110": {
     "sections": [
       {

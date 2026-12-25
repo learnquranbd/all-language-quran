@@ -60653,6 +60653,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "No one's will gets past the will of Allah, not a ruler's and not yours, so fear people less, ask Him more, and trust His wisdom in what He holds back.",
     "lessonBn": "আল্লাহর ইচ্ছার বিপরীতে কারও ইচ্ছা চলে না, শাসকেরও না, আপনারও না। তাই মানুষকে কম ভয় করুন, তাঁর কাছে বেশি চান, আর তিনি যা দেননি তাতে তাঁর প্রজ্ঞার উপর ভরসা রাখুন।"
+  },
+  "5:109": {
+    "reflectionEn": "On the Day everyone is gathered, the messengers themselves are asked a question: what answer were you given? The One asking already knows. Everyone else is listening, because the question is about them too: what was done with what reached us? And the messengers, who carried the message through years of refusal and of faith, do not list their efforts and do not accuse. They hand the knowledge back: we have no knowledge, it is You who know all that is hidden. If they speak like this before Allah, how careful should I be when I talk about what is in another person's heart? And what answer am I giving to His message now, while the answer can still change?",
+    "reflectionBn": "সবাই যেদিন একত্র হবে, সেদিন রাসূলদেরও প্রশ্ন করা হবে: তোমাদের কী জবাব দেওয়া হয়েছিল? যিনি জিজ্ঞেস করছেন, তিনি সব জানেন। বাকি সবাই শুনছে, কারণ প্রশ্নটা তাদের নিয়েও: যে বার্তা আমাদের কাছে পৌঁছেছিল, তা নিয়ে আমরা কী করেছি? রাসূলেরা কত বছর ধরে এ বার্তা বয়েছেন, কেউ মেনেছে, কেউ ফিরিয়ে দিয়েছে। তবু তাঁরা নিজেদের কষ্টের হিসাব দেন না, কারও বিরুদ্ধে অভিযোগও তোলেন না। জ্ঞানটা ফিরিয়ে দেন তাঁরই হাতে: আমাদের কোনো জ্ঞান নেই, সব গোপন কথা তো আপনিই জানেন। আল্লাহর সামনে তাঁরা যদি এভাবে কথা বলেন, অন্যের মনের খবর নিয়ে মুখ খোলার আগে আমার কতটা সাবধান হওয়া দরকার? আর তাঁর বার্তার কী জবাব আমি এখন দিচ্ছি, যখন জবাবটা বদলানোর সময় আছে?",
+    "pointsEn": [
+      "If the messengers were asked today what answer I gave to what they brought, what would the true reply be?",
+      "Which command have I heard many times and still not answered?",
+      "Whose heart have I spoken about as if I knew it, when all I ever saw was the outside?",
+      "When I am asked about people who refused or hurt me, can I leave the verdict with Allah, or do I hurry to build a case?",
+      "When did I last say 'I do not know' plainly, and what kept me from saying it sooner?"
+    ],
+    "pointsBn": [
+      "রাসূলেরা যা এনেছেন, আমি তার কী জবাব দিয়েছি? আজ এ প্রশ্ন উঠলে সত্যি উত্তরটা কী হতো?",
+      "কোন নির্দেশটা আমি বহুবার শুনেছি, অথচ আজও সাড়া দিইনি?",
+      "কার মনের কথা আমি এমনভাবে বলেছি যেন সব জানি, অথচ দেখেছি শুধু বাইরেরটা?",
+      "যারা আমাকে ফিরিয়ে দিয়েছে বা কষ্ট দিয়েছে, তাদের কথা উঠলে আমি কি ফয়সালা আল্লাহর হাতে ছাড়তে পারি, নাকি তাড়াহুড়া করে অভিযোগ সাজাতে বসি?",
+      "শেষ কবে সোজাসুজি বলেছি 'আমি জানি না'? আরও আগে বলতে কী বাধা দিয়েছিল?"
+    ],
+    "lessonEn": "The messengers will be asked what answer they were given, so give yours well now; and leave what is hidden in people's hearts to Allah, who alone knows it.",
+    "lessonBn": "রাসূলদের জিজ্ঞেস করা হবে, তাঁরা কী জবাব পেয়েছিলেন। তাই নিজের জবাবটা এখনই ঠিক করে নিন, আর মানুষের মনের গোপন খবর ছেড়ে দিন আল্লাহর হাতে, তা কেবল তিনিই জানেন।"
   }
 };
 
