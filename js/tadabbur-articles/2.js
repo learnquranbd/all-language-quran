@@ -15491,6 +15491,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:188": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Fast, Another Eating",
+          "bn": "রোযার পরে অন্য এক খাওয়া"
+        },
+        "p": [
+          {
+            "en": "Wa la ta'kulu amwalakum baynakum bil-batil: and do not eat your wealth between you by falsehood. The listener has just heard this verb. One verse earlier, 2:187 opened the nights of the fast with kulu wa-shrabu, eat and drink, until the white thread of dawn is clear. Now the same verb comes back under a prohibition, and what is on the table is money. Then the sentence goes on: and lower it to the judges, so that you eat a portion of people's wealth in sin, while you know.",
+            "bn": "ওয়া লা তা'কুলূ আমওয়ালাকুম বাইনাকুম বিল বাতিল: তোমরা নিজেদের মধ্যে একে অন্যের মাল বাতিল পথে খেয়ো না। খাওয়ার ক্রিয়াটা শ্রোতা এইমাত্র শুনেছেন। এক আয়াত আগে, ২:১৮৭-এ, রোযার রাতগুলো খুলে দিয়ে বলা হয়েছিল কুলূ ওয়াশরাবূ, খাও ও পান করো, ফজরের সাদা রেখা স্পষ্ট হওয়া পর্যন্ত। এবার সেই একই ক্রিয়া ফিরে এল নিষেধ হয়ে, আর সামনে এবার খাবার নয়, টাকা। তারপর বাক্য এগোয়: আর তা বিচারকদের কাছে নামিয়ে দিয়ো না, যাতে জেনেশুনে মানুষের মালের এক অংশ গুনাহের পথে খেয়ে ফেলো।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an explains why the two stand side by side. The rules of the fast put lawful things out of reach for fixed hours; this verse speaks of wealth that is unlawful at every hour. The real purpose of fasting, it says, is to get a person used to holding back from what is allowed, so that holding back from what is never allowed comes more easily. It also recalls 2:168, the call to eat what is lawful and good. That call is told at 2:168 and 2:169. This verse follows the money somewhere else: into a dispute.",
+            "bn": "দুটি কথা পাশাপাশি কেন, মাআরিফুল কুরআন তা বুঝিয়ে দেয়। রোযার বিধান হালাল জিনিসকেও কিছু নির্দিষ্ট সময়ের জন্য সরিয়ে রাখে। আর এ আয়াত বলে সেই মালের কথা, যা কোনো সময়েই হালাল নয়। এই তাফসীরের মতে রোযার আসল উদ্দেশ্য মানুষকে হালাল থেকে বিরত থাকতে অভ্যস্ত করা, যাতে হারাম থেকে বিরত থাকা সহজ হয়ে যায়। ২:১৬৮ আয়াতের কথাও সেখানে আসে, যেখানে হালাল ও পবিত্র জিনিস খেতে ডাকা হয়েছে। সে ডাকের আলোচনা আছে ২:১৬৮ ও ২:১৬৯ আয়াতের লেখায়। এ আয়াত টাকার পিছু নিয়ে যায় অন্য এক জায়গায়, বিবাদের ভেতরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Another's Wealth, Called Yours",
+          "bn": "অন্যের মাল, তবু বলা 'তোমাদের'"
+        },
+        "p": [
+          {
+            "en": "Why your wealth, when the warning is about someone else's? At-Tabari answers that it means: do not let any of you eat another's wealth by falsehood. Allah made whoever eats his brother's wealth wrongly like a man eating his own wrongly, because He made the believers brothers. He sets two verses beside it, do not find fault with yourselves (49:11) and do not kill yourselves (4:29), and reads yourselves in both as each other. The Arabs spoke this way, he says: my brother and your brother, which of us is stronger, meaning simply you and me.",
+            "bn": "সতর্ক করা হচ্ছে অন্যের মাল নিয়ে, তাহলে 'তোমাদের মাল' কেন? তাবারীর জবাব, এর মানে তোমরা কেউ অন্যের মাল বাতিল পথে খেয়ো না। আল্লাহ মুমিনদের ভাই বানিয়েছেন। তাই ভাইয়ের মাল যে অন্যায়ভাবে খায়, তাকে তিনি নিজের মাল অন্যায়ভাবে খাওয়া মানুষের মতো ধরেছেন। তাবারী এর পাশে দুটি আয়াত রাখেন: তোমরা নিজেদের দোষ ধোরো না (৪৯:১১) এবং তোমরা নিজেদের হত্যা কোরো না (৪:২৯)। দুই জায়গাতেই তাঁর মতে 'নিজেদের' মানে একে অন্যকে। আরবরা এভাবেই কথা বলত, তিনি জানান। তারা বলত, আমার ভাই আর তোমার ভাই, কে বেশি শক্তিশালী? আসলে বোঝাত, তুমি আর আমি।"
+          },
+          {
+            "en": "As-Sa'di hears two lessons in the possessive. A Muslim should love for his brother what he loves for himself, and respect his brother's wealth as he respects his own. And whoever eats another's wealth emboldens others to eat his, once they are able to. Ma'arif al-Qur'an makes both points as well: the one who takes should picture the owner caring for his things just as he cares for his own, and his taking is in effect an invitation to others to come and take from him. On this reading the word yours is already an argument.",
+            "bn": "এই সম্বন্ধের মধ্যে সা'দী দুটি শিক্ষা শোনেন। প্রথমত, মুসলিম নিজের জন্য যা ভালোবাসে, ভাইয়ের জন্যও তা-ই ভালোবাসবে। নিজের মালকে যেমন সম্মান করে, ভাইয়ের মালকেও তেমনি সম্মান করবে। দ্বিতীয়ত, যে অন্যের মাল খায়, সে অন্যদেরও সাহস জোগায়, সুযোগ পেলে তারা তার মাল খাবে। মাআরিফুল কুরআনও দুটি কথাই বলে। যে নেয়, সে ভেবে দেখুক, নিজের জিনিসের প্রতি তার যেমন মায়া, মালিকেরও তেমনি। আর তার এই নেওয়াটা আসলে অন্যদের ডেকে বলা, এসো, আমার থেকেও নাও। এভাবে পড়লে 'তোমাদের' শব্দটাই একটা যুক্তি হয়ে দাঁড়ায়।"
+          },
+          {
+            "en": "Al-Qurtubi records a second reading too. Some said the verse means wealth spent on amusements, drink and idleness, so that your wealth is literally the owner's own. He himself gives the first as the meaning, says the address takes in the whole community of Muhammad ﷺ, and explains the possessive in his own way: each of the two people is both forbidden and protected. The words that hold my hand back from a neighbour's money are the same words that hold his hand back from mine.",
+            "bn": "কুরতুবী এর পাশে আরেকটি মতও তুলে ধরেন। কেউ কেউ বলেছেন, এখানে উদ্দেশ্য আমোদ-ফুর্তি, মদ আর বেকার সময় কাটানোর পেছনে খরচ করা মাল। সে অর্থে 'তোমাদের মাল' আক্ষরিকভাবেই মালিকের নিজের মাল। কুরতুবী নিজে প্রথম অর্থটাই দেন। তিনি বলেন, সম্বোধনে মুহাম্মদ ﷺ-এর গোটা উম্মত শামিল। আর সম্বন্ধটা তিনি বোঝান নিজের মতো করে: দুজনের প্রত্যেকেই একদিকে নিষেধের মুখে, অন্যদিকে নিষেধের আশ্রয়ে। যে কথা প্রতিবেশীর টাকা থেকে আমার হাত ঠেকিয়ে রাখে, সে কথাই আমার টাকা থেকে তার হাত ঠেকিয়ে রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Batil Covers",
+          "bn": "বাতিল কোথায় কোথায়"
+        },
+        "p": [
+          {
+            "en": "Batil, al-Baghawi and al-Qurtubi both say, is at root the thing that goes away and does not stay. Of wealth, at-Tabari says that to eat it by batil is to eat it in a way other than what Allah has allowed. The commentators add cases. Al-Qurtubi lists gambling, deceit, seized goods and the denial of what is owed; al-Baghawi robbery, bribery and betrayal; al-Muyassar the lying oath, theft and usury. Consent does not always cure it: al-Qurtubi includes what the law has forbidden even when the owner hands it over gladly.",
+            "bn": "বাগাভী ও কুরতুবী দুজনেই বলেন, বাতিলের মূল অর্থ যা চলে যায়, টেকে না। মালের বেলায় তাবারীর কথা: আল্লাহ যে পথে খাওয়া বৈধ করেছেন, তার বাইরে অন্য পথে খাওয়াই বাতিল পথে খাওয়া। মুফাসসিররা এরপর উদাহরণ দেন। কুরতুবীর তালিকায় আছে জুয়া, ধোঁকা, জবরদখল আর পাওনা অস্বীকার। বাগাভীর তালিকায় লুটপাট, ঘুষ আর খিয়ানত। মুয়াসসারের তালিকায় মিথ্যা কসম, চুরি আর সুদ। মালিক রাজি থাকলেই সব সময় দোষ কেটে যায় না। শরীয়ত যা হারাম করেছে, মালিক খুশিমনে দিলেও কুরতুবী তাকে এর মধ্যেই ধরেন।"
+          },
+          {
+            "en": "Al-Qurtubi also marks a limit in how the verse may be used. Every side in a dispute reaches for it, he says, to prove that something is not allowed. The answer is to say: we do not grant that this is batil until you show it by proof, and only then does it fall under the verse. So the verse proves that falsehood in dealings is forbidden; it does not, by itself, point out which dealing is false. The trade by consent that 4:29 sets against batil is told at 4:29 and 4:30.",
+            "bn": "আয়াতটি কীভাবে দলিল হতে পারে, তার একটা সীমাও কুরতুবী দেখিয়ে দেন। তিনি বলেন, বিবাদের প্রতিটি পক্ষই এ আয়াত টেনে আনে, কোনো কিছুকে নাজায়েজ প্রমাণ করতে। এর জবাব হলো: এটা যে বাতিল, দলিল দিয়ে তা না দেখানো পর্যন্ত আমরা মানছি না। দেখাতে পারলে তবেই তা এ আয়াতের আওতায় আসবে। অর্থাৎ লেনদেনে বাতিল যে নাজায়েজ, আয়াত তা প্রমাণ করে। কিন্তু কোন লেনদেনটা বাতিল, সেটা আয়াত নিজে চিনিয়ে দেয় না। ৪:২৯ আয়াতে বাতিলের বিপরীতে সম্মতির যে ব্যবসার কথা আছে, তার আলোচনা ৪:২৯ ও ৪:৩০ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Bucket Lowered to the Judge",
+          "bn": "বিচারকের কাছে নামানো বালতি"
+        },
+        "p": [
+          {
+            "en": "Wa tudlu biha ila l-hukkam. The picture is a well. The root of idla', at-Tabari says, is a man letting his bucket down into the well on a rope. So of someone pressing a claim it is said that he let down his argument: he hangs on to it in the dispute as the one drawing water hangs on to the rope. At-Tabari prefers to join the clause to the first prohibition: do not eat, and do not lower. The other way to join them, he says, makes one scene: do not eat it while carrying it to the judges.",
+            "bn": "ওয়া তুদলূ বিহা ইলাল হুক্কাম। ছবিটা কুয়ার। তাবারী বলেন, ইদলা শব্দের মূল অর্থ রশিতে বেঁধে কুয়ায় বালতি নামানো। তাই কেউ দাবি নিয়ে লড়লে বলা হয়, সে তার যুক্তি নামিয়ে দিয়েছে। পানি তোলার লোক যেমন রশি ধরে থাকে, বিবাদে সে তেমনি যুক্তি ধরে ঝুলে থাকে। তাবারীর পছন্দ এ অংশকে প্রথম নিষেধের সঙ্গেই জোড়া: খেয়ো না, নামিয়েও দিয়ো না। জোড়ার অন্য উপায়ও তিনি জানান। তাতে গোটা ব্যাপারটা একটা দৃশ্য হয়ে যায়: বিচারকদের কাছে নিয়ে যেতে যেতে তা খেয়ো না।"
+          },
+          {
+            "en": "The early explanations in at-Tabari describe someone who knows. Ibn Abbas (RA) speaks of a man who owes money with no evidence against him; he denies it and disputes it before the judges, knowing that the right is against him and that he is eating what is unlawful. Mujahid is shorter: do not dispute when you are in the wrong. Ibn Zayd adds skill, one man arguing better than the other and using it to eat his wealth. Al-Kalbi, in al-Baghawi, names a tool: bringing false witness.",
+            "bn": "তাবারীতে আসা প্রথম যুগের ব্যাখ্যাগুলো এমন একজনের কথা বলে, যে সব জানে। ইবন আব্বাস (রাঃ) বলেন এমন লোকের কথা, যার কাছে অন্যের টাকা পাওনা, অথচ তার বিরুদ্ধে কোনো প্রমাণ নেই। সে পাওনা অস্বীকার করে বিচারকদের কাছে মামলা লড়ে। সে জানে হক তার বিপক্ষে, জানে সে হারাম খাচ্ছে। মুজাহিদের কথা আরও ছোট: তুমি যখন জালিম, তখন বিবাদে যেয়ো না। ইবন যায়দ যোগ করেন দক্ষতার কথা। একজন তর্কে বেশি পাকা, আর সেই জোরেই সে অন্যের মাল খায়। বাগাভীতে কালবী হাতিয়ারটার নাম দেন: মিথ্যা সাক্ষী দাঁড় করানো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bribe or Argument?",
+          "bn": "ঘুষ, নাকি যুক্তি?"
+        },
+        "p": [
+          {
+            "en": "A second reading hears bribery in the clause: do not court the judges with your wealth and bribe them to rule for you. Al-Qurtubi reports it and quotes Ibn 'Atiyyah, who gives it more weight, partly because the words match: tudlu comes from letting down the bucket and rishwah, a bribe, from risha', as if the giver stretches it out to get what he needs. Al-Qurtubi adds a reason of his own. The it in lower it needs something to point to, and the verse has mentioned wealth; an argument it has not mentioned.",
+            "bn": "আরেকটি মত এ অংশে ঘুষের কথা শোনে: তোমাদের মাল দিয়ে বিচারকদের মন জোগাতে যেয়ো না, পক্ষে রায় পেতে তাদের ঘুষ দিয়ো না। কুরতুবী মতটি জানান এবং ইবন আতিয়্যার কথা তুলে ধরেন। ইবন আতিয়্যা একেই বেশি ওজন দেন, একটা কারণ শব্দ দুটির মিল। তুদলূ এসেছে বালতি নামানো থেকে, আর রিশওয়াহ বা ঘুষ এসেছে রিশা থেকে। যেন ঘুষদাতা দরকারটা হাসিল করতে তা বাড়িয়ে ধরে। কুরতুবী নিজেও একটা কারণ যোগ করেন। 'তা নামিয়ে দিয়ো না' কথায় 'তা' কোনো কিছুর দিকে ফেরা চাই। আয়াতে মালের কথা আছে, যুক্তির কথা নেই।"
+          },
+          {
+            "en": "At-Tabari also takes the it as your wealth, yet he reads litigation: disputing over it before the judges. Al-Muyassar speaks of false arguments put to them. Both al-Muyassar and al-Baghawi count bribery among the falsehoods of the first clause, so the difference is over these words, not over the act. The two readings are left here side by side. On the act itself, at-Tirmidhi (1337) has a general narration, from 'Abdullah ibn 'Amr (RA), not attached to this verse, which he grades hasan sahih: \"The Messenger of Allah (ﷺ) cursed the one who bribes and the one who takes a bribe.\"",
+            "bn": "তাবারীও 'তা' বলতে মালকেই বোঝেন, তবু তাঁর পাঠ মামলার: মাল নিয়ে বিচারকদের সামনে বিবাদ করা। মুয়াসসার বলে তাঁদের কাছে মিথ্যা যুক্তি পেশ করার কথা। মুয়াসসার ও বাগাভী দুজনেই ঘুষকে ধরেন প্রথম অংশের বাতিলের মধ্যে। তাই মতভেদ এই শব্দগুলো নিয়ে, কাজটা নিয়ে নয়। দুটি মত এখানে পাশাপাশি রইল। কাজটা নিয়ে তিরমিযীতে (১৩৩৭) আবদুল্লাহ ইবন আমর (রাঃ) থেকে একটি সাধারণ হাদীস আছে, এ আয়াতের সঙ্গে তা যুক্ত নয়। তিরমিযী একে হাসান সহীহ বলেছেন: \"যে ঘুষ দেয় আর যে ঘুষ নেয়, রাসূলুল্লাহ ﷺ দুজনকেই লানত করেছেন।\""
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Men, One Piece of Land",
+          "bn": "দুই দাবিদার, এক টুকরো জমি"
+        },
+        "p": [
+          {
+            "en": "It is said, and al-Qurtubi and al-Baghawi both bring it in that way, that the verse came down over a dispute between two men. In al-Qurtubi, 'Abdan ibn Ashwa' al-Hadrami claims against Imru' al-Qays al-Kindi, who denies it and is about to swear; the verse comes, he holds back from the oath and leaves the land in 'Abdan's hands. Al-Baghawi calls the claimant Rabi'ah ibn 'Abdan. Ma'arif al-Qur'an names neither, calls both of them noble Companions, and has the Prophet ﷺ recite 3:77 before the man gives up the oath and the land.",
+            "bn": "বলা হয়, আয়াতটি নাযিল হয়েছিল দুজন মানুষের বিবাদ নিয়ে। কুরতুবী ও বাগাভী দুজনেই কথাটা আনেন এই 'বলা হয়' দিয়ে। কুরতুবীতে আবদান ইবন আশওয়া হাদরামী দাবি তোলেন ইমরুল কায়স কিন্দীর বিরুদ্ধে। ইমরুল কায়স অস্বীকার করে কসম খেতে যাচ্ছিলেন। তখন আয়াত নাযিল হলো। তিনি কসম থেকে সরে এলেন, জমিও আবদানের হাতে ছেড়ে দিলেন। বাগাভীতে দাবিদারের নাম রবীআ ইবন আবদান। মাআরিফুল কুরআন কারও নাম নেয় না, দুজনকেই সম্মানিত সাহাবী বলে। সেখানে নবী ﷺ ৩:৭৭ আয়াত তিলাওয়াত করেন, তারপর লোকটি কসম আর জমি দুটোই ছেড়ে দেন।"
+          },
+          {
+            "en": "Sahih Muslim (139) has two narrations of such a dispute from Wa'il ibn Hujr (RA), and neither mentions this verse. The link to it rests on the tafsirs. The first is close to al-Baghawi's wording: whoever swears to eat property wrongfully will find Allah turned away from him. The second names two men whose names nearly match al-Baghawi's, with the claimant and the one who must swear the other way round; one transmitter gives the second man's father as 'Aydan.",
+            "bn": "এমন এক বিবাদের দুটি বর্ণনা সহীহ মুসলিমে (১৩৯) আছে, ওয়াইল ইবন হুজর (রাঃ) থেকে। কোনোটিতেই এ আয়াতের কথা নেই। আয়াতের সঙ্গে এর যোগ তাই তাফসীরগুলোর উপর নির্ভর করে। প্রথমটি বাগাভীর কথার কাছাকাছি: অন্যায়ভাবে মাল খেতে যে কসম করে, সে আল্লাহকে পাবে তার থেকে মুখ ফেরানো অবস্থায়। দ্বিতীয়টিতে দুজনের নাম আছে, বাগাভীর দেওয়া নামের সঙ্গে প্রায় মেলে। তবে সেখানে কে দাবিদার আর কাকে কসম খেতে হবে, তা উল্টো। একজন বর্ণনাকারী দ্বিতীয় জনের পিতার নাম বলেছেন আইদান।"
+          },
+          {
+            "en": "Wa'il said: \"I was with the Messenger of Allah ﷺ when two men came to him disputing over land. One of them said: Messenger of Allah, this man seized my land in the days of ignorance. He was Imru' al-Qays ibn 'Abis al-Kindi, and his opponent was Rabi'ah ibn 'Ibdan. He said: Your proof. He said: I have no proof. He said: His oath. He said: Then he will go off with it. He said: You have nothing but that. When he stood up to swear, the Messenger of Allah ﷺ said: Whoever cuts off land wrongfully will meet Allah while He is angry with him\" (our translation).",
+            "bn": "ওয়াইল বলেন: \"আমি রাসূলুল্লাহ ﷺ-এর কাছে ছিলাম, তখন জমি নিয়ে বিবাদ করতে করতে দুজন লোক তাঁর কাছে এলেন। একজন বললেন: ইয়া রাসূলাল্লাহ, জাহেলি যুগে এ লোক আমার জমি দখল করে নিয়েছে। তিনি ছিলেন ইমরুল কায়স ইবন আবিস কিন্দী, আর তাঁর প্রতিপক্ষ রবীআ ইবন ইবদান। তিনি বললেন: তোমার প্রমাণ? তিনি বললেন: আমার কোনো প্রমাণ নেই। তিনি বললেন: তাহলে তার কসম। তিনি বললেন: তবে তো সে জমিটা নিয়ে যাবে! তিনি বললেন: এ ছাড়া তোমার আর কিছু নেই। তিনি যখন কসম খেতে দাঁড়ালেন, রাসূলুল্লাহ ﷺ বললেন: যে অন্যায়ভাবে জমি কেটে নেয়, সে আল্লাহর সঙ্গে সাক্ষাৎ করবে এমন অবস্থায় যে তিনি তার উপর রাগান্বিত\" (আমাদের অনুবাদ)।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What a Verdict Cannot Do",
+          "bn": "রায় যা পারে না"
+        },
+        "p": [
+          {
+            "en": "The commentators bring one hadith here, from Umm Salamah (RA), which Ibn Kathir places in the Two Sahihs; its wording stands at 4:105 to 4:107. The Prophet ﷺ says that he is only human and judges by what he hears, and that whoever is given a share of his brother's right through a better argument receives a piece of the Fire. Ibn Kathir draws one rule from verse and hadith together: a judge's ruling binds outwardly but does not change what a thing really is. The judge has his reward, and the schemer his burden.",
+            "bn": "মুফাসসিররা এখানে উম্মে সালামা (রাঃ)-এর একটি হাদীস আনেন। ইবন কাসীর জানান, তা দুই সহীহ গ্রন্থেই আছে। এর পুরো কথা দেওয়া আছে ৪:১০৫ থেকে ৪:১০৭ আয়াতের লেখায়। সেখানে নবী ﷺ বলেন, তিনি মানুষ, যা শোনেন সে অনুযায়ীই ফয়সালা দেন। আর গুছিয়ে যুক্তি দিয়ে কেউ ভাইয়ের হকের কোনো অংশ পেয়ে গেলে, সে আসলে পায় আগুনের একটা টুকরা। আয়াত ও হাদীস মিলিয়ে ইবন কাসীর একটি নীতি বের করেন: বিচারকের রায় বাইরের দিক থেকে মানতে হয়, কিন্তু জিনিসটা আসলে যা, রায় তা বদলে দেয় না। বিচারক পান তাঁর সওয়াব, আর ফন্দিবাজের ঘাড়ে থাকে তার বোঝা।"
+          },
+          {
+            "en": "Qatadah, in at-Tabari, reminds the winner that a judge is a human being who errs and gets it right, and that a case won by falsehood is not over until Allah brings the two together on the Day of Resurrection. The judge Shurayh, in al-Baghawi, used to say: I rule for you though I think you are in the wrong; I can only rule by the evidence before me, and my ruling does not make the unlawful lawful for you. On wealth, al-Qurtubi reports consensus; he and Ibn Kathir note that Abu Hanifah differed over marriage rulings.",
+            "bn": "তাবারীতে কাতাদা বিজয়ীকে মনে করিয়ে দেন, বিচারকও মানুষ, তিনি কখনো ভুল করেন, কখনো ঠিক করেন। আর বাতিল পথে জেতা মামলা শেষ হয় না, যতক্ষণ না কিয়ামতের দিন আল্লাহ দুজনকে একত্র করেন। বাগাভীতে বিচারক শুরাইহের কথা আছে। তিনি বলতেন: আমি তোমার পক্ষে রায় দিচ্ছি, যদিও আমার ধারণা তুমি জালিম। সামনে যে প্রমাণ আছে, তা দিয়ে রায় দেওয়া ছাড়া আমার উপায় নেই। তবে আমার রায় তোমার জন্য হারামকে হালাল করে না। মালের বেলায় কুরতুবী ইজমার কথা জানান। তিনি ও ইবন কাসীর উল্লেখ করেন, বিয়ে সংক্রান্ত রায়ে আবু হানীফার মত ভিন্ন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Claimed in Full Knowledge",
+          "bn": "অথচ তোমরা জানো"
+        },
+        "p": [
+          {
+            "en": "The ending narrows the verse. Fariqan is a part of people's wealth; al-Qurtubi compares it to the part of a flock that strays from the rest. Bi-l-ithm is by what Allah has forbidden, in at-Tabari, and by the lying oath, in al-Baghawi's report from Ibn Abbas (RA). Wa antum ta'lamun, at-Tabari explains, means doing it on purpose, knowing that it is a sin. Ma'arif al-Qur'an sees room here for the honest: someone who sues out of a misunderstanding is not covered by this warning.",
+            "bn": "শেষের শব্দগুলো আয়াতকে নির্দিষ্ট করে দেয়। ফারীকান মানে মানুষের মালের এক অংশ। কুরতুবী একে মেলান পাল থেকে ছুটে যাওয়া ছাগল-ভেড়ার দলের সঙ্গে। বিল ইসম মানে তাবারীর মতে আল্লাহর হারাম করা পথে, আর বাগাভীতে ইবন আব্বাস (রাঃ)-এর বর্ণনায় মিথ্যা কসম দিয়ে। ওয়া আনতুম তা'লামূন, তাবারী বুঝিয়ে দেন, মানে ইচ্ছা করে করা, গুনাহ জেনেও করা। মাআরিফুল কুরআন এখানে সৎ মানুষের জন্য জায়গা দেখে। যে ভুল বুঝে মামলা করে, এ সতর্কবাণী তার জন্য নয়।"
+          },
+          {
+            "en": "As-Sa'di's list takes the verse out of the courtroom: betraying what was left in trust or lent, cheating in a sale or a lease, using workers and eating their wages, taking a wage for a duty not done, taking from zakah, endowments or bequests beyond what is due. An agent who knows his client is in the wrong may not plead for him. And a false win, he says, brings no rest and no relief, because the facts remain as they were.",
+            "bn": "সা'দীর তালিকা আয়াতকে আদালতের বাইরে নিয়ে আসে। কারও রাখা আমানত বা ধার দেওয়া জিনিসে খিয়ানত, বেচাকেনা বা ভাড়ায় ঠকানো, শ্রমিক খাটিয়ে তার মজুরি খেয়ে ফেলা, দায়িত্ব পালন না করেই মজুরি নেওয়া, আর যাকাত, ওয়াকফ বা অসিয়ত থেকে নিজের হকের চেয়ে বেশি নেওয়া। মক্কেল অন্যায় দাবি করছে জানলে উকিল তার হয়ে লড়তে পারবে না। আর মিথ্যা জয়ে, তিনি বলেন, কোনো শান্তি নেই, কোনো স্বস্তি নেই। কারণ আসল সত্য যেমন ছিল, তেমনই থেকে যায়।"
+          },
+          {
+            "en": "Each reader meets this verse over a claim of his own. It describes a wrong and licenses nothing against any living person or community: no suspicion cast on a judge or a court, no calling someone a liar because they won. Nor does it ask a wronged person to keep quiet, since what it forbids is the false claim, not the honest one. For anyone already holding such a win, 4:109 tells a report, also in Abu Dawud (3584) with no grading of his, of two men who stopped arguing, wept, and each offered his right to the other.",
+            "bn": "এ আয়াত পাঠককে দাঁড় করায় তার নিজের দাবির সামনে। আয়াতটি একটা অন্যায়ের বর্ণনা দেয়। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি দেয় না। কোনো বিচারক বা আদালতকে সন্দেহ করার অনুমতি নয়, কেউ মামলা জিতেছে বলে তাকে মিথ্যাবাদী বলার অনুমতিও নয়। আবার যার উপর অন্যায় হয়েছে, তাকে চুপ থাকতেও বলে না। নিষেধ মিথ্যা দাবিতে, সত্য দাবিতে নয়। আর এমন জয় যাঁর হাতে আগে থেকেই আছে, তাঁর জন্য ৪:১০৯ আয়াতের লেখায় একটি বর্ণনা আছে। আবু দাউদেও (৩৫৮৪) তা আছে, তবে তিনি এর মান জানাননি। তাতে আছে দুজন মানুষের কথা। তাঁরা তর্ক থামিয়ে কেঁদে ফেলেছিলেন, আর প্রত্যেকে নিজের হক অন্যজনকে দিয়ে দিতে চেয়েছিলেন।"
+          }
+        ]
+      }
+    ]
+  },
   "2:190-193": {
     "sections": [
       {

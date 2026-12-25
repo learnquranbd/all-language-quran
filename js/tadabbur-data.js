@@ -59013,6 +59013,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "What you recognise as true is a trust: do not bury it when speaking costs you, and never lay the fault of some on a whole people.",
     "lessonBn": "যে সত্য আপনি চিনেছেন তা আমানত: বলতে গিয়ে ক্ষতি হলেও তা চাপা দেবেন না, আর কিছু মানুষের দোষ কখনো গোটা জাতির উপর চাপাবেন না।"
+  },
+  "2:188": {
+    "reflectionEn": "I can win and still be wrong. A debt nobody can prove, a share nobody asks about, an argument I make better than the person across the table: each can put money in my hand that was never mine. The verse calls it your wealth, as if what I take from another person I take from us both. Then it follows the money to the judge's door and stops me there. A ruling can end a case. It cannot undo what I know. So the question comes before the argument, not after it. If everyone in the room knew what I know, would I still make this claim? And if something has already come to me the wrong way, who is still waiting for it?",
+    "reflectionBn": "আমি জিতেও ভুল হতে পারি। যে ঋণ কেউ প্রমাণ করতে পারবে না, যে ভাগের কথা কেউ জিজ্ঞেস করছে না, সামনের মানুষটার চেয়ে গুছিয়ে বলা আমার যুক্তি, এর যেকোনোটাই আমার হাতে এমন টাকা এনে দিতে পারে, যা কখনো আমার ছিল না। আয়াত বলছে 'তোমাদের মাল'। যেন অন্যের কাছ থেকে যা নিই, তা আমাদের দুজনের কাছ থেকেই নিই। তারপর আয়াত টাকার পিছু পিছু বিচারকের দরজা পর্যন্ত যায়, আর সেখানে আমাকে থামায়। রায় মামলা শেষ করতে পারে, কিন্তু আমি যা জানি তা মুছে দিতে পারে না। তাই প্রশ্নটা তর্কের পরে নয়, আগে। আমি যা জানি, ঘরের সবাই তা জানলে কি এই দাবি তুলতাম? আর ভুল পথে কিছু যদি এসেই থাকে, কে এখনো তার অপেক্ষায় আছে?",
+    "pointsEn": [
+      "Is there anything in my hands today that I kept only because its owner could not prove it was theirs?",
+      "When I argue over money, am I trying to find out what is right, or only to win?",
+      "Have I taken a wage for work I did not do properly, or held back what someone earned from me?",
+      "If a person I love had a claim I knew was false, would I still speak up for it?",
+      "What one thing could I give back this week without waiting to be asked?"
+    ],
+    "pointsBn": [
+      "আজ আমার হাতে এমন কিছু কি আছে, যা রেখে দিয়েছি শুধু এ কারণে যে মালিক প্রমাণ করতে পারেনি জিনিসটা তার?",
+      "টাকাপয়সা নিয়ে তর্ক করার সময় আমি কি হকটা খুঁজি, নাকি শুধু জিততে চাই?",
+      "ঠিকমতো না করা কাজের মজুরি কি নিয়েছি, কিংবা আমার কাছে কারও পাওনা মজুরি আটকে রেখেছি?",
+      "আমার ভালোবাসার কেউ যদি এমন দাবি তোলে, যা মিথ্যা বলে আমি জানি, তবু কি তার হয়ে কথা বলব?",
+      "কেউ চাওয়ার আগেই এ সপ্তাহে কোন একটা জিনিস আমি ফিরিয়ে দিতে পারি?"
+    ],
+    "lessonEn": "Leave alone what you know is not yours, even if missing proof, a clever argument or a verdict would let you keep it; no ruling changes what you know.",
+    "lessonBn": "যা আপনার নয় বলে জানেন, তাতে হাত দেবেন না, প্রমাণের অভাব, চতুর যুক্তি বা আদালতের রায় সেটা রাখার সুযোগ দিলেও। কোনো রায় আপনার জানা সত্যকে বদলে দেয় না।"
   }
 };
 
