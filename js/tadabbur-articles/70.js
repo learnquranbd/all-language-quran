@@ -1207,6 +1207,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "70:16": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Words About the Flame",
+          "bn": "আগুনের বর্ণনায় দুটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Nazza'atan li-sh-shawa: stripping away the shawa. The verse is two Arabic words long, and it completes what 70:15 began. There a single word refused the criminal's wish for ransom, and then the Fire was given a name, Laza. Here the name receives a description. After it, 70:17 turns to those whom the Fire calls. The articles on 70:15 and 70:17 tell those parts. This one stays with the two words between them, and above all with the second of them, shawa.",
+            "bn": "নাযযাআতাল লিশশাওয়া: যে আগুন শাওয়া খসিয়ে নেয়। আরবিতে আয়াতটি মাত্র দুই শব্দের, আর ৭০:১৫ আয়াতে শুরু হওয়া কথাটা এখানে এসে পূর্ণ হয়। সেখানে একটি শব্দেই অপরাধীর মুক্তিপণের আশা নাকচ হয়েছিল, তারপর আগুনের নাম বলা হয়েছিল লাযা। এখানে সেই নামের সঙ্গে যোগ হলো বর্ণনা। এরপর ৭০:১৭ আয়াতে আসে আগুন কাদের ডাকে সেই কথা। ওই অংশগুলোর আলোচনা আছে ৭০:১৫ ও ৭০:১৭ আয়াতের প্রবন্ধে। এই প্রবন্ধ থাকবে মাঝখানের শব্দ দুটি নিয়ে, বিশেষ করে দ্বিতীয়টি নিয়ে: শাওয়া।"
+          },
+          {
+            "en": "The plain sense comes from at-Tabari. Allah is telling us about Laza, he writes, that it pulls away the skin of the head and the extremities of the body. Al-Muyassar names the same two things and adds that it does so by the strength of its heat. That sentence is all this article will say about the scene. Some of the commentators relay fuller descriptions, and those are left where they stand, because the question followed here is narrower: what does the word mean, and how did they know?",
+            "bn": "সোজা অর্থটা পাওয়া যায় তাবারীর কাছে। তিনি লেখেন, আল্লাহ এখানে লাযার খবর দিচ্ছেন: সে মাথার চামড়া আর শরীরের প্রান্তের অঙ্গগুলো খসিয়ে নেয়। মুয়াসসারও এই দুটি জিনিসের কথাই বলে, সঙ্গে যোগ করে যে তা ঘটে আগুনের প্রচণ্ড তাপে। দৃশ্যটি নিয়ে এই প্রবন্ধ এর বেশি কিছু বলবে না। কোনো কোনো তাফসীরে আরও বিস্তারিত বর্ণনা আছে। সেগুলো সেখানেই থাকুক, কারণ এখানকার প্রশ্নটা ছোট: শব্দটির মানে কী, আর তাঁরা তা জানলেন কীভাবে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where a Wound Does Not Kill",
+          "bn": "যেখানে আঘাতে প্রাণ যায় না"
+        },
+        "p": [
+          {
+            "en": "At-Tabari goes to the root. Shawa, he says, is the plural of shawat, and it covers whatever parts of a person are not a maqtal, a place where a blow kills. His proof is something people said of an archer: rama fa-ashwa, he shot and ashwa, meaning that he did not strike a vital spot. Al-Baghawi ends his note with the same definition and spells out both halves of the phrase: it is said when the man hit the extremities and did not hit the maqtal.",
+            "bn": "তাবারী যান শব্দের গোড়ায়। তিনি বলেন, শাওয়া হলো শাওয়াত শব্দের বহুবচন। মানুষের শরীরের যেসব অঙ্গ মাকতাল নয়, অর্থাৎ যেখানে আঘাত লাগলে প্রাণ যায় না, শব্দটি সেসব অঙ্গকেই বোঝায়। প্রমাণ হিসেবে তিনি আনেন তিরন্দাজকে নিয়ে লোকমুখের একটা কথা: রামা ফাআশওয়া। মানে সে তির ছুড়েছে, কিন্তু মোক্ষম জায়গায় লাগাতে পারেনি। বাগাভী তাঁর আলোচনা শেষ করেন একই সংজ্ঞা দিয়ে, আর কথাটার দুই দিকই খুলে বলেন: তির লেগেছে হাত-পায়ের মতো প্রান্তের অঙ্গে, মাকতালে লাগেনি।"
+          },
+          {
+            "en": "From that one sense at-Tabari explains how the word can settle in different places. Sometimes, he says, a speaker uses it for the skin of the head, as the poet al-A'sha does. Sometimes it is used for the leg, as when the Arabs describe a horse as 'abl ash-shawa, stout in the legs. Then he ties the uses together: the origin of all of that is what I have described. In his account the scalp and the leg are not rivals. They are places to which one idea has been applied.",
+            "bn": "এই একটি অর্থ থেকেই তাবারী দেখান, শব্দটি কীভাবে নানা জায়গায় গিয়ে বসে। তিনি বলেন, কখনো বক্তা এ শব্দে মাথার চামড়া বোঝান, যেমন কবি আ'শা বুঝিয়েছেন। কখনো বোঝানো হয় পা, যেমন আরবরা ঘোড়ার বর্ণনায় বলে আবলুশ শাওয়া, মজবুত পায়ের ঘোড়া। তারপর তিনি সব ব্যবহার এক সুতোয় গাঁথেন: এ সবকিছুর মূল সেটাই, যা আমি বর্ণনা করেছি। তাঁর হিসাবে মাথার চামড়া আর পা পরস্পরের প্রতিদ্বন্দ্বী নয়। একই ধারণা দুই জায়গায় বসানো হয়েছে, এই যা।"
+          },
+          {
+            "en": "It is worth noticing where he stops. He does not say why this word was chosen for the verse, and he draws nothing about the punishment from the archer's phrase. Nor does al-Qurtubi, who quotes the phrase too. A reader may feel the weight of such a word in a verse about the Fire, but none of the commentaries read here builds on it, so it stays an observation about language.",
+            "bn": "তিনি কোথায় থামেন, সেটাও খেয়াল করার মতো। আয়াতে কেন এই শব্দটিই এল, তা তিনি বলেন না। তিরন্দাজের কথাটা থেকে শাস্তি সম্পর্কেও কোনো সিদ্ধান্ত টানেন না। কুরতুবীও কথাটা উদ্ধৃত করেন, তিনিও এ থেকে কিছু টানেন না। আগুনের আয়াতে এমন একটা শব্দের ভার পাঠক হয়তো টের পাবেন। তবে এখানে পড়া কোনো তাফসীর এর উপর কিছু দাঁড় করায়নি। তাই কথাটা ভাষার পর্যবেক্ষণ হয়েই থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Scalp, Limbs, or Fine Features",
+          "bn": "মাথার চামড়া, হাত-পা, নাকি চেহারা"
+        },
+        "p": [
+          {
+            "en": "The early authorities did not explain the word alike. Ibn Kathir opens with Ibn 'Abbas (RA) and Mujahid: the skin of the head. Al-Qurtubi gives that as the definition in his own voice, and quotes it from the dictionary as-Sihah as well. Al-Baghawi begins elsewhere: the shawa are the hands and the feet, the extremities, and only after that does he cite Mujahid for the head. Abu Salih too, in Ibn Kathir and al-Qurtubi, says the extremities of the hands and feet, while at-Tabari's reports from him speak of the shanks.",
+            "bn": "প্রথম যুগের আলেমরা শব্দটির ব্যাখ্যা একভাবে দেননি। ইবন কাসীর শুরু করেন ইবন আব্বাস (রাঃ) ও মুজাহিদকে দিয়ে: মাথার চামড়া। কুরতুবী নিজের ভাষাতেই এই সংজ্ঞা দেন, আবার আস-সিহাহ অভিধান থেকেও তা তুলে আনেন। বাগাভী শুরু করেন অন্য জায়গা থেকে। তাঁর কাছে শাওয়া মানে হাত আর পা, শরীরের প্রান্তের অঙ্গ। মাথার কথায় মুজাহিদের নাম আসে তার পরে। ইবন কাসীর ও কুরতুবীর বর্ণনায় আবু সালিহও বলেন হাত-পায়ের প্রান্তের কথা, তবে তাবারীর আনা বর্ণনায় তিনি বলেছেন পায়ের নলার কথা।"
+          },
+          {
+            "en": "Others thought of the face. Al-Hasan and Thabit al-Bunani said makarim wajhih, the noble features of a person's face; Abu l-'Aliya said mahasin wajhih, its beautiful features. Al-Qurtubi also reports al-Hasan as saying the crown of the head, so a single name can stand behind different answers. Qatada gathered several into one reply. In at-Tabari's report he says the crown of the head, the noble parts of a person's form, and the limbs. Al-Kisa'i, quoted by al-Qurtubi, said the joints.",
+            "bn": "কারও কারও মনে এসেছে চেহারার কথা। হাসান বসরী ও সাবিত আল-বুনানী বলেছেন মাকারিমু ওয়াজহিহি, মানুষের চেহারার সম্ভ্রান্ত অংশ। আবুল আলিয়া বলেছেন মাহাসিনু ওয়াজহিহি, চেহারার সুন্দর অংশ। কুরতুবী আবার হাসানের আরেকটি কথাও আনেন: মাথার উপরিভাগ। একই মানুষের নামে তাই আলাদা উত্তরও পাওয়া যায়। কাতাদা কয়েকটি জবাব এক কথায় মিলিয়ে দেন। তাবারীর বর্ণনায় তিনি বলেন মাথার উপরিভাগ, মানুষের গড়নের সম্ভ্রান্ত অংশ আর হাত-পা। কুরতুবীর উদ্ধৃতিতে কিসাঈ বলেছেন শরীরের জোড়াগুলো।"
+          },
+          {
+            "en": "Ibn Zayd, in at-Tabari and in Ibn Kathir's Arabic, said al-arab al-'izam, the great limbs. As-Sa'di goes widest, in a note of a few words: the outer members and the inner ones. That is broader than a definition limited to parts that are not vital. Ma'arif al-Qur'an stays near the first answer, the skin of the human head, and adds the skin of the hands and the legs. None of them stops here to refute the rest, and this article sets their answers side by side without ranking them.",
+            "bn": "তাবারীতে আর ইবন কাসীরের আরবি পাঠে ইবন যায়দের কথা হলো আল-আরাবুল ইযাম, শরীরের বড় বড় অঙ্গ। সবচেয়ে বেশি বিস্তৃত সা'দীর ব্যাখ্যা, যদিও তা মাত্র কয়েক শব্দের: বাইরের অঙ্গ আর ভেতরের অঙ্গ। যে সংজ্ঞায় শুধু সেসব অঙ্গ পড়ে যেখানে আঘাতে প্রাণ যায় না, তার চেয়ে এটি চওড়া। মাআরিফুল কুরআন থাকে প্রথম উত্তরের কাছাকাছি: মানুষের মাথার চামড়া, সঙ্গে হাত ও পায়ের চামড়াও। এখানে কেউ থেমে অন্যদের মত খণ্ডন করেন না। এই প্রবন্ধও উত্তরগুলো পাশাপাশি রাখে, কোনোটিকে উপরে-নিচে সাজায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From Horses to Small Matters",
+          "bn": "ঘোড়ার পা থেকে তুচ্ছ জিনিস"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi lingers over the word as a lexicographer would. The shawa of a horse, he says, are its legs. His evidence is the same phrase at-Tabari used, 'abl ash-shawa, stout in the shawa, and he adds an argument: this cannot be meant of the head, because the Arabs described horses as having smooth cheeks and a finely made face. He cites a line of Imru' al-Qays with that very phrase, and another by a poet he does not name, in which he explains the word as the limbs.",
+            "bn": "কুরতুবী শব্দটি নিয়ে সময় দেন অভিধানকারের মতো। তিনি বলেন, ঘোড়ার শাওয়া মানে তার পা। প্রমাণ হিসেবে আনেন তাবারীর আনা সেই কথাটাই, আবলুশ শাওয়া, যার শাওয়া মজবুত। সঙ্গে একটা যুক্তিও দেন। এখানে মাথা বোঝানো হতে পারে না, কারণ আরবরা ঘোড়ার বর্ণনায় বলত মসৃণ গাল আর পাতলা গড়নের মুখের কথা। এরপর তিনি ইমরুল কায়সের একটি চরণ আনেন, যেখানে ঠিক এই কথাটাই আছে। আরেকটি চরণ আনেন কবির নাম না বলে, আর সেখানে শব্দটির ব্যাখ্যা দেন হাত-পা।"
+          },
+          {
+            "en": "Two further senses have moved away from the body altogether. Shawa, he records, can be the poorest part of a person's property, and it can be ash-shay' al-hayyin al-yasir, the slight and easy thing. He does not explain how the word travelled from the archer's phrase to these; he simply sets them down. Nor does he offer either as the meaning of the verse. They show how far the word ran in Arabic speech, from the legs of a horse to whatever counts for little.",
+            "bn": "আরও দুটি অর্থ শরীর থেকে একেবারেই সরে গেছে। কুরতুবী লেখেন, শাওয়া মানে হতে পারে কারও সম্পদের সবচেয়ে নিকৃষ্ট অংশ। আবার হতে পারে আশ-শাইউল হাইয়িনুল ইয়াসীর, সামান্য ও সহজ জিনিস। তিরন্দাজের কথা থেকে শব্দটি কোন পথে এত দূর এল, তিনি তা বুঝিয়ে বলেন না, শুধু অর্থগুলো লিখে যান। আয়াতের মানে হিসেবেও এ দুটির কোনোটি পেশ করেন না। এতে শুধু বোঝা যায়, আরবি কথাবার্তায় শব্দটির চলাচল কত দূর ছিল: ঘোড়ার পা থেকে শুরু করে যা কিছু তুচ্ছ, সেই পর্যন্ত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Saying That Never Grazes",
+          "bn": "যে কথা শুধু আঁচড় কাটে না"
+        },
+        "p": [
+          {
+            "en": "Among these senses al-Qurtubi places a line by a poet he calls al-Hudhali, where the archer's word is used of speech: among sayings there is one that has no shawa, once it slips and escapes from the back of the tongue (our translation). He explains it at once. The poet means that some word, among all that people say, does not miss the vital spot; it kills. An arrow may land where the wound is survived. The saying he has in mind, once it is loose, does not land there.",
+            "bn": "এসব অর্থের মাঝখানে কুরতুবী একটি চরণ আনেন, কবিকে তিনি ডাকেন আল-হুযালী বলে। সেখানে তিরন্দাজের শব্দটি বসেছে মানুষের কথার উপর: কথার মধ্যে এমন কথাও আছে যার কোনো শাওয়া নেই, একবার যদি তা জিভের পিঠ থেকে পিছলে বেরিয়ে যায় (আমাদের অনুবাদ)। কুরতুবী সঙ্গে সঙ্গেই অর্থ বলে দেন। মানুষ যত কথা বলে, তার মধ্যে এমন কথা আছে যা মোক্ষম জায়গা এড়ায় না, বরং মেরে ফেলে। তির এমন জায়গায় লাগতে পারে যেখানে লাগলে মানুষ বেঁচে যায়। কবি যে কথার কথা বলছেন, ছুটে গেলে তা সেখানে লাগে না।"
+          },
+          {
+            "en": "The line is brought as evidence for a word, not as a comment on 70:16, and it should be read that way. The verse speaks of Laza, not of the tongue. Yet the line does something a definition cannot. It lets the word be heard in use, and it turns on the very difference at-Tabari described, between a hit that a person survives and a hit that he does not.",
+            "bn": "চরণটি আনা হয়েছে শব্দের সাক্ষী হিসেবে, ৭০:১৬ আয়াতের ব্যাখ্যা হিসেবে নয়। সেভাবেই পড়া উচিত। আয়াত বলছে লাযার কথা, জিভের কথা নয়। তবু সংজ্ঞা যা পারে না, চরণটি তা পারে। শব্দটি মানুষের মুখে কেমন শোনাত, তা এখানে টের পাওয়া যায়। আর তাবারী যে পার্থক্যের কথা বলেছিলেন, চরণটি দাঁড়িয়ে আছে তারই উপর: কোন আঘাতে মানুষ বাঁচে, আর কোনটিতে বাঁচে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Learned Men, One Line",
+          "bn": "দুই বিদ্বান, এক চরণ"
+        },
+        "p": [
+          {
+            "en": "The line of al-A'sha that both at-Tabari and al-Qurtubi cite has a story attached to it. In the line Qutayla asks what is the matter with him, that white hair has covered the skin of his head (our translation). The word is shawatuhu, and it is the poetic witness for the first of the meanings above. Al-Qurtubi then relates from Abu 'Ubayd that Abu l-Khattab al-Akhfash once recited the line to Abu 'Amr ibn al-'Ala', and that it did not go smoothly.",
+            "bn": "তাবারী ও কুরতুবী দুজনেই আ'শার যে চরণটি আনেন, তার সঙ্গে একটা ঘটনা জড়িয়ে আছে। চরণে কুতাইলা জিজ্ঞেস করে, তার হলো কী, মাথার চামড়া যে পাকা চুলে ঢেকে গেছে (আমাদের অনুবাদ)। শব্দটি এখানে শাওয়াতুহু, আর উপরের প্রথম অর্থটির পক্ষে কবিতার সাক্ষ্য এটাই। এরপর কুরতুবী আবু উবাইদের সূত্রে জানান, আবুল খাত্তাব আল-আখফাশ একবার চরণটি পড়ে শুনিয়েছিলেন আবু আমর ইবনুল আলাকে। ব্যাপারটা মসৃণভাবে শেষ হয়নি।"
+          },
+          {
+            "en": "You have misread it, Abu 'Amr told him, sahhafta; the word is only saratuhu, meaning its sides. In Arabic writing the two words look much alike, so such a charge was easy to make and hard to settle by the page alone. Abu l-Khattab fell silent. Afterwards, the report goes on, he said to those with him: no, it is he who misread it; the word is shawatuhu. Each man, in other words, held that the slip belonged to the other.",
+            "bn": "আবু আমর তাঁকে বললেন, সাহহাফতা, আপনি ভুল পড়েছেন। শব্দটি আসলে সারাতুহু, মানে তার চারপাশ। আরবি লেখায় শব্দ দুটি দেখতে প্রায় এক রকম। তাই এমন অভিযোগ তোলা সহজ, কিন্তু শুধু লেখা দেখে মীমাংসা করা কঠিন। আবুল খাত্তাব চুপ করে গেলেন। বর্ণনায় আছে, পরে তিনি সঙ্গীদের বললেন: না, ভুল পড়েছেন তিনিই, শব্দটি শাওয়াতুহু। অর্থাৎ দুজনের প্রত্যেকেই মনে করতেন, ভুলটা অন্যজনের।"
+          },
+          {
+            "en": "Al-Qurtubi passes no verdict on the exchange, though he and at-Tabari both quote the line with shawatuhu. What the report keeps is a disagreement between two men of learning over one word, the first correcting on the spot, the second keeping his answer for later. Neither is belittled. It also shows why a commentator on the Qur'an would trouble to preserve such a thing: a line like this is part of the evidence for what a word meant, so its wording had to be right.",
+            "bn": "এই কথোপকথন নিয়ে কুরতুবী কোনো রায় দেন না, তবে তিনি ও তাবারী দুজনেই চরণটি আনেন শাওয়াতুহু শব্দে। বর্ণনাটি ধরে রেখেছে একটি শব্দ নিয়ে দুজন বিদ্বান মানুষের মতভেদ। প্রথমজন সেখানেই শুধরে দিলেন, দ্বিতীয়জন জবাবটা তুলে রাখলেন পরের জন্য। কাউকেই ছোট করা হয়নি। কুরআনের একজন তাফসীরকার এমন ঘটনা কেন যত্ন করে লিখে রাখেন, সেটাও এতে বোঝা যায়। শব্দের মানে কী ছিল, এমন চরণ তার প্রমাণের অংশ। তাই চরণের শব্দগুলো ঠিক থাকা চাই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Read With Two Endings",
+          "bn": "শেষ হরকতে দুই কিরাআত"
+        },
+        "p": [
+          {
+            "en": "The first word of the verse is read in two ways. Al-Baghawi reports that Hafs from 'Asim read nazza'atan, in the accusative, as a hal, a word that describes the state something is in, while the others read nazza'atun, in the nominative, with the sense: it is a remover of the shawa. Al-Qurtubi's list of those who read the nominative includes Nafi', Abu 'Amr, Hamza and al-Kisa'i, and also 'Asim himself as Abu Bakr transmitted from him. So both forms are carried from 'Asim.",
+            "bn": "আয়াতের প্রথম শব্দটি দুইভাবে পড়া হয়। বাগাভী জানান, আসিম থেকে হাফস পড়েছেন নাযযাআতান, যবর দিয়ে, হাল হিসেবে। হাল এমন শব্দ, যা কোনো কিছুর অবস্থা জানায়। অন্যরা পড়েছেন নাযযাআতুন, পেশ দিয়ে। তখন অর্থ দাঁড়ায়: তা এমন আগুন, যা শাওয়া খসিয়ে নেয়। পেশ দিয়ে যাঁরা পড়েছেন, কুরতুবীর তালিকায় তাঁদের মধ্যে আছেন নাফি, আবু আমর, হামযা ও কিসাঈ। আবু বকরের বর্ণনায় আসিম নিজেও আছেন। অর্থাৎ আসিম থেকে দুই পাঠই এসেছে।"
+          },
+          {
+            "en": "Al-Qurtubi counts five explanations for each form, and one from each side is enough here. With the nominative, an unspoken it may be understood: it is Laza; it is one that strips away. On that view, he says, a pause after Laza is good. With the accusative, the meaning may be that the Fire blazes while stripping away the shawa, in the very state of doing so. The article on 70:15 gives at-Tabari's grammar and his preference. For someone listening, either ending describes the same Fire.",
+            "bn": "প্রতিটি পাঠের জন্য কুরতুবী পাঁচটি করে ব্যাখ্যা গোনেন। এখানে দুই দিক থেকে একটি করে নিলেই চলে। পেশ দিয়ে পড়লে একটি উহ্য সর্বনাম ধরা যায়: তা লাযা; তা খসিয়ে নেয়। এভাবে নিলে, তিনি বলেন, লাযা শব্দের পরে থামা সুন্দর। যবর দিয়ে পড়লে অর্থ হতে পারে, আগুন জ্বলছে শাওয়া খসিয়ে নিতে নিতে, ঠিক সেই অবস্থায়। তাবারীর ব্যাকরণ আর তাঁর পছন্দের কথা আছে ৭০:১৫ আয়াতের প্রবন্ধে। যিনি শুনছেন, তাঁর কাছে দুই পাঠে একই আগুনের বর্ণনা পৌঁছায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Description, Not a Pointing Finger",
+          "bn": "বর্ণনা, কারও দিকে আঙুল তোলা নয়"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse, and none reports an occasion for its revelation. The narration about holding back wealth, found in the abridged English of Ibn Kathir's passage, belongs to 70:18 and not to these two words. What the commentators bring to the verse is language: a definition, the glosses of the early authorities, some lines of poetry and a pair of readings.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে হাদীস জুড়ে দেয়নি, নাযিলের কোনো উপলক্ষও বলেনি। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি পাঠে সম্পদ আটকে রাখা নিয়ে যে বর্ণনা আছে, তার জায়গা ৭০:১৮ আয়াতে, এই দুই শব্দে নয়। তাফসীরকারেরা এ আয়াতের জন্য যা এনেছেন তা ভাষার সম্পদ: একটি সংজ্ঞা, প্রথম যুগের আলেমদের ব্যাখ্যা, কবিতার কয়েকটি চরণ আর দুটি কিরাআত।"
+          },
+          {
+            "en": "The verse describes the Fire and names no one. Around it stand the criminal of 70:11 and the one who turned his back in 70:17, and the text describes them on the Last Day by what they did. It licenses nothing against any living person or community: no threat, no contempt, no claim to know where someone else will end. Nor is it an invitation to picture another's pain. It tells of a danger, and the person whom a reader can move out of its way is himself.",
+            "bn": "আয়াতটি আগুনের বর্ণনা দেয়, কারও নাম নেয় না। এর আশপাশে আছে ৭০:১১ আয়াতের অপরাধী আর ৭০:১৭ আয়াতের সেই মানুষ, যে পিঠ ফিরিয়েছিল। শেষ দিনের দৃশ্যে তাদের পরিচয় দেওয়া হয়েছে তাদের কাজ দিয়ে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। হুমকি নয়, অবজ্ঞা নয়, কার শেষ কোথায় তা জানার দাবিও নয়। অন্যের যন্ত্রণা কল্পনা করার ডাকও এটা নয়। আয়াত একটা বিপদের খবর দেয়। সে বিপদের পথ থেকে পাঠক যাকে সরাতে পারেন, সে তিনি নিজে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "With the Exception Still Ahead",
+          "bn": "ব্যতিক্রমের কথা এখনো সামনে"
+        },
+        "p": [
+          {
+            "en": "The surah does not end on these words. The description runs on through 70:17 and 70:18. Then 70:19 turns to human nature, 70:20 and 70:21 show it in hardship and in plenty, and with 70:22 comes the exception: those who pray. The article on 70:22 and 70:23 follows that portrait. So the two words about Laza stand on a road with a turning still ahead of it, and the people hearing them are people who can take that turning.",
+            "bn": "সূরাটি এই কথায় শেষ হয়ে যায় না। বর্ণনা এগিয়ে চলে ৭০:১৭ ও ৭০:১৮ আয়াত পর্যন্ত। তারপর ৭০:১৯ আয়াত ফেরে মানুষের স্বভাবের দিকে। ৭০:২০ ও ৭০:২১ আয়াত দেখায় বিপদে আর সচ্ছলতায় সেই স্বভাব কেমন হয়। আর ৭০:২২ আয়াতে আসে ব্যতিক্রম: যারা নামায পড়ে। সেই ছবির আলোচনা আছে ৭০:২২ ও ৭০:২৩ আয়াতের প্রবন্ধে। লাযার এই দুটি শব্দ তাই এমন পথের উপর দাঁড়িয়ে, যার সামনে এখনো মোড় আছে। আর যারা শুনছে, তারা সেই মোড় নিতে পারে।"
+          },
+          {
+            "en": "One item from al-Qurtubi's list can be carried away as a question, provided it is not mistaken for the meaning of the verse: the slight and easy thing. A prayer put off, a sharp sentence, a debt left unpaid are easily entered under that heading, as hits that did no lasting harm. A warning gives the reader a reason to go over the list again while it can still be corrected. The corrections are ordinary ones: pray on time, take back the sentence, pay what is owed.",
+            "bn": "কুরতুবীর তালিকা থেকে একটি অর্থ প্রশ্ন হিসেবে সঙ্গে নেওয়া যায়, যদি তাকে আয়াতের মানে বলে ভুল না করি: সামান্য ও সহজ জিনিস। পিছিয়ে দেওয়া নামায, ধারালো একটা বাক্য, শোধ না করা ঋণ, এসবকে আমরা সহজেই সেই খাতায় লিখে রাখি। ভাবি, আঘাতটা তো গুরুতর কিছু ছিল না। সতর্কবাণী পাঠককে খাতাটা আবার খুলে দেখার কারণ দেয়, যখন তা শুধরে নেওয়ার সময় আছে। শুধরানোর কাজগুলোও সাধারণ: সময়মতো নামায পড়া, কথাটা ফিরিয়ে নেওয়া, পাওনা মিটিয়ে দেওয়া।"
+          }
+        ]
+      }
+    ]
+  },
   "70:17": {
     "sections": [
       {

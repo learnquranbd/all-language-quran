@@ -65151,6 +65151,24 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The Garden's lote tree keeps its fruit and loses its thorns; be patient with what scratches now, give thanks for what it yields, and work for the place where nothing hurts.",
     "lessonBn": "জান্নাতের বরই গাছে ফল থাকবে, কাঁটা থাকবে না। তাই এখনকার আঁচড়ে সবর করুন, পাওয়া ফলের জন্য শুকরিয়া করুন, আর সেই জায়গার জন্য আমল করুন যেখানে কোনো কষ্ট নেই।"
+  },
+  "70:16": {
+    "reflectionEn": "Two Arabic words describe the Fire here: nazza'atan li-sh-shawa, one that strips away the shawa. Commentators explain shawa as the skin of the head, or the limbs, or the parts of the body where a wound does not kill. From the same word the Arabs spoke of an archer whose arrow missed the vital spot. So even what I would call the surface is not spared there. The verse does not linger over the scene, and neither should I. It is said now, to people who can still change direction, and a few verses later the surah begins to describe the exception, starting with prayer. What do I keep calling a small matter, when I have been warned while there is still time?",
+    "reflectionBn": "আগুনের বর্ণনায় এখানে মাত্র দুটি আরবি শব্দ: নাযযাআতাল লিশশাওয়া, যে আগুন শাওয়া খসিয়ে নেয়। শাওয়া কী, তাফসীরকারেরা তার নানা জবাব দিয়েছেন: মাথার চামড়া, হাত-পা, কিংবা শরীরের এমন অংশ যেখানে আঘাত লাগলে মানুষ মরে না। একই শব্দ দিয়ে আরবরা বলত সেই তিরন্দাজের কথা, যার তির মোক্ষম জায়গায় লাগেনি। আমি যাকে উপর-উপর বলে ধরি, সেখানে তা-ও রেহাই পায় না। আয়াত এ দৃশ্যে দাঁড়িয়ে থাকে না, আমারও থাকার দরকার নেই। কথাটা বলা হচ্ছে এখন, যাদের ফেরার সময় আছে তাদের। কয়েক আয়াত পরেই সূরা বলতে শুরু করে কারা ব্যতিক্রম, আর শুরুটা হয় নামায দিয়ে। সময় থাকতেই সাবধান করা হলো। তবু কোন জিনিসটাকে আমি এখনো ছোটখাটো ব্যাপার বলে চালিয়ে দিচ্ছি?",
+    "pointsEn": [
+      "Which habit do I describe as harmless mainly because nothing has gone badly wrong yet?",
+      "When I read a verse of warning, do I hurry past it, apply it to someone else, or let it change one thing in my day?",
+      "Is there a word I let slip that I called a graze, while the person it struck is still carrying it?",
+      "The exception a few verses on begins with prayer. What does my prayer today say about how I heard this warning?"
+    ],
+    "pointsBn": [
+      "কোন অভ্যাসকে আমি নির্দোষ বলি শুধু এ কারণে যে এখনো বড় কোনো বিপদ ঘটেনি?",
+      "সতর্কবাণীর আয়াত পড়ে আমি কী করি? তাড়াতাড়ি পার হয়ে যাই, অন্য কারও গায়ে বসিয়ে দিই, নাকি দিনের অন্তত একটা কাজ বদলাই?",
+      "মুখ ফসকে বলা এমন কোনো কথা কি আছে, যাকে আমি সামান্য আঁচড় ভেবেছি, অথচ যার গায়ে লেগেছে সে আজও তা বয়ে বেড়াচ্ছে?",
+      "কয়েক আয়াত পরে ব্যতিক্রমের কথা শুরু হয় নামায দিয়ে। এই সতর্কবাণী আমি কেমন করে শুনেছি, আমার আজকের নামায সে কথা কী বলে?"
+    ],
+    "lessonEn": "Take the warning while it is still only words: set right today what you have been calling a small matter, and hold to the prayer with which the surah opens its exception.",
+    "lessonBn": "সতর্কবাণী যতক্ষণ শুধু কথা, ততক্ষণেই তা কাজে লাগান। যাকে ছোটখাটো ব্যাপার বলে এসেছেন তা আজই শুধরে নিন, আর আঁকড়ে ধরুন সেই নামায, যা দিয়ে সূরাটি ব্যতিক্রমের কথা শুরু করে।"
   }
 };
 
