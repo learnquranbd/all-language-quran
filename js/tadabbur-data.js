@@ -62953,6 +62953,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Thank Allah for the Qur'an as you would for the greatest gift you have, and trust what it tells you: He put nothing crooked in it.",
     "lessonBn": "কুরআনকে জীবনের সবচেয়ে বড় উপহার জেনে আল্লাহর শুকরিয়া করুন, আর এর কথায় ভরসা রাখুন: তিনি এতে বাঁকা কিছুই রাখেননি।"
+  },
+  "21:83": {
+    "reflectionEn": "The prophet Ayyub has lost his health, his wealth and his family. When he speaks, the Qur'an keeps six Arabic words of it: harm has touched me, and You are the most merciful of those who show mercy. He makes no list of what is gone and asks for no explanation. One half of the sentence is true about him, the other half is true about his Lord, and he lets the second half finish it. This is no brave face, and no bitterness either. It is pain spoken aloud to the One who can lift it. Some of us fall silent when we hurt, and some of us tell everyone but Him. If I had only six words tonight, what would mine be?",
+    "reflectionBn": "নবী আইয়ুব স্বাস্থ্য হারিয়েছেন, সম্পদ হারিয়েছেন, পরিবারও হারিয়েছেন। তিনি যখন মুখ খোলেন, কুরআন তার মাত্র ছয়টি আরবি শব্দ ধরে রাখে: কষ্ট আমাকে ছুঁয়েছে, আর তুমি দয়ালুদের মধ্যে সবচেয়ে বড় দয়ালু। কী কী গেছে, তার তালিকা নেই। কেন গেছে, সে প্রশ্নও নেই। কথাটার এক ভাগ সত্য তাঁর নিজের ব্যাপারে, আরেক ভাগ তাঁর রবের ব্যাপারে, আর তিনি শেষ করেন রবের কথা দিয়ে। এটা জোর করে হাসিমুখ দেখানো নয়, তিক্ততাও নয়। কষ্টটা তিনি মুখ ফুটে বলছেন তাঁকেই, যিনি তা সরাতে পারেন। আমাদের কেউ কষ্ট পেলে চুপ হয়ে যায়, কেউ আবার সবাইকে বলে, শুধু তাঁকে বলে না। আজ রাতে আমার হাতে যদি মাত্র ছয়টা শব্দ থাকত, আমি কী বলতাম?",
+    "pointsEn": [
+      "What is the one true sentence about my own state that I have still not said to Allah?",
+      "When I pray about something painful, does my prayer end on the pain or on who Allah is?",
+      "Have I been treating patience as pretending that nothing hurts, and have I asked others to pretend too?",
+      "Which quality of Allah answers the need I am carrying now, and have I called on Him by it?",
+      "When someone tells me they are in pain, do I listen, or do I hurry to explain why it happened to them?"
+    ],
+    "pointsBn": [
+      "নিজের অবস্থা নিয়ে কোন সত্যি কথাটা আমি আজও আল্লাহকে বলিনি?",
+      "কষ্টের কোনো কিছু নিয়ে যখন দোয়া করি, আমার দোয়া কি কষ্টের কথায় শেষ হয়, নাকি আল্লাহ কেমন, সেই কথায়?",
+      "সবর মানে কি আমি ধরে নিয়েছি কিছুই লাগেনি এমন ভান করা? অন্যদেরও কি সেই ভান করতে বলেছি?",
+      "এখন যে অভাব বয়ে বেড়াচ্ছি, আল্লাহর কোন গুণ তার জবাব? সেই নামে কি তাঁকে ডেকেছি?",
+      "কেউ যখন আমাকে তার কষ্টের কথা বলে, আমি কি শুনি, নাকি তার এমন কেন হলো তা বোঝাতে ব্যস্ত হয়ে পড়ি?"
+    ],
+    "lessonEn": "Being patient does not mean being silent. Tell Allah plainly what hurts, then name His mercy, and let that be the last word of your prayer.",
+    "lessonBn": "সবর মানে চুপ করে থাকা নয়। কোথায় কষ্ট, আল্লাহকে সোজাসুজি বলুন, তারপর তাঁর রহমতের কথা বলুন, আর দোয়াটা শেষ হোক সেখানেই।"
   }
 };
 

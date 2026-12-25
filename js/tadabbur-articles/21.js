@@ -5999,6 +5999,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "21:83": {
+    "sections": [
+      {
+        "h": {
+          "en": "Mentioned With Honour First",
+          "bn": "আগে সম্মান, তারপর কষ্ট"
+        },
+        "p": [
+          {
+            "en": "Wa-Ayyuba idh nada rabbahu: and Ayyub, when he called to his Lord. The surah has just left Sulayman (AS), with the wind at his command and divers among the jinn at work for him, in 21:81 and 21:82, and the next name is a prophet in distress. At-Tabari hears a command to the Prophet Muhammad ﷺ in it: mention Ayyub too. As-Sa'di says how the mention is meant: with praise, honouring him and raising his rank, because Allah tested him with a severe trial and found him patient and pleased with Him.",
+            "bn": "ওয়া আইয়ুবা ইয নাদা রব্বাহু: আর আইয়ুব, যখন সে তার রবকে ডেকেছিল। একটু আগেই সূরাটি বলছিল সুলাইমান (আঃ)-এর কথা, ২১:৮১ ও ২১:৮২ আয়াতে। বাতাস চলত তাঁর হুকুমে, আর জিনদের ডুবুরিরা তাঁর জন্য খাটত। তারপরের নামটি এমন এক নবীর, যিনি বিপদে আছেন। তাবারী এখানে নবী মুহাম্মাদ ﷺ-এর প্রতি আদেশ শোনেন: আইয়ুবের কথাও বলো। কীভাবে বলতে হবে, তা জানান সা'দী: প্রশংসা করে, সম্মান দিয়ে, মর্যাদা উঁচু করে। কারণ আল্লাহ তাঁকে কঠিন পরীক্ষায় ফেলেছিলেন, আর পেয়েছিলেন ধৈর্যশীল ও তাঁর প্রতি সন্তুষ্ট।"
+          },
+          {
+            "en": "What the trial was needs one sentence, and the Muyassar supplies it: harm and illness in his body, and the loss of his family, his wealth and his children, through which he was patient and hoped for reward. The long tales told around that sentence are not repeated here. Ibn Kathir left out one of them, traced to Wahb ibn Munabbih, noting that it contains strange things and runs long, and the reflection on 38:41 gives Ibn al-'Arabi's judgement on such stories. What the Qur'an chose to keep is the call itself, six of this verse's ten Arabic words.",
+            "bn": "পরীক্ষাটা কী ছিল, তা বলতে একটি বাক্যই যথেষ্ট, আর মুয়াসসার সেটা দেয়: দেহে কষ্ট ও অসুখ, আর পরিবার, সম্পদ ও সন্তান হারানো। এর ভেতরেও তিনি সবর করেছেন, সওয়াবের আশা রেখেছেন। এই বাক্য ঘিরে যে লম্বা কাহিনি চলে, এখানে তা বলা হচ্ছে না। এর একটি ওয়াহব ইবন মুনাব্বিহের নামে চলে। ইবন কাসীর সেটি বাদ দিয়েছেন, কারণ তাতে অদ্ভুত কথা আছে, আর তা দীর্ঘও। এমন কাহিনি নিয়ে ইবনুল আরাবীর রায় আছে ৩৮:৪১ আয়াতের আলোচনায়। কুরআন যা রেখে দিয়েছে, তা হলো ডাকটা। আয়াতের দশটি আরবি শব্দের ছয়টিই সেই ডাক।"
+          },
+          {
+            "en": "Even his name was heard as a description. Al-Qurtubi relays from Ibn 'Abbas (RA) that he was called Ayyub because he turned back, aba, to Allah in every state. Surah Sad closes his story with a word of the same sense, awwab, ever turning back, in 38:44. On that reading, what this verse shows him doing in hardship is what he had always done. The pain did not teach him where to turn. He already knew the way.",
+            "bn": "তাঁর নামটিকেও কেউ কেউ শুনেছেন পরিচয় হিসেবে। কুরতুবী ইবন আব্বাস (রাঃ) থেকে জানান, তাঁর নাম আইয়ুব, কারণ সব অবস্থায় তিনি আল্লাহর দিকেই ফিরতেন, আরবিতে আবা। সূরা সাদ তাঁর কাহিনি শেষ করে একই অর্থের শব্দ দিয়ে, আওয়াব, যে বারবার ফিরে আসে, ৩৮:৪৪ আয়াতে। এই ব্যাখ্যায়, বিপদে তিনি যা করছেন তা তাঁর চিরদিনের অভ্যাস। কোন দিকে ফিরতে হয়, কষ্ট এসে তাঁকে তা শেখায়নি। পথটা তাঁর আগে থেকেই চেনা ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Harm, Then Handed Back",
+          "bn": "কষ্ট বলে রবের হাতে তুলে দেওয়া"
+        },
+        "p": [
+          {
+            "en": "The call has two halves. The first is anni massaniya ad-durr, harm has touched me. Al-Qurtubi spreads that one noun over everything he had lost: harm reached me in my body, my wealth and my family. As-Sa'di conveys its weight, saying that the harm had reached the utmost point with him. Yet Ayyub (AS) itemises nothing. He does not count the losses, say how long they have lasted, or ask why they came. At-Tabari tells the reader that it was a test and a trial from Allah. The man living through it leaves even that unsaid.",
+            "bn": "ডাকটির দুটি ভাগ। প্রথম ভাগ আন্নী মাসসানিয়াদ দুররু: কষ্ট আমাকে ছুঁয়েছে। এই একটি শব্দের ভেতরে কুরতুবী তাঁর সব হারানোকে ধরেন: কষ্ট পৌঁছেছে আমার দেহে, আমার সম্পদে, আমার পরিবারে। ভারটা কত, তা বোঝান সা'দী: কষ্ট তাঁর বেলায় শেষ সীমায় গিয়ে ঠেকেছিল। অথচ আইয়ুব (আঃ) কিছুই আলাদা করে গোনেন না। কী কী গেছে, কতদিন ধরে চলছে, কেন এল, কোনোটাই বলেন না। তাবারী পাঠককে জানান, এ ছিল আল্লাহর পক্ষ থেকে পরীক্ষা ও যাচাই। যিনি এর ভেতর দিয়ে যাচ্ছেন, তিনি সে কথাটুকুও তোলেননি।"
+          },
+          {
+            "en": "The second half is wa-anta arhamu ar-rahimin, and You are the most merciful of those who show mercy. At-Tabari carries a short comment from al-Hasan that catches the movement between them. He said, my Lord, harm has touched me; then he returned that to his Lord and said, and You are the most merciful of those who show mercy. So the pain is spoken once and then handed over. It does not get the last word. The last word belongs to his Lord, and to what he knows of Him.",
+            "bn": "দ্বিতীয় ভাগ ওয়া আনতা আরহামুর রাহিমীন: আর তুমি দয়ালুদের মধ্যে সবচেয়ে বড় দয়ালু। এক ভাগ থেকে অন্য ভাগে যাওয়াটা ধরা পড়ে হাসানের ছোট এক মন্তব্যে, যা তাবারী এনেছেন। তিনি বললেন, হে আমার রব, কষ্ট আমাকে ছুঁয়েছে। তারপর সেটা তাঁর রবের দিকে ফিরিয়ে দিয়ে বললেন, আর তুমি দয়ালুদের মধ্যে সবচেয়ে বড় দয়ালু। কষ্টের কথা তাই একবারই বলা হয়, তারপর তুলে দেওয়া হয় রবের হাতে। শেষ কথাটা কষ্টের নয়। শেষ কথা তাঁর রবের, আর রবকে তিনি যেমন জানেন, সেই পরিচয়ের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Request He Left Unspoken",
+          "bn": "যে চাওয়া মুখে আসেনি"
+        },
+        "p": [
+          {
+            "en": "No request is spoken. The Muyassar writes the missing words out for the reader: You are the most merciful of those who show mercy, so lift it from me. As-Sa'di explains how a call like this is still a request. Ayyub (AS) sought nearness to Allah by telling Him the state he was in, and, as the comment runs on into the next verse, by his Lord's wide mercy. Telling and praising do the work of asking. Musa (AS) prays in the same manner in 28:24, saying only that he is in need of whatever good Allah sends down to him.",
+            "bn": "মুখে কোনো চাওয়া নেই। না-বলা কথাটা মুয়াসসার পাঠকের জন্য লিখে দেয়: তুমি দয়ালুদের মধ্যে সবচেয়ে বড় দয়ালু, তাই আমার থেকে এটা সরিয়ে দাও। চাওয়া ছাড়া ডাক কীভাবে চাওয়া হয়ে ওঠে, তা বুঝিয়ে দেন সা'দী। আইয়ুব (আঃ) আল্লাহর নৈকট্য চেয়েছেন নিজের অবস্থা জানিয়ে, আর রবের প্রশস্ত রহমতের কথা বলে। সা'দীর এই ব্যাখ্যা পরের আয়াতের আলোচনা পর্যন্ত গড়ায়। অবস্থা জানানো আর প্রশংসা করা, এ দুইয়েই চাওয়ার কাজ হয়ে যায়। ২৮:২৪ আয়াতে মূসা (আঃ)-ও এভাবেই দোয়া করেন। শুধু বলেন, আল্লাহ যে কল্যাণই নামিয়ে দেন, তিনি তার মুখাপেক্ষী।"
+          },
+          {
+            "en": "Inside this surah the manner stands out. Zakariyya (AS), in 21:89, says what he wants: do not leave me alone. Ayyub (AS) says only what has happened to him, and then who his Lord is. The title he uses is spoken elsewhere by Ya'qub (AS) in 12:64 and by Yusuf (AS) in 12:92, and its meaning is treated there. Al-Qurtubi preserves al-Junayd's reply when he was asked about this verse: Allah made him know the need of asking, so as to favour him with the generosity of giving. On that view the need itself was the beginning of a gift.",
+            "bn": "এই সূরার ভেতরে তাঁর ধরনটা আলাদা করে চোখে পড়ে। ২১:৮৯ আয়াতে যাকারিয়্যা (আঃ) বলে দেন তিনি কী চান: আমাকে একা রেখো না। আইয়ুব (আঃ) বলেন শুধু তাঁর কী হয়েছে, তারপর তাঁর রব কেমন। যে নামে তিনি রবকে ডাকেন, তা অন্যত্র আছে ইয়াকুব (আঃ)-এর মুখে ১২:৬৪ আয়াতে, আর ইউসুফ (আঃ)-এর মুখে ১২:৯২ আয়াতে। তার অর্থের আলোচনা সেখানেই। এ আয়াত নিয়ে জুনাইদকে জিজ্ঞেস করা হলে তিনি যে জবাব দেন, কুরতুবী তা ধরে রেখেছেন: আল্লাহ তাঁকে চাওয়ার প্রয়োজনটা চিনিয়েছেন, যাতে দানের উদারতা দিয়ে তাঁকে অনুগ্রহ করেন। এভাবে দেখলে অভাবটাই ছিল দানের শুরু।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seventeen Answers, Few Secure",
+          "bn": "সতেরোটি জবাব, ভরসা অল্প কটিতে"
+        },
+        "p": [
+          {
+            "en": "If he was so patient, what made him speak? Al-Qurtubi counts fifteen answers, then adds a sixteenth and a seventeenth. Many of them rest on stories about his illness or the people around him, and al-Qurtubi passes on Ibn al-'Arabi's verdicts against several: the chain of one is not sound; another needs a sound report, and there is no way to find one; a third would be fine if only it had a chain. Those stories are left out here. What remains is a handful of readings that explain his words without needing a tale.",
+            "bn": "এত সবর যাঁর, তিনি মুখ খুললেন কেন? কুরতুবী পনেরোটি জবাব গোনেন, তারপর ষোলো আর সতেরো নম্বরও যোগ করেন। অনেকগুলোরই ভিত্তি তাঁর অসুখ বা আশপাশের মানুষকে নিয়ে নানা কাহিনি। এর কয়েকটির বিরুদ্ধে ইবনুল আরাবীর রায় কুরতুবী নিজেই তুলে দেন। একটির সনদ সহীহ নয়। আরেকটির জন্য সহীহ বর্ণনা দরকার, আর তা পাওয়ার কোনো পথ নেই। তৃতীয় একটি সম্পর্কে তাঁর কথা, সনদ থাকলে কতই না ভালো হতো। কাহিনিগুলো তাই এখানে বাদ থাকল। বাকি থাকে অল্প কটি ব্যাখ্যা, যেগুলো কোনো গল্প ছাড়াই তাঁর কথার অর্থ খোলে।"
+          },
+          {
+            "en": "The plainest is that his words are an admission of weakness, and so they do not contradict patience. Another says that Allah put them on his tongue to be a proof for people in trial after him, so that they may say openly what has come down on them. A third is close to it: the words were drawn from him because weakness under trial belongs to being human. On these readings one man spoke and many were given leave to speak. Nobody who is tested has to pretend that it does not hurt.",
+            "bn": "সবচেয়ে সোজা ব্যাখ্যাটা হলো, তাঁর কথাগুলো দুর্বলতার স্বীকারোক্তি, তাই তা সবরের বিরোধী নয়। আরেকটি মতে আল্লাহই কথাগুলো তাঁর মুখে এনেছেন, যাতে তাঁর পরের বিপদগ্রস্তদের জন্য তা দলিল হয়, আর তাদের উপর কী নেমেছে তা তারা খুলে বলতে পারে। তৃতীয় মতটিও কাছাকাছি: পরীক্ষার ভারে দুর্বল হওয়া মানুষের স্বভাব, তাই কথাগুলো তাঁর মুখ দিয়ে বের করা হয়েছে। এসব ব্যাখ্যায় কথা বলেছেন একজন, আর বলার অনুমতি পেয়েছে অনেকে। যার উপর পরীক্ষা চলছে, তার ব্যথা না লাগার ভান করতে হয় না।"
+          },
+          {
+            "en": "Two more look past the body. Ja'far ibn Muhammad says that revelation stopped coming to him for forty days and he feared being left by his Lord; the harm he names is that fear. Al-Qurtubi gives no chain for this. Others say it was the gloating of enemies. Ibn al-'Arabi calls this possible, since Harun (AS) asked his brother to spare him the same thing, in 7:150: do not let the enemies rejoice over me. Al-Qurtubi states no preference among them all, and none is stated here. The verse records the call and gives no reason for its timing.",
+            "bn": "আরও দুটি মত দেহের বাইরে তাকায়। জাফর ইবন মুহাম্মদ বলেন, চল্লিশ দিন তাঁর কাছে ওহী আসা বন্ধ ছিল, আর রব তাঁকে ছেড়ে দেবেন, এই ভয় তাঁর মনে এসেছিল। যে কষ্টের কথা তিনি বলছেন, তা এই ভয়। কুরতুবী এ কথার কোনো সনদ দেননি। অন্যরা বলেন, কষ্টটা ছিল শত্রুদের উল্লাস। ইবনুল আরাবীর মতে এটা সম্ভব, কারণ হারুন (আঃ)-ও ভাইয়ের কাছে এ থেকেই রেহাই চেয়েছিলেন, ৭:১৫০ আয়াতে: শত্রুদের আমার উপর হাসতে দিয়ো না। এত মতের মধ্যে কুরতুবী কোনোটিকে প্রাধান্য দেননি, এখানেও দেওয়া হচ্ছে না। আয়াত ডাকটা জানায়। ঠিক তখনই কেন, তার কারণ বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Answers Do Not Follow Complaints",
+          "bn": "সাড়া নালিশের পরে আসে না"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi passes on a scene from ath-Tha'labi. His teacher, Abu al-Qasim ibn Habib, sat in a ruler's hall packed with jurists and men of letters, and this verse came up. They had agreed that Ayyub's words were a complaint, although Allah says of him in 38:44, We found him patient. Ibn Habib said that it was no complaint, only a supplication. His proof was the phrase that comes next, fa-stajabna lahu, so We answered him, in 21:84: an answer follows a supplication, not a complaint. The gathering approved of this and accepted it.",
+            "bn": "সা'লাবীর একটি ঘটনা কুরতুবী তুলে দেন। সা'লাবীর উস্তাদ আবুল কাসিম ইবন হাবীব বসেছিলেন শাসকের দরবারে, ফকীহ আর সাহিত্যিকে ঠাসা এক মজলিসে। কথা উঠল এই আয়াত নিয়ে। সবাই একমত ছিলেন যে আইয়ুব (আঃ)-এর কথাটা নালিশ, অথচ ৩৮:৪৪ আয়াতে আল্লাহ তাঁর সম্পর্কে বলেছেন, আমি তাকে পেয়েছি ধৈর্যশীল। ইবন হাবীব বললেন, এটা নালিশ নয়, এ তো দোয়া। প্রমাণ ঠিক পরের কথাটা, ২১:৮৪ আয়াতের ফাসতাজাবনা লাহু: তখন আমি তার ডাকে সাড়া দিলাম। সাড়া আসে দোয়ার পরে, নালিশের পরে নয়। মজলিসের সবাই কথাটা পছন্দ করলেন, মেনেও নিলেন।"
+          },
+          {
+            "en": "Al-Baghawi raises the same difficulty and gives the same proof, then adds another. Impatience, he says, lies in complaining to creatures. Complaining to Allah is neither impatience nor a giving up of patience, as Ya'qub (AS) said in 12:86: I complain of my anguish and my grief only to Allah. Al-Qurtubi reports the scholars saying the same, and he adds from them that supplication does not contradict contentment. A person can be content with his Lord and still ask Him, tonight, for the pain to end.",
+            "bn": "বাগাভী একই প্রশ্ন তোলেন, একই প্রমাণ দেন, তারপর আরও একটা যোগ করেন। তাঁর কথায়, অধৈর্য হলো সৃষ্টির কাছে নালিশ করা। আল্লাহর কাছে নালিশ অধৈর্যও নয়, সবর ছেড়ে দেওয়াও নয়, যেমন ইয়াকুব (আঃ) ১২:৮৬ আয়াতে বলেছেন: আমি আমার যন্ত্রণা আর দুঃখের নালিশ কেবল আল্লাহর কাছেই করি। কুরতুবী আলেমদের মুখে একই কথা আনেন, সঙ্গে এটুকুও: দোয়া সন্তুষ্টির বিরোধী নয়। মানুষ রবের প্রতি সন্তুষ্ট থেকেও আজ রাতেই তাঁর কাছে চাইতে পারে, ব্যথাটা যেন থামে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "This Verse in al-Bukhari's Chapter Title",
+          "bn": "বুখারীর অধ্যায়ের শিরোনামে এই আয়াত"
+        },
+        "p": [
+          {
+            "en": "Al-Bukhari set this verse in a chapter title of his Sahih. In the Book of Patients he heads a chapter with things a sick person might say, I am in pain, oh my head, the pain has grown severe, and beside them he puts the words of Ayyub (AS). Ibn at-Tin objected that they do not fit, because Ayyub said them as a supplication and did not mention his state to creatures. Ibn Hajar replies in Fath al-Bari: perhaps al-Bukhari was pointing out that complaint as such is not forbidden, against some who claimed that praying for relief damages contentment.",
+            "bn": "বুখারী তাঁর সহীহে এই আয়াতকে বসিয়েছেন একটি অধ্যায়ের শিরোনামে। রোগীদের কিতাবে তিনি এমন কিছু কথা দিয়ে শিরোনাম করেছেন, যা অসুস্থ মানুষ বলতে পারে: আমার ব্যথা হচ্ছে, হায় আমার মাথা, ব্যথাটা খুব বেড়েছে। তার পাশেই রেখেছেন আইয়ুব (আঃ)-এর কথা। ইবনুত তীন আপত্তি করেন, কথাটা এখানে মানায় না, কারণ আইয়ুব (আঃ) তা বলেছেন দোয়া হিসেবে, সৃষ্টির কাছে নিজের অবস্থা জানাননি। ফাতহুল বারীতে ইবন হাজার জবাব দেন: হয়তো বুখারী ইঙ্গিত করছেন যে নালিশ মাত্রই নিষিদ্ধ নয়। কেউ কেউ দাবি করত, বিপদ সরানোর দোয়া করলে সন্তুষ্টিতে আঘাত লাগে। এ তাদের কথার জবাব।"
+          },
+          {
+            "en": "Asking Allah, Ibn Hajar goes on, holds an increase of worship; Allah praised Ayyub (AS) for it and kept the name of patience for him along with it. The complaint that is allowed, as he sums up al-Bukhari's intent, is made by way of asking Allah, or made without resentment of the decree. He adds that, by agreement, there is no harm in a sick person telling a friend or a doctor how they are. Al-Baghawi brings Sufyan ibn 'Uyayna to a similar place: whoever voices his complaint to people while content with Allah's decree is not showing impatience.",
+            "bn": "ইবন হাজার আরও বলেন, আল্লাহর কাছে চাওয়ায় ইবাদত বরং বাড়ে। এর জন্য আল্লাহ আইয়ুব (আঃ)-এর প্রশংসা করেছেন, আবার ধৈর্যশীল নামটাও তাঁর জন্য বহাল রেখেছেন। বুখারীর উদ্দেশ্য তিনি গুছিয়ে বলেন এভাবে: যে নালিশ বৈধ, তা হয় আল্লাহর কাছে চাওয়া হিসেবে, নয়তো এমনভাবে, যাতে তাকদীরের উপর ক্ষোভ নেই। বন্ধু বা চিকিৎসককে নিজের অবস্থা জানালে কোনো দোষ নেই, এতে সবাই একমত, এ কথাও তিনি যোগ করেন। বাগাভীর আনা সুফিয়ান ইবন উয়াইনার কথাও এর কাছাকাছি: আল্লাহর ফয়সালায় সন্তুষ্ট থেকে কেউ মানুষের কাছে কষ্টের কথা বললে তা অধৈর্য নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Headache and One Fever",
+          "bn": "এক মাথাব্যথা আর এক জ্বর"
+        },
+        "p": [
+          {
+            "en": "The hadiths under that title are not about Ayyub (AS). In two, the Prophet ﷺ speaks of his own pain. In no. 5666 'A'isha (RA) complains of a headache; he replies: \"Nay, I should say, 'Oh my head!'\" In no. 5667 Ibn Mas'ud (RA) says: \"I came to the Prophet ﷺ while he had fever. I touched him and said: You have severe fever. He said: Yes, as two men among you would. [Ibn Mas'ud] said: You have two rewards? He said: Yes. There is no Muslim whom harm strikes, illness or anything besides it, but that Allah drops his misdeeds as a tree drops its leaves\" (our translation).",
+            "bn": "ওই শিরোনামের হাদীসগুলো আইয়ুব (আঃ)-কে নিয়ে নয়। তার দুটিতে নবী ﷺ নিজের কষ্টের কথা বলছেন। ৫৬৬৬ নম্বরে আয়েশা (রাঃ) মাথাব্যথার কথা বলেন, আর তিনি জবাব দেন: \"বরং আমারই বলা উচিত, হায় আমার মাথা!\" ৫৬৬৭ নম্বরে ইবন মাসউদ (রাঃ) বলেন: \"আমি নবী ﷺ-এর কাছে গেলাম, তখন তাঁর জ্বর। তাঁকে ছুঁয়ে বললাম: আপনার তো ভীষণ জ্বর। তিনি বললেন: হ্যাঁ, তোমাদের দুজনের যতটা হয়। [ইবন মাসউদ] বললেন: আপনার জন্য দুটি প্রতিদান? তিনি বললেন: হ্যাঁ। কোনো মুসলিমের উপর কষ্ট এলে, অসুখ হোক বা অন্য কিছু, আল্লাহ তার গুনাহ ঝরিয়ে দেন, যেমন গাছ তার পাতা ঝরায়\" (আমাদের অনুবাদ)।"
+          },
+          {
+            "en": "These are general narrations, though al-Baghawi cites the headache beside this verse, and they do not explain why Ayyub (AS) called. They show the same honesty in another prophet: told that his fever was severe, he did not play it down, and he spoke of it without resentment. Ibn Kathir recalls at this verse the narration that the prophets are tested most severely, which the reflection on 29:2 and 29:3 quotes in full. By that measure a heavy trial is no evidence against the one who carries it. The narrations about how long this trial lasted disagree, and nothing here is built on them.",
+            "bn": "হাদীস দুটি সাধারণ, যদিও মাথাব্যথার কথাটা বাগাভী এ আয়াতের পাশেই এনেছেন। আইয়ুব (আঃ) কেন ডাকলেন, তার ব্যাখ্যা এতে নেই। তবে আরেক নবীর মধ্যে একই অকপটতা দেখা যায়। জ্বর যে ভীষণ, সে কথা তুললে তিনি তা হালকা করে দেখাননি, আবার বলার মধ্যে ক্ষোভও ছিল না। ইবন কাসীর এ আয়াতে মনে করিয়ে দেন সেই বর্ণনা, নবীদের পরীক্ষাই সবচেয়ে কঠিন। পুরো কথাটা উদ্ধৃত আছে ২৯:২ ও ২৯:৩ আয়াতের আলোচনায়। সেই মাপে, ভারী পরীক্ষা যে বইছে, তার বিরুদ্ধে তা কোনো প্রমাণ নয়। আর এই পরীক্ষা কতদিন চলেছিল, তা নিয়ে বর্ণনাগুলো একে অন্যের সঙ্গে মেলে না। এখানে তার উপর কিছুই দাঁড় করানো হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Borrowing Six Words",
+          "bn": "ছয়টি শব্দ ধার নেওয়া"
+        },
+        "p": [
+          {
+            "en": "What a reader can take from the call is its order. Say what is wrong, truthfully, neither swelling it nor hiding it. Then name Allah by the quality you are leaning on, which here is mercy, and let the sentence rest there. It needs no learning and little breath, so it can be said from a hospital bed, or after a phone call that has changed the day. Telling a doctor or a friend as well takes nothing away from it. What would spoil patience is resentment of what Allah has decreed, and these words hold no trace of that.",
+            "bn": "এই ডাক থেকে পাঠক যা নিতে পারেন, তা হলো তার ক্রম। কী হয়েছে, সত্যি করে বলুন। বাড়িয়েও নয়, লুকিয়েও নয়। তারপর আল্লাহর যে গুণের উপর ভর করছেন, সেই নামে তাঁকে ডাকুন। এখানে সেটা রহমত। কথাটা সেখানেই থামুক। এর জন্য বিদ্যা লাগে না, দমও লাগে সামান্য। হাসপাতালের বিছানা থেকেও বলা যায়, দিন পাল্টে দেওয়া কোনো ফোনের পরেও বলা যায়। সঙ্গে চিকিৎসক বা বন্ধুকে জানালে এর কিছুই কমে না। সবর নষ্ট করে আল্লাহর ফয়সালার উপর ক্ষোভ, আর এই কথাগুলোয় তার চিহ্নমাত্র নেই।"
+          },
+          {
+            "en": "Two limits belong with the verse. It passes no judgement on anyone who is ill, bereaved or ruined; it does not say why they are being tested, and it gives nobody the right to tell them. And it sets no date. The answer arrives in the very next verse, but the surah does not say how long he had been calling, and it does not promise that every harm will lift in the way we ask. What it shows is where a hurting person can turn, and who is there: the most merciful of those who show mercy.",
+            "bn": "আয়াতটির সঙ্গে দুটি সীমারেখাও মনে রাখা দরকার। যে অসুস্থ, স্বজনহারা বা সর্বস্বান্ত, তার উপর এ আয়াত কোনো রায় দেয় না। কেন তার পরীক্ষা হচ্ছে, তা বলে না, কাউকে তা শুনিয়ে দেওয়ার অধিকারও দেয় না। আর কোনো তারিখও বেঁধে দেয় না। জবাব আসে ঠিক পরের আয়াতেই, কিন্তু তিনি কতদিন ধরে ডাকছিলেন, সূরা তা বলেনি। আমরা যেভাবে চাই, সব কষ্ট সেভাবেই সরে যাবে, এমন কথাও দেয়নি। আয়াত শুধু দেখায়, কষ্টে থাকা মানুষ কোন দিকে ফিরতে পারে, আর সেখানে কে আছেন: দয়ালুদের মধ্যে সবচেয়ে বড় দয়ালু।"
+          }
+        ]
+      }
+    ]
+  },
   "21:84": {
     "sections": [
       {
