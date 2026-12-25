@@ -62013,6 +62013,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not wait for a lighter day to do the good you already owe Allah; name honestly what weighs on you, and leave the truly unable free of blame.",
     "lessonBn": "আল্লাহর যে হক এখনই আপনার উপর আছে, তা আদায় করতে হালকা দিনের অপেক্ষায় থাকবেন না। কী আপনাকে ভারী করে রেখেছে, সৎভাবে তার নাম দিন। আর যে সত্যিই অপারগ, তাকে দোষ দেবেন না।"
+  },
+  "9:77": {
+    "reflectionEn": "They had asked for wealth and promised to give from it. The wealth came; the giving did not. What followed was not a lighter purse but a changed heart: hypocrisy settled in it until the Day they meet Him, because they broke their word to Allah and because they used to lie. The verse speaks of people whose hearts Allah knew, and it gives me no right to judge anyone else's. It leaves me with my own ifs. If I recover, if the money comes, if this door opens, I will give, I will pray, I will change. How many of those doors have already opened? A promise made to Allah does not lapse because I stopped thinking about it.",
+    "reflectionBn": "তারা সম্পদ চেয়েছিল, আর কথা দিয়েছিল সেখান থেকে দান করবে। সম্পদ এল, দান এল না। এরপর যা বদলাল তা টাকার থলে নয়, অন্তর। সেখানে মুনাফিকী বসে গেল, আল্লাহর সঙ্গে সাক্ষাতের দিন পর্যন্ত। কারণ তারা আল্লাহকে দেওয়া কথা ভেঙেছিল, আর তারা মিথ্যা বলত। আয়াতটি এমন লোকদের কথা বলে যাদের অন্তর আল্লাহ জানতেন। অন্য কারও অন্তরের বিচার করার অধিকার এতে আমি পাই না। আমার জন্য থাকে নিজের 'যদি'গুলো। যদি সুস্থ হই, যদি টাকাটা আসে, যদি এই দরজাটা খোলে, তাহলে দান করব, নামায ধরব, নিজেকে বদলাব। এর কতগুলো দরজা এরই মধ্যে খুলে গেছে? আমি ভুলে গেছি বলে আল্লাহকে দেওয়া কথা বাতিল হয়ে যায় না।",
+    "pointsEn": [
+      "What did I tell Allah I would do once things got easier, and have they become easier since?",
+      "Which of my good intentions is always waiting for a little more money, time or health?",
+      "When I break my word, do I admit it, or do I cover it with something that is not quite true?",
+      "Is there a half-promise to someone that I am hoping they have forgotten?",
+      "Do I use verses about hypocrisy to examine myself, or to size up other people?"
+    ],
+    "pointsBn": [
+      "অবস্থা একটু সহজ হলে কী করব বলে আল্লাহকে কথা দিয়েছিলাম? এর মধ্যে অবস্থা কি সহজ হয়েছে?",
+      "আমার কোন ভালো ইচ্ছাটা সব সময় আরেকটু টাকা, সময় বা সুস্থতার অপেক্ষায় পড়ে থাকে?",
+      "কথা রাখতে না পারলে আমি কি তা স্বীকার করি, নাকি এমন কিছু বলে ঢাকি যা পুরোপুরি সত্য নয়?",
+      "কাউকে কি আধখানা কথা দিয়ে রেখেছি, আর মনে মনে চাইছি সে ভুলে যাক?",
+      "মুনাফিকী নিয়ে আয়াত পড়ে আমি কি নিজেকে যাচাই করি, নাকি অন্যদের মাপতে বসি?"
+    ],
+    "lessonEn": "Be careful with 'if I get this, I will': keep what you have already promised Allah, promise only what you mean, and leave other people's hearts to Him.",
+    "lessonBn": "'এটা পেলে ওটা করব' বলার আগে সাবধান হোন। আল্লাহকে যে কথা দিয়েছেন তা রাখুন, যা মন থেকে চান শুধু তারই ওয়াদা করুন, আর অন্যের অন্তরের হিসাব তাঁর হাতে ছেড়ে দিন।"
   }
 };
 

@@ -6707,6 +6707,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "9:77": {
+    "sections": [
+      {
+        "h": {
+          "en": "What the Stinginess Left Behind",
+          "bn": "কৃপণতার পেছনে যা এল"
+        },
+        "p": [
+          {
+            "en": "Fa-a'qabahum nifaqan fi qulubihim ila yawmi yalqawnahu bima akhlafu Allaha ma wa'aduhu wa-bima kanu yakdhibun: so He made hypocrisy follow in their hearts until the Day they meet Him, because they failed Allah in what they had promised Him, and because they used to lie. In 9:75 some of them pledge charity if Allah gives. In 9:76 He gives, and they hold it back. Now fifteen Arabic words say what came after the closed hand. The wealth is not said to be taken away. What changes is the heart.",
+            "bn": "ফাআ'কাবাহুম নিফাকান ফী কুলূবিহিম ইলা ইয়াওমি ইয়ালকাওনাহূ বিমা আখলাফুল্লাহা মা ওয়াআদূহু ওয়া বিমা কানূ ইয়াকযিবূন: ফলে তিনি তাদের অন্তরে মুনাফিকী বসিয়ে দিলেন, সেই দিন পর্যন্ত যেদিন তারা তাঁর সঙ্গে সাক্ষাৎ করবে। কারণ আল্লাহকে দেওয়া ওয়াদা তারা ভেঙেছিল, আর তারা মিথ্যা বলত। ৯:৭৫ আয়াতে তাদের কেউ কেউ অঙ্গীকার করে, আল্লাহ দিলে সদকা করবে। ৯:৭৬ আয়াতে আল্লাহ দেন, আর তারা হাত গুটিয়ে নেয়। গুটানো হাতের পরে কী এল, এবার পনেরোটি আরবি শব্দে তা জানা যায়। সম্পদ কেড়ে নেওয়ার কথা আয়াতে নেই। বদলে যায় অন্তর।"
+          },
+          {
+            "en": "Al-Baghawi explains the verb: He made hypocrisy the end of their affair, as one says a matter a'qaba, left, a person with regret when regret is how it ended. He also records that it was said to mean He punished them with the hypocrisy of their hearts, since 'aqabtuhu and a'qabtuhu carry one meaning. As-Sa'di reads punishment too, and a continuing one. The Muyassar says the recompense and the outcome of what they did was that He added hypocrisy to their hypocrisy.",
+            "bn": "ক্রিয়াটির ব্যাখ্যায় বাগাভী বলেন, আল্লাহ মুনাফিকীকেই তাদের ব্যাপারের শেষ পরিণাম বানিয়ে দিলেন। কারও কাজের শেষ যদি হয় আফসোস, আরবিতে বলা হয় কাজটা তার জন্য আফসোস রেখে গেল, আ'কাবা। আরেকটি মতও তিনি উল্লেখ করেন: আল্লাহ তাদের শাস্তি দিলেন অন্তরের মুনাফিকী দিয়ে, কারণ আকাবতুহু আর আ'কাবতুহু একই অর্থে চলে। সা'দীও একে শাস্তি হিসেবে পড়েন, এমন শাস্তি যা চলতেই থাকে। মুয়াসসার বলে, তাদের কাজের প্রতিদান ও পরিণাম হলো এই যে আল্লাহ তাদের মুনাফিকীর উপর আরও মুনাফিকী বাড়িয়ে দিলেন।"
+          },
+          {
+            "en": "Who is the doer of this verb? Al-Qurtubi's first answer is Allah: Allah made hypocrisy follow in their hearts. Then he records a second, introduced with it was said: their stinginess did it, which is why the verse before says they were stingy with it. He leaves the two side by side. One reading names the One who repays, the other the deed that brought this on. Whether they were hypocrites before the pledge or only after it is taken up at 9:76.",
+            "bn": "এই ক্রিয়ার কর্তা কে? কুরতুবীর প্রথম উত্তর, আল্লাহ: আল্লাহই তাদের অন্তরে মুনাফিকী বসিয়ে দিলেন। এরপর 'বলা হয়েছে' বলে তিনি আরেকটি মত আনেন: কাজটা করেছে তাদের কৃপণতা, আর এজন্যই আগের আয়াতে আছে যে তারা তাতে কৃপণতা করল। দুটি মতই তিনি পাশাপাশি রেখে দেন। একটিতে আসে তাঁর নাম যিনি প্রতিদান দেন, অন্যটিতে সেই কাজের নাম যা এ পরিণাম ডেকে আনল। অঙ্গীকারের আগেই তারা মুনাফিক ছিল, নাকি পরে হলো, সে প্রশ্ন ৯:৭৬ আয়াতের আলোচনায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Repentance Itself Is Withheld",
+          "bn": "তওবার সামর্থ্যও যখন হাতছাড়া"
+        },
+        "p": [
+          {
+            "en": "The clause until the Day they meet Him led some commentators to speak of repentance. Al-Baghawi takes it to mean that He denied them repentance until the Day of Resurrection. At-Tabari relays from Ibn Zayd that these were a class of the hypocrites, and that what followed their stinginess left them no repentance, no forgiveness and no pardon, as befell Iblis when he was kept from repenting. At-Tabari's own reading of that Day is given at 9:76.",
+            "bn": "সাক্ষাতের দিন পর্যন্ত, এই কথাটুকু থেকে কয়েকজন মুফাসসির তওবার প্রসঙ্গে গেছেন। বাগাভীর মতে এর অর্থ, কিয়ামতের দিন পর্যন্ত আল্লাহ তাদের তওবা থেকে বঞ্চিত করলেন। তাবারী ইবন যায়দ থেকে বর্ণনা করেন, এরা ছিল মুনাফিকদের একটি শ্রেণি। কৃপণতার পরে যা এল, তাতে তাদের জন্য তওবা, মাগফিরাত বা ক্ষমা কিছুই রইল না, যেমন ঘটেছিল ইবলীসের বেলায়, যখন তাকে তওবা থেকে আটকে দেওয়া হয়েছিল। দিনটি বলতে তাবারী নিজে কী বোঝেন, তা ৯:৭৬ আয়াতের আলোচনায় আছে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an turns this into a warning for everyone. The hypocrisy of their hearts became deep and firm, it says, until they no longer had the ability to repent; the ill effect of some deeds grows so great that a person is deprived of that very ability, and it asks Allah for protection from this. Yet it is said of people whose hearts Allah disclosed. No reader can conclude it about themselves or anyone else. Three verses earlier, 9:74 says even of hypocrites that if they repent, it is better for them.",
+            "bn": "মাআরিফুল কুরআন এখান থেকে সবার জন্য একটি সতর্কবাণী বের করে। তাদের অন্তরের মুনাফিকী এত গভীর আর মজবুত হয়ে গেল যে তওবা করার সামর্থ্যই আর রইল না। কিছু মন্দ কাজের কুফল এমন ভয়াবহ হয় যে মানুষ তওবার তাওফীকটুকুও হারায়। এ থেকে তাফসীরটি আল্লাহর আশ্রয় চায়। তবে কথাটা এমন লোকদের নিয়ে, যাদের অন্তরের খবর আল্লাহ নিজে জানিয়ে দিয়েছেন। নিজের বা অন্য কারও ব্যাপারে কোনো পাঠক এমন সিদ্ধান্তে যেতে পারেন না। তিনটি আয়াত আগেই ৯:৭৪ আয়াত মুনাফিকদের ব্যাপারেও বলেছে, তারা তওবা করলে সেটাই তাদের জন্য ভালো।"
+          },
+          {
+            "en": "And whom, or what, do they meet? Al-Qurtubi gives two readings of yalqawnahu. In the first, the pronoun goes back to their stinginess: they will meet it, that is, its recompense, as one says to a person, tomorrow you will meet your deed. In the second it goes back to Allah, and the Day is the one on which they meet Him. The two readings arrive at the same Day. In one, what they withheld is waiting there; in the other, the One they made the promise to.",
+            "bn": "আর সাক্ষাৎ হবে কার সঙ্গে, বা কিসের সঙ্গে? ইয়ালকাওনাহূ শব্দের দুটি পাঠ দেন কুরতুবী। প্রথমটিতে সর্বনাম ফেরে তাদের কৃপণতার দিকে: তারা সেই কৃপণতার, অর্থাৎ তার প্রতিদানের মুখোমুখি হবে। যেমন কাউকে বলা হয়, কাল তুমি তোমার আমলের দেখা পাবে। দ্বিতীয়টিতে সর্বনাম ফেরে আল্লাহর দিকে, আর দিনটি হয় তাঁর সঙ্গে সাক্ষাতের দিন। দুটি পাঠ একই দিনে গিয়ে মেলে। একটিতে সেখানে অপেক্ষা করছে তাদের আটকে রাখা জিনিস, অন্যটিতে আছেন তিনি, যাঁকে তারা কথা দিয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Causes, Set Side by Side",
+          "bn": "পাশাপাশি রাখা দুটি কারণ"
+        },
+        "p": [
+          {
+            "en": "The verse gives its reasons openly, and each begins with bima, because: because they failed Allah in what they had promised Him, and because they used to lie. Ibn Kathir explains it in just those terms: He made hypocrisy follow in their hearts on account of their breaking the promise and their lying. At-Tabari ties the broken promise to the words of 9:75. They had said, we will surely give in charity, and they did not do it.",
+            "bn": "আয়াত কারণ দুটি খোলাখুলি জানিয়ে দেয়, আর প্রতিটি শুরু হয় বিমা দিয়ে, অর্থাৎ এ কারণে যে। এক, আল্লাহকে দেওয়া ওয়াদা তারা ভেঙেছিল। দুই, তারা মিথ্যা বলত। ইবন কাসীর ঠিক এভাবেই ব্যাখ্যা করেন: ওয়াদা ভাঙা আর মিথ্যা বলার কারণে আল্লাহ তাদের অন্তরে মুনাফিকী বসিয়ে দিলেন। ভাঙা ওয়াদাটি কোনটি, তাবারী তা মিলিয়ে দেন ৯:৭৫ আয়াতের কথার সঙ্গে। তারা বলেছিল, আমরা অবশ্যই সদকা করব। তারপর তা করেনি।"
+          },
+          {
+            "en": "Are these two faults or one? Al-Qurtubi makes them one: their lying was their breaking of the covenant and their leaving unfulfilled what they had bound themselves to. The Muyassar lists them apart: breaking the promise they had made binding on themselves, and their hypocrisy and lying. As-Sa'di finds three in the same man: he spoke and lied, made a covenant and betrayed it, promised and broke the promise. However they are counted, nothing on the list concerns the size of the gift. All of it concerns a word that was given.",
+            "bn": "এ কি দুটি দোষ, নাকি একটিই? কুরতুবীর চোখে একটিই: অঙ্গীকার ভাঙা আর নিজের কাঁধে নেওয়া দায় পূরণ না করা, এটাই ছিল তাদের মিথ্যা। মুয়াসসার আলাদা করে গোনে: নিজেদের উপর যে ওয়াদা তারা চাপিয়েছিল তা ভাঙা, আর তাদের মুনাফিকী ও মিথ্যা। সা'দী একই লোকের মধ্যে তিনটি দেখেন: কথা বলেছে, মিথ্যা বলেছে; অঙ্গীকার করেছে, বিশ্বাসঘাতকতা করেছে; ওয়াদা করেছে, ভেঙেছে। যেভাবেই গোনা হোক, তালিকায় দানের পরিমাণ নিয়ে কিছু নেই। সবটাই একটা দেওয়া কথা নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Searched For, Then Found Here",
+          "bn": "খুঁজতে খুঁজতে এখানে এসে পাওয়া"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir and al-Baghawi both bring a hadith here: the signs of a hypocrite are three, lying when he speaks, breaking his promise and betraying a trust. It is in al-Bukhari's Sahih (33), and its wording is given in the reflection on 63:1. As-Sa'di cites it with betraying a covenant where they have betraying a trust. The related hadith of four traits, al-Bukhari's 34, which al-Qurtubi quotes under this verse, comes up again below.",
+            "bn": "ইবন কাসীর ও বাগাভী দুজনেই এখানে একটি হাদীস আনেন। তার মূল কথা, মুনাফিকের আলামত তিনটি: কথা বললে মিথ্যা বলা, ওয়াদা করলে ভাঙা, আর আমানত পেলে খেয়ানত করা। হাদীসটি সহীহ বুখারীতে আছে (৩৩), আর তার পুরো ভাষ্য দেওয়া আছে ৬৩:১ আয়াতের আলোচনায়। সা'দীর উদ্ধৃতিতে আমানতের খেয়ানতের জায়গায় আছে অঙ্গীকার করে বিশ্বাসঘাতকতা। এর কাছাকাছি আরেকটি হাদীস চারটি স্বভাব নিয়ে, বুখারীর ৩৪ নম্বর। কুরতুবী এ আয়াতের নিচে সেটি এনেছেন। একটু পরে তার কথা আবার আসবে।"
+          },
+          {
+            "en": "Some early readers travelled the other way, from the signs to the verse. At-Tabari says this verse makes plain a mark of the people of hypocrisy, and that a number of Companions and Successors said the like. He relays from 'Abdullah, whose father the report does not name, that a hypocrite is known by lying, breaking promises and betraying covenants, and that Allah sent down the confirmation of this in the verses from 9:75 to 9:77. 'Abdullah ibn 'Amr (RA) also named three, with betrayal of trust as the last, and then recited 9:75. At-Tabari grades neither report.",
+            "bn": "প্রথম যুগের কেউ কেউ গেছেন উল্টো পথে, আলামত থেকে আয়াতের দিকে। তাবারী বলেন, এ আয়াতে মুনাফিকদের একটি আলামত স্পষ্ট করে দেওয়া হয়েছে, আর সাহাবী ও তাবেয়ীদের একটি দল এমন কথাই বলতেন। তিনি আবদুল্লাহ থেকে বর্ণনা করেন, যাঁর পিতার নাম বর্ণনাটিতে নেই: মুনাফিককে চেনা যায় মিথ্যা বলা, ওয়াদা ভাঙা আর অঙ্গীকারে বিশ্বাসঘাতকতা দিয়ে, আর এর সত্যায়ন আল্লাহ নাযিল করেছেন ৯:৭৫ থেকে ৯:৭৭ আয়াতে। আবদুল্লাহ ইবন আমর (রাঃ)-ও তিনটির কথা বলেছেন, শেষটি আমানতের খেয়ানত। তারপর তিনি ৯:৭৫ তিলাওয়াত করেন। তাবারী দুটি বর্ণনার কোনোটিরই মান বলেননি।"
+          },
+          {
+            "en": "Then comes a small scene from a man searching. Muhammad ibn Ka'b al-Qurazi says he used to hear that a hypocrite is known by three things: lying, breaking promises and treachery. He looked for them in the Book of Allah for a time and did not find them. Then he found them in two places: here, from 9:75 down to the words because they used to lie, and in 33:72, where the trust is offered to the heavens and the earth.",
+            "bn": "এরপর একজন অনুসন্ধানী মানুষের ছোট্ট একটি দৃশ্য। মুহাম্মাদ ইবন কা'ব আল-কুরাযী বলেন, তিনি শুনতেন মুনাফিককে তিনটি জিনিস দিয়ে চেনা যায়: মিথ্যা, ওয়াদা ভাঙা আর খেয়ানত। আল্লাহর কিতাবে কিছুকাল তিনি এগুলো খুঁজলেন, পেলেন না। তারপর পেলেন দুই জায়গায়। একটি এখানে, ৯:৭৫ থেকে 'তারা মিথ্যা বলত' পর্যন্ত। অন্যটি ৩৩:৭২ আয়াতে, যেখানে আসমান ও জমিনের সামনে আমানত পেশ করা হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "That Generation, or Every Age",
+          "bn": "সেই যুগ, নাকি সব যুগ"
+        },
+        "p": [
+          {
+            "en": "If these are the marks, who is meant by them? Al-Qurtubi records that people differed over the hadith. A group confined it to someone who says what he knows is a lie, makes a covenant he does not mean to keep, and waits for a trust in order to betray it. Another held it particular to the hypocrites of the Prophet's ﷺ time. Another applied it to the person whom these traits dominate. And from the position of al-Bukhari and others, he says, it appears to cover whoever takes on these traits, until the Day of Resurrection.",
+            "bn": "আলামত যদি এগুলোই হয়, তবে কথাটা কাদের নিয়ে? কুরতুবী জানান, হাদীসটির ব্যাখ্যায় মানুষের মতভেদ হয়েছে। একদলের মতে এটা শুধু তার জন্য, যে জেনেশুনে মিথ্যা বলে, রাখার ইচ্ছা ছাড়াই অঙ্গীকার করে, আর খেয়ানত করবে বলেই আমানতের অপেক্ষায় থাকে। আরেক দলের মতে এটা নবী ﷺ-এর যুগের মুনাফিকদের জন্য নির্দিষ্ট। অন্য এক দলের মতে, যার উপর এসব স্বভাব প্রবল, কথাটা তাকে নিয়ে। আর বুখারী ও অন্যদের অবস্থান থেকে তাঁর কাছে মনে হয়, কিয়ামত পর্যন্ত যে-ই এসব স্বভাব ধারণ করবে, কথাটা তার জন্যও।"
+          },
+          {
+            "en": "Al-Qurtubi opens his comment by separating two kinds: hypocrisy in the heart is disbelief, while hypocrisy in deeds is disobedience. Later he relays al-Hasan al-Basri's division: the hypocrisy of lying belonged to the Prophet's ﷺ time, while hypocrisy in deeds does not end until the Day of Resurrection. He also quotes Ibn al-'Arabi, who holds that sins, even when they overcome a person, do not make him a disbeliever so long as they leave his belief untouched. The two kinds of hypocrisy are set out in the reflection on 2:8 to 2:10.",
+            "bn": "কুরতুবী আলোচনা শুরু করেন দুটি ধরন আলাদা করে: অন্তরের মুনাফিকী হলো কুফর, আর আমলের মুনাফিকী হলো গুনাহ। পরে তিনি হাসান বসরীর ভাগটিও আনেন: মিথ্যার মুনাফিকী ছিল নবী ﷺ-এর যুগে, আর আমলের মুনাফিকী কিয়ামত পর্যন্ত থামবে না। তিনি ইবনুল আরাবীর কথাও উদ্ধৃত করেন। তাঁর মতে গুনাহ কাউকে পেয়ে বসলেও সে কাফির হয়ে যায় না, যতক্ষণ তা তার আকীদায় আঘাত না করে। মুনাফিকীর এই দুই ধরন খুলে বলা আছে ২:৮ থেকে ২:১০ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Al-Qurtubi then cites Hudhayfa (RA), whose words al-Bukhari records (7114): \"In fact, it was hypocrisy that existed in the lifetime of the Prophet (ﷺ) but today it is Kufr (disbelief) after belief.\" This is a Companion speaking of his own day, not a saying of the Prophet ﷺ, and al-Qurtubi adds no explanation to it. It is no permission to pass that verdict on anyone. The views are left as they stand, and no side is taken.",
+            "bn": "এরপর কুরতুবী হুযাইফা (রাঃ)-এর কথা আনেন, যা বুখারী বর্ণনা করেছেন (৭১১৪): \"আসলে মুনাফিকী ছিল নবী ﷺ-এর যুগে, আর আজ তা হলো ঈমানের পরে কুফরী।\" এ একজন সাহাবীর নিজের সময় নিয়ে বলা কথা, নবী ﷺ-এর বাণী নয়, আর কুরতুবী এর সঙ্গে কোনো ব্যাখ্যাও জুড়ে দেননি। কারও উপর এমন রায় দেওয়ার অনুমতি এতে নেই। মতগুলো যেমন আছে তেমনই রইল, কোনো পক্ষ নেওয়া হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Small Promise Still Counts",
+          "bn": "ছোট ওয়াদাও ছোট নয়"
+        },
+        "p": [
+          {
+            "en": "How much of this has to be present before it matters? The hadith of four traits, which 'Abdullah ibn 'Amr (RA) himself narrates, answers in gist: whoever has all four is a complete hypocrite, and whoever has even one carries one trait of hypocrisy until he gives it up. It is al-Bukhari's 34, worded in full at 9:68 and 16:94. Two of the four, lying and breaking a covenant, are the faults this verse and 9:75 describe. So one broken word is not a small thing, and the hadith leaves the way out open: the trait lasts only until a person leaves it.",
+            "bn": "এর কতটুকু থাকলে চিন্তার কারণ হয়? চার স্বভাবের হাদীসটি আবদুল্লাহ ইবন আমর (রাঃ) নিজেই বর্ণনা করেন, আর তার মূল কথায় উত্তর আছে: চারটিই যার মধ্যে আছে সে পুরোপুরি মুনাফিক, আর একটিও যার মধ্যে আছে, তা না ছাড়া পর্যন্ত তার মধ্যে মুনাফিকীর একটি স্বভাব থেকে যায়। এটি বুখারীর ৩৪ নম্বর হাদীস, পুরো ভাষ্য আছে ৯:৬৮ ও ১৬:৯৪ আয়াতের আলোচনায়। চারটির দুটি, মিথ্যা বলা আর অঙ্গীকার ভাঙা, ঠিক সেই দোষ যার কথা এ আয়াত ও ৯:৭৫ বলে। তাই একটা ভাঙা কথাও ছোট ব্যাপার নয়। আর ফেরার পথও হাদীসটি খোলা রাখে: স্বভাবটা থাকে কেবল ততদিন, যতদিন মানুষ তা না ছাড়ে।"
+          },
+          {
+            "en": "At-Tabari also records that some took the pledge of 9:75 as something intended inwardly and never spoken; one report argues from 9:78, where Allah knows their secrets and their private talk. With it comes Mu'tamir ibn Sulayman's memory. A fierce wind struck at sea and people made vows. He intended one too, but said nothing. In Basra he asked his father, who told him: my son, fulfil it. That is a father's counsel, not offered here as a ruling on unspoken vows.",
+            "bn": "তাবারী আরও জানান, কারও কারও মতে ৯:৭৫ আয়াতের অঙ্গীকারটা তারা মনে মনে করেছিল, মুখে বলেনি। একটি বর্ণনায় এর দলিল দেওয়া হয়েছে ৯:৭৮ থেকে, যেখানে আল্লাহ তাদের গোপন কথা ও গোপন পরামর্শ জানেন। এর সঙ্গেই আসে মু'তামির ইবন সুলাইমানের স্মৃতি। সমুদ্রে প্রচণ্ড ঝড় উঠল, লোকেরা মানত করতে লাগল। তিনিও মনে মনে একটা নিয়ত করলেন, মুখে কিছু বললেন না। বসরায় ফিরে পিতাকে জিজ্ঞেস করলে তিনি বললেন, ছেলে আমার, ওটা পূরণ করো। এটা এক পিতার উপদেশ, না-বলা মানতের ফতোয়া হিসেবে এখানে আনা হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The If Inside a Pledge",
+          "bn": "অঙ্গীকারের ভেতরের যদি"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di draws the practical lesson. Let the believer beware of this ugly trait, he says: to make a covenant with his Lord that if he gets a certain aim he will surely do this and that, and then not keep it; for Allah may punish him with hypocrisy as He punished these. The pledge he describes is familiar. If I pass, if I recover, if the work comes, then I will give. The danger begins when the first half arrives and the second is forgotten.",
+            "bn": "কাজের শিক্ষাটা টেনে আনেন সা'দী। তিনি বলেন, মুমিন যেন এই কুৎসিত স্বভাব থেকে সাবধান থাকে: রবের সঙ্গে অঙ্গীকার করা যে অমুক উদ্দেশ্য পূরণ হলে সে অবশ্যই এটা-ওটা করবে, তারপর তা পূরণ না করা। কারণ আল্লাহ হয়তো তাকেও মুনাফিকী দিয়ে শাস্তি দেবেন, যেমন এদের দিয়েছেন। যে অঙ্গীকারের কথা তিনি বলছেন, তা আমাদের রোজকার চেনা। পাস করলে, সুস্থ হলে, কাজটা পেলে দান করব। বিপদ শুরু হয় তখন, যখন প্রথম অংশ হাতে আসে আর দ্বিতীয় অংশ মন থেকে মুছে যায়।"
+          },
+          {
+            "en": "The pledge in 9:75 hung on a condition: if He gives us from His bounty. A general narration in al-Bukhari's Sahih (6609), which none of the commentaries read here attaches to this verse, has Allah say, in short, that a vow brings a person nothing not already decreed for him, though through it something is drawn out of a miser. A vow of obedience must still be kept, as the reflection on 76:7 shows.",
+            "bn": "৯:৭৫ আয়াতের অঙ্গীকার ঝুলে ছিল একটা শর্তে: যদি তিনি তাঁর অনুগ্রহ থেকে আমাদের দেন। সহীহ বুখারীর (৬৬০৯) একটি সাধারণ হাদীসে, এখানে পড়া কোনো তাফসীর যাকে এ আয়াতের সঙ্গে জোড়েনি, আল্লাহর কথার সারমর্ম হলো: তাকদীরে আগে থেকে নেই এমন কিছু মানত কাউকে এনে দেয় না, তবে এর মাধ্যমে কৃপণের হাত থেকে কিছু বের হয়ে আসে। আনুগত্যের মানত করলে তা তবু পূরণ করতেই হয়, ৭৬:৭ আয়াতের আলোচনায় তা দেখা যাবে।"
+          },
+          {
+            "en": "So before the next if, a few small habits help. Promise only what you mean and could begin today. Write down what you have already pledged, to Allah and to people. Give something now, before the thing you are asking for arrives, so that your giving does not hang on it. And where a pledge has already slipped, turn back to Allah and ask someone with knowledge what keeping it now requires.",
+            "bn": "তাই পরের 'যদি' বলার আগে কয়েকটি ছোট অভ্যাস কাজে দেয়। শুধু সেটুকুরই ওয়াদা করুন যা মন থেকে চান, আর যা আজই শুরু করা যায়। আল্লাহকে আর মানুষকে এ পর্যন্ত যত কথা দিয়েছেন, লিখে ফেলুন। যা চাইছেন তা হাতে আসার আগেই কিছু দান করুন, দান যেন তার উপর ঝুলে না থাকে। আর কোনো অঙ্গীকার যদি ছুটে গিয়ে থাকে, আল্লাহর দিকে ফিরে আসুন, আর এখন তা পূরণ করতে কী করতে হবে তা জ্ঞানী কারও কাছে জেনে নিন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Test to Run on Others",
+          "bn": "অন্যকে মাপার পরীক্ষা নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes people of the Prophet's ﷺ time whose hearts Allah knew and disclosed. It is a warning about our own promises, not a test to run on anyone else, and it licenses nothing against any living person or community. An unkept pledge, a late payment or a lie gives nobody the right to call another person a hypocrite. The reports about who was meant are weighed at 9:76; this reflection settles on none of them and repeats no name.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি নবী ﷺ-এর যুগের এমন কিছু লোকের বর্ণনা দেয়, যাদের অন্তর আল্লাহ জানতেন এবং প্রকাশ করে দিয়েছেন। এ সতর্কবাণী নিজের ওয়াদা নিয়ে, অন্য কাউকে মাপার পরীক্ষা নয়। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো অনুমতি দেয় না। কেউ কথা রাখেনি, টাকা দিতে দেরি করেছে বা মিথ্যা বলেছে বলে তাকে মুনাফিক ডাকার অধিকার কারও হয় না। আয়াতটি কাকে নিয়ে, সেই বর্ণনাগুলো যাচাই করা হয়েছে ৯:৭৬ আয়াতের আলোচনায়। এখানে তার কোনোটি ধরে নেওয়া হয়নি, কোনো নামও আনা হলো না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an gives the rule for everyone after the Prophet ﷺ: no one now knows the hypocrisy hidden in a person's heart, so whoever repents and professes Islam and faith is to be treated as Muslims are treated, whatever lies in the heart. That knowledge stays where 9:78 places it, with Allah. What is left to me is my own account: the promises I have made to Him, and whether what I say about myself is true.",
+            "bn": "নবী ﷺ-এর পরের সবার জন্য নিয়মটা বলে দেয় মাআরিফুল কুরআন। কারও অন্তরে লুকানো মুনাফিকীর খবর এখন আর কেউ জানে না। তাই যে তওবা করে আর ইসলাম ও ঈমানের স্বীকৃতি দেয়, তার সঙ্গে মুসলমানের মতোই আচরণ করতে হবে, অন্তরে যা-ই থাকুক। সে জ্ঞান থাকে সেখানেই, ৯:৭৮ আয়াত যেখানে তা রেখেছে, আল্লাহর কাছে। আমার জন্য বাকি থাকে নিজের হিসাব: তাঁকে কী কী কথা দিয়েছি, আর নিজের সম্পর্কে যা বলি তা সত্য কি না।"
+          }
+        ]
+      }
+    ]
+  },
   "9:79": {
     "sections": [
       {
