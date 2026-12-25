@@ -4071,6 +4071,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:56": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Judgement, Two Halves",
+          "bn": "এক ফয়সালার দুই ভাগ"
+        },
+        "p": [
+          {
+            "en": "This verse is one half of a pair. It begins fa-amma, as for those who disbelieved, and 3:57 begins wa-amma, and as for those who believed and did righteous deeds. Both hang from the last words of 3:55: to Me is your return, and I will judge between you concerning that in which you used to differ. As-Sa'di makes the link himself: here, he says, Allah told of His judgement between them with equity and justice. Ma'arif al-Qur'an says the same in fewer words: this verse describes that decision.",
+            "bn": "আয়াতটি একা আসেনি, তার একটা জোড়া আছে। এর শুরু ফাআম্মা দিয়ে: আর যারা কুফরি করেছে, তাদের কথা। ঠিক পরের ৩:৫৭ শুরু হয়েছে ওয়াআম্মা দিয়ে: আর যারা ঈমান এনেছে ও নেক আমল করেছে, তাদের কথা। দুটোই ঝুলে আছে ৩:৫৫ আয়াতের শেষ বাক্যে: আমার কাছেই তোমাদের ফেরা, তখন তোমরা যা নিয়ে মতভেদ করতে, আমি তার ফয়সালা করে দেব। সা'দী নিজেই যোগসূত্রটা ধরিয়ে দেন: ইনসাফ ও ন্যায়ের সঙ্গে তাদের মাঝে আল্লাহর যে ফয়সালা, এখানে তিনি তারই খবর দিলেন। মাআরিফুল কুরআন আরও অল্প কথায় একই কথা বলে: এই আয়াত সেই সিদ্ধান্তেরই বিবরণ।"
+          },
+          {
+            "en": "At-Tabari hears the words still being said to one listener. His paraphrase runs: those who denied your prophethood, O 'Isa. On 3:57 he does it again: those who believed in you, O 'Isa. Read his way, this is not first of all a warning shouted to a crowd. It is Allah telling a prophet, whose opponents had plotted against him, what would become of their rejection and what would become of those who followed him. What was promised to 'Isa (AS) himself is told in the article on 3:55.",
+            "bn": "তাবারীর কানে কথাগুলো তখনো একজন শ্রোতাকেই বলা হচ্ছে। তাঁর ব্যাখ্যার ভাষা এমন: হে ঈসা, যারা তোমার নবুওয়ত অস্বীকার করেছে। ৩:৫৭ আয়াতেও তিনি তা-ই করেন: হে ঈসা, যারা তোমার উপর ঈমান এনেছে। তাঁর মতো করে পড়লে এটি গোড়াতে ভিড়ের উদ্দেশে ছোড়া কোনো হুঁশিয়ারি নয়। যে নবীর বিরুদ্ধে তাঁর বিরোধীরা ষড়যন্ত্র করেছিল, আল্লাহ তাঁকে জানাচ্ছেন তাদের অস্বীকারের পরিণতি কী হবে, আর তাঁর অনুসারীদেরই বা কী হবে। ঈসা (আঃ)-কে নিজের ব্যাপারে যে প্রতিশ্রুতি দেওয়া হয়েছিল, তা আছে ৩:৫৫ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Rejection Is Meant",
+          "bn": "কোন অস্বীকারের কথা"
+        },
+        "p": [
+          {
+            "en": "The commentators give alladhina kafaru, those who disbelieved, a different reach. Ibn Kathir and al-Muyassar name two groups: those among the Jews who disbelieved in the Messiah, and those among the Christians who went to excess about him. At-Tabari lists what was done: they denied his prophethood, opposed his way, called the truth he brought a lie, said false things about him, and ascribed him where he should not be ascribed. He finds such people among Jews, Christians and the followers of every other kind of religion.",
+            "bn": "আল্লাযীনা কাফারু, যারা কুফরি করেছে: এ কথার পরিধি তাফসীরকারেরা একভাবে টানেননি। ইবন কাসীর ও মুয়াসসার দুটি দলের নাম নেন: ইহুদিদের মধ্যে যারা মসীহকে অস্বীকার করেছিল, আর খ্রিষ্টানদের মধ্যে যারা তাঁকে নিয়ে বাড়াবাড়ি করেছিল। তাবারী বলেন তারা কী করেছিল: তাঁর নবুওয়ত অস্বীকার করেছে, তাঁর পথের বিরোধিতা করেছে, তাঁর আনা সত্যকে মিথ্যা বলেছে, তাঁর নামে অসত্য কথা বলেছে, আর যাঁর সঙ্গে তাঁকে সম্পৃক্ত করার কথা তাঁকে ছেড়ে অন্যের সঙ্গে সম্পৃক্ত করেছে। এমন লোক তিনি দেখেন ইহুদি, খ্রিষ্টান ও অন্য সব ধর্মের অনুসারীদের মধ্যে।"
+          },
+          {
+            "en": "As-Sa'di names no community at all. For him the words mean those who disbelieved in Allah, in His signs and in His messengers. The first reading keeps the verse inside the story of one prophet; his opens it to the rejection of any of them. Both readings are left standing here. What they share is that each describes a stance taken towards the truth a messenger brought. In at-Tabari's list every item is a verb: denied, opposed, belied, said, ascribed.",
+            "bn": "সা'দী কোনো সম্প্রদায়েরই নাম নেন না। তাঁর কাছে কথাটির মানে, যারা আল্লাহকে, তাঁর নিদর্শনগুলোকে ও তাঁর রাসূলদের অস্বীকার করেছে। আগের ব্যাখ্যায় আয়াতটি একজন নবীর কাহিনির ভেতরে থাকে। তাঁর ব্যাখ্যায় তা খুলে যায় যেকোনো রাসূলকে অস্বীকারের দিকে। দুটি ব্যাখ্যাই এখানে পাশাপাশি থাকল। মিল এক জায়গায়: রাসূলের আনা সত্যের সামনে মানুষ কী অবস্থান নিয়েছে, দুটিই সে কথা বলে। তাবারীর তালিকার প্রতিটি কথা একেকটা কাজ: অস্বীকার করা, বিরোধিতা করা, মিথ্যা বলা, অপবাদ দেওয়া, ভুল সম্পর্ক জোড়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Past They Were Reading",
+          "bn": "তাঁরা যে অতীত পড়ছিলেন"
+        },
+        "p": [
+          {
+            "en": "Then the sentence itself: I will punish them with a severe punishment in this world and the Hereafter. For the part in this world, at-Tabari, al-Baghawi, al-Qurtubi, al-Muyassar and Ibn Kathir name killing, and some of them captivity, humiliation, the jizya or the loss of wealth and rule, while as-Sa'di speaks more widely of calamities and visible punishments. For the part in the Hereafter, at-Tabari, al-Baghawi, al-Qurtubi and al-Muyassar answer with the Fire. As-Sa'di's fuller answer comes further on, in the section on the sample and the whole.",
+            "bn": "এরপর মূল বাক্যটি: আমি তাদের দুনিয়া ও আখিরাতে কঠিন শাস্তি দেব। দুনিয়ার অংশটুকু বোঝাতে তাবারী, বাগাভী, কুরতুবী, মুয়াসসার ও ইবন কাসীর হত্যার কথা বলেন, তাঁদের কারও কারও কথায় আসে বন্দিত্ব, লাঞ্ছনা, জিযিয়া বা সম্পদ ও রাজত্ব হারানো, আর সা'দী আরও ব্যাপক ভাষায় বলেন বিপর্যয় ও চোখে দেখা শাস্তির কথা। আখিরাতের অংশ নিয়ে তাবারী, বাগাভী, কুরতুবী ও মুয়াসসারের উত্তর একটাই: আগুন। সা'দীর উত্তর আরও বিস্তারিত, তা আসছে পরে, নমুনা আর পুরোটার আলোচনায়।"
+          },
+          {
+            "en": "This must be said plainly. Those glosses are the commentators' reading of a past, and the verse describes what the text describes: Allah's own dealing with those who rejected His prophet. It licenses nothing against any living person or community, Jewish, Christian or any other. The verb is I will punish, and the speaker is Allah; no human being is given a share in it. Nor may anyone point to a tragedy that struck a people in later times and call it this verse at work. No soul bears the burden of another (6:164).",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। এসব ব্যাখ্যা তাফসীরকারদের এক অতীতকে পড়া। আর আয়াতটি তা-ই বর্ণনা করে যা তার ভাষায় আছে: নিজের নবীকে যারা অস্বীকার করেছে, তাদের সঙ্গে আল্লাহর নিজের ফয়সালা। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে, সে ইহুদি হোক, খ্রিষ্টান হোক বা অন্য কেউ, এ আয়াত কোনো কিছুর অনুমতি দেয় না। ক্রিয়াটি হলো আমি শাস্তি দেব, আর বলছেন আল্লাহ। কোনো মানুষকে তাতে ভাগ দেওয়া হয়নি। পরের কোনো যুগে কোনো জাতির উপর নেমে আসা বিপদ দেখিয়ে এ আয়াতের প্রয়োগ বলাও চলে না। কেউ কারও গুনাহের বোঝা বইবে না (৬:১৬৪)।"
+          },
+          {
+            "en": "Notice, too, how little the verse itself says. It gives no date and no place, names no people and describes no event. The details all come from its readers, and they do not give identical lists. What the verse does fix is the speaker, the two worlds the punishment covers, and the absence of anyone to help. A reader who stays with those three things has stayed with the text, and the rest of this article follows them.",
+            "bn": "আয়াতটি নিজে কত কম বলে, সেটাও খেয়াল করার মতো। তাতে কোনো তারিখ নেই, জায়গার নাম নেই, কোনো জাতির নাম বা ঘটনার বর্ণনাও নেই। খুঁটিনাটি সব এসেছে ব্যাখ্যাকারদের কাছ থেকে, আর তাঁদের তালিকাও হুবহু এক নয়। আয়াত যা স্থির করে দেয় তা তিনটি জিনিস: কে বলছেন, শাস্তিটা যে দুই জগৎ জুড়ে, আর সাহায্য করার যে কেউ নেই। যে পাঠক এই তিনটির সঙ্গে থাকেন, তিনি আয়াতের সঙ্গেই থাকেন। এই আলোচনার বাকিটুকু সেগুলো ধরেই এগোবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sentenced When This World Is Over",
+          "bn": "দুনিয়া ফুরানোর পরের রায়"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an, drawing on Bayan al-Qur'an, stops at a difficulty a careful reader may feel. The end of 3:55 places the judgement at the return to Allah, on the Last Day. If 3:56 is that judgement being pronounced, how can it say in this world? By then this world will no longer exist, and nothing further can be made to happen in it. The phrase seems to arrive after the place it speaks of has gone.",
+            "bn": "মাআরিফুল কুরআন এখানে বয়ানুল কুরআনের সূত্রে এমন এক জটিলতার সামনে থামে, যা মনোযোগী পাঠকের চোখে পড়তে পারে। ৩:৫৫ আয়াতের শেষে ফয়সালার সময় বলা হয়েছে আল্লাহর কাছে ফেরার দিন, অর্থাৎ শেষ দিন। ৩:৫৬ যদি সেই রায়েরই ঘোষণা হয়, তবে তাতে দুনিয়ার শাস্তির কথা আসে কীভাবে? তখন তো দুনিয়াই থাকবে না, সেখানে নতুন করে কিছু ঘটানোরও উপায় নেই। মনে হয়, যে জায়গার কথা বলা হচ্ছে, কথাটা এল সে জায়গা মিলিয়ে যাওয়ার পর।"
+          },
+          {
+            "en": "Its answer is a picture from a courtroom. A judge sends a man to prison for a year and tells him that if he misbehaves there, he will make it two. If that happens, the two years are counted from the day the sentence was first given, so the time already served is part of the total. In the same way, Ma'arif says, the punishment in this world has already been given; the punishment of the Hereafter is added to it, and the sum is carried out in full on the Last Day.",
+            "bn": "উত্তরে মাআরিফ আদালতের এক দৃশ্য তুলে ধরে। বিচারক এক অপরাধীকে এক বছরের জেল দিয়ে বললেন, সেখানে গিয়ে আবার অন্যায় করলে সাজা দুই বছর হবে। তা-ই যদি হয়, দুই বছর গোনা হবে প্রথম রায়ের দিন থেকে। যেটুকু খাটা হয়ে গেছে, তা-ও মোট সাজার ভেতরে। মাআরিফ বলে, এখানেও তেমন। দুনিয়ার শাস্তি আগেই হয়ে গেছে, তার সঙ্গে যোগ হবে আখিরাতের শাস্তি, আর শেষ দিনে পুরোটা মিলিয়ে রায় সম্পূর্ণ কার্যকর হবে।"
+          },
+          {
+            "en": "Not every commentator needs the picture. In at-Tabari's paraphrase the words are addressed to 'Isa (AS), so the worldly part is something still to come when it is spoken. Ibn Kathir looks back from his own time and says it was done. Ma'arif stands at the Last Day and hears the whole account being closed. The vantage points differ, but none of the three treats what happens in this world as the end of the matter.",
+            "bn": "সব তাফসীরকারের এই দৃশ্যের দরকার পড়ে না। তাবারীর ব্যাখ্যায় কথাগুলো ঈসা (আঃ)-কে বলা, তাই বলার সময় দুনিয়ার অংশটুকু তখনো সামনে। ইবন কাসীর নিজের সময় থেকে পেছনে তাকিয়ে বলেন, তা হয়ে গেছে। মাআরিফ দাঁড়ায় শেষ দিনে, আর শোনে পুরো হিসাব চুকিয়ে দেওয়ার ঘোষণা। দাঁড়ানোর জায়গা আলাদা। তবু দুনিয়ায় যা ঘটে সেটাকেই শেষ কথা বলে ধরেননি এই তিনজনের কেউ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Suffering Does Not Settle",
+          "bn": "কষ্ট যে হিসাব মেটায় না"
+        },
+        "p": [
+          {
+            "en": "From that picture Ma'arif draws a consequence. For those the verse speaks of, having been punished in this world does not expiate the punishment of the Hereafter. For believers it is otherwise: when suffering strikes them their sins are forgiven, and a punishment due later is lightened or turned away. It finds a hint of this in the close of 3:57, Allah does not like the wrongdoers: those He loves for their faith are treated in that gentler way. Among the commentaries read for this verse, only Ma'arif raises the point.",
+            "bn": "ওই দৃশ্য থেকে মাআরিফ একটা সিদ্ধান্তে আসে। আয়াতটি যাদের কথা বলছে, দুনিয়ায় শাস্তি পাওয়া তাদের আখিরাতের শাস্তির কাফফারা হয় না। মুমিনের বেলায় ব্যাপারটা অন্যরকম। কষ্ট এলে তার গুনাহ মাফ হয়, আর পরের পাওনা শাস্তি হালকা হয় বা সরে যায়। এর ইঙ্গিত মাআরিফ পায় ৩:৫৭ আয়াতের শেষে: আল্লাহ যালিমদের ভালোবাসেন না। ঈমানের কারণে যাঁরা তাঁর প্রিয়, তাঁদের সঙ্গে আচরণটাও এমন কোমল। এই আয়াতের জন্য পড়া তাফসীরগুলোর মধ্যে শুধু মাআরিফই কথাটা তুলেছে।"
+          },
+          {
+            "en": "No commentary read here attaches a hadith to 3:56 itself. The half of that statement which concerns believers, though, rests on sound narrations that are general and not tied to this verse. In Sahih al-Bukhari (5640), 'A'isha (RA) reports that Allah's Messenger ﷺ said: \"No calamity befalls a Muslim but that Allah expiates some of his sins because of it, even though it were the prick he receives from a thorn.\" A fuller wording, al-Bukhari 5641, is quoted in the article on 42:30.",
+            "bn": "এখানে পড়া কোনো তাফসীর খোদ ৩:৫৬ আয়াতের সঙ্গে কোনো হাদীস জোড়েনি। তবে মুমিনদের নিয়ে ওই কথার যে অংশ, তার ভিত্তি সহীহ বর্ণনায় আছে। বর্ণনাগুলো সাধারণ, এই আয়াতের সঙ্গে বাঁধা নয়। সহীহ বুখারীতে (৫৬৪০) আয়িশা (রাঃ) বর্ণনা করেন, রাসূলুল্লাহ ﷺ বলেছেন: \"মুসলিমের উপর যে বিপদই আসুক, তার বদলে আল্লাহ তার কিছু গুনাহ মাফ করে দেন, এমনকি তার গায়ে একটা কাঁটা ফুটলেও।\" আরও বিস্তারিত ভাষ্য, বুখারী ৫৬৪১, উদ্ধৃত আছে ৪২:৩০ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "None of this is a tool for reading someone else's pain. Ma'arif is speaking of a verdict Allah gives on the Last Day, about people whose end He knows. Standing beside a sickbed or a grave, we know neither the end nor the account. A believer may take the hadith to heart about his own thorn. For another person's pain, of any faith or none, what fits is mercy and help, and no theory from us about its cause.",
+            "bn": "এর কোনোটাই অন্যের কষ্টের মানে বের করার হাতিয়ার নয়। মাআরিফ বলছে সেই রায়ের কথা, যা আল্লাহ দেবেন শেষ দিনে, এমন মানুষদের ব্যাপারে যাদের পরিণতি তাঁর জানা। রোগীর বিছানা বা কবরের পাশে দাঁড়িয়ে আমরা না জানি পরিণতি, না জানি হিসাব। নিজের গায়ে ফোটা কাঁটার বেলায় মুমিন হাদীসটি মনে গেঁথে নিতে পারেন। অন্যের কষ্টে, সে যে ধর্মেরই হোক বা কোনো ধর্মেরই না হোক, মানায় দয়া আর সাহায্য। কষ্টের কারণ নিয়ে আমাদের বানানো ব্যাখ্যা সেখানে মানায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Sample Before the Whole",
+          "bn": "পুরোটার আগে একটু নমুনা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di calls the punishment of this world a namudhaj, a sample, of the Hereafter's. He uses the word again on 32:21, where Allah says He will make the defiant taste of the nearer punishment before the greater, so that they may return. What the nearer punishment is, the commentators dispute: for as-Sa'di it is the punishment of the grave, of which a sample comes in this life, while at-Tabari records worldly calamities, the legal penalties and the day of Badr among the answers. The purpose is in the verse's own words. A taste in this life, as-Sa'di says, may leave time to return to Allah and repent.",
+            "bn": "দুনিয়ার শাস্তিকে সা'দী বলেন নামূযাজ, আখিরাতের শাস্তির নমুনা। শব্দটি তিনি আবার আনেন ৩২:২১ আয়াতে। সেখানে আল্লাহ বলেন, অবাধ্যদের তিনি বড় শাস্তির আগে কাছের শাস্তির স্বাদ দেবেন, যাতে তারা ফিরে আসে। কাছের শাস্তি কোনটি, তা নিয়ে তাফসীরকারদের মত এক নয়। সা'দীর কাছে তা কবরের শাস্তি, যার একটু নমুনা এ জীবনেই আসে। তাবারীর উল্লেখ করা উত্তরগুলোর মধ্যে আছে দুনিয়ার বিপদাপদ, শরীয়তের দণ্ড আর বদরের দিন। তবে উদ্দেশ্যটা আয়াতের নিজের ভাষাতেই আছে। সা'দী বলেন, এ জীবনে পাওয়া স্বাদের পরও আল্লাহর কাছে ফেরার ও তওবা করার সময় থেকে যেতে পারে।"
+          },
+          {
+            "en": "For the other half, Ibn Kathir sends the reader to 13:34, whose words run close to these: punishment in the life of this world, a harder one in the Hereafter, and no protector from Allah. There he gives the reason it is harder: the punishment of this world comes to an end, and that one lasts. On 3:56 as-Sa'di names what it holds: the Fire, the anger of the Compeller, and being deprived of the reward of the righteous. The last is easily passed over. Part of the loss is the good that will never be given.",
+            "bn": "বাকি অর্ধেকের জন্য ইবন কাসীর পাঠককে নিয়ে যান ১৩:৩৪ আয়াতে, যার কথা এর খুব কাছাকাছি: দুনিয়ার জীবনে শাস্তি, আখিরাতে আরও কঠিন শাস্তি, আর আল্লাহর হাত থেকে বাঁচানোর কেউ নেই। কেন তা বেশি কঠিন, কারণটা তিনি সেখানেই বলেন: দুনিয়ার শাস্তি একদিন ফুরায়, আর ওটা থেকে যায়। ৩:৫৬ আয়াতে সা'দী বলেন তাতে কী কী আছে: আগুন, মহাপ্রতাপশালীর ক্রোধ, আর নেককারদের সওয়াব থেকে বঞ্চিত হওয়া। শেষেরটা সহজেই চোখ এড়িয়ে যায়। ক্ষতির একটা অংশ হলো সেই কল্যাণ, যা আর কোনোদিন পাওয়া হবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Everyone Who Cannot Help",
+          "bn": "যারা কেউ কাজে আসবে না"
+        },
+        "p": [
+          {
+            "en": "Wa ma lahum min nasirin: and they have no helpers. At-Tabari explains that no one will bar Allah's punishment from them or push it away, by force or by intercession, because He is the Mighty, the Owner of retribution. On 13:34 he takes the two routes in turn. No one is Allah's equal, to overpower Him and set them free; and no one intercedes except by His leave, which He does not give for a person who died in disbelief before repenting. The door at-Tabari describes is shut by death, not before it.",
+            "bn": "ওয়ামা লাহুম মিন নাসিরীন: আর তাদের কোনো সাহায্যকারী নেই। তাবারী বোঝান, আল্লাহর শাস্তি তাদের থেকে কেউ আটকাবে না, কেউ সরিয়েও দেবে না, না শক্তি দিয়ে, না সুপারিশ করে। কারণ তিনি পরাক্রমশালী, প্রতিশোধ গ্রহণকারী। ১৩:৩৪ আয়াতে তিনি দুটি পথই আলাদা করে দেখান। আল্লাহর সমকক্ষ কেউ নেই যে তাঁকে হারিয়ে তাদের ছাড়িয়ে আনবে। আর তাঁর অনুমতি ছাড়া কেউ সুপারিশও করতে পারে না। যে তওবার আগেই কুফরির উপর মারা গেছে, তার জন্য তিনি সে অনুমতি দেন না। তাবারী যে দরজার কথা বলেন, তা বন্ধ হয় মৃত্যুতে, তার আগে নয়।"
+          },
+          {
+            "en": "As-Sa'di goes through the people one might have named: not those they claimed would intercede for them with Allah, not the allies they took besides Him, not their friends, not their relatives; nor can they help themselves. The same closing words stand at 3:22 and 3:91 in this surah, and again at 16:37 and 30:29. The wider question of ransom and intercession is worked through in the article on 2:123.",
+            "bn": "যাদের নাম কারও মনে আসতে পারত, সা'দী একে একে তাদের কথা বলেন। আল্লাহর কাছে সুপারিশ করবে বলে যাদের দাবি করা হতো, তারা নয়। আল্লাহকে ছেড়ে যাদের অভিভাবক বানানো হয়েছিল, তারাও নয়। বন্ধুরা নয়, আত্মীয়রাও নয়। তারা নিজেরাও নিজেদের সাহায্য করতে পারবে না। এই একই সমাপ্তি এ সূরার ৩:২২ ও ৩:৯১ আয়াতে আছে, আছে ১৬:৩৭ ও ৩০:২৯ আয়াতেও। মুক্তিপণ ও সুপারিশের বড় প্রশ্নটি নিয়ে কথা আছে ২:১২৩ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "One link lies in the words themselves; it is offered here as a reader's observation, not a commentator's gloss. A few verses earlier, in 3:52, 'Isa (AS) sensed disbelief and asked, who are my helpers towards Allah? His word was ansari, from the same root as nasirin. The disciples answered: we are the helpers of Allah. In 3:56 those who turned that call away have no helper of their own. 47:7 puts the exchange in one line: if you help Allah, He will help you.",
+            "bn": "একটা যোগসূত্র শব্দের ভেতরেই আছে। এটি একজন পাঠকের চোখে পড়া কথা, কোনো তাফসীরকারের ব্যাখ্যা নয়। কয়েক আয়াত আগে, ৩:৫২ আয়াতে, ঈসা (আঃ) তাদের কুফরি টের পেয়ে জিজ্ঞেস করেছিলেন: আল্লাহর পথে কে আমার সাহায্যকারী? তাঁর শব্দটি ছিল আনসারী, নাসিরীন শব্দের সঙ্গে যার মূল এক। হাওয়ারীরা জবাব দিয়েছিলেন: আমরাই আল্লাহর সাহায্যকারী। আর ৩:৫৬ আয়াতে, সেই ডাক যারা ফিরিয়ে দিয়েছিল, তাদের নিজেদেরই কোনো সাহায্যকারী নেই। ৪৭:৭ আয়াত এই আদান-প্রদান এক বাক্যে বলে: তোমরা আল্লাহকে সাহায্য করলে তিনিও তোমাদের সাহায্য করবেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whom Am I Counting On?",
+          "bn": "আমি কার ভরসায় আছি?"
+        },
+        "p": [
+          {
+            "en": "A believer can hurry past a verse like this as though it were about other people. Its last clause still asks something of any heart. Family, a good name, savings, the group I belong to: each is a real help in its place, and a gift to be thankful for. None of them can stand between a person and Allah. The time to notice that is now, on an ordinary day, while the return 32:21 speaks of is still open and costs only honesty.",
+            "bn": "এমন আয়াত অন্যদের কথা ভেবে মুমিন তাড়াতাড়ি পার হয়ে যেতে পারেন। তবু এর শেষ কথাটা যেকোনো হৃদয়কেই কিছু জিজ্ঞেস করে। পরিবার, সুনাম, জমানো টাকা, যে দলের আমি একজন: নিজের জায়গায় প্রতিটিই সত্যিকারের সহায়, শোকর করার মতো নেয়ামত। কিন্তু মানুষ আর আল্লাহর মাঝে দাঁড়ানোর ক্ষমতা এর কোনোটার নেই। এটা টের পাওয়ার সময় এখনই, সাধারণ একটা দিনে, যখন ৩২:২১ আয়াতে বলা ফেরার পথ খোলা আছে আর তার জন্য লাগে শুধু নিজের কাছে সৎ হওয়া।"
+          },
+          {
+            "en": "So, a few questions to carry. When hardship comes, do I let it turn me back, or only wait for it to pass? When I hear of another people's grief, is my first word a verdict or a kindness? And do I read on to 3:57, where those who believed and did good are given their wages in full? At-Tabari hears its ending as Allah saying: I do not like the wrongdoers, so how would I wrong My own creation? Warning and promise come from the same just Judge.",
+            "bn": "সঙ্গে রাখার মতো কয়েকটা প্রশ্ন তাই থেকে যায়। কষ্ট এলে আমি কি তাকে সুযোগ দিই আমাকে ফিরিয়ে আনার, নাকি শুধু কেটে যাওয়ার অপেক্ষায় থাকি? অন্য কোনো জাতির শোকের খবর শুনলে আমার মুখে প্রথমে আসে রায়, নাকি মায়ার কথা? আর আমি কি পরের আয়াত ৩:৫৭ পর্যন্ত পড়ি, যেখানে ঈমানদার ও নেককারদের পাওনা পুরোপুরি বুঝিয়ে দেওয়া হয়? সে আয়াতের শেষটা তাবারী শোনেন আল্লাহর এই কথা হিসেবে: আমি যালিমদের ভালোবাসি না, তাহলে নিজের সৃষ্টির উপর আমি যুলুম করব কীভাবে? সতর্কবাণী আর প্রতিশ্রুতি, দুটোই আসে একই ন্যায়বিচারকের কাছ থেকে।"
+          }
+        ]
+      }
+    ]
+  },
   "3:58": {
     "sections": [
       {

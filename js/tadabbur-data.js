@@ -59613,6 +59613,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Whatever your age, let your words do people good and call them to Allah, and keep asking Him to count you among the righteous.",
     "lessonBn": "বয়স যা-ই হোক, আপনার কথা যেন মানুষের উপকারে আসে, তাদের আল্লাহর দিকে ডাকে। আর নেককারদের মধ্যে গণ্য হওয়ার জন্য তাঁর কাছে চাইতে থাকুন।"
+  },
+  "3:56": {
+    "reflectionEn": "A prophet is rejected, plotted against, and raised to his Lord. Then the judgement is spoken: those who disbelieved will be punished severely in this world and the next, and no one will come to help them. The words are heavy, and they are Allah's to carry out, not ours. They give me no right to point at any people's pain and name its cause. What they give me is a question that waits behind every support I lean on. Family, friends, name, money: on that Day, which of them can stand between me and Allah? While I am alive I can still return to Him. Do I let a hard day turn me back, or do I only count the people who might rescue me?",
+    "reflectionBn": "একজন নবীকে অনেকে মানেনি, তাঁর বিরুদ্ধে ষড়যন্ত্র করেছে, আর আল্লাহ তাঁকে নিজের কাছে তুলে নিয়েছেন। তারপর শোনানো হলো ফয়সালা: যারা কুফরি করেছে, দুনিয়া ও আখিরাতে তাদের কঠিন শাস্তি হবে, আর কেউ তাদের সাহায্যে আসবে না। কথাগুলো ভারী। এ শাস্তি দেওয়ার মালিক আল্লাহ, আমরা নই। কোনো জাতির কষ্টের দিকে আঙুল তুলে তার কারণ বলে দেওয়ার অধিকার এ আয়াত আমাকে দেয় না। দেয় একটা প্রশ্ন, যা আমার প্রতিটি ভরসার পেছনে দাঁড়িয়ে আছে। পরিবার, বন্ধু, সুনাম, টাকা: সেদিন এর কোনটা আমার আর আল্লাহর মাঝে দাঁড়াতে পারবে? বেঁচে থাকতে এখনো তাঁর কাছে ফেরা যায়। কঠিন একটা দিন কি আমাকে তাঁর দিকে ফেরায়, নাকি আমি শুধু গুনতে থাকি কে কে আমাকে উদ্ধার করতে পারে?",
+    "pointsEn": [
+      "Whom do I quietly count on to rescue me, and have I ever asked whether they could help me before Allah?",
+      "When hardship reaches me, what does it turn me towards first?",
+      "When I hear of suffering in a community that is not mine, is my first response mercy or a verdict?",
+      "What truth have I heard clearly and still keep at a distance?",
+      "If my return to Allah came this week, what would I wish I had already put right?"
+    ],
+    "pointsBn": [
+      "মনে মনে আমি কার উপর ভরসা করে বসে আছি যে সে আমাকে উদ্ধার করবে? আল্লাহর সামনে সে আমার কোনো কাজে আসবে কি না, তা কি কখনো ভেবেছি?",
+      "কষ্ট এলে সেটা সবার আগে আমাকে কার দিকে ফেরায়?",
+      "যে সমাজ আমার নয়, তাদের কষ্টের খবর শুনলে আমার মনে প্রথমে কী আসে: মায়া, নাকি রায়?",
+      "কোন সত্যটা আমি পরিষ্কার শুনেছি, তবু এখনো দূরে সরিয়ে রেখেছি?",
+      "এ সপ্তাহেই যদি আল্লাহর কাছে ফিরতে হয়, কোন জিনিসটা আগেই ঠিক করে রাখলে ভালো হতো বলে মনে হবে?"
+    ],
+    "lessonEn": "Leave the judging of people to Allah, and turn back to Him now while you can, because on the Last Day no supporter can stand between you and Him.",
+    "lessonBn": "মানুষের বিচার আল্লাহর হাতে ছেড়ে দিন। আর সময় থাকতে এখনই তাঁর দিকে ফিরে আসুন, কারণ শেষ দিনে আপনার ও তাঁর মাঝে কোনো সাহায্যকারী দাঁড়াতে পারবে না।"
   }
 };
 
