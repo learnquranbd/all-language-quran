@@ -3295,6 +3295,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "18:34": {
+    "sections": [
+      {
+        "h": {
+          "en": "From Harvest to Boast",
+          "bn": "ফলন থেকে বড়াই"
+        },
+        "p": [
+          {
+            "en": "Wa kana lahu thamarun fa-qala li-sahibihi wa huwa yuhawiruhu ana aktharu minka malan wa a'azzu nafara: he had thamar, so he said to his companion, while he was talking with him, I have more wealth than you and am mightier in men. The gardens have been laid out (18:32) and have yielded in full (18:33). Now, for the first time in the parable, someone speaks. One letter joins the yield to the boast, fa, so. None of the commentaries read here pauses on it, and it is offered only as a reading of the text: first the harvest, then the tongue.",
+            "bn": "ওয়া কানা লাহু সামারুন ফাকালা লিসাহিবিহী ওয়া হুয়া ইউহাউইরুহু আনা আকসারু মিনকা মালাও ওয়া আআয্যু নাফারা: তার ছিল সামার, তাই কথাবার্তার মাঝে সে সাথীকে বলল, ধনে আমি তোমার চেয়ে বেশি, লোকবলেও বেশি শক্তিশালী। এর আগে বাগান সাজানো হয়েছে (১৮:৩২), ফলনও এসেছে পুরোপুরি (১৮:৩৩)। দৃষ্টান্তে এই প্রথম কেউ মুখ খুলল। ফলন আর বড়াইকে জুড়ে দিয়েছে একটি হরফ, ফা, অর্থাৎ 'তাই'। এখানে দেখা কোনো তাফসীর এ হরফে থামেনি। তাই কথাটা বলা হচ্ছে শুধু আয়াতের একটা পাঠ হিসেবে: আগে ফলন, তারপর জিহ্বা।"
+          },
+          {
+            "en": "At-Tabari identifies the pair from the parable itself. The speaker is the one for whom the two gardens of grapevines were made; the listener is his companion, who had no wealth. Al-Baghawi, as-Sa'di and al-Muyassar call the listener the believer. The verse gives him neither label. It says only sahib, companion, and 18:37 uses the same word for him when he answers. Who the two men were is taken up at 18:32. Here it matters that the boast was made to someone close enough to be called a companion.",
+            "bn": "দুজন কারা, তাবারী তা দৃষ্টান্তের ভেতর থেকেই চিনিয়ে দেন। যে বলছে, আঙুরের দুটি বাগান তাকেই দেওয়া হয়েছিল। আর যিনি শুনছেন, তিনি তার সাথী, যাঁর কোনো সম্পদ ছিল না। বাগাভী, সা'দী ও মুয়াসসার শ্রোতাকে বলেন মুমিন। আয়াত নিজে এ দুই পরিচয়ের কোনোটিই দেয় না। শুধু বলে সাহিব, সাথী। ১৮:৩৭ আয়াতে তিনি যখন জবাব দেন, তখনও তাঁর জন্য এই শব্দই আসে। দুজন আসলে কারা, সে আলোচনা ১৮:৩২ আয়াতে। এখানে খেয়াল করার কথা একটাই: বড়াইটা করা হয়েছিল এমন একজনের সামনে, যাকে সাথী বলা যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Gold, Goods, or the Stock",
+          "bn": "সোনা, সম্পদ, নাকি মূল পুঁজি"
+        },
+        "p": [
+          {
+            "en": "What exactly did he have? The word is thamar, and the commentators divide over it. Mujahid, in at-Tabari through more than one chain, says gold and silver, and says the same of the thamar that is ruined in 18:42. At-Tabari explains how those who hold this view reach it: gold and silver are called thamar because they are amwal muthmira, wealth that bears fruit, that is, wealth made to multiply. On this reading the verse adds something to the gardens, ready money beside the trees.",
+            "bn": "তার আসলে কী ছিল? শব্দটি সামার, আর এর অর্থ নিয়ে তাফসীরকারেরা একমত নন। তাবারী একাধিক সনদে মুজাহিদের কথা আনেন: সোনা আর রুপা। ১৮:৪২ আয়াতে যে সামার ধ্বংস হয়, তার অর্থও মুজাহিদ একই বলেন। এ মতের লোকেরা কীভাবে এখানে পৌঁছান, তাবারী তা বুঝিয়ে দেন। সোনা-রুপা হল আমওয়াল মুসমিরা, এমন সম্পদ যা ফল দেয়, অর্থাৎ বাড়তে থাকে। তাই তার নাম সামার। এভাবে পড়লে আয়াত বাগানের সঙ্গে নতুন কিছু যোগ করে: গাছের পাশাপাশি নগদ ধন।"
+          },
+          {
+            "en": "A second group reads it more widely. Ibn 'Abbas (RA), in at-Tabari, says it means the kinds of wealth, and al-Qurtubi relays from him gold, silver and other property. Qatada says it is from every sort of wealth, and in another report from him, any wealth once it is gathered is thumur, whether it is of the kind of fruit or something else. The distance between this view and Mujahid's is small. Ibn Kathir puts Ibn 'Abbas, Mujahid and Qatada together under a single word, wealth.",
+            "bn": "আরেক দল শব্দটিকে আরও চওড়া করে পড়েন। তাবারীর বর্ণনায় ইবন আব্বাস (রাঃ) বলেন, এর অর্থ নানা ধরনের সম্পদ। কুরতুবী তাঁর থেকে আনেন সোনা, রুপা ও অন্যান্য মাল। কাতাদা বলেন, সব রকম সম্পদ থেকেই। তাঁর আরেক বর্ণনায় আছে, যে কোনো সম্পদ জমা হলেই তা সুমুর, ফলজাতীয় হোক বা অন্য কিছু। মুজাহিদের মত থেকে এ মতের দূরত্ব সামান্যই। ইবন কাসীর ইবন আব্বাস, মুজাহিদ ও কাতাদাকে এক শব্দের নিচেই রাখেন: সম্পদ।"
+          },
+          {
+            "en": "Ibn Zayd gives a third answer. The thamar is al-asl, the stock or root of what he owned, and he reads the ruin of 18:42 the same way, as falling on the stock itself. At-Tabari records this without comment. Ma'arif al-Qur'an sides with wealth in the wide sense and draws support from further on in this same verse: the man had gold, silver and other luxuries as well as his gardens and farms, and his own words, I am greater than you in wealth, express that sense too.",
+            "bn": "ইবন যায়দের উত্তর আলাদা। তাঁর কাছে সামার মানে আল-আসল, অর্থাৎ তার সম্পত্তির মূল বা পুঁজি। ১৮:৪২ আয়াতের ধ্বংসকেও তিনি এভাবেই পড়েন: আঘাত পড়েছিল মূলের উপরেই। তাবারী মতটি লিখে রাখেন, কোনো মন্তব্য করেন না। মাআরিফুল কুরআন ব্যাপক অর্থে সম্পদের পক্ষে। এর সমর্থন সে পায় এ আয়াতেরই পরের অংশে। বাগান আর খেতখামারের সঙ্গে লোকটির সোনা, রুপা ও বিলাসের আরও জিনিস ছিল। ধনে আমি তোমার চেয়ে বেশি, তার নিজের এ কথাও সেই অর্থই প্রকাশ করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Others Say Fruit",
+          "bn": "যাঁরা বলেন, ফলই"
+        },
+        "p": [
+          {
+            "en": "Others hear the plain sense, fruit. Ibn Kathir, after giving the wealth reading, calls this one the more apparent here. An-Nahhas, relayed by al-Qurtubi, finds it the likelier too, adding that Allah knows best, and his proof is the verse before: each of the two gardens gave its produce, which shows that the man had fruit. At-Tabari argues from the same place. The sense, he writes, is that from his two gardens he had kinds of fruit, and 18:32 has already made that clear by naming the vines, the palms and the crops.",
+            "bn": "অন্যরা শব্দটির সোজা অর্থই ধরেন: ফল। সম্পদের মতটি জানানোর পর ইবন কাসীর বলেন, এখানে ফল অর্থটাই বেশি স্পষ্ট। কুরতুবীর উদ্ধৃতিতে নাহহাসের কাছেও এটাই বেশি মানানসই, সঙ্গে তিনি বলেন, আল্লাহই ভালো জানেন। তাঁর দলিল আগের আয়াত: দুই বাগানই ফলন দিয়েছে, এতেই বোঝা যায় লোকটির ফল ছিল। তাবারীও যুক্তি টানেন একই জায়গা থেকে। তিনি লেখেন, কথাটির অর্থ, দুই বাগান থেকে তার ছিল নানা জাতের ফল। আর ১৮:৩২ আয়াত আঙুরলতা, খেজুরগাছ ও ফসলের নাম নিয়ে তা আগেই পরিষ্কার করে দিয়েছে।"
+          },
+          {
+            "en": "Set side by side, the two views look in opposite directions for their support. Those who say fruit look back, to the gardens just described. Ma'arif, for wealth, looks ahead, to the boast about to be spoken. Al-Muyassar simply joins them: the owner had fruit and other wealth besides. Two of these readings return at 18:42, where the thamar is encompassed by ruin, and the question is left open here as well. Whichever is right, the verse has said nothing against the man so far. That begins with what he says.",
+            "bn": "পাশাপাশি রাখলে দেখা যায়, দুই পক্ষ সমর্থন খোঁজে দুই দিকে। যাঁরা ফল বলেন, তাঁরা তাকান পেছনে, সদ্য বর্ণনা করা বাগানের দিকে। সম্পদের পক্ষে মাআরিফুল কুরআন তাকায় সামনে, যে বড়াই এখনই উচ্চারিত হবে তার দিকে। মুয়াসসার দুটোকেই এক করে নেয়: বাগানের মালিকের ফল ছিল, অন্য সম্পদও ছিল। ১৮:৪২ আয়াতে যখন সামার ধ্বংসে ঘেরাও হয়, তখন এর দুটি পাঠ আবার ফিরে আসে। প্রশ্নটি এখানেও খোলা থাকল। যেটাই ঠিক হোক, আয়াত এতক্ষণ লোকটির বিরুদ্ধে কিছু বলেনি। সেটা শুরু হয় তার কথা থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Word, Three Recitations",
+          "bn": "সামার, সুমর, সুমুর"
+        },
+        "p": [
+          {
+            "en": "Part of the disagreement lives in the recitation. Al-Baghawi sets out three. 'Asim, Abu Ja'far and Ya'qub recite thamar, with a fatha on both letters; Abu 'Amr recites thumr, with a damma and then a silent mim; the others recite thumur, with a damma on both. He then says what each carries. With the fatha the word is the plural of thamara, the edible fruit that a tree puts out. With the damma it is abundant wealth of every kind that bears increase, a plural of thimar.",
+            "bn": "মতভেদের একটা অংশ লুকিয়ে আছে কিরাআতে। বাগাভী তিনটি কিরাআত জানান। আসিম, আবু জা'ফর ও ইয়াকুব পড়েন সামার, দুই হরফেই যবর দিয়ে। আবু আমর পড়েন সুমর, প্রথমে পেশ, তারপর সাকিন মীম। বাকিরা পড়েন সুমুর, দুই হরফেই পেশ দিয়ে। এরপর তিনি বলেন, কোনটার অর্থ কী দাঁড়ায়। যবর দিয়ে পড়লে শব্দটি সামারার বহুবচন, অর্থাৎ গাছে ধরা খাওয়ার ফল। পেশ দিয়ে পড়লে তা সব ধরনের প্রচুর সম্পদ, যা বাড়তে থাকে, আর তখন তা সিমারের বহুবচন।"
+          },
+          {
+            "en": "Not everyone draws the line in the same place. Abu 'Amr, al-Qurtubi reports, did explain his own thumr as the kinds of wealth. Yet Ibn Kathir takes that very recitation as support for fruit, reading thumr as a plural of thamara, as khushb is of khashaba, wood. At-Tabari allows it either way, as a lightened thumur or as a plural of thamara. He himself prefers thumur, for the agreement he finds on it among the reciters, and still explains it as kinds of fruit. This article ranks none of the three.",
+            "bn": "সবাই অবশ্য রেখাটা একই জায়গায় টানেন না। কুরতুবী জানান, আবু আমর নিজের পড়া সুমরের ব্যাখ্যা দিয়েছেন নানা ধরনের সম্পদ বলেই। অথচ ইবন কাসীর ঠিক এই কিরাআতকেই ধরেন ফলের পক্ষে সমর্থন হিসেবে। তাঁর কাছে সুমর হল সামারার বহুবচন, যেমন খাশাবা (কাঠ) থেকে খুশব। তাবারী দুই সম্ভাবনাই রাখেন: সুমুরকেই হালকা করে পড়া, অথবা সামারার বহুবচন। তিনি নিজে বেছে নেন সুমুর, কারণ এতে তিনি কিরাআতবিদদের ঐকমত্য দেখেন। তবু অর্থ করেন নানা জাতের ফল। এ লেখা তিনটির কোনোটিকে অন্যটির উপরে রাখে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Answer Given and Returned",
+          "bn": "কথার পিঠে কথা"
+        },
+        "p": [
+          {
+            "en": "Wa huwa yuhawiruhu: while he was conversing with him. Al-Qurtubi opens the verb up. He was going back and forth with him in speech and answering him; muhawara is an exchange of answers. He illustrates it with what Arabs say of a person who stays silent: I spoke to him, and he returned me no answer, fa-ma ahara ilayya jawaban. The verb needs two people. It makes the companion a partner in the talk before the next words turn him into a yardstick.",
+            "bn": "ওয়া হুয়া ইউহাউইরুহু: সে তখন তার সঙ্গে কথা বলছিল। কুরতুবী ক্রিয়াটির ভেতরটা খুলে দেখান। সে তার সঙ্গে কথা চালাচালি করছিল, জবাব দিচ্ছিল। মুহাওয়ারা মানেই জবাবের আদান-প্রদান। কেউ চুপ করে থাকলে আরবরা যা বলে, তিনি সেটাও উদাহরণ হিসেবে আনেন: আমি তাকে বললাম, সে আমাকে কোনো জবাব ফিরিয়ে দিল না, ফামা আহারা ইলাইয়া জাওয়াবান। এ ক্রিয়ার জন্য দুজন মানুষ লাগে। সাথী এখানে আলাপের একজন অংশীদার। পরের কথাতেই তিনি হয়ে যান মাপকাঠি।"
+          },
+          {
+            "en": "What sort of talk was it? The commentators hear different tones. As-Sa'di has the two of them going back and forth over some of the ordinary things that happen, and the man boasting over him in the middle of it. Ibn Kathir hears something sharper: he was arguing with him and disputing, boasting over him and setting himself above him. Al-Muyassar keeps the word conversation and adds the speaker's state, with conceit filling him. The verse does not tell how the talk began, and these pictures are left side by side here.",
+            "bn": "আলাপটা কেমন ছিল? তাফসীরকারেরা এতে ভিন্ন ভিন্ন সুর শোনেন। সা'দীর বর্ণনায় দুজন রোজকার সাধারণ কিছু ঘটনা নিয়ে কথা বলছিল, আর তার মাঝখানেই লোকটি সাথীর উপর বড়াই করে বসল। ইবন কাসীর শোনেন আরও কড়া সুর। তাঁর ভাষায় সে তর্ক করছিল, ঝগড়া করছিল, বড়াই করছিল আর নিজেকে তার উপরে বসাচ্ছিল। মুয়াসসার আলাপ শব্দটিই রাখে, সঙ্গে জানায় বক্তার মনের অবস্থা: অহমিকায় সে তখন ভরপুর। কথাটা কীভাবে শুরু হয়েছিল, আয়াত তা বলে না। তাই ছবিগুলো এখানে পাশাপাশিই থাকল।"
+          },
+          {
+            "en": "As-Sa'di's picture is the one many readers will recognise. If the talk was of everyday matters, nobody had asked for an account of who owned what. The boast came in uninvited and took its place between two ordinary remarks. The same clause returns at 18:37, when the companion answers: wa huwa yuhawiruhu, while he was conversing with him. He had been spoken down to, and the verse still describes him as talking with the man, not as walking away.",
+            "bn": "সা'দীর ছবিটা অনেক পাঠকেরই চেনা লাগবে। কথা যদি রোজকার বিষয় নিয়েই হয়ে থাকে, তবে কার কত আছে সে হিসাব কেউ চায়নি। বড়াইটা এল বিনা দাওয়াতে, আর দুটি সাধারণ কথার ফাঁকে জায়গা করে নিল। ১৮:৩৭ আয়াতে সাথী যখন জবাব দেন, তখন এই একই বাক্যাংশ ফিরে আসে: ওয়া হুয়া ইউহাউইরুহু, তার সঙ্গে কথা বলতে বলতে। তাঁকে ছোট করে কথা বলা হয়েছিল। তবু আয়াত তাঁকে দেখায় কথা চালিয়ে যেতে, উঠে চলে যেতে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whom He Counted as His",
+          "bn": "কাদের সে নিজের বলে গুনল"
+        },
+        "p": [
+          {
+            "en": "The second half of the boast is a'azzu nafara, mightier in men. Who were they? At-Tabari says his clan and kinsfolk. Al-Baghawi opens with the same gloss and then reports two others. Qatada said servants and retinue. Muqatil said children, and al-Baghawi gives the proof with it, the companion's own words in 18:39: if you see me less than you in wealth and children. Ibn Kathir gathers servants, retinue and children together, and al-Muyassar says helpers and supporters.",
+            "bn": "বড়াইয়ের দ্বিতীয় অংশ আআয্যু নাফারা, লোকবলে বেশি শক্তিশালী। এই লোকেরা কারা? তাবারী বলেন, তার গোষ্ঠী ও আত্মীয়স্বজন। বাগাভীও এ অর্থ দিয়েই শুরু করেন, তারপর আরও দুটি মত আনেন। কাতাদার মতে চাকর-বাকর ও অনুচর। মুকাতিলের মতে সন্তান। এর দলিলও সেখানে আছে, ১৮:৩৯ আয়াতে সাথীর নিজের কথা: তুমি যদি আমাকে ধনে ও সন্তানে তোমার চেয়ে কম দেখ। ইবন কাসীর চাকর-বাকর, অনুচর ও সন্তান সবাইকে একসঙ্গে ধরেন। মুয়াসসার বলে সাহায্যকারী ও সমর্থক।"
+          },
+          {
+            "en": "Al-Qurtubi starts from the word itself. A nafar is a band of fewer than ten, he says, and what is meant here is followers, servants and children. As-Sa'di speaks of his helpers, servants and relatives among them. The lists differ and none is preferred here. What they share is that every name on them is a person, and the sentence sets those persons beside the money as one more thing the speaker has over his companion. How they failed him when the garden fell is told at 18:43.",
+            "bn": "কুরতুবী শুরু করেন শব্দটি থেকেই। তিনি বলেন, নাফার হল দশজনের কম মানুষের দল, আর এখানে উদ্দেশ্য অনুসারী, চাকর-বাকর ও সন্তান। সা'দী বলেন তার সাহায্যকারীদের কথা, যাদের মধ্যে আছে চাকর-বাকর ও আত্মীয়স্বজন। তালিকাগুলো এক নয়, আর এখানে কোনোটিকে এগিয়ে রাখা হচ্ছে না। তবে একটা মিল আছে। তালিকার প্রত্যেকেই মানুষ। অথচ বাক্যটি তাদের বসিয়ে দেয় টাকার পাশে, সাথীর চেয়ে বেশি থাকা আরেকটা জিনিস হিসেবে। বাগান ধসে পড়ার দিন তারা কীভাবে তার কাজে আসেনি, সে কথা ১৮:৪৩ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Weight of 'Than You'",
+          "bn": "'তোমার চেয়ে' কথাটার ভার"
+        },
+        "p": [
+          {
+            "en": "Read the sentence for its shape and it is a comparison from end to end: aktharu minka, more than you. He did not say that his gardens were full, which was true, nor who had filled them. He said where he stood against the man in front of him. When the companion replies in 18:39 he uses the same frame turned round, ana aqalla minka, I, less than you. He lets the count stand. What he builds on it belongs to that verse.",
+            "bn": "বাক্যটির গড়ন দেখুন। শুরু থেকে শেষ পর্যন্ত এটা তুলনা: আকসারু মিনকা, তোমার চেয়ে বেশি। বাগান ভরা, এ কথা সত্য ছিল, কিন্তু সে তা বলেনি। কে ভরে দিয়েছেন, তা-ও বলেনি। বলেছে শুধু, সামনের মানুষটির তুলনায় সে কোথায় দাঁড়িয়ে। ১৮:৩৯ আয়াতে সাথী জবাব দেন একই ছাঁচ উল্টে দিয়ে: আনা আকাল্লা মিনকা, আমি তোমার চেয়ে কম। হিসাবটা তিনি মেনে নেন। তার উপর তিনি কী দাঁড় করান, সে আলোচনা ওই আয়াতের।"
+          },
+          {
+            "en": "The comparison has two parts, and each has its own word: aktharu, more, for the wealth, and a'azzu, mightier, for the men. As-Sa'di keeps the two when he restates the boast: the man prided himself on the abundance of his wealth and the might of his helpers. Ibn Kathir hears number in the second part as well, more servants, retinue and children. The word minka, than you, is spoken only once, and the listener carries it over to the men. Money is measured first and people after it, both against the same companion.",
+            "bn": "তুলনাটির দুটি অংশ, আর প্রতিটির জন্য আলাদা শব্দ: সম্পদের বেলায় আকসারু, বেশি; মানুষের বেলায় আআয্যু, বেশি শক্তিশালী। বড়াইটা নিজের ভাষায় বলার সময় সা'দীও দুটি অংশ রাখেন: সে গর্ব করেছিল তার সম্পদের প্রাচুর্য আর সাহায্যকারীদের শক্তি নিয়ে। ইবন কাসীর দ্বিতীয় অংশেও সংখ্যার কথা শোনেন: চাকর-বাকর, অনুচর ও সন্তান বেশি। মিনকা, তোমার চেয়ে, শব্দটি উচ্চারিত হয় একবারই, শ্রোতা সেটা মানুষের বেলাতেও ধরে নেয়। আগে মাপা হয় টাকা, তারপর মানুষ, আর দুটোই মাপা হয় সেই একই সাথীর বিপরীতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Wish and a Child's Boast",
+          "bn": "এক কামনা, এক শিশুর গর্ব"
+        },
+        "p": [
+          {
+            "en": "Two short verdicts on the sentence come down in the commentaries. The first is Qatada's, which at-Tabari gives with a chain and Ibn Kathir repeats: that, by Allah, is the wish, umniyya, of the fajir, the immoral person: much wealth and mighty men. The owner spoke of things he had; Qatada names the longing such words give away. His saying tells what a wrongdoer wishes for. It does not say that whoever has wealth is a wrongdoer, and nothing in this verse says so either.",
+            "bn": "বাক্যটি নিয়ে তাফসীরে দুটি ছোট রায় পাওয়া যায়। প্রথমটি কাতাদার। তাবারী তা সনদসহ আনেন, ইবন কাসীরও উদ্ধৃত করেন: আল্লাহর কসম, এ তো ফাজিরের, অর্থাৎ পাপাচারীর উমনিয়্যা, তার কামনা: প্রচুর ধন আর শক্তিশালী লোকবল। মালিক বলেছিল তার যা আছে তার কথা। কাতাদা ধরিয়ে দেন, এমন কথার আড়ালে কোন আকাঙ্ক্ষা থাকে। গুনাহগার কী চায়, তাঁর কথা সেটুকুই জানায়। যার সম্পদ আছে সে-ই গুনাহগার, এমন কথা তিনি বলেননি। এ আয়াতের কোথাও তা নেই।"
+          },
+          {
+            "en": "The second is as-Sa'di's. This was ignorance on the man's part, he writes; otherwise what boast is there in something outside oneself, with no virtue of the soul in it and no inner quality? It is only like a child's boasting of wishes that have nothing real beneath them. His word for wishes, amani, is the plural of Qatada's umniyya. The man thought he was reading out facts, and both commentators reach for the language of wishing to describe him. By as-Sa'di's measure, he had told his companion nothing yet about himself.",
+            "bn": "দ্বিতীয়টি সা'দীর। তিনি লেখেন, এ ছিল লোকটির অজ্ঞতা। নইলে নিজের বাইরের এমন জিনিস নিয়ে গর্বের কী আছে, যাতে অন্তরের কোনো গুণ নেই, ভেতরের কোনো বৈশিষ্ট্যও নেই? এ তো শিশুর গর্বের মতো, যে এমন সব কামনা নিয়ে বড়াই করে যার নিচে বাস্তব কিছু নেই। কামনা বোঝাতে তাঁর শব্দ আমানী, কাতাদার উমনিয়্যা শব্দেরই বহুবচন। লোকটি ভেবেছিল সে বাস্তব হিসাব শোনাচ্ছে। অথচ তাকে বোঝাতে দুজনই হাত বাড়ান কামনার ভাষার দিকে। সা'দীর মাপে, নিজের সম্পর্কে সে সাথীকে তখনো কিছুই বলেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Boast That Licenses Nothing",
+          "bn": "যে বড়াই কোনো অনুমতি দেয় না"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a saying of the Prophet ﷺ to this verse, so none is quoted. This also needs saying plainly. The verse describes what the text describes: one man in a parable, boasting to one companion. It licenses nothing against any living person, family or community, whatever they own and whatever they believe, and it passes no judgement on wealthy people as such. The reflection on 18:35 gives the point from Ma'arif al-Qur'an that wealth does not prove Allah's approval and want does not prove His disapproval.",
+            "bn": "এখানে দেখা কোনো তাফসীর এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস জুড়ে দেয়নি, তাই কোনোটি উদ্ধৃতও করা হল না। আরেকটি কথা সোজাসুজি বলা দরকার। আয়াতটি যা বর্ণনা করে, তা এটুকুই: দৃষ্টান্তের একজন মানুষ একজন সাথীর সামনে বড়াই করছে। আজকের কোনো জীবিত মানুষ, পরিবার বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না, তাদের যত সম্পদই থাকুক, বিশ্বাস যা-ই হোক। সম্পদশালী মানুষদের সবার উপর কোনো ঢালাও রায়ও এতে নেই। সম্পদ আল্লাহর সন্তুষ্টির প্রমাণ নয়, অভাবও তাঁর অসন্তুষ্টির প্রমাণ নয়: মাআরিফুল কুরআনের এ কথা আছে ১৮:৩৫ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Nor does the verse make the companion small. It reports that another man counted him as less, and then the parable gives him the longer speech, from 18:37 to 18:41. A reader may stand on either side of this conversation. Someone who has been measured like this can take heart from that. Someone who has done the measuring has a question to carry into the next ordinary talk: when I mention what I have, is it to thank Allah for it, or does the sentence only work if it ends in than you?",
+            "bn": "আয়াত সাথীকেও ছোট করে না। শুধু জানায়, আরেকজন তাঁকে কম বলে গুনেছিল। এরপর দৃষ্টান্তটি লম্বা বক্তব্যটা দেয় তাঁকেই, ১৮:৩৭ থেকে ১৮:৪১ পর্যন্ত। পাঠক এ আলাপের যে কোনো পাশে দাঁড়িয়ে থাকতে পারেন। যাঁকে কেউ কখনো এভাবে মেপেছে, তিনি এখান থেকে সাহস পেতে পারেন। আর যিনি নিজে মেপেছেন, তাঁর জন্য থাকে একটা প্রশ্ন, পরের সাধারণ আলাপে সঙ্গে নিয়ে যাওয়ার মতো: আমার যা আছে তার কথা যখন তুলি, তা কি আল্লাহর শোকর করতে, নাকি 'তোমার চেয়ে' না থাকলে বাক্যটাই জমে না?"
+          }
+        ]
+      }
+    ]
+  },
   "18:35": {
     "sections": [
       {

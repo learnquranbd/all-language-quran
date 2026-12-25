@@ -63593,6 +63593,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Call on Allah, the best of patrons. Before you lean on anything else, ask what good it brings and what harm it keeps away, for some patrons do neither.",
     "lessonBn": "আল্লাহকেই ডাকুন, তাঁর চেয়ে উত্তম অভিভাবক নেই। অন্য কিছুর উপর ভর দেওয়ার আগে জেনে নিন, সে কোন ভালোটা আনে আর কোন ক্ষতিটা ঠেকায়। কোনো কোনো অভিভাবক এর একটাও পারে না।"
+  },
+  "18:34": {
+    "reflectionEn": "Two men are talking. We are not told how the talk began, only that one of them had a full harvest, and that somewhere in the back and forth he said it: I have more wealth than you, and mightier men. The sentence came out between one remark and the next, the way such sentences do. Listen to how it is built. He does not say, I have been given much. He says, more than you. His harvest was not enough for him until it stood beside his companion's. And everything he named was outside him: trees, money, people who served him. I know this sentence. Mine is usually softer, a price mentioned, a name let slip. Whom did I make smaller the last time I said it?",
+    "reflectionBn": "দুজন মানুষ কথা বলছে। কথাটা কীভাবে শুরু হয়েছিল, আমাদের জানানো হয়নি। শুধু জানি, একজনের ঘরে ভরা ফলন ছিল, আর কথার পিঠে কথা চলতে চলতে সে বলে ফেলল: ধনে আমি তোমার চেয়ে বেশি, লোকবলেও বেশি শক্তিশালী। এমন কথা যেভাবে বেরিয়ে আসে, সেভাবেই এল, এক কথা আর আরেক কথার ফাঁকে। বাক্যটার গড়ন একবার খেয়াল করুন। সে বলে না, আমাকে অনেক দেওয়া হয়েছে। বলে, তোমার চেয়ে বেশি। সাথীর পাশে দাঁড় করানোর আগ পর্যন্ত নিজের ফলনে তার মন ভরেনি। আর যা যা সে গুনল, সবই তার বাইরের জিনিস: গাছ, টাকা, খেদমতের লোক। এ বাক্য আমার চেনা। আমারটা সাধারণত একটু নরম, কথার ফাঁকে একটা দাম, একটা বড় মানুষের নাম। শেষবার যখন বলেছি, কাকে ছোট করেছিলাম?",
+    "pointsEn": [
+      "In which conversations do I find a way to mention what I own, whom I know or what I have achieved?",
+      "Whose having less do I lean on, even silently, to feel that I have enough?",
+      "If my money and my contacts were left out of the description, what would remain to be said about me?",
+      "When someone sets their wealth beside mine, do I shrink, do I compete, or can I stay steady and keep the companionship?",
+      "What can I thank Allah for today without comparing it to what anyone else has?"
+    ],
+    "pointsBn": [
+      "কোন কোন আলাপে আমি নিজের সম্পদ, পরিচিতি বা অর্জনের কথাটা কোনোভাবে ঢুকিয়ে দিই?",
+      "কার কম আছে ভেবে আমি মনে মনে স্বস্তি পাই যে আমার যথেষ্ট আছে?",
+      "আমার টাকা আর চেনাজানা মানুষের কথা বাদ দিলে আমার সম্পর্কে বলার মতো কী বাকি থাকে?",
+      "কেউ যখন নিজের সম্পদ আমার পাশে এনে মাপে, আমি কি গুটিয়ে যাই, পাল্লা দিই, নাকি স্থির থেকে সম্পর্কটা ধরে রাখতে পারি?",
+      "অন্য কারও সঙ্গে তুলনা না করে আজ কোন জিনিসটার জন্য আমি আল্লাহর শোকর করতে পারি?"
+    ],
+    "lessonEn": "Let what you have lead you to thank Allah, not to measure a companion against it; no one becomes greater through things that stand outside them.",
+    "lessonBn": "যা পেয়েছেন, তা যেন আপনাকে আল্লাহর শোকরের দিকে নেয়, সাথীকে মাপার দিকে নয়। বাইরের জিনিসে কেউ বড় হয়ে যায় না।"
   }
 };
 
