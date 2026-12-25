@@ -61073,6 +61073,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "An open chest is Allah's gift, so ask Him for it, keep welcoming what is good until it grows dear to you, and never pass judgement on another person's heart.",
     "lessonBn": "খোলা বুক আল্লাহর দান, তাই তাঁর কাছেই তা চান। ভালো কাজকে আপন করতে থাকুন যতক্ষণ না তা প্রিয় হয়ে ওঠে, আর অন্যের অন্তর নিয়ে কখনো রায় দেবেন না।"
+  },
+  "6:150": {
+    "reflectionEn": "People have fenced off crops and animals and said: Allah forbade this. The verse does not shout them down. It asks for witnesses: bring those who will testify that He did. Perhaps no one comes, and the claim is left standing alone. Perhaps some do come, each backing the other, and the answer is still no: do not testify with them. A row of agreeing voices cannot turn a custom into Allah's word. Then the verse looks underneath, at the desires the claim grew out of. I am asked for my voice more often than I notice, in a nod, a forwarded message, a sentence repeated at home. Before I lend it to words that begin with Allah says, do I know that He did?",
+    "reflectionBn": "কিছু মানুষ ফসল আর পশুর চারপাশে বেড়া তুলে বলেছে, আল্লাহ এটা হারাম করেছেন। আয়াত তাদের ধমকে থামায় না, সাক্ষী চায়: যারা সাক্ষ্য দেবে যে তিনিই হারাম করেছেন, তাদের নিয়ে এসো। হয়তো কেউ আসবে না, দাবিটা একা পড়ে থাকবে। হয়তো কয়েকজন আসবে, একে অন্যের কথায় সায় দেবে। তবু জবাব একটাই: তাদের সঙ্গে সাক্ষ্য দিয়ো না। একসঙ্গে অনেক গলা মিললেই কোনো রেওয়াজ আল্লাহর কথা হয়ে যায় না। এরপর আয়াত তাকায় আরও গভীরে, যে খেয়ালখুশি থেকে দাবিটা জন্মেছে তার দিকে। আমার কাছেও সায় চাওয়া হয়, যতটা টের পাই তার চেয়ে বেশি: একটু মাথা নাড়ায়, একটা মেসেজ ফরোয়ার্ড করায়, ঘরে বসে শোনা কথা আবার বলায়। যে কথার শুরু 'আল্লাহ বলেছেন' দিয়ে, তাতে গলা মেলানোর আগে আমি কি জানি, তিনি সত্যিই বলেছেন?",
+    "pointsEn": [
+      "When did I last agree with a religious claim only because everyone else in the room did?",
+      "If someone asked me to back up a rule I keep, would I bring something Allah said, or only other people who keep it too?",
+      "What have I passed on as Allah's word without ever checking where He said it?",
+      "Which of my firm opinions about right and wrong looks a little too much like what I already wanted?",
+      "Can I say \"I cannot testify to that\" calmly, without belittling the person who asked me?"
+    ],
+    "pointsBn": [
+      "শেষ কবে দ্বীনের কোনো দাবিতে শুধু এ জন্যই সায় দিয়েছি যে ঘরের বাকি সবাই সায় দিচ্ছিল?",
+      "আমি যে নিয়ম মানি, কেউ তার প্রমাণ চাইলে কী আনব? আল্লাহর কোনো কথা, নাকি শুধু আরও কিছু মানুষ, যারা একই নিয়ম মানে?",
+      "কোন কথাটা আল্লাহর কথা বলে অন্যকে শুনিয়েছি, অথচ তিনি কোথায় বলেছেন তা কখনো যাচাই করিনি?",
+      "ভালো-মন্দ নিয়ে আমার কোন পাকা মতটা আমার আগের চাওয়ার সঙ্গে একটু বেশিই মিলে যায়?",
+      "যিনি সায় চাইছেন তাঁকে ছোট না করে, শান্ত গলায় কি বলতে পারি, এ বিষয়ে আমি সাক্ষ্য দিতে পারছি না?"
+    ],
+    "lessonEn": "Do not add your voice to a claim about Allah just because others agree on it; ask where He said it, and if no one can show you, withhold your testimony.",
+    "lessonBn": "অন্যরা একমত বলেই আল্লাহর নামে কোনো দাবিতে গলা মেলাবেন না। জিজ্ঞেস করুন তিনি কোথায় বলেছেন, আর কেউ দেখাতে না পারলে নিজের সাক্ষ্যটুকু দেবেন না।"
   }
 };
 

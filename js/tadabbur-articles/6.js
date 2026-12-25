@@ -13711,6 +13711,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:150": {
+    "sections": [
+      {
+        "h": {
+          "en": "Say, Five Verses Running",
+          "bn": "টানা পাঁচ আয়াতে বলো"
+        },
+        "p": [
+          {
+            "en": "From 6:147 to 6:151 every verse puts the word qul, say, on the Prophet's ﷺ tongue, and the tone keeps changing. In 6:148 it is a question: have you any knowledge you can bring out for us? In 6:149 it is a statement: the conclusive argument belongs to Allah. Here it is a demand: bring your witnesses. In 6:151 it is an invitation to come and hear what Allah did forbid. So this verse stands between the failure of a plea and the recitation of the real list. Those have their own articles; this one stays with the witnesses.",
+            "bn": "৬:১৪৭ থেকে ৬:১৫১ পর্যন্ত প্রতিটি আয়াতে নবী ﷺ-এর মুখে তুলে দেওয়া হয়েছে একটি শব্দ: কুল, বলো। তবে সুরটা বারবার বদলায়। ৬:১৪৮-এ তা প্রশ্ন: তোমাদের কাছে কি কোনো জ্ঞান আছে, যা আমাদের সামনে আনতে পারো? ৬:১৪৯-এ তা ঘোষণা: চূড়ান্ত দলিল আল্লাহরই। এখানে তা দাবি: তোমাদের সাক্ষীদের হাজির করো। আর ৬:১৫১-এ তা ডাক: এসো, আল্লাহ সত্যিই কী হারাম করেছেন শোনো। আয়াতটির জায়গা তাই মাঝখানে। এক পাশে ভেঙে পড়া একটা অজুহাত, অন্য পাশে আসল তালিকার তিলাওয়াত। সেগুলোর কথা আছে তাদের নিজেদের লেখায়। এ লেখা থাকছে সাক্ষীদের নিয়ে।"
+          },
+          {
+            "en": "Who is being asked? At-Tabari points to the first hearers: those among the worshippers of idols who forged claims against their Lord and said that He had forbidden them the crops and cattle they themselves treat as forbidden. As-Sa'di describes them by the deed alone: say to whoever forbade what Allah made lawful and ascribed that to Allah. A person may leave a food alone for many reasons. What brings the demand for witnesses is the moment the rule is given Allah's name.",
+            "bn": "কাদের কাছে সাক্ষী চাওয়া হচ্ছে? তাবারী দেখান প্রথম শ্রোতাদের: মূর্তিপূজকদের মধ্যে যারা নিজেদের রবের নামে মিথ্যা বানাত, আর বলত, যে ফসল ও পশু তারা নিজেরা হারাম করে রেখেছে তা আল্লাহই তাদের জন্য হারাম করেছেন। সা'দী তাদের চেনান শুধু কাজ দিয়ে: আল্লাহ যা হালাল করেছেন তা যে হারাম করেছে, তারপর সেটা আল্লাহর নামে চালিয়েছে, তাকে বলো। কেউ নানা কারণেই কোনো খাবার এড়িয়ে চলতে পারে। সাক্ষী চাওয়া হয় তখন, যখন নিয়মটার গায়ে আল্লাহর নাম বসানো হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Exactly They Must Attest",
+          "bn": "সাক্ষ্যটা ঠিক কিসের"
+        },
+        "p": [
+          {
+            "en": "Hadha, this, is left bare in the verse, and the commentators fill it in. Al-Baghawi says it goes back to what came before: their forbidding of things to themselves and their claim that Allah had commanded it. At-Tabari relays two early glosses. As-Suddi: what the Arabs forbade, saying, Allah commanded us to do this. Mujahid names the animals, the bahiras and the sa'ibas. At-Tabari himself and the Muyassar speak of crops and cattle together. The customs are described in the articles on 6:138 and 6:143.",
+            "bn": "হাযা, অর্থাৎ 'এটা'। কোনটা, আয়াত তা খুলে বলেনি, তাফসীরকারেরা বলেছেন। বাগাভীর মতে শব্দটি ফিরে যায় আগের কথায়: তারা নিজেদের উপর নানা জিনিস হারাম করেছিল, আর দাবি করত আল্লাহই এর আদেশ দিয়েছেন। তাবারী আগের যুগের দুটি ব্যাখ্যা আনেন। সুদ্দী বলেন, আরবরা যা হারাম করে বলত, আল্লাহ আমাদের এর আদেশ দিয়েছেন। মুজাহিদ পশুর নাম ধরে বলেন: বাহীরা ও সাইবা। তাবারী নিজে এবং মুয়াসসার ফসল আর পশু দুটোর কথাই একসঙ্গে বলেন। রেওয়াজগুলোর বিবরণ আছে ৬:১৩৮ ও ৬:১৪৩-এর লেখায়।"
+          },
+          {
+            "en": "What matters here is the sentence a witness would have to stand behind. It is not that the custom exists, or that their fathers kept it. The verse words it: those who testify anna Allaha harrama hadha, that Allah has forbidden this. A man can speak truthfully about his own habit, or his tribe's. To say this he would have to know what Allah had decreed, and 6:144 has already asked whether they were present when Allah charged them. This article's own link is to 43:19, where a claim about the angels is asked: did they witness their creation? Their testimony will be recorded, and they will be questioned.",
+            "bn": "এখানে আসল কথা হলো, সাক্ষীকে ঠিক কোন বাক্যটার পেছনে দাঁড়াতে হবে। রেওয়াজটা চালু আছে, বাক্যটা তা নয়। বাপদাদারা মানতেন, তা-ও নয়। আয়াতের ভাষায় তারা সাক্ষ্য দেবে আন্নাল্লাহা হাররামা হাযা, আল্লাহই এটা হারাম করেছেন। নিজের অভ্যাস বা নিজের গোত্রের অভ্যাস নিয়ে মানুষ সত্য কথা বলতে পারে। কিন্তু এ কথা বলতে হলে জানতে হবে আল্লাহ কী ফয়সালা দিয়েছেন। আর ৬:১৪৪ আগেই জিজ্ঞেস করেছে, আল্লাহ যখন এ নির্দেশ দিলেন, তারা কি তখন হাজির ছিল? ৪৩:১৯-এর সঙ্গে মিলটা এ লেখার নিজের টানা। সেখানে ফেরেশতাদের নিয়ে একটি দাবির বেলায় প্রশ্ন আসে: তারা কি ওদের সৃষ্টি দেখেছে? তাদের সাক্ষ্য লিখে রাখা হবে, আর তাদের জিজ্ঞেস করা হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Halumma: Produce Them",
+          "bn": "হালুম্মা: এনে দেখাও"
+        },
+        "p": [
+          {
+            "en": "The demand rests on one word, halumma. The commentators gloss it with plain verbs: bring them, say at-Tabari and the Muyassar; make them present, say Ibn Kathir, al-Qurtubi and as-Sa'di. Al-Qurtubi shows the word at work in more than a single sense. It can mean come here, as in 33:18, where some say to their brothers, halumma ilayna, come to us. And it can mean hand it over, as when someone says halumma of the food. In this verse, he says, the sense is: produce your witnesses. The call is not made to the witnesses. It is made to those who claim to have them.",
+            "bn": "পুরো দাবিটা দাঁড়িয়ে আছে একটি শব্দের উপর: হালুম্মা। তাফসীরকারেরা সোজা ভাষায় এর অর্থ করেন। তাবারী ও মুয়াসসার বলেন, নিয়ে এসো। ইবন কাসীর, কুরতুবী ও সা'দী বলেন, হাজির করো। কুরতুবী দেখান, শব্দটির ব্যবহার একরকম নয়। এর মানে হতে পারে 'এখানে এসো', যেমন ৩৩:১৮-তে কিছু লোক নিজেদের ভাইদের বলে, হালুম্মা ইলাইনা, আমাদের কাছে চলে এসো। আবার মানে হতে পারে 'ওটা দাও', যেমন খাবার চাইতে গিয়ে কেউ বলে হালুম্মা। তাঁর মতে এ আয়াতে অর্থ হলো, তোমাদের সাক্ষীদের এনে দেখাও। ডাকটা তাই সাক্ষীদের উদ্দেশে নয়। যারা দাবি করে তাদের সাক্ষী আছে, ডাকটা তাদের উদ্দেশে।"
+          },
+          {
+            "en": "On dialect, at-Tabari and al-Qurtubi note that some Arabs keep a single form for one person or many, man or woman: the people of upper Tihama in at-Tabari's account, of the Hijaz in al-Qurtubi's, who adds that the Qur'an came in that usage. In Najd the word takes endings like other verbs. Among the origins al-Qurtubi lists is one from al-Khalil's Kitab al-'Ayn: hal a'ummu, shall I make my way to you, worn by use until it meant be present. The article on 33:18 gives another.",
+            "bn": "দুজন তাফসীরকার উপভাষা নিয়েও একটু কথা বলেন। একজন হোক বা অনেকজন, পুরুষ হোক বা নারী, একদল আরবের মুখে শব্দটির রূপ একই থাকে। তাবারীর বর্ণনায় তারা তিহামার উঁচু অঞ্চলের লোক, কুরতুবীর বর্ণনায় হিজাযের। কুরতুবী বলেন, কুরআন এসেছে এই ব্যবহারেই। নাজদে অন্য ক্রিয়ার মতো এর শেষেও চিহ্ন যোগ হয়। শব্দটির উৎস নিয়ে কুরতুবী কয়েকটি মত লেখেন। তার একটি খলীলের কিতাবুল আইন থেকে: মূলে ছিল হাল আউম্মু, আমি কি আপনার দিকে আসব? মুখে মুখে চলতে চলতে তার অর্থ দাঁড়িয়েছে, হাজির হও। আরেকটি মত আছে ৩৩:১৮-এর লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Suppose No One Comes",
+          "bn": "ধরা যাক কেউ এল না"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di works out what must happen once this is said to them. They stand, he writes, between two outcomes. The first is that they bring no one to testify. Then their claim is void, empty of witnesses and of proof. What follows is this article's remark, not his: the burden stays with those who make the claim. The Prophet ﷺ is not told to prove that Allah never forbade these things. Those who say He did are told to show it, and if they cannot, nothing more has to be said against them.",
+            "bn": "এ কথা বলার পর কী ঘটতে বাধ্য, সা'দী তা হিসাব করে দেখান। তাঁর ভাষায়, তাদের সামনে তখন দুটি পথ। প্রথমটি হলো, তারা সাক্ষ্য দেওয়ার মতো কাউকে আনতে পারল না। তাহলে দাবিটা বাতিল, তাতে না আছে সাক্ষী, না আছে দলিল। এর পরের কথাটুকু এ লেখার, সা'দীর নয়: প্রমাণের দায় থেকে যায় দাবিদারদের উপরই। আল্লাহ যে এসব হারাম করেননি, নবী ﷺ-কে তা প্রমাণ করতে বলা হয়নি। যারা বলে তিনি হারাম করেছেন, দেখানোর দায় তাদের। না পারলে তাদের বিরুদ্ধে আর কিছু বলারও দরকার পড়ে না।"
+          },
+          {
+            "en": "The second outcome is that they do bring someone, and as-Sa'di does not think it leaves them better off. No one could testify to this, he says, except every affak athim, sinful liar, whose testimony is not accepted, and it is not among the things upright witnesses can properly attest. The pair of words is the Qur'an's own, in 26:222 and 45:7. The reason, as this article reads it, seems to lie in what is being attested. An upright person speaks to what he has seen or come to know, and no one had seen or known this. Stepping forward would itself count against the witness.",
+            "bn": "দ্বিতীয় পথ হলো, তারা কাউকে নিয়ে এল। তাতেও তাদের অবস্থা ভালো হয় বলে সা'দী মনে করেন না। তাঁর কথা, এ বিষয়ে সাক্ষ্য দিতে পারে কেবল আফফাক আসীম, ঘোর মিথ্যাবাদী পাপী, যার সাক্ষ্য কবুল হয় না। আর এটা এমন বিষয়ই নয়, যাতে ন্যায়পরায়ণ সাক্ষীর সাক্ষ্য দেওয়া চলে। শব্দ দুটি কুরআনেরই, এসেছে ২৬:২২২ ও ৪৫:৭ আয়াতে। এ লেখার পাঠে, কারণটা সম্ভবত লুকিয়ে আছে সাক্ষ্যের বিষয়টার ভেতরে। সৎ মানুষ সেটুকুই বলেন, যা তিনি দেখেছেন বা জেনেছেন। অথচ এটা কেউ দেখেওনি, জানেওনি। কাজেই এগিয়ে আসাটাই সাক্ষীর বিপক্ষে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When They Vouch for Each Other",
+          "bn": "একে অন্যের হয়ে সাক্ষ্য"
+        },
+        "p": [
+          {
+            "en": "Fa-in shahidu: and if they testify. Al-Qurtubi explains: that is, if some of them testify for others. The support comes from inside the circle that made the claim. Al-Baghawi adds a single word, kadhibin, lying. Ibn Kathir says that in such a case they testify only to what is false and untrue. At-Tabari calls them liars and false witnesses in what they attest against Allah.",
+            "bn": "ফাইন শাহিদূ: তারা যদি সাক্ষ্য দেয়। কুরতুবী বুঝিয়ে দেন, অর্থাৎ তাদের কেউ কেউ যদি অন্যদের পক্ষে সাক্ষ্য দেয়। সমর্থনটা তাহলে আসছে সেই মহল থেকেই, যারা দাবিটা তুলেছে। বাগাভী যোগ করেন একটি মাত্র শব্দ, কাযিবীন, মিথ্যা বলে। ইবন কাসীর বলেন, এ অবস্থায় তাদের সাক্ষ্য মিথ্যা আর অসত্য ছাড়া কিছু নয়। তাবারীর ভাষায়, আল্লাহর নামে তারা যে সাক্ষ্য দেয় তাতে তারা মিথ্যাবাদী, মিথ্যা সাক্ষী।"
+          },
+          {
+            "en": "Fa-la tashhad ma'ahum: then do not testify with them. The Muyassar takes this as do not believe them. Al-Qurtubi goes further into it: do not accept the giving of such testimony unless it comes from a Book or on the tongue of a prophet, and they have nothing of that. His exception sets the standard. What Allah has forbidden is known by revelation. It does not become known because many people say it, or because those who say it are respected. When people who share a custom confirm one another, the number of voices grows and the evidence stays where it was.",
+            "bn": "ফালা তাশহাদ মাআহুম: তবে তাদের সঙ্গে সাক্ষ্য দিয়ো না। মুয়াসসার এর অর্থ করেন, তাদের কথা বিশ্বাস কোরো না। কুরতুবী আরেকটু ভেতরে যান: এমন সাক্ষ্য গ্রহণ কোরো না, যদি না তা কোনো কিতাব থেকে বা কোনো নবীর মুখ থেকে আসে, আর তাদের কাছে এর কিছুই নেই। তাঁর এই 'যদি না' অংশেই মাপকাঠিটা ধরা আছে। আল্লাহ কী হারাম করেছেন, তা জানা যায় ওহী থেকে। অনেকে বলছে বলে তা জানা হয়ে যায় না, যারা বলছে তারা সম্মানিত বলেও না। একই রেওয়াজের মানুষ যখন একে অন্যের কথায় সায় দেয়, তখন গলার সংখ্যা বাড়ে, প্রমাণ যেখানে ছিল সেখানেই থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Addressed to Him, Meant for Them",
+          "bn": "তাঁকে বলা, উদ্দেশ্য অন্যরা"
+        },
+        "p": [
+          {
+            "en": "Both prohibitions are addressed to one person: do not testify, do not follow. Al-Baghawi marks it by adding you after the verb. At-Tabari explains the address: Allah spoke in these words to His Prophet ﷺ, and those meant by them are his Companions and the people who believe in him. As-Sa'di likewise says that Allah is forbidding His Prophet and his followers this testimony. The wording therefore reports nothing about any leaning on his part. Earlier in the surah, when the claim was other gods beside Allah, he had been given the answer to say aloud: I do not testify (6:19).",
+            "bn": "দুটি নিষেধই বলা হয়েছে একজনকে: সাক্ষ্য দিয়ো না, অনুসরণ কোরো না। বাগাভী ক্রিয়ার পরে 'তুমি' বসিয়ে সেটা ধরিয়ে দেন। কাকে বলা আর কাদের জন্য বলা, তাবারী তা খুলে বলেন: আল্লাহ এ কথায় সম্বোধন করেছেন তাঁর নবী ﷺ-কে, আর উদ্দেশ্য তাঁর সাহাবীরা এবং তাঁর উপর ঈমান আনা মানুষেরা। সা'দীও বলেন, আল্লাহ এখানে তাঁর নবীকে ও তাঁর অনুসারীদের এই সাক্ষ্য দিতে নিষেধ করছেন। কাজেই নবী ﷺ সেদিকে ঝুঁকেছিলেন, এমন কোনো খবর এ কথায় নেই। এ সূরারই আগের এক জায়গায়, যেখানে দাবিটা ছিল আল্লাহর সঙ্গে আরও উপাস্য থাকার, তাঁকে জবাবটা শিখিয়ে দেওয়া হয়েছে, মুখে বলার জন্য: আমি সাক্ষ্য দিই না (৬:১৯)।"
+          },
+          {
+            "en": "As-Sa'di hears an honour in the prohibition. Desire of this sort, he writes, well deserves that Allah should forbid khiyara khalqihi, the best of His creation, to follow it or to testify beside those who hold it. Seen that way, the command guards something of value. A believer's testimony has weight because it is not handed to every claim that asks for it. Holding it back here keeps the word of a truthful person from being spent on something untrue.",
+            "bn": "এই নিষেধের ভেতরে সা'দী সম্মানও দেখতে পান। তিনি লেখেন, যে খেয়ালখুশির এই দশা, আল্লাহ খিয়ারা খালকিহি, তাঁর সৃষ্টির সেরা মানুষদের, তা অনুসরণ করতে আর তার ধারকদের পাশে দাঁড়িয়ে সাক্ষ্য দিতে নিষেধ করবেন, এটাই মানায়। এভাবে দেখলে আদেশটা আসলে দামি একটা জিনিসকে আগলে রাখছে। মুমিনের সাক্ষ্যের ওজন আছে, কারণ যে-ই চায় তাকেই তা দিয়ে দেওয়া হয় না। এখানে তা না দেওয়ার মানে, সত্যবাদী মানুষের কথা যেন অসত্যের পেছনে খরচ না হয়ে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Desires Cut to Fit a Creed",
+          "bn": "আকীদার মাপে কাটা খেয়ালখুশি"
+        },
+        "p": [
+          {
+            "en": "The verse then goes beneath the testimony: wa-la tattabi' ahwa'a, and do not follow the desires. At-Tabari keeps this tied to the matter in hand. Do not go along with them, he paraphrases, in denying Allah's revelation over what He forbade and what He made lawful for them, but follow what has been revealed to you of the Book of your Lord, which falsehood does not approach from before it or from behind it. His closing words are those of 41:42. So the other side of desire is named, and it is a Book. The article on 6:56 follows that refusal through other surahs.",
+            "bn": "এরপর আয়াত নামে সাক্ষ্যের তলায়: ওয়ালা তাত্তাবি' আহওয়াআ, তাদের খেয়ালখুশির অনুসরণ কোরো না। তাবারী কথাটাকে হাতের বিষয়ের সঙ্গেই বেঁধে রাখেন। তাঁর ব্যাখ্যা: আল্লাহ যা হারাম করেছেন আর তাদের জন্য যা হালাল করেছেন, সে ব্যাপারে আল্লাহর ওহী অস্বীকার করায় তাদের সঙ্গে চোলো না। অনুসরণ করো তোমার রবের কিতাবের, যা তোমার কাছে ওহী করা হয়েছে, যার কাছে বাতিল সামনে থেকেও আসতে পারে না, পেছন থেকেও না। শেষের কথাগুলো ৪১:৪২ আয়াতের। খেয়ালখুশির উল্টো দিকে কী আছে, তা তাহলে বলে দেওয়া হলো: কিতাব। এই প্রত্যাখ্যান অন্য সূরায় কীভাবে এসেছে, তা আছে ৬:৫৬-এর লেখায়।"
+          },
+          {
+            "en": "Three marks describe the people whose desires these are. They deny Our signs. The Muyassar finds the desire already at work there: they made their desires the judge, and so denied Allah's signs by forbidding what He made lawful and permitting what He forbade. They do not believe in the Hereafter, which at-Tabari explains as Allah's giving life to His creatures after they die, and the Muyassar adds that they do not work for it. And they set up equals to their Lord, ya'dilun, a word the article on 6:1 explains.",
+            "bn": "এই খেয়ালখুশি যাদের, আয়াত তাদের তিনটি চিহ্ন দেয়। তারা আমার আয়াতগুলো অস্বীকার করে। মুয়াসসার খেয়ালখুশিকে এখানেই কাজ করতে দেখেন: তারা নিজেদের খেয়ালকে বিচারক বানিয়েছে, আর আল্লাহর হালালকে হারাম ও হারামকে হালাল করে তাঁর আয়াত অস্বীকার করেছে। তারা আখিরাতে ঈমান রাখে না। তাবারীর ব্যাখ্যায় এর মানে, মৃত্যুর পর আল্লাহ তাঁর সৃষ্টিকে আবার জীবন দেবেন, তারা তা মানে না। মুয়াসসার যোগ করেন, তারা আখিরাতের জন্য আমলও করে না। আর তারা নিজেদের রবের সমকক্ষ দাঁড় করায়, ইয়া'দিলূন। শব্দটির ব্যাখ্যা আছে ৬:১-এর লেখায়।"
+          },
+          {
+            "en": "Why speak of creed in a dispute over crops and cattle? As-Sa'di draws the line between them. Since they disbelieved in the Last Day and did not affirm tawhid, their desires matched their creed, and those desires turned between shirk and the denial of truth. From this, he concludes, it is known that their forbidding of what Allah made lawful came out of those misleading desires. On his reading the rule about the animals was never a separate mistake. It had a source, and the verse names the source, so that a listener can weigh the rule by where it came from.",
+            "bn": "ফসল আর পশু নিয়ে বিতর্কে আকীদার কথা কেন? দুটোর মাঝের সুতোটা সা'দী টেনে দেখান। তারা শেষ দিনে অবিশ্বাসী ছিল, তাওহীদও মানত না। তাই তাদের খেয়ালখুশিও ছিল আকীদারই মাপমতো, আর তা ঘুরপাক খেত শিরক আর সত্যকে অস্বীকার করার মাঝে। তাঁর সিদ্ধান্ত, এখান থেকেই জানা যায়, আল্লাহর হালাল করা জিনিস তারা যে হারাম করেছিল, তা এসেছে ওই পথ-ভোলানো খেয়ালখুশি থেকে। তাঁর পাঠে পশু নিয়ে নিয়মটা কোনো বিচ্ছিন্ন ভুল নয়। এর উৎস আছে, আর আয়াত সেই উৎসের নাম বলে দেয়, যাতে শ্রোতা নিয়মটাকে তার জন্মস্থান দেখে যাচাই করতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Refusal With Limits",
+          "bn": "যে প্রত্যাখ্যানের সীমা আছে"
+        },
+        "p": [
+          {
+            "en": "The verse speaks about the people the commentators identify, who made things forbidden and said that Allah had commanded it. It describes what the text describes, and it licenses nothing against any living person or community. What it asks of the believer is to withhold a testimony; it does not hand anyone the right to point at a neighbour today and call him one of those who deny Our signs. The same surah forbids insulting those whom others call upon besides Allah (6:108). A person can decline to testify and stay courteous while doing it.",
+            "bn": "তাফসীরকারেরা যাদের চিহ্নিত করেছেন, আয়াত তাদের কথাই বলছে: যারা নানা জিনিস হারাম করে বলেছিল, আল্লাহ এর আদেশ দিয়েছেন। পাঠ যা বর্ণনা করে, আয়াত সেটুকুই বর্ণনা করে। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। মুমিনের কাছে এর দাবি হলো একটা সাক্ষ্য না দেওয়া। আজকের কোনো প্রতিবেশীর দিকে আঙুল তুলে তাকে 'যারা আমার আয়াত অস্বীকার করে' তাদের একজন বলার অধিকার আয়াত কারও হাতে দেয়নি। আল্লাহকে ছেড়ে অন্যরা যাদের ডাকে, তাদের গালি দিতে এই সূরাই নিষেধ করেছে (৬:১০৮)। সাক্ষ্য দিতে রাজি না হয়েও মানুষ ভদ্র থাকতে পারে।"
+          },
+          {
+            "en": "The silence has limits too. What is refused here is testimony about what Allah has forbidden, given without a Book or a prophet's word; the verse does not turn a believer away from bearing true witness. None of the commentaries consulted here attaches a hadith to this verse or gives an occasion for its revelation, so neither is offered. What the Prophet ﷺ said about false testimony is told in the articles on 25:72 and 22:30.",
+            "bn": "সাক্ষ্য না দেওয়ারও সীমা আছে। এখানে যে সাক্ষ্য দিতে মানা, তার বিষয় হলো আল্লাহ কী হারাম করেছেন, আর তার পেছনে না আছে কিতাব, না আছে কোনো নবীর কথা। সত্য সাক্ষ্য দেওয়া থেকে আয়াত মুমিনকে ফেরায় না। এখানে দেখা তাফসীরগুলোর কোনোটি এ আয়াতের সঙ্গে কোনো হাদীস জোড়েনি, নাযিলের কোনো উপলক্ষও বলেনি, তাই দুটোর কোনোটিই এখানে নেই। মিথ্যা সাক্ষ্য নিয়ে নবী ﷺ কী বলেছেন, তা আছে ২৫:৭২ ও ২২:৩০-এর লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before I Add My Voice",
+          "bn": "গলা মেলানোর আগে"
+        },
+        "p": [
+          {
+            "en": "Few of us will be called to a hearing about cattle. We are called to add our voice all the same: to nod when someone says Allah forbids this, to forward a message that says it, to repeat at home what was never checked. Each of these is a small testimony. The verse's first step can be taken every time, and gently: who says so, and where did Allah say it? If the answer comes from the Book or from His Messenger ﷺ, there is something to stand on. If all that comes is more voices, I am free to stay out.",
+            "bn": "পশু নিয়ে সাক্ষ্য দিতে আমাদের খুব কম জনেরই ডাক পড়বে। তবু গলা মেলানোর ডাক আসে। কেউ বলল আল্লাহ এটা হারাম করেছেন, আর আমরা মাথা নাড়লাম। তেমন একটা মেসেজ ফরোয়ার্ড করলাম। যাচাই না করা কথা ঘরে এসে আবার বললাম। এর প্রতিটিই ছোটখাটো সাক্ষ্য। আয়াতের প্রথম পদক্ষেপটা প্রতিবারই নেওয়া যায়, নরম গলাতেই: কে বলেছে, আর আল্লাহ কোথায় বলেছেন? জবাব যদি কিতাব থেকে বা তাঁর রাসূল ﷺ থেকে আসে, তবে পায়ের নিচে মাটি আছে। আর যদি আসে শুধু আরও কিছু গলা, তবে আমি তাতে যোগ না দিলেও পারি।"
+          },
+          {
+            "en": "The second step turns inward. As-Sa'di was writing about people who denied the truth, but his remark that desires follow the shape of belief can also be held up as a mirror. The rulings I find easiest to accept may be the ones I already wanted. Another link of this article's own is 4:135, which sets testimony and desire side by side: be witnesses for Allah, even against yourselves, and do not follow desire. So before I say that Allah forbade a thing or allowed it, I can ask what is speaking in me, and leave the testimony ungiven when I do not know.",
+            "bn": "দ্বিতীয় পদক্ষেপটা নিজের ভেতরের দিকে। সা'দী লিখছিলেন সত্য অস্বীকারকারীদের নিয়ে। তবু বিশ্বাসের মাপে খেয়ালখুশি গড়ে ওঠার যে কথা তিনি বলেন, তা আয়না হিসেবে নিজের সামনেও ধরা যায়। যে বিধানগুলো আমি সবচেয়ে সহজে মেনে নিই, হতে পারে সেগুলোই আমি আগে থেকে চাইছিলাম। ৪:১৩৫-এর সঙ্গে মিলটাও এ লেখার নিজের। সেখানে সাক্ষ্য আর প্রবৃত্তির কথা পাশাপাশি আসে: আল্লাহর জন্য সাক্ষী হও, নিজেদের বিরুদ্ধে গেলেও, আর প্রবৃত্তির অনুসরণ কোরো না। তাই আল্লাহ এটা হারাম করেছেন বা হালাল করেছেন, এ কথা বলার আগে নিজেকে জিজ্ঞেস করতে পারি, আমার ভেতর থেকে কথা বলছে কে? আর জানা না থাকলে সাক্ষ্যটা না দিয়েই থাকতে পারি।"
+          }
+        ]
+      }
+    ]
+  },
   "6:151": {
     "sections": [
       {
